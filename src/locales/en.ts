@@ -8296,6 +8296,7 @@ export const en = {
       rPartMax: "Maximum share of a label",
       rRafale: "Anti-burst (recent accounts)",
       rContenusParCompteLangue: "Valid contents per account in a language (minimum)",
+      rDecroissanceLangue: "Balance per language: score × this for each account already in the language (1 = old rule)",
       rRelabels: "Accounts moved per night at most",
       rPartMaxPays: "Max share of a label in a country",
       rTestPodComptes: "Test accounts for a 100% pod label",

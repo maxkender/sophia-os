@@ -199,6 +199,27 @@ describe("lire les marchés d'une application (simulation_repartition)", () => {
     expect(m.stats[0]).toMatchObject({ pod_seul: false, livre_langue: true, niveau_pod: null, comptes_app: 45 });
   });
 
+  it("pose le stock de la langue du marché (0877), et s'en passe si la fonction manque", async () => {
+    rpc.mockReset();
+    rpc.mockImplementation((nom: string) =>
+      Promise.resolve(
+        nom === "stock_langue_labels"
+          ? { data: [{ label_id: "l1", langue: "fr", stock: "120" }, { label_id: "l1", langue: "de", stock: 7 }], error: null }
+          : { data: [ligne], error: null },
+      ),
+    );
+    const [m] = await lireMarchesRepartition("id-sophia");
+    expect(m.stats[0].stock_langue).toBe(120);
+
+    rpc.mockImplementation((nom: string) =>
+      nom === "stock_langue_labels"
+        ? Promise.resolve({ data: null, error: { message: "function does not exist" } })
+        : Promise.resolve({ data: [ligne], error: null }),
+    );
+    const [sans] = await lireMarchesRepartition("id-sophia");
+    expect(sans.stats[0].stock_langue).toBeUndefined();
+  });
+
   it("lit toutes les pages : plus de 1 000 lignes, la fin de l'alphabet n'est plus coupée", async () => {
     const page1 = Array.from({ length: 1000 }, (_, i) => ({ ...ligne, langue: "cs", label_id: `l${i}` }));
     const page2 = [{ ...ligne, langue: "tr", pays: "TR", label_id: "l1" }];
@@ -207,8 +228,10 @@ describe("lire les marchés d'une application (simulation_repartition)", () => {
       Promise.resolve({ data: debut === 0 ? page1 : debut === 1000 ? page2 : [], error: null }),
     );
     const marches = await lireMarchesRepartition("id-sophia");
-    expect(rpc).toHaveBeenCalledTimes(2);
-    expect(rpc).toHaveBeenLastCalledWith("simulation_repartition", { p_application: "id-sophia" }, 1000, 1999);
+    // Deux pages de simulation, puis les stocks par langue (0877).
+    expect(rpc).toHaveBeenCalledTimes(3);
+    expect(rpc).toHaveBeenCalledWith("simulation_repartition", { p_application: "id-sophia" }, 1000, 1999);
+    expect(rpc).toHaveBeenLastCalledWith("stock_langue_labels", expect.objectContaining({ p_application: "id-sophia", p_langue: null }));
     expect(marches.map((m) => m.langue).sort()).toEqual(["cs", "tr"]);
   });
 });

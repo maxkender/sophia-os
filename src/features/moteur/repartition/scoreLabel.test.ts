@@ -66,6 +66,9 @@ describe("copie Deno", () => {
     ["facteurPerformance", "export function facteurPerformance("],
     ["joursApresCompte", "export function joursApresCompte("],
     ["capacite", "export function capacite("],
+    ["joursReserve", "export function joursReserve("],
+    ["capaciteLangue", "export function capaciteLangue("],
+    ["scoreEquilibre", "export function scoreEquilibre("],
     ["estPodSeul", "export function estPodSeul("],
     ["enAvanceRemplissage", "export function enAvanceRemplissage("],
     ["estSuspendu", "export function estSuspendu("],
@@ -348,5 +351,80 @@ describe("label 100 % pod (0352)", () => {
     expect(enAvance.at(-1)).toMatchObject({ label_id: "fathomly", suspendu: true });
     const muet = classerLabels([...pleins, stat({ ...pod, livre_langue: false })], REGLAGES_CHOIX_LABEL_DEFAUT, { applicationId: APP });
     expect(muet.at(-1)).toMatchObject({ label_id: "fathomly", aSec: true });
+  });
+});
+
+describe("équilibre par langue (0877)", () => {
+  const r = { ...REGLAGES_CHOIX_LABEL_DEFAUT, decroissanceLangue: 0.5, perfMin: 0.5, perfMax: 2, reserveCibleJours: 30 };
+  const ordre = (stats: StatLabel[], reglages = r) =>
+    classerLabels(stats, reglages, { applicationId: APP }).map((c) => c.label_id);
+
+  it("sans le réglage (1), aucun score : l'ancienne règle, à l'identique", () => {
+    const stats = [stat({ label_id: "a", perf_label: 4, comptes_langue: 9 }), stat({ label_id: "b", stock_langue: 5 })];
+    const classes = classerLabels(stats, REGLAGES_CHOIX_LABEL_DEFAUT, { applicationId: APP });
+    expect(classes.every((c) => c.score === null)).toBe(true);
+    // Le stock de la langue n'est pas lu non plus : `b` n'est ni à sec ni suspendu.
+    expect(classes.find((c) => c.label_id === "b")).toMatchObject({ aSec: false, suspendu: false });
+    expect(lireReglagesChoixLabel({ decroissance_langue: 0.5 }).decroissanceLangue).toBe(0.5);
+    expect(lireReglagesChoixLabel({ decroissance_langue: 3 }).decroissanceLangue).toBe(1);
+    expect(lireReglagesChoixLabel({}).decroissanceLangue).toBe(1);
+  });
+
+  it("chaque compte déjà dans la langue divise le score : un label à ×2 n'a qu'un compte d'avance", () => {
+    const fort = { label_id: "fort", perf_label: 20, stock_langue: 5000 };
+    const moyen = { label_id: "moyen", perf_label: 1, stock_langue: 5000 };
+    expect(ordre([stat(fort), stat(moyen)])[0]).toBe("fort");
+    // Un compte d'avance : égalité de score, le moins présent dans le pays passe.
+    expect(ordre([stat({ ...fort, comptes_langue: 1, comptes_pays: 1 }), stat(moyen)])[0]).toBe("moyen");
+    // Deux comptes d'avance : il attend.
+    expect(ordre([stat({ ...fort, comptes_langue: 3 }), stat({ ...moyen, comptes_langue: 1 })])[0]).toBe("moyen");
+    // Même à 30 comptes de part et d'autre, l'écart d'un seul compte se lit encore.
+    expect(ordre([stat({ ...moyen, label_id: "x", comptes_langue: 31 }), stat({ ...moyen, comptes_langue: 30 })])[0]).toBe("moyen");
+  });
+
+  it("déroulé sur 40 comptes, aucun label ne s'empile : au plus un compte d'écart à performance égale", () => {
+    const comptes: Record<string, number> = { a: 0, b: 0, c: 0, d: 0, fort: 0 };
+    for (let i = 0; i < 40; i += 1) {
+      const stats = Object.entries(comptes).map(([id, n]) =>
+        stat({ label_id: id, perf_label: id === "fort" ? 20 : 1, comptes_langue: n, comptes_pays: n, stock_langue: 5000 }),
+      );
+      comptes[ordre(stats)[0]] += 1;
+    }
+    expect(comptes.fort).toBeLessThanOrEqual(comptes.a + 2);
+    expect(Math.max(comptes.a, comptes.b, comptes.c, comptes.d) - Math.min(comptes.a, comptes.b, comptes.c, comptes.d)).toBeLessThanOrEqual(1);
+  });
+
+  it("le stock est celui de la langue : un petit stock passe derrière, la réserve de flotte ne compte plus", () => {
+    // 173 contenus neufs et déjà 10 comptes : 7,9 jours sur 30 visés.
+    const petit = stat({ label_id: "petit", stock_langue: 173, comptes_langue: 2, passages_restants: 100000 });
+    const gros = stat({ label_id: "gros", stock_langue: 1745, comptes_langue: 2, passages_restants: 1 });
+    const classes = classerLabels([petit, gros], r, { applicationId: APP });
+    expect(classes[0].label_id).toBe("gros");
+    // `gros` serait « à sec » sur la réserve de flotte (1 passage) : il ne l'est pas dans la langue.
+    expect(classes[0]).toMatchObject({ aSec: false, suspendu: false });
+    expect(classes[0].jours).toBeCloseTo(1745 / (3 * 2));
+  });
+
+  it("à sec et réserve basse se lisent dans la langue", () => {
+    const vide = stat({ label_id: "vide", stock_langue: 1, perf_label: 20 });
+    const bas = stat({ label_id: "bas", stock_langue: 12, comptes_langue: 1, perf_label: 20 });
+    const plein = stat({ label_id: "plein", stock_langue: 900, comptes_langue: 5 });
+    const classes = classerLabels([vide, bas, plein], r, { applicationId: APP });
+    expect(classes.map((c) => c.label_id)).toEqual(["plein", "bas", "vide"]);
+    expect(classes.find((c) => c.label_id === "vide")?.aSec).toBe(true);
+    expect(classes.find((c) => c.label_id === "bas")?.suspendu).toBe(true);
+  });
+
+  it("sans chiffre pour la langue : la réserve de flotte, comme avant", () => {
+    const s = stat({ label_id: "a", passages_restants: 24, demande_jour: 10 });
+    const [c] = classerLabels([s], r, { applicationId: APP });
+    expect(c.jours).toBe(joursApresCompte(s, r));
+    expect(c.score).not.toBeNull();
+  });
+
+  it("un label 100 % pod n'est pas jugé sur le stock de la langue", () => {
+    const pod = stat({ label_id: "pod", pod_seul: true, livre_langue: true, niveau_pod: 0, stock_langue: 0, comptes_total: 9 });
+    const [c] = classerLabels([pod], r, { applicationId: APP });
+    expect(c.score).toBeCloseTo(1);
   });
 });

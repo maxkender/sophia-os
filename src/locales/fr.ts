@@ -8308,6 +8308,7 @@ export const fr = {
       rPartMax: "Part maximale d'un label",
       rRafale: "Anti-rafale (derniers comptes)",
       rContenusParCompteLangue: "Contenus valides par compte dans une langue (minimum)",
+      rDecroissanceLangue: "Équilibre par langue : score × ce chiffre par compte déjà dans la langue (1 = ancienne règle)",
       rRelabels: "Comptes déplacés au plus par nuit",
       rPartMaxPays: "Part max d'un label dans un pays",
       rTestPodComptes: "Comptes de test d'un label 100 % podz",

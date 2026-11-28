@@ -254,6 +254,7 @@ export async function statsChoixLabel(
   const stats = ((data ?? []) as Record<string, unknown>[]).map(normaliserStatLabel);
   const places = await placesPodzLangue(supabase, args.langue);
   const contenus = await contenusValidesLabels(supabase, args.labels, args.application);
+  const stocks = await stockLangueLabels(supabase, args.labels, args.application, args.langue);
   return stats.map((s) => ({
     ...s,
     ...(placeOuverte(places.get(s.label_id)) ? { langue_ouverte: true } : {}),
@@ -261,6 +262,7 @@ export async function statsChoixLabel(
       ? { palier_podz: places.get(s.label_id)!.palier, cible_langue: places.get(s.label_id)!.cible }
       : {}),
     ...(contenus.has(s.label_id) ? { contenus_valides: contenus.get(s.label_id) } : {}),
+    ...(stocks.has(s.label_id) ? { stock_langue: stocks.get(s.label_id) } : {}),
   }));
 }
 
@@ -294,6 +296,42 @@ export async function contenusValidesLabels(
     return out;
   } catch (e) {
     console.warn(`[choix label] contenus_valides_labels : ${e instanceof Error ? e.message : String(e)}`);
+    return new Map();
+  }
+}
+
+/**
+ * Le stock de chaque label DANS la langue du compte (0877, `stock_langue_labels`) :
+ * ses contenus valides jamais postés dans cette langue. Lu par l'équilibre par
+ * langue (`joursReserve`). Ne lève jamais : sans langue, sans réponse (fonction
+ * pas encore en base, panne) ou pour un label sans ligne, aucun chiffre, et le
+ * moteur garde la réserve de flotte.
+ */
+export async function stockLangueLabels(
+  supabase: Supabase,
+  labels: string[],
+  application: string,
+  langue: string | null,
+): Promise<Map<string, number>> {
+  if (labels.length === 0 || !langue) return new Map();
+  try {
+    const { data, error } = await supabase.rpc("stock_langue_labels", {
+      p_labels: labels,
+      p_application: application,
+      p_langue: langue,
+    });
+    if (error) {
+      console.warn(`[choix label] stock_langue_labels : ${error.message}`);
+      return new Map();
+    }
+    const out = new Map<string, number>();
+    for (const l of (data ?? []) as Array<{ label_id: string; stock: number | string }>) {
+      const n = Number(l.stock);
+      if (Number.isFinite(n)) out.set(String(l.label_id), n);
+    }
+    return out;
+  } catch (e) {
+    console.warn(`[choix label] stock_langue_labels : ${e instanceof Error ? e.message : String(e)}`);
     return new Map();
   }
 }

@@ -8,19 +8,19 @@
 -- quand alpha_male en avait 1 745 jamais postés en serbe pour 7 comptes.
 --
 -- Le stock d'une langue, ce sont les contenus valides du label que
--- l'application peut servir et qui n'ont JAMAIS été postés dans cette langue
--- (`bleo_valeurs.n_post = 0` : aucun passage dans la fenêtre de fatigue de
--- BLEO, 60 jours). BLEO tient une ligne par contenu × langue, y compris pour
--- une langue où le label n'a encore aucun compte.
+-- l'application peut servir, MOINS ceux déjà postés dans cette langue
+-- (`bleo_valeurs.n_post > 0` : un passage dans la fenêtre de fatigue de BLEO,
+-- 60 jours). BLEO ne tient une ligne que pour les langues où le label a des
+-- comptes : sans ligne, rien n'a été posté, tout le stock est neuf.
 --
 -- Mêmes filtres que `contenus_valides_labels` (0867). Lue à part par
 -- `statsChoixLabel` (moteur) et par la page Répartition ; elle ne sert que si
--- le réglage `choix_labels.decroissance_langue` est posé
--- (`_shared/choix_label_equilibre.ts`). Un label sans aucune ligne BLEO dans la
--- langue n'a pas de ligne ici : « inconnu », le moteur garde la réserve de
--- flotte. Un label dont tout a déjà été posté rend 0.
+-- le réglage `choix_labels.decroissance_langue` est posé sous 1
+-- (`_shared/choix_label_equilibre.ts`). Chaque label demandé a sa ligne, 0
+-- compris.
 --
--- `p_langue` nul : toutes les langues (la page). Additive, rien d'autre ne change.
+-- `p_langue` nul : toutes les langues où l'on a des comptes (la page).
+-- Additive, rien d'autre ne change.
 
 create or replace function public.stock_langue_labels(
   p_labels uuid[],
@@ -37,34 +37,58 @@ as $function$
   ),
   cible as (
     select lower(nullif(trim(coalesce(p_langue, '')), '')) as langue
+  ),
+  langues as (
+    select cible.langue from cible where cible.langue is not null
+    union
+    select distinct lower(co.langue)
+      from comptes co
+     cross join cible
+     where cible.langue is null
+       and co.langue is not null
+       and (co.is_active or co.created_at >= now() - interval '14 days')
+  ),
+  servis as materialized (
+    select x.label_id, c.id as contenu_id
+      from contenu_labels x
+      join contenus c on c.id = x.contenu_id
+      cross join app
+     where x.label_id = any(p_labels)
+       and c.statut = 'valide'
+       and c.import_statut = 'done'
+       and not coalesce(c.ugc_compatible, false)
+       and (
+         (app.id = '00000000-0000-4000-8000-000000000001'::uuid
+          and not exists (select 1 from contenu_pertinences cp
+                           where cp.contenu_id = c.id and cp.application_id = app.id and cp.eligible = false))
+         or
+         (app.id <> '00000000-0000-4000-8000-000000000001'::uuid
+          and exists (select 1 from contenu_pertinences cp
+                       where cp.contenu_id = c.id and cp.application_id = app.id and cp.eligible))
+       )
+  ),
+  valides as (
+    select s.label_id, count(distinct s.contenu_id) as n from servis s group by s.label_id
+  ),
+  postes as (
+    select s.label_id, lower(v.langue) as langue, count(distinct s.contenu_id) as n
+      from servis s
+      join bleo_valeurs v on v.contenu_id = s.contenu_id
+     where v.n_post > 0
+       and lower(v.langue) in (select lg.langue from langues lg)
+     group by s.label_id, lower(v.langue)
   )
-  select x.label_id,
-         lower(v.langue) as langue,
-         (count(distinct c.id) filter (where v.n_post = 0))::integer as stock
-    from contenu_labels x
-    join contenus c on c.id = x.contenu_id
-    join bleo_valeurs v on v.contenu_id = c.id
-    cross join app
-    cross join cible
-   where x.label_id = any(p_labels)
-     and (cible.langue is null or lower(v.langue) = cible.langue)
-     and c.statut = 'valide'
-     and c.import_statut = 'done'
-     and not coalesce(c.ugc_compatible, false)
-     and (
-       (app.id = '00000000-0000-4000-8000-000000000001'::uuid
-        and not exists (select 1 from contenu_pertinences cp
-                         where cp.contenu_id = c.id and cp.application_id = app.id and cp.eligible = false))
-       or
-       (app.id <> '00000000-0000-4000-8000-000000000001'::uuid
-        and exists (select 1 from contenu_pertinences cp
-                     where cp.contenu_id = c.id and cp.application_id = app.id and cp.eligible))
-     )
-   group by x.label_id, lower(v.langue);
+  select l.label_id,
+         lg.langue,
+         greatest(coalesce(va.n, 0) - coalesce(po.n, 0), 0)::integer as stock
+    from (select distinct unnest(p_labels) as label_id) l
+    cross join langues lg
+    left join valides va on va.label_id = l.label_id
+    left join postes po on po.label_id = l.label_id and po.langue = lg.langue;
 $function$;
 
 comment on function public.stock_langue_labels(uuid[], uuid, text) is
-  'Équilibre par langue (0877) : contenus valides du label, servables par l''application, jamais postés dans la langue (bleo_valeurs.n_post = 0). p_langue nul = toutes les langues.';
+  'Équilibre par langue (0877) : contenus valides du label, servables par l''application, moins ceux déjà postés dans la langue (bleo_valeurs.n_post > 0). p_langue nul = toutes les langues où l''on a des comptes.';
 
 revoke all on function public.stock_langue_labels(uuid[], uuid, text) from public, anon;
 grant execute on function public.stock_langue_labels(uuid[], uuid, text) to authenticated, service_role;

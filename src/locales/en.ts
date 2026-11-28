@@ -8317,7 +8317,7 @@ export const en = {
       etapeAppTitre: "Otherwise: the app",
       etapeAppRegle: "The one furthest behind its target in the account's market.",
       etapeLabelTitre: "Then: the label",
-      etapeLabelRegle: "Never a label that already holds more than half of the country. Then the one furthest behind in the account's language and country. Never a closed label, never one out of content. A 100% pod label is first tested on a few accounts, then fills language by language.",
+      etapeLabelRegle: "The highest score: its performance × its stock in the account's language, reduced for each account it already has in that language (\"Balance per language\" setting). Never a closed label, one out of content in the language, or one that already holds more than half of the country. A 100% pod label only takes an account on the places of its tier.",
       cible: "Target",
       reel: "Actual",
       cibleDe: "Target for {{app}}",

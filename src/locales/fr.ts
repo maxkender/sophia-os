@@ -8329,7 +8329,7 @@ export const fr = {
       etapeAppTitre: "Sinon : l'appli",
       etapeAppRegle: "Celle qui est la plus en retard sur sa cible dans le marché du compte.",
       etapeLabelTitre: "Puis : le label",
-      etapeLabelRegle: "Jamais un label qui tient déjà plus de la moitié du pays. Puis le plus en retard dans la langue et le pays du compte. Jamais un label fermé, jamais un label à sec. Un label 100 % podz est d'abord testé sur quelques comptes, puis se remplit langue par langue.",
+      etapeLabelRegle: "Le plus haut score : sa performance × son stock dans la langue du compte, réduit à chaque compte qu'il a déjà dans cette langue (réglage « Équilibre par langue »). Jamais un label fermé, à sec dans la langue, ou qui tient déjà plus de la moitié du pays. Un label 100 % podz ne prend un compte que sur les places de son palier.",
       cible: "Cible",
       reel: "Réel",
       cibleDe: "Cible de {{app}}",

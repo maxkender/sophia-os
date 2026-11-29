@@ -1,0 +1,48 @@
+{
+ "source_id": "am-o424",
+ "type_bleo": "full_test",
+ "titre": "Rules for moving to a new neighborhood #men #moving #neighbors #community #respect",
+ "musique_titre": "boohoo",
+ "musique_url": "https://www.tiktok.com/music/boohoo-7228135360868649774",
+ "inspirations": [],
+ "notes": "cta B. CTA : A = conseil « use a micro-learning app like the Sophia app », dernier item ; B = 1re personne, dernier item ; C = un item parmi d'autres au milieu, « on the Sophia app ». BLEO, 29/11. Full test du jour (3 sur 8, jauge : 8 sur 27). Accroche jamais faite chez nous : aucun « new neighborhood » dans donnees/label.json. reference_url : post source de am-o010, vérifiées en 200. Toute la banque, sans tri de fond (Adrien, 17/11) ; images neuves (aucune déjà livrée par le podz, aucune partagée avec un autre post du jour) ; slide Sophia sans personne. ",
+ "slides": [
+  {
+   "position": 1,
+   "media_id": "6d6ea2f7",
+   "texte_overlay": "Rules for moving to a new\nneighborhood",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7689579601852468487/1.jpg"
+  },
+  {
+   "position": 2,
+   "media_id": "146abe4c",
+   "texte_overlay": "1. Knock and introduce yourself",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7689579601852468487/3.jpg"
+  },
+  {
+   "position": 3,
+   "media_id": "6e6e310c",
+   "texte_overlay": "2. Find your coffee spot",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7689579601852468487/4.jpg"
+  },
+  {
+   "position": 4,
+   "media_id": "bd154fb6",
+   "texte_overlay": "3. Walk every street once",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7689579601852468487/5.jpg"
+  },
+  {
+   "position": 5,
+   "media_id": "7ed5898f",
+   "texte_overlay": "4. Show up to one local event",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7689579601852468487/6.jpg"
+  },
+  {
+   "position": 6,
+   "media_id": "19689548",
+   "texte_overlay": "5. Learn the area's history\n\nEvery street has a story.",
+   "texte_sophia": "5. Learn the area's history\n\nI read up on the Sophia app.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7689579601852468487/7.jpg"
+  }
+ ]
+}

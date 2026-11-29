@@ -487,6 +487,11 @@ Deno.test("calyra : les compteurs de calories sont reconnus", () => {
     "snapcalorie",
     "bitepal",
     "carb manager",
+    "i personally use \"Buffro\" app",
+    "just tell buffro app your goal",
+    "(uso l'app Ora-Calorie per tutto)",
+    "io uso l'app ora-calories",
+    "app : ora calorie",
     "the vent now app",
   ]) {
     assertEquals(citeConcurrent(texte, CALYRA), true, texte);

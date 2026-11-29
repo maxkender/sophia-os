@@ -5,7 +5,7 @@
     "en": "nature topics that will make u love this planet",
     "sv": "naturämnen som får dig att älska den här planeten",
     "de": "naturthemen, wegen denen du unseren planeten lieben wirst",
-    "fr": "sujets sur la nature qui vont te faire aimer cette planète",
+    "fr": "sujets sur la nature qui te feront aimer cette planète",
     "ro": "teme despre natură care te fac să iubești planeta asta",
     "it": "argomenti di natura che ti faranno amare questo pianeta",
     "hu": "a természet témái, amiktől beleszeretsz ebbe a bolygóba",
@@ -59,7 +59,7 @@
         "titre": "naturthemen, wegen\ndenen du unseren\nplaneten lieben wirst"
       },
       "fr": {
-        "titre": "sujets sur la nature\nqui vont te faire\naimer cette planète"
+        "titre": "sujets sur la nature\nqui te feront aimer\ncette planète"
       },
       "ro": {
         "titre": "teme despre natură\ncare te fac să iubești\nplaneta asta"
@@ -485,8 +485,8 @@
       "fr": {
         "titre": "ce que je fais d'abord",
         "paragraphes": [
-          "je fais pas toutes ces recherches de zéro. chaque soir je fais une courte leçon sur Sophia: histoire, philosophie, sciences, géopolitique, littérature, économie.",
-          "elles sont écrites par de vrais profs, avec un petit quiz après. celles de sciences m'ont fait remarquer tout ce qui se passe derrière ma fenêtre."
+          "Sophia me donne une leçon par jour, écrite par de vrais profs, avec un petit quiz après. histoire, philosophie, sciences, géopolitique, littérature, économie.",
+          "10 minutes, et celles de sciences m'ont fait remarquer tout ce qui se passe derrière ma fenêtre."
         ]
       },
       "ro": {
@@ -795,8 +795,8 @@
         "gras": "ODER.. bleib drin und häng am handy."
       },
       "fr": {
-        "texte": "enregistre ça et choisis un sujet. ensuite, sors dix minutes et cherche-le autour de toi.",
-        "gras": "OU.. reste à l'intérieur sur ton tel."
+        "texte": "enregistre ça, puis choisis un sujet. ensuite, sors dix minutes et cherche-le autour de toi.",
+        "gras": "OU.. reste à l'intérieur, sur ton téléphone."
       },
       "ro": {
         "texte": "salvează asta și alege un subiect. apoi ieși afară zece minute și caută-l.",

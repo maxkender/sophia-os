@@ -5,7 +5,7 @@
     "en": "topics that make history class finally make sense",
     "sv": "ämnen som gör att historielektionerna äntligen går ihop",
     "de": "themen, mit denen geschichtsunterricht endlich sinn ergibt",
-    "fr": "sujets qui donnent enfin du sens aux cours d'histoire",
+    "fr": "sujets qui donneront enfin du sens à tes cours d'histoire",
     "ro": "subiecte după care ora de istorie are în sfârșit sens",
     "it": "argomenti che fanno finalmente capire la storia a scuola",
     "hu": "témák, amiktől a töri végre értelmet nyer",
@@ -58,7 +58,7 @@
         "titre": "themen, mit denen\ngeschichtsunterricht\nendlich sinn ergibt"
       },
       "fr": {
-        "titre": "sujets qui donnent\nenfin du sens aux\ncours d'histoire"
+        "titre": "sujets qui donneront\nenfin du sens à tes\ncours d'histoire"
       },
       "ro": {
         "titre": "subiecte după care\nora de istorie are\nîn sfârșit sens"
@@ -842,8 +842,8 @@
         "gras": "ODER.. lern weiter nur jahreszahlen auswendig."
       },
       "fr": {
-        "texte": "enregistre ça avant ton prochain cours d'histoire. choisis une époque, lis dessus pendant 20 minutes, et regarde à quel point le cours suivant a plus de sens.",
-        "gras": "OU.. continue d'apprendre des dates par cœur."
+        "texte": "enregistre ça avant le prochain cours d'histoire. choisis une époque, lis dessus pendant 20 minutes, et regarde comme le cours d'après devient plus clair.",
+        "gras": "OU.. continue à apprendre des dates par cœur."
       },
       "ro": {
         "texte": "salvează asta înainte de următoarea oră de istorie. alege o epocă, citește despre ea 20 de minute și vezi cu cât are mai mult sens următoarea lecție.",

@@ -19,7 +19,9 @@
   "cs": "5 nejlepších dovedností, které se naučit po dvacítce",
   "nl": "5 beste skills om te leren in je twintiger jaren",
   "fi": "5 parasta taitoa opittavaksi 20-vuotiaana",
-  "no": "5 beste ferdigheter å lære i 20-årene"
+  "no": "5 beste ferdigheter å lære i 20-årene",
+  "et": "5 parimat oskust, mida õppida 20. eluaastates",
+  "lt": "5 geriausi įgūdžiai, kurių verta išmokti per 20-uosius"
  },
  "legendes": {
   "en": "5 Best Skills To Learn In Your 20s #skills #learnontiktok #selfmastery",
@@ -35,13 +37,15 @@
   "cs": "5 nejlepších dovedností, které se naučit po dvacítce #dovednosti #seberozvoj #vzdělávání",
   "nl": "5 beste skills om te leren in je twintiger jaren #skills #zelfontwikkeling #leren",
   "fi": "5 parasta taitoa opittavaksi 20-vuotiaana #taidot #itsensäkehittäminen #oppiminen",
-  "no": "5 beste ferdigheter å lære i 20-årene #ferdigheter #selvutvikling #læring"
+  "no": "5 beste ferdigheter å lære i 20-årene #ferdigheter #selvutvikling #læring",
+  "et": "5 parimat oskust, mida õppida 20. eluaastates #oskused #eneseareng #õppimine",
+  "lt": "5 geriausi įgūdžiai, kurių verta išmokti per 20-uosius #įgūdžiai #saviugda #mokymasis"
  },
  "musique": {
   "titre": "original sound",
   "url": "https://www.tiktok.com/music/original-sound-7676628417169197855"
  },
- "notes": "cta C. Accroche du manifeste, nos étapes (course, échecs, skate), Sophia à l'étape 3. Aucune étape commune avec fa-036. Six langues (en, de, pt du Portugal, pt-BR, it, es-419), vidéos natives par langue, miniatures vérifiées (pas de visage tiers). 29/11 : ajouté en fr, es, pl, tr, cs et nl. 29/11 (bis) : ajouté en fi et no ; faute de vidéo norvégienne de skateboard, le skate devient le patin à glace en no.",
+ "notes": "cta C. Accroche du manifeste, nos étapes (course, échecs, skate), Sophia à l'étape 3. Aucune étape commune avec fa-036. Six langues (en, de, pt du Portugal, pt-BR, it, es-419), vidéos natives par langue, miniatures vérifiées (pas de visage tiers). 29/11 : ajouté en fr, es, pl, tr, cs et nl. 29/11 (bis) : ajouté en fi et no ; faute de vidéo norvégienne de skateboard, le skate devient le patin à glace en no. 29/11 : ajouté en et et lt ; faute de vidéo native, le skate devient le patin à glace en et.",
  "slides": [
   {
    "type": "couverture",
@@ -283,6 +287,40 @@
       }
      ]
     ]
+   },
+   "et": {
+    "lignes": [
+     [
+      {
+       "t": "5 PARIMAT OSKUST",
+       "bronze": true
+      }
+     ],
+     "MIDA ÕPPIDA",
+     [
+      {
+       "t": "20. ELUAASTATES",
+       "bronze": true
+      }
+     ]
+    ]
+   },
+   "lt": {
+    "lignes": [
+     [
+      {
+       "t": "5 GERIAUSI ĮGŪDŽIAI",
+       "bronze": true
+      }
+     ],
+     "KURIŲ VERTA IŠMOKTI",
+     [
+      {
+       "t": "PER 20-UOSIUS",
+       "bronze": true
+      }
+     ]
+    ]
    }
   },
   {
@@ -495,6 +533,36 @@
      "date": "for 7 år siden",
      "duree": "2:28",
      "avatar": "https://yt3.ggpht.com/ytc/AIdro_mEiiUyqLtHkajcvDXJ8o0PDPC4448BRxtMNU6wAhBYjYo=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "et": {
+    "titre": [
+     "HAKKA",
+     "JOOKSMA"
+    ],
+    "video": {
+     "id": "EHH9-WHEDX8",
+     "titre": "Tiidrek Nurme jooksutunnid - Kuidas alustada jooksmisega 1. osa",
+     "chaine": "SEB Eesti",
+     "vues": "5,5 tuh vaatamist",
+     "date": "16 aasta eest",
+     "duree": "3:33",
+     "avatar": "https://yt3.ggpht.com/seNnG_INNo5NLQL4f9Ga5-QYYP34Fl9LJLbTfQ8bFtuZZ-BXc2fmanhJb0Hxlg9nF9mjB2Wbuw=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "lt": {
+    "titre": [
+     "PRADĖK",
+     "BĖGIOTI"
+    ],
+    "video": {
+     "id": "87VUEAJuvIA",
+     "titre": "Bėgimo mokyklėlė #1 Kaip pradėti bėgti?",
+     "chaine": "love streams running",
+     "vues": "19 tūkst. peržiūrų",
+     "date": "prieš 5 metus",
+     "duree": "16:43",
+     "avatar": "https://yt3.ggpht.com/dO-p3rbctho1wQZFLBJ4rWhjckpWEmRTT0OWRfnDscG9KMH5L_L8njnv1HReioPNE1YHFTgSVWo=s176-c-k-c0x00ffffff-no-rj"
     }
    }
   },
@@ -709,6 +777,36 @@
      "duree": "8:24",
      "avatar": "https://yt3.ggpht.com/ytc/AIdro_lxA6rlqHJJgrSKBZqOI3keARBM7EM_Cx-wYI5mpXw9Mg=s176-c-k-c0x00ffffff-no-rj"
     }
+   },
+   "et": {
+    "titre": [
+     "MÄNGI",
+     "MALET"
+    ],
+    "video": {
+     "id": "K0xpelIi_nU",
+     "titre": "Terevisiooni malekool 1",
+     "chaine": "Eesti Rahvusringhääling",
+     "vues": "6,7 tuh vaatamist",
+     "date": "10 aasta eest",
+     "duree": "10:00",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_mF85r8dMMJ3s8xAbus085FZ8pOOcuDjX2ZRZGf1zDquw=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "lt": {
+    "titre": [
+     "ŽAISK",
+     "ŠACHMATAIS"
+    ],
+    "video": {
+     "id": "D9hlC-QFVBE",
+     "titre": "Didmeistrio patarimai: centro svarba šachmatuose",
+     "chaine": "Lietuvos šachmatų mokykla",
+     "vues": "4,6 tūkst. peržiūrų",
+     "date": "prieš 6 metus",
+     "duree": "01:14:21",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_mb4EE68VOkHooF-XhHaTbt-Zqk6TxLY8jKQd3o3hWlGA=s176-c-k-c0x00ffffff-no-rj"
+    }
    }
   },
   {
@@ -893,6 +991,32 @@
      "texte": [
       "det jeg åpner",
       "i stedet for å scrolle."
+     ]
+    }
+   },
+   "et": {
+    "titre": [
+     "OLE IGA PÄEV",
+     "UUDISHIMULIK"
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "mida ma avan",
+      "kerimise asemel."
+     ]
+    }
+   },
+   "lt": {
+    "titre": [
+     "BŪK SMALSUS",
+     "KASDIEN"
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "ką atidarau",
+      "vietoj naršymo."
      ]
     }
    }
@@ -1107,6 +1231,36 @@
      "date": "for 8 år siden",
      "duree": "0:44",
      "avatar": "https://yt3.ggpht.com/ytc/AIdro_kpoOA1-66uyk8qcc6HoaRhc_csFuPTeVefoEYYlfkVui0=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "et": {
+    "titre": [
+     "ÕPI",
+     "UISUTAMA"
+    ],
+    "video": {
+     "id": "PQoCWv6cQp8",
+     "titre": "Uisuplats - soovitused algajatele",
+     "chaine": "iRestartee",
+     "vues": "1,7 tuh vaatamist",
+     "date": "14 aasta eest",
+     "duree": "1:50",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_mMahszO-klDewDuIMW0I_Dre-9mqxuAker4eDXczapTw=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "lt": {
+    "titre": [
+     "IŠMOK VAŽIUOTI",
+     "RIEDLENTE"
+    ],
+    "video": {
+     "id": "4j0zbZHh3iM",
+     "titre": "Kaip pradeti vaziuoti riedlente. Detalus SKATE pradziamokslis",
+     "chaine": "Deividas Karvelis",
+     "vues": "5,7 tūkst. peržiūrų",
+     "date": "prieš 5 metus",
+     "duree": "10:45",
+     "avatar": "https://yt3.ggpht.com/K-F2UQnpBy5ZXAUzs-TXw9QU2LugjjjCts2F8wxQSmXaCVJI5uBgEulOjNMNEbURcmGm2rPPSA=s176-c-k-c0x00ffffff-no-rj"
     }
    }
   }

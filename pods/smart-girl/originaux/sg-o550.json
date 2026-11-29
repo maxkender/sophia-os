@@ -1,0 +1,56 @@
+{
+ "source_id": "sg-o550",
+ "type_bleo": "full_test",
+ "titre": "the dark theories behind nursery rhymes #nurseryrhymes #history #folklore #smartgirl #didyouknow",
+ "musique_titre": "The Spins",
+ "musique_url": "https://www.tiktok.com/music/The-Spins-6858383319357229057",
+ "inspirations": [
+  "577cae13-0359-486e-ac83-6c2d0d347df6"
+ ],
+ "notes": "cta C. Full test 6/10 (la jauge en demande 10 sur 35) : accroche jamais faite chez nous (« nursery rhymes » absent des accroches du label et de nos originaux). Accroches écrites : « the dark theories behind nursery rhymes » (retenue : contraste enfance / histoire), « nursery rhymes explained » (écartée : sèche), « creepy kids songs » (écartée : moqueuse). Présentées comme des théories (non prouvées) : Ring a Ring o' Roses et la peste (largement contestée), Mary Mary Quite Contrary et Marie Iʳᵉ, Humpty Dumpty comme canon du siège de Colchester (1648), Baa Baa Black Sheep et la taxe sur la laine, Georgie Porgie et un courtisan de Jacques Iᵉʳ, London Bridge et ses nombreuses reconstructions (le pont a bien été reconstruit). Sophia à la fin comme rituel (cta C). CTA : cta A = dernier item, à la première personne ; cta B = au milieu du deck, sur un fait ou une histoire ; cta C = l'appli comme rituel à la place du scroll (« an app like Sophia »). Le texte de base ne cite jamais Sophia ; la version Sophia est dans texte_sophia.",
+ "slides": [
+  {
+   "position": 1,
+   "media_id": "11b8c61f",
+   "texte_overlay": "the dark theories behind\nnursery rhymes",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7669401402870877460/1.jpg"
+  },
+  {
+   "position": 2,
+   "media_id": "5999af82",
+   "texte_overlay": "ring a ring o' roses\n\nsaid to be about the plague.\nmost historians doubt it.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7669401402870877460/2.jpg"
+  },
+  {
+   "position": 3,
+   "media_id": "fd937008",
+   "texte_overlay": "mary, mary, quite contrary\n\nsome say it's about queen mary i.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7669401402870877460/3.jpg"
+  },
+  {
+   "position": 4,
+   "media_id": "83725a26",
+   "texte_overlay": "humpty dumpty\n\nmaybe a cannon that fell from\na wall in 1648.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7669401402870877460/4.jpg"
+  },
+  {
+   "position": 5,
+   "media_id": "d64751a0",
+   "texte_overlay": "baa baa black sheep\n\nperhaps a complaint about\na wool tax.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7669401402870877460/5.jpg"
+  },
+  {
+   "position": 6,
+   "media_id": "e89a4763",
+   "texte_overlay": "london bridge is falling down\n\nthe bridge really was rebuilt\nmany times.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7669401402870877460/6.jpg"
+  },
+  {
+   "position": 7,
+   "media_id": "78d05178",
+   "texte_overlay": "one strange story a day beats\nan hour of scrolling.",
+   "texte_sophia": "one strange story a day on an app like\nSophia beats an hour of scrolling.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7669401402870877460/7.jpg"
+  }
+ ]
+}

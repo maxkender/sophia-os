@@ -1,0 +1,56 @@
+{
+ "source_id": "sg-o554",
+ "type_bleo": "full_test",
+ "titre": "the strange history of our calendar #calendar #history #didyouknow #smartgirl #time",
+ "musique_titre": "original sound",
+ "musique_url": "https://www.tiktok.com/music/original-sound-7562980421013736214",
+ "inspirations": [
+  "577cae13-0359-486e-ac83-6c2d0d347df6"
+ ],
+ "notes": "cta B. Full test 10/10 (la jauge en demande 10 sur 35) : accroche jamais faite chez nous (« calendar » absent des accroches du label et de nos originaux). Accroches écrites : « the strange history of our calendar » (retenue : quotidien + surprise), « why february has 28 days » (écartée : trop étroite), « how time was measured » (écartée : proche des horloges). Faits vérifiés : 46 av. J.-C., l'« année de la confusion » de 445 jours sous César, juillet et août nommés d'après César et Auguste, septembre à décembre signifient 7e à 10e mois, en 1582 dix jours sautés (calendrier grégorien), la Grande-Bretagne saute 11 jours en 1752, années bissextiles. Sophia au milieu (cta B). CTA : cta A = dernier item, à la première personne ; cta B = au milieu du deck, sur un fait ou une histoire ; cta C = l'appli comme rituel à la place du scroll (« an app like Sophia »). Le texte de base ne cite jamais Sophia ; la version Sophia est dans texte_sophia.",
+ "slides": [
+  {
+   "position": 1,
+   "media_id": "933b36b7",
+   "texte_overlay": "the strange history of\nour calendar",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7669401402870877460/1.jpg"
+  },
+  {
+   "position": 2,
+   "media_id": "78526513",
+   "texte_overlay": "46 bc\n\nthe \"year of confusion\":\n445 days long.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7669401402870877460/2.jpg"
+  },
+  {
+   "position": 3,
+   "media_id": "0fa7ce00",
+   "texte_overlay": "july & august\n\nnamed after julius caesar\nand augustus.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7669401402870877460/3.jpg"
+  },
+  {
+   "position": 4,
+   "media_id": "ee8b137e",
+   "texte_overlay": "september means \"seventh\"\n\nthe year once started in march.",
+   "texte_sophia": "september means \"seventh\": the year once\nstarted in march. i learned it on an app like Sophia.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7669401402870877460/4.jpg"
+  },
+  {
+   "position": 5,
+   "media_id": "b839fecb",
+   "texte_overlay": "1582\n\nten days skipped overnight.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7669401402870877460/5.jpg"
+  },
+  {
+   "position": 6,
+   "media_id": "b5eb7741",
+   "texte_overlay": "1752\n\nbritain skips 11 days.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7669401402870877460/6.jpg"
+  },
+  {
+   "position": 7,
+   "media_id": "f05da031",
+   "texte_overlay": "save this",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7669401402870877460/7.jpg"
+  }
+ ]
+}

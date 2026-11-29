@@ -1,668 +1,842 @@
 {
- "id": "fa-023",
- "source": {
-  "url": "https://www.tiktok.com/@fathom0g/video/7680894744079142166",
-  "vues": 95000,
-  "accroche": "5 Rabbit Holes Worth Going Down"
- },
- "titre": {
-  "en": "5 Rabbit Holes Worth Going Down",
-  "de": "5 Rabbit Holes, die sich lohnen",
-  "pt": "5 temas para explorar a fundo",
-  "it": "5 argomenti in cui vale la pena perdersi",
-  "es-419": "5 temas en los que vale la pena perderse",
-  "fr": "5 sujets passionnants à creuser",
-  "es": "5 temas fascinantes para investigar"
- },
- "legendes": {
-  "en": "5 Rabbit Holes Worth Going Down #rabbithole #learnontiktok #curiosity",
-  "de": "5 Rabbit Holes, die sich lohnen #rabbithole #lernenmittiktok #wissen",
-  "pt": "5 temas para explorar a fundo #curiosidades #aprendernotiktok #conhecimento",
-  "it": "5 argomenti in cui vale la pena perdersi #imparacontiktok #curiosità #cultura",
-  "es-419": "5 temas en los que vale la pena perderse #aprendeentiktok #curiosidades #cultura",
-  "fr": "5 sujets passionnants à creuser #apprendresurtiktok #curiosité #culture",
-  "es": "5 temas fascinantes para investigar #aprendeentiktok #curiosidades #cultura"
- },
- "musique": {
-  "titre": "audio originale",
-  "url": "https://www.tiktok.com/music/audio-originale-7637183379980471062"
- },
- "notes": "Variante de fa-011. cta B. Sophia à l'étape 3 « A NEW RABBIT HOLE EVERY DAY ». Pas d'UnSwipe. Autres sujets (GPS, internet, avion, paradoxe de Fermi), autres vidéos. en, de et pt (Portugal).",
- "slides": [
-  {
-   "type": "couverture",
-   "statue": "assets/statues/hercule-lion.webp",
-   "en": {
-    "lignes": [
-     [
-      {
-       "t": "5 RABBIT HOLES",
-       "bronze": true
-      }
-     ],
-     "WORTH",
-     "GOING DOWN"
-    ]
-   },
-   "de": {
-    "lignes": [
-     [
-      {
-       "t": "5 RABBIT HOLES",
-       "bronze": true
-      }
-     ],
-     "DIE SICH",
-     "LOHNEN"
-    ]
-   },
-   "pt": {
-    "lignes": [
-     [
-      {
-       "t": "5 TEMAS",
-       "bronze": true
-      }
-     ],
-     "PARA EXPLORAR",
-     "A FUNDO"
-    ]
-   },
-   "it": {
-    "lignes": [
-     [
-      {
-       "t": "5 ARGOMENTI",
-       "bronze": true
-      }
-     ],
-     "IN CUI VALE LA PENA",
-     [
-      {
-       "t": "PERDERSI",
-       "bronze": true
-      }
-     ]
-    ]
-   },
-   "es-419": {
-    "lignes": [
-     [
-      {
-       "t": "5 TEMAS",
-       "bronze": true
-      }
-     ],
-     "EN LOS QUE VALE LA PENA",
-     [
-      {
-       "t": "PERDERSE",
-       "bronze": true
-      }
-     ]
-    ]
-   },
-   "fr": {
-    "lignes": [
-     [
-      {
-       "t": "5 SUJETS",
-       "bronze": true
-      }
-     ],
-     "PASSIONNANTS",
-     [
-      {
-       "t": "À CREUSER",
-       "bronze": true
-      }
-     ]
-    ]
-   },
-   "es": {
-    "lignes": [
-     [
-      {
-       "t": "5 TEMAS",
-       "bronze": true
-      }
-     ],
-     "FASCINANTES",
-     [
-      {
-       "t": "PARA INVESTIGAR",
-       "bronze": true
-      }
-     ]
-    ]
-   }
+  "id": "fa-023",
+  "source": {
+    "url": "https://www.tiktok.com/@fathom0g/video/7680894744079142166",
+    "vues": 95000,
+    "accroche": "5 Rabbit Holes Worth Going Down"
   },
-  {
-   "type": "etape",
-   "en": {
-    "titre": [
-     "HOW GPS",
-     "KNOWS WHERE YOU ARE"
-    ],
-    "video": {
-     "id": "IoRQiNFzT0k",
-     "titre": "How GPS Works",
-     "chaine": "Seeker",
-     "vues": "953K views",
-     "date": "13 years ago",
-     "duree": "3:46",
-     "avatar": "https://yt3.ggpht.com/ISrwFFrNnE6f33anVJpM3pKDA9CpPMAXLFW81j8oyTCtUdfdWAqVm8OmIslNDZ3rMNLIw5pp_0Y=s176-c-k-c0x00ffffff-no-rj"
-    }
-   },
-   "de": {
-    "titre": [
-     "WIE GPS",
-     "DICH FINDET"
-    ],
-    "video": {
-     "id": "9i789CqPLWM",
-     "titre": "Wie funktioniert GPS?",
-     "chaine": "Physik - simpleclub",
-     "vues": "120.288 Aufrufe",
-     "date": "vor 12 Jahren",
-     "duree": "3:37",
-     "avatar": "https://yt3.ggpht.com/MxwaLg6VCMgcO2tIDH23QJyTwAEbiDI7P416b4SNkgAqVZcR3PP6WhxsxXGj8LLeHCRA5FjT=s176-c-k-c0x00ffffff-no-rj"
-    }
-   },
-   "pt": {
-    "titre": [
-     "COMO O GPS SABE",
-     "ONDE ESTÁS"
-    ],
-    "video": {
-     "id": "nHaglY53Lak",
-     "titre": "Como o GPS Funciona?",
-     "chaine": "Ciência Todo Dia",
-     "vues": "211 mil visualizações",
-     "date": "há 4 anos",
-     "duree": "10:16",
-     "avatar": "https://yt3.ggpht.com/ytc/AIdro_lQoeh3pIl35H0tiDQ6fG3YeSrn2hWxKKCIxN11NQvnDdg=s176-c-k-c0x00ffffff-no-rj"
-    }
-   },
-   "it": {
-    "titre": [
-     "COME FA IL GPS",
-     "A SAPERE DOVE SEI"
-    ],
-    "video": {
-     "id": "ac5iJvjd2pI",
-     "titre": "Sai come funziona il GPS? FIGO! NON LO SAPEVO!",
-     "chaine": "Geopop",
-     "vues": "366K visualizzazioni",
-     "date": "5 anni fa",
-     "duree": "6:45",
-     "avatar": "https://yt3.ggpht.com/oE0UEzTJ3tQwypwVB-CLljtel5wErzFm07vlAg4BqUlOdK3sHA7Pt4tRyIBb3Ene0x5NCpmInK4=s176-c-k-c0x00ffffff-no-rj"
-    }
-   },
-   "es-419": {
-    "titre": [
-     "CÓMO SABE EL GPS",
-     "DÓNDE ESTÁS"
-    ],
-    "video": {
-     "id": "8tL-UBNsCv8",
-     "titre": "¿Cómo funciona el GPS?",
-     "chaine": "Date un Voltio",
-     "vues": "308 k vistas",
-     "date": "hace 11 años",
-     "duree": "3:43",
-     "avatar": "https://yt3.ggpht.com/ytc/AIdro_m0mAcph2hZad92o2lXZfwXrset3K475jUgTmOFywWQDw=s176-c-k-c0x00ffffff-no-rj"
-    }
-   },
-   "fr": {
-    "titre": [
-     "COMMENT LE GPS",
-     "SAIT OÙ TU ES"
-    ],
-    "video": {
-     "id": "e79tSIpLiDk",
-     "titre": "#Galileo : fonctionnement du GPS européen",
-     "chaine": "CNES",
-     "vues": "423 k vues",
-     "date": "il y a 9 ans",
-     "duree": "3:34",
-     "avatar": "https://yt3.ggpht.com/B8IPo7_rF0cC2ozIFdtR4ukYl6PrurPb8K-DKdGIFTLa2zVou9dheg-dSNZTthgzbjU7UsNG=s176-c-k-c0x00ffffff-no-rj"
-    }
-   },
-   "es": {
-    "titre": [
-     "CÓMO SABE EL GPS",
-     "DÓNDE ESTÁS"
-    ],
-    "video": {
-     "id": "8tL-UBNsCv8",
-     "titre": "¿Cómo funciona el GPS?",
-     "chaine": "Date un Voltio",
-     "vues": "308 K visualizaciones",
-     "date": "hace 11 años",
-     "duree": "3:43",
-     "avatar": "https://yt3.ggpht.com/ytc/AIdro_m0mAcph2hZad92o2lXZfwXrset3K475jUgTmOFywWQDw=s176-c-k-c0x00ffffff-no-rj"
-    }
-   }
+  "titre": {
+    "en": "5 Rabbit Holes Worth Going Down",
+    "de": "5 Rabbit Holes, die sich lohnen",
+    "pt": "5 temas para explorar a fundo",
+    "it": "5 argomenti in cui vale la pena perdersi",
+    "es-419": "5 temas en los que vale la pena perderse",
+    "fr": "5 sujets passionnants à creuser",
+    "es": "5 temas fascinantes para investigar",
+    "fi": "5 kaninkoloa, joihin kannattaa pudota",
+    "no": "5 kaninhull verdt å falle ned i"
   },
-  {
-   "type": "etape",
-   "en": {
-    "titre": [
-     "HOW THE INTERNET",
-     "ACTUALLY WORKS"
-    ],
-    "video": {
-     "id": "x3c1ih2NJEg",
-     "titre": "How does the INTERNET work? | ICT #2",
-     "chaine": "Sabin Civil Engineering",
-     "vues": "9.5M views",
-     "date": "7 years ago",
-     "duree": "8:59",
-     "avatar": "https://yt3.ggpht.com/uI3J9rcN5QvBD5rPMj5SaDUp41PIvTergbOWIKam39L7xxpzBT99zqcMiLrJ0qXalORqg0hKjA=s176-c-k-c0x00ffffff-no-rj"
-    }
-   },
-   "de": {
-    "titre": [
-     "WIE DAS INTERNET",
-     "WIRKLICH FUNKTIONIERT"
-    ],
-    "video": {
-     "id": "l_aSMNjx_Fw",
-     "titre": "Wie funktioniert das Internet?",
-     "chaine": "JAES Company Deutsch",
-     "vues": "364.249 Aufrufe",
-     "date": "vor 7 Jahren",
-     "duree": "9:13",
-     "avatar": "https://yt3.ggpht.com/rXOzP6c9z0QzZhww0uC4bFqirmDCYYEA-NE4fqL9uoZ0kiNgnRuzgyO40q7sywiKWt62dMPW=s176-c-k-c0x00ffffff-no-rj"
-    }
-   },
-   "pt": {
-    "titre": [
-     "COMO A INTERNET",
-     "FUNCIONA MESMO"
-    ],
-    "video": {
-     "id": "PaOOO2VdBoc",
-     "titre": "Como funciona a INTERNET",
-     "chaine": "Refatorando",
-     "vues": "70 mil visualizações",
-     "date": "há 4 anos",
-     "duree": "8:47",
-     "avatar": "https://yt3.ggpht.com/LgI0iE_H7BWOuEXhrgIIdyCVSrd2bmdRC3v7JmVYo6Zluq9DxZM4ikt8lBuvukTskOwyvOFO=s176-c-k-c0x00ffffff-no-rj"
-    }
-   },
-   "it": {
-    "titre": [
-     "COME FUNZIONA",
-     "DAVVERO INTERNET"
-    ],
-    "video": {
-     "id": "lomAwOTzv9Y",
-     "titre": "Come funziona INTERNET (1° PARTE) Data center - Indirizzo IP - Cavi a fibra ottica",
-     "chaine": "JAES Company",
-     "vues": "55K visualizzazioni",
-     "date": "6 anni fa",
-     "duree": "6:44",
-     "avatar": "https://yt3.ggpht.com/67Id9yLwCQHwNTZU6hoD1rXg1Andb0qqYOrnY795Y3XLf88WD3OmgW4nsqoDi5WjsEhq12sZ1A=s176-c-k-c0x00ffffff-no-rj"
-    }
-   },
-   "es-419": {
-    "titre": [
-     "CÓMO FUNCIONA",
-     "REALMENTE INTERNET"
-    ],
-    "video": {
-     "id": "rw41W8crZ_Y",
-     "titre": "¿Cómo funciona Internet?",
-     "chaine": "Sabin Ingeniería Civil",
-     "vues": "3.5 M de vistas",
-     "date": "hace 7 años",
-     "duree": "10:19",
-     "avatar": "https://yt3.ggpht.com/4d7aSrmvF-AQ6ObXR2CmPKD6Qy61_eiaaKm4C2pJvhNPrrVbJ0bRBE68uOfgcXcdOwt77meC_w=s176-c-k-c0x00ffffff-no-rj"
-    }
-   },
-   "fr": {
-    "titre": [
-     "COMMENT MARCHE",
-     "VRAIMENT INTERNET"
-    ],
-    "video": {
-     "id": "9UMvyfT4V_Y",
-     "titre": "Comment fonctionne Internet ?",
-     "chaine": "Sabin Génie Civil",
-     "vues": "1 M de vues",
-     "date": "il y a 7 ans",
-     "duree": "9:27",
-     "avatar": "https://yt3.ggpht.com/kCMUiWTFj4ix_0HZgVyakCF7c7TPs-E9n9XZ_FbhHKHsngs_cn8jh2bVx8RumTAncjxe06oVKQ=s176-c-k-c0x00ffffff-no-rj"
-    }
-   },
-   "es": {
-    "titre": [
-     "CÓMO FUNCIONA",
-     "REALMENTE INTERNET"
-    ],
-    "video": {
-     "id": "rw41W8crZ_Y",
-     "titre": "¿Cómo funciona Internet?",
-     "chaine": "Sabin Ingeniería Civil",
-     "vues": "3,5 M de visualizaciones",
-     "date": "hace 7 años",
-     "duree": "10:19",
-     "avatar": "https://yt3.ggpht.com/4d7aSrmvF-AQ6ObXR2CmPKD6Qy61_eiaaKm4C2pJvhNPrrVbJ0bRBE68uOfgcXcdOwt77meC_w=s176-c-k-c0x00ffffff-no-rj"
-    }
-   }
+  "legendes": {
+    "en": "5 Rabbit Holes Worth Going Down #rabbithole #learnontiktok #curiosity",
+    "de": "5 Rabbit Holes, die sich lohnen #rabbithole #lernenmittiktok #wissen",
+    "pt": "5 temas para explorar a fundo #curiosidades #aprendernotiktok #conhecimento",
+    "it": "5 argomenti in cui vale la pena perdersi #imparacontiktok #curiosità #cultura",
+    "es-419": "5 temas en los que vale la pena perderse #aprendeentiktok #curiosidades #cultura",
+    "fr": "5 sujets passionnants à creuser #apprendresurtiktok #curiosité #culture",
+    "es": "5 temas fascinantes para investigar #aprendeentiktok #curiosidades #cultura",
+    "fi": "5 kaninkoloa, joihin kannattaa pudota #tiede #itsensäkehittäminen #oppiminen",
+    "no": "5 kaninhull verdt å falle ned i #vitenskap #selvutvikling #læring"
   },
-  {
-   "type": "etape",
-   "app": "sophia",
-   "en": {
-    "titre": [
-     "A NEW RABBIT HOLE",
-     "EVERY DAY"
-    ],
-    "carte": {
-     "nom": "SOPHIA",
-     "texte": [
-      "5 minutes a day",
-      "to know a bit about everything."
-     ]
-    }
-   },
-   "de": {
-    "titre": [
-     "JEDEN TAG EIN",
-     "NEUES RABBIT HOLE"
-    ],
-    "carte": {
-     "nom": "SOPHIA",
-     "texte": [
-      "5 Minuten am Tag,",
-      "um von allem etwas zu wissen."
-     ]
-    }
-   },
-   "pt": {
-    "titre": [
-     "UM TEMA NOVO",
-     "TODOS OS DIAS"
-    ],
-    "carte": {
-     "nom": "SOPHIA",
-     "texte": [
-      "5 minutos por dia",
-      "para saber um pouco de tudo."
-     ]
-    }
-   },
-   "it": {
-    "titre": [
-     "UN ARGOMENTO NUOVO",
-     "OGNI GIORNO"
-    ],
-    "carte": {
-     "nom": "SOPHIA",
-     "texte": [
-      "5 minuti al giorno",
-      "per sapere un po' di tutto."
-     ]
-    }
-   },
-   "es-419": {
-    "titre": [
-     "UN TEMA NUEVO",
-     "CADA DÍA"
-    ],
-    "carte": {
-     "nom": "SOPHIA",
-     "texte": [
-      "5 minutos al día",
-      "para saber un poco de todo."
-     ]
-    }
-   },
-   "fr": {
-    "titre": [
-     "UN NOUVEAU SUJET",
-     "CHAQUE JOUR"
-    ],
-    "carte": {
-     "nom": "SOPHIA",
-     "texte": [
-      "5 minutes par jour",
-      "pour savoir un peu de tout."
-     ]
-    }
-   },
-   "es": {
-    "titre": [
-     "UN TEMA NUEVO",
-     "CADA DÍA"
-    ],
-    "carte": {
-     "nom": "SOPHIA",
-     "texte": [
-      "5 minutos al día",
-      "para saber un poco de todo."
-     ]
-    }
-   }
+  "musique": {
+    "titre": "audio originale",
+    "url": "https://www.tiktok.com/music/audio-originale-7637183379980471062"
   },
-  {
-   "type": "etape",
-   "en": {
-    "titre": [
-     "HOW PLANES",
-     "ACTUALLY FLY"
-    ],
-    "video": {
-     "id": "p4VHMsIuPmk",
-     "titre": "How do airplanes actually fly? - Raymond Adkins",
-     "chaine": "TED-Ed",
-     "vues": "2.5M views",
-     "date": "3 years ago",
-     "duree": "5:03",
-     "avatar": "https://yt3.ggpht.com/PKUi-Lc3VFjUfsIhjK3n-FJDNBf-XQLdg4G4bv4fPFF96D3MVnkbub9ePpLoWdmdFgl5I1Zd=s176-c-k-c0x00ffffff-no-rj"
+  "notes": "Variante de fa-011. cta B. Sophia à l'étape 3 « A NEW RABBIT HOLE EVERY DAY ». Pas d'UnSwipe. Autres sujets (GPS, internet, avion, paradoxe de Fermi), autres vidéos. en, de et pt (Portugal). 29/11 : ajouté en fi et no ; faute de vidéos natives en no, le GPS devient les aurores boréales, internet les trous noirs et le paradoxe de Fermi l’expédition Kon-Tiki",
+  "slides": [
+    {
+      "type": "couverture",
+      "statue": "assets/statues/hercule-lion.webp",
+      "en": {
+        "lignes": [
+          [
+            {
+              "t": "5 RABBIT HOLES",
+              "bronze": true
+            }
+          ],
+          "WORTH",
+          "GOING DOWN"
+        ]
+      },
+      "de": {
+        "lignes": [
+          [
+            {
+              "t": "5 RABBIT HOLES",
+              "bronze": true
+            }
+          ],
+          "DIE SICH",
+          "LOHNEN"
+        ]
+      },
+      "pt": {
+        "lignes": [
+          [
+            {
+              "t": "5 TEMAS",
+              "bronze": true
+            }
+          ],
+          "PARA EXPLORAR",
+          "A FUNDO"
+        ]
+      },
+      "it": {
+        "lignes": [
+          [
+            {
+              "t": "5 ARGOMENTI",
+              "bronze": true
+            }
+          ],
+          "IN CUI VALE LA PENA",
+          [
+            {
+              "t": "PERDERSI",
+              "bronze": true
+            }
+          ]
+        ]
+      },
+      "es-419": {
+        "lignes": [
+          [
+            {
+              "t": "5 TEMAS",
+              "bronze": true
+            }
+          ],
+          "EN LOS QUE VALE LA PENA",
+          [
+            {
+              "t": "PERDERSE",
+              "bronze": true
+            }
+          ]
+        ]
+      },
+      "fr": {
+        "lignes": [
+          [
+            {
+              "t": "5 SUJETS",
+              "bronze": true
+            }
+          ],
+          "PASSIONNANTS",
+          [
+            {
+              "t": "À CREUSER",
+              "bronze": true
+            }
+          ]
+        ]
+      },
+      "es": {
+        "lignes": [
+          [
+            {
+              "t": "5 TEMAS",
+              "bronze": true
+            }
+          ],
+          "FASCINANTES",
+          [
+            {
+              "t": "PARA INVESTIGAR",
+              "bronze": true
+            }
+          ]
+        ]
+      },
+      "fi": {
+        "lignes": [
+          [
+            {
+              "t": "5 KANINKOLOA",
+              "bronze": true
+            }
+          ],
+          "JOIHIN KANNATTAA",
+          "PUDOTA"
+        ]
+      },
+      "no": {
+        "lignes": [
+          [
+            {
+              "t": "5 KANINHULL",
+              "bronze": true
+            }
+          ],
+          "VERDT Å",
+          "FALLE NED I"
+        ]
+      }
+    },
+    {
+      "type": "etape",
+      "en": {
+        "titre": [
+          "HOW GPS",
+          "KNOWS WHERE YOU ARE"
+        ],
+        "video": {
+          "id": "IoRQiNFzT0k",
+          "titre": "How GPS Works",
+          "chaine": "Seeker",
+          "vues": "953K views",
+          "date": "13 years ago",
+          "duree": "3:46",
+          "avatar": "https://yt3.ggpht.com/ISrwFFrNnE6f33anVJpM3pKDA9CpPMAXLFW81j8oyTCtUdfdWAqVm8OmIslNDZ3rMNLIw5pp_0Y=s176-c-k-c0x00ffffff-no-rj"
+        }
+      },
+      "de": {
+        "titre": [
+          "WIE GPS",
+          "DICH FINDET"
+        ],
+        "video": {
+          "id": "9i789CqPLWM",
+          "titre": "Wie funktioniert GPS?",
+          "chaine": "Physik - simpleclub",
+          "vues": "120.288 Aufrufe",
+          "date": "vor 12 Jahren",
+          "duree": "3:37",
+          "avatar": "https://yt3.ggpht.com/MxwaLg6VCMgcO2tIDH23QJyTwAEbiDI7P416b4SNkgAqVZcR3PP6WhxsxXGj8LLeHCRA5FjT=s176-c-k-c0x00ffffff-no-rj"
+        }
+      },
+      "pt": {
+        "titre": [
+          "COMO O GPS SABE",
+          "ONDE ESTÁS"
+        ],
+        "video": {
+          "id": "nHaglY53Lak",
+          "titre": "Como o GPS Funciona?",
+          "chaine": "Ciência Todo Dia",
+          "vues": "211 mil visualizações",
+          "date": "há 4 anos",
+          "duree": "10:16",
+          "avatar": "https://yt3.ggpht.com/ytc/AIdro_lQoeh3pIl35H0tiDQ6fG3YeSrn2hWxKKCIxN11NQvnDdg=s176-c-k-c0x00ffffff-no-rj"
+        }
+      },
+      "it": {
+        "titre": [
+          "COME FA IL GPS",
+          "A SAPERE DOVE SEI"
+        ],
+        "video": {
+          "id": "ac5iJvjd2pI",
+          "titre": "Sai come funziona il GPS? FIGO! NON LO SAPEVO!",
+          "chaine": "Geopop",
+          "vues": "366K visualizzazioni",
+          "date": "5 anni fa",
+          "duree": "6:45",
+          "avatar": "https://yt3.ggpht.com/oE0UEzTJ3tQwypwVB-CLljtel5wErzFm07vlAg4BqUlOdK3sHA7Pt4tRyIBb3Ene0x5NCpmInK4=s176-c-k-c0x00ffffff-no-rj"
+        }
+      },
+      "es-419": {
+        "titre": [
+          "CÓMO SABE EL GPS",
+          "DÓNDE ESTÁS"
+        ],
+        "video": {
+          "id": "8tL-UBNsCv8",
+          "titre": "¿Cómo funciona el GPS?",
+          "chaine": "Date un Voltio",
+          "vues": "308 k vistas",
+          "date": "hace 11 años",
+          "duree": "3:43",
+          "avatar": "https://yt3.ggpht.com/ytc/AIdro_m0mAcph2hZad92o2lXZfwXrset3K475jUgTmOFywWQDw=s176-c-k-c0x00ffffff-no-rj"
+        }
+      },
+      "fr": {
+        "titre": [
+          "COMMENT LE GPS",
+          "SAIT OÙ TU ES"
+        ],
+        "video": {
+          "id": "e79tSIpLiDk",
+          "titre": "#Galileo : fonctionnement du GPS européen",
+          "chaine": "CNES",
+          "vues": "423 k vues",
+          "date": "il y a 9 ans",
+          "duree": "3:34",
+          "avatar": "https://yt3.ggpht.com/B8IPo7_rF0cC2ozIFdtR4ukYl6PrurPb8K-DKdGIFTLa2zVou9dheg-dSNZTthgzbjU7UsNG=s176-c-k-c0x00ffffff-no-rj"
+        }
+      },
+      "es": {
+        "titre": [
+          "CÓMO SABE EL GPS",
+          "DÓNDE ESTÁS"
+        ],
+        "video": {
+          "id": "8tL-UBNsCv8",
+          "titre": "¿Cómo funciona el GPS?",
+          "chaine": "Date un Voltio",
+          "vues": "308 K visualizaciones",
+          "date": "hace 11 años",
+          "duree": "3:43",
+          "avatar": "https://yt3.ggpht.com/ytc/AIdro_m0mAcph2hZad92o2lXZfwXrset3K475jUgTmOFywWQDw=s176-c-k-c0x00ffffff-no-rj"
+        }
+      },
+      "fi": {
+        "titre": [
+          "MITEN GPS",
+          "TIETÄÄ MISSÄ OLET"
+        ],
+        "video": {
+          "id": "kaoIYsj4D-s",
+          "titre": "Miksi puhelimesi tietää tarkasti missä olet?",
+          "chaine": "Opettajan mies",
+          "vues": "15 t. katselukertaa",
+          "date": "1 vuosi sitten",
+          "duree": "22.32",
+          "avatar": "https://yt3.ggpht.com/ytc/AIdro_mR96ZXo7aL86Vje7lTrtZrm9Fq79fwPmghV0oC8StCsQ=s176-c-k-c0x00ffffff-no-rj"
+        }
+      },
+      "no": {
+        "titre": [
+          "HVORDAN",
+          "NORDLYSET OPPSTÅR"
+        ],
+        "video": {
+          "id": "3Oy4Mr6c6-0",
+          "titre": "Slik oppstår nordlyset",
+          "chaine": "Nettavis Om Forskning",
+          "vues": "360k avspillinger",
+          "date": "for 15 år siden",
+          "duree": "4:45",
+          "avatar": "https://yt3.ggpht.com/ytc/AIdro_kuJyUBtiNjGaqtFqDD5gMlQYNPIZv5pHBGOXSdF51XMAc=s176-c-k-c0x00ffffff-no-rj"
+        }
+      }
+    },
+    {
+      "type": "etape",
+      "en": {
+        "titre": [
+          "HOW THE INTERNET",
+          "ACTUALLY WORKS"
+        ],
+        "video": {
+          "id": "x3c1ih2NJEg",
+          "titre": "How does the INTERNET work? | ICT #2",
+          "chaine": "Sabin Civil Engineering",
+          "vues": "9.5M views",
+          "date": "7 years ago",
+          "duree": "8:59",
+          "avatar": "https://yt3.ggpht.com/uI3J9rcN5QvBD5rPMj5SaDUp41PIvTergbOWIKam39L7xxpzBT99zqcMiLrJ0qXalORqg0hKjA=s176-c-k-c0x00ffffff-no-rj"
+        }
+      },
+      "de": {
+        "titre": [
+          "WIE DAS INTERNET",
+          "WIRKLICH FUNKTIONIERT"
+        ],
+        "video": {
+          "id": "l_aSMNjx_Fw",
+          "titre": "Wie funktioniert das Internet?",
+          "chaine": "JAES Company Deutsch",
+          "vues": "364.249 Aufrufe",
+          "date": "vor 7 Jahren",
+          "duree": "9:13",
+          "avatar": "https://yt3.ggpht.com/rXOzP6c9z0QzZhww0uC4bFqirmDCYYEA-NE4fqL9uoZ0kiNgnRuzgyO40q7sywiKWt62dMPW=s176-c-k-c0x00ffffff-no-rj"
+        }
+      },
+      "pt": {
+        "titre": [
+          "COMO A INTERNET",
+          "FUNCIONA MESMO"
+        ],
+        "video": {
+          "id": "PaOOO2VdBoc",
+          "titre": "Como funciona a INTERNET",
+          "chaine": "Refatorando",
+          "vues": "70 mil visualizações",
+          "date": "há 4 anos",
+          "duree": "8:47",
+          "avatar": "https://yt3.ggpht.com/LgI0iE_H7BWOuEXhrgIIdyCVSrd2bmdRC3v7JmVYo6Zluq9DxZM4ikt8lBuvukTskOwyvOFO=s176-c-k-c0x00ffffff-no-rj"
+        }
+      },
+      "it": {
+        "titre": [
+          "COME FUNZIONA",
+          "DAVVERO INTERNET"
+        ],
+        "video": {
+          "id": "lomAwOTzv9Y",
+          "titre": "Come funziona INTERNET (1° PARTE) Data center - Indirizzo IP - Cavi a fibra ottica",
+          "chaine": "JAES Company",
+          "vues": "55K visualizzazioni",
+          "date": "6 anni fa",
+          "duree": "6:44",
+          "avatar": "https://yt3.ggpht.com/67Id9yLwCQHwNTZU6hoD1rXg1Andb0qqYOrnY795Y3XLf88WD3OmgW4nsqoDi5WjsEhq12sZ1A=s176-c-k-c0x00ffffff-no-rj"
+        }
+      },
+      "es-419": {
+        "titre": [
+          "CÓMO FUNCIONA",
+          "REALMENTE INTERNET"
+        ],
+        "video": {
+          "id": "rw41W8crZ_Y",
+          "titre": "¿Cómo funciona Internet?",
+          "chaine": "Sabin Ingeniería Civil",
+          "vues": "3.5 M de vistas",
+          "date": "hace 7 años",
+          "duree": "10:19",
+          "avatar": "https://yt3.ggpht.com/4d7aSrmvF-AQ6ObXR2CmPKD6Qy61_eiaaKm4C2pJvhNPrrVbJ0bRBE68uOfgcXcdOwt77meC_w=s176-c-k-c0x00ffffff-no-rj"
+        }
+      },
+      "fr": {
+        "titre": [
+          "COMMENT MARCHE",
+          "VRAIMENT INTERNET"
+        ],
+        "video": {
+          "id": "9UMvyfT4V_Y",
+          "titre": "Comment fonctionne Internet ?",
+          "chaine": "Sabin Génie Civil",
+          "vues": "1 M de vues",
+          "date": "il y a 7 ans",
+          "duree": "9:27",
+          "avatar": "https://yt3.ggpht.com/kCMUiWTFj4ix_0HZgVyakCF7c7TPs-E9n9XZ_FbhHKHsngs_cn8jh2bVx8RumTAncjxe06oVKQ=s176-c-k-c0x00ffffff-no-rj"
+        }
+      },
+      "es": {
+        "titre": [
+          "CÓMO FUNCIONA",
+          "REALMENTE INTERNET"
+        ],
+        "video": {
+          "id": "rw41W8crZ_Y",
+          "titre": "¿Cómo funciona Internet?",
+          "chaine": "Sabin Ingeniería Civil",
+          "vues": "3,5 M de visualizaciones",
+          "date": "hace 7 años",
+          "duree": "10:19",
+          "avatar": "https://yt3.ggpht.com/4d7aSrmvF-AQ6ObXR2CmPKD6Qy61_eiaaKm4C2pJvhNPrrVbJ0bRBE68uOfgcXcdOwt77meC_w=s176-c-k-c0x00ffffff-no-rj"
+        }
+      },
+      "fi": {
+        "titre": [
+          "MITEN INTERNET",
+          "OIKEASTI TOIMII"
+        ],
+        "video": {
+          "id": "qG_VKOwjAF8",
+          "titre": "Miten Internet Toimii?",
+          "chaine": "Hakatemia",
+          "vues": "2 t. katselukertaa",
+          "date": "3 vuotta sitten",
+          "duree": "9.21",
+          "avatar": "https://yt3.ggpht.com/pHLYfbqCPaUNbaD9QsY_LosRUElc-yoy9sYo-rWypAT-cO_OGcsC0J7ZUR6QWJA4NzzlMohIJw=s176-c-k-c0x00ffffff-no-rj"
+        }
+      },
+      "no": {
+        "titre": [
+          "HVA SOM SKJER",
+          "I ET SVART HULL"
+        ],
+        "video": {
+          "id": "l6E9FesOPYQ",
+          "titre": "Svarte Hull  - Astrofysikk",
+          "chaine": "Rasmus Wiesener",
+          "vues": "2,1k avspillinger",
+          "date": "for 6 år siden",
+          "duree": "15:45",
+          "avatar": "https://yt3.ggpht.com/ytc/AIdro_nKyVhso_Gq4m6ClxgLsb4GW60x_-8CVURWzYhZyqzb_r4=s176-c-k-c0x00ffffff-no-rj"
+        }
+      }
+    },
+    {
+      "type": "etape",
+      "app": "sophia",
+      "en": {
+        "titre": [
+          "A NEW RABBIT HOLE",
+          "EVERY DAY"
+        ],
+        "carte": {
+          "nom": "SOPHIA",
+          "texte": [
+            "5 minutes a day",
+            "to know a bit about everything."
+          ]
+        }
+      },
+      "de": {
+        "titre": [
+          "JEDEN TAG EIN",
+          "NEUES RABBIT HOLE"
+        ],
+        "carte": {
+          "nom": "SOPHIA",
+          "texte": [
+            "5 Minuten am Tag,",
+            "um von allem etwas zu wissen."
+          ]
+        }
+      },
+      "pt": {
+        "titre": [
+          "UM TEMA NOVO",
+          "TODOS OS DIAS"
+        ],
+        "carte": {
+          "nom": "SOPHIA",
+          "texte": [
+            "5 minutos por dia",
+            "para saber um pouco de tudo."
+          ]
+        }
+      },
+      "it": {
+        "titre": [
+          "UN ARGOMENTO NUOVO",
+          "OGNI GIORNO"
+        ],
+        "carte": {
+          "nom": "SOPHIA",
+          "texte": [
+            "5 minuti al giorno",
+            "per sapere un po' di tutto."
+          ]
+        }
+      },
+      "es-419": {
+        "titre": [
+          "UN TEMA NUEVO",
+          "CADA DÍA"
+        ],
+        "carte": {
+          "nom": "SOPHIA",
+          "texte": [
+            "5 minutos al día",
+            "para saber un poco de todo."
+          ]
+        }
+      },
+      "fr": {
+        "titre": [
+          "UN NOUVEAU SUJET",
+          "CHAQUE JOUR"
+        ],
+        "carte": {
+          "nom": "SOPHIA",
+          "texte": [
+            "5 minutes par jour",
+            "pour savoir un peu de tout."
+          ]
+        }
+      },
+      "es": {
+        "titre": [
+          "UN TEMA NUEVO",
+          "CADA DÍA"
+        ],
+        "carte": {
+          "nom": "SOPHIA",
+          "texte": [
+            "5 minutos al día",
+            "para saber un poco de todo."
+          ]
+        }
+      },
+      "fi": {
+        "titre": [
+          "UUSI KANINKOLO",
+          "JOKA PÄIVÄ"
+        ],
+        "carte": {
+          "nom": "SOPHIA",
+          "texte": [
+            "5 minuuttia päivässä",
+            "tietääksesi vähän kaikesta."
+          ]
+        }
+      },
+      "no": {
+        "titre": [
+          "ET NYTT KANINHULL",
+          "HVER DAG"
+        ],
+        "carte": {
+          "nom": "SOPHIA",
+          "texte": [
+            "5 minutter om dagen",
+            "for å kunne litt om alt."
+          ]
+        }
+      }
+    },
+    {
+      "type": "etape",
+      "en": {
+        "titre": [
+          "HOW PLANES",
+          "ACTUALLY FLY"
+        ],
+        "video": {
+          "id": "p4VHMsIuPmk",
+          "titre": "How do airplanes actually fly? - Raymond Adkins",
+          "chaine": "TED-Ed",
+          "vues": "2.5M views",
+          "date": "3 years ago",
+          "duree": "5:03",
+          "avatar": "https://yt3.ggpht.com/PKUi-Lc3VFjUfsIhjK3n-FJDNBf-XQLdg4G4bv4fPFF96D3MVnkbub9ePpLoWdmdFgl5I1Zd=s176-c-k-c0x00ffffff-no-rj"
+        }
+      },
+      "de": {
+        "titre": [
+          "WIE EIN FLUGZEUG",
+          "FLIEGT"
+        ],
+        "video": {
+          "id": "XR3ThfCGSOU",
+          "titre": "Wie fliegt ein FLUGZEUG?",
+          "chaine": "Physik - simpleclub",
+          "vues": "321.880 Aufrufe",
+          "date": "vor 11 Jahren",
+          "duree": "3:18",
+          "avatar": "https://yt3.ggpht.com/MxwaLg6VCMgcO2tIDH23QJyTwAEbiDI7P416b4SNkgAqVZcR3PP6WhxsxXGj8LLeHCRA5FjT=s176-c-k-c0x00ffffff-no-rj"
+        }
+      },
+      "pt": {
+        "titre": [
+          "COMO OS AVIÕES",
+          "VOAM"
+        ],
+        "video": {
+          "id": "h1S7HShy-54",
+          "titre": "Como Aviões Voam?",
+          "chaine": "Ciência Todo Dia",
+          "vues": "424 mil visualizações",
+          "date": "há 3 anos",
+          "duree": "7:56",
+          "avatar": "https://yt3.ggpht.com/ytc/AIdro_lQoeh3pIl35H0tiDQ6fG3YeSrn2hWxKKCIxN11NQvnDdg=s176-c-k-c0x00ffffff-no-rj"
+        }
+      },
+      "it": {
+        "titre": [
+          "COME FANNO",
+          "GLI AEREI A VOLARE"
+        ],
+        "video": {
+          "id": "So9Pdu5hGy0",
+          "titre": "Come fanno a volare gli aerei? La spiegazione animata della fisica del volo",
+          "chaine": "Geopop",
+          "vues": "967K visualizzazioni",
+          "date": "4 anni fa",
+          "duree": "5:13",
+          "avatar": "https://yt3.ggpht.com/oE0UEzTJ3tQwypwVB-CLljtel5wErzFm07vlAg4BqUlOdK3sHA7Pt4tRyIBb3Ene0x5NCpmInK4=s176-c-k-c0x00ffffff-no-rj"
+        }
+      },
+      "es-419": {
+        "titre": [
+          "CÓMO VUELAN",
+          "REALMENTE LOS AVIONES"
+        ],
+        "video": {
+          "id": "DzWgqxUNIXM",
+          "titre": "El principio de Bernoulli o ¿Por qué vuelan los aviones?",
+          "chaine": "CuriosaMente",
+          "vues": "1.5 M de vistas",
+          "date": "hace 8 años",
+          "duree": "5:36",
+          "avatar": "https://yt3.ggpht.com/ytc/AIdro_nRKSFKLP4EVb_FVwl2NB-g8hTpJW3DQTtiMrXbi-RTBdQ=s176-c-k-c0x00ffffff-no-rj"
+        }
+      },
+      "fr": {
+        "titre": [
+          "COMMENT VOLENT",
+          "LES AVIONS"
+        ],
+        "video": {
+          "id": "r-ESaj_4ujc",
+          "titre": "Comment les avions volent-ils ?",
+          "chaine": "ScienceEtonnante",
+          "vues": "1,1 M de vues",
+          "date": "il y a 7 ans",
+          "duree": "22:16",
+          "avatar": "https://yt3.ggpht.com/ytc/AIdro_kzU96H3Lq6fihVVFNWXUEFaidERMvSqyMwn0f455Gi4w=s176-c-k-c0x00ffffff-no-rj"
+        }
+      },
+      "es": {
+        "titre": [
+          "POR QUÉ VUELAN",
+          "LOS AVIONES"
+        ],
+        "video": {
+          "id": "DzWgqxUNIXM",
+          "titre": "El principio de Bernoulli o ¿Por qué vuelan los aviones?",
+          "chaine": "CuriosaMente",
+          "vues": "1,5 M de visualizaciones",
+          "date": "hace 8 años",
+          "duree": "5:36",
+          "avatar": "https://yt3.ggpht.com/ytc/AIdro_nRKSFKLP4EVb_FVwl2NB-g8hTpJW3DQTtiMrXbi-RTBdQ=s176-c-k-c0x00ffffff-no-rj"
+        }
+      },
+      "fi": {
+        "titre": [
+          "MITEN LENTOKONE",
+          "PYSYY ILMASSA"
+        ],
+        "video": {
+          "id": "CAlY0nhmIP8",
+          "titre": "Lentostory: Miksi lentokone pysyy ilmassa?",
+          "chaine": "Tapio on the move",
+          "vues": "34 t. katselukertaa",
+          "date": "8 vuotta sitten",
+          "duree": "5.20",
+          "avatar": "https://yt3.ggpht.com/ytc/AIdro_nNy71wI3CFskPUdc8Ij3kEBVGa0DWXqsBZKZhjIcnRmQ=s176-c-k-c0x00ffffff-no-rj"
+        }
+      },
+      "no": {
+        "titre": [
+          "HVORDAN ET FLY",
+          "HOLDER SEG OPPE"
+        ],
+        "video": {
+          "id": "5Tjp4brYsyo",
+          "titre": "Flyverten - Hvordan fly flyr",
+          "chaine": "Flyverten Tom A.",
+          "vues": "11k avspillinger",
+          "date": "for 12 år siden",
+          "duree": "4:39",
+          "avatar": "https://yt3.ggpht.com/ytc/AIdro_kVXWi3R6K1w8JKMGdo9yFLvdAqNUj8Xwsg4wdAc7tPhg=s176-c-k-c0x00ffffff-no-rj"
+        }
+      }
+    },
+    {
+      "type": "etape",
+      "en": {
+        "titre": [
+          "WHERE ARE",
+          "ALL THE ALIENS?"
+        ],
+        "video": {
+          "id": "sNhhvQGsMEc",
+          "titre": "The Fermi Paradox — Where Are All The Aliens? (1/2)",
+          "chaine": "Kurzgesagt – In a Nutshell",
+          "vues": "35M views",
+          "date": "11 years ago",
+          "duree": "6:21",
+          "avatar": "https://yt3.ggpht.com/ytc/AIdro_n1Ribd7LwdP_qKtqWL3ZDfIgv9M1d6g78VwpHGXVR2Ir4=s176-c-k-c0x00ffffff-no-rj"
+        }
+      },
+      "de": {
+        "titre": [
+          "WO SIND",
+          "ALL DIE ALIENS?"
+        ],
+        "video": {
+          "id": "wWSJYr1Lr0E",
+          "titre": "Wo sind all die Aliens? Das Fermi Paradoxon (1/2)",
+          "chaine": "Dinge Erklärt – Kurzgesagt",
+          "vues": "3 Mio. Aufrufe",
+          "date": "vor 8 Jahren",
+          "duree": "6:16",
+          "avatar": "https://yt3.ggpht.com/ytc/AIdro_lslzPhC1Mi2zV0rzu-6XhXhGTI2I7XFui1fs3z2TD_ug=s176-c-k-c0x00ffffff-no-rj"
+        }
+      },
+      "pt": {
+        "titre": [
+          "ONDE ESTÃO OS",
+          "EXTRATERRESTRES?"
+        ],
+        "video": {
+          "id": "4ycuZqKuKa8",
+          "titre": "O Paradoxo de Fermi — Soluções e Ideias — Onde estão todos os alienígenas? (2/2)",
+          "chaine": "Em Poucas Palavras – Kurzgesagt",
+          "vues": "317 mil visualizações",
+          "date": "há 4 anos",
+          "duree": "6:49",
+          "avatar": "https://yt3.ggpht.com/NiOHk4jbNm1TRha4bV4viASdHTPeGbT3NQMdN0D75kERTZkL15v_DyPdttCR2tzG1viSVta0Cjg=s176-c-k-c0x00ffffff-no-rj"
+        }
+      },
+      "it": {
+        "titre": [
+          "DOVE SONO",
+          "TUTTI GLI ALIENI?"
+        ],
+        "video": {
+          "id": "RDpHyZ4bJq8",
+          "titre": "Dove sono gli alieni? Il paradosso di Fermi e il grande silenzio del cosmo",
+          "chaine": "Amedeo Balbi",
+          "vues": "625K visualizzazioni",
+          "date": "3 anni fa",
+          "duree": "14:54",
+          "avatar": "https://yt3.ggpht.com/Z2v5j5iYpUfFDi46pHS-SG26aWl656TeqHfKdyNMmZlPJHMWintcLOjHpOQqcZyR_wktWRK8pA=s176-c-k-c0x00ffffff-no-rj"
+        }
+      },
+      "es-419": {
+        "titre": [
+          "¿DÓNDE ESTÁN",
+          "TODOS LOS ALIENS?"
+        ],
+        "video": {
+          "id": "Y_NQZvkNahM",
+          "titre": "La paradoja de Fermi – ¿Dónde están todos los aliens? (1/2)",
+          "chaine": "En Pocas Palabras – Kurzgesagt",
+          "vues": "2.5 M de vistas",
+          "date": "hace 6 años",
+          "duree": "7:18",
+          "avatar": "https://yt3.ggpht.com/ytc/AIdro_nBMZVFA7nkIFmtpBgbz0LE59y9wmj9AusPTlzeUhW3DA=s176-c-k-c0x00ffffff-no-rj"
+        }
+      },
+      "fr": {
+        "titre": [
+          "OÙ SONT TOUS",
+          "LES ALIENS ?"
+        ],
+        "video": {
+          "id": "jNetovoFPVY",
+          "titre": "Le paradoxe de Fermi – Où sont tous les aliens ? (1/2)",
+          "chaine": "Tout Simplement – Kurzgesagt",
+          "vues": "648 k vues",
+          "date": "il y a 4 ans",
+          "duree": "6:56",
+          "avatar": "https://yt3.ggpht.com/mUCcUGjasH8j3iIM8vWfRc52gAViDxEf6h4Oo7MYqa3BPizKO_s44SmW0mnfzvbgfjT3X_kVb_w=s176-c-k-c0x00ffffff-no-rj"
+        }
+      },
+      "es": {
+        "titre": [
+          "¿DÓNDE ESTÁN",
+          "LOS ALIENS?"
+        ],
+        "video": {
+          "id": "b_3e1FuSDYc",
+          "titre": "Las Aterradoras Soluciones a la PARADOJA de FERMI | Documental 4K",
+          "chaine": "AdagioCero",
+          "vues": "715 K visualizaciones",
+          "date": "hace 10 meses",
+          "duree": "10:31",
+          "avatar": "https://yt3.ggpht.com/BR48jogG8-K-jgPdiQOqnLLSy2R-0VMKIBgknUlC6yqbj2AjtzcXuXqzCNyIIDBMC-kqkzbIGg=s176-c-k-c0x00ffffff-no-rj"
+        }
+      },
+      "fi": {
+        "titre": [
+          "MISSÄ OVAT",
+          "KAIKKI MUUKALAISET?"
+        ],
+        "video": {
+          "id": "qMyAo5cPCdQ",
+          "titre": "MISSÄ KAIKKI OVAT? - Fermin Paradoksi",
+          "chaine": "InfoPankki",
+          "vues": "4,8 t. katselukertaa",
+          "date": "1 vuosi sitten",
+          "duree": "9.46",
+          "avatar": "https://yt3.ggpht.com/3vqqwDF7nBeqsfwq7ect8fH6-AjRIAQDpAWq__eKz_R1xa9YZPMs636_K0cWu614WhzYwiYa=s176-c-k-c0x00ffffff-no-rj"
+        }
+      },
+      "no": {
+        "titre": [
+          "DA EKSPERTENE",
+          "TOK FEIL OM KON-TIKI"
+        ],
+        "video": {
+          "id": "TXlbsYP7HAk",
+          "titre": "Hvorfor alle ekspertene tok feil om Kon-Tiki | Her er greia",
+          "chaine": "TV 2 Nyheter",
+          "vues": "4,1k avspillinger",
+          "date": "for 9 md. siden",
+          "duree": "8:13",
+          "avatar": "https://yt3.ggpht.com/MggeVBiVb_kC4i_hLDY3wNt_qWeCbjeYipnKY_dq45RchzMvBcX_B8IsyFhcN1Zb5vf99vWiUQ=s176-c-k-c0x00ffffff-no-rj"
+        }
+      }
     }
-   },
-   "de": {
-    "titre": [
-     "WIE EIN FLUGZEUG",
-     "FLIEGT"
-    ],
-    "video": {
-     "id": "XR3ThfCGSOU",
-     "titre": "Wie fliegt ein FLUGZEUG?",
-     "chaine": "Physik - simpleclub",
-     "vues": "321.880 Aufrufe",
-     "date": "vor 11 Jahren",
-     "duree": "3:18",
-     "avatar": "https://yt3.ggpht.com/MxwaLg6VCMgcO2tIDH23QJyTwAEbiDI7P416b4SNkgAqVZcR3PP6WhxsxXGj8LLeHCRA5FjT=s176-c-k-c0x00ffffff-no-rj"
-    }
-   },
-   "pt": {
-    "titre": [
-     "COMO OS AVIÕES",
-     "VOAM"
-    ],
-    "video": {
-     "id": "h1S7HShy-54",
-     "titre": "Como Aviões Voam?",
-     "chaine": "Ciência Todo Dia",
-     "vues": "424 mil visualizações",
-     "date": "há 3 anos",
-     "duree": "7:56",
-     "avatar": "https://yt3.ggpht.com/ytc/AIdro_lQoeh3pIl35H0tiDQ6fG3YeSrn2hWxKKCIxN11NQvnDdg=s176-c-k-c0x00ffffff-no-rj"
-    }
-   },
-   "it": {
-    "titre": [
-     "COME FANNO",
-     "GLI AEREI A VOLARE"
-    ],
-    "video": {
-     "id": "So9Pdu5hGy0",
-     "titre": "Come fanno a volare gli aerei? La spiegazione animata della fisica del volo",
-     "chaine": "Geopop",
-     "vues": "967K visualizzazioni",
-     "date": "4 anni fa",
-     "duree": "5:13",
-     "avatar": "https://yt3.ggpht.com/oE0UEzTJ3tQwypwVB-CLljtel5wErzFm07vlAg4BqUlOdK3sHA7Pt4tRyIBb3Ene0x5NCpmInK4=s176-c-k-c0x00ffffff-no-rj"
-    }
-   },
-   "es-419": {
-    "titre": [
-     "CÓMO VUELAN",
-     "REALMENTE LOS AVIONES"
-    ],
-    "video": {
-     "id": "DzWgqxUNIXM",
-     "titre": "El principio de Bernoulli o ¿Por qué vuelan los aviones?",
-     "chaine": "CuriosaMente",
-     "vues": "1.5 M de vistas",
-     "date": "hace 8 años",
-     "duree": "5:36",
-     "avatar": "https://yt3.ggpht.com/ytc/AIdro_nRKSFKLP4EVb_FVwl2NB-g8hTpJW3DQTtiMrXbi-RTBdQ=s176-c-k-c0x00ffffff-no-rj"
-    }
-   },
-   "fr": {
-    "titre": [
-     "COMMENT VOLENT",
-     "LES AVIONS"
-    ],
-    "video": {
-     "id": "r-ESaj_4ujc",
-     "titre": "Comment les avions volent-ils ?",
-     "chaine": "ScienceEtonnante",
-     "vues": "1,1 M de vues",
-     "date": "il y a 7 ans",
-     "duree": "22:16",
-     "avatar": "https://yt3.ggpht.com/ytc/AIdro_kzU96H3Lq6fihVVFNWXUEFaidERMvSqyMwn0f455Gi4w=s176-c-k-c0x00ffffff-no-rj"
-    }
-   },
-   "es": {
-    "titre": [
-     "POR QUÉ VUELAN",
-     "LOS AVIONES"
-    ],
-    "video": {
-     "id": "DzWgqxUNIXM",
-     "titre": "El principio de Bernoulli o ¿Por qué vuelan los aviones?",
-     "chaine": "CuriosaMente",
-     "vues": "1,5 M de visualizaciones",
-     "date": "hace 8 años",
-     "duree": "5:36",
-     "avatar": "https://yt3.ggpht.com/ytc/AIdro_nRKSFKLP4EVb_FVwl2NB-g8hTpJW3DQTtiMrXbi-RTBdQ=s176-c-k-c0x00ffffff-no-rj"
-    }
-   }
-  },
-  {
-   "type": "etape",
-   "en": {
-    "titre": [
-     "WHERE ARE",
-     "ALL THE ALIENS?"
-    ],
-    "video": {
-     "id": "sNhhvQGsMEc",
-     "titre": "The Fermi Paradox — Where Are All The Aliens? (1/2)",
-     "chaine": "Kurzgesagt – In a Nutshell",
-     "vues": "35M views",
-     "date": "11 years ago",
-     "duree": "6:21",
-     "avatar": "https://yt3.ggpht.com/ytc/AIdro_n1Ribd7LwdP_qKtqWL3ZDfIgv9M1d6g78VwpHGXVR2Ir4=s176-c-k-c0x00ffffff-no-rj"
-    }
-   },
-   "de": {
-    "titre": [
-     "WO SIND",
-     "ALL DIE ALIENS?"
-    ],
-    "video": {
-     "id": "wWSJYr1Lr0E",
-     "titre": "Wo sind all die Aliens? Das Fermi Paradoxon (1/2)",
-     "chaine": "Dinge Erklärt – Kurzgesagt",
-     "vues": "3 Mio. Aufrufe",
-     "date": "vor 8 Jahren",
-     "duree": "6:16",
-     "avatar": "https://yt3.ggpht.com/ytc/AIdro_lslzPhC1Mi2zV0rzu-6XhXhGTI2I7XFui1fs3z2TD_ug=s176-c-k-c0x00ffffff-no-rj"
-    }
-   },
-   "pt": {
-    "titre": [
-     "ONDE ESTÃO OS",
-     "EXTRATERRESTRES?"
-    ],
-    "video": {
-     "id": "4ycuZqKuKa8",
-     "titre": "O Paradoxo de Fermi — Soluções e Ideias — Onde estão todos os alienígenas? (2/2)",
-     "chaine": "Em Poucas Palavras – Kurzgesagt",
-     "vues": "317 mil visualizações",
-     "date": "há 4 anos",
-     "duree": "6:49",
-     "avatar": "https://yt3.ggpht.com/NiOHk4jbNm1TRha4bV4viASdHTPeGbT3NQMdN0D75kERTZkL15v_DyPdttCR2tzG1viSVta0Cjg=s176-c-k-c0x00ffffff-no-rj"
-    }
-   },
-   "it": {
-    "titre": [
-     "DOVE SONO",
-     "TUTTI GLI ALIENI?"
-    ],
-    "video": {
-     "id": "RDpHyZ4bJq8",
-     "titre": "Dove sono gli alieni? Il paradosso di Fermi e il grande silenzio del cosmo",
-     "chaine": "Amedeo Balbi",
-     "vues": "625K visualizzazioni",
-     "date": "3 anni fa",
-     "duree": "14:54",
-     "avatar": "https://yt3.ggpht.com/Z2v5j5iYpUfFDi46pHS-SG26aWl656TeqHfKdyNMmZlPJHMWintcLOjHpOQqcZyR_wktWRK8pA=s176-c-k-c0x00ffffff-no-rj"
-    }
-   },
-   "es-419": {
-    "titre": [
-     "¿DÓNDE ESTÁN",
-     "TODOS LOS ALIENS?"
-    ],
-    "video": {
-     "id": "Y_NQZvkNahM",
-     "titre": "La paradoja de Fermi – ¿Dónde están todos los aliens? (1/2)",
-     "chaine": "En Pocas Palabras – Kurzgesagt",
-     "vues": "2.5 M de vistas",
-     "date": "hace 6 años",
-     "duree": "7:18",
-     "avatar": "https://yt3.ggpht.com/ytc/AIdro_nBMZVFA7nkIFmtpBgbz0LE59y9wmj9AusPTlzeUhW3DA=s176-c-k-c0x00ffffff-no-rj"
-    }
-   },
-   "fr": {
-    "titre": [
-     "OÙ SONT TOUS",
-     "LES ALIENS ?"
-    ],
-    "video": {
-     "id": "jNetovoFPVY",
-     "titre": "Le paradoxe de Fermi – Où sont tous les aliens ? (1/2)",
-     "chaine": "Tout Simplement – Kurzgesagt",
-     "vues": "648 k vues",
-     "date": "il y a 4 ans",
-     "duree": "6:56",
-     "avatar": "https://yt3.ggpht.com/mUCcUGjasH8j3iIM8vWfRc52gAViDxEf6h4Oo7MYqa3BPizKO_s44SmW0mnfzvbgfjT3X_kVb_w=s176-c-k-c0x00ffffff-no-rj"
-    }
-   },
-   "es": {
-    "titre": [
-     "¿DÓNDE ESTÁN",
-     "LOS ALIENS?"
-    ],
-    "video": {
-     "id": "b_3e1FuSDYc",
-     "titre": "Las Aterradoras Soluciones a la PARADOJA de FERMI | Documental 4K",
-     "chaine": "AdagioCero",
-     "vues": "715 K visualizaciones",
-     "date": "hace 10 meses",
-     "duree": "10:31",
-     "avatar": "https://yt3.ggpht.com/BR48jogG8-K-jgPdiQOqnLLSy2R-0VMKIBgknUlC6yqbj2AjtzcXuXqzCNyIIDBMC-kqkzbIGg=s176-c-k-c0x00ffffff-no-rj"
-    }
-   }
-  }
- ]
+  ]
 }

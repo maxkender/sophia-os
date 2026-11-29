@@ -8334,6 +8334,33 @@
    },
    "notes": "full test BLEO, cta A",
    "type_bleo": "full_test"
+  },
+  {
+   "post_id": "var-memoire-3",
+   "url": "",
+   "publie_le": null,
+   "vues": null,
+   "slides": 6,
+   "legende": "#memoire #cerveau #habitudes",
+   "musique": {
+    "titre": "som original - strange",
+    "auteur": "strange",
+    "original": true,
+    "id": "7650637490231708437",
+    "url_tiktok": "https://www.tiktok.com/music/x-7650637490231708437"
+   },
+   "statut": "original",
+   "composition": {
+    "1": "7694340359056313632_1",
+    "2": "7694340359056313632_5",
+    "3": "7689509565536177441_6",
+    "4": "7689509565536177441_4",
+    "5": "7694340359056313632_6",
+    "6": "7692093201968090401_2"
+   },
+   "notes": "declinaison G2 de var-memoire-1, cta A",
+   "type_bleo": "declinaison",
+   "parent_contenu_id": "36c7d8b4-9fc0-4825-bcbb-650e12f47ca4"
   }
  ]
 }

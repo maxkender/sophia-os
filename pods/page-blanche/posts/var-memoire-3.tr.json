@@ -23,12 +23,12 @@
    "images": {
     "I1": {
      "remplacer": {
-      "source": "sources/os_268143c0.jpg",
+      "source": "sources/os_00bc2163.jpg",
       "boite": [
        0,
        0,
-       1504,
-       2784
+       2048,
+       2048
       ]
      }
     }
@@ -206,7 +206,7 @@
       "much harder to recover"
      ],
      "fr": "dès que la journée s'agite, ce niveau de focus devient dur à retrouver",
-     "texte": "beynin öğrendiklerini [[uyurken yerine oturtuyor]], o yüzden uyu!!"
+     "texte": "o yüzden uyu!! beynin öğrendiklerini [[uyurken yerine oturtuyor]]"
     }
    },
    "images": {

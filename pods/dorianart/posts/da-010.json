@@ -14,7 +14,13 @@
   "ro": "Icebergul pasiunilor autiste",
   "cs": "Ledovec autistických zálib",
   "sr": "Santa leda autističnih interesovanja",
-  "el": "Το παγόβουνο των αυτιστικών ενδιαφερόντων"
+  "el": "Το παγόβουνο των αυτιστικών ενδιαφερόντων",
+  "it": "Iceberg degli interessi autistici",
+  "de": "Eisberg der autistischen Spezialinteressen",
+  "lv": "Aisbergs: autistu īpašās intereses",
+  "pt-BR": "Iceberg de hiperfocos autistas",
+  "sk": "Ľadovec autistických záľub",
+  "hr": "Santa leda autističnih interesa"
  },
  "legendes": {
   "en": "#autismtok #iceberg #hobbies #lockedin #selfimprovement",
@@ -24,7 +30,13 @@
   "ro": "#autism #hobby #iceberg #dezvoltarepersonala #lockedin",
   "cs": "#autismus #konicky #ledovec #seberozvoj #lockedin",
   "sr": "#autizam #hobi #santaleda #samorazvoj #lockedin",
-  "el": "#αυτισμός #χόμπι #παγόβουνο #αυτοβελτίωση #lockedin"
+  "el": "#αυτισμός #χόμπι #παγόβουνο #αυτοβελτίωση #lockedin",
+  "it": "#autismo #hobby #iceberg #crescitapersonale #lockedin",
+  "de": "#autismus #hobbys #eisberg #selbstverbesserung #lockedin",
+  "lv": "#autisms #hobiji #aisbergs #pašattīstība #lockedin",
+  "pt-BR": "#autismo #hobbies #iceberg #desenvolvimentopessoal #lockedin",
+  "sk": "#autizmus #konicky #ladovec #sebarozvoj #lockedin",
+  "hr": "#autizam #hobiji #santaleda #samorazvoj #lockedin"
  },
  "musique": {
   "titre": "оригинальный звук",
@@ -155,6 +167,30 @@
    "el": {
     "haut": "Παγόβουνο:",
     "bas": "αυτιστικά ενδιαφέροντα"
+   },
+   "it": {
+    "haut": "Iceberg degli",
+    "bas": "interessi autistici"
+   },
+   "de": {
+    "haut": "Eisberg der",
+    "bas": "autistischen Spezialinteressen"
+   },
+   "lv": {
+    "haut": "Aisbergs:",
+    "bas": "autistu īpašās intereses"
+   },
+   "pt-BR": {
+    "haut": "Iceberg de",
+    "bas": "hiperfocos autistas"
+   },
+   "sk": {
+    "haut": "Ľadovec",
+    "bas": "autistických záľub"
+   },
+   "hr": {
+    "haut": "Santa leda",
+    "bas": "autističnih interesa"
    }
   },
   {
@@ -662,6 +698,384 @@
      ]
     ],
     "question": "διαφωνείς;"
+   },
+   "it": {
+    "etages": [
+     [
+      {
+       "t": "cavalli",
+       "image": "images/objets/cheval-netsuke.png"
+      },
+      {
+       "t": "gatti",
+       "image": "images/objets/chat-egyptien.png"
+      },
+      {
+       "t": "uccelli esotici",
+       "image": "images/objets/oiseau-paradis.png"
+      },
+      {
+       "t": "anfibi",
+       "image": "images/objets/grenouille.png"
+      }
+     ],
+     [
+      {
+       "t": "tartarughe",
+       "image": "images/objets/tortue-netsuke.png"
+      },
+      {
+       "t": "gufi",
+       "image": "images/objets/hibou-netsuke.png"
+      },
+      {
+       "t": "conigli",
+       "image": "images/objets/lapin-netsuke.png"
+      },
+      {
+       "t": "primati",
+       "image": "images/objets/singe-netsuke.png"
+      }
+     ],
+     [
+      {
+       "t": "arte su artura",
+       "image": "artura"
+      },
+      {
+       "t": "grandi felini",
+       "image": "images/objets/tigre-netsuke.png"
+      }
+     ],
+     [
+      {
+       "t": "polpi",
+       "image": "images/objets/pieuvre-netsuke.png"
+      }
+     ],
+     [
+      {
+       "t": "conchiglie di nautilo",
+       "image": "images/objets/nautile.png"
+      }
+     ]
+    ],
+    "question": "non sei d'accordo?"
+   },
+   "de": {
+    "etages": [
+     [
+      {
+       "t": "Pferde",
+       "image": "images/objets/cheval-netsuke.png"
+      },
+      {
+       "t": "Katzen",
+       "image": "images/objets/chat-egyptien.png"
+      },
+      {
+       "t": "exotische Vögel",
+       "image": "images/objets/oiseau-paradis.png"
+      },
+      {
+       "t": "Amphibien",
+       "image": "images/objets/grenouille.png"
+      }
+     ],
+     [
+      {
+       "t": "Schildkröten",
+       "image": "images/objets/tortue-netsuke.png"
+      },
+      {
+       "t": "Eulen",
+       "image": "images/objets/hibou-netsuke.png"
+      },
+      {
+       "t": "Kaninchen",
+       "image": "images/objets/lapin-netsuke.png"
+      },
+      {
+       "t": "Primaten",
+       "image": "images/objets/singe-netsuke.png"
+      }
+     ],
+     [
+      {
+       "t": "Kunst (artura)",
+       "image": "artura"
+      },
+      {
+       "t": "Großkatzen",
+       "image": "images/objets/tigre-netsuke.png"
+      }
+     ],
+     [
+      {
+       "t": "Kraken",
+       "image": "images/objets/pieuvre-netsuke.png"
+      }
+     ],
+     [
+      {
+       "t": "Nautilus",
+       "image": "images/objets/nautile.png"
+      }
+     ]
+    ],
+    "question": "Einspruch?"
+   },
+   "lv": {
+    "etages": [
+     [
+      {
+       "t": "zirgi",
+       "image": "images/objets/cheval-netsuke.png"
+      },
+      {
+       "t": "kaķi",
+       "image": "images/objets/chat-egyptien.png"
+      },
+      {
+       "t": "eksotiski putni",
+       "image": "images/objets/oiseau-paradis.png"
+      },
+      {
+       "t": "abinieki",
+       "image": "images/objets/grenouille.png"
+      }
+     ],
+     [
+      {
+       "t": "bruņurupuči",
+       "image": "images/objets/tortue-netsuke.png"
+      },
+      {
+       "t": "pūces",
+       "image": "images/objets/hibou-netsuke.png"
+      },
+      {
+       "t": "truši",
+       "image": "images/objets/lapin-netsuke.png"
+      },
+      {
+       "t": "primāti",
+       "image": "images/objets/singe-netsuke.png"
+      }
+     ],
+     [
+      {
+       "t": "māksla (artura)",
+       "image": "artura"
+      },
+      {
+       "t": "lielie kaķi",
+       "image": "images/objets/tigre-netsuke.png"
+      }
+     ],
+     [
+      {
+       "t": "astoņkāji",
+       "image": "images/objets/pieuvre-netsuke.png"
+      }
+     ],
+     [
+      {
+       "t": "nautilu čaulas",
+       "image": "images/objets/nautile.png"
+      }
+     ]
+    ],
+    "question": "nepiekrīti?"
+   },
+   "pt-BR": {
+    "etages": [
+     [
+      {
+       "t": "cavalos",
+       "image": "images/objets/cheval-netsuke.png"
+      },
+      {
+       "t": "gatos",
+       "image": "images/objets/chat-egyptien.png"
+      },
+      {
+       "t": "aves exóticas",
+       "image": "images/objets/oiseau-paradis.png"
+      },
+      {
+       "t": "anfíbios",
+       "image": "images/objets/grenouille.png"
+      }
+     ],
+     [
+      {
+       "t": "tartarugas",
+       "image": "images/objets/tortue-netsuke.png"
+      },
+      {
+       "t": "corujas",
+       "image": "images/objets/hibou-netsuke.png"
+      },
+      {
+       "t": "coelhos",
+       "image": "images/objets/lapin-netsuke.png"
+      },
+      {
+       "t": "primatas",
+       "image": "images/objets/singe-netsuke.png"
+      }
+     ],
+     [
+      {
+       "t": "história da arte (artura)",
+       "image": "artura"
+      },
+      {
+       "t": "grandes felinos",
+       "image": "images/objets/tigre-netsuke.png"
+      }
+     ],
+     [
+      {
+       "t": "polvos",
+       "image": "images/objets/pieuvre-netsuke.png"
+      }
+     ],
+     [
+      {
+       "t": "conchas de náutilo",
+       "image": "images/objets/nautile.png"
+      }
+     ]
+    ],
+    "question": "discorda?"
+   },
+   "sk": {
+    "etages": [
+     [
+      {
+       "t": "kone",
+       "image": "images/objets/cheval-netsuke.png"
+      },
+      {
+       "t": "mačky",
+       "image": "images/objets/chat-egyptien.png"
+      },
+      {
+       "t": "exotické vtáky",
+       "image": "images/objets/oiseau-paradis.png"
+      },
+      {
+       "t": "obojživelníky",
+       "image": "images/objets/grenouille.png"
+      }
+     ],
+     [
+      {
+       "t": "korytnačky",
+       "image": "images/objets/tortue-netsuke.png"
+      },
+      {
+       "t": "sovy",
+       "image": "images/objets/hibou-netsuke.png"
+      },
+      {
+       "t": "králiky",
+       "image": "images/objets/lapin-netsuke.png"
+      },
+      {
+       "t": "primáty",
+       "image": "images/objets/singe-netsuke.png"
+      }
+     ],
+     [
+      {
+       "t": "umenie (artura)",
+       "image": "artura"
+      },
+      {
+       "t": "veľké mačky",
+       "image": "images/objets/tigre-netsuke.png"
+      }
+     ],
+     [
+      {
+       "t": "chobotnice",
+       "image": "images/objets/pieuvre-netsuke.png"
+      }
+     ],
+     [
+      {
+       "t": "ulity loďkovcov",
+       "image": "images/objets/nautile.png"
+      }
+     ]
+    ],
+    "question": "nesúhlasíš?"
+   },
+   "hr": {
+    "etages": [
+     [
+      {
+       "t": "konji",
+       "image": "images/objets/cheval-netsuke.png"
+      },
+      {
+       "t": "mačke",
+       "image": "images/objets/chat-egyptien.png"
+      },
+      {
+       "t": "egzotične ptice",
+       "image": "images/objets/oiseau-paradis.png"
+      },
+      {
+       "t": "vodozemci",
+       "image": "images/objets/grenouille.png"
+      }
+     ],
+     [
+      {
+       "t": "kornjače",
+       "image": "images/objets/tortue-netsuke.png"
+      },
+      {
+       "t": "sove",
+       "image": "images/objets/hibou-netsuke.png"
+      },
+      {
+       "t": "zečevi",
+       "image": "images/objets/lapin-netsuke.png"
+      },
+      {
+       "t": "primati",
+       "image": "images/objets/singe-netsuke.png"
+      }
+     ],
+     [
+      {
+       "t": "umjetnost (artura)",
+       "image": "artura"
+      },
+      {
+       "t": "velike mačke",
+       "image": "images/objets/tigre-netsuke.png"
+      }
+     ],
+     [
+      {
+       "t": "hobotnice",
+       "image": "images/objets/pieuvre-netsuke.png"
+      }
+     ],
+     [
+      {
+       "t": "ljušture nautilusa",
+       "image": "images/objets/nautile.png"
+      }
+     ]
+    ],
+    "question": "ne slažeš se?"
    }
   }
  ],

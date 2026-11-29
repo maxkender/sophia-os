@@ -1,53 +1,53 @@
 {
   "source_id": "cs-o234",
   "type_bleo": "full_test",
-  "titre": "how i catch up after missing a week of school #studytok #studytips #school",
+  "titre": "how i get unstuck when i don't understand a lesson #studytok #studytips #school",
   "musique_titre": "ghostin ariana grande",
   "musique_url": "https://www.tiktok.com/music/ghostin-ariana-grande-7194159823079246597",
   "inspirations": [],
-  "notes": "Full test (BLEO, jauge du 29/11 : 5 full tests sur 13, plus 1 car la boîte n'a que 7 lignes utilisables). Accroche jamais faite chez nous ; trois accroches écrites, celle-ci retenue pour son moment précis et sa promesse modeste et vraie. Santé générale seulement (une absence, sans motif médical). Gestes vrais : demander les cours à deux personnes, la liste de ce qui a été fait, voir chaque prof, l'essentiel d'abord, une pause qui fait du bien (slide Sophia, 6), pas tout en un soir. Le label sert Sophia (20/11) : texte de base sans appli, une seule slide avec texte_sophia (« a micro-learning app like the Sophia app », culture générale, jamais de révision), sur un item de pause ou d'habitude, sur une photo sans personne. Images de toute la banque, son alterné.",
+  "notes": "Full test (BLEO, jauge du 29/11). Remplace l'accroche « how i catch up after missing a week of school », refusée par le guichet (accroche_existante). Accroche jamais faite chez nous ; trois accroches écrites, celle-ci retenue pour son moment précis et sa promesse modeste et vraie. Gestes vrais : trouver la phrase exacte où l'on décroche, revenir à l'exemple, une autre explication (manuel, ami), une question précise au prof, l'histoire derrière la notion (slide Sophia, 6), réessayer le lendemain. Le label sert Sophia (20/11) : texte de base sans appli, une seule slide avec texte_sophia (« a micro-learning app like the Sophia app », culture générale, jamais de révision), sur un item de pause ou d'habitude, sur une photo sans personne. Images de toute la banque, son alterné.",
   "slides": [
     {
       "position": 1,
       "media_id": "0d4e0257",
-      "texte_overlay": "how i catch up after missing\na week of school",
+      "texte_overlay": "how i get unstuck when\ni don't understand a lesson",
       "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/1.jpg"
     },
     {
       "position": 2,
       "media_id": "fce45c26",
-      "texte_overlay": "i ask two friends for their notes.\ntwo versions fill each other's gaps.",
+      "texte_overlay": "i find the exact sentence where i got lost.\nnot \"i don't get any of it\".",
       "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/2.jpg"
     },
     {
       "position": 3,
       "media_id": "a4ac10cb",
-      "texte_overlay": "i list everything that was done, subject by subject.\nthe list makes it feel smaller.",
+      "texte_overlay": "i go back to the example.\nexamples explain what definitions don't.",
       "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/3.jpg"
     },
     {
       "position": 4,
       "media_id": "0cf5be89",
-      "texte_overlay": "i see each teacher for 2 minutes.\n\"what matters most for the next test?\"",
+      "texte_overlay": "i look for another explanation.\nthe textbook, a friend, a different teacher.",
       "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/4.jpg"
     },
     {
       "position": 5,
       "media_id": "cb9db40c",
-      "texte_overlay": "the essentials first.\nthe details can wait a few days.",
+      "texte_overlay": "i ask one precise question in class.\n\"why does this step work?\"",
       "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/5.jpg"
     },
     {
       "position": 6,
       "media_id": "14955374",
-      "texte_overlay": "i keep my short daily breaks.\n5 minutes learning something new keeps me sane.",
+      "texte_overlay": "then i step back and read the story behind it.\nwho found it, and what problem they had.",
       "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/6.jpg",
-      "texte_sophia": "i keep my short daily breaks.\n5 minutes on a micro-learning app like the Sophia app\nkeeps me sane."
+      "texte_sophia": "then i step back and read the story behind it\non a micro-learning app like the Sophia app.\nwho found it, and what problem they had."
     },
     {
       "position": 7,
       "media_id": "ad2ff6f3",
-      "texte_overlay": "one subject per evening.\nnot everything in one night.",
+      "texte_overlay": "i try again the next day.\nsleep often does half the work.",
       "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/7.jpg"
     }
   ]

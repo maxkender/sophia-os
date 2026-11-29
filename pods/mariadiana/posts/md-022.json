@@ -43,14 +43,11 @@
       "url": "https://www.metmuseum.org/art/collection/search/459098"
     }
   },
-  "banque": {
-    "images/banque/c-femme-robe.jpg": "23ac580f-0fe3-4472-88fe-a3a6c1c98ebd"
-  },
-  "notes": "Full test (pods/ROUTINE.md §5.4) : accroche neuve de la famille « Paintings That… » de @mariadianatudor (« Paintings That Devour My Soul », 36,9 k vues, 29/10), même gabarit, même musique. Œuvres du domaine public au Met (Open Access, CC0), aucune déjà postée ce mois-ci. Faits vérifiés : Canaletto, Piazza San Marco (fin des années 1720) : vues vendues aux voyageurs du Grand Tour (anglais surtout). Guardi, Venise vue du bassin de Saint-Marc (vers 1765-75) : jugé de son vivant inférieur à Canaletto ; touche rapide. Degas, Vue de Saint-Valéry-sur-Somme (1896-98) : un de ses derniers paysages, vue déclinante. Slide Artura : version `cta A`, son logo sous le paragraphe, jamais une capture. Couverture : une vraie photo de musée de la banque de l'OS (id dans `banque`), jamais d'image IA. EN ATTENTE (28/11) : couverture à remplacer, le titre ne se lit pas sur la photo actuelle ; ne pas livrer en l'état.",
+  "notes": "Full test (pods/ROUTINE.md §5.4) : accroche neuve de la famille « Paintings That… » de @mariadianatudor (« Paintings That Devour My Soul », 36,9 k vues, 29/10), même gabarit, même musique. Œuvres du domaine public au Met (Open Access, CC0), aucune déjà postée ce mois-ci. Faits vérifiés : Canaletto, Piazza San Marco (fin des années 1720) : vues vendues aux voyageurs du Grand Tour (anglais surtout). Guardi, Venise vue du bassin de Saint-Marc (vers 1765-75) : jugé de son vivant inférieur à Canaletto ; touche rapide. Degas, Vue de Saint-Valéry-sur-Somme (1896-98) : un de ses derniers paysages, vue déclinante. Slide Artura : version `cta A`, son logo sous le paragraphe, jamais une capture. Couverture : une vraie photo de musée prise sur Pinterest (épingle dans `pinterest`), jamais d'image IA.",
   "slides": [
     {
       "type": "couverture",
-      "image": "images/banque/c-femme-robe.jpg",
+      "image": "images/pinterest/pin-02.jpg",
       "en": {
         "titre": "Paintings That Make Me Want To Travel"
       }
@@ -82,5 +79,8 @@
         "artiste": "Edgar Degas"
       }
     }
-  ]
+  ],
+  "pinterest": {
+    "images/pinterest/pin-02.jpg": "https://www.pinterest.com/pin/1043990757348488986/"
+  }
 }

@@ -51,14 +51,11 @@
       "url": "https://www.metmuseum.org/art/collection/search/459123"
     }
   },
-  "banque": {
-    "images/banque/c-assise.jpg": "f6819a56-556b-44f6-999b-258ca7403abd"
-  },
-  "notes": "Full test (pods/ROUTINE.md §5.4) : accroche neuve de la famille « Paintings That… » de @mariadianatudor (« Paintings That Devour My Soul », 36,9 k vues, 29/10), même gabarit, même musique. Œuvres du domaine public au Met (Open Access, CC0), aucune déjà postée ce mois-ci. Faits vérifiés : Goya, La Comtesse d'Altamira et sa fille (1787-88) : mère de Manuel Osorio ; Goya peint les Altamira en 1787-88. Gainsborough, Les Enfants de la chaumière / Les ramasseurs de bois (1787) : un des derniers « fancy pictures » ; mort le 2 août 1788. Zurbarán, La Jeune Vierge (vers 1632-33) : Marie enfant en prière, ouvrage de couture, lis et roses. Van Gogh, Madame Roulin et son bébé (1888) : Augustine et Marcelle Roulin ; portraits des cinq membres de la famille Roulin à Arles. Slide Artura : version `cta B`, son logo sous le paragraphe, jamais une capture. Couverture : une vraie photo de musée de la banque de l'OS (id dans `banque`), jamais d'image IA. EN ATTENTE (28/11) : couverture à remplacer, le titre ne se lit pas sur la photo actuelle ; ne pas livrer en l'état.",
+  "notes": "Full test (pods/ROUTINE.md §5.4) : accroche neuve de la famille « Paintings That… » de @mariadianatudor (« Paintings That Devour My Soul », 36,9 k vues, 29/10), même gabarit, même musique. Œuvres du domaine public au Met (Open Access, CC0), aucune déjà postée ce mois-ci. Faits vérifiés : Goya, La Comtesse d'Altamira et sa fille (1787-88) : mère de Manuel Osorio ; Goya peint les Altamira en 1787-88. Gainsborough, Les Enfants de la chaumière / Les ramasseurs de bois (1787) : un des derniers « fancy pictures » ; mort le 2 août 1788. Zurbarán, La Jeune Vierge (vers 1632-33) : Marie enfant en prière, ouvrage de couture, lis et roses. Van Gogh, Madame Roulin et son bébé (1888) : Augustine et Marcelle Roulin ; portraits des cinq membres de la famille Roulin à Arles. Slide Artura : version `cta B`, son logo sous le paragraphe, jamais une capture. Couverture : une vraie photo de musée prise sur Pinterest (épingle dans `pinterest`), jamais d'image IA.",
   "slides": [
     {
       "type": "couverture",
-      "image": "images/banque/c-assise.jpg",
+      "image": "images/pinterest/pin-43.jpg",
       "en": {
         "titre": "Paintings Of Children That Break My Heart"
       }
@@ -99,5 +96,8 @@
         "artiste": "Vincent van Gogh"
       }
     }
-  ]
+  ],
+  "pinterest": {
+    "images/pinterest/pin-43.jpg": "https://www.pinterest.com/pin/785737466235721625/"
+  }
 }

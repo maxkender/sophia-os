@@ -1,0 +1,103 @@
+{
+  "id": "md-025",
+  "source": {
+    "url": "https://www.tiktok.com/@mariadianatudor/photo/7702212317781560598",
+    "vues": 36900,
+    "publie_le": "2026-10-29",
+    "accroche": "Paintings That Devour My Soul"
+  },
+  "type_bleo": "full_test",
+  "titre": {
+    "en": "Paintings With A Story Nobody Tells You"
+  },
+  "legendes": {
+    "en": "#arthistory #painting #gainsborough #velazquez #museum"
+  },
+  "musique": {
+    "titre": "la petite fille de la mer",
+    "url": "https://www.tiktok.com/music/la-petite-fille-de-la-mer-7315897876817824558"
+  },
+  "oeuvres": {
+    "images/oeuvres/gainsborough-elliott.jpg": {
+      "musee": "The Met",
+      "id": "436435",
+      "titre": "Mrs. Grace Dalrymple Elliott (1754?–1823)",
+      "artiste": "Thomas Gainsborough",
+      "date": "1778",
+      "url": "https://www.metmuseum.org/art/collection/search/436435"
+    },
+    "images/oeuvres/velazquez-mariana.jpg": {
+      "musee": "The Met",
+      "id": "437872",
+      "titre": "Mariana of Austria (1634–1696), Queen of Spain",
+      "artiste": "Velázquez",
+      "date": "",
+      "url": "https://www.metmuseum.org/art/collection/search/437872"
+    },
+    "images/oeuvres/steen-malade-amour.jpg": {
+      "musee": "The Met",
+      "id": "437748",
+      "titre": "The Lovesick Maiden",
+      "artiste": "Jan Steen",
+      "date": "ca. 1660",
+      "url": "https://www.metmuseum.org/art/collection/search/437748"
+    },
+    "images/oeuvres/greuze-oeufs-casses.jpg": {
+      "musee": "The Met",
+      "id": "436579",
+      "titre": "Broken Eggs",
+      "artiste": "Jean-Baptiste Greuze",
+      "date": "1756",
+      "url": "https://www.metmuseum.org/art/collection/search/436579"
+    }
+  },
+  "pinterest": {
+    "images/pinterest/pin-12.jpg": "https://www.pinterest.com/pin/1137440449701147188/"
+  },
+  "notes": "Full test (pods/ROUTINE.md §5.4) : accroche neuve de la famille « Paintings That… » de @mariadianatudor (« Paintings That Devour My Soul », 36,9 k vues, 29/10), même gabarit, même musique. Œuvres du domaine public au Met (Open Access, CC0), aucune déjà postée ce mois-ci. Faits vérifiés : Gainsborough, Grace Dalrymple Elliott (1778) : divorcée en 1776, célèbre à Londres ; à Paris pendant la Révolution, emprisonnée ; Journal of My Life during the French Revolution (posthume, 1859) ; exposé à la Royal Academy en 1778. Velázquez, Marie-Anne d'Autriche : promise à Baltasar Carlos (mort en 1646), épouse en 1649 son oncle Philippe IV, à 14 ans. Steen, La Jeune Fille malade d'amour (vers 1660) : le médecin prend le pouls ; adage « Daar baat geen medicijn, want het is minnepijn ». Greuze, Les Œufs cassés (1756) : peint à Rome, Salon de 1757 ; les œufs cassés, la virginité perdue (notice du Met). Slide Artura : version `cta A`, son logo sous le paragraphe, jamais une capture. Couverture : une vraie photo de musée prise sur Pinterest (épingle dans `pinterest`), jamais d'image IA.",
+  "slides": [
+    {
+      "type": "couverture",
+      "image": "images/pinterest/pin-12.jpg",
+      "en": {
+        "titre": "Paintings With A Story Nobody Tells You"
+      }
+    },
+    {
+      "type": "oeuvre",
+      "image": "images/oeuvres/gainsborough-elliott.jpg",
+      "en": {
+        "titre": "Grace Dalrymple Elliott",
+        "texte": "was a divorced Scottish woman who became the most talked-about beauty in London. She later lived through the French Revolution in Paris, was thrown into prison, and wrote a memoir of it. Gainsborough showed this portrait in 1778.",
+        "artiste": "Thomas Gainsborough"
+      }
+    },
+    {
+      "type": "oeuvre",
+      "image": "images/oeuvres/velazquez-mariana.jpg",
+      "en": {
+        "titre": "Mariana of Austria",
+        "texte": "was supposed to marry her cousin, the crown prince of Spain. When he died, she married his father instead, her own uncle Philip IV. She was fourteen. Velázquez painted the young queen in her enormous wig and dress.",
+        "artiste": "Diego Velázquez"
+      }
+    },
+    {
+      "type": "artura",
+      "image": "images/oeuvres/steen-malade-amour.jpg",
+      "en": {
+        "titre": "The Lovesick Maiden",
+        "texte": "shows a doctor taking a pale girl's pulse. Every Dutch viewer of the 1660s knew the joke: no medicine cures love. I learned to see how every object in the room gives her secret away on Artura, one artwork a day with its story.",
+        "artiste": "Jan Steen"
+      }
+    },
+    {
+      "type": "oeuvre",
+      "image": "images/oeuvres/greuze-oeufs-casses.jpg",
+      "en": {
+        "titre": "Broken Eggs",
+        "texte": "looks like a simple kitchen scene. But the eggs on the floor stood for a girl's lost innocence: an old woman confronts the young man who is sneaking away. Greuze painted it in Rome in 1756.",
+        "artiste": "Jean-Baptiste Greuze"
+      }
+    }
+  ]
+}

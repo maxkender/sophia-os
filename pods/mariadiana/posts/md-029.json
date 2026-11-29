@@ -1,0 +1,103 @@
+{
+  "id": "md-029",
+  "source": {
+    "url": "https://www.tiktok.com/@mariadianatudor/photo/7702212317781560598",
+    "vues": 36900,
+    "publie_le": "2026-10-29",
+    "accroche": "Paintings That Devour My Soul"
+  },
+  "type_bleo": "full_test",
+  "titre": {
+    "en": "Paintings Everyone Knows But Nobody Sees"
+  },
+  "legendes": {
+    "en": "#arthistory #painting #vangogh #degas #museum"
+  },
+  "musique": {
+    "titre": "la petite fille de la mer",
+    "url": "https://www.tiktok.com/music/la-petite-fille-de-la-mer-7315897876817824558"
+  },
+  "oeuvres": {
+    "images/oeuvres/vangogh-iris.jpg": {
+      "musee": "The Met",
+      "id": "436528",
+      "titre": "Irises",
+      "artiste": "Vincent van Gogh",
+      "date": "1890",
+      "url": "https://www.metmuseum.org/art/collection/search/436528"
+    },
+    "images/oeuvres/degas-classe-danse.jpg": {
+      "musee": "The Met",
+      "id": "438817",
+      "titre": "The Dance Class",
+      "artiste": "Edgar Degas",
+      "date": "1874",
+      "url": "https://www.metmuseum.org/art/collection/search/438817"
+    },
+    "images/oeuvres/lautrec-jardin-forest.jpg": {
+      "musee": "The Met",
+      "id": "437838",
+      "titre": "Woman in the Garden of Monsieur Forest",
+      "artiste": "Henri de Toulouse-Lautrec",
+      "date": "1889–91",
+      "url": "https://www.metmuseum.org/art/collection/search/437838"
+    },
+    "images/oeuvres/gauguin-paysage-tahiti.jpg": {
+      "musee": "The Met",
+      "id": "436451",
+      "titre": "Tahitian Landscape",
+      "artiste": "Paul Gauguin",
+      "date": "1892",
+      "url": "https://www.metmuseum.org/art/collection/search/436451"
+    }
+  },
+  "pinterest": {
+    "images/pinterest/pin-14.jpg": "https://www.pinterest.com/pin/1150669773577306230/"
+  },
+  "notes": "Full test (pods/ROUTINE.md §5.4) : accroche neuve de la famille « Paintings That… » de @mariadianatudor (« Paintings That Devour My Soul », 36,9 k vues, 29/10), même gabarit, même musique. Œuvres du domaine public au Met (Open Access, CC0), aucune déjà postée ce mois-ci. Faits vérifiés : Van Gogh, Iris (1890) : deux natures mortes d'iris en mai 1890 (Met, Van Gogh Museum) ; départ pour Auvers le 16 mai, mort le 29 juillet. Degas, La Classe de danse (1874) : la salle de l'Opéra de la rue Le Peletier, incendiée en octobre 1873 ; Jules Perrot au centre (notice du Met). Toulouse-Lautrec, Femme dans le jardin de M. Forest (1889-91) : jardin du père Forest à Montmartre. Gauguin, Paysage tahitien (1892) : premier séjour à Tahiti (1891-93). Slide Artura : version `cta B`, son logo sous le paragraphe, jamais une capture. Couverture : une vraie photo de musée prise sur Pinterest (épingle dans `pinterest`), jamais d'image IA.",
+  "slides": [
+    {
+      "type": "couverture",
+      "image": "images/pinterest/pin-14.jpg",
+      "en": {
+        "titre": "Paintings Everyone Knows But Nobody Sees"
+      }
+    },
+    {
+      "type": "oeuvre",
+      "image": "images/oeuvres/vangogh-iris.jpg",
+      "en": {
+        "titre": "Irises",
+        "texte": "is one of two still lifes of irises Van Gogh painted in May 1890, in his last days at the asylum in Saint-Rémy. He was about to leave for Auvers, where he would die that summer.",
+        "artiste": "Vincent van Gogh"
+      }
+    },
+    {
+      "type": "oeuvre",
+      "image": "images/oeuvres/degas-classe-danse.jpg",
+      "en": {
+        "titre": "The Dance Class",
+        "texte": "shows a rehearsal room at the Paris Opera that had burned down the year before. Degas painted it in 1874 from memory and from his drawings, with the old ballet master Jules Perrot in the middle.",
+        "artiste": "Edgar Degas"
+      }
+    },
+    {
+      "type": "oeuvre",
+      "image": "images/oeuvres/lautrec-jardin-forest.jpg",
+      "en": {
+        "titre": "Woman in the Garden of Monsieur Forest",
+        "texte": "was painted outdoors by Toulouse-Lautrec, better known for his nights at the Moulin Rouge. He often borrowed a neighbor's garden in Montmartre to paint his models in daylight.",
+        "artiste": "Henri de Toulouse-Lautrec"
+      }
+    },
+    {
+      "type": "artura",
+      "image": "images/oeuvres/gauguin-paysage-tahiti.jpg",
+      "en": {
+        "titre": "Tahitian Landscape",
+        "texte": "was painted in 1892, during Gauguin's first stay in Tahiti. I only noticed the horse grazing in the middle of the field because of Artura, which zooms into the details you'd miss.",
+        "artiste": "Paul Gauguin"
+      }
+    }
+  ]
+}

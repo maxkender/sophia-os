@@ -1,0 +1,103 @@
+{
+  "id": "md-027",
+  "source": {
+    "url": "https://www.tiktok.com/@mariadianatudor/photo/7702212317781560598",
+    "vues": 36900,
+    "publie_le": "2026-10-29",
+    "accroche": "Paintings That Devour My Soul"
+  },
+  "type_bleo": "full_test",
+  "titre": {
+    "en": "Paintings That Feel Like Home"
+  },
+  "legendes": {
+    "en": "#arthistory #painting #renoir #degas #museum"
+  },
+  "musique": {
+    "titre": "la petite fille de la mer",
+    "url": "https://www.tiktok.com/music/la-petite-fille-de-la-mer-7315897876817824558"
+  },
+  "oeuvres": {
+    "images/oeuvres/dehooch-jeune-couple.jpg": {
+      "musee": "The Met",
+      "id": "436675",
+      "titre": "Interior with a Young Couple",
+      "artiste": "Pieter de Hooch",
+      "date": "probably ca. 1662–65",
+      "url": "https://www.metmuseum.org/art/collection/search/436675"
+    },
+    "images/oeuvres/degas-repasseuse.jpg": {
+      "musee": "The Met",
+      "id": "436174",
+      "titre": "A Woman Ironing",
+      "artiste": "Edgar Degas",
+      "date": "1873",
+      "url": "https://www.metmuseum.org/art/collection/search/436174"
+    },
+    "images/oeuvres/renoir-mendes.jpg": {
+      "musee": "The Met",
+      "id": "438014",
+      "titre": "The Daughters of Catulle Mendès, Huguette (1871–1964), Claudine (1876–1937), and Helyonne (1879–1955)",
+      "artiste": "Auguste Renoir",
+      "date": "1888",
+      "url": "https://www.metmuseum.org/art/collection/search/438014"
+    },
+    "images/oeuvres/gauguin-theiere.jpg": {
+      "musee": "The Met",
+      "id": "437999",
+      "titre": "Still Life with Teapot and Fruit",
+      "artiste": "Paul Gauguin",
+      "date": "1896",
+      "url": "https://www.metmuseum.org/art/collection/search/437999"
+    }
+  },
+  "pinterest": {
+    "images/pinterest/pin-45.jpg": "https://www.pinterest.com/pin/809662839308612724/"
+  },
+  "notes": "Full test (pods/ROUTINE.md §5.4) : accroche neuve de la famille « Paintings That… » de @mariadianatudor (« Paintings That Devour My Soul », 36,9 k vues, 29/10), même gabarit, même musique. Œuvres du domaine public au Met (Open Access, CC0), aucune déjà postée ce mois-ci. Faits vérifiés : De Hooch, Intérieur avec un jeune couple (vers 1662-65) : installé à Amsterdam vers 1660-61. Degas, Femme repassant (1873) : série des repasseuses dans les années 1870. Renoir, Les Filles de Catulle Mendès (1888) : Huguette, Claudine et Helyonne, filles du poète et d'Augusta Holmès. Gauguin, Nature morte à la théière et aux fruits (1896) : Tahiti ; hommage à Cézanne (notice du Met). Slide Artura : version `cta C`, son logo sous le paragraphe, jamais une capture. Couverture : une vraie photo de musée prise sur Pinterest (épingle dans `pinterest`), jamais d'image IA.",
+  "slides": [
+    {
+      "type": "couverture",
+      "image": "images/pinterest/pin-45.jpg",
+      "en": {
+        "titre": "Paintings That Feel Like Home"
+      }
+    },
+    {
+      "type": "oeuvre",
+      "image": "images/oeuvres/dehooch-jeune-couple.jpg",
+      "en": {
+        "titre": "Interior with a Young Couple",
+        "texte": "opens one room onto another, then onto a sunlit street. Pieter de Hooch, who moved to Amsterdam around 1660, painted ordinary Dutch homes as if light itself lived there.",
+        "artiste": "Pieter de Hooch"
+      }
+    },
+    {
+      "type": "oeuvre",
+      "image": "images/oeuvres/degas-repasseuse.jpg",
+      "en": {
+        "titre": "A Woman Ironing",
+        "texte": "stands against a bright window, pressing down on a shirt with all her weight. Degas painted laundresses again and again in the 1870s, the women who worked all day to keep Paris clean.",
+        "artiste": "Edgar Degas"
+      }
+    },
+    {
+      "type": "artura",
+      "image": "images/oeuvres/renoir-mendes.jpg",
+      "en": {
+        "titre": "The Daughters of Catulle Mendès",
+        "texte": "are the three girls of a poet and the composer Augusta Holmès, playing at the piano in 1888. Artura gives me one painting a day and the story behind it; this one stayed with me.",
+        "artiste": "Auguste Renoir"
+      }
+    },
+    {
+      "type": "oeuvre",
+      "image": "images/oeuvres/gauguin-theiere.jpg",
+      "en": {
+        "titre": "Still Life with Teapot and Fruit",
+        "texte": "was painted in Tahiti in 1896, far from France. Gauguin set an ordinary teapot and mangoes on a white cloth, an homage to Cézanne, whose still lifes he admired.",
+        "artiste": "Paul Gauguin"
+      }
+    }
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "id": "md-024",
+  "source": {
+    "url": "https://www.tiktok.com/@mariadianatudor/photo/7702212317781560598",
+    "vues": 36900,
+    "publie_le": "2026-10-29",
+    "accroche": "Paintings That Devour My Soul"
+  },
+  "type_bleo": "full_test",
+  "titre": {
+    "en": "Paintings That Stopped Me In My Tracks"
+  },
+  "legendes": {
+    "en": "#arthistory #painting #franshals #memling #museum"
+  },
+  "musique": {
+    "titre": "la petite fille de la mer",
+    "url": "https://www.tiktok.com/music/la-petite-fille-de-la-mer-7315897876817824558"
+  },
+  "oeuvres": {
+    "images/oeuvres/hals-malle-babbe.jpg": {
+      "musee": "The Met",
+      "id": "436628",
+      "titre": "Barbara Claes (died 1663, called “Malle Babbe”)",
+      "artiste": "Frans Hals",
+      "date": "",
+      "url": "https://www.metmuseum.org/art/collection/search/436628"
+    },
+    "images/oeuvres/titien-gritti.jpg": {
+      "musee": "The Met",
+      "id": "437830",
+      "titre": "Doge Andrea Gritti (1455–1538)",
+      "artiste": "Titian",
+      "date": "",
+      "url": "https://www.metmuseum.org/art/collection/search/437830"
+    },
+    "images/oeuvres/memling-oeillet.jpg": {
+      "musee": "The Met",
+      "id": "437059",
+      "titre": "Young Woman with a Pink",
+      "artiste": "Hans Memling",
+      "date": "ca. 1485–90",
+      "url": "https://www.metmuseum.org/art/collection/search/437059"
+    }
+  },
+  "pinterest": {
+    "images/pinterest/pin-15.jpg": "https://www.pinterest.com/pin/154459462213855104/"
+  },
+  "notes": "Full test (pods/ROUTINE.md §5.4) : accroche neuve de la famille « Paintings That… » de @mariadianatudor (« Paintings That Devour My Soul », 36,9 k vues, 29/10), même gabarit, même musique. Œuvres du domaine public au Met (Open Access, CC0), aucune déjà postée ce mois-ci. Faits vérifiés : Hals (attribué), Malle Babbe : Barbara Claes, internée au Werkhuis de Haarlem (archives, 1646) où était aussi Pieter, fils de Hals ; la chouette sur l'épaule. Titien, Le Doge Andrea Gritti : doge de 1523 à sa mort en 1538 ; Titien peintre officiel de la République. Memling, Jeune femme à l'œillet (vers 1485-90) : l'œillet, symbole de fiançailles ; Memling actif à Bruges. Slide Artura : version `cta C`, son logo sous le paragraphe, jamais une capture. Couverture : une vraie photo de musée prise sur Pinterest (épingle dans `pinterest`), jamais d'image IA.",
+  "slides": [
+    {
+      "type": "couverture",
+      "image": "images/pinterest/pin-15.jpg",
+      "en": {
+        "titre": "Paintings That Stopped Me In My Tracks"
+      }
+    },
+    {
+      "type": "oeuvre",
+      "image": "images/oeuvres/hals-malle-babbe.jpg",
+      "en": {
+        "titre": "Malle Babbe",
+        "texte": "was a real woman, Barbara Claes, known in Haarlem as Mad Babs. Records show she was confined to the city workhouse, where Frans Hals's own son was also kept. Hals painted her laughing, an owl perched on her shoulder.",
+        "artiste": "Frans Hals"
+      }
+    },
+    {
+      "type": "oeuvre",
+      "image": "images/oeuvres/titien-gritti.jpg",
+      "en": {
+        "titre": "Doge Andrea Gritti",
+        "texte": "ruled Venice from 1523 until his death in 1538. Titian, the official painter of the Republic, gives him a heavy body, a fierce gaze and a hand that seems ready to strike the table.",
+        "artiste": "Titian"
+      }
+    },
+    {
+      "type": "artura",
+      "image": "images/oeuvres/memling-oeillet.jpg",
+      "en": {
+        "titre": "Young Woman with a Pink",
+        "texte": "holds a small red carnation, the flower of engagement in fifteenth-century Flanders. Memling painted her in Bruges around 1485. Artura gives me one painting a day and the story behind it; this one stayed with me.",
+        "artiste": "Hans Memling"
+      }
+    }
+  ]
+}

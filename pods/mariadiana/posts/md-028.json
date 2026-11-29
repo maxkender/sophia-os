@@ -1,0 +1,86 @@
+{
+  "id": "md-028",
+  "source": {
+    "url": "https://www.tiktok.com/@mariadianatudor/photo/7702212317781560598",
+    "vues": 36900,
+    "publie_le": "2026-10-29",
+    "accroche": "Paintings That Devour My Soul"
+  },
+  "type_bleo": "full_test",
+  "titre": {
+    "en": "Paintings That Feel Like Grief"
+  },
+  "legendes": {
+    "en": "#arthistory #painting #rembrandt #daumier #museum"
+  },
+  "musique": {
+    "titre": "la petite fille de la mer",
+    "url": "https://www.tiktok.com/music/la-petite-fille-de-la-mer-7315897876817824558"
+  },
+  "oeuvres": {
+    "images/oeuvres/rembrandt-titus.jpg": {
+      "musee": "The Met",
+      "id": "437420",
+      "titre": "Rembrandt's Son Titus (1641–1668)",
+      "artiste": "Rembrandt",
+      "date": "",
+      "url": "https://www.metmuseum.org/art/collection/search/437420"
+    },
+    "images/oeuvres/daumier-don-quichotte.jpg": {
+      "musee": "The Met",
+      "id": "436092",
+      "titre": "Don Quixote and the Dead Mule",
+      "artiste": "Honoré Daumier",
+      "date": "after 1864",
+      "url": "https://www.metmuseum.org/art/collection/search/436092"
+    },
+    "images/oeuvres/gainsborough-charlotte.jpg": {
+      "musee": "The Met",
+      "id": "436432",
+      "titre": "Queen Charlotte",
+      "artiste": "Thomas Gainsborough",
+      "date": "",
+      "url": "https://www.metmuseum.org/art/collection/search/436432"
+    }
+  },
+  "pinterest": {
+    "images/pinterest/pin-47.jpg": "https://www.pinterest.com/pin/859554278924850411/"
+  },
+  "notes": "Full test (pods/ROUTINE.md §5.4) : accroche neuve de la famille « Paintings That… » de @mariadianatudor (« Paintings That Devour My Soul », 36,9 k vues, 29/10), même gabarit, même musique. Œuvres du domaine public au Met (Open Access, CC0), aucune déjà postée ce mois-ci. Faits vérifiés : Rembrandt (et atelier), Titus : seul des quatre enfants de Rembrandt et Saskia à survivre ; mort en septembre 1668 à 26 ans ; Rembrandt mort le 4 octobre 1669. Daumier, Don Quichotte et la mule morte (après 1864) : thème repris à la fin de sa vie ; quasi aveugle ; Corot lui offre la maison de Valmondois (1874). Gainsborough, La Reine Charlotte : mariée à George III en 1761 jusqu'à sa mort en 1818 (57 ans) ; folie du roi. Slide Artura : version `cta A`, son logo sous le paragraphe, jamais une capture. Couverture : une vraie photo de musée prise sur Pinterest (épingle dans `pinterest`), jamais d'image IA.",
+  "slides": [
+    {
+      "type": "couverture",
+      "image": "images/pinterest/pin-47.jpg",
+      "en": {
+        "titre": "Paintings That Feel Like Grief"
+      }
+    },
+    {
+      "type": "oeuvre",
+      "image": "images/oeuvres/rembrandt-titus.jpg",
+      "en": {
+        "titre": "Rembrandt's Son Titus",
+        "texte": "shows the only one of Rembrandt's four children with Saskia to survive childhood. Titus died in 1668, at 26. Rembrandt died the following year, alone.",
+        "artiste": "Rembrandt"
+      }
+    },
+    {
+      "type": "oeuvre",
+      "image": "images/oeuvres/daumier-don-quichotte.jpg",
+      "en": {
+        "titre": "Don Quixote and the Dead Mule",
+        "texte": "finds the old knight stopped in a dark ravine before a dead animal. Daumier painted Don Quixote again and again at the end of his life, as he was going blind. His friend Corot bought him a house so he would not lose his home.",
+        "artiste": "Honoré Daumier"
+      }
+    },
+    {
+      "type": "artura",
+      "image": "images/oeuvres/gainsborough-charlotte.jpg",
+      "en": {
+        "titre": "Queen Charlotte",
+        "texte": "was married to George III for fifty-seven years and watched him slowly lose his mind. I learned to see how Gainsborough built her lace from a few quick strokes on Artura, one artwork a day with its story.",
+        "artiste": "Thomas Gainsborough"
+      }
+    }
+  ]
+}

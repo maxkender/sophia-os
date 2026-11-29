@@ -1,0 +1,103 @@
+{
+  "id": "md-026",
+  "source": {
+    "url": "https://www.tiktok.com/@mariadianatudor/photo/7702212317781560598",
+    "vues": 36900,
+    "publie_le": "2026-10-29",
+    "accroche": "Paintings That Devour My Soul"
+  },
+  "type_bleo": "full_test",
+  "titre": {
+    "en": "Paintings I Could Stare At For Hours"
+  },
+  "legendes": {
+    "en": "#arthistory #painting #vangogh #vermeer #museum"
+  },
+  "musique": {
+    "titre": "la petite fille de la mer",
+    "url": "https://www.tiktok.com/music/la-petite-fille-de-la-mer-7315897876817824558"
+  },
+  "oeuvres": {
+    "images/oeuvres/vangogh-cypres.jpg": {
+      "musee": "The Met",
+      "id": "437980",
+      "titre": "Cypresses",
+      "artiste": "Vincent van Gogh",
+      "date": "1889",
+      "url": "https://www.metmuseum.org/art/collection/search/437980"
+    },
+    "images/oeuvres/lorrain-troyennes.jpg": {
+      "musee": "The Met",
+      "id": "435908",
+      "titre": "The Trojan Women Setting Fire to Their Fleet",
+      "artiste": "Claude Lorrain (Claude Gellée)",
+      "date": "ca. 1643",
+      "url": "https://www.metmuseum.org/art/collection/search/435908"
+    },
+    "images/oeuvres/vermeer-luth.jpg": {
+      "musee": "The Met",
+      "id": "437880",
+      "titre": "Young Woman with a Lute",
+      "artiste": "Johannes Vermeer",
+      "date": "ca. 1662–63",
+      "url": "https://www.metmuseum.org/art/collection/search/437880"
+    },
+    "images/oeuvres/canaletto-grand-canal.jpg": {
+      "musee": "The Met",
+      "id": "438102",
+      "titre": "The Grand Canal, Venice, Looking Southeast, with the Campo della Carità to the Right",
+      "artiste": "Canaletto (Giovanni Antonio Canal)",
+      "date": "1730s",
+      "url": "https://www.metmuseum.org/art/collection/search/438102"
+    }
+  },
+  "pinterest": {
+    "images/pinterest/pin-24.jpg": "https://www.pinterest.com/pin/563018699550407/"
+  },
+  "notes": "Full test (pods/ROUTINE.md §5.4) : accroche neuve de la famille « Paintings That… » de @mariadianatudor (« Paintings That Devour My Soul », 36,9 k vues, 29/10), même gabarit, même musique. Œuvres du domaine public au Met (Open Access, CC0), aucune déjà postée ce mois-ci. Faits vérifiés : Van Gogh, Cyprès (juin 1889) : Saint-Rémy, entré à l'asile le 8 mai 1889 ; empâtements épais. Claude Lorrain, Les Troyennes incendiant leur flotte (vers 1643) : Énéide, livre V. Vermeer, Jeune femme au luth (vers 1662-63) : carte de l'Europe au mur (notice du Met). Canaletto, Le Grand Canal (438102) : en Angleterre de 1746 à 1755 environ ; tableau recadré pour retirer le bord et la mire de la photo. Slide Artura : version `cta B`, son logo sous le paragraphe, jamais une capture. Couverture : une vraie photo de musée prise sur Pinterest (épingle dans `pinterest`), jamais d'image IA.",
+  "slides": [
+    {
+      "type": "couverture",
+      "image": "images/pinterest/pin-24.jpg",
+      "en": {
+        "titre": "Paintings I Could Stare At For Hours"
+      }
+    },
+    {
+      "type": "oeuvre",
+      "image": "images/oeuvres/vangogh-cypres.jpg",
+      "en": {
+        "titre": "Cypresses",
+        "texte": "was painted in June 1889, only weeks after Van Gogh entered the asylum at Saint-Rémy. The paint is so thick it stands off the canvas, and the whole tree twists upward like a dark flame.",
+        "artiste": "Vincent van Gogh"
+      }
+    },
+    {
+      "type": "oeuvre",
+      "image": "images/oeuvres/lorrain-troyennes.jpg",
+      "en": {
+        "titre": "The Trojan Women Setting Fire to Their Fleet",
+        "texte": "tells a story from the Aeneid: tired of years at sea, the women of Troy set their own ships on fire so the journey can finally end. Claude painted it around 1643.",
+        "artiste": "Claude Lorrain"
+      }
+    },
+    {
+      "type": "artura",
+      "image": "images/oeuvres/vermeer-luth.jpg",
+      "en": {
+        "titre": "Young Woman with a Lute",
+        "texte": "tunes her instrument while looking out of the window, as if she is waiting for someone. I only noticed the map of Europe on the wall behind her because of Artura, which zooms into the details you'd miss.",
+        "artiste": "Johannes Vermeer"
+      }
+    },
+    {
+      "type": "oeuvre",
+      "image": "images/oeuvres/canaletto-grand-canal.jpg",
+      "en": {
+        "titre": "The Grand Canal, Venice",
+        "texte": "was painted by Canaletto, so loved by English collectors that he moved to London in 1746 and stayed almost ten years. Every window, gondola and ripple is there.",
+        "artiste": "Canaletto"
+      }
+    }
+  ]
+}

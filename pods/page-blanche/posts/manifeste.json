@@ -8281,6 +8281,33 @@
    "notes": "declinaison G2 de var-grille-1, cta C",
    "type_bleo": "declinaison",
    "parent_contenu_id": "dc0ff750-fbd0-4c3a-bdb8-cfccf8744c9d"
+  },
+  {
+   "post_id": "var-fatigue-2",
+   "url": "",
+   "publie_le": null,
+   "vues": null,
+   "slides": 6,
+   "legende": "#fatigue #energie #habitudes",
+   "musique": {
+    "titre": "hold the line",
+    "auteur": "drifting.",
+    "original": false,
+    "id": "7694570671943534599",
+    "url_tiktok": "https://www.tiktok.com/music/x-7694570671943534599"
+   },
+   "statut": "original",
+   "composition": {
+    "1": "7707007603754290464_1",
+    "2": "7707007603754290464_2",
+    "3": "7707007603754290464_3",
+    "4": "7707007603754290464_4",
+    "5": "7707007603754290464_6",
+    "6": "7689918962905124129_5"
+   },
+   "notes": "declinaison G2 de var-fatigue-1, cta A",
+   "type_bleo": "declinaison",
+   "parent_contenu_id": "60f61aa1-9da3-4ddb-96ec-24c78876e07d"
   }
  ]
 }

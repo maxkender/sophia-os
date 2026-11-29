@@ -1,0 +1,268 @@
+{
+ "id": "sz-003",
+ "source": {
+  "url": "https://www.tiktok.com/@ssazem/photo/7697691520207506701",
+  "vues": 38500,
+  "publie_le": "2026-10-17",
+  "accroche": "i won't tell anyone my spark is back but there will be signs."
+ },
+ "titre": {
+  "en": "i won't tell anyone my spark is back but there will be signs.",
+  "de": "ich sage niemandem, dass mein funke zurück ist, aber es wird zeichen geben.",
+  "it": "non dirò a nessuno che la mia scintilla è tornata, ma ci saranno dei segnali.",
+  "hu": "nem mondom el senkinek, hogy visszajött a szikrám, de lesznek jelek.",
+  "sr": "neću nikome reći da mi se iskra vratila, ali biće znakova.",
+  "tr": "kıvılcımımın geri döndüğünü kimseye söylemeyeceğim, ama işaretler olacak.",
+  "el": "δεν θα πω σε κανέναν ότι η σπίθα μου γύρισε, αλλά θα υπάρξουν σημάδια.",
+  "ro": "n-o să spun nimănui că scânteia mea s-a întors, dar vor fi semne."
+ },
+ "legendes": {
+  "en": "#fyp #venting",
+  "de": "#fyp #venting",
+  "it": "#fyp #venting",
+  "hu": "#fyp #venting",
+  "sr": "#fyp #venting",
+  "tr": "#fyp #venting",
+  "el": "#fyp #venting",
+  "ro": "#fyp #venting"
+ },
+ "musique": {
+  "titre": "original sound - Matt",
+  "url": "https://www.tiktok.com/music/original-sound-7638059143613434654"
+ },
+ "compte": {
+  "images/compte/chien-champ.jpg": {
+   "post": "https://www.tiktok.com/@ssazem/photo/7694728181189807373",
+   "slide": 4
+  },
+  "images/compte/manchot-plage.jpg": {
+   "post": "https://www.tiktok.com/@ssazem/photo/7698332229134552334",
+   "slide": 3
+  },
+  "images/compte/train-fenetre.jpg": {
+   "post": "https://www.tiktok.com/@ssazem/photo/7697422256447753486",
+   "slide": 2
+  },
+  "images/compte/singe-gilet.jpg": {
+   "post": "https://www.tiktok.com/@ssazem/photo/7688795724003216653",
+   "slide": 3
+  },
+  "images/compte/chien-barriere.jpg": {
+   "post": "https://www.tiktok.com/@ssazem/photo/7693145783679454477",
+   "slide": 4
+  }
+ },
+ "notes": "Remake de son 3e post « i won't tell anyone my spark is back but there will be signs. » (38,5 k vues, 985 enregistrements, 17/10 ; #fyp #venting, original sound - Matt) : ses phrases 1, 2, 3 et 5 telles quelles, dans sa mise en page. Ses photos de ce post (un acteur, Spider-Man ; les manchots et le jeune homme, sur ciel à nuages ou ville, mal effaçables) écartées : le singe au gilet rouge (« you're at your best », 26 k), le manchot sur la plage (« what matters most », 10,3 k), la fenêtre de train (« and there's always another train », 17,6 k), le chien au champ (« what you want is closer », 9 k, sous la slide Sophia) et le chien à la barrière (« current priority is peace », 16,3 k), textes effacés par `npm run compte`, sans IA. Slide Sophia (4) à la place de sa phrase 4 (« the path reveals itself only to those who move. ») : cta C. Traduit à la main en de, it, hu, sr (latin), tr, el, ro.",
+ "slides": [
+  {
+   "type": "citation",
+   "image": "images/compte/singe-gilet.jpg",
+   "encre": "noir",
+   "place": {
+    "x": 600,
+    "droite": 1260,
+    "base": 300
+   },
+   "en": {
+    "gauche": "i won't tell\nanyone my spark\nis back",
+    "droite": "but there will\nbe signs."
+   },
+   "de": {
+    "gauche": "ich sage niemandem,\ndass mein funke\nzurück ist,",
+    "droite": "aber es wird\nzeichen geben."
+   },
+   "it": {
+    "gauche": "non dirò a nessuno\nche la mia scintilla\nè tornata,",
+    "droite": "ma ci saranno\ndei segnali."
+   },
+   "hu": {
+    "gauche": "nem mondom el\nsenkinek, hogy\nvisszajött a szikrám,",
+    "droite": "de lesznek\njelek."
+   },
+   "sr": {
+    "gauche": "neću nikome reći\nda mi se iskra\nvratila,",
+    "droite": "ali biće\nznakova."
+   },
+   "tr": {
+    "gauche": "kıvılcımımın geri\ndöndüğünü kimseye\nsöylemeyeceğim,",
+    "droite": "ama işaretler\nolacak."
+   },
+   "el": {
+    "gauche": "δεν θα πω σε κανέναν\nότι η σπίθα μου\nγύρισε,",
+    "droite": "αλλά θα υπάρξουν\nσημάδια."
+   },
+   "ro": {
+    "gauche": "n-o să spun nimănui\ncă scânteia mea\ns-a întors,",
+    "droite": "dar vor fi\nsemne."
+   }
+  },
+  {
+   "type": "citation",
+   "image": "images/compte/manchot-plage.jpg",
+   "encre": "noir",
+   "place": {
+    "x": 648,
+    "droite": 1253,
+    "base": 382
+   },
+   "en": {
+    "gauche": "a million likes\nwill never\nbe enough,",
+    "droite": "if you don't\nlike yourself."
+   },
+   "de": {
+    "gauche": "eine million likes\nreicht nie,",
+    "droite": "wenn du\ndich selbst\nnicht magst."
+   },
+   "it": {
+    "gauche": "un milione di like\nnon basterà mai,",
+    "droite": "se non ti piaci\nda solo."
+   },
+   "hu": {
+    "gauche": "egymillió lájk\nsem lesz elég,",
+    "droite": "ha nem szereted\nönmagad."
+   },
+   "sr": {
+    "gauche": "milion lajkova\nnikad neće biti\ndovoljno,",
+    "droite": "ako ne voliš\nsebe."
+   },
+   "tr": {
+    "gauche": "bir milyon beğeni\nasla yetmez,",
+    "droite": "kendini\nsevmiyorsan."
+   },
+   "el": {
+    "gauche": "ένα εκατομμύριο\nlike δεν θα φτάσουν\nποτέ,",
+    "droite": "αν δεν αγαπάς\nτον εαυτό σου."
+   },
+   "ro": {
+    "gauche": "un milion\nde like-uri nu vor\najunge niciodată,",
+    "droite": "dacă nu te\nplaci pe tine."
+   }
+  },
+  {
+   "type": "citation",
+   "image": "images/compte/train-fenetre.jpg",
+   "encre": "noir",
+   "place": {
+    "x": 552,
+    "droite": 1049,
+    "base": 525
+   },
+   "en": {
+    "gauche": "anything you\nlose",
+    "droite": "by being real\nis fake."
+   },
+   "de": {
+    "gauche": "alles, was du\nverlierst,",
+    "droite": "weil du\necht bist,\nist unecht."
+   },
+   "it": {
+    "gauche": "tutto ciò\nche perdi",
+    "droite": "essendo vero\nè falso."
+   },
+   "hu": {
+    "gauche": "bármi, amit\nelveszítesz,",
+    "droite": "mert önmagad\nvagy,\nhamis volt."
+   },
+   "sr": {
+    "gauche": "sve što izgubiš",
+    "droite": "zato što si\niskren je lažno."
+   },
+   "tr": {
+    "gauche": "gerçek olduğun\niçin kaybettiğin",
+    "droite": "her şey\nsahteydi."
+   },
+   "el": {
+    "gauche": "ό,τι χάνεις",
+    "droite": "επειδή είσαι\nαληθινός,\nήταν ψεύτικο."
+   },
+   "ro": {
+    "gauche": "orice pierzi",
+    "droite": "fiind real\neste fals."
+   }
+  },
+  {
+   "type": "sophia",
+   "image": "images/compte/chien-champ.jpg",
+   "encre": "noir",
+   "place": {
+    "x": 480,
+    "droite": 1130,
+    "base": 330
+   },
+   "en": {
+    "gauche": "ten minutes a day\non Sophia",
+    "droite": "and i finally feel\nlike i'm growing."
+   },
+   "de": {
+    "gauche": "zehn minuten am tag\nauf Sophia",
+    "droite": "und ich spüre\nendlich, wie ich\nwachse."
+   },
+   "it": {
+    "gauche": "dieci minuti\nal giorno su Sophia",
+    "droite": "e finalmente sento\nche sto crescendo."
+   },
+   "hu": {
+    "gauche": "napi tíz perc\na Sophia\nalkalmazásban",
+    "droite": "és végre érzem,\nhogy fejlődöm."
+   },
+   "sr": {
+    "gauche": "deset minuta dnevno\nu aplikaciji Sophia",
+    "droite": "i konačno osećam\nda rastem."
+   },
+   "tr": {
+    "gauche": "Sophia'da\ngünde on dakika",
+    "droite": "ve sonunda\nbüyüdüğümü\nhissediyorum."
+   },
+   "el": {
+    "gauche": "δέκα λεπτά τη μέρα\nστο Sophia",
+    "droite": "και επιτέλους\nνιώθω\nότι μεγαλώνω."
+   },
+   "ro": {
+    "gauche": "zece minute pe zi\npe Sophia",
+    "droite": "și în sfârșit simt\ncă cresc."
+   }
+  },
+  {
+   "type": "citation",
+   "image": "images/compte/chien-barriere.jpg",
+   "encre": "blanc",
+   "place": {
+    "x": 336,
+    "droite": 1200,
+    "base": 455
+   },
+   "en": {
+    "gauche": "let's not try to\nfigure out",
+    "droite": "everything at\nonce."
+   },
+   "de": {
+    "gauche": "lass uns nicht\nversuchen, alles",
+    "droite": "auf einmal\nzu verstehen."
+   },
+   "it": {
+    "gauche": "non cerchiamo\ndi capire",
+    "droite": "tutto\nin una volta."
+   },
+   "hu": {
+    "gauche": "ne próbáljunk\nmindent",
+    "droite": "egyszerre\nkitalálni."
+   },
+   "sr": {
+    "gauche": "hajde da ne\npokušavamo da shvatimo",
+    "droite": "sve\nodjednom."
+   },
+   "tr": {
+    "gauche": "her şeyi\nbir anda",
+    "droite": "çözmeye\nçalışmayalım."
+   },
+   "el": {
+    "gauche": "ας μην προσπαθούμε\nνα τα καταλάβουμε",
+    "droite": "όλα\nμαζί."
+   },
+   "ro": {
+    "gauche": "hai să nu încercăm\nsă înțelegem",
+    "droite": "totul\ndintr-odată."
+   }
+  }
+ ]
+}

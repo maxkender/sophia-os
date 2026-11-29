@@ -176,5 +176,100 @@
     770
    ]
   ]
+ },
+ "images/compte/manchot-plage.jpg": {
+  "post": "https://www.tiktok.com/@ssazem/photo/7698332229134552334",
+  "slide": 3,
+  "encre_effacee": "noir",
+  "zones": [
+   [
+    638,
+    326,
+    1066,
+    490
+   ],
+   [
+    866,
+    458,
+    1263,
+    622
+   ]
+  ]
+ },
+ "images/compte/chien-champ.jpg": {
+  "post": "https://www.tiktok.com/@ssazem/photo/7694728181189807373",
+  "slide": 4,
+  "encre_effacee": "noir",
+  "zones": [
+   [
+    470,
+    314,
+    754,
+    478
+   ],
+   [
+    662,
+    446,
+    1133,
+    610
+   ]
+  ]
+ },
+ "images/compte/chien-barriere.jpg": {
+  "post": "https://www.tiktok.com/@ssazem/photo/7693145783679454477",
+  "slide": 4,
+  "encre_effacee": "blanc",
+  "zones": [
+   [
+    326,
+    398,
+    567,
+    574
+   ],
+   [
+    1003,
+    547,
+    1210,
+    723
+   ]
+  ]
+ },
+ "images/compte/singe-gilet.jpg": {
+  "post": "https://www.tiktok.com/@ssazem/photo/7688795724003216653",
+  "slide": 3,
+  "encre_effacee": "noir",
+  "zones": [
+   [
+    662,
+    369,
+    1078,
+    533
+   ],
+   [
+    825,
+    506,
+    1270,
+    682
+   ]
+  ]
+ },
+ "images/compte/train-fenetre.jpg": {
+  "post": "https://www.tiktok.com/@ssazem/photo/7697422256447753486",
+  "slide": 2,
+  "encre_effacee": "noir",
+  "zones": [
+   [
+    542,
+    470,
+    893,
+    639
+   ],
+   [
+    806,
+    619,
+    1059,
+    790
+   ]
+  ]
  }
 }

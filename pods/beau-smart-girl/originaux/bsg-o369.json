@@ -1,0 +1,60 @@
+{
+  "source_id": "bsg-o369",
+  "type_bleo": "full_test",
+  "titre": "comment je découvre l'opéra sans m'ennuyer #opera #musique #pourtoi",
+  "musique_titre": "the path less travelled",
+  "musique_url": "https://www.tiktok.com/music/the-path-less-travelled-7323527063020619777",
+  "inspirations": [],
+  "notes": "full test. Accroche jamais faite chez nous, sans thème gagnant connu du label. cta C. Différent de bsg-o232 (première sortie à l'opéra) : découverte à la maison. Œuvres connues, sans date. Routine du 29/11 sur BLEO (par_jour 18 ; toute la banque d'images, slide Sophia jamais sur une personne reconnaissable ni sur une appli concurrente ; son en rotation). Jauge : 5 full tests et 13 déclinaisons ; seule la ligne 2 de la boîte se décline, donc 1 déclinaison et 17 full tests. Lignes sautées : 1, 10, 13 à 16 (« backed by science », bienfaits invérifiables), 3 et 5 (accroches de plus de 120 caractères), 4 (accroche exigée bancale), 6 (« tinas ai »), 7 (« neurosciences »), 8 (« je notes »), 9 (« ge things »), 11 (« enterimarnt »), 12 (« other then »).",
+  "slides": [
+    {
+      "position": 1,
+      "media_id": "0393d48f",
+      "texte_overlay": "comment je découvre l'opéra\nsans m'ennuyer",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    },
+    {
+      "position": 2,
+      "media_id": "be8030c0",
+      "texte_overlay": "si tu ne testes qu'un truc de cette liste :\napprendre un truc sur le monde chaque matin, pendant 7 jours.\ntu me diras.",
+      "texte_sophia": "si tu ne testes qu'un truc de cette liste :\nl'appli Sophia chaque matin, pendant 7 jours.\ntu me diras.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    },
+    {
+      "position": 3,
+      "media_id": "103a55a6",
+      "texte_overlay": "1. je commence par les airs célèbres\n\ncarmen, la traviata, la flûte enchantée.\ndéjà entendus sans le savoir.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    },
+    {
+      "position": 4,
+      "media_id": "015bccc2",
+      "texte_overlay": "2. je lis l'histoire avant\n\nles intrigues sont dignes\ndes meilleures séries.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    },
+    {
+      "position": 5,
+      "texte_overlay": "3. j'écoute un acte, pas tout\n\nun soir, un acte.\nça suffit.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg",
+      "media_id": "65906a22"
+    },
+    {
+      "position": 6,
+      "texte_overlay": "4. je regarde une captation\n\nles décors, les costumes,\nles voix en vrai.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg",
+      "media_id": "81aedcf0"
+    },
+    {
+      "position": 7,
+      "texte_overlay": "5. je choisis une voix préférée\n\nsoprano, mezzo, ténor.\non s'attache vite.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg",
+      "media_id": "55266a0a"
+    },
+    {
+      "position": 8,
+      "texte_overlay": "tu as un air d'opéra préféré ?",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg",
+      "media_id": "5cafd7e7"
+    }
+  ]
+}

@@ -1,0 +1,150 @@
+{
+  "id": "rt-020",
+  "type_bleo": "full_test",
+  "titre": {
+    "en": "ancient tech that still blows my mind"
+  },
+  "legendes": {
+    "en": "people thousands of years ago figured out things we still use today, without electricity, computers or even paper sometimes.\n\nengineering, writing and numbers, the sky, everyday life, and the seven wonders.\n\npick one and try not to be impressed.\n\nsave this for ur next history rabbit hole.\n\n#history #ancienthistory #learning #curiosity #studytok"
+  },
+  "musique": {
+    "titre": "original sound - starxedittt",
+    "url": "https://www.tiktok.com/music/original-sound-7661656522539223815"
+  },
+  "banque": {
+    "images/banque/carte-mediterranee.jpg": "3dab1a06-c47f-4b36-987e-79e1da692074",
+    "images/banque/gravure-village.jpg": "5343de95-d7e0-4d76-8a84-7149ee98cdc5"
+  },
+  "notes": "Full test, sans post source : format et famille de @raretheory_ (« topic to research when u're bored », 652,5 k et 151,1 k), même gabarit, même musique. Accroche neuve. Inventions et sites réels, vérifiés, sans arme ni guerre. Slide Sophia (4, « 03 — where i start ») : son LOGO, jamais une capture ; cta B. Photos : carte ancienne stylisée de la Méditerranée (3dab1a06), gravure ancienne d'un village (5343de95, domaine public), sans texte lisible.",
+  "slides": [
+    {
+      "type": "couverture",
+      "photos": [
+        {
+          "image": "images/banque/carte-mediterranee.jpg",
+          "cadrage": {
+            "y": 0.5
+          }
+        },
+        {
+          "image": "images/banque/gravure-village.jpg",
+          "cadrage": {
+            "y": 0.45
+          }
+        }
+      ],
+      "en": {
+        "titre": "ancient tech that still\nblows my mind",
+        "sous_titre": "no electricity needed"
+      }
+    },
+    {
+      "type": "categorie",
+      "en": {
+        "titre": "Ancient Engineering",
+        "sujets": [
+          "Roman Concrete",
+          "Persian Qanats",
+          "Yakhchāls",
+          "Archimedes' Screw",
+          "The Lighthouse of Alexandria",
+          "Indian Stepwells",
+          "The Great Wall of China",
+          "The Pont du Gard",
+          "The Grand Canal of China",
+          "Inca Stonework",
+          "The Diolkos"
+        ]
+      }
+    },
+    {
+      "type": "categorie",
+      "en": {
+        "titre": "Writing & Numbers",
+        "sujets": [
+          "Cuneiform",
+          "Egyptian Hieroglyphs",
+          "The Phoenician Alphabet",
+          "Inca Quipu",
+          "Babylonian Base 60",
+          "Chinese Oracle Bones",
+          "Linear B",
+          "Maya Numerals",
+          "The Abacus",
+          "Papyrus Scrolls",
+          "The Rhind Papyrus"
+        ]
+      }
+    },
+    {
+      "type": "sophia",
+      "en": {
+        "titre": "where i start",
+        "paragraphes": [
+          "before i go down a rabbit hole, i do the 10-minute lesson on Sophia. one short lesson a day: history, philosophy, science, geopolitics, literature, economics.",
+          "each one is written by actual professors and ends with a little quiz. ancient history is the one i keep coming back to."
+        ]
+      }
+    },
+    {
+      "type": "categorie",
+      "en": {
+        "titre": "Reading the Sky",
+        "sujets": [
+          "The Maya Venus Table",
+          "Chankillo",
+          "Ulugh Beg's Observatory",
+          "Jantar Mantar",
+          "The Astrolabe",
+          "The Dendera Zodiac",
+          "The Dunhuang Star Chart",
+          "Newgrange",
+          "The Egyptian Calendar",
+          "Sundials",
+          "The Saros Cycle"
+        ]
+      }
+    },
+    {
+      "type": "categorie",
+      "en": {
+        "titre": "Everyday Life",
+        "sujets": [
+          "Roman Baths",
+          "Senet",
+          "The Royal Game of Ur",
+          "Silk Making",
+          "Glassblowing",
+          "The First Coins",
+          "Ancient Bread",
+          "Soap Making",
+          "Paper in Han China",
+          "Water Clocks",
+          "Ancient Libraries"
+        ]
+      }
+    },
+    {
+      "type": "categorie",
+      "en": {
+        "titre": "The Seven Wonders",
+        "sujets": [
+          "The Great Pyramid of Giza",
+          "The Hanging Gardens of Babylon",
+          "The Temple of Artemis",
+          "The Statue of Zeus",
+          "The Mausoleum at Halicarnassus",
+          "The Colossus of Rhodes",
+          "The Lighthouse of Pharos"
+        ]
+      }
+    },
+    {
+      "type": "fin",
+      "en": {
+        "texte": "save this and pick one invention tonight. look up how it worked, then try to explain it to someone tomorrow.",
+        "gras": "OR.. keep thinking people back then knew nothing."
+      }
+    }
+  ]
+}

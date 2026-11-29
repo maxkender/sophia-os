@@ -1,0 +1,159 @@
+{
+  "id": "rt-018",
+  "type_bleo": "full_test",
+  "titre": {
+    "en": "topics that make history class finally make sense"
+  },
+  "legendes": {
+    "en": "history felt like a list of dates until i started looking up the stories behind them.\n\nancient greece, rome, the middle ages, the renaissance and the industrial revolution, the parts teachers rush through.\n\npick one and the rest of history starts clicking into place.\n\nsave this before ur next history test.\n\n#history #learning #curiosity #studytok #selfimprovement"
+  },
+  "musique": {
+    "titre": "original sound - starxedittt",
+    "url": "https://www.tiktok.com/music/original-sound-7661656522539223815"
+  },
+  "banque": {
+    "images/banque/chateau-ruines.jpg": "42992f82-c0da-496f-a8b3-75853a570c69",
+    "images/banque/site-antique.jpg": "205c4134-4517-40f6-add8-5091d601b99d"
+  },
+  "notes": "Full test, sans post source : format et famille de @raretheory_ (« topic to research when u're bored », 652,5 k et 151,1 k), même gabarit, même musique. Accroche neuve. Sujets réels, vérifiés, d'histoire générale, sans guerre ni sujet politique brûlant. Slide Sophia (4, « 03 — how it finally clicked ») : son LOGO, jamais une capture ; cta C. Photos : ruines d'un château sur la pelouse (42992f82), site antique de fouilles (205c4134), sans personne ni texte.",
+  "slides": [
+    {
+      "type": "couverture",
+      "photos": [
+        {
+          "image": "images/banque/chateau-ruines.jpg",
+          "cadrage": {
+            "y": 0.5
+          }
+        },
+        {
+          "image": "images/banque/site-antique.jpg",
+          "cadrage": {
+            "x": 0.5,
+            "y": 0.6
+          }
+        }
+      ],
+      "en": {
+        "titre": "topics that make\nhistory class finally\nmake sense"
+      }
+    },
+    {
+      "type": "categorie",
+      "en": {
+        "titre": "Ancient Greece",
+        "sujets": [
+          "Athenian Democracy",
+          "The Ancient Olympic Games",
+          "The Oracle of Delphi",
+          "The Library of Pergamon",
+          "Greek Theatre",
+          "The Parthenon",
+          "Sparta's Education System",
+          "The Golden Age of Pericles",
+          "Homer and the Oral Tradition",
+          "Hellenistic Alexandria",
+          "Greek Mathematics",
+          "The Agora"
+        ]
+      }
+    },
+    {
+      "type": "categorie",
+      "en": {
+        "titre": "Ancient Rome",
+        "sujets": [
+          "The Roman Republic",
+          "The Senate",
+          "Roman Law",
+          "Roman Roads",
+          "Aqueducts",
+          "Roman Concrete",
+          "The Pax Romana",
+          "Latin and Its Legacy",
+          "The Colosseum",
+          "Pompeii and Herculaneum",
+          "Roman Baths",
+          "The Roman Calendar"
+        ]
+      }
+    },
+    {
+      "type": "sophia",
+      "en": {
+        "titre": "how it finally clicked",
+        "paragraphes": [
+          "Sophia gives me one lesson a day, written by actual professors, with a little quiz after. history, philosophy, science, geopolitics, literature, economics.",
+          "10 minutes a day, and history went from my worst subject to the one i actually enjoy."
+        ]
+      }
+    },
+    {
+      "type": "categorie",
+      "en": {
+        "titre": "The Middle Ages",
+        "sujets": [
+          "Feudalism",
+          "Monasteries",
+          "Medieval Guilds",
+          "Gothic Architecture",
+          "Illuminated Manuscripts",
+          "The Magna Carta",
+          "The First Universities",
+          "The House of Wisdom",
+          "Medieval Trade Fairs",
+          "Castles",
+          "Knights and Chivalry",
+          "The Domesday Book"
+        ]
+      }
+    },
+    {
+      "type": "categorie",
+      "en": {
+        "titre": "The Renaissance",
+        "sujets": [
+          "The Medici",
+          "Humanism",
+          "Florence",
+          "Patronage",
+          "Linear Perspective",
+          "Leonardo's Notebooks",
+          "The Printing Revolution",
+          "Copernicus",
+          "Galileo",
+          "Shakespeare's Globe",
+          "Renaissance Venice",
+          "The Reformation"
+        ]
+      }
+    },
+    {
+      "type": "categorie",
+      "en": {
+        "titre": "The Industrial Revolution",
+        "sujets": [
+          "The Spinning Jenny",
+          "Coal and Iron",
+          "Steam Power",
+          "Factories",
+          "Railways",
+          "Canals",
+          "Urbanization",
+          "The Luddites",
+          "Child Labour Laws",
+          "Standard Time",
+          "The Great Exhibition of 1851",
+          "The Telegraph Age"
+        ]
+      }
+    },
+    {
+      "type": "fin",
+      "en": {
+        "texte": "save this before ur next history class. pick one era, read about it for 20 minutes, and see how much more the next lesson makes sense.",
+        "gras": "OR.. keep memorizing dates."
+      }
+    }
+  ]
+}

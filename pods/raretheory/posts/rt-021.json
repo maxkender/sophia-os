@@ -1,0 +1,154 @@
+{
+  "id": "rt-021",
+  "type_bleo": "full_test",
+  "titre": {
+    "en": "nature topics that will make u love this planet"
+  },
+  "legendes": {
+    "en": "the more i learn about nature, the less i want to scroll and the more i want to go outside.\n\ntrees that talk, animals that are way smarter than we think, the biggest journeys on earth, plants doing impossible things, and the deep blue.\n\npick one and go see the world a bit differently.\n\nsave this for ur next bored afternoon.\n\n#nature #learning #curiosity #studytok #selfimprovement"
+  },
+  "musique": {
+    "titre": "original sound - starxedittt",
+    "url": "https://www.tiktok.com/music/original-sound-7661656522539223815"
+  },
+  "banque": {
+    "images/banque/feuilles-plante.jpg": "c8b6f398-b7b4-4dfb-adc4-3b8d0981d8f0",
+    "images/banque/plantes-fenetre.jpg": "f6ffce97-0538-49eb-b569-036bbcefa282"
+  },
+  "notes": "Full test, sans post source : format et famille de @raretheory_ (« topic to research when u're bored », 652,5 k et 151,1 k), même gabarit, même musique. Accroche neuve. Sujets réels, vérifiés, rien de violent ni de médical ni de politique (rien sur le climat militant). Slide Sophia (5, « 04 — what i do first ») : son LOGO, jamais une capture ; cta C. Photos : boutures de plantes sur du papier (c8b6f398, cadrée sans le sac de terreau), plantes et arrosoir dans un jardin (f6ffce97), sans personne ni marque.",
+  "slides": [
+    {
+      "type": "couverture",
+      "photos": [
+        {
+          "image": "images/banque/feuilles-plante.jpg",
+          "cadrage": {
+            "x": 0.6,
+            "y": 0.6
+          }
+        },
+        {
+          "image": "images/banque/plantes-fenetre.jpg",
+          "cadrage": {
+            "x": 0.55,
+            "y": 0.55
+          }
+        }
+      ],
+      "en": {
+        "titre": "nature topics that\nwill make u love\nthis planet"
+      }
+    },
+    {
+      "type": "categorie",
+      "en": {
+        "titre": "Trees",
+        "sujets": [
+          "The Wood Wide Web",
+          "Tree Rings",
+          "General Sherman",
+          "Baobabs",
+          "Banyan Trees",
+          "Dragon's Blood Trees",
+          "Rainbow Eucalyptus",
+          "Ginkgo Biloba",
+          "Giant Sequoias",
+          "Mangroves",
+          "How Trees Talk"
+        ]
+      }
+    },
+    {
+      "type": "categorie",
+      "en": {
+        "titre": "Animal Minds",
+        "sujets": [
+          "Elephant Memory",
+          "Dolphin Signature Whistles",
+          "Alex the Parrot",
+          "Chimpanzee Tool Use",
+          "Ravens Planning Ahead",
+          "Whale Culture",
+          "Prairie Dog Calls",
+          "Ants That Farm Fungus",
+          "Pigs' Intelligence",
+          "Self-Recognition in Animals",
+          "The Language of Bees"
+        ]
+      }
+    },
+    {
+      "type": "categorie",
+      "en": {
+        "titre": "The Great Migrations",
+        "sujets": [
+          "The Wildebeest Migration",
+          "Salmon Runs",
+          "Humpback Whale Routes",
+          "The Red Crabs of Christmas Island",
+          "Eels and the Sargasso Sea",
+          "Caribou Herds",
+          "The Bar-Tailed Godwit",
+          "Sea Turtles Returning Home",
+          "Dragonfly Migrations",
+          "Hummingbird Journeys"
+        ]
+      }
+    },
+    {
+      "type": "sophia",
+      "en": {
+        "titre": "what i do first",
+        "paragraphes": [
+          "i don't research all of this from scratch. every night i do one short lesson on Sophia: history, philosophy, science, geopolitics, literature, economics.",
+          "they're written by actual professors, with a little quiz after. the science ones made me notice how much is happening outside my window."
+        ]
+      }
+    },
+    {
+      "type": "categorie",
+      "en": {
+        "titre": "Plants Doing the Impossible",
+        "sujets": [
+          "Photosynthesis",
+          "Heliotropism",
+          "Bamboo Growth",
+          "Welwitschia",
+          "Rafflesia",
+          "The Svalbard Seed Vault",
+          "Plant Communication",
+          "Phyllotaxis",
+          "Seeds That Wait for Fire",
+          "The Oldest Seeds Ever Grown",
+          "Lotus Leaves"
+        ]
+      }
+    },
+    {
+      "type": "categorie",
+      "en": {
+        "titre": "The Blue Planet",
+        "sujets": [
+          "The Great Barrier Reef",
+          "Seagrass",
+          "Phytoplankton",
+          "The Twilight Zone",
+          "Whale Falls",
+          "Tides",
+          "Ocean Gyres",
+          "Coral Spawning",
+          "Bioluminescent Plankton",
+          "Kelp",
+          "Ocean Acidity"
+        ]
+      }
+    },
+    {
+      "type": "fin",
+      "en": {
+        "texte": "save this and pick one topic. then go outside for ten minutes and look for it.",
+        "gras": "OR.. stay inside on ur phone."
+      }
+    }
+  ]
+}

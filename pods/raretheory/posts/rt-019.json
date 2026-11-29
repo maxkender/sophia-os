@@ -1,0 +1,157 @@
+{
+  "id": "rt-019",
+  "type_bleo": "full_test",
+  "titre": {
+    "en": "space topics that will make u feel tiny"
+  },
+  "legendes": {
+    "en": "nothing fixes ur problems like remembering how big the universe actually is.\n\nthe scale of everything, stars that dwarf our sun, our own solar system, the missions that went out there, and galaxies colliding in slow motion.\n\npick one and feel very small, in a good way.\n\nsave this for ur next late night.\n\n#space #astronomy #learning #curiosity #studytok"
+  },
+  "musique": {
+    "titre": "original sound - starxedittt",
+    "url": "https://www.tiktok.com/music/original-sound-7661656522539223815"
+  },
+  "banque": {
+    "images/banque/voie-lactee.jpg": "01e5edfe-cc34-44ee-b80f-a1d78dbd0638",
+    "images/banque/nebuleuse.jpg": "031cf3bc-2b0f-4aa8-b5ae-582e8d71f5c2"
+  },
+  "notes": "Full test, sans post source : format et famille de @raretheory_ (« topic to research when u're bored », 652,5 k et 151,1 k), même gabarit, même musique. Accroche neuve. Objets et missions réels, vérifiés (pas de mission avec victimes). Slide Sophia (5, « 04 — one lesson a night ») : son LOGO, jamais une capture ; cta A. Photos : illustration de voie lactée (01e5edfe), illustration de nébuleuse (031cf3bc), sans texte.",
+  "slides": [
+    {
+      "type": "couverture",
+      "photos": [
+        {
+          "image": "images/banque/voie-lactee.jpg",
+          "cadrage": {
+            "y": 0.5
+          }
+        },
+        {
+          "image": "images/banque/nebuleuse.jpg",
+          "cadrage": {
+            "x": 0.55,
+            "y": 0.5
+          }
+        }
+      ],
+      "en": {
+        "titre": "space topics that\nwill make u feel tiny",
+        "sous_titre": "in a good way"
+      }
+    },
+    {
+      "type": "categorie",
+      "en": {
+        "titre": "The Scale of Everything",
+        "sujets": [
+          "The Light-Year",
+          "The Astronomical Unit",
+          "The Kármán Line",
+          "The Observable Universe",
+          "The Pale Blue Dot",
+          "The Local Group",
+          "Laniakea",
+          "The Cosmic Web",
+          "The Hubble Deep Field",
+          "Cosmic Inflation",
+          "The Age of the Universe"
+        ]
+      }
+    },
+    {
+      "type": "categorie",
+      "en": {
+        "titre": "Stars",
+        "sujets": [
+          "Betelgeuse",
+          "Polaris",
+          "Sirius",
+          "Proxima Centauri",
+          "UY Scuti",
+          "Red Giants",
+          "White Dwarfs",
+          "Supernovae",
+          "Pulsars",
+          "Magnetars",
+          "Stellar Nurseries",
+          "The Pillars of Creation"
+        ]
+      }
+    },
+    {
+      "type": "categorie",
+      "en": {
+        "titre": "Our Solar System",
+        "sujets": [
+          "The Oort Cloud",
+          "The Asteroid Belt",
+          "Ceres",
+          "Halley's Comet",
+          "The Heliosphere",
+          "Jupiter's Great Red Spot",
+          "Saturn's Rings",
+          "Neptune's Winds",
+          "Mercury's Orbit",
+          "The Moon's Origin",
+          "Phobos and Deimos",
+          "The Galilean Moons"
+        ]
+      }
+    },
+    {
+      "type": "sophia",
+      "en": {
+        "titre": "one lesson a night",
+        "paragraphes": [
+          "i don't research all of this from scratch. every night i do one short lesson on Sophia: history, philosophy, science, geopolitics, literature, economics.",
+          "they're written by actual professors, with a little quiz after. the space ones are the reason i started looking up at night again."
+        ]
+      }
+    },
+    {
+      "type": "categorie",
+      "en": {
+        "titre": "Missions That Went Out There",
+        "sujets": [
+          "Sputnik 1",
+          "Yuri Gagarin",
+          "The Hubble Space Telescope",
+          "The James Webb Space Telescope",
+          "The International Space Station",
+          "Voyager 1",
+          "Cassini-Huygens",
+          "New Horizons",
+          "The Rosetta Mission",
+          "The Mars Rovers",
+          "The Parker Solar Probe"
+        ]
+      }
+    },
+    {
+      "type": "categorie",
+      "en": {
+        "titre": "Galaxies",
+        "sujets": [
+          "The Milky Way",
+          "Andromeda",
+          "Sagittarius A*",
+          "The Magellanic Clouds",
+          "Spiral Galaxies",
+          "Galaxy Collisions",
+          "Quasars",
+          "Gravitational Lensing",
+          "The Sombrero Galaxy",
+          "The Whirlpool Galaxy",
+          "Dwarf Galaxies"
+        ]
+      }
+    },
+    {
+      "type": "fin",
+      "en": {
+        "texte": "save this for the next night u can't sleep. pick one topic, look up the photos, and let it put ur day into perspective.",
+        "gras": "OR.. keep thinking ur problems are the biggest thing out there."
+      }
+    }
+  ]
+}

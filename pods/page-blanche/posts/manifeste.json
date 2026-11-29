@@ -8308,6 +8308,32 @@
    "notes": "declinaison G2 de var-fatigue-1, cta A",
    "type_bleo": "declinaison",
    "parent_contenu_id": "60f61aa1-9da3-4ddb-96ec-24c78876e07d"
+  },
+  {
+   "post_id": "original-110",
+   "url": "",
+   "publie_le": null,
+   "vues": null,
+   "slides": 6,
+   "legende": "#2027 #commencer #nouvelleannee",
+   "musique": {
+    "titre": "retire (final)",
+    "auteur": "Alvedon",
+    "original": false,
+    "id": "6991133033583609857",
+    "url_tiktok": "https://www.tiktok.com/music/x-6991133033583609857"
+   },
+   "statut": "original",
+   "composition": {
+    "1": "7685736268617059616_1",
+    "2": "7685736268617059616_2",
+    "3": "7685736268617059616_3",
+    "4": "7685736268617059616_5",
+    "5": "7685736268617059616_4",
+    "6": "7685736268617059616_6"
+   },
+   "notes": "full test BLEO, cta A",
+   "type_bleo": "full_test"
   }
  ]
 }

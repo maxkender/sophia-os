@@ -1,5 +1,6 @@
 import logoArtura from "@/assets/applications/artura.png";
 import logoAtala from "@/assets/applications/atala.png";
+import logoCalyra from "@/assets/applications/calyra.png";
 import logoMicabo from "@/assets/applications/micabo.png";
 import logoSophia from "@/assets/applications/sophia.png";
 import logoUnswipe from "@/assets/applications/unswipe.png";
@@ -17,4 +18,5 @@ export const LOGOS: Record<string, string> = {
   unswipe: logoUnswipe,
   atala: logoAtala,
   artura: logoArtura,
+  calyra: logoCalyra,
 };

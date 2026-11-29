@@ -19,7 +19,9 @@
   "sr": "Veštine 10/10 koje možeš da naučiš za jedan dan",
   "es-419": "Habilidades 10/10 que puedes aprender en un día",
   "sk": "Zručnosti 10/10, ktoré sa naučíš za jeden deň",
-  "lv": "10/10 prasmes, ko vari apgūt vienā dienā"
+  "lv": "10/10 prasmes, ko vari apgūt vienā dienā",
+  "hr": "Vještine 10/10 koje možeš naučiti u jednom danu",
+  "pl": "Umiejętności 10/10, których nauczysz się w jeden dzień"
  },
  "legendes": {
   "fr": "Les compétences 10/10 que tu peux apprendre en un jour #apprendresurtiktok #learnontiktok #developpementpersonnel",
@@ -34,13 +36,15 @@
   "sr": "Veštine 10/10 koje možeš da naučiš za jedan dan #učinatiktoku #samorazvoj #veštine",
   "es-419": "Habilidades 10/10 que puedes aprender en un día #aprendeentiktok #desarrollopersonal #habilidades",
   "sk": "Zručnosti 10/10, ktoré sa naučíš za jeden deň #učímesanatiktoku #osobnýrozvoj #zručnosti",
-  "lv": "10/10 prasmes, ko vari apgūt vienā dienā #mācītiestiktokā #pašattīstība #prasmes"
+  "lv": "10/10 prasmes, ko vari apgūt vienā dienā #mācītiestiktokā #pašattīstība #prasmes",
+  "hr": "Vještine 10/10 koje možeš naučiti u jednom danu #učinatiktoku #osobnirazvoj #vještine",
+  "pl": "Umiejętności 10/10, których nauczysz się w jeden dzień #uczsięnatiktoku #rozwójosobisty #umiejętności"
  },
  "musique": {
   "titre": "sonido original - Lexn🧛🏽",
   "url": "https://www.tiktok.com/music/sonido-original-7301405245357132549"
  },
- "notes": "Son post à 81,5 k (21/08), refait le 16/11 en 8 langues. Couverture actuelle (la sienne était l'ancienne) avec ses 4 lignes « COMPÉTENCES / QUE TU PEUX / APPRENDRE / EN UNE JOURNÉE », la ligne orange passée en brun. Ses 5 compétences dans son ordre (nuages, calcul mental, forêt, omelette, cravate), d'autres vraies vidéos natives que les siennes (MétéoMédia, LesCoursSimples, Brut, Robb Report, Pratiks). Sophia en étape 4 sur 7 (cta C : « NOURRIR / SON CERVEAU »), sa slide « ENREGISTRE CE POST » retirée. Deck sr ajouté le 26/11 (rattrapage) : titre et couverture de sg-039 ; vidéos Pravi Trenutak, Mirjana Spajić Buturac, Знање У Пракси (titre natif en cyrillique), Najbolji domaći recepti, e-kako portal (chaîne croate, la seule correcte pour la cravate). Decks es-419, sk, lv ajoutés le 28/11 (rattrapage) : vidéos natives ; cta C ; en sk et lv « lire les nuages » devient « comprendre les nuages » (pas de tuto natif sur la lecture des nuages), en lv « monstre du calcul » devient « maître du calcul mental ».",
+ "notes": "Son post à 81,5 k (21/08), refait le 16/11 en 8 langues. Couverture actuelle (la sienne était l'ancienne) avec ses 4 lignes « COMPÉTENCES / QUE TU PEUX / APPRENDRE / EN UNE JOURNÉE », la ligne orange passée en brun. Ses 5 compétences dans son ordre (nuages, calcul mental, forêt, omelette, cravate), d'autres vraies vidéos natives que les siennes (MétéoMédia, LesCoursSimples, Brut, Robb Report, Pratiks). Sophia en étape 4 sur 7 (cta C : « NOURRIR / SON CERVEAU »), sa slide « ENREGISTRE CE POST » retirée. Deck sr ajouté le 26/11 (rattrapage) : titre et couverture de sg-039 ; vidéos Pravi Trenutak, Mirjana Spajić Buturac, Знање У Пракси (titre natif en cyrillique), Najbolji domaći recepti, e-kako portal (chaîne croate, la seule correcte pour la cravate). Decks es-419, sk, lv ajoutés le 28/11 (rattrapage) : vidéos natives ; cta C ; en sk et lv « lire les nuages » devient « comprendre les nuages » (pas de tuto natif sur la lecture des nuages), en lv « monstre du calcul » devient « maître du calcul mental ». hr et pl (29/11) : en hr, la cravate devient « IZGLAČATI KOŠULJU » (repasser une chemise, IRONMAN) : les vidéos croates de cravate sont déjà prises en hr ; titre pl de Marcin Nawrocki repris dans sa version polonaise native.",
  "slides": [
   {
    "type": "couverture",
@@ -305,6 +309,48 @@
      },
      {
       "t": "VIENĀ DIENĀ",
+      "cap": 118
+     }
+    ]
+   },
+   "hr": {
+    "lignes": [
+     {
+      "t": "VJEŠTINE",
+      "cap": 138
+     },
+     {
+      "t": "KOJE MOŽEŠ",
+      "cap": 120
+     },
+     {
+      "t": "NAUČITI",
+      "couleur": "brun",
+      "cap": 190
+     },
+     {
+      "t": "U JEDNOM DANU",
+      "cap": 118
+     }
+    ]
+   },
+   "pl": {
+    "lignes": [
+     {
+      "t": "UMIEJĘTNOŚCI,",
+      "cap": 138
+     },
+     {
+      "t": "KTÓRYCH",
+      "cap": 120
+     },
+     {
+      "t": "NAUCZYSZ SIĘ",
+      "couleur": "brun",
+      "cap": 190
+     },
+     {
+      "t": "W JEDEN DZIEŃ",
       "cap": 118
      }
     ]
@@ -609,6 +655,52 @@
     },
     "sous": [
      "2-3 stundas mācību"
+    ]
+   },
+   "hr": {
+    "titre": [
+     "KAKO",
+     [
+      {
+       "t": "ČITATI OBLAKE",
+       "couleur": "#3a9bd9"
+      }
+     ]
+    ],
+    "video": {
+     "id": "1Lt-COfxr1w",
+     "titre": "Oblaci, Vrste i Brojke",
+     "chaine": "TOP 5 Zanimljivosti",
+     "vues": "6 tis. pregleda",
+     "date": "prije 8 godina",
+     "duree": "1:50",
+     "avatar": "https://yt3.ggpht.com/uR6cKbLMIk4_7mjQHE3d36rdize5-B_TbtVwYKSpaHqAHgS_NTir894w8ktS2lXrOc_Re8mK6w=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "2-3 sata učenja"
+    ]
+   },
+   "pl": {
+    "titre": [
+     "JAK",
+     [
+      {
+       "t": "CZYTAĆ CHMURY",
+       "couleur": "#3a9bd9"
+      }
+     ]
+    ],
+    "video": {
+     "id": "oEXC-CdPeeg",
+     "titre": "Klasyfikacja chmur Materiał do prowadzenia lekcji zdalnych",
+     "chaine": "Zoom Natury",
+     "vues": "16 tys. wyświetleń",
+     "date": "6 lat temu",
+     "duree": "5:21",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_koCGdJ_7u5BiQv3UnO7LSOtF0GKh-y7xmwHrrpA7t5=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "2-3 godziny nauki"
     ]
    }
   },
@@ -925,6 +1017,54 @@
     "sous": [
      "3-4 stundas mācību"
     ]
+   },
+   "hr": {
+    "titre": [
+     "POSTATI",
+     [
+      {
+       "t": "MAJSTOR",
+       "couleur": "#e0262b"
+      }
+     ],
+     "RAČUNANJA NAPAMET"
+    ],
+    "video": {
+     "id": "zSuDGzlD57s",
+     "titre": "Množenje uz pomoć magičnih prstića (brojevi 6, 7, 8 i 9)",
+     "chaine": "Matemagičar",
+     "vues": "32 tis. pregleda",
+     "date": "prije 6 godina",
+     "duree": "0:57",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_kAsjW8dWy4Qwf_T2ynTWnlP2HK32YSBQtrhtNhp4pv6g=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "3-4 sata učenja"
+    ]
+   },
+   "pl": {
+    "titre": [
+     "ZOSTAĆ",
+     [
+      {
+       "t": "MISTRZEM",
+       "couleur": "#e0262b"
+      }
+     ],
+     "LICZENIA W PAMIĘCI"
+    ],
+    "video": {
+     "id": "2KfXJ1LerYM",
+     "titre": "TRICK 1: Błyskawiczne MNOŻENIE w pamięci liczb dwucyfrowych (97 i 96)",
+     "chaine": "MatboyTV",
+     "vues": "34 tys. wyświetleń",
+     "date": "8 lat temu",
+     "duree": "2:03",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_lIxZ4ksPoVT-yM2uGgGlTvllxN7hOsbmAeGgCc_MSUdA=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "3-4 godziny nauki"
+    ]
    }
   },
   {
@@ -1201,6 +1341,48 @@
     },
     "sous": [
      "5 min dienā"
+    ]
+   },
+   "hr": {
+    "titre": [
+     "NAHRANITI",
+     [
+      {
+       "t": "SVOJ MOZAK",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "ovo otvaram",
+      "umjesto skrolanja."
+     ]
+    },
+    "sous": [
+     "5 min dnevno"
+    ]
+   },
+   "pl": {
+    "titre": [
+     "NAKARMIĆ",
+     [
+      {
+       "t": "SWÓJ MÓZG",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "to otwieram",
+      "zamiast scrollować."
+     ]
+    },
+    "sous": [
+     "5 min dziennie"
     ]
    }
   },
@@ -1504,6 +1686,52 @@
     "sous": [
      "1 stunda mācību"
     ]
+   },
+   "hr": {
+    "titre": [
+     "SNAĆI SE",
+     [
+      {
+       "t": "U ŠUMI",
+       "couleur": "#2fa84f"
+      }
+     ]
+    ],
+    "video": {
+     "id": "CViV9bHZwFs",
+     "titre": "Orijentacija - Kako pronaći sjever!?🌍",
+     "chaine": "VedraGeografija",
+     "vues": "937 pregleda",
+     "date": "prije 3 godine",
+     "duree": "1:32",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_nbJgvO1Sh01O8t6i2NnqkBXTWs2Q-lZYtciNIYm7dP3g=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 sat učenja"
+    ]
+   },
+   "pl": {
+    "titre": [
+     "ORIENTOWAĆ SIĘ",
+     [
+      {
+       "t": "W LESIE",
+       "couleur": "#2fa84f"
+      }
+     ]
+    ],
+    "video": {
+     "id": "mdaq4zbV4yA",
+     "titre": "Jak nawigować BEZ KOMPASU (metoda gnomonu)",
+     "chaine": "Kajetan Wilczyński ADVENTURER",
+     "vues": "51 tys. wyświetleń",
+     "date": "10 lat temu",
+     "duree": "4:00",
+     "avatar": "https://yt3.ggpht.com/TQJRlVohhx-DJZ3gHvStNT78wQnXLrhSa8ovYO2VIfJWm4lLT3KGPcYl9HbzG434r_khoOiN2A=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 godzina nauki"
+    ]
    }
   },
   {
@@ -1805,6 +2033,52 @@
     },
     "sous": [
      "30 min mācību"
+    ]
+   },
+   "hr": {
+    "titre": [
+     "NAPRAVITI OMLET",
+     [
+      {
+       "t": "KAO KUHAR",
+       "couleur": "#d9b52c"
+      }
+     ]
+    ],
+    "video": {
+     "id": "cI2o4wKM2Ss",
+     "titre": "Kako napraviti omlet? Trikovi koji su važni da vam uspije!",
+     "chaine": "Daniela Čotić Grbić",
+     "vues": "21 tis. pregleda",
+     "date": "prije 4 godine",
+     "duree": "7:10",
+     "avatar": "https://yt3.ggpht.com/tEftFUFNHHk74X8U4Jmx92pugtymY-IHP7IHfAtfC3-Di5Bj3wLj_DQDd6XVjEwmih-7kLB7=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min učenja"
+    ]
+   },
+   "pl": {
+    "titre": [
+     "ZROBIĆ OMLET",
+     [
+      {
+       "t": "JAK SZEF KUCHNI",
+       "couleur": "#d9b52c"
+      }
+     ]
+    ],
+    "video": {
+     "id": "ld7Guv2AR5M",
+     "titre": "Jak zrobić omlet?",
+     "chaine": "morelka3",
+     "vues": "1,6 mln wyświetleń",
+     "date": "12 lat temu",
+     "duree": "4:10",
+     "avatar": "https://yt3.ggpht.com/-YGDDAOGpPMJDBHz3qfhHaZLmHU1IwR_D-IOzI_FyEs7QE6OjGXNmUKcx1OEMh3ilMjW8PvgRw=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min nauki"
     ]
    }
   },
@@ -2113,6 +2387,52 @@
     },
     "sous": [
      "15 min mācību"
+    ]
+   },
+   "hr": {
+    "titre": [
+     "IZGLAČATI",
+     [
+      {
+       "t": "KOŠULJU",
+       "couleur": "#b77bd6"
+      }
+     ]
+    ],
+    "video": {
+     "id": "dBJ2RjMCRSs",
+     "titre": "IRONMAN školica peglanja - lekcija košulje",
+     "chaine": "IRONMAN - jer volimo peglanje",
+     "vues": "4,6 tis. pregleda",
+     "date": "prije 2 godine",
+     "duree": "6:53",
+     "avatar": "https://yt3.ggpht.com/P8RVR8zYV7ti6OpDqqWA7MIurdP3lAEGb4r_UoBgHESzxthl6Kw4guMzOkMtKKNqaF9F-KoHUFg=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min učenja"
+    ]
+   },
+   "pl": {
+    "titre": [
+     "ZAWIĄZAĆ",
+     [
+      {
+       "t": "KRAWAT",
+       "couleur": "#b77bd6"
+      }
+     ]
+    ],
+    "video": {
+     "id": "vCmEiDAozLs",
+     "titre": "Jak ŁATWO I SZYBKO zawiązać krawat - Windsor i Four-In-Hand + WSKAZÓWKI",
+     "chaine": "Marcin Nawrocki",
+     "vues": "282 tys. wyświetleń",
+     "date": "2 lata temu",
+     "duree": "7:02",
+     "avatar": "https://yt3.ggpht.com/ReLfzSpDv7UmbDNjyvaSFjbbE0JsGlvYvbQ4TpSSXwChk55lFLiDEQz-MnracUKc0z8XPob5IQ=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min nauki"
     ]
    }
   }

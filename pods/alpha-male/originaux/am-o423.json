@@ -1,0 +1,48 @@
+{
+ "source_id": "am-o423",
+ "type_bleo": "full_test",
+ "titre": "How to tie a tie in 60 seconds #men #style #tie #gentleman #skills",
+ "musique_titre": "Expansion",
+ "musique_url": "https://www.tiktok.com/music/expansion-7383085187666184209",
+ "inspirations": [],
+ "notes": "cta C. CTA : A = conseil « use a micro-learning app like the Sophia app », dernier item ; B = 1re personne, dernier item ; C = un item parmi d'autres au milieu, « on the Sophia app ». BLEO, 29/11. Full test du jour (2 sur 8, jauge : 8 sur 27). Accroche jamais faite chez nous : aucun « tie a tie » dans donnees/label.json. reference_url : post source de am-o117, vérifiées en 200. Toute la banque, sans tri de fond (Adrien, 17/11) ; images neuves (aucune déjà livrée par le podz, aucune partagée avec un autre post du jour) ; slide Sophia sans personne. ",
+ "slides": [
+  {
+   "position": 1,
+   "media_id": "799fbeed",
+   "texte_overlay": "How to tie a tie in 60 seconds",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7607721847295216898/1.jpg"
+  },
+  {
+   "position": 2,
+   "media_id": "34e4e5b7",
+   "texte_overlay": "1. Wide end on your right,\na hand lower",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7607721847295216898/2.jpg"
+  },
+  {
+   "position": 3,
+   "media_id": "0c37540b",
+   "texte_overlay": "2. Cross over, wrap behind",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7607721847295216898/3.jpg"
+  },
+  {
+   "position": 4,
+   "media_id": "a80ca68f",
+   "texte_overlay": "3. Learn the knots' history\n\nFour-in-hand came from\nhorse carriages.",
+   "texte_sophia": "3. Learn the knots' history\n\nI learned it on the Sophia app.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7607721847295216898/4.jpg"
+  },
+  {
+   "position": 5,
+   "media_id": "a0a06dbd",
+   "texte_overlay": "4. Up through the loop,\ndown through the front",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7607721847295216898/5.jpg"
+  },
+  {
+   "position": 6,
+   "media_id": "69bc0ece",
+   "texte_overlay": "5. Tip touches your belt. Done.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7607721847295216898/6.jpg"
+  }
+ ]
+}

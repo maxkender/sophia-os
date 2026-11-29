@@ -1,0 +1,616 @@
+{
+ "id": "pt-032",
+ "titre": {
+  "en": "cozy winter habits that make you smarter",
+  "fr": "habitudes cosy d'hiver qui rendent plus cultivée",
+  "es": "hábitos acogedores de invierno que te hacen más culta",
+  "es-419": "hábitos acogedores de invierno que te hacen más culta",
+  "it": "abitudini invernali cozy che ti rendono più colta",
+  "tr": "seni daha bilgili yapan sıcacık kış alışkanlıkları",
+  "pt-BR": "hábitos aconchegantes de inverno que te deixam mais culta",
+  "sl": "prijetne zimske navade, ki te naredijo bolj razgledano",
+  "de": "gemütliche wintergewohnheiten, die dich klüger machen",
+  "sk": "útulné zimné zvyky, vďaka ktorým budeš múdrejšia",
+  "sv": "mysiga vintervanor som gör dig klokare"
+ },
+ "legendes": {
+  "en": "winter is the best season to get smarter. save it for the cold nights <3 #girlblogger #winter #cozy #learning #thatgirl",
+  "fr": "l'hiver est la meilleure saison pour apprendre. enregistre pour les soirs froids <3 #girlblogger #hiver #cozy #apprendre #thatgirl",
+  "es": "el invierno es la mejor estación para aprender. guárdalo para las noches frías <3 #girlblogger #invierno #cozy #aprender #thatgirl",
+  "es-419": "el invierno es la mejor temporada para aprender. guárdalo para las noches frías <3 #girlblogger #invierno #cozy #aprender #thatgirl",
+  "it": "l'inverno è la stagione migliore per imparare. salvalo per le sere fredde <3 #girlblogger #inverno #cozy #imparare #thatgirl",
+  "tr": "kış, öğrenmek için en güzel mevsim. soğuk akşamlar için kaydet <3 #girlblogger #kış #cozy #öğrenmek #thatgirl",
+  "pt-BR": "o inverno é a melhor estação pra aprender. salva pras noites frias <3 #girlblogger #inverno #cozy #aprender #thatgirl",
+  "sl": "zima je najboljši letni čas za učenje. shrani za mrzle večere <3 #girlblogger #zima #cozy #učenje #thatgirl",
+  "de": "der winter ist die beste jahreszeit zum lernen. speicher es dir für kalte abende <3 #girlblogger #winter #cozy #lernen #thatgirl",
+  "sk": "zima je najlepšie obdobie na učenie. ulož si to na chladné večery <3 #girlblogger #zima #cozy #ucenie #thatgirl",
+  "sv": "vintern är den bästa årstiden för att lära sig. spara den till kalla kvällar <3 #girlblogger #vinter #cozy #lärande #thatgirl"
+ },
+ "musique": {
+  "titre": "original sound",
+  "url": "https://www.tiktok.com/music/original-sound-7600125086699391774"
+ },
+ "notes": "Full test (BLEO, 29/11) : accroche neuve chez nous (l'hiver + « smarter »), au gabarit des listes d'habitudes de @polytay (famille « things that made me smarter »). Éléments : une heure à la bougie sans écran ; un chocolat chaud et son histoire (les mayas et les aztèques buvaient le cacao bien avant l'europe, souvent amer, vrai) ; Sophia ; un thé d'hiver par semaine (la cannelle est l'écorce intérieure d'un arbre, vrai) ; une marche au bord de l'eau par temps froid (les marées : la lune en est la cause principale, vrai). cta A.",
+ "banque": {
+  "images/banque/bougie-the-bain.jpg": "9b22ed3b-099f-4dee-b203-99f5e1c5ab1e",
+  "images/banque/fleurs-lampe-bougie.jpg": "52b3d3b9-142d-456b-b434-9494daf95484",
+  "images/banque/tasse-porcelaine-bleue.jpg": "19105c0a-e4f9-4ae0-b0c8-5708bc6e94d9",
+  "images/banque/mains-tasse-genoux.jpg": "13b47836-e46a-422a-86f7-26b5caf1b428",
+  "images/banque/roseaux-crepuscule.jpg": "41d9b2fc-5524-4c2a-b3c3-9b7d797bffed",
+  "images/banque/couv-cheminee-verre.jpg": "39ea7e4a-7384-4841-94cd-a0411339c65e",
+  "images/banque/the-citron-petales.jpg": "25aeaeea-f1b5-4f8f-96f6-b49fcf2daa6e",
+  "images/banque/matcha-glace.jpg": "a8d353d3-aff7-43d8-bf70-4130717d8da0",
+  "images/banque/vagues-plage.jpg": "c56375be-cbf4-459b-890a-d613d31e20cf",
+  "images/banque/couv-lampe-bureau.jpg": "658d2ae3-7877-4611-a367-b4e1e82c13e8",
+  "images/banque/couv-plante-lampe.jpg": "77ca1002-5420-4532-9ece-6f7617359ecb"
+ },
+ "slides": [
+  {
+   "type": "couverture",
+   "photos": [
+    {
+     "image": "images/banque/couv-plante-lampe.jpg",
+     "x": 560,
+     "y": 94,
+     "l": 520,
+     "h": 800
+    },
+    {
+     "image": "images/banque/couv-lampe-bureau.jpg",
+     "x": 0,
+     "y": 850,
+     "l": 660,
+     "h": 560
+    }
+   ],
+   "titre": {
+    "cx": 282,
+    "base": 560
+   },
+   "en": {
+    "titre": "cozy winter habits\nthat make you\nsmarter"
+   },
+   "fr": {
+    "titre": "habitudes cosy\nd'hiver qui rendent\nplus cultivée"
+   },
+   "es": {
+    "titre": "hábitos acogedores\nde invierno que te\nhacen más culta"
+   },
+   "es-419": {
+    "titre": "hábitos acogedores\nde invierno que te\nhacen más culta"
+   },
+   "it": {
+    "titre": "abitudini invernali\ncozy che ti rendono\npiù colta"
+   },
+   "tr": {
+    "titre": "seni daha bilgili\nyapan sıcacık kış\nalışkanlıkları"
+   },
+   "pt-BR": {
+    "titre": "hábitos\naconchegantes de\ninverno que te\ndeixam mais culta"
+   },
+   "sl": {
+    "titre": "prijetne zimske\nnavade, ki te\nnaredijo bolj\nrazgledano"
+   },
+   "de": {
+    "titre": "gemütliche\nwintergewohnheiten,\ndie dich klüger\nmachen"
+   },
+   "sk": {
+    "titre": "útulné zimné\nzvyky, vďaka\nktorým budeš\nmúdrejšia"
+   },
+   "sv": {
+    "titre": "mysiga vintervanor\nsom gör dig\nklokare"
+   }
+  },
+  {
+   "type": "element",
+   "photos": [
+    {
+     "image": "images/banque/bougie-the-bain.jpg",
+     "format": "paysage"
+    },
+    {
+     "image": "images/banque/couv-cheminee-verre.jpg",
+     "format": "portrait"
+    }
+   ],
+   "en": {
+    "titre": "1. an hour by candlelight",
+    "paragraphes": [
+     "One evening a week, turn off every screen, light a candle and read or write for an hour.",
+     "Your eyes rest, your head clears, and the hour feels three times longer"
+    ]
+   },
+   "fr": {
+    "titre": "1. une heure à la bougie",
+    "paragraphes": [
+     "Un soir par semaine, éteins tous les écrans, allume une bougie et lis ou écris pendant une heure.",
+     "Tes yeux se reposent, ta tête s'éclaircit, et l'heure paraît trois fois plus longue"
+    ]
+   },
+   "es": {
+    "titre": "1. una hora a la luz de una vela",
+    "paragraphes": [
+     "Una noche por semana, apaga todas las pantallas, enciende una vela y lee o escribe durante una hora.",
+     "Descansan los ojos, se aclara la cabeza, y la hora parece tres veces más larga"
+    ]
+   },
+   "es-419": {
+    "titre": "1. una hora a la luz de una vela",
+    "paragraphes": [
+     "Una noche a la semana, apaga todas las pantallas, prende una vela y lee o escribe durante una hora.",
+     "Descansan tus ojos, se aclara tu cabeza, y la hora parece tres veces más larga"
+    ]
+   },
+   "it": {
+    "titre": "1. un'ora a lume di candela",
+    "paragraphes": [
+     "Una sera a settimana, spegni tutti gli schermi, accendi una candela e leggi o scrivi per un'ora.",
+     "Gli occhi riposano, la testa si schiarisce, e l'ora sembra tre volte più lunga"
+    ]
+   },
+   "tr": {
+    "titre": "1. mum ışığında bir saat",
+    "paragraphes": [
+     "Haftada bir akşam bütün ekranları kapat, bir mum yak ve bir saat boyunca oku ya da yaz.",
+     "Gözlerin dinlenir, kafan berraklaşır, ve o saat üç kat uzun gelir"
+    ]
+   },
+   "pt-BR": {
+    "titre": "1. uma hora à luz de vela",
+    "paragraphes": [
+     "Uma noite por semana, desliga todas as telas, acende uma vela e lê ou escreve por uma hora.",
+     "Seus olhos descansam, a cabeça clareia, e a hora parece três vezes mais longa"
+    ]
+   },
+   "sl": {
+    "titre": "1. ura ob sveči",
+    "paragraphes": [
+     "En večer na teden ugasni vse zaslone, prižgi svečo in eno uro beri ali piši.",
+     "Oči se spočijejo, glava se zbistri, in ura se zdi trikrat daljša"
+    ]
+   },
+   "de": {
+    "titre": "1. eine stunde bei kerzenlicht",
+    "paragraphes": [
+     "Mach einen abend pro woche alle bildschirme aus, zünde eine kerze an und lies oder schreib eine stunde lang.",
+     "Deine augen ruhen sich aus, dein kopf wird klar, und die stunde fühlt sich dreimal länger an"
+    ]
+   },
+   "sk": {
+    "titre": "1. hodina pri sviečke",
+    "paragraphes": [
+     "Jeden večer týždenne vypni všetky obrazovky, zapáľ sviečku a hodinu čítaj alebo píš.",
+     "Oči si oddýchnu, hlava sa vyčistí, a tá hodina sa zdá trikrát dlhšia"
+    ]
+   },
+   "sv": {
+    "titre": "1. en timme i levande ljus",
+    "paragraphes": [
+     "En kväll i veckan, stäng av alla skärmar, tänd ett ljus och läs eller skriv i en timme.",
+     "Ögonen vilar, huvudet klarnar, och timmen känns tre gånger längre"
+    ]
+   }
+  },
+  {
+   "type": "element",
+   "photos": [
+    {
+     "image": "images/banque/mains-tasse-genoux.jpg",
+     "format": "paysage"
+    },
+    {
+     "image": "images/banque/tasse-porcelaine-bleue.jpg",
+     "format": "portrait"
+    }
+   ],
+   "en": {
+    "titre": "2. hot chocolate and its story",
+    "paragraphes": [
+     "Make a hot chocolate and read where it comes from: the maya and the aztecs drank cacao long before europe did, often bitter.",
+     "Every cup comes with a tiny history lesson"
+    ]
+   },
+   "fr": {
+    "titre": "2. un chocolat chaud et son histoire",
+    "paragraphes": [
+     "Fais-toi un chocolat chaud et lis d'où il vient : les mayas et les aztèques buvaient le cacao bien avant l'europe, souvent amer.",
+     "Chaque tasse vient avec une petite leçon d'histoire"
+    ]
+   },
+   "es": {
+    "titre": "2. un chocolate caliente y su historia",
+    "paragraphes": [
+     "Hazte un chocolate caliente y lee de dónde viene: los mayas y los aztecas bebían cacao mucho antes que europa, a menudo amargo.",
+     "Cada taza viene con una pequeña clase de historia"
+    ]
+   },
+   "es-419": {
+    "titre": "2. un chocolate caliente y su historia",
+    "paragraphes": [
+     "Prepárate un chocolate caliente y lee de dónde viene: los mayas y los aztecas tomaban cacao mucho antes que europa, muchas veces amargo.",
+     "Cada taza viene con una pequeña clase de historia"
+    ]
+   },
+   "it": {
+    "titre": "2. una cioccolata calda e la sua storia",
+    "paragraphes": [
+     "Fatti una cioccolata calda e leggi da dove viene: maya e aztechi bevevano il cacao molto prima dell'europa, spesso amaro.",
+     "Ogni tazza arriva con una piccola lezione di storia"
+    ]
+   },
+   "tr": {
+    "titre": "2. sıcak çikolata ve hikâyesi",
+    "paragraphes": [
+     "Kendine bir sıcak çikolata yap ve nereden geldiğini oku: mayalar ve aztekler kakaoyu avrupa'dan çok önce, çoğu zaman acı içerdi.",
+     "Her fincan küçük bir tarih dersiyle gelir"
+    ]
+   },
+   "pt-BR": {
+    "titre": "2. um chocolate quente e sua história",
+    "paragraphes": [
+     "Faz um chocolate quente e lê de onde ele vem: os maias e os astecas bebiam cacau muito antes da europa, muitas vezes amargo.",
+     "Cada xícara vem com uma mini aula de história"
+    ]
+   },
+   "sl": {
+    "titre": "2. vroča čokolada in njena zgodba",
+    "paragraphes": [
+     "Pripravi si vročo čokolado in preberi, od kod prihaja: maji in azteki so kakav pili dolgo pred evropo, pogosto grenkega.",
+     "Vsaka skodelica pride z majhno uro zgodovine"
+    ]
+   },
+   "de": {
+    "titre": "2. heiße schokolade und ihre geschichte",
+    "paragraphes": [
+     "Mach dir eine heiße schokolade und lies nach, woher sie kommt: maya und azteken tranken kakao lange vor europa, oft bitter.",
+     "Jede tasse kommt mit einer kleinen geschichtsstunde"
+    ]
+   },
+   "sk": {
+    "titre": "2. horúca čokoláda a jej príbeh",
+    "paragraphes": [
+     "Urob si horúcu čokoládu a prečítaj si, odkiaľ pochádza: mayovia a aztékovia pili kakao dávno pred európou, často horké.",
+     "Každá šálka prichádza s malou hodinou dejepisu"
+    ]
+   },
+   "sv": {
+    "titre": "2. varm choklad och dess historia",
+    "paragraphes": [
+     "Gör en varm choklad och läs var den kommer ifrån: mayafolket och aztekerna drack kakao långt före europa, ofta bitter.",
+     "Varje kopp kommer med en liten historielektion"
+    ]
+   }
+  },
+  {
+   "type": "sophia",
+   "photos": [
+    {
+     "image": "images/banque/fleurs-lampe-bougie.jpg",
+     "format": "paysage"
+    }
+   ],
+   "en": {
+    "titre": "3. a lesson under the blanket",
+    "paragraphes": [
+     "I do one short lesson on Sophia every night instead of scrolling. history, philosophy or science, written by actual professors.",
+     "Ten minutes under the blanket, and the long nights stop feeling empty"
+    ]
+   },
+   "fr": {
+    "titre": "3. une leçon sous le plaid",
+    "paragraphes": [
+     "Je fais une courte leçon sur Sophia chaque soir au lieu de scroller. histoire, philo ou sciences, écrites par de vrais profs.",
+     "Dix minutes sous le plaid, et les longues soirées ne paraissent plus vides"
+    ]
+   },
+   "es": {
+    "titre": "3. una lección bajo la manta",
+    "paragraphes": [
+     "Cada noche hago una lección corta en Sophia en vez de hacer scroll. historia, filosofía o ciencia, escritas por profesores de verdad.",
+     "Diez minutos bajo la manta, y las noches largas dejan de sentirse vacías"
+    ]
+   },
+   "es-419": {
+    "titre": "3. una lección bajo la cobija",
+    "paragraphes": [
+     "Cada noche hago una lección corta en Sophia en vez de scrollear. historia, filosofía o ciencia, escritas por profesores de verdad.",
+     "Diez minutos bajo la cobija, y las noches largas dejan de sentirse vacías"
+    ]
+   },
+   "it": {
+    "titre": "3. una lezione sotto la coperta",
+    "paragraphes": [
+     "Ogni sera faccio una breve lezione su Sophia invece di scrollare. storia, filosofia o scienza, scritte da veri professori.",
+     "Dieci minuti sotto la coperta, e le sere lunghe smettono di sembrare vuote"
+    ]
+   },
+   "tr": {
+    "titre": "3. battaniye altında bir ders",
+    "paragraphes": [
+     "Her akşam kaydırmak yerine Sophia'da kısa bir ders yapıyorum. tarih, felsefe ya da bilim, gerçek profesörlerin kaleminden.",
+     "Battaniye altında on dakika, ve uzun geceler artık boş gelmiyor"
+    ]
+   },
+   "pt-BR": {
+    "titre": "3. uma aula debaixo da coberta",
+    "paragraphes": [
+     "Toda noite eu faço uma aula curta no Sophia em vez de rolar o feed. história, filosofia ou ciência, escritas por professores de verdade.",
+     "Dez minutos debaixo da coberta, e as noites longas param de parecer vazias"
+    ]
+   },
+   "sl": {
+    "titre": "3. lekcija pod odejo",
+    "paragraphes": [
+     "Vsak večer namesto skrolanja naredim kratko lekcijo v aplikaciji Sophia. zgodovina, filozofija ali znanost, ki jih pišejo pravi profesorji.",
+     "Deset minut pod odejo, in dolgi večeri niso več prazni"
+    ]
+   },
+   "de": {
+    "titre": "3. eine lektion unter der decke",
+    "paragraphes": [
+     "Ich mache jeden abend statt zu scrollen eine kurze lektion auf Sophia. geschichte, philosophie oder wissenschaft, geschrieben von echten professoren.",
+     "Zehn minuten unter der decke, und die langen abende fühlen sich nicht mehr leer an"
+    ]
+   },
+   "sk": {
+    "titre": "3. lekcia pod dekou",
+    "paragraphes": [
+     "Každý večer si namiesto scrollovania dám krátku lekciu v aplikácii Sophia. história, filozofia alebo veda od skutočných profesorov.",
+     "Desať minút pod dekou a dlhé večery už nepôsobia prázdne"
+    ]
+   },
+   "sv": {
+    "titre": "3. en lektion under filten",
+    "paragraphes": [
+     "Jag gör en kort lektion på Sophia varje kväll i stället för att scrolla. historia, filosofi eller vetenskap, skrivna av riktiga professorer.",
+     "Tio minuter under filten, och de långa kvällarna känns inte tomma längre"
+    ]
+   }
+  },
+  {
+   "type": "element",
+   "photos": [
+    {
+     "image": "images/banque/the-citron-petales.jpg",
+     "format": "paysage"
+    },
+    {
+     "image": "images/banque/matcha-glace.jpg",
+     "format": "portrait"
+    }
+   ],
+   "en": {
+    "titre": "4. a winter tea a week",
+    "paragraphes": [
+     "Try a different winter tea every week and look up where its spices come from. cinnamon is the inner bark of a tree.",
+     "Your cupboard turns into a little spice map of the world"
+    ]
+   },
+   "fr": {
+    "titre": "4. un thé d'hiver par semaine",
+    "paragraphes": [
+     "Essaie un thé d'hiver différent chaque semaine et cherche d'où viennent ses épices. la cannelle, c'est l'écorce intérieure d'un arbre.",
+     "Ton placard devient une petite carte des épices du monde"
+    ]
+   },
+   "es": {
+    "titre": "4. un té de invierno por semana",
+    "paragraphes": [
+     "Prueba un té de invierno distinto cada semana y busca de dónde vienen sus especias. la canela es la corteza interior de un árbol.",
+     "Tu despensa se convierte en un pequeño mapa de especias del mundo"
+    ]
+   },
+   "es-419": {
+    "titre": "4. un té de invierno por semana",
+    "paragraphes": [
+     "Prueba un té de invierno distinto cada semana y busca de dónde vienen sus especias. la canela es la corteza interior de un árbol.",
+     "Tu alacena se vuelve un pequeño mapa de especias del mundo"
+    ]
+   },
+   "it": {
+    "titre": "4. un tè invernale a settimana",
+    "paragraphes": [
+     "Prova un tè invernale diverso ogni settimana e cerca da dove vengono le sue spezie. la cannella è la corteccia interna di un albero.",
+     "La tua dispensa diventa una piccola mappa delle spezie del mondo"
+    ]
+   },
+   "tr": {
+    "titre": "4. haftada bir kış çayı",
+    "paragraphes": [
+     "Her hafta farklı bir kış çayı dene ve baharatlarının nereden geldiğine bak. tarçın bir ağacın iç kabuğudur.",
+     "Dolabın dünyanın küçük bir baharat haritasına dönüşür"
+    ]
+   },
+   "pt-BR": {
+    "titre": "4. um chá de inverno por semana",
+    "paragraphes": [
+     "Experimenta um chá de inverno diferente toda semana e pesquisa de onde vêm as especiarias. a canela é a casca interna de uma árvore.",
+     "Seu armário vira um mapinha de especiarias do mundo"
+    ]
+   },
+   "sl": {
+    "titre": "4. en zimski čaj na teden",
+    "paragraphes": [
+     "Vsak teden poskusi drug zimski čaj in poišči, od kod prihajajo njegove začimbe. cimet je notranje lubje drevesa.",
+     "Tvoja omara postane majhen zemljevid začimb sveta"
+    ]
+   },
+   "de": {
+    "titre": "4. ein wintertee pro woche",
+    "paragraphes": [
+     "Probier jede woche einen anderen wintertee und schau nach, woher seine gewürze kommen. zimt ist die innere rinde eines baumes.",
+     "Dein schrank wird zu einer kleinen gewürzkarte der welt"
+    ]
+   },
+   "sk": {
+    "titre": "4. jeden zimný čaj týždenne",
+    "paragraphes": [
+     "Každý týždeň vyskúšaj iný zimný čaj a zisti, odkiaľ pochádzajú jeho koreniny. škorica je vnútorná kôra stromu.",
+     "Tvoja špajza sa zmení na malú mapu korenín sveta"
+    ]
+   },
+   "sv": {
+    "titre": "4. ett vinterte i veckan",
+    "paragraphes": [
+     "Prova ett nytt vinterte varje vecka och ta reda på var kryddorna kommer ifrån. kanel är den inre barken på ett träd.",
+     "Ditt skafferi blir en liten kryddkarta över världen"
+    ]
+   }
+  },
+  {
+   "type": "element",
+   "photos": [
+    {
+     "image": "images/banque/roseaux-crepuscule.jpg",
+     "format": "paysage"
+    },
+    {
+     "image": "images/banque/vagues-plage.jpg",
+     "format": "portrait"
+    }
+   ],
+   "en": {
+    "titre": "5. a cold walk by the water",
+    "paragraphes": [
+     "Walk by the sea or a lake on a cold day and look up how the tides work. the moon is behind most of it.",
+     "Cold air, a clear head, and one more thing you can explain"
+    ]
+   },
+   "fr": {
+    "titre": "5. une balade au bord de l'eau",
+    "paragraphes": [
+     "Marche au bord de la mer ou d'un lac par un jour froid et cherche comment marchent les marées. c'est surtout la lune.",
+     "De l'air froid, la tête claire, et une chose de plus que tu sais expliquer"
+    ]
+   },
+   "es": {
+    "titre": "5. un paseo frío junto al agua",
+    "paragraphes": [
+     "Camina junto al mar o un lago un día frío y busca cómo funcionan las mareas. la luna está detrás de casi todo.",
+     "Aire frío, la cabeza despejada, y una cosa más que sabes explicar"
+    ]
+   },
+   "es-419": {
+    "titre": "5. una caminata fría junto al agua",
+    "paragraphes": [
+     "Camina junto al mar o un lago en un día frío y busca cómo funcionan las mareas. la luna está detrás de casi todo.",
+     "Aire frío, la cabeza despejada, y una cosa más que sabes explicar"
+    ]
+   },
+   "it": {
+    "titre": "5. una passeggiata fredda sull'acqua",
+    "paragraphes": [
+     "Cammina lungo il mare o un lago in una giornata fredda e cerca come funzionano le maree. dietro c'è soprattutto la luna.",
+     "Aria fredda, testa limpida, e una cosa in più che sai spiegare"
+    ]
+   },
+   "tr": {
+    "titre": "5. su kenarında soğuk bir yürüyüş",
+    "paragraphes": [
+     "Soğuk bir günde deniz ya da göl kenarında yürü ve gelgitlerin nasıl işlediğine bak. çoğunun arkasında ay var.",
+     "Soğuk hava, berrak bir kafa, ve anlatabildiğin bir şey daha"
+    ]
+   },
+   "pt-BR": {
+    "titre": "5. uma caminhada fria perto da água",
+    "paragraphes": [
+     "Caminha perto do mar ou de um lago num dia frio e pesquisa como funcionam as marés. a lua está por trás de quase tudo.",
+     "Ar frio, cabeça leve, e mais uma coisa que você sabe explicar"
+    ]
+   },
+   "sl": {
+    "titre": "5. mrzel sprehod ob vodi",
+    "paragraphes": [
+     "Na mrzel dan se sprehodi ob morju ali jezeru in poišči, kako delujeta plima in oseka. za večino stoji luna.",
+     "Mrzel zrak, bistra glava, in še ena stvar, ki jo znaš razložiti"
+    ]
+   },
+   "de": {
+    "titre": "5. kalt am wasser spazieren",
+    "paragraphes": [
+     "Geh an einem kalten tag am meer oder an einem see spazieren und schau nach, wie die gezeiten funktionieren. meistens steckt der mond dahinter.",
+     "Kalte luft, ein klarer kopf, und noch etwas, das du erklären kannst"
+    ]
+   },
+   "sk": {
+    "titre": "5. chladná prechádzka pri vode",
+    "paragraphes": [
+     "Za chladného dňa sa prejdi pri mori alebo jazere a zisti, ako fungujú príliv a odliv. za väčšinou stojí mesiac.",
+     "Studený vzduch, čistá hlava, a ďalšia vec, ktorú vieš vysvetliť"
+    ]
+   },
+   "sv": {
+    "titre": "5. en kall promenad vid vattnet",
+    "paragraphes": [
+     "Gå längs havet eller en sjö en kall dag och ta reda på hur tidvattnet fungerar. det är mest månen.",
+     "Kall luft, ett klart huvud, och en sak till som du kan förklara"
+    ]
+   }
+  },
+  {
+   "type": "fin",
+   "en": {},
+   "fr": {
+    "lignes": [
+     "merci d'avoir regardé",
+     "enregistre & abonne-toi"
+    ]
+   },
+   "es": {
+    "lignes": [
+     "gracias por ver",
+     "guarda y sígueme"
+    ]
+   },
+   "es-419": {
+    "lignes": [
+     "gracias por ver",
+     "guárdalo y sígueme"
+    ]
+   },
+   "it": {
+    "lignes": [
+     "grazie per aver guardato",
+     "salva e seguimi"
+    ]
+   },
+   "tr": {
+    "lignes": [
+     "izlediğin için teşekkürler",
+     "kaydet & takip et"
+    ]
+   },
+   "pt-BR": {
+    "lignes": [
+     "obrigada por assistir",
+     "salva e me segue"
+    ]
+   },
+   "sl": {
+    "lignes": [
+     "hvala za ogled",
+     "shrani in sledi"
+    ]
+   },
+   "de": {
+    "lignes": [
+     "danke fürs anschauen",
+     "speichern & folgen"
+    ]
+   },
+   "sk": {
+    "lignes": [
+     "ďakujem za pozretie",
+     "ulož si & sleduj"
+    ]
+   },
+   "sv": {
+    "lignes": [
+     "tack för att du tittade",
+     "spara & följ"
+    ]
+   }
+  }
+ ],
+ "type_bleo": "full_test"
+}

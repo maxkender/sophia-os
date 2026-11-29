@@ -1,0 +1,287 @@
+{
+ "id": "dr-077",
+ "format": "iceberg",
+ "source": {
+  "url": "https://www.tiktok.com/@dorian.frog/photo/7696990065343532309",
+  "vues": 1100000,
+  "publie_le": "2026-10-15",
+  "accroche": "Iceberg of ADHD hobbies"
+ },
+ "titre": {
+  "en": "Iceberg of sea lover hobbies",
+  "hu": "A tengerimádó hobbik jéghegye",
+  "pt-BR": "Iceberg de hobbies de quem ama o mar"
+ },
+ "legendes": {
+  "en": "#iceberg #hobbies #ocean #sea #selfimprovement",
+  "hu": "#jéghegy #hobbi #tenger #önfejlesztés",
+  "pt-BR": "#iceberg #hobbies #mar #autodesenvolvimento"
+ },
+ "musique": {
+  "titre": "original sound - Spëāķèř",
+  "url": "https://www.tiktok.com/music/original-sound-7667487181728631574"
+ },
+ "notes": "Full test (accroche neuve) au format de ses icebergs : « sea lover hobbies ». Sophia au 2e étage (icône). Objets Seedream (coquillage, masque, boussole, ancre, phare, étoile de mer, sextant) et de la banque. En, hu, pt-BR ; variantes 4, 5, 6. — 29/11 : refusé en full test par le guichet (theme_gagnant : les icebergs de hobbies ont déjà gagné dans le label). Non déposé ; à reprendre comme déclinaison d'une famille iceberg de la boîte.",
+ "slides": [
+  {
+   "type": "iceberg_couverture",
+   "en": {
+    "haut": "Iceberg of",
+    "bas": "sea lover hobbies",
+    "variante": 4
+   },
+   "hu": {
+    "haut": "A tengerimádó",
+    "bas": "hobbik jéghegye",
+    "variante": 5
+   },
+   "pt-BR": {
+    "haut": "Iceberg de",
+    "bas": "quem ama o mar",
+    "variante": 6
+   }
+  },
+  {
+   "type": "iceberg",
+   "app": "sophia",
+   "en": {
+    "etages": [
+     [
+      {
+       "t": "whale watching",
+       "image": "images/objets/jumelles.png"
+      },
+      {
+       "t": "shell collecting",
+       "image": "images/objets/coquillage.png"
+      },
+      {
+       "t": "model ships",
+       "image": "images/objets/maquette-bateau.png"
+      },
+      {
+       "t": "tide pools",
+       "image": "images/objets/etoile-mer.png"
+      }
+     ],
+     [
+      {
+       "t": "daily sophia lessons",
+       "image": "sophia"
+      },
+      {
+       "t": "sailing knots",
+       "image": "images/objets/corde-noeud.png"
+      },
+      {
+       "t": "snorkeling",
+       "image": "images/objets/masque.png"
+      },
+      {
+       "t": "navigation",
+       "image": "images/objets/boussole.png"
+      }
+     ],
+     [
+      {
+       "t": "learning to sail",
+       "image": "images/objets/ancre.png"
+      },
+      {
+       "t": "lighthouse trips",
+       "image": "images/objets/phare.png"
+      },
+      {
+       "t": "ocean photography",
+       "image": "images/objets/appareil-argentique.png"
+      },
+      {
+       "t": "sketching the coast",
+       "image": "images/objets/carnet-croquis.png"
+      }
+     ],
+     [
+      {
+       "t": "old sea charts",
+       "image": "images/objets/globe-ancien.png"
+      },
+      {
+       "t": "celestial navigation",
+       "image": "images/objets/sextant.png"
+      },
+      {
+       "t": "shipping forecasts",
+       "image": "images/objets/radio-ancienne.png"
+      }
+     ],
+     [
+      {
+       "t": "writing sea shanties",
+       "image": "images/objets/papiers-froisses.png"
+      }
+     ]
+    ],
+    "question": "disagreed?"
+   },
+   "hu": {
+    "etages": [
+     [
+      {
+       "t": "bálnales",
+       "image": "images/objets/jumelles.png"
+      },
+      {
+       "t": "kagylók",
+       "image": "images/objets/coquillage.png"
+      },
+      {
+       "t": "hajómakettek",
+       "image": "images/objets/maquette-bateau.png"
+      },
+      {
+       "t": "árapály",
+       "image": "images/objets/etoile-mer.png"
+      }
+     ],
+     [
+      {
+       "t": "napi sophia",
+       "image": "sophia"
+      },
+      {
+       "t": "hajós csomók",
+       "image": "images/objets/corde-noeud.png"
+      },
+      {
+       "t": "búvárkodás",
+       "image": "images/objets/masque.png"
+      },
+      {
+       "t": "tájékozódás",
+       "image": "images/objets/boussole.png"
+      }
+     ],
+     [
+      {
+       "t": "vitorlázás",
+       "image": "images/objets/ancre.png"
+      },
+      {
+       "t": "világítótornyok",
+       "image": "images/objets/phare.png"
+      },
+      {
+       "t": "tengerfotó",
+       "image": "images/objets/appareil-argentique.png"
+      },
+      {
+       "t": "partrajz",
+       "image": "images/objets/carnet-croquis.png"
+      }
+     ],
+     [
+      {
+       "t": "régi tengeri térképek",
+       "image": "images/objets/globe-ancien.png"
+      },
+      {
+       "t": "csillagnavigáció",
+       "image": "images/objets/sextant.png"
+      },
+      {
+       "t": "hajózási rádió",
+       "image": "images/objets/radio-ancienne.png"
+      }
+     ],
+     [
+      {
+       "t": "tengerészdalok írása",
+       "image": "images/objets/papiers-froisses.png"
+      }
+     ]
+    ],
+    "question": "nem értesz egyet?"
+   },
+   "pt-BR": {
+    "etages": [
+     [
+      {
+       "t": "ver baleias",
+       "image": "images/objets/jumelles.png"
+      },
+      {
+       "t": "colecionar conchas",
+       "image": "images/objets/coquillage.png"
+      },
+      {
+       "t": "navios em miniatura",
+       "image": "images/objets/maquette-bateau.png"
+      },
+      {
+       "t": "garimpar a praia",
+       "image": "images/objets/etoile-mer.png"
+      }
+     ],
+     [
+      {
+       "t": "sophia todo dia",
+       "image": "sophia"
+      },
+      {
+       "t": "nós de marinheiro",
+       "image": "images/objets/corde-noeud.png"
+      },
+      {
+       "t": "snorkel",
+       "image": "images/objets/masque.png"
+      },
+      {
+       "t": "navegação",
+       "image": "images/objets/boussole.png"
+      }
+     ],
+     [
+      {
+       "t": "aprender a velejar",
+       "image": "images/objets/ancre.png"
+      },
+      {
+       "t": "visitar faróis",
+       "image": "images/objets/phare.png"
+      },
+      {
+       "t": "fotografar o mar",
+       "image": "images/objets/appareil-argentique.png"
+      },
+      {
+       "t": "desenhar o litoral",
+       "image": "images/objets/carnet-croquis.png"
+      }
+     ],
+     [
+      {
+       "t": "cartas náuticas",
+       "image": "images/objets/globe-ancien.png"
+      },
+      {
+       "t": "navegar pelas estrelas",
+       "image": "images/objets/sextant.png"
+      },
+      {
+       "t": "boletim marítimo",
+       "image": "images/objets/radio-ancienne.png"
+      }
+     ],
+     [
+      {
+       "t": "cantigas do mar",
+       "image": "images/objets/papiers-froisses.png"
+      }
+     ]
+    ],
+    "question": "discorda?"
+   }
+  }
+ ],
+ "type_bleo": "full_test"
+}

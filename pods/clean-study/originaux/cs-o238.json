@@ -1,0 +1,54 @@
+{
+  "source_id": "cs-o238",
+  "type_bleo": "full_test",
+  "titre": "how i study when i'm home alone after school #studytok #studytips #school",
+  "musique_titre": "Vibin",
+  "musique_url": "https://www.tiktok.com/music/Vibin-7668271352941742081",
+  "inspirations": [],
+  "notes": "Full test (BLEO, jauge du 29/11). Remplace l'accroche « how i study for a subject i honestly hate », refusée par le guichet (theme_gagnant). Accroche jamais faite chez nous ; trois accroches écrites, celle-ci retenue pour son moment précis et sa promesse modeste et vraie. Gestes vrais : un goûter et 15 minutes de vraie pause, un minuteur, le téléphone dans une autre pièce, commencer par le plus court, une pause de curiosité (slide Sophia, 5), cocher sa liste avant que la famille rentre. Le label sert Sophia (20/11) : texte de base sans appli, une seule slide avec texte_sophia (« a micro-learning app like the Sophia app », culture générale, jamais de révision), sur un item de pause ou d'habitude, sur une photo sans personne. Images de toute la banque, son alterné.",
+  "slides": [
+    {
+      "position": 1,
+      "media_id": "13194310",
+      "texte_overlay": "how i study when i'm home alone\nafter school",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/1.jpg"
+    },
+    {
+      "position": 2,
+      "media_id": "8c93a31e",
+      "texte_overlay": "a snack and 15 minutes of real rest first.\nthen i start.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/2.jpg"
+    },
+    {
+      "position": 3,
+      "media_id": "01fa62b1",
+      "texte_overlay": "a timer on the table.\n25 minutes of work, 5 of break.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/3.jpg"
+    },
+    {
+      "position": 4,
+      "media_id": "85e47550",
+      "texte_overlay": "my phone stays in another room.\nno one is there to stop me checking it.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/4.jpg"
+    },
+    {
+      "position": 5,
+      "media_id": "62e5f47c",
+      "texte_overlay": "on breaks, i learn one random thing.\nsomething fun, nothing to do with school.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/5.jpg",
+      "texte_sophia": "on breaks, i learn one random thing\non a micro-learning app like the Sophia app.\nsomething fun, nothing to do with school."
+    },
+    {
+      "position": 6,
+      "media_id": "3746f6ad",
+      "texte_overlay": "the shortest task first.\nmomentum does the rest.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/6.jpg"
+    },
+    {
+      "position": 7,
+      "media_id": "69a50bee",
+      "texte_overlay": "my list is ticked before my family gets home.\nthe evening is free.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/7.jpg"
+    }
+  ]
+}

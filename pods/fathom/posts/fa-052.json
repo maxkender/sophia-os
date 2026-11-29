@@ -1,1664 +1,1664 @@
 {
-  "id": "fa-052",
-  "source": {
-    "url": "https://www.tiktok.com/@fathom0g/video/7684273449522531606",
-    "vues": 113000,
-    "accroche": "10/10 Skills You Can Learn In A Week."
+ "id": "fa-052",
+ "source": {
+  "url": "https://www.tiktok.com/@fathom0g/video/7684273449522531606",
+  "vues": 113000,
+  "accroche": "10/10 Skills You Can Learn In A Week."
+ },
+ "titre": {
+  "en": "10/10 Skills You Can Learn In A Week",
+  "de": "10/10 Skills, die du in einer Woche lernst",
+  "pt": "10/10 habilidades para aprender numa semana",
+  "pt-BR": "10/10 habilidades para aprender em uma semana",
+  "it": "10/10 abilità da imparare in una settimana",
+  "es-419": "10/10 habilidades para aprender en una semana",
+  "fr": "10/10 compétences à apprendre en une semaine",
+  "es": "10/10 habilidades que puedes aprender en una semana",
+  "cs": "10/10 dovedností, které se naučíš za týden",
+  "sk": "10/10 zručností, ktoré sa naučíš za týždeň",
+  "hr": "10/10 vještina koje možeš naučiti za tjedan dana",
+  "sl": "10/10 veščin, ki se jih naučiš v enem tednu",
+  "hu": "10/10 készség, amit egy hét alatt megtanulhatsz",
+  "nl": "10/10 skills die je in een week kunt leren",
+  "pl": "10/10 umiejętności do nauczenia w tydzień",
+  "ro": "10/10 abilități pe care le înveți într-o săptămână",
+  "sv": "10/10 färdigheter du kan lära dig på en vecka",
+  "tr": "Bir haftada öğrenebileceğin 10/10 beceri",
+  "sr": "10/10 veština koje možeš naučiti za nedelju dana",
+  "fi": "10/10 taitoa, jotka opit viikossa",
+  "no": "10/10 ferdigheter du kan lære på en uke"
+ },
+ "legendes": {
+  "en": "10/10 Skills You Can Learn In A Week #skills #learnontiktok #selfmastery",
+  "de": "10/10 Skills, die du in einer Woche lernst #skills #lernenmittiktok #selbstverbesserung",
+  "pt": "10/10 habilidades para aprender numa semana #habilidades #aprendernotiktok #desenvolvimentopessoal",
+  "pt-BR": "10/10 habilidades para aprender em uma semana #habilidades #aprendanotiktok #desenvolvimentopessoal",
+  "it": "10/10 abilità da imparare in una settimana #imparacontiktok #crescitapersonale #abilità",
+  "es-419": "10/10 habilidades para aprender en una semana #aprendeentiktok #desarrollopersonal #habilidades",
+  "fr": "10/10 compétences à apprendre en une semaine #apprendresurtiktok #développementpersonnel #culture",
+  "es": "10/10 habilidades que puedes aprender en una semana #aprendeentiktok #desarrollopersonal #cultura",
+  "cs": "10/10 dovedností, které se naučíš za týden #dovednosti #seberozvoj #vzdělávání",
+  "sk": "10/10 zručností, ktoré sa naučíš za týždeň #zručnosti #sebarozvoj #vzdelávanie",
+  "hr": "10/10 vještina koje možeš naučiti za tjedan dana #vještine #osobnirazvoj #učenje",
+  "sl": "10/10 veščin, ki se jih naučiš v enem tednu #veščine #osebnarast #učenje",
+  "hu": "10/10 készség, amit egy hét alatt megtanulhatsz #készségek #önfejlesztés #tanulás",
+  "nl": "10/10 skills die je in een week kunt leren #skills #zelfontwikkeling #leren",
+  "pl": "10/10 umiejętności do nauczenia w tydzień #umiejętności #rozwójosobisty #nauka",
+  "ro": "10/10 abilități pe care le înveți într-o săptămână #abilități #dezvoltarepersonală #învățare",
+  "sv": "10/10 färdigheter du kan lära dig på en vecka #färdigheter #självutveckling #lärande",
+  "tr": "Bir haftada öğrenebileceğin 10/10 beceri #beceriler #kişiselgelişim #öğrenme",
+  "sr": "10/10 veština koje možeš naučiti za nedelju dana #veštine #ličnirazvoj #učenje",
+  "fi": "10/10 taitoa, jotka opit viikossa #taidot #itsensäkehittäminen #oppiminen",
+  "no": "10/10 ferdigheter du kan lære på en uke #ferdigheter #selvutvikling #læring"
+ },
+ "musique": {
+  "titre": "original sound",
+  "url": "https://www.tiktok.com/music/original-sound-7636068211729599264"
+ },
+ "notes": "cta B. Variante de l'accroche de fa-009 (une seule reprise sur 7 jours) : étapes nouvelles (dactylographie, palais de mémoire, calcul mental), autre CTA. Six langues (en, de, pt du Portugal, pt-BR, it, es-419), vidéos natives par langue, miniatures vérifiées (pas de visage tiers). 28/11 : ajouté en sr. 29/11 : ajouté en fi et no ; faute de vidéo native sur le palais de mémoire en fi, il devient l'alphabet des signes finnois (sormiaakkoset) ; en no, le palais de mémoire passe par la « reiserute » (méthode des lieux).",
+ "slides": [
+  {
+   "type": "couverture",
+   "statue": "assets/statues/hercule-lion.webp",
+   "en": {
+    "lignes": [
+     [
+      {
+       "t": "10/10",
+       "bronze": true
+      }
+     ],
+     "SKILLS YOU CAN LEARN",
+     [
+      {
+       "t": "IN A WEEK",
+       "bronze": true
+      }
+     ]
+    ]
+   },
+   "de": {
+    "lignes": [
+     [
+      {
+       "t": "10/10",
+       "bronze": true
+      }
+     ],
+     "SKILLS IN",
+     [
+      {
+       "t": "EINER WOCHE",
+       "bronze": true
+      }
+     ]
+    ]
+   },
+   "pt": {
+    "lignes": [
+     [
+      {
+       "t": "10/10",
+       "bronze": true
+      }
+     ],
+     "HABILIDADES PARA",
+     [
+      {
+       "t": "UMA SEMANA",
+       "bronze": true
+      }
+     ]
+    ]
+   },
+   "pt-BR": {
+    "lignes": [
+     [
+      {
+       "t": "10/10",
+       "bronze": true
+      }
+     ],
+     "HABILIDADES PARA",
+     [
+      {
+       "t": "UMA SEMANA",
+       "bronze": true
+      }
+     ]
+    ]
+   },
+   "it": {
+    "lignes": [
+     [
+      {
+       "t": "10/10",
+       "bronze": true
+      }
+     ],
+     "ABILITÀ DA IMPARARE",
+     [
+      {
+       "t": "IN UNA SETTIMANA",
+       "bronze": true
+      }
+     ]
+    ]
+   },
+   "es-419": {
+    "lignes": [
+     [
+      {
+       "t": "10/10",
+       "bronze": true
+      }
+     ],
+     "HABILIDADES PARA",
+     [
+      {
+       "t": "UNA SEMANA",
+       "bronze": true
+      }
+     ]
+    ]
+   },
+   "fr": {
+    "lignes": [
+     [
+      {
+       "t": "10/10",
+       "bronze": true
+      }
+     ],
+     "COMPÉTENCES",
+     "À APPRENDRE",
+     [
+      {
+       "t": "EN UNE SEMAINE",
+       "bronze": true
+      }
+     ]
+    ]
+   },
+   "es": {
+    "lignes": [
+     [
+      {
+       "t": "10/10",
+       "bronze": true
+      }
+     ],
+     "HABILIDADES QUE",
+     "PUEDES APRENDER",
+     [
+      {
+       "t": "EN UNA SEMANA",
+       "bronze": true
+      }
+     ]
+    ]
+   },
+   "cs": {
+    "lignes": [
+     [
+      {
+       "t": "10/10",
+       "bronze": true
+      }
+     ],
+     "DOVEDNOSTÍ",
+     "KTERÉ SE NAUČÍŠ",
+     [
+      {
+       "t": "ZA TÝDEN",
+       "bronze": true
+      }
+     ]
+    ]
+   },
+   "sk": {
+    "lignes": [
+     [
+      {
+       "t": "10/10",
+       "bronze": true
+      }
+     ],
+     "ZRUČNOSTÍ",
+     "KTORÉ SA NAUČÍŠ",
+     [
+      {
+       "t": "ZA TÝŽDEŇ",
+       "bronze": true
+      }
+     ]
+    ]
+   },
+   "hr": {
+    "lignes": [
+     [
+      {
+       "t": "10/10",
+       "bronze": true
+      }
+     ],
+     "VJEŠTINA KOJE",
+     "MOŽEŠ NAUČITI",
+     [
+      {
+       "t": "ZA TJEDAN DANA",
+       "bronze": true
+      }
+     ]
+    ]
+   },
+   "sl": {
+    "lignes": [
+     [
+      {
+       "t": "10/10",
+       "bronze": true
+      }
+     ],
+     "VEŠČIN",
+     "KI SE JIH NAUČIŠ",
+     [
+      {
+       "t": "V ENEM TEDNU",
+       "bronze": true
+      }
+     ]
+    ]
+   },
+   "hu": {
+    "lignes": [
+     [
+      {
+       "t": "10/10",
+       "bronze": true
+      }
+     ],
+     "KÉSZSÉG, AMIT",
+     "MEGTANULHATSZ",
+     [
+      {
+       "t": "EGY HÉT ALATT",
+       "bronze": true
+      }
+     ]
+    ]
+   },
+   "nl": {
+    "lignes": [
+     [
+      {
+       "t": "10/10",
+       "bronze": true
+      }
+     ],
+     "SKILLS DIE JE KUNT",
+     [
+      {
+       "t": "LEREN IN EEN WEEK",
+       "bronze": true
+      }
+     ]
+    ]
+   },
+   "pl": {
+    "lignes": [
+     [
+      {
+       "t": "10/10",
+       "bronze": true
+      }
+     ],
+     "UMIEJĘTNOŚCI",
+     "DO NAUCZENIA",
+     [
+      {
+       "t": "W TYDZIEŃ",
+       "bronze": true
+      }
+     ]
+    ]
+   },
+   "ro": {
+    "lignes": [
+     [
+      {
+       "t": "10/10",
+       "bronze": true
+      }
+     ],
+     "ABILITĂȚI PE CARE",
+     "LE ÎNVEȚI ÎNTR-O",
+     [
+      {
+       "t": "SĂPTĂMÂNĂ",
+       "bronze": true
+      }
+     ]
+    ]
+   },
+   "sv": {
+    "lignes": [
+     [
+      {
+       "t": "10/10",
+       "bronze": true
+      }
+     ],
+     "FÄRDIGHETER DU KAN",
+     [
+      {
+       "t": "LÄRA DIG PÅ EN VECKA",
+       "bronze": true
+      }
+     ]
+    ]
+   },
+   "tr": {
+    "lignes": [
+     [
+      {
+       "t": "10/10",
+       "bronze": true
+      }
+     ],
+     "BİR HAFTADA",
+     "ÖĞRENEBİLECEĞİN",
+     [
+      {
+       "t": "BECERİ",
+       "bronze": true
+      }
+     ]
+    ]
+   },
+   "sr": {
+    "lignes": [
+     [
+      {
+       "t": "10/10",
+       "bronze": true
+      }
+     ],
+     "VEŠTINA KOJE",
+     "MOŽEŠ NAUČITI",
+     [
+      {
+       "t": "ZA NEDELJU DANA",
+       "bronze": true
+      }
+     ]
+    ]
+   },
+   "fi": {
+    "lignes": [
+     [
+      {
+       "t": "10/10",
+       "bronze": true
+      }
+     ],
+     "TAITOA, JOTKA OPIT",
+     [
+      {
+       "t": "VIIKOSSA",
+       "bronze": true
+      }
+     ]
+    ]
+   },
+   "no": {
+    "lignes": [
+     [
+      {
+       "t": "10/10",
+       "bronze": true
+      }
+     ],
+     "FERDIGHETER DU KAN LÆRE",
+     [
+      {
+       "t": "PÅ EN UKE",
+       "bronze": true
+      }
+     ]
+    ]
+   }
   },
-  "titre": {
-    "en": "10/10 Skills You Can Learn In A Week",
-    "de": "10/10 Skills, die du in einer Woche lernst",
-    "pt": "10/10 habilidades para aprender numa semana",
-    "pt-BR": "10/10 habilidades para aprender em uma semana",
-    "it": "10/10 abilità da imparare in una settimana",
-    "es-419": "10/10 habilidades para aprender en una semana",
-    "fr": "10/10 compétences à apprendre en une semaine",
-    "es": "10/10 habilidades que puedes aprender en una semana",
-    "cs": "10/10 dovedností, které se naučíš za týden",
-    "sk": "10/10 zručností, ktoré sa naučíš za týždeň",
-    "hr": "10/10 vještina koje možeš naučiti za tjedan dana",
-    "sl": "10/10 veščin, ki se jih naučiš v enem tednu",
-    "hu": "10/10 készség, amit egy hét alatt megtanulhatsz",
-    "nl": "10/10 skills die je in een week kunt leren",
-    "pl": "10/10 umiejętności do nauczenia w tydzień",
-    "ro": "10/10 abilități pe care le înveți într-o săptămână",
-    "sv": "10/10 färdigheter du kan lära dig på en vecka",
-    "tr": "Bir haftada öğrenebileceğin 10/10 beceri",
-    "sr": "10/10 veština koje možeš naučiti za nedelju dana",
-    "fi": "10/10 taitoa, jotka opit viikossa",
-    "no": "10/10 ferdigheter du kan lære på en uke"
-  },
-  "legendes": {
-    "en": "10/10 Skills You Can Learn In A Week #skills #learnontiktok #selfmastery",
-    "de": "10/10 Skills, die du in einer Woche lernst #skills #lernenmittiktok #selbstverbesserung",
-    "pt": "10/10 habilidades para aprender numa semana #habilidades #aprendernotiktok #desenvolvimentopessoal",
-    "pt-BR": "10/10 habilidades para aprender em uma semana #habilidades #aprendanotiktok #desenvolvimentopessoal",
-    "it": "10/10 abilità da imparare in una settimana #imparacontiktok #crescitapersonale #abilità",
-    "es-419": "10/10 habilidades para aprender en una semana #aprendeentiktok #desarrollopersonal #habilidades",
-    "fr": "10/10 compétences à apprendre en une semaine #apprendresurtiktok #développementpersonnel #culture",
-    "es": "10/10 habilidades que puedes aprender en una semana #aprendeentiktok #desarrollopersonal #cultura",
-    "cs": "10/10 dovedností, které se naučíš za týden #dovednosti #seberozvoj #vzdělávání",
-    "sk": "10/10 zručností, ktoré sa naučíš za týždeň #zručnosti #sebarozvoj #vzdelávanie",
-    "hr": "10/10 vještina koje možeš naučiti za tjedan dana #vještine #osobnirazvoj #učenje",
-    "sl": "10/10 veščin, ki se jih naučiš v enem tednu #veščine #osebnarast #učenje",
-    "hu": "10/10 készség, amit egy hét alatt megtanulhatsz #készségek #önfejlesztés #tanulás",
-    "nl": "10/10 skills die je in een week kunt leren #skills #zelfontwikkeling #leren",
-    "pl": "10/10 umiejętności do nauczenia w tydzień #umiejętności #rozwójosobisty #nauka",
-    "ro": "10/10 abilități pe care le înveți într-o săptămână #abilități #dezvoltarepersonală #învățare",
-    "sv": "10/10 färdigheter du kan lära dig på en vecka #färdigheter #självutveckling #lärande",
-    "tr": "Bir haftada öğrenebileceğin 10/10 beceri #beceriler #kişiselgelişim #öğrenme",
-    "sr": "10/10 veština koje možeš naučiti za nedelju dana #veštine #ličnirazvoj #učenje",
-    "fi": "10/10 taitoa, jotka opit viikossa #taidot #itsensäkehittäminen #oppiminen",
-    "no": "10/10 ferdigheter du kan lære på en uke #ferdigheter #selvutvikling #læring"
-  },
-  "musique": {
-    "titre": "original sound",
-    "url": "https://www.tiktok.com/music/original-sound-7636068211729599264"
-  },
-  "notes": "cta B. Variante de l'accroche de fa-009 (une seule reprise sur 7 jours) : étapes nouvelles (dactylographie, palais de mémoire, calcul mental), autre CTA. Six langues (en, de, pt du Portugal, pt-BR, it, es-419), vidéos natives par langue, miniatures vérifiées (pas de visage tiers). 28/11 : ajouté en sr. 29/11 : ajouté en fi et no ; faute de vidéo native sur le palais de mémoire en fi, il devient l'alphabet des signes finnois (sormiaakkoset) ; en no, le palais de mémoire passe par la « reiserute » (méthode des lieux).",
-  "slides": [
-    {
-      "type": "couverture",
-      "statue": "assets/statues/hercule-lion.webp",
-      "en": {
-        "lignes": [
-          [
-            {
-              "t": "10/10",
-              "bronze": true
-            }
-          ],
-          "SKILLS YOU CAN LEARN",
-          [
-            {
-              "t": "IN A WEEK",
-              "bronze": true
-            }
-          ]
-        ]
-      },
-      "de": {
-        "lignes": [
-          [
-            {
-              "t": "10/10",
-              "bronze": true
-            }
-          ],
-          "SKILLS IN",
-          [
-            {
-              "t": "EINER WOCHE",
-              "bronze": true
-            }
-          ]
-        ]
-      },
-      "pt": {
-        "lignes": [
-          [
-            {
-              "t": "10/10",
-              "bronze": true
-            }
-          ],
-          "HABILIDADES PARA",
-          [
-            {
-              "t": "UMA SEMANA",
-              "bronze": true
-            }
-          ]
-        ]
-      },
-      "pt-BR": {
-        "lignes": [
-          [
-            {
-              "t": "10/10",
-              "bronze": true
-            }
-          ],
-          "HABILIDADES PARA",
-          [
-            {
-              "t": "UMA SEMANA",
-              "bronze": true
-            }
-          ]
-        ]
-      },
-      "it": {
-        "lignes": [
-          [
-            {
-              "t": "10/10",
-              "bronze": true
-            }
-          ],
-          "ABILITÀ DA IMPARARE",
-          [
-            {
-              "t": "IN UNA SETTIMANA",
-              "bronze": true
-            }
-          ]
-        ]
-      },
-      "es-419": {
-        "lignes": [
-          [
-            {
-              "t": "10/10",
-              "bronze": true
-            }
-          ],
-          "HABILIDADES PARA",
-          [
-            {
-              "t": "UNA SEMANA",
-              "bronze": true
-            }
-          ]
-        ]
-      },
-      "fr": {
-        "lignes": [
-          [
-            {
-              "t": "10/10",
-              "bronze": true
-            }
-          ],
-          "COMPÉTENCES",
-          "À APPRENDRE",
-          [
-            {
-              "t": "EN UNE SEMAINE",
-              "bronze": true
-            }
-          ]
-        ]
-      },
-      "es": {
-        "lignes": [
-          [
-            {
-              "t": "10/10",
-              "bronze": true
-            }
-          ],
-          "HABILIDADES QUE",
-          "PUEDES APRENDER",
-          [
-            {
-              "t": "EN UNA SEMANA",
-              "bronze": true
-            }
-          ]
-        ]
-      },
-      "cs": {
-        "lignes": [
-          [
-            {
-              "t": "10/10",
-              "bronze": true
-            }
-          ],
-          "DOVEDNOSTÍ",
-          "KTERÉ SE NAUČÍŠ",
-          [
-            {
-              "t": "ZA TÝDEN",
-              "bronze": true
-            }
-          ]
-        ]
-      },
-      "sk": {
-        "lignes": [
-          [
-            {
-              "t": "10/10",
-              "bronze": true
-            }
-          ],
-          "ZRUČNOSTÍ",
-          "KTORÉ SA NAUČÍŠ",
-          [
-            {
-              "t": "ZA TÝŽDEŇ",
-              "bronze": true
-            }
-          ]
-        ]
-      },
-      "hr": {
-        "lignes": [
-          [
-            {
-              "t": "10/10",
-              "bronze": true
-            }
-          ],
-          "VJEŠTINA KOJE",
-          "MOŽEŠ NAUČITI",
-          [
-            {
-              "t": "ZA TJEDAN DANA",
-              "bronze": true
-            }
-          ]
-        ]
-      },
-      "sl": {
-        "lignes": [
-          [
-            {
-              "t": "10/10",
-              "bronze": true
-            }
-          ],
-          "VEŠČIN",
-          "KI SE JIH NAUČIŠ",
-          [
-            {
-              "t": "V ENEM TEDNU",
-              "bronze": true
-            }
-          ]
-        ]
-      },
-      "hu": {
-        "lignes": [
-          [
-            {
-              "t": "10/10",
-              "bronze": true
-            }
-          ],
-          "KÉSZSÉG, AMIT",
-          "MEGTANULHATSZ",
-          [
-            {
-              "t": "EGY HÉT ALATT",
-              "bronze": true
-            }
-          ]
-        ]
-      },
-      "nl": {
-        "lignes": [
-          [
-            {
-              "t": "10/10",
-              "bronze": true
-            }
-          ],
-          "SKILLS DIE JE KUNT",
-          [
-            {
-              "t": "LEREN IN EEN WEEK",
-              "bronze": true
-            }
-          ]
-        ]
-      },
-      "pl": {
-        "lignes": [
-          [
-            {
-              "t": "10/10",
-              "bronze": true
-            }
-          ],
-          "UMIEJĘTNOŚCI",
-          "DO NAUCZENIA",
-          [
-            {
-              "t": "W TYDZIEŃ",
-              "bronze": true
-            }
-          ]
-        ]
-      },
-      "ro": {
-        "lignes": [
-          [
-            {
-              "t": "10/10",
-              "bronze": true
-            }
-          ],
-          "ABILITĂȚI PE CARE",
-          "LE ÎNVEȚI ÎNTR-O",
-          [
-            {
-              "t": "SĂPTĂMÂNĂ",
-              "bronze": true
-            }
-          ]
-        ]
-      },
-      "sv": {
-        "lignes": [
-          [
-            {
-              "t": "10/10",
-              "bronze": true
-            }
-          ],
-          "FÄRDIGHETER DU KAN",
-          [
-            {
-              "t": "LÄRA DIG PÅ EN VECKA",
-              "bronze": true
-            }
-          ]
-        ]
-      },
-      "tr": {
-        "lignes": [
-          [
-            {
-              "t": "10/10",
-              "bronze": true
-            }
-          ],
-          "BİR HAFTADA",
-          "ÖĞRENEBİLECEĞİN",
-          [
-            {
-              "t": "BECERİ",
-              "bronze": true
-            }
-          ]
-        ]
-      },
-      "sr": {
-        "lignes": [
-          [
-            {
-              "t": "10/10",
-              "bronze": true
-            }
-          ],
-          "VEŠTINA KOJE",
-          "MOŽEŠ NAUČITI",
-          [
-            {
-              "t": "ZA NEDELJU DANA",
-              "bronze": true
-            }
-          ]
-        ]
-      },
-      "fi": {
-        "lignes": [
-          [
-            {
-              "t": "10/10",
-              "bronze": true
-            }
-          ],
-          "TAITOA, JOTKA OPIT",
-          [
-            {
-              "t": "VIIKOSSA",
-              "bronze": true
-            }
-          ]
-        ]
-      },
-      "no": {
-        "lignes": [
-          [
-            {
-              "t": "10/10",
-              "bronze": true
-            }
-          ],
-          "FERDIGHETER DU KAN LÆRE",
-          [
-            {
-              "t": "PÅ EN UKE",
-              "bronze": true
-            }
-          ]
-        ]
-      }
-    },
-    {
-      "type": "etape",
-      "en": {
-        "titre": [
-          "TYPE WITHOUT",
-          "LOOKING"
-        ],
-        "video": {
-          "id": "QAb3ATOpBpE",
-          "titre": "How To Type Faster (Tips for every stage 0  - 50 - 100 - 150 WPM)",
-          "chaine": "Mr Chops",
-          "vues": "3.8M views",
-          "date": "3 years ago",
-          "duree": "4:16",
-          "avatar": "https://yt3.ggpht.com/KUH-ABz1GGHM2AE4B4z5fwmBtP3I1zpx0dZAWoh8eWHuOv8GX9S0w66mbK2qg-B5-mS6LfKr7w=s176-c-k-c0x00ffffff-no-rj"
-        }
-      },
-      "de": {
-        "titre": [
-          "SCHREIB",
-          "BLIND"
-        ],
-        "video": {
-          "id": "6pKYundAnPs",
-          "titre": "10 Finger System für Anfänger: So startest DU durch!",
-          "chaine": "TechnikTapes",
-          "vues": "95.430 Aufrufe",
-          "date": "vor 2 Jahren",
-          "duree": "5:27",
-          "avatar": "https://yt3.ggpht.com/m2B31Ev7DsPbwkTVibKEElQKxWiFY4WjhU_Y8g9OgDbwKPunLty8PvBcRw5P1inZm8jVFGVUqw=s176-c-k-c0x00ffffff-no-rj"
-        }
-      },
-      "pt": {
-        "titre": [
-          "ESCREVE SEM",
-          "OLHAR"
-        ],
-        "video": {
-          "id": "fkthK6lViCQ",
-          "titre": "3 dicas para DIGITAR mais RÁPIDO | 130 palavras por minuto",
-          "chaine": "Wesley Folly 3.0",
-          "vues": "271 mil visualizações",
-          "date": "há 3 anos",
-          "duree": "9:33",
-          "avatar": "https://yt3.ggpht.com/ESKXuw88XoOjXwswJvGQtYurvgpW0vpfPtflhWv6QEJefCuj_cVBDUlR0_TRYXvgbErJ6oM0Sg=s176-c-k-c0x00ffffff-no-rj"
-        }
-      },
-      "pt-BR": {
-        "titre": [
-          "DIGITE SEM",
-          "OLHAR"
-        ],
-        "video": {
-          "id": "sr4jyau1jzE",
-          "titre": "💡 COMO DIGITAR RÁPIDO em 3 passos simples!",
-          "chaine": "TutorialMaster_org",
-          "vues": "717 mil visualizações",
-          "date": "há 7 anos",
-          "duree": "2:48",
-          "avatar": "https://yt3.ggpht.com/r0kzB1Zg3SXUXnUolWQSRCbR0Y6QeI0RKnULEwZtzAhMktmHn3iccsLJ6PtGAZknts0AatVc8w=s176-c-k-c0x00ffffff-no-rj"
-        }
-      },
-      "it": {
-        "titre": [
-          "SCRIVI",
-          "A 10 DITA"
-        ],
-        "video": {
-          "id": "l14AKiMg7As",
-          "titre": "Corso di dattilografia. Lezione 1. Impariamo a scrivere con 10 dita sulla tastiera e velocemente!",
-          "chaine": "Stefania Scotto",
-          "vues": "163K visualizzazioni",
-          "date": "5 anni fa",
-          "duree": "3:48",
-          "avatar": "https://yt3.ggpht.com/ytc/AIdro_lMESA02bYzIcrMG2ODgt66LviNgeUZTF-kZSiYIu2E=s176-c-k-c0x00ffffff-no-rj"
-        }
-      },
-      "es-419": {
-        "titre": [
-          "ESCRIBE SIN",
-          "MIRAR"
-        ],
-        "video": {
-          "id": "CnI-f_8jrqg",
-          "titre": "Cómo Escribir Rápido en el Teclado de la Computadora y Aprender a Tipear | Curso de Mecanografía 1",
-          "chaine": "James Van der Lust",
-          "vues": "1.6 M de vistas",
-          "date": "hace 6 años",
-          "duree": "10:19",
-          "avatar": "https://yt3.ggpht.com/ytc/AIdro_nyy23hwLMlY42xyjm-C5sdkWxIhBzvnnI-gMz3tiBS0mY=s176-c-k-c0x00ffffff-no-rj"
-        }
-      },
-      "fr": {
-        "titre": [
-          "TAPE SANS",
-          "REGARDER"
-        ],
-        "video": {
-          "id": "ZM67WSxg1rI",
-          "titre": "Comment taper plus vite au clavier en 7 jours",
-          "chaine": "Derrière La Bulle",
-          "vues": "104 k vues",
-          "date": "il y a 4 ans",
-          "duree": "4:53",
-          "avatar": "https://yt3.ggpht.com/2M1ddd4s40By-kRLRL4NMgECzH1aMA4EzXMv-zDN1bgHA7f8WU710R6xdmm0Al36YWcYk7A484U=s176-c-k-c0x00ffffff-no-rj"
-        }
-      },
-      "es": {
-        "titre": [
-          "ESCRIBE SIN",
-          "MIRAR EL TECLADO"
-        ],
-        "video": {
-          "id": "tz0MvAiej0A",
-          "titre": "Cómo Escribir SÚPER Rápido en el Teclado (116 Palabras Por Minuto)",
-          "chaine": "Miguel Meza",
-          "vues": "878 K visualizaciones",
-          "date": "hace 5 años",
-          "duree": "15:05",
-          "avatar": "https://yt3.ggpht.com/ytc/AIdro_l4CBJT1nfJ5HAfnDsi3-DUKZF8q49kdSuKISt0yDYxbw=s176-c-k-c0x00ffffff-no-rj"
-        }
-      },
-      "cs": {
-        "titre": [
-          "PIŠ VŠEMI",
-          "DESETI"
-        ],
-        "video": {
-          "id": "GQ7b8hCtDwY",
-          "titre": "Psaní všemi deseti prsty   prstoklad",
-          "chaine": "Radek Němec",
-          "vues": "24 tis. zhlédnutí",
-          "date": "před 5 lety",
-          "duree": "3:25",
-          "avatar": "https://yt3.ggpht.com/ytc/AIdro_lyMK8HgEXvZhAKDyD3iahDQhbOQN55Hx4T8nog8Vw=s176-c-k-c0x00ffffff-no-rj"
-        }
-      },
-      "sk": {
-        "titre": [
-          "PÍŠ VŠETKÝMI",
-          "DESIATIMI"
-        ],
-        "video": {
-          "id": "6r3uHGG7Ptw",
-          "titre": "Písanie 10 prstami po klávesnici | Strojopis",
-          "chaine": "Informatika s Mišom",
-          "vues": "10 tis. zhliadnutí",
-          "date": "pred 5 rokmi",
-          "duree": "12:22",
-          "avatar": "https://yt3.ggpht.com/ytc/AIdro_lixyBioJEsikHNHJrUw1tQvo-ajc92l5k9ncSa_RwDCA=s176-c-k-c0x00ffffff-no-rj"
-        }
-      },
-      "hr": {
-        "titre": [
-          "TIPKAJ",
-          "NASLIJEPO"
-        ],
-        "video": {
-          "id": "-532TZK1gPg",
-          "titre": "Nepravilno i pravilno tipkanje - tečaj daktilografije",
-          "chaine": "Hrvatsko stenografsko društvo",
-          "vues": "4,7 tis. pregleda",
-          "date": "prije 4 godine",
-          "duree": "1:42",
-          "avatar": "https://yt3.ggpht.com/ytc/AIdro_m38OLzeN4gzElD9Guc12fDI2MkYHIeMJRvQW_o1dvoSg=s176-c-k-c0x00ffffff-no-rj"
-        }
-      },
-      "sl": {
-        "titre": [
-          "TIPKAJ",
-          "NA SLEPO"
-        ],
-        "video": {
-          "id": "ZZGbCt2AZu0",
-          "titre": "Učenje tipkanja: Izbira programa in osnovne nastavitve",
-          "chaine": "pojasni_si",
-          "vues": "1 tis. ogledov",
-          "date": "pred 5 leti",
-          "duree": "1:22",
-          "avatar": "https://yt3.ggpht.com/ytc/AIdro_lWk7keXWyUVXarqyPazo-PjLGHjAq4pGKKkx2MSd4=s176-c-k-c0x00ffffff-no-rj"
-        }
-      },
-      "hu": {
-        "titre": [
-          "GÉPELJ",
-          "VAKON"
-        ],
-        "video": {
-          "id": "VwFj8mpsRj0",
-          "titre": "A Tíz Ujjas Gépelésről",
-          "chaine": "KOMTUBE",
-          "vues": "1,1 E megtekintés",
-          "date": "4 évvel ezelőtt",
-          "duree": "6:11",
-          "avatar": "https://yt3.ggpht.com/3SgwUKiCRq9UkBWYR3ZRBwZOg_sxhLacwY2Umqyiw5Iyh7BaizQgRfll0rQuyJlU2H3D9NAh=s176-c-k-c0x00ffffff-no-rj"
-        }
-      },
-      "nl": {
-        "titre": [
-          "TYP",
-          "BLIND"
-        ],
-        "video": {
-          "id": "i2o_WBSbVzM",
-          "titre": "Typen met tien vingers",
-          "chaine": "SeniorWeb Nederland",
-          "vues": "53K weergaven",
-          "date": "12 jaar geleden",
-          "duree": "1:24",
-          "avatar": "https://yt3.ggpht.com/jO8oCgR_rKT9raPK3QX-TMLnF7OEVffD_ZZGFRLzfFnqTIj429GEGtDWByds-e9uSLIrpSvRZ4k=s176-c-k-c0x00ffffff-no-rj"
-        }
-      },
-      "pl": {
-        "titre": [
-          "PISZ BEZ",
-          "PATRZENIA"
-        ],
-        "video": {
-          "id": "AWYmqtKCDtM",
-          "titre": "Jak nauczyć się pisania bez patrzenia na klawiaturę w godzinę? NOWA LEPSZA METODA!",
-          "chaine": "TouchTyping.guru",
-          "vues": "157 tys. wyświetleń",
-          "date": "10 lat temu",
-          "duree": "2:59",
-          "avatar": "https://yt3.ggpht.com/ytc/AIdro_nVXgPsWANljKY_QVctcxyUYQHi97SZ4XDfv7eb02_QPw=s176-c-k-c0x00ffffff-no-rj"
-        }
-      },
-      "ro": {
-        "titre": [
-          "TASTEAZĂ FĂRĂ",
-          "SĂ TE UIȚI"
-        ],
-        "video": {
-          "id": "dN_hYtO5fSk",
-          "titre": "Cum să scrii mult mai rapid la calculator | Peste 100 de cuvinte pe minut",
-          "chaine": "Cristian Florea",
-          "vues": "22 K de vizionări",
-          "date": "acum 4 ani",
-          "duree": "6:49",
-          "avatar": "https://yt3.ggpht.com/cvjBQ4CJ_RDxwenu6Z7LMy1fF_j1IE3TwcERBGnZlnJMeqEqB56rmwQpsTCxe7qO8guIcysj=s176-c-k-c0x00ffffff-no-rj"
-        }
-      },
-      "sv": {
-        "titre": [
-          "SKRIV UTAN",
-          "ATT TITTA"
-        ],
-        "video": {
-          "id": "w7t4Lp0yLtU",
-          "titre": "Grundfingersättning",
-          "chaine": "Merja Eriksson",
-          "vues": "20 287 visningar",
-          "date": "för 9 år sen",
-          "duree": "1:58",
-          "avatar": "https://yt3.ggpht.com/ytc/AIdro_n8WCJuA6L7cwM7-gUw_8H0L7KRvnbZAXDUF-ov2MhPlg=s176-c-k-c0x00ffffff-no-rj"
-        }
-      },
-      "tr": {
-        "titre": [
-          "BAKMADAN",
-          "YAZ"
-        ],
-        "video": {
-          "id": "PD64sNHgb3I",
-          "titre": "Kursa Gitmeden 10 Parmak Klavye Kullanmayı Nasıl Öğrendim?",
-          "chaine": "Burak Göç",
-          "vues": "368 B görüntüleme",
-          "date": "6 yıl önce",
-          "duree": "12:20",
-          "avatar": "https://yt3.ggpht.com/ifekyx6NyK6B0siwBwS0gLnh7JTgu7WY8980ljAwvtq8R5bjevtsc5pkWjsX7aDxot0_ebnO_A=s176-c-k-c0x00ffffff-no-rj"
-        }
-      },
-      "sr": {
-        "titre": [
-          "KUCAJ",
-          "NASLEPO"
-        ],
-        "video": {
-          "id": "g22GVcELZi4",
-          "titre": "Kako brzo (slepo) kucati na tastaturi",
-          "chaine": "Jovana Miljkovic",
-          "vues": "14 hilj. pregleda",
-          "date": "pre 4 godine",
-          "duree": "2.47",
-          "avatar": "https://yt3.ggpht.com/ytc/AIdro_kGifdOfl9HqTICEk5Em2ZjjJ9xcjFabbDF2UCuB14WOR8=s176-c-k-c0x00ffffff-no-rj"
-        }
-      },
-      "fi": {
-        "titre": [
-          "KIRJOITA",
-          "KATSOMATTA"
-        ],
-        "video": {
-          "id": "oqsOQLTSd4c",
-          "titre": "Kymmensormijärjestelmän opettelu, viikko 1: perusrivi asdfjklö",
-          "chaine": "Riku Järvinen",
-          "vues": "23 t. katselukertaa",
-          "date": "13 vuotta sitten",
-          "duree": "3.21",
-          "avatar": "https://yt3.ggpht.com/ytc/AIdro_k9AOpzFOK_jJ531Gqw9XID-0cOGqCIJD8tF0FgKQ_izVyt=s176-c-k-c0x00ffffff-no-rj"
-        }
-      },
-      "no": {
-        "titre": [
-          "SKRIV UTEN",
-          "Å SE"
-        ],
-        "video": {
-          "id": "Hfp9PV8RAuk",
-          "titre": "Touch-metoden",
-          "chaine": "Magnus Nohr",
-          "vues": "14k avspillinger",
-          "date": "for 10 år siden",
-          "duree": "6:25",
-          "avatar": "https://yt3.ggpht.com/jcWc0fo1COvas_5WuCsDLswNAkYekg5gP4amZc-dlmne0MXLbwa5TdZWmZbQkrLaU8fNFiWg=s176-c-k-c0x00ffffff-no-rj"
-        }
-      }
-    },
-    {
-      "type": "etape",
-      "en": {
-        "titre": [
-          "BUILD A",
-          "MEMORY PALACE"
-        ],
-        "video": {
-          "id": "p9IOqd1LpkA",
-          "titre": "The Memory Palace : Can You Do It?",
-          "chaine": "Sprouts",
-          "vues": "700K views",
-          "date": "9 years ago",
-          "duree": "3:35",
-          "avatar": "https://yt3.ggpht.com/ytc/AIdro_mSAFsiX7DamIFNxlGd-Xwuw7IXUcwMQB_NhdLjd24_sw=s176-c-k-c0x00ffffff-no-rj"
-        }
-      },
-      "de": {
-        "titre": [
-          "BAU EINEN",
-          "GEDÄCHTNISPALAST"
-        ],
-        "video": {
-          "id": "hfsEV6WOFUY",
-          "titre": "Loci Methode - Erste Schritte zum Gedächtnispalast",
-          "chaine": "Niels Cimpa",
-          "vues": "137.600 Aufrufe",
-          "date": "vor 7 Jahren",
-          "duree": "8:46",
-          "avatar": "https://yt3.ggpht.com/aIGzzscYq8dFCBxn4UACJwqOcmE25SggKOxONpKEtbZU5htx75hcfOvtyYwtaTFY0-DzATa8lGw=s176-c-k-c0x00ffffff-no-rj"
-        }
-      },
-      "pt": {
-        "titre": [
-          "CRIA UM PALÁCIO",
-          "DA MEMÓRIA"
-        ],
-        "video": {
-          "id": "IRMNnl7ou50",
-          "titre": "COMO CRIAR UM PALÁCIO DA MEMÓRIA [ TÉCNICA DE MEMORIZAÇÃO ]",
-          "chaine": "Renato Alves Memorização",
-          "vues": "74 mil visualizações",
-          "date": "há 4 anos",
-          "duree": "10:33",
-          "avatar": "https://yt3.ggpht.com/YMt7kHoEllBVJFS8a2gBbW0N1MPlaigbjDIqTtDzVmYWxgBHhutw0QChaY9YgKRRU9jWMlL3vA=s176-c-k-c0x00ffffff-no-rj"
-        }
-      },
-      "pt-BR": {
-        "titre": [
-          "CRIE UM PALÁCIO",
-          "DA MEMÓRIA"
-        ],
-        "video": {
-          "id": "3vdzghRCprU",
-          "titre": "Como memorizar ABSOLUTAMENTE TUDO",
-          "chaine": "Ciência Todo Dia",
-          "vues": "5,7 mi visualizações",
-          "date": "há 2 anos",
-          "duree": "17:45",
-          "avatar": "https://yt3.ggpht.com/ytc/AIdro_lQoeh3pIl35H0tiDQ6fG3YeSrn2hWxKKCIxN11NQvnDdg=s176-c-k-c0x00ffffff-no-rj"
-        }
-      },
-      "it": {
-        "titre": [
-          "COSTRUISCI UN",
-          "PALAZZO DELLA MEMORIA"
-        ],
-        "video": {
-          "id": "LC0JO1a3DA8",
-          "titre": "IL PALAZZO DELLA MEMORIA🏰 spiegato dal CAMPIONE DEL MONDO",
-          "chaine": "Andrea Muzii",
-          "vues": "501K visualizzazioni",
-          "date": "5 anni fa",
-          "duree": "15:06",
-          "avatar": "https://yt3.ggpht.com/ytc/AIdro_lyQzE5qg9qAwCsMsdr_rauz5jXgX19RfpBlqJ4QKri5n4=s176-c-k-c0x00ffffff-no-rj"
-        }
-      },
-      "es-419": {
-        "titre": [
-          "CREA UN PALACIO",
-          "DE LA MEMORIA"
-        ],
-        "video": {
-          "id": "X_URHlAJ7aA",
-          "titre": "El Palacio de la Memoria: ¿Puedes hacerlo?",
-          "chaine": "Sprouts Español",
-          "vues": "94 k vistas",
-          "date": "hace 3 años",
-          "duree": "3:51",
-          "avatar": "https://yt3.ggpht.com/ytc/AIdro_klre8Ns1D4uOEd5PcmlKPLplGS-1aVaNij25xEwdgbQA=s176-c-k-c0x00ffffff-no-rj"
-        }
-      },
-      "fr": {
-        "titre": [
-          "CONSTRUIS UN",
-          "PALAIS MENTAL"
-        ],
-        "video": {
-          "id": "u6wu_iY4xd8",
-          "titre": "Le Palais Mental - Masterclass #2",
-          "chaine": "FabienOlicard",
-          "vues": "340 k vues",
-          "date": "il y a 2 ans",
-          "duree": "39:00",
-          "avatar": "https://yt3.ggpht.com/hOu5CGjWlGlRYry-hXYT20RX4D5XkZcxJ_DOfkz24oK2-UQKLSJjhkhdaZtSxcY2eS8X8PVr=s176-c-k-c0x00ffffff-no-rj"
-        }
-      },
-      "es": {
-        "titre": [
-          "CREA UN PALACIO",
-          "DE LA MEMORIA"
-        ],
-        "video": {
-          "id": "X_URHlAJ7aA",
-          "titre": "El Palacio de la Memoria: ¿Puedes hacerlo?",
-          "chaine": "Sprouts Español",
-          "vues": "95 K visualizaciones",
-          "date": "hace 3 años",
-          "duree": "3:51",
-          "avatar": "https://yt3.ggpht.com/ytc/AIdro_klre8Ns1D4uOEd5PcmlKPLplGS-1aVaNij25xEwdgbQA=s176-c-k-c0x00ffffff-no-rj"
-        }
-      },
-      "cs": {
-        "titre": [
-          "POSTAV SI",
-          "PAMĚŤOVÝ PALÁC"
-        ],
-        "video": {
-          "id": "FNKMbJnrKR8",
-          "titre": "Paměťový palác: Jak si mozek trénují šampioni?",
-          "chaine": "Ambryho Projekt",
-          "vues": "53 zhlédnutí",
-          "date": "před 3 měsíci",
-          "duree": "9:04",
-          "avatar": "https://yt3.ggpht.com/Qnr7Pj6INusqAWCK-mzGpOcO8MVg6BnVsDPuI8_S0NBSxhCKuqmT74TjZRpK88Y9EuKKLnpE2A=s176-c-k-c0x00ffffff-no-rj"
-        }
-      },
-      "sk": {
-        "titre": [
-          "POSTAV SI",
-          "PAMÄŤOVÝ PALÁC"
-        ],
-        "video": {
-          "id": "qzrVC0gdwPY",
-          "titre": "Môžem použiť pamaťový palác pri učení slovíčok?",
-          "chaine": "AkoSaNaucit",
-          "vues": "643 zhliadnutí",
-          "date": "pred 13 rokmi",
-          "duree": "1:03",
-          "avatar": "https://yt3.ggpht.com/ytc/AIdro_nMdo2uMfPCUh5bBD0LbdKm4cEvES28EU3erge324HOiQ=s176-c-k-c0x00ffffff-no-rj"
-        }
-      },
-      "hr": {
-        "titre": [
-          "TRENIRAJ",
-          "PAMĆENJE"
-        ],
-        "video": {
-          "id": "LAWQ3Q3HWeI",
-          "titre": "TEHNIKE PAMĆENJA - memorijski principi - tehnike i teorija prisećanja",
-          "chaine": "tutor up",
-          "vues": "12 tis. pregleda",
-          "date": "prije 5 godina",
-          "duree": "15:04",
-          "avatar": "https://yt3.ggpht.com/ytc/AIdro_nUvGzq6RJowVQH8tRF4ncA-E33U0zfcbsQh4pHqr0QBg=s176-c-k-c0x00ffffff-no-rj"
-        }
-      },
-      "sl": {
-        "titre": [
-          "ZAPOMNI SI",
-          "VSA IMENA"
-        ],
-        "video": {
-          "id": "00CZ46Qxf_A",
-          "titre": "Kako si zapomniti imena - 5 namigov in 1 tehnika (tehnike pomnjenja)",
-          "chaine": "Nik Škrlec",
-          "vues": "9,3 tis. ogledov",
-          "date": "pred 6 leti",
-          "duree": "9:07",
-          "avatar": "https://yt3.ggpht.com/bcc8ZDr84ZrNPLLJgFDm2dq_WJo_XAi0327VYBtUDvcmGC9-poNfFIubq9OKSStm3b4u62eH=s176-c-k-c0x00ffffff-no-rj"
-        }
-      },
-      "hu": {
-        "titre": [
-          "ÉPÍTS",
-          "MEMÓRIAPALOTÁT"
-        ],
-        "video": {
-          "id": "8OIJZiW7U18",
-          "titre": "Memória Palota 01. Bevezetés",
-          "chaine": "SanFranciscobol Jottem",
-          "vues": "26 E megtekintés",
-          "date": "8 évvel ezelőtt",
-          "duree": "6:56",
-          "avatar": "https://yt3.ggpht.com/ytc/AIdro_nnGHodf1vSrp5_8prKdXijF8KrncPTb9xhbqqT6xdNafA=s176-c-k-c0x00ffffff-no-rj"
-        }
-      },
-      "nl": {
-        "titre": [
-          "BOUW EEN",
-          "GEHEUGENPALEIS"
-        ],
-        "video": {
-          "id": "F451z2rpny4",
-          "titre": "Beter studeren met het geheugenpaleis",
-          "chaine": "Schrijven met Beloftes",
-          "vues": "1,7K weergaven",
-          "date": "4 jaar geleden",
-          "duree": "4:42",
-          "avatar": "https://yt3.ggpht.com/ytc/AIdro_lBqFACC5siFy8YYDhThBbG1UMWAQaOWF-2XpJ-w6jypA=s176-c-k-c0x00ffffff-no-rj"
-        }
-      },
-      "pl": {
-        "titre": [
-          "ZBUDUJ",
-          "PAŁAC PAMIĘCI"
-        ],
-        "video": {
-          "id": "s1qe5cwr99k",
-          "titre": "Jak szukać stacji w pałacu pamięci i łączyć je ze skojarzeniami?",
-          "chaine": "Dobra Pamięć",
-          "vues": "1,8 tys. wyświetleń",
-          "date": "6 lat temu",
-          "duree": "5:14",
-          "avatar": "https://yt3.ggpht.com/waZCUMT-xesTPzH3yCxE-Xqd9kn0dn_CqfrlM7mx0eHy9J5np8mO5QcyRD1uF5o6zVCiNp0h=s176-c-k-c0x00ffffff-no-rj"
-        }
-      },
-      "ro": {
-        "titre": [
-          "CONSTRUIEȘTE-ȚI",
-          "PALATUL MEMORIEI"
-        ],
-        "video": {
-          "id": "tolB7htVLD0",
-          "titre": "Cum să îți faci Castelul Memoriei (Cafeaua de Noapte)",
-          "chaine": "Eduard G",
-          "vues": "653 de vizionări",
-          "date": "acum 8 ani",
-          "duree": "8:02",
-          "avatar": "https://yt3.ggpht.com/EB91bMxsF6SN_RmTOgR30XGUkSmOUphBc-Bfs5lF6djYAsfyXmLLCCs7BbPOu8uywJOugqh36Q=s176-c-k-c0x00ffffff-no-rj"
-        }
-      },
-      "sv": {
-        "titre": [
-          "BYGG ETT",
-          "MINNESPALATS"
-        ],
-        "video": {
-          "id": "8ZfLaT9EaeY",
-          "titre": "Skaffa ett superminne! - Lektion 2: Minnespalats (Del 1/2)",
-          "chaine": "Jonas von Essen",
-          "vues": "56 237 visningar",
-          "date": "för 11 år sen",
-          "duree": "11:02",
-          "avatar": "https://yt3.ggpht.com/1LU4E6FeJYEdj0QBS4j3bceDA7SWt8D2gcx1ubD7DHO6AKVM717N5uH30O-gg7otcJEoPsigew=s176-c-k-c0x00ffffff-no-rj"
-        }
-      },
-      "tr": {
-        "titre": [
-          "HAFIZA SARAYI",
-          "KUR"
-        ],
-        "video": {
-          "id": "hCuz6tfRKec",
-          "titre": "Hafıza Sarayı: En Güçlü Hafıza Tekniği",
-          "chaine": "Abdullah Yılmaz",
-          "vues": "25 B görüntüleme",
-          "date": "5 yıl önce",
-          "duree": "3:49",
-          "avatar": "https://yt3.ggpht.com/e18eawTJglhdRd0A1N8pBfBmkSS7b6LaYFgLKbHiGDeVOoKx7qB1oXZmLXl_Yj51XGN4-nLhSQ=s176-c-k-c0x00ffffff-no-rj"
-        }
-      },
-      "sr": {
-        "titre": [
-          "TRENIRAJ",
-          "PAMĆENJE"
-        ],
-        "video": {
-          "id": "EMDRPZjSxlA",
-          "titre": "Kako Sam Poboljšao Pamćenje Fajnmenovom Tehnikom",
-          "chaine": "Online Lekcije",
-          "vues": "120 hilj. pregleda",
-          "date": "pre 5 godina",
-          "duree": "3.42",
-          "avatar": "https://yt3.ggpht.com/ytc/AIdro_kndmnvomlEwE9V4uQhJdiJ6yHE9seAWqySGtawHQV--e0=s176-c-k-c0x00ffffff-no-rj"
-        }
-      },
-      "fi": {
-        "titre": [
-          "OPI",
-          "SORMIAAKKOSET"
-        ],
-        "video": {
-          "id": "p6fLb9G7m7s",
-          "titre": "Viittomakielen alkeet: Sormiaakkoset",
-          "chaine": "ilonanne",
-          "vues": "36 t. katselukertaa",
-          "date": "10 vuotta sitten",
-          "duree": "8.16",
-          "avatar": "https://yt3.ggpht.com/ytc/AIdro_mZ6ooAx_G1QqZ4an7rbNS4cuacWV68R5JRC-qmVkuLKQ=s176-c-k-c0x00ffffff-no-rj"
-        }
-      },
-      "no": {
-        "titre": [
-          "BYGG ET",
-          "HUKOMMELSESPALASS"
-        ],
-        "video": {
-          "id": "xwbU_tMfrXM",
-          "titre": "Husketeknikk - Reiserute",
-          "chaine": "tvmarienlyst",
-          "vues": "855 avspillinger",
-          "date": "for 14 år siden",
-          "duree": "2:23",
-          "avatar": "https://yt3.ggpht.com/ytc/AIdro_mxn4yjlKhI3GCEu9UpfySM4-umzfEI1in9qpoaXksrIg=s176-c-k-c0x00ffffff-no-rj"
-        }
-      }
-    },
-    {
-      "type": "etape",
-      "app": "sophia",
-      "en": {
-        "titre": [
-          "KNOW A BIT",
-          "OF EVERYTHING"
-        ],
-        "carte": {
-          "nom": "SOPHIA",
-          "texte": [
-            "5 minutes a day",
-            "to know a bit about everything."
-          ]
-        }
-      },
-      "de": {
-        "titre": [
-          "WISSE VON",
-          "ALLEM ETWAS"
-        ],
-        "carte": {
-          "nom": "SOPHIA",
-          "texte": [
-            "5 Minuten am Tag,",
-            "um von allem etwas zu wissen."
-          ]
-        }
-      },
-      "pt": {
-        "titre": [
-          "SABE UM POUCO",
-          "DE TUDO"
-        ],
-        "carte": {
-          "nom": "SOPHIA",
-          "texte": [
-            "5 minutos por dia",
-            "para saber um pouco de tudo."
-          ]
-        }
-      },
-      "pt-BR": {
-        "titre": [
-          "SAIBA UM POUCO",
-          "DE TUDO"
-        ],
-        "carte": {
-          "nom": "SOPHIA",
-          "texte": [
-            "5 minutos por dia",
-            "para saber um pouco de tudo."
-          ]
-        }
-      },
-      "it": {
-        "titre": [
-          "SAPPI UN PO'",
-          "DI TUTTO"
-        ],
-        "carte": {
-          "nom": "SOPHIA",
-          "texte": [
-            "5 minuti al giorno",
-            "per sapere un po' di tutto."
-          ]
-        }
-      },
-      "es-419": {
-        "titre": [
-          "SABE UN POCO",
-          "DE TODO"
-        ],
-        "carte": {
-          "nom": "SOPHIA",
-          "texte": [
-            "5 minutos al día",
-            "para saber un poco de todo."
-          ]
-        }
-      },
-      "fr": {
-        "titre": [
-          "SAVOIR UN PEU",
-          "DE TOUT"
-        ],
-        "carte": {
-          "nom": "SOPHIA",
-          "texte": [
-            "5 minutes par jour",
-            "pour savoir un peu de tout."
-          ]
-        }
-      },
-      "es": {
-        "titre": [
-          "SABER UN POCO",
-          "DE TODO"
-        ],
-        "carte": {
-          "nom": "SOPHIA",
-          "texte": [
-            "5 minutos al día",
-            "para saber un poco de todo."
-          ]
-        }
-      },
-      "cs": {
-        "titre": [
-          "VĚZ TROCHU",
-          "O VŠEM"
-        ],
-        "carte": {
-          "nom": "SOPHIA",
-          "texte": [
-            "5 minut denně",
-            "a víš trochu o všem."
-          ]
-        }
-      },
-      "sk": {
-        "titre": [
-          "VEDZ TROCHU",
-          "O VŠETKOM"
-        ],
-        "carte": {
-          "nom": "SOPHIA",
-          "texte": [
-            "5 minút denne",
-            "a vieš trochu o všetkom."
-          ]
-        }
-      },
-      "hr": {
-        "titre": [
-          "ZNAJ PONEŠTO",
-          "O SVEMU"
-        ],
-        "carte": {
-          "nom": "SOPHIA",
-          "texte": [
-            "5 minuta dnevno",
-            "da znaš ponešto o svemu."
-          ]
-        }
-      },
-      "sl": {
-        "titre": [
-          "VEDI MALO",
-          "O VSEM"
-        ],
-        "carte": {
-          "nom": "SOPHIA",
-          "texte": [
-            "5 minut na dan",
-            "da veš malo o vsem."
-          ]
-        }
-      },
-      "hu": {
-        "titre": [
-          "TUDJ MINDENRŐL",
-          "EGY KICSIT"
-        ],
-        "carte": {
-          "nom": "SOPHIA",
-          "texte": [
-            "napi 5 perc,",
-            "hogy mindenről tudj egy kicsit."
-          ]
-        }
-      },
-      "nl": {
-        "titre": [
-          "WEET VAN ALLES",
-          "EEN BEETJE"
-        ],
-        "carte": {
-          "nom": "SOPHIA",
-          "texte": [
-            "5 minuten per dag",
-            "om van alles iets te weten."
-          ]
-        }
-      },
-      "pl": {
-        "titre": [
-          "WIEDZ TROCHĘ",
-          "O WSZYSTKIM"
-        ],
-        "carte": {
-          "nom": "SOPHIA",
-          "texte": [
-            "5 minut dziennie,",
-            "by wiedzieć trochę o wszystkim."
-          ]
-        }
-      },
-      "ro": {
-        "titre": [
-          "ȘTII CÂTE PUȚIN",
-          "DIN TOATE"
-        ],
-        "carte": {
-          "nom": "SOPHIA",
-          "texte": [
-            "5 minute pe zi",
-            "ca să știi câte puțin din toate."
-          ]
-        }
-      },
-      "sv": {
-        "titre": [
-          "KAN LITE",
-          "OM ALLT"
-        ],
-        "carte": {
-          "nom": "SOPHIA",
-          "texte": [
-            "5 minuter om dagen",
-            "för att kunna lite om allt."
-          ]
-        }
-      },
-      "tr": {
-        "titre": [
-          "HER ŞEYDEN",
-          "BİRAZ BİL"
-        ],
-        "carte": {
-          "nom": "SOPHIA",
-          "texte": [
-            "günde 5 dakika,",
-            "her şeyden biraz bilmek için."
-          ]
-        }
-      },
-      "sr": {
-        "titre": [
-          "ZNAJ PONEŠTO",
-          "O SVEMU"
-        ],
-        "carte": {
-          "nom": "SOPHIA",
-          "texte": [
-            "5 minuta dnevno",
-            "da znaš ponešto o svemu."
-          ]
-        }
-      },
-      "fi": {
-        "titre": [
-          "TIEDÄ VÄHÄN",
-          "KAIKESTA"
-        ],
-        "carte": {
-          "nom": "SOPHIA",
-          "texte": [
-            "5 minuuttia päivässä",
-            "tietääksesi vähän kaikesta."
-          ]
-        }
-      },
-      "no": {
-        "titre": [
-          "VIT LITT",
-          "OM ALT"
-        ],
-        "carte": {
-          "nom": "SOPHIA",
-          "texte": [
-            "5 minutter om dagen",
-            "for å kunne litt om alt."
-          ]
-        }
-      }
-    },
-    {
-      "type": "etape",
-      "en": {
-        "titre": [
-          "DO MATHS",
-          "IN YOUR HEAD"
-        ],
-        "video": {
-          "id": "1wAr2Kbe-GM",
-          "titre": "How to Calculate Faster than a Calculator - Mental Math #1",
-          "chaine": "Brain Station",
-          "vues": "7.6M views",
-          "date": "1 year ago",
-          "duree": "5:05",
-          "avatar": "https://yt3.ggpht.com/_Q8DnNm6nXHjLtNGWuhMlvqt1G9BilcflliJv28jFQcsjtUtfUWvRo6FNTWkhRXno84QkJOPQw=s176-c-k-c0x00ffffff-no-rj"
-        }
-      },
-      "de": {
-        "titre": [
-          "RECHNE",
-          "IM KOPF"
-        ],
-        "video": {
-          "id": "PCcK92FAzwo",
-          "titre": "Kopfrechnen - superschnell - genialer Rechentrick | Lehrerschmidt",
-          "chaine": "Lehrerschmidt",
-          "vues": "5,9 Mio. Aufrufe",
-          "date": "vor 10 Jahren",
-          "duree": "1:53",
-          "avatar": "https://yt3.ggpht.com/UyZNd_1wpswHfD461v_saXO6_nuxm4-C5TRz3PClMyBblASW2nOnMPXpUapKZJvXg47V198f6w=s176-c-k-c0x00ffffff-no-rj"
-        }
-      },
-      "pt": {
-        "titre": [
-          "FAZ CONTAS",
-          "DE CABEÇA"
-        ],
-        "video": {
-          "id": "ZhvxctjdzY4",
-          "titre": "Como fazer Contas de Cabeça - Adição | Escola ACRESCENTI (#12)",
-          "chaine": "Escola Acrescenti",
-          "vues": "129 mil visualizações",
-          "date": "há 6 anos",
-          "duree": "4:31",
-          "avatar": "https://yt3.ggpht.com/ytc/AIdro_lTmS7rStdyT0soK-gnp5QVmp24aOHChcJGwciLt5MOJP4=s176-c-k-c0x00ffffff-no-rj"
-        }
-      },
-      "pt-BR": {
-        "titre": [
-          "FAÇA CONTAS",
-          "DE CABEÇA"
-        ],
-        "video": {
-          "id": "6O5zYJ7N-6g",
-          "titre": "DICAS e MACETES de CÁLCULO MENTAL",
-          "chaine": "Maike Anthony",
-          "vues": "49 mil visualizações",
-          "date": "há 3 anos",
-          "duree": "22:10",
-          "avatar": "https://yt3.ggpht.com/-0nhfCAj9OBaqeBLYhlIxAWX_Vqtg_PBU1GY1aPYRlA-THQJrD5IYmglfKCSSTF8Yj1PcMgHFPo=s176-c-k-c0x00ffffff-no-rj"
-        }
-      },
-      "it": {
-        "titre": [
-          "FAI CALCOLI",
-          "A MENTE"
-        ],
-        "video": {
-          "id": "K52AtgQhdDo",
-          "titre": "Calcolo Mentale Rapido - Addizioni e Sottrazioni",
-          "chaine": "Luigi Manca",
-          "vues": "243K visualizzazioni",
-          "date": "4 anni fa",
-          "duree": "10:41",
-          "avatar": "https://yt3.ggpht.com/NkJAVDX0NxKjaWBQLlwbnBVS7FR3iTCWPmPGFlwxEi_vthjAVJ-uptIz9Jssd-eTNlZbt8Y-Iw=s176-c-k-c0x00ffffff-no-rj"
-        }
-      },
-      "es-419": {
-        "titre": [
-          "CALCULA",
-          "MENTALMENTE"
-        ],
-        "video": {
-          "id": "L7iRlOnEdZc",
-          "titre": "Calcula Más Rápido que una Calculadora 🧮",
-          "chaine": "Matemáticas con Juan",
-          "vues": "1.6 M de vistas",
-          "date": "hace 1 año",
-          "duree": "12:14",
-          "avatar": "https://yt3.ggpht.com/Fyjo8CIATVw9DU0cWweSMWObo47mpxvOlrc_jw9fWM8DiSDTyG8glEOvsAwHwkV85HXIOHZP=s176-c-k-c0x00ffffff-no-rj"
-        }
-      },
-      "fr": {
-        "titre": [
-          "CALCULE",
-          "DE TÊTE"
-        ],
-        "video": {
-          "id": "i1YQnh9fcKk",
-          "titre": "Calculer 98 x 97 EN 10 SECONDES 😎",
-          "chaine": "Hedacademy",
-          "vues": "1,3 M de vues",
-          "date": "il y a 4 ans",
-          "duree": "8:00",
-          "avatar": "https://yt3.ggpht.com/tjiQ1W7LGI0KKR9qZ-LUc5nk-b5bba9QwqzPJ2vpHupBVwpYPO2SsAt0uUyz2CBya98JbpM-LQ=s176-c-k-c0x00ffffff-no-rj"
-        }
-      },
-      "es": {
-        "titre": [
-          "CALCULA",
-          "DE CABEZA"
-        ],
-        "video": {
-          "id": "M3u7yWoNqSA",
-          "titre": "🤯Cómo MULTIPLICAR en 3 SEGUNDOS (de forma MENTAL) | TRUCOS para el examen de admisión",
-          "chaine": "Profe Nicolos - Especialista en admisiones",
-          "vues": "5 M de visualizaciones",
-          "date": "hace 3 años",
-          "duree": "10:57",
-          "avatar": "https://yt3.ggpht.com/4zcjS0Yf9gsZUTIrO3MvAtglvRnEr1IdvhpCA9wQbds9yLUCBmq5geVk1MdK1AiM4X1okCjN9Q=s176-c-k-c0x00ffffff-no-rj"
-        }
-      },
-      "cs": {
-        "titre": [
-          "POČÍTEJ",
-          "Z HLAVY"
-        ],
-        "video": {
-          "id": "Fgf-pXLRZFE",
-          "titre": "Násobení velkých čísel bez kalkulačky",
-          "chaine": "Broker Consulting - Palmovka",
-          "vues": "21 tis. zhlédnutí",
-          "date": "před 12 lety",
-          "duree": "1:17",
-          "avatar": "https://yt3.ggpht.com/ytc/AIdro_mbgPeUYpNkhx94ykDihqq6xHtIVu8yfYGt-Fl1O2Uj3A=s176-c-k-c0x00ffffff-no-rj"
-        }
-      },
-      "sk": {
-        "titre": [
-          "POČÍTAJ",
-          "SPAMÄTI"
-        ],
-        "video": {
-          "id": "iot6plSItgk",
-          "titre": "Druhá odmocnina ľubovoľného čísla spamäti? Ako na to...",
-          "chaine": "Rudolf Zrebny",
-          "vues": "1 tis. zhliadnutí",
-          "date": "pred 8 rokmi",
-          "duree": "3:49",
-          "avatar": "https://yt3.ggpht.com/ytc/AIdro_kOjeshHGtcp02i_t2PD7Hs2xvdBL3ptfptd7uFoWBokAc=s176-c-k-c0x00ffffff-no-rj"
-        }
-      },
-      "hr": {
-        "titre": [
-          "RAČUNAJ",
-          "BEZ KALKULATORA"
-        ],
-        "video": {
-          "id": "3gUwyWp8R2c",
-          "titre": "Kako množiti pomoću prstiju?",
-          "chaine": "e-kako portal",
-          "vues": "349 tis. pregleda",
-          "date": "prije 14 godina",
-          "duree": "1:06",
-          "avatar": "https://yt3.ggpht.com/ytc/AIdro_m3nrvanl1fBQ5e2hBstn7MLCL1-8oDYsAKgEE-SwRqgMA=s176-c-k-c0x00ffffff-no-rj"
-        }
-      },
-      "sl": {
-        "titre": [
-          "RAČUNAJ",
-          "NA PAMET"
-        ],
-        "video": {
-          "id": "xTeYk03a_zg",
-          "titre": "MATEMATIČNI TRIK 2: Hitro množenje - SUPER NA IZI 😁",
-          "chaine": "Mata na izi",
-          "vues": "1,4 tis. ogledov",
-          "date": "pred 6 leti",
-          "duree": "5:07",
-          "avatar": "https://yt3.ggpht.com/ytc/AIdro_nABnDwrhOe4BkBEB8a7HzElW4zEuAbJfcc_9cypT1_TA=s176-c-k-c0x00ffffff-no-rj"
-        }
-      },
-      "hu": {
-        "titre": [
-          "SZÁMOLJ",
-          "FEJBEN"
-        ],
-        "video": {
-          "id": "nDuP5BjmUI4",
-          "titre": "Fejben számolós kivonás",
-          "chaine": "Zseni Leszek",
-          "vues": "13 E megtekintés",
-          "date": "12 évvel ezelőtt",
-          "duree": "4:43",
-          "avatar": "https://yt3.ggpht.com/ytc/AIdro_knM-tFq2fzW_iySbYQbJhNN_GFv6m3e5QFPStJ_2kb2vg=s176-c-k-c0x00ffffff-no-rj"
-        }
-      },
-      "nl": {
-        "titre": [
-          "REKEN",
-          "UIT JE HOOFD"
-        ],
-        "video": {
-          "id": "Kvfn2x_J3JI",
-          "titre": "Hoe reken je sneller dan een rekenmachine?",
-          "chaine": "Mathastic",
-          "vues": "1,8K weergaven",
-          "date": "1 jaar geleden",
-          "duree": "2:59",
-          "avatar": "https://yt3.ggpht.com/7H_i55xXJqkFUXUTvgJemZEVHlLo8Z_mLFNahv9mCokt7Bmf5HY7kdf1x5OeJBf2Iji5UvQ2oyE=s176-c-k-c0x00ffffff-no-rj"
-        }
-      },
-      "pl": {
-        "titre": [
-          "LICZ",
-          "W PAMIĘCI"
-        ],
-        "video": {
-          "id": "2KfXJ1LerYM",
-          "titre": "TRICK 1: Błyskawiczne MNOŻENIE w pamięci liczb dwucyfrowych (97 i 96)",
-          "chaine": "MatboyTV",
-          "vues": "33 tys. wyświetleń",
-          "date": "8 lat temu",
-          "duree": "2:03",
-          "avatar": "https://yt3.ggpht.com/ytc/AIdro_lIxZ4ksPoVT-yM2uGgGlTvllxN7hOsbmAeGgCc_MSUdA=s176-c-k-c0x00ffffff-no-rj"
-        }
-      },
-      "ro": {
-        "titre": [
-          "CALCULEAZĂ",
-          "MINTAL"
-        ],
-        "video": {
-          "id": "O4fPzG46MsA",
-          "titre": "Truc de calcul mintal-inmultirea cu 11",
-          "chaine": "PROFA DE MATE",
-          "vues": "451 de vizionări",
-          "date": "acum 6 ani",
-          "duree": "0:33",
-          "avatar": "https://yt3.ggpht.com/RH3ayZX1bPEhnI2IX0jgR7aVa4ngY5bc0Dt7eOJsLUm6py4ewbtD_0ZmBr6igc4JpwtJtl-1bw=s176-c-k-c0x00ffffff-no-rj"
-        }
-      },
-      "sv": {
-        "titre": [
-          "RÄKNA",
-          "I HUVUDET"
-        ],
-        "video": {
-          "id": "bghGMaozj5A",
-          "titre": "Snabb Multiplikation | Trick - Huvudräkning Tips",
-          "chaine": "Klar Kunskap",
-          "vues": "5 145 visningar",
-          "date": "för 6 år sen",
-          "duree": "6:49",
-          "avatar": "https://yt3.ggpht.com/ytc/AIdro_nbAIoqzcOyU3YnoaRsP14GUxOhhhiwxoF4QATurbo2JA=s176-c-k-c0x00ffffff-no-rj"
-        }
-      },
-      "tr": {
-        "titre": [
-          "ZİHNİNDEN",
-          "HESAPLA"
-        ],
-        "video": {
-          "id": "VEprphPmLoY",
-          "titre": "AŞIRI Hızlı Nasıl HESAPLAMA Yapılır? 🔢⚡(Zihinden Yapacağın 5 İşlem Hilesi!)",
-          "chaine": "Tinko",
-          "vues": "259 B görüntüleme",
-          "date": "1 ay önce",
-          "duree": "8:58",
-          "avatar": "https://yt3.ggpht.com/gSCyvKIg29AcMEcmVBZBlAfffmtjT3mSgYo3FV-cPjjDHWPHDHChEWDDVs_jj0DUuOe76myeC8o=s176-c-k-c0x00ffffff-no-rj"
-        }
-      },
-      "sr": {
-        "titre": [
-          "RAČUNAJ",
-          "BEZ KALKULATORA"
-        ],
-        "video": {
-          "id": "zSuDGzlD57s",
-          "titre": "Množenje uz pomoć magičnih prstića (brojevi 6, 7, 8 i 9)",
-          "chaine": "Matemagičar",
-          "vues": "32 hilj. pregleda",
-          "date": "pre 6 godina",
-          "duree": "0.57",
-          "avatar": "https://yt3.ggpht.com/ytc/AIdro_kAsjW8dWy4Qwf_T2ynTWnlP2HK32YSBQtrhtNhp4pv6g=s176-c-k-c0x00ffffff-no-rj"
-        }
-      },
-      "fi": {
-        "titre": [
-          "LASKE",
-          "PÄÄSSÄSI"
-        ],
-        "video": {
-          "id": "Un6bbCa4ssc",
-          "titre": "Päässälaskutekniikoita",
-          "chaine": "Yommat!",
-          "vues": "12 t. katselukertaa",
-          "date": "10 vuotta sitten",
-          "duree": "7.04",
-          "avatar": "https://yt3.ggpht.com/ytc/AIdro_llccKjcqAbfTHarL4sJaiiUH7-tbfFRSVXxRsB3VFhdw=s176-c-k-c0x00ffffff-no-rj"
-        }
-      },
-      "no": {
-        "titre": [
-          "REGN",
-          "I HODET"
-        ],
-        "video": {
-          "id": "i-hi4t1gGyM",
-          "titre": "Hoderegning",
-          "chaine": "Hege Rødsdalen",
-          "vues": "1,6k avspillinger",
-          "date": "for 7 år siden",
-          "duree": "3:00",
-          "avatar": "https://yt3.ggpht.com/ytc/AIdro_luN7fijkAWcKXyU26WvYjXmIE07sQXWc9Bth50GOWScw=s176-c-k-c0x00ffffff-no-rj"
-        }
-      }
+  {
+   "type": "etape",
+   "en": {
+    "titre": [
+     "TYPE WITHOUT",
+     "LOOKING"
+    ],
+    "video": {
+     "id": "QAb3ATOpBpE",
+     "titre": "How To Type Faster (Tips for every stage 0  - 50 - 100 - 150 WPM)",
+     "chaine": "Mr Chops",
+     "vues": "3.8M views",
+     "date": "3 years ago",
+     "duree": "4:16",
+     "avatar": "https://yt3.ggpht.com/KUH-ABz1GGHM2AE4B4z5fwmBtP3I1zpx0dZAWoh8eWHuOv8GX9S0w66mbK2qg-B5-mS6LfKr7w=s176-c-k-c0x00ffffff-no-rj"
     }
-  ]
+   },
+   "de": {
+    "titre": [
+     "SCHREIB",
+     "BLIND"
+    ],
+    "video": {
+     "id": "6pKYundAnPs",
+     "titre": "10 Finger System für Anfänger: So startest DU durch!",
+     "chaine": "TechnikTapes",
+     "vues": "95.430 Aufrufe",
+     "date": "vor 2 Jahren",
+     "duree": "5:27",
+     "avatar": "https://yt3.ggpht.com/m2B31Ev7DsPbwkTVibKEElQKxWiFY4WjhU_Y8g9OgDbwKPunLty8PvBcRw5P1inZm8jVFGVUqw=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "pt": {
+    "titre": [
+     "ESCREVE SEM",
+     "OLHAR"
+    ],
+    "video": {
+     "id": "fkthK6lViCQ",
+     "titre": "3 dicas para DIGITAR mais RÁPIDO | 130 palavras por minuto",
+     "chaine": "Wesley Folly 3.0",
+     "vues": "271 mil visualizações",
+     "date": "há 3 anos",
+     "duree": "9:33",
+     "avatar": "https://yt3.ggpht.com/ESKXuw88XoOjXwswJvGQtYurvgpW0vpfPtflhWv6QEJefCuj_cVBDUlR0_TRYXvgbErJ6oM0Sg=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "pt-BR": {
+    "titre": [
+     "DIGITE SEM",
+     "OLHAR"
+    ],
+    "video": {
+     "id": "sr4jyau1jzE",
+     "titre": "💡 COMO DIGITAR RÁPIDO em 3 passos simples!",
+     "chaine": "TutorialMaster_org",
+     "vues": "717 mil visualizações",
+     "date": "há 7 anos",
+     "duree": "2:48",
+     "avatar": "https://yt3.ggpht.com/r0kzB1Zg3SXUXnUolWQSRCbR0Y6QeI0RKnULEwZtzAhMktmHn3iccsLJ6PtGAZknts0AatVc8w=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "it": {
+    "titre": [
+     "SCRIVI",
+     "A 10 DITA"
+    ],
+    "video": {
+     "id": "l14AKiMg7As",
+     "titre": "Corso di dattilografia. Lezione 1. Impariamo a scrivere con 10 dita sulla tastiera e velocemente!",
+     "chaine": "Stefania Scotto",
+     "vues": "163K visualizzazioni",
+     "date": "5 anni fa",
+     "duree": "3:48",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_lMESA02bYzIcrMG2ODgt66LviNgeUZTF-kZSiYIu2E=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "es-419": {
+    "titre": [
+     "ESCRIBE SIN",
+     "MIRAR"
+    ],
+    "video": {
+     "id": "CnI-f_8jrqg",
+     "titre": "Cómo Escribir Rápido en el Teclado de la Computadora y Aprender a Tipear | Curso de Mecanografía 1",
+     "chaine": "James Van der Lust",
+     "vues": "1.6 M de vistas",
+     "date": "hace 6 años",
+     "duree": "10:19",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_nyy23hwLMlY42xyjm-C5sdkWxIhBzvnnI-gMz3tiBS0mY=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "fr": {
+    "titre": [
+     "TAPE SANS",
+     "REGARDER"
+    ],
+    "video": {
+     "id": "ZM67WSxg1rI",
+     "titre": "Comment taper plus vite au clavier en 7 jours",
+     "chaine": "Derrière La Bulle",
+     "vues": "104 k vues",
+     "date": "il y a 4 ans",
+     "duree": "4:53",
+     "avatar": "https://yt3.ggpht.com/2M1ddd4s40By-kRLRL4NMgECzH1aMA4EzXMv-zDN1bgHA7f8WU710R6xdmm0Al36YWcYk7A484U=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "es": {
+    "titre": [
+     "ESCRIBE SIN",
+     "MIRAR EL TECLADO"
+    ],
+    "video": {
+     "id": "tz0MvAiej0A",
+     "titre": "Cómo Escribir SÚPER Rápido en el Teclado (116 Palabras Por Minuto)",
+     "chaine": "Miguel Meza",
+     "vues": "878 K visualizaciones",
+     "date": "hace 5 años",
+     "duree": "15:05",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_l4CBJT1nfJ5HAfnDsi3-DUKZF8q49kdSuKISt0yDYxbw=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "cs": {
+    "titre": [
+     "PIŠ VŠEMI",
+     "DESETI"
+    ],
+    "video": {
+     "id": "GQ7b8hCtDwY",
+     "titre": "Psaní všemi deseti prsty   prstoklad",
+     "chaine": "Radek Němec",
+     "vues": "24 tis. zhlédnutí",
+     "date": "před 5 lety",
+     "duree": "3:25",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_lyMK8HgEXvZhAKDyD3iahDQhbOQN55Hx4T8nog8Vw=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "sk": {
+    "titre": [
+     "PÍŠ VŠETKÝMI",
+     "DESIATIMI"
+    ],
+    "video": {
+     "id": "6r3uHGG7Ptw",
+     "titre": "Písanie 10 prstami po klávesnici | Strojopis",
+     "chaine": "Informatika s Mišom",
+     "vues": "10 tis. zhliadnutí",
+     "date": "pred 5 rokmi",
+     "duree": "12:22",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_lixyBioJEsikHNHJrUw1tQvo-ajc92l5k9ncSa_RwDCA=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "hr": {
+    "titre": [
+     "TIPKAJ",
+     "NASLIJEPO"
+    ],
+    "video": {
+     "id": "-532TZK1gPg",
+     "titre": "Nepravilno i pravilno tipkanje - tečaj daktilografije",
+     "chaine": "Hrvatsko stenografsko društvo",
+     "vues": "4,7 tis. pregleda",
+     "date": "prije 4 godine",
+     "duree": "1:42",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_m38OLzeN4gzElD9Guc12fDI2MkYHIeMJRvQW_o1dvoSg=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "sl": {
+    "titre": [
+     "TIPKAJ",
+     "NA SLEPO"
+    ],
+    "video": {
+     "id": "ZZGbCt2AZu0",
+     "titre": "Učenje tipkanja: Izbira programa in osnovne nastavitve",
+     "chaine": "pojasni_si",
+     "vues": "1 tis. ogledov",
+     "date": "pred 5 leti",
+     "duree": "1:22",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_lWk7keXWyUVXarqyPazo-PjLGHjAq4pGKKkx2MSd4=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "hu": {
+    "titre": [
+     "GÉPELJ",
+     "VAKON"
+    ],
+    "video": {
+     "id": "VwFj8mpsRj0",
+     "titre": "A Tíz Ujjas Gépelésről",
+     "chaine": "KOMTUBE",
+     "vues": "1,1 E megtekintés",
+     "date": "4 évvel ezelőtt",
+     "duree": "6:11",
+     "avatar": "https://yt3.ggpht.com/3SgwUKiCRq9UkBWYR3ZRBwZOg_sxhLacwY2Umqyiw5Iyh7BaizQgRfll0rQuyJlU2H3D9NAh=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "nl": {
+    "titre": [
+     "TYP",
+     "BLIND"
+    ],
+    "video": {
+     "id": "i2o_WBSbVzM",
+     "titre": "Typen met tien vingers",
+     "chaine": "SeniorWeb Nederland",
+     "vues": "53K weergaven",
+     "date": "12 jaar geleden",
+     "duree": "1:24",
+     "avatar": "https://yt3.ggpht.com/jO8oCgR_rKT9raPK3QX-TMLnF7OEVffD_ZZGFRLzfFnqTIj429GEGtDWByds-e9uSLIrpSvRZ4k=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "pl": {
+    "titre": [
+     "PISZ BEZ",
+     "PATRZENIA"
+    ],
+    "video": {
+     "id": "AWYmqtKCDtM",
+     "titre": "Jak nauczyć się pisania bez patrzenia na klawiaturę w godzinę? NOWA LEPSZA METODA!",
+     "chaine": "TouchTyping.guru",
+     "vues": "157 tys. wyświetleń",
+     "date": "10 lat temu",
+     "duree": "2:59",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_nVXgPsWANljKY_QVctcxyUYQHi97SZ4XDfv7eb02_QPw=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "ro": {
+    "titre": [
+     "TASTEAZĂ FĂRĂ",
+     "SĂ TE UIȚI"
+    ],
+    "video": {
+     "id": "dN_hYtO5fSk",
+     "titre": "Cum să scrii mult mai rapid la calculator | Peste 100 de cuvinte pe minut",
+     "chaine": "Cristian Florea",
+     "vues": "22 K de vizionări",
+     "date": "acum 4 ani",
+     "duree": "6:49",
+     "avatar": "https://yt3.ggpht.com/cvjBQ4CJ_RDxwenu6Z7LMy1fF_j1IE3TwcERBGnZlnJMeqEqB56rmwQpsTCxe7qO8guIcysj=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "sv": {
+    "titre": [
+     "SKRIV UTAN",
+     "ATT TITTA"
+    ],
+    "video": {
+     "id": "w7t4Lp0yLtU",
+     "titre": "Grundfingersättning",
+     "chaine": "Merja Eriksson",
+     "vues": "20 287 visningar",
+     "date": "för 9 år sen",
+     "duree": "1:58",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_n8WCJuA6L7cwM7-gUw_8H0L7KRvnbZAXDUF-ov2MhPlg=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "tr": {
+    "titre": [
+     "BAKMADAN",
+     "YAZ"
+    ],
+    "video": {
+     "id": "PD64sNHgb3I",
+     "titre": "Kursa Gitmeden 10 Parmak Klavye Kullanmayı Nasıl Öğrendim?",
+     "chaine": "Burak Göç",
+     "vues": "368 B görüntüleme",
+     "date": "6 yıl önce",
+     "duree": "12:20",
+     "avatar": "https://yt3.ggpht.com/ifekyx6NyK6B0siwBwS0gLnh7JTgu7WY8980ljAwvtq8R5bjevtsc5pkWjsX7aDxot0_ebnO_A=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "sr": {
+    "titre": [
+     "KUCAJ",
+     "NASLEPO"
+    ],
+    "video": {
+     "id": "g22GVcELZi4",
+     "titre": "Kako brzo (slepo) kucati na tastaturi",
+     "chaine": "Jovana Miljkovic",
+     "vues": "14 hilj. pregleda",
+     "date": "pre 4 godine",
+     "duree": "2.47",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_kGifdOfl9HqTICEk5Em2ZjjJ9xcjFabbDF2UCuB14WOR8=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "fi": {
+    "titre": [
+     "KIRJOITA",
+     "KATSOMATTA"
+    ],
+    "video": {
+     "id": "oqsOQLTSd4c",
+     "titre": "Kymmensormijärjestelmän opettelu, viikko 1: perusrivi asdfjklö",
+     "chaine": "Riku Järvinen",
+     "vues": "23 t. katselukertaa",
+     "date": "13 vuotta sitten",
+     "duree": "3.21",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_k9AOpzFOK_jJ531Gqw9XID-0cOGqCIJD8tF0FgKQ_izVyt=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "no": {
+    "titre": [
+     "SKRIV UTEN",
+     "Å SE"
+    ],
+    "video": {
+     "id": "Hfp9PV8RAuk",
+     "titre": "Touch-metoden",
+     "chaine": "Magnus Nohr",
+     "vues": "14k avspillinger",
+     "date": "for 10 år siden",
+     "duree": "6:25",
+     "avatar": "https://yt3.ggpht.com/jcWc0fo1COvas_5WuCsDLswNAkYekg5gP4amZc-dlmne0MXLbwa5TdZWmZbQkrLaU8fNFiWg=s176-c-k-c0x00ffffff-no-rj"
+    }
+   }
+  },
+  {
+   "type": "etape",
+   "en": {
+    "titre": [
+     "BUILD A",
+     "MEMORY PALACE"
+    ],
+    "video": {
+     "id": "p9IOqd1LpkA",
+     "titre": "The Memory Palace : Can You Do It?",
+     "chaine": "Sprouts",
+     "vues": "700K views",
+     "date": "9 years ago",
+     "duree": "3:35",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_mSAFsiX7DamIFNxlGd-Xwuw7IXUcwMQB_NhdLjd24_sw=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "de": {
+    "titre": [
+     "BAU EINEN",
+     "GEDÄCHTNISPALAST"
+    ],
+    "video": {
+     "id": "hfsEV6WOFUY",
+     "titre": "Loci Methode - Erste Schritte zum Gedächtnispalast",
+     "chaine": "Niels Cimpa",
+     "vues": "137.600 Aufrufe",
+     "date": "vor 7 Jahren",
+     "duree": "8:46",
+     "avatar": "https://yt3.ggpht.com/aIGzzscYq8dFCBxn4UACJwqOcmE25SggKOxONpKEtbZU5htx75hcfOvtyYwtaTFY0-DzATa8lGw=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "pt": {
+    "titre": [
+     "CRIA UM PALÁCIO",
+     "DA MEMÓRIA"
+    ],
+    "video": {
+     "id": "IRMNnl7ou50",
+     "titre": "COMO CRIAR UM PALÁCIO DA MEMÓRIA [ TÉCNICA DE MEMORIZAÇÃO ]",
+     "chaine": "Renato Alves Memorização",
+     "vues": "74 mil visualizações",
+     "date": "há 4 anos",
+     "duree": "10:33",
+     "avatar": "https://yt3.ggpht.com/YMt7kHoEllBVJFS8a2gBbW0N1MPlaigbjDIqTtDzVmYWxgBHhutw0QChaY9YgKRRU9jWMlL3vA=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "pt-BR": {
+    "titre": [
+     "CRIE UM PALÁCIO",
+     "DA MEMÓRIA"
+    ],
+    "video": {
+     "id": "3vdzghRCprU",
+     "titre": "Como memorizar ABSOLUTAMENTE TUDO",
+     "chaine": "Ciência Todo Dia",
+     "vues": "5,7 mi visualizações",
+     "date": "há 2 anos",
+     "duree": "17:45",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_lQoeh3pIl35H0tiDQ6fG3YeSrn2hWxKKCIxN11NQvnDdg=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "it": {
+    "titre": [
+     "COSTRUISCI UN",
+     "PALAZZO DELLA MEMORIA"
+    ],
+    "video": {
+     "id": "LC0JO1a3DA8",
+     "titre": "IL PALAZZO DELLA MEMORIA🏰 spiegato dal CAMPIONE DEL MONDO",
+     "chaine": "Andrea Muzii",
+     "vues": "501K visualizzazioni",
+     "date": "5 anni fa",
+     "duree": "15:06",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_lyQzE5qg9qAwCsMsdr_rauz5jXgX19RfpBlqJ4QKri5n4=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "es-419": {
+    "titre": [
+     "CREA UN PALACIO",
+     "DE LA MEMORIA"
+    ],
+    "video": {
+     "id": "X_URHlAJ7aA",
+     "titre": "El Palacio de la Memoria: ¿Puedes hacerlo?",
+     "chaine": "Sprouts Español",
+     "vues": "94 k vistas",
+     "date": "hace 3 años",
+     "duree": "3:51",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_klre8Ns1D4uOEd5PcmlKPLplGS-1aVaNij25xEwdgbQA=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "fr": {
+    "titre": [
+     "CONSTRUIS UN",
+     "PALAIS MENTAL"
+    ],
+    "video": {
+     "id": "u6wu_iY4xd8",
+     "titre": "Le Palais Mental - Masterclass #2",
+     "chaine": "FabienOlicard",
+     "vues": "340 k vues",
+     "date": "il y a 2 ans",
+     "duree": "39:00",
+     "avatar": "https://yt3.ggpht.com/hOu5CGjWlGlRYry-hXYT20RX4D5XkZcxJ_DOfkz24oK2-UQKLSJjhkhdaZtSxcY2eS8X8PVr=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "es": {
+    "titre": [
+     "CREA UN PALACIO",
+     "DE LA MEMORIA"
+    ],
+    "video": {
+     "id": "X_URHlAJ7aA",
+     "titre": "El Palacio de la Memoria: ¿Puedes hacerlo?",
+     "chaine": "Sprouts Español",
+     "vues": "95 K visualizaciones",
+     "date": "hace 3 años",
+     "duree": "3:51",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_klre8Ns1D4uOEd5PcmlKPLplGS-1aVaNij25xEwdgbQA=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "cs": {
+    "titre": [
+     "POSTAV SI",
+     "PAMĚŤOVÝ PALÁC"
+    ],
+    "video": {
+     "id": "FNKMbJnrKR8",
+     "titre": "Paměťový palác: Jak si mozek trénují šampioni?",
+     "chaine": "Ambryho Projekt",
+     "vues": "53 zhlédnutí",
+     "date": "před 3 měsíci",
+     "duree": "9:04",
+     "avatar": "https://yt3.ggpht.com/Qnr7Pj6INusqAWCK-mzGpOcO8MVg6BnVsDPuI8_S0NBSxhCKuqmT74TjZRpK88Y9EuKKLnpE2A=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "sk": {
+    "titre": [
+     "POSTAV SI",
+     "PAMÄŤOVÝ PALÁC"
+    ],
+    "video": {
+     "id": "qzrVC0gdwPY",
+     "titre": "Môžem použiť pamaťový palác pri učení slovíčok?",
+     "chaine": "AkoSaNaucit",
+     "vues": "643 zhliadnutí",
+     "date": "pred 13 rokmi",
+     "duree": "1:03",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_nMdo2uMfPCUh5bBD0LbdKm4cEvES28EU3erge324HOiQ=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "hr": {
+    "titre": [
+     "TRENIRAJ",
+     "PAMĆENJE"
+    ],
+    "video": {
+     "id": "LAWQ3Q3HWeI",
+     "titre": "TEHNIKE PAMĆENJA - memorijski principi - tehnike i teorija prisećanja",
+     "chaine": "tutor up",
+     "vues": "12 tis. pregleda",
+     "date": "prije 5 godina",
+     "duree": "15:04",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_nUvGzq6RJowVQH8tRF4ncA-E33U0zfcbsQh4pHqr0QBg=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "sl": {
+    "titre": [
+     "ZAPOMNI SI",
+     "VSA IMENA"
+    ],
+    "video": {
+     "id": "00CZ46Qxf_A",
+     "titre": "Kako si zapomniti imena - 5 namigov in 1 tehnika (tehnike pomnjenja)",
+     "chaine": "Nik Škrlec",
+     "vues": "9,3 tis. ogledov",
+     "date": "pred 6 leti",
+     "duree": "9:07",
+     "avatar": "https://yt3.ggpht.com/bcc8ZDr84ZrNPLLJgFDm2dq_WJo_XAi0327VYBtUDvcmGC9-poNfFIubq9OKSStm3b4u62eH=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "hu": {
+    "titre": [
+     "ÉPÍTS",
+     "MEMÓRIAPALOTÁT"
+    ],
+    "video": {
+     "id": "8OIJZiW7U18",
+     "titre": "Memória Palota 01. Bevezetés",
+     "chaine": "SanFranciscobol Jottem",
+     "vues": "26 E megtekintés",
+     "date": "8 évvel ezelőtt",
+     "duree": "6:56",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_nnGHodf1vSrp5_8prKdXijF8KrncPTb9xhbqqT6xdNafA=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "nl": {
+    "titre": [
+     "BOUW EEN",
+     "GEHEUGENPALEIS"
+    ],
+    "video": {
+     "id": "F451z2rpny4",
+     "titre": "Beter studeren met het geheugenpaleis",
+     "chaine": "Schrijven met Beloftes",
+     "vues": "1,7K weergaven",
+     "date": "4 jaar geleden",
+     "duree": "4:42",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_lBqFACC5siFy8YYDhThBbG1UMWAQaOWF-2XpJ-w6jypA=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "pl": {
+    "titre": [
+     "ZBUDUJ",
+     "PAŁAC PAMIĘCI"
+    ],
+    "video": {
+     "id": "s1qe5cwr99k",
+     "titre": "Jak szukać stacji w pałacu pamięci i łączyć je ze skojarzeniami?",
+     "chaine": "Dobra Pamięć",
+     "vues": "1,8 tys. wyświetleń",
+     "date": "6 lat temu",
+     "duree": "5:14",
+     "avatar": "https://yt3.ggpht.com/waZCUMT-xesTPzH3yCxE-Xqd9kn0dn_CqfrlM7mx0eHy9J5np8mO5QcyRD1uF5o6zVCiNp0h=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "ro": {
+    "titre": [
+     "CONSTRUIEȘTE-ȚI",
+     "PALATUL MEMORIEI"
+    ],
+    "video": {
+     "id": "tolB7htVLD0",
+     "titre": "Cum să îți faci Castelul Memoriei (Cafeaua de Noapte)",
+     "chaine": "Eduard G",
+     "vues": "653 de vizionări",
+     "date": "acum 8 ani",
+     "duree": "8:02",
+     "avatar": "https://yt3.ggpht.com/EB91bMxsF6SN_RmTOgR30XGUkSmOUphBc-Bfs5lF6djYAsfyXmLLCCs7BbPOu8uywJOugqh36Q=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "sv": {
+    "titre": [
+     "BYGG ETT",
+     "MINNESPALATS"
+    ],
+    "video": {
+     "id": "8ZfLaT9EaeY",
+     "titre": "Skaffa ett superminne! - Lektion 2: Minnespalats (Del 1/2)",
+     "chaine": "Jonas von Essen",
+     "vues": "56 237 visningar",
+     "date": "för 11 år sen",
+     "duree": "11:02",
+     "avatar": "https://yt3.ggpht.com/1LU4E6FeJYEdj0QBS4j3bceDA7SWt8D2gcx1ubD7DHO6AKVM717N5uH30O-gg7otcJEoPsigew=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "tr": {
+    "titre": [
+     "HAFIZA SARAYI",
+     "KUR"
+    ],
+    "video": {
+     "id": "hCuz6tfRKec",
+     "titre": "Hafıza Sarayı: En Güçlü Hafıza Tekniği",
+     "chaine": "Abdullah Yılmaz",
+     "vues": "25 B görüntüleme",
+     "date": "5 yıl önce",
+     "duree": "3:49",
+     "avatar": "https://yt3.ggpht.com/e18eawTJglhdRd0A1N8pBfBmkSS7b6LaYFgLKbHiGDeVOoKx7qB1oXZmLXl_Yj51XGN4-nLhSQ=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "sr": {
+    "titre": [
+     "TRENIRAJ",
+     "PAMĆENJE"
+    ],
+    "video": {
+     "id": "EMDRPZjSxlA",
+     "titre": "Kako Sam Poboljšao Pamćenje Fajnmenovom Tehnikom",
+     "chaine": "Online Lekcije",
+     "vues": "120 hilj. pregleda",
+     "date": "pre 5 godina",
+     "duree": "3.42",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_kndmnvomlEwE9V4uQhJdiJ6yHE9seAWqySGtawHQV--e0=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "fi": {
+    "titre": [
+     "OPI",
+     "SORMIAAKKOSET"
+    ],
+    "video": {
+     "id": "p6fLb9G7m7s",
+     "titre": "Viittomakielen alkeet: Sormiaakkoset",
+     "chaine": "ilonanne",
+     "vues": "36 t. katselukertaa",
+     "date": "10 vuotta sitten",
+     "duree": "8.16",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_mZ6ooAx_G1QqZ4an7rbNS4cuacWV68R5JRC-qmVkuLKQ=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "no": {
+    "titre": [
+     "BYGG ET",
+     "HUKOMMELSESPALASS"
+    ],
+    "video": {
+     "id": "xwbU_tMfrXM",
+     "titre": "Husketeknikk - Reiserute",
+     "chaine": "tvmarienlyst",
+     "vues": "855 avspillinger",
+     "date": "for 14 år siden",
+     "duree": "2:23",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_mxn4yjlKhI3GCEu9UpfySM4-umzfEI1in9qpoaXksrIg=s176-c-k-c0x00ffffff-no-rj"
+    }
+   }
+  },
+  {
+   "type": "etape",
+   "app": "sophia",
+   "en": {
+    "titre": [
+     "KNOW A BIT",
+     "OF EVERYTHING"
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "5 minutes a day",
+      "to know a bit about everything."
+     ]
+    }
+   },
+   "de": {
+    "titre": [
+     "WISSE VON",
+     "ALLEM ETWAS"
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "5 Minuten am Tag,",
+      "um von allem etwas zu wissen."
+     ]
+    }
+   },
+   "pt": {
+    "titre": [
+     "SABE UM POUCO",
+     "DE TUDO"
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "5 minutos por dia",
+      "para saber um pouco de tudo."
+     ]
+    }
+   },
+   "pt-BR": {
+    "titre": [
+     "SAIBA UM POUCO",
+     "DE TUDO"
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "5 minutos por dia",
+      "para saber um pouco de tudo."
+     ]
+    }
+   },
+   "it": {
+    "titre": [
+     "SAPPI UN PO'",
+     "DI TUTTO"
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "5 minuti al giorno",
+      "per sapere un po' di tutto."
+     ]
+    }
+   },
+   "es-419": {
+    "titre": [
+     "SABE UN POCO",
+     "DE TODO"
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "5 minutos al día",
+      "para saber un poco de todo."
+     ]
+    }
+   },
+   "fr": {
+    "titre": [
+     "SAVOIR UN PEU",
+     "DE TOUT"
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "5 minutes par jour",
+      "pour savoir un peu de tout."
+     ]
+    }
+   },
+   "es": {
+    "titre": [
+     "SABER UN POCO",
+     "DE TODO"
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "5 minutos al día",
+      "para saber un poco de todo."
+     ]
+    }
+   },
+   "cs": {
+    "titre": [
+     "VĚZ TROCHU",
+     "O VŠEM"
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "5 minut denně",
+      "a víš trochu o všem."
+     ]
+    }
+   },
+   "sk": {
+    "titre": [
+     "VEDZ TROCHU",
+     "O VŠETKOM"
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "5 minút denne",
+      "a vieš trochu o všetkom."
+     ]
+    }
+   },
+   "hr": {
+    "titre": [
+     "ZNAJ PONEŠTO",
+     "O SVEMU"
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "5 minuta dnevno",
+      "da znaš ponešto o svemu."
+     ]
+    }
+   },
+   "sl": {
+    "titre": [
+     "VEDI MALO",
+     "O VSEM"
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "5 minut na dan",
+      "da veš malo o vsem."
+     ]
+    }
+   },
+   "hu": {
+    "titre": [
+     "TUDJ MINDENRŐL",
+     "EGY KICSIT"
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "napi 5 perc,",
+      "hogy mindenről tudj egy kicsit."
+     ]
+    }
+   },
+   "nl": {
+    "titre": [
+     "WEET VAN ALLES",
+     "EEN BEETJE"
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "5 minuten per dag",
+      "om van alles iets te weten."
+     ]
+    }
+   },
+   "pl": {
+    "titre": [
+     "WIEDZ TROCHĘ",
+     "O WSZYSTKIM"
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "5 minut dziennie,",
+      "by wiedzieć trochę o wszystkim."
+     ]
+    }
+   },
+   "ro": {
+    "titre": [
+     "ȘTII CÂTE PUȚIN",
+     "DIN TOATE"
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "5 minute pe zi",
+      "ca să știi câte puțin din toate."
+     ]
+    }
+   },
+   "sv": {
+    "titre": [
+     "KAN LITE",
+     "OM ALLT"
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "5 minuter om dagen",
+      "för att kunna lite om allt."
+     ]
+    }
+   },
+   "tr": {
+    "titre": [
+     "HER ŞEYDEN",
+     "BİRAZ BİL"
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "günde 5 dakika,",
+      "her şeyden biraz bilmek için."
+     ]
+    }
+   },
+   "sr": {
+    "titre": [
+     "ZNAJ PONEŠTO",
+     "O SVEMU"
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "5 minuta dnevno",
+      "da znaš ponešto o svemu."
+     ]
+    }
+   },
+   "fi": {
+    "titre": [
+     "TIEDÄ VÄHÄN",
+     "KAIKESTA"
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "5 minuuttia päivässä",
+      "tietääksesi vähän kaikesta."
+     ]
+    }
+   },
+   "no": {
+    "titre": [
+     "VIT LITT",
+     "OM ALT"
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "5 minutter om dagen",
+      "for å kunne litt om alt."
+     ]
+    }
+   }
+  },
+  {
+   "type": "etape",
+   "en": {
+    "titre": [
+     "DO MATHS",
+     "IN YOUR HEAD"
+    ],
+    "video": {
+     "id": "1wAr2Kbe-GM",
+     "titre": "How to Calculate Faster than a Calculator - Mental Math #1",
+     "chaine": "Brain Station",
+     "vues": "7.6M views",
+     "date": "1 year ago",
+     "duree": "5:05",
+     "avatar": "https://yt3.ggpht.com/_Q8DnNm6nXHjLtNGWuhMlvqt1G9BilcflliJv28jFQcsjtUtfUWvRo6FNTWkhRXno84QkJOPQw=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "de": {
+    "titre": [
+     "RECHNE",
+     "IM KOPF"
+    ],
+    "video": {
+     "id": "PCcK92FAzwo",
+     "titre": "Kopfrechnen - superschnell - genialer Rechentrick | Lehrerschmidt",
+     "chaine": "Lehrerschmidt",
+     "vues": "5,9 Mio. Aufrufe",
+     "date": "vor 10 Jahren",
+     "duree": "1:53",
+     "avatar": "https://yt3.ggpht.com/UyZNd_1wpswHfD461v_saXO6_nuxm4-C5TRz3PClMyBblASW2nOnMPXpUapKZJvXg47V198f6w=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "pt": {
+    "titre": [
+     "FAZ CONTAS",
+     "DE CABEÇA"
+    ],
+    "video": {
+     "id": "ZhvxctjdzY4",
+     "titre": "Como fazer Contas de Cabeça - Adição | Escola ACRESCENTI (#12)",
+     "chaine": "Escola Acrescenti",
+     "vues": "129 mil visualizações",
+     "date": "há 6 anos",
+     "duree": "4:31",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_lTmS7rStdyT0soK-gnp5QVmp24aOHChcJGwciLt5MOJP4=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "pt-BR": {
+    "titre": [
+     "FAÇA CONTAS",
+     "DE CABEÇA"
+    ],
+    "video": {
+     "id": "6O5zYJ7N-6g",
+     "titre": "DICAS e MACETES de CÁLCULO MENTAL",
+     "chaine": "Maike Anthony",
+     "vues": "49 mil visualizações",
+     "date": "há 3 anos",
+     "duree": "22:10",
+     "avatar": "https://yt3.ggpht.com/-0nhfCAj9OBaqeBLYhlIxAWX_Vqtg_PBU1GY1aPYRlA-THQJrD5IYmglfKCSSTF8Yj1PcMgHFPo=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "it": {
+    "titre": [
+     "FAI CALCOLI",
+     "A MENTE"
+    ],
+    "video": {
+     "id": "K52AtgQhdDo",
+     "titre": "Calcolo Mentale Rapido - Addizioni e Sottrazioni",
+     "chaine": "Luigi Manca",
+     "vues": "243K visualizzazioni",
+     "date": "4 anni fa",
+     "duree": "10:41",
+     "avatar": "https://yt3.ggpht.com/NkJAVDX0NxKjaWBQLlwbnBVS7FR3iTCWPmPGFlwxEi_vthjAVJ-uptIz9Jssd-eTNlZbt8Y-Iw=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "es-419": {
+    "titre": [
+     "CALCULA",
+     "MENTALMENTE"
+    ],
+    "video": {
+     "id": "L7iRlOnEdZc",
+     "titre": "Calcula Más Rápido que una Calculadora 🧮",
+     "chaine": "Matemáticas con Juan",
+     "vues": "1.6 M de vistas",
+     "date": "hace 1 año",
+     "duree": "12:14",
+     "avatar": "https://yt3.ggpht.com/Fyjo8CIATVw9DU0cWweSMWObo47mpxvOlrc_jw9fWM8DiSDTyG8glEOvsAwHwkV85HXIOHZP=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "fr": {
+    "titre": [
+     "CALCULE",
+     "DE TÊTE"
+    ],
+    "video": {
+     "id": "i1YQnh9fcKk",
+     "titre": "Calculer 98 x 97 EN 10 SECONDES 😎",
+     "chaine": "Hedacademy",
+     "vues": "1,3 M de vues",
+     "date": "il y a 4 ans",
+     "duree": "8:00",
+     "avatar": "https://yt3.ggpht.com/tjiQ1W7LGI0KKR9qZ-LUc5nk-b5bba9QwqzPJ2vpHupBVwpYPO2SsAt0uUyz2CBya98JbpM-LQ=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "es": {
+    "titre": [
+     "CALCULA",
+     "DE CABEZA"
+    ],
+    "video": {
+     "id": "M3u7yWoNqSA",
+     "titre": "🤯Cómo MULTIPLICAR en 3 SEGUNDOS (de forma MENTAL) | TRUCOS para el examen de admisión",
+     "chaine": "Profe Nicolos - Especialista en admisiones",
+     "vues": "5 M de visualizaciones",
+     "date": "hace 3 años",
+     "duree": "10:57",
+     "avatar": "https://yt3.ggpht.com/4zcjS0Yf9gsZUTIrO3MvAtglvRnEr1IdvhpCA9wQbds9yLUCBmq5geVk1MdK1AiM4X1okCjN9Q=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "cs": {
+    "titre": [
+     "POČÍTEJ",
+     "Z HLAVY"
+    ],
+    "video": {
+     "id": "Fgf-pXLRZFE",
+     "titre": "Násobení velkých čísel bez kalkulačky",
+     "chaine": "Broker Consulting - Palmovka",
+     "vues": "21 tis. zhlédnutí",
+     "date": "před 12 lety",
+     "duree": "1:17",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_mbgPeUYpNkhx94ykDihqq6xHtIVu8yfYGt-Fl1O2Uj3A=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "sk": {
+    "titre": [
+     "POČÍTAJ",
+     "SPAMÄTI"
+    ],
+    "video": {
+     "id": "iot6plSItgk",
+     "titre": "Druhá odmocnina ľubovoľného čísla spamäti? Ako na to...",
+     "chaine": "Rudolf Zrebny",
+     "vues": "1 tis. zhliadnutí",
+     "date": "pred 8 rokmi",
+     "duree": "3:49",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_kOjeshHGtcp02i_t2PD7Hs2xvdBL3ptfptd7uFoWBokAc=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "hr": {
+    "titre": [
+     "RAČUNAJ",
+     "BEZ KALKULATORA"
+    ],
+    "video": {
+     "id": "3gUwyWp8R2c",
+     "titre": "Kako množiti pomoću prstiju?",
+     "chaine": "e-kako portal",
+     "vues": "349 tis. pregleda",
+     "date": "prije 14 godina",
+     "duree": "1:06",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_m3nrvanl1fBQ5e2hBstn7MLCL1-8oDYsAKgEE-SwRqgMA=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "sl": {
+    "titre": [
+     "RAČUNAJ",
+     "NA PAMET"
+    ],
+    "video": {
+     "id": "xTeYk03a_zg",
+     "titre": "MATEMATIČNI TRIK 2: Hitro množenje - SUPER NA IZI 😁",
+     "chaine": "Mata na izi",
+     "vues": "1,4 tis. ogledov",
+     "date": "pred 6 leti",
+     "duree": "5:07",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_nABnDwrhOe4BkBEB8a7HzElW4zEuAbJfcc_9cypT1_TA=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "hu": {
+    "titre": [
+     "SZÁMOLJ",
+     "FEJBEN"
+    ],
+    "video": {
+     "id": "nDuP5BjmUI4",
+     "titre": "Fejben számolós kivonás",
+     "chaine": "Zseni Leszek",
+     "vues": "13 E megtekintés",
+     "date": "12 évvel ezelőtt",
+     "duree": "4:43",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_knM-tFq2fzW_iySbYQbJhNN_GFv6m3e5QFPStJ_2kb2vg=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "nl": {
+    "titre": [
+     "REKEN",
+     "UIT JE HOOFD"
+    ],
+    "video": {
+     "id": "Kvfn2x_J3JI",
+     "titre": "Hoe reken je sneller dan een rekenmachine?",
+     "chaine": "Mathastic",
+     "vues": "1,8K weergaven",
+     "date": "1 jaar geleden",
+     "duree": "2:59",
+     "avatar": "https://yt3.ggpht.com/7H_i55xXJqkFUXUTvgJemZEVHlLo8Z_mLFNahv9mCokt7Bmf5HY7kdf1x5OeJBf2Iji5UvQ2oyE=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "pl": {
+    "titre": [
+     "LICZ",
+     "W PAMIĘCI"
+    ],
+    "video": {
+     "id": "2KfXJ1LerYM",
+     "titre": "TRICK 1: Błyskawiczne MNOŻENIE w pamięci liczb dwucyfrowych (97 i 96)",
+     "chaine": "MatboyTV",
+     "vues": "33 tys. wyświetleń",
+     "date": "8 lat temu",
+     "duree": "2:03",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_lIxZ4ksPoVT-yM2uGgGlTvllxN7hOsbmAeGgCc_MSUdA=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "ro": {
+    "titre": [
+     "CALCULEAZĂ",
+     "MINTAL"
+    ],
+    "video": {
+     "id": "O4fPzG46MsA",
+     "titre": "Truc de calcul mintal-inmultirea cu 11",
+     "chaine": "PROFA DE MATE",
+     "vues": "451 de vizionări",
+     "date": "acum 6 ani",
+     "duree": "0:33",
+     "avatar": "https://yt3.ggpht.com/RH3ayZX1bPEhnI2IX0jgR7aVa4ngY5bc0Dt7eOJsLUm6py4ewbtD_0ZmBr6igc4JpwtJtl-1bw=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "sv": {
+    "titre": [
+     "RÄKNA",
+     "I HUVUDET"
+    ],
+    "video": {
+     "id": "bghGMaozj5A",
+     "titre": "Snabb Multiplikation | Trick - Huvudräkning Tips",
+     "chaine": "Klar Kunskap",
+     "vues": "5 145 visningar",
+     "date": "för 6 år sen",
+     "duree": "6:49",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_nbAIoqzcOyU3YnoaRsP14GUxOhhhiwxoF4QATurbo2JA=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "tr": {
+    "titre": [
+     "ZİHNİNDEN",
+     "HESAPLA"
+    ],
+    "video": {
+     "id": "VEprphPmLoY",
+     "titre": "AŞIRI Hızlı Nasıl HESAPLAMA Yapılır? 🔢⚡(Zihinden Yapacağın 5 İşlem Hilesi!)",
+     "chaine": "Tinko",
+     "vues": "259 B görüntüleme",
+     "date": "1 ay önce",
+     "duree": "8:58",
+     "avatar": "https://yt3.ggpht.com/gSCyvKIg29AcMEcmVBZBlAfffmtjT3mSgYo3FV-cPjjDHWPHDHChEWDDVs_jj0DUuOe76myeC8o=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "sr": {
+    "titre": [
+     "RAČUNAJ",
+     "BEZ KALKULATORA"
+    ],
+    "video": {
+     "id": "zSuDGzlD57s",
+     "titre": "Množenje uz pomoć magičnih prstića (brojevi 6, 7, 8 i 9)",
+     "chaine": "Matemagičar",
+     "vues": "32 hilj. pregleda",
+     "date": "pre 6 godina",
+     "duree": "0.57",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_kAsjW8dWy4Qwf_T2ynTWnlP2HK32YSBQtrhtNhp4pv6g=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "fi": {
+    "titre": [
+     "LASKE",
+     "PÄÄSSÄSI"
+    ],
+    "video": {
+     "id": "Un6bbCa4ssc",
+     "titre": "Päässälaskutekniikoita",
+     "chaine": "Yommat!",
+     "vues": "12 t. katselukertaa",
+     "date": "10 vuotta sitten",
+     "duree": "7.04",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_llccKjcqAbfTHarL4sJaiiUH7-tbfFRSVXxRsB3VFhdw=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "no": {
+    "titre": [
+     "REGN",
+     "I HODET"
+    ],
+    "video": {
+     "id": "i-hi4t1gGyM",
+     "titre": "Hoderegning",
+     "chaine": "Hege Rødsdalen",
+     "vues": "1,6k avspillinger",
+     "date": "for 7 år siden",
+     "duree": "3:00",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_luN7fijkAWcKXyU26WvYjXmIE07sQXWc9Bth50GOWScw=s176-c-k-c0x00ffffff-no-rj"
+    }
+   }
+  }
+ ]
 }

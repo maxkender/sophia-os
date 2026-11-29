@@ -1,0 +1,730 @@
+{
+ "id": "tg-031",
+ "type_bleo": "full_test",
+ "titre": {
+  "en": "10/10 weird hobbies that actually work if you have adhd",
+  "bg": "10/10 странни хобита, които наистина работят при адхд",
+  "cs": "10/10 divných koníčků, které fakt fungují, když máš adhd",
+  "de": "10/10 seltsame hobbys, die bei adhs wirklich funktionieren",
+  "el": "10/10 περίεργα χόμπι που πραγματικά δουλεύουν αν έχεις ΔΕΠΥ",
+  "es-419": "10/10 hobbies raros que sí funcionan si tienes tdah",
+  "fr": "10/10 loisirs bizarres qui marchent vraiment quand on a un tdah",
+  "hu": "10/10 fura hobbi, ami tényleg működik, ha adhd-s vagy",
+  "it": "10/10 hobby strani che funzionano davvero se hai l'adhd",
+  "lv": "10/10 dīvaini hobiji, kas strādā, ja tev ir adhd",
+  "pt-BR": "10/10 hobbies estranhos que funcionam se você tem tdah",
+  "ro": "10/10 hobby-uri ciudate care chiar merg dacă ai adhd",
+  "sr": "10/10 čudnih hobija koji stvarno pomažu ako imaš adhd",
+  "tr": "10/10 gerçekten işe yarayan garip dehb hobileri"
+ },
+ "legendes": {
+  "en": "#adhd #hobbies #weird #focus #brain",
+  "bg": "#адхд #хобита #странно #фокус #мозък",
+  "cs": "#adhd #konicky #divne #fokus #mozek",
+  "de": "#adhs #hobbys #seltsam #fokus #gehirn",
+  "el": "#δεπυ #χόμπι #περίεργα #συγκέντρωση #εγκέφαλος",
+  "es-419": "#tdah #hobbies #raros #enfoque #cerebro",
+  "fr": "#tdah #loisirs #bizarre #concentration #cerveau",
+  "hu": "#adhd #hobbi #fura #fókusz #agy",
+  "it": "#adhd #hobby #strani #concentrazione #cervello",
+  "lv": "#adhd #hobiji #dīvaini #fokuss #smadzenes",
+  "pt-BR": "#tdah #hobbies #estranho #foco #cerebro",
+  "ro": "#adhd #hobbyuri #ciudat #focus #creier",
+  "sr": "#adhd #hobi #čudno #fokus #mozak",
+  "tr": "#dehb #hobi #garip #odak #beyin"
+ },
+ "musique": {
+  "titre": "original sound",
+  "url": "https://www.tiktok.com/music/original-sound-7695559841083427592"
+ },
+ "notes": "Full test (pas de post source) : « 10/10 weird hobbies that actually work if you have adhd », une accroche jamais faite chez nous, au format « 10/10 … if you have adhd » de @traceygreen589 (sa famille à 705 k, 532 k, 169 k). Couverture : une IRM neuve, propre à ce post (irm-031). Slide Atala sur une photo de course de la banque (8844ed39), slide Artura sur un tableau ou un musée de la banque (523ffc00), cta A pour les deux. Les autres loisirs en Seedream.",
+ "banque": {
+  "images/banque/c-brouillard.jpg": "8844ed39-0371-4951-8df6-ae3045857c2b",
+  "images/banque/a-chevalier.jpg": "523ffc00-4b1c-4bac-a7b2-584d61f04028"
+ },
+ "slides": [
+  {
+   "type": "couverture",
+   "photo": "images/photos/irm-031.jpg",
+   "en": {
+    "titre": "10/10 weird hobbies that actually\nwork if you have adhd",
+    "note": "(neuroscience backed)"
+   },
+   "bg": {
+    "titre": "10/10 странни хобита, които\nнаистина работят при адхд",
+    "note": "(подкрепено от невронауката)"
+   },
+   "cs": {
+    "titre": "10/10 divných koníčků, které\nfakt fungují, když máš adhd",
+    "note": "(podloženo neurovědou)"
+   },
+   "de": {
+    "titre": "10/10 seltsame hobbys, die\nbei adhs wirklich helfen",
+    "note": "(neurowissenschaftlich belegt)"
+   },
+   "el": {
+    "titre": "10/10 περίεργα χόμπι που\nδουλεύουν αν έχεις ΔΕΠΥ",
+    "note": "(με βάση τη νευροεπιστήμη)"
+   },
+   "es-419": {
+    "titre": "10/10 hobbies raros que sí\nfuncionan si tienes tdah",
+    "note": "(respaldado por la neurociencia)"
+   },
+   "fr": {
+    "titre": "10/10 loisirs bizarres qui\nmarchent vraiment avec un tdah",
+    "note": "(selon les neurosciences)"
+   },
+   "hu": {
+    "titre": "10/10 fura hobbi, ami tényleg\nműködik, ha adhd-s vagy",
+    "note": "(idegtudományi alapon)"
+   },
+   "it": {
+    "titre": "10/10 hobby strani che\nfunzionano davvero con l'adhd",
+    "note": "(basato sulle neuroscienze)"
+   },
+   "lv": {
+    "titre": "10/10 dīvaini hobiji, kas\nstrādā, ja tev ir adhd",
+    "note": "(balstīts neirozinātnē)"
+   },
+   "pt-BR": {
+    "titre": "10/10 hobbies estranhos que\nfuncionam se você tem tdah",
+    "note": "(baseado em neurociência)"
+   },
+   "ro": {
+    "titre": "10/10 hobby-uri ciudate care\nchiar merg dacă ai adhd",
+    "note": "(susținut de neuroștiință)"
+   },
+   "sr": {
+    "titre": "10/10 čudnih hobija koji\nstvarno pomažu ako imaš adhd",
+    "note": "(potvrđeno neuronaukom)"
+   },
+   "tr": {
+    "titre": "10/10 gerçekten işe yarayan\ngarip dehb hobileri",
+    "note": "(nörobilim destekli)"
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/detecteur.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "metal detecting",
+    "accroche": "the beep could be _anything_",
+    "colonne": [
+     "every signal is a small mystery, so a brain that loves novelty stays out there for hours"
+    ],
+    "chute": "rent one and try a beach at low tide"
+   },
+   "bg": {
+    "nom": "търсене с металдетектор",
+    "accroche": "писукането може да е _всичко_",
+    "colonne": [
+     "всеки сигнал е малка загадка, затова мозък, който обича новото, остава навън с часове"
+    ],
+    "chute": "наеми един и пробвай плаж при отлив"
+   },
+   "cs": {
+    "nom": "hledání detektorem kovů",
+    "accroche": "to pípnutí může být _cokoli_",
+    "colonne": [
+     "každý signál je malá záhada, takže mozek, který miluje novinky, vydrží venku hodiny"
+    ],
+    "chute": "půjč si detektor a zkus pláž při odlivu"
+   },
+   "de": {
+    "nom": "metalldetektor",
+    "accroche": "das piepen könnte _alles_ sein",
+    "colonne": [
+     "jedes signal ist ein kleines rätsel, also bleibt ein kopf, der neues liebt, stundenlang draußen"
+    ],
+    "chute": "leih dir einen und probier einen strand bei ebbe"
+   },
+   "el": {
+    "nom": "ανιχνευτής μετάλλων",
+    "accroche": "το μπιπ μπορεί να είναι _οτιδήποτε_",
+    "colonne": [
+     "κάθε σήμα είναι ένα μικρό μυστήριο, οπότε ένα μυαλό που αγαπά το καινούργιο μένει έξω ώρες"
+    ],
+    "chute": "νοίκιασε έναν και δοκίμασε μια παραλία"
+   },
+   "es-419": {
+    "nom": "detectar metales",
+    "accroche": "el pitido puede ser _cualquier cosa_",
+    "colonne": [
+     "cada señal es un pequeño misterio, así que un cerebro que ama lo nuevo se queda afuera por horas"
+    ],
+    "chute": "renta uno y prueba una playa con marea baja"
+   },
+   "fr": {
+    "nom": "la détection de métaux",
+    "accroche": "le bip peut être _n'importe quoi_",
+    "colonne": [
+     "chaque signal est un petit mystère, alors un cerveau qui aime la nouveauté reste dehors des heures"
+    ],
+    "chute": "loue-en un et teste une plage à marée basse"
+   },
+   "hu": {
+    "nom": "fémkeresés",
+    "accroche": "a csipogás _bármi_ lehet",
+    "colonne": [
+     "minden jel egy kis rejtély, így az újdonságot imádó agy órákig kint marad"
+    ],
+    "chute": "bérelj egyet, és próbáld ki apálykor a parton"
+   },
+   "it": {
+    "nom": "metal detector",
+    "accroche": "il bip può essere _qualsiasi cosa_",
+    "colonne": [
+     "ogni segnale è un piccolo mistero, così un cervello che ama le novità resta fuori per ore"
+    ],
+    "chute": "noleggiane uno e prova una spiaggia con la bassa marea"
+   },
+   "lv": {
+    "nom": "metāla meklēšana",
+    "accroche": "pīkstiens var būt _jebkas_",
+    "colonne": [
+     "katrs signāls ir maza mīkla, tāpēc prāts, kas mīl jaunumus, tur paliek stundām"
+    ],
+    "chute": "noīrē detektoru un izmēģini pludmali bēgumā"
+   },
+   "pt-BR": {
+    "nom": "detector de metais",
+    "accroche": "o bipe pode ser _qualquer coisa_",
+    "colonne": [
+     "cada sinal é um pequeno mistério, então um cérebro que ama novidade fica lá por horas"
+    ],
+    "chute": "alugue um e tente uma praia na maré baixa"
+   },
+   "ro": {
+    "nom": "detectorul de metale",
+    "accroche": "bipul poate fi _orice_",
+    "colonne": [
+     "fiecare semnal e un mic mister, așa că o minte care iubește noutatea stă afară ore întregi"
+    ],
+    "chute": "închiriază unul și încearcă o plajă la reflux"
+   },
+   "sr": {
+    "nom": "traženje metala",
+    "accroche": "pištanje može biti _bilo šta_",
+    "colonne": [
+     "svaki signal je mala misterija, pa mozak koji voli novo ostaje napolju satima"
+    ],
+    "chute": "iznajmi detektor i probaj plažu za vreme oseke"
+   },
+   "tr": {
+    "nom": "metal dedektörü",
+    "accroche": "o bip sesi _her şey_ olabilir",
+    "colonne": [
+     "her sinyal küçük bir gizem, bu yüzden yeniliği seven bir beyin saatlerce orada kalır"
+    ],
+    "chute": "bir tane kirala, cezirde bir sahili dene"
+   }
+  },
+  {
+   "type": "atala",
+   "photo": "images/banque/c-brouillard.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "running in the fog",
+    "accroche": "you see _ten meters_ ahead, _nothing more_",
+    "colonne": [
+     "a foggy morning run feels like a different world, and a plan gets you out the door",
+     "_pro tip_: i use atala, an ai running coach that plans my week around my goal"
+    ],
+    "chute": "wear something bright and go slow"
+   },
+   "bg": {
+    "nom": "бягане в мъглата",
+    "accroche": "виждаш _десет метра_ напред, _нищо повече_",
+    "colonne": [
+     "бягането в мъгливо утро е като друг свят, а планът те изкарва навън",
+     "_съвет_: ползвам atala, ai треньор по бягане, който планира седмицата ми около целта ми"
+    ],
+    "chute": "облечи нещо светло и тичай бавно"
+   },
+   "cs": {
+    "nom": "běh v mlze",
+    "accroche": "vidíš _deset metrů_ dopředu, _nic víc_",
+    "colonne": [
+     "mlhavý ranní běh působí jako jiný svět a plán tě dostane ze dveří",
+     "_tip_: používám aplikaci atala, ai trenéra běhu, který mi plánuje týden podle mého cíle"
+    ],
+    "chute": "obleč si něco výrazného a běž pomalu"
+   },
+   "de": {
+    "nom": "laufen im nebel",
+    "accroche": "du siehst _zehn meter_ weit, _mehr nicht_",
+    "colonne": [
+     "ein lauf an einem nebligen morgen fühlt sich wie eine andere welt an, und ein plan bringt dich vor die tür",
+     "_pro tipp_: ich nutze atala, einen ki-laufcoach, der meine woche um mein ziel herum plant"
+    ],
+    "chute": "trag etwas helles und lauf langsam"
+   },
+   "el": {
+    "nom": "τρέξιμο στην ομίχλη",
+    "accroche": "βλέπεις _δέκα μέτρα_ μπροστά, _τίποτα άλλο_",
+    "colonne": [
+     "ένα τρέξιμο στην ομίχλη μοιάζει με άλλο κόσμο, και ένα πλάνο σε βγάζει από την πόρτα",
+     "_μικρό tip_: χρησιμοποιώ το atala, έναν ai προπονητή τρεξίματος που οργανώνει την εβδομάδα μου γύρω από τον στόχο μου"
+    ],
+    "chute": "φόρα κάτι ανοιχτόχρωμο και πήγαινε αργά"
+   },
+   "es-419": {
+    "nom": "correr en la niebla",
+    "accroche": "ves a _diez metros_, _nada más_",
+    "colonne": [
+     "correr con niebla se siente como otro mundo, y un plan te saca por la puerta",
+     "_tip extra_: uso atala, un coach de running con ia que planea mi semana según mi meta"
+    ],
+    "chute": "usa algo claro y corre lento"
+   },
+   "fr": {
+    "nom": "courir dans le brouillard",
+    "accroche": "tu vois à _dix mètres_, _pas plus_",
+    "colonne": [
+     "une sortie dans le brouillard ressemble à un autre monde, et un plan te fait passer la porte",
+     "_petite astuce_: j'utilise atala, un coach de course par ia qui planifie ma semaine selon mon objectif"
+    ],
+    "chute": "mets du clair et cours lentement"
+   },
+   "hu": {
+    "nom": "futás ködben",
+    "accroche": "_tíz métert_ látsz, _semmi többet_",
+    "colonne": [
+     "egy ködös reggeli futás olyan, mint egy másik világ, a terv pedig kivisz az ajtón",
+     "_pro tip_: az atala appot használom, egy ai futóedzőt, ami a célomhoz igazítja a hetemet"
+    ],
+    "chute": "vegyél fel valami világosat, és menj lassan"
+   },
+   "it": {
+    "nom": "correre nella nebbia",
+    "accroche": "vedi _dieci metri_ avanti, _niente di più_",
+    "colonne": [
+     "una corsa nella nebbia sembra un altro mondo, e un piano ti fa uscire di casa",
+     "_piccolo consiglio_: uso atala, un coach di corsa con l'ia che organizza la mia settimana intorno al mio obiettivo"
+    ],
+    "chute": "vestiti chiaro e vai piano"
+   },
+   "lv": {
+    "nom": "skriešana miglā",
+    "accroche": "redzi _desmit metrus_ uz priekšu, _ne vairāk_",
+    "colonne": [
+     "miglains rīta skrējiens šķiet kā cita pasaule, un plāns tevi izdabū pa durvīm",
+     "_padoms_: es izmantoju lietotni atala, mākslīgā intelekta skriešanas treneri, kas plāno manu nedēļu pēc mana mērķa"
+    ],
+    "chute": "uzvelc ko spilgtu un skrien lēni"
+   },
+   "pt-BR": {
+    "nom": "correr na neblina",
+    "accroche": "você vê _dez metros_, _nada mais_",
+    "colonne": [
+     "uma corrida na neblina parece outro mundo, e um plano te tira de casa",
+     "_dica_: eu uso o atala, um coach de corrida com ia que planeja minha semana em torno do meu objetivo"
+    ],
+    "chute": "use algo claro e vá devagar"
+   },
+   "ro": {
+    "nom": "alergat prin ceață",
+    "accroche": "vezi _zece metri_ înainte, _nimic mai mult_",
+    "colonne": [
+     "o alergare într-o dimineață cu ceață pare o altă lume, iar un plan te scoate pe ușă",
+     "_sfat_: folosesc aplicația atala, un antrenor de alergare cu ai care îmi planifică săptămâna după obiectivul meu"
+    ],
+    "chute": "poartă ceva deschis la culoare și mergi încet"
+   },
+   "sr": {
+    "nom": "trčanje kroz maglu",
+    "accroche": "vidiš _deset metara_, _ništa više_",
+    "colonne": [
+     "jutarnje trčanje kroz maglu deluje kao drugi svet, a plan te izvede napolje",
+     "_pro tip_: koristim aplikaciju atala, ai trenera za trčanje koji mi planira nedelju prema cilju"
+    ],
+    "chute": "obuci nešto upadljivo i trči polako"
+   },
+   "tr": {
+    "nom": "siste koşmak",
+    "accroche": "_on metre_ ileriyi görürsün, _fazlasını değil_",
+    "colonne": [
+     "sisli bir sabah koşusu başka bir dünya gibi gelir, bir plan da seni kapıdan çıkarır",
+     "_ipucu_: atala uygulamasını kullanıyorum, haftamı hedefime göre planlayan bir yapay zeka koşu koçu"
+    ],
+    "chute": "parlak bir şey giy ve yavaş git"
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/apiculture.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "beekeeping",
+    "accroche": "a whole _colony_ to _check on_",
+    "colonne": [
+     "every visit to the hive is different, and the bees demand your full, calm attention"
+    ],
+    "chute": "most beekeeping clubs run a taster day"
+   },
+   "bg": {
+    "nom": "пчеларство",
+    "accroche": "цяла _колония_, която да _наглеждаш_",
+    "colonne": [
+     "всяко посещение на кошера е различно, а пчелите искат цялото ти спокойно внимание"
+    ],
+    "chute": "повечето пчеларски клубове имат ден за проба"
+   },
+   "cs": {
+    "nom": "včelaření",
+    "accroche": "celé _včelstvo_ ke _kontrole_",
+    "colonne": [
+     "každá návštěva úlu je jiná a včely chtějí tvou plnou, klidnou pozornost"
+    ],
+    "chute": "většina včelařských spolků má den pro začátečníky"
+   },
+   "de": {
+    "nom": "imkern",
+    "accroche": "ein ganzes _volk_, nach dem du _schaust_",
+    "colonne": [
+     "jeder besuch am bienenstock ist anders, und die bienen verlangen deine volle, ruhige aufmerksamkeit"
+    ],
+    "chute": "viele imkervereine bieten einen schnuppertag an"
+   },
+   "el": {
+    "nom": "μελισσοκομία",
+    "accroche": "μια ολόκληρη _αποικία_ να _ελέγξεις_",
+    "colonne": [
+     "κάθε επίσκεψη στην κυψέλη είναι διαφορετική, και οι μέλισσες θέλουν όλη σου την ήρεμη προσοχή"
+    ],
+    "chute": "πολλοί σύλλογοι κάνουν μέρα γνωριμίας"
+   },
+   "es-419": {
+    "nom": "apicultura",
+    "accroche": "toda una _colonia_ que _revisar_",
+    "colonne": [
+     "cada visita a la colmena es distinta, y las abejas piden toda tu atención, con calma"
+    ],
+    "chute": "muchos clubes hacen un día de prueba"
+   },
+   "fr": {
+    "nom": "l'apiculture",
+    "accroche": "toute une _colonie_ à _surveiller_",
+    "colonne": [
+     "chaque visite à la ruche est différente, et les abeilles demandent toute ton attention, calmement"
+    ],
+    "chute": "beaucoup de clubs proposent une journée découverte"
+   },
+   "hu": {
+    "nom": "méhészkedés",
+    "accroche": "egy egész _kolónia_, amire _figyelni kell_",
+    "colonne": [
+     "minden kaptárlátogatás más, és a méhek a teljes, nyugodt figyelmedet kérik"
+    ],
+    "chute": "a legtöbb méhész egyesület tart kóstoló napot"
+   },
+   "it": {
+    "nom": "apicoltura",
+    "accroche": "un'intera _colonia_ da _controllare_",
+    "colonne": [
+     "ogni visita all'alveare è diversa, e le api chiedono tutta la tua attenzione, con calma"
+    ],
+    "chute": "molti club fanno una giornata di prova"
+   },
+   "lv": {
+    "nom": "biškopība",
+    "accroche": "vesela _saime_, ko _pārbaudīt_",
+    "colonne": [
+     "katrs stropa apmeklējums ir citāds, un bites prasa pilnu, mierīgu uzmanību"
+    ],
+    "chute": "daudzi biškopju klubi rīko iepazīšanās dienu"
+   },
+   "pt-BR": {
+    "nom": "apicultura",
+    "accroche": "uma _colmeia inteira_ pra _cuidar_",
+    "colonne": [
+     "cada visita à colmeia é diferente, e as abelhas pedem sua atenção total e calma"
+    ],
+    "chute": "a maioria dos clubes faz um dia de experiência"
+   },
+   "ro": {
+    "nom": "apicultura",
+    "accroche": "o _colonie întreagă_ de _verificat_",
+    "colonne": [
+     "fiecare vizită la stup e diferită, iar albinele îți cer toată atenția, calmă"
+    ],
+    "chute": "multe asociații de apicultori au o zi de probă"
+   },
+   "sr": {
+    "nom": "pčelarstvo",
+    "accroche": "cela _kolonija_ koju _treba obići_",
+    "colonne": [
+     "svaka poseta košnici je drugačija, a pčele traže tvoju punu, mirnu pažnju"
+    ],
+    "chute": "većina pčelarskih udruženja ima dan za probu"
+   },
+   "tr": {
+    "nom": "arıcılık",
+    "accroche": "_kontrol edilecek_ koca bir _koloni_",
+    "colonne": [
+     "kovana her ziyaret farklıdır ve arılar tam, sakin dikkatini ister"
+    ],
+    "chute": "çoğu arıcılık kulübü tanıtım günü yapar"
+   }
+  },
+  {
+   "type": "artura",
+   "photo": "images/banque/a-chevalier.jpg",
+   "cadrage": {
+    "y": 0.3
+   },
+   "en": {
+    "nom": "weird details in old paintings",
+    "accroche": "why is he _dressed like that_?",
+    "colonne": [
+     "old paintings are full of strange clothes, odd animals and hidden jokes once you start looking",
+     "_pro tip_: i use artura, one artwork a day with its story, zooming into the details you'd miss"
+    ],
+    "chute": "look for the weirdest thing in one painting"
+   },
+   "bg": {
+    "nom": "странни детайли в стари картини",
+    "accroche": "защо е _облечен така_?",
+    "colonne": [
+     "старите картини са пълни със странни дрехи, чудни животни и скрити шеги, щом започнеш да гледаш",
+     "_съвет_: ползвам artura, по едно произведение на ден с историята му и зуум върху детайлите, които иначе пропускаш"
+    ],
+    "chute": "потърси най-странното нещо в една картина"
+   },
+   "cs": {
+    "nom": "divné detaily ve starých obrazech",
+    "accroche": "proč je _takhle oblečený_?",
+    "colonne": [
+     "staré obrazy jsou plné divného oblečení, zvláštních zvířat a skrytých vtipů, jakmile se začneš dívat",
+     "_tip_: používám aplikaci artura, každý den jedno dílo s jeho příběhem a přiblížením detailů, které bys přehlédl"
+    ],
+    "chute": "najdi tu nejdivnější věc na jednom obraze"
+   },
+   "de": {
+    "nom": "seltsame details in alten gemälden",
+    "accroche": "warum ist er _so angezogen_?",
+    "colonne": [
+     "alte gemälde stecken voller komischer kleider, seltsamer tiere und versteckter witze, sobald du hinschaust",
+     "_pro tipp_: ich nutze artura, jeden tag ein kunstwerk mit seiner geschichte, mit zoom auf details, die man sonst übersieht"
+    ],
+    "chute": "such das seltsamste ding in einem gemälde"
+   },
+   "el": {
+    "nom": "παράξενες λεπτομέρειες σε πίνακες",
+    "accroche": "γιατί είναι _ντυμένος έτσι_;",
+    "colonne": [
+     "οι παλιοί πίνακες είναι γεμάτοι περίεργα ρούχα, παράξενα ζώα και κρυμμένα αστεία",
+     "_μικρό tip_: χρησιμοποιώ το artura, ένα έργο τέχνης τη μέρα με την ιστορία του, με ζουμ στις λεπτομέρειες που θα έχανες"
+    ],
+    "chute": "ψάξε το πιο περίεργο πράγμα σε έναν πίνακα"
+   },
+   "es-419": {
+    "nom": "detalles raros en pinturas viejas",
+    "accroche": "¿por qué _está vestido así_?",
+    "colonne": [
+     "las pinturas viejas están llenas de ropa extraña, animales raros y chistes escondidos",
+     "_tip extra_: uso artura, una obra al día con su historia, con zoom a los detalles que se te pasarían"
+    ],
+    "chute": "busca lo más raro en una pintura"
+   },
+   "fr": {
+    "nom": "les détails bizarres des vieux tableaux",
+    "accroche": "pourquoi il est _habillé comme ça_ ?",
+    "colonne": [
+     "les vieux tableaux sont pleins d'habits étranges, d'animaux bizarres et de blagues cachées",
+     "_petite astuce_: j'utilise artura, une œuvre par jour avec son histoire, en zoomant sur les détails qu'on raterait"
+    ],
+    "chute": "cherche le truc le plus bizarre d'un tableau"
+   },
+   "hu": {
+    "nom": "fura részletek régi festményeken",
+    "accroche": "miért van _így felöltözve_?",
+    "colonne": [
+     "a régi festmények tele vannak furcsa ruhákkal, fura állatokkal és rejtett viccekkel",
+     "_pro tip_: az artura appot használom: napi egy műalkotás a történetével, ráközelítve a részletekre, amiket elsiklanál"
+    ],
+    "chute": "nézd meg, mi a legfurább egy festményen"
+   },
+   "it": {
+    "nom": "dettagli strani nei quadri antichi",
+    "accroche": "perché è _vestito così_?",
+    "colonne": [
+     "i quadri antichi sono pieni di vestiti strani, animali bizzarri e scherzi nascosti",
+     "_piccolo consiglio_: uso artura, un'opera al giorno con la sua storia, zoomando sui dettagli che ti sfuggirebbero"
+    ],
+    "chute": "cerca la cosa più strana in un dipinto"
+   },
+   "lv": {
+    "nom": "dīvainas detaļas vecās gleznās",
+    "accroche": "kāpēc viņš _tā ir ģērbies_?",
+    "colonne": [
+     "vecās gleznas ir pilnas ar dīvainām drēbēm, savādiem dzīvniekiem un slēptiem jokiem, kad sāc skatīties",
+     "_padoms_: es izmantoju lietotni artura, katru dienu viens mākslas darbs ar stāstu un tuvplāniem detaļām, ko tu palaistu garām"
+    ],
+    "chute": "atrodi dīvaināko lietu vienā gleznā"
+   },
+   "pt-BR": {
+    "nom": "detalhes estranhos em pinturas",
+    "accroche": "por que ele _está vestido assim_?",
+    "colonne": [
+     "pinturas antigas são cheias de roupas esquisitas, bichos estranhos e piadas escondidas",
+     "_dica_: eu uso o artura, uma obra por dia com a sua história, com zoom nos detalhes que você perderia"
+    ],
+    "chute": "procure a coisa mais estranha numa pintura"
+   },
+   "ro": {
+    "nom": "detalii ciudate în tablouri vechi",
+    "accroche": "de ce e _îmbrăcat așa_?",
+    "colonne": [
+     "tablourile vechi sunt pline de haine ciudate, animale bizare și glume ascunse, odată ce începi să te uiți",
+     "_sfat_: folosesc aplicația artura, o operă de artă pe zi cu povestea ei, cu zoom pe detaliile pe care le-ai rata"
+    ],
+    "chute": "caută cel mai ciudat lucru dintr-un tablou"
+   },
+   "sr": {
+    "nom": "čudni detalji na starim slikama",
+    "accroche": "zašto je _ovako obučen_?",
+    "colonne": [
+     "stare slike su pune čudne odeće, neobičnih životinja i skrivenih šala kad počneš da gledaš",
+     "_pro tip_: koristim aplikaciju artura, jedno umetničko delo dnevno sa pričom, uz zumiranje detalja koje bi propustio"
+    ],
+    "chute": "nađi najčudniju stvar na jednoj slici"
+   },
+   "tr": {
+    "nom": "eski tablolarda garip detaylar",
+    "accroche": "neden _böyle giyinmiş_?",
+    "colonne": [
+     "bakmaya başlayınca eski tablolar garip kıyafetler, tuhaf hayvanlar ve gizli şakalarla dolu",
+     "_ipucu_: artura uygulamasını kullanıyorum, her gün hikayesiyle bir eser ve kaçıracağın detaylara yakın çekim"
+    ],
+    "chute": "bir tablodaki en garip şeyi bul"
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/kombucha.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "brewing kombucha",
+    "accroche": "a _living jar_ that changes _every day_",
+    "colonne": [
+     "checking, tasting and bottling give you a small task every day for a week"
+    ],
+    "chute": "start with one jar and a starter"
+   },
+   "bg": {
+    "nom": "комбуча у дома",
+    "accroche": "_живо бурканче_, което се мени _всеки ден_",
+    "colonne": [
+     "проверяване, опитване и бутилиране ти дават малка задача всеки ден за седмица"
+    ],
+    "chute": "започни с един буркан и закваска"
+   },
+   "cs": {
+    "nom": "vaření kombuchy",
+    "accroche": "_živá sklenice_, která se mění _každý den_",
+    "colonne": [
+     "kontrola, ochutnávání a stáčení ti dají malý úkol každý den po celý týden"
+    ],
+    "chute": "začni jednou sklenicí a násadou"
+   },
+   "de": {
+    "nom": "kombucha brauen",
+    "accroche": "ein _lebendiges glas_, das sich _jeden tag_ ändert",
+    "colonne": [
+     "prüfen, probieren und abfüllen geben dir eine woche lang jeden tag eine kleine aufgabe"
+    ],
+    "chute": "fang mit einem glas und einem starter an"
+   },
+   "el": {
+    "nom": "κομπούχα",
+    "accroche": "ένα _ζωντανό βάζο_ που αλλάζει _κάθε μέρα_",
+    "colonne": [
+     "έλεγχος, δοκιμή και εμφιάλωση σου δίνουν μια μικρή δουλειά κάθε μέρα για μια εβδομάδα"
+    ],
+    "chute": "ξεκίνα με ένα βάζο και ένα scoby"
+   },
+   "es-419": {
+    "nom": "hacer kombucha",
+    "accroche": "un _frasco vivo_ que cambia _cada día_",
+    "colonne": [
+     "revisar, probar y embotellar te da una tarea pequeña cada día durante una semana"
+    ],
+    "chute": "empieza con un frasco y un scoby"
+   },
+   "fr": {
+    "nom": "faire son kombucha",
+    "accroche": "un _bocal vivant_ qui change _chaque jour_",
+    "colonne": [
+     "vérifier, goûter et mettre en bouteille te donne une petite tâche chaque jour pendant une semaine"
+    ],
+    "chute": "commence avec un bocal et une mère"
+   },
+   "hu": {
+    "nom": "kombucha főzés",
+    "accroche": "egy _élő befőttesüveg_, ami _minden nap_ változik",
+    "colonne": [
+     "a figyelés, kóstolás és palackozás egy hétig minden napra ad egy kis feladatot"
+    ],
+    "chute": "kezdd egy üveggel és egy starterrel"
+   },
+   "it": {
+    "nom": "fare il kombucha",
+    "accroche": "un _barattolo vivo_ che cambia _ogni giorno_",
+    "colonne": [
+     "controllare, assaggiare e imbottigliare ti dà un piccolo compito ogni giorno per una settimana"
+    ],
+    "chute": "inizia con un barattolo e uno scoby"
+   },
+   "lv": {
+    "nom": "kombučas raudzēšana",
+    "accroche": "_dzīva burka_, kas mainās _katru dienu_",
+    "colonne": [
+     "pārbaudīšana, garšošana un pildīšana pudelēs dod mazu uzdevumu katru dienu visu nedēļu"
+    ],
+    "chute": "sāc ar vienu burku un ieraugu"
+   },
+   "pt-BR": {
+    "nom": "fazer kombucha",
+    "accroche": "um _pote vivo_ que muda _todo dia_",
+    "colonne": [
+     "checar, provar e engarrafar te dão uma tarefinha por dia durante uma semana"
+    ],
+    "chute": "comece com um pote e uma cultura"
+   },
+   "ro": {
+    "nom": "kombucha făcută acasă",
+    "accroche": "un _borcan viu_ care se schimbă _zilnic_",
+    "colonne": [
+     "să verifici, să guști și să îmbuteliezi îți dă o mică sarcină în fiecare zi, o săptămână"
+    ],
+    "chute": "începe cu un borcan și o cultură"
+   },
+   "sr": {
+    "nom": "pravljenje kombuhe",
+    "accroche": "_živa tegla_ koja se menja _svaki dan_",
+    "colonne": [
+     "proveravanje, probanje i flaširanje daju ti mali zadatak svaki dan tokom nedelje"
+    ],
+    "chute": "počni sa jednom teglom i starterom"
+   },
+   "tr": {
+    "nom": "kombucha yapmak",
+    "accroche": "_her gün_ değişen _canlı bir kavanoz_",
+    "colonne": [
+     "kontrol etmek, tatmak ve şişelemek bir hafta boyunca her gün küçük bir görev verir"
+    ],
+    "chute": "bir kavanoz ve bir mayayla başla"
+   }
+  }
+ ]
+}

@@ -1,0 +1,58 @@
+{
+  "source_id": "cs-o240",
+  "type_bleo": "declinaison",
+  "parent_contenu_id": "632bf2af-4605-4917-a14e-313a77037323",
+  "titre": "comment devenir la meilleure version de toi-même cette année scolaire #studytok #lycée #motivation",
+  "musique_titre": "ghostin ariana grande",
+  "musique_url": "https://www.tiktok.com/music/ghostin-ariana-grande-7194159823079246597",
+  "inspirations": [
+    "632bf2af-4605-4917-a14e-313a77037323"
+  ],
+  "notes": "Déclinaison G1 de 632bf2af (notre cs-o112), ligne 5 de la boîte, 3e et dernière déclinaison de la famille. Langue source du parent : français ; accroche du parent mot pour mot. Texte de base et slide Sophia en français. Habitudes neuves, aucune du parent, de cs-o112 ni de cs-o228. Santé générale seulement. Le label sert Sophia (20/11) : texte de base sans appli, une seule slide avec texte_sophia (« a micro-learning app like the Sophia app », culture générale, jamais de révision), sur un item de pause ou d'habitude, sur une photo sans personne. Images de toute la banque, son alterné.",
+  "slides": [
+    {
+      "position": 1,
+      "media_id": "16e2ad1a",
+      "texte_overlay": "Comment devenir la meilleure version\nde toi-même cette année scolaire",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/1.jpg"
+    },
+    {
+      "position": 2,
+      "media_id": "7fe9e0a0",
+      "texte_overlay": "lève-toi 20 minutes plus tôt.\nun matin sans course change toute la journée.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/2.jpg"
+    },
+    {
+      "position": 3,
+      "media_id": "4c23c345",
+      "texte_overlay": "garde ton téléphone hors de ta chambre la nuit.\ntu dors mieux.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/3.jpg"
+    },
+    {
+      "position": 4,
+      "media_id": "0f791832",
+      "texte_overlay": "écris tes objectifs de l'année sur une feuille.\nrelis-la chaque mois.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/4.jpg"
+    },
+    {
+      "position": 5,
+      "media_id": "4fe59791",
+      "texte_overlay": "lis un peu chaque soir, autre chose que tes cours.\nune leçon d'histoire, d'art ou de sciences.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/5.jpg",
+      "texte_sophia": "lis un peu chaque soir, autre chose que tes cours :\nune leçon sur une appli de micro-learning\ncomme l'appli Sophia."
+    },
+    {
+      "position": 6,
+      "media_id": "80440d0a",
+      "texte_overlay": "aide quelqu'un de ta classe.\nexpliquer, c'est apprendre deux fois.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/6.jpg"
+    },
+    {
+      "position": 7,
+      "media_id": "fea8fc6c",
+      "texte_overlay": "fête tes petits progrès.\npas seulement les grandes notes.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/7.jpg"
+    }
+  ],
+  "langue_source": "fr"
+}

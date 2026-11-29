@@ -16,7 +16,7 @@ import {
 } from "./pertinence_apps.ts";
 import { SLUGS_APPLICATIONS } from "./catalogue_applications.ts";
 import { ID_SOPHIA, SLUG_SOPHIA } from "./multi_app.ts";
-import { lireParLots } from "./lots.ts";
+import { lireParLots, lireTout } from "./lots.ts";
 import { chargerPrompt } from "./supabase.ts";
 import { passagesPourTier, type Tier, tierImport } from "./tierlist.ts";
 import { sonderSchemaTiersApplication, TABLE_TIERS_APPLICATION } from "./tiers_application.ts";
@@ -71,6 +71,28 @@ export async function estContenuLivre(supabase: Supabase, contenuId: string): Pr
 }
 
 /**
+ * Les `id` de tous les contenus livrés, paginés sur `id` : ils ont passé 1000 le 28/11 (plafond PostgREST), et la
+ * lecture d'un bloc levait sur le garde-fou de complétude (un compte sans posts le 29/11). Tolérant comme les
+ * appelants : en cas d'erreur, liste vide (rien n'est retiré du pool, le garde-fou du deck reste en place).
+ */
+async function idsContenusLivres(supabase: Supabase): Promise<string[]> {
+  try {
+    const livres = await lireTout<{ id: string }>(
+      "Contenus livrés",
+      (curseur, taille) => {
+        let q = supabase.from("contenus").select("id").eq("livre", true);
+        if (curseur) q = q.gt("id", curseur.id);
+        return q.order("id", { ascending: true }).limit(taille);
+      },
+      { ancre: (c) => c.id },
+    );
+    return livres.map((c) => c.id);
+  } catch {
+    return [];
+  }
+}
+
+/**
  * Contenus livrés qu'on ne peut PAS servir dans `langue` (pas de deck complet
  * dans cette langue). L'assignation les retire du pool avant le tirage : sinon
  * un compte « de » les piocherait, échouerait au deck et perdrait l'essai (et un
@@ -78,9 +100,8 @@ export async function estContenuLivre(supabase: Supabase, contenuId: string): Pr
  * de lecture, rien n'est retiré et l'échec franc de `deckLivre` reste le garde-fou.
  */
 export async function contenusLivresHorsLangue(supabase: Supabase, langue: string): Promise<Set<string>> {
-  const { data: livres, error } = await supabase.from("contenus").select("id").eq("livre", true);
-  if (error || !livres?.length) return new Set();
-  const ids = (livres as { id: string }[]).map((c) => c.id);
+  const ids = await idsContenusLivres(supabase);
+  if (!ids.length) return new Set();
   // Par lots : plus de 400 contenus livrés le 16/11, un seul in() faisait échouer minuit.
   let decks: { contenu_id: string; slides: Partial<SlideLivree>[] | null }[];
   try {
@@ -210,9 +231,8 @@ export async function contenusLivresHorsApplication(
   langue: string,
   app: ApplicationDeck,
 ): Promise<Set<string>> {
-  const { data: livres, error } = await supabase.from("contenus").select("id").eq("livre", true);
-  if (error || !livres?.length) return new Set();
-  const ids = (livres as { id: string }[]).map((c) => c.id);
+  const ids = await idsContenusLivres(supabase);
+  if (!ids.length) return new Set();
   let decks: { contenu_id: string; statut: string; slides: Partial<SlideLivree>[] | null }[];
   try {
     decks = await lireParLots(ids, "decks d'application livrés", (lot) =>

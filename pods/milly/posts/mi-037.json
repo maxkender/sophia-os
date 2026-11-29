@@ -1,0 +1,772 @@
+{
+ "id": "mi-037",
+ "source": {
+  "url": "https://www.tiktok.com/@bdnf.milly/photo/7684514161577053471",
+  "vues": 310800,
+  "publie_le": "2026-09-24",
+  "accroche": "How to / Study / for 10+ / Hours"
+ },
+ "fond": "vert_mer",
+ "type_bleo": "full_test",
+ "musique": {
+  "titre": "original sound - glow 💯",
+  "url": "https://www.tiktok.com/music/original-sound-7605402756827941640"
+ },
+ "notes": "Full test (jauge du 29/11 : 1 full test sur 3). Famille « How to [verbe] … » de @bdnf.milly, format de « How to Study for 10+ Hours » (310,8 k vues), fond vert mer (texte noir). Slide Sophia (3) : une leçon chaque soir comme un entraînement, logo seul ; cta A. Faits vérifiés : les erreurs commises avec beaucoup d'assurance sont plus souvent corrigées après avoir vu la bonne réponse que les erreurs hésitantes, « effet d'hypercorrection » (Butterfield et Metcalfe, Journal of Experimental Psychology: Learning, Memory, and Cognition 2001) ; se tromper pendant l'apprentissage, puis recevoir la correction, aide souvent plus qu'apprendre sans jamais se tromper (Metcalfe, Annual Review of Psychology 2017) ; les personnes qui pensent que l'intelligence se développe ont une réponse cérébrale plus forte à leurs erreurs (positivité d'erreur, EEG) et font mieux juste après (Moser, Schroder, Heeter, Moran et Lee, Psychological Science 2011). 11 langues. Images : banque (cerveau-3d, irm-sagittale, neurones-reseau), sans texte.",
+ "titre": {
+  "en": "How to Learn from your Mistakes",
+  "fr": "Comment apprendre de tes erreurs",
+  "es": "Cómo aprender de tus errores",
+  "es-419": "Cómo aprender de tus errores",
+  "it": "Come imparare dai tuoi errori",
+  "tr": "Hatalarından nasıl öğrenirsin",
+  "pt-BR": "Como aprender com seus erros",
+  "sl": "Kako se učiti iz svojih napak",
+  "hr": "Kako učiti na svojim greškama",
+  "de": "Wie du aus Fehlern lernst",
+  "hu": "Hogyan tanulj a hibáidból"
+ },
+ "legendes": {
+  "en": "wrong answers are data #learning #mistakes #growthmindset #brain #studytips",
+  "fr": "une mauvaise réponse, c'est une info #apprendre #erreurs #étatdespritdecroissance #cerveau #méthodedetravail",
+  "es": "una respuesta mal es información #aprender #errores #mentalidaddecrecimiento #cerebro #técnicasdeestudio",
+  "es-419": "una respuesta equivocada es información #aprender #errores #mentalidaddecrecimiento #cerebro #tipsdeestudio",
+  "it": "una risposta sbagliata è un'informazione #imparare #errori #mentalitàdicrescita #cervello #metododistudio",
+  "tr": "yanlış cevap da bir bilgidir #öğrenme #hatalar #gelişimzihniyeti #beyin #dersçalışma",
+  "pt-BR": "resposta errada é informação #aprender #erros #mentalidadedecrescimento #cerebro #dicasdeestudo",
+  "sl": "napačen odgovor je podatek #učenje #napake #miselnostrasti #možgani #učnenavade",
+  "hr": "pogrešan odgovor je podatak #učenje #greške #razvojnimentalitet #mozak #tehnikeučenja",
+  "de": "falsche antworten sind daten #lernen #fehler #growthmindset #gehirn #lerntipps",
+  "hu": "a rossz válasz is információ #tanulás #hibák #fejlődésszemlélet #agy #tanulásimódszerek"
+ },
+ "slides": [
+  {
+   "type": "couverture",
+   "image": "images/cerveau-3d.jpg",
+   "en": {
+    "lignes": [
+     {
+      "t": "How to",
+      "taille": "petit"
+     },
+     {
+      "t": "Learn",
+      "taille": "grand"
+     },
+     {
+      "t": "from your",
+      "taille": "petit"
+     },
+     {
+      "t": "Mistakes",
+      "taille": "grand"
+     }
+    ],
+    "image_apres": 2
+   },
+   "fr": {
+    "lignes": [
+     {
+      "t": "Comment",
+      "taille": "petit"
+     },
+     {
+      "t": "Apprendre",
+      "taille": "grand"
+     },
+     {
+      "t": "de tes",
+      "taille": "petit"
+     },
+     {
+      "t": "Erreurs",
+      "taille": "grand"
+     }
+    ],
+    "image_apres": 2
+   },
+   "es": {
+    "lignes": [
+     {
+      "t": "Cómo",
+      "taille": "petit"
+     },
+     {
+      "t": "Aprender",
+      "taille": "grand"
+     },
+     {
+      "t": "de tus",
+      "taille": "petit"
+     },
+     {
+      "t": "Errores",
+      "taille": "grand"
+     }
+    ],
+    "image_apres": 2
+   },
+   "es-419": {
+    "lignes": [
+     {
+      "t": "Cómo",
+      "taille": "petit"
+     },
+     {
+      "t": "Aprender",
+      "taille": "grand"
+     },
+     {
+      "t": "de tus",
+      "taille": "petit"
+     },
+     {
+      "t": "Errores",
+      "taille": "grand"
+     }
+    ],
+    "image_apres": 2
+   },
+   "it": {
+    "lignes": [
+     {
+      "t": "Come",
+      "taille": "petit"
+     },
+     {
+      "t": "Imparare",
+      "taille": "grand"
+     },
+     {
+      "t": "dai tuoi",
+      "taille": "petit"
+     },
+     {
+      "t": "Errori",
+      "taille": "grand"
+     }
+    ],
+    "image_apres": 2
+   },
+   "tr": {
+    "lignes": [
+     {
+      "t": "Hatalarından",
+      "taille": "grand"
+     },
+     {
+      "t": "nasıl",
+      "taille": "petit"
+     },
+     {
+      "t": "Öğrenirsin",
+      "taille": "grand"
+     }
+    ],
+    "image_apres": 2
+   },
+   "pt-BR": {
+    "lignes": [
+     {
+      "t": "Como",
+      "taille": "petit"
+     },
+     {
+      "t": "Aprender",
+      "taille": "grand"
+     },
+     {
+      "t": "com seus",
+      "taille": "petit"
+     },
+     {
+      "t": "Erros",
+      "taille": "grand"
+     }
+    ],
+    "image_apres": 2
+   },
+   "sl": {
+    "lignes": [
+     {
+      "t": "Kako se",
+      "taille": "petit"
+     },
+     {
+      "t": "Učiti",
+      "taille": "grand"
+     },
+     {
+      "t": "iz svojih",
+      "taille": "petit"
+     },
+     {
+      "t": "Napak",
+      "taille": "grand"
+     }
+    ],
+    "image_apres": 2
+   },
+   "hr": {
+    "lignes": [
+     {
+      "t": "Kako",
+      "taille": "petit"
+     },
+     {
+      "t": "Učiti",
+      "taille": "grand"
+     },
+     {
+      "t": "na svojim",
+      "taille": "petit"
+     },
+     {
+      "t": "Greškama",
+      "taille": "grand"
+     }
+    ],
+    "image_apres": 2
+   },
+   "de": {
+    "lignes": [
+     {
+      "t": "Wie du aus",
+      "taille": "petit"
+     },
+     {
+      "t": "Fehlern",
+      "taille": "grand"
+     },
+     {
+      "t": "Lernst",
+      "taille": "grand"
+     }
+    ],
+    "image_apres": 2
+   },
+   "hu": {
+    "lignes": [
+     {
+      "t": "Hogyan",
+      "taille": "petit"
+     },
+     {
+      "t": "Tanulj",
+      "taille": "grand"
+     },
+     {
+      "t": "a Hibáidból",
+      "taille": "grand"
+     }
+    ],
+    "image_apres": 2
+   }
+  },
+  {
+   "type": "contenu",
+   "en": {
+    "titre": "Check The Answer Right Away",
+    "blocs": [
+     {
+      "p": "Being confidently wrong is useful. In memory experiments, errors people were sure about were more likely to be corrected after they saw the right answer than errors they had only guessed. Researchers call this the hypercorrection effect."
+     },
+     {
+      "image": "images/irm-sagittale.jpg"
+     },
+     {
+      "p": "The surprise of being wrong makes the correction stick. So never skip the feedback: after every quiz or exercise, look at what you got wrong while it still stings a little."
+     }
+    ]
+   },
+   "fr": {
+    "titre": "Regarde la réponse tout de suite",
+    "blocs": [
+     {
+      "p": "Se tromper avec assurance, c'est utile. Dans des expériences sur la mémoire, les erreurs dont les gens étaient sûrs étaient plus souvent corrigées après avoir vu la bonne réponse que celles qu'ils avaient juste devinées. Les chercheurs appellent ça l'effet d'hypercorrection."
+     },
+     {
+      "image": "images/irm-sagittale.jpg"
+     },
+     {
+      "p": "La surprise de s'être trompé fixe la correction. Alors ne saute jamais la correction : après chaque quiz ou exercice, regarde ce que tu as raté tant que ça pique encore un peu."
+     }
+    ]
+   },
+   "es": {
+    "titre": "Mira la respuesta enseguida",
+    "blocs": [
+     {
+      "p": "Equivocarse con seguridad es útil. En experimentos de memoria, los errores de los que la gente estaba segura se corregían más a menudo tras ver la respuesta correcta que los que solo habían adivinado. Los investigadores lo llaman efecto de hipercorrección."
+     },
+     {
+      "image": "images/irm-sagittale.jpg"
+     },
+     {
+      "p": "La sorpresa de haberte equivocado fija la corrección. Así que nunca te saltes la corrección: después de cada test o ejercicio, mira lo que fallaste mientras aún escuece un poco."
+     }
+    ]
+   },
+   "es-419": {
+    "titre": "Revisa la respuesta enseguida",
+    "blocs": [
+     {
+      "p": "Equivocarte con seguridad es útil. En experimentos de memoria, los errores de los que las personas estaban seguras se corregían más seguido después de ver la respuesta correcta que los que solo habían adivinado. Los investigadores lo llaman efecto de hipercorrección."
+     },
+     {
+      "image": "images/irm-sagittale.jpg"
+     },
+     {
+      "p": "La sorpresa de haberte equivocado fija la corrección. Así que nunca te saltes la revisión: después de cada examen o ejercicio, mira lo que fallaste mientras todavía te arde un poco."
+     }
+    ]
+   },
+   "it": {
+    "titre": "Guarda subito la risposta",
+    "blocs": [
+     {
+      "p": "Sbagliare con sicurezza è utile. In esperimenti sulla memoria, gli errori di cui le persone erano sicure venivano corretti più spesso, dopo aver visto la risposta giusta, rispetto a quelli solo tirati a indovinare. I ricercatori lo chiamano effetto di ipercorrezione."
+     },
+     {
+      "image": "images/irm-sagittale.jpg"
+     },
+     {
+      "p": "La sorpresa di aver sbagliato fissa la correzione. Quindi non saltare mai la correzione: dopo ogni quiz o esercizio, guarda cosa hai sbagliato finché brucia ancora un po'."
+     }
+    ]
+   },
+   "tr": {
+    "titre": "Cevaba hemen bak",
+    "blocs": [
+     {
+      "p": "Emin olarak yanılmak işe yarar. Hafıza deneylerinde insanların emin oldukları hatalar, doğru cevabı gördükten sonra, yalnızca tahmin ettikleri hatalardan daha sık düzeltildi. Araştırmacılar buna aşırı düzeltme etkisi diyor."
+     },
+     {
+      "image": "images/irm-sagittale.jpg"
+     },
+     {
+      "p": "Yanıldığını görmenin şaşkınlığı, düzeltmeyi kalıcı yapar. O yüzden geri bildirimi asla atlama: her testten ya da alıştırmadan sonra, hâlâ biraz canın yanarken neyi yanlış yaptığına bak."
+     }
+    ]
+   },
+   "pt-BR": {
+    "titre": "Confira a resposta na hora",
+    "blocs": [
+     {
+      "p": "Errar com confiança é útil. Em experimentos de memória, os erros de que as pessoas tinham certeza eram corrigidos com mais frequência depois de ver a resposta certa do que os que elas só tinham chutado. Os pesquisadores chamam isso de efeito de hipercorreção."
+     },
+     {
+      "image": "images/irm-sagittale.jpg"
+     },
+     {
+      "p": "A surpresa de ter errado fixa a correção. Então nunca pule o gabarito: depois de cada teste ou exercício, veja o que errou enquanto ainda incomoda um pouco."
+     }
+    ]
+   },
+   "sl": {
+    "titre": "Odgovor preveri takoj",
+    "blocs": [
+     {
+      "p": "Samozavestno se zmotiti je koristno. V poskusih s spominom so ljudje napake, v katere so bili prepričani, po ogledu pravilnega odgovora pogosteje popravili kot tiste, ki so jih le ugibali. Raziskovalci temu pravijo učinek hiperkorekcije."
+     },
+     {
+      "image": "images/irm-sagittale.jpg"
+     },
+     {
+      "p": "Presenečenje ob zmoti utrdi popravek. Zato povratne informacije nikoli ne preskoči: po vsakem kvizu ali vaji poglej, kaj si zgrešil, dokler še malo peče."
+     }
+    ]
+   },
+   "hr": {
+    "titre": "Odmah provjeri odgovor",
+    "blocs": [
+     {
+      "p": "Sigurno pogriješiti je korisno. U pokusima s pamćenjem greške u koje su ljudi bili sigurni češće su ispravljane nakon što bi vidjeli točan odgovor nego one koje su samo nagađali. Istraživači to zovu učinkom hiperkorekcije."
+     },
+     {
+      "image": "images/irm-sagittale.jpg"
+     },
+     {
+      "p": "Iznenađenje zbog greške učvršćuje ispravak. Zato nikad ne preskači povratnu informaciju: nakon svakog kviza ili vježbe pogledaj što si pogriješio dok još malo peče."
+     }
+    ]
+   },
+   "de": {
+    "titre": "Schau sofort auf die Lösung",
+    "blocs": [
+     {
+      "p": "Sich selbstsicher zu irren ist nützlich. In Gedächtnisexperimenten wurden Fehler, bei denen sich Menschen sicher waren, nach dem Sehen der richtigen Antwort häufiger korrigiert als bloß geratene. Forschende nennen das den Hyperkorrektur-Effekt."
+     },
+     {
+      "image": "images/irm-sagittale.jpg"
+     },
+     {
+      "p": "Die Überraschung über den Fehler lässt die Korrektur haften. Überspring also nie die Rückmeldung: Schau nach jedem Quiz oder jeder Übung, was falsch war, solange es noch ein bisschen piekst."
+     }
+    ]
+   },
+   "hu": {
+    "titre": "Nézd meg azonnal a választ",
+    "blocs": [
+     {
+      "p": "Magabiztosan tévedni hasznos. Emlékezeti kísérletekben azokat a hibákat, amelyekben az emberek biztosak voltak, a helyes válasz láttán gyakrabban javították ki, mint a csak tippelteket. A kutatók ezt hiperkorrekciós hatásnak nevezik."
+     },
+     {
+      "image": "images/irm-sagittale.jpg"
+     },
+     {
+      "p": "A tévedés meglepetése rögzíti a javítást. Ezért soha ne hagyd ki a visszajelzést: minden kvíz vagy feladat után nézd meg, mit rontottál el, amíg még egy kicsit fáj."
+     }
+    ]
+   }
+  },
+  {
+   "type": "contenu",
+   "sophia": true,
+   "en": {
+    "titre": "Make Mistakes On Purpose",
+    "blocs": [
+     {
+      "p": "A review of decades of research concluded that making errors while learning, then being corrected, often leads to better learning than trying never to make a mistake at all."
+     },
+     {
+      "p": "So test yourself before you feel ready. Every evening, like a training session: one short lesson, then answer the questions and see what you got wrong."
+     },
+     {
+      "image": "sophia"
+     },
+     {
+      "p": "I use Sophia for this: one short lesson before bed, every night, like a training session for the mind."
+     }
+    ]
+   },
+   "fr": {
+    "titre": "Trompe-toi exprès",
+    "blocs": [
+     {
+      "p": "Une revue de décennies de recherche conclut que se tromper en apprenant, puis être corrigé, mène souvent à un meilleur apprentissage qu'essayer de ne jamais faire d'erreur."
+     },
+     {
+      "p": "Alors teste-toi avant de te sentir prêt. Chaque soir, comme une séance d'entraînement : une courte leçon, puis réponds aux questions et regarde ce que tu as raté."
+     },
+     {
+      "image": "sophia"
+     },
+     {
+      "p": "J'utilise Sophia pour ça : une courte leçon avant de dormir, chaque soir, comme une séance d'entraînement pour l'esprit."
+     }
+    ]
+   },
+   "es": {
+    "titre": "Equivócate a propósito",
+    "blocs": [
+     {
+      "p": "Una revisión de décadas de investigación concluyó que equivocarse mientras aprendes, y luego ser corregido, suele llevar a aprender mejor que intentar no cometer nunca un error."
+     },
+     {
+      "p": "Así que ponte a prueba antes de sentirte preparado. Cada noche, como una sesión de entrenamiento: una lección corta, luego responde a las preguntas y mira qué fallaste."
+     },
+     {
+      "image": "sophia"
+     },
+     {
+      "p": "Uso Sophia para esto: una lección corta antes de dormir, cada noche, como una sesión de entrenamiento para la mente."
+     }
+    ]
+   },
+   "es-419": {
+    "titre": "Equivócate a propósito",
+    "blocs": [
+     {
+      "p": "Una revisión de décadas de investigación concluyó que equivocarte mientras aprendes, y luego recibir la corrección, muchas veces lleva a aprender mejor que intentar nunca cometer un error."
+     },
+     {
+      "p": "Así que ponte a prueba antes de sentirte listo. Cada noche, como una sesión de entrenamiento: una lección corta, luego responde las preguntas y mira qué fallaste."
+     },
+     {
+      "image": "sophia"
+     },
+     {
+      "p": "Yo uso Sophia para esto: una lección corta antes de dormir, todas las noches, como una sesión de entrenamiento para la mente."
+     }
+    ]
+   },
+   "it": {
+    "titre": "Sbaglia apposta",
+    "blocs": [
+     {
+      "p": "Una rassegna di decenni di ricerca ha concluso che sbagliare mentre si impara, e poi essere corretti, porta spesso a imparare meglio che cercare di non sbagliare mai."
+     },
+     {
+      "p": "Quindi mettiti alla prova prima di sentirti pronto. Ogni sera, come un allenamento: una breve lezione, poi rispondi alle domande e guarda cosa hai sbagliato."
+     },
+     {
+      "image": "sophia"
+     },
+     {
+      "p": "Io uso Sophia per questo: una breve lezione prima di dormire, ogni sera, come un allenamento per la mente."
+     }
+    ]
+   },
+   "tr": {
+    "titre": "Bilerek hata yap",
+    "blocs": [
+     {
+      "p": "Onlarca yıllık araştırmayı inceleyen bir derleme, öğrenirken hata yapıp ardından düzeltilmenin, hiç hata yapmamaya çalışmaktan çoğu zaman daha iyi öğrenmeye yol açtığı sonucuna vardı."
+     },
+     {
+      "p": "O yüzden kendini hazır hissetmeden önce test et. Her akşam bir antrenman gibi: kısa bir ders, sonra soruları cevapla ve neyi yanlış yaptığına bak."
+     },
+     {
+      "image": "sophia"
+     },
+     {
+      "p": "Bunun için Sophia kullanıyorum: her gece yatmadan önce kısa bir ders, zihin için bir antrenman gibi."
+     }
+    ]
+   },
+   "pt-BR": {
+    "titre": "Erre de propósito",
+    "blocs": [
+     {
+      "p": "Uma revisão de décadas de pesquisa concluiu que errar enquanto aprende, e depois ser corrigido, muitas vezes leva a aprender melhor do que tentar nunca errar."
+     },
+     {
+      "p": "Então se teste antes de se sentir pronto. Toda noite, como um treino: uma lição curta, depois responda às perguntas e veja o que errou."
+     },
+     {
+      "image": "sophia"
+     },
+     {
+      "p": "Eu uso a Sophia para isso: uma lição curta antes de dormir, toda noite, como um treino para a mente."
+     }
+    ]
+   },
+   "sl": {
+    "titre": "Zmoti se namenoma",
+    "blocs": [
+     {
+      "p": "Pregled desetletij raziskav je sklenil, da napake med učenjem, ki jim sledi popravek, pogosto vodijo do boljšega učenja kot poskus, da se nikoli ne zmotiš."
+     },
+     {
+      "p": "Zato se preizkusi, preden se počutiš pripravljenega. Vsak večer, kot trening: kratka lekcija, nato odgovori na vprašanja in poglej, kaj si zgrešil."
+     },
+     {
+      "image": "sophia"
+     },
+     {
+      "p": "Za to uporabljam Sophio: kratka lekcija pred spanjem, vsak večer, kot trening za um."
+     }
+    ]
+   },
+   "hr": {
+    "titre": "Griješi namjerno",
+    "blocs": [
+     {
+      "p": "Pregled desetljeća istraživanja zaključio je da griješiti tijekom učenja, a zatim dobiti ispravak, često vodi boljem učenju nego pokušaj da nikad ne pogriješiš."
+     },
+     {
+      "p": "Zato se testiraj prije nego se osjećaš spremnim. Svake večeri, kao trening: kratka lekcija, zatim odgovori na pitanja i pogledaj što si pogriješio."
+     },
+     {
+      "image": "sophia"
+     },
+     {
+      "p": "Za to koristim Sophiju: kratka lekcija prije spavanja, svake večeri, kao trening za um."
+     }
+    ]
+   },
+   "de": {
+    "titre": "Mach absichtlich Fehler",
+    "blocs": [
+     {
+      "p": "Eine Übersicht über Jahrzehnte Forschung kam zu dem Schluss: Beim Lernen Fehler zu machen und dann korrigiert zu werden, führt oft zu besserem Lernen als der Versuch, nie einen Fehler zu machen."
+     },
+     {
+      "p": "Also prüf dich, bevor du dich bereit fühlst. Jeden Abend, wie eine Trainingseinheit: eine kurze Lektion, dann die Fragen beantworten und schauen, was falsch war."
+     },
+     {
+      "image": "sophia"
+     },
+     {
+      "p": "Ich nutze Sophia dafür: eine kurze Lektion vor dem Schlafen, jeden Abend, wie ein Training für den Kopf."
+     }
+    ]
+   },
+   "hu": {
+    "titre": "Hibázz szándékosan",
+    "blocs": [
+     {
+      "p": "Évtizedek kutatásainak áttekintése szerint ha tanulás közben hibázunk, majd kijavítanak, az gyakran jobb tanuláshoz vezet, mint ha soha nem próbálnánk hibázni."
+     },
+     {
+      "p": "Ezért teszteld magad, mielőtt késznek éreznéd magad. Minden este, mint egy edzés: egy rövid lecke, aztán válaszolj a kérdésekre, és nézd meg, mit rontottál el."
+     },
+     {
+      "image": "sophia"
+     },
+     {
+      "p": "Én erre a Sophiát használom: egy rövid lecke lefekvés előtt, minden este, mint egy edzés az elmének."
+     }
+    ]
+   }
+  },
+  {
+   "type": "contenu",
+   "en": {
+    "titre": "Look At Your Errors, Not Away",
+    "blocs": [
+     {
+      "p": "In one EEG study, people who believed intelligence can grow showed a stronger brain response to their own mistakes, a sign they were paying attention to them, and they did better on the next trials."
+     },
+     {
+      "image": "images/neurones-reseau.jpg"
+     },
+     {
+      "p": "When you get something wrong, ask what exactly went wrong and what you will do differently next time. Then try again the same day."
+     }
+    ]
+   },
+   "fr": {
+    "titre": "Regarde tes erreurs en face",
+    "blocs": [
+     {
+      "p": "Dans une étude en EEG, les personnes convaincues que l'intelligence peut se développer montraient une réponse cérébrale plus forte à leurs propres erreurs, signe qu'elles y prêtaient attention, et elles réussissaient mieux les essais suivants."
+     },
+     {
+      "image": "images/neurones-reseau.jpg"
+     },
+     {
+      "p": "Quand tu te trompes, demande-toi ce qui a coincé exactement et ce que tu feras autrement la prochaine fois. Puis réessaie le jour même."
+     }
+    ]
+   },
+   "es": {
+    "titre": "Mira tus errores de frente",
+    "blocs": [
+     {
+      "p": "En un estudio con EEG, las personas que creían que la inteligencia puede crecer mostraban una respuesta cerebral más fuerte ante sus propios errores, señal de que les prestaban atención, y rendían mejor en los intentos siguientes."
+     },
+     {
+      "image": "images/neurones-reseau.jpg"
+     },
+     {
+      "p": "Cuando falles, pregúntate qué falló exactamente y qué harás distinto la próxima vez. Luego vuelve a intentarlo ese mismo día."
+     }
+    ]
+   },
+   "es-419": {
+    "titre": "Mira tus errores de frente",
+    "blocs": [
+     {
+      "p": "En un estudio con EEG, las personas que creían que la inteligencia puede crecer mostraban una respuesta cerebral más fuerte ante sus propios errores, señal de que les ponían atención, y les iba mejor en los intentos siguientes."
+     },
+     {
+      "image": "images/neurones-reseau.jpg"
+     },
+     {
+      "p": "Cuando falles, pregúntate qué falló exactamente y qué harás diferente la próxima vez. Luego vuelve a intentarlo ese mismo día."
+     }
+    ]
+   },
+   "it": {
+    "titre": "Guarda i tuoi errori in faccia",
+    "blocs": [
+     {
+      "p": "In uno studio con EEG, le persone convinte che l'intelligenza possa crescere mostravano una risposta cerebrale più forte ai propri errori, segno che ci prestavano attenzione, e andavano meglio nelle prove successive."
+     },
+     {
+      "image": "images/neurones-reseau.jpg"
+     },
+     {
+      "p": "Quando sbagli, chiediti cosa è andato storto esattamente e cosa farai di diverso la prossima volta. Poi riprova il giorno stesso."
+     }
+    ]
+   },
+   "tr": {
+    "titre": "Hatalarından kaçma, onlara bak",
+    "blocs": [
+     {
+      "p": "Bir EEG çalışmasında zekânın gelişebileceğine inanan kişiler, kendi hatalarına karşı daha güçlü bir beyin tepkisi gösterdi; bu, onlara dikkat ettiklerinin bir işaretiydi ve sonraki denemelerde daha iyi sonuç aldılar."
+     },
+     {
+      "image": "images/neurones-reseau.jpg"
+     },
+     {
+      "p": "Bir şeyi yanlış yaptığında, tam olarak neyin ters gittiğini ve bir dahaki sefere neyi farklı yapacağını kendine sor. Sonra aynı gün yeniden dene."
+     }
+    ]
+   },
+   "pt-BR": {
+    "titre": "Olhe para seus erros de frente",
+    "blocs": [
+     {
+      "p": "Num estudo com EEG, pessoas que acreditavam que a inteligência pode crescer mostraram uma resposta cerebral mais forte aos próprios erros, sinal de que prestavam atenção neles, e foram melhor nas tentativas seguintes."
+     },
+     {
+      "image": "images/neurones-reseau.jpg"
+     },
+     {
+      "p": "Quando errar, pergunte o que exatamente deu errado e o que vai fazer diferente da próxima vez. Depois tente de novo no mesmo dia."
+     }
+    ]
+   },
+   "sl": {
+    "titre": "Glej svoje napake, ne stran",
+    "blocs": [
+     {
+      "p": "V raziskavi z EEG so ljudje, prepričani, da se inteligenca lahko razvija, pokazali močnejši možganski odziv na lastne napake, znak, da so jim posvečali pozornost, in so bili pri naslednjih poskusih uspešnejši."
+     },
+     {
+      "image": "images/neurones-reseau.jpg"
+     },
+     {
+      "p": "Ko se zmotiš, se vprašaj, kaj točno je šlo narobe in kaj boš naslednjič naredil drugače. Nato poskusi znova še isti dan."
+     }
+    ]
+   },
+   "hr": {
+    "titre": "Gledaj svoje greške, ne u stranu",
+    "blocs": [
+     {
+      "p": "U jednom EEG istraživanju ljudi koji su vjerovali da inteligencija može rasti pokazali su jači moždani odgovor na vlastite greške, znak da su na njih obraćali pažnju, i bili su uspješniji u sljedećim pokušajima."
+     },
+     {
+      "image": "images/neurones-reseau.jpg"
+     },
+     {
+      "p": "Kad pogriješiš, pitaj se što je točno pošlo po zlu i što ćeš sljedeći put napraviti drukčije. Zatim pokušaj ponovno isti dan."
+     }
+    ]
+   },
+   "de": {
+    "titre": "Schau Fehler an, nicht weg",
+    "blocs": [
+     {
+      "p": "In einer EEG-Studie zeigten Menschen, die glaubten, dass Intelligenz wachsen kann, eine stärkere Hirnreaktion auf ihre eigenen Fehler, ein Zeichen, dass sie ihnen Aufmerksamkeit schenkten, und schnitten in den nächsten Durchgängen besser ab."
+     },
+     {
+      "image": "images/neurones-reseau.jpg"
+     },
+     {
+      "p": "Wenn dir etwas misslingt, frag dich, was genau schiefging und was du nächstes Mal anders machst. Dann versuch es am selben Tag noch einmal."
+     }
+    ]
+   },
+   "hu": {
+    "titre": "Nézz a hibáidra, ne el róluk",
+    "blocs": [
+     {
+      "p": "Egy EEG-vizsgálatban azok, akik hitték, hogy az intelligencia fejleszthető, erősebb agyi választ mutattak a saját hibáikra, ami azt jelzi, hogy figyeltek rájuk, és a következő próbálkozásokban jobban teljesítettek."
+     },
+     {
+      "image": "images/neurones-reseau.jpg"
+     },
+     {
+      "p": "Ha elrontasz valamit, kérdezd meg magadtól, pontosan mi csúszott félre, és mit csinálsz legközelebb másképp. Aztán próbáld újra még aznap."
+     }
+    ]
+   }
+  }
+ ]
+}

@@ -7,6 +7,7 @@ import { assert, assertAlmostEquals, assertEquals } from "jsr:@std/assert@1";
 import {
   CAPACITE_MIN,
   capacite,
+  capaciteLangue,
   choisirLabel,
   classerLabels,
   cleFermeture,
@@ -18,6 +19,7 @@ import {
   estSuspendu,
   facteurPerformance,
   joursApresCompte,
+  joursReserve,
   labelsFermesConnus,
   lireReglagesChoixLabel,
   normaliserStatLabel,
@@ -26,6 +28,7 @@ import {
   placeLibrePod,
   poidsLabel,
   REGLAGES_CHOIX_LABEL_DEFAUT,
+  scoreEquilibre,
   type ReglagesChoixLabel,
   type StatLabelCreation,
   testPodPlein,
@@ -494,6 +497,7 @@ Deno.test("rien à choisir : null ; doublons ignorés ; lignes RPC normalisées"
       livre_langue: true,
       niveau_pod: null,
       contenus_valides: null,
+      stock_langue: null,
       langue_ouverte: false,
       palier_podz: null,
       cible_langue: null,
@@ -744,4 +748,57 @@ Deno.test("palier : normaliserStatLabel lit le palier et la cible", () => {
   assertEquals(s.cible_langue, 1);
   const sans = normaliserStatLabel({ label_id: "x" });
   assertEquals(sans.palier_podz, null);
+});
+
+// ── Équilibre par langue (0877) ───────────────────────────────────────────
+
+const EQUILIBRE = reglages({ decroissanceLangue: 0.5, perfMin: 0.5, perfMax: 2, reserveCibleJours: 30 });
+
+Deno.test("équilibre par langue : sans le réglage (1), aucun score et la réserve de flotte", () => {
+  const classes = classerLabels([stat({ label_id: "a", stock_langue: 1 }), stat({ label_id: "b" })], R, { applicationId: APP });
+  assert(classes.every((c) => c.score === null));
+  assert(classes.every((c) => !c.aSec && !c.suspendu));
+  assertEquals(lireReglagesChoixLabel({ decroissance_langue: 0.5 }).decroissanceLangue, 0.5);
+  assertEquals(lireReglagesChoixLabel({ decroissance_langue: 3 }).decroissanceLangue, 1);
+  assertEquals(lireReglagesChoixLabel(null).decroissanceLangue, 1);
+  assertEquals(normaliserStatLabel({ label_id: "a", stock_langue: "173" }).stock_langue, 173);
+  assertEquals(normaliserStatLabel({ label_id: "a" }).stock_langue, null);
+});
+
+Deno.test("équilibre par langue : chaque compte de la langue divise le score, la performance ne vaut qu'un compte", () => {
+  const fort = { label_id: "fort", passages: 500, perf_label: 20, stock_langue: 5000 };
+  const moyen = { label_id: "moyen", passages: 500, perf_label: 1, stock_langue: 5000 };
+  assertEquals(choisirLabel([stat(fort), stat(moyen)], EQUILIBRE, { applicationId: APP }), "fort");
+  assertEquals(
+    choisirLabel([stat({ ...fort, comptes_langue: 3 }), stat({ ...moyen, comptes_langue: 1 })], EQUILIBRE, { applicationId: APP }),
+    "moyen",
+  );
+  // Sur 40 comptes, le label à ×20 mesuré n'a pas plus de deux comptes d'avance.
+  const comptes: Record<string, number> = { a: 0, b: 0, c: 0, fort: 0 };
+  for (let i = 0; i < 40; i += 1) {
+    const stats = Object.entries(comptes).map(([id, n]) =>
+      stat({ label_id: id, passages: 500, perf_label: id === "fort" ? 20 : 1, comptes_langue: n, comptes_pays: n, stock_langue: 5000 })
+    );
+    comptes[choisirLabel(stats, EQUILIBRE, { applicationId: APP })!] += 1;
+  }
+  assert(comptes.fort <= comptes.a + 2, JSON.stringify(comptes));
+  assert(Math.max(comptes.a, comptes.b, comptes.c) - Math.min(comptes.a, comptes.b, comptes.c) <= 1, JSON.stringify(comptes));
+});
+
+Deno.test("équilibre par langue : le stock est celui de la langue, pour la capacité, « à sec » et la réserve basse", () => {
+  const gros = stat({ label_id: "gros", stock_langue: 1745, comptes_langue: 2, passages_restants: 1, demande_jour: 50 });
+  const petit = stat({ label_id: "petit", stock_langue: 173, comptes_langue: 2 });
+  const classes = classerLabels([petit, gros], EQUILIBRE, { applicationId: APP });
+  assertEquals(classes[0].label_id, "gros");
+  assert(!classes[0].aSec && !classes[0].suspendu);
+  assertAlmostEquals(joursReserve(gros, EQUILIBRE), 1745 / 6);
+  assertAlmostEquals(capaciteLangue(petit, EQUILIBRE), 173 / 6 / 30);
+  assert(estASec(stat({ label_id: "vide", stock_langue: 1 }), EQUILIBRE));
+  assert(estSuspendu(stat({ label_id: "bas", stock_langue: 12, comptes_langue: 1 }), EQUILIBRE));
+  // Sans chiffre pour la langue : la réserve de flotte.
+  const sans = stat({ label_id: "sans", passages_restants: 24, demande_jour: 10 });
+  assertEquals(joursReserve(sans, EQUILIBRE), joursApresCompte(sans, EQUILIBRE));
+  // Un label 100 % pod n'est pas jugé sur le stock de la langue.
+  assertEquals(capaciteLangue(stat({ label_id: "pod", pod_seul: true, stock_langue: 0 }), EQUILIBRE), 1);
+  assertAlmostEquals(scoreEquilibre(stat({ label_id: "x", stock_langue: 5000, comptes_langue: 3 }), EQUILIBRE), 0.125);
 });

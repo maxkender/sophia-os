@@ -86,6 +86,36 @@ function nombreOuNull(v: number | string | null | undefined): number | null {
 /** Taille d'une page de `simulation_repartition` (le max-rows par défaut de l'API). */
 const PAGE_SIMULATION = 1000;
 
+const cleStock = (labelId: string, langue: string | null | undefined) =>
+  `${labelId}|${String(langue ?? "").toLowerCase()}`;
+
+/**
+ * Le stock de chaque label dans chaque langue (0877, `stock_langue_labels`) :
+ * ses contenus valides jamais postés dans cette langue, ce que lit l'équilibre
+ * par langue du moteur (`joursReserve`). Ne lève jamais : sans la fonction
+ * (migration pas encore passée) ou en cas de panne, aucun chiffre, et le
+ * classement garde la réserve de flotte, comme le moteur.
+ */
+async function lireStocksLangue(applicationId: string, labels: string[]): Promise<Map<string, number>> {
+  const out = new Map<string, number>();
+  if (labels.length === 0) return out;
+  try {
+    const { data, error } = await supabase.rpc("stock_langue_labels", {
+      p_labels: labels,
+      p_application: applicationId,
+      p_langue: null,
+    });
+    if (error) return out;
+    for (const l of (data ?? []) as Array<{ label_id: string; langue: string; stock: number | string | null }>) {
+      const n = l.stock === null || l.stock === undefined ? NaN : Number(l.stock);
+      if (Number.isFinite(n)) out.set(cleStock(l.label_id, l.langue), n);
+    }
+  } catch {
+    // Pas de chiffre : réserve de flotte.
+  }
+  return out;
+}
+
 /**
  * Les marchés d'une application, triés du plus peuplé au moins peuplé.
  *
@@ -114,6 +144,8 @@ export async function lireMarchesRepartition(
     if (page.length < PAGE_SIMULATION) break;
   }
 
+  const stocks = await lireStocksLangue(applicationId, [...new Set(lignes.map((l) => l.label_id))]);
+
   const parMarche = new Map<string, MarcheRepartition>();
   for (const l of lignes) {
     const pays = l.pays ?? null;
@@ -141,6 +173,10 @@ export async function lireMarchesRepartition(
       pod_seul: l.pod_seul === true,
       livre_langue: l.livre_langue !== false,
       niveau_pod: nombreOuNull(l.niveau_pod),
+      // 0877 : le stock du label dans la langue du marché ; absent = réserve de flotte.
+      ...(stocks.has(cleStock(l.label_id, l.langue))
+        ? { stock_langue: stocks.get(cleStock(l.label_id, l.langue)) }
+        : {}),
       // Absent avant 0352 : on retombe sur le total, l'affichage d'avant.
       comptes_app: l.comptes_app === undefined || l.comptes_app === null ? nombre(l.comptes_total) : nombre(l.comptes_app),
     });

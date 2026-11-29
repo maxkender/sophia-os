@@ -1,0 +1,138 @@
+{
+ "id": "dr-075",
+ "format": "liste",
+ "titre": {
+  "en": "5 rare skills that make people want to talk to you",
+  "tr": "insanların seninle konuşmak isteyeceği 5 nadir beceri",
+  "it": "5 abilità rare che fanno venire voglia di parlarti"
+ },
+ "legendes": {
+  "en": "#niche #skills #selfimprovement #lockedin",
+  "tr": "#beceri #kişiselgelişim #bilgi #niş",
+  "it": "#skill #crescitapersonale #curiosità #nicchia"
+ },
+ "musique": {
+  "titre": "original sound - mel - mel",
+  "url": "https://www.tiktok.com/music/original-sound-7430692417982057249"
+ },
+ "notes": "Déclinaison G2 de dr-054 (meilleurs passages tr 3,5 k, it 3 k) : accroche reformulée (« make people want to talk to you »), autres compétences. Faits : les « pointeurs » de la Grande Ourse vers la Polaire (≈5 fois leur écart) ; dendrochronologie ; cumulonimbus à enclume, cirrus avant un front ; salarium et sel (étymologie sûre, la paie en sel discutée). Images Seedream. En, tr, it ; une couverture par langue.",
+ "slides": [
+  {
+   "type": "couverture",
+   "en": {
+    "titre": "5 rare skills that make people want to talk to you",
+    "image": "images/cerveau-41.jpg",
+    "legende": "(all free)"
+   },
+   "tr": {
+    "titre": "insanların seninle konuşmak isteyeceği 5 nadir beceri",
+    "image": "images/cerveau-43.jpg",
+    "legende": "(hepsi ücretsiz)"
+   },
+   "it": {
+    "titre": "5 abilità rare che fanno venire voglia di parlarti",
+    "image": "images/cerveau-44.jpg",
+    "legende": "(tutte gratis)"
+   }
+  },
+  {
+   "type": "item",
+   "en": {
+    "titre": "Finding the north star",
+    "texte": "follow the two stars at the end of the big dipper's bowl about five times their distance and you land on polaris. it barely moves all night",
+    "image": "images/ciel-etoiles.jpg"
+   },
+   "tr": {
+    "titre": "Kutup yıldızını bulmak",
+    "texte": "büyükayı'nın kepçesinin ucundaki iki yıldızı, aralarındaki mesafenin yaklaşık beş katı kadar takip et, kutup yıldızına varırsın. bütün gece neredeyse hiç kımıldamaz",
+    "image": "images/ciel-etoiles.jpg"
+   },
+   "it": {
+    "titre": "Trovare la stella polare",
+    "texte": "segui le due stelle in fondo al carro dell'orsa maggiore per circa cinque volte la loro distanza e arrivi alla polare. resta quasi ferma tutta la notte",
+    "image": "images/ciel-etoiles.jpg"
+   }
+  },
+  {
+   "type": "item",
+   "en": {
+    "titre": "Reading tree rings",
+    "texte": "each ring is about one year of growth. wide rings mean good years, narrow ones mean drought or cold. some trees hold thousands of years",
+    "image": "images/souche.jpg"
+   },
+   "tr": {
+    "titre": "Ağaç halkalarını okumak",
+    "texte": "her halka yaklaşık bir yıllık büyüme. geniş halkalar iyi yılları, dar halkalar kuraklığı ya da soğuğu gösterir. bazı ağaçlar binlerce yılı saklar",
+    "image": "images/souche.jpg"
+   },
+   "it": {
+    "titre": "Leggere gli anelli degli alberi",
+    "texte": "ogni anello è circa un anno di crescita. anelli larghi vogliono dire anni buoni, stretti siccità o freddo. alcuni alberi custodiscono migliaia di anni",
+    "image": "images/souche.jpg"
+   }
+  },
+  {
+   "type": "item",
+   "app": "sophia",
+   "en": {
+    "titre": "One lesson a day on Sophia",
+    "texte": "what i open instead of scrolling: one lesson, one quiz, done. always something new to bring up at dinner",
+    "telephone": "accueil"
+   },
+   "tr": {
+    "titre": "Sophia'da günde bir ders",
+    "texte": "ekranı kaydırmak yerine açtığım şey: bir ders, bir quiz, bitti. yemekte anlatacak hep yeni bir şey",
+    "telephone": "accueil"
+   },
+   "it": {
+    "titre": "Una lezione al giorno su Sophia",
+    "texte": "quello che apro invece di scrollare: una lezione, un quiz, fine. sempre qualcosa di nuovo da raccontare a cena",
+    "telephone": "accueil"
+   }
+  },
+  {
+   "type": "item",
+   "en": {
+    "titre": "Reading clouds",
+    "texte": "a tall cloud with a flat, anvil-shaped top is a cumulonimbus: storm coming. thin, wispy cirrus high up often show up a day or so before rain",
+    "image": "images/nuages.jpg"
+   },
+   "tr": {
+    "titre": "Bulutları okumak",
+    "texte": "tepesi örs gibi düz, uzun bir bulut kümülonimbüstür: fırtına geliyor. yüksekteki ince, tüy gibi sirüsler çoğu zaman yağmurdan bir gün kadar önce görünür",
+    "image": "images/nuages.jpg"
+   },
+   "it": {
+    "titre": "Leggere le nuvole",
+    "texte": "una nuvola altissima con la cima piatta a forma di incudine è un cumulonembo: arriva un temporale. i cirri sottili e sfilacciati in alto spesso compaiono un giorno prima della pioggia",
+    "image": "images/nuages.jpg"
+   }
+  },
+  {
+   "type": "item",
+   "en": {
+    "titre": "Where words come from",
+    "texte": "\"salary\" comes from the latin word for salt. the story says roman soldiers were paid in salt. historians aren't sure, which makes it a better story",
+    "image": "images/sel.jpg"
+   },
+   "tr": {
+    "titre": "Kelimelerin kökeni",
+    "texte": "ingilizcedeki \"salary\" (maaş), latincede tuz anlamına gelen kelimeden gelir. hikâyeye göre romalı askerlere tuzla ödeme yapılırmış. tarihçiler emin değil, bu da hikâyeyi daha iyi yapıyor",
+    "image": "images/sel.jpg"
+   },
+   "it": {
+    "titre": "Da dove vengono le parole",
+    "texte": "\"salario\" viene dal latino sal, sale. si racconta che i soldati romani fossero pagati in sale. gli storici non ne sono sicuri, e questo rende la storia ancora migliore",
+    "image": "images/sel.jpg"
+   }
+  }
+ ],
+ "type_bleo": "declinaison",
+ "parent_contenu_id": "2280f640-85f2-4a5e-bd60-85c98aa2d10c",
+ "source": {
+  "url": "https://www.tiktok.com/@dorian.frog/photo/7694420862384016660",
+  "vues": 205800,
+  "publie_le": "2026-10-08",
+  "accroche": "5 niche skills that'll boost your superiority complex"
+ }
+}

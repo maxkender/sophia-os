@@ -1,0 +1,777 @@
+{
+ "id": "mi-036",
+ "source": {
+  "url": "https://www.tiktok.com/@bdnf.milly/photo/7704963048049495326",
+  "vues": 38000,
+  "publie_le": "2026-11-10",
+  "accroche": "How to / overcome / a Dopamine / Crash"
+ },
+ "fond": "brun",
+ "type_bleo": "declinaison",
+ "parent_contenu_id": "3225ae43-0929-40a8-a0cd-7e88732a5265",
+ "musique": {
+  "titre": "825 hp",
+  "url": "https://www.tiktok.com/music/825-hp-6891746453606123521"
+ },
+ "notes": "Déclinaison G1 de mi-020 « How to overcome a Dopamine Crash » (ligne 2 de la boîte du 29/11, meilleur passage tr 3,4 k vues, r 4,8) : titre et couverture du parent mot pour mot dans chaque langue, autres conseils, autres images, autre fond, autre CTA. Rien de médical ni de produit ; pas de « dopamine detox ». Slide Sophia (3) : une leçon chaque soir comme un entraînement, logo seul ; cta C. Faits vérifiés : des gagnants du loto n'étaient pas nettement plus heureux que des témoins et prenaient moins de plaisir aux petites choses du quotidien (Brickman, Coates et Janoff-Bulman, Journal of Personality and Social Psychology 1978) ; dans près de 12 000 journaux quotidiens de 238 salariés, avancer dans un travail qui compte était ce qui relevait le plus l'humeur et la motivation (Amabile et Kramer, The Progress Principle, 2011) ; une marche de 90 minutes dans la nature, et non en ville, a réduit la rumination et l'activité du cortex préfrontal subgénual (Bratman, Hamilton, Hahn, Daily et Gross, PNAS 2015) ; une courte séance d'exercice aérobie améliore l'humeur positive (Reed et Ones, Psychology of Sport and Exercise 2006). 11 langues. Images : banque (neurones, irmf-axiale, cerveau-brume), sans texte, aucune du parent.",
+ "titre": {
+  "en": "How to overcome a Dopamine Crash",
+  "fr": "Comment surmonter une chute de dopamine",
+  "es": "Cómo superar un bajón de dopamina",
+  "es-419": "Cómo superar un bajón de dopamina",
+  "it": "Come superare un calo di dopamina",
+  "tr": "Dopamin çöküşünü nasıl atlatırsın",
+  "pt-BR": "Como superar uma queda de dopamina",
+  "sl": "Kako premagati dopaminski padec",
+  "hr": "Kako prebroditi pad dopamina",
+  "de": "Wie du einen Dopamin-Crash überwindest",
+  "hu": "Hogyan győzd le a dopaminzuhanást"
+ },
+ "legendes": {
+  "en": "the flat feeling passes #dopamine #motivation #brain #mentalhealth #habits",
+  "fr": "la sensation de vide passe #dopamine #motivation #cerveau #santémentale #habitudes",
+  "es": "la sensación de vacío pasa #dopamina #motivación #cerebro #saludmental #hábitos",
+  "es-419": "la sensación de vacío se pasa #dopamina #motivación #cerebro #saludmental #hábitos",
+  "it": "la sensazione di vuoto passa #dopamina #motivazione #cervello #salutementale #abitudini",
+  "tr": "o boşluk hissi geçer #dopamin #motivasyon #beyin #ruhsağlığı #alışkanlıklar",
+  "pt-BR": "a sensação de vazio passa #dopamina #motivacao #cerebro #saudemental #habitos",
+  "sl": "občutek praznine mine #dopamin #motivacija #možgani #duševnozdravje #navade",
+  "hr": "osjećaj praznine prolazi #dopamin #motivacija #mozak #mentalnozdravlje #navike",
+  "de": "das leere gefühl geht vorbei #dopamin #motivation #gehirn #mentalegesundheit #gewohnheiten",
+  "hu": "az üresség érzése elmúlik #dopamin #motiváció #agy #mentálisegészség #szokások"
+ },
+ "slides": [
+  {
+   "type": "couverture",
+   "image": "images/neurones.jpg",
+   "en": {
+    "lignes": [
+     {
+      "t": "How to",
+      "taille": "petit"
+     },
+     {
+      "t": "overcome",
+      "taille": "petit"
+     },
+     {
+      "t": "a Dopamine",
+      "taille": "moyen"
+     },
+     {
+      "t": "Crash",
+      "taille": "grand"
+     }
+    ],
+    "image_apres": 2
+   },
+   "fr": {
+    "lignes": [
+     {
+      "t": "Comment",
+      "taille": "petit"
+     },
+     {
+      "t": "surmonter une",
+      "taille": "petit"
+     },
+     {
+      "t": "chute de",
+      "taille": "moyen"
+     },
+     {
+      "t": "Dopamine",
+      "taille": "grand"
+     }
+    ],
+    "image_apres": 2
+   },
+   "es": {
+    "lignes": [
+     {
+      "t": "Cómo",
+      "taille": "petit"
+     },
+     {
+      "t": "superar un",
+      "taille": "petit"
+     },
+     {
+      "t": "bajón de",
+      "taille": "moyen"
+     },
+     {
+      "t": "Dopamina",
+      "taille": "grand"
+     }
+    ],
+    "image_apres": 2
+   },
+   "es-419": {
+    "lignes": [
+     {
+      "t": "Cómo",
+      "taille": "petit"
+     },
+     {
+      "t": "superar un",
+      "taille": "petit"
+     },
+     {
+      "t": "bajón de",
+      "taille": "moyen"
+     },
+     {
+      "t": "Dopamina",
+      "taille": "grand"
+     }
+    ],
+    "image_apres": 2
+   },
+   "it": {
+    "lignes": [
+     {
+      "t": "Come",
+      "taille": "petit"
+     },
+     {
+      "t": "superare un",
+      "taille": "petit"
+     },
+     {
+      "t": "calo di",
+      "taille": "moyen"
+     },
+     {
+      "t": "Dopamina",
+      "taille": "grand"
+     }
+    ],
+    "image_apres": 2
+   },
+   "tr": {
+    "lignes": [
+     {
+      "t": "Dopamin",
+      "taille": "grand"
+     },
+     {
+      "t": "çöküşünü",
+      "taille": "moyen"
+     },
+     {
+      "t": "nasıl",
+      "taille": "petit"
+     },
+     {
+      "t": "Atlatırsın",
+      "taille": "grand"
+     }
+    ],
+    "image_apres": 2
+   },
+   "pt-BR": {
+    "lignes": [
+     {
+      "t": "Como",
+      "taille": "petit"
+     },
+     {
+      "t": "superar uma",
+      "taille": "petit"
+     },
+     {
+      "t": "queda de",
+      "taille": "moyen"
+     },
+     {
+      "t": "Dopamina",
+      "taille": "grand"
+     }
+    ],
+    "image_apres": 2
+   },
+   "sl": {
+    "lignes": [
+     {
+      "t": "Kako",
+      "taille": "petit"
+     },
+     {
+      "t": "premagati",
+      "taille": "petit"
+     },
+     {
+      "t": "Dopaminski",
+      "taille": "grand"
+     },
+     {
+      "t": "Padec",
+      "taille": "grand"
+     }
+    ],
+    "image_apres": 2
+   },
+   "hr": {
+    "lignes": [
+     {
+      "t": "Kako",
+      "taille": "petit"
+     },
+     {
+      "t": "prebroditi",
+      "taille": "petit"
+     },
+     {
+      "t": "pad",
+      "taille": "petit"
+     },
+     {
+      "t": "Dopamina",
+      "taille": "grand"
+     }
+    ],
+    "image_apres": 3
+   },
+   "de": {
+    "lignes": [
+     {
+      "t": "Wie du einen",
+      "taille": "petit"
+     },
+     {
+      "t": "Dopamin-Crash",
+      "taille": "grand"
+     },
+     {
+      "t": "überwindest",
+      "taille": "moyen"
+     }
+    ],
+    "image_apres": 2
+   },
+   "hu": {
+    "lignes": [
+     {
+      "t": "Hogyan győzd le a",
+      "taille": "petit"
+     },
+     {
+      "t": "Dopamin-",
+      "taille": "grand"
+     },
+     {
+      "t": "zuhanást",
+      "taille": "grand"
+     }
+    ],
+    "image_apres": 2
+   }
+  },
+  {
+   "type": "contenu",
+   "en": {
+    "titre": "Expect The Low After A High",
+    "blocs": [
+     {
+      "p": "Big rewards don't keep their glow. In a classic study, lottery winners were not much happier than other people a while later, and they took less pleasure in everyday things such as a chat with a friend or a good breakfast."
+     },
+     {
+      "image": "images/irmf-axiale.jpg"
+     },
+     {
+      "p": "The flat feeling after a binge of exciting content works the same way: everyday life feels dull by comparison. Knowing that it passes makes it easier to wait it out."
+     }
+    ]
+   },
+   "fr": {
+    "titre": "Attends-toi au creux après le pic",
+    "blocs": [
+     {
+      "p": "Les grosses récompenses perdent vite leur éclat. Dans une étude classique, des gagnants du loto n'étaient pas beaucoup plus heureux que les autres quelque temps après, et prenaient moins de plaisir aux petites choses du quotidien, comme discuter avec un ami ou un bon petit-déjeuner."
+     },
+     {
+      "image": "images/irmf-axiale.jpg"
+     },
+     {
+      "p": "La sensation de vide après une overdose de contenus excitants marche pareil : le quotidien paraît fade en comparaison. Savoir que ça passe aide à tenir le temps qu'il faut."
+     }
+    ]
+   },
+   "es": {
+    "titre": "Espera el bajón después del subidón",
+    "blocs": [
+     {
+      "p": "Las grandes recompensas pierden su brillo. En un estudio clásico, los ganadores de la lotería no eran mucho más felices que el resto un tiempo después, y disfrutaban menos de cosas cotidianas como charlar con un amigo o un buen desayuno."
+     },
+     {
+      "image": "images/irmf-axiale.jpg"
+     },
+     {
+      "p": "La sensación de vacío tras un atracón de contenido excitante funciona igual: el día a día parece aburrido en comparación. Saber que pasa hace más fácil aguantar."
+     }
+    ]
+   },
+   "es-419": {
+    "titre": "Espera el bajón después del subidón",
+    "blocs": [
+     {
+      "p": "Las grandes recompensas pierden su brillo. En un estudio clásico, los ganadores de la lotería no eran mucho más felices que los demás un tiempo después, y disfrutaban menos de cosas cotidianas como platicar con un amigo o un buen desayuno."
+     },
+     {
+      "image": "images/irmf-axiale.jpg"
+     },
+     {
+      "p": "La sensación de vacío después de un atracón de contenido emocionante funciona igual: el día a día se siente aburrido en comparación. Saber que se pasa hace más fácil aguantar."
+     }
+    ]
+   },
+   "it": {
+    "titre": "Aspettati il calo dopo il picco",
+    "blocs": [
+     {
+      "p": "Le grandi ricompense perdono presto il loro bagliore. In uno studio classico, i vincitori della lotteria non erano molto più felici degli altri qualche tempo dopo, e provavano meno piacere nelle piccole cose quotidiane, come chiacchierare con un amico o una buona colazione."
+     },
+     {
+      "image": "images/irmf-axiale.jpg"
+     },
+     {
+      "p": "Il senso di vuoto dopo un'abbuffata di contenuti eccitanti funziona allo stesso modo: la vita di tutti i giorni sembra piatta al confronto. Sapere che passa aiuta ad aspettare."
+     }
+    ]
+   },
+   "tr": {
+    "titre": "Zirveden sonra düşüşü bekle",
+    "blocs": [
+     {
+      "p": "Büyük ödüller parıltısını korumaz. Klasik bir çalışmada piyango kazananlar bir süre sonra diğer insanlardan pek de mutlu değildi ve bir arkadaşla sohbet ya da güzel bir kahvaltı gibi gündelik şeylerden daha az keyif alıyordu."
+     },
+     {
+      "image": "images/irmf-axiale.jpg"
+     },
+     {
+      "p": "Heyecan verici içeriklere gömüldükten sonraki boşluk hissi de aynı şekilde işler: gündelik hayat buna kıyasla sönük gelir. Bunun geçeceğini bilmek beklemeyi kolaylaştırır."
+     }
+    ]
+   },
+   "pt-BR": {
+    "titre": "Espere a queda depois do pico",
+    "blocs": [
+     {
+      "p": "Grandes recompensas não mantêm o brilho. Num estudo clássico, ganhadores da loteria não estavam muito mais felizes que os outros algum tempo depois, e tinham menos prazer em coisas do dia a dia, como conversar com um amigo ou um bom café da manhã."
+     },
+     {
+      "image": "images/irmf-axiale.jpg"
+     },
+     {
+      "p": "A sensação de vazio depois de maratonar conteúdo empolgante funciona igual: a vida comum parece sem graça em comparação. Saber que passa ajuda a esperar."
+     }
+    ]
+   },
+   "sl": {
+    "titre": "Po vrhuncu pričakuj padec",
+    "blocs": [
+     {
+      "p": "Velike nagrade ne ohranijo sijaja. V klasični raziskavi dobitniki loterije čez nekaj časa niso bili veliko srečnejši od drugih, v vsakdanjih stvareh, kot sta klepet s prijateljem ali dober zajtrk, pa so uživali manj."
+     },
+     {
+      "image": "images/irmf-axiale.jpg"
+     },
+     {
+      "p": "Občutek praznine po prenajedanju z vznemirljivo vsebino deluje enako: vsakdan se v primerjavi zdi pust. Če veš, da mine, ga lažje počakaš."
+     }
+    ]
+   },
+   "hr": {
+    "titre": "Nakon vrhunca očekuj pad",
+    "blocs": [
+     {
+      "p": "Velike nagrade ne zadrže sjaj. U klasičnom istraživanju dobitnici lutrije nakon nekog vremena nisu bili mnogo sretniji od drugih, a manje su uživali u svakodnevnim stvarima poput razgovora s prijateljem ili dobrog doručka."
+     },
+     {
+      "image": "images/irmf-axiale.jpg"
+     },
+     {
+      "p": "Osjećaj praznine nakon pretjerivanja s uzbudljivim sadržajem djeluje isto: svakodnevica u usporedbi djeluje dosadno. Znati da prolazi olakšava čekanje."
+     }
+    ]
+   },
+   "de": {
+    "titre": "Rechne mit dem Tief nach dem Hoch",
+    "blocs": [
+     {
+      "p": "Große Belohnungen verlieren ihren Glanz. In einer klassischen Studie waren Lottogewinner nach einer Weile kaum glücklicher als andere Menschen und hatten weniger Freude an alltäglichen Dingen wie einem Gespräch mit einem Freund oder einem guten Frühstück."
+     },
+     {
+      "image": "images/irmf-axiale.jpg"
+     },
+     {
+      "p": "Das leere Gefühl nach zu viel aufregendem Content funktioniert genauso: Der Alltag wirkt im Vergleich fade. Zu wissen, dass es vorbeigeht, macht das Abwarten leichter."
+     }
+    ]
+   },
+   "hu": {
+    "titre": "Számíts a mélypontra a csúcs után",
+    "blocs": [
+     {
+      "p": "A nagy jutalmak nem őrzik meg a fényüket. Egy klasszikus vizsgálatban a lottónyertesek egy idő múlva alig voltak boldogabbak másoknál, és kevesebb örömet leltek a hétköznapi dolgokban, például egy baráti beszélgetésben vagy egy jó reggeliben."
+     },
+     {
+      "image": "images/irmf-axiale.jpg"
+     },
+     {
+      "p": "Az izgalmas tartalmak dömpingje utáni ürességérzet ugyanígy működik: a hétköznapok ehhez képest laposnak tűnnek. Ha tudod, hogy elmúlik, könnyebb kivárni."
+     }
+    ]
+   }
+  },
+  {
+   "type": "contenu",
+   "sophia": true,
+   "en": {
+    "titre": "Feel Progress Every Day",
+    "blocs": [
+     {
+      "p": "Researchers who read nearly 12,000 daily diaries from people at work found that the thing that lifted mood and motivation most was simply making progress on something meaningful, even a small step."
+     },
+     {
+      "p": "Give yourself one small win every evening, like a training session: one short lesson, finished, before bed."
+     },
+     {
+      "image": "sophia"
+     },
+     {
+      "p": "My nightly rep is one lesson on Sophia before I sleep."
+     }
+    ]
+   },
+   "fr": {
+    "titre": "Ressens un progrès chaque jour",
+    "blocs": [
+     {
+      "p": "Des chercheurs qui ont lu près de 12 000 journaux quotidiens de personnes au travail ont trouvé que ce qui relevait le plus l'humeur et la motivation, c'était simplement d'avancer sur quelque chose qui compte, même d'un petit pas."
+     },
+     {
+      "p": "Offre-toi une petite victoire chaque soir, comme une séance d'entraînement : une courte leçon, terminée, avant de dormir."
+     },
+     {
+      "image": "sophia"
+     },
+     {
+      "p": "Ma répétition du soir, c'est une leçon sur Sophia avant de dormir."
+     }
+    ]
+   },
+   "es": {
+    "titre": "Siente progreso cada día",
+    "blocs": [
+     {
+      "p": "Unos investigadores que leyeron cerca de 12 000 diarios de personas en el trabajo vieron que lo que más subía el ánimo y la motivación era simplemente avanzar en algo con sentido, aunque fuera un paso pequeño."
+     },
+     {
+      "p": "Date una pequeña victoria cada noche, como una sesión de entrenamiento: una lección corta, terminada, antes de dormir."
+     },
+     {
+      "image": "sophia"
+     },
+     {
+      "p": "Mi repetición de cada noche es una lección en Sophia antes de dormir."
+     }
+    ]
+   },
+   "es-419": {
+    "titre": "Siente avance cada día",
+    "blocs": [
+     {
+      "p": "Unos investigadores que leyeron cerca de 12 000 diarios de personas en su trabajo encontraron que lo que más subía el ánimo y la motivación era simplemente avanzar en algo importante, aunque fuera un paso chiquito."
+     },
+     {
+      "p": "Date una pequeña victoria cada noche, como una sesión de entrenamiento: una lección corta, terminada, antes de dormir."
+     },
+     {
+      "image": "sophia"
+     },
+     {
+      "p": "Mi repetición de cada noche es una lección en Sophia antes de dormir."
+     }
+    ]
+   },
+   "it": {
+    "titre": "Senti un progresso ogni giorno",
+    "blocs": [
+     {
+      "p": "Ricercatori che hanno letto quasi 12 000 diari quotidiani di persone al lavoro hanno trovato che ciò che alzava di più umore e motivazione era semplicemente fare progressi in qualcosa di significativo, anche di un piccolo passo."
+     },
+     {
+      "p": "Concediti una piccola vittoria ogni sera, come un allenamento: una breve lezione, completata, prima di dormire."
+     },
+     {
+      "image": "sophia"
+     },
+     {
+      "p": "La mia ripetizione serale è una lezione su Sophia prima di dormire."
+     }
+    ]
+   },
+   "tr": {
+    "titre": "Her gün ilerlediğini hisset",
+    "blocs": [
+     {
+      "p": "İş yerindeki insanların yaklaşık 12.000 günlük kaydını okuyan araştırmacılar, ruh halini ve motivasyonu en çok yükselten şeyin, küçük bir adım bile olsa anlamlı bir işte ilerlemek olduğunu buldu."
+     },
+     {
+      "p": "Her akşam kendine küçük bir zafer ver, bir antrenman gibi: yatmadan önce bitirilmiş kısa bir ders."
+     },
+     {
+      "image": "sophia"
+     },
+     {
+      "p": "Benim akşam tekrarım, uyumadan önce Sophia'da bir ders."
+     }
+    ]
+   },
+   "pt-BR": {
+    "titre": "Sinta progresso todo dia",
+    "blocs": [
+     {
+      "p": "Pesquisadores que leram quase 12 000 diários de pessoas no trabalho viram que o que mais levantava o humor e a motivação era simplesmente avançar em algo que importa, mesmo que um passo pequeno."
+     },
+     {
+      "p": "Dê a si mesmo uma pequena vitória toda noite, como um treino: uma lição curta, concluída, antes de dormir."
+     },
+     {
+      "image": "sophia"
+     },
+     {
+      "p": "Minha repetição da noite é uma lição na Sophia antes de dormir."
+     }
+    ]
+   },
+   "sl": {
+    "titre": "Vsak dan začuti napredek",
+    "blocs": [
+     {
+      "p": "Raziskovalci, ki so prebrali skoraj 12.000 dnevnih zapisov zaposlenih, so ugotovili, da je razpoloženje in motivacijo najbolj dvignil preprosto napredek pri nečem pomembnem, četudi le majhen korak."
+     },
+     {
+      "p": "Vsak večer si privošči majhno zmago, kot trening: kratka lekcija, dokončana pred spanjem."
+     },
+     {
+      "image": "sophia"
+     },
+     {
+      "p": "Moja večerna ponovitev je ena lekcija na Sophii pred spanjem."
+     }
+    ]
+   },
+   "hr": {
+    "titre": "Osjeti napredak svaki dan",
+    "blocs": [
+     {
+      "p": "Istraživači koji su pročitali gotovo 12 000 dnevnih zapisa zaposlenih otkrili su da je raspoloženje i motivaciju najviše dizao jednostavno napredak u nečemu važnom, čak i malim korakom."
+     },
+     {
+      "p": "Svake večeri priušti si malu pobjedu, kao trening: kratka lekcija, dovršena prije spavanja."
+     },
+     {
+      "image": "sophia"
+     },
+     {
+      "p": "Moje večernje ponavljanje je jedna lekcija na Sophiji prije spavanja."
+     }
+    ]
+   },
+   "de": {
+    "titre": "Spür jeden Tag Fortschritt",
+    "blocs": [
+     {
+      "p": "Forschende, die fast 12.000 Tagebucheinträge von Berufstätigen lasen, fanden: Am stärksten hoben Stimmung und Motivation, wenn man bei etwas Sinnvollem vorankam, selbst mit einem kleinen Schritt."
+     },
+     {
+      "p": "Gönn dir jeden Abend einen kleinen Erfolg, wie eine Trainingseinheit: eine kurze Lektion, abgeschlossen, vor dem Schlafen."
+     },
+     {
+      "image": "sophia"
+     },
+     {
+      "p": "Meine Abendwiederholung ist eine Lektion auf Sophia vor dem Schlafen."
+     }
+    ]
+   },
+   "hu": {
+    "titre": "Érezz haladást minden nap",
+    "blocs": [
+     {
+      "p": "Kutatók, akik közel 12 000 napi naplóbejegyzést olvastak el dolgozó emberektől, azt találták, hogy a hangulatot és a motivációt leginkább az emelte, ha valami fontos dologban előreléptek, akár csak egy kis lépéssel."
+     },
+     {
+      "p": "Adj magadnak minden este egy kis győzelmet, mint egy edzés: egy rövid lecke, befejezve, lefekvés előtt."
+     },
+     {
+      "image": "sophia"
+     },
+     {
+      "p": "Az én esti ismétlésem egy lecke a Sophián lefekvés előtt."
+     }
+    ]
+   }
+  },
+  {
+   "type": "contenu",
+   "en": {
+    "titre": "Move, Ideally Outside",
+    "blocs": [
+     {
+      "p": "Even a short session of aerobic exercise lifts positive mood, according to a review of many experiments. Walking counts."
+     },
+     {
+      "image": "images/cerveau-brume.jpg"
+     },
+     {
+      "p": "Where you walk matters too. People who walked for 90 minutes in nature, rather than along a busy road, brooded less afterwards and showed lower activity in a brain area linked to rumination."
+     }
+    ]
+   },
+   "fr": {
+    "titre": "Bouge, dehors si possible",
+    "blocs": [
+     {
+      "p": "Même une courte séance d'exercice d'endurance améliore l'humeur positive, selon une revue de nombreuses expériences. La marche compte."
+     },
+     {
+      "image": "images/cerveau-brume.jpg"
+     },
+     {
+      "p": "L'endroit compte aussi. Des personnes qui avaient marché 90 minutes dans la nature, et non le long d'une route passante, ruminaient moins ensuite et montraient moins d'activité dans une zone du cerveau liée à la rumination."
+     }
+    ]
+   },
+   "es": {
+    "titre": "Muévete, mejor al aire libre",
+    "blocs": [
+     {
+      "p": "Incluso una sesión corta de ejercicio aeróbico mejora el ánimo positivo, según una revisión de muchos experimentos. Caminar cuenta."
+     },
+     {
+      "image": "images/cerveau-brume.jpg"
+     },
+     {
+      "p": "También importa dónde caminas. Quienes caminaron 90 minutos por la naturaleza, y no junto a una carretera con tráfico, rumiaban menos después y mostraban menos actividad en una zona del cerebro ligada a la rumiación."
+     }
+    ]
+   },
+   "es-419": {
+    "titre": "Muévete, mejor al aire libre",
+    "blocs": [
+     {
+      "p": "Hasta una sesión corta de ejercicio aeróbico mejora el ánimo positivo, según una revisión de muchos experimentos. Caminar cuenta."
+     },
+     {
+      "image": "images/cerveau-brume.jpg"
+     },
+     {
+      "p": "También importa dónde caminas. Quienes caminaron 90 minutos en la naturaleza, y no junto a una avenida con tráfico, se clavaban menos en sus pensamientos después y mostraban menos actividad en una zona del cerebro ligada a la rumiación."
+     }
+    ]
+   },
+   "it": {
+    "titre": "Muoviti, meglio all'aperto",
+    "blocs": [
+     {
+      "p": "Anche una breve sessione di esercizio aerobico migliora l'umore positivo, secondo una rassegna di molti esperimenti. Anche camminare conta."
+     },
+     {
+      "image": "images/cerveau-brume.jpg"
+     },
+     {
+      "p": "Conta anche dove cammini. Chi aveva camminato 90 minuti nella natura, e non lungo una strada trafficata, rimuginava meno dopo e mostrava meno attività in un'area del cervello legata al rimuginio."
+     }
+    ]
+   },
+   "tr": {
+    "titre": "Hareket et, mümkünse dışarıda",
+    "blocs": [
+     {
+      "p": "Birçok deneyi inceleyen bir derlemeye göre kısa bir aerobik egzersiz bile olumlu ruh halini artırır. Yürümek de sayılır."
+     },
+     {
+      "image": "images/cerveau-brume.jpg"
+     },
+     {
+      "p": "Nerede yürüdüğün de önemli. Kalabalık bir yol kenarında değil de doğada 90 dakika yürüyen insanlar ardından daha az kafa yordu ve kara düşünceyle bağlantılı bir beyin bölgesinde daha düşük etkinlik gösterdi."
+     }
+    ]
+   },
+   "pt-BR": {
+    "titre": "Mexa-se, de preferência ao ar livre",
+    "blocs": [
+     {
+      "p": "Até uma sessão curta de exercício aeróbico melhora o humor positivo, segundo uma revisão de muitos experimentos. Caminhar conta."
+     },
+     {
+      "image": "images/cerveau-brume.jpg"
+     },
+     {
+      "p": "Onde você caminha também conta. Pessoas que caminharam 90 minutos na natureza, e não ao lado de uma via movimentada, ruminaram menos depois e mostraram menos atividade numa área do cérebro ligada à ruminação."
+     }
+    ]
+   },
+   "sl": {
+    "titre": "Gibaj se, najbolje zunaj",
+    "blocs": [
+     {
+      "p": "Že kratka aerobna vadba izboljša dobro razpoloženje, kaže pregled številnih poskusov. Tudi hoja šteje."
+     },
+     {
+      "image": "images/cerveau-brume.jpg"
+     },
+     {
+      "p": "Pomembno je tudi, kje hodiš. Ljudje, ki so 90 minut hodili v naravi in ne ob prometni cesti, so nato manj premlevali in pokazali manj dejavnosti v delu možganov, povezanem s premlevanjem."
+     }
+    ]
+   },
+   "hr": {
+    "titre": "Kreći se, najbolje vani",
+    "blocs": [
+     {
+      "p": "Čak i kratki aerobni trening popravlja dobro raspoloženje, pokazuje pregled mnogih pokusa. I hodanje se računa."
+     },
+     {
+      "image": "images/cerveau-brume.jpg"
+     },
+     {
+      "p": "Važno je i gdje hodaš. Ljudi koji su 90 minuta hodali u prirodi, a ne uz prometnu cestu, poslije su manje premetali misli i pokazivali manju aktivnost u dijelu mozga povezanom s ruminacijom."
+     }
+    ]
+   },
+   "de": {
+    "titre": "Beweg dich, am besten draußen",
+    "blocs": [
+     {
+      "p": "Schon eine kurze Ausdauereinheit hebt die positive Stimmung, zeigt eine Übersicht über viele Experimente. Gehen zählt."
+     },
+     {
+      "image": "images/cerveau-brume.jpg"
+     },
+     {
+      "p": "Auch der Ort zählt. Menschen, die 90 Minuten in der Natur statt an einer viel befahrenen Straße gingen, grübelten danach weniger und zeigten weniger Aktivität in einem Hirnbereich, der mit Grübeln verbunden ist."
+     }
+    ]
+   },
+   "hu": {
+    "titre": "Mozogj, lehetőleg a szabadban",
+    "blocs": [
+     {
+      "p": "Már egy rövid aerob edzés is javítja a pozitív hangulatot, mutatja sok kísérlet áttekintése. A séta is számít."
+     },
+     {
+      "image": "images/cerveau-brume.jpg"
+     },
+     {
+      "p": "Az is számít, hol sétálsz. Akik 90 percet sétáltak a természetben, nem pedig egy forgalmas út mentén, utána kevesebbet rágódtak, és kisebb aktivitást mutattak a rágódáshoz kötődő agyterületen."
+     }
+    ]
+   }
+  }
+ ]
+}

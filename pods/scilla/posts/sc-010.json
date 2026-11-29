@@ -1,0 +1,297 @@
+{
+ "id": "sc-010",
+ "source": {
+  "url": "https://www.tiktok.com/@scilla2047/photo/7707705475881635085",
+  "vues": 412900,
+  "publie_le": "2026-11-13",
+  "accroche": "(les émotions, une par slide ; 40 k enregistrements, 9,8 %)"
+ },
+ "titre": {
+  "en": "What a painting makes you feel based on its colors",
+  "de": "Was ein Gemälde in dir auslöst, je nach seinen Farben",
+  "fr": "Ce qu'un tableau te fait ressentir selon ses couleurs",
+  "it": "Cosa ti fa sentire un quadro in base ai suoi colori",
+  "es": "Lo que un cuadro te hace sentir según sus colores",
+  "pt-BR": "O que uma pintura te faz sentir de acordo com as suas cores",
+  "nl": "Wat een schilderij je laat voelen, afhankelijk van de kleuren",
+  "pl": "Co czujesz przy obrazie w zależności od jego kolorów"
+ },
+ "legendes": {
+  "en": "which color are you today?\n#art #paintings #colors #arthistory #slowliving",
+  "de": "welche Farbe bist du heute?\n#kunst #gemälde #farben #kunstgeschichte #slowliving",
+  "fr": "t'es quelle couleur aujourd'hui ?\n#art #peinture #couleurs #histoiredelart #slowliving",
+  "it": "che colore sei oggi?\n#arte #pittura #colori #storiadellarte #slowliving",
+  "es": "¿qué color eres hoy?\n#arte #pintura #colores #historiadelarte #slowliving",
+  "pt-BR": "qual cor você é hoje?\n#arte #pintura #cores #historiadaarte #slowliving",
+  "nl": "welke kleur ben jij vandaag?\n#kunst #schilderijen #kleuren #kunstgeschiedenis #slowliving",
+  "pl": "jakim kolorem jesteś dziś?\n#sztuka #malarstwo #kolory #historiasztuki #slowliving"
+ },
+ "musique": {
+  "titre": "void",
+  "url": "https://www.tiktok.com/music/void-7703647475550178078"
+ },
+ "oeuvres": {
+  "images/oeuvres/klimt-mada.jpg": {
+   "musee": "The Met",
+   "id": "436819",
+   "titre": "Mäda Primavesi (1903–2000)",
+   "artiste": "Gustav Klimt",
+   "date": "1912–13",
+   "url": "https://www.metmuseum.org/art/collection/search/436819"
+  },
+  "images/oeuvres/renoir-baie-naples.jpg": {
+   "musee": "The Met",
+   "id": "437427",
+   "titre": "The Bay of Naples",
+   "artiste": "Auguste Renoir",
+   "date": "1881",
+   "url": "https://www.metmuseum.org/art/collection/search/437427"
+  },
+  "images/oeuvres/gauguin-sieste.jpg": {
+   "musee": "The Met",
+   "id": "436449",
+   "titre": "The Siesta",
+   "artiste": "Paul Gauguin",
+   "date": "ca. 1892–94",
+   "url": "https://www.metmuseum.org/art/collection/search/436449"
+  },
+  "images/oeuvres/sisley-sahurs.jpg": {
+   "musee": "The Met",
+   "id": "437683",
+   "titre": "Sahurs Meadows in Morning Sun",
+   "artiste": "Alfred Sisley",
+   "date": "1894",
+   "url": "https://www.metmuseum.org/art/collection/search/437683"
+  },
+  "images/oeuvres/sisley-chataigniers.jpg": {
+   "musee": "The Met",
+   "id": "459121",
+   "titre": "Allée of Chestnut Trees",
+   "artiste": "Alfred Sisley",
+   "date": "1878",
+   "url": "https://www.metmuseum.org/art/collection/search/459121"
+  },
+  "images/oeuvres/klimt-serena.jpg": {
+   "musee": "The Met",
+   "id": "436820",
+   "titre": "Serena Pulitzer Lederer (1867–1943)",
+   "artiste": "Gustav Klimt",
+   "date": "1899",
+   "url": "https://www.metmuseum.org/art/collection/search/436820"
+  }
+ },
+ "notes": "Preuve : son post du 13/11 sur les émotions (413 k vues, 40 k enregistrements soit 9,8 %), une émotion par slide ; ici la famille « What … based on … » et une couleur par slide (titres d'un mot, comme les siens). Rien sur le soin : ce que la couleur fait au regard. Couverture : Klimt, Mäda Primavesi (1912–13, Met 436819), cadrée en haut. Faits : The Bay of Naples (Renoir, 1881, Met 437427) : le Vésuve dans la brume ; The Siesta (Gauguin, ca. 1892–94, Met 436449) : des femmes au repos sous une véranda, une robe rouge-orangé au premier plan ; Sahurs Meadows in Morning Sun (Sisley, 1894, Met 437683) ; Allée of Chestnut Trees (Sisley, 1878, Met 459121) ; Serena Pulitzer Lederer (Klimt, 1899, Met 436820) : robe blanche sur fond pâle. Le vert est présenté comme une impression (« une couleur où l'œil aime rester »), sans chiffre ni étude. Slide Artura (4) : Sisley avec le logo ; cta A.",
+ "slides": [
+  {
+   "type": "couverture",
+   "image": "images/oeuvres/klimt-mada.jpg",
+   "cadrage": {
+    "y": 0.15
+   },
+   "en": {
+    "titre": "What a painting makes you feel based on {its colors}"
+   },
+   "de": {
+    "titre": "Was ein Gemälde in dir auslöst, je nach {seinen Farben}"
+   },
+   "fr": {
+    "titre": "Ce qu'un tableau te fait ressentir selon {ses couleurs}"
+   },
+   "it": {
+    "titre": "Cosa ti fa sentire un quadro in base ai {suoi colori}"
+   },
+   "es": {
+    "titre": "Lo que un cuadro te hace sentir según {sus colores}"
+   },
+   "pt-BR": {
+    "titre": "O que uma pintura te faz sentir de acordo com {as suas cores}"
+   },
+   "nl": {
+    "titre": "Wat een schilderij je laat voelen, afhankelijk van {de kleuren}"
+   },
+   "pl": {
+    "titre": "Co czujesz przy obrazie w zależności od {jego kolorów}"
+   }
+  },
+  {
+   "type": "point",
+   "image": "images/oeuvres/renoir-baie-naples.jpg",
+   "en": {
+    "titre": "Blue",
+    "texte": "Distance. Blue is the color of things far away: the sea, the haze, the mountain behind it. Renoir lets Vesuvius almost dissolve into the sky."
+   },
+   "de": {
+    "titre": "Blau",
+    "texte": "Weite. Blau ist die Farbe der fernen Dinge: das Meer, der Dunst, der Berg dahinter. Renoir lässt den Vesuv fast im Himmel verschwinden."
+   },
+   "fr": {
+    "titre": "Bleu",
+    "texte": "Le lointain. Le bleu est la couleur des choses loin de nous : la mer, la brume, la montagne derrière. Renoir laisse le Vésuve presque se dissoudre dans le ciel."
+   },
+   "it": {
+    "titre": "Blu",
+    "texte": "La distanza. Il blu è il colore delle cose lontane: il mare, la foschia, la montagna dietro. Renoir lascia che il Vesuvio quasi si sciolga nel cielo."
+   },
+   "es": {
+    "titre": "Azul",
+    "texte": "La distancia. El azul es el color de lo que está lejos: el mar, la bruma, la montaña detrás. Renoir deja que el Vesubio casi se disuelva en el cielo."
+   },
+   "pt-BR": {
+    "titre": "Azul",
+    "texte": "A distância. O azul é a cor das coisas distantes: o mar, a névoa, a montanha lá atrás. Renoir deixa o Vesúvio quase se dissolver no céu."
+   },
+   "nl": {
+    "titre": "Blauw",
+    "texte": "Afstand. Blauw is de kleur van verre dingen: de zee, de nevel, de berg erachter. Renoir laat de Vesuvius bijna oplossen in de lucht."
+   },
+   "pl": {
+    "titre": "Niebieski",
+    "texte": "Oddalenie. Niebieski to kolor rzeczy dalekich: morza, mgły, góry w tle. Renoir pozwala Wezuwiuszowi niemal rozpłynąć się w niebie."
+   }
+  },
+  {
+   "type": "point",
+   "image": "images/oeuvres/gauguin-sieste.jpg",
+   "en": {
+    "titre": "Red",
+    "texte": "Warmth. Your eye goes to the red dress before anything else. Gauguin used it to pull you into the shade of the veranda, where nobody is in a hurry."
+   },
+   "de": {
+    "titre": "Rot",
+    "texte": "Wärme. Dein Blick geht zuerst zum roten Kleid. Gauguin nutzte es, um dich in den Schatten der Veranda zu ziehen, wo niemand es eilig hat."
+   },
+   "fr": {
+    "titre": "Rouge",
+    "texte": "La chaleur. Ton œil va vers la robe rouge avant tout le reste. Gauguin s'en sert pour t'attirer à l'ombre de la véranda, où personne n'est pressé."
+   },
+   "it": {
+    "titre": "Rosso",
+    "texte": "Il calore. L'occhio va al vestito rosso prima di tutto. Gauguin lo usa per portarti all'ombra della veranda, dove nessuno ha fretta."
+   },
+   "es": {
+    "titre": "Rojo",
+    "texte": "El calor. Tu mirada va al vestido rojo antes que a nada. Gauguin lo usa para llevarte a la sombra de la terraza, donde nadie tiene prisa."
+   },
+   "pt-BR": {
+    "titre": "Vermelho",
+    "texte": "O calor. Seu olho vai para o vestido vermelho antes de tudo. Gauguin usa ele para te puxar para a sombra da varanda, onde ninguém tem pressa."
+   },
+   "nl": {
+    "titre": "Rood",
+    "texte": "Warmte. Je oog gaat eerst naar de rode jurk. Gauguin gebruikt die om je mee te nemen naar de schaduw van de veranda, waar niemand haast heeft."
+   },
+   "pl": {
+    "titre": "Czerwony",
+    "texte": "Ciepło. Wzrok najpierw biegnie do czerwonej sukienki. Gauguin wciąga cię nią w cień werandy, gdzie nikt się nie spieszy."
+   }
+  },
+  {
+   "type": "artura",
+   "image": "images/oeuvres/sisley-sahurs.jpg",
+   "en": {
+    "titre": "Gold",
+    "texte": "Morning. Sisley painted a whole meadow in the first sun, every yellow slightly different. I look at one painting a day on Artura, and now I catch details everywhere."
+   },
+   "de": {
+    "titre": "Gold",
+    "texte": "Morgen. Sisley malte eine ganze Wiese in der ersten Sonne, jedes Gelb ein wenig anders. Ich schaue mir auf Artura jeden Tag ein Gemälde an, und jetzt sehe ich überall Details."
+   },
+   "fr": {
+    "titre": "Or",
+    "texte": "Le matin. Sisley a peint tout un pré dans le premier soleil, chaque jaune un peu différent. Je regarde un tableau par jour sur Artura, et maintenant je vois des détails partout."
+   },
+   "it": {
+    "titre": "Oro",
+    "texte": "Il mattino. Sisley ha dipinto un intero prato al primo sole, ogni giallo un po' diverso. Guardo un quadro al giorno su Artura, e ora colgo dettagli ovunque."
+   },
+   "es": {
+    "titre": "Dorado",
+    "texte": "La mañana. Sisley pintó todo un prado con el primer sol, cada amarillo un poco distinto. Miro un cuadro al día en Artura, y ahora veo detalles en todas partes."
+   },
+   "pt-BR": {
+    "titre": "Dourado",
+    "texte": "A manhã. Sisley pintou um campo inteiro no primeiro sol, cada amarelo um pouco diferente. Vejo uma pintura por dia no Artura, e agora percebo detalhes em todo lugar."
+   },
+   "nl": {
+    "titre": "Goud",
+    "texte": "De ochtend. Sisley schilderde een hele weide in de eerste zon, elk geel net iets anders. Ik kijk elke dag naar één schilderij op Artura, en nu zie ik overal details."
+   },
+   "pl": {
+    "titre": "Złoty",
+    "texte": "Poranek. Sisley namalował całą łąkę w pierwszym słońcu, każdy żółty odrobinę inny. Codziennie oglądam jeden obraz w aplikacji Artura, a teraz wszędzie dostrzegam szczegóły."
+   }
+  },
+  {
+   "type": "point",
+   "image": "images/oeuvres/sisley-chataigniers.jpg",
+   "en": {
+    "titre": "Green",
+    "texte": "Rest. Green is an easy color to stay with. A row of chestnut trees, a river, a road. Nothing asks you to move on."
+   },
+   "de": {
+    "titre": "Grün",
+    "texte": "Ruhe. Bei Grün bleibt der Blick gern. Eine Reihe Kastanien, ein Fluss, ein Weg. Nichts verlangt, dass du weiterziehst."
+   },
+   "fr": {
+    "titre": "Vert",
+    "texte": "Le repos. Le vert, c'est une couleur où l'œil aime rester. Une rangée de châtaigniers, une rivière, un chemin. Rien ne te pousse à passer à la suite."
+   },
+   "it": {
+    "titre": "Verde",
+    "texte": "Il riposo. Il verde è un colore in cui lo sguardo resta volentieri. Una fila di castagni, un fiume, una strada. Niente ti chiede di andare avanti."
+   },
+   "es": {
+    "titre": "Verde",
+    "texte": "Descanso. El verde es un color en el que la mirada se queda a gusto. Una hilera de castaños, un río, un camino. Nada te pide que sigas."
+   },
+   "pt-BR": {
+    "titre": "Verde",
+    "texte": "Descanso. O verde é uma cor em que o olhar gosta de ficar. Uma fileira de castanheiras, um rio, uma estrada. Nada te pede para seguir em frente."
+   },
+   "nl": {
+    "titre": "Groen",
+    "texte": "Rust. Groen is een kleur waar je blik graag blijft hangen. Een rij kastanjebomen, een rivier, een weg. Niets vraagt je om verder te gaan."
+   },
+   "pl": {
+    "titre": "Zielony",
+    "texte": "Odpoczynek. Na zieleni wzrok chętnie się zatrzymuje. Rząd kasztanowców, rzeka, droga. Nic nie każe ci iść dalej."
+   }
+  },
+  {
+   "type": "point",
+   "image": "images/oeuvres/klimt-serena.jpg",
+   "en": {
+    "titre": "White",
+    "texte": "Silence. Klimt painted a white dress on a pale wall, and somehow the face is the only thing you hear."
+   },
+   "de": {
+    "titre": "Weiß",
+    "texte": "Stille. Klimt malte ein weißes Kleid vor eine helle Wand, und irgendwie ist das Gesicht das Einzige, was man hört."
+   },
+   "fr": {
+    "titre": "Blanc",
+    "texte": "Le silence. Klimt a peint une robe blanche sur un mur pâle, et pourtant le visage est la seule chose qu'on entend."
+   },
+   "it": {
+    "titre": "Bianco",
+    "texte": "Il silenzio. Klimt ha dipinto un abito bianco su un muro chiaro, e in qualche modo il volto è l'unica cosa che senti."
+   },
+   "es": {
+    "titre": "Blanco",
+    "texte": "El silencio. Klimt pintó un vestido blanco sobre una pared pálida, y de algún modo la cara es lo único que oyes."
+   },
+   "pt-BR": {
+    "titre": "Branco",
+    "texte": "O silêncio. Klimt pintou um vestido branco sobre uma parede clara, e de algum jeito o rosto é a única coisa que você ouve."
+   },
+   "nl": {
+    "titre": "Wit",
+    "texte": "Stilte. Klimt schilderde een witte jurk tegen een lichte muur, en op de een of andere manier is het gezicht het enige wat je hoort."
+   },
+   "pl": {
+    "titre": "Biały",
+    "texte": "Cisza. Klimt namalował białą suknię na jasnej ścianie, a jednak jedyne, co słychać, to twarz."
+   }
+  }
+ ]
+}

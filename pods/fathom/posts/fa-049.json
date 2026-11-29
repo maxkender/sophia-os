@@ -17,7 +17,18 @@
   "pl": "5 najlepszych umiejętności do nauczenia po dwudziestce",
   "tr": "20'li yaşlarında öğrenmen gereken en iyi 5 beceri",
   "cs": "5 nejlepších dovedností, které se naučit po dvacítce",
-  "nl": "5 beste skills om te leren in je twintiger jaren"
+  "nl": "5 beste skills om te leren in je twintiger jaren",
+  "fi": "5 parasta taitoa opittavaksi 20-vuotiaana",
+  "no": "5 beste ferdigheter å lære i 20-årene",
+  "et": "5 parimat oskust, mida õppida 20. eluaastates",
+  "lt": "5 geriausi įgūdžiai, kurių verta išmokti per 20-uosius",
+  "sk": "5 najlepších zručností, ktoré sa naučiť po dvadsiatke",
+  "hr": "5 najboljih vještina za naučiti u dvadesetima",
+  "sl": "5 najboljših veščin, ki se jih naučiš pri dvajsetih",
+  "sv": "5 bästa färdigheterna att lära sig i 20-årsåldern",
+  "hu": "5 legjobb képesség, amit a húszas éveidben tanulj meg",
+  "ro": "Cele mai bune 5 abilități de învățat la 20 de ani",
+  "sr": "5 najboljih veština koje treba naučiti u dvadesetim"
  },
  "legendes": {
   "en": "5 Best Skills To Learn In Your 20s #skills #learnontiktok #selfmastery",
@@ -31,13 +42,24 @@
   "pl": "5 najlepszych umiejętności do nauczenia po dwudziestce #umiejętności #rozwójosobisty #nauka",
   "tr": "20'li yaşlarında öğrenmen gereken en iyi 5 beceri #beceriler #kişiselgelişim #öğrenme",
   "cs": "5 nejlepších dovedností, které se naučit po dvacítce #dovednosti #seberozvoj #vzdělávání",
-  "nl": "5 beste skills om te leren in je twintiger jaren #skills #zelfontwikkeling #leren"
+  "nl": "5 beste skills om te leren in je twintiger jaren #skills #zelfontwikkeling #leren",
+  "fi": "5 parasta taitoa opittavaksi 20-vuotiaana #taidot #itsensäkehittäminen #oppiminen",
+  "no": "5 beste ferdigheter å lære i 20-årene #ferdigheter #selvutvikling #læring",
+  "et": "5 parimat oskust, mida õppida 20. eluaastates #oskused #eneseareng #õppimine",
+  "lt": "5 geriausi įgūdžiai, kurių verta išmokti per 20-uosius #įgūdžiai #saviugda #mokymasis",
+  "sk": "5 najlepších zručností, ktoré sa naučiť po dvadsiatke #zručnosti #sebarozvoj #vzdelávanie",
+  "hr": "5 najboljih vještina za naučiti u dvadesetima #vještine #osobnirazvoj #učenje",
+  "sl": "5 najboljših veščin, ki se jih naučiš pri dvajsetih #veščine #osebnarast #učenje",
+  "sv": "5 bästa färdigheterna att lära sig i 20-årsåldern #färdigheter #självutveckling #lärande",
+  "hu": "5 legjobb képesség, amit a húszas éveidben tanulj meg #készségek #önfejlesztés #tanulás",
+  "ro": "Cele mai bune 5 abilități de învățat la 20 de ani #abilități #dezvoltarepersonală #învățare",
+  "sr": "5 najboljih veština koje treba naučiti u dvadesetim #veštine #ličnirazvoj #učenje"
  },
  "musique": {
   "titre": "original sound",
   "url": "https://www.tiktok.com/music/original-sound-7676628417169197855"
  },
- "notes": "cta C. Accroche du manifeste, nos étapes (course, échecs, skate), Sophia à l'étape 3. Aucune étape commune avec fa-036. Six langues (en, de, pt du Portugal, pt-BR, it, es-419), vidéos natives par langue, miniatures vérifiées (pas de visage tiers). 29/11 : ajouté en fr, es, pl, tr, cs et nl.",
+ "notes": "cta C. Accroche du manifeste, nos étapes (course, échecs, skate), Sophia à l'étape 3. Aucune étape commune avec fa-036. Six langues (en, de, pt du Portugal, pt-BR, it, es-419), vidéos natives par langue, miniatures vérifiées (pas de visage tiers). 29/11 : ajouté en fr, es, pl, tr, cs et nl. 29/11 (bis) : ajouté en fi et no ; faute de vidéo norvégienne de skateboard, le skate devient le patin à glace en no. 29/11 : ajouté en et et lt ; faute de vidéo native, le skate devient le patin à glace en et. 29/11 : ajouté en sk, hr, sl, sv, hu, ro et sr ; faute de vidéo native, le skate devient le jonglage en sk et sl.",
  "slides": [
   {
    "type": "couverture",
@@ -245,6 +267,181 @@
       }
      ]
     ]
+   },
+   "fi": {
+    "lignes": [
+     [
+      {
+       "t": "5 PARASTA TAITOA",
+       "bronze": true
+      }
+     ],
+     "OPITTAVAKSI",
+     [
+      {
+       "t": "20-VUOTIAANA",
+       "bronze": true
+      }
+     ]
+    ]
+   },
+   "no": {
+    "lignes": [
+     [
+      {
+       "t": "5 BESTE FERDIGHETER",
+       "bronze": true
+      }
+     ],
+     "Å LÆRE I 20-ÅRENE"
+    ]
+   },
+   "et": {
+    "lignes": [
+     [
+      {
+       "t": "5 PARIMAT OSKUST",
+       "bronze": true
+      }
+     ],
+     "MIDA ÕPPIDA",
+     [
+      {
+       "t": "20. ELUAASTATES",
+       "bronze": true
+      }
+     ]
+    ]
+   },
+   "lt": {
+    "lignes": [
+     [
+      {
+       "t": "5 GERIAUSI ĮGŪDŽIAI",
+       "bronze": true
+      }
+     ],
+     "KURIŲ VERTA IŠMOKTI",
+     [
+      {
+       "t": "PER 20-UOSIUS",
+       "bronze": true
+      }
+     ]
+    ]
+   },
+   "sk": {
+    "lignes": [
+     [
+      {
+       "t": "5 NAJLEPŠÍCH ZRUČNOSTÍ",
+       "bronze": true
+      }
+     ],
+     "KTORÉ SA NAUČIŤ",
+     [
+      {
+       "t": "PO DVADSIATKE",
+       "bronze": true
+      }
+     ]
+    ]
+   },
+   "hr": {
+    "lignes": [
+     [
+      {
+       "t": "5 NAJBOLJIH VJEŠTINA",
+       "bronze": true
+      }
+     ],
+     "ZA NAUČITI",
+     [
+      {
+       "t": "U DVADESETIMA",
+       "bronze": true
+      }
+     ]
+    ]
+   },
+   "sl": {
+    "lignes": [
+     [
+      {
+       "t": "5 NAJBOLJŠIH VEŠČIN",
+       "bronze": true
+      }
+     ],
+     "KI SE JIH NAUČIŠ",
+     [
+      {
+       "t": "PRI DVAJSETIH",
+       "bronze": true
+      }
+     ]
+    ]
+   },
+   "sv": {
+    "lignes": [
+     [
+      {
+       "t": "5 BÄSTA FÄRDIGHETERNA",
+       "bronze": true
+      }
+     ],
+     "ATT LÄRA SIG",
+     [
+      {
+       "t": "I 20-ÅRSÅLDERN",
+       "bronze": true
+      }
+     ]
+    ]
+   },
+   "hu": {
+    "lignes": [
+     [
+      {
+       "t": "5 LEGJOBB KÉPESSÉG",
+       "bronze": true
+      }
+     ],
+     "AMIT TANULJ MEG",
+     [
+      {
+       "t": "A HÚSZAS ÉVEIDBEN",
+       "bronze": true
+      }
+     ]
+    ]
+   },
+   "ro": {
+    "lignes": [
+     [
+      {
+       "t": "CELE MAI BUNE 5 ABILITĂȚI",
+       "bronze": true
+      }
+     ],
+     "DE ÎNVĂȚAT LA 20 DE ANI"
+    ]
+   },
+   "sr": {
+    "lignes": [
+     [
+      {
+       "t": "5 NAJBOLJIH VEŠTINA",
+       "bronze": true
+      }
+     ],
+     "KOJE TREBA NAUČITI",
+     [
+      {
+       "t": "U DVADESETIM",
+       "bronze": true
+      }
+     ]
+    ]
    }
   },
   {
@@ -427,6 +624,171 @@
      "date": "9 jaar geleden",
      "duree": "10:35",
      "avatar": "https://yt3.ggpht.com/9xxF9mKdzZUy4MoAZuUzmzQNwaw6vX4DnQ7uNBHcsGHRc6z0VfXtvx5bxD1ScErN5OdqLoZq=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "fi": {
+    "titre": [
+     "ALOITA",
+     "JUOKSEMINEN"
+    ],
+    "video": {
+     "id": "PIkOrBnxFuc",
+     "titre": "Opi oikea juoksutekniikka",
+     "chaine": "Yhteishyvä",
+     "vues": "113 t. katselukertaa",
+     "date": "12 vuotta sitten",
+     "duree": "2.21",
+     "avatar": "https://yt3.ggpht.com/Jpqf5LzU7d6bZ0pTO8KkJDpwfGOGJWGSRgiGXGNkIQV1E3mTvkT2-f-EM_rFxPY3KV3g6QlQLg=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "no": {
+    "titre": [
+     "BEGYNN Å",
+     "LØPE"
+    ],
+    "video": {
+     "id": "hQDvrwUdj4c",
+     "titre": "Slik får du riktig løpeteknikk!",
+     "chaine": "Löplabbet Norge",
+     "vues": "88k avspillinger",
+     "date": "for 7 år siden",
+     "duree": "2:28",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_mEiiUyqLtHkajcvDXJ8o0PDPC4448BRxtMNU6wAhBYjYo=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "et": {
+    "titre": [
+     "HAKKA",
+     "JOOKSMA"
+    ],
+    "video": {
+     "id": "EHH9-WHEDX8",
+     "titre": "Tiidrek Nurme jooksutunnid - Kuidas alustada jooksmisega 1. osa",
+     "chaine": "SEB Eesti",
+     "vues": "5,5 tuh vaatamist",
+     "date": "16 aasta eest",
+     "duree": "3:33",
+     "avatar": "https://yt3.ggpht.com/seNnG_INNo5NLQL4f9Ga5-QYYP34Fl9LJLbTfQ8bFtuZZ-BXc2fmanhJb0Hxlg9nF9mjB2Wbuw=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "lt": {
+    "titre": [
+     "PRADĖK",
+     "BĖGIOTI"
+    ],
+    "video": {
+     "id": "87VUEAJuvIA",
+     "titre": "Bėgimo mokyklėlė #1 Kaip pradėti bėgti?",
+     "chaine": "love streams running",
+     "vues": "19 tūkst. peržiūrų",
+     "date": "prieš 5 metus",
+     "duree": "16:43",
+     "avatar": "https://yt3.ggpht.com/dO-p3rbctho1wQZFLBJ4rWhjckpWEmRTT0OWRfnDscG9KMH5L_L8njnv1HReioPNE1YHFTgSVWo=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "sk": {
+    "titre": [
+     "ZAČNI",
+     "BEHAŤ"
+    ],
+    "video": {
+     "id": "kEZEkUH4ojI",
+     "titre": "Ako začať s behom? 10 tipov pre začínajúcich bežcov",
+     "chaine": "MTHIKER_SK",
+     "vues": "28 tis. zhliadnutí",
+     "date": "pred 4 rokmi",
+     "duree": "6:56",
+     "avatar": "https://yt3.ggpht.com/9Y7607PR3zGb7An7qgRg5bztOlq1saAqvpvEXoeKhMAKAndGXdx3_F9REa6JOGTrwFq1nuKPrj8=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "hr": {
+    "titre": [
+     "POČNI",
+     "TRČATI"
+    ],
+    "video": {
+     "id": "TP_R6Wu8HE8",
+     "titre": "Osnovna tehnika trčanja & najčešće trkačke greške",
+     "chaine": "Runnmore",
+     "vues": "111 tis. pregleda",
+     "date": "prije 6 godina",
+     "duree": "3:38",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_njj2Eb9GPtwVW9Ot4XsCQ6t95Hg03jDAxsg74f2FCSvA=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "sl": {
+    "titre": [
+     "ZAČNI",
+     "TEČI"
+    ],
+    "video": {
+     "id": "TkGD64ElpVM",
+     "titre": "Kako začeti teči? 5 bolj ali manj posrečenih nasvetov :)",
+     "chaine": "Urban Praprotnik",
+     "vues": "1,4 tis. ogledov",
+     "date": "pred 7 leti",
+     "duree": "1:23",
+     "avatar": "https://yt3.ggpht.com/fp4RQo4WtDWBtN7d0K9fMXcGYXrcmyjcQvHbNrgR8wbiE2kOr6EjfbWgQzmNnEA7LpDNSBCn=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "sv": {
+    "titre": [
+     "BÖRJA",
+     "SPRINGA"
+    ],
+    "video": {
+     "id": "7beMbZ5ax_o",
+     "titre": "LÖPNING - Bästa nybörjartipsen",
+     "chaine": "LöparLycka",
+     "vues": "19 388 visningar",
+     "date": "för 5 år sen",
+     "duree": "3:48",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_kMQZgQ1AeORwCb0rf1cqOd3wxSqzcIBJWQWOMpnPLIBQ=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "hu": {
+    "titre": [
+     "KEZDJ EL",
+     "FUTNI"
+    ],
+    "video": {
+     "id": "c9XFHSvjd5o",
+     "titre": "Hogyan kezdj el futni? - 23 tipp kezdő futóknak",
+     "chaine": "Futólépés",
+     "vues": "57 E megtekintés",
+     "date": "6 évvel ezelőtt",
+     "duree": "19:24",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_kzECXArR-TGIICHv0fkQ1vCyxR-ZThJD5-gLV4xyVFrg=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "ro": {
+    "titre": [
+     "ÎNCEPE",
+     "SĂ ALERGI"
+    ],
+    "video": {
+     "id": "P5tcsSHDso4",
+     "titre": "7 lucruri de care să ții cont dacă începi alergarea în 2026",
+     "chaine": "Nicu Aleargă",
+     "vues": "4 K de vizionări",
+     "date": "acum 1 an",
+     "duree": "6:10",
+     "avatar": "https://yt3.ggpht.com/KpWjGFp5rWsty9KnEfMVTq6Ce77SLZIMgn7JyWJD9dj5u_k8z-eWVbKcydSYwrdHsiikDiw1XA=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "sr": {
+    "titre": [
+     "POČNI",
+     "DA TRČIŠ"
+    ],
+    "video": {
+     "id": "2UKS_KLLy7Y",
+     "titre": "KAKO POČETI SA TRČANJEM: Pronašla sam motivaciju da promenim svoje navike + VEGANSKI PROTEINSKI ŠEJK",
+     "chaine": "Katarina Sharon",
+     "vues": "27 hilj. pregleda",
+     "date": "pre 5 godina",
+     "duree": "15.52",
+     "avatar": "https://yt3.ggpht.com/E11ADuVZdkQv-GPfuxcJ771uLu-fYSsvwz9eegzDWV445FW8rkBjROQ4wR-_vnENkd-XzMPOiA=s176-c-k-c0x00ffffff-no-rj"
     }
    }
   },
@@ -611,6 +973,171 @@
      "duree": "2:35",
      "avatar": "https://yt3.ggpht.com/ytc/AIdro_lwiN7gEUhzy_BdUjXIANi5M22wb3E7_7BBOi3mD72xUNs=s176-c-k-c0x00ffffff-no-rj"
     }
+   },
+   "fi": {
+    "titre": [
+     "OPI PELAAMAAN",
+     "SHAKKIA"
+    ],
+    "video": {
+     "id": "q2Se3AGVJDE",
+     "titre": "Shakin säännöt haltuun tämän videon kautta!",
+     "chaine": "Saulin Shakki",
+     "vues": "23 t. katselukertaa",
+     "date": "7 vuotta sitten",
+     "duree": "16.31",
+     "avatar": "https://yt3.ggpht.com/VqikIqyZ6OpQZHMke6w0TXnQbAQioFex8OpA1AfE1lWTavClvyg6_mP59Akab3fSAkFlBjhBug=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "no": {
+    "titre": [
+     "LÆR DEG",
+     "SJAKK"
+    ],
+    "video": {
+     "id": "V299mtn9Okg",
+     "titre": "Hvordan spiller man sjakk (del 1/5) - BRIKKENES BEVEGELSER",
+     "chaine": "Sjakktreneren",
+     "vues": "9,4k avspillinger",
+     "date": "for 8 år siden",
+     "duree": "8:24",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_lxA6rlqHJJgrSKBZqOI3keARBM7EM_Cx-wYI5mpXw9Mg=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "et": {
+    "titre": [
+     "MÄNGI",
+     "MALET"
+    ],
+    "video": {
+     "id": "K0xpelIi_nU",
+     "titre": "Terevisiooni malekool 1",
+     "chaine": "Eesti Rahvusringhääling",
+     "vues": "6,7 tuh vaatamist",
+     "date": "10 aasta eest",
+     "duree": "10:00",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_mF85r8dMMJ3s8xAbus085FZ8pOOcuDjX2ZRZGf1zDquw=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "lt": {
+    "titre": [
+     "ŽAISK",
+     "ŠACHMATAIS"
+    ],
+    "video": {
+     "id": "D9hlC-QFVBE",
+     "titre": "Didmeistrio patarimai: centro svarba šachmatuose",
+     "chaine": "Lietuvos šachmatų mokykla",
+     "vues": "4,6 tūkst. peržiūrų",
+     "date": "prieš 6 metus",
+     "duree": "01:14:21",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_mb4EE68VOkHooF-XhHaTbt-Zqk6TxLY8jKQd3o3hWlGA=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "sk": {
+    "titre": [
+     "NAUČ SA",
+     "HRAŤ ŠACH"
+    ],
+    "video": {
+     "id": "AKl3VWabZ2U",
+     "titre": "Obľúbená finta na začiatočníkov /pasce v otvorení/ 2020 |Bratislavská šachová akadémia|",
+     "chaine": "Sachova Akademia",
+     "vues": "40 tis. zhliadnutí",
+     "date": "pred 6 rokmi",
+     "duree": "6:16",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_nwEpz7WyW9vqnXzg89cdpz3N8mHkFis3g04zt9fct53w=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "hr": {
+    "titre": [
+     "NAUČI",
+     "IGRATI ŠAH"
+    ],
+    "video": {
+     "id": "SU9L8zmC9Z8",
+     "titre": "Pravila šaha 1. dio",
+     "chaine": "Učite šah s velemajstorom Jankovićem",
+     "vues": "15 tis. pregleda",
+     "date": "prije 5 godina",
+     "duree": "27:45",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_lmx8jSi1kBQwfujXGg94_B0Cf_BMk0lwcKbFqO-gr5BQ=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "sl": {
+    "titre": [
+     "NAUČI SE",
+     "IGRATI ŠAH"
+    ],
+    "video": {
+     "id": "Gfm1vwVs3nM",
+     "titre": "(SLO) osnove šahovske taktike",
+     "chaine": "Šahovski Kmet",
+     "vues": "3,1 tis. ogledov",
+     "date": "pred 7 leti",
+     "duree": "13:37",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_nhopaIMutdzNOMQ65VUvZTZzLqKKAFfuAcAf_czQJ9kQ=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "sv": {
+    "titre": [
+     "SPELA",
+     "SCHACK"
+    ],
+    "video": {
+     "id": "AoK4H_8bkv8",
+     "titre": "Schackfyran för nybörjare   Del 1",
+     "chaine": "Schack i skolan",
+     "vues": "101 595 visningar",
+     "date": "för 12 år sen",
+     "duree": "19:18",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_n0hsLdkzybeLxwqVP9fbPQi_X8TQdA7nO3ERvX81s=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "hu": {
+    "titre": [
+     "TANULJ MEG",
+     "SAKKOZNI"
+    ],
+    "video": {
+     "id": "44yI-8sUWz4",
+     "titre": "Hogyan kell sakkozni? - Játékszabályok",
+     "chaine": "video LCZ",
+     "vues": "130 E megtekintés",
+     "date": "8 évvel ezelőtt",
+     "duree": "45:15",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_mtvoyfkol_VcNslvSu4JC-Lo_IkqTWJ4OS_aabkogWlg=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "ro": {
+    "titre": [
+     "ÎNVAȚĂ SĂ",
+     "JOCI ȘAH"
+    ],
+    "video": {
+     "id": "C27Ih6c03bs",
+     "titre": "Cum se muta piesele in jocul de SAH ???",
+     "chaine": "SAHISTII ROMANIEI",
+     "vues": "94 K de vizionări",
+     "date": "acum 5 ani",
+     "duree": "5:17",
+     "avatar": "https://yt3.ggpht.com/7_ZB7L9o7yxUA2ghJqiHiORVi8md0OVkomVMtaiSP-IHnFLIfFNzXcouYQOqUYaJEvt8P8iekfM=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "sr": {
+    "titre": [
+     "NAUČI DA",
+     "IGRAŠ ŠAH"
+    ],
+    "video": {
+     "id": "hMr58ok-jhI",
+     "titre": "Šta treba raditi u otvaranju, a šta ne?! (PRINCIPI OTVARANJA)",
+     "chaine": "Šah Klub Pobednik",
+     "vues": "136 hilj. pregleda",
+     "date": "pre 6 godina",
+     "duree": "13.20",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_kjBA5upHpUrthDa14X-VDRz16APU8qJJ8BImB4w4chGQ=s176-c-k-c0x00ffffff-no-rj"
+    }
    }
   },
   {
@@ -769,6 +1296,149 @@
      "texte": [
       "wat ik open",
       "in plaats van te scrollen."
+     ]
+    }
+   },
+   "fi": {
+    "titre": [
+     "PYSY UTELIAANA",
+     "JOKA PÄIVÄ"
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "mitä avaan",
+      "selaamisen sijaan."
+     ]
+    }
+   },
+   "no": {
+    "titre": [
+     "VÆR NYSGJERRIG",
+     "HVER DAG"
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "det jeg åpner",
+      "i stedet for å scrolle."
+     ]
+    }
+   },
+   "et": {
+    "titre": [
+     "OLE IGA PÄEV",
+     "UUDISHIMULIK"
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "mida ma avan",
+      "kerimise asemel."
+     ]
+    }
+   },
+   "lt": {
+    "titre": [
+     "BŪK SMALSUS",
+     "KASDIEN"
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "ką atidarau",
+      "vietoj naršymo."
+     ]
+    }
+   },
+   "sk": {
+    "titre": [
+     "BUĎ ZVEDAVÝ",
+     "KAŽDÝ DEŇ"
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "čo otváram",
+      "namiesto scrollovania."
+     ]
+    }
+   },
+   "hr": {
+    "titre": [
+     "BUDI ZNATIŽELJAN",
+     "SVAKI DAN"
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "ono što otvaram",
+      "umjesto skrolanja."
+     ]
+    }
+   },
+   "sl": {
+    "titre": [
+     "BODI RADOVEDEN",
+     "VSAK DAN"
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "kar odprem",
+      "namesto skrolanja."
+     ]
+    }
+   },
+   "sv": {
+    "titre": [
+     "VAR NYFIKEN",
+     "VARJE DAG"
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "det jag öppnar",
+      "i stället för att scrolla."
+     ]
+    }
+   },
+   "hu": {
+    "titre": [
+     "LÉGY KÍVÁNCSI",
+     "MINDEN NAP"
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "ezt nyitom meg",
+      "görgetés helyett."
+     ]
+    }
+   },
+   "ro": {
+    "titre": [
+     "FII CURIOS",
+     "ÎN FIECARE ZI"
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "ce deschid",
+      "în loc să dau scroll."
+     ]
+    }
+   },
+   "sr": {
+    "titre": [
+     "BUDI RADOZNAO",
+     "SVAKI DAN"
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "ono što otvaram",
+      "umesto skrolovanja."
      ]
     }
    }
@@ -953,6 +1623,171 @@
      "date": "6 jaar geleden",
      "duree": "8:36",
      "avatar": "https://yt3.ggpht.com/ytc/AIdro_kCKn6LQ-edV0C5Vz_zf_yCojT6qcZROEClBPxIDd8zIg=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "fi": {
+    "titre": [
+     "OPI",
+     "SKEITTAAMAAN"
+    ],
+    "video": {
+     "id": "qv1VGlIMGj0",
+     "titre": "SKEITTAAMISEN PERUSTEET",
+     "chaine": "FromTheBushes",
+     "vues": "288 t. katselukertaa",
+     "date": "10 vuotta sitten",
+     "duree": "6.05",
+     "avatar": "https://yt3.ggpht.com/qW9VOd1zzLlsZgjVN06y1jTHmR_etNJXAYhNm4Mbq1osVCfouY0rvLUjBOqnxXfG8S-_ffH_6g=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "no": {
+    "titre": [
+     "LÆR DEG Å GÅ",
+     "PÅ SKØYTER"
+    ],
+    "video": {
+     "id": "4BF3UQnFpXg",
+     "titre": "Lær riktig teknikk på skøyter",
+     "chaine": "coopnorge",
+     "vues": "25k avspillinger",
+     "date": "for 8 år siden",
+     "duree": "0:44",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_kpoOA1-66uyk8qcc6HoaRhc_csFuPTeVefoEYYlfkVui0=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "et": {
+    "titre": [
+     "ÕPI",
+     "UISUTAMA"
+    ],
+    "video": {
+     "id": "PQoCWv6cQp8",
+     "titre": "Uisuplats - soovitused algajatele",
+     "chaine": "iRestartee",
+     "vues": "1,7 tuh vaatamist",
+     "date": "14 aasta eest",
+     "duree": "1:50",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_mMahszO-klDewDuIMW0I_Dre-9mqxuAker4eDXczapTw=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "lt": {
+    "titre": [
+     "IŠMOK VAŽIUOTI",
+     "RIEDLENTE"
+    ],
+    "video": {
+     "id": "4j0zbZHh3iM",
+     "titre": "Kaip pradeti vaziuoti riedlente. Detalus SKATE pradziamokslis",
+     "chaine": "Deividas Karvelis",
+     "vues": "5,7 tūkst. peržiūrų",
+     "date": "prieš 5 metus",
+     "duree": "10:45",
+     "avatar": "https://yt3.ggpht.com/K-F2UQnpBy5ZXAUzs-TXw9QU2LugjjjCts2F8wxQSmXaCVJI5uBgEulOjNMNEbURcmGm2rPPSA=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "sk": {
+    "titre": [
+     "NAUČ SA",
+     "ŽONGLOVAŤ"
+    ],
+    "video": {
+     "id": "HggTn1oFSVs",
+     "titre": "Ako žonglovať s 3 loptičkami - svk verzia",
+     "chaine": "Mižu Juggle.sk",
+     "vues": "33 tis. zhliadnutí",
+     "date": "pred 16 rokmi",
+     "duree": "4:13",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_lKJt20AZPgZBkaMyeAC1WB701STwVHEPbyH2g-esQeZg=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "hr": {
+    "titre": [
+     "NAUČI",
+     "SKEJTATI"
+    ],
+    "video": {
+     "id": "LNkY8PnF0qY",
+     "titre": "KAKO SE PRAVILNO VOZITI NA SKEJTU ?!",
+     "chaine": "ActionAnte",
+     "vues": "17 tis. pregleda",
+     "date": "prije 6 godina",
+     "duree": "2:48",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_mcXxmDHp8V43JzxLhIpi3C4m6x05CyBxhKmxh3zQJGMzw=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "sl": {
+    "titre": [
+     "NAUČI SE",
+     "ŽONGLIRATI"
+    ],
+    "video": {
+     "id": "2PMTMRWod9s",
+     "titre": "Kako ŽONGLIRATI s 3 žogicami - postopen vodič!",
+     "chaine": "Nik Škrlec",
+     "vues": "90 tis. ogledov",
+     "date": "pred 9 leti",
+     "duree": "7:35",
+     "avatar": "https://yt3.ggpht.com/bcc8ZDr84ZrNPLLJgFDm2dq_WJo_XAi0327VYBtUDvcmGC9-poNfFIubq9OKSStm3b4u62eH=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "sv": {
+    "titre": [
+     "LÄR DIG ÅKA",
+     "SKATEBOARD"
+    ],
+    "video": {
+     "id": "CYTIlY6cGjw",
+     "titre": "Grunderna för att börja åka skateboard",
+     "chaine": "Sveriges Skateboardförbund",
+     "vues": "9 445 visningar",
+     "date": "för 2 år sen",
+     "duree": "3:08",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_kzcpKHbahgEVFlmYMcgdXdKwze-68xzGm0qIaGOF5JObc=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "hu": {
+    "titre": [
+     "TANULJ MEG",
+     "GÖRDESZKÁZNI"
+    ],
+    "video": {
+     "id": "yVPARwYfJi4",
+     "titre": "Gördeszka alapok, azaz hogyan kezdjünk el gördeszkázni",
+     "chaine": "Skate Morvay Gergely",
+     "vues": "81 E megtekintés",
+     "date": "12 évvel ezelőtt",
+     "duree": "3:07",
+     "avatar": "https://yt3.ggpht.com/BroKvZD9IdvqmrK67yWILxd_zK4ybAXxm4FIN4ngPC2fnS9Hq_pfDRuethR-SWWVn86naAQntw=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "ro": {
+    "titre": [
+     "ÎNVAȚĂ SĂ MERGI",
+     "PE SKATEBOARD"
+    ],
+    "video": {
+     "id": "UJTHDi4VgZs",
+     "titre": "TUTORIAL : Primii pași pe placa de freestyle  / Part 1",
+     "chaine": "Marius Constantin",
+     "vues": "12 K de vizionări",
+     "date": "acum 4 ani",
+     "duree": "9:11",
+     "avatar": "https://yt3.ggpht.com/4qpZU82QexhNDt-c_PouGLt-Q3aUNoJpKScGnCuDkTyCQOUnrJ98XN4ud2eStwzY1Wn_qSBrtQ=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "sr": {
+    "titre": [
+     "NAUČI DA VOZIŠ",
+     "SKEJT"
+    ],
+    "video": {
+     "id": "cHK180EPQ3w",
+     "titre": "MŠS 1 Mala Škola Skejta",
+     "chaine": "Pedja Marcikic",
+     "vues": "9,4 hilj. pregleda",
+     "date": "pre 6 godina",
+     "duree": "6.03",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_mh7VrMOLJVz0kxIsDA7utIz4KzDcBSDiOh5tW5awWYKA=s176-c-k-c0x00ffffff-no-rj"
     }
    }
   }

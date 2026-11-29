@@ -390,7 +390,8 @@ Migration 0270 (tiers par application, additive ; parties A puis B) :
 Constantes : Sophia = `00000000-0000-4000-8000-000000000001`,
 micabo = `00000000-0000-4000-8000-000000000002` (supprimée en 0257, recréée
 INACTIVE en 0272), Unswipe = `00000000-0000-4000-8000-000000000003` (0258),
-Atala = `00000000-0000-4000-8000-000000000004` (0764, INACTIVE). La liste de
+Atala = `00000000-0000-4000-8000-000000000004` (0764, INACTIVE), Artura =
+`…0005` (0846), Calyra = `…0006` (0879, INACTIVE). La liste de
 référence est le catalogue (`src/features/moteur/catalogueApplications.ts`).
 
 Logique pure partagée : `src/features/moteur/multiApp.ts` (tests vitest) et sa

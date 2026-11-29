@@ -39,6 +39,7 @@ export const THEME_ATTENDU: Readonly<Record<string, { theme: ThemeMots; suffixe:
   atala: { theme: "running", suffixe: "_run" },
   artura: { theme: "art", suffixe: "_art" },
   micabo: { theme: "etude", suffixe: "_study" },
+  calyra: { theme: "nutrition", suffixe: "_fit" },
 };
 
 /**
@@ -51,12 +52,14 @@ export const THEME_ATTENDU: Readonly<Record<string, { theme: ThemeMots; suffixe:
 export const EXEMPLES_VARIES: Readonly<Partial<Record<ThemeMots, readonly string[]>>> = {
   running: ["emma.mrtn04", "itsleaa217", "clara_bonnet482", "lou2003.sunday", "slow.mornings914"],
   art: ["chloe.drnd07", "ines.museum2002", "itsjulia318", "sunday.frames461", "lou_canvas88"],
+  nutrition: ["emma.mrtn04", "itsleaa217", "theo.meals2001", "sunday.bowls461", "lou_kitchen88"],
 };
 
 /** Un @ d'exemple par thème, pour montrer à quoi ressembleront les comptes du label. */
 export const EXEMPLE_HANDLE: Readonly<Record<ThemeMots, string>> = {
   running: "emma.mrtn04",
   art: "chloe.drnd07",
+  nutrition: "theo.meals2001",
   etude: "lea.revisions318",
   carriere: "emma.career204",
   psycho: "noah.mind611",

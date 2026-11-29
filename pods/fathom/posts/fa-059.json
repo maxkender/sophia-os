@@ -18,7 +18,9 @@
   "pl": "3 umiejętności, dzięki którym wypadasz mądrzej",
   "ro": "3 abilități care te fac să pari mai inteligent",
   "sv": "3 färdigheter som får dig att verka smartare",
-  "tr": "Seni daha zeki gösteren 3 beceri"
+  "tr": "Seni daha zeki gösteren 3 beceri",
+  "fi": "3 taitoa, joilla näytät fiksummalta",
+  "no": "3 ferdigheter som får deg til å virke smartere"
  },
  "legendes": {
   "en": "3 Skills That Make You Look Smarter #selfimprovement #learnontiktok #skills",
@@ -37,13 +39,15 @@
   "pl": "3 umiejętności, dzięki którym wypadasz mądrzej #umiejętności #rozwójosobisty #nauka",
   "ro": "3 abilități care te fac să pari mai inteligent #abilități #dezvoltarepersonală #învățare",
   "sv": "3 färdigheter som får dig att verka smartare #färdigheter #självutveckling #lärande",
-  "tr": "Seni daha zeki gösteren 3 beceri #beceriler #kişiselgelişim #öğrenme"
+  "tr": "Seni daha zeki gösteren 3 beceri #beceriler #kişiselgelişim #öğrenme",
+  "fi": "3 taitoa, joilla näytät fiksummalta #itsensäkehittäminen #oppiminen #taidot",
+  "no": "3 ferdigheter som får deg til å virke smartere #selvutvikling #læring #ferdigheter"
  },
  "musique": {
   "titre": "audio originale",
   "url": "https://www.tiktok.com/music/audio-originale-7637183379980471062"
  },
- "notes": "cta B. Full test (jauge BLEO du 09/11) : accroche neuve au format liste de @fathom0g (« 3 Skills That Make You Look Smarter »), jamais faite chez nous. Étapes : calcul mental, lecture rapide, Sophia, frappe rapide. Langues des comptes du label (en, de, it, pt-BR, es-419), vidéos natives par langue.",
+ "notes": "cta B. Full test (jauge BLEO du 09/11) : accroche neuve au format liste de @fathom0g (« 3 Skills That Make You Look Smarter »), jamais faite chez nous. Étapes : calcul mental, lecture rapide, Sophia, frappe rapide. Langues des comptes du label (en, de, it, pt-BR, es-419), vidéos natives par langue. 29/11 : ajouté en fi et no (rattrapage), cta B. no : le calcul mental devient les pourcentages de tête, et la frappe rapide devient le discours sans préparation (pas de vidéo norvégienne native sur la frappe).",
  "slides": [
   {
    "type": "couverture",
@@ -336,6 +340,40 @@
       }
      ]
     ]
+   },
+   "fi": {
+    "lignes": [
+     [
+      {
+       "t": "3 TAITOA",
+       "bronze": true
+      }
+     ],
+     "JOILLA NÄYTÄT",
+     [
+      {
+       "t": "FIKSUMMALTA",
+       "bronze": true
+      }
+     ]
+    ]
+   },
+   "no": {
+    "lignes": [
+     [
+      {
+       "t": "3 FERDIGHETER",
+       "bronze": true
+      }
+     ],
+     "SOM FÅR DEG TIL Å",
+     [
+      {
+       "t": "VIRKE SMARTERE",
+       "bronze": true
+      }
+     ]
+    ]
    }
   },
   {
@@ -592,6 +630,36 @@
      "date": "1 ay önce",
      "duree": "8:58",
      "avatar": "https://yt3.ggpht.com/gSCyvKIg29AcMEcmVBZBlAfffmtjT3mSgYo3FV-cPjjDHWPHDHChEWDDVs_jj0DUuOe76myeC8o=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "fi": {
+    "titre": [
+     "LASKE",
+     "PÄÄSSÄ"
+    ],
+    "video": {
+     "id": "Un6bbCa4ssc",
+     "titre": "Päässälaskutekniikoita",
+     "chaine": "Yommat!",
+     "vues": "12 t. katselukertaa",
+     "date": "10 vuotta sitten",
+     "duree": "7.04",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_llccKjcqAbfTHarL4sJaiiUH7-tbfFRSVXxRsB3VFhdw=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "no": {
+    "titre": [
+     "REGN PROSENT",
+     "I HODET"
+    ],
+    "video": {
+     "id": "Ag4oANLd5ds",
+     "titre": "Regne prosent ved bruk av hoderegning",
+     "chaine": "Frode Abila Fosse",
+     "vues": "1,6k avspillinger",
+     "date": "for 5 år siden",
+     "duree": "6:09",
+     "avatar": "https://yt3.ggpht.com/rhmwdFSfoDp23_OPj2o52USzNZj6ioDH7d_M_ab_BE9eIv4BJI_j45DLdKrFtY_8CaCNr03TWg=s176-c-k-c0x00ffffff-no-rj"
     }
    }
   },
@@ -851,6 +919,36 @@
      "duree": "17:01",
      "avatar": "https://yt3.ggpht.com/uCS_szCsKpaaeM7TVqjdNR9kuNbPv8nEtQxZ4m3mvrvKE_dX0l7_LQagL0coh-AX0pscoWTLPA=s176-c-k-c0x00ffffff-no-rj"
     }
+   },
+   "fi": {
+    "titre": [
+     "LUE",
+     "NOPEAMMIN"
+    ],
+    "video": {
+     "id": "U8IbLTBuEXg",
+     "titre": "Pikalukeminen I, 20172",
+     "chaine": "Ilkka Liukas",
+     "vues": "2 t. katselukertaa",
+     "date": "9 vuotta sitten",
+     "duree": "2.47",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_l9eP2DubxGqWrnoBD9xLCpqSFq0S7tES0l_sdqEjFQAA=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "no": {
+    "titre": [
+     "LES",
+     "RASKERE"
+    ],
+    "video": {
+     "id": "yQGJ3sAIkhA",
+     "titre": "HurtigLesing - Hvordan lese gjennom pensum tre ganger i løpet av en halv time",
+     "chaine": "ToppkarakterSystemet",
+     "vues": "1,5k avspillinger",
+     "date": "for 13 år siden",
+     "duree": "1:49",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_l-ZQzSrtHqn2buxWW25S4TOcF65AzQLHd01DzS-kwC9A=s176-c-k-c0x00ffffff-no-rj"
+    }
    }
   },
   {
@@ -1074,6 +1172,32 @@
      "texte": [
       "günde 5 dakika,",
       "her şeyden biraz bilmek için."
+     ]
+    }
+   },
+   "fi": {
+    "titre": [
+     "TIEDÄ VÄHÄN",
+     "KAIKESTA"
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "5 minuuttia päivässä",
+      "tietääksesi vähän kaikesta."
+     ]
+    }
+   },
+   "no": {
+    "titre": [
+     "KUNNE LITT",
+     "OM ALT"
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "5 minutter om dagen",
+      "for å kunne litt om alt."
      ]
     }
    }
@@ -1333,6 +1457,36 @@
      "date": "6 yıl önce",
      "duree": "12:20",
      "avatar": "https://yt3.ggpht.com/ifekyx6NyK6B0siwBwS0gLnh7JTgu7WY8980ljAwvtq8R5bjevtsc5pkWjsX7aDxot0_ebnO_A=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "fi": {
+    "titre": [
+     "KIRJOITA",
+     "NOPEAMMIN"
+    ],
+    "video": {
+     "id": "oqsOQLTSd4c",
+     "titre": "Kymmensormijärjestelmän opettelu, viikko 1: perusrivi asdfjklö",
+     "chaine": "Riku Järvinen",
+     "vues": "23 t. katselukertaa",
+     "date": "13 vuotta sitten",
+     "duree": "3.21",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_k9AOpzFOK_jJ531Gqw9XID-0cOGqCIJD8tF0FgKQ_izVyt=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "no": {
+    "titre": [
+     "HOLD EN TALE",
+     "UTEN FORBEREDELSE"
+    ],
+    "video": {
+     "id": "Du61bRY8ns8",
+     "titre": "Slik holder du en god, kort og konsis tale – uten forberedelser!",
+     "chaine": "Christian Eek-Jensen",
+     "vues": "16k avspillinger",
+     "date": "for 8 år siden",
+     "duree": "2:08",
+     "avatar": "https://yt3.ggpht.com/ChlTx4Ox4fvgVVTfB5D9MhBMaP2KBtoN38O7AfhA08Tp6Ncmd0dDV1iev5urIbdJ26f9_Rtp=s176-c-k-c0x00ffffff-no-rj"
     }
    }
   }

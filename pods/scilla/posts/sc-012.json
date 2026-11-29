@@ -8,7 +8,13 @@
   "es": "Cómo los cuadros que te gustan revelan lo que estás buscando",
   "pt-BR": "Como as pinturas que você ama revelam o que você procura",
   "nl": "Hoe de schilderijen waar je van houdt verraden wat je zoekt",
-  "pl": "Jak obrazy, które kochasz, zdradzają, czego szukasz"
+  "pl": "Jak obrazy, które kochasz, zdradzają, czego szukasz",
+  "tr": "Sevdiğin tablolar ne aradığını nasıl ele veriyor",
+  "sr": "Kako slike koje voliš otkrivaju šta tražiš",
+  "cs": "Jak obrazy, které miluješ, prozrazují, co hledáš",
+  "ro": "Ce dezvăluie tablourile pe care le iubești despre ce cauți",
+  "hu": "Mit árulnak el a kedvenc festményeid arról, mit keresel",
+  "lv": "Kā gleznas, ko tu mīli, atklāj, ko tu meklē"
  },
  "legendes": {
   "en": "tell me which one you are 👇\n#art #paintings #arthistory #museum #slowliving",
@@ -18,7 +24,13 @@
   "es": "dime cuál eres 👇\n#arte #pintura #historiadelarte #museo #slowliving",
   "pt-BR": "me conta qual é você 👇\n#arte #pintura #historiadaarte #museu #slowliving",
   "nl": "vertel me welke jij bent 👇\n#kunst #schilderijen #kunstgeschiedenis #museum #slowliving",
-  "pl": "napisz, który to ty 👇\n#sztuka #malarstwo #historiasztuki #muzeum #slowliving"
+  "pl": "napisz, który to ty 👇\n#sztuka #malarstwo #historiasztuki #muzeum #slowliving",
+  "tr": "hangisi olduğunu söyle 👇\n#sanat #tablolar #sanattarihi #müze #slowliving",
+  "sr": "reci mi gde se pronalaziš 👇\n#umetnost #slike #istorijaumetnosti #muzej #slowliving",
+  "cs": "napiš mi, který typ jsi 👇\n#umění #obrazy #dějinyumění #muzeum #slowliving",
+  "ro": "spune-mi care ești tu 👇\n#artă #picturi #istoriaartei #muzeu #slowliving",
+  "hu": "mondd meg, te melyik vagy 👇\n#művészet #festmények #művészettörténet #múzeum #slowliving",
+  "lv": "pastāsti, kurš no šiem ir par tevi 👇\n#māksla #gleznas #mākslasvēsture #muzejs #slowliving"
  },
  "musique": {
   "titre": "Deep in a Wave",
@@ -97,6 +109,24 @@
    },
    "pl": {
     "titre": "Jak obrazy, które kochasz, zdradzają, {czego szukasz}"
+   },
+   "tr": {
+    "titre": "Sevdiğin tablolar {ne aradığını} nasıl ele veriyor"
+   },
+   "sr": {
+    "titre": "Kako slike koje voliš otkrivaju {šta tražiš}"
+   },
+   "cs": {
+    "titre": "Jak obrazy, které miluješ, prozrazují, {co hledáš}"
+   },
+   "ro": {
+    "titre": "Ce dezvăluie tablourile pe care le iubești despre {ce cauți}"
+   },
+   "hu": {
+    "titre": "Mit árulnak el a kedvenc festményeid arról, {mit keresel}"
+   },
+   "lv": {
+    "titre": "Kā gleznas, ko tu mīli, atklāj, {ko tu meklē}"
    }
   },
   {
@@ -133,6 +163,30 @@
    "pl": {
     "titre": "Jeśli kochasz pejzaże",
     "texte": "Szukasz miejsca, żeby odetchnąć. Droga, kilka drzew, dom w oddali: Sisley nigdy nie wypełnia całego płótna, zostawia ci wyjście."
+   },
+   "tr": {
+    "titre": "Manzaraları seviyorsan",
+    "texte": "Nefes alacak alan arıyorsun. Bir yol, birkaç ağaç, uzakta bir ev: Sisley tuvalin tamamını asla doldurmaz, sana bir çıkış yolu bırakır."
+   },
+   "sr": {
+    "titre": "Ako voliš pejzaže",
+    "texte": "Tražiš prostor da dišeš. Put, nekoliko stabala, kuća u daljini: Sisli nikad ne ispunjava celo platno, ostavlja ti izlaz."
+   },
+   "cs": {
+    "titre": "Pokud miluješ krajiny",
+    "texte": "Hledáš prostor k nadechnutí. Cesta, pár stromů, vzdálený dům: Sisley nikdy nezaplní celé plátno, nechá ti únikovou cestu."
+   },
+   "ro": {
+    "titre": "Dacă iubești peisajele",
+    "texte": "Cauți loc să respiri. Un drum, câțiva copaci, o casă departe: Sisley nu umple niciodată toată pânza, îți lasă o cale de ieșire."
+   },
+   "hu": {
+    "titre": "Ha a tájképeket szereted",
+    "texte": "Helyet keresel, ahol fellélegezhetsz. Egy út, néhány fa, egy ház a távolban: Sisley sosem tölti ki az egész vásznat, mindig hagy egy kiutat."
+   },
+   "lv": {
+    "titre": "Ja tu mīli ainavas",
+    "texte": "Tu meklē vietu, kur elpot. Ceļš, daži koki, tāla māja: Sislejs nekad nepiepilda visu audeklu, viņš atstāj tev izeju."
    }
   },
   {
@@ -169,6 +223,30 @@
    "pl": {
     "titre": "Jeśli kochasz portrety",
     "texte": "Szukasz kogoś, kto naprawdę cię widzi. Toulouse-Lautrec uchwycił pannę Nys kilkoma szybkimi kreskami i jest bardziej żywa niż większość zdjęć."
+   },
+   "tr": {
+    "titre": "Portreleri seviyorsan",
+    "texte": "Seni gerçekten gören birini arıyorsun. Toulouse-Lautrec Matmazel Nys'i birkaç hızlı çizgiyle yakaladı ve çoğu fotoğraftan daha canlı."
+   },
+   "sr": {
+    "titre": "Ako voliš portrete",
+    "texte": "Tražiš nekoga ko te zaista vidi. Tuluz-Lotrek je gospođicu Nis uhvatio u nekoliko brzih linija, i življa je od većine fotografija."
+   },
+   "cs": {
+    "titre": "Pokud miluješ portréty",
+    "texte": "Hledáš někoho, kdo tě doopravdy vidí. Toulouse-Lautrec zachytil slečnu Nys pár rychlými tahy a je živější než většina fotek."
+   },
+   "ro": {
+    "titre": "Dacă iubești portretele",
+    "texte": "Cauți pe cineva care să te vadă cu adevărat. Toulouse-Lautrec a prins-o pe Mademoiselle Nys în câteva linii rapide, și e mai vie decât majoritatea fotografiilor."
+   },
+   "hu": {
+    "titre": "Ha a portrékat szereted",
+    "texte": "Valakit keresel, aki tényleg lát téged. Toulouse-Lautrec néhány gyors vonallal kapta el Nys kisasszonyt, és elevenebb, mint a legtöbb fotó."
+   },
+   "lv": {
+    "titre": "Ja tu mīli portretus",
+    "texte": "Tu meklē kādu, kas tevi patiesi redz. Tulūzs-Lotreks dažās ātrās līnijās notvēra mademuazelu Nisu, un viņa ir dzīvāka par lielāko daļu fotogrāfiju."
    }
   },
   {
@@ -205,6 +283,30 @@
    "pl": {
     "titre": "Jeśli kochasz tłoczne sceny",
     "texte": "Szukasz historii. Rosa Bonheur wciąż wracała na paryski targ koński, żeby go szkicować. Na nowo uczę się patrzeć, obraz po obrazie, w aplikacji Artura."
+   },
+   "tr": {
+    "titre": "Kalabalık sahneleri seviyorsan",
+    "texte": "Hikâyeler arıyorsun. Rosa Bonheur, Paris at pazarının eskizini çizmek için oraya tekrar tekrar gitti. Artura'da her seferinde bir tabloyla yeniden bakmayı öğrendim."
+   },
+   "sr": {
+    "titre": "Ako voliš žive scene",
+    "texte": "Tražiš priče. Roza Boner se iznova vraćala na pariski konjski sajam da ga skicira. U aplikaciji Artura ponovo učim da gledam, sliku po sliku."
+   },
+   "cs": {
+    "titre": "Pokud miluješ rušné scény",
+    "texte": "Hledáš příběhy. Rosa Bonheur se na pařížský koňský trh vracela pořád dokola, aby ho kreslila. V aplikaci Artura se znovu učím dívat, obraz po obrazu."
+   },
+   "ro": {
+    "titre": "Dacă iubești scenele pline",
+    "texte": "Cauți povești. Rosa Bonheur s-a întors iar și iar la târgul de cai din Paris ca să-l schițeze. Am reînvățat să privesc, câte un tablou pe rând, pe Artura."
+   },
+   "hu": {
+    "titre": "Ha a nyüzsgő jeleneteket szereted",
+    "texte": "Történeteket keresel. Rosa Bonheur újra és újra visszament a párizsi lóvásárra, hogy vázlatokat készítsen. Az Artura alkalmazásban tanultam meg újra nézni, festményről festményre."
+   },
+   "lv": {
+    "titre": "Ja tu mīli rosīgas ainas",
+    "texte": "Tu meklē stāstus. Roza Bonēra atkal un atkal devās uz Parīzes zirgu tirgu to skicēt. Lietotnē Artura es no jauna iemācījos skatīties – pa vienai gleznai."
    }
   },
   {
@@ -241,6 +343,30 @@
    "pl": {
     "titre": "Jeśli kochasz martwe natury",
     "texte": "Szukasz spokoju w małych rzeczach. Czajniczek, kilka mango, biały obrus: Gauguin nadaje stołowi do śniadania wagę całego pejzażu."
+   },
+   "tr": {
+    "titre": "Natürmortları seviyorsan",
+    "texte": "Küçük şeylerde huzur arıyorsun. Bir çaydanlık, birkaç mango, beyaz bir örtü: Gauguin bir kahvaltı masasına koca bir manzaranın ağırlığını veriyor."
+   },
+   "sr": {
+    "titre": "Ako voliš mrtvu prirodu",
+    "texte": "Tražiš mir u malim stvarima. Čajnik, nekoliko manga, beli stolnjak: Gogen stolu za doručak daje težinu celog pejzaža."
+   },
+   "cs": {
+    "titre": "Pokud miluješ zátiší",
+    "texte": "Hledáš klid v malých věcech. Konvice, pár mang, bílý ubrus: Gauguin dává snídaňovému stolu váhu celé krajiny."
+   },
+   "ro": {
+    "titre": "Dacă iubești naturile statice",
+    "texte": "Cauți liniștea din lucrurile mici. Un ceainic, câteva mango, o față de masă albă: Gauguin dă unei mese de mic-dejun greutatea unui peisaj întreg."
+   },
+   "hu": {
+    "titre": "Ha a csendéleteket szereted",
+    "texte": "Nyugalmat keresel az apró dolgokban. Egy teáskanna, néhány mangó, egy fehér terítő: Gauguin egy reggelizőasztalnak egy egész táj súlyát adja."
+   },
+   "lv": {
+    "titre": "Ja tu mīli klusās dabas",
+    "texte": "Tu meklē mieru sīkumos. Tējkanna, daži mango, balts galdauts: Gogēns brokastu galdam piešķir veselas ainavas svaru."
    }
   }
  ],

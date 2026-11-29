@@ -14,7 +14,13 @@
   "es": "Qué mirar según lo que está haciendo tu mente",
   "pt-BR": "O que olhar de acordo com o que sua cabeça está fazendo",
   "nl": "Waar je naar kunt kijken, afhankelijk van wat je hoofd aan het doen is",
-  "pl": "Na co patrzeć w zależności od tego, co robi twoja głowa"
+  "pl": "Na co patrzeć w zależności od tego, co robi twoja głowa",
+  "tr": "Zihninin ne yaptığına göre neye bakmalısın",
+  "sr": "Šta da gledaš prema tome šta ti um radi",
+  "cs": "Na co se dívat podle toho, co dělá tvoje hlava",
+  "ro": "La ce să te uiți în funcție de ce face mintea ta",
+  "hu": "Mit nézz aszerint, mi zajlik épp a fejedben",
+  "lv": "Uz ko skatīties atkarībā no tā, ko dara tavs prāts"
  },
  "legendes": {
   "en": "which one is your mind today?\n#art #paintings #arthistory #slowliving #overthinking",
@@ -24,7 +30,13 @@
   "es": "¿cuál es tu mente hoy?\n#arte #pintura #historiadelarte #slowliving #pensamientos",
   "pt-BR": "qual é a sua cabeça hoje?\n#arte #pintura #historiadaarte #slowliving #pensamentos",
   "nl": "welke is jouw hoofd vandaag?\n#kunst #schilderijen #kunstgeschiedenis #slowliving #gedachten",
-  "pl": "która to dziś twoja głowa?\n#sztuka #malarstwo #historiasztuki #slowliving #myśli"
+  "pl": "która to dziś twoja głowa?\n#sztuka #malarstwo #historiasztuki #slowliving #myśli",
+  "tr": "bugün zihnin hangisi?\n#sanat #tablolar #sanattarihi #slowliving #fazladüşünmek",
+  "sr": "kakav ti je um danas?\n#umetnost #slike #istorijaumetnosti #slowliving #preteranorazmišljanje",
+  "cs": "co dneska dělá tvoje hlava?\n#umění #obrazy #dějinyumění #slowliving #přemýšlení",
+  "ro": "cum e mintea ta azi?\n#artă #picturi #istoriaartei #slowliving #preamultegânduri",
+  "hu": "ma épp melyik a te fejed?\n#művészet #festmények #művészettörténet #slowliving #túlgondolás",
+  "lv": "kāds šodien ir tavs prāts?\n#māksla #gleznas #mākslasvēsture #slowliving #prātošana"
  },
  "musique": {
   "titre": "Much Better Off",
@@ -103,6 +115,24 @@
    },
    "pl": {
     "titre": "Na co patrzeć w zależności od tego, {co robi twoja głowa}"
+   },
+   "tr": {
+    "titre": "{Zihninin ne yaptığına} göre neye bakmalısın"
+   },
+   "sr": {
+    "titre": "Šta da gledaš prema tome {šta ti um radi}"
+   },
+   "cs": {
+    "titre": "Na co se dívat podle toho, {co dělá tvoje hlava}"
+   },
+   "ro": {
+    "titre": "La ce să te uiți în funcție de {ce face mintea ta}"
+   },
+   "hu": {
+    "titre": "Mit nézz aszerint, {mi zajlik épp a fejedben}"
+   },
+   "lv": {
+    "titre": "Uz ko skatīties atkarībā no tā, {ko dara tavs prāts}"
    }
   },
   {
@@ -139,6 +169,30 @@
    "pl": {
     "titre": "Za dużo myślisz",
     "texte": "Spójrz na horyzont: jedna linia, gdzie morze styka się z niebem, nic do rozwiązania. Fale Courbeta są głośne, ale wzrok wciąż wraca do tej linii."
+   },
+   "tr": {
+    "titre": "Fazla düşünüyorsan",
+    "texte": "Bir ufka bak: denizin gökyüzüyle buluştuğu tek bir çizgi, çözecek hiçbir şey yok. Courbet'nin dalgaları gürültülü ama gözün hep o çizgiye döner."
+   },
+   "sr": {
+    "titre": "Previše misli",
+    "texte": "Pogledaj horizont: jedna linija gde se more spaja s nebom, ništa za rešavanje. Kurbeovi talasi su glasni, ali ti se pogled stalno vraća toj liniji."
+   },
+   "cs": {
+    "titre": "Moc přemýšlíš",
+    "texte": "Podívej se na horizont: jedna čára, kde se moře potkává s nebem, nic k řešení. Courbetovy vlny jsou hlučné, ale oko se pořád vrací k té čáře."
+   },
+   "ro": {
+    "titre": "Prea multe gânduri",
+    "texte": "Uită-te la un orizont: o linie unde marea întâlnește cerul, nimic de rezolvat. Valurile lui Courbet sunt zgomotoase, dar ochiul tău tot revine la linia aceea."
+   },
+   "hu": {
+    "titre": "Túlgondolás",
+    "texte": "Nézz egy horizontot: egy vonal, ahol a tenger az éggel találkozik, nincs mit megoldani. Courbet hullámai hangosak, de a szemed folyton visszatér ahhoz a vonalhoz."
+   },
+   "lv": {
+    "titre": "Domu virpulis",
+    "texte": "Skaties uz horizontu: viena līnija, kur jūra satiekas ar debesīm, nekas nav jāatrisina. Kurbē viļņi ir skaļi, bet acs atkal un atkal atgriežas pie tās līnijas."
    }
   },
   {
@@ -175,6 +229,30 @@
    "pl": {
     "titre": "Niespokój",
     "texte": "Spójrz na płynącą wodę. Strumień pod drzewami płynie dokądś bez pośpiechu. Prowadź go wzrokiem aż do krawędzi obrazu."
+   },
+   "tr": {
+    "titre": "Huzursuzsan",
+    "texte": "Akan suya bak. Ağaçların altındaki bir dere acele etmeden bir yere gidiyor. Tablo bitene kadar onu gözlerinle takip et."
+   },
+   "sr": {
+    "titre": "Nemir",
+    "texte": "Pogledaj vodu koja teče. Potok ispod drveća ide nekud bez žurbe. Prati ga pogledom dok se slika ne završi."
+   },
+   "cs": {
+    "titre": "Neklid",
+    "texte": "Podívej se na tekoucí vodu. Potok pod stromy někam teče a nikam nespěchá. Sleduj ho očima až na konec obrazu."
+   },
+   "ro": {
+    "titre": "Neastâmpăr",
+    "texte": "Uită-te la apa care curge. Un pârâu de sub copaci merge undeva fără grabă. Urmărește-l cu privirea până se termină tabloul."
+   },
+   "hu": {
+    "titre": "Nyugtalanság",
+    "texte": "Nézz mozgó vizet. Egy patak a fák alatt halad valahová, sietség nélkül. Kövesd a szemeddel, amíg véget nem ér a kép."
+   },
+   "lv": {
+    "titre": "Nemiers",
+    "texte": "Skaties uz plūstošu ūdeni. Strauts zem kokiem kaut kur tek, nesteidzoties. Seko tam ar acīm, līdz glezna beidzas."
    }
   },
   {
@@ -211,6 +289,30 @@
    "pl": {
     "titre": "Nuda",
     "texte": "Spójrz na pokój pełen rzeczy. De Hooch chowa pokój za pokojem, a za nim kolejny. Na nowo uczę się patrzeć, obraz po obrazie, w aplikacji Artura."
+   },
+   "tr": {
+    "titre": "Sıkıldıysan",
+    "texte": "Kalabalık bir odaya bak. De Hooch odanın ardına oda, onun ardına bir oda daha saklar. Artura'da her seferinde bir tabloyla yeniden bakmayı öğrendim."
+   },
+   "sr": {
+    "titre": "Dosada",
+    "texte": "Pogledaj sobu punu dešavanja. De Hoh krije sobu iza sobe iza sobe. U aplikaciji Artura ponovo učim da gledam, sliku po sliku."
+   },
+   "cs": {
+    "titre": "Nuda",
+    "texte": "Podívej se na plný pokoj. De Hooch schovává pokoj za pokojem za pokojem. V aplikaci Artura se znovu učím dívat, obraz po obrazu."
+   },
+   "ro": {
+    "titre": "Plictiseală",
+    "texte": "Uită-te la o cameră plină. De Hooch ascunde o cameră după o cameră după altă cameră. Am reînvățat să privesc, câte un tablou pe rând, pe Artura."
+   },
+   "hu": {
+    "titre": "Unalom",
+    "texte": "Nézz egy nyüzsgő szobát. De Hooch szoba mögé szobát rejt, amögé még egyet. Az Artura alkalmazásban tanultam meg újra nézni, festményről festményre."
+   },
+   "lv": {
+    "titre": "Garlaicība",
+    "texte": "Skaties uz rosīgu istabu. De Hohs slēpj istabu aiz istabas aiz istabas. Lietotnē Artura es no jauna iemācījos skatīties – pa vienai gleznai."
    }
   },
   {
@@ -247,6 +349,30 @@
    "pl": {
     "titre": "Rozproszenie",
     "texte": "Spójrz na jedną osobę, która robi jedną rzecz. Kobieta czyta list, a cały obraz czeka razem z nią. Corot nie daje ci nic innego do oglądania."
+   },
+   "tr": {
+    "titre": "Dağınıksan",
+    "texte": "Tek bir şey yapan tek bir kişiye bak. Bir kadın mektup okuyor ve bütün tablo onunla bekliyor. Corot sana bakacak başka hiçbir şey vermiyor."
+   },
+   "sr": {
+    "titre": "Rasejanost",
+    "texte": "Pogledaj jednu osobu koja radi jednu stvar. Žena čita pismo i cela slika čeka s njom. Koro ti ne daje ništa drugo da gledaš."
+   },
+   "cs": {
+    "titre": "Roztěkanost",
+    "texte": "Podívej se na jednoho člověka, který dělá jednu věc. Žena čte dopis a celý obraz čeká s ní. Corot ti nic jiného k dívání nedává."
+   },
+   "ro": {
+    "titre": "Minte împrăștiată",
+    "texte": "Uită-te la un om care face un singur lucru. O femeie citește o scrisoare și tot tabloul așteaptă cu ea. Corot nu-ți dă nimic altceva de privit."
+   },
+   "hu": {
+    "titre": "Szétszórtság",
+    "texte": "Nézz egy embert, aki egyetlen dolgot csinál. Egy nő levelet olvas, és az egész kép vele együtt vár. Corot semmi mást nem ad, amit nézhetnél."
+   },
+   "lv": {
+    "titre": "Izklaidība",
+    "texte": "Skaties uz vienu cilvēku, kas dara vienu lietu. Sieviete lasa vēstuli, un visa glezna gaida kopā ar viņu. Koro tev nedod neko citu, uz ko skatīties."
    }
   }
  ]

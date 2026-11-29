@@ -14,7 +14,13 @@
   "es": "Lo que un cuadro te hace sentir según sus colores",
   "pt-BR": "O que uma pintura te faz sentir de acordo com as suas cores",
   "nl": "Wat een schilderij je laat voelen, afhankelijk van de kleuren",
-  "pl": "Co czujesz przy obrazie w zależności od jego kolorów"
+  "pl": "Co czujesz przy obrazie w zależności od jego kolorów",
+  "tr": "Renklerine göre bir tablonun sana hissettirdikleri",
+  "sr": "Šta osećaš pred slikom prema njenim bojama",
+  "cs": "Co v tobě obraz vyvolá podle svých barev",
+  "ro": "Ce te face să simți un tablou după culorile lui",
+  "hu": "Mit érzel egy festmény előtt a színei alapján",
+  "lv": "Ko glezna liek tev just atkarībā no tās krāsām"
  },
  "legendes": {
   "en": "which color are you today?\n#art #paintings #colors #arthistory #slowliving",
@@ -24,7 +30,13 @@
   "es": "¿qué color eres hoy?\n#arte #pintura #colores #historiadelarte #slowliving",
   "pt-BR": "qual cor você é hoje?\n#arte #pintura #cores #historiadaarte #slowliving",
   "nl": "welke kleur ben jij vandaag?\n#kunst #schilderijen #kleuren #kunstgeschiedenis #slowliving",
-  "pl": "jakim kolorem jesteś dziś?\n#sztuka #malarstwo #kolory #historiasztuki #slowliving"
+  "pl": "jakim kolorem jesteś dziś?\n#sztuka #malarstwo #kolory #historiasztuki #slowliving",
+  "tr": "bugün hangi renksin?\n#sanat #tablolar #renkler #sanattarihi #slowliving",
+  "sr": "koja si boja danas?\n#umetnost #slike #boje #istorijaumetnosti #slowliving",
+  "cs": "jaká barva jsi dneska ty?\n#umění #obrazy #barvy #dějinyumění #slowliving",
+  "ro": "ce culoare ești azi?\n#artă #picturi #culori #istoriaartei #slowliving",
+  "hu": "ma milyen színű vagy?\n#művészet #festmények #színek #művészettörténet #slowliving",
+  "lv": "kura krāsa šodien esi tu?\n#māksla #gleznas #krāsas #mākslasvēsture #slowliving"
  },
  "musique": {
   "titre": "void",
@@ -111,6 +123,24 @@
    },
    "pl": {
     "titre": "Co czujesz przy obrazie w zależności od {jego kolorów}"
+   },
+   "tr": {
+    "titre": "{Renklerine} göre bir tablonun sana hissettirdikleri"
+   },
+   "sr": {
+    "titre": "Šta osećaš pred slikom prema {njenim bojama}"
+   },
+   "cs": {
+    "titre": "Co v tobě obraz vyvolá podle {svých barev}"
+   },
+   "ro": {
+    "titre": "Ce te face să simți un tablou după {culorile lui}"
+   },
+   "hu": {
+    "titre": "Mit érzel egy festmény előtt {a színei alapján}"
+   },
+   "lv": {
+    "titre": "Ko glezna liek tev just atkarībā no {tās krāsām}"
    }
   },
   {
@@ -147,6 +177,30 @@
    "pl": {
     "titre": "Niebieski",
     "texte": "Oddalenie. Niebieski to kolor rzeczy dalekich: morza, mgły, góry w tle. Renoir pozwala Wezuwiuszowi niemal rozpłynąć się w niebie."
+   },
+   "tr": {
+    "titre": "Mavi",
+    "texte": "Uzaklık. Mavi, uzaktaki şeylerin rengi: deniz, pus, arkasındaki dağ. Renoir Vezüv'ün gökyüzünde neredeyse erimesine izin veriyor."
+   },
+   "sr": {
+    "titre": "Plava",
+    "texte": "Daljina. Plava je boja dalekih stvari: mora, izmaglice, planine iza nje. Renoar pušta da se Vezuv skoro rastopi u nebu."
+   },
+   "cs": {
+    "titre": "Modrá",
+    "texte": "Dálka. Modrá je barva vzdálených věcí: moře, oparu, hory za ním. Renoir nechává Vesuv skoro se rozpustit v nebi."
+   },
+   "ro": {
+    "titre": "Albastru",
+    "texte": "Depărtare. Albastrul e culoarea lucrurilor îndepărtate: marea, ceața, muntele din spate. Renoir lasă Vezuviul aproape să se topească în cer."
+   },
+   "hu": {
+    "titre": "Kék",
+    "texte": "Távolság. A kék a messzi dolgok színe: a tenger, a pára, a hegy mögötte. Renoir hagyja, hogy a Vezúv szinte feloldódjon az égben."
+   },
+   "lv": {
+    "titre": "Zilā",
+    "texte": "Attālums. Zilā ir tālu lietu krāsa: jūra, dūmaka, kalns aiz tās. Renuārs ļauj Vezuvam gandrīz izšķīst debesīs."
    }
   },
   {
@@ -183,6 +237,30 @@
    "pl": {
     "titre": "Czerwony",
     "texte": "Ciepło. Wzrok najpierw biegnie do czerwonej sukienki. Gauguin wciąga cię nią w cień werandy, gdzie nikt się nie spieszy."
+   },
+   "tr": {
+    "titre": "Kırmızı",
+    "texte": "Sıcaklık. Gözün her şeyden önce kırmızı elbiseye gider. Gauguin onu seni verandanın gölgesine, kimsenin acele etmediği yere çekmek için kullandı."
+   },
+   "sr": {
+    "titre": "Crvena",
+    "texte": "Toplina. Pogled ti prvo ode na crvenu haljinu. Gogen ju je iskoristio da te uvuče u hlad verande, gde niko ne žuri."
+   },
+   "cs": {
+    "titre": "Červená",
+    "texte": "Teplo. Oko jde k červeným šatům dřív než ke všemu ostatnímu. Gauguin je použil, aby tě vtáhl do stínu verandy, kde nikdo nespěchá."
+   },
+   "ro": {
+    "titre": "Roșu",
+    "texte": "Căldură. Ochiul tău merge la rochia roșie înaintea oricărui alt lucru. Gauguin a folosit-o ca să te tragă la umbra verandei, unde nimeni nu se grăbește."
+   },
+   "hu": {
+    "titre": "Piros",
+    "texte": "Melegség. A szemed mindennél előbb a piros ruhára esik. Gauguin ezzel húz be a veranda árnyékába, ahol senki sem siet."
+   },
+   "lv": {
+    "titre": "Sarkanā",
+    "texte": "Siltums. Acs vispirms aiziet pie sarkanās kleitas. Gogēns ar to ievelk tevi verandas ēnā, kur neviens nesteidzas."
    }
   },
   {
@@ -219,6 +297,30 @@
    "pl": {
     "titre": "Złoty",
     "texte": "Poranek. Sisley namalował całą łąkę w pierwszym słońcu, każdy żółty odrobinę inny. Codziennie oglądam jeden obraz w aplikacji Artura, a teraz wszędzie dostrzegam szczegóły."
+   },
+   "tr": {
+    "titre": "Altın",
+    "texte": "Sabah. Sisley koca bir çayırı ilk güneşte resmetti, her sarı biraz farklı. Artura'da her gün bir tabloya bakıyorum, artık her yerde detay yakalıyorum."
+   },
+   "sr": {
+    "titre": "Zlatna",
+    "texte": "Jutro. Sisli je naslikao celu livadu na prvom suncu, svaku žutu malo drugačiju. Svaki dan gledam jednu sliku u aplikaciji Artura i sada svuda primećujem detalje."
+   },
+   "cs": {
+    "titre": "Zlatá",
+    "texte": "Ráno. Sisley namaloval celou louku v prvním slunci, každou žlutou trochu jinou. Každý den si v aplikaci Artura prohlížím jeden obraz a teď si všímám detailů všude."
+   },
+   "ro": {
+    "titre": "Auriu",
+    "texte": "Dimineață. Sisley a pictat o pajiște întreagă în primul soare, fiecare galben puțin altfel. Mă uit la un tablou pe zi pe Artura și acum văd detalii peste tot."
+   },
+   "hu": {
+    "titre": "Arany",
+    "texte": "Reggel. Sisley egy egész rétet festett meg az első napsütésben, minden sárga kicsit más. Az Artura alkalmazásban naponta nézek egy festményt, és már mindenhol látom a részleteket."
+   },
+   "lv": {
+    "titre": "Zelta",
+    "texte": "Rīts. Sislejs uzgleznoja veselu pļavu pirmajā saulē, katru dzelteno mazliet citādu. Katru dienu lietotnē Artura aplūkoju vienu gleznu, un tagad visur pamanu detaļas."
    }
   },
   {
@@ -255,6 +357,30 @@
    "pl": {
     "titre": "Zielony",
     "texte": "Odpoczynek. Na zieleni wzrok chętnie się zatrzymuje. Rząd kasztanowców, rzeka, droga. Nic nie każe ci iść dalej."
+   },
+   "tr": {
+    "titre": "Yeşil",
+    "texte": "Dinlenme. Yeşil, içinde kalması kolay bir renk. Bir sıra kestane ağacı, bir nehir, bir yol. Hiçbir şey sana devam et demiyor."
+   },
+   "sr": {
+    "titre": "Zelena",
+    "texte": "Odmor. Uz zelenu je lako ostati. Niz kestenova, reka, put. Ništa te ne tera dalje."
+   },
+   "cs": {
+    "titre": "Zelená",
+    "texte": "Odpočinek. U zelené se dá snadno zůstat. Řada kaštanů, řeka, cesta. Nic tě nenutí jít dál."
+   },
+   "ro": {
+    "titre": "Verde",
+    "texte": "Odihnă. Verdele e o culoare cu care e ușor să rămâi. Un șir de castani, un râu, un drum. Nimic nu-ți cere să mergi mai departe."
+   },
+   "hu": {
+    "titre": "Zöld",
+    "texte": "Pihenés. A zöld olyan szín, amivel könnyű együtt maradni. Egy sor gesztenyefa, egy folyó, egy út. Semmi sem sürget tovább."
+   },
+   "lv": {
+    "titre": "Zaļā",
+    "texte": "Atpūta. Zaļā ir krāsa, pie kuras viegli palikt. Kastaņu rinda, upe, ceļš. Nekas neliek tev doties tālāk."
    }
   },
   {
@@ -291,6 +417,30 @@
    "pl": {
     "titre": "Biały",
     "texte": "Cisza. Klimt namalował białą suknię na jasnej ścianie, a jednak jedyne, co słychać, to twarz."
+   },
+   "tr": {
+    "titre": "Beyaz",
+    "texte": "Sessizlik. Klimt soluk bir duvarın önüne beyaz bir elbise resmetti ve nedense duyduğun tek şey yüz."
+   },
+   "sr": {
+    "titre": "Bela",
+    "texte": "Tišina. Klimt je naslikao belu haljinu na bledom zidu, a nekako je lice jedino što čuješ."
+   },
+   "cs": {
+    "titre": "Bílá",
+    "texte": "Ticho. Klimt namaloval bílé šaty na bledé zdi a jediné, co nějak slyšíš, je tvář."
+   },
+   "ro": {
+    "titre": "Alb",
+    "texte": "Liniște. Klimt a pictat o rochie albă pe un perete palid, și cumva chipul e singurul lucru pe care îl auzi."
+   },
+   "hu": {
+    "titre": "Fehér",
+    "texte": "Csend. Klimt fehér ruhát festett halvány falra, és valahogy az arc az egyetlen, amit hallasz."
+   },
+   "lv": {
+    "titre": "Baltā",
+    "texte": "Klusums. Klimts uzgleznoja baltu kleitu pret bālu sienu, un kaut kā vienīgais, ko tu dzirdi, ir seja."
    }
   }
  ]

@@ -1,0 +1,124 @@
+{
+ "id": "aw-019",
+ "type_bleo": "full_test",
+ "source": {
+  "url": "https://www.tiktok.com/@healthy_with_emma6/video/7698680855316745505",
+  "vues": 12300,
+  "publie_le": "2026-10-20",
+  "accroche": "6 habitudes wellness qui font leurs effets au bout d'une semaine (validées par la science)"
+ },
+ "titre": {
+  "en": "6 wellness habits that boost your mood in just one week"
+ },
+ "legendes": {
+  "en": "tiny things, better days 🌷 #wellness #healthyhabits #thatgirl #selfcare #mood"
+ },
+ "musique": {
+  "titre": "save a prayer",
+  "url": "https://www.tiktok.com/music/save-a-prayer-7676605388539693838"
+ },
+ "notes": "Full test (jauge : 1, boîte vide). Famille « N habitudes wellness en une semaine » de @healthy_with_emma6 (12,3 k ; 167,9 k pour son post le plus vu), sujet : l'humeur. 7 slides, Atala en 5e, texte selon placement_atala (un seul argument : ton niveau, même de zéro ; « a running coach app like Atala » ; sans « AI »). Faits vérifiés : 10 minutes à caresser chats et chiens et cortisol plus bas chez des étudiants (Pendry et Vandagriff, AERA Open 2019) ; activité physique régulière et meilleure humeur (lien établi par de nombreuses études, sans chiffre). Photos : banque de l'OS (les photos de séries et de célébrités écartées) ; Atala : f4e2cafc (allée de parc, de dos).",
+ "banque": {
+  "images/banque/hu-couv-a.jpg": "4a4c6ecb-e8b7-4256-9b93-a2065b0bc6ba",
+  "images/banque/hu-couv-b.jpg": "02d539e6-aea8-4097-a5ba-91e9a900dd07",
+  "images/banque/hu-balade.jpg": "081c7bb9-16dc-4d4d-93e4-10f3e4015d9d",
+  "images/banque/hu-chat.jpg": "59c99f68-8e13-4905-b7e5-01bc257623ab",
+  "images/banque/hu-lys.jpg": "20298198-f19c-4491-971d-efd175e053f9",
+  "images/banque/hu-course.jpg": "f4e2cafc-72f2-4d5f-9105-1a483431a01c",
+  "images/banque/hu-lune.jpg": "1d3ea3ca-ae1c-45fd-9437-4f6ab7b2b78f",
+  "images/banque/hu-coin.jpg": "08adffa7-cbf3-4941-8e15-344a99c89df4"
+ },
+ "slides": [
+  {
+   "type": "couverture",
+   "photos": [
+    "images/banque/hu-couv-a.jpg",
+    "images/banque/hu-couv-b.jpg"
+   ],
+   "en": {
+    "titre": "6 wellness habits that boost your mood in just one week",
+    "note": "(backed by science)"
+   }
+  },
+  {
+   "type": "habitude",
+   "photo": "images/banque/hu-balade.jpg",
+   "en": {
+    "titre": "walk somewhere _pretty_",
+    "intro": "not the fastest way, _the prettiest one_",
+    "paragraphes": [
+     "blossoms, a park, a street you love. your mood _follows your eyes_",
+     "5 extra minutes, _every day_"
+    ],
+    "chute": "choose _the pretty route_"
+   }
+  },
+  {
+   "type": "habitude",
+   "photo": "images/banque/hu-chat.jpg",
+   "en": {
+    "titre": "cuddle your pet, _on purpose_",
+    "intro": "no pet? _borrow a friend's_",
+    "paragraphes": [
+     "in a study, students who spent 10 minutes petting cats and dogs had _lower stress hormone levels_",
+     "phone down, _just them_"
+    ],
+    "chute": "the best therapy _purrs_"
+   }
+  },
+  {
+   "type": "habitude",
+   "photo": "images/banque/hu-lys.jpg",
+   "en": {
+    "titre": "flowers _in every room_",
+    "intro": "even the bathroom. _especially the bathroom_",
+    "paragraphes": [
+     "one stem in a glass makes a room feel _cared for_",
+     "the cheapest bunch, _split everywhere_"
+    ],
+    "chute": "little beauty, _everywhere_"
+   }
+  },
+  {
+   "type": "atala",
+   "photo": "images/banque/hu-course.jpg",
+   "en": {
+    "titre": "_run_ for your mood",
+    "intro": "studies link regular exercise to _a better mood_",
+    "paragraphes": [
+     "i wanted to run for my head, but i had no idea _how to start_",
+     "my tip: a running coach app like Atala starts you _at your level_, even from zero"
+    ],
+    "appli": "Atala : AI Running Coach",
+    "sous": "Reach your running goals",
+    "legende": "the app:"
+   }
+  },
+  {
+   "type": "habitude",
+   "photo": "images/banque/hu-lune.jpg",
+   "en": {
+    "titre": "look at _the moon_",
+    "intro": "before bed, _just for a minute_",
+    "paragraphes": [
+     "step outside or open the window, and _look up_",
+     "no photo, _no story_. just look"
+    ],
+    "chute": "the sky _puts things in perspective_"
+   }
+  },
+  {
+   "type": "habitude",
+   "photo": "images/banque/hu-coin.jpg",
+   "en": {
+    "titre": "make _one corner_ pretty",
+    "intro": "not the whole house. _one corner_",
+    "paragraphes": [
+     "a window, a plant, a candle. a place that's _just nice to look at_",
+     "then sit there _with your coffee_"
+    ],
+    "chute": "small corner, _big mood_"
+   }
+  }
+ ]
+}

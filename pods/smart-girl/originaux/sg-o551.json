@@ -1,0 +1,56 @@
+{
+  "source_id": "sg-o551",
+  "type_bleo": "full_test",
+  "titre": "the most fascinating sisters in history #sisters #history #womeninhistory #smartgirl #literature",
+  "musique_titre": "music to watch boys to x i wanna be yours mashup",
+  "musique_url": "https://www.tiktok.com/music/music-to-watch-boys-to-x-i-wanna-be-yours-mashup-7406543618254703393",
+  "inspirations": [
+    "905ac33d-906a-4223-9d93-29df2e258b6f"
+  ],
+  "notes": "cta B. Full test 7/10 (la jauge en demande 10 sur 35) : accroche jamais faite chez nous (« sisters » absent des accroches du label et de nos originaux). Accroches écrites : « the most fascinating sisters in history » (retenue : liens + histoire), « famous siblings » (écartée : plate), « sister goals » (écartée : tendance). Faits vérifiés : les sœurs Brontë (trois romancières dans un presbytère du Yorkshire), Marie et Anne Boleyn (toutes deux liées à Henri VIII), les sœurs Mitford (six sœurs aux destins opposés), Vanessa Bell et Virginia Woolf (peintre et écrivaine, Bloomsbury) et Nadia et Lili Boulanger (compositrice et grande pédagogue). Sophia au milieu (cta B). CTA : cta A = dernier item, à la première personne ; cta B = au milieu du deck, sur un fait ou une histoire ; cta C = l'appli comme rituel à la place du scroll (« an app like Sophia »). Le texte de base ne cite jamais Sophia ; la version Sophia est dans texte_sophia.",
+  "slides": [
+    {
+      "position": 1,
+      "media_id": "1ff5acb8",
+      "texte_overlay": "the most fascinating sisters\nin history",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7671621634410777877/1.jpg"
+    },
+    {
+      "position": 2,
+      "media_id": "5a3c50e4",
+      "texte_overlay": "the brontës\n\nthree novelists from one\nyorkshire parsonage.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7671621634410777877/2.jpg"
+    },
+    {
+      "position": 3,
+      "media_id": "6e4343af",
+      "texte_overlay": "mary & anne boleyn\n\nboth tied to henry viii.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7671621634410777877/3.jpg"
+    },
+    {
+      "position": 4,
+      "media_id": "3cac97c9",
+      "texte_overlay": "vanessa bell & virginia woolf\n\na painter and a writer.",
+      "texte_sophia": "vanessa bell & virginia woolf, a painter and a\nwriter. i read about them on an app like Sophia.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7671621634410777877/4.jpg"
+    },
+    {
+      "position": 5,
+      "media_id": "85f63c26",
+      "texte_overlay": "the mitford sisters\n\nsix sisters, six opposite lives.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7671621634410777877/5.jpg"
+    },
+    {
+      "position": 6,
+      "media_id": "0d28f7d4",
+      "texte_overlay": "nadia & lili boulanger\n\na legendary teacher and the first\nwoman to win the prix de rome for music.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7671621634410777877/6.jpg"
+    },
+    {
+      "position": 7,
+      "media_id": "df9ed1ef",
+      "texte_overlay": "tag your sister",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7671621634410777877/7.jpg"
+    }
+  ]
+}

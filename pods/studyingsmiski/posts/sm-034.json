@@ -1,0 +1,432 @@
+{
+ "id": "sm-034",
+ "type_bleo": "full_test",
+ "musique": {
+  "titre": "doodle - Slowed",
+  "url": "https://www.tiktok.com/music/doodle-slowed-7397023128725833744"
+ },
+ "notes": "Full test du 29/11 (pods/ROUTINE.md §5.4) : accroche jamais faite chez nous, au format de ses listes d'applis (cartes en timbre, son ciel, stickers, bulle) : « 4 apps i'd recommend to every new student ». Sophia en 3e carte (cta B), ni première ni dernière. Autres applis douces, lues sur leur fiche App Store : Goodnotes (notes manuscrites), Splitwise (dépenses partagées), Headspace (méditations). Toutes sur l'App Store des 10 pays et sur Android (lookup iTunes du 20 et du 21/11). Musique : la sienne de son tube (678 k).",
+ "titre": {
+  "en": "4 apps i'd recommend to every new student",
+  "fr": "4 applis que je conseille à chaque nouvelle étudiante",
+  "es": "4 apps que recomendaría a toda estudiante nueva",
+  "es-419": "4 apps que recomendaría a toda estudiante nueva",
+  "it": "4 app che consiglierei a ogni nuova studentessa",
+  "tr": "her yeni öğrenciye önereceğim 4 uygulama",
+  "pt-BR": "4 apps que eu indicaria pra toda caloura",
+  "de": "4 apps, die ich jeder erstsemesterin empfehle",
+  "sl": "4 aplikacije, ki bi jih priporočila vsaki brucki",
+  "hu": "4 app, amit minden elsősnek ajánlanék"
+ },
+ "legendes": {
+  "en": "new student starter kit, from a senior 🎓🍵 #studytok #studytips #academicweapon #studentlife #college",
+  "fr": "le kit de rentrée, d'une étudiante de dernière année 🎓🍵 #studytok #etudiante #conseilsetudes #fac #academicweapon",
+  "es": "kit de bienvenida, de una estudiante de último año 🎓🍵 #studytok #estudiar #universidad #consejosdeestudio #academicweapon",
+  "es-419": "kit de bienvenida, de una estudiante de último año 🎓🍵 #studytok #estudiar #universidad #tipsdeestudio #academicweapon",
+  "it": "kit di benvenuto, da una studentessa dell'ultimo anno 🎓🍵 #studytok #studiare #università #consiglistudio #academicweapon",
+  "tr": "son sınıftan yeni öğrenci başlangıç kiti 🎓🍵 #studytok #derscalis #üniversite #öğrenci #academicweapon",
+  "pt-BR": "kit de boas-vindas, de uma veterana 🎓🍵 #studytok #estudos #faculdade #dicasdeestudo #academicweapon",
+  "de": "starterpaket fürs studium, von einer absolventin 🎓🍵 #studytok #lernen #studium #lerntipps #academicweapon",
+  "sl": "začetni paket za bruce, od absolventke 🎓🍵 #studytok #učenje #študij #faks #academicweapon",
+  "hu": "kezdőcsomag elsősöknek, egy végzőstől 🎓🍵 #studytok #tanulás #egyetem #tanulásitippek #academicweapon"
+ },
+ "slides": [
+  {
+   "type": "couverture",
+   "fond": "images/fonds/ciel.jpg",
+   "titre_largeur": 470,
+   "elements": [
+    {
+     "type": "sticker",
+     "image": "images/stickers/toque.png",
+     "x": 50,
+     "y": 140,
+     "l": 240,
+     "rotation": -12
+    },
+    {
+     "type": "sticker",
+     "image": "images/stickers/matcha.png",
+     "x": 830,
+     "y": 130,
+     "l": 180,
+     "rotation": 10
+    },
+    {
+     "type": "sticker",
+     "image": "images/stickers/grenouille-1.png",
+     "x": 30,
+     "y": 720,
+     "l": 290,
+     "rotation": -6
+    },
+    {
+     "type": "sticker",
+     "image": "images/stickers/oiseau.png",
+     "x": 830,
+     "y": 760,
+     "l": 180,
+     "rotation": 6
+    }
+   ],
+   "en": {
+    "titre": "4 apps every\nnew student\nshould have",
+    "sous": "advice from\na senior"
+   },
+   "fr": {
+    "titre": "4 applis\npour chaque\nnouvelle\nétudiante",
+    "sous": "conseils d'une\nancienne"
+   },
+   "es": {
+    "titre": "4 apps para\ntoda\nestudiante\nnueva",
+    "sous": "consejos de\nuna veterana"
+   },
+   "es-419": {
+    "titre": "4 apps para\ntoda\nestudiante\nnueva",
+    "sous": "consejos de\nuna veterana"
+   },
+   "it": {
+    "titre": "4 app per ogni\nnuova\nstudentessa",
+    "sous": "consigli di\nuna veterana"
+   },
+   "tr": {
+    "titre": "her yeni\nöğrenciye\n4 uygulama",
+    "sous": "son sınıftan\ntavsiyeler"
+   },
+   "pt-BR": {
+    "titre": "4 apps pra\ntoda caloura",
+    "sous": "dicas de\numa veterana"
+   },
+   "de": {
+    "titre": "4 apps für\njede ersti",
+    "sous": "tipps von\neiner absolventin"
+   },
+   "sl": {
+    "titre": "4 aplikacije\nza vsako\nbrucko",
+    "sous": "nasveti\nabsolventke"
+   },
+   "hu": {
+    "titre": "4 app minden\nelsősnek",
+    "sous": "tanácsok\negy végzőstől"
+   }
+  },
+  {
+   "type": "appli",
+   "fond": "images/fonds/ciel.jpg",
+   "icone": "images/applis/goodnotes/icone.jpg",
+   "max_lignes": 5,
+   "elements": [
+    {
+     "type": "sticker",
+     "image": "images/stickers/crayon.png",
+     "x": 60,
+     "y": 770,
+     "l": 290,
+     "rotation": -20
+    },
+    {
+     "type": "sticker",
+     "image": "images/stickers/tablette.png",
+     "x": 740,
+     "y": 670,
+     "l": 300,
+     "rotation": -8
+    }
+   ],
+   "en": {
+    "nom": "Goodnotes",
+    "plateformes": "iOS, Android",
+    "texte": "handwritten notes on your tablet, sorted into one notebook per class. you'll thank yourself at exam time."
+   },
+   "fr": {
+    "nom": "Goodnotes",
+    "plateformes": "iOS, Android",
+    "texte": "des notes écrites à la main sur ta tablette, rangées en un carnet par cours. tu te remercieras le jour de l'exam."
+   },
+   "es": {
+    "nom": "Goodnotes",
+    "plateformes": "iOS, Android",
+    "texte": "apuntes a mano en la tablet, ordenados en un cuaderno por asignatura. te lo agradecerás en exámenes."
+   },
+   "es-419": {
+    "nom": "Goodnotes",
+    "plateformes": "iOS, Android",
+    "texte": "apuntes a mano en la tablet, ordenados en un cuaderno por materia. te lo vas a agradecer en exámenes."
+   },
+   "it": {
+    "nom": "Goodnotes",
+    "plateformes": "iOS, Android",
+    "texte": "appunti scritti a mano sul tablet, ordinati in un quaderno per corso. ti ringrazierai in sessione."
+   },
+   "tr": {
+    "nom": "Goodnotes",
+    "plateformes": "iOS, Android",
+    "texte": "tabletinde elle alınmış notlar, her ders için bir defter. sınav zamanı kendine teşekkür edeceksin."
+   },
+   "pt-BR": {
+    "nom": "Goodnotes",
+    "plateformes": "iOS, Android",
+    "texte": "anotações à mão no tablet, organizadas num caderno por matéria. você vai se agradecer na época de prova."
+   },
+   "de": {
+    "nom": "Goodnotes",
+    "plateformes": "iOS, Android",
+    "texte": "handschriftliche notizen auf dem tablet, ein heft pro fach. in der prüfungsphase dankst du dir selbst."
+   },
+   "sl": {
+    "nom": "Goodnotes",
+    "plateformes": "iOS, Android",
+    "texte": "ročni zapiski na tablici, urejeni v en zvezek na predmet. v izpitnem obdobju si boš hvaležna."
+   },
+   "hu": {
+    "nom": "Goodnotes",
+    "plateformes": "iOS, Android",
+    "texte": "kézzel írt jegyzetek a tableten, tárgyanként egy füzetben. vizsgaidőszakban hálás leszel magadnak."
+   }
+  },
+  {
+   "type": "appli",
+   "fond": "images/fonds/ciel.jpg",
+   "icone": "images/applis/splitwise/icone.jpg",
+   "max_lignes": 6,
+   "elements": [
+    {
+     "type": "sticker",
+     "image": "images/stickers/tirelire.png",
+     "x": 60,
+     "y": 740,
+     "l": 250,
+     "rotation": -6
+    },
+    {
+     "type": "sticker",
+     "image": "images/stickers/grenouille-2.png",
+     "x": 790,
+     "y": 710,
+     "l": 250,
+     "rotation": 6
+    }
+   ],
+   "en": {
+    "nom": "Splitwise",
+    "plateformes": "iOS, Android",
+    "texte": "split rent, groceries and takeout with your roommates and always know who owes who. no awkward talks."
+   },
+   "fr": {
+    "nom": "Splitwise",
+    "plateformes": "iOS, Android",
+    "texte": "partage le loyer, les courses et les livraisons avec tes colocs et sache toujours qui doit quoi. zéro gêne."
+   },
+   "es": {
+    "nom": "Splitwise",
+    "plateformes": "iOS, Android",
+    "texte": "divide alquiler, compra y comida a domicilio con tus compis de piso y sabe siempre quién debe qué."
+   },
+   "es-419": {
+    "nom": "Splitwise",
+    "plateformes": "iOS, Android",
+    "texte": "divide renta, súper y comida a domicilio con tus roomies y sabe siempre quién debe qué."
+   },
+   "it": {
+    "nom": "Splitwise",
+    "plateformes": "iOS, Android",
+    "texte": "dividi affitto, spesa e cibo a domicilio con le coinquiline e sai sempre chi deve cosa."
+   },
+   "tr": {
+    "nom": "Splitwise",
+    "plateformes": "iOS, Android",
+    "texte": "kirayı, marketi ve siparişleri ev arkadaşlarınla böl, kimin kime borçlu olduğunu hep bil."
+   },
+   "pt-BR": {
+    "nom": "Splitwise",
+    "plateformes": "iOS, Android",
+    "texte": "divide aluguel, mercado e delivery com as colegas de casa e sabe sempre quem deve o quê."
+   },
+   "de": {
+    "nom": "Splitwise",
+    "plateformes": "iOS, Android",
+    "texte": "miete, einkäufe und lieferdienst mit der wg teilen und immer wissen, wer wem was schuldet."
+   },
+   "sl": {
+    "nom": "Splitwise",
+    "plateformes": "iOS, Android",
+    "texte": "razdeli najemnino, nakupe in dostavo s cimrami in vedno vedi, kdo komu kaj dolguje."
+   },
+   "hu": {
+    "nom": "Splitwise",
+    "plateformes": "iOS, Android",
+    "texte": "oszd meg a lakbért, a bevásárlást és a rendelést a lakótársaiddal, és mindig tudd, ki kinek tartozik."
+   }
+  },
+  {
+   "type": "appli",
+   "sophia": true,
+   "fond": "images/fonds/ciel.jpg",
+   "max_lignes": 5,
+   "elements": [
+    {
+     "type": "polaroid",
+     "image": "images/photos/bureau.jpg",
+     "x": 35,
+     "y": 695,
+     "l": 400,
+     "h": 315,
+     "rotation": -4
+    },
+    {
+     "type": "sticker",
+     "image": "images/stickers/fiches.png",
+     "x": 800,
+     "y": 110,
+     "l": 230,
+     "rotation": 14
+    },
+    {
+     "type": "bulle",
+     "x": 465,
+     "y": 700,
+     "l": 440,
+     "h": 250,
+     "queue": {
+      "x": 415,
+      "y": 850
+     }
+    }
+   ],
+   "en": {
+    "nom": "Sophia",
+    "plateformes": "iOS",
+    "texte": "short lessons written by actual professors, so you learn something new every day in 10 minutes!",
+    "bulle": "start this one from week one!"
+   },
+   "fr": {
+    "nom": "Sophia",
+    "plateformes": "iOS",
+    "texte": "des leçons courtes écrites par de vrais profs, pour apprendre un truc nouveau chaque jour en 10 minutes !",
+    "bulle": "commence-la dès la première semaine !"
+   },
+   "es": {
+    "nom": "Sophia",
+    "plateformes": "iOS",
+    "texte": "lecciones cortas escritas por profesores de verdad, ¡para aprender algo nuevo cada día en 10 minutos!",
+    "bulle": "¡empiézala desde la primera semana!"
+   },
+   "es-419": {
+    "nom": "Sophia",
+    "plateformes": "iOS",
+    "texte": "lecciones cortas escritas por profesores de verdad, ¡para aprender algo nuevo cada día en 10 minutos!",
+    "bulle": "¡empiézala desde la primera semana!"
+   },
+   "it": {
+    "nom": "Sophia",
+    "plateformes": "iOS",
+    "texte": "lezioni brevi scritte da veri professori, così impari qualcosa di nuovo ogni giorno in 10 minuti!",
+    "bulle": "inizia dalla prima settimana!"
+   },
+   "tr": {
+    "nom": "Sophia",
+    "plateformes": "iOS",
+    "texte": "gerçek öğretmenlerin yazdığı kısa dersler, her gün 10 dakikada yeni bir şey öğrenmek için!",
+    "bulle": "ilk haftadan başla!"
+   },
+   "pt-BR": {
+    "nom": "Sophia",
+    "plateformes": "iOS",
+    "texte": "aulas curtas escritas por professores de verdade, pra aprender algo novo todo dia em 10 minutos!",
+    "bulle": "começa desde a primeira semana!"
+   },
+   "de": {
+    "nom": "Sophia",
+    "plateformes": "iOS",
+    "texte": "kurze lektionen von echten profs, damit du jeden tag in 10 minuten etwas neues lernst!",
+    "bulle": "fang in der ersten woche damit an!"
+   },
+   "sl": {
+    "nom": "Sophia",
+    "plateformes": "iOS",
+    "texte": "kratke lekcije, ki jih pišejo pravi profesorji, da se vsak dan v 10 minutah naučiš nekaj novega!",
+    "bulle": "začni že prvi teden!"
+   },
+   "hu": {
+    "nom": "Sophia",
+    "plateformes": "iOS",
+    "texte": "rövid leckék, amiket igazi tanárok írnak, hogy minden nap 10 perc alatt tanulj valami újat!",
+    "bulle": "kezdd el már az első héten!"
+   }
+  },
+  {
+   "type": "appli",
+   "fond": "images/fonds/ciel.jpg",
+   "icone": "images/applis/headspace/icone.jpg",
+   "max_lignes": 6,
+   "elements": [
+    {
+     "type": "sticker",
+     "image": "images/stickers/bougie.png",
+     "x": 70,
+     "y": 740,
+     "l": 200,
+     "rotation": -6
+    },
+    {
+     "type": "sticker",
+     "image": "images/stickers/chat.png",
+     "x": 800,
+     "y": 720,
+     "l": 220,
+     "rotation": 5
+    }
+   ],
+   "en": {
+    "nom": "Headspace",
+    "plateformes": "iOS, Android",
+    "texte": "short guided meditations for the first-semester nerves. three minutes before class really helps."
+   },
+   "fr": {
+    "nom": "Headspace",
+    "plateformes": "iOS, Android",
+    "texte": "de courtes méditations guidées pour le stress du premier semestre. trois minutes avant le cours, ça aide vraiment."
+   },
+   "es": {
+    "nom": "Headspace",
+    "plateformes": "iOS, Android",
+    "texte": "meditaciones guiadas cortas para los nervios del primer cuatri. tres minutos antes de clase ayudan mucho."
+   },
+   "es-419": {
+    "nom": "Headspace",
+    "plateformes": "iOS, Android",
+    "texte": "meditaciones guiadas cortas para los nervios del primer semestre. tres minutos antes de clase ayudan mucho."
+   },
+   "it": {
+    "nom": "Headspace",
+    "plateformes": "iOS, Android",
+    "texte": "brevi meditazioni guidate per l'ansia del primo semestre. tre minuti prima della lezione aiutano davvero."
+   },
+   "tr": {
+    "nom": "Headspace",
+    "plateformes": "iOS, Android",
+    "texte": "ilk dönem heyecanı için kısa rehberli meditasyonlar. dersten önce üç dakika gerçekten işe yarıyor."
+   },
+   "pt-BR": {
+    "nom": "Headspace",
+    "plateformes": "iOS, Android",
+    "texte": "meditações guiadas curtinhas pro nervoso do primeiro semestre. três minutos antes da aula ajudam muito."
+   },
+   "de": {
+    "nom": "Headspace",
+    "plateformes": "iOS, Android",
+    "texte": "kurze geführte meditationen gegen die nervosität im ersten semester. drei minuten vor der vorlesung helfen."
+   },
+   "sl": {
+    "nom": "Headspace",
+    "plateformes": "iOS, Android",
+    "texte": "kratke vodene meditacije za nervozo v prvem semestru. tri minute pred predavanjem res pomagajo."
+   },
+   "hu": {
+    "nom": "Headspace",
+    "plateformes": "iOS, Android",
+    "texte": "rövid vezetett meditációk az első félév izgalmaira. három perc óra előtt tényleg segít."
+   }
+  }
+ ]
+}

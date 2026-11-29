@@ -1,0 +1,57 @@
+{
+  "source_id": "bsg-o352",
+  "type_bleo": "declinaison",
+  "parent_contenu_id": "7fb314f5-ef81-46bf-b40a-8320d48f5136",
+  "titre": "les erreurs de français que même les gens cultivés font #francais #langue #pourtoi",
+  "musique_titre": "Probe",
+  "musique_url": "https://www.tiktok.com/music/probe-7277602986661283842",
+  "inspirations": [
+    "7fb314f5-ef81-46bf-b40a-8320d48f5136"
+  ],
+  "notes": "G1, déclinaison de 7fb314f5 (« les erreurs de français que même les gens cultivés font », génération 0 ; meilleur passage it 7,3 k vues, r 2,5), en français. Famille de mon full test bsg-o272, gagnante. 1re déclinaison. cta A. Erreurs neuves (rien de bsg-o272) : « si j'aurais », « ils croivent », « se rappeler de quelque chose », « au final » pour « finalement »… règles d'usage courantes. Routine du 29/11 sur BLEO (par_jour 18 ; toute la banque d'images, slide Sophia jamais sur une personne reconnaissable ni sur une appli concurrente ; son en rotation). Jauge : 5 full tests et 13 déclinaisons ; seule la ligne 2 de la boîte se décline, donc 1 déclinaison et 17 full tests. Lignes sautées : 1, 10, 13 à 16 (« backed by science », bienfaits invérifiables), 3 et 5 (accroches de plus de 120 caractères), 4 (accroche exigée bancale), 6 (« tinas ai »), 7 (« neurosciences »), 8 (« je notes »), 9 (« ge things »), 11 (« enterimarnt »), 12 (« other then »).",
+  "slides": [
+    {
+      "position": 1,
+      "media_id": "516bbac6",
+      "texte_overlay": "les erreurs de français\nque même les gens cultivés font",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    },
+    {
+      "position": 2,
+      "media_id": "faa80783",
+      "texte_overlay": "1. « si j'aurais su »\n\naprès « si », pas de conditionnel :\n« si j'avais su ».",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    },
+    {
+      "position": 3,
+      "media_id": "0ca6fad6",
+      "texte_overlay": "2. « ils croivent »\n\nça n'existe pas.\n« ils croient ».",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    },
+    {
+      "position": 4,
+      "media_id": "02072614",
+      "texte_overlay": "3. « se rappeler de quelque chose »\n\non se rappelle quelque chose,\non se souvient de quelque chose.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    },
+    {
+      "position": 5,
+      "media_id": "0397eb85",
+      "texte_overlay": "4. « je vais au coiffeur »\n\non va chez le coiffeur.\nà la boulangerie, chez le boulanger.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    },
+    {
+      "position": 6,
+      "media_id": "07a4e1cf",
+      "texte_overlay": "5. on peut toujours progresser\n\navant, je faisais ces fautes sans m'en rendre compte.\nmaintenant, j'apprends un truc sur le monde chaque matin. et je révise une règle de temps en temps.",
+      "texte_sophia": "5. on peut toujours progresser\n\navant, je faisais ces fautes sans m'en rendre compte.\nmaintenant, j'ouvre l'appli Sophia chaque matin. et je révise une règle de temps en temps.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    },
+    {
+      "position": 7,
+      "media_id": "06886892",
+      "texte_overlay": "tu faisais laquelle ?",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    }
+  ]
+}

@@ -1,0 +1,616 @@
+{
+ "id": "pt-033",
+ "titre": {
+  "en": "slow hobbies for girls who overthink",
+  "fr": "hobbies lents pour les filles qui réfléchissent trop",
+  "es": "hobbies lentos para chicas que piensan demasiado",
+  "es-419": "hobbies lentos para chicas que piensan de más",
+  "it": "hobby lenti per ragazze che pensano troppo",
+  "tr": "fazla düşünen kızlar için yavaş hobiler",
+  "pt-BR": "hobbies lentos pra meninas que pensam demais",
+  "sl": "počasni hobiji za punce, ki preveč razmišljajo",
+  "de": "langsame hobbys für mädchen, die zu viel denken",
+  "sk": "pomalé hobby pre dievčatá, ktoré priveľa premýšľajú",
+  "sv": "långsamma hobbys för tjejer som tänker för mycket"
+ },
+ "legendes": {
+  "en": "for the busy brains: slow down and learn something. save it <3 #girlblogger #slowliving #hobbies #learning #thatgirl",
+  "fr": "pour les têtes trop pleines : ralentis et apprends quelque chose. enregistre <3 #girlblogger #slowliving #hobbies #apprendre #thatgirl",
+  "es": "para las cabezas que no paran: baja el ritmo y aprende algo. guárdalo <3 #girlblogger #slowliving #hobbies #aprender #thatgirl",
+  "es-419": "para las cabezas que no paran: baja el ritmo y aprende algo. guárdalo <3 #girlblogger #slowliving #hobbies #aprender #thatgirl",
+  "it": "per le teste sempre accese: rallenta e impara qualcosa. salvalo <3 #girlblogger #slowliving #hobby #imparare #thatgirl",
+  "tr": "durmayan kafalar için: yavaşla ve bir şey öğren. kaydet <3 #girlblogger #slowliving #hobiler #öğrenmek #thatgirl",
+  "pt-BR": "pras cabeças que não param: desacelera e aprende algo. salva <3 #girlblogger #slowliving #hobbies #aprender #thatgirl",
+  "sl": "za glave, ki se ne ustavijo: upočasni in se nauči nekaj novega. shrani si <3 #girlblogger #slowliving #hobiji #učenje #thatgirl",
+  "de": "für köpfe, die nie stillstehen: mach langsam und lern etwas. speicher es dir <3 #girlblogger #slowliving #hobbys #lernen #thatgirl",
+  "sk": "pre hlavy, ktoré sa nezastavia: spomaľ a nauč sa niečo. ulož si to <3 #girlblogger #slowliving #hobby #ucenie #thatgirl",
+  "sv": "för huvuden som aldrig stannar: sakta ner och lär dig något. spara den <3 #girlblogger #slowliving #hobbys #lärande #thatgirl"
+ },
+ "musique": {
+  "titre": "original sound",
+  "url": "https://www.tiktok.com/music/original-sound-7409401948849457953"
+ },
+ "notes": "Full test (BLEO, 29/11) : accroche neuve chez nous (« slow hobbies »), au gabarit des listes de hobbies de @polytay (famille « impossible to bore »). Éléments : presser des fleurs et noter leur sens (le langage des fleurs de l'époque victorienne, vrai) ; un jardin japonais et comment il est pensé ; Sophia ; un lac et un carnet ; une tasse de thé sans rien d'autre. Aucune promesse de soin. cta B.",
+ "banque": {
+  "images/banque/magnolia.jpg": "8ba278a1-3b54-41d9-9103-a909095e4012",
+  "images/banque/prairie-lac.jpg": "df3c6001-38b4-4bd0-958b-512efbb285ef",
+  "images/banque/roses-blanches.jpg": "cd354727-7e0e-4f2a-84f2-6a04b4c8d28c",
+  "images/banque/escalier-foret.jpg": "5e1224ba-1a19-40f3-9aaa-5b0730eada7d",
+  "images/banque/couv-crique-falaise.jpg": "1bac128d-6d90-464d-a015-70d0d3fbdf98",
+  "images/banque/pavillon-jardin.jpg": "3555275f-aaf9-4677-b9e0-3fc6c7bb5156",
+  "images/banque/sachet-citron.jpg": "8c1383cb-ec3d-4ab0-932e-99407c64a99b",
+  "images/banque/the-sachet-blanc.jpg": "ebfa2407-0834-49d4-b9e6-05e1ed795d37",
+  "images/banque/couv-fleurs-blanches-talons.jpg": "3c88629a-0462-41d5-96b4-c52a3dcda727",
+  "images/banque/lac-montagnes.jpg": "173009c6-4aa2-4f87-9a6b-173742bbf401",
+  "images/banque/plateau-matcha.jpg": "c2d52c87-ea47-4141-b3b5-4c12a8a645a0"
+ },
+ "slides": [
+  {
+   "type": "couverture",
+   "photos": [
+    {
+     "image": "images/banque/couv-crique-falaise.jpg",
+     "x": 560,
+     "y": 94,
+     "l": 520,
+     "h": 800
+    },
+    {
+     "image": "images/banque/couv-fleurs-blanches-talons.jpg",
+     "x": 0,
+     "y": 850,
+     "l": 660,
+     "h": 560
+    }
+   ],
+   "titre": {
+    "cx": 282,
+    "base": 560
+   },
+   "en": {
+    "titre": "slow hobbies for\ngirls who\noverthink"
+   },
+   "fr": {
+    "titre": "hobbies lents\npour les filles qui\nréfléchissent trop"
+   },
+   "es": {
+    "titre": "hobbies lentos\npara chicas que\npiensan demasiado"
+   },
+   "es-419": {
+    "titre": "hobbies lentos\npara chicas que\npiensan de más"
+   },
+   "it": {
+    "titre": "hobby lenti per\nragazze che\npensano troppo"
+   },
+   "tr": {
+    "titre": "fazla düşünen\nkızlar için\nyavaş hobiler"
+   },
+   "pt-BR": {
+    "titre": "hobbies lentos\npra meninas que\npensam demais"
+   },
+   "sl": {
+    "titre": "počasni hobiji\nza punce, ki\npreveč razmišljajo"
+   },
+   "de": {
+    "titre": "langsame hobbys\nfür mädchen, die\nzu viel denken"
+   },
+   "sk": {
+    "titre": "pomalé hobby\npre dievčatá, ktoré\npriveľa premýšľajú"
+   },
+   "sv": {
+    "titre": "långsamma hobbys\nför tjejer som\ntänker för mycket"
+   }
+  },
+  {
+   "type": "element",
+   "photos": [
+    {
+     "image": "images/banque/roses-blanches.jpg",
+     "format": "paysage"
+    },
+    {
+     "image": "images/banque/magnolia.jpg",
+     "format": "portrait"
+    }
+   ],
+   "en": {
+    "titre": "1. pressing flowers",
+    "paragraphes": [
+     "Press one flower a week in a heavy book and write its name and meaning under it. the victorians used flowers to send secret messages.",
+     "Your hands are busy, your head is quiet, and the book fills with tiny stories"
+    ]
+   },
+   "fr": {
+    "titre": "1. presser des fleurs",
+    "paragraphes": [
+     "Presse une fleur par semaine dans un gros livre et note son nom et sa signification dessous. à l'époque victorienne, les fleurs portaient des messages secrets.",
+     "Tes mains sont occupées, ta tête est calme, et le livre se remplit de petites histoires"
+    ]
+   },
+   "es": {
+    "titre": "1. prensar flores",
+    "paragraphes": [
+     "Prensa una flor por semana en un libro pesado y escribe debajo su nombre y su significado. en la época victoriana, las flores llevaban mensajes secretos.",
+     "Tienes las manos ocupadas, la cabeza tranquila, y el libro se llena de pequeñas historias"
+    ]
+   },
+   "es-419": {
+    "titre": "1. prensar flores",
+    "paragraphes": [
+     "Prensa una flor por semana en un libro pesado y escribe abajo su nombre y su significado. en la época victoriana, las flores llevaban mensajes secretos.",
+     "Tienes las manos ocupadas, la cabeza tranquila, y el libro se llena de pequeñas historias"
+    ]
+   },
+   "it": {
+    "titre": "1. pressare i fiori",
+    "paragraphes": [
+     "Pressa un fiore a settimana in un libro pesante e scrivi sotto il suo nome e il suo significato. in epoca vittoriana i fiori portavano messaggi segreti.",
+     "Le mani sono occupate, la testa è calma, e il libro si riempie di piccole storie"
+    ]
+   },
+   "tr": {
+    "titre": "1. çiçek kurutmak",
+    "paragraphes": [
+     "Haftada bir çiçeği kalın bir kitabın arasında kurut ve altına adını ve anlamını yaz. viktorya döneminde çiçekler gizli mesajlar taşırdı.",
+     "Ellerin meşgul, kafan sakin, ve kitap küçük hikâyelerle dolar"
+    ]
+   },
+   "pt-BR": {
+    "titre": "1. prensar flores",
+    "paragraphes": [
+     "Prensa uma flor por semana num livro pesado e escreve embaixo o nome e o significado dela. na era vitoriana, as flores levavam mensagens secretas.",
+     "Suas mãos ficam ocupadas, a cabeça fica quieta, e o livro se enche de pequenas histórias"
+    ]
+   },
+   "sl": {
+    "titre": "1. stiskanje rož",
+    "paragraphes": [
+     "Vsak teden stisni eno rožo v debelo knjigo in podnjo zapiši njeno ime in pomen. v viktorijanski dobi so rože nosile skrivna sporočila.",
+     "Roke so zaposlene, glava mirna, in knjiga se polni z drobnimi zgodbami"
+    ]
+   },
+   "de": {
+    "titre": "1. blumen pressen",
+    "paragraphes": [
+     "Press jede woche eine blume in einem dicken buch und schreib ihren namen und ihre bedeutung darunter. im viktorianischen zeitalter trugen blumen geheime botschaften.",
+     "Deine hände sind beschäftigt, dein kopf ist ruhig, und das buch füllt sich mit kleinen geschichten"
+    ]
+   },
+   "sk": {
+    "titre": "1. lisovanie kvetov",
+    "paragraphes": [
+     "Každý týždeň vylisuj jeden kvet v hrubej knihe a pod neho napíš jeho meno a význam. vo viktoriánskej dobe kvety nosili tajné odkazy.",
+     "Ruky máš zamestnané, hlavu pokojnú, a kniha sa plní malými príbehmi"
+    ]
+   },
+   "sv": {
+    "titre": "1. pressa blommor",
+    "paragraphes": [
+     "Pressa en blomma i veckan i en tjock bok och skriv dess namn och betydelse under. på viktoriansk tid bar blommor hemliga budskap.",
+     "Händerna är upptagna, huvudet är lugnt, och boken fylls med små berättelser"
+    ]
+   }
+  },
+  {
+   "type": "element",
+   "photos": [
+    {
+     "image": "images/banque/pavillon-jardin.jpg",
+     "format": "paysage"
+    },
+    {
+     "image": "images/banque/escalier-foret.jpg",
+     "format": "portrait"
+    }
+   ],
+   "en": {
+    "titre": "2. a japanese garden",
+    "paragraphes": [
+     "Find a japanese garden near you and read how it's designed: the stones and paths are placed to slow you down.",
+     "You walk slower, breathe slower, and leave with a new way of looking"
+    ]
+   },
+   "fr": {
+    "titre": "2. un jardin japonais",
+    "paragraphes": [
+     "Trouve un jardin japonais près de chez toi et lis comment il est pensé : les pierres et les chemins sont placés pour te faire ralentir.",
+     "Tu marches plus lentement, tu respires plus lentement, et tu repars avec un nouveau regard"
+    ]
+   },
+   "es": {
+    "titre": "2. un jardín japonés",
+    "paragraphes": [
+     "Busca un jardín japonés cerca de ti y lee cómo está pensado: las piedras y los caminos están colocados para que vayas más despacio.",
+     "Caminas más despacio, respiras más despacio, y te vas con otra forma de mirar"
+    ]
+   },
+   "es-419": {
+    "titre": "2. un jardín japonés",
+    "paragraphes": [
+     "Busca un jardín japonés cerca de ti y lee cómo está diseñado: las piedras y los caminos están puestos para que vayas más despacio.",
+     "Caminas más lento, respiras más lento, y te vas con otra forma de mirar"
+    ]
+   },
+   "it": {
+    "titre": "2. un giardino giapponese",
+    "paragraphes": [
+     "Trova un giardino giapponese vicino a te e leggi come è pensato: pietre e sentieri sono messi lì per farti rallentare.",
+     "Cammini più piano, respiri più piano, e te ne vai con un nuovo modo di guardare"
+    ]
+   },
+   "tr": {
+    "titre": "2. bir japon bahçesi",
+    "paragraphes": [
+     "Yakınında bir japon bahçesi bul ve nasıl tasarlandığını oku: taşlar ve yollar seni yavaşlatmak için yerleştirilir.",
+     "Daha yavaş yürür, daha yavaş nefes alır, ve yeni bir bakışla ayrılırsın"
+    ]
+   },
+   "pt-BR": {
+    "titre": "2. um jardim japonês",
+    "paragraphes": [
+     "Acha um jardim japonês perto de você e lê como ele é pensado: as pedras e os caminhos são colocados pra te fazer desacelerar.",
+     "Você anda mais devagar, respira mais devagar, e sai com um novo jeito de olhar"
+    ]
+   },
+   "sl": {
+    "titre": "2. japonski vrt",
+    "paragraphes": [
+     "Poišči japonski vrt blizu sebe in preberi, kako je zasnovan: kamni in poti so postavljeni tako, da te upočasnijo.",
+     "Hodiš počasneje, dihaš počasneje, in odideš z novim pogledom"
+    ]
+   },
+   "de": {
+    "titre": "2. ein japanischer garten",
+    "paragraphes": [
+     "Such dir einen japanischen garten in deiner nähe und lies, wie er angelegt ist: steine und wege sind so gesetzt, dass du langsamer wirst.",
+     "Du gehst langsamer, atmest langsamer, und gehst mit einem neuen blick nach hause"
+    ]
+   },
+   "sk": {
+    "titre": "2. japonská záhrada",
+    "paragraphes": [
+     "Nájdi si japonskú záhradu vo svojom okolí a prečítaj si, ako je navrhnutá: kamene a chodníky sú rozmiestnené tak, aby ťa spomalili.",
+     "Chodíš pomalšie, dýchaš pomalšie, a odchádzaš s novým pohľadom"
+    ]
+   },
+   "sv": {
+    "titre": "2. en japansk trädgård",
+    "paragraphes": [
+     "Hitta en japansk trädgård nära dig och läs hur den är formgiven: stenarna och gångarna är placerade för att få dig att sakta ner.",
+     "Du går långsammare, andas långsammare, och går därifrån med ett nytt sätt att se"
+    ]
+   }
+  },
+  {
+   "type": "sophia",
+   "photos": [
+    {
+     "image": "images/banque/sachet-citron.jpg",
+     "format": "paysage"
+    }
+   ],
+   "en": {
+    "titre": "3. one lesson a day",
+    "paragraphes": [
+     "Sophia gives me one lesson a day, written by actual professors. history, philosophy, art, with a little quiz after.",
+     "It gives my busy brain something better to chew on"
+    ]
+   },
+   "fr": {
+    "titre": "3. une leçon par jour",
+    "paragraphes": [
+     "Sophia me donne une leçon par jour, écrite par de vrais profs. histoire, philo, art, avec un petit quiz après.",
+     "Ça donne à mon cerveau agité quelque chose de mieux à mâcher"
+    ]
+   },
+   "es": {
+    "titre": "3. una lección al día",
+    "paragraphes": [
+     "Sophia me da una lección al día, escrita por profesores de verdad. historia, filosofía, arte, con un pequeño quiz al final.",
+     "Le da a mi cabeza inquieta algo mejor en lo que pensar"
+    ]
+   },
+   "es-419": {
+    "titre": "3. una lección al día",
+    "paragraphes": [
+     "Sophia me da una lección al día, escrita por profesores de verdad. historia, filosofía, arte, con un pequeño quiz al final.",
+     "Le da a mi cabeza inquieta algo mejor en qué pensar"
+    ]
+   },
+   "it": {
+    "titre": "3. una lezione al giorno",
+    "paragraphes": [
+     "Sophia mi dà una lezione al giorno, scritta da veri professori. storia, filosofia, arte, con un piccolo quiz alla fine.",
+     "Dà alla mia testa irrequieta qualcosa di meglio su cui pensare"
+    ]
+   },
+   "tr": {
+    "titre": "3. günde bir ders",
+    "paragraphes": [
+     "Sophia bana her gün gerçek profesörlerin yazdığı bir ders veriyor. tarih, felsefe, sanat, sonunda küçük bir test.",
+     "Huzursuz kafama düşünecek daha iyi bir şey veriyor"
+    ]
+   },
+   "pt-BR": {
+    "titre": "3. uma aula por dia",
+    "paragraphes": [
+     "O Sophia me dá uma aula por dia, escrita por professores de verdade. história, filosofia, arte, com um quiz no final.",
+     "Dá pra minha cabeça agitada algo melhor pra pensar"
+    ]
+   },
+   "sl": {
+    "titre": "3. ena lekcija na dan",
+    "paragraphes": [
+     "Sophia mi da eno lekcijo na dan, ki jo napišejo pravi profesorji. zgodovina, filozofija, umetnost, na koncu pa kratek kviz.",
+     "Moji nemirni glavi da nekaj boljšega za premlevanje"
+    ]
+   },
+   "de": {
+    "titre": "3. eine lektion am tag",
+    "paragraphes": [
+     "Sophia gibt mir eine lektion am tag, geschrieben von echten professoren. geschichte, philosophie, kunst, mit einem kleinen quiz danach.",
+     "Mein unruhiger kopf bekommt etwas besseres zum nachdenken"
+    ]
+   },
+   "sk": {
+    "titre": "3. jedna lekcia denne",
+    "paragraphes": [
+     "Sophia mi dáva jednu lekciu denne od skutočných profesorov. história, filozofia, umenie, a na konci malý kvíz.",
+     "Mojej nepokojnej hlave dá niečo lepšie na premýšľanie"
+    ]
+   },
+   "sv": {
+    "titre": "3. en lektion om dagen",
+    "paragraphes": [
+     "Sophia ger mig en lektion om dagen, skriven av riktiga professorer. historia, filosofi, konst, med ett litet quiz efteråt.",
+     "Det ger min rastlösa hjärna något bättre att tugga på"
+    ]
+   }
+  },
+  {
+   "type": "element",
+   "photos": [
+    {
+     "image": "images/banque/lac-montagnes.jpg",
+     "format": "paysage"
+    },
+    {
+     "image": "images/banque/prairie-lac.jpg",
+     "format": "portrait"
+    }
+   ],
+   "en": {
+    "titre": "4. a lake and a notebook",
+    "paragraphes": [
+     "Sit by a lake with a notebook, write down every sound you hear for ten minutes, then look up one bird or plant.",
+     "Your thoughts slow down to the speed of the water"
+    ]
+   },
+   "fr": {
+    "titre": "4. un lac et un carnet",
+    "paragraphes": [
+     "Assieds-toi au bord d'un lac avec un carnet, note chaque son pendant dix minutes, puis cherche le nom d'un oiseau ou d'une plante.",
+     "Tes pensées ralentissent à la vitesse de l'eau"
+    ]
+   },
+   "es": {
+    "titre": "4. un lago y un cuaderno",
+    "paragraphes": [
+     "Siéntate junto a un lago con un cuaderno, apunta cada sonido durante diez minutos y luego busca un pájaro o una planta.",
+     "Tus pensamientos bajan a la velocidad del agua"
+    ]
+   },
+   "es-419": {
+    "titre": "4. un lago y un cuaderno",
+    "paragraphes": [
+     "Siéntate junto a un lago con un cuaderno, anota cada sonido durante diez minutos y luego busca un pájaro o una planta.",
+     "Tus pensamientos bajan a la velocidad del agua"
+    ]
+   },
+   "it": {
+    "titre": "4. un lago e un quaderno",
+    "paragraphes": [
+     "Siediti vicino a un lago con un quaderno, scrivi ogni suono per dieci minuti, poi cerca il nome di un uccello o di una pianta.",
+     "I pensieri rallentano alla velocità dell'acqua"
+    ]
+   },
+   "tr": {
+    "titre": "4. bir göl ve bir defter",
+    "paragraphes": [
+     "Bir defterle göl kenarına otur, on dakika boyunca duyduğun her sesi yaz, sonra bir kuşa ya da bitkiye bak.",
+     "Düşüncelerin suyun hızına yavaşlar"
+    ]
+   },
+   "pt-BR": {
+    "titre": "4. um lago e um caderno",
+    "paragraphes": [
+     "Senta perto de um lago com um caderno, anota cada som que você ouvir por dez minutos e depois pesquisa um pássaro ou uma planta.",
+     "Seus pensamentos desaceleram na velocidade da água"
+    ]
+   },
+   "sl": {
+    "titre": "4. jezero in zvezek",
+    "paragraphes": [
+     "Sedi ob jezero z zvezkom, deset minut zapisuj vsak zvok, ki ga slišiš, nato poišči ime ene ptice ali rastline.",
+     "Misli se upočasnijo na hitrost vode"
+    ]
+   },
+   "de": {
+    "titre": "4. ein see und ein notizbuch",
+    "paragraphes": [
+     "Setz dich mit einem notizbuch an einen see, schreib zehn minuten jedes geräusch auf, dann schlag einen vogel oder eine pflanze nach.",
+     "Deine gedanken werden so langsam wie das wasser"
+    ]
+   },
+   "sk": {
+    "titre": "4. jazero a zošit",
+    "paragraphes": [
+     "Sadni si k jazeru so zošitom, desať minút si zapisuj každý zvuk, ktorý počuješ, a potom si vyhľadaj jedného vtáka alebo rastlinu.",
+     "Tvoje myšlienky spomalia na rýchlosť vody"
+    ]
+   },
+   "sv": {
+    "titre": "4. en sjö och en anteckningsbok",
+    "paragraphes": [
+     "Sätt dig vid en sjö med en anteckningsbok, skriv ner varje ljud i tio minuter och slå sedan upp en fågel eller en växt.",
+     "Tankarna saktar ner till vattnets takt"
+    ]
+   }
+  },
+  {
+   "type": "element",
+   "photos": [
+    {
+     "image": "images/banque/plateau-matcha.jpg",
+     "format": "paysage"
+    },
+    {
+     "image": "images/banque/the-sachet-blanc.jpg",
+     "format": "portrait"
+    }
+   ],
+   "en": {
+    "titre": "5. one slow cup a day",
+    "paragraphes": [
+     "Once a day, make a cup of tea and drink it with nothing else: no phone, no book, just the window.",
+     "Five quiet minutes, and your thoughts finally have somewhere to land"
+    ]
+   },
+   "fr": {
+    "titre": "5. une tasse lente par jour",
+    "paragraphes": [
+     "Une fois par jour, fais-toi un thé et bois-le sans rien d'autre : pas de téléphone, pas de livre, juste la fenêtre.",
+     "Cinq minutes calmes, et tes pensées trouvent enfin où se poser"
+    ]
+   },
+   "es": {
+    "titre": "5. una taza lenta al día",
+    "paragraphes": [
+     "Una vez al día, prepárate un té y bébelo sin nada más: sin móvil, sin libro, solo la ventana.",
+     "Cinco minutos de calma, y tus pensamientos por fin tienen dónde posarse"
+    ]
+   },
+   "es-419": {
+    "titre": "5. una taza lenta al día",
+    "paragraphes": [
+     "Una vez al día, prepárate un té y tómalo sin nada más: sin celular, sin libro, solo la ventana.",
+     "Cinco minutos de calma, y tus pensamientos por fin tienen dónde aterrizar"
+    ]
+   },
+   "it": {
+    "titre": "5. una tazza lenta al giorno",
+    "paragraphes": [
+     "Una volta al giorno, preparati un tè e bevilo senza nient'altro: niente telefono, niente libro, solo la finestra.",
+     "Cinque minuti di quiete, e i pensieri trovano finalmente dove posarsi"
+    ]
+   },
+   "tr": {
+    "titre": "5. günde yavaş bir fincan",
+    "paragraphes": [
+     "Günde bir kez kendine bir çay yap ve başka hiçbir şey yapmadan iç: telefon yok, kitap yok, sadece pencere.",
+     "Beş sakin dakika, ve düşüncelerin sonunda konacak bir yer bulur"
+    ]
+   },
+   "pt-BR": {
+    "titre": "5. uma xícara lenta por dia",
+    "paragraphes": [
+     "Uma vez por dia, faz um chá e toma sem mais nada: sem celular, sem livro, só a janela.",
+     "Cinco minutos de calma, e seus pensamentos finalmente têm onde pousar"
+    ]
+   },
+   "sl": {
+    "titre": "5. ena počasna skodelica na dan",
+    "paragraphes": [
+     "Enkrat na dan si skuhaj čaj in ga popij brez vsega drugega: brez telefona, brez knjige, samo okno.",
+     "Pet mirnih minut, in misli končno najdejo, kam pristati"
+    ]
+   },
+   "de": {
+    "titre": "5. eine langsame tasse am tag",
+    "paragraphes": [
+     "Mach dir einmal am tag einen tee und trink ihn ohne alles andere: kein handy, kein buch, nur das fenster.",
+     "Fünf ruhige minuten, und deine gedanken finden endlich einen platz zum landen"
+    ]
+   },
+   "sk": {
+    "titre": "5. jedna pomalá šálka denne",
+    "paragraphes": [
+     "Raz denne si urob čaj a vypi ho bez ničoho iného: žiadny telefón, žiadna kniha, len okno.",
+     "Päť tichých minút a tvoje myšlienky konečne majú kam pristáť"
+    ]
+   },
+   "sv": {
+    "titre": "5. en långsam kopp om dagen",
+    "paragraphes": [
+     "En gång om dagen, gör en kopp te och drick den utan något annat: ingen telefon, ingen bok, bara fönstret.",
+     "Fem lugna minuter, och tankarna har äntligen någonstans att landa"
+    ]
+   }
+  },
+  {
+   "type": "fin",
+   "en": {},
+   "fr": {
+    "lignes": [
+     "merci d'avoir regardé",
+     "enregistre & abonne-toi"
+    ]
+   },
+   "es": {
+    "lignes": [
+     "gracias por ver",
+     "guarda y sígueme"
+    ]
+   },
+   "es-419": {
+    "lignes": [
+     "gracias por ver",
+     "guárdalo y sígueme"
+    ]
+   },
+   "it": {
+    "lignes": [
+     "grazie per aver guardato",
+     "salva e seguimi"
+    ]
+   },
+   "tr": {
+    "lignes": [
+     "izlediğin için teşekkürler",
+     "kaydet & takip et"
+    ]
+   },
+   "pt-BR": {
+    "lignes": [
+     "obrigada por assistir",
+     "salva e me segue"
+    ]
+   },
+   "sl": {
+    "lignes": [
+     "hvala za ogled",
+     "shrani in sledi"
+    ]
+   },
+   "de": {
+    "lignes": [
+     "danke fürs anschauen",
+     "speichern & folgen"
+    ]
+   },
+   "sk": {
+    "lignes": [
+     "ďakujem za pozretie",
+     "ulož si & sleduj"
+    ]
+   },
+   "sv": {
+    "lignes": [
+     "tack för att du tittade",
+     "spara & följ"
+    ]
+   }
+  }
+ ],
+ "type_bleo": "full_test"
+}

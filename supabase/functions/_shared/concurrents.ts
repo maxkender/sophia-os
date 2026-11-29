@@ -235,6 +235,9 @@ export const MOTIF_CONCURRENT_ARTURA = new RegExp(
  *  - « noom » en mot entier, « weight watchers » (aussi collé) ou « WW app » ;
  *  - « carb manager », « macrofactor », « snapcalorie », « bitepal »,
  *    « fatsecret » collés ou en deux mots selon leur marque.
+ * Plus les applis que citent les comptes source de Calyra eux-mêmes, relevées
+ * sur le stock : « Buffro » (suivi de séances), « Ora-Calorie ». À compléter à
+ * chaque nouvelle source : ces comptes sont souvent la vitrine d'une appli.
  * PAS Yuka ni Open Food Facts (ils notent un produit, ils ne comptent rien),
  * ni les montres et Apple Santé / Health : des outils cités dans le conseil.
  */
@@ -261,6 +264,11 @@ export const MOTIF_CONCURRENT_CALYRA = new RegExp(
       "bitepal",
       String.raw`carb\s+manager`,
       "fitia",
+      // Les applis que poussent nos propres comptes source (relevé du 29/11 sur
+      // le premier stock) : @vancedeltoid cite « Buffro » dans 23 posts sur 30,
+      // @giulia.lomb1 « Ora-Calorie » dans 8 sur 9.
+      "buffro",
+      String.raw`ora[-\s]?calories?`,
     ].map(motEntier),
   ].join("|"),
   "iu",

@@ -6,6 +6,7 @@ import {
   MOTIF_CONCURRENT,
   MOTIF_CONCURRENT_ARTURA,
   MOTIF_CONCURRENT_ATALA,
+  MOTIF_CONCURRENT_CALYRA,
   MOTIF_CONCURRENT_MICABO,
   MOTIF_CONCURRENT_UNSWIPE,
   MOTIFS_PAR_APPLICATION,
@@ -456,4 +457,55 @@ Deno.test("artura : pas de faux positif sur les mots courants ni les musées", (
     assertEquals(citeConcurrent(texte, ARTURA), false, texte);
   }
   assertEquals(citeConcurrent("i learned it on DailyArt"), false);
+});
+
+// ---------------------------------------------------------------------------
+// Calyra : compteurs de calories (liste du 29/11, avant tout stock)
+// ---------------------------------------------------------------------------
+
+const CALYRA = motifConcurrentApplication("calyra");
+
+Deno.test("calyra : les compteurs de calories sont reconnus", () => {
+  assertStrictEquals(motifConcurrentApplication(" Calyra "), MOTIF_CONCURRENT_CALYRA);
+  for (const texte of [
+    "i track everything on cal ai",
+    "the CalAI app scans my plate",
+    "log it in MyFitnessPal",
+    "my fitness pal says 1800",
+    "i log my meals in MFP",
+    "Yazio App",
+    "the lose it app",
+    "Lose It! counts for me",
+    "lifesum",
+    "j'utilise Foodvisor",
+    "cronometer shows my iron",
+    "fatsecret",
+    "MacroFactor",
+    "noom",
+    "weight watchers points",
+    "the WW app",
+    "snapcalorie",
+    "bitepal",
+    "carb manager",
+    "the vent now app",
+  ]) {
+    assertEquals(citeConcurrent(texte, CALYRA), true, texte);
+  }
+});
+
+Deno.test("calyra : pas de faux positif sur les mots courants ni les outils", () => {
+  for (const texte of [
+    "i want to lose it for good",
+    "don't lose it, keep going",
+    "200 cal a day less",
+    "my fitness journey",
+    "scan it with Yuka",
+    "apple health counts my steps",
+    "cronómetro de 20 minutos",
+    "the Calyra app",
+    "l'appli Calyra",
+  ]) {
+    assertEquals(citeConcurrent(texte, CALYRA), false, texte);
+  }
+  assertEquals(citeConcurrent("log it in MyFitnessPal"), false);
 });

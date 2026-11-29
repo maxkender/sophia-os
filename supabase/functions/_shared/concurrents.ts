@@ -21,7 +21,8 @@
  * Un motif PAR APPLICATION (`motifConcurrentApplication`) : les concurrents
  * d'Unswipe sont les applis de temps d'écran, ceux de micabo les applis
  * d'étude, ceux d'Atala les applis de plans de course, ceux
- * d'Artura les applis d'art. Sans motif passé,
+ * d'Artura les applis d'art, ceux de Calyra les compteurs de calories. Sans
+ * motif passé,
  * toutes les fonctions gardent celui de Sophia : les appels Sophia (import,
  * composer) ne changent pas.
  *
@@ -221,6 +222,51 @@ export const MOTIF_CONCURRENT_ARTURA = new RegExp(
 );
 
 /**
+ * Concurrents de Calyra (compteur de calories : une photo de l'assiette donne
+ * calories, macros et micronutriments) : ceux de Sophia + les applis qui
+ * comptent les calories ou les macros. Première liste, écrite le 29/11 AVANT
+ * tout stock de nutrition : à mesurer sur les slides des premiers labels
+ * importés, comme l'ont été celles d'Unswipe et de micabo.
+ * Conditions, pour ne pas prendre un mot courant :
+ *  - « cal ai » (aussi collé) ; jamais « cal » seul ;
+ *  - « myfitnesspal », « my fitness pal » ou « MFP » ;
+ *  - « lose it » suivi de « ! » ou de « app », ou collé (« loseit ») ; jamais
+ *    le verbe seul (« i want to lose it ») ;
+ *  - « noom » en mot entier, « weight watchers » (aussi collé) ou « WW app » ;
+ *  - « carb manager », « macrofactor », « snapcalorie », « bitepal »,
+ *    « fatsecret » collés ou en deux mots selon leur marque.
+ * PAS Yuka ni Open Food Facts (ils notent un produit, ils ne comptent rien),
+ * ni les montres et Apple Santé / Health : des outils cités dans le conseil.
+ */
+export const MOTIF_CONCURRENT_CALYRA = new RegExp(
+  [
+    MOTIF_CONCURRENT.source,
+    ...[
+      String.raw`cal\s?ai`,
+      "myfitnesspal",
+      String.raw`my\s+fitness\s+pal`,
+      "mfp",
+      "yazio",
+      String.raw`lose\s+it\s*(?:!|app)`,
+      "loseit",
+      "lifesum",
+      "foodvisor",
+      "cronometer",
+      String.raw`fat\s?secret`,
+      "macrofactor",
+      "noom",
+      String.raw`weight\s?watchers`,
+      String.raw`ww\s+app`,
+      "snapcalorie",
+      "bitepal",
+      String.raw`carb\s+manager`,
+      "fitia",
+    ].map(motEntier),
+  ].join("|"),
+  "iu",
+);
+
+/**
  * Le motif de chaque application hors Sophia (qui garde `MOTIF_CONCURRENT`).
  * Une application du catalogue DOIT avoir sa ligne ici, même si elle n'a pour
  * l'instant que les concurrents de Sophia.
@@ -230,6 +276,7 @@ export const MOTIFS_PAR_APPLICATION: Readonly<Record<string, RegExp>> = {
   micabo: MOTIF_CONCURRENT_MICABO,
   atala: MOTIF_CONCURRENT_ATALA,
   artura: MOTIF_CONCURRENT_ARTURA,
+  calyra: MOTIF_CONCURRENT_CALYRA,
 };
 
 /** Motif des concurrents d'une application ; celui de Sophia par défaut. */

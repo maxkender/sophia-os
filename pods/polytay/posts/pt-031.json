@@ -1,0 +1,617 @@
+{
+ "id": "pt-031",
+ "titre": {
+  "en": "things that made me smarter without trying",
+  "fr": "ce qui m'a rendue plus cultivée sans effort",
+  "es": "cosas que me hicieron más culta sin esforzarme",
+  "es-419": "cosas que me hicieron más culta sin intentarlo",
+  "it": "cose che mi hanno resa più colta senza sforzo",
+  "tr": "hiç zorlanmadan beni daha bilgili yapan şeyler",
+  "pt-BR": "coisas que me deixaram mais culta sem esforço",
+  "sl": "stvari, ki so me brez truda naredile bolj razgledano",
+  "de": "was mich klüger gemacht hat, ohne mich anzustrengen",
+  "sk": "veci, vďaka ktorým som bez námahy rozhľadenejšia",
+  "sv": "saker som gjorde mig smartare utan att jag försökte"
+ },
+ "legendes": {
+  "en": "none of these feel like studying, that's the point. save it <3 #girlblogger #selfimprovement #learning #booktok #thatgirl",
+  "fr": "rien de tout ça ne ressemble à des révisions, c'est tout l'intérêt. enregistre <3 #girlblogger #developpementpersonnel #apprendre #booktok #thatgirl",
+  "es": "nada de esto parece estudiar, y esa es la gracia. guárdalo <3 #girlblogger #desarrollopersonal #aprender #booktok #thatgirl",
+  "es-419": "nada de esto se siente como estudiar, y esa es la idea. guárdalo <3 #girlblogger #desarrollopersonal #aprender #booktok #thatgirl",
+  "it": "niente di tutto questo sembra studiare, ed è proprio questo il punto. salvalo <3 #girlblogger #crescitapersonale #imparare #booktok #thatgirl",
+  "tr": "bunların hiçbiri ders çalışmak gibi hissettirmiyor, olay da bu. kaydet <3 #girlblogger #kişiselgelişim #öğrenmek #booktok #thatgirl",
+  "pt-BR": "nada disso parece estudar, e essa é a graça. salva <3 #girlblogger #autodesenvolvimento #aprender #booktok #thatgirl",
+  "sl": "nič od tega ni videti kot učenje, in v tem je bistvo. shrani si <3 #girlblogger #osebnirazvoj #učenje #booktok #thatgirl",
+  "de": "nichts davon fühlt sich nach lernen an, genau darum geht's. speicher es dir <3 #girlblogger #selbstverbesserung #lernen #booktok #thatgirl",
+  "sk": "nič z toho nepôsobí ako učenie, a o to ide. ulož si to <3 #girlblogger #osobnyrozvoj #ucenie #booktok #thatgirl",
+  "sv": "inget av det här känns som att plugga, det är hela poängen. spara den <3 #girlblogger #självutveckling #lärande #booktok #thatgirl"
+ },
+ "musique": {
+  "titre": "life is moving",
+  "url": "https://www.tiktok.com/music/life-is-moving-7537780321103005713"
+ },
+ "notes": "Déclinaison G1 (BLEO, 29/11) de pt-004 « things that made me smarter without trying » (famille : es 1,9 k r 1,68 ; de 966 ; it 885), titre du parent mot pour mot. Tout le reste change : autres éléments (une étoile ou une planète par nuit claire : vénus est l'objet le plus brillant du ciel nocturne après la lune, vrai ; le tricot avec un podcast d'histoire ; Sophia ; un chemin différent chaque jour ; écrire ses notes à la main), autres photos (neuves), cta C (pt-004 avait cta A).",
+ "banque": {
+  "images/banque/couv-vase-tapisserie.jpg": "4e16bde8-661a-4ef8-9484-d1ce332296a5",
+  "images/banque/couv-matcha-carnet.jpg": "2fa10e4a-8ee4-4844-9558-03d02fe1f320",
+  "images/banque/main-etoiles.jpg": "a2bada56-9b5a-41c8-baef-afd840d7d545",
+  "images/banque/ciel-nuit-bleu.jpg": "fe2392c4-dc21-4b5b-8d46-49afa69570a5",
+  "images/banque/tricot-rouge.jpg": "846a3885-e567-49e4-90e6-df0ebadc9df5",
+  "images/banque/casque-bougie-lit.jpg": "9a3df537-45ae-4fa1-b351-f0362925c310",
+  "images/banque/matcha-livre.jpg": "147e7d71-6fa9-4893-b927-de341972a38a",
+  "images/banque/chemin-arbres.jpg": "39b28c5b-4bed-407e-b7f4-0eaa22e86b13",
+  "images/banque/foret-lumiere.jpg": "e27e75bc-1b8d-49a4-bd5e-0f632c5f43a1",
+  "images/banque/carnet-bois-lavande.jpg": "0fd5748a-5d5d-4edd-a41f-4c1745dc9b30",
+  "images/banque/cahier-quadrille.jpg": "40e230d0-6bd1-4fd1-865b-aaed3a5d7e17"
+ },
+ "slides": [
+  {
+   "type": "couverture",
+   "photos": [
+    {
+     "image": "images/banque/couv-vase-tapisserie.jpg",
+     "x": 560,
+     "y": 94,
+     "l": 520,
+     "h": 800
+    },
+    {
+     "image": "images/banque/couv-matcha-carnet.jpg",
+     "x": 0,
+     "y": 850,
+     "l": 660,
+     "h": 560
+    }
+   ],
+   "titre": {
+    "cx": 282,
+    "base": 560
+   },
+   "en": {
+    "titre": "things that made\nme smarter\nwithout trying"
+   },
+   "fr": {
+    "titre": "ce qui m'a rendue\nplus cultivée\nsans effort"
+   },
+   "es": {
+    "titre": "cosas que me\nhicieron más culta\nsin esforzarme"
+   },
+   "es-419": {
+    "titre": "cosas que me\nhicieron más culta\nsin intentarlo"
+   },
+   "it": {
+    "titre": "cose che mi hanno\nresa più colta\nsenza sforzo"
+   },
+   "tr": {
+    "titre": "hiç zorlanmadan\nbeni daha bilgili\nyapan şeyler"
+   },
+   "pt-BR": {
+    "titre": "coisas que me\ndeixaram mais culta\nsem esforço"
+   },
+   "sl": {
+    "titre": "stvari, ki so me\nbrez truda naredile\nbolj razgledano"
+   },
+   "de": {
+    "titre": "was mich klüger\ngemacht hat, ohne\nmich anzustrengen"
+   },
+   "sk": {
+    "titre": "veci, vďaka ktorým\nsom bez námahy\nrozhľadenejšia"
+   },
+   "sv": {
+    "titre": "saker som gjorde\nmig smartare utan\natt jag försökte"
+   }
+  },
+  {
+   "type": "element",
+   "photos": [
+    {
+     "image": "images/banque/main-etoiles.jpg",
+     "format": "paysage"
+    },
+    {
+     "image": "images/banque/ciel-nuit-bleu.jpg",
+     "format": "portrait"
+    }
+   ],
+   "en": {
+    "titre": "1. looking up at night",
+    "paragraphes": [
+     "Whenever the sky is clear, I find one star or planet and look up its name. venus is the brightest thing up there after the moon.",
+     "It takes a minute, and now the sky feels like a map I can read"
+    ]
+   },
+   "fr": {
+    "titre": "1. regarder le ciel la nuit",
+    "paragraphes": [
+     "Quand le ciel est dégagé, je trouve une étoile ou une planète et je cherche son nom. vénus est ce qui brille le plus après la lune.",
+     "Ça prend une minute, et maintenant le ciel est une carte que je sais lire"
+    ]
+   },
+   "es": {
+    "titre": "1. mirar el cielo de noche",
+    "paragraphes": [
+     "Cuando el cielo está despejado, busco una estrella o un planeta y averiguo su nombre. venus es lo que más brilla después de la luna.",
+     "Me lleva un minuto, y ahora el cielo es un mapa que sé leer"
+    ]
+   },
+   "es-419": {
+    "titre": "1. mirar el cielo de noche",
+    "paragraphes": [
+     "Cuando el cielo está despejado, busco una estrella o un planeta y averiguo su nombre. venus es lo que más brilla después de la luna.",
+     "Me toma un minuto, y ahora el cielo es un mapa que sé leer"
+    ]
+   },
+   "it": {
+    "titre": "1. guardare il cielo di notte",
+    "paragraphes": [
+     "Quando il cielo è sereno, trovo una stella o un pianeta e cerco il suo nome. venere è la cosa più luminosa lassù dopo la luna.",
+     "Ci vuole un minuto, e ora il cielo è una mappa che so leggere"
+    ]
+   },
+   "tr": {
+    "titre": "1. gece gökyüzüne bakmak",
+    "paragraphes": [
+     "Gökyüzü açık olduğunda bir yıldız ya da gezegen bulup adına bakıyorum. venüs, aydan sonra gökteki en parlak şey.",
+     "Bir dakika sürüyor, ve artık gökyüzü okuyabildiğim bir harita"
+    ]
+   },
+   "pt-BR": {
+    "titre": "1. olhar o céu à noite",
+    "paragraphes": [
+     "Quando o céu está limpo, eu acho uma estrela ou um planeta e pesquiso o nome. vênus é a coisa mais brilhante lá em cima depois da lua.",
+     "Leva um minuto, e agora o céu é um mapa que eu sei ler"
+    ]
+   },
+   "sl": {
+    "titre": "1. pogled v nočno nebo",
+    "paragraphes": [
+     "Ko je nebo jasno, poiščem eno zvezdo ali planet in pogledam njeno ime. venera je za luno najsvetlejša stvar na nebu.",
+     "Vzame minuto, in zdaj je nebo zemljevid, ki ga znam brati"
+    ]
+   },
+   "de": {
+    "titre": "1. nachts nach oben schauen",
+    "paragraphes": [
+     "Wenn der himmel klar ist, suche ich einen stern oder planeten und schlage seinen namen nach. die venus ist nach dem mond das hellste dort oben.",
+     "Es dauert eine minute, und jetzt ist der himmel eine karte, die ich lesen kann"
+    ]
+   },
+   "sk": {
+    "titre": "1. pohľad na nočnú oblohu",
+    "paragraphes": [
+     "Keď je obloha jasná, nájdem jednu hviezdu alebo planétu a zistím jej meno. venuša je po mesiaci najjasnejšia vec na oblohe.",
+     "Trvá to minútu, a teraz je obloha mapa, ktorú viem čítať"
+    ]
+   },
+   "sv": {
+    "titre": "1. titta upp på natten",
+    "paragraphes": [
+     "När himlen är klar hittar jag en stjärna eller planet och tar reda på vad den heter. venus är det ljusaste där uppe efter månen.",
+     "Det tar en minut, och nu är himlen en karta jag kan läsa"
+    ]
+   }
+  },
+  {
+   "type": "element",
+   "photos": [
+    {
+     "image": "images/banque/tricot-rouge.jpg",
+     "format": "paysage"
+    },
+    {
+     "image": "images/banque/casque-bougie-lit.jpg",
+     "format": "portrait"
+    }
+   ],
+   "en": {
+    "titre": "2. knitting with a podcast",
+    "paragraphes": [
+     "I knit in the evenings with a history podcast in my ears. my hands are busy, so I actually listen.",
+     "One scarf and a whole century later, I remember all of it"
+    ]
+   },
+   "fr": {
+    "titre": "2. tricoter avec un podcast",
+    "paragraphes": [
+     "Je tricote le soir avec un podcast d'histoire dans les oreilles. mes mains sont occupées, donc j'écoute vraiment.",
+     "Une écharpe et un siècle entier plus tard, je me souviens de tout"
+    ]
+   },
+   "es": {
+    "titre": "2. tejer con un pódcast",
+    "paragraphes": [
+     "Tejo por las noches con un pódcast de historia puesto. tengo las manos ocupadas, así que escucho de verdad.",
+     "Una bufanda y un siglo entero después, me acuerdo de todo"
+    ]
+   },
+   "es-419": {
+    "titre": "2. tejer con un pódcast",
+    "paragraphes": [
+     "Tejo en las noches con un pódcast de historia puesto. tengo las manos ocupadas, así que de verdad escucho.",
+     "Una bufanda y un siglo entero después, me acuerdo de todo"
+    ]
+   },
+   "it": {
+    "titre": "2. lavorare a maglia con un podcast",
+    "paragraphes": [
+     "La sera lavoro a maglia con un podcast di storia nelle orecchie. ho le mani occupate, quindi ascolto davvero.",
+     "Una sciarpa e un secolo intero dopo, mi ricordo tutto"
+    ]
+   },
+   "tr": {
+    "titre": "2. podcast eşliğinde örgü",
+    "paragraphes": [
+     "Akşamları kulağımda bir tarih podcast'iyle örgü örüyorum. ellerim meşgul, o yüzden gerçekten dinliyorum.",
+     "Bir atkı ve koca bir yüzyıl sonra, hepsini hatırlıyorum"
+    ]
+   },
+   "pt-BR": {
+    "titre": "2. tricô com um podcast",
+    "paragraphes": [
+     "Eu faço tricô à noite com um podcast de história no ouvido. minhas mãos estão ocupadas, então eu escuto de verdade.",
+     "Um cachecol e um século inteiro depois, eu lembro de tudo"
+    ]
+   },
+   "sl": {
+    "titre": "2. pletenje ob podkastu",
+    "paragraphes": [
+     "Zvečer pletem s podkastom o zgodovini v ušesih. roke imam zaposlene, zato res poslušam.",
+     "En šal in celo stoletje pozneje se spomnim vsega"
+    ]
+   },
+   "de": {
+    "titre": "2. stricken mit einem podcast",
+    "paragraphes": [
+     "Abends stricke ich mit einem geschichtspodcast im ohr. meine hände sind beschäftigt, also höre ich wirklich zu.",
+     "Ein schal und ein ganzes jahrhundert später erinnere ich mich an alles"
+    ]
+   },
+   "sk": {
+    "titre": "2. pletenie s podcastom",
+    "paragraphes": [
+     "Večer pletiem a v ušiach mám podcast o histórii. ruky mám zamestnané, takže naozaj počúvam.",
+     "Jeden šál a celé storočie neskôr si pamätám všetko"
+    ]
+   },
+   "sv": {
+    "titre": "2. sticka med en podd",
+    "paragraphes": [
+     "Jag stickar på kvällarna med en historiepodd i öronen. händerna är upptagna, så jag lyssnar på riktigt.",
+     "En halsduk och ett helt århundrade senare minns jag allt"
+    ]
+   }
+  },
+  {
+   "type": "sophia",
+   "photos": [
+    {
+     "image": "images/banque/matcha-livre.jpg",
+     "format": "paysage"
+    }
+   ],
+   "en": {
+    "titre": "3. one lesson a day",
+    "paragraphes": [
+     "One lesson a day on Sophia, like why we dream, with a little quiz after. I do it with my matcha before work.",
+     "It never feels like studying, and it adds up faster than anything else"
+    ]
+   },
+   "fr": {
+    "titre": "3. une leçon par jour",
+    "paragraphes": [
+     "Une leçon par jour sur Sophia, genre pourquoi on rêve, avec un petit quiz après. je la fais avec mon matcha avant le travail.",
+     "Ça ne ressemble jamais à des révisions, et ça s'accumule plus vite que tout le reste"
+    ]
+   },
+   "es": {
+    "titre": "3. una lección al día",
+    "paragraphes": [
+     "Una lección al día en Sophia, como por qué soñamos, con un pequeño quiz al final. la hago con mi matcha antes de trabajar.",
+     "Nunca parece estudiar, y suma más rápido que cualquier otra cosa"
+    ]
+   },
+   "es-419": {
+    "titre": "3. una lección al día",
+    "paragraphes": [
+     "Una lección al día en Sophia, como por qué soñamos, con un pequeño quiz al final. la hago con mi matcha antes del trabajo.",
+     "Nunca se siente como estudiar, y suma más rápido que cualquier otra cosa"
+    ]
+   },
+   "it": {
+    "titre": "3. una lezione al giorno",
+    "paragraphes": [
+     "Una lezione al giorno su Sophia, tipo perché sogniamo, con un piccolo quiz alla fine. la faccio con il mio matcha prima del lavoro.",
+     "Non sembra mai di studiare, e si accumula più in fretta di qualsiasi altra cosa"
+    ]
+   },
+   "tr": {
+    "titre": "3. günde bir ders",
+    "paragraphes": [
+     "Her gün Sophia'da bir ders, mesela neden rüya görürüz, sonunda da küçük bir test. işe gitmeden matcham eşliğinde yapıyorum.",
+     "Hiç ders çalışmak gibi gelmiyor, ve her şeyden hızlı birikiyor"
+    ]
+   },
+   "pt-BR": {
+    "titre": "3. uma aula por dia",
+    "paragraphes": [
+     "Uma aula por dia no Sophia, tipo por que a gente sonha, com um quiz no final. eu faço com meu matcha antes do trabalho.",
+     "Nunca parece estudo, e acumula mais rápido que qualquer outra coisa"
+    ]
+   },
+   "sl": {
+    "titre": "3. ena lekcija na dan",
+    "paragraphes": [
+     "Ena lekcija na dan v aplikaciji Sophia, recimo zakaj sanjamo, na koncu pa kratek kviz. delam jo ob matchi pred službo.",
+     "Nikoli se ne zdi kot učenje, in se nabira hitreje kot karkoli drugega"
+    ]
+   },
+   "de": {
+    "titre": "3. eine lektion am tag",
+    "paragraphes": [
+     "Eine lektion am tag auf Sophia, zum beispiel warum wir träumen, mit einem kleinen quiz danach. ich mache sie mit meinem matcha vor der arbeit.",
+     "Es fühlt sich nie nach lernen an, und es summiert sich schneller als alles andere"
+    ]
+   },
+   "sk": {
+    "titre": "3. jedna lekcia denne",
+    "paragraphes": [
+     "Jedna lekcia denne v aplikácii Sophia, napríklad prečo snívame, a na konci malý kvíz. robím ju pri matche pred prácou.",
+     "Nikdy to nepôsobí ako učenie, a pribúda to rýchlejšie ako čokoľvek iné"
+    ]
+   },
+   "sv": {
+    "titre": "3. en lektion om dagen",
+    "paragraphes": [
+     "En lektion om dagen på Sophia, som varför vi drömmer, med ett litet quiz efteråt. jag gör den med min matcha före jobbet.",
+     "Det känns aldrig som att plugga, och det växer snabbare än något annat"
+    ]
+   }
+  },
+  {
+   "type": "element",
+   "photos": [
+    {
+     "image": "images/banque/chemin-arbres.jpg",
+     "format": "paysage"
+    },
+    {
+     "image": "images/banque/foret-lumiere.jpg",
+     "format": "portrait"
+    }
+   ],
+   "en": {
+    "titre": "4. a different way home",
+    "paragraphes": [
+     "I take a different way home every day and notice what I'd never seen: an old door, a date on a wall, a strange tree.",
+     "My brain wakes up on autopilot days, and the city keeps teaching me things"
+    ]
+   },
+   "fr": {
+    "titre": "4. un autre chemin",
+    "paragraphes": [
+     "Je rentre chaque jour par un chemin différent et je remarque ce que je n'avais jamais vu : une vieille porte, une date sur un mur, un arbre étrange.",
+     "Mon cerveau se réveille les jours en pilote automatique, et la ville continue de m'apprendre des choses"
+    ]
+   },
+   "es": {
+    "titre": "4. otro camino a casa",
+    "paragraphes": [
+     "Cada día vuelvo a casa por un camino distinto y me fijo en lo que nunca había visto: una puerta vieja, una fecha en un muro, un árbol raro.",
+     "Mi cerebro se despierta en los días en piloto automático, y la ciudad me sigue enseñando cosas"
+    ]
+   },
+   "es-419": {
+    "titre": "4. otro camino a casa",
+    "paragraphes": [
+     "Cada día regreso a casa por un camino distinto y noto lo que nunca había visto: una puerta vieja, una fecha en una pared, un árbol raro.",
+     "Mi cerebro despierta en los días en piloto automático, y la ciudad me sigue enseñando cosas"
+    ]
+   },
+   "it": {
+    "titre": "4. un'altra strada per casa",
+    "paragraphes": [
+     "Ogni giorno torno a casa per una strada diversa e noto quello che non avevo mai visto: una vecchia porta, una data su un muro, un albero strano.",
+     "Il cervello si sveglia nei giorni col pilota automatico, e la città continua a insegnarmi cose"
+    ]
+   },
+   "tr": {
+    "titre": "4. eve başka bir yol",
+    "paragraphes": [
+     "Her gün eve farklı bir yoldan dönüyor ve hiç görmediklerimi fark ediyorum: eski bir kapı, duvarda bir tarih, garip bir ağaç.",
+     "Otomatik pilot günlerinde beynim uyanıyor, ve şehir bana bir şeyler öğretmeye devam ediyor"
+    ]
+   },
+   "pt-BR": {
+    "titre": "4. outro caminho pra casa",
+    "paragraphes": [
+     "Todo dia eu volto pra casa por um caminho diferente e reparo no que nunca tinha visto: uma porta velha, uma data num muro, uma árvore estranha.",
+     "Meu cérebro acorda nos dias no piloto automático, e a cidade continua me ensinando coisas"
+    ]
+   },
+   "sl": {
+    "titre": "4. druga pot domov",
+    "paragraphes": [
+     "Vsak dan grem domov po drugi poti in opazim, česar prej nisem: stara vrata, letnico na zidu, nenavadno drevo.",
+     "Glava se zbudi na dneve avtopilota, in mesto me še naprej uči"
+    ]
+   },
+   "de": {
+    "titre": "4. ein anderer heimweg",
+    "paragraphes": [
+     "Ich nehme jeden tag einen anderen weg nach hause und bemerke, was ich nie gesehen habe: eine alte tür, eine jahreszahl an einer wand, einen seltsamen baum.",
+     "Mein kopf wacht an autopilot-tagen auf, und die stadt bringt mir weiter dinge bei"
+    ]
+   },
+   "sk": {
+    "titre": "4. iná cesta domov",
+    "paragraphes": [
+     "Každý deň idem domov inou cestou a všímam si, čo som nikdy nevidela: staré dvere, letopočet na stene, zvláštny strom.",
+     "Mozog sa zobudí aj v dňoch na autopilota, a mesto ma stále niečo učí"
+    ]
+   },
+   "sv": {
+    "titre": "4. en annan väg hem",
+    "paragraphes": [
+     "Jag tar en annan väg hem varje dag och lägger märke till det jag aldrig sett: en gammal dörr, ett årtal på en vägg, ett konstigt träd.",
+     "Hjärnan vaknar på autopilotdagar, och staden fortsätter lära mig saker"
+    ]
+   }
+  },
+  {
+   "type": "element",
+   "photos": [
+    {
+     "image": "images/banque/carnet-bois-lavande.jpg",
+     "format": "paysage"
+    },
+    {
+     "image": "images/banque/cahier-quadrille.jpg",
+     "format": "portrait"
+    }
+   ],
+   "en": {
+    "titre": "5. notes by hand",
+    "paragraphes": [
+     "I stopped typing my notes and started writing them by hand, slowly, in my own words.",
+     "Writing it out makes you understand it, and it stays with you for weeks"
+    ]
+   },
+   "fr": {
+    "titre": "5. des notes à la main",
+    "paragraphes": [
+     "J'ai arrêté de taper mes notes et j'ai commencé à les écrire à la main, lentement, avec mes mots.",
+     "L'écrire te le fait comprendre, et ça reste des semaines"
+    ]
+   },
+   "es": {
+    "titre": "5. apuntes a mano",
+    "paragraphes": [
+     "Dejé de teclear mis apuntes y empecé a escribirlos a mano, despacio, con mis palabras.",
+     "Escribirlo te hace entenderlo, y se te queda durante semanas"
+    ]
+   },
+   "es-419": {
+    "titre": "5. apuntes a mano",
+    "paragraphes": [
+     "Dejé de teclear mis apuntes y empecé a escribirlos a mano, despacio, con mis propias palabras.",
+     "Escribirlo te hace entenderlo, y se te queda por semanas"
+    ]
+   },
+   "it": {
+    "titre": "5. appunti a mano",
+    "paragraphes": [
+     "Ho smesso di scrivere gli appunti al computer e ho iniziato a scriverli a mano, piano, con parole mie.",
+     "Scriverlo te lo fa capire, e ti resta per settimane"
+    ]
+   },
+   "tr": {
+    "titre": "5. elle not almak",
+    "paragraphes": [
+     "Notlarımı yazmayı bırakıp elle yazmaya başladım, yavaşça, kendi kelimelerimle.",
+     "Elle yazmak anlamanı sağlıyor, ve haftalarca aklında kalıyor"
+    ]
+   },
+   "pt-BR": {
+    "titre": "5. anotações à mão",
+    "paragraphes": [
+     "Parei de digitar minhas anotações e comecei a escrever à mão, devagar, com minhas palavras.",
+     "Escrever faz você entender, e fica com você por semanas"
+    ]
+   },
+   "sl": {
+    "titre": "5. zapiski na roko",
+    "paragraphes": [
+     "Nehala sem tipkati zapiske in jih začela pisati na roko, počasi, s svojimi besedami.",
+     "Ko to napišeš, razumeš, in ostane s tabo tedne"
+    ]
+   },
+   "de": {
+    "titre": "5. notizen von hand",
+    "paragraphes": [
+     "Ich habe aufgehört, meine notizen zu tippen, und schreibe sie von hand, langsam, in meinen eigenen worten.",
+     "Wenn du es aufschreibst, verstehst du es, und es bleibt wochenlang hängen"
+    ]
+   },
+   "sk": {
+    "titre": "5. poznámky rukou",
+    "paragraphes": [
+     "Prestala som poznámky písať na počítači a začala ich písať rukou, pomaly, vlastnými slovami.",
+     "Keď to napíšeš, pochopíš to, a ostane ti to celé týždne"
+    ]
+   },
+   "sv": {
+    "titre": "5. anteckningar för hand",
+    "paragraphes": [
+     "Jag slutade skriva mina anteckningar på datorn och började skriva dem för hand, långsamt, med egna ord.",
+     "När du skriver det förstår du det, och det sitter kvar i veckor"
+    ]
+   }
+  },
+  {
+   "type": "fin",
+   "en": {},
+   "fr": {
+    "lignes": [
+     "merci d'avoir regardé",
+     "enregistre & abonne-toi"
+    ]
+   },
+   "es": {
+    "lignes": [
+     "gracias por ver",
+     "guarda y sígueme"
+    ]
+   },
+   "es-419": {
+    "lignes": [
+     "gracias por ver",
+     "guárdalo y sígueme"
+    ]
+   },
+   "it": {
+    "lignes": [
+     "grazie per aver guardato",
+     "salva e seguimi"
+    ]
+   },
+   "tr": {
+    "lignes": [
+     "izlediğin için teşekkürler",
+     "kaydet & takip et"
+    ]
+   },
+   "pt-BR": {
+    "lignes": [
+     "obrigada por assistir",
+     "salva e me segue"
+    ]
+   },
+   "sl": {
+    "lignes": [
+     "hvala za ogled",
+     "shrani in sledi"
+    ]
+   },
+   "de": {
+    "lignes": [
+     "danke fürs anschauen",
+     "speichern & folgen"
+    ]
+   },
+   "sk": {
+    "lignes": [
+     "ďakujem za pozretie",
+     "ulož si & sleduj"
+    ]
+   },
+   "sv": {
+    "lignes": [
+     "tack för att du tittade",
+     "spara & följ"
+    ]
+   }
+  }
+ ],
+ "type_bleo": "declinaison",
+ "parent_contenu_id": "b7d0ef20-50c7-428a-b6c4-a895395ec3ea"
+}

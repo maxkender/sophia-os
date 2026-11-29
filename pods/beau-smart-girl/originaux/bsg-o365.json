@@ -1,0 +1,54 @@
+{
+  "source_id": "bsg-o365",
+  "type_bleo": "full_test",
+  "titre": "ce que j'ai appris en écoutant des podcasts d'histoire chaque jour #podcast #histoire #pourtoi",
+  "musique_titre": "Touch daft punk",
+  "musique_url": "https://www.tiktok.com/music/touch-daft-punk-6933882638743063297",
+  "inspirations": [],
+  "notes": "full test. Accroche jamais faite chez nous, sans thème gagnant connu du label. cta B. Fait vérifié le 9/11 sur https://en.wikipedia.org/wiki/Agatha_Christie. Routine du 29/11 sur BLEO (par_jour 18 ; toute la banque d'images, slide Sophia jamais sur une personne reconnaissable ni sur une appli concurrente ; son en rotation). Jauge : 5 full tests et 13 déclinaisons ; seule la ligne 2 de la boîte se décline, donc 1 déclinaison et 17 full tests. Lignes sautées : 1, 10, 13 à 16 (« backed by science », bienfaits invérifiables), 3 et 5 (accroches de plus de 120 caractères), 4 (accroche exigée bancale), 6 (« tinas ai »), 7 (« neurosciences »), 8 (« je notes »), 9 (« ge things »), 11 (« enterimarnt »), 12 (« other then »).",
+  "slides": [
+    {
+      "position": 1,
+      "media_id": "5ccd9344",
+      "texte_overlay": "ce que j'ai appris en écoutant\ndes podcasts d'histoire chaque jour",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    },
+    {
+      "position": 2,
+      "media_id": "79811a6f",
+      "texte_overlay": "1. l'histoire, c'est des histoires\n\ndes personnages, des trahisons,\ndes rebondissements.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    },
+    {
+      "position": 3,
+      "media_id": "06db4177",
+      "texte_overlay": "2. les trajets passent trop vite\n\nje reste dans la voiture\npour finir l'épisode.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    },
+    {
+      "position": 4,
+      "media_id": "048763a4",
+      "texte_overlay": "3. les mystères vrais sont les meilleurs\n\nce matin, j'ai appris qu'agatha christie a disparu pendant onze jours en 1926.\nje n'ai pas lâché le sujet de la journée.",
+      "texte_sophia": "3. les mystères vrais sont les meilleurs\n\nce matin, l'appli Sophia m'a appris qu'agatha christie a disparu pendant onze jours en 1926.\nje n'ai pas lâché le sujet de la journée.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    },
+    {
+      "position": 5,
+      "media_id": "01f4ab73",
+      "texte_overlay": "4. je comprends mieux l'actualité\n\ntout a une origine.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    },
+    {
+      "position": 6,
+      "media_id": "b0f81a05",
+      "texte_overlay": "5. j'ai toujours une histoire à raconter\n\nau dîner, en soirée, au travail.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    },
+    {
+      "position": 7,
+      "media_id": "100c5c18",
+      "texte_overlay": "tu écoutes quel podcast ?",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    }
+  ]
+}

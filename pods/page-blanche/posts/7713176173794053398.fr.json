@@ -1,0 +1,427 @@
+{
+ "post_id": "7713176173794053398",
+ "slides": {
+  "1": {
+   "textes": {
+    "T1": {
+     "en": [
+      "my top 4 apps i use to keep",
+      "me productive everyday"
+     ],
+     "fr": "mon top 4 des outils qui m'aident à être efficace tous les jours",
+     "texte": "mon top 4 des outils qui m'aident à être efficace tous les jours"
+    },
+    "T2": {
+     "en": [
+      "(niche edition)"
+     ],
+     "fr": "(version niche)",
+     "texte": "(version niche)"
+    },
+    "T3": {
+     "en": [
+      ""
+     ],
+     "fr": "",
+     "texte": "",
+     "garder": true
+    }
+   },
+   "images": {
+    "I1": {
+     "remplacer": {
+      "source": "sources/os_382b21ad.jpg",
+      "boite": [
+       0,
+       0,
+       1760,
+       2368
+      ]
+     }
+    }
+   }
+  },
+  "2": {
+   "textes": {
+    "T1": {
+     "en": [
+      "4. the notes app"
+     ],
+     "fr": "4. les [[notes du tel]]",
+     "texte": "4. les [[notes du tel]]"
+    },
+    "T2": {
+     "en": [
+      "this is SO basic but it really helps: before i start working",
+      "i brain dump every random thing in my head into it"
+     ],
+     "fr": "c'est SUPER basique mais ça aide grave : avant de bosser, je [[vide ma tête]] dedans, tous les trucs random",
+     "texte": "c'est SUPER basique mais ça aide grave : avant de bosser, je [[vide ma tête]] dedans, tous les trucs random"
+    },
+    "T4": {
+     "en": [
+      "unfinished tasks keep",
+      "looping in your head",
+      "until you write them",
+      "down"
+     ],
+     "fr": "une tâche pas finie [[tourne en boucle dans ta tête]] tant que tu l'écris pas",
+     "texte": "une tâche pas finie [[tourne en boucle dans ta tête]] tant que tu l'écris pas"
+    },
+    "T7": {
+     "en": [
+      "so you stop thinking",
+      "\"oh i need to do that\"",
+      "and can actually",
+      "focus"
+     ],
+     "fr": "du coup tu penses plus [[« faut que je fasse ça »]] et tu te concentres enfin",
+     "texte": "du coup tu penses plus [[« faut que je fasse ça »]] et tu te concentres enfin"
+    },
+    "T8": {
+     "en": [
+      ""
+     ],
+     "fr": "",
+     "texte": "",
+     "garder": true
+    }
+   },
+   "images": {
+    "I1": "garder"
+   },
+   "geometrie": [
+    {
+     "id": "T1",
+     "type": "texte",
+     "boite": {
+      "x": 36,
+      "y": 238,
+      "l": 412,
+      "h": 54
+     },
+     "lignes": [
+      {
+       "x": 36,
+       "y": 238,
+       "l": 412,
+       "h": 54,
+       "base": 289
+      }
+     ],
+     "pas": 0,
+     "alignement": "gauche"
+    },
+    {
+     "id": "T2",
+     "type": "texte",
+     "boite": {
+      "x": 49,
+      "y": 352,
+      "l": 900,
+      "h": 82
+     },
+     "lignes": [
+      {
+       "x": 49,
+       "y": 352,
+       "l": 900,
+       "h": 38,
+       "base": 381
+      },
+      {
+       "x": 50,
+       "y": 396,
+       "l": 815,
+       "h": 38,
+       "base": 431
+      }
+     ],
+     "pas": 50,
+     "alignement": "gauche"
+    },
+    {
+     "id": "I1",
+     "type": "image",
+     "boite": {
+      "x": 462,
+      "y": 481,
+      "l": 476,
+      "h": 441
+     }
+    },
+    {
+     "id": "T4",
+     "type": "texte",
+     "boite": {
+      "x": 51,
+      "y": 511,
+      "l": 354,
+      "h": 160
+     },
+     "lignes": [
+      {
+       "x": 53,
+       "y": 511,
+       "l": 352,
+       "h": 37,
+       "base": 539
+      },
+      {
+       "x": 51,
+       "y": 555,
+       "l": 332,
+       "h": 37,
+       "base": 589
+      },
+      {
+       "x": 53,
+       "y": 598,
+       "l": 318,
+       "h": 37,
+       "base": 626
+      },
+      {
+       "x": 53,
+       "y": 643,
+       "l": 87,
+       "h": 28,
+       "base": 670
+      }
+     ],
+     "pas": 44,
+     "alignement": "gauche"
+    },
+    {
+     "id": "T7",
+     "type": "texte",
+     "boite": {
+      "x": 50,
+      "y": 728,
+      "l": 350,
+      "h": 162
+     },
+     "lignes": [
+      {
+       "x": 52,
+       "y": 728,
+       "l": 327,
+       "h": 39,
+       "base": 757
+      },
+      {
+       "x": 50,
+       "y": 773,
+       "l": 350,
+       "h": 35,
+       "base": 807
+      },
+      {
+       "x": 52,
+       "y": 817,
+       "l": 265,
+       "h": 36,
+       "base": 844
+      },
+      {
+       "x": 52,
+       "y": 860,
+       "l": 88,
+       "h": 30,
+       "base": 887
+      }
+     ],
+     "pas": 43,
+     "alignement": "gauche"
+    },
+    {
+     "id": "T8",
+     "type": "texte",
+     "boite": {
+      "x": 1040,
+      "y": 1302,
+      "l": 40,
+      "h": 40
+     },
+     "lignes": [
+      {
+       "x": 1040,
+       "y": 1302,
+       "l": 40,
+       "h": 40,
+       "base": 1308
+      }
+     ],
+     "pas": 0,
+     "alignement": "gauche"
+    }
+   ]
+  },
+  "3": {
+   "textes": {
+    "T1": {
+     "en": [
+      "3. google calendar"
+     ],
+     "fr": "3. mon [[agenda]]",
+     "texte": "3. mon [[agenda]]"
+    },
+    "T2": {
+     "en": [
+      "i give every task its own",
+      "time block, even the small",
+      "ones"
+     ],
+     "fr": "chaque tâche a [[son créneau]], même les toutes petites",
+     "texte": "chaque tâche a [[son créneau]], même les toutes petites"
+    },
+    "T3": {
+     "en": [
+      "because of parkinson's",
+      "law, work expands to fill",
+      "the time you give it"
+     ],
+     "fr": "avec [[la loi de parkinson]], une tâche prend tout le temps que tu lui laisses",
+     "texte": "avec [[la loi de parkinson]], une tâche prend tout le temps que tu lui laisses"
+    },
+    "T4": {
+     "en": [
+      "if you give yourself all",
+      "week for one task, it",
+      "takes all week. that's",
+      "why you procrastinate",
+      "until the last minute"
+     ],
+     "fr": "si tu te donnes une semaine pour un truc, ça prend la semaine. [[voilà pourquoi tu t'y mets à la dernière minute]]",
+     "texte": "si tu te donnes une semaine pour un truc, ça prend la semaine. [[voilà pourquoi tu t'y mets à la dernière minute]]"
+    },
+    "T5": {
+     "en": [
+      ""
+     ],
+     "fr": "",
+     "texte": "",
+     "garder": true
+    }
+   },
+   "images": {
+    "I1": "garder"
+   }
+  },
+  "4": {
+   "textes": {
+    "T1": {
+     "en": [
+      "2. readup"
+     ],
+     "fr": "2. [[l'appli Sophia]]",
+     "texte": "2. [[l'appli Sophia]]"
+    },
+    "T2": {
+     "en": [
+      "do you remember what tiktok you saw",
+      "5 scrolls ago?"
+     ],
+     "fr": "tu te souviens du tiktok que t'as vu [[y'a 5 scrolls]] ?",
+     "texte": "tu te souviens du tiktok que t'as vu [[y'a 5 scrolls]] ?"
+    },
+    "T3": {
+     "en": [
+      "exactly. short form content",
+      "is frying your attention span"
+     ],
+     "fr": "[[voilà]]. les vidéos courtes [[te grillent l'attention]]",
+     "texte": "[[voilà]]. les vidéos courtes [[te grillent l'attention]]"
+    },
+    "T4": {
+     "en": [
+      "i used to doomscroll all day,",
+      "now i use this app blocks",
+      "my apps until i read for 20",
+      "minutes"
+     ],
+     "fr": "avant je [[doomscrollais]] H24, maintenant j'apprends un truc en 5 min sur [[l'appli Sophia]]",
+     "texte": "avant je [[doomscrollais]] H24, maintenant j'apprends un truc en 5 min sur [[l'appli Sophia]]"
+    },
+    "T5": {
+     "en": [
+      "books make you focus and",
+      "think for yourself again"
+     ],
+     "fr": "une vraie leçon par jour t'aide à [[te concentrer]] et à [[réfléchir par toi-même]]",
+     "texte": "une vraie leçon par jour t'aide à [[te concentrer]] et à [[réfléchir par toi-même]]"
+    },
+    "T6": {
+     "en": [
+      ""
+     ],
+     "fr": "",
+     "texte": "",
+     "garder": true
+    }
+   },
+   "images": {
+    "I1": "sophia_capture"
+   }
+  },
+  "5": {
+   "textes": {
+    "T1": {
+     "en": [
+      "1. forest"
+     ],
+     "fr": "1. un [[minuteur]]",
+     "texte": "1. un [[minuteur]]"
+    },
+    "T2": {
+     "en": [
+      "you plant a tree when you start working, and if you leave",
+      "the app before the timer ends, your tree dies"
+     ],
+     "fr": "je pose mon tel [[face cachée]], je lance 25 min et j'y touche plus [[jusqu'à la sonnerie]]",
+     "texte": "je pose mon tel [[face cachée]], je lance 25 min et j'y touche plus [[jusqu'à la sonnerie]]"
+    },
+    "T3": {
+     "en": [
+      "sounds dumb, but your",
+      "brain hates losing",
+      "something more than it",
+      "likes winning"
+     ],
+     "fr": "ça paraît bête, mais avec [[une fin bien claire]], ton cerveau se lance plus facilement",
+     "texte": "ça paraît bête, mais avec [[une fin bien claire]], ton cerveau se lance plus facilement"
+    },
+    "T4": {
+     "en": [
+      "so you just stay off",
+      "your phone and",
+      "finish the work"
+     ],
+     "fr": "du coup tu [[lâches ton tel]] et tu finis le boulot",
+     "texte": "du coup tu [[lâches ton tel]] et tu finis le boulot"
+    },
+    "T5": {
+     "en": [
+      ""
+     ],
+     "fr": "",
+     "texte": "",
+     "garder": true
+    }
+   },
+   "images": {
+    "I1": {
+     "remplacer": {
+      "source": "sources/os_03271551.jpg",
+      "boite": [
+       700,
+       560,
+       1060,
+       1710
+      ]
+     }
+    }
+   }
+  }
+ }
+}

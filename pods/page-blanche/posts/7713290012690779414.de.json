@@ -1,0 +1,299 @@
+{
+ "post_id": "7713290012690779414",
+ "slides": {
+  "1": {
+   "textes": {
+    "T1": {
+     "en": [
+      "10/10 habits that are secretly",
+      "destroying your focus"
+     ],
+     "fr": "10/10 habitudes qui flinguent ta concentration en douce",
+     "texte": "10/10 Gewohnheiten, die heimlich deine Konzentration zerstören"
+    },
+    "T2": {
+     "en": [
+      "(neuroscience backed)"
+     ],
+     "fr": "(prouvé par les neurosciences)",
+     "texte": "(laut Hirnforschung)",
+     "alignement": "droite"
+    },
+    "T3": {
+     "en": [
+      ""
+     ],
+     "fr": "",
+     "texte": "",
+     "garder": true
+    }
+   },
+   "images": {
+    "I1": {
+     "remplacer": {
+      "source": "sources/os_03972f9c.jpg",
+      "boite": [
+       0,
+       1300,
+       2400,
+       1846
+      ]
+     }
+    }
+   }
+  },
+  "2": {
+   "textes": {
+    "T1": {
+     "en": [
+      "watching youtube while you eat"
+     ],
+     "fr": "regarder des vidéos [[en mangeant]]",
+     "texte": "Videos schauen [[beim Essen]]"
+    },
+    "T2": {
+     "en": [
+      "you can't even sit through a 10 minute meal",
+      "without a video on"
+     ],
+     "fr": "t'arrives même plus à tenir un repas de 10 min sans une vidéo",
+     "texte": "du schaffst nicht mal ein 10-Minuten-Essen ohne Video"
+    },
+    "T3": {
+     "en": [
+      "your brain learns that",
+      "every quiet moment",
+      "needs something to fill it"
+     ],
+     "fr": "ton cerveau apprend que chaque moment calme doit [[être rempli]]",
+     "texte": "dein Gehirn lernt, dass jede ruhige Minute [[gefüllt werden muss]]"
+    },
+    "T4": {
+     "en": [
+      "i know it's hard, but eat",
+      "one meal a day with",
+      "nothing on"
+     ],
+     "fr": "je sais, c'est dur, mais fais un repas par jour [[sans rien]]",
+     "texte": "ich weiß, es ist schwer, aber iss eine Mahlzeit am Tag [[ohne alles]]"
+    },
+    "T5": {
+     "en": [
+      ""
+     ],
+     "fr": "",
+     "texte": "",
+     "garder": true
+    }
+   },
+   "images": {
+    "I1": "garder"
+   }
+  },
+  "3": {
+   "textes": {
+    "T1": {
+     "en": [
+      "skipping to the best part"
+     ],
+     "fr": "sauter direct [[au meilleur moment]]",
+     "texte": "direkt zum [[besten Teil]] springen"
+    },
+    "T2": {
+     "en": [
+      "skipping intros, dragging to the drop, reading",
+      "the ending first, your brain gets the reward",
+      "without the wait"
+     ],
+     "fr": "zapper les intros, filer au drop, lire la fin d'abord : ton cerveau a sa récompense [[sans attendre]]",
+     "texte": "Intros skippen, zum Drop spulen, zuerst das Ende lesen: dein Gehirn kriegt die Belohnung [[ohne Warten]]"
+    },
+    "T3": {
+     "en": [
+      "so anything that",
+      "builds slowly",
+      "starts feeling",
+      "unbearably",
+      "boring"
+     ],
+     "fr": "du coup tout ce qui monte doucement devient [[ultra chiant]]",
+     "texte": "also wirkt alles, was langsam kommt, [[unerträglich öde]]"
+    },
+    "T4": {
+     "en": [
+      "that's why a slow film or a good book now feels",
+      "impossible to get into"
+     ],
+     "fr": "c'est pour ça qu'un film lent ou un bon livre, [[t'arrives plus à rentrer dedans]]",
+     "texte": "deshalb kommst du in einen langsamen Film oder ein gutes Buch [[kaum noch rein]]"
+    },
+    "T5": {
+     "en": [
+      ""
+     ],
+     "fr": "",
+     "texte": "",
+     "garder": true
+    }
+   },
+   "images": {
+    "I1": "garder"
+   }
+  },
+  "4": {
+   "textes": {
+    "T1": {
+     "en": [
+      "watching movie recaps"
+     ],
+     "fr": "regarder des [[résumés de films]]",
+     "texte": "[[Film-Zusammenfassungen]] schauen"
+    },
+    "T2": {
+     "en": [
+      "a 2 hour film explained in",
+      "10 minutes feels like you're",
+      "saving time"
+     ],
+     "fr": "un film de 2h résumé en 10 min, t'as l'impression de [[gagner du temps]]",
+     "texte": "ein 2-Stunden-Film in 10 Minuten erklärt fühlt sich an wie [[Zeit sparen]]"
+    },
+    "T3": {
+     "en": [
+      "but your brain never",
+      "practises sitting through",
+      "a slow story"
+     ],
+     "fr": "mais ton cerveau n'apprend jamais à [[suivre une histoire lente]]",
+     "texte": "aber dein Gehirn übt nie, [[eine langsame Story auszuhalten]]"
+    },
+    "T4": {
+     "en": [
+      "watch the whole thing",
+      "once and notice how",
+      "hard it is not to skip"
+     ],
+     "fr": "regarde-le en entier une fois et vois comme c'est dur de [[pas zapper]]",
+     "texte": "schau ihn einmal ganz und merk, wie schwer es ist, [[nicht zu skippen]]"
+    },
+    "T5": {
+     "en": [
+      ""
+     ],
+     "fr": "",
+     "texte": "",
+     "garder": true
+    }
+   },
+   "images": {
+    "I1": "garder"
+   }
+  },
+  "5": {
+   "textes": {
+    "T1": {
+     "en": [
+      "doomscrolling everyday"
+     ],
+     "fr": "doomscroller [[tous les jours]]",
+     "texte": "jeden Tag [[doomscrollen]]"
+    },
+    "T2": {
+     "en": [
+      "you go on tiktok without even",
+      "realising, then lose hours of",
+      "your day to it. that is",
+      "destroying your patience"
+     ],
+     "fr": "tu vas sur tiktok [[sans même t'en rendre compte]] et t'y perds des heures. ça détruit ta patience",
+     "texte": "du gehst auf TikTok, [[ohne es zu merken]], und verlierst Stunden. das zerstört deine Geduld"
+    },
+    "T3": {
+     "en": [
+      "you can try using willpower",
+      "to stop, but i use a thing",
+      "that blocks tiktok until i read",
+      "a book for 20 minutes"
+     ],
+     "fr": "la volonté tient jamais. moi je troque le scroll contre 5 min sur [[l'appli Sophia]]. aujourd'hui : sisyphe heureux, selon camus",
+     "texte": "Willenskraft hält selten. ich tausche Scrollen gegen 5 Min in [[der Sophia-App]]. heute: was beim Urknall passiert ist"
+    },
+    "T4": {
+     "en": [
+      "don't become illiterate!!"
+     ],
+     "fr": "[[deviens pas inculte !!]]",
+     "texte": "[[werd nicht ungebildet!!]]"
+    },
+    "T6": {
+     "en": [
+      ""
+     ],
+     "fr": "",
+     "texte": "",
+     "garder": true
+    }
+   },
+   "images": {},
+   "zones": [
+    {
+     "elements": [
+      "I1",
+      "T5"
+     ],
+     "action": "sophia_capture"
+    }
+   ]
+  },
+  "6": {
+   "textes": {
+    "T1": {
+     "en": [
+      "checking how long a video is before",
+      "you press play"
+     ],
+     "fr": "regarder la durée d'une vidéo [[avant de la lancer]]",
+     "texte": "checken, wie lang ein Video ist, [[bevor du startest]]"
+    },
+    "T2": {
+     "en": [
+      "if it's longer than 10",
+      "minutes you skip it, even",
+      "when it's about something",
+      "you actually care about"
+     ],
+     "fr": "si elle dure plus de 10 min tu zappes, même quand c'est un sujet [[qui t'intéresse vraiment]]",
+     "texte": "über 10 Minuten? skip, selbst wenn es um etwas geht, [[das dich echt interessiert]]"
+    },
+    "T3": {
+     "en": [
+      "your brain has decided",
+      "everything has to be quick",
+      "to be worth it"
+     ],
+     "fr": "ton cerveau a décidé que tout doit être [[rapide pour valoir le coup]]",
+     "texte": "dein Gehirn hat entschieden: alles muss [[schnell sein, um es wert zu sein]]"
+    },
+    "T4": {
+     "en": [
+      "pick one long video or podcast this week and finish it without",
+      "skipping"
+     ],
+     "fr": "choisis une longue vidéo ou un podcast cette semaine et [[va jusqu'au bout sans zapper]]",
+     "texte": "nimm dir diese Woche ein langes Video oder einen Podcast vor und [[schau es ohne Skippen zu Ende]]"
+    },
+    "T5": {
+     "en": [
+      ""
+     ],
+     "fr": "",
+     "texte": "",
+     "garder": true
+    }
+   },
+   "images": {
+    "I1": "garder"
+   }
+  }
+ }
+}

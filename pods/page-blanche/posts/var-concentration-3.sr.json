@@ -1,0 +1,319 @@
+{
+ "post_id": "var-concentration-3",
+ "slides": {
+  "1": {
+   "textes": {
+    "T1": {
+     "en": [
+      "10/10 things destroying your",
+      "attention span"
+     ],
+     "fr": "10/10 petits détails qui sabotent ton focus",
+     "texte": "10/10 sitnica koje ti sabotiraju fokus"
+    },
+    "T2": {
+     "en": [
+      ""
+     ],
+     "fr": "",
+     "garder": true,
+     "texte": ""
+    },
+    "T3": {
+     "en": [
+      ""
+     ],
+     "fr": "",
+     "garder": true,
+     "texte": ""
+    },
+    "T4": {
+     "en": [
+      "(niche edition)"
+     ],
+     "fr": "(version niche)",
+     "texte": "(niche izdanje)",
+     "alignement": "droite"
+    }
+   },
+   "images": {
+    "I1": {
+     "remplacer": {
+      "source": "sources/os_15dfc92a.jpg",
+      "boite": [
+       0,
+       0,
+       2368,
+       1760
+      ]
+     }
+    },
+    "I2": {
+     "remplacer": {
+      "source": "sources/os_062cf685.jpg",
+      "boite": [
+       0,
+       0,
+       1504,
+       2784
+      ]
+     }
+    }
+   }
+  },
+  "2": {
+   "textes": {
+    "T1": {
+     "en": [
+      "consuming while doing everything"
+     ],
+     "fr": "réviser sur [[des sons à paroles]]",
+     "texte": "učenje [[uz pesme sa tekstom]]"
+    },
+    "T2": {
+     "en": [
+      "eating with youtube, walking with podcasts, working",
+      "with music, scrolling while watching netflix"
+     ],
+     "fr": "tu lis ton cours pendant qu'une voix chante dans tes écouteurs, et tu relis 3 fois la même ligne",
+     "texte": "čitaš beleške dok ti neko peva u slušalicama, i na kraju istu rečenicu pročitaš 3 puta"
+    },
+    "T3": {
+     "en": [
+      "you’re training your",
+      "brain to expect multiple",
+      "streams of input at once"
+     ],
+     "fr": "ton cerveau traite chaque mot qu'il entend, [[même si t'écoutes pas]]",
+     "texte": "tvoj mozak obrađuje svaku reč koju čuje, [[čak i kad ne slušaš]]"
+    },
+    "T4": {
+     "en": [
+      "eventually doing just",
+      "one thing starts to feel",
+      "painfully empty"
+     ],
+     "fr": "pour lire ou écrire, passe [[au son sans paroles]] ou au silence",
+     "texte": "za čitanje ili pisanje pređi [[na muziku bez teksta]] ili tišinu"
+    }
+   },
+   "images": {
+    "I1": {
+     "remplacer": {
+      "source": "sources/os_36372f64.jpg",
+      "boite": [
+       0,
+       0,
+       1760,
+       2368
+      ]
+     }
+    }
+   }
+  },
+  "3": {
+   "textes": {
+    "T1": {
+     "en": [
+      "not reading books"
+     ],
+     "fr": "[[« juste l'heure »]]",
+     "texte": "[[„samo da vidim sat“]]"
+    },
+    "T2": {
+     "en": [
+      "if most of what you consume",
+      "is short posts, clips, and",
+      "headlines, your brain rarely",
+      "has to hold attention for long"
+     ],
+     "fr": "tu prends ton tel pour voir l'heure, une notif traîne sur l'écran, et 20 minutes plus tard t'es encore dessus",
+     "texte": "uzmeš telefon da vidiš koliko je sati, na ekranu stoji obaveštenje, i 20 minuta kasnije si još na njemu"
+    },
+    "T3": {
+     "en": [
+      "books force you to follow one",
+      "idea across pages, remember",
+      "context, and resist the urge for",
+      "something new"
+     ],
+     "fr": "ton tel te sert de montre, donc tu l'allumes [[des dizaines de fois par jour]] sans même y penser",
+     "texte": "telefon ti služi kao sat, pa mu pališ ekran [[desetine puta dnevno]] a da uopšte ne razmišljaš"
+    },
+    "T4": {
+     "en": [
+      "i struggled with stopping",
+      "scrolling until i found this",
+      "thing that blocks my apps",
+      "until i read for 20 minutes"
+     ],
+     "fr": "et quand je l'ouvre quand même, c'est pour camus et le rocher de sisyphe, en 5 min sur [[l'appli Sophia]]",
+     "texte": "a kad ga ipak otvorim, to je 5 min [[u aplikaciji Sophia]]: zašto je renesansa nastala u Italiji"
+    }
+   },
+   "images": {
+    "I1": "sophia_capture"
+   }
+  },
+  "4": {
+   "textes": {
+    "T1": {
+     "en": [
+      "skipping every boring part"
+     ],
+     "fr": "[[un café toutes les heures]]",
+     "texte": "[[kafa na svakih sat vremena]]"
+    },
+    "T2": {
+     "en": [
+      "you skip intros, speed up videos, skim paragraphs,",
+      "jump between chapters"
+     ],
+     "fr": "le 1er te réveille, le 4e te donne les mains moites et le cœur qui s'emballe",
+     "texte": "prva te razbudi, od četvrte imaš znojave dlanove i srce ti lupa"
+    },
+    "T3": {
+     "en": [
+      "you’re teaching yourself that",
+      "anything slightly slow",
+      "deserves to be escaped"
+     ],
+     "fr": "trop de caféine, c'est [[plus de nervosité]], pas plus de concentration",
+     "texte": "previše kofeina znači [[više nervoze]], a ne bolju koncentraciju"
+    },
+    "T4": {
+     "en": [
+      "then real work feels",
+      "unbearable because there’s",
+      "no “skip 10 seconds” button"
+     ],
+     "fr": "reste à 2 ou 3 cafés max, et [[plus rien après 14 h]], sinon ta nuit trinque aussi",
+     "texte": "najviše 2 ili 3 kafe dnevno i [[ništa posle 14 h]], inače ti strada i san"
+    }
+   },
+   "images": {
+    "I1": {
+     "remplacer": {
+      "source": "sources/os_09e0be7c.jpg",
+      "boite": [
+       0,
+       0,
+       2368,
+       1760
+      ]
+     }
+    }
+   }
+  },
+  "5": {
+   "textes": {
+    "T1": {
+     "en": [
+      "never travel"
+     ],
+     "fr": "[[« réviser »]]",
+     "texte": "[[„učiti“]]"
+    },
+    "T2": {
+     "en": [
+      "there's nothing out there you need to experience",
+      "yourself"
+     ],
+     "fr": "c'est tout ce qui est écrit sur ta to-do pour la journée",
+     "texte": "to je jedino što ti piše na listi obaveza za ceo dan"
+    },
+    "T3": {
+     "en": [
+      "you can see mountains,",
+      "cities, cultures and people",
+      "through a 6-inch screen",
+      "anyway"
+     ],
+     "fr": "ton cerveau sait pas par où commencer, alors il [[tourne autour]] et trouve mieux à faire",
+     "texte": "mozak ne zna odakle da krene, pa [[ide oko toga kao mačka oko vruće kaše]] i nađe nešto bolje"
+    },
+    "T4": {
+     "en": [
+      "stay where it's",
+      "comfortable"
+     ],
+     "fr": "but flou = [[procrastination]]",
+     "texte": "nejasan cilj = [[odlaganje]]"
+    },
+    "T5": {
+     "en": [
+      "why risk discovering that",
+      "the world is much bigger",
+      "than the life you've built?"
+     ],
+     "fr": "note plutôt un truc précis, genre [[les exos 3 à 6 du chapitre 2]]. là, tu sais quoi faire",
+     "texte": "radije napiši nešto konkretno, npr. [[zadaci 3 do 6 iz 2. poglavlja]]. sad znaš šta treba"
+    }
+   },
+   "images": {
+    "I1": {
+     "remplacer": {
+      "source": "sources/os_1dd5bc46.jpg",
+      "boite": [
+       0,
+       0,
+       2208,
+       1888
+      ]
+     }
+    }
+   }
+  },
+  "6": {
+   "textes": {
+    "T1": {
+     "en": [
+      "keeping stimulation within reach"
+     ],
+     "fr": "t'y mettre [[sans heure de fin]]",
+     "texte": "učenje [[bez vremena završetka]]"
+    },
+    "T2": {
+     "en": [
+      "your phone is on the desk,",
+      "youtube is one tab away,",
+      "and every distracting app",
+      "is already logged in"
+     ],
+     "fr": "« j'ai toute l'aprem », alors tu traînes, tu relis, tu ranges ton bureau, et au final t'as bossé 20 minutes",
+     "texte": "„imam celo popodne“, pa razvlačiš, čitaš ponovo, sređuješ sto, i na kraju ispadne 20 minuta rada"
+    },
+    "T3": {
+     "en": [
+      "you’re forcing yourself to",
+      "resist temptation hundreds",
+      "of times a day"
+     ],
+     "fr": "un boulot s'étire [[pour remplir tout le temps]] que tu lui donnes",
+     "texte": "posao se uvek razvuče [[tako da popuni svo vreme]] koje mu daš"
+    },
+    "T4": {
+     "en": [
+      "make distraction inconvenient before trying to become",
+      "more disciplined"
+     ],
+     "fr": "fixe une heure de fin, genre 16 h, et [[ton cerveau accélère tout seul]]",
+     "texte": "odredi vreme završetka, recimo 16 h, i [[mozak će sam da ubrza]]"
+    }
+   },
+   "images": {
+    "I1": {
+     "remplacer": {
+      "source": "sources/os_172292c1.jpg",
+      "boite": [
+       0,
+       0,
+       1760,
+       2368
+      ]
+     }
+    }
+   }
+  }
+ }
+}

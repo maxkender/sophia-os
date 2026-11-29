@@ -1,0 +1,819 @@
+{
+  "id": "rt-021",
+  "type_bleo": "full_test",
+  "titre": {
+    "en": "nature topics that will make u love this planet",
+    "sv": "naturämnen som får dig att älska den här planeten",
+    "de": "naturthemen, wegen denen du unseren planeten lieben wirst",
+    "fr": "sujets sur la nature qui te feront aimer cette planète",
+    "ro": "teme despre natură care te fac să iubești planeta asta",
+    "it": "argomenti di natura che ti faranno amare questo pianeta",
+    "hu": "a természet témái, amiktől beleszeretsz ebbe a bolygóba",
+    "tr": "sana bu gezegeni sevdirecek doğa konuları"
+  },
+  "legendes": {
+    "en": "the more i learn about nature, the less i want to scroll and the more i want to go outside.\n\ntrees that talk, animals that are way smarter than we think, the biggest journeys on earth, plants doing impossible things, and the deep blue.\n\npick one and go see the world a bit differently.\n\nsave this for ur next bored afternoon.\n\n#nature #learning #curiosity #studytok #selfimprovement",
+    "sv": "ju mer jag lär mig om naturen, desto mindre vill jag scrolla och desto mer vill jag gå ut.\n\nträd som pratar, djur som är mycket smartare än vi tror, de största resorna på jorden, växter som gör omöjliga saker och det djupa blå.\n\nvälj en och se på världen lite annorlunda.\n\nspara det här till nästa tråkiga eftermiddag.\n\n#natur #learning #studytok #allmänbildning #fördig",
+    "de": "je mehr ich über die natur lerne, desto weniger will ich scrollen und desto mehr will ich raus.\n\nbäume, die miteinander reden, tiere, die viel schlauer sind, als wir denken, die größten reisen der welt, pflanzen, die unmögliches schaffen, und das tiefe blau.\n\nsuch dir eins aus und sieh die welt ein bisschen anders.\n\nspeicher dir das für deinen nächsten langweiligen nachmittag.\n\n#studytok #learning #natur #allgemeinwissen #wissen",
+    "fr": "plus j'apprends sur la nature, moins j'ai envie de scroller et plus j'ai envie de sortir.\n\ndes arbres qui se parlent, des animaux bien plus intelligents qu'on le pense, les plus grands voyages sur terre, des plantes qui font l'impossible, et le grand bleu.\n\nchoisis-en un et va voir le monde un peu autrement.\n\nenregistre ça pour ton prochain après-midi d'ennui.\n\n#nature #animaux #apprendresurtiktok #studytok #learning",
+    "ro": "cu cât învăț mai multe despre natură, cu atât am mai puțin chef de scroll și mai mult chef să ies afară.\n\ncopaci care vorbesc, animale mult mai deștepte decât credem, cele mai lungi călătorii de pe pământ, plante care fac lucruri imposibile și albastrul adânc.\n\nalege unul și vezi lumea puțin altfel.\n\nsalvează asta pt următoarea după-amiază plictisitoare.\n\n#studytok #learning #natura #curiozitati #romania",
+    "it": "più imparo sulla natura, meno voglio scrollare e più voglio uscire.\n\nalberi che parlano, animali molto più intelligenti di quanto pensiamo, i viaggi più lunghi del pianeta, piante che fanno cose impossibili e il blu profondo.\n\nscegline uno e vai a guardare il mondo in modo un po' diverso.\n\nsalvalo per il tuo prossimo pomeriggio noioso.\n\n#nature #learning #curiosity #studytok #selfimprovement #natura #imparaconte #perte",
+    "hu": "minél többet tanulok a természetről, annál kevésbé akarok görgetni, és annál jobban ki akarok menni.\n\nfák, amik beszélgetnek, állatok, amik sokkal okosabbak, mint gondolnánk, a föld legnagyobb utazásai, növények, amik lehetetlen dolgokra képesek, és a mélykék óceán.\n\nválassz egyet, és nézd egy kicsit máshogy a világot.\n\nmentsd el a következő unalmas délutánra.\n\n#természet #tanulás #magyartiktok #studytok #learning",
+    "tr": "doğa hakkında öğrendikçe daha az scroll'lamak ve daha çok dışarı çıkmak istiyorum.\n\nkonuşan ağaçlar, sandığımızdan çok daha zeki hayvanlar, dünyanın en büyük yolculukları, imkânsızı yapan bitkiler ve derin mavi.\n\nbirini seç ve dünyayı biraz farklı gör.\n\nbir dahaki sıkıcı öğleden sonra için kaydet.\n\n#studytok #learning #doğa #keşfet #merak"
+  },
+  "musique": {
+    "titre": "original sound - starxedittt",
+    "url": "https://www.tiktok.com/music/original-sound-7661656522539223815"
+  },
+  "banque": {
+    "images/banque/feuilles-plante.jpg": "c8b6f398-b7b4-4dfb-adc4-3b8d0981d8f0",
+    "images/banque/plantes-fenetre.jpg": "f6ffce97-0538-49eb-b569-036bbcefa282"
+  },
+  "notes": "Full test, sans post source : format et famille de @raretheory_ (« topic to research when u're bored », 652,5 k et 151,1 k), même gabarit, même musique. Accroche neuve. Sujets réels, vérifiés, rien de violent ni de médical ni de politique (rien sur le climat militant). Slide Sophia (5, « 04 — what i do first ») : son LOGO, jamais une capture ; cta C. Photos : boutures de plantes sur du papier (c8b6f398, cadrée sans le sac de terreau), plantes et arrosoir dans un jardin (f6ffce97), sans personne ni marque.",
+  "slides": [
+    {
+      "type": "couverture",
+      "photos": [
+        {
+          "image": "images/banque/feuilles-plante.jpg",
+          "cadrage": {
+            "x": 0.6,
+            "y": 0.6
+          }
+        },
+        {
+          "image": "images/banque/plantes-fenetre.jpg",
+          "cadrage": {
+            "x": 0.55,
+            "y": 0.55
+          }
+        }
+      ],
+      "en": {
+        "titre": "nature topics that\nwill make u love\nthis planet"
+      },
+      "sv": {
+        "titre": "naturämnen som får\ndig att älska den här\nplaneten"
+      },
+      "de": {
+        "titre": "naturthemen, wegen\ndenen du unseren\nplaneten lieben wirst"
+      },
+      "fr": {
+        "titre": "sujets sur la nature\nqui te feront aimer\ncette planète"
+      },
+      "ro": {
+        "titre": "teme despre natură\ncare te fac să iubești\nplaneta asta"
+      },
+      "it": {
+        "titre": "argomenti di natura\nche ti faranno amare\nquesto pianeta"
+      },
+      "hu": {
+        "titre": "a természet témái,\namiktől beleszeretsz\nebbe a bolygóba"
+      },
+      "tr": {
+        "titre": "gezegeni sevdirecek\ndoğa konuları"
+      }
+    },
+    {
+      "type": "categorie",
+      "en": {
+        "titre": "Trees",
+        "sujets": [
+          "The Wood Wide Web",
+          "Tree Rings",
+          "General Sherman",
+          "Baobabs",
+          "Banyan Trees",
+          "Dragon's Blood Trees",
+          "Rainbow Eucalyptus",
+          "Ginkgo Biloba",
+          "Giant Sequoias",
+          "Mangroves",
+          "How Trees Talk"
+        ]
+      },
+      "sv": {
+        "titre": "Träd",
+        "sujets": [
+          "Wood wide web",
+          "Årsringar",
+          "General Sherman",
+          "Baobaber",
+          "Banyanträd",
+          "Drakblodsträd",
+          "Regnbågseukalyptus",
+          "Ginkgo",
+          "Mammutträd",
+          "Mangrove",
+          "Hur träd kommunicerar"
+        ]
+      },
+      "de": {
+        "titre": "Bäume",
+        "sujets": [
+          "Das Wood Wide Web",
+          "Jahresringe",
+          "General Sherman",
+          "Affenbrotbäume",
+          "Banyanbäume",
+          "Drachenbäume",
+          "Regenbogen-Eukalyptus",
+          "Ginkgo biloba",
+          "Riesenmammutbäume",
+          "Mangroven",
+          "Wie Bäume kommunizieren"
+        ]
+      },
+      "fr": {
+        "titre": "Arbres",
+        "sujets": [
+          "Wood Wide Web",
+          "Cernes des arbres",
+          "General Sherman",
+          "Baobabs",
+          "Banians",
+          "Dragonniers",
+          "Eucalyptus arc-en-ciel",
+          "Ginkgo biloba",
+          "Séquoias géants",
+          "Mangroves",
+          "Comment les arbres communiquent"
+        ]
+      },
+      "ro": {
+        "titre": "Copaci",
+        "sujets": [
+          "Wood Wide Web",
+          "Inelele anuale ale copacilor",
+          "General Sherman",
+          "Baobabii",
+          "Smochinii banyan",
+          "Arborii sângele-dragonului",
+          "Eucaliptul curcubeu",
+          "Ginkgo biloba",
+          "Sequoia gigantică",
+          "Mangrovele",
+          "Cum comunică copacii"
+        ]
+      },
+      "it": {
+        "titre": "Gli alberi",
+        "sujets": [
+          "Il wood wide web",
+          "Gli anelli degli alberi",
+          "Il Generale Sherman",
+          "I baobab",
+          "I baniani",
+          "Gli alberi del sangue di drago",
+          "L'eucalipto arcobaleno",
+          "Il ginkgo biloba",
+          "Le sequoie giganti",
+          "Le mangrovie",
+          "Come comunicano gli alberi"
+        ]
+      },
+      "hu": {
+        "titre": "Fák",
+        "sujets": [
+          "A Wood Wide Web",
+          "Évgyűrűk",
+          "A General Sherman",
+          "Majomkenyérfák",
+          "Bengáli fügék",
+          "Sárkányvérfák",
+          "Szivárványos eukaliptusz",
+          "A páfrányfenyő",
+          "Óriás mamutfenyők",
+          "Mangroveerdők",
+          "Hogyan kommunikálnak a fák"
+        ]
+      },
+      "tr": {
+        "titre": "Ağaçlar",
+        "sujets": [
+          "Wood Wide Web",
+          "Ağaç halkaları",
+          "General Sherman",
+          "Baobablar",
+          "Banyan ağaçları",
+          "Ejder kanı ağaçları",
+          "Gökkuşağı okaliptüsü",
+          "Ginkgo biloba",
+          "Dev sekoyalar",
+          "Mangrovlar",
+          "Ağaçlar nasıl konuşur"
+        ]
+      }
+    },
+    {
+      "type": "categorie",
+      "en": {
+        "titre": "Animal Minds",
+        "sujets": [
+          "Elephant Memory",
+          "Dolphin Signature Whistles",
+          "Alex the Parrot",
+          "Chimpanzee Tool Use",
+          "Ravens Planning Ahead",
+          "Whale Culture",
+          "Prairie Dog Calls",
+          "Ants That Farm Fungus",
+          "Pigs' Intelligence",
+          "Self-Recognition in Animals",
+          "The Language of Bees"
+        ]
+      },
+      "sv": {
+        "titre": "Djurens intelligens",
+        "sujets": [
+          "Elefanters minne",
+          "Delfiners signaturvisslingar",
+          "Papegojan Alex",
+          "Schimpansers verktyg",
+          "Korpar som planerar",
+          "Valars kultur",
+          "Präriehundarnas läten",
+          "Myror som odlar svamp",
+          "Grisars intelligens",
+          "Självigenkänning hos djur",
+          "Binas språk"
+        ]
+      },
+      "de": {
+        "titre": "Wie Tiere denken",
+        "sujets": [
+          "Das Gedächtnis von Elefanten",
+          "Die Signaturpfiffe der Delfine",
+          "Der Papagei Alex",
+          "Werkzeuggebrauch bei Schimpansen",
+          "Raben, die vorausplanen",
+          "Die Kultur der Wale",
+          "Die Rufe der Präriehunde",
+          "Ameisen, die Pilze züchten",
+          "Die Intelligenz von Schweinen",
+          "Selbsterkennung bei Tieren",
+          "Die Sprache der Bienen"
+        ]
+      },
+      "fr": {
+        "titre": "L'intelligence animale",
+        "sujets": [
+          "La mémoire des éléphants",
+          "Sifflements signatures des dauphins",
+          "Alex le perroquet",
+          "Les outils des chimpanzés",
+          "Les corbeaux qui anticipent",
+          "Culture des baleines",
+          "Cris des chiens de prairie",
+          "Fourmis champignonnistes",
+          "Intelligence des cochons",
+          "Test du miroir",
+          "Langage des abeilles"
+        ]
+      },
+      "ro": {
+        "titre": "Mintea animalelor",
+        "sujets": [
+          "Memoria elefanților",
+          "Fluierăturile-semnătură ale delfinilor",
+          "Papagalul Alex",
+          "Chimpanzeii care folosesc unelte",
+          "Corbii care își fac planuri",
+          "Cultura balenelor",
+          "Strigătele câinilor de prerie",
+          "Furnicile care cultivă ciuperci",
+          "Inteligența porcilor",
+          "Recunoașterea de sine la animale",
+          "Limbajul albinelor"
+        ]
+      },
+      "it": {
+        "titre": "La mente degli animali",
+        "sujets": [
+          "La memoria degli elefanti",
+          "I fischi firma dei delfini",
+          "Il pappagallo Alex",
+          "Gli scimpanzé e gli strumenti",
+          "I corvi che pianificano",
+          "La cultura delle balene",
+          "I richiami dei cani della prateria",
+          "Le formiche che coltivano funghi",
+          "L'intelligenza dei maiali",
+          "Il riconoscimento di sé negli animali",
+          "Il linguaggio delle api"
+        ]
+      },
+      "hu": {
+        "titre": "Állati elmék",
+        "sujets": [
+          "Az elefántok memóriája",
+          "A delfinek névjelölő füttyei",
+          "Alex, a papagáj",
+          "Szerszámhasználat a csimpánzoknál",
+          "Előre tervező hollók",
+          "A bálnák kultúrája",
+          "A prérikutyák hívásai",
+          "Gombát termesztő hangyák",
+          "A disznók intelligenciája",
+          "Önfelismerés az állatoknál",
+          "A méhek nyelve"
+        ]
+      },
+      "tr": {
+        "titre": "Hayvanların zihni",
+        "sujets": [
+          "Fil hafızası",
+          "Yunusların imza ıslıkları",
+          "Papağan Alex",
+          "Şempanzelerin alet kullanımı",
+          "Önceden plan yapan kuzgunlar",
+          "Balina kültürü",
+          "Çayır köpeklerinin çağrıları",
+          "Mantar yetiştiren karıncalar",
+          "Domuzların zekâsı",
+          "Hayvanlarda kendini tanıma",
+          "Arıların dili"
+        ]
+      }
+    },
+    {
+      "type": "categorie",
+      "en": {
+        "titre": "The Great Migrations",
+        "sujets": [
+          "The Wildebeest Migration",
+          "Salmon Runs",
+          "Humpback Whale Routes",
+          "The Red Crabs of Christmas Island",
+          "Eels and the Sargasso Sea",
+          "Caribou Herds",
+          "The Bar-Tailed Godwit",
+          "Sea Turtles Returning Home",
+          "Dragonfly Migrations",
+          "Hummingbird Journeys"
+        ]
+      },
+      "sv": {
+        "titre": "De stora vandringarna",
+        "sujets": [
+          "Gnuvandringen",
+          "Laxvandring",
+          "Knölvalarnas rutter",
+          "De röda krabborna på Julön",
+          "Ålarna och Sargassohavet",
+          "Karibuhjordar",
+          "Myrspoven",
+          "Havssköldpaddor som återvänder hem",
+          "Trollsländornas vandringar",
+          "Kolibriernas resor"
+        ]
+      },
+      "de": {
+        "titre": "Die großen Wanderungen",
+        "sujets": [
+          "Die Wanderung der Gnus",
+          "Die Lachswanderung",
+          "Die Routen der Buckelwale",
+          "Die Roten Krabben der Weihnachtsinsel",
+          "Aale und die Sargassosee",
+          "Karibuherden",
+          "Die Pfuhlschnepfe",
+          "Meeresschildkröten auf dem Heimweg",
+          "Wandernde Libellen",
+          "Die Reisen der Kolibris"
+        ]
+      },
+      "fr": {
+        "titre": "Les grandes migrations",
+        "sujets": [
+          "Migration des gnous",
+          "Remontée des saumons",
+          "Routes des baleines à bosse",
+          "Crabes rouges de l'île Christmas",
+          "Anguilles et mer des Sargasses",
+          "Hardes de caribous",
+          "Barge rousse",
+          "Retour des tortues marines",
+          "Migrations des libellules",
+          "Voyages des colibris"
+        ]
+      },
+      "ro": {
+        "titre": "Marile migrații",
+        "sujets": [
+          "Migrația antilopelor gnu",
+          "Migrația somonilor",
+          "Rutele balenelor cu cocoașă",
+          "Crabii roșii de pe Insula Crăciunului",
+          "Țiparii și Marea Sargaselor",
+          "Turmele de caribu",
+          "Sitarul de mal nordic",
+          "Țestoasele marine care se întorc acasă",
+          "Migrația libelulelor",
+          "Călătoriile colibrilor"
+        ]
+      },
+      "it": {
+        "titre": "Le grandi migrazioni",
+        "sujets": [
+          "La migrazione degli gnu",
+          "La risalita dei salmoni",
+          "Le rotte delle megattere",
+          "I granchi rossi dell'isola di Natale",
+          "Le anguille e il Mar dei Sargassi",
+          "Le mandrie di caribù",
+          "La pittima minore",
+          "Le tartarughe marine che tornano a casa",
+          "Le migrazioni delle libellule",
+          "I viaggi dei colibrì"
+        ]
+      },
+      "hu": {
+        "titre": "A nagy vándorlások",
+        "sujets": [
+          "A gnúk vándorlása",
+          "A lazacok vándorlása",
+          "A hosszúszárnyú bálnák útvonalai",
+          "A Karácsony-sziget vörös rákjai",
+          "Az angolnák és a Sargasso-tenger",
+          "A karibucsordák",
+          "A kis goda",
+          "Hazatérő tengeri teknősök",
+          "A szitakötők vándorlása",
+          "A kolibrik utazásai"
+        ]
+      },
+      "tr": {
+        "titre": "Büyük göçler",
+        "sujets": [
+          "Gnu göçü",
+          "Somon göçleri",
+          "Kambur balina rotaları",
+          "Christmas Adası'nın kırmızı yengeçleri",
+          "Yılan balıkları ve Sargasso Denizi",
+          "Karibu sürüleri",
+          "Kıyı çamurçulluğu",
+          "Yuvaya dönen deniz kaplumbağaları",
+          "Yusufçuk göçleri",
+          "Sinekkuşlarının yolculukları"
+        ]
+      }
+    },
+    {
+      "type": "sophia",
+      "en": {
+        "titre": "what i do first",
+        "paragraphes": [
+          "Sophia gives me one lesson a day, written by actual professors, with a little quiz after. history, philosophy, science, geopolitics, literature, economics.",
+          "10 minutes, and the science ones made me notice how much is happening outside my window."
+        ]
+      },
+      "sv": {
+        "titre": "det jag gör först",
+        "paragraphes": [
+          "Sophia ger mig en lektion om dagen, skriven av riktiga professorer, med ett litet quiz efteråt. historia, filosofi, naturvetenskap, geopolitik, litteratur, ekonomi.",
+          "10 minuter, och naturvetenskapslektionerna fick mig att märka hur mycket som händer utanför mitt fönster."
+        ]
+      },
+      "de": {
+        "titre": "was ich zuerst mache",
+        "paragraphes": [
+          "Sophia gibt mir jeden tag eine lektion, geschrieben von echten professoren, mit einem kleinen quiz danach. geschichte, philosophie, wissenschaft, geopolitik, literatur, wirtschaft.",
+          "10 minuten, und durch die lektionen über wissenschaft merk ich, wie viel vor meinem fenster passiert."
+        ]
+      },
+      "fr": {
+        "titre": "ce que je fais d'abord",
+        "paragraphes": [
+          "Sophia me donne une leçon par jour, écrite par de vrais profs, avec un petit quiz après. histoire, philosophie, sciences, géopolitique, littérature, économie.",
+          "10 minutes, et celles de sciences m'ont fait remarquer tout ce qui se passe derrière ma fenêtre."
+        ]
+      },
+      "ro": {
+        "titre": "ce fac mai întâi",
+        "paragraphes": [
+          "Sophia îmi dă o lecție pe zi, scrisă de profesori adevărați, cu un mic quiz la final. istorie, filozofie, științe, geopolitică, literatură, economie.",
+          "10 minute, iar cele de științe m-au făcut să observ câte se întâmplă dincolo de fereastra mea."
+        ]
+      },
+      "it": {
+        "titre": "cosa faccio prima",
+        "paragraphes": [
+          "Sophia mi dà una lezione al giorno, scritta da veri professori, con un piccolo quiz alla fine. storia, filosofia, scienze, geopolitica, letteratura, economia.",
+          "10 minuti, e quelle di scienze mi hanno fatto notare quante cose succedono fuori dalla mia finestra."
+        ]
+      },
+      "hu": {
+        "titre": "amit először csinálok",
+        "paragraphes": [
+          "a Sophia minden nap ad nekem egy leckét, amit igazi professzorok írnak, és utána van egy kis kvíz. történelem, filozófia, tudomány, geopolitika, irodalom, közgazdaságtan.",
+          "10 perc, és a tudományos leckék miatt vettem észre, mennyi minden történik az ablakom előtt."
+        ]
+      },
+      "tr": {
+        "titre": "ilk yaptığım şey",
+        "paragraphes": [
+          "Sophia bana günde bir ders veriyor, gerçek profesörlerin yazdığı, sonunda da küçük bir quiz olan. tarih, felsefe, bilim, jeopolitik, edebiyat, ekonomi.",
+          "10 dakika sürüyor ve bilim dersleri, penceremin dışında ne kadar çok şey olduğunu fark ettirdi."
+        ]
+      }
+    },
+    {
+      "type": "categorie",
+      "en": {
+        "titre": "Plants Doing the Impossible",
+        "sujets": [
+          "Photosynthesis",
+          "Heliotropism",
+          "Bamboo Growth",
+          "Welwitschia",
+          "Rafflesia",
+          "The Svalbard Seed Vault",
+          "Plant Communication",
+          "Phyllotaxis",
+          "Seeds That Wait for Fire",
+          "The Oldest Seeds Ever Grown",
+          "Lotus Leaves"
+        ]
+      },
+      "sv": {
+        "titre": "Växter som gör det omöjliga",
+        "sujets": [
+          "Fotosyntes",
+          "Heliotropism",
+          "Bambuns tillväxt",
+          "Welwitschia",
+          "Rafflesia",
+          "Frövalvet på Svalbard",
+          "Växtkommunikation",
+          "Bladställning",
+          "Frön som väntar på brand",
+          "De äldsta frön som fått gro",
+          "Lotusblad"
+        ]
+      },
+      "de": {
+        "titre": "Pflanzen, die Unmögliches schaffen",
+        "sujets": [
+          "Photosynthese",
+          "Heliotropismus",
+          "Wie schnell Bambus wächst",
+          "Welwitschia",
+          "Rafflesia",
+          "Der Saatgut-Tresor auf Spitzbergen",
+          "Wie Pflanzen kommunizieren",
+          "Phyllotaxis",
+          "Samen, die auf Feuer warten",
+          "Die ältesten je gekeimten Samen",
+          "Lotusblätter"
+        ]
+      },
+      "fr": {
+        "titre": "Plantes qui font l'impossible",
+        "sujets": [
+          "Photosynthèse",
+          "Héliotropisme",
+          "Croissance du bambou",
+          "Welwitschia",
+          "Rafflesia",
+          "Réserve de semences du Svalbard",
+          "Communication des plantes",
+          "Phyllotaxie",
+          "Graines qui attendent le feu",
+          "Plus vieilles graines jamais semées",
+          "Feuilles de lotus"
+        ]
+      },
+      "ro": {
+        "titre": "Plante care fac imposibilul",
+        "sujets": [
+          "Fotosinteza",
+          "Heliotropismul",
+          "Creșterea bambusului",
+          "Welwitschia",
+          "Rafflesia",
+          "Banca de semințe de la Svalbard",
+          "Comunicarea plantelor",
+          "Filotaxia",
+          "Semințele care așteaptă focul",
+          "Cele mai vechi semințe încolțite",
+          "Frunzele de lotus"
+        ]
+      },
+      "it": {
+        "titre": "Piante che fanno l'impossibile",
+        "sujets": [
+          "La fotosintesi",
+          "L'eliotropismo",
+          "La crescita del bambù",
+          "La Welwitschia",
+          "La Rafflesia",
+          "La banca dei semi delle Svalbard",
+          "La comunicazione tra piante",
+          "La fillotassi",
+          "I semi che aspettano il fuoco",
+          "I semi più antichi mai germogliati",
+          "Le foglie di loto"
+        ]
+      },
+      "hu": {
+        "titre": "Növények, amik a lehetetlenre is képesek",
+        "sujets": [
+          "Fotoszintézis",
+          "Heliotropizmus",
+          "A bambusz növekedése",
+          "A velvícsia",
+          "A Rafflesia",
+          "A Svalbardi globális magbank",
+          "Növényi kommunikáció",
+          "Levélállás",
+          "Magvak, amik tűzre várnak",
+          "A valaha kicsíráztatott legöregebb magok",
+          "A lótuszlevél"
+        ]
+      },
+      "tr": {
+        "titre": "İmkânsızı yapan bitkiler",
+        "sujets": [
+          "Fotosentez",
+          "Heliotropizm",
+          "Bambunun büyümesi",
+          "Velviçya",
+          "Rafflesia",
+          "Svalbard Küresel Tohum Deposu",
+          "Bitki iletişimi",
+          "Fillotaksi",
+          "Ateşi bekleyen tohumlar",
+          "Yeşertilen en yaşlı tohumlar",
+          "Nilüfer yaprakları"
+        ]
+      }
+    },
+    {
+      "type": "categorie",
+      "en": {
+        "titre": "The Blue Planet",
+        "sujets": [
+          "The Great Barrier Reef",
+          "Seagrass",
+          "Phytoplankton",
+          "The Twilight Zone",
+          "Whale Falls",
+          "Tides",
+          "Ocean Gyres",
+          "Coral Spawning",
+          "Bioluminescent Plankton",
+          "Kelp",
+          "Ocean Acidity"
+        ]
+      },
+      "sv": {
+        "titre": "Den blå planeten",
+        "sujets": [
+          "Stora barriärrevet",
+          "Sjögräs",
+          "Växtplankton",
+          "Skymningszonen",
+          "Valfall",
+          "Tidvatten",
+          "Havsvirvlar",
+          "Korallers lek",
+          "Självlysande plankton",
+          "Kelp",
+          "Havsförsurning"
+        ]
+      },
+      "de": {
+        "titre": "Der blaue Planet",
+        "sujets": [
+          "Das Great Barrier Reef",
+          "Seegras",
+          "Phytoplankton",
+          "Die Dämmerungszone",
+          "Walkadaver am Meeresgrund",
+          "Die Gezeiten",
+          "Meereswirbel",
+          "Das Laichen der Korallen",
+          "Leuchtendes Plankton",
+          "Seetang",
+          "Die Versauerung der Meere"
+        ]
+      },
+      "fr": {
+        "titre": "La planète bleue",
+        "sujets": [
+          "Grande Barrière de corail",
+          "Herbiers marins",
+          "Phytoplancton",
+          "Zone crépusculaire",
+          "Carcasses de baleines",
+          "Marées",
+          "Gyres océaniques",
+          "Ponte des coraux",
+          "Plancton bioluminescent",
+          "Kelp",
+          "Acidification des océans"
+        ]
+      },
+      "ro": {
+        "titre": "Planeta albastră",
+        "sujets": [
+          "Marea Barieră de Corali",
+          "Iarba de mare",
+          "Fitoplanctonul",
+          "Zona crepusculară",
+          "Căderile de balene",
+          "Mareele",
+          "Girele oceanice",
+          "Reproducerea coralilor",
+          "Planctonul bioluminescent",
+          "Pădurile de kelp",
+          "Acidifierea oceanelor"
+        ]
+      },
+      "it": {
+        "titre": "Il pianeta blu",
+        "sujets": [
+          "La Grande barriera corallina",
+          "Le praterie marine",
+          "Il fitoplancton",
+          "La zona crepuscolare",
+          "Le carcasse di balena",
+          "Le maree",
+          "I vortici oceanici",
+          "La riproduzione dei coralli",
+          "Il plancton bioluminescente",
+          "Le alghe kelp",
+          "L'acidità degli oceani"
+        ]
+      },
+      "hu": {
+        "titre": "A kék bolygó",
+        "sujets": [
+          "A Nagy-korallzátony",
+          "Tengerifű",
+          "Fitoplankton",
+          "Az alkonyati zóna",
+          "Bálnatetemek a mélyben",
+          "Árapály",
+          "Óceáni köráramlások",
+          "Korallívás",
+          "Világító plankton",
+          "Barnamoszat-erdők",
+          "Az óceán savasodása"
+        ]
+      },
+      "tr": {
+        "titre": "Mavi gezegen",
+        "sujets": [
+          "Büyük Set Resifi",
+          "Deniz çayırları",
+          "Fitoplankton",
+          "Alacakaranlık bölgesi",
+          "Balina düşüşleri",
+          "Gelgitler",
+          "Okyanus girdapları",
+          "Mercan yumurtlaması",
+          "Biyolüminesan plankton",
+          "Kelp",
+          "Okyanus asitlenmesi"
+        ]
+      }
+    },
+    {
+      "type": "fin",
+      "en": {
+        "texte": "save this and pick one topic. then go outside for ten minutes and look for it.",
+        "gras": "OR.. stay inside on ur phone."
+      },
+      "sv": {
+        "texte": "spara det här och välj ett ämne. gå sen ut i tio minuter och leta efter det.",
+        "gras": "ELLER.. stanna inne med mobilen."
+      },
+      "de": {
+        "texte": "speicher dir das und such dir ein thema aus. geh dann zehn minuten raus und halt danach ausschau.",
+        "gras": "ODER.. bleib drin und häng am handy."
+      },
+      "fr": {
+        "texte": "enregistre ça, puis choisis un sujet. ensuite, sors dix minutes et cherche-le autour de toi.",
+        "gras": "OU.. reste à l'intérieur, sur ton téléphone."
+      },
+      "ro": {
+        "texte": "salvează asta și alege un subiect. apoi ieși afară zece minute și caută-l.",
+        "gras": "SAU.. stai în casă pe telefon."
+      },
+      "it": {
+        "texte": "salvalo e scegli un argomento. poi esci per dieci minuti e vai a cercarlo.",
+        "gras": "O.. resta in casa col telefono."
+      },
+      "hu": {
+        "texte": "mentsd el, és válassz egy témát. aztán menj ki tíz percre, és keresd meg odakint.",
+        "gras": "VAGY.. maradj bent a telefonoddal."
+      },
+      "tr": {
+        "texte": "bunu kaydet ve bir konu seç. sonra on dakikalığına dışarı çık ve onu ara.",
+        "gras": "YA DA.. içeride telefonunla kal."
+      }
+    }
+  ]
+}

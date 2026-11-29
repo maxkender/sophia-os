@@ -1,4 +1,4 @@
--- 0877 : panne du 28/11, jours comptés comme faits (règle 3 de Max, même forme que 0807 pour le 20/11). Données seulement.
+-- 0878 (déposée en 0877, renumérotée : 0877 est déjà stock_langue_labels) : panne du 28/11, jours comptés comme faits (règle 3 de Max, même forme que 0807 pour le 20/11). Données seulement.
 -- Le 27/11 la flotte a passé 1000 comptes actifs : l'assignation de minuit et le rattrapage de 6 h se sont arrêtés sur
 -- le garde-fou de lecture (PR #2047). Les posts du 28/11 ont été créés à partir de 09 h 35 (Paris). Les passages de ce
 -- jour créés après 06:00 UTC et toujours sans lien de publication sont crédités : payés, comptés dans les posts de la

@@ -21,7 +21,9 @@
   "hu": "10/10 készségek, amiket görgetés helyett érdemes megtanulni",
   "es-419": "10 habilidades 10/10 para aprender en lugar de hacer scroll",
   "sk": "10 zručností na 10/10, ktoré sa naučíš namiesto scrollovania",
-  "lv": "10 prasmes 10/10, ko apgūt ritināšanas vietā"
+  "lv": "10 prasmes 10/10, ko apgūt ritināšanas vietā",
+  "hr": "10 vještina 10/10 za naučiti umjesto skrolanja",
+  "pl": "10 umiejętności 10/10 do nauczenia zamiast scrollowania"
  },
  "legendes": {
   "fr": "10 compétences 10/10 à apprendre au lieu de scroller #apprendresurtiktok #learnontiktok #developpementpersonnel",
@@ -36,13 +38,15 @@
   "hu": "10/10 készségek, amiket görgetés helyett érdemes megtanulni #tanuljtiktokon #önfejlesztés #készségek",
   "es-419": "10 habilidades 10/10 para aprender en lugar de hacer scroll #aprendeentiktok #desarrollopersonal #habilidades",
   "sk": "10 zručností na 10/10, ktoré sa naučíš namiesto scrollovania #učímesanatiktoku #osobnýrozvoj #zručnosti",
-  "lv": "10 prasmes 10/10, ko apgūt ritināšanas vietā #mācītiestiktokā #pašattīstība #prasmes"
+  "lv": "10 prasmes 10/10, ko apgūt ritināšanas vietā #mācītiestiktokā #pašattīstība #prasmes",
+  "hr": "10 vještina 10/10 za naučiti umjesto skrolanja #učinatiktoku #osobnirazvoj #vještine",
+  "pl": "10 umiejętności 10/10 do nauczenia zamiast scrollowania #uczsięnatiktoku #rozwójosobisty #umiejętności"
  },
  "musique": {
   "titre": "original sound - m - m",
   "url": "https://www.tiktok.com/music/original-sound-m-7638549822647159565"
  },
- "notes": "Déclinaison G1 de sg-002 (boîte du 20/11) : son titre et sa couverture mot pour mot dans les 8 langues, 5 autres compétences « au lieu de scroller » (belles photos au téléphone, pompes, crêpes, jongler avec un ballon, toucher ses pieds), d'autres vraies vidéos natives. Sophia en étape 4 sur 7 (cta C : « SE COUCHER / MOINS BÊTE », ce que j'ouvre au lieu de scroller). Deck sr (rattrapage du 25/11) : « jongler avec un ballon » devient « ŽONGLIRATI SA 3 LOPTICE » (jongler avec 3 balles, DakiMC), faute de tuto serbe de jonglage au football. Decks es-419, sk et lv (rattrapage du 28/11) : vraies vidéos natives ; en sk et lv, « jongler avec un ballon » devient « sauter à la corde » (pas de tuto natif sérieux sans enfant) ; en lv, « toucher ses pieds » devient « être plus souple » (yoga du matin).",
+ "notes": "Déclinaison G1 de sg-002 (boîte du 20/11) : son titre et sa couverture mot pour mot dans les 8 langues, 5 autres compétences « au lieu de scroller » (belles photos au téléphone, pompes, crêpes, jongler avec un ballon, toucher ses pieds), d'autres vraies vidéos natives. Sophia en étape 4 sur 7 (cta C : « SE COUCHER / MOINS BÊTE », ce que j'ouvre au lieu de scroller). Deck sr (rattrapage du 25/11) : « jongler avec un ballon » devient « ŽONGLIRATI SA 3 LOPTICE » (jongler avec 3 balles, DakiMC), faute de tuto serbe de jonglage au football. Decks es-419, sk et lv (rattrapage du 28/11) : vraies vidéos natives ; en sk et lv, « jongler avec un ballon » devient « sauter à la corde » (pas de tuto natif sérieux sans enfant) ; en lv, « toucher ses pieds » devient « être plus souple » (yoga du matin). hr et pl (29/11) : cta C ; hr « jongler » devient « sauter à la corde » (vidéos de jonglage hr avec enfants), comme sk.",
  "slides": [
   {
    "type": "couverture",
@@ -329,6 +333,50 @@
       "couleur": "brun",
       "cap": 188,
       "t": "VIETĀ"
+     }
+    ]
+   },
+   "hr": {
+    "lignes": [
+     {
+      "t": "VJEŠTINE",
+      "cap": 138
+     },
+     {
+      "t": "ZA NAUČITI",
+      "couleur": "brun",
+      "cap": 150
+     },
+     {
+      "t": "UMJESTO",
+      "cap": 149
+     },
+     {
+      "t": "SKROLANJA",
+      "couleur": "brun",
+      "cap": 188
+     }
+    ]
+   },
+   "pl": {
+    "lignes": [
+     {
+      "t": "UMIEJĘTNOŚCI",
+      "cap": 112
+     },
+     {
+      "t": "DO NAUCZENIA",
+      "couleur": "brun",
+      "cap": 150
+     },
+     {
+      "t": "ZAMIAST",
+      "cap": 149
+     },
+     {
+      "t": "SCROLLOWANIA",
+      "couleur": "brun",
+      "cap": 188
      }
     ]
    }
@@ -633,6 +681,52 @@
     "sous": [
      "30 min mācību"
     ]
+   },
+   "hr": {
+    "titre": [
+     "FOTOGRAFIRATI",
+     [
+      {
+       "t": "KAO PROFIĆ",
+       "couleur": "#2f7fb8"
+      }
+     ]
+    ],
+    "video": {
+     "id": "ZaI5eYweQCU",
+     "titre": "ZAŠTO vam FOTOGRAFIJE ispadaju LOŠE?",
+     "chaine": "Mislav Bušić",
+     "vues": "93 tis. pregleda",
+     "date": "prije 3 godine",
+     "duree": "8:57",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_l9opFjBRzvudKwYmRMyBAWCFNzrVVyBPH_JMok_FbiOwHx=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min učenja"
+    ]
+   },
+   "pl": {
+    "titre": [
+     "ROBIĆ",
+     [
+      {
+       "t": "LEPSZE ZDJĘCIA",
+       "couleur": "#2f7fb8"
+      }
+     ]
+    ],
+    "video": {
+     "id": "H-PkvxGicxY",
+     "titre": "10 PORAD jak robić lepsze zdjęcia TELEFONEM",
+     "chaine": "Borsuk Vlog",
+     "vues": "129 tys. wyświetleń",
+     "date": "4 lata temu",
+     "duree": "9:38",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_kZquwH2S9gyFVMUFxNisaIK74k8k1Auwqtu4esUUovEA=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min nauki"
+    ]
    }
   },
   {
@@ -935,6 +1029,52 @@
     "sous": [
      "vairāku nedēļu treniņš"
     ]
+   },
+   "hr": {
+    "titre": [
+     "RADITI",
+     [
+      {
+       "t": "SKLEKOVE",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "NQfGRqFXT9A",
+     "titre": "Kako se pravilno rade sklekovi? Pravilna tehnika i najčešće greške kod sklekova",
+     "chaine": "Fitnesologija",
+     "vues": "20 tis. pregleda",
+     "date": "prije 5 godina",
+     "duree": "8:51",
+     "avatar": "https://yt3.ggpht.com/tMe0uzGry3Tvts8IVhPb8a9-vy5IhGqSBin1s57fJqL3r122peWtpw5pRzP65nk6fBuCrCVcYQ=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "trening nekoliko tjedana"
+    ]
+   },
+   "pl": {
+    "titre": [
+     "ROBIĆ",
+     [
+      {
+       "t": "POMPKI",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "4Qv9miPYG4A",
+     "titre": "JAK NAUCZYĆ SIĘ POMPKI? JAK ZROBIĆ POPRAWNĄ POMPKĘ?",
+     "chaine": "Trener Mariusz Mróz",
+     "vues": "147 tys. wyświetleń",
+     "date": "9 lat temu",
+     "duree": "3:43",
+     "avatar": "https://yt3.ggpht.com/aJykDR3h4YydSjpqZ4VtPQ-ijMKCl_cCu91LdNYNtRddonHLUqYSFKb7O-7OE1orIi5wyfo5og=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "trening przez kilka tygodni"
+    ]
    }
   },
   {
@@ -1211,6 +1351,48 @@
     },
     "sous": [
      "5 min dienā"
+    ]
+   },
+   "hr": {
+    "titre": [
+     "IĆI SPAVATI",
+     [
+      {
+       "t": "PAMETNIJI",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "ovo otvaram",
+      "umjesto skrolanja."
+     ]
+    },
+    "sous": [
+     "5 min dnevno"
+    ]
+   },
+   "pl": {
+    "titre": [
+     "IŚĆ SPAĆ",
+     [
+      {
+       "t": "MĄDRZEJSZYM",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "to otwieram",
+      "zamiast scrollować."
+     ]
+    },
+    "sous": [
+     "5 min dziennie"
     ]
    }
   },
@@ -1514,6 +1696,52 @@
     "sous": [
      "20 min mācību"
     ]
+   },
+   "hr": {
+    "titre": [
+     "NAPRAVITI",
+     [
+      {
+       "t": "PALAČINKE",
+       "couleur": "#d9a441"
+      }
+     ]
+    ],
+    "video": {
+     "id": "XsNFIzDrjdc",
+     "titre": "Palačinke - mjere za savršeno tijesto",
+     "chaine": "Kuhajmo Zajedno",
+     "vues": "515 tis. pregleda",
+     "date": "prije 4 godine",
+     "duree": "6:20",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_kn7zNFmgzEfgx9bJcixV2nnskhlgqiOpYRfqtyp-tYE5ch=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "20 min učenja"
+    ]
+   },
+   "pl": {
+    "titre": [
+     "SMAŻYĆ",
+     [
+      {
+       "t": "NALEŚNIKI",
+       "couleur": "#d9a441"
+      }
+     ]
+    ],
+    "video": {
+     "id": "cQcLdDmYwCU",
+     "titre": "Naleśniki usmażysz jak mistrz! - Przepis",
+     "chaine": "Tomek Lach",
+     "vues": "3,3 mln wyświetleń",
+     "date": "9 lat temu",
+     "duree": "5:57",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_mHL2RmymJp-I0UeUOlcgS55pn9pygP02Ijm1HTCQ7nIQ=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "20 min nauki"
+    ]
    }
   },
   {
@@ -1815,6 +2043,52 @@
     },
     "sous": [
      "vairāku dienu treniņš"
+    ]
+   },
+   "hr": {
+    "titre": [
+     [
+      {
+       "t": "PRESKAKATI",
+       "couleur": "#3c8d3a"
+      }
+     ],
+     "UŽE"
+    ],
+    "video": {
+     "id": "Jc0yf7CPrrQ",
+     "titre": "Kako preskakati uže - BIOMEHANIKA - Dupli preskok",
+     "chaine": "TREN - The Art of Change",
+     "vues": "11 tis. pregleda",
+     "date": "prije 3 godine",
+     "duree": "3:04",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_mi9F3Mn7u4Pick9B6KkBC9pI8EFwOdPxKnrb6nM76Bcg=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "trening nekoliko dana"
+    ]
+   },
+   "pl": {
+    "titre": [
+     [
+      {
+       "t": "ŻONGLOWAĆ",
+       "couleur": "#3c8d3a"
+      }
+     ],
+     "PIŁKĄ"
+    ],
+    "video": {
+     "id": "LpDG5dplJWE",
+     "titre": "Jak szybko nauczyć się kapkować? Poradnik dla początkujących",
+     "chaine": "Hubert Hałas",
+     "vues": "81 tys. wyświetleń",
+     "date": "3 lata temu",
+     "duree": "8:02",
+     "avatar": "https://yt3.ggpht.com/6jYkfhD2USaCID1WAyCRYkSt7-cgGXVVzZCmciTUzbSH_dg7DlcceAzXbXfmt-4bU-mTec1Z=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "trening przez kilka dni"
     ]
    }
   },
@@ -2130,6 +2404,54 @@
     "sous": [
      "10 min dienā",
      "1 mēnesi"
+    ]
+   },
+   "hr": {
+    "titre": [
+     "DOTAKNUTI",
+     [
+      {
+       "t": "NOŽNE PRSTE",
+       "couleur": "#8a5bb5"
+      }
+     ]
+    ],
+    "video": {
+     "id": "F_ZIbypS2Zk",
+     "titre": "Hamstringsi - Istezanje zadnje lože #1",
+     "chaine": "Ana Kutija",
+     "vues": "3,6 tis. pregleda",
+     "date": "prije 5 godina",
+     "duree": "5:27",
+     "avatar": "https://yt3.ggpht.com/mhpf9-QZzPX68Uk9WcfraUrh7yOwBjW2lmfKsoj7per_-6tHU3jjlhHdu3UPRWEJJgwutC-KHA=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "10 min dnevno",
+     "mjesec dana"
+    ]
+   },
+   "pl": {
+    "titre": [
+     "DOTKNĄĆ",
+     [
+      {
+       "t": "PALCÓW STÓP",
+       "couleur": "#8a5bb5"
+      }
+     ]
+    ],
+    "video": {
+     "id": "JvphbE_3noo",
+     "titre": "Rozciąganie nie działa ? Czyli jak dotknąć rękami podłogi *jedno proste ćwiczenie - poradnik*",
+     "chaine": "Trenuj Wszechstronnie",
+     "vues": "39 tys. wyświetleń",
+     "date": "6 lat temu",
+     "duree": "5:28",
+     "avatar": "https://yt3.ggpht.com/jRaZzsJIYKeaoG77kY3E01dmpB86oBZYyQiXqPsokmV73szVf7yaHDxQgenfmoQPX0WgHx_-4g=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "10 min dziennie",
+     "przez miesiąc"
     ]
    }
   }

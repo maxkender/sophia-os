@@ -1,0 +1,850 @@
+{
+  "id": "rt-019",
+  "type_bleo": "full_test",
+  "titre": {
+    "en": "space topics that will make u feel tiny",
+    "sv": "rymdämnen som gör dig pytteliten",
+    "de": "weltall-themen, die dich winzig machen",
+    "fr": "sujets d'espace pour te sentir minuscule",
+    "ro": "teme din spațiu care te fac cât o furnică",
+    "it": "argomenti sullo spazio che ti ridimensionano",
+    "hu": "űrös témák, amiktől teljesen eltörpülsz",
+    "tr": "uzayda seni minicik hissettirecek konular"
+  },
+  "legendes": {
+    "en": "nothing fixes ur problems like remembering how big the universe actually is.\n\nthe scale of everything, stars that dwarf our sun, our own solar system, the missions that went out there, and galaxies colliding in slow motion.\n\npick one and feel very small, in a good way.\n\nsave this for ur next late night.\n\n#space #astronomy #learning #curiosity #studytok",
+    "sv": "inget fixar dina problem som att komma ihåg hur stort universum faktiskt är.\n\nskalan på allting, stjärnor som får vår sol att se liten ut, vårt eget solsystem, uppdragen som åkte ut dit och galaxer som krockar i slow motion.\n\nvälj en och känn dig jätteliten, på ett bra sätt.\n\nspara det här till nästa sena kväll.\n\n#rymden #astronomi #learning #studytok #fördig",
+    "de": "nichts hilft so sehr gegen deine probleme wie die erinnerung daran, wie riesig das universum wirklich ist.\n\nwie groß alles ist, sterne, neben denen unsere sonne mickrig wirkt, unser eigenes sonnensystem, die missionen, die da raus geflogen sind, und galaxien, die in zeitlupe zusammenstoßen.\n\nsuch dir eins aus und fühl dich ganz klein, aber auf die gute art.\n\nspeicher dir das für deine nächste lange nacht.\n\n#studytok #learning #weltall #astronomie #allgemeinwissen",
+    "fr": "rien ne règle tes problèmes comme te rappeler à quel point l'univers est immense.\n\nl'échelle de tout, des étoiles qui écrasent notre soleil, notre propre système solaire, les missions parties là-haut, et des galaxies qui se percutent au ralenti.\n\nchoisis-en un et sens-toi minuscule, dans le bon sens.\n\nenregistre ça pour ta prochaine nuit blanche.\n\n#espace #astronomie #apprendresurtiktok #studytok #learning",
+    "ro": "nimic nu-ți rezolvă problemele ca momentul în care îți amintești cât de mare e de fapt universul.\n\ncât de mare e totul, stele lângă care soarele nostru e mic, propriul nostru sistem solar, misiunile care au ajuns acolo și galaxii care se ciocnesc cu încetinitorul.\n\nalege unul și simte-te cât o furnică, în sensul bun.\n\nsalvează asta pt următoarea noapte târzie.\n\n#studytok #learning #spatiu #astronomie #romania",
+    "it": "niente ridimensiona i tuoi problemi come ricordarti quanto è grande davvero l'universo.\n\nla scala di tutto, stelle che fanno sembrare minuscolo il sole, il nostro sistema solare, le missioni che sono andate lassù e galassie che si scontrano al rallentatore.\n\nscegline uno e sentiti un puntino, in senso buono.\n\nsalvalo per la tua prossima notte insonne.\n\n#space #astronomy #learning #curiosity #studytok #spazio #astronomia #perte",
+    "hu": "semmi nem oldja meg úgy a problémáidat, mint ha eszedbe jut, mekkora is valójában az univerzum.\n\nminden mérete, csillagok, amik mellett eltörpül a napunk, a saját naprendszerünk, a küldetések, amik kijutottak oda, és galaxisok, amik lassított felvételben ütköznek.\n\nválassz egyet, és érezd magad nagyon kicsinek, jó értelemben.\n\nmentsd el a következő késő estére.\n\n#űr #csillagászat #magyartiktok #studytok #learning",
+    "tr": "evrenin aslında ne kadar büyük olduğunu hatırlamak kadar dertlerine iyi gelen bir şey yok.\n\nher şeyin ölçeği, güneşimizi cüce gibi gösteren yıldızlar, kendi güneş sistemimiz, oralara giden görevler ve ağır çekimde çarpışan galaksiler.\n\nbirini seç ve kendini çok küçük hisset, ama iyi anlamda.\n\nbir sonraki gece yarısı için kaydet.\n\n#studytok #learning #uzay #astronomi #keşfet"
+  },
+  "musique": {
+    "titre": "original sound - starxedittt",
+    "url": "https://www.tiktok.com/music/original-sound-7661656522539223815"
+  },
+  "banque": {
+    "images/banque/voie-lactee.jpg": "01e5edfe-cc34-44ee-b80f-a1d78dbd0638",
+    "images/banque/nebuleuse.jpg": "031cf3bc-2b0f-4aa8-b5ae-582e8d71f5c2"
+  },
+  "notes": "Full test, sans post source : format et famille de @raretheory_ (« topic to research when u're bored », 652,5 k et 151,1 k), même gabarit, même musique. Accroche neuve. Objets et missions réels, vérifiés (pas de mission avec victimes). Slide Sophia (5, « 04 — one lesson a night ») : son LOGO, jamais une capture ; cta A. Photos : illustration de voie lactée (01e5edfe), illustration de nébuleuse (031cf3bc), sans texte.",
+  "slides": [
+    {
+      "type": "couverture",
+      "photos": [
+        {
+          "image": "images/banque/voie-lactee.jpg",
+          "cadrage": {
+            "y": 0.5
+          }
+        },
+        {
+          "image": "images/banque/nebuleuse.jpg",
+          "cadrage": {
+            "x": 0.55,
+            "y": 0.5
+          }
+        }
+      ],
+      "en": {
+        "titre": "space topics that\nwill make u feel tiny",
+        "sous_titre": "in a good way"
+      },
+      "sv": {
+        "titre": "rymdämnen som gör\ndig pytteliten",
+        "sous_titre": "på ett bra sätt"
+      },
+      "de": {
+        "titre": "weltall-themen, die\ndich winzig machen",
+        "sous_titre": "im guten sinn"
+      },
+      "fr": {
+        "titre": "sujets d'espace pour\nte sentir minuscule",
+        "sous_titre": "dans le bon sens"
+      },
+      "ro": {
+        "titre": "teme din spațiu care\nte fac cât o furnică",
+        "sous_titre": "în sensul bun"
+      },
+      "it": {
+        "titre": "lo spazio: cose che\nti ridimensionano",
+        "sous_titre": "in senso buono"
+      },
+      "hu": {
+        "titre": "űrös témák, amiktől\nteljesen eltörpülsz",
+        "sous_titre": "jó értelemben"
+      },
+      "tr": {
+        "titre": "uzayda seni minicik\nhissettirecek konular",
+        "sous_titre": "ama iyi anlamda"
+      }
+    },
+    {
+      "type": "categorie",
+      "en": {
+        "titre": "The Scale of Everything",
+        "sujets": [
+          "The Light-Year",
+          "The Astronomical Unit",
+          "The Kármán Line",
+          "The Observable Universe",
+          "The Pale Blue Dot",
+          "The Local Group",
+          "Laniakea",
+          "The Cosmic Web",
+          "The Hubble Deep Field",
+          "Cosmic Inflation",
+          "The Age of the Universe"
+        ]
+      },
+      "sv": {
+        "titre": "Skalan på allting",
+        "sujets": [
+          "Ljusår",
+          "Astronomisk enhet",
+          "Kármánlinjen",
+          "Det observerbara universum",
+          "Den blekblå pricken",
+          "Lokala galaxgruppen",
+          "Laniakea",
+          "Den kosmiska väven",
+          "Hubble Deep Field",
+          "Kosmisk inflation",
+          "Universums ålder"
+        ]
+      },
+      "de": {
+        "titre": "Wie groß alles ist",
+        "sujets": [
+          "Das Lichtjahr",
+          "Die Astronomische Einheit",
+          "Die Kármán-Linie",
+          "Das beobachtbare Universum",
+          "Pale Blue Dot",
+          "Die Lokale Gruppe",
+          "Laniakea",
+          "Das kosmische Netz",
+          "Das Hubble Deep Field",
+          "Die kosmische Inflation",
+          "Das Alter des Universums"
+        ]
+      },
+      "fr": {
+        "titre": "L'échelle de tout",
+        "sujets": [
+          "Année-lumière",
+          "Unité astronomique",
+          "Ligne de Kármán",
+          "Univers observable",
+          "Un point bleu pâle",
+          "Groupe local",
+          "Laniakea",
+          "Toile cosmique",
+          "Champ profond de Hubble",
+          "Inflation cosmique",
+          "Âge de l'Univers"
+        ]
+      },
+      "ro": {
+        "titre": "Cât de mare e totul",
+        "sujets": [
+          "Anul-lumină",
+          "Unitatea astronomică",
+          "Linia Kármán",
+          "Universul observabil",
+          "Punctul albastru pal",
+          "Grupul Local",
+          "Laniakea",
+          "Rețeaua cosmică",
+          "Hubble Deep Field",
+          "Inflația cosmică",
+          "Vârsta universului"
+        ]
+      },
+      "it": {
+        "titre": "La scala di tutto",
+        "sujets": [
+          "L'anno luce",
+          "L'unità astronomica",
+          "La linea di Kármán",
+          "L'universo osservabile",
+          "Il pallido puntino azzurro",
+          "Il Gruppo Locale",
+          "Laniakea",
+          "La ragnatela cosmica",
+          "L'Hubble Deep Field",
+          "L'inflazione cosmica",
+          "L'età dell'universo"
+        ]
+      },
+      "hu": {
+        "titre": "Minden mérete",
+        "sujets": [
+          "A fényév",
+          "A csillagászati egység",
+          "A Kármán-vonal",
+          "A megfigyelhető univerzum",
+          "A halványkék pont",
+          "A Lokális Csoport",
+          "Laniakea",
+          "A kozmikus háló",
+          "A Hubble Mély Mező",
+          "A kozmikus infláció",
+          "Az univerzum kora"
+        ]
+      },
+      "tr": {
+        "titre": "Her şeyin ölçeği",
+        "sujets": [
+          "Işık yılı",
+          "Astronomik birim",
+          "Kármán çizgisi",
+          "Gözlemlenebilir evren",
+          "Soluk Mavi Nokta",
+          "Yerel Grup",
+          "Laniakea",
+          "Kozmik ağ",
+          "Hubble Derin Alanı",
+          "Kozmik şişme",
+          "Evrenin yaşı"
+        ]
+      }
+    },
+    {
+      "type": "categorie",
+      "en": {
+        "titre": "Stars",
+        "sujets": [
+          "Betelgeuse",
+          "Polaris",
+          "Sirius",
+          "Proxima Centauri",
+          "UY Scuti",
+          "Red Giants",
+          "White Dwarfs",
+          "Supernovae",
+          "Pulsars",
+          "Magnetars",
+          "Stellar Nurseries",
+          "The Pillars of Creation"
+        ]
+      },
+      "sv": {
+        "titre": "Stjärnor",
+        "sujets": [
+          "Betelgeuse",
+          "Polstjärnan",
+          "Sirius",
+          "Proxima Centauri",
+          "UY Scuti",
+          "Röda jättar",
+          "Vita dvärgar",
+          "Supernovor",
+          "Pulsarer",
+          "Magnetarer",
+          "Stjärnbildningsområden",
+          "Skapelsens pelare"
+        ]
+      },
+      "de": {
+        "titre": "Sterne",
+        "sujets": [
+          "Beteigeuze",
+          "Der Polarstern",
+          "Sirius",
+          "Proxima Centauri",
+          "UY Scuti",
+          "Rote Riesen",
+          "Weiße Zwerge",
+          "Supernovae",
+          "Pulsare",
+          "Magnetare",
+          "Sternentstehungsgebiete",
+          "Die Säulen der Schöpfung"
+        ]
+      },
+      "fr": {
+        "titre": "Étoiles",
+        "sujets": [
+          "Bételgeuse",
+          "Étoile polaire",
+          "Sirius",
+          "Proxima du Centaure",
+          "UY Scuti",
+          "Géantes rouges",
+          "Naines blanches",
+          "Supernovas",
+          "Pulsars",
+          "Magnétars",
+          "Pouponnières d'étoiles",
+          "Piliers de la Création"
+        ]
+      },
+      "ro": {
+        "titre": "Stele",
+        "sujets": [
+          "Betelgeuse",
+          "Steaua Polară",
+          "Sirius",
+          "Proxima Centauri",
+          "UY Scuti",
+          "Gigantele roșii",
+          "Piticele albe",
+          "Supernovele",
+          "Pulsarii",
+          "Magnetarii",
+          "Pepinierele de stele",
+          "Stâlpii Creației"
+        ]
+      },
+      "it": {
+        "titre": "Le stelle",
+        "sujets": [
+          "Betelgeuse",
+          "La Stella Polare",
+          "Sirio",
+          "Proxima Centauri",
+          "UY Scuti",
+          "Le giganti rosse",
+          "Le nane bianche",
+          "Le supernove",
+          "Le pulsar",
+          "Le magnetar",
+          "Le regioni di formazione stellare",
+          "I Pilastri della Creazione"
+        ]
+      },
+      "hu": {
+        "titre": "Csillagok",
+        "sujets": [
+          "A Betelgeuze",
+          "A Sarkcsillag",
+          "A Szíriusz",
+          "A Proxima Centauri",
+          "Az UY Scuti",
+          "Vörös óriások",
+          "Fehér törpék",
+          "Szupernóvák",
+          "Pulzárok",
+          "Magnetárok",
+          "Csillagbölcsők",
+          "A Teremtés oszlopai"
+        ]
+      },
+      "tr": {
+        "titre": "Yıldızlar",
+        "sujets": [
+          "Betelgeuse",
+          "Kutup Yıldızı",
+          "Sirius",
+          "Proxima Centauri",
+          "UY Scuti",
+          "Kırmızı devler",
+          "Beyaz cüceler",
+          "Süpernovalar",
+          "Pulsarlar",
+          "Magnetarlar",
+          "Yıldız doğumevleri",
+          "Yaratılış Sütunları"
+        ]
+      }
+    },
+    {
+      "type": "categorie",
+      "en": {
+        "titre": "Our Solar System",
+        "sujets": [
+          "The Oort Cloud",
+          "The Asteroid Belt",
+          "Ceres",
+          "Halley's Comet",
+          "The Heliosphere",
+          "Jupiter's Great Red Spot",
+          "Saturn's Rings",
+          "Neptune's Winds",
+          "Mercury's Orbit",
+          "The Moon's Origin",
+          "Phobos and Deimos",
+          "The Galilean Moons"
+        ]
+      },
+      "sv": {
+        "titre": "Vårt solsystem",
+        "sujets": [
+          "Oorts moln",
+          "Asteroidbältet",
+          "Ceres",
+          "Halleys komet",
+          "Heliosfären",
+          "Jupiters stora röda fläck",
+          "Saturnus ringar",
+          "Neptunus vindar",
+          "Merkurius bana",
+          "Månens ursprung",
+          "Phobos och Deimos",
+          "De galileiska månarna"
+        ]
+      },
+      "de": {
+        "titre": "Unser Sonnensystem",
+        "sujets": [
+          "Die Oortsche Wolke",
+          "Der Asteroidengürtel",
+          "Ceres",
+          "Der Halleysche Komet",
+          "Die Heliosphäre",
+          "Der Große Rote Fleck",
+          "Die Saturnringe",
+          "Die Winde auf Neptun",
+          "Die Umlaufbahn des Merkur",
+          "Die Entstehung des Mondes",
+          "Phobos und Deimos",
+          "Die Galileischen Monde"
+        ]
+      },
+      "fr": {
+        "titre": "Notre système solaire",
+        "sujets": [
+          "Nuage d'Oort",
+          "Ceinture d'astéroïdes",
+          "Cérès",
+          "Comète de Halley",
+          "Héliosphère",
+          "Grande Tache rouge de Jupiter",
+          "Anneaux de Saturne",
+          "Vents de Neptune",
+          "Orbite de Mercure",
+          "Origine de la Lune",
+          "Phobos et Déimos",
+          "Satellites galiléens"
+        ]
+      },
+      "ro": {
+        "titre": "Sistemul nostru solar",
+        "sujets": [
+          "Norul lui Oort",
+          "Centura de asteroizi",
+          "Ceres",
+          "Cometa Halley",
+          "Heliosfera",
+          "Marea Pată Roșie de pe Jupiter",
+          "Inelele lui Saturn",
+          "Vânturile de pe Neptun",
+          "Orbita lui Mercur",
+          "Originea Lunii",
+          "Phobos și Deimos",
+          "Sateliții galileeni"
+        ]
+      },
+      "it": {
+        "titre": "Il nostro sistema solare",
+        "sujets": [
+          "La nube di Oort",
+          "La fascia degli asteroidi",
+          "Cerere",
+          "La cometa di Halley",
+          "L'eliosfera",
+          "La Grande Macchia Rossa di Giove",
+          "Gli anelli di Saturno",
+          "I venti di Nettuno",
+          "L'orbita di Mercurio",
+          "L'origine della Luna",
+          "Fobos e Deimos",
+          "I satelliti galileiani"
+        ]
+      },
+      "hu": {
+        "titre": "A Naprendszerünk",
+        "sujets": [
+          "Az Oort-felhő",
+          "A kisbolygóöv",
+          "A Ceres",
+          "A Halley-üstökös",
+          "A helioszféra",
+          "A Jupiter Nagy Vörös Foltja",
+          "A Szaturnusz gyűrűi",
+          "A Neptunusz szelei",
+          "A Merkúr pályája",
+          "A Hold keletkezése",
+          "Phobosz és Deimosz",
+          "A Galilei-holdak"
+        ]
+      },
+      "tr": {
+        "titre": "Güneş Sistemimiz",
+        "sujets": [
+          "Oort bulutu",
+          "Asteroit kuşağı",
+          "Ceres",
+          "Halley Kuyruklu Yıldızı",
+          "Heliosfer",
+          "Jüpiter'in Büyük Kırmızı Lekesi",
+          "Satürn'ün halkaları",
+          "Neptün'ün rüzgârları",
+          "Merkür'ün yörüngesi",
+          "Ay'ın kökeni",
+          "Phobos ve Deimos",
+          "Galilei uyduları"
+        ]
+      }
+    },
+    {
+      "type": "sophia",
+      "en": {
+        "titre": "one lesson a night",
+        "paragraphes": [
+          "i don't research all of this from scratch. every night i do one short lesson on Sophia: history, philosophy, science, geopolitics, literature, economics.",
+          "they're written by actual professors, with a little quiz after. the space ones are the reason i started looking up at night again."
+        ]
+      },
+      "sv": {
+        "titre": "en lektion varje kväll",
+        "paragraphes": [
+          "jag researchar inte allt det här från noll. varje kväll gör jag en kort lektion på Sophia: historia, filosofi, naturvetenskap, geopolitik, litteratur, ekonomi.",
+          "de är skrivna av riktiga professorer, med ett litet quiz efteråt. det är rymdlektionerna som fick mig att börja titta upp på natten igen."
+        ]
+      },
+      "de": {
+        "titre": "eine lektion pro abend",
+        "paragraphes": [
+          "ich recherchiere das alles nicht von null auf. jeden abend mache ich eine kurze lektion bei Sophia: geschichte, philosophie, wissenschaft, geopolitik, literatur, wirtschaft.",
+          "sie sind von echten professoren geschrieben, mit einem kleinen quiz danach. wegen der weltall-lektionen schau ich nachts wieder nach oben."
+        ]
+      },
+      "fr": {
+        "titre": "une leçon par soir",
+        "paragraphes": [
+          "je fais pas toutes ces recherches de zéro. chaque soir je fais une courte leçon sur Sophia: histoire, philosophie, sciences, géopolitique, littérature, économie.",
+          "elles sont écrites par de vrais profs, avec un petit quiz après. celles sur l'espace, c'est grâce à elles que j'ai recommencé à lever les yeux la nuit."
+        ]
+      },
+      "ro": {
+        "titre": "o lecție pe seară",
+        "paragraphes": [
+          "nu caut toate astea de la zero. în fiecare seară fac o lecție scurtă pe Sophia: istorie, filozofie, științe, geopolitică, literatură, economie.",
+          "sunt scrise de profesori adevărați, cu un mic quiz la final. cele despre spațiu sunt motivul pentru care am început iar să mă uit la cer noaptea."
+        ]
+      },
+      "it": {
+        "titre": "una lezione ogni sera",
+        "paragraphes": [
+          "non faccio ricerche su tutto partendo da zero. ogni sera faccio una lezione breve su Sophia: storia, filosofia, scienze, geopolitica, letteratura, economia.",
+          "sono scritte da veri professori, con un piccolo quiz alla fine. è grazie a quelle sullo spazio che ho ricominciato a guardare il cielo di notte."
+        ]
+      },
+      "hu": {
+        "titre": "esténként egy lecke",
+        "paragraphes": [
+          "nem mindennek a nulláról nézek utána. minden este csinálok egy rövid leckét a Sophia appban: történelem, filozófia, tudomány, geopolitika, irodalom, közgazdaságtan.",
+          "igazi professzorok írják, és utána van egy kis kvíz. az űrös leckék miatt kezdtem el megint felnézni éjszakánként az égre."
+        ]
+      },
+      "tr": {
+        "titre": "her gece bir ders",
+        "paragraphes": [
+          "bunların hepsini sıfırdan araştırmıyorum. her gece Sophia'da kısa bir ders yapıyorum: tarih, felsefe, bilim, jeopolitik, edebiyat, ekonomi.",
+          "dersleri gerçek profesörler yazıyor, sonunda da küçük bir quiz var. geceleri yeniden gökyüzüne bakmaya başlamamın sebebi uzay dersleri."
+        ]
+      }
+    },
+    {
+      "type": "categorie",
+      "en": {
+        "titre": "Missions That Went Out There",
+        "sujets": [
+          "Sputnik 1",
+          "Yuri Gagarin",
+          "The Hubble Space Telescope",
+          "The James Webb Space Telescope",
+          "The International Space Station",
+          "Voyager 1",
+          "Cassini-Huygens",
+          "New Horizons",
+          "The Rosetta Mission",
+          "The Mars Rovers",
+          "The Parker Solar Probe"
+        ]
+      },
+      "sv": {
+        "titre": "Uppdrag ut i rymden",
+        "sujets": [
+          "Sputnik 1",
+          "Jurij Gagarin",
+          "Rymdteleskopet Hubble",
+          "James Webb-teleskopet",
+          "Internationella rymdstationen",
+          "Voyager 1",
+          "Cassini-Huygens",
+          "New Horizons",
+          "Rosetta",
+          "Marsbilarna",
+          "Parker Solar Probe"
+        ]
+      },
+      "de": {
+        "titre": "Missionen ins All",
+        "sujets": [
+          "Sputnik 1",
+          "Juri Gagarin",
+          "Das Hubble-Weltraumteleskop",
+          "Das James-Webb-Weltraumteleskop",
+          "Die Internationale Raumstation",
+          "Voyager 1",
+          "Cassini-Huygens",
+          "New Horizons",
+          "Die Rosetta-Mission",
+          "Die Marsrover",
+          "Die Parker Solar Probe"
+        ]
+      },
+      "fr": {
+        "titre": "Missions parties là-haut",
+        "sujets": [
+          "Spoutnik 1",
+          "Youri Gagarine",
+          "Télescope spatial Hubble",
+          "Télescope spatial James-Webb",
+          "Station spatiale internationale",
+          "Voyager 1",
+          "Cassini-Huygens",
+          "New Horizons",
+          "Mission Rosetta",
+          "Rovers martiens",
+          "Sonde solaire Parker"
+        ]
+      },
+      "ro": {
+        "titre": "Misiuni care au ajuns acolo",
+        "sujets": [
+          "Sputnik 1",
+          "Iuri Gagarin",
+          "Telescopul spațial Hubble",
+          "Telescopul spațial James Webb",
+          "Stația Spațială Internațională",
+          "Voyager 1",
+          "Cassini-Huygens",
+          "New Horizons",
+          "Misiunea Rosetta",
+          "Roverele de pe Marte",
+          "Sonda solară Parker"
+        ]
+      },
+      "it": {
+        "titre": "Missioni che sono andate lassù",
+        "sujets": [
+          "Sputnik 1",
+          "Jurij Gagarin",
+          "Il telescopio spaziale Hubble",
+          "Il telescopio spaziale James Webb",
+          "La Stazione spaziale internazionale",
+          "Voyager 1",
+          "Cassini-Huygens",
+          "New Horizons",
+          "La missione Rosetta",
+          "I rover su Marte",
+          "La sonda Parker"
+        ]
+      },
+      "hu": {
+        "titre": "Küldetések odakint",
+        "sujets": [
+          "A Szputnyik–1",
+          "Jurij Gagarin",
+          "A Hubble-űrtávcső",
+          "A James Webb-űrtávcső",
+          "A Nemzetközi Űrállomás",
+          "A Voyager–1",
+          "A Cassini–Huygens",
+          "A New Horizons",
+          "A Rosetta-küldetés",
+          "A marsjárók",
+          "A Parker Napszonda"
+        ]
+      },
+      "tr": {
+        "titre": "Oralara giden görevler",
+        "sujets": [
+          "Sputnik 1",
+          "Yuri Gagarin",
+          "Hubble Uzay Teleskobu",
+          "James Webb Uzay Teleskobu",
+          "Uluslararası Uzay İstasyonu",
+          "Voyager 1",
+          "Cassini-Huygens",
+          "New Horizons",
+          "Rosetta görevi",
+          "Mars gezginleri",
+          "Parker Güneş Sondası"
+        ]
+      }
+    },
+    {
+      "type": "categorie",
+      "en": {
+        "titre": "Galaxies",
+        "sujets": [
+          "The Milky Way",
+          "Andromeda",
+          "Sagittarius A*",
+          "The Magellanic Clouds",
+          "Spiral Galaxies",
+          "Galaxy Collisions",
+          "Quasars",
+          "Gravitational Lensing",
+          "The Sombrero Galaxy",
+          "The Whirlpool Galaxy",
+          "Dwarf Galaxies"
+        ]
+      },
+      "sv": {
+        "titre": "Galaxer",
+        "sujets": [
+          "Vintergatan",
+          "Andromedagalaxen",
+          "Sagittarius A*",
+          "Magellanska molnen",
+          "Spiralgalaxer",
+          "Galaxkollisioner",
+          "Kvasarer",
+          "Gravitationslinser",
+          "Sombrerogalaxen",
+          "Virvelgalaxen",
+          "Dvärggalaxer"
+        ]
+      },
+      "de": {
+        "titre": "Galaxien",
+        "sujets": [
+          "Die Milchstraße",
+          "Die Andromedagalaxie",
+          "Sagittarius A*",
+          "Die Magellanschen Wolken",
+          "Spiralgalaxien",
+          "Galaxienkollisionen",
+          "Quasare",
+          "Gravitationslinsen",
+          "Die Sombrerogalaxie",
+          "Die Whirlpool-Galaxie",
+          "Zwerggalaxien"
+        ]
+      },
+      "fr": {
+        "titre": "Galaxies",
+        "sujets": [
+          "Voie lactée",
+          "Galaxie d'Andromède",
+          "Sagittarius A*",
+          "Nuages de Magellan",
+          "Galaxies spirales",
+          "Collisions de galaxies",
+          "Quasars",
+          "Lentilles gravitationnelles",
+          "Galaxie du Sombrero",
+          "Galaxie du Tourbillon",
+          "Galaxies naines"
+        ]
+      },
+      "ro": {
+        "titre": "Galaxii",
+        "sujets": [
+          "Calea Lactee",
+          "Galaxia Andromeda",
+          "Sagittarius A*",
+          "Norii lui Magellan",
+          "Galaxiile spirale",
+          "Coliziunile de galaxii",
+          "Quasarii",
+          "Lentilele gravitaționale",
+          "Galaxia Sombrero",
+          "Galaxia Vârtej",
+          "Galaxiile pitice"
+        ]
+      },
+      "it": {
+        "titre": "Le galassie",
+        "sujets": [
+          "La Via Lattea",
+          "Andromeda",
+          "Sagittarius A*",
+          "Le Nubi di Magellano",
+          "Le galassie a spirale",
+          "Le collisioni tra galassie",
+          "I quasar",
+          "Le lenti gravitazionali",
+          "La galassia Sombrero",
+          "La galassia Vortice",
+          "Le galassie nane"
+        ]
+      },
+      "hu": {
+        "titre": "Galaxisok",
+        "sujets": [
+          "A Tejútrendszer",
+          "Az Androméda-galaxis",
+          "A Sagittarius A*",
+          "A Magellán-felhők",
+          "Spirálgalaxisok",
+          "Galaxisütközések",
+          "Kvazárok",
+          "Gravitációs lencsézés",
+          "A Sombrero-galaxis",
+          "Az Örvény-galaxis",
+          "Törpegalaxisok"
+        ]
+      },
+      "tr": {
+        "titre": "Galaksiler",
+        "sujets": [
+          "Samanyolu",
+          "Andromeda",
+          "Yay A*",
+          "Macellan Bulutları",
+          "Sarmal galaksiler",
+          "Galaksi çarpışmaları",
+          "Kuasarlar",
+          "Kütleçekimsel merceklenme",
+          "Sombrero Galaksisi",
+          "Girdap Galaksisi",
+          "Cüce galaksiler"
+        ]
+      }
+    },
+    {
+      "type": "fin",
+      "en": {
+        "texte": "save this for the next night u can't sleep. pick one topic, look up the photos, and let it put ur day into perspective.",
+        "gras": "OR.. keep thinking ur problems are the biggest thing out there."
+      },
+      "sv": {
+        "texte": "spara det här till nästa natt du inte kan sova. välj ett ämne, kolla upp bilderna och låt det sätta din dag i perspektiv.",
+        "gras": "ELLER.. fortsätt tro att dina problem är det största som finns."
+      },
+      "de": {
+        "texte": "speicher dir das für die nächste schlaflose nacht. such dir ein thema aus, schau dir die fotos an und lass deinen tag mal kleiner wirken.",
+        "gras": "ODER.. halt deine probleme weiter für das größte da draußen."
+      },
+      "fr": {
+        "texte": "enregistre ça pour la prochaine nuit où tu dors pas. choisis un sujet, cherche les photos, et laisse-les remettre ta journée en perspective.",
+        "gras": "OU.. continue de croire que tes problèmes sont le plus gros truc qui existe."
+      },
+      "ro": {
+        "texte": "salvează asta pt următoarea noapte în care nu poți dormi. alege un subiect, caută pozele și lasă-l să-ți pună ziua în perspectivă.",
+        "gras": "SAU.. crede în continuare că problemele tale sunt cel mai mare lucru din univers."
+      },
+      "it": {
+        "texte": "salvalo per la prossima notte in cui non riesci a dormire. scegli un argomento, cerca le foto e lascia che rimetta la tua giornata in prospettiva.",
+        "gras": "O.. continua a pensare che i tuoi problemi siano la cosa più grande che esista."
+      },
+      "hu": {
+        "texte": "mentsd el arra az éjszakára, amikor nem tudsz aludni. válassz egy témát, nézd meg a képeket, és hagyd, hogy helyre tegye a napodat.",
+        "gras": "VAGY.. hidd tovább, hogy a te problémáid a legnagyobbak odakint."
+      },
+      "tr": {
+        "texte": "uyuyamadığın bir sonraki gece için bunu kaydet. bir konu seç, fotoğraflarını aç ve gününe bir de oradan bak.",
+        "gras": "YA DA.. dertlerini evrenin en büyük şeyi sanmaya devam et."
+      }
+    }
+  ]
+}

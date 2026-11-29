@@ -1,0 +1,801 @@
+{
+  "id": "rt-020",
+  "type_bleo": "full_test",
+  "titre": {
+    "en": "ancient tech that still blows my mind",
+    "sv": "antik teknik som får mig att tappa hakan",
+    "de": "antike technik, die mich immer noch umhaut",
+    "fr": "tech antique qui me retourne le cerveau",
+    "ro": "invenții antice care încă mă lasă mască",
+    "it": "tecnologie antiche che mi lasciano ancora a bocca aperta",
+    "hu": "ősi technológia, ami máig lenyűgöz",
+    "tr": "hâlâ aklımı uçuran antik teknoloji"
+  },
+  "legendes": {
+    "en": "people thousands of years ago figured out things we still use today, without electricity, computers or even paper sometimes.\n\nengineering, writing and numbers, the sky, everyday life, and the seven wonders.\n\npick one and try not to be impressed.\n\nsave this for ur next history rabbit hole.\n\n#history #ancienthistory #learning #curiosity #studytok",
+    "sv": "folk för tusentals år sedan kom på saker som vi fortfarande använder i dag, utan el, utan datorer och ibland utan ens papper.\n\ningenjörskonst, skrift och siffror, himlen, vardagslivet och världens sju underverk.\n\nvälj en och försök att inte bli imponerad.\n\nspara det här till ditt nästa historiska kaninhål.\n\n#historia #antiken #learning #studytok #fördig",
+    "de": "menschen vor tausenden von jahren haben sachen rausgefunden, die wir heute noch benutzen, ohne strom, ohne computer und manchmal sogar ohne papier.\n\ningenieurskunst, schrift und zahlen, der himmel, der alltag und die sieben weltwunder.\n\nsuch dir eins aus und versuch, nicht beeindruckt zu sein.\n\nspeicher dir das für dein nächstes geschichts-rabbit-hole.\n\n#studytok #learning #geschichte #antike #allgemeinwissen",
+    "fr": "il y a des milliers d'années, des gens ont trouvé des trucs qu'on utilise encore aujourd'hui, sans électricité, sans ordi, et parfois même sans papier.\n\nl'ingénierie, l'écriture et les nombres, le ciel, la vie de tous les jours, et les sept merveilles.\n\nchoisis-en un et essaie de pas halluciner.\n\nenregistre ça pour ton prochain rabbit hole d'histoire.\n\n#histoire #antiquite #apprendresurtiktok #studytok #learning",
+    "ro": "oamenii de acum mii de ani au descoperit lucruri pe care le folosim și azi, fără curent, fără calculatoare și uneori chiar fără hârtie.\n\ninginerie, scriere și numere, cerul, viața de zi cu zi și cele șapte minuni.\n\nalege una și încearcă să nu rămâi cu gura căscată.\n\nsalvează asta pt următorul tău rabbit hole istoric.\n\n#studytok #learning #istorie #istorieantica #romania",
+    "it": "migliaia di anni fa le persone hanno capito cose che usiamo ancora oggi, senza elettricità, senza computer e a volte nemmeno la carta.\n\ningegneria, scrittura e numeri, il cielo, la vita di tutti i giorni e le sette meraviglie.\n\nscegline una e prova a non rimanere a bocca aperta.\n\nsalvalo per il tuo prossimo rabbit hole di storia.\n\n#history #ancienthistory #learning #curiosity #studytok #storia #storiaantica #perte",
+    "hu": "emberek több ezer évvel ezelőtt rájöttek olyan dolgokra, amiket ma is használunk, áram, számítógép, sőt néha papír nélkül.\n\nmérnöki megoldások, írás és számok, az ég, a hétköznapi élet és a hét csoda.\n\nválassz egyet, és próbálj nem lenyűgözve lenni.\n\nmentsd el a következő történelmi nyúlüreghez.\n\n#történelem #ókor #magyartiktok #studytok #learning",
+    "tr": "binlerce yıl önce insanlar elektrik, bilgisayar, hatta bazen kâğıt bile olmadan bugün hâlâ kullandığımız şeyleri çözmüş.\n\nmühendislik, yazı ve sayılar, gökyüzü, gündelik hayat ve yedi harika.\n\nbirini seç ve etkilenmemeye çalış.\n\nbir sonraki tarih tavşan deliğin için kaydet.\n\n#studytok #learning #tarih #antiktarih #keşfet"
+  },
+  "musique": {
+    "titre": "original sound - starxedittt",
+    "url": "https://www.tiktok.com/music/original-sound-7661656522539223815"
+  },
+  "banque": {
+    "images/banque/carte-mediterranee.jpg": "3dab1a06-c47f-4b36-987e-79e1da692074",
+    "images/banque/gravure-village.jpg": "5343de95-d7e0-4d76-8a84-7149ee98cdc5"
+  },
+  "notes": "Full test, sans post source : format et famille de @raretheory_ (« topic to research when u're bored », 652,5 k et 151,1 k), même gabarit, même musique. Accroche neuve. Chankillo remplacé par le cercle de Goseck (le filtre des concurrentes y lit « anki »). Inventions et sites réels, vérifiés, sans arme ni guerre. Slide Sophia (4, « 03 — where i start ») : son LOGO, jamais une capture ; cta B. Photos : carte ancienne stylisée de la Méditerranée (3dab1a06), gravure ancienne d'un village (5343de95, domaine public), sans texte lisible.",
+  "slides": [
+    {
+      "type": "couverture",
+      "photos": [
+        {
+          "image": "images/banque/carte-mediterranee.jpg",
+          "cadrage": {
+            "y": 0.5
+          }
+        },
+        {
+          "image": "images/banque/gravure-village.jpg",
+          "cadrage": {
+            "y": 0.45
+          }
+        }
+      ],
+      "en": {
+        "titre": "ancient tech that still\nblows my mind",
+        "sous_titre": "no electricity needed"
+      },
+      "sv": {
+        "titre": "antik teknik som får\nmig att tappa hakan",
+        "sous_titre": "ingen el behövs"
+      },
+      "de": {
+        "titre": "antike technik, die\nmich noch umhaut",
+        "sous_titre": "ganz ohne strom"
+      },
+      "fr": {
+        "titre": "tech antique qui me\nretourne le cerveau",
+        "sous_titre": "sans électricité"
+      },
+      "ro": {
+        "titre": "invenții antice care\nîncă mă lasă mască",
+        "sous_titre": "fără curent electric"
+      },
+      "it": {
+        "titre": "la tecnologia antica\nmi stupisce ancora",
+        "sous_titre": "senza bisogno di elettricità"
+      },
+      "hu": {
+        "titre": "ősi technológia, ami\nmáig lenyűgöz",
+        "sous_titre": "áram nélkül"
+      },
+      "tr": {
+        "titre": "hâlâ aklımı uçuran\nantik teknoloji",
+        "sous_titre": "elektriğe gerek yok"
+      }
+    },
+    {
+      "type": "categorie",
+      "en": {
+        "titre": "Ancient Engineering",
+        "sujets": [
+          "Roman Concrete",
+          "Persian Qanats",
+          "Yakhchāls",
+          "Archimedes' Screw",
+          "The Tunnel of Eupalinos",
+          "Indian Stepwells",
+          "The Great Wall of China",
+          "The Pont du Gard",
+          "The Grand Canal of China",
+          "Inca Stonework",
+          "The Diolkos"
+        ]
+      },
+      "sv": {
+        "titre": "Antik ingenjörskonst",
+        "sujets": [
+          "Romersk betong",
+          "Persiska qanater",
+          "Yakhchal",
+          "Arkimedes skruv",
+          "Eupalinos tunnel",
+          "Indiska trappbrunnar",
+          "Kinesiska muren",
+          "Pont du Gard",
+          "Kejsarkanalen",
+          "Inkafolkets stenmurar",
+          "Diolkos"
+        ]
+      },
+      "de": {
+        "titre": "Antike Ingenieurskunst",
+        "sujets": [
+          "Römischer Beton",
+          "Persische Qanate",
+          "Yakhchāls",
+          "Die archimedische Schraube",
+          "Der Tunnel des Eupalinos",
+          "Indische Stufenbrunnen",
+          "Die Chinesische Mauer",
+          "Der Pont du Gard",
+          "Der Kaiserkanal",
+          "Das Mauerwerk der Inka",
+          "Der Diolkos"
+        ]
+      },
+      "fr": {
+        "titre": "Ingénierie antique",
+        "sujets": [
+          "Béton romain",
+          "Qanats perses",
+          "Yakhtchals",
+          "Vis d'Archimède",
+          "Tunnel d'Eupalinos",
+          "Puits à degrés indiens",
+          "Grande Muraille de Chine",
+          "Pont du Gard",
+          "Grand Canal de Chine",
+          "Maçonnerie inca",
+          "Diolkos"
+        ]
+      },
+      "ro": {
+        "titre": "Inginerie antică",
+        "sujets": [
+          "Betonul roman",
+          "Qanaturile persane",
+          "Yakhchal-urile",
+          "Șurubul lui Arhimede",
+          "Tunelul lui Eupalinos",
+          "Fântânile în trepte din India",
+          "Marele Zid Chinezesc",
+          "Pont du Gard",
+          "Marele Canal al Chinei",
+          "Zidăria incașă",
+          "Diolkos"
+        ]
+      },
+      "it": {
+        "titre": "Ingegneria antica",
+        "sujets": [
+          "Il calcestruzzo romano",
+          "I qanat persiani",
+          "Gli yakhchal",
+          "La vite di Archimede",
+          "Il tunnel di Eupalinos",
+          "I pozzi a gradini indiani",
+          "La Grande Muraglia cinese",
+          "Il Pont du Gard",
+          "Il Grande Canale cinese",
+          "Le murature inca",
+          "Il diolkos"
+        ]
+      },
+      "hu": {
+        "titre": "Ókori mérnöki csodák",
+        "sujets": [
+          "A római beton",
+          "A perzsa kanátok",
+          "A jakcsálok",
+          "Az arkhimédészi csavar",
+          "Eupalinosz alagútja",
+          "Indiai lépcsős kutak",
+          "A kínai nagy fal",
+          "A Pont du Gard",
+          "A kínai Nagy-csatorna",
+          "Az inka kőfaragás",
+          "A Diolkosz"
+        ]
+      },
+      "tr": {
+        "titre": "Antik mühendislik",
+        "sujets": [
+          "Roma betonu",
+          "Pers kehrizleri",
+          "Yahçallar",
+          "Arşimet vidası",
+          "Eupalinos Tüneli",
+          "Hindistan'ın basamaklı kuyuları",
+          "Çin Seddi",
+          "Pont du Gard",
+          "Büyük Kanal (Çin)",
+          "İnka taş işçiliği",
+          "Diolkos"
+        ]
+      }
+    },
+    {
+      "type": "categorie",
+      "en": {
+        "titre": "Writing & Numbers",
+        "sujets": [
+          "Cuneiform",
+          "Egyptian Hieroglyphs",
+          "The Phoenician Alphabet",
+          "Inca Quipu",
+          "Babylonian Base 60",
+          "Chinese Oracle Bones",
+          "Linear B",
+          "Maya Numerals",
+          "The Abacus",
+          "Papyrus Scrolls",
+          "The Rhind Papyrus"
+        ]
+      },
+      "sv": {
+        "titre": "Skrift och siffror",
+        "sujets": [
+          "Kilskrift",
+          "Egyptiska hieroglyfer",
+          "Feniciska alfabetet",
+          "Inkafolkets quipu",
+          "Babyloniska 60-systemet",
+          "Kinesiska orakelben",
+          "Linear B",
+          "Mayasiffror",
+          "Kulramen",
+          "Papyrusrullar",
+          "Rhindpapyrusen"
+        ]
+      },
+      "de": {
+        "titre": "Schrift & Zahlen",
+        "sujets": [
+          "Keilschrift",
+          "Ägyptische Hieroglyphen",
+          "Das phönizische Alphabet",
+          "Die Quipu der Inka",
+          "Das babylonische Sexagesimalsystem",
+          "Chinesische Orakelknochen",
+          "Linear B",
+          "Die Maya-Zahlen",
+          "Der Abakus",
+          "Papyrusrollen",
+          "Der Papyrus Rhind"
+        ]
+      },
+      "fr": {
+        "titre": "L'écriture et les nombres",
+        "sujets": [
+          "Cunéiforme",
+          "Hiéroglyphes égyptiens",
+          "Alphabet phénicien",
+          "Quipu inca",
+          "La base 60 babylonienne",
+          "Os oraculaires chinois",
+          "Linéaire B",
+          "Numération maya",
+          "Boulier",
+          "Rouleaux de papyrus",
+          "Papyrus Rhind"
+        ]
+      },
+      "ro": {
+        "titre": "Scriere și numere",
+        "sujets": [
+          "Scrierea cuneiformă",
+          "Hieroglifele egiptene",
+          "Alfabetul fenician",
+          "Quipu incaș",
+          "Baza 60 a babilonienilor",
+          "Oasele oraculare chinezești",
+          "Linear B",
+          "Numerele maya",
+          "Abacul",
+          "Sulurile de papirus",
+          "Papirusul Rhind"
+        ]
+      },
+      "it": {
+        "titre": "Scrittura e numeri",
+        "sujets": [
+          "La scrittura cuneiforme",
+          "I geroglifici egizi",
+          "L'alfabeto fenicio",
+          "I quipu inca",
+          "Il sistema sessagesimale babilonese",
+          "Le ossa oracolari cinesi",
+          "La lineare B",
+          "I numeri maya",
+          "L'abaco",
+          "I rotoli di papiro",
+          "Il papiro di Rhind"
+        ]
+      },
+      "hu": {
+        "titre": "Írás és számok",
+        "sujets": [
+          "Ékírás",
+          "Egyiptomi hieroglifák",
+          "A föníciai ábécé",
+          "Az inka kipu",
+          "A babiloni hatvanas számrendszer",
+          "Kínai jóscsontok",
+          "A lineáris B",
+          "A maja számírás",
+          "Az abakusz",
+          "Papirusztekercsek",
+          "A Rhind-papirusz"
+        ]
+      },
+      "tr": {
+        "titre": "Yazı ve sayılar",
+        "sujets": [
+          "Çivi yazısı",
+          "Mısır hiyeroglifleri",
+          "Fenike alfabesi",
+          "İnka kipusu",
+          "Babil'in 60 tabanlı sistemi",
+          "Çin kehanet kemikleri",
+          "Lineer B",
+          "Maya rakamları",
+          "Abaküs",
+          "Papirüs tomarları",
+          "Rhind Papirüsü"
+        ]
+      }
+    },
+    {
+      "type": "sophia",
+      "en": {
+        "titre": "where i start",
+        "paragraphes": [
+          "before i go down a rabbit hole, i do the 10-minute lesson on Sophia. one short lesson a day: history, philosophy, science, geopolitics, literature, economics.",
+          "each one is written by actual professors and ends with a little quiz. ancient history is the one i keep coming back to."
+        ]
+      },
+      "sv": {
+        "titre": "där jag börjar",
+        "paragraphes": [
+          "innan jag går ner i ett kaninhål gör jag 10-minuterslektionen på Sophia. en kort lektion om dagen: historia, filosofi, naturvetenskap, geopolitik, litteratur, ekonomi.",
+          "varje lektion är skriven av riktiga professorer och slutar med ett litet quiz. antikens historia är den jag hela tiden återvänder till."
+        ]
+      },
+      "de": {
+        "titre": "wo ich anfange",
+        "paragraphes": [
+          "bevor ich in ein rabbit hole abtauche, mache ich die 10-minuten-lektion bei Sophia. eine kurze lektion am tag: geschichte, philosophie, wissenschaft, geopolitik, literatur, wirtschaft.",
+          "jede ist von echten professoren geschrieben und endet mit einem kleinen quiz. zur antike komm ich immer wieder zurück."
+        ]
+      },
+      "fr": {
+        "titre": "par où je commence",
+        "paragraphes": [
+          "avant de tomber dans un rabbit hole, je fais la leçon de 10 minutes sur Sophia. une courte leçon par jour: histoire, philosophie, sciences, géopolitique, littérature, économie.",
+          "chacune est écrite par de vrais profs et finit par un petit quiz. l'histoire antique, c'est celle à laquelle je reviens tout le temps."
+        ]
+      },
+      "ro": {
+        "titre": "de unde încep",
+        "paragraphes": [
+          "înainte să intru într-un rabbit hole, fac lecția de 10 minute pe Sophia. o lecție scurtă pe zi: istorie, filozofie, științe, geopolitică, literatură, economie.",
+          "fiecare e scrisă de profesori adevărați și se termină cu un mic quiz. istoria antică e cea la care mă tot întorc."
+        ]
+      },
+      "it": {
+        "titre": "da dove parto",
+        "paragraphes": [
+          "prima di perdermi in un rabbit hole, faccio la lezione da 10 minuti su Sophia. una lezione breve al giorno: storia, filosofia, scienze, geopolitica, letteratura, economia.",
+          "ognuna è scritta da veri professori e finisce con un piccolo quiz. la storia antica è quella a cui torno sempre."
+        ]
+      },
+      "hu": {
+        "titre": "ahol kezdem",
+        "paragraphes": [
+          "mielőtt lemegyek egy nyúlüregbe, megcsinálom a 10 perces leckét a Sophia appban. napi egy rövid lecke: történelem, filozófia, tudomány, geopolitika, irodalom, közgazdaságtan.",
+          "mindegyiket igazi professzorok írják, és a végén van egy kis kvíz. az ókori történelemhez mindig visszatérek."
+        ]
+      },
+      "tr": {
+        "titre": "başladığım yer",
+        "paragraphes": [
+          "bir tavşan deliğine dalmadan önce Sophia'da 10 dakikalık dersimi yapıyorum. günde kısa bir ders: tarih, felsefe, bilim, jeopolitik, edebiyat, ekonomi.",
+          "her birini gerçek profesörler yazıyor ve sonunda küçük bir quiz var. antik tarih, dönüp dönüp geldiğim konu."
+        ]
+      }
+    },
+    {
+      "type": "categorie",
+      "en": {
+        "titre": "Reading the Sky",
+        "sujets": [
+          "The Maya Venus Table",
+          "The Goseck Circle",
+          "Ulugh Beg's Observatory",
+          "Jantar Mantar",
+          "The Astrolabe",
+          "The Dendera Zodiac",
+          "The Dunhuang Star Chart",
+          "Newgrange",
+          "The Egyptian Calendar",
+          "Sundials",
+          "The Saros Cycle"
+        ]
+      },
+      "sv": {
+        "titre": "Att läsa himlen",
+        "sujets": [
+          "Mayafolkets Venustabell",
+          "De tretton tornen i Peru",
+          "Ulugh Begs observatorium",
+          "Jantar Mantar",
+          "Astrolabium",
+          "Denderazodiaken",
+          "Dunhuangs stjärnkarta",
+          "Newgrange",
+          "Egyptiska kalendern",
+          "Solur",
+          "Saroscykeln"
+        ]
+      },
+      "de": {
+        "titre": "Den Himmel lesen",
+        "sujets": [
+          "Die Venustafel der Maya",
+          "Chanquillo",
+          "Die Sternwarte von Ulugh Beg",
+          "Jantar Mantar",
+          "Das Astrolabium",
+          "Der Tierkreis von Dendera",
+          "Die Sternkarte von Dunhuang",
+          "Newgrange",
+          "Der ägyptische Kalender",
+          "Sonnenuhren",
+          "Der Saros-Zyklus"
+        ]
+      },
+      "fr": {
+        "titre": "Lire le ciel",
+        "sujets": [
+          "Table de Vénus maya",
+          "Chanquillo",
+          "Observatoire d'Ulugh Beg",
+          "Jantar Mantar",
+          "Astrolabe",
+          "Zodiaque de Dendérah",
+          "Carte du ciel de Dunhuang",
+          "Newgrange",
+          "Calendrier égyptien",
+          "Cadrans solaires",
+          "Cycle de Saros"
+        ]
+      },
+      "ro": {
+        "titre": "Cum citeau cerul",
+        "sujets": [
+          "Tabla lui Venus a mayașilor",
+          "Cele 13 turnuri solare din Peru",
+          "Observatorul lui Ulugh Beg",
+          "Jantar Mantar",
+          "Astrolabul",
+          "Zodiacul de la Dendera",
+          "Harta stelară de la Dunhuang",
+          "Newgrange",
+          "Calendarul egiptean",
+          "Cadranele solare",
+          "Ciclul Saros"
+        ]
+      },
+      "it": {
+        "titre": "Leggere il cielo",
+        "sujets": [
+          "La tavola di Venere dei Maya",
+          "Le tredici torri solari del Perù",
+          "L'osservatorio di Ulugh Beg",
+          "Jantar Mantar",
+          "L'astrolabio",
+          "Lo zodiaco di Dendera",
+          "La mappa stellare di Dunhuang",
+          "Newgrange",
+          "Il calendario egizio",
+          "Le meridiane",
+          "Il ciclo di Saros"
+        ]
+      },
+      "hu": {
+        "titre": "Az ég olvasása",
+        "sujets": [
+          "A maja Vénusz-táblázat",
+          "A tizenhárom torony (Peru)",
+          "Ulugbek obszervatóriuma",
+          "Dzsantar Mantar",
+          "Az asztrolábium",
+          "A dendarai zodiákus",
+          "A tunhuangi csillagtérkép",
+          "Newgrange",
+          "Az egyiptomi naptár",
+          "Napórák",
+          "A szárosz-ciklus"
+        ]
+      },
+      "tr": {
+        "titre": "Gökyüzünü okumak",
+        "sujets": [
+          "Maya Venüs tablosu",
+          "Peru'nun On Üç Kulesi",
+          "Uluğ Bey Rasathanesi",
+          "Jantar Mantar",
+          "Usturlap",
+          "Dendera zodyağı",
+          "Dunhuang yıldız haritası",
+          "Newgrange",
+          "Mısır takvimi",
+          "Güneş saatleri",
+          "Saros döngüsü"
+        ]
+      }
+    },
+    {
+      "type": "categorie",
+      "en": {
+        "titre": "Everyday Life",
+        "sujets": [
+          "Roman Baths",
+          "Senet",
+          "The Royal Game of Ur",
+          "Silk Making",
+          "Glassblowing",
+          "The First Coins",
+          "Ancient Bread",
+          "Soap Making",
+          "Paper in Han China",
+          "Water Clocks",
+          "Ancient Libraries"
+        ]
+      },
+      "sv": {
+        "titre": "Vardagsliv",
+        "sujets": [
+          "Romerska bad",
+          "Senet",
+          "Det kungliga spelet från Ur",
+          "Sidentillverkning",
+          "Glasblåsning",
+          "De första mynten",
+          "Antikt bröd",
+          "Tvåltillverkning",
+          "Papper i Handynastins Kina",
+          "Vattenur",
+          "Antika bibliotek"
+        ]
+      },
+      "de": {
+        "titre": "Der Alltag",
+        "sujets": [
+          "Römische Thermen",
+          "Senet",
+          "Das Königliche Spiel von Ur",
+          "Die Seidenherstellung",
+          "Die Glasbläserei",
+          "Die ersten Münzen",
+          "Brot in der Antike",
+          "Die Seifenherstellung",
+          "Papier im China der Han",
+          "Wasseruhren",
+          "Antike Bibliotheken"
+        ]
+      },
+      "fr": {
+        "titre": "La vie quotidienne",
+        "sujets": [
+          "Thermes romains",
+          "Senet",
+          "Jeu royal d'Ur",
+          "Fabrication de la soie",
+          "Verre soufflé",
+          "Premières pièces de monnaie",
+          "Le pain dans l'Antiquité",
+          "Fabrication du savon",
+          "Le papier sous les Han",
+          "Clepsydres",
+          "Bibliothèques antiques"
+        ]
+      },
+      "ro": {
+        "titre": "Viața de zi cu zi",
+        "sujets": [
+          "Termele romane",
+          "Senet",
+          "Jocul regal din Ur",
+          "Producția mătăsii",
+          "Suflarea sticlei",
+          "Primele monede",
+          "Pâinea antică",
+          "Fabricarea săpunului",
+          "Hârtia în China dinastiei Han",
+          "Clepsidrele cu apă",
+          "Bibliotecile antice"
+        ]
+      },
+      "it": {
+        "titre": "La vita di tutti i giorni",
+        "sujets": [
+          "Le terme romane",
+          "Il senet",
+          "Il gioco reale di Ur",
+          "La produzione della seta",
+          "La soffiatura del vetro",
+          "Le prime monete",
+          "Il pane nell'antichità",
+          "La produzione del sapone",
+          "La carta nella Cina degli Han",
+          "Gli orologi ad acqua",
+          "Le biblioteche antiche"
+        ]
+      },
+      "hu": {
+        "titre": "Hétköznapi élet",
+        "sujets": [
+          "A római fürdők",
+          "A szenet",
+          "Az uri királyi játék",
+          "A selyemkészítés",
+          "Az üvegfúvás",
+          "Az első pénzérmék",
+          "Az ókori kenyér",
+          "A szappankészítés",
+          "A papír a Han-kori Kínában",
+          "Vízórák",
+          "Ókori könyvtárak"
+        ]
+      },
+      "tr": {
+        "titre": "Gündelik hayat",
+        "sujets": [
+          "Roma hamamları",
+          "Senet",
+          "Ur Kraliyet Oyunu",
+          "İpek yapımı",
+          "Cam üfleme",
+          "İlk madeni paralar",
+          "Antik ekmek",
+          "Sabun yapımı",
+          "Han Çini'nde kâğıt",
+          "Su saatleri",
+          "Antik kütüphaneler"
+        ]
+      }
+    },
+    {
+      "type": "categorie",
+      "en": {
+        "titre": "The Seven Wonders",
+        "sujets": [
+          "The Great Pyramid of Giza",
+          "The Hanging Gardens of Babylon",
+          "The Temple of Artemis",
+          "The Statue of Zeus",
+          "The Mausoleum at Halicarnassus",
+          "The Colossus of Rhodes",
+          "The Lighthouse of Pharos"
+        ]
+      },
+      "sv": {
+        "titre": "Världens sju underverk",
+        "sujets": [
+          "Cheopspyramiden",
+          "Babylons hängande trädgårdar",
+          "Artemistemplet i Efesos",
+          "Zeusstatyn i Olympia",
+          "Mausoleet i Halikarnassos",
+          "Kolossen på Rhodos",
+          "Fyren på Faros"
+        ]
+      },
+      "de": {
+        "titre": "Die sieben Weltwunder",
+        "sujets": [
+          "Die Cheops-Pyramide",
+          "Die Hängenden Gärten der Semiramis",
+          "Der Tempel der Artemis in Ephesos",
+          "Die Zeusstatue des Phidias",
+          "Das Mausoleum von Halikarnassos",
+          "Der Koloss von Rhodos",
+          "Der Leuchtturm von Pharos"
+        ]
+      },
+      "fr": {
+        "titre": "Les sept merveilles",
+        "sujets": [
+          "Pyramide de Khéops",
+          "Jardins suspendus de Babylone",
+          "Temple d'Artémis",
+          "Statue de Zeus à Olympie",
+          "Mausolée d'Halicarnasse",
+          "Colosse de Rhodes",
+          "Le phare d'Alexandrie"
+        ]
+      },
+      "ro": {
+        "titre": "Cele șapte minuni",
+        "sujets": [
+          "Marea Piramidă din Giza",
+          "Grădinile suspendate ale Babilonului",
+          "Templul lui Artemis",
+          "Statuia lui Zeus din Olimpia",
+          "Mausoleul din Halicarnas",
+          "Colosul din Rodos",
+          "Farul din Pharos"
+        ]
+      },
+      "it": {
+        "titre": "Le sette meraviglie",
+        "sujets": [
+          "La piramide di Cheope",
+          "I giardini pensili di Babilonia",
+          "Il tempio di Artemide",
+          "La statua di Zeus a Olimpia",
+          "Il Mausoleo di Alicarnasso",
+          "Il Colosso di Rodi",
+          "Il faro di Alessandria"
+        ]
+      },
+      "hu": {
+        "titre": "A hét csoda",
+        "sujets": [
+          "A gízai nagy piramis",
+          "Babilon függőkertjei",
+          "Artemisz temploma",
+          "Zeusz olümpiai szobra",
+          "A halikarnasszoszi mauzóleum",
+          "A rodoszi kolosszus",
+          "A pharoszi világítótorony"
+        ]
+      },
+      "tr": {
+        "titre": "Dünyanın yedi harikası",
+        "sujets": [
+          "Giza Büyük Piramidi",
+          "Babil'in Asma Bahçeleri",
+          "Artemis Tapınağı",
+          "Zeus Heykeli",
+          "Halikarnas Mozolesi",
+          "Rodos Heykeli",
+          "Pharos Feneri"
+        ]
+      }
+    },
+    {
+      "type": "fin",
+      "en": {
+        "texte": "save this and pick one invention tonight. look up how it worked, then try to explain it to someone tomorrow.",
+        "gras": "OR.. keep thinking people back then knew nothing."
+      },
+      "sv": {
+        "texte": "spara det här och välj en uppfinning i kväll. kolla upp hur den funkade och försök sen förklara den för någon i morgon.",
+        "gras": "ELLER.. fortsätt tro att folk på den tiden inte visste någonting."
+      },
+      "de": {
+        "texte": "speicher dir das und such dir heute abend eine erfindung aus. schau nach, wie sie funktioniert hat, und erklär sie morgen jemandem.",
+        "gras": "ODER.. glaub weiter, die menschen damals wussten nichts."
+      },
+      "fr": {
+        "texte": "enregistre ça et ce soir, choisis une seule invention. cherche comment elle fonctionnait, puis essaie de l'expliquer demain à quelqu'un.",
+        "gras": "OU.. continue de croire qu'à l'époque, les gens savaient rien."
+      },
+      "ro": {
+        "texte": "salvează asta și alege o invenție diseară. caută cum funcționa, apoi încearcă s-o explici cuiva mâine.",
+        "gras": "SAU.. crede în continuare că oamenii de atunci nu știau nimic."
+      },
+      "it": {
+        "texte": "salvalo e scegli un'invenzione da studiare stasera. scopri come funzionava, poi domani prova a spiegarla a qualcuno.",
+        "gras": "O.. continua a pensare che allora non sapessero nulla."
+      },
+      "hu": {
+        "texte": "mentsd el, és ma este válassz egy találmányt. nézz utána, hogyan működött, aztán holnap magyarázd el valaki másnak.",
+        "gras": "VAGY.. hidd tovább, hogy régen semmit sem tudtak az emberek."
+      },
+      "tr": {
+        "texte": "bunu kaydet ve bu gece bir icat seç. nasıl çalıştığına bak, sonra yarın bunu birine anlatmaya çalış.",
+        "gras": "YA DA.. o devirde kimsenin bir şey bilmediğini san dur."
+      }
+    }
+  ]
+}

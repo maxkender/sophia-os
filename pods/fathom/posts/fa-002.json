@@ -23,7 +23,9 @@
   "ro": "10/10 abilități pe care le înveți într-o zi!",
   "sv": "10/10 färdigheter du kan lära dig på en dag!",
   "tr": "Bir günde öğrenebileceğin 10/10 beceri!",
-  "sr": "10/10 veština koje možeš naučiti za jedan dan!"
+  "sr": "10/10 veština koje možeš naučiti za jedan dan!",
+  "et": "10/10 oskust, mida saad õppida ühe päevaga!",
+  "lt": "10/10 įgūdžių, kuriuos išmoksi per dieną!"
  },
  "legendes": {
   "en": "10/10 Skills You Can Learn In A Day! #selfimprovement #learnontiktok #selfmastery",
@@ -42,13 +44,15 @@
   "ro": "10/10 abilități pe care le înveți într-o zi! #abilități #dezvoltarepersonală #învățare",
   "sv": "10/10 färdigheter du kan lära dig på en dag! #färdigheter #självutveckling #lärande",
   "tr": "Bir günde öğrenebileceğin 10/10 beceri! #beceriler #kişiselgelişim #öğrenme",
-  "sr": "10/10 veština koje možeš naučiti za jedan dan! #veštine #ličnirazvoj #učenje"
+  "sr": "10/10 veština koje možeš naučiti za jedan dan! #veštine #ličnirazvoj #učenje",
+  "et": "10/10 oskust, mida saad õppida ühe päevaga! #oskused #eneseareng #õppimine",
+  "lt": "10/10 įgūdžių, kuriuos išmoksi per dieną! #įgūdžiai #saviugda #mokymasis"
  },
  "musique": {
   "titre": "sonido original",
   "url": "https://www.tiktok.com/music/sonido-original-7301405245357132549"
  },
- "notes": "Sophia en carte d'appli à l'étape 3 « ANSWER RANDOM QUESTIONS », au milieu de la liste comme une compétence (leur post n'avait pas de slide d'appli). Pas d'UnSwipe : une liste de compétences ne s'y prête pas. Ses titres en affiche (une taille par ligne, le mot-clé en couleur) ; quatre compétences à nous, chacune avec une vraie vidéo sans grand visage. 18/11 : ajouté en cs, sk, hr, sl, hu, nl, pl, ro, sv et tr ; faute de vidéo native, « jour de la semaine » devient la lecture rapide en cs, sk, hr, sl, hu, ro et sv, et les nuages deviennent le langage corporel en sk. 27/11 : ajouté en sr ; faute de vidéo native, « jour de la semaine » devient la lecture rapide.",
+ "notes": "Sophia en carte d'appli à l'étape 3 « ANSWER RANDOM QUESTIONS », au milieu de la liste comme une compétence (leur post n'avait pas de slide d'appli). Pas d'UnSwipe : une liste de compétences ne s'y prête pas. Ses titres en affiche (une taille par ligne, le mot-clé en couleur) ; quatre compétences à nous, chacune avec une vraie vidéo sans grand visage. 18/11 : ajouté en cs, sk, hr, sl, hu, nl, pl, ro, sv et tr ; faute de vidéo native, « jour de la semaine » devient la lecture rapide en cs, sk, hr, sl, hu, ro et sv, et les nuages deviennent le langage corporel en sk. 27/11 : ajouté en sr ; faute de vidéo native, « jour de la semaine » devient la lecture rapide. 29/11 : ajouté en et et lt ; faute de vidéos natives, en et les nuages deviennent le nœud de marin et le jour de la semaine le calcul mental ; en lt le jour de la semaine devient la lecture rapide et la perspective le nœud plat.",
  "slides": [
   {
    "type": "couverture",
@@ -255,6 +259,30 @@
      ],
      "VEŠTINA KOJE MOŽEŠ",
      "NAUČITI ZA JEDAN DAN"
+    ]
+   },
+   "et": {
+    "lignes": [
+     [
+      {
+       "t": "10/10",
+       "bronze": true
+      }
+     ],
+     "OSKUST, MIDA SAAD",
+     "ÕPPIDA ÜHE PÄEVAGA"
+    ]
+   },
+   "lt": {
+    "lignes": [
+     [
+      {
+       "t": "10/10",
+       "bronze": true
+      }
+     ],
+     "ĮGŪDŽIŲ, KURIUOS",
+     "IŠMOKSI PER DIENĄ"
     ]
    }
   },
@@ -697,6 +725,54 @@
      "duree": "2.54",
      "avatar": "https://yt3.ggpht.com/tvgwPQ8Cr5K-W2328IdQCHjWTKpMMq_BhV6UWRZKMuHE66tccSLpDGZRprjSyp3BAj2N61EMsA=s176-c-k-c0x00ffffff-no-rj"
     }
+   },
+   "et": {
+    "titre": [
+     "SEO KINDEL",
+     [
+      {
+       "t": "MEREMEHESÕLM",
+       "couleur": "#0231c5"
+      }
+     ],
+     "NAGU MADRUS"
+    ],
+    "sous": [
+     "30 minutit õppimist."
+    ],
+    "video": {
+     "id": "4Os7thK3cw0",
+     "titre": "Elmo Sauli Sõlmetuba - Paalisõlm",
+     "chaine": "Saul Sailing - puri24",
+     "vues": "19 tuh vaatamist",
+     "date": "10 aasta eest",
+     "duree": "1:48",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_lfdJBKp0Vyhbl7Cdy39ErmRQ5RQeuNEStHd5PajXVWjA=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "lt": {
+    "titre": [
+     "ATPAŽINK KIEKVIENĄ",
+     [
+      {
+       "t": "DEBESŲ RŪŠĮ",
+       "couleur": "#0231c5"
+      }
+     ],
+     "VIEN PAŽVELGĘS"
+    ],
+    "sous": [
+     "1–2 valandos mokytis."
+    ],
+    "video": {
+     "id": "AoD4C21IDRs",
+     "titre": "Debesys || Dabar žinai # 04",
+     "chaine": "Mokslo sriuba",
+     "vues": "8 tūkst. peržiūrų",
+     "date": "prieš 5 metus",
+     "duree": "05:26",
+     "avatar": "https://yt3.ggpht.com/3P0vq4657VLt1j9E88_oogXjdb97QgbFNJTRZjAlIJngbpNuQFcy65PfDEfO_2N3Ypd-YRZ5=s176-c-k-c0x00ffffff-no-rj"
+    }
    }
   },
   {
@@ -1138,6 +1214,54 @@
      "duree": "4.26",
      "avatar": "https://yt3.ggpht.com/ytc/AIdro_kGifdOfl9HqTICEk5Em2ZjjJ9xcjFabbDF2UCuB14WOR8=s176-c-k-c0x00ffffff-no-rj"
     }
+   },
+   "et": {
+    "titre": [
+     "ARVUTA",
+     [
+      {
+       "t": "PEAST",
+       "couleur": "#e3161d"
+      }
+     ],
+     "NAGU MUSTKUNSTNIK"
+    ],
+    "sous": [
+     "1–2 tundi õppimist."
+    ],
+    "video": {
+     "id": "WFpTQ6-Bb4o",
+     "titre": "1 Minuti Loeng - Kuidas arvutada peast nagu mustkunstnik?",
+     "chaine": "Tallinna Ülikool I Tallinn University",
+     "vues": "2,9 tuh vaatamist",
+     "date": "9 aasta eest",
+     "duree": "1:52",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_nn0G8LxQ24F4XeCh-AR-wfK19W27hoWz5_2aUoLQ3T7A=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "lt": {
+    "titre": [
+     "SKAITYK",
+     [
+      {
+       "t": "DVIGUBAI",
+       "couleur": "#e3161d"
+      }
+     ],
+     "GREIČIAU"
+    ],
+    "sous": [
+     "2–3 valandos mokytis."
+    ],
+    "video": {
+     "id": "ZVAkg2sSH0s",
+     "titre": "Kaip išmokti greitai skaityti?",
+     "chaine": "Pinigukarta",
+     "vues": "5,4 tūkst. peržiūrų",
+     "date": "prieš 15 metų",
+     "duree": "02:41",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_l3NqHNnMWn1NU7J4FAB2vsBKJKNejs5PIkVGpT4vNY=s176-c-k-c0x00ffffff-no-rj"
+    }
    }
   },
   {
@@ -1493,6 +1617,44 @@
      "texte": [
       "nauči nešto novo svaki dan,",
       "za 5 minuta."
+     ]
+    }
+   },
+   "et": {
+    "titre": [
+     "VASTA",
+     [
+      {
+       "t": "IGALE",
+       "couleur": "#1f4f14"
+      }
+     ],
+     "KÜSIMUSELE"
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "õpi iga päev midagi uut,",
+      "5 minutiga."
+     ]
+    }
+   },
+   "lt": {
+    "titre": [
+     "ATSAKYK Į",
+     [
+      {
+       "t": "BET KURĮ",
+       "couleur": "#1f4f14"
+      }
+     ],
+     "KLAUSIMĄ IŠ KARTO"
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "kasdien išmok ką nors naujo,",
+      "per 5 minutes."
      ]
     }
    }
@@ -1936,6 +2098,54 @@
      "duree": "11.20",
      "avatar": "https://yt3.ggpht.com/ytc/AIdro_kxh3w-x1vh8bcy7j3XWNKRlUEl6FaR89HsNSyUww8=s176-c-k-c0x00ffffff-no-rj"
     }
+   },
+   "et": {
+    "titre": [
+     "LAHENDA",
+     [
+      {
+       "t": "RUUBIKU",
+       "couleur": "#4913cd"
+      }
+     ],
+     "KUUBIK"
+    ],
+    "sous": [
+     "3–5 tundi õppimist."
+    ],
+    "video": {
+     "id": "VFCsxdeIuQI",
+     "titre": "Õpetus 3x3 Ruubiku Kuubiku lahendamiseks (algajatele)",
+     "chaine": "CHT Kuubikud",
+     "vues": "12 tuh vaatamist",
+     "date": "7 aasta eest",
+     "duree": "13:42",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_mF4Ttf9AtlmOdJJWSHDs-9YAeo0ZkSGnSXmK3pmE78pA=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "lt": {
+    "titre": [
+     "IŠMOK SUDĖTI",
+     [
+      {
+       "t": "RUBIKO KUBĄ",
+       "couleur": "#4913cd"
+      }
+     ],
+     "PER VIENĄ DIENĄ"
+    ],
+    "sous": [
+     "3–5 valandos mokytis."
+    ],
+    "video": {
+     "id": "3CvQzwDllkc",
+     "titre": "Kaip išspręsti rubiko kubiką",
+     "chaine": "KlauskitLT",
+     "vues": "95 tūkst. peržiūrų",
+     "date": "prieš 10 metų",
+     "duree": "23:41",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_n9Hf87IMnKtgyjC2a318et-JuQ-N7SP_-w2fq1l8qspg=s176-c-k-c0x00ffffff-no-rj"
+    }
    }
   },
   {
@@ -2376,6 +2586,54 @@
      "date": "pre 6 godina",
      "duree": "10.17",
      "avatar": "https://yt3.ggpht.com/zvRzp6jrJKtETuwCwmlVwdr3xxPtXIamg6YtRH8dRx0uH9FOWELNuPjbA0fKeD0gjrwfjWbd3w=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "et": {
+    "titre": [
+     "JOONISTA",
+     [
+      {
+       "t": "PERSPEKTIIVIS",
+       "couleur": "#3256a0"
+      }
+     ],
+     "AINULT PLIIATSIGA"
+    ],
+    "sous": [
+     "2–3 tundi õppimist."
+    ],
+    "video": {
+     "id": "YSYj1eNIQkw",
+     "titre": "Kuidas joonistada perspektiivi. Nr 2.",
+     "chaine": "Kamille Saabre",
+     "vues": "3,7 tuh vaatamist",
+     "date": "6 aasta eest",
+     "duree": "6:14",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_n8gSyodvaskaf4wEKGGSsQ2yx7UIq96UzfKCfBOfydJCaA=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "lt": {
+    "titre": [
+     "IŠMOK SURIŠTI",
+     [
+      {
+       "t": "TIKRĄJĮ MAZGĄ",
+       "couleur": "#3256a0"
+      }
+     ],
+     "KAIP JŪREIVIS"
+    ],
+    "sous": [
+     "30 minučių mokytis."
+    ],
+    "video": {
+     "id": "AIf-ZJwG5YM",
+     "titre": "Kaip surišti tikrąjį mazgą?",
+     "chaine": "Jūrų skautija \"Divytis\"",
+     "vues": "2,2 tūkst. peržiūrų",
+     "date": "prieš 5 metus",
+     "duree": "02:08",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_mxymqu_pqf2onPNhOCv8Fl2Yx9KZ-WTmq5x4Et6xlTIQ=s176-c-k-c0x00ffffff-no-rj"
     }
    }
   }

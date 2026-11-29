@@ -1,0 +1,612 @@
+{
+ "id": "mc-013",
+ "type_bleo": "full_test",
+ "titre": {
+  "en": "How To Make Small Talk Actually Interesting",
+  "de": "So wird Smalltalk wirklich interessant",
+  "it": "Come rendere le chiacchiere davvero interessanti",
+  "fr": "Comment rendre le small talk vraiment intéressant",
+  "pt-BR": "Como deixar a conversa fiada realmente interessante",
+  "es-419": "Cómo hacer que la plática casual sea interesante de verdad",
+  "pl": "Jak sprawić, żeby small talk był naprawdę ciekawy",
+  "cs": "Jak udělat small talk opravdu zajímavým"
+ },
+ "legendes": {
+  "en": "Small talk only feels small when nobody's really there.\n\n#psychology #socialskills #conversation #communication #socialanxiety",
+  "de": "Smalltalk fühlt sich nur klein an, wenn keiner wirklich da ist.\n\n#psychologie #socialskills #kommunikation #selbstbewusstsein #sozialeangst",
+  "it": "Le chiacchiere sembrano piccole solo quando nessuno è davvero presente.\n\n#psicologia #socialskills #comunicazione #autostima #ansiasociale",
+  "fr": "Le small talk ne paraît petit que quand personne n'est vraiment là.\n\n#psychologie #communication #confianceensoi #anxietesociale #comportementhumain",
+  "pt-BR": "Conversa fiada só parece pequena quando ninguém está presente de verdade.\n\n#psicologia #habilidadessociais #comunicacao #autoconfianca #ansiedadesocial",
+  "es-419": "La plática casual solo se siente pequeña cuando nadie está presente de verdad.\n\n#psicologia #habilidadessociales #comunicacion #confianza #ansiedadsocial",
+  "pl": "Small talk wydaje się mały tylko wtedy, gdy nikt naprawdę nie jest obecny.\n\n#psychologia #umiejetnoscispoleczne #komunikacja #pewnoscsiebie #lekspoleczny",
+  "cs": "Small talk působí malý jen tehdy, když tam nikdo doopravdy není.\n\n#psychologie #socialniinteligence #komunikace #sebevedomi #socialniuzkost"
+ },
+ "musique": {
+  "titre": "Eyes - Slowed - HAIX",
+  "url": "https://www.tiktok.com/music/Eyes-Slowed-7649330848147933200"
+ },
+ "compte": {
+  "images/compte/tete-gribouillis.jpg": {
+   "post": "https://www.tiktok.com/@msclzz/photo/7701103253655768342",
+   "slide": 6
+  },
+  "images/compte/masques.jpg": {
+   "post": "https://www.tiktok.com/@msclzz/photo/7693190798992493846",
+   "slide": 5
+  },
+  "images/compte/yeux-dessin.jpg": {
+   "post": "https://www.tiktok.com/@msclzz/photo/7701103253655768342",
+   "slide": 4
+  },
+  "images/compte/silhouette-portail.jpg": {
+   "post": "https://www.tiktok.com/@msclzz/photo/7694645452783799574",
+   "slide": 5
+  },
+  "images/compte/puma.jpg": {
+   "post": "https://www.tiktok.com/@msclzz/photo/7700360923160104214",
+   "slide": 4
+  },
+  "images/compte/ange-statue.jpg": {
+   "post": "https://www.tiktok.com/@msclzz/photo/7701103253655768342",
+   "slide": 7
+  }
+ },
+ "notes": "Full test (accroche neuve) à son format exact : rendre la petite conversation intéressante (sortir du script, demander l'histoire, partir de ce qu'on voit). Texte à nous, dans sa voix ; ses images reprises, toutes déjà découpées. Slide Sophia (5) : « HAVE ONE THING READY » ; cta A. Musique : Eyes (Slowed), celle de son post du 20/10.",
+ "slides": [
+  {
+   "type": "couverture",
+   "en": {
+    "titre": "How To Make Small Talk {Actually Interesting}"
+   },
+   "image": "images/compte/tete-gribouillis.jpg",
+   "de": {
+    "titre": "So wird Smalltalk {wirklich interessant}"
+   },
+   "it": {
+    "titre": "Come rendere le chiacchiere {davvero interessanti}"
+   },
+   "fr": {
+    "titre": "Comment rendre le small talk {vraiment intéressant}"
+   },
+   "pt-BR": {
+    "titre": "Como deixar a conversa fiada {realmente interessante}"
+   },
+   "es-419": {
+    "titre": "Cómo hacer que la plática casual sea {interesante de verdad}"
+   },
+   "pl": {
+    "titre": "Jak sprawić, żeby small talk był {naprawdę ciekawy}"
+   },
+   "cs": {
+    "titre": "Jak udělat small talk {opravdu zajímavým}"
+   }
+  },
+  {
+   "type": "avertissement",
+   "en": {
+    "surtitre": "DISCLAIMER",
+    "titre": "READ THIS BEFORE YOU TRY IT",
+    "avant": [
+     "Small talk is not the enemy.",
+     "Boring small talk is.",
+     "[The fix is one question away, and almost nobody asks it.]"
+    ]
+   },
+   "image": "images/compte/masques.jpg",
+   "de": {
+    "surtitre": "ACHTUNG",
+    "titre": "LIES DAS, BEVOR DU ES AUSPROBIERST",
+    "avant": [
+     "Smalltalk ist nicht der Feind.",
+     "Langweiliger Smalltalk schon.",
+     "[Die Lösung ist eine Frage entfernt, und fast niemand stellt sie.]"
+    ]
+   },
+   "it": {
+    "surtitre": "ATTENZIONE",
+    "titre": "LEGGI PRIMA DI PROVARLO",
+    "avant": [
+     "Le chiacchiere non sono il nemico.",
+     "Le chiacchiere noiose sì.",
+     "[La soluzione è a una domanda di distanza, e quasi nessuno la fa.]"
+    ]
+   },
+   "fr": {
+    "surtitre": "ATTENTION",
+    "titre": "LIS ÇA AVANT D'ESSAYER",
+    "avant": [
+     "Le small talk n'est pas l'ennemi.",
+     "Le small talk ennuyeux, si.",
+     "[La solution est à une question près, et presque personne ne la pose.]"
+    ]
+   },
+   "pt-BR": {
+    "surtitre": "AVISO",
+    "titre": "LEIA ISSO ANTES DE TENTAR",
+    "avant": [
+     "Conversa fiada não é o inimigo.",
+     "Conversa fiada chata é.",
+     "[A solução está a uma pergunta de distância, e quase ninguém faz essa pergunta.]"
+    ]
+   },
+   "es-419": {
+    "surtitre": "AVISO",
+    "titre": "LEE ESTO ANTES DE PROBARLO",
+    "avant": [
+     "La plática casual no es el enemigo.",
+     "La plática casual aburrida sí.",
+     "[La solución está a una pregunta de distancia, y casi nadie la hace.]"
+    ]
+   },
+   "pl": {
+    "surtitre": "UWAGA",
+    "titre": "PRZECZYTAJ, ZANIM SPRÓBUJESZ",
+    "avant": [
+     "Small talk nie jest wrogiem.",
+     "Nudny small talk już tak.",
+     "[Rozwiązanie jest o jedno pytanie stąd i prawie nikt go nie zadaje.]"
+    ]
+   },
+   "cs": {
+    "surtitre": "UPOZORNĚNÍ",
+    "titre": "PŘEČTI SI TO, NEŽ TO ZKUSÍŠ",
+    "avant": [
+     "Small talk není nepřítel.",
+     "Nudný small talk ano.",
+     "[Řešení je jen jednu otázku daleko a skoro nikdo ji nepoloží.]"
+    ]
+   }
+  },
+  {
+   "type": "etape",
+   "en": {
+    "titre": "{SKIP} THE SCRIPT",
+    "avant": [
+     "“What do you do?” “How was your weekend?”",
+     "They have answered those a thousand times. Their brain is on autopilot."
+    ],
+    "apres": [
+     "{Autopilot questions get autopilot answers.}"
+    ]
+   },
+   "image": "images/compte/yeux-dessin.jpg",
+   "de": {
+    "titre": "{VERGISS} DAS SKRIPT",
+    "avant": [
+     "„Was machst du so?“ „Wie war dein Wochenende?“",
+     "Darauf haben sie schon tausendmal geantwortet. Ihr Gehirn läuft auf Autopilot."
+    ],
+    "apres": [
+     "{Autopilot-Fragen bekommen Autopilot-Antworten.}"
+    ]
+   },
+   "it": {
+    "titre": "{BUTTA} IL COPIONE",
+    "avant": [
+     "“Che lavoro fai?” “Com'è andato il weekend?”",
+     "Hanno risposto a queste domande mille volte. Il loro cervello va col pilota automatico."
+    ],
+    "apres": [
+     "{Domande col pilota automatico, risposte col pilota automatico.}"
+    ]
+   },
+   "fr": {
+    "titre": "{OUBLIE} LE SCRIPT",
+    "avant": [
+     "« Tu fais quoi dans la vie ? » « Ton week-end, ça a été ? »",
+     "Ils ont répondu à ça mille fois. Leur cerveau est en pilote automatique."
+    ],
+    "apres": [
+     "{Question en pilote automatique, réponse en pilote automatique.}"
+    ]
+   },
+   "pt-BR": {
+    "titre": "{ESQUEÇA} O ROTEIRO",
+    "avant": [
+     "“O que você faz?” “Como foi seu fim de semana?”",
+     "Elas já responderam isso mil vezes. O cérebro está no piloto automático."
+    ],
+    "apres": [
+     "{Pergunta no automático ganha resposta no automático.}"
+    ]
+   },
+   "es-419": {
+    "titre": "{OLVIDA} EL GUION",
+    "avant": [
+     "“¿A qué te dedicas?” “¿Qué tal tu fin de semana?”",
+     "Ya contestaron eso mil veces. Su cerebro está en piloto automático."
+    ],
+    "apres": [
+     "{Preguntas en piloto automático, respuestas en piloto automático.}"
+    ]
+   },
+   "pl": {
+    "titre": "{WYRZUĆ} SCENARIUSZ",
+    "avant": [
+     "„Czym się zajmujesz?” „Jak minął weekend?”",
+     "Odpowiadali na to tysiąc razy. Ich mózg działa na autopilocie."
+    ],
+    "apres": [
+     "{Pytania na autopilocie dostają odpowiedzi na autopilocie.}"
+    ]
+   },
+   "cs": {
+    "titre": "{ZAHOĎ} SCÉNÁŘ",
+    "avant": [
+     "„Co děláš?“ „Jaký byl víkend?“",
+     "Na tohle odpovídali už tisíckrát. Jejich mozek jede na autopilota."
+    ],
+    "apres": [
+     "{Otázky na autopilota dostanou odpovědi na autopilota.}"
+    ]
+   }
+  },
+  {
+   "type": "etape",
+   "en": {
+    "titre": "ASK FOR {THE STORY}",
+    "avant": [
+     "Swap “what do you do?” for “what's the best part of what you do?”",
+     "Swap “how was your weekend?” for “what was the highlight?”",
+     "Now they have to think. And people who are thinking are actually there."
+    ],
+    "apres": [
+     "{A story question beats a fact question every time.}"
+    ]
+   },
+   "image": "images/compte/silhouette-portail.jpg",
+   "de": {
+    "titre": "FRAG NACH {DER GESCHICHTE}",
+    "avant": [
+     "Statt „was machst du so?“ frag „was ist das Beste an dem, was du machst?“",
+     "Statt „wie war dein Wochenende?“ frag „was war das Highlight?“",
+     "Jetzt müssen sie nachdenken. Und wer nachdenkt, ist wirklich da."
+    ],
+    "apres": [
+     "{Eine Geschichten-Frage schlägt eine Fakten-Frage, jedes Mal.}"
+    ]
+   },
+   "it": {
+    "titre": "CHIEDI {LA STORIA}",
+    "avant": [
+     "Invece di “che lavoro fai?” chiedi “qual è la parte più bella di quello che fai?”",
+     "Invece di “com'è andato il weekend?” chiedi “qual è stato il momento migliore?”",
+     "Ora devono pensare. E chi pensa è davvero presente."
+    ],
+    "apres": [
+     "{Una domanda che chiede una storia batte sempre una che chiede un dato.}"
+    ]
+   },
+   "fr": {
+    "titre": "DEMANDE {L'HISTOIRE}",
+    "avant": [
+     "Remplace « tu fais quoi ? » par « c'est quoi le meilleur dans ce que tu fais ? »",
+     "Remplace « ton week-end ? » par « c'était quoi le meilleur moment ? »",
+     "Là, ils doivent réfléchir. Et quelqu'un qui réfléchit est vraiment là."
+    ],
+    "apres": [
+     "{Une question qui demande une histoire bat toujours une question qui demande un fait.}"
+    ]
+   },
+   "pt-BR": {
+    "titre": "PEÇA {A HISTÓRIA}",
+    "avant": [
+     "Troque “o que você faz?” por “qual a melhor parte do que você faz?”",
+     "Troque “como foi o fim de semana?” por “qual foi o ponto alto?”",
+     "Agora elas precisam pensar. E quem está pensando está presente de verdade."
+    ],
+    "apres": [
+     "{Pergunta que pede história ganha de pergunta que pede fato, sempre.}"
+    ]
+   },
+   "es-419": {
+    "titre": "PIDE {LA HISTORIA}",
+    "avant": [
+     "Cambia “¿a qué te dedicas?” por “¿qué es lo mejor de lo que haces?”",
+     "Cambia “¿qué tal tu fin de semana?” por “¿qué fue lo mejor?”",
+     "Ahora tienen que pensar. Y alguien que piensa está presente de verdad."
+    ],
+    "apres": [
+     "{Una pregunta que pide una historia le gana a una que pide un dato, siempre.}"
+    ]
+   },
+   "pl": {
+    "titre": "PYTAJ O {HISTORIĘ}",
+    "avant": [
+     "Zamiast „czym się zajmujesz?” zapytaj „co jest najlepsze w tym, co robisz?”",
+     "Zamiast „jak minął weekend?” zapytaj „co było najlepszym momentem?”",
+     "Teraz muszą pomyśleć. A ktoś, kto myśli, jest naprawdę obecny."
+    ],
+    "apres": [
+     "{Pytanie o historię zawsze wygrywa z pytaniem o fakt.}"
+    ]
+   },
+   "cs": {
+    "titre": "PTEJ SE NA {PŘÍBĚH}",
+    "avant": [
+     "Místo „co děláš?“ se zeptej „co je na tom, co děláš, nejlepší?“",
+     "Místo „jaký byl víkend?“ se zeptej „co byl jeho vrchol?“",
+     "Teď musí přemýšlet. A kdo přemýšlí, je doopravdy přítomný."
+    ],
+    "apres": [
+     "{Otázka na příběh vždycky porazí otázku na fakt.}"
+    ]
+   }
+  },
+  {
+   "type": "sophia",
+   "en": {
+    "titre": "{HAVE ONE THING} READY",
+    "avant": [
+     "Sometimes they throw the question back.",
+     "Have one answer better than “not much.” A weird fact, a small discovery, something you learned this week."
+    ],
+    "apres": [
+     "I learn one short lesson a day on {Sophia,} so I always have one ready.",
+     "{“Not much” ends conversations. “I just found out...” starts them.}"
+    ]
+   },
+   "de": {
+    "titre": "{HAB EINE SACHE} PARAT",
+    "avant": [
+     "Manchmal geben sie die Frage zurück.",
+     "Hab eine bessere Antwort als „nicht viel“. Einen schrägen Fakt, eine kleine Entdeckung, etwas, das du diese Woche gelernt hast."
+    ],
+    "apres": [
+     "Ich lerne jeden Tag eine kurze Lektion auf {Sophia,} also habe ich immer eine parat.",
+     "{„Nicht viel“ beendet Gespräche. „Ich hab gerade erfahren...“ startet sie.}"
+    ]
+   },
+   "it": {
+    "titre": "{ABBI UNA COSA} PRONTA",
+    "avant": [
+     "A volte ti rigirano la domanda.",
+     "Abbi una risposta migliore di “niente di che”. Un fatto strano, una piccola scoperta, qualcosa che hai imparato questa settimana."
+    ],
+    "apres": [
+     "Imparo una breve lezione al giorno su {Sophia,} così ne ho sempre una pronta.",
+     "{“Niente di che” chiude le conversazioni. “Ho appena scoperto...” le apre.}"
+    ]
+   },
+   "fr": {
+    "titre": "{AIE UN TRUC} SOUS LA MAIN",
+    "avant": [
+     "Parfois, ils te retournent la question.",
+     "Aie une meilleure réponse que « pas grand-chose ». Un fait bizarre, une petite découverte, un truc appris cette semaine."
+    ],
+    "apres": [
+     "J'apprends une courte leçon par jour sur {Sophia,} comme ça j'en ai toujours une sous la main.",
+     "{« Pas grand-chose » tue la conversation. « Je viens d'apprendre que... » la lance.}"
+    ]
+   },
+   "pt-BR": {
+    "titre": "{TENHA UMA COISA} PRONTA",
+    "avant": [
+     "Às vezes elas devolvem a pergunta.",
+     "Tenha uma resposta melhor que “nada demais”. Um fato estranho, uma pequena descoberta, algo que você aprendeu essa semana."
+    ],
+    "apres": [
+     "Eu aprendo uma lição curta por dia no {Sophia,} então sempre tenho uma pronta.",
+     "{“Nada demais” encerra conversas. “Acabei de descobrir...” começa.}"
+    ]
+   },
+   "es-419": {
+    "titre": "{TEN UNA COSA} LISTA",
+    "avant": [
+     "A veces te regresan la pregunta.",
+     "Ten una respuesta mejor que “nada”. Un dato raro, un pequeño descubrimiento, algo que aprendiste esta semana."
+    ],
+    "apres": [
+     "Aprendo una lección corta al día en {Sophia,} así que siempre tengo una lista.",
+     "{“Nada” termina las pláticas. “Acabo de descubrir...” las empieza.}"
+    ]
+   },
+   "pl": {
+    "titre": "{MIEJ JEDNĄ RZECZ} W ZANADRZU",
+    "avant": [
+     "Czasem odbijają pytanie.",
+     "Miej lepszą odpowiedź niż „nic specjalnego”. Dziwny fakt, małe odkrycie, coś, czego nauczyłeś się w tym tygodniu."
+    ],
+    "apres": [
+     "Codziennie przerabiam jedną krótką lekcję w {Sophia,} więc zawsze mam coś w zanadrzu.",
+     "{„Nic specjalnego” kończy rozmowy. „Właśnie się dowiedziałem...” je zaczyna.}"
+    ]
+   },
+   "cs": {
+    "titre": "{MĚJ JEDNU VĚC} PŘIPRAVENOU",
+    "avant": [
+     "Někdy ti otázku vrátí.",
+     "Měj lepší odpověď než „nic moc“. Zvláštní fakt, malý objev, něco, co ses tento týden naučil."
+    ],
+    "apres": [
+     "Každý den si projdu jednu krátkou lekci na {Sophia,} takže vždycky nějakou mám po ruce.",
+     "{„Nic moc“ rozhovory ukončuje. „Zrovna jsem zjistil...“ je začíná.}"
+    ]
+   }
+  },
+  {
+   "type": "etape",
+   "en": {
+    "titre": "{NOTICE} THE ROOM",
+    "avant": [
+     "The music. The weird painting on the wall. The line that's moving way too slowly.",
+     "Shared surroundings are the easiest topics nobody uses."
+    ],
+    "apres": [
+     "{Start with what you're both looking at.}"
+    ]
+   },
+   "image": "images/compte/puma.jpg",
+   "de": {
+    "titre": "{ACHTE} AUF DEN RAUM",
+    "avant": [
+     "Die Musik. Das seltsame Bild an der Wand. Die Schlange, die sich viel zu langsam bewegt.",
+     "Die Umgebung, die ihr teilt, ist das einfachste Thema, das keiner nutzt."
+    ],
+    "apres": [
+     "{Fang mit dem an, was ihr beide gerade seht.}"
+    ]
+   },
+   "it": {
+    "titre": "{NOTA} L'AMBIENTE",
+    "avant": [
+     "La musica. Il quadro strano sul muro. La fila che va troppo lenta.",
+     "Quello che avete intorno è l'argomento più facile che nessuno usa."
+    ],
+    "apres": [
+     "{Parti da quello che state guardando entrambi.}"
+    ]
+   },
+   "fr": {
+    "titre": "{REGARDE} AUTOUR DE TOI",
+    "avant": [
+     "La musique. Le tableau bizarre au mur. La file qui avance beaucoup trop lentement.",
+     "Ce que vous avez sous les yeux, c'est le sujet le plus facile que personne n'utilise."
+    ],
+    "apres": [
+     "{Commence par ce que vous regardez tous les deux.}"
+    ]
+   },
+   "pt-BR": {
+    "titre": "{REPARE} NO AMBIENTE",
+    "avant": [
+     "A música. O quadro estranho na parede. A fila que anda devagar demais.",
+     "O que está em volta de vocês é o assunto mais fácil que ninguém usa."
+    ],
+    "apres": [
+     "{Comece pelo que vocês dois estão vendo.}"
+    ]
+   },
+   "es-419": {
+    "titre": "{FÍJATE} EN EL LUGAR",
+    "avant": [
+     "La música. El cuadro raro en la pared. La fila que avanza demasiado lento.",
+     "Lo que tienen alrededor es el tema más fácil que nadie usa."
+    ],
+    "apres": [
+     "{Empieza por lo que los dos están viendo.}"
+    ]
+   },
+   "pl": {
+    "titre": "{ZAUWAŻ} OTOCZENIE",
+    "avant": [
+     "Muzyka. Dziwny obraz na ścianie. Kolejka, która posuwa się zdecydowanie za wolno.",
+     "Wspólne otoczenie to najłatwiejszy temat, z którego nikt nie korzysta."
+    ],
+    "apres": [
+     "{Zacznij od tego, na co oboje patrzycie.}"
+    ]
+   },
+   "cs": {
+    "titre": "{VŠÍMEJ SI} PROSTORU",
+    "avant": [
+     "Hudba. Divný obraz na zdi. Fronta, která se hýbe až moc pomalu.",
+     "Společné okolí je nejjednodušší téma, které nikdo nepoužívá."
+    ],
+    "apres": [
+     "{Začni tím, na co se oba díváte.}"
+    ]
+   }
+  },
+  {
+   "type": "etape",
+   "en": {
+    "titre": "SAVE THIS {FOR LATER}",
+    "avant": [
+     "Skip the script.",
+     "Ask for the story.",
+     "Have one thing ready.",
+     "Start with what you can both see."
+    ],
+    "apres": [
+     "{Small talk only feels small when nobody's really there.}"
+    ]
+   },
+   "image": "images/compte/ange-statue.jpg",
+   "de": {
+    "titre": "SPEICHER DAS {FÜR SPÄTER}",
+    "avant": [
+     "Vergiss das Skript.",
+     "Frag nach der Geschichte.",
+     "Hab eine Sache parat.",
+     "Fang mit dem an, was ihr beide seht."
+    ],
+    "apres": [
+     "{Smalltalk fühlt sich nur klein an, wenn keiner wirklich da ist.}"
+    ]
+   },
+   "it": {
+    "titre": "SALVALO {PER DOPO}",
+    "avant": [
+     "Butta il copione.",
+     "Chiedi la storia.",
+     "Abbi una cosa pronta.",
+     "Parti da quello che vedete entrambi."
+    ],
+    "apres": [
+     "{Le chiacchiere sembrano piccole solo quando nessuno è davvero presente.}"
+    ]
+   },
+   "fr": {
+    "titre": "GARDE ÇA {POUR PLUS TARD}",
+    "avant": [
+     "Oublie le script.",
+     "Demande l'histoire.",
+     "Aie un truc sous la main.",
+     "Commence par ce que vous voyez tous les deux."
+    ],
+    "apres": [
+     "{Le small talk ne paraît petit que quand personne n'est vraiment là.}"
+    ]
+   },
+   "pt-BR": {
+    "titre": "SALVA ISSO {PRA DEPOIS}",
+    "avant": [
+     "Esqueça o roteiro.",
+     "Peça a história.",
+     "Tenha uma coisa pronta.",
+     "Comece pelo que vocês dois veem."
+    ],
+    "apres": [
+     "{Conversa fiada só parece pequena quando ninguém está presente de verdade.}"
+    ]
+   },
+   "es-419": {
+    "titre": "GUARDA ESTO {PARA DESPUÉS}",
+    "avant": [
+     "Olvida el guion.",
+     "Pide la historia.",
+     "Ten una cosa lista.",
+     "Empieza por lo que los dos ven."
+    ],
+    "apres": [
+     "{La plática casual solo se siente pequeña cuando nadie está presente de verdad.}"
+    ]
+   },
+   "pl": {
+    "titre": "ZAPISZ TO {NA PÓŹNIEJ}",
+    "avant": [
+     "Wyrzuć scenariusz.",
+     "Pytaj o historię.",
+     "Miej jedną rzecz w zanadrzu.",
+     "Zacznij od tego, co oboje widzicie."
+    ],
+    "apres": [
+     "{Small talk wydaje się mały tylko wtedy, gdy nikt naprawdę nie jest obecny.}"
+    ]
+   },
+   "cs": {
+    "titre": "ULOŽ SI TO {NA POTOM}",
+    "avant": [
+     "Zahoď scénář.",
+     "Ptej se na příběh.",
+     "Měj jednu věc připravenou.",
+     "Začni tím, co oba vidíte."
+    ],
+    "apres": [
+     "{Small talk působí malý jen tehdy, když tam nikdo doopravdy není.}"
+    ]
+   }
+  }
+ ]
+}

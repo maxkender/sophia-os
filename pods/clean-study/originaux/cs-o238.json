@@ -1,0 +1,54 @@
+{
+  "source_id": "cs-o238",
+  "type_bleo": "full_test",
+  "titre": "how i study for a subject i honestly hate #studytok #studymotivation #school",
+  "musique_titre": "Vibin",
+  "musique_url": "https://www.tiktok.com/music/Vibin-7668271352941742081",
+  "inspirations": [],
+  "notes": "Full test (BLEO, jauge du 29/11 : 5 full tests sur 13, plus 1 car la boîte n'a que 7 lignes utilisables). Accroche jamais faite chez nous ; trois accroches écrites, celle-ci retenue pour son moment précis et sa promesse modeste et vraie. Rivalité avec soi-même. Gestes vrais : commencer par elle, 20 minutes seulement, un objectif minuscule, un lien avec ce qu'on aime, l'histoire de la matière (slide Sophia, 5), une récompense simple. Le label sert Sophia (20/11) : texte de base sans appli, une seule slide avec texte_sophia (« a micro-learning app like the Sophia app », culture générale, jamais de révision), sur un item de pause ou d'habitude, sur une photo sans personne. Images de toute la banque, son alterné.",
+  "slides": [
+    {
+      "position": 1,
+      "media_id": "13194310",
+      "texte_overlay": "how i study for a subject\ni honestly hate",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/1.jpg"
+    },
+    {
+      "position": 2,
+      "media_id": "8c93a31e",
+      "texte_overlay": "i do it first.\nbefore my energy runs out.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/2.jpg"
+    },
+    {
+      "position": 3,
+      "media_id": "01fa62b1",
+      "texte_overlay": "20 minutes. that's the deal.\nusually i keep going.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/3.jpg"
+    },
+    {
+      "position": 4,
+      "media_id": "85e47550",
+      "texte_overlay": "one tiny goal per session.\n\"understand this one exercise.\"",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/4.jpg"
+    },
+    {
+      "position": 5,
+      "media_id": "62e5f47c",
+      "texte_overlay": "i look up the story behind it.\nwho invented it, and why it mattered.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/5.jpg",
+      "texte_sophia": "i look up the story behind it\non a micro-learning app like the Sophia app.\nwho invented it, and why it mattered."
+    },
+    {
+      "position": 6,
+      "media_id": "3746f6ad",
+      "texte_overlay": "i link it to something i like.\nphysics in music, maths in football.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/6.jpg"
+    },
+    {
+      "position": 7,
+      "media_id": "69a50bee",
+      "texte_overlay": "then a small reward.\na walk, a snack, my favourite song.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/7.jpg"
+    }
+  ]
+}

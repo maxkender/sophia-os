@@ -1,0 +1,54 @@
+{
+  "source_id": "cs-o239",
+  "type_bleo": "full_test",
+  "titre": "how i keep studying in winter when it's dark at 5pm #studytok #studytips #winter",
+  "musique_titre": "white mustang instrumental lana del rey",
+  "musique_url": "https://www.tiktok.com/music/white-mustang-instrumental-lana-del-rey-7459581558995929889",
+  "inspirations": [],
+  "notes": "Full test (BLEO, jauge du 29/11 : 5 full tests sur 13, plus 1 car la boîte n'a que 7 lignes utilisables). Accroche jamais faite chez nous ; trois accroches écrites, celle-ci retenue pour son moment précis et sa promesse modeste et vraie. Santé générale seulement. Gestes vrais : de la lumière dès la rentrée, sortir à la lumière du jour, une lampe chaude, une boisson chaude, une pause de curiosité (slide Sophia, 5), finir tôt pour garder la soirée. Le label sert Sophia (20/11) : texte de base sans appli, une seule slide avec texte_sophia (« a micro-learning app like the Sophia app », culture générale, jamais de révision), sur un item de pause ou d'habitude, sur une photo sans personne. Images de toute la banque, son alterné.",
+  "slides": [
+    {
+      "position": 1,
+      "media_id": "2cc71320",
+      "texte_overlay": "how i keep studying in winter\nwhen it's dark at 5pm",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/1.jpg"
+    },
+    {
+      "position": 2,
+      "media_id": "cc5d1150",
+      "texte_overlay": "lights on as soon as i get home.\nno studying in the half-dark.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/2.jpg"
+    },
+    {
+      "position": 3,
+      "media_id": "ce3e7331",
+      "texte_overlay": "a short walk in daylight at lunch.\nmy mood thanks me.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/3.jpg"
+    },
+    {
+      "position": 4,
+      "media_id": "ea0f8289",
+      "texte_overlay": "a warm desk lamp.\nmy desk becomes the cosiest spot in the house.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/4.jpg"
+    },
+    {
+      "position": 5,
+      "media_id": "12abadb2",
+      "texte_overlay": "between two subjects, a cosy break.\na hot drink and one short lesson about something new.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/5.jpg",
+      "texte_sophia": "between two subjects, a cosy break.\na hot drink and one short lesson\non a micro-learning app like the Sophia app."
+    },
+    {
+      "position": 6,
+      "media_id": "daf0eba3",
+      "texte_overlay": "i start right after a snack.\nnot after \"one episode\".",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/6.jpg"
+    },
+    {
+      "position": 7,
+      "media_id": "d0453033",
+      "texte_overlay": "done by 8pm.\nthe evening stays mine.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/7.jpg"
+    }
+  ]
+}

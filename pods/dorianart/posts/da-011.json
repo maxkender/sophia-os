@@ -1,0 +1,677 @@
+{
+ "id": "da-011",
+ "source": {
+  "url": "https://www.tiktok.com/@dorian.frog/photo/7696990065343532309",
+  "vues": 1100000,
+  "publie_le": "2026-10-15",
+  "accroche": "Iceberg of ADHD hobbies"
+ },
+ "titre": {
+  "en": "Iceberg of ADHD hobbies (part 2)",
+  "es-419": "Iceberg de hobbies TDAH (parte 2)",
+  "tr": "DEHB hobileri buzdağı (2. bölüm)",
+  "hu": "ADHD-s hobbik jéghegye (2. rész)",
+  "ro": "Icebergul hobby-urilor ADHD (partea a 2-a)",
+  "cs": "Ledovec ADHD koníčků (2. část)",
+  "sr": "Santa leda ADHD hobija (2. deo)",
+  "el": "Το παγόβουνο των χόμπι ΔΕΠΥ (μέρος 2)"
+ },
+ "legendes": {
+  "en": "#lockedin #adhdtiktok #hobbies #selfimprovement #iceberg",
+  "es-419": "#tdah #hobbies #iceberg #superacionpersonal #lockedin",
+  "tr": "#dehb #hobiler #buzdağı #kişiselgelişim #lockedin",
+  "hu": "#adhd #hobbik #jéghegy #önfejlesztés #lockedin",
+  "ro": "#adhd #hobby #iceberg #dezvoltarepersonala #lockedin",
+  "cs": "#adhd #konicky #ledovec #seberozvoj #lockedin",
+  "sr": "#adhd #hobi #santaleda #samorazvoj #lockedin",
+  "el": "#δεπυ #χόμπι #παγόβουνο #αυτοβελτίωση #lockedin"
+ },
+ "musique": {
+  "titre": "original sound",
+  "url": "https://www.tiktok.com/music/original-sound-7603872322981874462"
+ },
+ "oeuvres": {
+  "images/objets/jarre.png": {
+   "musee": "The Met",
+   "id": "449559",
+   "titre": "Jar",
+   "artiste": "",
+   "date": "8th–10th century",
+   "url": "https://www.metmuseum.org/art/collection/search/449559"
+  },
+  "images/objets/ours-leonard.png": {
+   "musee": "The Met",
+   "id": "459184",
+   "titre": "A Bear Walking",
+   "artiste": "Leonardo da Vinci",
+   "date": "ca. 1482–85",
+   "url": "https://www.metmuseum.org/art/collection/search/459184"
+  },
+  "images/objets/carte-a-jouer.png": {
+   "musee": "The Met",
+   "id": "475534",
+   "titre": "5 of Horns, from The Cloisters Playing Cards",
+   "artiste": "",
+   "date": "ca. 1475–80",
+   "url": "https://www.metmuseum.org/art/collection/search/475534"
+  },
+  "images/objets/harmonica.png": {
+   "musee": "The Met",
+   "id": "501241",
+   "titre": "Harmonica",
+   "artiste": "Ch. Weiss",
+   "date": "ca. 1895",
+   "url": "https://www.metmuseum.org/art/collection/search/501241"
+  },
+  "images/objets/cerf-volant.png": {
+   "musee": "The Met",
+   "id": "54541",
+   "titre": "Kite Flying",
+   "artiste": "Suzuki Harunobu",
+   "date": "ca. 1766",
+   "url": "https://www.metmuseum.org/art/collection/search/54541"
+  },
+  "images/objets/chambre-noire.png": {
+   "musee": "The Met",
+   "id": "631211",
+   "titre": "[Camera Obscura]",
+   "artiste": "Unknown",
+   "date": "19th century",
+   "url": "https://www.metmuseum.org/art/collection/search/631211"
+  },
+  "images/objets/abecedaire.png": {
+   "musee": "The Met",
+   "id": "14085",
+   "titre": "Sampler",
+   "artiste": "Ruth Rogers",
+   "date": "1739",
+   "url": "https://www.metmuseum.org/art/collection/search/14085"
+  },
+  "images/objets/piece-monnaie.png": {
+   "musee": "The Met",
+   "id": "444866",
+   "titre": "Coin",
+   "artiste": "",
+   "date": "dated 1028 AH/1619 CE",
+   "url": "https://www.metmuseum.org/art/collection/search/444866"
+  },
+  "images/objets/globe-terrestre.png": {
+   "musee": "The Met",
+   "id": "8487",
+   "titre": "Terrestrial Globe",
+   "artiste": "James Wilson",
+   "date": "1828",
+   "url": "https://www.metmuseum.org/art/collection/search/8487"
+  },
+  "images/objets/epee.png": {
+   "musee": "The Met",
+   "id": "27458",
+   "titre": "Sword",
+   "artiste": "",
+   "date": "ca. 1450",
+   "url": "https://www.metmuseum.org/art/collection/search/27458"
+  },
+  "images/objets/encyclopedie.png": {
+   "musee": "The Met",
+   "id": "591843",
+   "titre": "Encyclopédie, ou Dictionnaire raisonné des sciences, des arts et des métiers",
+   "artiste": "Denis Diderot",
+   "date": "1751–65",
+   "url": "https://www.metmuseum.org/art/collection/search/591843"
+  }
+ },
+ "notes": "Full test : « Iceberg of ADHD hobbies (part 2) » (note « *part 2 »). Artura au 3e étage : « one artura painting a day », cta B. Sans IA : objets du Met détourés. En 8 langues.",
+ "slides": [
+  {
+   "type": "iceberg_couverture",
+   "en": {
+    "haut": "Iceberg of",
+    "bas": "ADHD hobbies",
+    "note": "*part 2"
+   },
+   "es-419": {
+    "haut": "Iceberg de",
+    "bas": "hobbies TDAH",
+    "note": "*parte 2"
+   },
+   "tr": {
+    "haut": "Buzdağı:",
+    "bas": "DEHB hobileri",
+    "note": "*2. bölüm"
+   },
+   "hu": {
+    "haut": "Jéghegy:",
+    "bas": "ADHD-s hobbik",
+    "note": "*2. rész"
+   },
+   "ro": {
+    "haut": "Icebergul",
+    "bas": "hobby-urilor ADHD",
+    "note": "*partea a 2-a"
+   },
+   "cs": {
+    "haut": "Ledovec",
+    "bas": "ADHD koníčků",
+    "note": "*2. část"
+   },
+   "sr": {
+    "haut": "Santa leda",
+    "bas": "ADHD hobija",
+    "note": "*2. deo"
+   },
+   "el": {
+    "haut": "Παγόβουνο:",
+    "bas": "χόμπι ΔΕΠΥ",
+    "note": "*μέρος 2"
+   }
+  },
+  {
+   "type": "iceberg",
+   "en": {
+    "etages": [
+     [
+      {
+       "t": "pottery wheel",
+       "image": "images/objets/jarre.png"
+      },
+      {
+       "t": "doodling",
+       "image": "images/objets/ours-leonard.png"
+      },
+      {
+       "t": "card tricks",
+       "image": "images/objets/carte-a-jouer.png"
+      },
+      {
+       "t": "harmonica",
+       "image": "images/objets/harmonica.png"
+      }
+     ],
+     [
+      {
+       "t": "kite flying",
+       "image": "images/objets/cerf-volant.png"
+      },
+      {
+       "t": "photography",
+       "image": "images/objets/chambre-noire.png"
+      },
+      {
+       "t": "embroidery",
+       "image": "images/objets/abecedaire.png"
+      },
+      {
+       "t": "coin collecting",
+       "image": "images/objets/piece-monnaie.png"
+      }
+     ],
+     [
+      {
+       "t": "one artura painting a day",
+       "image": "artura"
+      },
+      {
+       "t": "map trivia",
+       "image": "images/objets/globe-terrestre.png"
+      }
+     ],
+     [
+      {
+       "t": "fencing",
+       "image": "images/objets/epee.png"
+      }
+     ],
+     [
+      {
+       "t": "wikipedia rabbit holes",
+       "image": "images/objets/encyclopedie.png"
+      }
+     ]
+    ],
+    "question": "disagreed?"
+   },
+   "es-419": {
+    "etages": [
+     [
+      {
+       "t": "torno de alfarero",
+       "image": "images/objets/jarre.png"
+      },
+      {
+       "t": "garabatear",
+       "image": "images/objets/ours-leonard.png"
+      },
+      {
+       "t": "trucos de cartas",
+       "image": "images/objets/carte-a-jouer.png"
+      },
+      {
+       "t": "armónica",
+       "image": "images/objets/harmonica.png"
+      }
+     ],
+     [
+      {
+       "t": "volar cometas",
+       "image": "images/objets/cerf-volant.png"
+      },
+      {
+       "t": "fotografía",
+       "image": "images/objets/chambre-noire.png"
+      },
+      {
+       "t": "bordado",
+       "image": "images/objets/abecedaire.png"
+      },
+      {
+       "t": "coleccionar monedas",
+       "image": "images/objets/piece-monnaie.png"
+      }
+     ],
+     [
+      {
+       "t": "un cuadro de artura al día",
+       "image": "artura"
+      },
+      {
+       "t": "trivia de mapas",
+       "image": "images/objets/globe-terrestre.png"
+      }
+     ],
+     [
+      {
+       "t": "esgrima",
+       "image": "images/objets/epee.png"
+      }
+     ],
+     [
+      {
+       "t": "maratones de wikipedia",
+       "image": "images/objets/encyclopedie.png"
+      }
+     ]
+    ],
+    "question": "¿en desacuerdo?"
+   },
+   "tr": {
+    "etages": [
+     [
+      {
+       "t": "çömlek çarkı",
+       "image": "images/objets/jarre.png"
+      },
+      {
+       "t": "karalamak",
+       "image": "images/objets/ours-leonard.png"
+      },
+      {
+       "t": "kart numaraları",
+       "image": "images/objets/carte-a-jouer.png"
+      },
+      {
+       "t": "mızıka",
+       "image": "images/objets/harmonica.png"
+      }
+     ],
+     [
+      {
+       "t": "uçurtma uçurmak",
+       "image": "images/objets/cerf-volant.png"
+      },
+      {
+       "t": "fotoğrafçılık",
+       "image": "images/objets/chambre-noire.png"
+      },
+      {
+       "t": "nakış",
+       "image": "images/objets/abecedaire.png"
+      },
+      {
+       "t": "para koleksiyonu",
+       "image": "images/objets/piece-monnaie.png"
+      }
+     ],
+     [
+      {
+       "t": "günlük tablo (artura)",
+       "image": "artura"
+      },
+      {
+       "t": "harita bilgisi",
+       "image": "images/objets/globe-terrestre.png"
+      }
+     ],
+     [
+      {
+       "t": "eskrim",
+       "image": "images/objets/epee.png"
+      }
+     ],
+     [
+      {
+       "t": "wikipedia dehlizleri",
+       "image": "images/objets/encyclopedie.png"
+      }
+     ]
+    ],
+    "question": "katılmıyor musun?"
+   },
+   "hu": {
+    "etages": [
+     [
+      {
+       "t": "korongozás",
+       "image": "images/objets/jarre.png"
+      },
+      {
+       "t": "firkálás",
+       "image": "images/objets/ours-leonard.png"
+      },
+      {
+       "t": "kártyatrükkök",
+       "image": "images/objets/carte-a-jouer.png"
+      },
+      {
+       "t": "fújós harmonika",
+       "image": "images/objets/harmonica.png"
+      }
+     ],
+     [
+      {
+       "t": "sárkányozás",
+       "image": "images/objets/cerf-volant.png"
+      },
+      {
+       "t": "fotózás",
+       "image": "images/objets/chambre-noire.png"
+      },
+      {
+       "t": "hímzés",
+       "image": "images/objets/abecedaire.png"
+      },
+      {
+       "t": "érmegyűjtés",
+       "image": "images/objets/piece-monnaie.png"
+      }
+     ],
+     [
+      {
+       "t": "napi festmény (artura)",
+       "image": "artura"
+      },
+      {
+       "t": "térképkvíz",
+       "image": "images/objets/globe-terrestre.png"
+      }
+     ],
+     [
+      {
+       "t": "vívás",
+       "image": "images/objets/epee.png"
+      }
+     ],
+     [
+      {
+       "t": "wikipédia mélyén",
+       "image": "images/objets/encyclopedie.png"
+      }
+     ]
+    ],
+    "question": "nem értesz egyet?"
+   },
+   "ro": {
+    "etages": [
+     [
+      {
+       "t": "roata olarului",
+       "image": "images/objets/jarre.png"
+      },
+      {
+       "t": "mâzgăleli",
+       "image": "images/objets/ours-leonard.png"
+      },
+      {
+       "t": "trucuri cu cărți",
+       "image": "images/objets/carte-a-jouer.png"
+      },
+      {
+       "t": "muzicuță",
+       "image": "images/objets/harmonica.png"
+      }
+     ],
+     [
+      {
+       "t": "zmeie",
+       "image": "images/objets/cerf-volant.png"
+      },
+      {
+       "t": "fotografie",
+       "image": "images/objets/chambre-noire.png"
+      },
+      {
+       "t": "broderie",
+       "image": "images/objets/abecedaire.png"
+      },
+      {
+       "t": "colecționat monede",
+       "image": "images/objets/piece-monnaie.png"
+      }
+     ],
+     [
+      {
+       "t": "un tablou pe zi pe artura",
+       "image": "artura"
+      },
+      {
+       "t": "trivia cu hărți",
+       "image": "images/objets/globe-terrestre.png"
+      }
+     ],
+     [
+      {
+       "t": "scrimă",
+       "image": "images/objets/epee.png"
+      }
+     ],
+     [
+      {
+       "t": "maratoane pe wikipedia",
+       "image": "images/objets/encyclopedie.png"
+      }
+     ]
+    ],
+    "question": "nu ești de acord?"
+   },
+   "cs": {
+    "etages": [
+     [
+      {
+       "t": "hrnčířský kruh",
+       "image": "images/objets/jarre.png"
+      },
+      {
+       "t": "čmárání",
+       "image": "images/objets/ours-leonard.png"
+      },
+      {
+       "t": "karetní triky",
+       "image": "images/objets/carte-a-jouer.png"
+      },
+      {
+       "t": "foukací harmonika",
+       "image": "images/objets/harmonica.png"
+      }
+     ],
+     [
+      {
+       "t": "pouštění draků",
+       "image": "images/objets/cerf-volant.png"
+      },
+      {
+       "t": "fotografie",
+       "image": "images/objets/chambre-noire.png"
+      },
+      {
+       "t": "vyšívání",
+       "image": "images/objets/abecedaire.png"
+      },
+      {
+       "t": "sbírání mincí",
+       "image": "images/objets/piece-monnaie.png"
+      }
+     ],
+     [
+      {
+       "t": "jeden obraz denně (artura)",
+       "image": "artura"
+      },
+      {
+       "t": "kvízy s mapami",
+       "image": "images/objets/globe-terrestre.png"
+      }
+     ],
+     [
+      {
+       "t": "šerm",
+       "image": "images/objets/epee.png"
+      }
+     ],
+     [
+      {
+       "t": "wikipedie do noci",
+       "image": "images/objets/encyclopedie.png"
+      }
+     ]
+    ],
+    "question": "nesouhlasíš?"
+   },
+   "sr": {
+    "etages": [
+     [
+      {
+       "t": "grnčarski točak",
+       "image": "images/objets/jarre.png"
+      },
+      {
+       "t": "škrabanje",
+       "image": "images/objets/ours-leonard.png"
+      },
+      {
+       "t": "trikovi s kartama",
+       "image": "images/objets/carte-a-jouer.png"
+      },
+      {
+       "t": "usna harmonika",
+       "image": "images/objets/harmonica.png"
+      }
+     ],
+     [
+      {
+       "t": "puštanje zmaja",
+       "image": "images/objets/cerf-volant.png"
+      },
+      {
+       "t": "fotografija",
+       "image": "images/objets/chambre-noire.png"
+      },
+      {
+       "t": "vez",
+       "image": "images/objets/abecedaire.png"
+      },
+      {
+       "t": "skupljanje novčića",
+       "image": "images/objets/piece-monnaie.png"
+      }
+     ],
+     [
+      {
+       "t": "slika dnevno (artura)",
+       "image": "artura"
+      },
+      {
+       "t": "kvizovi sa mapama",
+       "image": "images/objets/globe-terrestre.png"
+      }
+     ],
+     [
+      {
+       "t": "mačevanje",
+       "image": "images/objets/epee.png"
+      }
+     ],
+     [
+      {
+       "t": "wikipedia do zore",
+       "image": "images/objets/encyclopedie.png"
+      }
+     ]
+    ],
+    "question": "ne slažeš se?"
+   },
+   "el": {
+    "etages": [
+     [
+      {
+       "t": "τροχός κεραμικής",
+       "image": "images/objets/jarre.png"
+      },
+      {
+       "t": "μουντζούρες",
+       "image": "images/objets/ours-leonard.png"
+      },
+      {
+       "t": "τρικ με κάρτες",
+       "image": "images/objets/carte-a-jouer.png"
+      },
+      {
+       "t": "φυσαρμόνικα",
+       "image": "images/objets/harmonica.png"
+      }
+     ],
+     [
+      {
+       "t": "χαρταετός",
+       "image": "images/objets/cerf-volant.png"
+      },
+      {
+       "t": "φωτογραφία",
+       "image": "images/objets/chambre-noire.png"
+      },
+      {
+       "t": "κέντημα",
+       "image": "images/objets/abecedaire.png"
+      },
+      {
+       "t": "νομίσματα",
+       "image": "images/objets/piece-monnaie.png"
+      }
+     ],
+     [
+      {
+       "t": "πίνακας τη μέρα (artura)",
+       "image": "artura"
+      },
+      {
+       "t": "κουίζ χαρτών",
+       "image": "images/objets/globe-terrestre.png"
+      }
+     ],
+     [
+      {
+       "t": "ξιφασκία",
+       "image": "images/objets/epee.png"
+      }
+     ],
+     [
+      {
+       "t": "ατελείωτη wikipedia",
+       "image": "images/objets/encyclopedie.png"
+      }
+     ]
+    ],
+    "question": "διαφωνείς;"
+   }
+  }
+ ],
+ "type_bleo": "full_test"
+}

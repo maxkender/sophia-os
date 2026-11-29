@@ -1,0 +1,62 @@
+{
+  "source_id": "sg-o545",
+  "type_bleo": "full_test",
+  "titre": "the women who discovered how the universe works #astronomy #womeninscience #space #smartgirl #history",
+  "musique_titre": "original sound",
+  "musique_url": "https://www.tiktok.com/music/original-sound-7562980421013736214",
+  "inspirations": [
+    "905ac33d-906a-4223-9d93-29df2e258b6f"
+  ],
+  "notes": "cta B. Full test 1/10 (la jauge en demande 10 sur 35) : accroche jamais faite chez nous (« universe » absent des accroches du label et de nos originaux). Accroches écrites : « the women who discovered how the universe works » (retenue : grand + inspirant), « female astronomers » (écartée : sèche), « women in space » (écartée : autre sujet). Faits vérifiés : Caroline Herschel (comètes, première femme payée comme astronome), Maria Mitchell (comète de 1847), Henrietta Leavitt (relation période-luminosité des céphéides, mesure des distances), Cecilia Payne-Gaposchkin (les étoiles faites surtout d'hydrogène, 1925), Jocelyn Bell Burnell (pulsars, 1967), Vera Rubin (indices de matière noire). Sophia au milieu (cta B). CTA : cta A = dernier item, à la première personne ; cta B = au milieu du deck, sur un fait ou une histoire ; cta C = l'appli comme rituel à la place du scroll (« an app like Sophia »). Le texte de base ne cite jamais Sophia ; la version Sophia est dans texte_sophia.",
+  "slides": [
+    {
+      "position": 1,
+      "media_id": "6855f7cc",
+      "texte_overlay": "the women who discovered how\nthe universe works",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7671621634410777877/1.jpg"
+    },
+    {
+      "position": 2,
+      "media_id": "ecbf55d3",
+      "texte_overlay": "caroline herschel\n\nthe first woman paid\nto be an astronomer.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7671621634410777877/2.jpg"
+    },
+    {
+      "position": 3,
+      "media_id": "7b2efd63",
+      "texte_overlay": "maria mitchell\n\nshe found a comet in 1847.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7671621634410777877/3.jpg"
+    },
+    {
+      "position": 4,
+      "media_id": "6d77b18a",
+      "texte_overlay": "henrietta leavitt\n\nshe found a way to measure\nhow far stars are.",
+      "texte_sophia": "henrietta leavitt found a way to measure how\nfar stars are. i read it on an app like Sophia.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7671621634410777877/4.jpg"
+    },
+    {
+      "position": 5,
+      "media_id": "3a426e39",
+      "texte_overlay": "cecilia payne-gaposchkin\n\nstars are made mostly\nof hydrogen. 1925.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7671621634410777877/5.jpg"
+    },
+    {
+      "position": 6,
+      "media_id": "03972f9c",
+      "texte_overlay": "jocelyn bell burnell\n\nshe discovered pulsars in 1967.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7671621634410777877/6.jpg"
+    },
+    {
+      "position": 7,
+      "media_id": "e3c460fd",
+      "texte_overlay": "vera rubin\n\nher work pointed to dark matter.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7671621634410777877/7.jpg"
+    },
+    {
+      "position": 8,
+      "media_id": "b49bace1",
+      "texte_overlay": "which one did you know?",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7671621634410777877/8.jpg"
+    }
+  ]
+}

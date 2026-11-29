@@ -1,0 +1,432 @@
+{
+ "id": "sm-036",
+ "type_bleo": "full_test",
+ "musique": {
+  "titre": "pipo pipo",
+  "url": "https://www.tiktok.com/music/pipo-pipo-7181874531974531886"
+ },
+ "notes": "Full test du 29/11 (pods/ROUTINE.md §5.4) : accroche jamais faite chez nous, au format de ses listes d'applis (cartes en timbre, son ciel, stickers, bulle) : « apps for a stress-free december ». Sophia en 3e carte (cta C), ni première ni dernière. Autres applis douces, lues sur leur fiche App Store : Structured (agenda visuel), Tide (sons de nature, minuteur), Finch (soin de soi). Toutes sur l'App Store des 10 pays et sur Android (lookup iTunes du 20 au 22/11). Musique : la sienne de « apps that will make you smarter instead of doomscrolling » (75 k).",
+ "titre": {
+  "en": "apps for a stress-free december",
+  "fr": "les applis pour un mois de décembre sans stress",
+  "es": "apps para un diciembre sin estrés",
+  "es-419": "apps para un diciembre sin estrés",
+  "it": "app per un dicembre senza stress",
+  "tr": "stressiz bir aralık için uygulamalar",
+  "pt-BR": "apps pra um dezembro sem estresse",
+  "de": "apps für einen stressfreien dezember",
+  "sl": "aplikacije za december brez stresa",
+  "hu": "nyugodt december ezekkel az appokkal"
+ },
+ "legendes": {
+  "en": "finals, holidays and still calm ❄️🍵 #studytok #studytips #academicweapon #studentlife #college",
+  "fr": "partiels, fêtes et toujours zen ❄️🍵 #studytok #etudiante #conseilsetudes #fac #academicweapon",
+  "es": "exámenes, fiestas y todavía en calma ❄️🍵 #studytok #estudiar #universidad #consejosdeestudio #academicweapon",
+  "es-419": "exámenes, fiestas y todavía en calma ❄️🍵 #studytok #estudiar #universidad #tipsdeestudio #academicweapon",
+  "it": "esami, feste e sempre zen ❄️🍵 #studytok #studiare #università #consiglistudio #academicweapon",
+  "tr": "finaller, tatil ve hâlâ sakin ❄️🍵 #studytok #derscalis #üniversite #öğrenci #academicweapon",
+  "pt-BR": "provas, festas e ainda calma ❄️🍵 #studytok #estudos #faculdade #dicasdeestudo #academicweapon",
+  "de": "prüfungen, feiertage und trotzdem ruhig ❄️🍵 #studytok #lernen #studium #lerntipps #academicweapon",
+  "sl": "izpiti, prazniki in še vedno mirno ❄️🍵 #studytok #učenje #študij #faks #academicweapon",
+  "hu": "vizsgák, ünnepek, és mégis nyugalom ❄️🍵 #studytok #tanulás #egyetem #tanulásitippek #academicweapon"
+ },
+ "slides": [
+  {
+   "type": "couverture",
+   "fond": "images/fonds/ciel.jpg",
+   "titre_largeur": 470,
+   "elements": [
+    {
+     "type": "sticker",
+     "image": "images/stickers/bougie.png",
+     "x": 50,
+     "y": 160,
+     "l": 200,
+     "rotation": -8
+    },
+    {
+     "type": "sticker",
+     "image": "images/stickers/tasse.png",
+     "x": 810,
+     "y": 140,
+     "l": 210,
+     "rotation": 8
+    },
+    {
+     "type": "sticker",
+     "image": "images/stickers/chat.png",
+     "x": 40,
+     "y": 730,
+     "l": 240,
+     "rotation": -5
+    },
+    {
+     "type": "sticker",
+     "image": "images/stickers/grenouille-casque.png",
+     "x": 810,
+     "y": 740,
+     "l": 220,
+     "rotation": 6
+    }
+   ],
+   "en": {
+    "titre": "apps for a\nstress-free\ndecember",
+    "sous": "finals season\nsurvival"
+   },
+   "fr": {
+    "titre": "les applis pour\nun décembre\nsans stress",
+    "sous": "survivre aux\npartiels"
+   },
+   "es": {
+    "titre": "apps para un\ndiciembre\nsin estrés",
+    "sous": "sobrevivir a\nlos exámenes"
+   },
+   "es-419": {
+    "titre": "apps para un\ndiciembre\nsin estrés",
+    "sous": "sobrevivir a\nlos exámenes"
+   },
+   "it": {
+    "titre": "app per un\ndicembre\nsenza stress",
+    "sous": "sopravvivere\nagli esami"
+   },
+   "tr": {
+    "titre": "stressiz bir\naralık için\nuygulamalar",
+    "sous": "final haftası\nhayatta kalma"
+   },
+   "pt-BR": {
+    "titre": "apps pra um\ndezembro\nsem estresse",
+    "sous": "sobrevivendo\nàs provas"
+   },
+   "de": {
+    "titre": "apps für einen\nstressfreien\ndezember",
+    "sous": "prüfungsphase\nüberleben"
+   },
+   "sl": {
+    "titre": "aplikacije za\ndecember\nbrez stresa",
+    "sous": "preživetje\nizpitov"
+   },
+   "hu": {
+    "titre": "nyugodt\ndecember\nezekkel az\nappokkal",
+    "sous": "vizsgaidőszaki\ntúlélés"
+   }
+  },
+  {
+   "type": "appli",
+   "fond": "images/fonds/ciel.jpg",
+   "icone": "images/applis/structured/icone.jpg",
+   "max_lignes": 6,
+   "elements": [
+    {
+     "type": "sticker",
+     "image": "images/stickers/pince.png",
+     "x": 70,
+     "y": 730,
+     "l": 220,
+     "rotation": -10
+    },
+    {
+     "type": "sticker",
+     "image": "images/stickers/grenouille-2.png",
+     "x": 790,
+     "y": 710,
+     "l": 250,
+     "rotation": 6
+    }
+   ],
+   "en": {
+    "nom": "Structured",
+    "plateformes": "iOS, Android",
+    "texte": "finals, holiday plans and study blocks on one visual timeline. seeing it all laid out keeps the panic away."
+   },
+   "fr": {
+    "nom": "Structured",
+    "plateformes": "iOS, Android",
+    "texte": "partiels, préparatifs des fêtes et révisions sur une seule frise. tout voir d'un coup tient la panique à distance."
+   },
+   "es": {
+    "nom": "Structured",
+    "plateformes": "iOS, Android",
+    "texte": "exámenes, planes de fiestas y bloques de estudio en una línea de tiempo. verlo todo aleja el pánico."
+   },
+   "es-419": {
+    "nom": "Structured",
+    "plateformes": "iOS, Android",
+    "texte": "exámenes, planes de fiestas y bloques de estudio en una línea de tiempo. verlo todo aleja el pánico."
+   },
+   "it": {
+    "nom": "Structured",
+    "plateformes": "iOS, Android",
+    "texte": "esami, preparativi per le feste e blocchi di studio su un'unica linea del tempo. vedere tutto tiene lontano il panico."
+   },
+   "tr": {
+    "nom": "Structured",
+    "plateformes": "iOS, Android",
+    "texte": "finaller, tatil planları ve çalışma blokları tek bir zaman çizelgesinde. hepsini görmek paniği uzak tutuyor."
+   },
+   "pt-BR": {
+    "nom": "Structured",
+    "plateformes": "iOS, Android",
+    "texte": "provas, planos de fim de ano e blocos de estudo numa linha do tempo. ver tudo junto afasta o pânico."
+   },
+   "de": {
+    "nom": "Structured",
+    "plateformes": "iOS, Android",
+    "texte": "prüfungen, feiertagspläne und lernblöcke auf einer zeitleiste. alles auf einen blick hält die panik fern."
+   },
+   "sl": {
+    "nom": "Structured",
+    "plateformes": "iOS, Android",
+    "texte": "izpiti, praznični načrti in učni bloki na eni časovnici. ko vidim vse skupaj, panika ostane stran."
+   },
+   "hu": {
+    "nom": "Structured",
+    "plateformes": "iOS, Android",
+    "texte": "vizsgák, ünnepi tervek és tanulási blokkok egy idővonalon. ha mindent látok, távol marad a pánik."
+   }
+  },
+  {
+   "type": "appli",
+   "fond": "images/fonds/ciel.jpg",
+   "icone": "images/applis/tide/icone.jpg",
+   "max_lignes": 6,
+   "elements": [
+    {
+     "type": "sticker",
+     "image": "images/stickers/nuage-son.png",
+     "x": 40,
+     "y": 730,
+     "l": 300,
+     "rotation": -4
+    },
+    {
+     "type": "sticker",
+     "image": "images/stickers/plante.png",
+     "x": 810,
+     "y": 730,
+     "l": 200,
+     "rotation": 6
+    }
+   ],
+   "en": {
+    "nom": "Tide",
+    "plateformes": "iOS, Android",
+    "texte": "rain or a crackling fire with a study timer. the coziest way to get through december revision."
+   },
+   "fr": {
+    "nom": "Tide",
+    "plateformes": "iOS, Android",
+    "texte": "pluie ou feu de cheminée avec un minuteur d'étude. la façon la plus cosy de réviser en décembre."
+   },
+   "es": {
+    "nom": "Tide",
+    "plateformes": "iOS, Android",
+    "texte": "lluvia o chimenea con un temporizador de estudio. la forma más cozy de estudiar en diciembre."
+   },
+   "es-419": {
+    "nom": "Tide",
+    "plateformes": "iOS, Android",
+    "texte": "lluvia o chimenea con un temporizador de estudio. la forma más cozy de estudiar en diciembre."
+   },
+   "it": {
+    "nom": "Tide",
+    "plateformes": "iOS, Android",
+    "texte": "pioggia o camino con un timer per lo studio. il modo più cozy di studiare a dicembre."
+   },
+   "tr": {
+    "nom": "Tide",
+    "plateformes": "iOS, Android",
+    "texte": "ders zamanlayıcısıyla yağmur ya da şömine sesi. aralıkta ders çalışmanın en cozy yolu."
+   },
+   "pt-BR": {
+    "nom": "Tide",
+    "plateformes": "iOS, Android",
+    "texte": "chuva ou lareira com um timer de estudo. o jeito mais aconchegante de estudar em dezembro."
+   },
+   "de": {
+    "nom": "Tide",
+    "plateformes": "iOS, Android",
+    "texte": "regen oder kaminfeuer mit lerntimer. die gemütlichste art, im dezember zu lernen."
+   },
+   "sl": {
+    "nom": "Tide",
+    "plateformes": "iOS, Android",
+    "texte": "dež ali ogenj v kaminu s časovnikom za učenje. najprijetnejši način za decembrsko učenje."
+   },
+   "hu": {
+    "nom": "Tide",
+    "plateformes": "iOS, Android",
+    "texte": "eső vagy kandalló tanulási időzítővel. a legcozybb módja a decemberi tanulásnak."
+   }
+  },
+  {
+   "type": "appli",
+   "sophia": true,
+   "fond": "images/fonds/ciel.jpg",
+   "max_lignes": 5,
+   "elements": [
+    {
+     "type": "polaroid",
+     "image": "images/photos/bibliotheque.jpg",
+     "x": 35,
+     "y": 695,
+     "l": 400,
+     "h": 315,
+     "rotation": -4
+    },
+    {
+     "type": "sticker",
+     "image": "images/stickers/dango.png",
+     "x": 850,
+     "y": 100,
+     "l": 170,
+     "rotation": 14
+    },
+    {
+     "type": "bulle",
+     "x": 465,
+     "y": 700,
+     "l": 440,
+     "h": 250,
+     "queue": {
+      "x": 415,
+      "y": 850
+     }
+    }
+   ],
+   "en": {
+    "nom": "Sophia",
+    "plateformes": "iOS",
+    "texte": "you learn one new thing a day, like why we dream, with a little quiz after so it sticks!",
+    "bulle": "my calm 10 minutes in a busy month!"
+   },
+   "fr": {
+    "nom": "Sophia",
+    "plateformes": "iOS",
+    "texte": "tu apprends un truc nouveau par jour, comme pourquoi on rêve, avec un petit quiz après pour le retenir !",
+    "bulle": "mes 10 minutes de calme dans un mois chargé !"
+   },
+   "es": {
+    "nom": "Sophia",
+    "plateformes": "iOS",
+    "texte": "aprendes una cosa nueva al día, como por qué soñamos, ¡con un quiz cortito después para que se te quede!",
+    "bulle": "¡mis 10 minutos de calma en un mes lleno!"
+   },
+   "es-419": {
+    "nom": "Sophia",
+    "plateformes": "iOS",
+    "texte": "aprendes una cosa nueva al día, como por qué soñamos, ¡con un quiz cortito después para que se te quede!",
+    "bulle": "¡mis 10 minutos de calma en un mes lleno!"
+   },
+   "it": {
+    "nom": "Sophia",
+    "plateformes": "iOS",
+    "texte": "impari una cosa nuova al giorno, tipo perché sogniamo, con un piccolo quiz dopo così ti resta!",
+    "bulle": "i miei 10 minuti di calma in un mese pieno!"
+   },
+   "tr": {
+    "nom": "Sophia",
+    "plateformes": "iOS",
+    "texte": "her gün yeni bir şey öğrenirsin, mesela neden rüya gördüğümüzü, sonra aklında kalsın diye küçük bir test!",
+    "bulle": "yoğun bir ayda 10 dakikalık huzurum!"
+   },
+   "pt-BR": {
+    "nom": "Sophia",
+    "plateformes": "iOS",
+    "texte": "você aprende uma coisa nova por dia, tipo por que a gente sonha, com um quiz rapidinho depois pra fixar!",
+    "bulle": "meus 10 minutos de calma num mês cheio!"
+   },
+   "de": {
+    "nom": "Sophia",
+    "plateformes": "iOS",
+    "texte": "du lernst jeden tag etwas neues, zum beispiel warum wir träumen, mit einem kleinen quiz danach, damit es hängen bleibt!",
+    "bulle": "meine 10 ruhigen minuten in einem vollen monat!"
+   },
+   "sl": {
+    "nom": "Sophia",
+    "plateformes": "iOS",
+    "texte": "vsak dan se naučiš nekaj novega, na primer zakaj sanjamo, potem pa kratek kviz, da ti ostane v glavi!",
+    "bulle": "mojih 10 mirnih minut v polnem mesecu!"
+   },
+   "hu": {
+    "nom": "Sophia",
+    "plateformes": "iOS",
+    "texte": "minden nap tanulsz valami újat, például hogy miért álmodunk, utána egy kis kvíz, hogy megmaradjon!",
+    "bulle": "10 nyugodt percem egy zsúfolt hónapban!"
+   }
+  },
+  {
+   "type": "appli",
+   "fond": "images/fonds/ciel.jpg",
+   "icone": "images/applis/finch/icone.jpg",
+   "max_lignes": 6,
+   "elements": [
+    {
+     "type": "sticker",
+     "image": "images/stickers/oiseau.png",
+     "x": 70,
+     "y": 740,
+     "l": 210,
+     "rotation": -8
+    },
+    {
+     "type": "sticker",
+     "image": "images/stickers/grenouille-1.png",
+     "x": 790,
+     "y": 710,
+     "l": 250,
+     "rotation": 5
+    }
+   ],
+   "en": {
+    "nom": "Finch",
+    "plateformes": "iOS, Android",
+    "texte": "a little pet that grows when you rest, drink water and take breaks. my reminder to be kind to myself this month."
+   },
+   "fr": {
+    "nom": "Finch",
+    "plateformes": "iOS, Android",
+    "texte": "un petit compagnon qui grandit quand tu te reposes, bois de l'eau et fais des pauses. mon rappel d'être douce avec moi ce mois-ci."
+   },
+   "es": {
+    "nom": "Finch",
+    "plateformes": "iOS, Android",
+    "texte": "una mascota que crece cuando descansas, bebes agua y haces pausas. mi recordatorio para cuidarme este mes."
+   },
+   "es-419": {
+    "nom": "Finch",
+    "plateformes": "iOS, Android",
+    "texte": "una mascota que crece cuando descansas, tomas agua y haces pausas. mi recordatorio para cuidarme este mes."
+   },
+   "it": {
+    "nom": "Finch",
+    "plateformes": "iOS, Android",
+    "texte": "un animaletto che cresce quando riposi, bevi e fai pause. il mio promemoria per essere gentile con me questo mese."
+   },
+   "tr": {
+    "nom": "Finch",
+    "plateformes": "iOS, Android",
+    "texte": "dinlendikçe, su içtikçe ve mola verdikçe büyüyen küçük bir dost. bu ay kendime nazik olma hatırlatıcım."
+   },
+   "pt-BR": {
+    "nom": "Finch",
+    "plateformes": "iOS, Android",
+    "texte": "um bichinho que cresce quando você descansa, bebe água e faz pausas. meu lembrete pra ser gentil comigo esse mês."
+   },
+   "de": {
+    "nom": "Finch",
+    "plateformes": "iOS, Android",
+    "texte": "ein kleines haustier, das wächst, wenn du ruhst, trinkst und pausen machst. meine erinnerung, diesen monat nett zu mir zu sein."
+   },
+   "sl": {
+    "nom": "Finch",
+    "plateformes": "iOS, Android",
+    "texte": "ljubljenček, ki raste, ko počivaš, piješ vodo in delaš odmore. moj opomnik, naj bom ta mesec prijazna do sebe."
+   },
+   "hu": {
+    "nom": "Finch",
+    "plateformes": "iOS, Android",
+    "texte": "kis kedvenc, ami nő, ha pihensz, iszol és szünetet tartasz. az emlékeztetőm, hogy ebben a hónapban kedves legyek magamhoz."
+   }
+  }
+ ]
+}

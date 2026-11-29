@@ -44,12 +44,15 @@ if (!/^https:\/\/www\.tiktok\.com\/@msclzz\/(photo|video)\/\d+$/.test(post)) thr
 if (zone && (zone.length !== 4 || zone.some((v) => !Number.isFinite(v)))) throw new Error("--zone x0,y0,x1,y1 (repère 1170)");
 
 const img = await loadImage(readFileSync(source));
-if (img.width !== 1170) throw new Error(`${source} : ${img.width} × ${img.height}, une de ses slides fait 1170 × 2080`);
-const W = img.width;
-const Hh = img.height;
+// Ses slides font 1170 × 2080 ; certains de ses posts sont en 1080 × 1920 (même format 9:16) :
+// on les ramène au repère 1170 par une simple mise à l'échelle (canvas, aucune IA).
+if (img.width !== 1170 && !(img.width === 1080 && img.height === 1920)) throw new Error(`${source} : ${img.width} × ${img.height}, une de ses slides fait 1170 × 2080 (ou 1080 × 1920)`);
+const W = 1170;
+const Hh = Math.round((img.height * W) / img.width);
 const c = createCanvas(W, Hh);
 const ctx = c.getContext("2d");
-ctx.drawImage(img, 0, 0);
+ctx.imageSmoothingQuality = "high";
+ctx.drawImage(img, 0, 0, W, Hh);
 const d = ctx.getImageData(0, 0, W, Hh).data;
 const allume = (x: number, y: number) => {
   const i = (y * W + x) * 4;
@@ -121,7 +124,7 @@ if (l < 80 || h < 80) throw new Error(`découpe de ${l} × ${h} px : trop petite
 
 const sortie = createCanvas(l, h);
 const sctx = sortie.getContext("2d");
-sctx.drawImage(img, x0, y0, l, h, 0, 0, l, h);
+sctx.drawImage(c, x0, y0, l, h, 0, 0, l, h);
 const sd = sctx.getImageData(0, 0, l, h);
 for (let i = 0; i < sd.data.length; i += 4) if (sd.data[i] + sd.data[i + 1] + sd.data[i + 2] < 30) sd.data[i] = sd.data[i + 1] = sd.data[i + 2] = 0;
 sctx.putImageData(sd, 0, 0);
@@ -137,7 +140,7 @@ const ap = createCanvas(Math.round(W * k) * 2 + 16, Math.round(Hh * k));
 const actx = ap.getContext("2d");
 actx.fillStyle = "#222";
 actx.fillRect(0, 0, ap.width, ap.height);
-actx.drawImage(img, 0, 0, W * k, Hh * k);
+actx.drawImage(c, 0, 0, W * k, Hh * k);
 actx.strokeStyle = "#ff2020";
 actx.lineWidth = 3;
 actx.strokeRect(x0 * k, y0 * k, l * k, h * k);

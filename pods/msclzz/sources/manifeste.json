@@ -99,7 +99,7 @@
     2,
     5
    ],
-   "a_noter": "Pas de place pour l'étape Sophia sans casser son enchaînement (4 étapes liées) : pas refait pour l'instant."
+   "refait": "mc-010"
   },
   {
    "rang": 5,
@@ -319,7 +319,16 @@
     "id": "7387739422871341057",
     "titre": "Monolithic (Slowed)",
     "auteur": "Milord"
-   }
+   },
+   "slides_reprenables": [
+    1,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "refait": "mc-011"
   },
   {
    "rang": 16,
@@ -351,7 +360,12 @@
     "id": "7693116828066908935",
     "titre": "оригинальный звук",
     "auteur": "..."
-   }
+   },
+   "slides_reprenables": [
+    1,
+    5,
+    7
+   ]
   },
   {
    "rang": 18,

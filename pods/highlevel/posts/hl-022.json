@@ -1,0 +1,495 @@
+{
+  "id": "hl-022",
+  "type_bleo": "full_test",
+  "source": {
+    "url": "https://www.tiktok.com/@highlevelgame_/photo/7692830169836309782",
+    "vues": 2100000,
+    "publie_le": "2026-10-04",
+    "accroche": "DESTROY HER EGO WITH THESE WORDS."
+  },
+  "musique": {
+    "titre": "M83 Solitude",
+    "url": "https://www.tiktok.com/music/M83-Solitude-7116098620134394625"
+  },
+  "notes": "Preuve de format : « DESTROY HER EGO WITH THESE WORDS. » (2,1 M), gabarit « She says: / You say: », retourné en écoute. Accroche neuve « WHAT TO SAY WHEN SHE SAYS “I'M FINE.” ». Carte Artura (4) : « Offer a quiet distraction. », Sisley, Rue Eugène Moussoir at Moret: Winter (The Met 437686), LOGO d'Artura ; cta A. Fait vérifié : une rue de Moret-sur-Loing en hiver, 1891 (fiche du Met). Full test (accroche jamais faite chez nous), routine du 29/11. En en, el, es-419, it, hu, sr (latin), pt-BR, es.",
+  "oeuvres": {
+    "images/oeuvres/sisley-moret.jpg": {
+      "musee": "The Met",
+      "id": "437686",
+      "titre": "Rue Eugène Moussoir at Moret: Winter",
+      "artiste": "Alfred Sisley",
+      "date": "1891",
+      "url": "https://www.metmuseum.org/art/collection/search/437686"
+    }
+  },
+  "titre": {
+    "en": "What to say when she says “I'm fine.”",
+    "el": "Τι να πεις όταν λέει «είμαι καλά».",
+    "es-419": "Qué decir cuando dice “estoy bien”.",
+    "it": "Cosa dire quando dice “sto bene”.",
+    "hu": "Mit mondj, ha azt mondja: „jól vagyok”.",
+    "sr": "Šta da kažeš kad kaže „dobro sam”.",
+    "pt-BR": "O que dizer quando ela diz “tô bem”.",
+    "es": "Qué decir cuando dice “estoy bien”."
+  },
+  "legendes": {
+    "en": "#relationshipadvice #adviceformen #tipsformen ",
+    "el": "#συμβουλές #σχέσεις #ραντεβού #άντρες ",
+    "es-419": "#consejosdecitas #consejosparahombres #atraccion ",
+    "it": "#consiglidiappuntamento #consigliperuomini #attrazione ",
+    "hu": "#randitippek #tanácsokférfiaknak #vonzalom ",
+    "sr": "#savetizamuškarce #veze #zavođenje ",
+    "pt-BR": "#dicasdeencontro #dicasparahomens #conquista ",
+    "es": "#consejosdecitas #consejosparahombres #ligar "
+  },
+  "slides": [
+    {
+      "type": "couverture",
+      "en": {
+        "titre": "WHAT TO SAY\nWHEN SHE SAYS\n“I'M FINE.”"
+      },
+      "el": {
+        "titre": "ΤΙ ΝΑ ΠΕΙΣ\nΟΤΑΝ ΛΕΕΙ\n«ΕΙΜΑΙ ΚΑΛΑ.»"
+      },
+      "es-419": {
+        "titre": "QUÉ DECIR\nCUANDO DICE\n“ESTOY BIEN.”"
+      },
+      "it": {
+        "titre": "COSA DIRE\nQUANDO DICE\n“STO BENE.”"
+      },
+      "hu": {
+        "titre": "MIT MONDJ,\nHA AZT MONDJA:\n„JÓL VAGYOK.”"
+      },
+      "sr": {
+        "titre": "ŠTA DA KAŽEŠ\nKAD KAŽE\n„DOBRO SAM.”"
+      },
+      "pt-BR": {
+        "titre": "O QUE DIZER\nQUANDO ELA DIZ\n“TÔ BEM.”"
+      },
+      "es": {
+        "titre": "QUÉ DECIR\nCUANDO DICE\n“ESTOY BIEN.”"
+      }
+    },
+    {
+      "type": "conseil",
+      "en": {
+        "titre": "When she's quiet.",
+        "paragraphes": [
+          "**She says:**\n“I'm fine.”",
+          "**You say:**\n“Okay. I'm here if you want to talk.\nNo pressure.”"
+        ]
+      },
+      "el": {
+        "titre": "Όταν είναι σιωπηλή.",
+        "paragraphes": [
+          "**Εκείνη λέει:**\n«Είμαι καλά.»",
+          "**Εσύ λες:**\n«Εντάξει. Είμαι εδώ αν θες να μιλήσεις. Χωρίς πίεση.»"
+        ]
+      },
+      "es-419": {
+        "titre": "Cuando está callada.",
+        "paragraphes": [
+          "**Ella dice:**\n“Estoy bien.”",
+          "**Tú dices:**\n“Está bien. Aquí estoy si quieres hablar. Sin presión.”"
+        ]
+      },
+      "it": {
+        "titre": "Quando è silenziosa.",
+        "paragraphes": [
+          "**Lei dice:**\n“Sto bene.”",
+          "**Tu dici:**\n“Va bene. Sono qui se vuoi parlare. Senza fretta.”"
+        ]
+      },
+      "hu": {
+        "titre": "Ha csendes.",
+        "paragraphes": [
+          "**Ő mondja:**\n„Jól vagyok.”",
+          "**Te mondod:**\n„Rendben. Itt vagyok, ha beszélni szeretnél. Semmi nyomás.”"
+        ]
+      },
+      "sr": {
+        "titre": "Kad ćuti.",
+        "paragraphes": [
+          "**Ona kaže:**\n„Dobro sam.”",
+          "**Ti kažeš:**\n„U redu. Tu sam ako želiš da pričaš. Bez pritiska.”"
+        ]
+      },
+      "pt-BR": {
+        "titre": "Quando ela está quieta.",
+        "paragraphes": [
+          "**Ela diz:**\n“Tô bem.”",
+          "**Você diz:**\n“Tudo bem. Tô aqui se quiser conversar. Sem pressão.”"
+        ]
+      },
+      "es": {
+        "titre": "Cuando está callada.",
+        "paragraphes": [
+          "**Ella dice:**\n“Estoy bien.”",
+          "**Tú dices:**\n“Está bien. Aquí estoy si quieres hablar. Sin presión.”"
+        ]
+      }
+    },
+    {
+      "type": "conseil",
+      "en": {
+        "titre": "When it's about you.",
+        "paragraphes": [
+          "**She says:**\n“It's nothing.”",
+          "**You say:**\n“If I did something, I want to know.\nI won't get defensive.”"
+        ]
+      },
+      "el": {
+        "titre": "Όταν αφορά εσένα.",
+        "paragraphes": [
+          "**Εκείνη λέει:**\n«Δεν είναι τίποτα.»",
+          "**Εσύ λες:**\n«Αν έκανα κάτι, θέλω να το ξέρω. Δεν θα αμυνθώ.»"
+        ]
+      },
+      "es-419": {
+        "titre": "Cuando tiene que ver contigo.",
+        "paragraphes": [
+          "**Ella dice:**\n“No es nada.”",
+          "**Tú dices:**\n“Si hice algo, quiero saberlo. No me voy a poner a la defensiva.”"
+        ]
+      },
+      "it": {
+        "titre": "Quando riguarda te.",
+        "paragraphes": [
+          "**Lei dice:**\n“Non è niente.”",
+          "**Tu dici:**\n“Se ho fatto qualcosa, voglio saperlo. Non mi metterò sulla difensiva.”"
+        ]
+      },
+      "hu": {
+        "titre": "Ha rólad szól.",
+        "paragraphes": [
+          "**Ő mondja:**\n„Semmi.”",
+          "**Te mondod:**\n„Ha csináltam valamit, tudni szeretném. Nem fogok védekezni.”"
+        ]
+      },
+      "sr": {
+        "titre": "Kad se tiče tebe.",
+        "paragraphes": [
+          "**Ona kaže:**\n„Nije ništa.”",
+          "**Ti kažeš:**\n„Ako sam nešto uradio, želim da znam. Neću se braniti.”"
+        ]
+      },
+      "pt-BR": {
+        "titre": "Quando é sobre você.",
+        "paragraphes": [
+          "**Ela diz:**\n“Não é nada.”",
+          "**Você diz:**\n“Se eu fiz algo, quero saber. Não vou ficar na defensiva.”"
+        ]
+      },
+      "es": {
+        "titre": "Cuando tiene que ver contigo.",
+        "paragraphes": [
+          "**Ella dice:**\n“No es nada.”",
+          "**Tú dices:**\n“Si he hecho algo, quiero saberlo. No me voy a poner a la defensiva.”"
+        ]
+      }
+    },
+    {
+      "type": "artura",
+      "image": "images/oeuvres/sisley-moret.jpg",
+      "en": {
+        "titre": "Offer a quiet distraction.",
+        "avant": [
+          "**She says:** “I just need a break.”",
+          "**You say:** “Come walk with me. Sisley painted streets like this in winter. Peaceful, right?”"
+        ],
+        "apres": [
+          "I learn one painting a day on Artura,\nso I always have a story ready."
+        ]
+      },
+      "el": {
+        "titre": "Πρότεινε ένα ήσυχο διάλειμμα.",
+        "avant": [
+          "**Εκείνη λέει:** «Χρειάζομαι ένα διάλειμμα.»",
+          "**Εσύ λες:** «Έλα να περπατήσουμε. Ο Σισλέ ζωγράφιζε τέτοιους δρόμους τον χειμώνα. Ήρεμο, ε;»"
+        ],
+        "apres": [
+          "Μαθαίνω έναν πίνακα τη μέρα στο Artura, οπότε έχω πάντα μια ιστορία έτοιμη."
+        ]
+      },
+      "es-419": {
+        "titre": "Ofrece una pausa tranquila.",
+        "avant": [
+          "**Ella dice:** “Solo necesito un respiro.”",
+          "**Tú dices:** “Ven a caminar conmigo. Sisley pintaba calles así en invierno. Tranquilo, ¿no?”"
+        ],
+        "apres": [
+          "Aprendo un cuadro al día en Artura, así que siempre tengo una historia lista."
+        ]
+      },
+      "it": {
+        "titre": "Offrile una pausa tranquilla.",
+        "avant": [
+          "**Lei dice:** “Ho solo bisogno di una pausa.”",
+          "**Tu dici:** “Vieni a fare due passi. Sisley dipingeva strade così d'inverno. Che pace, no?”"
+        ],
+        "apres": [
+          "Imparo un quadro al giorno su Artura, così ho sempre una storia pronta."
+        ]
+      },
+      "hu": {
+        "titre": "Kínálj egy csendes szünetet.",
+        "avant": [
+          "**Ő mondja:** „Csak egy kis szünet kell.”",
+          "**Te mondod:** „Gyere, sétáljunk. Sisley ilyen utcákat festett télen. Nyugalmas, ugye?”"
+        ],
+        "apres": [
+          "Naponta egy festményt tanulok az Artura appban, így mindig van egy kész történetem."
+        ]
+      },
+      "sr": {
+        "titre": "Ponudi mirnu pauzu.",
+        "avant": [
+          "**Ona kaže:** „Samo mi treba predah.”",
+          "**Ti kažeš:** „Hajde da prošetamo. Sisli je zimi slikao ovakve ulice. Mirno, zar ne?”"
+        ],
+        "apres": [
+          "Učim jednu sliku dnevno u aplikaciji Artura, pa uvek imam spremnu priču."
+        ]
+      },
+      "pt-BR": {
+        "titre": "Ofereça uma pausa tranquila.",
+        "avant": [
+          "**Ela diz:** “Só preciso de uma pausa.”",
+          "**Você diz:** “Vem caminhar comigo. Sisley pintava ruas assim no inverno. Calmo, né?”"
+        ],
+        "apres": [
+          "Aprendo um quadro por dia no Artura, então sempre tenho uma história pronta."
+        ]
+      },
+      "es": {
+        "titre": "Ofrece una pausa tranquila.",
+        "avant": [
+          "**Ella dice:** “Solo necesito un respiro.”",
+          "**Tú dices:** “Ven a caminar conmigo. Sisley pintaba calles así en invierno. Tranquilo, ¿no?”"
+        ],
+        "apres": [
+          "Aprendo un cuadro al día en Artura, así que siempre tengo una historia lista."
+        ]
+      }
+    },
+    {
+      "type": "conseil",
+      "en": {
+        "titre": "When she says “forget it.”",
+        "paragraphes": [
+          "**She says:**\n“Forget it.”",
+          "**You say:**\n“Okay. But I'm not going anywhere.”"
+        ]
+      },
+      "el": {
+        "titre": "Όταν λέει «άσ' το».",
+        "paragraphes": [
+          "**Εκείνη λέει:**\n«Άσ' το.»",
+          "**Εσύ λες:**\n«Εντάξει. Αλλά δεν πάω πουθενά.»"
+        ]
+      },
+      "es-419": {
+        "titre": "Cuando dice “olvídalo”.",
+        "paragraphes": [
+          "**Ella dice:**\n“Olvídalo.”",
+          "**Tú dices:**\n“Está bien. Pero no me voy a ningún lado.”"
+        ]
+      },
+      "it": {
+        "titre": "Quando dice “lascia stare”.",
+        "paragraphes": [
+          "**Lei dice:**\n“Lascia stare.”",
+          "**Tu dici:**\n“Va bene. Ma io non vado da nessuna parte.”"
+        ]
+      },
+      "hu": {
+        "titre": "Ha azt mondja: „hagyjuk”.",
+        "paragraphes": [
+          "**Ő mondja:**\n„Hagyjuk.”",
+          "**Te mondod:**\n„Rendben. De én nem megyek sehova.”"
+        ]
+      },
+      "sr": {
+        "titre": "Kad kaže „zaboravi”.",
+        "paragraphes": [
+          "**Ona kaže:**\n„Zaboravi.”",
+          "**Ti kažeš:**\n„Važi. Ali ja ne idem nigde.”"
+        ]
+      },
+      "pt-BR": {
+        "titre": "Quando ela diz “esquece”.",
+        "paragraphes": [
+          "**Ela diz:**\n“Esquece.”",
+          "**Você diz:**\n“Tá bom. Mas eu não vou a lugar nenhum.”"
+        ]
+      },
+      "es": {
+        "titre": "Cuando dice “olvídalo”.",
+        "paragraphes": [
+          "**Ella dice:**\n“Olvídalo.”",
+          "**Tú dices:**\n“Está bien. Pero no me voy a ninguna parte.”"
+        ]
+      }
+    },
+    {
+      "type": "conseil",
+      "en": {
+        "titre": "When she finally opens up.",
+        "paragraphes": [
+          "**She says:**\n“I'm just tired of everything.”",
+          "**You say:**\nDon't fix it yet.\n“Tell me more.”"
+        ]
+      },
+      "el": {
+        "titre": "Όταν τελικά ανοιχτεί.",
+        "paragraphes": [
+          "**Εκείνη λέει:**\n«Απλώς έχω κουραστεί με όλα.»",
+          "**Εσύ λες:**\nΜην το διορθώσεις ακόμα. «Πες μου κι άλλο.»"
+        ]
+      },
+      "es-419": {
+        "titre": "Cuando por fin se abre.",
+        "paragraphes": [
+          "**Ella dice:**\n“Es que estoy cansada de todo.”",
+          "**Tú dices:**\nNo lo arregles todavía. “Cuéntame más.”"
+        ]
+      },
+      "it": {
+        "titre": "Quando finalmente si apre.",
+        "paragraphes": [
+          "**Lei dice:**\n“Sono solo stanca di tutto.”",
+          "**Tu dici:**\nNon risolvere ancora. “Raccontami di più.”"
+        ]
+      },
+      "hu": {
+        "titre": "Amikor végre megnyílik.",
+        "paragraphes": [
+          "**Ő mondja:**\n„Csak elegem van mindenből.”",
+          "**Te mondod:**\nMég ne oldd meg. „Mesélj még.”"
+        ]
+      },
+      "sr": {
+        "titre": "Kad se konačno otvori.",
+        "paragraphes": [
+          "**Ona kaže:**\n„Samo sam umorna od svega.”",
+          "**Ti kažeš:**\nNe rešavaj još. „Pričaj mi još.”"
+        ]
+      },
+      "pt-BR": {
+        "titre": "Quando ela finalmente se abre.",
+        "paragraphes": [
+          "**Ela diz:**\n“Só tô cansada de tudo.”",
+          "**Você diz:**\nNão resolva ainda. “Me conta mais.”"
+        ]
+      },
+      "es": {
+        "titre": "Cuando por fin se abre.",
+        "paragraphes": [
+          "**Ella dice:**\n“Es que estoy cansada de todo.”",
+          "**Tú dices:**\nNo lo arregles todavía. “Cuéntame más.”"
+        ]
+      }
+    },
+    {
+      "type": "conseil",
+      "en": {
+        "titre": "The rule underneath all of it",
+        "paragraphes": [
+          "“I'm fine” is rarely fine.\nIt's asking if you'll stay.",
+          "**A boy takes it literally.**\n**A man stays close.**"
+        ]
+      },
+      "el": {
+        "titre": "Ο κανόνας πίσω από όλα",
+        "paragraphes": [
+          "Το «είμαι καλά» σπάνια σημαίνει καλά. Ρωτάει αν θα μείνεις.",
+          "**Το αγόρι το παίρνει κατά λέξη.**\n**Ο άντρας μένει κοντά.**"
+        ]
+      },
+      "es-419": {
+        "titre": "La regla detrás de todo",
+        "paragraphes": [
+          "“Estoy bien” rara vez es bien. Pregunta si te vas a quedar.",
+          "**Un niño se lo toma literal.**\n**Un hombre se queda cerca.**"
+        ]
+      },
+      "it": {
+        "titre": "La regola dietro a tutto",
+        "paragraphes": [
+          "“Sto bene” raramente vuol dire bene. Chiede se resterai.",
+          "**Un ragazzino lo prende alla lettera.**\n**Un uomo resta vicino.**"
+        ]
+      },
+      "hu": {
+        "titre": "A szabály mindezek mögött",
+        "paragraphes": [
+          "A „jól vagyok” ritkán jelenti, hogy jól. Azt kérdezi, maradsz-e.",
+          "**A kisfiú szó szerint veszi.**\n**A férfi a közelében marad.**"
+        ]
+      },
+      "sr": {
+        "titre": "Pravilo iza svega",
+        "paragraphes": [
+          "„Dobro sam” retko znači dobro. Pita da li ćeš ostati.",
+          "**Dečak to shvata doslovno.**\n**Muškarac ostaje blizu.**"
+        ]
+      },
+      "pt-BR": {
+        "titre": "A regra por trás de tudo",
+        "paragraphes": [
+          "“Tô bem” quase nunca é bem. É uma pergunta: você vai ficar?",
+          "**O garoto leva ao pé da letra.**\n**O homem fica por perto.**"
+        ]
+      },
+      "es": {
+        "titre": "La regla detrás de todo",
+        "paragraphes": [
+          "“Estoy bien” rara vez es bien. Pregunta si te vas a quedar.",
+          "**Un niño se lo toma literal.**\n**Un hombre se queda cerca.**"
+        ]
+      }
+    },
+    {
+      "type": "suivre",
+      "en": {
+        "gras": "Follow",
+        "suite": "what's next."
+      },
+      "el": {
+        "gras": "Ακολούθησε",
+        "milieu": " για να μη χάσεις",
+        "suite": "τι έρχεται μετά."
+      },
+      "es-419": {
+        "gras": "Sígueme",
+        "milieu": " para no perderte",
+        "suite": "lo que viene."
+      },
+      "it": {
+        "gras": "Seguimi",
+        "milieu": " per non perderti",
+        "suite": "il prossimo."
+      },
+      "hu": {
+        "gras": "Kövess,",
+        "milieu": " hogy ne maradj le",
+        "suite": "a következőről."
+      },
+      "sr": {
+        "gras": "Zaprati",
+        "milieu": " da ne propustiš",
+        "suite": "šta sledi."
+      },
+      "pt-BR": {
+        "gras": "Me siga",
+        "milieu": " para não perder",
+        "suite": "o que vem por aí."
+      },
+      "es": {
+        "gras": "Sígueme",
+        "milieu": " para no perderte",
+        "suite": "lo que viene."
+      }
+    }
+  ]
+}

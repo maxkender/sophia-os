@@ -1,0 +1,52 @@
+{
+  "source_id": "cs-o242",
+  "type_bleo": "declinaison",
+  "parent_contenu_id": "24bfb4e1-cbe0-4d7b-a266-b0fb24ba954f",
+  "titre": "comment étudier chaques matières #studytok #lycée #révisions",
+  "musique_titre": "Dreamin'",
+  "musique_url": "https://www.tiktok.com/music/dreamin-6720081936129198081",
+  "inspirations": [
+    "24bfb4e1-cbe0-4d7b-a266-b0fb24ba954f"
+  ],
+  "notes": "Déclinaison G1 de 24bfb4e1 (notre cs-o107), ligne 7 de la boîte, 3e et dernière déclinaison de la famille. Langue source du parent : français ; accroche du parent mot pour mot (orthographe du parent gardée). Pas de moyennes chiffrées. Matières neuves, aucune du parent, de cs-o107 ni de cs-o230 : latin, italien, NSI, HGGSP (slide Sophia), arts plastiques. Le label sert Sophia (20/11) : texte de base sans appli, une seule slide avec texte_sophia (« a micro-learning app like the Sophia app », culture générale, jamais de révision), sur un item de pause ou d'habitude, sur une photo sans personne. Images de toute la banque, son alterné.",
+  "slides": [
+    {
+      "position": 1,
+      "media_id": "0c453ba0",
+      "texte_overlay": "COMMENT ÉTUDIER CHAQUES\nMATIÈRES",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/1.jpg"
+    },
+    {
+      "position": 2,
+      "media_id": "f0ca2b59",
+      "texte_overlay": "LATIN\nmon conseil : apprends les déclinaisons en chantant. puis cherche les mots latins cachés dans le français.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/2.jpg"
+    },
+    {
+      "position": 3,
+      "media_id": "4511f07f",
+      "texte_overlay": "ITALIEN\nmon conseil : lis les phrases à voix haute. l'accent tonique, c'est la moitié de la note à l'oral.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/3.jpg"
+    },
+    {
+      "position": 4,
+      "media_id": "0bea7a84",
+      "texte_overlay": "NSI\nmon conseil : tape chaque programme toi-même. puis casse-le exprès et répare-le.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/4.jpg"
+    },
+    {
+      "position": 5,
+      "media_id": "51ae7216",
+      "texte_overlay": "HGGSP\nmon conseil : pour chaque conflit, retiens les acteurs, les dates clés et une carte.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/5.jpg",
+      "texte_sophia": "HGGSP\nmon conseil : chaque jour une leçon d'histoire sur une appli de micro-learning\ncomme l'appli Sophia. les acteurs, les dates, une carte."
+    },
+    {
+      "position": 6,
+      "media_id": "796893c2",
+      "texte_overlay": "ARTS PLASTIQUES\nmon conseil : un carnet de croquis toujours dans ton sac. 5 minutes par jour.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/6.jpg"
+    }
+  ],
+  "langue_source": "fr"
+}

@@ -492,6 +492,13 @@ Deno.test("calyra : les compteurs de calories sont reconnus", () => {
     "(uso l'app Ora-Calorie per tutto)",
     "io uso l'app ora-calories",
     "app : ora calorie",
+    "usé la app Ora-Calorías para apoyarme",
+    "con la app ora-calorias)",
+    "(j'utilise l'appli Micron)",
+    "moi je scanne avec l’appli micron...",
+    "yo uso la app de nutrikado, me dice exactamente",
+    "l'appli c'est \"countr ia\"",
+    "j’utilise l’app countr",
     "the vent now app",
   ]) {
     assertEquals(citeConcurrent(texte, CALYRA), true, texte);
@@ -503,6 +510,9 @@ Deno.test("calyra : pas de faux positif sur les mots courants ni les outils", ()
     "i want to lose it for good",
     "don't lose it, keep going",
     "200 cal a day less",
+    "micronutriments : fer, magnésium",
+    "20+ micronutrients",
+    "in my country we eat late",
     "my fitness journey",
     "scan it with Yuka",
     "apple health counts my steps",

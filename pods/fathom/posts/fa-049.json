@@ -1,960 +1,1114 @@
 {
- "id": "fa-049",
- "source": {
-  "url": "https://www.tiktok.com/@fathom0g/video/7692078458653953302",
-  "vues": 37000,
-  "accroche": "5 Best Skills To Learn In Your 20s"
- },
- "titre": {
-  "en": "5 Best Skills To Learn In Your 20s",
-  "de": "5 beste Skills für deine 20er",
-  "pt": "5 melhores habilidades para aprender nos teus 20",
-  "pt-BR": "5 melhores habilidades para aprender aos 20 anos",
-  "it": "5 migliori abilità da imparare a 20 anni",
-  "es-419": "5 mejores habilidades para aprender en tus 20",
-  "fr": "5 compétences à apprendre dans ta vingtaine",
-  "es": "5 mejores habilidades para aprender en tus 20",
-  "pl": "5 najlepszych umiejętności do nauczenia po dwudziestce",
-  "tr": "20'li yaşlarında öğrenmen gereken en iyi 5 beceri",
-  "cs": "5 nejlepších dovedností, které se naučit po dvacítce",
-  "nl": "5 beste skills om te leren in je twintiger jaren"
- },
- "legendes": {
-  "en": "5 Best Skills To Learn In Your 20s #skills #learnontiktok #selfmastery",
-  "de": "5 beste Skills für deine 20er #skills #lernenmittiktok #selbstverbesserung",
-  "pt": "5 melhores habilidades para aprender nos teus 20 #habilidades #aprendernotiktok #desenvolvimentopessoal",
-  "pt-BR": "5 melhores habilidades para aprender aos 20 anos #habilidades #aprendanotiktok #desenvolvimentopessoal",
-  "it": "5 migliori abilità da imparare a 20 anni #imparacontiktok #crescitapersonale #abilità",
-  "es-419": "5 mejores habilidades para aprender en tus 20 #aprendeentiktok #desarrollopersonal #habilidades",
-  "fr": "5 compétences à apprendre dans ta vingtaine #apprendresurtiktok #développementpersonnel #compétences",
-  "es": "5 mejores habilidades para aprender en tus 20 #aprendeentiktok #desarrollopersonal #habilidades",
-  "pl": "5 najlepszych umiejętności do nauczenia po dwudziestce #umiejętności #rozwójosobisty #nauka",
-  "tr": "20'li yaşlarında öğrenmen gereken en iyi 5 beceri #beceriler #kişiselgelişim #öğrenme",
-  "cs": "5 nejlepších dovedností, které se naučit po dvacítce #dovednosti #seberozvoj #vzdělávání",
-  "nl": "5 beste skills om te leren in je twintiger jaren #skills #zelfontwikkeling #leren"
- },
- "musique": {
-  "titre": "original sound",
-  "url": "https://www.tiktok.com/music/original-sound-7676628417169197855"
- },
- "notes": "cta C. Accroche du manifeste, nos étapes (course, échecs, skate), Sophia à l'étape 3. Aucune étape commune avec fa-036. Six langues (en, de, pt du Portugal, pt-BR, it, es-419), vidéos natives par langue, miniatures vérifiées (pas de visage tiers). 29/11 : ajouté en fr, es, pl, tr, cs et nl.",
- "slides": [
-  {
-   "type": "couverture",
-   "statue": "assets/statues/hercule-lion.webp",
-   "en": {
-    "lignes": [
-     [
-      {
-       "t": "5 BEST SKILLS",
-       "bronze": true
-      }
-     ],
-     "TO LEARN",
-     [
-      {
-       "t": "IN YOUR 20S",
-       "bronze": true
-      }
-     ]
-    ]
-   },
-   "de": {
-    "lignes": [
-     [
-      {
-       "t": "5 BESTE SKILLS",
-       "bronze": true
-      }
-     ],
-     "FÜR",
-     [
-      {
-       "t": "DEINE 20ER",
-       "bronze": true
-      }
-     ]
-    ]
-   },
-   "pt": {
-    "lignes": [
-     [
-      {
-       "t": "5 HABILIDADES",
-       "bronze": true
-      }
-     ],
-     "PARA APRENDER",
-     [
-      {
-       "t": "NOS TEUS 20",
-       "bronze": true
-      }
-     ]
-    ]
-   },
-   "pt-BR": {
-    "lignes": [
-     [
-      {
-       "t": "5 HABILIDADES",
-       "bronze": true
-      }
-     ],
-     "PARA APRENDER",
-     [
-      {
-       "t": "AOS 20 ANOS",
-       "bronze": true
-      }
-     ]
-    ]
-   },
-   "it": {
-    "lignes": [
-     [
-      {
-       "t": "5 ABILITÀ",
-       "bronze": true
-      }
-     ],
-     "DA IMPARARE",
-     [
-      {
-       "t": "A 20 ANNI",
-       "bronze": true
-      }
-     ]
-    ]
-   },
-   "es-419": {
-    "lignes": [
-     [
-      {
-       "t": "5 HABILIDADES",
-       "bronze": true
-      }
-     ],
-     "PARA APRENDER",
-     [
-      {
-       "t": "EN TUS 20",
-       "bronze": true
-      }
-     ]
-    ]
-   },
-   "fr": {
-    "lignes": [
-     [
-      {
-       "t": "5 COMPÉTENCES",
-       "bronze": true
-      }
-     ],
-     "À APPRENDRE",
-     [
-      {
-       "t": "DANS TA VINGTAINE",
-       "bronze": true
-      }
-     ]
-    ]
-   },
-   "es": {
-    "lignes": [
-     [
-      {
-       "t": "5 MEJORES HABILIDADES",
-       "bronze": true
-      }
-     ],
-     "PARA APRENDER",
-     [
-      {
-       "t": "EN TUS 20",
-       "bronze": true
-      }
-     ]
-    ]
-   },
-   "pl": {
-    "lignes": [
-     [
-      {
-       "t": "5 NAJLEPSZYCH UMIEJĘTNOŚCI",
-       "bronze": true
-      }
-     ],
-     "DO NAUCZENIA",
-     [
-      {
-       "t": "PO DWUDZIESTCE",
-       "bronze": true
-      }
-     ]
-    ]
-   },
-   "tr": {
-    "lignes": [
-     [
-      {
-       "t": "EN İYİ 5 BECERİ",
-       "bronze": true
-      }
-     ],
-     "20'Lİ YAŞLARINDA",
-     [
-      {
-       "t": "ÖĞRENMEN GEREKEN",
-       "bronze": true
-      }
-     ]
-    ]
-   },
-   "cs": {
-    "lignes": [
-     [
-      {
-       "t": "5 NEJLEPŠÍCH DOVEDNOSTÍ",
-       "bronze": true
-      }
-     ],
-     "KTERÉ SE NAUČIT",
-     [
-      {
-       "t": "PO DVACÍTCE",
-       "bronze": true
-      }
-     ]
-    ]
-   },
-   "nl": {
-    "lignes": [
-     [
-      {
-       "t": "5 BESTE SKILLS",
-       "bronze": true
-      }
-     ],
-     "OM TE LEREN",
-     [
-      {
-       "t": "IN JE TWINTIGER JAREN",
-       "bronze": true
-      }
-     ]
-    ]
-   }
+  "id": "fa-049",
+  "source": {
+    "url": "https://www.tiktok.com/@fathom0g/video/7692078458653953302",
+    "vues": 37000,
+    "accroche": "5 Best Skills To Learn In Your 20s"
   },
-  {
-   "type": "etape",
-   "en": {
-    "titre": [
-     "START",
-     "RUNNING"
-    ],
-    "video": {
-     "id": "kVnyY17VS9Y",
-     "titre": "11 Beginner Run Tips | How To Start Running!",
-     "chaine": "Global Triathlon Network",
-     "vues": "2M views",
-     "date": "6 years ago",
-     "duree": "6:30",
-     "avatar": "https://yt3.ggpht.com/ytc/AIdro_ns7y5bTVS0-YQYpC2m3HDPnqhmcOH9dFKfvRjJ1VO72A=s176-c-k-c0x00ffffff-no-rj"
-    }
-   },
-   "de": {
-    "titre": [
-     "FANG AN",
-     "ZU LAUFEN"
-    ],
-    "video": {
-     "id": "lhEwMUCPyk0",
-     "titre": "Joggen für Anfänger: So gelingt der Einstieg ins Lauftraining - Tipps, Trainingsplan & Fallstricke",
-     "chaine": "DoktorWeigl",
-     "vues": "203.102 Aufrufe",
-     "date": "vor 4 Jahren",
-     "duree": "15:25",
-     "avatar": "https://yt3.ggpht.com/ytc/AIdro_la_3DQ-H6W6MSa2n7C3wwNS3-H8iFXQYYvDJjOoKFY_C0=s176-c-k-c0x00ffffff-no-rj"
-    }
-   },
-   "pt": {
-    "titre": [
-     "COMEÇA",
-     "A CORRER"
-    ],
-    "video": {
-     "id": "rRK6yk6vO5A",
-     "titre": "CORRIDA para INICIANTES! Como começar a correr do zero?",
-     "chaine": "Raquel Castanharo",
-     "vues": "632 mil visualizações",
-     "date": "há 4 anos",
-     "duree": "9:07",
-     "avatar": "https://yt3.ggpht.com/t8V2iniXXtl4uZbw3KxKW5KvHUtfk4B9aoXWsMPZgSazxM8nx4H8HlqP-VB16npi2gMDCylBo70=s176-c-k-c0x00ffffff-no-rj"
-    }
-   },
-   "pt-BR": {
-    "titre": [
-     "COMECE",
-     "A CORRER"
-    ],
-    "video": {
-     "id": "5FJoqhlszTI",
-     "titre": "Corrida para iniciantes: como começar a correr?",
-     "chaine": "Drauzio Varella",
-     "vues": "185 mil visualizações",
-     "date": "há 2 anos",
-     "duree": "5:58",
-     "avatar": "https://yt3.ggpht.com/eKO6HupEds-Nnin2SJBUqojJww8qz6k76qWrKVZGJ3wYxBvRmtmjtfhd8UfFTyoYFgL99xr8=s176-c-k-c0x00ffffff-no-rj"
-    }
-   },
-   "it": {
-    "titre": [
-     "INIZIA",
-     "A CORRERE"
-    ],
-    "video": {
-     "id": "LLL8Q_izTP8",
-     "titre": "Come INIZIARE A CORRERE - Tutto quello che devi sapere",
-     "chaine": "Your Personal Best",
-     "vues": "91K visualizzazioni",
-     "date": "3 anni fa",
-     "duree": "8:16",
-     "avatar": "https://yt3.ggpht.com/fIGTMynqyV9apkB6Hgq6tLgYe5UOLYZbZqZMK46dw7FAEDEAyVlrEdpRLnzTmjLqiTsKskPG=s176-c-k-c0x00ffffff-no-rj"
-    }
-   },
-   "es-419": {
-    "titre": [
-     "EMPIEZA",
-     "A CORRER"
-    ],
-    "video": {
-     "id": "gImHug3sGKI",
-     "titre": "CÓMO EMPEZAR a CORRER sin cansarte | 7 consejos para principiantes",
-     "chaine": "The Saiyan Kiwi",
-     "vues": "2 M de vistas",
-     "date": "hace 3 años",
-     "duree": "17:19",
-     "avatar": "https://yt3.ggpht.com/ytc/AIdro_kYf6yz2VdprFSCb7RwQt2TZm6_7C1k62qtlNVhSAkVWjI=s176-c-k-c0x00ffffff-no-rj"
-    }
-   },
-   "fr": {
-    "titre": [
-     "COMMENCE",
-     "À COURIR"
-    ],
-    "video": {
-     "id": "Gm2UPZlMNyM",
-     "titre": "11 conseils pour DÉBUTER la course à pied (Ne débute pas le running sans savoir ça ! )",
-     "chaine": "MUSSE",
-     "vues": "229 k vues",
-     "date": "il y a 1 an",
-     "duree": "13:26",
-     "avatar": "https://yt3.ggpht.com/XCoF7sJTIcU-cFpMpJ4X_1bAYF14RR3CGSWS8Cl4FaCLQkur3ttYnRVLtTgYtbSolzgD175F_g=s176-c-k-c0x00ffffff-no-rj"
-    }
-   },
-   "es": {
-    "titre": [
-     "EMPIEZA",
-     "A CORRER"
-    ],
-    "video": {
-     "id": "M9dHBu_Ir0k",
-     "titre": "Como empezar a CORRER DESDE CERO 🏃‍♂️ ¡10 CONSEJOS!",
-     "chaine": "DeportesUncomo",
-     "vues": "192 K visualizaciones",
-     "date": "hace 4 años",
-     "duree": "4:01",
-     "avatar": "https://yt3.ggpht.com/17S4LKz4DsqGzZHbeOJVWP4o4HiGCROy2qe9-ZSfFT2Zdqs3s11S4h2Bgkrrl2qQao0sUxVA=s176-c-k-c0x00ffffff-no-rj"
-    }
-   },
-   "pl": {
-    "titre": [
-     "ZACZNIJ",
-     "BIEGAĆ"
-    ],
-    "video": {
-     "id": "FUgNXDJp1AQ",
-     "titre": "JAK ZACZĄĆ BIEGAĆ Z ZEROWĄ KONDYCJĄ?",
-     "chaine": "Bieganie Uskrzydla",
-     "vues": "216 tys. wyświetleń",
-     "date": "6 lat temu",
-     "duree": "12:17",
-     "avatar": "https://yt3.ggpht.com/ytc/AIdro_knSxZjiYaGpDXkOTEeCGZQpj-3UR0ud0fzJ3hiufGCXQ=s176-c-k-c0x00ffffff-no-rj"
-    }
-   },
-   "tr": {
-    "titre": [
-     "KOŞMAYA",
-     "BAŞLA"
-    ],
-    "video": {
-     "id": "exP2QvDnzww",
-     "titre": "Koşuya nasıl başlarım. Yürü-koş tekniği",
-     "chaine": "Asla Durma",
-     "vues": "180 B görüntüleme",
-     "date": "6 yıl önce",
-     "duree": "10:12",
-     "avatar": "https://yt3.ggpht.com/gEx1s674dnu05r3JC5weXwCKiDl5kXGbfHCBUpc5oYSSL3um3djZamLtma-FqBj7qoDnkUxs1Aw=s176-c-k-c0x00ffffff-no-rj"
-    }
-   },
-   "cs": {
-    "titre": [
-     "ZAČNI",
-     "BĚHAT"
-    ],
-    "video": {
-     "id": "pfttjB-B3i4",
-     "titre": "První týdny běhání: Tipy pro úplné začátečníky",
-     "chaine": "Atelier Sante",
-     "vues": "58 tis. zhlédnutí",
-     "date": "před 6 lety",
-     "duree": "4:49",
-     "avatar": "https://yt3.ggpht.com/CUGK-Mj5xoNvoC4TQ-awmYIxpKtwWF1QVxliDjvZMYrFiMxlEyaRYV4TGQWJO4kyb_-M8ZnS1pM=s176-c-k-c0x00ffffff-no-rj"
-    }
-   },
-   "nl": {
-    "titre": [
-     "BEGIN MET",
-     "HARDLOPEN"
-    ],
-    "video": {
-     "id": "_c__R2A7zcU",
-     "titre": "Starten met Hardlopen - 12 Tips voor Beginners",
-     "chaine": "Optima Vita",
-     "vues": "119K weergaven",
-     "date": "9 jaar geleden",
-     "duree": "10:35",
-     "avatar": "https://yt3.ggpht.com/9xxF9mKdzZUy4MoAZuUzmzQNwaw6vX4DnQ7uNBHcsGHRc6z0VfXtvx5bxD1ScErN5OdqLoZq=s176-c-k-c0x00ffffff-no-rj"
-    }
-   }
+  "titre": {
+    "en": "5 Best Skills To Learn In Your 20s",
+    "de": "5 beste Skills für deine 20er",
+    "pt": "5 melhores habilidades para aprender nos teus 20",
+    "pt-BR": "5 melhores habilidades para aprender aos 20 anos",
+    "it": "5 migliori abilità da imparare a 20 anni",
+    "es-419": "5 mejores habilidades para aprender en tus 20",
+    "fr": "5 compétences à apprendre dans ta vingtaine",
+    "es": "5 mejores habilidades para aprender en tus 20",
+    "pl": "5 najlepszych umiejętności do nauczenia po dwudziestce",
+    "tr": "20'li yaşlarında öğrenmen gereken en iyi 5 beceri",
+    "cs": "5 nejlepších dovedností, které se naučit po dvacítce",
+    "nl": "5 beste skills om te leren in je twintiger jaren",
+    "fi": "5 parasta taitoa opittavaksi 20-vuotiaana",
+    "no": "5 beste ferdigheter å lære i 20-årene"
   },
-  {
-   "type": "etape",
-   "en": {
-    "titre": [
-     "PLAY",
-     "CHESS"
-    ],
-    "video": {
-     "id": "OCSbzArwB10",
-     "titre": "How To Play Chess: The Ultimate Beginner Guide",
-     "chaine": "GothamChess",
-     "vues": "13M views",
-     "date": "5 years ago",
-     "duree": "31:27",
-     "avatar": "https://yt3.ggpht.com/ytc/AIdro_lJ4RQwl-WnWQ_3AgLxvPrLkVdfLHPCRKMxUtLJnjUkhkg=s176-c-k-c0x00ffffff-no-rj"
-    }
-   },
-   "de": {
-    "titre": [
-     "SPIEL",
-     "SCHACH"
-    ],
-    "video": {
-     "id": "y6vQRcp0w40",
-     "titre": "SCHACH LERNEN: Das einzige Video, das du brauchst",
-     "chaine": "Niklas Steenfatt",
-     "vues": "763.442 Aufrufe",
-     "date": "vor 5 Jahren",
-     "duree": "21:55",
-     "avatar": "https://yt3.ggpht.com/-3NUqVqxSDHQ3bHDuXUj3Xd1wM2mqltFJzaRMXxtH-3Imb_JvPVeLfdPRmPcyC0MQafa-wredwg=s176-c-k-c0x00ffffff-no-rj"
-    }
-   },
-   "pt": {
-    "titre": [
-     "JOGA",
-     "XADREZ"
-    ],
-    "video": {
-     "id": "ePwjfbKpuPA",
-     "titre": "Como Jogar Xadrez: Um Guia Completo para Iniciantes",
-     "chaine": "INCRÍVEL",
-     "vues": "2,9 mi visualizações",
-     "date": "há 8 anos",
-     "duree": "13:25",
-     "avatar": "https://yt3.ggpht.com/ytc/AIdro_moyLRg4mLejXMsF2FPiI_dpzjG5v2Evy5mw_f8VLES9pc=s176-c-k-c0x00ffffff-no-rj"
-    }
-   },
-   "pt-BR": {
-    "titre": [
-     "JOGUE",
-     "XADREZ"
-    ],
-    "video": {
-     "id": "kJTwOfl0RmA",
-     "titre": "Xadrez Total | Aprendendo a jogar xadrez",
-     "chaine": "Xadrez Total",
-     "vues": "908 mil visualizações",
-     "date": "há 11 anos",
-     "duree": "3:09",
-     "avatar": "https://yt3.ggpht.com/ueIZlYmJQTXN1X5rS2rWu2XB_Ap25uQdK9H4E1zVXEUZj1hkyIKSm7j47VXWqQ09EyPzg8kYLw=s176-c-k-c0x00ffffff-no-rj"
-    }
-   },
-   "it": {
-    "titre": [
-     "GIOCA",
-     "A SCACCHI"
-    ],
-    "video": {
-     "id": "9WYTmBDFQfI",
-     "titre": "Come Giocare A Scacchi: Guida Completa Per Principianti",
-     "chaine": "IL LATO POSITIVO",
-     "vues": "443K visualizzazioni",
-     "date": "8 anni fa",
-     "duree": "12:55",
-     "avatar": "https://yt3.ggpht.com/ytc/AIdro_kIdS0V93z_CqiryUuoI4W2asMqZ-q_-Jk3uwPpuytzYQ=s176-c-k-c0x00ffffff-no-rj"
-    }
-   },
-   "es-419": {
-    "titre": [
-     "JUEGA",
-     "AJEDREZ"
-    ],
-    "video": {
-     "id": "x4R2EPkYzZk",
-     "titre": "Cómo jugar al Ajedrez. Tutorial de Ajedrez para principiantes por Pepe Cuenca",
-     "chaine": "chess24 en Español",
-     "vues": "2.6 M de vistas",
-     "date": "hace 6 años",
-     "duree": "13:45",
-     "avatar": "https://yt3.ggpht.com/PBHX0FLo9QGmDh5wh5QBdU1vBDwf7DNJ6KUR2dWZYfConH-k8CNj2ZPdjBCUwha9xwWMK_JHMg=s176-c-k-c0x00ffffff-no-rj"
-    }
-   },
-   "fr": {
-    "titre": [
-     "JOUE",
-     "AUX ÉCHECS"
-    ],
-    "video": {
-     "id": "zA0aW09fxGw",
-     "titre": "Comment jouer aux échecs",
-     "chaine": "wikiHow",
-     "vues": "759 k vues",
-     "date": "il y a 7 ans",
-     "duree": "2:24",
-     "avatar": "https://yt3.ggpht.com/ytc/AIdro_lAnt7otjj3Au0r0tPKfg6k8dLPTyIa3T5hAAia0EBjWrau=s176-c-k-c0x00ffffff-no-rj"
-    }
-   },
-   "es": {
-    "titre": [
-     "JUEGA",
-     "AL AJEDREZ"
-    ],
-    "video": {
-     "id": "7es3ucBXOcs",
-     "titre": "Cómo Jugar Ajedrez: La Guía Completa Para Principiantes",
-     "chaine": "GENIAL",
-     "vues": "7,6 M de visualizaciones",
-     "date": "hace 8 años",
-     "duree": "12:46",
-     "avatar": "https://yt3.ggpht.com/ytc/AIdro_nMLEWxNh6DAng8uyCux9DtPpIKIaQyGqT6tgEQNjB0i1A=s176-c-k-c0x00ffffff-no-rj"
-    }
-   },
-   "pl": {
-    "titre": [
-     "GRAJ",
-     "W SZACHY"
-    ],
-    "video": {
-     "id": "v_xp_F7zNuM",
-     "titre": "Szachy w 5min - Ekspresowe Podstawy Szachowe || Poradniki - W Szacho Południe #1",
-     "chaine": "W Szacho Południe",
-     "vues": "144 tys. wyświetleń",
-     "date": "6 lat temu",
-     "duree": "5:40",
-     "avatar": "https://yt3.ggpht.com/ytc/AIdro_n9PZYnrEi3dA1EQqmXryYZkdu8n7WVkbnuPhSTg3k-irY=s176-c-k-c0x00ffffff-no-rj"
-    }
-   },
-   "tr": {
-    "titre": [
-     "SATRANÇ",
-     "OYNA"
-    ],
-    "video": {
-     "id": "maFTIRH2nD8",
-     "titre": "SATRANÇ NASIL OYNANIR 🧐",
-     "chaine": "NASIL OYNANIR",
-     "vues": "1,8 Mn görüntüleme",
-     "date": "6 yıl önce",
-     "duree": "10:59",
-     "avatar": "https://yt3.ggpht.com/bzzmk78nsVf32AHmIfKeYXdemACjK3hMYoKv19VbBIOqKjUv3S_2yB--4KdNDsWAOkUJ2y37TCU=s176-c-k-c0x00ffffff-no-rj"
-    }
-   },
-   "cs": {
-    "titre": [
-     "HRAJ",
-     "ŠACHY"
-    ],
-    "video": {
-     "id": "o2fLIX2zmZo",
-     "titre": "Jak hrát šachy – pravidla hry | FYFT.cz",
-     "chaine": "FYFT",
-     "vues": "48 tis. zhlédnutí",
-     "date": "před 5 lety",
-     "duree": "11:32",
-     "avatar": "https://yt3.ggpht.com/sddxRMGkrNIv0Pb4JCGs0lHz5KTnC14BcBugdJMr6QePRyNuI7ccdgKPn4lEns26tDNgnEx7=s176-c-k-c0x00ffffff-no-rj"
-    }
-   },
-   "nl": {
-    "titre": [
-     "LEER",
-     "SCHAKEN"
-    ],
-    "video": {
-     "id": "vDUx5ovBDrs",
-     "titre": "Hoe werkt schaken?",
-     "chaine": "Het Klokhuis",
-     "vues": "33K weergaven",
-     "date": "3 jaar geleden",
-     "duree": "2:35",
-     "avatar": "https://yt3.ggpht.com/ytc/AIdro_lwiN7gEUhzy_BdUjXIANi5M22wb3E7_7BBOi3mD72xUNs=s176-c-k-c0x00ffffff-no-rj"
-    }
-   }
+  "legendes": {
+    "en": "5 Best Skills To Learn In Your 20s #skills #learnontiktok #selfmastery",
+    "de": "5 beste Skills für deine 20er #skills #lernenmittiktok #selbstverbesserung",
+    "pt": "5 melhores habilidades para aprender nos teus 20 #habilidades #aprendernotiktok #desenvolvimentopessoal",
+    "pt-BR": "5 melhores habilidades para aprender aos 20 anos #habilidades #aprendanotiktok #desenvolvimentopessoal",
+    "it": "5 migliori abilità da imparare a 20 anni #imparacontiktok #crescitapersonale #abilità",
+    "es-419": "5 mejores habilidades para aprender en tus 20 #aprendeentiktok #desarrollopersonal #habilidades",
+    "fr": "5 compétences à apprendre dans ta vingtaine #apprendresurtiktok #développementpersonnel #compétences",
+    "es": "5 mejores habilidades para aprender en tus 20 #aprendeentiktok #desarrollopersonal #habilidades",
+    "pl": "5 najlepszych umiejętności do nauczenia po dwudziestce #umiejętności #rozwójosobisty #nauka",
+    "tr": "20'li yaşlarında öğrenmen gereken en iyi 5 beceri #beceriler #kişiselgelişim #öğrenme",
+    "cs": "5 nejlepších dovedností, které se naučit po dvacítce #dovednosti #seberozvoj #vzdělávání",
+    "nl": "5 beste skills om te leren in je twintiger jaren #skills #zelfontwikkeling #leren",
+    "fi": "5 parasta taitoa opittavaksi 20-vuotiaana #taidot #itsensäkehittäminen #oppiminen",
+    "no": "5 beste ferdigheter å lære i 20-årene #ferdigheter #selvutvikling #læring"
   },
-  {
-   "type": "etape",
-   "app": "sophia",
-   "en": {
-    "titre": [
-     "STAY CURIOUS",
-     "EVERY DAY"
-    ],
-    "carte": {
-     "nom": "SOPHIA",
-     "texte": [
-      "what I open",
-      "instead of scrolling."
-     ]
-    }
-   },
-   "de": {
-    "titre": [
-     "BLEIB JEDEN TAG",
-     "NEUGIERIG"
-    ],
-    "carte": {
-     "nom": "SOPHIA",
-     "texte": [
-      "was ich öffne,",
-      "statt zu scrollen."
-     ]
-    }
-   },
-   "pt": {
-    "titre": [
-     "MANTÉM-TE",
-     "CURIOSO"
-    ],
-    "carte": {
-     "nom": "SOPHIA",
-     "texte": [
-      "o que eu abro",
-      "em vez de fazer scroll."
-     ]
-    }
-   },
-   "pt-BR": {
-    "titre": [
-     "CONTINUE",
-     "CURIOSO"
-    ],
-    "carte": {
-     "nom": "SOPHIA",
-     "texte": [
-      "o que eu abro",
-      "em vez de rolar o feed."
-     ]
-    }
-   },
-   "it": {
-    "titre": [
-     "RESTA",
-     "CURIOSO"
-    ],
-    "carte": {
-     "nom": "SOPHIA",
-     "texte": [
-      "quello che apro",
-      "invece di scrollare."
-     ]
-    }
-   },
-   "es-419": {
-    "titre": [
-     "MANTÉN LA",
-     "CURIOSIDAD"
-    ],
-    "carte": {
-     "nom": "SOPHIA",
-     "texte": [
-      "lo que abro",
-      "en lugar de scrollear."
-     ]
-    }
-   },
-   "fr": {
-    "titre": [
-     "RESTE CURIEUX",
-     "CHAQUE JOUR"
-    ],
-    "carte": {
-     "nom": "SOPHIA",
-     "texte": [
-      "ce que j'ouvre",
-      "au lieu de scroller."
-     ]
-    }
-   },
-   "es": {
-    "titre": [
-     "MANTENTE CURIOSO",
-     "CADA DÍA"
-    ],
-    "carte": {
-     "nom": "SOPHIA",
-     "texte": [
-      "lo que abro",
-      "en vez de hacer scroll."
-     ]
-    }
-   },
-   "pl": {
-    "titre": [
-     "BĄDŹ CIEKAWY",
-     "KAŻDEGO DNIA"
-    ],
-    "carte": {
-     "nom": "SOPHIA",
-     "texte": [
-      "co otwieram",
-      "zamiast scrollowania."
-     ]
-    }
-   },
-   "tr": {
-    "titre": [
-     "HER GÜN",
-     "MERAKLI KAL"
-    ],
-    "carte": {
-     "nom": "SOPHIA",
-     "texte": [
-      "kaydırmak yerine",
-      "açtığım şey."
-     ]
-    }
-   },
-   "cs": {
-    "titre": [
-     "BUĎ ZVÍDAVÝ",
-     "KAŽDÝ DEN"
-    ],
-    "carte": {
-     "nom": "SOPHIA",
-     "texte": [
-      "co otevírám",
-      "místo scrollování."
-     ]
-    }
-   },
-   "nl": {
-    "titre": [
-     "BLIJF ELKE DAG",
-     "NIEUWSGIERIG"
-    ],
-    "carte": {
-     "nom": "SOPHIA",
-     "texte": [
-      "wat ik open",
-      "in plaats van te scrollen."
-     ]
-    }
-   }
+  "musique": {
+    "titre": "original sound",
+    "url": "https://www.tiktok.com/music/original-sound-7676628417169197855"
   },
-  {
-   "type": "etape",
-   "en": {
-    "titre": [
-     "LEARN TO",
-     "SKATE"
-    ],
-    "video": {
-     "id": "p3NXd3DhH08",
-     "titre": "HOW TO SKATEBOARD FOR BEGINNERS | HOW TO SKATEBOARD EPISODE 1",
-     "chaine": "Braille Skateboarding",
-     "vues": "18M views",
-     "date": "11 years ago",
-     "duree": "5:42",
-     "avatar": "https://yt3.ggpht.com/ytc/AIdro_kFlvVtwzdQv9YAoGyA32hkHC_iTWR1ecYv6T65wl5NRA=s176-c-k-c0x00ffffff-no-rj"
+  "notes": "cta C. Accroche du manifeste, nos étapes (course, échecs, skate), Sophia à l'étape 3. Aucune étape commune avec fa-036. Six langues (en, de, pt du Portugal, pt-BR, it, es-419), vidéos natives par langue, miniatures vérifiées (pas de visage tiers). 29/11 : ajouté en fr, es, pl, tr, cs et nl. 29/11 (bis) : ajouté en fi et no ; faute de vidéo norvégienne de skateboard, le skate devient le patin à glace en no.",
+  "slides": [
+    {
+      "type": "couverture",
+      "statue": "assets/statues/hercule-lion.webp",
+      "en": {
+        "lignes": [
+          [
+            {
+              "t": "5 BEST SKILLS",
+              "bronze": true
+            }
+          ],
+          "TO LEARN",
+          [
+            {
+              "t": "IN YOUR 20S",
+              "bronze": true
+            }
+          ]
+        ]
+      },
+      "de": {
+        "lignes": [
+          [
+            {
+              "t": "5 BESTE SKILLS",
+              "bronze": true
+            }
+          ],
+          "FÜR",
+          [
+            {
+              "t": "DEINE 20ER",
+              "bronze": true
+            }
+          ]
+        ]
+      },
+      "pt": {
+        "lignes": [
+          [
+            {
+              "t": "5 HABILIDADES",
+              "bronze": true
+            }
+          ],
+          "PARA APRENDER",
+          [
+            {
+              "t": "NOS TEUS 20",
+              "bronze": true
+            }
+          ]
+        ]
+      },
+      "pt-BR": {
+        "lignes": [
+          [
+            {
+              "t": "5 HABILIDADES",
+              "bronze": true
+            }
+          ],
+          "PARA APRENDER",
+          [
+            {
+              "t": "AOS 20 ANOS",
+              "bronze": true
+            }
+          ]
+        ]
+      },
+      "it": {
+        "lignes": [
+          [
+            {
+              "t": "5 ABILITÀ",
+              "bronze": true
+            }
+          ],
+          "DA IMPARARE",
+          [
+            {
+              "t": "A 20 ANNI",
+              "bronze": true
+            }
+          ]
+        ]
+      },
+      "es-419": {
+        "lignes": [
+          [
+            {
+              "t": "5 HABILIDADES",
+              "bronze": true
+            }
+          ],
+          "PARA APRENDER",
+          [
+            {
+              "t": "EN TUS 20",
+              "bronze": true
+            }
+          ]
+        ]
+      },
+      "fr": {
+        "lignes": [
+          [
+            {
+              "t": "5 COMPÉTENCES",
+              "bronze": true
+            }
+          ],
+          "À APPRENDRE",
+          [
+            {
+              "t": "DANS TA VINGTAINE",
+              "bronze": true
+            }
+          ]
+        ]
+      },
+      "es": {
+        "lignes": [
+          [
+            {
+              "t": "5 MEJORES HABILIDADES",
+              "bronze": true
+            }
+          ],
+          "PARA APRENDER",
+          [
+            {
+              "t": "EN TUS 20",
+              "bronze": true
+            }
+          ]
+        ]
+      },
+      "pl": {
+        "lignes": [
+          [
+            {
+              "t": "5 NAJLEPSZYCH UMIEJĘTNOŚCI",
+              "bronze": true
+            }
+          ],
+          "DO NAUCZENIA",
+          [
+            {
+              "t": "PO DWUDZIESTCE",
+              "bronze": true
+            }
+          ]
+        ]
+      },
+      "tr": {
+        "lignes": [
+          [
+            {
+              "t": "EN İYİ 5 BECERİ",
+              "bronze": true
+            }
+          ],
+          "20'Lİ YAŞLARINDA",
+          [
+            {
+              "t": "ÖĞRENMEN GEREKEN",
+              "bronze": true
+            }
+          ]
+        ]
+      },
+      "cs": {
+        "lignes": [
+          [
+            {
+              "t": "5 NEJLEPŠÍCH DOVEDNOSTÍ",
+              "bronze": true
+            }
+          ],
+          "KTERÉ SE NAUČIT",
+          [
+            {
+              "t": "PO DVACÍTCE",
+              "bronze": true
+            }
+          ]
+        ]
+      },
+      "nl": {
+        "lignes": [
+          [
+            {
+              "t": "5 BESTE SKILLS",
+              "bronze": true
+            }
+          ],
+          "OM TE LEREN",
+          [
+            {
+              "t": "IN JE TWINTIGER JAREN",
+              "bronze": true
+            }
+          ]
+        ]
+      },
+      "fi": {
+        "lignes": [
+          [
+            {
+              "t": "5 PARASTA TAITOA",
+              "bronze": true
+            }
+          ],
+          "OPITTAVAKSI",
+          [
+            {
+              "t": "20-VUOTIAANA",
+              "bronze": true
+            }
+          ]
+        ]
+      },
+      "no": {
+        "lignes": [
+          [
+            {
+              "t": "5 BESTE FERDIGHETER",
+              "bronze": true
+            }
+          ],
+          "Å LÆRE",
+          [
+            {
+              "t": "I 20-ÅRENE",
+              "bronze": true
+            }
+          ]
+        ]
+      }
+    },
+    {
+      "type": "etape",
+      "en": {
+        "titre": [
+          "START",
+          "RUNNING"
+        ],
+        "video": {
+          "id": "kVnyY17VS9Y",
+          "titre": "11 Beginner Run Tips | How To Start Running!",
+          "chaine": "Global Triathlon Network",
+          "vues": "2M views",
+          "date": "6 years ago",
+          "duree": "6:30",
+          "avatar": "https://yt3.ggpht.com/ytc/AIdro_ns7y5bTVS0-YQYpC2m3HDPnqhmcOH9dFKfvRjJ1VO72A=s176-c-k-c0x00ffffff-no-rj"
+        }
+      },
+      "de": {
+        "titre": [
+          "FANG AN",
+          "ZU LAUFEN"
+        ],
+        "video": {
+          "id": "lhEwMUCPyk0",
+          "titre": "Joggen für Anfänger: So gelingt der Einstieg ins Lauftraining - Tipps, Trainingsplan & Fallstricke",
+          "chaine": "DoktorWeigl",
+          "vues": "203.102 Aufrufe",
+          "date": "vor 4 Jahren",
+          "duree": "15:25",
+          "avatar": "https://yt3.ggpht.com/ytc/AIdro_la_3DQ-H6W6MSa2n7C3wwNS3-H8iFXQYYvDJjOoKFY_C0=s176-c-k-c0x00ffffff-no-rj"
+        }
+      },
+      "pt": {
+        "titre": [
+          "COMEÇA",
+          "A CORRER"
+        ],
+        "video": {
+          "id": "rRK6yk6vO5A",
+          "titre": "CORRIDA para INICIANTES! Como começar a correr do zero?",
+          "chaine": "Raquel Castanharo",
+          "vues": "632 mil visualizações",
+          "date": "há 4 anos",
+          "duree": "9:07",
+          "avatar": "https://yt3.ggpht.com/t8V2iniXXtl4uZbw3KxKW5KvHUtfk4B9aoXWsMPZgSazxM8nx4H8HlqP-VB16npi2gMDCylBo70=s176-c-k-c0x00ffffff-no-rj"
+        }
+      },
+      "pt-BR": {
+        "titre": [
+          "COMECE",
+          "A CORRER"
+        ],
+        "video": {
+          "id": "5FJoqhlszTI",
+          "titre": "Corrida para iniciantes: como começar a correr?",
+          "chaine": "Drauzio Varella",
+          "vues": "185 mil visualizações",
+          "date": "há 2 anos",
+          "duree": "5:58",
+          "avatar": "https://yt3.ggpht.com/eKO6HupEds-Nnin2SJBUqojJww8qz6k76qWrKVZGJ3wYxBvRmtmjtfhd8UfFTyoYFgL99xr8=s176-c-k-c0x00ffffff-no-rj"
+        }
+      },
+      "it": {
+        "titre": [
+          "INIZIA",
+          "A CORRERE"
+        ],
+        "video": {
+          "id": "LLL8Q_izTP8",
+          "titre": "Come INIZIARE A CORRERE - Tutto quello che devi sapere",
+          "chaine": "Your Personal Best",
+          "vues": "91K visualizzazioni",
+          "date": "3 anni fa",
+          "duree": "8:16",
+          "avatar": "https://yt3.ggpht.com/fIGTMynqyV9apkB6Hgq6tLgYe5UOLYZbZqZMK46dw7FAEDEAyVlrEdpRLnzTmjLqiTsKskPG=s176-c-k-c0x00ffffff-no-rj"
+        }
+      },
+      "es-419": {
+        "titre": [
+          "EMPIEZA",
+          "A CORRER"
+        ],
+        "video": {
+          "id": "gImHug3sGKI",
+          "titre": "CÓMO EMPEZAR a CORRER sin cansarte | 7 consejos para principiantes",
+          "chaine": "The Saiyan Kiwi",
+          "vues": "2 M de vistas",
+          "date": "hace 3 años",
+          "duree": "17:19",
+          "avatar": "https://yt3.ggpht.com/ytc/AIdro_kYf6yz2VdprFSCb7RwQt2TZm6_7C1k62qtlNVhSAkVWjI=s176-c-k-c0x00ffffff-no-rj"
+        }
+      },
+      "fr": {
+        "titre": [
+          "COMMENCE",
+          "À COURIR"
+        ],
+        "video": {
+          "id": "Gm2UPZlMNyM",
+          "titre": "11 conseils pour DÉBUTER la course à pied (Ne débute pas le running sans savoir ça ! )",
+          "chaine": "MUSSE",
+          "vues": "229 k vues",
+          "date": "il y a 1 an",
+          "duree": "13:26",
+          "avatar": "https://yt3.ggpht.com/XCoF7sJTIcU-cFpMpJ4X_1bAYF14RR3CGSWS8Cl4FaCLQkur3ttYnRVLtTgYtbSolzgD175F_g=s176-c-k-c0x00ffffff-no-rj"
+        }
+      },
+      "es": {
+        "titre": [
+          "EMPIEZA",
+          "A CORRER"
+        ],
+        "video": {
+          "id": "M9dHBu_Ir0k",
+          "titre": "Como empezar a CORRER DESDE CERO 🏃‍♂️ ¡10 CONSEJOS!",
+          "chaine": "DeportesUncomo",
+          "vues": "192 K visualizaciones",
+          "date": "hace 4 años",
+          "duree": "4:01",
+          "avatar": "https://yt3.ggpht.com/17S4LKz4DsqGzZHbeOJVWP4o4HiGCROy2qe9-ZSfFT2Zdqs3s11S4h2Bgkrrl2qQao0sUxVA=s176-c-k-c0x00ffffff-no-rj"
+        }
+      },
+      "pl": {
+        "titre": [
+          "ZACZNIJ",
+          "BIEGAĆ"
+        ],
+        "video": {
+          "id": "FUgNXDJp1AQ",
+          "titre": "JAK ZACZĄĆ BIEGAĆ Z ZEROWĄ KONDYCJĄ?",
+          "chaine": "Bieganie Uskrzydla",
+          "vues": "216 tys. wyświetleń",
+          "date": "6 lat temu",
+          "duree": "12:17",
+          "avatar": "https://yt3.ggpht.com/ytc/AIdro_knSxZjiYaGpDXkOTEeCGZQpj-3UR0ud0fzJ3hiufGCXQ=s176-c-k-c0x00ffffff-no-rj"
+        }
+      },
+      "tr": {
+        "titre": [
+          "KOŞMAYA",
+          "BAŞLA"
+        ],
+        "video": {
+          "id": "exP2QvDnzww",
+          "titre": "Koşuya nasıl başlarım. Yürü-koş tekniği",
+          "chaine": "Asla Durma",
+          "vues": "180 B görüntüleme",
+          "date": "6 yıl önce",
+          "duree": "10:12",
+          "avatar": "https://yt3.ggpht.com/gEx1s674dnu05r3JC5weXwCKiDl5kXGbfHCBUpc5oYSSL3um3djZamLtma-FqBj7qoDnkUxs1Aw=s176-c-k-c0x00ffffff-no-rj"
+        }
+      },
+      "cs": {
+        "titre": [
+          "ZAČNI",
+          "BĚHAT"
+        ],
+        "video": {
+          "id": "pfttjB-B3i4",
+          "titre": "První týdny běhání: Tipy pro úplné začátečníky",
+          "chaine": "Atelier Sante",
+          "vues": "58 tis. zhlédnutí",
+          "date": "před 6 lety",
+          "duree": "4:49",
+          "avatar": "https://yt3.ggpht.com/CUGK-Mj5xoNvoC4TQ-awmYIxpKtwWF1QVxliDjvZMYrFiMxlEyaRYV4TGQWJO4kyb_-M8ZnS1pM=s176-c-k-c0x00ffffff-no-rj"
+        }
+      },
+      "nl": {
+        "titre": [
+          "BEGIN MET",
+          "HARDLOPEN"
+        ],
+        "video": {
+          "id": "_c__R2A7zcU",
+          "titre": "Starten met Hardlopen - 12 Tips voor Beginners",
+          "chaine": "Optima Vita",
+          "vues": "119K weergaven",
+          "date": "9 jaar geleden",
+          "duree": "10:35",
+          "avatar": "https://yt3.ggpht.com/9xxF9mKdzZUy4MoAZuUzmzQNwaw6vX4DnQ7uNBHcsGHRc6z0VfXtvx5bxD1ScErN5OdqLoZq=s176-c-k-c0x00ffffff-no-rj"
+        }
+      },
+      "fi": {
+        "titre": [
+          "ALOITA",
+          "JUOKSEMINEN"
+        ],
+        "video": {
+          "id": "PIkOrBnxFuc",
+          "titre": "Opi oikea juoksutekniikka",
+          "chaine": "Yhteishyvä",
+          "vues": "113 t. katselukertaa",
+          "date": "12 vuotta sitten",
+          "duree": "2.21",
+          "avatar": "https://yt3.ggpht.com/Jpqf5LzU7d6bZ0pTO8KkJDpwfGOGJWGSRgiGXGNkIQV1E3mTvkT2-f-EM_rFxPY3KV3g6QlQLg=s176-c-k-c0x00ffffff-no-rj"
+        }
+      },
+      "no": {
+        "titre": [
+          "BEGYNN Å",
+          "LØPE"
+        ],
+        "video": {
+          "id": "hQDvrwUdj4c",
+          "titre": "Slik får du riktig løpeteknikk!",
+          "chaine": "Löplabbet Norge",
+          "vues": "88k avspillinger",
+          "date": "for 7 år siden",
+          "duree": "2:28",
+          "avatar": "https://yt3.ggpht.com/ytc/AIdro_mEiiUyqLtHkajcvDXJ8o0PDPC4448BRxtMNU6wAhBYjYo=s176-c-k-c0x00ffffff-no-rj"
+        }
+      }
+    },
+    {
+      "type": "etape",
+      "en": {
+        "titre": [
+          "PLAY",
+          "CHESS"
+        ],
+        "video": {
+          "id": "OCSbzArwB10",
+          "titre": "How To Play Chess: The Ultimate Beginner Guide",
+          "chaine": "GothamChess",
+          "vues": "13M views",
+          "date": "5 years ago",
+          "duree": "31:27",
+          "avatar": "https://yt3.ggpht.com/ytc/AIdro_lJ4RQwl-WnWQ_3AgLxvPrLkVdfLHPCRKMxUtLJnjUkhkg=s176-c-k-c0x00ffffff-no-rj"
+        }
+      },
+      "de": {
+        "titre": [
+          "SPIEL",
+          "SCHACH"
+        ],
+        "video": {
+          "id": "y6vQRcp0w40",
+          "titre": "SCHACH LERNEN: Das einzige Video, das du brauchst",
+          "chaine": "Niklas Steenfatt",
+          "vues": "763.442 Aufrufe",
+          "date": "vor 5 Jahren",
+          "duree": "21:55",
+          "avatar": "https://yt3.ggpht.com/-3NUqVqxSDHQ3bHDuXUj3Xd1wM2mqltFJzaRMXxtH-3Imb_JvPVeLfdPRmPcyC0MQafa-wredwg=s176-c-k-c0x00ffffff-no-rj"
+        }
+      },
+      "pt": {
+        "titre": [
+          "JOGA",
+          "XADREZ"
+        ],
+        "video": {
+          "id": "ePwjfbKpuPA",
+          "titre": "Como Jogar Xadrez: Um Guia Completo para Iniciantes",
+          "chaine": "INCRÍVEL",
+          "vues": "2,9 mi visualizações",
+          "date": "há 8 anos",
+          "duree": "13:25",
+          "avatar": "https://yt3.ggpht.com/ytc/AIdro_moyLRg4mLejXMsF2FPiI_dpzjG5v2Evy5mw_f8VLES9pc=s176-c-k-c0x00ffffff-no-rj"
+        }
+      },
+      "pt-BR": {
+        "titre": [
+          "JOGUE",
+          "XADREZ"
+        ],
+        "video": {
+          "id": "kJTwOfl0RmA",
+          "titre": "Xadrez Total | Aprendendo a jogar xadrez",
+          "chaine": "Xadrez Total",
+          "vues": "908 mil visualizações",
+          "date": "há 11 anos",
+          "duree": "3:09",
+          "avatar": "https://yt3.ggpht.com/ueIZlYmJQTXN1X5rS2rWu2XB_Ap25uQdK9H4E1zVXEUZj1hkyIKSm7j47VXWqQ09EyPzg8kYLw=s176-c-k-c0x00ffffff-no-rj"
+        }
+      },
+      "it": {
+        "titre": [
+          "GIOCA",
+          "A SCACCHI"
+        ],
+        "video": {
+          "id": "9WYTmBDFQfI",
+          "titre": "Come Giocare A Scacchi: Guida Completa Per Principianti",
+          "chaine": "IL LATO POSITIVO",
+          "vues": "443K visualizzazioni",
+          "date": "8 anni fa",
+          "duree": "12:55",
+          "avatar": "https://yt3.ggpht.com/ytc/AIdro_kIdS0V93z_CqiryUuoI4W2asMqZ-q_-Jk3uwPpuytzYQ=s176-c-k-c0x00ffffff-no-rj"
+        }
+      },
+      "es-419": {
+        "titre": [
+          "JUEGA",
+          "AJEDREZ"
+        ],
+        "video": {
+          "id": "x4R2EPkYzZk",
+          "titre": "Cómo jugar al Ajedrez. Tutorial de Ajedrez para principiantes por Pepe Cuenca",
+          "chaine": "chess24 en Español",
+          "vues": "2.6 M de vistas",
+          "date": "hace 6 años",
+          "duree": "13:45",
+          "avatar": "https://yt3.ggpht.com/PBHX0FLo9QGmDh5wh5QBdU1vBDwf7DNJ6KUR2dWZYfConH-k8CNj2ZPdjBCUwha9xwWMK_JHMg=s176-c-k-c0x00ffffff-no-rj"
+        }
+      },
+      "fr": {
+        "titre": [
+          "JOUE",
+          "AUX ÉCHECS"
+        ],
+        "video": {
+          "id": "zA0aW09fxGw",
+          "titre": "Comment jouer aux échecs",
+          "chaine": "wikiHow",
+          "vues": "759 k vues",
+          "date": "il y a 7 ans",
+          "duree": "2:24",
+          "avatar": "https://yt3.ggpht.com/ytc/AIdro_lAnt7otjj3Au0r0tPKfg6k8dLPTyIa3T5hAAia0EBjWrau=s176-c-k-c0x00ffffff-no-rj"
+        }
+      },
+      "es": {
+        "titre": [
+          "JUEGA",
+          "AL AJEDREZ"
+        ],
+        "video": {
+          "id": "7es3ucBXOcs",
+          "titre": "Cómo Jugar Ajedrez: La Guía Completa Para Principiantes",
+          "chaine": "GENIAL",
+          "vues": "7,6 M de visualizaciones",
+          "date": "hace 8 años",
+          "duree": "12:46",
+          "avatar": "https://yt3.ggpht.com/ytc/AIdro_nMLEWxNh6DAng8uyCux9DtPpIKIaQyGqT6tgEQNjB0i1A=s176-c-k-c0x00ffffff-no-rj"
+        }
+      },
+      "pl": {
+        "titre": [
+          "GRAJ",
+          "W SZACHY"
+        ],
+        "video": {
+          "id": "v_xp_F7zNuM",
+          "titre": "Szachy w 5min - Ekspresowe Podstawy Szachowe || Poradniki - W Szacho Południe #1",
+          "chaine": "W Szacho Południe",
+          "vues": "144 tys. wyświetleń",
+          "date": "6 lat temu",
+          "duree": "5:40",
+          "avatar": "https://yt3.ggpht.com/ytc/AIdro_n9PZYnrEi3dA1EQqmXryYZkdu8n7WVkbnuPhSTg3k-irY=s176-c-k-c0x00ffffff-no-rj"
+        }
+      },
+      "tr": {
+        "titre": [
+          "SATRANÇ",
+          "OYNA"
+        ],
+        "video": {
+          "id": "maFTIRH2nD8",
+          "titre": "SATRANÇ NASIL OYNANIR 🧐",
+          "chaine": "NASIL OYNANIR",
+          "vues": "1,8 Mn görüntüleme",
+          "date": "6 yıl önce",
+          "duree": "10:59",
+          "avatar": "https://yt3.ggpht.com/bzzmk78nsVf32AHmIfKeYXdemACjK3hMYoKv19VbBIOqKjUv3S_2yB--4KdNDsWAOkUJ2y37TCU=s176-c-k-c0x00ffffff-no-rj"
+        }
+      },
+      "cs": {
+        "titre": [
+          "HRAJ",
+          "ŠACHY"
+        ],
+        "video": {
+          "id": "o2fLIX2zmZo",
+          "titre": "Jak hrát šachy – pravidla hry | FYFT.cz",
+          "chaine": "FYFT",
+          "vues": "48 tis. zhlédnutí",
+          "date": "před 5 lety",
+          "duree": "11:32",
+          "avatar": "https://yt3.ggpht.com/sddxRMGkrNIv0Pb4JCGs0lHz5KTnC14BcBugdJMr6QePRyNuI7ccdgKPn4lEns26tDNgnEx7=s176-c-k-c0x00ffffff-no-rj"
+        }
+      },
+      "nl": {
+        "titre": [
+          "LEER",
+          "SCHAKEN"
+        ],
+        "video": {
+          "id": "vDUx5ovBDrs",
+          "titre": "Hoe werkt schaken?",
+          "chaine": "Het Klokhuis",
+          "vues": "33K weergaven",
+          "date": "3 jaar geleden",
+          "duree": "2:35",
+          "avatar": "https://yt3.ggpht.com/ytc/AIdro_lwiN7gEUhzy_BdUjXIANi5M22wb3E7_7BBOi3mD72xUNs=s176-c-k-c0x00ffffff-no-rj"
+        }
+      },
+      "fi": {
+        "titre": [
+          "OPI PELAAMAAN",
+          "SHAKKIA"
+        ],
+        "video": {
+          "id": "q2Se3AGVJDE",
+          "titre": "Shakin säännöt haltuun tämän videon kautta!",
+          "chaine": "Saulin Shakki",
+          "vues": "23 t. katselukertaa",
+          "date": "7 vuotta sitten",
+          "duree": "16.31",
+          "avatar": "https://yt3.ggpht.com/VqikIqyZ6OpQZHMke6w0TXnQbAQioFex8OpA1AfE1lWTavClvyg6_mP59Akab3fSAkFlBjhBug=s176-c-k-c0x00ffffff-no-rj"
+        }
+      },
+      "no": {
+        "titre": [
+          "LÆR DEG",
+          "SJAKK"
+        ],
+        "video": {
+          "id": "V299mtn9Okg",
+          "titre": "Hvordan spiller man sjakk (del 1/5) - BRIKKENES BEVEGELSER",
+          "chaine": "Sjakktreneren",
+          "vues": "9,4k avspillinger",
+          "date": "for 8 år siden",
+          "duree": "8:24",
+          "avatar": "https://yt3.ggpht.com/ytc/AIdro_lxA6rlqHJJgrSKBZqOI3keARBM7EM_Cx-wYI5mpXw9Mg=s176-c-k-c0x00ffffff-no-rj"
+        }
+      }
+    },
+    {
+      "type": "etape",
+      "app": "sophia",
+      "en": {
+        "titre": [
+          "STAY CURIOUS",
+          "EVERY DAY"
+        ],
+        "carte": {
+          "nom": "SOPHIA",
+          "texte": [
+            "what I open",
+            "instead of scrolling."
+          ]
+        }
+      },
+      "de": {
+        "titre": [
+          "BLEIB JEDEN TAG",
+          "NEUGIERIG"
+        ],
+        "carte": {
+          "nom": "SOPHIA",
+          "texte": [
+            "was ich öffne,",
+            "statt zu scrollen."
+          ]
+        }
+      },
+      "pt": {
+        "titre": [
+          "MANTÉM-TE",
+          "CURIOSO"
+        ],
+        "carte": {
+          "nom": "SOPHIA",
+          "texte": [
+            "o que eu abro",
+            "em vez de fazer scroll."
+          ]
+        }
+      },
+      "pt-BR": {
+        "titre": [
+          "CONTINUE",
+          "CURIOSO"
+        ],
+        "carte": {
+          "nom": "SOPHIA",
+          "texte": [
+            "o que eu abro",
+            "em vez de rolar o feed."
+          ]
+        }
+      },
+      "it": {
+        "titre": [
+          "RESTA",
+          "CURIOSO"
+        ],
+        "carte": {
+          "nom": "SOPHIA",
+          "texte": [
+            "quello che apro",
+            "invece di scrollare."
+          ]
+        }
+      },
+      "es-419": {
+        "titre": [
+          "MANTÉN LA",
+          "CURIOSIDAD"
+        ],
+        "carte": {
+          "nom": "SOPHIA",
+          "texte": [
+            "lo que abro",
+            "en lugar de scrollear."
+          ]
+        }
+      },
+      "fr": {
+        "titre": [
+          "RESTE CURIEUX",
+          "CHAQUE JOUR"
+        ],
+        "carte": {
+          "nom": "SOPHIA",
+          "texte": [
+            "ce que j'ouvre",
+            "au lieu de scroller."
+          ]
+        }
+      },
+      "es": {
+        "titre": [
+          "MANTENTE CURIOSO",
+          "CADA DÍA"
+        ],
+        "carte": {
+          "nom": "SOPHIA",
+          "texte": [
+            "lo que abro",
+            "en vez de hacer scroll."
+          ]
+        }
+      },
+      "pl": {
+        "titre": [
+          "BĄDŹ CIEKAWY",
+          "KAŻDEGO DNIA"
+        ],
+        "carte": {
+          "nom": "SOPHIA",
+          "texte": [
+            "co otwieram",
+            "zamiast scrollowania."
+          ]
+        }
+      },
+      "tr": {
+        "titre": [
+          "HER GÜN",
+          "MERAKLI KAL"
+        ],
+        "carte": {
+          "nom": "SOPHIA",
+          "texte": [
+            "kaydırmak yerine",
+            "açtığım şey."
+          ]
+        }
+      },
+      "cs": {
+        "titre": [
+          "BUĎ ZVÍDAVÝ",
+          "KAŽDÝ DEN"
+        ],
+        "carte": {
+          "nom": "SOPHIA",
+          "texte": [
+            "co otevírám",
+            "místo scrollování."
+          ]
+        }
+      },
+      "nl": {
+        "titre": [
+          "BLIJF ELKE DAG",
+          "NIEUWSGIERIG"
+        ],
+        "carte": {
+          "nom": "SOPHIA",
+          "texte": [
+            "wat ik open",
+            "in plaats van te scrollen."
+          ]
+        }
+      },
+      "fi": {
+        "titre": [
+          "PYSY UTELIAANA",
+          "JOKA PÄIVÄ"
+        ],
+        "carte": {
+          "nom": "SOPHIA",
+          "texte": [
+            "mitä avaan",
+            "selaamisen sijaan."
+          ]
+        }
+      },
+      "no": {
+        "titre": [
+          "VÆR NYSGJERRIG",
+          "HVER DAG"
+        ],
+        "carte": {
+          "nom": "SOPHIA",
+          "texte": [
+            "det jeg åpner",
+            "i stedet for å scrolle."
+          ]
+        }
+      }
+    },
+    {
+      "type": "etape",
+      "en": {
+        "titre": [
+          "LEARN TO",
+          "SKATE"
+        ],
+        "video": {
+          "id": "p3NXd3DhH08",
+          "titre": "HOW TO SKATEBOARD FOR BEGINNERS | HOW TO SKATEBOARD EPISODE 1",
+          "chaine": "Braille Skateboarding",
+          "vues": "18M views",
+          "date": "11 years ago",
+          "duree": "5:42",
+          "avatar": "https://yt3.ggpht.com/ytc/AIdro_kFlvVtwzdQv9YAoGyA32hkHC_iTWR1ecYv6T65wl5NRA=s176-c-k-c0x00ffffff-no-rj"
+        }
+      },
+      "de": {
+        "titre": [
+          "LERN",
+          "SKATEBOARDEN"
+        ],
+        "video": {
+          "id": "NYqdWiM-5gc",
+          "titre": "Der Einfachste Weg den Ollie zu lernen! | Skate Tutorial | FriiDon",
+          "chaine": "FRIIDON'T",
+          "vues": "543.400 Aufrufe",
+          "date": "vor 8 Jahren",
+          "duree": "6:25",
+          "avatar": "https://yt3.ggpht.com/Y1uspcUbR2rQGHfWOPHqS6rZMrll594dNx_GvmdxX5imYEoCaKjzRbVnIYJb8aB1sdYBOmL3jg=s176-c-k-c0x00ffffff-no-rj"
+        }
+      },
+      "pt": {
+        "titre": [
+          "APRENDE A",
+          "ANDAR DE SKATE"
+        ],
+        "video": {
+          "id": "Wf6jOfwFC34",
+          "titre": "Como Remar, Fazer Curva e Frear no Skate - Skate para Iniciantes",
+          "chaine": "SKTBR",
+          "vues": "2,5 mi visualizações",
+          "date": "há 7 anos",
+          "duree": "9:55",
+          "avatar": "https://yt3.ggpht.com/ytc/AIdro_ko_SLtLYqoCkYcW0FmH3ZKfeiMxV-Y3RAfFGSQR-RpKA=s176-c-k-c0x00ffffff-no-rj"
+        }
+      },
+      "pt-BR": {
+        "titre": [
+          "APRENDA A",
+          "ANDAR DE SKATE"
+        ],
+        "video": {
+          "id": "2jGYLrqoPxA",
+          "titre": "APRENDA A ANDAR DE SKATE: AULA BÁSICA!",
+          "chaine": "Natan por Aí",
+          "vues": "2,6 mi visualizações",
+          "date": "há 9 anos",
+          "duree": "4:03",
+          "avatar": "https://yt3.ggpht.com/IZzK9T0YHjOBEwmdWlCoLW3uB5Eqx1ZYFUzpeqHUSoL-iIKfA5JsLQOG6V3lqFULewa9MO8D=s176-c-k-c0x00ffffff-no-rj"
+        }
+      },
+      "it": {
+        "titre": [
+          "IMPARA",
+          "LO SKATE"
+        ],
+        "video": {
+          "id": "270o2K0OY00",
+          "titre": "Skateboard: Ecco come iniziare. Tutorial per principianti ITA. Spingere-Frenare-Curvare.",
+          "chaine": "Vagaboarder",
+          "vues": "198K visualizzazioni",
+          "date": "4 anni fa",
+          "duree": "7:33",
+          "avatar": "https://yt3.ggpht.com/3dMrhDth2NIkXiYiPjqgNvBvezLSy38f_rgYrEJuMIwpJfsa63e3JwhhXxhiIdW6TGJOxFDi0w=s176-c-k-c0x00ffffff-no-rj"
+        }
+      },
+      "es-419": {
+        "titre": [
+          "APRENDE",
+          "A PATINAR"
+        ],
+        "video": {
+          "id": "5mPNu20Q6Pg",
+          "titre": "CÓMO PATINAR PARA PRINCIPIANTES",
+          "chaine": "Braille Skateboarding Español",
+          "vues": "4.5 M de vistas",
+          "date": "hace 9 años",
+          "duree": "5:42",
+          "avatar": "https://yt3.ggpht.com/ytc/AIdro_nWvi4JKGe3JAsEtW5tG13upMB9WaM_I_9PbHi7F5vpwg=s176-c-k-c0x00ffffff-no-rj"
+        }
+      },
+      "fr": {
+        "titre": [
+          "APPRENDS",
+          "LE SKATE"
+        ],
+        "video": {
+          "id": "ax2yGNuBTi0",
+          "titre": "COMMENT DÉBUTER LE SKATE ?",
+          "chaine": "Joseph Garbaccio",
+          "vues": "524 k vues",
+          "date": "il y a 5 ans",
+          "duree": "12:28",
+          "avatar": "https://yt3.ggpht.com/ytc/AIdro_nbylc4JeQpMTJ8w0YCvtaySUewhMvHCwHarQDqzczfOA=s176-c-k-c0x00ffffff-no-rj"
+        }
+      },
+      "es": {
+        "titre": [
+          "APRENDE",
+          "A PATINAR"
+        ],
+        "video": {
+          "id": "t-UqQBBg7yc",
+          "titre": "CÓMO ANDAR en SKATE desde CERO! | PARA PRINCIPIANTES",
+          "chaine": "Planeta Skate",
+          "vues": "727 K visualizaciones",
+          "date": "hace 3 años",
+          "duree": "17:13",
+          "avatar": "https://yt3.ggpht.com/utkIPM7ub4yul_ajTZyE-b1s5sQ2eKaEkACF_JQdtC62mort6oUBEAIdEMNRlyHyTYb7yxHJRw=s176-c-k-c0x00ffffff-no-rj"
+        }
+      },
+      "pl": {
+        "titre": [
+          "NAUCZ SIĘ JEŹDZIĆ",
+          "NA DESKOROLCE"
+        ],
+        "video": {
+          "id": "AbtI82HImBU",
+          "titre": "Jak zacząć jeździć na deskorolce?",
+          "chaine": "SkateboardPL",
+          "vues": "42 tys. wyświetleń",
+          "date": "5 lat temu",
+          "duree": "6:51",
+          "avatar": "https://yt3.ggpht.com/MvP7bEeSkHuITV77f0raSQ1Pp33DtSsBkgKXmF2O0nr0ITu1R5kWZkZJ4hKXHXoloMm-BfPkDw=s176-c-k-c0x00ffffff-no-rj"
+        }
+      },
+      "tr": {
+        "titre": [
+          "KAYKAY",
+          "SÜRMEYİ ÖĞREN"
+        ],
+        "video": {
+          "id": "A43lUXTkaCE",
+          "titre": "KAYKAY NASIL KAYILIR?",
+          "chaine": "Tuna Özsoy",
+          "vues": "942 B görüntüleme",
+          "date": "10 yıl önce",
+          "duree": "3:13",
+          "avatar": "https://yt3.ggpht.com/nenigceom6iWbgHKDDqcQtOj7atM6qBNzusi05Hs72M3jaIjlYCbz8KNUmtVe5ujgQVndgeZ0JI=s176-c-k-c0x00ffffff-no-rj"
+        }
+      },
+      "cs": {
+        "titre": [
+          "NAUČ SE JEZDIT",
+          "NA SKATEBOARDU"
+        ],
+        "video": {
+          "id": "peINes1Nqlg",
+          "titre": "Ze skatu UŽ NESPADNEŠ! Tipy na první jízdu👍🛹",
+          "chaine": "Český olympijský tým",
+          "vues": "41 tis. zhlédnutí",
+          "date": "před 6 lety",
+          "duree": "3:25",
+          "avatar": "https://yt3.ggpht.com/4G4g9k7pPjO3-41heY1LjWpFr5lTs_8bsQ2jBWGgt-QK8i1A5EswLUpGV7QLnWJ2K5SgaD-jsQ=s176-c-k-c0x00ffffff-no-rj"
+        }
+      },
+      "nl": {
+        "titre": [
+          "LEER",
+          "SKATEBOARDEN"
+        ],
+        "video": {
+          "id": "2AlMbZ0jA-s",
+          "titre": "Leren skateboarden: Les 1",
+          "chaine": "Skate Vlaanderen",
+          "vues": "82K weergaven",
+          "date": "6 jaar geleden",
+          "duree": "8:36",
+          "avatar": "https://yt3.ggpht.com/ytc/AIdro_kCKn6LQ-edV0C5Vz_zf_yCojT6qcZROEClBPxIDd8zIg=s176-c-k-c0x00ffffff-no-rj"
+        }
+      },
+      "fi": {
+        "titre": [
+          "OPI",
+          "SKEITTAAMAAN"
+        ],
+        "video": {
+          "id": "qv1VGlIMGj0",
+          "titre": "SKEITTAAMISEN PERUSTEET",
+          "chaine": "FromTheBushes",
+          "vues": "288 t. katselukertaa",
+          "date": "10 vuotta sitten",
+          "duree": "6.05",
+          "avatar": "https://yt3.ggpht.com/qW9VOd1zzLlsZgjVN06y1jTHmR_etNJXAYhNm4Mbq1osVCfouY0rvLUjBOqnxXfG8S-_ffH_6g=s176-c-k-c0x00ffffff-no-rj"
+        }
+      },
+      "no": {
+        "titre": [
+          "LÆR DEG Å GÅ",
+          "PÅ SKØYTER"
+        ],
+        "video": {
+          "id": "4BF3UQnFpXg",
+          "titre": "Lær riktig teknikk på skøyter",
+          "chaine": "coopnorge",
+          "vues": "25k avspillinger",
+          "date": "for 8 år siden",
+          "duree": "0:44",
+          "avatar": "https://yt3.ggpht.com/ytc/AIdro_kpoOA1-66uyk8qcc6HoaRhc_csFuPTeVefoEYYlfkVui0=s176-c-k-c0x00ffffff-no-rj"
+        }
+      }
     }
-   },
-   "de": {
-    "titre": [
-     "LERN",
-     "SKATEBOARDEN"
-    ],
-    "video": {
-     "id": "NYqdWiM-5gc",
-     "titre": "Der Einfachste Weg den Ollie zu lernen! | Skate Tutorial | FriiDon",
-     "chaine": "FRIIDON'T",
-     "vues": "543.400 Aufrufe",
-     "date": "vor 8 Jahren",
-     "duree": "6:25",
-     "avatar": "https://yt3.ggpht.com/Y1uspcUbR2rQGHfWOPHqS6rZMrll594dNx_GvmdxX5imYEoCaKjzRbVnIYJb8aB1sdYBOmL3jg=s176-c-k-c0x00ffffff-no-rj"
-    }
-   },
-   "pt": {
-    "titre": [
-     "APRENDE A",
-     "ANDAR DE SKATE"
-    ],
-    "video": {
-     "id": "Wf6jOfwFC34",
-     "titre": "Como Remar, Fazer Curva e Frear no Skate - Skate para Iniciantes",
-     "chaine": "SKTBR",
-     "vues": "2,5 mi visualizações",
-     "date": "há 7 anos",
-     "duree": "9:55",
-     "avatar": "https://yt3.ggpht.com/ytc/AIdro_ko_SLtLYqoCkYcW0FmH3ZKfeiMxV-Y3RAfFGSQR-RpKA=s176-c-k-c0x00ffffff-no-rj"
-    }
-   },
-   "pt-BR": {
-    "titre": [
-     "APRENDA A",
-     "ANDAR DE SKATE"
-    ],
-    "video": {
-     "id": "2jGYLrqoPxA",
-     "titre": "APRENDA A ANDAR DE SKATE: AULA BÁSICA!",
-     "chaine": "Natan por Aí",
-     "vues": "2,6 mi visualizações",
-     "date": "há 9 anos",
-     "duree": "4:03",
-     "avatar": "https://yt3.ggpht.com/IZzK9T0YHjOBEwmdWlCoLW3uB5Eqx1ZYFUzpeqHUSoL-iIKfA5JsLQOG6V3lqFULewa9MO8D=s176-c-k-c0x00ffffff-no-rj"
-    }
-   },
-   "it": {
-    "titre": [
-     "IMPARA",
-     "LO SKATE"
-    ],
-    "video": {
-     "id": "270o2K0OY00",
-     "titre": "Skateboard: Ecco come iniziare. Tutorial per principianti ITA. Spingere-Frenare-Curvare.",
-     "chaine": "Vagaboarder",
-     "vues": "198K visualizzazioni",
-     "date": "4 anni fa",
-     "duree": "7:33",
-     "avatar": "https://yt3.ggpht.com/3dMrhDth2NIkXiYiPjqgNvBvezLSy38f_rgYrEJuMIwpJfsa63e3JwhhXxhiIdW6TGJOxFDi0w=s176-c-k-c0x00ffffff-no-rj"
-    }
-   },
-   "es-419": {
-    "titre": [
-     "APRENDE",
-     "A PATINAR"
-    ],
-    "video": {
-     "id": "5mPNu20Q6Pg",
-     "titre": "CÓMO PATINAR PARA PRINCIPIANTES",
-     "chaine": "Braille Skateboarding Español",
-     "vues": "4.5 M de vistas",
-     "date": "hace 9 años",
-     "duree": "5:42",
-     "avatar": "https://yt3.ggpht.com/ytc/AIdro_nWvi4JKGe3JAsEtW5tG13upMB9WaM_I_9PbHi7F5vpwg=s176-c-k-c0x00ffffff-no-rj"
-    }
-   },
-   "fr": {
-    "titre": [
-     "APPRENDS",
-     "LE SKATE"
-    ],
-    "video": {
-     "id": "ax2yGNuBTi0",
-     "titre": "COMMENT DÉBUTER LE SKATE ?",
-     "chaine": "Joseph Garbaccio",
-     "vues": "524 k vues",
-     "date": "il y a 5 ans",
-     "duree": "12:28",
-     "avatar": "https://yt3.ggpht.com/ytc/AIdro_nbylc4JeQpMTJ8w0YCvtaySUewhMvHCwHarQDqzczfOA=s176-c-k-c0x00ffffff-no-rj"
-    }
-   },
-   "es": {
-    "titre": [
-     "APRENDE",
-     "A PATINAR"
-    ],
-    "video": {
-     "id": "t-UqQBBg7yc",
-     "titre": "CÓMO ANDAR en SKATE desde CERO! | PARA PRINCIPIANTES",
-     "chaine": "Planeta Skate",
-     "vues": "727 K visualizaciones",
-     "date": "hace 3 años",
-     "duree": "17:13",
-     "avatar": "https://yt3.ggpht.com/utkIPM7ub4yul_ajTZyE-b1s5sQ2eKaEkACF_JQdtC62mort6oUBEAIdEMNRlyHyTYb7yxHJRw=s176-c-k-c0x00ffffff-no-rj"
-    }
-   },
-   "pl": {
-    "titre": [
-     "NAUCZ SIĘ JEŹDZIĆ",
-     "NA DESKOROLCE"
-    ],
-    "video": {
-     "id": "AbtI82HImBU",
-     "titre": "Jak zacząć jeździć na deskorolce?",
-     "chaine": "SkateboardPL",
-     "vues": "42 tys. wyświetleń",
-     "date": "5 lat temu",
-     "duree": "6:51",
-     "avatar": "https://yt3.ggpht.com/MvP7bEeSkHuITV77f0raSQ1Pp33DtSsBkgKXmF2O0nr0ITu1R5kWZkZJ4hKXHXoloMm-BfPkDw=s176-c-k-c0x00ffffff-no-rj"
-    }
-   },
-   "tr": {
-    "titre": [
-     "KAYKAY",
-     "SÜRMEYİ ÖĞREN"
-    ],
-    "video": {
-     "id": "A43lUXTkaCE",
-     "titre": "KAYKAY NASIL KAYILIR?",
-     "chaine": "Tuna Özsoy",
-     "vues": "942 B görüntüleme",
-     "date": "10 yıl önce",
-     "duree": "3:13",
-     "avatar": "https://yt3.ggpht.com/nenigceom6iWbgHKDDqcQtOj7atM6qBNzusi05Hs72M3jaIjlYCbz8KNUmtVe5ujgQVndgeZ0JI=s176-c-k-c0x00ffffff-no-rj"
-    }
-   },
-   "cs": {
-    "titre": [
-     "NAUČ SE JEZDIT",
-     "NA SKATEBOARDU"
-    ],
-    "video": {
-     "id": "peINes1Nqlg",
-     "titre": "Ze skatu UŽ NESPADNEŠ! Tipy na první jízdu👍🛹",
-     "chaine": "Český olympijský tým",
-     "vues": "41 tis. zhlédnutí",
-     "date": "před 6 lety",
-     "duree": "3:25",
-     "avatar": "https://yt3.ggpht.com/4G4g9k7pPjO3-41heY1LjWpFr5lTs_8bsQ2jBWGgt-QK8i1A5EswLUpGV7QLnWJ2K5SgaD-jsQ=s176-c-k-c0x00ffffff-no-rj"
-    }
-   },
-   "nl": {
-    "titre": [
-     "LEER",
-     "SKATEBOARDEN"
-    ],
-    "video": {
-     "id": "2AlMbZ0jA-s",
-     "titre": "Leren skateboarden: Les 1",
-     "chaine": "Skate Vlaanderen",
-     "vues": "82K weergaven",
-     "date": "6 jaar geleden",
-     "duree": "8:36",
-     "avatar": "https://yt3.ggpht.com/ytc/AIdro_kCKn6LQ-edV0C5Vz_zf_yCojT6qcZROEClBPxIDd8zIg=s176-c-k-c0x00ffffff-no-rj"
-    }
-   }
-  }
- ]
+  ]
 }

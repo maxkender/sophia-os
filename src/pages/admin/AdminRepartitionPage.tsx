@@ -46,6 +46,7 @@ import {
 } from "@/features/moteur/repartition/apiRepartition";
 import { candidatesRepartition } from "@/features/moteur/repartition/candidates";
 import { CarteFileLabels } from "@/features/moteur/repartition/CarteFileLabels";
+import { CarteLangues } from "@/features/moteur/repartition/CarteLangues";
 import { CartePodz } from "@/features/moteur/repartition/CartePodz";
 import { lirePaliersPodz } from "@/features/moteur/repartition/paliersPodz";
 import { ReaffectationLabelFerme } from "@/features/moteur/repartition/ReaffectationLabelFerme";
@@ -96,6 +97,8 @@ import { cn } from "@/lib/utils";
  *      éditable, face au réel) ;
  *   3. où partiront les prochains comptes, MARCHÉ PAR MARCHÉ (application et
  *      label du prochain, composition des vingt suivants) ;
+ *   3 bis. la même chose LANGUE PAR LANGUE, pays confondus : les comptes de
+ *      chaque label dans chaque langue, et ceux qui y manquent de contenus ;
  *   4. l'état des LABELS d'une application (réserve, performance, décision).
  * Puis la File, qui force la main au moteur, et les réglages fins, repliés.
  *
@@ -318,6 +321,12 @@ export function AdminRepartitionPage() {
             reglages={reglages.data}
             file={reglagesOs.data?.file_labels_comptes}
             labelsPod={labelsPod}
+          />
+          <CarteLangues
+            applications={candidates}
+            applicationParDefaut={applicationId}
+            marchesParApp={marchesParApp}
+            reglages={reglages.data}
           />
           <CarteLabels
             applications={candidates}

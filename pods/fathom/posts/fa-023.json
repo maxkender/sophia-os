@@ -14,7 +14,9 @@
   "fr": "5 sujets passionnants à creuser",
   "es": "5 temas fascinantes para investigar",
   "fi": "5 kaninkoloa, joihin kannattaa pudota",
-  "no": "5 kaninhull verdt å falle ned i"
+  "no": "5 kaninhull verdt å falle ned i",
+  "et": "5 teemat, millesse tasub sukelduda",
+  "lt": "5 temos, į kurias verta pasinerti"
  },
  "legendes": {
   "en": "5 Rabbit Holes Worth Going Down #rabbithole #learnontiktok #curiosity",
@@ -25,13 +27,15 @@
   "fr": "5 sujets passionnants à creuser #apprendresurtiktok #curiosité #culture",
   "es": "5 temas fascinantes para investigar #aprendeentiktok #curiosidades #cultura",
   "fi": "5 kaninkoloa, joihin kannattaa pudota #tiede #itsensäkehittäminen #oppiminen",
-  "no": "5 kaninhull verdt å falle ned i #vitenskap #selvutvikling #læring"
+  "no": "5 kaninhull verdt å falle ned i #vitenskap #selvutvikling #læring",
+  "et": "5 teemat, millesse tasub sukelduda #teadmised #uudishimu #õppimine",
+  "lt": "5 temos, į kurias verta pasinerti #žinios #smalsumas #mokymasis"
  },
  "musique": {
   "titre": "audio originale",
   "url": "https://www.tiktok.com/music/audio-originale-7637183379980471062"
  },
- "notes": "Variante de fa-011. cta B. Sophia à l'étape 3 « A NEW RABBIT HOLE EVERY DAY ». Pas d'UnSwipe. Autres sujets (GPS, internet, avion, paradoxe de Fermi), autres vidéos. en, de et pt (Portugal). 29/11 : ajouté en fi et no ; faute de vidéos natives en no, le GPS devient les aurores boréales, internet les trous noirs et le paradoxe de Fermi l’expédition Kon-Tiki",
+ "notes": "Variante de fa-011. cta B. Sophia à l'étape 3 « A NEW RABBIT HOLE EVERY DAY ». Pas d'UnSwipe. Autres sujets (GPS, internet, avion, paradoxe de Fermi), autres vidéos. en, de et pt (Portugal). 29/11 : ajouté en fi et no ; faute de vidéos natives en no, le GPS devient les aurores boréales, internet les trous noirs et le paradoxe de Fermi l’expédition Kon-Tiki 29/11 : ajouté en et et lt ; faute de vidéos natives, les sujets changent : en et le ciel bleu, internet, la turbulence, le cerveau ; en lt l'origine de l'univers, le cerveau, le trou noir et le paradoxe de Fermi.",
  "slides": [
   {
    "type": "couverture",
@@ -162,6 +166,30 @@
      ],
      "VERDT Å",
      "FALLE NED I"
+    ]
+   },
+   "et": {
+    "lignes": [
+     [
+      {
+       "t": "5 TEEMAT",
+       "bronze": true
+      }
+     ],
+     "MILLESSE TASUB",
+     "SUKELDUDA"
+    ]
+   },
+   "lt": {
+    "lignes": [
+     [
+      {
+       "t": "5 TEMOS",
+       "bronze": true
+      }
+     ],
+     "Į KURIAS VERTA",
+     "PASINERTI"
     ]
    }
   },
@@ -301,6 +329,36 @@
      "duree": "4:45",
      "avatar": "https://yt3.ggpht.com/ytc/AIdro_kuJyUBtiNjGaqtFqDD5gMlQYNPIZv5pHBGOXSdF51XMAc=s176-c-k-c0x00ffffff-no-rj"
     }
+   },
+   "et": {
+    "titre": [
+     "MIKS TAEVAS",
+     "ON SININE"
+    ],
+    "video": {
+     "id": "rQDE77fbgZU",
+     "titre": "Laps küsib, teadlane vastab: miks taevas on sinine?",
+     "chaine": "Eesti Teaduste Akadeemia",
+     "vues": "334 vaatamist",
+     "date": "6 aasta eest",
+     "duree": "5:15",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_kJXcWZzxlPM039s9JdQIYRk_tV9OL09aiD7Yl3WTvhMkY=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "lt": {
+    "titre": [
+     "KAIP ATSIRADO",
+     "VISATA"
+    ],
+    "video": {
+     "id": "XSfQiXU8BA0",
+     "titre": "Kaip ir iš kur viskas atsirado? - Visatos pradžia",
+     "chaine": "TreciaLentyna",
+     "vues": "158 tūkst. peržiūrų",
+     "date": "prieš 8 metus",
+     "duree": "05:31",
+     "avatar": "https://yt3.ggpht.com/qaqczMZkb_7nrvVUooXF94t4WhwfLaBOmu8JGC-qGZle-v6UenO4U_lVna_xFkh5gYmgT27Kpw=s176-c-k-c0x00ffffff-no-rj"
+    }
    }
   },
   {
@@ -439,6 +497,36 @@
      "duree": "15:45",
      "avatar": "https://yt3.ggpht.com/ytc/AIdro_nKyVhso_Gq4m6ClxgLsb4GW60x_-8CVURWzYhZyqzb_r4=s176-c-k-c0x00ffffff-no-rj"
     }
+   },
+   "et": {
+    "titre": [
+     "KUIDAS INTERNET",
+     "TEGELIKULT TÖÖTAB"
+    ],
+    "video": {
+     "id": "ej0D-0ojQxQ",
+     "titre": "Kuidas internet töötab? / How Does the Internet Work?",
+     "chaine": "Eesti Interneti SA",
+     "vues": "8,2 tuh vaatamist",
+     "date": "5 kuu eest",
+     "duree": "5:29",
+     "avatar": "https://yt3.ggpht.com/gquE35VvKLq38XGUpgbk4LUfMYmM3dMLACrDxErYa60a0j5AyCgCOPS20pLnu2pCgmJndjvIeQ=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "lt": {
+    "titre": [
+     "KAIP IŠ TIESŲ",
+     "VEIKIA SMEGENYS"
+    ],
+    "video": {
+     "id": "Dghd3yTy4nc",
+     "titre": "Smegenys || Dabar žinai # 11",
+     "chaine": "Mokslo sriuba",
+     "vues": "16 tūkst. peržiūrų",
+     "date": "prieš 5 metus",
+     "duree": "05:20",
+     "avatar": "https://yt3.ggpht.com/3P0vq4657VLt1j9E88_oogXjdb97QgbFNJTRZjAlIJngbpNuQFcy65PfDEfO_2N3Ypd-YRZ5=s176-c-k-c0x00ffffff-no-rj"
+    }
    }
   },
   {
@@ -558,6 +646,32 @@
      "texte": [
       "5 minutter om dagen",
       "for å kunne litt om alt."
+     ]
+    }
+   },
+   "et": {
+    "titre": [
+     "UUS TEEMA",
+     "IGA PÄEV"
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "5 minutit päevas,",
+      "et teada natuke kõigest."
+     ]
+    }
+   },
+   "lt": {
+    "titre": [
+     "NAUJA TEMA",
+     "KASDIEN"
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "5 minutės per dieną,",
+      "kad žinotum po truputį apie viską."
      ]
     }
    }
@@ -698,6 +812,36 @@
      "duree": "4:39",
      "avatar": "https://yt3.ggpht.com/ytc/AIdro_kVXWi3R6K1w8JKMGdo9yFLvdAqNUj8Xwsg4wdAc7tPhg=s176-c-k-c0x00ffffff-no-rj"
     }
+   },
+   "et": {
+    "titre": [
+     "MIS PÕHJUSTAB",
+     "TURBULENTSI"
+    ],
+    "video": {
+     "id": "9yX2zpNXuwc",
+     "titre": "Mis põhjustab turbulentsi ja kas see on reisijatele ohtlik?",
+     "chaine": "Eesti Lennuakadeemia",
+     "vues": "21 tuh vaatamist",
+     "date": "4 aasta eest",
+     "duree": "1:23",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_lAXuGrMwCYT1PnDn0sNiyTebI8LCjtoTQsSLcN02aFsW0=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "lt": {
+    "titre": [
+     "KAS BŪTŲ, JEI ATSIRASTŲ",
+     "JUODOJI SKYLĖ"
+    ],
+    "video": {
+     "id": "L89xwvEDp-M",
+     "titre": "Kas bus, jei mūsų saulės sistemoje atsiras juodoji skylė?",
+     "chaine": "LifeStyle LT",
+     "vues": "79 tūkst. peržiūrų",
+     "date": "prieš 6 metus",
+     "duree": "03:59",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_lzDyWML6xLzarLX08p3bLO2BRqKspd-EEvmbJqp5SxSQ=s176-c-k-c0x00ffffff-no-rj"
+    }
    }
   },
   {
@@ -835,6 +979,36 @@
      "date": "for 9 md. siden",
      "duree": "8:13",
      "avatar": "https://yt3.ggpht.com/MggeVBiVb_kC4i_hLDY3wNt_qWeCbjeYipnKY_dq45RchzMvBcX_B8IsyFhcN1Zb5vf99vWiUQ=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "et": {
+    "titre": [
+     "KUIDAS SINU",
+     "AJU ÕPIB"
+    ],
+    "video": {
+     "id": "VcYcJFU-f64",
+     "titre": "#279 Jaan Aru - Kuidas mu aju õpib ehk kuidas paremini õppida?",
+     "chaine": "Tagasi Kooli",
+     "vues": "28 tuh vaatamist",
+     "date": "Otseülekanne toimus 4 a eest",
+     "duree": "20:21",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_kBd6KM7opn7VH-bfJWj4_9WQzDOwPKm2WsNpKHb73cWPw=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "lt": {
+    "titre": [
+     "KUR VISI",
+     "ATEIVIAI?"
+    ],
+    "video": {
+     "id": "LNNEfF7qAVQ",
+     "titre": "Aidas Sadauskas - Fermi paradoksas ir kurgi visi ateiviai? || Mokslo sriubos podkastas #84",
+     "chaine": "Mokslo sriuba",
+     "vues": "51 tūkst. peržiūrų",
+     "date": "prieš 6 metus",
+     "duree": "50:12",
+     "avatar": "https://yt3.ggpht.com/3P0vq4657VLt1j9E88_oogXjdb97QgbFNJTRZjAlIJngbpNuQFcy65PfDEfO_2N3Ypd-YRZ5=s176-c-k-c0x00ffffff-no-rj"
     }
    }
   }

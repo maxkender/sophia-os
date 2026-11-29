@@ -287,6 +287,10 @@ function faux(tables: Record<string, Record<string, unknown>[]>) {
         select: () => q,
         eq: (c: string, v: unknown) => ((lignes = lignes.filter((l) => l[c] === v)), q),
         in: (c: string, vs: unknown[]) => ((lignes = lignes.filter((l) => vs.includes(l[c]))), q),
+        // Pagination keyset (lireTout) : gt / order / limit.
+        gt: (c: string, v: unknown) => ((lignes = lignes.filter((l) => String(l[c]) > String(v))), q),
+        order: (c: string) => ((lignes = [...lignes].sort((a, b) => String(a[c]).localeCompare(String(b[c])))), q),
+        limit: (n: number) => ((lignes = lignes.slice(0, n)), q),
         then: (ok: (r: { data: unknown; error: null }) => unknown) => Promise.resolve(ok({ data: lignes, error: null })),
       };
       return q;
@@ -436,6 +440,9 @@ function fauxEtat(tables: Record<string, L[]>, ecrits: Ecrit[]) {
       const q = {
         select: () => q,
         limit: () => q,
+        // Pagination keyset (lireTout) : sans effet sur ces petits jeux de lignes, triés à la main.
+        order: () => q,
+        gt: (c: string, v: unknown) => (filtres.push((l) => String(l[c]) > String(v)), q),
         eq: (c: string, v: unknown) => (filtres.push((l) => l[c] === v), q),
         in: (c: string, vs: unknown[]) => (filtres.push((l) => vs.includes(l[c])), q),
         update: (v: unknown) => ((op = "update"), (valeurs = v), q),

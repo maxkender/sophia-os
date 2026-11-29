@@ -3782,11 +3782,20 @@ async function contexteRegle(
   supabase: Supabase,
   languesPays: { pays: string | null; langue: string | null }[],
 ): Promise<Pick<InfosApi, "hms_regle" | "pays_fermes" | "langue_de">> {
-  const [{ data: roles }, { data: zones }, { data: fermes }, { data: actifs }] = await Promise.all([
+  const [{ data: roles }, { data: zones }, { data: fermes }, actifs] = await Promise.all([
     supabase.from("user_roles").select("user_id").eq("role", "hiring_manager"),
     supabase.from("hm_pays").select("pays, hm_id").not("hm_id", "is", null),
     supabase.from("parrainage_pays").select("pays").eq("recrutement_ouvert", false),
-    supabase.from("profiles").select("manager_id").eq("is_active", true).not("manager_id", "is", null),
+    // 29/11 : paginée, plus de 1000 posteurs actifs avec une HM (plafond PostgREST).
+    lireTout<{ id: string; manager_id: string | null }>(
+      "Posteurs actifs par HM",
+      (curseur, taille) => {
+        let q = supabase.from("profiles").select("id, manager_id").eq("is_active", true).not("manager_id", "is", null);
+        if (curseur) q = q.gt("id", curseur.id);
+        return q.order("id", { ascending: true }).limit(taille);
+      },
+      { ancre: (p) => p.id },
+    ),
   ]);
   const ids = (roles ?? []).map((r) => String(r.user_id));
   const { data: profils } = ids.length

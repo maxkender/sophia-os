@@ -1,0 +1,617 @@
+{
+ "id": "pt-030",
+ "titre": {
+  "en": "hobbies for a brain that never gets bored",
+  "fr": "hobbies pour un cerveau qui ne s'ennuie jamais",
+  "es": "hobbies para un cerebro que nunca se aburre",
+  "es-419": "hobbies para un cerebro que nunca se aburre",
+  "it": "hobby per un cervello che non si annoia mai",
+  "tr": "asla sıkılmayan bir beyin için hobiler",
+  "pt-BR": "hobbies pra um cérebro que nunca fica entediado",
+  "sl": "hobiji za možgane, ki jim ni nikoli dolgčas",
+  "de": "hobbys für ein gehirn, das sich nie langweilt",
+  "sk": "hobby pre mozog, ktorý sa nikdy nenudí",
+  "sv": "hobbys för en hjärna som aldrig blir uttråkad"
+ },
+ "legendes": {
+  "en": "a busy brain just needs better things to chew on. save one for tonight <3 #girlblogger #hobbies #learning #cozy #booktok",
+  "fr": "un cerveau occupé a juste besoin de meilleures choses à mâcher. garde-en une pour ce soir <3 #girlblogger #hobbies #apprendre #cozy #booktok",
+  "es": "un cerebro inquieto solo necesita mejores cosas en las que pensar. guarda una para esta noche <3 #girlblogger #hobbies #aprender #cozy #booktok",
+  "es-419": "un cerebro inquieto solo necesita mejores cosas en qué pensar. guarda una para esta noche <3 #girlblogger #hobbies #aprender #cozy #booktok",
+  "it": "un cervello irrequieto ha solo bisogno di cose migliori su cui pensare. salvane una per stasera <3 #girlblogger #hobby #imparare #cozy #booktok",
+  "tr": "meşgul bir beynin sadece düşünecek daha iyi şeylere ihtiyacı var. bu akşam için birini kaydet <3 #girlblogger #hobiler #öğrenmek #cozy #booktok",
+  "pt-BR": "um cérebro inquieto só precisa de coisas melhores pra pensar. salva uma pra hoje à noite <3 #girlblogger #hobbies #aprender #cozy #booktok",
+  "sl": "zaposlena glava potrebuje le boljše stvari za premlevanje. eno shrani za nocoj <3 #girlblogger #hobiji #učenje #cozy #booktok",
+  "de": "ein unruhiger kopf braucht nur bessere dinge zum nachdenken. speicher dir eins für heute abend <3 #girlblogger #hobbys #lernen #cozy #booktok",
+  "sk": "zaneprázdnený mozog len potrebuje lepšie veci na premýšľanie. jeden si ulož na dnes večer <3 #girlblogger #hobby #ucenie #cozy #booktok",
+  "sv": "en upptagen hjärna behöver bara bättre saker att tugga på. spara en till ikväll <3 #girlblogger #hobbys #lärande #cozy #booktok"
+ },
+ "musique": {
+  "titre": "bleu de nuit",
+  "url": "https://www.tiktok.com/music/bleu-de-nuit-7617883902271457297"
+ },
+ "notes": "Déclinaison G1 (BLEO, 29/11) de pt-003 « hobbies for a brain that never gets bored » (famille : es 1,9 k r 1,63 ; en 1,1 k r 1,42), titre du parent mot pour mot. Tout le reste change : autres éléments (une ouverture d'échecs, la partie italienne, vraie : 1.e4 e5 2.Cf3 Cc6 3.Fc4 ; un puzzle sur la table ; Sophia ; un gros classique au coin du feu, guerre et paix, plus de 1 200 pages : vingt pages par soir, fini avant le printemps ; un carnet de questions), autres photos (neuves), cta B (pt-003 avait cta C).",
+ "banque": {
+  "images/banque/couv-livre-lunettes-oreiller.jpg": "b7fe2c11-15fd-40ce-90ad-76f9e297f449",
+  "images/banque/couv-echecs-blancs-bougie.jpg": "dd47409e-169b-4175-9702-a663f6007ae8",
+  "images/banque/echecs-cafe-bois.jpg": "fbf2f3c5-4afb-4e45-b5a2-1ecedb5ce7c7",
+  "images/banque/echecs-table.jpg": "68cb3f6d-89f5-4031-a1ae-e1c42c443178",
+  "images/banque/puzzle-cafe.jpg": "b758ca99-3bec-4701-8856-691c24e49439",
+  "images/banque/puzzle-fleurs.jpg": "27c54892-cdb0-457d-a9eb-2867176bc573",
+  "images/banque/lampe-sombre.jpg": "1213b401-ba4f-4ec7-b041-74d0a01ac42c",
+  "images/banque/lampe-livre-chevet.jpg": "5cc4ea21-3ef0-48b1-8050-73e92ceb8123",
+  "images/banque/bibliotheque-cheminee.jpg": "459171e2-e107-47f0-8fab-a683a421ca4e",
+  "images/banque/carnet-rouge-stylo.jpg": "3a109284-ab30-42cf-b670-a81406294be9",
+  "images/banque/main-ecrit-the.jpg": "11b8c61f-c202-40e5-9697-0b6fef32c8c2"
+ },
+ "slides": [
+  {
+   "type": "couverture",
+   "photos": [
+    {
+     "image": "images/banque/couv-livre-lunettes-oreiller.jpg",
+     "x": 560,
+     "y": 94,
+     "l": 520,
+     "h": 800
+    },
+    {
+     "image": "images/banque/couv-echecs-blancs-bougie.jpg",
+     "x": 0,
+     "y": 850,
+     "l": 660,
+     "h": 560
+    }
+   ],
+   "titre": {
+    "cx": 282,
+    "base": 560
+   },
+   "en": {
+    "titre": "hobbies for a brain\nthat never gets\nbored"
+   },
+   "fr": {
+    "titre": "hobbies pour un\ncerveau qui ne\ns'ennuie jamais"
+   },
+   "es": {
+    "titre": "hobbies para un\ncerebro que nunca\nse aburre"
+   },
+   "es-419": {
+    "titre": "hobbies para un\ncerebro que nunca\nse aburre"
+   },
+   "it": {
+    "titre": "hobby per un\ncervello che non\nsi annoia mai"
+   },
+   "tr": {
+    "titre": "asla sıkılmayan\nbir beyin için\nhobiler"
+   },
+   "pt-BR": {
+    "titre": "hobbies pra um\ncérebro que nunca\nfica entediado"
+   },
+   "sl": {
+    "titre": "hobiji za možgane,\nki jim ni nikoli\ndolgčas"
+   },
+   "de": {
+    "titre": "hobbys für ein\ngehirn, das sich\nnie langweilt"
+   },
+   "sk": {
+    "titre": "hobby pre mozog,\nktorý sa nikdy\nnenudí"
+   },
+   "sv": {
+    "titre": "hobbys för en hjärna\nsom aldrig blir\nuttråkad"
+   }
+  },
+  {
+   "type": "element",
+   "photos": [
+    {
+     "image": "images/banque/echecs-cafe-bois.jpg",
+     "format": "paysage"
+    },
+    {
+     "image": "images/banque/echecs-table.jpg",
+     "format": "portrait"
+    }
+   ],
+   "en": {
+    "titre": "1. one chess opening",
+    "paragraphes": [
+     "Learn one opening properly, like the italian game, and play it in every game for a month.",
+     "You stop moving pieces at random, and your brain starts thinking three moves ahead"
+    ]
+   },
+   "fr": {
+    "titre": "1. une ouverture aux échecs",
+    "paragraphes": [
+     "Apprends une ouverture correctement, comme la partie italienne, et joue-la à chaque partie pendant un mois.",
+     "Tu arrêtes de bouger les pièces au hasard, et ton cerveau commence à penser trois coups à l'avance"
+    ]
+   },
+   "es": {
+    "titre": "1. una apertura de ajedrez",
+    "paragraphes": [
+     "Aprende bien una apertura, como la italiana, y júgala en todas tus partidas durante un mes.",
+     "Dejas de mover piezas al azar, y tu cerebro empieza a pensar tres jugadas por delante"
+    ]
+   },
+   "es-419": {
+    "titre": "1. una apertura de ajedrez",
+    "paragraphes": [
+     "Aprende bien una apertura, como la italiana, y júgala en todas tus partidas durante un mes.",
+     "Dejas de mover piezas al azar, y tu cerebro empieza a pensar tres jugadas adelante"
+    ]
+   },
+   "it": {
+    "titre": "1. un'apertura di scacchi",
+    "paragraphes": [
+     "Impara bene un'apertura, come la partita italiana, e giocala in ogni partita per un mese.",
+     "Smetti di muovere i pezzi a caso, e il cervello inizia a pensare tre mosse avanti"
+    ]
+   },
+   "tr": {
+    "titre": "1. bir satranç açılışı",
+    "paragraphes": [
+     "İtalyan oyunu gibi bir açılışı doğru dürüst öğren ve bir ay boyunca her oyunda onu oyna.",
+     "Taşları rastgele oynatmayı bırakırsın, ve beynin üç hamle ilerisini düşünmeye başlar"
+    ]
+   },
+   "pt-BR": {
+    "titre": "1. uma abertura de xadrez",
+    "paragraphes": [
+     "Aprende direito uma abertura, tipo a italiana, e joga ela em todas as partidas por um mês.",
+     "Você para de mexer as peças à toa, e seu cérebro começa a pensar três lances à frente"
+    ]
+   },
+   "sl": {
+    "titre": "1. ena šahovska otvoritev",
+    "paragraphes": [
+     "Pravilno se nauči eno otvoritev, recimo italijansko, in jo en mesec igraj v vsaki partiji.",
+     "Nehaš premikati figure naključno, in glava začne razmišljati tri poteze vnaprej"
+    ]
+   },
+   "de": {
+    "titre": "1. eine schacheröffnung",
+    "paragraphes": [
+     "Lern eine eröffnung richtig, zum beispiel die italienische partie, und spiel sie einen monat lang in jeder partie.",
+     "Du schiebst die figuren nicht mehr wahllos, und dein kopf denkt drei züge voraus"
+    ]
+   },
+   "sk": {
+    "titre": "1. jedno šachové otvorenie",
+    "paragraphes": [
+     "Nauč sa poriadne jedno otvorenie, napríklad taliansku hru, a mesiac ho hraj v každej partii.",
+     "Prestaneš ťahať figúrkami naslepo, a mozog začne myslieť tri ťahy dopredu"
+    ]
+   },
+   "sv": {
+    "titre": "1. en schacköppning",
+    "paragraphes": [
+     "Lär dig en öppning ordentligt, som italienskt parti, och spela den i varje parti i en månad.",
+     "Du slutar flytta pjäser på måfå, och hjärnan börjar tänka tre drag framåt"
+    ]
+   }
+  },
+  {
+   "type": "element",
+   "photos": [
+    {
+     "image": "images/banque/puzzle-cafe.jpg",
+     "format": "paysage"
+    },
+    {
+     "image": "images/banque/puzzle-fleurs.jpg",
+     "format": "portrait"
+    }
+   ],
+   "en": {
+    "titre": "2. a puzzle on the table",
+    "paragraphes": [
+     "Keep a thousand-piece puzzle on the table all month and do ten minutes whenever you walk past.",
+     "It quiets your head, and your eyes start seeing patterns everywhere"
+    ]
+   },
+   "fr": {
+    "titre": "2. un puzzle sur la table",
+    "paragraphes": [
+     "Laisse un puzzle de mille pièces sur la table tout le mois et fais-en dix minutes chaque fois que tu passes devant.",
+     "Ça calme ta tête, et tes yeux commencent à voir des motifs partout"
+    ]
+   },
+   "es": {
+    "titre": "2. un puzle en la mesa",
+    "paragraphes": [
+     "Deja un puzle de mil piezas en la mesa todo el mes y haz diez minutos cada vez que pases por delante.",
+     "Te calma la cabeza, y tus ojos empiezan a ver patrones en todas partes"
+    ]
+   },
+   "es-419": {
+    "titre": "2. un rompecabezas en la mesa",
+    "paragraphes": [
+     "Deja un rompecabezas de mil piezas en la mesa todo el mes y dedícale diez minutos cada vez que pases.",
+     "Te calma la cabeza, y tus ojos empiezan a ver patrones en todos lados"
+    ]
+   },
+   "it": {
+    "titre": "2. un puzzle sul tavolo",
+    "paragraphes": [
+     "Tieni un puzzle da mille pezzi sul tavolo tutto il mese e fanne dieci minuti ogni volta che ci passi davanti.",
+     "Ti calma la testa, e gli occhi iniziano a vedere schemi ovunque"
+    ]
+   },
+   "tr": {
+    "titre": "2. masada bir yapboz",
+    "paragraphes": [
+     "Bin parçalık bir yapbozu ay boyunca masada tut ve önünden her geçtiğinde on dakika uğraş.",
+     "Kafanı sakinleştirir, ve gözlerin her yerde desen görmeye başlar"
+    ]
+   },
+   "pt-BR": {
+    "titre": "2. um quebra-cabeça na mesa",
+    "paragraphes": [
+     "Deixa um quebra-cabeça de mil peças na mesa o mês inteiro e faz dez minutos toda vez que passar por ele.",
+     "Acalma a cabeça, e seus olhos começam a ver padrões em tudo"
+    ]
+   },
+   "sl": {
+    "titre": "2. sestavljanka na mizi",
+    "paragraphes": [
+     "En mesec imej na mizi sestavljanko s tisoč koščki in ji nameni deset minut vsakič, ko greš mimo.",
+     "Pomiri ti glavo, in oči začnejo povsod videti vzorce"
+    ]
+   },
+   "de": {
+    "titre": "2. ein puzzle auf dem tisch",
+    "paragraphes": [
+     "Lass einen monat lang ein puzzle mit tausend teilen auf dem tisch und mach jedes mal zehn minuten, wenn du vorbeigehst.",
+     "Es beruhigt deinen kopf, und deine augen sehen plötzlich überall muster"
+    ]
+   },
+   "sk": {
+    "titre": "2. puzzle na stole",
+    "paragraphes": [
+     "Nechaj si celý mesiac na stole tisícdielne puzzle a venuj mu desať minút vždy, keď ideš okolo.",
+     "Upokojí ti hlavu, a oči začnú všade vidieť vzory"
+    ]
+   },
+   "sv": {
+    "titre": "2. ett pussel på bordet",
+    "paragraphes": [
+     "Ha ett pussel med tusen bitar på bordet hela månaden och lägg tio minuter varje gång du går förbi.",
+     "Det lugnar huvudet, och ögonen börjar se mönster överallt"
+    ]
+   }
+  },
+  {
+   "type": "sophia",
+   "photos": [
+    {
+     "image": "images/banque/lampe-sombre.jpg",
+     "format": "paysage"
+    }
+   ],
+   "en": {
+    "titre": "3. one lesson every evening",
+    "paragraphes": [
+     "Sophia gives me one lesson a day, written by actual professors. history, philosophy, science, with a little quiz after.",
+     "Ten minutes, and my brain finally has something better to think about than my phone"
+    ]
+   },
+   "fr": {
+    "titre": "3. une leçon chaque soir",
+    "paragraphes": [
+     "Sophia me donne une leçon par jour, écrite par de vrais profs. histoire, philo, sciences, avec un petit quiz après.",
+     "Dix minutes, et mon cerveau a enfin mieux à penser que mon téléphone"
+    ]
+   },
+   "es": {
+    "titre": "3. una lección cada noche",
+    "paragraphes": [
+     "Sophia me da una lección al día, escrita por profesores de verdad. historia, filosofía, ciencia, con un pequeño quiz al final.",
+     "Diez minutos, y mi cerebro por fin tiene algo mejor en lo que pensar que el móvil"
+    ]
+   },
+   "es-419": {
+    "titre": "3. una lección cada noche",
+    "paragraphes": [
+     "Sophia me da una lección al día, escrita por profesores de verdad. historia, filosofía, ciencia, con un pequeño quiz al final.",
+     "Diez minutos, y mi cerebro por fin tiene algo mejor en qué pensar que el celular"
+    ]
+   },
+   "it": {
+    "titre": "3. una lezione ogni sera",
+    "paragraphes": [
+     "Sophia mi dà una lezione al giorno, scritta da veri professori. storia, filosofia, scienza, con un piccolo quiz alla fine.",
+     "Dieci minuti, e il mio cervello ha finalmente qualcosa di meglio a cui pensare del telefono"
+    ]
+   },
+   "tr": {
+    "titre": "3. her akşam bir ders",
+    "paragraphes": [
+     "Sophia bana her gün gerçek profesörlerin yazdığı bir ders veriyor. tarih, felsefe, bilim, sonunda küçük bir test.",
+     "On dakika, ve beynimin sonunda telefondan daha iyi düşünecek bir şeyi oluyor"
+    ]
+   },
+   "pt-BR": {
+    "titre": "3. uma aula toda noite",
+    "paragraphes": [
+     "O Sophia me dá uma aula por dia, escrita por professores de verdade. história, filosofia, ciência, com um quiz no final.",
+     "Dez minutos, e meu cérebro finalmente tem algo melhor pra pensar do que o celular"
+    ]
+   },
+   "sl": {
+    "titre": "3. lekcija vsak večer",
+    "paragraphes": [
+     "Sophia mi da eno lekcijo na dan, ki jo napišejo pravi profesorji. zgodovina, filozofija, znanost, na koncu pa kratek kviz.",
+     "Deset minut, in moja glava ima končno boljšo stvar za razmišljanje kot telefon"
+    ]
+   },
+   "de": {
+    "titre": "3. jeden abend eine lektion",
+    "paragraphes": [
+     "Sophia gibt mir eine lektion am tag, geschrieben von echten professoren. geschichte, philosophie, wissenschaft, mit einem kleinen quiz danach.",
+     "Zehn minuten, und mein kopf hat endlich etwas besseres zum nachdenken als mein handy"
+    ]
+   },
+   "sk": {
+    "titre": "3. lekcia každý večer",
+    "paragraphes": [
+     "Sophia mi dáva jednu lekciu denne od skutočných profesorov. história, filozofia, veda, a na konci malý kvíz.",
+     "Desať minút a môj mozog má konečne lepšiu vec na premýšľanie ako telefón"
+    ]
+   },
+   "sv": {
+    "titre": "3. en lektion varje kväll",
+    "paragraphes": [
+     "Sophia ger mig en lektion om dagen, skriven av riktiga professorer. historia, filosofi, vetenskap, med ett litet quiz efteråt.",
+     "Tio minuter, och hjärnan har äntligen något bättre att tänka på än telefonen"
+    ]
+   }
+  },
+  {
+   "type": "element",
+   "photos": [
+    {
+     "image": "images/banque/lampe-livre-chevet.jpg",
+     "format": "paysage"
+    },
+    {
+     "image": "images/banque/bibliotheque-cheminee.jpg",
+     "format": "portrait"
+    }
+   ],
+   "en": {
+    "titre": "4. one giant classic",
+    "paragraphes": [
+     "Pick one huge classic for the winter, like war and peace, and read twenty pages every evening.",
+     "Twenty pages a night, and you finish a giant before spring"
+    ]
+   },
+   "fr": {
+    "titre": "4. un classique géant",
+    "paragraphes": [
+     "Choisis un énorme classique pour l'hiver, comme guerre et paix, et lis vingt pages chaque soir.",
+     "Vingt pages par soir, et tu finis un géant avant le printemps"
+    ]
+   },
+   "es": {
+    "titre": "4. un clásico gigante",
+    "paragraphes": [
+     "Elige un clásico enorme para el invierno, como guerra y paz, y lee veinte páginas cada noche.",
+     "Veinte páginas por noche, y terminas un gigante antes de la primavera"
+    ]
+   },
+   "es-419": {
+    "titre": "4. un clásico gigante",
+    "paragraphes": [
+     "Elige un clásico enorme para el invierno, como guerra y paz, y lee veinte páginas cada noche.",
+     "Veinte páginas por noche, y terminas un gigante antes de la primavera"
+    ]
+   },
+   "it": {
+    "titre": "4. un classico gigante",
+    "paragraphes": [
+     "Scegli un classico enorme per l'inverno, come guerra e pace, e leggi venti pagine ogni sera.",
+     "Venti pagine a sera, e finisci un gigante prima della primavera"
+    ]
+   },
+   "tr": {
+    "titre": "4. dev bir klasik",
+    "paragraphes": [
+     "Kış için koca bir klasik seç, savaş ve barış gibi, ve her akşam yirmi sayfa oku.",
+     "Akşamda yirmi sayfa, ve bahardan önce bir devi bitirirsin"
+    ]
+   },
+   "pt-BR": {
+    "titre": "4. um clássico gigante",
+    "paragraphes": [
+     "Escolhe um clássico enorme pro inverno, tipo guerra e paz, e lê vinte páginas toda noite.",
+     "Vinte páginas por noite, e você termina um gigante antes da primavera"
+    ]
+   },
+   "sl": {
+    "titre": "4. ena velika klasika",
+    "paragraphes": [
+     "Za zimo izberi eno ogromno klasiko, recimo vojno in mir, in vsak večer preberi dvajset strani.",
+     "Dvajset strani na večer, in velikana prebereš pred pomladjo"
+    ]
+   },
+   "de": {
+    "titre": "4. ein riesiger klassiker",
+    "paragraphes": [
+     "Such dir einen riesigen klassiker für den winter aus, wie krieg und frieden, und lies jeden abend zwanzig seiten.",
+     "Zwanzig seiten am abend, und du schaffst einen riesen vor dem frühling"
+    ]
+   },
+   "sk": {
+    "titre": "4. jedna obrovská klasika",
+    "paragraphes": [
+     "Na zimu si vyber jednu obrovskú klasiku, napríklad vojnu a mier, a každý večer prečítaj dvadsať strán.",
+     "Dvadsať strán za večer a obra dočítaš pred jarou"
+    ]
+   },
+   "sv": {
+    "titre": "4. en jätteklassiker",
+    "paragraphes": [
+     "Välj en enorm klassiker för vintern, som krig och fred, och läs tjugo sidor varje kväll.",
+     "Tjugo sidor per kväll, och du läser ut en jätte före våren"
+    ]
+   }
+  },
+  {
+   "type": "element",
+   "photos": [
+    {
+     "image": "images/banque/carnet-rouge-stylo.jpg",
+     "format": "paysage"
+    },
+    {
+     "image": "images/banque/main-ecrit-the.jpg",
+     "format": "portrait"
+    }
+   ],
+   "en": {
+    "titre": "5. a notebook of questions",
+    "paragraphes": [
+     "Every time you wonder about something, write it in a small notebook. on sunday, look up three of them.",
+     "Your curiosity stops disappearing, and you always know what to read next"
+    ]
+   },
+   "fr": {
+    "titre": "5. un carnet de questions",
+    "paragraphes": [
+     "Chaque fois que tu te demandes quelque chose, note-le dans un petit carnet. le dimanche, cherches-en trois.",
+     "Ta curiosité ne s'envole plus, et tu sais toujours quoi lire ensuite"
+    ]
+   },
+   "es": {
+    "titre": "5. un cuaderno de preguntas",
+    "paragraphes": [
+     "Cada vez que te preguntes algo, apúntalo en un cuadernito. el domingo, busca tres.",
+     "Tu curiosidad deja de desaparecer, y siempre sabes qué leer después"
+    ]
+   },
+   "es-419": {
+    "titre": "5. un cuaderno de preguntas",
+    "paragraphes": [
+     "Cada vez que te preguntes algo, anótalo en un cuadernito. el domingo, busca tres.",
+     "Tu curiosidad deja de desaparecer, y siempre sabes qué leer después"
+    ]
+   },
+   "it": {
+    "titre": "5. un quaderno di domande",
+    "paragraphes": [
+     "Ogni volta che ti chiedi qualcosa, scrivilo in un quadernino. la domenica, cercane tre.",
+     "La tua curiosità smette di sparire, e sai sempre cosa leggere dopo"
+    ]
+   },
+   "tr": {
+    "titre": "5. bir soru defteri",
+    "paragraphes": [
+     "Bir şeyi merak ettiğin her an küçük bir deftere yaz. pazar günü üçüne bak.",
+     "Merakın kaybolmaz, ve sırada ne okuyacağını hep bilirsin"
+    ]
+   },
+   "pt-BR": {
+    "titre": "5. um caderno de perguntas",
+    "paragraphes": [
+     "Toda vez que você se perguntar algo, anota num caderninho. no domingo, pesquisa três.",
+     "Sua curiosidade para de sumir, e você sempre sabe o que ler depois"
+    ]
+   },
+   "sl": {
+    "titre": "5. zvezek vprašanj",
+    "paragraphes": [
+     "Vsakič, ko se nekaj vprašaš, to zapiši v majhen zvezek. v nedeljo poišči odgovor na tri.",
+     "Tvoja radovednost ne izgine več, in vedno veš, kaj brati naprej"
+    ]
+   },
+   "de": {
+    "titre": "5. ein heft voller fragen",
+    "paragraphes": [
+     "Jedes mal, wenn du dich etwas fragst, schreib es in ein kleines heft. am sonntag schlägst du drei davon nach.",
+     "Deine neugier verschwindet nicht mehr, und du weißt immer, was du als nächstes liest"
+    ]
+   },
+   "sk": {
+    "titre": "5. zošit otázok",
+    "paragraphes": [
+     "Vždy, keď ťa niečo zaujme, zapíš si to do malého zošita. v nedeľu si tri z nich vyhľadaj.",
+     "Tvoja zvedavosť sa nestráca, a vždy vieš, čo čítať ďalej"
+    ]
+   },
+   "sv": {
+    "titre": "5. en frågebok",
+    "paragraphes": [
+     "Varje gång du undrar något, skriv det i en liten anteckningsbok. på söndagen slår du upp tre av dem.",
+     "Nyfikenheten försvinner inte längre, och du vet alltid vad du ska läsa härnäst"
+    ]
+   }
+  },
+  {
+   "type": "fin",
+   "en": {},
+   "fr": {
+    "lignes": [
+     "merci d'avoir regardé",
+     "enregistre & abonne-toi"
+    ]
+   },
+   "es": {
+    "lignes": [
+     "gracias por ver",
+     "guarda y sígueme"
+    ]
+   },
+   "es-419": {
+    "lignes": [
+     "gracias por ver",
+     "guárdalo y sígueme"
+    ]
+   },
+   "it": {
+    "lignes": [
+     "grazie per aver guardato",
+     "salva e seguimi"
+    ]
+   },
+   "tr": {
+    "lignes": [
+     "izlediğin için teşekkürler",
+     "kaydet & takip et"
+    ]
+   },
+   "pt-BR": {
+    "lignes": [
+     "obrigada por assistir",
+     "salva e me segue"
+    ]
+   },
+   "sl": {
+    "lignes": [
+     "hvala za ogled",
+     "shrani in sledi"
+    ]
+   },
+   "de": {
+    "lignes": [
+     "danke fürs anschauen",
+     "speichern & folgen"
+    ]
+   },
+   "sk": {
+    "lignes": [
+     "ďakujem za pozretie",
+     "ulož si & sleduj"
+    ]
+   },
+   "sv": {
+    "lignes": [
+     "tack för att du tittade",
+     "spara & följ"
+    ]
+   }
+  }
+ ],
+ "type_bleo": "declinaison",
+ "parent_contenu_id": "3e91e9e5-634d-45a8-8417-bcd65f8a413d"
+}

@@ -1,0 +1,319 @@
+{
+ "post_id": "var-concentration-3",
+ "slides": {
+  "1": {
+   "textes": {
+    "T1": {
+     "en": [
+      "10/10 things destroying your",
+      "attention span"
+     ],
+     "fr": "10/10 petits détails qui sabotent ton focus",
+     "texte": "10/10 piccoli dettagli che sabotano il tuo focus"
+    },
+    "T2": {
+     "en": [
+      ""
+     ],
+     "fr": "",
+     "garder": true,
+     "texte": ""
+    },
+    "T3": {
+     "en": [
+      ""
+     ],
+     "fr": "",
+     "garder": true,
+     "texte": ""
+    },
+    "T4": {
+     "en": [
+      "(niche edition)"
+     ],
+     "fr": "(version niche)",
+     "texte": "(edizione niche)",
+     "alignement": "droite"
+    }
+   },
+   "images": {
+    "I1": {
+     "remplacer": {
+      "source": "sources/os_0cd3fd81.jpg",
+      "boite": [
+       0,
+       0,
+       1888,
+       2208
+      ]
+     }
+    },
+    "I2": {
+     "remplacer": {
+      "source": "sources/os_2a320eac.jpg",
+      "boite": [
+       0,
+       0,
+       1760,
+       2368
+      ]
+     }
+    }
+   }
+  },
+  "2": {
+   "textes": {
+    "T1": {
+     "en": [
+      "consuming while doing everything"
+     ],
+     "fr": "réviser sur [[des sons à paroles]]",
+     "texte": "studiare con [[canzoni con il testo]]"
+    },
+    "T2": {
+     "en": [
+      "eating with youtube, walking with podcasts, working",
+      "with music, scrolling while watching netflix"
+     ],
+     "fr": "tu lis ton cours pendant qu'une voix chante dans tes écouteurs, et tu relis 3 fois la même ligne",
+     "texte": "leggi gli appunti mentre una voce ti canta nelle cuffie, e rileggi la stessa riga 3 volte"
+    },
+    "T3": {
+     "en": [
+      "you’re training your",
+      "brain to expect multiple",
+      "streams of input at once"
+     ],
+     "fr": "ton cerveau traite chaque mot qu'il entend, [[même si t'écoutes pas]]",
+     "texte": "il cervello elabora ogni parola che sente, [[anche se non stai ascoltando]]"
+    },
+    "T4": {
+     "en": [
+      "eventually doing just",
+      "one thing starts to feel",
+      "painfully empty"
+     ],
+     "fr": "pour lire ou écrire, passe [[au son sans paroles]] ou au silence",
+     "texte": "per leggere o scrivere, passa [[alla musica senza testo]] o al silenzio"
+    }
+   },
+   "images": {
+    "I1": {
+     "remplacer": {
+      "source": "sources/os_36372f64.jpg",
+      "boite": [
+       0,
+       0,
+       1760,
+       2368
+      ]
+     }
+    }
+   }
+  },
+  "3": {
+   "textes": {
+    "T1": {
+     "en": [
+      "not reading books"
+     ],
+     "fr": "[[« juste l'heure »]]",
+     "texte": "[[«solo per l'ora»]]"
+    },
+    "T2": {
+     "en": [
+      "if most of what you consume",
+      "is short posts, clips, and",
+      "headlines, your brain rarely",
+      "has to hold attention for long"
+     ],
+     "fr": "tu prends ton tel pour voir l'heure, une notif traîne sur l'écran, et 20 minutes plus tard t'es encore dessus",
+     "texte": "prendi il telefono per guardare l'ora, c'è una notifica sullo schermo, e 20 minuti dopo sei ancora lì"
+    },
+    "T3": {
+     "en": [
+      "books force you to follow one",
+      "idea across pages, remember",
+      "context, and resist the urge for",
+      "something new"
+     ],
+     "fr": "ton tel te sert de montre, donc tu l'allumes [[des dizaines de fois par jour]] sans même y penser",
+     "texte": "il telefono ti fa da orologio, quindi lo accendi [[decine di volte al giorno]] senza nemmeno pensarci"
+    },
+    "T4": {
+     "en": [
+      "i struggled with stopping",
+      "scrolling until i found this",
+      "thing that blocks my apps",
+      "until i read for 20 minutes"
+     ],
+     "fr": "et quand je l'ouvre quand même, c'est pour camus et le rocher de sisyphe, en 5 min sur [[l'appli Sophia]]",
+     "texte": "e quando lo apro comunque, sono 5 minuti su [[l'app Sophia]]: perché la porpora è il colore dei re"
+    }
+   },
+   "images": {
+    "I1": "sophia_capture"
+   }
+  },
+  "4": {
+   "textes": {
+    "T1": {
+     "en": [
+      "skipping every boring part"
+     ],
+     "fr": "[[un café toutes les heures]]",
+     "texte": "[[un caffè ogni singola ora]]"
+    },
+    "T2": {
+     "en": [
+      "you skip intros, speed up videos, skim paragraphs,",
+      "jump between chapters"
+     ],
+     "fr": "le 1er te réveille, le 4e te donne les mains moites et le cœur qui s'emballe",
+     "texte": "il 1° ti sveglia, dal 4° hai le mani sudate e il cuore a mille"
+    },
+    "T3": {
+     "en": [
+      "you’re teaching yourself that",
+      "anything slightly slow",
+      "deserves to be escaped"
+     ],
+     "fr": "trop de caféine, c'est [[plus de nervosité]], pas plus de concentration",
+     "texte": "troppa caffeina vuol dire [[più nervosismo]], non più concentrazione"
+    },
+    "T4": {
+     "en": [
+      "then real work feels",
+      "unbearable because there’s",
+      "no “skip 10 seconds” button"
+     ],
+     "fr": "reste à 2 ou 3 cafés max, et [[plus rien après 14 h]], sinon ta nuit trinque aussi",
+     "texte": "massimo 2 o 3 caffè, e [[niente dopo le 14]], sennò ci rimette anche il sonno"
+    }
+   },
+   "images": {
+    "I1": {
+     "remplacer": {
+      "source": "sources/os_09e0be7c.jpg",
+      "boite": [
+       0,
+       0,
+       2368,
+       1760
+      ]
+     }
+    }
+   }
+  },
+  "5": {
+   "textes": {
+    "T1": {
+     "en": [
+      "never travel"
+     ],
+     "fr": "[[« réviser »]]",
+     "texte": "[[«studiare»]]"
+    },
+    "T2": {
+     "en": [
+      "there's nothing out there you need to experience",
+      "yourself"
+     ],
+     "fr": "c'est tout ce qui est écrit sur ta to-do pour la journée",
+     "texte": "è l'unica cosa scritta nella tua to-do list per tutta la giornata"
+    },
+    "T3": {
+     "en": [
+      "you can see mountains,",
+      "cities, cultures and people",
+      "through a 6-inch screen",
+      "anyway"
+     ],
+     "fr": "ton cerveau sait pas par où commencer, alors il [[tourne autour]] et trouve mieux à faire",
+     "texte": "il cervello non sa da dove iniziare, quindi [[ci gira intorno]] e trova di meglio da fare"
+    },
+    "T4": {
+     "en": [
+      "stay where it's",
+      "comfortable"
+     ],
+     "fr": "but flou = [[procrastination]]",
+     "texte": "scopo vago = [[procrastinare]]"
+    },
+    "T5": {
+     "en": [
+      "why risk discovering that",
+      "the world is much bigger",
+      "than the life you've built?"
+     ],
+     "fr": "note plutôt un truc précis, genre [[les exos 3 à 6 du chapitre 2]]. là, tu sais quoi faire",
+     "texte": "scrivi qualcosa di preciso, tipo [[esercizi 3-6 del capitolo 2]]. così sai cosa fare"
+    }
+   },
+   "images": {
+    "I1": {
+     "remplacer": {
+      "source": "sources/os_1dd5bc46.jpg",
+      "boite": [
+       0,
+       0,
+       2208,
+       1888
+      ]
+     }
+    }
+   }
+  },
+  "6": {
+   "textes": {
+    "T1": {
+     "en": [
+      "keeping stimulation within reach"
+     ],
+     "fr": "t'y mettre [[sans heure de fin]]",
+     "texte": "iniziare [[senza un orario di fine]]"
+    },
+    "T2": {
+     "en": [
+      "your phone is on the desk,",
+      "youtube is one tab away,",
+      "and every distracting app",
+      "is already logged in"
+     ],
+     "fr": "« j'ai toute l'aprem », alors tu traînes, tu relis, tu ranges ton bureau, et au final t'as bossé 20 minutes",
+     "texte": "«ho tutto il pomeriggio», così temporeggi, rileggi, sistemi la scrivania, e alla fine lavori 20 minuti"
+    },
+    "T3": {
+     "en": [
+      "you’re forcing yourself to",
+      "resist temptation hundreds",
+      "of times a day"
+     ],
+     "fr": "un boulot s'étire [[pour remplir tout le temps]] que tu lui donnes",
+     "texte": "un lavoro si allunga [[fino a riempire tutto il tempo]] che gli dai"
+    },
+    "T4": {
+     "en": [
+      "make distraction inconvenient before trying to become",
+      "more disciplined"
+     ],
+     "fr": "fixe une heure de fin, genre 16 h, et [[ton cerveau accélère tout seul]]",
+     "texte": "fissa un orario di fine, tipo le 16, e [[il cervello accelera da solo]]"
+    }
+   },
+   "images": {
+    "I1": {
+     "remplacer": {
+      "source": "sources/os_172292c1.jpg",
+      "boite": [
+       0,
+       0,
+       1760,
+       2368
+      ]
+     }
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,58 @@
+{
+ "source_id": "rh-o386",
+ "type_bleo": "declinaison",
+ "parent_contenu_id": "0c51e90c-42c8-45e9-83bc-fe0028d15f0e",
+ "titre": "les vérités arrangées que ma manager a appréciées #travail #manager #carriere #emploi #jobtips",
+ "musique_titre": "Raindance",
+ "musique_url": "https://www.tiktok.com/music/raindance-7591537888661703446",
+ "inspirations": [
+  "496f8d72-9914-4320-89d8-1b580c74f5c9",
+  "81f87361-1b5b-44e1-ae7d-90c30674253a"
+ ],
+ "notes": "BLEO voie 1, routine du 29/11 (toute la banque, sans tri de fond). cta B (consigne : « utilise l'appli Sophia… »), slide Sophia en position 4. Déclinaison G2 de la ligne #5 (parent 0c51e90c), 3e et dernière : même promesse, autres mots. Rien d'inventé, seulement des tournures. Inspirations reprises de rh-o194. On recadre sans rien inventer, aucune vraie entreprise.",
+ "slides": [
+  {
+   "position": 1,
+   "media_id": "15c57cc0",
+   "texte_overlay": "les vérités arrangées\nque ma manager\na appréciées",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7602569489464544534/1.jpg"
+  },
+  {
+   "position": 2,
+   "media_id": "43ef347a",
+   "texte_overlay": "« je suis en train de le finaliser »\nil restait 40 %",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7686513850799197473/2.jpg"
+  },
+  {
+   "position": 3,
+   "media_id": "f62ead58",
+   "texte_overlay": "« je préfère te poser la question que de deviner »\nje n'avais rien compris",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7602569489464544534/2.jpg"
+  },
+  {
+   "position": 4,
+   "media_id": "54b3bd07",
+   "texte_overlay": "« j'ai lu un peu sur le sujet »\n5 minutes la veille. mais j'avais lu",
+   "texte_sophia": "« j'ai lu un peu sur le sujet »\n5 minutes la veille sur l'appli Sophia. mais j'avais lu. fais pareil",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7686513850799197473/3.jpg"
+  },
+  {
+   "position": 5,
+   "media_id": "b9ecf5a8",
+   "texte_overlay": "« on peut en reparler demain ? »\nj'avais besoin de me calmer",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7602569489464544534/3.jpg"
+  },
+  {
+   "position": 6,
+   "media_id": "d939f3e1",
+   "texte_overlay": "« ça m'a appris quelque chose »\nça s'était mal passé",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7686513850799197473/4.jpg"
+  },
+  {
+   "position": 7,
+   "media_id": "0315f9f6",
+   "texte_overlay": "ta vérité arrangée, c'est laquelle ?",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7602569489464544534/4.jpg"
+  }
+ ]
+}

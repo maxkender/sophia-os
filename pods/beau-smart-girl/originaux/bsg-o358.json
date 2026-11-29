@@ -1,0 +1,54 @@
+{
+  "source_id": "bsg-o358",
+  "type_bleo": "full_test",
+  "titre": "les femmes peintres que les livres d'art ont oubliées #art #femmes #pourtoi",
+  "musique_titre": "Probe",
+  "musique_url": "https://www.tiktok.com/music/probe-7277602986661283842",
+  "inspirations": [],
+  "notes": "full test. Accroche jamais faite chez nous, sans thème gagnant connu du label. cta A. Artistes connues, descriptions générales, sans date. Routine du 29/11 sur BLEO (par_jour 18 ; toute la banque d'images, slide Sophia jamais sur une personne reconnaissable ni sur une appli concurrente ; son en rotation). Jauge : 5 full tests et 13 déclinaisons ; seule la ligne 2 de la boîte se décline, donc 1 déclinaison et 17 full tests. Lignes sautées : 1, 10, 13 à 16 (« backed by science », bienfaits invérifiables), 3 et 5 (accroches de plus de 120 caractères), 4 (accroche exigée bancale), 6 (« tinas ai »), 7 (« neurosciences »), 8 (« je notes »), 9 (« ge things »), 11 (« enterimarnt »), 12 (« other then »).",
+  "slides": [
+    {
+      "position": 1,
+      "media_id": "009b4015",
+      "texte_overlay": "les femmes peintres\nque les livres d'art ont oubliées",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    },
+    {
+      "position": 2,
+      "media_id": "76028de6",
+      "texte_overlay": "1. élisabeth vigée le brun\n\nportraitiste de marie-antoinette,\ncélèbre dans toute l'europe.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    },
+    {
+      "position": 3,
+      "media_id": "02e659b0",
+      "texte_overlay": "2. berthe morisot\n\nimpressionniste dès le début,\naux côtés de monet.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    },
+    {
+      "position": 4,
+      "media_id": "8cb497cf",
+      "texte_overlay": "3. sofonisba anguissola\n\nune peintre de la renaissance\nreconnue à la cour d'espagne.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    },
+    {
+      "position": 5,
+      "media_id": "71cbb821",
+      "texte_overlay": "4. rosa bonheur\n\ndes animaux peints avec une force\nincroyable.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    },
+    {
+      "position": 6,
+      "media_id": "4fddba3e",
+      "texte_overlay": "5. et tant d'autres à découvrir\n\navant, je ne connaissais que des peintres hommes.\nmaintenant, j'apprends un truc sur le monde chaque matin. et je découvre une artiste chaque semaine.",
+      "texte_sophia": "5. et tant d'autres à découvrir\n\navant, je ne connaissais que des peintres hommes.\nmaintenant, j'ouvre l'appli Sophia chaque matin. et je découvre une artiste chaque semaine.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    },
+    {
+      "position": 7,
+      "media_id": "0236f481",
+      "texte_overlay": "laquelle tu connaissais ?",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    }
+  ]
+}

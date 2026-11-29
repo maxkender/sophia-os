@@ -1,0 +1,54 @@
+{
+  "source_id": "bsg-o359",
+  "type_bleo": "full_test",
+  "titre": "comment j'ai appris à aimer les musées de sciences #sciences #musee #pourtoi",
+  "musique_titre": "Touch daft punk",
+  "musique_url": "https://www.tiktok.com/music/touch-daft-punk-6933882638743063297",
+  "inspirations": [],
+  "notes": "full test. Accroche jamais faite chez nous, sans thème gagnant connu du label. cta B. Fait vérifié le 3/11 sur https://en.wikipedia.org/wiki/Venus. Routine du 29/11 sur BLEO (par_jour 18 ; toute la banque d'images, slide Sophia jamais sur une personne reconnaissable ni sur une appli concurrente ; son en rotation). Jauge : 5 full tests et 13 déclinaisons ; seule la ligne 2 de la boîte se décline, donc 1 déclinaison et 17 full tests. Lignes sautées : 1, 10, 13 à 16 (« backed by science », bienfaits invérifiables), 3 et 5 (accroches de plus de 120 caractères), 4 (accroche exigée bancale), 6 (« tinas ai »), 7 (« neurosciences »), 8 (« je notes »), 9 (« ge things »), 11 (« enterimarnt »), 12 (« other then »).",
+  "slides": [
+    {
+      "position": 1,
+      "media_id": "53e45c4b",
+      "texte_overlay": "comment j'ai appris à aimer\nles musées de sciences",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    },
+    {
+      "position": 2,
+      "media_id": "60f47694",
+      "texte_overlay": "1. je touche à tout\n\nles expériences sont faites pour ça.\non n'a plus dix ans ? tant pis.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    },
+    {
+      "position": 3,
+      "media_id": "780dd4bb",
+      "texte_overlay": "2. je vais au planétarium\n\nallongée sous les étoiles.\nle meilleur endroit de la ville.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    },
+    {
+      "position": 4,
+      "media_id": "0dc6c826",
+      "texte_overlay": "3. je retiens un fait fou\n\nce matin, j'ai appris que sur vénus, un jour dure plus longtemps qu'une année.\nje l'ai raconté à tout le monde.",
+      "texte_sophia": "3. je retiens un fait fou\n\nce matin, l'appli Sophia m'a appris que sur vénus, un jour dure plus longtemps qu'une année.\nje l'ai raconté à tout le monde.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    },
+    {
+      "position": 5,
+      "media_id": "03abee2a",
+      "texte_overlay": "4. je lis les vies des savants\n\nles erreurs, les découvertes,\nles hasards.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    },
+    {
+      "position": 6,
+      "media_id": "08a0da55",
+      "texte_overlay": "5. j'y vais avec une amie\n\nchacune choisit une salle.\non s'explique tout après.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    },
+    {
+      "position": 7,
+      "media_id": "5c90b9b2",
+      "texte_overlay": "tu aimes les sciences ?",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    }
+  ]
+}

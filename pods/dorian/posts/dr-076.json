@@ -1,0 +1,132 @@
+{
+ "id": "dr-076",
+ "format": "liste",
+ "titre": {
+  "en": "5 philosophy ideas you can't unsee once you know them",
+  "de": "5 philosophische ideen, die du nie wieder vergisst",
+  "nl": "5 filosofische ideeën die je nooit meer kwijtraakt"
+ },
+ "legendes": {
+  "en": "#philosophy #mindset #stoicism #lockedin",
+  "de": "#philosophie #denken #wissen #selbstverbesserung",
+  "nl": "#filosofie #denken #kennis #zelfontwikkeling"
+ },
+ "musique": {
+  "titre": "оригинальный звук - butazer",
+  "url": "https://www.tiktok.com/music/original-sound-7648276161688062742"
+ },
+ "notes": "Déclinaison G2 de dr-053 (passages it 6,9 k, de 4,9 k) : accroche reformulée (« can't unsee »), autres idées. Faits : rasoir d'Ockham (XIVe s.) ; loi de Hume, Traité de la nature humaine (1739) ; amor fati (Le Gai Savoir, 1882) ; Korzybski, « the map is not the territory » (1931). Images Seedream et objet de la banque. En, de, nl ; une couverture par langue.",
+ "slides": [
+  {
+   "type": "couverture",
+   "en": {
+    "titre": "5 philosophy ideas you can't unsee once you know them",
+    "image": "images/cerveau-01.jpg",
+    "legende": "(part four)"
+   },
+   "de": {
+    "titre": "5 philosophische ideen, die du nie wieder vergisst",
+    "image": "images/cerveau-04.jpg",
+    "legende": "(teil vier)"
+   },
+   "nl": {
+    "titre": "5 filosofische ideeën die je nooit meer kwijtraakt",
+    "image": "images/cerveau-06.jpg",
+    "legende": "(deel vier)"
+   }
+  },
+  {
+   "type": "item",
+   "en": {
+    "titre": "Occam's razor",
+    "texte": "william of ockham, 14th century: don't add assumptions you don't need. when two explanations fit, start with the simpler one",
+    "image": "images/rasoir.jpg"
+   },
+   "de": {
+    "titre": "Ockhams rasiermesser",
+    "texte": "wilhelm von ockham, 14. jahrhundert: füge keine annahmen hinzu, die du nicht brauchst. wenn zwei erklärungen passen, fang mit der einfacheren an",
+    "image": "images/rasoir.jpg"
+   },
+   "nl": {
+    "titre": "Het scheermes van Ockham",
+    "texte": "willem van ockham, 14e eeuw: voeg geen aannames toe die je niet nodig hebt. als twee verklaringen kloppen, begin bij de eenvoudigste",
+    "image": "images/rasoir.jpg"
+   }
+  },
+  {
+   "type": "item",
+   "en": {
+    "titre": "Is and ought",
+    "texte": "david hume, 1739: facts about how the world is can't tell you, on their own, how it ought to be. every \"should\" sneaks in a value",
+    "image": "images/balance.jpg"
+   },
+   "de": {
+    "titre": "Sein und sollen",
+    "texte": "david hume, 1739: fakten darüber, wie die welt ist, sagen dir allein nicht, wie sie sein sollte. in jedem \"sollte\" steckt ein wert",
+    "image": "images/balance.jpg"
+   },
+   "nl": {
+    "titre": "Zijn en behoren",
+    "texte": "david hume, 1739: feiten over hoe de wereld is, vertellen je op zichzelf niet hoe ze zou moeten zijn. in elk \"zou moeten\" sluipt een waarde",
+    "image": "images/balance.jpg"
+   }
+  },
+  {
+   "type": "item",
+   "app": "sophia",
+   "en": {
+    "titre": "One lesson a day on Sophia",
+    "texte": "what i open instead of scrolling: one lesson, one quiz, done. one big idea, every single day",
+    "telephone": "quiz"
+   },
+   "de": {
+    "titre": "Eine Lektion am Tag auf Sophia",
+    "texte": "was ich statt scrollen öffne: eine lektion, ein quiz, fertig. jeden tag eine große idee",
+    "telephone": "quiz"
+   },
+   "nl": {
+    "titre": "Elke dag een les op Sophia",
+    "texte": "wat ik open in plaats van scrollen: één les, één quiz, klaar. elke dag één groot idee",
+    "telephone": "quiz"
+   }
+  },
+  {
+   "type": "item",
+   "en": {
+    "titre": "Amor fati",
+    "texte": "nietzsche's \"love of fate\": not just putting up with what happens, but wanting nothing to be different, the hard parts included",
+    "image": "images/voilier-tempete.jpg"
+   },
+   "de": {
+    "titre": "Amor fati",
+    "texte": "nietzsches \"liebe zum schicksal\": nicht nur ertragen, was passiert, sondern nichts anders haben wollen, die harten teile eingeschlossen",
+    "image": "images/voilier-tempete.jpg"
+   },
+   "nl": {
+    "titre": "Amor fati",
+    "texte": "nietzsches \"liefde voor het lot\": niet alleen verdragen wat er gebeurt, maar niets anders willen, de moeilijke stukken inbegrepen",
+    "image": "images/voilier-tempete.jpg"
+   }
+  },
+  {
+   "type": "item",
+   "en": {
+    "titre": "The map is not the territory",
+    "texte": "alfred korzybski, 1931: your idea of something is never the thing itself. most arguments are two people defending their maps",
+    "image": "images/objets/globe-ancien.png"
+   },
+   "de": {
+    "titre": "Die karte ist nicht das gebiet",
+    "texte": "alfred korzybski, 1931: deine vorstellung von etwas ist nie die sache selbst. die meisten streits sind zwei leute, die ihre karten verteidigen",
+    "image": "images/objets/globe-ancien.png"
+   },
+   "nl": {
+    "titre": "De kaart is niet het gebied",
+    "texte": "alfred korzybski, 1931: je idee van iets is nooit het ding zelf. de meeste ruzies zijn twee mensen die hun eigen kaart verdedigen",
+    "image": "images/objets/globe-ancien.png"
+   }
+  }
+ ],
+ "type_bleo": "declinaison",
+ "parent_contenu_id": "9a39ed91-1dba-41eb-981b-f38eb0dd5462"
+}

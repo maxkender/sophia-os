@@ -1,0 +1,106 @@
+{
+ "id": "tg-034",
+ "type_bleo": "full_test",
+ "titre": {
+  "en": "10/10 hobbies that make adhd life easier"
+ },
+ "legendes": {
+  "en": "#adhd #hobbies #lifehacks #focus #brain"
+ },
+ "musique": {
+  "titre": "original sound",
+  "url": "https://www.tiktok.com/music/original-sound-7695559841083427592"
+ },
+ "notes": "Full test (pas de post source) : « 10/10 hobbies that make adhd life easier », une accroche jamais faite chez nous, au format « 10/10 … if you have adhd » de @traceygreen589 (sa famille à 705 k, 532 k, 169 k). Couverture : une IRM neuve, propre à ce post (irm-034). Slide Atala sur une photo de course de la banque (7a7931d2), slide Artura sur un tableau ou un musée de la banque (3fbb1c94), cta B pour les deux. Les autres loisirs en Seedream.",
+ "banque": {
+  "images/banque/c-trio.jpg": "7a7931d2-69ad-4898-ab62-e7e752b2f918",
+  "images/banque/a-galerie-silhouette.jpg": "3fbb1c94-726e-4318-9bea-1881cfea26e3"
+ },
+ "slides": [
+  {
+   "type": "couverture",
+   "photo": "images/photos/irm-034.jpg",
+   "en": {
+    "titre": "10/10 hobbies that make adhd\nlife easier",
+    "note": "(neuroscience backed)"
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/mealprep.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "meal prep",
+    "accroche": "cook once, _eat all week_",
+    "colonne": [
+     "one sunday session means fewer decisions later, and a busy brain loves fewer decisions"
+    ],
+    "chute": "start with two meals, not five"
+   }
+  },
+  {
+   "type": "atala",
+   "photo": "images/banque/c-trio.jpg",
+   "cadrage": {
+    "y": 0.82
+   },
+   "en": {
+    "nom": "a running group",
+    "accroche": "friends who _wait for you_",
+    "colonne": [
+     "running with a group gives your week structure, and a plan makes every run count",
+     "_pro tip_: atala builds my runs around my goal and adjusts them every week"
+    ],
+    "chute": "same time, same place, every week"
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/couture.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "basic sewing",
+    "accroche": "fix it _in ten minutes_, not _never_",
+    "colonne": [
+     "sewing a button or a patch is a small task with a clear end, and you keep the clothes you love"
+    ],
+    "chute": "a small kit with needles and thread"
+   }
+  },
+  {
+   "type": "artura",
+   "photo": "images/banque/a-galerie-silhouette.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "one painting a day",
+    "accroche": "something calm that _isn't a feed_",
+    "colonne": [
+     "a daily painting and its story is a short, calm habit that replaces a few minutes of scrolling",
+     "_pro tip_: artura gives me one painting a day and the story behind it, in a few minutes"
+    ],
+    "chute": "look at it with your morning coffee"
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/judo.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "martial arts",
+    "accroche": "clear rules, _a coach_ and _a belt_",
+    "colonne": [
+     "every class has a structure, and each new belt is a clear goal to work toward"
+    ],
+    "chute": "most clubs offer a free first class"
+   }
+  }
+ ]
+}

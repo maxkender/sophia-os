@@ -1,0 +1,106 @@
+{
+ "id": "tg-033",
+ "type_bleo": "full_test",
+ "titre": {
+  "en": "10/10 hobbies for adhd brains that love nature"
+ },
+ "legendes": {
+  "en": "#adhd #hobbies #nature #focus #brain"
+ },
+ "musique": {
+  "titre": "original sound",
+  "url": "https://www.tiktok.com/music/original-sound-7695559841083427592"
+ },
+ "notes": "Full test (pas de post source) : « 10/10 hobbies for adhd brains that love nature », une accroche jamais faite chez nous, au format « 10/10 … if you have adhd » de @traceygreen589 (sa famille à 705 k, 532 k, 169 k). Couverture : une IRM neuve, propre à ce post (irm-033). Slide Atala sur une photo de course de la banque (83273675), slide Artura sur un tableau ou un musée de la banque (284f4005), cta A pour les deux. Les autres loisirs en Seedream.",
+ "banque": {
+  "images/banque/c-pont.jpg": "83273675-36e9-4161-b5f3-3b59b4faafde",
+  "images/banque/a-marbres.jpg": "284f4005-7f5d-49a7-aaec-8ffaaf30ee30"
+ },
+ "slides": [
+  {
+   "type": "couverture",
+   "photo": "images/photos/irm-033.jpg",
+   "en": {
+    "titre": "10/10 hobbies for adhd brains\nthat love nature",
+    "note": "(neuroscience backed)"
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/terrarium.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "building a terrarium",
+    "accroche": "a _tiny forest_ in a _glass jar_",
+    "colonne": [
+     "arranging moss, stones and plants is slow, hands-on and calm, and it lives on your desk"
+    ],
+    "chute": "one jar, moss and a few small plants"
+   }
+  },
+  {
+   "type": "atala",
+   "photo": "images/banque/c-pont.jpg",
+   "cadrage": {
+    "y": 0.75
+   },
+   "en": {
+    "nom": "running by the water",
+    "accroche": "new views _every step_",
+    "colonne": [
+     "running near a lake or river gives your eyes something new to follow the whole way",
+     "_pro tip_: i use atala, an ai running coach that plans my week around my goal"
+    ],
+    "chute": "look for a loop around the nearest water"
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/salsa.jpg",
+   "cadrage": {
+    "y": 0.3
+   },
+   "en": {
+    "nom": "salsa nights",
+    "accroche": "music, _people_ and a _new step_",
+    "colonne": [
+     "a weekly dance night mixes movement, music and new people, and every class adds one more step"
+    ],
+    "chute": "most studios have a free first class"
+   }
+  },
+  {
+   "type": "artura",
+   "photo": "images/banque/a-marbres.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "statues in a quiet hall",
+    "accroche": "stone faces that have _waited for centuries_",
+    "colonne": [
+     "standing in front of old statues slows your mind down like a walk in the woods",
+     "_pro tip_: i use artura, one artwork a day with its story, zooming into the details you'd miss"
+    ],
+    "chute": "go to the sculpture hall, it's always the quietest"
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/velorepar.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "fixing your own bike",
+    "accroche": "a _real problem_ with a _clear fix_",
+    "colonne": [
+     "finding what's wrong and fixing it gives your brain a puzzle and a reward in one afternoon"
+    ],
+    "chute": "start with a flat tire"
+   }
+  }
+ ]
+}

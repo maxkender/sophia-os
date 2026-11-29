@@ -1,0 +1,106 @@
+{
+ "id": "tg-032",
+ "type_bleo": "full_test",
+ "titre": {
+  "en": "10/10 hobbies for adhd brains that need a reset"
+ },
+ "legendes": {
+  "en": "#adhd #hobbies #reset #focus #brain"
+ },
+ "musique": {
+  "titre": "original sound",
+  "url": "https://www.tiktok.com/music/original-sound-7695559841083427592"
+ },
+ "notes": "Full test (pas de post source) : « 10/10 hobbies for adhd brains that need a reset », une accroche jamais faite chez nous, au format « 10/10 … if you have adhd » de @traceygreen589 (sa famille à 705 k, 532 k, 169 k). Couverture : une IRM neuve, propre à ce post (irm-032). Slide Atala sur une photo de course de la banque (4b88f93a), slide Artura sur un tableau ou un musée de la banque (bd2a0116), cta B pour les deux. Les autres loisirs en Seedream.",
+ "banque": {
+  "images/banque/c-chemin-dore.jpg": "4b88f93a-47ba-4eed-a9c2-4ece5c47eb9b",
+  "images/banque/a-sculpture-sombre.jpg": "bd2a0116-92fb-494d-bb6c-2e9834ada782"
+ },
+ "slides": [
+  {
+   "type": "couverture",
+   "photo": "images/photos/irm-032.jpg",
+   "en": {
+    "titre": "10/10 hobbies for adhd brains\nthat need a reset",
+    "note": "(neuroscience backed)"
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/muffins.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "baking muffins",
+    "accroche": "mix, _pour_, wait, _eat_",
+    "colonne": [
+     "the steps are short and clear, and 20 minutes later you have proof you did something"
+    ],
+    "chute": "one easy recipe you can do from memory"
+   }
+  },
+  {
+   "type": "atala",
+   "photo": "images/banque/c-chemin-dore.jpg",
+   "cadrage": {
+    "y": 0.6
+   },
+   "en": {
+    "nom": "a golden hour run",
+    "accroche": "the light does _half the work_",
+    "colonne": [
+     "a run at sunset resets a busy day, and a weekly plan keeps the habit going",
+     "_pro tip_: atala builds my runs around my goal and adjusts them every week"
+    ],
+    "chute": "go 30 minutes before sunset"
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/roller.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "rollerblading",
+    "accroche": "you _can't_ think about _anything else_",
+    "colonne": [
+     "balancing and gliding take all your focus, and the wind does the rest"
+    ],
+    "chute": "rent skates on a flat promenade"
+   }
+  },
+  {
+   "type": "artura",
+   "photo": "images/banque/a-sculpture-sombre.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "one statue in the dark",
+    "accroche": "a _quiet room_ and _one shape_",
+    "colonne": [
+     "a calm gallery slows a racing mind down to the speed of your eyes",
+     "_pro tip_: artura gives me one painting a day and the story behind it, in a few minutes"
+    ],
+    "chute": "find the quietest room in the museum"
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/galets.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "painting pebbles",
+    "accroche": "small, _colorful_ and _done in ten minutes_",
+    "colonne": [
+     "a tiny canvas means a quick finish, which is exactly what a tired brain needs"
+    ],
+    "chute": "collect a few flat stones on a walk"
+   }
+  }
+ ]
+}

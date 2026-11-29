@@ -1,0 +1,106 @@
+{
+ "id": "tg-031",
+ "type_bleo": "full_test",
+ "titre": {
+  "en": "10/10 weird hobbies that actually work if you have adhd"
+ },
+ "legendes": {
+  "en": "#adhd #hobbies #weird #focus #brain"
+ },
+ "musique": {
+  "titre": "original sound",
+  "url": "https://www.tiktok.com/music/original-sound-7695559841083427592"
+ },
+ "notes": "Full test (pas de post source) : « 10/10 weird hobbies that actually work if you have adhd », une accroche jamais faite chez nous, au format « 10/10 … if you have adhd » de @traceygreen589 (sa famille à 705 k, 532 k, 169 k). Couverture : une IRM neuve, propre à ce post (irm-031). Slide Atala sur une photo de course de la banque (8844ed39), slide Artura sur un tableau ou un musée de la banque (523ffc00), cta A pour les deux. Les autres loisirs en Seedream.",
+ "banque": {
+  "images/banque/c-brouillard.jpg": "8844ed39-0371-4951-8df6-ae3045857c2b",
+  "images/banque/a-chevalier.jpg": "523ffc00-4b1c-4bac-a7b2-584d61f04028"
+ },
+ "slides": [
+  {
+   "type": "couverture",
+   "photo": "images/photos/irm-031.jpg",
+   "en": {
+    "titre": "10/10 weird hobbies that actually\nwork if you have adhd",
+    "note": "(neuroscience backed)"
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/detecteur.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "metal detecting",
+    "accroche": "the beep could be _anything_",
+    "colonne": [
+     "every signal is a small mystery, so a brain that loves novelty stays out there for hours"
+    ],
+    "chute": "rent one and try a beach at low tide"
+   }
+  },
+  {
+   "type": "atala",
+   "photo": "images/banque/c-brouillard.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "running in the fog",
+    "accroche": "you see _ten meters_ ahead, _nothing more_",
+    "colonne": [
+     "a foggy morning run feels like a different world, and a plan gets you out the door",
+     "_pro tip_: i use atala, an ai running coach that plans my week around my goal"
+    ],
+    "chute": "wear something bright and go slow"
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/apiculture.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "beekeeping",
+    "accroche": "a whole _colony_ to _check on_",
+    "colonne": [
+     "every visit to the hive is different, and the bees demand your full, calm attention"
+    ],
+    "chute": "most beekeeping clubs run a taster day"
+   }
+  },
+  {
+   "type": "artura",
+   "photo": "images/banque/a-chevalier.jpg",
+   "cadrage": {
+    "y": 0.3
+   },
+   "en": {
+    "nom": "weird details in old paintings",
+    "accroche": "why is he _dressed like that_?",
+    "colonne": [
+     "old paintings are full of strange clothes, odd animals and hidden jokes once you start looking",
+     "_pro tip_: i use artura, one artwork a day with its story, zooming into the details you'd miss"
+    ],
+    "chute": "look for the weirdest thing in one painting"
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/kombucha.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "brewing kombucha",
+    "accroche": "a _living jar_ that changes _every day_",
+    "colonne": [
+     "checking, tasting and bottling give you a small task every day for a week"
+    ],
+    "chute": "start with one jar and a starter"
+   }
+  }
+ ]
+}

@@ -1,0 +1,106 @@
+{
+ "id": "tg-029",
+ "type_bleo": "full_test",
+ "titre": {
+  "en": "10/10 hobbies that keep adhd hands busy"
+ },
+ "legendes": {
+  "en": "#adhd #hobbies #crafts #focus #brain"
+ },
+ "musique": {
+  "titre": "original sound",
+  "url": "https://www.tiktok.com/music/original-sound-7695559841083427592"
+ },
+ "notes": "Full test (pas de post source) : « 10/10 hobbies that keep adhd hands busy », une accroche jamais faite chez nous, au format « 10/10 … if you have adhd » de @traceygreen589 (sa famille à 705 k, 532 k, 169 k). Couverture : une IRM neuve, propre à ce post (irm-029). Slide Atala sur une photo de course de la banque (09f1c9b6), slide Artura sur un tableau ou un musée de la banque (20411463), cta A pour les deux. Les autres loisirs en Seedream.",
+ "banque": {
+  "images/banque/c-lac-soir.jpg": "09f1c9b6-c287-48c4-b267-6d8d522fe6ce",
+  "images/banque/a-detail-rouge.jpg": "20411463-016b-425f-8990-e136cc157955"
+ },
+ "slides": [
+  {
+   "type": "couverture",
+   "photo": "images/photos/irm-029.jpg",
+   "en": {
+    "titre": "10/10 hobbies that keep adhd\nhands busy",
+    "note": "(neuroscience backed)"
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/crochet.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "crochet",
+    "accroche": "one _small square_, then _another one_",
+    "colonne": [
+     "the loop repeats, your hands stay busy, and every finished square is a tiny _reward_"
+    ],
+    "chute": "start with one granny square"
+   }
+  },
+  {
+   "type": "atala",
+   "photo": "images/banque/c-lac-soir.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "running",
+    "accroche": "your whole body _moves_, your mind _follows_",
+    "colonne": [
+     "a run gives restless hands and legs something to do, and a goal gives the habit a _direction_",
+     "_pro tip_: i use atala, an ai running coach that plans my week around my goal"
+    ],
+    "chute": "three short runs a week to start"
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/maquette.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "painting miniatures",
+    "accroche": "a _tiny brush_ and _total focus_",
+    "colonne": [
+     "the details are so small that your attention narrows to one spot, and the model grows every night"
+    ],
+    "chute": "one small kit and three paints"
+   }
+  },
+  {
+   "type": "artura",
+   "photo": "images/banque/a-detail-rouge.jpg",
+   "cadrage": {
+    "y": 0.4
+   },
+   "en": {
+    "nom": "zooming into a painting",
+    "accroche": "the _tiny details_ are where the _story_ is",
+    "colonne": [
+     "a fold of fabric, a small object, a hidden face: looking closely keeps a restless brain hunting",
+     "_pro tip_: i use artura, one artwork a day with its story, zooming into the details you'd miss"
+    ],
+    "chute": "pick one corner and look for a full minute"
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/mosaique.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "mosaic",
+    "accroche": "one tile, _one color_, _one spot_",
+    "colonne": [
+     "choosing and placing each piece keeps your hands busy and your eyes on _one decision_ at a time"
+    ],
+    "chute": "a small kit with a frame and glass tiles"
+   }
+  }
+ ]
+}

@@ -1,0 +1,106 @@
+{
+ "id": "tg-030",
+ "type_bleo": "full_test",
+ "titre": {
+  "en": "10/10 hobbies for adhd brains on a sunday"
+ },
+ "legendes": {
+  "en": "#adhd #hobbies #sunday #focus #brain"
+ },
+ "musique": {
+  "titre": "original sound",
+  "url": "https://www.tiktok.com/music/original-sound-7695559841083427592"
+ },
+ "notes": "Full test (pas de post source) : « 10/10 hobbies for adhd brains on a sunday », une accroche jamais faite chez nous, au format « 10/10 … if you have adhd » de @traceygreen589 (sa famille à 705 k, 532 k, 169 k). Couverture : une IRM neuve, propre à ce post (irm-030). Slide Atala sur une photo de course de la banque (1ee6c671), slide Artura sur un tableau ou un musée de la banque (b132d051), cta B pour les deux. Les autres loisirs en Seedream.",
+ "banque": {
+  "images/banque/a-statue-salle.jpg": "b132d051-8233-4044-b670-10b3a5c91170",
+  "images/banque/c-duo-couchant.jpg": "1ee6c671-2a57-48dc-8023-1c2a7c403ce9"
+ },
+ "slides": [
+  {
+   "type": "couverture",
+   "photo": "images/photos/irm-030.jpg",
+   "en": {
+    "titre": "10/10 hobbies for adhd brains\non a sunday",
+    "note": "(neuroscience backed)"
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/marche-fermier.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "the farmers market",
+    "accroche": "colors, smells and _a small mission_",
+    "colonne": [
+     "picking fruit for the week is a mini treasure hunt that keeps your senses busy for an hour"
+    ],
+    "chute": "go early with a list of three things"
+   }
+  },
+  {
+   "type": "artura",
+   "photo": "images/banque/a-statue-salle.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "a quiet museum hour",
+    "accroche": "one room, _one statue_, _no rush_",
+    "colonne": [
+     "a calm sunday visit gives your brain something new to look at without any noise",
+     "_pro tip_: artura gives me one painting a day and the story behind it, in a few minutes"
+    ],
+    "chute": "go right when it opens"
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/cerf-volant.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "flying a kite",
+    "accroche": "the wind _changes_, so you _react_",
+    "colonne": [
+     "you watch, pull and adjust all the time, and the kite tells you instantly if you got it right"
+    ],
+    "chute": "a cheap kite and a windy hill"
+   }
+  },
+  {
+   "type": "atala",
+   "photo": "images/banque/c-duo-couchant.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "a sunday long run",
+    "accroche": "slow, _long_ and _with a friend_",
+    "colonne": [
+     "one longer easy run a week builds your base, and a plan tells you exactly how far to go",
+     "_pro tip_: atala builds my runs around my goal and adjusts them every week"
+    ],
+    "chute": "run slow enough to talk the whole time"
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/piquenique.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "a picnic",
+    "accroche": "bread, fruit and _no phone_",
+    "colonne": [
+     "sitting outside with food and a friend is the easiest way to slow a busy brain down"
+    ],
+    "chute": "pack it the night before"
+   }
+  }
+ ]
+}

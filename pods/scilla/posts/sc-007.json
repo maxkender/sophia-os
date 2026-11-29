@@ -8,7 +8,13 @@
   "es": "5 cuadros que te harán ver tu propio cuarto de otra forma",
   "pt-BR": "5 pinturas que vão te fazer ver o seu quarto de outro jeito",
   "nl": "5 schilderijen waardoor je je eigen kamer anders gaat zien",
-  "pl": "5 obrazów, po których inaczej zobaczysz swój pokój"
+  "pl": "5 obrazów, po których inaczej zobaczysz swój pokój",
+  "tr": "Kendi odanı farklı görmeni sağlayacak 5 tablo",
+  "sr": "5 slika zbog kojih ćeš drugačije videti svoju sobu",
+  "cs": "5 obrazů, po kterých uvidíš jinak svůj vlastní pokoj",
+  "ro": "5 tablouri care te fac să-ți vezi altfel propria cameră",
+  "hu": "5 festmény, amitől másképp látod a saját szobádat",
+  "lv": "5 gleznas, pēc kurām tu citādi redzēsi savu istabu"
  },
  "legendes": {
   "en": "you'll never look at your room the same way\n#art #paintings #interiors #arthistory #slowliving",
@@ -18,7 +24,13 @@
   "es": "ya no verás tu cuarto igual\n#arte #pintura #interiores #historiadelarte #slowliving",
   "pt-BR": "você nunca mais vai ver seu quarto do mesmo jeito\n#arte #pintura #interiores #historiadaarte #slowliving",
   "nl": "je kijkt nooit meer hetzelfde naar je kamer\n#kunst #schilderijen #interieur #kunstgeschiedenis #slowliving",
-  "pl": "już nigdy nie spojrzysz na swój pokój tak samo\n#sztuka #malarstwo #wnętrza #historiasztuki #slowliving"
+  "pl": "już nigdy nie spojrzysz na swój pokój tak samo\n#sztuka #malarstwo #wnętrza #historiasztuki #slowliving",
+  "tr": "odana bir daha asla aynı gözle bakmayacaksın\n#sanat #tablolar #içmekan #sanattarihi #slowliving",
+  "sr": "više nikad nećeš isto gledati svoju sobu\n#umetnost #slike #enterijer #istorijaumetnosti #slowliving",
+  "cs": "na svůj pokoj se už nikdy nebudeš dívat stejně\n#umění #obrazy #interiéry #dějinyumění #slowliving",
+  "ro": "n-o să-ți mai privești camera la fel\n#artă #picturi #interioare #istoriaartei #slowliving",
+  "hu": "soha többé nem fogod ugyanúgy látni a szobádat\n#művészet #festmények #enteriőr #művészettörténet #slowliving",
+  "lv": "uz savu istabu tu vairs neskatīsies tāpat\n#māksla #gleznas #interjers #mākslasvēsture #slowliving"
  },
  "musique": {
   "titre": "Deep in a Wave",
@@ -105,6 +117,24 @@
    },
    "pl": {
     "titre": "5 obrazów, po których inaczej zobaczysz {swój pokój}"
+   },
+   "tr": {
+    "titre": "{Kendi odanı} farklı görmeni sağlayacak 5 tablo"
+   },
+   "sr": {
+    "titre": "5 slika zbog kojih ćeš drugačije videti {svoju sobu}"
+   },
+   "cs": {
+    "titre": "5 obrazů, po kterých uvidíš jinak {svůj vlastní pokoj}"
+   },
+   "ro": {
+    "titre": "5 tablouri care te fac să-ți vezi altfel {propria cameră}"
+   },
+   "hu": {
+    "titre": "5 festmény, amitől másképp látod {a saját szobádat}"
+   },
+   "lv": {
+    "titre": "5 gleznas, pēc kurām tu citādi redzēsi {savu istabu}"
    }
   },
   {
@@ -141,6 +171,30 @@
    "pl": {
     "titre": "Śpiąca służąca",
     "texte": "Drzwi otwarte do innego pokoju. Zdjęcia rentgenowskie pokazują, że Vermeer najpierw namalował w nich mężczyznę, a potem go zamalował. Teraz to puste drzwi opowiadają historię."
+   },
+   "tr": {
+    "titre": "Uyuyan Hizmetçi",
+    "texte": "Başka bir odaya açık bırakılmış bir kapı. Röntgenler, Vermeer'in o kapıya önce bir adam resmettiğini, sonra onu sildiğini gösteriyor. Artık hikâye boş kapı."
+   },
+   "sr": {
+    "titre": "Usnula sluškinja",
+    "texte": "Vrata ostavljena otvorena prema drugoj sobi. Rendgen pokazuje da je Vermer u tim vratima prvo naslikao muškarca, a onda ga preslikao. Sada su prazna vrata cela priča."
+   },
+   "cs": {
+    "titre": "Spící služka",
+    "texte": "Dveře otevřené do dalšího pokoje. Rentgen ukázal, že Vermeer do dveří nejdřív namaloval muže a pak ho přemaloval. Teď je příběhem prázdný průchod."
+   },
+   "ro": {
+    "titre": "Servitoare adormită",
+    "texte": "O ușă lăsată deschisă spre altă cameră. Radiografiile arată că Vermeer a pictat întâi un bărbat în prag, apoi l-a acoperit. Acum pragul gol e povestea."
+   },
+   "hu": {
+    "titre": "Alvó szobalány",
+    "texte": "Egy nyitva hagyott ajtó, mögötte egy másik szoba. A röntgen szerint Vermeer először egy férfit festett az ajtóba, aztán átfestette. Most az üres ajtó a történet."
+   },
+   "lv": {
+    "titre": "Aizmigusī kalpone",
+    "texte": "Durvis atstātas vaļā uz citu istabu. Rentgens rāda, ka Vermērs tajās durvīs sākumā uzgleznoja vīrieti, tad viņu aizkrāsoja. Tagad stāsts ir tukšās durvis."
    }
   },
   {
@@ -177,6 +231,30 @@
    "pl": {
     "titre": "Wizyta",
     "texte": "Trzy osoby, stół, światło z okien po lewej. De Hooch sprawia, że zwykły pokój wygląda, jakby miał własną pogodę."
+   },
+   "tr": {
+    "titre": "Ziyaret",
+    "texte": "Üç kişi, bir masa, soldaki pencerelerden gelen ışık. De Hooch sıradan bir odaya sanki kendi havası varmış hissi verdi."
+   },
+   "sr": {
+    "titre": "Poseta",
+    "texte": "Troje ljudi, sto, svetlo s prozora levo. De Hoh je običnoj sobi dao osećaj kao da ima sopstvenu klimu."
+   },
+   "cs": {
+    "titre": "Návštěva",
+    "texte": "Tři lidé, stůl, světlo z oken vlevo. De Hooch dal obyčejnému pokoji jeho vlastní počasí."
+   },
+   "ro": {
+    "titre": "Vizita",
+    "texte": "Trei oameni, o masă, lumină de la ferestrele din stânga. De Hooch a făcut ca o cameră obișnuită să pară că are vremea ei."
+   },
+   "hu": {
+    "titre": "A látogatás",
+    "texte": "Három ember, egy asztal, fény a bal oldali ablakokból. De Hooch egy hétköznapi szobát olyanná tett, mintha saját időjárása lenne."
+   },
+   "lv": {
+    "titre": "Vizīte",
+    "texte": "Trīs cilvēki, galds, gaisma no logiem pa kreisi. De Hohs parastai istabai piešķīra sajūtu, ka tai ir pašai savi laikapstākļi."
    }
   },
   {
@@ -213,6 +291,30 @@
    "pl": {
     "titre": "List miłosny",
     "texte": "List to cała historia, ale spójrz na pieska u jej stóp. Codziennie oglądam jeden obraz w aplikacji Artura, a teraz wszędzie dostrzegam szczegóły."
+   },
+   "tr": {
+    "titre": "Aşk Mektubu",
+    "texte": "Hikâye mektupta ama ayağının dibindeki küçük köpeğe bak. Artura'da her gün bir tabloya bakıyorum, artık her yerde detay yakalıyorum."
+   },
+   "sr": {
+    "titre": "Ljubavno pismo",
+    "texte": "Pismo je priča, ali pogledaj kučence kraj njenih nogu. Svaki dan gledam jednu sliku u aplikaciji Artura i sada svuda primećujem detalje."
+   },
+   "cs": {
+    "titre": "Milostný dopis",
+    "texte": "Příběhem je dopis, ale podívej se na pejska u jejích nohou. Každý den si v aplikaci Artura prohlížím jeden obraz a teď si všímám detailů všude."
+   },
+   "ro": {
+    "titre": "Scrisoarea de dragoste",
+    "texte": "Scrisoarea e povestea, dar uită-te la cățelușul de la picioarele ei. Mă uit la un tablou pe zi pe Artura și acum văd detalii peste tot."
+   },
+   "hu": {
+    "titre": "A szerelmes levél",
+    "texte": "A levél a történet, de nézd a kis kutyát a lábánál. Az Artura alkalmazásban naponta nézek egy festményt, és már mindenhol látom a részleteket."
+   },
+   "lv": {
+    "titre": "Mīlestības vēstule",
+    "texte": "Stāsts ir vēstule, bet paskaties uz mazo suni pie viņas kājām. Katru dienu lietotnē Artura aplūkoju vienu gleznu, un tagad visur pamanu detaļas."
    }
   },
   {
@@ -249,6 +351,30 @@
    "pl": {
     "titre": "Kuchnia",
     "texte": "Miedziane garnki, warzywa, dwie kobiety przy pracy. Sorgh namalował kuchnię z troską, jaką inni malarze okazywali pałacom."
+   },
+   "tr": {
+    "titre": "Bir Mutfak",
+    "texte": "Bakır tencereler, sebzeler, çalışan iki kadın. Sorgh bir mutfağı, başka ressamların saraylara gösterdiği özenle resmetti."
+   },
+   "sr": {
+    "titre": "Kuhinja",
+    "texte": "Bakarni lonci, povrće, dve žene na poslu. Sorh je naslikao kuhinju s pažnjom koju su drugi slikari poklanjali palatama."
+   },
+   "cs": {
+    "titre": "Kuchyně",
+    "texte": "Měděné hrnce, zelenina, dvě ženy při práci. Sorgh maloval kuchyni s péčí, jakou jiní malíři věnovali palácům."
+   },
+   "ro": {
+    "titre": "O bucătărie",
+    "texte": "Oale de cupru, legume, două femei la treabă. Sorgh a pictat o bucătărie cu grija pe care alți pictori o dădeau palatelor."
+   },
+   "hu": {
+    "titre": "Konyha",
+    "texte": "Rézedények, zöldségek, két dolgozó nő. Sorgh olyan gonddal festett meg egy konyhát, amilyennel más festők palotákat."
+   },
+   "lv": {
+    "titre": "Virtuve",
+    "texte": "Vara katli, dārzeņi, divas sievietes darbā. Sorhs gleznoja virtuvi ar tādu rūpību, kādu citi gleznotāji veltīja pilīm."
    }
   },
   {
@@ -285,6 +411,30 @@
    "pl": {
     "titre": "Rzymskie wnętrze",
     "texte": "Jeden ogień oświetla cały zatłoczony pokój. Spójrz dziś wieczorem na swój pokój: jedna lampa zmienia wszystko."
+   },
+   "tr": {
+    "titre": "Roma İç Mekânı",
+    "texte": "Tek bir ateş kalabalık odanın tamamını aydınlatıyor. Bu akşam kendi odana bak: tek bir lamba her şeyi değiştirir."
+   },
+   "sr": {
+    "titre": "Rimski enterijer",
+    "texte": "Jedna vatra osvetljava celu prepunu sobu. Pogledaj večeras svoju sobu: jedna lampa sve menja."
+   },
+   "cs": {
+    "titre": "Římský interiér",
+    "texte": "Jeden oheň osvětlí celý přeplněný pokoj. Podívej se dnes večer na svůj pokoj: jedna lampa změní všechno."
+   },
+   "ro": {
+    "titre": "Interior roman",
+    "texte": "Un singur foc luminează o cameră plină de lume. Uită-te diseară la camera ta: o lampă schimbă totul."
+   },
+   "hu": {
+    "titre": "Római enteriőr",
+    "texte": "Egyetlen tűz világítja be a zsúfolt szobát. Nézd meg ma este a szobádat: egy lámpa mindent megváltoztat."
+   },
+   "lv": {
+    "titre": "Romas interjers",
+    "texte": "Viena uguns izgaismo veselu pārpildītu istabu. Paskaties šovakar uz savu istabu: viena lampa maina visu."
    }
   }
  ],

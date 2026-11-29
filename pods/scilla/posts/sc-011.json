@@ -14,7 +14,13 @@
   "es": "5 cuadros que te ayudarán a disfrutar de estar a solas",
   "pt-BR": "5 pinturas que vão te ajudar a curtir ficar sozinho",
   "nl": "5 schilderijen die je helpen genieten van alleen zijn",
-  "pl": "5 obrazów, które pomogą ci polubić bycie samemu"
+  "pl": "5 obrazów, które pomogą ci polubić bycie samemu",
+  "tr": "Yalnız kalmanın tadını çıkarmana yardım edecek 5 tablo",
+  "sr": "5 slika zbog kojih ćeš uživati u samoći",
+  "cs": "5 obrazů, díky kterým si užiješ samotu",
+  "ro": "5 tablouri care te ajută să savurezi singurătatea",
+  "hu": "5 festmény, ami segít élvezni az egyedüllétet",
+  "lv": "5 gleznas, kas palīdzēs tev baudīt vienatni"
  },
  "legendes": {
   "en": "being alone isn't the same as being lonely\n#art #paintings #solitude #arthistory #slowliving",
@@ -24,7 +30,13 @@
   "es": "estar a solas no es lo mismo que sentirse solo\n#arte #pintura #soledad #historiadelarte #slowliving",
   "pt-BR": "ficar sozinho não é o mesmo que se sentir só\n#arte #pintura #solitude #historiadaarte #slowliving",
   "nl": "alleen zijn is niet hetzelfde als eenzaam zijn\n#kunst #schilderijen #alleenzijn #kunstgeschiedenis #slowliving",
-  "pl": "bycie samemu to nie to samo co samotność\n#sztuka #malarstwo #samotność #historiasztuki #slowliving"
+  "pl": "bycie samemu to nie to samo co samotność\n#sztuka #malarstwo #samotność #historiasztuki #slowliving",
+  "tr": "yalnız olmak, yalnızlık çekmekle aynı şey değil\n#sanat #tablolar #yalnızlık #sanattarihi #slowliving",
+  "sr": "samoća nije isto što i usamljenost\n#umetnost #slike #samoća #istorijaumetnosti #slowliving",
+  "cs": "samota není totéž co osamělost\n#umění #obrazy #samota #dějinyumění #slowliving",
+  "ro": "timpul cu tine nu e totuna cu singurătatea\n#artă #picturi #solitudine #istoriaartei #slowliving",
+  "hu": "egyedül lenni nem ugyanaz, mint magányosnak lenni\n#művészet #festmények #egyedüllét #művészettörténet #slowliving",
+  "lv": "vienatne nav tas pats, kas vientulība\n#māksla #gleznas #vienatne #mākslasvēsture #slowliving"
  },
  "musique": {
   "titre": "We're Finally Landing",
@@ -111,6 +123,24 @@
    },
    "pl": {
     "titre": "5 obrazów, które pomogą ci polubić {bycie samemu}"
+   },
+   "tr": {
+    "titre": "{Yalnız kalmanın} tadını çıkarmana yardım edecek 5 tablo"
+   },
+   "sr": {
+    "titre": "5 slika zbog kojih ćeš uživati {u samoći}"
+   },
+   "cs": {
+    "titre": "5 obrazů, díky kterým si užiješ {samotu}"
+   },
+   "ro": {
+    "titre": "5 tablouri care te ajută să savurezi {singurătatea}"
+   },
+   "hu": {
+    "titre": "5 festmény, ami segít élvezni {az egyedüllétet}"
+   },
+   "lv": {
+    "titre": "5 gleznas, kas palīdzēs tev baudīt {vienatni}"
    }
   },
   {
@@ -147,6 +177,30 @@
    "pl": {
     "titre": "Kobieta w ogrodzie",
     "texte": "Nikt z nią nie rozmawia i chyba jej to nie przeszkadza. Toulouse-Lautrec namalował ją samą w ogrodzie, zatopioną we własnym popołudniu."
+   },
+   "tr": {
+    "titre": "Bahçedeki Kadın",
+    "texte": "Kimse onunla konuşmuyor ve bu onu rahatsız etmiyor gibi. Toulouse-Lautrec onu bir bahçede yalnız, kendi öğleden sonrasına dalmış resmetti."
+   },
+   "sr": {
+    "titre": "Žena u vrtu",
+    "texte": "Niko joj se ne obraća i čini se da joj to ne smeta. Tuluz-Lotrek ju je naslikao samu u vrtu, izgubljenu u sopstvenom popodnevu."
+   },
+   "cs": {
+    "titre": "Žena v zahradě",
+    "texte": "Nikdo s ní nemluví a jí to zřejmě nevadí. Toulouse-Lautrec ji namaloval samotnou v zahradě, ztracenou ve vlastním odpoledni."
+   },
+   "ro": {
+    "titre": "Femeie în grădină",
+    "texte": "Nimeni nu vorbește cu ea și nu pare să-i pese. Toulouse-Lautrec a pictat-o singură într-o grădină, pierdută în propria după-amiază."
+   },
+   "hu": {
+    "titre": "Nő a kertben",
+    "texte": "Senki sem beszél hozzá, és őt ez láthatóan nem zavarja. Toulouse-Lautrec egyedül festette meg egy kertben, elmerülve a saját délutánjában."
+   },
+   "lv": {
+    "titre": "Sieviete dārzā",
+    "texte": "Neviens ar viņu nerunā, un viņu tas, šķiet, netraucē. Tulūzs-Lotreks uzgleznoja viņu vienu dārzā, iegrimušu savā pēcpusdienā."
    }
   },
   {
@@ -183,6 +237,30 @@
    "pl": {
     "titre": "Spokojne morze",
     "texte": "Pusta plaża, łódź wyciągnięta na piasek, ogromne niebo. Courbet prawie wszystko pominął i właśnie o tę przestrzeń chodzi."
+   },
+   "tr": {
+    "titre": "Durgun Deniz",
+    "texte": "Boş bir kumsal, kuma çekilmiş bir tekne, kocaman bir gökyüzü. Courbet neredeyse her şeyi dışarıda bıraktı, mesele de o boşluk."
+   },
+   "sr": {
+    "titre": "Mirno more",
+    "texte": "Prazna plaža, čamac izvučen na pesak, ogromno nebo. Kurbe je izostavio skoro sve, i prostor je poenta."
+   },
+   "cs": {
+    "titre": "Klidné moře",
+    "texte": "Prázdná pláž, loďka vytažená na písek, obrovské nebe. Courbet vynechal skoro všechno a právě o ten prostor jde."
+   },
+   "ro": {
+    "titre": "Marea liniștită",
+    "texte": "O plajă goală, o barcă trasă pe nisip, un cer uriaș. Courbet a lăsat deoparte aproape totul, iar spațiul e chiar ideea."
+   },
+   "hu": {
+    "titre": "A nyugodt tenger",
+    "texte": "Üres part, egy homokra húzott csónak, hatalmas ég. Courbet szinte mindent kihagyott, és pont a tér a lényeg."
+   },
+   "lv": {
+    "titre": "Mierīgā jūra",
+    "texte": "Tukša pludmale, krastā izvilkta laiva, milzīgas debesis. Kurbē gandrīz visu atstāja ārpusē, un galvenais ir tieši plašums."
    }
   },
   {
@@ -219,6 +297,30 @@
    "pl": {
     "titre": "Tytus, syn Rembrandta",
     "texte": "Chłopiec sam w ciemności, patrzy na ciebie. Rembrandt malował swojego syna Tytusa kilka razy. Artura daje mi codziennie jeden obraz i historię, która za nim stoi. Dziesięć spokojnych minut."
+   },
+   "tr": {
+    "titre": "Rembrandt'ın Oğlu Titus",
+    "texte": "Karanlıkta yalnız bir çocuk, sana bakıyor. Rembrandt oğlu Titus'u birkaç kez resmetti. Artura bana her gün bir tablo ve arkasındaki hikâyeyi veriyor. On sakin dakika."
+   },
+   "sr": {
+    "titre": "Rembrantov sin Titus",
+    "texte": "Dečak sam u mraku uzvraća ti pogled. Rembrant je više puta slikao svog sina Titusa. Artura mi svaki dan daje jednu sliku i priču iza nje. Deset mirnih minuta."
+   },
+   "cs": {
+    "titre": "Rembrandtův syn Titus",
+    "texte": "Chlapec sám ve tmě, dívá se na tebe. Rembrandt namaloval svého syna Tita několikrát. Artura mi každý den dává jeden obraz a příběh za ním. Deset klidných minut."
+   },
+   "ro": {
+    "titre": "Titus, fiul lui Rembrandt",
+    "texte": "Un băiat singur în întuneric, care se uită înapoi la tine. Rembrandt și-a pictat fiul, pe Titus, de mai multe ori. Artura îmi dă un tablou pe zi și povestea din spatele lui. Zece minute de liniște."
+   },
+   "hu": {
+    "titre": "Rembrandt fia, Titus",
+    "texte": "Egy fiú egyedül a sötétben, visszanéz rád. Rembrandt többször is megfestette a fiát, Titust. Az Artura minden nap ad egy festményt és a mögötte lévő történetet. Tíz csendes perc."
+   },
+   "lv": {
+    "titre": "Rembranta dēls Tituss",
+    "texte": "Zēns viens pats tumsā skatās uz tevi. Rembrants vairākkārt gleznoja savu dēlu Titu. Artura man katru dienu dod vienu gleznu un tās stāstu. Desmit mierīgas minūtes."
    }
   },
   {
@@ -255,6 +357,30 @@
    "pl": {
     "titre": "Vaprio d'Adda",
     "texte": "Rzeka, kilka domów, niebo, które się nie spieszy. Bellotto, siostrzeniec Canaletta, namalował cichą stronę miasteczka zamiast jego placu."
+   },
+   "tr": {
+    "titre": "Vaprio d'Adda",
+    "texte": "Bir nehir, birkaç ev, acele etmeyen bir gökyüzü. Canaletto'nun yeğeni Bellotto, bir kasabanın meydanı yerine sessiz yüzünü resmetti."
+   },
+   "sr": {
+    "titre": "Vaprio d'Adda",
+    "texte": "Reka, nekoliko kuća, nebo koje ne žuri. Beloto, Kanaletov sestrić, naslikao je mirnu stranu grada umesto njegovog trga."
+   },
+   "cs": {
+    "titre": "Vaprio d'Adda",
+    "texte": "Řeka, pár domů, nebe, které si dává na čas. Bellotto, Canalettův synovec, namaloval tichou stranu města místo jeho náměstí."
+   },
+   "ro": {
+    "titre": "Vaprio d'Adda",
+    "texte": "Un râu, câteva case, un cer care nu se grăbește. Bellotto, nepotul lui Canaletto, a pictat partea liniștită a unui oraș, nu piața lui."
+   },
+   "hu": {
+    "titre": "Vaprio d'Adda",
+    "texte": "Egy folyó, néhány ház, egy ég, ami ráér. Bellotto, Canaletto unokaöccse, egy város csendes oldalát festette meg a főtere helyett."
+   },
+   "lv": {
+    "titre": "Vaprio d'Adda",
+    "texte": "Upe, dažas mājas, debesis, kas nesteidzas. Belloto, Kanaleto brāļadēls, gleznoja pilsētas kluso pusi, nevis tās laukumu."
    }
   },
   {
@@ -291,6 +417,30 @@
    "pl": {
     "titre": "Pejzaż z Tahiti",
     "texte": "Ścieżka, koń, wzgórze, popołudnie, w którym nikt niczego nie chce. Gauguin namalował je jasnymi, płaskimi kolorami, jak wspomnienie."
+   },
+   "tr": {
+    "titre": "Tahiti Manzarası",
+    "texte": "Bir patika, bir at, bir tepe, kimsenin senden bir şey istemediği bir öğleden sonra. Gauguin onu canlı, düz renklerle, bir anı gibi resmetti."
+   },
+   "sr": {
+    "titre": "Tahićanski pejzaž",
+    "texte": "Staza, konj, brdo, popodne u kom niko ništa ne traži. Gogen ga je naslikao jarkim, ravnim bojama, kao uspomenu."
+   },
+   "cs": {
+    "titre": "Tahitská krajina",
+    "texte": "Cesta, kůň, kopec, odpoledne, kdy po tobě nikdo nic nechce. Gauguin ji namaloval jasnými plochými barvami, jako vzpomínku."
+   },
+   "ro": {
+    "titre": "Peisaj tahitian",
+    "texte": "O potecă, un cal, un deal, o după-amiază în care nimeni nu-ți cere nimic. Gauguin l-a pictat în culori vii și plate, ca pe o amintire."
+   },
+   "hu": {
+    "titre": "Tahiti táj",
+    "texte": "Egy ösvény, egy ló, egy domb, egy délután, amikor senki sem kér semmit. Gauguin élénk, lapos színekkel festette meg, mint egy emléket."
+   },
+   "lv": {
+    "titre": "Taiti ainava",
+    "texte": "Taka, zirgs, pakalns, pēcpusdiena, kurā neviens neko neprasa. Gogēns to uzgleznoja spilgtās, plakanās krāsās, kā atmiņu."
    }
   }
  ]

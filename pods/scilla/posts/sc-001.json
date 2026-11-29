@@ -14,7 +14,13 @@
   "es": "Lo que tus ojos dejaron de ver desde que empezaste a hacer scroll",
   "pt-BR": "O que seus olhos pararam de notar desde que você começou a rolar a tela",
   "nl": "Wat je ogen niet meer opmerken sinds je bent gaan scrollen",
-  "pl": "Czego twoje oczy nie zauważają, odkąd scrollujesz"
+  "pl": "Czego twoje oczy nie zauważają, odkąd scrollujesz",
+  "tr": "Kaydırmaya başladığından beri gözlerinin artık fark etmediği şeyler",
+  "sr": "Šta tvoje oči više ne primećuju otkad skroluješ",
+  "cs": "Čeho si tvoje oči přestaly všímat, od té doby co scrolluješ",
+  "ro": "Ce nu mai observă ochii tăi de când dai scroll",
+  "hu": "Amit a szemed már nem vesz észre, mióta görgetsz",
+  "lv": "Ko tavas acis vairs nepamana, kopš sāki skrollēt"
  },
  "legendes": {
   "en": "you don't need a museum ticket to start looking again\n#art #arthistory #paintings #slowliving #attention",
@@ -24,7 +30,13 @@
   "es": "no necesitas una entrada al museo para volver a mirar\n#arte #historiadelarte #pintura #slowliving #atencion",
   "pt-BR": "você não precisa de ingresso de museu para voltar a olhar\n#arte #historiadaarte #pintura #slowliving #atencao",
   "nl": "je hebt geen museumkaartje nodig om weer te leren kijken\n#kunst #kunstgeschiedenis #schilderijen #slowliving #aandacht",
-  "pl": "nie potrzebujesz biletu do muzeum, żeby znów zacząć patrzeć\n#sztuka #historiasztuki #malarstwo #slowliving #uważność"
+  "pl": "nie potrzebujesz biletu do muzeum, żeby znów zacząć patrzeć\n#sztuka #historiasztuki #malarstwo #slowliving #uważność",
+  "tr": "yeniden bakmaya başlamak için müze biletine ihtiyacın yok\n#sanat #sanattarihi #tablolar #slowliving #dikkat",
+  "sr": "ne treba ti ulaznica za muzej da ponovo počneš da gledaš\n#umetnost #istorijaumetnosti #slike #slowliving #pažnja",
+  "cs": "znovu se dívat můžeš i bez lístku do muzea\n#umění #dějinyumění #obrazy #slowliving #pozornost",
+  "ro": "nu-ți trebuie bilet la muzeu ca să începi să privești din nou\n#artă #istoriaartei #picturi #slowliving #atenție",
+  "hu": "nem kell múzeumi jegy ahhoz, hogy újra elkezdj nézni\n#művészet #művészettörténet #festmények #slowliving #figyelem",
+  "lv": "tev nevajag muzeja biļeti, lai atkal sāktu skatīties\n#māksla #mākslasvēsture #gleznas #slowliving #uzmanība"
  },
  "musique": {
   "titre": "Deep in a Wave",
@@ -153,6 +165,24 @@
    },
    "pl": {
     "titre": "Czego twoje oczy nie zauważają, odkąd {scrollujesz}"
+   },
+   "tr": {
+    "titre": "{Kaydırmaya} başladığından beri gözlerinin artık fark etmediği şeyler"
+   },
+   "sr": {
+    "titre": "Šta tvoje oči više ne primećuju otkad {skroluješ}"
+   },
+   "cs": {
+    "titre": "Čeho si tvoje oči přestaly všímat, od té doby co {scrolluješ}"
+   },
+   "ro": {
+    "titre": "Ce nu mai observă ochii tăi de când {dai scroll}"
+   },
+   "hu": {
+    "titre": "Amit a szemed már nem vesz észre, mióta {görgetsz}"
+   },
+   "lv": {
+    "titre": "Ko tavas acis vairs nepamana, kopš sāki {skrollēt}"
    }
   },
   {
@@ -189,6 +219,30 @@
    "pl": {
     "titre": "Światło",
     "texte": "Kiedyś popołudniowe światło w pokoju coś dla ciebie znaczyło. Dziś to tylko tło. Vermeer malował to samo światło z okna raz za razem, aż nie dało się od niego oderwać wzroku."
+   },
+   "tr": {
+    "titre": "Işık",
+    "texte": "Eskiden öğleden sonra ışığının odaya nasıl düştüğünü fark ederdin. Artık sadece arka plan. Vermeer aynı pencere ışığını tekrar tekrar resmetti, ta ki gözünü ondan alamayana dek."
+   },
+   "sr": {
+    "titre": "Svetlo",
+    "texte": "Nekad ti je zapadalo za oko kako popodnevno svetlo pada preko sobe. Sad je to samo pozadina. Vermer je iznova slikao isto svetlo s prozora, toliko da od njega ne možeš da odvojiš pogled."
+   },
+   "cs": {
+    "titre": "Světlo",
+    "texte": "Kdysi tě zaujalo, jak odpolední světlo dopadá do pokoje. Teď je to jen kulisa. Vermeer maloval totéž světlo z okna pořád dokola, až od něj nemůžeš odtrhnout oči."
+   },
+   "ro": {
+    "titre": "Lumina",
+    "texte": "Observai cum cade lumina de după-amiază într-o cameră. Acum e doar fundal. Vermeer a pictat aceeași lumină de la fereastră iar și iar, până n-ai mai putut să-ți iei ochii de la ea."
+   },
+   "hu": {
+    "titre": "Fény",
+    "texte": "Régen észrevetted, ahogy a délutáni fény bevetül a szobába. Most csak háttér. Vermeer újra és újra ugyanazt az ablakfényt festette, amíg már nem tudtad levenni róla a szemed."
+   },
+   "lv": {
+    "titre": "Gaisma",
+    "texte": "Agrāk tu pamanīji, kā pēcpusdienas gaisma krīt pāri istabai. Tagad tā ir tikai fons. Vermērs atkal un atkal gleznoja to pašu loga gaismu, līdz no tās vairs nevarēja novērsties."
    }
   },
   {
@@ -225,6 +279,30 @@
    "pl": {
     "titre": "Twarze",
     "texte": "Każdego dnia przewijasz setki twarzy i nie pamiętasz żadnej. Zostań dwie minuty przy jednym portrecie, a znajdziesz całego człowieka: zmęczone oczy, wstrzymany oddech, całe życie."
+   },
+   "tr": {
+    "titre": "Yüzler",
+    "texte": "Günde yüzlerce yüzün önünden geçiyorsun ve hiçbirini hatırlamıyorsun. Bir portreyle iki dakika kal, koca bir insan bulursun: yorgun gözler, tutulan bir nefes, bir hayat."
+   },
+   "sr": {
+    "titre": "Lica",
+    "texte": "Dnevno proskroluješ stotine lica i ne zapamtiš nijedno. Ostani uz jedan portret dva minuta i naći ćeš celu osobu: umorne oči, zadržan dah, ceo život."
+   },
+   "cs": {
+    "titre": "Tváře",
+    "texte": "Denně projedeš stovky tváří a nepamatuješ si ani jednu. Zůstaň u jednoho portrétu dvě minuty a najdeš celého člověka: unavené oči, zadržený dech, život."
+   },
+   "ro": {
+    "titre": "Chipuri",
+    "texte": "Treci zilnic pe lângă sute de chipuri și nu ții minte niciunul. Stai două minute cu un singur portret și vei găsi un om întreg: ochi obosiți, o respirație ținută, o viață."
+   },
+   "hu": {
+    "titre": "Arcok",
+    "texte": "Naponta arcok százai mellett görgetsz el, és egyikre sem emlékszel. Maradj két percig egy portré előtt, és egy egész embert találsz: fáradt szemet, visszatartott lélegzetet, egy életet."
+   },
+   "lv": {
+    "titre": "Sejas",
+    "texte": "Dienā tu paskrollē garām simtiem seju un nevienu neatceries. Paliec pie viena portreta divas minūtes, un atradīsi veselu cilvēku: nogurušas acis, aizturētu elpu, dzīvi."
    }
   },
   {
@@ -261,6 +339,30 @@
    "pl": {
     "titre": "Szczegóły",
     "texte": "Wielkie obrazy ukrywają drobiazgi, które znajduje tylko powolne spojrzenie. Codziennie oglądam jeden obraz w aplikacji Artura, a teraz wszędzie dostrzegam szczegóły."
+   },
+   "tr": {
+    "titre": "Detaylar",
+    "texte": "Büyük tablolar, ancak yavaş bir gözün bulabileceği küçük şeyler saklar. Artura'da her gün bir tabloya bakıyorum, artık her yerde detay yakalıyorum."
+   },
+   "sr": {
+    "titre": "Detalji",
+    "texte": "Velike slike kriju sitnice koje nalazi samo spor pogled. Svaki dan gledam jednu sliku u aplikaciji Artura i sada svuda primećujem detalje."
+   },
+   "cs": {
+    "titre": "Detaily",
+    "texte": "Velké obrazy skrývají drobnosti, které najde jen pomalé oko. Každý den si v aplikaci Artura prohlížím jeden obraz a teď si všímám detailů všude."
+   },
+   "ro": {
+    "titre": "Detalii",
+    "texte": "Marile tablouri ascund lucruri mici pe care doar un ochi răbdător le găsește. Mă uit la un tablou pe zi pe Artura și acum văd detalii peste tot."
+   },
+   "hu": {
+    "titre": "Részletek",
+    "texte": "A nagy festmények apróságokat rejtenek, amiket csak a lassú szem lát. Az Artura alkalmazásban naponta nézek egy festményt, és már mindenhol látom a részleteket."
+   },
+   "lv": {
+    "titre": "Detaļas",
+    "texte": "Lielas gleznas slēpj sīkumus, ko atrod tikai lēna acs. Katru dienu lietotnē Artura aplūkoju vienu gleznu, un tagad visur pamanu detaļas."
    }
   },
   {
@@ -297,6 +399,30 @@
    "pl": {
     "titre": "Bezruch",
     "texte": "Twój umysł zapomniał, jak patrzeć na jedną rzecz bez skakania do następnej. Krajobraz o nic nie prosi. Po prostu czeka, aż go zobaczysz."
+   },
+   "tr": {
+    "titre": "Durgunluk",
+    "texte": "Zihnin bir sonrakine atlamadan tek bir şeye bakmayı unuttu. Bir manzara senden hiçbir şey istemez. Sadece görmeye hazır olmanı bekler."
+   },
+   "sr": {
+    "titre": "Mir",
+    "texte": "Tvoj um je zaboravio kako da gleda jednu stvar bez skakanja na sledeću. Pejzaž ne traži ništa. Samo čeka da ga zaista vidiš."
+   },
+   "cs": {
+    "titre": "Klid",
+    "texte": "Tvoje hlava zapomněla, jak se dívat na jednu věc a neskákat hned na další. Krajina po tobě nic nechce. Jen trpělivě čeká, až ji uvidíš."
+   },
+   "ro": {
+    "titre": "Liniștea",
+    "texte": "Mintea ta a uitat cum să privească un singur lucru fără să sară la următorul. Un peisaj nu-ți cere nimic. Doar așteaptă până ești gata să-l vezi."
+   },
+   "hu": {
+    "titre": "Nyugalom",
+    "texte": "Az agyad elfelejtette, hogyan nézzen egy dolgot anélkül, hogy a következőre ugrana. Egy tájkép semmit sem kér. Csak vár, amíg készen állsz meglátni."
+   },
+   "lv": {
+    "titre": "Miers",
+    "texte": "Tavs prāts aizmirsis, kā skatīties uz vienu lietu, nelecot pie nākamās. Ainava neko neprasa. Tā vienkārši gaida, līdz tu to ieraudzīsi."
    }
   }
  ]

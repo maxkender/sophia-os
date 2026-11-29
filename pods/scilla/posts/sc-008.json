@@ -8,7 +8,13 @@
   "es": "Lo que te dice un retrato según adónde miran los ojos",
   "pt-BR": "O que um retrato te diz conforme para onde os olhos estão olhando",
   "nl": "Wat een portret je vertelt, afhankelijk van waar de ogen naartoe kijken",
-  "pl": "Co mówi ci portret w zależności od tego, dokąd patrzą oczy"
+  "pl": "Co mówi ci portret w zależności od tego, dokąd patrzą oczy",
+  "tr": "Gözlerin nereye baktığına göre bir portrenin sana anlattıkları",
+  "sr": "Šta ti portret govori prema tome kuda gledaju oči",
+  "cs": "Co ti portrét řekne podle toho, kam se dívají oči",
+  "ro": "Ce îți spune un portret după unde privesc ochii",
+  "hu": "Mit árul el egy portré aszerint, hová néz a tekintete",
+  "lv": "Ko portrets tev pastāsta atkarībā no tā, kur skatās acis"
  },
  "legendes": {
   "en": "now go look at an old portrait again 👀\n#art #portrait #arthistory #paintings #slowliving",
@@ -18,7 +24,13 @@
   "es": "ahora vuelve a mirar un retrato antiguo 👀\n#arte #retrato #historiadelarte #pintura #slowliving",
   "pt-BR": "agora vai olhar de novo um retrato antigo 👀\n#arte #retrato #historiadaarte #pintura #slowliving",
   "nl": "ga nu nog eens naar een oud portret kijken 👀\n#kunst #portret #kunstgeschiedenis #schilderijen #slowliving",
-  "pl": "a teraz spójrz jeszcze raz na stary portret 👀\n#sztuka #portret #historiasztuki #malarstwo #slowliving"
+  "pl": "a teraz spójrz jeszcze raz na stary portret 👀\n#sztuka #portret #historiasztuki #malarstwo #slowliving",
+  "tr": "şimdi git eski bir portreye yeniden bak 👀\n#sanat #portre #sanattarihi #tablolar #slowliving",
+  "sr": "sad idi i ponovo pogledaj neki stari portret 👀\n#umetnost #portret #istorijaumetnosti #slike #slowliving",
+  "cs": "a teď se zase podívej na nějaký starý portrét 👀\n#umění #portrét #dějinyumění #obrazy #slowliving",
+  "ro": "acum du-te și privește din nou un portret vechi 👀\n#artă #portret #istoriaartei #picturi #slowliving",
+  "hu": "most menj, és nézz meg újra egy régi portrét 👀\n#művészet #portré #művészettörténet #festmények #slowliving",
+  "lv": "tagad ej un vēlreiz paskaties uz kādu vecu portretu 👀\n#māksla #portrets #mākslasvēsture #gleznas #slowliving"
  },
  "musique": {
   "titre": "original sound (ibreathemusicallday)",
@@ -97,6 +109,24 @@
    },
    "pl": {
     "titre": "Co mówi ci portret w zależności od tego, {dokąd patrzą oczy}"
+   },
+   "tr": {
+    "titre": "{Gözlerin nereye baktığına} göre bir portrenin sana anlattıkları"
+   },
+   "sr": {
+    "titre": "Šta ti portret govori prema tome {kuda gledaju oči}"
+   },
+   "cs": {
+    "titre": "Co ti portrét řekne podle toho, {kam se dívají oči}"
+   },
+   "ro": {
+    "titre": "Ce îți spune un portret după {unde privesc ochii}"
+   },
+   "hu": {
+    "titre": "Mit árul el egy portré aszerint, {hová néz a tekintete}"
+   },
+   "lv": {
+    "titre": "Ko portrets tev pastāsta atkarībā no tā, {kur skatās acis}"
    }
   },
   {
@@ -133,6 +163,30 @@
    "pl": {
     "titre": "Jeśli patrzą ci prosto w oczy",
     "texte": "Czegoś od ciebie chcą. Młoda kobieta, ręka na biodrze, jej oczy w twoich. Renoir sprawia, że stajesz się częścią tej chwili."
+   },
+   "tr": {
+    "titre": "Doğrudan sana bakıyorsa",
+    "texte": "Senden bir şey istiyor. Genç bir kadın, eli belinde, gözleri gözlerinde. Renoir sana içeri yeni girmişsin gibi hissettiriyor."
+   },
+   "sr": {
+    "titre": "Ako gledaju pravo u tebe",
+    "texte": "Nešto žele od tebe. Mlada žena, ruka na boku, oči u tvojim. Renoar te uvodi u sobu kao da tek stižeš."
+   },
+   "cs": {
+    "titre": "Pokud koukají přímo na tebe",
+    "texte": "Něco od tebe chtějí. Mladá žena, ruka v bok, oči upřené do tvých. U Renoira máš pocit, že zrovna vcházíš dovnitř."
+   },
+   "ro": {
+    "titre": "Dacă se uită drept la tine",
+    "texte": "Vor ceva de la tine. O tânără, cu mâna pe șold, cu ochii în ochii tăi. Renoir te face să simți că abia ai intrat."
+   },
+   "hu": {
+    "titre": "Ha egyenesen rád néz",
+    "texte": "Akar tőled valamit. Egy fiatal nő, keze a csípőjén, a tekintete a tiéden. Renoir elhiteti veled, hogy épp most léptél be."
+   },
+   "lv": {
+    "titre": "Ja viņi skatās tieši uz tevi",
+    "texte": "Viņi kaut ko no tevis grib. Jauna sieviete, roka uz gurna, acis tavās acīs. Renuārs liek justies tā, it kā tu tikko ienāktu istabā."
    }
   },
   {
@@ -169,6 +223,30 @@
    "pl": {
     "titre": "Jeśli patrzą w bok",
     "texte": "Są gdzie indziej. Modelka Gainsborougha patrzy w bok, a ty zaczynasz się zastanawiać, o czym myśli."
+   },
+   "tr": {
+    "titre": "Başka yere bakıyorsa",
+    "texte": "Aklı başka yerde. Gainsborough'nun modeli yana bakıyor ve ne düşündüğünü merak etmeye başlıyorsun."
+   },
+   "sr": {
+    "titre": "Ako gledaju u stranu",
+    "texte": "Negde su drugde. Gejnsboroova dama gleda u stranu, a ti počinješ da se pitaš o čemu razmišlja."
+   },
+   "cs": {
+    "titre": "Pokud koukají jinam",
+    "texte": "Jsou myšlenkami jinde. Gainsboroughova modelka se dívá stranou a ty začneš přemýšlet, na co asi myslí."
+   },
+   "ro": {
+    "titre": "Dacă privesc în altă parte",
+    "texte": "Sunt cu gândul în altă parte. Femeia pictată de Gainsborough privește într-o parte, și începi să te întrebi la ce se gândește."
+   },
+   "hu": {
+    "titre": "Ha félrenéz",
+    "texte": "Valahol máshol jár. Gainsborough modellje oldalra néz, és elkezded találgatni, mire gondol."
+   },
+   "lv": {
+    "titre": "Ja viņi skatās prom",
+    "texte": "Viņi ir kaut kur citur. Geinsboro modele skatās sānis, un tu sāc minēt, par ko viņa domā."
    }
   },
   {
@@ -205,6 +283,30 @@
    "pl": {
     "titre": "Jeśli nie patrzą na nic",
     "texte": "Są zatopieni w myślach. Degas namalował młodą kobietę między dwoma czerwonymi ptakami, a ona nie widzi żadnego z nich. Artura daje mi codziennie jeden obraz i historię, która za nim stoi. Dziesięć spokojnych minut."
+   },
+   "tr": {
+    "titre": "Hiçbir şeye bakmıyorsa",
+    "texte": "Düşüncelere dalmış. Degas iki kırmızı kuşun arasında genç bir kadın resmetti, ikisini de görmüyor. Artura bana her gün bir tablo ve arkasındaki hikâyeyi veriyor. On sakin dakika."
+   },
+   "sr": {
+    "titre": "Ako ne gledaju ni u šta",
+    "texte": "Izgubljeni su u mislima. Dega je naslikao mladu ženu između dve crvene ptice, a ona ne vidi nijednu. Artura mi svaki dan daje jednu sliku i priču iza nje. Deset mirnih minuta."
+   },
+   "cs": {
+    "titre": "Pokud nekoukají vůbec na nic",
+    "texte": "Jsou ponoření do myšlenek. Degas namaloval mladou ženu mezi dvěma červenými ptáky a ona nevidí ani jednoho. Artura mi každý den dává jeden obraz a příběh za ním. Deset klidných minut."
+   },
+   "ro": {
+    "titre": "Dacă nu se uită la nimic",
+    "texte": "Sunt cufundați în gânduri. Degas a pictat o tânără între două păsări roșii, și ea nu vede niciuna. Artura îmi dă un tablou pe zi și povestea din spatele lui. Zece minute de liniște."
+   },
+   "hu": {
+    "titre": "Ha a semmibe néz",
+    "texte": "Elmerült a gondolataiban. Degas egy fiatal nőt festett két piros madár közé, és ő egyiket sem látja. Az Artura minden nap ad egy festményt és a mögötte lévő történetet. Tíz csendes perc."
+   },
+   "lv": {
+    "titre": "Ja viņi neskatās ne uz ko",
+    "texte": "Viņi ir iegrimuši domās. Dega uzgleznoja jaunu sievieti starp diviem sarkaniem putniem, un viņa neredz nevienu no tiem. Artura man katru dienu dod vienu gleznu un tās stāstu. Desmit mierīgas minūtes."
    }
   },
   {
@@ -241,6 +343,30 @@
    "pl": {
     "titre": "Jeśli patrzą tuż obok ciebie",
     "texte": "Coś zachowują dla siebie. Holbein namalował każdą perłę i każdą fałdę, ale jej wzrok przesuwa się tuż obok twojego."
+   },
+   "tr": {
+    "titre": "Hemen yanından bakıyorsa",
+    "texte": "Bir şeyi kendine saklıyor. Holbein her inciyi, her kıvrımı resmetti ama gözleri seninkilerin hemen yanından kayıp gidiyor."
+   },
+   "sr": {
+    "titre": "Ako gledaju tik pored tebe",
+    "texte": "Nešto čuvaju za sebe. Holbajn je naslikao svaki biser i svaki nabor, ali njene oči klize tik pored tvojih."
+   },
+   "cs": {
+    "titre": "Pokud koukají těsně vedle",
+    "texte": "Něco si nechávají pro sebe. Holbein namaloval každou perlu a každý záhyb, ale její oči kloužou těsně kolem tvých."
+   },
+   "ro": {
+    "titre": "Dacă se uită pe lângă tine",
+    "texte": "Păstrează ceva doar pentru ei. Holbein a pictat fiecare perlă și fiecare cută, dar ochii ei alunecă chiar pe lângă ai tăi."
+   },
+   "hu": {
+    "titre": "Ha épp elnéz melletted",
+    "texte": "Megtart valamit magának. Holbein minden gyöngyöt és minden redőt megfestett, de a tekintete épp elsiklik a tiéd mellett."
+   },
+   "lv": {
+    "titre": "Ja viņi skatās tieši tev garām",
+    "texte": "Viņi kaut ko patur pie sevis. Holbeins uzgleznoja katru pērli un katru kroku, bet viņas acis paslīd tieši tev garām."
    }
   }
  ],

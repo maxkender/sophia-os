@@ -1,0 +1,674 @@
+{
+ "id": "mc-011",
+ "source": {
+  "url": "https://www.tiktok.com/@msclzz/photo/7693630450811637014",
+  "vues": 30700,
+  "publie_le": "2026-10-06",
+  "accroche": "The Habit That Makes People Take You Seriously"
+ },
+ "titre": {
+  "en": "The Habit That Makes People Take You Seriously",
+  "de": "Die Gewohnheit, mit der dich Menschen ernst nehmen",
+  "it": "L'abitudine che fa prendere sul serio",
+  "fr": "L'habitude qui fait qu'on te prend au sérieux",
+  "pt-BR": "O hábito que faz as pessoas te levarem a sério",
+  "es-419": "El hábito que hace que la gente te tome en serio",
+  "pl": "Nawyk, przez który ludzie traktują cię poważnie",
+  "cs": "Zvyk, díky kterému tě lidé berou vážně"
+ },
+ "legendes": {
+  "en": "People take your words as seriously as your history tells them to.\n\n#psychology #respect #socialskills #humanbehavior #selfimprovement",
+  "de": "Menschen nehmen deine Worte so ernst, wie deine Geschichte es ihnen sagt.\n\n#psychologie #respekt #socialskills #menschenkenntnis #selbstbewusstsein",
+  "it": "Le persone prendono le tue parole sul serio quanto la tua storia gli dice di fare.\n\n#psicologia #rispetto #socialskills #comportamentoumano #autostima",
+  "fr": "On prend tes mots aussi au sérieux que ton historique le permet.\n\n#psychologie #respect #confianceensoi #comportementhumain #communication",
+  "pt-BR": "As pessoas levam suas palavras tão a sério quanto seu histórico manda.\n\n#psicologia #respeito #habilidadessociais #comportamentohumano #autoconfianca",
+  "es-419": "La gente toma tus palabras tan en serio como tu historial le dice.\n\n#psicologia #respeto #habilidadessociales #comportamientohumano #confianza",
+  "pl": "Ludzie traktują twoje słowa tak poważnie, jak każe im twoja historia.\n\n#psychologia #szacunek #umiejetnoscispoleczne #komunikacja #pewnoscsiebie",
+  "cs": "Lidé berou tvoje slova tak vážně, jak jim napovídá tvoje minulost.\n\n#psychologie #respekt #socialniinteligence #komunikace #sebevedomi"
+ },
+ "musique": {
+  "titre": "Monolithic (Slowed) - Milord",
+  "url": "https://www.tiktok.com/music/Monolithic-Slowed-7387739422871341057"
+ },
+ "compte": {
+  "images/compte/statue-fissuree.jpg": {
+   "post": "https://www.tiktok.com/@msclzz/photo/7693630450811637014",
+   "slide": 1
+  },
+  "images/compte/yeux-teles.jpg": {
+   "post": "https://www.tiktok.com/@msclzz/photo/7693630450811637014",
+   "slide": 5
+  },
+  "images/compte/masque-clown.jpg": {
+   "post": "https://www.tiktok.com/@msclzz/photo/7693630450811637014",
+   "slide": 3
+  },
+  "images/compte/ange-ailes.jpg": {
+   "post": "https://www.tiktok.com/@msclzz/photo/7693630450811637014",
+   "slide": 4
+  },
+  "images/compte/mains-troisieme-oeil.jpg": {
+   "post": "https://www.tiktok.com/@msclzz/photo/7692894810088148246",
+   "slide": 1
+  },
+  "images/compte/eclat.jpg": {
+   "post": "https://www.tiktok.com/@msclzz/photo/7693630450811637014",
+   "slide": 7
+  }
+ },
+ "notes": "Remake de son post « The Habit That Makes People Take You Seriously » (31 k vues, 6/10 ; Monolithic (Slowed)), sans slide de vente : tenir sa parole, son texte (« tiny shit » → « tiny stuff »), ses étapes dans son ordre. Ses slides sont en 1080 × 1920 : `npm run compte` les ramène au repère 1170 par simple mise à l'échelle (aucune IA). Ses images : la statue fissurée (1), le masque de clown (3), l'ange (4), les mains sur les yeux (6, la même que dans son post du 4/10), l'éclat (7) ; les télés aux yeux de sa slide 5 vont sur l'avertissement (le sien n'a pas d'image). Slide Sophia (5) à la place de son étape « THEY START TESTING EVERYTHING » : « KEEP THE SMALLEST PROMISES », la parole tenue envers soi-même ; cta B.",
+ "slides": [
+  {
+   "type": "couverture",
+   "en": {
+    "titre": "The Habit That Makes People {Take You Seriously}"
+   },
+   "image": "images/compte/statue-fissuree.jpg",
+   "de": {
+    "titre": "Die Gewohnheit, mit der dich Menschen {ernst nehmen}"
+   },
+   "it": {
+    "titre": "L'abitudine che fa {prendere sul serio}"
+   },
+   "fr": {
+    "titre": "L'habitude qui fait qu'on {te prend au sérieux}"
+   },
+   "pt-BR": {
+    "titre": "O hábito que faz as pessoas {te levarem a sério}"
+   },
+   "es-419": {
+    "titre": "El hábito que hace que la gente {te tome en serio}"
+   },
+   "pl": {
+    "titre": "Nawyk, przez który ludzie {traktują cię poważnie}"
+   },
+   "cs": {
+    "titre": "Zvyk, díky kterému tě lidé {berou vážně}"
+   }
+  },
+  {
+   "type": "avertissement",
+   "en": {
+    "surtitre": "DISCLAIMER",
+    "titre": "READ THIS BEFORE YOU TRY TO LOOK MORE CONFIDENT",
+    "avant": [
+     "People decide how much your words matter long before any big moment.",
+     "And the habit that changes it is so small that you probably do the opposite without noticing.",
+     "Once they learn one thing about you, [every sentence starts hitting differently.]",
+     "The problem is how they learn it..."
+    ]
+   },
+   "image": "images/compte/yeux-teles.jpg",
+   "de": {
+    "surtitre": "ACHTUNG",
+    "titre": "LIES DAS, BEVOR DU SELBSTBEWUSSTER WIRKEN WILLST",
+    "avant": [
+     "Menschen entscheiden lange vor jedem großen Moment, wie viel deine Worte zählen.",
+     "Und die Gewohnheit, die das ändert, ist so klein, dass du wahrscheinlich das Gegenteil tust, ohne es zu merken.",
+     "Sobald sie eine Sache über dich gelernt haben, [trifft jeder Satz anders.]",
+     "Das Problem ist, wie sie es lernen..."
+    ]
+   },
+   "it": {
+    "surtitre": "ATTENZIONE",
+    "titre": "LEGGI PRIMA DI CERCARE DI SEMBRARE PIÙ SICURO",
+    "avant": [
+     "Le persone decidono quanto contano le tue parole molto prima di qualsiasi grande momento.",
+     "E l'abitudine che lo cambia è così piccola che probabilmente fai il contrario senza accorgertene.",
+     "Una volta che imparano una cosa su di te, [ogni frase arriva in modo diverso.]",
+     "Il problema è come la imparano..."
+    ]
+   },
+   "fr": {
+    "surtitre": "ATTENTION",
+    "titre": "LIS ÇA AVANT D'ESSAYER D'AVOIR L'AIR PLUS SÛR DE TOI",
+    "avant": [
+     "Les gens décident combien tes mots comptent bien avant n'importe quel grand moment.",
+     "Et l'habitude qui change ça est si petite que tu fais sûrement l'inverse sans t'en rendre compte.",
+     "Dès qu'ils ont appris une chose sur toi, [chaque phrase sonne différemment.]",
+     "Le problème, c'est comment ils l'apprennent..."
+    ]
+   },
+   "pt-BR": {
+    "surtitre": "AVISO",
+    "titre": "LEIA ISSO ANTES DE TENTAR PARECER MAIS CONFIANTE",
+    "avant": [
+     "As pessoas decidem o quanto suas palavras importam muito antes de qualquer grande momento.",
+     "E o hábito que muda isso é tão pequeno que você provavelmente faz o contrário sem perceber.",
+     "Quando elas aprendem uma coisa sobre você, [cada frase passa a bater diferente.]",
+     "O problema é como elas aprendem..."
+    ]
+   },
+   "es-419": {
+    "surtitre": "AVISO",
+    "titre": "LEE ESTO ANTES DE TRATAR DE VERTE MÁS SEGURO",
+    "avant": [
+     "La gente decide cuánto importan tus palabras mucho antes de cualquier gran momento.",
+     "Y el hábito que lo cambia es tan pequeño que seguramente haces lo contrario sin darte cuenta.",
+     "En cuanto aprenden una cosa de ti, [cada frase empieza a pegar distinto.]",
+     "El problema es cómo lo aprenden..."
+    ]
+   },
+   "pl": {
+    "surtitre": "UWAGA",
+    "titre": "PRZECZYTAJ, ZANIM ZACZNIESZ UDAWAĆ PEWNOŚĆ SIEBIE",
+    "avant": [
+     "Ludzie decydują, ile znaczą twoje słowa, na długo przed jakimkolwiek ważnym momentem.",
+     "A nawyk, który to zmienia, jest tak mały, że pewnie robisz odwrotnie, nawet tego nie zauważając.",
+     "Kiedy dowiedzą się o tobie jednej rzeczy, [każde zdanie zaczyna działać inaczej.]",
+     "Problem w tym, jak się tego dowiadują..."
+    ]
+   },
+   "cs": {
+    "surtitre": "UPOZORNĚNÍ",
+    "titre": "PŘEČTI SI TO, NEŽ ZKUSÍŠ PŮSOBIT SEBEVĚDOMĚJI",
+    "avant": [
+     "Lidé se rozhodnou, jakou váhu mají tvoje slova, dávno před jakoukoli velkou chvílí.",
+     "A zvyk, který to mění, je tak malý, že nejspíš děláš opak, aniž by sis toho všiml.",
+     "Jakmile se o tobě dozvědí jednu věc, [každá věta začne působit jinak.]",
+     "Problém je, jak se to dozvědí..."
+    ]
+   },
+   "hauteur": 495
+  },
+  {
+   "type": "etape",
+   "en": {
+    "titre": "YOUR WORDS ARE {BEING PRICED}",
+    "avant": [
+     "Every time you say something, people quietly compare it to what happens after.",
+     "If your words keep matching reality, they start trusting them faster.",
+     "If they do not, your words slowly turn into yeah whatever."
+    ],
+    "apres": [
+     "You usually do not notice it happening because {the damage starts with tiny stuff.}"
+    ]
+   },
+   "image": "images/compte/masque-clown.jpg",
+   "de": {
+    "titre": "DEINE WORTE {BEKOMMEN EINEN PREIS}",
+    "avant": [
+     "Jedes Mal, wenn du etwas sagst, vergleichen die Leute es still mit dem, was danach passiert.",
+     "Wenn deine Worte zur Realität passen, vertrauen sie ihnen schneller.",
+     "Wenn nicht, werden deine Worte langsam zu „ja, ja, schon klar“."
+    ],
+    "apres": [
+     "Du merkst es meistens nicht, weil {der Schaden mit Kleinigkeiten anfängt.}"
+    ]
+   },
+   "it": {
+    "titre": "LE TUE PAROLE {HANNO UN PREZZO}",
+    "avant": [
+     "Ogni volta che dici qualcosa, le persone la confrontano in silenzio con quello che succede dopo.",
+     "Se le tue parole corrispondono alla realtà, iniziano a fidarsi più in fretta.",
+     "Se no, le tue parole diventano piano piano un “sì, vabbè”."
+    ],
+    "apres": [
+     "Di solito non te ne accorgi perché {il danno inizia dalle piccole cose.}"
+    ]
+   },
+   "fr": {
+    "titre": "TES MOTS {ONT UN PRIX}",
+    "avant": [
+     "Chaque fois que tu dis quelque chose, les gens le comparent en silence à ce qui se passe ensuite.",
+     "Si tes mots collent à la réalité, ils leur font confiance plus vite.",
+     "Sinon, tes mots deviennent peu à peu des « ouais, ouais »."
+    ],
+    "apres": [
+     "En général tu ne le remarques pas, parce que {les dégâts commencent par des petits riens.}"
+    ]
+   },
+   "pt-BR": {
+    "titre": "SUAS PALAVRAS {ESTÃO SENDO AVALIADAS}",
+    "avant": [
+     "Toda vez que você diz algo, as pessoas comparam em silêncio com o que acontece depois.",
+     "Se suas palavras batem com a realidade, elas passam a confiar mais rápido.",
+     "Se não batem, suas palavras viram aos poucos um “tá, tá bom”."
+    ],
+    "apres": [
+     "Você geralmente não percebe porque {o estrago começa nas coisas pequenas.}"
+    ]
+   },
+   "es-419": {
+    "titre": "TUS PALABRAS {TIENEN PRECIO}",
+    "avant": [
+     "Cada vez que dices algo, la gente lo compara en silencio con lo que pasa después.",
+     "Si tus palabras coinciden con la realidad, empiezan a confiar en ellas más rápido.",
+     "Si no, tus palabras se vuelven poco a poco un “ajá, sí, cómo no”."
+    ],
+    "apres": [
+     "Normalmente no lo notas porque {el daño empieza con cosas pequeñas.}"
+    ]
+   },
+   "pl": {
+    "titre": "TWOJE SŁOWA {MAJĄ CENĘ}",
+    "avant": [
+     "Za każdym razem, gdy coś mówisz, ludzie po cichu porównują to z tym, co dzieje się potem.",
+     "Jeśli twoje słowa zgadzają się z rzeczywistością, szybciej zaczynają im ufać.",
+     "Jeśli nie, twoje słowa powoli zamieniają się w „no jasne, jasne”."
+    ],
+    "apres": [
+     "Zwykle tego nie zauważasz, bo {szkoda zaczyna się od drobiazgów.}"
+    ]
+   },
+   "cs": {
+    "titre": "TVOJE SLOVA {MAJÍ CENU}",
+    "avant": [
+     "Pokaždé, když něco řekneš, lidé to potichu porovnají s tím, co se stane potom.",
+     "Když tvoje slova odpovídají realitě, začnou jim věřit rychleji.",
+     "Když ne, tvoje slova se pomalu změní v „jo, jasně“."
+    ],
+    "apres": [
+     "Obvykle si toho nevšimneš, protože {škoda začíná u maličkostí.}"
+    ]
+   }
+  },
+  {
+   "type": "etape",
+   "en": {
+    "titre": "THIS IS WHERE YOU {LOSE THEM}",
+    "avant": [
+     "You say you are leaving, then stay.",
+     "You say you will call, then forget.",
+     "You say no, then {fold} once somebody pushes hard enough.",
+     "None of those moments feels serious on its own."
+    ],
+    "apres": [
+     "But together they teach people something ugly.",
+     "{Your words can be negotiated.}"
+    ]
+   },
+   "image": "images/compte/ange-ailes.jpg",
+   "de": {
+    "titre": "HIER {VERLIERST DU SIE}",
+    "avant": [
+     "Du sagst, du gehst, und bleibst.",
+     "Du sagst, du rufst an, und vergisst es.",
+     "Du sagst nein und {knickst ein,} sobald jemand genug drückt.",
+     "Keiner dieser Momente wirkt für sich ernst."
+    ],
+    "apres": [
+     "Aber zusammen bringen sie den Leuten etwas Hässliches bei.",
+     "{Über deine Worte kann man verhandeln.}"
+    ]
+   },
+   "it": {
+    "titre": "QUI {LI PERDI}",
+    "avant": [
+     "Dici che te ne vai, poi resti.",
+     "Dici che chiamerai, poi te ne dimentichi.",
+     "Dici no, poi {cedi} appena qualcuno insiste abbastanza.",
+     "Nessuno di questi momenti sembra grave da solo."
+    ],
+    "apres": [
+     "Ma insieme insegnano alle persone una cosa brutta.",
+     "{Le tue parole si possono negoziare.}"
+    ]
+   },
+   "fr": {
+    "titre": "C'EST LÀ QUE {TU LES PERDS}",
+    "avant": [
+     "Tu dis que tu pars, puis tu restes.",
+     "Tu dis que tu vas appeler, puis tu oublies.",
+     "Tu dis non, puis tu {cèdes} dès que quelqu'un insiste assez.",
+     "Aucun de ces moments ne paraît grave tout seul."
+    ],
+    "apres": [
+     "Mais ensemble, ils apprennent aux gens quelque chose de moche.",
+     "{Tes mots sont négociables.}"
+    ]
+   },
+   "pt-BR": {
+    "titre": "É AQUI QUE {VOCÊ PERDE AS PESSOAS}",
+    "avant": [
+     "Você diz que vai embora, e fica.",
+     "Você diz que vai ligar, e esquece.",
+     "Você diz não, e {cede} quando alguém insiste o bastante.",
+     "Nenhum desses momentos parece sério sozinho."
+    ],
+    "apres": [
+     "Mas juntos eles ensinam algo feio pras pessoas.",
+     "{Suas palavras são negociáveis.}"
+    ]
+   },
+   "es-419": {
+    "titre": "AQUÍ ES DONDE {LOS PIERDES}",
+    "avant": [
+     "Dices que te vas, y te quedas.",
+     "Dices que vas a llamar, y se te olvida.",
+     "Dices que no, y {cedes} en cuanto alguien insiste lo suficiente.",
+     "Ninguno de esos momentos se siente grave por sí solo."
+    ],
+    "apres": [
+     "Pero juntos le enseñan a la gente algo feo.",
+     "{Tus palabras se pueden negociar.}"
+    ]
+   },
+   "pl": {
+    "titre": "TU {ICH TRACISZ}",
+    "avant": [
+     "Mówisz, że wychodzisz, a zostajesz.",
+     "Mówisz, że zadzwonisz, a zapominasz.",
+     "Mówisz nie, a potem {miękniesz,} gdy ktoś wystarczająco naciska.",
+     "Żaden z tych momentów sam w sobie nie wydaje się poważny."
+    ],
+    "apres": [
+     "Ale razem uczą ludzi czegoś brzydkiego.",
+     "{O twoje słowa można się targować.}"
+    ]
+   },
+   "cs": {
+    "titre": "TADY {JE ZTRÁCÍŠ}",
+    "avant": [
+     "Řekneš, že odcházíš, a zůstaneš.",
+     "Řekneš, že zavoláš, a zapomeneš.",
+     "Řekneš ne a pak {povolíš,} jakmile někdo dost zatlačí.",
+     "Žádná z těch chvil sama o sobě nepůsobí vážně."
+    ],
+    "apres": [
+     "Ale dohromady naučí lidi něco ošklivého.",
+     "{O tvých slovech se dá vyjednávat.}"
+    ]
+   }
+  },
+  {
+   "type": "sophia",
+   "en": {
+    "titre": "{KEEP} THE SMALLEST PROMISES",
+    "avant": [
+     "It starts with the promises nobody else hears.",
+     "Mine is tiny: learn one new thing every day. No skipped days, no excuses."
+    ],
+    "apres": [
+     "Ten minutes on {Sophia} every morning, and I never run out of things to talk about.",
+     "{When your small words hold, your big ones start to.}"
+    ]
+   },
+   "de": {
+    "titre": "{HALTE} DIE KLEINSTEN VERSPRECHEN",
+    "avant": [
+     "Es fängt mit den Versprechen an, die sonst niemand hört.",
+     "Meins ist winzig: jeden Tag etwas Neues lernen. Kein Tag ausgelassen, keine Ausreden."
+    ],
+    "apres": [
+     "Zehn Minuten auf {Sophia} jeden Morgen, und mir gehen nie die Gesprächsthemen aus.",
+     "{Wenn deine kleinen Worte halten, fangen die großen auch an zu halten.}"
+    ]
+   },
+   "it": {
+    "titre": "{MANTIENI} LE PROMESSE PIÙ PICCOLE",
+    "avant": [
+     "Tutto parte dalle promesse che nessun altro sente.",
+     "La mia è minuscola: imparare una cosa nuova ogni giorno. Nessun giorno saltato, nessuna scusa."
+    ],
+    "apres": [
+     "Dieci minuti su {Sophia} ogni mattina, e non resto mai senza cose di cui parlare.",
+     "{Quando le tue piccole parole reggono, iniziano a reggere anche quelle grandi.}"
+    ]
+   },
+   "fr": {
+    "titre": "{TIENS} LES PLUS PETITES PROMESSES",
+    "avant": [
+     "Tout commence par les promesses que personne d'autre n'entend.",
+     "La mienne est minuscule : apprendre un truc nouveau chaque jour. Pas de jour sauté, pas d'excuse."
+    ],
+    "apres": [
+     "Dix minutes sur {Sophia} chaque matin, et je ne suis jamais à court de sujets.",
+     "{Quand tes petits mots tiennent, les grands se mettent à tenir aussi.}"
+    ]
+   },
+   "pt-BR": {
+    "titre": "{CUMPRA} AS MENORES PROMESSAS",
+    "avant": [
+     "Tudo começa pelas promessas que ninguém mais ouve.",
+     "A minha é minúscula: aprender uma coisa nova todo dia. Sem pular dia, sem desculpa."
+    ],
+    "apres": [
+     "Dez minutos no {Sophia} toda manhã, e nunca me faltam assuntos.",
+     "{Quando suas palavras pequenas se sustentam, as grandes começam a se sustentar também.}"
+    ]
+   },
+   "es-419": {
+    "titre": "{CUMPLE} LAS PROMESAS MÁS PEQUEÑAS",
+    "avant": [
+     "Todo empieza con las promesas que nadie más escucha.",
+     "La mía es mínima: aprender algo nuevo cada día. Sin saltarme días, sin excusas."
+    ],
+    "apres": [
+     "Diez minutos en {Sophia} cada mañana, y nunca me quedo sin temas de conversación.",
+     "{Cuando tus palabras pequeñas se sostienen, las grandes empiezan a sostenerse también.}"
+    ]
+   },
+   "pl": {
+    "titre": "{DOTRZYMUJ} NAJMNIEJSZYCH OBIETNIC",
+    "avant": [
+     "Wszystko zaczyna się od obietnic, których nikt inny nie słyszy.",
+     "Moja jest malutka: codziennie nauczyć się czegoś nowego. Bez opuszczonych dni, bez wymówek."
+    ],
+    "apres": [
+     "Dziesięć minut w {Sophia} każdego ranka i nigdy nie brakuje mi tematów do rozmowy.",
+     "{Kiedy twoje małe słowa się trzymają, duże też zaczynają.}"
+    ]
+   },
+   "cs": {
+    "titre": "{DODRŽUJ} TY NEJMENŠÍ SLIBY",
+    "avant": [
+     "Všechno začíná u slibů, které nikdo jiný neslyší.",
+     "Můj je malinký: každý den se naučit něco nového. Žádný vynechaný den, žádné výmluvy."
+    ],
+    "apres": [
+     "Deset minut na {Sophia} každé ráno a nikdy mi nedojdou témata k hovoru.",
+     "{Když drží tvoje malá slova, začnou držet i ta velká.}"
+    ]
+   }
+  },
+  {
+   "type": "etape",
+   "en": {
+    "titre": "THE HABIT IS {STUPIDLY SIMPLE}",
+    "avant": [
+     "Stop saying things you are not prepared to back up.",
+     "Say less. Promise less. Threaten less.",
+     "Then make the small things happen exactly how you said they would.",
+     "Do that long enough and people stop waiting to see if you mean it.",
+     "{They start assuming you do.}"
+    ],
+    "apres": [
+     "And that changes more than just conversation..."
+    ]
+   },
+   "image": "images/compte/mains-troisieme-oeil.jpg",
+   "de": {
+    "titre": "DIE GEWOHNHEIT IST {LÄCHERLICH EINFACH}",
+    "avant": [
+     "Hör auf, Dinge zu sagen, hinter denen du nicht stehen willst.",
+     "Sag weniger. Versprich weniger. Droh weniger.",
+     "Dann lass die kleinen Dinge genau so passieren, wie du gesagt hast.",
+     "Mach das lange genug, und die Leute warten nicht mehr ab, ob du es ernst meinst.",
+     "{Sie gehen davon aus, dass du es tust.}"
+    ],
+    "apres": [
+     "Und das verändert mehr als nur Gespräche..."
+    ]
+   },
+   "it": {
+    "titre": "L'ABITUDINE È {STUPIDAMENTE SEMPLICE}",
+    "avant": [
+     "Smetti di dire cose che non sei pronto a sostenere.",
+     "Di' meno. Prometti meno. Minaccia meno.",
+     "Poi fai succedere le piccole cose esattamente come avevi detto.",
+     "Fallo abbastanza a lungo e le persone smettono di aspettare per vedere se fai sul serio.",
+     "{Iniziano a darlo per scontato.}"
+    ],
+    "apres": [
+     "E questo cambia molto più delle conversazioni..."
+    ]
+   },
+   "fr": {
+    "titre": "L'HABITUDE EST {BÊTEMENT SIMPLE}",
+    "avant": [
+     "Arrête de dire des choses que tu n'es pas prêt à assumer.",
+     "Dis moins. Promets moins. Menace moins.",
+     "Puis fais que les petites choses arrivent exactement comme tu l'as dit.",
+     "Fais-le assez longtemps et les gens arrêtent d'attendre de voir si tu es sérieux.",
+     "{Ils partent du principe que tu l'es.}"
+    ],
+    "apres": [
+     "Et ça change bien plus que les conversations..."
+    ]
+   },
+   "pt-BR": {
+    "titre": "O HÁBITO É {RIDICULAMENTE SIMPLES}",
+    "avant": [
+     "Pare de dizer coisas que você não está pronto pra sustentar.",
+     "Fale menos. Prometa menos. Ameace menos.",
+     "Depois faça as coisas pequenas acontecerem exatamente como você disse.",
+     "Faça isso por tempo suficiente e as pessoas param de esperar pra ver se você está falando sério.",
+     "{Elas passam a presumir que está.}"
+    ],
+    "apres": [
+     "E isso muda muito mais do que só conversas..."
+    ]
+   },
+   "es-419": {
+    "titre": "EL HÁBITO ES {RIDÍCULAMENTE SIMPLE}",
+    "avant": [
+     "Deja de decir cosas que no estás listo para respaldar.",
+     "Di menos. Promete menos. Amenaza menos.",
+     "Luego haz que las cosas pequeñas pasen exactamente como dijiste.",
+     "Hazlo el tiempo suficiente y la gente deja de esperar para ver si lo dices en serio.",
+     "{Empieza a dar por hecho que sí.}"
+    ],
+    "apres": [
+     "Y eso cambia mucho más que las pláticas..."
+    ]
+   },
+   "pl": {
+    "titre": "TEN NAWYK JEST {GŁUPIO PROSTY}",
+    "avant": [
+     "Przestań mówić rzeczy, za którymi nie jesteś gotów stanąć.",
+     "Mów mniej. Obiecuj mniej. Groź mniej.",
+     "Potem sprawiaj, żeby małe rzeczy działy się dokładnie tak, jak powiedziałeś.",
+     "Rób to wystarczająco długo, a ludzie przestaną czekać, czy mówisz serio.",
+     "{Zaczną zakładać, że tak.}"
+    ],
+    "apres": [
+     "A to zmienia dużo więcej niż tylko rozmowy..."
+    ]
+   },
+   "cs": {
+    "titre": "TEN ZVYK JE {HLOUPĚ JEDNODUCHÝ}",
+    "avant": [
+     "Přestaň říkat věci, za kterými nejsi připravený stát.",
+     "Říkej míň. Slibuj míň. Vyhrožuj míň.",
+     "Pak zařiď, aby se malé věci staly přesně tak, jak jsi řekl.",
+     "Dělej to dost dlouho a lidi přestanou čekat, jestli to myslíš vážně.",
+     "{Začnou předpokládat, že ano.}"
+    ],
+    "apres": [
+     "A to mění víc než jen rozhovory..."
+    ]
+   }
+  },
+  {
+   "type": "etape",
+   "en": {
+    "titre": "THIS IS WHY SOME PEOPLE {BARELY EXPLAIN THEMSELVES}",
+    "avant": [
+     "Their words already have history behind them.",
+     "A no from them has stayed no before.",
+     "A promise from them has actually happened before."
+    ],
+    "apres": [
+     "So they do not need the extra speech, the harder tone, or the fake confidence.",
+     "{Their reputation finishes the sentence for them.}"
+    ]
+   },
+   "image": "images/compte/eclat.jpg",
+   "de": {
+    "titre": "DESHALB {ERKLÄREN SICH MANCHE KAUM}",
+    "avant": [
+     "Hinter ihren Worten steckt schon eine Geschichte.",
+     "Ein Nein von ihnen ist schon mal ein Nein geblieben.",
+     "Ein Versprechen von ihnen ist schon mal eingetreten."
+    ],
+    "apres": [
+     "Also brauchen sie keine extra Rede, keinen härteren Ton und kein gespieltes Selbstbewusstsein.",
+     "{Ihr Ruf beendet den Satz für sie.}"
+    ]
+   },
+   "it": {
+    "titre": "ECCO PERCHÉ ALCUNI {SI SPIEGANO A MALAPENA}",
+    "avant": [
+     "Le loro parole hanno già una storia alle spalle.",
+     "Un loro no è già rimasto un no.",
+     "Una loro promessa si è già avverata."
+    ],
+    "apres": [
+     "Quindi non hanno bisogno del discorso in più, del tono più duro o della finta sicurezza.",
+     "{La loro reputazione finisce la frase per loro.}"
+    ]
+   },
+   "fr": {
+    "titre": "VOILÀ POURQUOI CERTAINS {S'EXPLIQUENT À PEINE}",
+    "avant": [
+     "Leurs mots ont déjà un historique.",
+     "Un non de leur part est déjà resté un non.",
+     "Une promesse de leur part s'est déjà réalisée."
+    ],
+    "apres": [
+     "Alors ils n'ont pas besoin du discours en plus, du ton plus dur ni de la fausse assurance.",
+     "{Leur réputation finit la phrase pour eux.}"
+    ]
+   },
+   "pt-BR": {
+    "titre": "É POR ISSO QUE ALGUNS {QUASE NÃO SE EXPLICAM}",
+    "avant": [
+     "As palavras deles já têm um histórico.",
+     "Um não deles já continuou sendo não antes.",
+     "Uma promessa deles já aconteceu antes."
+    ],
+    "apres": [
+     "Então eles não precisam do discurso extra, do tom mais duro nem da confiança fingida.",
+     "{A reputação termina a frase por eles.}"
+    ]
+   },
+   "es-419": {
+    "titre": "POR ESO ALGUNOS {CASI NO SE EXPLICAN}",
+    "avant": [
+     "Sus palabras ya tienen historia detrás.",
+     "Un no de ellos ya se ha quedado en no antes.",
+     "Una promesa de ellos ya se ha cumplido antes."
+    ],
+    "apres": [
+     "Así que no necesitan el discurso extra, el tono más duro ni la seguridad fingida.",
+     "{Su reputación termina la frase por ellos.}"
+    ]
+   },
+   "pl": {
+    "titre": "DLATEGO NIEKTÓRZY {PRAWIE SIĘ NIE TŁUMACZĄ}",
+    "avant": [
+     "Za ich słowami stoi już historia.",
+     "Ich nie już kiedyś zostało nie.",
+     "Ich obietnica już kiedyś się spełniła."
+    ],
+    "apres": [
+     "Więc nie potrzebują dodatkowej przemowy, ostrzejszego tonu ani udawanej pewności siebie.",
+     "{Ich reputacja kończy za nich zdanie.}"
+    ]
+   },
+   "cs": {
+    "titre": "PROTO SE NĚKTEŘÍ {SKORO NEVYSVĚTLUJÍ}",
+    "avant": [
+     "Za jejich slovy už je nějaká historie.",
+     "Jejich ne už jednou zůstalo ne.",
+     "Jejich slib se už jednou splnil."
+    ],
+    "apres": [
+     "Takže nepotřebují další proslov, tvrdší tón ani hrané sebevědomí.",
+     "{Jejich pověst za ně dokončí větu.}"
+    ]
+   }
+  }
+ ]
+}

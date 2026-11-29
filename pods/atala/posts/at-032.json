@@ -1,0 +1,431 @@
+{
+ "id": "at-032",
+ "style": "objets",
+ "type_bleo": "full_test",
+ "source": {
+  "url": "https://www.tiktok.com/@hannah.run5/photo/7702850679013952800",
+  "vues": 278500,
+  "publie_le": "2026-10-31",
+  "accroche": "courir l’hiver : / les do & don’ts"
+ },
+ "titre": {
+  "en": "december runs do and don’ts",
+  "fr": "courir en décembre : les do & don’ts",
+  "de": "dezemberläufe: die do & don’ts",
+  "it": "correre a dicembre: i do & don’ts",
+  "es-419": "correr en diciembre: los do & don’ts",
+  "hu": "decemberi futás: a do & don’ts",
+  "ro": "decembrie: do & don’ts",
+  "tr": "aralıkta koşu: do & don’ts",
+  "el": "δεκέμβριος: τα do & don’ts"
+ },
+ "legendes": {
+  "en": "#running #winterrunning #runningtips #girlswhorun #december",
+  "fr": "#courseapied #decembre #running #conseil #girlswhorun",
+  "de": "#laufen #running #lauftipps #girlswhorun #läuferin",
+  "it": "#corsa #running #consiglirunning #girlswhorun #correre",
+  "es-419": "#correr #running #tipsderunning #girlswhorun #runner",
+  "hu": "#futás #running #futótippek #girlswhorun #futóedzés",
+  "ro": "#alergare #running #sfaturi #girlswhorun #alergat",
+  "tr": "#koşu #running #koşuipuçları #girlswhorun #koşucu",
+  "el": "#τρέξιμο #running #runningtips #girlswhorun #τρέχω"
+ },
+ "musique": {
+  "titre": "Housewife",
+  "url": "https://www.tiktok.com/music/housewife-7697010651306838068"
+ },
+ "notes": "Full test (accroche jamais faite chez nous), au format de leur tube (@hannah.run5, 279 k), style `objets`. Aucun objet neuf ; couverture : coureuse-neige. Logo d'Atala au milieu des « Do » de la slide 2. Légende du logo selon placement_atala (vignettes très courtes : voix NEUTRE, Atala toujours avec le mot pour « appli », jamais « AI »). Aucune page d'appli. Livré dans les 9 langues du label.",
+ "slides": [
+  {
+   "type": "couverture",
+   "image": "images/objets/coureuse-neige.png",
+   "en": {
+    "titre": "december runs\ndo and don’ts"
+   },
+   "fr": {
+    "titre": "courir en décembre :\nles do & don’ts"
+   },
+   "de": {
+    "titre": "dezemberläufe:\ndie do & don’ts"
+   },
+   "it": {
+    "titre": "correre a dicembre:\ni do & don’ts"
+   },
+   "es-419": {
+    "titre": "correr en diciembre:\nlos do & don’ts"
+   },
+   "hu": {
+    "titre": "decemberi futás:\na do & don’ts"
+   },
+   "ro": {
+    "titre": "decembrie:\ndo & don’ts"
+   },
+   "tr": {
+    "titre": "aralıkta koşu:\ndo & don’ts"
+   },
+   "el": {
+    "titre": "δεκέμβριος:\nτα do & don’ts"
+   }
+  },
+  {
+   "type": "dodont",
+   "do": [
+    "images/objets/reveil.png",
+    "atala",
+    "images/objets/frontale.png"
+   ],
+   "dont": [
+    "images/objets/chrono.png",
+    "images/objets/sac-sport.png"
+   ],
+   "en": {
+    "titre": "the plan",
+    "do": [
+     "short runs,\nmore often",
+     "a plan from an\napp like atala",
+     "a headlamp\nfor 5pm"
+    ],
+    "dont": [
+     "a pr\nin december",
+     "a month\nwith no runs"
+    ]
+   },
+   "fr": {
+    "titre": "le plan",
+    "do": [
+     "court,\nmais souvent",
+     "appli de coach\ncomme atala",
+     "une frontale\ndès 17 h"
+    ],
+    "dont": [
+     "un record\nen décembre",
+     "un mois\nsans courir"
+    ]
+   },
+   "de": {
+    "titre": "der plan",
+    "do": [
+     "kurze läufe,\ndafür öfter",
+     "coach-app\nwie atala",
+     "stirnlampe\nab 17 uhr"
+    ],
+    "dont": [
+     "bestzeit\nim dezember",
+     "ein monat\nohne laufen"
+    ]
+   },
+   "it": {
+    "titre": "il piano",
+    "do": [
+     "corse brevi\nma frequenti",
+     "app coach\ncome atala",
+     "una frontale\ndalle 17"
+    ],
+    "dont": [
+     "un record\na dicembre",
+     "un mese\nsenza correre"
+    ]
+   },
+   "es-419": {
+    "titre": "el plan",
+    "do": [
+     "salidas cortas\ny frecuentes",
+     "app con coach\ncomo atala",
+     "luz frontal\ndesde las 5"
+    ],
+    "dont": [
+     "un récord\nen diciembre",
+     "un mes\nsin correr"
+    ]
+   },
+   "hu": {
+    "titre": "a terv",
+    "do": [
+     "rövid, de\ngyakori futás",
+     "edzős app,\nmint az atala",
+     "fejlámpa\n17 órától"
+    ],
+    "dont": [
+     "rekordhajsza",
+     "egy hónap\nfutás nélkül"
+    ]
+   },
+   "ro": {
+    "titre": "planul",
+    "do": [
+     "ieșiri scurte,\ndar dese",
+     "aplicație de\ncoach ca atala",
+     "frontală\nde la 17"
+    ],
+    "dont": [
+     "record\nîn decembrie",
+     "o lună\nfără alergat"
+    ]
+   },
+   "tr": {
+    "titre": "plan",
+    "do": [
+     "kısa ama\nsık koşular",
+     "atala gibi\nkoç uygulaması",
+     "17’den sonra\nkafa lambası"
+    ],
+    "dont": [
+     "aralık rekoru",
+     "koşusuz\nbir ay"
+    ]
+   },
+   "el": {
+    "titre": "το πλάνο",
+    "do": [
+     "μικρές αλλά\nσυχνές έξοδοι",
+     "εφαρμογή coach\nσαν το atala",
+     "φακός\nαπό τις 5"
+    ],
+    "dont": [
+     "ρεκόρ\nτον δεκέμβριο",
+     "ένας μήνας\nχωρίς τρέξιμο"
+    ]
+   }
+  },
+  {
+   "type": "dodont",
+   "do": [
+    "images/objets/gourde.png",
+    "images/objets/montre.png",
+    "images/objets/masque.png"
+   ],
+   "dont": [
+    "images/objets/vin.png",
+    "images/objets/telephone.png"
+   ],
+   "en": {
+    "titre": "the parties",
+    "do": [
+     "water between\neach drink",
+     "a short run\nthe next day",
+     "real sleep"
+    ],
+    "dont": [
+     "a run\nwith a hangover",
+     "comparing\nyour runs"
+    ]
+   },
+   "fr": {
+    "titre": "les soirées",
+    "do": [
+     "de l’eau entre\nles verres",
+     "un footing\nle lendemain",
+     "bien dormir"
+    ],
+    "dont": [
+     "une sortie\naprès la fête",
+     "comparer\ntes sorties"
+    ]
+   },
+   "de": {
+    "titre": "die feiern",
+    "do": [
+     "wasser zu\njedem drink",
+     "kurzer lauf\nam tag danach",
+     "genug schlaf"
+    ],
+    "dont": [
+     "laufen\nmit kater",
+     "dich mit\nanderen messen"
+    ]
+   },
+   "it": {
+    "titre": "le feste",
+    "do": [
+     "acqua tra\ni brindisi",
+     "una corsetta\nil giorno dopo",
+     "dormire bene"
+    ],
+    "dont": [
+     "correre\ndopo la festa",
+     "confrontare\nle tue corse"
+    ]
+   },
+   "es-419": {
+    "titre": "las fiestas",
+    "do": [
+     "agua entre\ncada brindis",
+     "trote suave\nal otro día",
+     "dormir bien"
+    ],
+    "dont": [
+     "correr\ncon resaca",
+     "comparar\ntus salidas"
+    ]
+   },
+   "hu": {
+    "titre": "az ünnepek",
+    "do": [
+     "víz minden\npohár között",
+     "rövid laza\nfutás másnap",
+     "jó alvás"
+    ],
+    "dont": [
+     "másnapos futás",
+     "méricskélés"
+    ]
+   },
+   "ro": {
+    "titre": "petrecerile",
+    "do": [
+     "apă\nîntre toasturi",
+     "jogging\na doua zi",
+     "somn bun"
+    ],
+    "dont": [
+     "mahmură\nla alergat",
+     "comparații\ncu alții"
+    ]
+   },
+   "tr": {
+    "titre": "partiler",
+    "do": [
+     "her kadehten\nsonra su",
+     "ertesi gün\nhafif koşu",
+     "iyi uyku"
+    ],
+    "dont": [
+     "akşamdan\nkalma koşu",
+     "kıyaslamak"
+    ]
+   },
+   "el": {
+    "titre": "τα πάρτι",
+    "do": [
+     "νερό ανάμεσα\nστα ποτά",
+     "χαλαρό τρέξιμο\nτην επομένη",
+     "καλός ύπνος"
+    ],
+    "dont": [
+     "τρέξιμο\nμε hangover",
+     "συγκρίσεις\nμε άλλους"
+    ]
+   }
+  },
+  {
+   "type": "dodont",
+   "do": [
+    "images/objets/gants.png",
+    "images/objets/bonnet.png",
+    "images/objets/the.png"
+   ],
+   "dont": [
+    "images/objets/doudoune.png",
+    "images/objets/pommeau.png"
+   ],
+   "en": {
+    "titre": "the cold",
+    "do": [
+     "thin gloves",
+     "a beanie",
+     "a hot tea"
+    ],
+    "dont": [
+     "a puffer coat",
+     "a cold shower"
+    ]
+   },
+   "fr": {
+    "titre": "le froid",
+    "do": [
+     "des gants fins",
+     "un bonnet",
+     "un thé chaud"
+    ],
+    "dont": [
+     "une doudoune",
+     "l’eau froide"
+    ]
+   },
+   "de": {
+    "titre": "die kälte",
+    "do": [
+     "handschuhe",
+     "eine mütze",
+     "heißer tee"
+    ],
+    "dont": [
+     "daunenjacke",
+     "kalt duschen"
+    ]
+   },
+   "it": {
+    "titre": "il freddo",
+    "do": [
+     "guanti sottili",
+     "un berretto",
+     "un tè caldo"
+    ],
+    "dont": [
+     "il piumino",
+     "doccia fredda"
+    ]
+   },
+   "es-419": {
+    "titre": "el frío",
+    "do": [
+     "guantes finos",
+     "un gorro",
+     "un té caliente"
+    ],
+    "dont": [
+     "abrigo grueso",
+     "ducha fría"
+    ]
+   },
+   "hu": {
+    "titre": "a hideg",
+    "do": [
+     "vékony kesztyű",
+     "egy sapka",
+     "forró tea"
+    ],
+    "dont": [
+     "pehelykabát",
+     "hideg zuhany"
+    ]
+   },
+   "ro": {
+    "titre": "frigul",
+    "do": [
+     "mănuși subțiri",
+     "o căciulă",
+     "ceai fierbinte"
+    ],
+    "dont": [
+     "geacă groasă",
+     "duș rece"
+    ]
+   },
+   "tr": {
+    "titre": "soğuk",
+    "do": [
+     "ince eldiven",
+     "bir bere",
+     "sıcak çay"
+    ],
+    "dont": [
+     "kalın mont",
+     "soğuk duş"
+    ]
+   },
+   "el": {
+    "titre": "το κρύο",
+    "do": [
+     "λεπτά γάντια",
+     "ένας σκούφος",
+     "ζεστό τσάι"
+    ],
+    "dont": [
+     "χοντρό μπουφάν",
+     "κρύο ντους"
+    ]
+   }
+  }
+ ]
+}

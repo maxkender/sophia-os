@@ -8,10 +8,28 @@
   },
   "type_bleo": "full_test",
   "titre": {
-    "en": "Paintings That Feel Like Grief"
+    "en": "Paintings That Feel Like Grief",
+    "el": "Πίνακες που μοιάζουν με πένθος",
+    "es-419": "Pinturas que se sienten como duelo",
+    "it": "Quadri che sanno di lutto",
+    "fr": "Des tableaux qui ressemblent au deuil",
+    "hu": "Festmények, amelyek olyanok, mint a gyász",
+    "sr": "Slike koje liče na tugu",
+    "hr": "Slike koje nalikuju tuzi",
+    "lv": "Gleznas, kas atgādina sēras",
+    "ro": "Tablouri care seamănă cu doliul"
   },
   "legendes": {
-    "en": "#arthistory #painting #rembrandt #daumier #museum"
+    "en": "#arthistory #painting #rembrandt #daumier #museum",
+    "el": "#ιστορίατηςτέχνης #ζωγραφική #rembrandt #daumier #μουσείο",
+    "es-419": "#historiadelarte #pintura #rembrandt #daumier #museo",
+    "it": "#storiadellarte #pittura #rembrandt #daumier #museo",
+    "fr": "#histoiredelart #peinture #rembrandt #daumier #musée",
+    "hu": "#művészettörténet #festészet #rembrandt #daumier #múzeum",
+    "sr": "#istorijaumetnosti #slikarstvo #rembrandt #daumier #muzej",
+    "hr": "#povijestumjetnosti #slikarstvo #rembrandt #daumier #muzej",
+    "lv": "#mākslasvēsture #glezniecība #rembrandt #daumier #muzejs",
+    "ro": "#istoriaartei #pictura #rembrandt #daumier #muzeu"
   },
   "musique": {
     "titre": "la petite fille de la mer",
@@ -53,6 +71,33 @@
       "image": "images/pinterest/pin-47.jpg",
       "en": {
         "titre": "Paintings That Feel Like Grief"
+      },
+      "el": {
+        "titre": "Πίνακες που μοιάζουν με πένθος"
+      },
+      "es-419": {
+        "titre": "Pinturas que se sienten como duelo"
+      },
+      "it": {
+        "titre": "Quadri che sanno di lutto"
+      },
+      "fr": {
+        "titre": "Des tableaux qui ressemblent au deuil"
+      },
+      "hu": {
+        "titre": "Festmények, amelyek olyanok, mint a gyász"
+      },
+      "sr": {
+        "titre": "Slike koje liče na tugu"
+      },
+      "hr": {
+        "titre": "Slike koje nalikuju tuzi"
+      },
+      "lv": {
+        "titre": "Gleznas, kas atgādina sēras"
+      },
+      "ro": {
+        "titre": "Tablouri care seamănă cu doliul"
       }
     },
     {
@@ -61,6 +106,51 @@
       "en": {
         "titre": "Rembrandt's Son Titus",
         "texte": "shows the only one of Rembrandt's four children with Saskia to survive childhood. Titus died in 1668, at 26. Rembrandt died the following year, alone.",
+        "artiste": "Rembrandt"
+      },
+      "el": {
+        "titre": "Ο Τίτος, γιος του Ρέμπραντ",
+        "texte": "είναι το μόνο από τα τέσσερα παιδιά του Ρέμπραντ και της Σάσκια που επέζησε της παιδικής ηλικίας. Ο Τίτος πέθανε το 1668, στα 26 του. Ο Ρέμπραντ πέθανε την επόμενη χρονιά, μόνος.",
+        "artiste": "Ρέμπραντ"
+      },
+      "es-419": {
+        "titre": "Tito, hijo de Rembrandt",
+        "texte": "es el único de los cuatro hijos de Rembrandt y Saskia que sobrevivió a la infancia. Tito murió en 1668, a los 26 años. Rembrandt murió al año siguiente, solo.",
+        "artiste": "Rembrandt"
+      },
+      "it": {
+        "titre": "Tito, figlio di Rembrandt",
+        "texte": "è l'unico dei quattro figli di Rembrandt e Saskia sopravvissuto all'infanzia. Tito morì nel 1668, a 26 anni. Rembrandt morì l'anno dopo, da solo.",
+        "artiste": "Rembrandt"
+      },
+      "fr": {
+        "titre": "Titus, le fils de Rembrandt",
+        "texte": "est le seul des quatre enfants de Rembrandt et de Saskia à avoir survécu à l'enfance. Titus est mort en 1668, à 26 ans. Rembrandt est mort l'année suivante, seul.",
+        "artiste": "Rembrandt"
+      },
+      "hu": {
+        "titre": "Rembrandt fia, Titus",
+        "texte": "Rembrandt és Saskia négy gyermeke közül az egyetlen, aki túlélte a gyerekkort. Titus 1668-ban halt meg, 26 évesen. Rembrandt a következő évben halt meg, egyedül.",
+        "artiste": "Rembrandt"
+      },
+      "sr": {
+        "titre": "Rembrantov sin Tit",
+        "texte": "jedino je od četvoro dece Rembranta i Saskije koje je preživelo detinjstvo. Tit je umro 1668, sa 26 godina. Rembrant je umro sledeće godine, sam.",
+        "artiste": "Rembrant"
+      },
+      "hr": {
+        "titre": "Rembrandtov sin Tit",
+        "texte": "jedino je od četvero djece Rembrandta i Saskije koje je preživjelo djetinjstvo. Tit je umro 1668., u 26. godini. Rembrandt je umro sljedeće godine, sam.",
+        "artiste": "Rembrandt"
+      },
+      "lv": {
+        "titre": "Rembranta dēls Tits",
+        "texte": "ir vienīgais no četriem Rembranta un Saskijas bērniem, kurš izdzīvoja bērnību. Tits nomira 1668. gadā, 26 gadu vecumā. Rembrants nomira nākamajā gadā, viens.",
+        "artiste": "Rembrants"
+      },
+      "ro": {
+        "titre": "Titus, fiul lui Rembrandt",
+        "texte": "este singurul dintre cei patru copii ai lui Rembrandt și ai Saskiei care a supraviețuit copilăriei. Titus a murit în 1668, la 26 de ani. Rembrandt a murit în anul următor, singur.",
         "artiste": "Rembrandt"
       }
     },
@@ -71,6 +161,51 @@
         "titre": "Don Quixote and the Dead Mule",
         "texte": "finds the old knight stopped in a dark ravine before a dead animal. Daumier painted Don Quixote again and again at the end of his life, as he was going blind. His friend Corot bought him a house so he would not lose his home.",
         "artiste": "Honoré Daumier"
+      },
+      "el": {
+        "titre": "Ο Δον Κιχώτης και το νεκρό μουλάρι",
+        "texte": "δείχνει τον γέρο ιππότη σταματημένο σε μια σκοτεινή χαράδρα μπροστά σε ένα νεκρό ζώο. Ο Ντομιέ ζωγράφιζε ξανά και ξανά τον Δον Κιχώτη στο τέλος της ζωής του, ενώ έχανε την όρασή του. Ο φίλος του ο Κορό του αγόρασε ένα σπίτι για να μη μείνει χωρίς στέγη.",
+        "artiste": "Ονορέ Ντομιέ"
+      },
+      "es-419": {
+        "titre": "Don Quijote y la mula muerta",
+        "texte": "muestra al viejo caballero detenido en un barranco oscuro ante un animal muerto. Daumier pintó a Don Quijote una y otra vez al final de su vida, mientras se quedaba ciego. Su amigo Corot le compró una casa para que no perdiera su hogar.",
+        "artiste": "Honoré Daumier"
+      },
+      "it": {
+        "titre": "Don Chisciotte e il mulo morto",
+        "texte": "mostra il vecchio cavaliere fermo in un burrone buio davanti a un animale morto. Daumier dipinse Don Chisciotte più e più volte alla fine della sua vita, mentre diventava cieco. Il suo amico Corot gli comprò una casa perché non perdesse il suo tetto.",
+        "artiste": "Honoré Daumier"
+      },
+      "fr": {
+        "titre": "Don Quichotte et la mule morte",
+        "texte": "montre le vieux chevalier arrêté dans un ravin sombre devant un animal mort. Daumier a peint Don Quichotte encore et encore à la fin de sa vie, alors qu'il devenait aveugle. Son ami Corot lui a acheté une maison pour qu'il ne perde pas son toit.",
+        "artiste": "Honoré Daumier"
+      },
+      "hu": {
+        "titre": "Don Quijote és a döglött öszvér",
+        "texte": "a vén lovagot mutatja, ahogy egy sötét szakadékban megáll egy elpusztult állat előtt. Daumier élete végén újra meg újra megfestette Don Quijotét, miközben megvakult. Barátja, Corot házat vett neki, hogy ne veszítse el az otthonát.",
+        "artiste": "Honoré Daumier"
+      },
+      "sr": {
+        "titre": "Don Kihot i uginula mazga",
+        "texte": "prikazuje starog viteza zaustavljenog u mračnoj klisuri pred uginulom životinjom. Domije je pred kraj života iznova slikao Don Kihota, dok je gubio vid. Njegov prijatelj Koro kupio mu je kuću da ne bi ostao bez doma.",
+        "artiste": "Onore Domije"
+      },
+      "hr": {
+        "titre": "Don Quijote i uginula mazga",
+        "texte": "prikazuje starog viteza zaustavljenog u mračnoj klisuri pred uginulom životinjom. Daumier je pred kraj života iznova slikao Don Quijotea, dok je gubio vid. Njegov prijatelj Corot kupio mu je kuću da ne bi ostao bez doma.",
+        "artiste": "Honoré Daumier"
+      },
+      "lv": {
+        "titre": "Dons Kihots un beigtais mūlis",
+        "texte": "rāda veco bruņinieku, kas apstājies tumšā aizā pie beigta dzīvnieka. Domjē dzīves beigās atkal un atkal gleznoja Donu Kihotu, kamēr zaudēja redzi. Viņa draugs Koro nopirka viņam māju, lai viņš nepaliktu bez mājām.",
+        "artiste": "Onorē Domjē"
+      },
+      "ro": {
+        "titre": "Don Quijote și catârul mort",
+        "texte": "îl arată pe bătrânul cavaler oprit într-o râpă întunecată în fața unui animal mort. Daumier l-a pictat pe Don Quijote iar și iar la sfârșitul vieții, în timp ce orbea. Prietenul său Corot i-a cumpărat o casă ca să nu-și piardă căminul.",
+        "artiste": "Honoré Daumier"
       }
     },
     {
@@ -79,6 +214,51 @@
       "en": {
         "titre": "Queen Charlotte",
         "texte": "was married to George III for fifty-seven years and watched him slowly lose his mind. I learned to see how Gainsborough built her lace from a few quick strokes on Artura, one artwork a day with its story.",
+        "artiste": "Thomas Gainsborough"
+      },
+      "el": {
+        "titre": "Η βασίλισσα Καρλότα",
+        "texte": "ήταν παντρεμένη με τον Γεώργιο Γ΄ για πενήντα επτά χρόνια και τον είδε να χάνει σιγά σιγά τα λογικά του. Έμαθα να βλέπω πώς ο Γκέινσμπορο έφτιαξε τη δαντέλα της με λίγες γρήγορες πινελιές στην Artura, ένα έργο τέχνης τη μέρα με την ιστορία του.",
+        "artiste": "Τόμας Γκέινσμπορο"
+      },
+      "es-419": {
+        "titre": "La reina Carlota",
+        "texte": "estuvo casada con Jorge III durante cincuenta y siete años y lo vio perder poco a poco la razón. Aprendí a ver cómo Gainsborough construyó su encaje con unas pocas pinceladas rápidas en Artura, una obra al día con su historia.",
+        "artiste": "Thomas Gainsborough"
+      },
+      "it": {
+        "titre": "La regina Carlotta",
+        "texte": "fu sposata con Giorgio III per cinquantasette anni e lo vide perdere lentamente la ragione. Ho imparato a vedere come Gainsborough ha costruito il suo pizzo con poche pennellate veloci su Artura, un'opera al giorno con la sua storia.",
+        "artiste": "Thomas Gainsborough"
+      },
+      "fr": {
+        "titre": "La reine Charlotte",
+        "texte": "a été mariée à George III pendant cinquante-sept ans et l'a vu perdre peu à peu la raison. J'ai appris à voir comment Gainsborough a construit sa dentelle en quelques touches rapides sur Artura, une œuvre par jour avec son histoire.",
+        "artiste": "Thomas Gainsborough"
+      },
+      "hu": {
+        "titre": "Sarolta királyné",
+        "texte": "ötvenhét évig volt III. György felesége, és végignézte, ahogy a király lassan elveszíti az eszét. Az Artura appban tanultam meg látni, hogyan építette fel Gainsborough a csipkéjét néhány gyors ecsetvonásból: minden nap egy műalkotás a történetével.",
+        "artiste": "Thomas Gainsborough"
+      },
+      "sr": {
+        "titre": "Kraljica Šarlota",
+        "texte": "bila je udata za Džordža III pedeset sedam godina i gledala ga kako polako gubi razum. Naučila sam da vidim kako je Gejnsboro sagradio njenu čipku od nekoliko brzih poteza u aplikaciji Artura, jedno umetničko delo dnevno sa svojom pričom.",
+        "artiste": "Tomas Gejnsboro"
+      },
+      "hr": {
+        "titre": "Kraljica Charlotte",
+        "texte": "bila je udana za Georgea III. pedeset i sedam godina i gledala ga kako polako gubi razum. Naučila sam vidjeti kako je Gainsborough izgradio njezinu čipku od nekoliko brzih poteza u aplikaciji Artura, jedno umjetničko djelo dnevno s njegovom pričom.",
+        "artiste": "Thomas Gainsborough"
+      },
+      "lv": {
+        "titre": "Karaliene Šarlote",
+        "texte": "piecdesmit septiņus gadus bija precējusies ar Džordžu III un redzēja, kā viņš lēnām zaudē prātu. Lietotnē Artura es iemācījos redzēt, kā Geinsboro uzbūvēja viņas mežģīnes no dažiem ātriem triepieniem: viens mākslas darbs dienā ar savu stāstu.",
+        "artiste": "Tomass Geinsboro"
+      },
+      "ro": {
+        "titre": "Regina Charlotte",
+        "texte": "a fost căsătorită cu George al III-lea timp de cincizeci și șapte de ani și l-a văzut pierzându-și încet mințile. Am învățat să văd cum Gainsborough i-a construit dantela din câteva tușe rapide în aplicația Artura, o operă de artă pe zi, cu povestea ei.",
         "artiste": "Thomas Gainsborough"
       }
     }

@@ -8,10 +8,28 @@
   },
   "type_bleo": "full_test",
   "titre": {
-    "en": "Paintings Of Children That Break My Heart"
+    "en": "Paintings Of Children That Break My Heart",
+    "el": "Πίνακες με παιδιά που μου ραγίζουν την καρδιά",
+    "es-419": "Pinturas de niños que me rompen el corazón",
+    "it": "Quadri di bambini che mi spezzano il cuore",
+    "fr": "Des tableaux d'enfants qui me brisent le cœur",
+    "hu": "Gyermekképek, amik összetörik a szívem",
+    "sr": "Slike dece koje mi slamaju srce",
+    "hr": "Slike djece koje mi slamaju srce",
+    "lv": "Bērnu gleznas, kas salauž man sirdi",
+    "ro": "Tablouri cu copii care îmi frâng inima"
   },
   "legendes": {
-    "en": "#arthistory #painting #goya #vangogh #museum"
+    "en": "#arthistory #painting #goya #vangogh #museum",
+    "el": "#ιστορίατηςτέχνης #ζωγραφική #goya #vangogh #μουσείο",
+    "es-419": "#historiadelarte #pintura #goya #vangogh #museo",
+    "it": "#storiadellarte #pittura #goya #vangogh #museo",
+    "fr": "#histoiredelart #peinture #goya #vangogh #musée",
+    "hu": "#művészettörténet #festészet #goya #vangogh #múzeum",
+    "sr": "#istorijaumetnosti #slikarstvo #goya #vangogh #muzej",
+    "hr": "#povijestumjetnosti #slikarstvo #goya #vangogh #muzej",
+    "lv": "#mākslasvēsture #glezniecība #goya #vangogh #muzejs",
+    "ro": "#istoriaartei #pictură #goya #vangogh #muzeu"
   },
   "musique": {
     "titre": "la petite fille de la mer",
@@ -58,6 +76,33 @@
       "image": "images/pinterest/pin-43.jpg",
       "en": {
         "titre": "Paintings Of Children That Break My Heart"
+      },
+      "el": {
+        "titre": "Πίνακες με παιδιά που μου ραγίζουν την καρδιά"
+      },
+      "es-419": {
+        "titre": "Pinturas de niños que me rompen el corazón"
+      },
+      "it": {
+        "titre": "Quadri di bambini che mi spezzano il cuore"
+      },
+      "fr": {
+        "titre": "Des tableaux d'enfants qui me brisent le cœur"
+      },
+      "hu": {
+        "titre": "Gyermekképek, amik összetörik a szívem"
+      },
+      "sr": {
+        "titre": "Slike dece koje mi slamaju srce"
+      },
+      "hr": {
+        "titre": "Slike djece koje mi slamaju srce"
+      },
+      "lv": {
+        "titre": "Bērnu gleznas, kas salauž man sirdi"
+      },
+      "ro": {
+        "titre": "Tablouri cu copii care îmi frâng inima"
       }
     },
     {
@@ -66,6 +111,51 @@
       "en": {
         "titre": "Condesa de Altamira and Her Daughter",
         "texte": "shows the mother of little Manuel Osorio, the boy Goya painted in red. Here she holds her baby daughter, María Agustina, in a cloud of pink silk. Goya painted the whole family in 1787 and 1788.",
+        "artiste": "Francisco Goya"
+      },
+      "el": {
+        "titre": "Η κόμισσα της Αλταμίρα και η κόρη της",
+        "texte": "δείχνει τη μητέρα του μικρού Μανουέλ Οσόριο, του αγοριού που ο Γκόγια ζωγράφισε στα κόκκινα. Εδώ κρατά τη μωρή κόρη της, τη Μαρία Αγουστίνα, μέσα σε ένα σύννεφο ροζ μετάξι. Ο Γκόγια ζωγράφισε όλη την οικογένεια το 1787 και το 1788.",
+        "artiste": "Γκόγια"
+      },
+      "es-419": {
+        "titre": "La condesa de Altamira y su hija",
+        "texte": "muestra a la madre del pequeño Manuel Osorio, el niño que Goya pintó de rojo. Aquí sostiene a su bebé, María Agustina, en una nube de seda rosa. Goya pintó a toda la familia en 1787 y 1788.",
+        "artiste": "Francisco de Goya"
+      },
+      "it": {
+        "titre": "La contessa di Altamira e sua figlia",
+        "texte": "mostra la madre del piccolo Manuel Osorio, il bambino che Goya dipinse in rosso. Qui tiene in braccio la figlia neonata, María Agustina, in una nuvola di seta rosa. Goya dipinse tutta la famiglia nel 1787 e nel 1788.",
+        "artiste": "Francisco Goya"
+      },
+      "fr": {
+        "titre": "La Comtesse d'Altamira et sa fille",
+        "texte": "montre la mère du petit Manuel Osorio, le garçon que Goya a peint en rouge. Elle tient ici sa petite fille, María Agustina, dans un nuage de soie rose. Goya a peint toute la famille en 1787 et 1788.",
+        "artiste": "Francisco de Goya"
+      },
+      "hu": {
+        "titre": "Altamira grófnő és lánya",
+        "texte": "a kis Manuel Osorio anyját ábrázolja, azét a fiúét, akit Goya pirosban festett meg. Itt csecsemő lányát, María Agustinát tartja egy rózsaszín selyemfelhőben. Goya 1787-ben és 1788-ban az egész családot megfestette.",
+        "artiste": "Francisco Goya"
+      },
+      "sr": {
+        "titre": "Grofica od Altamire sa ćerkom",
+        "texte": "prikazuje majku malog Manuela Osorija, dečaka kog je Goja naslikao u crvenom. Ovde drži svoju bebu, Mariju Agustinu, u oblaku ružičaste svile. Goja je naslikao celu porodicu 1787. i 1788.",
+        "artiste": "Francisko Goja"
+      },
+      "hr": {
+        "titre": "Grofica od Altamire s kćeri",
+        "texte": "prikazuje majku maloga Manuela Osorija, dječaka kojega je Goya naslikao u crvenom. Ovdje drži svoju bebu, Mariju Agustinu, u oblaku ružičaste svile. Goya je naslikao cijelu obitelj 1787. i 1788.",
+        "artiste": "Francisco Goya"
+      },
+      "lv": {
+        "titre": "Altamiras grāfiene ar meitu",
+        "texte": "ir mazā Manuela Osorio māte, tā zēna, kuru Goija uzgleznoja sarkanā. Šeit viņa tur savu mazo meitu Mariju Agustīnu rozā zīda mākonī. Goija visu ģimeni gleznoja 1787. un 1788. gadā.",
+        "artiste": "Fransisko Goija"
+      },
+      "ro": {
+        "titre": "Contesa de Altamira și fiica ei",
+        "texte": "o arată pe mama micului Manuel Osorio, băiatul pe care Goya l-a pictat în roșu. Aici își ține fetița, María Agustina, într-un nor de mătase roz. Goya a pictat toată familia în 1787 și 1788.",
         "artiste": "Francisco Goya"
       }
     },
@@ -76,6 +166,51 @@
         "titre": "Cottage Children",
         "texte": "is three poor children gathering wood at dusk, painted in 1787. It was one of the last pictures Gainsborough made: he died the following year.",
         "artiste": "Thomas Gainsborough"
+      },
+      "el": {
+        "titre": "Παιδιά της καλύβας",
+        "texte": "είναι τρία φτωχά παιδιά που μαζεύουν ξύλα στο σούρουπο, ζωγραφισμένα το 1787. Ήταν από τους τελευταίους πίνακες του Γκέινσμπορο: πέθανε τον επόμενο χρόνο.",
+        "artiste": "Γκέινσμπορο"
+      },
+      "es-419": {
+        "titre": "Niños de la cabaña",
+        "texte": "son tres niños pobres que juntan leña al anochecer, pintados en 1787. Fue uno de los últimos cuadros de Gainsborough: murió al año siguiente.",
+        "artiste": "Thomas Gainsborough"
+      },
+      "it": {
+        "titre": "Bambini del cottage",
+        "texte": "sono tre bambini poveri che raccolgono legna al tramonto, dipinti nel 1787. Fu uno degli ultimi quadri di Gainsborough: morì l'anno dopo.",
+        "artiste": "Thomas Gainsborough"
+      },
+      "fr": {
+        "titre": "Les Enfants de la chaumière",
+        "texte": "ce sont trois enfants pauvres qui ramassent du bois à la tombée du jour, peints en 1787. C'est l'un des derniers tableaux de Gainsborough : il est mort l'année suivante.",
+        "artiste": "Thomas Gainsborough"
+      },
+      "hu": {
+        "titre": "Kunyhó gyermekei",
+        "texte": "három szegény gyerek, aki alkonyatkor fát gyűjt, 1787-ből. Gainsborough egyik utolsó képe volt: a következő évben meghalt.",
+        "artiste": "Thomas Gainsborough"
+      },
+      "sr": {
+        "titre": "Deca iz kolibe",
+        "texte": "su troje siromašne dece koja u sumrak skupljaju drva, naslikana 1787. Bila je to jedna od poslednjih Gejnsborovih slika: umro je sledeće godine.",
+        "artiste": "Tomas Gejnsboro"
+      },
+      "hr": {
+        "titre": "Djeca iz kolibe",
+        "texte": "su troje siromašne djece koja u sumrak skupljaju drva, naslikana 1787. Bila je to jedna od posljednjih Gainsboroughovih slika: umro je sljedeće godine.",
+        "artiste": "Thomas Gainsborough"
+      },
+      "lv": {
+        "titre": "Būdiņas bērni",
+        "texte": "ir trīs nabadzīgi bērni, kas krēslā vāc malku, gleznoti 1787. gadā. Tā bija viena no pēdējām Geinsboro gleznām: viņš nomira nākamajā gadā.",
+        "artiste": "Tomass Geinsboro"
+      },
+      "ro": {
+        "titre": "Copiii de la colibă",
+        "texte": "sunt trei copii săraci care adună lemne la căderea serii, pictați în 1787. A fost unul dintre ultimele tablouri ale lui Gainsborough: a murit în anul următor.",
+        "artiste": "Thomas Gainsborough"
       }
     },
     {
@@ -85,6 +220,51 @@
         "titre": "The Young Virgin",
         "texte": "is Mary as a little girl, praying with her sewing left on her lap. Zurbarán painted her around 1632, in a room lit like a stage. I only noticed the little lilies and roses beside her because of Artura, which zooms into the details you'd miss.",
         "artiste": "Francisco de Zurbarán"
+      },
+      "el": {
+        "titre": "Η μικρή Παναγία",
+        "texte": "είναι η Μαρία μικρό κορίτσι, που προσεύχεται με το εργόχειρο αφημένο στα γόνατα. Ο Θουρμπαράν τη ζωγράφισε γύρω στο 1632, σε ένα δωμάτιο φωτισμένο σαν σκηνή. Πρόσεξα τα μικρά κρίνα και τα τριαντάφυλλα δίπλα της μόνο χάρη στην Artura, που μεγεθύνει τις λεπτομέρειες που θα σου ξέφευγαν.",
+        "artiste": "Θουρμπαράν"
+      },
+      "es-419": {
+        "titre": "La Virgen niña",
+        "texte": "es María de niña, rezando con la costura olvidada en el regazo. Zurbarán la pintó hacia 1632, en un cuarto iluminado como un escenario. Solo noté los pequeños lirios y rosas a su lado gracias a Artura, que hace zoom en los detalles que se te escapan.",
+        "artiste": "Francisco de Zurbarán"
+      },
+      "it": {
+        "titre": "La Vergine fanciulla",
+        "texte": "è Maria bambina, in preghiera con il cucito lasciato in grembo. Zurbarán la dipinse intorno al 1632, in una stanza illuminata come un palcoscenico. Ho notato i piccoli gigli e le rose accanto a lei solo grazie ad Artura, che ingrandisce i dettagli che ti sfuggirebbero.",
+        "artiste": "Francisco de Zurbarán"
+      },
+      "fr": {
+        "titre": "La Vierge enfant",
+        "texte": "c'est Marie petite fille, qui prie, son ouvrage de couture posé sur les genoux. Zurbarán l'a peinte vers 1632, dans une pièce éclairée comme une scène. Je n'avais remarqué les petits lys et les roses à côté d'elle que grâce à Artura, qui zoome sur les détails qu'on raterait.",
+        "artiste": "Zurbarán"
+      },
+      "hu": {
+        "titre": "A gyermek Szűz Mária",
+        "texte": "Mária kislányként, imádkozik, ölében félbehagyott varrással. Zurbarán 1632 körül festette, színpadként megvilágított szobában. A mellette lévő apró liliomokat és rózsákat csak az Artura app miatt vettem észre, ami ránagyít a részletekre, amik elkerülnék a figyelmed.",
+        "artiste": "Zurbarán"
+      },
+      "sr": {
+        "titre": "Devica kao devojčica",
+        "texte": "je Marija kao mala devojčica, koja se moli dok joj šivenje stoji u krilu. Zurbaran ju je naslikao oko 1632, u sobi osvetljenoj kao pozornica. Primetila sam male ljiljane i ruže pored nje tek zahvaljujući aplikaciji Artura, koja zumira detalje koje bi propustio.",
+        "artiste": "Zurbaran"
+      },
+      "hr": {
+        "titre": "Djevica kao djevojčica",
+        "texte": "je Marija kao mala djevojčica, koja se moli dok joj šivanje stoji u krilu. Zurbarán ju je naslikao oko 1632., u sobi osvijetljenoj poput pozornice. Primijetila sam male ljiljane i ruže pokraj nje tek zahvaljujući aplikaciji Artura, koja zumira detalje koje bi propustio.",
+        "artiste": "Zurbarán"
+      },
+      "lv": {
+        "titre": "Jaunava meitenes gados",
+        "texte": "ir Marija kā maza meitene, kas lūdzas ar šūšanu klēpī. Surbarans viņu gleznoja ap 1632. gadu istabā, kas izgaismota kā skatuve. Mazās lilijas un rozes viņai blakus pamanīju tikai pateicoties lietotnei Artura, kas pietuvina detaļas, kuras tu palaistu garām.",
+        "artiste": "Surbarans"
+      },
+      "ro": {
+        "titre": "Fecioara copilă",
+        "texte": "este Maria ca fetiță, rugându-se cu lucrul de mână lăsat în poală. Zurbarán a pictat-o în jurul lui 1632, într-o cameră luminată ca o scenă. Am observat micii crini și trandafiri de lângă ea doar datorită aplicației Artura, care mărește detaliile pe care le-ai rata.",
+        "artiste": "Zurbarán"
       }
     },
     {
@@ -93,6 +273,51 @@
       "en": {
         "titre": "Madame Roulin and Her Baby",
         "texte": "shows the wife of Van Gogh's friend the postman Joseph Roulin, holding their daughter Marcelle in Arles in 1888. Van Gogh painted every member of the family. They were among the few people who were kind to him there.",
+        "artiste": "Vincent van Gogh"
+      },
+      "el": {
+        "titre": "Η κυρία Ρουλέν και το μωρό της",
+        "texte": "δείχνει τη γυναίκα του φίλου του Βαν Γκογκ, του ταχυδρόμου Ζοζέφ Ρουλέν, να κρατά την κόρη τους Μαρσέλ στην Αρλ το 1888. Ο Βαν Γκογκ ζωγράφισε κάθε μέλος της οικογένειας. Ήταν από τους λίγους που του φέρθηκαν καλά εκεί.",
+        "artiste": "Βαν Γκογκ"
+      },
+      "es-419": {
+        "titre": "Madame Roulin y su bebé",
+        "texte": "muestra a la esposa del amigo de Van Gogh, el cartero Joseph Roulin, con su hija Marcelle en Arlés en 1888. Van Gogh pintó a cada miembro de la familia. Fueron de las pocas personas que lo trataron bien allí.",
+        "artiste": "Vincent van Gogh"
+      },
+      "it": {
+        "titre": "Madame Roulin e la sua bambina",
+        "texte": "mostra la moglie dell'amico di Van Gogh, il postino Joseph Roulin, con la figlia Marcelle ad Arles nel 1888. Van Gogh dipinse ogni membro della famiglia. Furono tra i pochi a essere gentili con lui laggiù.",
+        "artiste": "Vincent van Gogh"
+      },
+      "fr": {
+        "titre": "Madame Roulin et son bébé",
+        "texte": "montre la femme de l'ami de Van Gogh, le facteur Joseph Roulin, tenant leur fille Marcelle à Arles en 1888. Van Gogh a peint chaque membre de la famille. Ils furent parmi les rares à être bons avec lui là-bas.",
+        "artiste": "Vincent van Gogh"
+      },
+      "hu": {
+        "titre": "Madame Roulin és a kisbabája",
+        "texte": "Van Gogh barátjának, Joseph Roulin postásnak a feleségét mutatja, ahogy lányukat, Marcelle-t tartja Arles-ban, 1888-ban. Van Gogh a család minden tagját megfestette. Kevesen voltak ott ilyen kedvesek hozzá.",
+        "artiste": "Vincent van Gogh"
+      },
+      "sr": {
+        "titre": "Gospođa Rulen sa bebom",
+        "texte": "prikazuje ženu Van Gogovog prijatelja, poštara Žozefa Rulena, kako drži njihovu ćerku Marsel u Arlu 1888. Van Gog je naslikao svakog člana porodice. Bili su među retkima koji su tamo bili dobri prema njemu.",
+        "artiste": "Vinsent van Gog"
+      },
+      "hr": {
+        "titre": "Gospođa Roulin s bebom",
+        "texte": "prikazuje ženu Van Goghova prijatelja, poštara Josepha Roulina, kako drži njihovu kćer Marcelle u Arlesu 1888. Van Gogh je naslikao svakoga člana obitelji. Bili su među rijetkima koji su ondje bili dobri prema njemu.",
+        "artiste": "Vincent van Gogh"
+      },
+      "lv": {
+        "titre": "Rulēna kundze ar bērnu",
+        "texte": "ir Van Goga drauga, pastnieka Žozefa Rulēna sieva, kas 1888. gadā Arlā tur rokās meitu Marselu. Van Gogs uzgleznoja katru ģimenes locekli. Viņi bija vieni no retajiem, kas tur pret viņu bija laipni.",
+        "artiste": "Vinsents van Gogs"
+      },
+      "ro": {
+        "titre": "Doamna Roulin și bebelușul ei",
+        "texte": "o arată pe soția prietenului lui Van Gogh, poștașul Joseph Roulin, ținând-o pe fiica lor Marcelle la Arles, în 1888. Van Gogh a pictat fiecare membru al familiei. Au fost printre puținii care au fost buni cu el acolo.",
         "artiste": "Vincent van Gogh"
       }
     }

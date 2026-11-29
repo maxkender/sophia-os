@@ -1,214 +1,388 @@
 {
- "id": "fa-012-v2",
- "source": {
-  "url": "https://www.tiktok.com/@fathom0g/video/7692804200308296982",
-  "vues": 77600,
-  "accroche": "10/10 YouTube Videos To Watch Instead Of Scrolling"
- },
- "titre": {
-  "en": "10/10 YouTube Videos To Watch Instead Of Scrolling",
-  "de": "10/10 YouTube-Videos statt Scrollen"
- },
- "legendes": {
-  "en": "10/10 YouTube Videos To Watch Instead Of Scrolling #youtube #learnontiktok #screentime",
-  "de": "10/10 YouTube-Videos statt Scrollen #youtube #lernenmittiktok #bildschirmzeit"
- },
- "musique": {
-  "titre": "original sound",
-  "url": "https://www.tiktok.com/music/original-sound-7676628417169197855"
- },
- "notes": "remplace fa-012 (carte UnSwipe retirée). L'étape 2 « BUT FIRST, KILL THE FEED » redevient une étape normale avec sa vraie vidéo YouTube native (Matt D'Avella en anglais, Robin Fübbeker en allemand) ; le reste du deck est inchangé (accroche, vidéos, carte Sophia à l'étape 4). Livré en en et de, comme les autres reprises du chantier.",
- "slides": [
-  {
-   "type": "couverture",
-   "statue": "assets/statues/hercule-lion.webp",
-   "en": {
-    "lignes": [
-     [
-      {
-       "t": "10/10",
-       "bronze": true
+  "id": "fa-012-v2",
+  "source": {
+    "url": "https://www.tiktok.com/@fathom0g/video/7692804200308296982",
+    "vues": 77600,
+    "accroche": "10/10 YouTube Videos To Watch Instead Of Scrolling"
+  },
+  "titre": {
+    "en": "10/10 YouTube Videos To Watch Instead Of Scrolling",
+    "de": "10/10 YouTube-Videos statt Scrollen",
+    "fi": "10/10 YouTube-videota selaamisen sijaan",
+    "no": "10/10 YouTube-videoer i stedet for scrolling"
+  },
+  "legendes": {
+    "en": "10/10 YouTube Videos To Watch Instead Of Scrolling #youtube #learnontiktok #screentime",
+    "de": "10/10 YouTube-Videos statt Scrollen #youtube #lernenmittiktok #bildschirmzeit",
+    "fi": "10/10 YouTube-videota selaamisen sijaan #youtube #oppiminen #ruutuaika",
+    "no": "10/10 YouTube-videoer i stedet for scrolling #youtube #læring #skjermtid"
+  },
+  "musique": {
+    "titre": "original sound",
+    "url": "https://www.tiktok.com/music/original-sound-7676628417169197855"
+  },
+  "notes": "remplace fa-012 (carte UnSwipe retirée). L'étape 2 « BUT FIRST, KILL THE FEED » redevient une étape normale avec sa vraie vidéo YouTube native (Matt D'Avella en anglais, Robin Fübbeker en allemand) ; le reste du deck est inchangé (accroche, vidéos, carte Sophia à l'étape 4). Livré en en et de, comme les autres reprises du chantier. 29/11 : ajouté en fi et no (rattrapage), cta C. fi : les étapes 1 et 5 deviennent les plus vieux royaumes du monde et toute l'histoire de la Finlande (vidéos finnoises natives). no : l'évolution, la Renaissance (à la place de « why we can't focus », faute de vidéo norvégienne native) et l'âge viking, toutes de NRK Skole ; « kill the feed » avec NRK Unormal.",
+  "slides": [
+    {
+      "type": "couverture",
+      "statue": "assets/statues/hercule-lion.webp",
+      "en": {
+        "lignes": [
+          [
+            {
+              "t": "10/10",
+              "bronze": true
+            }
+          ],
+          "YOUTUBE VIDEOS",
+          "TO WATCH INSTEAD",
+          "OF SCROLLING"
+        ]
+      },
+      "de": {
+        "lignes": [
+          [
+            {
+              "t": "10/10",
+              "bronze": true
+            }
+          ],
+          "YOUTUBE-VIDEOS",
+          "STATT SCROLLEN"
+        ]
+      },
+      "fi": {
+        "lignes": [
+          [
+            {
+              "t": "10/10",
+              "bronze": true
+            }
+          ],
+          "YOUTUBE-VIDEOTA",
+          "SELAAMISEN SIJAAN"
+        ]
+      },
+      "no": {
+        "lignes": [
+          [
+            {
+              "t": "10/10",
+              "bronze": true
+            }
+          ],
+          "YOUTUBE-VIDEOER",
+          "I STEDET FOR SCROLLING"
+        ]
       }
-     ],
-     "YOUTUBE VIDEOS",
-     "TO WATCH INSTEAD",
-     "OF SCROLLING"
-    ]
-   },
-   "de": {
-    "lignes": [
-     [
-      {
-       "t": "10/10",
-       "bronze": true
+    },
+    {
+      "type": "etape",
+      "en": {
+        "titre": [
+          "THE BANACH–TARSKI",
+          "PARADOX"
+        ],
+        "video": {
+          "id": "s86-Z-CbaHA",
+          "titre": "The Banach–Tarski Paradox",
+          "chaine": "Vsauce",
+          "vues": "49M views",
+          "date": "11 years ago",
+          "duree": "24:14",
+          "avatar": "https://yt3.ggpht.com/ytc/AIdro_mpYedipdXUXCKkwjQEeFrepFlDHZ0LiczqWeKyG0YmJvA=s176-c-k-c0x00ffffff-no-rj"
+        }
+      },
+      "de": {
+        "titre": [
+          "DAS TIEFSTE",
+          "LOCH DER WELT"
+        ],
+        "video": {
+          "id": "ZU0A3AiJKc4",
+          "titre": "Was verbirgt sich im tiefsten Loch der Welt?",
+          "chaine": "Dinge Erklärt – Kurzgesagt",
+          "vues": "826.123 Aufrufe",
+          "date": "vor 10 Monaten",
+          "duree": "13:22",
+          "avatar": "https://yt3.ggpht.com/ytc/AIdro_lslzPhC1Mi2zV0rzu-6XhXhGTI2I7XFui1fs3z2TD_ug=s176-c-k-c0x00ffffff-no-rj"
+        }
+      },
+      "fi": {
+        "titre": [
+          "MAAILMAN VANHIMMAT",
+          "VALTAKUNNAT"
+        ],
+        "video": {
+          "id": "ybsnUUj8RXg",
+          "titre": "10 FAKTAA MAAILMAN VANHIMMISTA VALTAKUNNISTA",
+          "chaine": "Ville Mäkipelto",
+          "vues": "119 t. katselukertaa",
+          "date": "3 vuotta sitten",
+          "duree": "26.48",
+          "avatar": "https://yt3.ggpht.com/HJacDMz7WggkIvkqJKDpZjKwDsjHKbvxWhTGYSOKG5lzKnfIaZNt7_Lz0WABOj3rZ_JJRYatHg=s176-c-k-c0x00ffffff-no-rj"
+        }
+      },
+      "no": {
+        "titre": [
+          "ALT LIV PÅ JORDA",
+          "ER I SLEKT"
+        ],
+        "video": {
+          "id": "EgeNvmCuJds",
+          "titre": "Evolusjon - alt liv på jorda er i slekt",
+          "chaine": "NRK Skole",
+          "vues": "103k avspillinger",
+          "date": "for 6 år siden",
+          "duree": "7:22",
+          "avatar": "https://yt3.ggpht.com/ytc/AIdro_nIRnOXb8yGhybdJKqxhHMFnljRWTbQUs6uogI6PHWUTpY=s176-c-k-c0x00ffffff-no-rj"
+        }
       }
-     ],
-     "YOUTUBE-VIDEOS",
-     "STATT SCROLLEN"
-    ]
-   }
-  },
-  {
-   "type": "etape",
-   "en": {
-    "titre": [
-     "THE BANACH–TARSKI",
-     "PARADOX"
-    ],
-    "video": {
-     "id": "s86-Z-CbaHA",
-     "titre": "The Banach–Tarski Paradox",
-     "chaine": "Vsauce",
-     "vues": "49M views",
-     "date": "11 years ago",
-     "duree": "24:14",
-     "avatar": "https://yt3.ggpht.com/ytc/AIdro_mpYedipdXUXCKkwjQEeFrepFlDHZ0LiczqWeKyG0YmJvA=s176-c-k-c0x00ffffff-no-rj"
+    },
+    {
+      "type": "etape",
+      "en": {
+        "titre": [
+          "BUT FIRST,",
+          "KILL THE FEED"
+        ],
+        "video": {
+          "id": "9z8_YhWoq2o",
+          "titre": "I quit social media for 30 days",
+          "chaine": "Matt D'Avella",
+          "vues": "6.3M views",
+          "date": "8 years ago",
+          "duree": "8:43",
+          "avatar": "https://yt3.ggpht.com/Ldpkcur-En5Qn8rcowaWiU6xbNt_yMrs1mAVcSRBIOdq0tSyTmGGIALRcgfm1a8aGKgYiYDEIQ=s176-c-k-c0x00ffffff-no-rj"
+        }
+      },
+      "de": {
+        "titre": [
+          "ABER ZUERST:",
+          "WEG MIT DEM FEED"
+        ],
+        "video": {
+          "id": "9vdcCbFSNC0",
+          "titre": "Wie 365 Tage Ohne Social Media Mich Verändert Haben",
+          "chaine": "Robin Fübbeker",
+          "vues": "978.840 Aufrufe",
+          "date": "vor 3 Jahren",
+          "duree": "9:12",
+          "avatar": "https://yt3.ggpht.com/UM36K7GbLmK5DbcLphrX3ANtu_QNuU35VS-9TPRY9e8auAN791kRu0nyCAb4oxohRHCHgeJ6gQ=s176-c-k-c0x00ffffff-no-rj"
+        }
+      },
+      "fi": {
+        "titre": [
+          "MUTTA ENSIN:",
+          "POIS SOMESTA"
+        ],
+        "video": {
+          "id": "1YyHKG7hClE",
+          "titre": "60 päivää ilman sosiaalista mediaa!",
+          "chaine": "Veikko Venemies",
+          "vues": "1,1 t. katselukertaa",
+          "date": "4 vuotta sitten",
+          "duree": "5.53",
+          "avatar": "https://yt3.ggpht.com/JyzsGF_jC-8Octg8UCQSOulRfGhs1N42NGaSnprwqL8ovfW2XIVCwwHPewZfGrV_S_Fidglq=s176-c-k-c0x00ffffff-no-rj"
+        }
+      },
+      "no": {
+        "titre": [
+          "MEN FØRST:",
+          "DROPP FEEDEN"
+        ],
+        "video": {
+          "id": "LGN9kIhGVCU",
+          "titre": "Klarer Lydia en uke uten sosiale medier?",
+          "chaine": "NRK Unormal",
+          "vues": "28k avspillinger",
+          "date": "for 6 år siden",
+          "duree": "20:46",
+          "avatar": "https://yt3.ggpht.com/PjPrS3zeHRasjR22NzHfHSPx-yskSXvPUhtDigO5hv_rH2gQdnkChyz2VVH-8AYsKiF2tccxJA=s176-c-k-c0x00ffffff-no-rj"
+        }
+      }
+    },
+    {
+      "type": "etape",
+      "en": {
+        "titre": [
+          "WHY WE",
+          "CAN'T FOCUS"
+        ],
+        "video": {
+          "id": "6QltxZ-vPMc",
+          "titre": "Why we can't focus.",
+          "chaine": "Jared Henderson",
+          "vues": "3.3M views",
+          "date": "1 year ago",
+          "duree": "12:45",
+          "avatar": "https://yt3.ggpht.com/hD3OORvL4-7g-In9kHhX9xSR_SjVP2ikCovuHaVqPNZhmhjPxvq1O8AT2yLqrjSVI-F8rNd9zQ=s176-c-k-c0x00ffffff-no-rj"
+        }
+      },
+      "de": {
+        "titre": [
+          "GOLDFISCH-",
+          "AUFMERKSAMKEIT?"
+        ],
+        "video": {
+          "id": "3WQod9iu7uY",
+          "titre": "Ab 8 Sekunden ist Schluss: Können wir uns nicht mehr konzentrieren? | Quarks",
+          "chaine": "Quarks",
+          "vues": "66.616 Aufrufe",
+          "date": "vor 3 Jahren",
+          "duree": "21:54",
+          "avatar": "https://yt3.ggpht.com/ytc/AIdro_l4bDvezc36i3vmptDIlmT9_Hc_kYlyVJg3zlJmsjBf1_M=s176-c-k-c0x00ffffff-no-rj"
+        }
+      },
+      "fi": {
+        "titre": [
+          "MIKSI ET PYSTY",
+          "KESKITTYMÄÄN"
+        ],
+        "video": {
+          "id": "glJGd5203R4",
+          "titre": "TÄMÄ ASIA TUHOAA SUN AIVOT - Miksi et pysty keskittymään?",
+          "chaine": "Petteri Mikkonen",
+          "vues": "42 t. katselukertaa",
+          "date": "2 vuotta sitten",
+          "duree": "17.02",
+          "avatar": "https://yt3.ggpht.com/ytc/AIdro_kOVwzdBQr-0n7hZHykWgcFSaVUBzIGI-gLpK4wrzuAX8io=s176-c-k-c0x00ffffff-no-rj"
+        }
+      },
+      "no": {
+        "titre": [
+          "RENESSANSEN",
+          "KORT FORTALT"
+        ],
+        "video": {
+          "id": "RwvzP90tA1Y",
+          "titre": "Renessansen - kort fortalt!",
+          "chaine": "NRK Skole",
+          "vues": "73k avspillinger",
+          "date": "for 8 år siden",
+          "duree": "2:30",
+          "avatar": "https://yt3.ggpht.com/ytc/AIdro_nIRnOXb8yGhybdJKqxhHMFnljRWTbQUs6uogI6PHWUTpY=s176-c-k-c0x00ffffff-no-rj"
+        }
+      }
+    },
+    {
+      "type": "etape",
+      "app": "sophia",
+      "en": {
+        "titre": [
+          "5 MINUTES",
+          "EVERY DAY"
+        ],
+        "carte": {
+          "nom": "SOPHIA",
+          "texte": [
+            "what I open",
+            "instead of scrolling."
+          ]
+        }
+      },
+      "de": {
+        "titre": [
+          "5 MINUTEN",
+          "JEDEN TAG"
+        ],
+        "carte": {
+          "nom": "SOPHIA",
+          "texte": [
+            "was ich öffne,",
+            "statt zu scrollen."
+          ]
+        }
+      },
+      "fi": {
+        "titre": [
+          "5 MINUUTTIA",
+          "JOKA PÄIVÄ"
+        ],
+        "carte": {
+          "nom": "SOPHIA",
+          "texte": [
+            "mitä avaan",
+            "selaamisen sijaan."
+          ]
+        }
+      },
+      "no": {
+        "titre": [
+          "5 MINUTTER",
+          "HVER DAG"
+        ],
+        "carte": {
+          "nom": "SOPHIA",
+          "texte": [
+            "det jeg åpner",
+            "i stedet for å scrolle."
+          ]
+        }
+      }
+    },
+    {
+      "type": "etape",
+      "en": {
+        "titre": [
+          "HISTORY OF",
+          "THE WORLD"
+        ],
+        "video": {
+          "id": "zohg5rx5ptU",
+          "titre": "The ENTIRE History of The World (NO AI) | 4K Documentary",
+          "chaine": "Beginning To Now",
+          "vues": "1.5M views",
+          "date": "3 months ago",
+          "duree": "4:00:01",
+          "avatar": "https://yt3.ggpht.com/UFc7FoqddJjva4D617MRV8f1ina5aGhqqh2XQPiRnVfdhbHxZoMlTzKIwhfmO3wywmZDsa-RFJs=s176-c-k-c0x00ffffff-no-rj"
+        }
+      },
+      "de": {
+        "titre": [
+          "4,5 MILLIARDEN JAHRE",
+          "IN EINER STUNDE"
+        ],
+        "video": {
+          "id": "8wQkM-znhjY",
+          "titre": "4,5 Milliarden Jahre in einer Stunde",
+          "chaine": "Dinge Erklärt – Kurzgesagt",
+          "vues": "2,9 Mio. Aufrufe",
+          "date": "vor 2 Jahren",
+          "duree": "1:03:31",
+          "avatar": "https://yt3.ggpht.com/ytc/AIdro_lslzPhC1Mi2zV0rzu-6XhXhGTI2I7XFui1fs3z2TD_ug=s176-c-k-c0x00ffffff-no-rj"
+        }
+      },
+      "fi": {
+        "titre": [
+          "SUOMEN KOKO",
+          "HISTORIA"
+        ],
+        "video": {
+          "id": "MIZjYn8BeZk",
+          "titre": "Suomen koko historia – kivikaudesta nykypäivään",
+          "chaine": "Anttimation",
+          "vues": "394 t. katselukertaa",
+          "date": "1 vuosi sitten",
+          "duree": "1.53.35",
+          "avatar": "https://yt3.ggpht.com/-U_XbYneTF_IFafEzlp9ZGx6ZokHRGnNlHrc1uUkzetprirpOFJUj_jBulR4DOz0HSnSeTgdjg=s176-c-k-c0x00ffffff-no-rj"
+        }
+      },
+      "no": {
+        "titre": [
+          "VIKINGTIDEN",
+          "PÅ TRE MINUTTER"
+        ],
+        "video": {
+          "id": "s8IeIAajzZo",
+          "titre": "Vikingtiden",
+          "chaine": "NRK Skole",
+          "vues": "82k avspillinger",
+          "date": "for 8 år siden",
+          "duree": "2:52",
+          "avatar": "https://yt3.ggpht.com/ytc/AIdro_nIRnOXb8yGhybdJKqxhHMFnljRWTbQUs6uogI6PHWUTpY=s176-c-k-c0x00ffffff-no-rj"
+        }
+      }
     }
-   },
-   "de": {
-    "titre": [
-     "DAS TIEFSTE",
-     "LOCH DER WELT"
-    ],
-    "video": {
-     "id": "ZU0A3AiJKc4",
-     "titre": "Was verbirgt sich im tiefsten Loch der Welt?",
-     "chaine": "Dinge Erklärt – Kurzgesagt",
-     "vues": "826.123 Aufrufe",
-     "date": "vor 10 Monaten",
-     "duree": "13:22",
-     "avatar": "https://yt3.ggpht.com/ytc/AIdro_lslzPhC1Mi2zV0rzu-6XhXhGTI2I7XFui1fs3z2TD_ug=s176-c-k-c0x00ffffff-no-rj"
-    }
-   }
-  },
-  {
-   "type": "etape",
-   "en": {
-    "titre": [
-     "BUT FIRST,",
-     "KILL THE FEED"
-    ],
-    "video": {
-     "id": "9z8_YhWoq2o",
-     "titre": "I quit social media for 30 days",
-     "chaine": "Matt D'Avella",
-     "vues": "6.3M views",
-     "date": "8 years ago",
-     "duree": "8:43",
-     "avatar": "https://yt3.ggpht.com/Ldpkcur-En5Qn8rcowaWiU6xbNt_yMrs1mAVcSRBIOdq0tSyTmGGIALRcgfm1a8aGKgYiYDEIQ=s176-c-k-c0x00ffffff-no-rj"
-    }
-   },
-   "de": {
-    "titre": [
-     "ABER ZUERST:",
-     "WEG MIT DEM FEED"
-    ],
-    "video": {
-     "id": "9vdcCbFSNC0",
-     "titre": "Wie 365 Tage Ohne Social Media Mich Verändert Haben",
-     "chaine": "Robin Fübbeker",
-     "vues": "978.840 Aufrufe",
-     "date": "vor 3 Jahren",
-     "duree": "9:12",
-     "avatar": "https://yt3.ggpht.com/UM36K7GbLmK5DbcLphrX3ANtu_QNuU35VS-9TPRY9e8auAN791kRu0nyCAb4oxohRHCHgeJ6gQ=s176-c-k-c0x00ffffff-no-rj"
-    }
-   }
-  },
-  {
-   "type": "etape",
-   "en": {
-    "titre": [
-     "WHY WE",
-     "CAN'T FOCUS"
-    ],
-    "video": {
-     "id": "6QltxZ-vPMc",
-     "titre": "Why we can't focus.",
-     "chaine": "Jared Henderson",
-     "vues": "3.3M views",
-     "date": "1 year ago",
-     "duree": "12:45",
-     "avatar": "https://yt3.ggpht.com/hD3OORvL4-7g-In9kHhX9xSR_SjVP2ikCovuHaVqPNZhmhjPxvq1O8AT2yLqrjSVI-F8rNd9zQ=s176-c-k-c0x00ffffff-no-rj"
-    }
-   },
-   "de": {
-    "titre": [
-     "GOLDFISCH-",
-     "AUFMERKSAMKEIT?"
-    ],
-    "video": {
-     "id": "3WQod9iu7uY",
-     "titre": "Ab 8 Sekunden ist Schluss: Können wir uns nicht mehr konzentrieren? | Quarks",
-     "chaine": "Quarks",
-     "vues": "66.616 Aufrufe",
-     "date": "vor 3 Jahren",
-     "duree": "21:54",
-     "avatar": "https://yt3.ggpht.com/ytc/AIdro_l4bDvezc36i3vmptDIlmT9_Hc_kYlyVJg3zlJmsjBf1_M=s176-c-k-c0x00ffffff-no-rj"
-    }
-   }
-  },
-  {
-   "type": "etape",
-   "app": "sophia",
-   "en": {
-    "titre": [
-     "5 MINUTES",
-     "EVERY DAY"
-    ],
-    "carte": {
-     "nom": "SOPHIA",
-     "texte": [
-      "what I open",
-      "instead of scrolling."
-     ]
-    }
-   },
-   "de": {
-    "titre": [
-     "5 MINUTEN",
-     "JEDEN TAG"
-    ],
-    "carte": {
-     "nom": "SOPHIA",
-     "texte": [
-      "was ich öffne,",
-      "statt zu scrollen."
-     ]
-    }
-   }
-  },
-  {
-   "type": "etape",
-   "en": {
-    "titre": [
-     "HISTORY OF",
-     "THE WORLD"
-    ],
-    "video": {
-     "id": "zohg5rx5ptU",
-     "titre": "The ENTIRE History of The World (NO AI) | 4K Documentary",
-     "chaine": "Beginning To Now",
-     "vues": "1.5M views",
-     "date": "3 months ago",
-     "duree": "4:00:01",
-     "avatar": "https://yt3.ggpht.com/UFc7FoqddJjva4D617MRV8f1ina5aGhqqh2XQPiRnVfdhbHxZoMlTzKIwhfmO3wywmZDsa-RFJs=s176-c-k-c0x00ffffff-no-rj"
-    }
-   },
-   "de": {
-    "titre": [
-     "4,5 MILLIARDEN JAHRE",
-     "IN EINER STUNDE"
-    ],
-    "video": {
-     "id": "8wQkM-znhjY",
-     "titre": "4,5 Milliarden Jahre in einer Stunde",
-     "chaine": "Dinge Erklärt – Kurzgesagt",
-     "vues": "2,9 Mio. Aufrufe",
-     "date": "vor 2 Jahren",
-     "duree": "1:03:31",
-     "avatar": "https://yt3.ggpht.com/ytc/AIdro_lslzPhC1Mi2zV0rzu-6XhXhGTI2I7XFui1fs3z2TD_ug=s176-c-k-c0x00ffffff-no-rj"
-    }
-   }
-  }
- ]
+  ]
 }

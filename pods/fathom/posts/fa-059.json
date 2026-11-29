@@ -1,1340 +1,1494 @@
 {
- "id": "fa-059",
- "type_bleo": "full_test",
- "titre": {
-  "en": "3 Skills That Make You Look Smarter",
-  "de": "3 Fähigkeiten, mit denen du klüger wirkst",
-  "it": "3 abilità che ti fanno sembrare più intelligente",
-  "pt-BR": "3 habilidades que fazem você parecer mais inteligente",
-  "es-419": "3 habilidades que te hacen ver más inteligente",
-  "fr": "3 compétences qui te font paraître plus intelligent",
-  "es": "3 habilidades que te hacen parecer más inteligente",
-  "cs": "3 dovednosti, se kterými budeš vypadat chytřeji",
-  "sk": "3 zručnosti, vďaka ktorým budeš pôsobiť múdrejšie",
-  "hr": "3 vještine zbog kojih izgledaš pametnije",
-  "sl": "3 veščine, s katerimi deluješ pametneje",
-  "hu": "3 készség, amitől okosabbnak tűnsz",
-  "nl": "3 skills waardoor je slimmer overkomt",
-  "pl": "3 umiejętności, dzięki którym wypadasz mądrzej",
-  "ro": "3 abilități care te fac să pari mai inteligent",
-  "sv": "3 färdigheter som får dig att verka smartare",
-  "tr": "Seni daha zeki gösteren 3 beceri"
- },
- "legendes": {
-  "en": "3 Skills That Make You Look Smarter #selfimprovement #learnontiktok #skills",
-  "de": "3 Fähigkeiten, mit denen du klüger wirkst #selbstverbesserung #lernenmittiktok #skills",
-  "it": "3 abilità che ti fanno sembrare più intelligente #crescitapersonale #imparacontiktok #abilità",
-  "pt-BR": "3 habilidades que fazem você parecer mais inteligente #desenvolvimentopessoal #aprendanotiktok #habilidades",
-  "es-419": "3 habilidades que te hacen ver más inteligente #desarrollopersonal #aprendeentiktok #habilidades",
-  "fr": "3 compétences qui te font paraître plus intelligent #développementpersonnel #apprendresurtiktok #compétences",
-  "es": "3 habilidades que te hacen parecer más inteligente #desarrollopersonal #aprendeentiktok #habilidades",
-  "cs": "3 dovednosti, se kterými budeš vypadat chytřeji #dovednosti #seberozvoj #vzdělávání",
-  "sk": "3 zručnosti, vďaka ktorým budeš pôsobiť múdrejšie #zručnosti #sebarozvoj #vzdelávanie",
-  "hr": "3 vještine zbog kojih izgledaš pametnije #vještine #osobnirazvoj #učenje",
-  "sl": "3 veščine, s katerimi deluješ pametneje #veščine #osebnarast #učenje",
-  "hu": "3 készség, amitől okosabbnak tűnsz #készségek #önfejlesztés #tanulás",
-  "nl": "3 skills waardoor je slimmer overkomt #skills #zelfontwikkeling #leren",
-  "pl": "3 umiejętności, dzięki którym wypadasz mądrzej #umiejętności #rozwójosobisty #nauka",
-  "ro": "3 abilități care te fac să pari mai inteligent #abilități #dezvoltarepersonală #învățare",
-  "sv": "3 färdigheter som får dig att verka smartare #färdigheter #självutveckling #lärande",
-  "tr": "Seni daha zeki gösteren 3 beceri #beceriler #kişiselgelişim #öğrenme"
- },
- "musique": {
-  "titre": "audio originale",
-  "url": "https://www.tiktok.com/music/audio-originale-7637183379980471062"
- },
- "notes": "cta B. Full test (jauge BLEO du 09/11) : accroche neuve au format liste de @fathom0g (« 3 Skills That Make You Look Smarter »), jamais faite chez nous. Étapes : calcul mental, lecture rapide, Sophia, frappe rapide. Langues des comptes du label (en, de, it, pt-BR, es-419), vidéos natives par langue.",
- "slides": [
-  {
-   "type": "couverture",
-   "statue": "assets/statues/hercule-lion.webp",
-   "en": {
-    "lignes": [
-     [
-      {
-       "t": "3 SKILLS",
-       "bronze": true
-      }
-     ],
-     "THAT MAKE YOU",
-     [
-      {
-       "t": "LOOK SMARTER",
-       "bronze": true
-      }
-     ]
-    ]
-   },
-   "de": {
-    "lignes": [
-     [
-      {
-       "t": "3 SKILLS",
-       "bronze": true
-      }
-     ],
-     "MIT DENEN DU",
-     [
-      {
-       "t": "KLÜGER WIRKST",
-       "bronze": true
-      }
-     ]
-    ]
-   },
-   "it": {
-    "lignes": [
-     [
-      {
-       "t": "3 ABILITÀ",
-       "bronze": true
-      }
-     ],
-     "CHE TI FANNO",
-     [
-      {
-       "t": "SEMBRARE GENIALE",
-       "bronze": true
-      }
-     ]
-    ]
-   },
-   "pt-BR": {
-    "lignes": [
-     [
-      {
-       "t": "3 HABILIDADES",
-       "bronze": true
-      }
-     ],
-     "QUE TE FAZEM",
-     [
-      {
-       "t": "PARECER GÊNIO",
-       "bronze": true
-      }
-     ]
-    ]
-   },
-   "es-419": {
-    "lignes": [
-     [
-      {
-       "t": "3 HABILIDADES",
-       "bronze": true
-      }
-     ],
-     "QUE TE HACEN VER",
-     [
-      {
-       "t": "MÁS INTELIGENTE",
-       "bronze": true
-      }
-     ]
-    ]
-   },
-   "fr": {
-    "lignes": [
-     [
-      {
-       "t": "3 COMPÉTENCES",
-       "bronze": true
-      }
-     ],
-     "QUI TE FONT PARAÎTRE",
-     [
-      {
-       "t": "PLUS MALIN",
-       "bronze": true
-      }
-     ]
-    ]
-   },
-   "es": {
-    "lignes": [
-     [
-      {
-       "t": "3 HABILIDADES",
-       "bronze": true
-      }
-     ],
-     "QUE TE HACEN VER",
-     [
-      {
-       "t": "MÁS INTELIGENTE",
-       "bronze": true
-      }
-     ]
-    ]
-   },
-   "cs": {
-    "lignes": [
-     [
-      {
-       "t": "3 DOVEDNOSTI",
-       "bronze": true
-      }
-     ],
-     "SE KTERÝMI BUDEŠ",
-     [
-      {
-       "t": "VYPADAT CHYTŘEJI",
-       "bronze": true
-      }
-     ]
-    ]
-   },
-   "sk": {
-    "lignes": [
-     [
-      {
-       "t": "3 ZRUČNOSTI",
-       "bronze": true
-      }
-     ],
-     "VĎAKA KTORÝM BUDEŠ",
-     [
-      {
-       "t": "PÔSOBIŤ MÚDREJŠIE",
-       "bronze": true
-      }
-     ]
-    ]
-   },
-   "hr": {
-    "lignes": [
-     [
-      {
-       "t": "3 VJEŠTINE",
-       "bronze": true
-      }
-     ],
-     "ZBOG KOJIH",
-     [
-      {
-       "t": "IZGLEDAŠ PAMETNIJE",
-       "bronze": true
-      }
-     ]
-    ]
-   },
-   "sl": {
-    "lignes": [
-     [
-      {
-       "t": "3 VEŠČINE",
-       "bronze": true
-      }
-     ],
-     "S KATERIMI",
-     [
-      {
-       "t": "DELUJEŠ PAMETNEJE",
-       "bronze": true
-      }
-     ]
-    ]
-   },
-   "hu": {
-    "lignes": [
-     [
-      {
-       "t": "3 KÉSZSÉG",
-       "bronze": true
-      }
-     ],
-     "AMITŐL",
-     [
-      {
-       "t": "OKOSABBNAK TŰNSZ",
-       "bronze": true
-      }
-     ]
-    ]
-   },
-   "nl": {
-    "lignes": [
-     [
-      {
-       "t": "3 SKILLS",
-       "bronze": true
-      }
-     ],
-     "WAARDOOR JE",
-     [
-      {
-       "t": "SLIMMER OVERKOMT",
-       "bronze": true
-      }
-     ]
-    ]
-   },
-   "pl": {
-    "lignes": [
-     [
-      {
-       "t": "3 UMIEJĘTNOŚCI",
-       "bronze": true
-      }
-     ],
-     "DZIĘKI KTÓRYM",
-     [
-      {
-       "t": "WYPADASZ MĄDRZEJ",
-       "bronze": true
-      }
-     ]
-    ]
-   },
-   "ro": {
-    "lignes": [
-     [
-      {
-       "t": "3 ABILITĂȚI",
-       "bronze": true
-      }
-     ],
-     "CARE TE FAC SĂ PARI",
-     [
-      {
-       "t": "MAI INTELIGENT",
-       "bronze": true
-      }
-     ]
-    ]
-   },
-   "sv": {
-    "lignes": [
-     [
-      {
-       "t": "3 FÄRDIGHETER",
-       "bronze": true
-      }
-     ],
-     "SOM FÅR DIG ATT",
-     [
-      {
-       "t": "VERKA SMARTARE",
-       "bronze": true
-      }
-     ]
-    ]
-   },
-   "tr": {
-    "lignes": [
-     [
-      {
-       "t": "SENİ DAHA ZEKİ",
-       "bronze": true
-      }
-     ],
-     "GÖSTEREN",
-     [
-      {
-       "t": "3 BECERİ",
-       "bronze": true
-      }
-     ]
-    ]
-   }
+  "id": "fa-059",
+  "type_bleo": "full_test",
+  "titre": {
+    "en": "3 Skills That Make You Look Smarter",
+    "de": "3 Fähigkeiten, mit denen du klüger wirkst",
+    "it": "3 abilità che ti fanno sembrare più intelligente",
+    "pt-BR": "3 habilidades que fazem você parecer mais inteligente",
+    "es-419": "3 habilidades que te hacen ver más inteligente",
+    "fr": "3 compétences qui te font paraître plus intelligent",
+    "es": "3 habilidades que te hacen parecer más inteligente",
+    "cs": "3 dovednosti, se kterými budeš vypadat chytřeji",
+    "sk": "3 zručnosti, vďaka ktorým budeš pôsobiť múdrejšie",
+    "hr": "3 vještine zbog kojih izgledaš pametnije",
+    "sl": "3 veščine, s katerimi deluješ pametneje",
+    "hu": "3 készség, amitől okosabbnak tűnsz",
+    "nl": "3 skills waardoor je slimmer overkomt",
+    "pl": "3 umiejętności, dzięki którym wypadasz mądrzej",
+    "ro": "3 abilități care te fac să pari mai inteligent",
+    "sv": "3 färdigheter som får dig att verka smartare",
+    "tr": "Seni daha zeki gösteren 3 beceri",
+    "fi": "3 taitoa, joilla näytät fiksummalta",
+    "no": "3 ferdigheter som får deg til å virke smartere"
   },
-  {
-   "type": "etape",
-   "en": {
-    "titre": [
-     "DO MENTAL",
-     "MATH"
-    ],
-    "video": {
-     "id": "1wAr2Kbe-GM",
-     "titre": "How to Calculate Faster than a Calculator - Mental Math #1",
-     "chaine": "Brain Station",
-     "vues": "7.6M views",
-     "date": "1 year ago",
-     "duree": "5:05",
-     "avatar": "https://yt3.ggpht.com/_Q8DnNm6nXHjLtNGWuhMlvqt1G9BilcflliJv28jFQcsjtUtfUWvRo6FNTWkhRXno84QkJOPQw=s176-c-k-c0x00ffffff-no-rj"
-    }
-   },
-   "de": {
-    "titre": [
-     "KOPFRECHNEN"
-    ],
-    "video": {
-     "id": "PCcK92FAzwo",
-     "titre": "Kopfrechnen - superschnell - genialer Rechentrick | Lehrerschmidt",
-     "chaine": "Lehrerschmidt",
-     "vues": "5,9 Mio. Aufrufe",
-     "date": "vor 10 Jahren",
-     "duree": "1:53",
-     "avatar": "https://yt3.ggpht.com/UyZNd_1wpswHfD461v_saXO6_nuxm4-C5TRz3PClMyBblASW2nOnMPXpUapKZJvXg47V198f6w=s176-c-k-c0x00ffffff-no-rj"
-    }
-   },
-   "it": {
-    "titre": [
-     "CALCOLO",
-     "MENTALE"
-    ],
-    "video": {
-     "id": "K52AtgQhdDo",
-     "titre": "Calcolo Mentale Rapido - Addizioni e Sottrazioni",
-     "chaine": "Luigi Manca",
-     "vues": "243K visualizzazioni",
-     "date": "4 anni fa",
-     "duree": "10:41",
-     "avatar": "https://yt3.ggpht.com/NkJAVDX0NxKjaWBQLlwbnBVS7FR3iTCWPmPGFlwxEi_vthjAVJ-uptIz9Jssd-eTNlZbt8Y-Iw=s176-c-k-c0x00ffffff-no-rj"
-    }
-   },
-   "pt-BR": {
-    "titre": [
-     "CÁLCULO",
-     "MENTAL"
-    ],
-    "video": {
-     "id": "6O5zYJ7N-6g",
-     "titre": "DICAS e MACETES de CÁLCULO MENTAL",
-     "chaine": "Maike Anthony",
-     "vues": "49 mil visualizações",
-     "date": "há 3 anos",
-     "duree": "22:10",
-     "avatar": "https://yt3.ggpht.com/-0nhfCAj9OBaqeBLYhlIxAWX_Vqtg_PBU1GY1aPYRlA-THQJrD5IYmglfKCSSTF8Yj1PcMgHFPo=s176-c-k-c0x00ffffff-no-rj"
-    }
-   },
-   "es-419": {
-    "titre": [
-     "CÁLCULO",
-     "MENTAL"
-    ],
-    "video": {
-     "id": "L7iRlOnEdZc",
-     "titre": "Calcula Más Rápido que una Calculadora 🧮",
-     "chaine": "Matemáticas con Juan",
-     "vues": "1.6 M de vistas",
-     "date": "hace 1 año",
-     "duree": "12:14",
-     "avatar": "https://yt3.ggpht.com/Fyjo8CIATVw9DU0cWweSMWObo47mpxvOlrc_jw9fWM8DiSDTyG8glEOvsAwHwkV85HXIOHZP=s176-c-k-c0x00ffffff-no-rj"
-    }
-   },
-   "fr": {
-    "titre": [
-     "CALCULE",
-     "DE TÊTE"
-    ],
-    "video": {
-     "id": "i1YQnh9fcKk",
-     "titre": "Calculer 98 x 97 EN 10 SECONDES 😎",
-     "chaine": "Hedacademy",
-     "vues": "1,3 M de vues",
-     "date": "il y a 4 ans",
-     "duree": "8:00",
-     "avatar": "https://yt3.ggpht.com/tjiQ1W7LGI0KKR9qZ-LUc5nk-b5bba9QwqzPJ2vpHupBVwpYPO2SsAt0uUyz2CBya98JbpM-LQ=s176-c-k-c0x00ffffff-no-rj"
-    }
-   },
-   "es": {
-    "titre": [
-     "CÁLCULO",
-     "MENTAL"
-    ],
-    "video": {
-     "id": "M3u7yWoNqSA",
-     "titre": "🤯Cómo MULTIPLICAR en 3 SEGUNDOS (de forma MENTAL) | TRUCOS para el examen de admisión",
-     "chaine": "Profe Nicolos - Especialista en admisiones",
-     "vues": "5 M de visualizaciones",
-     "date": "hace 3 años",
-     "duree": "10:57",
-     "avatar": "https://yt3.ggpht.com/4zcjS0Yf9gsZUTIrO3MvAtglvRnEr1IdvhpCA9wQbds9yLUCBmq5geVk1MdK1AiM4X1okCjN9Q=s176-c-k-c0x00ffffff-no-rj"
-    }
-   },
-   "cs": {
-    "titre": [
-     "POČÍTEJ",
-     "Z HLAVY"
-    ],
-    "video": {
-     "id": "Fgf-pXLRZFE",
-     "titre": "Násobení velkých čísel bez kalkulačky",
-     "chaine": "Broker Consulting - Palmovka",
-     "vues": "21 tis. zhlédnutí",
-     "date": "před 12 lety",
-     "duree": "1:17",
-     "avatar": "https://yt3.ggpht.com/ytc/AIdro_mbgPeUYpNkhx94ykDihqq6xHtIVu8yfYGt-Fl1O2Uj3A=s176-c-k-c0x00ffffff-no-rj"
-    }
-   },
-   "sk": {
-    "titre": [
-     "POČÍTAJ",
-     "SPAMÄTI"
-    ],
-    "video": {
-     "id": "iot6plSItgk",
-     "titre": "Druhá odmocnina ľubovoľného čísla spamäti? Ako na to...",
-     "chaine": "Rudolf Zrebny",
-     "vues": "1 tis. zhliadnutí",
-     "date": "pred 8 rokmi",
-     "duree": "3:49",
-     "avatar": "https://yt3.ggpht.com/ytc/AIdro_kOjeshHGtcp02i_t2PD7Hs2xvdBL3ptfptd7uFoWBokAc=s176-c-k-c0x00ffffff-no-rj"
-    }
-   },
-   "hr": {
-    "titre": [
-     "RAČUNAJ",
-     "BEZ KALKULATORA"
-    ],
-    "video": {
-     "id": "3gUwyWp8R2c",
-     "titre": "Kako množiti pomoću prstiju?",
-     "chaine": "e-kako portal",
-     "vues": "349 tis. pregleda",
-     "date": "prije 14 godina",
-     "duree": "1:06",
-     "avatar": "https://yt3.ggpht.com/ytc/AIdro_m3nrvanl1fBQ5e2hBstn7MLCL1-8oDYsAKgEE-SwRqgMA=s176-c-k-c0x00ffffff-no-rj"
-    }
-   },
-   "sl": {
-    "titre": [
-     "RAČUNAJ",
-     "NA PAMET"
-    ],
-    "video": {
-     "id": "xTeYk03a_zg",
-     "titre": "MATEMATIČNI TRIK 2: Hitro množenje - SUPER NA IZI 😁",
-     "chaine": "Mata na izi",
-     "vues": "1,4 tis. ogledov",
-     "date": "pred 6 leti",
-     "duree": "5:07",
-     "avatar": "https://yt3.ggpht.com/ytc/AIdro_nABnDwrhOe4BkBEB8a7HzElW4zEuAbJfcc_9cypT1_TA=s176-c-k-c0x00ffffff-no-rj"
-    }
-   },
-   "hu": {
-    "titre": [
-     "SZÁMOLJ",
-     "FEJBEN"
-    ],
-    "video": {
-     "id": "nDuP5BjmUI4",
-     "titre": "Fejben számolós kivonás",
-     "chaine": "Zseni Leszek",
-     "vues": "13 E megtekintés",
-     "date": "12 évvel ezelőtt",
-     "duree": "4:43",
-     "avatar": "https://yt3.ggpht.com/ytc/AIdro_knM-tFq2fzW_iySbYQbJhNN_GFv6m3e5QFPStJ_2kb2vg=s176-c-k-c0x00ffffff-no-rj"
-    }
-   },
-   "nl": {
-    "titre": [
-     "REKEN",
-     "UIT JE HOOFD"
-    ],
-    "video": {
-     "id": "Kvfn2x_J3JI",
-     "titre": "Hoe reken je sneller dan een rekenmachine?",
-     "chaine": "Mathastic",
-     "vues": "1,8K weergaven",
-     "date": "1 jaar geleden",
-     "duree": "2:59",
-     "avatar": "https://yt3.ggpht.com/7H_i55xXJqkFUXUTvgJemZEVHlLo8Z_mLFNahv9mCokt7Bmf5HY7kdf1x5OeJBf2Iji5UvQ2oyE=s176-c-k-c0x00ffffff-no-rj"
-    }
-   },
-   "pl": {
-    "titre": [
-     "LICZ",
-     "W PAMIĘCI"
-    ],
-    "video": {
-     "id": "2KfXJ1LerYM",
-     "titre": "TRICK 1: Błyskawiczne MNOŻENIE w pamięci liczb dwucyfrowych (97 i 96)",
-     "chaine": "MatboyTV",
-     "vues": "33 tys. wyświetleń",
-     "date": "8 lat temu",
-     "duree": "2:03",
-     "avatar": "https://yt3.ggpht.com/ytc/AIdro_lIxZ4ksPoVT-yM2uGgGlTvllxN7hOsbmAeGgCc_MSUdA=s176-c-k-c0x00ffffff-no-rj"
-    }
-   },
-   "ro": {
-    "titre": [
-     "CALCULEAZĂ",
-     "MINTAL"
-    ],
-    "video": {
-     "id": "O4fPzG46MsA",
-     "titre": "Truc de calcul mintal-inmultirea cu 11",
-     "chaine": "PROFA DE MATE",
-     "vues": "451 de vizionări",
-     "date": "acum 6 ani",
-     "duree": "0:33",
-     "avatar": "https://yt3.ggpht.com/RH3ayZX1bPEhnI2IX0jgR7aVa4ngY5bc0Dt7eOJsLUm6py4ewbtD_0ZmBr6igc4JpwtJtl-1bw=s176-c-k-c0x00ffffff-no-rj"
-    }
-   },
-   "sv": {
-    "titre": [
-     "RÄKNA",
-     "I HUVUDET"
-    ],
-    "video": {
-     "id": "bghGMaozj5A",
-     "titre": "Snabb Multiplikation | Trick - Huvudräkning Tips",
-     "chaine": "Klar Kunskap",
-     "vues": "5 145 visningar",
-     "date": "för 6 år sen",
-     "duree": "6:49",
-     "avatar": "https://yt3.ggpht.com/ytc/AIdro_nbAIoqzcOyU3YnoaRsP14GUxOhhhiwxoF4QATurbo2JA=s176-c-k-c0x00ffffff-no-rj"
-    }
-   },
-   "tr": {
-    "titre": [
-     "ZİHNİNDEN",
-     "HESAPLA"
-    ],
-    "video": {
-     "id": "VEprphPmLoY",
-     "titre": "AŞIRI Hızlı Nasıl HESAPLAMA Yapılır? 🔢⚡(Zihinden Yapacağın 5 İşlem Hilesi!)",
-     "chaine": "Tinko",
-     "vues": "259 B görüntüleme",
-     "date": "1 ay önce",
-     "duree": "8:58",
-     "avatar": "https://yt3.ggpht.com/gSCyvKIg29AcMEcmVBZBlAfffmtjT3mSgYo3FV-cPjjDHWPHDHChEWDDVs_jj0DUuOe76myeC8o=s176-c-k-c0x00ffffff-no-rj"
-    }
-   }
+  "legendes": {
+    "en": "3 Skills That Make You Look Smarter #selfimprovement #learnontiktok #skills",
+    "de": "3 Fähigkeiten, mit denen du klüger wirkst #selbstverbesserung #lernenmittiktok #skills",
+    "it": "3 abilità che ti fanno sembrare più intelligente #crescitapersonale #imparacontiktok #abilità",
+    "pt-BR": "3 habilidades que fazem você parecer mais inteligente #desenvolvimentopessoal #aprendanotiktok #habilidades",
+    "es-419": "3 habilidades que te hacen ver más inteligente #desarrollopersonal #aprendeentiktok #habilidades",
+    "fr": "3 compétences qui te font paraître plus intelligent #développementpersonnel #apprendresurtiktok #compétences",
+    "es": "3 habilidades que te hacen parecer más inteligente #desarrollopersonal #aprendeentiktok #habilidades",
+    "cs": "3 dovednosti, se kterými budeš vypadat chytřeji #dovednosti #seberozvoj #vzdělávání",
+    "sk": "3 zručnosti, vďaka ktorým budeš pôsobiť múdrejšie #zručnosti #sebarozvoj #vzdelávanie",
+    "hr": "3 vještine zbog kojih izgledaš pametnije #vještine #osobnirazvoj #učenje",
+    "sl": "3 veščine, s katerimi deluješ pametneje #veščine #osebnarast #učenje",
+    "hu": "3 készség, amitől okosabbnak tűnsz #készségek #önfejlesztés #tanulás",
+    "nl": "3 skills waardoor je slimmer overkomt #skills #zelfontwikkeling #leren",
+    "pl": "3 umiejętności, dzięki którym wypadasz mądrzej #umiejętności #rozwójosobisty #nauka",
+    "ro": "3 abilități care te fac să pari mai inteligent #abilități #dezvoltarepersonală #învățare",
+    "sv": "3 färdigheter som får dig att verka smartare #färdigheter #självutveckling #lärande",
+    "tr": "Seni daha zeki gösteren 3 beceri #beceriler #kişiselgelişim #öğrenme",
+    "fi": "3 taitoa, joilla näytät fiksummalta #itsensäkehittäminen #oppiminen #taidot",
+    "no": "3 ferdigheter som får deg til å virke smartere #selvutvikling #læring #ferdigheter"
   },
-  {
-   "type": "etape",
-   "en": {
-    "titre": [
-     "SPEED",
-     "READING"
-    ],
-    "video": {
-     "id": "xiTK523Ot5U",
-     "titre": "Learn How To Speed Read - Best Speed Reading Techniques",
-     "chaine": "Ron White Memory Expert - Memory Training & Brain Training",
-     "vues": "1.3M views",
-     "date": "10 years ago",
-     "duree": "4:46",
-     "avatar": "https://yt3.ggpht.com/ytc/AIdro_nw8c0VMj8E_xfwYPZdw9reBaHZpBbS0D-bfnjVNKnfnQ=s176-c-k-c0x00ffffff-no-rj"
-    }
-   },
-   "de": {
-    "titre": [
-     "SCHNELL",
-     "LESEN"
-    ],
-    "video": {
-     "id": "wJTdgimaRLE",
-     "titre": "Kann man Schnelllesen trainieren? | Quarks Dimension Ralph",
-     "chaine": "Quarks Dimension Ralph",
-     "vues": "492.003 Aufrufe",
-     "date": "vor 3 Jahren",
-     "duree": "12:02",
-     "avatar": "https://yt3.ggpht.com/TWwkTB8iRu6fJXo0cHUkHMVghpV1j3jCIdyRaAaQMhywwWKcNr-R-Fqc9Uxrhxy8HzYZt0Wjxg=s176-c-k-c0x00ffffff-no-rj"
-    }
-   },
-   "it": {
-    "titre": [
-     "LETTURA",
-     "VELOCE"
-    ],
-    "video": {
-     "id": "QOhb1bZZ4jQ",
-     "titre": "[LETTURA VELOCE] - 4 Tecniche per leggere un Libro al giorno",
-     "chaine": "Metodo Universitario",
-     "vues": "137K visualizzazioni",
-     "date": "8 anni fa",
-     "duree": "2:33",
-     "avatar": "https://yt3.ggpht.com/Pqc4t5zE0OLJ9LNlxB-m9_PDSogTXTaWsiAhyDsxxp6D7IAIvcBQ-e8iS40ld460Y-JwKy5gXvE=s176-c-k-c0x00ffffff-no-rj"
-    }
-   },
-   "pt-BR": {
-    "titre": [
-     "LEITURA",
-     "DINÂMICA"
-    ],
-    "video": {
-     "id": "eTLlzBIHOQU",
-     "titre": "Leitura Dinâmica e Memorização ( Técnica para aprender mais )",
-     "chaine": "Renato Alves Memorização",
-     "vues": "1,6 mi visualizações",
-     "date": "há 6 anos",
-     "duree": "10:29",
-     "avatar": "https://yt3.ggpht.com/YMt7kHoEllBVJFS8a2gBbW0N1MPlaigbjDIqTtDzVmYWxgBHhutw0QChaY9YgKRRU9jWMlL3vA=s176-c-k-c0x00ffffff-no-rj"
-    }
-   },
-   "es-419": {
-    "titre": [
-     "LECTURA",
-     "RÁPIDA"
-    ],
-    "video": {
-     "id": "NxHyGzFCpKQ",
-     "titre": "La Mejor Técnica de Lectura Rápida 📖 [Apréndela en 10 minutos]🤩",
-     "chaine": "Fernando Fernández Fernández",
-     "vues": "666 k vistas",
-     "date": "hace 7 años",
-     "duree": "6:47",
-     "avatar": "https://yt3.ggpht.com/CuhDZCLull2nwLiynAaQNX3g3tbb8On9caFcjkhv_vfbVyJgkX7BB1gbO44wNNTwHUYX-8uxcg=s176-c-k-c0x00ffffff-no-rj"
-    }
-   },
-   "fr": {
-    "titre": [
-     "LIS PLUS",
-     "VITE"
-    ],
-    "video": {
-     "id": "RC5PpuXsYas",
-     "titre": "La Méthode de LECTURE RAPIDE : Apprends à Lire Deux Fois Plus Vite ! ⏰",
-     "chaine": "Les Sherpas - Étudiants",
-     "vues": "335 k vues",
-     "date": "il y a 7 ans",
-     "duree": "4:47",
-     "avatar": "https://yt3.ggpht.com/IiRySU74h5eZiyGwa8B-c4uk3GoMgEIS95YIJeGTvvjIY2Mqk7oLo7qoIgvwFRAO1SVYDWIF=s176-c-k-c0x00ffffff-no-rj"
-    }
-   },
-   "es": {
-    "titre": [
-     "LECTURA",
-     "RÁPIDA"
-    ],
-    "video": {
-     "id": "NxHyGzFCpKQ",
-     "titre": "La Mejor Técnica de Lectura Rápida 📖 [Apréndela en 10 minutos]🤩",
-     "chaine": "Fernando Fernández Fernández",
-     "vues": "668 K visualizaciones",
-     "date": "hace 7 años",
-     "duree": "6:47",
-     "avatar": "https://yt3.ggpht.com/CuhDZCLull2nwLiynAaQNX3g3tbb8On9caFcjkhv_vfbVyJgkX7BB1gbO44wNNTwHUYX-8uxcg=s176-c-k-c0x00ffffff-no-rj"
-    }
-   },
-   "cs": {
-    "titre": [
-     "NAUČ SE",
-     "RYCHLOČTENÍ"
-    ],
-    "video": {
-     "id": "9SjsOybl344",
-     "titre": "Rychločtení",
-     "chaine": "metalearning_cz",
-     "vues": "64 tis. zhlédnutí",
-     "date": "před 11 lety",
-     "duree": "8:37",
-     "avatar": "https://yt3.ggpht.com/sklMeGpRbBfRiYj67_fL9jmzhEbYcMHrumLEuA0QpMp05Bok0I0nPKkYcOejSsfnAHIbVRmuWA=s176-c-k-c0x00ffffff-no-rj"
-    }
-   },
-   "sk": {
-    "titre": [
-     "NAUČ SA",
-     "RÝCHLOČÍTANIE"
-    ],
-    "video": {
-     "id": "piB-PshUGWA",
-     "titre": "Ako čítať RÝCHLEJŠIE",
-     "chaine": "Dejepis Inak",
-     "vues": "69 tis. zhliadnutí",
-     "date": "pred 7 rokmi",
-     "duree": "10:46",
-     "avatar": "https://yt3.ggpht.com/ytc/AIdro_mBhPYPYBuXMMfPWSRC6JZOBAV6bf_dcjVoY-LR2lUzLFw=s176-c-k-c0x00ffffff-no-rj"
-    }
-   },
-   "hr": {
-    "titre": [
-     "BRZO",
-     "ČITANJE"
-    ],
-    "video": {
-     "id": "KJgIWFtIUag",
-     "titre": "TEHNIKE BRZO ČITANJE - Uvod u moć brzog čitanja",
-     "chaine": "tutor up",
-     "vues": "16 tis. pregleda",
-     "date": "prije 5 godina",
-     "duree": "16:32",
-     "avatar": "https://yt3.ggpht.com/ytc/AIdro_nUvGzq6RJowVQH8tRF4ncA-E33U0zfcbsQh4pHqr0QBg=s176-c-k-c0x00ffffff-no-rj"
-    }
-   },
-   "sl": {
-    "titre": [
-     "HITRO",
-     "BRANJE"
-    ],
-    "video": {
-     "id": "K5g_J9lq7PQ",
-     "titre": "Tečaj hitrega branja",
-     "chaine": "Gabrijel Krizman",
-     "vues": "479 ogledov",
-     "date": "pred 15 leti",
-     "duree": "0:22",
-     "avatar": "https://yt3.ggpht.com/ytc/AIdro_kRSNfTPwo7hSRyJkz8W29B5VoxNOLoLC9xjxedr8VyQA=s176-c-k-c0x00ffffff-no-rj"
-    }
-   },
-   "hu": {
-    "titre": [
-     "TANULJ",
-     "GYORSOLVASÁST"
-    ],
-    "video": {
-     "id": "L87NLyz1FpY",
-     "titre": "Egy könyv egy óra alatt? - Villámolvasás! - Működik?",
-     "chaine": "Tanulom Magam",
-     "vues": "109 E megtekintés",
-     "date": "8 évvel ezelőtt",
-     "duree": "17:08",
-     "avatar": "https://yt3.ggpht.com/ytc/AIdro_mk4-sIgdbmYJ9OxCU5-01xr8j-pdnrKsVK50fEZAft5w=s176-c-k-c0x00ffffff-no-rj"
-    }
-   },
-   "nl": {
-    "titre": [
-     "SNEL",
-     "LEZEN"
-    ],
-    "video": {
-     "id": "q2bFmtpvdCw",
-     "titre": "Skills booster | Sneller lezen",
-     "chaine": "Utrecht University",
-     "vues": "2,7K weergaven",
-     "date": "3 jaar geleden",
-     "duree": "1:49",
-     "avatar": "https://yt3.ggpht.com/MI1A0hpMsLtlxCvHcAojzlqbsKg8s4Hr0fAXBTjGvJcFL2EWOzPPG04t_YfnKsKD4hEz7L05=s176-c-k-c0x00ffffff-no-rj"
-    }
-   },
-   "pl": {
-    "titre": [
-     "SZYBKIE",
-     "CZYTANIE"
-    ],
-    "video": {
-     "id": "WL7ZVwN76sY",
-     "titre": "TECHNIKI SZYBKIEGO CZYTANIA. CZY WARTO CZYTAĆ 1 KSIĄŻKĘ NA GODZINĘ?",
-     "chaine": "Przeciętny Człowiek",
-     "vues": "113 tys. wyświetleń",
-     "date": "9 lat temu",
-     "duree": "7:51",
-     "avatar": "https://yt3.ggpht.com/ytc/AIdro_lwZtzflFpP0qhUiZtsM11LR01co0oSv34IMczHFgDw_A=s176-c-k-c0x00ffffff-no-rj"
-    }
-   },
-   "ro": {
-    "titre": [
-     "CITIRE",
-     "RAPIDĂ"
-    ],
-    "video": {
-     "id": "Y9cN3yiu6Zc",
-     "titre": "Citire rapida | 4 Tehnici de citire rapida",
-     "chaine": "Beni Rusu",
-     "vues": "11 K de vizionări",
-     "date": "acum 5 ani",
-     "duree": "4:21",
-     "avatar": "https://yt3.ggpht.com/ytc/AIdro_kCvLs9WlREgio2pKoA0b2ZFX6-K8puTHpTncke1PodMtw=s176-c-k-c0x00ffffff-no-rj"
-    }
-   },
-   "sv": {
-    "titre": [
-     "LÄS",
-     "SNABBARE"
-    ],
-    "video": {
-     "id": "GNbzK9S98aI",
-     "titre": "8. Studieteknik - Om snabbläsning",
-     "chaine": "Campus Gotland",
-     "vues": "18 813 visningar",
-     "date": "för 12 år sen",
-     "duree": "26:46",
-     "avatar": "https://yt3.ggpht.com/ytc/AIdro_nBn8IYR0842B14LeCK9OG6vy3d2fBqmZnP57oKrWSjMQ=s176-c-k-c0x00ffffff-no-rj"
-    }
-   },
-   "tr": {
-    "titre": [
-     "HIZLI",
-     "OKUMA"
-    ],
-    "video": {
-     "id": "DTG0rS8j3y0",
-     "titre": "HIZLI OKUMA TEKNİKLERİ - ANLAYARAK HIZLI OKUMA - BÖLÜM 1",
-     "chaine": "Haluk TATAR",
-     "vues": "1,2 Mn görüntüleme",
-     "date": "6 yıl önce",
-     "duree": "17:01",
-     "avatar": "https://yt3.ggpht.com/uCS_szCsKpaaeM7TVqjdNR9kuNbPv8nEtQxZ4m3mvrvKE_dX0l7_LQagL0coh-AX0pscoWTLPA=s176-c-k-c0x00ffffff-no-rj"
-    }
-   }
+  "musique": {
+    "titre": "audio originale",
+    "url": "https://www.tiktok.com/music/audio-originale-7637183379980471062"
   },
-  {
-   "type": "etape",
-   "app": "sophia",
-   "en": {
-    "titre": [
-     "KNOW A BIT",
-     "OF EVERYTHING"
-    ],
-    "carte": {
-     "nom": "SOPHIA",
-     "texte": [
-      "5 minutes a day",
-      "to know a bit about everything."
-     ]
+  "notes": "cta B. Full test (jauge BLEO du 09/11) : accroche neuve au format liste de @fathom0g (« 3 Skills That Make You Look Smarter »), jamais faite chez nous. Étapes : calcul mental, lecture rapide, Sophia, frappe rapide. Langues des comptes du label (en, de, it, pt-BR, es-419), vidéos natives par langue. 29/11 : ajouté en fi et no (rattrapage), cta B. no : le calcul mental devient les pourcentages de tête, et la frappe rapide devient le discours sans préparation (pas de vidéo norvégienne native sur la frappe).",
+  "slides": [
+    {
+      "type": "couverture",
+      "statue": "assets/statues/hercule-lion.webp",
+      "en": {
+        "lignes": [
+          [
+            {
+              "t": "3 SKILLS",
+              "bronze": true
+            }
+          ],
+          "THAT MAKE YOU",
+          [
+            {
+              "t": "LOOK SMARTER",
+              "bronze": true
+            }
+          ]
+        ]
+      },
+      "de": {
+        "lignes": [
+          [
+            {
+              "t": "3 SKILLS",
+              "bronze": true
+            }
+          ],
+          "MIT DENEN DU",
+          [
+            {
+              "t": "KLÜGER WIRKST",
+              "bronze": true
+            }
+          ]
+        ]
+      },
+      "it": {
+        "lignes": [
+          [
+            {
+              "t": "3 ABILITÀ",
+              "bronze": true
+            }
+          ],
+          "CHE TI FANNO",
+          [
+            {
+              "t": "SEMBRARE GENIALE",
+              "bronze": true
+            }
+          ]
+        ]
+      },
+      "pt-BR": {
+        "lignes": [
+          [
+            {
+              "t": "3 HABILIDADES",
+              "bronze": true
+            }
+          ],
+          "QUE TE FAZEM",
+          [
+            {
+              "t": "PARECER GÊNIO",
+              "bronze": true
+            }
+          ]
+        ]
+      },
+      "es-419": {
+        "lignes": [
+          [
+            {
+              "t": "3 HABILIDADES",
+              "bronze": true
+            }
+          ],
+          "QUE TE HACEN VER",
+          [
+            {
+              "t": "MÁS INTELIGENTE",
+              "bronze": true
+            }
+          ]
+        ]
+      },
+      "fr": {
+        "lignes": [
+          [
+            {
+              "t": "3 COMPÉTENCES",
+              "bronze": true
+            }
+          ],
+          "QUI TE FONT PARAÎTRE",
+          [
+            {
+              "t": "PLUS MALIN",
+              "bronze": true
+            }
+          ]
+        ]
+      },
+      "es": {
+        "lignes": [
+          [
+            {
+              "t": "3 HABILIDADES",
+              "bronze": true
+            }
+          ],
+          "QUE TE HACEN VER",
+          [
+            {
+              "t": "MÁS INTELIGENTE",
+              "bronze": true
+            }
+          ]
+        ]
+      },
+      "cs": {
+        "lignes": [
+          [
+            {
+              "t": "3 DOVEDNOSTI",
+              "bronze": true
+            }
+          ],
+          "SE KTERÝMI BUDEŠ",
+          [
+            {
+              "t": "VYPADAT CHYTŘEJI",
+              "bronze": true
+            }
+          ]
+        ]
+      },
+      "sk": {
+        "lignes": [
+          [
+            {
+              "t": "3 ZRUČNOSTI",
+              "bronze": true
+            }
+          ],
+          "VĎAKA KTORÝM BUDEŠ",
+          [
+            {
+              "t": "PÔSOBIŤ MÚDREJŠIE",
+              "bronze": true
+            }
+          ]
+        ]
+      },
+      "hr": {
+        "lignes": [
+          [
+            {
+              "t": "3 VJEŠTINE",
+              "bronze": true
+            }
+          ],
+          "ZBOG KOJIH",
+          [
+            {
+              "t": "IZGLEDAŠ PAMETNIJE",
+              "bronze": true
+            }
+          ]
+        ]
+      },
+      "sl": {
+        "lignes": [
+          [
+            {
+              "t": "3 VEŠČINE",
+              "bronze": true
+            }
+          ],
+          "S KATERIMI",
+          [
+            {
+              "t": "DELUJEŠ PAMETNEJE",
+              "bronze": true
+            }
+          ]
+        ]
+      },
+      "hu": {
+        "lignes": [
+          [
+            {
+              "t": "3 KÉSZSÉG",
+              "bronze": true
+            }
+          ],
+          "AMITŐL",
+          [
+            {
+              "t": "OKOSABBNAK TŰNSZ",
+              "bronze": true
+            }
+          ]
+        ]
+      },
+      "nl": {
+        "lignes": [
+          [
+            {
+              "t": "3 SKILLS",
+              "bronze": true
+            }
+          ],
+          "WAARDOOR JE",
+          [
+            {
+              "t": "SLIMMER OVERKOMT",
+              "bronze": true
+            }
+          ]
+        ]
+      },
+      "pl": {
+        "lignes": [
+          [
+            {
+              "t": "3 UMIEJĘTNOŚCI",
+              "bronze": true
+            }
+          ],
+          "DZIĘKI KTÓRYM",
+          [
+            {
+              "t": "WYPADASZ MĄDRZEJ",
+              "bronze": true
+            }
+          ]
+        ]
+      },
+      "ro": {
+        "lignes": [
+          [
+            {
+              "t": "3 ABILITĂȚI",
+              "bronze": true
+            }
+          ],
+          "CARE TE FAC SĂ PARI",
+          [
+            {
+              "t": "MAI INTELIGENT",
+              "bronze": true
+            }
+          ]
+        ]
+      },
+      "sv": {
+        "lignes": [
+          [
+            {
+              "t": "3 FÄRDIGHETER",
+              "bronze": true
+            }
+          ],
+          "SOM FÅR DIG ATT",
+          [
+            {
+              "t": "VERKA SMARTARE",
+              "bronze": true
+            }
+          ]
+        ]
+      },
+      "tr": {
+        "lignes": [
+          [
+            {
+              "t": "SENİ DAHA ZEKİ",
+              "bronze": true
+            }
+          ],
+          "GÖSTEREN",
+          [
+            {
+              "t": "3 BECERİ",
+              "bronze": true
+            }
+          ]
+        ]
+      },
+      "fi": {
+        "lignes": [
+          [
+            {
+              "t": "3 TAITOA",
+              "bronze": true
+            }
+          ],
+          "JOILLA NÄYTÄT",
+          [
+            {
+              "t": "FIKSUMMALTA",
+              "bronze": true
+            }
+          ]
+        ]
+      },
+      "no": {
+        "lignes": [
+          [
+            {
+              "t": "3 FERDIGHETER",
+              "bronze": true
+            }
+          ],
+          "SOM FÅR DEG TIL Å",
+          [
+            {
+              "t": "VIRKE SMARTERE",
+              "bronze": true
+            }
+          ]
+        ]
+      }
+    },
+    {
+      "type": "etape",
+      "en": {
+        "titre": [
+          "DO MENTAL",
+          "MATH"
+        ],
+        "video": {
+          "id": "1wAr2Kbe-GM",
+          "titre": "How to Calculate Faster than a Calculator - Mental Math #1",
+          "chaine": "Brain Station",
+          "vues": "7.6M views",
+          "date": "1 year ago",
+          "duree": "5:05",
+          "avatar": "https://yt3.ggpht.com/_Q8DnNm6nXHjLtNGWuhMlvqt1G9BilcflliJv28jFQcsjtUtfUWvRo6FNTWkhRXno84QkJOPQw=s176-c-k-c0x00ffffff-no-rj"
+        }
+      },
+      "de": {
+        "titre": [
+          "KOPFRECHNEN"
+        ],
+        "video": {
+          "id": "PCcK92FAzwo",
+          "titre": "Kopfrechnen - superschnell - genialer Rechentrick | Lehrerschmidt",
+          "chaine": "Lehrerschmidt",
+          "vues": "5,9 Mio. Aufrufe",
+          "date": "vor 10 Jahren",
+          "duree": "1:53",
+          "avatar": "https://yt3.ggpht.com/UyZNd_1wpswHfD461v_saXO6_nuxm4-C5TRz3PClMyBblASW2nOnMPXpUapKZJvXg47V198f6w=s176-c-k-c0x00ffffff-no-rj"
+        }
+      },
+      "it": {
+        "titre": [
+          "CALCOLO",
+          "MENTALE"
+        ],
+        "video": {
+          "id": "K52AtgQhdDo",
+          "titre": "Calcolo Mentale Rapido - Addizioni e Sottrazioni",
+          "chaine": "Luigi Manca",
+          "vues": "243K visualizzazioni",
+          "date": "4 anni fa",
+          "duree": "10:41",
+          "avatar": "https://yt3.ggpht.com/NkJAVDX0NxKjaWBQLlwbnBVS7FR3iTCWPmPGFlwxEi_vthjAVJ-uptIz9Jssd-eTNlZbt8Y-Iw=s176-c-k-c0x00ffffff-no-rj"
+        }
+      },
+      "pt-BR": {
+        "titre": [
+          "CÁLCULO",
+          "MENTAL"
+        ],
+        "video": {
+          "id": "6O5zYJ7N-6g",
+          "titre": "DICAS e MACETES de CÁLCULO MENTAL",
+          "chaine": "Maike Anthony",
+          "vues": "49 mil visualizações",
+          "date": "há 3 anos",
+          "duree": "22:10",
+          "avatar": "https://yt3.ggpht.com/-0nhfCAj9OBaqeBLYhlIxAWX_Vqtg_PBU1GY1aPYRlA-THQJrD5IYmglfKCSSTF8Yj1PcMgHFPo=s176-c-k-c0x00ffffff-no-rj"
+        }
+      },
+      "es-419": {
+        "titre": [
+          "CÁLCULO",
+          "MENTAL"
+        ],
+        "video": {
+          "id": "L7iRlOnEdZc",
+          "titre": "Calcula Más Rápido que una Calculadora 🧮",
+          "chaine": "Matemáticas con Juan",
+          "vues": "1.6 M de vistas",
+          "date": "hace 1 año",
+          "duree": "12:14",
+          "avatar": "https://yt3.ggpht.com/Fyjo8CIATVw9DU0cWweSMWObo47mpxvOlrc_jw9fWM8DiSDTyG8glEOvsAwHwkV85HXIOHZP=s176-c-k-c0x00ffffff-no-rj"
+        }
+      },
+      "fr": {
+        "titre": [
+          "CALCULE",
+          "DE TÊTE"
+        ],
+        "video": {
+          "id": "i1YQnh9fcKk",
+          "titre": "Calculer 98 x 97 EN 10 SECONDES 😎",
+          "chaine": "Hedacademy",
+          "vues": "1,3 M de vues",
+          "date": "il y a 4 ans",
+          "duree": "8:00",
+          "avatar": "https://yt3.ggpht.com/tjiQ1W7LGI0KKR9qZ-LUc5nk-b5bba9QwqzPJ2vpHupBVwpYPO2SsAt0uUyz2CBya98JbpM-LQ=s176-c-k-c0x00ffffff-no-rj"
+        }
+      },
+      "es": {
+        "titre": [
+          "CÁLCULO",
+          "MENTAL"
+        ],
+        "video": {
+          "id": "M3u7yWoNqSA",
+          "titre": "🤯Cómo MULTIPLICAR en 3 SEGUNDOS (de forma MENTAL) | TRUCOS para el examen de admisión",
+          "chaine": "Profe Nicolos - Especialista en admisiones",
+          "vues": "5 M de visualizaciones",
+          "date": "hace 3 años",
+          "duree": "10:57",
+          "avatar": "https://yt3.ggpht.com/4zcjS0Yf9gsZUTIrO3MvAtglvRnEr1IdvhpCA9wQbds9yLUCBmq5geVk1MdK1AiM4X1okCjN9Q=s176-c-k-c0x00ffffff-no-rj"
+        }
+      },
+      "cs": {
+        "titre": [
+          "POČÍTEJ",
+          "Z HLAVY"
+        ],
+        "video": {
+          "id": "Fgf-pXLRZFE",
+          "titre": "Násobení velkých čísel bez kalkulačky",
+          "chaine": "Broker Consulting - Palmovka",
+          "vues": "21 tis. zhlédnutí",
+          "date": "před 12 lety",
+          "duree": "1:17",
+          "avatar": "https://yt3.ggpht.com/ytc/AIdro_mbgPeUYpNkhx94ykDihqq6xHtIVu8yfYGt-Fl1O2Uj3A=s176-c-k-c0x00ffffff-no-rj"
+        }
+      },
+      "sk": {
+        "titre": [
+          "POČÍTAJ",
+          "SPAMÄTI"
+        ],
+        "video": {
+          "id": "iot6plSItgk",
+          "titre": "Druhá odmocnina ľubovoľného čísla spamäti? Ako na to...",
+          "chaine": "Rudolf Zrebny",
+          "vues": "1 tis. zhliadnutí",
+          "date": "pred 8 rokmi",
+          "duree": "3:49",
+          "avatar": "https://yt3.ggpht.com/ytc/AIdro_kOjeshHGtcp02i_t2PD7Hs2xvdBL3ptfptd7uFoWBokAc=s176-c-k-c0x00ffffff-no-rj"
+        }
+      },
+      "hr": {
+        "titre": [
+          "RAČUNAJ",
+          "BEZ KALKULATORA"
+        ],
+        "video": {
+          "id": "3gUwyWp8R2c",
+          "titre": "Kako množiti pomoću prstiju?",
+          "chaine": "e-kako portal",
+          "vues": "349 tis. pregleda",
+          "date": "prije 14 godina",
+          "duree": "1:06",
+          "avatar": "https://yt3.ggpht.com/ytc/AIdro_m3nrvanl1fBQ5e2hBstn7MLCL1-8oDYsAKgEE-SwRqgMA=s176-c-k-c0x00ffffff-no-rj"
+        }
+      },
+      "sl": {
+        "titre": [
+          "RAČUNAJ",
+          "NA PAMET"
+        ],
+        "video": {
+          "id": "xTeYk03a_zg",
+          "titre": "MATEMATIČNI TRIK 2: Hitro množenje - SUPER NA IZI 😁",
+          "chaine": "Mata na izi",
+          "vues": "1,4 tis. ogledov",
+          "date": "pred 6 leti",
+          "duree": "5:07",
+          "avatar": "https://yt3.ggpht.com/ytc/AIdro_nABnDwrhOe4BkBEB8a7HzElW4zEuAbJfcc_9cypT1_TA=s176-c-k-c0x00ffffff-no-rj"
+        }
+      },
+      "hu": {
+        "titre": [
+          "SZÁMOLJ",
+          "FEJBEN"
+        ],
+        "video": {
+          "id": "nDuP5BjmUI4",
+          "titre": "Fejben számolós kivonás",
+          "chaine": "Zseni Leszek",
+          "vues": "13 E megtekintés",
+          "date": "12 évvel ezelőtt",
+          "duree": "4:43",
+          "avatar": "https://yt3.ggpht.com/ytc/AIdro_knM-tFq2fzW_iySbYQbJhNN_GFv6m3e5QFPStJ_2kb2vg=s176-c-k-c0x00ffffff-no-rj"
+        }
+      },
+      "nl": {
+        "titre": [
+          "REKEN",
+          "UIT JE HOOFD"
+        ],
+        "video": {
+          "id": "Kvfn2x_J3JI",
+          "titre": "Hoe reken je sneller dan een rekenmachine?",
+          "chaine": "Mathastic",
+          "vues": "1,8K weergaven",
+          "date": "1 jaar geleden",
+          "duree": "2:59",
+          "avatar": "https://yt3.ggpht.com/7H_i55xXJqkFUXUTvgJemZEVHlLo8Z_mLFNahv9mCokt7Bmf5HY7kdf1x5OeJBf2Iji5UvQ2oyE=s176-c-k-c0x00ffffff-no-rj"
+        }
+      },
+      "pl": {
+        "titre": [
+          "LICZ",
+          "W PAMIĘCI"
+        ],
+        "video": {
+          "id": "2KfXJ1LerYM",
+          "titre": "TRICK 1: Błyskawiczne MNOŻENIE w pamięci liczb dwucyfrowych (97 i 96)",
+          "chaine": "MatboyTV",
+          "vues": "33 tys. wyświetleń",
+          "date": "8 lat temu",
+          "duree": "2:03",
+          "avatar": "https://yt3.ggpht.com/ytc/AIdro_lIxZ4ksPoVT-yM2uGgGlTvllxN7hOsbmAeGgCc_MSUdA=s176-c-k-c0x00ffffff-no-rj"
+        }
+      },
+      "ro": {
+        "titre": [
+          "CALCULEAZĂ",
+          "MINTAL"
+        ],
+        "video": {
+          "id": "O4fPzG46MsA",
+          "titre": "Truc de calcul mintal-inmultirea cu 11",
+          "chaine": "PROFA DE MATE",
+          "vues": "451 de vizionări",
+          "date": "acum 6 ani",
+          "duree": "0:33",
+          "avatar": "https://yt3.ggpht.com/RH3ayZX1bPEhnI2IX0jgR7aVa4ngY5bc0Dt7eOJsLUm6py4ewbtD_0ZmBr6igc4JpwtJtl-1bw=s176-c-k-c0x00ffffff-no-rj"
+        }
+      },
+      "sv": {
+        "titre": [
+          "RÄKNA",
+          "I HUVUDET"
+        ],
+        "video": {
+          "id": "bghGMaozj5A",
+          "titre": "Snabb Multiplikation | Trick - Huvudräkning Tips",
+          "chaine": "Klar Kunskap",
+          "vues": "5 145 visningar",
+          "date": "för 6 år sen",
+          "duree": "6:49",
+          "avatar": "https://yt3.ggpht.com/ytc/AIdro_nbAIoqzcOyU3YnoaRsP14GUxOhhhiwxoF4QATurbo2JA=s176-c-k-c0x00ffffff-no-rj"
+        }
+      },
+      "tr": {
+        "titre": [
+          "ZİHNİNDEN",
+          "HESAPLA"
+        ],
+        "video": {
+          "id": "VEprphPmLoY",
+          "titre": "AŞIRI Hızlı Nasıl HESAPLAMA Yapılır? 🔢⚡(Zihinden Yapacağın 5 İşlem Hilesi!)",
+          "chaine": "Tinko",
+          "vues": "259 B görüntüleme",
+          "date": "1 ay önce",
+          "duree": "8:58",
+          "avatar": "https://yt3.ggpht.com/gSCyvKIg29AcMEcmVBZBlAfffmtjT3mSgYo3FV-cPjjDHWPHDHChEWDDVs_jj0DUuOe76myeC8o=s176-c-k-c0x00ffffff-no-rj"
+        }
+      },
+      "fi": {
+        "titre": [
+          "LASKE",
+          "PÄÄSSÄ"
+        ],
+        "video": {
+          "id": "Un6bbCa4ssc",
+          "titre": "Päässälaskutekniikoita",
+          "chaine": "Yommat!",
+          "vues": "12 t. katselukertaa",
+          "date": "10 vuotta sitten",
+          "duree": "7.04",
+          "avatar": "https://yt3.ggpht.com/ytc/AIdro_llccKjcqAbfTHarL4sJaiiUH7-tbfFRSVXxRsB3VFhdw=s176-c-k-c0x00ffffff-no-rj"
+        }
+      },
+      "no": {
+        "titre": [
+          "REGN PROSENT",
+          "I HODET"
+        ],
+        "video": {
+          "id": "Ag4oANLd5ds",
+          "titre": "Regne prosent ved bruk av hoderegning",
+          "chaine": "Frode Abila Fosse",
+          "vues": "1,6k avspillinger",
+          "date": "for 5 år siden",
+          "duree": "6:09",
+          "avatar": "https://yt3.ggpht.com/rhmwdFSfoDp23_OPj2o52USzNZj6ioDH7d_M_ab_BE9eIv4BJI_j45DLdKrFtY_8CaCNr03TWg=s176-c-k-c0x00ffffff-no-rj"
+        }
+      }
+    },
+    {
+      "type": "etape",
+      "en": {
+        "titre": [
+          "SPEED",
+          "READING"
+        ],
+        "video": {
+          "id": "xiTK523Ot5U",
+          "titre": "Learn How To Speed Read - Best Speed Reading Techniques",
+          "chaine": "Ron White Memory Expert - Memory Training & Brain Training",
+          "vues": "1.3M views",
+          "date": "10 years ago",
+          "duree": "4:46",
+          "avatar": "https://yt3.ggpht.com/ytc/AIdro_nw8c0VMj8E_xfwYPZdw9reBaHZpBbS0D-bfnjVNKnfnQ=s176-c-k-c0x00ffffff-no-rj"
+        }
+      },
+      "de": {
+        "titre": [
+          "SCHNELL",
+          "LESEN"
+        ],
+        "video": {
+          "id": "wJTdgimaRLE",
+          "titre": "Kann man Schnelllesen trainieren? | Quarks Dimension Ralph",
+          "chaine": "Quarks Dimension Ralph",
+          "vues": "492.003 Aufrufe",
+          "date": "vor 3 Jahren",
+          "duree": "12:02",
+          "avatar": "https://yt3.ggpht.com/TWwkTB8iRu6fJXo0cHUkHMVghpV1j3jCIdyRaAaQMhywwWKcNr-R-Fqc9Uxrhxy8HzYZt0Wjxg=s176-c-k-c0x00ffffff-no-rj"
+        }
+      },
+      "it": {
+        "titre": [
+          "LETTURA",
+          "VELOCE"
+        ],
+        "video": {
+          "id": "QOhb1bZZ4jQ",
+          "titre": "[LETTURA VELOCE] - 4 Tecniche per leggere un Libro al giorno",
+          "chaine": "Metodo Universitario",
+          "vues": "137K visualizzazioni",
+          "date": "8 anni fa",
+          "duree": "2:33",
+          "avatar": "https://yt3.ggpht.com/Pqc4t5zE0OLJ9LNlxB-m9_PDSogTXTaWsiAhyDsxxp6D7IAIvcBQ-e8iS40ld460Y-JwKy5gXvE=s176-c-k-c0x00ffffff-no-rj"
+        }
+      },
+      "pt-BR": {
+        "titre": [
+          "LEITURA",
+          "DINÂMICA"
+        ],
+        "video": {
+          "id": "eTLlzBIHOQU",
+          "titre": "Leitura Dinâmica e Memorização ( Técnica para aprender mais )",
+          "chaine": "Renato Alves Memorização",
+          "vues": "1,6 mi visualizações",
+          "date": "há 6 anos",
+          "duree": "10:29",
+          "avatar": "https://yt3.ggpht.com/YMt7kHoEllBVJFS8a2gBbW0N1MPlaigbjDIqTtDzVmYWxgBHhutw0QChaY9YgKRRU9jWMlL3vA=s176-c-k-c0x00ffffff-no-rj"
+        }
+      },
+      "es-419": {
+        "titre": [
+          "LECTURA",
+          "RÁPIDA"
+        ],
+        "video": {
+          "id": "NxHyGzFCpKQ",
+          "titre": "La Mejor Técnica de Lectura Rápida 📖 [Apréndela en 10 minutos]🤩",
+          "chaine": "Fernando Fernández Fernández",
+          "vues": "666 k vistas",
+          "date": "hace 7 años",
+          "duree": "6:47",
+          "avatar": "https://yt3.ggpht.com/CuhDZCLull2nwLiynAaQNX3g3tbb8On9caFcjkhv_vfbVyJgkX7BB1gbO44wNNTwHUYX-8uxcg=s176-c-k-c0x00ffffff-no-rj"
+        }
+      },
+      "fr": {
+        "titre": [
+          "LIS PLUS",
+          "VITE"
+        ],
+        "video": {
+          "id": "RC5PpuXsYas",
+          "titre": "La Méthode de LECTURE RAPIDE : Apprends à Lire Deux Fois Plus Vite ! ⏰",
+          "chaine": "Les Sherpas - Étudiants",
+          "vues": "335 k vues",
+          "date": "il y a 7 ans",
+          "duree": "4:47",
+          "avatar": "https://yt3.ggpht.com/IiRySU74h5eZiyGwa8B-c4uk3GoMgEIS95YIJeGTvvjIY2Mqk7oLo7qoIgvwFRAO1SVYDWIF=s176-c-k-c0x00ffffff-no-rj"
+        }
+      },
+      "es": {
+        "titre": [
+          "LECTURA",
+          "RÁPIDA"
+        ],
+        "video": {
+          "id": "NxHyGzFCpKQ",
+          "titre": "La Mejor Técnica de Lectura Rápida 📖 [Apréndela en 10 minutos]🤩",
+          "chaine": "Fernando Fernández Fernández",
+          "vues": "668 K visualizaciones",
+          "date": "hace 7 años",
+          "duree": "6:47",
+          "avatar": "https://yt3.ggpht.com/CuhDZCLull2nwLiynAaQNX3g3tbb8On9caFcjkhv_vfbVyJgkX7BB1gbO44wNNTwHUYX-8uxcg=s176-c-k-c0x00ffffff-no-rj"
+        }
+      },
+      "cs": {
+        "titre": [
+          "NAUČ SE",
+          "RYCHLOČTENÍ"
+        ],
+        "video": {
+          "id": "9SjsOybl344",
+          "titre": "Rychločtení",
+          "chaine": "metalearning_cz",
+          "vues": "64 tis. zhlédnutí",
+          "date": "před 11 lety",
+          "duree": "8:37",
+          "avatar": "https://yt3.ggpht.com/sklMeGpRbBfRiYj67_fL9jmzhEbYcMHrumLEuA0QpMp05Bok0I0nPKkYcOejSsfnAHIbVRmuWA=s176-c-k-c0x00ffffff-no-rj"
+        }
+      },
+      "sk": {
+        "titre": [
+          "NAUČ SA",
+          "RÝCHLOČÍTANIE"
+        ],
+        "video": {
+          "id": "piB-PshUGWA",
+          "titre": "Ako čítať RÝCHLEJŠIE",
+          "chaine": "Dejepis Inak",
+          "vues": "69 tis. zhliadnutí",
+          "date": "pred 7 rokmi",
+          "duree": "10:46",
+          "avatar": "https://yt3.ggpht.com/ytc/AIdro_mBhPYPYBuXMMfPWSRC6JZOBAV6bf_dcjVoY-LR2lUzLFw=s176-c-k-c0x00ffffff-no-rj"
+        }
+      },
+      "hr": {
+        "titre": [
+          "BRZO",
+          "ČITANJE"
+        ],
+        "video": {
+          "id": "KJgIWFtIUag",
+          "titre": "TEHNIKE BRZO ČITANJE - Uvod u moć brzog čitanja",
+          "chaine": "tutor up",
+          "vues": "16 tis. pregleda",
+          "date": "prije 5 godina",
+          "duree": "16:32",
+          "avatar": "https://yt3.ggpht.com/ytc/AIdro_nUvGzq6RJowVQH8tRF4ncA-E33U0zfcbsQh4pHqr0QBg=s176-c-k-c0x00ffffff-no-rj"
+        }
+      },
+      "sl": {
+        "titre": [
+          "HITRO",
+          "BRANJE"
+        ],
+        "video": {
+          "id": "K5g_J9lq7PQ",
+          "titre": "Tečaj hitrega branja",
+          "chaine": "Gabrijel Krizman",
+          "vues": "479 ogledov",
+          "date": "pred 15 leti",
+          "duree": "0:22",
+          "avatar": "https://yt3.ggpht.com/ytc/AIdro_kRSNfTPwo7hSRyJkz8W29B5VoxNOLoLC9xjxedr8VyQA=s176-c-k-c0x00ffffff-no-rj"
+        }
+      },
+      "hu": {
+        "titre": [
+          "TANULJ",
+          "GYORSOLVASÁST"
+        ],
+        "video": {
+          "id": "L87NLyz1FpY",
+          "titre": "Egy könyv egy óra alatt? - Villámolvasás! - Működik?",
+          "chaine": "Tanulom Magam",
+          "vues": "109 E megtekintés",
+          "date": "8 évvel ezelőtt",
+          "duree": "17:08",
+          "avatar": "https://yt3.ggpht.com/ytc/AIdro_mk4-sIgdbmYJ9OxCU5-01xr8j-pdnrKsVK50fEZAft5w=s176-c-k-c0x00ffffff-no-rj"
+        }
+      },
+      "nl": {
+        "titre": [
+          "SNEL",
+          "LEZEN"
+        ],
+        "video": {
+          "id": "q2bFmtpvdCw",
+          "titre": "Skills booster | Sneller lezen",
+          "chaine": "Utrecht University",
+          "vues": "2,7K weergaven",
+          "date": "3 jaar geleden",
+          "duree": "1:49",
+          "avatar": "https://yt3.ggpht.com/MI1A0hpMsLtlxCvHcAojzlqbsKg8s4Hr0fAXBTjGvJcFL2EWOzPPG04t_YfnKsKD4hEz7L05=s176-c-k-c0x00ffffff-no-rj"
+        }
+      },
+      "pl": {
+        "titre": [
+          "SZYBKIE",
+          "CZYTANIE"
+        ],
+        "video": {
+          "id": "WL7ZVwN76sY",
+          "titre": "TECHNIKI SZYBKIEGO CZYTANIA. CZY WARTO CZYTAĆ 1 KSIĄŻKĘ NA GODZINĘ?",
+          "chaine": "Przeciętny Człowiek",
+          "vues": "113 tys. wyświetleń",
+          "date": "9 lat temu",
+          "duree": "7:51",
+          "avatar": "https://yt3.ggpht.com/ytc/AIdro_lwZtzflFpP0qhUiZtsM11LR01co0oSv34IMczHFgDw_A=s176-c-k-c0x00ffffff-no-rj"
+        }
+      },
+      "ro": {
+        "titre": [
+          "CITIRE",
+          "RAPIDĂ"
+        ],
+        "video": {
+          "id": "Y9cN3yiu6Zc",
+          "titre": "Citire rapida | 4 Tehnici de citire rapida",
+          "chaine": "Beni Rusu",
+          "vues": "11 K de vizionări",
+          "date": "acum 5 ani",
+          "duree": "4:21",
+          "avatar": "https://yt3.ggpht.com/ytc/AIdro_kCvLs9WlREgio2pKoA0b2ZFX6-K8puTHpTncke1PodMtw=s176-c-k-c0x00ffffff-no-rj"
+        }
+      },
+      "sv": {
+        "titre": [
+          "LÄS",
+          "SNABBARE"
+        ],
+        "video": {
+          "id": "GNbzK9S98aI",
+          "titre": "8. Studieteknik - Om snabbläsning",
+          "chaine": "Campus Gotland",
+          "vues": "18 813 visningar",
+          "date": "för 12 år sen",
+          "duree": "26:46",
+          "avatar": "https://yt3.ggpht.com/ytc/AIdro_nBn8IYR0842B14LeCK9OG6vy3d2fBqmZnP57oKrWSjMQ=s176-c-k-c0x00ffffff-no-rj"
+        }
+      },
+      "tr": {
+        "titre": [
+          "HIZLI",
+          "OKUMA"
+        ],
+        "video": {
+          "id": "DTG0rS8j3y0",
+          "titre": "HIZLI OKUMA TEKNİKLERİ - ANLAYARAK HIZLI OKUMA - BÖLÜM 1",
+          "chaine": "Haluk TATAR",
+          "vues": "1,2 Mn görüntüleme",
+          "date": "6 yıl önce",
+          "duree": "17:01",
+          "avatar": "https://yt3.ggpht.com/uCS_szCsKpaaeM7TVqjdNR9kuNbPv8nEtQxZ4m3mvrvKE_dX0l7_LQagL0coh-AX0pscoWTLPA=s176-c-k-c0x00ffffff-no-rj"
+        }
+      },
+      "fi": {
+        "titre": [
+          "LUE",
+          "NOPEAMMIN"
+        ],
+        "video": {
+          "id": "U8IbLTBuEXg",
+          "titre": "Pikalukeminen I, 20172",
+          "chaine": "Ilkka Liukas",
+          "vues": "2 t. katselukertaa",
+          "date": "9 vuotta sitten",
+          "duree": "2.47",
+          "avatar": "https://yt3.ggpht.com/ytc/AIdro_l9eP2DubxGqWrnoBD9xLCpqSFq0S7tES0l_sdqEjFQAA=s176-c-k-c0x00ffffff-no-rj"
+        }
+      },
+      "no": {
+        "titre": [
+          "LES",
+          "RASKERE"
+        ],
+        "video": {
+          "id": "yQGJ3sAIkhA",
+          "titre": "HurtigLesing - Hvordan lese gjennom pensum tre ganger i løpet av en halv time",
+          "chaine": "ToppkarakterSystemet",
+          "vues": "1,5k avspillinger",
+          "date": "for 13 år siden",
+          "duree": "1:49",
+          "avatar": "https://yt3.ggpht.com/ytc/AIdro_l-ZQzSrtHqn2buxWW25S4TOcF65AzQLHd01DzS-kwC9A=s176-c-k-c0x00ffffff-no-rj"
+        }
+      }
+    },
+    {
+      "type": "etape",
+      "app": "sophia",
+      "en": {
+        "titre": [
+          "KNOW A BIT",
+          "OF EVERYTHING"
+        ],
+        "carte": {
+          "nom": "SOPHIA",
+          "texte": [
+            "5 minutes a day",
+            "to know a bit about everything."
+          ]
+        }
+      },
+      "de": {
+        "titre": [
+          "VON ALLEM",
+          "ETWAS WISSEN"
+        ],
+        "carte": {
+          "nom": "SOPHIA",
+          "texte": [
+            "5 Minuten am Tag,",
+            "um von allem etwas zu wissen."
+          ]
+        }
+      },
+      "it": {
+        "titre": [
+          "SAPERE UN PO'",
+          "DI TUTTO"
+        ],
+        "carte": {
+          "nom": "SOPHIA",
+          "texte": [
+            "5 minuti al giorno",
+            "per sapere un po' di tutto."
+          ]
+        }
+      },
+      "pt-BR": {
+        "titre": [
+          "SABER UM POUCO",
+          "DE TUDO"
+        ],
+        "carte": {
+          "nom": "SOPHIA",
+          "texte": [
+            "5 minutos por dia",
+            "para saber um pouco de tudo."
+          ]
+        }
+      },
+      "es-419": {
+        "titre": [
+          "SABER UN POCO",
+          "DE TODO"
+        ],
+        "carte": {
+          "nom": "SOPHIA",
+          "texte": [
+            "5 minutos al día",
+            "para saber un poco de todo."
+          ]
+        }
+      },
+      "fr": {
+        "titre": [
+          "SAVOIR UN PEU",
+          "DE TOUT"
+        ],
+        "carte": {
+          "nom": "SOPHIA",
+          "texte": [
+            "5 minutes par jour",
+            "pour savoir un peu de tout."
+          ]
+        }
+      },
+      "es": {
+        "titre": [
+          "SABER UN POCO",
+          "DE TODO"
+        ],
+        "carte": {
+          "nom": "SOPHIA",
+          "texte": [
+            "5 minutos al día",
+            "para saber un poco de todo."
+          ]
+        }
+      },
+      "cs": {
+        "titre": [
+          "VĚZ TROCHU",
+          "O VŠEM"
+        ],
+        "carte": {
+          "nom": "SOPHIA",
+          "texte": [
+            "5 minut denně",
+            "a víš trochu o všem."
+          ]
+        }
+      },
+      "sk": {
+        "titre": [
+          "VEDZ TROCHU",
+          "O VŠETKOM"
+        ],
+        "carte": {
+          "nom": "SOPHIA",
+          "texte": [
+            "5 minút denne",
+            "a vieš trochu o všetkom."
+          ]
+        }
+      },
+      "hr": {
+        "titre": [
+          "ZNAJ PONEŠTO",
+          "O SVEMU"
+        ],
+        "carte": {
+          "nom": "SOPHIA",
+          "texte": [
+            "5 minuta dnevno",
+            "da znaš ponešto o svemu."
+          ]
+        }
+      },
+      "sl": {
+        "titre": [
+          "VEDI MALO",
+          "O VSEM"
+        ],
+        "carte": {
+          "nom": "SOPHIA",
+          "texte": [
+            "5 minut na dan",
+            "da veš malo o vsem."
+          ]
+        }
+      },
+      "hu": {
+        "titre": [
+          "TUDJ MINDENRŐL",
+          "EGY KICSIT"
+        ],
+        "carte": {
+          "nom": "SOPHIA",
+          "texte": [
+            "napi 5 perc,",
+            "hogy mindenről tudj egy kicsit."
+          ]
+        }
+      },
+      "nl": {
+        "titre": [
+          "WEET VAN ALLES",
+          "EEN BEETJE"
+        ],
+        "carte": {
+          "nom": "SOPHIA",
+          "texte": [
+            "5 minuten per dag",
+            "om van alles iets te weten."
+          ]
+        }
+      },
+      "pl": {
+        "titre": [
+          "WIEDZ TROCHĘ",
+          "O WSZYSTKIM"
+        ],
+        "carte": {
+          "nom": "SOPHIA",
+          "texte": [
+            "5 minut dziennie,",
+            "by wiedzieć trochę o wszystkim."
+          ]
+        }
+      },
+      "ro": {
+        "titre": [
+          "ȘTII CÂTE PUȚIN",
+          "DIN TOATE"
+        ],
+        "carte": {
+          "nom": "SOPHIA",
+          "texte": [
+            "5 minute pe zi",
+            "ca să știi câte puțin din toate."
+          ]
+        }
+      },
+      "sv": {
+        "titre": [
+          "KAN LITE",
+          "OM ALLT"
+        ],
+        "carte": {
+          "nom": "SOPHIA",
+          "texte": [
+            "5 minuter om dagen",
+            "för att kunna lite om allt."
+          ]
+        }
+      },
+      "tr": {
+        "titre": [
+          "HER ŞEYDEN",
+          "BİRAZ BİL"
+        ],
+        "carte": {
+          "nom": "SOPHIA",
+          "texte": [
+            "günde 5 dakika,",
+            "her şeyden biraz bilmek için."
+          ]
+        }
+      },
+      "fi": {
+        "titre": [
+          "TIEDÄ VÄHÄN",
+          "KAIKESTA"
+        ],
+        "carte": {
+          "nom": "SOPHIA",
+          "texte": [
+            "5 minuuttia päivässä",
+            "tietääksesi vähän kaikesta."
+          ]
+        }
+      },
+      "no": {
+        "titre": [
+          "KUNNE LITT",
+          "OM ALT"
+        ],
+        "carte": {
+          "nom": "SOPHIA",
+          "texte": [
+            "5 minutter om dagen",
+            "for å kunne litt om alt."
+          ]
+        }
+      }
+    },
+    {
+      "type": "etape",
+      "en": {
+        "titre": [
+          "TYPE",
+          "FASTER"
+        ],
+        "video": {
+          "id": "QAb3ATOpBpE",
+          "titre": "How To Type Faster (Tips for every stage 0  - 50 - 100 - 150 WPM)",
+          "chaine": "Mr Chops",
+          "vues": "3.8M views",
+          "date": "3 years ago",
+          "duree": "4:16",
+          "avatar": "https://yt3.ggpht.com/KUH-ABz1GGHM2AE4B4z5fwmBtP3I1zpx0dZAWoh8eWHuOv8GX9S0w66mbK2qg-B5-mS6LfKr7w=s176-c-k-c0x00ffffff-no-rj"
+        }
+      },
+      "de": {
+        "titre": [
+          "SCHNELLER",
+          "TIPPEN"
+        ],
+        "video": {
+          "id": "6pKYundAnPs",
+          "titre": "10 Finger System für Anfänger: So startest DU durch!",
+          "chaine": "TechnikTapes",
+          "vues": "95.430 Aufrufe",
+          "date": "vor 2 Jahren",
+          "duree": "5:27",
+          "avatar": "https://yt3.ggpht.com/m2B31Ev7DsPbwkTVibKEElQKxWiFY4WjhU_Y8g9OgDbwKPunLty8PvBcRw5P1inZm8jVFGVUqw=s176-c-k-c0x00ffffff-no-rj"
+        }
+      },
+      "it": {
+        "titre": [
+          "SCRIVI PIÙ VELOCE",
+          "SULLA TASTIERA"
+        ],
+        "video": {
+          "id": "l14AKiMg7As",
+          "titre": "Corso di dattilografia. Lezione 1. Impariamo a scrivere con 10 dita sulla tastiera e velocemente!",
+          "chaine": "Stefania Scotto",
+          "vues": "163K visualizzazioni",
+          "date": "5 anni fa",
+          "duree": "3:48",
+          "avatar": "https://yt3.ggpht.com/ytc/AIdro_lMESA02bYzIcrMG2ODgt66LviNgeUZTF-kZSiYIu2E=s176-c-k-c0x00ffffff-no-rj"
+        }
+      },
+      "pt-BR": {
+        "titre": [
+          "DIGITE MAIS",
+          "RÁPIDO"
+        ],
+        "video": {
+          "id": "fkthK6lViCQ",
+          "titre": "3 dicas para DIGITAR mais RÁPIDO | 130 palavras por minuto",
+          "chaine": "Wesley Folly 3.0",
+          "vues": "271 mil visualizações",
+          "date": "há 3 anos",
+          "duree": "9:33",
+          "avatar": "https://yt3.ggpht.com/ESKXuw88XoOjXwswJvGQtYurvgpW0vpfPtflhWv6QEJefCuj_cVBDUlR0_TRYXvgbErJ6oM0Sg=s176-c-k-c0x00ffffff-no-rj"
+        }
+      },
+      "es-419": {
+        "titre": [
+          "ESCRIBE MÁS RÁPIDO",
+          "EN EL TECLADO"
+        ],
+        "video": {
+          "id": "CnI-f_8jrqg",
+          "titre": "Cómo Escribir Rápido en el Teclado de la Computadora y Aprender a Tipear | Curso de Mecanografía 1",
+          "chaine": "James Van der Lust",
+          "vues": "1.6 M de vistas",
+          "date": "hace 6 años",
+          "duree": "10:19",
+          "avatar": "https://yt3.ggpht.com/ytc/AIdro_nyy23hwLMlY42xyjm-C5sdkWxIhBzvnnI-gMz3tiBS0mY=s176-c-k-c0x00ffffff-no-rj"
+        }
+      },
+      "fr": {
+        "titre": [
+          "TAPE PLUS VITE",
+          "AU CLAVIER"
+        ],
+        "video": {
+          "id": "ZM67WSxg1rI",
+          "titre": "Comment taper plus vite au clavier en 7 jours",
+          "chaine": "Derrière La Bulle",
+          "vues": "104 k vues",
+          "date": "il y a 4 ans",
+          "duree": "4:53",
+          "avatar": "https://yt3.ggpht.com/2M1ddd4s40By-kRLRL4NMgECzH1aMA4EzXMv-zDN1bgHA7f8WU710R6xdmm0Al36YWcYk7A484U=s176-c-k-c0x00ffffff-no-rj"
+        }
+      },
+      "es": {
+        "titre": [
+          "ESCRIBE MÁS RÁPIDO",
+          "EN EL TECLADO"
+        ],
+        "video": {
+          "id": "tz0MvAiej0A",
+          "titre": "Cómo Escribir SÚPER Rápido en el Teclado (116 Palabras Por Minuto)",
+          "chaine": "Miguel Meza",
+          "vues": "878 K visualizaciones",
+          "date": "hace 5 años",
+          "duree": "15:05",
+          "avatar": "https://yt3.ggpht.com/ytc/AIdro_l4CBJT1nfJ5HAfnDsi3-DUKZF8q49kdSuKISt0yDYxbw=s176-c-k-c0x00ffffff-no-rj"
+        }
+      },
+      "cs": {
+        "titre": [
+          "PIŠ",
+          "RYCHLEJI"
+        ],
+        "video": {
+          "id": "GQ7b8hCtDwY",
+          "titre": "Psaní všemi deseti prsty   prstoklad",
+          "chaine": "Radek Němec",
+          "vues": "24 tis. zhlédnutí",
+          "date": "před 5 lety",
+          "duree": "3:25",
+          "avatar": "https://yt3.ggpht.com/ytc/AIdro_lyMK8HgEXvZhAKDyD3iahDQhbOQN55Hx4T8nog8Vw=s176-c-k-c0x00ffffff-no-rj"
+        }
+      },
+      "sk": {
+        "titre": [
+          "PÍŠ",
+          "RÝCHLEJŠIE"
+        ],
+        "video": {
+          "id": "6r3uHGG7Ptw",
+          "titre": "Písanie 10 prstami po klávesnici | Strojopis",
+          "chaine": "Informatika s Mišom",
+          "vues": "10 tis. zhliadnutí",
+          "date": "pred 5 rokmi",
+          "duree": "12:22",
+          "avatar": "https://yt3.ggpht.com/ytc/AIdro_lixyBioJEsikHNHJrUw1tQvo-ajc92l5k9ncSa_RwDCA=s176-c-k-c0x00ffffff-no-rj"
+        }
+      },
+      "hr": {
+        "titre": [
+          "TIPKAJ",
+          "BRŽE"
+        ],
+        "video": {
+          "id": "-532TZK1gPg",
+          "titre": "Nepravilno i pravilno tipkanje - tečaj daktilografije",
+          "chaine": "Hrvatsko stenografsko društvo",
+          "vues": "4,7 tis. pregleda",
+          "date": "prije 4 godine",
+          "duree": "1:42",
+          "avatar": "https://yt3.ggpht.com/ytc/AIdro_m38OLzeN4gzElD9Guc12fDI2MkYHIeMJRvQW_o1dvoSg=s176-c-k-c0x00ffffff-no-rj"
+        }
+      },
+      "sl": {
+        "titre": [
+          "TIPKAJ",
+          "HITREJE"
+        ],
+        "video": {
+          "id": "ZZGbCt2AZu0",
+          "titre": "Učenje tipkanja: Izbira programa in osnovne nastavitve",
+          "chaine": "pojasni_si",
+          "vues": "1 tis. ogledov",
+          "date": "pred 5 leti",
+          "duree": "1:22",
+          "avatar": "https://yt3.ggpht.com/ytc/AIdro_lWk7keXWyUVXarqyPazo-PjLGHjAq4pGKKkx2MSd4=s176-c-k-c0x00ffffff-no-rj"
+        }
+      },
+      "hu": {
+        "titre": [
+          "GÉPELJ",
+          "GYORSABBAN"
+        ],
+        "video": {
+          "id": "VwFj8mpsRj0",
+          "titre": "A Tíz Ujjas Gépelésről",
+          "chaine": "KOMTUBE",
+          "vues": "1,1 E megtekintés",
+          "date": "4 évvel ezelőtt",
+          "duree": "6:11",
+          "avatar": "https://yt3.ggpht.com/3SgwUKiCRq9UkBWYR3ZRBwZOg_sxhLacwY2Umqyiw5Iyh7BaizQgRfll0rQuyJlU2H3D9NAh=s176-c-k-c0x00ffffff-no-rj"
+        }
+      },
+      "nl": {
+        "titre": [
+          "TYP",
+          "SNELLER"
+        ],
+        "video": {
+          "id": "i2o_WBSbVzM",
+          "titre": "Typen met tien vingers",
+          "chaine": "SeniorWeb Nederland",
+          "vues": "53K weergaven",
+          "date": "12 jaar geleden",
+          "duree": "1:24",
+          "avatar": "https://yt3.ggpht.com/jO8oCgR_rKT9raPK3QX-TMLnF7OEVffD_ZZGFRLzfFnqTIj429GEGtDWByds-e9uSLIrpSvRZ4k=s176-c-k-c0x00ffffff-no-rj"
+        }
+      },
+      "pl": {
+        "titre": [
+          "PISZ",
+          "SZYBCIEJ"
+        ],
+        "video": {
+          "id": "AWYmqtKCDtM",
+          "titre": "Jak nauczyć się pisania bez patrzenia na klawiaturę w godzinę? NOWA LEPSZA METODA!",
+          "chaine": "TouchTyping.guru",
+          "vues": "157 tys. wyświetleń",
+          "date": "10 lat temu",
+          "duree": "2:59",
+          "avatar": "https://yt3.ggpht.com/ytc/AIdro_nVXgPsWANljKY_QVctcxyUYQHi97SZ4XDfv7eb02_QPw=s176-c-k-c0x00ffffff-no-rj"
+        }
+      },
+      "ro": {
+        "titre": [
+          "TASTEAZĂ",
+          "MAI REPEDE"
+        ],
+        "video": {
+          "id": "dN_hYtO5fSk",
+          "titre": "Cum să scrii mult mai rapid la calculator | Peste 100 de cuvinte pe minut",
+          "chaine": "Cristian Florea",
+          "vues": "22 K de vizionări",
+          "date": "acum 4 ani",
+          "duree": "6:49",
+          "avatar": "https://yt3.ggpht.com/cvjBQ4CJ_RDxwenu6Z7LMy1fF_j1IE3TwcERBGnZlnJMeqEqB56rmwQpsTCxe7qO8guIcysj=s176-c-k-c0x00ffffff-no-rj"
+        }
+      },
+      "sv": {
+        "titre": [
+          "SKRIV",
+          "SNABBARE"
+        ],
+        "video": {
+          "id": "w7t4Lp0yLtU",
+          "titre": "Grundfingersättning",
+          "chaine": "Merja Eriksson",
+          "vues": "20 287 visningar",
+          "date": "för 9 år sen",
+          "duree": "1:58",
+          "avatar": "https://yt3.ggpht.com/ytc/AIdro_n8WCJuA6L7cwM7-gUw_8H0L7KRvnbZAXDUF-ov2MhPlg=s176-c-k-c0x00ffffff-no-rj"
+        }
+      },
+      "tr": {
+        "titre": [
+          "DAHA HIZLI",
+          "YAZ"
+        ],
+        "video": {
+          "id": "PD64sNHgb3I",
+          "titre": "Kursa Gitmeden 10 Parmak Klavye Kullanmayı Nasıl Öğrendim?",
+          "chaine": "Burak Göç",
+          "vues": "368 B görüntüleme",
+          "date": "6 yıl önce",
+          "duree": "12:20",
+          "avatar": "https://yt3.ggpht.com/ifekyx6NyK6B0siwBwS0gLnh7JTgu7WY8980ljAwvtq8R5bjevtsc5pkWjsX7aDxot0_ebnO_A=s176-c-k-c0x00ffffff-no-rj"
+        }
+      },
+      "fi": {
+        "titre": [
+          "KIRJOITA",
+          "NOPEAMMIN"
+        ],
+        "video": {
+          "id": "oqsOQLTSd4c",
+          "titre": "Kymmensormijärjestelmän opettelu, viikko 1: perusrivi asdfjklö",
+          "chaine": "Riku Järvinen",
+          "vues": "23 t. katselukertaa",
+          "date": "13 vuotta sitten",
+          "duree": "3.21",
+          "avatar": "https://yt3.ggpht.com/ytc/AIdro_k9AOpzFOK_jJ531Gqw9XID-0cOGqCIJD8tF0FgKQ_izVyt=s176-c-k-c0x00ffffff-no-rj"
+        }
+      },
+      "no": {
+        "titre": [
+          "HOLD EN TALE",
+          "UTEN FORBEREDELSE"
+        ],
+        "video": {
+          "id": "Du61bRY8ns8",
+          "titre": "Slik holder du en god, kort og konsis tale – uten forberedelser!",
+          "chaine": "Christian Eek-Jensen",
+          "vues": "16k avspillinger",
+          "date": "for 8 år siden",
+          "duree": "2:08",
+          "avatar": "https://yt3.ggpht.com/ChlTx4Ox4fvgVVTfB5D9MhBMaP2KBtoN38O7AfhA08Tp6Ncmd0dDV1iev5urIbdJ26f9_Rtp=s176-c-k-c0x00ffffff-no-rj"
+        }
+      }
     }
-   },
-   "de": {
-    "titre": [
-     "VON ALLEM",
-     "ETWAS WISSEN"
-    ],
-    "carte": {
-     "nom": "SOPHIA",
-     "texte": [
-      "5 Minuten am Tag,",
-      "um von allem etwas zu wissen."
-     ]
-    }
-   },
-   "it": {
-    "titre": [
-     "SAPERE UN PO'",
-     "DI TUTTO"
-    ],
-    "carte": {
-     "nom": "SOPHIA",
-     "texte": [
-      "5 minuti al giorno",
-      "per sapere un po' di tutto."
-     ]
-    }
-   },
-   "pt-BR": {
-    "titre": [
-     "SABER UM POUCO",
-     "DE TUDO"
-    ],
-    "carte": {
-     "nom": "SOPHIA",
-     "texte": [
-      "5 minutos por dia",
-      "para saber um pouco de tudo."
-     ]
-    }
-   },
-   "es-419": {
-    "titre": [
-     "SABER UN POCO",
-     "DE TODO"
-    ],
-    "carte": {
-     "nom": "SOPHIA",
-     "texte": [
-      "5 minutos al día",
-      "para saber un poco de todo."
-     ]
-    }
-   },
-   "fr": {
-    "titre": [
-     "SAVOIR UN PEU",
-     "DE TOUT"
-    ],
-    "carte": {
-     "nom": "SOPHIA",
-     "texte": [
-      "5 minutes par jour",
-      "pour savoir un peu de tout."
-     ]
-    }
-   },
-   "es": {
-    "titre": [
-     "SABER UN POCO",
-     "DE TODO"
-    ],
-    "carte": {
-     "nom": "SOPHIA",
-     "texte": [
-      "5 minutos al día",
-      "para saber un poco de todo."
-     ]
-    }
-   },
-   "cs": {
-    "titre": [
-     "VĚZ TROCHU",
-     "O VŠEM"
-    ],
-    "carte": {
-     "nom": "SOPHIA",
-     "texte": [
-      "5 minut denně",
-      "a víš trochu o všem."
-     ]
-    }
-   },
-   "sk": {
-    "titre": [
-     "VEDZ TROCHU",
-     "O VŠETKOM"
-    ],
-    "carte": {
-     "nom": "SOPHIA",
-     "texte": [
-      "5 minút denne",
-      "a vieš trochu o všetkom."
-     ]
-    }
-   },
-   "hr": {
-    "titre": [
-     "ZNAJ PONEŠTO",
-     "O SVEMU"
-    ],
-    "carte": {
-     "nom": "SOPHIA",
-     "texte": [
-      "5 minuta dnevno",
-      "da znaš ponešto o svemu."
-     ]
-    }
-   },
-   "sl": {
-    "titre": [
-     "VEDI MALO",
-     "O VSEM"
-    ],
-    "carte": {
-     "nom": "SOPHIA",
-     "texte": [
-      "5 minut na dan",
-      "da veš malo o vsem."
-     ]
-    }
-   },
-   "hu": {
-    "titre": [
-     "TUDJ MINDENRŐL",
-     "EGY KICSIT"
-    ],
-    "carte": {
-     "nom": "SOPHIA",
-     "texte": [
-      "napi 5 perc,",
-      "hogy mindenről tudj egy kicsit."
-     ]
-    }
-   },
-   "nl": {
-    "titre": [
-     "WEET VAN ALLES",
-     "EEN BEETJE"
-    ],
-    "carte": {
-     "nom": "SOPHIA",
-     "texte": [
-      "5 minuten per dag",
-      "om van alles iets te weten."
-     ]
-    }
-   },
-   "pl": {
-    "titre": [
-     "WIEDZ TROCHĘ",
-     "O WSZYSTKIM"
-    ],
-    "carte": {
-     "nom": "SOPHIA",
-     "texte": [
-      "5 minut dziennie,",
-      "by wiedzieć trochę o wszystkim."
-     ]
-    }
-   },
-   "ro": {
-    "titre": [
-     "ȘTII CÂTE PUȚIN",
-     "DIN TOATE"
-    ],
-    "carte": {
-     "nom": "SOPHIA",
-     "texte": [
-      "5 minute pe zi",
-      "ca să știi câte puțin din toate."
-     ]
-    }
-   },
-   "sv": {
-    "titre": [
-     "KAN LITE",
-     "OM ALLT"
-    ],
-    "carte": {
-     "nom": "SOPHIA",
-     "texte": [
-      "5 minuter om dagen",
-      "för att kunna lite om allt."
-     ]
-    }
-   },
-   "tr": {
-    "titre": [
-     "HER ŞEYDEN",
-     "BİRAZ BİL"
-    ],
-    "carte": {
-     "nom": "SOPHIA",
-     "texte": [
-      "günde 5 dakika,",
-      "her şeyden biraz bilmek için."
-     ]
-    }
-   }
-  },
-  {
-   "type": "etape",
-   "en": {
-    "titre": [
-     "TYPE",
-     "FASTER"
-    ],
-    "video": {
-     "id": "QAb3ATOpBpE",
-     "titre": "How To Type Faster (Tips for every stage 0  - 50 - 100 - 150 WPM)",
-     "chaine": "Mr Chops",
-     "vues": "3.8M views",
-     "date": "3 years ago",
-     "duree": "4:16",
-     "avatar": "https://yt3.ggpht.com/KUH-ABz1GGHM2AE4B4z5fwmBtP3I1zpx0dZAWoh8eWHuOv8GX9S0w66mbK2qg-B5-mS6LfKr7w=s176-c-k-c0x00ffffff-no-rj"
-    }
-   },
-   "de": {
-    "titre": [
-     "SCHNELLER",
-     "TIPPEN"
-    ],
-    "video": {
-     "id": "6pKYundAnPs",
-     "titre": "10 Finger System für Anfänger: So startest DU durch!",
-     "chaine": "TechnikTapes",
-     "vues": "95.430 Aufrufe",
-     "date": "vor 2 Jahren",
-     "duree": "5:27",
-     "avatar": "https://yt3.ggpht.com/m2B31Ev7DsPbwkTVibKEElQKxWiFY4WjhU_Y8g9OgDbwKPunLty8PvBcRw5P1inZm8jVFGVUqw=s176-c-k-c0x00ffffff-no-rj"
-    }
-   },
-   "it": {
-    "titre": [
-     "SCRIVI PIÙ VELOCE",
-     "SULLA TASTIERA"
-    ],
-    "video": {
-     "id": "l14AKiMg7As",
-     "titre": "Corso di dattilografia. Lezione 1. Impariamo a scrivere con 10 dita sulla tastiera e velocemente!",
-     "chaine": "Stefania Scotto",
-     "vues": "163K visualizzazioni",
-     "date": "5 anni fa",
-     "duree": "3:48",
-     "avatar": "https://yt3.ggpht.com/ytc/AIdro_lMESA02bYzIcrMG2ODgt66LviNgeUZTF-kZSiYIu2E=s176-c-k-c0x00ffffff-no-rj"
-    }
-   },
-   "pt-BR": {
-    "titre": [
-     "DIGITE MAIS",
-     "RÁPIDO"
-    ],
-    "video": {
-     "id": "fkthK6lViCQ",
-     "titre": "3 dicas para DIGITAR mais RÁPIDO | 130 palavras por minuto",
-     "chaine": "Wesley Folly 3.0",
-     "vues": "271 mil visualizações",
-     "date": "há 3 anos",
-     "duree": "9:33",
-     "avatar": "https://yt3.ggpht.com/ESKXuw88XoOjXwswJvGQtYurvgpW0vpfPtflhWv6QEJefCuj_cVBDUlR0_TRYXvgbErJ6oM0Sg=s176-c-k-c0x00ffffff-no-rj"
-    }
-   },
-   "es-419": {
-    "titre": [
-     "ESCRIBE MÁS RÁPIDO",
-     "EN EL TECLADO"
-    ],
-    "video": {
-     "id": "CnI-f_8jrqg",
-     "titre": "Cómo Escribir Rápido en el Teclado de la Computadora y Aprender a Tipear | Curso de Mecanografía 1",
-     "chaine": "James Van der Lust",
-     "vues": "1.6 M de vistas",
-     "date": "hace 6 años",
-     "duree": "10:19",
-     "avatar": "https://yt3.ggpht.com/ytc/AIdro_nyy23hwLMlY42xyjm-C5sdkWxIhBzvnnI-gMz3tiBS0mY=s176-c-k-c0x00ffffff-no-rj"
-    }
-   },
-   "fr": {
-    "titre": [
-     "TAPE PLUS VITE",
-     "AU CLAVIER"
-    ],
-    "video": {
-     "id": "ZM67WSxg1rI",
-     "titre": "Comment taper plus vite au clavier en 7 jours",
-     "chaine": "Derrière La Bulle",
-     "vues": "104 k vues",
-     "date": "il y a 4 ans",
-     "duree": "4:53",
-     "avatar": "https://yt3.ggpht.com/2M1ddd4s40By-kRLRL4NMgECzH1aMA4EzXMv-zDN1bgHA7f8WU710R6xdmm0Al36YWcYk7A484U=s176-c-k-c0x00ffffff-no-rj"
-    }
-   },
-   "es": {
-    "titre": [
-     "ESCRIBE MÁS RÁPIDO",
-     "EN EL TECLADO"
-    ],
-    "video": {
-     "id": "tz0MvAiej0A",
-     "titre": "Cómo Escribir SÚPER Rápido en el Teclado (116 Palabras Por Minuto)",
-     "chaine": "Miguel Meza",
-     "vues": "878 K visualizaciones",
-     "date": "hace 5 años",
-     "duree": "15:05",
-     "avatar": "https://yt3.ggpht.com/ytc/AIdro_l4CBJT1nfJ5HAfnDsi3-DUKZF8q49kdSuKISt0yDYxbw=s176-c-k-c0x00ffffff-no-rj"
-    }
-   },
-   "cs": {
-    "titre": [
-     "PIŠ",
-     "RYCHLEJI"
-    ],
-    "video": {
-     "id": "GQ7b8hCtDwY",
-     "titre": "Psaní všemi deseti prsty   prstoklad",
-     "chaine": "Radek Němec",
-     "vues": "24 tis. zhlédnutí",
-     "date": "před 5 lety",
-     "duree": "3:25",
-     "avatar": "https://yt3.ggpht.com/ytc/AIdro_lyMK8HgEXvZhAKDyD3iahDQhbOQN55Hx4T8nog8Vw=s176-c-k-c0x00ffffff-no-rj"
-    }
-   },
-   "sk": {
-    "titre": [
-     "PÍŠ",
-     "RÝCHLEJŠIE"
-    ],
-    "video": {
-     "id": "6r3uHGG7Ptw",
-     "titre": "Písanie 10 prstami po klávesnici | Strojopis",
-     "chaine": "Informatika s Mišom",
-     "vues": "10 tis. zhliadnutí",
-     "date": "pred 5 rokmi",
-     "duree": "12:22",
-     "avatar": "https://yt3.ggpht.com/ytc/AIdro_lixyBioJEsikHNHJrUw1tQvo-ajc92l5k9ncSa_RwDCA=s176-c-k-c0x00ffffff-no-rj"
-    }
-   },
-   "hr": {
-    "titre": [
-     "TIPKAJ",
-     "BRŽE"
-    ],
-    "video": {
-     "id": "-532TZK1gPg",
-     "titre": "Nepravilno i pravilno tipkanje - tečaj daktilografije",
-     "chaine": "Hrvatsko stenografsko društvo",
-     "vues": "4,7 tis. pregleda",
-     "date": "prije 4 godine",
-     "duree": "1:42",
-     "avatar": "https://yt3.ggpht.com/ytc/AIdro_m38OLzeN4gzElD9Guc12fDI2MkYHIeMJRvQW_o1dvoSg=s176-c-k-c0x00ffffff-no-rj"
-    }
-   },
-   "sl": {
-    "titre": [
-     "TIPKAJ",
-     "HITREJE"
-    ],
-    "video": {
-     "id": "ZZGbCt2AZu0",
-     "titre": "Učenje tipkanja: Izbira programa in osnovne nastavitve",
-     "chaine": "pojasni_si",
-     "vues": "1 tis. ogledov",
-     "date": "pred 5 leti",
-     "duree": "1:22",
-     "avatar": "https://yt3.ggpht.com/ytc/AIdro_lWk7keXWyUVXarqyPazo-PjLGHjAq4pGKKkx2MSd4=s176-c-k-c0x00ffffff-no-rj"
-    }
-   },
-   "hu": {
-    "titre": [
-     "GÉPELJ",
-     "GYORSABBAN"
-    ],
-    "video": {
-     "id": "VwFj8mpsRj0",
-     "titre": "A Tíz Ujjas Gépelésről",
-     "chaine": "KOMTUBE",
-     "vues": "1,1 E megtekintés",
-     "date": "4 évvel ezelőtt",
-     "duree": "6:11",
-     "avatar": "https://yt3.ggpht.com/3SgwUKiCRq9UkBWYR3ZRBwZOg_sxhLacwY2Umqyiw5Iyh7BaizQgRfll0rQuyJlU2H3D9NAh=s176-c-k-c0x00ffffff-no-rj"
-    }
-   },
-   "nl": {
-    "titre": [
-     "TYP",
-     "SNELLER"
-    ],
-    "video": {
-     "id": "i2o_WBSbVzM",
-     "titre": "Typen met tien vingers",
-     "chaine": "SeniorWeb Nederland",
-     "vues": "53K weergaven",
-     "date": "12 jaar geleden",
-     "duree": "1:24",
-     "avatar": "https://yt3.ggpht.com/jO8oCgR_rKT9raPK3QX-TMLnF7OEVffD_ZZGFRLzfFnqTIj429GEGtDWByds-e9uSLIrpSvRZ4k=s176-c-k-c0x00ffffff-no-rj"
-    }
-   },
-   "pl": {
-    "titre": [
-     "PISZ",
-     "SZYBCIEJ"
-    ],
-    "video": {
-     "id": "AWYmqtKCDtM",
-     "titre": "Jak nauczyć się pisania bez patrzenia na klawiaturę w godzinę? NOWA LEPSZA METODA!",
-     "chaine": "TouchTyping.guru",
-     "vues": "157 tys. wyświetleń",
-     "date": "10 lat temu",
-     "duree": "2:59",
-     "avatar": "https://yt3.ggpht.com/ytc/AIdro_nVXgPsWANljKY_QVctcxyUYQHi97SZ4XDfv7eb02_QPw=s176-c-k-c0x00ffffff-no-rj"
-    }
-   },
-   "ro": {
-    "titre": [
-     "TASTEAZĂ",
-     "MAI REPEDE"
-    ],
-    "video": {
-     "id": "dN_hYtO5fSk",
-     "titre": "Cum să scrii mult mai rapid la calculator | Peste 100 de cuvinte pe minut",
-     "chaine": "Cristian Florea",
-     "vues": "22 K de vizionări",
-     "date": "acum 4 ani",
-     "duree": "6:49",
-     "avatar": "https://yt3.ggpht.com/cvjBQ4CJ_RDxwenu6Z7LMy1fF_j1IE3TwcERBGnZlnJMeqEqB56rmwQpsTCxe7qO8guIcysj=s176-c-k-c0x00ffffff-no-rj"
-    }
-   },
-   "sv": {
-    "titre": [
-     "SKRIV",
-     "SNABBARE"
-    ],
-    "video": {
-     "id": "w7t4Lp0yLtU",
-     "titre": "Grundfingersättning",
-     "chaine": "Merja Eriksson",
-     "vues": "20 287 visningar",
-     "date": "för 9 år sen",
-     "duree": "1:58",
-     "avatar": "https://yt3.ggpht.com/ytc/AIdro_n8WCJuA6L7cwM7-gUw_8H0L7KRvnbZAXDUF-ov2MhPlg=s176-c-k-c0x00ffffff-no-rj"
-    }
-   },
-   "tr": {
-    "titre": [
-     "DAHA HIZLI",
-     "YAZ"
-    ],
-    "video": {
-     "id": "PD64sNHgb3I",
-     "titre": "Kursa Gitmeden 10 Parmak Klavye Kullanmayı Nasıl Öğrendim?",
-     "chaine": "Burak Göç",
-     "vues": "368 B görüntüleme",
-     "date": "6 yıl önce",
-     "duree": "12:20",
-     "avatar": "https://yt3.ggpht.com/ifekyx6NyK6B0siwBwS0gLnh7JTgu7WY8980ljAwvtq8R5bjevtsc5pkWjsX7aDxot0_ebnO_A=s176-c-k-c0x00ffffff-no-rj"
-    }
-   }
-  }
- ]
+  ]
 }

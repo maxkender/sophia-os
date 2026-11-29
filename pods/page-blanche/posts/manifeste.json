@@ -8363,6 +8363,33 @@
    "notes": "declinaison G2 de var-memoire-1, cta A",
    "type_bleo": "declinaison",
    "parent_contenu_id": "36c7d8b4-9fc0-4825-bcbb-650e12f47ca4"
+  },
+  {
+   "post_id": "var-ruin20s-9",
+   "url": "",
+   "publie_le": null,
+   "vues": null,
+   "slides": 6,
+   "legende": "#20ans #ennui #humour",
+   "musique": {
+    "titre": "original sound",
+    "auteur": "Jacob . P",
+    "original": true,
+    "id": "7578950962941840150",
+    "url_tiktok": "https://www.tiktok.com/music/x-7578950962941840150"
+   },
+   "statut": "original",
+   "composition": {
+    "1": "7683541501007252758_1",
+    "2": "7689918962905124129_6",
+    "3": "7691007701127564576_5",
+    "4": "7689918962905124129_5",
+    "5": "7686189452963712288_4",
+    "6": "7691007701127564576_3"
+   },
+   "notes": "declinaison G2 de var-ruin20s-5, cta A",
+   "type_bleo": "declinaison",
+   "parent_contenu_id": "c1e91dc8-c1a9-4b95-9405-91a35b42acba"
   }
  ]
 }

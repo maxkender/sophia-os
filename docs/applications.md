@@ -440,6 +440,26 @@ Reste à faire, à l'écran :
    suivi Notion.
 5. L'activer, avant le lundi où ses premières recrues sortent du warm-up.
 
+### La bascule des comptes Atala (29/11)
+
+Décision du 29/11 : Atala reste en pause (gelée, inactive), et TOUS ses
+créateurs passent sur Calyra, qui est activée le soir même pour qu'ils
+publient dès le lendemain.
+
+- **215 comptes**, chacun vers un label Calyra du même genre, les langues
+  étalées sur les trois labels du genre. Le plan et sa trace sont dans la
+  table `bascule_atala_calyra` (0880) ; chaque déplacement est passé par
+  `compte_deplacer` (journal `comptes_deplacements`, annulable).
+- Les identités déjà créées (@, bio, photo) n'ont pas bougé ; les comptes qui
+  n'en avaient pas encore naissent avec l'identité « nutrition ».
+- La part d'Atala dans le recrutement (20) est passée à Calyra.
+- Les labels Atala gardent leur stock et leurs sources : ils ne servent pas
+  Calyra. Quand Atala redémarre, elle n'a plus de comptes : il faudra en
+  recruter, ou en ramener (le retour arrière est en tête de 0880).
+- Le plan du lendemain était déjà tiré (14 h) quand les comptes ont basculé :
+  la première nuit, ils sont servis comme « comptes absents du plan »
+  (remplaçants BLEO, puis tierlist).
+
 ## 10. Pièges connus
 
 - **Ne pas décocher Sophia d'un label existant** pour le donner à une autre

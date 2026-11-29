@@ -1,0 +1,2918 @@
+{
+ "id": "sg-053",
+ "type_bleo": "declinaison",
+ "parent_contenu_id": "0c93a7b8-7809-42ef-914d-ebbfa89ffa40",
+ "titre": {
+  "fr": "Compétences 10/10 que tu devras apprendre tout seul",
+  "en": "10/10 skills you'll have to learn on your own",
+  "de": "10/10-Skills, die du dir selbst beibringen musst",
+  "it": "Abilità 10/10 che dovrai imparare da solo",
+  "pt-BR": "Habilidades 10/10 que você terá de aprender sozinho",
+  "tr": "Kendi kendine öğrenmek zorunda kalacağın 10/10 beceriler",
+  "ro": "Abilități 10/10 pe care va trebui să le înveți singur",
+  "cs": "Dovednosti 10/10, které se budeš muset naučit sám",
+  "hu": "10/10-es készségek, amiket egyedül kell megtanulnod",
+  "el": "Δεξιότητες 10/10 που θα πρέπει να μάθεις μόνος σου",
+  "sr": "Veštine 10/10 koje ćeš morati da naučiš sam",
+  "es": "Habilidades 10/10 que tendrás que aprender solo",
+  "es-419": "Habilidades 10/10 que vas a tener que aprender solo",
+  "pl": "Umiejętności 10/10, których musisz nauczyć się sam",
+  "sk": "Zručnosti 10/10, ktoré sa budeš musieť naučiť sám",
+  "hr": "Vještine 10/10 koje ćeš morati naučiti sam",
+  "sv": "10/10-färdigheter du får lära dig själv",
+  "lv": "10/10 prasmes, kas tev būs jāapgūst pašam"
+ },
+ "legendes": {
+  "fr": "Compétences 10/10 que tu devras apprendre tout seul #apprendresurtiktok #learnontiktok #developpementpersonnel",
+  "en": "10/10 skills you'll have to learn on your own #learnontiktok #selfimprovement #skills",
+  "de": "10/10-Skills, die du dir selbst beibringen musst #lernenmittiktok #persönlichkeitsentwicklung #skills",
+  "it": "Abilità 10/10 che dovrai imparare da solo #imparacontiktok #crescitapersonale #skills",
+  "pt-BR": "Habilidades 10/10 que você terá de aprender sozinho #aprendanotiktok #desenvolvimentopessoal #habilidades",
+  "tr": "Kendi kendine öğrenmek zorunda kalacağın 10/10 beceriler #tiktoktaöğren #kişiselgelişim #beceriler",
+  "ro": "Abilități 10/10 pe care va trebui să le înveți singur #invatapetiktok #dezvoltarepersonala #abilitati",
+  "cs": "Dovednosti 10/10, které se budeš muset naučit sám #učímesenatiktoku #osobnírozvoj #dovednosti",
+  "hu": "10/10-es készségek, amiket egyedül kell megtanulnod #tanuljtiktokon #önfejlesztés #készségek",
+  "el": "Δεξιότητες 10/10 που θα πρέπει να μάθεις μόνος σου #μάθεστοtiktok #αυτοβελτίωση #δεξιότητες",
+  "sr": "Veštine 10/10 koje ćeš morati da naučiš sam #učinatiktoku #samorazvoj #veštine",
+  "es": "Habilidades 10/10 que tendrás que aprender solo #aprendeentiktok #desarrollopersonal #habilidades",
+  "es-419": "Habilidades 10/10 que vas a tener que aprender solo #aprendeentiktok #desarrollopersonal #habilidades",
+  "pl": "Umiejętności 10/10, których musisz nauczyć się sam #uczsięnatiktoku #rozwójosobisty #umiejętności",
+  "sk": "Zručnosti 10/10, ktoré sa budeš musieť naučiť sám #učímesanatiktoku #osobnýrozvoj #zručnosti",
+  "hr": "Vještine 10/10 koje ćeš morati naučiti sam #učinatiktoku #osobnirazvoj #vještine",
+  "sv": "10/10-färdigheter du får lära dig själv #lärdigpåtiktok #självutveckling #färdigheter",
+  "lv": "10/10 prasmes, kas tev būs jāapgūst pašam #mācītiestiktokā #pašattīstība #prasmes"
+ },
+ "musique": {
+  "titre": "original sound - クリスティーナ",
+  "url": "https://www.tiktok.com/music/original-sound-6863714000329657093"
+ },
+ "notes": "Déclinaison G2 de sg-030 (29/11) : même promesse, autres mots (« Compétences 10/10 que tu devras apprendre tout seul »), couverture neuve dans son style, musique de sg-030 ; 5 compétences de vie que l'école n'apprend pas (lettre de motivation, poulet rôti, déclaration d'impôts, pression des pneus, gâteau au chocolat), vraies vidéos natives ; Sophia en étape 4, cta C « SE FORMER / EN SOLO ». sr : l'étape impôts devient « OČISTITI VEŠ MAŠINU » (pas de tuto serbe sérieux sur la déclaration de revenus). hr : impôts = remboursement d'impôt (ZPP-DOH).",
+ "slides": [
+  {
+   "type": "couverture",
+   "fr": {
+    "lignes": [
+     {
+      "t": "COMPÉTENCES",
+      "cap": 122
+     },
+     {
+      "t": "QUE TU DEVRAS",
+      "cap": 200,
+      "couleur": "brun"
+     },
+     {
+      "t": "APPRENDRE",
+      "cap": 150
+     },
+     {
+      "t": "TOUT SEUL",
+      "cap": 198,
+      "couleur": "brun"
+     }
+    ]
+   },
+   "en": {
+    "lignes": [
+     {
+      "t": "SKILLS",
+      "cap": 122
+     },
+     {
+      "t": "YOU'LL HAVE TO",
+      "cap": 200,
+      "couleur": "brun"
+     },
+     {
+      "t": "LEARN",
+      "cap": 150
+     },
+     {
+      "t": "ON YOUR OWN",
+      "cap": 198,
+      "couleur": "brun"
+     }
+    ]
+   },
+   "de": {
+    "lignes": [
+     {
+      "t": "SKILLS,",
+      "cap": 122
+     },
+     {
+      "t": "DIE DU DIR SELBST",
+      "cap": 200,
+      "couleur": "brun"
+     },
+     {
+      "t": "BEIBRINGEN",
+      "cap": 150
+     },
+     {
+      "t": "MUSST",
+      "cap": 198,
+      "couleur": "brun"
+     }
+    ]
+   },
+   "it": {
+    "lignes": [
+     {
+      "t": "ABILITÀ",
+      "cap": 122
+     },
+     {
+      "t": "CHE DOVRAI",
+      "cap": 200,
+      "couleur": "brun"
+     },
+     {
+      "t": "IMPARARE",
+      "cap": 150
+     },
+     {
+      "t": "DA SOLO",
+      "cap": 198,
+      "couleur": "brun"
+     }
+    ]
+   },
+   "pt-BR": {
+    "lignes": [
+     {
+      "t": "HABILIDADES",
+      "cap": 122
+     },
+     {
+      "t": "QUE VOCÊ TERÁ",
+      "cap": 200,
+      "couleur": "brun"
+     },
+     {
+      "t": "DE APRENDER",
+      "cap": 150
+     },
+     {
+      "t": "SOZINHO",
+      "cap": 198,
+      "couleur": "brun"
+     }
+    ]
+   },
+   "tr": {
+    "lignes": [
+     {
+      "t": "KENDİ KENDİNE",
+      "cap": 122
+     },
+     {
+      "t": "ÖĞRENMEK",
+      "cap": 200,
+      "couleur": "brun"
+     },
+     {
+      "t": "ZORUNDA KALACAĞIN",
+      "cap": 150
+     },
+     {
+      "t": "BECERİLER",
+      "cap": 198,
+      "couleur": "brun"
+     }
+    ]
+   },
+   "ro": {
+    "lignes": [
+     {
+      "t": "ABILITĂȚI",
+      "cap": 122
+     },
+     {
+      "t": "PE CARE VA TREBUI",
+      "cap": 200,
+      "couleur": "brun"
+     },
+     {
+      "t": "SĂ LE ÎNVEȚI",
+      "cap": 150
+     },
+     {
+      "t": "SINGUR",
+      "cap": 198,
+      "couleur": "brun"
+     }
+    ]
+   },
+   "cs": {
+    "lignes": [
+     {
+      "t": "DOVEDNOSTI,",
+      "cap": 122
+     },
+     {
+      "t": "KTERÉ SE BUDEŠ",
+      "cap": 200,
+      "couleur": "brun"
+     },
+     {
+      "t": "MUSET NAUČIT",
+      "cap": 150
+     },
+     {
+      "t": "SÁM",
+      "cap": 198,
+      "couleur": "brun"
+     }
+    ]
+   },
+   "hu": {
+    "lignes": [
+     {
+      "t": "KÉSZSÉGEK,",
+      "cap": 122
+     },
+     {
+      "t": "AMIKET EGYEDÜL",
+      "cap": 200,
+      "couleur": "brun"
+     },
+     {
+      "t": "KELL",
+      "cap": 150
+     },
+     {
+      "t": "MEGTANULNOD",
+      "cap": 198,
+      "couleur": "brun"
+     }
+    ]
+   },
+   "el": {
+    "lignes": [
+     {
+      "t": "ΔΕΞΙΟΤΗΤΕΣ",
+      "cap": 122
+     },
+     {
+      "t": "ΠΟΥ ΘΑ ΠΡΕΠΕΙ",
+      "cap": 200,
+      "couleur": "brun"
+     },
+     {
+      "t": "ΝΑ ΜΑΘΕΙΣ",
+      "cap": 150
+     },
+     {
+      "t": "ΜΟΝΟΣ ΣΟΥ",
+      "cap": 198,
+      "couleur": "brun"
+     }
+    ]
+   },
+   "sr": {
+    "lignes": [
+     {
+      "t": "VEŠTINE",
+      "cap": 122
+     },
+     {
+      "t": "KOJE ĆEŠ MORATI",
+      "cap": 200,
+      "couleur": "brun"
+     },
+     {
+      "t": "DA NAUČIŠ",
+      "cap": 150
+     },
+     {
+      "t": "SAM",
+      "cap": 198,
+      "couleur": "brun"
+     }
+    ]
+   },
+   "es": {
+    "lignes": [
+     {
+      "t": "HABILIDADES",
+      "cap": 122
+     },
+     {
+      "t": "QUE TENDRÁS QUE",
+      "cap": 200,
+      "couleur": "brun"
+     },
+     {
+      "t": "APRENDER",
+      "cap": 150
+     },
+     {
+      "t": "SOLO",
+      "cap": 198,
+      "couleur": "brun"
+     }
+    ]
+   },
+   "es-419": {
+    "lignes": [
+     {
+      "t": "HABILIDADES",
+      "cap": 122
+     },
+     {
+      "t": "QUE VAS A TENER",
+      "cap": 200,
+      "couleur": "brun"
+     },
+     {
+      "t": "QUE APRENDER",
+      "cap": 150
+     },
+     {
+      "t": "SOLO",
+      "cap": 198,
+      "couleur": "brun"
+     }
+    ]
+   },
+   "pl": {
+    "lignes": [
+     {
+      "t": "UMIEJĘTNOŚCI,",
+      "cap": 122
+     },
+     {
+      "t": "KTÓRYCH MUSISZ",
+      "cap": 200,
+      "couleur": "brun"
+     },
+     {
+      "t": "NAUCZYĆ SIĘ",
+      "cap": 150
+     },
+     {
+      "t": "SAM",
+      "cap": 198,
+      "couleur": "brun"
+     }
+    ]
+   },
+   "sk": {
+    "lignes": [
+     {
+      "t": "ZRUČNOSTI,",
+      "cap": 122
+     },
+     {
+      "t": "KTORÉ SA BUDEŠ",
+      "cap": 200,
+      "couleur": "brun"
+     },
+     {
+      "t": "MUSIEŤ NAUČIŤ",
+      "cap": 150
+     },
+     {
+      "t": "SÁM",
+      "cap": 198,
+      "couleur": "brun"
+     }
+    ]
+   },
+   "hr": {
+    "lignes": [
+     {
+      "t": "VJEŠTINE",
+      "cap": 122
+     },
+     {
+      "t": "KOJE ĆEŠ MORATI",
+      "cap": 200,
+      "couleur": "brun"
+     },
+     {
+      "t": "NAUČITI",
+      "cap": 150
+     },
+     {
+      "t": "SAM",
+      "cap": 198,
+      "couleur": "brun"
+     }
+    ]
+   },
+   "sv": {
+    "lignes": [
+     {
+      "t": "FÄRDIGHETER",
+      "cap": 122
+     },
+     {
+      "t": "DU FÅR",
+      "cap": 200,
+      "couleur": "brun"
+     },
+     {
+      "t": "LÄRA DIG",
+      "cap": 150
+     },
+     {
+      "t": "SJÄLV",
+      "cap": 198,
+      "couleur": "brun"
+     }
+    ]
+   },
+   "lv": {
+    "lignes": [
+     {
+      "t": "PRASMES,",
+      "cap": 122
+     },
+     {
+      "t": "KAS TEV BŪS",
+      "cap": 200,
+      "couleur": "brun"
+     },
+     {
+      "t": "JĀAPGŪST",
+      "cap": 150
+     },
+     {
+      "t": "PAŠAM",
+      "cap": 198,
+      "couleur": "brun"
+     }
+    ]
+   }
+  },
+  {
+   "type": "etape",
+   "fr": {
+    "titre": [
+     "RÉDIGER UNE",
+     [
+      {
+       "t": "LETTRE DE MOTIVATION",
+       "couleur": "#d0a239"
+      }
+     ]
+    ],
+    "video": {
+     "id": "yJw532mZ-OY",
+     "titre": "[En 1 minute] Comment écrire une lettre de motivation ?",
+     "chaine": "Ptisham - Se faire recruter",
+     "vues": "200 k vues",
+     "date": "il y a 4 ans",
+     "duree": "1:29",
+     "avatar": "https://yt3.ggpht.com/Xr6SXBTqKQSMsjyZzhsj4BmpyadEkniqXRS1X3TWLrb9p7SwPsfmXrQEhgWl68nC-QwsrYc__KE=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min pour apprendre"
+    ]
+   },
+   "en": {
+    "titre": [
+     "WRITE A",
+     [
+      {
+       "t": "COVER LETTER",
+       "couleur": "#d0a239"
+      }
+     ]
+    ],
+    "video": {
+     "id": "hrZSfMly_Ck",
+     "titre": "How to Write a Cover Letter",
+     "chaine": "Indeed",
+     "vues": "1.7M views",
+     "date": "6 years ago",
+     "duree": "1:56",
+     "avatar": "https://yt3.ggpht.com/xYgeUTuRQ9vJKb3eiL16_5c17YIodfQigDjYIT90-uKE_vephfli7I2cNGNH2Ukn5nSjVHympFE=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min to learn"
+    ]
+   },
+   "de": {
+    "titre": [
+     "EIN ANSCHREIBEN",
+     [
+      {
+       "t": "SCHREIBEN",
+       "couleur": "#d0a239"
+      }
+     ]
+    ],
+    "video": {
+     "id": "jTkRk_ihYBw",
+     "titre": "Anschreiben Bewerbung Ausbildung - So geht's richtig!",
+     "chaine": "Studyflix",
+     "vues": "221.813 Aufrufe",
+     "date": "vor 3 Jahren",
+     "duree": "4:21",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_kJgV-n6dWh9d6SxCqbPau8UMifB2pS89bfYMTCPqbqyQ=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 Min. zum Lernen"
+    ]
+   },
+   "it": {
+    "titre": [
+     "SCRIVERE UNA",
+     [
+      {
+       "t": "LETTERA DI PRESENTAZIONE",
+       "couleur": "#d0a239"
+      }
+     ]
+    ],
+    "video": {
+     "id": "GjbOhicEi3s",
+     "titre": "Lettera di Presentazione esempi e consigli.",
+     "chaine": "Valentina Russo",
+     "vues": "120K visualizzazioni",
+     "date": "9 anni fa",
+     "duree": "4:49",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_nvNy1F-VH7k2DRJF9vZ1Xwdt8rFIM2vCFMHtX0Eje19A=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min per imparare"
+    ]
+   },
+   "pt-BR": {
+    "titre": [
+     "FAZER UMA",
+     [
+      {
+       "t": "CARTA DE APRESENTAÇÃO",
+       "couleur": "#d0a239"
+      }
+     ]
+    ],
+    "video": {
+     "id": "oNln4CZGXyU",
+     "titre": "COMO FAZER UMA CARTA DE APRESENTAÇÃO INCRÍVEL | FUTURANA | #currículo #carreira #modelodecurriculo",
+     "chaine": "Canal Futurana",
+     "vues": "35 mil visualizações",
+     "date": "há 5 anos",
+     "duree": "5:31",
+     "avatar": "https://yt3.ggpht.com/eCBfjb-z7nIbUaahPYJgs_EB5XkRjGhBSDz5gLTb4tQqM_DXK6sCnn-ZxfrT31SRVi4eWaz8BkU=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min para aprender"
+    ]
+   },
+   "tr": {
+    "titre": [
+     "ÖN YAZI",
+     [
+      {
+       "t": "YAZMAK",
+       "couleur": "#d0a239"
+      }
+     ]
+    ],
+    "video": {
+     "id": "rkkHn8iLZCo",
+     "titre": "Önyazı Örnekleri | Etkileyici Bir Ön Yazı Nasıl Yazılır?",
+     "chaine": "Enis Altıok",
+     "vues": "118 B görüntüleme",
+     "date": "6 yıl önce",
+     "duree": "11:01",
+     "avatar": "https://yt3.ggpht.com/kbQUqbTjMeer3WOlyPYBqL6GBdS9cNxrQTqjgJ3SEgGzImP0U5D094YIC9rMQAMI3kNSoBwn9Q=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 dakikada öğrenilir"
+    ]
+   },
+   "ro": {
+    "titre": [
+     "SĂ SCRII O",
+     [
+      {
+       "t": "SCRISOARE DE INTENȚIE",
+       "couleur": "#d0a239"
+      }
+     ]
+    ],
+    "video": {
+     "id": "nNbYF5pKffo",
+     "titre": "Cum să scrii o scrisoare de intenție | Accesis Pro",
+     "chaine": "AccesisPro",
+     "vues": "4,9 K vizionări",
+     "date": "acum 5 ani",
+     "duree": "1:29",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_lGhibCp1bhO7gKpRubzdLuVMZwVkhuYKV4ukm8YYikfQ=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min de învățat"
+    ]
+   },
+   "cs": {
+    "titre": [
+     "NAPSAT",
+     [
+      {
+       "t": "MOTIVAČNÍ DOPIS",
+       "couleur": "#d0a239"
+      }
+     ]
+    ],
+    "video": {
+     "id": "zsl28oxU_18",
+     "titre": "Jak napsat MOTIVAČNÍ DOPIS?",
+     "chaine": "Greenbergovi",
+     "vues": "28 tis. zhlédnutí",
+     "date": "před 8 lety",
+     "duree": "7:48",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_mX1BrlblZwhz1j-VxMDfccQFiR3_xGydfPxFGUejk4Fak=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min na naučení"
+    ]
+   },
+   "hu": {
+    "titre": [
+     "MOTIVÁCIÓS LEVELET",
+     [
+      {
+       "t": "ÍRNI",
+       "couleur": "#d0a239"
+      }
+     ]
+    ],
+    "video": {
+     "id": "5oBZbAMZ46w",
+     "titre": "A motivációs levél titkai - Profession.hu",
+     "chaine": "Professionhu",
+     "vues": "176 E megtekintés",
+     "date": "3 évvel ezelőtt",
+     "duree": "1:50",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_lUAC3kAWpTUgk1E8_0IYU7I8AgdhvcqmX4VC-tbmOqrks=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 perc a tanuláshoz"
+    ]
+   },
+   "el": {
+    "titre": [
+     "ΝΑ ΓΡΑΦΕΙΣ",
+     [
+      {
+       "t": "ΣΥΝΟΔΕΥΤΙΚΗ ΕΠΙΣΤΟΛΗ",
+       "couleur": "#d0a239"
+      }
+     ]
+    ],
+    "video": {
+     "id": "WWgt1_tpmnY",
+     "titre": "Συνοδευτική Επιστολή: 4+1 TIPS  - by CollegeLink",
+     "chaine": "linq",
+     "vues": "7 χιλ. προβολές",
+     "date": "πριν από 4 έτη",
+     "duree": "4:37",
+     "avatar": "https://yt3.ggpht.com/xWI-Oh5LQHpspOcVNE-M4YE1CIOwFOv0EkLcf5_JvYpBEDqLsXc0PErwJq7rZ2QTSeTrDYRE=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 λεπτά για να μάθεις"
+    ]
+   },
+   "sr": {
+    "titre": [
+     "NAPISATI",
+     [
+      {
+       "t": "MOTIVACIONO PISMO",
+       "couleur": "#d0a239"
+      }
+     ]
+    ],
+    "video": {
+     "id": "fftMqSR2T24",
+     "titre": "Kako napisati CV i motivaciono pismo | Janja Jovanović",
+     "chaine": "Janja Jovanović",
+     "vues": "21 hilj. pregleda",
+     "date": "pre 6 godina",
+     "duree": "17:32",
+     "avatar": "https://yt3.ggpht.com/eLolgWe7EiBlBeG7sP-lu1LfnewuGm9L4zgV3ITu_xxHvp7gdurqakXT2sKXAl8dro--2tR9pQ=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min za učenje"
+    ]
+   },
+   "es": {
+    "titre": [
+     "ESCRIBIR UNA",
+     [
+      {
+       "t": "CARTA DE PRESENTACIÓN",
+       "couleur": "#d0a239"
+      }
+     ]
+    ],
+    "video": {
+     "id": "lcqgTb-DrEY",
+     "titre": "CREA TU CARTA DE PRESENTACIÓN: Consejos para crear tu carta paso a paso",
+     "chaine": "SFPIE UV",
+     "vues": "101 K visualizaciones",
+     "date": "hace 6 años",
+     "duree": "3:20",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_mP-FuJLSRTqk2rsPOv0KwPMMdjzkN_hEm9GW4lkQcpL0Y=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min para aprender"
+    ]
+   },
+   "es-419": {
+    "titre": [
+     "ESCRIBIR UNA",
+     [
+      {
+       "t": "CARTA DE PRESENTACIÓN",
+       "couleur": "#d0a239"
+      }
+     ]
+    ],
+    "video": {
+     "id": "dkO0hkUfDjo",
+     "titre": "Cómo hacer una CARTA DE PRESENTACIÓN de 10 para una empresa (CON EJEMPLOS) | VideoTIPS",
+     "chaine": "ISPROX",
+     "vues": "138 k vistas",
+     "date": "hace 4 años",
+     "duree": "2:02",
+     "avatar": "https://yt3.ggpht.com/btHd2ShVxUO3GqDAkkhkrzv4CaOs4Puglokni2zwu3-x0Uvx8Nk1rB9IN-YPXJEMDNfCU_-R=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min para aprender"
+    ]
+   },
+   "pl": {
+    "titre": [
+     "NAPISAĆ",
+     [
+      {
+       "t": "LIST MOTYWACYJNY",
+       "couleur": "#d0a239"
+      }
+     ]
+    ],
+    "video": {
+     "id": "tS0gFsX7cdc",
+     "titre": "Jak napisać list motywacyjny?",
+     "chaine": "Pracuj.pl",
+     "vues": "77 tys. wyświetleń",
+     "date": "7 lat temu",
+     "duree": "4:14",
+     "avatar": "https://yt3.ggpht.com/IkyHLvWH9Kqh_7lhAJcWXj1BACnLUGrRGdpB_ln9tiJnRungWBxBbbPeVFdNui35ojtgmNoncg=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min nauki"
+    ]
+   },
+   "sk": {
+    "titre": [
+     "NAPÍSAŤ",
+     [
+      {
+       "t": "MOTIVAČNÝ LIST",
+       "couleur": "#d0a239"
+      }
+     ]
+    ],
+    "video": {
+     "id": "2Vp8ri9tWO8",
+     "titre": "Ako napísať životopis a motivačný list | CV pre mladých, šablóny a AI",
+     "chaine": "Digitálna koalícia",
+     "vues": "1,1 tis. zhliadnutí",
+     "date": "pred 11 mesiacmi",
+     "duree": "7:04",
+     "avatar": "https://yt3.ggpht.com/uPiiHycMvock14QAQQlnyxf8Ey52OVcpf9B6U0JjoIvBIDhPCaDaWsfM4ia28EZuzaA2YIOp=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min na naučenie"
+    ]
+   },
+   "hr": {
+    "titre": [
+     "NAPISATI",
+     [
+      {
+       "t": "MOTIVACIJSKO PISMO",
+       "couleur": "#d0a239"
+      }
+     ]
+    ],
+    "video": {
+     "id": "joyno_h2kX0",
+     "titre": "Kako se piše motivacijsko pismo?",
+     "chaine": "srednjaHR",
+     "vues": "34 tis. pregleda",
+     "date": "prije 7 godina",
+     "duree": "3:41",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_lori9-6KQHtqU8MEazFvRHsYDdGf0w3NdctCEqJ4MwmXY=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min za učenje"
+    ]
+   },
+   "sv": {
+    "titre": [
+     "SKRIVA ETT",
+     [
+      {
+       "t": "PERSONLIGT BREV",
+       "couleur": "#d0a239"
+      }
+     ]
+    ],
+    "video": {
+     "id": "82nbOahn2I4",
+     "titre": "Personligt brev - vanliga misstag",
+     "chaine": "Civilekonomerna",
+     "vues": "64 tn visningar",
+     "date": "för 11 år sedan",
+     "duree": "4:00",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_mTg6mVfnebGzgh0ct37dpymGUy--Dtb2vWRxMHGpdF44Q=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min att lära sig"
+    ]
+   },
+   "lv": {
+    "titre": [
+     "UZRAKSTĪT",
+     [
+      {
+       "t": "MOTIVĀCIJAS VĒSTULI",
+       "couleur": "#d0a239"
+      }
+     ]
+    ],
+    "video": {
+     "id": "aibLnZfqvHk",
+     "titre": "Motivācijas vēstule darba devējam",
+     "chaine": "Ervīna Video Blogs",
+     "vues": "996 skatījumi",
+     "date": "pirms 6 gadiem",
+     "duree": "5:58",
+     "avatar": "https://yt3.ggpht.com/-OeQw3KPAtxyCB6B8Ro3tdbyQ-dkQZpdvHbbdRzI0MZrlTgLgaN7c4CMF6yzICIkbxLA1zEl=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min, lai iemācītos"
+    ]
+   }
+  },
+  {
+   "type": "etape",
+   "fr": {
+    "titre": [
+     "RÔTIR UN",
+     [
+      {
+       "t": "POULET ENTIER",
+       "couleur": "#a9715d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "zFz15E1egFk",
+     "titre": "Poulet rôti inratable : la recette maison tendre, juteuse et bien dorée",
+     "chaine": "750g",
+     "vues": "1 M de vues",
+     "date": "il y a 14 ans",
+     "duree": "3:20",
+     "avatar": "https://yt3.ggpht.com/JcO3vwva6-fbfK_Rm2dIdIRQ4-owfjiYZKQabYPcNMvdsN9ClM0JRf5K9_fgQKhrVl8Qrpn5AHI=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 heure pour apprendre"
+    ]
+   },
+   "en": {
+    "titre": [
+     "ROAST A",
+     [
+      {
+       "t": "WHOLE CHICKEN",
+       "couleur": "#a9715d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "EhrK8zwg-88",
+     "titre": "Juicy ROAST CHICKEN RECIPE - How To Cook a Whole Chicken",
+     "chaine": "Natashas Kitchen",
+     "vues": "3.4M views",
+     "date": "6 years ago",
+     "duree": "10:08",
+     "avatar": "https://yt3.ggpht.com/qn0csPh1Cz2uT57dPNw4P0u6vXXaUEvALgCSFPTadn_TLKomK47cn9NrXoW6hp84_jz-ZPe2MKI=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 hour to learn"
+    ]
+   },
+   "de": {
+    "titre": [
+     "EIN GANZES",
+     [
+      {
+       "t": "BRATHÄHNCHEN",
+       "couleur": "#a9715d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "ylFuZatStso",
+     "titre": "So wird dein BRATHÄHNCHEN KNUSPRIG im Ofen",
+     "chaine": "einfachgeschmack",
+     "vues": "235.997 Aufrufe",
+     "date": "vor 5 Jahren",
+     "duree": "2:33",
+     "avatar": "https://yt3.ggpht.com/hD74bleApSvRdhY2YTmCpe5gmeF6U9Ogv_5TfSvxMVD_Rf0JSjqd3Ief5YXD4k-IPaW3fsn-P3I=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 Stunde zum Lernen"
+    ]
+   },
+   "it": {
+    "titre": [
+     "FARE IL",
+     [
+      {
+       "t": "POLLO ARROSTO",
+       "couleur": "#a9715d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "jReqr0z2Xx0",
+     "titre": "Un POLLO ARROSTO così buono non l'hai mai mangiato!",
+     "chaine": "GialloZafferano",
+     "vues": "261K visualizzazioni",
+     "date": "5 anni fa",
+     "duree": "3:38",
+     "avatar": "https://yt3.ggpht.com/DIbS5q7AH-sy9nB9K6AfT-4yhagb4h1GI2u-9UQmcQCbtY8kV85MwumcnSGWYmUOl8shxYClsSI=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 ora per imparare"
+    ]
+   },
+   "pt-BR": {
+    "titre": [
+     "FAZER UM",
+     [
+      {
+       "t": "FRANGO ASSADO",
+       "couleur": "#a9715d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "T8pjFr4zFJc",
+     "titre": "Como fazer frango inteiro assado no forno",
+     "chaine": "Cozinhando em casa",
+     "vues": "13 mil visualizações",
+     "date": "há 5 anos",
+     "duree": "5:56",
+     "avatar": "https://yt3.ggpht.com/doQNBHmBtisEkwiK1m9Jht3kHFGeHwWDJLk4VGd_hM_THWZ4JvI4qWCMm_s8rdXVmXSh55zWLQ=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 hora para aprender"
+    ]
+   },
+   "tr": {
+    "titre": [
+     "FIRINDA",
+     [
+      {
+       "t": "BÜTÜN TAVUK",
+       "couleur": "#a9715d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "7fZTZXkQi2Y",
+     "titre": "Fırında Bütün Tavuk Tarifi - Tavuk Yemekleri | Yemek.com",
+     "chaine": "Yemek.com",
+     "vues": "135 B görüntüleme",
+     "date": "8 yıl önce",
+     "duree": "1:47",
+     "avatar": "https://yt3.ggpht.com/IFImen8L8nEuZt_lo7YCzNS761j-Sl6-rzjhxwNczBZkxhU1Z4x8kxa4O1oEgp-Aczth8DU3Pw=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 saatte öğrenilir"
+    ]
+   },
+   "ro": {
+    "titre": [
+     "SĂ FACI",
+     [
+      {
+       "t": "PUI LA CUPTOR",
+       "couleur": "#a9715d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "onye12OclXU",
+     "titre": "Pui intreg la cuptor (reteta simpla)",
+     "chaine": "La Sebi Acasa",
+     "vues": "74 K vizionări",
+     "date": "acum 4 ani",
+     "duree": "6:52",
+     "avatar": "https://yt3.ggpht.com/ps7hKEFjTQevRSQg2Ne02byakxBQrOaGka7TxHX-8VgJnNVoW05PizOP87ww-aQrtI0kqTsCeIg=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 oră de învățat"
+    ]
+   },
+   "cs": {
+    "titre": [
+     "UPÉCT",
+     [
+      {
+       "t": "CELÉ KUŘE",
+       "couleur": "#a9715d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "RZAZHcJzRVg",
+     "titre": "Pečené kuře - jednoduché a skvělé!| Chutný TV",
+     "chaine": "Chutný TV",
+     "vues": "63 tis. zhlédnutí",
+     "date": "před 7 lety",
+     "duree": "2:02",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_lmrKFECdujXWhj5tiCrVxVyBVUJu17UK9LnMrt3tNzcQ=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 hodina na naučení"
+    ]
+   },
+   "hu": {
+    "titre": [
+     "EGÉSZBEN",
+     [
+      {
+       "t": "SÜLT CSIRKE",
+       "couleur": "#a9715d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "NwNDAargpPA",
+     "titre": "Egyben sült csirke | Nosalty",
+     "chaine": "Nosalty",
+     "vues": "78 E megtekintés",
+     "date": "9 évvel ezelőtt",
+     "duree": "1:18",
+     "avatar": "https://yt3.ggpht.com/aCM2OzrKY9tnGXJBSDpMpG_YoLpiRLSEnh7La10FkF90ds9SpObVKHwqwc8p-T2PMDHuqtxeQSU=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 óra a tanuláshoz"
+    ]
+   },
+   "el": {
+    "titre": [
+     "ΚΟΤΟΠΟΥΛΟ",
+     [
+      {
+       "t": "ΣΤΟ ΦΟΥΡΝΟ",
+       "couleur": "#a9715d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "6RFL3mMFVLw",
+     "titre": "Ζουμερό Κοτόπουλο Στον Φούρνο Καλύτερο Και Από Σούβλας - Roast Chicken",
+     "chaine": "Dimitris Michailidis",
+     "vues": "120 χιλ. προβολές",
+     "date": "πριν από 2 έτη",
+     "duree": "1:52",
+     "avatar": "https://yt3.ggpht.com/lrO2VBTc90myjAmL_-prBUcrp41ADkV5R3Shk1LQuqqgW7OyxXbTs5zrW08HUAdAcRKOl0UhAdo=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 ώρα για να μάθεις"
+    ]
+   },
+   "sr": {
+    "titre": [
+     "ISPEĆI",
+     [
+      {
+       "t": "CELO PILE",
+       "couleur": "#a9715d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "Gffqe-Zp7ls",
+     "titre": "SAVRŠENO PEČENO PILE sa hrskavom kožicom koje se lepi za prste na jednostavan način",
+     "chaine": "Andjelka Maravić",
+     "vues": "49 hilj. pregleda",
+     "date": "pre 5 godina",
+     "duree": "2:38",
+     "avatar": "https://yt3.ggpht.com/yONpX2dQfhk-vGdPB5JIJRoJvpvZ0MJwXSJifL_dzlrVvrowWdLH0IpsaTGHOQ-d8nG0vqRo=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 sat za učenje"
+    ]
+   },
+   "es": {
+    "titre": [
+     "HACER UN",
+     [
+      {
+       "t": "POLLO ASADO",
+       "couleur": "#a9715d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "4FgekHNAubY",
+     "titre": "Como hacer Pollo al Horno asado con patatas y cebolla: Recetas Faciles y rapidas",
+     "chaine": "¡Que Viva La Cocina!",
+     "vues": "8,5 M de visualizaciones",
+     "date": "hace 11 años",
+     "duree": "2:29",
+     "avatar": "https://yt3.ggpht.com/HbShqVuRoDLhhrAVh8X-rHb6-XkCkJVahOUk5Lpj6WJn50HaUouzIFCxHZ2zcvNpDiewbuH9K7o=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 hora para aprender"
+    ]
+   },
+   "es-419": {
+    "titre": [
+     "HACER UN",
+     [
+      {
+       "t": "POLLO ROSTIZADO",
+       "couleur": "#a9715d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "NYdNDEgYwgE",
+     "titre": "JUGOSO por DENTRO y DORADITO POR FUERA°° POLLO ROSTIZADO AL HORNO  CASERO Y MUY FÁCIL DE HACER",
+     "chaine": "Cris en la Cocina",
+     "vues": "71 k vistas",
+     "date": "hace 6 años",
+     "duree": "10:50",
+     "avatar": "https://yt3.ggpht.com/1JTXhnRpRRwWQLU9nvGhRPRf_QuJiM3iHxFUqAGIB40AWoiu-hp2KfWHBASLrvoxsUVqiFYobA=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 hora para aprender"
+    ]
+   },
+   "pl": {
+    "titre": [
+     "UPIEC",
+     [
+      {
+       "t": "CAŁEGO KURCZAKA",
+       "couleur": "#a9715d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "uHHriQmKXbk",
+     "titre": "Jak upiec soczystego kurczaka? - TalerzPokus.tv",
+     "chaine": "TalerzPokus",
+     "vues": "244 tys. wyświetleń",
+     "date": "13 lat temu",
+     "duree": "2:14",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_nn81IAiWlamp7k-leRUukOB2Ct9_iPx9LpVcXY6pq8cQ=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 godzina nauki"
+    ]
+   },
+   "sk": {
+    "titre": [
+     "UPIECŤ",
+     [
+      {
+       "t": "CELÉ KURA",
+       "couleur": "#a9715d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "uyLq6cwM7lg",
+     "titre": "PEČENÉ KURA - RECEPT PODĽA BAKIHO | MOJE ŠŤAVNATÉ PEČENÉ KURA V RÚRE",
+     "chaine": "BAKLAZAN TV",
+     "vues": "66 tis. zhliadnutí",
+     "date": "pred 3 rokmi",
+     "duree": "2:40",
+     "avatar": "https://yt3.ggpht.com/5FtypOIGiNpOD_v4Qf3i8uc5FrEfOWT4aUux8YYwr4ydxH9YVYoHWegATBOmezZ2GB9M7niFfw=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 hodina na naučenie"
+    ]
+   },
+   "hr": {
+    "titre": [
+     "ISPEĆI",
+     [
+      {
+       "t": "CIJELO PILE",
+       "couleur": "#a9715d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "HV4BdwR5sJw",
+     "titre": "Domaće pile iz pećnice recept, juha iz ekspres lonca i mlinci",
+     "chaine": "Sašina Kuhinja",
+     "vues": "134 tis. pregleda",
+     "date": "prije 4 godine",
+     "duree": "7:36",
+     "avatar": "https://yt3.ggpht.com/Cqvb3x_RrT0RzRXl4qO2ZaDlf_Rlfu9OSrDtr_mQDa9pETdhbLVc9MSRMxFLqqYjCk3qbfCp9g=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 sat za učenje"
+    ]
+   },
+   "sv": {
+    "titre": [
+     "UGNSSTEKA",
+     [
+      {
+       "t": "EN HEL KYCKLING",
+       "couleur": "#a9715d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "fkWIJwatrZg",
+     "titre": "Hur gör man hel kyckling i ugn - och hur skär man upp den sen?",
+     "chaine": "ICA-köket",
+     "vues": "68 tn visningar",
+     "date": "för 4 år sedan",
+     "duree": "2:42",
+     "avatar": "https://yt3.ggpht.com/B9KHqIzLraCWhrx4FWarEdciGVLoZU0b1uEFB6RwTApUigVQpR5q1cLTYi6oLAa0KS3IGT0-YQ=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 timme att lära sig"
+    ]
+   },
+   "lv": {
+    "titre": [
+     "IZCEPT",
+     [
+      {
+       "t": "VESELU VISTU",
+       "couleur": "#a9715d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "DhLoINU46Zg",
+     "titre": "Vesela vista cepeškrāsnī, vistas cepetis – recepte. Ko gatavot pusdienās?",
+     "chaine": "Pa čīpo receptes",
+     "vues": "16 tūkst. skatījumu",
+     "date": "pirms 5 gadiem",
+     "duree": "5:33",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_mfEi2unjzQ8XfQdHLZBNDWm7C11KHhs0Qtx8wsPEKJHA=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 stunda, lai iemācītos"
+    ]
+   }
+  },
+  {
+   "type": "etape",
+   "app": "sophia",
+   "fr": {
+    "titre": [
+     "SE FORMER",
+     [
+      {
+       "t": "EN SOLO",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "ce que j'ouvre",
+      "au lieu de scroller."
+     ]
+    },
+    "sous": [
+     "5 min par jour"
+    ]
+   },
+   "en": {
+    "titre": [
+     "TEACH",
+     [
+      {
+       "t": "YOURSELF",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "what I open",
+      "instead of scrolling."
+     ]
+    },
+    "sous": [
+     "5 min a day"
+    ]
+   },
+   "de": {
+    "titre": [
+     "SICH SELBST",
+     [
+      {
+       "t": "BILDEN",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "was ich öffne,",
+      "statt zu scrollen."
+     ]
+    },
+    "sous": [
+     "5 Min. am Tag"
+    ]
+   },
+   "it": {
+    "titre": [
+     "IMPARARE",
+     [
+      {
+       "t": "IN AUTONOMIA",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "quello che apro",
+      "invece di scrollare."
+     ]
+    },
+    "sous": [
+     "5 min al giorno"
+    ]
+   },
+   "pt-BR": {
+    "titre": [
+     "APRENDER",
+     [
+      {
+       "t": "POR CONTA",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "o que eu abro",
+      "em vez de rolar o feed."
+     ]
+    },
+    "sous": [
+     "5 min por dia"
+    ]
+   },
+   "tr": {
+    "titre": [
+     "KENDİNİ",
+     [
+      {
+       "t": "EĞİT",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "kaydırmak yerine",
+      "açtığım şey."
+     ]
+    },
+    "sous": [
+     "günde 5 dk"
+    ]
+   },
+   "ro": {
+    "titre": [
+     "SĂ ÎNVEȚI",
+     [
+      {
+       "t": "PE CONT PROPRIU",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "ce deschid",
+      "în loc să dau scroll."
+     ]
+    },
+    "sous": [
+     "5 min pe zi"
+    ]
+   },
+   "cs": {
+    "titre": [
+     "UČIT SE",
+     [
+      {
+       "t": "SÁM",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "co otevírám",
+      "místo scrollování."
+     ]
+    },
+    "sous": [
+     "5 min denně"
+    ]
+   },
+   "hu": {
+    "titre": [
+     "TANULJ",
+     [
+      {
+       "t": "ÖNÁLLÓAN",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "ezt nyitom meg",
+      "görgetés helyett."
+     ]
+    },
+    "sous": [
+     "napi 5 perc"
+    ]
+   },
+   "el": {
+    "titre": [
+     "ΜΑΘΕ",
+     [
+      {
+       "t": "ΜΟΝΟΣ ΣΟΥ",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "αυτό ανοίγω",
+      "αντί να σκρολάρω."
+     ]
+    },
+    "sous": [
+     "5 λεπτά τη μέρα"
+    ]
+   },
+   "sr": {
+    "titre": [
+     "UČITI",
+     [
+      {
+       "t": "SAMOSTALNO",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "ovo otvaram",
+      "umesto skrolovanja."
+     ]
+    },
+    "sous": [
+     "5 min dnevno"
+    ]
+   },
+   "es": {
+    "titre": [
+     "APRENDER",
+     [
+      {
+       "t": "POR TU CUENTA",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "lo que abro",
+      "en vez de hacer scroll."
+     ]
+    },
+    "sous": [
+     "5 min al día"
+    ]
+   },
+   "es-419": {
+    "titre": [
+     "APRENDER",
+     [
+      {
+       "t": "POR TU CUENTA",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "lo que abro",
+      "en lugar de hacer scroll."
+     ]
+    },
+    "sous": [
+     "5 min al día"
+    ]
+   },
+   "pl": {
+    "titre": [
+     "UCZYĆ SIĘ",
+     [
+      {
+       "t": "SAMEMU",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "to otwieram",
+      "zamiast scrollować."
+     ]
+    },
+    "sous": [
+     "5 min dziennie"
+    ]
+   },
+   "sk": {
+    "titre": [
+     "UČIŤ SA",
+     [
+      {
+       "t": "SÁM",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "toto otváram",
+      "namiesto scrollovania."
+     ]
+    },
+    "sous": [
+     "5 min denne"
+    ]
+   },
+   "hr": {
+    "titre": [
+     "UČITI",
+     [
+      {
+       "t": "SAMOSTALNO",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "ovo otvaram",
+      "umjesto skrolanja."
+     ]
+    },
+    "sous": [
+     "5 min dnevno"
+    ]
+   },
+   "sv": {
+    "titre": [
+     "LÄRA DIG",
+     [
+      {
+       "t": "PÅ EGEN HAND",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "det jag öppnar",
+      "i stället för att scrolla."
+     ]
+    },
+    "sous": [
+     "5 min om dagen"
+    ]
+   },
+   "lv": {
+    "titre": [
+     "MĀCĪTIES",
+     [
+      {
+       "t": "PATSTĀVĪGI",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "to es atveru",
+      "ritināšanas vietā."
+     ]
+    },
+    "sous": [
+     "5 min dienā"
+    ]
+   }
+  },
+  {
+   "type": "etape",
+   "fr": {
+    "titre": [
+     "DÉCLARER",
+     [
+      {
+       "t": "SES IMPÔTS",
+       "couleur": "#3f8f3a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "QndS96yEOk0",
+     "titre": "Première déclaration d'impôt : comment faire ? | Tutoriel 2026",
+     "chaine": "Gouvernement",
+     "vues": "328 k vues",
+     "date": "il y a 3 ans",
+     "duree": "4:38",
+     "avatar": "https://yt3.ggpht.com/6bVJiXcI0zSZT8FpBkQ3ZITWksjXdAo1hjyOrQOEmSiU_fe5QCN_kR7RFitsJ6XOVy_ZewLi1A=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 heure pour apprendre"
+    ]
+   },
+   "en": {
+    "titre": [
+     "FILE",
+     [
+      {
+       "t": "YOUR TAXES",
+       "couleur": "#3f8f3a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "71vwVX67KNM",
+     "titre": "How to File Taxes For the First Time: Beginners Guide from a CPA",
+     "chaine": "ClearValue Tax",
+     "vues": "1M views",
+     "date": "5 years ago",
+     "duree": "9:38",
+     "avatar": "https://yt3.ggpht.com/jNXmuVXGvh23GkOvT0NM9BbsnIhclGkfUwalkOjSb9K4pzmgEWpHERG8DxBWVMyok632vxhr=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 hour to learn"
+    ]
+   },
+   "de": {
+    "titre": [
+     "STEUERERKLÄRUNG",
+     [
+      {
+       "t": "MACHEN",
+       "couleur": "#3f8f3a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "AIfd4MHmgzc",
+     "titre": "Anleitung: ERSTE Steuererklärung selber machen 2026",
+     "chaine": "smartsteuer",
+     "vues": "9091 Aufrufe",
+     "date": "vor 1 Monat",
+     "duree": "8:18",
+     "avatar": "https://yt3.ggpht.com/0G4XZICAK4iQ0yEl0iay8Z79WD7mazjtkszccM8PUJhnQn1ozutl55qm-Y_-8S0ibjv_-Ir1fQ=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 Stunde zum Lernen"
+    ]
+   },
+   "it": {
+    "titre": [
+     "FARE LA",
+     [
+      {
+       "t": "DICHIARAZIONE DEI REDDITI",
+       "couleur": "#3f8f3a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "WdOOxiWJQbc",
+     "titre": "La Precompilata 2023 - I passi fondamentali per l'invio",
+     "chaine": "Agenzia Entrate",
+     "vues": "173K visualizzazioni",
+     "date": "3 anni fa",
+     "duree": "2:49",
+     "avatar": "https://yt3.ggpht.com/yWzTBDxvJo-mWmeDS3t0CDxFovofDFtEZ94x5vIySa-I00rtazpFLzYO6nSnvgJVilRMDuruLw=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 ora per imparare"
+    ]
+   },
+   "pt-BR": {
+    "titre": [
+     "DECLARAR O",
+     [
+      {
+       "t": "IMPOSTO DE RENDA",
+       "couleur": "#3f8f3a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "U3HK-zLKdzY",
+     "titre": "Como DECLARAR O IMPOSTO DE RENDA 2026 pelo CELULAR | Guia completo!",
+     "chaine": "Teteu Tutors",
+     "vues": "199 mil visualizações",
+     "date": "há 7 meses",
+     "duree": "11:00",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_m665rCVbymzIQCxZ6ybRz9MYnLtwjelqxfdQw277ZcDCs=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 hora para aprender"
+    ]
+   },
+   "tr": {
+    "titre": [
+     "BEYANNAME",
+     [
+      {
+       "t": "VERMEK",
+       "couleur": "#3f8f3a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "lNHrP5IzUaU",
+     "titre": "Hazır Beyan Sisteminden Nasıl Beyanname Verilir ve Ödeme Yapılır?",
+     "chaine": "Gelir İdaresi Başkanlığı",
+     "vues": "90 B görüntüleme",
+     "date": "3 yıl önce",
+     "duree": "2:40",
+     "avatar": "https://yt3.ggpht.com/hnFjWPawZjIcttXy6r32pZFuMPzRVQFjTTqbo_rK-tZQvvyE8FxZ8UEkpHudqBp-QDAoMCpKCA=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 saatte öğrenilir"
+    ]
+   },
+   "ro": {
+    "titre": [
+     "SĂ DEPUI",
+     [
+      {
+       "t": "DECLARAȚIA UNICĂ",
+       "couleur": "#3f8f3a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "929ctxc0DXY",
+     "titre": "Cum se depune Declarația Unică în Spațiul Privat Virtual (SPV)",
+     "chaine": "SOLO",
+     "vues": "142 K vizionări",
+     "date": "acum 3 ani",
+     "duree": "0:48",
+     "avatar": "https://yt3.ggpht.com/Icg5-zy0HOY4v0aWd0qwIYt1pJbcgmZnRHae9J0BX2puAGOYopxQXsudeACGn_EfX0l7Q574ig=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 oră de învățat"
+    ]
+   },
+   "cs": {
+    "titre": [
+     "PODAT",
+     [
+      {
+       "t": "DAŇOVÉ PŘIZNÁNÍ",
+       "couleur": "#3f8f3a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "X33XWm6A5rU",
+     "titre": "📗 DAŇOVÉ PŘIZNÁNÍ za 15 minut! | Co vás ve ŠKOLE NENAUČÍ...",
+     "chaine": "Investuj! | Daniel Kostelecký",
+     "vues": "55 tis. zhlédnutí",
+     "date": "před 2 lety",
+     "duree": "14:06",
+     "avatar": "https://yt3.ggpht.com/zcLRLRGqNCmwQBdAEah4VmNTtEBZClN6LlI6igFOcOEDonGLRdbgLOVNtYbhQzz6GooxAYVroww=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 hodina na naučení"
+    ]
+   },
+   "hu": {
+    "titre": [
+     "SZJA-BEVALLÁST",
+     [
+      {
+       "t": "KITÖLTENI",
+       "couleur": "#3f8f3a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "OkPkpTAM07c",
+     "titre": "Egy SZJA bevallás kitöltése",
+     "chaine": "FullVideo",
+     "vues": "7,3 E megtekintés",
+     "date": "3 évvel ezelőtt",
+     "duree": "2:02",
+     "avatar": "https://yt3.ggpht.com/ReEdMn3tjoWCvOUpSOoG5053uLpS-UfwyMPDDHekHcqV-Z76AoIBhU9gxIhDgjxH-Wf-JxKE5Mc=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 óra a tanuláshoz"
+    ]
+   },
+   "el": {
+    "titre": [
+     "ΝΑ ΚΑΝΕΙΣ",
+     [
+      {
+       "t": "ΦΟΡΟΛΟΓΙΚΗ ΔΗΛΩΣΗ",
+       "couleur": "#3f8f3a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "tvQ3YLUDDqw",
+     "titre": "Πώς να κάνεις φορολογική δήλωση χωρίς λογιστή ; (2024)",
+     "chaine": "Θεόδωρος Κρεββατάς",
+     "vues": "41 χιλ. προβολές",
+     "date": "πριν από 5 έτη",
+     "duree": "12:18",
+     "avatar": "https://yt3.ggpht.com/Mm6hLUE8x7yi-cVBZOZQCKXOnKkFO0s8pWPMOwRN71ggdaCEpMoit5IewUa43kECwlSaWMVH=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 ώρα για να μάθεις"
+    ]
+   },
+   "sr": {
+    "titre": [
+     "OČISTITI",
+     [
+      {
+       "t": "VEŠ MAŠINU",
+       "couleur": "#3f8f3a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "XXnntF_3-9U",
+     "titre": "KAKO OČISTITI VEŠ MAŠINU SA 2 SASTOJKA bez kamenca i neprijatnog mirisa",
+     "chaine": "Bokina kuhinja",
+     "vues": "236 hilj. pregleda",
+     "date": "pre 4 godine",
+     "duree": "3:09",
+     "avatar": "https://yt3.ggpht.com/sy7-Tuog_NzLc3H1vaPf9vKQ1YZMYT-JPUQC1CCOx9IIEuvbopuDCnjQOCsSPdV3oLh5RR8F=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min za učenje"
+    ]
+   },
+   "es": {
+    "titre": [
+     "HACER LA",
+     [
+      {
+       "t": "DECLARACIÓN DE LA RENTA",
+       "couleur": "#3f8f3a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "wcxRtONVNHM",
+     "titre": "👉 Cómo hacer la DECLARACIÓN DE LA RENTA en 2026  ✅ Guía completa Paso a paso",
+     "chaine": "Guillermo Maravé",
+     "vues": "148 K visualizaciones",
+     "date": "hace 7 meses",
+     "duree": "33:20",
+     "avatar": "https://yt3.ggpht.com/EkCUfpFZsKpaTMGvkoNbdMgwDh4uTPHOxNhnIMiuAEo1ZcL1HJYM4MDQfs12PNWsCatDcyOg=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 hora para aprender"
+    ]
+   },
+   "es-419": {
+    "titre": [
+     "HACER TU",
+     [
+      {
+       "t": "DECLARACIÓN ANUAL",
+       "couleur": "#3f8f3a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "oVTSQKwEemU",
+     "titre": "🇲🇽 Cómo hacer paso a paso tu declaración anual: 2026",
+     "chaine": "Fintual",
+     "vues": "482 k vistas",
+     "date": "hace 8 meses",
+     "duree": "3:20",
+     "avatar": "https://yt3.ggpht.com/VxIRlfSG3cx7EQqGvseVEBL9DQLvswnf-6LX85Q-D-hOyrjy29_Gv0kM5rNzCNhhs5vfTyzhXQ=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 hora para aprender"
+    ]
+   },
+   "pl": {
+    "titre": [
+     "ROZLICZYĆ",
+     [
+      {
+       "t": "PIT",
+       "couleur": "#3f8f3a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "1pGp13-dvG0",
+     "titre": "JAK ROZLICZYĆ PIT w 5 MINUT?",
+     "chaine": "MattyPalka",
+     "vues": "158 tys. wyświetleń",
+     "date": "9 lat temu",
+     "duree": "6:35",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_mwslngyFIHU-bn_cOJDh2UF8qQQtqiR6DbrhcF5425YY0=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 godzina nauki"
+    ]
+   },
+   "sk": {
+    "titre": [
+     "PODAŤ",
+     [
+      {
+       "t": "DAŇOVÉ PRIZNANIE",
+       "couleur": "#3f8f3a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "9jDRjf_x2E0",
+     "titre": "Ako vyplniť a podať DAŇOVÉ PRIZNANIE online (FO - typ B)",
+     "chaine": "Dominik Kozmáli",
+     "vues": "33 tis. zhliadnutí",
+     "date": "pred 3 rokmi",
+     "duree": "16:45",
+     "avatar": "https://yt3.ggpht.com/1Q4cBrEdolPUauM-iodmTkvXKLMEjMBuBM32l2K-eLvyrKnpj15DKThCf6HRKjLSD5ROtgWq=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 hodina na naučenie"
+    ]
+   },
+   "hr": {
+    "titre": [
+     "DOBITI",
+     [
+      {
+       "t": "POVRAT POREZA",
+       "couleur": "#3f8f3a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "trQ_zYl7Ybo",
+     "titre": "Pošaljite ZPP-DOH obrazac za povrat poreza preko interneta",
+     "chaine": "Dražen Klisurić",
+     "vues": "25 tis. pregleda",
+     "date": "prije 7 godina",
+     "duree": "6:15",
+     "avatar": "https://yt3.ggpht.com/2bqGs_NOVo4gYA7PUTK01lzelucJ8QL3xVFMQ_6tJu_tQ2rTnE9cjOJB8aMMBRA5LEM9tt6iTA=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 sat za učenje"
+    ]
+   },
+   "sv": {
+    "titre": [
+     "DEKLARERA",
+     [
+      {
+       "t": "PÅ SKATTEVERKET",
+       "couleur": "#3f8f3a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "CctfN-CuQsM",
+     "titre": "Dags att deklarera  2025",
+     "chaine": "Skatteverket",
+     "vues": "32 tn visningar",
+     "date": "för 2 år sedan",
+     "duree": "2:03",
+     "avatar": "https://yt3.ggpht.com/KMeO5RNYVb_3JOinmRq3Ro9dp6g5Xfy2W1YA0B-pB6MFcpqcE3apLaQ5LRcsI3O_U93JtlMAeg=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 timme att lära sig"
+    ]
+   },
+   "lv": {
+    "titre": [
+     "IESNIEGT",
+     [
+      {
+       "t": "GADA DEKLARĀCIJU",
+       "couleur": "#3f8f3a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "jm3afzWXeOs",
+     "titre": "Kā aizpildīt gada ienākumu deklarāciju par 2025.gadu",
+     "chaine": "Valsts ieņēmumu dienests (VID)",
+     "vues": "3,3 tūkst. skatījumu",
+     "date": "pirms 6 mēnešiem",
+     "duree": "5:08",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_nts5tgTA1erkAhMm4JEncKUBXtOZTnHdkZLaoiAQ_zREI=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 stunda, lai iemācītos"
+    ]
+   }
+  },
+  {
+   "type": "etape",
+   "fr": {
+    "titre": [
+     "VÉRIFIER",
+     [
+      {
+       "t": "SES PNEUS",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "CHILtStMPzQ",
+     "titre": "[Tuto Entretien] Contrôler la pression des pneus et les gonfler",
+     "chaine": "MMA assurances",
+     "vues": "233 k vues",
+     "date": "il y a 10 ans",
+     "duree": "1:58",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_laAa42cBNEE7aBLy129rdRv1gwnKB39UD--IIZ5ZYzhDs=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "10 min pour apprendre"
+    ]
+   },
+   "en": {
+    "titre": [
+     "CHECK YOUR",
+     [
+      {
+       "t": "TIRE PRESSURE",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "0nHDmrUwh_g",
+     "titre": "How to Check Your Tire Pressure",
+     "chaine": "Cars.com",
+     "vues": "37K views",
+     "date": "10 years ago",
+     "duree": "1:33",
+     "avatar": "https://yt3.ggpht.com/59K7QrUwW7byuE3QsK6NoAFnvSeEBYM9ZH8ucGMPh1cCBiyfGLOq8McL4VxzDhsBYNP4hyaULA=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "10 min to learn"
+    ]
+   },
+   "de": {
+    "titre": [
+     "REIFENDRUCK",
+     [
+      {
+       "t": "PRÜFEN",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "ibdZRsJKNOc",
+     "titre": "Reifendruck prüfen und nachfüllen: So einfach geht’s! | Einfach. Selber. Machen. | ADAC",
+     "chaine": "ADAC",
+     "vues": "287.995 Aufrufe",
+     "date": "vor 3 Jahren",
+     "duree": "8:10",
+     "avatar": "https://yt3.ggpht.com/4uDr7_zjMUFl83VnBDaz9oKwHA7cqD2m3Lp1pxDzSSowYOj03t4i2CgPPRs_eAIQcDVuZgv68g=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "10 Min. zum Lernen"
+    ]
+   },
+   "it": {
+    "titre": [
+     "CONTROLLARE",
+     [
+      {
+       "t": "LE GOMME",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "BDlIurchEL8",
+     "titre": "Come misurare la pressione delle gomme",
+     "chaine": "Motor1 Italia",
+     "vues": "95K visualizzazioni",
+     "date": "8 anni fa",
+     "duree": "2:13",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_kZrMxivNb99Oc4udtjWmEwfTcDHrlaZycPNf_hBF30o9s=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "10 min per imparare"
+    ]
+   },
+   "pt-BR": {
+    "titre": [
+     "CALIBRAR",
+     [
+      {
+       "t": "OS PNEUS",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "8X9UsPDm7hQ",
+     "titre": "Dicas para calibrar os pneus do carro corretamente",
+     "chaine": "icarros",
+     "vues": "121 mil visualizações",
+     "date": "há 10 anos",
+     "duree": "1:32",
+     "avatar": "https://yt3.ggpht.com/VsTe5DEDmWhBT54VCwMifrGZN1wvLW5cOiTFNvK2OX-cE6Xqg-ycQoNBuwexWTeEGTLbFMAQ=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "10 min para aprender"
+    ]
+   },
+   "tr": {
+    "titre": [
+     "LASTİK BASINCINI",
+     [
+      {
+       "t": "KONTROL ET",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "WAD449nDYSw",
+     "titre": "Lastik basınç kontrolü nasıl yapılır?",
+     "chaine": "Trafik Hayattır!",
+     "vues": "340 B görüntüleme",
+     "date": "6 yıl önce",
+     "duree": "3:00",
+     "avatar": "https://yt3.ggpht.com/Qb9X7FsoSPG8W9odk43PiSXLjLwmt-mPPJf5gLW9sLzWdLORsoO5XtTpF2_3vyVFzk13NuA2Zg=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "10 dakikada öğrenilir"
+    ]
+   },
+   "ro": {
+    "titre": [
+     "SĂ VERIFICI",
+     [
+      {
+       "t": "PRESIUNEA ROȚILOR",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "gMgjaZhPw4o",
+     "titre": "CUM ITI VERIFICI SINGUR PRESIUNEA ROTILOR ?",
+     "chaine": "Andrei Leskar",
+     "vues": "5,3 K vizionări",
+     "date": "acum 2 ani",
+     "duree": "3:39",
+     "avatar": "https://yt3.ggpht.com/e_SYASe-PAhdGhlo43MmaBSEBjSuUXxDrQ1BpslWTCCw3TRc_pnL0LbUodIJ5SRkNwYaNC6OLxo=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "10 min de învățat"
+    ]
+   },
+   "cs": {
+    "titre": [
+     "ZKONTROLOVAT",
+     [
+      {
+       "t": "TLAK V PNEU",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "d3-8P3wG3Js",
+     "titre": "Jak měřit tlak v pneumatikách? ● Průvodce Oponeo™",
+     "chaine": "OponeoCz",
+     "vues": "13 tis. zhlédnutí",
+     "date": "před 11 lety",
+     "duree": "1:46",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_mMMEeiZa1wgeRJUH-4mmy7mhzdzjTUNfEUf7Z98SKl9w=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "10 min na naučení"
+    ]
+   },
+   "hu": {
+    "titre": [
+     "GUMINYOMÁST",
+     [
+      {
+       "t": "ELLENŐRIZNI",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "gP5dpRe4Z60",
+     "titre": "Gumiabroncs-nyomás ellenőrzése",
+     "chaine": "E-guide Renault",
+     "vues": "864 megtekintés",
+     "date": "5 évvel ezelőtt",
+     "duree": "0:56",
+     "avatar": "https://yt3.ggpht.com/kGmlhH0oQPjTZYlCok3hEPiJbWGoAagGbSC2MgdpcHHntfhbFaTauXOGWMQ35vPGkDFYZSCZ=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "10 perc a tanuláshoz"
+    ]
+   },
+   "el": {
+    "titre": [
+     "ΝΑ ΕΛΕΓΧΕΙΣ",
+     [
+      {
+       "t": "ΤΑ ΛΑΣΤΙΧΑ",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "SQ1Dc-VM0eo",
+     "titre": "#HowTo Πώς κάνω σωστά τον έλεγχο & την ρύθμιση της πίεσης των ελαστικών στο Suzuki μου; #Suzuki",
+     "chaine": "Suzuki Greece",
+     "vues": "30 χιλ. προβολές",
+     "date": "πριν από 5 έτη",
+     "duree": "1:25",
+     "avatar": "https://yt3.ggpht.com/Ly5oiEnDdCWtkm6xNxJDdbKzLcz5F99xohb09l9kPfx-ePsPB9QldLpt9DdbYabi9x1kxPbDSw=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "10 λεπτά για να μάθεις"
+    ]
+   },
+   "sr": {
+    "titre": [
+     "PROVERITI",
+     [
+      {
+       "t": "PRITISAK U GUMAMA",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "Z00guCxbLuI",
+     "titre": "Kako da proverite pritisak u gumama",
+     "chaine": "TotalEnergies Serbia",
+     "vues": "82 hilj. pregleda",
+     "date": "pre 8 godina",
+     "duree": "2:45",
+     "avatar": "https://yt3.ggpht.com/DhQOogJa3bRyhtmvH51v1dcWUlujXaMdqemJIWPZ-jv5coVbK_YlcFA_SsjwYP3CCkMj8T5g7A=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "10 min za učenje"
+    ]
+   },
+   "es": {
+    "titre": [
+     "COMPROBAR",
+     [
+      {
+       "t": "LOS NEUMÁTICOS",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "-eYcO4wNowk",
+     "titre": "Cómo comprobar la presión de los neumáticos | Vídeo práctico / consejos",
+     "chaine": "Autocasión",
+     "vues": "164 K visualizaciones",
+     "date": "hace 7 años",
+     "duree": "2:37",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_klYxqs3JdrelsUxpijrdwec_2XdbQ_5xfozMrpjk7RJYQ=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "10 min para aprender"
+    ]
+   },
+   "es-419": {
+    "titre": [
+     "CALIBRAR",
+     [
+      {
+       "t": "LAS LLANTAS",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "ZjxY78anLJM",
+     "titre": "¿Cómo revisar la presión de las llantas?",
+     "chaine": "NissanMX RP",
+     "vues": "41 k vistas",
+     "date": "hace 8 años",
+     "duree": "1:22",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_lSFH0Ud8v0y8OjOCzmP4CLgPXMcOrd7OJWyb5ay3n6hQU=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "10 min para aprender"
+    ]
+   },
+   "pl": {
+    "titre": [
+     "SPRAWDZIĆ",
+     [
+      {
+       "t": "CIŚNIENIE W OPONACH",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "j-2_Z4rdqM4",
+     "titre": "Ciśnienie w oponach - jak mierzyć? ● Poradnik Oponeo™",
+     "chaine": "Oponeo.pl - opony i felgi",
+     "vues": "98 tys. wyświetleń",
+     "date": "12 lat temu",
+     "duree": "1:48",
+     "avatar": "https://yt3.ggpht.com/IPk4WEFJLmawx-iWfdgqTkFWCeJYUa1_mU8KUgVh-2FkBUy9s9YDhU2KvmMIJc-LpGsZyxi9jA=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "10 min nauki"
+    ]
+   },
+   "sk": {
+    "titre": [
+     "SKONTROLOVAŤ",
+     [
+      {
+       "t": "TLAK V PNEUMATIKÁCH",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "n3Yandoa1dY",
+     "titre": "9. #motovlog  Ako správne zmerať tlak v pneumatikách? | Daniel Miklóši radí",
+     "chaine": "Darex",
+     "vues": "10 tis. zhliadnutí",
+     "date": "pred 3 rokmi",
+     "duree": "3:49",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_l2ULN1ar00GQYaMawCX345AcKViVRRLqjVYELIXMJI7TM=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "10 min na naučenie"
+    ]
+   },
+   "hr": {
+    "titre": [
+     "PROVJERITI",
+     [
+      {
+       "t": "TLAK U GUMAMA",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "SaVRGSm45Y0",
+     "titre": "Kada i koliko pumpati gume? Natrag u garažu by Juraj Šebalj",
+     "chaine": "AutoMarket.hr",
+     "vues": "900 tis. pregleda",
+     "date": "prije 3 godine",
+     "duree": "6:17",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_nREY8nVC6PX8YVzDJtS4gD45D9mduzL9etuxfoY8m5CCQ=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "10 min za učenje"
+    ]
+   },
+   "sv": {
+    "titre": [
+     "KOLLA",
+     [
+      {
+       "t": "LUFTTRYCKET",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "IdA7Kc1GgIM",
+     "titre": "Så mäter du lufttrycket på din personbil",
+     "chaine": "Däckrazzia",
+     "vues": "20 tn visningar",
+     "date": "för 6 år sedan",
+     "duree": "1:05",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_kbT3gR8PF3J8uZ9vjIL9_81Ti_YC_bmc3l9ar_TyCw5g=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "10 min att lära sig"
+    ]
+   },
+   "lv": {
+    "titre": [
+     "PĀRBAUDĪT",
+     [
+      {
+       "t": "RIEPU SPIEDIENU",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "SCyZ0lWZ4UI",
+     "titre": "Kā pārbaudīt spiedienu riepās // Credo Autoprieks",
+     "chaine": "Autoskola Credo Autoprieks",
+     "vues": "1,7 tūkst. skatījumu",
+     "date": "pirms 4 gadiem",
+     "duree": "0:51",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_mfg2S1JvUTH3qG915JCI6ht20_Q__AieOj7FBe3MPKZQ=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "10 min, lai iemācītos"
+    ]
+   }
+  },
+  {
+   "type": "etape",
+   "fr": {
+    "titre": [
+     "FAIRE UN",
+     [
+      {
+       "t": "GÂTEAU AU CHOCOLAT",
+       "couleur": "#7b4fa0"
+      }
+     ]
+    ],
+    "video": {
+     "id": "6wWKbajKxLw",
+     "titre": "Moelleux au chocolat façon Cyril Lignac | FACILE RAPIDE",
+     "chaine": "Une petite faim ?",
+     "vues": "1,2 M de vues",
+     "date": "il y a 4 ans",
+     "duree": "2:14",
+     "avatar": "https://yt3.ggpht.com/ba1rqs7i0CBFAqSgkMXPTz4WUHDXXQIwynXxM7R1qERYhPPX9_LdgkuprDR03IBXeerw9dkfxA=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 heure pour apprendre"
+    ]
+   },
+   "en": {
+    "titre": [
+     "BAKE A",
+     [
+      {
+       "t": "CHOCOLATE CAKE",
+       "couleur": "#7b4fa0"
+      }
+     ]
+    ],
+    "video": {
+     "id": "mlLTGsUlMZw",
+     "titre": "Simple Moist Chocolate Cake Recipe | Basic recipe for beginners",
+     "chaine": "Yummy Treats",
+     "vues": "9.4M views",
+     "date": "7 years ago",
+     "duree": "2:40",
+     "avatar": "https://yt3.ggpht.com/LTOyYmF6e0yxsYSV34u9qqZmPazHHrq4LEYiov5LZQssHmltMAKCXkZDiRH3nr8Hj-rmDKZwuQ=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 hour to learn"
+    ]
+   },
+   "de": {
+    "titre": [
+     "SCHOKOKUCHEN",
+     [
+      {
+       "t": "BACKEN",
+       "couleur": "#7b4fa0"
+      }
+     ]
+    ],
+    "video": {
+     "id": "ZjX2FcdWhB8",
+     "titre": "Gelingt immer! Sehr schneller und saftiger SCHOKO-KUCHEN! LECKER und einfach!",
+     "chaine": "Tolle Rezepte",
+     "vues": "367.942 Aufrufe",
+     "date": "vor 5 Jahren",
+     "duree": "4:09",
+     "avatar": "https://yt3.ggpht.com/utdFg0qtj2htB3t67DzMvJH4GDsZUJp8NJYtKPoDVcGxuyRxT686k6xxTByyAdaa9EMR6YBAfw=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 Stunde zum Lernen"
+    ]
+   },
+   "it": {
+    "titre": [
+     "FARE UNA",
+     [
+      {
+       "t": "TORTA AL CIOCCOLATO",
+       "couleur": "#7b4fa0"
+      }
+     ]
+    ],
+    "video": {
+     "id": "vFJQtg0V8bo",
+     "titre": "Torta al cioccolato morbida (facilissima)- Ricetta veloce ed economica - Ricetta.it",
+     "chaine": "Ricetta.it",
+     "vues": "444K visualizzazioni",
+     "date": "8 anni fa",
+     "duree": "1:41",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_lmnAL4UU_BX65A6KoePtLwRZp3-uSeeOCulR9QPKzb_w=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 ora per imparare"
+    ]
+   },
+   "pt-BR": {
+    "titre": [
+     "FAZER UM",
+     [
+      {
+       "t": "BOLO DE CHOCOLATE",
+       "couleur": "#7b4fa0"
+      }
+     ]
+    ],
+    "video": {
+     "id": "JiFvxOuf1PY",
+     "titre": "BOLO DE CHOCOLATE SIMPLES | FEITO À MÃO",
+     "chaine": "Ana Gourmet",
+     "vues": "98 mil visualizações",
+     "date": "há 7 anos",
+     "duree": "2:32",
+     "avatar": "https://yt3.ggpht.com/qIRzmrtyKTLkIhYUtT3obgusb9XlkQShiQAOcVl3VEdI5oWo2S1u-Xb8Czp0qBqpspI9NTGj=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 hora para aprender"
+    ]
+   },
+   "tr": {
+    "titre": [
+     "ÇİKOLATALI",
+     [
+      {
+       "t": "KEK YAPMAK",
+       "couleur": "#7b4fa0"
+      }
+     ]
+    ],
+    "video": {
+     "id": "ZUw5fXIOb3A",
+     "titre": "Çikolatalı Kek Tarifi | Nasıl Yapılır?",
+     "chaine": "Nefis Yemek Tarifleri | Çay Saati Tarifleri",
+     "vues": "467 B görüntüleme",
+     "date": "2 yıl önce",
+     "duree": "2:13",
+     "avatar": "https://yt3.ggpht.com/lMsx5Sz_xrrPde0z6pirXUNOIZFqbEDpFiLfbXoO8kgtmQa34wQW8tUJ8qJ_slUDAIIAYTaMQxg=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 saatte öğrenilir"
+    ]
+   },
+   "ro": {
+    "titre": [
+     "SĂ FACI O",
+     [
+      {
+       "t": "PRĂJITURĂ CU CIOCOLATĂ",
+       "couleur": "#7b4fa0"
+      }
+     ]
+    ],
+    "video": {
+     "id": "Dy7mPZEWN24",
+     "titre": "Cea mai simplă rețetă de prăjitură cu ciocolată! Deliciu garantat!",
+     "chaine": "In bucatarie cu Jenny",
+     "vues": "45 K vizionări",
+     "date": "acum 1 an",
+     "duree": "5:54",
+     "avatar": "https://yt3.ggpht.com/dIPJxsnPDoGXAvwiCOIK2j9JDsV7tNh5vKA_UV2JBOgGfigC_C_JA8e3EV52JBhu23UNYqMS=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 oră de învățat"
+    ]
+   },
+   "cs": {
+    "titre": [
+     "UPÉCT",
+     [
+      {
+       "t": "ČOKOLÁDOVÝ DORT",
+       "couleur": "#7b4fa0"
+      }
+     ]
+    ],
+    "video": {
+     "id": "aDglrvx_K_8",
+     "titre": "Levný a jednoduchý recept na chutný čokoládový dort!",
+     "chaine": "Recepty do 15 minut",
+     "vues": "139 tis. zhlédnutí",
+     "date": "před 5 lety",
+     "duree": "3:15",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_lWzBs0aS54L9TlvbPgkneUSp60XilmpqdNjlbS5KjXTg=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 hodina na naučení"
+    ]
+   },
+   "hu": {
+    "titre": [
+     "CSOKITORTÁT",
+     [
+      {
+       "t": "SÜTNI",
+       "couleur": "#7b4fa0"
+      }
+     ]
+    ],
+    "video": {
+     "id": "zqyseRAiaN4",
+     "titre": "Egyszerű csokitorta recept ◾ SÜTÉS EGYSZERŰEN",
+     "chaine": "Annuskám",
+     "vues": "170 E megtekintés",
+     "date": "6 évvel ezelőtt",
+     "duree": "6:09",
+     "avatar": "https://yt3.ggpht.com/gPkOGkja5tt3H9w_l6sxlEA9UfdLwcicTTFm3I5WeXe_jHT9E2hmHo6FTzJ7TN_WsvXoBQGiIQ=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 óra a tanuláshoz"
+    ]
+   },
+   "el": {
+    "titre": [
+     "ΝΑ ΦΤΙΑΞΕΙΣ",
+     [
+      {
+       "t": "ΚΕΙΚ ΣΟΚΟΛΑΤΑΣ",
+       "couleur": "#7b4fa0"
+      }
+     ]
+    ],
+    "video": {
+     "id": "e1z9l-zYysg",
+     "titre": "Με 4 Υλικά Κέικ Σοκολάτας (Four-Ingredient Chocolate Cake) | Dimitriοs Makriniotis",
+     "chaine": "Dimitrios Makriniotis",
+     "vues": "254 χιλ. προβολές",
+     "date": "πριν από 3 έτη",
+     "duree": "3:04",
+     "avatar": "https://yt3.ggpht.com/x2EBS8JOSjTYGkly18a9f6h5Qt6SXLpTnJp0Jdwcd8HTllfQ4vzWuF3gOl3DIWkKmGTxnSNROA=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 ώρα για να μάθεις"
+    ]
+   },
+   "sr": {
+    "titre": [
+     "NAPRAVITI",
+     [
+      {
+       "t": "ČOKOLADNI KOLAČ",
+       "couleur": "#7b4fa0"
+      }
+     ]
+    ],
+    "video": {
+     "id": "iWF4T6WDqEA",
+     "titre": "NAJUKUSNIJI ČOKOLADNI KOLAČ-GOTOV ZA 10MIN.",
+     "chaine": "kristalna kuhinja",
+     "vues": "183 hilj. pregleda",
+     "date": "pre 6 godina",
+     "duree": "6:34",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_ldYxajfiK5onqvaWyJfYW8cJ3Z7q2pxCHQLFt9vN-C-k4=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 sat za učenje"
+    ]
+   },
+   "es": {
+    "titre": [
+     "HACER UN",
+     [
+      {
+       "t": "BIZCOCHO DE CHOCOLATE",
+       "couleur": "#7b4fa0"
+      }
+     ]
+    ],
+    "video": {
+     "id": "cCvgDB1XD1E",
+     "titre": "Bizcocho de Chocolate XXL muy Fácil y Esponjoso",
+     "chaine": "Cocina Para Todos",
+     "vues": "1,1 M de visualizaciones",
+     "date": "hace 3 años",
+     "duree": "6:00",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_kXYbyJs_tFFaDcfzPGk_wd45tgeozJLHNN3yyjnQyhwNc=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 hora para aprender"
+    ]
+   },
+   "es-419": {
+    "titre": [
+     "HACER UN",
+     [
+      {
+       "t": "PASTEL DE CHOCOLATE",
+       "couleur": "#7b4fa0"
+      }
+     ]
+    ],
+    "video": {
+     "id": "6McqHZrP-IY",
+     "titre": "El PASTEL de CHOCOLATE más RICO Y FÁCIL ‼️ en 2 MINUTOS ‼️ ¡¡ ES UNA NUBE, SIN MEDIR NADA‼️❤",
+     "chaine": "Las Recetas & Trucos de Anna",
+     "vues": "1.1 M de vistas",
+     "date": "hace 3 años",
+     "duree": "3:17",
+     "avatar": "https://yt3.ggpht.com/NpBUE_DXSFq7ATOQMEbVAxPxTzjmsOo6Flfn_Vp-20tY5S7OUaio5LxqpasxhK11UuG_VcNERg=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 hora para aprender"
+    ]
+   },
+   "pl": {
+    "titre": [
+     "UPIEC",
+     [
+      {
+       "t": "CIASTO CZEKOLADOWE",
+       "couleur": "#7b4fa0"
+      }
+     ]
+    ],
+    "video": {
+     "id": "GJl1B-mn56w",
+     "titre": "Ciasto czekoladowe - przepis mamy jak zrobić ciasto czekoladowe",
+     "chaine": "Henia Foks",
+     "vues": "150 tys. wyświetleń",
+     "date": "5 lat temu",
+     "duree": "4:32",
+     "avatar": "https://yt3.ggpht.com/j05SIoKoxYBijkbyG3aamEvr5YjC9zCnpt7GP5F4QCdggfoVIumtLJpBHPGAts3aOVI1G3DF=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 godzina nauki"
+    ]
+   },
+   "sk": {
+    "titre": [
+     "UPIECŤ",
+     [
+      {
+       "t": "ČOKOLÁDOVÚ TORTU",
+       "couleur": "#7b4fa0"
+      }
+     ]
+    ],
+    "video": {
+     "id": "mAM7ADoUZNc",
+     "titre": "Čokoládová torta",
+     "chaine": "patricia adamova",
+     "vues": "62 tis. zhliadnutí",
+     "date": "pred 5 rokmi",
+     "duree": "2:38",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_m3z5O_Lh8ATbsvbw0GETdjs8Sp76mMIeslzehjgga7BQ=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 hodina na naučenie"
+    ]
+   },
+   "hr": {
+    "titre": [
+     "NAPRAVITI",
+     [
+      {
+       "t": "ČOKOLADNI KOLAČ",
+       "couleur": "#7b4fa0"
+      }
+     ]
+    ],
+    "video": {
+     "id": "ONnoUiRoJI0",
+     "titre": "Čudo od čokolade - KOLAČ KOJI JE OSVOJIO SVIJET",
+     "chaine": "kuhaj i peci",
+     "vues": "84 tis. pregleda",
+     "date": "prije 2 godine",
+     "duree": "7:00",
+     "avatar": "https://yt3.ggpht.com/WExVsFewlzexDspQ2pInIoEoOkFO587tuWZMxbzXeFNouoRiBrdKIOwaz3b_k2lX4_TMLq_3Tg=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 sat za učenje"
+    ]
+   },
+   "sv": {
+    "titre": [
+     "BAKA EN",
+     [
+      {
+       "t": "CHOKLADKAKA",
+       "couleur": "#7b4fa0"
+      }
+     ]
+    ],
+    "video": {
+     "id": "XtU9CnHb0MQ",
+     "titre": "Chokladkaka - Fredriks Fika",
+     "chaine": "Fredriks Fika",
+     "vues": "8,5 tn visningar",
+     "date": "för 11 år sedan",
+     "duree": "4:02",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_nGyZEMDAO8D1akKZ_QO4lOc3BPX1iN5AHvJvH3gOUSER8=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 timme att lära sig"
+    ]
+   },
+   "lv": {
+    "titre": [
+     "IZCEPT",
+     [
+      {
+       "t": "ŠOKOLĀDES KŪKU",
+       "couleur": "#7b4fa0"
+      }
+     ]
+    ],
+    "video": {
+     "id": "dF9AoTBlX7g",
+     "titre": "KĀ PAGATAVOT ŠOKOLĀDES KŪKU AR KRĒMU UN ĶIRŠIEM ( recepte )",
+     "chaine": "Piektdiena",
+     "vues": "3,2 tūkst. skatījumu",
+     "date": "pirms 8 gadiem",
+     "duree": "3:33",
+     "avatar": "https://yt3.ggpht.com/G0R2LXlgCPm0YSsg2g1Sfbq4pQquDx7PbvlXa-RUXlix_5PFpiJyxbaXThVaMu7k2KnEUykVjw=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 stunda, lai iemācītos"
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,299 @@
+{
+ "post_id": "7713290012690779414",
+ "slides": {
+  "1": {
+   "textes": {
+    "T1": {
+     "en": [
+      "10/10 habits that are secretly",
+      "destroying your focus"
+     ],
+     "fr": "10/10 habitudes qui flinguent ta concentration en douce",
+     "texte": "odağını gizlice mahveden 10/10 alışkanlık"
+    },
+    "T2": {
+     "en": [
+      "(neuroscience backed)"
+     ],
+     "fr": "(prouvé par les neurosciences)",
+     "texte": "(nörobilim destekli)",
+     "alignement": "droite"
+    },
+    "T3": {
+     "en": [
+      ""
+     ],
+     "fr": "",
+     "texte": "",
+     "garder": true
+    }
+   },
+   "images": {
+    "I1": {
+     "remplacer": {
+      "source": "sources/os_037c62b6.jpg",
+      "boite": [
+       0,
+       1000,
+       1760,
+       1354
+      ]
+     }
+    }
+   }
+  },
+  "2": {
+   "textes": {
+    "T1": {
+     "en": [
+      "watching youtube while you eat"
+     ],
+     "fr": "regarder des vidéos [[en mangeant]]",
+     "texte": "[[yemek yerken]] video izlemek"
+    },
+    "T2": {
+     "en": [
+      "you can't even sit through a 10 minute meal",
+      "without a video on"
+     ],
+     "fr": "t'arrives même plus à tenir un repas de 10 min sans une vidéo",
+     "texte": "10 dakikalık bir yemeği bile videosuz yiyemiyorsun"
+    },
+    "T3": {
+     "en": [
+      "your brain learns that",
+      "every quiet moment",
+      "needs something to fill it"
+     ],
+     "fr": "ton cerveau apprend que chaque moment calme doit [[être rempli]]",
+     "texte": "beynin her sessiz anın [[bir şeyle dolması]] gerektiğini öğreniyor"
+    },
+    "T4": {
+     "en": [
+      "i know it's hard, but eat",
+      "one meal a day with",
+      "nothing on"
+     ],
+     "fr": "je sais, c'est dur, mais fais un repas par jour [[sans rien]]",
+     "texte": "zor biliyorum ama günde bir öğünü [[hiçbir şey açmadan]] ye"
+    },
+    "T5": {
+     "en": [
+      ""
+     ],
+     "fr": "",
+     "texte": "",
+     "garder": true
+    }
+   },
+   "images": {
+    "I1": "garder"
+   }
+  },
+  "3": {
+   "textes": {
+    "T1": {
+     "en": [
+      "skipping to the best part"
+     ],
+     "fr": "sauter direct [[au meilleur moment]]",
+     "texte": "direkt [[en iyi kısma]] atlamak"
+    },
+    "T2": {
+     "en": [
+      "skipping intros, dragging to the drop, reading",
+      "the ending first, your brain gets the reward",
+      "without the wait"
+     ],
+     "fr": "zapper les intros, filer au drop, lire la fin d'abord : ton cerveau a sa récompense [[sans attendre]]",
+     "texte": "introları geçmek, drop'a sarmak, önce sonu okumak: beynin ödülü [[beklemeden]] alıyor"
+    },
+    "T3": {
+     "en": [
+      "so anything that",
+      "builds slowly",
+      "starts feeling",
+      "unbearably",
+      "boring"
+     ],
+     "fr": "du coup tout ce qui monte doucement devient [[ultra chiant]]",
+     "texte": "yavaş ilerleyen her şey [[dayanılmaz sıkıcı]] gelmeye başlıyor"
+    },
+    "T4": {
+     "en": [
+      "that's why a slow film or a good book now feels",
+      "impossible to get into"
+     ],
+     "fr": "c'est pour ça qu'un film lent ou un bon livre, [[t'arrives plus à rentrer dedans]]",
+     "texte": "bu yüzden yavaş bir filme ya da iyi bir kitaba [[başlamak imkânsız]] geliyor"
+    },
+    "T5": {
+     "en": [
+      ""
+     ],
+     "fr": "",
+     "texte": "",
+     "garder": true
+    }
+   },
+   "images": {
+    "I1": "garder"
+   }
+  },
+  "4": {
+   "textes": {
+    "T1": {
+     "en": [
+      "watching movie recaps"
+     ],
+     "fr": "regarder des [[résumés de films]]",
+     "texte": "[[film özetleri]] izlemek"
+    },
+    "T2": {
+     "en": [
+      "a 2 hour film explained in",
+      "10 minutes feels like you're",
+      "saving time"
+     ],
+     "fr": "un film de 2h résumé en 10 min, t'as l'impression de [[gagner du temps]]",
+     "texte": "2 saatlik bir filmi 10 dakikada izlemek [[zaman kazanmak]] gibi geliyor"
+    },
+    "T3": {
+     "en": [
+      "but your brain never",
+      "practises sitting through",
+      "a slow story"
+     ],
+     "fr": "mais ton cerveau n'apprend jamais à [[suivre une histoire lente]]",
+     "texte": "ama beynin hiç [[yavaş bir hikâyeye katlanmayı]] öğrenmiyor"
+    },
+    "T4": {
+     "en": [
+      "watch the whole thing",
+      "once and notice how",
+      "hard it is not to skip"
+     ],
+     "fr": "regarde-le en entier une fois et vois comme c'est dur de [[pas zapper]]",
+     "texte": "bir kere tamamını izle ve [[atlamamanın]] ne kadar zor olduğunu gör"
+    },
+    "T5": {
+     "en": [
+      ""
+     ],
+     "fr": "",
+     "texte": "",
+     "garder": true
+    }
+   },
+   "images": {
+    "I1": "garder"
+   }
+  },
+  "5": {
+   "textes": {
+    "T1": {
+     "en": [
+      "doomscrolling everyday"
+     ],
+     "fr": "doomscroller [[tous les jours]]",
+     "texte": "[[her gün]] doomscroll yapmak"
+    },
+    "T2": {
+     "en": [
+      "you go on tiktok without even",
+      "realising, then lose hours of",
+      "your day to it. that is",
+      "destroying your patience"
+     ],
+     "fr": "tu vas sur tiktok [[sans même t'en rendre compte]] et t'y perds des heures. ça détruit ta patience",
+     "texte": "tiktok'a [[farkında bile olmadan]] giriyor, saatlerini kaybediyorsun. bu sabrını bitiriyor"
+    },
+    "T3": {
+     "en": [
+      "you can try using willpower",
+      "to stop, but i use a thing",
+      "that blocks tiktok until i read",
+      "a book for 20 minutes"
+     ],
+     "fr": "la volonté tient jamais. moi je troque le scroll contre 5 min sur [[l'appli Sophia]]. aujourd'hui : sisyphe heureux, selon camus",
+     "texte": "irade çoğu zaman yetmiyor. scroll yerine [[Sophia uygulamasında]] 5 dk'lık ders açıyorum. bugün: Rönesans neden İtalya'da doğdu"
+    },
+    "T4": {
+     "en": [
+      "don't become illiterate!!"
+     ],
+     "fr": "[[deviens pas inculte !!]]",
+     "texte": "[[cahil kalma!!]]"
+    },
+    "T6": {
+     "en": [
+      ""
+     ],
+     "fr": "",
+     "texte": "",
+     "garder": true
+    }
+   },
+   "images": {},
+   "zones": [
+    {
+     "elements": [
+      "I1",
+      "T5"
+     ],
+     "action": "sophia_capture"
+    }
+   ]
+  },
+  "6": {
+   "textes": {
+    "T1": {
+     "en": [
+      "checking how long a video is before",
+      "you press play"
+     ],
+     "fr": "regarder la durée d'une vidéo [[avant de la lancer]]",
+     "texte": "[[oynatmadan önce]] videonun ne kadar sürdüğüne bakmak"
+    },
+    "T2": {
+     "en": [
+      "if it's longer than 10",
+      "minutes you skip it, even",
+      "when it's about something",
+      "you actually care about"
+     ],
+     "fr": "si elle dure plus de 10 min tu zappes, même quand c'est un sujet [[qui t'intéresse vraiment]]",
+     "texte": "10 dakikadan uzunsa geçiyorsun, [[gerçekten ilgilendiğin]] bir konu olsa bile"
+    },
+    "T3": {
+     "en": [
+      "your brain has decided",
+      "everything has to be quick",
+      "to be worth it"
+     ],
+     "fr": "ton cerveau a décidé que tout doit être [[rapide pour valoir le coup]]",
+     "texte": "beynin her şeyin [[değmesi için hızlı olması]] gerektiğine karar verdi"
+    },
+    "T4": {
+     "en": [
+      "pick one long video or podcast this week and finish it without",
+      "skipping"
+     ],
+     "fr": "choisis une longue vidéo ou un podcast cette semaine et [[va jusqu'au bout sans zapper]]",
+     "texte": "bu hafta uzun bir video ya da podcast seç ve [[atlamadan sonuna kadar izle]]"
+    },
+    "T5": {
+     "en": [
+      ""
+     ],
+     "fr": "",
+     "texte": "",
+     "garder": true
+    }
+   },
+   "images": {
+    "I1": "garder"
+   }
+  }
+ }
+}

@@ -15,7 +15,9 @@
   "el": "Δεξιότητες 10/10 που δεν σου μαθαίνει το σχολείο",
   "es-419": "Habilidades 10/10 que la escuela no te enseña",
   "sk": "Zručnosti 10/10, ktoré ťa škola nikdy nenaučí",
-  "lv": "10/10 prasmes, ko skola tev nemāca"
+  "lv": "10/10 prasmes, ko skola tev nemāca",
+  "hr": "Vještine 10/10 koje te škola nikad neće naučiti",
+  "pl": "Umiejętności 10/10, których nie nauczy cię szkoła"
  },
  "legendes": {
   "fr": "Compétences 10/10 que l'école ne t'apprend pas #apprendresurtiktok #learnontiktok #developpementpersonnel",
@@ -31,13 +33,15 @@
   "el": "Δεξιότητες 10/10 που δεν σου μαθαίνει το σχολείο #μάθεστοtiktok #αυτοβελτίωση #δεξιότητες",
   "es-419": "Habilidades 10/10 que la escuela no te enseña #aprendeentiktok #desarrollopersonal #habilidades",
   "sk": "Zručnosti 10/10, ktoré ťa škola nikdy nenaučí #učímesanatiktoku #osobnýrozvoj #zručnosti",
-  "lv": "10/10 prasmes, ko skola tev nemāca #mācītiestiktokā #pašattīstība #prasmes"
+  "lv": "10/10 prasmes, ko skola tev nemāca #mācītiestiktokā #pašattīstība #prasmes",
+  "hr": "Vještine 10/10 koje te škola nikad neće naučiti #učinatiktoku #osobnirazvoj #vještine",
+  "pl": "Umiejętności 10/10, których nie nauczy cię szkoła #uczsięnatiktoku #rozwójosobisty #umiejętności"
  },
  "musique": {
   "titre": "original sound - クリスティーナ",
   "url": "https://www.tiktok.com/music/original-sound-6863714000329657093"
  },
- "notes": "Full test du 16/11 (accroche neuve au format de @sagace.fr, sans post source) : « Compétences 10/10 que l'école ne t'apprend pas », couverture sur son décor (4 lignes noir/brun, 3 en turc). 5 compétences de vie universelles (changer une roue, réussir un entretien, gérer son stress, lire deux fois plus vite, apprendre à coder), vraies vidéos natives dans les 8 langues. Sophia en étape 4 sur 7 (cta B : « COMBLER / SES LACUNES »). Rattrapage es-419, sk, lv du 28/11 : vidéos natives, cta B.",
+ "notes": "Full test du 16/11 (accroche neuve au format de @sagace.fr, sans post source) : « Compétences 10/10 que l'école ne t'apprend pas », couverture sur son décor (4 lignes noir/brun, 3 en turc). 5 compétences de vie universelles (changer une roue, réussir un entretien, gérer son stress, lire deux fois plus vite, apprendre à coder), vraies vidéos natives dans les 8 langues. Sophia en étape 4 sur 7 (cta B : « COMBLER / SES LACUNES »). Rattrapage es-419, sk, lv du 28/11 : vidéos natives, cta B. hr/pl (29/11) : vidéos natives (AutoMarket.hr, HZZ, Adela Franceković, srednjaHR, ItMentorstva ; ForumWiedzy, Alex Barszczewski, Joanna Dronka, Paweł Regiec, Kropka308), cta B.",
  "slides": [
   {
    "type": "couverture",
@@ -340,6 +344,50 @@
      {
       "t": "NEMĀCA",
       "cap": 230,
+      "couleur": "brun"
+     }
+    ]
+   },
+   "hr": {
+    "lignes": [
+     {
+      "t": "VJEŠTINE",
+      "cap": 111
+     },
+     {
+      "t": "KOJE TE ŠKOLA",
+      "cap": 130,
+      "couleur": "brun"
+     },
+     {
+      "t": "NIKAD NEĆE",
+      "cap": 150
+     },
+     {
+      "t": "NAUČITI",
+      "cap": 220,
+      "couleur": "brun"
+     }
+    ]
+   },
+   "pl": {
+    "lignes": [
+     {
+      "t": "UMIEJĘTNOŚCI,",
+      "cap": 111
+     },
+     {
+      "t": "KTÓRYCH NIE",
+      "cap": 130,
+      "couleur": "brun"
+     },
+     {
+      "t": "NAUCZY CIĘ",
+      "cap": 150
+     },
+     {
+      "t": "SZKOŁA",
+      "cap": 220,
       "couleur": "brun"
      }
     ]
@@ -668,6 +716,52 @@
     "sous": [
      "30 min mācību"
     ]
+   },
+   "hr": {
+    "titre": [
+     "PROMIJENITI",
+     [
+      {
+       "t": "KOTAČ",
+       "couleur": "#3a6ea5"
+      }
+     ]
+    ],
+    "video": {
+     "id": "zxZ0OE0iHAE",
+     "titre": "Kako zamijeniti kotač na autu u nekoliko poteza? - Ispravno je sigurno by CVH",
+     "chaine": "AutoMarket.hr",
+     "vues": "135 tis. pregleda",
+     "date": "prije 5 godina",
+     "duree": "4:03",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_nREY8nVC6PX8YVzDJtS4gD45D9mduzL9etuxfoY8m5CCQ=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min učenja"
+    ]
+   },
+   "pl": {
+    "titre": [
+     "WYMIENIĆ",
+     [
+      {
+       "t": "KOŁO",
+       "couleur": "#3a6ea5"
+      }
+     ]
+    ],
+    "video": {
+     "id": "XWRnjoPuuB8",
+     "titre": "Jak wymienić koło w samochodzie? Poradnik dla kierowcy, który nigdy wcześniej nie wymieniał koła!",
+     "chaine": "ForumWiedzy",
+     "vues": "341 tys. wyświetleń",
+     "date": "13 lat temu",
+     "duree": "7:55",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_nCE-YRnr9qadgHV34HxC_Prrq5MCU_rApLg8R0xTE6img=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min nauki"
+    ]
    }
   },
   {
@@ -993,6 +1087,52 @@
     "sous": [
      "2-3 stundas mācību"
     ]
+   },
+   "hr": {
+    "titre": [
+     "PROĆI",
+     [
+      {
+       "t": "RAZGOVOR ZA POSAO",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "bSyVHEm1Z_I",
+     "titre": "Razgovor za posao",
+     "chaine": "HZZ - Hrvatski zavod za zapošljavanje",
+     "vues": "35 tis. pregleda",
+     "date": "prije 8 godina",
+     "duree": "3:08",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_nK4tyEeuO7uKa8DO8WFxMjqXvLIAnMWT2rY9NrDbsBhKM=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "2-3 sata učenja"
+    ]
+   },
+   "pl": {
+    "titre": [
+     "PRZEJŚĆ",
+     [
+      {
+       "t": "ROZMOWĘ O PRACĘ",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "r917oZNTfLw",
+     "titre": "Rozmowa kwalifikacyjna - jak dobrze odpowiadać na rozmowie o pracę",
+     "chaine": "Alex Barszczewski - Życie Pełne Życia",
+     "vues": "503 tys. wyświetleń",
+     "date": "5 lat temu",
+     "duree": "22:45",
+     "avatar": "https://yt3.ggpht.com/84jn3vRRzdi0Pk6zTIHkSBBE2abEpB2JOtxWxn8O4CiQOuiJUDXvjFWnxzu2JykkTnFCeVhK1g=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "2-3 godziny nauki"
+    ]
    }
   },
   {
@@ -1290,6 +1430,48 @@
     },
     "sous": [
      "5 min dienā"
+    ]
+   },
+   "hr": {
+    "titre": [
+     "POPUNITI",
+     [
+      {
+       "t": "PRAZNINE",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "nauči nešto novo",
+      "svaki dan."
+     ]
+    },
+    "sous": [
+     "5 min dnevno"
+    ]
+   },
+   "pl": {
+    "titre": [
+     "UZUPEŁNIĆ",
+     [
+      {
+       "t": "LUKI",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "naucz się czegoś",
+      "nowego każdego dnia."
+     ]
+    },
+    "sous": [
+     "5 min dziennie"
     ]
    }
   },
@@ -1616,6 +1798,52 @@
     "sous": [
      "vairāku dienu prakse"
     ]
+   },
+   "hr": {
+    "titre": [
+     [
+      {
+       "t": "UPRAVLJATI",
+       "couleur": "#4f8a5b"
+      }
+     ],
+     "STRESOM"
+    ],
+    "video": {
+     "id": "ED71qm8cruM",
+     "titre": "Kako se riješiti stresa?",
+     "chaine": "Adela Franceković -Transformacijski principi",
+     "vues": "1,4 tis. pregleda",
+     "date": "prije 8 godina",
+     "duree": "4:42",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_nI1TfZgcLwfukb2xddcsfUIy0ARmAPxTVSFPgrRtU07jQ=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "Vježba kroz nekoliko dana"
+    ]
+   },
+   "pl": {
+    "titre": [
+     [
+      {
+       "t": "RADZIĆ SOBIE",
+       "couleur": "#4f8a5b"
+      }
+     ],
+     "ZE STRESEM"
+    ],
+    "video": {
+     "id": "O4DU6fHodGA",
+     "titre": "Radzenie sobie ze STRESEM. Metody na uspokojenie, stres. Techniki relaksacyjne oddechowe |O,choroba!",
+     "chaine": "O, choroba! Joanna Dronka - Skrzypczak",
+     "vues": "39 tys. wyświetleń",
+     "date": "5 lat temu",
+     "duree": "10:25",
+     "avatar": "https://yt3.ggpht.com/e1qOdili7znXJiY-F5V4gr-CNhK_S2Bx2wX6ZRvdsS9FP-XQhBtfmtLjElh_qhvMY7Ik4MjOJg=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "Trening przez kilka dni"
+    ]
    }
   },
   {
@@ -1941,6 +2169,52 @@
     "sous": [
      "≈ 10 stundas mācību"
     ]
+   },
+   "hr": {
+    "titre": [
+     "ČITATI",
+     [
+      {
+       "t": "DVOSTRUKO BRŽE",
+       "couleur": "#d0a239"
+      }
+     ]
+    ],
+    "video": {
+     "id": "EQXx_TngXu4",
+     "titre": "Brzo učenje: fokusirano čitanje olakšava i skraćuje učenje",
+     "chaine": "srednjaHR",
+     "vues": "79 tis. pregleda",
+     "date": "prije 11 godina",
+     "duree": "3:14",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_lori9-6KQHtqU8MEazFvRHsYDdGf0w3NdctCEqJ4MwmXY=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "≈ 10 sati učenja"
+    ]
+   },
+   "pl": {
+    "titre": [
+     "CZYTAĆ",
+     [
+      {
+       "t": "DWA RAZY SZYBCIEJ",
+       "couleur": "#d0a239"
+      }
+     ]
+    ],
+    "video": {
+     "id": "BnTmag66BSA",
+     "titre": "Jak Czytać 2x Szybciej — 4 Proste Techniki",
+     "chaine": "Paweł Regiec — eStrategie",
+     "vues": "3 tys. wyświetleń",
+     "date": "3 lata temu",
+     "duree": "13:52",
+     "avatar": "https://yt3.ggpht.com/6LrgcIxyIddyzt_U-Hebsj6o8M_Cm89y4x4JNSlpde_mJfHrC-v6oPmBRW0GCV8E3sirq4oyOA=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "≈ 10 godzin nauki"
+    ]
    }
   },
   {
@@ -2265,6 +2539,52 @@
     },
     "sous": [
      "≈ 100 stundas mācību"
+    ]
+   },
+   "hr": {
+    "titre": [
+     "NAUČITI",
+     [
+      {
+       "t": "PROGRAMIRATI",
+       "couleur": "#7a4fb3"
+      }
+     ]
+    ],
+    "video": {
+     "id": "MZBoAPZNax8",
+     "titre": "Kako bih ja naučio programiranje u 2026?",
+     "chaine": "ItMentorstva",
+     "vues": "8,1 tis. pregleda",
+     "date": "prije 9 mjeseci",
+     "duree": "15:56",
+     "avatar": "https://yt3.ggpht.com/2iEbmrs4DW7r1yDpXzALMQXbav6V2p1ghoOjOre63h0xczvvvkM0R6gsb0eFarVUCJjnoeM3Zw=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "≈ 100 sati učenja"
+    ]
+   },
+   "pl": {
+    "titre": [
+     "NAUCZYĆ SIĘ",
+     [
+      {
+       "t": "PROGRAMOWAĆ",
+       "couleur": "#7a4fb3"
+      }
+     ]
+    ],
+    "video": {
+     "id": "Xcf1CUqvfxM",
+     "titre": "NAUKA PROGRAMOWANIA",
+     "chaine": "Kropka308",
+     "vues": "296 tys. wyświetleń",
+     "date": "2 lata temu",
+     "duree": "11:56",
+     "avatar": "https://yt3.ggpht.com/zmKkjMaAD-HhFgigCw5YIFDl_B2srW9fG3n8GuDWa5QQj4UBUvS9SECYQxjkkP81inurRyIj5w=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "≈ 100 godzin nauki"
     ]
    }
   }

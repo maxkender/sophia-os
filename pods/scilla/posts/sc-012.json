@@ -1,0 +1,248 @@
+{
+ "id": "sc-012",
+ "titre": {
+  "en": "How the paintings you love reveal what you're looking for",
+  "de": "Wie die Bilder, die du liebst, verraten, wonach du suchst",
+  "fr": "Comment les tableaux que tu aimes révèlent ce que tu cherches",
+  "it": "Come i quadri che ami rivelano cosa stai cercando",
+  "es": "Cómo los cuadros que te gustan revelan lo que estás buscando",
+  "pt-BR": "Como as pinturas que você ama revelam o que você procura",
+  "nl": "Hoe de schilderijen waar je van houdt verraden wat je zoekt",
+  "pl": "Jak obrazy, które kochasz, zdradzają, czego szukasz"
+ },
+ "legendes": {
+  "en": "tell me which one you are 👇\n#art #paintings #arthistory #museum #slowliving",
+  "de": "sag mir, welcher Typ du bist 👇\n#kunst #gemälde #kunstgeschichte #museum #slowliving",
+  "fr": "dis-moi lequel tu es 👇\n#art #peinture #histoiredelart #musée #slowliving",
+  "it": "dimmi quale sei 👇\n#arte #pittura #storiadellarte #museo #slowliving",
+  "es": "dime cuál eres 👇\n#arte #pintura #historiadelarte #museo #slowliving",
+  "pt-BR": "me conta qual é você 👇\n#arte #pintura #historiadaarte #museu #slowliving",
+  "nl": "vertel me welke jij bent 👇\n#kunst #schilderijen #kunstgeschiedenis #museum #slowliving",
+  "pl": "napisz, który to ty 👇\n#sztuka #malarstwo #historiasztuki #muzeum #slowliving"
+ },
+ "musique": {
+  "titre": "Deep in a Wave",
+  "url": "https://www.tiktok.com/music/Deep-in-a-Wave-7080777625089690414"
+ },
+ "oeuvres": {
+  "images/oeuvres/caillebotte-chrysanthemes.jpg": {
+   "musee": "The Met",
+   "id": "671456",
+   "titre": "Chrysanthemums in the Garden at Petit-Gennevilliers",
+   "artiste": "Gustave Caillebotte",
+   "date": "1893",
+   "url": "https://www.metmuseum.org/art/collection/search/671456"
+  },
+  "images/oeuvres/sisley-route-moret.jpg": {
+   "musee": "The Met",
+   "id": "437684",
+   "titre": "The Road from Moret to Saint-Mammès",
+   "artiste": "Alfred Sisley",
+   "date": "1883–85",
+   "url": "https://www.metmuseum.org/art/collection/search/437684"
+  },
+  "images/oeuvres/lautrec-nys.jpg": {
+   "musee": "The Met",
+   "id": "437834",
+   "titre": "Mademoiselle Nys",
+   "artiste": "Henri de Toulouse-Lautrec",
+   "date": "1899",
+   "url": "https://www.metmuseum.org/art/collection/search/437834"
+  },
+  "images/oeuvres/bonheur-marche-chevaux.jpg": {
+   "musee": "The Met",
+   "id": "435702",
+   "titre": "The Horse Fair",
+   "artiste": "Rosa Bonheur",
+   "date": "1852–55",
+   "url": "https://www.metmuseum.org/art/collection/search/435702"
+  },
+  "images/oeuvres/gauguin-theiere.jpg": {
+   "musee": "The Met",
+   "id": "437999",
+   "titre": "Still Life with Teapot and Fruit",
+   "artiste": "Paul Gauguin",
+   "date": "1896",
+   "url": "https://www.metmuseum.org/art/collection/search/437999"
+  }
+ },
+ "notes": "Full test (accroche jamais faite chez nous), famille « How your … reveal … » au format de @scilla2047 : le genre de tableau qu'on aime, un genre par slide en « If you love … ». Rien d'un diagnostic : un jeu. Couverture : Caillebotte, Chrysanthemums in the Garden at Petit-Gennevilliers (1893, Met 671456). Faits : The Road from Moret to Saint-Mammès (Sisley, 1883–85, Met 437684) ; Mademoiselle Nys (Toulouse-Lautrec, 1899, Met 437834), peinte à traits rapides sur bois brut ; The Horse Fair (Rosa Bonheur, 1852–55, Met 435702) : elle est allée dessiner au marché aux chevaux de Paris pendant des mois (notice du Met ; cadre doré rogné) ; Still Life with Teapot and Fruit (Gauguin, 1896, Met 437999). Slide Artura (3, au milieu) : Bonheur avec le logo ; cta C.",
+ "slides": [
+  {
+   "type": "couverture",
+   "image": "images/oeuvres/caillebotte-chrysanthemes.jpg",
+   "cadrage": {
+    "y": 0.4
+   },
+   "en": {
+    "titre": "How the paintings you love reveal {what you're looking for}"
+   },
+   "de": {
+    "titre": "Wie die Bilder, die du liebst, verraten, {wonach du suchst}"
+   },
+   "fr": {
+    "titre": "Comment les tableaux que tu aimes révèlent {ce que tu cherches}"
+   },
+   "it": {
+    "titre": "Come i quadri che ami rivelano {cosa stai cercando}"
+   },
+   "es": {
+    "titre": "Cómo los cuadros que te gustan revelan {lo que estás buscando}"
+   },
+   "pt-BR": {
+    "titre": "Como as pinturas que você ama revelam {o que você procura}"
+   },
+   "nl": {
+    "titre": "Hoe de schilderijen waar je van houdt verraden {wat je zoekt}"
+   },
+   "pl": {
+    "titre": "Jak obrazy, które kochasz, zdradzają, {czego szukasz}"
+   }
+  },
+  {
+   "type": "point",
+   "image": "images/oeuvres/sisley-route-moret.jpg",
+   "en": {
+    "titre": "If you love landscapes",
+    "texte": "You're looking for room to breathe. A road, a few trees, a house far away: Sisley never fills the whole canvas, he leaves you a way out."
+   },
+   "de": {
+    "titre": "Wenn du Landschaften liebst",
+    "texte": "Du suchst Raum zum Atmen. Ein Weg, ein paar Bäume, ein Haus in der Ferne: Sisley füllt nie die ganze Leinwand, er lässt dir einen Ausweg."
+   },
+   "fr": {
+    "titre": "Si tu aimes les paysages",
+    "texte": "Tu cherches de l'air. Un chemin, quelques arbres, une maison au loin : Sisley ne remplit jamais toute la toile, il te laisse une sortie."
+   },
+   "it": {
+    "titre": "Se ami i paesaggi",
+    "texte": "Cerchi spazio per respirare. Una strada, qualche albero, una casa lontana: Sisley non riempie mai tutta la tela, ti lascia una via d'uscita."
+   },
+   "es": {
+    "titre": "Si te gustan los paisajes",
+    "texte": "Buscas espacio para respirar. Un camino, unos árboles, una casa a lo lejos: Sisley nunca llena todo el lienzo, te deja una salida."
+   },
+   "pt-BR": {
+    "titre": "Se você ama paisagens",
+    "texte": "Você procura espaço para respirar. Uma estrada, algumas árvores, uma casa ao longe: Sisley nunca enche a tela inteira, ele te deixa uma saída."
+   },
+   "nl": {
+    "titre": "Als je van landschappen houdt",
+    "texte": "Je zoekt ruimte om te ademen. Een weg, een paar bomen, een huis in de verte: Sisley vult nooit het hele doek, hij laat je een uitweg."
+   },
+   "pl": {
+    "titre": "Jeśli kochasz pejzaże",
+    "texte": "Szukasz miejsca, żeby odetchnąć. Droga, kilka drzew, dom w oddali: Sisley nigdy nie wypełnia całego płótna, zostawia ci wyjście."
+   }
+  },
+  {
+   "type": "point",
+   "image": "images/oeuvres/lautrec-nys.jpg",
+   "en": {
+    "titre": "If you love portraits",
+    "texte": "You're looking for someone who really sees you. Toulouse-Lautrec caught Mademoiselle Nys in a few quick lines, and she's more alive than most photos."
+   },
+   "de": {
+    "titre": "Wenn du Porträts liebst",
+    "texte": "Du suchst jemanden, der dich wirklich sieht. Toulouse-Lautrec hielt Mademoiselle Nys in ein paar schnellen Strichen fest, und sie wirkt lebendiger als die meisten Fotos."
+   },
+   "fr": {
+    "titre": "Si tu aimes les portraits",
+    "texte": "Tu cherches quelqu'un qui te voit vraiment. Toulouse-Lautrec a saisi Mademoiselle Nys en quelques traits rapides, et elle est plus vivante que la plupart des photos."
+   },
+   "it": {
+    "titre": "Se ami i ritratti",
+    "texte": "Cerchi qualcuno che ti veda davvero. Toulouse-Lautrec ha colto Mademoiselle Nys in poche linee veloci, ed è più viva della maggior parte delle foto."
+   },
+   "es": {
+    "titre": "Si te gustan los retratos",
+    "texte": "Buscas a alguien que te vea de verdad. Toulouse-Lautrec captó a Mademoiselle Nys con unas pocas líneas rápidas, y está más viva que casi cualquier foto."
+   },
+   "pt-BR": {
+    "titre": "Se você ama retratos",
+    "texte": "Você procura alguém que te veja de verdade. Toulouse-Lautrec capturou Mademoiselle Nys em poucos traços rápidos, e ela parece mais viva que a maioria das fotos."
+   },
+   "nl": {
+    "titre": "Als je van portretten houdt",
+    "texte": "Je zoekt iemand die je echt ziet. Toulouse-Lautrec ving Mademoiselle Nys in een paar snelle lijnen, en ze is levendiger dan de meeste foto's."
+   },
+   "pl": {
+    "titre": "Jeśli kochasz portrety",
+    "texte": "Szukasz kogoś, kto naprawdę cię widzi. Toulouse-Lautrec uchwycił pannę Nys kilkoma szybkimi kreskami i jest bardziej żywa niż większość zdjęć."
+   }
+  },
+  {
+   "type": "artura",
+   "image": "images/oeuvres/bonheur-marche-chevaux.jpg",
+   "en": {
+    "titre": "If you love busy scenes",
+    "texte": "You're looking for stories. Rosa Bonheur went back to the Paris horse market again and again to sketch it. I learned to look again one painting at a time, on Artura."
+   },
+   "de": {
+    "titre": "Wenn du volle Szenen liebst",
+    "texte": "Du suchst Geschichten. Rosa Bonheur ging immer wieder auf den Pariser Pferdemarkt, um ihn zu zeichnen. Ich habe auf Artura wieder sehen gelernt, ein Gemälde nach dem anderen."
+   },
+   "fr": {
+    "titre": "Si tu aimes les scènes pleines de monde",
+    "texte": "Tu cherches des histoires. Rosa Bonheur est retournée encore et encore au marché aux chevaux de Paris pour le dessiner. J'ai réappris à regarder un tableau à la fois, sur Artura."
+   },
+   "it": {
+    "titre": "Se ami le scene affollate",
+    "texte": "Cerchi storie. Rosa Bonheur è tornata più e più volte al mercato dei cavalli di Parigi per disegnarlo. Ho imparato di nuovo a guardare un quadro alla volta, su Artura."
+   },
+   "es": {
+    "titre": "Si te gustan las escenas llenas de vida",
+    "texte": "Buscas historias. Rosa Bonheur volvió una y otra vez al mercado de caballos de París para dibujarlo. Aprendí a mirar otra vez un cuadro a la vez, en Artura."
+   },
+   "pt-BR": {
+    "titre": "Se você ama cenas movimentadas",
+    "texte": "Você procura histórias. Rosa Bonheur voltou várias vezes à feira de cavalos de Paris para desenhá-la. Reaprendi a olhar uma pintura de cada vez, no Artura."
+   },
+   "nl": {
+    "titre": "Als je van drukke taferelen houdt",
+    "texte": "Je zoekt verhalen. Rosa Bonheur ging keer op keer naar de paardenmarkt van Parijs om die te tekenen. Ik heb opnieuw leren kijken, één schilderij tegelijk, op Artura."
+   },
+   "pl": {
+    "titre": "Jeśli kochasz tłoczne sceny",
+    "texte": "Szukasz historii. Rosa Bonheur wciąż wracała na paryski targ koński, żeby go szkicować. Na nowo uczę się patrzeć, obraz po obrazie, w aplikacji Artura."
+   }
+  },
+  {
+   "type": "point",
+   "image": "images/oeuvres/gauguin-theiere.jpg",
+   "en": {
+    "titre": "If you love still lifes",
+    "texte": "You're looking for calm in small things. A teapot, a few mangoes, a white cloth: Gauguin gives a breakfast table the weight of a whole landscape."
+   },
+   "de": {
+    "titre": "Wenn du Stillleben liebst",
+    "texte": "Du suchst Ruhe in kleinen Dingen. Eine Teekanne, ein paar Mangos, ein weißes Tuch: Gauguin gibt einem Frühstückstisch das Gewicht einer ganzen Landschaft."
+   },
+   "fr": {
+    "titre": "Si tu aimes les natures mortes",
+    "texte": "Tu cherches le calme dans les petites choses. Une théière, quelques mangues, une nappe blanche : Gauguin donne à une table du matin le poids d'un paysage entier."
+   },
+   "it": {
+    "titre": "Se ami le nature morte",
+    "texte": "Cerchi la calma nelle piccole cose. Una teiera, qualche mango, una tovaglia bianca: Gauguin dà a una tavola della colazione il peso di un intero paesaggio."
+   },
+   "es": {
+    "titre": "Si te gustan los bodegones",
+    "texte": "Buscas calma en las cosas pequeñas. Una tetera, unos mangos, un mantel blanco: Gauguin le da a una mesa de desayuno el peso de un paisaje entero."
+   },
+   "pt-BR": {
+    "titre": "Se você ama naturezas-mortas",
+    "texte": "Você procura calma nas pequenas coisas. Um bule, algumas mangas, uma toalha branca: Gauguin dá a uma mesa de café o peso de uma paisagem inteira."
+   },
+   "nl": {
+    "titre": "Als je van stillevens houdt",
+    "texte": "Je zoekt rust in kleine dingen. Een theepot, een paar mango's, een wit kleed: Gauguin geeft een ontbijttafel het gewicht van een heel landschap."
+   },
+   "pl": {
+    "titre": "Jeśli kochasz martwe natury",
+    "texte": "Szukasz spokoju w małych rzeczach. Czajniczek, kilka mango, biały obrus: Gauguin nadaje stołowi do śniadania wagę całego pejzażu."
+   }
+  }
+ ],
+ "type_bleo": "full_test"
+}

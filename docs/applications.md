@@ -122,6 +122,7 @@ application.
    |---|---|---|---|
    | `run`, `running`, `runner`, `marathon`, `trail`, `jogging` (mot entier) | running, en @ variés (voir plus bas) | `emma.mrtn04`, `itsleaa217`, `lou2003.sunday` | running |
    | `art`, `arts`, `artsy`, `museum`, `gallery`, `painting`, `peinture`, `renaissance`… (mot entier, après tous les thèmes ci-dessous) | art, en @ variés | `chloe.drnd07`, `ines.museum2002`, `sunday.frames461` | art |
+   | `fit`, `fitness`, `nutrition`, `muscu`, `calorie(s)`, `protein`, `macros`, `mealprep` (mot entier, en dernier comme l'art) | salle et bien manger, en @ variés | `theo.meals2001`, `sunday.bowls461`, `lou_kitchen88` | fitness and healthy eating |
    | `study`, `etud` | études | `lea.revisions318` | study |
    | `rh`, `career`, `carriere` | carrière | `emma.career204` | career advice |
    | `psych`, `mental` | psycho | `noah.mind611` | psychology |
@@ -171,6 +172,16 @@ application.
    course (`FINS_SANS_NOM_PAR_THEME`). Une bio sur deux parle d'art (« one
    painting a day », « museums on sundays »), une sur trois de la vie de tous
    les jours, le reste de curiosité ; mots du @ et bios dans les 32 langues.
+
+   **La nutrition (Calyra, 29/11)** passe en dernier, comme l'art :
+   `blond_male_fit` prend l'identité nutrition, mais garde le genre et les
+   photos d'un label « male ». Mots ENTIERS seulement (`outfits` n'en est pas),
+   et ni `gym` ni `food` : `male_gym` et `debloat_food_girl`, labels Atala
+   d'avant, gardent leur identité. Un label Calyra se termine par `_fit`. Ses
+   comptes ont des @ variés ; une bio sur deux parle de salle ou de bien
+   manger (« meal prep sundays », « protein with every meal »), l'autre de la
+   vie de tous les jours. Jamais de régime, de kilos ni de calories dans une
+   bio : le sujet est sensible.
 
    **Les @ variés (running).** Trente comptes « prenom.mot-de-course123 » se
    reconnaissent au premier coup d'œil. Les comptes d'un label de running
@@ -420,12 +431,11 @@ autres applications n'ont pas :
 Reste à faire, à l'écran :
 1. Relire `pertinence_calyra` et `placement_calyra`.
 2. Créer le lien `taap.it/calyra` (ou corriger le lien dans Réglages).
-3. Créer ses labels et leurs sources. Aucun thème d'identité n'existe encore
-   pour la nutrition (§ 5) : sans lui, ses comptes prennent l'identité du mot
-   que leur nom contient (`clean` → bien-être, `male` → discipline), sinon
-   « culture générale ». À écrire dans le code avant de recruter
-   (`label_theme.ts`, `persona_identite.ts`, `THEME_ATTENDU`), avec la niche
-   du warm-up.
+3. Importer les sources de ses labels (29/11 : `classic_female_fit`,
+   `faceless_female_fit`, `blonde_female_fit`, `go_muscu_1`, `blond_male_fit`,
+   `dark_male_fit`, 17 comptes au prochain batch de la Bible). Ses comptes
+   prennent l'identité « nutrition » (§ 5), niche du warm-up « fitness and
+   healthy eating » : un nouveau label Calyra se termine par `_fit`.
 4. Écrire sa fiche (Fiches), ajouter l'option « Calyra » au select « App » du
    suivi Notion.
 5. L'activer, avant le lundi où ses premières recrues sortent du warm-up.

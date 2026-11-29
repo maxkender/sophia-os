@@ -98,6 +98,10 @@ export const FINS_SANS_NOM_PAR_THEME: Readonly<Partial<Record<ThemeMots, readonl
     "frames", "canvas", "colors", "sketches", "mornings", "days", "notes", "diary", "museum",
     "gallery", "hours", "moods", "things", "strokes", "palette", "walks",
   ],
+  nutrition: [
+    "meals", "plates", "bowls", "kitchen", "mornings", "days", "notes", "diary", "recipes",
+    "lifts", "hours", "moods", "things", "habits", "oats", "walks",
+  ],
 };
 
 /** Ce qu'on met devant un prénom : « its.emma », « justemma ». Anglais, courant partout sur TikTok. */

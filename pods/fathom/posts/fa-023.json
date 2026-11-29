@@ -12,7 +12,9 @@
   "it": "5 argomenti in cui vale la pena perdersi",
   "es-419": "5 temas en los que vale la pena perderse",
   "fr": "5 sujets passionnants à creuser",
-  "es": "5 temas fascinantes para investigar"
+  "es": "5 temas fascinantes para investigar",
+  "fi": "5 kaninkoloa, joihin kannattaa pudota",
+  "no": "5 kaninhull verdt å falle ned i"
  },
  "legendes": {
   "en": "5 Rabbit Holes Worth Going Down #rabbithole #learnontiktok #curiosity",
@@ -21,13 +23,15 @@
   "it": "5 argomenti in cui vale la pena perdersi #imparacontiktok #curiosità #cultura",
   "es-419": "5 temas en los que vale la pena perderse #aprendeentiktok #curiosidades #cultura",
   "fr": "5 sujets passionnants à creuser #apprendresurtiktok #curiosité #culture",
-  "es": "5 temas fascinantes para investigar #aprendeentiktok #curiosidades #cultura"
+  "es": "5 temas fascinantes para investigar #aprendeentiktok #curiosidades #cultura",
+  "fi": "5 kaninkoloa, joihin kannattaa pudota #tiede #itsensäkehittäminen #oppiminen",
+  "no": "5 kaninhull verdt å falle ned i #vitenskap #selvutvikling #læring"
  },
  "musique": {
   "titre": "audio originale",
   "url": "https://www.tiktok.com/music/audio-originale-7637183379980471062"
  },
- "notes": "Variante de fa-011. cta B. Sophia à l'étape 3 « A NEW RABBIT HOLE EVERY DAY ». Pas d'UnSwipe. Autres sujets (GPS, internet, avion, paradoxe de Fermi), autres vidéos. en, de et pt (Portugal).",
+ "notes": "Variante de fa-011. cta B. Sophia à l'étape 3 « A NEW RABBIT HOLE EVERY DAY ». Pas d'UnSwipe. Autres sujets (GPS, internet, avion, paradoxe de Fermi), autres vidéos. en, de et pt (Portugal). 29/11 : ajouté en fi et no ; faute de vidéos natives en no, le GPS devient les aurores boréales, internet les trous noirs et le paradoxe de Fermi l’expédition Kon-Tiki",
  "slides": [
   {
    "type": "couverture",
@@ -134,6 +138,30 @@
        "bronze": true
       }
      ]
+    ]
+   },
+   "fi": {
+    "lignes": [
+     [
+      {
+       "t": "5 KANINKOLOA",
+       "bronze": true
+      }
+     ],
+     "JOIHIN KANNATTAA",
+     "PUDOTA"
+    ]
+   },
+   "no": {
+    "lignes": [
+     [
+      {
+       "t": "5 KANINHULL",
+       "bronze": true
+      }
+     ],
+     "VERDT Å",
+     "FALLE NED I"
     ]
    }
   },
@@ -243,6 +271,36 @@
      "duree": "3:43",
      "avatar": "https://yt3.ggpht.com/ytc/AIdro_m0mAcph2hZad92o2lXZfwXrset3K475jUgTmOFywWQDw=s176-c-k-c0x00ffffff-no-rj"
     }
+   },
+   "fi": {
+    "titre": [
+     "MITEN GPS",
+     "TIETÄÄ MISSÄ OLET"
+    ],
+    "video": {
+     "id": "kaoIYsj4D-s",
+     "titre": "Miksi puhelimesi tietää tarkasti missä olet?",
+     "chaine": "Opettajan mies",
+     "vues": "15 t. katselukertaa",
+     "date": "1 vuosi sitten",
+     "duree": "22.32",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_mR96ZXo7aL86Vje7lTrtZrm9Fq79fwPmghV0oC8StCsQ=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "no": {
+    "titre": [
+     "HVORDAN",
+     "NORDLYSET OPPSTÅR"
+    ],
+    "video": {
+     "id": "3Oy4Mr6c6-0",
+     "titre": "Slik oppstår nordlyset",
+     "chaine": "Nettavis Om Forskning",
+     "vues": "360k avspillinger",
+     "date": "for 15 år siden",
+     "duree": "4:45",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_kuJyUBtiNjGaqtFqDD5gMlQYNPIZv5pHBGOXSdF51XMAc=s176-c-k-c0x00ffffff-no-rj"
+    }
    }
   },
   {
@@ -351,6 +409,36 @@
      "duree": "10:19",
      "avatar": "https://yt3.ggpht.com/4d7aSrmvF-AQ6ObXR2CmPKD6Qy61_eiaaKm4C2pJvhNPrrVbJ0bRBE68uOfgcXcdOwt77meC_w=s176-c-k-c0x00ffffff-no-rj"
     }
+   },
+   "fi": {
+    "titre": [
+     "MITEN INTERNET",
+     "OIKEASTI TOIMII"
+    ],
+    "video": {
+     "id": "qG_VKOwjAF8",
+     "titre": "Miten Internet Toimii?",
+     "chaine": "Hakatemia",
+     "vues": "2 t. katselukertaa",
+     "date": "3 vuotta sitten",
+     "duree": "9.21",
+     "avatar": "https://yt3.ggpht.com/pHLYfbqCPaUNbaD9QsY_LosRUElc-yoy9sYo-rWypAT-cO_OGcsC0J7ZUR6QWJA4NzzlMohIJw=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "no": {
+    "titre": [
+     "HVA SOM SKJER",
+     "I ET SVART HULL"
+    ],
+    "video": {
+     "id": "l6E9FesOPYQ",
+     "titre": "Svarte Hull  - Astrofysikk",
+     "chaine": "Rasmus Wiesener",
+     "vues": "2,1k avspillinger",
+     "date": "for 6 år siden",
+     "duree": "15:45",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_nKyVhso_Gq4m6ClxgLsb4GW60x_-8CVURWzYhZyqzb_r4=s176-c-k-c0x00ffffff-no-rj"
+    }
    }
   },
   {
@@ -444,6 +532,32 @@
      "texte": [
       "5 minutos al día",
       "para saber un poco de todo."
+     ]
+    }
+   },
+   "fi": {
+    "titre": [
+     "UUSI KANINKOLO",
+     "JOKA PÄIVÄ"
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "5 minuuttia päivässä",
+      "tietääksesi vähän kaikesta."
+     ]
+    }
+   },
+   "no": {
+    "titre": [
+     "ET NYTT KANINHULL",
+     "HVER DAG"
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "5 minutter om dagen",
+      "for å kunne litt om alt."
      ]
     }
    }
@@ -554,6 +668,36 @@
      "duree": "5:36",
      "avatar": "https://yt3.ggpht.com/ytc/AIdro_nRKSFKLP4EVb_FVwl2NB-g8hTpJW3DQTtiMrXbi-RTBdQ=s176-c-k-c0x00ffffff-no-rj"
     }
+   },
+   "fi": {
+    "titre": [
+     "MITEN LENTOKONE",
+     "PYSYY ILMASSA"
+    ],
+    "video": {
+     "id": "CAlY0nhmIP8",
+     "titre": "Lentostory: Miksi lentokone pysyy ilmassa?",
+     "chaine": "Tapio on the move",
+     "vues": "34 t. katselukertaa",
+     "date": "8 vuotta sitten",
+     "duree": "5.20",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_nNy71wI3CFskPUdc8Ij3kEBVGa0DWXqsBZKZhjIcnRmQ=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "no": {
+    "titre": [
+     "HVORDAN ET FLY",
+     "HOLDER SEG OPPE"
+    ],
+    "video": {
+     "id": "5Tjp4brYsyo",
+     "titre": "Flyverten - Hvordan fly flyr",
+     "chaine": "Flyverten Tom A.",
+     "vues": "11k avspillinger",
+     "date": "for 12 år siden",
+     "duree": "4:39",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_kVXWi3R6K1w8JKMGdo9yFLvdAqNUj8Xwsg4wdAc7tPhg=s176-c-k-c0x00ffffff-no-rj"
+    }
    }
   },
   {
@@ -661,6 +805,36 @@
      "date": "hace 10 meses",
      "duree": "10:31",
      "avatar": "https://yt3.ggpht.com/BR48jogG8-K-jgPdiQOqnLLSy2R-0VMKIBgknUlC6yqbj2AjtzcXuXqzCNyIIDBMC-kqkzbIGg=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "fi": {
+    "titre": [
+     "MISSÄ OVAT",
+     "KAIKKI MUUKALAISET?"
+    ],
+    "video": {
+     "id": "qMyAo5cPCdQ",
+     "titre": "MISSÄ KAIKKI OVAT? - Fermin Paradoksi",
+     "chaine": "InfoPankki",
+     "vues": "4,8 t. katselukertaa",
+     "date": "1 vuosi sitten",
+     "duree": "9.46",
+     "avatar": "https://yt3.ggpht.com/3vqqwDF7nBeqsfwq7ect8fH6-AjRIAQDpAWq__eKz_R1xa9YZPMs636_K0cWu614WhzYwiYa=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "no": {
+    "titre": [
+     "DA EKSPERTENE",
+     "TOK FEIL OM KON-TIKI"
+    ],
+    "video": {
+     "id": "TXlbsYP7HAk",
+     "titre": "Hvorfor alle ekspertene tok feil om Kon-Tiki | Her er greia",
+     "chaine": "TV 2 Nyheter",
+     "vues": "4,1k avspillinger",
+     "date": "for 9 md. siden",
+     "duree": "8:13",
+     "avatar": "https://yt3.ggpht.com/MggeVBiVb_kC4i_hLDY3wNt_qWeCbjeYipnKY_dq45RchzMvBcX_B8IsyFhcN1Zb5vf99vWiUQ=s176-c-k-c0x00ffffff-no-rj"
     }
    }
   }

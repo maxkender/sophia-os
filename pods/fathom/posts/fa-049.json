@@ -17,7 +17,9 @@
   "pl": "5 najlepszych umiejętności do nauczenia po dwudziestce",
   "tr": "20'li yaşlarında öğrenmen gereken en iyi 5 beceri",
   "cs": "5 nejlepších dovedností, které se naučit po dvacítce",
-  "nl": "5 beste skills om te leren in je twintiger jaren"
+  "nl": "5 beste skills om te leren in je twintiger jaren",
+  "fi": "5 parasta taitoa opittavaksi 20-vuotiaana",
+  "no": "5 beste ferdigheter å lære i 20-årene"
  },
  "legendes": {
   "en": "5 Best Skills To Learn In Your 20s #skills #learnontiktok #selfmastery",
@@ -31,13 +33,15 @@
   "pl": "5 najlepszych umiejętności do nauczenia po dwudziestce #umiejętności #rozwójosobisty #nauka",
   "tr": "20'li yaşlarında öğrenmen gereken en iyi 5 beceri #beceriler #kişiselgelişim #öğrenme",
   "cs": "5 nejlepších dovedností, které se naučit po dvacítce #dovednosti #seberozvoj #vzdělávání",
-  "nl": "5 beste skills om te leren in je twintiger jaren #skills #zelfontwikkeling #leren"
+  "nl": "5 beste skills om te leren in je twintiger jaren #skills #zelfontwikkeling #leren",
+  "fi": "5 parasta taitoa opittavaksi 20-vuotiaana #taidot #itsensäkehittäminen #oppiminen",
+  "no": "5 beste ferdigheter å lære i 20-årene #ferdigheter #selvutvikling #læring"
  },
  "musique": {
   "titre": "original sound",
   "url": "https://www.tiktok.com/music/original-sound-7676628417169197855"
  },
- "notes": "cta C. Accroche du manifeste, nos étapes (course, échecs, skate), Sophia à l'étape 3. Aucune étape commune avec fa-036. Six langues (en, de, pt du Portugal, pt-BR, it, es-419), vidéos natives par langue, miniatures vérifiées (pas de visage tiers). 29/11 : ajouté en fr, es, pl, tr, cs et nl.",
+ "notes": "cta C. Accroche du manifeste, nos étapes (course, échecs, skate), Sophia à l'étape 3. Aucune étape commune avec fa-036. Six langues (en, de, pt du Portugal, pt-BR, it, es-419), vidéos natives par langue, miniatures vérifiées (pas de visage tiers). 29/11 : ajouté en fr, es, pl, tr, cs et nl. 29/11 (bis) : ajouté en fi et no ; faute de vidéo norvégienne de skateboard, le skate devient le patin à glace en no.",
  "slides": [
   {
    "type": "couverture",
@@ -245,6 +249,40 @@
       }
      ]
     ]
+   },
+   "fi": {
+    "lignes": [
+     [
+      {
+       "t": "5 PARASTA TAITOA",
+       "bronze": true
+      }
+     ],
+     "OPITTAVAKSI",
+     [
+      {
+       "t": "20-VUOTIAANA",
+       "bronze": true
+      }
+     ]
+    ]
+   },
+   "no": {
+    "lignes": [
+     [
+      {
+       "t": "5 BESTE FERDIGHETER",
+       "bronze": true
+      }
+     ],
+     "Å LÆRE",
+     [
+      {
+       "t": "I 20-ÅRENE",
+       "bronze": true
+      }
+     ]
+    ]
    }
   },
   {
@@ -427,6 +465,36 @@
      "date": "9 jaar geleden",
      "duree": "10:35",
      "avatar": "https://yt3.ggpht.com/9xxF9mKdzZUy4MoAZuUzmzQNwaw6vX4DnQ7uNBHcsGHRc6z0VfXtvx5bxD1ScErN5OdqLoZq=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "fi": {
+    "titre": [
+     "ALOITA",
+     "JUOKSEMINEN"
+    ],
+    "video": {
+     "id": "PIkOrBnxFuc",
+     "titre": "Opi oikea juoksutekniikka",
+     "chaine": "Yhteishyvä",
+     "vues": "113 t. katselukertaa",
+     "date": "12 vuotta sitten",
+     "duree": "2.21",
+     "avatar": "https://yt3.ggpht.com/Jpqf5LzU7d6bZ0pTO8KkJDpwfGOGJWGSRgiGXGNkIQV1E3mTvkT2-f-EM_rFxPY3KV3g6QlQLg=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "no": {
+    "titre": [
+     "BEGYNN Å",
+     "LØPE"
+    ],
+    "video": {
+     "id": "hQDvrwUdj4c",
+     "titre": "Slik får du riktig løpeteknikk!",
+     "chaine": "Löplabbet Norge",
+     "vues": "88k avspillinger",
+     "date": "for 7 år siden",
+     "duree": "2:28",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_mEiiUyqLtHkajcvDXJ8o0PDPC4448BRxtMNU6wAhBYjYo=s176-c-k-c0x00ffffff-no-rj"
     }
    }
   },
@@ -611,6 +679,36 @@
      "duree": "2:35",
      "avatar": "https://yt3.ggpht.com/ytc/AIdro_lwiN7gEUhzy_BdUjXIANi5M22wb3E7_7BBOi3mD72xUNs=s176-c-k-c0x00ffffff-no-rj"
     }
+   },
+   "fi": {
+    "titre": [
+     "OPI PELAAMAAN",
+     "SHAKKIA"
+    ],
+    "video": {
+     "id": "q2Se3AGVJDE",
+     "titre": "Shakin säännöt haltuun tämän videon kautta!",
+     "chaine": "Saulin Shakki",
+     "vues": "23 t. katselukertaa",
+     "date": "7 vuotta sitten",
+     "duree": "16.31",
+     "avatar": "https://yt3.ggpht.com/VqikIqyZ6OpQZHMke6w0TXnQbAQioFex8OpA1AfE1lWTavClvyg6_mP59Akab3fSAkFlBjhBug=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "no": {
+    "titre": [
+     "LÆR DEG",
+     "SJAKK"
+    ],
+    "video": {
+     "id": "V299mtn9Okg",
+     "titre": "Hvordan spiller man sjakk (del 1/5) - BRIKKENES BEVEGELSER",
+     "chaine": "Sjakktreneren",
+     "vues": "9,4k avspillinger",
+     "date": "for 8 år siden",
+     "duree": "8:24",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_lxA6rlqHJJgrSKBZqOI3keARBM7EM_Cx-wYI5mpXw9Mg=s176-c-k-c0x00ffffff-no-rj"
+    }
    }
   },
   {
@@ -769,6 +867,32 @@
      "texte": [
       "wat ik open",
       "in plaats van te scrollen."
+     ]
+    }
+   },
+   "fi": {
+    "titre": [
+     "PYSY UTELIAANA",
+     "JOKA PÄIVÄ"
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "mitä avaan",
+      "selaamisen sijaan."
+     ]
+    }
+   },
+   "no": {
+    "titre": [
+     "VÆR NYSGJERRIG",
+     "HVER DAG"
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "det jeg åpner",
+      "i stedet for å scrolle."
      ]
     }
    }
@@ -953,6 +1077,36 @@
      "date": "6 jaar geleden",
      "duree": "8:36",
      "avatar": "https://yt3.ggpht.com/ytc/AIdro_kCKn6LQ-edV0C5Vz_zf_yCojT6qcZROEClBPxIDd8zIg=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "fi": {
+    "titre": [
+     "OPI",
+     "SKEITTAAMAAN"
+    ],
+    "video": {
+     "id": "qv1VGlIMGj0",
+     "titre": "SKEITTAAMISEN PERUSTEET",
+     "chaine": "FromTheBushes",
+     "vues": "288 t. katselukertaa",
+     "date": "10 vuotta sitten",
+     "duree": "6.05",
+     "avatar": "https://yt3.ggpht.com/qW9VOd1zzLlsZgjVN06y1jTHmR_etNJXAYhNm4Mbq1osVCfouY0rvLUjBOqnxXfG8S-_ffH_6g=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "no": {
+    "titre": [
+     "LÆR DEG Å GÅ",
+     "PÅ SKØYTER"
+    ],
+    "video": {
+     "id": "4BF3UQnFpXg",
+     "titre": "Lær riktig teknikk på skøyter",
+     "chaine": "coopnorge",
+     "vues": "25k avspillinger",
+     "date": "for 8 år siden",
+     "duree": "0:44",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_kpoOA1-66uyk8qcc6HoaRhc_csFuPTeVefoEYYlfkVui0=s176-c-k-c0x00ffffff-no-rj"
     }
    }
   }

@@ -25,7 +25,9 @@
   "tr": "Bir günde öğrenebileceğin 10/10 beceri!",
   "sr": "10/10 veština koje možeš naučiti za jedan dan!",
   "et": "10/10 oskust, mida saad õppida ühe päevaga!",
-  "lt": "10/10 įgūdžių, kuriuos išmoksi per dieną!"
+  "lt": "10/10 įgūdžių, kuriuos išmoksi per dieną!",
+  "fi": "10/10 taitoa, jotka opit yhdessä päivässä!",
+  "no": "10/10 ferdigheter du kan lære på én dag!"
  },
  "legendes": {
   "en": "10/10 Skills You Can Learn In A Day! #selfimprovement #learnontiktok #selfmastery",
@@ -46,13 +48,15 @@
   "tr": "Bir günde öğrenebileceğin 10/10 beceri! #beceriler #kişiselgelişim #öğrenme",
   "sr": "10/10 veština koje možeš naučiti za jedan dan! #veštine #ličnirazvoj #učenje",
   "et": "10/10 oskust, mida saad õppida ühe päevaga! #oskused #eneseareng #õppimine",
-  "lt": "10/10 įgūdžių, kuriuos išmoksi per dieną! #įgūdžiai #saviugda #mokymasis"
+  "lt": "10/10 įgūdžių, kuriuos išmoksi per dieną! #įgūdžiai #saviugda #mokymasis",
+  "fi": "10/10 taitoa, jotka opit yhdessä päivässä! #taidot #itsensäkehittäminen #oppiminen",
+  "no": "10/10 ferdigheter du kan lære på én dag! #ferdigheter #selvutvikling #læring"
  },
  "musique": {
   "titre": "sonido original",
   "url": "https://www.tiktok.com/music/sonido-original-7301405245357132549"
  },
- "notes": "Sophia en carte d'appli à l'étape 3 « ANSWER RANDOM QUESTIONS », au milieu de la liste comme une compétence (leur post n'avait pas de slide d'appli). Pas d'UnSwipe : une liste de compétences ne s'y prête pas. Ses titres en affiche (une taille par ligne, le mot-clé en couleur) ; quatre compétences à nous, chacune avec une vraie vidéo sans grand visage. 18/11 : ajouté en cs, sk, hr, sl, hu, nl, pl, ro, sv et tr ; faute de vidéo native, « jour de la semaine » devient la lecture rapide en cs, sk, hr, sl, hu, ro et sv, et les nuages deviennent le langage corporel en sk. 27/11 : ajouté en sr ; faute de vidéo native, « jour de la semaine » devient la lecture rapide. 29/11 : ajouté en et et lt ; faute de vidéos natives, en et les nuages deviennent le nœud de marin et le jour de la semaine le calcul mental ; en lt le jour de la semaine devient la lecture rapide et la perspective le nœud plat.",
+ "notes": "Sophia en carte d'appli à l'étape 3 « ANSWER RANDOM QUESTIONS », au milieu de la liste comme une compétence (leur post n'avait pas de slide d'appli). Pas d'UnSwipe : une liste de compétences ne s'y prête pas. Ses titres en affiche (une taille par ligne, le mot-clé en couleur) ; quatre compétences à nous, chacune avec une vraie vidéo sans grand visage. 18/11 : ajouté en cs, sk, hr, sl, hu, nl, pl, ro, sv et tr ; faute de vidéo native, « jour de la semaine » devient la lecture rapide en cs, sk, hr, sl, hu, ro et sv, et les nuages deviennent le langage corporel en sk. 27/11 : ajouté en sr ; faute de vidéo native, « jour de la semaine » devient la lecture rapide. 29/11 : ajouté en et et lt ; faute de vidéos natives, en et les nuages deviennent le nœud de marin et le jour de la semaine le calcul mental ; en lt le jour de la semaine devient la lecture rapide et la perspective le nœud plat. 29/11 : ajouté en fi et no ; faute de vidéo native, les nuages deviennent la boussole et « jour de la semaine » le jonglage en fi et no.",
  "slides": [
   {
    "type": "couverture",
@@ -283,6 +287,30 @@
      ],
      "ĮGŪDŽIŲ, KURIUOS",
      "IŠMOKSI PER DIENĄ"
+    ]
+   },
+   "fi": {
+    "lignes": [
+     [
+      {
+       "t": "10/10",
+       "bronze": true
+      }
+     ],
+     "TAITOA, JOTKA OPIT",
+     "YHDESSÄ PÄIVÄSSÄ"
+    ]
+   },
+   "no": {
+    "lignes": [
+     [
+      {
+       "t": "10/10",
+       "bronze": true
+      }
+     ],
+     "FERDIGHETER DU KAN",
+     "LÆRE PÅ ÉN DAG"
     ]
    }
   },
@@ -773,6 +801,54 @@
      "duree": "05:26",
      "avatar": "https://yt3.ggpht.com/3P0vq4657VLt1j9E88_oogXjdb97QgbFNJTRZjAlIJngbpNuQFcy65PfDEfO_2N3Ypd-YRZ5=s176-c-k-c0x00ffffff-no-rj"
     }
+   },
+   "fi": {
+    "titre": [
+     "OPI KÄYTTÄMÄÄN",
+     [
+      {
+       "t": "KOMPASSIA",
+       "couleur": "#0231c5"
+      }
+     ],
+     "METSÄSSÄ"
+    ],
+    "video": {
+     "id": "kG6zbc_h5jc",
+     "titre": "Luontoliikunta: Kompassin käyttö",
+     "chaine": "Sporttipankki",
+     "vues": "56 t. katselukertaa",
+     "date": "8 vuotta sitten",
+     "duree": "1.26",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_n9drGjaX_f0WJ2SNmBWwsJTx5oC0MxgPy3Qt2AuA0SAw=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1–2 tuntia oppia."
+    ]
+   },
+   "no": {
+    "titre": [
+     "FINN VEIEN",
+     [
+      {
+       "t": "MED KOMPASS",
+       "couleur": "#0231c5"
+      }
+     ],
+     "I SKOGEN"
+    ],
+    "video": {
+     "id": "TkDoOVtS2GE",
+     "titre": "Hvordan ta ut kompasskurs | Kart og kompass på 1-2-3",
+     "chaine": "DNT ung",
+     "vues": "80k avspillinger",
+     "date": "for 10 år siden",
+     "duree": "0:56",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_l8EvB6y2sAP99iTbluBWfdnmWmZ2eLEra7Cwk3Kny17Y0=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1–2 timer å lære."
+    ]
    }
   },
   {
@@ -1262,6 +1338,54 @@
      "duree": "02:41",
      "avatar": "https://yt3.ggpht.com/ytc/AIdro_l3NqHNnMWn1NU7J4FAB2vsBKJKNejs5PIkVGpT4vNY=s176-c-k-c0x00ffffff-no-rj"
     }
+   },
+   "fi": {
+    "titre": [
+     "OPI",
+     [
+      {
+       "t": "JONGLEERAAMAAN",
+       "couleur": "#e3161d"
+      }
+     ],
+     "KOLMELLA PALLOLLA"
+    ],
+    "video": {
+     "id": "ffXcLj8LxUw",
+     "titre": "Opi jongleeraus 5 minuutissa",
+     "chaine": "Herra Koskinen",
+     "vues": "19 t. katselukertaa",
+     "date": "5 vuotta sitten",
+     "duree": "5.47",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_lbu_wDMcdNttl1LUMm9RvD7EzQ_JDStyrbJ3zYr8msyYM=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "2–3 tuntia oppia."
+    ]
+   },
+   "no": {
+    "titre": [
+     "SJONGLER MED",
+     [
+      {
+       "t": "TRE BALLER",
+       "couleur": "#e3161d"
+      }
+     ],
+     "SOM EN PROFF"
+    ],
+    "video": {
+     "id": "w-ObM-m3eVA",
+     "titre": "Lær å sjonglere",
+     "chaine": "Kristian Fagerland",
+     "vues": "18k avspillinger",
+     "date": "for 6 år siden",
+     "duree": "2:50",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_lfGsvpBTcutGpsUluc8Gl3FGznkRCgdDkORA7nShqhrYk=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "2–3 timer å lære."
+    ]
    }
   },
   {
@@ -1655,6 +1779,49 @@
      "texte": [
       "kasdien išmok ką nors naujo,",
       "per 5 minutes."
+     ]
+    }
+   },
+   "fi": {
+    "titre": [
+     "VASTAA",
+     [
+      {
+       "t": "MIHIN TAHANSA",
+       "couleur": "#1f4f14"
+      }
+     ],
+     "KYSYMYKSEEN"
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "opi joka päivä jotain uutta,",
+      "5 minuutissa."
+     ]
+    }
+   },
+   "no": {
+    "titre": [
+     "SVAR PÅ",
+     [
+      {
+       "t": "ALLE",
+       "couleur": "#1f4f14"
+      }
+     ],
+     "SPØRSMÅL"
+    ],
+    "tailles": [
+     180,
+     206,
+     160
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "lær noe nytt hver dag,",
+      "på 5 minutter."
      ]
     }
    }
@@ -2146,6 +2313,64 @@
      "duree": "23:41",
      "avatar": "https://yt3.ggpht.com/ytc/AIdro_n9Hf87IMnKtgyjC2a318et-JuQ-N7SP_-w2fq1l8qspg=s176-c-k-c0x00ffffff-no-rj"
     }
+   },
+   "fi": {
+    "titre": [
+     "RATKAISE",
+     [
+      {
+       "t": "RUBIKIN",
+       "couleur": "#4913cd"
+      }
+     ],
+     "KUUTIO"
+    ],
+    "tailles": [
+     180,
+     190,
+     150
+    ],
+    "video": {
+     "id": "dNq8GaLAKAs",
+     "titre": "Opi ratkaisemaan Rubikin kuutio 15 minuutissa (Aloittelijan metodi)",
+     "chaine": "Kuutiostore",
+     "vues": "140 t. katselukertaa",
+     "date": "4 vuotta sitten",
+     "duree": "14.25",
+     "avatar": "https://yt3.ggpht.com/T99m7K_AnKscZ8PTJ1D8dStwnu0Vyoru_nwCLZ65tBimo7B_1L01_lSUTeNQm5IpOIg9Hw3B2q4=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "3–5 tuntia oppia."
+    ]
+   },
+   "no": {
+    "titre": [
+     "LØS EN",
+     [
+      {
+       "t": "RUBIKS",
+       "couleur": "#4913cd"
+      }
+     ],
+     "KUBE"
+    ],
+    "tailles": [
+     180,
+     190,
+     150
+    ],
+    "video": {
+     "id": "WQZAglyeMT4",
+     "titre": "Slik Løser Du En Rubik's Kube | Trinn 1 - Bli Kjent Med Kuben",
+     "chaine": "MasterCubeStore",
+     "vues": "62k avspillinger",
+     "date": "for 3 år siden",
+     "duree": "2:35",
+     "avatar": "https://yt3.ggpht.com/R5NNz0n3F9qHH_txvrRCN1ksBA8F7c1n2-gpvNgx2i1jC27msIXR9gHGjbUG0LZ5XQVE4sShjw=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "3–5 timer å lære."
+    ]
    }
   },
   {
@@ -2635,6 +2860,54 @@
      "duree": "02:08",
      "avatar": "https://yt3.ggpht.com/ytc/AIdro_mxymqu_pqf2onPNhOCv8Fl2Yx9KZ-WTmq5x4Et6xlTIQ=s176-c-k-c0x00ffffff-no-rj"
     }
+   },
+   "fi": {
+    "titre": [
+     "PIIRRÄ",
+     [
+      {
+       "t": "PERSPEKTIIVIÄ",
+       "couleur": "#3256a0"
+      }
+     ],
+     "PELKÄLLÄ LYIJYKYNÄLLÄ"
+    ],
+    "video": {
+     "id": "ptXWsKztui4",
+     "titre": "HUONETILA yhden pakopisteen perspektiivin avulla.",
+     "chaine": "Valtarin kuvataide",
+     "vues": "18 t. katselukertaa",
+     "date": "4 vuotta sitten",
+     "duree": "12.03",
+     "avatar": "https://yt3.ggpht.com/Pamyg07-iPcZs0lbqq_2Lyg81rWkDF_0bJtr_pSWyp1GeCaDmgN9RESuThvmA2tg4Oa-uSKb=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "2–3 tuntia oppia."
+    ]
+   },
+   "no": {
+    "titre": [
+     "TEGN I",
+     [
+      {
+       "t": "PERSPEKTIV",
+       "couleur": "#3256a0"
+      }
+     ],
+     "MED BARE EN BLYANT"
+    ],
+    "video": {
+     "id": "5PWtv2hlCyY",
+     "titre": "Tegnefantene: Rom i et Punkt Perspektiv",
+     "chaine": "Tegnefantene",
+     "vues": "127k avspillinger",
+     "date": "for 8 år siden",
+     "duree": "9:57",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_kXH7ZdomYAPmDpts375XdKuUDT5SKVKLHlu95mHwUSMQ=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "2–3 timer å lære."
+    ]
    }
   }
  ]

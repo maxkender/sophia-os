@@ -17,7 +17,9 @@
   "tr": "Seni anında daha havalı yapan 5 gereksiz beceri",
   "sr": "5 beskorisnih veština zbog kojih si odmah kul",
   "et": "5 kasutut oskust, mis teevad sind kohe lahedamaks",
-  "lt": "5 beprasmiai įgūdžiai, su kuriais iškart atrodysi šauniau"
+  "lt": "5 beprasmiai įgūdžiai, su kuriais iškart atrodysi šauniau",
+  "fi": "5 hyödytöntä taitoa, jotka tekevät sinusta heti coolimman",
+  "no": "5 unyttige ferdigheter som gjør deg umiddelbart kulere"
  },
  "legendes": {
   "en": "5 Pointless Skills That Make You Instantly Cooler #skills #learnontiktok #selfimprovement",
@@ -31,13 +33,15 @@
   "tr": "Seni anında daha havalı yapan 5 gereksiz beceri #beceriler #kişiselgelişim #öğrenme",
   "sr": "5 beskorisnih veština zbog kojih si odmah kul #veštine #ličnirazvoj #učenje",
   "et": "5 kasutut oskust, mis teevad sind kohe lahedamaks #oskused #eneseareng #õppimine",
-  "lt": "5 beprasmiai įgūdžiai, su kuriais iškart atrodysi šauniau #įgūdžiai #saviugda #mokymasis"
+  "lt": "5 beprasmiai įgūdžiai, su kuriais iškart atrodysi šauniau #įgūdžiai #saviugda #mokymasis",
+  "fi": "5 hyödytöntä taitoa, jotka tekevät sinusta heti coolimman #taidot #itsensäkehittäminen #oppiminen",
+  "no": "5 unyttige ferdigheter som gjør deg umiddelbart kulere #ferdigheter #selvutvikling #læring"
  },
  "musique": {
   "titre": "Cinderella (Instrumental)",
   "url": "https://www.tiktok.com/music/cinderella-instrumental-7638943072840910864"
  },
- "notes": "Variante de fa-003 (sa reprise à 2,5 M, sans « ! »). cta A. Sophia à l'étape 3 « KNOW A FUN FACT FOR EVERY SITUATION ». Pas d'UnSwipe. Autres compétences (siffler avec les doigts, rouler une pièce, mélanger les cartes, moonwalk), autres vidéos. en, de et pt (Portugal). 27/11 : ajouté en pl et tr ; faute de moonwalk natif sans visage de Michael Jackson, le moonwalk devient le pen spinning en pl. 28/11 : ajouté en sr ; faute de vidéos natives, la pièce devient le tour de l'élastique, les cartes le pen spinning et le moonwalk le jonglage. 29/11 : ajouté en et et lt ; faute de vidéos natives, le sifflet devient le jonglage, la pièce un tour de cartes (et) ou de l'élastique (lt), le moonwalk la samba (et) ou la valse lente (lt).",
+ "notes": "Variante de fa-003 (sa reprise à 2,5 M, sans « ! »). cta A. Sophia à l'étape 3 « KNOW A FUN FACT FOR EVERY SITUATION ». Pas d'UnSwipe. Autres compétences (siffler avec les doigts, rouler une pièce, mélanger les cartes, moonwalk), autres vidéos. en, de et pt (Portugal). 27/11 : ajouté en pl et tr ; faute de moonwalk natif sans visage de Michael Jackson, le moonwalk devient le pen spinning en pl. 28/11 : ajouté en sr ; faute de vidéos natives, la pièce devient le tour de l'élastique, les cartes le pen spinning et le moonwalk le jonglage. 29/11 : ajouté en et et lt ; faute de vidéos natives, le sifflet devient le jonglage, la pièce un tour de cartes (et) ou de l'élastique (lt), le moonwalk la samba (et) ou la valse lente (lt). 29/11 : ajouté en fi et no ; faute de vidéos natives (ou d'une miniature sans visage de Michael Jackson), en fi le sifflet devient le pen spinning et le moonwalk le jonglage ; en no le sifflet devient un tour de cartes, la pièce le jonglage, les cartes le Rubik's cube et le moonwalk le poirier.",
  "slides": [
   {
    "type": "couverture",
@@ -290,6 +294,48 @@
       }
      ]
     ]
+   },
+   "fi": {
+    "lignes": [
+     [
+      {
+       "t": "5",
+       "bronze": true
+      }
+     ],
+     "HYÖDYTÖNTÄ TAITOA",
+     "JOTKA TEKEVÄT SINUSTA",
+     [
+      {
+       "t": "HETI ",
+       "bronze": true
+      },
+      {
+       "t": "COOLIMMAN"
+      }
+     ]
+    ]
+   },
+   "no": {
+    "lignes": [
+     [
+      {
+       "t": "5",
+       "bronze": true
+      }
+     ],
+     "UNYTTIGE FERDIGHETER",
+     "SOM GJØR DEG",
+     [
+      {
+       "t": "UMIDDELBART ",
+       "bronze": true
+      },
+      {
+       "t": "KULERE"
+      }
+     ]
+    ]
    }
   },
   {
@@ -472,6 +518,36 @@
      "date": "prieš 9 metus",
      "duree": "10:41",
      "avatar": "https://yt3.ggpht.com/ytc/AIdro_kF6yZ5RBtYTpkWJdBIRcY5r-nvZ_GiRBhGBmDxxCfvQw=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "fi": {
+    "titre": [
+     "PYÖRITÄ KYNÄÄ",
+     "SORMIESI VÄLISSÄ"
+    ],
+    "video": {
+     "id": "NYVbkUW3bFY",
+     "titre": "Miten aloittaa kynän pyörittely?",
+     "chaine": "ZoneVD",
+     "vues": "91 t. katselukertaa",
+     "date": "8 vuotta sitten",
+     "duree": "7.08",
+     "avatar": "https://yt3.ggpht.com/qe8URTfgu9EmSp-JD8lWrgdODiM1bF-8Uw_Z-1K0-VAyTotcvl6Z_eLSpMjPL1Q5LMAZjI5LRw=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "no": {
+    "titre": [
+     "GJØR ET KORTTRIKS",
+     "SOM LURER ALLE"
+    ],
+    "video": {
+     "id": "8CsI8Mznh5Y",
+     "titre": "Lett Kort Triks #1",
+     "chaine": "KortTriks Lærer",
+     "vues": "71k avspillinger",
+     "date": "for 13 år siden",
+     "duree": "1:35",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_lB-Yl7hZqvkMns5qSkhgD26pMjBNmS79SedjsWta4=s176-c-k-c0x00ffffff-no-rj"
     }
    }
   },
@@ -656,6 +732,36 @@
      "duree": "02:55",
      "avatar": "https://yt3.ggpht.com/wDwx_tqNVq5lO5-OTv1BPzCxL0K-HqECMSSr6FBxCkfxuaUtWTmKck7D5K9RDR6WMtMM_VB6=s176-c-k-c0x00ffffff-no-rj"
     }
+   },
+   "fi": {
+    "titre": [
+     "PYÖRITÄ KOLIKKOA",
+     "RYSTYSTEN YLI"
+    ],
+    "video": {
+     "id": "Ob6R8TT-fHk",
+     "titre": "Temppu- ja jekkukoulu osa 8 - Kolikon pyöritys / Coin roll",
+     "chaine": "Riku Pajari",
+     "vues": "2,6 t. katselukertaa",
+     "date": "10 vuotta sitten",
+     "duree": "4.41",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_n3_SIQjBq88FMB9rLCFbsm0YXjU_mrirvLbInJMyYnRo4=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "no": {
+    "titre": [
+     "SJONGLER MED",
+     "TRE BALLER"
+    ],
+    "video": {
+     "id": "n-LASvi0v5M",
+     "titre": "LÆR DEG Å SJONGLERE | ALLE KAN LÆRE DET",
+     "chaine": "Wilmer TV",
+     "vues": "23k avspillinger",
+     "date": "for 8 år siden",
+     "duree": "4:24",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_kfuZRIW1twx-goaqGkV5vd3jA6f2ua9rIPMYwt0nHixw=s176-c-k-c0x00ffffff-no-rj"
+    }
    }
   },
   {
@@ -814,6 +920,32 @@
      "texte": [
       "kasdien išmok ką nors naujo,",
       "per 5 minutes."
+     ]
+    }
+   },
+   "fi": {
+    "titre": [
+     "TIEDÄ HAUSKA FAKTA",
+     "JOKA TILANTEESEEN"
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "opi joka päivä jotain uutta,",
+      "5 minuutissa."
+     ]
+    }
+   },
+   "no": {
+    "titre": [
+     "HA EN FUN FACT",
+     "TIL ENHVER ANLEDNING"
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "lær noe nytt hver dag,",
+      "på 5 minutter."
      ]
     }
    }
@@ -999,6 +1131,36 @@
      "duree": "01:27",
      "avatar": "https://yt3.ggpht.com/ytc/AIdro_k6we3IQhkA6QXm6jCJiBXqcywM6vqBgdd4J-OjU08T-g=s176-c-k-c0x00ffffff-no-rj"
     }
+   },
+   "fi": {
+    "titre": [
+     "SEKOITA KORTIT",
+     "YHDELLÄ KÄDELLÄ"
+    ],
+    "video": {
+     "id": "LmHY4PvFowc",
+     "titre": "Temppu- ja jekkukoulu osa 13 - Yhden käden sekoitus",
+     "chaine": "Riku Pajari",
+     "vues": "1,6 t. katselukertaa",
+     "date": "10 vuotta sitten",
+     "duree": "4.45",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_n3_SIQjBq88FMB9rLCFbsm0YXjU_mrirvLbInJMyYnRo4=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "no": {
+    "titre": [
+     "LØS EN",
+     "RUBIKS KUBE"
+    ],
+    "video": {
+     "id": "WQZAglyeMT4",
+     "titre": "Slik Løser Du En Rubik's Kube | Trinn 1 - Bli Kjent Med Kuben",
+     "chaine": "MasterCubeStore",
+     "vues": "62k avspillinger",
+     "date": "for 3 år siden",
+     "duree": "2:35",
+     "avatar": "https://yt3.ggpht.com/R5NNz0n3F9qHH_txvrRCN1ksBA8F7c1n2-gpvNgx2i1jC27msIXR9gHGjbUG0LZ5XQVE4sShjw=s176-c-k-c0x00ffffff-no-rj"
+    }
    }
   },
   {
@@ -1172,6 +1334,36 @@
      "date": "prieš 16 metų",
      "duree": "00:58",
      "avatar": "https://yt3.ggpht.com/ytc/AIdro_kBPoz0X67h87UfDwlBeavM85fO9JNlrEfDBE0n4N4=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "fi": {
+    "titre": [
+     "JONGLEERAA",
+     "KOLMELLA PALLOLLA"
+    ],
+    "video": {
+     "id": "2RWqZYDM1gY",
+     "titre": "Näin opit: kolmen pallon jongleeraus",
+     "chaine": "Sirkus Magenta",
+     "vues": "10 t. katselukertaa",
+     "date": "6 vuotta sitten",
+     "duree": "2.40",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_mcepkoqxYbN05PPtSAfEl5mjEYVNpQoOp0-BQCTPowXFA=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "no": {
+    "titre": [
+     "STÅ PÅ",
+     "HENDENE"
+    ],
+    "video": {
+     "id": "odKfi2PBifA",
+     "titre": "3 TIPS FOR Å LÆRE HÅNDSTÅENDE // HELT OK",
+     "chaine": "HELT OK",
+     "vues": "20k avspillinger",
+     "date": "for 5 år siden",
+     "duree": "6:18",
+     "avatar": "https://yt3.ggpht.com/oA2isPFuR5Vk5aD7opDd-OTvkdoRYpuQZsd9bU2hsAWNPpmV6_XsDI_kqO_-W02f0ihjVWiMPw=s176-c-k-c0x00ffffff-no-rj"
     }
    }
   }

@@ -1,0 +1,866 @@
+{
+  "id": "rt-018",
+  "type_bleo": "full_test",
+  "titre": {
+    "en": "topics that make history class finally make sense",
+    "sv": "ämnen som gör att historielektionerna äntligen går ihop",
+    "de": "themen, mit denen geschichtsunterricht endlich sinn ergibt",
+    "fr": "sujets qui donneront enfin du sens à tes cours d'histoire",
+    "ro": "subiecte după care ora de istorie are în sfârșit sens",
+    "it": "argomenti che fanno finalmente capire la storia a scuola",
+    "hu": "témák, amiktől a töri végre értelmet nyer",
+    "tr": "tarih dersini nihayet anlamlı kılan konular"
+  },
+  "legendes": {
+    "en": "history felt like a list of dates until i started looking up the stories behind them.\n\nancient greece, rome, the middle ages, the renaissance and the industrial revolution, the parts teachers rush through.\n\npick one and the rest of history starts clicking into place.\n\nsave this before ur next history test.\n\n#history #learning #curiosity #studytok #selfimprovement",
+    "sv": "historia kändes som en lista med årtal tills jag började kolla upp historierna bakom dem.\n\nantikens grekland, rom, medeltiden, renässansen och industriella revolutionen, alltså delarna som lärarna stressar igenom.\n\nvälj en så börjar resten av historien falla på plats.\n\nspara det här innan nästa historieprov.\n\n#historia #learning #studytok #allmänbildning #fördig",
+    "de": "geschichte war für mich nur eine liste von jahreszahlen, bis ich angefangen hab, die geschichten dahinter nachzulesen.\n\ndas antike griechenland, rom, das mittelalter, die renaissance und die industrielle revolution, also genau die teile, durch die lehrer immer durchhetzen.\n\nnimm dir eins davon vor und der rest der geschichte fügt sich plötzlich zusammen.\n\nspeicher dir das vor deinem nächsten geschichtstest.\n\n#studytok #learning #geschichte #schule #allgemeinwissen",
+    "fr": "pour moi l'histoire, c'était une liste de dates, jusqu'à ce que je commence à chercher les histoires derrière.\n\nla grèce antique, rome, le moyen âge, la renaissance et la révolution industrielle, les parties que les profs survolent.\n\nchoisis-en une et tout le reste de l'histoire commence à se mettre en place.\n\nenregistre ça avant ton prochain contrôle d'histoire.\n\n#histoire #culturegenerale #apprendresurtiktok #studytok #learning",
+    "ro": "istoria părea o listă de date până am început să caut poveștile din spatele lor.\n\ngrecia antică, roma, evul mediu, renașterea și revoluția industrială, adică părțile peste care profesorii trec în grabă.\n\nalege una și restul istoriei începe să se lege.\n\nsalvează asta înainte de următorul test la istorie.\n\n#studytok #learning #istorie #curiozitati #romania",
+    "it": "la storia mi sembrava una lista di date finché non ho iniziato a cercare le storie che ci sono dietro.\n\nl'antica grecia, roma, il medioevo, il rinascimento e la rivoluzione industriale, le parti che i prof fanno di corsa.\n\nscegline una e il resto della storia inizia a tornare.\n\nsalvalo prima della tua prossima verifica di storia.\n\n#history #learning #curiosity #studytok #selfimprovement #storia #imparaconte #perte",
+    "hu": "a töri csak évszámok listájának tűnt, amíg el nem kezdtem utánanézni a mögöttük lévő történeteknek.\n\naz ókori görögök, róma, a középkor, a reneszánsz és az ipari forradalom, azok a részek, amiken a tanárok átrohannak.\n\nválassz egyet, és a történelem többi része is a helyére kezd kerülni.\n\nmentsd el a következő töridolgozat előtt.\n\n#történelem #tanulás #magyartiktok #studytok #learning",
+    "tr": "arkasındaki hikâyelere bakmaya başlayana kadar tarih bana bir tarih listesi gibi geliyordu.\n\nantik yunan, roma, orta çağ, rönesans ve sanayi devrimi, yani öğretmenlerin hızlıca geçtiği kısımlar.\n\nbirini seç, tarihin geri kalanı da yerine oturmaya başlıyor.\n\nbir sonraki tarih sınavından önce kaydet.\n\n#studytok #learning #tarih #keşfet #merak"
+  },
+  "musique": {
+    "titre": "original sound - starxedittt",
+    "url": "https://www.tiktok.com/music/original-sound-7661656522539223815"
+  },
+  "banque": {
+    "images/banque/chateau-ruines.jpg": "42992f82-c0da-496f-a8b3-75853a570c69",
+    "images/banque/site-antique.jpg": "205c4134-4517-40f6-add8-5091d601b99d"
+  },
+  "notes": "Full test, sans post source : format et famille de @raretheory_ (« topic to research when u're bored », 652,5 k et 151,1 k), même gabarit, même musique. Accroche neuve. Sujets réels, vérifiés, d'histoire générale, sans guerre ni sujet politique brûlant. Slide Sophia (4, « 03 — how it finally clicked ») : son LOGO, jamais une capture ; cta C. Photos : ruines d'un château sur la pelouse (42992f82), site antique de fouilles (205c4134), sans personne ni texte.",
+  "slides": [
+    {
+      "type": "couverture",
+      "photos": [
+        {
+          "image": "images/banque/chateau-ruines.jpg",
+          "cadrage": {
+            "y": 0.5
+          }
+        },
+        {
+          "image": "images/banque/site-antique.jpg",
+          "cadrage": {
+            "x": 0.5,
+            "y": 0.6
+          }
+        }
+      ],
+      "en": {
+        "titre": "topics that make\nhistory class finally\nmake sense"
+      },
+      "sv": {
+        "titre": "ämnen som gör att\nhistorielektionerna\näntligen går ihop"
+      },
+      "de": {
+        "titre": "themen, mit denen\ngeschichtsunterricht\nendlich sinn ergibt"
+      },
+      "fr": {
+        "titre": "sujets qui donneront\nenfin du sens à tes\ncours d'histoire"
+      },
+      "ro": {
+        "titre": "subiecte după care\nora de istorie are\nîn sfârșit sens"
+      },
+      "it": {
+        "titre": "argomenti che fanno\nfinalmente capire la\nstoria a scuola"
+      },
+      "hu": {
+        "titre": "témák, amiktől a\ntöri végre értelmet\nnyer"
+      },
+      "tr": {
+        "titre": "tarih dersini nihayet\nanlamlı kılan konular"
+      }
+    },
+    {
+      "type": "categorie",
+      "en": {
+        "titre": "Ancient Greece",
+        "sujets": [
+          "Athenian Democracy",
+          "The Ancient Olympic Games",
+          "The Oracle of Delphi",
+          "The Library of Pergamon",
+          "Greek Theatre",
+          "The Parthenon",
+          "Sparta's Education System",
+          "The Golden Age of Pericles",
+          "Homer and the Oral Tradition",
+          "Hellenistic Alexandria",
+          "Greek Mathematics",
+          "The Agora"
+        ]
+      },
+      "sv": {
+        "titre": "Antikens Grekland",
+        "sujets": [
+          "Demokratin i Aten",
+          "De antika olympiska spelen",
+          "Oraklet i Delfi",
+          "Biblioteket i Pergamon",
+          "Grekisk teater",
+          "Parthenon",
+          "Den spartanska uppfostran",
+          "Perikles guldålder",
+          "Homeros och den muntliga traditionen",
+          "Hellenistiska Alexandria",
+          "Grekisk matematik",
+          "Agoran"
+        ]
+      },
+      "de": {
+        "titre": "Das antike Griechenland",
+        "sujets": [
+          "Die attische Demokratie",
+          "Die Olympischen Spiele der Antike",
+          "Das Orakel von Delphi",
+          "Die Bibliothek von Pergamon",
+          "Das griechische Theater",
+          "Der Parthenon",
+          "Die Erziehung in Sparta",
+          "Das Perikleische Zeitalter",
+          "Homer und die mündliche Überlieferung",
+          "Das hellenistische Alexandria",
+          "Griechische Mathematik",
+          "Die Agora"
+        ]
+      },
+      "fr": {
+        "titre": "La Grèce antique",
+        "sujets": [
+          "Démocratie athénienne",
+          "Jeux olympiques antiques",
+          "Oracle de Delphes",
+          "Bibliothèque de Pergame",
+          "Théâtre grec antique",
+          "Parthénon",
+          "L'éducation à Sparte",
+          "Siècle de Périclès",
+          "Homère et la tradition orale",
+          "Alexandrie hellénistique",
+          "Mathématiques grecques",
+          "Agora"
+        ]
+      },
+      "ro": {
+        "titre": "Grecia antică",
+        "sujets": [
+          "Democrația ateniană",
+          "Jocurile Olimpice antice",
+          "Oracolul din Delfi",
+          "Biblioteca din Pergam",
+          "Teatrul grec",
+          "Partenonul",
+          "Educația spartană",
+          "Epoca de aur a lui Pericle",
+          "Homer și tradiția orală",
+          "Alexandria elenistică",
+          "Matematica greacă",
+          "Agora"
+        ]
+      },
+      "it": {
+        "titre": "L'antica Grecia",
+        "sujets": [
+          "La democrazia ateniese",
+          "Gli antichi Giochi olimpici",
+          "L'oracolo di Delfi",
+          "La Biblioteca di Pergamo",
+          "Il teatro greco",
+          "Il Partenone",
+          "L'educazione spartana",
+          "L'età di Pericle",
+          "Omero e la tradizione orale",
+          "L'Alessandria ellenistica",
+          "La matematica greca",
+          "L'agorà"
+        ]
+      },
+      "hu": {
+        "titre": "Az ókori Görögország",
+        "sujets": [
+          "Az athéni demokrácia",
+          "Az ókori olimpiai játékok",
+          "A delphoi jósda",
+          "A pergamoni könyvtár",
+          "Az ókori görög színház",
+          "A Parthenón",
+          "A spártai nevelés",
+          "Periklész aranykora",
+          "Homérosz és a szájhagyomány",
+          "A hellenisztikus Alexandria",
+          "A görög matematika",
+          "Az agora"
+        ]
+      },
+      "tr": {
+        "titre": "Antik Yunan",
+        "sujets": [
+          "Atina demokrasisi",
+          "Antik Olimpiyat Oyunları",
+          "Delfi kâhini",
+          "Bergama Kütüphanesi",
+          "Antik Yunan tiyatrosu",
+          "Parthenon",
+          "Sparta'nın eğitim sistemi",
+          "Perikles'in altın çağı",
+          "Homeros ve sözlü gelenek",
+          "Helenistik İskenderiye",
+          "Yunan matematiği",
+          "Agora"
+        ]
+      }
+    },
+    {
+      "type": "categorie",
+      "en": {
+        "titre": "Ancient Rome",
+        "sujets": [
+          "The Roman Republic",
+          "The Senate",
+          "Roman Law",
+          "Roman Roads",
+          "Aqueducts",
+          "Roman Concrete",
+          "The Pax Romana",
+          "Latin and Its Legacy",
+          "The Colosseum",
+          "Pompeii and Herculaneum",
+          "Roman Baths",
+          "The Roman Calendar"
+        ]
+      },
+      "sv": {
+        "titre": "Antikens Rom",
+        "sujets": [
+          "Romerska republiken",
+          "Senaten",
+          "Romersk rätt",
+          "Romerska vägar",
+          "Akvedukter",
+          "Romersk betong",
+          "Pax Romana",
+          "Latinet och dess arv",
+          "Colosseum",
+          "Pompeji och Herculaneum",
+          "Romerska bad",
+          "Romerska kalendern"
+        ]
+      },
+      "de": {
+        "titre": "Das antike Rom",
+        "sujets": [
+          "Die Römische Republik",
+          "Der Senat",
+          "Das römische Recht",
+          "Die Römerstraßen",
+          "Aquädukte",
+          "Römischer Beton",
+          "Die Pax Romana",
+          "Latein und sein Erbe",
+          "Das Kolosseum",
+          "Pompeji und Herculaneum",
+          "Römische Thermen",
+          "Der römische Kalender"
+        ]
+      },
+      "fr": {
+        "titre": "La Rome antique",
+        "sujets": [
+          "République romaine",
+          "Sénat romain",
+          "Droit romain",
+          "Voies romaines",
+          "Aqueducs",
+          "Béton romain",
+          "Pax romana",
+          "Le latin et son héritage",
+          "Colisée",
+          "Pompéi et Herculanum",
+          "Thermes romains",
+          "Calendrier romain"
+        ]
+      },
+      "ro": {
+        "titre": "Roma antică",
+        "sujets": [
+          "Republica Romană",
+          "Senatul roman",
+          "Dreptul roman",
+          "Drumurile romane",
+          "Apeductele",
+          "Betonul roman",
+          "Pax Romana",
+          "Latina și moștenirea ei",
+          "Colosseumul",
+          "Pompei și Herculaneum",
+          "Termele romane",
+          "Calendarul roman"
+        ]
+      },
+      "it": {
+        "titre": "L'antica Roma",
+        "sujets": [
+          "La Repubblica romana",
+          "Il Senato",
+          "Il diritto romano",
+          "Le strade romane",
+          "Gli acquedotti",
+          "Il calcestruzzo romano",
+          "La pax romana",
+          "Il latino e la sua eredità",
+          "Il Colosseo",
+          "Pompei ed Ercolano",
+          "Le terme romane",
+          "Il calendario romano"
+        ]
+      },
+      "hu": {
+        "titre": "Az ókori Róma",
+        "sujets": [
+          "A Római Köztársaság",
+          "A szenátus",
+          "A római jog",
+          "A római utak",
+          "Akvaduktok",
+          "A római beton",
+          "A Pax Romana",
+          "A latin nyelv öröksége",
+          "A Colosseum",
+          "Pompeji és Herculaneum",
+          "A római fürdők",
+          "A római naptár"
+        ]
+      },
+      "tr": {
+        "titre": "Antik Roma",
+        "sujets": [
+          "Roma Cumhuriyeti",
+          "Senato",
+          "Roma hukuku",
+          "Roma yolları",
+          "Su kemerleri",
+          "Roma betonu",
+          "Pax Romana",
+          "Latince ve mirası",
+          "Kolezyum",
+          "Pompeii ve Herculaneum",
+          "Roma hamamları",
+          "Roma takvimi"
+        ]
+      }
+    },
+    {
+      "type": "sophia",
+      "en": {
+        "titre": "how it finally clicked",
+        "paragraphes": [
+          "Sophia gives me one lesson a day, written by actual professors, with a little quiz after. history, philosophy, science, geopolitics, literature, economics.",
+          "10 minutes a day, and history went from my worst subject to the one i actually enjoy."
+        ]
+      },
+      "sv": {
+        "titre": "när polletten trillade ner",
+        "paragraphes": [
+          "Sophia ger mig en lektion om dagen, skriven av riktiga professorer, med ett litet quiz efteråt. historia, filosofi, naturvetenskap, geopolitik, litteratur, ekonomi.",
+          "10 minuter om dagen, och historia gick från mitt sämsta ämne till det jag faktiskt tycker är kul."
+        ]
+      },
+      "de": {
+        "titre": "wie es klick gemacht hat",
+        "paragraphes": [
+          "Sophia gibt mir jeden tag eine lektion, geschrieben von echten professoren, mit einem kleinen quiz danach. geschichte, philosophie, wissenschaft, geopolitik, literatur, wirtschaft.",
+          "10 minuten am tag, und geschichte wurde von meinem schlechtesten fach zu dem, das mir wirklich spaß macht."
+        ]
+      },
+      "fr": {
+        "titre": "enfin le déclic",
+        "paragraphes": [
+          "Sophia me donne une leçon par jour, écrite par de vrais profs, avec un petit quiz après. histoire, philosophie, sciences, géopolitique, littérature, économie.",
+          "10 minutes par jour, et l'histoire est passée de ma pire matière à celle que j'aime vraiment."
+        ]
+      },
+      "ro": {
+        "titre": "cum am înțeles în sfârșit",
+        "paragraphes": [
+          "Sophia îmi dă o lecție pe zi, scrisă de profesori adevărați, cu un mic quiz la final. istorie, filozofie, științe, geopolitică, literatură, economie.",
+          "10 minute pe zi, și istoria a trecut de la cea mai slabă materie a mea la cea care chiar îmi place."
+        ]
+      },
+      "it": {
+        "titre": "quando ha fatto clic",
+        "paragraphes": [
+          "Sophia mi dà una lezione al giorno, scritta da veri professori, con un piccolo quiz alla fine. storia, filosofia, scienze, geopolitica, letteratura, economia.",
+          "10 minuti al giorno, e la storia è passata da materia peggiore a quella che mi piace davvero."
+        ]
+      },
+      "hu": {
+        "titre": "ahogy végre leesett",
+        "paragraphes": [
+          "a Sophia minden nap ad nekem egy leckét, amit igazi professzorok írnak, és utána van egy kis kvíz. történelem, filozófia, tudomány, geopolitika, irodalom, közgazdaságtan.",
+          "napi 10 perc, és a töri a legrosszabb tantárgyamból az lett, amit tényleg élvezek."
+        ]
+      },
+      "tr": {
+        "titre": "sonunda nasıl oturdu",
+        "paragraphes": [
+          "Sophia bana günde bir ders veriyor, gerçek profesörlerin yazdığı, sonunda da küçük bir quiz olan. tarih, felsefe, bilim, jeopolitik, edebiyat, ekonomi.",
+          "günde 10 dakika, ve tarih en kötü dersimken gerçekten keyif aldığım derse dönüştü."
+        ]
+      }
+    },
+    {
+      "type": "categorie",
+      "en": {
+        "titre": "The Middle Ages",
+        "sujets": [
+          "Feudalism",
+          "Monasteries",
+          "Medieval Guilds",
+          "Gothic Architecture",
+          "Illuminated Manuscripts",
+          "The Magna Carta",
+          "The First Universities",
+          "The House of Wisdom",
+          "Medieval Trade Fairs",
+          "Castles",
+          "Knights and Chivalry",
+          "The Domesday Book"
+        ]
+      },
+      "sv": {
+        "titre": "Medeltiden",
+        "sujets": [
+          "Feodalismen",
+          "Kloster",
+          "Skråväsendet",
+          "Gotisk arkitektur",
+          "Illuminerade handskrifter",
+          "Magna Carta",
+          "De första universiteten",
+          "Visdomens hus",
+          "Medeltida marknader",
+          "Borgar",
+          "Riddare och ridderlighet",
+          "Domesday Book"
+        ]
+      },
+      "de": {
+        "titre": "Das Mittelalter",
+        "sujets": [
+          "Der Feudalismus",
+          "Klöster",
+          "Die Zünfte",
+          "Gotische Architektur",
+          "Buchmalerei",
+          "Die Magna Carta",
+          "Die ersten Universitäten",
+          "Das Haus der Weisheit",
+          "Mittelalterliche Messen",
+          "Burgen",
+          "Ritter und Rittertum",
+          "Das Domesday Book"
+        ]
+      },
+      "fr": {
+        "titre": "Le Moyen Âge",
+        "sujets": [
+          "Féodalité",
+          "Monastères",
+          "Corporations",
+          "Architecture gothique",
+          "Manuscrits enluminés",
+          "Magna Carta",
+          "Premières universités",
+          "Maison de la sagesse",
+          "Foires médiévales",
+          "Châteaux forts",
+          "Chevalerie",
+          "Domesday Book"
+        ]
+      },
+      "ro": {
+        "titre": "Evul Mediu",
+        "sujets": [
+          "Feudalismul",
+          "Mănăstirile",
+          "Breslele medievale",
+          "Arhitectura gotică",
+          "Manuscrisele iluminate",
+          "Magna Carta",
+          "Primele universități",
+          "Casa Înțelepciunii",
+          "Târgurile medievale",
+          "Castelele",
+          "Cavalerii și cavalerismul",
+          "Domesday Book"
+        ]
+      },
+      "it": {
+        "titre": "Il Medioevo",
+        "sujets": [
+          "Il feudalesimo",
+          "I monasteri",
+          "Le corporazioni medievali",
+          "L'architettura gotica",
+          "I manoscritti miniati",
+          "La Magna Carta",
+          "Le prime università",
+          "La Casa della Saggezza",
+          "Le fiere medievali",
+          "I castelli",
+          "Cavalieri e cavalleria",
+          "Il Domesday Book"
+        ]
+      },
+      "hu": {
+        "titre": "A középkor",
+        "sujets": [
+          "Hűbériség",
+          "Kolostorok",
+          "Középkori céhek",
+          "Gótikus építészet",
+          "Díszes kódexek",
+          "A Magna Carta",
+          "Az első egyetemek",
+          "A Bölcsesség Háza",
+          "Középkori vásárok",
+          "Várak",
+          "Lovagok és lovagi erények",
+          "A Domesday Book"
+        ]
+      },
+      "tr": {
+        "titre": "Orta Çağ",
+        "sujets": [
+          "Feodalite",
+          "Manastırlar",
+          "Orta Çağ loncaları",
+          "Gotik mimari",
+          "Tezhipli el yazmaları",
+          "Magna Carta",
+          "İlk üniversiteler",
+          "Beytülhikme",
+          "Orta Çağ ticaret fuarları",
+          "Kaleler",
+          "Şövalyeler ve şövalyelik",
+          "Domesday Kitabı"
+        ]
+      }
+    },
+    {
+      "type": "categorie",
+      "en": {
+        "titre": "The Renaissance",
+        "sujets": [
+          "The Medici",
+          "Humanism",
+          "Florence",
+          "Patronage",
+          "Linear Perspective",
+          "Leonardo's Notebooks",
+          "The Printing Revolution",
+          "Copernicus",
+          "Galileo",
+          "Shakespeare's Globe",
+          "Renaissance Venice",
+          "The Reformation"
+        ]
+      },
+      "sv": {
+        "titre": "Renässansen",
+        "sujets": [
+          "Medici",
+          "Humanismen",
+          "Florens",
+          "Mecenatskap",
+          "Centralperspektiv",
+          "Leonardos anteckningsböcker",
+          "Boktryckarkonsten",
+          "Kopernikus",
+          "Galileo Galilei",
+          "Globeteatern",
+          "Renässansens Venedig",
+          "Reformationen"
+        ]
+      },
+      "de": {
+        "titre": "Die Renaissance",
+        "sujets": [
+          "Die Medici",
+          "Der Humanismus",
+          "Florenz",
+          "Das Mäzenatentum",
+          "Die Zentralperspektive",
+          "Leonardos Notizbücher",
+          "Die Revolution des Buchdrucks",
+          "Kopernikus",
+          "Galileo Galilei",
+          "Shakespeares Globe Theatre",
+          "Venedig in der Renaissance",
+          "Die Reformation"
+        ]
+      },
+      "fr": {
+        "titre": "La Renaissance",
+        "sujets": [
+          "Les Médicis",
+          "Humanisme",
+          "Florence",
+          "Mécénat",
+          "Perspective linéaire",
+          "Les carnets de Léonard de Vinci",
+          "Révolution de l'imprimerie",
+          "Copernic",
+          "Galilée",
+          "Théâtre du Globe",
+          "Venise à la Renaissance",
+          "Réforme protestante"
+        ]
+      },
+      "ro": {
+        "titre": "Renașterea",
+        "sujets": [
+          "Familia Medici",
+          "Umanismul",
+          "Florența",
+          "Mecenatul",
+          "Perspectiva liniară",
+          "Caietele lui Leonardo",
+          "Revoluția tiparului",
+          "Copernic",
+          "Galileo Galilei",
+          "Teatrul Globe al lui Shakespeare",
+          "Veneția renascentistă",
+          "Reforma protestantă"
+        ]
+      },
+      "it": {
+        "titre": "Il Rinascimento",
+        "sujets": [
+          "I Medici",
+          "L'umanesimo",
+          "Firenze",
+          "Il mecenatismo",
+          "La prospettiva lineare",
+          "I taccuini di Leonardo",
+          "La rivoluzione della stampa",
+          "Copernico",
+          "Galileo",
+          "Il Globe di Shakespeare",
+          "La Venezia del Rinascimento",
+          "La Riforma protestante"
+        ]
+      },
+      "hu": {
+        "titre": "A reneszánsz",
+        "sujets": [
+          "A Mediciek",
+          "Humanizmus",
+          "Firenze",
+          "Mecenatúra",
+          "Lineáris perspektíva",
+          "Leonardo jegyzetfüzetei",
+          "A könyvnyomtatás forradalma",
+          "Kopernikusz",
+          "Galilei",
+          "Shakespeare Globe Színháza",
+          "A reneszánsz Velence",
+          "A reformáció"
+        ]
+      },
+      "tr": {
+        "titre": "Rönesans",
+        "sujets": [
+          "Medici ailesi",
+          "Hümanizm",
+          "Floransa",
+          "Sanat hamiliği",
+          "Doğrusal perspektif",
+          "Leonardo'nun defterleri",
+          "Matbaa devrimi",
+          "Kopernik",
+          "Galileo",
+          "Shakespeare'in Globe Tiyatrosu",
+          "Rönesans Venediği",
+          "Reform"
+        ]
+      }
+    },
+    {
+      "type": "categorie",
+      "en": {
+        "titre": "The Industrial Revolution",
+        "sujets": [
+          "The Spinning Jenny",
+          "Coal and Iron",
+          "Steam Power",
+          "Factories",
+          "Railways",
+          "Canals",
+          "Urbanization",
+          "The Luddites",
+          "Child Labour Laws",
+          "Standard Time",
+          "The Great Exhibition of 1851",
+          "The Telegraph Age"
+        ]
+      },
+      "sv": {
+        "titre": "Industriella revolutionen",
+        "sujets": [
+          "Spinning Jenny",
+          "Kol och järn",
+          "Ångkraft",
+          "Fabriker",
+          "Järnvägar",
+          "Kanaler",
+          "Urbanisering",
+          "Ludditerna",
+          "Lagar mot barnarbete",
+          "Normaltid",
+          "Världsutställningen 1851",
+          "Telegrafens tidsålder"
+        ]
+      },
+      "de": {
+        "titre": "Die Industrielle Revolution",
+        "sujets": [
+          "Die Spinning Jenny",
+          "Kohle und Eisen",
+          "Die Dampfkraft",
+          "Fabriken",
+          "Die Eisenbahn",
+          "Kanäle",
+          "Die Urbanisierung",
+          "Die Ludditen",
+          "Gesetze gegen Kinderarbeit",
+          "Die Einheitszeit",
+          "Die Weltausstellung von 1851",
+          "Das Zeitalter des Telegrafen"
+        ]
+      },
+      "fr": {
+        "titre": "La révolution industrielle",
+        "sujets": [
+          "Spinning Jenny",
+          "Charbon et fer",
+          "Machine à vapeur",
+          "Usines",
+          "Chemins de fer",
+          "Canaux",
+          "Urbanisation",
+          "Luddisme",
+          "Lois sur le travail des enfants",
+          "Heure normale",
+          "Exposition universelle de 1851",
+          "L'ère du télégraphe"
+        ]
+      },
+      "ro": {
+        "titre": "Revoluția industrială",
+        "sujets": [
+          "Mașina de tors Spinning Jenny",
+          "Cărbunele și fierul",
+          "Forța aburului",
+          "Fabricile",
+          "Căile ferate",
+          "Canalele",
+          "Urbanizarea",
+          "Ludiții",
+          "Legile împotriva muncii copiilor",
+          "Ora standard",
+          "Marea Expoziție din 1851",
+          "Epoca telegrafului"
+        ]
+      },
+      "it": {
+        "titre": "La rivoluzione industriale",
+        "sujets": [
+          "La giannetta",
+          "Carbone e ferro",
+          "La forza del vapore",
+          "Le fabbriche",
+          "Le ferrovie",
+          "I canali",
+          "L'urbanizzazione",
+          "I luddisti",
+          "Le leggi sul lavoro minorile",
+          "L'ora standard",
+          "La Grande Esposizione del 1851",
+          "L'era del telegrafo"
+        ]
+      },
+      "hu": {
+        "titre": "Az ipari forradalom",
+        "sujets": [
+          "A Spinning Jenny",
+          "Szén és vas",
+          "A gőzerő",
+          "Gyárak",
+          "Vasutak",
+          "Csatornák",
+          "Urbanizáció",
+          "A ludditák",
+          "A gyermekmunka-törvények",
+          "Az egységes idő",
+          "Az 1851-es londoni világkiállítás",
+          "A távíró kora"
+        ]
+      },
+      "tr": {
+        "titre": "Sanayi Devrimi",
+        "sujets": [
+          "Spinning Jenny",
+          "Kömür ve demir",
+          "Buhar gücü",
+          "Fabrikalar",
+          "Demiryolları",
+          "Kanallar",
+          "Kentleşme",
+          "Luddistler",
+          "Çocuk işçiliği yasaları",
+          "Standart saat",
+          "1851 Büyük Sergisi",
+          "Telgraf çağı"
+        ]
+      }
+    },
+    {
+      "type": "fin",
+      "en": {
+        "texte": "save this before ur next history class. pick one era, read about it for 20 minutes, and see how much more the next lesson makes sense.",
+        "gras": "OR.. keep memorizing dates."
+      },
+      "sv": {
+        "texte": "spara det här innan nästa historielektion. välj en epok, läs om den i 20 minuter och se hur mycket bättre nästa lektion går ihop.",
+        "gras": "ELLER.. fortsätt plugga in årtal."
+      },
+      "de": {
+        "texte": "speicher dir das vor deiner nächsten stunde in geschichte. such dir eine epoche aus, lies mal 20 minuten darüber und schau, wie viel mehr sinn die nächste stunde ergibt.",
+        "gras": "ODER.. lern weiter nur jahreszahlen auswendig."
+      },
+      "fr": {
+        "texte": "enregistre ça avant le prochain cours d'histoire. choisis une époque, lis dessus pendant 20 minutes, et regarde comme le cours d'après devient plus clair.",
+        "gras": "OU.. continue à apprendre des dates par cœur."
+      },
+      "ro": {
+        "texte": "salvează asta înainte de următoarea oră de istorie. alege o epocă, citește despre ea 20 de minute și vezi cu cât are mai mult sens următoarea lecție.",
+        "gras": "SAU.. învață în continuare date pe de rost."
+      },
+      "it": {
+        "texte": "salvalo prima della prossima ora di storia. scegli un'epoca, leggi qualcosa per 20 minuti e vedi quanto ha più senso la lezione dopo.",
+        "gras": "O.. continua a imparare le date a memoria."
+      },
+      "hu": {
+        "texte": "mentsd el a következő töriórád előtt. válassz egy korszakot, olvass róla 20 percet, és nézd meg, mennyivel érthetőbb lesz a következő óra.",
+        "gras": "VAGY.. magolj tovább évszámokat."
+      },
+      "tr": {
+        "texte": "bir sonraki tarih dersinden önce bunu kaydet. bir dönem seç, 20 dakika onun hakkında oku ve sonraki dersin ne kadar daha anlamlı geldiğini gör.",
+        "gras": "YA DA.. tarih ezberlemeye devam et."
+      }
+    }
+  ]
+}

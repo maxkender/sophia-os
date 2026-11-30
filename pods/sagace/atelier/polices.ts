@@ -33,7 +33,7 @@ GlobalFonts.registerFromPath(join(DOSSIER, "Inter-Medium.ttf"), POLICE.texte);
  * dans `rendreSlide`, selon la langue du deck.
  */
 GlobalFonts.registerFromPath(join(DOSSIER, "FiraSansExtraCondensed-Black.ttf"), "SG Titre Grec");
-const TITRE_PAR_LANGUE: Record<string, string> = { el: "SG Titre Grec" };
+const TITRE_PAR_LANGUE: Record<string, string> = { el: "SG Titre Grec", bg: "SG Titre Grec" }; // Anton n'a ni le grec ni le cyrillique : Fira Sans Extra Condensed Black pour el et bg.
 let titreActif: string = POLICE.titre;
 /** La police des titres du deck en cours de rendu. */
 export const policeTitre = () => titreActif;

@@ -13,11 +13,12 @@ export const APPLICATIONS = [
 /**
  * Les langues livrées : l'anglais, celle du compte modèle (lancement du 24/11),
  * puis el, es-419, it, fr, hu, sr (latin), pt-BR, de et bg (demande d'Adrien du
- * 25/11, un compte du label dans chacune). Déclarée à l'OS à chaque `npm run
+ * 25/11, un compte du label dans chacune), puis ro, tr, lv et cs (ouvertes par
+ * le palier, 29/11). Déclarée à l'OS à chaque `npm run
  * boite` (0654, 0781 : les langues prêtes) ; une langue s'ajoute ici seulement
  * quand chaque slide est écrite dans cette langue.
  */
-export const LANGUES = ["en", "el", "es-419", "it", "fr", "hu", "sr", "pt-BR", "de", "bg"] as const;
+export const LANGUES = ["en", "el", "es-419", "it", "fr", "hu", "sr", "pt-BR", "de", "bg", "ro", "tr", "lv", "cs"] as const;
 /** La langue du deck de base déposé (l'OS l'exige dans `decks`). */
 export const LANGUE_SOURCE = "en";
 

@@ -10,7 +10,7 @@ l'OS : ses propres dépendances (`package.json`), aucun import depuis `src/` ni
 Des **originaux en texte**, en français, aux formats de
 [@glacis1](https://www.tiktok.com/@glacis1) (un tableau, une histoire, un
 détail par slide ; le peintre), posés sur des **tableaux du domaine public du
-Met** recadrés en détails 9:16 et ajoutés à la banque du label `art-histoire`
+Met** recadrés en détails 9:16 et ajoutés à la banque du label `art-analyse` (où `art-histoire` a été fusionné le 29/11)
 (migration 0873). **Aucune slide d'appli** : l'OS traduit le texte pour les
 comptes du label (24 langues) et y place **Artura** lui-même. BLEO, voie 1.
 Aucune image générée.

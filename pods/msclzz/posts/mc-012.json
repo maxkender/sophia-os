@@ -1,0 +1,612 @@
+{
+ "id": "mc-012",
+ "type_bleo": "full_test",
+ "titre": {
+  "en": "How To Make People Listen When You Talk",
+  "de": "So hören dir Menschen zu, wenn du redest",
+  "it": "Come farti ascoltare quando parli",
+  "fr": "Comment te faire écouter quand tu parles",
+  "pt-BR": "Como fazer as pessoas te ouvirem quando você fala",
+  "es-419": "Cómo hacer que la gente te escuche cuando hablas",
+  "pl": "Jak sprawić, żeby ludzie cię słuchali, kiedy mówisz",
+  "cs": "Jak zařídit, aby tě lidé poslouchali, když mluvíš"
+ },
+ "legendes": {
+  "en": "People don't listen to the loudest person in the room. They listen to the clearest.\n\n#psychology #communication #socialskills #confidence #charisma",
+  "de": "Menschen hören nicht dem Lautesten im Raum zu. Sondern dem Klarsten.\n\n#psychologie #kommunikation #socialskills #selbstbewusstsein #charisma",
+  "it": "Le persone non ascoltano il più rumoroso della stanza. Ascoltano il più chiaro.\n\n#psicologia #comunicazione #socialskills #autostima #carisma",
+  "fr": "On n'écoute pas le plus bruyant de la pièce. On écoute le plus clair.\n\n#psychologie #communication #confianceensoi #charisme #comportementhumain",
+  "pt-BR": "As pessoas não ouvem o mais barulhento da sala. Ouvem o mais claro.\n\n#psicologia #comunicacao #habilidadessociais #autoconfianca #carisma",
+  "es-419": "La gente no escucha al más ruidoso del lugar. Escucha al más claro.\n\n#psicologia #comunicacion #habilidadessociales #confianza #carisma",
+  "pl": "Ludzie nie słuchają najgłośniejszej osoby w pokoju. Słuchają najjaśniejszej.\n\n#psychologia #komunikacja #umiejetnoscispoleczne #pewnoscsiebie #charyzma",
+  "cs": "Lidé neposlouchají toho nejhlasitějšího v místnosti. Poslouchají toho nejjasnějšího.\n\n#psychologie #komunikace #socialniinteligence #sebevedomi #charisma"
+ },
+ "musique": {
+  "titre": "Skins - Slowed + Reverb - KREZUS & Surreal_dvd",
+  "url": "https://www.tiktok.com/music/Skins-Slowed-Reverb-7380314289540859921"
+ },
+ "compte": {
+  "images/compte/phalene.jpg": {
+   "post": "https://www.tiktok.com/@msclzz/photo/7700360923160104214",
+   "slide": 2
+  },
+  "images/compte/colombes.jpg": {
+   "post": "https://www.tiktok.com/@msclzz/photo/7701734159739325718",
+   "slide": 2
+  },
+  "images/compte/mannequins.jpg": {
+   "post": "https://www.tiktok.com/@msclzz/photo/7701103253655768342",
+   "slide": 3
+  },
+  "images/compte/orchidee.jpg": {
+   "post": "https://www.tiktok.com/@msclzz/photo/7701734159739325718",
+   "slide": 6
+  },
+  "images/compte/chouette.jpg": {
+   "post": "https://www.tiktok.com/@msclzz/photo/7702878583785639190",
+   "slide": 3
+  },
+  "images/compte/regard.jpg": {
+   "post": "https://www.tiktok.com/@msclzz/photo/7694645452783799574",
+   "slide": 6
+  }
+ },
+ "notes": "Full test (accroche neuve, jamais faite chez nous) à son format exact : se faire écouter (le point d'abord, couper, la pause avant le passage important). Texte à nous, dans sa voix ; ses images reprises, toutes déjà découpées. Slide Sophia (5) : « TELL THEM SOMETHING THEY DON'T KNOW » ; cta C. Musique : Skins (Slowed + Reverb), celle de son post du 18/10.",
+ "slides": [
+  {
+   "type": "couverture",
+   "en": {
+    "titre": "How To Make People {Listen} When You Talk"
+   },
+   "image": "images/compte/phalene.jpg",
+   "de": {
+    "titre": "So {hören dir Menschen zu,} wenn du redest"
+   },
+   "it": {
+    "titre": "Come farti {ascoltare} quando parli"
+   },
+   "fr": {
+    "titre": "Comment te faire {écouter} quand tu parles"
+   },
+   "pt-BR": {
+    "titre": "Como fazer as pessoas {te ouvirem} quando você fala"
+   },
+   "es-419": {
+    "titre": "Cómo hacer que la gente {te escuche} cuando hablas"
+   },
+   "pl": {
+    "titre": "Jak sprawić, żeby ludzie {cię słuchali,} kiedy mówisz"
+   },
+   "cs": {
+    "titre": "Jak zařídit, aby tě lidé {poslouchali,} když mluvíš"
+   }
+  },
+  {
+   "type": "avertissement",
+   "en": {
+    "surtitre": "DISCLAIMER",
+    "titre": "READ THIS BEFORE YOUR NEXT STORY",
+    "avant": [
+     "Most people do not tune out because you are boring.",
+     "They tune out because you made them wait too long for the point.",
+     "[Fix that and the room goes quiet when you speak.]"
+    ]
+   },
+   "image": "images/compte/colombes.jpg",
+   "de": {
+    "surtitre": "ACHTUNG",
+    "titre": "LIES DAS VOR DEINER NÄCHSTEN GESCHICHTE",
+    "avant": [
+     "Die meisten schalten nicht ab, weil du langweilig bist.",
+     "Sie schalten ab, weil du sie zu lange auf den Punkt warten lässt.",
+     "[Ändere das und im Raum wird es still, wenn du sprichst.]"
+    ]
+   },
+   "it": {
+    "surtitre": "ATTENZIONE",
+    "titre": "LEGGI PRIMA DELLA TUA PROSSIMA STORIA",
+    "avant": [
+     "Quasi nessuno si distrae perché sei noioso.",
+     "Si distrae perché gli fai aspettare troppo per arrivare al punto.",
+     "[Sistema questo e quando parli la stanza fa silenzio.]"
+    ]
+   },
+   "fr": {
+    "surtitre": "ATTENTION",
+    "titre": "LIS ÇA AVANT TA PROCHAINE HISTOIRE",
+    "avant": [
+     "La plupart des gens ne décrochent pas parce que tu es ennuyeux.",
+     "Ils décrochent parce que tu les fais attendre trop longtemps avant d'arriver au fait.",
+     "[Règle ça et la pièce se tait quand tu parles.]"
+    ]
+   },
+   "pt-BR": {
+    "surtitre": "AVISO",
+    "titre": "LEIA ISSO ANTES DA SUA PRÓXIMA HISTÓRIA",
+    "avant": [
+     "A maioria das pessoas não se desliga porque você é chato.",
+     "Elas se desligam porque você faz elas esperarem demais pelo ponto.",
+     "[Resolva isso e a sala fica em silêncio quando você fala.]"
+    ]
+   },
+   "es-419": {
+    "surtitre": "AVISO",
+    "titre": "LEE ESTO ANTES DE TU PRÓXIMA HISTORIA",
+    "avant": [
+     "Casi nadie se desconecta porque seas aburrido.",
+     "Se desconectan porque los haces esperar demasiado para llegar al punto.",
+     "[Arregla eso y el lugar se queda callado cuando hablas.]"
+    ]
+   },
+   "pl": {
+    "surtitre": "UWAGA",
+    "titre": "PRZECZYTAJ PRZED SWOJĄ NASTĘPNĄ HISTORIĄ",
+    "avant": [
+     "Większość ludzi nie wyłącza się dlatego, że jesteś nudny.",
+     "Wyłączają się, bo każesz im za długo czekać na sedno.",
+     "[Napraw to, a w pokoju zrobi się cicho, kiedy zaczniesz mówić.]"
+    ]
+   },
+   "cs": {
+    "surtitre": "UPOZORNĚNÍ",
+    "titre": "PŘEČTI SI TO PŘED DALŠÍM PŘÍBĚHEM",
+    "avant": [
+     "Většina lidí nevypne proto, že bys byl nudný.",
+     "Vypnou, protože je necháš moc dlouho čekat na pointu.",
+     "[Naprav to a místnost ztichne, když promluvíš.]"
+    ]
+   }
+  },
+  {
+   "type": "etape",
+   "en": {
+    "titre": "{START} WITH THE END",
+    "avant": [
+     "Don't build up to it. Open with the part that matters.",
+     "“I almost got stuck in an elevator for two hours.” Then tell them how.",
+     "The point first buys you their attention for the rest."
+    ],
+    "apres": [
+     "{People listen when they know where you're going.}"
+    ]
+   },
+   "image": "images/compte/mannequins.jpg",
+   "de": {
+    "titre": "{FANG} MIT DEM ENDE AN",
+    "avant": [
+     "Bau nicht lange auf. Fang mit dem Teil an, der zählt.",
+     "„Ich wäre fast zwei Stunden im Aufzug stecken geblieben.“ Dann erzähl, wie.",
+     "Der Punkt zuerst kauft dir ihre Aufmerksamkeit für den Rest."
+    ],
+    "apres": [
+     "{Menschen hören zu, wenn sie wissen, wo du hinwillst.}"
+    ]
+   },
+   "it": {
+    "titre": "{PARTI} DALLA FINE",
+    "avant": [
+     "Non girarci intorno. Apri con la parte che conta.",
+     "“Sono quasi rimasto bloccato in ascensore per due ore.” Poi racconta come.",
+     "Il punto per primo ti compra la loro attenzione per il resto."
+    ],
+    "apres": [
+     "{Le persone ascoltano quando sanno dove stai andando.}"
+    ]
+   },
+   "fr": {
+    "titre": "{COMMENCE} PAR LA FIN",
+    "avant": [
+     "Ne fais pas monter la sauce. Ouvre avec ce qui compte.",
+     "« J'ai failli rester coincé deux heures dans un ascenseur. » Puis raconte comment.",
+     "Le point d'abord t'achète leur attention pour la suite."
+    ],
+    "apres": [
+     "{On écoute quand on sait où tu vas.}"
+    ]
+   },
+   "pt-BR": {
+    "titre": "{COMECE} PELO FINAL",
+    "avant": [
+     "Não fique enrolando. Abra com a parte que importa.",
+     "“Eu quase fiquei preso num elevador por duas horas.” Depois conte como.",
+     "O ponto primeiro compra a atenção delas pro resto."
+    ],
+    "apres": [
+     "{As pessoas ouvem quando sabem pra onde você está indo.}"
+    ]
+   },
+   "es-419": {
+    "titre": "{EMPIEZA} POR EL FINAL",
+    "avant": [
+     "No le des tantas vueltas. Abre con la parte que importa.",
+     "“Casi me quedo atrapado dos horas en un elevador.” Luego cuenta cómo.",
+     "El punto primero te compra su atención para el resto."
+    ],
+    "apres": [
+     "{La gente escucha cuando sabe a dónde vas.}"
+    ]
+   },
+   "pl": {
+    "titre": "{ZACZNIJ} OD KOŃCA",
+    "avant": [
+     "Nie buduj napięcia w nieskończoność. Zacznij od tego, co ważne.",
+     "„Prawie utknąłem na dwie godziny w windzie.” Potem opowiedz jak.",
+     "Sedno na początku kupuje ci ich uwagę na resztę."
+    ],
+    "apres": [
+     "{Ludzie słuchają, kiedy wiedzą, dokąd zmierzasz.}"
+    ]
+   },
+   "cs": {
+    "titre": "{ZAČNI} KONCEM",
+    "avant": [
+     "Nenatahuj to. Začni tou částí, na které záleží.",
+     "„Málem jsem na dvě hodiny uvízl ve výtahu.“ Pak řekni jak.",
+     "Pointa na začátku ti koupí jejich pozornost na zbytek."
+    ],
+    "apres": [
+     "{Lidé poslouchají, když vědí, kam míříš.}"
+    ]
+   }
+  },
+  {
+   "type": "etape",
+   "en": {
+    "titre": "SAY {LESS}",
+    "avant": [
+     "Every extra detail is a reason to check their phone.",
+     "Cut the names they don't know. Cut the dates. Cut the “wait, was it Tuesday?”"
+    ],
+    "apres": [
+     "{Short stories get finished. Long ones get interrupted.}"
+    ]
+   },
+   "image": "images/compte/orchidee.jpg",
+   "de": {
+    "titre": "SAG {WENIGER}",
+    "avant": [
+     "Jedes extra Detail ist ein Grund, aufs Handy zu schauen.",
+     "Streich die Namen, die sie nicht kennen. Streich die Daten. Streich das „warte, war das Dienstag?“"
+    ],
+    "apres": [
+     "{Kurze Geschichten werden zu Ende gehört. Lange werden unterbrochen.}"
+    ]
+   },
+   "it": {
+    "titre": "DI' {MENO}",
+    "avant": [
+     "Ogni dettaglio in più è un motivo per guardare il telefono.",
+     "Taglia i nomi che non conoscono. Taglia le date. Taglia il “aspetta, era martedì?”"
+    ],
+    "apres": [
+     "{Le storie brevi si finiscono. Quelle lunghe vengono interrotte.}"
+    ]
+   },
+   "fr": {
+    "titre": "DIS {MOINS}",
+    "avant": [
+     "Chaque détail en trop est une raison de regarder son téléphone.",
+     "Coupe les prénoms qu'ils ne connaissent pas. Coupe les dates. Coupe le « attends, c'était mardi ? »"
+    ],
+    "apres": [
+     "{Les histoires courtes, on les écoute jusqu'au bout. Les longues, on les coupe.}"
+    ]
+   },
+   "pt-BR": {
+    "titre": "FALE {MENOS}",
+    "avant": [
+     "Cada detalhe extra é um motivo pra olhar o celular.",
+     "Corte os nomes que elas não conhecem. Corte as datas. Corte o “pera, foi na terça?”"
+    ],
+    "apres": [
+     "{Histórias curtas são ouvidas até o fim. As longas são interrompidas.}"
+    ]
+   },
+   "es-419": {
+    "titre": "DI {MENOS}",
+    "avant": [
+     "Cada detalle de más es una razón para ver el celular.",
+     "Quita los nombres que no conocen. Quita las fechas. Quita el “espérate, ¿fue el martes?”"
+    ],
+    "apres": [
+     "{Las historias cortas se terminan. Las largas se interrumpen.}"
+    ]
+   },
+   "pl": {
+    "titre": "MÓW {MNIEJ}",
+    "avant": [
+     "Każdy dodatkowy szczegół to powód, żeby zerknąć w telefon.",
+     "Wytnij imiona, których nie znają. Wytnij daty. Wytnij „czekaj, to był wtorek?”"
+    ],
+    "apres": [
+     "{Krótkie historie są słuchane do końca. Długie są przerywane.}"
+    ]
+   },
+   "cs": {
+    "titre": "ŘÍKEJ {MÍŇ}",
+    "avant": [
+     "Každý detail navíc je důvod mrknout do mobilu.",
+     "Vyškrtni jména, která neznají. Vyškrtni data. Vyškrtni „počkej, bylo to v úterý?“"
+    ],
+    "apres": [
+     "{Krátké příběhy se doposlouchají. Dlouhé se přeruší.}"
+    ]
+   }
+  },
+  {
+   "type": "sophia",
+   "en": {
+    "titre": "{TELL THEM} SOMETHING THEY DON'T KNOW",
+    "avant": [
+     "People lean in for one thing: something new.",
+     "A fact that sounds fake but isn't. A story from a place they've never been."
+    ],
+    "apres": [
+     "I read one lesson a day on {Sophia.} Curious people are easy to remember.",
+     "{New beats loud every time.}"
+    ]
+   },
+   "de": {
+    "titre": "{ERZÄHL IHNEN} ETWAS, DAS SIE NICHT WISSEN",
+    "avant": [
+     "Menschen lehnen sich für eine Sache vor: etwas Neues.",
+     "Ein Fakt, der erfunden klingt, aber stimmt. Eine Geschichte von einem Ort, an dem sie nie waren."
+    ],
+    "apres": [
+     "Ich lese jeden Tag eine Lektion auf {Sophia.} Neugierige Menschen bleiben im Kopf.",
+     "{Neu schlägt laut, jedes Mal.}"
+    ]
+   },
+   "it": {
+    "titre": "{DIGLI} QUALCOSA CHE NON SANNO",
+    "avant": [
+     "Le persone si sporgono in avanti per una cosa sola: qualcosa di nuovo.",
+     "Un fatto che sembra inventato ma è vero. Una storia da un posto dove non sono mai stati."
+    ],
+    "apres": [
+     "Leggo una lezione al giorno su {Sophia.} Le persone curiose si ricordano.",
+     "{Il nuovo batte il rumore, sempre.}"
+    ]
+   },
+   "fr": {
+    "titre": "{DIS-LEUR} UN TRUC QU'ILS NE SAVENT PAS",
+    "avant": [
+     "On se penche en avant pour une seule chose : du nouveau.",
+     "Un fait qui a l'air faux mais qui est vrai. Une histoire d'un endroit où ils ne sont jamais allés."
+    ],
+    "apres": [
+     "Je lis une leçon par jour sur {Sophia.} Les gens curieux, on s'en souvient.",
+     "{Le nouveau bat le volume, à chaque fois.}"
+    ]
+   },
+   "pt-BR": {
+    "titre": "{CONTE ALGO} QUE ELAS NÃO SABEM",
+    "avant": [
+     "As pessoas se inclinam pra frente por uma coisa: algo novo.",
+     "Um fato que parece mentira mas é verdade. Uma história de um lugar onde elas nunca estiveram."
+    ],
+    "apres": [
+     "Eu leio uma lição por dia no {Sophia.} Gente curiosa é fácil de lembrar.",
+     "{O novo ganha do barulho, sempre.}"
+    ]
+   },
+   "es-419": {
+    "titre": "{CUÉNTALES} ALGO QUE NO SEPAN",
+    "avant": [
+     "La gente se inclina hacia adelante por una sola cosa: algo nuevo.",
+     "Un dato que suena falso pero es real. Una historia de un lugar donde nunca han estado."
+    ],
+    "apres": [
+     "Leo una lección al día en {Sophia.} La gente curiosa es fácil de recordar.",
+     "{Lo nuevo le gana al volumen, siempre.}"
+    ]
+   },
+   "pl": {
+    "titre": "{POWIEDZ IM} COŚ, CZEGO NIE WIEDZĄ",
+    "avant": [
+     "Ludzie nachylają się z jednego powodu: dla czegoś nowego.",
+     "Fakt, który brzmi jak zmyślony, a jest prawdziwy. Historia z miejsca, w którym nigdy nie byli."
+    ],
+    "apres": [
+     "Czytam jedną lekcję dziennie w {Sophia.} Ciekawskich ludzi łatwo zapamiętać.",
+     "{Nowe zawsze wygrywa z głośnym.}"
+    ]
+   },
+   "cs": {
+    "titre": "{ŘEKNI JIM} NĚCO, CO NEVĚDÍ",
+    "avant": [
+     "Lidé se nakloní dopředu kvůli jediné věci: něčemu novému.",
+     "Fakt, který zní jako výmysl, ale je pravdivý. Příběh z místa, kde nikdy nebyli."
+    ],
+    "apres": [
+     "Každý den si přečtu jednu lekci na {Sophia.} Zvědaví lidé se snadno pamatují.",
+     "{Nové vždycky porazí hlasité.}"
+    ]
+   }
+  },
+  {
+   "type": "etape",
+   "en": {
+    "titre": "{PAUSE} BEFORE THE GOOD PART",
+    "avant": [
+     "Right before the line that matters, stop for a second.",
+     "Silence pulls their attention back to you better than raising your voice."
+    ],
+    "apres": [
+     "{The pause tells them: this part counts.}"
+    ]
+   },
+   "image": "images/compte/chouette.jpg",
+   "de": {
+    "titre": "{PAUSE} VOR DEM GUTEN TEIL",
+    "avant": [
+     "Kurz vor dem Satz, der zählt, halt eine Sekunde an.",
+     "Stille holt ihre Aufmerksamkeit besser zurück als eine lautere Stimme."
+    ],
+    "apres": [
+     "{Die Pause sagt ihnen: Jetzt kommt's.}"
+    ]
+   },
+   "it": {
+    "titre": "{FAI UNA PAUSA} PRIMA DELLA PARTE MIGLIORE",
+    "avant": [
+     "Subito prima della frase che conta, fermati un secondo.",
+     "Il silenzio riporta la loro attenzione su di te meglio che alzare la voce."
+    ],
+    "apres": [
+     "{La pausa gli dice: questa parte conta.}"
+    ]
+   },
+   "fr": {
+    "titre": "{MARQUE UNE PAUSE} AVANT LE MEILLEUR",
+    "avant": [
+     "Juste avant la phrase qui compte, arrête-toi une seconde.",
+     "Le silence ramène leur attention vers toi mieux que de hausser la voix."
+    ],
+    "apres": [
+     "{La pause leur dit : ce passage compte.}"
+    ]
+   },
+   "pt-BR": {
+    "titre": "{PAUSE} ANTES DA MELHOR PARTE",
+    "avant": [
+     "Logo antes da frase que importa, pare um segundo.",
+     "O silêncio traz a atenção delas de volta melhor do que levantar a voz."
+    ],
+    "apres": [
+     "{A pausa diz: essa parte importa.}"
+    ]
+   },
+   "es-419": {
+    "titre": "{HAZ UNA PAUSA} ANTES DE LO MEJOR",
+    "avant": [
+     "Justo antes de la frase que importa, detente un segundo.",
+     "El silencio regresa su atención a ti mejor que subir la voz."
+    ],
+    "apres": [
+     "{La pausa les dice: esta parte cuenta.}"
+    ]
+   },
+   "pl": {
+    "titre": "{ZRÓB PAUZĘ} PRZED NAJLEPSZYM",
+    "avant": [
+     "Tuż przed zdaniem, które się liczy, zatrzymaj się na sekundę.",
+     "Cisza ściąga ich uwagę z powrotem lepiej niż podniesiony głos."
+    ],
+    "apres": [
+     "{Pauza mówi im: ta część jest ważna.}"
+    ]
+   },
+   "cs": {
+    "titre": "{UDĚLEJ PAUZU} PŘED TÍM NEJLEPŠÍM",
+    "avant": [
+     "Těsně před větou, na které záleží, se na vteřinu zastav.",
+     "Ticho vrátí jejich pozornost k tobě líp než zvýšený hlas."
+    ],
+    "apres": [
+     "{Pauza jim řekne: tohle je důležité.}"
+    ]
+   }
+  },
+  {
+   "type": "etape",
+   "en": {
+    "titre": "SAVE THIS {FOR LATER}",
+    "avant": [
+     "Start with the end.",
+     "Cut what they don't need.",
+     "Bring something new.",
+     "Pause before the good part."
+    ],
+    "apres": [
+     "{People don't listen to the loudest person in the room. They listen to the clearest.}"
+    ]
+   },
+   "image": "images/compte/regard.jpg",
+   "de": {
+    "titre": "SPEICHER DAS {FÜR SPÄTER}",
+    "avant": [
+     "Fang mit dem Ende an.",
+     "Streich, was sie nicht brauchen.",
+     "Bring etwas Neues mit.",
+     "Mach eine Pause vor dem guten Teil."
+    ],
+    "apres": [
+     "{Menschen hören nicht dem Lautesten im Raum zu. Sondern dem Klarsten.}"
+    ]
+   },
+   "it": {
+    "titre": "SALVALO {PER DOPO}",
+    "avant": [
+     "Parti dalla fine.",
+     "Taglia quello che non serve.",
+     "Porta qualcosa di nuovo.",
+     "Fai una pausa prima della parte migliore."
+    ],
+    "apres": [
+     "{Le persone non ascoltano il più rumoroso della stanza. Ascoltano il più chiaro.}"
+    ]
+   },
+   "fr": {
+    "titre": "GARDE ÇA {POUR PLUS TARD}",
+    "avant": [
+     "Commence par la fin.",
+     "Coupe ce qui ne sert à rien.",
+     "Apporte du nouveau.",
+     "Marque une pause avant le meilleur."
+    ],
+    "apres": [
+     "{On n'écoute pas le plus bruyant de la pièce. On écoute le plus clair.}"
+    ]
+   },
+   "pt-BR": {
+    "titre": "SALVA ISSO {PRA DEPOIS}",
+    "avant": [
+     "Comece pelo final.",
+     "Corte o que não precisa.",
+     "Traga algo novo.",
+     "Pause antes da melhor parte."
+    ],
+    "apres": [
+     "{As pessoas não ouvem o mais barulhento da sala. Ouvem o mais claro.}"
+    ]
+   },
+   "es-419": {
+    "titre": "GUARDA ESTO {PARA DESPUÉS}",
+    "avant": [
+     "Empieza por el final.",
+     "Quita lo que no necesitan.",
+     "Trae algo nuevo.",
+     "Haz una pausa antes de lo mejor."
+    ],
+    "apres": [
+     "{La gente no escucha al más ruidoso del lugar. Escucha al más claro.}"
+    ]
+   },
+   "pl": {
+    "titre": "ZAPISZ TO {NA PÓŹNIEJ}",
+    "avant": [
+     "Zacznij od końca.",
+     "Wytnij to, czego nie potrzebują.",
+     "Przynieś coś nowego.",
+     "Zrób pauzę przed najlepszym."
+    ],
+    "apres": [
+     "{Ludzie nie słuchają najgłośniejszej osoby w pokoju. Słuchają najjaśniejszej.}"
+    ]
+   },
+   "cs": {
+    "titre": "ULOŽ SI TO {NA POTOM}",
+    "avant": [
+     "Začni koncem.",
+     "Vyškrtni, co nepotřebují.",
+     "Přines něco nového.",
+     "Udělej pauzu před tím nejlepším."
+    ],
+    "apres": [
+     "{Lidé neposlouchají toho nejhlasitějšího v místnosti. Poslouchají toho nejjasnějšího.}"
+    ]
+   }
+  }
+ ]
+}

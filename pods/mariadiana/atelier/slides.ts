@@ -55,6 +55,8 @@ export type Post = {
   oeuvres?: Record<string, Source>;
   /** Les photos de la banque de l'OS utilisées : chemin local → id dans la médiathèque. */
   banque?: Record<string, string>;
+  /** Couverture prise sur Pinterest : chemin → url de l'épingle. */
+  pinterest?: Record<string, string>;
   slides: Slide[];
   type_bleo?: "full_test" | "declinaison";
   parent_contenu_id?: string;

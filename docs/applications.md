@@ -1,7 +1,7 @@
 # Applications et labels : le mode d'emploi
 
 L'OS fabrique des slideshows qui font la promotion d'une application. Il en
-connaît cinq. Ce document dit comment une application est décrite dans l'OS,
+connaît six. Ce document dit comment une application est décrite dans l'OS,
 comment en ajouter une, et comment ajouter un label. Le détail du moteur
 (répartition par compte, replis, decks, tiers) reste dans
 `docs/multi-applications.md`.
@@ -9,7 +9,7 @@ comment en ajouter une, et comment ajouter un label. Le détail du moteur
 ## 1. Le modèle, en six phrases
 
 1. Une **application** est ce qu'on promeut (Sophia, micabo, Unswipe, Atala,
-   Artura).
+   Artura, Calyra).
 2. Un **label** est une famille de contenus et de comptes (`smart_girl`,
    `clean_study`, `male_run`). Il sert **une** application, parfois deux.
 3. Un **compte** porte un label. C'est le label qui dit ce que le compte peut
@@ -36,6 +36,7 @@ application (Atala + Artura), voir `docs/multi-applications.md`.
 | Unswipe | `unswipe` | `…0003` | ses réseaux sans les formats courts | 0 |
 | Atala | `atala` | `…0004` | course à pied (running) | 4, inactive |
 | Artura | `artura` | `…0005` | histoire de l'art (une œuvre par jour) | 0, inactive (23/11) |
+| Calyra | `calyra` | `…0006` | compteur de calories (une photo de l'assiette) | 0, inactive (29/11) |
 
 La liste de référence est **le catalogue** :
 `src/features/moteur/catalogueApplications.ts` (et sa copie pour les fonctions
@@ -80,7 +81,7 @@ application à moitié déclarée et disent ce qui manque
 (`catalogueApplications.test.ts`, `concurrents_test.ts`).
 
 1. **Le catalogue** : une ligne dans `catalogueApplications.ts`, à la fin, avec
-   un id fixe (`…0006` pour la suivante). Recopier le corps du fichier dans
+   un id fixe (`…0007` pour la suivante). Recopier le corps du fichier dans
    `_shared/catalogue_applications.ts`.
 2. **Le logo et la couleur** : `src/assets/applications/<slug>.png` (128 × 128,
    plein cadre, l'arrondi vient du CSS), une ligne dans `LOGOS`
@@ -88,7 +89,7 @@ application à moitié déclarée et disent ce qui manque
    (thème clair, thème sombre) plus `--color-app-<slug>`.
 3. **Les concurrents et Notion** : son motif dans `_shared/concurrents.ts`,
    inscrit dans `MOTIFS_PAR_APPLICATION` ; sa ligne dans `APP_VERS_NOTION`.
-4. **La base**, par une migration sur le modèle de `0761_application_atala.sql` :
+4. **La base**, par une migration sur le modèle de `0879_application_calyra.sql` :
    la ligne `applications` (même id que le catalogue, **inactive**), ses deux
    prompts, son lien à 1 000 abonnés. Appliquer la migration avant de merger.
 5. **À l'écran** : relire ses prompts, écrire sa fiche, créer ses labels
@@ -121,6 +122,7 @@ application.
    |---|---|---|---|
    | `run`, `running`, `runner`, `marathon`, `trail`, `jogging` (mot entier) | running, en @ variés (voir plus bas) | `emma.mrtn04`, `itsleaa217`, `lou2003.sunday` | running |
    | `art`, `arts`, `artsy`, `museum`, `gallery`, `painting`, `peinture`, `renaissance`… (mot entier, après tous les thèmes ci-dessous) | art, en @ variés | `chloe.drnd07`, `ines.museum2002`, `sunday.frames461` | art |
+   | `fit`, `fitness`, `nutrition`, `muscu`, `calorie(s)`, `protein`, `macros`, `mealprep` (mot entier, en dernier comme l'art) | salle et bien manger, en @ variés | `theo.meals2001`, `sunday.bowls461`, `lou_kitchen88` | fitness and healthy eating |
    | `study`, `etud` | études | `lea.revisions318` | study |
    | `rh`, `career`, `carriere` | carrière | `emma.career204` | career advice |
    | `psych`, `mental` | psycho | `noah.mind611` | psychology |
@@ -170,6 +172,16 @@ application.
    course (`FINS_SANS_NOM_PAR_THEME`). Une bio sur deux parle d'art (« one
    painting a day », « museums on sundays »), une sur trois de la vie de tous
    les jours, le reste de curiosité ; mots du @ et bios dans les 32 langues.
+
+   **La nutrition (Calyra, 29/11)** passe en dernier, comme l'art :
+   `blond_male_fit` prend l'identité nutrition, mais garde le genre et les
+   photos d'un label « male ». Mots ENTIERS seulement (`outfits` n'en est pas),
+   et ni `gym` ni `food` : `male_gym` et `debloat_food_girl`, labels Atala
+   d'avant, gardent leur identité. Un label Calyra se termine par `_fit`. Ses
+   comptes ont des @ variés ; une bio sur deux parle de salle ou de bien
+   manger (« meal prep sundays », « protein with every meal »), l'autre de la
+   vie de tous les jours. Jamais de régime, de kilos ni de calories dans une
+   bio : le sujet est sensible.
 
    **Les @ variés (running).** Trente comptes « prenom.mot-de-course123 » se
    reconnaissent au premier coup d'œil. Les comptes d'un label de running
@@ -382,7 +394,73 @@ Reste à faire, à l'écran :
    suivi Notion.
 5. L'activer, avant le lundi où ses premières recrues sortent du warm-up.
 
-## 9. Pièges connus
+## 9. Calyra : où on en est (29/11)
+
+Calyra compte les calories à partir d'une photo de l'assiette (éditeur NUTRIA
+SAS, iPhone et Android, 27 langues, abonnement avec 3 jours d'essai). Pitch
+relevé le 29/11 sur ses deux fiches de store et sur calyra-app.com.
+
+Fait :
+- l'application en base (`…0006`), **inactive**, toutes langues (0879) ;
+- ses deux prompts, écrits avec le vrai pitch : pas de ligne `[BROUILLON …]`,
+  mais à relire avant l'activation ;
+- le catalogue, le logo (son icône, les quatre feuilles sur fond vert sombre),
+  la couleur (bleu-vert : son vert est déjà celui d'Atala ; teinte posée à
+  l'œil, **pas encore validée comme palette**, voir le commentaire de
+  `src/index.css`), le nom Notion ;
+- ses concurrents : Cal AI, MyFitnessPal / MFP, Yazio, Lose It, Lifesum,
+  Foodvisor, Cronometer, FatSecret, MacroFactor, Noom, Weight Watchers,
+  SnapCalorie, BitePal, Carb Manager, Fitia (plus ceux de Sophia). Pas Yuka,
+  ni les montres, ni Apple Santé : des outils cités dans le conseil. Liste
+  écrite avant tout stock ;
+- le lien à 1 000 abonnés : `taap.it/calyra`.
+
+**Un sujet sensible.** Compter ses calories peut faire du mal à quelqu'un qui
+a un trouble alimentaire. Les deux prompts portent des garde-fous que les
+autres applications n'ont pas :
+- la pertinence note 0-20, quelles que soient les vues, la restriction
+  extrême, le jeûne en défi, la perte de poids rapide, la honte du corps, les
+  troubles alimentaires, les régimes d'enfants et d'adolescents et tout ce qui
+  demande un avis médical ;
+- le placement n'écrit jamais un nombre de kilos, un nombre de calories à
+  suivre, un avant / après, un mot de culpabilité (« brûler ce que tu as
+  mangé ») ni un conseil médical, et ne dit jamais que les chiffres sont
+  exacts (ce sont des estimations).
+À garder en tête en choisissant ses sources et en écrivant ses podz.
+
+Reste à faire, à l'écran :
+1. Relire `pertinence_calyra` et `placement_calyra`.
+2. Créer le lien `taap.it/calyra` (ou corriger le lien dans Réglages).
+3. Importer les sources de ses labels (29/11 : `classic_female_fit`,
+   `faceless_female_fit`, `blonde_female_fit`, `go_muscu_1`, `blond_male_fit`,
+   `dark_male_fit`, 17 comptes au prochain batch de la Bible). Ses comptes
+   prennent l'identité « nutrition » (§ 5), niche du warm-up « fitness and
+   healthy eating » : un nouveau label Calyra se termine par `_fit`.
+4. Écrire sa fiche (Fiches), ajouter l'option « Calyra » au select « App » du
+   suivi Notion.
+5. L'activer, avant le lundi où ses premières recrues sortent du warm-up.
+
+### La bascule des comptes Atala (29/11)
+
+Décision du 29/11 : Atala reste en pause (gelée, inactive), et TOUS ses
+créateurs passent sur Calyra, qui est activée le soir même pour qu'ils
+publient dès le lendemain.
+
+- **215 comptes**, chacun vers un label Calyra du même genre, les langues
+  étalées sur les trois labels du genre. Le plan et sa trace sont dans la
+  table `bascule_atala_calyra` (0880) ; chaque déplacement est passé par
+  `compte_deplacer` (journal `comptes_deplacements`, annulable).
+- Les identités déjà créées (@, bio, photo) n'ont pas bougé ; les comptes qui
+  n'en avaient pas encore naissent avec l'identité « nutrition ».
+- La part d'Atala dans le recrutement (20) est passée à Calyra.
+- Les labels Atala gardent leur stock et leurs sources : ils ne servent pas
+  Calyra. Quand Atala redémarre, elle n'a plus de comptes : il faudra en
+  recruter, ou en ramener (le retour arrière est en tête de 0880).
+- Le plan du lendemain était déjà tiré (14 h) quand les comptes ont basculé :
+  la première nuit, ils sont servis comme « comptes absents du plan »
+  (remplaçants BLEO, puis tierlist).
+
+## 10. Pièges connus
 
 - **Ne pas décocher Sophia d'un label existant** pour le donner à une autre
   application : tous ses comptes changeraient d'application. Créer un label.

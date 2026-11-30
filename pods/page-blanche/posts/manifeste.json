@@ -8409,6 +8409,33 @@
     "url_tiktok": "https://www.tiktok.com/music/x-7636068211729599264"
    },
    "statut": "nouveau"
+  },
+  {
+   "post_id": "var-ruin20s-10",
+   "url": "",
+   "publie_le": null,
+   "vues": null,
+   "slides": 6,
+   "legende": "#20ans #ennui #humour",
+   "musique": {
+    "titre": "original sound",
+    "auteur": "Jacob . P",
+    "original": true,
+    "id": "7578950962941840150",
+    "url_tiktok": "https://www.tiktok.com/music/x-7578950962941840150"
+   },
+   "statut": "original",
+   "composition": {
+    "1": "7683541501007252758_1",
+    "2": "7691007701127564576_5",
+    "3": "7689918962905124129_5",
+    "4": "7686189452963712288_4",
+    "5": "7691007701127564576_3",
+    "6": "7689918962905124129_6"
+   },
+   "notes": "declinaison G2 de var-ruin20s-5, cta B",
+   "type_bleo": "declinaison",
+   "parent_contenu_id": "c1e91dc8-c1a9-4b95-9405-91a35b42acba"
   }
  ]
 }

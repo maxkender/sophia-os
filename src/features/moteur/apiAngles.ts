@@ -109,3 +109,16 @@ export async function listerLabels100Podz(): Promise<Array<{ label_id: string; v
   if (error) throw error;
   return (data ?? []).map((l) => ({ label_id: String((l as { label_id: string }).label_id), voie: Number((l as { voie: number }).voie) }));
 }
+
+/**
+ * Les podz rattachés à un label (`pods`), pour dire sur la page Labels qu'un label « normal » (avec des sources) a
+ * aussi du stock écrit par un podz (alpha_male et son podz « Originaux alpha_male »).
+ */
+export async function listerPodzDesLabels(): Promise<Array<{ label_id: string; nom: string; actif: boolean }>> {
+  const { data, error } = await supabase.from("pods").select("label_id, nom, actif").not("label_id", "is", null);
+  if (error) throw error;
+  return (data ?? []).map((p) => {
+    const l = p as { label_id: string; nom: string | null; actif: boolean | null };
+    return { label_id: l.label_id, nom: l.nom ?? "", actif: l.actif !== false };
+  });
+}

@@ -1,0 +1,61 @@
+{
+  "source_id": "ah-015",
+  "type_bleo": "full_test",
+  "titre": "Ils moissonnent, ils mangent, l'un d'eux dort. Le Met y voit le premier paysage moderne. 🌾 #art #histoire #peinture #bruegel",
+  "musique_titre": "Aquarelle",
+  "musique_url": "https://www.tiktok.com/music/aquarelle-7476158515262818305",
+  "inspirations": [
+    "1caf3295-4d52-449c-9d0f-174e5c75a123"
+  ],
+  "notes": "Full test, format « un tableau, une histoire » (modèle : 1caf3295). Tableau : The Harvesters, Pieter Bruegel l'Ancien, 1565, The Met 19.164, objet 435809, domaine public. Faits (Wikipédia en « The Harvesters (painting) ») : peint en 1565 pour Nicolaes Jonghelinck, banquier d'Anvers, dans un cycle de six tableaux sur les moments de l'année, dont cinq existent encore ; des paysans mangent (pain, fromage, poires) pendant que d'autres coupent le blé ; navires au loin ; le Met l'appelle « le premier paysage moderne » ; au Met depuis 1919. L'homme endormi au pied de l'arbre : description du tableau (1565, soit plus de 460 ans). Accroches écartées : « CE TABLEAU A 460 ANS ET POURTANT ... », « LA PLUS VIEILLE SIESTE DU MONDE ».",
+  "slides": [
+    {
+      "position": 1,
+      "media_id": "3a59a88d",
+      "texte_overlay": "CET HOMME FAIT LA SIESTE\nDEPUIS 460 ANS",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7611667019158539552/1.jpg"
+    },
+    {
+      "position": 2,
+      "media_id": "fa71c3ef",
+      "texte_overlay": "Autour de lui, on mange :\ndu pain, du fromage, des poires.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7611667019158539552/2.jpg"
+    },
+    {
+      "position": 3,
+      "media_id": "28b23e50",
+      "texte_overlay": "Les autres continuent\nde couper le blé.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7611667019158539552/3.jpg"
+    },
+    {
+      "position": 4,
+      "media_id": "14dda3f7",
+      "texte_overlay": "Un homme remonte du champ,\nune cruche à la main.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7611667019158539552/4.jpg"
+    },
+    {
+      "position": 5,
+      "media_id": "814392d3",
+      "texte_overlay": "Plus loin, un village,\nune église.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7611667019158539552/5.jpg"
+    },
+    {
+      "position": 6,
+      "media_id": "0faee362",
+      "texte_overlay": "Et au loin, la mer et ses navires.\nLe Met y voit\n« le premier paysage moderne ».",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7611667019158539552/6.jpg"
+    },
+    {
+      "position": 7,
+      "media_id": "71fdc9d9",
+      "texte_overlay": "Bruegel le peint en 1565\npour un banquier d'Anvers,\ndans une série sur les saisons.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7611667019158539552/7.jpg"
+    },
+    {
+      "position": 8,
+      "media_id": "e346e0bd",
+      "texte_overlay": "Les Moissonneurs\nPieter Bruegel l'Ancien\n1565",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7611667019158539552/12.jpg"
+    }
+  ]
+}

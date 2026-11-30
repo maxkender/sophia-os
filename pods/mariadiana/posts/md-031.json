@@ -1,0 +1,428 @@
+{
+  "id": "md-031",
+  "source": {
+    "url": "https://www.tiktok.com/@mariadianatudor/photo/7702212317781560598",
+    "vues": 36900,
+    "publie_le": "2026-10-29",
+    "accroche": "Paintings That Devour My Soul"
+  },
+  "type_bleo": "full_test",
+  "titre": {
+    "en": "Paintings That Feel Like A Love Letter",
+    "el": "Πίνακες σαν ερωτικό γράμμα",
+    "es-419": "Pinturas que se sienten como una carta de amor",
+    "it": "Quadri che sembrano una lettera d'amore",
+    "fr": "Des tableaux comme une lettre d'amour",
+    "hu": "Festmények, mint egy szerelmes levél",
+    "sr": "Slike koje su kao ljubavno pismo",
+    "hr": "Slike koje su kao ljubavno pismo",
+    "lv": "Gleznas kā mīlestības vēstule",
+    "ro": "Tablouri ca o scrisoare de dragoste",
+    "pt-BR": "Pinturas que parecem uma carta de amor",
+    "cs": "Obrazy jako milostný dopis",
+    "de": "Gemälde wie ein Liebesbrief",
+    "tr": "Aşk mektubu gibi tablolar"
+  },
+  "legendes": {
+    "en": "#arthistory #painting #burnejones #cezanne #museum",
+    "el": "#ιστορίατηςτέχνης #ζωγραφική #burnejones #cezanne #μουσείο",
+    "es-419": "#historiadelarte #pintura #burnejones #cezanne #museo",
+    "it": "#storiadellarte #pittura #burnejones #cezanne #museo",
+    "fr": "#histoiredelart #peinture #burnejones #cezanne #musée",
+    "hu": "#művészettörténet #festmény #burnejones #cezanne #múzeum",
+    "sr": "#istorijaumetnosti #slikarstvo #burnejones #cezanne #muzej",
+    "hr": "#povijestumjetnosti #slikarstvo #burnejones #cezanne #muzej",
+    "lv": "#mākslasvēsture #glezniecība #burnejones #cezanne #muzejs",
+    "ro": "#istoriaartei #pictură #burnejones #cezanne #muzeu",
+    "pt-BR": "#históriadaarte #pintura #burnejones #cezanne #museu",
+    "cs": "#dějinyumění #malba #burnejones #cezanne #muzeum",
+    "de": "#kunstgeschichte #malerei #burnejones #cezanne #museum",
+    "tr": "#sanattarihi #resim #burnejones #cezanne #müze"
+  },
+  "musique": {
+    "titre": "la petite fille de la mer",
+    "url": "https://www.tiktok.com/music/la-petite-fille-de-la-mer-7315897876817824558"
+  },
+  "oeuvres": {
+    "images/oeuvres/burnejones-chant.jpg": {
+      "musee": "The Met",
+      "id": "435826",
+      "titre": "The Love Song",
+      "artiste": "Sir Edward Burne-Jones",
+      "date": "1868–77",
+      "url": "https://www.metmuseum.org/art/collection/search/435826"
+    },
+    "images/oeuvres/cezanne-robe-rouge.jpg": {
+      "musee": "The Met",
+      "id": "435876",
+      "titre": "Madame Cézanne (Hortense Fiquet, 1850–1922) in a Red Dress",
+      "artiste": "Paul Cézanne",
+      "date": "1888–90",
+      "url": "https://www.metmuseum.org/art/collection/search/435876"
+    },
+    "images/oeuvres/hals-auberge.jpg": {
+      "musee": "The Met",
+      "id": "436616",
+      "titre": "Young Man and Woman in an Inn",
+      "artiste": "Frans Hals",
+      "date": "1623",
+      "url": "https://www.metmuseum.org/art/collection/search/436616"
+    },
+    "images/oeuvres/vigee-chatre.jpg": {
+      "musee": "The Met",
+      "id": "437900",
+      "titre": "Comtesse de la Châtre (Marie Charlotte Louise Perrette Aglaé Bontemps, 1762–1848)",
+      "artiste": "Elisabeth Louise Vigée Le Brun",
+      "date": "1789",
+      "url": "https://www.metmuseum.org/art/collection/search/437900"
+    }
+  },
+  "pinterest": {
+    "images/pinterest/pin2-06.jpg": "https://www.pinterest.com/pin/15481192464051041/"
+  },
+  "notes": "Full test (pods/ROUTINE.md §5.4) : accroche neuve de la famille « Paintings That… » de @mariadianatudor (« Paintings That Devour My Soul », 36,9 k vues, 29/10), même gabarit, même musique. Œuvres du domaine public au Met (Open Access, CC0), aucune déjà postée ce mois-ci. Faits vérifiés : Burne-Jones, Le Chant d'amour (1868-77) : titre d'une vieille chanson bretonne « Hélas, je sais un chant d'amour, triste ou gai, tour à tour » (notice du Met). Cézanne, Madame Cézanne en robe rouge (1888-90) : Hortense Fiquet, une trentaine de portraits ; couple depuis 1869, fils Paul né en 1872, mariage en 1886. Hals, Jeune homme et jeune femme dans une auberge (1623), dit « Yonker Ramp et sa fiancée ». Vigée Le Brun, Comtesse de la Châtre (1789) : Vigée quitte Paris en octobre 1789 ; divorce de la comtesse, remariage avec le marquis de Jaucourt (notice du Met). Slide Artura : version `cta A`, son logo sous le paragraphe, jamais une capture. Couverture : une vraie photo de musée prise sur Pinterest (épingle dans `pinterest`), jamais d'image IA.",
+  "slides": [
+    {
+      "type": "couverture",
+      "image": "images/pinterest/pin2-06.jpg",
+      "en": {
+        "titre": "Paintings That Feel Like A Love Letter"
+      },
+      "el": {
+        "titre": "Πίνακες σαν ερωτικό γράμμα"
+      },
+      "es-419": {
+        "titre": "Pinturas que se sienten como una carta de amor"
+      },
+      "it": {
+        "titre": "Quadri che sembrano una lettera d'amore"
+      },
+      "fr": {
+        "titre": "Des tableaux comme une lettre d'amour"
+      },
+      "hu": {
+        "titre": "Festmények, mint egy szerelmes levél"
+      },
+      "sr": {
+        "titre": "Slike koje su kao ljubavno pismo"
+      },
+      "hr": {
+        "titre": "Slike koje su kao ljubavno pismo"
+      },
+      "lv": {
+        "titre": "Gleznas kā mīlestības vēstule"
+      },
+      "ro": {
+        "titre": "Tablouri ca o scrisoare de dragoste"
+      },
+      "pt-BR": {
+        "titre": "Pinturas que parecem uma carta de amor"
+      },
+      "cs": {
+        "titre": "Obrazy jako milostný dopis"
+      },
+      "de": {
+        "titre": "Gemälde wie ein Liebesbrief"
+      },
+      "tr": {
+        "titre": "Aşk mektubu gibi tablolar"
+      }
+    },
+    {
+      "type": "oeuvre",
+      "image": "images/oeuvres/burnejones-chant.jpg",
+      "en": {
+        "titre": "The Love Song",
+        "texte": "took Burne-Jones almost ten years. Its title comes from an old Breton song: alas, I know a love song, sad or happy, each in turn. A knight listens, lost, while a woman plays the organ.",
+        "artiste": "Edward Burne-Jones"
+      },
+      "el": {
+        "titre": "Το ερωτικό τραγούδι",
+        "texte": "χρειάστηκε στον Μπερν-Τζόουνς σχεδόν δέκα χρόνια. Ο τίτλος του βγαίνει από ένα παλιό βρετονικό τραγούδι: «αλίμονο, ξέρω ένα τραγούδι αγάπης, θλιμμένο ή χαρούμενο, με τη σειρά». Ένας ιππότης ακούει χαμένος, ενώ μια γυναίκα παίζει όργανο.",
+        "artiste": "Μπερν-Τζόουνς"
+      },
+      "es-419": {
+        "titre": "La canción de amor",
+        "texte": "le llevó a Burne-Jones casi diez años. Su título viene de una vieja canción bretona: «ay, sé una canción de amor, triste o alegre, una y otra vez». Un caballero escucha, perdido, mientras una mujer toca el órgano.",
+        "artiste": "Edward Burne-Jones"
+      },
+      "it": {
+        "titre": "Il canto d'amore",
+        "texte": "costò a Burne-Jones quasi dieci anni. Il titolo viene da una vecchia canzone bretone: «ahimè, conosco un canto d'amore, triste o felice, l'uno e l'altro a turno». Un cavaliere ascolta, perso, mentre una donna suona l'organo.",
+        "artiste": "Edward Burne-Jones"
+      },
+      "fr": {
+        "titre": "Le Chant d'amour",
+        "texte": "a demandé près de dix ans à Burne-Jones. Son titre vient d'une vieille chanson bretonne : « hélas, je sais un chant d'amour, triste ou gai, tour à tour ». Un chevalier écoute, perdu, pendant qu'une femme joue de l'orgue.",
+        "artiste": "Edward Burne-Jones"
+      },
+      "hu": {
+        "titre": "A szerelmes dal",
+        "texte": "közel tíz évig készült Burne-Jones műhelyében. A címe egy régi breton dalból való: „jaj, tudok egy szerelmes dalt, hol szomorút, hol vidámat”. Egy lovag elveszetten hallgat, míg egy nő orgonán játszik.",
+        "artiste": "Edward Burne-Jones"
+      },
+      "sr": {
+        "titre": "Ljubavna pesma",
+        "texte": "je Bern-Džonsu oduzela skoro deset godina. Naslov potiče iz stare bretonske pesme: „avaj, znam jednu ljubavnu pesmu, tužnu ili veselu, na smenu”. Vitez sluša, izgubljen, dok žena svira orgulje.",
+        "artiste": "Edward Burne-Jones"
+      },
+      "hr": {
+        "titre": "Ljubavna pjesma",
+        "texte": "je Burne-Jonesu oduzela gotovo deset godina. Naslov dolazi iz stare bretonske pjesme: „jao, znam jednu ljubavnu pjesmu, tužnu ili veselu, naizmjence”. Vitez sluša, izgubljen, dok žena svira orgulje.",
+        "artiste": "Edward Burne-Jones"
+      },
+      "lv": {
+        "titre": "Mīlas dziesma",
+        "texte": "Bērnam-Džonsam prasīja gandrīz desmit gadus. Nosaukums nāk no senas bretoņu dziesmas: „ak vai, es zinu mīlas dziesmu, te skumju, te priecīgu”. Bruņinieks klausās, apmaldījies, kamēr sieviete spēlē ērģeles.",
+        "artiste": "Bērns-Džonss"
+      },
+      "ro": {
+        "titre": "Cântecul de dragoste",
+        "texte": "i-a luat lui Burne-Jones aproape zece ani. Titlul vine dintr-un vechi cântec breton: „vai, știu un cântec de dragoste, trist sau vesel, pe rând”. Un cavaler ascultă, pierdut, în timp ce o femeie cântă la orgă.",
+        "artiste": "Edward Burne-Jones"
+      },
+      "pt-BR": {
+        "titre": "A canção de amor",
+        "texte": "levou quase dez anos para Burne-Jones terminar. O título vem de uma velha canção bretã: “ai, conheço uma canção de amor, triste ou alegre, cada uma a seu tempo”. Um cavaleiro escuta, perdido, enquanto uma mulher toca o órgão.",
+        "artiste": "Edward Burne-Jones"
+      },
+      "cs": {
+        "titre": "Milostná píseň",
+        "texte": "stála Burne-Jonese skoro deset let práce. Název pochází ze staré bretaňské písně: „ach, znám jednu milostnou píseň, smutnou či veselou, střídavě“. Rytíř ztraceně naslouchá, zatímco žena hraje na varhany.",
+        "artiste": "Edward Burne-Jones"
+      },
+      "de": {
+        "titre": "Das Liebeslied",
+        "texte": "kostete Burne-Jones fast zehn Jahre. Der Titel stammt aus einem alten bretonischen Lied: „Ach, ich kenne ein Liebeslied, mal traurig, mal froh“. Ein Ritter lauscht, ganz verloren, während eine Frau die Orgel spielt.",
+        "artiste": "Edward Burne-Jones"
+      },
+      "tr": {
+        "titre": "Aşk Şarkısı",
+        "texte": "Burne-Jones'un neredeyse on yılını aldı. Adı eski bir Breton şarkısından gelir: “ah, bir aşk şarkısı bilirim, bazen hüzünlü, bazen neşeli”. Bir şövalye kendinden geçmiş dinlerken bir kadın org çalıyor.",
+        "artiste": "Edward Burne-Jones"
+      }
+    },
+    {
+      "type": "oeuvre",
+      "image": "images/oeuvres/cezanne-robe-rouge.jpg",
+      "en": {
+        "titre": "Madame Cézanne in a Red Dress",
+        "texte": "is Hortense Fiquet, who posed for Cézanne more than twenty-five times. They had a son together and lived as a couple for seventeen years before he finally married her, in 1886.",
+        "artiste": "Paul Cézanne"
+      },
+      "el": {
+        "titre": "Η κυρία Σεζάν με κόκκινο φόρεμα",
+        "texte": "είναι η Ορτάνς Φικέ, που πόζαρε για τον Σεζάν πάνω από είκοσι πέντε φορές. Είχαν έναν γιο και έζησαν μαζί δεκαεπτά χρόνια, πριν εκείνος την παντρευτεί τελικά, το 1886.",
+        "artiste": "Πωλ Σεζάν"
+      },
+      "es-419": {
+        "titre": "Madame Cézanne con vestido rojo",
+        "texte": "es Hortense Fiquet, que posó para Cézanne más de veinticinco veces. Tuvieron un hijo y vivieron juntos diecisiete años antes de que él por fin se casara con ella, en 1886.",
+        "artiste": "Paul Cézanne"
+      },
+      "it": {
+        "titre": "Madame Cézanne in abito rosso",
+        "texte": "è Hortense Fiquet, che posò per Cézanne più di venticinque volte. Ebbero un figlio e vissero insieme diciassette anni prima che lui la sposasse finalmente, nel 1886.",
+        "artiste": "Paul Cézanne"
+      },
+      "fr": {
+        "titre": "Madame Cézanne en robe rouge",
+        "texte": "c'est Hortense Fiquet, qui a posé pour Cézanne plus de vingt-cinq fois. Ils ont eu un fils et ont vécu ensemble dix-sept ans avant qu'il ne l'épouse enfin, en 1886.",
+        "artiste": "Paul Cézanne"
+      },
+      "hu": {
+        "titre": "Madame Cézanne piros ruhában",
+        "texte": "Hortense Fiquet, aki több mint huszonötször ült modellt Cézanne-nak. Volt egy közös fiuk, és tizenhét évig éltek együtt, mire a festő végül feleségül vette, 1886-ban.",
+        "artiste": "Paul Cézanne"
+      },
+      "sr": {
+        "titre": "Madam Sezan u crvenoj haljini",
+        "texte": "je Ortans Fike, koja je Sezanu pozirala više od dvadeset pet puta. Imali su sina i živeli zajedno sedamnaest godina pre nego što ju je konačno oženio, 1886.",
+        "artiste": "Pol Sezan"
+      },
+      "hr": {
+        "titre": "Madame Cézanne u crvenoj haljini",
+        "texte": "je Hortense Fiquet, koja je Cézanneu pozirala više od dvadeset pet puta. Imali su sina i živjeli zajedno sedamnaest godina prije nego što ju je konačno oženio, 1886.",
+        "artiste": "Paul Cézanne"
+      },
+      "lv": {
+        "titre": "Madame Sezāna sarkanā kleitā",
+        "texte": "ir Hortensa Fikē, kas Sezānam pozēja vairāk nekā divdesmit piecas reizes. Viņiem bija dēls, un septiņpadsmit gadus viņi dzīvoja kopā, līdz Sezāns beidzot viņu apprecēja 1886. gadā.",
+        "artiste": "Pols Sezāns"
+      },
+      "ro": {
+        "titre": "Doamna Cézanne în rochie roșie",
+        "texte": "este Hortense Fiquet, care a pozat pentru Cézanne de peste douăzeci și cinci de ori. Au avut un fiu și au trăit împreună șaptesprezece ani până când el s-a căsătorit în sfârșit cu ea, în 1886.",
+        "artiste": "Paul Cézanne"
+      },
+      "pt-BR": {
+        "titre": "Madame Cézanne de vestido vermelho",
+        "texte": "é Hortense Fiquet, que posou para Cézanne mais de vinte e cinco vezes. Tiveram um filho e viveram juntos dezessete anos antes que ele finalmente se casasse com ela, em 1886.",
+        "artiste": "Paul Cézanne"
+      },
+      "cs": {
+        "titre": "Madame Cézanne v červených šatech",
+        "texte": "je Hortense Fiquet, která Cézannovi stála modelem víc než pětadvacetkrát. Měli spolu syna a sedmnáct let žili spolu, než si ji v roce 1886 konečně vzal.",
+        "artiste": "Paul Cézanne"
+      },
+      "de": {
+        "titre": "Madame Cézanne im roten Kleid",
+        "texte": "ist Hortense Fiquet, die Cézanne mehr als fünfundzwanzig Mal Modell saß. Sie hatten einen Sohn und lebten siebzehn Jahre zusammen, bevor er sie 1886 endlich heiratete.",
+        "artiste": "Paul Cézanne"
+      },
+      "tr": {
+        "titre": "Kırmızı Elbiseli Madame Cézanne",
+        "texte": "Cézanne'a yirmi beşten fazla kez poz veren Hortense Fiquet'dir. Bir oğulları oldu ve Cézanne onunla sonunda 1886'da evlenmeden önce on yedi yıl birlikte yaşadılar.",
+        "artiste": "Paul Cézanne"
+      }
+    },
+    {
+      "type": "artura",
+      "image": "images/oeuvres/hals-auberge.jpg",
+      "en": {
+        "titre": "Young Man and Woman in an Inn",
+        "texte": "shows a young man raising his glass while his sweetheart laughs over his shoulder. Frans Hals painted them in 1623. I learned to see how quick and loose every brushstroke is on Artura, one artwork a day with its story.",
+        "artiste": "Frans Hals"
+      },
+      "el": {
+        "titre": "Νεαρός και νεαρή σε πανδοχείο",
+        "texte": "δείχνει έναν νέο που σηκώνει το ποτήρι του, ενώ η αγαπημένη του γελά πάνω από τον ώμο του. Ο Φρανς Χαλς τους ζωγράφισε το 1623. Έμαθα να βλέπω πόσο γρήγορη και ελεύθερη είναι κάθε πινελιά στην Artura, ένα έργο τέχνης τη μέρα με την ιστορία του.",
+        "artiste": "Φρανς Χαλς"
+      },
+      "es-419": {
+        "titre": "Joven y muchacha en una posada",
+        "texte": "muestra a un joven que levanta su copa mientras su novia ríe sobre su hombro. Frans Hals los pintó en 1623. Aprendí a ver lo rápida y suelta que es cada pincelada en Artura, una obra de arte al día con su historia.",
+        "artiste": "Frans Hals"
+      },
+      "it": {
+        "titre": "Giovane coppia in una locanda",
+        "texte": "mostra un ragazzo che alza il bicchiere mentre la sua innamorata ride sopra la sua spalla. Frans Hals li dipinse nel 1623. Ho imparato a vedere quanto sia rapida e libera ogni pennellata su Artura, un'opera d'arte al giorno con la sua storia.",
+        "artiste": "Frans Hals"
+      },
+      "fr": {
+        "titre": "Jeune homme et jeune femme dans une auberge",
+        "texte": "montre un jeune homme qui lève son verre pendant que sa bien-aimée rit par-dessus son épaule. Frans Hals les a peints en 1623. J'ai appris à voir combien chaque coup de pinceau est rapide et libre sur Artura, une œuvre par jour avec son histoire.",
+        "artiste": "Frans Hals"
+      },
+      "hu": {
+        "titre": "Fiatal pár a fogadóban",
+        "texte": "egy fiút mutat, aki felemeli a poharát, miközben a kedvese a válla fölött nevet. Frans Hals 1623-ban festette meg őket. Az Artura appban tanultam meg látni, milyen gyors és laza minden ecsetvonás: minden nap egy műalkotás a történetével.",
+        "artiste": "Frans Hals"
+      },
+      "sr": {
+        "titre": "Mladić i devojka u krčmi",
+        "texte": "prikazuje mladića koji podiže čašu dok se njegova draga smeje preko njegovog ramena. Frans Hals ih je naslikao 1623. Naučila sam da vidim koliko je svaki potez četkice brz i slobodan u aplikaciji Artura, jedno umetničko delo dnevno sa svojom pričom.",
+        "artiste": "Frans Hals"
+      },
+      "hr": {
+        "titre": "Mladić i djevojka u krčmi",
+        "texte": "prikazuje mladića koji podiže čašu dok se njegova draga smije preko njegova ramena. Frans Hals naslikao ih je 1623. Naučila sam vidjeti koliko je svaki potez kistom brz i slobodan u aplikaciji Artura, jedno umjetničko djelo dnevno s njegovom pričom.",
+        "artiste": "Frans Hals"
+      },
+      "lv": {
+        "titre": "Jauneklis un meitene krogā",
+        "texte": "rāda jaunekli, kas paceļ glāzi, kamēr viņa mīļotā smejas pār viņa plecu. Franss Halss viņus uzgleznoja 1623. gadā. Lietotnē Artura iemācījos redzēt, cik ātrs un brīvs ir katrs otas vilciens: katru dienu viens mākslas darbs ar savu stāstu.",
+        "artiste": "Franss Halss"
+      },
+      "ro": {
+        "titre": "Tânăr și tânără într-un han",
+        "texte": "arată un tânăr care își ridică paharul în timp ce iubita lui râde peste umărul lui. Frans Hals i-a pictat în 1623. Am învățat să văd cât de rapidă și liberă e fiecare tușă în aplicația Artura, o operă de artă pe zi cu povestea ei.",
+        "artiste": "Frans Hals"
+      },
+      "pt-BR": {
+        "titre": "Jovem casal numa taverna",
+        "texte": "mostra um rapaz erguendo o copo enquanto a namorada ri por cima do ombro dele. Frans Hals os pintou em 1623. Aprendi a ver como cada pincelada é rápida e solta no Artura, uma obra de arte por dia com a sua história.",
+        "artiste": "Frans Hals"
+      },
+      "cs": {
+        "titre": "Mladík a dívka v hostinci",
+        "texte": "ukazuje mladíka, který zvedá sklenici, zatímco se jeho milá směje přes jeho rameno. Frans Hals je namaloval v roce 1623. V aplikaci Artura jsem se naučila vidět, jak rychlý a volný je každý tah štětcem: každý den jedno umělecké dílo s jeho příběhem.",
+        "artiste": "Frans Hals"
+      },
+      "de": {
+        "titre": "Junges Paar im Wirtshaus",
+        "texte": "zeigt einen jungen Mann, der sein Glas hebt, während seine Liebste über seine Schulter lacht. Frans Hals malte die beiden 1623. In der App Artura habe ich gelernt zu sehen, wie schnell und locker jeder Pinselstrich ist: jeden Tag ein Kunstwerk mit seiner Geschichte.",
+        "artiste": "Frans Hals"
+      },
+      "tr": {
+        "titre": "Handa Genç Bir Çift",
+        "texte": "kadehini kaldıran bir genci, sevgilisi omzunun üstünden gülerken gösteriyor. Frans Hals onları 1623'te resmetti. Her fırça darbesinin ne kadar hızlı ve serbest olduğunu Artura uygulamasında görmeyi öğrendim: her gün bir sanat eseri ve hikâyesi.",
+        "artiste": "Frans Hals"
+      }
+    },
+    {
+      "type": "oeuvre",
+      "image": "images/oeuvres/vigee-chatre.jpg",
+      "en": {
+        "titre": "Comtesse de la Châtre",
+        "texte": "was painted by Vigée Le Brun in 1789, months before the Revolution forced the painter to flee France. The countess later divorced and married the man she truly loved, the marquis de Jaucourt.",
+        "artiste": "Élisabeth Vigée Le Brun"
+      },
+      "el": {
+        "titre": "Η κόμισσα ντε λα Σατρ",
+        "texte": "ζωγραφίστηκε από τη Βιζέ Λεμπρέν το 1789, μήνες πριν η Επανάσταση την αναγκάσει να φύγει από τη Γαλλία. Η κόμισσα αργότερα χώρισε και παντρεύτηκε τον άντρα που αγαπούσε πραγματικά, τον μαρκήσιο ντε Ζοκούρ.",
+        "artiste": "Βιζέ Λεμπρέν"
+      },
+      "es-419": {
+        "titre": "La condesa de la Châtre",
+        "texte": "fue pintada por Vigée Le Brun en 1789, meses antes de que la Revolución obligara a la pintora a huir de Francia. Más tarde la condesa se divorció y se casó con el hombre que de verdad amaba, el marqués de Jaucourt.",
+        "artiste": "Élisabeth Vigée Le Brun"
+      },
+      "it": {
+        "titre": "La contessa de la Châtre",
+        "texte": "fu dipinta da Vigée Le Brun nel 1789, pochi mesi prima che la Rivoluzione costringesse la pittrice a fuggire dalla Francia. La contessa in seguito divorziò e sposò l'uomo che amava davvero, il marchese de Jaucourt.",
+        "artiste": "Élisabeth Vigée Le Brun"
+      },
+      "fr": {
+        "titre": "La Comtesse de la Châtre",
+        "texte": "a été peinte par Vigée Le Brun en 1789, quelques mois avant que la Révolution ne force la peintre à fuir la France. La comtesse a ensuite divorcé et épousé l'homme qu'elle aimait vraiment, le marquis de Jaucourt.",
+        "artiste": "Élisabeth Vigée Le Brun"
+      },
+      "hu": {
+        "titre": "De la Châtre grófné",
+        "texte": "portréját Vigée Le Brun festette 1789-ben, hónapokkal azelőtt, hogy a forradalom elől el kellett menekülnie Franciaországból. A grófné később elvált, és hozzáment ahhoz, akit igazán szeretett, Jaucourt márkihoz.",
+        "artiste": "Élisabeth Vigée Le Brun"
+      },
+      "sr": {
+        "titre": "Grofica de la Šatr",
+        "texte": "je portret koji je naslikala Vižé Lebren 1789, nekoliko meseci pre nego što je Revolucija primorala slikarku da pobegne iz Francuske. Grofica se kasnije razvela i udala za čoveka kog je zaista volela, markiza de Žokura.",
+        "artiste": "Vižé Lebren"
+      },
+      "hr": {
+        "titre": "Grofica de la Châtre",
+        "texte": "je portret koji je naslikala Vigée Le Brun 1789., nekoliko mjeseci prije nego što je Revolucija prisilila slikaricu da pobjegne iz Francuske. Grofica se poslije razvela i udala za čovjeka kojeg je doista voljela, markiza de Jaucourta.",
+        "artiste": "Vigée Le Brun"
+      },
+      "lv": {
+        "titre": "Grāfiene de la Šatra",
+        "texte": "ir portrets, ko 1789. gadā gleznoja Viželebrēna, dažus mēnešus pirms revolūcija piespieda gleznotāju bēgt no Francijas. Vēlāk grāfiene šķīrās un apprecējās ar vīrieti, kuru patiesi mīlēja, marķīzu de Žokūru.",
+        "artiste": "Viželebrēna"
+      },
+      "ro": {
+        "titre": "Contesa de la Châtre",
+        "texte": "a fost pictată de Vigée Le Brun în 1789, cu câteva luni înainte ca Revoluția s-o oblige pe pictoriță să fugă din Franța. Contesa a divorțat mai târziu și s-a căsătorit cu bărbatul pe care îl iubea cu adevărat, marchizul de Jaucourt.",
+        "artiste": "Vigée Le Brun"
+      },
+      "pt-BR": {
+        "titre": "A condessa de la Châtre",
+        "texte": "foi pintada por Vigée Le Brun em 1789, meses antes de a Revolução obrigar a pintora a fugir da França. Mais tarde, a condessa se divorciou e se casou com o homem que realmente amava, o marquês de Jaucourt.",
+        "artiste": "Vigée Le Brun"
+      },
+      "cs": {
+        "titre": "Hraběnka de la Châtre",
+        "texte": "je portrét, který namalovala Vigée Le Brun v roce 1789, pár měsíců předtím, než ji revoluce donutila uprchnout z Francie. Hraběnka se později rozvedla a vzala si muže, kterého opravdu milovala, markýze de Jaucourt.",
+        "artiste": "Vigée Le Brun"
+      },
+      "de": {
+        "titre": "Comtesse de la Châtre",
+        "texte": "wurde 1789 von Vigée Le Brun gemalt, Monate bevor die Revolution die Malerin zur Flucht aus Frankreich zwang. Die Gräfin ließ sich später scheiden und heiratete den Mann, den sie wirklich liebte, den Marquis de Jaucourt.",
+        "artiste": "Vigée Le Brun"
+      },
+      "tr": {
+        "titre": "Kontes de la Châtre",
+        "texte": "1789'da, Devrim ressamı Fransa'dan kaçmaya zorlamadan aylar önce Vigée Le Brun tarafından resmedildi. Kontes daha sonra boşandı ve gerçekten sevdiği adamla, Jaucourt markisiyle evlendi.",
+        "artiste": "Vigée Le Brun"
+      }
+    }
+  ]
+}

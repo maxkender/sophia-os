@@ -136,8 +136,11 @@ export function estLabelNeuf(createdAt: string | null | undefined, maintenant: n
 
 /**
  * « angles missing » (30/11) : le label sert l'application mais n'a pas d'angle ACTIF pour elle, alors que l'OS place
- * lui-même l'appli dans ses slideshows. Pas pour un label manuel, ni pour un label dont un podz livre des slides
- * finies (voie 2 de `labels_100_podz`) : l'OS n'y place rien, l'angle ne serait lu par personne.
+ * lui-même l'appli dans ses slideshows. Pas pour un label manuel.
+ *
+ * Un label dont un podz livre des slides finies (voie 2 de `labels_100_podz`) ne peut avoir que des angles « à
+ * blanc » (statut `test`, voir CarteAnglesLabel) : il lui en manque un tant qu'il n'en a AUCUN, quel que soit le
+ * statut (Max, 30/11 : « mets angles missing dans les podz aussi qui n'ont pas d'angle »).
  */
 export function anglesManquants(o: {
   labelId: string;
@@ -148,6 +151,6 @@ export function anglesManquants(o: {
   slidesFinies: boolean;
   angles: ReadonlyArray<{ label_id: string; application_id: string; statut: string }>;
 }): boolean {
-  if (!o.applicationId || !o.sert || o.manuel || o.slidesFinies) return false;
-  return !o.angles.some((a) => a.label_id === o.labelId && a.application_id === o.applicationId && a.statut === "actif");
+  if (!o.applicationId || !o.sert || o.manuel) return false;
+  return !o.angles.some((a) => a.label_id === o.labelId && a.application_id === o.applicationId && (o.slidesFinies || a.statut === "actif"));
 }

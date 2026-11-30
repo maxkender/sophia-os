@@ -171,7 +171,7 @@ function LigneLabel({
             {neuf && <Badge variant="destructive" size="sm" title={t("labelsPage.neufAide")}>{t("labelsPage.neuf")}</Badge>}
             {ligne100Podz && <Badge variant="info" size="sm" title={t("labelsPage.centPodzAide")}>{t("labelsPage.centPodz")}</Badge>}
             {sesPodz.length > 0 && <Badge variant="outline" size="sm" title={aidePodz}>{t("labelsPage.aussiPodz")}</Badge>}
-            {sansAngle && <Badge variant="error" size="sm" title={t("labelsPage.anglesManquantsAide")}>{t("labelsPage.anglesManquants")}</Badge>}
+            {sansAngle && <Badge variant="error" size="sm" title={t(podzFini ? "labelsPage.anglesManquantsPodzAide" : "labelsPage.anglesManquantsAide")}>{t("labelsPage.anglesManquants")}</Badge>}
             {angleABlanc && <Badge variant="neutral" size="sm" title={t("angles.aBlancAide")}>{t("labelsPage.angleABlanc")}</Badge>}
           </span>
         </td>

@@ -3862,6 +3862,7 @@ export const en = {
       anglesManquants: "angles missing",
       angleABlanc: "dry-run angle",
       anglesManquantsAide: "This label serves this application without an active placement angle. Expand the row to add one.",
+      anglesManquantsPodzAide: "This podz label has no angle. Expand the row to add one, as a dry run.",
       detail: {
         titre: "Performance and accounts",
         comptes: "active accounts",
@@ -3912,6 +3913,10 @@ export const en = {
       podzAucunContenu: "This podz has no validated slideshow yet.",
       podzMiniature: "Podz slide: {{titre}}",
       podzSansTitre: "untitled",
+      podzOuvrir: "Open the slideshow: {{titre}}",
+      podzSlide: "Slide {{n}} of {{total}}",
+      podzSlideshowDetail_one: "{{count}} slide · {{vues}}",
+      podzSlideshowDetail_other: "{{count}} slides · {{vues}}",
       podzPasMesure: "not measured yet",
       podzVues_one: "{{vues}} views over {{count}} post",
       podzVues_other: "{{vues}} views over {{count}} posts",

@@ -13,9 +13,10 @@ import { useTranslation } from "react-i18next";
 import { lireCartes, VUES } from "@/features/bible/moodboard";
 import { lireSources, type SourceBible } from "@/features/bible/sources";
 import { abrege } from "@/components/charts/echelle";
+import { Dialog, DialogDescription, DialogHeader, DialogPanel, DialogPopup, DialogTitle } from "@/components/ui/dialog";
 import { cn } from "@/lib/utils";
 
-import { lireApercuPodz } from "./apercuPodz";
+import { type ContenuPodz, lireApercuPodz } from "./apercuPodz";
 
 /** Miniatures de la DA : assez pour voir le style, pas plus. */
 const MAX_MINIATURES = 8;
@@ -41,6 +42,36 @@ function miniaturesDA(sources: SourceBible[], max = MAX_MINIATURES): { url: stri
   return out;
 }
 
+/**
+ * 0889 : le slideshow entier d'un podz, au clic sur sa miniature. Toutes ses slides dans l'ordre, côte à côte
+ * (défilement horizontal), avec son titre et ses vues chez nous.
+ */
+function SlideshowPodz({ contenu, onFermer }: { contenu: ContenuPodz | null; onFermer: () => void }) {
+  const { t, i18n } = useTranslation();
+  if (!contenu) return null;
+  const titre = contenu.titre ?? t("labelsPage.podzSansTitre");
+  const vues = contenu.vues === null ? t("labelsPage.podzPasMesure") : t("labelsPage.podzVues", { vues: abrege(contenu.vues, i18n.language), count: contenu.posts });
+  return (
+    <Dialog open onOpenChange={(ouvert) => !ouvert && onFermer()}>
+      <DialogPopup className="max-w-5xl" data-testid="slideshow-podz">
+        <DialogHeader>
+          <DialogTitle>{titre}</DialogTitle>
+          <DialogDescription>{t("labelsPage.podzSlideshowDetail", { count: contenu.slides.length, vues })}</DialogDescription>
+        </DialogHeader>
+        <DialogPanel>
+          <div className="flex gap-3 overflow-x-auto pb-2">
+            {contenu.slides.map((url, i) => (
+              <a key={i} href={url} target="_blank" rel="noreferrer" className="block aspect-[9/16] w-56 shrink-0 overflow-hidden rounded-lg bg-muted">
+                <img src={url} alt={t("labelsPage.podzSlide", { n: i + 1, total: contenu.slides.length })} loading="lazy" className="size-full object-cover" />
+              </a>
+            ))}
+          </div>
+        </DialogPanel>
+      </DialogPopup>
+    </Dialog>
+  );
+}
+
 export function ReferencesLabel({ labelId }: { labelId: string }) {
   const { t, i18n } = useTranslation();
   const donnees = useQuery({ queryKey: ["bible", "sources"], queryFn: lireSources, staleTime: 5 * 60_000 });
@@ -54,6 +85,7 @@ export function ReferencesLabel({ labelId }: { labelId: string }) {
   const apercu = sansSource ? podz.data : undefined;
   const duPodz = Boolean(apercu && apercu.podz.length > 0);
   const modeles = [...new Set((apercu?.podz ?? []).flatMap((p) => p.modeles))];
+  const [ouvert, setOuvert] = React.useState<ContenuPodz | null>(null);
 
   if (donnees.isError) return <p className="text-xs text-destructive">{(donnees.error as Error).message}</p>;
   if (donnees.isPending) return <p className="text-xs text-muted-foreground">{t("common.loading")}</p>;
@@ -80,11 +112,19 @@ export function ReferencesLabel({ labelId }: { labelId: string }) {
               const titre = c.titre ?? t("labelsPage.podzSansTitre");
               const vues = c.vues === null ? t("labelsPage.podzPasMesure") : t("labelsPage.podzVues", { vues: abrege(c.vues, i18n.language), count: c.posts });
               return (
-                <span key={c.id} title={`${titre} · ${vues}`} className="block aspect-[9/16] w-14 shrink-0 overflow-hidden rounded-md bg-muted">
+                <button
+                  key={c.id}
+                  type="button"
+                  title={`${titre} · ${vues}`}
+                  aria-label={t("labelsPage.podzOuvrir", { titre })}
+                  onClick={() => setOuvert(c)}
+                  className="block aspect-[9/16] w-14 shrink-0 cursor-pointer overflow-hidden rounded-md bg-muted outline-none transition hover:opacity-80 focus-visible:ring-2 focus-visible:ring-ring"
+                >
                   <img src={c.url} alt={t("labelsPage.podzMiniature", { titre })} loading="lazy" className="size-full object-cover" />
-                </span>
+                </button>
               );
             })}
+            <SlideshowPodz contenu={ouvert} onFermer={() => setOuvert(null)} />
           </div>
         ) : duPodz ? (
           <p className="text-xs text-muted-foreground">{t("labelsPage.podzAucunContenu")}</p>

@@ -3869,6 +3869,7 @@ export const fr = {
       anglesManquants: "angles missing",
       angleABlanc: "angle à blanc",
       anglesManquantsAide: "Ce label sert cette application sans angle de placement actif. Déplie la ligne pour en ajouter un.",
+      anglesManquantsPodzAide: "Ce label de podz n’a aucun angle. Déplie la ligne pour en ajouter un, à blanc.",
       detail: {
         titre: "Performance et comptes",
         comptes: "comptes actifs",
@@ -3919,6 +3920,10 @@ export const fr = {
       podzAucunContenu: "Ce podz n’a pas encore de slideshow validé.",
       podzMiniature: "Slide du podz : {{titre}}",
       podzSansTitre: "sans titre",
+      podzOuvrir: "Ouvrir le slideshow : {{titre}}",
+      podzSlide: "Slide {{n}} sur {{total}}",
+      podzSlideshowDetail_one: "{{count}} slide · {{vues}}",
+      podzSlideshowDetail_other: "{{count}} slides · {{vues}}",
       podzPasMesure: "pas encore mesuré",
       podzVues_one: "{{vues}} vues sur {{count}} post",
       podzVues_other: "{{vues}} vues sur {{count}} posts",

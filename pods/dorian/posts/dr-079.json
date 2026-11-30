@@ -1,0 +1,174 @@
+{
+ "id": "dr-079",
+ "format": "liste",
+ "source": {
+  "url": "https://www.tiktok.com/@dorian.frog/photo/7694034602935012628",
+  "vues": 1200000,
+  "publie_le": "2026-10-07",
+  "accroche": "8 coding projects that are genuinely f*cking difficult"
+ },
+ "titre": {
+  "en": "5 languages even polyglots struggle with",
+  "hu": "5 nyelv, amivel még a poliglottok is szenvednek",
+  "sr": "5 jezika s kojima se muče čak i poligloti"
+ },
+ "legendes": {
+  "en": "#niche #languagelearning #polyglot #lockedin",
+  "hu": "#nyelvtanulás #nyelvek #poliglott #tanulás",
+  "sr": "#jezici #učenje #poliglota #znanje"
+ },
+ "musique": {
+  "titre": "original sound - Spëāķèř",
+  "url": "https://www.tiktok.com/music/original-sound-7667487181728631574"
+ },
+ "notes": "Déclinaison G2 de dr-018 (3/3 ; meilleur passage hu 52,7 k) : accroche reformulée (« even polyglots struggle with »), autres langues. Faits : mutations initiales du gallois (cath/gath/nghath/chath) ; alphasyllabaire guèze de l'amharique (>200 signes) ; polysynthèse du groenlandais ; clics du xhosa (≈15 à 21) ; code talkers navajos (jamais cassé). Images Seedream. En, hu, sr ; une couverture par langue.",
+ "slides": [
+  {
+   "type": "couverture",
+   "en": {
+    "titre": "5 languages even polyglots struggle with",
+    "image": "images/cerveau-23.jpg",
+    "legende": "(be honest)"
+   },
+   "hu": {
+    "titre": "5 nyelv, amivel még a poliglottok is szenvednek",
+    "image": "images/cerveau-25.jpg",
+    "legende": "(légy őszinte)"
+   },
+   "sr": {
+    "titre": "5 jezika s kojima se muče čak i poligloti",
+    "image": "images/cerveau-27.jpg",
+    "legende": "(budi iskren)"
+   }
+  },
+  {
+   "type": "item",
+   "en": {
+    "titre": "Welsh",
+    "difficulte": "29/50",
+    "texte": "mutations: \"cath\" (cat) can become \"gath\", \"nghath\" or \"chath\" depending on the word before it. the start of words keeps changing",
+    "image": "images/pays-galles.jpg"
+   },
+   "hu": {
+    "titre": "Walesi",
+    "difficulte": "29/50",
+    "texte": "mutációk: a \"cath\" (macska) lehet \"gath\", \"nghath\" vagy \"chath\" attól függően, mi áll előtte. a szavak eleje folyton változik",
+    "image": "images/pays-galles.jpg"
+   },
+   "sr": {
+    "titre": "Velški",
+    "difficulte": "29/50",
+    "texte": "mutacije: \"cath\" (mačka) postaje \"gath\", \"nghath\" ili \"chath\" zavisno od reči ispred. početak reči se stalno menja",
+    "image": "images/pays-galles.jpg"
+   }
+  },
+  {
+   "type": "item",
+   "en": {
+    "titre": "Amharic",
+    "difficulte": "34/50",
+    "texte": "written in a script where every symbol is a consonant plus a vowel. there are more than 200 of them",
+    "image": "images/ethiopie.jpg"
+   },
+   "hu": {
+    "titre": "Amhara",
+    "difficulte": "34/50",
+    "texte": "olyan írással írják, ahol minden jel egy mássalhangzó és egy magánhangzó együtt. több mint 200 van belőlük",
+    "image": "images/ethiopie.jpg"
+   },
+   "sr": {
+    "titre": "Amharski",
+    "difficulte": "34/50",
+    "texte": "piše se pismom u kom je svaki znak spoj suglasnika i samoglasnika. ima ih preko 200",
+    "image": "images/ethiopie.jpg"
+   }
+  },
+  {
+   "type": "item",
+   "app": "sophia",
+   "en": {
+    "titre": "One lesson a day on Sophia",
+    "difficulte": "4/50",
+    "texte": "10 minutes, a lesson written by an actual professor, then a quiz so it sticks. the easiest thing on this list",
+    "telephone": "cours"
+   },
+   "hu": {
+    "titre": "Napi egy lecke a Sophián",
+    "difficulte": "4/50",
+    "texte": "10 perc, egy igazi professzor által írt lecke, aztán egy kvíz, hogy megmaradjon. a legkönnyebb dolog ezen a listán",
+    "telephone": "cours"
+   },
+   "sr": {
+    "titre": "Jedna lekcija dnevno na Sophiji",
+    "difficulte": "4/50",
+    "texte": "10 minuta, lekcija koju je napisao pravi profesor, pa kviz da se zapamti. najlakša stvar na ovoj listi",
+    "telephone": "cours"
+   }
+  },
+  {
+   "type": "item",
+   "en": {
+    "titre": "Greenlandic",
+    "difficulte": "40/50",
+    "texte": "words are built by stacking suffixes, so one word can say what english needs a whole sentence for",
+    "image": "images/groenland.jpg"
+   },
+   "hu": {
+    "titre": "Grönlandi",
+    "difficulte": "40/50",
+    "texte": "a szavakat toldalékok egymásra pakolásával építik, így egyetlen szó elmondja, amihez angolul egy egész mondat kell",
+    "image": "images/groenland.jpg"
+   },
+   "sr": {
+    "titre": "Grenlandski",
+    "difficulte": "40/50",
+    "texte": "reči se grade nizanjem nastavaka, pa jedna reč može da kaže ono za šta engleskom treba cela rečenica",
+    "image": "images/groenland.jpg"
+   }
+  },
+  {
+   "type": "item",
+   "en": {
+    "titre": "Xhosa",
+    "difficulte": "43/50",
+    "texte": "more than 15 click consonants, made with the tongue against the teeth, the roof of the mouth or the side of the mouth",
+    "image": "images/cap-oriental.jpg"
+   },
+   "hu": {
+    "titre": "Xhosza",
+    "difficulte": "43/50",
+    "texte": "több mint 15 csettintő mássalhangzó, amit a nyelvvel képeznek a fogaknál, a szájpadlásnál vagy a száj oldalánál",
+    "image": "images/cap-oriental.jpg"
+   },
+   "sr": {
+    "titre": "Kosa",
+    "difficulte": "43/50",
+    "texte": "više od 15 suglasnika-klikova, koji se prave jezikom uz zube, nepce ili bočnu stranu usta",
+    "image": "images/cap-oriental.jpg"
+   }
+  },
+  {
+   "type": "item",
+   "en": {
+    "titre": "Navajo",
+    "difficulte": "47/50",
+    "texte": "verbs carry most of the meaning and change shape in complex ways. in world war ii the us used navajo code talkers, and the code was never cracked",
+    "image": "images/monument-valley.jpg"
+   },
+   "hu": {
+    "titre": "Navahó",
+    "difficulte": "47/50",
+    "texte": "az igék hordozzák a jelentés nagy részét, és bonyolultan változtatják alakjukat. a második világháborúban az usa navahó kódbeszélőket használt, a kódot sosem törték fel",
+    "image": "images/monument-valley.jpg"
+   },
+   "sr": {
+    "titre": "Navaho",
+    "difficulte": "47/50",
+    "texte": "glagoli nose najveći deo značenja i menjaju oblik na složene načine. u drugom svetskom ratu amerika je koristila navaho šifrante, i šifra nikad nije provaljena",
+    "image": "images/monument-valley.jpg"
+   }
+  }
+ ],
+ "type_bleo": "declinaison",
+ "parent_contenu_id": "4758eaea-5aa0-469a-b5c6-63a125e040a4"
+}

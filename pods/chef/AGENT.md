@@ -97,6 +97,18 @@ Les podz :
   identifiant de modèle** dans les commits, PR ou messages.
 - **Tout message que tu postes commence par `🤖`**, en français, court.
 
+## Les angles de placement des podz (30/11)
+
+Chaque podz lit l'angle de placement actif de son label avant d'écrire
+(`node ../angle.mjs`, `pods/ROUTINE.md` §1.4). Le script lit
+`pods/angles.json`, que **tu recopies de l'OS à chaque point du matin**,
+dans la même PR que le rythme : les angles actifs (table `angles_placement`,
+`statut = 'actif'`) du label de chaque podz actif, pour les applications que
+le label sert encore (`label_applications`). Mets `maj` à la date du jour et
+réécris les textes tels quels, sans les retoucher. Un podz sans angle n'est
+pas dans le fichier. Requête :
+`select p.slug, l.slug label, a.slug app, ap.updated_at::date, ap.texte from pods p join labels l on l.id = p.label_id join angles_placement ap on ap.label_id = l.id and ap.statut = 'actif' join applications a on a.id = ap.application_id where p.actif and exists (select 1 from label_applications la where la.label_id = l.id and la.application_id = ap.application_id) order by 1, 3;`
+
 ## Les paliers des labels 100 % podz (0874, depuis le 27/11)
 
 Un label 100 % podz lancé depuis le 27/11 n'a plus de test (4 comptes, 30

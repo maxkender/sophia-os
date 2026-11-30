@@ -43,7 +43,8 @@ Ce fichier vaut pour tous les podz. Ton `AGENT.md` dit **quoi** livrer et
    la slide, format, interdits), ton `AGENT.md` gagne, et tu le notes dans le
    compte rendu. « Pas d'angle de placement » : fais exactement comme
    d'habitude. Commande en erreur : fais comme s'il n'y avait pas d'angle et
-   dis-le dans le compte rendu.
+   dis-le dans le compte rendu. (La commande lit `pods/angles.json`, que le
+   chef des podz recopie de l'OS chaque matin : d'où le `git fetch` du 1.1.)
 
 ## 2. Combien livrer aujourd'hui
 

@@ -2884,6 +2884,63 @@ async function lireVuesParJour(du: string, au: string) {
   return lire(base);
 }
 
+/** Combien de posts la carte « Top posts d'hier » lit (elle en montre 8). */
+const TOP_POSTS_VEILLE = 15;
+
+/**
+ * Les posts d'hier les plus vus. `applicationId` : seulement ceux qui promeuvent cette application (0887) ; sans
+ * lui, toutes applications confondues.
+ */
+function lireTopPostsVeille(veille: string, applicationId?: string | null) {
+  let q = supabase
+    .from("passages")
+    .select("id, compte_id, application_id, vues, publie_url, contenus(titre), comptes(handle_tiktok, persona_nom)")
+    .eq("statut", "publie")
+    .eq("date_publication_prevue", veille)
+    .not("vues", "is", null);
+  if (applicationId) q = q.eq("application_id", applicationId);
+  return q.order("vues", { ascending: false }).limit(TOP_POSTS_VEILLE);
+}
+
+// deno-lint-ignore no-explicit-any
+function versPostsVeille(lignes: any[] | null | undefined): PilotageDashboard["postsVeille"] {
+  return (lignes ?? []).map((p) => ({
+    id: p.id as string,
+    titre: (p.contenus?.titre as string | null) ?? null,
+    handle: (p.comptes?.handle_tiktok as string | null) ?? null,
+    vues: Number(p.vues ?? 0),
+    publie_url: (p.publie_url as string | null) ?? null,
+    compte_id: p.compte_id as string,
+    application_id: (p.application_id as string | null) ?? null,
+  }));
+}
+
+/** Pilotage, « Top posts d'hier » d'UNE application (0887). */
+export async function chargerTopPostsVeilleApplication(applicationId: string): Promise<PilotageDashboard["postsVeille"]> {
+  const veille = ajouterJoursParisCalendaire(aujourdhuiParis(), -1);
+  const { data, error } = await lireTopPostsVeille(veille, applicationId);
+  if (error) throw error;
+  return versPostsVeille(data);
+}
+
+/**
+ * Pilotage, « Vues par jour » d'UNE application (0887) : la même série que `vuesSerie`, limitée aux posts qui
+ * promeuvent cette application (`vues_par_jour_publication_app`).
+ */
+export async function chargerVuesParJourApplication(applicationId: string): Promise<PilotageDashboard["vuesSerie"]> {
+  const auj = aujourdhuiParis();
+  const veille = ajouterJoursParisCalendaire(auj, -1);
+  const { data, error } = await supabase
+    .from("vues_par_jour_publication_app")
+    .select("jour, vues, posts_mesures, nb_comptes, vues_j1, vues_j3, vues_j7, posts_j1, posts_j3, posts_j7, med, med_j1, med_j3, med_j7")
+    .eq("application_id", applicationId)
+    .gte("jour", ajouterJoursParisCalendaire(auj, -JOURS_VUES_PILOTAGE))
+    .lte("jour", veille)
+    .order("jour", { ascending: true });
+  if (error) throw error;
+  return serieVuesParJour(data ?? [], veille);
+}
+
 /** Données Pilotage : courbe vues, classements ELO / recruteurs, alertes posts. */
 export async function chargerPilotageDashboard(): Promise<PilotageDashboard> {
   // Fuseau Paris (comme minuit / assignation) — pas l'heure locale du navigateur.
@@ -2907,14 +2964,7 @@ export async function chargerPilotageDashboard(): Promise<PilotageDashboard> {
       .eq("is_active", true),
     supabase.from("user_roles").select("user_id, role"),
     supabase.from("profiles").select("id, prenom, nom, manager_id, is_active"),
-    supabase
-      .from("passages")
-      .select("id, compte_id, application_id, vues, publie_url, contenus(titre), comptes(handle_tiktok, persona_nom)")
-      .eq("statut", "publie")
-      .eq("date_publication_prevue", veille)
-      .not("vues", "is", null)
-      .order("vues", { ascending: false })
-      .limit(15),
+    lireTopPostsVeille(veille),
   ]);
   if (errSerie) throw errSerie;
   if (errComptes) throw errComptes;
@@ -3069,16 +3119,7 @@ export async function chargerPilotageDashboard(): Promise<PilotageDashboard> {
 
   const postsJours = await chargerPostsJours(ajouterJoursParisCalendaire(auj, -JOURS_POSTS_PILOTAGE), veille);
 
-  // deno-lint-ignore no-explicit-any
-  const postsVeilleMapped = ((postsVeille ?? []) as any[]).map((p) => ({
-    id: p.id as string,
-    titre: (p.contenus?.titre as string | null) ?? null,
-    handle: (p.comptes?.handle_tiktok as string | null) ?? null,
-    vues: Number(p.vues ?? 0),
-    publie_url: (p.publie_url as string | null) ?? null,
-    compte_id: p.compte_id as string,
-    application_id: (p.application_id as string | null) ?? null,
-  }));
+  const postsVeilleMapped = versPostsVeille(postsVeille);
 
   return {
     vuesSerie: serieVuesParJour(serie ?? [], veille),

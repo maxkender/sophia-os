@@ -8436,6 +8436,86 @@
    "notes": "declinaison G2 de var-ruin20s-5, cta B",
    "type_bleo": "declinaison",
    "parent_contenu_id": "c1e91dc8-c1a9-4b95-9405-91a35b42acba"
+  },
+  {
+   "post_id": "var-fatigue-3",
+   "url": "",
+   "publie_le": null,
+   "vues": null,
+   "slides": 6,
+   "legende": "#fatigue #energie #habitudes",
+   "musique": {
+    "titre": "hold the line",
+    "auteur": "drifting.",
+    "original": false,
+    "id": "7694570671943534599",
+    "url_tiktok": "https://www.tiktok.com/music/x-7694570671943534599"
+   },
+   "statut": "original",
+   "composition": {
+    "1": "7689918962905124129_1",
+    "2": "7707007603754290464_2",
+    "3": "7689918962905124129_6",
+    "4": "7707007603754290464_3",
+    "5": "7707007603754290464_6",
+    "6": "7689918962905124129_4"
+   },
+   "notes": "declinaison G2 de var-fatigue-1, cta C",
+   "type_bleo": "declinaison",
+   "parent_contenu_id": "60f61aa1-9da3-4ddb-96ec-24c78876e07d"
+  },
+  {
+   "post_id": "var-memoire-4",
+   "url": "",
+   "publie_le": null,
+   "vues": null,
+   "slides": 6,
+   "legende": "#memoire #cerveau #etudes",
+   "musique": {
+    "titre": "som original - strange",
+    "auteur": "strange",
+    "original": true,
+    "id": "7650637490231708437",
+    "url_tiktok": "https://www.tiktok.com/music/x-7650637490231708437"
+   },
+   "statut": "original",
+   "composition": {
+    "1": "7694340359056313632_1",
+    "2": "7689509565536177441_6",
+    "3": "7692093201968090401_2",
+    "4": "7694340359056313632_6",
+    "5": "7694340359056313632_5",
+    "6": "7689509565536177441_4"
+   },
+   "notes": "declinaison G2 de var-memoire-1, cta B",
+   "type_bleo": "declinaison",
+   "parent_contenu_id": "36c7d8b4-9fc0-4825-bcbb-650e12f47ca4"
+  },
+  {
+   "post_id": "original-111",
+   "url": "",
+   "publie_le": null,
+   "vues": null,
+   "slides": 6,
+   "legende": "#etudiant #fac #heurelibre",
+   "musique": {
+    "titre": "original sound",
+    "auteur": "levxpiano",
+    "original": true,
+    "id": "7636068211729599264",
+    "url_tiktok": "https://www.tiktok.com/music/x-7636068211729599264"
+   },
+   "statut": "original",
+   "composition": {
+    "1": "7691007701127564576_1",
+    "2": "7699939278847085857_4",
+    "3": "7699523873712164128_4",
+    "4": "7702412215902571809_5",
+    "5": "7698667830635400470_5",
+    "6": "7697728269335924001_3"
+   },
+   "notes": "full test BLEO, cta B",
+   "type_bleo": "full_test"
   }
  ]
 }

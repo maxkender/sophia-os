@@ -1,0 +1,319 @@
+{
+ "post_id": "var-concentration-4",
+ "slides": {
+  "1": {
+   "textes": {
+    "T1": {
+     "en": [
+      "10/10 things destroying your",
+      "attention span"
+     ],
+     "fr": "10/10 trucs qui te volent ta concentration",
+     "texte": "10/10 Dinge, die dir heimlich den Fokus klauen"
+    },
+    "T2": {
+     "en": [
+      ""
+     ],
+     "fr": "",
+     "garder": true,
+     "texte": ""
+    },
+    "T3": {
+     "en": [
+      ""
+     ],
+     "fr": "",
+     "garder": true,
+     "texte": ""
+    },
+    "T4": {
+     "en": [
+      "(niche edition)"
+     ],
+     "fr": "(édition très niche)",
+     "texte": "(Nischen-Edition)",
+     "alignement": "droite"
+    }
+   },
+   "images": {
+    "I1": {
+     "remplacer": {
+      "source": "sources/os_f6d56724.jpg",
+      "boite": [
+       0,
+       0,
+       1760,
+       2368
+      ]
+     }
+    },
+    "I2": {
+     "remplacer": {
+      "source": "sources/os_0fb9f742.jpg",
+      "boite": [
+       0,
+       0,
+       1760,
+       2368
+      ]
+     }
+    }
+   }
+  },
+  "2": {
+   "textes": {
+    "T1": {
+     "en": [
+      "never sit in silence"
+     ],
+     "fr": "bosser [[dans le noir]]",
+     "texte": "lernen [[im Dunkeln]]"
+    },
+    "T2": {
+     "en": [
+      "always have music, podcasts, youtube,",
+      "anything playing in the background"
+     ],
+     "fr": "juste ton écran allumé dans une pièce sombre, et à 16h t'as les yeux qui piquent",
+     "texte": "nur dein Bildschirm leuchtet im dunklen Zimmer, und um 16 Uhr sind die Augen schwer"
+    },
+    "T3": {
+     "en": [
+      "never let",
+      "your brain",
+      "hear itself",
+      "for too long"
+     ],
+     "fr": "dans le noir, ton cerveau [[se prépare à dormir]]",
+     "texte": "im Dunkeln stellt sich dein Gehirn [[auf Schlaf ein]]"
+    },
+    "T4": {
+     "en": [
+      "or you might start thinking about what you",
+      "actually want, what you're avoiding, or what",
+      "needs to change. that would be scary"
+     ],
+     "fr": "ouvre grand les rideaux ou allume une vraie lampe. la lumière vive aide ton cerveau [[à rester alerte]], surtout les jours gris d'hiver",
+     "texte": "zieh die Vorhänge auf oder mach eine richtige Lampe an. helles Licht hält dein Gehirn [[länger wach]], vor allem an grauen Wintertagen"
+    }
+   },
+   "images": {
+    "I1": {
+     "remplacer": {
+      "source": "sources/os_014dd2cc.jpg",
+      "boite": [
+       0,
+       0,
+       1760,
+       2368
+      ]
+     }
+    }
+   }
+  },
+  "3": {
+   "textes": {
+    "T1": {
+     "en": [
+      "stop trying to multitask"
+     ],
+     "fr": "tous les [[« t'as 2 sec ? »]]",
+     "texte": "jedes [[„hast du kurz?“]]"
+    },
+    "T2": {
+     "en": [
+      "texting, watching youtube, and doing homework",
+      "isn't doing 3 things at once"
+     ],
+     "fr": "ta coloc passe la tête, ta mère t'appelle de la cuisine, un pote s'assoit « 2 min »",
+     "texte": "jemand aus der WG schaut rein, deine Mutter ruft aus der Küche, ein Freund setzt sich „2 Min“ dazu"
+    },
+    "T3": {
+     "en": [
+      "a stanford study",
+      "found heavy",
+      "multitaskers get",
+      "worse at",
+      "ignoring",
+      "distractions"
+     ],
+     "fr": "chaque petite discussion dure une minute, mais retrouver ton rythme [[prend bien plus]]",
+     "texte": "jeder kleine Plausch dauert nur eine Minute, aber wieder reinzukommen [[dauert viel länger]]"
+    },
+    "T4": {
+     "en": [
+      "pick one thing and finish it before",
+      "you start the next"
+     ],
+     "fr": "réponds [[« après 17h, promis »]] et ferme ta porte",
+     "texte": "sag [[„nach 17 Uhr, versprochen“]] und mach die Tür zu"
+    }
+   },
+   "images": {
+    "I1": {
+     "remplacer": {
+      "source": "sources/os_25b2d3c6.jpg",
+      "boite": [
+       0,
+       0,
+       2048,
+       2048
+      ]
+     }
+    }
+   }
+  },
+  "4": {
+   "textes": {
+    "T1": {
+     "en": [
+      "stop opening the comments",
+      "during a video"
+     ],
+     "fr": "changer de tâche [[dès que ça coince]]",
+     "texte": "die Aufgabe wechseln, [[sobald es hakt]]"
+    },
+    "T2": {
+     "en": [
+      "a tiktok is already a large dose of artificial dopamine,",
+      "but it's not enough"
+     ],
+     "fr": "un exo un peu chaud et hop, t'es déjà sur une autre matière, ton tel ou dans le frigo",
+     "texte": "eine knifflige Übung und schon bist du bei einem anderen Fach, am Handy oder am Kühlschrank"
+    },
+    "T3": {
+     "en": [
+      "so you open the",
+      "comments instead",
+      "of watching a 20",
+      "second clip"
+     ],
+     "fr": "ton cerveau apprend que chaque galère [[a une porte de sortie]]",
+     "texte": "dein Gehirn lernt, dass jede Hürde [[einen Notausgang hat]]"
+    },
+    "T4": {
+     "en": [
+      "your brain skips the hard part, and you just",
+      "copy the top comment"
+     ],
+     "fr": "reste 10 min de plus dessus. l'envie de lâcher [[finit souvent par passer]]",
+     "texte": "bleib noch 10 Minuten dran. der Drang aufzugeben [[geht meistens vorbei]]"
+    }
+   },
+   "images": {
+    "I1": {
+     "remplacer": {
+      "source": "sources/os_248a7660.jpg",
+      "boite": [
+       0,
+       0,
+       1760,
+       2368
+      ]
+     }
+    }
+   }
+  },
+  "5": {
+   "textes": {
+    "T1": {
+     "en": [
+      "never take risks"
+     ],
+     "fr": "[[aucun rituel fixe]]",
+     "texte": "[[kein festes Ritual]]"
+    },
+    "T2": {
+     "en": [
+      "what if you fail?",
+      "what if people laugh?",
+      "what if it doesn't go to plan?"
+     ],
+     "fr": "jamais le même endroit ni la même heure, alors tu repars de zéro à chaque fois",
+     "texte": "nie derselbe Platz, nie dieselbe Uhrzeit, also fängst du jedes Mal bei null an"
+    },
+    "T3": {
+     "en": [
+      "better stay safe in your",
+      "room, on your phone,",
+      "thinking about the life you",
+      "could've lived"
+     ],
+     "fr": "avec les mêmes repères, ton cerveau capte [[que c'est l'heure de bosser]] et s'y met plus vite",
+     "texte": "mit denselben Signalen checkt dein Gehirn, [[dass jetzt Lernzeit ist]], und kommt schneller rein"
+    },
+    "T4": {
+     "en": [
+      "taking risks might make you fail, avoiding",
+      "them only wastes your life"
+     ],
+     "fr": "même bureau, même thé, même playlist. [[ça devient ton bouton on]]",
+     "texte": "derselbe Schreibtisch, derselbe Tee, dieselbe Playlist. [[das wird dein An-Schalter]]"
+    }
+   },
+   "images": {
+    "I1": {
+     "remplacer": {
+      "source": "sources/os_2983297b.jpg",
+      "boite": [
+       0,
+       0,
+       1888,
+       2208
+      ]
+     }
+    }
+   }
+  },
+  "6": {
+   "textes": {
+    "T1": {
+     "en": [
+      "never stop scrolling"
+     ],
+     "fr": "[[scroller, puis réviser]]",
+     "texte": "[[erst scrollen, dann lernen]]"
+    },
+    "T2": {
+     "en": [
+      "maybe the next tiktok will finally",
+      "solve your problems"
+     ],
+     "fr": "30 min de reels, puis ton cours, la tête encore dans le feed",
+     "texte": "30 Min Reels, dann deine Notizen, der Kopf noch im Feed"
+    },
+    "T3": {
+     "en": [
+      "don’t limit your screen time,",
+      "don’t start reading, don’t give",
+      "your brain a chance to get",
+      "bored"
+     ],
+     "fr": "une partie de ton attention reste coincée sur ce que tu faisais avant, c'est le [[résidu d'attention]]",
+     "texte": "ein Teil deiner Aufmerksamkeit hängt noch an dem, was du vorher gemacht hast. das heißt [[Aufmerksamkeitsrest]]"
+    },
+    "T4": {
+     "en": [
+      "just keep feeding the algorithm",
+      "until it knows what you want",
+      "better than you do"
+     ],
+     "fr": "ce qui remplace mon scroll avant de bosser : de l'eau, un étirement et le mythe de sisyphe",
+     "texte": "was mein Scrollen vorm Lernen ersetzt: Wasser, kurz dehnen und was beim Urknall passiert ist"
+    },
+    "T5": {
+     "en": [
+      "keep giving them your data,",
+      "they deserve it!"
+     ],
+     "fr": "en une leçon de 5 min sur [[l'appli Sophia]]",
+     "texte": "in einer kurzen 5-Min-Lektion in [[der Sophia-App]]"
+    }
+   },
+   "images": {
+    "I1": "sophia_capture"
+   }
+  }
+ }
+}

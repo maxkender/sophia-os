@@ -1,0 +1,518 @@
+{
+ "post_id": "7713684331582999830",
+ "slides": {
+  "1": {
+   "textes": {
+    "T1": {
+     "en": [
+      "10/10 habits to make you",
+      "disgustingly productive"
+     ],
+     "fr": "10/10 habitudes pour une productivité insolente",
+     "texte": "10/10 tapaa olla törkeän tuottelias"
+    },
+    "T2": {
+     "en": [
+      "(neuroscience backed)"
+     ],
+     "fr": "(la science est d'accord)",
+     "texte": "(neurotieteen mukaan)",
+     "alignement": "droite"
+    },
+    "T3": {
+     "en": [
+      ""
+     ],
+     "fr": "",
+     "texte": "",
+     "garder": true
+    }
+   },
+   "images": {
+    "I1": {
+     "remplacer": {
+      "source": "sources/os_0a7fd626.jpg",
+      "boite": [
+       0,
+       0,
+       2048,
+       2048
+      ]
+     }
+    }
+   }
+  },
+  "2": {
+   "textes": {
+    "T1": {
+     "en": [
+      "stop working with music on"
+     ],
+     "fr": "arrête de bosser [[en musique]]",
+     "texte": "älä tee töitä [[musiikki päällä]]"
+    },
+    "T2": {
+     "en": [
+      "lofi, your favourite playlist, a podcast in the background, it",
+      "feels like it helps you focus"
+     ],
+     "fr": "lofi, ta playlist préférée, un podcast en fond, t'as l'impression que ça [[t'aide à te concentrer]]",
+     "texte": "lofi, lempisoittolista, podcast taustalla, tuntuu että se [[auttaa keskittymään]]"
+    },
+    "T3": {
+     "en": [
+      "but lyrics use the same",
+      "part of your brain you",
+      "need to read and write"
+     ],
+     "fr": "mais les paroles squattent la zone du cerveau qui sert à [[lire et écrire]]",
+     "texte": "mutta sanoitukset vievät aivoista saman alueen, jolla [[luet ja kirjoitat]]"
+    },
+    "T4": {
+     "en": [
+      "if you need sound, pick",
+      "music with no words or",
+      "just work in silence"
+     ],
+     "fr": "besoin de son ? musique [[sans paroles]], ou carrément le silence",
+     "texte": "tarvitsetko ääntä? musiikkia [[ilman sanoja]] tai ihan vaan hiljaisuus"
+    },
+    "T5": {
+     "en": [
+      ""
+     ],
+     "fr": "",
+     "texte": "",
+     "garder": true
+    }
+   },
+   "images": {
+    "I1": "garder"
+   }
+  },
+  "3": {
+   "textes": {
+    "T1": {
+     "en": [
+      "work in 90 minute blocks"
+     ],
+     "fr": "bosse par [[blocs de 90 minutes]]",
+     "texte": "tee töitä [[90 minuutin jaksoissa]]"
+    },
+    "T2": {
+     "en": [
+      "your brain naturally",
+      "focuses in cycles of",
+      "about 90 minutes, then",
+      "needs a break"
+     ],
+     "fr": "ton cerveau tient par cycles d'environ [[90 minutes]], puis il lui faut une pause",
+     "texte": "aivot keskittyvät noin [[90 minuutin]] sykleissä, sitten ne tarvii tauon"
+    },
+    "T3": {
+     "en": [
+      "push past it and you're",
+      "just staring at the screen",
+      "but stop every 10",
+      "minutes and you never",
+      "get into deep work"
+     ],
+     "fr": "insiste et tu [[fixes l'écran pour rien]], mais coupe toutes les 10 min et tu [[bosses jamais vraiment à fond]]",
+     "texte": "jatka yli ja [[tuijotat vaan ruutua]], mutta pysähdy 10 min välein niin [[et pääse ikinä kunnolla vauhtiin]]"
+    },
+    "T4": {
+     "en": [
+      ""
+     ],
+     "fr": "",
+     "texte": "",
+     "garder": true
+    }
+   },
+   "images": {
+    "I1": "garder"
+   }
+  },
+  "4": {
+   "textes": {
+    "T1": {
+     "en": [
+      "read a book before scrolling"
+     ],
+     "fr": "apprends un truc [[avant de scroller]]",
+     "texte": "opi jotain [[ennen scrollausta]]"
+    },
+    "T2": {
+     "en": [
+      "if you open tiktok first, your brain gets used to fast",
+      "dopamine and everything after feels boring"
+     ],
+     "fr": "si t'ouvres tiktok en premier, ton cerveau s'habitue à la [[dopamine facile]] et tout le reste paraît chiant",
+     "texte": "jos avaat tiktokin ensin, aivot tottuvat [[nopeaan dopamiiniin]] ja kaikki sen jälkeen tuntuu tylsältä"
+    },
+    "T3": {
+     "en": [
+      "that's why i read 20 pages",
+      "first, so my brain starts the",
+      "day focused instead of",
+      "overstimulated"
+     ],
+     "fr": "du coup j'apprends un truc d'abord, et mon cerveau démarre la journée [[concentré au lieu de saturé]]",
+     "texte": "siksi opin ensin jotain, niin aivot aloittaa päivän [[keskittyneinä eikä ylikuormittuneina]]"
+    },
+    "T4": {
+     "en": [
+      "i used to doomscroll first",
+      "thing but now use this",
+      "thing that blocks my apps",
+      "until i read for 20 minutes"
+     ],
+     "fr": "ce matin, 5 min sur [[l'appli Sophia]] : pourquoi camus imagine sisyphe heureux. le scroll attendra",
+     "texte": "päivän ekat 5 min [[Sophia-sovelluksessa]]: miksi renessanssi syntyi italiassa. scrollaus saa odottaa"
+    },
+    "T6": {
+     "en": [
+      ""
+     ],
+     "fr": "",
+     "texte": "",
+     "garder": true
+    }
+   },
+   "images": {
+    "I2": "sophia_appstore"
+   },
+   "zones": [
+    {
+     "elements": [
+      "I1",
+      "T5"
+     ],
+     "action": "sophia_capture"
+    }
+   ]
+  },
+  "5": {
+   "textes": {
+    "T1": {
+     "en": [
+      "eat the frog"
+     ],
+     "fr": "[[avale le crapaud]]",
+     "texte": "[[niele sammakko]]"
+    },
+    "T2": {
+     "en": [
+      "do the hardest thing",
+      "first."
+     ],
+     "fr": "fais le plus dur en premier.",
+     "texte": "tee vaikein juttu ensin."
+    },
+    "T3": {
+     "en": [
+      "the task you keep",
+      "putting off drains your",
+      "energy all day while",
+      "you do the easy stuff"
+     ],
+     "fr": "la tâche que tu repousses [[te pompe ton énergie]] pendant que tu fais les trucs faciles",
+     "texte": "tehtävä, jota lykkäät, [[imee energiaa]] koko päivän, kun teet helppoja juttuja"
+    },
+    "T4": {
+     "en": [
+      "get it done before you",
+      "check anything else"
+     ],
+     "fr": "règle-la avant de regarder quoi que ce soit",
+     "texte": "hoida se ennen kuin katsot mitään muuta"
+    },
+    "T5": {
+     "en": [
+      "everything after feels easy!!"
+     ],
+     "fr": "[[tout le reste paraît facile !!]]",
+     "texte": "[[loppu tuntuu helpolta!!]]"
+    },
+    "T6": {
+     "en": [
+      ""
+     ],
+     "fr": "",
+     "texte": "",
+     "garder": true
+    }
+   },
+   "images": {
+    "I1": "garder"
+   }
+  },
+  "6": {
+   "textes": {
+    "T1": {
+     "en": [
+      "stop watching productivity videos"
+     ],
+     "fr": "arrête les [[vidéos de productivité]]",
+     "texte": "lopeta [[tuottavuusvideot]]"
+    },
+    "T2": {
+     "en": [
+      "study with me, 5am routines, \"how i plan my week\", you",
+      "can watch them for hours"
+     ],
+     "fr": "study with me, routines à 5h, « j'organise ma semaine », tu peux les regarder [[des heures]]",
+     "texte": "study with me, klo 5 aamurutiinit, \"näin suunnittelen viikkoni\", niitä voi katsoa [[tuntikausia]]"
+    },
+    "T3": {
+     "en": [
+      "your brain gets a hit of",
+      "dopamine like you've",
+      "actually done something"
+     ],
+     "fr": "ton cerveau prend [[sa dose de dopamine]] comme si t'avais bossé",
+     "texte": "aivot saa [[dopamiiniannoksen]] kuin olisit oikeesti tehnyt jotain"
+    },
+    "T4": {
+     "en": [
+      "so you feel productive",
+      "without doing any work"
+     ],
+     "fr": "t'as l'impression d'avancer [[sans avoir rien fait]]",
+     "texte": "tunnet olevasi tuottelias [[tekemättä mitään]]"
+    },
+    "T5": {
+     "en": [
+      "close the video and do",
+      "the thing instead"
+     ],
+     "fr": "ferme la vidéo et [[fais le truc]] pour de vrai",
+     "texte": "sulje video ja [[tee se juttu]] oikeasti"
+    },
+    "T6": {
+     "en": [
+      ""
+     ],
+     "fr": "",
+     "texte": "",
+     "garder": true
+    }
+   },
+   "images": {
+    "I1": "garder"
+   },
+   "geometrie": [
+    {
+     "id": "T1",
+     "type": "texte",
+     "boite": {
+      "x": 33,
+      "y": 223,
+      "l": 859,
+      "h": 56
+     },
+     "lignes": [
+      {
+       "x": 33,
+       "y": 223,
+       "l": 859,
+       "h": 56,
+       "base": 275
+      }
+     ],
+     "pas": 0,
+     "alignement": "gauche"
+    },
+    {
+     "id": "T2",
+     "type": "texte",
+     "boite": {
+      "x": 33,
+      "y": 312,
+      "l": 903,
+      "h": 78
+     },
+     "lignes": [
+      {
+       "x": 34,
+       "y": 312,
+       "l": 902,
+       "h": 36,
+       "base": 339
+      },
+      {
+       "x": 33,
+       "y": 355,
+       "l": 420,
+       "h": 35,
+       "base": 389
+      }
+     ],
+     "pas": 50,
+     "alignement": "gauche"
+    },
+    {
+     "id": "I1",
+     "type": "image",
+     "boite": {
+      "x": 34,
+      "y": 428,
+      "l": 530,
+      "h": 487
+     }
+    },
+    {
+     "id": "T3",
+     "type": "texte",
+     "boite": {
+      "x": 579,
+      "y": 457,
+      "l": 397,
+      "h": 121
+     },
+     "lignes": [
+      {
+       "x": 581,
+       "y": 457,
+       "l": 364,
+       "h": 34,
+       "base": 484
+      },
+      {
+       "x": 579,
+       "y": 501,
+       "l": 338,
+       "h": 33,
+       "base": 528
+      },
+      {
+       "x": 579,
+       "y": 545,
+       "l": 397,
+       "h": 33,
+       "base": 571
+      }
+     ],
+     "pas": 44,
+     "alignement": "gauche"
+    },
+    {
+     "id": "T4",
+     "type": "texte",
+     "boite": {
+      "x": 579,
+      "y": 631,
+      "l": 381,
+      "h": 78
+     },
+     "lignes": [
+      {
+       "x": 581,
+       "y": 631,
+       "l": 356,
+       "h": 34,
+       "base": 658
+      },
+      {
+       "x": 579,
+       "y": 676,
+       "l": 381,
+       "h": 33,
+       "base": 702
+      }
+     ],
+     "pas": 44,
+     "alignement": "gauche"
+    },
+    {
+     "id": "T5",
+     "type": "texte",
+     "boite": {
+      "x": 578,
+      "y": 768,
+      "l": 371,
+      "h": 76
+     },
+     "lignes": [
+      {
+       "x": 580,
+       "y": 768,
+       "l": 369,
+       "h": 26,
+       "base": 794
+      },
+      {
+       "x": 578,
+       "y": 811,
+       "l": 271,
+       "h": 33,
+       "base": 838
+      }
+     ],
+     "pas": 44,
+     "alignement": "gauche"
+    },
+    {
+     "id": "T6",
+     "type": "texte",
+     "boite": {
+      "x": 1040,
+      "y": 1302,
+      "l": 40,
+      "h": 40
+     },
+     "lignes": [
+      {
+       "x": 1040,
+       "y": 1302,
+       "l": 40,
+       "h": 40,
+       "base": 1308
+      }
+     ],
+     "pas": 0,
+     "alignement": "gauche"
+    }
+   ]
+  },
+  "7": {
+   "textes": {
+    "T1": {
+     "en": [
+      "use the 5 second rule"
+     ],
+     "fr": "applique la [[règle des 5 secondes]]",
+     "texte": "käytä [[5 sekunnin sääntöä]]"
+    },
+    "T2": {
+     "en": [
+      "when you know you should",
+      "start something, count 5, 4,",
+      "3, 2, 1 and move"
+     ],
+     "fr": "quand tu sais que tu dois t'y mettre, compte [[5, 4, 3, 2, 1]] et bouge-toi",
+     "texte": "kun tiedät, että pitäisi aloittaa jotain, laske [[5, 4, 3, 2, 1]] ja liiku"
+    },
+    "T3": {
+     "en": [
+      "wait any longer and your",
+      "brain talks you out of it"
+     ],
+     "fr": "attends plus et ton cerveau [[t'en dissuade]]",
+     "texte": "jos odotat pidempään, [[aivot puhuu sut ympäri]]"
+    },
+    "T4": {
+     "en": [
+      ""
+     ],
+     "fr": "",
+     "texte": "",
+     "garder": true
+    }
+   },
+   "images": {
+    "I1": "garder"
+   }
+  }
+ }
+}

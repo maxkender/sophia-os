@@ -112,3 +112,29 @@ describe("angles de placement", () => {
     expect(anglesTestCompares(null, [a("x", "y")]).compares.map((x) => x.id)).toEqual(["x"]);
   });
 });
+
+describe("page Labels : « new » et « angles missing » (30/11)", () => {
+  it("un label est neuf moins de 3 jours après sa création", async () => {
+    const { estLabelNeuf } = await import("./angles");
+    const maintenant = Date.parse("2026-11-30T12:00:00Z");
+    expect(estLabelNeuf("2026-11-30T09:00:00Z", maintenant)).toBe(true);
+    expect(estLabelNeuf("2026-11-27T12:00:01Z", maintenant)).toBe(true);
+    expect(estLabelNeuf("2026-11-27T12:00:00Z", maintenant)).toBe(false);
+    expect(estLabelNeuf(null, maintenant)).toBe(false);
+    expect(estLabelNeuf("pas une date", maintenant)).toBe(false);
+  });
+
+  it("il manque un angle quand le label sert l'appli sans angle actif, sauf label manuel ou slides finies", async () => {
+    const { anglesManquants } = await import("./angles");
+    const base = { labelId: "w", applicationId: SOPHIA, sert: true, manuel: false, slidesFinies: false, angles: [] as { label_id: string; application_id: string; statut: string }[] };
+    expect(anglesManquants(base)).toBe(true);
+    expect(anglesManquants({ ...base, angles: [{ label_id: "w", application_id: SOPHIA, statut: "actif" }] })).toBe(false);
+    // Un angle en test, ou actif pour une autre appli ou un autre label, ne compte pas.
+    expect(anglesManquants({ ...base, angles: [{ label_id: "w", application_id: SOPHIA, statut: "test" }] })).toBe(true);
+    expect(anglesManquants({ ...base, angles: [{ label_id: "w", application_id: UNSWIPE, statut: "actif" }, { label_id: "b", application_id: SOPHIA, statut: "actif" }] })).toBe(true);
+    expect(anglesManquants({ ...base, sert: false })).toBe(false);
+    expect(anglesManquants({ ...base, applicationId: null })).toBe(false);
+    expect(anglesManquants({ ...base, manuel: true })).toBe(false);
+    expect(anglesManquants({ ...base, slidesFinies: true })).toBe(false);
+  });
+});

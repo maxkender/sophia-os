@@ -89,3 +89,13 @@ export async function supprimerAnglePlacement(id: string): Promise<void> {
   const { error } = await supabase.from("angles_placement").delete().eq("id", id);
   if (error) throw error;
 }
+
+/**
+ * Les labels dont un podz livre des slides finies (voie 2 de `labels_100_podz`) : l'OS n'y place pas l'appli, donc
+ * aucun angle de placement n'y est lu. La page Labels s'en sert pour ne pas y afficher « angles missing ».
+ */
+export async function listerLabelsSlidesFinies(): Promise<string[]> {
+  const { data, error } = await supabase.from("labels_100_podz").select("label_id, voie").eq("voie", 2);
+  if (error) throw error;
+  return (data ?? []).map((l) => (l as { label_id: string }).label_id);
+}

@@ -18,11 +18,11 @@ import { definirApplicationsLabel } from "@/features/moteur/apiMultiApp";
 import { useApplication } from "@/features/moteur/ApplicationContext";
 import { nomApplication } from "@/features/moteur/applications";
 import { ficheApplication } from "@/features/moteur/catalogueApplications";
-import { type AnglePlacement, listerAnglesPlacement } from "@/features/moteur/apiAngles";
+import { type AnglePlacement, listerAnglesPlacement, listerLabelsSlidesFinies } from "@/features/moteur/apiAngles";
 import { DetailLabel } from "@/features/moteur/labels/DetailLabel";
 import { ReferencesLabel } from "@/features/moteur/labels/ReferencesLabel";
 import { applicationsDuLabel } from "@/features/moteur/multiApp";
-import type { GroupeAngles } from "@/features/moteur/multiapp/angles";
+import { anglesManquants, estLabelNeuf, type GroupeAngles } from "@/features/moteur/multiapp/angles";
 import { ApplicationsCard } from "@/features/moteur/multiapp/ApplicationsCard";
 import { CarteAnglesLabel } from "@/features/moteur/multiapp/CarteAnglesLabel";
 import { grouperLabelsParApplication, identiteDuNom } from "@/features/moteur/multiapp/groupesLabels";
@@ -131,6 +131,20 @@ function LigneLabel({
   const Chevron = ouvert ? ChevronDown : ChevronRight;
   const arreter = (e: React.SyntheticEvent) => e.stopPropagation();
 
+  // 30/11 : « new » (créé depuis moins de 3 jours) et « angles missing » (sert l'appli du groupe sans angle actif).
+  // Mêmes clés que la carte des angles : une seule lecture pour toutes les lignes. Tant que rien n'est lu, pas de badge.
+  const angles = useQuery({ queryKey: ["angles-placement"], queryFn: listerAnglesPlacement, enabled: Boolean(applicationId) });
+  const slidesFinies = useQuery({ queryKey: ["labels-slides-finies"], queryFn: listerLabelsSlidesFinies, enabled: Boolean(applicationId) });
+  const neuf = estLabelNeuf(label.created_at);
+  const sansAngle = Boolean(angles.data && slidesFinies.data && servies !== null) && anglesManquants({
+    labelId: label.id,
+    applicationId,
+    sert: applicationId !== null && (servies ?? []).includes(applicationId),
+    manuel: label.manuel,
+    slidesFinies: (slidesFinies.data ?? []).includes(label.id),
+    angles: angles.data ?? [],
+  });
+
   return (
     <>
       <tr
@@ -142,6 +156,8 @@ function LigneLabel({
             <Chevron className="size-3.5 shrink-0 text-muted-foreground" aria-hidden />
             <span className="size-2.5 shrink-0 rounded-full" style={{ backgroundColor: label.couleur ?? "#888" }} aria-hidden />
             <span className="truncate font-mono text-xs">{label.nom}</span>
+            {neuf && <Badge variant="destructive" size="sm" title={t("labelsPage.neufAide")}>{t("labelsPage.neuf")}</Badge>}
+            {sansAngle && <Badge variant="error" size="sm" title={t("labelsPage.anglesManquantsAide")}>{t("labelsPage.anglesManquants")}</Badge>}
           </span>
         </td>
         <td className={TD} onClick={arreter}>

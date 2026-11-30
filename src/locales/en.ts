@@ -3852,6 +3852,10 @@ export const en = {
       colBien: "STAR + GOOD",
     },
     labelsPage: {
+      neuf: "new",
+      neufAide: "Label created less than 3 days ago.",
+      anglesManquants: "angles missing",
+      anglesManquantsAide: "This label serves this application without an active placement angle. Expand the row to add one.",
       detail: {
         titre: "Performance and accounts",
         comptes: "active accounts",

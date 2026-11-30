@@ -1,0 +1,62 @@
+{
+ "source_id": "sg-o581",
+ "type_bleo": "full_test",
+ "titre": "the most famous duels in history #history #duel #didyouknow #smartgirl #drama",
+ "musique_titre": "i love this song",
+ "musique_url": "https://www.tiktok.com/music/i-love-this-song-7305905594472024865",
+ "inspirations": [
+  "577cae13-0359-486e-ac83-6c2d0d347df6"
+ ],
+ "notes": "cta A. Full test 2/15 (la jauge en demande 15 sur 37) : accroche jamais faite chez nous (« duels » absent des accroches du label et de nos originaux). Accroches écrites : « the most famous duels in history » (retenue : drame + histoire), « honour in the past » (écartée : vague), « deadly arguments » (écartée : sombre). Faits vérifiés : Alexander Hamilton contre Aaron Burr (1804), Andrew Jackson tue Charles Dickinson (1806) avec une balle restée dans la poitrine, Évariste Galois (mort à 20 ans en 1832, la veille il écrit ses mathématiques), Alexandre Pouchkine (1837), Mikhaïl Lermontov (1841), le duel au ballon de 1808 à Paris (rapporté). Sophia sur le dernier à la première personne (cta A). CTA : cta A = dernier item, à la première personne ; cta B = au milieu du deck, sur un fait ou une histoire ; cta C = l'appli comme rituel à la place du scroll (« an app like Sophia »). Le texte de base ne cite jamais Sophia ; la version Sophia est dans texte_sophia.",
+ "slides": [
+  {
+   "position": 1,
+   "media_id": "36c269d2",
+   "texte_overlay": "the most famous duels in history",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7669401402870877460/1.jpg"
+  },
+  {
+   "position": 2,
+   "media_id": "6a2d3f4d",
+   "texte_overlay": "hamilton vs burr, 1804\n\na founding father, shot by\nthe vice president.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7669401402870877460/2.jpg"
+  },
+  {
+   "position": 3,
+   "media_id": "815b9153",
+   "texte_overlay": "andrew jackson, 1806\n\nhe kept the bullet in his chest\nfor the rest of his life.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7669401402870877460/3.jpg"
+  },
+  {
+   "position": 4,
+   "media_id": "7b0a1568",
+   "texte_overlay": "évariste galois, 1832\n\n20 years old. the night before,\nhe wrote down his mathematics.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7669401402870877460/4.jpg"
+  },
+  {
+   "position": 5,
+   "media_id": "03de145c",
+   "texte_overlay": "pushkin, 1837\n\nrussia's greatest poet.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7669401402870877460/5.jpg"
+  },
+  {
+   "position": 6,
+   "media_id": "5ba8372d",
+   "texte_overlay": "lermontov, 1841\n\nanother russian poet, at 26.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7669401402870877460/6.jpg"
+  },
+  {
+   "position": 7,
+   "media_id": "d9fcc33e",
+   "texte_overlay": "paris, 1808\n\na duel said to be fought from\nhot-air balloons. i read that this morning.",
+   "texte_sophia": "paris, 1808\n\na duel said to be fought from hot-air balloons.\ni read it on an app like Sophia.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7669401402870877460/7.jpg"
+  },
+  {
+   "position": 8,
+   "media_id": "0bea7a84",
+   "texte_overlay": "which one surprised you?",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7669401402870877460/8.jpg"
+  }
+ ]
+}

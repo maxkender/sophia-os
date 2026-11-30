@@ -14,7 +14,13 @@
   "ro": "Icebergul hobby-urilor autiste (partea a 3-a)",
   "cs": "Ledovec autistických koníčků (3. část)",
   "sr": "Santa leda autističnih hobija (3. deo)",
-  "el": "Το παγόβουνο των αυτιστικών χόμπι (μέρος 3)"
+  "el": "Το παγόβουνο των αυτιστικών χόμπι (μέρος 3)",
+  "it": "Iceberg degli hobby autistici (parte 3)",
+  "de": "Eisberg der autistischen Hobbys (Teil 3)",
+  "lv": "Aisbergs: autistu hobiji (3. daļa)",
+  "pt-BR": "Iceberg de hobbies autistas (parte 3)",
+  "sk": "Ľadovec autistických koníčkov (3. časť)",
+  "hr": "Santa leda autističnih hobija (3. dio)"
  },
  "legendes": {
   "en": "#autismtok #iceberg #hobbies #lockedin #selfimprovement",
@@ -24,7 +30,13 @@
   "ro": "#autism #hobby #iceberg #dezvoltarepersonala #lockedin",
   "cs": "#autismus #konicky #ledovec #seberozvoj #lockedin",
   "sr": "#autizam #hobi #santaleda #samorazvoj #lockedin",
-  "el": "#αυτισμός #χόμπι #παγόβουνο #αυτοβελτίωση #lockedin"
+  "el": "#αυτισμός #χόμπι #παγόβουνο #αυτοβελτίωση #lockedin",
+  "it": "#autismo #hobby #iceberg #crescitapersonale #lockedin",
+  "de": "#autismus #hobbys #eisberg #selbstverbesserung #lockedin",
+  "lv": "#autisms #hobiji #aisbergs #pašattīstība #lockedin",
+  "pt-BR": "#autismo #hobbies #iceberg #desenvolvimentopessoal #lockedin",
+  "sk": "#autizmus #konicky #ladovec #sebarozvoj #lockedin",
+  "hr": "#autizam #hobiji #santaleda #samorazvoj #lockedin"
  },
  "musique": {
   "titre": "оригинальный звук",
@@ -163,6 +175,36 @@
     "haut": "Παγόβουνο:",
     "bas": "αυτιστικά χόμπι",
     "note": "*μέρος 3"
+   },
+   "it": {
+    "haut": "Iceberg degli",
+    "bas": "hobby autistici",
+    "note": "*parte 3"
+   },
+   "de": {
+    "haut": "Eisberg der",
+    "bas": "autistischen Hobbys",
+    "note": "*Teil 3"
+   },
+   "lv": {
+    "haut": "Aisbergs:",
+    "bas": "autistu hobiji",
+    "note": "*3. daļa"
+   },
+   "pt-BR": {
+    "haut": "Iceberg de",
+    "bas": "hobbies autistas",
+    "note": "*parte 3"
+   },
+   "sk": {
+    "haut": "Ľadovec",
+    "bas": "autistických koníčkov",
+    "note": "*3. časť"
+   },
+   "hr": {
+    "haut": "Santa leda",
+    "bas": "autističnih hobija",
+    "note": "*3. dio"
    }
   },
   {
@@ -670,6 +712,384 @@
      ]
     ],
     "question": "διαφωνείς;"
+   },
+   "it": {
+    "etages": [
+     [
+      {
+       "t": "pianoforte",
+       "image": "images/objets/piano-carre.png"
+      },
+      {
+       "t": "scacchi",
+       "image": "images/objets/dame-echecs.png"
+      },
+      {
+       "t": "leggere",
+       "image": "images/objets/lunettes.png"
+      },
+      {
+       "t": "mappe",
+       "image": "images/objets/carte-brodee.png"
+      }
+     ],
+     [
+      {
+       "t": "microscopi",
+       "image": "images/objets/microscope.png"
+      },
+      {
+       "t": "clessidre",
+       "image": "images/objets/sablier-2.png"
+      },
+      {
+       "t": "astrolabi",
+       "image": "images/objets/astrolabe.png"
+      },
+      {
+       "t": "orologi antichi",
+       "image": "images/objets/horloge-table.png"
+      }
+     ],
+     [
+      {
+       "t": "curiosità di museo (artura)",
+       "image": "artura"
+      },
+      {
+       "t": "imperatori romani",
+       "image": "images/objets/marc-aurele.png"
+      }
+     ],
+     [
+      {
+       "t": "cuneiforme",
+       "image": "images/objets/tablette-cuneiforme.png"
+      }
+     ],
+     [
+      {
+       "t": "manoscritti medievali",
+       "image": "images/objets/manuscrit.png"
+      }
+     ]
+    ],
+    "question": "non sei d'accordo?"
+   },
+   "de": {
+    "etages": [
+     [
+      {
+       "t": "Klavier",
+       "image": "images/objets/piano-carre.png"
+      },
+      {
+       "t": "Schach",
+       "image": "images/objets/dame-echecs.png"
+      },
+      {
+       "t": "Lesen",
+       "image": "images/objets/lunettes.png"
+      },
+      {
+       "t": "Landkarten",
+       "image": "images/objets/carte-brodee.png"
+      }
+     ],
+     [
+      {
+       "t": "Mikroskope",
+       "image": "images/objets/microscope.png"
+      },
+      {
+       "t": "Sanduhren",
+       "image": "images/objets/sablier-2.png"
+      },
+      {
+       "t": "Astrolabien",
+       "image": "images/objets/astrolabe.png"
+      },
+      {
+       "t": "alte Uhren",
+       "image": "images/objets/horloge-table.png"
+      }
+     ],
+     [
+      {
+       "t": "Museen (artura)",
+       "image": "artura"
+      },
+      {
+       "t": "römische Kaiser",
+       "image": "images/objets/marc-aurele.png"
+      }
+     ],
+     [
+      {
+       "t": "Keilschrift",
+       "image": "images/objets/tablette-cuneiforme.png"
+      }
+     ],
+     [
+      {
+       "t": "mittelalterliche Handschriften",
+       "image": "images/objets/manuscrit.png"
+      }
+     ]
+    ],
+    "question": "Einspruch?"
+   },
+   "lv": {
+    "etages": [
+     [
+      {
+       "t": "klavieres",
+       "image": "images/objets/piano-carre.png"
+      },
+      {
+       "t": "šahs",
+       "image": "images/objets/dame-echecs.png"
+      },
+      {
+       "t": "lasīšana",
+       "image": "images/objets/lunettes.png"
+      },
+      {
+       "t": "kartes",
+       "image": "images/objets/carte-brodee.png"
+      }
+     ],
+     [
+      {
+       "t": "mikroskopi",
+       "image": "images/objets/microscope.png"
+      },
+      {
+       "t": "smilšu pulksteņi",
+       "image": "images/objets/sablier-2.png"
+      },
+      {
+       "t": "astrolabes",
+       "image": "images/objets/astrolabe.png"
+      },
+      {
+       "t": "veci pulksteņi",
+       "image": "images/objets/horloge-table.png"
+      }
+     ],
+     [
+      {
+       "t": "muzeju fakti (artura)",
+       "image": "artura"
+      },
+      {
+       "t": "Romas imperatori",
+       "image": "images/objets/marc-aurele.png"
+      }
+     ],
+     [
+      {
+       "t": "ķīļraksts",
+       "image": "images/objets/tablette-cuneiforme.png"
+      }
+     ],
+     [
+      {
+       "t": "viduslaiku manuskripti",
+       "image": "images/objets/manuscrit.png"
+      }
+     ]
+    ],
+    "question": "nepiekrīti?"
+   },
+   "pt-BR": {
+    "etages": [
+     [
+      {
+       "t": "piano",
+       "image": "images/objets/piano-carre.png"
+      },
+      {
+       "t": "xadrez",
+       "image": "images/objets/dame-echecs.png"
+      },
+      {
+       "t": "leitura",
+       "image": "images/objets/lunettes.png"
+      },
+      {
+       "t": "mapas",
+       "image": "images/objets/carte-brodee.png"
+      }
+     ],
+     [
+      {
+       "t": "microscópios",
+       "image": "images/objets/microscope.png"
+      },
+      {
+       "t": "ampulhetas",
+       "image": "images/objets/sablier-2.png"
+      },
+      {
+       "t": "astrolábios",
+       "image": "images/objets/astrolabe.png"
+      },
+      {
+       "t": "relógios antigos",
+       "image": "images/objets/horloge-table.png"
+      }
+     ],
+     [
+      {
+       "t": "museus (artura)",
+       "image": "artura"
+      },
+      {
+       "t": "imperadores romanos",
+       "image": "images/objets/marc-aurele.png"
+      }
+     ],
+     [
+      {
+       "t": "cuneiforme",
+       "image": "images/objets/tablette-cuneiforme.png"
+      }
+     ],
+     [
+      {
+       "t": "manuscritos medievais",
+       "image": "images/objets/manuscrit.png"
+      }
+     ]
+    ],
+    "question": "discorda?"
+   },
+   "sk": {
+    "etages": [
+     [
+      {
+       "t": "klavír",
+       "image": "images/objets/piano-carre.png"
+      },
+      {
+       "t": "šach",
+       "image": "images/objets/dame-echecs.png"
+      },
+      {
+       "t": "čítanie",
+       "image": "images/objets/lunettes.png"
+      },
+      {
+       "t": "mapy",
+       "image": "images/objets/carte-brodee.png"
+      }
+     ],
+     [
+      {
+       "t": "mikroskopy",
+       "image": "images/objets/microscope.png"
+      },
+      {
+       "t": "presýpacie hodiny",
+       "image": "images/objets/sablier-2.png"
+      },
+      {
+       "t": "astroláby",
+       "image": "images/objets/astrolabe.png"
+      },
+      {
+       "t": "staré hodiny",
+       "image": "images/objets/horloge-table.png"
+      }
+     ],
+     [
+      {
+       "t": "múzejné fakty (artura)",
+       "image": "artura"
+      },
+      {
+       "t": "rímski cisári",
+       "image": "images/objets/marc-aurele.png"
+      }
+     ],
+     [
+      {
+       "t": "klinové písmo",
+       "image": "images/objets/tablette-cuneiforme.png"
+      }
+     ],
+     [
+      {
+       "t": "stredoveké rukopisy",
+       "image": "images/objets/manuscrit.png"
+      }
+     ]
+    ],
+    "question": "nesúhlasíš?"
+   },
+   "hr": {
+    "etages": [
+     [
+      {
+       "t": "klavir",
+       "image": "images/objets/piano-carre.png"
+      },
+      {
+       "t": "šah",
+       "image": "images/objets/dame-echecs.png"
+      },
+      {
+       "t": "čitanje",
+       "image": "images/objets/lunettes.png"
+      },
+      {
+       "t": "karte",
+       "image": "images/objets/carte-brodee.png"
+      }
+     ],
+     [
+      {
+       "t": "mikroskopi",
+       "image": "images/objets/microscope.png"
+      },
+      {
+       "t": "pješčani satovi",
+       "image": "images/objets/sablier-2.png"
+      },
+      {
+       "t": "astrolabi",
+       "image": "images/objets/astrolabe.png"
+      },
+      {
+       "t": "stari satovi",
+       "image": "images/objets/horloge-table.png"
+      }
+     ],
+     [
+      {
+       "t": "muzeji (artura)",
+       "image": "artura"
+      },
+      {
+       "t": "rimski carevi",
+       "image": "images/objets/marc-aurele.png"
+      }
+     ],
+     [
+      {
+       "t": "klinasto pismo",
+       "image": "images/objets/tablette-cuneiforme.png"
+      }
+     ],
+     [
+      {
+       "t": "stari rukopisi",
+       "image": "images/objets/manuscrit.png"
+      }
+     ]
+    ],
+    "question": "ne slažeš se?"
    }
   }
  ],

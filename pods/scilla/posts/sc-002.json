@@ -14,7 +14,13 @@
   "es": "5 cuadros que te ayudarán a ir más despacio",
   "pt-BR": "5 pinturas que vão te ajudar a desacelerar",
   "nl": "5 schilderijen die je helpen om te vertragen",
-  "pl": "5 obrazów, które pomogą ci zwolnić"
+  "pl": "5 obrazów, które pomogą ci zwolnić",
+  "tr": "Yavaşlamana yardım edecek 5 tablo",
+  "sr": "5 slika koje će ti pomoći da usporiš",
+  "cs": "5 obrazů, které ti pomůžou zpomalit",
+  "ro": "5 tablouri care te ajută să încetinești",
+  "hu": "5 festmény, ami segít lelassulni",
+  "lv": "5 gleznas, kas palīdzēs tev palēnināt tempu"
  },
  "legendes": {
   "en": "save this for the next time your brain won't slow down\n#art #paintings #slowliving #arthistory #calm",
@@ -24,7 +30,13 @@
   "es": "guárdalo para la próxima vez que tu cabeza no quiera frenar\n#arte #pintura #slowliving #historiadelarte #calma",
   "pt-BR": "salva pra próxima vez que sua cabeça não quiser desacelerar\n#arte #pintura #slowliving #historiadaarte #calma",
   "nl": "bewaar dit voor de volgende keer dat je hoofd niet tot rust komt\n#kunst #schilderijen #slowliving #kunstgeschiedenis #rust",
-  "pl": "zapisz na następny raz, gdy głowa nie chce zwolnić\n#sztuka #malarstwo #slowliving #historiasztuki #spokój"
+  "pl": "zapisz na następny raz, gdy głowa nie chce zwolnić\n#sztuka #malarstwo #slowliving #historiasztuki #spokój",
+  "tr": "beynin yavaşlamak bilmediğinde bakmak için kaydet\n#sanat #tablolar #slowliving #sanattarihi #sakinlik",
+  "sr": "sačuvaj ovo za sledeći put kad ti mozak ne bude hteo da uspori\n#umetnost #slike #slowliving #istorijaumetnosti #mir",
+  "cs": "ulož si to na chvíli, kdy tvoje hlava nebude chtít zpomalit\n#umění #obrazy #slowliving #dějinyumění #klid",
+  "ro": "salvează asta pentru data viitoare când mintea ta nu vrea să încetinească\n#artă #picturi #slowliving #istoriaartei #calm",
+  "hu": "mentsd el arra az esetre, ha legközelebb nem tud lelassulni az agyad\n#művészet #festmények #slowliving #művészettörténet #nyugalom",
+  "lv": "saglabā šo nākamajai reizei, kad smadzenes negrib bremzēt\n#māksla #gleznas #slowliving #mākslasvēsture #miers"
  },
  "musique": {
   "titre": "Doo Wop",
@@ -171,6 +183,24 @@
    },
    "pl": {
     "titre": "5 obrazów, które pomogą ci {zwolnić}"
+   },
+   "tr": {
+    "titre": "{Yavaşlamana} yardım edecek 5 tablo"
+   },
+   "sr": {
+    "titre": "5 slika koje će ti pomoći da {usporiš}"
+   },
+   "cs": {
+    "titre": "5 obrazů, které ti pomůžou {zpomalit}"
+   },
+   "ro": {
+    "titre": "5 tablouri care te ajută {să încetinești}"
+   },
+   "hu": {
+    "titre": "5 festmény, ami segít {lelassulni}"
+   },
+   "lv": {
+    "titre": "5 gleznas, kas palīdzēs tev {palēnināt tempu}"
    }
   },
   {
@@ -207,6 +237,30 @@
    "pl": {
     "titre": "Światło księżyca, Strandgade 30",
     "texte": "Pusty pokój, zamknięte drzwi, księżycowe światło na podłodze. Hammershøi raz za razem malował pokoje własnego mieszkania. Nic się tu nie dzieje i właśnie o to chodzi."
+   },
+   "tr": {
+    "titre": "Ay Işığı, Strandgade 30",
+    "texte": "Boş bir oda, kapalı bir kapı, yerde ay ışığı. Hammershøi kendi evinin odalarını tekrar tekrar resmetti. Burada hiçbir şey olmuyor, mesele de bu."
+   },
+   "sr": {
+    "titre": "Mesečina, Strandgade 30",
+    "texte": "Prazna soba, zatvorena vrata, mesečina na podu. Hamershoj je iznova slikao sobe sopstvenog doma. Ovde se ništa ne dešava, i u tome je poenta."
+   },
+   "cs": {
+    "titre": "Měsíční svit, Strandgade 30",
+    "texte": "Prázdný pokoj, zavřené dveře, měsíční světlo na podlaze. Hammershøi maloval pokoje svého domova pořád dokola. Nic se tu neděje, a o to právě jde."
+   },
+   "ro": {
+    "titre": "Lumina lunii, Strandgade 30",
+    "texte": "O cameră goală, o ușă închisă, lumina lunii pe podea. Hammershøi a pictat iar și iar camerele propriei case. Aici nu se întâmplă nimic, și tocmai asta e ideea."
+   },
+   "hu": {
+    "titre": "Holdfény, Strandgade 30",
+    "texte": "Üres szoba, csukott ajtó, holdfény a padlón. Hammershøi újra és újra a saját otthona szobáit festette. Itt semmi sem történik, és pont ez a lényeg."
+   },
+   "lv": {
+    "titre": "Mēnessgaisma, Strandgade 30",
+    "texte": "Tukša istaba, aizvērtas durvis, mēnessgaisma uz grīdas. Hammershēi atkal un atkal gleznoja savas mājas istabas. Te nekas nenotiek, un tieši tas ir galvenais."
    }
   },
   {
@@ -243,6 +297,30 @@
    "pl": {
     "titre": "Bańki mydlane",
     "texte": "Chłopak wstrzymuje oddech, żeby bańka nie pękła. Dziecko zerka znad parapetu. Cały obraz to jedna sekunda, rozciągnięta w czasie."
+   },
+   "tr": {
+    "titre": "Sabun Köpükleri",
+    "texte": "Genç bir adam köpük patlamasın diye nefesini tutuyor. Bir çocuk izlemek için pervazın üstünden bakıyor. Tüm tablo, uzatılmış tek bir saniye."
+   },
+   "sr": {
+    "titre": "Mehurići sapunice",
+    "texte": "Mladić zadržava dah da mehur ne pukne. Dete viri preko ivice da gleda. Cela slika je jedna sekunda, razvučena."
+   },
+   "cs": {
+    "titre": "Mýdlové bubliny",
+    "texte": "Mladík zadržuje dech, aby bublina nepraskla. Dítě nakukuje přes římsu a dívá se. Celý obraz je jedna roztažená vteřina."
+   },
+   "ro": {
+    "titre": "Baloane de săpun",
+    "texte": "Un tânăr își ține respirația ca balonul să nu se spargă. Un copil trage cu ochiul peste pervaz. Tot tabloul e o singură secundă, întinsă."
+   },
+   "hu": {
+    "titre": "Szappanbuborékok",
+    "texte": "Egy fiatalember visszatartja a lélegzetét, hogy ne pattanjon el a buborék. Egy gyerek kikukucskál a párkány mögül. Az egész kép egyetlen, kinyújtott másodperc."
+   },
+   "lv": {
+    "titre": "Ziepju burbuļi",
+    "texte": "Jauns vīrietis aiztur elpu, lai burbulis nepārplīstu. Bērns paskatās pāri malai. Visa glezna ir viena sekunde, izstiepta garumā."
    }
   },
   {
@@ -279,6 +357,30 @@
    "pl": {
     "titre": "Pole pszenicy z cyprysami",
     "texte": "Podążaj za wiatrem: pszenica, cyprys i chmury uginają się w tę samą stronę. Artura daje mi codziennie jeden obraz i historię, która za nim stoi. Dziesięć spokojnych minut."
+   },
+   "tr": {
+    "titre": "Servili Buğday Tarlası",
+    "texte": "Rüzgârı takip et: buğday, servi ve bulutlar aynı yöne eğiliyor. Artura bana her gün bir tablo ve arkasındaki hikâyeyi veriyor. On sakin dakika."
+   },
+   "sr": {
+    "titre": "Žitno polje sa čempresima",
+    "texte": "Prati vetar: žito, čempres i oblaci savijaju se na istu stranu. Artura mi svaki dan daje jednu sliku i priču iza nje. Deset mirnih minuta."
+   },
+   "cs": {
+    "titre": "Pšeničné pole s cypřiši",
+    "texte": "Sleduj vítr: pšenice, cypřiš i mraky se ohýbají stejným směrem. Artura mi každý den dává jeden obraz a příběh za ním. Deset klidných minut."
+   },
+   "ro": {
+    "titre": "Lan de grâu cu chiparoși",
+    "texte": "Urmărește vântul: grâul, chiparosul și norii se îndoaie toți în aceeași direcție. Artura îmi dă un tablou pe zi și povestea din spatele lui. Zece minute de liniște."
+   },
+   "hu": {
+    "titre": "Búzamező ciprusokkal",
+    "texte": "Kövesd a szelet: a búza, a ciprus és a felhők mind egy irányba hajlanak. Az Artura minden nap ad egy festményt és a mögötte lévő történetet. Tíz csendes perc."
+   },
+   "lv": {
+    "titre": "Kviešu lauks ar cipresēm",
+    "texte": "Seko vējam: kvieši, cipreses un mākoņi liecas uz vienu pusi. Artura man katru dienu dod vienu gleznu un tās stāstu. Desmit mierīgas minūtes."
    }
   },
   {
@@ -315,6 +417,30 @@
    "pl": {
     "titre": "Kobieta idąca w śniegu",
     "texte": "Jedna postać, jeden parasol i dużo pustego jedwabiu. Hiroshige zostawia większość zwoju jasną i pustą, więc śnieg niemal słychać."
+   },
+   "tr": {
+    "titre": "Karda Yürüyen Kadın",
+    "texte": "Tek bir figür, tek bir şemsiye ve bolca boş ipek. Hiroshige rulonun çoğunu soluk ve çıplak bırakıyor, karı neredeyse duyuyorsun."
+   },
+   "sr": {
+    "titre": "Žena koja hoda po snegu",
+    "texte": "Jedna figura, jedan kišobran i mnogo prazne svile. Hirošige veći deo svitka ostavlja bledim i praznim, pa skoro možeš da čuješ sneg."
+   },
+   "cs": {
+    "titre": "Žena kráčející ve sněhu",
+    "texte": "Jedna postava, jeden deštník a spousta prázdného hedvábí. Hiroshige nechává většinu svitku bledou a holou, takže skoro slyšíš sníh."
+   },
+   "ro": {
+    "titre": "Femeie mergând prin zăpadă",
+    "texte": "O siluetă, o umbrelă și multă mătase goală. Hiroshige lasă aproape tot sulul palid și gol, încât aproape auzi zăpada."
+   },
+   "hu": {
+    "titre": "Hóban sétáló nő",
+    "texte": "Egy alak, egy esernyő és rengeteg üres selyem. Hiroshige a tekercs nagy részét halványan, csupaszon hagyja, így szinte hallod a havat."
+   },
+   "lv": {
+    "titre": "Sieviete, kas iet pa sniegu",
+    "texte": "Viena figūra, viens lietussargs un daudz tukša zīda. Hirosige lielāko daļu tīstokļa atstāj bālu un tukšu, tāpēc gandrīz var dzirdēt sniegu."
    }
   },
   {
@@ -351,6 +477,30 @@
    "pl": {
     "titre": "Góra Sainte-Victoire",
     "texte": "Cézanne latami malował tę samą górę, raz za razem. Ten sam widok, nigdy ten sam obraz. Zwolnić to po prostu jeszcze nie skończyć patrzeć."
+   },
+   "tr": {
+    "titre": "Sainte-Victoire Dağı",
+    "texte": "Cézanne yıllarca aynı dağı tekrar tekrar resmetti. Aynı manzara, hiç aynı olmayan tablo. Yavaşlamak, bakmayı henüz bitirmediğin anlamına gelir."
+   },
+   "sr": {
+    "titre": "Planina Sent-Viktoar",
+    "texte": "Sezan je godinama iznova slikao istu ovu planinu. Isti pogled, nikad ista slika. Usporiti samo znači da gledanje još nije gotovo."
+   },
+   "cs": {
+    "titre": "Hora Sainte-Victoire",
+    "texte": "Cézanne maloval tutéž horu celé roky pořád dokola. Stejný výhled, nikdy stejný obraz. Zpomalit znamená jen to, že s díváním ještě nekončíš."
+   },
+   "ro": {
+    "titre": "Muntele Sainte-Victoire",
+    "texte": "Cézanne a pictat același munte iar și iar, ani la rând. Aceeași priveliște, niciodată același tablou. A încetini înseamnă doar că n-ai terminat încă de privit."
+   },
+   "hu": {
+    "titre": "A Sainte-Victoire-hegy",
+    "texte": "Cézanne éveken át újra és újra ugyanezt a hegyet festette. Ugyanaz a látvány, sosem ugyanaz a kép. Lelassulni annyi, mint: még nem végeztél a nézéssel."
+   },
+   "lv": {
+    "titre": "Sentviktuāras kalns",
+    "texte": "Sezans gadiem ilgi atkal un atkal gleznoja šo pašu kalnu. Tas pats skats, nekad tā pati glezna. Palēnināt tempu nozīmē tikai to, ka skatīšanās vēl nav galā."
    }
   }
  ]

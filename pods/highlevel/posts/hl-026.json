@@ -1,0 +1,839 @@
+{
+  "id": "hl-026",
+  "type_bleo": "full_test",
+  "source": {
+    "url": "https://www.tiktok.com/@highlevelgame_/photo/7687701353061387522",
+    "vues": 3800000,
+    "publie_le": "2026-09-20",
+    "accroche": "HOW TO TEXT LIKE A MAN NOT A BOY."
+  },
+  "musique": {
+    "titre": "M83 Solitude",
+    "url": "https://www.tiktok.com/music/M83-Solitude-7116098620134394625"
+  },
+  "notes": "Full test (accroche jamais faite chez nous). Preuve de format : « HOW TO TEXT LIKE A MAN NOT A BOY. » (3,8 M), gabarit « Instead of: / Say: ». Accroche neuve « WHAT TO TEXT HER WHEN YOU MISS HER. ». Carte Artura (4) : « Send her something you saw. », Courbet, The Fishing Boat (The Met 436012), LOGO d'Artura ; cta B. Fait vérifié : peint en 1865 (fiche du Met). Routine du 30/11. En 14 langues : en, el, es-419, it, hu, sr (latin), pt-BR, es, ro, de, tr, lv, cs, sk (les 6 dernières prêtes pour leurs comptes à venir).",
+  "oeuvres": {
+    "images/oeuvres/courbet-barque.jpg": {
+      "musee": "The Met",
+      "id": "436012",
+      "titre": "The Fishing Boat",
+      "artiste": "Gustave Courbet",
+      "date": "1865",
+      "url": "https://www.metmuseum.org/art/collection/search/436012"
+    }
+  },
+  "titre": {
+    "en": "What to text her when you miss her.",
+    "el": "Τι να της γράψεις όταν σου λείπει.",
+    "es-419": "Qué escribirle cuando la extrañas.",
+    "it": "Cosa scriverle quando ti manca.",
+    "hu": "Mit írj neki, ha hiányzik.",
+    "sr": "Šta da joj pišeš kad ti nedostaje.",
+    "pt-BR": "O que mandar quando sente saudade dela.",
+    "ro": "Ce să-i scrii când îți e dor de ea.",
+    "de": "Was du ihr schreibst, wenn du sie vermisst.",
+    "tr": "Onu özlediğinde ne yazmalı.",
+    "lv": "Ko viņai rakstīt, kad tu ilgojies.",
+    "cs": "Co jí napsat, když ti chybí.",
+    "sk": "Čo jej napísať, keď ti chýba.",
+    "es": "Qué escribirle cuando la echas de menos."
+  },
+  "legendes": {
+    "en": "#textingadvice #relationshipadvice #tipsformen ",
+    "el": "#συμβουλές #σχέσεις #ραντεβού #άντρες ",
+    "es-419": "#consejosdecitas #consejosparahombres #atraccion ",
+    "it": "#consiglidiappuntamento #consigliperuomini #attrazione ",
+    "hu": "#randitippek #tanácsokférfiaknak #vonzalom ",
+    "sr": "#savetizamuškarce #veze #zavođenje ",
+    "pt-BR": "#dicasdeencontro #dicasparahomens #conquista ",
+    "ro": "#sfaturipentrubarbati #relatii #intalniri ",
+    "de": "#datingtipps #tippsfürmänner #beziehung ",
+    "tr": "#ilişkitavsiyeleri #erkeklereöneriler #flört ",
+    "lv": "#attiecības #padomivīriešiem #randiņi ",
+    "cs": "#vztahy #radyprochlapy #randění ",
+    "sk": "#vztahy #radyprechlapov #randenie ",
+    "es": "#consejosdecitas #consejosparahombres #ligar "
+  },
+  "slides": [
+    {
+      "type": "couverture",
+      "en": {
+        "titre": "WHAT TO TEXT HER\nWHEN YOU\nMISS HER."
+      },
+      "el": {
+        "titre": "ΤΙ ΝΑ ΤΗΣ ΓΡΑΨΕΙΣ\nΟΤΑΝ ΣΟΥ\nΛΕΙΠΕΙ."
+      },
+      "es-419": {
+        "titre": "QUÉ ESCRIBIRLE\nCUANDO LA\nEXTRAÑAS."
+      },
+      "it": {
+        "titre": "COSA SCRIVERLE\nQUANDO\nTI MANCA."
+      },
+      "hu": {
+        "titre": "MIT ÍRJ NEKI,\nHA HIÁNYZIK."
+      },
+      "sr": {
+        "titre": "ŠTA DA JOJ PIŠEŠ\nKAD TI\nNEDOSTAJE."
+      },
+      "pt-BR": {
+        "titre": "O QUE MANDAR\nQUANDO SENTE\nSAUDADE DELA."
+      },
+      "ro": {
+        "titre": "CE SĂ-I SCRII\nCÂND ÎȚI\nE DOR DE EA."
+      },
+      "de": {
+        "titre": "WAS DU IHR\nSCHREIBST, WENN\nDU SIE VERMISST."
+      },
+      "tr": {
+        "titre": "ONU ÖZLEDİĞİNDE\nNE YAZMALI."
+      },
+      "lv": {
+        "titre": "KO VIŅAI\nRAKSTĪT, KAD\nTU ILGOJIES."
+      },
+      "cs": {
+        "titre": "CO JÍ NAPSAT,\nKDYŽ TI\nCHYBÍ."
+      },
+      "sk": {
+        "titre": "ČO JEJ NAPÍSAŤ,\nKEĎ TI\nCHÝBA."
+      },
+      "es": {
+        "titre": "QUÉ ESCRIBIRLE\nCUANDO LA ECHAS\nDE MENOS."
+      }
+    },
+    {
+      "type": "conseil",
+      "en": {
+        "titre": "In the middle of the day.",
+        "paragraphes": [
+          "**Instead of:**\n“I miss you so much it hurts.”",
+          "**Say:**\n“Just walked past our café.\nMade me smile.”"
+        ]
+      },
+      "el": {
+        "titre": "Μέσα στη μέρα.",
+        "paragraphes": [
+          "**Αντί για:**\n«Μου λείπεις τόσο που πονάω.»",
+          "**Πες:**\n«Μόλις πέρασα από το καφέ μας. Χαμογέλασα.»"
+        ]
+      },
+      "es-419": {
+        "titre": "A mitad del día.",
+        "paragraphes": [
+          "**En vez de:**\n“Te extraño tanto que duele.”",
+          "**Dile:**\n“Acabo de pasar por nuestro café. Me hizo sonreír.”"
+        ]
+      },
+      "it": {
+        "titre": "A metà giornata.",
+        "paragraphes": [
+          "**Invece di:**\n“Mi manchi così tanto che fa male.”",
+          "**Scrivi:**\n“Sono appena passato davanti al nostro bar. Mi hai fatto sorridere.”"
+        ]
+      },
+      "hu": {
+        "titre": "Napközben.",
+        "paragraphes": [
+          "**Ne ezt:**\n„Annyira hiányzol, hogy fáj.”",
+          "**Hanem ezt:**\n„Most mentem el a kávézónk előtt. Elmosolyodtam.”"
+        ]
+      },
+      "sr": {
+        "titre": "Usred dana.",
+        "paragraphes": [
+          "**Umesto:**\n„Toliko mi nedostaješ da boli.”",
+          "**Napiši:**\n„Upravo sam prošao pored našeg kafića. Nasmejao sam se.”"
+        ]
+      },
+      "pt-BR": {
+        "titre": "No meio do dia.",
+        "paragraphes": [
+          "**Em vez de:**\n“Tô com tanta saudade que dói.”",
+          "**Mande:**\n“Acabei de passar no nosso café. Me fez sorrir.”"
+        ]
+      },
+      "ro": {
+        "titre": "În mijlocul zilei.",
+        "paragraphes": [
+          "**În loc de:**\n„Mi-e atât de dor de tine că doare.”",
+          "**Scrie:**\n„Tocmai am trecut pe lângă cafeneaua noastră. Am zâmbit.”"
+        ]
+      },
+      "de": {
+        "titre": "Mitten am Tag.",
+        "paragraphes": [
+          "**Statt:**\n„Ich vermisse dich so sehr, dass es wehtut.“",
+          "**Schreib:**\n„Bin gerade an unserem Café vorbei. Musste lächeln.“"
+        ]
+      },
+      "tr": {
+        "titre": "Günün ortasında.",
+        "paragraphes": [
+          "**Yazma:**\n“Seni o kadar özledim ki canım acıyor.”",
+          "**Yaz:**\n“Az önce kafemizin önünden geçtim. Gülümsedim.”"
+        ]
+      },
+      "lv": {
+        "titre": "Dienas vidū.",
+        "paragraphes": [
+          "**Nevis:**\n„Man tevis tik ļoti pietrūkst, ka sāp.”",
+          "**Raksti:**\n„Tikko pagāju garām mūsu kafejnīcai. Pasmaidīju.”"
+        ]
+      },
+      "cs": {
+        "titre": "Uprostřed dne.",
+        "paragraphes": [
+          "**Místo:**\n„Tolik mi chybíš, že to bolí.“",
+          "**Napiš:**\n„Zrovna jsem šel kolem naší kavárny. Musel jsem se usmát.“"
+        ]
+      },
+      "sk": {
+        "titre": "Uprostred dňa.",
+        "paragraphes": [
+          "**Namiesto:**\n„Tak veľmi mi chýbaš, že to bolí.“",
+          "**Napíš:**\n„Práve som išiel okolo našej kaviarne. Musel som sa usmiať.“"
+        ]
+      },
+      "es": {
+        "titre": "A mitad del día.",
+        "paragraphes": [
+          "**En vez de:**\n“Te echo de menos tanto que duele.”",
+          "**Dile:**\n“Acabo de pasar por nuestro café. Me hizo sonreír.”"
+        ]
+      }
+    },
+    {
+      "type": "conseil",
+      "en": {
+        "titre": "When she's busy.",
+        "paragraphes": [
+          "**Instead of:**\n“You never have time for me anymore.”",
+          "**Say:**\n“Can't wait to see you\nthis weekend.”"
+        ]
+      },
+      "el": {
+        "titre": "Όταν είναι απασχολημένη.",
+        "paragraphes": [
+          "**Αντί για:**\n«Δεν έχεις ποτέ πια χρόνο για μένα.»",
+          "**Πες:**\n«Ανυπομονώ να σε δω το Σαββατοκύριακο.»"
+        ]
+      },
+      "es-419": {
+        "titre": "Cuando está ocupada.",
+        "paragraphes": [
+          "**En vez de:**\n“Ya nunca tienes tiempo para mí.”",
+          "**Dile:**\n“Tengo ganas de verte este fin de semana.”"
+        ]
+      },
+      "it": {
+        "titre": "Quando è impegnata.",
+        "paragraphes": [
+          "**Invece di:**\n“Non hai mai più tempo per me.”",
+          "**Scrivi:**\n“Non vedo l'ora di vederti nel weekend.”"
+        ]
+      },
+      "hu": {
+        "titre": "Ha elfoglalt.",
+        "paragraphes": [
+          "**Ne ezt:**\n„Már sosincs rám időd.”",
+          "**Hanem ezt:**\n„Alig várom, hogy hétvégén lássalak.”"
+        ]
+      },
+      "sr": {
+        "titre": "Kad je zauzeta.",
+        "paragraphes": [
+          "**Umesto:**\n„Više nikad nemaš vremena za mene.”",
+          "**Napiši:**\n„Jedva čekam da te vidim za vikend.”"
+        ]
+      },
+      "pt-BR": {
+        "titre": "Quando ela está ocupada.",
+        "paragraphes": [
+          "**Em vez de:**\n“Você nunca mais tem tempo pra mim.”",
+          "**Mande:**\n“Não vejo a hora de te ver no fim de semana.”"
+        ]
+      },
+      "ro": {
+        "titre": "Când e ocupată.",
+        "paragraphes": [
+          "**În loc de:**\n„Nu mai ai niciodată timp pentru mine.”",
+          "**Scrie:**\n„Abia aștept să te văd în weekend.”"
+        ]
+      },
+      "de": {
+        "titre": "Wenn sie beschäftigt ist.",
+        "paragraphes": [
+          "**Statt:**\n„Du hast nie mehr Zeit für mich.“",
+          "**Schreib:**\n„Ich freu mich so auf dich am Wochenende.“"
+        ]
+      },
+      "tr": {
+        "titre": "Meşgul olduğunda.",
+        "paragraphes": [
+          "**Yazma:**\n“Artık bana hiç vaktin yok.”",
+          "**Yaz:**\n“Hafta sonu seni görmek için sabırsızlanıyorum.”"
+        ]
+      },
+      "lv": {
+        "titre": "Kad viņa ir aizņemta.",
+        "paragraphes": [
+          "**Nevis:**\n„Tev nekad vairs nav laika man.”",
+          "**Raksti:**\n„Nevaru sagaidīt, kad tevi redzēšu nedēļas nogalē.”"
+        ]
+      },
+      "cs": {
+        "titre": "Když nemá čas.",
+        "paragraphes": [
+          "**Místo:**\n„Ty už na mě nikdy nemáš čas.“",
+          "**Napiš:**\n„Těším se, až tě o víkendu uvidím.“"
+        ]
+      },
+      "sk": {
+        "titre": "Keď nemá čas.",
+        "paragraphes": [
+          "**Namiesto:**\n„Ty už na mňa nikdy nemáš čas.“",
+          "**Napíš:**\n„Teším sa, keď ťa cez víkend uvidím.“"
+        ]
+      },
+      "es": {
+        "titre": "Cuando está ocupada.",
+        "paragraphes": [
+          "**En vez de:**\n“Ya nunca tienes tiempo para mí.”",
+          "**Dile:**\n“Tengo ganas de verte este fin de semana.”"
+        ]
+      }
+    },
+    {
+      "type": "artura",
+      "image": "images/oeuvres/courbet-barque.jpg",
+      "en": {
+        "titre": "Send her something you saw.",
+        "avant": [
+          "**Instead of:** “miss u”",
+          "**Say:** “Courbet painted this boat\nin 1865. Made me think of you.”"
+        ],
+        "apres": [
+          "Artura gives me one artwork a day\nand the story behind it.",
+          "Ten minutes, and you're the most\ninteresting man in the room."
+        ]
+      },
+      "el": {
+        "titre": "Στείλε της κάτι που είδες.",
+        "avant": [
+          "**Αντί για:** «λείπεις»",
+          "**Πες:** «Ο Κουρμπέ ζωγράφισε αυτή τη βάρκα το 1865. Σε σκέφτηκα.»"
+        ],
+        "apres": [
+          "Το Artura μου δίνει ένα έργο τη μέρα και την ιστορία του.",
+          "Δέκα λεπτά, και είσαι ο πιο ενδιαφέρων άντρας στο δωμάτιο."
+        ]
+      },
+      "es-419": {
+        "titre": "Mándale algo que viste.",
+        "avant": [
+          "**En vez de:** “te extraño”",
+          "**Dile:** “Courbet pintó esta barca en 1865. Me acordé de ti.”"
+        ],
+        "apres": [
+          "Artura me da una obra al día y su historia.",
+          "Diez minutos, y eres el hombre más interesante del lugar."
+        ]
+      },
+      "it": {
+        "titre": "Mandale qualcosa che hai visto.",
+        "avant": [
+          "**Invece di:** “mi manchi”",
+          "**Scrivi:** “Courbet ha dipinto questa barca nel 1865. Ho pensato a te.”"
+        ],
+        "apres": [
+          "Artura mi dà un'opera al giorno e la sua storia.",
+          "Dieci minuti, e sei l'uomo più interessante della stanza."
+        ]
+      },
+      "hu": {
+        "titre": "Küldj neki valamit, amit láttál.",
+        "avant": [
+          "**Ne ezt:** „hiányzol”",
+          "**Hanem ezt:** „Courbet festette 1865-ben. Rád gondoltam.”"
+        ],
+        "apres": [
+          "Az Artura naponta ad egy műalkotást és a történetét.",
+          "Tíz perc, és te vagy a legérdekesebb férfi a teremben."
+        ]
+      },
+      "sr": {
+        "titre": "Pošalji joj nešto što si video.",
+        "avant": [
+          "**Umesto:** „nedostaješ”",
+          "**Napiši:** „Kurbe je naslikao ovaj čamac 1865. Setio sam se tebe.”"
+        ],
+        "apres": [
+          "Artura mi daje jedno delo dnevno i njegovu priču.",
+          "Deset minuta, i ti si najzanimljiviji muškarac u sobi."
+        ]
+      },
+      "pt-BR": {
+        "titre": "Mande algo que você viu.",
+        "avant": [
+          "**Em vez de:** “sdds”",
+          "**Mande:** “Courbet pintou este barco em 1865. Lembrei de você.”"
+        ],
+        "apres": [
+          "O Artura me dá uma obra por dia e a história dela.",
+          "Dez minutos, e você é o homem mais interessante da sala."
+        ]
+      },
+      "ro": {
+        "titre": "Trimite-i ceva ce ai văzut.",
+        "avant": [
+          "**În loc de:** „mi-e dor”",
+          "**Scrie:** „Courbet a pictat barca asta în 1865. M-am gândit la tine.”"
+        ],
+        "apres": [
+          "Artura îmi dă o operă pe zi și povestea ei.",
+          "Zece minute, și ești cel mai interesant bărbat din cameră."
+        ]
+      },
+      "de": {
+        "titre": "Schick ihr, was du gesehen hast.",
+        "avant": [
+          "**Statt:** „vermiss dich“",
+          "**Schreib:** „Courbet hat dieses Boot 1865 gemalt. Musste an dich denken.“"
+        ],
+        "apres": [
+          "Artura gibt mir jeden Tag ein Kunstwerk und seine Geschichte.",
+          "Zehn Minuten, und du bist der interessanteste Mann im Raum."
+        ]
+      },
+      "tr": {
+        "titre": "Gördüğün bir şeyi gönder.",
+        "avant": [
+          "**Yazma:** “özledim”",
+          "**Yaz:** “Courbet bu tekneyi 1865'te resmetmiş. Aklıma sen geldin.”"
+        ],
+        "apres": [
+          "Artura bana her gün bir eser ve hikâyesini veriyor.",
+          "On dakika, ve odadaki en ilginç adam sensin."
+        ]
+      },
+      "lv": {
+        "titre": "Nosūti kaut ko, ko redzēji.",
+        "avant": [
+          "**Nevis:** „pietrūksti”",
+          "**Raksti:** „Kurbē to uzgleznoja 1865. gadā. Iedomājos par tevi.”"
+        ],
+        "apres": [
+          "Artura man katru dienu dod vienu mākslas darbu un tā stāstu.",
+          "Desmit minūtes, un tu esi interesantākais vīrietis telpā."
+        ]
+      },
+      "cs": {
+        "titre": "Pošli jí něco, co jsi viděl.",
+        "avant": [
+          "**Místo:** „chybíš“",
+          "**Napiš:** „Courbet ji namaloval v roce 1865. Vzpomněl jsem si na tebe.“"
+        ],
+        "apres": [
+          "Artura mi každý den dá jedno umělecké dílo a jeho příběh.",
+          "Deset minut, a jsi nejzajímavější chlap v místnosti."
+        ]
+      },
+      "sk": {
+        "titre": "Pošli jej niečo, čo si videl.",
+        "avant": [
+          "**Namiesto:** „chýbaš“",
+          "**Napíš:** „Courbet ju namaľoval v roku 1865. Spomenul som si na teba.“"
+        ],
+        "apres": [
+          "Artura mi každý deň dá jedno umelecké dielo a jeho príbeh.",
+          "Desať minút, a si najzaujímavejší chlap v miestnosti."
+        ]
+      },
+      "es": {
+        "titre": "Mándale algo que has visto.",
+        "avant": [
+          "**En vez de:** “te echo de menos”",
+          "**Dile:** “Courbet pintó esta barca en 1865. Me he acordado de ti.”"
+        ],
+        "apres": [
+          "Artura me da una obra al día y su historia.",
+          "Diez minutos, y eres el hombre más interesante del lugar."
+        ]
+      }
+    },
+    {
+      "type": "conseil",
+      "en": {
+        "titre": "At night.",
+        "paragraphes": [
+          "**Instead of:**\nTen messages in a row.",
+          "**Say:**\n“Goodnight. I'll call you tomorrow.”"
+        ]
+      },
+      "el": {
+        "titre": "Το βράδυ.",
+        "paragraphes": [
+          "**Αντί για:**\nΔέκα μηνύματα στη σειρά.",
+          "**Πες:**\n«Καληνύχτα. Αύριο σε παίρνω τηλέφωνο.»"
+        ]
+      },
+      "es-419": {
+        "titre": "En la noche.",
+        "paragraphes": [
+          "**En vez de:**\nDiez mensajes seguidos.",
+          "**Dile:**\n“Buenas noches. Mañana te llamo.”"
+        ]
+      },
+      "it": {
+        "titre": "La sera.",
+        "paragraphes": [
+          "**Invece di:**\nDieci messaggi di fila.",
+          "**Scrivi:**\n“Buonanotte. Domani ti chiamo.”"
+        ]
+      },
+      "hu": {
+        "titre": "Este.",
+        "paragraphes": [
+          "**Ne ezt:**\nTíz üzenet egymás után.",
+          "**Hanem ezt:**\n„Jó éjt. Holnap felhívlak.”"
+        ]
+      },
+      "sr": {
+        "titre": "Uveče.",
+        "paragraphes": [
+          "**Umesto:**\nDeset poruka zaredom.",
+          "**Napiši:**\n„Laku noć. Sutra te zovem.”"
+        ]
+      },
+      "pt-BR": {
+        "titre": "À noite.",
+        "paragraphes": [
+          "**Em vez de:**\nDez mensagens seguidas.",
+          "**Mande:**\n“Boa noite. Amanhã te ligo.”"
+        ]
+      },
+      "ro": {
+        "titre": "Seara.",
+        "paragraphes": [
+          "**În loc de:**\nZece mesaje la rând.",
+          "**Scrie:**\n„Noapte bună. Mâine te sun.”"
+        ]
+      },
+      "de": {
+        "titre": "Am Abend.",
+        "paragraphes": [
+          "**Statt:**\nZehn Nachrichten am Stück.",
+          "**Schreib:**\n„Gute Nacht. Morgen ruf ich dich an.“"
+        ]
+      },
+      "tr": {
+        "titre": "Gece.",
+        "paragraphes": [
+          "**Yazma:**\nArt arda on mesaj.",
+          "**Yaz:**\n“İyi geceler. Yarın seni ararım.”"
+        ]
+      },
+      "lv": {
+        "titre": "Vakarā.",
+        "paragraphes": [
+          "**Nevis:**\nDesmit ziņas pēc kārtas.",
+          "**Raksti:**\n„Ar labu nakti. Rīt tev piezvanīšu.”"
+        ]
+      },
+      "cs": {
+        "titre": "Večer.",
+        "paragraphes": [
+          "**Místo:**\nDeset zpráv za sebou.",
+          "**Napiš:**\n„Dobrou noc. Zítra ti zavolám.“"
+        ]
+      },
+      "sk": {
+        "titre": "Večer.",
+        "paragraphes": [
+          "**Namiesto:**\nDesať správ za sebou.",
+          "**Napíš:**\n„Dobrú noc. Zajtra ti zavolám.“"
+        ]
+      },
+      "es": {
+        "titre": "Por la noche.",
+        "paragraphes": [
+          "**En vez de:**\nDiez mensajes seguidos.",
+          "**Dile:**\n“Buenas noches. Mañana te llamo.”"
+        ]
+      }
+    },
+    {
+      "type": "conseil",
+      "en": {
+        "titre": "When you see her again.",
+        "paragraphes": [
+          "**Instead of:**\n“Finally! Where have you been?”",
+          "**Say:**\nNothing at first.\nJust a long hug."
+        ]
+      },
+      "el": {
+        "titre": "Όταν την ξαναδείς.",
+        "paragraphes": [
+          "**Αντί για:**\n«Επιτέλους! Πού χάθηκες;»",
+          "**Πες:**\nΤίποτα στην αρχή. Μόνο μια μεγάλη αγκαλιά."
+        ]
+      },
+      "es-419": {
+        "titre": "Cuando la vuelvas a ver.",
+        "paragraphes": [
+          "**En vez de:**\n“¡Por fin! ¿Dónde estabas?”",
+          "**Dile:**\nNada al principio. Solo un abrazo largo."
+        ]
+      },
+      "it": {
+        "titre": "Quando la rivedi.",
+        "paragraphes": [
+          "**Invece di:**\n“Finalmente! Dov'eri finita?”",
+          "**Scrivi:**\nNiente all'inizio. Solo un lungo abbraccio."
+        ]
+      },
+      "hu": {
+        "titre": "Amikor újra látod.",
+        "paragraphes": [
+          "**Ne ezt:**\n„Végre! Hol voltál?”",
+          "**Hanem ezt:**\nElőször semmit. Csak egy hosszú ölelés."
+        ]
+      },
+      "sr": {
+        "titre": "Kad je ponovo vidiš.",
+        "paragraphes": [
+          "**Umesto:**\n„Konačno! Gde si bila?”",
+          "**Napiši:**\nNišta za početak. Samo dug zagrljaj."
+        ]
+      },
+      "pt-BR": {
+        "titre": "Quando você reencontrar ela.",
+        "paragraphes": [
+          "**Em vez de:**\n“Finalmente! Onde você tava?”",
+          "**Mande:**\nNada no começo. Só um abraço longo."
+        ]
+      },
+      "ro": {
+        "titre": "Când o revezi.",
+        "paragraphes": [
+          "**În loc de:**\n„În sfârșit! Unde ai fost?”",
+          "**Scrie:**\nNimic la început. Doar o îmbrățișare lungă."
+        ]
+      },
+      "de": {
+        "titre": "Wenn du sie wiedersiehst.",
+        "paragraphes": [
+          "**Statt:**\n„Endlich! Wo warst du?“",
+          "**Schreib:**\nErst mal nichts. Nur eine lange Umarmung."
+        ]
+      },
+      "tr": {
+        "titre": "Onu tekrar gördüğünde.",
+        "paragraphes": [
+          "**Yazma:**\n“Nihayet! Neredeydin?”",
+          "**Yaz:**\nÖnce hiçbir şey. Sadece uzun bir sarılma."
+        ]
+      },
+      "lv": {
+        "titre": "Kad tu viņu atkal redzi.",
+        "paragraphes": [
+          "**Nevis:**\n„Beidzot! Kur tu biji?”",
+          "**Raksti:**\nSākumā neko. Tikai ilgu apskāvienu."
+        ]
+      },
+      "cs": {
+        "titre": "Když ji zase uvidíš.",
+        "paragraphes": [
+          "**Místo:**\n„Konečně! Kdes byla?“",
+          "**Napiš:**\nNejdřív nic. Jen dlouhé objetí."
+        ]
+      },
+      "sk": {
+        "titre": "Keď ju znova uvidíš.",
+        "paragraphes": [
+          "**Namiesto:**\n„Konečne! Kde si bola?“",
+          "**Napíš:**\nNajprv nič. Len dlhé objatie."
+        ]
+      },
+      "es": {
+        "titre": "Cuando la vuelvas a ver.",
+        "paragraphes": [
+          "**En vez de:**\n“¡Por fin! ¿Dónde estabas?”",
+          "**Dile:**\nNada al principio. Solo un abrazo largo."
+        ]
+      }
+    },
+    {
+      "type": "conseil",
+      "en": {
+        "titre": "The rule underneath all of it",
+        "paragraphes": [
+          "Missing her isn't weakness.\nNeediness is.",
+          "**A boy complains.**\n**A man makes coming back easy.**"
+        ]
+      },
+      "el": {
+        "titre": "Ο κανόνας πίσω από όλα",
+        "paragraphes": [
+          "Το να σου λείπει δεν είναι αδυναμία. Η προσκόλληση είναι.",
+          "**Το αγόρι παραπονιέται.**\n**Ο άντρας κάνει την επιστροφή εύκολη.**"
+        ]
+      },
+      "es-419": {
+        "titre": "La regla detrás de todo",
+        "paragraphes": [
+          "Extrañarla no es debilidad. La dependencia, sí.",
+          "**Un niño se queja.**\n**Un hombre hace fácil volver.**"
+        ]
+      },
+      "it": {
+        "titre": "La regola dietro a tutto",
+        "paragraphes": [
+          "Sentire la sua mancanza non è debolezza. La dipendenza sì.",
+          "**Un ragazzino si lamenta.**\n**Un uomo rende facile tornare.**"
+        ]
+      },
+      "hu": {
+        "titre": "A szabály mindezek mögött",
+        "paragraphes": [
+          "Hiányolni őt nem gyengeség. A ragaszkodás az.",
+          "**A kisfiú panaszkodik.**\n**A férfi könnyűvé teszi a visszatérést.**"
+        ]
+      },
+      "sr": {
+        "titre": "Pravilo iza svega",
+        "paragraphes": [
+          "Kad ti nedostaje, to nije slabost. Zavisnost jeste.",
+          "**Dečak se žali.**\n**Muškarac olakšava povratak.**"
+        ]
+      },
+      "pt-BR": {
+        "titre": "A regra por trás de tudo",
+        "paragraphes": [
+          "Sentir saudade não é fraqueza. Carência é.",
+          "**O garoto reclama.**\n**O homem faz ela querer voltar.**"
+        ]
+      },
+      "ro": {
+        "titre": "Regula din spatele tuturor",
+        "paragraphes": [
+          "Dorul nu e slăbiciune. Dependența este.",
+          "**Băiatul se plânge.**\n**Bărbatul face întoarcerea ușoară.**"
+        ]
+      },
+      "de": {
+        "titre": "Die Regel hinter allem",
+        "paragraphes": [
+          "Sie zu vermissen ist keine Schwäche. Klammern schon.",
+          "**Ein Junge beschwert sich.**\n**Ein Mann macht das Wiedersehen leicht.**"
+        ]
+      },
+      "tr": {
+        "titre": "Hepsinin altındaki kural",
+        "paragraphes": [
+          "Onu özlemek zayıflık değil. Muhtaçlık öyle.",
+          "**Çocuk şikâyet eder.**\n**Adam dönüşü kolaylaştırır.**"
+        ]
+      },
+      "lv": {
+        "titre": "Noteikums aiz visa",
+        "paragraphes": [
+          "Ilgas nav vājums. Pieķeršanās gan.",
+          "**Puika sūdzas.**\n**Vīrietis padara atgriešanos vieglu.**"
+        ]
+      },
+      "cs": {
+        "titre": "Pravidlo za tím vším",
+        "paragraphes": [
+          "Stýskat se není slabost. Lpění ano.",
+          "**Kluk si stěžuje.**\n**Chlap jí usnadní návrat.**"
+        ]
+      },
+      "sk": {
+        "titre": "Pravidlo za tým všetkým",
+        "paragraphes": [
+          "Chýbať niekomu nie je slabosť. Lipnutie áno.",
+          "**Chlapec sa sťažuje.**\n**Muž jej uľahčí návrat.**"
+        ]
+      },
+      "es": {
+        "titre": "La regla detrás de todo",
+        "paragraphes": [
+          "Echarla de menos no es debilidad. La dependencia, sí.",
+          "**Un niño se queja.**\n**Un hombre hace fácil volver.**"
+        ]
+      }
+    },
+    {
+      "type": "suivre",
+      "en": {
+        "gras": "Follow",
+        "suite": "what's next."
+      },
+      "el": {
+        "gras": "Ακολούθησε",
+        "milieu": " για να μη χάσεις",
+        "suite": "τι έρχεται μετά."
+      },
+      "es-419": {
+        "gras": "Sígueme",
+        "milieu": " para no perderte",
+        "suite": "lo que viene."
+      },
+      "it": {
+        "gras": "Seguimi",
+        "milieu": " per non perderti",
+        "suite": "il prossimo."
+      },
+      "hu": {
+        "gras": "Kövess,",
+        "milieu": " hogy ne maradj le",
+        "suite": "a következőről."
+      },
+      "sr": {
+        "gras": "Zaprati",
+        "milieu": " da ne propustiš",
+        "suite": "šta sledi."
+      },
+      "pt-BR": {
+        "gras": "Me siga",
+        "milieu": " para não perder",
+        "suite": "o que vem por aí."
+      },
+      "ro": {
+        "gras": "Urmărește-mă",
+        "milieu": " ca să nu ratezi",
+        "suite": "ce urmează."
+      },
+      "de": {
+        "gras": "Folge mir",
+        "milieu": ", damit du nichts",
+        "suite": "verpasst."
+      },
+      "tr": {
+        "gras": "Takip et,",
+        "milieu": " sıradakini",
+        "suite": "kaçırma."
+      },
+      "lv": {
+        "gras": "Seko,",
+        "milieu": " lai nepalaistu garām",
+        "suite": "nākamo."
+      },
+      "cs": {
+        "gras": "Sleduj mě,",
+        "milieu": " ať ti neuteče",
+        "suite": "další díl."
+      },
+      "sk": {
+        "gras": "Sleduj ma,",
+        "milieu": " nech ti neujde",
+        "suite": "ďalšia časť."
+      },
+      "es": {
+        "gras": "Sígueme",
+        "milieu": " para no perderte",
+        "suite": "lo que viene."
+      }
+    }
+  ]
+}

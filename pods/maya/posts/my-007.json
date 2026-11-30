@@ -1,0 +1,659 @@
+{
+ "id": "my-007",
+ "format": "liste",
+ "source": {
+  "url": "https://www.tiktok.com/@maya.muscu/photo/7709535686579342614",
+  "vues": 59300,
+  "publie_le": "2026-11-18",
+  "accroche": "Ta taille ne paraîtra PAS plus fine tant que…"
+ },
+ "titre": {
+  "fr": "Tes bras ne seront pas plus toniques tant que tu ne feras que des curls",
+  "en": "Your arms won't look more toned as long as all you do is curls",
+  "sr": "Ruke ti neće biti zategnutije dok god radiš samo pregibe",
+  "hu": "A karod nem lesz feszesebb, amíg csak bicepszezel",
+  "it": "Le tue braccia non saranno più toniche finché fai solo curl",
+  "ro": "Brațele tale nu vor fi mai tonifiate cât timp faci doar flexii pentru biceps",
+  "de": "Deine Arme werden nicht straffer, solange du nur Curls machst"
+ },
+ "legendes": {
+  "fr": "garde-la pour ta prochaine séance bras 🤍 #bras #triceps #gymgirls #conseilsmuscu",
+  "en": "save it for your next arm day 🤍 #armworkout #triceps #gymgirls #gymtips",
+  "sr": "sačuvaj za sledeći trening ruku 🤍 #ruke #triceps #gymgirls #teretana",
+  "hu": "mentsd el a következő karedzésedre 🤍 #karedzes #tricepsz #gymgirls #edzestippek",
+  "it": "salvalo per il tuo prossimo allenamento braccia 🤍 #braccia #tricipiti #gymgirls #consiglipalestra",
+  "ro": "salvează-l pentru următorul antrenament de brațe 🤍 #brate #triceps #gymgirls #salasport",
+  "de": "speicher es dir für deinen nächsten Arm-Tag 🤍 #armtraining #trizeps #gymgirls #fitnesstipps"
+ },
+ "musique": {
+  "titre": "sonido original",
+  "url": "https://www.tiktok.com/music/sonido-original-7572094878394469134"
+ },
+ "notes": "Preuve : sa liste « Ta taille ne paraîtra PAS plus fine tant que… » (59,3 k vues, 18/11), même format, sur les bras : #1 triceps, #3 épaules et biceps. Slide Calyra en #2. Illustrations et couverture générées (Higgsfield), sans visage ni marque. 7 langues traduites à la main (30/11).",
+ "images": {
+  "images/exercices/curl-marteau.jpg": {
+   "source": "généré (Higgsfield)",
+   "modele": "nano_banana_2",
+   "prompt": "Flat vector illustration, minimal clean style with soft shading: a young woman with a dark brown high ponytail, pink sports bra and dark plum leggings, standing and curling a dumbbell in each hand with a neutral grip (palms facing each other, a hammer curl), both forearms raised, front view. Pastel pink and plum palette, plain pure white background, no text, no logo.",
+   "id": "85ee9baa-7774-4fc8-b0cd-3396c1323713"
+  },
+  "images/exercices/developpe-halteres.jpg": {
+   "source": "généré (Higgsfield)",
+   "modele": "nano_banana_2",
+   "prompt": "Flat vector illustration, minimal clean style with soft shading: a young woman with a dark brown high ponytail, pink sports bra and dark plum leggings, seated on an upright bench, pressing two dumbbells overhead, front view. Pastel pink and plum palette, plain pure white background, no text, no logo.",
+   "id": "1f257382-ae7e-40f4-95db-c454b1ba2052"
+  },
+  "images/exercices/dips-banc.jpg": {
+   "source": "généré (Higgsfield)",
+   "modele": "nano_banana_2",
+   "prompt": "Flat vector illustration, minimal clean style with soft shading: a young woman with a dark brown high ponytail, pink sports bra and dark plum leggings, doing bench dips, hands on the edge of a bench behind her, legs extended forward, side view. Pastel pink and plum palette, plain white background, no text, no logo.",
+   "id": "7a07c189-0ce1-4ab3-8109-b02c91cdf6f9"
+  },
+  "images/exercices/elevations-laterales.jpg": {
+   "source": "généré (Higgsfield)",
+   "modele": "nano_banana_2",
+   "prompt": "Flat vector illustration, minimal clean style with soft shading: a young woman with a dark brown high ponytail, pink sports bra and dark plum leggings, standing and doing dumbbell lateral raises, arms raised out to the sides at shoulder height, front view. Pastel pink and plum palette, plain white background, no text, no logo."
+  },
+  "images/exercices/extension-nuque.jpg": {
+   "source": "généré (Higgsfield)",
+   "modele": "nano_banana_2",
+   "prompt": "Flat vector illustration, minimal clean style with soft shading: a young woman with a dark brown high ponytail, pink sports bra and dark plum leggings, standing, holding one dumbbell with both hands behind her head for an overhead triceps extension, side view. Pastel pink and plum palette, plain white background, no text, no logo.",
+   "id": "171db570-f1b6-4a0b-93f8-334b45a98489"
+  },
+  "images/exercices/extension-poulie.jpg": {
+   "source": "généré (Higgsfield)",
+   "modele": "nano_banana_2",
+   "prompt": "Flat vector illustration, minimal clean style with soft shading: a young woman with a dark brown high ponytail, pink sports bra and dark plum leggings, standing at a cable machine doing a triceps rope pushdown, elbows tucked at her sides, side view. Pastel pink and plum palette, plain white background, no text, no logo.",
+   "id": "f3867080-eb17-4ffe-9bed-6a89904afae2"
+  },
+  "images/exercices/kickback-triceps.jpg": {
+   "source": "généré (Higgsfield)",
+   "modele": "nano_banana_2",
+   "prompt": "Flat vector illustration, minimal clean style with soft shading: a young woman with a dark brown high ponytail, pink sports bra and dark plum leggings, bent forward with one knee and one hand on a bench, extending the other arm straight back with a dumbbell, side view. Pastel pink and plum palette, plain white background, no text, no logo.",
+   "id": "89ae173e-e21b-4618-ab07-8d06f8367c7a"
+  },
+  "images/photos/bol-yaourt.png": {
+   "source": "généré (Higgsfield)",
+   "modele": "gpt_image_2_6",
+   "prompt": "Top-down food photo of a round ceramic bowl of thick greek yogurt topped with blueberries, blackberries, banana slices and a little granola, centered, isolated on a plain pure white background with a soft shadow, natural light, appetizing, no text, no logo.",
+   "detoure": "remove_background (Higgsfield)"
+  },
+  "images/photos/couverture-bras-d.jpg": {
+   "source": "généré (Higgsfield)",
+   "modele": "soul_2",
+   "prompt": "Realistic phone photo, mirror selfie in a calm bright gym with plain unbranded dumbbell racks and no signs, lots of empty space above her head: a young woman with light brown hair in a claw clip holds a large plain phone directly in front of her face, so her whole face, eyes and nose are completely covered, wearing a plain solid dusty pink crop tank top and plain black shorts, toned arms. All clothing and equipment plain and unbranded, no lettering, no logos, no tattoos, no text anywhere.",
+   "id": "84a49ef1-8b1d-4f70-8167-ae222d7d25cd"
+  },
+  "assets/calyra/capture-accueil.png": {
+   "source": "capture de l’appli Calyra fournie par Adrien (30/11), détourée et agrandie (Higgsfield remove_background + upscale) ; libellés réécrits au rendu"
+  },
+  "assets/calyra/logo.png": {
+   "source": "logo de Calyra fourni par Adrien (30/11), agrandi (Higgsfield upscale)"
+  }
+ },
+ "slides": [
+  {
+   "type": "couverture",
+   "image": "images/photos/couverture-bras-d.jpg",
+   "texte_y": 175,
+   "fr": {
+    "texte": "Tes bras ne seront PAS plus toniques tant que tu ne feras que des curls, fais plutôt ça :"
+   },
+   "en": {
+    "texte": "Your arms WON'T look more toned as long as all you do is curls, do this instead:"
+   },
+   "sr": {
+    "texte": "Ruke ti NEĆE biti zategnutije dok god radiš samo pregibe, radi ovo:"
+   },
+   "hu": {
+    "texte": "A karod NEM lesz feszesebb, amíg csak bicepszezel, csináld inkább ezt:"
+   },
+   "it": {
+    "texte": "Le tue braccia NON saranno più toniche finché fai solo curl, fai piuttosto questo:"
+   },
+   "ro": {
+    "texte": "Brațele tale NU vor fi mai tonifiate cât timp faci doar flexii pentru biceps, fă mai bine asta:"
+   },
+   "de": {
+    "texte": "Deine Arme werden NICHT straffer, solange du nur Curls machst, mach lieber das:"
+   }
+  },
+  {
+   "type": "liste",
+   "marque": "#1",
+   "items": [
+    {
+     "image": "images/exercices/extension-poulie.jpg"
+    },
+    {
+     "image": "images/exercices/dips-banc.jpg"
+    },
+    {
+     "image": "images/exercices/extension-nuque.jpg"
+    },
+    {
+     "image": "images/exercices/kickback-triceps.jpg"
+    }
+   ],
+   "fr": {
+    "sous_titre": "triceps · la plus grosse partie de ton bras",
+    "titre": [
+     "bras",
+     "toniques"
+    ],
+    "items": [
+     {
+      "nom": "Extension à la poulie",
+      "badge": "4 × 12 reps",
+      "note": "Coudes collés au corps, tends jusqu’en bas"
+     },
+     {
+      "nom": "Dips sur banc",
+      "badge": "3 × 10-12 reps",
+      "note": "Descends doucement, épaules basses"
+     },
+     {
+      "nom": "Extension au-dessus de la tête",
+      "badge": "3 × 12 reps",
+      "note": "Un haltère à deux mains, coudes fixes"
+     },
+     {
+      "nom": "Kickback triceps",
+      "badge": "3 × 12 reps / bras",
+      "note": "Buste penché, tends le bras vers l’arrière"
+     }
+    ]
+   },
+   "en": {
+    "sous_titre": "triceps · the biggest part of your arm",
+    "titre": [
+     "toned",
+     "arms"
+    ],
+    "items": [
+     {
+      "nom": "Cable pushdown",
+      "badge": "4 × 12 reps",
+      "note": "Elbows tucked, extend all the way down"
+     },
+     {
+      "nom": "Bench dips",
+      "badge": "3 × 10-12 reps",
+      "note": "Lower slowly, shoulders down"
+     },
+     {
+      "nom": "Overhead extension",
+      "badge": "3 × 12 reps",
+      "note": "One dumbbell, both hands, elbows still"
+     },
+     {
+      "nom": "Triceps kickback",
+      "badge": "3 × 12 reps / arm",
+      "note": "Lean forward, extend your arm back"
+     }
+    ]
+   },
+   "sr": {
+    "sous_titre": "triceps · najveći deo ruke",
+    "titre": [
+     "zategnute",
+     "ruke"
+    ],
+    "items": [
+     {
+      "nom": "Opružanje na sajli",
+      "badge": "4 × 12 pon.",
+      "note": "Laktovi uz telo, opruži do kraja"
+     },
+     {
+      "nom": "Propadanja na klupi",
+      "badge": "3 × 10-12 pon.",
+      "note": "Spuštaj se polako, ramena dole"
+     },
+     {
+      "nom": "Opružanje iznad glave",
+      "badge": "3 × 12 pon.",
+      "note": "Jedna bučica u obe ruke, laktovi mirni"
+     },
+     {
+      "nom": "Kickback za triceps",
+      "badge": "3 × 12 pon. / ruka",
+      "note": "U pretklonu, opruži ruku unazad"
+     }
+    ]
+   },
+   "hu": {
+    "sous_titre": "tricepsz · a karod legnagyobb része",
+    "titre": [
+     "feszes",
+     "kar"
+    ],
+    "items": [
+     {
+      "nom": "Letolás csigán",
+      "badge": "4 × 12 ism.",
+      "note": "Könyök a testednél, nyújtsd ki teljesen"
+     },
+     {
+      "nom": "Tolódzkodás padon",
+      "badge": "3 × 10-12 ism.",
+      "note": "Ereszkedj lassan, váll lent"
+     },
+     {
+      "nom": "Fej fölötti nyújtás",
+      "badge": "3 × 12 ism.",
+      "note": "Egy súlyzó két kézzel, a könyök mozdulatlan"
+     },
+     {
+      "nom": "Tricepsz kickback",
+      "badge": "3 × 12 ism. / kar",
+      "note": "Döntött törzs, nyújtsd hátra a karod"
+     }
+    ]
+   },
+   "it": {
+    "sous_titre": "tricipiti · la parte più grande del braccio",
+    "titre": [
+     "braccia",
+     "toniche"
+    ],
+    "items": [
+     {
+      "nom": "Pushdown al cavo",
+      "badge": "4 × 12 rip.",
+      "note": "Gomiti stretti al corpo, distendi fino in fondo"
+     },
+     {
+      "nom": "Dip alla panca",
+      "badge": "3 × 10-12 rip.",
+      "note": "Scendi piano, spalle basse"
+     },
+     {
+      "nom": "French press in piedi",
+      "badge": "3 × 12 rip.",
+      "note": "Un manubrio a due mani, gomiti fermi"
+     },
+     {
+      "nom": "Kickback tricipiti",
+      "badge": "3 × 12 rip. / braccio",
+      "note": "Busto inclinato, distendi il braccio indietro"
+     }
+    ]
+   },
+   "ro": {
+    "sous_titre": "triceps · cea mai mare parte a brațului",
+    "titre": [
+     "brațe",
+     "tonifiate"
+    ],
+    "items": [
+     {
+      "nom": "Extensii la scripete",
+      "badge": "4 × 12 rep.",
+      "note": "Coatele lipite de corp, întinde complet"
+     },
+     {
+      "nom": "Flotări la bancă",
+      "badge": "3 × 10-12 rep.",
+      "note": "Coboară încet, umerii jos"
+     },
+     {
+      "nom": "Extensii deasupra capului",
+      "badge": "3 × 12 rep.",
+      "note": "O ganteră cu ambele mâini, coatele fixe"
+     },
+     {
+      "nom": "Kickback triceps",
+      "badge": "3 × 12 rep. / braț",
+      "note": "Aplecată, întinde brațul în spate"
+     }
+    ]
+   },
+   "de": {
+    "sous_titre": "Trizeps · der größte Teil deines Arms",
+    "titre": [
+     "straffe",
+     "arme"
+    ],
+    "items": [
+     {
+      "nom": "Trizepsdrücken am Kabel",
+      "badge": "4 × 12 Wdh.",
+      "note": "Ellbogen am Körper, ganz durchstrecken"
+     },
+     {
+      "nom": "Dips an der Bank",
+      "badge": "3 × 10-12 Wdh.",
+      "note": "Langsam runter, Schultern tief"
+     },
+     {
+      "nom": "Überkopf-Trizepsstrecken",
+      "badge": "3 × 12 Wdh.",
+      "note": "Eine Kurzhantel beidhändig, Ellbogen fix"
+     },
+     {
+      "nom": "Trizeps-Kickback",
+      "badge": "3 × 12 Wdh. / Arm",
+      "note": "Vorgebeugt, Arm nach hinten strecken"
+     }
+    ]
+   }
+  },
+  {
+   "type": "calyra",
+   "marque": "#2",
+   "fr": {
+    "titre": [
+     "calories &",
+     "protéines"
+    ],
+    "texte": "Pour des bras toniques, il te faut du muscle, donc des protéines à chaque repas. **L’appli Calyra** t’aide à voir si tu en manges assez : une photo de ton assiette, et tu as tes calories et tes macros.",
+    "carte": {
+     "calories": "Calories",
+     "proteines": "Protéines",
+     "lipides": "Lipides",
+     "glucides": "Glucides"
+    }
+   },
+   "en": {
+    "titre": [
+     "calories &",
+     "protein"
+    ],
+    "texte": "Toned arms need muscle, so protein at every meal. **The Calyra app** helps you see if you're eating enough: one photo of your plate, and you've got your calories and macros.",
+    "carte": {
+     "calories": "Calories",
+     "proteines": "Protein",
+     "lipides": "Fat",
+     "glucides": "Carbs"
+    }
+   },
+   "sr": {
+    "titre": [
+     "kalorije &",
+     "proteini"
+    ],
+    "texte": "Za zategnute ruke treba ti mišić, dakle proteini u svakom obroku. **Aplikacija Calyra** ti pomaže da vidiš da li ih jedeš dovoljno: jedna fotografija tanjira i imaš kalorije i makroe.",
+    "carte": {
+     "calories": "Kalorije",
+     "proteines": "Proteini",
+     "lipides": "Masti",
+     "glucides": "Ugljeni hidrati"
+    }
+   },
+   "hu": {
+    "titre": [
+     "kalória &",
+     "fehérje"
+    ],
+    "texte": "A feszes karhoz izom kell, tehát fehérje minden étkezésnél. **A Calyra alkalmazás** segít látni, eleget eszel-e: egy fotó a tányérodról, és megvannak a kalóriáid és a makróid.",
+    "carte": {
+     "calories": "Kalória",
+     "proteines": "Fehérje",
+     "lipides": "Zsír",
+     "glucides": "Szénhidrát"
+    }
+   },
+   "it": {
+    "titre": [
+     "calorie &",
+     "proteine"
+    ],
+    "texte": "Braccia toniche vogliono muscolo, quindi proteine a ogni pasto. **L’app Calyra** ti aiuta a capire se ne mangi abbastanza: una foto del piatto e hai calorie e macro.",
+    "carte": {
+     "calories": "Calorie",
+     "proteines": "Proteine",
+     "lipides": "Grassi",
+     "glucides": "Carboidrati"
+    }
+   },
+   "ro": {
+    "titre": [
+     "calorii &",
+     "proteine"
+    ],
+    "texte": "Brațele tonifiate au nevoie de mușchi, deci de proteine la fiecare masă. **Aplicația Calyra** te ajută să vezi dacă mănânci destul: o fotografie a farfuriei și ai caloriile și macronutrienții.",
+    "carte": {
+     "calories": "Calorii",
+     "proteines": "Proteine",
+     "lipides": "Grăsimi",
+     "glucides": "Carbohidrați"
+    }
+   },
+   "de": {
+    "titre": [
+     "kalorien &",
+     "protein"
+    ],
+    "texte": "Straffe Arme brauchen Muskeln, also Protein zu jeder Mahlzeit. Die **Calyra-App** hilft dir zu sehen, ob du genug isst: ein Foto deines Tellers, und du hast deine Kalorien und Makros.",
+    "carte": {
+     "calories": "Kalorien",
+     "proteines": "Protein",
+     "lipides": "Fett",
+     "glucides": "Kohlenhydrate"
+    }
+   }
+  },
+  {
+   "type": "liste",
+   "marque": "#3",
+   "items": [
+    {
+     "image": "images/exercices/developpe-halteres.jpg"
+    },
+    {
+     "image": "images/exercices/elevations-laterales.jpg"
+    },
+    {
+     "image": "images/exercices/curl-marteau.jpg"
+    },
+    {
+     "eviter": true
+    }
+   ],
+   "fr": {
+    "sous_titre": "épaules & biceps · la finition",
+    "titre": [
+     "bras",
+     "toniques"
+    ],
+    "items": [
+     {
+      "nom": "Développé haltères",
+      "badge": "3 × 10 reps",
+      "note": "Assise, dos calé, pousse au-dessus de la tête"
+     },
+     {
+      "nom": "Élévations latérales",
+      "badge": "3 × 15 reps",
+      "note": "Monte jusqu’aux épaules, pas plus haut"
+     },
+     {
+      "nom": "Curl marteau",
+      "badge": "3 × 12 reps",
+      "note": "Pouces vers le haut, sans balancer"
+     },
+     {
+      "nom": "À éviter",
+      "badge": "des haltères trop légers pour toujours",
+      "note": "Augmente un peu la charge quand c’est facile"
+     }
+    ]
+   },
+   "en": {
+    "sous_titre": "shoulders & biceps · the finish",
+    "titre": [
+     "toned",
+     "arms"
+    ],
+    "items": [
+     {
+      "nom": "Dumbbell press",
+      "badge": "3 × 10 reps",
+      "note": "Seated, back supported, press overhead"
+     },
+     {
+      "nom": "Lateral raises",
+      "badge": "3 × 15 reps",
+      "note": "Up to shoulder height, no higher"
+     },
+     {
+      "nom": "Hammer curl",
+      "badge": "3 × 12 reps",
+      "note": "Thumbs up, no swinging"
+     },
+     {
+      "nom": "Avoid",
+      "badge": "dumbbells that are always too light",
+      "note": "Go a little heavier once it feels easy"
+     }
+    ]
+   },
+   "sr": {
+    "sous_titre": "ramena i biceps · završnica",
+    "titre": [
+     "zategnute",
+     "ruke"
+    ],
+    "items": [
+     {
+      "nom": "Potisak bučicama",
+      "badge": "3 × 10 pon.",
+      "note": "Sedeći, leđa oslonjena, potisni iznad glave"
+     },
+     {
+      "nom": "Bočna odručenja",
+      "badge": "3 × 15 pon.",
+      "note": "Do visine ramena, ne više"
+     },
+     {
+      "nom": "Čekić pregib",
+      "badge": "3 × 12 pon.",
+      "note": "Palčevi gore, bez zamaha"
+     },
+     {
+      "nom": "Izbegavaj",
+      "badge": "uvek prelake bučice",
+      "note": "Malo povećaj težinu kad postane lako"
+     }
+    ]
+   },
+   "hu": {
+    "sous_titre": "váll és bicepsz · a finis",
+    "titre": [
+     "feszes",
+     "kar"
+    ],
+    "items": [
+     {
+      "nom": "Nyomás kézisúlyzóval",
+      "badge": "3 × 10 ism.",
+      "note": "Ülve, hát megtámasztva, nyomd a fejed fölé"
+     },
+     {
+      "nom": "Oldalemelés",
+      "badge": "3 × 15 ism.",
+      "note": "Vállmagasságig, ne tovább"
+     },
+     {
+      "nom": "Kalapács bicepsz",
+      "badge": "3 × 12 ism.",
+      "note": "Hüvelykujj fent, lendítés nélkül"
+     },
+     {
+      "nom": "Kerüld",
+      "badge": "az örökké túl könnyű súlyzókat",
+      "note": "Ha könnyű, emelj egy kicsit a súlyon"
+     }
+    ]
+   },
+   "it": {
+    "sous_titre": "spalle e bicipiti · il tocco finale",
+    "titre": [
+     "braccia",
+     "toniche"
+    ],
+    "items": [
+     {
+      "nom": "Lento con manubri",
+      "badge": "3 × 10 rip.",
+      "note": "Seduta, schiena appoggiata, spingi sopra la testa"
+     },
+     {
+      "nom": "Alzate laterali",
+      "badge": "3 × 15 rip.",
+      "note": "Fino all’altezza delle spalle, non oltre"
+     },
+     {
+      "nom": "Curl a martello",
+      "badge": "3 × 12 rip.",
+      "note": "Pollici in alto, senza slancio"
+     },
+     {
+      "nom": "Da evitare",
+      "badge": "manubri sempre troppo leggeri",
+      "note": "Aumenta un po’ il peso quando diventa facile"
+     }
+    ]
+   },
+   "ro": {
+    "sous_titre": "umeri și biceps · finisajul",
+    "titre": [
+     "brațe",
+     "tonifiate"
+    ],
+    "items": [
+     {
+      "nom": "Presă cu gantere",
+      "badge": "3 × 10 rep.",
+      "note": "Șezând, spatele sprijinit, împinge în sus"
+     },
+     {
+      "nom": "Ridicări laterale",
+      "badge": "3 × 15 rep.",
+      "note": "Până la nivelul umerilor, nu mai sus"
+     },
+     {
+      "nom": "Flexii ciocan",
+      "badge": "3 × 12 rep.",
+      "note": "Degetele mari în sus, fără balans"
+     },
+     {
+      "nom": "De evitat",
+      "badge": "gantere mereu prea ușoare",
+      "note": "Crește puțin greutatea când devine ușor"
+     }
+    ]
+   },
+   "de": {
+    "sous_titre": "Schultern & Bizeps · der Feinschliff",
+    "titre": [
+     "straffe",
+     "arme"
+    ],
+    "items": [
+     {
+      "nom": "Kurzhanteldrücken",
+      "badge": "3 × 10 Wdh.",
+      "note": "Sitzend, Rücken angelehnt, über Kopf drücken"
+     },
+     {
+      "nom": "Seitheben",
+      "badge": "3 × 15 Wdh.",
+      "note": "Bis auf Schulterhöhe, nicht höher"
+     },
+     {
+      "nom": "Hammer Curls",
+      "badge": "3 × 12 Wdh.",
+      "note": "Daumen oben, ohne Schwung"
+     },
+     {
+      "nom": "Vermeiden",
+      "badge": "immer zu leichte Hanteln",
+      "note": "Etwas mehr Gewicht, wenn es leicht wird"
+     }
+    ]
+   }
+  }
+ ]
+}

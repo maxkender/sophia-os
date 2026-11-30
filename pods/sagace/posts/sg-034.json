@@ -13,7 +13,12 @@
   "cs": "Dovednosti 10/10, které tě škola nikdy nenaučí",
   "sr": "Veštine 10/10 koje te škola nikad neće naučiti",
   "hu": "10/10-es készségek, amikre az iskola nem tanít meg",
-  "el": "Δεξιότητες 10/10 που το σχολείο δεν σου μαθαίνει"
+  "el": "Δεξιότητες 10/10 που το σχολείο δεν σου μαθαίνει",
+  "es-419": "Habilidades 10/10 que la escuela no te enseña",
+  "hr": "Vještine 10/10 koje te škola nikad neće naučiti",
+  "lv": "10/10 prasmes, ko skola tev nemāca",
+  "pl": "Umiejętności 10/10, których nie nauczy cię szkoła",
+  "sk": "Zručnosti 10/10, ktoré ťa škola nikdy nenaučí"
  },
  "legendes": {
   "fr": "Compétences 10/10 que l'école ne t'apprend pas #apprendresurtiktok #learnontiktok #developpementpersonnel",
@@ -26,13 +31,18 @@
   "cs": "Dovednosti 10/10, které tě škola nikdy nenaučí #učímesenatiktoku #osobnírozvoj #dovednosti",
   "sr": "Veštine 10/10 koje te škola nikad neće naučiti #učinatiktoku #samorazvoj #veštine",
   "hu": "10/10-es készségek, amikre az iskola nem tanít meg #tanuljtiktokon #önfejlesztés #készségek",
-  "el": "Δεξιότητες 10/10 που το σχολείο δεν σου μαθαίνει #μάθεστοtiktok #αυτοβελτίωση #δεξιότητες"
+  "el": "Δεξιότητες 10/10 που το σχολείο δεν σου μαθαίνει #μάθεστοtiktok #αυτοβελτίωση #δεξιότητες",
+  "es-419": "Habilidades 10/10 que la escuela no te enseña #aprendeentiktok #desarrollopersonal #habilidades",
+  "hr": "Vještine 10/10 koje te škola nikad neće naučiti #učinatiktoku #osobnirazvoj #vještine",
+  "lv": "10/10 prasmes, ko skola tev nemāca #mācītiestiktokā #pašattīstība #prasmes",
+  "pl": "Umiejętności 10/10, których nie nauczy cię szkoła #uczsięnatiktoku #rozwójosobisty #umiejętności",
+  "sk": "Zručnosti 10/10, ktoré ťa škola nikdy nenaučí #učímesanatiktoku #osobnýrozvoj #zručnosti"
  },
  "musique": {
   "titre": "original sound - クリスティーナ",
   "url": "https://www.tiktok.com/music/original-sound-6863714000329657093"
  },
- "notes": "Déclinaison G1 de sg-008 (« que l'école ne t'apprend pas », 23/11), en 11 langues : titre, légende et couverture de sg-008 mot pour mot (hu, el, sr traduits). Compétences neuves : faire un créneau, repérer un manipulateur, voyager pas cher, bien se brosser les dents, vérifier l'huile moteur. Sophia en étape 4 sur 7, cta C « APPRENDRE / AUTREMENT ».",
+ "notes": "Déclinaison G1 de sg-008 (« que l'école ne t'apprend pas », 23/11), en 11 langues : titre, légende et couverture de sg-008 mot pour mot (hu, el, sr traduits). Compétences neuves : faire un créneau, repérer un manipulateur, voyager pas cher, bien se brosser les dents, vérifier l'huile moteur. Sophia en étape 4 sur 7, cta C « APPRENDRE / AUTREMENT ». Rattrapage es-419, hr, lv, pl, sk (30/11) : titre, légende et couverture de sg-008 ; en lv, voyager pas cher = vidéo des billets d'avion pas chers (Artis Spades), seule vidéo lettone sérieuse.",
  "slides": [
   {
    "type": "couverture",
@@ -269,6 +279,116 @@
      {
       "t": "ΜΑΘΑΙΝΕΙ",
       "cap": 230,
+      "couleur": "brun"
+     }
+    ]
+   },
+   "es-419": {
+    "lignes": [
+     {
+      "t": "HABILIDADES",
+      "cap": 111
+     },
+     {
+      "t": "QUE LA ESCUELA",
+      "cap": 140,
+      "couleur": "brun"
+     },
+     {
+      "t": "NO TE",
+      "cap": 150
+     },
+     {
+      "t": "ENSEÑA",
+      "cap": 230,
+      "couleur": "brun"
+     }
+    ]
+   },
+   "hr": {
+    "lignes": [
+     {
+      "t": "VJEŠTINE",
+      "cap": 111
+     },
+     {
+      "t": "KOJE TE ŠKOLA",
+      "cap": 130,
+      "couleur": "brun"
+     },
+     {
+      "t": "NIKAD NEĆE",
+      "cap": 150
+     },
+     {
+      "t": "NAUČITI",
+      "cap": 220,
+      "couleur": "brun"
+     }
+    ]
+   },
+   "lv": {
+    "lignes": [
+     {
+      "t": "PRASMES,",
+      "cap": 111
+     },
+     {
+      "t": "KO SKOLA",
+      "cap": 170,
+      "couleur": "brun"
+     },
+     {
+      "t": "TEV",
+      "cap": 150
+     },
+     {
+      "t": "NEMĀCA",
+      "cap": 230,
+      "couleur": "brun"
+     }
+    ]
+   },
+   "pl": {
+    "lignes": [
+     {
+      "t": "UMIEJĘTNOŚCI,",
+      "cap": 111
+     },
+     {
+      "t": "KTÓRYCH NIE",
+      "cap": 130,
+      "couleur": "brun"
+     },
+     {
+      "t": "NAUCZY CIĘ",
+      "cap": 150
+     },
+     {
+      "t": "SZKOŁA",
+      "cap": 220,
+      "couleur": "brun"
+     }
+    ]
+   },
+   "sk": {
+    "lignes": [
+     {
+      "t": "ZRUČNOSTI,",
+      "cap": 111
+     },
+     {
+      "t": "KTORÉ ŤA ŠKOLA",
+      "cap": 130,
+      "couleur": "brun"
+     },
+     {
+      "t": "NIKDY",
+      "cap": 150
+     },
+     {
+      "t": "NENAUČÍ",
+      "cap": 220,
       "couleur": "brun"
      }
     ]
@@ -528,6 +648,121 @@
      "duree": "1:26",
      "avatar": "https://yt3.ggpht.com/ytc/AIdro_kA_gQmCA6XQB31GQ6O0cynf9TYB2IhbW9qnR6W9Pws0Tc=s176-c-k-c0x00ffffff-no-rj"
     }
+   },
+   "es-419": {
+    "titre": [
+     "ESTACIONAR",
+     [
+      {
+       "t": "EN PARALELO",
+       "couleur": "#2f6fd0"
+      }
+     ]
+    ],
+    "sous": [
+     "Práctica de varios días"
+    ],
+    "video": {
+     "id": "cHyX634BERs",
+     "titre": "CÓMO ESTACIONAR TU CARRO EN PARALELO EN TRES PASOS",
+     "chaine": "Aprende a Conducir",
+     "vues": "686 k vistas",
+     "date": "hace 3 años",
+     "duree": "8:57",
+     "avatar": "https://yt3.ggpht.com/C65GxWAqnV1zxmbDb9xlktknpEUp4kDe7EtFafESN1CTIVg9DDCGT3qDQHZFo-54-r0SaizT6Ls=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "hr": {
+    "titre": [
+     "BOČNO",
+     [
+      {
+       "t": "PARKIRANJE",
+       "couleur": "#2f6fd0"
+      }
+     ]
+    ],
+    "sous": [
+     "Vježba kroz nekoliko dana"
+    ],
+    "video": {
+     "id": "j5PKJqycItY",
+     "titre": "ŠALABAHTER   Bočno parkiranje lijevo i desno FPS",
+     "chaine": "Instruktor Trulac",
+     "vues": "255 tis. pregleda",
+     "date": "prije 6 godina",
+     "duree": "6:39",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_k3jby-hit5F69eKTFINyrQ7Timu197tTDn60AjZLdCnTA=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "lv": {
+    "titre": [
+     "PARALĒLĀ",
+     [
+      {
+       "t": "PARKOŠANĀS",
+       "couleur": "#2f6fd0"
+      }
+     ]
+    ],
+    "sous": [
+     "vairāku dienu prakse"
+    ],
+    "video": {
+     "id": "xr1NbeDDfzw",
+     "titre": "IEMĀCIES KĀ PARKOTIES 30 SEKUNDĒS | PARALĒLĀ PARKOŠANĀS",
+     "chaine": "BAVA autoskola",
+     "vues": "20 tūkst. skatījumu",
+     "date": "pirms 1 gada",
+     "duree": "7:17",
+     "avatar": "https://yt3.ggpht.com/4-k4PnlICYwHi9Ug_DP4w2B4qOzPAtXHxSuSMhUufBaUe157QC4oYNNe1yO0zKi9JIVgj-jRwSY=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "pl": {
+    "titre": [
+     "PARKOWANIE",
+     [
+      {
+       "t": "RÓWNOLEGŁE",
+       "couleur": "#2f6fd0"
+      }
+     ]
+    ],
+    "sous": [
+     "Trening przez kilka dni"
+    ],
+    "video": {
+     "id": "CPPVBph_FN0",
+     "titre": "Jak zaparkować równolegle na egzaminie",
+     "chaine": "SIS-Car Nauka Jazdy",
+     "vues": "289 tys. wyświetleń",
+     "date": "4 lata temu",
+     "duree": "3:23",
+     "avatar": "https://yt3.ggpht.com/_BShNf-LG4_rsyqtrFK3Hv-rPEvPD1Sr3zlQ0zmZFbyN5vY66jq5SsfELY2Ti7bfYRfQ53aWGOE=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "sk": {
+    "titre": [
+     "POZDĹŽNE",
+     [
+      {
+       "t": "PARKOVANIE",
+       "couleur": "#2f6fd0"
+      }
+     ]
+    ],
+    "sous": [
+     "tréning niekoľko dní"
+    ],
+    "video": {
+     "id": "L7-SMv0-PfE",
+     "titre": "Pozdĺžne parkovanie autoškola.FUN",
+     "chaine": "Autoškola FUN",
+     "vues": "16 tis. zhliadnutí",
+     "date": "pred 2 rokmi",
+     "duree": "3:35",
+     "avatar": "https://yt3.ggpht.com/e_YtQAKlKb42SRevhiBLhq3Sy8zjdD3fHr00D55crPHw2RMgc7kqy8vA3oJrASWjEkMQcH_PmVQ=s176-c-k-c0x00ffffff-no-rj"
+    }
    }
   },
   {
@@ -784,6 +1019,121 @@
      "duree": "14:21",
      "avatar": "https://yt3.ggpht.com/ytc/AIdro_lNRUoV4fIMeHMkH85z7AovuklLUFWTNgR5JD3Y4qNTPec=s176-c-k-c0x00ffffff-no-rj"
     }
+   },
+   "es-419": {
+    "titre": [
+     "DETECTAR",
+     [
+      {
+       "t": "A UN MANIPULADOR",
+       "couleur": "#8e44ad"
+      }
+     ]
+    ],
+    "sous": [
+     "2 horas para aprender"
+    ],
+    "video": {
+     "id": "ouK7d8EL4O4",
+     "titre": "Cómo IDENTIFICAR a un MANIPULADOR - Psicóloga Maria Paula",
+     "chaine": "Psicóloga Maria Paula",
+     "vues": "8 k vistas",
+     "date": "hace 3 años",
+     "duree": "8:23",
+     "avatar": "https://yt3.ggpht.com/Q1pIRlX6AnBHawkRd-Xo-Vpg2yu0Z6PJ_rgVfSEkHGL8ZjrtdTS6n21k3SX4W1bTy6K3bHRt=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "hr": {
+    "titre": [
+     "PREPOZNATI",
+     [
+      {
+       "t": "MANIPULATORA",
+       "couleur": "#8e44ad"
+      }
+     ]
+    ],
+    "sous": [
+     "2 sata učenja"
+    ],
+    "video": {
+     "id": "zvK8_vAPaNI",
+     "titre": "Kako prepoznati i pobijediti manipulatora?",
+     "chaine": "Ma Nemoj!",
+     "vues": "3,3 tis. pregleda",
+     "date": "prije 5 mjeseci",
+     "duree": "11:06",
+     "avatar": "https://yt3.ggpht.com/V3CZnR-_pXQ1qZ50kzdcPB2mI8ZcKVjDTHqwwFc2QayREo3ApR99ydqnhua4Q-iDchtVWwEZww=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "lv": {
+    "titre": [
+     "ATPAZĪT",
+     [
+      {
+       "t": "MANIPULATORU",
+       "couleur": "#8e44ad"
+      }
+     ]
+    ],
+    "sous": [
+     "2 stundas mācību"
+    ],
+    "video": {
+     "id": "bSDdoY5wE-w",
+     "titre": "Kas ir toksiskas attiecības? Kā manipulē narcistiski cilvēki? | Vita Kalniņa",
+     "chaine": "Vita Kalniņa – ģimenes psihoterapijas speciāliste",
+     "vues": "11 tūkst. skatījumu",
+     "date": "pirms 3 gadiem",
+     "duree": "36:56",
+     "avatar": "https://yt3.ggpht.com/U_lnjX61HluCxo2ODbBKgK1lAzir_-P6WHvQToUZdoivimLwwqNVSlPo07tJhmA6Spz2eetGtrk=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "pl": {
+    "titre": [
+     "ROZPOZNAĆ",
+     [
+      {
+       "t": "MANIPULATORA",
+       "couleur": "#8e44ad"
+      }
+     ]
+    ],
+    "sous": [
+     "2 godziny nauki"
+    ],
+    "video": {
+     "id": "fm0Tamth5u0",
+     "titre": "8 najczęstszych sposobów manipulacji",
+     "chaine": "Karolina Gorczyca - Barszczewska",
+     "vues": "144 tys. wyświetleń",
+     "date": "3 lata temu",
+     "duree": "11:07",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_mZKv_ca_9SeMzi81Xlw9605jFFOtwhIYtO4rBDgvnIK8cU=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "sk": {
+    "titre": [
+     "ODHALIŤ",
+     [
+      {
+       "t": "MANIPULÁTORA",
+       "couleur": "#8e44ad"
+      }
+     ]
+    ],
+    "sous": [
+     "2 hodiny na naučenie"
+    ],
+    "video": {
+     "id": "9Jeoa7d52p4",
+     "titre": "Neviditeľná Manipulácia | 3 Najčastejšie praktiky manipulácie",
+     "chaine": "Tomáš Vepi",
+     "vues": "9,9 tis. zhliadnutí",
+     "date": "pred 2 rokmi",
+     "duree": "10:39",
+     "avatar": "https://yt3.ggpht.com/Gll-rBV43edXEesNUFwJx4WgfpKOEMyRMY6rsQwfpJZ9LTWNEGID_VRskor7ffEuksDDYibN=s176-c-k-c0x00ffffff-no-rj"
+    }
    }
   },
   {
@@ -1017,6 +1367,111 @@
      "texte": [
       "ovo otvaram",
       "umesto skrolovanja."
+     ]
+    }
+   },
+   "es-419": {
+    "titre": [
+     "APRENDER",
+     [
+      {
+       "t": "DIFERENTE",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "sous": [
+     "5 min al día"
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "lo que abro",
+      "en lugar de hacer scroll."
+     ]
+    }
+   },
+   "hr": {
+    "titre": [
+     "UČITI",
+     [
+      {
+       "t": "DRUKČIJE",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "sous": [
+     "5 min dnevno"
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "ovo otvaram",
+      "umjesto skrolanja."
+     ]
+    }
+   },
+   "lv": {
+    "titre": [
+     "MĀCĪTIES",
+     [
+      {
+       "t": "CITĀDI",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "sous": [
+     "5 min dienā"
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "to es atveru",
+      "ritināšanas vietā."
+     ]
+    }
+   },
+   "pl": {
+    "titre": [
+     "UCZYĆ SIĘ",
+     [
+      {
+       "t": "INACZEJ",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "sous": [
+     "5 min dziennie"
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "to otwieram",
+      "zamiast scrollować."
+     ]
+    }
+   },
+   "sk": {
+    "titre": [
+     "UČIŤ SA",
+     [
+      {
+       "t": "INAK",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "sous": [
+     "5 min denne"
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "toto otváram",
+      "namiesto scrollovania."
      ]
     }
    }
@@ -1275,6 +1730,121 @@
      "duree": "11:47",
      "avatar": "https://yt3.ggpht.com/flj7gkJ2iBsUuF3FhCa1VxhvozCHh-QFHBIT4lJGRCLjSUZIv6fH5DkVwssMTvSKxoTyYSul=s176-c-k-c0x00ffffff-no-rj"
     }
+   },
+   "es-419": {
+    "titre": [
+     "VIAJAR",
+     [
+      {
+       "t": "BARATO",
+       "couleur": "#f0a020"
+      }
+     ]
+    ],
+    "sous": [
+     "2-3 horas para aprender"
+    ],
+    "video": {
+     "id": "RoCJy2p-afc",
+     "titre": "7 TRUCOS para VIAJAR BARATO en 2026",
+     "chaine": "BAIJAVIER",
+     "vues": "12 k vistas",
+     "date": "hace 3 años",
+     "duree": "10:48",
+     "avatar": "https://yt3.ggpht.com/RRbE8MSCDQGYXRhH4WVeMxzSLVDHPLFV4C8EBVLpSMhet6wNe5Ob9Px0aPPhE49xWUVkHdyp=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "hr": {
+    "titre": [
+     "PUTOVATI",
+     [
+      {
+       "t": "JEFTINO",
+       "couleur": "#f0a020"
+      }
+     ]
+    ],
+    "sous": [
+     "2-3 sata učenja"
+    ],
+    "video": {
+     "id": "i2BWKHol-vY",
+     "titre": "Kako pronaći i kupiti NAJJEFTINIJE AVIONSKE KARTE - SAVJETI I TRIKOVI",
+     "chaine": "Monika i Marko",
+     "vues": "83 tis. pregleda",
+     "date": "prije 2 godine",
+     "duree": "15:20",
+     "avatar": "https://yt3.ggpht.com/94_KDXr1riwUu6qGx5SyGN5uG05XaRB-UmZxYqWHzZW5-F5bzON-ghCTAyUMFeGUHh-sos0L=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "lv": {
+    "titre": [
+     "CEĻOT",
+     [
+      {
+       "t": "LĒTI",
+       "couleur": "#f0a020"
+      }
+     ]
+    ],
+    "sous": [
+     "2-3 stundas mācību"
+    ],
+    "video": {
+     "id": "iC1_x3NmddU",
+     "titre": "lētas aviobiļetes",
+     "chaine": "Artis Spades",
+     "vues": "5,4 tūkst. skatījumu",
+     "date": "pirms 11 gadiem",
+     "duree": "3:52",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_kAXsiJX8ZXLuK728ufVDYASn6aggiJ98E9pwMHH2YrRwA=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "pl": {
+    "titre": [
+     "PODRÓŻOWAĆ",
+     [
+      {
+       "t": "TANIO",
+       "couleur": "#f0a020"
+      }
+     ]
+    ],
+    "sous": [
+     "2-3 godziny nauki"
+    ],
+    "video": {
+     "id": "Io17-zjDVj0",
+     "titre": "💰 JAK TANIO PODRÓŻOWAĆ? Wakacje na własną rękę od A do Z 💃",
+     "chaine": "Zadzieram kiecę i lecę // Kamila Zawłocka",
+     "vues": "69 tys. wyświetleń",
+     "date": "4 lata temu",
+     "duree": "29:46",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_mAmOLh1U9QdTATGX-wpmSk2FXe76JXsQO6BVCRR8gJww=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "sk": {
+    "titre": [
+     "CESTOVAŤ",
+     [
+      {
+       "t": "LACNO",
+       "couleur": "#f0a020"
+      }
+     ]
+    ],
+    "sous": [
+     "2-3 hodiny na naučenie"
+    ],
+    "video": {
+     "id": "aNiX2HJBvlw",
+     "titre": "Ako cestovať: LACNO | Nikky Now",
+     "chaine": "Nikky Now",
+     "vues": "5,2 tis. zhliadnutí",
+     "date": "pred 8 rokmi",
+     "duree": "19:48",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_mN8UG5Jn19znJO44doySv8Un3WJ4Wfwv-Ackcf4V-f4g=s176-c-k-c0x00ffffff-no-rj"
+    }
    }
   },
   {
@@ -1531,6 +2101,121 @@
      "duree": "4:18",
      "avatar": "https://yt3.ggpht.com/ytc/AIdro_nGwuQKrFYU51pDly3tAMJJjzaZFcp_CDEHaH3N2e5i6w=s176-c-k-c0x00ffffff-no-rj"
     }
+   },
+   "es-419": {
+    "titre": [
+     "CEPILLARSE BIEN",
+     [
+      {
+       "t": "LOS DIENTES",
+       "couleur": "#26a69a"
+      }
+     ]
+    ],
+    "sous": [
+     "30 min para aprender"
+    ],
+    "video": {
+     "id": "p2KiPXjVOFc",
+     "titre": "Técnica correcta para el cepillado de dientes | Oral B LT",
+     "chaine": "Oral B Latam",
+     "vues": "1.2 M de vistas",
+     "date": "hace 10 años",
+     "duree": "0:57",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_ndkR5n_93GBTmq7kCNnEPZw-uhoBPL9IlLcaMCr0ytKFQ=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "hr": {
+    "titre": [
+     "PRAVILNO",
+     [
+      {
+       "t": "PRATI ZUBE",
+       "couleur": "#26a69a"
+      }
+     ]
+    ],
+    "sous": [
+     "30 min učenja"
+    ],
+    "video": {
+     "id": "YAAvesO3F_8",
+     "titre": "KAKO PRAVILNO OPRATI ZUBE - korak po korak, od mahnitog ribanja do nježnog četkanja kakvo zubi vole",
+     "chaine": "Doktorica Četkica",
+     "vues": "55 tis. pregleda",
+     "date": "prije 6 godina",
+     "duree": "17:53",
+     "avatar": "https://yt3.ggpht.com/WJXlhH3DlhG_BhyDqXUbyCds1Cc_wJO43ZNfVtudcHQ7P6IVK3v42zhVAd3qTysU-ct_YeWcsQ=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "lv": {
+    "titre": [
+     "PAREIZI",
+     [
+      {
+       "t": "TĪRĪT ZOBUS",
+       "couleur": "#26a69a"
+      }
+     ]
+    ],
+    "sous": [
+     "30 min mācību"
+    ],
+    "video": {
+     "id": "KDQ8_kcgfCk",
+     "titre": "Zobu higiēna: Kā pareizi tīrīt zobus (How to brush teeth properly)",
+     "chaine": "SIROWACLINIC",
+     "vues": "23 tūkst. skatījumu",
+     "date": "pirms 15 gadiem",
+     "duree": "2:09",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_l7wWc9UN4eA1IoTBAcq3aVCD3JbJC3-2fkA7xKqVwYeQ=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "pl": {
+    "titre": [
+     "PRAWIDŁOWO",
+     [
+      {
+       "t": "MYĆ ZĘBY",
+       "couleur": "#26a69a"
+      }
+     ]
+    ],
+    "sous": [
+     "30 min nauki"
+    ],
+    "video": {
+     "id": "UADHMYVbe6w",
+     "titre": "Jak poprawnie myć zęby?",
+     "chaine": "Dbam o zęby",
+     "vues": "234 tys. wyświetleń",
+     "date": "12 lat temu",
+     "duree": "2:58",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_nybYFOW5W6BXu2HE0Neo17oKIiqPQPClo0pUa2-oux0g=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "sk": {
+    "titre": [
+     "SPRÁVNE SI",
+     [
+      {
+       "t": "ČISTIŤ ZUBY",
+       "couleur": "#26a69a"
+      }
+     ]
+    ],
+    "sous": [
+     "30 min na naučenie"
+    ],
+    "video": {
+     "id": "eh5IV74V0es",
+     "titre": "Nazuby.eu| Správna technika čistenia zubov",
+     "chaine": "Nazuby.eu",
+     "vues": "20 tis. zhliadnutí",
+     "date": "pred 9 rokmi",
+     "duree": "1:52",
+     "avatar": "https://yt3.ggpht.com/aK6pKZwdueJq1FfaY6WllqFcyplNFskP_Jj97I0NvoHyTPzWtDNZ5Xopx63Zdc2YrflYYBskQg=s176-c-k-c0x00ffffff-no-rj"
+    }
    }
   },
   {
@@ -1786,6 +2471,121 @@
      "date": "pre 5 meseci",
      "duree": "8:28",
      "avatar": "https://yt3.ggpht.com/nwcQgw73Vc4bjClMaVYRR2uGKjJzwsYq7g4DZpKx50srTRkeHRLqhCRdJ3wkXevfkSEnBBwneg=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "es-419": {
+    "titre": [
+     "REVISAR",
+     [
+      {
+       "t": "EL ACEITE",
+       "couleur": "#d9332b"
+      }
+     ]
+    ],
+    "sous": [
+     "1 hora para aprender"
+    ],
+    "video": {
+     "id": "P4sTWkf6_6I",
+     "titre": "Como Revisar El Aceite de tu Auto - Leer la Varilla Correctamente",
+     "chaine": "Mecanica BYC",
+     "vues": "524 k vistas",
+     "date": "hace 5 años",
+     "duree": "5:55",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_kQ7IKKOLRwFtVJkX2K3QvtGMMddmVSV7knYAw9nLiahjE=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "hr": {
+    "titre": [
+     "PROVJERITI",
+     [
+      {
+       "t": "ULJE U MOTORU",
+       "couleur": "#d9332b"
+      }
+     ]
+    ],
+    "sous": [
+     "1 sat učenja"
+    ],
+    "video": {
+     "id": "7kKv9RrmH_E",
+     "titre": "Kako provjeriti razinu ulja u motoru i onda doliti ako treba",
+     "chaine": "PhronesisHR",
+     "vues": "1,6 tis. pregleda",
+     "date": "prije 4 mjeseca",
+     "duree": "2:24",
+     "avatar": "https://yt3.ggpht.com/K19ugs7wpk30xXuyYqaie5Y9SrrW8QhZBDVzgSqHNdq2AxMibC93Vh2JRB3skKqcYtBagPvA-Ow=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "lv": {
+    "titre": [
+     "PĀRBAUDĪT",
+     [
+      {
+       "t": "MOTOREĻĻU",
+       "couleur": "#d9332b"
+      }
+     ]
+    ],
+    "sous": [
+     "1 stunda mācību"
+    ],
+    "video": {
+     "id": "l6SPyfg_Pvw",
+     "titre": "Tehniskie jautājumi braukšanas eksāmens | Eļļas līmenis",
+     "chaine": "BAVA autoskola",
+     "vues": "38 tūkst. skatījumu",
+     "date": "pirms 7 gadiem",
+     "duree": "1:05",
+     "avatar": "https://yt3.ggpht.com/4-k4PnlICYwHi9Ug_DP4w2B4qOzPAtXHxSuSMhUufBaUe157QC4oYNNe1yO0zKi9JIVgj-jRwSY=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "pl": {
+    "titre": [
+     "SPRAWDZIĆ",
+     [
+      {
+       "t": "OLEJ W SILNIKU",
+       "couleur": "#d9332b"
+      }
+     ]
+    ],
+    "sous": [
+     "1 godzina nauki"
+    ],
+    "video": {
+     "id": "ucROD0sOMnw",
+     "titre": "JAK SPRAWDZIĆ POZIOM OLEJU W SILNIKU? | ForumWiedzy",
+     "chaine": "ForumWiedzy",
+     "vues": "211 tys. wyświetleń",
+     "date": "8 lat temu",
+     "duree": "2:45",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_nCE-YRnr9qadgHV34HxC_Prrq5MCU_rApLg8R0xTE6img=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "sk": {
+    "titre": [
+     "SKONTROLOVAŤ",
+     [
+      {
+       "t": "OLEJ V MOTORE",
+       "couleur": "#d9332b"
+      }
+     ]
+    ],
+    "sous": [
+     "1 hodina na naučenie"
+    ],
+    "video": {
+     "id": "u6RaweePSkE",
+     "titre": "4. #motovlog  Je váš motorový olej v poriadku? Zistite v akom je stave!  | Daniel Miklóši radí",
+     "chaine": "Darex",
+     "vues": "3,6 tis. zhliadnutí",
+     "date": "pred 3 rokmi",
+     "duree": "2:18",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_l2ULN1ar00GQYaMawCX345AcKViVRRLqjVYELIXMJI7TM=s176-c-k-c0x00ffffff-no-rj"
     }
    }
   }

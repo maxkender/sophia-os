@@ -1,0 +1,48 @@
+{
+ "source_id": "am-o451",
+ "type_bleo": "full_test",
+ "titre": "How to dress for real cold weather #men #winter #style #layers #cold",
+ "musique_titre": "angels",
+ "musique_url": "https://www.tiktok.com/music/angels-7439542776280451089",
+ "inspirations": [],
+ "notes": "cta B. CTA : A = conseil « use a micro-learning app like the Sophia app », dernier item ; B = 1re personne, dernier item ; C = un item parmi d'autres au milieu, « on the Sophia app ». BLEO, 30/11. Full test du jour (3 sur 9, jauge : 9 sur 28 ; thèmes de saison). Accroche jamais faite chez nous : aucun « cold weather » ni « layering » dans donnees/label.json. reference_url : post source de am-o010, vérifiées en 200. Toute la banque, sans tri de fond (Adrien, 17/11) ; images neuves (aucune déjà livrée par le podz, aucune partagée avec un autre post du jour) ; slide Sophia sans personne. ",
+ "slides": [
+  {
+   "position": 1,
+   "media_id": "899f153c",
+   "texte_overlay": "How to dress for real\ncold weather",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7689579601852468487/1.jpg"
+  },
+  {
+   "position": 2,
+   "media_id": "41c848f5",
+   "texte_overlay": "1. Base layer: wool, not cotton",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7689579601852468487/3.jpg"
+  },
+  {
+   "position": 3,
+   "media_id": "a88b259a",
+   "texte_overlay": "2. Middle layer: a good sweater",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7689579601852468487/4.jpg"
+  },
+  {
+   "position": 4,
+   "media_id": "d6779cb2",
+   "texte_overlay": "3. Outer layer: wind-proof coat",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7689579601852468487/5.jpg"
+  },
+  {
+   "position": 5,
+   "media_id": "08e83cf8",
+   "texte_overlay": "4. Warm socks, dry boots",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7689579601852468487/6.jpg"
+  },
+  {
+   "position": 6,
+   "media_id": "fd969cd2",
+   "texte_overlay": "5. Learn how insulation works\n\nTrapped air keeps you warm.",
+   "texte_sophia": "5. Learn how insulation works\n\nI learned it on the Sophia app.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7689579601852468487/7.jpg"
+  }
+ ]
+}

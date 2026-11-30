@@ -2,6 +2,7 @@ import { useQuery } from "@tanstack/react-query";
 import { useTranslation } from "react-i18next";
 
 import { lireCompteursUpwork } from "./api";
+import { ErreurChargement } from "@/components/ui/etats";
 
 /**
  * Décisions finales 4 : dans Health, les messages partis sur Upwork par jour
@@ -18,7 +19,7 @@ export function CompteursUpwork() {
   return (
     <div className="space-y-1" data-testid="compteurs-upwork">
       <p className="font-medium">{t("auto.sante.compteurs.titre")}</p>
-      {lu.error && <p className="text-destructive">{(lu.error as Error).message}</p>}
+      <ErreurChargement erreur={lu.error} />
       {d && jours.length === 0 && <p className="text-muted-foreground">{t("auto.sante.compteurs.vide")}</p>}
       {jours.length > 0 && (
         <div className="overflow-x-auto">

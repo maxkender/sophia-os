@@ -5,6 +5,7 @@ import { Link } from "react-router-dom";
 
 import { Button } from "@/components/ui/button";
 import { Textarea } from "@/components/ui/textarea";
+import { ErreurChargement } from "@/components/ui/etats";
 import { cn } from "@/lib/utils";
 
 import { donnerFeedback, lireStatsBots, type BotFeedback, type Probleme, type Verdict } from "./api";
@@ -58,7 +59,7 @@ export function FeedbackBot({ p, dernier, compact = false }: { p: Pick<Probleme,
           </Button>
         </div>
       )}
-      {envoyer.error && <p className="text-xs text-destructive">{(envoyer.error as Error).message}</p>}
+      <ErreurChargement erreur={envoyer.error} />
       {vu && (
         <p className="text-xs text-muted-foreground" data-testid="feedback-donne">
           {t(`${P}.feedback.donne`, { verdict: `${EMOJI_VERDICT[vu.verdict]} ${t(`${P}.feedback.verdicts.${vu.verdict}`)}` })}

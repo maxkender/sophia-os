@@ -20,6 +20,7 @@ import { Input } from "@/components/ui/input";
 import { MicroLabel } from "@/components/ui/micro-label";
 import { StatGroup, StatTile } from "@/components/ui/stat";
 import { Textarea } from "@/components/ui/textarea";
+import { Chargement, ErreurChargement } from "@/components/ui/etats";
 import {
   creerChatbotContexte,
   listerChatbotContexte,
@@ -125,7 +126,7 @@ function EditeurSnippet({
           </Button>
         )}
         {sauver.isError && (
-          <p className="text-xs text-destructive">{(sauver.error as Error).message}</p>
+          <ErreurChargement erreur={sauver.error} />
         )}
       </div>
     </div>
@@ -230,7 +231,7 @@ function ReponsesValidees({
           onSauve={rafraichir}
         />
       )}
-      {contexte.isPending && <p className="text-sm text-muted-foreground">{t("common.loading")}</p>}
+      {contexte.isPending && <Chargement />}
       {contexte.data?.length === 0 && !nouveau && (
         <EmptyState title={t("chatbot.contexteVide")} description={t("chatbot.contexteVideAide")} />
       )}
@@ -370,7 +371,7 @@ export function AdminChatbotPage() {
           </CardHeader>
           <CardContent className="space-y-5">
             {journal.isPending ? (
-              <p className="text-sm text-muted-foreground">{t("common.loading")}</p>
+              <Chargement />
             ) : (
               <BarChart
                 points={points}
@@ -453,7 +454,7 @@ export function AdminChatbotPage() {
             {onglet === "aTraiter" && (
               <>
                 {aTraiter.isPending ? (
-                  <p className="text-sm text-muted-foreground">{t("common.loading")}</p>
+                  <Chargement />
                 ) : (
                   <BoiteATraiter questions={file} />
                 )}
@@ -463,7 +464,7 @@ export function AdminChatbotPage() {
                   </summary>
                   <div className="mt-3">
                     {journal.isPending ? (
-                      <p className="text-sm text-muted-foreground">{t("common.loading")}</p>
+                      <Chargement />
                     ) : (
                       <JournalFaq questions={journal.data ?? []} onAjouterReponse={ajouterDepuisQuestion} />
                     )}

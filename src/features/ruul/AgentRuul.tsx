@@ -4,6 +4,7 @@ import * as React from "react";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
 import { Textarea } from "@/components/ui/textarea";
+import { ErreurChargement } from "@/components/ui/etats";
 
 import { lireAInviterRuul, lireEtatAgentRuul, marquerInvitesRuul, texteAInviter } from "./api";
 
@@ -74,7 +75,7 @@ export function AgentRuul() {
               {marquer.data.introuvables.length ? ` : ${marquer.data.introuvables.join(", ")}` : ""}
             </p>
           )}
-          {marquer.error && <p className="text-sm text-destructive">{(marquer.error as Error).message}</p>}
+          <ErreurChargement erreur={marquer.error} />
         </section>
 
         <section className="space-y-2" data-testid="agent-ruul-journal">

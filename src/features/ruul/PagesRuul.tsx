@@ -3,6 +3,7 @@ import * as React from "react";
 
 import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
+import { ErreurChargement } from "@/components/ui/etats";
 
 import {
   deciderCandidatureRuul,
@@ -31,7 +32,7 @@ export function PageCandidatsRuul() {
   const qc = useQueryClient();
   const [onglet, setOnglet] = React.useState<"a_traiter" | "acceptees" | "signees" | "autres">("a_traiter");
   const [message, setMessage] = React.useState<string | null>(null);
-  if (q.error) return <p className="text-sm text-destructive">{(q.error as Error).message}</p>;
+  if (q.error) return <ErreurChargement erreur={q.error} />;
   if (!q.data) return null;
   const groupes = {
     a_traiter: q.data.filter((c) => c.decision === "a_traiter" && c.statut_site === "pending"),
@@ -126,7 +127,7 @@ export function PageAjoutRuul() {
   const [coches, setCoches] = React.useState<Set<string>>(new Set());
   const [message, setMessage] = React.useState<string | null>(null);
   const [occupe, setOccupe] = React.useState(false);
-  if (q.error) return <p className="text-sm text-destructive">{(q.error as Error).message}</p>;
+  if (q.error) return <ErreurChargement erreur={q.error} />;
   if (!q.data) return null;
 
   const lignes = q.data;

@@ -3,6 +3,7 @@ import { useMutation, useQuery, useQueryClient } from "@tanstack/react-query";
 import { ExternalLink } from "lucide-react";
 
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
+import { Chargement, ErreurChargement } from "@/components/ui/etats";
 import { supabase } from "@/lib/supabase/client";
 
 /**
@@ -71,8 +72,8 @@ export function PageUpworkAAjouter() {
         </CardDescription>
       </CardHeader>
       <CardContent>
-        {q.isLoading ? <p className="text-sm text-muted-foreground">Chargement…</p> : null}
-        {q.error ? <p className="text-sm text-destructive">{(q.error as Error).message}</p> : null}
+        {q.isLoading ? <Chargement /> : null}
+        <ErreurChargement erreur={q.error} />
         {erreur ? <p className="text-sm text-destructive">{erreur}</p> : null}
         {!q.isLoading && avecLien.length === 0 ? <p className="text-sm text-muted-foreground">Personne pour l'instant.</p> : null}
         {avecLien.length > 0 && (

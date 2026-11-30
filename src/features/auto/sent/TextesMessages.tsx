@@ -6,6 +6,7 @@ import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
 import { Textarea } from "@/components/ui/textarea";
+import { Chargement, ErreurChargement } from "@/components/ui/etats";
 import { useAuth } from "@/features/auth/AuthContext";
 import { ecrireReglages, lireReglagesBruts, remplirVariables, variablesInconnues } from "@/features/reglagesOs/api";
 import { JournalReglages } from "@/features/reglagesOs/JournalReglages";
@@ -26,8 +27,8 @@ export function TextesMessages() {
   const { role } = useAuth();
   const admin = role === "admin";
   const lu = useQuery({ queryKey: CLE, queryFn: () => lireReglagesBruts([...CLES_TEXTES, ...CLES_APERCU]) });
-  if (lu.error) return <p className="text-sm text-destructive">{(lu.error as Error).message}</p>;
-  if (!lu.data) return <p className="text-sm text-muted-foreground">{t("common.loading")}</p>;
+  if (lu.error) return <ErreurChargement erreur={lu.error} />;
+  if (!lu.data) return <Chargement />;
   const vars = exemples(lu.data);
   return (
     <div className="space-y-6" data-testid="textes-messages">

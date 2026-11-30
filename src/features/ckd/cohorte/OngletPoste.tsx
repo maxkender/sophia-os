@@ -6,6 +6,7 @@ import { LogoApplication } from "@/components/brand/LogoApplication";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardDescription, CardHeader, CardTitle, EmptyState } from "@/components/ui/card";
 import { StatGroup, StatTile } from "@/components/ui/stat";
+import { Chargement } from "@/components/ui/etats";
 import type { ActionCkd, ControleCkd, PersonneCkd, PropositionCkd, TypeControle } from "@/features/ckd/api";
 import { boutonDeLaDecision } from "@/features/ckd/logique";
 import { aujourdhuiParis } from "@/features/moteur/cohortes";
@@ -109,7 +110,7 @@ export function OngletPoste({
   const ids = React.useMemo(() => new Set(comptes.map((c) => c.compte_id)), [comptes]);
   const s = libelleCohorte(lundi);
 
-  if (chargement) return <p className="text-sm text-muted-foreground">{t("common.loading")}</p>;
+  if (chargement) return <Chargement />;
   if (comptes.length === 0) return <EmptyState title={t("ckd.cohorte.poste.aucun", { s })} />;
 
   const bilan = bilanSemaine(comptes, lundi, aujourdhui);

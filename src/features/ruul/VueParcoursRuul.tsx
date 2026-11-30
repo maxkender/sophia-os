@@ -3,6 +3,7 @@ import * as React from "react";
 
 import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
+import { ErreurChargement } from "@/components/ui/etats";
 
 import {
   cohorteParDefaut,
@@ -120,7 +121,7 @@ export function VueParcoursRuul() {
   const [etape, setEtape] = React.useState<CleEtape | null>(null);
   const [manque, setManque] = React.useState(false);
   const maintenant = React.useMemo(() => new Date(q.dataUpdatedAt || Date.now()), [q.dataUpdatedAt]);
-  if (q.error) return <p className="text-sm text-destructive">{(q.error as Error).message}</p>;
+  if (q.error) return <ErreurChargement erreur={q.error} />;
   if (!q.data) return null;
 
   const lundis = cohortes(q.data);

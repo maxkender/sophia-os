@@ -6,6 +6,7 @@ import { useState } from "react";
 
 import { Badge } from "@/components/ui/badge";
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
+import { Chargement, ErreurChargement } from "@/components/ui/etats";
 import { cn } from "@/lib/utils";
 
 import { canalNudge, ETAPES, filtrerSuivi, lireSuiviRuul } from "./suivi";
@@ -57,9 +58,9 @@ export function SuiviRuul() {
           ))}
         </div>
         {q.isLoading ? (
-          <p className="text-sm text-muted-foreground">Chargement…</p>
+          <Chargement />
         ) : q.error ? (
-          <p className="text-sm text-destructive">{(q.error as Error).message}</p>
+          <ErreurChargement erreur={q.error} />
         ) : !liste.length ? (
           <p className="text-sm text-muted-foreground">Personne dans ce filtre.</p>
         ) : (

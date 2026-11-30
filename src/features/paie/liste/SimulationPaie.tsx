@@ -3,6 +3,7 @@ import { useTranslation } from "react-i18next";
 
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
+import { ErreurChargement } from "@/components/ui/etats";
 import { useAuth } from "@/features/auth/AuthContext";
 import { lireDerniereSimulation, type SimulationPaie as TSimulation, simulerPaie } from "@/features/paie/api-upwork/api";
 
@@ -37,7 +38,7 @@ export function SimulationPaie() {
             {t("paie.simulation.lancer")}
           </Button>
         )}
-        {simuler.error && <p className="text-destructive">{(simuler.error as Error).message}</p>}
+        <ErreurChargement erreur={simuler.error} />
         {s && (
           <>
             <div className="flex flex-wrap gap-1.5" data-testid="simulation-categories">

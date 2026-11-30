@@ -12,6 +12,7 @@ import {
   DialogPopup,
   DialogTitle,
 } from "@/components/ui/dialog";
+import { ErreurChargement } from "@/components/ui/etats";
 import { useAuth } from "@/features/auth/AuthContext";
 import { activerPoster, supprimerPoster } from "@/features/moteur/api";
 import { localeDate } from "@/locales/localeDate";
@@ -179,7 +180,7 @@ function MenuActions({ posteurId, nom, compteId, warmupLance, aPublie }: Proprie
               })
             )}
             {action.isError && (
-              <p className="text-sm text-destructive">{(action.error as Error).message}</p>
+              <ErreurChargement erreur={action.error} />
             )}
           </DialogPanel>
         </DialogPopup>

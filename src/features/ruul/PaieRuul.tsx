@@ -4,6 +4,7 @@ import * as React from "react";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
 import { Input } from "@/components/ui/input";
+import { ErreurChargement } from "@/components/ui/etats";
 import { telechargerCsv, versCsv } from "@/lib/csv";
 
 import {
@@ -51,7 +52,7 @@ function useRafraichir() {
 
 function TableauRuulBloc() {
   const q = useQuery({ queryKey: ["ruul-tableau"], queryFn: lireTableauRuul });
-  if (q.error) return <p className="text-sm text-destructive">{(q.error as Error).message}</p>;
+  if (q.error) return <ErreurChargement erreur={q.error} />;
   if (!q.data) return null;
   const t = q.data;
   return (
@@ -95,7 +96,7 @@ function LotRuulCarte() {
   const [facture, setFacture] = React.useState("");
   const [message, setMessage] = React.useState<string | null>(null);
   const [occupe, setOccupe] = React.useState(false);
-  if (q.error) return <p className="text-sm text-destructive">{(q.error as Error).message}</p>;
+  if (q.error) return <ErreurChargement erreur={q.error} />;
   if (!q.data) return null;
   const d = q.data;
   const statut = d.lot?.statut ?? null;
@@ -416,7 +417,7 @@ function VerifRuulCarte() {
   const [message, setMessage] = React.useState<string | null>(null);
   const [occupe, setOccupe] = React.useState(false);
   const lignes = (q.data ?? []).filter((p) => (p.du ?? []).some((d) => d.verif));
-  if (q.error) return <p className="text-sm text-destructive">{(q.error as Error).message}</p>;
+  if (q.error) return <ErreurChargement erreur={q.error} />;
   const agir = async (f: () => Promise<{ ok: boolean; erreur?: string; error?: string } & Record<string, unknown>>, ok: string) => {
     setOccupe(true);
     setMessage(null);

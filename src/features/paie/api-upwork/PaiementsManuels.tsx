@@ -4,6 +4,7 @@ import { useTranslation } from "react-i18next";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
+import { ErreurChargement } from "@/components/ui/etats";
 
 import { lirePaiementsManuels, noterPaiementManuelFait, type PaiementManuel } from "./api";
 
@@ -49,7 +50,7 @@ function Ligne({ m }: { m: PaiementManuel }) {
         ))}
       </ul>
       {m.note && <p className="text-xs text-muted-foreground">{m.note}</p>}
-      {fait.error && <p className="text-xs text-destructive">{(fait.error as Error).message}</p>}
+      <ErreurChargement erreur={fait.error} />
     </li>
   );
 }
@@ -69,7 +70,7 @@ export function PaiementsManuels() {
         <CardDescription>{t(`${P}.aide`)}</CardDescription>
       </CardHeader>
       <CardContent className="text-sm">
-        {lu.error && <p className="text-destructive">{(lu.error as Error).message}</p>}
+        <ErreurChargement erreur={lu.error} />
         <ul className="divide-y rounded-md border">
           {liste.map((m) => (
             <Ligne key={m.id} m={m} />

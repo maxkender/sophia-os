@@ -8,6 +8,7 @@ import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
 import { Textarea } from "@/components/ui/textarea";
+import { ErreurChargement } from "@/components/ui/etats";
 import { localeDate } from "@/locales/localeDate";
 
 import { activerRegle, enregistrerRegle, lireFeedbacks, lireRegles, type BotFeedback, type BotRegle } from "./api";
@@ -93,7 +94,7 @@ export function PageReglesBots() {
             <Button size="sm" onClick={() => enregistrer.mutate()} disabled={!b.regle.trim() || enregistrer.isPending}>💾 {t(`${P}.enregistrer`)}</Button>
             {(b.id || b.regle) && <Button size="sm" variant="outline" onClick={() => setB(VIDE)}>{t(`${P}.regles.annuler`)}</Button>}
           </div>
-          {enregistrer.error && <p className="text-xs text-destructive">{(enregistrer.error as Error).message}</p>}
+          <ErreurChargement erreur={enregistrer.error} />
         </CardContent>
       </Card>
 

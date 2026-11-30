@@ -8,6 +8,7 @@ import { MailX } from "lucide-react";
 
 import { Badge } from "@/components/ui/badge";
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
+import { Chargement, ErreurChargement } from "@/components/ui/etats";
 import { lireInjoignables, raisonLisible } from "./injoignables";
 
 const jjmm = (iso: string | null) => (iso ? `${iso.slice(8, 10)}/${iso.slice(5, 7)}` : "—");
@@ -29,9 +30,9 @@ export function InjoignablesRuul() {
       </CardHeader>
       <CardContent>
         {q.isLoading ? (
-          <p className="text-sm text-muted-foreground">Chargement…</p>
+          <Chargement />
         ) : q.error ? (
-          <p className="text-sm text-destructive">{(q.error as Error).message}</p>
+          <ErreurChargement erreur={q.error} />
         ) : !liste.length ? (
           <p className="text-sm text-muted-foreground" data-testid="injoignables-vide">
             Personne : chaque posteur Ruul a une vraie adresse qui marche.

@@ -9,6 +9,7 @@ import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Input } from "@/components/ui/input";
 import { Segments } from "@/components/ui/segments";
 import { Textarea } from "@/components/ui/textarea";
+import { ErreurChargement } from "@/components/ui/etats";
 import { DialogPaiement } from "@/features/paie/api-upwork/DialogPaiement";
 import { cn } from "@/lib/utils";
 
@@ -68,7 +69,7 @@ export function PageDisputes({ onglets = ONGLETS_DISPUTES }: { onglets?: readonl
         actif={onglet}
         onChange={choisir}
       />
-      {lu.error && <p className="text-sm text-destructive">{(lu.error as Error).message}</p>}
+      <ErreurChargement erreur={lu.error} />
       {lu.data && visibles.length === 0 && <p className="text-sm text-muted-foreground">{t("disputes.vide")}</p>}
       <div className="space-y-3">
         {visibles.map((c) => <CarteContestation key={c.id} c={c} conv={conversationDe(conv.data, { posteur: c.poster_id })} />)}
@@ -141,7 +142,7 @@ function DossierContestation({ c }: { c: Contestation }) {
     },
   });
 
-  if (lu.error) return <p className="text-destructive">{(lu.error as Error).message}</p>;
+  if (lu.error) return <ErreurChargement erreur={lu.error} />;
   if (!lu.data) return <p className="text-muted-foreground">{t("disputes.chargement")}</p>;
   const d = lu.data;
   const p = proposerVerdict(d);
@@ -194,7 +195,7 @@ function DossierContestation({ c }: { c: Contestation }) {
         <Button size="sm" variant="outline" onClick={() => agir.mutate({ action: "rouvrir_contestation" })}>{t("disputes.actions.rouvrirContestation")}</Button>
       )}
       {message && <p className="text-xs text-muted-foreground">{message}</p>}
-      {agir.error && <p className="text-xs text-destructive">{(agir.error as Error).message}</p>}
+      <ErreurChargement erreur={agir.error} />
       {d.contestation.journal.length > 0 && (
         <details className="text-xs text-muted-foreground">
           <summary>{t("disputes.journal", { n: d.contestation.journal.length })}</summary>
@@ -476,7 +477,7 @@ function TextesContestation() {
         <Button size="sm" disabled={Object.keys(brouillon).length === 0 || enregistrer.isPending} onClick={() => enregistrer.mutate()}>
           {t("disputes.textes.enregistrer")}
         </Button>
-        {enregistrer.error && <p className="text-xs text-destructive">{(enregistrer.error as Error).message}</p>}
+        <ErreurChargement erreur={enregistrer.error} />
       </CardContent>
     </Card>
   );

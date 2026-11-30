@@ -5,6 +5,7 @@ import { Link } from "react-router-dom";
 import { Badge } from "@/components/ui/badge";
 import { buttonVariants } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
+import { Chargement } from "@/components/ui/etats";
 import { cn } from "@/lib/utils";
 
 import { type Jour, type LigneJour, lireDetails, lireJour, type PosteurJour, type SectionJour, type Ton } from "./api";
@@ -107,7 +108,7 @@ export function VueAujourdhui({ jour, erreur, posteursInitiaux }: { jour: Jour |
   return (
     <div className="mx-auto max-w-3xl space-y-3" data-testid="page-aujourdhui">
       {erreur && <p className="text-sm text-destructive">{erreur.message}</p>}
-      {!jour && !erreur && <p className="text-sm text-muted-foreground">Chargement…</p>}
+      {!jour && !erreur && <Chargement />}
       {jour && (
         <p className="rounded-lg border bg-muted/30 px-4 py-3 text-base font-medium" data-testid="resume-jour">
           {phraseResume(jour.resume)}

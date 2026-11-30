@@ -2,6 +2,7 @@ import { useMutation, useQuery, useQueryClient } from "@tanstack/react-query";
 
 import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
+import { ErreurChargement } from "@/components/ui/etats";
 import { invoke } from "@/features/moteur/api";
 import { supabase } from "@/lib/supabase/client";
 
@@ -128,7 +129,7 @@ export function StatutsRuulApi() {
             <b>{e?.connect_actif ? "Allumée" : "Éteinte (ancien guide app.ruul.io/register)"}</b>
           </span>
         </label>
-        {regler.error && <p className="text-sm text-destructive">{(regler.error as Error).message}</p>}
+        <ErreurChargement erreur={regler.error} />
         <div className="flex items-center gap-3">
           <Button size="sm" variant="outline" loading={relire.isPending} onClick={() => relire.mutate()} data-testid="statuts-ruul-relire">
             Relire maintenant

@@ -16,6 +16,7 @@ import {
 } from "@/components/ui/dialog";
 import { Input } from "@/components/ui/input";
 import { BarreChargement } from "@/components/ui/progress";
+import { ErreurChargement } from "@/components/ui/etats";
 import { lireBonus, lireReglagesBonus, marquerBonusPaye } from "@/features/bonus/api";
 import { prochainLundiBonus } from "@/features/bonus/logique";
 import { ajouterJours } from "@/features/onboarding/datesRuul";
@@ -173,7 +174,7 @@ function MenuLigne({ l, tarif }: { l: LigneListePaie; tarif?: TarifPaie }) {
                 </Button>
               )}
             </div>
-            {action.isError && <p className="text-sm text-destructive">{(action.error as Error).message}</p>}
+            <ErreurChargement erreur={action.error} />
             {/* Prompt 21, S : l'admin fixe le tarif d'un contrat impossible à déduire. */}
             {admin && tarif?.contrat_id && (
               <div className="space-y-1 border-t pt-3">
@@ -194,7 +195,7 @@ function MenuLigne({ l, tarif }: { l: LigneListePaie; tarif?: TarifPaie }) {
                     {t("paie.liste.tarifs.enregistrer")}
                   </Button>
                 </div>
-                {fixer.isError && <p className="text-sm text-destructive">{(fixer.error as Error).message}</p>}
+                <ErreurChargement erreur={fixer.error} />
               </div>
             )}
           </DialogPanel>
@@ -715,7 +716,7 @@ export function ListePaie({ semaine, simulation = false }: { semaine: string; si
       {!simulation && <ContratsATerminer lundi={semaine} />}
 
       {liste.isLoading && <BarreChargement actif />}
-      {liste.error && <p className="text-sm text-destructive">{(liste.error as Error).message}</p>}
+      <ErreurChargement erreur={liste.error} />
       {liste.data && lignes.length === 0 && <p className="text-sm text-muted-foreground">{t("paie.liste.vide")}</p>}
       {liste.data && lignes.length > 0 && visibles.length === 0 && (
         <p className="text-sm text-muted-foreground">{t("paie.liste.toutFait")}</p>

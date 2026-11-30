@@ -4,6 +4,7 @@ import { useMutation, useQuery, useQueryClient } from "@tanstack/react-query";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
+import { ErreurChargement } from "@/components/ui/etats";
 import { invoke } from "@/features/moteur/api";
 import { aujourdhuiParis } from "@/features/moteur/cohortes";
 import { ajouterJours } from "@/features/onboarding/datesRuul";
@@ -171,7 +172,7 @@ export function RattrapageSamedi({ maintenant = new Date() }: { maintenant?: Dat
             Valider
           </Button>
         </div>
-        {valider.error && <p className="text-sm text-destructive">{(valider.error as Error).message}</p>}
+        <ErreurChargement erreur={valider.error} />
         {valider.data && <Resultat r={valider.data} />}
       </CardContent>
     </Card>

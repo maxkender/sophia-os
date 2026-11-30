@@ -5,6 +5,7 @@ import { useTranslation } from "react-i18next";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
+import { Chargement, ErreurChargement } from "@/components/ui/etats";
 import { envoyerFile } from "@/features/auto/sent/attenteApi";
 import { useAuth } from "@/features/auth/AuthContext";
 import { deciderCkd, recreerShadowban } from "@/features/ckd/api";
@@ -287,8 +288,8 @@ export function ListeJeudi({ maintenant = new Date() }: { maintenant?: Date }) {
         <CardDescription>{t("autoOnglets.decisions.liste.jeudi.aide")}</CardDescription>
       </CardHeader>
       <CardContent className="space-y-3">
-        {lu.error && <p className="text-sm text-destructive">{(lu.error as Error).message}</p>}
-        {lu.isPending && <p className="text-sm text-muted-foreground">{t("common.loading")}</p>}
+        <ErreurChargement erreur={lu.error} />
+        {lu.isPending && <Chargement />}
         <div className="flex flex-wrap items-start gap-2">
           <select
             className="h-8 rounded-md border bg-background px-2 text-sm"
@@ -358,7 +359,7 @@ export function ListeJeudi({ maintenant = new Date() }: { maintenant?: Date }) {
           <span className="text-xs text-muted-foreground">{t("autoOnglets.decisions.liste.jeudi.rythme")}</span>
         </div>
         {bilan && <p className="text-sm">{bilan}</p>}
-        {envoyer.error && <p className="text-sm text-destructive">{(envoyer.error as Error).message}</p>}
+        <ErreurChargement erreur={envoyer.error} />
       </CardContent>
     </Card>
   );

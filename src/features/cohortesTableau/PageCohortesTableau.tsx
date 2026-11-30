@@ -5,6 +5,7 @@ import { Link, useSearchParams } from "react-router-dom";
 import { Badge } from "@/components/ui/badge";
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
 import { StatGroup, StatTile } from "@/components/ui/stat";
+import { ErreurChargement } from "@/components/ui/etats";
 import { CourbesCumul } from "@/features/ckd/cohorte/graphes";
 import { minuitParis, resteAvant } from "@/features/ckd/cohorte/logique";
 import { ajouterJours, partiesParis } from "@/features/onboarding/datesRuul";
@@ -89,7 +90,7 @@ export function PageCohortesTableau({ maintenant = new Date() }: { maintenant?: 
         {lu.data && <span className="text-xs text-muted-foreground">{t("cohortesTableau.majA", { heure: f.heure(lu.data.lu_at) })}</span>}
         {lu.isFetching && <span className="text-xs text-muted-foreground">{t("common.loading")}</span>}
       </div>
-      {lu.error && <p className="text-sm text-destructive">{(lu.error as Error).message}</p>}
+      <ErreurChargement erreur={lu.error} />
       {lu.data && choisie && (
         choisie.statut === "prochaine"
           ? <VueProchaine donnees={lu.data} lundi={choisie.lundi} maintenant={maintenant} />

@@ -2,6 +2,7 @@ import { useMutation, useQueryClient } from "@tanstack/react-query";
 import { useTranslation } from "react-i18next";
 
 import { Button } from "@/components/ui/button";
+import { ErreurChargement } from "@/components/ui/etats";
 
 import { demanderHandle, type EtatHandle, utiliserHandle } from "./handlesEtat";
 
@@ -49,7 +50,7 @@ export function LigneHandle({ compteId, e, admin }: { compteId: string; e?: Etat
           {t(`${P}.demander`)}
         </Button>
       )}
-      {(utiliser.error || demander.error) && <p className="text-destructive">{((utiliser.error ?? demander.error) as Error).message}</p>}
+      <ErreurChargement erreur={utiliser.error ?? demander.error} />
     </div>
   );
 }

@@ -1,6 +1,7 @@
 import { useQuery } from "@tanstack/react-query";
 
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
+import { ErreurChargement } from "@/components/ui/etats";
 
 import { lireHistoriqueBonus } from "./api";
 import { BonusLundi } from "./BonusLundi";
@@ -28,7 +29,7 @@ export function PageBonus() {
 
 function HistoriqueBonus() {
   const q = useQuery({ queryKey: ["bonus-historique"], queryFn: lireHistoriqueBonus });
-  if (q.error) return <p className="text-sm text-destructive">{(q.error as Error).message}</p>;
+  if (q.error) return <ErreurChargement erreur={q.error} />;
   if (!q.data) return null;
   const paye = q.data.filter((b) => b.statut === "paye").reduce((s, b) => s + Number(b.montant), 0);
   return (

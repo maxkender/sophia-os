@@ -6,6 +6,7 @@ import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
 import { Input } from "@/components/ui/input";
+import { ErreurChargement } from "@/components/ui/etats";
 import { useAuth } from "@/features/auth/AuthContext";
 import { ecrireReglagesFaq, lireReglagesFaqAdmin } from "@/features/chatbot/api";
 import type { ModeOs, ModeSlack, ReglagesFaq } from "@/features/chatbot/faq";
@@ -120,7 +121,7 @@ export function Interrupteurs() {
             onChange={(mode) => changer.mutate({ cle, mode })}
           />
         ))}
-        {changer.isError && <p className="text-sm text-destructive">{(changer.error as Error).message}</p>}
+        <ErreurChargement erreur={changer.error} />
         <ModePaieApi admin={admin} />
         <ModesFaq admin={admin} />
         <PauseRappels admin={admin} />
@@ -153,7 +154,7 @@ function ModePaieApi({ admin }: { admin: boolean }) {
         attribut={{ "data-reglage-mode": "paie_api" }}
         onChange={(m) => changer.mutate(m)}
       />
-      {(changer.error || lu.error) && <p className="text-sm text-destructive">{((changer.error ?? lu.error) as Error).message}</p>}
+      <ErreurChargement erreur={changer.error ?? lu.error} />
     </>
   );
 }
@@ -194,7 +195,7 @@ function ModesFaq({ admin }: { admin: boolean }) {
         attribut={{ "data-reglage-mode": "faq_os" }}
         onChange={(m) => r && changer.mutate({ ...r, mode_os: m === "on" ? "actif" : "test" })}
       />
-      {(changer.error || lu.error) && <p className="text-sm text-destructive">{((changer.error ?? lu.error) as Error).message}</p>}
+      <ErreurChargement erreur={changer.error ?? lu.error} />
     </>
   );
 }
@@ -232,7 +233,7 @@ function PauseRappels({ admin }: { admin: boolean }) {
           </Button>
         )}
       </div>
-      {enregistrer.isError && <p className="text-sm text-destructive">{(enregistrer.error as Error).message}</p>}
+      <ErreurChargement erreur={enregistrer.error} />
     </div>
   );
 }

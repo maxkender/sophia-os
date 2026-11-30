@@ -13,6 +13,7 @@ import { Card, CardAction, CardContent, CardDescription, CardHeader, CardTitle, 
 import { Input } from "@/components/ui/input";
 import { MICRO_LABEL } from "@/components/ui/micro-label";
 import { StatGroup, StatTile } from "@/components/ui/stat";
+import { Chargement } from "@/components/ui/etats";
 import {
   type ActionCkd,
   annulerCkd,
@@ -488,12 +489,12 @@ function VueControles({ type, cohorte }: { type: TypeControle; cohorte?: FiltreC
       {/* La grille « To recruit » est partie dans Recruiting (28 oct., partie D). */}
 
       {controles.isPending ? (
-        <p className="text-sm text-muted-foreground">{t("common.loading")}</p>
+        <Chargement />
       ) : !controle ? (
         <EmptyState title={t(cohorte ? `ckd.cohorte.focus.pasDeControle.${type}` : `ckd.aucunControle.${type}`)} />
       ) : liste.length === 0 ? (
         propositions.isPending ? (
-          <p className="text-sm text-muted-foreground">{t("common.loading")}</p>
+          <Chargement />
         ) : (
           <EmptyState title={t(cohorte ? `ckd.cohorte.focus.vide.${type}` : `ckd.vide.${type}`)} />
         )
@@ -1202,7 +1203,7 @@ function PanneauNudge({ handle, perso }: { handle: string | null | undefined; pe
         <p className="font-medium">{t("ckd.texteNudge.titre")}</p>
         <p className="text-muted-foreground">{t("ckd.texteNudge.aide")}</p>
         {perso.apercuPopup.isLoading ? (
-          <p className="text-muted-foreground">{t("common.loading")}</p>
+          <Chargement />
         ) : perso.apercuPopup.error ? (
           <p role="alert" className="text-destructive">
             {t("ckd.texteNudge.erreur", { erreur: messageErreur(perso.apercuPopup.error) })}
@@ -1313,7 +1314,7 @@ function VueHistorique() {
       </CardHeader>
       <CardContent className="space-y-6">
         {historique.isPending ? (
-          <p className="text-sm text-muted-foreground">{t("common.loading")}</p>
+          <Chargement />
         ) : lignes.length === 0 ? (
           <EmptyState title={t("ckd.historique.vide")} />
         ) : (
@@ -1523,7 +1524,7 @@ function VueReglages() {
       </p>
     );
   }
-  if (!reglages.data) return <p className="text-sm text-muted-foreground">{t("common.loading")}</p>;
+  if (!reglages.data) return <Chargement />;
 
   return (
     <div className="space-y-8" data-testid="vue-reglages">

@@ -5,6 +5,7 @@ import { useTranslation } from "react-i18next";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
+import { ErreurChargement } from "@/components/ui/etats";
 import { cn } from "@/lib/utils";
 
 import {
@@ -51,7 +52,7 @@ export function CelluleContrat({ posterId, lien }: { posterId: string; lien: str
           {t("common.save")}
         </Button>
       </div>
-      {enregistrer.error && <p className="text-xs text-destructive">{(enregistrer.error as Error).message}</p>}
+      <ErreurChargement erreur={enregistrer.error} />
     </div>
   );
 }

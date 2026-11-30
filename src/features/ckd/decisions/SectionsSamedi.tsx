@@ -5,6 +5,7 @@ import { useTranslation } from "react-i18next";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
+import { ErreurChargement } from "@/components/ui/etats";
 import { conversationDe, useConversations } from "@/features/upwork/conversation";
 import { LienConversation } from "@/features/upwork/LienConversation";
 
@@ -93,7 +94,7 @@ export function ContratsSansPosteur({ admin }: { admin: boolean }) {
         </CardDescription>
       </CardHeader>
       <CardContent className="space-y-2 text-sm">
-        {lu.error && <p className="text-destructive">{(lu.error as Error).message}</p>}
+        <ErreurChargement erreur={lu.error} />
         {admin && (
           <div className="flex flex-wrap items-center gap-2">
             <Button size="sm" variant="outline" loading={relire.isPending} onClick={() => relire.mutate()} data-testid="relire-sans-posteur">

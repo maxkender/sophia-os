@@ -4,6 +4,7 @@ import { useTranslation } from "react-i18next";
 
 import { Badge } from "@/components/ui/badge";
 import { Card, CardContent } from "@/components/ui/card";
+import { ErreurChargement } from "@/components/ui/etats";
 import { localeDate } from "@/locales/localeDate";
 
 import { lireTextesIncompris, tauxIncompris } from "./incomprisApi";
@@ -33,7 +34,7 @@ export function IncomprisTextes() {
         </div>
         <p className="text-xs text-muted-foreground">{t(`${S}.aide`)}</p>
         {lu.isLoading && <p className="text-xs text-muted-foreground">…</p>}
-        {lu.error && <p className="text-xs text-destructive">{(lu.error as Error).message}</p>}
+        <ErreurChargement erreur={lu.error} />
         <ul className="divide-y">
           {(lu.data ?? []).map((x) => (
             <li key={x.type} className="py-2" data-testid="texte-incompris">

@@ -6,6 +6,7 @@ import { AlertTriangle, CheckCircle2, Clock, Link2 } from "lucide-react";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
+import { ErreurChargement } from "@/components/ui/etats";
 import { useAuth } from "@/features/auth/AuthContext";
 import { duree } from "@/features/pipeline/logique";
 import { lienConnexionUpwork } from "@/features/upwork/api";
@@ -78,7 +79,7 @@ export function SanteAuto() {
   const statut = u?.statut ?? "deconnecte";
   return (
     <div className="space-y-3 border-t pt-3" data-testid="sante-auto">
-      {lu.error && <p className="text-destructive">{(lu.error as Error).message}</p>}
+      <ErreurChargement erreur={lu.error} />
       {u?.alerte && (
         <p role="alert" className="rounded-md bg-destructive/10 px-3 py-2 font-medium text-destructive" data-testid="alerte-jeton">
           {t("auto.sante.alerteJeton", { quand: le(u.access_expire_at) })}
@@ -105,7 +106,7 @@ export function SanteAuto() {
             {t("upwork.reconnecter")}
           </Button>
         )}
-        {reconnecter.error && <p className="text-destructive">{(reconnecter.error as Error).message}</p>}
+        <ErreurChargement erreur={reconnecter.error} />
       </div>
       {/* Prompt 25 v4 : le compte de secours (Adrien), pour les messages seulement. */}
       <CompteSecours c={lu.data?.upwork_comptes?.find((x) => x.compte === "secours") ?? null} admin={admin} />
@@ -169,7 +170,7 @@ function CompteSecours({ c, admin }: { c: SanteCompteUpwork | null; admin: boole
           {c?.connecte_une_fois ? t("auto.sante.secoursReconnecter") : t("auto.sante.secoursConnecter")}
         </Button>
       )}
-      {connecter.error && <p className="text-destructive">{(connecter.error as Error).message}</p>}
+      <ErreurChargement erreur={connecter.error} />
     </div>
   );
 }
@@ -217,7 +218,7 @@ export function CarteAujourdhui() {
         <CardTitle className="text-base">{t("auto.today.titre")}</CardTitle>
       </CardHeader>
       <CardContent className="space-y-3 text-sm">
-        {lu.error && <p className="text-destructive">{(lu.error as Error).message}</p>}
+        <ErreurChargement erreur={lu.error} />
         {d && (
           <>
             <div className="space-y-1">
@@ -281,7 +282,7 @@ export function CarteSemaine() {
         <CardTitle className="text-base">{t("auto.semaine.titre")}</CardTitle>
       </CardHeader>
       <CardContent className="text-sm">
-        {lu.error && <p className="text-destructive">{(lu.error as Error).message}</p>}
+        <ErreurChargement erreur={lu.error} />
         <ol className="grid gap-2 sm:grid-cols-4">
           {jours.map((j) => (
             <li key={j.jour} className="space-y-1 rounded-lg border p-2" data-jour={j.jour} data-etat={j.etat}>

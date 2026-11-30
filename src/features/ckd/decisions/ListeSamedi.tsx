@@ -6,6 +6,7 @@ import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
 import { Input } from "@/components/ui/input";
+import { Chargement, ErreurChargement } from "@/components/ui/etats";
 import { useAuth } from "@/features/auth/AuthContext";
 import { deciderCkd, recreerShadowban } from "@/features/ckd/api";
 import { arreterRecrueSamedi } from "@/features/cohortes/api";
@@ -677,15 +678,15 @@ export function ListeSamedi({ maintenant = new Date() }: { maintenant?: Date }) 
         <CardContent className="space-y-3">
           <BilanSamedi />
           {cover && <CompteurCouverture c={cover} />}
-          {(couverture.error || forces.error) && <p className="text-sm text-destructive">{((couverture.error ?? forces.error) as Error).message}</p>}
-          {lu.error && <p className="text-sm text-destructive">{(lu.error as Error).message}</p>}
+          <ErreurChargement erreur={couverture.error ?? forces.error} />
+          <ErreurChargement erreur={lu.error} />
           {(erreurBrouillon || brouillons.error) && (
             <p className="text-sm text-destructive" data-testid="erreur-brouillon">
               {t("autoOnglets.decisions.liste.samedi.brouillonErreur", { erreur: erreurBrouillon ?? (brouillons.error as Error).message })}
             </p>
           )}
-          {extras.error && <p className="text-sm text-destructive">{(extras.error as Error).message}</p>}
-          {lu.isPending && <p className="text-sm text-muted-foreground">{t("common.loading")}</p>}
+          <ErreurChargement erreur={extras.error} />
+          {lu.isPending && <Chargement />}
           <div className="flex flex-wrap gap-1" role="tablist" data-testid="onglets-samedi">
             {ONGLETS.map((o) => (
               <Button key={o} size="sm" variant={onglet === o ? "default" : "outline"} role="tab" aria-selected={onglet === o} data-onglet={o} onClick={() => setOnglet(o)}>
@@ -805,7 +806,7 @@ export function ListeSamedi({ maintenant = new Date() }: { maintenant?: Date }) 
         <span className="text-xs text-muted-foreground">{t("autoOnglets.decisions.liste.samedi.quand")}</span>
       </div>
       {bilan && <p className="text-sm">{bilan}</p>}
-      {valider.error && <p className="text-sm text-destructive">{(valider.error as Error).message}</p>}
+      <ErreurChargement erreur={valider.error} />
     </div>
   );
 }

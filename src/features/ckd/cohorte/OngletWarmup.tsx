@@ -8,6 +8,7 @@ import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardDescription, CardHeader, CardTitle, EmptyState } from "@/components/ui/card";
 import { MICRO_LABEL } from "@/components/ui/micro-label";
 import { StatGroup, StatTile } from "@/components/ui/stat";
+import { Chargement } from "@/components/ui/etats";
 import type { PersonneCkd } from "@/features/ckd/api";
 import { aujourdhuiParis } from "@/features/moteur/cohortes";
 import { EtapeBadge } from "@/features/moteur/EtapeBadge";
@@ -164,7 +165,7 @@ export function OngletWarmup({
       </div>
 
       {chargement ? (
-        <p className="text-sm text-muted-foreground">{t("common.loading")}</p>
+        <Chargement />
       ) : n === 0 ? (
         <EmptyState title={t("ckd.cohorte.warmup.aucunDetail", { s })} />
       ) : (

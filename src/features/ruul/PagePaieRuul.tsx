@@ -13,6 +13,7 @@ import { ArrowRight, Check, ChevronDown, CircleDollarSign, Clock3, Landmark, Use
 import { Card } from "@/components/ui/card";
 import { MICRO_LABEL } from "@/components/ui/micro-label";
 import { Segments } from "@/components/ui/segments";
+import { Chargement, ErreurChargement } from "@/components/ui/etats";
 import { drapeauPays } from "@/features/moteur/pays";
 import { cn } from "@/lib/utils";
 
@@ -48,8 +49,8 @@ export function PagePaieRuul() {
   // Par défaut : la première catégorie non vide (dans le lot, puis payés, pas prêts, exclus).
   const active = categorie ?? CATEGORIES.find((c) => comptes[c].nb > 0) ?? "dans_lot";
 
-  if (q.isLoading) return <p className="text-sm text-muted-foreground">Chargement…</p>;
-  if (q.error) return <p className="text-sm text-destructive">{(q.error as Error).message}</p>;
+  if (q.isLoading) return <Chargement />;
+  if (q.error) return <ErreurChargement erreur={q.error} />;
   if (!d?.semaine) return <p className="text-sm text-muted-foreground">Aucun lot Ruul pour l'instant.</p>;
 
   const lignes = d.lignes.filter((l) => l.categorie === active);

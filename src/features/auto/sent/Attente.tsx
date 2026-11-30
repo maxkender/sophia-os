@@ -5,6 +5,7 @@ import { useTranslation } from "react-i18next";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
+import { ErreurChargement } from "@/components/ui/etats";
 
 import { lireApercu, lireBudgetUpwork, lireDoublons, TYPES_MESSAGES } from "./attenteApi";
 
@@ -76,7 +77,7 @@ export function ApercuMessages() {
               {lu.isFetching ? t("autoOnglets.apercu.calcul") : t("autoOnglets.apercu.calculer")}
             </Button>
           </div>
-          {lu.error && <p className="text-destructive">{(lu.error as Error).message}</p>}
+          <ErreurChargement erreur={lu.error} />
           {lu.data &&
             TYPES_MESSAGES.map((type) => {
               const bloc = lu.data.types[type];

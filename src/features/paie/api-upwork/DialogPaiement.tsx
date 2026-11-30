@@ -14,6 +14,7 @@ import {
   DialogTitle,
 } from "@/components/ui/dialog";
 import { BarreChargement } from "@/components/ui/progress";
+import { ErreurChargement } from "@/components/ui/etats";
 import { dollars } from "@/features/paie/logique";
 import { cn } from "@/lib/utils";
 
@@ -116,7 +117,7 @@ export function DialogPaiement({
         </DialogHeader>
         <DialogPanel className="space-y-3 pb-5" data-testid="dialog-paiement">
           {apercu.isFetching && <BarreChargement actif />}
-          {apercu.error && <p className="text-sm text-destructive">{(apercu.error as Error).message}</p>}
+          <ErreurChargement erreur={apercu.error} />
           {mode && mode !== "on" && (
             <p className="rounded-md border border-warning/50 bg-warning/10 px-3 py-2 text-xs" data-testid="paiement-mode">
               {t(`paie.api.modes.${mode}`)}
@@ -172,7 +173,7 @@ export function DialogPaiement({
               })}
             </p>
           )}
-          {confirmer.isError && <p className="text-sm text-destructive">{(confirmer.error as Error).message}</p>}
+          <ErreurChargement erreur={confirmer.error} />
         </DialogPanel>
       </DialogPopup>
     </Dialog>
@@ -233,7 +234,7 @@ export function EtatPaiementLigne({ etat, admin }: { etat: EtatPaiementApi; admi
           {t("paie.api.liberer")}
         </Button>
       )}
-      {liberer.isError && <p className="text-[11px] text-destructive">{(liberer.error as Error).message}</p>}
+      <ErreurChargement erreur={liberer.error} />
     </div>
   );
 }

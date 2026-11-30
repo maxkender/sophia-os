@@ -8,6 +8,7 @@ import { BadgeProblemesPosteur, useResumeProblemes } from "@/features/problemes/
 import type { ResumeProblemes } from "@/features/problemes/api";
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
 import { Input } from "@/components/ui/input";
+import { ErreurChargement } from "@/components/ui/etats";
 import { releverCompte } from "@/features/needsYou/api";
 import { aujourdhuiParis } from "@/features/moteur/cohortes";
 import { conversationDe, type Conversations, useConversations } from "@/features/upwork/conversation";
@@ -198,7 +199,7 @@ function Lectures({ l, x, lundi }: { l: LigneWarmup; x: ContexteRecrue | undefin
         )}
       </div>
       {x?.verif_main && <Badge variant="success">{t(`${P}.v2.verifieMain`, { date: jourHeure(x.verif_main.at) })}</Badge>}
-      {(relire.error || main.error) && <p className="text-destructive">{((relire.error ?? main.error) as Error).message}</p>}
+      <ErreurChargement erreur={relire.error ?? main.error} />
     </div>
   );
 }
@@ -402,7 +403,7 @@ export function CheckWarmup() {
             </Button>
           ))}
         </div>
-        {(lu.error || contexte.error) && <p className="text-destructive">{((lu.error ?? contexte.error) as Error).message}</p>}
+        <ErreurChargement erreur={lu.error ?? contexte.error} />
         <div className="overflow-x-auto">
           <table className="w-full border-collapse text-xs">
             <thead>
@@ -463,7 +464,7 @@ export function CheckWarmup() {
           </Button>
         </div>
         {bilan && <p className="text-sm" data-testid="bilan-dimanche">{bilan}</p>}
-        {valider.error && <p className="text-destructive">{(valider.error as Error).message}</p>}
+        <ErreurChargement erreur={valider.error} />
       </CardContent>
     </Card>
   );

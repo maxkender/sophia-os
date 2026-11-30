@@ -3,6 +3,7 @@ import * as React from "react";
 
 import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
+import { Chargement, ErreurChargement } from "@/components/ui/etats";
 
 import { desactiver, lireEtat, lireListe, retirer, verifier, type EtatSlack, type PersonneSlack } from "./api";
 import { dateArret, etatCanaux, resume } from "./logique";
@@ -46,8 +47,8 @@ export function PageRetirerSlack() {
       return `${faits} personne(s) traitée(s).`;
     });
 
-  if (liste.error) return <p className="text-sm text-destructive">{(liste.error as Error).message}</p>;
-  if (!liste.data) return <p className="text-sm text-muted-foreground">Chargement…</p>;
+  if (liste.error) return <ErreurChargement erreur={liste.error} />;
+  if (!liste.data) return <Chargement />;
   const personnes = liste.data;
   const peutRetirer = etat.data?.retrait.possible ?? false;
   const peutDesactiver = etat.data?.desactivation.possible ?? false;

@@ -4,6 +4,7 @@ import * as React from "react";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
 import { Input } from "@/components/ui/input";
+import { ErreurChargement } from "@/components/ui/etats";
 
 import { changerStatutRuul, libelleArret, lirePosteursRuul, type PosteurRuul } from "./api";
 import { jourMois } from "./logique";
@@ -27,7 +28,7 @@ export function AjouterSurRuul() {
   const q = useQuery({ queryKey: ["ruul-posteurs"], queryFn: lirePosteursRuul });
   const rafraichir = useRafraichir();
   const [message, setMessage] = React.useState<string | null>(null);
-  if (q.error) return <p className="text-sm text-destructive">{(q.error as Error).message}</p>;
+  if (q.error) return <ErreurChargement erreur={q.error} />;
   if (!q.data) return null;
   const actifs = q.data.filter((p) => p.actif);
   const aAjouter = actifs.filter((p) => p.ruul_statut === "a_ajouter");

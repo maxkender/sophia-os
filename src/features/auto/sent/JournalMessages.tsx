@@ -7,6 +7,7 @@ import { useTranslation } from "react-i18next";
 import { Badge } from "@/components/ui/badge";
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
 import { Input } from "@/components/ui/input";
+import { Chargement, ErreurChargement } from "@/components/ui/etats";
 import { useAuth } from "@/features/auth/AuthContext";
 import { BoutonSendUpwork } from "@/features/pipeline/BoutonSendUpwork";
 import { localeDate } from "@/locales/localeDate";
@@ -87,8 +88,8 @@ export function JournalMessages() {
             {t("autoOnglets.sent.journal.total", { n: lignes.length })}
           </span>
         </div>
-        {lu.error && <p className="text-sm text-destructive">{(lu.error as Error).message}</p>}
-        {lu.isPending && <p className="text-sm text-muted-foreground">{t("common.loading")}</p>}
+        <ErreurChargement erreur={lu.error} />
+        {lu.isPending && <Chargement />}
         {lu.data && lignes.length === 0 && <p className="text-sm text-muted-foreground">{t("autoOnglets.sent.journal.vide")}</p>}
         {lignes.length > 0 && (
           <ul className="divide-y rounded-xl border">

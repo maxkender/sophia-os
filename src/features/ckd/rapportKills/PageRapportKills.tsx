@@ -9,6 +9,7 @@ import * as React from "react";
 
 import { Button } from "@/components/ui/button";
 import { MICRO_LABEL } from "@/components/ui/micro-label";
+import { ErreurChargement } from "@/components/ui/etats";
 import { invoke } from "@/features/moteur/api";
 import { supabase } from "@/lib/supabase/client";
 import { cn } from "@/lib/utils";
@@ -61,7 +62,7 @@ export function PageRapportKills() {
           <RefreshCw className={cn("size-3.5", recalculer.isPending && "animate-spin")} /> Recalculer maintenant
         </Button>
       </div>
-      {q.error && <p className="text-sm text-destructive">{(q.error as Error).message}</p>}
+      <ErreurChargement erreur={q.error} />
       {r && (
         <>
           <div className="grid grid-cols-2 gap-px overflow-hidden rounded-xl border bg-border/70 shadow-sm lg:grid-cols-4">

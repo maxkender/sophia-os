@@ -6,6 +6,7 @@ import { Badge } from "@/components/ui/badge";
 import { Button, buttonVariants } from "@/components/ui/button";
 import { Sheet, SheetHeader, SheetPanel, SheetPopup, SheetTitle } from "@/components/ui/sheet";
 import { Textarea } from "@/components/ui/textarea";
+import { Chargement, ErreurChargement } from "@/components/ui/etats";
 import { type CanalReponse, canalDefaut, LIBELLE_CANAL, lireConversation, repondreCanal } from "@/features/support/conversation";
 import { cn } from "@/lib/utils";
 
@@ -48,8 +49,8 @@ export function PanneauLigne({ ligne, onFermer, refEdition }: { ligne: LigneJour
             </SheetHeader>
             <SheetPanel className="space-y-3">
               {!ligne.posteurs.length && <p className="text-sm text-muted-foreground">Pas de posteur sur cette ligne : le bouton ouvre la page qui la règle.</p>}
-              {details.error && <p className="text-sm text-destructive">{(details.error as Error).message}</p>}
-              {details.isLoading && <p className="text-sm text-muted-foreground">Chargement des posteurs…</p>}
+              <ErreurChargement erreur={details.error} />
+              {details.isLoading && <Chargement label="Chargement des posteurs…" />}
               {posteurs.map((p, i) => (
                 <BlocPosteur
                   key={p.id}
@@ -116,7 +117,7 @@ function DetailPosteur({ posteur, demandes, refEdition }: { posteur: PosteurJour
   const fil = c ? (tout ? c.fil : derniersEchanges(c.fil)) : [];
   return (
     <div className="space-y-3 border-t p-3 text-sm">
-      {q.error && <p className="text-destructive">{(q.error as Error).message}</p>}
+      <ErreurChargement erreur={q.error} />
       {f && (
         <div className="flex flex-wrap gap-x-3 gap-y-1 text-xs text-muted-foreground" data-testid="fiche-resume">
           {f.debut && <span>depuis le {new Date(f.debut).toLocaleDateString("fr-FR")}</span>}
@@ -128,7 +129,7 @@ function DetailPosteur({ posteur, demandes, refEdition }: { posteur: PosteurJour
         </div>
       )}
       <div className="space-y-1.5" data-testid="fil-court">
-        {!c && !q.error && <p className="text-muted-foreground">Chargement de la conversation…</p>}
+        {!c && !q.error && <Chargement label="Chargement de la conversation…" />}
         {c && fil.length === 0 && <p className="text-muted-foreground">Aucun échange sur les 60 derniers jours.</p>}
         {fil.map((e, i) => (
           <div key={i} className={cn("rounded-md px-2.5 py-1.5", e.sens === "in" ? "mr-8 border bg-background" : e.sens === "action" ? "text-xs text-muted-foreground" : "ml-8 bg-primary/10")}>

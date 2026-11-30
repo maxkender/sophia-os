@@ -3,6 +3,7 @@ import { useMutation, useQueryClient } from "@tanstack/react-query";
 import { useTranslation } from "react-i18next";
 
 import { Button } from "@/components/ui/button";
+import { ErreurChargement } from "@/components/ui/etats";
 import type { PosterProfil } from "@/features/moteur/types";
 
 import { lierRecrue } from "./api";
@@ -71,7 +72,7 @@ export function ChoixRecrue({
           </Button>
         )}
       </div>
-      {lier.isError && <p className="text-xs text-destructive">{(lier.error as Error).message}</p>}
+      <ErreurChargement erreur={lier.error} />
     </div>
   );
 }

@@ -2,6 +2,7 @@ import { useQuery } from "@tanstack/react-query";
 import * as React from "react";
 
 import { Card, CardContent } from "@/components/ui/card";
+import { ErreurChargement } from "@/components/ui/etats";
 import { cn } from "@/lib/utils";
 
 import { lireQualite, type QualiteSemaine } from "./api";
@@ -38,7 +39,7 @@ export function PageQualite() {
         <span className="font-medium">Semaine du {lundi.split("-").reverse().join("/")}</span>
         <button type="button" className="rounded border px-2 py-1 disabled:opacity-40" disabled={decalage === 0} onClick={() => setDecalage(decalage - 1)}>→</button>
       </div>
-      {q.error && <p className="text-sm text-destructive">{(q.error as Error).message}</p>}
+      <ErreurChargement erreur={q.error} />
       {q.data && <VueQualite q={q.data} />}
     </div>
   );

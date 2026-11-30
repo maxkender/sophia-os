@@ -8,6 +8,7 @@ import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
 import { Input } from "@/components/ui/input";
+import { ErreurChargement } from "@/components/ui/etats";
 import { localeDate } from "@/locales/localeDate";
 import { BandeauDisputes } from "@/features/disputes/PageDisputes";
 import { cn } from "@/lib/utils";
@@ -120,7 +121,7 @@ export function PageLogs() {
 
       <Card>
         <CardContent className="overflow-x-auto pt-6">
-          {lu.error && <p className="text-sm text-destructive">{(lu.error as Error).message}</p>}
+          <ErreurChargement erreur={lu.error} />
           <table className="w-full min-w-[820px] border-collapse text-sm" data-testid="logs-table">
             <thead>
               <tr className="text-left text-xs text-muted-foreground">

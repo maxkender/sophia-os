@@ -7,6 +7,7 @@ import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
 import { Input } from "@/components/ui/input";
 import { Textarea } from "@/components/ui/textarea";
+import { Chargement } from "@/components/ui/etats";
 
 import {
   activerReponseOfficielle,
@@ -77,7 +78,7 @@ export function PageReponsesOfficielles() {
       </Card>
 
       {erreur && <p className="text-sm text-destructive">{(erreur as Error).message}</p>}
-      {liste.isLoading && <p className="text-sm text-muted-foreground">{t(`${O}.chargement`)}</p>}
+      {liste.isLoading && <Chargement label={t(`${O}.chargement`)} />}
 
       <ul className="space-y-2">
         {(liste.data ?? []).map((r) => (

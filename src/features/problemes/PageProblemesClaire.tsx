@@ -7,6 +7,7 @@ import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Replie } from "@/components/ui/replie";
+import { Chargement, ErreurChargement } from "@/components/ui/etats";
 import { supabase } from "@/lib/supabase/client";
 import { localeDate } from "@/locales/localeDate";
 import { ConversationPosteur } from "@/features/support/Conversation";
@@ -42,8 +43,8 @@ export function PageProblemesClaire() {
   const q = useQuery({ queryKey: ["problemes", "ouverts"], queryFn: () => lireProblemes("ouverts"), refetchInterval: 60_000 });
   const mode = useQuery({ queryKey: ["problemes", "mode"], queryFn: lireModeProblemes });
   const passages = useQuery({ queryKey: ["problemes", "passages"], queryFn: lirePassages, refetchInterval: 120_000 });
-  if (q.error) return <p className="text-destructive text-sm">{(q.error as Error).message}</p>;
-  if (!q.data) return <p className="text-muted-foreground text-sm">Chargement…</p>;
+  if (q.error) return <ErreurChargement erreur={q.error} />;
+  if (!q.data) return <Chargement />;
   const s = sections(q.data.filter((p) => p.statut === "ouvert"));
   const m = mode.data ?? "test";
   const aDecider = q.data.filter((p) => p.rituel).length;
@@ -101,7 +102,7 @@ function ProblemesFermes() {
   const lu = useQuery({ queryKey: ["problemes", "fermes"], queryFn: () => lireProblemes("fermes") });
   const quand = (iso: string | null | undefined) =>
     iso ? new Date(iso).toLocaleString(localeDate(), { dateStyle: "short", timeStyle: "short" }) : "—";
-  if (lu.error) return <p className="text-sm text-destructive">{(lu.error as Error).message}</p>;
+  if (lu.error) return <ErreurChargement erreur={lu.error} />;
   if (!lu.data) return <p className="text-sm text-muted-foreground">{t("problemes.chargement")}</p>;
   if (lu.data.length === 0) return <p className="text-sm text-muted-foreground">{t("problemes.claire.aucunFerme")}</p>;
   return (

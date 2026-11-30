@@ -11,6 +11,7 @@ import * as React from "react";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
+import { ErreurChargement } from "@/components/ui/etats";
 import { useAuth } from "@/features/auth/AuthContext";
 import { cn } from "@/lib/utils";
 
@@ -78,8 +79,8 @@ export function PlanPaie({ plan = "W47" }: { plan?: string }) {
         </CardDescription>
       </CardHeader>
       <CardContent className="space-y-4">
-        {relu.error && <p className="text-destructive text-sm">{(relu.error as Error).message}</p>}
-        {executer.error && <p className="text-destructive text-sm">{(executer.error as Error).message}</p>}
+        <ErreurChargement erreur={relu.error} />
+        <ErreurChargement erreur={executer.error} />
         {executer.data && <p className="text-sm" data-testid="plan-resultat">{executer.data.length} ligne(s) traitée(s) : voir l'état de chaque ligne ci-dessous.</p>}
         {GROUPES.map((g) => {
           const ls = lignes.filter((l) => l.groupe === g.cle);

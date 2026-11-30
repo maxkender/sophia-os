@@ -2,6 +2,7 @@ import { useMutation, useQuery, useQueryClient } from "@tanstack/react-query";
 import * as React from "react";
 
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
+import { Chargement, ErreurChargement } from "@/components/ui/etats";
 
 import { changerPaysParrainage, inviterAmi, lireMonParrainage, lirePaysParrainage, lireSuiviParrainage, nomPays } from "./api";
 import { BlocParrainer } from "./BlocParrainer";
@@ -43,7 +44,7 @@ export function ReglagesPaysParrainage() {
     mutationFn: (v: { pays: string; champ: "envoi_auto" | "recrutement_ouvert"; valeur: boolean }) => changerPaysParrainage(v.pays, v.champ, v.valeur),
     onSettled: () => qc.invalidateQueries({ queryKey: ["parrainage-pays"] }),
   });
-  if (q.error) return <p className="text-sm text-destructive">{(q.error as Error).message}</p>;
+  if (q.error) return <ErreurChargement erreur={q.error} />;
   if (!q.data) return null;
   const lignes = q.data.map((l) => ({ ...l, tarif: l.tarif === null ? null : Number(l.tarif), nom: nomPays(l.pays, "fr"), langue: LANGUE_PAR_PAYS[l.pays] ?? "en" }));
   return <PaysParrainage lignes={lignes} changer={(pays, champ, valeur) => changer.mutate({ pays, champ, valeur })} />;
@@ -53,8 +54,8 @@ export function ReglagesPaysParrainage() {
 export function SuiviParrainage() {
   const q = useQuery({ queryKey: ["parrainage-suivi"], queryFn: lireSuiviParrainage, refetchInterval: 600_000 });
   const [pays, setPays] = React.useState("tous");
-  if (q.error) return <p className="text-sm text-destructive">{(q.error as Error).message}</p>;
-  if (q.isLoading || !q.data) return <p className="text-sm text-muted-foreground">Chargement…</p>;
+  if (q.error) return <ErreurChargement erreur={q.error} />;
+  if (q.isLoading || !q.data) return <Chargement />;
   const tousPays = [...new Set(q.data.lignes.map((l) => l.pays))].sort();
   const lignes = q.data.lignes.filter((l) => pays === "tous" || l.pays === pays);
   const total = lignes.reduce(

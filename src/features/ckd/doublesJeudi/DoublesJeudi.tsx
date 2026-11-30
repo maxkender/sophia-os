@@ -9,6 +9,7 @@ import { Check, ExternalLink, Loader2, RefreshCw, Sparkles, Star, X } from "luci
 
 import { Button } from "@/components/ui/button";
 import { MICRO_LABEL } from "@/components/ui/micro-label";
+import { Chargement, ErreurChargement } from "@/components/ui/etats";
 import { aujourdhuiParis } from "@/features/moteur/cohortes";
 import { drapeauPays } from "@/features/moteur/pays";
 import { cn } from "@/lib/utils";
@@ -65,8 +66,8 @@ export function DoublesJeudi({ maintenant = new Date(), jeudi: jeudiForce }: { m
 
       <div className="grid gap-4 xl:grid-cols-[minmax(0,1fr)_300px]">
         <div className="space-y-2">
-          {q.isLoading && <p className="text-sm text-muted-foreground">Chargement…</p>}
-          {q.error && <p className="text-sm text-destructive">{(q.error as Error).message}</p>}
+          {q.isLoading && <Chargement />}
+          <ErreurChargement erreur={q.error} />
           {!q.isLoading && !liste.length && (
             <div className="rounded-xl border border-dashed px-5 py-8 text-center text-sm text-muted-foreground">
               Pas encore de propositions pour ce jeudi. Elles se calculent jeudi à 7 h (ou avec « Calculer les propositions »).

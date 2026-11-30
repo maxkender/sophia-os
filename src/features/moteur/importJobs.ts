@@ -13,6 +13,7 @@ import {
 import { etatDepuisRun, type MajSourcesRun } from "@/features/moteur/majSequentielle";
 import { handleTiktokDepuisSaisie } from "@/features/moteur/oubliSource";
 import { supabase } from "@/lib/supabase/client";
+import { toutesLesLignes } from "@/lib/supabase/toutesLesLignes";
 
 export type ImportLogLevel = "info" | "ok" | "warn" | "error";
 
@@ -184,13 +185,18 @@ function startPolling(jobId: string, batchId: string) {
       const fileVide = s.pending === 0 && s.running === 0;
       const pipelineVide = s.contenusPending === 0;
       if (fileVide && pipelineVide && s.total > 0) {
-        const { data: rows } = await supabase
-          .from("import_file")
-          .select("contenu_id, statut, erreur, post_url")
-          .eq("batch_id", batchId);
-        const ok = (rows ?? []).filter((r) => r.statut === "done").length;
-        const fail = (rows ?? []).filter((r) => r.statut === "failed").length;
-        for (const r of rows ?? []) {
+        // 30/11 : page par page (un batch peut dépasser 1 000 imports). Bilan tolérant : rien plutôt qu'une erreur.
+        const rows = await toutesLesLignes((de, a) =>
+          supabase
+            .from("import_file")
+            .select("contenu_id, statut, erreur, post_url")
+            .eq("batch_id", batchId)
+            .order("id")
+            .range(de, a),
+        ).catch(() => [] as Array<{ contenu_id: string | null; statut: string; erreur: string | null; post_url: string }>);
+        const ok = rows.filter((r) => r.statut === "done").length;
+        const fail = rows.filter((r) => r.statut === "failed").length;
+        for (const r of rows) {
           if (r.statut === "failed") {
             log(jobId, "warn", `scrape échoué`, `${r.post_url}\n${r.erreur ?? ""}`);
           }

@@ -1,4 +1,5 @@
 import { supabase } from "@/lib/supabase/client";
+import { toutesLesLignes } from "@/lib/supabase/toutesLesLignes";
 
 /** Une ligne de `paie_semaines` (0361), avec le posteur. */
 export interface LignePaie {
@@ -30,14 +31,18 @@ export interface LignePaie {
 
 /** Les lignes d'une semaine (la RLS ne rend à la HM que ses posteurs). */
 export async function lirePaie(semaine: string): Promise<LignePaie[]> {
-  const { data, error } = await supabase
-    .from("paie_semaines")
-    .select(
-      "id, poster_id, semaine, nb_comptes, comptes_payes, prevus, faits, manques, tarif, retenue, montant, statut, raison, paye_at, paye_par, semaine_suivante_faite_at, poster:profiles!paie_semaines_poster_id_fkey(prenom, nom, email, upwork_contrat_url, manager_id)",
-    )
-    .eq("semaine", semaine);
-  if (error) throw error;
-  return ((data ?? []) as unknown as LignePaie[]).map((l) => ({
+  // 30/11 : page par page (453 lignes la semaine la plus chargée, en hausse : bientôt plus de 1 000).
+  const data = await toutesLesLignes((de, a) =>
+    supabase
+      .from("paie_semaines")
+      .select(
+        "id, poster_id, semaine, nb_comptes, comptes_payes, prevus, faits, manques, tarif, retenue, montant, statut, raison, paye_at, paye_par, semaine_suivante_faite_at, poster:profiles!paie_semaines_poster_id_fkey(prenom, nom, email, upwork_contrat_url, manager_id)",
+      )
+      .eq("semaine", semaine)
+      .order("id")
+      .range(de, a),
+  );
+  return (data as unknown as LignePaie[]).map((l) => ({
     ...l,
     tarif: l.tarif === null ? null : Number(l.tarif),
     retenue: Number(l.retenue),

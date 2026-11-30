@@ -1,4 +1,5 @@
 import { supabase } from "@/lib/supabase/client";
+import { toutesLesLignes } from "@/lib/supabase/toutesLesLignes";
 
 /**
  * Partie E (0411) : les réglages de l'OS modifiables depuis les pages, admin
@@ -96,19 +97,21 @@ export interface ZonesPaie {
 }
 
 export async function lireZonesPaie(): Promise<ZonesPaie> {
-  const [z, p, c] = await Promise.all([
+  const [z, p, paysComptes] = await Promise.all([
     supabase.from("zones_paie").select("zone, tarif").order("zone"),
     // 0508 : un pays retiré (ex. Portugal, 02/11) n'est plus éligible : hors de la liste.
     supabase.from("zones_paie_pays").select("pays, zone").is("retire_at", null).order("pays"),
-    supabase.from("comptes").select("pays").eq("is_active", true).not("pays", "is", null),
+    // 30/11 : page par page (1 108 comptes actifs : coupé à 1 000).
+    toutesLesLignes((de, a) =>
+      supabase.from("comptes").select("pays").eq("is_active", true).not("pays", "is", null).order("id").range(de, a),
+    ),
   ]);
   if (z.error) throw z.error;
   if (p.error) throw p.error;
-  if (c.error) throw c.error;
   return {
     zones: (z.data ?? []).map((x) => ({ zone: String(x.zone), tarif: Number(x.tarif) })),
     pays: (p.data ?? []).map((x) => ({ pays: String(x.pays), zone: String(x.zone) })),
-    paysActifs: [...new Set((c.data ?? []).map((x) => String(x.pays)))].sort(),
+    paysActifs: [...new Set(paysComptes.map((x) => String(x.pays)))].sort(),
   };
 }
 

@@ -77,6 +77,18 @@ import { type MajSourcesRun } from "./majSequentielle";
 import { compteEnProcessus } from "./warmup";
 import { ugcVisages } from "./ugcVisages";
 import { decouperEnLots, handleTiktokDepuisSaisie } from "./oubliSource";
+import { parPaquets, toutesLesLignes, valeursDistinctesDecroissantes } from "@/lib/supabase/toutesLesLignes";
+
+// 30/11 : défini dans `@/lib/supabase/toutesLesLignes` (partagé par toutes les features) ; gardé ici pour les imports existants.
+export { toutesLesLignes };
+
+/** Une lecture page par page rendue sous la forme `{ data, error }` d'une requête, pour un `Promise.all` existant. */
+function enResultat<T>(p: Promise<T[]>): Promise<{ data: T[] | null; error: unknown }> {
+  return p.then(
+    (data) => ({ data, error: null }),
+    (error: unknown) => ({ data: null, error }),
+  );
+}
 import {
   aggregerStatsSlideshowsParCompte,
   PAGE_STATS_CONTENUS,
@@ -557,15 +569,19 @@ export async function listerSujets(): Promise<Sujet[]> {
 // --- Comptes de publication -------------------------------------------------
 
 export async function listerComptes(): Promise<CompteAvecDetails[]> {
-  const { data, error } = await supabase
-    .from("comptes")
-    .select("*, comptes_reference(handle_tiktok), applications(slug), profiles(prenom, nom, upwork_url)")
-    // Comptes ACTIFS uniquement : un compte désactivé (doublon retiré, ancienne
-    // identité…) ne doit plus apparaître ni dans l'éditeur ni dans les tests.
-    .eq("is_active", true)
-    .order("created_at", { ascending: false });
-  if (error) throw error;
-  return ((data ?? []) as CompteAvecDetails[]).map((c) => {
+  // 30/11 : page par page (1 108 comptes actifs : la liste était coupée à 1 000).
+  const data = await toutesLesLignes((de, a) =>
+    supabase
+      .from("comptes")
+      .select("*, comptes_reference(handle_tiktok), applications(slug), profiles(prenom, nom, upwork_url)")
+      // Comptes ACTIFS uniquement : un compte désactivé (doublon retiré, ancienne
+      // identité…) ne doit plus apparaître ni dans l'éditeur ni dans les tests.
+      .eq("is_active", true)
+      .order("created_at", { ascending: false })
+      .order("id")
+      .range(de, a),
+  );
+  return (data as CompteAvecDetails[]).map((c) => {
     const app = (c as { applications?: { slug?: string } }).applications;
     return {
       ...c,
@@ -582,25 +598,6 @@ export async function listerComptes(): Promise<CompteAvecDetails[]> {
  * ni assigné ni mesuré par le serveur, qui ne lit que les comptes actifs.
  * L'éditeur et les tests gardent `listerComptes` (actifs seulement).
  */
-/**
- * 30/11 : la base rend 1 000 lignes au plus par requête. Au-delà (1 793 profils, 1 874 comptes ce jour-là), la page
- * Posters n'en voyait qu'une partie : 9 posteurs italiens affichés au lieu de 64. On lit donc page par page, dans un
- * ordre stable (la requête doit trier sur une clé unique en dernier), jusqu'à une page incomplète.
- */
-export async function toutesLesLignes<T>(
-  requete: (de: number, a: number) => PromiseLike<{ data: T[] | null; error: unknown }>,
-  taille = 1000,
-): Promise<T[]> {
-  const tout: T[] = [];
-  for (let de = 0; ; de += taille) {
-    const { data, error } = await requete(de, de + taille - 1);
-    if (error) throw error;
-    const lot = data ?? [];
-    tout.push(...lot);
-    if (lot.length < taille) return tout;
-  }
-}
-
 export async function listerComptesAvecDormants(): Promise<CompteAvecDetails[]> {
   const data = await toutesLesLignes((de, a) =>
     supabase
@@ -1156,21 +1153,23 @@ export async function listerFileReviewsJour(opts?: {
   // Tous les comptes : l'application d'un compte n'est plus un critère (ses
   // labels peuvent servir plusieurs applications) — la review porte sur la
   // publication, pas sur l'application promue.
-  const q = supabase
-    .from("posts")
-    .select(
-      "id, compte_id, date_publication_prevue, publie_at, publie_url, est_test, " +
-        "sujets(source_url), " +
-        "comptes!inner(poster_id, persona_nom, handle_tiktok, avatar_url, langue, type_compte, ugcv, profiles(prenom, nom))",
-    )
-    .eq("est_test", false)
-    .gte("publie_at", debut)
-    .lt("publie_at", fin)
-    .order("publie_at", { ascending: true });
-
-  const { data, error } = await q;
-  if (error) throw error;
-  const rows = (data ?? []) as unknown as PostFileRow[];
+  // 30/11 : page par page (jusqu'à 890 posts publiés par jour, bientôt plus de 1 000).
+  const data = await toutesLesLignes((de, a) =>
+    supabase
+      .from("posts")
+      .select(
+        "id, compte_id, date_publication_prevue, publie_at, publie_url, est_test, " +
+          "sujets(source_url), " +
+          "comptes!inner(poster_id, persona_nom, handle_tiktok, avatar_url, langue, type_compte, ugcv, profiles(prenom, nom))",
+      )
+      .eq("est_test", false)
+      .gte("publie_at", debut)
+      .lt("publie_at", fin)
+      .order("publie_at", { ascending: true })
+      .order("id")
+      .range(de, a),
+  );
+  const rows = data as unknown as PostFileRow[];
   const ids = rows.map((p) => p.id);
   const vus = new Set<string>();
   const sourceParPost = new Map<string, string>();
@@ -1314,42 +1313,53 @@ export async function compterPosteursRelecture(): Promise<number> {
     .maybeSingle();
   if (errJour) throw errJour;
   if (!dernier) return 0;
-  const { data, error } = await supabase
-    .from("relectures_auto")
-    .select("poster_id")
-    .eq("jour", dernier.jour)
-    .eq("origine", "cron")
-    .eq("statut", "fait")
-    .not("brouillon", "is", null);
-  if (error) throw error;
-  return new Set((data ?? []).map((r) => r.poster_id as string | null).filter(Boolean)).size;
+  // 30/11 : page par page (jusqu'à 888 relectures par jour).
+  const data = await toutesLesLignes((de, a) =>
+    supabase
+      .from("relectures_auto")
+      .select("poster_id")
+      .eq("jour", dernier.jour)
+      .eq("origine", "cron")
+      .eq("statut", "fait")
+      .not("brouillon", "is", null)
+      .order("id")
+      .range(de, a),
+  );
+  return new Set(data.map((r) => r.poster_id as string | null).filter(Boolean)).size;
 }
+
+/** Combien de jours le banc de relecture propose au plus. */
+const JOURS_RELECTURE_MAX = 90;
 
 /** Les jours qui ont des relectures de l'agent, le plus récent d'abord. */
 export async function listerJoursRelecture(): Promise<string[]> {
-  const { data, error } = await supabase
-    .from("relectures_auto")
-    .select("jour")
-    .order("jour", { ascending: false })
-    .limit(2000);
-  if (error) throw error;
-  return [...new Set((data ?? []).map((r) => r.jour as string).filter(Boolean))];
+  // 30/11 : `.select("jour").limit(2000)` s'arrêtait à 1 000 lignes (~890 relectures par jour) : seuls les deux
+  // derniers jours étaient proposés sur 46. Un jour par requête, du plus récent au plus ancien.
+  return valeursDistinctesDecroissantes(async (borne) => {
+    let q = supabase.from("relectures_auto").select("jour").not("jour", "is", null);
+    if (borne) q = q.lt("jour", borne);
+    const { data, error } = await q.order("jour", { ascending: false }).limit(1).maybeSingle();
+    return { data: (data?.jour as string | undefined) ?? null, error };
+  }, JOURS_RELECTURE_MAX);
 }
 
 /** Toutes les relectures d'un jour de publication (lot de test et cron), dans l'ordre d'arrivée. */
 export async function listerRelecturesBanc(jour: string): Promise<RelectureBanc[]> {
-  const { data, error } = await supabase
-    .from("relectures_auto")
-    .select(
-      "id, post_id, jour, origine, publie_url, statut, defauts, brouillon, remarques, erreur, vues, envoi, analyse_at, created_at, " +
-        "passages(contenus(source_url)), comptes(handle_tiktok, persona_nom, langue)",
-    )
-    .eq("jour", jour)
-    .order("created_at", { ascending: true })
-    .order("id", { ascending: true });
-  if (error) throw error;
+  // 30/11 : page par page (jusqu'à 888 relectures par jour).
+  const data = await toutesLesLignes((de, a) =>
+    supabase
+      .from("relectures_auto")
+      .select(
+        "id, post_id, jour, origine, publie_url, statut, defauts, brouillon, remarques, erreur, vues, envoi, analyse_at, created_at, " +
+          "passages(contenus(source_url)), comptes(handle_tiktok, persona_nom, langue)",
+      )
+      .eq("jour", jour)
+      .order("created_at", { ascending: true })
+      .order("id", { ascending: true })
+      .range(de, a),
+  );
   const out: RelectureBanc[] = [];
-  for (const row of (data ?? []) as unknown as Record<string, unknown>[]) {
+  for (const row of data as unknown as Record<string, unknown>[]) {
     const base = normaliserRelecture(row);
     if (!base) continue;
     const passage = (Array.isArray(row.passages) ? row.passages[0] : row.passages) as
@@ -1970,16 +1980,23 @@ export async function lireCohorteAccueil(): Promise<ContexteAccueil> {
  * (null s'il n'est pas connu). Lecture admin (RLS de `hub_posteurs`).
  */
 export async function lireZonesCohorteRuul(): Promise<Map<string, string | null>> {
-  const { data, error } = await supabase
-    .from("hub_posteurs")
-    .select("profile_id, hm_zone_id")
-    .eq("statut", "cree");
-  if (error) {
-    console.warn(`[posters] cohorte Ruul non lue : ${error.message}`);
+  // 30/11 : page par page (671 posteurs Ruul, 655 arrivés en 30 jours : bientôt plus de 1 000).
+  let data: { profile_id: string | null; hm_zone_id: string | null }[];
+  try {
+    data = await toutesLesLignes((de, a) =>
+      supabase
+        .from("hub_posteurs")
+        .select("profile_id, hm_zone_id")
+        .eq("statut", "cree")
+        .order("hub_id")
+        .range(de, a),
+    );
+  } catch (error) {
+    console.warn(`[posters] cohorte Ruul non lue : ${(error as { message?: string })?.message ?? String(error)}`);
     return new Map();
   }
   return new Map(
-    ((data ?? []) as { profile_id: string | null; hm_zone_id: string | null }[])
+    data
       .filter((r) => r.profile_id)
       .map((r) => [r.profile_id as string, r.hm_zone_id]),
   );
@@ -2984,14 +3001,30 @@ export async function chargerPilotageDashboard(): Promise<PilotageDashboard> {
   ] = await Promise.all([
     // Les 90 derniers jours jusqu'à hier : aujourd'hui n'a pas encore de vues.
     lireVuesParJour(ajouterJoursParisCalendaire(auj, -JOURS_VUES_PILOTAGE), veille),
-    supabase
-      .from("comptes")
-      .select(
-        "id, poster_id, persona_nom, handle_tiktok, classement, is_active, warmup_started_at, warmup_ends_at",
-      )
-      .eq("is_active", true),
-    supabase.from("user_roles").select("user_id, role"),
-    supabase.from("profiles").select("id, prenom, nom, manager_id, is_active"),
+    // 30/11 : comptes actifs (1 108), rôles et profils (~1 800) page par page : coupés à 1 000, des créateurs
+    // manquaient aux cases, aux recruteurs et aux alertes.
+    enResultat(
+      toutesLesLignes((de, a) =>
+        supabase
+          .from("comptes")
+          .select(
+            "id, poster_id, persona_nom, handle_tiktok, classement, is_active, warmup_started_at, warmup_ends_at",
+          )
+          .eq("is_active", true)
+          .order("id")
+          .range(de, a),
+      ),
+    ),
+    enResultat(
+      toutesLesLignes((de, a) =>
+        supabase.from("user_roles").select("user_id, role").order("user_id").order("role").range(de, a),
+      ),
+    ),
+    enResultat(
+      toutesLesLignes((de, a) =>
+        supabase.from("profiles").select("id, prenom, nom, manager_id, is_active").order("id").range(de, a),
+      ),
+    ),
     lireTopPostsVeille(veille),
   ]);
   if (errSerie) throw errSerie;
@@ -3079,16 +3112,23 @@ export async function chargerPilotageDashboard(): Promise<PilotageDashboard> {
   if (compteIds.length > 0) {
     const depuis = ajouterJoursParisCalendaire(auj, -30);
     // Chunk .in() (limite URL PostgREST) + filtre simple statut=publie.
-    const chunk = 80;
-    for (let i = 0; i < compteIds.length; i += chunk) {
-      const ids = compteIds.slice(i, i + chunk);
-      const { data: postsRecents } = await supabase
-        .from("passages")
-        .select("compte_id, date_publication_prevue, publie_at")
-        .in("compte_id", ids)
-        .eq("statut", "publie");
+    // 30/11 : 80 comptes × tous leurs passages publiés (jusqu'à 251 par compte) dépassaient 1 000 lignes : des
+    // comptes passaient « sans post » à tort. On ne lit plus que les 30 derniers jours (un jour de marge pour le
+    // fuseau ; le filtre `jour < depuis` plus bas reste juge), page par page.
+    const margeUtc = `${ajouterJoursParisCalendaire(depuis, -1)}T00:00:00Z`;
+    for (const ids of parPaquets(compteIds, 80)) {
+      const postsRecents = await toutesLesLignes((de, a) =>
+        supabase
+          .from("passages")
+          .select("compte_id, date_publication_prevue, publie_at")
+          .in("compte_id", ids)
+          .eq("statut", "publie")
+          .or(`date_publication_prevue.gte.${depuis},publie_at.gte.${margeUtc}`)
+          .order("id")
+          .range(de, a),
+      );
 
-      for (const p of postsRecents ?? []) {
+      for (const p of postsRecents) {
         const cid = p.compte_id as string;
         const jourPublie = jourParisDepuisIso(p.publie_at as string | null);
         const prevue = p.date_publication_prevue as string | null;
@@ -3294,13 +3334,17 @@ export interface PostCalendrierAdmin {
 export async function mediasPostsPrevusJour(date: string): Promise<
   Array<{ mediaId: string; postId: string; upscale_le: string | null }>
 > {
-  const { data: posts, error: e1 } = await supabase
-    .from("posts")
-    .select("id")
-    .eq("date_publication_prevue", date)
-    .eq("est_test", false);
-  if (e1) throw e1;
-  const postIds = (posts ?? []).map((p) => p.id as string);
+  // 30/11 : page par page (jusqu'à 1 406 posts prévus un même jour).
+  const posts = await toutesLesLignes((de, a) =>
+    supabase
+      .from("posts")
+      .select("id")
+      .eq("date_publication_prevue", date)
+      .eq("est_test", false)
+      .order("id")
+      .range(de, a),
+  );
+  const postIds = posts.map((p) => p.id as string);
   if (postIds.length === 0) return [];
 
   const out: Array<{ mediaId: string; postId: string; upscale_le: string | null }> = [];
@@ -4875,23 +4919,35 @@ export async function contenusEloDuBatch(batchId: string): Promise<
     forceSeuil: boolean;
   }>
 > {
-  const { data: rows, error } = await supabase
-    .from("import_file")
-    .select("contenu_id, post_url")
-    .eq("batch_id", batchId)
-    .not("contenu_id", "is", null);
-  if (error) throw error;
-  const ids = (rows ?? []).map((r) => r.contenu_id as string).filter(Boolean);
+  // 30/11 : page par page (jusqu'à ~600 imports par batch, rien n'empêche d'en lancer plus de 1 000), et les
+  // slideshows par paquets de 150 ids (un seul `.in(...)` de 600 ids dépassait la taille d'URL).
+  const rows = await toutesLesLignes((de, a) =>
+    supabase
+      .from("import_file")
+      .select("contenu_id, post_url")
+      .eq("batch_id", batchId)
+      .not("contenu_id", "is", null)
+      .order("id")
+      .range(de, a),
+  );
+  const ids = rows.map((r) => r.contenu_id as string).filter(Boolean);
   if (ids.length === 0) return [];
-  const { data: contenus, error: cErr } = await supabase
-    .from("contenus")
-    .select(
-      "id, statut, import_etape, import_erreur, import_elo_rapport, import_elo_force_seuil, source_url",
+  const contenus = (
+    await Promise.all(
+      decouperEnLots(ids, 150).map(async (lot) => {
+        const { data, error: cErr } = await supabase
+          .from("contenus")
+          .select(
+            "id, statut, import_etape, import_erreur, import_elo_rapport, import_elo_force_seuil, source_url",
+          )
+          .in("id", lot);
+        if (cErr) throw cErr;
+        return data ?? [];
+      }),
     )
-    .in("id", ids);
-  if (cErr) throw cErr;
-  const byId = new Map((contenus ?? []).map((c) => [c.id as string, c]));
-  return (rows ?? []).flatMap((r) => {
+  ).flat();
+  const byId = new Map(contenus.map((c) => [c.id as string, c]));
+  return rows.flatMap((r) => {
     const c = byId.get(r.contenu_id as string);
     if (!c) return [];
     return [
@@ -5144,15 +5200,19 @@ function diffJoursParis(debut: string, fin: string): number {
 async function comptesPourRattrapage(
   _jours: number,
 ): Promise<Array<{ id: string; handle: string | null }>> {
-  const { data: comptes, error } = await supabase
-    .from("comptes")
-    .select("id, handle_tiktok, warmup_started_at, warmup_ends_at")
-    .eq("is_active", true)
-    .not("handle_tiktok", "is", null)
-    .order("handle_tiktok");
-  if (error) throw error;
+  // 30/11 : page par page (1 108 comptes actifs avec @ : la fin de l'alphabet manquait).
+  const comptes = await toutesLesLignes((de, a) =>
+    supabase
+      .from("comptes")
+      .select("id, handle_tiktok, warmup_started_at, warmup_ends_at")
+      .eq("is_active", true)
+      .not("handle_tiktok", "is", null)
+      .order("handle_tiktok")
+      .order("id")
+      .range(de, a),
+  );
 
-  return (comptes ?? [])
+  return comptes
     .filter((c) =>
       compteEnProcessus({
         warmup_started_at: c.warmup_started_at as string | null,
@@ -6597,15 +6657,19 @@ export async function dernierPostCompteJour(
 export async function postsDuJour(date: string): Promise<
   Array<{ id: string; statut: string; nom: string }>
 > {
-  const { data, error } = await supabase
-    .from("posts")
-    .select("id, pipeline_statut, comptes(persona_nom, handle_tiktok)")
-    .eq("date_publication_prevue", date)
-    .eq("est_test", false)
-    .order("created_at");
-  if (error) throw error;
+  // 30/11 : page par page (jusqu'à 1 406 posts un même jour).
+  const data = await toutesLesLignes((de, a) =>
+    supabase
+      .from("posts")
+      .select("id, pipeline_statut, comptes(persona_nom, handle_tiktok)")
+      .eq("date_publication_prevue", date)
+      .eq("est_test", false)
+      .order("created_at")
+      .order("id")
+      .range(de, a),
+  );
   // deno-lint-ignore no-explicit-any
-  return (data ?? []).map((p: any) => ({
+  return data.map((p: any) => ({
     id: p.id,
     statut: p.pipeline_statut,
     nom: p.comptes?.persona_nom ?? p.comptes?.handle_tiktok ?? p.id.slice(0, 8),
@@ -6934,14 +6998,6 @@ export interface HookDuLabel {
 
 /** Hooks = overlay 1ʳᵉ slide des slideshows du label (langue source). */
 export async function listerHooksDuLabel(labelId: string): Promise<HookDuLabel[]> {
-  const { data: liens, error: errL } = await supabase
-    .from("contenu_labels")
-    .select("contenu_id")
-    .eq("label_id", labelId);
-  if (errL) throw errL;
-  const ids = [...new Set((liens ?? []).map((r) => r.contenu_id as string))];
-  if (ids.length === 0) return [];
-
   type Ligne = {
     id: string;
     titre: string;
@@ -6950,30 +7006,38 @@ export async function listerHooksDuLabel(labelId: string): Promise<HookDuLabel[]
     created_at: string;
     structure_slides: ContenuSlide[];
   };
-  const contenus: Ligne[] = [];
-  for (let i = 0; i < ids.length; i += 80) {
-    const slice = ids.slice(i, i + 80);
-    const { data, error } = await supabase
-      .from("contenus")
-      .select("id, titre, langue_source, musique_titre, created_at, structure_slides")
-      .in("id", slice)
-      .eq("statut", "valide")
-      .order("created_at", { ascending: false });
-    if (error) throw error;
-    contenus.push(...((data ?? []) as Ligne[]));
-  }
-  contenus.sort((a, b) => b.created_at.localeCompare(a.created_at));
-  const top = contenus.slice(0, 200);
+  // 30/11 : les 200 plus récents du label, filtrés côté serveur (jointure sur contenu_labels). Avant : les liens
+  // du label lus d'un coup (coupés à 1 000 sur 2 636), puis tous leurs slideshows par paquets de 80.
+  const { data: lignes, error } = await supabase
+    .from("contenus")
+    .select("id, titre, langue_source, musique_titre, created_at, structure_slides, contenu_labels!inner()")
+    .eq("contenu_labels.label_id", labelId)
+    .eq("statut", "valide")
+    .order("created_at", { ascending: false })
+    .order("id")
+    .limit(200);
+  if (error) throw error;
+  const top = (lignes ?? []) as unknown as Ligne[];
   if (top.length === 0) return [];
 
-  const { data: decks, error: errD } = await supabase
-    .from("contenu_langues")
-    .select("contenu_id, langue, slides")
-    .in(
-      "contenu_id",
-      top.map((c) => c.id),
+  // ~6 langues par slideshow : 200 slideshows dépassent 1 000 lignes. Par paquets, page par page.
+  const decks: Array<{ contenu_id: string; langue: string; slides: unknown }> = [];
+  for (const paquet of parPaquets(
+    top.map((c) => c.id),
+    100,
+  )) {
+    decks.push(
+      ...(await toutesLesLignes((de, a) =>
+        supabase
+          .from("contenu_langues")
+          .select("contenu_id, langue, slides")
+          .in("contenu_id", paquet)
+          .order("contenu_id")
+          .order("langue")
+          .range(de, a),
+      )),
     );
-  if (errD) throw errD;
+  }
 
   const deckPar = new Map<
     string,
@@ -7301,10 +7365,17 @@ async function metasMediasPropres(
   if (mediaIds.length === 0) return { urls: {}, visages: {}, captions: {} };
   // Uniquement storage propre/ — jamais le brut TikTok (même si texte_restant
   // est flagué : c'est encore le JPEG Fal, pas le raw).
-  const { data } = await supabase
-    .from("media_library")
-    .select("id, url, storage_path, visage_premier_plan, caption, caption_statut, est_hook")
-    .in("id", mediaIds);
+  // 30/11 : par paquets de 150 ids. 200 à 500 slideshows listés font jusqu'à ~3 000 médias : un seul `.in(...)`
+  // dépassait la taille d'URL et, sinon, les 1 000 lignes d'une requête (vignettes manquantes).
+  const lots = await Promise.all(
+    parPaquets(mediaIds, 150).map((paquet) =>
+      supabase
+        .from("media_library")
+        .select("id, url, storage_path, visage_premier_plan, caption, caption_statut, est_hook")
+        .in("id", paquet),
+    ),
+  );
+  const data = lots.flatMap((l) => l.data ?? []);
   const urls: Record<string, string> = {};
   const visages: Record<string, boolean | null> = {};
   const captions: Record<
@@ -7369,72 +7440,29 @@ export async function listerContenus(opts?: {
   sansCompte?: boolean;
 }): Promise<ContenuListe[]> {
   const limit = opts?.limit ?? 80;
-  let idsFiltres: string[] | null = null;
 
-  if (opts?.labelId) {
-    const { data: liensLab, error: errLab } = await supabase
-      .from("contenu_labels")
-      .select("contenu_id")
-      .eq("label_id", opts.labelId);
-    if (errLab) throw errLab;
-    idsFiltres = [...new Set((liensLab ?? []).map((r) => r.contenu_id as string))];
-    if (idsFiltres.length === 0) return [];
-  } else if (opts?.sansLabel) {
-    // Contenu dont l'id n'apparaît dans aucune ligne contenu_labels.
-    let qTous = supabase
-      .from("contenus")
-      .select("id")
-      .order("created_at", { ascending: false })
-      .limit(2000);
-    if (opts.compteReferenceId) qTous = qTous.eq("compte_reference_id", opts.compteReferenceId);
-    if (opts.sansCompte) qTous = qTous.is("compte_reference_id", null);
-    const [{ data: tous }, { data: avecLabel }] = await Promise.all([
-      qTous,
-      supabase.from("contenu_labels").select("contenu_id"),
-    ]);
-    const pris = new Set((avecLabel ?? []).map((r) => r.contenu_id as string));
-    idsFiltres = (tous ?? [])
-      .map((c) => c.id as string)
-      .filter((id) => !pris.has(id))
-      .slice(0, limit);
-    if (idsFiltres.length === 0) return [];
-  }
-
+  // 30/11 : le filtre par label et « sans label » se font côté serveur, par jointure sur contenu_labels. Avant, les
+  // liens étaient lus d'un coup et coupés à 1 000 : un label de 2 636 slideshows n'en montrait qu'une partie au
+  // hasard, et « sans label » (15 574 liens, 1 000 lus) classait sans label des slideshows qui en avaient un.
+  // Colonnes vides `contenu_labels!inner()` / `contenu_labels()` : la jointure filtre sans rien ajouter aux lignes.
+  let select = "*";
+  if (opts?.labelId) select = "*, contenu_labels!inner()";
+  else if (opts?.sansLabel) select = "*, contenu_labels()";
   let q = supabase
     .from("contenus")
-    .select("*")
+    .select(select)
     .order("created_at", { ascending: false })
+    .order("id")
     .limit(limit);
+  if (opts?.labelId) q = q.eq("contenu_labels.label_id", opts.labelId);
+  else if (opts?.sansLabel) q = q.is("contenu_labels", null);
   if (opts?.statut) q = q.eq("statut", opts.statut);
   if (opts?.compteReferenceId) q = q.eq("compte_reference_id", opts.compteReferenceId);
   if (opts?.sansCompte) q = q.is("compte_reference_id", null);
-  if (idsFiltres) {
-    // Chunk .in() pour rester sous la limite URL PostgREST.
-    const chunk = 80;
-    const contenus: Contenu[] = [];
-    for (let i = 0; i < idsFiltres.length; i += chunk) {
-      const slice = idsFiltres.slice(i, i + chunk);
-      let qChunk = supabase
-        .from("contenus")
-        .select("*")
-        .in("id", slice)
-        .order("created_at", { ascending: false });
-      if (opts?.statut) qChunk = qChunk.eq("statut", opts.statut);
-      if (opts?.compteReferenceId) qChunk = qChunk.eq("compte_reference_id", opts.compteReferenceId);
-      if (opts?.sansCompte) qChunk = qChunk.is("compte_reference_id", null);
-      const { data, error } = await qChunk;
-      if (error) throw error;
-      contenus.push(...((data ?? []) as Contenu[]));
-    }
-    contenus.sort((a, b) => b.created_at.localeCompare(a.created_at));
-    const tronques = contenus.slice(0, limit);
-    if (tronques.length === 0) return [];
-    return enrichirContenusListe(tronques);
-  }
 
   const { data, error } = await q;
   if (error) throw error;
-  const contenus = (data ?? []) as Contenu[];
+  const contenus = (data ?? []) as unknown as Contenu[];
   if (contenus.length === 0) return [];
   return enrichirContenusListe(contenus);
 }
@@ -7443,25 +7471,48 @@ async function enrichirContenusListe(contenus: Contenu[]): Promise<ContenuListe[
   if (contenus.length === 0) return [];
 
   const ids = contenus.map((c) => c.id);
-  const [{ data: liens }, { data: scores }, { data: passages }, { data: tierEtats }, metas] =
-    await Promise.all([
+  // 30/11 : jusqu'à 500 slideshows listés, ~6 langues et ~3 passages chacun : les langues et les passages
+  // dépassaient 1 000 lignes (scores manquants, « 0 post » à tort). Par paquets de 100 ids, page par page.
+  const parPaquetsDe = <T,>(
+    lire: (paquet: string[], de: number, a: number) => PromiseLike<{ data: T[] | null; error: unknown }>,
+  ): Promise<T[]> =>
+    Promise.all(parPaquets(ids, 100).map((paquet) => toutesLesLignes((de, a) => lire(paquet, de, a)))).then((l) =>
+      l.flat(),
+    );
+  const [liens, scores, passages, tierEtats, metas] = await Promise.all([
+    parPaquetsDe((paquet, de, a) =>
       supabase
         .from("contenu_labels")
         .select("contenu_id, label_id, labels(*)")
-        .in("contenu_id", ids),
+        .in("contenu_id", paquet)
+        .order("contenu_id")
+        .order("label_id")
+        .range(de, a),
+    ),
+    parPaquetsDe((paquet, de, a) =>
       supabase
         .from("contenu_langues")
         .select("contenu_id, langue, score, nb_passages")
-        .in("contenu_id", ids),
-      supabase.from("passages").select("contenu_id").in("contenu_id", ids),
+        .in("contenu_id", paquet)
+        .order("contenu_id")
+        .order("langue")
+        .range(de, a),
+    ),
+    parPaquetsDe((paquet, de, a) =>
+      supabase.from("passages").select("contenu_id").in("contenu_id", paquet).order("id").range(de, a),
+    ),
+    parPaquetsDe((paquet, de, a) =>
       supabase
         .from("contenu_tier_etat")
         .select(
           "contenu_id, tier, passages_prevus, tier_cycle, tier_maj_at, publies, en_vol, restants, moyenne_vues, max_vues, nb_150k, mesures, introuvables, en_attente_mesure, dernier_publie_at",
         )
-        .in("contenu_id", ids),
-      metasMediasPropres(contenus),
-    ]);
+        .in("contenu_id", paquet)
+        .order("contenu_id")
+        .range(de, a),
+    ),
+    metasMediasPropres(contenus),
+  ]);
 
   const labelsPar = new Map<string, Label[]>();
   for (const l of liens ?? []) {
@@ -7772,22 +7823,42 @@ export async function setContenuUgcCompatible(
 export async function idsContenusParCompte(
   compteReferenceId: string,
 ): Promise<string[]> {
-  const { data, error } = await supabase
-    .from("contenus")
-    .select("id")
-    .eq("compte_reference_id", compteReferenceId);
-  if (error) throw error;
-  return (data ?? []).map((r) => r.id as string);
+  // 30/11 : page par page (jusqu'à 4 303 slideshows pour un compte source).
+  const data = await toutesLesLignes((de, a) =>
+    supabase.from("contenus").select("id").eq("compte_reference_id", compteReferenceId).order("id").range(de, a),
+  );
+  return data.map((r) => r.id as string);
 }
 
 /** Ids des slideshows portant un label. */
 export async function idsContenusParLabel(labelId: string): Promise<string[]> {
-  const { data: liens, error: errL } = await supabase
-    .from("contenu_labels")
-    .select("contenu_id")
-    .eq("label_id", labelId);
-  if (errL) throw errL;
-  return [...new Set((liens ?? []).map((l) => l.contenu_id as string))];
+  // 30/11 : page par page (jusqu'à 2 636 slideshows sur un label).
+  const liens = await toutesLesLignes((de, a) =>
+    supabase.from("contenu_labels").select("contenu_id").eq("label_id", labelId).order("contenu_id").range(de, a),
+  );
+  return [...new Set(liens.map((l) => l.contenu_id as string))];
+}
+
+/** `structure_slides` des slideshows donnés, par paquets de 100 ids (taille d'URL). */
+async function slidesDesContenus(
+  ids: string[],
+): Promise<Array<{ id: string; structure_slides: Contenu["structure_slides"] }>> {
+  const lots = await Promise.all(
+    parPaquets(ids, 100).map(async (paquet) => {
+      const { data, error } = await supabase.from("contenus").select("id, structure_slides").in("id", paquet);
+      if (error) throw error;
+      return (data ?? []) as Array<{ id: string; structure_slides: Contenu["structure_slides"] }>;
+    }),
+  );
+  return lots.flat();
+}
+
+/** Médias à poser « sans visage » par défaut une fois des slideshows marqués UGC. */
+async function initialiserVisagesDesContenus(ids: string[]): Promise<void> {
+  if (ids.length === 0) return;
+  const rows = await slidesDesContenus(ids);
+  const mediaIds = [...new Set(rows.flatMap((r) => mediaIdsDepuisSlides(r.structure_slides)))];
+  await initialiserVisagesUgcNon(mediaIds);
 }
 
 /** Marque UGC tous les slideshows d'un compte référence. Renvoie les ids. */
@@ -7795,26 +7866,16 @@ export async function marquerUgcParCompte(
   compteReferenceId: string,
   ugc = true,
 ): Promise<string[]> {
-  const { data, error } = await supabase
+  // 30/11 : la mise à jour touche tout le compte d'un coup ; les ids (jusqu'à 4 303) sont relus page par page
+  // plutôt que rendus par l'update, et les slides par paquets.
+  const { error } = await supabase
     .from("contenus")
     .update({ ugc_compatible: ugc })
-    .eq("compte_reference_id", compteReferenceId)
-    .select("id, structure_slides");
+    .eq("compte_reference_id", compteReferenceId);
   if (error) throw error;
-  const rows = data ?? [];
-  if (ugc && rows.length > 0) {
-    const mediaIds = [
-      ...new Set(
-        rows.flatMap((r) =>
-          mediaIdsDepuisSlides(
-            r.structure_slides as Contenu["structure_slides"],
-          ),
-        ),
-      ),
-    ];
-    await initialiserVisagesUgcNon(mediaIds);
-  }
-  return rows.map((r) => r.id as string);
+  const ids = await idsContenusParCompte(compteReferenceId);
+  if (ugc) await initialiserVisagesDesContenus(ids);
+  return ids;
 }
 
 /** Marque UGC tous les slideshows portant un label. Renvoie les ids. */
@@ -7824,13 +7885,19 @@ export async function marquerUgcParLabel(
 ): Promise<string[]> {
   const ids = await idsContenusParLabel(labelId);
   if (ids.length === 0) return [];
-  const { data, error } = await supabase
-    .from("contenus")
-    .update({ ugc_compatible: ugc })
-    .in("id", ids)
-    .select("id, structure_slides");
-  if (error) throw error;
-  const rows = data ?? [];
+  // 30/11 : par paquets de 100 ids (un label en a jusqu'à 2 636 : un seul `.in(...)` dépasse la taille d'URL).
+  const lots = await Promise.all(
+    parPaquets(ids, 100).map(async (paquet) => {
+      const { data, error } = await supabase
+        .from("contenus")
+        .update({ ugc_compatible: ugc })
+        .in("id", paquet)
+        .select("id, structure_slides");
+      if (error) throw error;
+      return data ?? [];
+    }),
+  );
+  const rows = lots.flat();
   if (ugc && rows.length > 0) {
     const mediaIds = [
       ...new Set(
@@ -7851,16 +7918,11 @@ export async function collecterMediaIdsContenus(
   contenuIds: string[],
 ): Promise<string[]> {
   if (contenuIds.length === 0) return [];
-  const { data, error } = await supabase
-    .from("contenus")
-    .select("structure_slides")
-    .in("id", contenuIds);
-  if (error) throw error;
+  // 30/11 : par paquets (jusqu'à 2 636 slideshows d'un label marqués UGC d'un coup).
+  const rows = await slidesDesContenus(contenuIds);
   const set = new Set<string>();
-  for (const row of data ?? []) {
-    for (const id of mediaIdsDepuisSlides(
-      row.structure_slides as Contenu["structure_slides"],
-    )) {
+  for (const row of rows) {
+    for (const id of mediaIdsDepuisSlides(row.structure_slides)) {
       set.add(id);
     }
   }
@@ -7941,26 +8003,36 @@ export interface LigneSurveillance {
  * « ne pas renouveler » se fait côté page avec `estSousSurveillance`.
  */
 export async function listerSurveillanceComptes(): Promise<LigneSurveillance[]> {
-  const { data, error } = await supabase
-    .from("comptes")
-    .select(
-      "id, poster_id, handle_tiktok, persona_nom, avatar_url, langue, created_at, surveillance_skip_jusqu, classement, classement_calcule, classement_verrou, classement_maj_at, classement_rapport, non_renouveler, non_renouveler_at, non_renouveler_raison, non_renouveler_hm_demande, non_renouveler_hm_demande_at, profiles(prenom, nom, email)",
-    )
-    .eq("is_active", true)
-    .neq("type_compte", "cm")
-    .eq("ugcv", false)
-    .order("created_at", { ascending: true });
-  if (error) throw error;
+  // 30/11 : page par page (1 108 comptes suivis : les plus récents manquaient à la surveillance).
+  const data = await toutesLesLignes((de, a) =>
+    supabase
+      .from("comptes")
+      .select(
+        "id, poster_id, handle_tiktok, persona_nom, avatar_url, langue, created_at, surveillance_skip_jusqu, classement, classement_calcule, classement_verrou, classement_maj_at, classement_rapport, non_renouveler, non_renouveler_at, non_renouveler_raison, non_renouveler_hm_demande, non_renouveler_hm_demande_at, profiles(prenom, nom, email)",
+      )
+      .eq("is_active", true)
+      .neq("type_compte", "cm")
+      .eq("ugcv", false)
+      .order("created_at", { ascending: true })
+      .order("id")
+      .range(de, a),
+  );
 
-  const ids = (data ?? []).map((c) => c.id as string);
+  const ids = new Set(data.map((c) => c.id as string));
   const nudges = new Map<string, { n: number; dernier: string | null }>();
-  if (ids.length > 0) {
-    const { data: rows } = await supabase
-      .from("compte_nudges")
-      .select("compte_id, created_at")
-      .in("compte_id", ids)
-      .order("created_at", { ascending: false });
-    for (const r of rows ?? []) {
+  if (ids.size > 0) {
+    // Tous les nudges (quelques centaines), page par page, puis gardés pour ces comptes : un `.in(...)` de
+    // 1 100 ids dépassait la taille d'URL.
+    const rows = await toutesLesLignes((de, a) =>
+      supabase
+        .from("compte_nudges")
+        .select("compte_id, created_at")
+        .order("created_at", { ascending: false })
+        .order("id")
+        .range(de, a),
+    ).catch(() => [] as Array<{ compte_id: string; created_at: string }>);
+    for (const r of rows) {
+      if (!ids.has(r.compte_id as string)) continue;
       const cid = r.compte_id as string;
       const prev = nudges.get(cid);
       nudges.set(cid, {
@@ -7970,7 +8042,7 @@ export async function listerSurveillanceComptes(): Promise<LigneSurveillance[]> 
     }
   }
 
-  return (data ?? []).map((c) => {
+  return data.map((c) => {
     const raw = c.profiles as
       | { prenom: string | null; nom: string | null; email: string | null }
       | Array<{ prenom: string | null; nom: string | null; email: string | null }>

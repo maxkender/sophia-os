@@ -1,4 +1,5 @@
 import { supabase } from "@/lib/supabase/client";
+import { toutesLesLignes } from "@/lib/supabase/toutesLesLignes";
 import { invoke } from "@/features/moteur/api";
 
 import type { DiagnosticCkd } from "./diagnostic";
@@ -569,9 +570,11 @@ export async function listerRecrutement(controleId: string): Promise<Recrutement
 
 /** Les pays où des comptes actifs postent : ceux qu'on propose pour « À recruter ». */
 export async function listerPaysActifs(): Promise<string[]> {
-  const { data, error } = await supabase.from("comptes").select("pays").eq("is_active", true).not("pays", "is", null);
-  if (error) throw error;
-  return [...new Set((data ?? []).map((c) => String(c.pays).toUpperCase()))].sort();
+  // 30/11 : page par page (1 108 comptes actifs : un pays porté seulement par les derniers comptes manquait).
+  const data = await toutesLesLignes((de, a) =>
+    supabase.from("comptes").select("pays").eq("is_active", true).not("pays", "is", null).order("id").range(de, a),
+  );
+  return [...new Set(data.map((c) => String(c.pays).toUpperCase()))].sort();
 }
 
 /** « À recruter » : la HM est déduite de la zone de recrutement, côté serveur. 0 retire la ligne. */

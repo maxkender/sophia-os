@@ -850,7 +850,7 @@ function LigneProposition({
         {d.motifs.length > 0 && (
           <span className="ml-2 inline-flex flex-wrap gap-1 align-middle">
             {d.motifs.map((m) => (
-              <span key={m} className="rounded-full border px-1.5 py-px text-[11px] text-muted-foreground">
+              <span key={m} className="rounded-full border px-1.5 py-px text-xs text-muted-foreground">
                 {t(`ckd.motifs.${m}`)}
               </span>
             ))}
@@ -1630,7 +1630,7 @@ function CelluleReglage({
             if (!regler.isPending) setEdition(false);
           }}
         />
-        {erreur && <p className="text-[11px] text-destructive">{erreur}</p>}
+        {erreur && <p className="text-xs text-destructive">{erreur}</p>}
       </div>
     );
   }

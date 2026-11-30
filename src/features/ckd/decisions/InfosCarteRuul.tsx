@@ -5,6 +5,9 @@
  */
 import { absenceLongue, type CarteRuul, jjmm, texteAway } from "./ruulDecisions";
 
+// 30/11 (nettoyage /admin/auto, étape 3) : tableau dense ; les petites lignes sous un compte
+// restent en text-[11px] (text-xs les ferait passer à la ligne). Ailleurs, text-xs.
+
 export function InfosCarteRuul({ c, lundi }: { c: CarteRuul | undefined; lundi: string }) {
   if (!c) return null;
   const longue = absenceLongue(c, lundi);

@@ -11,6 +11,7 @@ import { StatGroup, StatTile } from "@/components/ui/stat";
 import { Chargement } from "@/components/ui/etats";
 import { Table, TBody, TCell, TH, THead, TRow } from "@/components/ui/tableau";
 import { Badge } from "@/components/ui/badge";
+import { Alert, AlertDescription, AlertTitle } from "@/components/ui/alert";
 import type { PersonneCkd } from "@/features/ckd/api";
 import { aujourdhuiParis } from "@/features/moteur/cohortes";
 import { EtapeBadge } from "@/features/moteur/EtapeBadge";
@@ -171,13 +172,11 @@ export function OngletWarmup({
       ) : (
         <>
           {reste && n - starts > 0 && (
-            <div role="note" className="flex items-start gap-3 rounded-xl border border-warning/40 bg-warning/8 px-4 py-3">
-              <AlertTriangle className="mt-0.5 size-5 shrink-0 text-warning-foreground" aria-hidden />
-              <div>
-                <p className="font-semibold">{t("ckd.cohorte.warmup.alerteStart", { count: n - starts })}</p>
-                <p className="text-sm text-muted-foreground">{t("ckd.cohorte.warmup.alerteStartDetail", { s: sSuivante })}</p>
-              </div>
-            </div>
+            <Alert variant="warning" role="note">
+              <AlertTriangle aria-hidden />
+              <AlertTitle className="font-semibold">{t("ckd.cohorte.warmup.alerteStart", { count: n - starts })}</AlertTitle>
+              <AlertDescription>{t("ckd.cohorte.warmup.alerteStartDetail", { s: sSuivante })}</AlertDescription>
+            </Alert>
           )}
 
           <StatGroup>

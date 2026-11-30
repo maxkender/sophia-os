@@ -10,6 +10,7 @@ import { Input } from "@/components/ui/input";
 import { Segments } from "@/components/ui/segments";
 import { Textarea } from "@/components/ui/textarea";
 import { ErreurChargement } from "@/components/ui/etats";
+import { Alert, AlertDescription } from "@/components/ui/alert";
 import { DialogPaiement } from "@/features/paie/api-upwork/DialogPaiement";
 import { cn } from "@/lib/utils";
 
@@ -85,9 +86,11 @@ function RaisonKillSansPaie({ posterId }: { posterId: string }) {
   const lu = useQuery({ queryKey: ["disputes", "kill-sans-paie", posterId], queryFn: () => lireKillSansPaie(posterId) });
   if (!lu.data) return null;
   return (
-    <p className="rounded-md border border-warning/40 bg-warning/10 px-2 py-1" data-testid="raison-kill-sans-paie">
-      {t("disputes.killSansPaie", { raison: lu.data.raison, semaine: lu.data.semaine, montant: lu.data.montant ?? "?" })}
-    </p>
+    <Alert variant="warning" data-testid="raison-kill-sans-paie">
+      <AlertDescription className="text-foreground">
+        {t("disputes.killSansPaie", { raison: lu.data.raison, semaine: lu.data.semaine, montant: lu.data.montant ?? "?" })}
+      </AlertDescription>
+    </Alert>
   );
 }
 

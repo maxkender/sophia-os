@@ -9,6 +9,9 @@ import { cn } from "@/lib/utils";
 import { type ContextePosteur, joursDepuis, type MessageContexte } from "./contexte";
 import { TD } from "./TableauComptes";
 
+// 30/11 (nettoyage /admin/auto, étape 3) : tableau dense ; les petites lignes sous un compte
+// restent en text-[11px] (text-xs les ferait passer à la ligne). Ailleurs, text-xs.
+
 const P = "autoOnglets.decisions.liste.contexte";
 
 const ICONES: Record<string, typeof Hash> = {

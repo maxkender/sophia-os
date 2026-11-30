@@ -134,7 +134,7 @@ function DetailPosteur({ posteur, demandes, refEdition }: { posteur: PosteurJour
         {c && fil.length === 0 && <p className="text-muted-foreground">Aucun échange sur les 60 derniers jours.</p>}
         {fil.map((e, i) => (
           <div key={i} className={cn("rounded-md px-2.5 py-1.5", e.sens === "in" ? "mr-8 border bg-background" : e.sens === "action" ? "text-xs text-muted-foreground" : "ml-8 bg-primary/10")}>
-            <div className="text-[11px] text-muted-foreground">
+            <div className="text-xs text-muted-foreground">
               {e.sens === "in" ? "Posteur" : e.qui} · {LIBELLE_CANAL[e.canal] ?? e.canal} · {quand(e.at)}
             </div>
             <div className="whitespace-pre-wrap break-words">{(e.texte ?? "").slice(0, tout ? 4000 : 400)}</div>

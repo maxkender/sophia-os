@@ -45,6 +45,9 @@ import {
 } from "./semaineComptes";
 import { BarreFiltres, CelluleCompte, CellulesJours, CelluleVues, Choix, EnTetesJours, Signaux, TD } from "./TableauComptes";
 
+// 30/11 (nettoyage /admin/auto, étape 3) : tableau dense ; les petites lignes sous un compte
+// restent en text-[11px] (text-xs les ferait passer à la ligne). Ailleurs, text-xs.
+
 const CHOIX: readonly ChoixJeudi[] = ["nudge", "recreate", "kill_samedi", "rien"];
 
 type FiltrePlateforme = "" | "ruul" | "upwork";

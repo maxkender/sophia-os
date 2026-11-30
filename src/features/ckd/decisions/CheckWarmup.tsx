@@ -11,6 +11,7 @@ import { Input } from "@/components/ui/input";
 import { ErreurChargement } from "@/components/ui/etats";
 import { Table, TBody, TCell, TH, THead, TRow } from "@/components/ui/tableau";
 import { Segments } from "@/components/ui/segments";
+import { localeDate } from "@/locales/localeDate";
 import { Check, X } from "lucide-react";
 import { releverCompte } from "@/features/needsYou/api";
 import { aujourdhuiParis } from "@/features/moteur/cohortes";
@@ -48,10 +49,10 @@ const P = "autoOnglets.decisions.dimanche";
 
 const jourHeure = (iso: string | null | undefined) =>
   iso
-    ? new Intl.DateTimeFormat("en-GB", { day: "numeric", month: "short", hour: "2-digit", minute: "2-digit", timeZone: "Europe/Paris" }).format(new Date(iso))
+    ? new Intl.DateTimeFormat(localeDate(), { day: "numeric", month: "short", hour: "2-digit", minute: "2-digit", timeZone: "Europe/Paris" }).format(new Date(iso))
     : "—";
 const jour = (iso: string | null | undefined) =>
-  iso ? new Intl.DateTimeFormat("en-GB", { day: "numeric", month: "short", timeZone: "Europe/Paris" }).format(new Date(iso)) : "—";
+  iso ? new Intl.DateTimeFormat(localeDate(), { day: "numeric", month: "short", timeZone: "Europe/Paris" }).format(new Date(iso)) : "—";
 
 const CHOIX: readonly ChoixDimanche[] = ["keep", "mardi", "reporter", "kill"];
 // Parcours Ruul (point 8) : « Start Tuesday » et « Postpone » sont pour Upwork seulement ; un posteur Ruul
@@ -176,13 +177,13 @@ function Lectures({ l, x, lundi }: { l: LigneWarmup; x: ContexteRecrue | undefin
           {lectures.slice(0, 4).map((r) => (
             <li key={`${r.at}-${r.methode}`} title={r.brut ?? undefined}>
               <span className="text-muted-foreground">{jourHeure(r.at)} · </span>
-              <Badge variant="outline" className="px-1 py-0 text-[10px]">{t(`${P}.v2.methodes.${r.methode}`)}</Badge>{" "}
+              <Badge size="sm" variant="outline">{t(`${P}.v2.methodes.${r.methode}`)}</Badge>{" "}
               {r.existe === false
                 ? t(`${P}.releve.introuvable`)
                 : r.existe === null
                 ? t(`${P}.releve.illisible`)
                 : t(`${P}.releve.ok`, { abonnements: r.abonnements ?? 0, posts: r.videos ?? 0 })}
-              {r.brut && <span className="block truncate text-[10px] text-muted-foreground">{r.brut}</span>}
+              {r.brut && <span className="block truncate text-xs text-muted-foreground">{r.brut}</span>}
             </li>
           ))}
         </ul>

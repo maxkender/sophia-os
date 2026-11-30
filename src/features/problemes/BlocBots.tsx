@@ -5,6 +5,7 @@ import { useTranslation } from "react-i18next";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
+import { MICRO_LABEL } from "@/components/ui/micro-label";
 import { Bot } from "lucide-react";
 import { localeDate } from "@/locales/localeDate";
 
@@ -51,7 +52,7 @@ export function BlocBots() {
         <span className="text-xs text-muted-foreground">{t(`${P}.garde`)}</span>
       </div>
       {message && <p className="text-xs text-destructive">{message}</p>}
-      <p className="text-xs font-medium uppercase tracking-wide text-muted-foreground">{t(`${P}.faits`, { count: liste.length })}</p>
+      <p className={MICRO_LABEL}>{t(`${P}.faits`, { count: liste.length })}</p>
       {liste.map((a) => (
         <Card key={a.id} data-testid="action-bot">
           <CardContent className="space-y-1 p-3 text-sm">

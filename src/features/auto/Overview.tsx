@@ -7,6 +7,7 @@ import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { ErreurChargement } from "@/components/ui/etats";
+import { StatTile } from "@/components/ui/stat";
 import { useAuth } from "@/features/auth/AuthContext";
 import { duree } from "@/features/pipeline/logique";
 import { lienConnexionUpwork } from "@/features/upwork/api";
@@ -179,21 +180,7 @@ function CompteSecours({ c, admin }: { c: SanteCompteUpwork | null; admin: boole
 // Today
 // ---------------------------------------------------------------------------
 
-function Compteur({ n, libelle, vers, alerte }: { n: number; libelle: string; vers: string; alerte?: boolean }) {
-  return (
-    <Link
-      to={vers}
-      className={cn(
-        "flex min-w-36 flex-1 flex-col rounded-lg border px-3 py-2 transition-colors hover:bg-muted/50",
-        alerte && n > 0 && "border-warning/60 bg-warning/10",
-      )}
-      data-compteur={vers}
-    >
-      <span className="text-xl font-semibold tabular-nums">{n}</span>
-      <span className="text-xs text-muted-foreground">{libelle}</span>
-    </Link>
-  );
-}
+
 
 /**
  * Prompt 22, partie 3 : « Today », des compteurs cliquables. Un clic mène à
@@ -235,13 +222,22 @@ export function CarteAujourdhui() {
                 ))}
               </div>
             </div>
-            <div className="flex flex-wrap gap-2">
-              <Compteur n={d.kills.length} libelle={t("auto.today.kills")} vers="/admin/auto/recruits?risque=1" alerte />
-              <Compteur n={d.a_lire} libelle={t("auto.today.aLire")} vers="/admin/auto/problemes?type=message_a_lire,reponse_peu_sure" alerte />
-              <Compteur n={d.questions_paie} libelle={t("auto.today.questionsPaie")} vers="/admin/auto/problemes?type=question_paie" alerte />
-              <Compteur n={d.contrats_a_relier} libelle={t("auto.today.contrats")} vers="/admin/auto/recruits#contrats" alerte />
-              <Compteur n={d.arrets_a_la_main} libelle={t("auto.today.arrets")} vers="/admin/auto/recruits#arrets" alerte />
-              <Compteur n={d.paie_a_verifier} libelle={t("auto.today.paie")} vers="/admin/auto/payroll" alerte />
+            {/* Des cases StatTile cliquables : une case qui attend quelqu'un passe en orange. */}
+            <div className="grid grid-cols-2 gap-px overflow-hidden rounded-lg border bg-border/70 sm:grid-cols-3">
+              {(
+                [
+                  [d.kills.length, t("auto.today.kills"), "/admin/auto/recruits?risque=1"],
+                  [d.a_lire, t("auto.today.aLire"), "/admin/auto/problemes?type=message_a_lire,reponse_peu_sure"],
+                  [d.questions_paie, t("auto.today.questionsPaie"), "/admin/auto/problemes?type=question_paie"],
+                  [d.contrats_a_relier, t("auto.today.contrats"), "/admin/auto/recruits#contrats"],
+                  [d.arrets_a_la_main, t("auto.today.arrets"), "/admin/auto/recruits#arrets"],
+                  [d.paie_a_verifier, t("auto.today.paie"), "/admin/auto/payroll"],
+                ] as const
+              ).map(([n, libelle, vers]) => (
+                <Link key={vers} to={vers} data-compteur={vers} className="grid transition-opacity hover:opacity-80">
+                  <StatTile compact label={libelle} value={n} tone={n > 0 ? "attention" : "neutre"} />
+                </Link>
+              ))}
             </div>
             {d.kills.length > 0 && (
               <ul className="space-y-0.5" data-testid="kills-en-cours">

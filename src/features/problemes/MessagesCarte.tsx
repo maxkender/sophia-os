@@ -23,7 +23,7 @@ export function MessagesCarte({ messages, sansReponse }: { messages: MessageCart
         </p>
       )}
       {liste.length > 0 && (
-        <button type="button" className="text-[11px] text-primary underline" onClick={() => setOuvert(!ouvert)}>
+        <button type="button" className="text-xs text-primary underline" onClick={() => setOuvert(!ouvert)}>
           {t(ouvert ? `${P}.masquer` : `${P}.voir`, { count: liste.length })}
         </button>
       )}

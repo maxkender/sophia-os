@@ -86,7 +86,7 @@ function ChampTexte({
     <div className="space-y-1.5" data-texte={x.id}>
       <label htmlFor={id} className="flex flex-wrap items-center gap-2 text-sm font-medium">
         {t(`autoOnglets.textes.items.${x.id}`)}
-        <code className="text-[11px] font-normal text-muted-foreground">
+        <code className="text-xs font-normal text-muted-foreground">
           {x.cle}
           {x.chemin ? `.${x.chemin}` : ""}
         </code>
@@ -103,7 +103,7 @@ function ChampTexte({
       )}
       {texte.trim() && (
         <div className="space-y-0.5">
-          <p className="text-[11px] font-medium text-muted-foreground">{t("reglagesOs.apercu")}</p>
+          <p className="text-xs font-medium text-muted-foreground">{t("reglagesOs.apercu")}</p>
           <pre className="whitespace-pre-wrap rounded-md border bg-muted/40 p-2 text-xs" data-testid={`apercu-${x.id}`}>
             {remplirVariables(texte, vars)}
           </pre>

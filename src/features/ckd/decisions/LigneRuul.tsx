@@ -10,6 +10,9 @@ import { cn } from "@/lib/utils";
 
 import { emailRevenu, enPause, type InfoRuul, jjmm, payableLundi } from "./ruulDecisions";
 
+// 30/11 (nettoyage /admin/auto, étape 3) : tableau dense ; les petites lignes sous un compte
+// restent en text-[11px] (text-xs les ferait passer à la ligne). Ailleurs, text-xs.
+
 export { BadgePlateforme } from "@/features/ruul/BadgePlateforme";
 
 function Pastille({ ok, libelle }: { ok: boolean; libelle: string }) {
@@ -74,7 +77,7 @@ export function LigneRuul({ i, maintenant = new Date() }: { i: InfoRuul | undefi
         )}
         {demande && (
           <p className="line-clamp-2">
-            <Badge variant="secondary" className="mr-1 h-4 px-1 text-[10px]">Support</Badge>
+            <Badge size="sm" variant="secondary" className="mr-1">Support</Badge>
             {demande.categorie ?? "demande"} · {demande.statut ?? "?"} · {ilYa(demande.at, maintenant)}{demande.texte ? ` : ${demande.texte}` : ""}
           </p>
         )}

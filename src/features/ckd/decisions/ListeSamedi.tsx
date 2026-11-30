@@ -8,6 +8,8 @@ import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/com
 import { Input } from "@/components/ui/input";
 import { Chargement, ErreurChargement } from "@/components/ui/etats";
 import { Table, TBody, TCell, TH, THead, TRow } from "@/components/ui/tableau";
+import { Alert, AlertDescription, AlertTitle } from "@/components/ui/alert";
+import { localeDate } from "@/locales/localeDate";
 import { OngletsAuto } from "@/features/auto/OngletsAuto";
 import { TriangleAlert } from "lucide-react";
 import { useAuth } from "@/features/auth/AuthContext";
@@ -89,6 +91,9 @@ import { plateformeDe, useIdsRuul, usePlateformeDecisions } from "@/features/ruu
 import { InfosCarteRuul } from "./InfosCarteRuul";
 import { choixRuulImpose, lireCartesRuul } from "./ruulDecisions";
 
+// 30/11 (nettoyage /admin/auto, étape 3) : tableau dense ; les petites lignes sous un compte
+// restent en text-[11px] (text-xs les ferait passer à la ligne). Ailleurs, text-xs.
+
 const CHOIX: readonly ChoixSamedi[] = ["kill", "kill_np", "double", "keep", "repondre"];
 // Lundi 2/11 : le samedi ne reporte plus personne (les reports se décident le dimanche soir).
 const AUTRES: readonly ChoixSamedi[] = ["recreate", "pause"];
@@ -124,10 +129,11 @@ function RaisonSansPaieSaisie({ posterId, lundi, valeur, onChange }: { posterId:
   const fiche = useFicheSamedi(posterId, lundi, true);
   const p = "autoOnglets.decisions.liste.samedi.sansPaie";
   return (
-    <div className="space-y-1.5 rounded-md border border-destructive/40 bg-destructive/5 p-2 text-xs" data-testid="raison-sans-paie">
-      <p className="font-medium">{t(`${p}.enJeu`, { montant: fiche.data?.semaine?.montant ?? "…" })}</p>
+    <Alert variant="error" className="text-xs" data-testid="raison-sans-paie">
+      <AlertTitle>{t(`${p}.enJeu`, { montant: fiche.data?.semaine?.montant ?? "…" })}</AlertTitle>
+      <AlertDescription className="gap-1.5">
       <p className="text-destructive">{t(`${p}.avertissement`)}</p>
-      <div className="flex flex-wrap items-center gap-2">
+      <div className="flex flex-wrap items-center gap-2 text-foreground">
         <select
           className="h-8 rounded-md border bg-background px-2"
           aria-label={t(`${p}.raison`)}
@@ -140,7 +146,8 @@ function RaisonSansPaieSaisie({ posterId, lundi, valeur, onChange }: { posterId:
         <Input className="h-8 max-w-md" aria-label={t(`${p}.detail`)} placeholder={t(`${p}.detail`)} value={valeur.detail}
           onChange={(e) => onChange({ ...valeur, detail: e.target.value })} />
       </div>
-    </div>
+      </AlertDescription>
+    </Alert>
   );
 }
 
@@ -149,7 +156,7 @@ function CelluleReports({ r }: { r: ReportsPosteur | undefined }) {
   const { t } = useTranslation();
   if (!r) return <span className="text-xs text-muted-foreground">—</span>;
   const date = r.premiere_cohorte
-    ? new Intl.DateTimeFormat("en-GB", { day: "numeric", month: "short", timeZone: "UTC" }).format(new Date(`${r.premiere_cohorte}T12:00:00Z`))
+    ? new Intl.DateTimeFormat(localeDate(), { day: "numeric", month: "short", timeZone: "UTC" }).format(new Date(`${r.premiere_cohorte}T12:00:00Z`))
     : "—";
   return (
     <div className="max-w-48 space-y-0.5 text-xs" data-testid="reports" data-regle={r.regle ? "oui" : "non"}>
@@ -166,7 +173,7 @@ function CelluleReports({ r }: { r: ReportsPosteur | undefined }) {
 function BadgePreparee({ b }: { b: BrouillonSamedi }) {
   const { t } = useTranslation();
   const quand = b.maj_at
-    ? new Intl.DateTimeFormat("en-GB", { weekday: "short", day: "numeric", month: "short", timeZone: "Europe/Paris" }).format(new Date(b.maj_at))
+    ? new Intl.DateTimeFormat(localeDate(), { weekday: "short", day: "numeric", month: "short", timeZone: "Europe/Paris" }).format(new Date(b.maj_at))
     : "—";
   return (
     <div className="mt-1 max-w-64 space-y-0.5 text-xs" data-testid="decision-preparee">
@@ -588,7 +595,7 @@ export function ListeSamedi({ maintenant = new Date() }: { maintenant?: Date }) 
             {etats.data?.get(c.compte_id)?.kill_jeudi_at && (
               <p className="mt-1 max-w-56 text-[11px]" data-testid="kill-jeudi">
                 {t("autoOnglets.decisions.liste.handle.killJeudi", {
-                  date: new Intl.DateTimeFormat("en-GB", { day: "numeric", month: "short", timeZone: "Europe/Paris" }).format(new Date(etats.data.get(c.compte_id)!.kill_jeudi_at!)),
+                  date: new Intl.DateTimeFormat(localeDate(), { day: "numeric", month: "short", timeZone: "Europe/Paris" }).format(new Date(etats.data.get(c.compte_id)!.kill_jeudi_at!)),
                   phrase: etats.data.get(c.compte_id)!.kill_jeudi_phrase ?? "—",
                 })}
                 {postsDepuisJeudi(c) > 0 && (

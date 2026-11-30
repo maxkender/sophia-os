@@ -18,6 +18,7 @@ import { Input } from "@/components/ui/input";
 import { BarreChargement } from "@/components/ui/progress";
 import { ErreurChargement } from "@/components/ui/etats";
 import { Table, TBody, TCell, TH, THead, TRow } from "@/components/ui/tableau";
+import { Alert, AlertTitle } from "@/components/ui/alert";
 import { lireBonus, lireReglagesBonus, marquerBonusPaye } from "@/features/bonus/api";
 import { prochainLundiBonus } from "@/features/bonus/logique";
 import { ajouterJours } from "@/features/onboarding/datesRuul";
@@ -261,7 +262,7 @@ function CelluleTarifContrat({ tarif }: { tarif?: TarifPaie }) {
   return (
     <span className={cn("tabular-nums", different && "font-semibold text-warning-foreground")} title={tarif.raison ?? ""}>
       {tarif.tarif_contrat === null ? "—" : dollars(tarif.tarif_contrat, langue)}
-      {tarif.force && <span className="ml-1 text-[10px] text-muted-foreground">{t("paie.liste.tarifs.force")}</span>}
+      {tarif.force && <span className="ml-1 text-xs text-muted-foreground">{t("paie.liste.tarifs.force")}</span>}
     </span>
   );
 }
@@ -342,7 +343,7 @@ function LignePaie({
           </p>
         )}
         {note && (
-          <p className="mt-0.5 text-[11px] text-warning-foreground" data-note-jalon={note}>
+          <p className="mt-0.5 text-xs text-warning-foreground" data-note-jalon={note}>
             {TEXTES_NOTE_JALON[note]}
           </p>
         )}
@@ -350,7 +351,7 @@ function LignePaie({
           raisons
             .filter((r) => r !== "tarif_manquant")
             .map((r) => (
-              <p key={r} className="mt-0.5 text-[11px] text-muted-foreground">
+              <p key={r} className="mt-0.5 text-xs text-muted-foreground">
                 {t(`paie.liste.raisons.${r}`)}
               </p>
             ))}
@@ -661,9 +662,9 @@ export function ListePaie({ semaine, simulation = false }: { semaine: string; si
   return (
     <div className="space-y-4" data-testid="liste-paie">
       {simulation && (
-        <p className="rounded-md border border-info/40 bg-info/8 px-3 py-2 text-sm font-medium" data-testid="paie-simulation">
-          {t("paie.liste.simulationBandeau")}
-        </p>
+        <Alert variant="info" data-testid="paie-simulation">
+          <AlertTitle>{t("paie.liste.simulationBandeau")}</AlertTitle>
+        </Alert>
       )}
       {!simulation && <PaieAuto semaine={semaine} />}
       {/* Prompt 26 : la paie du lundi, simulée (rien n'est payé). */}

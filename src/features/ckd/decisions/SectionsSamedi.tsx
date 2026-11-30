@@ -7,6 +7,7 @@ import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
 import { ErreurChargement } from "@/components/ui/etats";
 import { Table, TBody, TCell, TH, THead, TRow } from "@/components/ui/tableau";
+import { localeDate } from "@/locales/localeDate";
 import { conversationDe, useConversations } from "@/features/upwork/conversation";
 import { LienConversation } from "@/features/upwork/LienConversation";
 
@@ -24,7 +25,7 @@ import { TD } from "./TableauComptes";
 const P = "autoOnglets.decisions.liste.samedi";
 
 const date = (iso: string | null | undefined) =>
-  iso ? new Intl.DateTimeFormat("en-GB", { day: "numeric", month: "short", timeZone: "Europe/Paris" }).format(new Date(iso)) : "—";
+  iso ? new Intl.DateTimeFormat(localeDate(), { day: "numeric", month: "short", timeZone: "Europe/Paris" }).format(new Date(iso)) : "—";
 
 /** « 331 shown out of 347 active posters (381 accounts) » et, repliée, la liste « Not in the list ». */
 export function CompteurCouverture({ c }: { c: Couverture }) {

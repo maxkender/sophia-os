@@ -16,6 +16,8 @@
 -- rien (20/11) et se relance d'un clic (`sources_essai_lever`, bouton de la Bible et de la page Sources), qui note
 -- la raison `main`. `essai_jours_max` à 0 retire le délai.
 --
+-- ✅ Appliquée le 2026-11-30 (MCP). @soci.apuntes, levée à la main le matin même, a reçu la raison `main`.
+--
 -- Retour arrière : réappliquer `sources_essais_juger` et `sources_essai_lever` de 0686 ; la colonne et le réglage
 -- peuvent rester.
 

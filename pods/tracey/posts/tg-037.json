@@ -1,0 +1,106 @@
+{
+ "id": "tg-037",
+ "type_bleo": "full_test",
+ "titre": {
+  "en": "5 tiny things that quietly help an adhd brain focus"
+ },
+ "legendes": {
+  "en": "#adhd #focus #brain #productivity #selfimprovement"
+ },
+ "musique": {
+  "titre": "original sound",
+  "url": "https://www.tiktok.com/music/original-sound-7695559841083427592"
+ },
+ "notes": "Full test (pas de post source) : « 5 tiny things that quietly help an adhd brain focus », une accroche jamais faite chez nous, au ton de @traceygreen589 (ses listes « 5 signs… », « 10/10 habits… »). Photo « lecture » reprise de tg-016. Couverture : une IRM neuve (irm-037). Slide Atala sur une photo de course de la banque (5cfbcf1b), slide Artura sur un tableau ou un musée de la banque (6dd6a585), cta B pour les deux. Les autres en Seedream.",
+ "banque": {
+  "images/banque/c-sable.jpg": "5cfbcf1b-481a-4df2-bdd1-dc47c79b4ece",
+  "images/banque/a-zeus.jpg": "6dd6a585-f141-488e-994e-1191e6be87f6"
+ },
+ "slides": [
+  {
+   "type": "couverture",
+   "photo": "images/photos/irm-037.jpg",
+   "en": {
+    "titre": "5 tiny things that quietly help\nan adhd brain focus",
+    "note": "(neuroscience backed)"
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/lumiere-matin.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "work next to a window",
+    "accroche": "daylight makes the _first hour_ _easier_",
+    "colonne": [
+     "natural light and a view outside make it easier to sit down and start, without a screen to hide behind"
+    ],
+    "chute": "move your desk closer to the light"
+   }
+  },
+  {
+   "type": "atala",
+   "photo": "images/banque/c-sable.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "a short run before work",
+    "accroche": "ten minutes of _moving_, an hour of _sitting_ still",
+    "colonne": [
+     "burning off restless energy first makes it easier to stay in one chair later",
+     "_pro tip_: atala builds my runs around my goal and adjusts them every week"
+    ],
+    "chute": "15 minutes, before you open the laptop"
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/bureau-vide.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "one thing on your desk",
+    "accroche": "nothing else to _pick up_, nothing to _distract_",
+    "colonne": [
+     "a clear desk means fewer things pulling at your attention, so the one task wins"
+    ],
+    "chute": "clear it every night before bed"
+   }
+  },
+  {
+   "type": "artura",
+   "photo": "images/banque/a-zeus.jpg",
+   "cadrage": {
+    "y": 0.4
+   },
+   "en": {
+    "nom": "one painting as a break",
+    "accroche": "a _real_ break that isn't _a feed_",
+    "colonne": [
+     "a few minutes with one painting rests your eyes and your brain without dragging you into a scroll",
+     "_pro tip_: artura gives me one painting a day and the story behind it, in a few minutes"
+    ],
+    "chute": "look at one painting between two tasks"
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/lecture.jpg",
+   "cadrage": {
+    "y": 0.45
+   },
+   "en": {
+    "nom": "reading on paper",
+    "accroche": "a page has _no notifications_",
+    "colonne": [
+     "paper keeps you on one line at a time, so a jumpy brain has nothing to jump to"
+    ],
+    "chute": "ten pages before you touch your phone"
+   }
+  }
+ ]
+}

@@ -1,0 +1,111 @@
+{
+ "id": "tg-036",
+ "source": {
+  "url": "https://www.tiktok.com/@traceygreen589/photo/7709230643372166413",
+  "vues": 152700,
+  "publie_le": "2026-11-17",
+  "accroche": "5 signs your brain is finally unrotting"
+ },
+ "titre": {
+  "en": "5 signs your brain is finally unrotting"
+ },
+ "legendes": {
+  "en": "#dopaminedetox #brain #screentime #selfimprovement #focus"
+ },
+ "musique": {
+  "titre": "original sound",
+  "url": "https://www.tiktok.com/music/original-sound-7695559841083427592"
+ },
+ "notes": "Remake du post de @traceygreen589 « 5 signs your brain is finally unrotting » (152,7 k vues, 17/11, pas encore fait chez nous) : même accroche, même format (cinq signes), nos textes ; ses phrases et sa pub (Brainmaxx) jamais reprises. Couverture : une IRM neuve (irm-036). Slide Atala sur une photo de course de la banque (3d423f1c), slide Artura sur un tableau ou un musée de la banque (07a113ad), cta A pour les deux. Les autres en Seedream.",
+ "banque": {
+  "images/banque/c-front-mer.jpg": "3d423f1c-dbd3-4fb7-a58f-e31876e442a2",
+  "images/banque/a-encre.jpg": "07a113ad-e48e-4907-9d4b-9453be476f40"
+ },
+ "slides": [
+  {
+   "type": "couverture",
+   "photo": "images/photos/irm-036.jpg",
+   "en": {
+    "titre": "5 signs your brain is\nfinally unrotting",
+    "note": "(neuroscience backed)"
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/livre-fini.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "you finished a book",
+    "accroche": "the _whole thing_, not just _the first chapter_",
+    "colonne": [
+     "reading for an hour without checking your phone means your attention is getting its _stamina_ back"
+    ],
+    "chute": "leave the next book on your pillow"
+   }
+  },
+  {
+   "type": "atala",
+   "photo": "images/banque/c-front-mer.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "you'd rather run than scroll",
+    "accroche": "your legs want to _move_, not your _thumb_",
+    "colonne": [
+     "when a run sounds better than an hour on your phone, your brain is finding real rewards again",
+     "_pro tip_: i use atala, an ai running coach that plans my week around my goal"
+    ],
+    "chute": "pick a 5k and give yourself 8 weeks"
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/ecran-gris.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "you forget your phone",
+    "accroche": "it sits there and you _don't_ _reach_ for it",
+    "colonne": [
+     "leaving it face down for an hour without noticing is a big sign the habit is breaking"
+    ],
+    "chute": "keep it in another room while you work"
+   }
+  },
+  {
+   "type": "artura",
+   "photo": "images/banque/a-encre.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "you can look at one painting",
+    "accroche": "five minutes on _one picture_, _no skipping_",
+    "colonne": [
+     "staying with one image instead of swiping to the next means your focus is coming back",
+     "_pro tip_: i use artura, one artwork a day with its story, zooming into the details you'd miss"
+    ],
+    "chute": "try one painting today and time yourself"
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/promenade-sans.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "you walk without headphones",
+    "accroche": "just _your thoughts_ and _the street_",
+    "colonne": [
+     "being okay with a quiet walk means your brain doesn't need constant input anymore"
+    ],
+    "chute": "try one walk this week with nothing in your ears"
+   }
+  }
+ ]
+}

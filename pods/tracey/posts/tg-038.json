@@ -1,0 +1,106 @@
+{
+ "id": "tg-038",
+ "type_bleo": "full_test",
+ "titre": {
+  "en": "5 sunday resets for a scattered brain"
+ },
+ "legendes": {
+  "en": "#adhd #sundayreset #brain #focus #selfimprovement"
+ },
+ "musique": {
+  "titre": "original sound",
+  "url": "https://www.tiktok.com/music/original-sound-7695559841083427592"
+ },
+ "notes": "Full test (pas de post source) : « 5 sunday resets for a scattered brain », une accroche jamais faite chez nous, au ton de @traceygreen589 (ses listes de 5). Couverture : une IRM neuve (irm-038). Slide Atala sur une photo de course de la banque (499b4f60), slide Artura sur un tableau ou un musée de la banque (96ee3a56), cta A pour les deux. Les autres en Seedream.",
+ "banque": {
+  "images/banque/c-grillage.jpg": "499b4f60-9262-4341-925c-8d08e1bbe433",
+  "images/banque/a-cherubin.jpg": "96ee3a56-2fc0-482a-9df0-737e47e70841"
+ },
+ "slides": [
+  {
+   "type": "couverture",
+   "photo": "images/photos/irm-038.jpg",
+   "en": {
+    "titre": "5 sunday resets for a\nscattered brain",
+    "note": "(neuroscience backed)"
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/linge.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "fold the laundry",
+    "accroche": "a _small mess_ turned into _neat piles_",
+    "colonne": [
+     "folding is simple and repetitive, and finishing it gives a tired brain a quick sense of order"
+    ],
+    "chute": "put on one album and fold until it ends"
+   }
+  },
+  {
+   "type": "atala",
+   "photo": "images/banque/c-grillage.jpg",
+   "cadrage": {
+    "y": 0.88
+   },
+   "en": {
+    "nom": "one easy run",
+    "accroche": "slow, _outside_ and _no pressure_",
+    "colonne": [
+     "an easy sunday run clears the week out of your head, and a plan tells you how far is enough",
+     "_pro tip_: i use atala, an ai running coach that plans my week around my goal"
+    ],
+    "chute": "run slow enough to talk"
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/marche-courses.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "walk to the shops",
+    "accroche": "fresh air _and_ a _tiny mission_",
+    "colonne": [
+     "a short walk with a list is movement and a small task in one, perfect for a scattered brain"
+    ],
+    "chute": "leave the car and take a bag"
+   }
+  },
+  {
+   "type": "artura",
+   "photo": "images/banque/a-cherubin.jpg",
+   "cadrage": {
+    "y": 0.3
+   },
+   "en": {
+    "nom": "one quiet museum hour",
+    "accroche": "calm rooms and _one beautiful thing_",
+    "colonne": [
+     "a slow sunday visit gives your brain something new without any noise",
+     "_pro tip_: i use artura, one artwork a day with its story, zooming into the details you'd miss"
+    ],
+    "chute": "go when it opens, leave when you feel calm"
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/cuisine-simple.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "cook one big pot",
+    "accroche": "cook once, _eat well_ all _week_",
+    "colonne": [
+     "one pot of soup means fewer decisions later, and a busy brain loves fewer decisions"
+    ],
+    "chute": "one easy recipe, double the amount"
+   }
+  }
+ ]
+}

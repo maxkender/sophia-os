@@ -1,0 +1,113 @@
+{
+ "id": "tg-035",
+ "source": {
+  "url": "https://www.tiktok.com/@traceygreen589/photo/7710706163360255263",
+  "vues": 532100,
+  "publie_le": "2026-11-21",
+  "accroche": "10/10 niche hobbies that actually work if you have adhd"
+ },
+ "type_bleo": "declinaison",
+ "parent_contenu_id": "65ab3f8d-14fb-47ac-b2cc-c9a87993ee18",
+ "titre": {
+  "en": "10/10 niche hobbies that actually work if you have adhd"
+ },
+ "legendes": {
+  "en": "#adhd #hobbies #focus #brain #niche"
+ },
+ "musique": {
+  "titre": "original sound",
+  "url": "https://www.tiktok.com/music/original-sound-7695559841083427592"
+ },
+ "notes": "Déclinaison G1 de tg-003 (famille gagnante de la boîte du 30/11 : el 7,2 k, it 5,8 k, de 4,2 k), titre du parent mot pour mot, autres loisirs, autres images, autre CTA (B). Couverture : une IRM neuve (irm-035). Slide Atala sur une photo de course de la banque (4b54aed1), slide Artura sur un tableau ou un musée de la banque (17aca04b), cta B pour les deux. Les autres en Seedream.",
+ "banque": {
+  "images/banque/c-mer-aube.jpg": "4b54aed1-64dc-4ca1-bd6a-7d03906bd7eb",
+  "images/banque/a-miroir.jpg": "17aca04b-f84a-4be0-b2bb-5dce3b34b4e3"
+ },
+ "slides": [
+  {
+   "type": "couverture",
+   "photo": "images/photos/irm-035.jpg",
+   "en": {
+    "titre": "10/10 niche hobbies that\nactually work if you have adhd",
+    "note": "(neuroscience backed)"
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/calligraphie.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "calligraphy",
+    "accroche": "one stroke, _one breath_, _full focus_",
+    "colonne": [
+     "each stroke takes a second and you see right away if it worked, so a scattered brain locks onto the _pen_"
+    ],
+    "chute": "a broad nib pen and cheap ink to start"
+   }
+  },
+  {
+   "type": "atala",
+   "photo": "images/banque/c-mer-aube.jpg",
+   "cadrage": {
+    "y": 0.75
+   },
+   "en": {
+    "nom": "running at dawn",
+    "accroche": "the sea, _the sky_ and _nobody else_",
+    "colonne": [
+     "an early run burns off restless energy before the day starts pulling you in ten directions",
+     "_pro tip_: atala builds my runs around my goal and adjusts them every week"
+    ],
+    "chute": "go out before you check anything"
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/speleo.jpg",
+   "cadrage": {
+    "y": 0.45
+   },
+   "en": {
+    "nom": "caving",
+    "accroche": "a whole world _under the ground_",
+    "colonne": [
+     "every turn is new and a little scary, so a brain that bores fast stays switched on the whole time"
+    ],
+    "chute": "go with a club, never alone"
+   }
+  },
+  {
+   "type": "artura",
+   "photo": "images/banque/a-miroir.jpg",
+   "cadrage": {
+    "y": 0.45
+   },
+   "en": {
+    "nom": "hidden details in old paintings",
+    "accroche": "a _tiny mirror_ can hide a _whole room_",
+    "colonne": [
+     "old painters hid people, rooms and jokes in tiny corners, and finding them feels like a puzzle",
+     "_pro tip_: artura gives me one painting a day and the story behind it, in a few minutes"
+    ],
+    "chute": "zoom into one corner of one painting"
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/cuir.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "leather crafting",
+    "accroche": "punch, _stitch_, and it's _yours_",
+    "colonne": [
+     "the steps are slow and physical, and a small wallet is finished in one weekend"
+    ],
+    "chute": "start with a small kit and two needles"
+   }
+  }
+ ]
+}

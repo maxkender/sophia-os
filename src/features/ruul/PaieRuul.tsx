@@ -213,6 +213,11 @@ function LotRuulCarte() {
   const attente = enAttente.reduce((s, r) => s + Number(r.montant), 0);
   const aValider = d.lignes.filter((l) => l.valide === false);
   const devis = d.devis ?? null;
+  // 0884 : les paiements Ruul du lot (un par paquet) ; un paquet pas encore créé se reprend avec le même bouton.
+  const envois = d.envois ?? [];
+  const envoisCrees = envois.filter((e) => e.resultat === "cree");
+  const aReprendre = envois.some((e) => e.resultat !== "cree");
+  const nbPaquets = devis?.paquets?.length ?? 1;
 
   const agir = async (f: () => Promise<{ ok: boolean; erreur?: string; error?: string } & Record<string, unknown>>, ok: string) => {
     setOccupe(true);
@@ -268,12 +273,33 @@ function LotRuulCarte() {
             </div>
             <div className="text-xs text-muted-foreground">
               {devis
-                ? `Total à virer, frais Ruul compris (${devis.lignes} ligne(s), ${dollars(devis.net_usd)} nets)${devis.env === "sandbox" ? " · SANDBOX" : ""}`
+                ? `Total à virer, frais Ruul compris (${devis.lignes} ligne(s), ${dollars(devis.net_usd)} nets${nbPaquets > 1 ? `, en ${nbPaquets} paiements Ruul donc ${nbPaquets} virements` : ""})${devis.env === "sandbox" ? " · SANDBOX" : ""}`
                 : "Total avec les frais : clique « Calculer les frais »"}
             </div>
           </div>
         </div>
-        {d.lot?.ruul_batch_id ? (
+        {envois.length > 0 ? (
+          <div className="space-y-3 text-sm" data-testid="paiements-ruul">
+            {envois.map((e) => (
+              <div key={e.id} className="space-y-2" data-testid="paiement-ruul">
+                <p>
+                  Paiement {e.numero}/{envois.length} · {e.lignes} posteur(s) · {dollars(e.net_usd)} nets
+                  {e.resultat === "cree" ? (
+                    <>
+                      {" "}· Ruul n° <b>{e.batch_id}</b>{e.env === "sandbox" ? " (SANDBOX)" : ""} · statut <b>{e.statut_ruul ?? "?"}</b>
+                      {e.resume?.byStatus ? ` · ${Object.entries(e.resume.byStatus).map(([k, n]) => `${n} ${k}`).join(", ")}` : ""}
+                    </>
+                  ) : e.resultat === "refuse" ? (
+                    <span className="text-destructive"> · refusé par Ruul{e.erreur ? ` : ${e.erreur}` : ""} (reclique : il repart à neuf)</span>
+                  ) : (
+                    <span className="text-amber-700"> · pas encore de réponse claire de Ruul : reclique, le même envoi repart sans doublon</span>
+                  )}
+                </p>
+                {e.resultat === "cree" && e.funding ? <VirementRuul funding={e.funding} /> : null}
+              </div>
+            ))}
+          </div>
+        ) : d.lot?.ruul_batch_id ? (
           <div className="space-y-2 text-sm" data-testid="paiement-ruul">
             <p>
               Paiement Ruul n° <b>{d.lot.ruul_batch_id}</b>{d.lot.ruul_env === "sandbox" ? " (SANDBOX)" : ""} · statut <b>{d.lot.ruul_statut ?? "?"}</b>
@@ -321,21 +347,25 @@ function LotRuulCarte() {
               Calculer les frais
             </Button>
           ) : null}
-          {statut === "prepare" && !d.lot?.ruul_batch_id && ((devis && (d.totaux?.nb_pret ?? 0) > 0) || d.lot?.ruul_envoi?.resultat === "inconnu") ? (
+          {!d.lot?.ruul_batch_id && (aReprendre || (statut === "prepare" && envois.length === 0 &&
+              ((devis && (d.totaux?.nb_pret ?? 0) > 0) || d.lot?.ruul_envoi?.resultat === "inconnu"))) ? (
             <Button
               size="sm"
               disabled={occupe}
               data-testid="creer-paiement-ruul"
               onClick={() => {
-                const dus = devis?.payment.total != null ? Number(devis.payment.total).toFixed(2) : "?";
-                if (!window.confirm(`Créer le paiement Ruul : ${d.totaux?.nb_pret} posteur(s), ${dollars(d.totaux?.pret ?? 0)} nets, ${dus}${devis ? ` ${devis.currency}` : ""} à virer frais compris. Ruul crée les factures ; l'argent part seulement quand tu fais le virement. Continuer ?`)) return;
-                void agir(() => creerPaiementRuul(d.semaine), "Paiement créé chez Ruul : fais le virement ci-dessous depuis Qonto.");
+                if (!aReprendre) {
+                  const dus = devis?.payment.total != null ? Number(devis.payment.total).toFixed(2) : "?";
+                  const enPaquets = nbPaquets > 1 ? ` Le lot part en ${nbPaquets} paiements Ruul : ${nbPaquets} virements à faire.` : "";
+                  if (!window.confirm(`Créer le paiement Ruul : ${d.totaux?.nb_pret} posteur(s), ${dollars(d.totaux?.pret ?? 0)} nets, ${dus}${devis ? ` ${devis.currency}` : ""} à virer frais compris.${enPaquets} Ruul crée les factures ; l'argent part seulement quand tu fais le virement. Continuer ?`)) return;
+                }
+                void agir(() => creerPaiementRuul(d.semaine), "Paiement(s) créé(s) chez Ruul : fais le ou les virements ci-dessous depuis Qonto.");
               }}
             >
-              Créer le paiement Ruul
+              {aReprendre ? "Reprendre l'envoi à Ruul" : "Créer le paiement Ruul"}
             </Button>
           ) : null}
-          {d.lot?.ruul_batch_id ? (
+          {d.lot?.ruul_batch_id || envoisCrees.length > 0 ? (
             <Button size="sm" variant="outline" disabled={occupe}
               onClick={() => void agir(() => relirePaiementRuul(d.semaine), "Statuts relus chez Ruul.")}>
               Relire chez Ruul

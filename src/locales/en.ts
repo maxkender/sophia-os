@@ -735,7 +735,7 @@ export const en = {
           types: { relance: "Daily reminder", jeudi: "Thursday nudge", jeudi_recrue: "Thursday (recruit)", bienvenue: "Welcome", recreer: "Recreate popup", recreer_upwork: "Recreate (Upwork)", lundi_soir: "Monday 8 pm", connexion: "Login reminder", tiktok: "TikTok reminder", handle: "TikTok @ not found", double: "Double", kill: "End of contract (Kill)", arret: "Stop", lien_mot_de_passe: "Password link" },
         },
         ongletsAria: "Messages sent tabs",
-        onglets: { journal: "Log", approuver: "To approve", main: "By hand (HMs)", prevus: "Planned", apercu: "Preview", textes: "Texts", timing: "Timing" },
+        onglets: { journal: "Message log", automatisation: "Automation log", approuver: "To approve", main: "By hand (HMs)", prevus: "Planned", apercu: "Preview", textes: "Texts", timing: "Timing" },
         journal: {
           titre: "Every message sent",
           aide: "Welcome, steps 1 to 4, Monday, Monday midnight check, Thursday, Kill, stop, automatic replies, pop-ups and dashboard notes. Most recent first.",
@@ -905,6 +905,11 @@ export const en = {
         attentionOn: "\"Everyone\": the OS will really pay every contract through the API. You'll be asked to confirm.",
         confirmerOn: "Switch API payroll to \"Everyone\"? Real payments will go out on Upwork, with no click, at the automatic payroll time. Cancel if you're not sure.",
         onAnnule: "Nothing saved: API payroll stays as it was.",
+      },
+      // 30/11 (cleanup, step 2): the « Bot » page (what the bot knows), in tabs.
+      bot: {
+        ongletsAria: "Bot page tabs",
+        onglets: { faq: "FAQ", officielles: "Official answers", regles: "Bot rules" },
       },
       faq: {
         phrase: "The bot answers from the Notion guides and the validated answers. To change an answer, edit the Notion page: the bot uses it within the hour.",
@@ -5150,10 +5155,21 @@ export const en = {
     },
     auto: {
       section: "Recruitment Automation",
-      switchesDeplaces: "The switches (off / test / on), pay through the API and the FAQ bot are now in Overview → Switches:",
-      // 30/11: Settings (the grid of pages kept there) and the sections of Weekly decisions.
-      reglages: { pagesRangees: "Pages kept here (addresses and data kept)" },
-      decisions: { sections: { coherence: "Consistency", bonus: "Monday bonuses", doubles: "Proposed 2nd accounts" } },
+      switchesDeplaces: "The big switch, the brakes, the switches (off / test / on), pay through the API and the FAQ bot are in Recruitment Automation →",
+      // 30/11: Settings (the switches, other settings, the grid of pages kept there) and the sections of Weekly decisions.
+      reglages: {
+        pagesRangees: "Pages kept here (addresses and data kept)",
+        autres: "Other settings",
+        autresAide: "These settings stay on their page, next to what they control:",
+        liens: { decisions: "Decisions › Settings", paie: "Payroll › Settings and zones", messages: "Messages sent › Texts and rules" },
+      },
+      decisions: { sections: { coherence: "Consistency", doubles: "Proposed 2nd accounts" }, lienBonus: "This week's bonuses →" },
+      // 30/11 (step 2): the Ruul page, the only place for the to-add / to-invite lists.
+      ajoutRuul: {
+        titre: "To add / invite on Ruul",
+        autres: "Sunday list and Ruul agent",
+        autresAide: "The same posters seen differently: the Sunday email list (zone, rate, tick in bulk) and the text to copy for the agent who invites in Ruul.",
+      },
       // 12/11 (OS clair): the section menu, 10 entries.
       menu: {
         aujourdhui: "Today",
@@ -5177,7 +5193,7 @@ export const en = {
         paie: "Monday pay, Upwork and Ruul.",
         rapport_kills: "Saturday's kills step by step, and inconsistencies across the whole base.",
         support: "Poster requests, bot, instructions, rules.",
-        reglages: "Ruul reminders and pages kept out of the menu.",
+        reglages: "Big switch, brakes, switches, Ruul reminders; pages kept out of the menu.",
       },
       pages: {
         qualite: { titre: "Support quality" },
@@ -5190,7 +5206,6 @@ export const en = {
         sent: { titre: "Messages sent" },
         received: { titre: "Messages received" },
         needs: { titre: "Problems" },
-        cartes: { titre: "Problems · cards (old view)" },
         problems: { titre: "System alerts" },
         disputes: { titre: "Disputes" },
         payroll: { titre: "Payroll" },
@@ -5199,13 +5214,10 @@ export const en = {
         candidats_ruul: { titre: "Ruul candidates" },
         ruul_suivi: { titre: "Ruul" },
         upwork_ajouter: { titre: "To add on Upwork – new cohort" },
-        faq: { titre: "FAQ bot" },
-        officielles: { titre: "Official answers" },
+        faq: { titre: "Bot" },
         support: { titre: "Support" },
         parrainage: { titre: "Referrals" },
         slack: { titre: "Remove from Slack" },
-        logs: { titre: "Logs" },
-        regles_bots: { titre: "Bot rules" },
       },
       // Prompt 22, partie 11 : la phrase en haut de chaque page (et sous son nom dans le menu).
       freins: {
@@ -5221,33 +5233,32 @@ export const en = {
         ouvrir: "Open",
         gravites: { grave: "Serious", attention: "Watch" },
         types: {
-          pause: { titre: "The whole automation is paused (by {{par}})", proposition: "Nothing goes out: no welcome, no reminder, no pay. If it isn't on purpose, turn it back on in Overview (red button)." },
+          pause: { titre: "The whole automation is paused (by {{par}})", proposition: "Nothing goes out: no welcome, no reminder, no pay. If it isn't on purpose, turn it back on in Settings (red button)." },
           upwork_deconnecte: { titre: "Upwork account of {{compte}} disconnected: {{erreur}}", proposition: "Messages and pay through this account stop. Reconnect it in Overview → Upwork (Connect), then run Diagnostic." },
           upwork_jeton: { titre: "Upwork token of {{compte}} can't be renewed: {{erreur}}", proposition: "It will disconnect when the token expires. Reconnect in Overview → Upwork now; if it fails again, check UPWORK_CLIENT_ID / SECRET in Supabase secrets." },
           upwork_expire: { titre: "Upwork token of {{compte}} expires soon", proposition: "Any call renews it. Open Overview → Upwork and run Diagnostic; if the renewal fails, reconnect." },
-          upwork_plein: { titre: "Upwork message limit reached on every account ({{max}} conversations today): nudges and reminders no longer go out on Upwork", proposition: "They wait for tomorrow; welcomes go to the HMs (To send by hand). Send urgent ones on Slack, or lower the reminders in Switches until tomorrow." },
+          upwork_plein: { titre: "Upwork message limit reached on every account ({{max}} conversations today): nudges and reminders no longer go out on Upwork", proposition: "They wait for tomorrow; welcomes go to the HMs (To send by hand). Send urgent ones on Slack, or lower the reminders in Settings → Switches until tomorrow." },
           upwork_plein_un: { titre: "Upwork limit reached on {{compte}}'s account ({{n}}/{{max}})", proposition: "The other account takes over. If both fill up, messages wait for tomorrow: keep only the important ones today." },
-          upwork_429: { titre: "Upwork: too many requests (429), last at {{heure}}", proposition: "Frequencies are doubled for today automatically. If it comes back, set Welcome and Replies to 60 min in Overview → Switches, and look in Logs for the action that calls the most." },
-          appels_api: { titre: "Upwork API calls today: {{n}} / {{limite}}", proposition: "Lower the frequencies in Overview → Switches, and check in Logs which action calls the most (relances, context, reading contracts)." },
+          upwork_429: { titre: "Upwork: too many requests (429), last at {{heure}}", proposition: "Frequencies are doubled for today automatically. If it comes back, set Welcome and Replies to 60 min in Settings → Switches, and look in the Automation log for the action that calls the most." },
+          appels_api: { titre: "Upwork API calls today: {{n}} / {{limite}}", proposition: "Lower the frequencies in Settings → Switches, and check in the Automation log which action calls the most (relances, context, reading contracts)." },
           tache_off: { titre: "Task {{tache}} is off (cron {{job}} missing or disabled)", proposition: "Nothing of this task runs. Ask me to re-create the cron {{job}}, or turn it back on." },
           tache_erreur: { titre: "Task {{tache}} failed: {{message}}", proposition: "Open Logs ({{job}}) to see the error. If it repeats, send it to me with the time: I'll debug it." },
           tache_retard: { titre: "Task {{tache}} is late", proposition: "Check in Logs that the cron {{job}} runs; an Upwork limit (429) can delay it." },
-          frein_plafond_heure: { titre: "“{{type}}” messages paused: hourly cap reached", proposition: "The OS stopped them to avoid a burst. Check in Messages sent that they are right, then Resume in Overview." },
-          frein_deja_fait: { titre: "“{{type}}” messages paused: too many recipients had already done the step", proposition: "The rule is probably reading old data. Check a few recipients in Messages sent before Resume in Overview." },
+          frein_plafond_heure: { titre: "“{{type}}” messages paused: hourly cap reached", proposition: "The OS stopped them to avoid a burst. Check in Messages sent that they are right, then Resume in Settings." },
+          frein_deja_fait: { titre: "“{{type}}” messages paused: too many recipients had already done the step", proposition: "The rule is probably reading old data. Check a few recipients in Messages sent before Resume in Settings." },
         },
       },
       phrases: {
         qualite: "Week by week: share solved without a human (goal 70%), first-response delay, reopened, your cases by topic, emails and 10 bot answers to re-read.",
         aujourdhui: "Everything waiting for you on one page: to validate, money, posters, content, technical, numbers. One line per problem; click = posters, thread and suggested answer.",
-        reglages: "Ruul reminders and the pages taken out of the menu, kept here with their sentence. The switches are in Overview.",
-        overview: "Everything the automation does, on one page. The red button stops every automatic action.",
+        reglages: "Every automation setting: the red button that stops every automatic action, the brakes, the off / test / on switches, Ruul reminders. At the bottom, the pages taken out of the menu.",
+        overview: "The automation's health on one page: Upwork connections, last run of every task, this week. The switches are in Settings.",
         recruits: "Every recruit until their first post: steps, messages sent, next reminder.",
         cohorts: "Each cohort at a glance: will the next one be ready by Sunday midnight, and how did the past ones do. Read only.",
         decisions: "Thursday: Nudge or Recreate, account by account; nothing goes out before Send. Saturday: Kill, Double or Keep; nothing happens before Validate.",
-        sent: "Every message the OS sends to recruits and posters, and the texts it uses.",
+        sent: "Every message the OS sends to recruits and posters, the texts it uses, and the log of everything the automation did.",
         received: "Everything posters write to us, sorted by the OS.",
         needs: "One problem per poster and per topic: urgent, today or Saturday, with a proposed reply and action. Validate, edit, ignore or move to Saturday.",
-        cartes: "The old Problems card view, one card per poster, with every action. The menu page shows the same problems in 3 sections.",
         problems: "Only serious alerts: messages that no longer go out, too many API calls, a connection or a task down. Each with a way to debug it.",
         disputes: "When someone says the OS got it wrong: pay, Kill, posts, messages. Check, fix, answer.",
         payroll: "Monday pay for the week just finished.",
@@ -5256,13 +5267,10 @@ export const en = {
         candidats_ruul: "Applications from the website: accepted automatically when complete, otherwise sent to the country's HM. Referrals first.",
         ruul_suivi: "Ruul posters to add in Ruul (name, Ruul email, country, zone, rate): add them in Ruul, then mark them added, one by one or all at once.",
         upwork_ajouter: "Posters who asked to be paid through Upwork instead of Ruul: profile link checked by support. Send the offer on Upwork, then change the status (to invite, invited, contract signed, refused).",
-        faq: "What the bot answers on Slack and in the dashboard, and what it doesn't know.",
-        officielles: "Answers approved by Max: the FAQ bot and the 3 bots give them first, posters see them under “FAQ”.",
+        faq: "What the bot knows, on one page: what it answers on Slack and in the dashboard (FAQ), the answers approved by Max that it gives first, and the rules the bots read.",
         support: "Poster requests and the bot in one place: the inbox (for Max, for Adrien), the Help page preview, the sandbox, your instructions, current rules, the catalogue and tests.",
         parrainage: "Friends that posters invite by email: emails, applications, active, bonuses and cost per recruit, by country and week; top referrers; open countries.",
         slack: "People deactivated in the OS (Kill, STOP, Portugal, contract closed) who are still active Slack members: remove them from channels, deactivate the account.",
-        logs: "Everything the automation did. What needs you and what's broken is in Problems.",
-        regles_bots: "The rules the bots read before answering, drawn from your feedback on their proposals: write them, turn them on or off.",
       },
       sante: {
         compteurs: {
@@ -5319,7 +5327,7 @@ export const en = {
         erreur: "Error: {{message}}",
       },
       today: {
-        titre: "Today",
+        titre: "Today in the automation",
         messages: "{{n}} messages sent today",
         kills: "Kills in progress",
         killDans: "Kill in {{d}}",
@@ -9028,6 +9036,17 @@ export const en = {
       archivesAide: "Archived without creating a problem: thanks, “week done”, emojis only, “ok”.",
       relire: "Read again now",
       resync: "Reading Upwork (milestones) and recomputing before display…",
+      // 30/11 (cleanup, step 2): what was only in the old card view, folded on the Problems page.
+      claire: {
+        relireAide: "Re-reads Upwork (milestones) and recomputes the problems.",
+        relu: "Read again: the list is up to date.",
+        decisions: "To decide in Decisions ({{n}})",
+        bots: "Bots: autonomy, undo, stats",
+        botsAide: "The bots' autonomy (off: they propose, you act), what they did on their own in the last 24 h with “Undo”, their 👍 rate over 7 days.",
+        fermes: "Closed problems (7 days)",
+        fermesAide: "Problems solved or ignored in the last 7 days, and why.",
+        aucunFerme: "No problem closed in the last 7 days.",
+      },
       reponseAEcrire: "No reply drafted yet: write it with Edit.",
       titres: { diagnostic: "Diagnosis", situation: "Situation", aEcrit: "Last message", aEcritAttend: "Wrote, waiting for a reply", probleme: "Problem", action: "Action" },
       sit: {

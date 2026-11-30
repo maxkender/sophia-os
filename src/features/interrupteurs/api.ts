@@ -65,7 +65,7 @@ export async function enregistrerRepriseRappels(jour: string): Promise<void> {
 
 /**
  * Prompt 22, partie 3 : le mode de la paie par l'API (`paie_api.mode`), dans
- * Overview → Switches. Seul le mode change : les contrats de test, les dates
+ * Réglages → Interrupteurs (ex-Overview → Switches). Seul le mode change : les contrats de test, les dates
  * et les plafonds restent dans Payroll, tels quels.
  */
 export async function lireModePaieApi(): Promise<ModeInterrupteur> {

@@ -1,12 +1,14 @@
 import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
 import { fireEvent, render, screen, within } from "@testing-library/react";
+import type * as React from "react";
 import { MemoryRouter } from "react-router-dom";
 import { beforeEach, describe, expect, it, vi } from "vitest";
 
 import i18n from "@/locales/index";
 
 import type { Probleme } from "./api";
-import { PageProblemesPosteurs } from "./PageProblemesPosteurs";
+import { CarteUnique } from "./CarteUnique";
+import { PageProblemesClaire } from "./PageProblemesClaire";
 
 const base = {
   contrat_id: "4001", hm: "HM 1", cohorte: "2026-11-02", actif: true, sources: [{ type: "reponse", ref: "1", at: "2026-11-02T10:00:00Z", texte: "?" }],
@@ -35,12 +37,15 @@ const agir = vi.fn(async () => undefined);
 const feedback = vi.fn(async () => ({}));
 const envoyer = vi.fn(async () => undefined);
 const kill = vi.fn(async () => ({}));
+const passer = vi.fn(async () => ({}));
+const fermes: Probleme[] = [{ ...base, id: "f", poster_id: "p5", nom: "Fermé F", categorie: "login", niveau: "bots", resume: "Logged in", proprietaire: "new_cohort_bot",
+  proposition_reponse: null, proposition_action: null, statut: "ferme", ferme_raison: "réglé par le bot", ferme_at: "2026-11-05T10:00:00Z" } as Probleme];
 
 vi.mock("./api", () => ({
-  lireProblemes: vi.fn(async () => liste),
+  lireProblemes: vi.fn(async (vue?: string) => (vue === "fermes" ? fermes : liste)),
   lireModeProblemes: vi.fn(async () => "test"),
   agirProbleme: (...a: unknown[]) => agir(...(a as [])),
-  passerMaintenant: vi.fn(async () => ({})),
+  passerMaintenant: (...a: unknown[]) => passer(...(a as [])),
   envoyerUpwork: (...a: unknown[]) => envoyer(...(a as [])),
   envoyerSlack: (...a: unknown[]) => envoyer(...(a as [])),
   envoyerLienMotDePasse: (...a: unknown[]) => envoyer(...(a as [])),
@@ -59,71 +64,104 @@ vi.mock("./api", () => ({
   annulerActionBot: vi.fn(async () => undefined),
 }));
 
-function rendre() {
+vi.mock("@/features/support/Conversation", () => ({ ConversationPosteur: () => null }));
+vi.mock("@/lib/supabase/client", () => ({ supabase: { rpc: vi.fn(async () => ({ data: {}, error: null })) } }));
+
+function rendre(el: React.ReactElement, adresse = "/") {
   const qc = new QueryClient({ defaultOptions: { queries: { retry: false } } });
   return render(
     <QueryClientProvider client={qc}>
-      <MemoryRouter>
-        <PageProblemesPosteurs />
-      </MemoryRouter>
+      <MemoryRouter initialEntries={[adresse]}>{el}</MemoryRouter>
     </QueryClientProvider>,
   );
 }
 
-describe("PageProblemesPosteurs (5/11 : le quotidien ; les décisions dans Weekly decisions)", () => {
+/** Ouvre un bloc replié (le `<details>` natif) comme le ferait un clic sur son titre. */
+function ouvrir(details: HTMLElement) {
+  (details as HTMLDetailsElement).open = true;
+  fireEvent(details, new Event("toggle"));
+}
+
+const carte = (id: string) => rendre(<CarteUnique p={liste.find((x) => x.id === id)!} mode="test" />);
+
+// 30/11 (nettoyage, étape 2) : ces cartes étaient testées dans l'ancienne vue (/admin/auto/problemes-cartes) ;
+// elles s'ouvrent maintenant par « Régler » sur la page Problèmes : on les teste directement.
+describe("CarteUnique (5/11 : le quotidien ; les décisions dans Weekly decisions)", () => {
   beforeEach(async () => {
     await i18n.changeLanguage("fr");
     vi.clearAllMocks();
   });
 
-  it("deux onglets (🤖, ⚡) et le lien vers Weekly decisions ; les décisions n'y sont pas", async () => {
-    rendre();
-    expect(await screen.findByText("Test C")).toBeTruthy();
-    expect(screen.getByTestId("mode-test")).toBeTruthy();
-    expect(screen.queryByTestId("onglet-samedi")).toBeNull();
-    expect(screen.getByTestId("onglet-urgent").textContent).toContain("(1)");
-    expect(screen.getByTestId("onglet-bots").textContent).toContain("(1)");
-    expect(screen.getByTestId("vers-weekly-decisions").textContent).toContain("Décisions de la semaine (3)");
-    expect(screen.queryByText("Test A")).toBeNull();
-    expect(screen.queryByText("Test D")).toBeNull();
-  });
-
-  it("le format de carte : ❓ le message sans réponse en entier, 🧠, 👉 et le message ; sujets fusionnés ; ce que les bots ont fait", async () => {
-    rendre();
-    fireEvent.click(await screen.findByTestId("onglet-bots"));
-    const carte = (await screen.findAllByTestId("carte-probleme")).find((c) => within(c).queryByText("Test B"))!;
-    expect(within(carte).getByTestId("bloque").textContent).toContain("Where is the app? I can't find it anywhere.");
-    expect(within(carte).getByTestId("bloque").textContent).toContain("depuis 2.5 h");
-    expect(within(carte).getByTestId("compris").textContent).toContain("Elle cherche le lien");
-    expect(within(carte).getByTestId("propose").textContent).toContain("Hi! The app is Sophia, here is the link.");
-    expect(within(carte).getByTestId("nb-sujets").textContent).toBe("+1 sujet");
-    expect(screen.getByTestId("autonomie").textContent).toBe("off");
-    expect((await screen.findAllByTestId("action-bot"))[0]!.textContent).toContain("Hi, here is your link.");
+  it("le format de carte : ❓ le message sans réponse en entier, 🧠, 👉 et le message ; sujets fusionnés", () => {
+    carte("b");
+    const c = screen.getByTestId("carte-probleme");
+    expect(within(c).getByTestId("bloque").textContent).toContain("Where is the app? I can't find it anywhere.");
+    expect(within(c).getByTestId("bloque").textContent).toContain("depuis 2.5 h");
+    expect(within(c).getByTestId("compris").textContent).toContain("Elle cherche le lien");
+    expect(within(c).getByTestId("propose").textContent).toContain("Hi! The app is Sophia, here is the link.");
+    expect(within(c).getByTestId("nb-sujets").textContent).toBe("+1 sujet");
   });
 
   it("✅ Faire ça en mode test : noté avec la réponse, rien ne part ; feedback automatique « juste » au bot", async () => {
-    rendre();
-    fireEvent.click(await screen.findByTestId("onglet-bots"));
-    const carte = (await screen.findAllByTestId("carte-probleme")).find((c) => within(c).queryByText("Test B"))!;
-    fireEvent.click(within(carte).getByTestId("faire"));
+    carte("b");
+    fireEvent.click(screen.getByTestId("faire"));
     await vi.waitFor(() => expect(agir).toHaveBeenCalledWith("b", "valider", expect.objectContaining({ envoye: false, reponse: "Hi! The app is Sophia, here is the link." })));
     expect(envoyer).not.toHaveBeenCalled();
     await vi.waitFor(() => expect(feedback).toHaveBeenCalledWith("b", "juste", null));
   });
 
-  it("un message en attente : la carte ne traite que lui ; pas de réponse à jour → ✅ bloqué ; le Kill est un badge → Weekly decisions", async () => {
-    rendre();
-    const carte = (await screen.findAllByTestId("carte-probleme")).find((c) => within(c).queryByText("Test C"))!;
-    expect(within(carte).getByTestId("bloque").textContent).toContain("Can you please end the contract?");
+  it("un message en attente : la carte ne traite que lui ; pas de réponse à jour → ✅ bloqué ; le Kill est un badge → Weekly decisions", () => {
+    carte("c");
+    const c = screen.getByTestId("carte-probleme");
+    expect(within(c).getByTestId("bloque").textContent).toContain("Can you please end the contract?");
     // Le 👉 « Close the card, refund received » date d'avant son message : il n'est pas montré.
-    expect(within(carte).getByTestId("propose").textContent).not.toContain("refund");
-    expect(within(carte).getByTestId("compris").textContent).toContain("Les bots préparent");
-    expect((within(carte).getByTestId("faire") as HTMLButtonElement).disabled).toBe(true);
-    const badge = within(carte).getByTestId("badge-decision");
+    expect(within(c).getByTestId("propose").textContent).not.toContain("refund");
+    expect(within(c).getByTestId("compris").textContent).toContain("Les bots préparent");
+    expect((within(c).getByTestId("faire") as HTMLButtonElement).disabled).toBe(true);
+    const badge = within(c).getByTestId("badge-decision");
     expect(badge.getAttribute("href")).toBe("/admin/auto/decisions?onglet=samedi&carte=c");
-    expect(within(carte).queryByText(/Kill samedi/)).toBeNull();
-    fireEvent.click(within(carte).getByTestId("faire"));
+    expect(within(c).queryByText(/Kill samedi/)).toBeNull();
+    fireEvent.click(within(c).getByTestId("faire"));
     expect(agir).not.toHaveBeenCalled();
     expect(kill).not.toHaveBeenCalled();
+  });
+});
+
+describe("30/11 (étape 2) : la page Problèmes reprend ce que seule l'ancienne vue des cartes avait", () => {
+  beforeEach(async () => {
+    await i18n.changeLanguage("fr");
+    vi.clearAllMocks();
+  });
+
+  it("mode test, « Relire maintenant », le lien vers Décisions (3 à décider)", async () => {
+    rendre(<PageProblemesClaire />);
+    expect(await screen.findByTestId("mode-test")).toBeTruthy();
+    expect(screen.getByTestId("vers-decisions").textContent).toContain("À décider dans Décisions (3)");
+    fireEvent.click(screen.getByTestId("relire-maintenant"));
+    await vi.waitFor(() => expect(passer).toHaveBeenCalledTimes(1));
+  });
+
+  it("« Bots : autonomie, annulations, stats » : l'autonomie et ce que les bots ont fait, avec Annuler", async () => {
+    rendre(<PageProblemesClaire />);
+    const replie = await screen.findByTestId("replie-bots");
+    expect(replie.textContent).toContain("Bots : autonomie, annulations, stats");
+    ouvrir(replie);
+    expect((await within(replie).findByTestId("autonomie")).textContent).toBe("off");
+    expect((await within(replie).findAllByTestId("action-bot"))[0]!.textContent).toContain("Hi, here is your link.");
+  });
+
+  it("« Problèmes fermés » : la liste des 7 derniers jours, lue à l'ouverture", async () => {
+    rendre(<PageProblemesClaire />);
+    const replie = await screen.findByTestId("replie-fermes");
+    ouvrir(replie);
+    expect((await within(replie).findByTestId("liste-fermes")).textContent).toContain("Fermé F");
+  });
+
+  it("?carte=<id> ouvre la ligne et surligne sa carte", async () => {
+    rendre(<PageProblemesClaire />, "/?carte=b");
+    const bots = await screen.findByTestId("section-bots");
+    const bloc = within(bots).getAllByTestId("ligne-probleme").find((l) => l.getAttribute("data-cible") === "true")!;
+    expect(bloc.textContent).toContain("Test B");
+    expect(within(bloc).getByTestId("carte-probleme")).toBeTruthy();
   });
 });

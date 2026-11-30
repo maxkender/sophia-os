@@ -22,6 +22,7 @@ import { ReglagesPaiementApi } from "./api-upwork/ReglagesPaiementApi";
 import { ReglagesPaie } from "./ReglagesPaie";
 import { ZonesPaie } from "@/features/reglagesOs/ZonesPaie";
 import { cn } from "@/lib/utils";
+import { useOnglet } from "@/features/auto/useOnglet";
 
 const ONGLETS_PAIE = ["liste", "reglages", "zones"] as const;
 
@@ -47,7 +48,8 @@ export function PagePaie({ apres }: { apres?: React.ReactNode }) {
   // Partie E : un onglet « Zones » (tarif par zone, pays → zone). Prompt 22,
   // partie 8 : un onglet « Réglages » (paie et bonus, paie par l'API : mode,
   // contrats de test, plafonds). La liste reste le premier onglet.
-  const [onglet, setOnglet] = React.useState<(typeof ONGLETS_PAIE)[number]>("liste");
+  // 30/11 (étape 2) : l'onglet vit dans l'adresse (?onglet=reglages), pour le lien de Réglages › Autres réglages.
+  const [onglet, setOnglet] = useOnglet(ONGLETS_PAIE, "liste");
 
   return (
     <div className="space-y-6">

@@ -22,8 +22,10 @@ import { PAGES_AUTO } from "@/features/auto/pages";
 
 /** Les pages de l'espace admin ouvertes au Head of Ops. */
 export const ROUTES_HO: readonly string[] = [
-  // Prompt 22 : Recruitment Automation, les 25 pages de PAGES_AUTO (Vue d'ensemble et
-  // Messages envoyés en lecture : interrupteurs et textes admin seulement, vérifiés en base).
+  // Prompt 22 : Recruitment Automation, les 22 pages de PAGES_AUTO (Réglages et Messages
+  // envoyés en lecture : interrupteurs et textes admin seulement, vérifiés en base). 30/11
+  // (étape 2) : les cartes Problèmes, le Journal et les Réponses officielles, qu'il voyait,
+  // sont des sections ou onglets de Problèmes, Messages envoyés et Bot (il les voit toujours).
   ...PAGES_AUTO.map((p) => p.to),
   "/admin/calendrier", // Schedule
   "/admin/posters", // Posters

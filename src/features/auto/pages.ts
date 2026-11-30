@@ -1,14 +1,15 @@
 /**
  * Prompt 22 : la section « Recruitment Automation » du menu admin. SOURCE
- * UNIQUE des 25 pages (lue par le menu, le routeur et les tests) et des
+ * UNIQUE des 22 pages (lue par le menu, le routeur et les tests) et des
  * anciennes adresses, qui redirigent : aucun lien cassé.
  */
 
 /**
  * Les clés des pages (titre et phrase : `auto.pages.<clé>.titre`, `auto.phrases.<clé>`).
- * « regles_bots » est admin seulement : elle n'est pas dans PAGES_AUTO (ouvertes au Head of Ops).
+ * 30/11 (nettoyage, étape 2) : les cartes Problèmes, le Journal, les Réponses officielles et
+ * les Règles des bots ne sont plus des pages (onglets ou sections d'une autre page, adresses redirigées).
  */
-export type PageAuto = "aujourdhui" | "reglages" | "overview" | "recruits" | "cohorts" | "decisions" | "sent" | "received" | "needs" | "problems" | "disputes" | "payroll" | "rapport_kills" | "bonus" | "candidats_ruul" | "ruul_suivi" | "upwork_ajouter" | "faq" | "officielles" | "support" | "parrainage" | "slack" | "logs" | "cartes" | "qualite" | "regles_bots";
+export type PageAuto = "aujourdhui" | "reglages" | "overview" | "recruits" | "cohorts" | "decisions" | "sent" | "received" | "needs" | "problems" | "disputes" | "payroll" | "rapport_kills" | "bonus" | "candidats_ruul" | "ruul_suivi" | "upwork_ajouter" | "faq" | "support" | "parrainage" | "slack" | "qualite";
 
 export const PAGES_AUTO: readonly { cle: PageAuto; to: string }[] = [
   // 12/11 (OS clair) : ce que Max doit faire maintenant, et toutes les anciennes pages rangées.
@@ -22,12 +23,11 @@ export const PAGES_AUTO: readonly { cle: PageAuto; to: string }[] = [
   { cle: "sent", to: "/admin/auto/sent" },
   { cle: "received", to: "/admin/auto/received" },
   // Bloc C (2/11) : « Problèmes » remplace Needs you (un problème par posteur et par catégorie).
-  // Les anciennes adresses (needs-you, needs-you-ancien, problemes-v2) redirigent ici.
+  // Les anciennes adresses (needs-you, needs-you-ancien, problemes-v2, problemes-cartes) redirigent ici ;
+  // 30/11 (étape 2) : l'autonomie des bots, leurs actions à annuler, leurs stats, les problèmes fermés
+  // et « Relire maintenant » (l'ancienne vue des cartes) sont des sections de cette page.
   { cle: "needs", to: "/admin/auto/problemes" },
-  // 13/11 (Max) : l'ancienne vue des cartes Problèmes. Gardée (30/11) : seule page avec l'autonomie
-  // des bots et leurs actions à annuler, leurs stats, les problèmes fermés et « Relire maintenant ».
-  { cle: "cartes", to: "/admin/auto/problemes-cartes" },
-  // Seulement les alertes graves (messages bloqués, trop d'appels à l'API, panne), avec une piste de débogage.
+  // « Alertes système » : seulement les alertes graves (messages bloqués, trop d'appels à l'API, panne), avec une piste de débogage.
   { cle: "problems", to: "/admin/auto/problems" },
   // Prompt 21, R : quand un posteur dit que l'OS s'est trompé (entre Messages received et Payroll).
   { cle: "disputes", to: "/admin/auto/disputes" },
@@ -43,15 +43,13 @@ export const PAGES_AUTO: readonly { cle: PageAuto; to: string }[] = [
   { cle: "ruul_suivi", to: "/admin/auto/ruul" },
   // 17/11 (Max) : les posteurs qui demandent à être payés par Upwork (exception), lien de profil vérifié par le support.
   { cle: "upwork_ajouter", to: "/admin/auto/upwork-a-ajouter" },
+  // 30/11 (étape 2) : « Bot », ce que le bot sait, en onglets : FAQ, Réponses officielles, Règles des bots (admin).
   { cle: "faq", to: "/admin/auto/faq" },
-  // 6/11 : les réponses validées par Max, que le bot FAQ et les 3 bots donnent en priorité.
-  { cle: "officielles", to: "/admin/auto/reponses-officielles" },
   // 11/11 (0671) : ce que demandent les posteurs (Help, Slack) : Problems et Questions, réponse en un clic.
   { cle: "support", to: "/admin/auto/support" },
   { cle: "parrainage", to: "/admin/auto/parrainage" },
   // 8/11 : les personnes désactivées dans l'OS encore membres actifs de Slack.
   { cle: "slack", to: "/admin/auto/retirer-slack" },
-  { cle: "logs", to: "/admin/auto/logs" },
   // 21/11 (Max, point 10) : le rapport qualité du support ; hors du menu (Réglages › anciennes pages).
   { cle: "qualite", to: "/admin/auto/qualite" },
 ];
@@ -60,7 +58,7 @@ export const cheminAuto = (cle: PageAuto): string => PAGES_AUTO.find((p) => p.cl
 
 /**
  * 5/11 : Weekly decisions est LA page où Max décide (jeudi, samedi, dimanche,
- * « À décider maintenant ») ; Problèmes est le quotidien. System alerts et
+ * « À décider maintenant ») ; Problèmes est le quotidien. Alertes système et
  * Disputes restent hors du menu ; leurs adresses restent ouvertes (rien n'est supprimé).
  */
 export const HORS_MENU: readonly PageAuto[] = ["problems", "disputes"];
@@ -120,4 +118,9 @@ export const ANCIENNES_ADRESSES: Readonly<Record<string, string>> = {
   "/admin/auto/problemes-v2": "/admin/auto/problemes",
   "/admin/auto/paie-ruul": "/admin/auto/payroll",
   "/admin/auto/cohortes-ruul": "/admin/auto/ruul",
+  // 30/11 (nettoyage, étape 2) : les regroupements. L'onglet voulu est déjà ouvert.
+  "/admin/auto/problemes-cartes": "/admin/auto/problemes",
+  "/admin/auto/logs": "/admin/auto/sent?onglet=automatisation",
+  "/admin/auto/reponses-officielles": "/admin/auto/faq?onglet=officielles",
+  "/admin/auto/regles-bots": "/admin/auto/faq?onglet=regles",
 };

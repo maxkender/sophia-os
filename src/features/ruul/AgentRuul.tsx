@@ -39,6 +39,9 @@ export function AgentRuul() {
   const marquer = useMutation({ mutationFn: () => marquerInvitesRuul(invites), onSuccess: () => { setInvites(""); rafraichir(); } });
   const liste = aInviter.data ?? [];
   const e = etat.data;
+  // 30/11 (étape 2) : les statuts sont lus par l'API (StatutsRuulApi) ; les anciens imports de statuts
+  // (journal purement informatif) ne sont plus montrés. Restent les « Marquer invités », toujours utilisés.
+  const journal = (e?.journal ?? []).filter((j) => j.type !== "statuts");
 
   return (
     <Card data-testid="agent-ruul">
@@ -75,14 +78,14 @@ export function AgentRuul() {
         </section>
 
         <section className="space-y-2" data-testid="agent-ruul-journal">
-          <h3 className="font-semibold">Journal des anciens imports</h3>
-          {(e?.journal ?? []).length === 0 && <p className="text-sm text-muted-foreground">Aucun import pour l'instant.</p>}
+          <h3 className="font-semibold">Invités marqués (journal)</h3>
+          {journal.length === 0 && <p className="text-sm text-muted-foreground">Aucun « Marquer invités » pour l'instant.</p>}
           <ul className="space-y-1 text-sm">
-            {(e?.journal ?? []).map((j) => (
+            {journal.map((j) => (
               <li key={j.id} className="flex flex-wrap gap-x-2">
                 <span className="text-muted-foreground">{date(j.at)}</span>
                 <span>{j.par}</span>
-                <span>{j.type === "statuts" ? `Statuts : ${j.lignes} lignes, ${j.appliques} à jour (${j.nouveaux_invited} Invited, ${j.nouveaux_active} Active)` : `Invités : ${j.appliques} marqués sur ${j.lignes}`}</span>
+                <span>{`Invités : ${j.appliques} marqués sur ${j.lignes}`}</span>
                 {j.introuvables.length > 0 && <span className="text-amber-700 dark:text-amber-300">{j.introuvables.length} introuvables</span>}
               </li>
             ))}

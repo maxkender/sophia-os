@@ -46,7 +46,15 @@ export function PageReglesBots() {
     const f = depuis ? feedbacks.data?.find((x) => x.id === depuis) : undefined;
     if (f) {
       setB(regleDepuisFeedback(f));
-      setParams({}, { replace: true });
+      // 30/11 (étape 2) : la page est un onglet de « Bot » : on ne retire que ?feedback (l'onglet reste).
+      setParams(
+        (p) => {
+          const n = new URLSearchParams(p);
+          n.delete("feedback");
+          return n;
+        },
+        { replace: true },
+      );
     }
   }, [depuis, feedbacks.data, setParams]);
 

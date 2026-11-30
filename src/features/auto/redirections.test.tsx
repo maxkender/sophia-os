@@ -68,3 +68,30 @@ describe("30/11 (nettoyage, étape 1) : les pages en double redirigent vers la p
     }
   });
 });
+
+describe("30/11 (nettoyage, étape 2) : les pages regroupées redirigent, avec le bon onglet ouvert", () => {
+  it.each([
+    ["/admin/auto/problemes-cartes", "/admin/auto/problemes"],
+    ["/admin/auto/logs", "/admin/auto/sent?onglet=automatisation"],
+    ["/admin/auto/reponses-officielles", "/admin/auto/faq?onglet=officielles"],
+    ["/admin/auto/regles-bots", "/admin/auto/faq?onglet=regles"],
+  ])("%s → %s", (de, vers) => {
+    expect(rendu(de)).toBe(vers);
+  });
+
+  it.each([
+    ["/admin/auto/logs?source=message&du=2026-11-30", "/admin/auto/sent?onglet=automatisation&source=message&du=2026-11-30"],
+    ["/admin/auto/regles-bots?feedback=f1", "/admin/auto/faq?onglet=regles&feedback=f1"],
+    ["/admin/auto/problemes-cartes?carte=c1", "/admin/auto/problemes?carte=c1"],
+  ])("les paramètres suivent : %s → %s", (de, vers) => {
+    expect(rendu(de)).toBe(vers);
+  });
+
+  it("le routeur n'a plus de page à ces adresses : seulement la redirection", () => {
+    const routeur = fs.readFileSync(path.join(process.cwd(), "src/app/router.tsx"), "utf8");
+    for (const ancienne of ["/admin/auto/problemes-cartes", "/admin/auto/logs", "/admin/auto/reponses-officielles", "/admin/auto/regles-bots"]) {
+      expect(routeur).not.toContain(`path="${ancienne}"`);
+      expect(ANCIENNES_ADRESSES[ancienne]).toBeTruthy();
+    }
+  });
+});

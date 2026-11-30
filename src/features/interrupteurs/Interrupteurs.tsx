@@ -83,7 +83,7 @@ function LigneMode({
 }
 
 /**
- * Overview → Switches (système du 2 nov. ; prompt 22, partie 3) : chaque
+ * Réglages → Interrupteurs (ex-Overview → Switches, déplacés le 30/11) (système du 2 nov. ; prompt 22, partie 3) : chaque
  * fonction automatique, off / test / on, avec ce qu'elle fait une fois sur
  * « on » ; puis le mode de la paie par l'API, le bot FAQ (Slack et tableau de
  * bord), la date de reprise des relances et la fréquence des passages Upwork.

@@ -64,7 +64,7 @@ export function FeedbackBot({ p, dernier, compact = false }: { p: Pick<Probleme,
           {t(`${P}.feedback.donne`, { verdict: `${EMOJI_VERDICT[vu.verdict]} ${t(`${P}.feedback.verdicts.${vu.verdict}`)}` })}
           {vu.raison && <> : « {vu.raison} »</>}
           {vu.verdict !== "juste" && !vu.en_regle && (
-            <> · <Link to={`/admin/auto/regles-bots?feedback=${vu.id}`} className="underline">{t(`${P}.feedback.enRegle`)}</Link></>
+            <> · <Link to={`/admin/auto/faq?onglet=regles&feedback=${vu.id}`} className="underline">{t(`${P}.feedback.enRegle`)}</Link></>
           )}
         </p>
       )}
@@ -94,7 +94,7 @@ export function StatsBots() {
           </span>
         );
       })}
-      <Link to="/admin/auto/regles-bots" className="ml-auto underline">{t(`${P}.regles.lien`)}</Link>
+      <Link to="/admin/auto/faq?onglet=regles" className="ml-auto underline">{t(`${P}.regles.lien`)}</Link>
     </div>
   );
 }

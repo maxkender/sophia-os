@@ -28,7 +28,9 @@
   "sv": "5 bästa färdigheterna att lära sig i 20-årsåldern",
   "hu": "5 legjobb képesség, amit a húszas éveidben tanulj meg",
   "ro": "Cele mai bune 5 abilități de învățat la 20 de ani",
-  "sr": "5 najboljih veština koje treba naučiti u dvadesetim"
+  "sr": "5 najboljih veština koje treba naučiti u dvadesetim",
+  "lv": "5 labākās prasmes, ko apgūt divdesmitajos",
+  "bg": "5 най-добри умения, които да научиш в 20-те си"
  },
  "legendes": {
   "en": "5 Best Skills To Learn In Your 20s #skills #learnontiktok #selfmastery",
@@ -53,13 +55,15 @@
   "sv": "5 bästa färdigheterna att lära sig i 20-årsåldern #färdigheter #självutveckling #lärande",
   "hu": "5 legjobb képesség, amit a húszas éveidben tanulj meg #készségek #önfejlesztés #tanulás",
   "ro": "Cele mai bune 5 abilități de învățat la 20 de ani #abilități #dezvoltarepersonală #învățare",
-  "sr": "5 najboljih veština koje treba naučiti u dvadesetim #veštine #ličnirazvoj #učenje"
+  "sr": "5 najboljih veština koje treba naučiti u dvadesetim #veštine #ličnirazvoj #učenje",
+  "lv": "5 labākās prasmes, ko apgūt divdesmitajos #prasmes #pašattīstība #mācības",
+  "bg": "5 най-добри умения, които да научиш в 20-те си #умения #саморазвитие #учене"
  },
  "musique": {
   "titre": "original sound",
   "url": "https://www.tiktok.com/music/original-sound-7676628417169197855"
  },
- "notes": "cta C. Accroche du manifeste, nos étapes (course, échecs, skate), Sophia à l'étape 3. Aucune étape commune avec fa-036. Six langues (en, de, pt du Portugal, pt-BR, it, es-419), vidéos natives par langue, miniatures vérifiées (pas de visage tiers). 29/11 : ajouté en fr, es, pl, tr, cs et nl. 29/11 (bis) : ajouté en fi et no ; faute de vidéo norvégienne de skateboard, le skate devient le patin à glace en no. 29/11 : ajouté en et et lt ; faute de vidéo native, le skate devient le patin à glace en et. 29/11 : ajouté en sk, hr, sl, sv, hu, ro et sr ; faute de vidéo native, le skate devient le jonglage en sk et sl.",
+ "notes": "cta C. Accroche du manifeste, nos étapes (course, échecs, skate), Sophia à l'étape 3. Aucune étape commune avec fa-036. Six langues (en, de, pt du Portugal, pt-BR, it, es-419), vidéos natives par langue, miniatures vérifiées (pas de visage tiers). 29/11 : ajouté en fr, es, pl, tr, cs et nl. 29/11 (bis) : ajouté en fi et no ; faute de vidéo norvégienne de skateboard, le skate devient le patin à glace en no. 29/11 : ajouté en et et lt ; faute de vidéo native, le skate devient le patin à glace en et. 29/11 : ajouté en sk, hr, sl, sv, hu, ro et sr ; faute de vidéo native, le skate devient le jonglage en sk et sl. 30/11 : ajouté en lv et bg (langues ouvertes ce jour) ; faute de skate natif en lv, l'étape devient le roller.",
  "slides": [
   {
    "type": "couverture",
@@ -442,6 +446,40 @@
       }
      ]
     ]
+   },
+   "lv": {
+    "lignes": [
+     [
+      {
+       "t": "5 LABĀKĀS PRASMES",
+       "bronze": true
+      }
+     ],
+     "KO APGŪT",
+     [
+      {
+       "t": "DIVDESMITAJOS",
+       "bronze": true
+      }
+     ]
+    ]
+   },
+   "bg": {
+    "lignes": [
+     [
+      {
+       "t": "5 НАЙ-ДОБРИ УМЕНИЯ",
+       "bronze": true
+      }
+     ],
+     "КОИТО ДА НАУЧИШ",
+     [
+      {
+       "t": "В 20-ТЕ СИ",
+       "bronze": true
+      }
+     ]
+    ]
    }
   },
   {
@@ -789,6 +827,36 @@
      "date": "pre 5 godina",
      "duree": "15.52",
      "avatar": "https://yt3.ggpht.com/E11ADuVZdkQv-GPfuxcJ771uLu-fYSsvwz9eegzDWV445FW8rkBjROQ4wR-_vnENkd-XzMPOiA=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "lv": {
+    "titre": [
+     "SĀC",
+     "SKRIET"
+    ],
+    "video": {
+     "id": "SXmwiWDhs-I",
+     "titre": "Seši padomi iesācējiem, kā skriet pareizi",
+     "chaine": "Jauns․TV",
+     "vues": "792 skatījumi",
+     "date": "pirms 2 gadiem",
+     "duree": "5:52",
+     "avatar": "https://yt3.ggpht.com/xJEUuoGzO9b7VPS9apRxe9TpJAT1iwGMd7QxuVn60ZrrasjsBafKOHBKOCNMtjdjAwgth1ECqQ=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "bg": {
+    "titre": [
+     "ЗАПОЧНИ",
+     "ДА БЯГАШ"
+    ],
+    "video": {
+     "id": "EpLzj5wO4SI",
+     "titre": "Как се тича правилно - Всичко за БЯГАНЕТО, което трябва да знаеш",
+     "chaine": "Movement Academy BG",
+     "vues": "46 хил. показвания",
+     "date": "преди 5 години",
+     "duree": "12:17",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_kKaf0pEcGM7fdXU1WY-YbqrpINsz7yKb7yDnTkbz9cEw=s176-c-k-c0x00ffffff-no-rj"
     }
    }
   },
@@ -1138,6 +1206,36 @@
      "duree": "13.20",
      "avatar": "https://yt3.ggpht.com/ytc/AIdro_kjBA5upHpUrthDa14X-VDRz16APU8qJJ8BImB4w4chGQ=s176-c-k-c0x00ffffff-no-rj"
     }
+   },
+   "lv": {
+    "titre": [
+     "IEMĀCIES",
+     "SPĒLĒT ŠAHU"
+    ],
+    "video": {
+     "id": "LWDeWIUgKXA",
+     "titre": "LSSO apmācību cikls (1): šaha pamatelementi un figūru gājieni.",
+     "chaine": "Latvian Chess Federation",
+     "vues": "3,2 tūkst. skatījumu",
+     "date": "pirms 6 gadiem",
+     "duree": "1:05:39",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_ln2W_tHuHx1ldKwLMb-KeNmMQ1cKaJSpwPpPtzD0epcQ=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "bg": {
+    "titre": [
+     "НАУЧИ СЕ",
+     "ДА ИГРАЕШ ШАХ"
+    ],
+    "video": {
+     "id": "qERuQZYCxiY",
+     "titre": "Първи Урок по Шах - Как се Редят Фигурите / First Chess Lesson - How to Arrange the Pieces",
+     "chaine": "ChessBy Krasi",
+     "vues": "61 хил. показвания",
+     "date": "преди 6 години",
+     "duree": "3:40",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_n9V-IrpDRKUgsccjb7IBRim86srbGMFLP7VcZUQ3DBCGc=s176-c-k-c0x00ffffff-no-rj"
+    }
    }
   },
   {
@@ -1439,6 +1537,32 @@
      "texte": [
       "ono što otvaram",
       "umesto skrolovanja."
+     ]
+    }
+   },
+   "lv": {
+    "titre": [
+     "ESI ZINĀTKĀRS",
+     "KATRU DIENU"
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "ko es atveru",
+      "ritināšanas vietā."
+     ]
+    }
+   },
+   "bg": {
+    "titre": [
+     "БЪДИ ЛЮБОПИТЕН",
+     "ВСЕКИ ДЕН"
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "това, което отварям",
+      "вместо да скролвам."
      ]
     }
    }
@@ -1788,6 +1912,36 @@
      "date": "pre 6 godina",
      "duree": "6.03",
      "avatar": "https://yt3.ggpht.com/ytc/AIdro_mh7VrMOLJVz0kxIsDA7utIz4KzDcBSDiOh5tW5awWYKA=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "lv": {
+    "titre": [
+     "IEMĀCIES",
+     "SKRITUĻOT"
+    ],
+    "video": {
+     "id": "YA2_keJhN2I",
+     "titre": "Kā iemācīties skrituļot?",
+     "chaine": "Treneris Ņikita",
+     "vues": "4,9 tūkst. skatījumu",
+     "date": "pirms 6 gadiem",
+     "duree": "3:51",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_mc5fUpeCl-UhIwAou4P8MMlw43NPICtOFm_onnOdlVkQ=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "bg": {
+    "titre": [
+     "НАУЧИ СЕ ДА КАРАШ",
+     "СКЕЙТБОРД"
+    ],
+    "video": {
+     "id": "KObyh13mbeU",
+     "titre": "1-ви урок по каране на скейтборд",
+     "chaine": "Алекс 64",
+     "vues": "977 показвания",
+     "date": "преди 7 години",
+     "duree": "7:05",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_mPSUr0ypVGtI9KglqIZbfXSdTbjX9bhqmpbXboVDE=s176-c-k-c0x00ffffff-no-rj"
     }
    }
   }

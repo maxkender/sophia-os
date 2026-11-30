@@ -1,0 +1,54 @@
+{
+ "source_id": "am-o454",
+ "type_bleo": "full_test",
+ "titre": "How to host a holiday party at your place #men #holidays #hosting #party #friends",
+ "musique_titre": "Expansion",
+ "musique_url": "https://www.tiktok.com/music/expansion-7383085187666184209",
+ "inspirations": [],
+ "notes": "cta A. CTA : A = conseil « use a micro-learning app like the Sophia app », dernier item ; B = 1re personne, dernier item ; C = un item parmi d'autres au milieu, « on the Sophia app ». BLEO, 30/11. Full test du jour (6 sur 9, jauge : 9 sur 28 ; thèmes de saison). Accroche jamais faite chez nous : aucun « holiday party » dans donnees/label.json. reference_url : post source de am-o110, vérifiées en 200. Toute la banque, sans tri de fond (Adrien, 17/11) ; images neuves (aucune déjà livrée par le podz, aucune partagée avec un autre post du jour) ; slide Sophia sans personne. ",
+ "slides": [
+  {
+   "position": 1,
+   "media_id": "50bc1eb3",
+   "texte_overlay": "How to host a holiday party\nat your place",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7691041507138112775/1.jpg"
+  },
+  {
+   "position": 2,
+   "media_id": "0aa54384",
+   "texte_overlay": "1. Invite two weeks ahead",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7691041507138112775/2.jpg"
+  },
+  {
+   "position": 3,
+   "media_id": "fd260d80",
+   "texte_overlay": "2. One big dish, many snacks",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7691041507138112775/3.jpg"
+  },
+  {
+   "position": 4,
+   "media_id": "52acb1a9",
+   "texte_overlay": "3. Warm lights, low music",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7691041507138112775/4.jpg"
+  },
+  {
+   "position": 5,
+   "media_id": "b2937d7d",
+   "texte_overlay": "4. Introduce everyone",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7691041507138112775/5.jpg"
+  },
+  {
+   "position": 6,
+   "media_id": "9d335b35",
+   "texte_overlay": "5. Plan one fun game\n\nTrivia always works.",
+   "texte_sophia": "5. Plan one fun game\n\nI pull trivia from the Sophia app.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7691041507138112775/6.jpg"
+  },
+  {
+   "position": 7,
+   "media_id": "b8dfa158",
+   "texte_overlay": "6. Clean the next morning,\nnot during",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7691041507138112775/7.jpg"
+  }
+ ]
+}

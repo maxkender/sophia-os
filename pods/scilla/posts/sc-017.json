@@ -1,0 +1,374 @@
+{
+ "id": "sc-017",
+ "titre": {
+  "en": "What a painting tells you based on where the light comes from",
+  "pt-BR": "O que um quadro te diz de acordo com de onde vem a luz",
+  "nl": "Wat een schilderij je vertelt, afhankelijk van waar het licht vandaan komt",
+  "pl": "Co mówi ci obraz w zależności od tego, skąd pada światło",
+  "ro": "Ce îți spune un tablou în funcție de de unde vine lumina",
+  "lv": "Ko glezna tev pasaka atkarībā no tā, no kurienes nāk gaisma",
+  "cs": "Co ti obraz řekne podle toho, odkud přichází světlo",
+  "tr": "Bir tablo, ışığın nereden geldiğine göre sana ne anlatır",
+  "sr": "Šta ti slika govori prema tome odakle dolazi svetlost",
+  "hu": "Mit árul el egy festmény aszerint, honnan jön a fény",
+  "de": "Was dir ein Gemälde verrät, je nachdem woher das Licht kommt",
+  "fr": "Ce qu'un tableau te dit selon d'où vient la lumière",
+  "it": "Cosa ti dice un quadro in base a da dove viene la luce",
+  "es": "Lo que te dice un cuadro según de dónde viene la luz"
+ },
+ "legendes": {
+  "en": "you'll check the light in every painting now 🕯️\n#art #paintings #light #arthistory #slowliving",
+  "pt-BR": "agora você vai reparar na luz de todo quadro 🕯️\n#arte #pinturas #luz #historiadaarte #slowliving",
+  "nl": "je checkt nu bij elk schilderij het licht 🕯️\n#kunst #schilderijen #licht #kunstgeschiedenis #slowliving",
+  "pl": "teraz w każdym obrazie sprawdzisz światło 🕯️\n#sztuka #obrazy #światło #historiasztuki #slowliving",
+  "ro": "de acum vei verifica lumina în orice tablou 🕯️\n#artă #tablouri #lumină #istoriaartei #slowliving",
+  "lv": "tagad tu katrā gleznā pārbaudīsi gaismu 🕯️\n#māksla #gleznas #gaisma #mākslasvēsture #slowliving",
+  "cs": "teď budeš u každého obrazu hledat světlo 🕯️\n#umění #obrazy #světlo #dějinyumění #slowliving",
+  "tr": "artık her tabloda ışığa bakacaksın 🕯️\n#sanat #tablo #ışık #sanattarihi #slowliving",
+  "sr": "sad ćeš na svakoj slici tražiti svetlost 🕯️\n#umetnost #slike #svetlost #istorijaumetnosti #slowliving",
+  "hu": "mostantól minden képen a fényt fogod keresni 🕯️\n#művészet #festmény #fény #művészettörténet #slowliving",
+  "de": "ab jetzt checkst du in jedem Gemälde das Licht 🕯️\n#kunst #gemälde #licht #kunstgeschichte #slowliving",
+  "fr": "maintenant tu vas regarder la lumière de chaque tableau 🕯️\n#art #peinture #lumière #histoiredelart #slowliving",
+  "it": "da ora controllerai la luce in ogni quadro 🕯️\n#arte #pittura #luce #storiadellarte #slowliving",
+  "es": "ahora vas a fijarte en la luz de cada cuadro 🕯️\n#arte #pintura #luz #historiadelarte #slowliving"
+ },
+ "musique": {
+  "titre": "void",
+  "url": "https://www.tiktok.com/music/void-7703647475550178078"
+ },
+ "oeuvres": {
+  "images/oeuvres/hals-luth.jpg": {
+   "musee": "The Met",
+   "id": "436626",
+   "titre": "Boy with a Lute",
+   "artiste": "Frans Hals",
+   "date": "ca. 1625",
+   "url": "https://www.metmuseum.org/art/collection/search/436626"
+  },
+  "images/oeuvres/latour-madeleine.jpg": {
+   "musee": "The Met",
+   "id": "436839",
+   "titre": "The Penitent Magdalen",
+   "artiste": "Georges de La Tour",
+   "date": "ca. 1640",
+   "url": "https://www.metmuseum.org/art/collection/search/436839"
+  },
+  "images/oeuvres/cuyp-bergers.jpg": {
+   "musee": "The Met",
+   "id": "436062",
+   "titre": "Piping Shepherds",
+   "artiste": "Aelbert Cuyp",
+   "date": "ca. 1643–44",
+   "url": "https://www.metmuseum.org/art/collection/search/436062"
+  },
+  "images/oeuvres/hals-auberge.jpg": {
+   "musee": "The Met",
+   "id": "436616",
+   "titre": "Young Man and Woman in an Inn",
+   "artiste": "Frans Hals",
+   "date": "1623",
+   "url": "https://www.metmuseum.org/art/collection/search/436616"
+  },
+  "images/oeuvres/cuyp-vaches.jpg": {
+   "musee": "The Met",
+   "id": "436064",
+   "titre": "Young Herdsmen with Cows",
+   "artiste": "Aelbert Cuyp",
+   "date": "ca. 1655–60",
+   "url": "https://www.metmuseum.org/art/collection/search/436064"
+  }
+ },
+ "notes": "Full test (accroche jamais faite chez nous), famille « What … based on … » au format de @scilla2047 : d'où vient la lumière. Couverture : Frans Hals, Boy with a Lute (ca. 1625, Met 436626). Faits : The Penitent Magdalen (Georges de La Tour, ca. 1640, Met 436839) : une seule bougie, reflétée dans un miroir ; Piping Shepherds (Cuyp, ca. 1643–44, Met 436062) : une lumière basse et dorée ; Young Man and Woman in an Inn (Hals, 1623, Met 436616) : un chien au premier plan ; Young Herdsmen with Cows (Cuyp, ca. 1655–60, Met 436064). Slide Artura (4) : Hals avec le logo ; cta B.",
+ "slides": [
+  {
+   "type": "couverture",
+   "image": "images/oeuvres/hals-luth.jpg",
+   "cadrage": {
+    "y": 0.2
+   },
+   "en": {
+    "titre": "What a painting tells you based on {where the light comes from}"
+   },
+   "pt-BR": {
+    "titre": "O que um quadro te diz de acordo com {de onde vem a luz}"
+   },
+   "nl": {
+    "titre": "Wat een schilderij je vertelt, afhankelijk van {waar het licht vandaan komt}"
+   },
+   "pl": {
+    "titre": "Co mówi ci obraz w zależności od tego, {skąd pada światło}"
+   },
+   "ro": {
+    "titre": "Ce îți spune un tablou în funcție de {de unde vine lumina}"
+   },
+   "lv": {
+    "titre": "Ko glezna tev pasaka atkarībā no tā, {no kurienes nāk gaisma}"
+   },
+   "cs": {
+    "titre": "Co ti obraz řekne podle toho, {odkud přichází světlo}"
+   },
+   "tr": {
+    "titre": "Bir tablo, {ışığın nereden geldiğine} göre sana ne anlatır"
+   },
+   "sr": {
+    "titre": "Šta ti slika govori prema tome {odakle dolazi svetlost}"
+   },
+   "hu": {
+    "titre": "Mit árul el egy festmény aszerint, {honnan jön a fény}"
+   },
+   "de": {
+    "titre": "Was dir ein Gemälde verrät, je nachdem {woher das Licht kommt}"
+   },
+   "fr": {
+    "titre": "Ce qu'un tableau te dit selon {d'où vient la lumière}"
+   },
+   "it": {
+    "titre": "Cosa ti dice un quadro in base a {da dove viene la luce}"
+   },
+   "es": {
+    "titre": "Lo que te dice un cuadro según {de dónde viene la luz}"
+   }
+  },
+  {
+   "type": "point",
+   "image": "images/oeuvres/latour-madeleine.jpg",
+   "en": {
+    "titre": "If it comes from a candle",
+    "texte": "It's a secret. Georges de La Tour lit the whole room with one small flame, doubled in a mirror. Everything outside it disappears."
+   },
+   "pt-BR": {
+    "titre": "Se vem de uma vela",
+    "texte": "É um segredo. Georges de La Tour iluminou o quarto inteiro com uma pequena chama, duplicada num espelho. Tudo fora dela desaparece."
+   },
+   "nl": {
+    "titre": "Als het van een kaars komt",
+    "texte": "Dan is het een geheim. Georges de La Tour verlichtte de hele kamer met één vlammetje, verdubbeld in een spiegel. Alles daarbuiten verdwijnt."
+   },
+   "pl": {
+    "titre": "Jeśli pochodzi od świecy",
+    "texte": "To sekret. Georges de La Tour oświetlił cały pokój jednym małym płomieniem, podwojonym w lustrze. Wszystko poza nim znika."
+   },
+   "ro": {
+    "titre": "Dacă vine de la o lumânare",
+    "texte": "E un secret. Georges de La Tour a luminat toată camera cu o singură flacără mică, dublată într-o oglindă. Tot ce e în afara ei dispare."
+   },
+   "lv": {
+    "titre": "Ja tā nāk no sveces",
+    "texte": "Tas ir noslēpums. Žoržs de Latūrs izgaismoja visu istabu ar vienu mazu liesmu, kas divkāršojas spogulī. Viss ārpus tās pazūd."
+   },
+   "cs": {
+    "titre": "Když přichází od svíčky",
+    "texte": "Je to tajemství. Georges de La Tour osvětlil celou místnost jediným malým plamenem, zdvojeným v zrcadle. Všechno mimo něj mizí."
+   },
+   "tr": {
+    "titre": "Bir mumdan geliyorsa",
+    "texte": "Bu bir sır. Georges de La Tour bütün odayı, aynada ikiye katlanan tek bir küçük alevle aydınlattı. Onun dışındaki her şey kayboluyor."
+   },
+   "sr": {
+    "titre": "Ako dolazi od sveće",
+    "texte": "To je tajna. Georges de La Tour je celu sobu osvetlio jednim malim plamenom, udvojenim u ogledalu. Sve izvan njega nestaje."
+   },
+   "hu": {
+    "titre": "Ha gyertyából jön",
+    "texte": "Titok. Georges de La Tour egyetlen kis lánggal világította meg az egész szobát, és a tükör megkettőzi. Minden, ami kívül esik rajta, eltűnik."
+   },
+   "de": {
+    "titre": "Wenn es von einer Kerze kommt",
+    "texte": "Es ist ein Geheimnis. Georges de La Tour erhellt den ganzen Raum mit einer kleinen Flamme, im Spiegel verdoppelt. Alles außerhalb verschwindet."
+   },
+   "fr": {
+    "titre": "Si elle vient d'une bougie",
+    "texte": "C'est un secret. Georges de La Tour éclaire toute la pièce avec une petite flamme, doublée dans un miroir. Tout ce qui est hors de sa lueur disparaît."
+   },
+   "it": {
+    "titre": "Se viene da una candela",
+    "texte": "È un segreto. Georges de La Tour illumina tutta la stanza con una piccola fiamma, raddoppiata in uno specchio. Tutto ciò che resta fuori scompare."
+   },
+   "es": {
+    "titre": "Si viene de una vela",
+    "texte": "Es un secreto. Georges de La Tour ilumina toda la habitación con una pequeña llama, duplicada en un espejo. Todo lo que queda fuera desaparece."
+   }
+  },
+  {
+   "type": "point",
+   "image": "images/oeuvres/cuyp-bergers.jpg",
+   "en": {
+    "titre": "If it comes from behind",
+    "texte": "It's the end of the day. Cuyp's low sun lights the shepherds from behind and turns the air gold."
+   },
+   "pt-BR": {
+    "titre": "Se vem de trás",
+    "texte": "É o fim do dia. O sol baixo de Cuyp ilumina os pastores por trás e deixa o ar dourado."
+   },
+   "nl": {
+    "titre": "Als het van achteren komt",
+    "texte": "Dan is de dag bijna voorbij. Cuyps lage zon verlicht de herders van achteren en kleurt de lucht goud."
+   },
+   "pl": {
+    "titre": "Jeśli pada od tyłu",
+    "texte": "To koniec dnia. Niskie słońce Cuypa oświetla pasterzy od tyłu i zmienia powietrze w złoto."
+   },
+   "ro": {
+    "titre": "Dacă vine din spate",
+    "texte": "E sfârșitul zilei. Soarele jos al lui Cuyp luminează păstorii din spate și face aerul auriu."
+   },
+   "lv": {
+    "titre": "Ja tā nāk no aizmugures",
+    "texte": "Tās ir dienas beigas. Keipa zemā saule apgaismo ganus no aizmugures un padara gaisu zeltainu."
+   },
+   "cs": {
+    "titre": "Když přichází zezadu",
+    "texte": "Je konec dne. Cuypovo nízké slunce svítí na pastýře zezadu a barví vzduch dozlatova."
+   },
+   "tr": {
+    "titre": "Arkadan geliyorsa",
+    "texte": "Günün sonu. Cuyp'un alçak güneşi çobanları arkadan aydınlatıyor ve havayı altına çeviriyor."
+   },
+   "sr": {
+    "titre": "Ako dolazi otpozadi",
+    "texte": "Kraj je dana. Kod Cuypa nisko sunce osvetljava pastire otpozadi i boji vazduh u zlatno."
+   },
+   "hu": {
+    "titre": "Ha hátulról jön",
+    "texte": "Vége a napnak. Cuyp lenyugvó napja hátulról világítja meg a pásztorokat, és arannyá festi a levegőt."
+   },
+   "de": {
+    "titre": "Wenn es von hinten kommt",
+    "texte": "Der Tag geht zu Ende. Cuyps tiefe Sonne beleuchtet die Hirten von hinten und färbt die Luft golden."
+   },
+   "fr": {
+    "titre": "Si elle vient de derrière",
+    "texte": "C'est la fin de la journée. Le soleil bas de Cuyp éclaire les bergers par derrière et dore l'air."
+   },
+   "it": {
+    "titre": "Se viene da dietro",
+    "texte": "È la fine della giornata. Il sole basso di Cuyp illumina i pastori da dietro e rende l'aria dorata."
+   },
+   "es": {
+    "titre": "Si viene de detrás",
+    "texte": "Es el final del día. El sol bajo de Cuyp ilumina a los pastores por detrás y vuelve el aire dorado."
+   }
+  },
+  {
+   "type": "artura",
+   "image": "images/oeuvres/hals-auberge.jpg",
+   "en": {
+    "titre": "If it falls on their faces",
+    "texte": "It's a story you're invited into. Hals lights two laughing faces, and leaves a dog in the corner for whoever keeps looking. Artura gives me one painting a day and the story behind it. Ten quiet minutes."
+   },
+   "pt-BR": {
+    "titre": "Se cai nos rostos",
+    "texte": "É uma história que te convida a entrar. Hals ilumina dois rostos rindo e deixa um cachorro no canto para quem continua olhando. O Artura me dá um quadro por dia e a história por trás dele. Dez minutos de calma."
+   },
+   "nl": {
+    "titre": "Als het op hun gezichten valt",
+    "texte": "Dan word je uitgenodigd in een verhaal. Hals verlicht twee lachende gezichten en laat een hond in de hoek achter voor wie blijft kijken. Artura geeft me elke dag één schilderij en het verhaal erachter. Tien rustige minuten."
+   },
+   "pl": {
+    "titre": "Jeśli pada na twarze",
+    "texte": "To historia, która zaprasza cię do środka. Hals oświetla dwie roześmiane twarze, a w kącie zostawia psa dla tego, kto patrzy dalej. Artura daje mi jeden obraz dziennie i historię, która za nim stoi. Dziesięć spokojnych minut."
+   },
+   "ro": {
+    "titre": "Dacă le cade pe chip",
+    "texte": "E o poveste care te invită înăuntru. Hals luminează două chipuri care râd și lasă un câine în colț pentru cine mai privește. Pe Artura primesc zilnic un tablou și povestea din spatele lui. Zece minute de liniște."
+   },
+   "lv": {
+    "titre": "Ja tā krīt uz sejām",
+    "texte": "Tas ir stāsts, kurā tevi aicina. Halss izgaismo divas smejošas sejas un kaktā atstāj suni tam, kurš turpina skatīties. Lietotnē Artura katru dienu saņemu vienu gleznu un tās stāstu. Desmit klusas minūtes."
+   },
+   "cs": {
+    "titre": "Když dopadá na tváře",
+    "texte": "Je to příběh, do kterého tě zvou. Hals osvětluje dvě smějící se tváře a v rohu nechává psa pro toho, kdo se dívá dál. V aplikaci Artura dostávám každý den jeden obraz a příběh za ním. Deset klidných minut."
+   },
+   "tr": {
+    "titre": "Yüzlerine düşüyorsa",
+    "texte": "Seni içine davet eden bir hikâye. Hals gülen iki yüzü aydınlatıyor, bakmaya devam eden için de köşeye bir köpek bırakıyor. Artura bana her gün bir tablo ve ardındaki hikâyeyi gösteriyor. On sakin dakika."
+   },
+   "sr": {
+    "titre": "Ako pada na njihova lica",
+    "texte": "To je priča koja te poziva unutra. Hals osvetljava dva nasmejana lica, a u uglu ostavlja psa za onog ko nastavi da gleda. Aplikacija Artura mi svaki dan daje jednu sliku i priču iza nje. Deset mirnih minuta."
+   },
+   "hu": {
+    "titre": "Ha az arcukra esik",
+    "texte": "Egy történet, amelybe meghívnak. Hals két nevető arcot világít meg, a sarokban pedig egy kutyát hagy annak, aki tovább nézi. Az Artura alkalmazás naponta ad egy festményt és mellé a történetét. Tíz csendes perc."
+   },
+   "de": {
+    "titre": "Wenn es auf die Gesichter fällt",
+    "texte": "Eine Geschichte, die dich einlädt. Hals beleuchtet zwei lachende Gesichter und lässt einen Hund in der Ecke für alle, die weiterschauen. Artura zeigt mir jeden Tag ein Gemälde und die Geschichte dahinter. Zehn ruhige Minuten."
+   },
+   "fr": {
+    "titre": "Si elle tombe sur les visages",
+    "texte": "C'est une histoire qui t'invite à entrer. Hals éclaire deux visages rieurs et laisse un chien dans un coin pour qui continue de regarder. Artura me donne un tableau par jour et son histoire. Dix minutes de calme."
+   },
+   "it": {
+    "titre": "Se cade sui volti",
+    "texte": "È una storia che ti invita a entrare. Hals illumina due volti che ridono e lascia un cane nell'angolo per chi continua a guardare. Artura mi dà un quadro al giorno e la storia che c'è dietro. Dieci minuti di calma."
+   },
+   "es": {
+    "titre": "Si cae sobre sus caras",
+    "texte": "Es una historia que te invita a entrar. Hals ilumina dos caras que ríen y deja un perro en la esquina para quien siga mirando. Artura me da un cuadro al día y la historia que hay detrás. Diez minutos de calma."
+   }
+  },
+  {
+   "type": "point",
+   "image": "images/oeuvres/cuyp-vaches.jpg",
+   "en": {
+    "titre": "If it comes from the sky",
+    "texte": "It's peace. A wide evening sky, a few cows, a quiet river. Cuyp lets the light do all the talking."
+   },
+   "pt-BR": {
+    "titre": "Se vem do céu",
+    "texte": "É paz. Um céu amplo de fim de tarde, algumas vacas, um rio tranquilo. Cuyp deixa a luz falar sozinha."
+   },
+   "nl": {
+    "titre": "Als het uit de lucht komt",
+    "texte": "Dan is het rust. Een weidse avondlucht, een paar koeien, een stille rivier. Cuyp laat het licht het woord doen."
+   },
+   "pl": {
+    "titre": "Jeśli pada z nieba",
+    "texte": "To spokój. Szerokie wieczorne niebo, kilka krów, cicha rzeka. Cuyp pozwala mówić samemu światłu."
+   },
+   "ro": {
+    "titre": "Dacă vine din cer",
+    "texte": "E pace. Un cer larg de seară, câteva vaci, un râu liniștit. Cuyp lasă lumina să spună totul."
+   },
+   "lv": {
+    "titre": "Ja tā nāk no debesīm",
+    "texte": "Tas ir miers. Plašas vakara debesis, dažas govis, klusa upe. Keips ļauj gaismai runāt pašai."
+   },
+   "cs": {
+    "titre": "Když přichází z nebe",
+    "texte": "Je to klid. Široké večerní nebe, pár krav, tichá řeka. Cuyp nechává mluvit jen světlo."
+   },
+   "tr": {
+    "titre": "Gökyüzünden geliyorsa",
+    "texte": "Bu huzur. Geniş bir akşam göğü, birkaç inek, sakin bir nehir. Cuyp bütün sözü ışığa bırakıyor."
+   },
+   "sr": {
+    "titre": "Ako dolazi s neba",
+    "texte": "To je mir. Široko večernje nebo, nekoliko krava, mirna reka. Cuyp pušta svetlost da sve kaže."
+   },
+   "hu": {
+    "titre": "Ha az égből jön",
+    "texte": "Béke. Széles esti ég, néhány tehén, csendes folyó. Cuyp hagyja, hogy a fény beszéljen helyette."
+   },
+   "de": {
+    "titre": "Wenn es vom Himmel kommt",
+    "texte": "Es ist Frieden. Ein weiter Abendhimmel, ein paar Kühe, ein stiller Fluss. Cuyp lässt das Licht für sich sprechen."
+   },
+   "fr": {
+    "titre": "Si elle vient du ciel",
+    "texte": "C'est la paix. Un grand ciel du soir, quelques vaches, une rivière calme. Cuyp laisse la lumière parler."
+   },
+   "it": {
+    "titre": "Se viene dal cielo",
+    "texte": "È pace. Un ampio cielo serale, qualche mucca, un fiume tranquillo. Cuyp lascia parlare la luce."
+   },
+   "es": {
+    "titre": "Si viene del cielo",
+    "texte": "Es paz. Un amplio cielo de atardecer, unas vacas, un río tranquilo. Cuyp deja que la luz hable por sí sola."
+   }
+  }
+ ],
+ "type_bleo": "full_test"
+}

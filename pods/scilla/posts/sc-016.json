@@ -1,0 +1,442 @@
+{
+ "id": "sc-016",
+ "titre": {
+  "en": "5 paintings that will help you notice the sky again",
+  "pt-BR": "5 quadros que vão te fazer reparar no céu de novo",
+  "nl": "5 schilderijen waardoor je de lucht weer opmerkt",
+  "pl": "5 obrazów, dzięki którym znów zauważysz niebo",
+  "ro": "5 tablouri care te ajută să observi din nou cerul",
+  "lv": "5 gleznas, kas palīdzēs tev atkal pamanīt debesis",
+  "cs": "5 obrazů, díky kterým si znovu všimneš nebe",
+  "tr": "Gökyüzünü yeniden fark etmeni sağlayacak 5 tablo",
+  "sr": "5 slika koje će ti pomoći da ponovo primetiš nebo",
+  "hu": "5 festmény, amitől újra észreveszed az eget",
+  "de": "5 Gemälde, mit denen du den Himmel wieder bemerkst",
+  "fr": "5 tableaux pour remarquer à nouveau le ciel",
+  "it": "5 quadri che ti faranno notare di nuovo il cielo",
+  "es": "5 cuadros que te harán volver a fijarte en el cielo"
+ },
+ "legendes": {
+  "en": "look up today ☁️\n#art #paintings #sky #arthistory #slowliving",
+  "pt-BR": "olhe para cima hoje ☁️\n#arte #pinturas #céu #historiadaarte #slowliving",
+  "nl": "kijk vandaag eens omhoog ☁️\n#kunst #schilderijen #lucht #kunstgeschiedenis #slowliving",
+  "pl": "spójrz dziś w górę ☁️\n#sztuka #obrazy #niebo #historiasztuki #slowliving",
+  "ro": "ridică privirea azi ☁️\n#artă #tablouri #cer #istoriaartei #slowliving",
+  "lv": "paskaties šodien augšup ☁️\n#māksla #gleznas #debesis #mākslasvēsture #slowliving",
+  "cs": "dnes se podívej nahoru ☁️\n#umění #obrazy #nebe #dějinyumění #slowliving",
+  "tr": "bugün yukarı bak ☁️\n#sanat #tablo #gökyüzü #sanattarihi #slowliving",
+  "sr": "pogledaj danas u nebo ☁️\n#umetnost #slike #nebo #istorijaumetnosti #slowliving",
+  "hu": "nézz fel ma ☁️\n#művészet #festmény #égbolt #művészettörténet #slowliving",
+  "de": "schau heute mal nach oben ☁️\n#kunst #gemälde #himmel #kunstgeschichte #slowliving",
+  "fr": "lève les yeux aujourd'hui ☁️\n#art #peinture #ciel #histoiredelart #slowliving",
+  "it": "alza lo sguardo oggi ☁️\n#arte #pittura #cielo #storiadellarte #slowliving",
+  "es": "mira hacia arriba hoy ☁️\n#arte #pintura #cielo #historiadelarte #slowliving"
+ },
+ "musique": {
+  "titre": "We're Finally Landing",
+  "url": "https://www.tiktok.com/music/Were-Finally-Landing-7517636460394498049"
+ },
+ "oeuvres": {
+  "images/oeuvres/koninck-bois.jpg": {
+   "musee": "The Met",
+   "id": "436831",
+   "titre": "An Extensive Wooded Landscape",
+   "artiste": "Philips Koninck",
+   "date": "1670s",
+   "url": "https://www.metmuseum.org/art/collection/search/436831"
+  },
+  "images/oeuvres/constable-salisbury.jpg": {
+   "musee": "The Met",
+   "id": "435922",
+   "titre": "Salisbury Cathedral from the Bishop's Grounds",
+   "artiste": "John Constable",
+   "date": "ca. 1825",
+   "url": "https://www.metmuseum.org/art/collection/search/435922"
+  },
+  "images/oeuvres/ruisdael-champs.jpg": {
+   "musee": "The Met",
+   "id": "437547",
+   "titre": "Grainfields",
+   "artiste": "Jacob van Ruisdael",
+   "date": "mid- or late 1660s",
+   "url": "https://www.metmuseum.org/art/collection/search/437547"
+  },
+  "images/oeuvres/vanderneer-coucher.jpg": {
+   "musee": "The Met",
+   "id": "437191",
+   "titre": "Landscape at Sunset",
+   "artiste": "Aert van der Neer",
+   "date": "1650s",
+   "url": "https://www.metmuseum.org/art/collection/search/437191"
+  },
+  "images/oeuvres/rousseau-arbonne.jpg": {
+   "musee": "The Met",
+   "id": "437520",
+   "titre": "Sunset near Arbonne",
+   "artiste": "Théodore Rousseau",
+   "date": "ca. 1860–65",
+   "url": "https://www.metmuseum.org/art/collection/search/437520"
+  },
+  "images/oeuvres/boudin-beaulieu.jpg": {
+   "musee": "The Met",
+   "id": "435750",
+   "titre": "Beaulieu: The Bay of Fourmis",
+   "artiste": "Eugène Boudin",
+   "date": "1892",
+   "url": "https://www.metmuseum.org/art/collection/search/435750"
+  }
+ },
+ "notes": "Full test (accroche jamais faite chez nous), famille « 5 … that will help you … » au format de @scilla2047 : remarquer le ciel. Couverture : Koninck, An Extensive Wooded Landscape (années 1670, Met 436831). Faits : Salisbury Cathedral from the Bishop's Grounds (Constable, ca. 1825, Met 435922) ; Constable a peint de nombreuses études de nuages au début des années 1820 (« skying ») ; Grainfields (Ruisdael, Met 437547) : un ciel qui prend les deux tiers de la toile ; Landscape at Sunset (van der Neer, années 1650, Met 437191) ; Sunset near Arbonne (Th. Rousseau, ca. 1860–65, Met 437520) ; Beaulieu: The Bay of Fourmis (Boudin, 1892, Met 435750) ; Corot appelait Boudin « le roi des ciels ». Slide Artura (4) : van der Neer avec le logo ; cta A. Bords de cadre rognés.",
+ "slides": [
+  {
+   "type": "couverture",
+   "image": "images/oeuvres/koninck-bois.jpg",
+   "cadrage": {
+    "y": 0.25
+   },
+   "en": {
+    "titre": "5 paintings that will help you notice {the sky} again"
+   },
+   "pt-BR": {
+    "titre": "5 quadros que vão te fazer reparar {no céu} de novo"
+   },
+   "nl": {
+    "titre": "5 schilderijen waardoor je {de lucht} weer opmerkt"
+   },
+   "pl": {
+    "titre": "5 obrazów, dzięki którym znów zauważysz {niebo}"
+   },
+   "ro": {
+    "titre": "5 tablouri care te ajută să observi din nou {cerul}"
+   },
+   "lv": {
+    "titre": "5 gleznas, kas palīdzēs tev atkal pamanīt {debesis}"
+   },
+   "cs": {
+    "titre": "5 obrazů, díky kterým si znovu všimneš {nebe}"
+   },
+   "tr": {
+    "titre": "{Gökyüzünü} yeniden fark etmeni sağlayacak 5 tablo"
+   },
+   "sr": {
+    "titre": "5 slika koje će ti pomoći da ponovo primetiš {nebo}"
+   },
+   "hu": {
+    "titre": "5 festmény, amitől újra észreveszed {az eget}"
+   },
+   "de": {
+    "titre": "5 Gemälde, mit denen du {den Himmel} wieder bemerkst"
+   },
+   "fr": {
+    "titre": "5 tableaux pour remarquer à nouveau {le ciel}"
+   },
+   "it": {
+    "titre": "5 quadri che ti faranno notare di nuovo {il cielo}"
+   },
+   "es": {
+    "titre": "5 cuadros que te harán volver a fijarte en {el cielo}"
+   }
+  },
+  {
+   "type": "point",
+   "image": "images/oeuvres/constable-salisbury.jpg",
+   "en": {
+    "titre": "Salisbury Cathedral",
+    "texte": "Constable spent whole days painting nothing but clouds. Here the sky is as alive as the spire, and the trees bend to frame it."
+   },
+   "pt-BR": {
+    "titre": "A Catedral de Salisbury",
+    "texte": "Constable passava dias inteiros pintando só nuvens. Aqui o céu é tão vivo quanto a torre, e as árvores se curvam para emoldurá-lo."
+   },
+   "nl": {
+    "titre": "De kathedraal van Salisbury",
+    "texte": "Constable schilderde hele dagen niets dan wolken. Hier is de lucht net zo levend als de torenspits, en de bomen buigen om haar in te lijsten."
+   },
+   "pl": {
+    "titre": "Katedra w Salisbury",
+    "texte": "Constable całymi dniami malował same chmury. Tu niebo jest tak samo żywe jak iglica, a drzewa pochylają się, by je obramować."
+   },
+   "ro": {
+    "titre": "Catedrala din Salisbury",
+    "texte": "Constable petrecea zile întregi pictând doar nori. Aici cerul e la fel de viu ca turla, iar copacii se apleacă să-l încadreze."
+   },
+   "lv": {
+    "titre": "Solsberijas katedrāle",
+    "texte": "Konstebls veselas dienas gleznoja tikai mākoņus. Šeit debesis ir tikpat dzīvas kā smaile, un koki noliecas, lai tās ierāmētu."
+   },
+   "cs": {
+    "titre": "Katedrála v Salisbury",
+    "texte": "Constable celé dny maloval jen mraky. Tady je nebe stejně živé jako věž a stromy se sklánějí, aby ho orámovaly."
+   },
+   "tr": {
+    "titre": "Salisbury Katedrali",
+    "texte": "Constable bütün günlerini yalnızca bulut resmederek geçirirdi. Burada gökyüzü kule kadar canlı, ağaçlar da onu çerçevelemek için eğiliyor."
+   },
+   "sr": {
+    "titre": "Katedrala u Solsberiju",
+    "texte": "Constable je provodio cele dane slikajući samo oblake. Ovde je nebo živo koliko i toranj, a drveće se savija da ga uokviri."
+   },
+   "hu": {
+    "titre": "A salisburyi katedrális",
+    "texte": "Constable egész napokon át csak felhőket festett. Itt az ég olyan eleven, mint a torony, a fák pedig meghajolva keretezik."
+   },
+   "de": {
+    "titre": "Die Kathedrale von Salisbury",
+    "texte": "Constable malte ganze Tage lang nur Wolken. Hier ist der Himmel so lebendig wie der Turm, und die Bäume beugen sich, um ihn zu rahmen."
+   },
+   "fr": {
+    "titre": "Cathédrale de Salisbury",
+    "texte": "Constable passait des journées à ne peindre que des nuages. Ici, le ciel est aussi vivant que la flèche, et les arbres se penchent pour le cadrer."
+   },
+   "it": {
+    "titre": "La cattedrale di Salisbury",
+    "texte": "Constable passava giornate intere a dipingere solo nuvole. Qui il cielo è vivo quanto la guglia, e gli alberi si piegano per incorniciarlo."
+   },
+   "es": {
+    "titre": "La catedral de Salisbury",
+    "texte": "Constable pasaba días enteros pintando solo nubes. Aquí el cielo está tan vivo como la aguja, y los árboles se inclinan para enmarcarlo."
+   }
+  },
+  {
+   "type": "point",
+   "image": "images/oeuvres/ruisdael-champs.jpg",
+   "en": {
+    "titre": "Grainfields",
+    "texte": "A windmill, a road, a field, and a sky that takes up most of the canvas. Ruisdael made the clouds the main event."
+   },
+   "pt-BR": {
+    "titre": "Campos de trigo",
+    "texte": "Um moinho, uma estrada, um campo e um céu que ocupa quase toda a tela. Ruisdael fez das nuvens as protagonistas."
+   },
+   "nl": {
+    "titre": "Korenvelden",
+    "texte": "Een molen, een weg, een veld en een lucht die bijna het hele doek vult. Ruisdael gaf de wolken de hoofdrol."
+   },
+   "pl": {
+    "titre": "Pola zboża",
+    "texte": "Wiatrak, droga, pole i niebo, które zajmuje większość płótna. Ruisdael dał chmurom główną rolę."
+   },
+   "ro": {
+    "titre": "Lanuri de grâu",
+    "texte": "O moară de vânt, un drum, un câmp și un cer care ocupă aproape toată pânza. Ruisdael a făcut din nori personajul principal."
+   },
+   "lv": {
+    "titre": "Labības lauki",
+    "texte": "Vējdzirnavas, ceļš, lauks un debesis, kas aizņem lielāko daļu audekla. Reisdāls padarīja mākoņus par galveno notikumu."
+   },
+   "cs": {
+    "titre": "Obilná pole",
+    "texte": "Větrný mlýn, cesta, pole a nebe, které zabírá většinu plátna. Ruisdael udělal z mraků hlavní událost."
+   },
+   "tr": {
+    "titre": "Tahıl Tarlaları",
+    "texte": "Bir yel değirmeni, bir yol, bir tarla ve tuvalin çoğunu kaplayan bir gökyüzü. Ruisdael bulutları başrole koydu."
+   },
+   "sr": {
+    "titre": "Žitna polja",
+    "texte": "Vetrenjača, put, polje i nebo koje zauzima veći deo platna. Ruisdael je oblacima dao glavnu ulogu."
+   },
+   "hu": {
+    "titre": "Gabonaföldek",
+    "texte": "Egy szélmalom, egy út, egy mező és egy ég, amely a vászon nagy részét kitölti. Ruisdael a felhőket tette főszereplővé."
+   },
+   "de": {
+    "titre": "Kornfelder",
+    "texte": "Eine Windmühle, ein Weg, ein Feld und ein Himmel, der fast das ganze Bild füllt. Bei Ruisdael sind die Wolken die Hauptsache."
+   },
+   "fr": {
+    "titre": "Champs de blé",
+    "texte": "Un moulin, une route, un champ, et un ciel qui prend presque toute la toile. Ruisdael fait des nuages la vedette."
+   },
+   "it": {
+    "titre": "Campi di grano",
+    "texte": "Un mulino, una strada, un campo e un cielo che occupa quasi tutta la tela. Ruisdael ha reso le nuvole le protagoniste."
+   },
+   "es": {
+    "titre": "Campos de trigo",
+    "texte": "Un molino, un camino, un campo y un cielo que ocupa casi todo el lienzo. Ruisdael hizo de las nubes las protagonistas."
+   }
+  },
+  {
+   "type": "artura",
+   "image": "images/oeuvres/vanderneer-coucher.jpg",
+   "en": {
+    "titre": "Landscape at Sunset",
+    "texte": "The light is leaving and the river catches the last of it. I look at one painting a day on Artura, and now I catch details everywhere."
+   },
+   "pt-BR": {
+    "titre": "Paisagem ao pôr do sol",
+    "texte": "A luz está indo embora e o rio pega o que resta dela. Olho um quadro por dia no Artura, e agora reparo em detalhes em todo lugar."
+   },
+   "nl": {
+    "titre": "Landschap bij zonsondergang",
+    "texte": "Het licht verdwijnt en de rivier vangt het laatste stukje op. Ik kijk elke dag naar één schilderij op Artura, en nu zie ik overal details."
+   },
+   "pl": {
+    "titre": "Pejzaż o zachodzie słońca",
+    "texte": "Światło odchodzi, a rzeka łapie jego resztki. Codziennie oglądam jeden obraz w aplikacji Artura i teraz wszędzie wyłapuję szczegóły."
+   },
+   "ro": {
+    "titre": "Peisaj la apus",
+    "texte": "Lumina pleacă, iar râul îi prinde ultimele raze. Mă uit la un tablou pe zi pe Artura și acum prind detalii peste tot."
+   },
+   "lv": {
+    "titre": "Ainava saulrietā",
+    "texte": "Gaisma aiziet, un upe noķer tās pēdējos starus. Lietotnē Artura skatos vienu gleznu dienā, un tagad detaļas pamanu visur."
+   },
+   "cs": {
+    "titre": "Krajina při západu slunce",
+    "texte": "Světlo odchází a řeka zachytí jeho poslední paprsky. V aplikaci Artura se dívám na jeden obraz denně a teď všude vidím detaily."
+   },
+   "tr": {
+    "titre": "Gün Batımında Manzara",
+    "texte": "Işık çekiliyor ve nehir son kırıntısını yakalıyor. Artura'da her gün bir tabloya bakıyorum, artık her yerde detay yakalıyorum."
+   },
+   "sr": {
+    "titre": "Pejzaž pri zalasku sunca",
+    "texte": "Svetlost odlazi, a reka hvata njene poslednje zrake. U aplikaciji Artura gledam jednu sliku dnevno i sad svuda primećujem detalje."
+   },
+   "hu": {
+    "titre": "Táj naplementében",
+    "texte": "A fény távozik, a folyó elkapja az utolsó sugarát. Az Artura alkalmazásban naponta nézek egy képet, és már mindenhol látom a részleteket."
+   },
+   "de": {
+    "titre": "Landschaft bei Sonnenuntergang",
+    "texte": "Das Licht geht, und der Fluss fängt den letzten Rest ein. Ich schaue mir auf Artura jeden Tag ein Gemälde an und sehe jetzt überall Details."
+   },
+   "fr": {
+    "titre": "Paysage au coucher du soleil",
+    "texte": "La lumière s'en va, la rivière en garde les dernières lueurs. Je regarde un tableau par jour sur Artura, et depuis je vois des détails partout."
+   },
+   "it": {
+    "titre": "Paesaggio al tramonto",
+    "texte": "La luce se ne va e il fiume ne cattura l'ultimo riflesso. Guardo un quadro al giorno su Artura, e ora noto dettagli ovunque."
+   },
+   "es": {
+    "titre": "Paisaje al atardecer",
+    "texte": "La luz se va y el río atrapa sus últimos rayos. Miro un cuadro al día en Artura, y ahora veo detalles en todas partes."
+   }
+  },
+  {
+   "type": "point",
+   "image": "images/oeuvres/rousseau-arbonne.jpg",
+   "en": {
+    "titre": "Sunset near Arbonne",
+    "texte": "Rousseau painted the moment the sun goes behind the trees and everything turns orange. It lasts a few minutes. The painting keeps it."
+   },
+   "pt-BR": {
+    "titre": "Pôr do sol perto de Arbonne",
+    "texte": "Rousseau pintou o momento em que o sol se esconde atrás das árvores e tudo fica laranja. Dura poucos minutos. O quadro guarda isso."
+   },
+   "nl": {
+    "titre": "Zonsondergang bij Arbonne",
+    "texte": "Rousseau schilderde het moment dat de zon achter de bomen zakt en alles oranje kleurt. Het duurt een paar minuten. Het schilderij houdt het vast."
+   },
+   "pl": {
+    "titre": "Zachód słońca koło Arbonne",
+    "texte": "Rousseau namalował chwilę, gdy słońce chowa się za drzewami i wszystko robi się pomarańczowe. Trwa to kilka minut. Obraz to zatrzymuje."
+   },
+   "ro": {
+    "titre": "Apus lângă Arbonne",
+    "texte": "Rousseau a pictat clipa în care soarele trece după copaci și totul devine portocaliu. Durează câteva minute. Tabloul o păstrează."
+   },
+   "lv": {
+    "titre": "Saulriets pie Arbonas",
+    "texte": "Ruso uzgleznoja brīdi, kad saule noiet aiz kokiem un viss kļūst oranžs. Tas ilgst dažas minūtes. Glezna to saglabā."
+   },
+   "cs": {
+    "titre": "Západ slunce u Arbonne",
+    "texte": "Rousseau namaloval chvíli, kdy slunce zajde za stromy a všechno zoranžoví. Trvá to pár minut. Obraz ji uchová."
+   },
+   "tr": {
+    "titre": "Arbonne Yakınlarında Gün Batımı",
+    "texte": "Rousseau, güneşin ağaçların ardına geçtiği ve her şeyin turuncuya döndüğü anı resmetti. Birkaç dakika sürer. Tablo onu saklıyor."
+   },
+   "sr": {
+    "titre": "Zalazak sunca kod Arbona",
+    "texte": "Rousseau je naslikao trenutak kad sunce zađe iza drveća i sve postane narandžasto. Traje nekoliko minuta. Slika ga čuva."
+   },
+   "hu": {
+    "titre": "Naplemente Arbonne közelében",
+    "texte": "Rousseau azt a pillanatot festette meg, amikor a nap a fák mögé bukik, és minden narancssárga lesz. Pár percig tart. A kép megőrzi."
+   },
+   "de": {
+    "titre": "Sonnenuntergang bei Arbonne",
+    "texte": "Rousseau malte den Moment, in dem die Sonne hinter den Bäumen verschwindet und alles orange wird. Er dauert ein paar Minuten. Das Bild bewahrt ihn."
+   },
+   "fr": {
+    "titre": "Coucher de soleil près d'Arbonne",
+    "texte": "Rousseau a peint l'instant où le soleil passe derrière les arbres et tout devient orange. Ça dure quelques minutes. Le tableau le garde."
+   },
+   "it": {
+    "titre": "Tramonto presso Arbonne",
+    "texte": "Rousseau ha dipinto il momento in cui il sole va dietro gli alberi e tutto diventa arancione. Dura pochi minuti. Il quadro lo conserva."
+   },
+   "es": {
+    "titre": "Atardecer cerca de Arbonne",
+    "texte": "Rousseau pintó el momento en que el sol se esconde tras los árboles y todo se vuelve naranja. Dura unos minutos. El cuadro lo guarda."
+   }
+  },
+  {
+   "type": "point",
+   "image": "images/oeuvres/boudin-beaulieu.jpg",
+   "en": {
+    "titre": "The Bay of Fourmis",
+    "texte": "Blue on blue: the sea, the sky, the hills between them. Boudin painted skies so well that Corot called him the king of skies."
+   },
+   "pt-BR": {
+    "titre": "A baía de Fourmis",
+    "texte": "Azul sobre azul: o mar, o céu, as colinas entre eles. Boudin pintava céus tão bem que Corot o chamou de rei dos céus."
+   },
+   "nl": {
+    "titre": "De baai van Fourmis",
+    "texte": "Blauw op blauw: de zee, de lucht, de heuvels ertussen. Boudin schilderde luchten zo goed dat Corot hem de koning van de luchten noemde."
+   },
+   "pl": {
+    "titre": "Zatoka Fourmis",
+    "texte": "Błękit na błękicie: morze, niebo i wzgórza pomiędzy. Boudin malował niebo tak dobrze, że Corot nazwał go królem nieba."
+   },
+   "ro": {
+    "titre": "Golful Fourmis",
+    "texte": "Albastru pe albastru: marea, cerul, dealurile dintre ele. Boudin picta cerul atât de bine încât Corot l-a numit regele cerurilor."
+   },
+   "lv": {
+    "titre": "Furmī līcis",
+    "texte": "Zils uz zila: jūra, debesis un kalni starp tām. Budēns gleznoja debesis tik labi, ka Koro viņu nosauca par debesu karali."
+   },
+   "cs": {
+    "titre": "Zátoka Fourmis",
+    "texte": "Modrá na modré: moře, nebe a kopce mezi nimi. Boudin maloval nebe tak dobře, že ho Corot nazval králem nebes."
+   },
+   "tr": {
+    "titre": "Fourmis Koyu",
+    "texte": "Mavi üstüne mavi: deniz, gökyüzü ve aralarındaki tepeler. Boudin gökyüzünü öyle iyi resmederdi ki Corot ona göklerin kralı derdi."
+   },
+   "sr": {
+    "titre": "Zaliv Fourmis",
+    "texte": "Plavo na plavom: more, nebo i brda između njih. Boudin je tako dobro slikao nebo da ga je Corot nazvao kraljem neba."
+   },
+   "hu": {
+    "titre": "A Fourmis-öböl",
+    "texte": "Kék a kéken: a tenger, az ég és köztük a dombok. Boudin olyan jól festette az eget, hogy Corot az egek királyának nevezte."
+   },
+   "de": {
+    "titre": "Die Bucht von Fourmis",
+    "texte": "Blau auf Blau: das Meer, der Himmel, die Hügel dazwischen. Boudin malte Himmel so gut, dass Corot ihn den König der Himmel nannte."
+   },
+   "fr": {
+    "titre": "La Baie des Fourmis",
+    "texte": "Bleu sur bleu : la mer, le ciel, les collines entre les deux. Boudin peignait si bien le ciel que Corot l'appelait le roi des ciels."
+   },
+   "it": {
+    "titre": "La baia di Fourmis",
+    "texte": "Blu su blu: il mare, il cielo, le colline in mezzo. Boudin dipingeva i cieli così bene che Corot lo chiamava il re dei cieli."
+   },
+   "es": {
+    "titre": "La bahía de Fourmis",
+    "texte": "Azul sobre azul: el mar, el cielo, las colinas entre ambos. Boudin pintaba tan bien los cielos que Corot lo llamaba el rey de los cielos."
+   }
+  }
+ ],
+ "type_bleo": "full_test"
+}

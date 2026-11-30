@@ -72,6 +72,7 @@ Les podz :
 | 36 · Originaux art_histoire (Artura) | `arthistoire` | `session_017c8FRYDukdZwJaJyqFR2bh` | art_analyse (label d'import `art-analyse` ; `art_histoire` y a été fusionné le 29/11, le podz livre maintenant sur `art_analyse` ; Artura seule, 24 langues ; originaux EN TEXTE en français aux formats de @glacis1 : un tableau, une histoire, un détail par slide, sur des tableaux du domaine public du Met recadrés et ajoutés à la banque, 40 images par jour au plus ; aucune slide d'appli, l'OS traduit et place Artura ; voie 1, BLEO ; lancé par Adrien le 27/11, réserve du label à 0 jour, pilote ah-001 « Madame X » ; Artura encore inactive) |
 | 37 · Originaux @thinkuke (Artura) | `thinkuke` | `session_017c8FRYhhaMGSX41dq2vwF4` | thinkuke_art (Artura seule, images finies, SANS IA ; lancé par Adrien le 29/11 **directement au palier 2** : 14 langues, en, sr latin, hu, it, ro, de, tr, lv, pt-BR, sk, cs, hr, lt, pl, chaque original traduit à la main dans les quatorze ; le format de @thinkuke, « 7 niche habits of superintelligent people » : fond blanc, Google Sans Flex, une habitude par slide et un tableau du Met ; Artura en dernière habitude avec sa carte App Store, jamais une capture ; th-001 à th-003 livrés dans les 14 langues le jour du lancement ; routine à 9 h 41) |
 | 38 · Originaux @ivy...quel (Artura) | `ivy` | `session_017c8FRWx6TVc1EJYNUdvPZa` | ivy_art (Artura seule, images finies, SANS IA ni célébrité ; lancé par Adrien le 30/11 au **palier 1** : 7 langues, es, en, sr latin, hu, it, ro, de, chaque original traduit à la main dans les sept ; ses collages Canva de listes en trois thèmes, ceux de ses trois derniers posts : « 3 Hobbies que te harán más interesante » surligné en jaune, « 5 Habilidades… » en bordeaux, « ¿Olvidas todo lo que estudias? » sur papier quadrillé ; de vrais objets du Met détourés et des tableaux du domaine public ; Artura en point du milieu avec son logo, jamais une capture ; iv-001 à iv-003 livrés dans les 7 langues le jour du lancement ; routine à 9 h 34) |
+| 39 · Originaux @maya.muscu (Calyra) | `maya` | `session_017c8FRYQNXuvYo2RBw9jNyt` | maya_calyra (Calyra seule, genre femme, images finies générées sans visage ni marque ; lancé par Adrien le 30/11 au **palier 1** : 7 langues, fr, en, sr latin, hu, it, ro, de, chaque original traduit à la main dans les sept ; ses diaporamas de musculation en deux formats : le programme « Tes fessiers ne grossiront pas tant que… » (les 3 fessiers, une grille de 4 exercices par muscle) et les listes « taille fine » ; sa slide « calories & protéines » porte la vraie carte calories et macros de Calyra, libellés traduits, et son logo ; garde-fous de Calyra : ni kilos, ni chiffre de calories, ni restriction ; my-001 et my-002 livrés dans les 7 langues le jour du lancement ; routine à 9 h 27) |
 
 ## Règles absolues
 
@@ -120,8 +121,8 @@ vaut `true` (bascule le dimanche 1/11 au soir : les routines du lundi 2/11 sont 
   la jauge le demande (`pods/ROUTINE.md` §4). Les règles 5 (le rythme ne
   baisse jamais) et 6 ci-dessous ne valent plus pour eux : leur rythme suit
   la jauge (plus bas).
-- **La voie 2** (podz 1, 10, 11, 13, 15 à 34, 37 et 38 ; le 6, relancé le 15/11, y
-  revient à son premier remake validé ; 16 à 22, 24 à 30, 33, 34, 37 et 38 sont des originaux
+- **La voie 2** (podz 1, 10, 11, 13, 15 à 34, 37 à 39 ; le 6, relancé le 15/11, y
+  revient à son premier remake validé ; 16 à 22, 24 à 30, 33, 34, 37 à 39 sont des originaux
   en images finies, 23, 31 et 32 des remakes en images finies) a aussi sa boîte et
   sa jauge depuis le 5/11 (0653) : ses podz refont les posts neufs de leur
   compte modèle, déclinent leur boîte dans l'ordre et déposent les full tests

@@ -2,6 +2,7 @@ import * as React from "react";
 
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
 import { Table, TBody, TCell, TH, THead, TRow } from "@/components/ui/tableau";
+import { Segments } from "@/components/ui/segments";
 
 export interface LignePaysParrainage {
   pays: string;
@@ -54,14 +55,15 @@ export function PaysParrainage({ lignes, changer }: PropsPaysParrainage) {
         </CardDescription>
       </CardHeader>
       <CardContent className="space-y-3">
-        <div className="flex gap-2" role="tablist">
-          {(["tous", "on", "off"] as const).map((f) => (
-            <button key={f} type="button" role="tab" aria-selected={filtre === f} onClick={() => setFiltre(f)}
-              className={`rounded-full border px-3 py-1 text-xs ${filtre === f ? "border-primary bg-primary text-primary-foreground" : "bg-background"}`}>
-              {f === "tous" ? `Tous (${lignes.length})` : f === "on" ? `Email envoyé (${nOn})` : `Liste d'attente (${lignes.length - nOn})`}
-            </button>
-          ))}
-        </div>
+        <Segments
+          libelle="Pays affichés"
+          options={(["tous", "on", "off"] as const).map((f) => ({
+            cle: f,
+            contenu: f === "tous" ? `Tous (${lignes.length})` : f === "on" ? `Email envoyé (${nOn})` : `Liste d'attente (${lignes.length - nOn})`,
+          }))}
+          actif={filtre}
+          onChange={setFiltre}
+        />
           <Table>
             <THead>
               <TRow>

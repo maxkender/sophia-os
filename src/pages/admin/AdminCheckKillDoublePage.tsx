@@ -15,6 +15,7 @@ import { MICRO_LABEL } from "@/components/ui/micro-label";
 import { StatGroup, StatTile } from "@/components/ui/stat";
 import { Chargement } from "@/components/ui/etats";
 import { Table, TBody, TCell, TH, THead, TRow } from "@/components/ui/tableau";
+import { Segments } from "@/components/ui/segments";
 import {
   type ActionCkd,
   annulerCkd,
@@ -232,20 +233,12 @@ export function AdminCheckKillDoublePage() {
         alerte={["samedi"]}
       />
 
-      <div className="flex gap-2" role="tablist" aria-label="Plateforme" data-testid="plateforme-decisions">
-        {(["upwork", "ruul"] as const).map((p) => (
-          <Button
-            key={p}
-            size="sm"
-            role="tab"
-            aria-selected={plateforme === p}
-            variant={plateforme === p ? "default" : "outline"}
-            onClick={() => setPlateforme(p)}
-          >
-            {p === "upwork" ? "Upwork" : "Ruul"}
-          </Button>
-        ))}
-      </div>
+      <Segments
+        libelle="Plateforme"
+        options={[{ cle: "upwork", contenu: "Upwork" }, { cle: "ruul", contenu: "Ruul" }]}
+        actif={plateforme}
+        onChange={setPlateforme}
+      />
 
       {/* 16/11 : le samedi de la semaine passée pas validé (kills en brouillon) : à valider ici. */}
       <RattrapageSamedi />

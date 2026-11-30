@@ -10,6 +10,7 @@ import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/com
 import { Input } from "@/components/ui/input";
 import { ErreurChargement } from "@/components/ui/etats";
 import { Table, TBody, TCell, TH, THead, TRow } from "@/components/ui/tableau";
+import { Segments } from "@/components/ui/segments";
 import { Check, X } from "lucide-react";
 import { releverCompte } from "@/features/needsYou/api";
 import { aujourdhuiParis } from "@/features/moteur/cohortes";
@@ -400,13 +401,12 @@ export function CheckWarmup() {
             {t(`${P}.v2.compteur`, { risque: compte("risque"), verifier: compte("a_verifier"), ok: compte("ok") + compte("ok_main"), report: compte("report"), retraits: liste.filter(retrait).length })}
           </span>
         </div>
-        <div className="flex flex-wrap gap-1" role="tablist">
-          {FILTRES.map((f) => (
-            <Button key={f} size="sm" variant={filtre === f ? "default" : "outline"} role="tab" aria-selected={filtre === f} onClick={() => setFiltre(f)} data-filtre={f}>
-              {t(`${P}.v2.filtres.${f}`)}
-            </Button>
-          ))}
-        </div>
+        <Segments
+          libelle={t(`${P}.v2.filtresAria`)}
+          options={FILTRES.map((f) => ({ cle: f, contenu: t(`${P}.v2.filtres.${f}`) }))}
+          actif={filtre}
+          onChange={setFiltre}
+        />
         <ErreurChargement erreur={lu.error ?? contexte.error} />
         <div className="overflow-x-auto">
           <Table className="text-xs">

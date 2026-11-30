@@ -7,6 +7,7 @@ import { ChevronLeft, ChevronRight, RefreshCw } from "lucide-react";
 
 import { EnteteMasquee } from "@/components/layout/enteteMasquee";
 import { Button } from "@/components/ui/button";
+import { OngletsAuto } from "@/features/auto/OngletsAuto";
 import { useAuth } from "@/features/auth/AuthContext";
 import { aujourdhuiParis, semaineIso } from "@/features/moteur/cohortes";
 import { ajouterJours } from "@/features/onboarding/datesRuul";
@@ -21,7 +22,6 @@ import { BonusQuestionnairePaie } from "@/features/questionnaire/BonusQuestionna
 import { ReglagesPaiementApi } from "./api-upwork/ReglagesPaiementApi";
 import { ReglagesPaie } from "./ReglagesPaie";
 import { ZonesPaie } from "@/features/reglagesOs/ZonesPaie";
-import { cn } from "@/lib/utils";
 import { useOnglet } from "@/features/auto/useOnglet";
 
 const ONGLETS_PAIE = ["liste", "reglages", "zones"] as const;
@@ -55,20 +55,13 @@ export function PagePaie({ apres }: { apres?: React.ReactNode }) {
     <div className="space-y-6">
       <ResumePlateformes semaine={semaine} />
       <DetailPaie />
-      <div className="inline-flex rounded-md border p-0.5 text-sm" role="tablist">
-        {ONGLETS_PAIE.map((o) => (
-          <button
-            key={o}
-            type="button"
-            role="tab"
-            aria-selected={onglet === o}
-            className={cn("rounded px-3 py-1", onglet === o ? "bg-primary text-primary-foreground" : "text-muted-foreground hover:bg-muted")}
-            onClick={() => setOnglet(o)}
-          >
-            {t(`paie.onglets.${o}`)}
-          </button>
-        ))}
-      </div>
+      <OngletsAuto
+        id="paie"
+        libelle={t("paie.ongletsAria")}
+        onglets={ONGLETS_PAIE.map((o) => ({ cle: o, titre: t(`paie.onglets.${o}`) }))}
+        actif={onglet}
+        onChange={setOnglet}
+      />
       {onglet === "zones" ? (
         <ZonesPaie />
       ) : onglet === "reglages" ? (

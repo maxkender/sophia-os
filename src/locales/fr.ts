@@ -284,7 +284,8 @@ export const fr = {
           v2: {
             aide: "Toute la cohorte de demain. Keep / Start Tuesday / Postpone / Kill par recrue ; rien ne s'applique avant « Valider ». Les recrues qui ont écrit STOP ou se sont retirées sont en premier, Kill pré-coché. Introuvable ou illisible par une seule méthode = « À vérifier », jamais « at risk » (il faut 2 méthodes concordantes : page TikTok ET Apify).",
             compteur: "{{risque}} at risk · {{verifier}} à vérifier · {{ok}} OK · {{report}} sans compte / sans Start warmup · {{retraits}} STOP / retraits",
-            filtres: { tous: "Toutes", risque: "At risk", a_verifier: "À vérifier", decides: "Décidées" },
+            filtres: { tous: "Toutes", risque: "À risque", a_verifier: "À vérifier", decides: "Décidées" },
+            filtresAria: "Recrues affichées",
             statuts: { risque: "At risk", a_verifier: "À vérifier", ok: "OK", ok_main: "Vérifié OK à la main", report: "Sans compte / sans Start warmup" },
             colonnes: { contexte: "Contexte", lectures: "Lectures TikTok" },
             choix: { keep: "Keep", mardi: "Start Tuesday", reporter: "Postpone", kill: "Kill" },
@@ -495,6 +496,7 @@ export const fr = {
             filtreDecision: { titre: "Filtrer par décision", toutes: "Toutes les décisions", preparees: "Préparées avant samedi ({{n}})" },
             autre: "Autre…",
             onglets: { recrues: "Recrues de la cohorte qui arrive ({{n}})", premiere: "1re semaine ({{n}})", anciens: "Anciens ({{n}})", tous: "Tous ({{n}})" },
+            ongletsAria: "Comptes affichés",
             tousLesComptes: "Tous les comptes ({{n}})",
             aVenir: "Cohorte qui arrive : Keep. Son warm-up est vérifié le dimanche soir (Dimanche : warm-up) ; « Valider » n'y touche pas.",
             brouillonErreur: "Ton choix n'a pas pu être enregistré ({{erreur}}). Il reste à l'écran jusqu'au rechargement.",
@@ -5902,6 +5904,7 @@ export const fr = {
         confirmer: "Payer maintenant ? L'OS paie d'abord un contrat (canari), le relit sur Upwork, puis tout le reste par lots de 10, dans les plafonds.",
       },
       onglets: { liste: "Liste de paie", reglages: "Réglages", zones: "Zones" },
+      ongletsAria: "Parties de la paie",
       liste: {
         titre: "Paie · semaine {{numero}} ({{debut}} → {{fin}})",
         sous: "Une seule liste pour la semaine qui vient de finir, par HM. Chaque ligne dit quoi faire sur Upwork ; puis cocher « Payé » et « Semaine suivante faite ».",

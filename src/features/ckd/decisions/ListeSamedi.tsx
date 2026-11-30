@@ -8,6 +8,7 @@ import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/com
 import { Input } from "@/components/ui/input";
 import { Chargement, ErreurChargement } from "@/components/ui/etats";
 import { Table, TBody, TCell, TH, THead, TRow } from "@/components/ui/tableau";
+import { OngletsAuto } from "@/features/auto/OngletsAuto";
 import { TriangleAlert } from "lucide-react";
 import { useAuth } from "@/features/auth/AuthContext";
 import { deciderCkd, recreerShadowban } from "@/features/ckd/api";
@@ -689,13 +690,13 @@ export function ListeSamedi({ maintenant = new Date() }: { maintenant?: Date }) 
           )}
           <ErreurChargement erreur={extras.error} />
           {lu.isPending && <Chargement />}
-          <div className="flex flex-wrap gap-1" role="tablist" data-testid="onglets-samedi">
-            {ONGLETS.map((o) => (
-              <Button key={o} size="sm" variant={onglet === o ? "default" : "outline"} role="tab" aria-selected={onglet === o} data-onglet={o} onClick={() => setOnglet(o)}>
-                {t(`autoOnglets.decisions.liste.samedi.onglets.${o}`, { n: duOnglet(o).filter(aTraiter).length })}
-              </Button>
-            ))}
-          </div>
+          <OngletsAuto
+            id="samedi"
+            libelle={t("autoOnglets.decisions.liste.samedi.ongletsAria")}
+            onglets={ONGLETS.map((o) => ({ cle: o, titre: t(`autoOnglets.decisions.liste.samedi.onglets.${o}`, { n: duOnglet(o).filter(aTraiter).length }) }))}
+            actif={onglet}
+            onChange={setOnglet}
+          />
           <p className="text-sm font-medium" data-testid="compteurs-statut">
             {t("autoOnglets.decisions.liste.statut.compteurs", compteurs)}
           </p>

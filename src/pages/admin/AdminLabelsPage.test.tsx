@@ -32,6 +32,11 @@ vi.mock("@/features/bible/moodboard", async (orig) => ({
   ...(await orig<typeof import("@/features/bible/moodboard")>()),
   lireCartes: () => bible.lireCartes(),
 }));
+const podzApercu = vi.hoisted(() => ({ lireApercuPodz: vi.fn() }));
+vi.mock("@/features/moteur/labels/apercuPodz", async (orig) => ({
+  ...(await orig<typeof import("@/features/moteur/labels/apercuPodz")>()),
+  lireApercuPodz: (id: string) => podzApercu.lireApercuPodz(id),
+}));
 const angles = vi.hoisted(() => ({ listerAnglesPlacement: vi.fn(), listerLabelsSlidesFinies: vi.fn(), listerLabels100Podz: vi.fn() }));
 vi.mock("@/features/moteur/apiAngles", async (orig) => ({
   ...(await orig<typeof import("@/features/moteur/apiAngles")>()),
@@ -117,6 +122,8 @@ describe("AdminLabelsPage", () => {
     angles.listerAnglesPlacement.mockResolvedValue([]);
     angles.listerLabelsSlidesFinies.mockResolvedValue([]);
     angles.listerLabels100Podz.mockResolvedValue([]);
+    podzApercu.lireApercuPodz.mockReset();
+    podzApercu.lireApercuPodz.mockResolvedValue({ podz: [], contenus: [] });
     bible.lireSources.mockResolvedValue({ sources: [], file: null, semaine: null, regles: null, labels: [] });
     bible.lireCartes.mockResolvedValue([]);
     Object.values(api).forEach((f) => f.mockReset());
@@ -251,6 +258,39 @@ describe("AdminLabelsPage", () => {
     expect(within(refs).getByText("2 comptes de référence")).toBeInTheDocument();
     expect(within(refs).getAllByRole("link").map((a) => a.textContent)).toEqual(["", "@careers.emmaMise à jour hebdo", "@vieux.compteArrêtées"]);
     expect(within(refs).queryByText(/autre\.label/)).not.toBeInTheDocument();
+  });
+
+  it("0888 : un label sans source nourri par un podz montre le contenu du podz et ses comptes modèles", async () => {
+    podzApercu.lireApercuPodz.mockImplementation(async (id: string) =>
+      id === "l2"
+        ? {
+            podz: [{ slug: "page_blanche", nom: "Page blanche", actif: true, modeles: ["amayareading"] }],
+            contenus: [
+              { id: "c1", titre: "5 books that rewire your brain", url: "https://img.test/p1.jpg", vues: 265_691, posts: 38 },
+              { id: "c2", titre: null, url: "https://img.test/p2.jpg", vues: null, posts: 0 },
+            ],
+          }
+        : { podz: [], contenus: [] });
+    renderPage();
+    await screen.findByTestId("groupe-labels-sophia");
+    fireEvent.click(ligne("white_bg"));
+    const refs = await screen.findByTestId("references-label");
+    const bande = await within(refs).findByTestId("apercu-podz");
+    expect(within(bande).getByRole("img", { name: "Slide du podz : 5 books that rewire your brain" })).toHaveAttribute("src", "https://img.test/p1.jpg");
+    expect(within(bande).getByRole("img", { name: "Slide du podz : sans titre" })).toBeInTheDocument();
+    expect(within(refs).getByText("Podz : Page blanche · ses 2 slideshows les plus vus chez nous")).toBeInTheDocument();
+    expect(within(refs).getByRole("link", { name: /@amayareading/ })).toHaveAttribute("href", "https://www.tiktok.com/@amayareading");
+    expect(within(refs).queryByText("Aucun compte de référence ne porte ce label.")).toBeNull();
+    expect(podzApercu.lireApercuPodz).toHaveBeenCalledWith("l2");
+  });
+
+  it("0888 : un label sans source et sans podz garde le message d'avant", async () => {
+    renderPage();
+    await screen.findByTestId("groupe-labels-sophia");
+    fireEvent.click(ligne("white_bg"));
+    const refs = await screen.findByTestId("references-label");
+    expect(await within(refs).findByText("Aucun compte de référence ne porte ce label.")).toBeInTheDocument();
+    expect(within(refs).queryByTestId("apercu-podz")).toBeNull();
   });
 
   it("changer le genre écrit le label sans déplier la ligne", async () => {

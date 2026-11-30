@@ -3853,7 +3853,9 @@ export const en = {
     },
     labelsPage: {
       neuf: "new",
-      neufAide: "Label created less than 3 days ago.",
+      neufAide: "Label created less than 7 days ago.",
+      centPodz: "100% podz",
+      centPodzAide: "All of this label’s stock comes from a podz: no active source.",
       anglesManquants: "angles missing",
       angleABlanc: "dry-run angle",
       anglesManquantsAide: "This label serves this application without an active placement angle. Expand the row to add one.",

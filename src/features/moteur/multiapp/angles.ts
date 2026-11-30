@@ -125,7 +125,7 @@ export function groupesAnglesApplication<A extends AngleLigne>(
 }
 
 /** Un label créé depuis moins de tant de jours est « new » sur la page Labels (30/11). */
-export const LABEL_NEUF_JOURS = 3;
+export const LABEL_NEUF_JOURS = 7;
 
 /** Le label a-t-il été créé il y a moins de `LABEL_NEUF_JOURS` jours ? Date absente ou illisible : non. */
 export function estLabelNeuf(createdAt: string | null | undefined, maintenant: number = Date.now()): boolean {

@@ -114,12 +114,12 @@ describe("angles de placement", () => {
 });
 
 describe("page Labels : « new » et « angles missing » (30/11)", () => {
-  it("un label est neuf moins de 3 jours après sa création", async () => {
+  it("un label est neuf moins de 7 jours après sa création", async () => {
     const { estLabelNeuf } = await import("./angles");
     const maintenant = Date.parse("2026-11-30T12:00:00Z");
     expect(estLabelNeuf("2026-11-30T09:00:00Z", maintenant)).toBe(true);
-    expect(estLabelNeuf("2026-11-27T12:00:01Z", maintenant)).toBe(true);
-    expect(estLabelNeuf("2026-11-27T12:00:00Z", maintenant)).toBe(false);
+    expect(estLabelNeuf("2026-11-23T12:00:01Z", maintenant)).toBe(true);
+    expect(estLabelNeuf("2026-11-23T12:00:00Z", maintenant)).toBe(false);
     expect(estLabelNeuf(null, maintenant)).toBe(false);
     expect(estLabelNeuf("pas une date", maintenant)).toBe(false);
   });

@@ -2,10 +2,20 @@
   "id": "rt-024",
   "type_bleo": "full_test",
   "titre": {
-    "en": "psych topics that explain people"
+    "en": "psych topics that explain people",
+    "it": "argomenti di psicologia che spiegano le persone",
+    "ro": "teme de psihologie care explică oamenii",
+    "sv": "psykologiska ämnen som förklarar folk",
+    "de": "psychologie, die dir menschen erklärt",
+    "fr": "sujets de psycho qui expliquent les gens"
   },
   "legendes": {
-    "en": "once u learn a little psychology, people stop being so confusing. including urself.\n\nhow groups think, what really motivates us, how memory works and lies to us, personality, and how our brains see the world.\n\npick one and start noticing it everywhere.\n\nsave this for ur next deep conversation.\n\n#psychology #learning #curiosity #studytok #selfimprovement"
+    "en": "once u learn a little psychology, people stop being so confusing. including urself.\n\nhow groups think, what really motivates us, how memory works and lies to us, personality, and how our brains see the world.\n\npick one and start noticing it everywhere.\n\nsave this for ur next deep conversation.\n\n#psychology #learning #curiosity #studytok #selfimprovement",
+    "it": "quando impari un po' di psicologia, le persone smettono di sembrarti così incomprensibili. anche tu.\n\ncome pensano i gruppi, cosa ci motiva davvero, come funziona la memoria e come ci inganna, la personalità e come il nostro cervello vede il mondo.\n\nscegline uno e inizierai a notarlo ovunque.\n\nsalvalo per la tua prossima chiacchierata profonda.\n\n#psychology #learning #curiosity #studytok #selfimprovement #psicologia #imparaconte #perte",
+    "ro": "odată ce înveți puțină psihologie, oamenii nu mai par atât de greu de înțeles. nici tu.\n\ncum gândesc grupurile, ce ne motivează de fapt, cum funcționează memoria și cum ne minte, personalitatea și cum vede creierul nostru lumea.\n\nalege unul și o să începi să-l vezi peste tot.\n\nsalvează asta pt următoarea conversație profundă.\n\n#studytok #learning #psihologie #curiozitati #romania",
+    "sv": "när du lär dig lite psykologi blir folk inte lika förvirrande längre. inte ens du själv.\n\nhur grupper tänker, vad som verkligen motiverar oss, hur minnet funkar och ljuger för oss, personlighet och hur hjärnan ser världen.\n\nvälj ett och börja märka det överallt.\n\nspara det här till nästa djupa samtal.\n\n#psykologi #learning #studytok #allmänbildning #fördig",
+    "de": "sobald du ein bisschen psychologie lernst, sind menschen nicht mehr so verwirrend. du selbst eingeschlossen.\n\nwie gruppen denken, was uns wirklich motiviert, wie das gedächtnis funktioniert und uns anlügt, persönlichkeit und wie unser gehirn die welt sieht.\n\nsuch dir eins aus und du bemerkst es plötzlich überall.\n\nspeicher dir das für dein nächstes tiefes gespräch.\n\n#studytok #learning #psychologie #allgemeinwissen #wissen",
+    "fr": "une fois que t'apprends un peu de psycho, les gens deviennent beaucoup moins confus. toi compris.\n\ncomment pensent les groupes, ce qui nous motive vraiment, comment la mémoire marche et nous ment, la personnalité, et comment notre cerveau voit le monde.\n\nchoisis-en un et tu vas commencer à le voir partout.\n\nenregistre ça pour ta prochaine conversation profonde.\n\n#psychologie #psycho #apprendresurtiktok #studytok #learning"
   },
   "musique": {
     "titre": "original sound - starxedittt",
@@ -37,6 +47,26 @@
       "en": {
         "titre": "psych topics that\nexplain people",
         "sous_titre": "including urself"
+      },
+      "it": {
+        "titre": "psicologia: cose che\nspiegano le persone",
+        "sous_titre": "anche te"
+      },
+      "ro": {
+        "titre": "teme de psihologie\ncare explică oamenii",
+        "sous_titre": "inclusiv pe tine"
+      },
+      "sv": {
+        "titre": "psykologiska ämnen\nsom förklarar folk",
+        "sous_titre": "även dig själv"
+      },
+      "de": {
+        "titre": "psychologie, die dir\nmenschen erklärt",
+        "sous_titre": "auch dich selbst"
+      },
+      "fr": {
+        "titre": "sujets de psycho qui\nexpliquent les gens",
+        "sous_titre": "toi compris"
       }
     },
     {
@@ -57,6 +87,91 @@
           "The False Consensus Effect",
           "Pluralistic Ignorance"
         ]
+      },
+      "it": {
+        "titre": "Come pensano i gruppi",
+        "sujets": [
+          "Il conformismo",
+          "Il pensiero di gruppo",
+          "La riprova sociale",
+          "La reciprocità",
+          "La dissonanza cognitiva",
+          "Il favoritismo per il proprio gruppo",
+          "L'effetto pratfall",
+          "L'effetto Benjamin Franklin",
+          "La diffusione di responsabilità",
+          "L'inerzia sociale",
+          "L'effetto falso consenso",
+          "L'ignoranza pluralistica"
+        ]
+      },
+      "ro": {
+        "titre": "Cum gândesc grupurile",
+        "sujets": [
+          "Conformismul",
+          "Gândirea de grup",
+          "Dovada socială",
+          "Reciprocitatea",
+          "Disonanța cognitivă",
+          "Favoritismul de grup",
+          "Efectul gafei",
+          "Efectul Ben Franklin",
+          "Difuziunea responsabilității",
+          "Lenea socială",
+          "Efectul falsului consens",
+          "Ignoranța pluralistă"
+        ]
+      },
+      "sv": {
+        "titre": "Hur grupper tänker",
+        "sujets": [
+          "Konformitet",
+          "Grupptänkande",
+          "Socialt bevis",
+          "Ömsesidighet",
+          "Kognitiv dissonans",
+          "Ingruppsfavorisering",
+          "Pratfall-effekten",
+          "Ben Franklin-effekten",
+          "Ansvarsdiffusion",
+          "Social loafing",
+          "Falsk konsensus-effekten",
+          "Pluralistisk okunnighet"
+        ]
+      },
+      "de": {
+        "titre": "Wie Gruppen denken",
+        "sujets": [
+          "Konformität",
+          "Gruppendenken",
+          "Soziale Bewährtheit",
+          "Reziprozität",
+          "Kognitive Dissonanz",
+          "Eigengruppenfavorisierung",
+          "Der Pratfall-Effekt",
+          "Der Ben-Franklin-Effekt",
+          "Verantwortungsdiffusion",
+          "Soziales Faulenzen",
+          "Der False-Consensus-Effekt",
+          "Pluralistische Ignoranz"
+        ]
+      },
+      "fr": {
+        "titre": "Comment pensent les groupes",
+        "sujets": [
+          "Conformisme",
+          "Pensée de groupe",
+          "Preuve sociale",
+          "Réciprocité",
+          "Dissonance cognitive",
+          "Favoritisme endogroupe",
+          "Effet pratfall",
+          "Effet Benjamin Franklin",
+          "Dilution de la responsabilité",
+          "Paresse sociale",
+          "Effet de faux consensus",
+          "Ignorance pluraliste"
+        ]
       }
     },
     {
@@ -75,6 +190,86 @@
           "Learned Helplessness",
           "Self-Efficacy",
           "The Endowment Effect"
+        ]
+      },
+      "it": {
+        "titre": "La motivazione",
+        "sujets": [
+          "La motivazione intrinseca",
+          "La teoria dell'autodeterminazione",
+          "Lo stato di flow",
+          "L'effetto Zeigarnik",
+          "L'effetto gradiente dell'obiettivo",
+          "La gratificazione ritardata",
+          "Il ciclo dell'abitudine",
+          "L'effetto di sovragiustificazione",
+          "L'impotenza appresa",
+          "L'autoefficacia",
+          "L'effetto dotazione"
+        ]
+      },
+      "ro": {
+        "titre": "Motivație",
+        "sujets": [
+          "Motivația intrinsecă",
+          "Teoria autodeterminării",
+          "Starea de flow",
+          "Efectul Zeigarnik",
+          "Efectul gradientului scopului",
+          "Gratificarea amânată",
+          "Buclele obiceiurilor",
+          "Efectul suprajustificării",
+          "Neajutorarea învățată",
+          "Autoeficacitatea",
+          "Efectul de înzestrare"
+        ]
+      },
+      "sv": {
+        "titre": "Motivation",
+        "sujets": [
+          "Inre motivation",
+          "Självbestämmandeteorin",
+          "Flow",
+          "Zeigarnikeffekten",
+          "Målgradienteffekten",
+          "Uppskjuten belöning",
+          "Vanecirklar",
+          "Överjustifieringseffekten",
+          "Inlärd hjälplöshet",
+          "Självförmåga",
+          "Ägandeeffekten"
+        ]
+      },
+      "de": {
+        "titre": "Motivation",
+        "sujets": [
+          "Intrinsische Motivation",
+          "Die Selbstbestimmungstheorie",
+          "Flow",
+          "Der Zeigarnik-Effekt",
+          "Der Zielgradienten-Effekt",
+          "Belohnungsaufschub",
+          "Gewohnheitsschleifen",
+          "Der Korrumpierungseffekt",
+          "Erlernte Hilflosigkeit",
+          "Selbstwirksamkeit",
+          "Der Besitztumseffekt"
+        ]
+      },
+      "fr": {
+        "titre": "Motivation",
+        "sujets": [
+          "Motivation intrinsèque",
+          "Théorie de l'autodétermination",
+          "Flow",
+          "Effet Zeigarnik",
+          "Effet de gradient de but",
+          "Gratification différée",
+          "Boucles d'habitude",
+          "Effet de surjustification",
+          "Impuissance apprise",
+          "Sentiment d'efficacité personnelle",
+          "Effet de dotation"
         ]
       }
     },
@@ -95,6 +290,86 @@
           "Flashbulb Memories",
           "The Peak-End Rule"
         ]
+      },
+      "it": {
+        "titre": "La memoria",
+        "sujets": [
+          "La memoria di lavoro",
+          "L'effetto posizione seriale",
+          "I falsi ricordi",
+          "L'effetto disinformazione",
+          "Le mnemotecniche",
+          "L'effetto test",
+          "L'effetto spaziatura",
+          "Il déjà vu",
+          "Avere una parola sulla punta della lingua",
+          "I ricordi flashbulb",
+          "La regola del picco e della fine"
+        ]
+      },
+      "ro": {
+        "titre": "Memorie",
+        "sujets": [
+          "Memoria de lucru",
+          "Efectul poziției seriale",
+          "Amintirile false",
+          "Efectul de dezinformare",
+          "Mnemotehnicile",
+          "Efectul testării",
+          "Efectul spațierii",
+          "Déjà-vu",
+          "Senzația „pe vârful limbii”",
+          "Amintirile-fulger",
+          "Regula vârf-final"
+        ]
+      },
+      "sv": {
+        "titre": "Minnet",
+        "sujets": [
+          "Arbetsminne",
+          "Seriepositionseffekten",
+          "Falska minnen",
+          "Missinformationseffekten",
+          "Minnesregler",
+          "Testeffekten",
+          "Spacing-effekten",
+          "Déjà vu",
+          "Det ligger på tungan",
+          "Blixtljusminnen",
+          "Peak-end-regeln"
+        ]
+      },
+      "de": {
+        "titre": "Gedächtnis",
+        "sujets": [
+          "Das Arbeitsgedächtnis",
+          "Der serielle Positionseffekt",
+          "Falsche Erinnerungen",
+          "Der Misinformationseffekt",
+          "Eselsbrücken",
+          "Der Testeffekt",
+          "Der Spacing-Effekt",
+          "Déjà-vu",
+          "Das Tip-of-the-Tongue-Phänomen",
+          "Blitzlichterinnerungen",
+          "Die Peak-End-Regel"
+        ]
+      },
+      "fr": {
+        "titre": "Mémoire",
+        "sujets": [
+          "Mémoire de travail",
+          "Effet de position sérielle",
+          "Faux souvenirs",
+          "Effet de désinformation",
+          "Mnémotechnique",
+          "Effet de test",
+          "Effet d'espacement",
+          "Déjà-vu",
+          "Le mot sur le bout de la langue",
+          "Mémoire flash",
+          "Règle du pic-fin"
+        ]
       }
     },
     {
@@ -104,6 +379,41 @@
         "paragraphes": [
           "Sophia gives me one lesson a day, written by actual professors, with a little quiz after. history, philosophy, science, geopolitics, literature, economics.",
           "10 minutes a day, and i started understanding people (and myself) a lot better."
+        ]
+      },
+      "it": {
+        "titre": "dove l'ho imparato",
+        "paragraphes": [
+          "Sophia mi dà una lezione al giorno, scritta da veri professori, con un piccolo quiz alla fine. storia, filosofia, scienze, geopolitica, letteratura, economia.",
+          "10 minuti al giorno, e ho iniziato a capire molto meglio le persone (e me stessa)."
+        ]
+      },
+      "ro": {
+        "titre": "unde învăț asta",
+        "paragraphes": [
+          "Sophia îmi dă o lecție pe zi, scrisă de profesori adevărați, cu un mic quiz la final. istorie, filozofie, științe, geopolitică, literatură, economie.",
+          "10 minute pe zi, și am început să înțeleg oamenii (și pe mine) mult mai bine."
+        ]
+      },
+      "sv": {
+        "titre": "där jag lär mig det",
+        "paragraphes": [
+          "Sophia ger mig en lektion om dagen, skriven av riktiga professorer, med ett litet quiz efteråt. historia, filosofi, naturvetenskap, geopolitik, litteratur, ekonomi.",
+          "10 minuter om dagen, och jag började förstå folk (och mig själv) mycket bättre."
+        ]
+      },
+      "de": {
+        "titre": "wo ich das lerne",
+        "paragraphes": [
+          "Sophia gibt mir jeden tag eine lektion, geschrieben von echten professoren, mit einem kleinen quiz danach. geschichte, philosophie, wissenschaft, geopolitik, literatur, wirtschaft.",
+          "10 minuten am tag, und ich hab angefangen, menschen (und mich selbst) viel besser zu verstehen."
+        ]
+      },
+      "fr": {
+        "titre": "là où je l'apprends",
+        "paragraphes": [
+          "Sophia me donne une leçon par jour, écrite par de vrais profs, avec un petit quiz après. histoire, philosophie, sciences, géopolitique, littérature, économie.",
+          "10 minutes par jour, et j'ai commencé à beaucoup mieux comprendre les gens (et moi-même)."
         ]
       }
     },
@@ -123,6 +433,81 @@
           "The Barnum Effect",
           "Nature vs Nurture"
         ]
+      },
+      "it": {
+        "titre": "La personalità",
+        "sujets": [
+          "I Big Five",
+          "Introversione ed estroversione",
+          "Il locus of control",
+          "L'intelligenza emotiva",
+          "Gli stili di attaccamento",
+          "L'autostima",
+          "La resilienza",
+          "La grinta",
+          "L'effetto Barnum",
+          "Natura o cultura"
+        ]
+      },
+      "ro": {
+        "titre": "Personalitate",
+        "sujets": [
+          "Modelul Big Five",
+          "Introversia și extraversia",
+          "Locul controlului",
+          "Inteligența emoțională",
+          "Stilurile de atașament",
+          "Stima de sine",
+          "Reziliența",
+          "Perseverența",
+          "Efectul Barnum",
+          "Ereditate vs mediu"
+        ]
+      },
+      "sv": {
+        "titre": "Personlighet",
+        "sujets": [
+          "Femfaktormodellen",
+          "Introversion och extraversion",
+          "Kontrollokus",
+          "Emotionell intelligens",
+          "Anknytningsstilar",
+          "Självkänsla",
+          "Resiliens",
+          "Grit",
+          "Barnumeffekten",
+          "Arv och miljö"
+        ]
+      },
+      "de": {
+        "titre": "Persönlichkeit",
+        "sujets": [
+          "Die Big Five",
+          "Introversion und Extraversion",
+          "Kontrollüberzeugung",
+          "Emotionale Intelligenz",
+          "Bindungsstile",
+          "Selbstwertgefühl",
+          "Resilienz",
+          "Grit",
+          "Der Barnum-Effekt",
+          "Anlage vs. Umwelt"
+        ]
+      },
+      "fr": {
+        "titre": "Personnalité",
+        "sujets": [
+          "Big Five",
+          "Introversion et extraversion",
+          "Lieu de contrôle",
+          "Intelligence émotionnelle",
+          "Styles d'attachement",
+          "Estime de soi",
+          "Résilience",
+          "Grit",
+          "Effet Barnum",
+          "Inné ou acquis"
+        ]
       }
     },
     {
@@ -141,6 +526,81 @@
           "Selective Attention",
           "The Mere-Exposure Effect"
         ]
+      },
+      "it": {
+        "titre": "Come vediamo il mondo",
+        "sujets": [
+          "La cecità al cambiamento",
+          "La cecità da disattenzione",
+          "L'effetto McGurk",
+          "La pareidolia",
+          "L'effetto Stroop",
+          "I principi della Gestalt",
+          "La costanza del colore",
+          "L'effetto cocktail party",
+          "L'attenzione selettiva",
+          "L'effetto esposizione"
+        ]
+      },
+      "ro": {
+        "titre": "Cum vedem lumea",
+        "sujets": [
+          "Orbirea la schimbare",
+          "Orbirea neatențională",
+          "Efectul McGurk",
+          "Pareidolia",
+          "Efectul Stroop",
+          "Principiile Gestalt",
+          "Constanța culorii",
+          "Efectul cocktail party",
+          "Atenția selectivă",
+          "Efectul simplei expuneri"
+        ]
+      },
+      "sv": {
+        "titre": "Hur vi ser världen",
+        "sujets": [
+          "Förändringsblindhet",
+          "Ouppmärksamhetsblindhet",
+          "McGurkeffekten",
+          "Pareidoli",
+          "Stroopeffekten",
+          "Gestaltlagarna",
+          "Färgkonstans",
+          "Cocktailpartyeffekten",
+          "Selektiv uppmärksamhet",
+          "Exponeringseffekten"
+        ]
+      },
+      "de": {
+        "titre": "Wie wir die Welt sehen",
+        "sujets": [
+          "Veränderungsblindheit",
+          "Unaufmerksamkeitsblindheit",
+          "Der McGurk-Effekt",
+          "Pareidolie",
+          "Der Stroop-Effekt",
+          "Gestaltgesetze",
+          "Farbkonstanz",
+          "Der Cocktailparty-Effekt",
+          "Selektive Aufmerksamkeit",
+          "Der Mere-Exposure-Effekt"
+        ]
+      },
+      "fr": {
+        "titre": "Comment on voit le monde",
+        "sujets": [
+          "Cécité au changement",
+          "Cécité d'inattention",
+          "Effet McGurk",
+          "Paréidolie",
+          "Effet Stroop",
+          "Lois de la Gestalt",
+          "Constance des couleurs",
+          "Effet cocktail party",
+          "Attention sélective",
+          "Effet de simple exposition"
+        ]
       }
     },
     {
@@ -148,6 +608,26 @@
       "en": {
         "texte": "save this and pick one topic. watch for it in ur friends, ur family and urself this week.",
         "gras": "OR.. keep wondering why people act weird."
+      },
+      "it": {
+        "texte": "salvalo e scegli un argomento. questa settimana cercalo nei tuoi amici, nella tua famiglia e in te.",
+        "gras": "O.. continua a chiederti perché la gente è strana."
+      },
+      "ro": {
+        "texte": "salvează asta și alege un subiect. caută-l săptămâna asta la prietenii tăi, la familie și la tine.",
+        "gras": "SAU.. întreabă-te în continuare de ce oamenii se poartă ciudat."
+      },
+      "sv": {
+        "texte": "spara det här och välj ett ämne. håll utkik efter det hos dina kompisar, din familj och dig själv den här veckan.",
+        "gras": "ELLER.. fortsätt undra varför folk beter sig konstigt."
+      },
+      "de": {
+        "texte": "speicher dir das und nimm dir ein thema. achte diese woche bei freunden, familie und bei dir selbst darauf.",
+        "gras": "ODER.. wunder dich weiter, warum alle so komisch sind."
+      },
+      "fr": {
+        "texte": "enregistre ça, puis choisis un sujet. cette semaine, repère-le chez tes potes, ta famille et toi-même.",
+        "gras": "OU.. continue de te demander pourquoi les gens sont bizarres."
       }
     }
   ]

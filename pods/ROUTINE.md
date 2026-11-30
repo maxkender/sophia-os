@@ -33,6 +33,17 @@ Ce fichier vaut pour tous les podz. Ton `AGENT.md` dit **quoi** livrer et
 3. Dans ton dossier, `npm install` si `node_modules` manque. Si `donnees/` est
    vide (nouvelle machine), relance les commandes qui le remplissent
    (`npm run label`, `npm run images`…).
+4. **Lis l'angle de placement de ton label** (30/11, Adrien), avant d'écrire
+   quoi que ce soit : depuis ton dossier, `node ../angle.mjs`. C'est l'angle
+   qu'Adrien et Max ont écrit dans l'OS pour ton label et son application
+   (« IF the post is about… ») : la façon dont l'appli entre dans le post selon
+   son sujet. Ça vaut pour tous les podz, labels 100 % podz ou non. Applique-le
+   à la slide ou au point de l'appli de chaque post du jour, dans le cadre de
+   ton `AGENT.md` : si l'angle contredit une règle de ton `AGENT.md` (place de
+   la slide, format, interdits), ton `AGENT.md` gagne, et tu le notes dans le
+   compte rendu. « Pas d'angle de placement » : fais exactement comme
+   d'habitude. Commande en erreur : fais comme s'il n'y avait pas d'angle et
+   dis-le dans le compte rendu.
 
 ## 2. Combien livrer aujourd'hui
 

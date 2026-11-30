@@ -60,7 +60,7 @@ const donnees = (sources: SourceBible[] = [], o: Partial<DonneesSources> = {}): 
 });
 const proposition = (o: Partial<Proposition>): Proposition => ({
   id: "p1", handle: "encantre", langue: "de", sorte: "concept", labelId: null, labelNom: null, concept: "Chaque tableau a un secret", pourquoi: "Le compte le plus régulier du jour.",
-  risques: null, score: 86, piste: "exploration", statut: "propose", raisonRefus: null, note: null, creeLe: "2026-11-19T07:29:11Z",
+  risques: null, score: 86, piste: "exploration", statut: "propose", raisonRefus: null, note: null, creeLe: "2026-11-19T07:29:11Z", sujetId: null, sujetNom: null,
   chiffres: { posts: 40, slideshows: 38, vuesMediane: 32750, vuesMax: 205100, posts10k: 36, posts100k: 2, abonnes: 12100, postsTotal: 132, dernierSlideshow: "2026-11-18", releveLe: "2026-11-19" },
   exemples: [{ url: "https://www.tiktok.com/@encantre/photo/1", vues: 231200, accroche: "Um dieses Haar kümmerte sich nur eine Frau." }], ...o,
 });
@@ -128,6 +128,27 @@ describe("page Bible", () => {
     api.changerEtape.mockResolvedValue(undefined);
     src.lireSources.mockResolvedValue(donnees());
     prop.lirePropositions.mockResolvedValue([]);
+  });
+
+  it("« Propositions » : les cartes d'un sujet de recherche sont dans le cadre de ce sujet, les recherches libres dessous", async () => {
+    prop.lirePropositions.mockResolvedValue([
+      proposition({ id: "s1", handle: "du.sujet", sujetId: "S1", sujetNom: "weight loss, gym, fitness", creeLe: "2026-11-30T14:00:00Z" }),
+      proposition({ id: "s2", handle: "du.sujet.aussi", sujetId: "S1", sujetNom: "weight loss, gym, fitness", creeLe: "2026-11-30T14:05:00Z", score: 60 }),
+      proposition({ id: "l1", handle: "en.libre", creeLe: "2026-11-30T10:00:00Z" }),
+    ]);
+    rendre();
+    fireEvent.click(await screen.findByRole("tab", { name: /Propositions 3/ }));
+    const cadre = await waitFor(() => {
+      const c = document.querySelector<HTMLElement>('[data-cadre-sujet="S1"]');
+      if (!c) throw new Error("pas encore de cadre");
+      return c;
+    });
+    expect(cadre.textContent).toContain("Sujet demandé");
+    expect(cadre.textContent).toContain("weight loss, gym, fitness");
+    expect([...cadre.querySelectorAll("[data-proposition]")].map((e) => e.getAttribute("data-proposition"))).toEqual(["du.sujet", "du.sujet.aussi"]);
+    const libres = screen.getByTestId("libres-2026-11-30");
+    expect(libres.textContent).toContain("Recherche libre");
+    expect([...libres.querySelectorAll("[data-proposition]")].map((e) => e.getAttribute("data-proposition"))).toEqual(["en.libre"]);
   });
 
   it("« Propositions », avant « À importer » : les propositions de l'éclaireur par jour, celles à plus tard comprises ; → À importer ou Prochain batch", async () => {

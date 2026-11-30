@@ -67,7 +67,7 @@ export function PlanPaie({ plan = "W47" }: { plan?: string }) {
   return (
     <Card data-testid="plan-paie">
       <CardHeader>
-        <CardTitle className="flex flex-wrap items-center gap-2 text-base">
+        <CardTitle className="flex flex-wrap items-center gap-2">
           Plan {plan} (consignes de Max du 23/11)
           <Button size="sm" variant="outline" disabled={relu.isPending} onClick={() => relu.mutate()} data-testid="plan-relire">
             <RefreshCw className={cn(relu.isPending && "animate-spin")} /> {relu.isPending ? "Relecture chez Upwork…" : "Relire chez Upwork"}

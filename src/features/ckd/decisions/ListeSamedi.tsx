@@ -763,7 +763,7 @@ export function ListeSamedi({ maintenant = new Date() }: { maintenant?: Date }) 
       {forcesSansCompte.length > 0 && (
         <Card data-testid="forces-sans-compte">
           <CardHeader>
-            <CardTitle className="text-base">{t("autoOnglets.decisions.liste.samedi.forces.titre", { n: forcesSansCompte.length })}</CardTitle>
+            <CardTitle>{t("autoOnglets.decisions.liste.samedi.forces.titre", { n: forcesSansCompte.length })}</CardTitle>
             <CardDescription>{t("autoOnglets.decisions.liste.samedi.forces.aide")}</CardDescription>
           </CardHeader>
           <CardContent>

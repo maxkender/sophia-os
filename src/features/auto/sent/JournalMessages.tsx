@@ -82,7 +82,7 @@ export function JournalMessages() {
               <option key={x} value={x}>{t(`autoOnglets.sent.etats.${x}`)}</option>
             ))}
           </select>
-          <Input className="h-9 w-48" placeholder={t("autoOnglets.sent.journal.posteur")} aria-label={t("autoOnglets.sent.journal.posteur")}
+          <Input className="h-9 w-full sm:w-48" placeholder={t("autoOnglets.sent.journal.posteur")} aria-label={t("autoOnglets.sent.journal.posteur")}
             value={f.posteur} onChange={(e) => setF({ ...f, posteur: e.target.value })} />
           <span className="text-xs text-muted-foreground" data-testid="journal-messages-total">
             {t("autoOnglets.sent.journal.total", { n: lignes.length })}

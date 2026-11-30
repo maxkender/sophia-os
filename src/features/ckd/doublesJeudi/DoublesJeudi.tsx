@@ -49,7 +49,7 @@ export function DoublesJeudi({ maintenant = new Date(), jeudi: jeudiForce }: { m
     <section className="space-y-4" data-testid="doubles-jeudi">
       <div className="flex flex-wrap items-end justify-between gap-3">
         <div>
-          <h2 className="flex items-center gap-2 text-lg font-semibold"><Sparkles className="size-4 text-warning" /> Doublement du jeudi</h2>
+          <h2 className="flex items-center gap-2 text-base font-semibold"><Sparkles className="size-4 text-warning" /> Doublement du jeudi</h2>
           <p className="text-sm text-muted-foreground">
             Jeudi {dateCourte(jeudi).replace(/^jeudi /, "")} · au plus 40 posteurs, classés par vues médianes puis % de posts viraux (7 derniers jours).
             Le 2e compte fait son warm-up jusqu'à dimanche et démarre lundi {dateCourte(lundi).replace(/^lundi /, "")} ; la paie passe à 2 comptes ce lundi-là. Rien ne part sans ton OUI.

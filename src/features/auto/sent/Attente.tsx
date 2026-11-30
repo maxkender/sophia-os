@@ -64,7 +64,7 @@ export function ApercuMessages() {
     <div className="space-y-4" data-testid="apercu-messages">
       <Card>
         <CardHeader>
-          <CardTitle className="text-base">{t("autoOnglets.apercu.titre")}</CardTitle>
+          <CardTitle>{t("autoOnglets.apercu.titre")}</CardTitle>
           <p className="text-sm text-muted-foreground">{t("autoOnglets.apercu.aide")}</p>
         </CardHeader>
         <CardContent className="space-y-4 text-sm">
@@ -117,7 +117,7 @@ export function ApercuMessages() {
       </Card>
       <Card data-testid="doublons">
         <CardHeader>
-          <CardTitle className="text-base">{t("autoOnglets.apercu.doublonsTitre", { n: doublons.data?.length ?? 0 })}</CardTitle>
+          <CardTitle>{t("autoOnglets.apercu.doublonsTitre", { n: doublons.data?.length ?? 0 })}</CardTitle>
           <p className="text-sm text-muted-foreground">{t("autoOnglets.apercu.doublonsAide")}</p>
         </CardHeader>
         <CardContent className="space-y-1 text-sm">

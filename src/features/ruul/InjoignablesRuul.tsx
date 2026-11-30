@@ -20,7 +20,7 @@ export function InjoignablesRuul() {
   return (
     <Card data-testid="injoignables-ruul">
       <CardHeader>
-        <CardTitle className="flex items-center gap-2 text-base">
+        <CardTitle className="flex items-center gap-2">
           <MailX className="size-4" aria-hidden /> Pas d'email valide
           {!!liste.length && <Badge variant="destructive">{liste.length}</Badge>}
         </CardTitle>

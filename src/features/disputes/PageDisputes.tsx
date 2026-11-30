@@ -275,7 +275,7 @@ function SectionPosts({ d, ouverte, onCompter }: { d: Dossier; ouverte: boolean;
               <>
                 {!p.url && (
                   <Input
-                    className="h-7 w-56"
+                    className="h-7 w-full sm:w-56"
                     placeholder="https://www.tiktok.com/…"
                     aria-label={t("disputes.posts.lienAAjouter")}
                     value={liens[p.id] ?? ""}
@@ -432,7 +432,7 @@ function Fermer({ verdictPropose, enCours, onFermer }: { verdictPropose: Verdict
         <option value="os_tort">{t("disputes.verdicts.os_tort")}</option>
         <option value="os_raison">{t("disputes.verdicts.os_raison")}</option>
       </select>
-      <Input className="h-9 w-72" placeholder={t("disputes.fermer.raison")} aria-label={t("disputes.fermer.raison")} value={raison} onChange={(e) => setRaison(e.target.value)} />
+      <Input className="h-9 w-full sm:w-72" placeholder={t("disputes.fermer.raison")} aria-label={t("disputes.fermer.raison")} value={raison} onChange={(e) => setRaison(e.target.value)} />
       <Button
         size="sm"
         variant="outline"
@@ -467,7 +467,7 @@ function TextesContestation() {
   return (
     <Card>
       <CardHeader>
-        <CardTitle className="text-base">{t("disputes.textes.titre")}</CardTitle>
+        <CardTitle>{t("disputes.textes.titre")}</CardTitle>
       </CardHeader>
       <CardContent className="space-y-3 text-sm">
         {(Object.keys(CLES_TEXTES_CONTESTATION) as CleTexteContestation[]).map((cle) => (

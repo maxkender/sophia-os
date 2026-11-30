@@ -66,7 +66,7 @@ export function PaiementsManuels() {
   return (
     <Card data-testid="paiements-manuels">
       <CardHeader>
-        <CardTitle className="text-base">{t(`${P}.titre`, { n: aFaire.length, total: Math.round(total * 100) / 100 })}</CardTitle>
+        <CardTitle>{t(`${P}.titre`, { n: aFaire.length, total: Math.round(total * 100) / 100 })}</CardTitle>
         <CardDescription>{t(`${P}.aide`)}</CardDescription>
       </CardHeader>
       <CardContent className="text-sm">

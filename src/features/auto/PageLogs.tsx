@@ -93,8 +93,8 @@ export function PageLogs() {
             </option>
           ))}
         </select>
-        <Input type="date" className="h-9 w-40" aria-label={t("auto.logs.filtres.du")} value={f.du} max={f.au} onChange={maj("du")} />
-        <Input type="date" className="h-9 w-40" aria-label={t("auto.logs.filtres.au")} value={f.au} min={f.du} onChange={maj("au")} />
+        <Input type="date" className="h-9 w-full sm:w-40" aria-label={t("auto.logs.filtres.du")} value={f.du} max={f.au} onChange={maj("du")} />
+        <Input type="date" className="h-9 w-full sm:w-40" aria-label={t("auto.logs.filtres.au")} value={f.au} min={f.du} onChange={maj("au")} />
         {action && (
           <Button size="sm" variant="secondary" data-testid="filtre-action" onClick={() => setAction("")}>
             {action

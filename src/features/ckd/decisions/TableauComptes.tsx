@@ -87,7 +87,7 @@ export function BarreFiltres({
         ))}
       </select>
       <Input
-        className="h-8 w-44"
+        className="h-8 w-full sm:w-44"
         placeholder={t("autoOnglets.decisions.liste.filtres.nom")}
         aria-label={t("autoOnglets.decisions.liste.filtres.nom")}
         value={filtres.nom}

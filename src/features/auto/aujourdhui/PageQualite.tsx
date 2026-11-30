@@ -64,7 +64,7 @@ export function VueQualite({ q }: { q: QualiteSemaine }) {
       </StatGroup>
       <Card>
         <CardContent className="space-y-2 p-4">
-          <h2 className="text-sm font-semibold">Cas pour toi (niveau 2) par sujet</h2>
+          <h2 className="text-base font-semibold">Cas pour toi (niveau 2) par sujet</h2>
           {sujets.length === 0 && <p className="text-sm text-muted-foreground">Aucun.</p>}
           {sujets.map(([s, n]) => (
             <div key={s} className="flex items-center gap-2 text-sm">
@@ -79,7 +79,7 @@ export function VueQualite({ q }: { q: QualiteSemaine }) {
       </Card>
       <Card>
         <CardContent className="space-y-3 p-4">
-          <h2 className="text-sm font-semibold">10 réponses du bot à relire (au hasard)</h2>
+          <h2 className="text-base font-semibold">10 réponses du bot à relire (au hasard)</h2>
           {q.a_relire.length === 0 && <p className="text-sm text-muted-foreground">Aucune réponse cette semaine.</p>}
           {q.a_relire.map((r) => (
             <div key={r.id} className="space-y-1 border-t pt-2 text-sm first:border-t-0 first:pt-0" data-testid="a-relire">

@@ -70,7 +70,7 @@ export function PageReglesBots() {
   return (
     <div className="space-y-4" data-testid="page-regles-bots">
       <div className="flex flex-wrap items-center gap-2">
-        <h2 className="text-lg font-semibold">{t(`${P}.regles.titre`)}</h2>
+        <h2 className="text-base font-semibold">{t(`${P}.regles.titre`)}</h2>
         <Link to="/admin/auto/problemes" className="ml-auto text-xs underline">{t(`${P}.regles.retour`)}</Link>
       </div>
       <p className="text-sm text-muted-foreground">{t(`${P}.regles.aide`)}</p>

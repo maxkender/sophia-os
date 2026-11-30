@@ -137,7 +137,7 @@ export function OngletPoste({
     <div className="space-y-5" data-testid="onglet-poste">
       <div className="flex flex-wrap items-end justify-between gap-3">
         <div className="min-w-0">
-          <h2 className="text-lg font-semibold">{t("ckd.cohorte.poste.titre", { s })}</h2>
+          <h2 className="text-base font-semibold">{t("ckd.cohorte.poste.titre", { s })}</h2>
           <p className="text-sm text-muted-foreground">{t("ckd.cohorte.poste.aide")}</p>
         </div>
         <div role="group" aria-label={t("ckd.cohorte.poste.joursAria")} className="flex flex-wrap gap-1.5">
@@ -203,7 +203,7 @@ export function OngletPoste({
       <div className="grid grid-cols-1 gap-4 lg:grid-cols-2">
         <Card>
           <CardHeader>
-            <CardTitle className="text-base">{t("ckd.cohorte.poste.parJour")}</CardTitle>
+            <CardTitle>{t("ckd.cohorte.poste.parJour")}</CardTitle>
             <CardDescription>{t("ckd.cohorte.poste.parJourAide")}</CardDescription>
           </CardHeader>
           <CardContent>
@@ -235,7 +235,7 @@ export function OngletPoste({
 
         <Card>
           <CardHeader>
-            <CardTitle className="text-base">{t("ckd.cohorte.poste.repartition", { n: totalSemaine })}</CardTitle>
+            <CardTitle>{t("ckd.cohorte.poste.repartition", { n: totalSemaine })}</CardTitle>
             <CardDescription>{t("ckd.cohorte.poste.repartitionAide")}</CardDescription>
           </CardHeader>
           <CardContent className="space-y-3">
@@ -324,7 +324,7 @@ export function OngletPoste({
 
       <Card>
         <CardHeader>
-          <CardTitle className="text-base">{t("ckd.cohorte.poste.tableau")}</CardTitle>
+          <CardTitle>{t("ckd.cohorte.poste.tableau")}</CardTitle>
           <CardDescription>{t("ckd.cohorte.poste.tableauAide")}</CardDescription>
         </CardHeader>
         <CardContent className="space-y-3">

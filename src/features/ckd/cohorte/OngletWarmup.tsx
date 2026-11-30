@@ -110,7 +110,7 @@ export function OngletWarmup({
     <div className="space-y-5" data-testid="onglet-warmup">
       <div className="flex flex-wrap items-end justify-between gap-3">
         <div className="min-w-0">
-          <h2 className="text-lg font-semibold">{t("ckd.cohorte.warmup.titre", { s })}</h2>
+          <h2 className="text-base font-semibold">{t("ckd.cohorte.warmup.titre", { s })}</h2>
           <p className="max-w-3xl text-sm text-muted-foreground">
             {t("ckd.cohorte.warmup.aide", {
               du: date(joursDeWarmup(lundi)[0], { weekday: "long", day: "numeric" }),
@@ -222,7 +222,7 @@ export function OngletWarmup({
           <div className="grid grid-cols-1 gap-4 lg:grid-cols-[minmax(0,1.4fr)_minmax(0,1fr)]">
             <Card>
               <CardHeader>
-                <CardTitle className="text-base">{t("ckd.cohorte.warmup.cumul")}</CardTitle>
+                <CardTitle>{t("ckd.cohorte.warmup.cumul")}</CardTitle>
                 <CardDescription>{t("ckd.cohorte.warmup.cumulAide")}</CardDescription>
               </CardHeader>
               <CardContent className="space-y-3">
@@ -257,7 +257,7 @@ export function OngletWarmup({
 
             <Card>
               <CardHeader>
-                <CardTitle className="text-base">{t("ckd.cohorte.warmup.etapes")}</CardTitle>
+                <CardTitle>{t("ckd.cohorte.warmup.etapes")}</CardTitle>
                 <CardDescription>{t("ckd.cohorte.warmup.etapesAide", { count: n })}</CardDescription>
               </CardHeader>
               <CardContent className="space-y-3.5">
@@ -294,7 +294,7 @@ export function OngletWarmup({
 
           <Card>
             <CardHeader>
-              <CardTitle className="text-base">{t("ckd.cohorte.warmup.tableau")}</CardTitle>
+              <CardTitle>{t("ckd.cohorte.warmup.tableau")}</CardTitle>
               <CardDescription>{t("ckd.cohorte.warmup.tableauAide")}</CardDescription>
             </CardHeader>
             <CardContent className="space-y-3">

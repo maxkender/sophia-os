@@ -202,7 +202,7 @@ export function CarteAujourdhui() {
   return (
     <Card data-testid="carte-aujourdhui">
       <CardHeader>
-        <CardTitle className="text-base">{t("auto.today.titre")}</CardTitle>
+        <CardTitle>{t("auto.today.titre")}</CardTitle>
       </CardHeader>
       <CardContent className="space-y-3 text-sm">
         <ErreurChargement erreur={lu.error} />
@@ -275,7 +275,7 @@ export function CarteSemaine() {
   return (
     <Card data-testid="carte-semaine">
       <CardHeader>
-        <CardTitle className="text-base">{t("auto.semaine.titre")}</CardTitle>
+        <CardTitle>{t("auto.semaine.titre")}</CardTitle>
       </CardHeader>
       <CardContent className="text-sm">
         <ErreurChargement erreur={lu.error} />

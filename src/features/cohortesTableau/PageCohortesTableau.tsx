@@ -159,7 +159,7 @@ function VueProchaine({ donnees, lundi, maintenant }: { donnees: DonneesCohortes
 
       <Card>
         <CardHeader>
-          <CardTitle className="text-base">{t("cohortesTableau.bloques.titre")}</CardTitle>
+          <CardTitle>{t("cohortesTableau.bloques.titre")}</CardTitle>
           <CardDescription>{t("cohortesTableau.bloques.aide")}</CardDescription>
         </CardHeader>
         <CardContent className="space-y-2">
@@ -206,7 +206,7 @@ function VueProchaine({ donnees, lundi, maintenant }: { donnees: DonneesCohortes
 
       <Card>
         <CardHeader>
-          <CardTitle className="text-base">{t("cohortesTableau.reportes.titre", { n: reportes.length, date: f.jour(ajouterJours(lundi, -7)) })}</CardTitle>
+          <CardTitle>{t("cohortesTableau.reportes.titre", { n: reportes.length, date: f.jour(ajouterJours(lundi, -7)) })}</CardTitle>
         </CardHeader>
         <CardContent className="text-sm">
           {reportes.length === 0 ? (
@@ -246,7 +246,7 @@ function TableauGroupes({ titre, lignes, premier }: { titre: string; lignes: Ret
   return (
     <Card>
       <CardHeader>
-        <CardTitle className="text-base">{titre}</CardTitle>
+        <CardTitle>{titre}</CardTitle>
       </CardHeader>
       <CardContent className="overflow-x-auto">
         <Table>
@@ -323,7 +323,7 @@ function VuePassee({ donnees, lundi, aujourdhui }: { donnees: DonneesCohortes; l
       <div className="grid gap-6 xl:grid-cols-2">
         <Card>
           <CardHeader>
-            <CardTitle className="text-base">{t("cohortesTableau.passee.retention")}</CardTitle>
+            <CardTitle>{t("cohortesTableau.passee.retention")}</CardTitle>
             <CardDescription>{t("cohortesTableau.passee.retentionAide")}</CardDescription>
           </CardHeader>
           <CardContent>
@@ -340,7 +340,7 @@ function VuePassee({ donnees, lundi, aujourdhui }: { donnees: DonneesCohortes; l
         </Card>
         <Card>
           <CardHeader>
-            <CardTitle className="text-base">{t("cohortesTableau.passee.posts")}</CardTitle>
+            <CardTitle>{t("cohortesTableau.passee.posts")}</CardTitle>
             <CardDescription>{t("cohortesTableau.passee.postsAide")}</CardDescription>
           </CardHeader>
           <CardContent>
@@ -366,7 +366,7 @@ function VuePassee({ donnees, lundi, aujourdhui }: { donnees: DonneesCohortes; l
         </Card>
         <Card>
           <CardHeader>
-            <CardTitle className="text-base">{t("cohortesTableau.passee.vues")}</CardTitle>
+            <CardTitle>{t("cohortesTableau.passee.vues")}</CardTitle>
           </CardHeader>
           <CardContent>
             <Barres
@@ -384,7 +384,7 @@ function VuePassee({ donnees, lundi, aujourdhui }: { donnees: DonneesCohortes; l
         </Card>
         <Card>
           <CardHeader>
-            <CardTitle className="text-base">{t("cohortesTableau.passee.departs")}</CardTitle>
+            <CardTitle>{t("cohortesTableau.passee.departs")}</CardTitle>
           </CardHeader>
           <CardContent className="text-sm">
             {liste.length === 0 ? (
@@ -419,7 +419,7 @@ function VuePassee({ donnees, lundi, aujourdhui }: { donnees: DonneesCohortes; l
 
       <Card>
         <CardHeader>
-          <CardTitle className="text-base">{t("cohortesTableau.passee.parHm")}</CardTitle>
+          <CardTitle>{t("cohortesTableau.passee.parHm")}</CardTitle>
         </CardHeader>
         <CardContent className="overflow-x-auto">
           <Table>
@@ -481,7 +481,7 @@ function TableauComparaison({ donnees, aujourdhui, choisie, choisir }: {
   return (
     <Card>
       <CardHeader>
-        <CardTitle className="text-base">{t("cohortesTableau.comparaison.titre")}</CardTitle>
+        <CardTitle>{t("cohortesTableau.comparaison.titre")}</CardTitle>
         <CardDescription>{t("cohortesTableau.comparaison.aide")}</CardDescription>
       </CardHeader>
       <CardContent className="overflow-x-auto">

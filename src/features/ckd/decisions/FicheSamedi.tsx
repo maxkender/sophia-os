@@ -151,7 +151,7 @@ export function FicheSamedi({ posterId, lundi, jour = null }: { posterId: string
         <ul className="space-y-0.5" data-testid="fiche-autres">
           {(f.needs_you ?? []).map((n, i) => <li key={`ny${i}`}>{t("auto.pages.needs.titre")} · {t(`needsYou.types.${n.type}`, { defaultValue: n.type })} : {n.pense}</li>)}
           {(f.disputes ?? []).map((d, i) => <li key={`d${i}`}>Disputes · {d.type} : {d.texte}</li>)}
-          {(f.to_read ?? []).map((r, i) => <li key={`r${i}`}>To read · {r.liste} : {r.texte}</li>)}
+          {(f.to_read ?? []).map((r, i) => <li key={`r${i}`}>{t("autoOnglets.decisions.liste.statut.badges.aLire")} · {r.liste} : {r.texte}</li>)}
           {(f.needs_you?.length ?? 0) + (f.disputes?.length ?? 0) + (f.to_read?.length ?? 0) === 0 && (
             <li className="text-muted-foreground">{t(`${p}.rienDautre`)}</li>
           )}

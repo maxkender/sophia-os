@@ -218,7 +218,7 @@ function PauseRappels({ admin }: { admin: boolean }) {
       <div className="flex flex-wrap items-center gap-2">
         <Input
           type="date"
-          className="w-44"
+          className="w-full sm:w-44"
           value={jour}
           disabled={!admin}
           aria-label={t("interrupteurs.pause.titre")}

@@ -54,7 +54,7 @@ export function RattrapagePaie() {
         return (
           <Card key={semaine} className={cn(!fini && "border-warning/50")}>
             <CardHeader>
-              <CardTitle className="flex flex-wrap items-center gap-2 text-base">
+              <CardTitle className="flex flex-wrap items-center gap-2">
                 <CircleAlert className="size-4 text-warning-foreground" aria-hidden />
                 Paie bloquée par le nom de la semaine : semaine du {jjmm(semaine)}
                 <Badge variant="secondary">{ls.length} lignes</Badge>

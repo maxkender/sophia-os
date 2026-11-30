@@ -448,7 +448,7 @@ export const en = {
             reaction: "last reaction {{quand}}",
             aucuneReaction: "no reaction",
             etapes: { connecte: "Logged in", slack: "On Slack", tiktok: "TikTok found", warmup: "Start warmup" },
-            badges: { sansContrat: "No contract", verifierContrat: "Check the contract" },
+            badges: { sansContrat: "No contract", verifierContrat: "Check the contract", aLire: "To read" },
             signaux: {
               zero_post_non: "0 posts with link since Monday, not nudged.",
               zero_post_sans_reponse: "0 posts with link since Monday, nudged Thursday, no reply.",

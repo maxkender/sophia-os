@@ -498,7 +498,7 @@ function VueControles({ type, cohorte }: { type: TypeControle; cohorte?: FiltreC
             return (
               <Card key={g.hmId ?? "sans-hm"} data-testid={`groupe-hm-${g.hmId ?? "aucun"}`}>
                 <CardHeader>
-                  <CardTitle className="text-base">{hm ? nomPersonne(hm) : t("ckd.sansHm")}</CardTitle>
+                  <CardTitle>{hm ? nomPersonne(hm) : t("ckd.sansHm")}</CardTitle>
                   <CardDescription>
                     {[hm?.zone_recrutement, t("ckd.comptes", { count: g.propositions.length })].filter(Boolean).join(" · ")}
                   </CardDescription>
@@ -642,7 +642,7 @@ function CarteManques({
   return (
     <Card data-testid="carte-manques">
       <CardHeader>
-        <CardTitle className="flex items-center gap-2 text-base">
+        <CardTitle className="flex items-center gap-2">
           {t("ckd.manques.titre", { n: lignes.length })}
           <Aide libelle={t("ckd.manques.titre", { n: lignes.length })}>{t("ckd.manques.aide")}</Aide>
         </CardTitle>
@@ -1543,7 +1543,7 @@ function VueReglages() {
 function EnTeteReglage({ titre, aide, resume }: { titre: string; aide?: string; resume?: string }) {
   return (
     <CardHeader>
-      <CardTitle className="flex items-center gap-2 text-base">
+      <CardTitle className="flex items-center gap-2">
         {titre}
         {aide && <Aide libelle={titre}>{aide}</Aide>}
       </CardTitle>
@@ -1939,7 +1939,7 @@ function CarteCanalSlack() {
       <CardContent className="space-y-2 text-sm">
         <div className="flex flex-wrap items-center gap-2">
           <Input
-            className="h-8 w-48 font-mono text-xs"
+            className="h-8 w-full font-mono text-xs sm:w-48"
             aria-label={t("ckd.canalSlack")}
             value={valeur}
             onChange={(e) => setSaisie(e.target.value.toUpperCase())}

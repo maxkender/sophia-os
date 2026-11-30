@@ -38,7 +38,7 @@ export function TextesMessages() {
       {GROUPES_TEXTES.map((g) => (
         <Card key={g} data-groupe-texte={g}>
           <CardHeader>
-            <CardTitle className="text-base">{t(`autoOnglets.textes.groupes.${g}.titre`)}</CardTitle>
+            <CardTitle>{t(`autoOnglets.textes.groupes.${g}.titre`)}</CardTitle>
             <CardDescription>{t(`autoOnglets.textes.groupes.${g}.quand`)}</CardDescription>
           </CardHeader>
           <CardContent className="space-y-5">

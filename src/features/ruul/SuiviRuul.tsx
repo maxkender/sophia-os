@@ -33,7 +33,7 @@ export function SuiviRuul() {
   return (
     <Card data-testid="suivi-ruul">
       <CardHeader>
-        <CardTitle className="text-base">Suivi Ruul par posteur</CardTitle>
+        <CardTitle>Suivi Ruul par posteur</CardTitle>
         <CardDescription>Étape, dernier email (adresse, livré ?), dernier nudge et canal, STOP, paie prévue au prochain lot et pourquoi.</CardDescription>
         {a && (
           <div className="flex flex-wrap gap-2 pt-2" data-testid="alertes-ruul">

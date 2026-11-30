@@ -389,14 +389,14 @@ export function CheckWarmup() {
   return (
     <Card data-testid="check-warmup">
       <CardHeader>
-        <CardTitle className="text-base">{t(`${P}.titre`, { date: lundi })}</CardTitle>
+        <CardTitle>{t(`${P}.titre`, { date: lundi })}</CardTitle>
         <CardDescription>{t(`${P}.v2.aide`)}</CardDescription>
       </CardHeader>
       <CardContent className="space-y-4 text-sm">
         <div className="flex flex-wrap items-center gap-2">
           <label className="flex items-center gap-2 text-xs">
             {t(`${P}.cohorte`)}
-            <Input type="date" className="h-8 w-40" value={lundi} onChange={(e) => e.target.value && setLundi(e.target.value)} />
+            <Input type="date" className="h-8 w-full sm:w-40" value={lundi} onChange={(e) => e.target.value && setLundi(e.target.value)} />
           </label>
           <span className="text-xs text-muted-foreground" data-testid="compteur-warmup">
             {t(`${P}.v2.compteur`, { risque: compte("risque"), verifier: compte("a_verifier"), ok: compte("ok") + compte("ok_main"), report: compte("report"), retraits: liste.filter(retrait).length })}

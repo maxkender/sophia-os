@@ -88,7 +88,7 @@ export function ContratsSansPosteur({ admin }: { admin: boolean }) {
   return (
     <Card data-testid="contrats-sans-posteur">
       <CardHeader>
-        <CardTitle className="text-base">{t(`${P}.sansPosteur.titre`, { n: liste.length })}</CardTitle>
+        <CardTitle>{t(`${P}.sansPosteur.titre`, { n: liste.length })}</CardTitle>
         <CardDescription>
           {t(`${P}.sansPosteur.aide`, {
             hm: parProposition("hm"), relier: parProposition("relier"), ancien: parProposition("ancien"), autre: parProposition("autre"),
@@ -184,7 +184,7 @@ export function ResultatSimulation({ lignes, autres }: { lignes: LigneSimulation
   return (
     <Card data-testid="simulation-validate" className="border-warning/60">
       <CardHeader>
-        <CardTitle className="text-base">{t(`${P}.simulation.titre`, { n: lignes.length })}</CardTitle>
+        <CardTitle>{t(`${P}.simulation.titre`, { n: lignes.length })}</CardTitle>
         <CardDescription>{t(`${P}.simulation.aide`)}</CardDescription>
       </CardHeader>
       <CardContent className="space-y-2 text-sm">

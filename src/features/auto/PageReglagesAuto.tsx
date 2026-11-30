@@ -36,7 +36,7 @@ export function PageReglagesAuto() {
       <RelancesRuul />
       <Card data-testid="autres-reglages">
         <CardHeader className="pb-2">
-          <CardTitle className="text-base">{t("auto.reglages.autres")}</CardTitle>
+          <CardTitle>{t("auto.reglages.autres")}</CardTitle>
           <p className="text-xs text-muted-foreground">{t("auto.reglages.autresAide")}</p>
         </CardHeader>
         <CardContent>

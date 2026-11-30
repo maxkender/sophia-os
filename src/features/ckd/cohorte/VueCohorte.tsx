@@ -6,6 +6,7 @@ import { ArrowRight, CalendarCheck, Check, ChevronLeft, ChevronRight, Clock, Fla
 import { Button } from "@/components/ui/button";
 import { MICRO_LABEL } from "@/components/ui/micro-label";
 import { StatTile } from "@/components/ui/stat";
+import { Badge } from "@/components/ui/badge";
 import {
   listerControles,
   listerPersonnes,
@@ -237,10 +238,10 @@ export function VueCohorte({
           })}
           badge={
             reste ? (
-              <span className="inline-flex items-center gap-1 rounded-full border border-warning/40 bg-warning/10 px-2 py-0.5 text-xs font-medium text-warning-foreground">
-                <Clock className="size-3.5" aria-hidden />
+              <Badge size="lg" variant="warning" className="rounded-full">
+                <Clock aria-hidden />
                 {t("ckd.cohorte.dans", { duree: duree(reste) })}
-              </span>
+              </Badge>
             ) : null
           }
         >

@@ -33,7 +33,7 @@ export function ListeAFinancer() {
   return (
     <Card data-testid="a-financer-main">
       <CardHeader>
-        <CardTitle className="text-base">{t("paie.aFinancer.titre", { n: liste.length, total: Math.round(total * 100) / 100 })}</CardTitle>
+        <CardTitle>{t("paie.aFinancer.titre", { n: liste.length, total: Math.round(total * 100) / 100 })}</CardTitle>
         <CardDescription>{t("paie.aFinancer.aide")}</CardDescription>
       </CardHeader>
       <CardContent className="space-y-2 text-sm">

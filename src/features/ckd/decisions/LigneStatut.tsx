@@ -55,7 +55,7 @@ export function BadgesPosteur({ e, x }: { e: EvaluationCompte; x?: ExtrasCompte 
       {e.contratAVerifier && <Badge variant="warning">{t(`${P}.badges.verifierContrat`)}</Badge>}
       {x.needs_you_n > 0 && <Badge variant="secondary">{t("auto.pages.needs.titre")} · {x.needs_you_n}</Badge>}
       {x.disputes_n > 0 && <Badge variant="error">Disputes · {x.disputes_n}</Badge>}
-      {x.to_read_n > 0 && <Badge variant="secondary">To read · {x.to_read_n}</Badge>}
+      {x.to_read_n > 0 && <Badge variant="secondary">{t(`${P}.badges.aLire`)} · {x.to_read_n}</Badge>}
     </span>
   );
 }

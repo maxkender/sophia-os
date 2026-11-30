@@ -293,7 +293,7 @@ function LotRuulCarte() {
           ) : null}
           {statut === "prepare" && d.lignes.length > 0 ? (
             <>
-              <Input className="h-8 w-48" placeholder="N° de facture Ruul" value={facture} onChange={(e) => setFacture(e.target.value)} aria-label="Numéro de facture Ruul" />
+              <Input className="h-8 w-full sm:w-48" placeholder="N° de facture Ruul" value={facture} onChange={(e) => setFacture(e.target.value)} aria-label="Numéro de facture Ruul" />
               <Button size="sm" disabled={occupe || !facture.trim()} onClick={() => void agir(() => saisirLotRuul(d.semaine, facture.trim()), "Lot saisi.")}>Saisi</Button>
             </>
           ) : null}

@@ -36,7 +36,7 @@ export function CarteSeuilsConfiance() {
   return (
     <Card data-testid="carte-seuils-confiance">
       <CardHeader>
-        <CardTitle className="text-base">{t(`${P}.titre`)}</CardTitle>
+        <CardTitle>{t(`${P}.titre`)}</CardTitle>
         <CardDescription>{t(`${P}.aide`)}</CardDescription>
       </CardHeader>
       <CardContent className="flex flex-wrap items-end gap-4 text-sm">

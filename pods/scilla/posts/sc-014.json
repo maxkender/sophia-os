@@ -1,0 +1,106 @@
+{
+ "id": "sc-014",
+ "source": {
+  "url": "https://www.tiktok.com/@scilla2047/photo/7674002470628052237",
+  "vues": 1300000,
+  "publie_le": "2026-08-14",
+  "accroche": "(son tube du 14/08, la partie 1 de « How your triggers reveal what you must heal from »)"
+ },
+ "titre": {
+  "en": "How the details you skip reveal how fast you're living"
+ },
+ "legendes": {
+  "en": "which one did you skip? 👀\n#art #paintings #arthistory #details #slowliving"
+ },
+ "musique": {
+  "titre": "better luck next time",
+  "url": "https://www.tiktok.com/music/better-luck-next-time-7639373447219071776"
+ },
+ "oeuvres": {
+  "images/oeuvres/hobbema-chemin-bois.jpg": {
+   "musee": "The Met",
+   "id": "436653",
+   "titre": "Woodland Road",
+   "artiste": "Meyndert Hobbema",
+   "date": "ca. 1670",
+   "url": "https://www.metmuseum.org/art/collection/search/436653"
+  },
+  "images/oeuvres/ingres-leblanc.jpg": {
+   "musee": "The Met",
+   "id": "436703",
+   "titre": "Madame Jacques-Louis Leblanc (Françoise Poncelle, 1788–1839)",
+   "artiste": "Jean Auguste Dominique Ingres",
+   "date": "1823",
+   "url": "https://www.metmuseum.org/art/collection/search/436703"
+  },
+  "images/oeuvres/constable-stoke.jpg": {
+   "musee": "The Met",
+   "id": "435923",
+   "titre": "Stoke-by-Nayland",
+   "artiste": "John Constable",
+   "date": "ca. 1810–11",
+   "url": "https://www.metmuseum.org/art/collection/search/435923"
+  },
+  "images/oeuvres/ruisdael-bles.jpg": {
+   "musee": "The Met",
+   "id": "437549",
+   "titre": "Wheat Fields",
+   "artiste": "Jacob van Ruisdael",
+   "date": "ca. 1670",
+   "url": "https://www.metmuseum.org/art/collection/search/437549"
+  },
+  "images/oeuvres/kuindzhi-coucher.jpg": {
+   "musee": "The Met",
+   "id": "436833",
+   "titre": "Red Sunset",
+   "artiste": "Arkhyp Kuindzhi (Arkhip Ivanovich Kuindzhi)",
+   "date": "1905–8",
+   "url": "https://www.metmuseum.org/art/collection/search/436833"
+  }
+ },
+ "notes": "Preuve : son post du 14/08 (1,3 M vues, 51 k enregistrements), la première partie de « How your triggers reveal what you must heal from » (pt 2 : 1,4 M) : famille « How your … reveal … », des points en « If you … ». Angle Artura : les détails qu'on saute, jamais un diagnostic. Couverture : Hobbema, Woodland Road (ca. 1670, Met 436653). Faits (visibles sur les toiles) : Madame Jacques-Louis Leblanc (Ingres, 1823, Met 436703) : mains, bagues et chaîne d'or peintes avec soin ; Stoke-by-Nayland (Constable, ca. 1810–11, Met 435923) : le clocher de l'église derrière les arbres ; Wheat Fields (Ruisdael, ca. 1670, Met 437549) : de petits passants sur le chemin ; Red Sunset (Kuindzhi, 1905–08, Met 436833). Slide Artura (4) : Ruisdael avec le logo ; cta B.",
+ "slides": [
+  {
+   "type": "couverture",
+   "image": "images/oeuvres/hobbema-chemin-bois.jpg",
+   "cadrage": {
+    "y": 0.6
+   },
+   "en": {
+    "titre": "How the details you skip reveal {how fast you're living}"
+   }
+  },
+  {
+   "type": "point",
+   "image": "images/oeuvres/ingres-leblanc.jpg",
+   "en": {
+    "titre": "If you never look at the hands",
+    "texte": "You only read the headline. Ingres painted Madame Leblanc's hands, rings and gold chain with as much care as her face. Half the story is in her fingers."
+   }
+  },
+  {
+   "type": "point",
+   "image": "images/oeuvres/constable-stoke.jpg",
+   "en": {
+    "titre": "If you skip the background",
+    "texte": "You're always looking at what's next. Behind Constable's trees there's a church tower, a village, a whole afternoon. It waits for whoever looks past the front."
+   }
+  },
+  {
+   "type": "artura",
+   "image": "images/oeuvres/ruisdael-bles.jpg",
+   "en": {
+    "titre": "If you miss the tiny people",
+    "texte": "You see the field, not the walk home. Ruisdael put a few small figures on the road. Artura gives me one painting a day and the story behind it. Ten quiet minutes."
+   }
+  },
+  {
+   "type": "point",
+   "image": "images/oeuvres/kuindzhi-coucher.jpg",
+   "en": {
+    "titre": "If you never look up",
+    "texte": "You miss the best part of the day. Kuindzhi painted a sunset that turns the whole sky red. It happens every evening, whether you look or not."
+   }
+  }
+ ]
+}

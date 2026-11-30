@@ -1,0 +1,117 @@
+{
+ "id": "sc-016",
+ "titre": {
+  "en": "5 paintings that will help you notice the sky again"
+ },
+ "legendes": {
+  "en": "look up today ☁️\n#art #paintings #sky #arthistory #slowliving"
+ },
+ "musique": {
+  "titre": "We're Finally Landing",
+  "url": "https://www.tiktok.com/music/Were-Finally-Landing-7517636460394498049"
+ },
+ "oeuvres": {
+  "images/oeuvres/koninck-bois.jpg": {
+   "musee": "The Met",
+   "id": "436831",
+   "titre": "An Extensive Wooded Landscape",
+   "artiste": "Philips Koninck",
+   "date": "1670s",
+   "url": "https://www.metmuseum.org/art/collection/search/436831"
+  },
+  "images/oeuvres/constable-salisbury.jpg": {
+   "musee": "The Met",
+   "id": "435922",
+   "titre": "Salisbury Cathedral from the Bishop's Grounds",
+   "artiste": "John Constable",
+   "date": "ca. 1825",
+   "url": "https://www.metmuseum.org/art/collection/search/435922"
+  },
+  "images/oeuvres/ruisdael-champs.jpg": {
+   "musee": "The Met",
+   "id": "437547",
+   "titre": "Grainfields",
+   "artiste": "Jacob van Ruisdael",
+   "date": "mid- or late 1660s",
+   "url": "https://www.metmuseum.org/art/collection/search/437547"
+  },
+  "images/oeuvres/vanderneer-coucher.jpg": {
+   "musee": "The Met",
+   "id": "437191",
+   "titre": "Landscape at Sunset",
+   "artiste": "Aert van der Neer",
+   "date": "1650s",
+   "url": "https://www.metmuseum.org/art/collection/search/437191"
+  },
+  "images/oeuvres/rousseau-arbonne.jpg": {
+   "musee": "The Met",
+   "id": "437520",
+   "titre": "Sunset near Arbonne",
+   "artiste": "Théodore Rousseau",
+   "date": "ca. 1860–65",
+   "url": "https://www.metmuseum.org/art/collection/search/437520"
+  },
+  "images/oeuvres/boudin-beaulieu.jpg": {
+   "musee": "The Met",
+   "id": "435750",
+   "titre": "Beaulieu: The Bay of Fourmis",
+   "artiste": "Eugène Boudin",
+   "date": "1892",
+   "url": "https://www.metmuseum.org/art/collection/search/435750"
+  }
+ },
+ "notes": "Full test (accroche jamais faite chez nous), famille « 5 … that will help you … » au format de @scilla2047 : remarquer le ciel. Couverture : Koninck, An Extensive Wooded Landscape (années 1670, Met 436831). Faits : Salisbury Cathedral from the Bishop's Grounds (Constable, ca. 1825, Met 435922) ; Constable a peint de nombreuses études de nuages au début des années 1820 (« skying ») ; Grainfields (Ruisdael, Met 437547) : un ciel qui prend les deux tiers de la toile ; Landscape at Sunset (van der Neer, années 1650, Met 437191) ; Sunset near Arbonne (Th. Rousseau, ca. 1860–65, Met 437520) ; Beaulieu: The Bay of Fourmis (Boudin, 1892, Met 435750) ; Corot appelait Boudin « le roi des ciels ». Slide Artura (4) : van der Neer avec le logo ; cta A. Bords de cadre rognés.",
+ "slides": [
+  {
+   "type": "couverture",
+   "image": "images/oeuvres/koninck-bois.jpg",
+   "cadrage": {
+    "y": 0.25
+   },
+   "en": {
+    "titre": "5 paintings that will help you notice {the sky} again"
+   }
+  },
+  {
+   "type": "point",
+   "image": "images/oeuvres/constable-salisbury.jpg",
+   "en": {
+    "titre": "Salisbury Cathedral",
+    "texte": "Constable spent whole days painting nothing but clouds. Here the sky is as alive as the spire, and the trees bend to frame it."
+   }
+  },
+  {
+   "type": "point",
+   "image": "images/oeuvres/ruisdael-champs.jpg",
+   "en": {
+    "titre": "Grainfields",
+    "texte": "A windmill, a road, a field, and a sky that takes up most of the canvas. Ruisdael made the clouds the main event."
+   }
+  },
+  {
+   "type": "artura",
+   "image": "images/oeuvres/vanderneer-coucher.jpg",
+   "en": {
+    "titre": "Landscape at Sunset",
+    "texte": "The light is leaving and the river catches the last of it. I look at one painting a day on Artura, and now I catch details everywhere."
+   }
+  },
+  {
+   "type": "point",
+   "image": "images/oeuvres/rousseau-arbonne.jpg",
+   "en": {
+    "titre": "Sunset near Arbonne",
+    "texte": "Rousseau painted the moment the sun goes behind the trees and everything turns orange. It lasts a few minutes. The painting keeps it."
+   }
+  },
+  {
+   "type": "point",
+   "image": "images/oeuvres/boudin-beaulieu.jpg",
+   "en": {
+    "titre": "The Bay of Fourmis",
+    "texte": "Blue on blue: the sea, the sky, the hills between them. Boudin painted skies so well that Corot called him the king of skies."
+   }
+  }
+ ],
+ "type_bleo": "full_test"
+}

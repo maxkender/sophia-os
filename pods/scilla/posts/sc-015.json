@@ -1,0 +1,106 @@
+{
+ "id": "sc-015",
+ "source": {
+  "url": "https://www.tiktok.com/@scilla2047/photo/7704045509631118606",
+  "vues": 230500,
+  "publie_le": "2026-11-03",
+  "accroche": "(le gabarit « … based on your coping mechanism » ; 17 k enregistrements)"
+ },
+ "titre": {
+  "en": "What to look at based on how your week went"
+ },
+ "legendes": {
+  "en": "how was your week? be honest 😮‍💨\n#art #paintings #arthistory #slowliving #weekend"
+ },
+ "musique": {
+  "titre": "original sound (Isaiah Southall)",
+  "url": "https://www.tiktok.com/music/original-sound-7695263412732971806"
+ },
+ "oeuvres": {
+  "images/oeuvres/koninck-panorama.jpg": {
+   "musee": "The Met",
+   "id": "436830",
+   "titre": "A Panoramic Landscape with a Country Estate",
+   "artiste": "Philips Koninck",
+   "date": "ca. 1649",
+   "url": "https://www.metmuseum.org/art/collection/search/436830"
+  },
+  "images/oeuvres/rousseau-riviere-pre.jpg": {
+   "musee": "The Met",
+   "id": "437518",
+   "titre": "A River in a Meadow",
+   "artiste": "Théodore Rousseau",
+   "date": "ca. 1840",
+   "url": "https://www.metmuseum.org/art/collection/search/437518"
+  },
+  "images/oeuvres/ruisdael-ruisseau-foret.jpg": {
+   "musee": "The Met",
+   "id": "437546",
+   "titre": "The Forest Stream",
+   "artiste": "Jacob van Ruisdael",
+   "date": "ca. 1660",
+   "url": "https://www.metmuseum.org/art/collection/search/437546"
+  },
+  "images/oeuvres/hobbema-entree-village.jpg": {
+   "musee": "The Met",
+   "id": "436652",
+   "titre": "Entrance to a Village",
+   "artiste": "Meyndert Hobbema",
+   "date": "ca. 1665",
+   "url": "https://www.metmuseum.org/art/collection/search/436652"
+  },
+  "images/oeuvres/boudin-trouville.jpg": {
+   "musee": "The Met",
+   "id": "435749",
+   "titre": "On the Beach at Trouville",
+   "artiste": "Eugène Boudin",
+   "date": "1863",
+   "url": "https://www.metmuseum.org/art/collection/search/435749"
+  }
+ },
+ "notes": "Preuve : son post du 3/11 (230 k vues, 17 k enregistrements soit 7,5 %), hashtags #copingmechanism : famille « What … based on … », des titres courts. Angle Artura : quoi regarder selon sa semaine, jamais une promesse d'apaiser. Couverture : Koninck, A Panoramic Landscape with a Country Estate (ca. 1649, Met 436830). Faits : A River in a Meadow (Th. Rousseau, ca. 1840, Met 437518) ; The Forest Stream (Ruisdael, ca. 1660, Met 437546) ; Entrance to a Village (Hobbema, ca. 1665, Met 436652) : petits personnages, clocher ; On the Beach at Trouville (Boudin, 1863, Met 435749) : une cabine de bain tirée par un cheval. Slide Artura (4) : Hobbema avec le logo ; cta C. Bords de cadre rognés.",
+ "slides": [
+  {
+   "type": "couverture",
+   "image": "images/oeuvres/koninck-panorama.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "titre": "What to look at based on {how your week went}"
+   }
+  },
+  {
+   "type": "point",
+   "image": "images/oeuvres/rousseau-riviere-pre.jpg",
+   "en": {
+    "titre": "Too busy",
+    "texte": "Look at a place where nothing is scheduled. A river, a meadow, a few trees. Rousseau painted an afternoon that doesn't need anything from you."
+   }
+  },
+  {
+   "type": "point",
+   "image": "images/oeuvres/ruisdael-ruisseau-foret.jpg",
+   "en": {
+    "titre": "Too loud",
+    "texte": "Look at water you can almost hear. Ruisdael's stream runs over the rocks under old trees. It's the only sound in the painting."
+   }
+  },
+  {
+   "type": "artura",
+   "image": "images/oeuvres/hobbema-entree-village.jpg",
+   "en": {
+    "titre": "Too much screen",
+    "texte": "Look at something small and real. Hobbema hid people, a church and a road in the trees. I learned to look again one painting at a time, on Artura."
+   }
+  },
+  {
+   "type": "point",
+   "image": "images/oeuvres/boudin-trouville.jpg",
+   "en": {
+    "titre": "Too heavy",
+    "texte": "Look at a lot of sky. Boudin gave the beach at Trouville a huge, light sky and put the crowd in a thin line at the bottom."
+   }
+  }
+ ]
+}

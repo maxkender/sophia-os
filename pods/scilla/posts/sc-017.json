@@ -1,0 +1,101 @@
+{
+ "id": "sc-017",
+ "titre": {
+  "en": "What a painting tells you based on where the light comes from"
+ },
+ "legendes": {
+  "en": "you'll check the light in every painting now 🕯️\n#art #paintings #light #arthistory #slowliving"
+ },
+ "musique": {
+  "titre": "void",
+  "url": "https://www.tiktok.com/music/void-7703647475550178078"
+ },
+ "oeuvres": {
+  "images/oeuvres/hals-luth.jpg": {
+   "musee": "The Met",
+   "id": "436626",
+   "titre": "Boy with a Lute",
+   "artiste": "Frans Hals",
+   "date": "ca. 1625",
+   "url": "https://www.metmuseum.org/art/collection/search/436626"
+  },
+  "images/oeuvres/latour-madeleine.jpg": {
+   "musee": "The Met",
+   "id": "436839",
+   "titre": "The Penitent Magdalen",
+   "artiste": "Georges de La Tour",
+   "date": "ca. 1640",
+   "url": "https://www.metmuseum.org/art/collection/search/436839"
+  },
+  "images/oeuvres/cuyp-bergers.jpg": {
+   "musee": "The Met",
+   "id": "436062",
+   "titre": "Piping Shepherds",
+   "artiste": "Aelbert Cuyp",
+   "date": "ca. 1643–44",
+   "url": "https://www.metmuseum.org/art/collection/search/436062"
+  },
+  "images/oeuvres/hals-auberge.jpg": {
+   "musee": "The Met",
+   "id": "436616",
+   "titre": "Young Man and Woman in an Inn",
+   "artiste": "Frans Hals",
+   "date": "1623",
+   "url": "https://www.metmuseum.org/art/collection/search/436616"
+  },
+  "images/oeuvres/cuyp-vaches.jpg": {
+   "musee": "The Met",
+   "id": "436064",
+   "titre": "Young Herdsmen with Cows",
+   "artiste": "Aelbert Cuyp",
+   "date": "ca. 1655–60",
+   "url": "https://www.metmuseum.org/art/collection/search/436064"
+  }
+ },
+ "notes": "Full test (accroche jamais faite chez nous), famille « What … based on … » au format de @scilla2047 : d'où vient la lumière. Couverture : Frans Hals, Boy with a Lute (ca. 1625, Met 436626). Faits : The Penitent Magdalen (Georges de La Tour, ca. 1640, Met 436839) : une seule bougie, reflétée dans un miroir ; Piping Shepherds (Cuyp, ca. 1643–44, Met 436062) : une lumière basse et dorée ; Young Man and Woman in an Inn (Hals, 1623, Met 436616) : un chien au premier plan ; Young Herdsmen with Cows (Cuyp, ca. 1655–60, Met 436064). Slide Artura (4) : Hals avec le logo ; cta B.",
+ "slides": [
+  {
+   "type": "couverture",
+   "image": "images/oeuvres/hals-luth.jpg",
+   "cadrage": {
+    "y": 0.2
+   },
+   "en": {
+    "titre": "What a painting tells you based on {where the light comes from}"
+   }
+  },
+  {
+   "type": "point",
+   "image": "images/oeuvres/latour-madeleine.jpg",
+   "en": {
+    "titre": "If it comes from a candle",
+    "texte": "It's a secret. Georges de La Tour lit the whole room with one small flame, doubled in a mirror. Everything outside it disappears."
+   }
+  },
+  {
+   "type": "point",
+   "image": "images/oeuvres/cuyp-bergers.jpg",
+   "en": {
+    "titre": "If it comes from behind",
+    "texte": "It's the end of the day. Cuyp's low sun lights the shepherds from behind and turns the air gold."
+   }
+  },
+  {
+   "type": "artura",
+   "image": "images/oeuvres/hals-auberge.jpg",
+   "en": {
+    "titre": "If it falls on their faces",
+    "texte": "It's a story you're invited into. Hals lights two laughing faces, and leaves a dog in the corner for whoever keeps looking. Artura gives me one painting a day and the story behind it. Ten quiet minutes."
+   }
+  },
+  {
+   "type": "point",
+   "image": "images/oeuvres/cuyp-vaches.jpg",
+   "en": {
+    "titre": "If it comes from the sky",
+    "texte": "It's peace. A wide evening sky, a few cows, a quiet river. Cuyp lets the light do all the talking."
+   }
+  }
+ ],
+ "type_bleo": "full_test"
+}

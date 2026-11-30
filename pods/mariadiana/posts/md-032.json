@@ -1,0 +1,428 @@
+{
+  "id": "md-032",
+  "source": {
+    "url": "https://www.tiktok.com/@mariadianatudor/photo/7702212317781560598",
+    "vues": 36900,
+    "publie_le": "2026-10-29",
+    "accroche": "Paintings That Devour My Soul"
+  },
+  "type_bleo": "full_test",
+  "titre": {
+    "en": "Paintings You Have To Look At Twice",
+    "el": "Πίνακες που πρέπει να δεις δύο φορές",
+    "es-419": "Pinturas que tienes que mirar dos veces",
+    "it": "Quadri da guardare due volte",
+    "fr": "Des tableaux à regarder deux fois",
+    "hu": "Festmények, amiket kétszer kell megnézni",
+    "sr": "Slike koje moraš da pogledaš dvaput",
+    "hr": "Slike koje moraš pogledati dvaput",
+    "lv": "Gleznas, kuras jāapskata divreiz",
+    "ro": "Tablouri pe care trebuie să le privești de două ori",
+    "pt-BR": "Pinturas que você precisa olhar duas vezes",
+    "cs": "Obrazy, na které se musíš podívat dvakrát",
+    "de": "Gemälde, die man zweimal ansehen muss",
+    "tr": "İki kez bakman gereken tablolar"
+  },
+  "legendes": {
+    "en": "#arthistory #painting #bosch #brueghel #museum",
+    "el": "#ιστορίατηςτέχνης #ζωγραφική #bosch #brueghel #μουσείο",
+    "es-419": "#historiadelarte #pintura #bosch #brueghel #museo",
+    "it": "#storiadellarte #pittura #bosch #brueghel #museo",
+    "fr": "#histoiredelart #peinture #bosch #brueghel #musée",
+    "hu": "#művészettörténet #festészet #bosch #brueghel #múzeum",
+    "sr": "#istorijaumetnosti #slikarstvo #bosch #brueghel #muzej",
+    "hr": "#povijestumjetnosti #slikarstvo #bosch #brueghel #muzej",
+    "lv": "#mākslasvēsture #glezniecība #bosch #brueghel #muzejs",
+    "ro": "#istoriaartei #pictură #bosch #brueghel #muzeu",
+    "pt-BR": "#históriadaarte #pintura #bosch #brueghel #museu",
+    "cs": "#dějinyumění #malba #bosch #brueghel #muzeum",
+    "de": "#kunstgeschichte #malerei #bosch #brueghel #museum",
+    "tr": "#sanattarihi #resim #bosch #brueghel #müze"
+  },
+  "musique": {
+    "titre": "la petite fille de la mer",
+    "url": "https://www.tiktok.com/music/la-petite-fille-de-la-mer-7315897876817824558"
+  },
+  "oeuvres": {
+    "images/oeuvres/bosch-adoration.jpg": {
+      "musee": "The Met",
+      "id": "435724",
+      "titre": "The Adoration of the Magi",
+      "artiste": "Hieronymus Bosch",
+      "date": "ca. 1475",
+      "url": "https://www.metmuseum.org/art/collection/search/435724"
+    },
+    "images/oeuvres/brueghel-corbeille.jpg": {
+      "musee": "The Met",
+      "id": "435814",
+      "titre": "A Basket of Flowers",
+      "artiste": "Jan Brueghel the Younger",
+      "date": "probably 1620s",
+      "url": "https://www.metmuseum.org/art/collection/search/435814"
+    },
+    "images/oeuvres/christus-chartreux.jpg": {
+      "musee": "The Met",
+      "id": "435896",
+      "titre": "Portrait of a Carthusian",
+      "artiste": "Petrus Christus",
+      "date": "1446",
+      "url": "https://www.metmuseum.org/art/collection/search/435896"
+    },
+    "images/oeuvres/weyden-este.jpg": {
+      "musee": "The Met",
+      "id": "437487",
+      "titre": "Francesco d'Este (born ca. 1429, died after 1486)",
+      "artiste": "Rogier van der Weyden",
+      "date": "ca. 1460",
+      "url": "https://www.metmuseum.org/art/collection/search/437487"
+    }
+  },
+  "pinterest": {
+    "images/pinterest/pin2-08.jpg": "https://www.pinterest.com/pin/186195765840658523/"
+  },
+  "notes": "Full test (pods/ROUTINE.md §5.4) : accroche neuve de la famille « Paintings That… » de @mariadianatudor (« Paintings That Devour My Soul », 36,9 k vues, 29/10), même gabarit, même musique. Œuvres du domaine public au Met (Open Access, CC0), aucune déjà postée ce mois-ci. Faits vérifiés : Bosch, L'Adoration des Mages (vers 1475) : parmi les œuvres les plus anciennes attribuées à Bosch (notice du Met). Jan Brueghel le Jeune, Corbeille de fleurs (années 1620) : fleurs de saisons différentes réunies d'après études. Petrus Christus, Portrait d'un chartreux (1446) : la mouche en trompe-l'œil sur le rebord ; recadré sans le cadre de bois. Rogier van der Weyden, Francesco d'Este (vers 1460) : fils illégitime de Lionel d'Este, élevé à la cour de Bourgogne ; marteau et anneau, sens discuté (notice du Met) ; recadré sans le cadre doré. Slide Artura : version `cta B`, son logo sous le paragraphe, jamais une capture. Couverture : une vraie photo de musée prise sur Pinterest (épingle dans `pinterest`), jamais d'image IA.",
+  "slides": [
+    {
+      "type": "couverture",
+      "image": "images/pinterest/pin2-08.jpg",
+      "en": {
+        "titre": "Paintings You Have To Look At Twice"
+      },
+      "el": {
+        "titre": "Πίνακες που πρέπει να δεις δύο φορές"
+      },
+      "es-419": {
+        "titre": "Pinturas que tienes que mirar dos veces"
+      },
+      "it": {
+        "titre": "Quadri da guardare due volte"
+      },
+      "fr": {
+        "titre": "Des tableaux à regarder deux fois"
+      },
+      "hu": {
+        "titre": "Festmények, amiket kétszer kell megnézni"
+      },
+      "sr": {
+        "titre": "Slike koje moraš da pogledaš dvaput"
+      },
+      "hr": {
+        "titre": "Slike koje moraš pogledati dvaput"
+      },
+      "lv": {
+        "titre": "Gleznas, kuras jāapskata divreiz"
+      },
+      "ro": {
+        "titre": "Tablouri pe care trebuie să le privești de două ori"
+      },
+      "pt-BR": {
+        "titre": "Pinturas que você precisa olhar duas vezes"
+      },
+      "cs": {
+        "titre": "Obrazy, na které se musíš podívat dvakrát"
+      },
+      "de": {
+        "titre": "Gemälde, die man zweimal ansehen muss"
+      },
+      "tr": {
+        "titre": "İki kez bakman gereken tablolar"
+      }
+    },
+    {
+      "type": "oeuvre",
+      "image": "images/oeuvres/bosch-adoration.jpg",
+      "en": {
+        "titre": "The Adoration of the Magi",
+        "texte": "is one of the earliest paintings attributed to Hieronymus Bosch. Look past the kings: a ruined stable, a curtain hanging in the air, shepherds peeking in and tiny figures in the far landscape.",
+        "artiste": "Hieronymus Bosch"
+      },
+      "el": {
+        "titre": "Η Προσκύνηση των Μάγων",
+        "texte": "είναι ένας από τους πρώτους πίνακες που αποδίδονται στον Ιερώνυμο Μπος. Κοίτα πέρα από τους βασιλιάδες: ένας ερειπωμένος στάβλος, μια κουρτίνα που κρέμεται στον αέρα, βοσκοί που κρυφοκοιτάζουν και μικροσκοπικές μορφές στο βάθος του τοπίου.",
+        "artiste": "Ιερώνυμος Μπος"
+      },
+      "es-419": {
+        "titre": "La adoración de los Magos",
+        "texte": "es una de las pinturas más antiguas atribuidas al Bosco. Mira más allá de los reyes: un establo en ruinas, una cortina colgando en el aire, pastores que se asoman y figuras diminutas en el paisaje del fondo.",
+        "artiste": "El Bosco"
+      },
+      "it": {
+        "titre": "L'Adorazione dei Magi",
+        "texte": "è uno dei primi dipinti attribuiti a Hieronymus Bosch. Guarda oltre i re: una stalla in rovina, una tenda sospesa nell'aria, pastori che sbirciano e figure minuscole nel paesaggio lontano.",
+        "artiste": "Hieronymus Bosch"
+      },
+      "fr": {
+        "titre": "L'Adoration des Mages",
+        "texte": "est l'un des plus anciens tableaux attribués à Jérôme Bosch. Regardez au-delà des rois : une étable en ruine, un rideau suspendu dans le vide, des bergers qui épient et de minuscules silhouettes dans le paysage du fond.",
+        "artiste": "Jérôme Bosch"
+      },
+      "hu": {
+        "titre": "A háromkirályok imádása",
+        "texte": "az egyik legkorábbi festmény, amelyet Hieronymus Boschnak tulajdonítanak. Nézz a királyokon túl: romos istálló, a levegőben lógó függöny, bekukucskáló pásztorok és apró alakok a távoli tájban.",
+        "artiste": "Hieronymus Bosch"
+      },
+      "sr": {
+        "titre": "Poklonjenje mudraca",
+        "texte": "je jedna od najranijih slika koje se pripisuju Hijeronimusu Boshu. Pogledaj dalje od kraljeva: razrušena štala, zavesa koja visi u vazduhu, pastiri koji vire i sićušne figure u dalekom pejzažu.",
+        "artiste": "Hijeronimus Bosh"
+      },
+      "hr": {
+        "titre": "Poklonstvo kraljeva",
+        "texte": "jedna je od najranijih slika koje se pripisuju Hieronymusu Boschu. Pogledaj dalje od kraljeva: razrušena štala, zavjesa koja visi u zraku, pastiri koji vire i sitni likovi u dalekom krajoliku.",
+        "artiste": "Hieronymus Bosch"
+      },
+      "lv": {
+        "titre": "Austrumu gudro pielūgsme",
+        "texte": "ir viena no agrākajām gleznām, ko piedēvē Hieronīmam Bošam. Paskaties tālāk par ķēniņiem: sagruvis stallis, gaisā karājies aizkars, gani, kas lūr iekšā, un sīkas figūras tālajā ainavā.",
+        "artiste": "Hieronīms Bošs"
+      },
+      "ro": {
+        "titre": "Adorația magilor",
+        "texte": "este unul dintre cele mai vechi tablouri atribuite lui Hieronymus Bosch. Privește dincolo de regi: un grajd în ruină, o perdea atârnând în aer, păstori care trag cu ochiul și siluete minuscule în peisajul îndepărtat.",
+        "artiste": "Hieronymus Bosch"
+      },
+      "pt-BR": {
+        "titre": "A Adoração dos Magos",
+        "texte": "é uma das pinturas mais antigas atribuídas a Hieronymus Bosch. Olhe além dos reis: um estábulo em ruínas, uma cortina pendurada no ar, pastores espiando e figuras minúsculas na paisagem ao fundo.",
+        "artiste": "Hieronymus Bosch"
+      },
+      "cs": {
+        "titre": "Klanění tří králů",
+        "texte": "je jeden z nejstarších obrazů připisovaných Hieronymu Boschovi. Podívej se za krále: rozpadlý chlév, závěs visící ve vzduchu, pastýři, kteří nakukují, a drobné postavy v daleké krajině.",
+        "artiste": "Hieronymus Bosch"
+      },
+      "de": {
+        "titre": "Die Anbetung der Könige",
+        "texte": "ist eines der frühesten Gemälde, die Hieronymus Bosch zugeschrieben werden. Schau an den Königen vorbei: ein verfallener Stall, ein Vorhang, der in der Luft hängt, Hirten, die hereinspähen, und winzige Figuren in der fernen Landschaft.",
+        "artiste": "Hieronymus Bosch"
+      },
+      "tr": {
+        "titre": "Müneccimlerin Tapınması",
+        "texte": "Hieronymus Bosch'a atfedilen en eski tablolardan biridir. Kralların ötesine bak: yıkık bir ahır, havada asılı bir perde, içeri göz atan çobanlar ve uzaktaki manzarada minicik figürler.",
+        "artiste": "Hieronymus Bosch"
+      }
+    },
+    {
+      "type": "oeuvre",
+      "image": "images/oeuvres/brueghel-corbeille.jpg",
+      "en": {
+        "titre": "A Basket of Flowers",
+        "texte": "could never exist in real life: these flowers bloom in different seasons. Jan Brueghel the Younger painted each one from separate studies, then gathered them in a single impossible bouquet.",
+        "artiste": "Jan Brueghel the Younger"
+      },
+      "el": {
+        "titre": "Καλάθι με λουλούδια",
+        "texte": "δεν θα μπορούσε ποτέ να υπάρξει στην πραγματικότητα: αυτά τα λουλούδια ανθίζουν σε διαφορετικές εποχές. Ο Γιαν Μπρίγκελ ο Νεότερος ζωγράφισε το καθένα από ξεχωριστές μελέτες και μετά τα ένωσε σε ένα αδύνατο μπουκέτο.",
+        "artiste": "Γιαν Μπρίγκελ ο Νεότερος"
+      },
+      "es-419": {
+        "titre": "Una canasta de flores",
+        "texte": "nunca podría existir en la vida real: estas flores florecen en estaciones distintas. Jan Brueghel el Joven pintó cada una a partir de estudios separados y luego las reunió en un ramo imposible.",
+        "artiste": "Jan Brueghel el Joven"
+      },
+      "it": {
+        "titre": "Cesto di fiori",
+        "texte": "non potrebbe mai esistere nella realtà: questi fiori sbocciano in stagioni diverse. Jan Brueghel il Giovane dipinse ognuno da studi separati, poi li riunì in un unico mazzo impossibile.",
+        "artiste": "Jan Brueghel il Giovane"
+      },
+      "fr": {
+        "titre": "Corbeille de fleurs",
+        "texte": "ne pourrait jamais exister en vrai : ces fleurs fleurissent à des saisons différentes. Jan Brueghel le Jeune a peint chacune d'après des études séparées, puis les a réunies dans un bouquet impossible.",
+        "artiste": "Jan Brueghel le Jeune"
+      },
+      "hu": {
+        "titre": "Virágkosár",
+        "texte": "a valóságban sosem létezhetne: ezek a virágok különböző évszakokban nyílnak. Ifjabb Jan Brueghel mindegyiket külön tanulmányokból festette meg, aztán egyetlen lehetetlen csokorba gyűjtötte őket.",
+        "artiste": "ifj. Jan Brueghel"
+      },
+      "sr": {
+        "titre": "Korpa cveća",
+        "texte": "nikada ne bi mogla da postoji u stvarnosti: ovo cveće cveta u različita godišnja doba. Jan Brojgel Mlađi naslikao je svaki cvet po zasebnim studijama, a zatim ih spojio u jedan nemoguć buket.",
+        "artiste": "Jan Brojgel Mlađi"
+      },
+      "hr": {
+        "titre": "Košara cvijeća",
+        "texte": "nikada ne bi mogla postojati u stvarnosti: ovo cvijeće cvjeta u različitim godišnjim dobima. Jan Brueghel Mlađi naslikao je svaki cvijet prema zasebnim studijama, a zatim ih spojio u jedan nemoguć buket.",
+        "artiste": "Jan Brueghel Mlađi"
+      },
+      "lv": {
+        "titre": "Ziedu grozs",
+        "texte": "īstenībā nekad nevarētu pastāvēt: šie ziedi zied dažādos gadalaikos. Jaunākais Jans Brēgels katru uzgleznoja pēc atsevišķām studijām un pēc tam savienoja tos vienā neiespējamā pušķī.",
+        "artiste": "Jans Brēgels jaunākais"
+      },
+      "ro": {
+        "titre": "Coș cu flori",
+        "texte": "n-ar putea exista niciodată în realitate: aceste flori înfloresc în anotimpuri diferite. Jan Brueghel cel Tânăr a pictat fiecare după studii separate, apoi le-a adunat într-un singur buchet imposibil.",
+        "artiste": "Jan Brueghel cel Tânăr"
+      },
+      "pt-BR": {
+        "titre": "Cesta de flores",
+        "texte": "nunca poderia existir na vida real: essas flores florescem em estações diferentes. Jan Brueghel, o Jovem, pintou cada uma a partir de estudos separados e depois as reuniu num buquê impossível.",
+        "artiste": "Jan Brueghel, o Jovem"
+      },
+      "cs": {
+        "titre": "Koš s květinami",
+        "texte": "by ve skutečnosti nikdy nemohl existovat: tyto květiny kvetou v různých ročních obdobích. Jan Brueghel mladší namaloval každou podle samostatných studií a pak je spojil do jediné nemožné kytice.",
+        "artiste": "Jan Brueghel mladší"
+      },
+      "de": {
+        "titre": "Ein Blumenkorb",
+        "texte": "könnte es in Wirklichkeit nie geben: Diese Blumen blühen zu verschiedenen Jahreszeiten. Jan Brueghel der Jüngere malte jede nach eigenen Studien und vereinte sie dann zu einem unmöglichen Strauß.",
+        "artiste": "Jan Brueghel d. J."
+      },
+      "tr": {
+        "titre": "Çiçek Sepeti",
+        "texte": "gerçek hayatta asla var olamazdı: bu çiçekler farklı mevsimlerde açar. Genç Jan Brueghel her birini ayrı çalışmalardan resmetti, sonra hepsini imkânsız tek bir buketin içinde topladı.",
+        "artiste": "Genç Jan Brueghel"
+      }
+    },
+    {
+      "type": "artura",
+      "image": "images/oeuvres/christus-chartreux.jpg",
+      "en": {
+        "titre": "Portrait of a Carthusian",
+        "texte": "shows a monk painted by Petrus Christus in Bruges in 1446. I only noticed the fly painted on the ledge at the bottom because of Artura, which zooms into the details you'd miss.",
+        "artiste": "Petrus Christus"
+      },
+      "el": {
+        "titre": "Πορτρέτο ενός Καρθουσιανού",
+        "texte": "δείχνει έναν μοναχό που ζωγράφισε ο Πέτρους Κρίστους στη Μπριζ το 1446. Πρόσεξα τη μύγα ζωγραφισμένη στο περβάζι κάτω μόνο χάρη στην Artura, που κάνει ζουμ στις λεπτομέρειες που θα σου ξέφευγαν.",
+        "artiste": "Πέτρους Κρίστους"
+      },
+      "es-419": {
+        "titre": "Retrato de un cartujo",
+        "texte": "muestra a un monje pintado por Petrus Christus en Brujas en 1446. Solo noté la mosca pintada en el borde de abajo gracias a Artura, que hace zoom en los detalles que se te escaparían.",
+        "artiste": "Petrus Christus"
+      },
+      "it": {
+        "titre": "Ritratto di un certosino",
+        "texte": "mostra un monaco dipinto da Petrus Christus a Bruges nel 1446. Ho notato la mosca dipinta sul bordo in basso solo grazie ad Artura, che fa zoom sui dettagli che ti sfuggirebbero.",
+        "artiste": "Petrus Christus"
+      },
+      "fr": {
+        "titre": "Portrait d'un chartreux",
+        "texte": "montre un moine peint par Petrus Christus à Bruges en 1446. Je n'ai remarqué la mouche peinte sur le rebord du bas que grâce à Artura, qui zoome sur les détails qu'on raterait.",
+        "artiste": "Petrus Christus"
+      },
+      "hu": {
+        "titre": "Egy karthauzi szerzetes portréja",
+        "texte": "egy szerzetest mutat, akit Petrus Christus festett Bruges-ben 1446-ban. Az alsó párkányra festett legyet csak az Artura app miatt vettem észre, ami ráközelít a részletekre, amik elkerülnék a figyelmed.",
+        "artiste": "Petrus Christus"
+      },
+      "sr": {
+        "titre": "Portret kartuzijanca",
+        "texte": "prikazuje monaha koga je Petrus Kristus naslikao u Brižu 1446. Muvu naslikanu na donjem rubu primetila sam samo zahvaljujući aplikaciji Artura, koja zumira detalje koje bi propustio.",
+        "artiste": "Petrus Kristus"
+      },
+      "hr": {
+        "titre": "Portret kartuzijanca",
+        "texte": "prikazuje redovnika kojeg je Petrus Christus naslikao u Bruggeu 1446. Muhu naslikanu na donjem rubu primijetila sam tek zahvaljujući aplikaciji Artura, koja zumira detalje koje bi propustio.",
+        "artiste": "Petrus Christus"
+      },
+      "lv": {
+        "titre": "Kartūziešu mūka portrets",
+        "texte": "attēlo mūku, ko Petruss Kristuss uzgleznoja Brigē 1446. gadā. Mušu, kas uzgleznota uz apakšējās malas, pamanīju tikai pateicoties lietotnei Artura, kas pietuvina detaļas, kuras tu palaistu garām.",
+        "artiste": "Petruss Kristuss"
+      },
+      "ro": {
+        "titre": "Portretul unui călugăr cartuzian",
+        "texte": "arată un călugăr pictat de Petrus Christus la Bruges în 1446. Am observat musca pictată pe pervazul de jos doar datorită aplicației Artura, care face zoom pe detaliile pe care le-ai rata.",
+        "artiste": "Petrus Christus"
+      },
+      "pt-BR": {
+        "titre": "Retrato de um cartuxo",
+        "texte": "mostra um monge pintado por Petrus Christus em Bruges, em 1446. Só reparei na mosca pintada na borda de baixo graças ao Artura, que dá zoom nos detalhes que passariam despercebidos.",
+        "artiste": "Petrus Christus"
+      },
+      "cs": {
+        "titre": "Portrét kartuziána",
+        "texte": "ukazuje mnicha, kterého Petrus Christus namaloval v Bruggách roku 1446. Mouchu namalovanou na spodní římse jsem si všimla jen díky aplikaci Artura, která přibližuje detaily, které bys přehlédl.",
+        "artiste": "Petrus Christus"
+      },
+      "de": {
+        "titre": "Bildnis eines Kartäusers",
+        "texte": "zeigt einen Mönch, den Petrus Christus 1446 in Brügge malte. Die gemalte Fliege auf dem unteren Rand ist mir erst dank der App Artura aufgefallen, die Details heranzoomt, die man sonst übersehen würde.",
+        "artiste": "Petrus Christus"
+      },
+      "tr": {
+        "titre": "Bir Kartuzyen Keşişin Portresi",
+        "texte": "Petrus Christus'un 1446'da Brugge'de resmettiği bir keşişi gösterir. Alttaki pervaza çizilmiş sineği ancak Artura uygulaması sayesinde fark ettim; gözden kaçacak ayrıntılara yakınlaştırıyor.",
+        "artiste": "Petrus Christus"
+      }
+    },
+    {
+      "type": "oeuvre",
+      "image": "images/oeuvres/weyden-este.jpg",
+      "en": {
+        "titre": "Francesco d'Este",
+        "texte": "was the son of the lord of Ferrara, sent to grow up at the court of Burgundy. Rogier van der Weyden painted him around 1460, holding a hammer and a ring whose meaning is still debated.",
+        "artiste": "Rogier van der Weyden"
+      },
+      "el": {
+        "titre": "Φραντσέσκο ντ'Έστε",
+        "texte": "ήταν γιος του άρχοντα της Φερράρα και μεγάλωσε στην αυλή της Βουργουνδίας. Ο Ρογκίρ βαν ντερ Βάιντεν τον ζωγράφισε γύρω στο 1460, να κρατά ένα σφυρί και ένα δαχτυλίδι που το νόημά τους συζητιέται ακόμα.",
+        "artiste": "Ρογκίρ βαν ντερ Βάιντεν"
+      },
+      "es-419": {
+        "titre": "Francesco d'Este",
+        "texte": "era hijo del señor de Ferrara y lo enviaron a crecer en la corte de Borgoña. Rogier van der Weyden lo pintó hacia 1460, sosteniendo un martillo y un anillo cuyo significado aún se discute.",
+        "artiste": "Rogier van der Weyden"
+      },
+      "it": {
+        "titre": "Francesco d'Este",
+        "texte": "era figlio del signore di Ferrara, mandato a crescere alla corte di Borgogna. Rogier van der Weyden lo dipinse verso il 1460, con in mano un martello e un anello il cui significato è ancora discusso.",
+        "artiste": "Rogier van der Weyden"
+      },
+      "fr": {
+        "titre": "Francesco d'Este",
+        "texte": "était le fils du seigneur de Ferrare, envoyé grandir à la cour de Bourgogne. Rogier van der Weyden l'a peint vers 1460, tenant un marteau et un anneau dont le sens fait encore débat.",
+        "artiste": "Rogier van der Weyden"
+      },
+      "hu": {
+        "titre": "Francesco d'Este",
+        "texte": "Ferrara urának fia volt, akit a burgundi udvarba küldtek felnőni. Rogier van der Weyden 1460 körül festette meg, kezében egy kalapáccsal és egy gyűrűvel, amelyek jelentése máig vitatott.",
+        "artiste": "Rogier van der Weyden"
+      },
+      "sr": {
+        "titre": "Frančesko d'Este",
+        "texte": "je bio sin gospodara Ferare, poslat da odrasta na burgundskom dvoru. Rogir van der Vejden naslikao ga je oko 1460, kako drži čekić i prsten čije se značenje i danas raspravlja.",
+        "artiste": "Rogir van der Vejden"
+      },
+      "hr": {
+        "titre": "Francesco d'Este",
+        "texte": "bio je sin gospodara Ferrare, poslan da odrasta na burgundskom dvoru. Rogier van der Weyden naslikao ga je oko 1460., kako drži čekić i prsten čije se značenje i danas raspravlja.",
+        "artiste": "Rogier van der Weyden"
+      },
+      "lv": {
+        "titre": "Frančesko d'Este",
+        "texte": "bija Ferāras valdnieka dēls, kuru sūtīja uzaugt Burgundijas galmā. Rožē van der Veidens viņu uzgleznoja ap 1460. gadu ar āmuru un gredzenu rokās, kuru nozīme joprojām tiek apspriesta.",
+        "artiste": "Rožē van der Veidens"
+      },
+      "ro": {
+        "titre": "Francesco d'Este",
+        "texte": "era fiul stăpânului Ferrarei, trimis să crească la curtea Burgundiei. Rogier van der Weyden l-a pictat în jurul anului 1460, ținând un ciocan și un inel al căror sens e încă dezbătut.",
+        "artiste": "Rogier van der Weyden"
+      },
+      "pt-BR": {
+        "titre": "Francesco d'Este",
+        "texte": "era filho do senhor de Ferrara, enviado para crescer na corte da Borgonha. Rogier van der Weyden o pintou por volta de 1460, segurando um martelo e um anel cujo significado ainda é debatido.",
+        "artiste": "Rogier van der Weyden"
+      },
+      "cs": {
+        "titre": "Francesco d'Este",
+        "texte": "byl synem pána Ferrary, poslaný vyrůstat na burgundský dvůr. Rogier van der Weyden ho namaloval kolem roku 1460, jak drží kladívko a prsten, jejichž význam se dodnes vykládá různě.",
+        "artiste": "Rogier van der Weyden"
+      },
+      "de": {
+        "titre": "Francesco d'Este",
+        "texte": "war der Sohn des Herrn von Ferrara und wuchs am burgundischen Hof auf. Rogier van der Weyden malte ihn um 1460 mit einem Hammer und einem Ring, deren Bedeutung bis heute umstritten ist.",
+        "artiste": "Rogier van der Weyden"
+      },
+      "tr": {
+        "titre": "Francesco d'Este",
+        "texte": "Ferrara beyinin oğluydu ve Burgonya sarayında büyümeye gönderildi. Rogier van der Weyden onu 1460 civarında, anlamı hâlâ tartışılan bir çekiç ve bir yüzük tutarken resmetti.",
+        "artiste": "Rogier van der Weyden"
+      }
+    }
+  ]
+}

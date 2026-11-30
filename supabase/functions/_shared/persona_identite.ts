@@ -28,8 +28,9 @@ const CHIFFRES = 3;
  * se reconnaissaient au premier coup d'œil. Ajouter un thème ici suffit à le
  * faire passer aux @ variés (ses mots restent ceux de persona_donnees.ts).
  * L'art ensuite (23/11) : mêmes raisons pour les comptes Artura.
+ * La nutrition (29/11) : de même pour les comptes Calyra.
  */
-export const THEMES_VARIES: ReadonlySet<ThemeMots> = new Set<ThemeMots>(["running", "art"]);
+export const THEMES_VARIES: ReadonlySet<ThemeMots> = new Set<ThemeMots>(["running", "art", "nutrition"]);
 
 /** Part des @ dont le mot est pris dans la langue du compte (le reste : anglais). */
 const PART_MOT_LOCAL = 0.65;

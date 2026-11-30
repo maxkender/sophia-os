@@ -1,0 +1,48 @@
+{
+ "source_id": "am-o428",
+ "type_bleo": "full_test",
+ "titre": "The underrated power of a library card #men #library #reading #books #growth",
+ "musique_titre": "the sopranos audio",
+ "musique_url": "https://www.tiktok.com/music/the-sopranos-audio-7454354398911744814",
+ "inspirations": [],
+ "notes": "cta C. CTA : A = conseil « use a micro-learning app like the Sophia app », dernier item ; B = 1re personne, dernier item ; C = un item parmi d'autres au milieu, « on the Sophia app ». BLEO, 29/11. Full test du jour (7 sur 8, jauge : 8 sur 27). Accroche jamais faite chez nous : « library » seulement dans des items dans donnees/label.json. reference_url : post source de am-o099, vérifiées en 200. Toute la banque, sans tri de fond (Adrien, 17/11) ; images neuves (aucune déjà livrée par le podz, aucune partagée avec un autre post du jour) ; slide Sophia sans personne. ",
+ "slides": [
+  {
+   "position": 1,
+   "media_id": "0ac0ebae",
+   "texte_overlay": "The underrated power of\na library card",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7595281061660085516/1.jpg"
+  },
+  {
+   "position": 2,
+   "media_id": "c94c3949",
+   "texte_overlay": "1. Free books. Forever.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7595281061660085516/2.jpg"
+  },
+  {
+   "position": 3,
+   "media_id": "b78ef0a4",
+   "texte_overlay": "2. The quietest workspace in town",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7595281061660085516/3.jpg"
+  },
+  {
+   "position": 4,
+   "media_id": "bae14956",
+   "texte_overlay": "3. Newspapers and magazines\nyou'd never buy",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7595281061660085516/4.jpg"
+  },
+  {
+   "position": 5,
+   "media_id": "6c09b22c",
+   "texte_overlay": "4. Learn anything\n\nBooks for depth, apps for daily.",
+   "texte_sophia": "4. Learn anything\n\nBooks for depth,\nthe Sophia app for daily.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7595281061660085516/5.jpg"
+  },
+  {
+   "position": 6,
+   "media_id": "91e255a5",
+   "texte_overlay": "5. Free talks and events",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7595281061660085516/6.jpg"
+  }
+ ]
+}

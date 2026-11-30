@@ -1,0 +1,745 @@
+{
+ "id": "mi-035",
+ "source": {
+  "url": "https://www.tiktok.com/@bdnf.milly/photo/7681333188714646814",
+  "vues": 367000,
+  "publie_le": "2026-09-03",
+  "accroche": "The secret / to / Memorizing / Anything"
+ },
+ "fond": "vert",
+ "type_bleo": "declinaison",
+ "parent_contenu_id": "fbca5151-5443-4f10-a3ac-3b93ce51ebbe",
+ "musique": {
+  "titre": "son original",
+  "url": "https://www.tiktok.com/music/son-original-7487620221440674582"
+ },
+ "notes": "Déclinaison G2 de mi-009 « The secret to Understanding Anything » (ligne 1 de la boîte du 29/11, 2/3 ; passage es-419 5,8 k vues, r 7,75) : même promesse, autres mots (« The key to making Sense of Anything »), autres conseils que mi-009, mi-030 et mi-032, autres images, autre fond, autre CTA. Slide Sophia (3) : une leçon chaque soir comme un entraînement, logo seul ; cta B. Faits vérifiés : des lecteurs qui connaissaient le titre d'un texte ambigu (« faire la lessive ») le comprenaient et le retenaient bien mieux que ceux qui le lisaient sans contexte (Bransford et Johnson, Journal of Verbal Learning and Verbal Behavior 1972) ; les études avec une analogie ou un modèle simple, comme les « modèles conceptuels » illustrés, améliorent nettement le transfert à de nouveaux problèmes en physique (Mayer, Review of Educational Research 1989) ; expliquer à quelqu'un d'autre ce qu'on vient d'apprendre (sans le relire) fait mieux retenir et comprendre que se le relire pour soi (Fiorella et Mayer, Contemporary Educational Psychology 2013). 11 langues. Images : banque (tractographie, golgi, irm-activite), sans texte, aucune du parent.",
+ "titre": {
+  "en": "The key to making Sense of Anything",
+  "fr": "La clé pour donner du sens à tout",
+  "es": "La clave para darle sentido a todo",
+  "es-419": "La clave para darle sentido a todo",
+  "it": "La chiave per dare un senso a tutto",
+  "tr": "Her şeyi anlamlandırmanın anahtarı",
+  "pt-BR": "A chave para dar sentido a tudo",
+  "sl": "Ključ do tega, da vse dobi smisel",
+  "hr": "Ključ da sve dobije smisao",
+  "de": "Der Schlüssel, um alles zu verstehen",
+  "hu": "A kulcs, hogy mindennek értelmet adj"
+ },
+ "legendes": {
+  "en": "context first, details second #learning #understanding #studytips #brain #psychology",
+  "fr": "le contexte d'abord, les détails ensuite #apprendre #comprendre #méthodedetravail #cerveau #psychologie",
+  "es": "primero el contexto, luego los detalles #aprender #entender #técnicasdeestudio #cerebro #psicología",
+  "es-419": "primero el contexto, luego los detalles #aprender #entender #tipsdeestudio #cerebro #psicología",
+  "it": "prima il contesto, poi i dettagli #imparare #capire #metododistudio #cervello #psicologia",
+  "tr": "önce bağlam, sonra ayrıntılar #öğrenme #anlamak #dersçalışma #beyin #psikoloji",
+  "pt-BR": "primeiro o contexto, depois os detalhes #aprender #entender #dicasdeestudo #cerebro #psicologia",
+  "sl": "najprej kontekst, nato podrobnosti #učenje #razumevanje #učnenavade #možgani #psihologija",
+  "hr": "najprije kontekst, zatim detalji #učenje #razumijevanje #tehnikeučenja #mozak #psihologija",
+  "de": "erst der kontext, dann die details #lernen #verstehen #lerntipps #gehirn #psychologie",
+  "hu": "előbb a kontextus, aztán a részletek #tanulás #megértés #tanulásimódszerek #agy #pszichológia"
+ },
+ "slides": [
+  {
+   "type": "couverture",
+   "image": "images/tractographie.jpg",
+   "en": {
+    "lignes": [
+     {
+      "t": "The key to",
+      "taille": "petit"
+     },
+     {
+      "t": "making Sense",
+      "taille": "grand"
+     },
+     {
+      "t": "of Anything",
+      "taille": "grand"
+     }
+    ],
+    "image_apres": 2
+   },
+   "fr": {
+    "lignes": [
+     {
+      "t": "La clé pour",
+      "taille": "petit"
+     },
+     {
+      "t": "donner du Sens",
+      "taille": "grand"
+     },
+     {
+      "t": "à Tout",
+      "taille": "grand"
+     }
+    ],
+    "image_apres": 2
+   },
+   "es": {
+    "lignes": [
+     {
+      "t": "La clave para",
+      "taille": "petit"
+     },
+     {
+      "t": "darle Sentido",
+      "taille": "grand"
+     },
+     {
+      "t": "a Todo",
+      "taille": "grand"
+     }
+    ],
+    "image_apres": 2
+   },
+   "es-419": {
+    "lignes": [
+     {
+      "t": "La clave para",
+      "taille": "petit"
+     },
+     {
+      "t": "darle Sentido",
+      "taille": "grand"
+     },
+     {
+      "t": "a Todo",
+      "taille": "grand"
+     }
+    ],
+    "image_apres": 2
+   },
+   "it": {
+    "lignes": [
+     {
+      "t": "La chiave per",
+      "taille": "petit"
+     },
+     {
+      "t": "dare un Senso",
+      "taille": "grand"
+     },
+     {
+      "t": "a Tutto",
+      "taille": "grand"
+     }
+    ],
+    "image_apres": 2
+   },
+   "tr": {
+    "lignes": [
+     {
+      "t": "Her şeyi",
+      "taille": "petit"
+     },
+     {
+      "t": "Anlamlandırmanın",
+      "taille": "grand"
+     },
+     {
+      "t": "Anahtarı",
+      "taille": "grand"
+     }
+    ],
+    "image_apres": 2
+   },
+   "pt-BR": {
+    "lignes": [
+     {
+      "t": "A chave para",
+      "taille": "petit"
+     },
+     {
+      "t": "dar Sentido",
+      "taille": "grand"
+     },
+     {
+      "t": "a Tudo",
+      "taille": "grand"
+     }
+    ],
+    "image_apres": 2
+   },
+   "sl": {
+    "lignes": [
+     {
+      "t": "Ključ do tega,",
+      "taille": "petit"
+     },
+     {
+      "t": "da vse dobi",
+      "taille": "petit"
+     },
+     {
+      "t": "Smisel",
+      "taille": "grand"
+     }
+    ],
+    "image_apres": 2
+   },
+   "hr": {
+    "lignes": [
+     {
+      "t": "Ključ da",
+      "taille": "petit"
+     },
+     {
+      "t": "sve dobije",
+      "taille": "petit"
+     },
+     {
+      "t": "Smisao",
+      "taille": "grand"
+     }
+    ],
+    "image_apres": 2
+   },
+   "de": {
+    "lignes": [
+     {
+      "t": "Der Schlüssel,",
+      "taille": "grand"
+     },
+     {
+      "t": "um alles zu",
+      "taille": "petit"
+     },
+     {
+      "t": "Verstehen",
+      "taille": "grand"
+     }
+    ],
+    "image_apres": 2
+   },
+   "hu": {
+    "lignes": [
+     {
+      "t": "A kulcs, hogy",
+      "taille": "petit"
+     },
+     {
+      "t": "Mindennek",
+      "taille": "grand"
+     },
+     {
+      "t": "értelmet",
+      "taille": "petit"
+     },
+     {
+      "t": "Adj",
+      "taille": "grand"
+     }
+    ],
+    "image_apres": 2
+   }
+  },
+  {
+   "type": "contenu",
+   "en": {
+    "titre": "Know What It Is About",
+    "blocs": [
+     {
+      "p": "Without context, even clear sentences make no sense. In a famous experiment, people read a vague passage about “arranging things into groups”. Those told beforehand that it was about doing laundry understood and remembered far more of it."
+     },
+     {
+      "image": "images/golgi.jpg"
+     },
+     {
+      "p": "Before you read anything difficult, find out in one sentence what it is about and why it matters. Your brain needs a frame before it can fill it in."
+     }
+    ]
+   },
+   "fr": {
+    "titre": "Sache de quoi ça parle",
+    "blocs": [
+     {
+      "p": "Sans contexte, même des phrases claires n'ont pas de sens. Dans une expérience célèbre, des participants lisaient un texte vague sur le fait de « ranger les choses en groupes ». Ceux à qui l'on avait dit avant qu'il s'agissait de faire la lessive le comprenaient et le retenaient bien mieux."
+     },
+     {
+      "image": "images/golgi.jpg"
+     },
+     {
+      "p": "Avant de lire quelque chose de difficile, cherche en une phrase de quoi ça parle et pourquoi c'est important. Ton cerveau a besoin d'un cadre avant de le remplir."
+     }
+    ]
+   },
+   "es": {
+    "titre": "Sabe de qué va",
+    "blocs": [
+     {
+      "p": "Sin contexto, hasta las frases claras no tienen sentido. En un experimento famoso, la gente leía un texto vago sobre «ordenar las cosas en grupos». Quienes sabían de antemano que trataba de hacer la colada lo entendían y lo recordaban mucho mejor."
+     },
+     {
+      "image": "images/golgi.jpg"
+     },
+     {
+      "p": "Antes de leer algo difícil, averigua en una frase de qué trata y por qué importa. Tu cerebro necesita un marco antes de poder rellenarlo."
+     }
+    ]
+   },
+   "es-419": {
+    "titre": "Sabe de qué se trata",
+    "blocs": [
+     {
+      "p": "Sin contexto, hasta las frases claras no tienen sentido. En un experimento famoso, las personas leían un texto vago sobre «acomodar las cosas en grupos». Quienes sabían desde antes que se trataba de lavar la ropa lo entendían y lo recordaban mucho mejor."
+     },
+     {
+      "image": "images/golgi.jpg"
+     },
+     {
+      "p": "Antes de leer algo difícil, averigua en una frase de qué se trata y por qué importa. Tu cerebro necesita un marco antes de poder llenarlo."
+     }
+    ]
+   },
+   "it": {
+    "titre": "Sappi di cosa si parla",
+    "blocs": [
+     {
+      "p": "Senza contesto, anche frasi chiare non hanno senso. In un esperimento famoso, le persone leggevano un testo vago sul «sistemare le cose in gruppi». Chi sapeva prima che si parlava di fare il bucato lo capiva e lo ricordava molto meglio."
+     },
+     {
+      "image": "images/golgi.jpg"
+     },
+     {
+      "p": "Prima di leggere qualcosa di difficile, scopri in una frase di cosa parla e perché conta. Il cervello ha bisogno di una cornice prima di riempirla."
+     }
+    ]
+   },
+   "tr": {
+    "titre": "Neyle ilgili olduğunu bil",
+    "blocs": [
+     {
+      "p": "Bağlam olmadan açık cümleler bile anlamsızdır. Ünlü bir deneyde insanlar “eşyaları gruplara ayırmak” üzerine belirsiz bir metin okudu. Metnin çamaşır yıkamakla ilgili olduğunu önceden öğrenenler onu çok daha iyi anladı ve hatırladı."
+     },
+     {
+      "image": "images/golgi.jpg"
+     },
+     {
+      "p": "Zor bir şey okumadan önce, tek cümleyle neyle ilgili olduğunu ve neden önemli olduğunu öğren. Beynin, doldurabilmek için önce bir çerçeveye ihtiyaç duyar."
+     }
+    ]
+   },
+   "pt-BR": {
+    "titre": "Saiba do que se trata",
+    "blocs": [
+     {
+      "p": "Sem contexto, até frases claras não fazem sentido. Num experimento famoso, as pessoas liam um texto vago sobre «organizar as coisas em grupos». Quem sabia antes que se tratava de lavar roupa entendia e lembrava muito mais."
+     },
+     {
+      "image": "images/golgi.jpg"
+     },
+     {
+      "p": "Antes de ler algo difícil, descubra em uma frase do que se trata e por que importa. Seu cérebro precisa de uma moldura antes de preenchê-la."
+     }
+    ]
+   },
+   "sl": {
+    "titre": "Vedi, o čem govori",
+    "blocs": [
+     {
+      "p": "Brez konteksta še jasni stavki nimajo smisla. V znamenitem poskusu so ljudje brali nejasno besedilo o »razvrščanju stvari v skupine«. Tisti, ki so vnaprej vedeli, da gre za pranje perila, so ga veliko bolje razumeli in si ga zapomnili."
+     },
+     {
+      "image": "images/golgi.jpg"
+     },
+     {
+      "p": "Preden bereš nekaj težkega, v enem stavku ugotovi, o čem je in zakaj je pomembno. Možgani potrebujejo okvir, preden ga lahko zapolnijo."
+     }
+    ]
+   },
+   "hr": {
+    "titre": "Znaj o čemu se radi",
+    "blocs": [
+     {
+      "p": "Bez konteksta ni jasne rečenice nemaju smisla. U poznatom pokusu ljudi su čitali nejasan tekst o »razvrstavanju stvari u skupine«. Oni kojima je unaprijed rečeno da se radi o pranju rublja razumjeli su ga i zapamtili mnogo bolje."
+     },
+     {
+      "image": "images/golgi.jpg"
+     },
+     {
+      "p": "Prije nego što pročitaš nešto teško, u jednoj rečenici saznaj o čemu je riječ i zašto je važno. Mozgu treba okvir prije nego što ga može ispuniti."
+     }
+    ]
+   },
+   "de": {
+    "titre": "Wisse, worum es geht",
+    "blocs": [
+     {
+      "p": "Ohne Kontext ergeben selbst klare Sätze keinen Sinn. In einem berühmten Experiment lasen Menschen einen vagen Text über das „Sortieren von Dingen in Gruppen“. Wer vorher wusste, dass es ums Wäschewaschen ging, verstand und behielt viel mehr davon."
+     },
+     {
+      "image": "images/golgi.jpg"
+     },
+     {
+      "p": "Bevor du etwas Schwieriges liest, finde in einem Satz heraus, worum es geht und warum es wichtig ist. Dein Gehirn braucht erst einen Rahmen, bevor es ihn füllen kann."
+     }
+    ]
+   },
+   "hu": {
+    "titre": "Tudd, miről szól",
+    "blocs": [
+     {
+      "p": "Kontextus nélkül még a világos mondatoknak sincs értelmük. Egy híres kísérletben az emberek egy homályos szöveget olvastak „a dolgok csoportokba rendezéséről”. Akik előre tudták, hogy mosásról van szó, sokkal jobban megértették és megjegyezték."
+     },
+     {
+      "image": "images/golgi.jpg"
+     },
+     {
+      "p": "Mielőtt valami nehezet olvasol, tudd meg egy mondatban, miről szól, és miért fontos. Az agyadnak keret kell, mielőtt kitölthetné."
+     }
+    ]
+   }
+  },
+  {
+   "type": "contenu",
+   "sophia": true,
+   "en": {
+    "titre": "Learn A Little More Every Night",
+    "blocs": [
+     {
+      "p": "Understanding builds on itself: every idea you already know gives new ones something to attach to. The wider your general knowledge, the faster a new topic starts to make sense."
+     },
+     {
+      "p": "Grow it one evening at a time, like a training session: one short lesson before bed, on a subject you know little about."
+     },
+     {
+      "image": "sophia"
+     },
+     {
+      "p": "Sophia makes this easy: one short lesson a night, on a different subject each time."
+     }
+    ]
+   },
+   "fr": {
+    "titre": "Apprends un peu plus chaque soir",
+    "blocs": [
+     {
+      "p": "La compréhension se nourrit d'elle-même : chaque idée que tu connais déjà donne aux nouvelles un point d'accroche. Plus ta culture générale est large, plus vite un nouveau sujet prend sens."
+     },
+     {
+      "p": "Fais-la grandir un soir après l'autre, comme une séance d'entraînement : une courte leçon avant de dormir, sur un sujet que tu connais mal."
+     },
+     {
+      "image": "sophia"
+     },
+     {
+      "p": "Sophia rend ça facile : une courte leçon par soir, sur un sujet différent à chaque fois."
+     }
+    ]
+   },
+   "es": {
+    "titre": "Aprende un poco más cada noche",
+    "blocs": [
+     {
+      "p": "La comprensión se alimenta de sí misma: cada idea que ya conoces les da a las nuevas un punto de enganche. Cuanto más amplia es tu cultura general, antes empieza a tener sentido un tema nuevo."
+     },
+     {
+      "p": "Hazla crecer noche a noche, como una sesión de entrenamiento: una lección corta antes de dormir, sobre un tema que conoces poco."
+     },
+     {
+      "image": "sophia"
+     },
+     {
+      "p": "Sophia lo pone fácil: una lección corta por noche, cada vez sobre un tema distinto."
+     }
+    ]
+   },
+   "es-419": {
+    "titre": "Aprende un poco más cada noche",
+    "blocs": [
+     {
+      "p": "La comprensión se alimenta de sí misma: cada idea que ya conoces les da a las nuevas un punto de conexión. Entre más amplia es tu cultura general, más rápido empieza a tener sentido un tema nuevo."
+     },
+     {
+      "p": "Hazla crecer noche tras noche, como una sesión de entrenamiento: una lección corta antes de dormir, sobre un tema que conoces poco."
+     },
+     {
+      "image": "sophia"
+     },
+     {
+      "p": "Sophia lo hace fácil: una lección corta cada noche, sobre un tema diferente cada vez."
+     }
+    ]
+   },
+   "it": {
+    "titre": "Impara un po' di più ogni sera",
+    "blocs": [
+     {
+      "p": "La comprensione si alimenta da sé: ogni idea che conosci già offre alle nuove un aggancio. Più ampia è la tua cultura generale, prima un argomento nuovo comincia ad avere senso."
+     },
+     {
+      "p": "Falla crescere una sera alla volta, come un allenamento: una breve lezione prima di dormire, su un argomento che conosci poco."
+     },
+     {
+      "image": "sophia"
+     },
+     {
+      "p": "Sophia lo rende facile: una breve lezione a sera, ogni volta su un argomento diverso."
+     }
+    ]
+   },
+   "tr": {
+    "titre": "Her akşam biraz daha öğren",
+    "blocs": [
+     {
+      "p": "Anlamak kendi kendini besler: zaten bildiğin her fikir, yenilere tutunacak bir yer verir. Genel kültürün ne kadar geniş olursa, yeni bir konu o kadar çabuk anlam kazanır."
+     },
+     {
+      "p": "Onu her akşam bir antrenman gibi büyüt: yatmadan önce, az bildiğin bir konuda kısa bir ders."
+     },
+     {
+      "image": "sophia"
+     },
+     {
+      "p": "Sophia bunu kolaylaştırıyor: her gece kısa bir ders, her seferinde farklı bir konuda."
+     }
+    ]
+   },
+   "pt-BR": {
+    "titre": "Aprenda um pouco mais toda noite",
+    "blocs": [
+     {
+      "p": "A compreensão se alimenta de si mesma: cada ideia que você já conhece dá às novas um ponto de apoio. Quanto mais ampla sua cultura geral, mais rápido um assunto novo começa a fazer sentido."
+     },
+     {
+      "p": "Faça ela crescer uma noite de cada vez, como um treino: uma lição curta antes de dormir, num assunto que você conhece pouco."
+     },
+     {
+      "image": "sophia"
+     },
+     {
+      "p": "A Sophia facilita isso: uma lição curta por noite, cada vez sobre um assunto diferente."
+     }
+    ]
+   },
+   "sl": {
+    "titre": "Vsak večer se nauči malo več",
+    "blocs": [
+     {
+      "p": "Razumevanje se hrani samo s sabo: vsaka zamisel, ki jo že poznaš, novim ponudi oprijemališče. Širša ko je tvoja splošna razgledanost, prej nova tema dobi smisel."
+     },
+     {
+      "p": "Gradi jo večer za večerom, kot trening: kratka lekcija pred spanjem, o temi, ki je slabo poznaš."
+     },
+     {
+      "image": "sophia"
+     },
+     {
+      "p": "Sophia to olajša: ena kratka lekcija na večer, vsakič o drugi temi."
+     }
+    ]
+   },
+   "hr": {
+    "titre": "Svake večeri nauči malo više",
+    "blocs": [
+     {
+      "p": "Razumijevanje se hrani samo sobom: svaka ideja koju već znaš daje novima uporište. Što je šire tvoje opće znanje, to brže nova tema počinje imati smisla."
+     },
+     {
+      "p": "Gradi ga večer po večer, kao trening: kratka lekcija prije spavanja, o temi koju slabo poznaješ."
+     },
+     {
+      "image": "sophia"
+     },
+     {
+      "p": "Sophia to olakšava: jedna kratka lekcija navečer, svaki put o drugoj temi."
+     }
+    ]
+   },
+   "de": {
+    "titre": "Lerne jeden Abend etwas mehr",
+    "blocs": [
+     {
+      "p": "Verständnis nährt sich selbst: Jede Idee, die du schon kennst, gibt neuen einen Anknüpfungspunkt. Je breiter dein Allgemeinwissen, desto schneller ergibt ein neues Thema Sinn."
+     },
+     {
+      "p": "Bau es Abend für Abend auf, wie eine Trainingseinheit: eine kurze Lektion vor dem Schlafen, zu einem Thema, das du kaum kennst."
+     },
+     {
+      "image": "sophia"
+     },
+     {
+      "p": "Sophia macht es leicht: eine kurze Lektion pro Abend, jedes Mal zu einem anderen Thema."
+     }
+    ]
+   },
+   "hu": {
+    "titre": "Tanulj egy kicsivel többet minden este",
+    "blocs": [
+     {
+      "p": "A megértés önmagából táplálkozik: minden gondolat, amit már ismersz, kapaszkodót ad az újaknak. Minél szélesebb az általános műveltséged, annál hamarabb kap értelmet egy új téma."
+     },
+     {
+      "p": "Építsd estéről estére, mint egy edzést: egy rövid lecke lefekvés előtt, egy olyan témáról, amit alig ismersz."
+     },
+     {
+      "image": "sophia"
+     },
+     {
+      "p": "A Sophia ezt könnyűvé teszi: egy rövid lecke esténként, mindig más témáról."
+     }
+    ]
+   }
+  },
+  {
+   "type": "contenu",
+   "en": {
+    "titre": "Draw A Simple Model",
+    "blocs": [
+     {
+      "p": "A simple picture of how something works helps you use it, not just recall it. In a series of physics studies, students given a simple illustrated model of the system solved new problems much better than students who read the text alone."
+     },
+     {
+      "image": "images/irm-activite.jpg"
+     },
+     {
+      "p": "Sketch boxes and arrows, or compare it to something familiar. Then explain it to a friend without your notes: teaching what you just learned beats re-reading it."
+     }
+    ]
+   },
+   "fr": {
+    "titre": "Dessine un modèle simple",
+    "blocs": [
+     {
+      "p": "Une image simple de comment marche une chose aide à s'en servir, pas seulement à s'en souvenir. Dans une série d'études en physique, les étudiants qui recevaient un modèle illustré simple du système résolvaient bien mieux de nouveaux problèmes que ceux qui lisaient le texte seul."
+     },
+     {
+      "image": "images/irm-activite.jpg"
+     },
+     {
+      "p": "Trace des cases et des flèches, ou compare avec quelque chose de familier. Puis explique-le à un ami sans tes notes : enseigner ce que tu viens d'apprendre vaut mieux que le relire."
+     }
+    ]
+   },
+   "es": {
+    "titre": "Dibuja un modelo sencillo",
+    "blocs": [
+     {
+      "p": "Una imagen sencilla de cómo funciona algo te ayuda a usarlo, no solo a recordarlo. En una serie de estudios de física, los estudiantes que recibían un modelo ilustrado sencillo del sistema resolvían problemas nuevos mucho mejor que quienes solo leían el texto."
+     },
+     {
+      "image": "images/irm-activite.jpg"
+     },
+     {
+      "p": "Dibuja cajas y flechas, o compáralo con algo conocido. Luego explícaselo a un amigo sin tus apuntes: enseñar lo que acabas de aprender gana a releerlo."
+     }
+    ]
+   },
+   "es-419": {
+    "titre": "Dibuja un modelo sencillo",
+    "blocs": [
+     {
+      "p": "Una imagen sencilla de cómo funciona algo te ayuda a usarlo, no solo a recordarlo. En una serie de estudios de física, los estudiantes que recibían un modelo ilustrado sencillo del sistema resolvían problemas nuevos mucho mejor que quienes solo leían el texto."
+     },
+     {
+      "image": "images/irm-activite.jpg"
+     },
+     {
+      "p": "Dibuja cajas y flechas, o compáralo con algo conocido. Luego explícaselo a un amigo sin tus apuntes: enseñar lo que acabas de aprender le gana a volver a leerlo."
+     }
+    ]
+   },
+   "it": {
+    "titre": "Disegna un modello semplice",
+    "blocs": [
+     {
+      "p": "Un'immagine semplice di come funziona qualcosa ti aiuta a usarla, non solo a ricordarla. In una serie di studi di fisica, gli studenti che ricevevano un semplice modello illustrato del sistema risolvevano nuovi problemi molto meglio di chi leggeva solo il testo."
+     },
+     {
+      "image": "images/irm-activite.jpg"
+     },
+     {
+      "p": "Disegna riquadri e frecce, o paragonalo a qualcosa di familiare. Poi spiegalo a un amico senza appunti: insegnare ciò che hai appena imparato batte rileggerlo."
+     }
+    ]
+   },
+   "tr": {
+    "titre": "Basit bir model çiz",
+    "blocs": [
+     {
+      "p": "Bir şeyin nasıl çalıştığına dair basit bir resim, onu sadece hatırlamana değil kullanmana da yardım eder. Bir dizi fizik çalışmasında sistemin basit, resimli bir modelini alan öğrenciler, yeni problemleri yalnızca metni okuyanlardan çok daha iyi çözdü."
+     },
+     {
+      "image": "images/irm-activite.jpg"
+     },
+     {
+      "p": "Kutular ve oklar çiz ya da tanıdık bir şeye benzet. Sonra notlarına bakmadan bir arkadaşına anlat: yeni öğrendiğini öğretmek, yeniden okumaktan daha etkilidir."
+     }
+    ]
+   },
+   "pt-BR": {
+    "titre": "Desenhe um modelo simples",
+    "blocs": [
+     {
+      "p": "Uma imagem simples de como algo funciona ajuda você a usar aquilo, não só a lembrar. Numa série de estudos de física, alunos que recebiam um modelo ilustrado simples do sistema resolviam problemas novos muito melhor do que quem só lia o texto."
+     },
+     {
+      "image": "images/irm-activite.jpg"
+     },
+     {
+      "p": "Desenhe caixas e setas, ou compare com algo conhecido. Depois explique para um amigo sem suas anotações: ensinar o que acabou de aprender vence reler."
+     }
+    ]
+   },
+   "sl": {
+    "titre": "Nariši preprost model",
+    "blocs": [
+     {
+      "p": "Preprosta slika, kako nekaj deluje, ti pomaga to uporabiti, ne le zapomniti. V vrsti raziskav iz fizike so študenti, ki so dobili preprost ilustriran model sistema, nove naloge reševali veliko bolje od tistih, ki so brali samo besedilo."
+     },
+     {
+      "image": "images/irm-activite.jpg"
+     },
+     {
+      "p": "Nariši okvirje in puščice ali primerjaj z nečim znanim. Nato to razloži prijatelju brez zapiskov: poučevati, kar si se pravkar naučil, je boljše od ponovnega branja."
+     }
+    ]
+   },
+   "hr": {
+    "titre": "Nacrtaj jednostavan model",
+    "blocs": [
+     {
+      "p": "Jednostavna slika kako nešto radi pomaže ti da to koristiš, a ne samo zapamtiš. U nizu istraživanja iz fizike studenti koji su dobili jednostavan ilustrirani model sustava rješavali su nove zadatke mnogo bolje od onih koji su čitali samo tekst."
+     },
+     {
+      "image": "images/irm-activite.jpg"
+     },
+     {
+      "p": "Nacrtaj kućice i strelice ili usporedi s nečim poznatim. Zatim to objasni prijatelju bez bilješki: poučavati ono što si upravo naučio bolje je od ponovnog čitanja."
+     }
+    ]
+   },
+   "de": {
+    "titre": "Zeichne ein einfaches Modell",
+    "blocs": [
+     {
+      "p": "Ein einfaches Bild davon, wie etwas funktioniert, hilft dir, es anzuwenden, nicht nur, es zu behalten. In einer Reihe von Physikstudien lösten Studierende mit einem einfachen bebilderten Modell des Systems neue Aufgaben viel besser als jene, die nur den Text lasen."
+     },
+     {
+      "image": "images/irm-activite.jpg"
+     },
+     {
+      "p": "Zeichne Kästchen und Pfeile oder vergleiche es mit etwas Vertrautem. Dann erklär es einem Freund ohne Notizen: Gerade Gelerntes zu lehren schlägt erneutes Lesen."
+     }
+    ]
+   },
+   "hu": {
+    "titre": "Rajzolj egyszerű modellt",
+    "blocs": [
+     {
+      "p": "Egy egyszerű kép arról, hogyan működik valami, abban segít, hogy használni tudd, ne csak felidézni. Fizikai vizsgálatok sorában azok a diákok, akik egyszerű, illusztrált modellt kaptak a rendszerről, sokkal jobban oldották meg az új feladatokat, mint akik csak a szöveget olvasták."
+     },
+     {
+      "image": "images/irm-activite.jpg"
+     },
+     {
+      "p": "Rajzolj dobozokat és nyilakat, vagy hasonlítsd valami ismerőshöz. Aztán magyarázd el egy barátodnak jegyzetek nélkül: tanítani azt, amit épp megtanultál, többet ér, mint újraolvasni."
+     }
+    ]
+   }
+  }
+ ]
+}

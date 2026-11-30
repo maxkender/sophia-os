@@ -14,7 +14,13 @@
   "es": "Cómo tus hábitos de scroll revelan lo que tus ojos se pierden",
   "pt-BR": "Como seus hábitos de rolagem revelam o que seus olhos estão perdendo",
   "nl": "Hoe je scrollgewoontes verraden wat je ogen missen",
-  "pl": "Jak twoje nawyki scrollowania zdradzają, co umyka twoim oczom"
+  "pl": "Jak twoje nawyki scrollowania zdradzają, co umyka twoim oczom",
+  "tr": "Kaydırma alışkanlıkların gözlerinin neyi kaçırdığını gösteriyor",
+  "sr": "Kako tvoje navike skrolovanja otkrivaju šta tvoje oči propuštaju",
+  "cs": "Jak tvoje scrollování prozrazuje, co tvým očím uniká",
+  "ro": "Ce dezvăluie obiceiul tău de scroll despre ce le scapă ochilor tăi",
+  "hu": "Mit árulnak el a görgetési szokásaid arról, mit nem lát a szemed",
+  "lv": "Kā tavi skrollēšanas ieradumi atklāj, ko tavas acis palaiž garām"
  },
  "legendes": {
   "en": "which one is you? 🫣\n#art #paintings #arthistory #screentime #slowliving",
@@ -24,7 +30,13 @@
   "es": "¿cuál eres tú? 🫣\n#arte #pintura #historiadelarte #tiempodepantalla #slowliving",
   "pt-BR": "qual é você? 🫣\n#arte #pintura #historiadaarte #tempodetela #slowliving",
   "nl": "welke ben jij? 🫣\n#kunst #schilderijen #kunstgeschiedenis #schermtijd #slowliving",
-  "pl": "który to ty? 🫣\n#sztuka #malarstwo #historiasztuki #czasprzedekranem #slowliving"
+  "pl": "który to ty? 🫣\n#sztuka #malarstwo #historiasztuki #czasprzedekranem #slowliving",
+  "tr": "sen hangisisin? 🫣\n#sanat #tablolar #sanattarihi #ekransüresi #slowliving",
+  "sr": "šta je od ovoga tvoje? 🫣\n#umetnost #slike #istorijaumetnosti #vremeekrana #slowliving",
+  "cs": "co z toho jsi ty? 🫣\n#umění #obrazy #dějinyumění #časnamobilu #slowliving",
+  "ro": "care dintre ele ești tu? 🫣\n#artă #picturi #istoriaartei #timpullaecran #slowliving",
+  "hu": "te melyik vagy? 🫣\n#művészet #festmények #művészettörténet #képernyőidő #slowliving",
+  "lv": "kurš no šiem ir par tevi? 🫣\n#māksla #gleznas #mākslasvēsture #ekrānalaiks #slowliving"
  },
  "musique": {
   "titre": "original sound (ibreathemusicallday)",
@@ -153,6 +165,24 @@
    },
    "pl": {
     "titre": "Jak twoje nawyki scrollowania zdradzają, {co umyka twoim oczom}"
+   },
+   "tr": {
+    "titre": "Kaydırma alışkanlıkların {gözlerinin neyi kaçırdığını} gösteriyor"
+   },
+   "sr": {
+    "titre": "Kako tvoje navike skrolovanja otkrivaju {šta tvoje oči propuštaju}"
+   },
+   "cs": {
+    "titre": "Jak tvoje scrollování prozrazuje, {co tvým očím uniká}"
+   },
+   "ro": {
+    "titre": "Ce dezvăluie obiceiul tău de scroll despre {ce le scapă ochilor tăi}"
+   },
+   "hu": {
+    "titre": "Mit árulnak el a görgetési szokásaid arról, {mit nem lát a szemed}"
+   },
+   "lv": {
+    "titre": "Kā tavi skrollēšanas ieradumi atklāj, {ko tavas acis palaiž garām}"
    }
   },
   {
@@ -189,6 +219,30 @@
    "pl": {
     "titre": "Jeśli pomijasz każdy film po dwóch sekundach",
     "texte": "Twoje oczy przegapiają to, co pomiędzy. Degas namalował lekcję baletu, ale większość tancerek nie tańczy: czekają, rozciągają się, wiercą się. Prawdziwe chwile to te powolne."
+   },
+   "tr": {
+    "titre": "Her videoyu iki saniyede geçiyorsan",
+    "texte": "Gözlerin aradaki anları kaçırıyor. Degas bir bale dersi resmetti ama dansçıların çoğu dans etmiyor: bekliyor, esniyor, kıpırdanıyor. Asıl anlar yavaş olanlar."
+   },
+   "sr": {
+    "titre": "Ako preskočiš svaki video posle dve sekunde",
+    "texte": "Tvoje oči propuštaju ono između. Dega je naslikao čas baleta, ali većina balerina ne pleše: čekaju, istežu se, vrpolje se. Pravi trenuci su oni spori."
+   },
+   "cs": {
+    "titre": "Pokud každé video přeskočíš po dvou vteřinách",
+    "texte": "Tvým očím uniká to mezi tím. Degas namaloval baletní hodinu, ale většina tanečnic netančí: čekají, protahují se, ošívají se. Skutečné chvíle jsou ty pomalé."
+   },
+   "ro": {
+    "titre": "Dacă sari peste orice video după două secunde",
+    "texte": "Ochilor tăi le scapă ce e la mijloc. Degas a pictat o oră de balet, dar majoritatea dansatoarelor nu dansează: așteaptă, se întind, se foiesc. Momentele adevărate sunt cele lente."
+   },
+   "hu": {
+    "titre": "Ha két másodperc után minden videót átugrasz",
+    "texte": "A szemed lemarad a köztes pillanatokról. Degas balettórát festett, de a táncosok többsége nem táncol: várnak, nyújtanak, fészkelődnek. Az igazi pillanatok a lassúak."
+   },
+   "lv": {
+    "titre": "Ja izlaid katru video pēc divām sekundēm",
+    "texte": "Tavas acis palaiž garām starpbrīžus. Dega gleznoja baleta nodarbību, bet lielākā daļa dejotāju nedejo: viņas gaida, staipās, grozās. Īstie mirkļi ir lēnie."
    }
   },
   {
@@ -225,6 +279,30 @@
    "pl": {
     "titre": "Jeśli nigdy nie odrywasz wzroku od telefonu",
     "texte": "Twoje oczy przegapiają niebo. Van Gogh namalował je tymi samymi grubymi, falującymi pociągnięciami co drzewa oliwne, jakby cały dzień oddychał."
+   },
+   "tr": {
+    "titre": "Telefonundan hiç başını kaldırmıyorsan",
+    "texte": "Gözlerin gökyüzünü kaçırıyor. Van Gogh onu zeytin ağaçlarıyla aynı kalın, kıvrımlı fırça darbeleriyle boyadı, sanki bütün gün nefes alıyormuş gibi."
+   },
+   "sr": {
+    "titre": "Ako nikad ne podigneš pogled s telefona",
+    "texte": "Tvoje oči propuštaju nebo. Van Gog ga je slikao istim gustim, uvijenim potezima kao maslinjake, kao da ceo dan diše."
+   },
+   "cs": {
+    "titre": "Pokud nikdy nezvedneš oči od mobilu",
+    "texte": "Tvým očím uniká nebe. Van Gogh ho maloval stejnými hustými, stočenými tahy jako olivovníky, jako by celý den dýchal."
+   },
+   "ro": {
+    "titre": "Dacă nu ridici niciodată ochii din telefon",
+    "texte": "Ochilor tăi le scapă cerul. Van Gogh l-a pictat cu aceleași tușe groase și răsucite ca pe măslini, de parcă toată ziua ar respira."
+   },
+   "hu": {
+    "titre": "Ha sosem nézel fel a telefonodból",
+    "texte": "A szemed lemarad az égről. Van Gogh ugyanolyan vastag, kunkorodó ecsetvonásokkal festette, mint az olajfákat, mintha az egész nap lélegezne."
+   },
+   "lv": {
+    "titre": "Ja nekad nepacel acis no telefona",
+    "texte": "Tavas acis palaiž garām debesis. Van Gogs tās gleznoja ar tiem pašiem biezajiem, cirtainajiem triepieniem kā olīvkokus, it kā visa diena elpotu."
    }
   },
   {
@@ -261,6 +339,30 @@
    "pl": {
     "titre": "Jeśli widzisz tylko całość",
     "texte": "Twoje oczy przegapiają małe historie. Canaletto wypełnił ten plac maleńkimi ludźmi. Codziennie oglądam jeden obraz w aplikacji Artura, a teraz wszędzie dostrzegam szczegóły."
+   },
+   "tr": {
+    "titre": "Sadece büyük resmi görüyorsan",
+    "texte": "Gözlerin küçük hikâyeleri kaçırıyor. Canaletto bu meydanı minicik insanlarla doldurdu. Artura'da her gün bir tabloya bakıyorum, artık her yerde detay yakalıyorum."
+   },
+   "sr": {
+    "titre": "Ako vidiš samo celu sliku",
+    "texte": "Tvoje oči propuštaju male priče. Kanaleto je ovaj trg ispunio sićušnim ljudima. Svaki dan gledam jednu sliku u aplikaciji Artura i sada svuda primećujem detalje."
+   },
+   "cs": {
+    "titre": "Pokud vidíš jen celek",
+    "texte": "Tvým očím unikají malé příběhy. Canaletto zaplnil tohle náměstí drobnými lidmi. Každý den si v aplikaci Artura prohlížím jeden obraz a teď si všímám detailů všude."
+   },
+   "ro": {
+    "titre": "Dacă vezi doar imaginea de ansamblu",
+    "texte": "Ochilor tăi le scapă poveștile mici. Canaletto a umplut piața asta cu oameni minusculi. Mă uit la un tablou pe zi pe Artura și acum văd detalii peste tot."
+   },
+   "hu": {
+    "titre": "Ha csak a nagy egészet látod",
+    "texte": "A szemed lemarad a kis történetekről. Canaletto apró emberekkel töltötte meg ezt a teret. Az Artura alkalmazásban naponta nézek egy festményt, és már mindenhol látom a részleteket."
+   },
+   "lv": {
+    "titre": "Ja redzi tikai kopainu",
+    "texte": "Tavas acis palaiž garām mazos stāstus. Kanaleto piepildīja šo laukumu ar sīkiem cilvēciņiem. Katru dienu lietotnē Artura aplūkoju vienu gleznu, un tagad visur pamanu detaļas."
    }
   },
   {
@@ -297,6 +399,30 @@
    "pl": {
     "titre": "Jeśli zawsze musi coś grać w tle",
     "texte": "Twoje oczy przegapiają ciszę. Kobieta otwiera okno, a resztę robi światło. Vermeer sprawia, że ciszę można zobaczyć."
+   },
+   "tr": {
+    "titre": "Hep arkada bir şey çalması gerekiyorsa",
+    "texte": "Gözlerin sessizliği kaçırıyor. Bir kadın pencereyi açıyor, gerisini ışık hallediyor. Vermeer sessizliği gerçekten görünür kılıyor."
+   },
+   "sr": {
+    "titre": "Ako ti uvek nešto mora da svira",
+    "texte": "Tvoje oči propuštaju tišinu. Žena otvara prozor, a svetlo radi ostalo. Vermer od tišine pravi nešto što zaista možeš da vidiš."
+   },
+   "cs": {
+    "titre": "Pokud ti pořád musí něco hrát",
+    "texte": "Tvým očím uniká ticho. Žena otevře okno a světlo udělá zbytek. Vermeer z ticha dělá něco, co doopravdy vidíš."
+   },
+   "ro": {
+    "titre": "Dacă ai mereu nevoie de ceva pe fundal",
+    "texte": "Ochilor tăi le scapă liniștea. O femeie deschide o fereastră și lumina face restul. Vermeer face din liniște ceva ce chiar poți vedea."
+   },
+   "hu": {
+    "titre": "Ha mindig szólnia kell valaminek",
+    "texte": "A szemed lemarad a csendről. Egy nő ablakot nyit, a többit elvégzi a fény. Vermeernél a csend olyasmi, amit tényleg látni lehet."
+   },
+   "lv": {
+    "titre": "Ja tev vienmēr kaut kam jāskan fonā",
+    "texte": "Tavas acis palaiž garām klusumu. Sieviete atver logu, un pārējo izdara gaisma. Vermērs klusumu padara par kaut ko, ko tiešām var redzēt."
    }
   }
  ]

@@ -60,7 +60,9 @@ const images = post.slides.flatMap(photosSlide);
 for (const [i, s] of post.slides.entries()) {
   if (s.type === "couverture") {
     // Depuis le 27/11 (Adrien) : jamais d'image IA ; une vraie photo de musée de la banque de l'OS (npm run photos).
-    if (!s.image.startsWith("images/banque/")) throw new Error(`${id} : la photo de couverture vient de la banque de l'OS (images/banque/, npm run photos), jamais d'une image IA`);
+    // Ou une vraie photo de musée prise sur Pinterest (Apify, autorisé par Adrien le 27/11), son épingle notée dans `pinterest` du post.
+    if (!s.image.startsWith("images/banque/") && !s.image.startsWith("images/pinterest/")) throw new Error(`${id} : la photo de couverture vient de la banque de l'OS (images/banque/) ou de Pinterest (images/pinterest/), jamais d'une image IA`);
+    if (s.image.startsWith("images/pinterest/") && !post.pinterest?.[s.image]) throw new Error(`${id} : photo Pinterest sans son épingle (\`pinterest\` du post) : ${s.image}`);
     if (s.image.startsWith("images/banque/") && !post.banque?.[s.image]) throw new Error(`${id} : photo de la banque sans id (\`banque\` du post) : ${s.image}`);
   } else {
     if (!s.image.startsWith("images/oeuvres/")) throw new Error(`${id} slide ${i + 1} : un tableau vient de images/oeuvres/ (npm run oeuvre), jamais généré`);

@@ -1,0 +1,479 @@
+{
+  "id": "ch-013",
+  "type_bleo": "full_test",
+  "source": {
+    "url": "https://www.tiktok.com/@charl.focus/photo/7706621727106682144",
+    "vues": 403900,
+    "publie_le": "2026-11-10",
+    "accroche": "cómo arreglar tu DOPAMINA"
+  },
+  "titre": {
+    "es": "cómo volver a aburrirte (según la neurociencia)",
+    "fr": "comment réapprendre à t'ennuyer (selon les neurosciences)",
+    "it": "come tornare ad annoiarti (secondo le neuroscienze)",
+    "pt-BR": "como voltar a se entediar (segundo a neurociência)",
+    "de": "so lernst du wieder langeweile (laut neurowissenschaft)",
+    "ro": "cum să te mai plictisești (după neuroștiință)",
+    "hu": "hogyan tanulj meg újra unatkozni (az idegtudomány szerint)",
+    "es-419": "cómo volver a aburrirte (según la neurociencia)"
+  },
+  "legendes": {
+    "es": "#aburrimiento #creatividad #detox #mente #productividad",
+    "fr": "#ennui #creativite #detox #mental #productivite",
+    "it": "#noia #creativita #detox #mente #produttivita",
+    "pt-BR": "#tedio #criatividade #detox #mente #produtividade",
+    "de": "#langeweile #kreativitaet #detox #kopf #produktivitaet",
+    "ro": "#plictiseala #creativitate #detox #minte #productivitate",
+    "hu": "#unalom #kreativitas #detox #elme #produktivitas",
+    "es-419": "#aburrimiento #creatividad #detox #mente #productividad"
+  },
+  "musique": {
+    "titre": "Restless (Instrumental)",
+    "url": "https://www.tiktok.com/music/restless-instrumental-7569170629427529744"
+  },
+  "notes": "Full test (jauge du 29/11 : 2 full tests sur 4, boîte vide) : accroche jamais faite chez nous, sa famille « cómo … tu / MOT CLÉ ». Faits vérifiés : Wilson et al. (2014, Science, université de Virginie) : seuls 15 minutes avec leurs pensées, 12 hommes sur 18 (environ deux sur trois) et 6 femmes sur 24 (une sur quatre) se sont donné au moins une petite décharge ; Mann et Cairns (2014, Creativity Research Journal, University of Central Lancashire) : après avoir recopié des numéros d'annuaire, plus d'usages créatifs pour un gobelet en plastique ; Baird et al. (2012, Psychological Science, UC Santa Barbara) : une tâche facile pendant la pause améliore la solution d'un problème créatif repris ensuite. Rien de médical. Slide Sophia (4) : LOGO, cta A. Images : 3 IRM Seedream (0,09 $), le reste de @charl.focus ; la slide Sophia sans visage (une main et un livre).",
+  "slides": [
+    {
+      "type": "couverture",
+      "photos": [
+        {
+          "image": "images/photos/s13-irm.jpg"
+        },
+        {
+          "image": "images/photos/c-7706258701463653664-1-couv5.jpg"
+        },
+        {
+          "image": "images/photos/s13-cerveau.jpg"
+        },
+        {
+          "image": "images/photos/c-7707724200571604256-1-couv0.jpg"
+        },
+        {
+          "image": "images/photos/s13-coupes.jpg"
+        },
+        {
+          "image": "images/photos/c-7711690523773291798-1-couv3.jpg"
+        }
+      ],
+      "es": {
+        "haut": "cómo volver a",
+        "mot": "ABURRIRTE",
+        "note": "(según la neurociencia)"
+      },
+      "fr": {
+        "haut": "comment réapprendre à",
+        "mot": "T'ENNUYER",
+        "note": "(selon les neurosciences)"
+      },
+      "it": {
+        "haut": "come tornare ad",
+        "mot": "ANNOIARTI",
+        "note": "(secondo le neuroscienze)"
+      },
+      "pt-BR": {
+        "haut": "como voltar a",
+        "mot": "SE ENTEDIAR",
+        "note": "(segundo a neurociência)"
+      },
+      "de": {
+        "haut": "so lernst du wieder",
+        "mot": "LANGEWEILE",
+        "note": "(laut neurowissenschaft)"
+      },
+      "ro": {
+        "haut": "cum să te mai",
+        "mot": "PLICTISEȘTI",
+        "note": "(după neuroștiință)"
+      },
+      "hu": {
+        "haut": "hogyan tanulj meg újra",
+        "mot": "UNATKOZNI",
+        "note": "(az idegtudomány szerint)"
+      },
+      "es-419": {
+        "haut": "cómo volver a",
+        "mot": "ABURRIRTE",
+        "note": "(según la neurociencia)"
+      }
+    },
+    {
+      "type": "point",
+      "mise": "bas",
+      "photos": [
+        {
+          "image": "images/photos/c-7710656896583142678-2-p0.jpg"
+        },
+        {
+          "image": "images/photos/c-7709177328357641494-1-couv2.jpg"
+        }
+      ],
+      "es": {
+        "titre": "ya no te aburres.",
+        "paragraphes": [
+          "en cuanto hay un segundo libre, **sacas el móvil**: en la cola, en el ascensor, en el baño.",
+          "en 2014, en la universidad de virginia, dejaron a unas personas **15 minutos solas** con sus pensamientos y un botón que daba **una pequeña descarga**.",
+          "**dos de cada tres hombres** y una de cada cuatro mujeres prefirieron darse la descarga antes que **no hacer nada**."
+        ]
+      },
+      "fr": {
+        "titre": "tu ne t'ennuies plus.",
+        "paragraphes": [
+          "dès qu'il y a une seconde de libre, **tu sors ton téléphone**: dans la queue, dans l'ascenseur, aux toilettes.",
+          "en 2014, à l'université de virginie, on a laissé des gens **15 minutes seuls** avec leurs pensées et un bouton qui donnait **une petite décharge**.",
+          "**deux hommes sur trois** et une femme sur quatre ont préféré se donner la décharge plutôt que **ne rien faire**."
+        ]
+      },
+      "it": {
+        "titre": "non ti annoi più.",
+        "paragraphes": [
+          "appena c'è un secondo libero, **tiri fuori il telefono**: in fila, in ascensore, in bagno.",
+          "nel 2014, all'università della virginia, lasciarono alcune persone **15 minuti da sole** con i loro pensieri e un pulsante che dava **una piccola scossa**.",
+          "**due uomini su tre** e una donna su quattro preferirono darsi la scossa piuttosto che **non fare niente**."
+        ]
+      },
+      "pt-BR": {
+        "titre": "o tédio sumiu.",
+        "paragraphes": [
+          "é só ter um segundo livre que **você pega o celular**: na fila, no elevador, no banheiro.",
+          "em 2014, na universidade da virgínia, deixaram algumas pessoas **15 minutos sozinhas** com os próprios pensamentos e um botão que dava **um pequeno choque**.",
+          "**dois em cada três homens** e uma em cada quatro mulheres preferiram levar o choque a **não fazer nada**."
+        ]
+      },
+      "de": {
+        "titre": "du langweilst dich nie.",
+        "paragraphes": [
+          "sobald eine sekunde frei ist, **holst du das handy raus**: in der schlange, im aufzug, auf dem klo.",
+          "2014 ließ man an der university of virginia menschen **15 minuten allein** mit ihren gedanken und einem knopf, der **einen kleinen stromstoß** gab.",
+          "**zwei von drei männern** und eine von vier frauen gaben sich lieber den stoß, als **nichts zu tun**."
+        ]
+      },
+      "ro": {
+        "titre": "nu te mai plictisești.",
+        "paragraphes": [
+          "cum ai o secundă liberă, **scoți telefonul**: la coadă, în lift, la baie.",
+          "în 2014, la universitatea din virginia, au lăsat niște oameni **15 minute singuri** cu gândurile lor și un buton care dădea **un mic șoc electric**.",
+          "**doi din trei bărbați** și una din patru femei au preferat să-și dea șocul decât **să nu facă nimic**."
+        ]
+      },
+      "hu": {
+        "titre": "már nem unatkozol.",
+        "paragraphes": [
+          "amint van egy szabad másodperc, **előveszed a telefont**: a sorban, a liftben, a mosdóban.",
+          "2014-ben a virginiai egyetemen embereket hagytak **15 percre egyedül** a gondolataikkal és egy gombbal, amely **kis áramütést** adott.",
+          "**háromból két férfi** és négyből egy nő inkább megrázta magát, mint hogy **ne csináljon semmit**."
+        ]
+      },
+      "es-419": {
+        "titre": "ya no te aburres.",
+        "paragraphes": [
+          "en cuanto hay un segundo libre, **sacas el celular**: en la cola, en el ascensor, en el baño.",
+          "en 2014, en la universidad de virginia, dejaron a unas personas **15 minutos solas** con sus pensamientos y un botón que daba **una pequeña descarga**.",
+          "**dos de cada tres hombres** y una de cada cuatro mujeres prefirieron darse la descarga antes que **no hacer nada**."
+        ]
+      }
+    },
+    {
+      "type": "point",
+      "photos": [
+        {
+          "image": "images/photos/c-7709177328357641494-1-couv3.jpg"
+        },
+        {
+          "image": "images/photos/c-7709180798422813974-2-p1.jpg"
+        }
+      ],
+      "es": {
+        "titre": "aburrirse sirve",
+        "paragraphes": [
+          "en una universidad inglesa, unas personas hicieron algo **muy aburrido**: copiar números de una guía telefónica.",
+          "después, se les ocurrieron **más usos creativos** para un vaso de plástico que a las demás.",
+          "el aburrimiento empuja a tu cabeza a **buscar ideas propias**."
+        ]
+      },
+      "fr": {
+        "titre": "s'ennuyer sert",
+        "paragraphes": [
+          "dans une université anglaise, des gens ont fait un truc **très ennuyeux**: recopier des numéros d'un annuaire.",
+          "ensuite, ils ont trouvé **plus d'usages créatifs** pour un gobelet en plastique que les autres.",
+          "l'ennui pousse ta tête à **chercher ses propres idées**."
+        ]
+      },
+      "it": {
+        "titre": "annoiarsi serve",
+        "paragraphes": [
+          "in un'università inglese, alcune persone fecero una cosa **molto noiosa**: copiare numeri da un elenco telefonico.",
+          "dopo, trovarono **più usi creativi** per un bicchiere di plastica rispetto agli altri.",
+          "la noia spinge la testa a **cercare idee sue**."
+        ]
+      },
+      "pt-BR": {
+        "titre": "o tédio serve",
+        "paragraphes": [
+          "numa universidade inglesa, algumas pessoas fizeram algo **muito chato**: copiar números de uma lista telefônica.",
+          "depois, tiveram **mais ideias criativas** de uso pra um copo de plástico do que as outras.",
+          "o tédio empurra a cabeça a **buscar ideias próprias**."
+        ]
+      },
+      "de": {
+        "titre": "langeweile hilft",
+        "paragraphes": [
+          "an einer englischen uni machten menschen etwas **sehr langweiliges**: nummern aus einem telefonbuch abschreiben.",
+          "danach fielen ihnen **mehr kreative ideen** für einen plastikbecher ein als den anderen.",
+          "langeweile bringt deinen kopf dazu, **eigene ideen zu suchen**."
+        ]
+      },
+      "ro": {
+        "titre": "plictiseala ajută",
+        "paragraphes": [
+          "la o universitate din anglia, niște oameni au făcut ceva **foarte plictisitor**: au copiat numere dintr-o carte de telefon.",
+          "apoi au găsit **mai multe utilizări creative** pentru un pahar de plastic decât ceilalți.",
+          "plictiseala îți împinge mintea **să caute idei proprii**."
+        ]
+      },
+      "hu": {
+        "titre": "az unalom hasznos",
+        "paragraphes": [
+          "egy angol egyetemen emberek valami **nagyon unalmasat** csináltak: számokat másoltak ki egy telefonkönyvből.",
+          "utána **több kreatív ötletük** volt egy műanyag pohár felhasználására, mint a többieknek.",
+          "az unalom arra készteti a fejed, hogy **saját ötleteket keressen**."
+        ]
+      },
+      "es-419": {
+        "titre": "aburrirse sirve",
+        "paragraphes": [
+          "en una universidad inglesa, unas personas hicieron algo **muy aburrido**: copiar números de una guía telefónica.",
+          "después, se les ocurrieron **más usos creativos** para un vaso de plástico que a las demás.",
+          "el aburrimiento empuja a tu cabeza a **buscar ideas propias**."
+        ]
+      }
+    },
+    {
+      "type": "sophia",
+      "photos": [
+        {
+          "image": "images/photos/c-7707992236042079510-6-p0.jpg"
+        }
+      ],
+      "es": {
+        "titre": "elige qué entra",
+        "paragraphes": [
+          "no se trata de llenar cada hueco, sino de **elegir qué entra**.",
+          "yo cambié el primer scroll del día por **una lección corta en Sophia**: 10 minutos y un quiz al final.",
+          "después **dejo el móvil**. y el resto del trayecto, solo pienso."
+        ]
+      },
+      "fr": {
+        "titre": "choisis ce qui entre",
+        "paragraphes": [
+          "il ne s'agit pas de remplir chaque trou, mais de **choisir ce qui entre**.",
+          "j'ai remplacé le premier scroll de la journée par **une leçon courte sur Sophia**: 10 minutes et un quiz à la fin.",
+          "après, **je pose le téléphone**. et le reste du trajet, je pense."
+        ]
+      },
+      "it": {
+        "titre": "scegli cosa entra",
+        "paragraphes": [
+          "non si tratta di riempire ogni vuoto, ma di **scegliere cosa entra**.",
+          "ho sostituito il primo scroll della giornata con **una lezione breve su Sophia**: 10 minuti e un quiz alla fine.",
+          "poi **metto via il telefono**. e per il resto del tragitto penso."
+        ]
+      },
+      "pt-BR": {
+        "titre": "escolhe o que entra",
+        "paragraphes": [
+          "não é preencher cada espaço, é **escolher o que entra**.",
+          "eu troquei o primeiro scroll do dia por **uma lição curta no Sophia**: 10 minutos e um quiz no final.",
+          "depois **largo o celular**. e o resto do caminho, só penso."
+        ]
+      },
+      "de": {
+        "titre": "wähl, was reinkommt",
+        "paragraphes": [
+          "es geht nicht darum, jede lücke zu füllen, sondern **zu wählen, was reinkommt**.",
+          "ich habe das erste scrollen am tag gegen **eine kurze lektion in Sophia** getauscht: 10 minuten und ein quiz am ende.",
+          "danach **leg ich das handy weg**. und den rest der fahrt denke ich nur."
+        ]
+      },
+      "ro": {
+        "titre": "alege ce intră",
+        "paragraphes": [
+          "nu e vorba să umpli fiecare gol, ci **să alegi ce intră**.",
+          "am înlocuit primul scroll al zilei cu **o lecție scurtă în Sophia**: 10 minute și un quiz la final.",
+          "apoi **las telefonul**. iar restul drumului doar gândesc."
+        ]
+      },
+      "hu": {
+        "titre": "válaszd meg, mi kerül be",
+        "paragraphes": [
+          "nem az a cél, hogy minden rést kitölts, hanem hogy **megválaszd, mi kerül be**.",
+          "én a nap első görgetését **egy rövid leckére cseréltem a Sophia appban**: 10 perc és egy kvíz a végén.",
+          "utána **leteszem a telefont**. az út hátralévő részében csak gondolkodom."
+        ]
+      },
+      "es-419": {
+        "titre": "elige qué entra",
+        "paragraphes": [
+          "no se trata de llenar cada hueco, sino de **elegir qué entra**.",
+          "yo cambié el primer scroll del día por **una lección corta en Sophia**: 10 minutos y un quiz al final.",
+          "después **dejo el celular**. y el resto del trayecto, solo pienso."
+        ]
+      }
+    },
+    {
+      "type": "point",
+      "mise": "bas",
+      "photos": [
+        {
+          "image": "images/photos/c-7709177328357641494-1-couv1.jpg"
+        },
+        {
+          "image": "images/photos/c-7708847243444423969-1-couv2.jpg"
+        }
+      ],
+      "es": {
+        "titre": "deja vagar la mente.",
+        "paragraphes": [
+          "en 2012, en california, hacer **una tarea sencilla y sin pantalla** durante una pausa ayudó a resolver mejor un problema creativo después.",
+          "mientras tu mente divaga, **sigue trabajando** por debajo.",
+          "camina, friega, mira por la ventana: **sin auriculares**, aunque sea 10 minutos."
+        ]
+      },
+      "fr": {
+        "titre": "laisse-toi divaguer.",
+        "paragraphes": [
+          "en 2012, en californie, faire **une tâche simple et sans écran** pendant une pause a aidé à mieux résoudre un problème créatif ensuite.",
+          "pendant que ton esprit vagabonde, **il continue de travailler** en dessous.",
+          "marche, fais la vaisselle, regarde par la fenêtre: **sans écouteurs**, même 10 minutes."
+        ]
+      },
+      "it": {
+        "titre": "lascia vagare.",
+        "paragraphes": [
+          "nel 2012, in california, fare **un compito semplice e senza schermo** durante una pausa aiutò a risolvere meglio un problema creativo dopo.",
+          "mentre la mente vaga, **continua a lavorare** sotto.",
+          "cammina, lava i piatti, guarda fuori dalla finestra: **senza cuffie**, anche solo 10 minuti."
+        ]
+      },
+      "pt-BR": {
+        "titre": "deixa a mente vagar.",
+        "paragraphes": [
+          "em 2012, na califórnia, fazer **uma tarefa simples e sem tela** durante uma pausa ajudou a resolver melhor um problema criativo depois.",
+          "enquanto a mente vaga, **ela continua trabalhando** por baixo.",
+          "caminha, lava a louça, olha pela janela: **sem fone**, nem que seja 10 minutos."
+        ]
+      },
+      "de": {
+        "titre": "lass sie wandern.",
+        "paragraphes": [
+          "2012 half es in kalifornien, in einer pause **eine einfache aufgabe ohne bildschirm** zu machen, um danach ein kreatives problem besser zu lösen.",
+          "während dein kopf abschweift, **arbeitet er im hintergrund weiter**.",
+          "geh spazieren, spül ab, schau aus dem fenster: **ohne kopfhörer**, auch nur 10 minuten."
+        ]
+      },
+      "ro": {
+        "titre": "lasă mintea să zboare.",
+        "paragraphes": [
+          "în 2012, în california, **o sarcină simplă, fără ecran**, făcută în pauză a ajutat la rezolvarea mai bună a unei probleme creative.",
+          "cât mintea ta hoinărește, **lucrează în continuare** pe dedesubt.",
+          "mergi pe jos, spală vasele, privește pe geam: **fără căști**, măcar 10 minute."
+        ]
+      },
+      "hu": {
+        "titre": "hagyd kalandozni.",
+        "paragraphes": [
+          "2012-ben kaliforniában **egy egyszerű, képernyő nélküli feladat** a szünetben segített utána jobban megoldani egy kreatív problémát.",
+          "amíg az elméd kalandozik, **a háttérben tovább dolgozik**.",
+          "sétálj, mosogass, nézz ki az ablakon: **fülhallgató nélkül**, akár csak 10 percig."
+        ]
+      },
+      "es-419": {
+        "titre": "deja vagar la mente.",
+        "paragraphes": [
+          "en 2012, en california, hacer **una tarea sencilla y sin pantalla** durante una pausa ayudó a resolver mejor un problema creativo después.",
+          "mientras tu mente divaga, **sigue trabajando** por debajo.",
+          "camina, friega, mira por la ventana: **sin auriculares**, aunque sea 10 minutos."
+        ]
+      }
+    },
+    {
+      "type": "fin",
+      "photos": [
+        {
+          "image": "images/photos/c-7706258701463653664-6-p0.jpg"
+        }
+      ],
+      "es": {
+        "titre": "no es tiempo perdido.",
+        "paragraphes": [
+          "es cuando tu cabeza **por fin tiene sitio**.",
+          "dale ese hueco cada día y **mira lo que se le ocurre**.",
+          "¿cuál vas a probar primero? comenta el número.",
+          "guárdalo y **deja el móvil en la próxima cola**."
+        ]
+      },
+      "fr": {
+        "titre": "ce n'est pas du temps perdu.",
+        "paragraphes": [
+          "c'est quand ta tête **a enfin de la place**.",
+          "donne-lui ce vide chaque jour et **regarde ce qui lui vient**.",
+          "laquelle tu vas tester en premier? commente le numéro.",
+          "enregistre-le et **lâche ton téléphone dans la prochaine queue**."
+        ]
+      },
+      "it": {
+        "titre": "non è tempo perso.",
+        "paragraphes": [
+          "è quando la testa **ha finalmente spazio**.",
+          "dalle quel vuoto ogni giorno e **guarda cosa le viene in mente**.",
+          "quale provi per primo? scrivi il numero nei commenti.",
+          "salvalo e **lascia il telefono nella prossima fila**."
+        ]
+      },
+      "pt-BR": {
+        "titre": "tédio não é perder tempo.",
+        "paragraphes": [
+          "é quando a cabeça **finalmente tem espaço**.",
+          "dá esse espaço todo dia e **vê o que aparece**.",
+          "qual você vai testar primeiro? comenta o número.",
+          "salva e **larga o celular na próxima fila**."
+        ]
+      },
+      "de": {
+        "titre": "keine verlorene zeit.",
+        "paragraphes": [
+          "dann hat dein kopf **endlich platz**.",
+          "gib ihm jeden tag diese lücke und **schau, was ihm einfällt**.",
+          "welchen probierst du zuerst? kommentier die nummer.",
+          "speicher es und **lass das handy in der nächsten schlange stecken**."
+        ]
+      },
+      "ro": {
+        "titre": "plictiseala nu e timp pierdut.",
+        "paragraphes": [
+          "e momentul în care mintea ta **are în sfârșit loc**.",
+          "dă-i acest gol în fiecare zi și **vezi ce-i trece prin cap**.",
+          "pe care îl încerci primul? scrie numărul în comentarii.",
+          "salvează-l și **lasă telefonul la următoarea coadă**."
+        ]
+      },
+      "hu": {
+        "titre": "az unalom nem időpazarlás.",
+        "paragraphes": [
+          "ilyenkor van végre **hely a fejedben**.",
+          "add meg neki ezt a rést minden nap, és **nézd meg, mi jut eszébe**.",
+          "melyiket próbálod ki először? írd meg kommentben a számot.",
+          "mentsd el, és **hagyd a telefont a következő sorban**."
+        ]
+      },
+      "es-419": {
+        "titre": "no es tiempo perdido.",
+        "paragraphes": [
+          "es cuando tu cabeza **por fin tiene sitio**.",
+          "dale ese hueco cada día y **mira lo que se le ocurre**.",
+          "¿cuál vas a probar primero? comenta el número.",
+          "guárdalo y **deja el celular en la próxima cola**."
+        ]
+      }
+    }
+  ]
+}

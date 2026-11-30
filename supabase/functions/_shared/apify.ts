@@ -131,16 +131,34 @@ function mergeImageUrls(item: ApifyItem): string[] {
 }
 
 /**
+ * L'adresse à appeler pour télécharger un média : celle du scraper, avec notre
+ * token quand elle pointe vers le key-value store d'Apify.
+ *
+ * Depuis le 27/11 le scraper renvoie des adresses déjà signées
+ * (`…jpg?signature=…`). Coller `?token=…` derrière donnait
+ * `?signature=X?token=Y` : la signature devenait « X?token=Y », le token
+ * n'était plus lu, et Apify répondait 403 à CHAQUE image (tous les imports du
+ * 27 au 29/11). Le token s'ajoute donc comme un paramètre de plus, sans
+ * toucher à ceux qui sont là.
+ */
+export function urlMediaApify(url: string, token: string | null | undefined): string {
+  if (!token || !url.startsWith("https://api.apify.com/")) return url;
+  try {
+    const cible = new URL(url);
+    cible.searchParams.set("token", token);
+    return cible.toString();
+  } catch {
+    return `${url}${url.includes("?") ? "&" : "?"}token=${encodeURIComponent(token)}`;
+  }
+}
+
+/**
  * Les médias rapatriés par le scraper vivent dans le key-value store d'Apify,
  * qui répond 403 sans token et purge ses données après quelques jours. On les
  * télécharge donc pour les stocker chez nous.
  */
 export async function downloadMedia(url: string): Promise<Uint8Array> {
-  const token = Deno.env.get("APIFY_TOKEN");
-  const isApifyStore = url.startsWith("https://api.apify.com/");
-  const target = isApifyStore && token ? `${url}?token=${token}` : url;
-
-  const response = await fetch(target);
+  const response = await fetch(urlMediaApify(url, Deno.env.get("APIFY_TOKEN")));
   if (!response.ok) {
     throw new Error(`Téléchargement média ${response.status} (${url.slice(0, 80)})`);
   }

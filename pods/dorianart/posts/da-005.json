@@ -14,7 +14,13 @@
   "ro": "Icebergul hobby-urilor ADHD pentru iarnă",
   "cs": "Ledovec ADHD koníčků na zimu",
   "sr": "Santa leda ADHD hobija za zimu",
-  "el": "Το παγόβουνο των χόμπι ΔΕΠΥ για τον χειμώνα"
+  "el": "Το παγόβουνο των χόμπι ΔΕΠΥ για τον χειμώνα",
+  "it": "Iceberg degli hobby ADHD (per l'inverno)",
+  "de": "Eisberg der ADHS-Hobbys (für den Winter)",
+  "lv": "Aisbergs: ADHD hobiji (ziemai)",
+  "pt-BR": "Iceberg de hobbies TDAH (para o inverno)",
+  "sk": "Ľadovec ADHD koníčkov (na zimu)",
+  "hr": "Santa leda ADHD hobija (za zimu)"
  },
  "legendes": {
   "en": "#lockedin #adhdtiktok #hobbies #selfimprovement #iceberg",
@@ -24,7 +30,13 @@
   "ro": "#adhd #hobby #iceberg #dezvoltarepersonala #lockedin",
   "cs": "#adhd #konicky #ledovec #seberozvoj #lockedin",
   "sr": "#adhd #hobi #santaleda #samorazvoj #lockedin",
-  "el": "#δεπυ #χόμπι #παγόβουνο #αυτοβελτίωση #lockedin"
+  "el": "#δεπυ #χόμπι #παγόβουνο #αυτοβελτίωση #lockedin",
+  "it": "#adhd #hobby #iceberg #crescitapersonale #lockedin",
+  "de": "#adhs #hobbys #eisberg #selbstverbesserung #lockedin",
+  "lv": "#adhd #hobiji #aisbergs #pašattīstība #lockedin",
+  "pt-BR": "#tdah #hobbies #iceberg #desenvolvimentopessoal #lockedin",
+  "sk": "#adhd #konicky #ladovec #sebarozvoj #lockedin",
+  "hr": "#adhd #hobiji #santaleda #samorazvoj #lockedin"
  },
  "musique": {
   "titre": "original sound",
@@ -163,6 +175,36 @@
     "haut": "Παγόβουνο:",
     "bas": "χόμπι ΔΕΠΥ",
     "note": "*για τον χειμώνα"
+   },
+   "it": {
+    "haut": "Iceberg degli",
+    "bas": "hobby ADHD",
+    "note": "*per l'inverno"
+   },
+   "de": {
+    "haut": "Eisberg der",
+    "bas": "ADHS-Hobbys",
+    "note": "*für den Winter"
+   },
+   "lv": {
+    "haut": "Aisbergs:",
+    "bas": "ADHD hobiji",
+    "note": "*ziemai"
+   },
+   "pt-BR": {
+    "haut": "Iceberg de",
+    "bas": "hobbies TDAH",
+    "note": "*para o inverno"
+   },
+   "sk": {
+    "haut": "Ľadovec",
+    "bas": "ADHD koníčkov",
+    "note": "*na zimu"
+   },
+   "hr": {
+    "haut": "Santa leda",
+    "bas": "ADHD hobija",
+    "note": "*za zimu"
    }
   },
   {
@@ -670,6 +712,384 @@
      ]
     ],
     "question": "διαφωνείς;"
+   },
+   "it": {
+    "etages": [
+     [
+      {
+       "t": "degustare tè",
+       "image": "images/objets/tasse.png"
+      },
+      {
+       "t": "giochi di carte",
+       "image": "images/objets/carte-a-jouer.png"
+      },
+      {
+       "t": "xilografie",
+       "image": "images/objets/cerf-volant.png"
+      },
+      {
+       "t": "punto croce",
+       "image": "images/objets/abecedaire.png"
+      }
+     ],
+     [
+      {
+       "t": "guardare le stelle",
+       "image": "images/objets/astrolabe.png"
+      },
+      {
+       "t": "fotografia analogica",
+       "image": "images/objets/chambre-noire.png"
+      },
+      {
+       "t": "diario della natura",
+       "image": "images/objets/insectes.png"
+      },
+      {
+       "t": "dipingere ventagli",
+       "image": "images/objets/eventail.png"
+      }
+     ],
+     [
+      {
+       "t": "quadro del giorno (artura)",
+       "image": "artura"
+      },
+      {
+       "t": "calligrafia",
+       "image": "images/objets/manuscrit.png"
+      }
+     ],
+     [
+      {
+       "t": "storia del kimono",
+       "image": "images/objets/kimono.png"
+      }
+     ],
+     [
+      {
+       "t": "scritture antiche",
+       "image": "images/objets/tablette-cuneiforme.png"
+      }
+     ]
+    ],
+    "question": "non sei d'accordo?"
+   },
+   "de": {
+    "etages": [
+     [
+      {
+       "t": "Tee probieren",
+       "image": "images/objets/tasse.png"
+      },
+      {
+       "t": "Kartenspiele",
+       "image": "images/objets/carte-a-jouer.png"
+      },
+      {
+       "t": "Holzschnitte",
+       "image": "images/objets/cerf-volant.png"
+      },
+      {
+       "t": "Kreuzstich",
+       "image": "images/objets/abecedaire.png"
+      }
+     ],
+     [
+      {
+       "t": "Sterne beobachten",
+       "image": "images/objets/astrolabe.png"
+      },
+      {
+       "t": "analoge Fotografie",
+       "image": "images/objets/chambre-noire.png"
+      },
+      {
+       "t": "Natur zeichnen",
+       "image": "images/objets/insectes.png"
+      },
+      {
+       "t": "Fächer bemalen",
+       "image": "images/objets/eventail.png"
+      }
+     ],
+     [
+      {
+       "t": "ein Bild am Tag (artura)",
+       "image": "artura"
+      },
+      {
+       "t": "Kalligrafie",
+       "image": "images/objets/manuscrit.png"
+      }
+     ],
+     [
+      {
+       "t": "Kimonos",
+       "image": "images/objets/kimono.png"
+      }
+     ],
+     [
+      {
+       "t": "alte Schriften",
+       "image": "images/objets/tablette-cuneiforme.png"
+      }
+     ]
+    ],
+    "question": "Einspruch?"
+   },
+   "lv": {
+    "etages": [
+     [
+      {
+       "t": "tējas degustācija",
+       "image": "images/objets/tasse.png"
+      },
+      {
+       "t": "kāršu spēles",
+       "image": "images/objets/carte-a-jouer.png"
+      },
+      {
+       "t": "kokgriezumi",
+       "image": "images/objets/cerf-volant.png"
+      },
+      {
+       "t": "krustdūriens",
+       "image": "images/objets/abecedaire.png"
+      }
+     ],
+     [
+      {
+       "t": "zvaigžņu vērošana",
+       "image": "images/objets/astrolabe.png"
+      },
+      {
+       "t": "filmu fotogrāfija",
+       "image": "images/objets/chambre-noire.png"
+      },
+      {
+       "t": "dabas piezīmes",
+       "image": "images/objets/insectes.png"
+      },
+      {
+       "t": "vēdekļu gleznas",
+       "image": "images/objets/eventail.png"
+      }
+     ],
+     [
+      {
+       "t": "glezna dienā (artura)",
+       "image": "artura"
+      },
+      {
+       "t": "kaligrāfija",
+       "image": "images/objets/manuscrit.png"
+      }
+     ],
+     [
+      {
+       "t": "kimono vēsture",
+       "image": "images/objets/kimono.png"
+      }
+     ],
+     [
+      {
+       "t": "senās rakstības",
+       "image": "images/objets/tablette-cuneiforme.png"
+      }
+     ]
+    ],
+    "question": "nepiekrīti?"
+   },
+   "pt-BR": {
+    "etages": [
+     [
+      {
+       "t": "degustar chá",
+       "image": "images/objets/tasse.png"
+      },
+      {
+       "t": "jogos de cartas",
+       "image": "images/objets/carte-a-jouer.png"
+      },
+      {
+       "t": "xilogravuras",
+       "image": "images/objets/cerf-volant.png"
+      },
+      {
+       "t": "ponto cruz",
+       "image": "images/objets/abecedaire.png"
+      }
+     ],
+     [
+      {
+       "t": "observar estrelas",
+       "image": "images/objets/astrolabe.png"
+      },
+      {
+       "t": "fotografia analógica",
+       "image": "images/objets/chambre-noire.png"
+      },
+      {
+       "t": "diário da natureza",
+       "image": "images/objets/insectes.png"
+      },
+      {
+       "t": "pintar leques",
+       "image": "images/objets/eventail.png"
+      }
+     ],
+     [
+      {
+       "t": "pintura do dia (artura)",
+       "image": "artura"
+      },
+      {
+       "t": "caligrafia",
+       "image": "images/objets/manuscrit.png"
+      }
+     ],
+     [
+      {
+       "t": "história do quimono",
+       "image": "images/objets/kimono.png"
+      }
+     ],
+     [
+      {
+       "t": "escritas antigas",
+       "image": "images/objets/tablette-cuneiforme.png"
+      }
+     ]
+    ],
+    "question": "discorda?"
+   },
+   "sk": {
+    "etages": [
+     [
+      {
+       "t": "ochutnávanie čaju",
+       "image": "images/objets/tasse.png"
+      },
+      {
+       "t": "kartové hry",
+       "image": "images/objets/carte-a-jouer.png"
+      },
+      {
+       "t": "drevoryty",
+       "image": "images/objets/cerf-volant.png"
+      },
+      {
+       "t": "krížikový steh",
+       "image": "images/objets/abecedaire.png"
+      }
+     ],
+     [
+      {
+       "t": "pozorovanie hviezd",
+       "image": "images/objets/astrolabe.png"
+      },
+      {
+       "t": "analógová fotka",
+       "image": "images/objets/chambre-noire.png"
+      },
+      {
+       "t": "denník prírody",
+       "image": "images/objets/insectes.png"
+      },
+      {
+       "t": "maľovanie vejárov",
+       "image": "images/objets/eventail.png"
+      }
+     ],
+     [
+      {
+       "t": "obraz denne (artura)",
+       "image": "artura"
+      },
+      {
+       "t": "kaligrafia",
+       "image": "images/objets/manuscrit.png"
+      }
+     ],
+     [
+      {
+       "t": "dejiny kimona",
+       "image": "images/objets/kimono.png"
+      }
+     ],
+     [
+      {
+       "t": "staroveké písma",
+       "image": "images/objets/tablette-cuneiforme.png"
+      }
+     ]
+    ],
+    "question": "nesúhlasíš?"
+   },
+   "hr": {
+    "etages": [
+     [
+      {
+       "t": "kušanje čaja",
+       "image": "images/objets/tasse.png"
+      },
+      {
+       "t": "kartaške igre",
+       "image": "images/objets/carte-a-jouer.png"
+      },
+      {
+       "t": "drvorezi",
+       "image": "images/objets/cerf-volant.png"
+      },
+      {
+       "t": "goblen",
+       "image": "images/objets/abecedaire.png"
+      }
+     ],
+     [
+      {
+       "t": "promatranje zvijezda",
+       "image": "images/objets/astrolabe.png"
+      },
+      {
+       "t": "analogna fotografija",
+       "image": "images/objets/chambre-noire.png"
+      },
+      {
+       "t": "dnevnik prirode",
+       "image": "images/objets/insectes.png"
+      },
+      {
+       "t": "oslikavanje lepeza",
+       "image": "images/objets/eventail.png"
+      }
+     ],
+     [
+      {
+       "t": "slika dnevno (artura)",
+       "image": "artura"
+      },
+      {
+       "t": "kaligrafija",
+       "image": "images/objets/manuscrit.png"
+      }
+     ],
+     [
+      {
+       "t": "povijest kimona",
+       "image": "images/objets/kimono.png"
+      }
+     ],
+     [
+      {
+       "t": "drevna pisma",
+       "image": "images/objets/tablette-cuneiforme.png"
+      }
+     ]
+    ],
+    "question": "ne slažeš se?"
    }
   }
  ],

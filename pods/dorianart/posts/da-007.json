@@ -14,7 +14,13 @@
   "ro": "Icebergul hobby-urilor ADHD ieftine",
   "cs": "Ledovec levných ADHD koníčků",
   "sr": "Santa leda jeftinih ADHD hobija",
-  "el": "Το παγόβουνο των φτηνών χόμπι ΔΕΠΥ"
+  "el": "Το παγόβουνο των φτηνών χόμπι ΔΕΠΥ",
+  "it": "Iceberg degli hobby ADHD economici",
+  "de": "Eisberg der günstigen ADHS-Hobbys",
+  "lv": "Aisbergs: lēti ADHD hobiji",
+  "pt-BR": "Iceberg de hobbies TDAH baratos",
+  "sk": "Ľadovec lacných ADHD koníčkov",
+  "hr": "Santa leda jeftinih ADHD hobija"
  },
  "legendes": {
   "en": "#lockedin #adhdtiktok #hobbies #selfimprovement #iceberg",
@@ -24,7 +30,13 @@
   "ro": "#adhd #hobby #iceberg #dezvoltarepersonala #lockedin",
   "cs": "#adhd #konicky #ledovec #seberozvoj #lockedin",
   "sr": "#adhd #hobi #santaleda #samorazvoj #lockedin",
-  "el": "#δεπυ #χόμπι #παγόβουνο #αυτοβελτίωση #lockedin"
+  "el": "#δεπυ #χόμπι #παγόβουνο #αυτοβελτίωση #lockedin",
+  "it": "#adhd #hobby #iceberg #crescitapersonale #lockedin",
+  "de": "#adhs #hobbys #eisberg #selbstverbesserung #lockedin",
+  "lv": "#adhd #hobiji #aisbergs #pašattīstība #lockedin",
+  "pt-BR": "#tdah #hobbies #iceberg #desenvolvimentopessoal #lockedin",
+  "sk": "#adhd #konicky #ladovec #sebarozvoj #lockedin",
+  "hr": "#adhd #hobiji #santaleda #samorazvoj #lockedin"
  },
  "musique": {
   "titre": "original sound",
@@ -155,6 +167,30 @@
    "el": {
     "haut": "Παγόβουνο:",
     "bas": "φτηνά χόμπι ΔΕΠΥ"
+   },
+   "it": {
+    "haut": "Iceberg degli",
+    "bas": "hobby ADHD economici"
+   },
+   "de": {
+    "haut": "Eisberg der",
+    "bas": "günstigen ADHS-Hobbys"
+   },
+   "lv": {
+    "haut": "Aisbergs:",
+    "bas": "lēti ADHD hobiji"
+   },
+   "pt-BR": {
+    "haut": "Iceberg de",
+    "bas": "hobbies TDAH baratos"
+   },
+   "sk": {
+    "haut": "Ľadovec",
+    "bas": "lacných ADHD koníčkov"
+   },
+   "hr": {
+    "haut": "Santa leda",
+    "bas": "jeftinih ADHD hobija"
    }
   },
   {
@@ -662,6 +698,384 @@
      ]
     ],
     "question": "διαφωνείς;"
+   },
+   "it": {
+    "etages": [
+     [
+      {
+       "t": "schizzi",
+       "image": "images/objets/ours-leonard.png"
+      },
+      {
+       "t": "rammendare vestiti",
+       "image": "images/objets/de-a-coudre.png"
+      },
+      {
+       "t": "birdwatching",
+       "image": "images/objets/oiseau-paradis.png"
+      },
+      {
+       "t": "tè sfuso",
+       "image": "images/objets/theiere.png"
+      }
+     ],
+     [
+      {
+       "t": "osservare stagni",
+       "image": "images/objets/grenouille.png"
+      },
+      {
+       "t": "tamburello",
+       "image": "images/objets/tambourin.png"
+      },
+      {
+       "t": "quiz di mappe",
+       "image": "images/objets/globe-terrestre.png"
+      },
+      {
+       "t": "domeniche al museo",
+       "image": "images/objets/amphore.png"
+      }
+     ],
+     [
+      {
+       "t": "arte su artura",
+       "image": "artura"
+      },
+      {
+       "t": "fare meridiane",
+       "image": "images/objets/cadran-solaire.png"
+      }
+     ],
+     [
+      {
+       "t": "libri della biblioteca",
+       "image": "images/objets/encyclopedie.png"
+      }
+     ],
+     [
+      {
+       "t": "poliedricità",
+       "image": "images/objets/portrait-leonard.png"
+      }
+     ]
+    ],
+    "question": "non sei d'accordo?"
+   },
+   "de": {
+    "etages": [
+     [
+      {
+       "t": "Skizzieren",
+       "image": "images/objets/ours-leonard.png"
+      },
+      {
+       "t": "Kleidung flicken",
+       "image": "images/objets/de-a-coudre.png"
+      },
+      {
+       "t": "Vögel beobachten",
+       "image": "images/objets/oiseau-paradis.png"
+      },
+      {
+       "t": "loser Tee",
+       "image": "images/objets/theiere.png"
+      }
+     ],
+     [
+      {
+       "t": "Teiche beobachten",
+       "image": "images/objets/grenouille.png"
+      },
+      {
+       "t": "Tamburin",
+       "image": "images/objets/tambourin.png"
+      },
+      {
+       "t": "Karten-Quiz",
+       "image": "images/objets/globe-terrestre.png"
+      },
+      {
+       "t": "Museum am Sonntag",
+       "image": "images/objets/amphore.png"
+      }
+     ],
+     [
+      {
+       "t": "Kunst (artura)",
+       "image": "artura"
+      },
+      {
+       "t": "Sonnenuhren bauen",
+       "image": "images/objets/cadran-solaire.png"
+      }
+     ],
+     [
+      {
+       "t": "Bücherei",
+       "image": "images/objets/encyclopedie.png"
+      }
+     ],
+     [
+      {
+       "t": "Polymathie",
+       "image": "images/objets/portrait-leonard.png"
+      }
+     ]
+    ],
+    "question": "Einspruch?"
+   },
+   "lv": {
+    "etages": [
+     [
+      {
+       "t": "skicēšana",
+       "image": "images/objets/ours-leonard.png"
+      },
+      {
+       "t": "drēbju lāpīšana",
+       "image": "images/objets/de-a-coudre.png"
+      },
+      {
+       "t": "putnu vērošana",
+       "image": "images/objets/oiseau-paradis.png"
+      },
+      {
+       "t": "beramā tēja",
+       "image": "images/objets/theiere.png"
+      }
+     ],
+     [
+      {
+       "t": "dīķu vērošana",
+       "image": "images/objets/grenouille.png"
+      },
+      {
+       "t": "tamburīns",
+       "image": "images/objets/tambourin.png"
+      },
+      {
+       "t": "karšu viktorīnas",
+       "image": "images/objets/globe-terrestre.png"
+      },
+      {
+       "t": "muzeju svētdienas",
+       "image": "images/objets/amphore.png"
+      }
+     ],
+     [
+      {
+       "t": "māksla (artura)",
+       "image": "artura"
+      },
+      {
+       "t": "saules pulksteņi",
+       "image": "images/objets/cadran-solaire.png"
+      }
+     ],
+     [
+      {
+       "t": "bibliotēkas grāmatas",
+       "image": "images/objets/encyclopedie.png"
+      }
+     ],
+     [
+      {
+       "t": "polimātija",
+       "image": "images/objets/portrait-leonard.png"
+      }
+     ]
+    ],
+    "question": "nepiekrīti?"
+   },
+   "pt-BR": {
+    "etages": [
+     [
+      {
+       "t": "esboços",
+       "image": "images/objets/ours-leonard.png"
+      },
+      {
+       "t": "remendar roupas",
+       "image": "images/objets/de-a-coudre.png"
+      },
+      {
+       "t": "observar aves",
+       "image": "images/objets/oiseau-paradis.png"
+      },
+      {
+       "t": "chá a granel",
+       "image": "images/objets/theiere.png"
+      }
+     ],
+     [
+      {
+       "t": "observar lagoas",
+       "image": "images/objets/grenouille.png"
+      },
+      {
+       "t": "pandeiro",
+       "image": "images/objets/tambourin.png"
+      },
+      {
+       "t": "quiz de mapas",
+       "image": "images/objets/globe-terrestre.png"
+      },
+      {
+       "t": "domingos no museu",
+       "image": "images/objets/amphore.png"
+      }
+     ],
+     [
+      {
+       "t": "história da arte (artura)",
+       "image": "artura"
+      },
+      {
+       "t": "fazer relógios de sol",
+       "image": "images/objets/cadran-solaire.png"
+      }
+     ],
+     [
+      {
+       "t": "livros da biblioteca",
+       "image": "images/objets/encyclopedie.png"
+      }
+     ],
+     [
+      {
+       "t": "polimatia",
+       "image": "images/objets/portrait-leonard.png"
+      }
+     ]
+    ],
+    "question": "discorda?"
+   },
+   "sk": {
+    "etages": [
+     [
+      {
+       "t": "skicovanie",
+       "image": "images/objets/ours-leonard.png"
+      },
+      {
+       "t": "látanie oblečenia",
+       "image": "images/objets/de-a-coudre.png"
+      },
+      {
+       "t": "pozorovanie vtákov",
+       "image": "images/objets/oiseau-paradis.png"
+      },
+      {
+       "t": "sypaný čaj",
+       "image": "images/objets/theiere.png"
+      }
+     ],
+     [
+      {
+       "t": "pozorovanie jazierok",
+       "image": "images/objets/grenouille.png"
+      },
+      {
+       "t": "tamburína",
+       "image": "images/objets/tambourin.png"
+      },
+      {
+       "t": "kvízy s mapami",
+       "image": "images/objets/globe-terrestre.png"
+      },
+      {
+       "t": "múzejné nedele",
+       "image": "images/objets/amphore.png"
+      }
+     ],
+     [
+      {
+       "t": "umenie (artura)",
+       "image": "artura"
+      },
+      {
+       "t": "slnečné hodiny",
+       "image": "images/objets/cadran-solaire.png"
+      }
+     ],
+     [
+      {
+       "t": "knihy z knižnice",
+       "image": "images/objets/encyclopedie.png"
+      }
+     ],
+     [
+      {
+       "t": "polyhistorstvo",
+       "image": "images/objets/portrait-leonard.png"
+      }
+     ]
+    ],
+    "question": "nesúhlasíš?"
+   },
+   "hr": {
+    "etages": [
+     [
+      {
+       "t": "skiciranje",
+       "image": "images/objets/ours-leonard.png"
+      },
+      {
+       "t": "krpanje odjeće",
+       "image": "images/objets/de-a-coudre.png"
+      },
+      {
+       "t": "promatranje ptica",
+       "image": "images/objets/oiseau-paradis.png"
+      },
+      {
+       "t": "čaj u listićima",
+       "image": "images/objets/theiere.png"
+      }
+     ],
+     [
+      {
+       "t": "promatranje bara",
+       "image": "images/objets/grenouille.png"
+      },
+      {
+       "t": "tamburin",
+       "image": "images/objets/tambourin.png"
+      },
+      {
+       "t": "kvizovi s kartama",
+       "image": "images/objets/globe-terrestre.png"
+      },
+      {
+       "t": "muzejske nedjelje",
+       "image": "images/objets/amphore.png"
+      }
+     ],
+     [
+      {
+       "t": "umjetnost (artura)",
+       "image": "artura"
+      },
+      {
+       "t": "sunčani satovi",
+       "image": "images/objets/cadran-solaire.png"
+      }
+     ],
+     [
+      {
+       "t": "knjige iz knjižnice",
+       "image": "images/objets/encyclopedie.png"
+      }
+     ],
+     [
+      {
+       "t": "polimatija",
+       "image": "images/objets/portrait-leonard.png"
+      }
+     ]
+    ],
+    "question": "ne slažeš se?"
    }
   }
  ],

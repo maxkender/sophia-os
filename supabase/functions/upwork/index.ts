@@ -1554,7 +1554,9 @@ async function profilsHorsUpwork(supabase: Supabase): Promise<string[]> {
   const { data: profils } = await supabase.from("profiles").select("id, prenom, nom").eq("is_active", true).is("upwork_contract_id", null);
   const ids = (profils ?? []).map((p) => p.id as string);
   if (!ids.length) return [];
-  const { data: comptes } = await supabase.from("comptes").select("poster_id, pays").in("poster_id", ids);
+  // 29/11 : par lots (585 profils hors contrat Upwork : un seul in() dépassait la borne de 400 et la simulation levait).
+  const comptes = await lireParLots<{ poster_id: string; pays: string | null }>(ids, "hors Upwork : comptes", (lot) =>
+    supabase.from("comptes").select("poster_id, pays").in("poster_id", lot));
   const paysDe = new Map<string, (string | null)[]>();
   for (const c of comptes ?? []) paysDe.set(String(c.poster_id), [...(paysDe.get(String(c.poster_id)) ?? []), (c.pays as string | null) ?? null]);
   return (profils ?? []).filter((p) => estHorsUpwork(null, paysDe.get(p.id as string) ?? []))
@@ -3782,11 +3784,20 @@ async function contexteRegle(
   supabase: Supabase,
   languesPays: { pays: string | null; langue: string | null }[],
 ): Promise<Pick<InfosApi, "hms_regle" | "pays_fermes" | "langue_de">> {
-  const [{ data: roles }, { data: zones }, { data: fermes }, { data: actifs }] = await Promise.all([
+  const [{ data: roles }, { data: zones }, { data: fermes }, actifs] = await Promise.all([
     supabase.from("user_roles").select("user_id").eq("role", "hiring_manager"),
     supabase.from("hm_pays").select("pays, hm_id").not("hm_id", "is", null),
     supabase.from("parrainage_pays").select("pays").eq("recrutement_ouvert", false),
-    supabase.from("profiles").select("manager_id").eq("is_active", true).not("manager_id", "is", null),
+    // 29/11 : paginée, plus de 1000 posteurs actifs avec une HM (plafond PostgREST).
+    lireTout<{ id: string; manager_id: string | null }>(
+      "Posteurs actifs par HM",
+      (curseur, taille) => {
+        let q = supabase.from("profiles").select("id, manager_id").eq("is_active", true).not("manager_id", "is", null);
+        if (curseur) q = q.gt("id", curseur.id);
+        return q.order("id", { ascending: true }).limit(taille);
+      },
+      { ancre: (p) => p.id },
+    ),
   ]);
   const ids = (roles ?? []).map((r) => String(r.user_id));
   const { data: profils } = ids.length
@@ -4860,8 +4871,10 @@ async function amorcerAnnonces(supabase: Supabase, par: string | null) {
   if (error) throw error;
   const ids = (posteurs ?? []).map((p) => p.id as string);
   const [{ data: comptes }, { data: contrats }, { data: connues }] = await Promise.all([
-    supabase.from("comptes").select("poster_id, pays, langue, created_at").in("poster_id", ids).eq("type_compte", "perso")
-      .order("created_at"),
+    // 29/11 : par lots (468 posteurs Upwork actifs), puis remis dans l'ordre de création.
+    lireParLots<{ poster_id: string; pays: string | null; langue: string | null; created_at: string }>(ids, "annonces : comptes", (lot) =>
+      supabase.from("comptes").select("poster_id, pays, langue, created_at").in("poster_id", lot).eq("type_compte", "perso"))
+      .then((data) => ({ data: data.sort((a, b) => String(a.created_at).localeCompare(String(b.created_at))) })),
     supabase.from("upwork_contrats").select("contrat_id, organisation_id").not("contrat_id", "is", null),
     supabase.from("annonces_pays").select("job_id, pays, generique, maj_par"),
   ]);

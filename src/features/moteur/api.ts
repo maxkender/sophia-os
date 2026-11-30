@@ -5697,6 +5697,14 @@ export type { AssignationABlancLog, AssignationABlancResultat };
  * rendue (elle porte `resultat`, partiel compris). Partagé par le test d'un
  * compte et le test de notation / placement de quelques slideshows.
  */
+/** 30/11 : le serveur refuse un 2e test à blanc sur la même instance (409) : on peut réessayer. */
+export class InstanceABlancOccupee extends Error {}
+
+/** Attente avant un nouvel essai quand l'instance est occupée : 4 à 8 s. */
+const ATTENTE_INSTANCE_MS = () => 4_000 + Math.random() * 4_000;
+/** Au plus 10 minutes d'attente (les autres tests finissent en 150 s chacun au plus). */
+const ESSAIS_INSTANCE_MAX = 100;
+
 async function posterFluxABlanc(
   corps: Record<string, unknown>,
   onLog?: (ligne: AssignationABlancLog) => void,
@@ -5731,6 +5739,7 @@ async function posterFluxABlanc(
     if (/idle timeout|150s/i.test(message)) {
       message = "Timeout Edge (150s) — relance le test à blanc.";
     }
+    if (res.status === 409) throw new InstanceABlancOccupee(message);
     throw new Error(message);
   }
 
@@ -5821,16 +5830,26 @@ export async function lancerContenusABlanc(
   langue: string | null,
   onLog?: (ligne: AssignationABlancLog) => void,
 ): Promise<ContenusABlancResultat> {
-  const fin = await posterFluxABlanc(
-    {
-      mode: "contenus",
-      applicationId,
-      contenuIds,
-      ...(langue ? { langue } : {}),
-    },
-    onLog,
-  );
-  return fin.resultat as ContenusABlancResultat;
+  const corps = {
+    mode: "contenus",
+    applicationId,
+    contenuIds,
+    ...(langue ? { langue } : {}),
+  };
+  // 30/11 : plusieurs tests lancés ensemble (un par lot, un par label) peuvent tomber sur la même instance, qui n'en
+  // fait qu'un à la fois (409) : on attend et on réessaie, au lieu d'échouer.
+  for (let essai = 1; ; essai += 1) {
+    try {
+      const fin = await posterFluxABlanc(corps, onLog);
+      return fin.resultat as ContenusABlancResultat;
+    } catch (e) {
+      if (!(e instanceof InstanceABlancOccupee) || essai >= ESSAIS_INSTANCE_MAX) throw e;
+      if (essai === 1) {
+        onLog?.({ at: new Date().toISOString(), detail: "Un autre test tourne sur le serveur : en attente de son tour…" });
+      }
+      await new Promise((r) => setTimeout(r, ATTENTE_INSTANCE_MS()));
+    }
+  }
 }
 
 /** Ids des labels qui servent une application (`label_applications`) ; [] avant 0256. */

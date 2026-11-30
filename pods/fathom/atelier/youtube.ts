@@ -186,6 +186,8 @@ const REGION: Record<string, { hl: string; gl: string }> = {
   fi: { hl: "fi", gl: "FI" },
   sr: { hl: "sr-Latn", gl: "RS" },
   el: { hl: "el", gl: "GR" },
+  lv: { hl: "lv", gl: "LV" },
+  bg: { hl: "bg", gl: "BG" },
 };
 
 const ENTETES = {
@@ -337,6 +339,20 @@ export function dateAppli(date: string, langue = "en"): string {
     const mot = { "god.": ["godinu", "godine", "godina"], "mes.": ["mesec", "meseca", "meseci"], "ned.": ["nedelju", "nedelje", "nedelja"], dana: ["dan", "dana", "dana"] }[sr[2]]?.[f];
     return `pre ${sr[1]} ${mot}`;
   }
+  // lv et bg : « pirms 2 g. », « преди 3 г. » ; l'appli écrit le mot.
+  const lv = date.match(/^pirms (\d+)\s*(g\.|mēn\.|ned\.|d\.)$/);
+  if (langue === "lv" && lv) {
+    const k = Number(lv[1]);
+    const un = k % 10 === 1 && k % 100 !== 11;
+    const mot = { "g.": un ? "gada" : "gadiem", "mēn.": un ? "mēneša" : "mēnešiem", "ned.": un ? "nedēļas" : "nedēļām", "d.": un ? "dienas" : "dienām" }[lv[2]];
+    return `pirms ${lv[1]} ${mot}`;
+  }
+  const bg = date.match(/^преди (\d+)\s*(г\.|мес\.|седм\.|дни|ден)$/);
+  if (langue === "bg" && bg) {
+    const un = bg[1] === "1";
+    const mot = { "г.": un ? "година" : "години", "мес.": un ? "месец" : "месеца", "седм.": un ? "седмица" : "седмици", дни: "дни", ден: "ден" }[bg[2]];
+    return `преди ${bg[1]} ${mot}`;
+  }
   const m = date.match(/^(\d+)\s*(y|yr|mo|w|wk|d|h|min)s?\s+ago$/i);
   if (!m || langue !== "en") return date;
   const unite = { y: "year", yr: "year", mo: "month", w: "week", wk: "week", d: "day", h: "hour", min: "minute" }[m[2].toLowerCase()] ?? m[2];
@@ -396,6 +412,14 @@ const VUES_LOCALES: Record<string, (court: string) => string> = {
   fi: (c) => `${c} katselukertaa`,
   sr: (c) => `${c} pregleda`,
   el: (c) => `${c} προβολές`,
+  // Langues ouvertes le 30/11.
+  lv: (c) => {
+    const n = c.match(/(\d+)$/)?.[1];
+    if (!n) return `${c} skatījumu`; // « 3,1 tūkst. skatījumu »
+    const k = Number(n);
+    return k % 10 === 1 && k % 100 !== 11 ? `${c} skatījums` : k % 10 === 0 || (k % 100 >= 11 && k % 100 <= 19) ? `${c} skatījumu` : `${c} skatījumi`;
+  },
+  bg: (c) => `${c} показвания`,
 };
 
 /** « 3.4M views » : un chiffre après la virgule sous 10, tronqué comme l'appli. */

@@ -1,0 +1,708 @@
+{
+ "id": "pt-037",
+ "titre": {
+  "en": "places to go alone when you want to learn something",
+  "fr": "où aller seule quand tu veux apprendre quelque chose",
+  "es": "lugares a los que ir sola cuando quieres aprender algo",
+  "es-419": "lugares a donde ir sola cuando quieres aprender algo",
+  "it": "posti dove andare da sola quando vuoi imparare qualcosa",
+  "tr": "bir şey öğrenmek istediğinde tek başına gidebileceğin yerler",
+  "pt-BR": "lugares pra ir sozinha quando você quer aprender algo",
+  "sl": "kraji, kamor greš sama, ko se želiš kaj naučiti",
+  "de": "orte, an die du allein gehst, wenn du etwas lernen willst",
+  "sk": "miesta, kam ísť sama, keď sa chceš niečo naučiť",
+  "sv": "platser att gå till ensam när du vill lära dig något",
+  "hu": "helyek, ahová egyedül menj, ha tanulni akarsz valamit",
+  "sr": "mesta gde da odeš sama kad želiš nešto da naučiš"
+ },
+ "legendes": {
+  "en": "the best classrooms don't look like classrooms. save one for this week <3 #girlblogger #solodate #learning #booktok #thatgirl",
+  "fr": "les meilleures salles de classe ne ressemblent pas à des salles de classe. garde-en une pour cette semaine <3 #girlblogger #datesolo #apprendre #booktok #thatgirl",
+  "es": "las mejores aulas no parecen aulas. guarda una para esta semana <3 #girlblogger #citaconmigo #aprender #booktok #thatgirl",
+  "es-419": "los mejores salones de clase no parecen salones de clase. guarda uno para esta semana <3 #girlblogger #citaconmigo #aprender #booktok #thatgirl",
+  "it": "le aule migliori non sembrano aule. salvane una per questa settimana <3 #girlblogger #appuntamentodasola #imparare #booktok #thatgirl",
+  "tr": "en iyi sınıflar sınıfa benzemez. bu hafta için birini kaydet <3 #girlblogger #kendinlebuluşma #öğrenmek #booktok #thatgirl",
+  "pt-BR": "as melhores salas de aula não parecem salas de aula. salva uma pra essa semana <3 #girlblogger #datesozinha #aprender #booktok #thatgirl",
+  "sl": "najboljše učilnice niso videti kot učilnice. eno si shrani za ta teden <3 #girlblogger #zmenekssabo #učenje #booktok #thatgirl",
+  "de": "die besten klassenzimmer sehen nicht wie klassenzimmer aus. speicher dir eins für diese woche <3 #girlblogger #solodate #lernen #booktok #thatgirl",
+  "sk": "najlepšie triedy nevyzerajú ako triedy. jednu si ulož na tento týždeň <3 #girlblogger #randesosebou #ucenie #booktok #thatgirl",
+  "sv": "de bästa klassrummen ser inte ut som klassrum. spara ett till den här veckan <3 #girlblogger #solodejt #lärande #booktok #thatgirl",
+  "hu": "a legjobb tantermek nem tűnnek tanteremnek. ments el egyet erre a hétre <3 #girlblogger #randimagammal #tanulás #booktok #thatgirl",
+  "sr": "najbolje učionice ne liče na učionice. sačuvaj jednu za ovu nedelju <3 #girlblogger #izlazaksasobom #učenje #booktok #thatgirl"
+ },
+ "musique": {
+  "titre": "Float in a Waking Dream",
+  "url": "https://www.tiktok.com/music/Float-in-a-Waking-Dream-7699850974151755812"
+ },
+ "notes": "Full test (BLEO, 30/11) : accroche neuve chez nous (des lieux plutôt que des habitudes), au gabarit des listes de @polytay (famille des ressources qui remplacent l'école, version sans ressource nommée, traduisible dans les 13 langues). Éléments : une galerie dans sa dernière heure ; la plus vieille bibliothèque de sa ville ; Sophia ; le bord de l'eau avec un carnet ; une répétition ouverte d'orchestre ou de chorale. cta B.",
+ "banque": {
+  "images/banque/couv-louvre-nuit.jpg": "65a40ede-2f98-446a-acf4-0c263a893ab4",
+  "images/banque/couv-rue-feuilles.jpg": "054e31ce-6e90-4323-a096-223fb355d919",
+  "images/banque/galerie-sombre.jpg": "03059ce2-fdd8-4e1f-b9ff-981d791c2523",
+  "images/banque/galerie-couloir.jpg": "065c5865-a1f1-46bb-b75b-d49000c4c8c3",
+  "images/banque/livre-pique-nique.jpg": "349b9b00-6eb7-490b-af2b-51008e41babb",
+  "images/banque/bibliotheque-coupole.jpg": "0e8b057a-5bc1-40df-b5d9-ed8faa9d6643",
+  "images/banque/jardin-zen-fenetre.jpg": "317fd978-b2d6-44c3-b9ad-f7cc22ee6643",
+  "images/banque/lac-montagne-bleu.jpg": "63a06b2f-05ef-44f9-9eb4-95e25abe4426",
+  "images/banque/cerisier-nuit.jpg": "140c5f40-00b8-4bf8-b4fe-cc4dfed59d14",
+  "images/banque/violons-mains.jpg": "68e43897-8502-415e-b674-c563e03feb05",
+  "images/banque/violon-mur.jpg": "71a5c71a-f2af-46dd-9f6f-d34336c63e97"
+ },
+ "slides": [
+  {
+   "type": "couverture",
+   "photos": [
+    {
+     "image": "images/banque/couv-louvre-nuit.jpg",
+     "x": 560,
+     "y": 94,
+     "l": 520,
+     "h": 800
+    },
+    {
+     "image": "images/banque/couv-rue-feuilles.jpg",
+     "x": 0,
+     "y": 850,
+     "l": 660,
+     "h": 560
+    }
+   ],
+   "titre": {
+    "cx": 282,
+    "base": 560
+   },
+   "en": {
+    "titre": "places to go alone\nwhen you want to\nlearn something"
+   },
+   "fr": {
+    "titre": "où aller seule\nquand tu veux\napprendre\nquelque chose"
+   },
+   "es": {
+    "titre": "lugares a los que\nir sola cuando\nquieres aprender\nalgo"
+   },
+   "es-419": {
+    "titre": "lugares a donde\nir sola cuando\nquieres aprender\nalgo"
+   },
+   "it": {
+    "titre": "posti dove andare\nda sola quando\nvuoi imparare\nqualcosa"
+   },
+   "tr": {
+    "titre": "bir şey öğrenmek\nistediğinde tek\nbaşına gidebileceğin\nyerler"
+   },
+   "pt-BR": {
+    "titre": "lugares pra ir\nsozinha quando\nvocê quer\naprender algo"
+   },
+   "sl": {
+    "titre": "kraji, kamor greš\nsama, ko se želiš\nkaj naučiti"
+   },
+   "de": {
+    "titre": "orte, an die du\nallein gehst, wenn\ndu etwas lernen\nwillst"
+   },
+   "sk": {
+    "titre": "miesta, kam ísť\nsama, keď sa\nchceš niečo\nnaučiť"
+   },
+   "sv": {
+    "titre": "platser att gå till\nensam när du vill\nlära dig något"
+   },
+   "hu": {
+    "titre": "helyek, ahová\negyedül menj, ha\ntanulni akarsz\nvalamit"
+   },
+   "sr": {
+    "titre": "mesta gde da odeš\nsama kad želiš\nnešto da naučiš"
+   }
+  },
+  {
+   "type": "element",
+   "photos": [
+    {
+     "image": "images/banque/galerie-sombre.jpg",
+     "format": "paysage"
+    },
+    {
+     "image": "images/banque/galerie-couloir.jpg",
+     "format": "portrait"
+    }
+   ],
+   "en": {
+    "titre": "1. a gallery at closing time",
+    "paragraphes": [
+     "Go to a gallery in its last hour, when it's almost empty, and spend it with only three paintings.",
+     "You actually see them, and you remember them for years"
+    ]
+   },
+   "fr": {
+    "titre": "1. une galerie à la fermeture",
+    "paragraphes": [
+     "Va dans une galerie pendant sa dernière heure, quand elle est presque vide, et passe-la avec seulement trois tableaux.",
+     "Tu les vois vraiment, et tu t'en souviens pendant des années"
+    ]
+   },
+   "es": {
+    "titre": "1. una galería al cierre",
+    "paragraphes": [
+     "Ve a una galería en su última hora, cuando está casi vacía, y pásala con solo tres cuadros.",
+     "Los ves de verdad, y los recuerdas durante años"
+    ]
+   },
+   "es-419": {
+    "titre": "1. una galería al cierre",
+    "paragraphes": [
+     "Ve a una galería en su última hora, cuando está casi vacía, y pásala con solo tres pinturas.",
+     "Las ves de verdad, y las recuerdas por años"
+    ]
+   },
+   "it": {
+    "titre": "1. una galleria all'ora di chiusura",
+    "paragraphes": [
+     "Vai in una galleria nella sua ultima ora, quando è quasi vuota, e passala con solo tre quadri.",
+     "Li vedi davvero, e te li ricordi per anni"
+    ]
+   },
+   "tr": {
+    "titre": "1. kapanışta bir galeri",
+    "paragraphes": [
+     "Bir galeriye son saatinde, neredeyse boşken git ve o saati sadece üç tabloyla geçir.",
+     "Onları gerçekten görürsün, ve yıllarca hatırlarsın"
+    ]
+   },
+   "pt-BR": {
+    "titre": "1. uma galeria na hora de fechar",
+    "paragraphes": [
+     "Vai numa galeria na última hora, quando está quase vazia, e passa ela só com três quadros.",
+     "Você vê eles de verdade, e lembra por anos"
+    ]
+   },
+   "sl": {
+    "titre": "1. galerija ob zaprtju",
+    "paragraphes": [
+     "Pojdi v galerijo v zadnji uri, ko je skoraj prazna, in jo preživi samo s tremi slikami.",
+     "Res jih vidiš, in se jih spominjaš leta"
+    ]
+   },
+   "de": {
+    "titre": "1. eine galerie kurz vor schluss",
+    "paragraphes": [
+     "Geh in der letzten stunde in eine galerie, wenn sie fast leer ist, und verbring sie mit nur drei bildern.",
+     "Du siehst sie wirklich, und erinnerst dich jahrelang an sie"
+    ]
+   },
+   "sk": {
+    "titre": "1. galéria pred zatvorením",
+    "paragraphes": [
+     "Choď do galérie v poslednej hodine, keď je takmer prázdna, a strávi ju len s tromi obrazmi.",
+     "Naozaj ich uvidíš, a budeš si ich pamätať roky"
+    ]
+   },
+   "sv": {
+    "titre": "1. ett galleri vid stängning",
+    "paragraphes": [
+     "Gå till ett galleri under den sista timmen, när det nästan är tomt, och tillbringa den med bara tre målningar.",
+     "Du ser dem på riktigt, och minns dem i flera år"
+    ]
+   },
+   "hu": {
+    "titre": "1. egy galéria zárás előtt",
+    "paragraphes": [
+     "Menj el egy galériába az utolsó órában, amikor szinte üres, és töltsd el mindössze három festménnyel.",
+     "Tényleg látod őket, és évekig emlékszel rájuk"
+    ]
+   },
+   "sr": {
+    "titre": "1. galerija pred zatvaranje",
+    "paragraphes": [
+     "Idi u galeriju u poslednjem satu, kad je skoro prazna, i provedi ga sa samo tri slike.",
+     "Zaista ih vidiš, i pamtiš ih godinama"
+    ]
+   }
+  },
+  {
+   "type": "element",
+   "photos": [
+    {
+     "image": "images/banque/livre-pique-nique.jpg",
+     "format": "paysage"
+    },
+    {
+     "image": "images/banque/bibliotheque-coupole.jpg",
+     "format": "portrait"
+    }
+   ],
+   "en": {
+    "titre": "2. the oldest library in town",
+    "paragraphes": [
+     "Find the oldest library in your city and read one chapter there. many have old reading rooms anyone can sit in.",
+     "The silence is different, and so is the way you read"
+    ]
+   },
+   "fr": {
+    "titre": "2. la plus vieille bibliothèque",
+    "paragraphes": [
+     "Trouve la plus vieille bibliothèque de ta ville et lis-y un chapitre. beaucoup ont de vieilles salles de lecture ouvertes à tous.",
+     "Le silence y est différent, et ta façon de lire aussi"
+    ]
+   },
+   "es": {
+    "titre": "2. la biblioteca más antigua",
+    "paragraphes": [
+     "Busca la biblioteca más antigua de tu ciudad y lee allí un capítulo. muchas tienen salas de lectura antiguas abiertas a cualquiera.",
+     "El silencio es distinto, y tu forma de leer también"
+    ]
+   },
+   "es-419": {
+    "titre": "2. la biblioteca más antigua",
+    "paragraphes": [
+     "Busca la biblioteca más antigua de tu ciudad y lee ahí un capítulo. muchas tienen salas de lectura antiguas abiertas a todos.",
+     "El silencio es distinto, y tu forma de leer también"
+    ]
+   },
+   "it": {
+    "titre": "2. la biblioteca più antica",
+    "paragraphes": [
+     "Trova la biblioteca più antica della tua città e leggici un capitolo. molte hanno vecchie sale di lettura aperte a tutti.",
+     "Il silenzio è diverso, e anche il modo in cui leggi"
+    ]
+   },
+   "tr": {
+    "titre": "2. şehrin en eski kütüphanesi",
+    "paragraphes": [
+     "Şehrinin en eski kütüphanesini bul ve orada bir bölüm oku. çoğunun herkese açık eski okuma salonları var.",
+     "Oradaki sessizlik farklı, ve okuma şeklin de"
+    ]
+   },
+   "pt-BR": {
+    "titre": "2. a biblioteca mais antiga",
+    "paragraphes": [
+     "Acha a biblioteca mais antiga da sua cidade e lê um capítulo lá. muitas têm salas de leitura antigas abertas a qualquer um.",
+     "O silêncio é diferente, e o seu jeito de ler também"
+    ]
+   },
+   "sl": {
+    "titre": "2. najstarejša knjižnica",
+    "paragraphes": [
+     "Poišči najstarejšo knjižnico v svojem mestu in tam preberi eno poglavje. mnoge imajo stare čitalnice, odprte za vse.",
+     "Tišina je drugačna, in tudi način, kako bereš"
+    ]
+   },
+   "de": {
+    "titre": "2. die älteste bibliothek",
+    "paragraphes": [
+     "Such dir die älteste bibliothek deiner stadt und lies dort ein kapitel. viele haben alte lesesäle, die allen offen stehen.",
+     "Die stille dort ist anders, und deine art zu lesen auch"
+    ]
+   },
+   "sk": {
+    "titre": "2. najstaršia knižnica",
+    "paragraphes": [
+     "Nájdi najstaršiu knižnicu vo svojom meste a prečítaj si tam jednu kapitolu. mnohé majú staré čitárne otvorené pre všetkých.",
+     "Ticho je tam iné, a aj spôsob, akým čítaš"
+    ]
+   },
+   "sv": {
+    "titre": "2. det äldsta biblioteket",
+    "paragraphes": [
+     "Hitta det äldsta biblioteket i din stad och läs ett kapitel där. många har gamla läsesalar som är öppna för alla.",
+     "Tystnaden är annorlunda, och så är sättet du läser på"
+    ]
+   },
+   "hu": {
+    "titre": "2. a legrégebbi könyvtár",
+    "paragraphes": [
+     "Keresd meg a városod legrégebbi könyvtárát, és olvass el ott egy fejezetet. sokban van régi olvasóterem, ami mindenki előtt nyitva áll.",
+     "Ott más a csend, és más az is, ahogy olvasol"
+    ]
+   },
+   "sr": {
+    "titre": "2. najstarija biblioteka",
+    "paragraphes": [
+     "Pronađi najstariju biblioteku u svom gradu i tamo pročitaj jedno poglavlje. mnoge imaju stare čitaonice otvorene za sve.",
+     "Tišina je drugačija, a i način na koji čitaš"
+    ]
+   }
+  },
+  {
+   "type": "sophia",
+   "photos": [
+    {
+     "image": "images/banque/jardin-zen-fenetre.jpg",
+     "format": "paysage"
+    }
+   ],
+   "en": {
+    "titre": "3. one lesson anywhere",
+    "paragraphes": [
+     "Sophia gives me one lesson a day, written by actual professors. history, philosophy, art, with a little quiz after.",
+     "It turns any bench, train or café into a little classroom"
+    ]
+   },
+   "fr": {
+    "titre": "3. une leçon n'importe où",
+    "paragraphes": [
+     "Sophia me donne une leçon par jour, écrite par de vrais profs. histoire, philo, art, avec un petit quiz après.",
+     "Elle transforme n'importe quel banc, train ou café en petite salle de classe"
+    ]
+   },
+   "es": {
+    "titre": "3. una lección en cualquier sitio",
+    "paragraphes": [
+     "Sophia me da una lección al día, escrita por profesores de verdad. historia, filosofía, arte, con un pequeño quiz al final.",
+     "Convierte cualquier banco, tren o café en una pequeña aula"
+    ]
+   },
+   "es-419": {
+    "titre": "3. una lección donde sea",
+    "paragraphes": [
+     "Sophia me da una lección al día, escrita por profesores de verdad. historia, filosofía, arte, con un pequeño quiz al final.",
+     "Convierte cualquier banca, tren o café en un pequeño salón de clases"
+    ]
+   },
+   "it": {
+    "titre": "3. una lezione ovunque",
+    "paragraphes": [
+     "Sophia mi dà una lezione al giorno, scritta da veri professori. storia, filosofia, arte, con un piccolo quiz alla fine.",
+     "Trasforma qualsiasi panchina, treno o caffè in una piccola aula"
+    ]
+   },
+   "tr": {
+    "titre": "3. her yerde bir ders",
+    "paragraphes": [
+     "Sophia bana her gün gerçek profesörlerin yazdığı bir ders veriyor. tarih, felsefe, sanat, sonunda küçük bir test.",
+     "Her bankı, treni ya da kafeyi küçük bir sınıfa çeviriyor"
+    ]
+   },
+   "pt-BR": {
+    "titre": "3. uma aula em qualquer lugar",
+    "paragraphes": [
+     "O Sophia me dá uma aula por dia, escrita por professores de verdade. história, filosofia, arte, com um quiz no final.",
+     "Transforma qualquer banco, trem ou café numa salinha de aula"
+    ]
+   },
+   "sl": {
+    "titre": "3. lekcija kjerkoli",
+    "paragraphes": [
+     "Sophia mi da eno lekcijo na dan, ki jo napišejo pravi profesorji. zgodovina, filozofija, umetnost, na koncu pa kratek kviz.",
+     "Vsako klop, vlak ali kavarno spremeni v majhno učilnico"
+    ]
+   },
+   "de": {
+    "titre": "3. eine lektion überall",
+    "paragraphes": [
+     "Sophia gibt mir eine lektion am tag, geschrieben von echten professoren. geschichte, philosophie, kunst, mit einem kleinen quiz danach.",
+     "Sie macht jede bank, jeden zug und jedes café zu einem kleinen klassenzimmer"
+    ]
+   },
+   "sk": {
+    "titre": "3. lekcia kdekoľvek",
+    "paragraphes": [
+     "Sophia mi dáva jednu lekciu denne od skutočných profesorov. história, filozofia, umenie, a na konci malý kvíz.",
+     "Z každej lavičky, vlaku či kaviarne urobí malú triedu"
+    ]
+   },
+   "sv": {
+    "titre": "3. en lektion var som helst",
+    "paragraphes": [
+     "Sophia ger mig en lektion om dagen, skriven av riktiga professorer. historia, filosofi, konst, med ett litet quiz efteråt.",
+     "Den gör varje bänk, tåg eller kafé till ett litet klassrum"
+    ]
+   },
+   "hu": {
+    "titre": "3. egy lecke bárhol",
+    "paragraphes": [
+     "A Sophia minden nap ad egy leckét, valódi professzorok írják. történelem, filozófia, művészet, a végén egy kis kvízzel.",
+     "Bármelyik padból, vonatból vagy kávézóból kis tantermet csinál"
+    ]
+   },
+   "sr": {
+    "titre": "3. lekcija bilo gde",
+    "paragraphes": [
+     "Sophia mi daje jednu lekciju dnevno, koju pišu pravi profesori. istorija, filozofija, umetnost, sa malim kvizom na kraju.",
+     "Svaku klupu, voz ili kafić pretvara u malu učionicu"
+    ]
+   }
+  },
+  {
+   "type": "element",
+   "photos": [
+    {
+     "image": "images/banque/lac-montagne-bleu.jpg",
+     "format": "paysage"
+    },
+    {
+     "image": "images/banque/cerisier-nuit.jpg",
+     "format": "portrait"
+    }
+   ],
+   "en": {
+    "titre": "4. somewhere by the water",
+    "paragraphes": [
+     "Sit by a lake or a river with a notebook and look up its story: who named it, and what it was used for.",
+     "A place you walk past every day turns into a whole history"
+    ]
+   },
+   "fr": {
+    "titre": "4. au bord de l'eau",
+    "paragraphes": [
+     "Assieds-toi au bord d'un lac ou d'une rivière avec un carnet et cherche son histoire : qui l'a nommé, et à quoi il servait.",
+     "Un endroit devant lequel tu passes tous les jours devient toute une histoire"
+    ]
+   },
+   "es": {
+    "titre": "4. junto al agua",
+    "paragraphes": [
+     "Siéntate junto a un lago o un río con un cuaderno y busca su historia: quién le puso nombre y para qué se usaba.",
+     "Un sitio por el que pasas cada día se convierte en toda una historia"
+    ]
+   },
+   "es-419": {
+    "titre": "4. junto al agua",
+    "paragraphes": [
+     "Siéntate junto a un lago o un río con un cuaderno y busca su historia: quién le puso nombre y para qué se usaba.",
+     "Un lugar por el que pasas cada día se vuelve toda una historia"
+    ]
+   },
+   "it": {
+    "titre": "4. in riva all'acqua",
+    "paragraphes": [
+     "Siediti vicino a un lago o a un fiume con un quaderno e cerca la sua storia: chi gli ha dato il nome, e a cosa serviva.",
+     "Un posto davanti a cui passi ogni giorno diventa un'intera storia"
+    ]
+   },
+   "tr": {
+    "titre": "4. su kenarında",
+    "paragraphes": [
+     "Bir defterle göl ya da nehir kenarına otur ve hikâyesine bak: adını kim koydu, ne için kullanıldı.",
+     "Her gün önünden geçtiğin bir yer koca bir tarihe dönüşür"
+    ]
+   },
+   "pt-BR": {
+    "titre": "4. perto da água",
+    "paragraphes": [
+     "Senta perto de um lago ou de um rio com um caderno e pesquisa a história dele: quem deu o nome, e pra que era usado.",
+     "Um lugar por onde você passa todo dia vira uma história inteira"
+    ]
+   },
+   "sl": {
+    "titre": "4. ob vodi",
+    "paragraphes": [
+     "Sedi ob jezero ali reko z zvezkom in poišči njeno zgodbo: kdo ji je dal ime in za kaj so jo uporabljali.",
+     "Kraj, mimo katerega greš vsak dan, postane cela zgodovina"
+    ]
+   },
+   "de": {
+    "titre": "4. irgendwo am wasser",
+    "paragraphes": [
+     "Setz dich mit einem notizbuch an einen see oder fluss und schau seine geschichte nach: wer ihm den namen gab, und wofür er genutzt wurde.",
+     "Ein ort, an dem du jeden tag vorbeigehst, wird zu einer ganzen geschichte"
+    ]
+   },
+   "sk": {
+    "titre": "4. pri vode",
+    "paragraphes": [
+     "Sadni si k jazeru alebo rieke so zošitom a zisti jej príbeh: kto jej dal meno a na čo slúžila.",
+     "Miesto, popri ktorom chodíš každý deň, sa zmení na celú históriu"
+    ]
+   },
+   "sv": {
+    "titre": "4. någonstans vid vattnet",
+    "paragraphes": [
+     "Sätt dig vid en sjö eller en flod med en anteckningsbok och ta reda på dess historia: vem som gav den namnet, och vad den användes till.",
+     "En plats du går förbi varje dag blir en hel historia"
+    ]
+   },
+   "hu": {
+    "titre": "4. valahol a víz mellett",
+    "paragraphes": [
+     "Ülj le egy tó vagy folyó partjára egy füzettel, és nézz utána a történetének: ki nevezte el, és mire használták.",
+     "Egy hely, ami mellett minden nap elmész, egész történelemmé válik"
+    ]
+   },
+   "sr": {
+    "titre": "4. negde pored vode",
+    "paragraphes": [
+     "Sedi pored jezera ili reke sa sveskom i potraži njenu priču: ko joj je dao ime, i za šta se koristila.",
+     "Mesto pored kog prolaziš svaki dan postaje cela istorija"
+    ]
+   }
+  },
+  {
+   "type": "element",
+   "photos": [
+    {
+     "image": "images/banque/violons-mains.jpg",
+     "format": "paysage"
+    },
+    {
+     "image": "images/banque/violon-mur.jpg",
+     "format": "portrait"
+    }
+   ],
+   "en": {
+    "titre": "5. an open rehearsal",
+    "paragraphes": [
+     "Look for an open rehearsal of a local orchestra or choir, and read about the piece before you go.",
+     "You see how music is built, one stop and restart at a time"
+    ]
+   },
+   "fr": {
+    "titre": "5. une répétition ouverte",
+    "paragraphes": [
+     "Cherche une répétition ouverte d'un orchestre ou d'une chorale près de chez toi, et lis sur l'œuvre avant d'y aller.",
+     "Tu vois comment la musique se construit, un arrêt et une reprise à la fois"
+    ]
+   },
+   "es": {
+    "titre": "5. un ensayo abierto",
+    "paragraphes": [
+     "Busca un ensayo abierto de una orquesta o un coro cerca de ti, y lee sobre la obra antes de ir.",
+     "Ves cómo se construye la música, parando y volviendo a empezar"
+    ]
+   },
+   "es-419": {
+    "titre": "5. un ensayo abierto",
+    "paragraphes": [
+     "Busca un ensayo abierto de una orquesta o un coro cerca de ti, y lee sobre la obra antes de ir.",
+     "Ves cómo se construye la música, parando y volviendo a empezar"
+    ]
+   },
+   "it": {
+    "titre": "5. una prova aperta",
+    "paragraphes": [
+     "Cerca una prova aperta di un'orchestra o di un coro vicino a te, e leggi del brano prima di andarci.",
+     "Vedi come si costruisce la musica, una pausa e una ripresa alla volta"
+    ]
+   },
+   "tr": {
+    "titre": "5. açık bir prova",
+    "paragraphes": [
+     "Yakınındaki bir orkestranın ya da korunun açık provasını bul ve gitmeden önce eseri oku.",
+     "Müziğin nasıl kurulduğunu görürsün, her durup yeniden başlayışta"
+    ]
+   },
+   "pt-BR": {
+    "titre": "5. um ensaio aberto",
+    "paragraphes": [
+     "Procura um ensaio aberto de uma orquestra ou de um coral perto de você, e lê sobre a peça antes de ir.",
+     "Você vê como a música é construída, parando e recomeçando"
+    ]
+   },
+   "sl": {
+    "titre": "5. odprta vaja",
+    "paragraphes": [
+     "Poišči odprto vajo orkestra ali zbora blizu sebe in pred tem preberi o skladbi.",
+     "Vidiš, kako se glasba gradi, z vsakim ustavljanjem in ponovnim začetkom"
+    ]
+   },
+   "de": {
+    "titre": "5. eine offene probe",
+    "paragraphes": [
+     "Such nach einer offenen probe eines orchesters oder chors in deiner nähe, und lies vorher über das stück.",
+     "Du siehst, wie musik entsteht, mit jedem anhalten und neu anfangen"
+    ]
+   },
+   "sk": {
+    "titre": "5. otvorená skúška",
+    "paragraphes": [
+     "Nájdi otvorenú skúšku orchestra alebo zboru vo svojom okolí a pred ňou si prečítaj o skladbe.",
+     "Uvidíš, ako sa hudba stavia, s každým zastavením a novým začiatkom"
+    ]
+   },
+   "sv": {
+    "titre": "5. en öppen repetition",
+    "paragraphes": [
+     "Leta efter en öppen repetition med en orkester eller kör nära dig, och läs om verket innan du går.",
+     "Du ser hur musik byggs upp, ett stopp och en omstart i taget"
+    ]
+   },
+   "hu": {
+    "titre": "5. egy nyilvános próba",
+    "paragraphes": [
+     "Keress egy zenekar vagy kórus nyilvános próbáját a közeledben, és előtte olvass a műről.",
+     "Látod, hogyan épül fel a zene, minden megállással és újrakezdéssel"
+    ]
+   },
+   "sr": {
+    "titre": "5. otvorena proba",
+    "paragraphes": [
+     "Potraži otvorenu probu orkestra ili hora u svojoj blizini, i pre odlaska pročitaj nešto o delu.",
+     "Vidiš kako se muzika gradi, sa svakim zastajanjem i ponovnim početkom"
+    ]
+   }
+  },
+  {
+   "type": "fin",
+   "en": {},
+   "fr": {
+    "lignes": [
+     "merci d'avoir regardé",
+     "enregistre & abonne-toi"
+    ]
+   },
+   "es": {
+    "lignes": [
+     "gracias por ver",
+     "guarda y sígueme"
+    ]
+   },
+   "es-419": {
+    "lignes": [
+     "gracias por ver",
+     "guárdalo y sígueme"
+    ]
+   },
+   "it": {
+    "lignes": [
+     "grazie per aver guardato",
+     "salva e seguimi"
+    ]
+   },
+   "tr": {
+    "lignes": [
+     "izlediğin için teşekkürler",
+     "kaydet & takip et"
+    ]
+   },
+   "pt-BR": {
+    "lignes": [
+     "obrigada por assistir",
+     "salva e me segue"
+    ]
+   },
+   "sl": {
+    "lignes": [
+     "hvala za ogled",
+     "shrani in sledi"
+    ]
+   },
+   "de": {
+    "lignes": [
+     "danke fürs anschauen",
+     "speichern & folgen"
+    ]
+   },
+   "sk": {
+    "lignes": [
+     "ďakujem za pozretie",
+     "ulož si & sleduj"
+    ]
+   },
+   "sv": {
+    "lignes": [
+     "tack för att du tittade",
+     "spara & följ"
+    ]
+   },
+   "hu": {
+    "lignes": [
+     "köszönöm, hogy megnézted",
+     "mentsd el & kövess"
+    ]
+   },
+   "sr": {
+    "lignes": [
+     "hvala što si pogledala",
+     "sačuvaj i zaprati"
+    ]
+   }
+  }
+ ],
+ "type_bleo": "full_test"
+}

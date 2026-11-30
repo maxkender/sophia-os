@@ -1,0 +1,63 @@
+{
+ "source_id": "sg-o601",
+ "type_bleo": "declinaison",
+ "parent_contenu_id": "45f9fcec-b935-4783-8105-7a7d466145dc",
+ "titre": "hobbies that will make you noticeably smarter #hobbies #smartgirl #intelligence #learning #curiosity",
+ "musique_titre": "The Spins",
+ "musique_url": "https://www.tiktok.com/music/The-Spins-6858383319357229057",
+ "inspirations": [
+  "45f9fcec-b935-4783-8105-7a7d466145dc"
+ ],
+ "notes": "cta A. Déclinaison G1 de la ligne 8 de la boîte (parent 45f9fcec, langue source en) : accroche du parent mot pour mot. Hobbies du parent (problèmes de maths pour le plaisir, échecs, sudoku, podcasts au lieu de musique, apprendre l'histoire et la culture, lire sur d'autres cultures). Sophia comme chez le parent (cta A). CTA : cta A = dernier item, à la première personne ; cta B = au milieu du deck, sur un fait ou une histoire ; cta C = l'appli comme rituel à la place du scroll (« an app like Sophia »). Le texte de base ne cite jamais Sophia ; la version Sophia est dans texte_sophia.",
+ "slides": [
+  {
+   "position": 1,
+   "media_id": "96c0457e",
+   "texte_overlay": "hobbies that will make you\nnoticeably smarter",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7710028373661060353/1.jpg"
+  },
+  {
+   "position": 2,
+   "media_id": "7d25bce6",
+   "texte_overlay": "solving maths puzzles for fun",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7710028373661060353/2.jpg"
+  },
+  {
+   "position": 3,
+   "media_id": "1587c202",
+   "texte_overlay": "chess",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7710028373661060353/3.jpg"
+  },
+  {
+   "position": 4,
+   "media_id": "07ee1983",
+   "texte_overlay": "sudoku",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7710028373661060353/4.jpg"
+  },
+  {
+   "position": 5,
+   "media_id": "0303ccc2",
+   "texte_overlay": "podcasts instead of music",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7710028373661060353/5.jpg"
+  },
+  {
+   "position": 6,
+   "media_id": "e387dd22",
+   "texte_overlay": "learning history and culture\n\ni read one short lesson\nevery morning.",
+   "texte_sophia": "learning history and culture\n\ni read one short lesson a day on an app\nlike Sophia.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7710028373661060353/6.jpg"
+  },
+  {
+   "position": 7,
+   "media_id": "e9e9aa07",
+   "texte_overlay": "reading about other cultures",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7710028373661060353/7.jpg"
+  },
+  {
+   "position": 8,
+   "media_id": "922a7610",
+   "texte_overlay": "save this",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7710028373661060353/7.jpg"
+  }
+ ]
+}

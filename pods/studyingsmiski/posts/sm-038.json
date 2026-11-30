@@ -1,0 +1,432 @@
+{
+ "id": "sm-038",
+ "type_bleo": "full_test",
+ "musique": {
+  "titre": "New Jeans",
+  "url": "https://www.tiktok.com/music/new-jeans-7251860325203593218"
+ },
+ "notes": "Full test du 30/11 (pods/ROUTINE.md §5.4) : accroche jamais faite chez nous, au format de ses listes d'applis (cartes en timbre, son ciel, stickers, bulle) : « apps i use on the bus to class ». Sophia en 2e carte (slide 3, cta B), ni première ni dernière. Autres applis douces, lues sur leur fiche App Store : Sudoku.com (logique), Daylio (micro-journal), Endel (paysages sonores). Toutes sur l'App Store des 10 pays et sur Android (lookup iTunes du 20 et du 21/11). Musique : la sienne de sa liste du 04/11 (70 k).",
+ "titre": {
+  "en": "apps i use on the bus to class",
+  "fr": "les applis que j'utilise dans le bus pour aller en cours",
+  "es": "apps que uso en el bus de camino a clase",
+  "es-419": "apps que uso en el camión de camino a clase",
+  "it": "app che uso sul bus per andare a lezione",
+  "tr": "derse giderken otobüste kullandığım uygulamalar",
+  "pt-BR": "apps que eu uso no ônibus a caminho da aula",
+  "de": "apps, die ich im bus zur uni nutze",
+  "sl": "aplikacije, ki jih uporabljam na avtobusu do faksa",
+  "hu": "appok, amiket a buszon használok az egyetemre menet"
+ },
+ "legendes": {
+  "en": "my commute, but make it productive 🚌🎧 #studytok #studytips #academicweapon #studentlife #college",
+  "fr": "mon trajet, mais productif 🚌🎧 #studytok #etudiante #conseilsetudes #fac #academicweapon",
+  "es": "mi trayecto, pero productivo 🚌🎧 #studytok #estudiar #universidad #consejosdeestudio #academicweapon",
+  "es-419": "mi trayecto, pero productivo 🚌🎧 #studytok #estudiar #universidad #tipsdeestudio #academicweapon",
+  "it": "il mio tragitto, ma produttivo 🚌🎧 #studytok #studiare #università #consiglistudio #academicweapon",
+  "tr": "yolculuğum, ama verimli 🚌🎧 #studytok #derscalis #üniversite #öğrenci #academicweapon",
+  "pt-BR": "meu trajeto, mas produtivo 🚌🎧 #studytok #estudos #faculdade #dicasdeestudo #academicweapon",
+  "de": "mein weg zur uni, aber produktiv 🚌🎧 #studytok #lernen #studium #lerntipps #academicweapon",
+  "sl": "moja vožnja, ampak produktivna 🚌🎧 #studytok #učenje #študij #faks #academicweapon",
+  "hu": "az utam, csak hasznosan 🚌🎧 #studytok #tanulás #egyetem #tanulásitippek #academicweapon"
+ },
+ "slides": [
+  {
+   "type": "couverture",
+   "fond": "images/fonds/ciel.jpg",
+   "titre_largeur": 470,
+   "elements": [
+    {
+     "type": "sticker",
+     "image": "images/stickers/ecouteurs.png",
+     "x": 30,
+     "y": 130,
+     "l": 240,
+     "rotation": -8
+    },
+    {
+     "type": "sticker",
+     "image": "images/stickers/matcha.png",
+     "x": 830,
+     "y": 130,
+     "l": 180,
+     "rotation": 10
+    },
+    {
+     "type": "sticker",
+     "image": "images/stickers/grenouille-2.png",
+     "x": 30,
+     "y": 720,
+     "l": 290,
+     "rotation": -6
+    },
+    {
+     "type": "sticker",
+     "image": "images/stickers/chat.png",
+     "x": 800,
+     "y": 720,
+     "l": 230,
+     "rotation": 6
+    }
+   ],
+   "en": {
+    "titre": "apps i use\non the bus\nto class",
+    "sous": "commute\nedition"
+   },
+   "fr": {
+    "titre": "les applis de\nmon trajet\nen bus",
+    "sous": "spécial\ntrajet"
+   },
+   "es": {
+    "titre": "apps que uso\nen el bus\na clase",
+    "sous": "edición\ntrayecto"
+   },
+   "es-419": {
+    "titre": "apps que uso\nen el camino\na clase",
+    "sous": "edición\ntrayecto"
+   },
+   "it": {
+    "titre": "app che uso\nsul bus per\nandare a\nlezione",
+    "sous": "edizione\ntragitto"
+   },
+   "tr": {
+    "titre": "otobüste\nkullandığım\nuygulamalar",
+    "sous": "yolculuk\nversiyonu"
+   },
+   "pt-BR": {
+    "titre": "apps que eu\nuso no ônibus\npra aula",
+    "sous": "edição\ntrajeto"
+   },
+   "de": {
+    "titre": "apps für den\nbus zur uni",
+    "sous": "pendel-\nedition"
+   },
+   "sl": {
+    "titre": "aplikacije za\navtobus\ndo faksa",
+    "sous": "izdaja\nza vožnjo"
+   },
+   "hu": {
+    "titre": "appok a\nbuszútra",
+    "sous": "utazós\nkiadás"
+   }
+  },
+  {
+   "type": "appli",
+   "fond": "images/fonds/ciel.jpg",
+   "icone": "images/applis/sudoku/icone.jpg",
+   "max_lignes": 6,
+   "elements": [
+    {
+     "type": "sticker",
+     "image": "images/stickers/puzzle.png",
+     "x": 70,
+     "y": 730,
+     "l": 220,
+     "rotation": -12
+    },
+    {
+     "type": "sticker",
+     "image": "images/stickers/grenouille-1.png",
+     "x": 790,
+     "y": 710,
+     "l": 250,
+     "rotation": 6
+    }
+   ],
+   "en": {
+    "nom": "Sudoku.com",
+    "plateformes": "iOS, Android",
+    "texte": "one easy sudoku between stops. it wakes my brain up gently before the first lecture."
+   },
+   "fr": {
+    "nom": "Sudoku.com",
+    "plateformes": "iOS, Android",
+    "texte": "un sudoku facile entre deux arrêts. ça réveille mon cerveau en douceur avant le premier cours."
+   },
+   "es": {
+    "nom": "Sudoku.com",
+    "plateformes": "iOS, Android",
+    "texte": "un sudoku fácil entre parada y parada. despierta mi cerebro con suavidad antes de la primera clase."
+   },
+   "es-419": {
+    "nom": "Sudoku.com",
+    "plateformes": "iOS, Android",
+    "texte": "un sudoku fácil entre parada y parada. despierta mi cerebro con calma antes de la primera clase."
+   },
+   "it": {
+    "nom": "Sudoku.com",
+    "plateformes": "iOS, Android",
+    "texte": "un sudoku facile tra una fermata e l'altra. sveglia il cervello con dolcezza prima della prima lezione."
+   },
+   "tr": {
+    "nom": "Sudoku.com",
+    "plateformes": "iOS, Android",
+    "texte": "duraklar arasında kolay bir sudoku. ilk dersten önce beynimi nazikçe uyandırıyor."
+   },
+   "pt-BR": {
+    "nom": "Sudoku.com",
+    "plateformes": "iOS, Android",
+    "texte": "um sudoku fácil entre um ponto e outro. acorda meu cérebro de leve antes da primeira aula."
+   },
+   "de": {
+    "nom": "Sudoku.com",
+    "plateformes": "iOS, Android",
+    "texte": "ein leichtes sudoku zwischen zwei haltestellen. es weckt meinen kopf sanft vor der ersten vorlesung."
+   },
+   "sl": {
+    "nom": "Sudoku.com",
+    "plateformes": "iOS, Android",
+    "texte": "lahek sudoku med postajami. nežno prebudi možgane pred prvim predavanjem."
+   },
+   "hu": {
+    "nom": "Sudoku.com",
+    "plateformes": "iOS, Android",
+    "texte": "egy könnyű sudoku két megálló között. gyengéden felébreszti az agyam az első óra előtt."
+   }
+  },
+  {
+   "type": "appli",
+   "sophia": true,
+   "fond": "images/fonds/ciel.jpg",
+   "max_lignes": 5,
+   "elements": [
+    {
+     "type": "polaroid",
+     "image": "images/photos/cafe.jpg",
+     "x": 35,
+     "y": 695,
+     "l": 400,
+     "h": 315,
+     "rotation": -4
+    },
+    {
+     "type": "sticker",
+     "image": "images/stickers/dango.png",
+     "x": 850,
+     "y": 100,
+     "l": 170,
+     "rotation": 14
+    },
+    {
+     "type": "bulle",
+     "x": 465,
+     "y": 700,
+     "l": 440,
+     "h": 250,
+     "queue": {
+      "x": 415,
+      "y": 850
+     }
+    }
+   ],
+   "en": {
+    "nom": "Sophia",
+    "plateformes": "iOS",
+    "texte": "short lessons written by actual professors, so you learn something new every day in 10 minutes!",
+    "bulle": "my favorite part of the commute!"
+   },
+   "fr": {
+    "nom": "Sophia",
+    "plateformes": "iOS",
+    "texte": "des leçons courtes écrites par de vrais profs, pour apprendre un truc nouveau chaque jour en 10 minutes !",
+    "bulle": "mon moment préféré du trajet !"
+   },
+   "es": {
+    "nom": "Sophia",
+    "plateformes": "iOS",
+    "texte": "lecciones cortas escritas por profesores de verdad, ¡para aprender algo nuevo cada día en 10 minutos!",
+    "bulle": "¡mi parte favorita del trayecto!"
+   },
+   "es-419": {
+    "nom": "Sophia",
+    "plateformes": "iOS",
+    "texte": "lecciones cortas escritas por profesores de verdad, ¡para aprender algo nuevo cada día en 10 minutos!",
+    "bulle": "¡mi parte favorita del trayecto!"
+   },
+   "it": {
+    "nom": "Sophia",
+    "plateformes": "iOS",
+    "texte": "lezioni brevi scritte da veri professori, così impari qualcosa di nuovo ogni giorno in 10 minuti!",
+    "bulle": "la mia parte preferita del tragitto!"
+   },
+   "tr": {
+    "nom": "Sophia",
+    "plateformes": "iOS",
+    "texte": "gerçek öğretmenlerin yazdığı kısa dersler, her gün 10 dakikada yeni bir şey öğrenmek için!",
+    "bulle": "yolculuğun en sevdiğim kısmı!"
+   },
+   "pt-BR": {
+    "nom": "Sophia",
+    "plateformes": "iOS",
+    "texte": "aulas curtas escritas por professores de verdade, pra aprender algo novo todo dia em 10 minutos!",
+    "bulle": "minha parte favorita do trajeto!"
+   },
+   "de": {
+    "nom": "Sophia",
+    "plateformes": "iOS",
+    "texte": "kurze lektionen von echten profs, damit du jeden tag in 10 minuten etwas neues lernst!",
+    "bulle": "mein lieblingsteil vom weg!"
+   },
+   "sl": {
+    "nom": "Sophia",
+    "plateformes": "iOS",
+    "texte": "kratke lekcije, ki jih pišejo pravi profesorji, da se vsak dan v 10 minutah naučiš nekaj novega!",
+    "bulle": "moj najljubši del vožnje!"
+   },
+   "hu": {
+    "nom": "Sophia",
+    "plateformes": "iOS",
+    "texte": "rövid leckék, amiket igazi tanárok írnak, hogy minden nap 10 perc alatt tanulj valami újat!",
+    "bulle": "az utazás kedvenc része!"
+   }
+  },
+  {
+   "type": "appli",
+   "fond": "images/fonds/ciel.jpg",
+   "icone": "images/applis/daylio/icone.jpg",
+   "max_lignes": 6,
+   "elements": [
+    {
+     "type": "sticker",
+     "image": "images/stickers/carnet.png",
+     "x": 70,
+     "y": 740,
+     "l": 210,
+     "rotation": -10
+    },
+    {
+     "type": "sticker",
+     "image": "images/stickers/oiseau.png",
+     "x": 820,
+     "y": 750,
+     "l": 190,
+     "rotation": 6
+    }
+   ],
+   "en": {
+    "nom": "Daylio",
+    "plateformes": "iOS, Android",
+    "texte": "two taps to log how i feel before the day starts. a tiny check-in that keeps me honest with myself."
+   },
+   "fr": {
+    "nom": "Daylio",
+    "plateformes": "iOS, Android",
+    "texte": "deux clics pour noter comment je me sens avant que la journée commence. un mini check-in qui me garde honnête avec moi-même."
+   },
+   "es": {
+    "nom": "Daylio",
+    "plateformes": "iOS, Android",
+    "texte": "dos toques para apuntar cómo me siento antes de empezar el día. un mini check-in que me mantiene sincera conmigo."
+   },
+   "es-419": {
+    "nom": "Daylio",
+    "plateformes": "iOS, Android",
+    "texte": "dos toques para anotar cómo me siento antes de empezar el día. un mini check-in que me mantiene honesta conmigo."
+   },
+   "it": {
+    "nom": "Daylio",
+    "plateformes": "iOS, Android",
+    "texte": "due tocchi per segnare come mi sento prima che inizi la giornata. un mini check-in che mi tiene sincera con me stessa."
+   },
+   "tr": {
+    "nom": "Daylio",
+    "plateformes": "iOS, Android",
+    "texte": "gün başlamadan nasıl hissettiğimi iki dokunuşla kaydediyorum. kendime karşı dürüst kalmamı sağlayan minik bir kontrol."
+   },
+   "pt-BR": {
+    "nom": "Daylio",
+    "plateformes": "iOS, Android",
+    "texte": "dois toques pra marcar como eu tô antes do dia começar. um check-in rapidinho que me mantém sincera comigo."
+   },
+   "de": {
+    "nom": "Daylio",
+    "plateformes": "iOS, Android",
+    "texte": "zwei taps, um festzuhalten, wie es mir geht, bevor der tag beginnt. ein kleiner check-in, der mich ehrlich mit mir hält."
+   },
+   "sl": {
+    "nom": "Daylio",
+    "plateformes": "iOS, Android",
+    "texte": "dva dotika, da zapišem, kako se počutim, preden se dan začne. mali check-in, ki me drži iskreno s sabo."
+   },
+   "hu": {
+    "nom": "Daylio",
+    "plateformes": "iOS, Android",
+    "texte": "két koppintás, hogy rögzítsem, hogy vagyok, mielőtt elkezdődik a nap. egy mini check-in, ami őszintén tart magammal."
+   }
+  },
+  {
+   "type": "appli",
+   "fond": "images/fonds/ciel.jpg",
+   "icone": "images/applis/endel/icone.jpg",
+   "max_lignes": 6,
+   "elements": [
+    {
+     "type": "sticker",
+     "image": "images/stickers/nuage-son.png",
+     "x": 40,
+     "y": 730,
+     "l": 300,
+     "rotation": -4
+    },
+    {
+     "type": "sticker",
+     "image": "images/stickers/grenouille-casque.png",
+     "x": 800,
+     "y": 730,
+     "l": 220,
+     "rotation": 4
+    }
+   ],
+   "en": {
+    "nom": "Endel",
+    "plateformes": "iOS, Android",
+    "texte": "focus sounds in my earphones on the ride home. the noise of the bus just disappears."
+   },
+   "fr": {
+    "nom": "Endel",
+    "plateformes": "iOS, Android",
+    "texte": "des sons de concentration dans mes écouteurs au retour. le bruit du bus disparaît complètement."
+   },
+   "es": {
+    "nom": "Endel",
+    "plateformes": "iOS, Android",
+    "texte": "sonidos de concentración con los cascos de vuelta a casa. el ruido del bus simplemente desaparece."
+   },
+   "es-419": {
+    "nom": "Endel",
+    "plateformes": "iOS, Android",
+    "texte": "sonidos de concentración en los audífonos de regreso a casa. el ruido del camino simplemente desaparece."
+   },
+   "it": {
+    "nom": "Endel",
+    "plateformes": "iOS, Android",
+    "texte": "suoni per la concentrazione nelle cuffiette al ritorno. il rumore del bus sparisce."
+   },
+   "tr": {
+    "nom": "Endel",
+    "plateformes": "iOS, Android",
+    "texte": "eve dönerken kulaklığımda odak sesleri. otobüsün gürültüsü kayboluyor."
+   },
+   "pt-BR": {
+    "nom": "Endel",
+    "plateformes": "iOS, Android",
+    "texte": "sons de foco no fone na volta pra casa. o barulho do ônibus simplesmente some."
+   },
+   "de": {
+    "nom": "Endel",
+    "plateformes": "iOS, Android",
+    "texte": "fokus-sounds in den kopfhörern auf dem heimweg. der lärm im bus verschwindet einfach."
+   },
+   "sl": {
+    "nom": "Endel",
+    "plateformes": "iOS, Android",
+    "texte": "zvoki za zbranost v slušalkah na poti domov. hrup avtobusa kar izgine."
+   },
+   "hu": {
+    "nom": "Endel",
+    "plateformes": "iOS, Android",
+    "texte": "fókuszhangok a fülhallgatóban hazafelé. a busz zaja egyszerűen eltűnik."
+   }
+  }
+ ]
+}

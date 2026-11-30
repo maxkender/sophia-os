@@ -1,0 +1,432 @@
+{
+ "id": "sm-039",
+ "type_bleo": "full_test",
+ "musique": {
+  "titre": "doodle - Slowed",
+  "url": "https://www.tiktok.com/music/doodle-slowed-7397023128725833744"
+ },
+ "notes": "Full test du 30/11 (pods/ROUTINE.md §5.4) : accroche jamais faite chez nous, au format de ses listes d'applis (cartes en timbre, papier vert, stickers, bulle) : « apps for my sunday reset ». Sophia en 3e carte (cta C), ni première ni dernière. Autres applis douces, lues sur leur fiche App Store : Notion (notes, tâches, projets), Finch (soin de soi), Habitica (tâches en jeu de rôle). Toutes sur l'App Store des 10 pays et sur Android (lookup iTunes du 20 et du 21/11). Musique : la sienne de son post à 678 k.",
+ "titre": {
+  "en": "apps for my sunday reset",
+  "fr": "les applis de mon reset du dimanche",
+  "es": "apps para mi reset del domingo",
+  "es-419": "apps para mi reset del domingo",
+  "it": "app per il mio reset della domenica",
+  "tr": "pazar sıfırlamam için uygulamalar",
+  "pt-BR": "apps pro meu reset de domingo",
+  "de": "apps für meinen sonntags-reset",
+  "sl": "aplikacije za moj nedeljski reset",
+  "hu": "appok a vasárnapi resetemhez"
+ },
+ "legendes": {
+  "en": "sunday reset, student edition 🕯️🌿 #studytok #studytips #academicweapon #studentlife #college",
+  "fr": "reset du dimanche, version étudiante 🕯️🌿 #studytok #etudiante #conseilsetudes #fac #academicweapon",
+  "es": "reset de domingo, versión estudiante 🕯️🌿 #studytok #estudiar #universidad #consejosdeestudio #academicweapon",
+  "es-419": "reset de domingo, versión estudiante 🕯️🌿 #studytok #estudiar #universidad #tipsdeestudio #academicweapon",
+  "it": "reset della domenica, versione studentessa 🕯️🌿 #studytok #studiare #università #consiglistudio #academicweapon",
+  "tr": "pazar sıfırlaması, öğrenci versiyonu 🕯️🌿 #studytok #derscalis #üniversite #öğrenci #academicweapon",
+  "pt-BR": "reset de domingo, versão estudante 🕯️🌿 #studytok #estudos #faculdade #dicasdeestudo #academicweapon",
+  "de": "sonntags-reset, studi-edition 🕯️🌿 #studytok #lernen #studium #lerntipps #academicweapon",
+  "sl": "nedeljski reset, študentska izdaja 🕯️🌿 #studytok #učenje #študij #faks #academicweapon",
+  "hu": "vasárnapi reset, diák kiadás 🕯️🌿 #studytok #tanulás #egyetem #tanulásitippek #academicweapon"
+ },
+ "slides": [
+  {
+   "type": "couverture",
+   "fond": "images/fonds/vert.jpg",
+   "titre_largeur": 480,
+   "elements": [
+    {
+     "type": "sticker",
+     "image": "images/stickers/bougie.png",
+     "x": 40,
+     "y": 150,
+     "l": 200,
+     "rotation": -8
+    },
+    {
+     "type": "sticker",
+     "image": "images/stickers/washi.png",
+     "x": 800,
+     "y": 130,
+     "l": 230,
+     "rotation": 12
+    },
+    {
+     "type": "sticker",
+     "image": "images/stickers/grenouille-2.png",
+     "x": 30,
+     "y": 730,
+     "l": 280,
+     "rotation": -6
+    },
+    {
+     "type": "sticker",
+     "image": "images/stickers/plante.png",
+     "x": 830,
+     "y": 740,
+     "l": 190,
+     "rotation": 6
+    }
+   ],
+   "en": {
+    "titre": "apps for my\nsunday reset",
+    "sous": "new week,\nfresh start"
+   },
+   "fr": {
+    "titre": "les applis de\nmon reset du\ndimanche",
+    "sous": "nouvelle semaine,\nnouveau départ"
+   },
+   "es": {
+    "titre": "apps para mi\nreset del\ndomingo",
+    "sous": "semana nueva,\nempiezo de cero"
+   },
+   "es-419": {
+    "titre": "apps para mi\nreset del\ndomingo",
+    "sous": "semana nueva,\nempiezo de cero"
+   },
+   "it": {
+    "titre": "app per il mio\nreset della\ndomenica",
+    "sous": "nuova settimana,\nnuovo inizio"
+   },
+   "tr": {
+    "titre": "pazar\nreseti\nappleri",
+    "sous": "yeni hafta,\nyeni başlangıç"
+   },
+   "pt-BR": {
+    "titre": "apps pro meu\nreset de\ndomingo",
+    "sous": "semana nova,\ncomeço novo"
+   },
+   "de": {
+    "titre": "apps für\nmeinen\nsonntags-reset",
+    "sous": "neue woche,\nneuer start"
+   },
+   "sl": {
+    "titre": "aplikacije za\nmoj nedeljski\nreset",
+    "sous": "nov teden,\nnov začetek"
+   },
+   "hu": {
+    "titre": "appok a\nvasárnapi\nresetemhez",
+    "sous": "új hét,\nújrakezdés"
+   }
+  },
+  {
+   "type": "appli",
+   "fond": "images/fonds/vert.jpg",
+   "icone": "images/applis/notion/icone.jpg",
+   "max_lignes": 6,
+   "elements": [
+    {
+     "type": "sticker",
+     "image": "images/stickers/crayon.png",
+     "x": 70,
+     "y": 730,
+     "l": 230,
+     "rotation": -14
+    },
+    {
+     "type": "sticker",
+     "image": "images/stickers/grenouille-1.png",
+     "x": 790,
+     "y": 710,
+     "l": 250,
+     "rotation": 6
+    }
+   ],
+   "en": {
+    "nom": "Notion",
+    "plateformes": "iOS, Android",
+    "texte": "one page for the whole week: classes, deadlines and plans. sunday me makes monday me feel calm."
+   },
+   "fr": {
+    "nom": "Notion",
+    "plateformes": "iOS, Android",
+    "texte": "une page pour toute la semaine : cours, deadlines et projets. la moi du dimanche rend la moi du lundi sereine."
+   },
+   "es": {
+    "nom": "Notion",
+    "plateformes": "iOS, Android",
+    "texte": "una página para toda la semana: clases, entregas y planes. la yo del domingo hace que la yo del lunes esté tranquila."
+   },
+   "es-419": {
+    "nom": "Notion",
+    "plateformes": "iOS, Android",
+    "texte": "una página para toda la semana: clases, entregas y planes. la yo del domingo hace que la yo del lunes esté tranquila."
+   },
+   "it": {
+    "nom": "Notion",
+    "plateformes": "iOS, Android",
+    "texte": "una pagina per tutta la settimana: lezioni, scadenze e piani. la me della domenica rende tranquilla la me del lunedì."
+   },
+   "tr": {
+    "nom": "Notion",
+    "plateformes": "iOS, Android",
+    "texte": "tüm hafta için tek bir sayfa: dersler, teslimler ve planlar. pazar günkü ben, pazartesi günkü beni sakinleştiriyor."
+   },
+   "pt-BR": {
+    "nom": "Notion",
+    "plateformes": "iOS, Android",
+    "texte": "uma página pra semana inteira: aulas, prazos e planos. a eu de domingo deixa a eu de segunda tranquila."
+   },
+   "de": {
+    "nom": "Notion",
+    "plateformes": "iOS, Android",
+    "texte": "eine seite für die ganze woche: kurse, abgaben und pläne. das sonntags-ich macht das montags-ich entspannt."
+   },
+   "sl": {
+    "nom": "Notion",
+    "plateformes": "iOS, Android",
+    "texte": "ena stran za ves teden: predavanja, roki in načrti. nedeljska jaz poskrbi, da je ponedeljkova jaz mirna."
+   },
+   "hu": {
+    "nom": "Notion",
+    "plateformes": "iOS, Android",
+    "texte": "egy oldal az egész hétre: órák, határidők és tervek. a vasárnapi én nyugodttá teszi a hétfői ént."
+   }
+  },
+  {
+   "type": "appli",
+   "fond": "images/fonds/vert.jpg",
+   "icone": "images/applis/finch/icone.jpg",
+   "max_lignes": 6,
+   "elements": [
+    {
+     "type": "sticker",
+     "image": "images/stickers/oiseau.png",
+     "x": 70,
+     "y": 740,
+     "l": 210,
+     "rotation": -8
+    },
+    {
+     "type": "sticker",
+     "image": "images/stickers/tasse.png",
+     "x": 820,
+     "y": 740,
+     "l": 200,
+     "rotation": 6
+    }
+   ],
+   "en": {
+    "nom": "Finch",
+    "plateformes": "iOS, Android",
+    "texte": "a little bird i take care of by taking care of myself. it checks in on my week with me."
+   },
+   "fr": {
+    "nom": "Finch",
+    "plateformes": "iOS, Android",
+    "texte": "un petit oiseau dont je prends soin en prenant soin de moi. il fait le point sur ma semaine avec moi."
+   },
+   "es": {
+    "nom": "Finch",
+    "plateformes": "iOS, Android",
+    "texte": "un pajarito que cuido cuidándome a mí. repasa la semana conmigo."
+   },
+   "es-419": {
+    "nom": "Finch",
+    "plateformes": "iOS, Android",
+    "texte": "un pajarito que cuido cuidándome a mí. repasa la semana conmigo."
+   },
+   "it": {
+    "nom": "Finch",
+    "plateformes": "iOS, Android",
+    "texte": "un uccellino di cui mi prendo cura prendendomi cura di me. fa il punto sulla settimana con me."
+   },
+   "tr": {
+    "nom": "Finch",
+    "plateformes": "iOS, Android",
+    "texte": "kendime iyi bakarak baktığım minik bir kuş. haftamı benimle birlikte gözden geçiriyor."
+   },
+   "pt-BR": {
+    "nom": "Finch",
+    "plateformes": "iOS, Android",
+    "texte": "um passarinho que eu cuido cuidando de mim. ele revisa a semana comigo."
+   },
+   "de": {
+    "nom": "Finch",
+    "plateformes": "iOS, Android",
+    "texte": "ein kleiner vogel, um den ich mich kümmere, indem ich mich um mich kümmere. er geht die woche mit mir durch."
+   },
+   "sl": {
+    "nom": "Finch",
+    "plateformes": "iOS, Android",
+    "texte": "majhna ptička, za katero skrbim, ko skrbim zase. z mano pregleda moj teden."
+   },
+   "hu": {
+    "nom": "Finch",
+    "plateformes": "iOS, Android",
+    "texte": "egy kis madár, akiről úgy gondoskodom, hogy magamról gondoskodom. együtt nézzük át a hetemet."
+   }
+  },
+  {
+   "type": "appli",
+   "sophia": true,
+   "fond": "images/fonds/vert.jpg",
+   "max_lignes": 5,
+   "elements": [
+    {
+     "type": "polaroid",
+     "image": "images/photos/cafe.jpg",
+     "x": 35,
+     "y": 695,
+     "l": 400,
+     "h": 315,
+     "rotation": -4
+    },
+    {
+     "type": "sticker",
+     "image": "images/stickers/dango.png",
+     "x": 850,
+     "y": 100,
+     "l": 170,
+     "rotation": 14
+    },
+    {
+     "type": "bulle",
+     "x": 465,
+     "y": 700,
+     "l": 440,
+     "h": 250,
+     "queue": {
+      "x": 415,
+      "y": 850
+     }
+    }
+   ],
+   "en": {
+    "nom": "Sophia",
+    "plateformes": "iOS",
+    "texte": "you learn one new thing a day, like why we dream, with a little quiz after so it sticks!",
+    "bulle": "the best part of my sunday!"
+   },
+   "fr": {
+    "nom": "Sophia",
+    "plateformes": "iOS",
+    "texte": "tu apprends un truc nouveau par jour, comme pourquoi on rêve, avec un petit quiz après pour le retenir !",
+    "bulle": "mon moment préféré du dimanche !"
+   },
+   "es": {
+    "nom": "Sophia",
+    "plateformes": "iOS",
+    "texte": "aprendes una cosa nueva al día, como por qué soñamos, ¡con un quiz cortito después para que se te quede!",
+    "bulle": "¡lo mejor de mi domingo!"
+   },
+   "es-419": {
+    "nom": "Sophia",
+    "plateformes": "iOS",
+    "texte": "aprendes una cosa nueva al día, como por qué soñamos, ¡con un quiz cortito después para que se te quede!",
+    "bulle": "¡lo mejor de mi domingo!"
+   },
+   "it": {
+    "nom": "Sophia",
+    "plateformes": "iOS",
+    "texte": "impari una cosa nuova al giorno, tipo perché sogniamo, con un piccolo quiz dopo così ti resta!",
+    "bulle": "la parte più bella della mia domenica!"
+   },
+   "tr": {
+    "nom": "Sophia",
+    "plateformes": "iOS",
+    "texte": "her gün yeni bir şey öğrenirsin, mesela neden rüya gördüğümüzü, sonra aklında kalsın diye küçük bir test!",
+    "bulle": "pazarımın en güzel kısmı!"
+   },
+   "pt-BR": {
+    "nom": "Sophia",
+    "plateformes": "iOS",
+    "texte": "você aprende uma coisa nova por dia, tipo por que a gente sonha, com um quiz rapidinho depois pra fixar!",
+    "bulle": "a melhor parte do meu domingo!"
+   },
+   "de": {
+    "nom": "Sophia",
+    "plateformes": "iOS",
+    "texte": "du lernst jeden tag etwas neues, zum beispiel warum wir träumen, mit einem kleinen quiz danach, damit es hängen bleibt!",
+    "bulle": "das beste an meinem sonntag!"
+   },
+   "sl": {
+    "nom": "Sophia",
+    "plateformes": "iOS",
+    "texte": "vsak dan se naučiš nekaj novega, na primer zakaj sanjamo, potem pa kratek kviz, da ti ostane v glavi!",
+    "bulle": "najlepši del moje nedelje!"
+   },
+   "hu": {
+    "nom": "Sophia",
+    "plateformes": "iOS",
+    "texte": "minden nap tanulsz valami újat, például hogy miért álmodunk, utána egy kis kvíz, hogy megmaradjon!",
+    "bulle": "a vasárnapom legjobb része!"
+   }
+  },
+  {
+   "type": "appli",
+   "fond": "images/fonds/vert.jpg",
+   "icone": "images/applis/habitica/icone.jpg",
+   "max_lignes": 6,
+   "elements": [
+    {
+     "type": "sticker",
+     "image": "images/stickers/epee.png",
+     "x": 70,
+     "y": 700,
+     "l": 300,
+     "rotation": -8
+    },
+    {
+     "type": "sticker",
+     "image": "images/stickers/chat.png",
+     "x": 800,
+     "y": 720,
+     "l": 220,
+     "rotation": 5
+    }
+   ],
+   "en": {
+    "nom": "Habitica",
+    "plateformes": "iOS, Android",
+    "texte": "my chores and study tasks turned into a tiny game. finishing them earns gold for my character."
+   },
+   "fr": {
+    "nom": "Habitica",
+    "plateformes": "iOS, Android",
+    "texte": "mes corvées et mes tâches de révision transformées en mini jeu. les finir rapporte de l'or à mon personnage."
+   },
+   "es": {
+    "nom": "Habitica",
+    "plateformes": "iOS, Android",
+    "texte": "mis tareas de casa y de estudio convertidas en un mini juego. terminarlas le da oro a mi personaje."
+   },
+   "es-419": {
+    "nom": "Habitica",
+    "plateformes": "iOS, Android",
+    "texte": "mis pendientes de la casa y del estudio convertidos en un mini juego. terminarlos le da oro a mi personaje."
+   },
+   "it": {
+    "nom": "Habitica",
+    "plateformes": "iOS, Android",
+    "texte": "faccende e compiti di studio trasformati in un piccolo gioco. finirli fa guadagnare oro al mio personaggio."
+   },
+   "tr": {
+    "nom": "Habitica",
+    "plateformes": "iOS, Android",
+    "texte": "ev işlerim ve ders görevlerim minik bir oyuna dönüşüyor. bitirdikçe karakterim altın kazanıyor."
+   },
+   "pt-BR": {
+    "nom": "Habitica",
+    "plateformes": "iOS, Android",
+    "texte": "minhas tarefas de casa e de estudo viram um joguinho. terminar cada uma dá ouro pra minha personagem."
+   },
+   "de": {
+    "nom": "Habitica",
+    "plateformes": "iOS, Android",
+    "texte": "haushalt und lernaufgaben als kleines spiel. wenn ich sie erledige, bekommt meine figur gold."
+   },
+   "sl": {
+    "nom": "Habitica",
+    "plateformes": "iOS, Android",
+    "texte": "hišna opravila in naloge za učenje spremenjene v majhno igro. ko jih končam, moj lik dobi zlato."
+   },
+   "hu": {
+    "nom": "Habitica",
+    "plateformes": "iOS, Android",
+    "texte": "a házimunka és a tanulós feladataim egy kis játékká válnak. ha befejezem őket, a karakterem aranyat kap."
+   }
+  }
+ ]
+}

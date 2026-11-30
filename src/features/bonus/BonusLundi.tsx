@@ -3,7 +3,6 @@ import * as React from "react";
 
 import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
-import { Link } from "react-router-dom";
 
 import { DonnerBonus } from "./DonnerBonus";
 import { envoyerBonus, lireCarteBonus, payerBonusRuul, retirerBonus, type LigneBonusLundi } from "./api";
@@ -12,11 +11,11 @@ import { delaiCm, jourMois, LIBELLE_TYPE, totaux } from "./lundi";
 const dollars = (n: number) => `${Number(n).toFixed(2)} $`;
 
 /**
- * 0564 : la carte « Bonus de lundi » (Weekly decisions). Comment Masters,
+ * 0564 : la carte « Bonus de lundi » (page Bonus ; 30/11 : plus dans Décisions, qui a un lien). Comment Masters,
  * parrainages et bonus donnés en une phrase ; total + 10 % de frais Upwork.
  * Rien ne part sans « Tout envoyer » (bonus Upwork, compte de Max).
  */
-export function BonusLundi({ avecDonner = true, lienPage = false }: { avecDonner?: boolean; lienPage?: boolean }) {
+export function BonusLundi({ avecDonner = true }: { avecDonner?: boolean }) {
   const qc = useQueryClient();
   const q = useQuery({ queryKey: ["bonus-lundi"], queryFn: lireCarteBonus });
   const [occupe, setOccupe] = React.useState<string | null>(null);
@@ -66,11 +65,6 @@ export function BonusLundi({ avecDonner = true, lienPage = false }: { avecDonner
           <Button size="sm" disabled={occupe !== null || t.n === 0 || !c.test_valide} onClick={toutEnvoyer}>
             {occupe === "envoyer" ? "Envoi…" : `Tout envoyer (${dollars(t.totalFrais)})`}
           </Button>
-          {lienPage ? (
-            <Link to="/admin/auto/bonus" className="self-center text-sm underline" data-testid="lien-page-bonus">
-              Ouvrir la page Bonus (historique) →
-            </Link>
-          ) : null}
         </div>
         {message ? <p className="text-sm" role="status">{message}</p> : null}
         {c.lignes.length === 0 ? (

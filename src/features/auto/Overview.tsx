@@ -196,8 +196,10 @@ function Compteur({ n, libelle, vers, alerte }: { n: number; libelle: string; ve
 
 /**
  * Prompt 22, partie 3 : « Today », des compteurs cliquables. Un clic mène à
- * la bonne page, déjà filtrée (Logs pour les messages partis, Needs you pour
- * ce qui est à lire, Recruits pour les Kills, les contrats et les arrêts).
+ * la bonne page, déjà filtrée (le journal de l'automatisation pour les messages
+ * partis, Problèmes pour ce qui est à lire, Recruits pour les Kills, les contrats
+ * et les arrêts). 30/11 (étape 2) : sortie de Vue d'ensemble, elle est en tête de
+ * Messages envoyés › Journal de l'automatisation (le journal qu'elle filtre).
  */
 export function CarteAujourdhui() {
   const { t } = useTranslation();
@@ -208,7 +210,7 @@ export function CarteAujourdhui() {
   const total = messages.reduce((s, [, n]) => s + n, 0);
   const jour = d?.jour ?? "";
   const journal = (action?: string) =>
-    `/admin/auto/logs?source=message&du=${jour}&au=${jour}${action ? `&action=${encodeURIComponent(action)}` : ""}`;
+    `/admin/auto/sent?onglet=automatisation&source=message&du=${jour}&au=${jour}${action ? `&action=${encodeURIComponent(action)}` : ""}`;
   return (
     <Card data-testid="carte-aujourdhui">
       <CardHeader>
@@ -234,8 +236,8 @@ export function CarteAujourdhui() {
             </div>
             <div className="flex flex-wrap gap-2">
               <Compteur n={d.kills.length} libelle={t("auto.today.kills")} vers="/admin/auto/recruits?risque=1" alerte />
-              <Compteur n={d.a_lire} libelle={t("auto.today.aLire")} vers="/admin/auto/needs-you?type=message_a_lire,reponse_peu_sure" alerte />
-              <Compteur n={d.questions_paie} libelle={t("auto.today.questionsPaie")} vers="/admin/auto/needs-you?type=question_paie" alerte />
+              <Compteur n={d.a_lire} libelle={t("auto.today.aLire")} vers="/admin/auto/problemes?type=message_a_lire,reponse_peu_sure" alerte />
+              <Compteur n={d.questions_paie} libelle={t("auto.today.questionsPaie")} vers="/admin/auto/problemes?type=question_paie" alerte />
               <Compteur n={d.contrats_a_relier} libelle={t("auto.today.contrats")} vers="/admin/auto/recruits#contrats" alerte />
               <Compteur n={d.arrets_a_la_main} libelle={t("auto.today.arrets")} vers="/admin/auto/recruits#arrets" alerte />
               <Compteur n={d.paie_a_verifier} libelle={t("auto.today.paie")} vers="/admin/auto/payroll" alerte />

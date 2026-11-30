@@ -735,7 +735,7 @@ export const fr = {
           types: { relance: "Relance du jour", jeudi: "Nudge du jeudi", jeudi_recrue: "Jeudi (recrue)", bienvenue: "Bienvenue", recreer: "Popup Recreate", recreer_upwork: "Recreate (Upwork)", lundi_soir: "Lundi 20 h", connexion: "Relance connexion", tiktok: "Relance TikTok", handle: "@ TikTok introuvable", double: "Double", kill: "Fin de contrat (Kill)", arret: "Arrêt", lien_mot_de_passe: "Lien mot de passe" },
         },
         ongletsAria: "Onglets de Messages envoyés",
-        onglets: { journal: "Journal", approuver: "À approuver", main: "À la main (HM)", prevus: "Prévu", apercu: "Aperçu", textes: "Textes", timing: "Délais" },
+        onglets: { journal: "Journal des messages", automatisation: "Journal de l'automatisation", approuver: "À approuver", main: "À la main (HM)", prevus: "Prévu", apercu: "Aperçu", textes: "Textes", timing: "Délais" },
         journal: {
           titre: "Tous les messages envoyés",
           aide: "Accueil, étapes 1 à 4, lundi, check du lundi minuit, jeudi, Kill, arrêt, réponses automatiques, pop-ups et notes du tableau de bord. Le plus récent d'abord.",
@@ -905,6 +905,11 @@ export const fr = {
         attentionOn: "« Tout le monde » : l'OS paiera vraiment tous les contrats par l'API. Une confirmation sera demandée.",
         confirmerOn: "Passer la paie par l'API sur « Tout le monde » ? De vrais paiements partiront sur Upwork, sans clic, à l'heure de la paie automatique. Annule si tu n'es pas sûr.",
         onAnnule: "Rien n'est enregistré : la paie par l'API reste comme avant.",
+      },
+      // 30/11 (nettoyage, étape 2) : la page « Bot » (ce que le bot sait), en onglets.
+      bot: {
+        ongletsAria: "Onglets de la page Bot",
+        onglets: { faq: "FAQ", officielles: "Réponses officielles", regles: "Règles des bots" },
       },
       faq: {
         phrase: "Le bot répond à partir des guides Notion et des réponses validées. Pour changer une réponse, modifie la page Notion : le bot l’utilise dans l’heure.",
@@ -5160,10 +5165,21 @@ export const fr = {
     },
     auto: {
       section: "Automatisation du recrutement",
-      switchesDeplaces: "Les interrupteurs (off / test / on), la paie par l'API et le bot FAQ sont maintenant dans Vue d'ensemble → Interrupteurs :",
-      // 30/11 : Réglages (la grille des pages rangées) et les sections de Décisions de la semaine.
-      reglages: { pagesRangees: "Pages rangées ici (adresses et données gardées)" },
-      decisions: { sections: { coherence: "Cohérence", bonus: "Bonus de lundi", doubles: "2e comptes proposés" } },
+      switchesDeplaces: "Le grand interrupteur, les freins, les interrupteurs (off / test / on), la paie par l'API et le bot FAQ sont dans Automatisation du recrutement →",
+      // 30/11 : Réglages (les interrupteurs, les autres réglages, la grille des pages rangées) et les sections de Décisions de la semaine.
+      reglages: {
+        pagesRangees: "Pages rangées ici (adresses et données gardées)",
+        autres: "Autres réglages",
+        autresAide: "Ces réglages restent dans leur page, à côté de ce qu'ils règlent :",
+        liens: { decisions: "Décisions › Réglages", paie: "Paie › Réglages et zones", messages: "Messages envoyés › Textes et règles" },
+      },
+      decisions: { sections: { coherence: "Cohérence", doubles: "2e comptes proposés" }, lienBonus: "Bonus de la semaine →" },
+      // 30/11 (étape 2) : la page Ruul, la seule place des listes à ajouter / inviter.
+      ajoutRuul: {
+        titre: "À ajouter / inviter sur Ruul",
+        autres: "Liste du dimanche et agent Ruul",
+        autresAide: "Les mêmes posteurs vus autrement : la liste du mail du dimanche (zone, tarif, cocher en lot) et le texte à copier pour l'agent qui invite dans Ruul.",
+      },
       // 12/11 (OS clair) : le menu de la section, 10 entrées.
       menu: {
         aujourdhui: "Aujourd'hui",
@@ -5187,7 +5203,7 @@ export const fr = {
         paie: "La paie du lundi, Upwork et Ruul.",
         rapport_kills: "Les kills du samedi étape par étape, et les incohérences de toute la base.",
         support: "Demandes des posteurs, bot, consignes, règles.",
-        reglages: "Relances Ruul et pages rangées hors du menu.",
+        reglages: "Grand interrupteur, freins, interrupteurs, relances Ruul ; les pages rangées hors du menu.",
       },
       pages: {
         qualite: { titre: "Qualité du support" },
@@ -5200,7 +5216,6 @@ export const fr = {
         sent: { titre: "Messages envoyés" },
         received: { titre: "Messages reçus" },
         needs: { titre: "Problèmes" },
-        cartes: { titre: "Problèmes · cartes (ancienne vue)" },
         problems: { titre: "Alertes système" },
         disputes: { titre: "Disputes" },
         payroll: { titre: "Paie" },
@@ -5209,13 +5224,10 @@ export const fr = {
         candidats_ruul: { titre: "Candidats Ruul" },
         ruul_suivi: { titre: "Ruul" },
         upwork_ajouter: { titre: "À ajouter sur Upwork – nouvelle cohorte" },
-        faq: { titre: "Bot FAQ" },
-        officielles: { titre: "Réponses officielles" },
+        faq: { titre: "Bot" },
         support: { titre: "Support" },
         parrainage: { titre: "Parrainage" },
         slack: { titre: "À retirer de Slack" },
-        logs: { titre: "Journal" },
-        regles_bots: { titre: "Règles des bots" },
       },
       // Prompt 22, partie 11 : la phrase en haut de chaque page (et sous son nom dans le menu).
       freins: {
@@ -5231,33 +5243,32 @@ export const fr = {
         ouvrir: "Ouvrir",
         gravites: { grave: "Grave", attention: "À surveiller" },
         types: {
-          pause: { titre: "Toute l'automatisation est en pause (par {{par}})", proposition: "Rien ne part : ni welcome, ni relance, ni paie. Si ce n'est pas voulu, rallume-la dans Vue d'ensemble (bouton rouge)." },
+          pause: { titre: "Toute l'automatisation est en pause (par {{par}})", proposition: "Rien ne part : ni welcome, ni relance, ni paie. Si ce n'est pas voulu, rallume-la dans Réglages (bouton rouge)." },
           upwork_deconnecte: { titre: "Compte Upwork de {{compte}} déconnecté : {{erreur}}", proposition: "Les messages et la paie par ce compte s'arrêtent. Reconnecte-le dans Vue d'ensemble → Upwork (Connecter), puis lance Diagnostic." },
           upwork_jeton: { titre: "Le jeton Upwork de {{compte}} ne se renouvelle pas : {{erreur}}", proposition: "Il se déconnectera à l'expiration. Reconnecte dans Vue d'ensemble → Upwork maintenant ; si ça échoue encore, vérifie UPWORK_CLIENT_ID / SECRET dans les secrets Supabase." },
           upwork_expire: { titre: "Le jeton Upwork de {{compte}} expire bientôt", proposition: "Un appel le renouvelle. Ouvre Vue d'ensemble → Upwork et lance Diagnostic ; si le renouvellement échoue, reconnecte." },
-          upwork_plein: { titre: "Limite de messages Upwork atteinte sur tous les comptes ({{max}} conversations aujourd'hui) : les nudges et relances ne partent plus sur Upwork", proposition: "Ils attendent demain ; les welcomes vont aux HM (To send by hand). Envoie les urgents sur Slack, ou baisse les relances dans Vue d'ensemble → Interrupteurs jusqu'à demain." },
+          upwork_plein: { titre: "Limite de messages Upwork atteinte sur tous les comptes ({{max}} conversations aujourd'hui) : les nudges et relances ne partent plus sur Upwork", proposition: "Ils attendent demain ; les welcomes vont aux HM (To send by hand). Envoie les urgents sur Slack, ou baisse les relances dans Réglages → Interrupteurs jusqu'à demain." },
           upwork_plein_un: { titre: "Limite Upwork atteinte sur le compte de {{compte}} ({{n}}/{{max}})", proposition: "L'autre compte prend le relais. Si les deux sont pleins, les messages attendent demain : garde seulement les importants aujourd'hui." },
-          upwork_429: { titre: "Upwork : trop de requêtes (429), dernière à {{heure}}", proposition: "Les fréquences sont doublées pour la journée automatiquement. Si ça revient, mets Welcome et Replies à 60 min dans Vue d'ensemble → Interrupteurs, et regarde dans le Journal l'action qui appelle le plus." },
-          appels_api: { titre: "Appels à l'API Upwork aujourd'hui : {{n}} / {{limite}}", proposition: "Baisse les fréquences dans Vue d'ensemble → Interrupteurs, et regarde dans le Journal quelle action appelle le plus (relances, contexte, lecture des contrats)." },
+          upwork_429: { titre: "Upwork : trop de requêtes (429), dernière à {{heure}}", proposition: "Les fréquences sont doublées pour la journée automatiquement. Si ça revient, mets Welcome et Replies à 60 min dans Réglages → Interrupteurs, et regarde dans le Journal de l'automatisation l'action qui appelle le plus." },
+          appels_api: { titre: "Appels à l'API Upwork aujourd'hui : {{n}} / {{limite}}", proposition: "Baisse les fréquences dans Réglages → Interrupteurs, et regarde dans le Journal de l'automatisation quelle action appelle le plus (relances, contexte, lecture des contrats)." },
           tache_off: { titre: "La tâche {{tache}} est arrêtée (cron {{job}} absent ou désactivé)", proposition: "Rien de cette tâche ne tourne. Demande-moi de recréer le cron {{job}}, ou rallume-le." },
           tache_erreur: { titre: "La tâche {{tache}} a échoué : {{message}}", proposition: "Ouvre le Journal ({{job}}) pour voir l'erreur. Si ça se répète, envoie-la-moi avec l'heure : je la débogue." },
           tache_retard: { titre: "La tâche {{tache}} est en retard", proposition: "Vérifie dans le Journal que le cron {{job}} tourne ; une limite Upwork (429) peut le retarder." },
-          frein_plafond_heure: { titre: "Messages « {{type}} » en pause : plafond horaire atteint", proposition: "L'OS les a arrêtés pour éviter une rafale. Vérifie dans Messages envoyés qu'ils sont justes, puis « Reprendre » dans Vue d'ensemble." },
-          frein_deja_fait: { titre: "Messages « {{type}} » en pause : trop de destinataires avaient déjà fait l'étape", proposition: "La règle lit sans doute des données anciennes. Vérifie quelques destinataires dans Messages envoyés avant « Reprendre » dans Vue d'ensemble." },
+          frein_plafond_heure: { titre: "Messages « {{type}} » en pause : plafond horaire atteint", proposition: "L'OS les a arrêtés pour éviter une rafale. Vérifie dans Messages envoyés qu'ils sont justes, puis « Reprendre » dans Réglages." },
+          frein_deja_fait: { titre: "Messages « {{type}} » en pause : trop de destinataires avaient déjà fait l'étape", proposition: "La règle lit sans doute des données anciennes. Vérifie quelques destinataires dans Messages envoyés avant « Reprendre » dans Réglages." },
         },
       },
       phrases: {
         qualite: "Semaine par semaine : la part réglée sans humain (objectif 70 %), le délai de 1re réponse, les rouverts, les cas pour toi par sujet, les emails et 10 réponses du bot à relire.",
         aujourdhui: "Tout ce qui t'attend, en une page : à valider, argent, posteurs, contenu, technique, chiffres. Une ligne par problème ; clic = posteurs, fil et réponse proposée.",
-        reglages: "Les relances Ruul et les pages sorties du menu, rangées ici avec leur phrase. Les interrupteurs sont dans Vue d'ensemble.",
-        overview: "Tout ce que fait l'automatisation, sur une page. Le bouton rouge arrête toutes les actions automatiques.",
+        reglages: "Tous les réglages de l'automatisation : le bouton rouge qui arrête toutes les actions automatiques, les freins, les interrupteurs off / test / on, les relances Ruul. En bas, les pages sorties du menu.",
+        overview: "La santé de l'automatisation sur une page : connexions Upwork, dernier passage de chaque tâche, cette semaine. Les interrupteurs sont dans Réglages.",
         recruits: "Chaque recrue jusqu'à son 1er post : étapes, messages envoyés, prochaine relance.",
         cohorts: "Chaque cohorte d'un coup d'œil : la prochaine sera-t-elle prête dimanche minuit, et comment ont fait les précédentes. Lecture seule.",
         decisions: "Jeudi : Nudge ou Recreate, compte par compte, rien ne part avant « Envoyer ». Samedi : Kill, Double ou Keep, rien ne se passe avant « Valider ».",
-        sent: "Chaque message que l'OS envoie aux recrues et aux posteurs, et les textes qu'il utilise.",
+        sent: "Chaque message que l'OS envoie aux recrues et aux posteurs, les textes qu'il utilise, et le journal de tout ce que l'automatisation a fait.",
         received: "Tout ce que les posteurs nous écrivent, trié par l'OS.",
         needs: "Un problème par posteur et par sujet : urgent, aujourd'hui ou samedi, avec une réponse et une action proposées. Valider, modifier, ignorer ou reporter au samedi.",
-        cartes: "L'ancienne vue des cartes Problèmes, une carte par posteur, avec tous les gestes. La page du menu montre les mêmes problèmes en 3 sections.",
         problems: "Seulement les alertes graves : messages qui ne partent plus, trop d'appels à l'API, une connexion ou une tâche en panne. Chacune avec une piste de débogage.",
         disputes: "Quand quelqu'un dit que l'OS s'est trompé : paie, Kill, posts, messages. Vérifier, corriger, répondre.",
         payroll: "La paie du lundi pour la semaine qui vient de finir.",
@@ -5266,13 +5277,10 @@ export const fr = {
         candidats_ruul: "Les candidatures du site : acceptées automatiquement si tout est complet, sinon au HM du pays. Referrals d'abord.",
         ruul_suivi: "Les posteurs Ruul à ajouter dans Ruul (nom, email Ruul, pays, zone, tarif) : ajoute-les dans Ruul, puis marque-les ajoutés, un par un ou tous ensemble.",
         upwork_ajouter: "Les posteurs qui ont demandé à être payés par Upwork plutôt que par Ruul : lien de profil vérifié par le support. Envoie l'offre sur Upwork, puis change le statut (à inviter, invité, contrat signé, refusé).",
-        faq: "Ce que le bot répond sur Slack et dans le tableau de bord, et ce qu'il ne sait pas.",
-        officielles: "Les réponses validées par Max : le bot FAQ et les 3 bots les donnent en priorité, les posteurs les voient dans « FAQ ».",
+        faq: "Ce que le bot sait, sur une page : ce qu'il répond sur Slack et dans le tableau de bord (FAQ), les réponses validées par Max qu'il donne en priorité, et les règles que les bots lisent.",
         support: "Les demandes des posteurs et le bot, au même endroit : la Boîte (Pour Max, Pour Adrien), l'aperçu de la page Help, le bac à sable, tes consignes, les règles du moment, le catalogue et les tests.",
         parrainage: "Les amis que les posteurs invitent par email : emails, candidatures, actifs, bonus et coût par recrue, par pays et par semaine ; le top des parrains ; les pays ouverts.",
         slack: "Les personnes désactivées dans l'OS (Kill, STOP, Portugal, contrat fermé) encore membres actifs de Slack : les retirer des canaux, désactiver le compte.",
-        logs: "Tout ce que l'automatisation a fait. Ce qui t'attend et ce qui casse est dans Problèmes.",
-        regles_bots: "Les règles que les bots lisent avant de répondre, tirées de ton feedback sur leurs propositions : les écrire, les activer ou les couper.",
       },
       sante: {
         compteurs: {
@@ -5329,7 +5337,7 @@ export const fr = {
         erreur: "Erreur : {{message}}",
       },
       today: {
-        titre: "Aujourd'hui",
+        titre: "Aujourd'hui dans l'automatisation",
         messages: "{{n}} messages envoyés aujourd'hui",
         kills: "Kills en cours",
         killDans: "Kill dans {{d}}",
@@ -9041,6 +9049,17 @@ export const fr = {
       archivesAide: "Archivés sans créer de problème : remerciements, « week done », emojis seuls, « ok ».",
       relire: "Relire maintenant",
       resync: "Relecture d'Upwork (milestones) et recalcul avant affichage…",
+      // 30/11 (nettoyage, étape 2) : ce qui n'était que dans l'ancienne vue des cartes, replié sur la page Problèmes.
+      claire: {
+        relireAide: "Relit Upwork (milestones) et recalcule les problèmes.",
+        relu: "Relu : la liste est à jour.",
+        decisions: "À décider dans Décisions ({{n}})",
+        bots: "Bots : autonomie, annulations, stats",
+        botsAide: "L'autonomie des bots (off : ils proposent, tu fais), ce qu'ils ont fait seuls ces 24 h avec « Annuler », leur taux de 👍 sur 7 jours.",
+        fermes: "Problèmes fermés (7 jours)",
+        fermesAide: "Les problèmes réglés ou ignorés ces 7 derniers jours, et pourquoi.",
+        aucunFerme: "Aucun problème fermé ces 7 jours.",
+      },
       reponseAEcrire: "Pas encore de réponse proposée : écris-la avec Modifier.",
       titres: { diagnostic: "Diagnostic", situation: "Situation", aEcrit: "Dernier message", aEcritAttend: "A écrit, attend une réponse", probleme: "Problème", action: "Action" },
       sit: {

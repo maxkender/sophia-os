@@ -22,7 +22,8 @@ import { ACCUEIL_ADMIN, ANCIENNES_ADRESSES } from "@/features/auto/pages";
 import { ACCUEIL_HO, ROUTES_HO, hoVoitLien } from "./pagesHeadOfOps";
 
 const PAGES_DEMANDEES = [
-  // Prompt 22 : Recruitment Automation (les 25 pages).
+  // Prompt 22 : Recruitment Automation (les 22 pages ; 30/11, étape 2 : cartes Problèmes, Journal et
+  // Réponses officielles sont des sections ou onglets d'autres pages, adresses redirigées).
   // 12/11 (OS clair) : Aujourd'hui et Réglages.
   "/admin/auto/aujourdhui",
   "/admin/auto/reglages",
@@ -33,7 +34,6 @@ const PAGES_DEMANDEES = [
   "/admin/auto/sent",
   "/admin/auto/received",
   "/admin/auto/problemes",
-  "/admin/auto/problemes-cartes",
   "/admin/auto/problems",
   "/admin/auto/disputes",
   "/admin/auto/payroll",
@@ -43,11 +43,9 @@ const PAGES_DEMANDEES = [
   "/admin/auto/ruul",
   "/admin/auto/upwork-a-ajouter",
   "/admin/auto/faq",
-  "/admin/auto/reponses-officielles",
   "/admin/auto/support",
   "/admin/auto/parrainage",
   "/admin/auto/retirer-slack",
-  "/admin/auto/logs",
   "/admin/auto/qualite", // 21/11 : rapport qualité du support
   "/admin/calendrier", // Schedule
   "/admin/posters", // Posters
@@ -160,6 +158,8 @@ describe("prompt 22 : les anciennes adresses", () => {
       "/admin/pipeline", "/admin/cohortes", "/admin/nudges", "/admin/reponses", "/admin/paie", "/admin/recrutements", "/admin/reviews",
       // 30/11 (nettoyage, étape 1) : les pages en double redirigent.
       "/admin/auto/needs-you-ancien", "/admin/auto/problemes-v2", "/admin/auto/paie-ruul", "/admin/auto/cohortes-ruul",
+      // 30/11 (nettoyage, étape 2) : les regroupements.
+      "/admin/auto/problemes-cartes", "/admin/auto/logs", "/admin/auto/reponses-officielles", "/admin/auto/regles-bots",
     ]) {
       expect(Object.keys(ANCIENNES_ADRESSES)).toContain(ancienne);
     }

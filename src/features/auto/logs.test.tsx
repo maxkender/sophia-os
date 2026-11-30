@@ -30,7 +30,7 @@ const LIGNES: LigneJournal[] = [
   ligne({ at: "2026-10-28T07:00:00Z", source: "reglage", action: "automation_pause", auteur: "Max Kender", poster_id: null, poster_nom: null, canal: null, resultat: "modifie", detail: "true" }),
 ];
 
-function rendu(depart = "/admin/auto/logs") {
+function rendu(depart = "/admin/auto/sent?onglet=automatisation") {
   const qc = new QueryClient({ defaultOptions: { queries: { retry: false } } });
   render(
     <QueryClientProvider client={qc}>
@@ -78,7 +78,7 @@ describe("Logs (prompt 22, partie 10)", () => {
   });
 
   it("depuis Overview → Today : type, dates et action déjà filtrés ; le compteur suit", async () => {
-    rendu("/admin/auto/logs?source=message&du=2026-10-29&au=2026-10-29&action=jeudi");
+    rendu("/admin/auto/sent?onglet=automatisation&source=message&du=2026-10-29&au=2026-10-29&action=jeudi");
     await attendre();
     expect(api.lireJournal).toHaveBeenCalledWith({ du: "2026-10-29", au: "2026-10-29", source: "message", poster: "" });
     expect(lignesAffichees()).toBe(1);

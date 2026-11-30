@@ -1,79 +1,64 @@
 import { useTranslation } from "react-i18next";
+import { Link } from "react-router-dom";
 
 import { CarteUpwork } from "@/features/upwork/CarteUpwork";
-import { Interrupteurs } from "@/features/interrupteurs/Interrupteurs";
 import { Lien1000Card } from "@/features/moteur/Lien1000Card";
 import { PageMessagesEnvoyes } from "@/features/auto/sent/PageMessagesEnvoyes";
-import { FreinsEnvoi } from "@/features/auto/FreinsEnvoi";
-import { CompteursHm } from "@/features/envoisMain/CompteursHm";
 import { CarteSante } from "@/features/frequences/Frequences";
 import { PageDisputes } from "@/features/disputes/PageDisputes";
 import { BandeauCoherence } from "@/features/coherence/BandeauCoherence";
 import { SectionDoubles } from "@/features/doubles/SectionDoubles";
 import { PageProblemesClaire } from "@/features/problemes/PageProblemesClaire";
-import { PageProblemesPosteurs } from "@/features/problemes/PageProblemesPosteurs";
-import { PageReglesBots } from "@/features/problemes/PageReglesBots";
 import { SectionSure } from "@/components/erreurs/SectionSure";
-import { Replie } from "@/components/ui/replie";
-import { PageReponsesOfficielles } from "@/features/officielles/PageReponsesOfficielles";
 import { SectionSupport } from "@/features/support/SectionSupport";
 import { PageAujourdhui } from "@/features/auto/aujourdhui/PageAujourdhui";
 import { PageQualite } from "@/features/auto/aujourdhui/PageQualite";
 import { PageReglagesAuto } from "@/features/auto/PageReglagesAuto";
 import { SuiviParrainage } from "@/features/parrainageEmail/Branches";
-import { BonusLundi } from "@/features/bonus/BonusLundi";
 import { PageBonus } from "@/features/bonus/PageBonus";
-import { AgentRuul, DernierImportRuul } from "@/features/ruul/AgentRuul";
+import { DernierImportRuul } from "@/features/ruul/AgentRuul";
+import { SectionAjoutRuul } from "@/features/ruul/SectionAjoutRuul";
 import { PageRapportKills } from "@/features/ckd/rapportKills/PageRapportKills";
 import { InjoignablesRuul } from "@/features/ruul/InjoignablesRuul";
 import { SuiviRuul } from "@/features/ruul/SuiviRuul";
 import { PlateformesPosteurs } from "@/features/ruul/PlateformesPosteurs";
 import { StatutsRuulApi } from "@/features/ruul/StatutsRuulApi";
 import { VueParcoursRuul } from "@/features/ruul/VueParcoursRuul";
-import { PageAjoutRuul, PageCandidatsRuul } from "@/features/ruul/PagesRuul";
+import { PageCandidatsRuul } from "@/features/ruul/PagesRuul";
 import { PageRetirerSlack } from "@/features/slackRetrait/PageRetirerSlack";
 import { ResumeNeedsYou } from "@/features/needsYou/ResumeNeedsYou";
 import { PageReponses } from "@/features/reponses/PageReponses";
 import { PageCohortesTableau } from "@/features/cohortesTableau/PageCohortesTableau";
-import { AdminChatbotPage } from "@/pages/admin/AdminChatbotPage";
 import { AdminCheckKillDoublePage } from "@/pages/admin/AdminCheckKillDoublePage";
 import { AdminPaiePage } from "@/pages/admin/AdminPaiePage";
 
-import { GrandInterrupteur } from "./GrandInterrupteur";
-import { CarteAujourdhui, CarteSemaine, SanteAuto } from "./Overview";
+import { CarteSemaine, SanteAuto } from "./Overview";
 import { PageAuto } from "./PageAuto";
-import { PageLogs } from "./PageLogs";
+import { PageBotAuto } from "./PageBotAuto";
 import { PageProblemes } from "./PageProblemes";
 import { PageRecruits } from "./PageRecruits";
 import { CarteWhatsApp } from "@/features/whatsapp/CarteWhatsApp";
 import { PageUpworkAAjouter } from "@/features/upworkAjouter/PageUpworkAAjouter";
 
 /**
- * Prompt 22 : les pages de « Recruitment Automation » (les 25 de PAGES_AUTO,
- * plus « Règles des bots », admin seulement). Chacune reprend la page d'avant ;
- * les parties suivantes du prompt les refondent une à une.
+ * Prompt 22 : les pages de « Recruitment Automation » (les 22 de PAGES_AUTO).
+ * Chacune reprend la page d'avant ; les parties suivantes du prompt les refondent une à une.
  */
 
 /**
- * Partie 3 : tout voir sur une page. Le grand interrupteur, les freins, le
- * résumé des problèmes (prompt 21, U6 : en haut), les interrupteurs, la santé,
- * aujourd'hui, cette semaine ; puis le détail de la connexion Upwork et le lien
- * à 1 000 abonnés (carte Réglages, partie 1).
+ * Partie 3 : la santé de l'automatisation. Le résumé des problèmes (prompt 21, U6 : en haut),
+ * la santé, cette semaine ; puis le détail de la connexion Upwork et le lien à 1 000 abonnés.
+ * 30/11 (nettoyage, étape 2) : le grand interrupteur, les freins et les interrupteurs sont dans
+ * Réglages ; les compteurs par HM dans Messages envoyés › Envois à la main ; la carte du jour
+ * (messages par type, kills en cours) en tête de Messages envoyés › Journal de l'automatisation.
  */
 export function OverviewPage() {
   return (
     <PageAuto cle="overview">
-      <GrandInterrupteur />
-      {/* Prompt 25 MAJ : un type de message en pause (frein) se voit tout de suite, avec « Reprendre ». */}
-      <FreinsEnvoi />
       <ResumeNeedsYou />
-      <Interrupteurs />
       <CarteSante>
         <SanteAuto />
       </CarteSante>
-      {/* Prompt 25 MAJ, point 8 : les messages confiés aux HM, par HM (aujourd'hui, 7 jours). */}
-      <CompteursHm />
-      <CarteAujourdhui />
       <CarteSemaine />
       <CarteUpwork />
       <Lien1000Card />
@@ -111,10 +96,10 @@ export function DecisionsPage() {
           <BandeauCoherence />
         </SectionSure>
         {/* 21/11 (Max) : « À décider maintenant » est sur « Aujourd'hui ». */}
-        {/* 0564 : les bonus du lundi (Comment Masters, parrainages, bonus en une phrase), envoyés au clic. */}
-        <SectionSure nom={t("auto.decisions.sections.bonus")}>
-          <BonusLundi lienPage />
-        </SectionSure>
+        {/* 30/11 (étape 2) : les bonus du lundi sont sur la page Bonus (un seul endroit) ; ici, le lien. */}
+        <Link to="/admin/auto/bonus" className="inline-block text-sm font-medium underline" data-testid="lien-bonus-semaine">
+          {t("auto.decisions.lienBonus")}
+        </Link>
         <SectionSure nom={t("auto.pages.decisions.titre")}>
           <AdminCheckKillDoublePage />
         </SectionSure>
@@ -143,32 +128,14 @@ export function ReceivedPage() {
   );
 }
 
-/** Bloc C (2/11) : « Problèmes » remplace Needs you (même place dans le menu). */
+/**
+ * Bloc C (2/11) : « Problèmes » remplace Needs you (même place dans le menu).
+ * 30/11 (étape 2) : l'ancienne vue des cartes y est repliée (bots, problèmes fermés).
+ */
 export function NeedsYouPage() {
   return (
     <PageAuto cle="needs">
       <PageProblemesClaire />
-    </PageAuto>
-  );
-}
-
-/**
- * 13/11 (Max) : l'ancienne vue des cartes Problèmes (hors menu, dans Réglages › Anciennes pages).
- * Gardée : l'autonomie des bots, leurs actions à annuler, les problèmes fermés n'existent qu'ici.
- */
-export function CartesProblemesPage() {
-  return (
-    <PageAuto cle="cartes">
-      <PageProblemesPosteurs />
-    </PageAuto>
-  );
-}
-
-/** 3/11 : « Règles des bots » (feedback → règles lues par les bots), admin seulement, rangée dans Réglages. */
-export function ReglesBotsPage() {
-  return (
-    <PageAuto cle="regles_bots">
-      <PageReglesBots />
     </PageAuto>
   );
 }
@@ -206,19 +173,11 @@ export function RapportKillsPage() {
   );
 }
 
+/** 30/11 (étape 2) : « Bot », en onglets : FAQ, Réponses officielles, Règles des bots (admin). */
 export function FaqPage() {
   return (
     <PageAuto cle="faq">
-      <AdminChatbotPage />
-    </PageAuto>
-  );
-}
-
-/** 6/11 : les réponses officielles (question, réponse en anglais, validée par Max). */
-export function ReponsesOfficiellesPage() {
-  return (
-    <PageAuto cle="officielles">
-      <PageReponsesOfficielles />
+      <PageBotAuto />
     </PageAuto>
   );
 }
@@ -250,7 +209,7 @@ export function QualitePage() {
   );
 }
 
-/** 12/11 (OS clair) : les interrupteurs et les pages sorties du menu. */
+/** 30/11 (étape 2) : LA page des réglages : grand interrupteur, freins, interrupteurs, relances Ruul, liens. */
 export function ReglagesAutoPage() {
   return (
     <PageAuto cle="reglages">
@@ -282,14 +241,6 @@ export function RetirerSlackPage() {
   return (
     <PageAuto cle="slack">
       <PageRetirerSlack />
-    </PageAuto>
-  );
-}
-
-export function LogsPage() {
-  return (
-    <PageAuto cle="logs">
-      <PageLogs />
     </PageAuto>
   );
 }
@@ -326,11 +277,9 @@ export function RuulSuiviPage() {
         <StatutsRuulApi />
         <InjoignablesRuul />
         <VueParcoursRuul />
-        <Replie titre="Agent Ruul et imports">
-          <DernierImportRuul />
-          <AgentRuul />
-          <PageAjoutRuul />
-        </Replie>
+        {/* 30/11 (étape 2) : la seule place des listes « à ajouter / inviter sur Ruul » (sorties de Paie). */}
+        <DernierImportRuul />
+        <SectionAjoutRuul />
       </div>
     </PageAuto>
   );

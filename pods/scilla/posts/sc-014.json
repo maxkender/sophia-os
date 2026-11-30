@@ -13,7 +13,14 @@
   "pl": "Szczegóły, które pomijasz, zdradzają, jak szybko żyjesz",
   "ro": "Detaliile pe care le sari arată cât de repede trăiești",
   "lv": "Detaļas, ko tu izlaid, atklāj, cik ātri tu dzīvo",
-  "cs": "Detaily, které přeskakuješ, prozradí, jak rychle žiješ"
+  "cs": "Detaily, které přeskakuješ, prozradí, jak rychle žiješ",
+  "tr": "Atladığın detaylar ne kadar hızlı yaşadığını ele veriyor",
+  "sr": "Detalji koje preskačeš otkrivaju koliko brzo živiš",
+  "hu": "Amit átugrasz egy képen, elárulja, milyen gyorsan élsz",
+  "de": "Was übersprungene Details über dein Lebenstempo verraten",
+  "fr": "Ce que les détails que tu zappes disent de ton rythme de vie",
+  "it": "Cosa dicono i dettagli che salti di quanto vai di fretta",
+  "es": "Lo que los detalles que te saltas dicen de lo rápido que vives"
  },
  "legendes": {
   "en": "which one did you skip? 👀\n#art #paintings #arthistory #details #slowliving",
@@ -22,7 +29,14 @@
   "pl": "który szczegół ci umknął? 👀\n#sztuka #obrazy #historiasztuki #detale #slowliving",
   "ro": "pe care l-ai sărit? 👀\n#artă #tablouri #istoriaartei #detalii #slowliving",
   "lv": "kuru tu izlaidi? 👀\n#māksla #gleznas #mākslasvēsture #detaļas #slowliving",
-  "cs": "který přeskakuješ ty? 👀\n#umění #obrazy #dějinyumění #detaily #slowliving"
+  "cs": "který přeskakuješ ty? 👀\n#umění #obrazy #dějinyumění #detaily #slowliving",
+  "tr": "hangisini atladın? 👀\n#sanat #tablo #sanattarihi #detaylar #slowliving",
+  "sr": "šta ti preskačeš? 👀\n#umetnost #slike #istorijaumetnosti #detalji #slowliving",
+  "hu": "te melyiket hagytad ki? 👀\n#művészet #festmény #művészettörténet #részletek #slowliving",
+  "de": "welches hast du übersprungen? 👀\n#kunst #gemälde #kunstgeschichte #details #slowliving",
+  "fr": "tu as zappé lequel ? 👀\n#art #peinture #histoiredelart #détails #slowliving",
+  "it": "quale hai saltato? 👀\n#arte #pittura #storiadellarte #dettagli #slowliving",
+  "es": "¿cuál te has saltado? 👀\n#arte #pintura #historiadelarte #detalles #slowliving"
  },
  "musique": {
   "titre": "better luck next time",
@@ -98,6 +112,27 @@
    },
    "cs": {
     "titre": "Detaily, které přeskakuješ, prozradí, {jak rychle žiješ}"
+   },
+   "tr": {
+    "titre": "Atladığın detaylar {ne kadar hızlı yaşadığını} ele veriyor"
+   },
+   "sr": {
+    "titre": "Detalji koje preskačeš otkrivaju {koliko brzo živiš}"
+   },
+   "hu": {
+    "titre": "Amit átugrasz egy képen, elárulja, {milyen gyorsan élsz}"
+   },
+   "de": {
+    "titre": "Was übersprungene Details über {dein Lebenstempo} verraten"
+   },
+   "fr": {
+    "titre": "Ce que les détails que tu zappes disent de {ton rythme de vie}"
+   },
+   "it": {
+    "titre": "Cosa dicono i dettagli che salti di {quanto vai di fretta}"
+   },
+   "es": {
+    "titre": "Lo que los detalles que te saltas dicen de {lo rápido que vives}"
    }
   },
   {
@@ -130,6 +165,34 @@
    "cs": {
     "titre": "Když se nikdy nedíváš na ruce",
     "texte": "Čteš jen titulek. Ingres maloval ruce, prsteny a zlatý řetízek madame Leblanc stejně pečlivě jako její tvář. Polovina příběhu je v jejích prstech."
+   },
+   "tr": {
+    "titre": "Ellere hiç bakmıyorsan",
+    "texte": "Sadece başlığı okuyorsun. Ingres, Madame Leblanc'ın ellerini, yüzüklerini ve altın zincirini yüzü kadar özenle resmetti. Hikâyenin yarısı parmaklarında."
+   },
+   "sr": {
+    "titre": "Ako nikad ne gledaš ruke",
+    "texte": "Čitaš samo naslov. Ingres je ruke, prstenje i zlatni lanac Madame Leblanc naslikao jednako pažljivo kao njeno lice. Pola priče je u njenim prstima."
+   },
+   "hu": {
+    "titre": "Ha sosem nézed a kezeket",
+    "texte": "Csak a címet olvasod el. Ingres ugyanolyan gonddal festette meg Madame Leblanc kezét, gyűrűit és aranyláncát, mint az arcát. A történet fele az ujjaiban van."
+   },
+   "de": {
+    "titre": "Wenn du nie auf die Hände schaust",
+    "texte": "Du liest nur die Schlagzeile. Ingres hat Madame Leblancs Hände, Ringe und Goldkette so sorgfältig gemalt wie ihr Gesicht. Die halbe Geschichte steckt in ihren Fingern."
+   },
+   "fr": {
+    "titre": "Si tu ne regardes jamais les mains",
+    "texte": "Tu ne lis que le titre. Ingres a peint les mains, bagues et chaîne d'or de Madame Leblanc avec autant de soin que son visage. La moitié de l'histoire est dans ses doigts."
+   },
+   "it": {
+    "titre": "Se non guardi mai le mani",
+    "texte": "Leggi solo il titolo. Ingres ha dipinto mani, anelli e catena d'oro di Madame Leblanc con la stessa cura del viso. Metà della storia è nelle sue dita."
+   },
+   "es": {
+    "titre": "Si nunca miras las manos",
+    "texte": "Solo lees el titular. Ingres pintó las manos, los anillos y la cadena de oro de Madame Leblanc con tanto cuidado como su cara. La mitad de la historia está en sus dedos."
    }
   },
   {
@@ -162,6 +225,34 @@
    "cs": {
     "titre": "Když přeskočíš pozadí",
     "texte": "Pořád se díváš na to, co přijde dál. Za Constablovými stromy je kostelní věž, vesnice, celé odpoledne. Čeká na toho, kdo se podívá za popředí."
+   },
+   "tr": {
+    "titre": "Arka planı atlıyorsan",
+    "texte": "Hep bir sonrakine bakıyorsun. Constable'ın ağaçlarının ardında bir kilise kulesi, bir köy, koca bir öğleden sonra var. Önün ötesine bakanı bekliyor."
+   },
+   "sr": {
+    "titre": "Ako preskačeš pozadinu",
+    "texte": "Uvek gledaš šta je sledeće. Constable je iza drveća naslikao crkveni toranj, selo, celo jedno popodne. Čeka onog ko pogleda dalje od prvog plana."
+   },
+   "hu": {
+    "titre": "Ha átugrod a hátteret",
+    "texte": "Mindig azt nézed, mi jön ezután. Constable fái mögött egy templomtorony, egy falu, egy egész délután van. Arra vár, aki az előtéren túl is néz."
+   },
+   "de": {
+    "titre": "Wenn du den Hintergrund überspringst",
+    "texte": "Du schaust immer schon aufs Nächste. Hinter Constables Bäumen gibt es einen Kirchturm, ein Dorf, einen ganzen Nachmittag. Das wartet auf alle, die am Vordergrund vorbeischauen."
+   },
+   "fr": {
+    "titre": "Si tu zappes le fond",
+    "texte": "Tu regardes toujours la suite. Derrière les arbres de Constable : un clocher, un village, tout un après-midi. Ça attend qui regarde au-delà du premier plan."
+   },
+   "it": {
+    "titre": "Se salti lo sfondo",
+    "texte": "Guardi sempre a quello che viene dopo. Dietro gli alberi di Constable c'è un campanile, un villaggio, un intero pomeriggio. Aspetta chi guarda oltre il primo piano."
+   },
+   "es": {
+    "titre": "Si te saltas el fondo",
+    "texte": "Siempre estás mirando lo siguiente. Detrás de los árboles de Constable hay un campanario, un pueblo, toda una tarde. Espera a quien mira más allá del primer plano."
    }
   },
   {
@@ -194,6 +285,34 @@
    "cs": {
     "titre": "Když přehlédneš drobné postavičky",
     "texte": "Vidíš pole, ne cestu domů. Ruisdael dal na cestu pár malých postav. V aplikaci Artura dostávám každý den jeden obraz a příběh za ním. Deset klidných minut."
+   },
+   "tr": {
+    "titre": "Minik insanları kaçırıyorsan",
+    "texte": "Tarlayı görüyorsun, eve dönüş yolunu değil. Ruisdael yola birkaç küçük figür koydu. Artura bana her gün bir tablo ve ardındaki hikâyeyi gösteriyor. On sakin dakika."
+   },
+   "sr": {
+    "titre": "Ako ne primećuješ sitne ljude",
+    "texte": "Vidiš polje, a ne put do kuće. Ruisdael je na put stavio nekoliko malih figura. Aplikacija Artura mi svaki dan daje jednu sliku i priču iza nje. Deset mirnih minuta."
+   },
+   "hu": {
+    "titre": "Ha nem veszed észre az apró embereket",
+    "texte": "A mezőt látod, nem a hazafelé vezető sétát. Ruisdael néhány kis alakot tett az útra. Az Artura alkalmazás naponta ad egy festményt és mellé a történetét. Tíz csendes perc."
+   },
+   "de": {
+    "titre": "Wenn du die kleinen Leute übersiehst",
+    "texte": "Du siehst das Feld, nicht den Heimweg. Ruisdael setzte ein paar kleine Figuren auf den Weg. Artura zeigt mir jeden Tag ein Gemälde und die Geschichte dahinter. Zehn ruhige Minuten."
+   },
+   "fr": {
+    "titre": "Si tu rates les tout petits personnages",
+    "texte": "Tu vois le champ, pas le retour à la maison. Ruisdael a posé quelques petites silhouettes sur la route. Artura me donne un tableau par jour et son histoire. Dix minutes de calme."
+   },
+   "it": {
+    "titre": "Se non vedi le persone minuscole",
+    "texte": "Vedi il campo, non il ritorno a casa. Ruisdael ha messo qualche figurina sulla strada. Artura mi dà un quadro al giorno e la storia che c'è dietro. Dieci minuti di calma."
+   },
+   "es": {
+    "titre": "Si no ves a la gente diminuta",
+    "texte": "Ves el campo, no el camino de vuelta a casa. Ruisdael puso unas figuritas en el camino. Artura me da un cuadro al día y la historia que hay detrás. Diez minutos de calma."
    }
   },
   {
@@ -226,6 +345,34 @@
    "cs": {
     "titre": "Když se nikdy nepodíváš nahoru",
     "texte": "Uniká ti nejhezčí část dne. Kuindži namaloval západ slunce, který zbarví celé nebe do ruda. Děje se to každý večer, ať se díváš, nebo ne."
+   },
+   "tr": {
+    "titre": "Hiç yukarı bakmıyorsan",
+    "texte": "Günün en güzel anını kaçırıyorsun. Kuindzhi bütün gökyüzünü kızıla boyayan bir gün batımı resmetti. Bu her akşam oluyor, baksan da bakmasan da."
+   },
+   "sr": {
+    "titre": "Ako nikad ne podigneš pogled",
+    "texte": "Propuštaš najlepši deo dana. Kuindži je naslikao zalazak sunca koji celo nebo boji u crveno. To se dešava svake večeri, gledaš ili ne."
+   },
+   "hu": {
+    "titre": "Ha sosem nézel fel",
+    "texte": "Lemaradsz a nap legszebb részéről. Kuindzsi olyan naplementét festett, amely vörösbe borítja az egész eget. Minden este megtörténik, akár nézed, akár nem."
+   },
+   "de": {
+    "titre": "Wenn du nie hochschaust",
+    "texte": "Du verpasst das Schönste am Tag. Kuindzhi malte einen Sonnenuntergang, der den ganzen Himmel rot färbt. Das passiert jeden Abend, ob du hinschaust oder nicht."
+   },
+   "fr": {
+    "titre": "Si tu ne lèves jamais les yeux",
+    "texte": "Tu rates le meilleur moment de la journée. Kuindzhi a peint un coucher de soleil qui rougit tout le ciel. Ça arrive chaque soir, que tu regardes ou non."
+   },
+   "it": {
+    "titre": "Se non alzi mai lo sguardo",
+    "texte": "Ti perdi la parte più bella della giornata. Kuindzhi ha dipinto un tramonto che fa diventare rosso tutto il cielo. Succede ogni sera, che tu guardi o no."
+   },
+   "es": {
+    "titre": "Si nunca miras hacia arriba",
+    "texte": "Te pierdes la mejor parte del día. Kuindzhi pintó un atardecer que tiñe de rojo todo el cielo. Pasa cada tarde, lo mires o no."
    }
   }
  ]

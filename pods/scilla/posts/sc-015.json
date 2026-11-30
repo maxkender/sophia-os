@@ -13,7 +13,14 @@
   "pl": "Na co patrzeć w zależności od tego, jaki był twój tydzień",
   "ro": "La ce să te uiți în funcție de cum ți-a fost săptămâna",
   "lv": "Uz ko skatīties atkarībā no tā, kāda bija tava nedēļa",
-  "cs": "Na co se dívat podle toho, jaký byl tvůj týden"
+  "cs": "Na co se dívat podle toho, jaký byl tvůj týden",
+  "tr": "Haftanın nasıl geçtiğine göre neye bakmalısın",
+  "sr": "Šta da gledaš prema tome kakva ti je bila nedelja",
+  "hu": "Mit nézz meg aszerint, milyen heted volt",
+  "de": "Was du anschauen solltest, je nach deiner Woche",
+  "fr": "Quoi regarder selon ta semaine",
+  "it": "Cosa guardare in base alla tua settimana",
+  "es": "Qué mirar según cómo ha ido tu semana"
  },
  "legendes": {
   "en": "how was your week? be honest 😮‍💨\n#art #paintings #arthistory #slowliving #weekend",
@@ -22,7 +29,14 @@
   "pl": "jaki był twój tydzień? szczerze 😮‍💨\n#sztuka #obrazy #historiasztuki #slowliving #weekend",
   "ro": "cum ți-a fost săptămâna? sincer 😮‍💨\n#artă #tablouri #istoriaartei #slowliving #weekend",
   "lv": "kāda tev bija nedēļa? godīgi 😮‍💨\n#māksla #gleznas #mākslasvēsture #slowliving #brīvdienas",
-  "cs": "jaký byl tvůj týden? upřímně 😮‍💨\n#umění #obrazy #dějinyumění #slowliving #víkend"
+  "cs": "jaký byl tvůj týden? upřímně 😮‍💨\n#umění #obrazy #dějinyumění #slowliving #víkend",
+  "tr": "haftan nasıl geçti? dürüst ol 😮‍💨\n#sanat #tablo #sanattarihi #slowliving #haftasonu",
+  "sr": "kakva ti je bila nedelja? iskreno 😮‍💨\n#umetnost #slike #istorijaumetnosti #slowliving #vikend",
+  "hu": "milyen heted volt? őszintén 😮‍💨\n#művészet #festmény #művészettörténet #slowliving #hétvége",
+  "de": "wie war deine woche? sei ehrlich 😮‍💨\n#kunst #gemälde #kunstgeschichte #slowliving #wochenende",
+  "fr": "c'était comment ta semaine ? sois honnête 😮‍💨\n#art #peinture #histoiredelart #slowliving #weekend",
+  "it": "com'è andata la tua settimana? dimmi la verità 😮‍💨\n#arte #pittura #storiadellarte #slowliving #weekend",
+  "es": "¿qué tal tu semana? dime la verdad 😮‍💨\n#arte #pintura #historiadelarte #slowliving #findesemana"
  },
  "musique": {
   "titre": "original sound (Isaiah Southall)",
@@ -98,6 +112,27 @@
    },
    "cs": {
     "titre": "Na co se dívat podle toho, {jaký byl tvůj týden}"
+   },
+   "tr": {
+    "titre": "{Haftanın nasıl geçtiğine} göre neye bakmalısın"
+   },
+   "sr": {
+    "titre": "Šta da gledaš prema tome {kakva ti je bila nedelja}"
+   },
+   "hu": {
+    "titre": "Mit nézz meg aszerint, {milyen heted volt}"
+   },
+   "de": {
+    "titre": "Was du anschauen solltest, je nach {deiner Woche}"
+   },
+   "fr": {
+    "titre": "Quoi regarder selon {ta semaine}"
+   },
+   "it": {
+    "titre": "Cosa guardare in base alla {tua settimana}"
+   },
+   "es": {
+    "titre": "Qué mirar según {cómo ha ido tu semana}"
    }
   },
   {
@@ -130,6 +165,34 @@
    "cs": {
     "titre": "Moc nabitý",
     "texte": "Podívej se na místo, kde není nic naplánované. Řeka, louka, pár stromů. Rousseau namaloval odpoledne, které od tebe nic nechce."
+   },
+   "tr": {
+    "titre": "Çok yoğun",
+    "texte": "Hiçbir şeyin planlanmadığı bir yere bak. Bir nehir, bir çayır, birkaç ağaç. Rousseau senden hiçbir şey istemeyen bir öğleden sonrayı resmetti."
+   },
+   "sr": {
+    "titre": "Previše obaveza",
+    "texte": "Gledaj mesto gde ništa nije zakazano. Reka, livada, nekoliko stabala. Rousseau je naslikao popodne kojem od tebe ništa ne treba."
+   },
+   "hu": {
+    "titre": "Túl sűrű",
+    "texte": "Nézz egy helyet, ahol semmi sincs betáblázva. Egy folyó, egy rét, néhány fa. Rousseau egy olyan délutánt festett, amely semmit sem vár tőled."
+   },
+   "de": {
+    "titre": "Zu voll",
+    "texte": "Schau dir einen Ort an, an dem nichts geplant ist. Ein Fluss, eine Wiese, ein paar Bäume. Rousseau hat einen Nachmittag gemalt, der nichts von dir will."
+   },
+   "fr": {
+    "titre": "Trop chargée",
+    "texte": "Regarde un endroit où rien n'est prévu. Une rivière, un pré, quelques arbres. Rousseau a peint un après-midi qui n'attend rien de toi."
+   },
+   "it": {
+    "titre": "Troppo piena",
+    "texte": "Guarda un posto dove non c'è niente in programma. Un fiume, un prato, qualche albero. Rousseau ha dipinto un pomeriggio che non ti chiede niente."
+   },
+   "es": {
+    "titre": "Demasiado ajetreada",
+    "texte": "Mira un lugar donde no hay nada programado. Un río, un prado, unos árboles. Rousseau pintó una tarde que no te pide nada."
    }
   },
   {
@@ -162,6 +225,34 @@
    "cs": {
     "titre": "Moc hlučný",
     "texte": "Podívej se na vodu, kterou skoro slyšíš. Ruisdaelův potok teče přes kameny pod starými stromy. Je to jediný zvuk v obraze."
+   },
+   "tr": {
+    "titre": "Çok gürültülü",
+    "texte": "Neredeyse sesini duyabileceğin bir suya bak. Ruisdael'in deresi yaşlı ağaçların altında kayaların üzerinden akıyor. Tablodaki tek ses o."
+   },
+   "sr": {
+    "titre": "Previše buke",
+    "texte": "Gledaj vodu koju skoro možeš da čuješ. Kod Ruisdaela potok teče preko stena ispod starog drveća. To je jedini zvuk na slici."
+   },
+   "hu": {
+    "titre": "Túl zajos",
+    "texte": "Nézz olyan vizet, amit szinte hallasz. Ruisdael patakja öreg fák alatt fut át a sziklákon. Ez az egyetlen hang a képen."
+   },
+   "de": {
+    "titre": "Zu laut",
+    "texte": "Schau dir Wasser an, das du fast hören kannst. Ruisdaels Bach fließt unter alten Bäumen über die Felsen. Es ist das einzige Geräusch im Bild."
+   },
+   "fr": {
+    "titre": "Trop bruyante",
+    "texte": "Regarde une eau que tu entends presque. Le ruisseau de Ruisdael coule sur les rochers sous de vieux arbres. C'est le seul bruit du tableau."
+   },
+   "it": {
+    "titre": "Troppo rumorosa",
+    "texte": "Guarda un'acqua che quasi senti. Il ruscello di Ruisdael scorre sulle rocce sotto vecchi alberi. È l'unico suono del quadro."
+   },
+   "es": {
+    "titre": "Demasiado ruidosa",
+    "texte": "Mira un agua que casi puedes oír. El arroyo de Ruisdael corre sobre las rocas bajo árboles viejos. Es el único sonido del cuadro."
    }
   },
   {
@@ -194,6 +285,34 @@
    "cs": {
     "titre": "Moc času u obrazovky",
     "texte": "Podívej se na něco malého a skutečného. Hobbema ukryl mezi stromy lidi, kostel a cestu. Znovu se učím dívat, obraz po obrazu, v aplikaci Artura."
+   },
+   "tr": {
+    "titre": "Fazla ekran",
+    "texte": "Küçük ve gerçek bir şeye bak. Hobbema ağaçların arasına insanlar, bir kilise ve bir yol sakladı. Artura'da her seferinde bir tabloyla yeniden bakmayı öğrendim."
+   },
+   "sr": {
+    "titre": "Previše ekrana",
+    "texte": "Gledaj nešto malo i stvarno. Hobbema je u drveće sakrio ljude, crkvu i put. U aplikaciji Artura ponovo učim da gledam, sliku po sliku."
+   },
+   "hu": {
+    "titre": "Túl sok képernyő",
+    "texte": "Nézz valami kicsit és valódit. Hobbema embereket, egy templomot és egy utat rejtett a fák közé. Az Artura alkalmazásban képről képre újra megtanultam nézni."
+   },
+   "de": {
+    "titre": "Zu viel Bildschirm",
+    "texte": "Schau dir etwas Kleines und Echtes an. Hobbema versteckte Menschen, eine Kirche und einen Weg in den Bäumen. Auf Artura habe ich wieder sehen gelernt, Bild für Bild."
+   },
+   "fr": {
+    "titre": "Trop d'écran",
+    "texte": "Regarde quelque chose de petit et de réel. Hobbema a caché des gens, une église et une route dans les arbres. J'ai réappris à regarder, un tableau à la fois, sur Artura."
+   },
+   "it": {
+    "titre": "Troppo schermo",
+    "texte": "Guarda qualcosa di piccolo e vero. Hobbema ha nascosto persone, una chiesa e una strada tra gli alberi. Ho reimparato a guardare un quadro alla volta, su Artura."
+   },
+   "es": {
+    "titre": "Demasiada pantalla",
+    "texte": "Mira algo pequeño y real. Hobbema escondió gente, una iglesia y un camino entre los árboles. Aprendí a mirar de nuevo, un cuadro cada vez, en Artura."
    }
   },
   {
@@ -226,6 +345,34 @@
    "cs": {
     "titre": "Moc těžký",
     "texte": "Podívej se na spoustu nebe. Boudin dal pláži v Trouville obrovské, lehké nebe a dav umístil do tenké linky úplně dole."
+   },
+   "tr": {
+    "titre": "Çok ağır",
+    "texte": "Bol bol gökyüzüne bak. Boudin, Trouville plajına kocaman, hafif bir gökyüzü verdi ve kalabalığı en alta ince bir çizgi hâlinde yerleştirdi."
+   },
+   "sr": {
+    "titre": "Preteško",
+    "texte": "Gledaj mnogo neba. Boudin je plaži u Truvilu dao ogromno, lako nebo, a gomilu smestio u tanku liniju pri dnu."
+   },
+   "hu": {
+    "titre": "Túl nehéz",
+    "texte": "Nézz sok eget. Boudin hatalmas, könnyű eget adott a trouville-i strandnak, a tömeget pedig vékony sávban az aljára tette."
+   },
+   "de": {
+    "titre": "Zu schwer",
+    "texte": "Schau dir viel Himmel an. Boudin gab dem Strand von Trouville einen riesigen, leichten Himmel die Menge nur als dünne Linie ganz unten."
+   },
+   "fr": {
+    "titre": "Trop lourde",
+    "texte": "Regarde beaucoup de ciel. Boudin a donné à la plage de Trouville un ciel immense et léger, et a mis la foule en une fine ligne tout en bas."
+   },
+   "it": {
+    "titre": "Troppo pesante",
+    "texte": "Guarda tanto cielo. Boudin ha dato alla spiaggia di Trouville un cielo enorme e leggero, con la folla in una linea sottile in basso."
+   },
+   "es": {
+    "titre": "Demasiado pesada",
+    "texte": "Mira mucho cielo. Boudin le dio a la playa de Trouville un cielo enorme y ligero, con la multitud en una fina línea abajo."
    }
   }
  ]

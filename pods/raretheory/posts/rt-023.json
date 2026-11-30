@@ -1,0 +1,874 @@
+{
+  "id": "rt-023",
+  "type_bleo": "full_test",
+  "titre": {
+    "en": "topics that make u a better writer",
+    "it": "cose che ti aiutano a scrivere meglio",
+    "ro": "subiecte care te fac să scrii mai bine",
+    "sv": "ämnen som gör dig till en bättre skribent",
+    "de": "themen, mit denen du besser schreibst",
+    "fr": "sujets qui t'aident à mieux écrire",
+    "tr": "seni daha iyi yazan biri yapacak konular",
+    "hu": "témák, amiktől jobb író leszel"
+  },
+  "legendes": {
+    "en": "good writing isn't talent, it's tools. once u know them, u see them in every book, speech and song.\n\nstorytelling, rhetoric, poetry forms, literary movements and genres worth trying.\n\npick one and use it in ur next essay.\n\nsave this before ur next english assignment.\n\n#writing #literature #learning #curiosity #studytok",
+    "it": "scrivere bene non è talento, sono strumenti. quando li conosci, li vedi in ogni libro, discorso e canzone.\n\nnarrazione, retorica, forme poetiche, correnti letterarie e generi da provare.\n\nscegline uno e usalo nel tuo prossimo tema.\n\nsalvalo prima del prossimo compito di italiano.\n\n#writing #literature #learning #curiosity #studytok #scrittura #letteratura #perte",
+    "ro": "să scrii bine nu e talent, e o cutie de unelte. odată ce le știi, le vezi în fiecare carte, discurs și cântec.\n\narta povestirii, retorică, forme poetice, curente literare și genuri care merită încercate.\n\nalege una și folosește-o în următorul eseu.\n\nsalvează asta înainte de următoarea temă la română.\n\n#studytok #learning #literatura #scris #romania",
+    "sv": "bra skrivande är inte talang, det är verktyg. när du väl kan dem ser du dem i varje bok, tal och låt.\n\nberättarteknik, retorik, diktformer, litterära strömningar och genrer som är värda att testa.\n\nvälj ett och använd det i din nästa uppsats.\n\nspara det här innan nästa svenskuppgift.\n\n#skrivande #litteratur #learning #studytok #fördig",
+    "de": "gut schreiben ist kein talent, sondern werkzeug. sobald du die werkzeuge kennst, siehst du sie in jedem buch, jeder rede und jedem song.\n\nerzählen, rhetorik, gedichtformen, literarische epochen und genres, die sich lohnen.\n\nsuch dir eins aus und benutz es in deinem nächsten aufsatz.\n\nspeicher dir das vor deiner nächsten deutsch-hausaufgabe.\n\n#studytok #learning #schreiben #literatur #deutschunterricht",
+    "fr": "bien écrire, c'est pas du talent, c'est des outils. une fois que tu les connais, tu les vois dans chaque livre, chaque discours et chaque chanson.\n\nla narration, la rhétorique, les formes poétiques, les mouvements littéraires et des genres à tester.\n\nchoisis-en un et utilise-le dans ta prochaine rédac.\n\nenregistre ça avant ton prochain devoir de français.\n\n#ecriture #litterature #apprendresurtiktok #studytok #learning",
+    "tr": "iyi yazmak yetenek değil, araç meselesi. bir kere öğrenince onları her kitapta, konuşmada ve şarkıda görüyorsun.\n\nhikâye anlatıcılığı, retorik, şiir biçimleri, edebi akımlar ve denemeye değer türler.\n\nbirini seç ve bir sonraki kompozisyonunda kullan.\n\nbir sonraki edebiyat ödevinden önce kaydet.\n\n#studytok #learning #edebiyat #yazmak #keşfet",
+    "hu": "a jó írás nem tehetség, hanem eszközök kérdése. ha egyszer ismered őket, minden könyvben, beszédben és dalban észreveszed őket.\n\ntörténetmesélés, retorika, versformák, irodalmi irányzatok és műfajok, amiket érdemes kipróbálni.\n\nválassz egyet, és használd a következő fogalmazásodban.\n\nmentsd el a következő magyar beadandó előtt.\n\n#írás #irodalom #magyartiktok #studytok #learning"
+  },
+  "musique": {
+    "titre": "original sound - starxedittt",
+    "url": "https://www.tiktok.com/music/original-sound-7661656522539223815"
+  },
+  "banque": {
+    "images/banque/bureau-sablier.jpg": "0a80cdcb-79ae-4af8-96c7-d4ab2094dfff",
+    "images/banque/mains-feuilles.jpg": "05185a85-bc16-45bd-9843-b3f1d41cd963"
+  },
+  "notes": "Full test, sans post source : format et famille de @raretheory_ (« topic to research when u're bored », 652,5 k et 151,1 k), même gabarit, même musique. Accroche neuve. Notions réelles de littérature et de rhétorique, vérifiées. Slide Sophia (4, « 03 — what i read first ») : son LOGO, jamais une capture ; cta B. Photos : bureau avec carnet et sablier (0a80cdcb), mains qui tiennent des feuilles (05185a85, texte illisible), sans visage ni marque.",
+  "slides": [
+    {
+      "type": "couverture",
+      "photos": [
+        {
+          "image": "images/banque/bureau-sablier.jpg",
+          "cadrage": {
+            "y": 0.6
+          }
+        },
+        {
+          "image": "images/banque/mains-feuilles.jpg",
+          "cadrage": {
+            "x": 0.5,
+            "y": 0.45
+          }
+        }
+      ],
+      "en": {
+        "titre": "topics that make u\na better writer",
+        "sous_titre": "even if u hate essays"
+      },
+      "it": {
+        "titre": "cose che ti aiutano\na scrivere meglio",
+        "sous_titre": "anche se odi i temi"
+      },
+      "ro": {
+        "titre": "subiecte care te fac\nsă scrii mai bine",
+        "sous_titre": "chiar dacă urăști eseurile"
+      },
+      "sv": {
+        "titre": "ämnen som gör dig\ntill en bättre skribent",
+        "sous_titre": "även om du hatar uppsatser"
+      },
+      "de": {
+        "titre": "themen, mit denen\ndu besser schreibst",
+        "sous_titre": "auch wenn aufsätze nerven"
+      },
+      "fr": {
+        "titre": "sujets qui t'aident à\nmieux écrire",
+        "sous_titre": "même si t'aimes pas écrire"
+      },
+      "tr": {
+        "titre": "seni daha iyi yazan\nbiri yapacak konular",
+        "sous_titre": "kompozisyonu sevmesen de"
+      },
+      "hu": {
+        "titre": "témák, amiktől jobb\níró leszel",
+        "sous_titre": "még ha utálsz is fogalmazni"
+      }
+    },
+    {
+      "type": "categorie",
+      "en": {
+        "titre": "Storytelling",
+        "sujets": [
+          "The Hero's Journey",
+          "Three-Act Structure",
+          "Chekhov's Gun",
+          "Show, Don't Tell",
+          "Unreliable Narrators",
+          "In Medias Res",
+          "Foreshadowing",
+          "Point of View",
+          "Character Arcs",
+          "Writing Dialogue",
+          "Plot Twists",
+          "The Inciting Incident"
+        ]
+      },
+      "it": {
+        "titre": "Narrazione",
+        "sujets": [
+          "Il viaggio dell'eroe",
+          "La struttura in tre atti",
+          "La pistola di Čechov",
+          "Mostrare, non dire",
+          "Il narratore inattendibile",
+          "In medias res",
+          "L'anticipazione",
+          "Il punto di vista",
+          "L'arco del personaggio",
+          "Scrivere i dialoghi",
+          "I colpi di scena",
+          "L'incidente scatenante"
+        ]
+      },
+      "ro": {
+        "titre": "Arta povestirii",
+        "sujets": [
+          "Călătoria eroului",
+          "Structura în trei acte",
+          "Pușca lui Cehov",
+          "Arată, nu spune",
+          "Naratorul nesigur",
+          "In medias res",
+          "Prefigurarea",
+          "Punctul de vedere",
+          "Evoluția personajelor",
+          "Scrierea dialogului",
+          "Răsturnările de situație",
+          "Incidentul declanșator"
+        ]
+      },
+      "sv": {
+        "titre": "Berättarteknik",
+        "sujets": [
+          "Hjältens resa",
+          "Treaktsstrukturen",
+          "Tjechovs gevär",
+          "Visa, berätta inte",
+          "Opålitliga berättare",
+          "In medias res",
+          "Förebådning",
+          "Berättarperspektiv",
+          "Karaktärsutveckling",
+          "Att skriva dialog",
+          "Oväntade vändningar",
+          "Den utlösande händelsen"
+        ]
+      },
+      "de": {
+        "titre": "Erzählen",
+        "sujets": [
+          "Die Heldenreise",
+          "Die Drei-Akt-Struktur",
+          "Tschechows Gewehr",
+          "Show, don't tell",
+          "Unzuverlässiges Erzählen",
+          "In medias res",
+          "Die Vorausdeutung",
+          "Die Erzählperspektive",
+          "Die Entwicklung von Figuren",
+          "Dialoge schreiben",
+          "Plot-Twists",
+          "Das auslösende Ereignis"
+        ]
+      },
+      "fr": {
+        "titre": "Narration",
+        "sujets": [
+          "Voyage du héros",
+          "Structure en trois actes",
+          "Fusil de Tchekhov",
+          "« Montrer, pas dire »",
+          "Narrateur non fiable",
+          "In medias res",
+          "Préfiguration",
+          "Point de vue",
+          "Arcs des personnages",
+          "Écrire des dialogues",
+          "Retournements de situation",
+          "Élément déclencheur"
+        ]
+      },
+      "tr": {
+        "titre": "Hikâye anlatıcılığı",
+        "sujets": [
+          "Kahramanın yolculuğu",
+          "Üç perde yapısı",
+          "Çehov'un silahı",
+          "Anlatma, göster",
+          "Güvenilmez anlatıcılar",
+          "In medias res",
+          "Ön sezdirme",
+          "Bakış açısı",
+          "Karakter gelişimi",
+          "Diyalog yazmak",
+          "Ters köşeler",
+          "Tetikleyici olay"
+        ]
+      },
+      "hu": {
+        "titre": "Történetmesélés",
+        "sujets": [
+          "A hős útja",
+          "A háromfelvonásos szerkezet",
+          "Csehov puskája",
+          "Mutasd, ne mondd!",
+          "A megbízhatatlan elbeszélő",
+          "In medias res",
+          "Előreutalás",
+          "Nézőpont",
+          "Jellemfejlődés",
+          "Párbeszédírás",
+          "Csavarok a cselekményben",
+          "A kiváltó esemény"
+        ]
+      }
+    },
+    {
+      "type": "categorie",
+      "en": {
+        "titre": "Rhetoric",
+        "sujets": [
+          "Ethos, Pathos, Logos",
+          "Anaphora",
+          "Rhetorical Questions",
+          "The Rule of Three",
+          "Chiasmus",
+          "Antithesis",
+          "Metaphor",
+          "Irony",
+          "Hyperbole",
+          "Alliteration",
+          "Understatement",
+          "Kairos"
+        ]
+      },
+      "it": {
+        "titre": "Retorica",
+        "sujets": [
+          "Ethos, pathos, logos",
+          "L'anafora",
+          "Le domande retoriche",
+          "La regola del tre",
+          "Il chiasmo",
+          "L'antitesi",
+          "La metafora",
+          "L'ironia",
+          "L'iperbole",
+          "L'allitterazione",
+          "La litote",
+          "Il kairos"
+        ]
+      },
+      "ro": {
+        "titre": "Retorică",
+        "sujets": [
+          "Ethos, pathos, logos",
+          "Anafora",
+          "Întrebările retorice",
+          "Regula lui trei",
+          "Chiasmul",
+          "Antiteza",
+          "Metafora",
+          "Ironia",
+          "Hiperbola",
+          "Aliterația",
+          "Litota",
+          "Kairos"
+        ]
+      },
+      "sv": {
+        "titre": "Retorik",
+        "sujets": [
+          "Ethos, pathos, logos",
+          "Anafor",
+          "Retoriska frågor",
+          "Tretalsregeln",
+          "Kiasm",
+          "Antites",
+          "Metafor",
+          "Ironi",
+          "Hyperbol",
+          "Allitteration",
+          "Underdrift",
+          "Kairos"
+        ]
+      },
+      "de": {
+        "titre": "Rhetorik",
+        "sujets": [
+          "Ethos, Pathos, Logos",
+          "Die Anapher",
+          "Rhetorische Fragen",
+          "Die Dreierregel",
+          "Der Chiasmus",
+          "Die Antithese",
+          "Die Metapher",
+          "Die Ironie",
+          "Die Hyperbel",
+          "Die Alliteration",
+          "Die Untertreibung",
+          "Kairos"
+        ]
+      },
+      "fr": {
+        "titre": "Rhétorique",
+        "sujets": [
+          "Ethos, pathos, logos",
+          "Anaphore",
+          "Questions rhétoriques",
+          "Règle de trois",
+          "Chiasme",
+          "Antithèse",
+          "Métaphore",
+          "Ironie",
+          "Hyperbole",
+          "Allitération",
+          "Litote",
+          "Kairos"
+        ]
+      },
+      "tr": {
+        "titre": "Retorik",
+        "sujets": [
+          "Ethos, pathos, logos",
+          "Anafora",
+          "Retorik sorular",
+          "Üçler kuralı",
+          "Kiazmus",
+          "Antitez",
+          "Metafor",
+          "İroni",
+          "Mübalağa",
+          "Aliterasyon",
+          "Az söyleme",
+          "Kairos"
+        ]
+      },
+      "hu": {
+        "titre": "Retorika",
+        "sujets": [
+          "Ethosz, pathosz, logosz",
+          "Anafora",
+          "Szónoki kérdések",
+          "A hármas szabály",
+          "Kiazmus",
+          "Antitézis",
+          "Metafora",
+          "Irónia",
+          "Hiperbola",
+          "Alliteráció",
+          "Litotész",
+          "Kairosz"
+        ]
+      }
+    },
+    {
+      "type": "sophia",
+      "en": {
+        "titre": "what i read first",
+        "paragraphes": [
+          "before i go down a rabbit hole, i do the 10-minute lesson on Sophia. one short lesson a day: history, philosophy, science, geopolitics, literature, economics.",
+          "each one is written by actual professors and ends with a little quiz. the literature ones changed how i write."
+        ]
+      },
+      "it": {
+        "titre": "cosa leggo prima",
+        "paragraphes": [
+          "prima di perdermi in un rabbit hole, faccio la lezione da 10 minuti su Sophia. una lezione breve al giorno: storia, filosofia, scienze, geopolitica, letteratura, economia.",
+          "ognuna è scritta da veri professori e finisce con un piccolo quiz. quelle di letteratura hanno cambiato il mio modo di scrivere."
+        ]
+      },
+      "ro": {
+        "titre": "ce citesc mai întâi",
+        "paragraphes": [
+          "înainte să intru într-un rabbit hole, fac lecția de 10 minute pe Sophia. o lecție scurtă pe zi: istorie, filozofie, științe, geopolitică, literatură, economie.",
+          "fiecare e scrisă de profesori adevărați și se termină cu un mic quiz. cele de literatură mi-au schimbat felul în care scriu."
+        ]
+      },
+      "sv": {
+        "titre": "det jag läser först",
+        "paragraphes": [
+          "innan jag går ner i ett kaninhål gör jag 10-minuterslektionen på Sophia. en kort lektion om dagen: historia, filosofi, naturvetenskap, geopolitik, litteratur, ekonomi.",
+          "varje lektion är skriven av riktiga professorer och slutar med ett litet quiz. litteraturlektionerna ändrade hur jag skriver."
+        ]
+      },
+      "de": {
+        "titre": "was ich zuerst lese",
+        "paragraphes": [
+          "bevor ich in ein rabbit hole abtauche, mache ich die 10-minuten-lektion bei Sophia. eine kurze lektion am tag: geschichte, philosophie, wissenschaft, geopolitik, literatur, wirtschaft.",
+          "jede ist von echten professoren geschrieben und endet mit einem kleinen quiz. die literatur-lektionen haben verändert, wie ich schreibe."
+        ]
+      },
+      "fr": {
+        "titre": "ce que je lis d'abord",
+        "paragraphes": [
+          "avant de tomber dans un rabbit hole, je fais la leçon de 10 minutes sur Sophia. une courte leçon par jour: histoire, philosophie, sciences, géopolitique, littérature, économie.",
+          "chacune est écrite par de vrais profs et finit par un petit quiz. celles de littérature ont changé ma façon d'écrire."
+        ]
+      },
+      "tr": {
+        "titre": "önce okuduğum şey",
+        "paragraphes": [
+          "bir tavşan deliğine dalmadan önce Sophia'da 10 dakikalık dersimi yapıyorum. günde kısa bir ders: tarih, felsefe, bilim, jeopolitik, edebiyat, ekonomi.",
+          "her birini gerçek profesörler yazıyor ve sonunda küçük bir quiz var. edebiyat dersleri yazma şeklimi değiştirdi."
+        ]
+      },
+      "hu": {
+        "titre": "amit először olvasok",
+        "paragraphes": [
+          "mielőtt lemegyek egy nyúlüregbe, megcsinálom a 10 perces leckét a Sophia appban. napi egy rövid lecke: történelem, filozófia, tudomány, geopolitika, irodalom, közgazdaságtan.",
+          "mindegyiket igazi professzorok írják, és a végén van egy kis kvíz. az irodalmi leckék megváltoztatták, ahogy írok."
+        ]
+      }
+    },
+    {
+      "type": "categorie",
+      "en": {
+        "titre": "Poetry Forms",
+        "sujets": [
+          "Haiku",
+          "The Sonnet",
+          "The Villanelle",
+          "Free Verse",
+          "The Limerick",
+          "The Ode",
+          "The Ballad",
+          "The Ghazal",
+          "Tanka",
+          "Blank Verse",
+          "Epic Poetry",
+          "Prose Poetry"
+        ]
+      },
+      "it": {
+        "titre": "Forme poetiche",
+        "sujets": [
+          "L'haiku",
+          "Il sonetto",
+          "La villanella",
+          "Il verso libero",
+          "Il limerick",
+          "L'ode",
+          "La ballata",
+          "Il ghazal",
+          "Il tanka",
+          "Il verso sciolto",
+          "La poesia epica",
+          "Il poema in prosa"
+        ]
+      },
+      "ro": {
+        "titre": "Forme poetice",
+        "sujets": [
+          "Haiku",
+          "Sonetul",
+          "Vilanela",
+          "Versul liber",
+          "Limericul",
+          "Oda",
+          "Balada",
+          "Ghazelul",
+          "Tanka",
+          "Versul alb",
+          "Poezia epică",
+          "Poemul în proză"
+        ]
+      },
+      "sv": {
+        "titre": "Diktformer",
+        "sujets": [
+          "Haiku",
+          "Sonetten",
+          "Villanellen",
+          "Fri vers",
+          "Limericken",
+          "Oden",
+          "Balladen",
+          "Ghaselen",
+          "Tanka",
+          "Blankvers",
+          "Epos",
+          "Prosadikt"
+        ]
+      },
+      "de": {
+        "titre": "Gedichtformen",
+        "sujets": [
+          "Das Haiku",
+          "Das Sonett",
+          "Die Villanelle",
+          "Freie Verse",
+          "Der Limerick",
+          "Die Ode",
+          "Die Ballade",
+          "Das Ghasel",
+          "Das Tanka",
+          "Der Blankvers",
+          "Das Epos",
+          "Das Prosagedicht"
+        ]
+      },
+      "fr": {
+        "titre": "Formes poétiques",
+        "sujets": [
+          "Haïku",
+          "Sonnet",
+          "Villanelle",
+          "Vers libre",
+          "Limerick",
+          "Ode",
+          "Ballade",
+          "Ghazal",
+          "Tanka",
+          "Vers blanc",
+          "Épopée",
+          "Poème en prose"
+        ]
+      },
+      "tr": {
+        "titre": "Şiir biçimleri",
+        "sujets": [
+          "Haiku",
+          "Sone",
+          "Villanel",
+          "Serbest şiir",
+          "Limerik",
+          "Od",
+          "Balad",
+          "Gazel",
+          "Tanka",
+          "Uyaksız ölçülü şiir",
+          "Destan",
+          "Mensur şiir"
+        ]
+      },
+      "hu": {
+        "titre": "Versformák",
+        "sujets": [
+          "Haiku",
+          "A szonett",
+          "A villanella",
+          "Szabad vers",
+          "A limerick",
+          "Az óda",
+          "A ballada",
+          "A gazel",
+          "Tanka",
+          "Rímtelen jambikus vers",
+          "Eposz",
+          "Prózavers"
+        ]
+      }
+    },
+    {
+      "type": "categorie",
+      "en": {
+        "titre": "Literary Movements",
+        "sujets": [
+          "Romanticism",
+          "Realism",
+          "Naturalism",
+          "Modernism",
+          "Magical Realism",
+          "Gothic Fiction",
+          "Stream of Consciousness",
+          "The Lost Generation",
+          "The Harlem Renaissance",
+          "The Beat Generation",
+          "Postmodernism",
+          "Dystopian Fiction"
+        ]
+      },
+      "it": {
+        "titre": "Correnti letterarie",
+        "sujets": [
+          "Il Romanticismo",
+          "Il realismo",
+          "Il naturalismo",
+          "Il modernismo",
+          "Il realismo magico",
+          "Il romanzo gotico",
+          "Il flusso di coscienza",
+          "La generazione perduta",
+          "Il Rinascimento di Harlem",
+          "La Beat Generation",
+          "Il postmodernismo",
+          "La narrativa distopica"
+        ]
+      },
+      "ro": {
+        "titre": "Curente literare",
+        "sujets": [
+          "Romantismul",
+          "Realismul",
+          "Naturalismul",
+          "Modernismul",
+          "Realismul magic",
+          "Literatura gotică",
+          "Fluxul conștiinței",
+          "Generația pierdută",
+          "Renașterea din Harlem",
+          "Generația beat",
+          "Postmodernismul",
+          "Literatura distopică"
+        ]
+      },
+      "sv": {
+        "titre": "Litterära strömningar",
+        "sujets": [
+          "Romantiken",
+          "Realismen",
+          "Naturalismen",
+          "Modernismen",
+          "Magisk realism",
+          "Gotisk litteratur",
+          "Medvetandeström",
+          "Den förlorade generationen",
+          "Harlemrenässansen",
+          "Beatgenerationen",
+          "Postmodernismen",
+          "Dystopisk litteratur"
+        ]
+      },
+      "de": {
+        "titre": "Literarische Epochen",
+        "sujets": [
+          "Die Romantik",
+          "Der Realismus",
+          "Der Naturalismus",
+          "Die Moderne",
+          "Magischer Realismus",
+          "Der Schauerroman",
+          "Der Bewusstseinsstrom",
+          "Die Lost Generation",
+          "Die Harlem Renaissance",
+          "Die Beat Generation",
+          "Die Postmoderne",
+          "Dystopische Literatur"
+        ]
+      },
+      "fr": {
+        "titre": "Mouvements littéraires",
+        "sujets": [
+          "Romantisme",
+          "Réalisme",
+          "Naturalisme",
+          "Modernisme",
+          "Réalisme magique",
+          "Roman gothique",
+          "Courant de conscience",
+          "Génération perdue",
+          "Renaissance de Harlem",
+          "Beat Generation",
+          "Postmodernisme",
+          "Dystopie"
+        ]
+      },
+      "tr": {
+        "titre": "Edebi akımlar",
+        "sujets": [
+          "Romantizm",
+          "Realizm",
+          "Natüralizm",
+          "Modernizm",
+          "Büyülü gerçekçilik",
+          "Gotik edebiyat",
+          "Bilinç akışı",
+          "Kayıp Kuşak",
+          "Harlem Rönesansı",
+          "Beat Kuşağı",
+          "Postmodernizm",
+          "Distopya"
+        ]
+      },
+      "hu": {
+        "titre": "Irodalmi irányzatok",
+        "sujets": [
+          "Romantika",
+          "Realizmus",
+          "Naturalizmus",
+          "Modernizmus",
+          "Mágikus realizmus",
+          "Gótikus regény",
+          "Tudatfolyam",
+          "Az elveszett nemzedék",
+          "A harlemi reneszánsz",
+          "A beatnemzedék",
+          "Posztmodern",
+          "Disztópia"
+        ]
+      }
+    },
+    {
+      "type": "categorie",
+      "en": {
+        "titre": "Genres Worth Trying",
+        "sujets": [
+          "Epistolary Novels",
+          "The Bildungsroman",
+          "Satire",
+          "Fables",
+          "Detective Fiction",
+          "Science Fiction",
+          "Fairy Tales",
+          "Short Stories",
+          "Memoir",
+          "Travel Writing",
+          "Flash Fiction",
+          "Personal Essays"
+        ]
+      },
+      "it": {
+        "titre": "Generi da provare",
+        "sujets": [
+          "Il romanzo epistolare",
+          "Il romanzo di formazione",
+          "La satira",
+          "Le favole",
+          "Il giallo",
+          "La fantascienza",
+          "Le fiabe",
+          "I racconti",
+          "Il memoir",
+          "La letteratura di viaggio",
+          "La flash fiction",
+          "Il saggio personale"
+        ]
+      },
+      "ro": {
+        "titre": "Genuri care merită încercate",
+        "sujets": [
+          "Romanul epistolar",
+          "Bildungsromanul",
+          "Satira",
+          "Fabulele",
+          "Romanul polițist",
+          "Science fiction-ul",
+          "Basmele",
+          "Povestirile scurte",
+          "Memoriile",
+          "Literatura de călătorie",
+          "Microficțiunea",
+          "Eseul personal"
+        ]
+      },
+      "sv": {
+        "titre": "Genrer värda att testa",
+        "sujets": [
+          "Brevromaner",
+          "Bildningsromanen",
+          "Satir",
+          "Fabler",
+          "Deckare",
+          "Science fiction",
+          "Sagor",
+          "Noveller",
+          "Memoarer",
+          "Reseskildringar",
+          "Flash fiction",
+          "Personliga essäer"
+        ]
+      },
+      "de": {
+        "titre": "Genres zum Ausprobieren",
+        "sujets": [
+          "Der Briefroman",
+          "Der Bildungsroman",
+          "Die Satire",
+          "Die Fabel",
+          "Der Detektivroman",
+          "Science-Fiction",
+          "Das Märchen",
+          "Die Kurzgeschichte",
+          "Memoiren",
+          "Reiseliteratur",
+          "Flash Fiction",
+          "Persönliche Essays"
+        ]
+      },
+      "fr": {
+        "titre": "Genres à tester",
+        "sujets": [
+          "Roman épistolaire",
+          "Roman d'apprentissage",
+          "Satire",
+          "Fables",
+          "Roman policier",
+          "Science-fiction",
+          "Contes de fées",
+          "Nouvelles",
+          "Mémoires",
+          "Récit de voyage",
+          "Microfiction",
+          "Essai personnel"
+        ]
+      },
+      "tr": {
+        "titre": "Denemeye değer türler",
+        "sujets": [
+          "Mektup roman",
+          "Oluşum romanı",
+          "Hiciv",
+          "Fabl",
+          "Polisiye",
+          "Bilimkurgu",
+          "Masal",
+          "Öykü",
+          "Anı",
+          "Gezi yazısı",
+          "Küçürek öykü",
+          "Kişisel deneme"
+        ]
+      },
+      "hu": {
+        "titre": "Műfajok, amiket érdemes kipróbálni",
+        "sujets": [
+          "Levélregény",
+          "A fejlődésregény",
+          "Szatíra",
+          "Fabulák",
+          "Detektívregény",
+          "Sci-fi",
+          "Tündérmesék",
+          "Novellák",
+          "Memoár",
+          "Útirajz",
+          "Villámnovella",
+          "Személyes esszé"
+        ]
+      }
+    },
+    {
+      "type": "fin",
+      "en": {
+        "texte": "save this and pick one technique this week. use it on purpose in something u write, even a text to a friend.",
+        "gras": "OR.. keep writing the same way forever."
+      },
+      "it": {
+        "texte": "salvalo e scegli una tecnica questa settimana. usala di proposito in qualcosa che scrivi, anche in un messaggio a un'amica.",
+        "gras": "O.. continua a scrivere sempre allo stesso modo."
+      },
+      "ro": {
+        "texte": "salvează asta și alege o tehnică săptămâna asta. folosește-o intenționat în ceva ce scrii, chiar și într-un mesaj pe care-l trimiți cuiva.",
+        "gras": "SAU.. scrie la fel pentru totdeauna."
+      },
+      "sv": {
+        "texte": "spara det här och välj en teknik den här veckan. använd den med flit i något du skriver, även ett sms till en kompis.",
+        "gras": "ELLER.. fortsätt skriva på samma sätt för alltid."
+      },
+      "de": {
+        "texte": "speicher dir das und such dir diese woche eine technik aus. benutz sie absichtlich in etwas, das du schreibst, auch in einer nachricht an eine freundin.",
+        "gras": "ODER.. schreib für immer gleich weiter."
+      },
+      "fr": {
+        "texte": "enregistre ça et choisis une seule technique cette semaine. utilise-la exprès quand t'écris, même dans un message à un pote.",
+        "gras": "OU.. continue d'écrire pareil pour toujours."
+      },
+      "tr": {
+        "texte": "bunu kaydet ve bu hafta bir teknik seç. yazdığın bir şeyde, arkadaşına attığın bir mesajda bile, bilerek kullan.",
+        "gras": "YA DA.. hep aynı şekilde yazmaya devam et."
+      },
+      "hu": {
+        "texte": "mentsd el, és válassz egy technikát a hétre. használd tudatosan valamiben, amit írsz, akár egy üzenetben egy barátodnak.",
+        "gras": "VAGY.. írj örökké ugyanúgy."
+      }
+    }
+  ]
+}

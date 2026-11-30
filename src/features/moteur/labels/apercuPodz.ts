@@ -1,0 +1,67 @@
+/**
+ * 30/11 (0888) : l'aperçu d'un label nourri par un podz, pour « DA et comptes de référence » de la page Labels.
+ * Un label 100 % podz n'a pas de source : on y montre le contenu du podz (ses slideshows validés les plus vus chez
+ * nous) et ses comptes modèles (les comptes TikTok que le podz refait ou dont il prend le style).
+ */
+import { supabase } from "@/lib/supabase/client";
+
+export interface PodzDuLabel {
+  slug: string;
+  nom: string;
+  actif: boolean;
+  /** Les comptes modèles du podz, sans @. */
+  modeles: string[];
+}
+
+export interface ContenuPodz {
+  id: string;
+  titre: string | null;
+  /** La 1re slide du slideshow. */
+  url: string;
+  /** Vues de ses posts publiés chez nous ; nul : pas encore mesuré. */
+  vues: number | null;
+  posts: number;
+}
+
+export interface ApercuPodz {
+  podz: PodzDuLabel[];
+  contenus: ContenuPodz[];
+}
+
+/**
+ * Les comptes modèles d'un podz : `pods.modeles` s'il est rempli, sinon les @ écrits dans son nom (« Originaux
+ * @charl.focus (Sophia) » : 13 podz sur 28 n'avaient pas `modeles` le 30/11).
+ */
+export function modelesDuPodz(modeles: unknown, nom: string): string[] {
+  const propres = (Array.isArray(modeles) ? modeles : []).map((m) => String(m).trim().replace(/^@+/, "")).filter(Boolean);
+  if (propres.length > 0) return propres;
+  return [...nom.matchAll(/@([A-Za-z0-9_.]+)/g)].map((m) => m[1]!.replace(/\.+$/, "")).filter(Boolean);
+}
+
+export function versApercuPodz(brut: unknown): ApercuPodz {
+  const o = (brut ?? {}) as { podz?: unknown; contenus?: unknown };
+  const liste = (x: unknown) => (Array.isArray(x) ? (x as Record<string, unknown>[]) : []);
+  return {
+    podz: liste(o.podz).map((p) => ({
+      slug: String(p.slug ?? ""),
+      nom: String(p.nom ?? p.slug ?? ""),
+      actif: p.actif !== false,
+      modeles: modelesDuPodz(p.modeles, String(p.nom ?? "")),
+    })),
+    contenus: liste(o.contenus)
+      .filter((c) => typeof c.url === "string" && c.url)
+      .map((c) => ({
+        id: String(c.id),
+        titre: typeof c.titre === "string" && c.titre.trim() ? c.titre.trim() : null,
+        url: String(c.url),
+        vues: c.vues === null || c.vues === undefined || !Number.isFinite(Number(c.vues)) ? null : Number(c.vues),
+        posts: Number(c.posts ?? 0) || 0,
+      })),
+  };
+}
+
+export async function lireApercuPodz(labelId: string): Promise<ApercuPodz> {
+  const { data, error } = await supabase.rpc("label_podz_apercu", { p_label: labelId });
+  if (error) throw new Error(error.message);
+  return versApercuPodz(data);
+}

@@ -13,7 +13,7 @@ const api = vi.hoisted(() => ({
   modifierCompte: vi.fn(), mettreCorbeille: vi.fn(), restaurerCompte: vi.fn(), supprimerDefinitivement: vi.fn(), ajouterComptes: vi.fn(), rafraichirMiniatures: vi.fn(),
 }));
 vi.mock("./moodboard", async (orig) => ({ ...(await orig<typeof import("./moodboard")>()), ...api }));
-const src = vi.hoisted(() => ({ lireSources: vi.fn() }));
+const src = vi.hoisted(() => ({ lireSources: vi.fn(), leverEssai: vi.fn(async () => undefined) }));
 vi.mock("./sources", async (orig) => ({ ...(await orig<typeof import("./sources")>()), ...src }));
 const prop = vi.hoisted(() => ({ lirePropositions: vi.fn(), passerDansLaBible: vi.fn(), deciderProposition: vi.fn(), chargerApercus: vi.fn(async () => false) }));
 vi.mock("./propositions", async (orig) => ({ ...(await orig<typeof import("./propositions")>()), ...prop }));
@@ -278,6 +278,15 @@ describe("page Bible", () => {
     expect(ratee).toHaveTextContent("r 0,46");
     expect(ratee).toHaveTextContent("×0,44 label");
     expect(ratee).toHaveTextContent("stock 24 / 30");
+    // 0885 : un essai raté se relance depuis sa tuile (après confirmation), et la page se relit.
+    const confirme = vi.spyOn(window, "confirm").mockReturnValueOnce(false).mockReturnValue(true);
+    fireEvent.click(within(ratee).getByRole("button", { name: "Relancer" }));
+    expect(src.leverEssai).not.toHaveBeenCalled();
+    const lectures = src.lireSources.mock.calls.length;
+    fireEvent.click(within(ratee).getByRole("button", { name: "Relancer" }));
+    await waitFor(() => expect(src.leverEssai).toHaveBeenCalledWith("s4"));
+    await waitFor(() => expect(src.lireSources.mock.calls.length).toBeGreaterThan(lectures));
+    confirme.mockRestore();
     fireEvent.click(sortie(/Arrêtées 1/));
     expect(screen.queryByText(/jco\.mindset/)).toBeNull();
     expect(await screen.findByText(/eteinte/)).toBeInTheDocument();
@@ -302,6 +311,7 @@ describe("page Bible", () => {
 
     fireEvent.click(screen.getByRole("tab", { name: /À l'essai/ }));
     expect(await screen.findByTestId("etat-source.ailleurs")).toHaveTextContent("Essai : 30 sur 30 importés, 6 sur 10 mesurés");
+    expect(within(screen.getByTestId("etat-source.ailleurs").closest("[data-source]") as HTMLElement).getByRole("button", { name: "Lever l'essai" })).toBeInTheDocument();
   });
 
   it("« En import » : chaque source neuve part tout de suite et dit où elle en est ; le lot des mises à jour se lit dans « Mise à jour hebdo »", async () => {

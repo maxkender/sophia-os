@@ -7,10 +7,22 @@
   "accroche": "(le gabarit « … based on your coping mechanism » ; 17 k enregistrements)"
  },
  "titre": {
-  "en": "What to look at based on how your week went"
+  "en": "What to look at based on how your week went",
+  "pt-BR": "O que olhar de acordo com como foi sua semana",
+  "nl": "Waar je naar kijkt, afhankelijk van hoe je week was",
+  "pl": "Na co patrzeć w zależności od tego, jaki był twój tydzień",
+  "ro": "La ce să te uiți în funcție de cum ți-a fost săptămâna",
+  "lv": "Uz ko skatīties atkarībā no tā, kāda bija tava nedēļa",
+  "cs": "Na co se dívat podle toho, jaký byl tvůj týden"
  },
  "legendes": {
-  "en": "how was your week? be honest 😮‍💨\n#art #paintings #arthistory #slowliving #weekend"
+  "en": "how was your week? be honest 😮‍💨\n#art #paintings #arthistory #slowliving #weekend",
+  "pt-BR": "como foi sua semana? sem mentir 😮‍💨\n#arte #pinturas #historiadaarte #slowliving #fimdesemana",
+  "nl": "hoe was je week? eerlijk zijn 😮‍💨\n#kunst #schilderijen #kunstgeschiedenis #slowliving #weekend",
+  "pl": "jaki był twój tydzień? szczerze 😮‍💨\n#sztuka #obrazy #historiasztuki #slowliving #weekend",
+  "ro": "cum ți-a fost săptămâna? sincer 😮‍💨\n#artă #tablouri #istoriaartei #slowliving #weekend",
+  "lv": "kāda tev bija nedēļa? godīgi 😮‍💨\n#māksla #gleznas #mākslasvēsture #slowliving #brīvdienas",
+  "cs": "jaký byl tvůj týden? upřímně 😮‍💨\n#umění #obrazy #dějinyumění #slowliving #víkend"
  },
  "musique": {
   "titre": "original sound (Isaiah Southall)",
@@ -68,6 +80,24 @@
    },
    "en": {
     "titre": "What to look at based on {how your week went}"
+   },
+   "pt-BR": {
+    "titre": "O que olhar de acordo com {como foi sua semana}"
+   },
+   "nl": {
+    "titre": "Waar je naar kijkt, afhankelijk van {hoe je week was}"
+   },
+   "pl": {
+    "titre": "Na co patrzeć w zależności od tego, {jaki był twój tydzień}"
+   },
+   "ro": {
+    "titre": "La ce să te uiți în funcție de {cum ți-a fost săptămâna}"
+   },
+   "lv": {
+    "titre": "Uz ko skatīties atkarībā no tā, {kāda bija tava nedēļa}"
+   },
+   "cs": {
+    "titre": "Na co se dívat podle toho, {jaký byl tvůj týden}"
    }
   },
   {
@@ -76,6 +106,30 @@
    "en": {
     "titre": "Too busy",
     "texte": "Look at a place where nothing is scheduled. A river, a meadow, a few trees. Rousseau painted an afternoon that doesn't need anything from you."
+   },
+   "pt-BR": {
+    "titre": "Corrida demais",
+    "texte": "Olhe para um lugar onde nada está agendado. Um rio, um prado, algumas árvores. Rousseau pintou uma tarde que não precisa de nada de você."
+   },
+   "nl": {
+    "titre": "Te druk",
+    "texte": "Kijk naar een plek waar niets gepland staat. Een rivier, een weide, een paar bomen. Rousseau schilderde een middag die niets van je vraagt."
+   },
+   "pl": {
+    "titre": "Za dużo pośpiechu",
+    "texte": "Popatrz na miejsce, gdzie nic nie jest zaplanowane. Rzeka, łąka, kilka drzew. Rousseau namalował popołudnie, które niczego od ciebie nie chce."
+   },
+   "ro": {
+    "titre": "Prea aglomerată",
+    "texte": "Uită-te la un loc unde nimic nu e programat. Un râu, o pajiște, câțiva copaci. Rousseau a pictat o după-amiază care nu-ți cere nimic."
+   },
+   "lv": {
+    "titre": "Pārāk aizņemta",
+    "texte": "Paskaties uz vietu, kur nekas nav ieplānots. Upe, pļava, daži koki. Ruso uzgleznoja pēcpusdienu, kurai no tevis neko nevajag."
+   },
+   "cs": {
+    "titre": "Moc nabitý",
+    "texte": "Podívej se na místo, kde není nic naplánované. Řeka, louka, pár stromů. Rousseau namaloval odpoledne, které od tebe nic nechce."
    }
   },
   {
@@ -84,6 +138,30 @@
    "en": {
     "titre": "Too loud",
     "texte": "Look at water you can almost hear. Ruisdael's stream runs over the rocks under old trees. It's the only sound in the painting."
+   },
+   "pt-BR": {
+    "titre": "Barulhenta demais",
+    "texte": "Olhe para uma água que você quase consegue ouvir. O riacho de Ruisdael corre sobre as pedras sob árvores antigas. É o único som do quadro."
+   },
+   "nl": {
+    "titre": "Te lawaaiig",
+    "texte": "Kijk naar water dat je bijna kunt horen. Ruisdaels beek stroomt over de rotsen onder oude bomen. Het is het enige geluid in het schilderij."
+   },
+   "pl": {
+    "titre": "Za głośno",
+    "texte": "Popatrz na wodę, którą prawie słychać. Strumień Ruisdaela płynie po kamieniach pod starymi drzewami. To jedyny dźwięk na obrazie."
+   },
+   "ro": {
+    "titre": "Prea zgomotoasă",
+    "texte": "Uită-te la o apă pe care aproape o auzi. Pârâul lui Ruisdael curge peste pietre, sub copaci bătrâni. E singurul sunet din tablou."
+   },
+   "lv": {
+    "titre": "Pārāk skaļa",
+    "texte": "Paskaties uz ūdeni, ko gandrīz var sadzirdēt. Reisdāla strauts tek pār akmeņiem zem veciem kokiem. Tā ir vienīgā skaņa gleznā."
+   },
+   "cs": {
+    "titre": "Moc hlučný",
+    "texte": "Podívej se na vodu, kterou skoro slyšíš. Ruisdaelův potok teče přes kameny pod starými stromy. Je to jediný zvuk v obraze."
    }
   },
   {
@@ -92,6 +170,30 @@
    "en": {
     "titre": "Too much screen",
     "texte": "Look at something small and real. Hobbema hid people, a church and a road in the trees. I learned to look again one painting at a time, on Artura."
+   },
+   "pt-BR": {
+    "titre": "Tela demais",
+    "texte": "Olhe para algo pequeno e real. Hobbema escondeu pessoas, uma igreja e uma estrada entre as árvores. Reaprendi a olhar, um quadro de cada vez, no Artura."
+   },
+   "nl": {
+    "titre": "Te veel scherm",
+    "texte": "Kijk naar iets kleins en echts. Hobbema verstopte mensen, een kerk en een weg tussen de bomen. Ik leerde weer kijken, schilderij voor schilderij, op Artura."
+   },
+   "pl": {
+    "titre": "Za dużo ekranu",
+    "texte": "Popatrz na coś małego i prawdziwego. Hobbema ukrył wśród drzew ludzi, kościół i drogę. Na nowo uczę się patrzeć, obraz po obrazie, w aplikacji Artura."
+   },
+   "ro": {
+    "titre": "Prea mult ecran",
+    "texte": "Uită-te la ceva mic și real. Hobbema a ascuns oameni, o biserică și un drum printre copaci. Reînvăț să privesc, tablou cu tablou, pe Artura."
+   },
+   "lv": {
+    "titre": "Pārāk daudz ekrāna",
+    "texte": "Paskaties uz kaut ko mazu un īstu. Hobema kokos paslēpa cilvēkus, baznīcu un ceļu. Lietotnē Artura mācos atkal skatīties, pa vienai gleznai."
+   },
+   "cs": {
+    "titre": "Moc času u obrazovky",
+    "texte": "Podívej se na něco malého a skutečného. Hobbema ukryl mezi stromy lidi, kostel a cestu. Znovu se učím dívat, obraz po obrazu, v aplikaci Artura."
    }
   },
   {
@@ -100,6 +202,30 @@
    "en": {
     "titre": "Too heavy",
     "texte": "Look at a lot of sky. Boudin gave the beach at Trouville a huge, light sky and put the crowd in a thin line at the bottom."
+   },
+   "pt-BR": {
+    "titre": "Pesada demais",
+    "texte": "Olhe para muito céu. Boudin deu à praia de Trouville um céu enorme e leve e pôs a multidão numa linha fina lá embaixo."
+   },
+   "nl": {
+    "titre": "Te zwaar",
+    "texte": "Kijk naar veel lucht. Boudin gaf het strand van Trouville een enorme, lichte lucht en zette de menigte in een dun lijntje onderaan."
+   },
+   "pl": {
+    "titre": "Za ciężko",
+    "texte": "Popatrz na dużo nieba. Boudin dał plaży w Trouville ogromne, lekkie niebo, a tłum zmieścił w cienkiej linii na dole."
+   },
+   "ro": {
+    "titre": "Prea grea",
+    "texte": "Uită-te la mult cer. Boudin a dat plajei din Trouville un cer imens și ușor, iar mulțimea a pus-o într-o linie subțire, jos."
+   },
+   "lv": {
+    "titre": "Pārāk smaga",
+    "texte": "Paskaties uz daudz debesu. Budēns Truvilas pludmalei deva milzīgas, vieglas debesis, bet ļaužu pūli ielika šaurā joslā apakšā."
+   },
+   "cs": {
+    "titre": "Moc těžký",
+    "texte": "Podívej se na spoustu nebe. Boudin dal pláži v Trouville obrovské, lehké nebe a dav umístil do tenké linky úplně dole."
    }
   }
  ]

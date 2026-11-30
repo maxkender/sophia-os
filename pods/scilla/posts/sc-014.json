@@ -7,10 +7,22 @@
   "accroche": "(son tube du 14/08, la partie 1 de « How your triggers reveal what you must heal from »)"
  },
  "titre": {
-  "en": "How the details you skip reveal how fast you're living"
+  "en": "How the details you skip reveal how fast you're living",
+  "pt-BR": "Os detalhes que você pula mostram o quão rápido você vive",
+  "nl": "Wat de details die je overslaat verraden over hoe snel je leeft",
+  "pl": "Szczegóły, które pomijasz, zdradzają, jak szybko żyjesz",
+  "ro": "Detaliile pe care le sari arată cât de repede trăiești",
+  "lv": "Detaļas, ko tu izlaid, atklāj, cik ātri tu dzīvo",
+  "cs": "Detaily, které přeskakuješ, prozradí, jak rychle žiješ"
  },
  "legendes": {
-  "en": "which one did you skip? 👀\n#art #paintings #arthistory #details #slowliving"
+  "en": "which one did you skip? 👀\n#art #paintings #arthistory #details #slowliving",
+  "pt-BR": "qual você pulou? 👀\n#arte #pinturas #historiadaarte #detalhes #slowliving",
+  "nl": "welke sloeg jij over? 👀\n#kunst #schilderijen #kunstgeschiedenis #details #slowliving",
+  "pl": "który szczegół ci umknął? 👀\n#sztuka #obrazy #historiasztuki #detale #slowliving",
+  "ro": "pe care l-ai sărit? 👀\n#artă #tablouri #istoriaartei #detalii #slowliving",
+  "lv": "kuru tu izlaidi? 👀\n#māksla #gleznas #mākslasvēsture #detaļas #slowliving",
+  "cs": "který přeskakuješ ty? 👀\n#umění #obrazy #dějinyumění #detaily #slowliving"
  },
  "musique": {
   "titre": "better luck next time",
@@ -68,6 +80,24 @@
    },
    "en": {
     "titre": "How the details you skip reveal {how fast you're living}"
+   },
+   "pt-BR": {
+    "titre": "Os detalhes que você pula mostram {o quão rápido você vive}"
+   },
+   "nl": {
+    "titre": "Wat de details die je overslaat verraden over {hoe snel je leeft}"
+   },
+   "pl": {
+    "titre": "Szczegóły, które pomijasz, zdradzają, {jak szybko żyjesz}"
+   },
+   "ro": {
+    "titre": "Detaliile pe care le sari arată {cât de repede trăiești}"
+   },
+   "lv": {
+    "titre": "Detaļas, ko tu izlaid, atklāj, {cik ātri tu dzīvo}"
+   },
+   "cs": {
+    "titre": "Detaily, které přeskakuješ, prozradí, {jak rychle žiješ}"
    }
   },
   {
@@ -76,6 +106,30 @@
    "en": {
     "titre": "If you never look at the hands",
     "texte": "You only read the headline. Ingres painted Madame Leblanc's hands, rings and gold chain with as much care as her face. Half the story is in her fingers."
+   },
+   "pt-BR": {
+    "titre": "Se você nunca olha as mãos",
+    "texte": "Você só lê a manchete. Ingres pintou as mãos, os anéis e a corrente de ouro de Madame Leblanc com o mesmo cuidado que o rosto. Metade da história está nos dedos dela."
+   },
+   "nl": {
+    "titre": "Als je nooit naar de handen kijkt",
+    "texte": "Dan lees je alleen de kop. Ingres schilderde de handen, ringen en gouden ketting van Madame Leblanc even zorgvuldig als haar gezicht. Het halve verhaal zit in haar vingers."
+   },
+   "pl": {
+    "titre": "Jeśli nigdy nie patrzysz na dłonie",
+    "texte": "Czytasz tylko nagłówek. Ingres namalował dłonie, pierścionki i złoty łańcuszek Madame Leblanc z taką samą starannością jak jej twarz. Połowa historii jest w jej palcach."
+   },
+   "ro": {
+    "titre": "Dacă nu te uiți niciodată la mâini",
+    "texte": "Citești doar titlul. Ingres a pictat mâinile, inelele și lănțișorul de aur ale doamnei Leblanc cu aceeași grijă ca fața. Jumătate din poveste e în degetele ei."
+   },
+   "lv": {
+    "titre": "Ja tu nekad neskaties uz rokām",
+    "texte": "Tu izlasi tikai virsrakstu. Engrs gleznoja kundzes Leblānas rokas, gredzenus un zelta ķēdīti tikpat rūpīgi kā seju. Puse stāsta ir viņas pirkstos."
+   },
+   "cs": {
+    "titre": "Když se nikdy nedíváš na ruce",
+    "texte": "Čteš jen titulek. Ingres maloval ruce, prsteny a zlatý řetízek madame Leblanc stejně pečlivě jako její tvář. Polovina příběhu je v jejích prstech."
    }
   },
   {
@@ -84,6 +138,30 @@
    "en": {
     "titre": "If you skip the background",
     "texte": "You're always looking at what's next. Behind Constable's trees there's a church tower, a village, a whole afternoon. It waits for whoever looks past the front."
+   },
+   "pt-BR": {
+    "titre": "Se você pula o fundo",
+    "texte": "Você está sempre olhando para o que vem depois. Atrás das árvores de Constable há uma torre de igreja, uma vila, uma tarde inteira. Ela espera quem olha além do primeiro plano."
+   },
+   "nl": {
+    "titre": "Als je de achtergrond overslaat",
+    "texte": "Dan kijk je altijd al naar wat komt. Achter de bomen van Constable staan een kerktoren, een dorp, een hele middag. Die wachten op wie voorbij de voorgrond kijkt."
+   },
+   "pl": {
+    "titre": "Jeśli pomijasz tło",
+    "texte": "Ciągle patrzysz na to, co dalej. Za drzewami Constable'a jest wieża kościoła, wioska, całe popołudnie. Czekają na tego, kto spojrzy dalej niż pierwszy plan."
+   },
+   "ro": {
+    "titre": "Dacă sari peste fundal",
+    "texte": "Te uiți mereu la ce urmează. În spatele copacilor lui Constable e o turlă de biserică, un sat, o după-amiază întreagă. Așteaptă pe oricine privește dincolo de prim-plan."
+   },
+   "lv": {
+    "titre": "Ja tu izlaid fonu",
+    "texte": "Tu vienmēr skaties uz to, kas būs tālāk. Aiz Konstebla kokiem ir baznīcas tornis, ciems, vesela pēcpusdiena. Tā gaida to, kurš paskatās aiz priekšplāna."
+   },
+   "cs": {
+    "titre": "Když přeskočíš pozadí",
+    "texte": "Pořád se díváš na to, co přijde dál. Za Constablovými stromy je kostelní věž, vesnice, celé odpoledne. Čeká na toho, kdo se podívá za popředí."
    }
   },
   {
@@ -92,6 +170,30 @@
    "en": {
     "titre": "If you miss the tiny people",
     "texte": "You see the field, not the walk home. Ruisdael put a few small figures on the road. Artura gives me one painting a day and the story behind it. Ten quiet minutes."
+   },
+   "pt-BR": {
+    "titre": "Se você não vê as pessoinhas",
+    "texte": "Você vê o campo, não a volta para casa. Ruisdael pôs algumas figurinhas na estrada. O Artura me dá um quadro por dia e a história por trás dele. Dez minutos de calma."
+   },
+   "nl": {
+    "titre": "Als je de kleine mensjes mist",
+    "texte": "Dan zie je het veld, niet de weg naar huis. Ruisdael zette een paar kleine figuurtjes op de weg. Artura geeft me elke dag één schilderij en het verhaal erachter. Tien rustige minuten."
+   },
+   "pl": {
+    "titre": "Jeśli nie widzisz małych ludzi",
+    "texte": "Widzisz pole, a nie drogę do domu. Ruisdael umieścił na drodze kilka małych postaci. Artura daje mi jeden obraz dziennie i historię, która za nim stoi. Dziesięć spokojnych minut."
+   },
+   "ro": {
+    "titre": "Dacă ratezi oamenii mărunți",
+    "texte": "Vezi câmpul, nu drumul spre casă. Ruisdael a pus câteva siluete mici pe drum. Pe Artura primesc zilnic un tablou și povestea din spatele lui. Zece minute de liniște."
+   },
+   "lv": {
+    "titre": "Ja tu nepamani sīkos cilvēciņus",
+    "texte": "Tu redzi lauku, ne ceļu uz mājām. Reisdāls uz ceļa uzgleznoja dažas mazas figūras. Lietotnē Artura katru dienu saņemu vienu gleznu un tās stāstu. Desmit klusas minūtes."
+   },
+   "cs": {
+    "titre": "Když přehlédneš drobné postavičky",
+    "texte": "Vidíš pole, ne cestu domů. Ruisdael dal na cestu pár malých postav. V aplikaci Artura dostávám každý den jeden obraz a příběh za ním. Deset klidných minut."
    }
   },
   {
@@ -100,6 +202,30 @@
    "en": {
     "titre": "If you never look up",
     "texte": "You miss the best part of the day. Kuindzhi painted a sunset that turns the whole sky red. It happens every evening, whether you look or not."
+   },
+   "pt-BR": {
+    "titre": "Se você nunca olha para cima",
+    "texte": "Você perde a melhor parte do dia. Kuindzhi pintou um pôr do sol que deixa o céu inteiro vermelho. Acontece toda tarde, quer você olhe, quer não."
+   },
+   "nl": {
+    "titre": "Als je nooit omhoog kijkt",
+    "texte": "Dan mis je het mooiste deel van de dag. Kuindzhi schilderde een zonsondergang die de hele lucht rood kleurt. Het gebeurt elke avond, of je nu kijkt of niet."
+   },
+   "pl": {
+    "titre": "Jeśli nigdy nie patrzysz w górę",
+    "texte": "Tracisz najlepszą część dnia. Kuindży namalował zachód słońca, który barwi całe niebo na czerwono. Dzieje się to każdego wieczoru, czy patrzysz, czy nie."
+   },
+   "ro": {
+    "titre": "Dacă nu ridici niciodată privirea",
+    "texte": "Ratezi cea mai frumoasă parte a zilei. Kuindji a pictat un apus care face tot cerul roșu. Se întâmplă în fiecare seară, fie că te uiți, fie că nu."
+   },
+   "lv": {
+    "titre": "Ja tu nekad nepaskaties augšup",
+    "texte": "Tu palaid garām dienas labāko daļu. Kuindži uzgleznoja saulrietu, kas visas debesis padara sarkanas. Tas notiek katru vakaru, vai tu skaties vai ne."
+   },
+   "cs": {
+    "titre": "Když se nikdy nepodíváš nahoru",
+    "texte": "Uniká ti nejhezčí část dne. Kuindži namaloval západ slunce, který zbarví celé nebe do ruda. Děje se to každý večer, ať se díváš, nebo ne."
    }
   }
  ]

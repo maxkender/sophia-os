@@ -1,10 +1,22 @@
 {
  "id": "sc-017",
  "titre": {
-  "en": "What a painting tells you based on where the light comes from"
+  "en": "What a painting tells you based on where the light comes from",
+  "pt-BR": "O que um quadro te diz de acordo com de onde vem a luz",
+  "nl": "Wat een schilderij je vertelt, afhankelijk van waar het licht vandaan komt",
+  "pl": "Co mówi ci obraz w zależności od tego, skąd pada światło",
+  "ro": "Ce îți spune un tablou în funcție de de unde vine lumina",
+  "lv": "Ko glezna tev pasaka atkarībā no tā, no kurienes nāk gaisma",
+  "cs": "Co ti obraz řekne podle toho, odkud přichází světlo"
  },
  "legendes": {
-  "en": "you'll check the light in every painting now 🕯️\n#art #paintings #light #arthistory #slowliving"
+  "en": "you'll check the light in every painting now 🕯️\n#art #paintings #light #arthistory #slowliving",
+  "pt-BR": "agora você vai reparar na luz de todo quadro 🕯️\n#arte #pinturas #luz #historiadaarte #slowliving",
+  "nl": "je checkt nu bij elk schilderij het licht 🕯️\n#kunst #schilderijen #licht #kunstgeschiedenis #slowliving",
+  "pl": "teraz w każdym obrazie sprawdzisz światło 🕯️\n#sztuka #obrazy #światło #historiasztuki #slowliving",
+  "ro": "de acum vei verifica lumina în orice tablou 🕯️\n#artă #tablouri #lumină #istoriaartei #slowliving",
+  "lv": "tagad tu katrā gleznā pārbaudīsi gaismu 🕯️\n#māksla #gleznas #gaisma #mākslasvēsture #slowliving",
+  "cs": "teď budeš u každého obrazu hledat světlo 🕯️\n#umění #obrazy #světlo #dějinyumění #slowliving"
  },
  "musique": {
   "titre": "void",
@@ -62,6 +74,24 @@
    },
    "en": {
     "titre": "What a painting tells you based on {where the light comes from}"
+   },
+   "pt-BR": {
+    "titre": "O que um quadro te diz de acordo com {de onde vem a luz}"
+   },
+   "nl": {
+    "titre": "Wat een schilderij je vertelt, afhankelijk van {waar het licht vandaan komt}"
+   },
+   "pl": {
+    "titre": "Co mówi ci obraz w zależności od tego, {skąd pada światło}"
+   },
+   "ro": {
+    "titre": "Ce îți spune un tablou în funcție de {de unde vine lumina}"
+   },
+   "lv": {
+    "titre": "Ko glezna tev pasaka atkarībā no tā, {no kurienes nāk gaisma}"
+   },
+   "cs": {
+    "titre": "Co ti obraz řekne podle toho, {odkud přichází světlo}"
    }
   },
   {
@@ -70,6 +100,30 @@
    "en": {
     "titre": "If it comes from a candle",
     "texte": "It's a secret. Georges de La Tour lit the whole room with one small flame, doubled in a mirror. Everything outside it disappears."
+   },
+   "pt-BR": {
+    "titre": "Se vem de uma vela",
+    "texte": "É um segredo. Georges de La Tour iluminou o quarto inteiro com uma pequena chama, duplicada num espelho. Tudo fora dela desaparece."
+   },
+   "nl": {
+    "titre": "Als het van een kaars komt",
+    "texte": "Dan is het een geheim. Georges de La Tour verlichtte de hele kamer met één vlammetje, verdubbeld in een spiegel. Alles daarbuiten verdwijnt."
+   },
+   "pl": {
+    "titre": "Jeśli pochodzi od świecy",
+    "texte": "To sekret. Georges de La Tour oświetlił cały pokój jednym małym płomieniem, podwojonym w lustrze. Wszystko poza nim znika."
+   },
+   "ro": {
+    "titre": "Dacă vine de la o lumânare",
+    "texte": "E un secret. Georges de La Tour a luminat toată camera cu o singură flacără mică, dublată într-o oglindă. Tot ce e în afara ei dispare."
+   },
+   "lv": {
+    "titre": "Ja tā nāk no sveces",
+    "texte": "Tas ir noslēpums. Žoržs de Latūrs izgaismoja visu istabu ar vienu mazu liesmu, kas divkāršojas spogulī. Viss ārpus tās pazūd."
+   },
+   "cs": {
+    "titre": "Když přichází od svíčky",
+    "texte": "Je to tajemství. Georges de La Tour osvětlil celou místnost jediným malým plamenem, zdvojeným v zrcadle. Všechno mimo něj mizí."
    }
   },
   {
@@ -78,6 +132,30 @@
    "en": {
     "titre": "If it comes from behind",
     "texte": "It's the end of the day. Cuyp's low sun lights the shepherds from behind and turns the air gold."
+   },
+   "pt-BR": {
+    "titre": "Se vem de trás",
+    "texte": "É o fim do dia. O sol baixo de Cuyp ilumina os pastores por trás e deixa o ar dourado."
+   },
+   "nl": {
+    "titre": "Als het van achteren komt",
+    "texte": "Dan is de dag bijna voorbij. Cuyps lage zon verlicht de herders van achteren en kleurt de lucht goud."
+   },
+   "pl": {
+    "titre": "Jeśli pada od tyłu",
+    "texte": "To koniec dnia. Niskie słońce Cuypa oświetla pasterzy od tyłu i zmienia powietrze w złoto."
+   },
+   "ro": {
+    "titre": "Dacă vine din spate",
+    "texte": "E sfârșitul zilei. Soarele jos al lui Cuyp luminează păstorii din spate și face aerul auriu."
+   },
+   "lv": {
+    "titre": "Ja tā nāk no aizmugures",
+    "texte": "Tās ir dienas beigas. Keipa zemā saule apgaismo ganus no aizmugures un padara gaisu zeltainu."
+   },
+   "cs": {
+    "titre": "Když přichází zezadu",
+    "texte": "Je konec dne. Cuypovo nízké slunce svítí na pastýře zezadu a barví vzduch dozlatova."
    }
   },
   {
@@ -86,6 +164,30 @@
    "en": {
     "titre": "If it falls on their faces",
     "texte": "It's a story you're invited into. Hals lights two laughing faces, and leaves a dog in the corner for whoever keeps looking. Artura gives me one painting a day and the story behind it. Ten quiet minutes."
+   },
+   "pt-BR": {
+    "titre": "Se cai nos rostos",
+    "texte": "É uma história que te convida a entrar. Hals ilumina dois rostos rindo e deixa um cachorro no canto para quem continua olhando. O Artura me dá um quadro por dia e a história por trás dele. Dez minutos de calma."
+   },
+   "nl": {
+    "titre": "Als het op hun gezichten valt",
+    "texte": "Dan word je uitgenodigd in een verhaal. Hals verlicht twee lachende gezichten en laat een hond in de hoek achter voor wie blijft kijken. Artura geeft me elke dag één schilderij en het verhaal erachter. Tien rustige minuten."
+   },
+   "pl": {
+    "titre": "Jeśli pada na twarze",
+    "texte": "To historia, która zaprasza cię do środka. Hals oświetla dwie roześmiane twarze, a w kącie zostawia psa dla tego, kto patrzy dalej. Artura daje mi jeden obraz dziennie i historię, która za nim stoi. Dziesięć spokojnych minut."
+   },
+   "ro": {
+    "titre": "Dacă le cade pe chip",
+    "texte": "E o poveste care te invită înăuntru. Hals luminează două chipuri care râd și lasă un câine în colț pentru cine mai privește. Pe Artura primesc zilnic un tablou și povestea din spatele lui. Zece minute de liniște."
+   },
+   "lv": {
+    "titre": "Ja tā krīt uz sejām",
+    "texte": "Tas ir stāsts, kurā tevi aicina. Halss izgaismo divas smejošas sejas un kaktā atstāj suni tam, kurš turpina skatīties. Lietotnē Artura katru dienu saņemu vienu gleznu un tās stāstu. Desmit klusas minūtes."
+   },
+   "cs": {
+    "titre": "Když dopadá na tváře",
+    "texte": "Je to příběh, do kterého tě zvou. Hals osvětluje dvě smějící se tváře a v rohu nechává psa pro toho, kdo se dívá dál. V aplikaci Artura dostávám každý den jeden obraz a příběh za ním. Deset klidných minut."
    }
   },
   {
@@ -94,6 +196,30 @@
    "en": {
     "titre": "If it comes from the sky",
     "texte": "It's peace. A wide evening sky, a few cows, a quiet river. Cuyp lets the light do all the talking."
+   },
+   "pt-BR": {
+    "titre": "Se vem do céu",
+    "texte": "É paz. Um céu amplo de fim de tarde, algumas vacas, um rio tranquilo. Cuyp deixa a luz falar sozinha."
+   },
+   "nl": {
+    "titre": "Als het uit de lucht komt",
+    "texte": "Dan is het rust. Een weidse avondlucht, een paar koeien, een stille rivier. Cuyp laat het licht het woord doen."
+   },
+   "pl": {
+    "titre": "Jeśli pada z nieba",
+    "texte": "To spokój. Szerokie wieczorne niebo, kilka krów, cicha rzeka. Cuyp pozwala mówić samemu światłu."
+   },
+   "ro": {
+    "titre": "Dacă vine din cer",
+    "texte": "E pace. Un cer larg de seară, câteva vaci, un râu liniștit. Cuyp lasă lumina să spună totul."
+   },
+   "lv": {
+    "titre": "Ja tā nāk no debesīm",
+    "texte": "Tas ir miers. Plašas vakara debesis, dažas govis, klusa upe. Keips ļauj gaismai runāt pašai."
+   },
+   "cs": {
+    "titre": "Když přichází z nebe",
+    "texte": "Je to klid. Široké večerní nebe, pár krav, tichá řeka. Cuyp nechává mluvit jen světlo."
    }
   }
  ],

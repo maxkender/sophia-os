@@ -8,7 +8,7 @@
     "sv": "psykologiska ämnen som förklarar folk",
     "de": "psychologie, die dir menschen erklärt",
     "fr": "sujets de psycho qui expliquent les gens",
-    "tr": "insanları açıklayan psikoloji konuları",
+    "tr": "insanı anlamak için psikoloji konuları",
     "hu": "pszichó témák, amik megfejtik az embert"
   },
   "legendes": {
@@ -73,7 +73,7 @@
         "sous_titre": "toi compris"
       },
       "tr": {
-        "titre": "insanları açıklayan\npsikoloji konuları",
+        "titre": "insanı anlamak için\npsikoloji konuları",
         "sous_titre": "kendin de dahil"
       },
       "hu": {
@@ -791,7 +791,7 @@
       "type": "fin",
       "en": {
         "texte": "save this and pick one topic. watch for it in ur friends, ur family and urself this week.",
-        "gras": "OR.. keep wondering why people act weird."
+        "gras": "OR.. keep thinking people are just weird."
       },
       "it": {
         "texte": "salvalo e scegli un argomento. questa settimana cercalo nei tuoi amici, nella tua famiglia e in te.",

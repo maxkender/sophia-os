@@ -302,6 +302,7 @@ export function ContenusABlancCard() {
                         disabled={(!coche && pleine) || tester.isPending}
                         onChange={() => basculer(s)}
                       />
+                      <MiniatureSlide url={s.slides?.[0]} titre={s.titre} />
                       <span className="flex-1 truncate">{s.titre || "—"}</span>
                       <span className="shrink-0 text-muted-foreground">
                         {s.langue_source ?? "?"} · {t("contenusABlanc.vues", { n: (s.vues_source ?? 0).toLocaleString() })}
@@ -376,13 +377,13 @@ export function ContenusABlancCard() {
         )}
 
         {tester.isError && <p className="text-sm text-destructive">{(tester.error as Error).message}</p>}
-        {tester.isSuccess && <ResultatContenus r={tester.data} />}
+        {tester.isSuccess && <ResultatContenus r={tester.data} slidesParContenu={new Map(choisis.map((c) => [c.id, c.slides ?? []]))} />}
       </CardContent>
     </Card>
   );
 }
 
-function ResultatContenus({ r }: { r: ContenusABlancResultat }) {
+function ResultatContenus({ r, slidesParContenu }: { r: ContenusABlancResultat; slidesParContenu: Map<string, string[]> }) {
   const { t } = useTranslation();
   const nomApp = r.application?.nom ?? r.application?.slug ?? "—";
   return (
@@ -412,7 +413,7 @@ function ResultatContenus({ r }: { r: ContenusABlancResultat }) {
       )}
 
       {r.contenus.map((c, i) => (
-        <FicheContenu key={c.id} c={c} rang={i + 1} nomApp={nomApp} notation={r.notation !== false} />
+        <FicheContenu key={c.id} c={c} rang={i + 1} nomApp={nomApp} notation={r.notation !== false} slides={slidesParContenu.get(c.id) ?? []} />
       ))}
 
       <div className="space-y-1.5">
@@ -466,11 +467,14 @@ function FicheContenu({
   rang,
   nomApp,
   notation,
+  slides,
 }: {
   c: ContenuTesteABlanc;
   rang: number;
   nomApp: string;
   notation: boolean;
+  /** 30/11 : les images de ses slides, pour voir le post testé. */
+  slides: string[];
 }) {
   const { t } = useTranslation();
   const p = c.pertinence;
@@ -482,6 +486,7 @@ function FicheContenu({
   const angles = c.angles ?? [];
   return (
     <div className="space-y-3 rounded-md border p-3 text-sm" data-testid="contenu-a-blanc">
+      <ApercuSlides slides={slides} titre={c.titre} />
       <div className="space-y-0.5">
         <p className="font-medium">
           {rang}. {c.titre || "—"} <span className="font-mono text-xs text-muted-foreground">{c.id.slice(0, 8)}</span>
@@ -769,6 +774,49 @@ function ListeSlides({
           })}
         </ol>
       )}
+    </div>
+  );
+}
+
+/** 30/11 : la 1re slide en petit, dans la liste des slideshows à cocher. */
+function MiniatureSlide({ url, titre }: { url: string | undefined; titre: string | null }) {
+  const { t } = useTranslation();
+  if (!url) return <span className="block aspect-[9/16] w-6 shrink-0 rounded-sm bg-muted" aria-hidden />;
+  return (
+    <img
+      src={url}
+      alt={t("contenusABlanc.apercuSlide", { n: 1, titre: titre || "—" })}
+      loading="lazy"
+      className="block aspect-[9/16] w-6 shrink-0 rounded-sm bg-muted object-cover"
+    />
+  );
+}
+
+/**
+ * 30/11 (Max) : l'aperçu du post testé, comme les miniatures de la DA d'un label : ses slides côte à côte, en
+ * portrait ; un clic ouvre l'image en grand.
+ */
+function ApercuSlides({ slides, titre }: { slides: string[]; titre: string | null }) {
+  const { t } = useTranslation();
+  if (slides.length === 0) return null;
+  return (
+    <div className="flex gap-2 overflow-x-auto pb-1" data-testid="apercu-slides">
+      {slides.map((url, i) => (
+        <a
+          key={`${url}-${i}`}
+          href={url}
+          target="_blank"
+          rel="noreferrer"
+          className="block aspect-[9/16] w-24 shrink-0 overflow-hidden rounded-lg bg-muted"
+        >
+          <img
+            src={url}
+            alt={t("contenusABlanc.apercuSlide", { n: i + 1, titre: titre || "—" })}
+            loading="lazy"
+            className="size-full object-cover"
+          />
+        </a>
+      ))}
     </div>
   );
 }

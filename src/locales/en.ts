@@ -1522,6 +1522,7 @@ export const en = {
       copierJournal: "Copy",
     },
     contenusABlanc: {
+      apercuSlide: "Slide {{n}} of “{{titre}}”",
       title: "Test scoring and placement (dry run)",
       subtitle:
         "Pick 1 to 12 slideshows from a label (tested in batches of 3, in parallel): we compute their relevance score for an application (same computation as the backfill), their eligibility and entry tier, then run the application placement — once with the reference, then once per test angle of the label, to compare. Sophia: placement only. Nothing is saved: do this before launching the backfill on a whole label.",

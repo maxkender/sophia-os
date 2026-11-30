@@ -582,13 +582,35 @@ export async function listerComptes(): Promise<CompteAvecDetails[]> {
  * ni assigné ni mesuré par le serveur, qui ne lit que les comptes actifs.
  * L'éditeur et les tests gardent `listerComptes` (actifs seulement).
  */
+/**
+ * 30/11 : la base rend 1 000 lignes au plus par requête. Au-delà (1 793 profils, 1 874 comptes ce jour-là), la page
+ * Posters n'en voyait qu'une partie : 9 posteurs italiens affichés au lieu de 64. On lit donc page par page, dans un
+ * ordre stable (la requête doit trier sur une clé unique en dernier), jusqu'à une page incomplète.
+ */
+export async function toutesLesLignes<T>(
+  requete: (de: number, a: number) => PromiseLike<{ data: T[] | null; error: unknown }>,
+  taille = 1000,
+): Promise<T[]> {
+  const tout: T[] = [];
+  for (let de = 0; ; de += taille) {
+    const { data, error } = await requete(de, de + taille - 1);
+    if (error) throw error;
+    const lot = data ?? [];
+    tout.push(...lot);
+    if (lot.length < taille) return tout;
+  }
+}
+
 export async function listerComptesAvecDormants(): Promise<CompteAvecDetails[]> {
-  const { data, error } = await supabase
-    .from("comptes")
-    .select("*, comptes_reference(handle_tiktok), applications(slug), profiles(prenom, nom, upwork_url)")
-    .order("created_at", { ascending: false });
-  if (error) throw error;
-  return ((data ?? []) as CompteAvecDetails[]).map((c) => {
+  const data = await toutesLesLignes((de, a) =>
+    supabase
+      .from("comptes")
+      .select("*, comptes_reference(handle_tiktok), applications(slug), profiles(prenom, nom, upwork_url)")
+      .order("created_at", { ascending: false })
+      .order("id")
+      .range(de, a),
+  );
+  return (data as CompteAvecDetails[]).map((c) => {
     const app = (c as { applications?: { slug?: string } }).applications;
     return {
       ...c,
@@ -753,18 +775,21 @@ export async function supprimerCompte(id: string): Promise<void> {
 // --- Posters ----------------------------------------------------------------
 
 export async function listerPosters(): Promise<PosterProfil[]> {
-  const { data: profils, error } = await supabase
-    .from("profiles")
-    .select(
-      "id, prenom, nom, email, langues, nationalite, upwork_url, upwork_contrat_url, email_perso, manager_id, is_active, must_change_password, cout_mensuel, zone_recrutement, photo_url, cohorte_lundi",
-    )
-    .order("created_at", { ascending: false });
-  if (error) throw error;
+  // 30/11 : page par page (plus de 1 000 profils, rôles et comptes : la liste était tronquée).
+  const profils = await toutesLesLignes((de, a) =>
+    supabase
+      .from("profiles")
+      .select(
+        "id, prenom, nom, email, langues, nationalite, upwork_url, upwork_contrat_url, email_perso, manager_id, is_active, must_change_password, cout_mensuel, zone_recrutement, photo_url, cohorte_lundi",
+      )
+      .order("created_at", { ascending: false })
+      .order("id")
+      .range(de, a),
+  );
 
-  const { data: roles, error: errRoles } = await supabase
-    .from("user_roles")
-    .select("user_id, role");
-  if (errRoles) throw errRoles;
+  const roles = await toutesLesLignes((de, a) =>
+    supabase.from("user_roles").select("user_id, role").order("user_id").order("role").range(de, a),
+  );
   const parUtilisateur = new Map((roles ?? []).map((r) => [r.user_id, r.role]));
 
   // Le pseudo TikTok du poster vit sur son compte de publication ; on rapatrie
@@ -775,14 +800,17 @@ export async function listerPosters(): Promise<PosterProfil[]> {
   // après une migration, bundle périmé en cache navigateur…) doit afficher une
   // erreur, pas « 0 compte » sur chaque créateur — ce mensonge ressemble à une
   // perte de données.
-  const { data: comptes, error: errComptes } = await supabase
-    .from("comptes")
-    .select(
-      "id, poster_id, type_compte, langue, pays, application_id, parts_applications, handle_tiktok, persona_nom, persona_bio, avatar_url, classement, classement_maj_at, warmup_started_at, warmup_ends_at, comptes_reference(handle_tiktok), applications(slug)",
-    )
-    .eq("is_active", true)
-    .order("created_at", { ascending: false });
-  if (errComptes) throw errComptes;
+  const comptes = await toutesLesLignes((de, a) =>
+    supabase
+      .from("comptes")
+      .select(
+        "id, poster_id, type_compte, langue, pays, application_id, parts_applications, handle_tiktok, persona_nom, persona_bio, avatar_url, classement, classement_maj_at, warmup_started_at, warmup_ends_at, comptes_reference(handle_tiktok), applications(slug)",
+      )
+      .eq("is_active", true)
+      .order("created_at", { ascending: false })
+      .order("id")
+      .range(de, a),
+  );
   const comptesParPoster = new Map<string, CompteResumePoster[]>();
   for (const c of comptes ?? []) {
     const ref = (c as { comptes_reference?: { handle_tiktok?: string } }).comptes_reference;

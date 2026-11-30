@@ -84,7 +84,7 @@ export function PageCandidatsRuul() {
                 {liste.map((c) => (
                   <TRow key={c.site_id} className="align-top">
                     <TCell className="font-medium">
-                      {c.nom ?? "?"}{c.referral ? <span className="ml-1 text-xs text-emerald-600">referral{c.parrain_nom ? ` (${c.parrain_nom})` : ""}</span> : null}
+                      {c.nom ?? "?"}{c.referral ? <span className="ml-1 text-xs text-success-foreground">referral{c.parrain_nom ? ` (${c.parrain_nom})` : ""}</span> : null}
                     </TCell>
                     <TCell>{c.pays ?? c.pays_brut ?? "?"}</TCell>
                     <TCell className="text-xs">{c.cree_at ? new Date(c.cree_at).toLocaleDateString("fr-FR") : "—"}</TCell>

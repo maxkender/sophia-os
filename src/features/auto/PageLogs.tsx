@@ -2,7 +2,7 @@ import * as React from "react";
 import { keepPreviousData, useQuery } from "@tanstack/react-query";
 import { useTranslation } from "react-i18next";
 import { useSearchParams } from "react-router-dom";
-import { Download } from "lucide-react";
+import { Download, X } from "lucide-react";
 
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
@@ -100,8 +100,8 @@ export function PageLogs() {
             {action
               .split(",")
               .map((a) => t(`auto.today.types.${a}`, { defaultValue: a }))
-              .join(" · ")}{" "}
-            ✕
+              .join(" · ")}
+            <X aria-label={t("common.close")} />
           </Button>
         )}
         <span className="text-sm text-muted-foreground" data-testid="logs-compteur">

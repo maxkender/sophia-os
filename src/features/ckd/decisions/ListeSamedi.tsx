@@ -8,6 +8,7 @@ import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/com
 import { Input } from "@/components/ui/input";
 import { Chargement, ErreurChargement } from "@/components/ui/etats";
 import { Table, TBody, TCell, TH, THead, TRow } from "@/components/ui/tableau";
+import { TriangleAlert } from "lucide-react";
 import { useAuth } from "@/features/auth/AuthContext";
 import { deciderCkd, recreerShadowban } from "@/features/ckd/api";
 import { arreterRecrueSamedi } from "@/features/cohortes/api";
@@ -571,7 +572,7 @@ export function ListeSamedi({ maintenant = new Date() }: { maintenant?: Date }) 
               <p className="mt-1 max-w-64 text-[11px] text-muted-foreground" data-testid="memoire-samedi">
                 {texteMemoire(memoire.data.get(c.poster_id)!)}
                 {alerteMemoire(memoire.data.get(c.poster_id), aujourdhui) && (
-                  <span className="block font-medium text-warning-foreground">⚠️ {alerteMemoire(memoire.data.get(c.poster_id), aujourdhui)!.texte}</span>
+                  <span className="flex items-center gap-1 font-medium text-warning-foreground"><TriangleAlert className="size-3.5 shrink-0" aria-hidden />{alerteMemoire(memoire.data.get(c.poster_id), aujourdhui)!.texte}</span>
                 )}
               </p>
             )}

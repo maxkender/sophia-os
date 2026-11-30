@@ -10,6 +10,7 @@ import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/com
 import { Input } from "@/components/ui/input";
 import { ErreurChargement } from "@/components/ui/etats";
 import { Table, TBody, TCell, TH, THead, TRow } from "@/components/ui/tableau";
+import { Check, X } from "lucide-react";
 import { releverCompte } from "@/features/needsYou/api";
 import { aujourdhuiParis } from "@/features/moteur/cohortes";
 import { conversationDe, type Conversations, useConversations } from "@/features/upwork/conversation";
@@ -83,7 +84,9 @@ function Contexte({ x }: { x: ContexteRecrue | undefined }) {
   const { t } = useTranslation();
   if (!x) return <span className="text-muted-foreground">—</span>;
   const etape = (ok: boolean, cle: string) => (
-    <span className={ok ? "text-emerald-700 dark:text-emerald-400" : "text-destructive"}>{ok ? "✓" : "✗"} {t(`${P}.v2.etapes.${cle}`)}</span>
+    <span className={ok ? "inline-flex items-center gap-1 text-success-foreground" : "inline-flex items-center gap-1 text-destructive"}>
+      {ok ? <Check className="size-3.5 shrink-0" aria-hidden /> : <X className="size-3.5 shrink-0" aria-hidden />} {t(`${P}.v2.etapes.${cle}`)}
+    </span>
   );
   return (
     <div className="max-w-80 space-y-1" data-testid="contexte">

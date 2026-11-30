@@ -89,7 +89,7 @@ export function PageReponsesOfficielles() {
                   <span className="font-medium">{r.question}</span>
                   {r.valide_at
                     ? <Badge variant="secondary">{t(`${O}.validee`)}</Badge>
-                    : <Badge variant="outline" className="border-amber-400 text-amber-700">{t(`${O}.aValider`)}</Badge>}
+                    : <Badge variant="warning">{t(`${O}.aValider`)}</Badge>}
                   {!r.actif && <Badge variant="outline">{t(`${O}.inactive`)}</Badge>}
                   <span className="ml-auto flex gap-1">
                     {!r.valide_at && <Button size="sm" onClick={() => valider.mutate(r.id)}>{t(`${O}.valider`)}</Button>}

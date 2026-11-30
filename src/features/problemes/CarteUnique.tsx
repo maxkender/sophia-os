@@ -3,6 +3,7 @@ import * as React from "react";
 import i18next from "i18next";
 import { useTranslation } from "react-i18next";
 import { Link, useNavigate } from "react-router-dom";
+import { AlarmClock, ArrowRight, Brain, CalendarDays, Check, CircleHelp, Hourglass, Pencil, Save, X } from "lucide-react";
 
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
@@ -70,13 +71,14 @@ function Situation_({ s, onboarding }: { s: Situation; onboarding: boolean }) {
   return (
     <ul className="space-y-0.5 text-xs" data-testid="situation">
       <li>{t(`${P}.sit.posts`, { posts: s.posts, attendus: s.attendus })}</li>
-      {manque.length > 0 && <li className="text-red-600">✗ {t(`${P}.sit.manque`, { etapes: manque.map((e) => t(`${P}.sit.etape.${e}`)).join(", ") })}</li>}
+      {manque.length > 0 && <li className="flex items-center gap-1 text-destructive"><X className="size-3.5 shrink-0" aria-hidden />{t(
+`${P}.sit.manque`, { etapes: manque.map((e) => t(`${P}.sit.etape.${e}`)).join(", ") })}</li>}
       <li>
         {s.paye_passee
           ? t(`${P}.sit.paiePayee`, { semaine: jour(pp.semaine), montant: pp.montant ?? 0, date: pp.paye_at ? jour(pp.paye_at) : "—" })
           : t(`${P}.sit.paieNonPayee`, { semaine: jour(pp.semaine), montant: pp.montant ?? 0 })}
       </li>
-      {(s.nb_reports ?? 0) > 0 && <li className="text-amber-700">{t(`${P}.sit.reports`, { count: s.nb_reports })}</li>}
+      {(s.nb_reports ?? 0) > 0 && <li className="text-warning-foreground">{t(`${P}.sit.reports`, { count: s.nb_reports })}</li>}
     </ul>
   );
 }
@@ -267,24 +269,23 @@ export function CarteUnique({
           {p.actif === false && <Badge variant="secondary">{t(`${P}.inactif`)}</Badge>}
           {ancienne && <Badge variant="secondary" data-testid="ancienne">{t(`${P}.ancien`)}</Badge>}
           {promesse && (
-            <Badge variant="outline" data-testid="promesse"
-              className={promesse.rouge ? "border-red-500 bg-red-600 text-white" : "border-amber-400 text-amber-700"}>
-              {promesse.rouge ? "⏰ " : "⏳ "}{t(`${P}.promesse`, { h: promesse.depuisH })}
+            <Badge variant={promesse.rouge ? "destructive" : "warning"} data-testid="promesse">
+              {promesse.rouge ? <AlarmClock aria-hidden /> : <Hourglass aria-hidden />}{t(`${P}.promesse`, { h: promesse.depuisH })}
             </Badge>
           )}
         </div>
 
         <div data-testid="bloque">
-          <p className="font-medium">❓ {bloque.meta && <span className="text-xs font-normal text-red-600">{bloque.meta} </span>}</p>
+          <p className="flex items-center gap-1.5 font-medium"><CircleHelp className="size-4 shrink-0 text-muted-foreground" aria-hidden />{bloque.meta && <span className="text-xs font-normal text-destructive">{bloque.meta} </span>}</p>
           <p className="whitespace-pre-wrap">{bloque.texte}</p>
         </div>
         {diag ? (
-          <p data-testid="compris">🧠 {diag}</p>
+          <p data-testid="compris" className="flex items-start gap-1.5"><Brain className="mt-0.5 size-4 shrink-0 text-muted-foreground" aria-hidden />{diag}</p>
         ) : (
-          attente && <p data-testid="compris" className="text-muted-foreground">🧠 {t(`${C}.botsPreparent`)}</p>
+          attente && <p data-testid="compris" className="flex items-start gap-1.5 text-muted-foreground"><Brain className="mt-0.5 size-4 shrink-0" aria-hidden />{t(`${C}.botsPreparent`)}</p>
         )}
         <div data-testid="propose">
-          <p className="font-medium">👉 {decisionAilleurs ? t(`${C}.aDecider`) : libelleAction}</p>
+          <p className="flex items-center gap-1.5 font-medium"><ArrowRight className="size-4 shrink-0 text-muted-foreground" aria-hidden />{decisionAilleurs ? t(`${C}.aDecider`) : libelleAction}</p>
           {edition ? (
             <Textarea value={texte} onChange={(e) => setTexte(e.target.value)} rows={5} />
           ) : (
@@ -323,13 +324,13 @@ export function CarteUnique({
               title={peutFaire ? undefined : t(`${C}.reponseObligatoire`)}
               data-testid="faire"
             >
-              ✅ {t(`${C}.faire`)}
+              <Check aria-hidden /> {t(`${C}.faire`)}
             </Button>
           )}
           {edition ? (
-            <Button size="sm" variant="outline" onClick={() => autre.mutate("modifier")} disabled={autre.isPending}>💾 {t(`${P}.enregistrer`)}</Button>
+            <Button size="sm" variant="outline" onClick={() => autre.mutate("modifier")} disabled={autre.isPending}><Save aria-hidden /> {t(`${P}.enregistrer`)}</Button>
           ) : (
-            <Button size="sm" variant="outline" onClick={() => setEdition(true)} data-testid="modifier">✏️ {t(`${P}.modifier`)}</Button>
+            <Button size="sm" variant="outline" onClick={() => setEdition(true)} data-testid="modifier"><Pencil aria-hidden /> {t(`${P}.modifier`)}</Button>
           )}
           <select
             className="h-8 rounded-md border bg-background px-2 text-xs"
@@ -367,7 +368,7 @@ export function CarteUnique({
             )
           ) : (
             p.niveau !== "samedi" && (
-              <Button size="sm" variant="outline" onClick={() => autre.mutate("samedi")} disabled={autre.isPending}>📅 {t(`${P}.samedi`)}</Button>
+              <Button size="sm" variant="outline" onClick={() => autre.mutate("samedi")} disabled={autre.isPending}><CalendarDays aria-hidden /> {t(`${P}.samedi`)}</Button>
             )
           )}
           <Button size="sm" variant="ghost" onClick={() => autre.mutate("ignorer")} disabled={autre.isPending}>{t(`${P}.ignorer`)}</Button>

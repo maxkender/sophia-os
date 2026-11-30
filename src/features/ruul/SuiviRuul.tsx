@@ -95,7 +95,7 @@ export function SuiviRuul() {
                         <>
                           <div>{p.dernier_email.objet ?? "Email"} · {jjmm(p.dernier_email.at)}</div>
                           <div className="text-muted-foreground">{p.dernier_email.destinataire}</div>
-                          <div className={p.dernier_email.livre ? "text-emerald-700 dark:text-emerald-300" : "text-destructive"}>
+                          <div className={p.dernier_email.livre ? "text-success-foreground" : "text-destructive"}>
                             {p.dernier_email.livre ? "livré" : `non livré (${p.dernier_email.statut ?? "?"})`}
                           </div>
                         </>

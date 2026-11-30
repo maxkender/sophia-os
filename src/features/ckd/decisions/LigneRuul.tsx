@@ -14,15 +14,11 @@ export { BadgePlateforme } from "@/features/ruul/BadgePlateforme";
 
 function Pastille({ ok, libelle }: { ok: boolean; libelle: string }) {
   return (
-    <span
-      className={cn(
-        "inline-flex items-center gap-0.5 rounded-full px-1.5 py-px text-[10px] font-medium ring-1",
-        ok ? "bg-emerald-50 text-emerald-700 ring-emerald-200 dark:bg-emerald-950/40 dark:text-emerald-200" : "bg-rose-50 text-rose-700 ring-rose-200 dark:bg-rose-950/40 dark:text-rose-200",
-      )}
-    >
+    <Badge size="sm" variant={ok ? "success" : "error"} className="gap-0.5 rounded-full">
       {ok ? <Check className="size-2.5" aria-hidden /> : <X className="size-2.5" aria-hidden />}
       {libelle}
-    </span>
+    </Badge>
+
   );
 }
 

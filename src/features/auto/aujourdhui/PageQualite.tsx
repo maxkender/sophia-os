@@ -1,9 +1,11 @@
 import { useQuery } from "@tanstack/react-query";
 import * as React from "react";
+import { ChevronLeft, ChevronRight } from "lucide-react";
 
 import { Card, CardContent } from "@/components/ui/card";
 import { ErreurChargement } from "@/components/ui/etats";
-import { cn } from "@/lib/utils";
+import { StatGroup, StatTile } from "@/components/ui/stat";
+import { Button } from "@/components/ui/button";
 
 import { lireQualite, type QualiteSemaine } from "./api";
 
@@ -35,9 +37,10 @@ export function PageQualite() {
   return (
     <div className="mx-auto max-w-3xl space-y-3" data-testid="page-qualite">
       <div className="flex items-center gap-2 text-sm">
-        <button type="button" className="rounded border px-2 py-1" onClick={() => setDecalage(decalage + 1)}>←</button>
+        <Button variant="outline" size="icon-sm" aria-label="Semaine précédente" onClick={() => setDecalage(decalage + 1)}><ChevronLeft /></Button>
         <span className="font-medium">Semaine du {lundi.split("-").reverse().join("/")}</span>
-        <button type="button" className="rounded border px-2 py-1 disabled:opacity-40" disabled={decalage === 0} onClick={() => setDecalage(decalage - 1)}>→</button>
+        <Button variant="outline" size="icon-sm" aria-label="Semaine suivante" disabled={decalage === 0} onClick={() => setDecalage(decalage - 1)}><ChevronRight /></Button>
+
       </div>
       <ErreurChargement erreur={q.error} />
       {q.data && <VueQualite q={q.data} />}
@@ -50,24 +53,24 @@ export function VueQualite({ q }: { q: QualiteSemaine }) {
   const sujets = Object.entries(q.niveau2_par_sujet ?? {}).sort((a, b) => b[1] - a[1]);
   return (
     <div className="space-y-3">
-      <div className="grid grid-cols-2 gap-3 sm:grid-cols-3">
-        <Case titre="Réglé sans humain" valeur={q.pct_sans_humain === null ? "—" : `${q.pct_sans_humain} %`}
-          sous={`objectif ${q.objectif} % · ${q.sans_humain} sur ${q.demandes}`} ton={atteint ? "ok" : "ko"} />
-        <Case titre="1re réponse (médiane)" valeur={dureeCourte(q.delai_premiere_reponse_min)} sous={`humain : ${dureeCourte(q.delai_reponse_humaine_min)}`} />
-        <Case titre="Rouverts" valeur={q.rouverts} />
-        <Case titre="Emails délivrés" valeur={q.emails.delivres} sous={`${q.emails.refuses} refusés sur ${q.emails.envoyes}`} ton={q.emails.refuses > 0 ? "ko" : undefined} />
-        <Case titre="Emails reçus sans posteur" valeur={q.emails_entrants_non_relies} ton={q.emails_entrants_non_relies > 0 ? "ko" : undefined} />
-        <Case titre="Demandes" valeur={q.demandes} />
-      </div>
+      <StatGroup grilleClassName="sm:grid-cols-3 lg:grid-cols-3">
+        <StatTile label="Réglé sans humain" value={q.pct_sans_humain === null ? "—" : `${q.pct_sans_humain} %`}
+          detail={`objectif ${q.objectif} % · ${q.sans_humain} sur ${q.demandes}`} tone={atteint ? "succes" : "attention"} />
+        <StatTile label="1re réponse (médiane)" value={dureeCourte(q.delai_premiere_reponse_min)} detail={`humain : ${dureeCourte(q.delai_reponse_humaine_min)}`} />
+        <StatTile label="Rouverts" value={q.rouverts} />
+        <StatTile label="Emails délivrés" value={q.emails.delivres} detail={`${q.emails.refuses} refusés sur ${q.emails.envoyes}`} tone={q.emails.refuses > 0 ? "attention" : "neutre"} />
+        <StatTile label="Emails reçus sans posteur" value={q.emails_entrants_non_relies} tone={q.emails_entrants_non_relies > 0 ? "attention" : "neutre"} />
+        <StatTile label="Demandes" value={q.demandes} />
+      </StatGroup>
       <Card>
         <CardContent className="space-y-2 p-4">
-          <h3 className="text-sm font-semibold">Cas pour toi (niveau 2) par sujet</h3>
+          <h2 className="text-sm font-semibold">Cas pour toi (niveau 2) par sujet</h2>
           {sujets.length === 0 && <p className="text-sm text-muted-foreground">Aucun.</p>}
           {sujets.map(([s, n]) => (
             <div key={s} className="flex items-center gap-2 text-sm">
-              <span className="w-36 shrink-0 truncate">{s}</span>
+              <span className="w-28 shrink-0 truncate sm:w-36">{s}</span>
               <div className="h-2 flex-1 rounded bg-muted">
-                <div className="h-2 rounded bg-amber-500" style={{ width: `${Math.round((100 * n) / Math.max(...sujets.map((x) => x[1])))}%` }} />
+                <div className="h-2 rounded bg-warning" style={{ width: `${Math.round((100 * n) / Math.max(...sujets.map((x) => x[1])))}%` }} />
               </div>
               <span className="w-8 text-right tabular-nums">{n}</span>
             </div>
@@ -76,7 +79,7 @@ export function VueQualite({ q }: { q: QualiteSemaine }) {
       </Card>
       <Card>
         <CardContent className="space-y-3 p-4">
-          <h3 className="text-sm font-semibold">10 réponses du bot à relire (au hasard)</h3>
+          <h2 className="text-sm font-semibold">10 réponses du bot à relire (au hasard)</h2>
           {q.a_relire.length === 0 && <p className="text-sm text-muted-foreground">Aucune réponse cette semaine.</p>}
           {q.a_relire.map((r) => (
             <div key={r.id} className="space-y-1 border-t pt-2 text-sm first:border-t-0 first:pt-0" data-testid="a-relire">
@@ -91,14 +94,4 @@ export function VueQualite({ q }: { q: QualiteSemaine }) {
   );
 }
 
-function Case({ titre, valeur, sous, ton }: { titre: string; valeur: React.ReactNode; sous?: string; ton?: "ok" | "ko" }) {
-  return (
-    <Card>
-      <CardContent className="p-3">
-        <div className="text-xs text-muted-foreground">{titre}</div>
-        <div className={cn("text-2xl font-semibold tabular-nums", ton === "ok" && "text-emerald-600", ton === "ko" && "text-amber-700 dark:text-amber-400")}>{valeur}</div>
-        {sous && <div className="text-xs text-muted-foreground">{sous}</div>}
-      </CardContent>
-    </Card>
-  );
-}
+

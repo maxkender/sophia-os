@@ -5,6 +5,7 @@ import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
 import { ErreurChargement } from "@/components/ui/etats";
 import { Table, TBody, TCell, TH, THead, TRow } from "@/components/ui/tableau";
+import { Badge } from "@/components/ui/badge";
 
 import { DonnerBonus } from "./DonnerBonus";
 import { envoyerBonus, lireCarteBonus, payerBonusRuul, retirerBonus, type LigneBonusLundi } from "./api";
@@ -114,7 +115,7 @@ function Ligne({ l, occupe, retirer, payerRuul }: {
       <TCell className="text-xs">{LIBELLE_TYPE[l.type]}</TCell>
       <TCell className="font-medium">
         {l.nom}
-        {ruul ? <span className="ml-1 rounded bg-violet-100 px-1.5 py-0.5 text-xs text-violet-900 dark:bg-violet-950/40 dark:text-violet-200" data-testid="badge-ruul">à payer via Ruul</span> : null}
+        {ruul ? <Badge variant="info" className="ml-1" data-testid="badge-ruul">à payer via Ruul</Badge> : null}
         {!l.contrat_ok ? <span className="block text-xs text-destructive">pas de contrat VIk relié</span> : null}
       </TCell>
       <TCell className="text-xs">

@@ -7,6 +7,7 @@ import { useQuery } from "@tanstack/react-query";
 import { Card } from "@/components/ui/card";
 import { MICRO_LABEL } from "@/components/ui/micro-label";
 import { Table, TBody, TCell, TH, THead, TRow } from "@/components/ui/tableau";
+import { Check } from "lucide-react";
 import { supabase } from "@/lib/supabase/client";
 
 export interface RappelReporte {
@@ -53,7 +54,7 @@ export function RappelsReportes({ semaine }: { semaine: string }) {
             {q.data.map((r, i) => (
               <TRow key={`${r.poster_id}-${i}`}>
                 <TCell>{r.nom || "?"}</TCell>
-                <TCell>{r.pret ? "READY ✅" : r.statut_ruul}</TCell>
+                <TCell>{r.pret ? <span className="inline-flex items-center gap-1 text-success-foreground">READY <Check className="size-3.5" aria-hidden /></span> : r.statut_ruul}</TCell>
                 <TCell className="tabular-nums">{r.montant != null ? `${r.montant} $` : "—"}</TCell>
                 <TCell>
                   {(r.canaux ?? []).map((c) => LIBELLE_CANAL[c] ?? c).join(" · ") || "—"}

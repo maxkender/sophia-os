@@ -5,6 +5,7 @@ import { useTranslation } from "react-i18next";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
+import { Bot } from "lucide-react";
 import { localeDate } from "@/locales/localeDate";
 
 import { annulerActionBot, lireActionsBots, lireAutonomie, reglerAutonomie } from "./api";
@@ -59,7 +60,7 @@ export function BlocBots() {
               <span className="text-muted-foreground"> · {t(`problemes.proprietaires.${a.bot}`, { defaultValue: a.bot })} · {new Date(a.at).toLocaleString(localeDate(), { dateStyle: "short", timeStyle: "short" })}</span>
               {" "}<Badge variant={a.statut === "fait" ? "success" : a.statut === "annule" ? "secondary" : "warning"}>{t(`${P}.statuts.${a.statut}`, { defaultValue: a.statut })}</Badge>
             </p>
-            <p>🤖 {t(`problemes.carte.actions.${a.action}`, { defaultValue: a.action })}{a.canal ? ` · ${a.canal}` : ""}</p>
+            <p className="flex items-center gap-1.5"><Bot className="size-4 shrink-0 text-muted-foreground" aria-hidden />{t(`problemes.carte.actions.${a.action}`, { defaultValue: a.action })}{a.canal ? ` · ${a.canal}` : ""}</p>
             {a.message && <p className="whitespace-pre-wrap rounded-md bg-muted/40 p-2">{a.message}</p>}
             {a.raison && <p className="text-xs text-muted-foreground">{a.raison}</p>}
             {a.statut === "fait" && (

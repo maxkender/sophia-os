@@ -91,7 +91,7 @@ function LigneCompte({ compteId, handle, lundi, desactive }: { compteId: string;
             key={k}
             size="sm"
             variant={actuel?.choix === k || (!actuel && k === "keep") ? "default" : "outline"}
-            className={k === "kill" ? "h-7 border-red-300 text-xs" : "h-7 text-xs"}
+            className={k === "kill" ? "h-7 border-destructive/50 text-xs" : "h-7 text-xs"}
             disabled={desactive || rapide.isPending}
             onClick={() => rapide.mutate(k)}
             data-action={`decision-${k}`}
@@ -143,7 +143,7 @@ export function DecisionPreparee({
         {t(`${p}.titre`, { date: dateCourte(samedi) })}
       </p>
       <p className="text-xs text-muted-foreground">{t(`${p}.aide`)}</p>
-      {aVenir && <p className="text-xs text-amber-700 dark:text-amber-400" data-testid="decision-a-venir">{t(`${p}.aVenir`, { date: dateCourte(cohorteLundi!) })}</p>}
+      {aVenir && <p className="text-xs text-warning-foreground" data-testid="decision-a-venir">{t(`${p}.aVenir`, { date: dateCourte(cohorteLundi!) })}</p>}
       {comptes.length === 0 ? (
         <p className="text-xs text-muted-foreground">{t(`${p}.aucunCompte`)}</p>
       ) : (

@@ -2,17 +2,21 @@ import { useQuery } from "@tanstack/react-query";
 import * as React from "react";
 import { Link } from "react-router-dom";
 
+import { ChevronDown, ChevronRight, CircleCheck } from "lucide-react";
+
 import { Badge } from "@/components/ui/badge";
 import { buttonVariants } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
-import { Chargement } from "@/components/ui/etats";
+import { Chargement, ErreurChargement } from "@/components/ui/etats";
+import { StatTile } from "@/components/ui/stat";
+
 import { cn } from "@/lib/utils";
 
 import { type Jour, type LigneJour, lireDetails, lireJour, type PosteurJour, type SectionJour, type Ton } from "./api";
 import { PanneauLigne } from "./PanneauLigne";
 import {
   categories, COULEUR_SECTION, compteur, deplacer, depuisCourt, FILTRES_VIDES, type FiltresJour, PASTILLE, phraseResume,
-  sectionsFiltrees, tonSection,
+  sectionsFiltrees, tonSection, VARIANTE_TON,
 } from "./tableau";
 
 const LIBELLE_CATEGORIE: Record<string, string> = {
@@ -22,7 +26,6 @@ const LIBELLE_CATEGORIE: Record<string, string> = {
   recrutement: "Recrutement",
 };
 
-const TEXTE_TON: Record<Ton, string> = { rouge: "text-red-600 dark:text-red-400", orange: "text-amber-700 dark:text-amber-400", gris: "text-muted-foreground" };
 
 const estSaisie = (el: EventTarget | null) =>
   el instanceof HTMLElement && (el.tagName === "INPUT" || el.tagName === "TEXTAREA" || el.tagName === "SELECT" || el.isContentEditable);
@@ -107,7 +110,7 @@ export function VueAujourdhui({ jour, erreur, posteursInitiaux }: { jour: Jour |
 
   return (
     <div className="mx-auto max-w-3xl space-y-3" data-testid="page-aujourdhui">
-      {erreur && <p className="text-sm text-destructive">{erreur.message}</p>}
+      <ErreurChargement erreur={erreur} />
       {!jour && !erreur && <Chargement />}
       {jour && (
         <p className="rounded-lg border bg-muted/30 px-4 py-3 text-base font-medium" data-testid="resume-jour">
@@ -128,7 +131,7 @@ export function VueAujourdhui({ jour, erreur, posteursInitiaux }: { jour: Jour |
           onChange={(v) => setFiltres({ ...filtres, categorie: v })} />
         <Choix valeur={filtres.plateforme} vide="Plateforme" options={[["upwork", "Upwork"], ["ruul", "Ruul"]]}
           onChange={(v) => setFiltres({ ...filtres, plateforme: v as FiltresJour["plateforme"] })} />
-        <Choix valeur={filtres.urgence} vide="Urgence" options={[["rouge", "🔴 Rouge"], ["orange", "🟠 Orange"], ["gris", "⚪ Gris"]]}
+        <Choix valeur={filtres.urgence} vide="Urgence" options={[["rouge", "Rouge"], ["orange", "Orange"], ["gris", "Gris"]]}
           onChange={(v) => setFiltres({ ...filtres, urgence: v as Ton | null })} />
       </div>
       <p className="hidden text-xs text-muted-foreground sm:block">J / K : ligne suivante / précédente · Entrée : ouvrir · E : modifier la réponse · / : chercher</p>
@@ -136,7 +139,9 @@ export function VueAujourdhui({ jour, erreur, posteursInitiaux }: { jour: Jour |
       {sections.map((s, i) => (
         <Section key={s.cle} numero={i + 1} section={s} fermee={fermees.has(s.cle)} onBasculer={() => basculer(s.cle)}>
           {s.lignes.length === 0 ? (
-            <p className="px-4 py-3 text-sm text-muted-foreground">Rien ici ✅</p>
+            <p className="flex items-center gap-1.5 px-4 py-3 text-sm text-muted-foreground">
+              Rien ici <CircleCheck className="size-4 text-success" aria-hidden />
+            </p>
           ) : (
             s.lignes.map((l) => (
               <Ligne key={l.id} ligne={l} active={selection === l.id} onOuvrir={() => { setSelection(l.id); setOuverte(l); }} />
@@ -146,18 +151,18 @@ export function VueAujourdhui({ jour, erreur, posteursInitiaux }: { jour: Jour |
       ))}
 
       {jour && (
-        <Section numero={6} section={{ cle: "chiffres" as SectionJour["cle"], titre: "Chiffres du jour", lignes: [] }} couleur="border-l-emerald-500" fermee={fermees.has("chiffres")}
+        <Section numero={6} section={{ cle: "chiffres" as SectionJour["cle"], titre: "Chiffres du jour", lignes: [] }} couleur="border-l-success" fermee={fermees.has("chiffres")}
           onBasculer={() => basculer("chiffres")} sansCompteur>
-          <dl className="grid grid-cols-2 gap-3 p-4 text-sm sm:grid-cols-3" data-testid="chiffres-jour">
-            <Chiffre label="Comptes actifs" valeur={jour.chiffres.comptes_actifs} />
-            <Chiffre label="Posts aujourd'hui" valeur={jour.chiffres.posts_jour} />
-            <Chiffre label="Upwork / Ruul" valeur={`${jour.chiffres.upwork} / ${jour.chiffres.ruul}`} />
-            <Chiffre label="Support sans humain (24 h)" valeur={jour.chiffres.support_sans_humain === null ? "—" : `${jour.chiffres.support_sans_humain} %`} />
-            <Chiffre label="Demandes (24 h)" valeur={jour.chiffres.demandes_24h} />
-            <div className="flex items-end">
+          <div className="grid grid-cols-2 gap-px bg-border/70 sm:grid-cols-3" data-testid="chiffres-jour">
+            <StatTile compact label="Comptes actifs" value={jour.chiffres.comptes_actifs} />
+            <StatTile compact label="Posts aujourd'hui" value={jour.chiffres.posts_jour} />
+            <StatTile compact label="Upwork / Ruul" value={`${jour.chiffres.upwork} / ${jour.chiffres.ruul}`} />
+            <StatTile compact label="Support sans humain (24 h)" value={jour.chiffres.support_sans_humain === null ? "—" : `${jour.chiffres.support_sans_humain} %`} />
+            <StatTile compact label="Demandes (24 h)" value={jour.chiffres.demandes_24h} />
+            <div className="flex items-end bg-card px-3 py-2.5 text-sm">
               <Link to="/admin/auto/qualite" className="text-primary underline-offset-2 hover:underline">Rapport qualité →</Link>
             </div>
-          </dl>
+          </div>
         </Section>
       )}
 
@@ -177,9 +182,9 @@ function Section({ numero, section, fermee, onBasculer, children, couleur, sansC
         <span className="text-xs text-muted-foreground">{numero}</span>
         <span className="flex-1 text-sm font-semibold uppercase tracking-wide">{section.titre}</span>
         {!sansCompteur && (
-          <Badge variant="outline" className={cn("tabular-nums", n > 0 && TEXTE_TON[ton])} data-testid="compteur-section">{n}</Badge>
+          <Badge variant={n > 0 ? VARIANTE_TON[ton] : "outline"} className="tabular-nums" data-testid="compteur-section">{n}</Badge>
         )}
-        <span className="text-xs text-muted-foreground">{fermee ? "▸" : "▾"}</span>
+        {fermee ? <ChevronRight className="size-3.5 text-muted-foreground" aria-hidden /> : <ChevronDown className="size-3.5 text-muted-foreground" aria-hidden />}
       </button>
       {!fermee && <div className="divide-y border-t">{children}</div>}
     </section>
@@ -204,7 +209,7 @@ function Ligne({ ligne, active, onOuvrir }: { ligne: LigneJour; active: boolean;
         <div className="text-sm font-medium">{ligne.titre}</div>
         {ligne.detail && <div className="truncate text-xs text-muted-foreground">{ligne.detail}</div>}
       </div>
-      {depuis && <span className={cn("shrink-0 text-xs tabular-nums", TEXTE_TON[ligne.ton])}>depuis {depuis}</span>}
+      {depuis && <Badge variant={VARIANTE_TON[ligne.ton]} className="shrink-0 tabular-nums">depuis {depuis}</Badge>}
       {ligne.lien && (
         <Link to={ligne.lien} onClick={(e) => e.stopPropagation()} className={cn(buttonVariants({ size: "sm", variant: "outline" }), "hidden shrink-0 sm:inline-flex")}>
           {ligne.lien_label ?? "Ouvrir"}
@@ -228,11 +233,4 @@ function Choix({ valeur, vide, options, onChange }: { valeur: string | null; vid
   );
 }
 
-function Chiffre({ label, valeur }: { label: string; valeur: React.ReactNode }) {
-  return (
-    <div>
-      <dt className="text-xs text-muted-foreground">{label}</dt>
-      <dd className="text-lg font-semibold tabular-nums">{valeur}</dd>
-    </div>
-  );
-}
+

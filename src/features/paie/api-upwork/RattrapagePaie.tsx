@@ -23,7 +23,7 @@ function Statut({ l }: { l: LigneRattrapage }) {
   if (l.statut === "propose") return <span className="text-muted-foreground">en attente</span>;
   if (l.statut === "erreur") return <span className="text-destructive">erreur : {l.resultat}</span>;
   return (
-    <span className="text-emerald-700 dark:text-emerald-300">
+    <span className="text-success-foreground">
       {l.resultat}
       {l.message_statut ? ` · message : ${l.message_statut}` : ""}
     </span>
@@ -52,10 +52,10 @@ export function RattrapagePaie() {
         const r = recap(ls);
         const fini = r.executables === 0 && r.messages_en_attente === 0;
         return (
-          <Card key={semaine} className={cn(!fini && "border-amber-300 dark:border-amber-800")}>
+          <Card key={semaine} className={cn(!fini && "border-warning/50")}>
             <CardHeader>
               <CardTitle className="flex flex-wrap items-center gap-2 text-base">
-                <CircleAlert className="size-4 text-amber-600" aria-hidden />
+                <CircleAlert className="size-4 text-warning-foreground" aria-hidden />
                 Paie bloquée par le nom de la semaine : semaine du {jjmm(semaine)}
                 <Badge variant="secondary">{ls.length} lignes</Badge>
               </CardTitle>

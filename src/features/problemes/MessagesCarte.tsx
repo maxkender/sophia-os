@@ -18,7 +18,7 @@ export function MessagesCarte({ messages, sansReponse }: { messages: MessageCart
   return (
     <div className="space-y-1 text-xs" data-testid="messages-carte">
       {sansReponse && (
-        <p className={cn(sansReponse.question ? "font-medium text-red-600" : "text-muted-foreground")} data-testid="sans-reponse">
+        <p className={cn(sansReponse.question ? "font-medium text-destructive" : "text-muted-foreground")} data-testid="sans-reponse">
           {t(`${P}.sansReponse`, { canal: t(`${P}.canaux.${sansReponse.canal}`), heures: sansReponse.depuis_heures })} « {sansReponse.texte.slice(0, 200)} »
         </p>
       )}

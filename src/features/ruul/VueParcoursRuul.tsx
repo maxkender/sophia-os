@@ -37,7 +37,7 @@ function Pastille({ ok, libelle }: { ok: boolean; libelle: string }) {
     <span
       title={`${libelle} : ${ok ? "oui" : "non"}`}
       aria-label={`${libelle} : ${ok ? "oui" : "non"}`}
-      className={`inline-block h-3 w-3 rounded-full ${ok ? "bg-emerald-500" : "bg-muted-foreground/25"}`}
+      className={`inline-block h-3 w-3 rounded-full ${ok ? "bg-success" : "bg-muted-foreground/25"}`}
     />
   );
 }
@@ -180,7 +180,7 @@ export function VueParcoursRuul() {
                 >
                   <span className="font-medium">{x.libelle}</span>
                   <span className="h-2.5 overflow-hidden rounded-full bg-muted-foreground/15">
-                    <span className="block h-full rounded-full bg-emerald-500" style={{ width: `${pct}%` }} />
+                    <span className="block h-full rounded-full bg-success" style={{ width: `${pct}%` }} />
                   </span>
                   <span className="text-right tabular-nums text-muted-foreground">
                     {x.n} / {total}

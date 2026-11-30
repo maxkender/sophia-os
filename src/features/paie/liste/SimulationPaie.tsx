@@ -59,7 +59,7 @@ export function SimulationPaie() {
             )}
             {(s.ecarts_comptes ?? []).length > 0 && (
               <div className="space-y-1" data-testid="simulation-ecarts">
-                <p className="font-medium text-amber-700 dark:text-amber-400">{t("paie.simulation.ecarts", { n: s.ecarts_comptes!.length })}</p>
+                <p className="font-medium text-warning-foreground">{t("paie.simulation.ecarts", { n: s.ecarts_comptes!.length })}</p>
                 <ul className="divide-y rounded-md border text-xs">
                   {s.ecarts_comptes!.map((e, i) => (
                     <li key={`${e.contrat ?? e.poster}-${i}`} className="flex flex-wrap items-center gap-2 p-2">

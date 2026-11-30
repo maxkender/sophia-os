@@ -28,7 +28,7 @@ function Bascule({ on, onClick, libelle }: { on: boolean; onClick: () => void; l
       aria-checked={on}
       aria-label={libelle}
       onClick={onClick}
-      className={`rounded-full px-2.5 py-0.5 text-xs font-medium ${on ? "bg-emerald-600 text-white" : "bg-zinc-200 text-zinc-700 dark:bg-zinc-800 dark:text-zinc-300"}`}
+      className={`rounded-full px-2.5 py-0.5 text-xs font-medium ${on ? "bg-success text-white" : "bg-muted text-muted-foreground"}`}
     >
       {on ? "on" : "off"}
     </button>

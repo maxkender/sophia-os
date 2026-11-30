@@ -87,7 +87,7 @@ export function StatsBots() {
             <span className="font-medium">{t(`${P}.proprietaires.${s.bot}`)}</span>{" "}
             {pc === null ? t(`${P}.feedback.statsVide`) : t(`${P}.feedback.stats`, { pc, n: s.total })}
             {s.erreurs.length > 0 && (
-              <span className="text-amber-700">
+              <span className="text-warning-foreground">
                 {" "}· {t(`${P}.feedback.seTrompe`)}{" "}
                 {s.erreurs.map((e) => `${t(`${P}.categories.${e.categorie}`, { defaultValue: e.categorie })} (${e.n})`).join(", ")}
               </span>

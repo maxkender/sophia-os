@@ -28,9 +28,9 @@ const LIBELLE_STATUT: Record<string, string> = {
 function EtatLigne({ l }: { l: LignePlanPaie }) {
   if (l.groupe === "kill") {
     const s = l.semaine_payee;
-    return <span className={cn(s && !s.payee && "text-amber-700 dark:text-amber-300")}>{s ? (s.payee ? "W47 payée : fermeture possible" : `W47 pas payée (${s.du} $) : fermeture après la paie`) : "—"}</span>;
+    return <span className={cn(s && !s.payee && "text-warning-foreground")}>{s ? (s.payee ? "W47 payée : fermeture possible" : `W47 pas payée (${s.du} $) : fermeture après la paie`) : "—"}</span>;
   }
-  if (l.etat === "pret" && l.jalon) return <span className="text-emerald-700 dark:text-emerald-300">#{l.jalon.id} · {l.jalon.nom} · {l.jalon.etat} · {l.jalon.montant} $</span>;
+  if (l.etat === "pret" && l.jalon) return <span className="text-success-foreground">#{l.jalon.id} · {l.jalon.nom} · {l.jalon.etat} · {l.jalon.montant} $</span>;
   if (l.etat === "fait") return <span className="text-muted-foreground">fait</span>;
   return <span className={cn(l.etat === "a_voir" && "text-destructive", l.etat === "pas_finance" && "text-muted-foreground")}>{l.raison ?? "—"}</span>;
 }

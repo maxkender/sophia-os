@@ -7,6 +7,7 @@ import { Button, buttonVariants } from "@/components/ui/button";
 import { Sheet, SheetHeader, SheetPanel, SheetPopup, SheetTitle } from "@/components/ui/sheet";
 import { Textarea } from "@/components/ui/textarea";
 import { Chargement, ErreurChargement } from "@/components/ui/etats";
+import { Check, ChevronDown, ChevronRight } from "lucide-react";
 import { type CanalReponse, canalDefaut, LIBELLE_CANAL, lireConversation, repondreCanal } from "@/features/support/conversation";
 import { cn } from "@/lib/utils";
 
@@ -81,8 +82,8 @@ function BlocPosteur({ posteur, demandes, ouvertParDefaut, refEdition }: {
       <button type="button" className="flex w-full items-center gap-2 p-3 text-left" onClick={() => setOuvert((o) => !o)}>
         <span className="min-w-0 flex-1 truncate font-medium">{posteur.nom ?? "—"}</span>
         {handle && <span className="truncate text-xs text-muted-foreground">@{handle.replace(/^@/, "")}</span>}
-        <Badge variant="outline" className="text-[10px]">{posteur.plateforme === "ruul" ? "Ruul" : "Upwork"}</Badge>
-        <span className="text-xs text-muted-foreground">{ouvert ? "▾" : "▸"}</span>
+        <Badge size="sm" variant="outline">{posteur.plateforme === "ruul" ? "Ruul" : "Upwork"}</Badge>
+        {ouvert ? <ChevronDown className="size-3.5 text-muted-foreground" aria-hidden /> : <ChevronRight className="size-3.5 text-muted-foreground" aria-hidden />}
       </button>
       {ouvert && <DetailPosteur posteur={posteur} demandes={demandes} refEdition={refEdition} />}
     </div>
@@ -124,7 +125,7 @@ function DetailPosteur({ posteur, demandes, refEdition }: { posteur: PosteurJour
           <span>{f.slack_relie ? "Slack relié" : "Slack non relié"}</span>
           {f.derniere_paie && <span>paie {f.derniere_paie.semaine ?? "—"} : {f.derniere_paie.statut ?? "—"}{f.derniere_paie.montant ? ` (${f.derniere_paie.montant} $)` : ""}</span>}
           {f.ruul?.statut && <span>Ruul : {f.ruul.statut}</span>}
-          {f.manque.length > 0 && <span className="text-amber-700 dark:text-amber-400">manque : {f.manque.join(", ")}</span>}
+          {f.manque.length > 0 && <span className="text-warning-foreground">manque : {f.manque.join(", ")}</span>}
           {posteur.email && <span>{posteur.email}</span>}
         </div>
       )}
@@ -160,7 +161,7 @@ function DetailPosteur({ posteur, demandes, refEdition }: { posteur: PosteurJour
         <Textarea ref={refEdition} value={texte} onChange={(ev) => setTexte(ev.target.value)} rows={4} data-testid="reponse-proposee" />
         <div className="flex items-center gap-2">
           <Button size="sm" disabled={!texte.trim() || envoyer.isPending || envoyer.isSuccess} onClick={() => envoyer.mutate()} data-testid="envoyer">
-            {envoyer.isSuccess ? "Envoyé ✓" : envoyer.isPending ? "Envoi…" : `Envoyer (${LIBELLE_CANAL[canalChoisi] ?? canalChoisi})`}
+            {envoyer.isSuccess ? <>Envoyé <Check aria-hidden /></> : envoyer.isPending ? "Envoi…" : `Envoyer (${LIBELLE_CANAL[canalChoisi] ?? canalChoisi})`}
           </Button>
           {envoyer.error && <span className="text-xs text-destructive">{(envoyer.error as Error).message}</span>}
         </div>

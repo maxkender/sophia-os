@@ -181,7 +181,7 @@ export function ContratsSansPosteur({ admin }: { admin: boolean }) {
 export function ResultatSimulation({ lignes, autres }: { lignes: LigneSimulation[]; autres: string[] }) {
   const { t } = useTranslation();
   return (
-    <Card data-testid="simulation-validate" className="border-amber-500/60">
+    <Card data-testid="simulation-validate" className="border-warning/60">
       <CardHeader>
         <CardTitle className="text-base">{t(`${P}.simulation.titre`, { n: lignes.length })}</CardTitle>
         <CardDescription>{t(`${P}.simulation.aide`)}</CardDescription>

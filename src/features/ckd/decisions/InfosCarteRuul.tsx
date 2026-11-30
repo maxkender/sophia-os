@@ -12,7 +12,7 @@ export function InfosCarteRuul({ c, lundi }: { c: CarteRuul | undefined; lundi: 
   return (
     <div className="mt-1 max-w-64 space-y-0.5 text-[11px]" data-testid="infos-carte-ruul">
       {c.absences.map((a) => (
-        <p key={`${a.source}-${a.debut}`} className="font-medium text-sky-700 dark:text-sky-300">{texteAway(a)}</p>
+        <p key={`${a.source}-${a.debut}`} className="font-medium text-info-foreground">{texteAway(a)}</p>
       ))}
       {longue && <p className="font-medium text-warning-foreground">Keep : absent jusqu'au {jjmm(longue.fin)}</p>}
       {c.attend_reponse && <p className="font-medium text-warning-foreground">Attend une réponse de notre part : pas de Kill</p>}

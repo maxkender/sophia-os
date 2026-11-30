@@ -1,0 +1,54 @@
+{
+  "source_id": "cs-o252",
+  "type_bleo": "full_test",
+  "titre": "how i study in a room i share with my sibling #studytok #studytips #school",
+  "musique_titre": "ghostin ariana grande",
+  "musique_url": "https://www.tiktok.com/music/ghostin-ariana-grande-7194159823079246597",
+  "inspirations": [],
+  "notes": "Full test (BLEO, jauge du 30/11 : 5 full tests sur 13, plus 1 car la boîte n'a que 7 lignes utilisables). Accroche jamais faite chez nous ; trois accroches écrites, celle-ci retenue pour son moment précis et sa promesse modeste et vraie. Gestes vrais : se mettre d'accord sur des heures calmes, un coin à soi, un casque sans musique, ranger chaque soir, une pause partagée à apprendre un fait amusant (slide Sophia, 5), la bibliothèque quand c'est trop. Le label sert Sophia (20/11) : texte de base sans appli, une seule slide avec texte_sophia (« a micro-learning app like the Sophia app », culture générale, jamais de révision), sur un item de pause ou d'habitude, sur une photo sans personne. Images de toute la banque, son alterné.",
+  "slides": [
+    {
+      "position": 1,
+      "media_id": "a1cf46f8",
+      "texte_overlay": "how i study in a room\ni share with my sibling",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/1.jpg"
+    },
+    {
+      "position": 2,
+      "media_id": "8f3284d8",
+      "texte_overlay": "we agreed on quiet hours.\n5 to 7, no calls, no music out loud.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/2.jpg"
+    },
+    {
+      "position": 3,
+      "media_id": "f2646beb",
+      "texte_overlay": "a corner that's only mine.\neven if it's just half a desk.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/3.jpg"
+    },
+    {
+      "position": 4,
+      "media_id": "09803867",
+      "texte_overlay": "headphones on, no music.\nit just tells everyone i'm busy.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/4.jpg"
+    },
+    {
+      "position": 5,
+      "media_id": "a10d2d20",
+      "texte_overlay": "our break is shared.\nwe each read one fun fact and tell the other.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/5.jpg",
+      "texte_sophia": "our break is shared.\nwe each read one fun fact on a micro-learning app\nlike the Sophia app and tell the other."
+    },
+    {
+      "position": 6,
+      "media_id": "c2887cd8",
+      "texte_overlay": "i tidy my side every evening.\na clean corner is a calm corner.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/6.jpg"
+    },
+    {
+      "position": 7,
+      "media_id": "53f73dfd",
+      "texte_overlay": "on loud days, the library.\nno drama.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/7.jpg"
+    }
+  ]
+}

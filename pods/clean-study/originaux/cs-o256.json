@@ -1,0 +1,57 @@
+{
+  "source_id": "cs-o256",
+  "type_bleo": "declinaison",
+  "parent_contenu_id": "9421f9e1-72d5-443c-b17a-2d3908baeab0",
+  "titre": "doing my homework at 11pm every single night even though i get home at 4 #studytok #studytips #homework",
+  "musique_titre": "Vibin",
+  "musique_url": "https://www.tiktok.com/music/Vibin-7668271352941742081",
+  "inspirations": [
+    "9421f9e1-72d5-443c-b17a-2d3908baeab0"
+  ],
+  "notes": "Déclinaison G1 de 9421f9e1 (notre cs-o119), ligne 8 de la boîte, 2e déclinaison de la famille. Accroche du parent mot pour mot. Étapes neuves, aucune du parent ni de cs-o119. Le label sert Sophia (20/11) : texte de base sans appli, une seule slide avec texte_sophia (« a micro-learning app like the Sophia app », culture générale, jamais de révision), sur un item de pause ou d'habitude, sur une photo sans personne. Images de toute la banque, son alterné.",
+  "slides": [
+    {
+      "position": 1,
+      "media_id": "a2bada56",
+      "texte_overlay": "doing my homework at 11pm every single night\neven though i get home at 4",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/1.jpg"
+    },
+    {
+      "position": 2,
+      "media_id": "36ca5e4a",
+      "texte_overlay": "how i fixed it:",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/2.jpg"
+    },
+    {
+      "position": 3,
+      "media_id": "af788fa6",
+      "texte_overlay": "i stopped \"resting\" on my phone first.\nreal rest: 20 minutes outside, then start.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/3.jpg"
+    },
+    {
+      "position": 4,
+      "media_id": "23f94b81",
+      "texte_overlay": "my bag gets unpacked right away.\nthe homework is already on the desk.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/4.jpg"
+    },
+    {
+      "position": 5,
+      "media_id": "2cc66a84",
+      "texte_overlay": "i set a timer for each task.\nhomework expands to fill the evening otherwise.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/5.jpg"
+    },
+    {
+      "position": 6,
+      "media_id": "b7814946",
+      "texte_overlay": "my reward comes after, not before.\n5 minutes learning something fun, then free time.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/6.jpg",
+      "texte_sophia": "my reward comes after, not before.\n5 minutes on a micro-learning app like the Sophia app,\nthen free time."
+    },
+    {
+      "position": 7,
+      "media_id": "86ca945b",
+      "texte_overlay": "now i'm done by 6.\nand 11pm is for sleeping.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/7.jpg"
+    }
+  ]
+}

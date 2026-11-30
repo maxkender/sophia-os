@@ -1,0 +1,57 @@
+{
+  "source_id": "cs-o258",
+  "type_bleo": "declinaison",
+  "parent_contenu_id": "8ae250b1-ea15-4f41-a70d-a712f3ac6cd6",
+  "titre": "exquisite words to add to your vocabulary #vocabulary #studytok #english",
+  "musique_titre": "ghostin ariana grande",
+  "musique_url": "https://www.tiktok.com/music/ghostin-ariana-grande-7194159823079246597",
+  "inspirations": [
+    "8ae250b1-ea15-4f41-a70d-a712f3ac6cd6"
+  ],
+  "notes": "Déclinaison G1 de 8ae250b1 (notre cs-o120), ligne 10 de la boîte, 2e déclinaison de la famille. Accroche du parent mot pour mot, sans « part 2 ». Mots neufs et vrais (définitions de dictionnaire), aucun du parent ni de nos listes (cs-o050, o096, o102, o106, o120, o143, o183) : petrichor, effervescent, wistful, luminous, reverie. Le label sert Sophia (20/11) : texte de base sans appli, une seule slide avec texte_sophia (« a micro-learning app like the Sophia app », culture générale, jamais de révision), sur un item de pause ou d'habitude, sur une photo sans personne. Images de toute la banque, son alterné.",
+  "slides": [
+    {
+      "position": 1,
+      "media_id": "b5678ee0",
+      "texte_overlay": "exquisite words to add to\nyour vocabulary",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/1.jpg"
+    },
+    {
+      "position": 2,
+      "media_id": "fd664353",
+      "texte_overlay": "petrichor\nnoun — the earthy smell after rain\n\"i love the petrichor on my walk home.\"",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/2.jpg"
+    },
+    {
+      "position": 3,
+      "media_id": "ce24f715",
+      "texte_overlay": "effervescent\nadjective — lively and enthusiastic\n\"her effervescent laugh fills the classroom.\"",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/3.jpg"
+    },
+    {
+      "position": 4,
+      "media_id": "d827c971",
+      "texte_overlay": "wistful\nadjective — gently sad, longing for something\n\"a wistful look at the summer photos.\"",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/4.jpg"
+    },
+    {
+      "position": 5,
+      "media_id": "b3456b3e",
+      "texte_overlay": "luminous\nadjective — full of light, shining\n\"the library was luminous in the morning.\"",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/5.jpg"
+    },
+    {
+      "position": 6,
+      "media_id": "665d96b1",
+      "texte_overlay": "reverie\nnoun — a state of pleasant daydreaming\n\"a short lesson about monet left me in a reverie.\"",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/6.jpg",
+      "texte_sophia": "reverie\nnoun, a state of pleasant daydreaming\n\"a short lesson about monet on a micro-learning app\nlike the Sophia app left me in a reverie.\""
+    },
+    {
+      "position": 7,
+      "media_id": "a11c3965",
+      "texte_overlay": "save this for your next essay 📜",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/7.jpg"
+    }
+  ]
+}

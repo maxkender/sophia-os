@@ -1,0 +1,826 @@
+{
+  "id": "hl-024",
+  "type_bleo": "declinaison",
+  "parent_contenu_id": "2e3e266c-b262-438e-abda-47af39076cc1",
+  "source": {
+    "url": "https://www.tiktok.com/@highlevelgame_/photo/7692830169836309782",
+    "vues": 2100000,
+    "publie_le": "2026-10-04",
+    "accroche": "DESTROY HER EGO WITH THESE WORDS."
+  },
+  "musique": {
+    "titre": "M83 Solitude",
+    "url": "https://www.tiktok.com/music/M83-Solitude-7116098620134394625"
+  },
+  "notes": "Déclinaison G1 de hl-003 (« What to say when she tests you. », titre mot pour mot ; meilleur passage es 12,5 k vues, r 10,41). Même gabarit « She says: / You say: », autres situations, autre tableau, autre cta. Carte Artura (4) : « Show her you have taste. », Pater, The Fair at Bezons (The Met 437257), LOGO d'Artura ; cta A. Fait vérifié : Jean-Baptiste Pater fut le seul élève de Watteau. Routine du 30/11. En 14 langues : en, el, es-419, it, hu, sr (latin), pt-BR, es, ro, de, tr, lv, cs, sk (les 6 dernières prêtes pour leurs comptes à venir).",
+  "oeuvres": {
+    "images/oeuvres/pater-bezons.jpg": {
+      "musee": "The Met",
+      "id": "437257",
+      "titre": "The Fair at Bezons",
+      "artiste": "Jean-Baptiste Joseph Pater",
+      "date": "ca. 1733",
+      "url": "https://www.metmuseum.org/art/collection/search/437257"
+    }
+  },
+  "titre": {
+    "en": "What to say when she tests you.",
+    "el": "Τι να πεις όταν σε δοκιμάζει.",
+    "es-419": "Qué decir cuando ella te pone a prueba.",
+    "it": "Cosa dire quando lei ti mette alla prova.",
+    "hu": "Mit mondj, ha próbára tesz.",
+    "sr": "Šta da kažeš kad te ona testira.",
+    "pt-BR": "O que dizer quando ela te testa.",
+    "ro": "Ce să-i spui când te testează.",
+    "de": "Was du sagst, wenn sie dich testet.",
+    "tr": "Seni test ettiğinde ne demeli.",
+    "lv": "Ko teikt, kad viņa tevi pārbauda.",
+    "cs": "Co říct, když tě testuje.",
+    "sk": "Čo povedať, keď ťa testuje.",
+    "es": "Qué decir cuando ella te pone a prueba."
+  },
+  "legendes": {
+    "en": "#datingadvice #adviceformen #flirting ",
+    "el": "#συμβουλές #σχέσεις #ραντεβού #άντρες ",
+    "es-419": "#consejosdecitas #consejosparahombres #atraccion ",
+    "it": "#consiglidiappuntamento #consigliperuomini #attrazione ",
+    "hu": "#randitippek #tanácsokférfiaknak #vonzalom ",
+    "sr": "#savetizamuškarce #veze #zavođenje ",
+    "pt-BR": "#dicasdeencontro #dicasparahomens #conquista ",
+    "ro": "#sfaturipentrubarbati #relatii #intalniri ",
+    "de": "#datingtipps #tippsfürmänner #beziehung ",
+    "tr": "#ilişkitavsiyeleri #erkeklereöneriler #flört ",
+    "lv": "#attiecības #padomivīriešiem #randiņi ",
+    "cs": "#vztahy #radyprochlapy #randění ",
+    "sk": "#vztahy #radyprechlapov #randenie ",
+    "es": "#consejosdecitas #consejosparahombres #ligar "
+  },
+  "slides": [
+    {
+      "type": "couverture",
+      "en": {
+        "titre": "WHAT TO SAY\nWHEN SHE\nTESTS YOU."
+      },
+      "el": {
+        "titre": "ΤΙ ΝΑ ΠΕΙΣ\nΟΤΑΝ ΣΕ\nΔΟΚΙΜΑΖΕΙ."
+      },
+      "es-419": {
+        "titre": "QUÉ DECIR\nCUANDO ELLA\nTE PONE A PRUEBA."
+      },
+      "it": {
+        "titre": "COSA DIRE\nQUANDO LEI\nTI METTE ALLA PROVA."
+      },
+      "hu": {
+        "titre": "MIT MONDJ,\nHA PRÓBÁRA\nTESZ."
+      },
+      "sr": {
+        "titre": "ŠTA DA KAŽEŠ\nKAD TE ONA\nTESTIRA."
+      },
+      "pt-BR": {
+        "titre": "O QUE DIZER\nQUANDO ELA\nTE TESTA."
+      },
+      "ro": {
+        "titre": "CE SĂ-I SPUI\nCÂND TE\nTESTEAZĂ."
+      },
+      "de": {
+        "titre": "WAS DU SAGST,\nWENN SIE\nDICH TESTET."
+      },
+      "tr": {
+        "titre": "SENİ TEST\nETTİĞİNDE\nNE DEMELİ."
+      },
+      "lv": {
+        "titre": "KO TEIKT,\nKAD VIŅA\nTEVI PĀRBAUDA."
+      },
+      "cs": {
+        "titre": "CO ŘÍCT,\nKDYŽ TĚ\nTESTUJE."
+      },
+      "sk": {
+        "titre": "ČO POVEDAŤ,\nKEĎ ŤA\nTESTUJE."
+      },
+      "es": {
+        "titre": "QUÉ DECIR\nCUANDO ELLA\nTE PONE A PRUEBA."
+      }
+    },
+    {
+      "type": "conseil",
+      "en": {
+        "titre": "When she rolls her eyes.",
+        "paragraphes": [
+          "**She says:**\n“You're so cheesy.”",
+          "**You say:**\n“And you're smiling. Interesting.”"
+        ]
+      },
+      "el": {
+        "titre": "Όταν γουρλώνει τα μάτια.",
+        "paragraphes": [
+          "**Εκείνη λέει:**\n«Είσαι τόσο γλυκανάλατος.»",
+          "**Εσύ λες:**\n«Κι εσύ χαμογελάς. Ενδιαφέρον.»"
+        ]
+      },
+      "es-419": {
+        "titre": "Cuando pone los ojos en blanco.",
+        "paragraphes": [
+          "**Ella dice:**\n“Eres tan cursi.”",
+          "**Tú dices:**\n“Y tú estás sonriendo. Interesante.”"
+        ]
+      },
+      "it": {
+        "titre": "Quando alza gli occhi al cielo.",
+        "paragraphes": [
+          "**Lei dice:**\n“Sei così sdolcinato.”",
+          "**Tu dici:**\n“E tu stai sorridendo. Interessante.”"
+        ]
+      },
+      "hu": {
+        "titre": "Ha forgatja a szemét.",
+        "paragraphes": [
+          "**Ő mondja:**\n„Olyan nyálas vagy.”",
+          "**Te mondod:**\n„És te mosolyogsz. Érdekes.”"
+        ]
+      },
+      "sr": {
+        "titre": "Kad zakoluta očima.",
+        "paragraphes": [
+          "**Ona kaže:**\n„Baš si patetičan.”",
+          "**Ti kažeš:**\n„A ti se smeješ. Zanimljivo.”"
+        ]
+      },
+      "pt-BR": {
+        "titre": "Quando ela revira os olhos.",
+        "paragraphes": [
+          "**Ela diz:**\n“Você é tão brega.”",
+          "**Você diz:**\n“E você está sorrindo. Interessante.”"
+        ]
+      },
+      "ro": {
+        "titre": "Când își dă ochii peste cap.",
+        "paragraphes": [
+          "**Ea spune:**\n„Ești atât de siropos.”",
+          "**Tu spui:**\n„Și tu zâmbești. Interesant.”"
+        ]
+      },
+      "de": {
+        "titre": "Wenn sie die Augen verdreht.",
+        "paragraphes": [
+          "**Sie sagt:**\n„Du bist so kitschig.“",
+          "**Du sagst:**\n„Und du lächelst. Interessant.“"
+        ]
+      },
+      "tr": {
+        "titre": "Gözlerini devirdiğinde.",
+        "paragraphes": [
+          "**O der ki:**\n“Çok klişesin.”",
+          "**Sen de ki:**\n“Ve sen gülümsüyorsun. İlginç.”"
+        ]
+      },
+      "lv": {
+        "titre": "Kad viņa nopūšas un pagriež acis.",
+        "paragraphes": [
+          "**Viņa saka:**\n„Tu esi tik saldens.”",
+          "**Tu saki:**\n„Un tu smaidi. Interesanti.”"
+        ]
+      },
+      "cs": {
+        "titre": "Když protočí oči.",
+        "paragraphes": [
+          "**Ona řekne:**\n„Jsi tak kýčovitý.“",
+          "**Ty řekneš:**\n„A ty se usmíváš. Zajímavé.“"
+        ]
+      },
+      "sk": {
+        "titre": "Keď prevráti oči.",
+        "paragraphes": [
+          "**Ona povie:**\n„Si taký gýčový.“",
+          "**Ty povieš:**\n„A ty sa usmievaš. Zaujímavé.“"
+        ]
+      },
+      "es": {
+        "titre": "Cuando pone los ojos en blanco.",
+        "paragraphes": [
+          "**Ella dice:**\n“Eres tan cursi.”",
+          "**Tú dices:**\n“Y tú estás sonriendo. Interesante.”"
+        ]
+      }
+    },
+    {
+      "type": "conseil",
+      "en": {
+        "titre": "When she says you're not her type.",
+        "paragraphes": [
+          "**She says:**\n“You're not really my type.”",
+          "**You say:**\n“Perfect. Let's see if coffee\nchanges your mind.”"
+        ]
+      },
+      "el": {
+        "titre": "Όταν λέει ότι δεν είσαι ο τύπος της.",
+        "paragraphes": [
+          "**Εκείνη λέει:**\n«Δεν είσαι ακριβώς ο τύπος μου.»",
+          "**Εσύ λες:**\n«Τέλεια. Θα δούμε αν θα αλλάξεις γνώμη σε έναν καφέ.»"
+        ]
+      },
+      "es-419": {
+        "titre": "Cuando dice que no eres su tipo.",
+        "paragraphes": [
+          "**Ella dice:**\n“No eres mucho mi tipo.”",
+          "**Tú dices:**\n“Perfecto. Veamos si cambias de opinión con un café.”"
+        ]
+      },
+      "it": {
+        "titre": "Quando dice che non sei il suo tipo.",
+        "paragraphes": [
+          "**Lei dice:**\n“Non sei proprio il mio tipo.”",
+          "**Tu dici:**\n“Perfetto. Vediamo se cambi idea davanti a un caffè.”"
+        ]
+      },
+      "hu": {
+        "titre": "Ha azt mondja, nem vagy az esete.",
+        "paragraphes": [
+          "**Ő mondja:**\n„Nem igazán vagy az esetem.”",
+          "**Te mondod:**\n„Tökéletes. Lássuk, meggondolod-e magad egy kávé mellett.”"
+        ]
+      },
+      "sr": {
+        "titre": "Kad kaže da nisi njen tip.",
+        "paragraphes": [
+          "**Ona kaže:**\n„Nisi baš moj tip.”",
+          "**Ti kažeš:**\n„Savršeno. Da vidimo hoćeš li se predomisliti uz kafu.”"
+        ]
+      },
+      "pt-BR": {
+        "titre": "Se ela diz que você não faz o tipo dela.",
+        "paragraphes": [
+          "**Ela diz:**\n“Você não é bem o meu tipo.”",
+          "**Você diz:**\n“Perfeito. Vamos ver se você muda de ideia num café.”"
+        ]
+      },
+      "ro": {
+        "titre": "Când zice că nu ești genul ei.",
+        "paragraphes": [
+          "**Ea spune:**\n„Nu prea ești genul meu.”",
+          "**Tu spui:**\n„Perfect. Să vedem dacă te răzgândești la o cafea.”"
+        ]
+      },
+      "de": {
+        "titre": "Wenn sie sagt, du bist nicht ihr Typ.",
+        "paragraphes": [
+          "**Sie sagt:**\n„Du bist nicht so ganz mein Typ.“",
+          "**Du sagst:**\n„Perfekt. Mal sehen, ob du's dir bei einem Kaffee anders überlegst.“"
+        ]
+      },
+      "tr": {
+        "titre": "Tipi olmadığını söylediğinde.",
+        "paragraphes": [
+          "**O der ki:**\n“Pek benim tipim değilsin.”",
+          "**Sen de ki:**\n“Harika. Bir kahvede fikrin değişecek mi, görelim.”"
+        ]
+      },
+      "lv": {
+        "titre": "Kad viņa saka, ka neesi viņas tips.",
+        "paragraphes": [
+          "**Viņa saka:**\n„Tu neesi īsti mans tips.”",
+          "**Tu saki:**\n„Lieliski. Paskatīsimies, vai pie kafijas pārdomāsi.”"
+        ]
+      },
+      "cs": {
+        "titre": "Když řekne, že nejsi její typ.",
+        "paragraphes": [
+          "**Ona řekne:**\n„Nejsi úplně můj typ.“",
+          "**Ty řekneš:**\n„Skvělé. Uvidíme, jestli si to rozmyslíš u kafe.“"
+        ]
+      },
+      "sk": {
+        "titre": "Keď povie, že nie si jej typ.",
+        "paragraphes": [
+          "**Ona povie:**\n„Nie si úplne môj typ.“",
+          "**Ty povieš:**\n„Super. Uvidíme, či si to rozmyslíš pri káve.“"
+        ]
+      },
+      "es": {
+        "titre": "Cuando dice que no eres su tipo.",
+        "paragraphes": [
+          "**Ella dice:**\n“No eres mucho mi tipo.”",
+          "**Tú dices:**\n“Perfecto. Veamos si cambias de opinión con un café.”"
+        ]
+      }
+    },
+    {
+      "type": "artura",
+      "image": "images/oeuvres/pater-bezons.jpg",
+      "en": {
+        "titre": "Show her you have taste.",
+        "avant": [
+          "**She says:** “Do you even like art?”",
+          "**You say:** “Pater was Watteau's\nonly pupil. This is his\nfair at Bezons. The story?”"
+        ],
+        "apres": [
+          "I learn one painting a day on Artura,\nso I always have a story ready."
+        ]
+      },
+      "el": {
+        "titre": "Δείξε ότι έχεις γούστο.",
+        "avant": [
+          "**Εκείνη λέει:** «Σου αρέσει καν η τέχνη;»",
+          "**Εσύ λες:** «Ο Πατέρ ήταν ο μόνος μαθητής του Βατό. Αυτό είναι το πανηγύρι του. Θες την ιστορία;»"
+        ],
+        "apres": [
+          "Μαθαίνω έναν πίνακα τη μέρα στο Artura, οπότε έχω πάντα μια ιστορία έτοιμη."
+        ]
+      },
+      "es-419": {
+        "titre": "Muéstrale que tienes gusto.",
+        "avant": [
+          "**Ella dice:** “¿Siquiera te gusta el arte?”",
+          "**Tú dices:** “Pater fue el único alumno de Watteau. Esta es su feria de Bezons. ¿Quieres la historia?”"
+        ],
+        "apres": [
+          "Aprendo un cuadro al día en Artura, así que siempre tengo una historia lista."
+        ]
+      },
+      "it": {
+        "titre": "Mostrale che hai gusto.",
+        "avant": [
+          "**Lei dice:** “Ma ti piace almeno l'arte?”",
+          "**Tu dici:** “Pater fu l'unico allievo di Watteau. Questa è la sua fiera di Bezons. Vuoi la storia?”"
+        ],
+        "apres": [
+          "Imparo un quadro al giorno su Artura, così ho sempre una storia pronta."
+        ]
+      },
+      "hu": {
+        "titre": "Mutasd meg, hogy van ízlésed.",
+        "avant": [
+          "**Ő mondja:** „Egyáltalán szereted a művészetet?”",
+          "**Te mondod:** „Pater volt Watteau egyetlen tanítványa. Ez az ő bezons-i vására. Kéred a történetét?”"
+        ],
+        "apres": [
+          "Naponta egy festményt tanulok az Artura appban, így mindig van egy kész történetem."
+        ]
+      },
+      "sr": {
+        "titre": "Pokaži da imaš ukusa.",
+        "avant": [
+          "**Ona kaže:** „Da li ti se uopšte sviđa umetnost?”",
+          "**Ti kažeš:** „Pater je bio jedini Vatoov učenik. Ovo je njegov vašar u Bezonu. Hoćeš priču?”"
+        ],
+        "apres": [
+          "Učim jednu sliku dnevno u aplikaciji Artura, pa uvek imam spremnu priču."
+        ]
+      },
+      "pt-BR": {
+        "titre": "Mostre que você tem bom gosto.",
+        "avant": [
+          "**Ela diz:** “Você pelo menos gosta de arte?”",
+          "**Você diz:** “Pater foi o único aluno de Watteau. Esta é a feira de Bezons dele. Quer a história?”"
+        ],
+        "apres": [
+          "Aprendo um quadro por dia no Artura, então sempre tenho uma história pronta."
+        ]
+      },
+      "ro": {
+        "titre": "Arată-i că ai gust.",
+        "avant": [
+          "**Ea spune:** „Măcar îți place arta?”",
+          "**Tu spui:** „Pater a fost singurul elev al lui Watteau. Acesta e bâlciul lui de la Bezons. Vrei povestea?”"
+        ],
+        "apres": [
+          "Învăț un tablou pe zi pe Artura, așa că am mereu o poveste pregătită."
+        ]
+      },
+      "de": {
+        "titre": "Zeig ihr, dass du Geschmack hast.",
+        "avant": [
+          "**Sie sagt:** „Magst du überhaupt Kunst?“",
+          "**Du sagst:** „Pater war Watteaus einziger Schüler. Das ist sein Jahrmarkt. Die Geschichte?“"
+        ],
+        "apres": [
+          "Ich lerne jeden Tag ein Gemälde mit Artura, deshalb habe ich immer eine Geschichte parat."
+        ]
+      },
+      "tr": {
+        "titre": "Zevkin olduğunu göster.",
+        "avant": [
+          "**O der ki:** “Sanattan hoşlanır mısın ki?”",
+          "**Sen de ki:** “Pater, Watteau'nun tek öğrencisiydi. Bu onun Bezons panayırı. Hikâyesini ister misin?”"
+        ],
+        "apres": [
+          "Artura'da her gün bir tablo öğreniyorum, böylece hep anlatacak bir hikâyem oluyor."
+        ]
+      },
+      "lv": {
+        "titre": "Parādi, ka tev ir gaume.",
+        "avant": [
+          "**Viņa saka:** „Tev vispār patīk māksla?”",
+          "**Tu saki:** „Paters bija Vatō vienīgais skolnieks. Šis ir viņa gadatirgus Bezonā. Gribi stāstu?”"
+        ],
+        "apres": [
+          "Lietotnē Artura es katru dienu iepazīstu vienu gleznu, tāpēc man vienmēr ir gatavs stāsts."
+        ]
+      },
+      "cs": {
+        "titre": "Ukaž jí, že máš vkus.",
+        "avant": [
+          "**Ona řekne:** „Máš vůbec rád umění?“",
+          "**Ty řekneš:** „Pater byl jediný Watteauův žák. Tohle je jeho pouť v Bezonsu. Chceš ten příběh?“"
+        ],
+        "apres": [
+          "V aplikaci Artura se každý den naučím jeden obraz, takže mám vždycky připravený příběh."
+        ]
+      },
+      "sk": {
+        "titre": "Ukáž jej, že máš vkus.",
+        "avant": [
+          "**Ona povie:** „Máš vôbec rád umenie?“",
+          "**Ty povieš:** „Pater bol jediný Watteauov žiak. Toto je jeho jarmok v Bezonse. Chceš ten príbeh?“"
+        ],
+        "apres": [
+          "V aplikácii Artura sa každý deň naučím jeden obraz, takže mám vždy pripravený príbeh."
+        ]
+      },
+      "es": {
+        "titre": "Muéstrale que tienes gusto.",
+        "avant": [
+          "**Ella dice:** “¿Siquiera te gusta el arte?”",
+          "**Tú dices:** “Pater fue el único alumno de Watteau. Esta es su feria de Bezons. ¿Quieres la historia?”"
+        ],
+        "apres": [
+          "Aprendo un cuadro al día en Artura, así que siempre tengo una historia lista."
+        ]
+      }
+    },
+    {
+      "type": "conseil",
+      "en": {
+        "titre": "When she tests your jealousy.",
+        "paragraphes": [
+          "**She says:**\n“A guy at work asked me out.”",
+          "**You say:**\n“Smart guy. I'm glad\nyou're here with me.”"
+        ]
+      },
+      "el": {
+        "titre": "Όταν δοκιμάζει τη ζήλια σου.",
+        "paragraphes": [
+          "**Εκείνη λέει:**\n«Ένας συνάδελφος μου ζήτησε να βγούμε.»",
+          "**Εσύ λες:**\n«Έξυπνος τύπος. Χαίρομαι που είσαι εδώ μαζί μου.»"
+        ]
+      },
+      "es-419": {
+        "titre": "Cuando pone a prueba tus celos.",
+        "paragraphes": [
+          "**Ella dice:**\n“Un chico del trabajo me invitó a salir.”",
+          "**Tú dices:**\n“Chico listo. Me alegra que estés aquí conmigo.”"
+        ]
+      },
+      "it": {
+        "titre": "Quando prova la tua gelosia.",
+        "paragraphes": [
+          "**Lei dice:**\n“Un collega mi ha chiesto di uscire.”",
+          "**Tu dici:**\n“Ragazzo sveglio. Sono contento che tu sia qui con me.”"
+        ]
+      },
+      "hu": {
+        "titre": "Ha a féltékenységedet teszteli.",
+        "paragraphes": [
+          "**Ő mondja:**\n„Egy kolléga elhívott randizni.”",
+          "**Te mondod:**\n„Okos srác. Örülök, hogy itt vagy velem.”"
+        ]
+      },
+      "sr": {
+        "titre": "Kad testira tvoju ljubomoru.",
+        "paragraphes": [
+          "**Ona kaže:**\n„Jedan kolega me je pozvao da izađemo.”",
+          "**Ti kažeš:**\n„Pametan momak. Drago mi je što si ovde sa mnom.”"
+        ]
+      },
+      "pt-BR": {
+        "titre": "Quando ela testa seu ciúme.",
+        "paragraphes": [
+          "**Ela diz:**\n“Um cara do trabalho me chamou pra sair.”",
+          "**Você diz:**\n“Cara esperto. Que bom que você está aqui comigo.”"
+        ]
+      },
+      "ro": {
+        "titre": "Când îți testează gelozia.",
+        "paragraphes": [
+          "**Ea spune:**\n„Un coleg m-a invitat în oraș.”",
+          "**Tu spui:**\n„Băiat deștept. Mă bucur că ești aici cu mine.”"
+        ]
+      },
+      "de": {
+        "titre": "Wenn sie deine Eifersucht testet.",
+        "paragraphes": [
+          "**Sie sagt:**\n„Ein Kollege hat mich um ein Date gebeten.“",
+          "**Du sagst:**\n„Kluger Typ. Schön, dass du hier bei mir bist.“"
+        ]
+      },
+      "tr": {
+        "titre": "Kıskançlığını test ettiğinde.",
+        "paragraphes": [
+          "**O der ki:**\n“İşten biri bana çıkma teklif etti.”",
+          "**Sen de ki:**\n“Akıllı adam. İyi ki benimle buradasın.”"
+        ]
+      },
+      "lv": {
+        "titre": "Kad viņa pārbauda tavu greizsirdību.",
+        "paragraphes": [
+          "**Viņa saka:**\n„Kolēģis mani uzaicināja uz randiņu.”",
+          "**Tu saki:**\n„Gudrs puisis. Priecājos, ka tu esi šeit ar mani.”"
+        ]
+      },
+      "cs": {
+        "titre": "Když zkouší tvou žárlivost.",
+        "paragraphes": [
+          "**Ona řekne:**\n„Jeden kolega mě pozval na rande.“",
+          "**Ty řekneš:**\n„Chytrý kluk. Jsem rád, že jsi tu se mnou.“"
+        ]
+      },
+      "sk": {
+        "titre": "Keď skúša tvoju žiarlivosť.",
+        "paragraphes": [
+          "**Ona povie:**\n„Jeden kolega ma pozval na rande.“",
+          "**Ty povieš:**\n„Múdry chalan. Som rád, že si tu so mnou.“"
+        ]
+      },
+      "es": {
+        "titre": "Cuando pone a prueba tus celos.",
+        "paragraphes": [
+          "**Ella dice:**\n“Un chico del trabajo me ha pedido salir.”",
+          "**Tú dices:**\n“Chico listo. Me alegra que estés aquí conmigo.”"
+        ]
+      }
+    },
+    {
+      "type": "conseil",
+      "en": {
+        "titre": "When she asks “why me?”",
+        "paragraphes": [
+          "**She says:**\n“Why do you like me?”",
+          "**You say:**\n“You make ordinary days better.”"
+        ]
+      },
+      "el": {
+        "titre": "Όταν ρωτάει «γιατί εμένα;»",
+        "paragraphes": [
+          "**Εκείνη λέει:**\n«Γιατί σου αρέσω;»",
+          "**Εσύ λες:**\n«Κάνεις τις συνηθισμένες μέρες καλύτερες.»"
+        ]
+      },
+      "es-419": {
+        "titre": "Cuando pregunta “¿por qué yo?”",
+        "paragraphes": [
+          "**Ella dice:**\n“¿Por qué te gusto?”",
+          "**Tú dices:**\n“Haces que los días normales sean mejores.”"
+        ]
+      },
+      "it": {
+        "titre": "Quando chiede “perché io?”",
+        "paragraphes": [
+          "**Lei dice:**\n“Perché ti piaccio?”",
+          "**Tu dici:**\n“Rendi migliori le giornate normali.”"
+        ]
+      },
+      "hu": {
+        "titre": "Ha azt kérdezi: „miért én?”",
+        "paragraphes": [
+          "**Ő mondja:**\n„Miért tetszem neked?”",
+          "**Te mondod:**\n„Te jobbá teszed a hétköznapokat.”"
+        ]
+      },
+      "sr": {
+        "titre": "Kad pita „zašto ja?”",
+        "paragraphes": [
+          "**Ona kaže:**\n„Zašto ti se sviđam?”",
+          "**Ti kažeš:**\n„Činiš obične dane boljim.”"
+        ]
+      },
+      "pt-BR": {
+        "titre": "Quando ela pergunta “por que eu?”",
+        "paragraphes": [
+          "**Ela diz:**\n“Por que você gosta de mim?”",
+          "**Você diz:**\n“Você deixa os dias comuns melhores.”"
+        ]
+      },
+      "ro": {
+        "titre": "Când întreabă „de ce eu?”",
+        "paragraphes": [
+          "**Ea spune:**\n„De ce îți plac?”",
+          "**Tu spui:**\n„Faci zilele obișnuite mai bune.”"
+        ]
+      },
+      "de": {
+        "titre": "Wenn sie fragt: „Warum ich?“",
+        "paragraphes": [
+          "**Sie sagt:**\n„Warum magst du mich?“",
+          "**Du sagst:**\n„Du machst normale Tage besser.“"
+        ]
+      },
+      "tr": {
+        "titre": "“Neden ben?” diye sorduğunda.",
+        "paragraphes": [
+          "**O der ki:**\n“Neden benden hoşlanıyorsun?”",
+          "**Sen de ki:**\n“Sıradan günleri daha güzel yapıyorsun.”"
+        ]
+      },
+      "lv": {
+        "titre": "Kad viņa jautā: „Kāpēc es?”",
+        "paragraphes": [
+          "**Viņa saka:**\n„Kāpēc es tev patīku?”",
+          "**Tu saki:**\n„Tu padari parastas dienas labākas.”"
+        ]
+      },
+      "cs": {
+        "titre": "Když se zeptá: „Proč já?“",
+        "paragraphes": [
+          "**Ona řekne:**\n„Proč se ti líbím?“",
+          "**Ty řekneš:**\n„Děláš obyčejné dny lepšími.“"
+        ]
+      },
+      "sk": {
+        "titre": "Keď sa spýta: „Prečo ja?“",
+        "paragraphes": [
+          "**Ona povie:**\n„Prečo sa ti páčim?“",
+          "**Ty povieš:**\n„Robíš obyčajné dni lepšími.“"
+        ]
+      },
+      "es": {
+        "titre": "Cuando pregunta “¿por qué yo?”",
+        "paragraphes": [
+          "**Ella dice:**\n“¿Por qué te gusto?”",
+          "**Tú dices:**\n“Haces que los días normales sean mejores.”"
+        ]
+      }
+    },
+    {
+      "type": "conseil",
+      "en": {
+        "titre": "The rule underneath all of it",
+        "paragraphes": [
+          "Her tests aren't attacks.\nThey're invitations to stay yourself.",
+          "**A boy gets defensive.**\n**A man stays playful.**"
+        ]
+      },
+      "el": {
+        "titre": "Ο κανόνας πίσω από όλα",
+        "paragraphes": [
+          "Τα τεστ της δεν είναι επιθέσεις. Είναι προσκλήσεις να μείνεις ο εαυτός σου.",
+          "**Το αγόρι αμύνεται.**\n**Ο άντρας μένει παιχνιδιάρης.**"
+        ]
+      },
+      "es-419": {
+        "titre": "La regla detrás de todo",
+        "paragraphes": [
+          "Sus pruebas no son ataques. Son invitaciones a seguir siendo tú.",
+          "**Un niño se pone a la defensiva.**\n**Un hombre sigue jugando.**"
+        ]
+      },
+      "it": {
+        "titre": "La regola dietro a tutto",
+        "paragraphes": [
+          "I suoi test non sono attacchi. Sono inviti a restare te stesso.",
+          "**Un ragazzino si difende.**\n**Un uomo resta giocoso.**"
+        ]
+      },
+      "hu": {
+        "titre": "A szabály mindezek mögött",
+        "paragraphes": [
+          "A tesztjei nem támadások. Meghívások arra, hogy önmagad maradj.",
+          "**A kisfiú védekezik.**\n**A férfi játékos marad.**"
+        ]
+      },
+      "sr": {
+        "titre": "Pravilo iza svega",
+        "paragraphes": [
+          "Njeni testovi nisu napadi. To su pozivi da ostaneš svoj.",
+          "**Dečak se brani.**\n**Muškarac ostaje razigran.**"
+        ]
+      },
+      "pt-BR": {
+        "titre": "A regra por trás de tudo",
+        "paragraphes": [
+          "Os testes dela não são ataques. São convites pra você continuar sendo você.",
+          "**O garoto fica na defensiva.**\n**O homem continua leve.**"
+        ]
+      },
+      "ro": {
+        "titre": "Regula din spatele tuturor",
+        "paragraphes": [
+          "Testele ei nu sunt atacuri. Sunt invitații să rămâi tu însuți.",
+          "**Băiatul se apără.**\n**Bărbatul rămâne jucăuș.**"
+        ]
+      },
+      "de": {
+        "titre": "Die Regel hinter allem",
+        "paragraphes": [
+          "Ihre Tests sind keine Angriffe. Sie sind Einladungen, du selbst zu bleiben.",
+          "**Ein Junge verteidigt sich.**\n**Ein Mann bleibt verspielt.**"
+        ]
+      },
+      "tr": {
+        "titre": "Hepsinin altındaki kural",
+        "paragraphes": [
+          "Testleri saldırı değil. Kendin kalman için davet.",
+          "**Çocuk savunmaya geçer.**\n**Adam oyunbaz kalır.**"
+        ]
+      },
+      "lv": {
+        "titre": "Noteikums aiz visa",
+        "paragraphes": [
+          "Viņas pārbaudes nav uzbrukumi. Tie ir aicinājumi palikt pašam.",
+          "**Puika aizstāvas.**\n**Vīrietis paliek rotaļīgs.**"
+        ]
+      },
+      "cs": {
+        "titre": "Pravidlo za tím vším",
+        "paragraphes": [
+          "Její testy nejsou útoky. Jsou to pozvánky, abys zůstal sám sebou.",
+          "**Kluk se brání.**\n**Chlap zůstává hravý.**"
+        ]
+      },
+      "sk": {
+        "titre": "Pravidlo za tým všetkým",
+        "paragraphes": [
+          "Jej testy nie sú útoky. Sú to pozvánky, aby si zostal sám sebou.",
+          "**Chlapec sa bráni.**\n**Muž zostáva hravý.**"
+        ]
+      },
+      "es": {
+        "titre": "La regla detrás de todo",
+        "paragraphes": [
+          "Sus pruebas no son ataques. Son invitaciones a seguir siendo tú.",
+          "**Un niño se pone a la defensiva.**\n**Un hombre sigue jugando.**"
+        ]
+      }
+    },
+    {
+      "type": "suivre",
+      "en": {
+        "gras": "Follow",
+        "suite": "what's next."
+      },
+      "el": {
+        "gras": "Ακολούθησε",
+        "milieu": " για να μη χάσεις",
+        "suite": "τι έρχεται μετά."
+      },
+      "es-419": {
+        "gras": "Sígueme",
+        "milieu": " para no perderte",
+        "suite": "lo que viene."
+      },
+      "it": {
+        "gras": "Seguimi",
+        "milieu": " per non perderti",
+        "suite": "il prossimo."
+      },
+      "hu": {
+        "gras": "Kövess,",
+        "milieu": " hogy ne maradj le",
+        "suite": "a következőről."
+      },
+      "sr": {
+        "gras": "Zaprati",
+        "milieu": " da ne propustiš",
+        "suite": "šta sledi."
+      },
+      "pt-BR": {
+        "gras": "Me siga",
+        "milieu": " para não perder",
+        "suite": "o que vem por aí."
+      },
+      "ro": {
+        "gras": "Urmărește-mă",
+        "milieu": " ca să nu ratezi",
+        "suite": "ce urmează."
+      },
+      "de": {
+        "gras": "Folge mir",
+        "milieu": ", damit du nichts",
+        "suite": "verpasst."
+      },
+      "tr": {
+        "gras": "Takip et,",
+        "milieu": " sıradakini",
+        "suite": "kaçırma."
+      },
+      "lv": {
+        "gras": "Seko,",
+        "milieu": " lai nepalaistu garām",
+        "suite": "nākamo."
+      },
+      "cs": {
+        "gras": "Sleduj mě,",
+        "milieu": " ať ti neuteče",
+        "suite": "další díl."
+      },
+      "sk": {
+        "gras": "Sleduj ma,",
+        "milieu": " nech ti neujde",
+        "suite": "ďalšia časť."
+      },
+      "es": {
+        "gras": "Sígueme",
+        "milieu": " para no perderte",
+        "suite": "lo que viene."
+      }
+    }
+  ]
+}

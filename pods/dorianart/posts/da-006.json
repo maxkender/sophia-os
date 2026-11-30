@@ -14,7 +14,13 @@
   "ro": "Icebergul hobby-urilor autiste care te fac mai deștept",
   "cs": "Ledovec autistických koníčků, které tě udělají chytřejším",
   "sr": "Santa leda autističnih hobija koji te čine pametnijim",
-  "el": "Το παγόβουνο των αυτιστικών χόμπι που σε κάνουν πιο έξυπνο"
+  "el": "Το παγόβουνο των αυτιστικών χόμπι που σε κάνουν πιο έξυπνο",
+  "it": "Iceberg degli hobby autistici (che ti rendono più intelligente)",
+  "de": "Eisberg der autistischen Hobbys (die dich klüger machen)",
+  "lv": "Aisbergs: autistu hobiji (kas padara gudrāku)",
+  "pt-BR": "Iceberg de hobbies autistas (que te deixam mais inteligente)",
+  "sk": "Ľadovec autistických koníčkov (ktoré ťa urobia múdrejším)",
+  "hr": "Santa leda autističnih hobija (koji te čine pametnijim)"
  },
  "legendes": {
   "en": "#autismtok #iceberg #hobbies #lockedin #selfimprovement",
@@ -24,7 +30,13 @@
   "ro": "#autism #hobby #iceberg #dezvoltarepersonala #lockedin",
   "cs": "#autismus #konicky #ledovec #seberozvoj #lockedin",
   "sr": "#autizam #hobi #santaleda #samorazvoj #lockedin",
-  "el": "#αυτισμός #χόμπι #παγόβουνο #αυτοβελτίωση #lockedin"
+  "el": "#αυτισμός #χόμπι #παγόβουνο #αυτοβελτίωση #lockedin",
+  "it": "#autismo #hobby #iceberg #crescitapersonale #lockedin",
+  "de": "#autismus #hobbys #eisberg #selbstverbesserung #lockedin",
+  "lv": "#autisms #hobiji #aisbergs #pašattīstība #lockedin",
+  "pt-BR": "#autismo #hobbies #iceberg #desenvolvimentopessoal #lockedin",
+  "sk": "#autizmus #konicky #ladovec #sebarozvoj #lockedin",
+  "hr": "#autizam #hobiji #santaleda #samorazvoj #lockedin"
  },
  "musique": {
   "titre": "оригинальный звук",
@@ -163,6 +175,36 @@
     "haut": "Παγόβουνο:",
     "bas": "αυτιστικά χόμπι",
     "note": "*που σε κάνουν πιο έξυπνο"
+   },
+   "it": {
+    "haut": "Iceberg degli",
+    "bas": "hobby autistici",
+    "note": "*che ti rendono più intelligente"
+   },
+   "de": {
+    "haut": "Eisberg der",
+    "bas": "autistischen Hobbys",
+    "note": "*die dich klüger machen"
+   },
+   "lv": {
+    "haut": "Aisbergs:",
+    "bas": "autistu hobiji",
+    "note": "*kas padara gudrāku"
+   },
+   "pt-BR": {
+    "haut": "Iceberg de",
+    "bas": "hobbies autistas",
+    "note": "*que te deixam mais inteligente"
+   },
+   "sk": {
+    "haut": "Ľadovec",
+    "bas": "autistických koníčkov",
+    "note": "*ktoré ťa urobia múdrejším"
+   },
+   "hr": {
+    "haut": "Santa leda",
+    "bas": "autističnih hobija",
+    "note": "*koji te čine pametnijim"
    }
   },
   {
@@ -670,6 +712,384 @@
      ]
     ],
     "question": "διαφωνείς;"
+   },
+   "it": {
+    "etages": [
+     [
+      {
+       "t": "scacchi",
+       "image": "images/objets/dame-echecs.png"
+      },
+      {
+       "t": "leggere i classici",
+       "image": "images/objets/lunettes.png"
+      },
+      {
+       "t": "geografia",
+       "image": "images/objets/carte-brodee.png"
+      },
+      {
+       "t": "mineralogia",
+       "image": "images/objets/pierre-lettre.png"
+      }
+     ],
+     [
+      {
+       "t": "biologia",
+       "image": "images/objets/microscope.png"
+      },
+      {
+       "t": "astronomia",
+       "image": "images/objets/astrolabe.png"
+      },
+      {
+       "t": "storia militare",
+       "image": "images/objets/epee.png"
+      },
+      {
+       "t": "numismatica",
+       "image": "images/objets/piece-monnaie.png"
+      }
+     ],
+     [
+      {
+       "t": "curiosità di museo (artura)",
+       "image": "artura"
+      },
+      {
+       "t": "filosofia",
+       "image": "images/objets/marc-aurele.png"
+      }
+     ],
+     [
+      {
+       "t": "egittologia",
+       "image": "images/objets/faucon.png"
+      }
+     ],
+     [
+      {
+       "t": "orologeria",
+       "image": "images/objets/horloge-astronomique.png"
+      }
+     ]
+    ],
+    "question": "non sei d'accordo?"
+   },
+   "de": {
+    "etages": [
+     [
+      {
+       "t": "Schach",
+       "image": "images/objets/dame-echecs.png"
+      },
+      {
+       "t": "Klassiker lesen",
+       "image": "images/objets/lunettes.png"
+      },
+      {
+       "t": "Geografie",
+       "image": "images/objets/carte-brodee.png"
+      },
+      {
+       "t": "Mineralogie",
+       "image": "images/objets/pierre-lettre.png"
+      }
+     ],
+     [
+      {
+       "t": "Biologie",
+       "image": "images/objets/microscope.png"
+      },
+      {
+       "t": "Astronomie",
+       "image": "images/objets/astrolabe.png"
+      },
+      {
+       "t": "alte Schlachten",
+       "image": "images/objets/epee.png"
+      },
+      {
+       "t": "Numismatik",
+       "image": "images/objets/piece-monnaie.png"
+      }
+     ],
+     [
+      {
+       "t": "Museen (artura)",
+       "image": "artura"
+      },
+      {
+       "t": "Philosophie",
+       "image": "images/objets/marc-aurele.png"
+      }
+     ],
+     [
+      {
+       "t": "Ägyptologie",
+       "image": "images/objets/faucon.png"
+      }
+     ],
+     [
+      {
+       "t": "Uhrmacherei",
+       "image": "images/objets/horloge-astronomique.png"
+      }
+     ]
+    ],
+    "question": "Einspruch?"
+   },
+   "lv": {
+    "etages": [
+     [
+      {
+       "t": "šahs",
+       "image": "images/objets/dame-echecs.png"
+      },
+      {
+       "t": "klasikas lasīšana",
+       "image": "images/objets/lunettes.png"
+      },
+      {
+       "t": "ģeogrāfija",
+       "image": "images/objets/carte-brodee.png"
+      },
+      {
+       "t": "mineraloģija",
+       "image": "images/objets/pierre-lettre.png"
+      }
+     ],
+     [
+      {
+       "t": "bioloģija",
+       "image": "images/objets/microscope.png"
+      },
+      {
+       "t": "astronomija",
+       "image": "images/objets/astrolabe.png"
+      },
+      {
+       "t": "militārā vēsture",
+       "image": "images/objets/epee.png"
+      },
+      {
+       "t": "numismātika",
+       "image": "images/objets/piece-monnaie.png"
+      }
+     ],
+     [
+      {
+       "t": "muzeju fakti (artura)",
+       "image": "artura"
+      },
+      {
+       "t": "filozofija",
+       "image": "images/objets/marc-aurele.png"
+      }
+     ],
+     [
+      {
+       "t": "ēģiptoloģija",
+       "image": "images/objets/faucon.png"
+      }
+     ],
+     [
+      {
+       "t": "pulksteņu meistarība",
+       "image": "images/objets/horloge-astronomique.png"
+      }
+     ]
+    ],
+    "question": "nepiekrīti?"
+   },
+   "pt-BR": {
+    "etages": [
+     [
+      {
+       "t": "xadrez",
+       "image": "images/objets/dame-echecs.png"
+      },
+      {
+       "t": "ler clássicos",
+       "image": "images/objets/lunettes.png"
+      },
+      {
+       "t": "geografia",
+       "image": "images/objets/carte-brodee.png"
+      },
+      {
+       "t": "mineralogia",
+       "image": "images/objets/pierre-lettre.png"
+      }
+     ],
+     [
+      {
+       "t": "biologia",
+       "image": "images/objets/microscope.png"
+      },
+      {
+       "t": "astronomia",
+       "image": "images/objets/astrolabe.png"
+      },
+      {
+       "t": "história militar",
+       "image": "images/objets/epee.png"
+      },
+      {
+       "t": "numismática",
+       "image": "images/objets/piece-monnaie.png"
+      }
+     ],
+     [
+      {
+       "t": "museus (artura)",
+       "image": "artura"
+      },
+      {
+       "t": "filosofia",
+       "image": "images/objets/marc-aurele.png"
+      }
+     ],
+     [
+      {
+       "t": "egiptologia",
+       "image": "images/objets/faucon.png"
+      }
+     ],
+     [
+      {
+       "t": "relojoaria",
+       "image": "images/objets/horloge-astronomique.png"
+      }
+     ]
+    ],
+    "question": "discorda?"
+   },
+   "sk": {
+    "etages": [
+     [
+      {
+       "t": "šach",
+       "image": "images/objets/dame-echecs.png"
+      },
+      {
+       "t": "čítanie klasiky",
+       "image": "images/objets/lunettes.png"
+      },
+      {
+       "t": "zemepis",
+       "image": "images/objets/carte-brodee.png"
+      },
+      {
+       "t": "mineralógia",
+       "image": "images/objets/pierre-lettre.png"
+      }
+     ],
+     [
+      {
+       "t": "biológia",
+       "image": "images/objets/microscope.png"
+      },
+      {
+       "t": "astronómia",
+       "image": "images/objets/astrolabe.png"
+      },
+      {
+       "t": "vojenské dejiny",
+       "image": "images/objets/epee.png"
+      },
+      {
+       "t": "numizmatika",
+       "image": "images/objets/piece-monnaie.png"
+      }
+     ],
+     [
+      {
+       "t": "múzejné fakty (artura)",
+       "image": "artura"
+      },
+      {
+       "t": "filozofia",
+       "image": "images/objets/marc-aurele.png"
+      }
+     ],
+     [
+      {
+       "t": "egyptológia",
+       "image": "images/objets/faucon.png"
+      }
+     ],
+     [
+      {
+       "t": "hodinárstvo",
+       "image": "images/objets/horloge-astronomique.png"
+      }
+     ]
+    ],
+    "question": "nesúhlasíš?"
+   },
+   "hr": {
+    "etages": [
+     [
+      {
+       "t": "šah",
+       "image": "images/objets/dame-echecs.png"
+      },
+      {
+       "t": "čitanje klasika",
+       "image": "images/objets/lunettes.png"
+      },
+      {
+       "t": "geografija",
+       "image": "images/objets/carte-brodee.png"
+      },
+      {
+       "t": "mineralogija",
+       "image": "images/objets/pierre-lettre.png"
+      }
+     ],
+     [
+      {
+       "t": "biologija",
+       "image": "images/objets/microscope.png"
+      },
+      {
+       "t": "astronomija",
+       "image": "images/objets/astrolabe.png"
+      },
+      {
+       "t": "vojna povijest",
+       "image": "images/objets/epee.png"
+      },
+      {
+       "t": "numizmatika",
+       "image": "images/objets/piece-monnaie.png"
+      }
+     ],
+     [
+      {
+       "t": "muzeji (artura)",
+       "image": "artura"
+      },
+      {
+       "t": "filozofija",
+       "image": "images/objets/marc-aurele.png"
+      }
+     ],
+     [
+      {
+       "t": "egiptologija",
+       "image": "images/objets/faucon.png"
+      }
+     ],
+     [
+      {
+       "t": "urarstvo",
+       "image": "images/objets/horloge-astronomique.png"
+      }
+     ]
+    ],
+    "question": "ne slažeš se?"
    }
   }
  ],

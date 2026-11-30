@@ -71,10 +71,10 @@ const MOTS_FEMME: ReadonlySet<string> = new Set(["women", "lady", "ladies", "her
 /**
  * Thème des MOTS du @ et de la bio : plus fin que `ThemeLabel`, qui règle aussi
  * le genre et la banque de photos de profil et ne doit donc pas bouger.
- * Un label d'études, de carrière, de psycho, de philo, de running ou d'art a
- * ses propres mots ; les autres gardent ceux de leur `ThemeLabel`.
+ * Un label d'études, de carrière, de psycho, de philo, de running, d'art ou
+ * de nutrition a ses propres mots ; les autres gardent ceux de leur `ThemeLabel`.
  */
-export type ThemeMots = ThemeLabel | "etude" | "carriere" | "psycho" | "philo" | "running" | "art";
+export type ThemeMots = ThemeLabel | "etude" | "carriere" | "psycho" | "philo" | "running" | "art" | "nutrition";
 
 /**
  * Les mots qui font d'un label un label de running (Atala). Mots ENTIERS du
@@ -105,6 +105,22 @@ export function estLabelArt(nomOuSlug: string | null | undefined): boolean {
   return normaliserLabel(nomOuSlug ?? "").split("_").some((mot) => MOTS_ART.has(mot));
 }
 
+/**
+ * Les mots qui font d'un label un label de nutrition et de forme (Calyra,
+ * 29/11). Mots ENTIERS du nom (`classic_female_fit`, `go_muscu_1`), jamais un
+ * morceau de mot : « outfits » ou « benefit » ne sont pas de la nutrition.
+ * Ni « gym » ni « food » : `male_gym` et `debloat_food_girl`, labels Atala
+ * d'avant, gardent leur identité.
+ */
+const MOTS_NUTRITION: ReadonlySet<string> = new Set([
+  "fit", "fitness", "nutrition", "muscu", "calorie", "calories", "protein", "proteine", "macros",
+  "mealprep", "calyra",
+]);
+
+export function estLabelNutrition(nomOuSlug: string | null | undefined): boolean {
+  return normaliserLabel(nomOuSlug ?? "").split("_").some((mot) => MOTS_NUTRITION.has(mot));
+}
+
 export function themeMotsDuLabel(nomOuSlug: string | null | undefined): ThemeMots {
   const s = normaliserLabel(nomOuSlug ?? "");
   // Le running passe avant tout : `clean_girl_run` garde le genre et la photo
@@ -120,6 +136,10 @@ export function themeMotsDuLabel(nomOuSlug: string | null | undefined): ThemeMot
   // garde son identité psycho. `art_girl` garde le genre et la photo de
   // profil de smart_girl, mais son @ et sa bio parlent d'art.
   if (estLabelArt(nomOuSlug)) return "art";
+  // La nutrition en dernier (29/11), comme l'art : `blond_male_fit` garde le
+  // genre et la photo de profil d'un label « male », mais son @ et sa bio
+  // parlent de salle et de bien manger, plus de discipline.
+  if (estLabelNutrition(nomOuSlug)) return "nutrition";
   return themeDuLabel(nomOuSlug);
 }
 
@@ -143,6 +163,7 @@ export const NICHE_PAR_THEME: Record<ThemeMots, string> = {
   philo: "philosophy",
   running: "running",
   art: "art",
+  nutrition: "fitness and healthy eating",
 };
 
 /** Sans label lisible : la niche d'un compte de culture générale. */

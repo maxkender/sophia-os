@@ -1,0 +1,741 @@
+{
+ "id": "mi-038",
+ "source": {
+  "url": "https://www.tiktok.com/@bdnf.milly/photo/7684514161577053471",
+  "vues": 310800,
+  "publie_le": "2026-09-24",
+  "accroche": "How to / Study / for 10+ / Hours"
+ },
+ "fond": "gris",
+ "type_bleo": "declinaison",
+ "parent_contenu_id": "23678c06-0d63-4265-a6dd-f75c9eba7546",
+ "musique": {
+  "titre": "original sound - glow 💯",
+  "url": "https://www.tiktok.com/music/original-sound-7605402756827941640"
+ },
+ "notes": "Déclinaison G2 de mi-025 « How to Train your Intelligence » (ligne 1 de la boîte du 30/11, passages es-419 2,5 k vues r 3,4) : même promesse, autres mots (« How to make yourself Smarter »), autres conseils que mi-001 et mi-025, autres images, autre fond, autre CTA. Slide Sophia (3) : une leçon chaque soir comme un entraînement, logo seul ; cta B. Faits vérifiés : la quantité de lecture prédit les connaissances générales même à capacités égales (Stanovich et Cunningham, Journal of Educational Psychology 1993) ; les scores de QI ont monté d'environ 3 points par décennie au XXe siècle dans de nombreux pays, effet Flynn (Flynn, Psychological Bulletin 1987) ; un travail complexe et exigeant entretient et améliore le fonctionnement intellectuel, y compris chez des travailleurs âgés (Schooler, Mulatu et Oates, Psychology and Aging 1999). 11 langues. Images : banque (irm-coronale, epines, tep), sans texte, aucune du parent.",
+ "titre": {
+  "en": "How to make yourself Smarter",
+  "fr": "Comment devenir plus intelligent",
+  "es": "Cómo volverte más inteligente",
+  "es-419": "Cómo volverte más inteligente",
+  "it": "Come diventare più intelligente",
+  "tr": "Nasıl daha zeki olursun",
+  "pt-BR": "Como ficar mais inteligente",
+  "sl": "Kako postati pametnejši",
+  "hr": "Kako postati pametniji",
+  "de": "Wie du klüger wirst",
+  "hu": "Hogyan legyél okosabb"
+ },
+ "legendes": {
+  "en": "intelligence responds to what you feed it #intelligence #iq #reading #brain #learning",
+  "fr": "l'intelligence répond à ce que tu lui donnes #intelligence #QI #lecture #cerveau #apprendre",
+  "es": "la inteligencia responde a lo que le das #inteligencia #CI #lectura #cerebro #aprender",
+  "es-419": "la inteligencia responde a lo que le das #inteligencia #CI #lectura #cerebro #aprender",
+  "it": "l'intelligenza risponde a ciò che le dai #intelligenza #QI #lettura #cervello #imparare",
+  "tr": "zekâ ona verdiğine yanıt verir #zeka #IQ #okuma #beyin #öğrenme",
+  "pt-BR": "a inteligência responde ao que você dá a ela #inteligencia #QI #leitura #cerebro #aprender",
+  "sl": "inteligenca se odziva na to, s čimer jo hraniš #inteligenca #IQ #branje #možgani #učenje",
+  "hr": "inteligencija odgovara na ono čime je hraniš #inteligencija #IQ #čitanje #mozak #učenje",
+  "de": "intelligenz reagiert auf das, womit du sie fütterst #intelligenz #IQ #lesen #gehirn #lernen",
+  "hu": "az intelligencia arra reagál, amivel táplálod #intelligencia #IQ #olvasás #agy #tanulás"
+ },
+ "slides": [
+  {
+   "type": "couverture",
+   "image": "images/irm-coronale.jpg",
+   "en": {
+    "lignes": [
+     {
+      "t": "How to make",
+      "taille": "petit"
+     },
+     {
+      "t": "Yourself",
+      "taille": "grand"
+     },
+     {
+      "t": "Smarter",
+      "taille": "grand"
+     }
+    ],
+    "image_apres": 2
+   },
+   "fr": {
+    "lignes": [
+     {
+      "t": "Comment",
+      "taille": "petit"
+     },
+     {
+      "t": "Devenir",
+      "taille": "grand"
+     },
+     {
+      "t": "plus Intelligent",
+      "taille": "grand"
+     }
+    ],
+    "image_apres": 2
+   },
+   "es": {
+    "lignes": [
+     {
+      "t": "Cómo",
+      "taille": "petit"
+     },
+     {
+      "t": "Volverte",
+      "taille": "grand"
+     },
+     {
+      "t": "más Inteligente",
+      "taille": "grand"
+     }
+    ],
+    "image_apres": 2
+   },
+   "es-419": {
+    "lignes": [
+     {
+      "t": "Cómo",
+      "taille": "petit"
+     },
+     {
+      "t": "Volverte",
+      "taille": "grand"
+     },
+     {
+      "t": "más Inteligente",
+      "taille": "grand"
+     }
+    ],
+    "image_apres": 2
+   },
+   "it": {
+    "lignes": [
+     {
+      "t": "Come",
+      "taille": "petit"
+     },
+     {
+      "t": "Diventare",
+      "taille": "grand"
+     },
+     {
+      "t": "più Intelligente",
+      "taille": "grand"
+     }
+    ],
+    "image_apres": 2
+   },
+   "tr": {
+    "lignes": [
+     {
+      "t": "Nasıl daha",
+      "taille": "petit"
+     },
+     {
+      "t": "Zeki",
+      "taille": "grand"
+     },
+     {
+      "t": "Olursun",
+      "taille": "grand"
+     }
+    ],
+    "image_apres": 2
+   },
+   "pt-BR": {
+    "lignes": [
+     {
+      "t": "Como",
+      "taille": "petit"
+     },
+     {
+      "t": "Ficar",
+      "taille": "grand"
+     },
+     {
+      "t": "mais Inteligente",
+      "taille": "grand"
+     }
+    ],
+    "image_apres": 2
+   },
+   "sl": {
+    "lignes": [
+     {
+      "t": "Kako",
+      "taille": "petit"
+     },
+     {
+      "t": "Postati",
+      "taille": "grand"
+     },
+     {
+      "t": "Pametnejši",
+      "taille": "grand"
+     }
+    ],
+    "image_apres": 2
+   },
+   "hr": {
+    "lignes": [
+     {
+      "t": "Kako",
+      "taille": "petit"
+     },
+     {
+      "t": "Postati",
+      "taille": "grand"
+     },
+     {
+      "t": "Pametniji",
+      "taille": "grand"
+     }
+    ],
+    "image_apres": 2
+   },
+   "de": {
+    "lignes": [
+     {
+      "t": "Wie du",
+      "taille": "petit"
+     },
+     {
+      "t": "Klüger",
+      "taille": "grand"
+     },
+     {
+      "t": "Wirst",
+      "taille": "grand"
+     }
+    ],
+    "image_apres": 2
+   },
+   "hu": {
+    "lignes": [
+     {
+      "t": "Hogyan",
+      "taille": "petit"
+     },
+     {
+      "t": "Legyél",
+      "taille": "grand"
+     },
+     {
+      "t": "Okosabb",
+      "taille": "grand"
+     }
+    ],
+    "image_apres": 2
+   }
+  },
+  {
+   "type": "contenu",
+   "en": {
+    "titre": "Read Much More",
+    "blocs": [
+     {
+      "p": "Reading is one of the strongest predictors of what you know. In one study, students who read more knew more about the world, even when compared with classmates of the same general ability."
+     },
+     {
+      "image": "images/epines.jpg"
+     },
+     {
+      "p": "Books give you facts, vocabulary and ways of reasoning you rarely meet in conversation. Twenty pages a day adds up to dozens of books a year."
+     }
+    ]
+   },
+   "fr": {
+    "titre": "Lis beaucoup plus",
+    "blocs": [
+     {
+      "p": "La lecture est l'un des meilleurs indicateurs de ce que l'on sait. Dans une étude, les élèves qui lisaient davantage connaissaient mieux le monde, même comparés à des camarades de même niveau général."
+     },
+     {
+      "image": "images/epines.jpg"
+     },
+     {
+      "p": "Les livres t'apportent des faits, du vocabulaire et des façons de raisonner qu'on croise rarement dans une conversation. Vingt pages par jour, c'est des dizaines de livres par an."
+     }
+    ]
+   },
+   "es": {
+    "titre": "Lee mucho más",
+    "blocs": [
+     {
+      "p": "La lectura es uno de los mejores indicadores de lo que sabes. En un estudio, los alumnos que leían más sabían más del mundo, incluso comparados con compañeros de la misma capacidad general."
+     },
+     {
+      "image": "images/epines.jpg"
+     },
+     {
+      "p": "Los libros te dan datos, vocabulario y formas de razonar que rara vez encuentras en una conversación. Veinte páginas al día suman decenas de libros al año."
+     }
+    ]
+   },
+   "es-419": {
+    "titre": "Lee mucho más",
+    "blocs": [
+     {
+      "p": "La lectura es uno de los mejores indicadores de lo que sabes. En un estudio, los alumnos que leían más sabían más del mundo, incluso comparados con compañeros con la misma capacidad general."
+     },
+     {
+      "image": "images/epines.jpg"
+     },
+     {
+      "p": "Los libros te dan datos, vocabulario y formas de razonar que casi nunca encuentras en una plática. Veinte páginas al día suman decenas de libros al año."
+     }
+    ]
+   },
+   "it": {
+    "titre": "Leggi molto di più",
+    "blocs": [
+     {
+      "p": "La lettura è uno dei migliori indicatori di ciò che sai. In uno studio, gli studenti che leggevano di più conoscevano meglio il mondo, anche rispetto a compagni con la stessa capacità generale."
+     },
+     {
+      "image": "images/epines.jpg"
+     },
+     {
+      "p": "I libri ti danno fatti, vocaboli e modi di ragionare che raramente incontri in una conversazione. Venti pagine al giorno fanno decine di libri l'anno."
+     }
+    ]
+   },
+   "tr": {
+    "titre": "Çok daha fazla oku",
+    "blocs": [
+     {
+      "p": "Okumak, ne bildiğinin en güçlü göstergelerinden biridir. Bir çalışmada daha çok okuyan öğrenciler, genel yetenekleri aynı olan sınıf arkadaşlarına kıyasla bile dünya hakkında daha çok şey biliyordu."
+     },
+     {
+      "image": "images/epines.jpg"
+     },
+     {
+      "p": "Kitaplar sana sohbette nadiren karşılaştığın bilgiler, kelimeler ve düşünme biçimleri verir. Günde yirmi sayfa, yılda onlarca kitap eder."
+     }
+    ]
+   },
+   "pt-BR": {
+    "titre": "Leia muito mais",
+    "blocs": [
+     {
+      "p": "A leitura é um dos maiores indicadores do que você sabe. Num estudo, os alunos que liam mais sabiam mais sobre o mundo, mesmo comparados a colegas com a mesma capacidade geral."
+     },
+     {
+      "image": "images/epines.jpg"
+     },
+     {
+      "p": "Livros dão fatos, vocabulário e jeitos de raciocinar que você raramente encontra numa conversa. Vinte páginas por dia viram dezenas de livros por ano."
+     }
+    ]
+   },
+   "sl": {
+    "titre": "Beri veliko več",
+    "blocs": [
+     {
+      "p": "Branje je eden najmočnejših napovednikov tega, kar veš. V eni raziskavi so učenci, ki so več brali, vedeli več o svetu, tudi v primerjavi s sošolci enakih splošnih sposobnosti."
+     },
+     {
+      "image": "images/epines.jpg"
+     },
+     {
+      "p": "Knjige ti dajo dejstva, besedišče in načine razmišljanja, ki jih v pogovoru redko srečaš. Dvajset strani na dan nanese na desetine knjig na leto."
+     }
+    ]
+   },
+   "hr": {
+    "titre": "Čitaj mnogo više",
+    "blocs": [
+     {
+      "p": "Čitanje je jedan od najjačih pokazatelja onoga što znaš. U jednom istraživanju učenici koji su više čitali znali su više o svijetu, čak i u usporedbi s vršnjacima istih općih sposobnosti."
+     },
+     {
+      "image": "images/epines.jpg"
+     },
+     {
+      "p": "Knjige ti daju činjenice, riječi i načine razmišljanja koje u razgovoru rijetko susrećeš. Dvadeset stranica dnevno znači desetke knjiga godišnje."
+     }
+    ]
+   },
+   "de": {
+    "titre": "Lies viel mehr",
+    "blocs": [
+     {
+      "p": "Lesen ist einer der stärksten Hinweise darauf, was du weißt. In einer Studie wussten Schüler, die mehr lasen, mehr über die Welt, selbst im Vergleich mit Mitschülern gleicher allgemeiner Fähigkeiten."
+     },
+     {
+      "image": "images/epines.jpg"
+     },
+     {
+      "p": "Bücher geben dir Fakten, Wörter und Denkweisen, die dir im Gespräch selten begegnen. Zwanzig Seiten am Tag ergeben Dutzende Bücher im Jahr."
+     }
+    ]
+   },
+   "hu": {
+    "titre": "Olvass sokkal többet",
+    "blocs": [
+     {
+      "p": "Az olvasás az egyik legerősebb előrejelzője annak, amit tudsz. Egy vizsgálatban a többet olvasó diákok többet tudtak a világról, még az azonos általános képességű osztálytársaikhoz képest is."
+     },
+     {
+      "image": "images/epines.jpg"
+     },
+     {
+      "p": "A könyvek olyan tényeket, szavakat és gondolkodásmódokat adnak, amelyekkel beszélgetésben ritkán találkozol. Napi húsz oldal évente tucatnyi könyvet jelent."
+     }
+    ]
+   }
+  },
+  {
+   "type": "contenu",
+   "sophia": true,
+   "en": {
+    "titre": "Feed Your Mind Every Night",
+    "blocs": [
+     {
+      "p": "Intelligence is not as fixed as people think. Across many countries, average IQ scores rose by about 3 points per decade during the 20th century, far too fast for genes to explain: schooling, nutrition and a more demanding world played a part."
+     },
+     {
+      "p": "Your environment shapes your mind, so make yours richer every evening, like a training session: one short lesson before bed."
+     },
+     {
+      "image": "sophia"
+     },
+     {
+      "p": "Sophia makes this easy: one short lesson a night, on a different subject each time."
+     }
+    ]
+   },
+   "fr": {
+    "titre": "Nourris ton esprit chaque soir",
+    "blocs": [
+     {
+      "p": "L'intelligence n'est pas aussi figée qu'on le croit. Dans de nombreux pays, les scores moyens de QI ont monté d'environ 3 points par décennie au XXe siècle, bien trop vite pour que les gènes l'expliquent : l'école, l'alimentation et un monde plus exigeant y ont joué."
+     },
+     {
+      "p": "Ton environnement façonne ton esprit : rends le tien plus riche chaque soir, comme une séance d'entraînement, avec une courte leçon avant de dormir."
+     },
+     {
+      "image": "sophia"
+     },
+     {
+      "p": "Sophia rend ça facile : une courte leçon par soir, sur un sujet différent à chaque fois."
+     }
+    ]
+   },
+   "es": {
+    "titre": "Alimenta tu mente cada noche",
+    "blocs": [
+     {
+      "p": "La inteligencia no es tan fija como se cree. En muchos países, las puntuaciones medias de CI subieron unos 3 puntos por década durante el siglo XX, demasiado rápido para que lo expliquen los genes: la escuela, la alimentación y un mundo más exigente influyeron."
+     },
+     {
+      "p": "Tu entorno moldea tu mente, así que hazlo más rico cada noche, como una sesión de entrenamiento: una lección corta antes de dormir."
+     },
+     {
+      "image": "sophia"
+     },
+     {
+      "p": "Sophia lo pone fácil: una lección corta por noche, cada vez sobre un tema distinto."
+     }
+    ]
+   },
+   "es-419": {
+    "titre": "Alimenta tu mente cada noche",
+    "blocs": [
+     {
+      "p": "La inteligencia no es tan fija como se piensa. En muchos países, los puntajes promedio de CI subieron unos 3 puntos por década durante el siglo XX, demasiado rápido para que lo expliquen los genes: la escuela, la alimentación y un mundo más exigente influyeron."
+     },
+     {
+      "p": "Tu entorno moldea tu mente, así que hazlo más rico cada noche, como una sesión de entrenamiento: una lección corta antes de dormir."
+     },
+     {
+      "image": "sophia"
+     },
+     {
+      "p": "Sophia lo hace fácil: una lección corta cada noche, sobre un tema diferente cada vez."
+     }
+    ]
+   },
+   "it": {
+    "titre": "Nutri la mente ogni sera",
+    "blocs": [
+     {
+      "p": "L'intelligenza non è così fissa come si crede. In molti paesi i punteggi medi del QI sono saliti di circa 3 punti per decennio nel Novecento, troppo in fretta perché lo spieghino i geni: scuola, alimentazione e un mondo più esigente hanno contato."
+     },
+     {
+      "p": "L'ambiente plasma la mente: rendi il tuo più ricco ogni sera, come un allenamento, con una breve lezione prima di dormire."
+     },
+     {
+      "image": "sophia"
+     },
+     {
+      "p": "Sophia lo rende facile: una breve lezione a sera, ogni volta su un argomento diverso."
+     }
+    ]
+   },
+   "tr": {
+    "titre": "Zihnini her akşam besle",
+    "blocs": [
+     {
+      "p": "Zekâ sanıldığı kadar sabit değildir. Birçok ülkede ortalama IQ puanları 20. yüzyıl boyunca on yılda yaklaşık 3 puan yükseldi; bu, genlerle açıklanamayacak kadar hızlıydı: okul, beslenme ve daha talepkâr bir dünya rol oynadı."
+     },
+     {
+      "p": "Çevren zihnini şekillendirir; o yüzden onu her akşam bir antrenman gibi zenginleştir: yatmadan önce kısa bir ders."
+     },
+     {
+      "image": "sophia"
+     },
+     {
+      "p": "Sophia bunu kolaylaştırıyor: her gece kısa bir ders, her seferinde farklı bir konuda."
+     }
+    ]
+   },
+   "pt-BR": {
+    "titre": "Alimente a mente toda noite",
+    "blocs": [
+     {
+      "p": "A inteligência não é tão fixa quanto se pensa. Em muitos países, as médias de QI subiram cerca de 3 pontos por década no século XX, rápido demais para os genes explicarem: escola, alimentação e um mundo mais exigente pesaram."
+     },
+     {
+      "p": "Seu ambiente molda sua mente, então deixe o seu mais rico toda noite, como um treino: uma lição curta antes de dormir."
+     },
+     {
+      "image": "sophia"
+     },
+     {
+      "p": "A Sophia facilita isso: uma lição curta por noite, cada vez sobre um assunto diferente."
+     }
+    ]
+   },
+   "sl": {
+    "titre": "Vsak večer nahrani um",
+    "blocs": [
+     {
+      "p": "Inteligenca ni tako nespremenljiva, kot mislimo. V mnogih državah so povprečni rezultati IQ v 20. stoletju rasli za približno 3 točke na desetletje, prehitro, da bi to pojasnili geni: vlogo so imeli šolanje, prehrana in zahtevnejši svet."
+     },
+     {
+      "p": "Okolje oblikuje um, zato svojega vsak večer obogati, kot trening: kratka lekcija pred spanjem."
+     },
+     {
+      "image": "sophia"
+     },
+     {
+      "p": "Sophia to olajša: ena kratka lekcija na večer, vsakič o drugi temi."
+     }
+    ]
+   },
+   "hr": {
+    "titre": "Svake večeri nahrani um",
+    "blocs": [
+     {
+      "p": "Inteligencija nije toliko nepromjenjiva koliko se misli. U mnogim su zemljama prosječni rezultati IQ-a u 20. stoljeću rasli za oko 3 boda po desetljeću, prebrzo da bi to objasnili geni: ulogu su imali škola, prehrana i zahtjevniji svijet."
+     },
+     {
+      "p": "Okruženje oblikuje um, zato svoje svake večeri obogati, kao trening: kratka lekcija prije spavanja."
+     },
+     {
+      "image": "sophia"
+     },
+     {
+      "p": "Sophia to olakšava: jedna kratka lekcija navečer, svaki put o drugoj temi."
+     }
+    ]
+   },
+   "de": {
+    "titre": "Füttere deinen Kopf jeden Abend",
+    "blocs": [
+     {
+      "p": "Intelligenz ist nicht so festgelegt, wie viele denken. In vielen Ländern stiegen die durchschnittlichen IQ-Werte im 20. Jahrhundert um etwa 3 Punkte pro Jahrzehnt, viel zu schnell, um es mit Genen zu erklären: Schule, Ernährung und eine anspruchsvollere Welt spielten mit."
+     },
+     {
+      "p": "Deine Umgebung formt deinen Kopf, also mach deine jeden Abend reicher, wie eine Trainingseinheit: eine kurze Lektion vor dem Schlafen."
+     },
+     {
+      "image": "sophia"
+     },
+     {
+      "p": "Sophia macht es leicht: eine kurze Lektion pro Abend, jedes Mal zu einem anderen Thema."
+     }
+    ]
+   },
+   "hu": {
+    "titre": "Tápláld az elméd minden este",
+    "blocs": [
+     {
+      "p": "Az intelligencia nem olyan rögzített, mint hisszük. Sok országban az átlagos IQ-pontszámok a 20. században évtizedenként nagyjából 3 ponttal nőttek, túl gyorsan ahhoz, hogy a gének megmagyarázzák: az iskola, a táplálkozás és egy igényesebb világ is szerepet játszott."
+     },
+     {
+      "p": "A környezeted formálja az elméd, ezért tedd gazdagabbá minden este, mint egy edzést: egy rövid lecke lefekvés előtt."
+     },
+     {
+      "image": "sophia"
+     },
+     {
+      "p": "A Sophia ezt könnyűvé teszi: egy rövid lecke esténként, mindig más témáról."
+     }
+    ]
+   }
+  },
+  {
+   "type": "contenu",
+   "en": {
+    "titre": "Choose Work That Makes You Think",
+    "blocs": [
+     {
+      "p": "Complex work keeps the mind sharp. A long-term study found that people whose jobs required independent thinking and judgement kept improving their intellectual functioning, even into their later working years."
+     },
+     {
+      "image": "images/tep.jpg"
+     },
+     {
+      "p": "If your days are routine, add a challenge on purpose: a hard project, a new responsibility, a problem nobody has solved for you."
+     }
+    ]
+   },
+   "fr": {
+    "titre": "Choisis un travail qui te fait réfléchir",
+    "blocs": [
+     {
+      "p": "Un travail complexe garde l'esprit vif. Une étude au long cours a montré que les personnes dont le métier demandait de réfléchir et de juger par elles-mêmes continuaient d'améliorer leur fonctionnement intellectuel, même en fin de carrière."
+     },
+     {
+      "image": "images/tep.jpg"
+     },
+     {
+      "p": "Si tes journées sont routinières, ajoute un défi exprès : un projet difficile, une nouvelle responsabilité, un problème que personne n'a résolu pour toi."
+     }
+    ]
+   },
+   "es": {
+    "titre": "Elige un trabajo que te haga pensar",
+    "blocs": [
+     {
+      "p": "Un trabajo complejo mantiene la mente aguda. Un estudio de largo plazo halló que las personas cuyo trabajo exigía pensar y decidir por sí mismas seguían mejorando su funcionamiento intelectual, incluso en sus últimos años de trabajo."
+     },
+     {
+      "image": "images/tep.jpg"
+     },
+     {
+      "p": "Si tus días son rutinarios, añade un reto a propósito: un proyecto difícil, una responsabilidad nueva, un problema que nadie ha resuelto por ti."
+     }
+    ]
+   },
+   "es-419": {
+    "titre": "Elige un trabajo que te haga pensar",
+    "blocs": [
+     {
+      "p": "Un trabajo complejo mantiene la mente afilada. Un estudio de largo plazo encontró que las personas cuyo trabajo exigía pensar y decidir por sí mismas seguían mejorando su funcionamiento intelectual, incluso en sus últimos años de trabajo."
+     },
+     {
+      "image": "images/tep.jpg"
+     },
+     {
+      "p": "Si tus días son rutinarios, agrega un reto a propósito: un proyecto difícil, una responsabilidad nueva, un problema que nadie resolvió por ti."
+     }
+    ]
+   },
+   "it": {
+    "titre": "Scegli un lavoro che ti fa pensare",
+    "blocs": [
+     {
+      "p": "Un lavoro complesso tiene la mente sveglia. Uno studio di lungo periodo ha trovato che chi aveva un lavoro che richiedeva di pensare e giudicare in autonomia continuava a migliorare il proprio funzionamento intellettuale, anche negli ultimi anni di lavoro."
+     },
+     {
+      "image": "images/tep.jpg"
+     },
+     {
+      "p": "Se le tue giornate sono abitudinarie, aggiungi apposta una sfida: un progetto difficile, una nuova responsabilità, un problema che nessuno ha risolto per te."
+     }
+    ]
+   },
+   "tr": {
+    "titre": "Seni düşündüren bir iş seç",
+    "blocs": [
+     {
+      "p": "Karmaşık işler zihni keskin tutar. Uzun süreli bir çalışma, işleri bağımsız düşünmeyi ve karar vermeyi gerektiren kişilerin, çalışma hayatlarının son yıllarında bile zihinsel işlevlerini geliştirmeye devam ettiğini buldu."
+     },
+     {
+      "image": "images/tep.jpg"
+     },
+     {
+      "p": "Günlerin rutinse bilerek bir zorluk ekle: zor bir proje, yeni bir sorumluluk, kimsenin senin yerine çözmediği bir problem."
+     }
+    ]
+   },
+   "pt-BR": {
+    "titre": "Escolha um trabalho que faça pensar",
+    "blocs": [
+     {
+      "p": "Trabalho complexo mantém a mente afiada. Um estudo de longo prazo mostrou que pessoas cujo trabalho exigia pensar e decidir por conta própria continuavam melhorando o funcionamento intelectual, mesmo nos últimos anos de carreira."
+     },
+     {
+      "image": "images/tep.jpg"
+     },
+     {
+      "p": "Se seus dias são rotineiros, acrescente um desafio de propósito: um projeto difícil, uma responsabilidade nova, um problema que ninguém resolveu por você."
+     }
+    ]
+   },
+   "sl": {
+    "titre": "Izberi delo, ki te sili k razmisleku",
+    "blocs": [
+     {
+      "p": "Zahtevno delo ohranja um oster. Dolgoročna raziskava je pokazala, da so ljudje, katerih delo je zahtevalo samostojno razmišljanje in presojo, svoje intelektualno delovanje izboljševali tudi v zadnjih letih delovne dobe."
+     },
+     {
+      "image": "images/tep.jpg"
+     },
+     {
+      "p": "Če so tvoji dnevi rutinski, namenoma dodaj izziv: težak projekt, novo odgovornost, problem, ki ga ni nihče rešil namesto tebe."
+     }
+    ]
+   },
+   "hr": {
+    "titre": "Odaberi posao koji te tjera na razmišljanje",
+    "blocs": [
+     {
+      "p": "Složen posao drži um oštrim. Dugoročno istraživanje pokazalo je da su ljudi čiji je posao tražio samostalno razmišljanje i prosudbu nastavili poboljšavati intelektualno funkcioniranje, čak i u posljednjim godinama rada."
+     },
+     {
+      "image": "images/tep.jpg"
+     },
+     {
+      "p": "Ako su ti dani rutinski, namjerno dodaj izazov: težak projekt, novu odgovornost, problem koji nitko nije riješio umjesto tebe."
+     }
+    ]
+   },
+   "de": {
+    "titre": "Wähl Arbeit, die dich fordert",
+    "blocs": [
+     {
+      "p": "Komplexe Arbeit hält den Kopf wach. Eine Langzeitstudie fand, dass Menschen, deren Beruf eigenständiges Denken und Urteilen verlangte, ihre geistige Leistungsfähigkeit weiter steigerten, sogar in ihren späten Berufsjahren."
+     },
+     {
+      "image": "images/tep.jpg"
+     },
+     {
+      "p": "Wenn deine Tage Routine sind, bau bewusst eine Herausforderung ein: ein schwieriges Projekt, eine neue Verantwortung, ein Problem, das niemand für dich gelöst hat."
+     }
+    ]
+   },
+   "hu": {
+    "titre": "Válassz gondolkodtató munkát",
+    "blocs": [
+     {
+      "p": "Az összetett munka frissen tartja az elmét. Egy hosszú távú vizsgálat szerint azok, akiknek a munkája önálló gondolkodást és ítélőképességet kívánt, tovább javították szellemi működésüket, még pályájuk utolsó éveiben is."
+     },
+     {
+      "image": "images/tep.jpg"
+     },
+     {
+      "p": "Ha a napjaid rutinszerűek, tudatosan tégy bele kihívást: egy nehéz projektet, egy új felelősséget, egy problémát, amelyet senki nem oldott meg helyetted."
+     }
+    ]
+   }
+  }
+ ]
+}

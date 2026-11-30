@@ -1,0 +1,57 @@
+{
+  "source_id": "cs-o254",
+  "type_bleo": "declinaison",
+  "parent_contenu_id": "d62c5231-a781-4758-8f8b-4e03a8159554",
+  "titre": "habits that made me the person everyone asks for notes #studytok #studytips #notes",
+  "musique_titre": "Dreamin'",
+  "musique_url": "https://www.tiktok.com/music/dreamin-6720081936129198081",
+  "inspirations": [
+    "d62c5231-a781-4758-8f8b-4e03a8159554"
+  ],
+  "notes": "Déclinaison G1 de d62c5231 (notre cs-o089), ligne 6 de la boîte, 2e déclinaison de la famille. Accroche du parent mot pour mot. Habitudes neuves, aucune du parent ni de cs-o089. Le label sert Sophia (20/11) : texte de base sans appli, une seule slide avec texte_sophia (« a micro-learning app like the Sophia app », culture générale, jamais de révision), sur un item de pause ou d'habitude, sur une photo sans personne. Images de toute la banque, son alterné.",
+  "slides": [
+    {
+      "position": 1,
+      "media_id": "e7be466d",
+      "texte_overlay": "habits that made me the person\neveryone asks for notes",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/1.jpg"
+    },
+    {
+      "position": 2,
+      "media_id": "25c53c2a",
+      "texte_overlay": "a title for every part.\nyou can skim my notes in 30 seconds.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/2.jpg"
+    },
+    {
+      "position": 3,
+      "media_id": "73b0bb0b",
+      "texte_overlay": "i number the steps of every method.\n1, 2, 3. no guessing.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/3.jpg"
+    },
+    {
+      "position": 4,
+      "media_id": "8ae434c4",
+      "texte_overlay": "i copy the teacher's examples in full.\nthat's what everyone forgets.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/4.jpg"
+    },
+    {
+      "position": 5,
+      "media_id": "cefb9420",
+      "texte_overlay": "i leave space at the bottom of each page.\nfor what i understood later.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/5.jpg"
+    },
+    {
+      "position": 6,
+      "media_id": "78841420",
+      "texte_overlay": "i add one small \"did you know\" per lesson.\npeople love those.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/6.jpg",
+      "texte_sophia": "i add one small \"did you know\" per lesson,\nfrom a micro-learning app like the Sophia app.\npeople love those."
+    },
+    {
+      "position": 7,
+      "media_id": "4d8617b1",
+      "texte_overlay": "i share them gladly.\nexplaining them helps me too.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/7.jpg"
+    }
+  ]
+}

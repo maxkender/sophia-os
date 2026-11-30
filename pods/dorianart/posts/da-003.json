@@ -14,7 +14,13 @@
   "ro": "Icebergul hobby-urilor ADHD (*actualizare la cerere)",
   "cs": "Ledovec ADHD koníčků (*aktualizace na přání)",
   "sr": "Santa leda ADHD hobija (*ažurirano na zahtev)",
-  "el": "Το παγόβουνο των χόμπι ΔΕΠΥ (*ενημέρωση κατόπιν αιτήματος)"
+  "el": "Το παγόβουνο των χόμπι ΔΕΠΥ (*ενημέρωση κατόπιν αιτήματος)",
+  "it": "Iceberg degli hobby ADHD (aggiornamento richiesto)",
+  "de": "Eisberg der ADHS-Hobbys (auf Wunsch aktualisiert)",
+  "lv": "Aisbergs: ADHD hobiji (atjaunots pēc pieprasījuma)",
+  "pt-BR": "Iceberg de hobbies TDAH (atualização pedida)",
+  "sk": "Ľadovec ADHD koníčkov (aktualizácia na želanie)",
+  "hr": "Santa leda ADHD hobija (ažurirano na zahtjev)"
  },
  "legendes": {
   "en": "y'all asked for it \n\n#iceberg #selfimprovement #hobbies #adhdtiktok #lockedin",
@@ -24,7 +30,13 @@
   "ro": "voi ați cerut \n\n#iceberg #dezvoltarepersonala #hobby #adhd #lockedin",
   "cs": "chtěli jste to \n\n#ledovec #seberozvoj #konicky #adhd #lockedin",
   "sr": "tražili ste \n\n#santaleda #samorazvoj #hobi #adhd #lockedin",
-  "el": "το ζητήσατε \n\n#παγόβουνο #αυτοβελτίωση #χόμπι #δεπυ #lockedin"
+  "el": "το ζητήσατε \n\n#παγόβουνο #αυτοβελτίωση #χόμπι #δεπυ #lockedin",
+  "it": "l'avete chiesto voi \n\n#adhd #hobby #iceberg #crescitapersonale #lockedin",
+  "de": "ihr habt es gewollt \n\n#adhs #hobbys #eisberg #selbstverbesserung #lockedin",
+  "lv": "jūs to prasījāt \n\n#adhd #hobiji #aisbergs #pašattīstība #lockedin",
+  "pt-BR": "vocês pediram \n\n#tdah #hobbies #iceberg #desenvolvimentopessoal #lockedin",
+  "sk": "chceli ste to \n\n#adhd #konicky #ladovec #sebarozvoj #lockedin",
+  "hr": "tražili ste \n\n#adhd #hobiji #santaleda #samorazvoj #lockedin"
  },
  "musique": {
   "titre": "Retake (Slowed)",
@@ -163,6 +175,36 @@
     "haut": "Παγόβουνο:",
     "bas": "χόμπι ΔΕΠΥ",
     "note": "*ενημέρωση κατόπιν αιτήματος"
+   },
+   "it": {
+    "haut": "Iceberg degli",
+    "bas": "hobby ADHD",
+    "note": "*aggiornamento richiesto"
+   },
+   "de": {
+    "haut": "Eisberg der",
+    "bas": "ADHS-Hobbys",
+    "note": "*auf Wunsch aktualisiert"
+   },
+   "lv": {
+    "haut": "Aisbergs:",
+    "bas": "ADHD hobiji",
+    "note": "*atjaunots pēc pieprasījuma"
+   },
+   "pt-BR": {
+    "haut": "Iceberg de",
+    "bas": "hobbies TDAH",
+    "note": "*atualização pedida"
+   },
+   "sk": {
+    "haut": "Ľadovec",
+    "bas": "ADHD koníčkov",
+    "note": "*aktualizácia na želanie"
+   },
+   "hr": {
+    "haut": "Santa leda",
+    "bas": "ADHD hobija",
+    "note": "*ažurirano na zahtjev"
    }
   },
   {
@@ -670,6 +712,384 @@
      ]
     ],
     "question": "διαφωνείς;"
+   },
+   "it": {
+    "etages": [
+     [
+      {
+       "t": "suonare la chitarra",
+       "image": "images/objets/guitare.png"
+      },
+      {
+       "t": "ceramica",
+       "image": "images/objets/cruche.png"
+      },
+      {
+       "t": "ricamo",
+       "image": "images/objets/abecedaire.png"
+      },
+      {
+       "t": "intrecciare cesti",
+       "image": "images/objets/panier.png"
+      }
+     ],
+     [
+      {
+       "t": "camera oscura",
+       "image": "images/objets/chambre-noire.png"
+      },
+      {
+       "t": "cornamusa",
+       "image": "images/objets/cornemuse.png"
+      },
+      {
+       "t": "creare profumi",
+       "image": "images/objets/flacon-parfum.png"
+      },
+      {
+       "t": "cucito",
+       "image": "images/objets/de-a-coudre.png"
+      }
+     ],
+     [
+      {
+       "t": "curiosità di museo (artura)",
+       "image": "artura"
+      },
+      {
+       "t": "araldica",
+       "image": "images/objets/bouclier.png"
+      }
+     ],
+     [
+      {
+       "t": "meteorologia",
+       "image": "images/objets/barometre.png"
+      }
+     ],
+     [
+      {
+       "t": "storia dei samurai",
+       "image": "images/objets/masque-armure.png"
+      }
+     ]
+    ],
+    "question": "non sei d'accordo?"
+   },
+   "de": {
+    "etages": [
+     [
+      {
+       "t": "Gitarre spielen",
+       "image": "images/objets/guitare.png"
+      },
+      {
+       "t": "Töpfern",
+       "image": "images/objets/cruche.png"
+      },
+      {
+       "t": "Sticken",
+       "image": "images/objets/abecedaire.png"
+      },
+      {
+       "t": "Korbflechten",
+       "image": "images/objets/panier.png"
+      }
+     ],
+     [
+      {
+       "t": "Camera obscura",
+       "image": "images/objets/chambre-noire.png"
+      },
+      {
+       "t": "Dudelsack",
+       "image": "images/objets/cornemuse.png"
+      },
+      {
+       "t": "Parfüm herstellen",
+       "image": "images/objets/flacon-parfum.png"
+      },
+      {
+       "t": "Nähen",
+       "image": "images/objets/de-a-coudre.png"
+      }
+     ],
+     [
+      {
+       "t": "Museen (artura)",
+       "image": "artura"
+      },
+      {
+       "t": "Heraldik",
+       "image": "images/objets/bouclier.png"
+      }
+     ],
+     [
+      {
+       "t": "Wetterkunde",
+       "image": "images/objets/barometre.png"
+      }
+     ],
+     [
+      {
+       "t": "die Samurai",
+       "image": "images/objets/masque-armure.png"
+      }
+     ]
+    ],
+    "question": "Einspruch?"
+   },
+   "lv": {
+    "etages": [
+     [
+      {
+       "t": "ģitāras spēle",
+       "image": "images/objets/guitare.png"
+      },
+      {
+       "t": "podniecība",
+       "image": "images/objets/cruche.png"
+      },
+      {
+       "t": "izšūšana",
+       "image": "images/objets/abecedaire.png"
+      },
+      {
+       "t": "grozu pīšana",
+       "image": "images/objets/panier.png"
+      }
+     ],
+     [
+      {
+       "t": "camera obscura",
+       "image": "images/objets/chambre-noire.png"
+      },
+      {
+       "t": "dūdas",
+       "image": "images/objets/cornemuse.png"
+      },
+      {
+       "t": "smaržu darīšana",
+       "image": "images/objets/flacon-parfum.png"
+      },
+      {
+       "t": "šūšana",
+       "image": "images/objets/de-a-coudre.png"
+      }
+     ],
+     [
+      {
+       "t": "muzeju fakti (artura)",
+       "image": "artura"
+      },
+      {
+       "t": "heraldika",
+       "image": "images/objets/bouclier.png"
+      }
+     ],
+     [
+      {
+       "t": "meteoroloģija",
+       "image": "images/objets/barometre.png"
+      }
+     ],
+     [
+      {
+       "t": "samuraju vēsture",
+       "image": "images/objets/masque-armure.png"
+      }
+     ]
+    ],
+    "question": "nepiekrīti?"
+   },
+   "pt-BR": {
+    "etages": [
+     [
+      {
+       "t": "tocar violão",
+       "image": "images/objets/guitare.png"
+      },
+      {
+       "t": "cerâmica",
+       "image": "images/objets/cruche.png"
+      },
+      {
+       "t": "bordado",
+       "image": "images/objets/abecedaire.png"
+      },
+      {
+       "t": "cestaria",
+       "image": "images/objets/panier.png"
+      }
+     ],
+     [
+      {
+       "t": "câmara escura",
+       "image": "images/objets/chambre-noire.png"
+      },
+      {
+       "t": "gaita de foles",
+       "image": "images/objets/cornemuse.png"
+      },
+      {
+       "t": "fazer perfumes",
+       "image": "images/objets/flacon-parfum.png"
+      },
+      {
+       "t": "costura",
+       "image": "images/objets/de-a-coudre.png"
+      }
+     ],
+     [
+      {
+       "t": "museus (artura)",
+       "image": "artura"
+      },
+      {
+       "t": "heráldica",
+       "image": "images/objets/bouclier.png"
+      }
+     ],
+     [
+      {
+       "t": "meteorologia",
+       "image": "images/objets/barometre.png"
+      }
+     ],
+     [
+      {
+       "t": "história samurai",
+       "image": "images/objets/masque-armure.png"
+      }
+     ]
+    ],
+    "question": "discorda?"
+   },
+   "sk": {
+    "etages": [
+     [
+      {
+       "t": "hra na gitaru",
+       "image": "images/objets/guitare.png"
+      },
+      {
+       "t": "hrnčiarstvo",
+       "image": "images/objets/cruche.png"
+      },
+      {
+       "t": "vyšívanie",
+       "image": "images/objets/abecedaire.png"
+      },
+      {
+       "t": "pletenie košíkov",
+       "image": "images/objets/panier.png"
+      }
+     ],
+     [
+      {
+       "t": "camera obscura",
+       "image": "images/objets/chambre-noire.png"
+      },
+      {
+       "t": "gajdy",
+       "image": "images/objets/cornemuse.png"
+      },
+      {
+       "t": "výroba parfumov",
+       "image": "images/objets/flacon-parfum.png"
+      },
+      {
+       "t": "šitie",
+       "image": "images/objets/de-a-coudre.png"
+      }
+     ],
+     [
+      {
+       "t": "múzejné fakty (artura)",
+       "image": "artura"
+      },
+      {
+       "t": "heraldika",
+       "image": "images/objets/bouclier.png"
+      }
+     ],
+     [
+      {
+       "t": "meteorológia",
+       "image": "images/objets/barometre.png"
+      }
+     ],
+     [
+      {
+       "t": "dejiny samurajov",
+       "image": "images/objets/masque-armure.png"
+      }
+     ]
+    ],
+    "question": "nesúhlasíš?"
+   },
+   "hr": {
+    "etages": [
+     [
+      {
+       "t": "sviranje gitare",
+       "image": "images/objets/guitare.png"
+      },
+      {
+       "t": "lončarstvo",
+       "image": "images/objets/cruche.png"
+      },
+      {
+       "t": "vez",
+       "image": "images/objets/abecedaire.png"
+      },
+      {
+       "t": "pletenje košara",
+       "image": "images/objets/panier.png"
+      }
+     ],
+     [
+      {
+       "t": "camera obscura",
+       "image": "images/objets/chambre-noire.png"
+      },
+      {
+       "t": "gajde",
+       "image": "images/objets/cornemuse.png"
+      },
+      {
+       "t": "izrada parfema",
+       "image": "images/objets/flacon-parfum.png"
+      },
+      {
+       "t": "šivanje",
+       "image": "images/objets/de-a-coudre.png"
+      }
+     ],
+     [
+      {
+       "t": "muzeji (artura)",
+       "image": "artura"
+      },
+      {
+       "t": "heraldika",
+       "image": "images/objets/bouclier.png"
+      }
+     ],
+     [
+      {
+       "t": "meteorologija",
+       "image": "images/objets/barometre.png"
+      }
+     ],
+     [
+      {
+       "t": "povijest samuraja",
+       "image": "images/objets/masque-armure.png"
+      }
+     ]
+    ],
+    "question": "ne slažeš se?"
    }
   }
  ]

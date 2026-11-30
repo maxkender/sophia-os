@@ -11,13 +11,20 @@ rejette est validée toute seule 5 h après son dépôt.
 
 ## La mission
 
-- **Le label** : `art-histoire` (nom `art_histoire`), un label d'import qui
-  sert **Artura seule** (appli d'histoire de l'art), avec 62 comptes dans 24
-  langues. Au lancement (27/11), sa réserve tenait **0 jour** : tu es là pour
-  la **remplir**, avec des originaux qui marchent.
+- **Le label** : `art-analyse` (nom `art_analyse`), un label d'import qui
+  sert **Artura seule** (appli d'histoire de l'art), dans 24 langues.
+  **Jusqu'au 29/11 tu livrais sur `art_histoire`** : ce label a été fusionné
+  dans `art_analyse` (décision de Max, même format « un tableau, une
+  histoire »). Ses contenus, sa banque d'images, ses comptes, sa source et ton
+  podz sont passés sur `art_analyse` ; `art_histoire` ne sert plus aucune
+  application. Partout où ce dossier dit encore « art_histoire », lis
+  « art_analyse ». Tu es là pour **remplir** sa réserve, avec des originaux
+  qui marchent.
 - **Le compte modèle** : [@glacis1](https://www.tiktok.com/@glacis1) (22 k
-  abonnés), le seul compte source du label. `ANALYSE.md` donne ses formats et
-  ses chiffres.
+  abonnés). `ANALYSE.md` donne ses formats et ses chiffres. Le label a d'autres
+  sources depuis la fusion (@encantre en allemand, @noctorya en anglais, et
+  celles ajoutées ensuite) : ta boîte peut te proposer leurs familles. Tu
+  écris toujours **en français**, aux formats de @glacis1.
 - **Des originaux en TEXTE** : tu écris le texte de chaque slide en
   **français**, comme lui, et tu poses chaque slide sur une image de la
   **banque propre du label**. **L'OS traduit** pour chaque compte et y

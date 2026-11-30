@@ -14,7 +14,13 @@
   "ro": "Icebergul hobby-urilor autiste",
   "cs": "Ledovec autistických koníčků",
   "sr": "Santa leda autističnih hobija",
-  "el": "Το παγόβουνο των αυτιστικών χόμπι"
+  "el": "Το παγόβουνο των αυτιστικών χόμπι",
+  "it": "Iceberg degli hobby autistici",
+  "de": "Eisberg der autistischen Hobbys",
+  "lv": "Aisbergs: autistu hobiji",
+  "pt-BR": "Iceberg de hobbies autistas",
+  "sk": "Ľadovec autistických koníčkov",
+  "hr": "Santa leda autističnih hobija"
  },
  "legendes": {
   "en": "#autismtok #iceberg #hobbies #lockedin #selfimprovement",
@@ -24,7 +30,13 @@
   "ro": "#autism #hobby #iceberg #dezvoltarepersonala #lockedin",
   "cs": "#autismus #konicky #ledovec #seberozvoj #lockedin",
   "sr": "#autizam #hobi #santaleda #samorazvoj #lockedin",
-  "el": "#αυτισμός #χόμπι #παγόβουνο #αυτοβελτίωση #lockedin"
+  "el": "#αυτισμός #χόμπι #παγόβουνο #αυτοβελτίωση #lockedin",
+  "it": "#autismo #hobby #iceberg #crescitapersonale #lockedin",
+  "de": "#autismus #hobbys #eisberg #selbstverbesserung #lockedin",
+  "lv": "#autisms #hobiji #aisbergs #pašattīstība #lockedin",
+  "pt-BR": "#autismo #hobbies #iceberg #desenvolvimentopessoal #lockedin",
+  "sk": "#autizmus #konicky #ladovec #sebarozvoj #lockedin",
+  "hr": "#autizam #hobiji #santaleda #samorazvoj #lockedin"
  },
  "musique": {
   "titre": "оригинальный звук",
@@ -179,6 +191,30 @@
    "el": {
     "haut": "Παγόβουνο:",
     "bas": "αυτιστικά χόμπι"
+   },
+   "it": {
+    "haut": "Iceberg degli",
+    "bas": "hobby autistici"
+   },
+   "de": {
+    "haut": "Eisberg der",
+    "bas": "autistischen Hobbys"
+   },
+   "lv": {
+    "haut": "Aisbergs:",
+    "bas": "autistu hobiji"
+   },
+   "pt-BR": {
+    "haut": "Iceberg de",
+    "bas": "hobbies autistas"
+   },
+   "sk": {
+    "haut": "Ľadovec",
+    "bas": "autistických koníčkov"
+   },
+   "hr": {
+    "haut": "Santa leda",
+    "bas": "autističnih hobija"
    }
   },
   {
@@ -782,6 +818,456 @@
      ]
     ],
     "question": "διαφωνείς;"
+   },
+   "it": {
+    "etages": [
+     [
+      {
+       "t": "suonare il piano",
+       "image": "images/objets/piano-carre.png"
+      },
+      {
+       "t": "collezionare monete",
+       "image": "images/objets/piece-monnaie.png"
+      },
+      {
+       "t": "imparare l'arpa",
+       "image": "images/objets/harpe-pedale.png"
+      },
+      {
+       "t": "anfibi",
+       "image": "images/objets/grenouille.png"
+      }
+     ],
+     [
+      {
+       "t": "microscopia",
+       "image": "images/objets/microscope.png"
+      },
+      {
+       "t": "cartografia",
+       "image": "images/objets/carte-brodee.png"
+      },
+      {
+       "t": "meridiane",
+       "image": "images/objets/cadran-solaire.png"
+      },
+      {
+       "t": "carte antiche",
+       "image": "images/objets/carte-a-jouer.png"
+      }
+     ],
+     [
+      {
+       "t": "quadro del giorno (artura)",
+       "image": "artura"
+      },
+      {
+       "t": "stampe ukiyo-e",
+       "image": "images/objets/cerf-volant.png"
+      },
+      {
+       "t": "scherma storica",
+       "image": "images/objets/epee.png"
+      }
+     ],
+     [
+      {
+       "t": "entomologia",
+       "image": "images/objets/insectes.png"
+      },
+      {
+       "t": "filosofia stoica",
+       "image": "images/objets/marc-aurele.png"
+      },
+      {
+       "t": "manoscritti miniati",
+       "image": "images/objets/manuscrit.png"
+      }
+     ],
+     [
+      {
+       "t": "leggere enciclopedie",
+       "image": "images/objets/encyclopedie.png"
+      }
+     ]
+    ],
+    "question": "non sei d'accordo?"
+   },
+   "de": {
+    "etages": [
+     [
+      {
+       "t": "Klavier spielen",
+       "image": "images/objets/piano-carre.png"
+      },
+      {
+       "t": "Münzen sammeln",
+       "image": "images/objets/piece-monnaie.png"
+      },
+      {
+       "t": "Harfe lernen",
+       "image": "images/objets/harpe-pedale.png"
+      },
+      {
+       "t": "Amphibien",
+       "image": "images/objets/grenouille.png"
+      }
+     ],
+     [
+      {
+       "t": "Mikroskopie",
+       "image": "images/objets/microscope.png"
+      },
+      {
+       "t": "Kartografie",
+       "image": "images/objets/carte-brodee.png"
+      },
+      {
+       "t": "Sonnenuhren",
+       "image": "images/objets/cadran-solaire.png"
+      },
+      {
+       "t": "alte Spielkarten",
+       "image": "images/objets/carte-a-jouer.png"
+      }
+     ],
+     [
+      {
+       "t": "ein Bild am Tag (artura)",
+       "image": "artura"
+      },
+      {
+       "t": "Ukiyo-e Drucke",
+       "image": "images/objets/cerf-volant.png"
+      },
+      {
+       "t": "historisches Fechten",
+       "image": "images/objets/epee.png"
+      }
+     ],
+     [
+      {
+       "t": "Insektenkunde",
+       "image": "images/objets/insectes.png"
+      },
+      {
+       "t": "Stoizismus",
+       "image": "images/objets/marc-aurele.png"
+      },
+      {
+       "t": "Buchmalerei",
+       "image": "images/objets/manuscrit.png"
+      }
+     ],
+     [
+      {
+       "t": "Lexika lesen",
+       "image": "images/objets/encyclopedie.png"
+      }
+     ]
+    ],
+    "question": "Einspruch?"
+   },
+   "lv": {
+    "etages": [
+     [
+      {
+       "t": "klavierspēle",
+       "image": "images/objets/piano-carre.png"
+      },
+      {
+       "t": "monētu vākšana",
+       "image": "images/objets/piece-monnaie.png"
+      },
+      {
+       "t": "mācīties arfu",
+       "image": "images/objets/harpe-pedale.png"
+      },
+      {
+       "t": "abinieki",
+       "image": "images/objets/grenouille.png"
+      }
+     ],
+     [
+      {
+       "t": "mikroskopija",
+       "image": "images/objets/microscope.png"
+      },
+      {
+       "t": "kartogrāfija",
+       "image": "images/objets/carte-brodee.png"
+      },
+      {
+       "t": "saules pulksteņi",
+       "image": "images/objets/cadran-solaire.png"
+      },
+      {
+       "t": "vecas spēļu kārtis",
+       "image": "images/objets/carte-a-jouer.png"
+      }
+     ],
+     [
+      {
+       "t": "glezna dienā (artura)",
+       "image": "artura"
+      },
+      {
+       "t": "ukiyo-e grafikas",
+       "image": "images/objets/cerf-volant.png"
+      },
+      {
+       "t": "vēsturiskā paukošana",
+       "image": "images/objets/epee.png"
+      }
+     ],
+     [
+      {
+       "t": "entomoloģija",
+       "image": "images/objets/insectes.png"
+      },
+      {
+       "t": "stoiķu filozofija",
+       "image": "images/objets/marc-aurele.png"
+      },
+      {
+       "t": "iluminēti manuskripti",
+       "image": "images/objets/manuscrit.png"
+      }
+     ],
+     [
+      {
+       "t": "enciklopēdiju lasīšana",
+       "image": "images/objets/encyclopedie.png"
+      }
+     ]
+    ],
+    "question": "nepiekrīti?"
+   },
+   "pt-BR": {
+    "etages": [
+     [
+      {
+       "t": "tocar piano",
+       "image": "images/objets/piano-carre.png"
+      },
+      {
+       "t": "colecionar moedas",
+       "image": "images/objets/piece-monnaie.png"
+      },
+      {
+       "t": "aprender harpa",
+       "image": "images/objets/harpe-pedale.png"
+      },
+      {
+       "t": "anfíbios",
+       "image": "images/objets/grenouille.png"
+      }
+     ],
+     [
+      {
+       "t": "microscopia",
+       "image": "images/objets/microscope.png"
+      },
+      {
+       "t": "cartografia",
+       "image": "images/objets/carte-brodee.png"
+      },
+      {
+       "t": "relógios de sol",
+       "image": "images/objets/cadran-solaire.png"
+      },
+      {
+       "t": "baralhos antigos",
+       "image": "images/objets/carte-a-jouer.png"
+      }
+     ],
+     [
+      {
+       "t": "pintura do dia (artura)",
+       "image": "artura"
+      },
+      {
+       "t": "gravuras ukiyo-e",
+       "image": "images/objets/cerf-volant.png"
+      },
+      {
+       "t": "esgrima histórica",
+       "image": "images/objets/epee.png"
+      }
+     ],
+     [
+      {
+       "t": "entomologia",
+       "image": "images/objets/insectes.png"
+      },
+      {
+       "t": "filosofia estoica",
+       "image": "images/objets/marc-aurele.png"
+      },
+      {
+       "t": "manuscritos iluminados",
+       "image": "images/objets/manuscrit.png"
+      }
+     ],
+     [
+      {
+       "t": "ler enciclopédias",
+       "image": "images/objets/encyclopedie.png"
+      }
+     ]
+    ],
+    "question": "discorda?"
+   },
+   "sk": {
+    "etages": [
+     [
+      {
+       "t": "hra na klavír",
+       "image": "images/objets/piano-carre.png"
+      },
+      {
+       "t": "zbieranie mincí",
+       "image": "images/objets/piece-monnaie.png"
+      },
+      {
+       "t": "hra na harfu",
+       "image": "images/objets/harpe-pedale.png"
+      },
+      {
+       "t": "obojživelníky",
+       "image": "images/objets/grenouille.png"
+      }
+     ],
+     [
+      {
+       "t": "mikroskopia",
+       "image": "images/objets/microscope.png"
+      },
+      {
+       "t": "kartografia",
+       "image": "images/objets/carte-brodee.png"
+      },
+      {
+       "t": "slnečné hodiny",
+       "image": "images/objets/cadran-solaire.png"
+      },
+      {
+       "t": "staré hracie karty",
+       "image": "images/objets/carte-a-jouer.png"
+      }
+     ],
+     [
+      {
+       "t": "obraz denne (artura)",
+       "image": "artura"
+      },
+      {
+       "t": "drevoryty ukiyo-e",
+       "image": "images/objets/cerf-volant.png"
+      },
+      {
+       "t": "historický šerm",
+       "image": "images/objets/epee.png"
+      }
+     ],
+     [
+      {
+       "t": "entomológia",
+       "image": "images/objets/insectes.png"
+      },
+      {
+       "t": "stoická filozofia",
+       "image": "images/objets/marc-aurele.png"
+      },
+      {
+       "t": "iluminované rukopisy",
+       "image": "images/objets/manuscrit.png"
+      }
+     ],
+     [
+      {
+       "t": "čítanie encyklopédií",
+       "image": "images/objets/encyclopedie.png"
+      }
+     ]
+    ],
+    "question": "nesúhlasíš?"
+   },
+   "hr": {
+    "etages": [
+     [
+      {
+       "t": "sviranje klavira",
+       "image": "images/objets/piano-carre.png"
+      },
+      {
+       "t": "skupljanje kovanica",
+       "image": "images/objets/piece-monnaie.png"
+      },
+      {
+       "t": "učenje harfe",
+       "image": "images/objets/harpe-pedale.png"
+      },
+      {
+       "t": "vodozemci",
+       "image": "images/objets/grenouille.png"
+      }
+     ],
+     [
+      {
+       "t": "mikroskopija",
+       "image": "images/objets/microscope.png"
+      },
+      {
+       "t": "kartografija",
+       "image": "images/objets/carte-brodee.png"
+      },
+      {
+       "t": "sunčani satovi",
+       "image": "images/objets/cadran-solaire.png"
+      },
+      {
+       "t": "stare karte",
+       "image": "images/objets/carte-a-jouer.png"
+      }
+     ],
+     [
+      {
+       "t": "slika dnevno (artura)",
+       "image": "artura"
+      },
+      {
+       "t": "ukiyo-e grafike",
+       "image": "images/objets/cerf-volant.png"
+      },
+      {
+       "t": "povijesno mačevanje",
+       "image": "images/objets/epee.png"
+      }
+     ],
+     [
+      {
+       "t": "entomologija",
+       "image": "images/objets/insectes.png"
+      },
+      {
+       "t": "stoička filozofija",
+       "image": "images/objets/marc-aurele.png"
+      },
+      {
+       "t": "iluminirani rukopisi",
+       "image": "images/objets/manuscrit.png"
+      }
+     ],
+     [
+      {
+       "t": "čitanje enciklopedija",
+       "image": "images/objets/encyclopedie.png"
+      }
+     ]
+    ],
+    "question": "ne slažeš se?"
    }
   }
  ]

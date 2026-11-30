@@ -1,0 +1,432 @@
+{
+ "id": "sm-035",
+ "type_bleo": "full_test",
+ "musique": {
+  "titre": "Cute Circus",
+  "url": "https://www.tiktok.com/music/cute-circus-7015613917703440386"
+ },
+ "notes": "Full test du 29/11 (pods/ROUTINE.md §5.4) : accroche jamais faite chez nous, au format de ses listes d'applis (cartes en timbre, papier vert, stickers, bulle) : « apps that make my phone actually useful ». Aucune appli de blocage ni de temps d'écran (concurrentes de Sophia). Sophia en 2e carte (slide 3, cta A), ni première ni dernière. Autres applis douces, lues sur leur fiche App Store : Daylio (micro-journal d'humeur), Tiimo (planificateur visuel), Endel (paysages sonores). Toutes sur l'App Store des 10 pays et sur Android (lookup iTunes du 21/11). Musique : la sienne de « reprogram your brain » (210 k).",
+ "titre": {
+  "en": "apps that make my phone actually useful",
+  "fr": "les applis qui rendent mon téléphone vraiment utile",
+  "es": "apps que hacen que mi móvil sea útil de verdad",
+  "es-419": "apps que hacen que mi celular sea útil de verdad",
+  "it": "app che rendono il mio telefono davvero utile",
+  "tr": "telefonumu gerçekten işe yarar yapan uygulamalar",
+  "pt-BR": "apps que deixam meu celular útil de verdade",
+  "de": "apps, die mein handy wirklich nützlich machen",
+  "sl": "aplikacije, s katerimi je moj telefon res uporaben",
+  "hu": "appok, amiktől tényleg hasznos lesz a telefonom"
+ },
+ "legendes": {
+  "en": "same phone, better habits 📱🌱 #studytok #studytips #academicweapon #studentlife #college",
+  "fr": "même téléphone, meilleures habitudes 📱🌱 #studytok #etudiante #conseilsetudes #fac #academicweapon",
+  "es": "mismo móvil, mejores hábitos 📱🌱 #studytok #estudiar #universidad #consejosdeestudio #academicweapon",
+  "es-419": "mismo celular, mejores hábitos 📱🌱 #studytok #estudiar #universidad #tipsdeestudio #academicweapon",
+  "it": "stesso telefono, abitudini migliori 📱🌱 #studytok #studiare #università #consiglistudio #academicweapon",
+  "tr": "aynı telefon, daha iyi alışkanlıklar 📱🌱 #studytok #derscalis #üniversite #öğrenci #academicweapon",
+  "pt-BR": "mesmo celular, hábitos melhores 📱🌱 #studytok #estudos #faculdade #dicasdeestudo #academicweapon",
+  "de": "gleiches handy, bessere gewohnheiten 📱🌱 #studytok #lernen #studium #lerntipps #academicweapon",
+  "sl": "isti telefon, boljše navade 📱🌱 #studytok #učenje #študij #faks #academicweapon",
+  "hu": "ugyanaz a telefon, jobb szokások 📱🌱 #studytok #tanulás #egyetem #tanulásitippek #academicweapon"
+ },
+ "slides": [
+  {
+   "type": "couverture",
+   "fond": "images/fonds/vert.jpg",
+   "titre_largeur": 480,
+   "elements": [
+    {
+     "type": "sticker",
+     "image": "images/stickers/tablette.png",
+     "x": 30,
+     "y": 160,
+     "l": 230,
+     "rotation": -10
+    },
+    {
+     "type": "sticker",
+     "image": "images/stickers/punaise.png",
+     "x": 520,
+     "y": 150,
+     "l": 70,
+     "rotation": 12
+    },
+    {
+     "type": "sticker",
+     "image": "images/stickers/grenouille-2.png",
+     "x": 30,
+     "y": 720,
+     "l": 290,
+     "rotation": -6
+    },
+    {
+     "type": "sticker",
+     "image": "images/stickers/tasse.png",
+     "x": 810,
+     "y": 750,
+     "l": 210,
+     "rotation": 6
+    }
+   ],
+   "en": {
+    "titre": "apps that make\nmy phone\nactually useful",
+    "sous": "same phone,\nbetter habits"
+   },
+   "fr": {
+    "titre": "les applis\nqui rendent\nmon tél utile",
+    "sous": "même tél,\nmeilleures habitudes"
+   },
+   "es": {
+    "titre": "apps que hacen\nútil mi móvil",
+    "sous": "mismo móvil,\nmejores hábitos"
+   },
+   "es-419": {
+    "titre": "apps que hacen\nútil mi celular",
+    "sous": "mismo celular,\nmejores hábitos"
+   },
+   "it": {
+    "titre": "app che\nrendono utile\nil mio telefono",
+    "sous": "stesso telefono,\nabitudini migliori"
+   },
+   "tr": {
+    "titre": "telefonumu\nişe yarar\nyapan\nuygulamalar",
+    "sous": "aynı telefon,\ndaha iyi alışkanlık"
+   },
+   "pt-BR": {
+    "titre": "apps que\ndeixam meu\ncelular útil",
+    "sous": "mesmo celular,\nhábitos melhores"
+   },
+   "de": {
+    "titre": "apps, die mein\nhandy nützlich\nmachen",
+    "sous": "gleiches handy,\nbessere gewohnheiten"
+   },
+   "sl": {
+    "titre": "aplikacije za\nres uporaben\ntelefon",
+    "sous": "isti telefon,\nboljše navade"
+   },
+   "hu": {
+    "titre": "appok,\namiktől\nhasznos lesz\na telefonom",
+    "sous": "ugyanaz a telefon,\njobb szokások"
+   }
+  },
+  {
+   "type": "appli",
+   "fond": "images/fonds/vert.jpg",
+   "icone": "images/applis/daylio/icone.jpg",
+   "max_lignes": 6,
+   "elements": [
+    {
+     "type": "sticker",
+     "image": "images/stickers/carnet.png",
+     "x": 70,
+     "y": 740,
+     "l": 210,
+     "rotation": -10
+    },
+    {
+     "type": "sticker",
+     "image": "images/stickers/oiseau.png",
+     "x": 820,
+     "y": 750,
+     "l": 190,
+     "rotation": 6
+    }
+   ],
+   "en": {
+    "nom": "Daylio",
+    "plateformes": "iOS, Android",
+    "texte": "two taps a day to log my mood and habits. after a month i actually know what makes my good days good."
+   },
+   "fr": {
+    "nom": "Daylio",
+    "plateformes": "iOS, Android",
+    "texte": "deux clics par jour pour noter mon humeur et mes habitudes. après un mois, je sais ce qui rend mes bonnes journées bonnes."
+   },
+   "es": {
+    "nom": "Daylio",
+    "plateformes": "iOS, Android",
+    "texte": "dos toques al día para apuntar mi humor y mis hábitos. en un mes sé qué hace que mis días buenos sean buenos."
+   },
+   "es-419": {
+    "nom": "Daylio",
+    "plateformes": "iOS, Android",
+    "texte": "dos toques al día para anotar mi ánimo y mis hábitos. en un mes sé qué hace que mis días buenos sean buenos."
+   },
+   "it": {
+    "nom": "Daylio",
+    "plateformes": "iOS, Android",
+    "texte": "due tocchi al giorno per segnare umore e abitudini. dopo un mese so cosa rende belle le mie giornate."
+   },
+   "tr": {
+    "nom": "Daylio",
+    "plateformes": "iOS, Android",
+    "texte": "günde iki dokunuşla ruh halimi ve alışkanlıklarımı kaydediyorum. bir ayda iyi günlerimi neyin iyi yaptığını biliyorum."
+   },
+   "pt-BR": {
+    "nom": "Daylio",
+    "plateformes": "iOS, Android",
+    "texte": "dois toques por dia pra marcar humor e hábitos. em um mês eu sei o que faz meus dias bons serem bons."
+   },
+   "de": {
+    "nom": "Daylio",
+    "plateformes": "iOS, Android",
+    "texte": "zwei taps am tag für stimmung und gewohnheiten. nach einem monat weiß ich, was meine guten tage gut macht."
+   },
+   "sl": {
+    "nom": "Daylio",
+    "plateformes": "iOS, Android",
+    "texte": "dva dotika na dan za razpoloženje in navade. po enem mesecu vem, kaj naredi moje dobre dneve dobre."
+   },
+   "hu": {
+    "nom": "Daylio",
+    "plateformes": "iOS, Android",
+    "texte": "napi két koppintás a hangulatomra és szokásaimra. egy hónap után tudom, mitől jók a jó napjaim."
+   }
+  },
+  {
+   "type": "appli",
+   "sophia": true,
+   "fond": "images/fonds/vert.jpg",
+   "max_lignes": 5,
+   "elements": [
+    {
+     "type": "polaroid",
+     "image": "images/photos/cafe.jpg",
+     "x": 35,
+     "y": 695,
+     "l": 400,
+     "h": 315,
+     "rotation": -4
+    },
+    {
+     "type": "sticker",
+     "image": "images/stickers/washi.png",
+     "x": 830,
+     "y": 110,
+     "l": 200,
+     "rotation": 12
+    },
+    {
+     "type": "bulle",
+     "x": 465,
+     "y": 700,
+     "l": 440,
+     "h": 250,
+     "queue": {
+      "x": 415,
+      "y": 850
+     }
+    }
+   ],
+   "en": {
+    "nom": "Sophia",
+    "plateformes": "iOS",
+    "texte": "a 10-minute lesson every day on history, philosophy or science, then a quiz so it actually sticks!",
+    "bulle": "the app i open first every morning!"
+   },
+   "fr": {
+    "nom": "Sophia",
+    "plateformes": "iOS",
+    "texte": "une leçon de 10 minutes par jour en histoire, philo ou sciences, puis un quiz pour que ça reste vraiment !",
+    "bulle": "la première appli que j'ouvre le matin !"
+   },
+   "es": {
+    "nom": "Sophia",
+    "plateformes": "iOS",
+    "texte": "una lección de 10 minutos al día de historia, filosofía o ciencia, ¡y luego un quiz para que se te quede de verdad!",
+    "bulle": "¡la primera app que abro cada mañana!"
+   },
+   "es-419": {
+    "nom": "Sophia",
+    "plateformes": "iOS",
+    "texte": "una lección de 10 minutos al día de historia, filosofía o ciencia, ¡y después un quiz para que de verdad se te quede!",
+    "bulle": "¡la primera app que abro cada mañana!"
+   },
+   "it": {
+    "nom": "Sophia",
+    "plateformes": "iOS",
+    "texte": "una lezione di 10 minuti al giorno di storia, filosofia o scienze, poi un quiz così ti resta davvero!",
+    "bulle": "la prima app che apro ogni mattina!"
+   },
+   "tr": {
+    "nom": "Sophia",
+    "plateformes": "iOS",
+    "texte": "her gün tarih, felsefe ya da bilim üzerine 10 dakikalık bir ders, sonra aklında kalsın diye kısa bir test!",
+    "bulle": "her sabah ilk açtığım uygulama!"
+   },
+   "pt-BR": {
+    "nom": "Sophia",
+    "plateformes": "iOS",
+    "texte": "uma aula de 10 minutos por dia de história, filosofia ou ciências, e depois um quiz pra fixar de verdade!",
+    "bulle": "o primeiro app que eu abro toda manhã!"
+   },
+   "de": {
+    "nom": "Sophia",
+    "plateformes": "iOS",
+    "texte": "jeden tag 10 minuten geschichte, philosophie oder wissenschaft, dann ein quiz, damit es wirklich hängen bleibt!",
+    "bulle": "die erste app, die ich morgens öffne!"
+   },
+   "sl": {
+    "nom": "Sophia",
+    "plateformes": "iOS",
+    "texte": "vsak dan 10-minutna lekcija iz zgodovine, filozofije ali znanosti, nato pa kviz, da ti res ostane v glavi!",
+    "bulle": "prva aplikacija, ki jo odprem zjutraj!"
+   },
+   "hu": {
+    "nom": "Sophia",
+    "plateformes": "iOS",
+    "texte": "napi 10 perc történelem, filozófia vagy tudomány, utána egy kvíz, hogy tényleg megmaradjon!",
+    "bulle": "az első app, amit reggel megnyitok!"
+   }
+  },
+  {
+   "type": "appli",
+   "fond": "images/fonds/vert.jpg",
+   "icone": "images/applis/tiimo/icone.jpg",
+   "max_lignes": 6,
+   "elements": [
+    {
+     "type": "sticker",
+     "image": "images/stickers/crayon.png",
+     "x": 60,
+     "y": 770,
+     "l": 290,
+     "rotation": -20
+    },
+    {
+     "type": "sticker",
+     "image": "images/stickers/plante.png",
+     "x": 810,
+     "y": 730,
+     "l": 200,
+     "rotation": 6
+    }
+   ],
+   "en": {
+    "nom": "Tiimo",
+    "plateformes": "iOS, Android",
+    "texte": "my routines as colorful blocks with a visual timer, so my phone helps me start things instead of avoiding them."
+   },
+   "fr": {
+    "nom": "Tiimo",
+    "plateformes": "iOS, Android",
+    "texte": "mes routines en blocs colorés avec un minuteur visuel : mon tél m'aide à commencer au lieu de m'aider à fuir."
+   },
+   "es": {
+    "nom": "Tiimo",
+    "plateformes": "iOS, Android",
+    "texte": "mis rutinas en bloques de colores con temporizador visual: mi móvil me ayuda a empezar en vez de a evitar."
+   },
+   "es-419": {
+    "nom": "Tiimo",
+    "plateformes": "iOS, Android",
+    "texte": "mis rutinas en bloques de colores con temporizador visual: mi celular me ayuda a empezar en vez de a evitar."
+   },
+   "it": {
+    "nom": "Tiimo",
+    "plateformes": "iOS, Android",
+    "texte": "le mie routine in blocchi colorati con un timer visivo: il telefono mi aiuta a iniziare invece che a rimandare."
+   },
+   "tr": {
+    "nom": "Tiimo",
+    "plateformes": "iOS, Android",
+    "texte": "rutinlerim görsel sayaçlı renkli bloklarda: telefonum işten kaçmama değil başlamama yardım ediyor."
+   },
+   "pt-BR": {
+    "nom": "Tiimo",
+    "plateformes": "iOS, Android",
+    "texte": "minhas rotinas em blocos coloridos com timer visual: o celular me ajuda a começar em vez de fugir."
+   },
+   "de": {
+    "nom": "Tiimo",
+    "plateformes": "iOS, Android",
+    "texte": "meine routinen als bunte blöcke mit visuellem timer: mein handy hilft mir anzufangen statt auszuweichen."
+   },
+   "sl": {
+    "nom": "Tiimo",
+    "plateformes": "iOS, Android",
+    "texte": "moje rutine kot barvni bloki z vizualnim časovnikom: telefon mi pomaga začeti, ne bežati."
+   },
+   "hu": {
+    "nom": "Tiimo",
+    "plateformes": "iOS, Android",
+    "texte": "a rutinjaim színes blokkok vizuális időzítővel: a telefonom segít elkezdeni, nem elkerülni."
+   }
+  },
+  {
+   "type": "appli",
+   "fond": "images/fonds/vert.jpg",
+   "icone": "images/applis/endel/icone.jpg",
+   "max_lignes": 6,
+   "elements": [
+    {
+     "type": "sticker",
+     "image": "images/stickers/ecouteurs.png",
+     "x": 50,
+     "y": 740,
+     "l": 270,
+     "rotation": -8
+    },
+    {
+     "type": "sticker",
+     "image": "images/stickers/grenouille-1.png",
+     "x": 790,
+     "y": 710,
+     "l": 250,
+     "rotation": 6
+    }
+   ],
+   "en": {
+    "nom": "Endel",
+    "plateformes": "iOS, Android",
+    "texte": "focus soundscapes that adapt to me. my phone becomes the thing that helps me study, not the thing that distracts me."
+   },
+   "fr": {
+    "nom": "Endel",
+    "plateformes": "iOS, Android",
+    "texte": "des ambiances de concentration qui s'adaptent à moi. mon tél devient ce qui m'aide à réviser, pas ce qui me distrait."
+   },
+   "es": {
+    "nom": "Endel",
+    "plateformes": "iOS, Android",
+    "texte": "sonidos de concentración que se adaptan a mí. mi móvil pasa a ayudarme a estudiar, no a distraerme."
+   },
+   "es-419": {
+    "nom": "Endel",
+    "plateformes": "iOS, Android",
+    "texte": "sonidos de concentración que se adaptan a mí. mi celular pasa a ayudarme a estudiar, no a distraerme."
+   },
+   "it": {
+    "nom": "Endel",
+    "plateformes": "iOS, Android",
+    "texte": "suoni per la concentrazione che si adattano a me. il telefono diventa ciò che mi aiuta a studiare, non a distrarmi."
+   },
+   "tr": {
+    "nom": "Endel",
+    "plateformes": "iOS, Android",
+    "texte": "bana uyum sağlayan odak sesleri. telefonum dikkatimi dağıtan değil, ders çalışmama yardım eden şey oluyor."
+   },
+   "pt-BR": {
+    "nom": "Endel",
+    "plateformes": "iOS, Android",
+    "texte": "sons de foco que se adaptam a mim. o celular vira o que me ajuda a estudar, não o que me distrai."
+   },
+   "de": {
+    "nom": "Endel",
+    "plateformes": "iOS, Android",
+    "texte": "fokus-klangwelten, die sich an mich anpassen. mein handy hilft mir beim lernen, statt mich abzulenken."
+   },
+   "sl": {
+    "nom": "Endel",
+    "plateformes": "iOS, Android",
+    "texte": "zvoki za zbranost, ki se prilagodijo meni. telefon postane pomočnik pri učenju, ne motnja."
+   },
+   "hu": {
+    "nom": "Endel",
+    "plateformes": "iOS, Android",
+    "texte": "hozzám igazodó fókuszhangok. a telefonom segít tanulni, nem elvonja a figyelmem."
+   }
+  }
+ ]
+}

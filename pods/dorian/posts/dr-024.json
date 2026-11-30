@@ -10,12 +10,22 @@
  "titre": {
   "en": "Iceberg of polymath hobbies",
   "it": "Iceberg degli hobby da polimati",
-  "nl": "IJsberg van hobby's van veelweters"
+  "nl": "IJsberg van hobby's van veelweters",
+  "de": "Eisberg der Polymath-Hobbys",
+  "hu": "A polihisztor-hobbik jéghegye",
+  "pt-BR": "Iceberg de hobbies de polímata",
+  "sv": "Isberget av polymatens hobbyer",
+  "tr": "Polimat hobileri buzdağı"
  },
  "legendes": {
   "en": "#iceberg #hobbies #polymath #lockedin #selfimprovement",
   "it": "#iceberg #hobby #polimata #crescitapersonale",
-  "nl": "#ijsberg #hobbys #veelweter #zelfontwikkeling"
+  "nl": "#ijsberg #hobbys #veelweter #zelfontwikkeling",
+  "de": "#eisberg #hobbys #polymath #selbstverbesserung",
+  "hu": "#jéghegy #hobbi #polihisztor #önfejlesztés",
+  "pt-BR": "#iceberg #hobbies #polímata #autodesenvolvimento",
+  "sv": "#isberg #hobbyer #polymat #självutveckling",
+  "tr": "#buzdağı #hobi #polimat #kişiselgelişim"
  },
  "musique": {
   "titre": "original sound - 432pa.hp",
@@ -39,6 +49,31 @@
     "haut": "IJsberg van",
     "bas": "hobby's van veelweters",
     "variante": 0
+   },
+   "de": {
+    "haut": "Eisberg der",
+    "bas": "Polymath-Hobbys",
+    "variante": 1
+   },
+   "hu": {
+    "haut": "A polihisztor",
+    "bas": "hobbik jéghegye",
+    "variante": 2
+   },
+   "pt-BR": {
+    "haut": "Iceberg de",
+    "bas": "hobbies de polímata",
+    "variante": 3
+   },
+   "sv": {
+    "haut": "Isberget av",
+    "bas": "polymatens hobbyer",
+    "variante": 4
+   },
+   "tr": {
+    "haut": "Polimat hobileri",
+    "bas": "buzdağı",
+    "variante": 1
    }
   },
   {
@@ -280,6 +315,401 @@
      ]
     ],
     "question": "oneens?"
+   },
+   "de": {
+    "etages": [
+     [
+      {
+       "t": "bücher lesen",
+       "image": "images/objets/pile-livres.png"
+      },
+      {
+       "t": "schach",
+       "image": "images/objets/pion-echecs.png"
+      },
+      {
+       "t": "klavier",
+       "image": "images/objets/piano.png"
+      },
+      {
+       "t": "programmieren",
+       "image": "images/objets/ordinateur.png"
+      }
+     ],
+     [
+      {
+       "t": "jeden tag sophia",
+       "image": "sophia"
+      },
+      {
+       "t": "astronomie",
+       "image": "images/objets/telescope.png"
+      },
+      {
+       "t": "karteikarten",
+       "image": "images/objets/fiches.png"
+      },
+      {
+       "t": "skizzieren",
+       "image": "images/objets/carnet-croquis.png"
+      }
+     ],
+     [
+      {
+       "t": "chemie",
+       "image": "images/objets/fiole.png"
+      },
+      {
+       "t": "morsecode",
+       "image": "images/objets/manipulateur-morse.png"
+      },
+      {
+       "t": "kalligrafie",
+       "image": "images/objets/pinceau-calligraphie.png"
+      },
+      {
+       "t": "fossilien suchen",
+       "image": "images/objets/ammonite.png"
+      }
+     ],
+     [
+      {
+       "t": "latein lernen",
+       "image": "images/objets/buste-romain.png"
+      },
+      {
+       "t": "mikroskopie",
+       "image": "images/objets/microscope.png"
+      },
+      {
+       "t": "geologie",
+       "image": "images/objets/geode.png"
+      }
+     ],
+     [
+      {
+       "t": "alles lernen",
+       "image": "images/objets/globe-ancien.png"
+      }
+     ]
+    ],
+    "question": "nicht einverstanden?"
+   },
+   "hu": {
+    "etages": [
+     [
+      {
+       "t": "olvasás",
+       "image": "images/objets/pile-livres.png"
+      },
+      {
+       "t": "sakk",
+       "image": "images/objets/pion-echecs.png"
+      },
+      {
+       "t": "zongora",
+       "image": "images/objets/piano.png"
+      },
+      {
+       "t": "programozás",
+       "image": "images/objets/ordinateur.png"
+      }
+     ],
+     [
+      {
+       "t": "napi sophia",
+       "image": "sophia"
+      },
+      {
+       "t": "csillagászat",
+       "image": "images/objets/telescope.png"
+      },
+      {
+       "t": "szókártyák",
+       "image": "images/objets/fiches.png"
+      },
+      {
+       "t": "vázlatrajz",
+       "image": "images/objets/carnet-croquis.png"
+      }
+     ],
+     [
+      {
+       "t": "kémia",
+       "image": "images/objets/fiole.png"
+      },
+      {
+       "t": "morzeábécé",
+       "image": "images/objets/manipulateur-morse.png"
+      },
+      {
+       "t": "kalligráfia",
+       "image": "images/objets/pinceau-calligraphie.png"
+      },
+      {
+       "t": "kövületek",
+       "image": "images/objets/ammonite.png"
+      }
+     ],
+     [
+      {
+       "t": "latintanulás",
+       "image": "images/objets/buste-romain.png"
+      },
+      {
+       "t": "mikroszkópia",
+       "image": "images/objets/microscope.png"
+      },
+      {
+       "t": "geológia",
+       "image": "images/objets/geode.png"
+      }
+     ],
+     [
+      {
+       "t": "mindent megtanulni",
+       "image": "images/objets/globe-ancien.png"
+      }
+     ]
+    ],
+    "question": "nem értesz egyet?"
+   },
+   "pt-BR": {
+    "etages": [
+     [
+      {
+       "t": "ler livros",
+       "image": "images/objets/pile-livres.png"
+      },
+      {
+       "t": "xadrez",
+       "image": "images/objets/pion-echecs.png"
+      },
+      {
+       "t": "piano",
+       "image": "images/objets/piano.png"
+      },
+      {
+       "t": "programar",
+       "image": "images/objets/ordinateur.png"
+      }
+     ],
+     [
+      {
+       "t": "sophia todo dia",
+       "image": "sophia"
+      },
+      {
+       "t": "astronomia",
+       "image": "images/objets/telescope.png"
+      },
+      {
+       "t": "flashcards",
+       "image": "images/objets/fiches.png"
+      },
+      {
+       "t": "desenhar",
+       "image": "images/objets/carnet-croquis.png"
+      }
+     ],
+     [
+      {
+       "t": "química",
+       "image": "images/objets/fiole.png"
+      },
+      {
+       "t": "código morse",
+       "image": "images/objets/manipulateur-morse.png"
+      },
+      {
+       "t": "caligrafia",
+       "image": "images/objets/pinceau-calligraphie.png"
+      },
+      {
+       "t": "caçar fósseis",
+       "image": "images/objets/ammonite.png"
+      }
+     ],
+     [
+      {
+       "t": "aprender latim",
+       "image": "images/objets/buste-romain.png"
+      },
+      {
+       "t": "microscopia",
+       "image": "images/objets/microscope.png"
+      },
+      {
+       "t": "geologia",
+       "image": "images/objets/geode.png"
+      }
+     ],
+     [
+      {
+       "t": "aprender tudo",
+       "image": "images/objets/globe-ancien.png"
+      }
+     ]
+    ],
+    "question": "discorda?"
+   },
+   "sv": {
+    "etages": [
+     [
+      {
+       "t": "läsa böcker",
+       "image": "images/objets/pile-livres.png"
+      },
+      {
+       "t": "schack",
+       "image": "images/objets/pion-echecs.png"
+      },
+      {
+       "t": "piano",
+       "image": "images/objets/piano.png"
+      },
+      {
+       "t": "koda",
+       "image": "images/objets/ordinateur.png"
+      }
+     ],
+     [
+      {
+       "t": "sophia varje dag",
+       "image": "sophia"
+      },
+      {
+       "t": "astronomi",
+       "image": "images/objets/telescope.png"
+      },
+      {
+       "t": "flashcards",
+       "image": "images/objets/fiches.png"
+      },
+      {
+       "t": "skissa",
+       "image": "images/objets/carnet-croquis.png"
+      }
+     ],
+     [
+      {
+       "t": "kemi",
+       "image": "images/objets/fiole.png"
+      },
+      {
+       "t": "morsekod",
+       "image": "images/objets/manipulateur-morse.png"
+      },
+      {
+       "t": "kalligrafi",
+       "image": "images/objets/pinceau-calligraphie.png"
+      },
+      {
+       "t": "leta fossil",
+       "image": "images/objets/ammonite.png"
+      }
+     ],
+     [
+      {
+       "t": "lära sig latin",
+       "image": "images/objets/buste-romain.png"
+      },
+      {
+       "t": "mikroskopi",
+       "image": "images/objets/microscope.png"
+      },
+      {
+       "t": "geologi",
+       "image": "images/objets/geode.png"
+      }
+     ],
+     [
+      {
+       "t": "lära sig allt",
+       "image": "images/objets/globe-ancien.png"
+      }
+     ]
+    ],
+    "question": "håller inte med?"
+   },
+   "tr": {
+    "etages": [
+     [
+      {
+       "t": "kitap okumak",
+       "image": "images/objets/pile-livres.png"
+      },
+      {
+       "t": "satranç",
+       "image": "images/objets/pion-echecs.png"
+      },
+      {
+       "t": "piyano",
+       "image": "images/objets/piano.png"
+      },
+      {
+       "t": "kodlama",
+       "image": "images/objets/ordinateur.png"
+      }
+     ],
+     [
+      {
+       "t": "her gün sophia",
+       "image": "sophia"
+      },
+      {
+       "t": "astronomi",
+       "image": "images/objets/telescope.png"
+      },
+      {
+       "t": "bilgi kartları",
+       "image": "images/objets/fiches.png"
+      },
+      {
+       "t": "eskiz",
+       "image": "images/objets/carnet-croquis.png"
+      }
+     ],
+     [
+      {
+       "t": "kimya",
+       "image": "images/objets/fiole.png"
+      },
+      {
+       "t": "mors alfabesi",
+       "image": "images/objets/manipulateur-morse.png"
+      },
+      {
+       "t": "kaligrafi",
+       "image": "images/objets/pinceau-calligraphie.png"
+      },
+      {
+       "t": "fosil avı",
+       "image": "images/objets/ammonite.png"
+      }
+     ],
+     [
+      {
+       "t": "latince öğrenmek",
+       "image": "images/objets/buste-romain.png"
+      },
+      {
+       "t": "mikroskopi",
+       "image": "images/objets/microscope.png"
+      },
+      {
+       "t": "jeoloji",
+       "image": "images/objets/geode.png"
+      }
+     ],
+     [
+      {
+       "t": "her şeyi öğrenmek",
+       "image": "images/objets/globe-ancien.png"
+      }
+     ]
+    ],
+    "question": "katılmıyor musun?"
    }
   }
  ]

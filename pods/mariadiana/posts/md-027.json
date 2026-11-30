@@ -1,0 +1,328 @@
+{
+  "id": "md-027",
+  "source": {
+    "url": "https://www.tiktok.com/@mariadianatudor/photo/7702212317781560598",
+    "vues": 36900,
+    "publie_le": "2026-10-29",
+    "accroche": "Paintings That Devour My Soul"
+  },
+  "type_bleo": "full_test",
+  "titre": {
+    "en": "Paintings That Feel Like Home",
+    "el": "Πίνακες που μοιάζουν με σπίτι",
+    "es-419": "Pinturas que se sienten como hogar",
+    "it": "Quadri che sanno di casa",
+    "fr": "Des tableaux qui ressemblent à la maison",
+    "hu": "Festmények, amelyek olyanok, mint az otthon",
+    "sr": "Slike koje mirišu na dom",
+    "hr": "Slike koje mirišu na dom",
+    "lv": "Gleznas, kas atgādina mājas",
+    "ro": "Tablouri care se simt ca acasă"
+  },
+  "legendes": {
+    "en": "#arthistory #painting #renoir #degas #museum",
+    "el": "#ιστορίατηςτέχνης #ζωγραφική #renoir #degas #μουσείο",
+    "es-419": "#historiadelarte #pintura #renoir #degas #museo",
+    "it": "#storiadellarte #pittura #renoir #degas #museo",
+    "fr": "#histoiredelart #peinture #renoir #degas #musee",
+    "hu": "#művészettörténet #festészet #renoir #degas #múzeum",
+    "sr": "#istorijaumetnosti #slikarstvo #renoir #degas #muzej",
+    "hr": "#povijestumjetnosti #slikarstvo #renoir #degas #muzej",
+    "lv": "#mākslasvēsture #glezniecība #renoir #degas #muzejs",
+    "ro": "#istoriaartei #pictura #renoir #degas #muzeu"
+  },
+  "musique": {
+    "titre": "la petite fille de la mer",
+    "url": "https://www.tiktok.com/music/la-petite-fille-de-la-mer-7315897876817824558"
+  },
+  "oeuvres": {
+    "images/oeuvres/dehooch-jeune-couple.jpg": {
+      "musee": "The Met",
+      "id": "436675",
+      "titre": "Interior with a Young Couple",
+      "artiste": "Pieter de Hooch",
+      "date": "probably ca. 1662–65",
+      "url": "https://www.metmuseum.org/art/collection/search/436675"
+    },
+    "images/oeuvres/degas-repasseuse.jpg": {
+      "musee": "The Met",
+      "id": "436174",
+      "titre": "A Woman Ironing",
+      "artiste": "Edgar Degas",
+      "date": "1873",
+      "url": "https://www.metmuseum.org/art/collection/search/436174"
+    },
+    "images/oeuvres/renoir-mendes.jpg": {
+      "musee": "The Met",
+      "id": "438014",
+      "titre": "The Daughters of Catulle Mendès, Huguette (1871–1964), Claudine (1876–1937), and Helyonne (1879–1955)",
+      "artiste": "Auguste Renoir",
+      "date": "1888",
+      "url": "https://www.metmuseum.org/art/collection/search/438014"
+    },
+    "images/oeuvres/gauguin-theiere.jpg": {
+      "musee": "The Met",
+      "id": "437999",
+      "titre": "Still Life with Teapot and Fruit",
+      "artiste": "Paul Gauguin",
+      "date": "1896",
+      "url": "https://www.metmuseum.org/art/collection/search/437999"
+    }
+  },
+  "pinterest": {
+    "images/pinterest/pin-45.jpg": "https://www.pinterest.com/pin/809662839308612724/"
+  },
+  "notes": "Full test (pods/ROUTINE.md §5.4) : accroche neuve de la famille « Paintings That… » de @mariadianatudor (« Paintings That Devour My Soul », 36,9 k vues, 29/10), même gabarit, même musique. Œuvres du domaine public au Met (Open Access, CC0), aucune déjà postée ce mois-ci. Faits vérifiés : De Hooch, Intérieur avec un jeune couple (vers 1662-65) : installé à Amsterdam vers 1660-61. Degas, Femme repassant (1873) : série des repasseuses dans les années 1870. Renoir, Les Filles de Catulle Mendès (1888) : Huguette, Claudine et Helyonne, filles du poète et d'Augusta Holmès. Gauguin, Nature morte à la théière et aux fruits (1896) : Tahiti ; hommage à Cézanne (notice du Met). Slide Artura : version `cta C`, son logo sous le paragraphe, jamais une capture. Couverture : une vraie photo de musée prise sur Pinterest (épingle dans `pinterest`), jamais d'image IA.",
+  "slides": [
+    {
+      "type": "couverture",
+      "image": "images/pinterest/pin-45.jpg",
+      "en": {
+        "titre": "Paintings That Feel Like Home"
+      },
+      "el": {
+        "titre": "Πίνακες που μοιάζουν με σπίτι"
+      },
+      "es-419": {
+        "titre": "Pinturas que se sienten como hogar"
+      },
+      "it": {
+        "titre": "Quadri che sanno di casa"
+      },
+      "fr": {
+        "titre": "Des tableaux qui ressemblent à la maison"
+      },
+      "hu": {
+        "titre": "Festmények, amelyek olyanok, mint az otthon"
+      },
+      "sr": {
+        "titre": "Slike koje mirišu na dom"
+      },
+      "hr": {
+        "titre": "Slike koje mirišu na dom"
+      },
+      "lv": {
+        "titre": "Gleznas, kas atgādina mājas"
+      },
+      "ro": {
+        "titre": "Tablouri care se simt ca acasă"
+      }
+    },
+    {
+      "type": "oeuvre",
+      "image": "images/oeuvres/dehooch-jeune-couple.jpg",
+      "en": {
+        "titre": "Interior with a Young Couple",
+        "texte": "opens one room onto another, then onto a sunlit street. Pieter de Hooch, who moved to Amsterdam around 1660, painted ordinary Dutch homes as if light itself lived there.",
+        "artiste": "Pieter de Hooch"
+      },
+      "el": {
+        "titre": "Εσωτερικό με νεαρό ζευγάρι",
+        "texte": "ανοίγει ένα δωμάτιο σε ένα άλλο και μετά σε έναν ηλιόλουστο δρόμο. Ο Πίτερ ντε Χοχ, που μετακόμισε στο Άμστερνταμ γύρω στο 1660, ζωγράφιζε συνηθισμένα ολλανδικά σπίτια σαν να κατοικούσε εκεί το ίδιο το φως.",
+        "artiste": "Πίτερ ντε Χοχ"
+      },
+      "es-419": {
+        "titre": "Interior con una pareja joven",
+        "texte": "abre una habitación hacia otra y luego hacia una calle soleada. Pieter de Hooch, que se mudó a Ámsterdam hacia 1660, pintaba casas holandesas comunes como si la luz misma viviera en ellas.",
+        "artiste": "Pieter de Hooch"
+      },
+      "it": {
+        "titre": "Interno con una giovane coppia",
+        "texte": "apre una stanza su un'altra, poi su una strada piena di sole. Pieter de Hooch, che si trasferì ad Amsterdam verso il 1660, dipingeva case olandesi qualunque come se vi abitasse la luce stessa.",
+        "artiste": "Pieter de Hooch"
+      },
+      "fr": {
+        "titre": "Intérieur avec un jeune couple",
+        "texte": "ouvre une pièce sur une autre, puis sur une rue ensoleillée. Pieter de Hooch, installé à Amsterdam vers 1660, peignait les maisons hollandaises ordinaires comme si la lumière elle-même y habitait.",
+        "artiste": "Pieter de Hooch"
+      },
+      "hu": {
+        "titre": "Belső tér fiatal párral",
+        "texte": "az egyik szobát a másikra nyitja, aztán egy napsütötte utcára. Pieter de Hooch, aki 1660 körül Amszterdamba költözött, úgy festette a hétköznapi holland otthonokat, mintha maga a fény lakna bennük.",
+        "artiste": "Pieter de Hooch"
+      },
+      "sr": {
+        "titre": "Enterijer s mladim parom",
+        "texte": "otvara jednu sobu u drugu, a zatim na suncem obasjanu ulicu. Piter de Hoh, koji se oko 1660. preselio u Amsterdam, slikao je obične holandske domove kao da u njima živi sama svetlost.",
+        "artiste": "Piter de Hoh"
+      },
+      "hr": {
+        "titre": "Interijer s mladim parom",
+        "texte": "otvara jednu sobu prema drugoj, a zatim prema suncem obasjanoj ulici. Pieter de Hooch, koji se oko 1660. preselio u Amsterdam, slikao je obične nizozemske domove kao da u njima živi sama svjetlost.",
+        "artiste": "Pieter de Hooch"
+      },
+      "lv": {
+        "titre": "Interjers ar jaunu pāri",
+        "texte": "atver vienu istabu uz otru un tad uz saules apspīdētu ielu. Pīters de Hohs, kurš ap 1660. gadu pārcēlās uz Amsterdamu, gleznoja parastas holandiešu mājas tā, it kā tajās dzīvotu pati gaisma.",
+        "artiste": "Pīters de Hohs"
+      },
+      "ro": {
+        "titre": "Interior cu un cuplu tânăr",
+        "texte": "deschide o cameră spre alta, apoi spre o stradă scăldată în soare. Pieter de Hooch, care s-a mutat la Amsterdam în jurul anului 1660, picta case olandeze obișnuite ca și cum ar locui în ele însăși lumina.",
+        "artiste": "Pieter de Hooch"
+      }
+    },
+    {
+      "type": "oeuvre",
+      "image": "images/oeuvres/degas-repasseuse.jpg",
+      "en": {
+        "titre": "A Woman Ironing",
+        "texte": "stands against a bright window, pressing down on a shirt with all her weight. Degas painted laundresses again and again in the 1870s, the women who worked all day to keep Paris clean.",
+        "artiste": "Edgar Degas"
+      },
+      "el": {
+        "titre": "Γυναίκα που σιδερώνει",
+        "texte": "στέκεται κόντρα σε ένα φωτεινό παράθυρο και πιέζει ένα πουκάμισο με όλο της το βάρος. Ο Ντεγκά ζωγράφισε ξανά και ξανά πλύστρες τη δεκαετία του 1870, τις γυναίκες που δούλευαν όλη μέρα για να μένει καθαρό το Παρίσι.",
+        "artiste": "Έντγκαρ Ντεγκά"
+      },
+      "es-419": {
+        "titre": "Mujer planchando",
+        "texte": "se recorta contra una ventana luminosa y presiona una camisa con todo su peso. Degas pintó lavanderas una y otra vez en la década de 1870, las mujeres que trabajaban todo el día para mantener limpio París.",
+        "artiste": "Edgar Degas"
+      },
+      "it": {
+        "titre": "Donna che stira",
+        "texte": "si staglia contro una finestra luminosa e preme su una camicia con tutto il suo peso. Degas dipinse le stiratrici più e più volte negli anni Settanta dell'Ottocento, le donne che lavoravano tutto il giorno per tenere pulita Parigi.",
+        "artiste": "Edgar Degas"
+      },
+      "fr": {
+        "titre": "Femme repassant",
+        "texte": "se découpe sur une fenêtre lumineuse et appuie de tout son poids sur une chemise. Degas a peint les blanchisseuses encore et encore dans les années 1870, ces femmes qui travaillaient toute la journée pour que Paris reste propre.",
+        "artiste": "Edgar Degas"
+      },
+      "hu": {
+        "titre": "Vasaló nő",
+        "texte": "egy világos ablak előtt áll, és teljes súlyával egy ingre nehezedik. Degas az 1870-es években újra meg újra megfestette a mosónőket, akik egész nap dolgoztak, hogy Párizs tiszta maradjon.",
+        "artiste": "Edgar Degas"
+      },
+      "sr": {
+        "titre": "Žena koja pegla",
+        "texte": "stoji naspram svetlog prozora i svom težinom pritiska košulju. Dega je sedamdesetih godina 19. veka iznova slikao pralje, žene koje su ceo dan radile da bi Pariz ostao čist.",
+        "artiste": "Edgar Dega"
+      },
+      "hr": {
+        "titre": "Žena koja glača",
+        "texte": "stoji nasuprot svijetlom prozoru i svom težinom pritišće košulju. Degas je sedamdesetih godina 19. stoljeća uvijek iznova slikao pralje, žene koje su cijeli dan radile da Pariz ostane čist.",
+        "artiste": "Edgar Degas"
+      },
+      "lv": {
+        "titre": "Sieviete, kas gludina",
+        "texte": "stāv pretī gaišam logam un ar visu savu svaru spiež kreklu. Degā 19. gadsimta 70. gados atkal un atkal gleznoja veļas mazgātājas, sievietes, kas visu dienu strādāja, lai Parīze būtu tīra.",
+        "artiste": "Edgārs Degā"
+      },
+      "ro": {
+        "titre": "Femeie călcând",
+        "texte": "stă în fața unei ferestre luminoase și apasă cu toată greutatea pe o cămașă. Degas a pictat iar și iar spălătorese în anii 1870, femeile care munceau toată ziua ca Parisul să rămână curat.",
+        "artiste": "Edgar Degas"
+      }
+    },
+    {
+      "type": "artura",
+      "image": "images/oeuvres/renoir-mendes.jpg",
+      "en": {
+        "titre": "The Daughters of Catulle Mendès",
+        "texte": "are the three girls of a poet and the composer Augusta Holmès, playing at the piano in 1888. Artura gives me one painting a day and the story behind it; this one stayed with me.",
+        "artiste": "Auguste Renoir"
+      },
+      "el": {
+        "titre": "Οι κόρες του Κατίλ Μαντές",
+        "texte": "είναι τα τρία κορίτσια ενός ποιητή και της συνθέτριας Ογκίστα Ολμές, στο πιάνο το 1888. Η Artura μού δίνει έναν πίνακα τη μέρα και την ιστορία του· αυτός μου έμεινε.",
+        "artiste": "Ογκίστ Ρενουάρ"
+      },
+      "es-419": {
+        "titre": "Las hijas de Catulle Mendès",
+        "texte": "son las tres niñas de un poeta y de la compositora Augusta Holmès, tocando el piano en 1888. Artura me da una pintura al día y la historia detrás; esta se me quedó grabada.",
+        "artiste": "Auguste Renoir"
+      },
+      "it": {
+        "titre": "Le figlie di Catulle Mendès",
+        "texte": "sono le tre bambine di un poeta e della compositrice Augusta Holmès, al pianoforte nel 1888. Artura mi dà un quadro al giorno e la storia che c'è dietro; questo mi è rimasto dentro.",
+        "artiste": "Auguste Renoir"
+      },
+      "fr": {
+        "titre": "Les Filles de Catulle Mendès",
+        "texte": "sont les trois filles d'un poète et de la compositrice Augusta Holmès, au piano en 1888. Artura me donne un tableau par jour et l'histoire qui va avec ; celui-ci m'est resté.",
+        "artiste": "Auguste Renoir"
+      },
+      "hu": {
+        "titre": "Catulle Mendès lányai",
+        "texte": "egy költő és Augusta Holmès zeneszerző három kislánya, a zongoránál 1888-ban. Az Artura app minden nap ad egy festményt és a mögötte álló történetet; ez megmaradt bennem.",
+        "artiste": "Auguste Renoir"
+      },
+      "sr": {
+        "titre": "Ćerke Katila Mendesa",
+        "texte": "su tri devojčice jednog pesnika i kompozitorke Ogiste Olmes, za klavirom 1888. Aplikacija Artura mi svakog dana daje jednu sliku i priču iza nje; ova mi je ostala u sećanju.",
+        "artiste": "Ogist Renoar"
+      },
+      "hr": {
+        "titre": "Kćeri Catullea Mendèsa",
+        "texte": "su tri djevojčice jednog pjesnika i skladateljice Auguste Holmès, za klavirom 1888. Aplikacija Artura svaki mi dan daje jednu sliku i priču iza nje; ova mi je ostala u sjećanju.",
+        "artiste": "Auguste Renoir"
+      },
+      "lv": {
+        "titre": "Katila Mendesa meitas",
+        "texte": "ir dzejnieka un komponistes Ogistas Olmesas trīs meitenes pie klavierēm 1888. gadā. Lietotne Artura man katru dienu dod vienu gleznu un stāstu aiz tās; šī man palika atmiņā.",
+        "artiste": "Ogists Renuārs"
+      },
+      "ro": {
+        "titre": "Fiicele lui Catulle Mendès",
+        "texte": "sunt cele trei fetițe ale unui poet și ale compozitoarei Augusta Holmès, la pian, în 1888. Aplicația Artura îmi dă un tablou pe zi și povestea din spatele lui; acesta mi-a rămas în minte.",
+        "artiste": "Auguste Renoir"
+      }
+    },
+    {
+      "type": "oeuvre",
+      "image": "images/oeuvres/gauguin-theiere.jpg",
+      "en": {
+        "titre": "Still Life with Teapot and Fruit",
+        "texte": "was painted in Tahiti in 1896, far from France. Gauguin set an ordinary teapot and mangoes on a white cloth, an homage to Cézanne, whose still lifes he admired.",
+        "artiste": "Paul Gauguin"
+      },
+      "el": {
+        "titre": "Νεκρή φύση με τσαγιέρα και φρούτα",
+        "texte": "ζωγραφίστηκε στην Ταϊτή το 1896, μακριά από τη Γαλλία. Ο Γκογκέν έβαλε μια συνηθισμένη τσαγιέρα και μάνγκο πάνω σε ένα λευκό τραπεζομάντιλο, φόρο τιμής στον Σεζάν, του οποίου θαύμαζε τις νεκρές φύσεις.",
+        "artiste": "Πολ Γκογκέν"
+      },
+      "es-419": {
+        "titre": "Naturaleza muerta con tetera y frutas",
+        "texte": "fue pintada en Tahití en 1896, lejos de Francia. Gauguin puso una tetera común y mangos sobre un mantel blanco, como homenaje a Cézanne, cuyas naturalezas muertas admiraba.",
+        "artiste": "Paul Gauguin"
+      },
+      "it": {
+        "titre": "Natura morta con teiera e frutta",
+        "texte": "fu dipinta a Tahiti nel 1896, lontano dalla Francia. Gauguin dispose una teiera qualunque e dei manghi su una tovaglia bianca, in omaggio a Cézanne, di cui ammirava le nature morte.",
+        "artiste": "Paul Gauguin"
+      },
+      "fr": {
+        "titre": "Nature morte à la théière et aux fruits",
+        "texte": "a été peinte à Tahiti en 1896, loin de la France. Gauguin y pose une théière ordinaire et des mangues sur une nappe blanche, en hommage à Cézanne, dont il admirait les natures mortes.",
+        "artiste": "Paul Gauguin"
+      },
+      "hu": {
+        "titre": "Csendélet teáskannával és gyümölcsökkel",
+        "texte": "Tahitin készült 1896-ban, messze Franciaországtól. Gauguin egy közönséges teáskannát és mangókat tett egy fehér terítőre, tisztelgésül Cézanne előtt, akinek csendéleteit csodálta.",
+        "artiste": "Paul Gauguin"
+      },
+      "sr": {
+        "titre": "Mrtva priroda sa čajnikom i voćem",
+        "texte": "naslikana je na Tahitiju 1896, daleko od Francuske. Gogen je na beli stolnjak stavio običan čajnik i mango, u znak poštovanja prema Sezanu, čijim se mrtvim prirodama divio.",
+        "artiste": "Pol Gogen"
+      },
+      "hr": {
+        "titre": "Mrtva priroda s čajnikom i voćem",
+        "texte": "naslikana je na Tahitiju 1896., daleko od Francuske. Gauguin je na bijeli stolnjak stavio običan čajnik i mango, u čast Cézanneu, čijim se mrtvim prirodama divio.",
+        "artiste": "Paul Gauguin"
+      },
+      "lv": {
+        "titre": "Klusā daba ar tējkannu un augļiem",
+        "texte": "uzgleznota Taiti 1896. gadā, tālu no Francijas. Gogēns uz balta galdauta nolika parastu tējkannu un mango, godinot Sezanu, kura klusās dabas viņš apbrīnoja.",
+        "artiste": "Pols Gogēns"
+      },
+      "ro": {
+        "titre": "Natură statică cu ceainic și fructe",
+        "texte": "a fost pictată în Tahiti în 1896, departe de Franța. Gauguin a așezat un ceainic obișnuit și mango pe o față de masă albă, un omagiu adus lui Cézanne, ale cărui naturi statice le admira.",
+        "artiste": "Paul Gauguin"
+      }
+    }
+  ]
+}

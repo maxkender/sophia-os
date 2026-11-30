@@ -24,7 +24,7 @@ import { chargerReglagesChoixLabel, statsChoixLabel } from "../_shared/fermeture
 import { choisirLabel } from "../_shared/choix_label_equilibre.ts";
 import { CANAL_QUESTIONS_DEFAUT, epinglerQuestions, TEXTE_QUESTIONS_DEFAUT } from "../_shared/slack_questions.ts";
 import { canauxDuBot, historiqueCanal } from "../_shared/slack_messages.ts";
-import { lireTout } from "../_shared/lots.ts";
+import { lireParLots, lireTout } from "../_shared/lots.ts";
 import { texteDeuxiemeCompte } from "../_shared/fin_collaboration.ts";
 import { estLienCourt, handleDuLien, handleMajoritaire, handlesProches, resoudreLienCourt } from "../_shared/handle_liens.ts";
 import { assertRole, corsHeaders, json, messageErreur, secretCronConnu, serviceClient } from "../_shared/supabase.ts";
@@ -1145,16 +1145,15 @@ async function releverCohorte(supabase: Supabase, lundiDemande: string | null) {
   if (error) throw error;
   const ids = (profils ?? []).map((x) => String(x.id));
   if (ids.length === 0) return { ok: true, lundi, comptes: 0 };
-  const { data: comptes, error: errC } = await supabase.from("comptes").select("id, handle_tiktok")
-    .in("poster_id", ids).eq("is_active", true).not("warmup_started_at", "is", null).not("handle_tiktok", "is", null);
-  if (errC) throw errC;
+  // 29/11 : par lots (542 recrues dans la cohorte du 30/11 : un seul in() dépassait la borne de 400 valeurs).
+  const tous = await lireParLots<{ id: string; handle_tiktok: string }>(ids, "Comptes de la cohorte", (lot) =>
+    supabase.from("comptes").select("id, handle_tiktok")
+      .in("poster_id", lot).eq("is_active", true).not("warmup_started_at", "is", null).not("handle_tiktok", "is", null));
   // Relevés en plusieurs passages (cron toutes les 10 min pendant l'heure) : un compte relevé il y a moins d'1 h est sauté,
   // et un passage s'arrête avant la limite de 150 s des fonctions.
-  const tous = (comptes ?? []) as { id: string; handle_tiktok: string }[];
-  const { data: recents } = tous.length
-    ? await supabase.from("ckd_warmup_releves").select("compte_id").in("compte_id", tous.map((c) => c.id))
-      .gte("releve_at", new Date(Date.now() - 60 * 60_000).toISOString())
-    : { data: [] };
+  const depuis = new Date(Date.now() - 60 * 60_000).toISOString();
+  const recents = await lireParLots<{ compte_id: string }>(tous.map((c) => c.id), "Relevés récents de la cohorte", (lot) =>
+    supabase.from("ckd_warmup_releves").select("compte_id").in("compte_id", lot).gte("releve_at", depuis));
   const deja = new Set((recents ?? []).map((r) => String(r.compte_id)));
   const liste = tous.filter((c) => !deja.has(c.id));
   const debut = Date.now();

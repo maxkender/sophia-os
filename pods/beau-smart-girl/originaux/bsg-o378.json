@@ -1,0 +1,54 @@
+{
+  "source_id": "bsg-o378",
+  "type_bleo": "full_test",
+  "titre": "les secrets du louvre que presque personne ne connaît #louvre #histoire #pourtoi",
+  "musique_titre": "effycore",
+  "musique_url": "https://www.tiktok.com/music/effycore-7668805365308114961",
+  "inspirations": [],
+  "notes": "Accroche réécrite après refus du guichet (theme_gagnant : préparer une visite de musée) : anecdotes sur le Louvre. Faits vérifiés : https://en.wikipedia.org/wiki/Louvre (forteresse médiévale, palais royal, musée en 1793) et https://en.wikipedia.org/wiki/Mona_Lisa (volée en 1911, retrouvée en 1913). full test. Accroche jamais faite chez nous, sans thème gagnant connu du label. cta B. Fait vérifié le 9/11 sur https://en.wikipedia.org/wiki/Louvre : ouvert comme musée en 1793. Routine du 30/11 sur BLEO (par_jour 18 ; toute la banque d'images, slide Sophia jamais sur une personne reconnaissable ni sur une appli concurrente ; son en rotation ; validation automatique à 1 h depuis le 29/11, donc aperçus relus avant dépôt). Jauge : 6 full tests et 12 déclinaisons ; seules les lignes 1 et 2 de la boîte se déclinent, donc 2 déclinaisons et 16 full tests. Lignes sautées : 3, 11, 14, 15 (« backed by science »), 4 et 6 (accroches de plus de 120 caractères), 5 (accroche exigée bancale), 7 (« tinas ai »), 8 (« neurosciences »), 9 (« je notes »), 10 (« ge things »), 12 (« enterimarnt »), 13 (« other then »).",
+  "slides": [
+    {
+      "position": 1,
+      "media_id": "83b0d0cb",
+      "texte_overlay": "les secrets du louvre\nque presque personne ne connaît",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    },
+    {
+      "position": 2,
+      "media_id": "4378ffd6",
+      "texte_overlay": "1. c'était une forteresse\n\nles fondations médiévales\nse visitent encore au sous-sol.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    },
+    {
+      "position": 3,
+      "media_id": "fcda4101",
+      "texte_overlay": "2. c'était un palais royal\n\navant versailles,\nles rois vivaient ici.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    },
+    {
+      "position": 4,
+      "media_id": "8826b0ea",
+      "texte_overlay": "3. son histoire d'abord\n\nce matin, j'ai appris que le louvre a ouvert comme musée en 1793, après avoir été un palais.\nj'ai regardé les plafonds autrement.",
+      "texte_sophia": "3. son histoire d'abord\n\nce matin, l'appli Sophia m'a appris que le louvre a ouvert comme musée en 1793, après avoir été un palais.\nj'ai regardé les plafonds autrement.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    },
+    {
+      "position": 5,
+      "media_id": "4afb78c3",
+      "texte_overlay": "4. la joconde a disparu\n\nvolée en 1911,\nretrouvée seulement en 1913.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    },
+    {
+      "position": 6,
+      "media_id": "439eb91e",
+      "texte_overlay": "5. on n'en voit jamais qu'une partie\n\nune vie entière\nne suffirait pas.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    },
+    {
+      "position": 7,
+      "media_id": "edcf8daf",
+      "texte_overlay": "c'est quoi ton œuvre préférée du louvre ?",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    }
+  ]
+}

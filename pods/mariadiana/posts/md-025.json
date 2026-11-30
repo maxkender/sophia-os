@@ -1,0 +1,328 @@
+{
+  "id": "md-025",
+  "source": {
+    "url": "https://www.tiktok.com/@mariadianatudor/photo/7702212317781560598",
+    "vues": 36900,
+    "publie_le": "2026-10-29",
+    "accroche": "Paintings That Devour My Soul"
+  },
+  "type_bleo": "full_test",
+  "titre": {
+    "en": "Paintings With A Story Nobody Tells You",
+    "el": "Πίνακες με ιστορίες που δεν ξέρεις",
+    "es-419": "Pinturas con una historia que nadie te cuenta",
+    "it": "Quadri con una storia che nessuno ti racconta",
+    "fr": "Des tableaux à l'histoire qu'on ne raconte jamais",
+    "hu": "Festmények titkolt történettel",
+    "sr": "Slike s pričom koju vam niko ne priča",
+    "hr": "Slike s pričom koju vam nitko ne priča",
+    "lv": "Gleznas ar stāstu, ko neviens nestāsta",
+    "ro": "Tablouri cu o poveste pe care nu ți-o spune nimeni"
+  },
+  "legendes": {
+    "en": "#arthistory #painting #gainsborough #velazquez #museum",
+    "el": "#ιστορίατηςτέχνης #ζωγραφική #gainsborough #velazquez #μουσείο",
+    "es-419": "#historiadelarte #pintura #gainsborough #velazquez #museo",
+    "it": "#storiadellarte #pittura #gainsborough #velazquez #museo",
+    "fr": "#histoiredelart #peinture #gainsborough #velazquez #musée",
+    "hu": "#művészettörténet #festészet #gainsborough #velazquez #múzeum",
+    "sr": "#istorijaumetnosti #slikarstvo #gainsborough #velazquez #muzej",
+    "hr": "#povijestumjetnosti #slikarstvo #gainsborough #velazquez #muzej",
+    "lv": "#mākslasvēsture #glezniecība #gainsborough #velazquez #muzejs",
+    "ro": "#istoriaartei #pictura #gainsborough #velazquez #muzeu"
+  },
+  "musique": {
+    "titre": "la petite fille de la mer",
+    "url": "https://www.tiktok.com/music/la-petite-fille-de-la-mer-7315897876817824558"
+  },
+  "oeuvres": {
+    "images/oeuvres/gainsborough-elliott.jpg": {
+      "musee": "The Met",
+      "id": "436435",
+      "titre": "Mrs. Grace Dalrymple Elliott (1754?–1823)",
+      "artiste": "Thomas Gainsborough",
+      "date": "1778",
+      "url": "https://www.metmuseum.org/art/collection/search/436435"
+    },
+    "images/oeuvres/velazquez-mariana.jpg": {
+      "musee": "The Met",
+      "id": "437872",
+      "titre": "Mariana of Austria (1634–1696), Queen of Spain",
+      "artiste": "Velázquez",
+      "date": "",
+      "url": "https://www.metmuseum.org/art/collection/search/437872"
+    },
+    "images/oeuvres/steen-malade-amour.jpg": {
+      "musee": "The Met",
+      "id": "437748",
+      "titre": "The Lovesick Maiden",
+      "artiste": "Jan Steen",
+      "date": "ca. 1660",
+      "url": "https://www.metmuseum.org/art/collection/search/437748"
+    },
+    "images/oeuvres/greuze-oeufs-casses.jpg": {
+      "musee": "The Met",
+      "id": "436579",
+      "titre": "Broken Eggs",
+      "artiste": "Jean-Baptiste Greuze",
+      "date": "1756",
+      "url": "https://www.metmuseum.org/art/collection/search/436579"
+    }
+  },
+  "pinterest": {
+    "images/pinterest/pin-12.jpg": "https://www.pinterest.com/pin/1137440449701147188/"
+  },
+  "notes": "Full test (pods/ROUTINE.md §5.4) : accroche neuve de la famille « Paintings That… » de @mariadianatudor (« Paintings That Devour My Soul », 36,9 k vues, 29/10), même gabarit, même musique. Œuvres du domaine public au Met (Open Access, CC0), aucune déjà postée ce mois-ci. Faits vérifiés : Gainsborough, Grace Dalrymple Elliott (1778) : divorcée en 1776, célèbre à Londres ; à Paris pendant la Révolution, emprisonnée ; Journal of My Life during the French Revolution (posthume, 1859) ; exposé à la Royal Academy en 1778. Velázquez, Marie-Anne d'Autriche : promise à Baltasar Carlos (mort en 1646), épouse en 1649 son oncle Philippe IV, à 14 ans. Steen, La Jeune Fille malade d'amour (vers 1660) : le médecin prend le pouls ; adage « Daar baat geen medicijn, want het is minnepijn ». Greuze, Les Œufs cassés (1756) : peint à Rome, Salon de 1757 ; les œufs cassés, la virginité perdue (notice du Met). Slide Artura : version `cta A`, son logo sous le paragraphe, jamais une capture. Couverture : une vraie photo de musée prise sur Pinterest (épingle dans `pinterest`), jamais d'image IA.",
+  "slides": [
+    {
+      "type": "couverture",
+      "image": "images/pinterest/pin-12.jpg",
+      "en": {
+        "titre": "Paintings With A Story Nobody Tells You"
+      },
+      "el": {
+        "titre": "Πίνακες με ιστορίες που δεν ξέρεις"
+      },
+      "es-419": {
+        "titre": "Pinturas con una historia que nadie te cuenta"
+      },
+      "it": {
+        "titre": "Quadri con una storia che nessuno ti racconta"
+      },
+      "fr": {
+        "titre": "Des tableaux à l'histoire qu'on ne raconte jamais"
+      },
+      "hu": {
+        "titre": "Festmények titkolt történettel"
+      },
+      "sr": {
+        "titre": "Slike s pričom koju vam niko ne priča"
+      },
+      "hr": {
+        "titre": "Slike s pričom koju vam nitko ne priča"
+      },
+      "lv": {
+        "titre": "Gleznas ar stāstu, ko neviens nestāsta"
+      },
+      "ro": {
+        "titre": "Tablouri cu o poveste pe care nu ți-o spune nimeni"
+      }
+    },
+    {
+      "type": "oeuvre",
+      "image": "images/oeuvres/gainsborough-elliott.jpg",
+      "en": {
+        "titre": "Grace Dalrymple Elliott",
+        "texte": "was a divorced Scottish woman who became the most talked-about beauty in London. She later lived through the French Revolution in Paris, was thrown into prison, and wrote a memoir of it. Gainsborough showed this portrait in 1778.",
+        "artiste": "Thomas Gainsborough"
+      },
+      "el": {
+        "titre": "Γκρέις Νταλρίμπλ Έλιοτ",
+        "texte": "ήταν μια διαζευγμένη Σκωτσέζα που έγινε η ομορφιά για την οποία μιλούσε όλο το Λονδίνο. Αργότερα έζησε τη Γαλλική Επανάσταση στο Παρίσι, ρίχτηκε στη φυλακή και έγραψε τα απομνημονεύματά της. Ο Γκέινσμπορο εξέθεσε αυτό το πορτρέτο το 1778.",
+        "artiste": "Τόμας Γκέινσμπορο"
+      },
+      "es-419": {
+        "titre": "Grace Dalrymple Elliott",
+        "texte": "era una escocesa divorciada que se convirtió en la belleza de la que hablaba todo Londres. Después vivió la Revolución francesa en París, fue encarcelada y escribió sus memorias. Gainsborough expuso este retrato en 1778.",
+        "artiste": "Thomas Gainsborough"
+      },
+      "it": {
+        "titre": "Grace Dalrymple Elliott",
+        "texte": "era una scozzese divorziata diventata la bellezza di cui parlava tutta Londra. Più tardi visse la Rivoluzione francese a Parigi, fu gettata in prigione e ne scrisse un memoriale. Gainsborough espose questo ritratto nel 1778.",
+        "artiste": "Thomas Gainsborough"
+      },
+      "fr": {
+        "titre": "Grace Dalrymple Elliott",
+        "texte": "était une Écossaise divorcée devenue la beauté dont tout Londres parlait. Elle a ensuite vécu la Révolution française à Paris, a été jetée en prison et en a tiré des mémoires. Gainsborough a exposé ce portrait en 1778.",
+        "artiste": "Thomas Gainsborough"
+      },
+      "hu": {
+        "titre": "Grace Dalrymple Elliott",
+        "texte": "elvált skót nő volt, akiről egész London beszélt. Később Párizsban élte át a francia forradalmat, börtönbe vetették, és megírta az emlékiratait. Gainsborough 1778-ban állította ki ezt a portrét.",
+        "artiste": "Thomas Gainsborough"
+      },
+      "sr": {
+        "titre": "Grejs Dalrimpl Eliot",
+        "texte": "bila je razvedena Škotlanđanka koja je postala lepotica o kojoj je pričao ceo London. Kasnije je u Parizu preživela Francusku revoluciju, bačena je u zatvor i napisala memoare. Gejnsboro je izložio ovaj portret 1778.",
+        "artiste": "Tomas Gejnsboro"
+      },
+      "hr": {
+        "titre": "Grace Dalrymple Elliott",
+        "texte": "bila je razvedena Škotkinja koja je postala ljepotica o kojoj je govorio cijeli London. Poslije je u Parizu proživjela Francusku revoluciju, bačena je u zatvor i napisala memoare. Gainsborough je izložio ovaj portret 1778.",
+        "artiste": "Thomas Gainsborough"
+      },
+      "lv": {
+        "titre": "Greisa Dalrimpla Eliota",
+        "texte": "bija šķīrusies skotiete, par kuru runāja visa Londona. Vēlāk viņa Parīzē pārdzīvoja Franču revolūciju, tika iemesta cietumā un uzrakstīja atmiņas. Geinsboro šo portretu izstādīja 1778. gadā.",
+        "artiste": "Tomass Geinsboro"
+      },
+      "ro": {
+        "titre": "Grace Dalrymple Elliott",
+        "texte": "era o scoțiancă divorțată care a devenit frumusețea despre care vorbea tot Londra. Mai târziu a trăit Revoluția Franceză la Paris, a fost aruncată în închisoare și și-a scris memoriile. Gainsborough a expus acest portret în 1778.",
+        "artiste": "Thomas Gainsborough"
+      }
+    },
+    {
+      "type": "oeuvre",
+      "image": "images/oeuvres/velazquez-mariana.jpg",
+      "en": {
+        "titre": "Mariana of Austria",
+        "texte": "was supposed to marry her cousin, the crown prince of Spain. When he died, she married his father instead, her own uncle Philip IV. She was fourteen. Velázquez painted the young queen in her enormous wig and dress.",
+        "artiste": "Diego Velázquez"
+      },
+      "el": {
+        "titre": "Μαριάνα της Αυστρίας",
+        "texte": "επρόκειτο να παντρευτεί τον ξάδερφό της, τον διάδοχο της Ισπανίας. Όταν εκείνος πέθανε, παντρεύτηκε τον πατέρα του, τον ίδιο της τον θείο, τον Φίλιππο Δ΄. Ήταν δεκατεσσάρων. Ο Βελάθκεθ ζωγράφισε τη νεαρή βασίλισσα με την τεράστια περούκα και το φόρεμά της.",
+        "artiste": "Ντιέγκο Βελάθκεθ"
+      },
+      "es-419": {
+        "titre": "Mariana de Austria",
+        "texte": "iba a casarse con su primo, el heredero de España. Cuando él murió, se casó con su padre, su propio tío Felipe IV. Tenía catorce años. Velázquez pintó a la joven reina con su enorme peluca y su vestido.",
+        "artiste": "Diego Velázquez"
+      },
+      "it": {
+        "titre": "Marianna d'Austria",
+        "texte": "doveva sposare suo cugino, l'erede al trono di Spagna. Quando lui morì, sposò invece suo padre, il suo stesso zio Filippo IV. Aveva quattordici anni. Velázquez dipinse la giovane regina con l'enorme parrucca e l'abito.",
+        "artiste": "Diego Velázquez"
+      },
+      "fr": {
+        "titre": "Marie-Anne d'Autriche",
+        "texte": "devait épouser son cousin, l'héritier du trône d'Espagne. À sa mort, elle a épousé son père à la place, son propre oncle Philippe IV. Elle avait quatorze ans. Vélasquez a peint la jeune reine dans son immense perruque et sa robe.",
+        "artiste": "Diego Vélasquez"
+      },
+      "hu": {
+        "titre": "Ausztriai Mária Anna",
+        "texte": "eredetileg az unokatestvéréhez, a spanyol trónörököshöz ment volna feleségül. Amikor ő meghalt, az apjához, a saját nagybátyjához, IV. Fülöphöz ment hozzá. Tizennégy éves volt. Velázquez óriási parókájában és ruhájában festette meg a fiatal királynét.",
+        "artiste": "Diego Velázquez"
+      },
+      "sr": {
+        "titre": "Marijana Austrijska",
+        "texte": "trebalo je da se uda za svog rođaka, naslednika španskog prestola. Kada je on umro, udala se za njegovog oca, sopstvenog ujaka Filipa IV. Imala je četrnaest godina. Velaskez je naslikao mladu kraljicu u ogromnoj periki i haljini.",
+        "artiste": "Dijego Velaskez"
+      },
+      "hr": {
+        "titre": "Marijana Austrijska",
+        "texte": "trebala se udati za svojega bratića, nasljednika španjolskog prijestolja. Kad je on umro, udala se za njegova oca, vlastitog strica Filipa IV. Imala je četrnaest godina. Velázquez je naslikao mladu kraljicu u golemoj vlasulji i haljini.",
+        "artiste": "Diego Velázquez"
+      },
+      "lv": {
+        "titre": "Austrijas Marianna",
+        "texte": "bija paredzēts precēties ar savu brālēnu, Spānijas troņmantinieku. Kad viņš nomira, viņa apprecēja viņa tēvu, savu tēvoci Filipu IV. Viņai bija četrpadsmit gadu. Velaskess uzgleznoja jauno karalieni milzīgā parūkā un tērpā.",
+        "artiste": "Djego Velaskess"
+      },
+      "ro": {
+        "titre": "Mariana de Austria",
+        "texte": "trebuia să se căsătorească cu vărul ei, moștenitorul tronului Spaniei. Când acesta a murit, s-a măritat în schimb cu tatăl lui, propriul ei unchi, Filip al IV-lea. Avea paisprezece ani. Velázquez a pictat-o pe tânăra regină cu peruca și rochia ei uriașe.",
+        "artiste": "Diego Velázquez"
+      }
+    },
+    {
+      "type": "artura",
+      "image": "images/oeuvres/steen-malade-amour.jpg",
+      "en": {
+        "titre": "The Lovesick Maiden",
+        "texte": "shows a doctor taking a pale girl's pulse. Every Dutch viewer of the 1660s knew the joke: no medicine cures love. I learned to see how every object in the room gives her secret away on Artura, one artwork a day with its story.",
+        "artiste": "Jan Steen"
+      },
+      "el": {
+        "titre": "Η ερωτοχτυπημένη κοπέλα",
+        "texte": "δείχνει έναν γιατρό να πιάνει τον σφυγμό ενός χλωμού κοριτσιού. Κάθε Ολλανδός θεατής της δεκαετίας του 1660 ήξερε το αστείο: κανένα φάρμακο δεν γιατρεύει τον έρωτα. Έμαθα να βλέπω πώς κάθε αντικείμενο στο δωμάτιο προδίδει το μυστικό της στην Artura, ένα έργο τη μέρα με την ιστορία του.",
+        "artiste": "Γιαν Στεν"
+      },
+      "es-419": {
+        "titre": "La joven enferma de amor",
+        "texte": "muestra a un médico tomándole el pulso a una muchacha pálida. Todo espectador holandés de la década de 1660 conocía la broma: no hay remedio para el amor. Aprendí a ver cómo cada objeto del cuarto delata su secreto en Artura, una obra al día con su historia.",
+        "artiste": "Jan Steen"
+      },
+      "it": {
+        "titre": "La fanciulla malata d'amore",
+        "texte": "mostra un medico che sente il polso a una ragazza pallida. Ogni spettatore olandese degli anni Sessanta del Seicento conosceva la battuta: nessuna medicina cura l'amore. Ho imparato a vedere come ogni oggetto della stanza tradisce il suo segreto su Artura, un'opera al giorno con la sua storia.",
+        "artiste": "Jan Steen"
+      },
+      "fr": {
+        "titre": "La Jeune Fille malade d'amour",
+        "texte": "montre un médecin qui prend le pouls d'une jeune fille pâle. Tout spectateur hollandais des années 1660 connaissait la blague : aucun remède ne guérit l'amour. J'ai appris à voir comment chaque objet de la pièce trahit son secret sur Artura, une œuvre par jour avec son histoire.",
+        "artiste": "Jan Steen"
+      },
+      "hu": {
+        "titre": "A szerelembeteg leány",
+        "texte": "egy orvost mutat, aki egy sápadt lány pulzusát méri. Az 1660-as évek minden holland nézője ismerte a tréfát: a szerelemre nincs orvosság. Az Artura appban tanultam meg látni, hogyan árulja el a titkát a szoba minden tárgya: minden nap egy műalkotás a történetével.",
+        "artiste": "Jan Steen"
+      },
+      "sr": {
+        "titre": "Devojka bolesna od ljubavi",
+        "texte": "prikazuje lekara koji meri puls bledoj devojci. Svaki holandski posmatrač iz 1660-ih znao je šalu: nema leka za ljubav. Naučila sam da vidim kako svaki predmet u sobi odaje njenu tajnu u aplikaciji Artura, jedno delo dnevno s njegovom pričom.",
+        "artiste": "Jan Sten"
+      },
+      "hr": {
+        "titre": "Djevojka bolesna od ljubavi",
+        "texte": "prikazuje liječnika koji mjeri puls blijedoj djevojci. Svaki nizozemski promatrač iz 1660-ih znao je šalu: nema lijeka za ljubav. Naučila sam vidjeti kako svaki predmet u sobi odaje njezinu tajnu u aplikaciji Artura, jedno djelo dnevno s njegovom pričom.",
+        "artiste": "Jan Steen"
+      },
+      "lv": {
+        "titre": "No mīlestības slimā meitene",
+        "texte": "rāda ārstu, kas mēra bālas meitenes pulsu. Katrs 17. gadsimta 60. gadu holandiešu skatītājs zināja joku: pret mīlestību zāļu nav. Lietotnē Artura iemācījos redzēt, kā katrs istabas priekšmets nodod viņas noslēpumu: katru dienu viens mākslas darbs ar savu stāstu.",
+        "artiste": "Jans Stens"
+      },
+      "ro": {
+        "titre": "Fata bolnavă de dragoste",
+        "texte": "arată un medic care ia pulsul unei fete palide. Orice privitor olandez din anii 1660 știa gluma: niciun leac nu vindecă iubirea. Am învățat să văd cum fiecare obiect din cameră îi trădează secretul în aplicația Artura, o operă pe zi cu povestea ei.",
+        "artiste": "Jan Steen"
+      }
+    },
+    {
+      "type": "oeuvre",
+      "image": "images/oeuvres/greuze-oeufs-casses.jpg",
+      "en": {
+        "titre": "Broken Eggs",
+        "texte": "looks like a simple kitchen scene. But the eggs on the floor stood for a girl's lost innocence: an old woman confronts the young man who is sneaking away. Greuze painted it in Rome in 1756.",
+        "artiste": "Jean-Baptiste Greuze"
+      },
+      "el": {
+        "titre": "Τα σπασμένα αυγά",
+        "texte": "μοιάζει με μια απλή σκηνή κουζίνας. Όμως τα αυγά στο πάτωμα συμβόλιζαν τη χαμένη αθωότητα μιας κοπέλας: μια ηλικιωμένη γυναίκα τα βάζει με τον νεαρό που προσπαθεί να ξεγλιστρήσει. Ο Γκρεζ το ζωγράφισε στη Ρώμη το 1756.",
+        "artiste": "Ζαν-Μπατίστ Γκρεζ"
+      },
+      "es-419": {
+        "titre": "Los huevos rotos",
+        "texte": "parece una simple escena de cocina. Pero los huevos en el suelo simbolizaban la inocencia perdida de una muchacha: una anciana enfrenta al joven que intenta escabullirse. Greuze lo pintó en Roma en 1756.",
+        "artiste": "Jean-Baptiste Greuze"
+      },
+      "it": {
+        "titre": "Le uova rotte",
+        "texte": "sembra una semplice scena di cucina. Ma le uova sul pavimento simboleggiavano l'innocenza perduta di una ragazza: una vecchia affronta il giovane che sta svignandosela. Greuze lo dipinse a Roma nel 1756.",
+        "artiste": "Jean-Baptiste Greuze"
+      },
+      "fr": {
+        "titre": "Les Œufs cassés",
+        "texte": "ressemble à une simple scène de cuisine. Mais les œufs par terre symbolisaient l'innocence perdue d'une jeune fille : une vieille femme affronte le jeune homme qui s'éclipse. Greuze l'a peint à Rome en 1756.",
+        "artiste": "Jean-Baptiste Greuze"
+      },
+      "hu": {
+        "titre": "A törött tojások",
+        "texte": "egyszerű konyhai jelenetnek tűnik. A földön heverő tojások azonban egy lány elveszett ártatlanságát jelképezték: egy idős asszony számon kéri a kiosonni készülő fiatalembert. Greuze 1756-ban festette Rómában.",
+        "artiste": "Jean-Baptiste Greuze"
+      },
+      "sr": {
+        "titre": "Razbijena jaja",
+        "texte": "izgleda kao obična kuhinjska scena. Ali jaja na podu simbolizovala su izgubljenu nevinost devojke: starica se suprotstavlja mladiću koji se iskrada. Grez ju je naslikao u Rimu 1756.",
+        "artiste": "Žan-Batist Grez"
+      },
+      "hr": {
+        "titre": "Razbijena jaja",
+        "texte": "izgleda kao obična kuhinjska scena. No jaja na podu simbolizirala su izgubljenu nevinost djevojke: starica se suprotstavlja mladiću koji se iskrada. Greuze ju je naslikao u Rimu 1756.",
+        "artiste": "Jean-Baptiste Greuze"
+      },
+      "lv": {
+        "titre": "Sasistās olas",
+        "texte": "izskatās pēc vienkāršas virtuves ainas. Taču olas uz grīdas simbolizēja meitenes zaudēto nevainību: veca sieviete stājas pretī jauneklim, kurš mēģina aizlavīties. Grēzs to uzgleznoja Romā 1756. gadā.",
+        "artiste": "Žans Batists Grēzs"
+      },
+      "ro": {
+        "titre": "Ouăle sparte",
+        "texte": "pare o simplă scenă de bucătărie. Dar ouăle de pe jos simbolizau inocența pierdută a unei fete: o bătrână îl înfruntă pe tânărul care încearcă să se strecoare. Greuze l-a pictat la Roma în 1756.",
+        "artiste": "Jean-Baptiste Greuze"
+      }
+    }
+  ]
+}

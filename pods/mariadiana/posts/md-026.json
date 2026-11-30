@@ -1,0 +1,328 @@
+{
+  "id": "md-026",
+  "source": {
+    "url": "https://www.tiktok.com/@mariadianatudor/photo/7702212317781560598",
+    "vues": 36900,
+    "publie_le": "2026-10-29",
+    "accroche": "Paintings That Devour My Soul"
+  },
+  "type_bleo": "full_test",
+  "titre": {
+    "en": "Paintings I Could Stare At For Hours",
+    "el": "Πίνακες που θα κοίταζα για ώρες",
+    "es-419": "Pinturas que podría mirar por horas",
+    "it": "Quadri che potrei guardare per ore",
+    "fr": "Des tableaux à regarder des heures",
+    "hu": "Festmények, amiket órákig néznék",
+    "sr": "Slike koje bih mogla da gledam satima",
+    "hr": "Slike koje bih mogla gledati satima",
+    "lv": "Gleznas, uz kurām varētu skatīties stundām",
+    "ro": "Tablouri la care m-aș putea uita ore întregi"
+  },
+  "legendes": {
+    "en": "#arthistory #painting #vangogh #vermeer #museum",
+    "el": "#ιστορίατηςτέχνης #ζωγραφική #vangogh #vermeer #μουσείο",
+    "es-419": "#historiadelarte #pintura #vangogh #vermeer #museo",
+    "it": "#storiadellarte #pittura #vangogh #vermeer #museo",
+    "fr": "#histoiredelart #peinture #vangogh #vermeer #musee",
+    "hu": "#művészettörténet #festészet #vangogh #vermeer #múzeum",
+    "sr": "#istorijaumetnosti #slikarstvo #vangogh #vermeer #muzej",
+    "hr": "#povijestumjetnosti #slikarstvo #vangogh #vermeer #muzej",
+    "lv": "#mākslasvēsture #glezniecība #vangogh #vermeer #muzejs",
+    "ro": "#istoriaartei #pictura #vangogh #vermeer #muzeu"
+  },
+  "musique": {
+    "titre": "la petite fille de la mer",
+    "url": "https://www.tiktok.com/music/la-petite-fille-de-la-mer-7315897876817824558"
+  },
+  "oeuvres": {
+    "images/oeuvres/vangogh-cypres.jpg": {
+      "musee": "The Met",
+      "id": "437980",
+      "titre": "Cypresses",
+      "artiste": "Vincent van Gogh",
+      "date": "1889",
+      "url": "https://www.metmuseum.org/art/collection/search/437980"
+    },
+    "images/oeuvres/lorrain-troyennes.jpg": {
+      "musee": "The Met",
+      "id": "435908",
+      "titre": "The Trojan Women Setting Fire to Their Fleet",
+      "artiste": "Claude Lorrain (Claude Gellée)",
+      "date": "ca. 1643",
+      "url": "https://www.metmuseum.org/art/collection/search/435908"
+    },
+    "images/oeuvres/vermeer-luth.jpg": {
+      "musee": "The Met",
+      "id": "437880",
+      "titre": "Young Woman with a Lute",
+      "artiste": "Johannes Vermeer",
+      "date": "ca. 1662–63",
+      "url": "https://www.metmuseum.org/art/collection/search/437880"
+    },
+    "images/oeuvres/canaletto-grand-canal.jpg": {
+      "musee": "The Met",
+      "id": "438102",
+      "titre": "The Grand Canal, Venice, Looking Southeast, with the Campo della Carità to the Right",
+      "artiste": "Canaletto (Giovanni Antonio Canal)",
+      "date": "1730s",
+      "url": "https://www.metmuseum.org/art/collection/search/438102"
+    }
+  },
+  "pinterest": {
+    "images/pinterest/pin-24.jpg": "https://www.pinterest.com/pin/563018699550407/"
+  },
+  "notes": "Full test (pods/ROUTINE.md §5.4) : accroche neuve de la famille « Paintings That… » de @mariadianatudor (« Paintings That Devour My Soul », 36,9 k vues, 29/10), même gabarit, même musique. Œuvres du domaine public au Met (Open Access, CC0), aucune déjà postée ce mois-ci. Faits vérifiés : Van Gogh, Cyprès (juin 1889) : Saint-Rémy, entré à l'asile le 8 mai 1889 ; empâtements épais. Claude Lorrain, Les Troyennes incendiant leur flotte (vers 1643) : Énéide, livre V. Vermeer, Jeune femme au luth (vers 1662-63) : carte de l'Europe au mur (notice du Met). Canaletto, Le Grand Canal (438102) : en Angleterre de 1746 à 1755 environ ; tableau recadré pour retirer le bord et la mire de la photo. Slide Artura : version `cta B`, son logo sous le paragraphe, jamais une capture. Couverture : une vraie photo de musée prise sur Pinterest (épingle dans `pinterest`), jamais d'image IA.",
+  "slides": [
+    {
+      "type": "couverture",
+      "image": "images/pinterest/pin-24.jpg",
+      "en": {
+        "titre": "Paintings I Could Stare At For Hours"
+      },
+      "el": {
+        "titre": "Πίνακες που θα κοίταζα για ώρες"
+      },
+      "es-419": {
+        "titre": "Pinturas que podría mirar por horas"
+      },
+      "it": {
+        "titre": "Quadri che potrei guardare per ore"
+      },
+      "fr": {
+        "titre": "Des tableaux à regarder des heures"
+      },
+      "hu": {
+        "titre": "Festmények, amiket órákig néznék"
+      },
+      "sr": {
+        "titre": "Slike koje bih mogla da gledam satima"
+      },
+      "hr": {
+        "titre": "Slike koje bih mogla gledati satima"
+      },
+      "lv": {
+        "titre": "Gleznas, uz kurām varētu skatīties stundām"
+      },
+      "ro": {
+        "titre": "Tablouri la care m-aș putea uita ore întregi"
+      }
+    },
+    {
+      "type": "oeuvre",
+      "image": "images/oeuvres/vangogh-cypres.jpg",
+      "en": {
+        "titre": "Cypresses",
+        "texte": "was painted in June 1889, only weeks after Van Gogh entered the asylum at Saint-Rémy. The paint is so thick it stands off the canvas, and the whole tree twists upward like a dark flame.",
+        "artiste": "Vincent van Gogh"
+      },
+      "el": {
+        "titre": "Κυπαρίσσια",
+        "texte": "ζωγραφίστηκαν τον Ιούνιο του 1889, λίγες μόλις εβδομάδες αφότου ο Βαν Γκογκ μπήκε στο άσυλο του Σεν-Ρεμί. Η μπογιά είναι τόσο παχιά που ξεχωρίζει από τον καμβά, και όλο το δέντρο στρίβει προς τα πάνω σαν σκοτεινή φλόγα.",
+        "artiste": "Βίνσεντ βαν Γκογκ"
+      },
+      "es-419": {
+        "titre": "Cipreses",
+        "texte": "fueron pintados en junio de 1889, apenas semanas después de que Van Gogh ingresara al asilo de Saint-Rémy. La pintura es tan espesa que sobresale del lienzo, y el árbol entero se retuerce hacia arriba como una llama oscura.",
+        "artiste": "Vincent van Gogh"
+      },
+      "it": {
+        "titre": "Cipressi",
+        "texte": "furono dipinti nel giugno 1889, poche settimane dopo che Van Gogh era entrato nel manicomio di Saint-Rémy. Il colore è così spesso da sporgere dalla tela, e l'intero albero si torce verso l'alto come una fiamma scura.",
+        "artiste": "Vincent van Gogh"
+      },
+      "fr": {
+        "titre": "Cyprès",
+        "texte": "ont été peints en juin 1889, quelques semaines à peine après l'entrée de Van Gogh à l'asile de Saint-Rémy. La peinture est si épaisse qu'elle se détache de la toile, et tout l'arbre se tord vers le haut comme une flamme sombre.",
+        "artiste": "Vincent van Gogh"
+      },
+      "hu": {
+        "titre": "Ciprusok",
+        "texte": "1889 júniusában készült, alig néhány héttel azután, hogy Van Gogh a Saint-Rémy-i elmegyógyintézetbe került. A festék olyan vastag, hogy kiemelkedik a vászonból, és az egész fa sötét lángként csavarodik felfelé.",
+        "artiste": "Vincent van Gogh"
+      },
+      "sr": {
+        "titre": "Čempresi",
+        "texte": "naslikani su u junu 1889, samo nekoliko nedelja nakon što je Van Gog ušao u ludnicu u Sen Remiju. Boja je toliko gusta da se odvaja od platna, a celo drvo se uvija nagore kao tamni plamen.",
+        "artiste": "Vinsent van Gog"
+      },
+      "hr": {
+        "titre": "Čempresi",
+        "texte": "naslikani su u lipnju 1889., samo nekoliko tjedana nakon što je Van Gogh ušao u umobolnicu u Saint-Rémyju. Boja je toliko gusta da se odvaja od platna, a cijelo se stablo uvija prema gore poput tamnog plamena.",
+        "artiste": "Vincent van Gogh"
+      },
+      "lv": {
+        "titre": "Cipreses",
+        "texte": "tika uzgleznotas 1889. gada jūnijā, tikai dažas nedēļas pēc tam, kad Van Gogs nonāca Senremī patversmē. Krāsa ir tik bieza, ka izvirzās no audekla, un viss koks vijas augšup kā tumša liesma.",
+        "artiste": "Vinsents van Gogs"
+      },
+      "ro": {
+        "titre": "Chiparoși",
+        "texte": "au fost pictați în iunie 1889, la doar câteva săptămâni după ce Van Gogh a intrat în azilul de la Saint-Rémy. Vopseaua e atât de groasă încât iese din pânză, iar tot copacul se răsucește în sus ca o flacără întunecată.",
+        "artiste": "Vincent van Gogh"
+      }
+    },
+    {
+      "type": "oeuvre",
+      "image": "images/oeuvres/lorrain-troyennes.jpg",
+      "en": {
+        "titre": "The Trojan Women Setting Fire to Their Fleet",
+        "texte": "tells a story from the Aeneid: tired of years at sea, the women of Troy set their own ships on fire so the journey can finally end. Claude painted it around 1643.",
+        "artiste": "Claude Lorrain"
+      },
+      "el": {
+        "titre": "Οι Τρωαδίτισσες πυρπολούν τον στόλο τους",
+        "texte": "αφηγείται μια ιστορία από την Αινειάδα: κουρασμένες από χρόνια στη θάλασσα, οι γυναίκες της Τροίας βάζουν φωτιά στα ίδια τους τα πλοία για να τελειώσει επιτέλους το ταξίδι. Ο Κλοντ το ζωγράφισε γύρω στο 1643.",
+        "artiste": "Κλοντ Λορέν"
+      },
+      "es-419": {
+        "titre": "Las troyanas incendiando su flota",
+        "texte": "cuenta una historia de la Eneida: cansadas de años en el mar, las mujeres de Troya prenden fuego a sus propios barcos para que el viaje termine por fin. Claude lo pintó hacia 1643.",
+        "artiste": "Claude Lorrain"
+      },
+      "it": {
+        "titre": "Le donne troiane incendiano la flotta",
+        "texte": "racconta una storia dell'Eneide: stanche di anni in mare, le donne di Troia danno fuoco alle loro stesse navi perché il viaggio finisca finalmente. Claude lo dipinse intorno al 1643.",
+        "artiste": "Claude Lorrain"
+      },
+      "fr": {
+        "titre": "Les Troyennes incendiant leur flotte",
+        "texte": "raconte une histoire de l'Énéide : lasses de tant d'années en mer, les femmes de Troie mettent le feu à leurs propres navires pour que le voyage prenne enfin fin. Claude l'a peint vers 1643.",
+        "artiste": "Claude Lorrain"
+      },
+      "hu": {
+        "titre": "A trójai nők felgyújtják hajóhadukat",
+        "texte": "az Aeneis egyik történetét meséli el: a tengeren töltött évekbe belefáradva a trójai nők felgyújtják saját hajóikat, hogy az utazás végre véget érjen. Claude 1643 körül festette.",
+        "artiste": "Claude Lorrain"
+      },
+      "sr": {
+        "titre": "Trojanke pale svoju flotu",
+        "texte": "pripoveda priču iz Eneide: umorne od godina na moru, Trojanke pale sopstvene brodove kako bi se putovanje konačno završilo. Klod ju je naslikao oko 1643.",
+        "artiste": "Klod Loren"
+      },
+      "hr": {
+        "titre": "Trojanke pale svoju flotu",
+        "texte": "pripovijeda priču iz Eneide: umorne od godina na moru, Trojanke pale vlastite brodove kako bi putovanje napokon završilo. Claude ju je naslikao oko 1643.",
+        "artiste": "Claude Lorrain"
+      },
+      "lv": {
+        "titre": "Trojas sievietes aizdedzina savu floti",
+        "texte": "stāsta stāstu no „Eneīdas”: nogurušas no gadiem jūrā, Trojas sievietes aizdedzina pašas savus kuģus, lai ceļojums beidzot beigtos. Klods to uzgleznoja ap 1643. gadu.",
+        "artiste": "Klods Lorēns"
+      },
+      "ro": {
+        "titre": "Troienele incendiindu-și flota",
+        "texte": "spune o poveste din Eneida: obosite după ani pe mare, femeile din Troia dau foc propriilor corăbii ca drumul să se încheie, în sfârșit. Claude l-a pictat în jurul anului 1643.",
+        "artiste": "Claude Lorrain"
+      }
+    },
+    {
+      "type": "artura",
+      "image": "images/oeuvres/vermeer-luth.jpg",
+      "en": {
+        "titre": "Young Woman with a Lute",
+        "texte": "tunes her instrument while looking out of the window, as if she is waiting for someone. I only noticed the map of Europe on the wall behind her because of Artura, which zooms into the details you'd miss.",
+        "artiste": "Johannes Vermeer"
+      },
+      "el": {
+        "titre": "Νεαρή γυναίκα με λαούτο",
+        "texte": "κουρδίζει το όργανό της κοιτάζοντας έξω από το παράθυρο, σαν να περιμένει κάποιον. Πρόσεξα τον χάρτη της Ευρώπης στον τοίχο πίσω της μόνο χάρη στην Artura, που κάνει ζουμ στις λεπτομέρειες που θα σου ξέφευγαν.",
+        "artiste": "Γιοχάνες Βερμέερ"
+      },
+      "es-419": {
+        "titre": "Joven con laúd",
+        "texte": "afina su instrumento mientras mira por la ventana, como si esperara a alguien. Solo noté el mapa de Europa en la pared detrás de ella gracias a Artura, que hace zoom en los detalles que se te escaparían.",
+        "artiste": "Johannes Vermeer"
+      },
+      "it": {
+        "titre": "Giovane donna con liuto",
+        "texte": "accorda lo strumento guardando fuori dalla finestra, come se aspettasse qualcuno. Ho notato la carta d'Europa sul muro dietro di lei solo grazie ad Artura, che ingrandisce i dettagli che ti sfuggirebbero.",
+        "artiste": "Johannes Vermeer"
+      },
+      "fr": {
+        "titre": "Jeune femme au luth",
+        "texte": "accorde son instrument en regardant par la fenêtre, comme si elle attendait quelqu'un. Je n'ai remarqué la carte de l'Europe au mur derrière elle que grâce à Artura, qui zoome sur les détails qu'on raterait.",
+        "artiste": "Johannes Vermeer"
+      },
+      "hu": {
+        "titre": "Fiatal nő lanttal",
+        "texte": "a hangszerét hangolja, miközben kinéz az ablakon, mintha várna valakit. A mögötte lévő falon az Európa-térképet csak az Artura app miatt vettem észre, ami ráközelít a részletekre, amelyek elkerülnék a figyelmed.",
+        "artiste": "Johannes Vermeer"
+      },
+      "sr": {
+        "titre": "Mlada žena s lautom",
+        "texte": "štimuje svoj instrument gledajući kroz prozor, kao da nekoga čeka. Kartu Evrope na zidu iza nje primetila sam tek zahvaljujući aplikaciji Artura, koja zumira detalje koji bi ti promakli.",
+        "artiste": "Johanes Vermer"
+      },
+      "hr": {
+        "titre": "Mlada žena s lutnjom",
+        "texte": "ugađa svoje glazbalo gledajući kroz prozor, kao da nekoga čeka. Kartu Europe na zidu iza nje primijetila sam tek zahvaljujući aplikaciji Artura, koja zumira detalje koji bi ti promaknuli.",
+        "artiste": "Johannes Vermeer"
+      },
+      "lv": {
+        "titre": "Jauna sieviete ar lautu",
+        "texte": "skaņo savu instrumentu, raugoties pa logu, it kā kādu gaidītu. Eiropas karti pie sienas aiz viņas pamanīju tikai pateicoties lietotnei Artura, kas pietuvina detaļas, kuras tu palaistu garām.",
+        "artiste": "Johanness Vermērs"
+      },
+      "ro": {
+        "titre": "Tânără cu lăută",
+        "texte": "își acordează instrumentul privind pe fereastră, ca și cum ar aștepta pe cineva. Am observat harta Europei de pe peretele din spatele ei doar datorită aplicației Artura, care face zoom pe detaliile pe care le-ai rata.",
+        "artiste": "Johannes Vermeer"
+      }
+    },
+    {
+      "type": "oeuvre",
+      "image": "images/oeuvres/canaletto-grand-canal.jpg",
+      "en": {
+        "titre": "The Grand Canal, Venice",
+        "texte": "was painted by Canaletto, so loved by English collectors that he moved to London in 1746 and stayed almost ten years. Every window, gondola and ripple is there.",
+        "artiste": "Canaletto"
+      },
+      "el": {
+        "titre": "Το Μεγάλο Κανάλι, Βενετία",
+        "texte": "το ζωγράφισε ο Καναλέτο, τόσο αγαπητός στους Άγγλους συλλέκτες που μετακόμισε στο Λονδίνο το 1746 και έμεινε σχεδόν δέκα χρόνια. Κάθε παράθυρο, κάθε γόνδολα και κάθε κυματάκι είναι εκεί.",
+        "artiste": "Καναλέτο"
+      },
+      "es-419": {
+        "titre": "El Gran Canal, Venecia",
+        "texte": "fue pintado por Canaletto, tan querido por los coleccionistas ingleses que se mudó a Londres en 1746 y se quedó casi diez años. Cada ventana, cada góndola y cada onda del agua está ahí.",
+        "artiste": "Canaletto"
+      },
+      "it": {
+        "titre": "Il Canal Grande, Venezia",
+        "texte": "fu dipinto da Canaletto, così amato dai collezionisti inglesi che nel 1746 si trasferì a Londra e vi restò quasi dieci anni. Ogni finestra, ogni gondola, ogni increspatura è lì.",
+        "artiste": "Canaletto"
+      },
+      "fr": {
+        "titre": "Le Grand Canal, Venise",
+        "texte": "a été peint par Canaletto, si aimé des collectionneurs anglais qu'il s'installa à Londres en 1746 et y resta près de dix ans. Chaque fenêtre, chaque gondole, chaque ride sur l'eau y est.",
+        "artiste": "Canaletto"
+      },
+      "hu": {
+        "titre": "A Canal Grande, Velence",
+        "texte": "Canaletto festette, akit az angol gyűjtők annyira szerettek, hogy 1746-ban Londonba költözött, és csaknem tíz évig ott maradt. Minden ablak, gondola és fodor ott van rajta.",
+        "artiste": "Canaletto"
+      },
+      "sr": {
+        "titre": "Veliki kanal, Venecija",
+        "texte": "naslikao je Kanaleto, toliko voljen među engleskim kolekcionarima da se 1746. preselio u London i ostao skoro deset godina. Tu je svaki prozor, svaka gondola i svaki talasić.",
+        "artiste": "Kanaleto"
+      },
+      "hr": {
+        "titre": "Veliki kanal, Venecija",
+        "texte": "naslikao je Canaletto, toliko omiljen među engleskim kolekcionarima da se 1746. preselio u London i ostao gotovo deset godina. Tu je svaki prozor, svaka gondola i svaki valić.",
+        "artiste": "Canaletto"
+      },
+      "lv": {
+        "titre": "Lielais kanāls, Venēcija",
+        "texte": "uzgleznoja Kanaleto, kuru angļu kolekcionāri tā mīlēja, ka 1746. gadā viņš pārcēlās uz Londonu un palika tur gandrīz desmit gadus. Tur ir katrs logs, katra gondola un katrs vilnītis.",
+        "artiste": "Kanaleto"
+      },
+      "ro": {
+        "titre": "Canal Grande, Veneția",
+        "texte": "a fost pictat de Canaletto, atât de iubit de colecționarii englezi încât în 1746 s-a mutat la Londra și a rămas aproape zece ani. Fiecare fereastră, gondolă și unduire e acolo.",
+        "artiste": "Canaletto"
+      }
+    }
+  ]
+}

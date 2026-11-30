@@ -32,11 +32,12 @@ vi.mock("@/features/bible/moodboard", async (orig) => ({
   ...(await orig<typeof import("@/features/bible/moodboard")>()),
   lireCartes: () => bible.lireCartes(),
 }));
-const angles = vi.hoisted(() => ({ listerAnglesPlacement: vi.fn(), listerLabelsSlidesFinies: vi.fn() }));
+const angles = vi.hoisted(() => ({ listerAnglesPlacement: vi.fn(), listerLabelsSlidesFinies: vi.fn(), listerLabels100Podz: vi.fn() }));
 vi.mock("@/features/moteur/apiAngles", async (orig) => ({
   ...(await orig<typeof import("@/features/moteur/apiAngles")>()),
   listerAnglesPlacement: () => angles.listerAnglesPlacement(),
   listerLabelsSlidesFinies: () => angles.listerLabelsSlidesFinies(),
+  listerLabels100Podz: () => angles.listerLabels100Podz(),
 }));
 vi.mock("@/features/moteur/apiMultiApp", () => ({
   definirApplicationsLabel: (id: string, apps: string[]) => api.definirApplicationsLabel(id, apps),
@@ -115,6 +116,7 @@ describe("AdminLabelsPage", () => {
     await i18n.changeLanguage("fr");
     angles.listerAnglesPlacement.mockResolvedValue([]);
     angles.listerLabelsSlidesFinies.mockResolvedValue([]);
+    angles.listerLabels100Podz.mockResolvedValue([]);
     bible.lireSources.mockResolvedValue({ sources: [], file: null, semaine: null, regles: null, labels: [] });
     bible.lireCartes.mockResolvedValue([]);
     Object.values(api).forEach((f) => f.mockReset());
@@ -160,10 +162,10 @@ describe("AdminLabelsPage", () => {
     expect(screen.queryByRole("button", { name: "Enregistrer le style" })).not.toBeInTheDocument();
   });
 
-  it("30/11 : « new » sur un label de moins de 3 jours ; « angles missing » sans angle actif pour l'appli du groupe", async () => {
+  it("30/11 : « new » sur un label de moins de 7 jours ; « angles missing » sans angle actif pour l'appli du groupe", async () => {
     const ilYA = (jours: number) => new Date(Date.now() - jours * 86_400_000).toISOString();
     api.listerLabels.mockResolvedValue([
-      { ...LABELS[0], created_at: ilYA(1) },
+      { ...LABELS[0], created_at: ilYA(6) },
       { ...LABELS[1], created_at: ilYA(40) },
     ]);
     // RH : un angle actif pour Sophia, un angle seulement en test pour Unswipe. white_bg : aucun angle.
@@ -182,15 +184,28 @@ describe("AdminLabelsPage", () => {
   });
 
   it("30/11 : pas d'« angles missing » sur un label dont le podz livre des slides finies (l'OS n'y place rien)", async () => {
-    angles.listerLabelsSlidesFinies.mockResolvedValue(["l2"]);
+    angles.listerLabels100Podz.mockResolvedValue([{ label_id: "l2", voie: 2 }]);
     renderPage();
     await screen.findByTestId("groupe-labels-sophia");
     expect(await within(ligne("RH")).findByText("angles missing")).toBeInTheDocument();
     expect(within(ligne("white_bg")).queryByText("angles missing")).toBeNull();
   });
 
+  it("« 100 % podz » sur un label dont tout le stock vient d'un podz, qu'il livre des slides finies ou du texte", async () => {
+    angles.listerLabels100Podz.mockResolvedValue([{ label_id: "l2", voie: 1 }]);
+    angles.listerAnglesPlacement.mockResolvedValue([
+      { id: "a1", label_id: "l1", application_id: ID_SOPHIA, texte: "Le temps récupéré", statut: "actif", created_at: "2026-11-01T00:00:00Z" },
+    ]);
+    renderPage();
+    await screen.findByTestId("groupe-labels-sophia");
+    expect(await within(ligne("white_bg")).findByText("100 % podz")).toBeInTheDocument();
+    expect(within(ligne("RH")).queryByText("100 % podz")).toBeNull();
+    // Voie 1 : l'OS place l'appli lui-même, donc l'angle est attendu comme sur un label d'import.
+    expect(within(ligne("white_bg")).getByText("angles missing")).toBeInTheDocument();
+  });
+
   it("30/11 : sur un label de podz à slides finies, un angle s'ajoute à blanc seulement, jamais actif", async () => {
-    angles.listerLabelsSlidesFinies.mockResolvedValue(["l2"]);
+    angles.listerLabels100Podz.mockResolvedValue([{ label_id: "l2", voie: 2 }]);
     angles.listerAnglesPlacement.mockResolvedValue([
       { id: "a9", label_id: "l2", application_id: ID_SOPHIA, texte: "La carte promet 5 minutes par jour", statut: "test", created_at: "2026-11-30T00:00:00Z" },
     ]);

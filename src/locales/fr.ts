@@ -3860,7 +3860,9 @@ export const fr = {
     },
     labelsPage: {
       neuf: "new",
-      neufAide: "Label créé depuis moins de 3 jours.",
+      neufAide: "Label créé depuis moins de 7 jours.",
+      centPodz: "100 % podz",
+      centPodzAide: "Tout le stock de ce label vient d’un podz : aucune source active.",
       anglesManquants: "angles missing",
       angleABlanc: "angle à blanc",
       anglesManquantsAide: "Ce label sert cette application sans angle de placement actif. Déplie la ligne pour en ajouter un.",

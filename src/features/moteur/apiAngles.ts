@@ -99,3 +99,13 @@ export async function listerLabelsSlidesFinies(): Promise<string[]> {
   if (error) throw error;
   return (data ?? []).map((l) => (l as { label_id: string }).label_id);
 }
+
+/**
+ * Les labels 100 % podz (`labels_100_podz`) : tout leur stock vient d'un podz, aucune source active. `voie` 2 : le
+ * podz livre des slides finies (l'OS n'y place pas l'appli) ; 1 : il livre du texte, que l'OS traduit et place.
+ */
+export async function listerLabels100Podz(): Promise<Array<{ label_id: string; voie: number }>> {
+  const { data, error } = await supabase.from("labels_100_podz").select("label_id, voie");
+  if (error) throw error;
+  return (data ?? []).map((l) => ({ label_id: String((l as { label_id: string }).label_id), voie: Number((l as { voie: number }).voie) }));
+}

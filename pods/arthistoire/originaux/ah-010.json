@@ -1,0 +1,49 @@
+{
+  "source_id": "ah-010",
+  "type_bleo": "full_test",
+  "titre": "Oublié pendant près de deux siècles, Vermeer n'a laissé que 34 tableaux. Le Met en a cinq. ✨ #art #histoire #peinture #vermeer",
+  "musique_titre": "la petite fille de la mera",
+  "musique_url": "https://www.tiktok.com/music/la-petite-fille-de-la-mera-7179941862060051206",
+  "inspirations": [
+    "0dc027c0-fa56-4d30-906e-90d20373191e"
+  ],
+  "notes": "Full test, format « le peintre » (modèle : 0dc027c0, 413 k, « L'HOMME QUI A MAÎTRISÉ L'EAU »). Tableaux du Met, domaine public : Young Woman with a Water Pitcher (vers 1662, objet 437881), A Maid Asleep (vers 1656-57, 437878), Young Woman with a Lute (vers 1662-63, 437880), Study of a Young Woman (vers 1665-67, 437879), Allegory of the Catholic Faith (vers 1670-72, 437877). Faits (Wikipédia en « Johannes Vermeer ») : né en octobre 1632, mort le 15 décembre 1675 (43 ans) ; vit toute sa vie à Delft ; ses tableaux montrent presque tous deux petites pièces de sa maison (Koningsberger) ; il emploie l'outremer naturel (lapis-lazuli), pigment extrêmement cher, comme aucun autre peintre du XVIIe ; sa femme reste avec 11 enfants et des dettes ; redécouvert au XIXe siècle par Waagen et Thoré-Bürger ; 34 tableaux lui sont attribués de façon unanime. Accroche « L'HOMME QUI A MAÎTRISÉ LA LUMIÈRE » écartée (trop proche des deux posts du label).",
+  "slides": [
+    {
+      "position": 1,
+      "media_id": "5ec1b0e1",
+      "texte_overlay": "LE PEINTRE QUE LE MONDE\nA OUBLIÉ PENDANT\nPRÈS DE DEUX SIÈCLES\n\nJohannes Vermeer\n1632-1675",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7624630737328819478/1.jpg"
+    },
+    {
+      "position": 2,
+      "media_id": "dd5feb69",
+      "texte_overlay": "Il passe toute sa vie à Delft.\n\nJeune Fille assoupie, vers 1656",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7624630737328819478/2.jpg"
+    },
+    {
+      "position": 3,
+      "media_id": "13a32de0",
+      "texte_overlay": "Presque toujours deux petites pièces\nde sa maison, la lumière d'une fenêtre.\n\nJeune Femme au luth, vers 1662",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7624630737328819478/3.jpg"
+    },
+    {
+      "position": 4,
+      "media_id": "d6488fca",
+      "texte_overlay": "Il prodigue l'outremer, un bleu tiré\ndu lapis-lazuli, hors de prix.\n\nÉtude de jeune femme, vers 1665",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7624630737328819478/4.jpg"
+    },
+    {
+      "position": 5,
+      "media_id": "77662b5f",
+      "texte_overlay": "Il meurt en 1675, à 43 ans.\nSa femme reste seule avec 11 enfants\net des dettes.\n\nAllégorie de la foi, vers 1670",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7624630737328819478/5.jpg"
+    },
+    {
+      "position": 6,
+      "media_id": "456de072",
+      "texte_overlay": "Redécouvert au XIXe siècle.\nOn ne lui attribue que 34 tableaux.\n\nJeune Femme à l'aiguière, vers 1662",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7624630737328819478/9.jpg"
+    }
+  ]
+}

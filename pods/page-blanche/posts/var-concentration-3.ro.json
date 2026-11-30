@@ -1,0 +1,319 @@
+{
+ "post_id": "var-concentration-3",
+ "slides": {
+  "1": {
+   "textes": {
+    "T1": {
+     "en": [
+      "10/10 things destroying your",
+      "attention span"
+     ],
+     "fr": "10/10 petits détails qui sabotent ton focus",
+     "texte": "10/10 detalii mici care îți sabotează focusul"
+    },
+    "T2": {
+     "en": [
+      ""
+     ],
+     "fr": "",
+     "garder": true,
+     "texte": ""
+    },
+    "T3": {
+     "en": [
+      ""
+     ],
+     "fr": "",
+     "garder": true,
+     "texte": ""
+    },
+    "T4": {
+     "en": [
+      "(niche edition)"
+     ],
+     "fr": "(version niche)",
+     "texte": "(ediție de nișă)",
+     "alignement": "droite"
+    }
+   },
+   "images": {
+    "I1": {
+     "remplacer": {
+      "source": "sources/os_1c992fb5.jpg",
+      "boite": [
+       0,
+       0,
+       1504,
+       2784
+      ]
+     }
+    },
+    "I2": {
+     "remplacer": {
+      "source": "sources/os_043f7624.jpg",
+      "boite": [
+       0,
+       0,
+       1504,
+       2784
+      ]
+     }
+    }
+   }
+  },
+  "2": {
+   "textes": {
+    "T1": {
+     "en": [
+      "consuming while doing everything"
+     ],
+     "fr": "réviser sur [[des sons à paroles]]",
+     "texte": "să înveți pe [[muzică cu versuri]]"
+    },
+    "T2": {
+     "en": [
+      "eating with youtube, walking with podcasts, working",
+      "with music, scrolling while watching netflix"
+     ],
+     "fr": "tu lis ton cours pendant qu'une voix chante dans tes écouteurs, et tu relis 3 fois la même ligne",
+     "texte": "îți citești notițele în timp ce cineva cântă în căști și citești același rând de 3 ori"
+    },
+    "T3": {
+     "en": [
+      "you’re training your",
+      "brain to expect multiple",
+      "streams of input at once"
+     ],
+     "fr": "ton cerveau traite chaque mot qu'il entend, [[même si t'écoutes pas]]",
+     "texte": "creierul procesează fiecare cuvânt pe care îl aude, [[chiar dacă nu asculți]]"
+    },
+    "T4": {
+     "en": [
+      "eventually doing just",
+      "one thing starts to feel",
+      "painfully empty"
+     ],
+     "fr": "pour lire ou écrire, passe [[au son sans paroles]] ou au silence",
+     "texte": "când citești sau scrii, treci pe [[muzică fără versuri]] sau pe liniște"
+    }
+   },
+   "images": {
+    "I1": {
+     "remplacer": {
+      "source": "sources/os_36372f64.jpg",
+      "boite": [
+       0,
+       0,
+       1760,
+       2368
+      ]
+     }
+    }
+   }
+  },
+  "3": {
+   "textes": {
+    "T1": {
+     "en": [
+      "not reading books"
+     ],
+     "fr": "[[« juste l'heure »]]",
+     "texte": "[[„doar să văd ora”]]"
+    },
+    "T2": {
+     "en": [
+      "if most of what you consume",
+      "is short posts, clips, and",
+      "headlines, your brain rarely",
+      "has to hold attention for long"
+     ],
+     "fr": "tu prends ton tel pour voir l'heure, une notif traîne sur l'écran, et 20 minutes plus tard t'es encore dessus",
+     "texte": "iei telefonul să vezi cât e ceasul, te așteaptă o notificare pe ecran și după 20 de minute încă ești pe el"
+    },
+    "T3": {
+     "en": [
+      "books force you to follow one",
+      "idea across pages, remember",
+      "context, and resist the urge for",
+      "something new"
+     ],
+     "fr": "ton tel te sert de montre, donc tu l'allumes [[des dizaines de fois par jour]] sans même y penser",
+     "texte": "telefonul îți ține loc de ceas, așa că aprinzi ecranul [[de zeci de ori pe zi]] fără să-ți dai seama"
+    },
+    "T4": {
+     "en": [
+      "i struggled with stopping",
+      "scrolling until i found this",
+      "thing that blocks my apps",
+      "until i read for 20 minutes"
+     ],
+     "fr": "et quand je l'ouvre quand même, c'est pour camus et le rocher de sisyphe, en 5 min sur [[l'appli Sophia]]",
+     "texte": "iar când îl deschid oricum, sunt 5 min despre de ce s-a născut Renașterea în Italia, [[în aplicația Sophia]]"
+    }
+   },
+   "images": {
+    "I1": "sophia_capture"
+   }
+  },
+  "4": {
+   "textes": {
+    "T1": {
+     "en": [
+      "skipping every boring part"
+     ],
+     "fr": "[[un café toutes les heures]]",
+     "texte": "[[o cafea la fiecare oră]]"
+    },
+    "T2": {
+     "en": [
+      "you skip intros, speed up videos, skim paragraphs,",
+      "jump between chapters"
+     ],
+     "fr": "le 1er te réveille, le 4e te donne les mains moites et le cœur qui s'emballe",
+     "texte": "prima te trezește, de la a 4-a ai palmele transpirate și inima o ia la galop"
+    },
+    "T3": {
+     "en": [
+      "you’re teaching yourself that",
+      "anything slightly slow",
+      "deserves to be escaped"
+     ],
+     "fr": "trop de caféine, c'est [[plus de nervosité]], pas plus de concentration",
+     "texte": "prea multă cafeină înseamnă [[mai multă agitație]], nu mai multă concentrare"
+    },
+    "T4": {
+     "en": [
+      "then real work feels",
+      "unbearable because there’s",
+      "no “skip 10 seconds” button"
+     ],
+     "fr": "reste à 2 ou 3 cafés max, et [[plus rien après 14 h]], sinon ta nuit trinque aussi",
+     "texte": "maxim 2-3 cafele și [[nimic după ora 14]], altfel suferă și somnul tău"
+    }
+   },
+   "images": {
+    "I1": {
+     "remplacer": {
+      "source": "sources/os_09e0be7c.jpg",
+      "boite": [
+       0,
+       0,
+       2368,
+       1760
+      ]
+     }
+    }
+   }
+  },
+  "5": {
+   "textes": {
+    "T1": {
+     "en": [
+      "never travel"
+     ],
+     "fr": "[[« réviser »]]",
+     "texte": "[[„de învățat”]]"
+    },
+    "T2": {
+     "en": [
+      "there's nothing out there you need to experience",
+      "yourself"
+     ],
+     "fr": "c'est tout ce qui est écrit sur ta to-do pour la journée",
+     "texte": "e singurul lucru scris pe lista ta de sarcini pentru toată ziua"
+    },
+    "T3": {
+     "en": [
+      "you can see mountains,",
+      "cities, cultures and people",
+      "through a 6-inch screen",
+      "anyway"
+     ],
+     "fr": "ton cerveau sait pas par où commencer, alors il [[tourne autour]] et trouve mieux à faire",
+     "texte": "creierul nu știe de unde să înceapă, așa că [[îi dă târcoale]] și găsește ceva mai bun de făcut"
+    },
+    "T4": {
+     "en": [
+      "stay where it's",
+      "comfortable"
+     ],
+     "fr": "but flou = [[procrastination]]",
+     "texte": "obiectiv vag = [[procrastinare]]"
+    },
+    "T5": {
+     "en": [
+      "why risk discovering that",
+      "the world is much bigger",
+      "than the life you've built?"
+     ],
+     "fr": "note plutôt un truc précis, genre [[les exos 3 à 6 du chapitre 2]]. là, tu sais quoi faire",
+     "texte": "scrie ceva precis, gen [[ex. 3-6 din capitolul 2]]. acum știi ce ai de făcut"
+    }
+   },
+   "images": {
+    "I1": {
+     "remplacer": {
+      "source": "sources/os_1dd5bc46.jpg",
+      "boite": [
+       0,
+       0,
+       2208,
+       1888
+      ]
+     }
+    }
+   }
+  },
+  "6": {
+   "textes": {
+    "T1": {
+     "en": [
+      "keeping stimulation within reach"
+     ],
+     "fr": "t'y mettre [[sans heure de fin]]",
+     "texte": "să te apuci [[fără oră de final]]"
+    },
+    "T2": {
+     "en": [
+      "your phone is on the desk,",
+      "youtube is one tab away,",
+      "and every distracting app",
+      "is already logged in"
+     ],
+     "fr": "« j'ai toute l'aprem », alors tu traînes, tu relis, tu ranges ton bureau, et au final t'as bossé 20 minutes",
+     "texte": "„am toată după-amiaza”, așa că tragi de timp, recitești, faci ordine pe birou și până la urmă ai lucrat 20 de minute"
+    },
+    "T3": {
+     "en": [
+      "you’re forcing yourself to",
+      "resist temptation hundreds",
+      "of times a day"
+     ],
+     "fr": "un boulot s'étire [[pour remplir tout le temps]] que tu lui donnes",
+     "texte": "munca se întinde mereu [[cât să umple tot timpul]] pe care i-l dai"
+    },
+    "T4": {
+     "en": [
+      "make distraction inconvenient before trying to become",
+      "more disciplined"
+     ],
+     "fr": "fixe une heure de fin, genre 16 h, et [[ton cerveau accélère tout seul]]",
+     "texte": "pune-ți o oră de final, gen 16:00, și [[creierul accelerează singur]]"
+    }
+   },
+   "images": {
+    "I1": {
+     "remplacer": {
+      "source": "sources/os_172292c1.jpg",
+      "boite": [
+       0,
+       0,
+       1760,
+       2368
+      ]
+     }
+    }
+   }
+  }
+ }
+}

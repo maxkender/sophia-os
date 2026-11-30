@@ -1,0 +1,138 @@
+{
+ "id": "dr-080",
+ "format": "liste",
+ "source": {
+  "url": "https://www.tiktok.com/@dorian.frog/photo/7696252759917481236",
+  "vues": 382200,
+  "publie_le": "2026-10-13",
+  "accroche": "10/10 skills to learn if you have ADHD"
+ },
+ "titre": {
+  "en": "10/10 skills to learn instead of doomscrolling",
+  "ro": "abilități 10/10 de învățat în loc să dai scroll",
+  "it": "skill 10/10 da imparare invece di scrollare"
+ },
+ "legendes": {
+  "en": "#niche #skills #selfimprovement #lockedin",
+  "ro": "#abilități #dezvoltarepersonală #învățare #hobby",
+  "it": "#skill #crescitapersonale #imparare #hobby"
+ },
+ "musique": {
+  "titre": "QUANTUM - PHNKR & dnvn & Phonk King",
+  "url": "https://www.tiktok.com/music/original-sound-7550638270103996417"
+ },
+ "notes": "Déclinaison G2 de dr-035 (2/3) : accroche reformulée (« instead of doomscrolling »), autres compétences. Faits : alphabet OTAN ; record de lancer d'avion en papier 88,31 m (Guinness, 2022) ; prise en griffe ; lignes de la clé de sol mi-sol-si-ré-fa. Images Seedream et objets de la banque. En, ro, it ; une couverture par langue.",
+ "slides": [
+  {
+   "type": "couverture",
+   "en": {
+    "titre": "10/10 skills to learn instead of doomscrolling",
+    "image": "images/cerveau-29.jpg",
+    "legende": "(one evening each)"
+   },
+   "ro": {
+    "titre": "abilități 10/10 de învățat în loc să dai scroll",
+    "image": "images/cerveau-31.jpg",
+    "legende": "(câte o seară)"
+   },
+   "it": {
+    "titre": "skill 10/10 da imparare invece di scrollare",
+    "image": "images/cerveau-33.jpg",
+    "legende": "(una serata ciascuna)"
+   }
+  },
+  {
+   "type": "item",
+   "en": {
+    "titre": "The NATO alphabet",
+    "texte": "alfa, bravo, charlie, delta… 26 words, one evening. spelling your name over the phone will never be painful again",
+    "image": "images/objets/micro.png"
+   },
+   "ro": {
+    "titre": "Alfabetul NATO",
+    "texte": "alfa, bravo, charlie, delta… 26 de cuvinte, o seară. să-ți spui numele la telefon nu va mai fi niciodată un chin",
+    "image": "images/objets/micro.png"
+   },
+   "it": {
+    "titre": "L'alfabeto NATO",
+    "texte": "alfa, bravo, charlie, delta… 26 parole, una serata. dettare il tuo nome al telefono non sarà più una tortura",
+    "image": "images/objets/micro.png"
+   }
+  },
+  {
+   "type": "item",
+   "en": {
+    "titre": "Paper planes",
+    "texte": "a good dart fold takes five minutes. the world record throw is over 88 metres",
+    "image": "images/avion-papier.jpg"
+   },
+   "ro": {
+    "titre": "Avioane de hârtie",
+    "texte": "o împăturire bună durează cinci minute. recordul mondial la aruncare e de peste 88 de metri",
+    "image": "images/avion-papier.jpg"
+   },
+   "it": {
+    "titre": "Aeroplanini di carta",
+    "texte": "una buona piega richiede cinque minuti. il record mondiale di lancio supera gli 88 metri",
+    "image": "images/avion-papier.jpg"
+   }
+  },
+  {
+   "type": "item",
+   "app": "sophia",
+   "en": {
+    "titre": "One lesson a day on Sophia",
+    "texte": "10 minutes, a lesson written by an actual professor, then a quiz so it sticks. a better habit than doomscrolling",
+    "telephone": "cours"
+   },
+   "ro": {
+    "titre": "O lecție pe zi pe Sophia",
+    "texte": "10 minute, o lecție scrisă de un profesor adevărat, apoi un quiz ca să rămână. un obicei mai bun decât scrollul fără sfârșit",
+    "telephone": "cours"
+   },
+   "it": {
+    "titre": "Una lezione al giorno su Sophia",
+    "texte": "10 minuti, una lezione scritta da un vero professore, poi un quiz per fissarla. un'abitudine migliore dello scroll infinito",
+    "telephone": "cours"
+   }
+  },
+  {
+   "type": "item",
+   "en": {
+    "titre": "Knife skills",
+    "texte": "learn the claw grip: fingertips tucked in, knuckles guiding the blade. one evening and you chop faster and safer",
+    "image": "images/planche-oignon.jpg"
+   },
+   "ro": {
+    "titre": "Tehnica cuțitului",
+    "texte": "învață priza în gheară: vârfurile degetelor strânse, încheieturile ghidând lama. o seară și tai mai repede și mai sigur",
+    "image": "images/planche-oignon.jpg"
+   },
+   "it": {
+    "titre": "Usare il coltello",
+    "texte": "impara la presa ad artiglio: punte delle dita piegate, nocche che guidano la lama. una serata e tagli più veloce e più sicuro",
+    "image": "images/planche-oignon.jpg"
+   }
+  },
+  {
+   "type": "item",
+   "en": {
+    "titre": "Reading music",
+    "texte": "the lines of the treble clef are e, g, b, d, f: \"every good boy does fine\". one evening and you can read a simple melody",
+    "image": "images/objets/piano.png"
+   },
+   "ro": {
+    "titre": "Citirea notelor",
+    "texte": "liniile portativului în cheia sol sunt mi, sol, si, re, fa. o seară și poți citi o melodie simplă",
+    "image": "images/objets/piano.png"
+   },
+   "it": {
+    "titre": "Leggere la musica",
+    "texte": "le righe del pentagramma in chiave di violino sono mi, sol, si, re, fa. una serata e leggi una melodia semplice",
+    "image": "images/objets/piano.png"
+   }
+  }
+ ],
+ "type_bleo": "declinaison",
+ "parent_contenu_id": "92c986bf-21dc-46fa-a3ec-859cc7a88bb8"
+}

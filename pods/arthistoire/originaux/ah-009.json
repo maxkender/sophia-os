@@ -1,0 +1,55 @@
+{
+  "source_id": "ah-009",
+  "type_bleo": "full_test",
+  "titre": "Des ouvriers agricoles qui jouent aux cartes. L'une de ces scènes est devenue l'un des tableaux les plus chers du monde. 🃏 #art #histoire #peinture #cezanne",
+  "musique_titre": "Aquarelle",
+  "musique_url": "https://www.tiktok.com/music/aquarelle-7476158515262818305",
+  "inspirations": [
+    "1caf3295-4d52-449c-9d0f-174e5c75a123"
+  ],
+  "notes": "Full test, format « un tableau, une histoire » (modèle : 1caf3295). Tableau : The Card Players, Paul Cézanne, 1890-92, The Met 61.101.1, objet 435868, domaine public. Faits (Wikipédia en « The Card Players ») : série de cinq tableaux du début des années 1890 ; les modèles sont des ouvriers agricoles de la région, certains employés au Jas de Bouffan, le domaine de la famille Cézanne près d'Aix ; la version du Met compte quatre personnages, dont un homme debout qui fume la pipe, et des pipes accrochées au mur ; hommes absorbés par leur jeu ; en 2011, la famille royale du Qatar achète une autre version pour un prix estimé entre 250 et 320 millions de dollars (Vanity Fair, février 2012). Accroches écartées : « CE SONT DE SIMPLES PAYSANS ET POURTANT ... », « LE TABLEAU À 250 MILLIONS ».",
+  "slides": [
+    {
+      "position": 1,
+      "media_id": "7565c678",
+      "texte_overlay": "UN TABLEAU DE CETTE SÉRIE\nS'EST VENDU 250 MILLIONS\nET POURTANT ...",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7611667019158539552/1.jpg"
+    },
+    {
+      "position": 2,
+      "media_id": "1f50a813",
+      "texte_overlay": "Ses modèles ?\nDes ouvriers agricoles près d'Aix,\ncertains employés sur le domaine familial.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7611667019158539552/2.jpg"
+    },
+    {
+      "position": 3,
+      "media_id": "6e8bb94e",
+      "texte_overlay": "Ils jouent aux cartes,\nabsorbés par leur partie.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7611667019158539552/3.jpg"
+    },
+    {
+      "position": 4,
+      "media_id": "5cfb7e28",
+      "texte_overlay": "Debout derrière eux,\nun homme fume la pipe.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7611667019158539552/4.jpg"
+    },
+    {
+      "position": 5,
+      "media_id": "4cdec4b9",
+      "texte_overlay": "Cézanne peindra\ndes joueurs de cartes cinq fois.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7611667019158539552/5.jpg"
+    },
+    {
+      "position": 6,
+      "media_id": "d42b3f5d",
+      "texte_overlay": "En 2011, la famille royale du Qatar\nachète l'une de ces versions.\nPrix estimé : 250 millions de dollars.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7611667019158539552/6.jpg"
+    },
+    {
+      "position": 7,
+      "media_id": "232c9fe1",
+      "texte_overlay": "Les Joueurs de cartes\nPaul Cézanne\n1890-1892",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7611667019158539552/12.jpg"
+    }
+  ]
+}

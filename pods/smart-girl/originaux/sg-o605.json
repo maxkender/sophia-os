@@ -1,0 +1,57 @@
+{
+ "source_id": "sg-o605",
+ "type_bleo": "declinaison",
+ "parent_contenu_id": "96c14713-8226-43f5-b566-5513f954a745",
+ "titre": "elegance doesn't look the same on every woman: these are elegant archetypes seen through celebrities #elegance #archetypes #style #smartgirl #icons",
+ "musique_titre": "original sound - ᯓsky✮",
+ "musique_url": "https://www.tiktok.com/music/original-sound-sky-7557769430395013904",
+ "inspirations": [
+  "905ac33d-906a-4223-9d93-29df2e258b6f"
+ ],
+ "notes": "cta A. Déclinaison G1 de la ligne 12 de la boîte (parent 96c14713, langue source en) : accroche du parent mot pour mot. Archétypes du parent (Marilyn Monroe la douceur stratégique, Monica Bellucci la femme fatale maîtrisée, Diana la diplomate émotionnelle, Jacqueline Kennedy l'intellect discret, Grace Kelly l'autorité calme). Sophia sur Jackie Kennedy comme chez le parent ; la slide Sophia n'est pas sur une personne reconnaissable (cta A). CTA : cta A = dernier item, à la première personne ; cta B = au milieu du deck, sur un fait ou une histoire ; cta C = l'appli comme rituel à la place du scroll (« an app like Sophia »). Le texte de base ne cite jamais Sophia ; la version Sophia est dans texte_sophia.",
+ "slides": [
+  {
+   "position": 1,
+   "media_id": "318b0e07",
+   "texte_overlay": "elegance doesn't look the same\non every woman\n\nthese are elegant archetypes\nseen through celebrities",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7671621634410777877/1.jpg"
+  },
+  {
+   "position": 2,
+   "media_id": "8c97217d",
+   "texte_overlay": "1. marilyn monroe\n\nstrategic softness.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7671621634410777877/2.jpg"
+  },
+  {
+   "position": 3,
+   "media_id": "32075319",
+   "texte_overlay": "2. monica bellucci\n\nthe controlled femme fatale.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7671621634410777877/3.jpg"
+  },
+  {
+   "position": 4,
+   "media_id": "fa838d07",
+   "texte_overlay": "3. princess diana\n\nthe emotional diplomat.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7671621634410777877/4.jpg"
+  },
+  {
+   "position": 5,
+   "media_id": "ea429e26",
+   "texte_overlay": "4. jacqueline kennedy\n\nthe quiet intellect. i build\nmine every morning.",
+   "texte_sophia": "4. jacqueline kennedy\n\nthe quiet intellect. i build mine on an app\nlike Sophia.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7671621634410777877/5.jpg"
+  },
+  {
+   "position": 6,
+   "media_id": "4064589f",
+   "texte_overlay": "5. grace kelly\n\ncalm authority.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7671621634410777877/6.jpg"
+  },
+  {
+   "position": 7,
+   "media_id": "0cd6134f",
+   "texte_overlay": "which one are you?",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7671621634410777877/7.jpg"
+  }
+ ]
+}

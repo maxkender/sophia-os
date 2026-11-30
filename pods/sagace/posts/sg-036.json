@@ -12,7 +12,12 @@
   "cs": "Dovednosti 10/10, u kterých budeš litovat, že ses je nenaučil",
   "hu": "Készségek 10/10, amiket megbánsz, ha nem tanulod meg",
   "el": "Δεξιότητες 10/10 που θα μετανιώσεις που δεν έμαθες",
-  "sr": "Veštine 10/10 za kojima ćeš žaliti ako ih ne naučiš"
+  "sr": "Veštine 10/10 za kojima ćeš žaliti ako ih ne naučiš",
+  "es-419": "Habilidades 10/10 que te arrepentirás de no haber aprendido",
+  "pl": "Umiejętności 10/10, których będziesz żałować, że się nie nauczyłeś",
+  "sk": "Zručnosti 10/10, ktoré budeš ľutovať, že si sa nenaučil",
+  "hr": "Vještine 10/10 za kojima ćeš žaliti ako ih ne naučiš",
+  "lv": "Prasmes 10/10, kuras tu nožēlosi neapguvis"
  },
  "legendes": {
   "fr": "Compétences 10/10 que tu regretteras de ne pas avoir apprises #apprendresurtiktok #learnontiktok #developpementpersonnel",
@@ -25,13 +30,18 @@
   "cs": "Dovednosti 10/10, u kterých budeš litovat, že ses je nenaučil #učímesenatiktoku #osobnírozvoj #dovednosti",
   "hu": "Készségek 10/10, amiket megbánsz, ha nem tanulod meg #tanuljtiktokon #önfejlesztés #készségek",
   "el": "Δεξιότητες 10/10 που θα μετανιώσεις που δεν έμαθες #μάθεστοtiktok #αυτοβελτίωση #δεξιότητες",
-  "sr": "Veštine 10/10 za kojima ćeš žaliti ako ih ne naučiš #učinatiktoku #samorazvoj #veštine"
+  "sr": "Veštine 10/10 za kojima ćeš žaliti ako ih ne naučiš #učinatiktoku #samorazvoj #veštine",
+  "es-419": "Habilidades 10/10 que te arrepentirás de no haber aprendido #aprendeentiktok #desarrollopersonal #habilidades",
+  "pl": "Umiejętności 10/10, których będziesz żałować, że się nie nauczyłeś #uczsięnatiktoku #rozwójosobisty #umiejętności",
+  "sk": "Zručnosti 10/10, ktoré budeš ľutovať, že si sa nenaučil #učímesanatiktoku #osobnýrozvoj #zručnosti",
+  "hr": "Vještine 10/10 za kojima ćeš žaliti ako ih ne naučiš #učinatiktoku #osobnirazvoj #vještine",
+  "lv": "Prasmes 10/10, kuras tu nožēlosi neapguvis #mācītiestiktokā #pašattīstība #prasmes"
  },
  "musique": {
   "titre": "original sound - クリスティーナ",
   "url": "https://www.tiktok.com/music/original-sound-6863714000329657093"
  },
- "notes": "Full test du 23/11 « Compétences 10/10 que tu regretteras de ne pas avoir apprises », en 11 langues (dont hu, el, sr). Étapes : conduire, parler une 2e langue, Sophia (cta C, « APPRENDRE / TANT QU'IL EST TEMPS »), épargner chaque mois, danser, lire plus de livres. Écartés faute de vidéo native correcte : belle écriture (hu, el, sr), autodéfense (de, hu, el). Vidéos de conduite choisies sans élève en miniature.",
+ "notes": "Full test du 23/11 « Compétences 10/10 que tu regretteras de ne pas avoir apprises », en 11 langues (dont hu, el, sr). Étapes : conduire, parler une 2e langue, Sophia (cta C, « APPRENDRE / TANT QU'IL EST TEMPS »), épargner chaque mois, danser, lire plus de livres. Écartés faute de vidéo native correcte : belle écriture (hu, el, sr), autodéfense (de, hu, el). Vidéos de conduite choisies sans élève en miniature. Rattrapage du 30/11 : es-419, hr, lv, pl, sk (cta C) ; lv langue : vidéo sur l'apprentissage de l'allemand (Uzdevumi LV), faute de mieux en letton ; lv épargne : INDEXO (1,5 k vues) ; miniatures écartées : invités TV (sk danse, lv épargne), photos de banque d'images (hr danse, es-419 conduite) ; lv lecture : atbalstslulv (1,7 k vues).",
  "slides": [
   {
    "type": "couverture",
@@ -274,6 +284,116 @@
      {
       "t": "AKO IH NE NAUČIŠ",
       "cap": 100
+     }
+    ]
+   },
+   "es-419": {
+    "lignes": [
+     {
+      "t": "HABILIDADES",
+      "couleur": "brun",
+      "cap": 144
+     },
+     {
+      "t": "QUE TE",
+      "cap": 110
+     },
+     {
+      "t": "ARREPENTIRÁS",
+      "couleur": "brun",
+      "cap": 170
+     },
+     {
+      "t": "DE NO HABER APRENDIDO",
+      "cap": 93
+     }
+    ]
+   },
+   "pl": {
+    "lignes": [
+     {
+      "t": "UMIEJĘTNOŚCI,",
+      "couleur": "brun",
+      "cap": 120
+     },
+     {
+      "t": "KTÓRYCH BĘDZIESZ",
+      "cap": 100
+     },
+     {
+      "t": "ŻAŁOWAĆ,",
+      "couleur": "brun",
+      "cap": 220
+     },
+     {
+      "t": "ŻE SIĘ NIE NAUCZYŁEŚ",
+      "cap": 93
+     }
+    ]
+   },
+   "sk": {
+    "lignes": [
+     {
+      "t": "ZRUČNOSTI,",
+      "couleur": "brun",
+      "cap": 144
+     },
+     {
+      "t": "KTORÉ BUDEŠ",
+      "cap": 105
+     },
+     {
+      "t": "ĽUTOVAŤ,",
+      "couleur": "brun",
+      "cap": 220
+     },
+     {
+      "t": "ŽE SI SA NENAUČIL",
+      "cap": 93
+     }
+    ]
+   },
+   "hr": {
+    "lignes": [
+     {
+      "t": "VJEŠTINE",
+      "couleur": "brun",
+      "cap": 144
+     },
+     {
+      "t": "ZA KOJIMA ĆEŠ",
+      "cap": 105
+     },
+     {
+      "t": "ŽALITI",
+      "couleur": "brun",
+      "cap": 240
+     },
+     {
+      "t": "AKO IH NE NAUČIŠ",
+      "cap": 100
+     }
+    ]
+   },
+   "lv": {
+    "lignes": [
+     {
+      "t": "PRASMES,",
+      "couleur": "brun",
+      "cap": 144
+     },
+     {
+      "t": "KURAS TU",
+      "cap": 110
+     },
+     {
+      "t": "NOŽĒLOSI",
+      "couleur": "brun",
+      "cap": 200
+     },
+     {
+      "t": "NEAPGUVIS",
+      "cap": 120
      }
     ]
    }
@@ -532,6 +652,121 @@
     "sous": [
      "≈ 30 sati za učenje"
     ]
+   },
+   "es-419": {
+    "titre": [
+     "APRENDER",
+     [
+      {
+       "t": "A MANEJAR",
+       "couleur": "#2f6fc0"
+      }
+     ]
+    ],
+    "video": {
+     "id": "gtSTOcqfgjU",
+     "titre": "maneja standar en 10 minutos PRINCIPIANTES que quieren saber como conducir automovil desde cero 0",
+     "chaine": "Karmalan8",
+     "vues": "5.3 M de vistas",
+     "date": "hace 5 años",
+     "duree": "10:02",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_mYsjC42nG5_lfq8LNh2LfnTGxi0Ix_P6I_i5pVGJrJHg=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "≈ 30 horas para aprender"
+    ]
+   },
+   "pl": {
+    "titre": [
+     "NAUCZYĆ SIĘ",
+     [
+      {
+       "t": "JEŹDZIĆ AUTEM",
+       "couleur": "#2f6fc0"
+      }
+     ]
+    ],
+    "video": {
+     "id": "Oh5jo8nGCK4",
+     "titre": "JAK RUSZYĆ SAMOCHODEM? PIERWSZY RAZ ZA KIEROWNICĄ!",
+     "chaine": "ABC Prawo Jazdy",
+     "vues": "566 tys. wyświetleń",
+     "date": "4 lata temu",
+     "duree": "10:50",
+     "avatar": "https://yt3.ggpht.com/_uSIvjs4ptXY5h1QTrUVBUnsdHnpvSIZIVxmAPlom-crP84TXxL2sK7Nk9aWcYZkyhgO5MYm8A=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "≈ 30 godzin nauki"
+    ]
+   },
+   "sk": {
+    "titre": [
+     "NAUČIŤ SA",
+     [
+      {
+       "t": "ŠOFÉROVAŤ",
+       "couleur": "#2f6fc0"
+      }
+     ]
+    ],
+    "video": {
+     "id": "2-dSYgKWhE4",
+     "titre": "Rozbiehanie a radenie rýchlostí autoškola FUN",
+     "chaine": "Autoškola FUN",
+     "vues": "90 tis. zhliadnutí",
+     "date": "pred 2 rokmi",
+     "duree": "13:21",
+     "avatar": "https://yt3.ggpht.com/e_YtQAKlKb42SRevhiBLhq3Sy8zjdD3fHr00D55crPHw2RMgc7kqy8vA3oJrASWjEkMQcH_PmVQ=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "≈ 30 hodín na naučenie"
+    ]
+   },
+   "hr": {
+    "titre": [
+     "NAUČITI",
+     [
+      {
+       "t": "VOZITI AUTO",
+       "couleur": "#2f6fc0"
+      }
+     ]
+    ],
+    "video": {
+     "id": "XfZi4rWOoQY",
+     "titre": "ŠALABAHTER pokretanje vozila",
+     "chaine": "Instruktor Trulac",
+     "vues": "318 tis. pregleda",
+     "date": "prije 5 godina",
+     "duree": "6:28",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_k3jby-hit5F69eKTFINyrQ7Timu197tTDn60AjZLdCnTA=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "≈ 30 sati učenja"
+    ]
+   },
+   "lv": {
+    "titre": [
+     "IEMĀCĪTIES",
+     [
+      {
+       "t": "VADĪT AUTO",
+       "couleur": "#2f6fc0"
+      }
+     ]
+    ],
+    "video": {
+     "id": "NaRmzaf16bc",
+     "titre": "☝️Pirmā braukšanas nodarbība, lietas kas Tev jāzin! braukšanas uzsākšana lietojot sajūgu!",
+     "chaine": "Motogurulv",
+     "vues": "43 tūkst. skatījumu",
+     "date": "pirms 6 gadiem",
+     "duree": "12:33",
+     "avatar": "https://yt3.ggpht.com/dKTus_1J1h5dxyGhnIRa1AavUt8pUVmlNFofE5UNzR1ZzYc4n2taKXifv0C1vBHca0IoPSDF=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "≈ 30 stundas mācību"
+    ]
    }
   },
   {
@@ -788,6 +1023,121 @@
     "sous": [
      "≈ 6 meseci za učenje"
     ]
+   },
+   "es-419": {
+    "titre": [
+     "HABLAR",
+     [
+      {
+       "t": "OTRO IDIOMA",
+       "couleur": "#e0a02a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "YFsuefrt7e0",
+     "titre": "APRENDE Cualquier IDIOMA en 6 PASOS de manera AUTODIDACTA (ejemplo con INGLÉS)",
+     "chaine": "Mr. Salas",
+     "vues": "1.3 M de vistas",
+     "date": "hace 4 años",
+     "duree": "20:50",
+     "avatar": "https://yt3.ggpht.com/8EWgoC40UrQ_iRmt1o_6FcV8FDzR4YXhEH0PKTVeIcwtHH6rMQmcNG7WrJcYZoHA4fjTetI5lw=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "≈ 6 meses para aprender"
+    ]
+   },
+   "pl": {
+    "titre": [
+     "MÓWIĆ",
+     [
+      {
+       "t": "W OBCYM JĘZYKU",
+       "couleur": "#e0a02a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "x_v1IbJeFKk",
+     "titre": "Zaskakująco prosty sposób na naukę języka obcego w PÓŁ ROKU!",
+     "chaine": "blvamlkess",
+     "vues": "100 tys. wyświetleń",
+     "date": "1 rok temu",
+     "duree": "5:59",
+     "avatar": "https://yt3.ggpht.com/QDu2oiF7js9B9F02uyUPkLXQyAasCwcGN9hJrf9_kuB6rEM6Ooiey9JvQz4Y521xYeF2w5ly=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "≈ 6 miesięcy nauki"
+    ]
+   },
+   "sk": {
+    "titre": [
+     "HOVORIŤ",
+     [
+      {
+       "t": "CUDZÍM JAZYKOM",
+       "couleur": "#e0a02a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "uBJwLOkrOcY",
+     "titre": "Ako sa naučiť Angličtinu rýchlo? Alebo akýkoľvek cudzí jazyk zadarmo.",
+     "chaine": "Martin Kamenický",
+     "vues": "11 tis. zhliadnutí",
+     "date": "pred 5 rokmi",
+     "duree": "7:11",
+     "avatar": "https://yt3.ggpht.com/Ug7kLgC_OkK3eObVH-FpMFnTS5yf05xiB2tdmEfuKBPXrSwv7Gx7JKG8s40jDxmbl2e4tAzn=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "≈ 6 mesiacov na naučenie"
+    ]
+   },
+   "hr": {
+    "titre": [
+     "GOVORITI",
+     [
+      {
+       "t": "STRANI JEZIK",
+       "couleur": "#e0a02a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "X2KPJWevdgc",
+     "titre": "Savjeti za učenje stranih jezika 📓💡",
+     "chaine": "Video Diaries by Martina",
+     "vues": "29 tis. pregleda",
+     "date": "prije 10 godina",
+     "duree": "2:42",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_mKoxxAREuN-jjeopdF0zizIWY3sWnNg1soFDjNQ--MBCM=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "≈ 6 mjeseci učenja"
+    ]
+   },
+   "lv": {
+    "titre": [
+     "MĀCĪTIES",
+     [
+      {
+       "t": "SVEŠVALODU",
+       "couleur": "#e0a02a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "WkSyo0HWoP8",
+     "titre": "Kā viegli iemācīties vācu valodu? Digitāli resursi skolēniem",
+     "chaine": "Uzdevumi LV",
+     "vues": "1,3 tūkst. skatījumu",
+     "date": "pirms 1 gada",
+     "duree": "1:23",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_nrmmCwvfrkBlPsoQXytJjx_esFCZ37GooacEg2-cMTSkc=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "≈ 6 mēneši mācību"
+    ]
    }
   },
   {
@@ -1022,6 +1372,111 @@
     },
     "sous": [
      "5 min dnevno"
+    ]
+   },
+   "es-419": {
+    "titre": [
+     "APRENDER",
+     [
+      {
+       "t": "MIENTRAS HAY TIEMPO",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "lo que abro",
+      "en lugar de hacer scroll."
+     ]
+    },
+    "sous": [
+     "5 min al día"
+    ]
+   },
+   "pl": {
+    "titre": [
+     "UCZYĆ SIĘ,",
+     [
+      {
+       "t": "PÓKI JEST CZAS",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "to otwieram",
+      "zamiast scrollować."
+     ]
+    },
+    "sous": [
+     "5 min dziennie"
+    ]
+   },
+   "sk": {
+    "titre": [
+     "UČIŤ SA,",
+     [
+      {
+       "t": "KÝM JE ČAS",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "toto otváram",
+      "namiesto scrollovania."
+     ]
+    },
+    "sous": [
+     "5 min denne"
+    ]
+   },
+   "hr": {
+    "titre": [
+     "UČITI",
+     [
+      {
+       "t": "DOK JE VRIJEME",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "ovo otvaram",
+      "umjesto skrolanja."
+     ]
+    },
+    "sous": [
+     "5 min dnevno"
+    ]
+   },
+   "lv": {
+    "titre": [
+     "MĀCĪTIES,",
+     [
+      {
+       "t": "KAMĒR IR LAIKS",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "to es atveru",
+      "ritināšanas vietā."
+     ]
+    },
+    "sous": [
+     "5 min dienā"
     ]
    }
   },
@@ -1279,6 +1734,121 @@
     "sous": [
      "1 sat za učenje"
     ]
+   },
+   "es-419": {
+    "titre": [
+     "AHORRAR",
+     [
+      {
+       "t": "CADA MES",
+       "couleur": "#3c9a5f"
+      }
+     ]
+    ],
+    "video": {
+     "id": "1MEn0n9Hd-w",
+     "titre": "Cómo Ahorrar si Ganas Poco Dinero | 5 Hábitos EFECTIVOS para ahorrar dinero",
+     "chaine": "Aprendiz Financiero",
+     "vues": "773 k vistas",
+     "date": "hace 2 años",
+     "duree": "5:46",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_ny2pn05vLtbz7imN2Y6ywAkLHoTvRRVIL142eDcQtnJao=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 hora para aprender"
+    ]
+   },
+   "pl": {
+    "titre": [
+     "OSZCZĘDZAĆ",
+     [
+      {
+       "t": "CO MIESIĄC",
+       "couleur": "#3c9a5f"
+      }
+     ]
+    ],
+    "video": {
+     "id": "d60pnuBVxfI",
+     "titre": "oszczędzanie pieniędzy jest proste, serio",
+     "chaine": "serio proste",
+     "vues": "94 tys. wyświetleń",
+     "date": "1 rok temu",
+     "duree": "10:12",
+     "avatar": "https://yt3.ggpht.com/GzcBDAsknTR6x-xdgQW0fyhXwK8cRXTWKoTV8xieAa0JokmHtPGontdUU_1muGLyj8Mof6gk6A=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 godzina nauki"
+    ]
+   },
+   "sk": {
+    "titre": [
+     "ŠETRIŤ",
+     [
+      {
+       "t": "KAŽDÝ MESIAC",
+       "couleur": "#3c9a5f"
+      }
+     ]
+    ],
+    "video": {
+     "id": "UefRTPQXo5o",
+     "titre": "Ako UŠETRIŤ peniaze? 💸",
+     "chaine": "Zmudri G",
+     "vues": "12 tis. zhliadnutí",
+     "date": "pred 4 rokmi",
+     "duree": "7:32",
+     "avatar": "https://yt3.ggpht.com/p_CIV9QJWk3BYDivKbVfPd49CclbB9Z30XmJDq_PLh-1VI3Y9Y2J4Htld_2oE2Y1yB5cjMjlNFQ=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 hodina na naučenie"
+    ]
+   },
+   "hr": {
+    "titre": [
+     "ŠTEDJETI",
+     [
+      {
+       "t": "SVAKI MJESEC",
+       "couleur": "#3c9a5f"
+      }
+     ]
+    ],
+    "video": {
+     "id": "TcxwJ97hNGg",
+     "titre": "Uštedi Novac Lako - 9 Brzih Trikova Za Štednju Novca",
+     "chaine": "Online Lekcije",
+     "vues": "114 tis. pregleda",
+     "date": "prije 6 godina",
+     "duree": "4:12",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_kndmnvomlEwE9V4uQhJdiJ6yHE9seAWqySGtawHQV--e0=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 sat učenja"
+    ]
+   },
+   "lv": {
+    "titre": [
+     "KRĀT",
+     [
+      {
+       "t": "NAUDU",
+       "couleur": "#3c9a5f"
+      }
+     ]
+    ],
+    "video": {
+     "id": "_rMuZpafbaE",
+     "titre": "Kāda jēga krāt naudu?",
+     "chaine": "INDEXO",
+     "vues": "1,5 tūkst. skatījumu",
+     "date": "pirms 7 gadiem",
+     "duree": "2:44",
+     "avatar": "https://yt3.ggpht.com/7H-_-6WOy3WR5VQ6z9fsY-3hqhEKb7CET5lEBI6kbpO8t0ZBYFYGgVH1KRSJXmU0TIEfwRybqg=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 stunda mācību"
+    ]
    }
   },
   {
@@ -1535,6 +2105,121 @@
     "sous": [
      "2-3 sata za učenje"
     ]
+   },
+   "es-419": {
+    "titre": [
+     "APRENDER",
+     [
+      {
+       "t": "A BAILAR",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "ieczAz4DI3M",
+     "titre": "5 PASOS que DEBES APRENDER para BAILAR (de TODO) 🕺🚀",
+     "chaine": "Baila Facilito",
+     "vues": "5.2 M de vistas",
+     "date": "hace 4 años",
+     "duree": "13:54",
+     "avatar": "https://yt3.ggpht.com/1vI3CQHm387wdluYo7uYPbGGHtZ1w4MV7WoW0v41TWV2F3d32TIzOBZlVH7u1eJPwVAPk0aX=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "2-3 horas para aprender"
+    ]
+   },
+   "pl": {
+    "titre": [
+     "NAUCZYĆ SIĘ",
+     [
+      {
+       "t": "TAŃCZYĆ",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "kVDC6M07uFI",
+     "titre": "3 proste ruchy taneczne dla osób, które nie wiedzą, jak tańczyć NAUCZYSZ SIĘ?",
+     "chaine": "Dance Control - Naucz się tańczyć w zaledwie 2 dni",
+     "vues": "95 tys. wyświetleń",
+     "date": "3 lata temu",
+     "duree": "9:21",
+     "avatar": "https://yt3.ggpht.com/fpTOK0LWgZckSLaxegrPGGVmO6h0kFCrEBPT4EQ42PMiY03ISpvwlbxxat0XnXQKZJN9WMpT4A=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "2-3 godziny nauki"
+    ]
+   },
+   "sk": {
+    "titre": [
+     "NAUČIŤ SA",
+     [
+      {
+       "t": "TANCOVAŤ",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "QVrFuZVeAoQ",
+     "titre": "Ako tancovať tanec CHA-CHA - Základný krok | FRIMart studio",
+     "chaine": "FRIMart studio",
+     "vues": "4,5 tis. zhliadnutí",
+     "date": "pred 9 rokmi",
+     "duree": "2:29",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_kNw3TJ5v9tVj3kL9WAOLY157Wxkcayc5rQyv4tmjDD2Zk=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "2-3 hodiny na naučenie"
+    ]
+   },
+   "hr": {
+    "titre": [
+     "NAUČITI",
+     [
+      {
+       "t": "PLESATI",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "m1JeZsFozCM",
+     "titre": "Tečaj plesa 014 - Disco 01 - Ksenija i Nicolas - Plesni centar Zagreb",
+     "chaine": "PlesniCentarZagreb",
+     "vues": "364 tis. pregleda",
+     "date": "prije 15 godina",
+     "duree": "10:04",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_m79KlwHyiEvWC3NfZ1gaisCeXzozI-VTQpiGonUCHBlhI=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "2-3 sata učenja"
+    ]
+   },
+   "lv": {
+    "titre": [
+     "IEMĀCĪTIES",
+     [
+      {
+       "t": "DEJOT",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "PPvraNMvonA",
+     "titre": "Deju kursi - Lēnais Valsis. Maiņsolis pārejai uz L griezienu",
+     "chaine": "Egils Smagris",
+     "vues": "75 tūkst. skatījumu",
+     "date": "pirms 16 gadiem",
+     "duree": "1:59",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_kvv9nFUJ4WFlz9LE81_2N4n-bBfHOl88K5RZ5VqrV_ZTE=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "2-3 stundas mācību"
+    ]
    }
   },
   {
@@ -1790,6 +2475,121 @@
     },
     "sous": [
      "20 min dnevno"
+    ]
+   },
+   "es-419": {
+    "titre": [
+     "LEER MÁS",
+     [
+      {
+       "t": "LIBROS",
+       "couleur": "#8a5cc2"
+      }
+     ]
+    ],
+    "video": {
+     "id": "2UhEXPrHoRo",
+     "titre": "📚 ¿Cómo leer MÁS libros sin morir en el intento? ¡Funciona! ️• ESMARCOREYES",
+     "chaine": "Señor R",
+     "vues": "13 k vistas",
+     "date": "hace 1 año",
+     "duree": "19:45",
+     "avatar": "https://yt3.ggpht.com/_du5Imh14M4m37bfAvFoz4Oc6Ewv8iT-YvTz3wZluvUkq0AALIygV-24hul3cVN9QiVk6syl0w=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "20 min al día"
+    ]
+   },
+   "pl": {
+    "titre": [
+     "CZYTAĆ",
+     [
+      {
+       "t": "WIĘCEJ KSIĄŻEK",
+       "couleur": "#8a5cc2"
+      }
+     ]
+    ],
+    "video": {
+     "id": "0st6KDrRidw",
+     "titre": "JAK CZYTAĆ WIĘCEJ?  Jak czytamy + 100 książek rocznie 📚📚",
+     "chaine": "Zaksiążkowane",
+     "vues": "198 tys. wyświetleń",
+     "date": "6 lat temu",
+     "duree": "12:06",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_lrsJk3PhePWPb6aYPSR5HiVMWffhVw117rJtUOB_XTkw=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "20 min dziennie"
+    ]
+   },
+   "sk": {
+    "titre": [
+     "ČÍTAŤ",
+     [
+      {
+       "t": "VIAC KNÍH",
+       "couleur": "#8a5cc2"
+      }
+     ]
+    ],
+    "video": {
+     "id": "9mNaCil_RtY",
+     "titre": "Takto by si mal čítať knihy.",
+     "chaine": "Alex Ratan Štencel",
+     "vues": "450 zhliadnutí",
+     "date": "pred 2 rokmi",
+     "duree": "8:46",
+     "avatar": "https://yt3.ggpht.com/wJdfUgrzDXzVXstxt5L7mlW7emeABs8o01Wre_7wK5R-LDARhqMtxLNiOLqOCtD47PCs3y8F=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "20 min denne"
+    ]
+   },
+   "hr": {
+    "titre": [
+     "ČITATI",
+     [
+      {
+       "t": "VIŠE KNJIGA",
+       "couleur": "#8a5cc2"
+      }
+     ]
+    ],
+    "video": {
+     "id": "lqhHsawD0dQ",
+     "titre": "Kako više čitati (popis knjiga koje preporučam) //Ep: 91",
+     "chaine": "Nađi Način",
+     "vues": "2,5 tis. pregleda",
+     "date": "prije 4 godine",
+     "duree": "14:13",
+     "avatar": "https://yt3.ggpht.com/AKKsX75sbr36pmAO5XR6grNUY6h1ahofp_Tfh0gXjXGb9BXbxWe2UAEgmvJWh8mntahKqXK6FaY=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "20 min dnevno"
+    ]
+   },
+   "lv": {
+    "titre": [
+     "LASĪT",
+     [
+      {
+       "t": "VAIRĀK GRĀMATU",
+       "couleur": "#8a5cc2"
+      }
+     ]
+    ],
+    "video": {
+     "id": "7H6gByBg18k",
+     "titre": "Grāmatu lasīšanas paradumi",
+     "chaine": "atbalstslulv",
+     "vues": "1,7 tūkst. skatījumu",
+     "date": "pirms 12 gadiem",
+     "duree": "5:30",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_mHjT2U2ftSDcqZZB-AiQsitvWDwJUOr9tvflIiZqb8Lw=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "20 min dienā"
     ]
    }
   }

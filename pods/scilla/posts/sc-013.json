@@ -1,0 +1,442 @@
+{
+ "id": "sc-013",
+ "titre": {
+  "en": "5 paintings that will help you love winter",
+  "de": "5 Gemälde, die dich den Winter lieben lassen",
+  "fr": "5 tableaux qui vont te faire aimer l'hiver",
+  "it": "5 quadri che ti faranno amare l'inverno",
+  "es": "5 cuadros que te harán amar el invierno",
+  "pt-BR": "5 pinturas que vão te fazer amar o inverno",
+  "nl": "5 schilderijen waardoor je van de winter gaat houden",
+  "pl": "5 obrazów, dzięki którym pokochasz zimę",
+  "tr": "Kışı sevmene yardım edecek 5 tablo",
+  "sr": "5 slika zbog kojih ćeš zavoleti zimu",
+  "cs": "5 obrazů, díky kterým si zamiluješ zimu",
+  "ro": "5 tablouri care te ajută să iubești iarna",
+  "hu": "5 festmény, amitől megszereted a telet",
+  "lv": "5 gleznas, kas palīdzēs tev iemīlēt ziemu"
+ },
+ "legendes": {
+  "en": "winter looks different when you slow down ❄️\n#art #paintings #winter #arthistory #slowliving",
+  "de": "der Winter sieht anders aus, wenn du langsamer wirst ❄️\n#kunst #gemälde #winter #kunstgeschichte #slowliving",
+  "fr": "l'hiver a une autre tête quand on ralentit ❄️\n#art #peinture #hiver #histoiredelart #slowliving",
+  "it": "l'inverno cambia quando rallenti ❄️\n#arte #pittura #inverno #storiadellarte #slowliving",
+  "es": "el invierno se ve distinto cuando vas más despacio ❄️\n#arte #pintura #invierno #historiadelarte #slowliving",
+  "pt-BR": "o inverno fica diferente quando você desacelera ❄️\n#arte #pintura #inverno #historiadaarte #slowliving",
+  "nl": "de winter ziet er anders uit als je vertraagt ❄️\n#kunst #schilderijen #winter #kunstgeschiedenis #slowliving",
+  "pl": "zima wygląda inaczej, kiedy zwalniasz ❄️\n#sztuka #malarstwo #zima #historiasztuki #slowliving",
+  "tr": "yavaşladığında kış başka görünür ❄️\n#sanat #tablolar #kış #sanattarihi #slowliving",
+  "sr": "zima izgleda drugačije kad usporiš ❄️\n#umetnost #slike #zima #istorijaumetnosti #slowliving",
+  "cs": "zima vypadá jinak, když zpomalíš ❄️\n#umění #obrazy #zima #dějinyumění #slowliving",
+  "ro": "iarna arată altfel când încetinești ❄️\n#artă #picturi #iarnă #istoriaartei #slowliving",
+  "hu": "a tél másnak látszik, ha lelassulsz ❄️\n#művészet #festmények #tél #művészettörténet #slowliving",
+  "lv": "ziema izskatās citāda, kad palēnini tempu ❄️\n#māksla #gleznas #ziema #mākslasvēsture #slowliving"
+ },
+ "musique": {
+  "titre": "Doo Wop",
+  "url": "https://www.tiktok.com/music/Doo-Wop-5000000001211054791"
+ },
+ "oeuvres": {
+  "images/oeuvres/vanderneer-riviere-gelee.jpg": {
+   "musee": "The Met",
+   "id": "437192",
+   "titre": "Sports on a Frozen River",
+   "artiste": "Aert van der Neer",
+   "date": "ca. 1660",
+   "url": "https://www.metmuseum.org/art/collection/search/437192"
+  },
+  "images/oeuvres/sisley-moret-hiver.jpg": {
+   "musee": "The Met",
+   "id": "437686",
+   "titre": "Rue Eugène Moussoir at Moret: Winter",
+   "artiste": "Alfred Sisley",
+   "date": "1891",
+   "url": "https://www.metmuseum.org/art/collection/search/437686"
+  },
+  "images/oeuvres/koekkoek-hiver.jpg": {
+   "musee": "The Met",
+   "id": "436826",
+   "titre": "Winter Landscape, Holland",
+   "artiste": "Barend Cornelis Koekkoek",
+   "date": "1833",
+   "url": "https://www.metmuseum.org/art/collection/search/436826"
+  },
+  "images/oeuvres/berghe-patineurs.jpg": {
+   "musee": "The Met",
+   "id": "438373",
+   "titre": "A Winter Landscape with Ice Skaters and an Imaginary Castle",
+   "artiste": "Christoffel van den Berghe",
+   "date": "ca. 1615–20",
+   "url": "https://www.metmuseum.org/art/collection/search/438373"
+  },
+  "images/oeuvres/beerstraten-sloten.jpg": {
+   "musee": "The Met",
+   "id": "435633",
+   "titre": "Skating at Sloten, near Amsterdam",
+   "artiste": "Johannes Abrahamsz Beerstraten",
+   "date": "",
+   "url": "https://www.metmuseum.org/art/collection/search/435633"
+  },
+  "images/oeuvres/sansetsu-hiver.jpg": {
+   "musee": "The Met",
+   "id": "57173",
+   "titre": "Winter Landscape",
+   "artiste": "Kano Sansetsu 狩野山雪",
+   "date": "second quarter of the 17th century",
+   "url": "https://www.metmuseum.org/art/collection/search/57173"
+  }
+ },
+ "notes": "Full test (accroche jamais faite chez nous), famille « 5 … that will help you … » au format de @scilla2047 : aimer l'hiver (fin novembre). Couverture : van der Neer, Sports on a Frozen River (ca. 1660, Met 437192). Faits : Rue Eugène Moussoir at Moret: Winter (Sisley, 1891, Met 437686) ; Winter Landscape, Holland (Koekkoek, 1833, Met 436826) : canal gelé, promeneurs ; A Winter Landscape with Ice Skaters and an Imaginary Castle (van den Berghe, ca. 1615–20, Met 438373) : le château est imaginaire, d'après le titre du Met ; Skating at Sloten, near Amsterdam (Beerstraten, Met 435633) ; Winter Landscape (Kano Sansetsu, deuxième quart du XVIIe s., encre sur papier, Met 57173). Slide Artura (4) : van den Berghe avec le logo ; cta A.",
+ "slides": [
+  {
+   "type": "couverture",
+   "image": "images/oeuvres/vanderneer-riviere-gelee.jpg",
+   "cadrage": {
+    "y": 0.55
+   },
+   "en": {
+    "titre": "5 paintings that will help you love {winter}"
+   },
+   "de": {
+    "titre": "5 Gemälde, die dich {den Winter} lieben lassen"
+   },
+   "fr": {
+    "titre": "5 tableaux qui vont te faire aimer {l'hiver}"
+   },
+   "it": {
+    "titre": "5 quadri che ti faranno amare {l'inverno}"
+   },
+   "es": {
+    "titre": "5 cuadros que te harán amar {el invierno}"
+   },
+   "pt-BR": {
+    "titre": "5 pinturas que vão te fazer amar {o inverno}"
+   },
+   "nl": {
+    "titre": "5 schilderijen waardoor je van {de winter} gaat houden"
+   },
+   "pl": {
+    "titre": "5 obrazów, dzięki którym pokochasz {zimę}"
+   },
+   "tr": {
+    "titre": "{Kışı} sevmene yardım edecek 5 tablo"
+   },
+   "sr": {
+    "titre": "5 slika zbog kojih ćeš zavoleti {zimu}"
+   },
+   "cs": {
+    "titre": "5 obrazů, díky kterým si zamiluješ {zimu}"
+   },
+   "ro": {
+    "titre": "5 tablouri care te ajută să iubești {iarna}"
+   },
+   "hu": {
+    "titre": "5 festmény, amitől megszereted {a telet}"
+   },
+   "lv": {
+    "titre": "5 gleznas, kas palīdzēs tev iemīlēt {ziemu}"
+   }
+  },
+  {
+   "type": "point",
+   "image": "images/oeuvres/sisley-moret-hiver.jpg",
+   "en": {
+    "titre": "Moret in Winter",
+    "texte": "A street, a wall, snow already turning grey. Sisley found the soft colors hiding in a cold day: pink, lilac, a little blue."
+   },
+   "de": {
+    "titre": "Moret im Winter",
+    "texte": "Eine Straße, eine Mauer, Schnee, der schon grau wird. Sisley fand die weichen Farben, die sich in einem kalten Tag verstecken: Rosa, Flieder, ein wenig Blau."
+   },
+   "fr": {
+    "titre": "Moret en hiver",
+    "texte": "Une rue, un mur, une neige qui grisaille déjà. Sisley a trouvé les couleurs douces cachées dans un jour froid : du rose, du lilas, un peu de bleu."
+   },
+   "it": {
+    "titre": "Moret d'inverno",
+    "texte": "Una strada, un muro, la neve che diventa già grigia. Sisley ha trovato i colori morbidi nascosti in una giornata fredda: rosa, lilla, un po' di blu."
+   },
+   "es": {
+    "titre": "Moret en invierno",
+    "texte": "Una calle, un muro, una nieve que ya se vuelve gris. Sisley encontró los colores suaves escondidos en un día frío: rosa, lila, un poco de azul."
+   },
+   "pt-BR": {
+    "titre": "Moret no inverno",
+    "texte": "Uma rua, um muro, a neve já ficando cinza. Sisley encontrou as cores suaves escondidas num dia frio: rosa, lilás, um pouco de azul."
+   },
+   "nl": {
+    "titre": "Moret in de winter",
+    "texte": "Een straat, een muur, sneeuw die al grijs wordt. Sisley vond de zachte kleuren die zich in een koude dag verstoppen: roze, lila, een beetje blauw."
+   },
+   "pl": {
+    "titre": "Moret zimą",
+    "texte": "Ulica, mur, śnieg, który już szarzeje. Sisley znalazł miękkie kolory ukryte w mroźnym dniu: róż, liliowy, odrobinę błękitu."
+   },
+   "tr": {
+    "titre": "Kışın Moret",
+    "texte": "Bir sokak, bir duvar, şimdiden grileşen kar. Sisley soğuk bir günde saklı yumuşak renkleri buldu: pembe, leylak, biraz mavi."
+   },
+   "sr": {
+    "titre": "Moret zimi",
+    "texte": "Ulica, zid, sneg koji već sivi. Sisli je pronašao meke boje skrivene u hladnom danu: ružičastu, lila, malo plave."
+   },
+   "cs": {
+    "titre": "Moret v zimě",
+    "texte": "Ulice, zeď, sníh, který už šedne. Sisley našel jemné barvy schované ve studeném dni: růžovou, šeříkovou, trochu modré."
+   },
+   "ro": {
+    "titre": "Moret iarna",
+    "texte": "O stradă, un zid, zăpadă care deja se face gri. Sisley a găsit culorile blânde ascunse într-o zi rece: roz, liliachiu, puțin albastru."
+   },
+   "hu": {
+    "titre": "Moret télen",
+    "texte": "Egy utca, egy fal, a hó már szürkül. Sisley megtalálta a hideg napban rejtőző lágy színeket: rózsaszínt, lilát, egy kis kéket."
+   },
+   "lv": {
+    "titre": "Morē ziemā",
+    "texte": "Iela, siena, sniegs, kas jau kļūst pelēks. Sislejs aukstā dienā atrada paslēptas maigas krāsas: rozā, ceriņkrāsu, mazliet zilas."
+   }
+  },
+  {
+   "type": "point",
+   "image": "images/oeuvres/koekkoek-hiver.jpg",
+   "en": {
+    "titre": "Winter Landscape, Holland",
+    "texte": "Bare trees, a frozen canal, people walking home before dark. Koekkoek painted the cold so carefully you can almost feel the quiet."
+   },
+   "de": {
+    "titre": "Winterlandschaft, Holland",
+    "texte": "Kahle Bäume, ein zugefrorener Kanal, Menschen auf dem Heimweg vor der Dunkelheit. Koekkoek malte die Kälte so sorgfältig, dass man die Stille fast spürt."
+   },
+   "fr": {
+    "titre": "Paysage d'hiver, Hollande",
+    "texte": "Des arbres nus, un canal gelé, des gens qui rentrent avant la nuit. Koekkoek a peint le froid avec tant de soin qu'on sent presque le silence."
+   },
+   "it": {
+    "titre": "Paesaggio invernale, Olanda",
+    "texte": "Alberi spogli, un canale ghiacciato, persone che tornano a casa prima del buio. Koekkoek ha dipinto il freddo con tanta cura che quasi si sente il silenzio."
+   },
+   "es": {
+    "titre": "Paisaje de invierno, Holanda",
+    "texte": "Árboles desnudos, un canal helado, gente volviendo a casa antes de que oscurezca. Koekkoek pintó el frío con tanto cuidado que casi se siente el silencio."
+   },
+   "pt-BR": {
+    "titre": "Paisagem de inverno, Holanda",
+    "texte": "Árvores nuas, um canal congelado, gente voltando para casa antes de escurecer. Koekkoek pintou o frio com tanto cuidado que dá para quase sentir o silêncio."
+   },
+   "nl": {
+    "titre": "Winterlandschap, Holland",
+    "texte": "Kale bomen, een bevroren vaart, mensen die voor het donker naar huis lopen. Koekkoek schilderde de kou zo zorgvuldig dat je de stilte bijna voelt."
+   },
+   "pl": {
+    "titre": "Zimowy pejzaż, Holandia",
+    "texte": "Nagie drzewa, zamarznięty kanał, ludzie wracający do domu przed zmrokiem. Koekkoek namalował chłód tak starannie, że niemal czuć ciszę."
+   },
+   "tr": {
+    "titre": "Kış Manzarası, Hollanda",
+    "texte": "Çıplak ağaçlar, donmuş bir kanal, hava kararmadan eve yürüyen insanlar. Koekkoek soğuğu öyle özenle resmetti ki sessizliği neredeyse hissediyorsun."
+   },
+   "sr": {
+    "titre": "Zimski pejzaž, Holandija",
+    "texte": "Golo drveće, zaleđen kanal, ljudi koji idu kući pre mraka. Kukuk je hladnoću naslikao tako pažljivo da skoro osećaš tišinu."
+   },
+   "cs": {
+    "titre": "Zimní krajina, Holandsko",
+    "texte": "Holé stromy, zamrzlý kanál, lidé jdou domů, než se setmí. Koekkoek namaloval zimu tak pečlivě, že skoro cítíš to ticho."
+   },
+   "ro": {
+    "titre": "Peisaj de iarnă, Olanda",
+    "texte": "Copaci goi, un canal înghețat, oameni care merg acasă înainte de întuneric. Koekkoek a pictat frigul atât de atent încât aproape simți liniștea."
+   },
+   "hu": {
+    "titre": "Téli táj, Hollandia",
+    "texte": "Csupasz fák, befagyott csatorna, sötétedés előtt hazafelé tartó emberek. Koekkoek olyan gondosan festette meg a hideget, hogy szinte érzed a csendet."
+   },
+   "lv": {
+    "titre": "Ziemas ainava Holandē",
+    "texte": "Kaili koki, aizsalis kanāls, cilvēki, kas pirms tumsas iet mājup. Koekkoeks gleznoja aukstumu tik rūpīgi, ka gandrīz var sajust klusumu."
+   }
+  },
+  {
+   "type": "artura",
+   "image": "images/oeuvres/berghe-patineurs.jpg",
+   "en": {
+    "titre": "Skaters and an Imaginary Castle",
+    "texte": "Look closer: dozens of tiny skaters, and a castle that never existed. I look at one painting a day on Artura, and now I catch details everywhere."
+   },
+   "de": {
+    "titre": "Eisläufer und ein erfundenes Schloss",
+    "texte": "Schau genauer hin: Dutzende winzige Eisläufer und ein Schloss, das es nie gab. Ich schaue mir auf Artura jeden Tag ein Gemälde an, und jetzt sehe ich überall Details."
+   },
+   "fr": {
+    "titre": "Patineurs et château imaginaire",
+    "texte": "Regarde de plus près : des dizaines de minuscules patineurs, et un château qui n'a jamais existé. Je regarde un tableau par jour sur Artura, et maintenant je vois des détails partout."
+   },
+   "it": {
+    "titre": "Pattinatori e un castello immaginario",
+    "texte": "Guarda meglio: decine di minuscoli pattinatori e un castello che non è mai esistito. Guardo un quadro al giorno su Artura, e ora colgo dettagli ovunque."
+   },
+   "es": {
+    "titre": "Patinadores y un castillo imaginario",
+    "texte": "Mira de cerca: decenas de patinadores diminutos y un castillo que nunca existió. Miro un cuadro al día en Artura, y ahora veo detalles en todas partes."
+   },
+   "pt-BR": {
+    "titre": "Patinadores e um castelo imaginário",
+    "texte": "Olhe de perto: dezenas de patinadores minúsculos e um castelo que nunca existiu. Vejo uma pintura por dia no Artura, e agora percebo detalhes em todo lugar."
+   },
+   "nl": {
+    "titre": "Schaatsers en een verzonnen kasteel",
+    "texte": "Kijk beter: tientallen piepkleine schaatsers en een kasteel dat nooit heeft bestaan. Ik kijk elke dag naar één schilderij op Artura, en nu zie ik overal details."
+   },
+   "pl": {
+    "titre": "Łyżwiarze i wymyślony zamek",
+    "texte": "Przyjrzyj się: dziesiątki maleńkich łyżwiarzy i zamek, którego nigdy nie było. Codziennie oglądam jeden obraz w aplikacji Artura, a teraz wszędzie dostrzegam szczegóły."
+   },
+   "tr": {
+    "titre": "Patenciler ve Hayali Bir Şato",
+    "texte": "Yakından bak: düzinelerce minik patenci ve hiç var olmamış bir şato. Artura'da her gün bir tabloya bakıyorum, artık her yerde detay yakalıyorum."
+   },
+   "sr": {
+    "titre": "Klizači i izmišljeni zamak",
+    "texte": "Pogledaj bolje: desetine sićušnih klizača i zamak koji nikad nije postojao. Svaki dan gledam jednu sliku u aplikaciji Artura i sada svuda primećujem detalje."
+   },
+   "cs": {
+    "titre": "Bruslaři a smyšlený hrad",
+    "texte": "Podívej se zblízka: desítky drobných bruslařů a hrad, který nikdy neexistoval. Každý den si v aplikaci Artura prohlížím jeden obraz a teď si všímám detailů všude."
+   },
+   "ro": {
+    "titre": "Patinatori și un castel imaginar",
+    "texte": "Uită-te mai atent: zeci de patinatori minusculi și un castel care n-a existat niciodată. Mă uit la un tablou pe zi pe Artura și acum văd detalii peste tot."
+   },
+   "hu": {
+    "titre": "Korcsolyázók és egy képzeletbeli kastély",
+    "texte": "Nézd közelebbről: több tucat apró korcsolyázó, és egy kastély, ami sosem létezett. Az Artura alkalmazásban naponta nézek egy festményt, és már mindenhol látom a részleteket."
+   },
+   "lv": {
+    "titre": "Slidotāji un iedomu pils",
+    "texte": "Paskaties tuvāk: desmitiem sīku slidotāju un pils, kas nekad nav pastāvējusi. Katru dienu lietotnē Artura aplūkoju vienu gleznu, un tagad visur pamanu detaļas."
+   }
+  },
+  {
+   "type": "point",
+   "image": "images/oeuvres/beerstraten-sloten.jpg",
+   "en": {
+    "titre": "Skating at Sloten",
+    "texte": "A village church, a heavy sky, everyone out on the ice anyway. Winter here isn't something to get through, it's where people meet."
+   },
+   "de": {
+    "titre": "Eislaufen bei Sloten",
+    "texte": "Eine Dorfkirche, ein schwerer Himmel, und trotzdem sind alle auf dem Eis. Winter ist hier nichts, das man übersteht, sondern ein Ort, an dem man sich trifft."
+   },
+   "fr": {
+    "titre": "Patinage à Sloten",
+    "texte": "Une église de village, un ciel lourd, et tout le monde sur la glace quand même. Ici, l'hiver n'est pas à traverser : c'est là qu'on se retrouve."
+   },
+   "it": {
+    "titre": "Pattinaggio a Sloten",
+    "texte": "Una chiesa di paese, un cielo pesante, e tutti sul ghiaccio lo stesso. Qui l'inverno non è da superare: è dove ci si incontra."
+   },
+   "es": {
+    "titre": "Patinaje en Sloten",
+    "texte": "Una iglesia de pueblo, un cielo pesado y todos en el hielo igualmente. Aquí el invierno no es algo que aguantar: es donde la gente se encuentra."
+   },
+   "pt-BR": {
+    "titre": "Patinação em Sloten",
+    "texte": "Uma igreja de vila, um céu pesado, e todo mundo no gelo mesmo assim. Aqui o inverno não é algo a aguentar: é onde as pessoas se encontram."
+   },
+   "nl": {
+    "titre": "Schaatsen bij Sloten",
+    "texte": "Een dorpskerk, een zware lucht, en toch staat iedereen op het ijs. Winter is hier niet iets om door te komen, het is waar mensen elkaar zien."
+   },
+   "pl": {
+    "titre": "Łyżwy w Sloten",
+    "texte": "Wiejski kościół, ciężkie niebo, a i tak wszyscy są na lodzie. Tu zimy nie trzeba przetrwać: to w niej ludzie się spotykają."
+   },
+   "tr": {
+    "titre": "Sloten'de Paten",
+    "texte": "Bir köy kilisesi, ağır bir gökyüzü, yine de herkes buzun üstünde. Burada kış atlatılacak bir şey değil, insanların buluştuğu yer."
+   },
+   "sr": {
+    "titre": "Klizanje u Slotenu",
+    "texte": "Seoska crkva, teško nebo, a ipak su svi izašli na led. Zima ovde nije nešto što treba preživeti, nego mesto gde se ljudi sreću."
+   },
+   "cs": {
+    "titre": "Bruslení u Slotenu",
+    "texte": "Vesnický kostel, těžké nebe, a stejně jsou všichni venku na ledě. Zima tu není něco, co se musí přečkat, je to místo, kde se lidi potkávají."
+   },
+   "ro": {
+    "titre": "Patinaj la Sloten",
+    "texte": "O biserică de sat, un cer greu și totuși toată lumea pe gheață. Aici iarna nu e ceva de îndurat, e locul unde oamenii se întâlnesc."
+   },
+   "hu": {
+    "titre": "Korcsolyázás Slotennél",
+    "texte": "Falusi templom, nehéz ég, és mégis mindenki kint van a jégen. Itt a telet nem túlélni kell: itt találkoznak az emberek."
+   },
+   "lv": {
+    "titre": "Slidošana Slotenē",
+    "texte": "Ciema baznīca, smagas debesis, un tomēr visi ir uz ledus. Ziema te nav kaut kas, kas jāpārcieš, tā ir vieta, kur cilvēki satiekas."
+   }
+  },
+  {
+   "type": "point",
+   "image": "images/oeuvres/sansetsu-hiver.jpg",
+   "en": {
+    "titre": "Winter Landscape",
+    "texte": "A few strokes of ink and a lot of empty paper. Kano Sansetsu let the blank space be the snow."
+   },
+   "de": {
+    "titre": "Winterlandschaft",
+    "texte": "Ein paar Pinselstriche Tusche und viel leeres Papier. Kano Sansetsu ließ den leeren Raum zum Schnee werden."
+   },
+   "fr": {
+    "titre": "Paysage d'hiver",
+    "texte": "Quelques traits d'encre et beaucoup de papier vide. Kano Sansetsu a laissé le blanc devenir la neige."
+   },
+   "it": {
+    "titre": "Paesaggio invernale",
+    "texte": "Pochi tratti d'inchiostro e tanta carta vuota. Kano Sansetsu ha lasciato che il bianco diventasse la neve."
+   },
+   "es": {
+    "titre": "Paisaje de invierno",
+    "texte": "Unos trazos de tinta y mucho papel vacío. Kano Sansetsu dejó que el blanco fuera la nieve."
+   },
+   "pt-BR": {
+    "titre": "Paisagem de inverno",
+    "texte": "Alguns traços de tinta e muito papel vazio. Kano Sansetsu deixou o branco virar a neve."
+   },
+   "nl": {
+    "titre": "Winterlandschap",
+    "texte": "Een paar streken inkt en veel leeg papier. Kano Sansetsu liet het wit de sneeuw zijn."
+   },
+   "pl": {
+    "titre": "Zimowy pejzaż",
+    "texte": "Kilka pociągnięć tuszu i dużo pustego papieru. Kano Sansetsu pozwolił, by biel stała się śniegiem."
+   },
+   "tr": {
+    "titre": "Kış Manzarası",
+    "texte": "Birkaç mürekkep darbesi ve bolca boş kâğıt. Kano Sansetsu boşluğun kar olmasına izin verdi."
+   },
+   "sr": {
+    "titre": "Zimski pejzaž",
+    "texte": "Nekoliko poteza tušem i mnogo praznog papira. Kano Sansecu je pustio da prazan prostor bude sneg."
+   },
+   "cs": {
+    "titre": "Zimní krajina",
+    "texte": "Pár tahů tuší a spousta prázdného papíru. Kano Sansetsu nechal prázdné místo, aby bylo sněhem."
+   },
+   "ro": {
+    "titre": "Peisaj de iarnă",
+    "texte": "Câteva linii de tuș și multă hârtie goală. Kano Sansetsu a lăsat spațiul alb să fie zăpada."
+   },
+   "hu": {
+    "titre": "Téli táj",
+    "texte": "Néhány tusvonás és rengeteg üres papír. Kano Sansetsu hagyta, hogy az üres tér legyen a hó."
+   },
+   "lv": {
+    "titre": "Ziemas ainava",
+    "texte": "Daži tušas triepieni un daudz tukša papīra. Kano Sansecu ļāva tukšajai vietai kļūt par sniegu."
+   }
+  }
+ ],
+ "type_bleo": "full_test"
+}

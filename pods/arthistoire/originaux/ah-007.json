@@ -1,0 +1,67 @@
+{
+  "source_id": "ah-007",
+  "type_bleo": "full_test",
+  "titre": "David a repeint ce couple pour en faire des savants. Six ans plus tard, la Révolution guillotinait Lavoisier. 🧪 #art #histoire #peinture #jacqueslouisdavid",
+  "musique_titre": "Einaudi: Experience",
+  "musique_url": "https://www.tiktok.com/music/einaudi-experience-6749405407854200834",
+  "inspirations": [
+    "1caf3295-4d52-449c-9d0f-174e5c75a123"
+  ],
+  "notes": "Full test, format « un tableau, une histoire » (modèle : 1caf3295). Tableau : Antoine Laurent Lavoisier and Marie Anne Lavoisier, Jacques-Louis David, 1788, The Met 1977.10, objet 436106, domaine public. Faits (Wikipédia en « Portrait of Antoine-Laurent Lavoisier and his Wife ») : commandé à David en 1788 par Marie-Anne, sa collaboratrice, à qui David avait appris le dessin ; des chercheurs du Met, par réflectographie infrarouge et cartographie de fluorescence X, ont découvert que le couple était d'abord peint en riches collecteurs d'impôts et consommateurs de luxe, Marie-Anne coiffée d'un chapeau à la Tarare, et que les instruments de chimie ont été ajoutés plus tard ; arrêté en 1793 pour son rôle dans la Ferme générale, guillotiné en 1794 (Wikipédia en « Antoine Lavoisier » : 8 mai 1794 ; l'article du tableau dit juillet : on écrit seulement 1794). Accroches écartées : « IL SERA GUILLOTINÉ SIX ANS PLUS TARD », « LES RAYONS X ONT TOUT RÉVÉLÉ ».",
+  "slides": [
+    {
+      "position": 1,
+      "media_id": "24704b0e",
+      "texte_overlay": "CE TABLEAU\nCACHE UN AUTRE TABLEAU",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7611667019158539552/1.jpg"
+    },
+    {
+      "position": 2,
+      "media_id": "c9378c79",
+      "texte_overlay": "Paris, 1788.\nAntoine Lavoisier, chimiste.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7611667019158539552/2.jpg"
+    },
+    {
+      "position": 3,
+      "media_id": "d81493e9",
+      "texte_overlay": "Sa femme, Marie-Anne, travaille avec lui.\nC'est elle qui commande le portrait à David.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7611667019158539552/3.jpg"
+    },
+    {
+      "position": 4,
+      "media_id": "3a808d31",
+      "texte_overlay": "Sur la table,\nleurs instruments de chimie.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7611667019158539552/4.jpg"
+    },
+    {
+      "position": 5,
+      "media_id": "b66aa4cb",
+      "texte_overlay": "Mais le Met a examiné la toile\naux infrarouges et aux rayons X.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7611667019158539552/5.jpg"
+    },
+    {
+      "position": 6,
+      "media_id": "4fdd2fec",
+      "texte_overlay": "Au départ, elle portait un grand chapeau à la mode.\nEt les instruments n'étaient pas là.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7611667019158539552/6.jpg"
+    },
+    {
+      "position": 7,
+      "media_id": "7c4af46e",
+      "texte_overlay": "David avait d'abord peint\nun riche couple de collecteurs d'impôts.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7611667019158539552/7.jpg"
+    },
+    {
+      "position": 8,
+      "media_id": "4d9d8356",
+      "texte_overlay": "Il en a fait des savants.\nÇa n'a pas suffi : en 1794,\nLavoisier est guillotiné.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7611667019158539552/8.jpg"
+    },
+    {
+      "position": 9,
+      "media_id": "6f27fe7f",
+      "texte_overlay": "Antoine et Marie-Anne Lavoisier\nJacques-Louis David\n1788",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7611667019158539552/12.jpg"
+    }
+  ]
+}

@@ -25,7 +25,9 @@
   "tr": "İnsanların %99'unda olmayan 5 beceri",
   "fi": "5 taitoa, joita 99 % ihmisistä ei osaa",
   "no": "5 ferdigheter 99 % av folk ikke har",
-  "sr": "5 veština koje 99 % ljudi nema"
+  "sr": "5 veština koje 99 % ljudi nema",
+  "et": "5 oskust, mida 99 % inimestest ei oska",
+  "lt": "5 įgūdžiai, kurių 99 % žmonių neturi"
  },
  "legendes": {
   "en": "5 Skills 99% Of People Don’t Have #selfimprovement #learnontiktok #selfmastery",
@@ -46,13 +48,15 @@
   "tr": "İnsanların %99'unda olmayan 5 beceri #beceriler #kişiselgelişim #öğrenme",
   "fi": "5 taitoa, joita 99 % ihmisistä ei osaa #taidot #itsensäkehittäminen #oppiminen",
   "no": "5 ferdigheter 99 % av folk ikke har #ferdigheter #selvutvikling #læring",
-  "sr": "5 veština koje 99 % ljudi nema #veštine #ličnirazvoj #učenje"
+  "sr": "5 veština koje 99 % ljudi nema #veštine #ličnirazvoj #učenje",
+  "et": "5 oskust, mida 99 % inimestest ei oska #oskused #eneseareng #õppimine",
+  "lt": "5 įgūdžiai, kurių 99 % žmonių neturi #įgūdžiai #saviugda #mokymasis"
  },
  "musique": {
   "titre": "original sound",
   "url": "https://www.tiktok.com/music/original-sound-7513258213266279199"
  },
- "notes": "cta B (« 5 minutes a day to know a bit about everything. ») sur toutes les langues. Sophia en carte d'appli à l'étape 3 « KNOW A BIT ABOUT EVERYTHING », au milieu des 5 compétences (leur slide Fathomly de fin disparaît). Pas d'UnSwipe. Ses titres en bandeau ; quatre compétences à nous, une vraie vidéo par langue. 25/11 : ajouté en fi et no ; faute de vidéo native, le palais de mémoire devient le jonglage en fi, et la frappe sans regarder devient le Rubik's cube en no. 26/11 : ajouté en sr ; faute de vidéo native, le palais de mémoire devient le jonglage.",
+ "notes": "cta B (« 5 minutes a day to know a bit about everything. ») sur toutes les langues. Sophia en carte d'appli à l'étape 3 « KNOW A BIT ABOUT EVERYTHING », au milieu des 5 compétences (leur slide Fathomly de fin disparaît). Pas d'UnSwipe. Ses titres en bandeau ; quatre compétences à nous, une vraie vidéo par langue. 25/11 : ajouté en fi et no ; faute de vidéo native, le palais de mémoire devient le jonglage en fi, et la frappe sans regarder devient le Rubik's cube en no. 26/11 : ajouté en sr ; faute de vidéo native, le palais de mémoire devient le jonglage. 29/11 : ajouté en et et lt ; faute de vidéos natives, en et le palais de mémoire devient les échecs et la frappe la valse lente ; en lt la frappe devient les échecs et le calcul mental le tour de lévitation.",
  "slides": [
   {
    "type": "couverture",
@@ -283,6 +287,30 @@
      ],
      "KOJE 99 % LJUDI",
      "NEMA"
+    ]
+   },
+   "et": {
+    "lignes": [
+     [
+      {
+       "t": "5 OSKUST",
+       "bronze": true
+      }
+     ],
+     "MIDA 99 % INIMESTEST",
+     "EI OSKA"
+    ]
+   },
+   "lt": {
+    "lignes": [
+     [
+      {
+       "t": "5 ĮGŪDŽIAI",
+       "bronze": true
+      }
+     ],
+     "KURIŲ 99 % ŽMONIŲ",
+     "NETURI"
     ]
    }
   },
@@ -559,6 +587,34 @@
      "duree": "3.44",
      "avatar": "https://yt3.ggpht.com/ytc/AIdro_mCTo2OptHGpxKfCm31FcG8rB52wT03jIJPmQLPkbvqmA=s176-c-k-c0x00ffffff-no-rj"
     }
+   },
+   "et": {
+    "titre": [
+     "MÄNGI MALET NAGU PROFI"
+    ],
+    "video": {
+     "id": "Usa2IK90zmQ",
+     "titre": "Iivo Nei - Malekool algajatele (1/5)",
+     "chaine": "Tõnis Tüür",
+     "vues": "4,2 tuh vaatamist",
+     "date": "5 aasta eest",
+     "duree": "23:45",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_kj1phys4s3ngjRmC6LD1r7SpCPGNTGG83SMn5UAtXhx60a=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "lt": {
+    "titre": [
+     "SUKURK ATMINTIES RŪMUS"
+    ],
+    "video": {
+     "id": "rYhDIt9_vrE",
+     "titre": "Atminties Rūmai - Kaip Efektyviau Išmokti Atmintinai",
+     "chaine": "Vidurkely",
+     "vues": "128 peržiūrų",
+     "date": "prieš 5 metus",
+     "duree": "09:48",
+     "avatar": "https://yt3.ggpht.com/KYX-XdymgDcMxxeLiG20VFF4sgghehibwBmGNkLpaaaX8aBssZO-wB5pAkuXSBWgMER1NJYKRg=s176-c-k-c0x00ffffff-no-rj"
+    }
    }
   },
   {
@@ -834,6 +890,34 @@
      "duree": "1.50",
      "avatar": "https://yt3.ggpht.com/ytc/AIdro_mjMzD3ozMiTp0kVrWk2SkPm1R0nl1nPM_cwHlkj5Z9FXo=s176-c-k-c0x00ffffff-no-rj"
     }
+   },
+   "et": {
+    "titre": [
+     "TANTSI AEGLAST VALSSI"
+    ],
+    "video": {
+     "id": "9RJIo8YexAM",
+     "titre": "Tantsimine Algajatele - Aeglane valss Põhisamm",
+     "chaine": "Tantsukool Tango",
+     "vues": "30 tuh vaatamist",
+     "date": "7 aasta eest",
+     "duree": "4:02",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_kbAlnl0YcfAwovYhlYXe7ECaKwz0c-08HlgMLd5ZO8afg=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "lt": {
+    "titre": [
+     "ŽAISK ŠACHMATAIS"
+    ],
+    "video": {
+     "id": "Ec21uMvY_Uw",
+     "titre": "Sachmatų taisyklės / Chess rules",
+     "chaine": "zuzimas",
+     "vues": "1,9 tūkst. peržiūrų",
+     "date": "prieš 3 metus",
+     "duree": "02:18",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_mpfF-jxiPB_JLKQfKGzWeOulKCiJ4LOUhgW_H_Xlyb3pA=s176-c-k-c0x00ffffff-no-rj"
+    }
    }
   },
   {
@@ -1070,6 +1154,30 @@
      "texte": [
       "5 minuta dnevno",
       "da znaš ponešto o svemu."
+     ]
+    }
+   },
+   "et": {
+    "titre": [
+     "TEA NATUKE KÕIGEST"
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "5 minutit päevas,",
+      "et teada natuke kõigest."
+     ]
+    }
+   },
+   "lt": {
+    "titre": [
+     "ŽINOK PO TRUPUTĮ APIE VISKĄ"
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "5 minutės per dieną,",
+      "kad žinotum po truputį apie viską."
      ]
     }
    }
@@ -1347,6 +1455,34 @@
      "duree": "0.57",
      "avatar": "https://yt3.ggpht.com/ytc/AIdro_kAsjW8dWy4Qwf_T2ynTWnlP2HK32YSBQtrhtNhp4pv6g=s176-c-k-c0x00ffffff-no-rj"
     }
+   },
+   "et": {
+    "titre": [
+     "ARVUTA PEAST KIIRESTI"
+    ],
+    "video": {
+     "id": "9PUWPUPjcfE",
+     "titre": "Arvutamine",
+     "chaine": "Allar Veelmaa",
+     "vues": "5,9 tuh vaatamist",
+     "date": "14 aasta eest",
+     "duree": "21:08",
+     "avatar": "https://yt3.ggpht.com/6P3A9WoKWE56EEO-c08u2T_hCkSeAOkntv7VaiGaksvJ5xOZjMf_-jYbqFDoQueoo2qn8kakTw=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "lt": {
+    "titre": [
+     "PRIVERSK DAIKTUS SKRAIDYTI"
+    ],
+    "video": {
+     "id": "8J4Gnyxnu0g",
+     "titre": "Kaip skraidinti daiktus? | Magijos pamoka #5",
+     "chaine": "Rokas Bernatonis",
+     "vues": "19 tūkst. peržiūrų",
+     "date": "prieš 6 metus",
+     "duree": "03:11",
+     "avatar": "https://yt3.ggpht.com/wDwx_tqNVq5lO5-OTv1BPzCxL0K-HqECMSSr6FBxCkfxuaUtWTmKck7D5K9RDR6WMtMM_VB6=s176-c-k-c0x00ffffff-no-rj"
+    }
    }
   },
   {
@@ -1621,6 +1757,34 @@
      "date": "pre 6 godina",
      "duree": "7.17",
      "avatar": "https://yt3.ggpht.com/6fWfk89-O5dxeFHQ1_Pzr-_7HK9SEph41lPZIzTEEZFdAzuAft0SOXrX0tjHL-F8jP4sE4scwg=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "et": {
+    "titre": [
+     "LOE KEHAKEELT"
+    ],
+    "video": {
+     "id": "d6jgTfZHfqE",
+     "titre": "Emotsioonide lugemine kehakeele abil",
+     "chaine": "cvonline_eesti",
+     "vues": "173 vaatamist",
+     "date": "1 aasta eest",
+     "duree": "5:30",
+     "avatar": "https://yt3.ggpht.com/-EY38cOQLh1zDsegzNB7fm2FYESzWfAvWPOO9QjgfMLxPthQgJq8A2N-7Mghtdw3ZD6yF0it=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "lt": {
+    "titre": [
+     "SKAITYK KŪNO KALBĄ"
+    ],
+    "video": {
+     "id": "aaiIWImRD_k",
+     "titre": "Kūno kalba: 5 signalai, kurie išduoda melą ir vidinę įtampą",
+     "chaine": "Artur Lebedenko Trumpai",
+     "vues": "812 peržiūrų",
+     "date": "prieš 10 mėnesių",
+     "duree": "08:07",
+     "avatar": "https://yt3.ggpht.com/rA3R30yiS8mxUbrv-PfNG47Tkmf1MF_HuM5c-lW5F0WOaF_REDznosInWPoFMeMKd-1b2Hxews4=s176-c-k-c0x00ffffff-no-rj"
     }
    }
   }

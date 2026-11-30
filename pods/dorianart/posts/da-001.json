@@ -14,7 +14,13 @@
   "ro": "Icebergul hobby-urilor ADHD",
   "cs": "Ledovec ADHD koníčků",
   "sr": "Santa leda ADHD hobija",
-  "el": "Το παγόβουνο των χόμπι ΔΕΠΥ"
+  "el": "Το παγόβουνο των χόμπι ΔΕΠΥ",
+  "it": "Iceberg degli hobby ADHD",
+  "de": "Eisberg der ADHS-Hobbys",
+  "lv": "Aisbergs: ADHD hobiji",
+  "pt-BR": "Iceberg de hobbies TDAH",
+  "sk": "Ľadovec ADHD koníčkov",
+  "hr": "Santa leda ADHD hobija"
  },
  "legendes": {
   "en": "#lockedin #adhdtiktok #hobbies #selfimprovement #iceberg",
@@ -24,7 +30,13 @@
   "ro": "#adhd #hobby #iceberg #dezvoltarepersonala #lockedin",
   "cs": "#adhd #konicky #ledovec #seberozvoj #lockedin",
   "sr": "#adhd #hobi #santaleda #samorazvoj #lockedin",
-  "el": "#δεπυ #χόμπι #παγόβουνο #αυτοβελτίωση #lockedin"
+  "el": "#δεπυ #χόμπι #παγόβουνο #αυτοβελτίωση #lockedin",
+  "it": "#adhd #hobby #iceberg #crescitapersonale #lockedin",
+  "de": "#adhs #hobbys #eisberg #selbstverbesserung #lockedin",
+  "lv": "#adhd #hobiji #aisbergs #pašattīstība #lockedin",
+  "pt-BR": "#tdah #hobbies #iceberg #desenvolvimentopessoal #lockedin",
+  "sk": "#adhd #konicky #ladovec #sebarozvoj #lockedin",
+  "hr": "#adhd #hobiji #santaleda #samorazvoj #lockedin"
  },
  "musique": {
   "titre": "original sound",
@@ -179,6 +191,30 @@
    "el": {
     "haut": "Παγόβουνο:",
     "bas": "χόμπι ΔΕΠΥ"
+   },
+   "it": {
+    "haut": "Iceberg degli",
+    "bas": "hobby ADHD"
+   },
+   "de": {
+    "haut": "Eisberg der",
+    "bas": "ADHS-Hobbys"
+   },
+   "lv": {
+    "haut": "Aisbergs:",
+    "bas": "ADHD hobiji"
+   },
+   "pt-BR": {
+    "haut": "Iceberg de",
+    "bas": "hobbies TDAH"
+   },
+   "sk": {
+    "haut": "Ľadovec",
+    "bas": "ADHD koníčkov"
+   },
+   "hr": {
+    "haut": "Santa leda",
+    "bas": "ADHD hobija"
    }
   },
   {
@@ -782,6 +818,456 @@
      ]
     ],
     "question": "διαφωνείς;"
+   },
+   "it": {
+    "etages": [
+     [
+      {
+       "t": "suonare uno strumento",
+       "image": "images/objets/violon.png"
+      },
+      {
+       "t": "scacchi",
+       "image": "images/objets/dame-echecs.png"
+      },
+      {
+       "t": "rituali del tè",
+       "image": "images/objets/theiere.png"
+      },
+      {
+       "t": "schizzi",
+       "image": "images/objets/ours-leonard.png"
+      }
+     ],
+     [
+      {
+       "t": "astronomia",
+       "image": "images/objets/globe-celeste.png"
+      },
+      {
+       "t": "arte su artura",
+       "image": "artura"
+      },
+      {
+       "t": "storia medievale",
+       "image": "images/objets/casque-armet.png"
+      },
+      {
+       "t": "vecchi orologi",
+       "image": "images/objets/horloge-table.png"
+      }
+     ],
+     [
+      {
+       "t": "lingue morte",
+       "image": "images/objets/tablette-cuneiforme.png"
+      },
+      {
+       "t": "collezionare pietre",
+       "image": "images/objets/pierre-lettre.png"
+      },
+      {
+       "t": "egittologia",
+       "image": "images/objets/faucon.png"
+      },
+      {
+       "t": "miti greci",
+       "image": "images/objets/amphore.png"
+      }
+     ],
+     [
+      {
+       "t": "navigare con le stelle",
+       "image": "images/objets/astrolabe.png"
+      },
+      {
+       "t": "imparare il liuto",
+       "image": "images/objets/luth.png"
+      }
+     ],
+     [
+      {
+       "t": "poliedricità",
+       "image": "images/objets/portrait-leonard.png"
+      }
+     ]
+    ],
+    "question": "non sei d'accordo?"
+   },
+   "de": {
+    "etages": [
+     [
+      {
+       "t": "Musizieren",
+       "image": "images/objets/violon.png"
+      },
+      {
+       "t": "Schach",
+       "image": "images/objets/dame-echecs.png"
+      },
+      {
+       "t": "Tee-Rituale",
+       "image": "images/objets/theiere.png"
+      },
+      {
+       "t": "Skizzieren",
+       "image": "images/objets/ours-leonard.png"
+      }
+     ],
+     [
+      {
+       "t": "Astronomie",
+       "image": "images/objets/globe-celeste.png"
+      },
+      {
+       "t": "Kunst (artura)",
+       "image": "artura"
+      },
+      {
+       "t": "Mittelalter",
+       "image": "images/objets/casque-armet.png"
+      },
+      {
+       "t": "alte Uhren reparieren",
+       "image": "images/objets/horloge-table.png"
+      }
+     ],
+     [
+      {
+       "t": "tote Sprachen",
+       "image": "images/objets/tablette-cuneiforme.png"
+      },
+      {
+       "t": "Steine sammeln",
+       "image": "images/objets/pierre-lettre.png"
+      },
+      {
+       "t": "Ägyptologie",
+       "image": "images/objets/faucon.png"
+      },
+      {
+       "t": "griechische Mythen",
+       "image": "images/objets/amphore.png"
+      }
+     ],
+     [
+      {
+       "t": "Navigation nach Sternen",
+       "image": "images/objets/astrolabe.png"
+      },
+      {
+       "t": "Laute lernen",
+       "image": "images/objets/luth.png"
+      }
+     ],
+     [
+      {
+       "t": "Polymathie",
+       "image": "images/objets/portrait-leonard.png"
+      }
+     ]
+    ],
+    "question": "Einspruch?"
+   },
+   "lv": {
+    "etages": [
+     [
+      {
+       "t": "spēlēt instrumentu",
+       "image": "images/objets/violon.png"
+      },
+      {
+       "t": "šahs",
+       "image": "images/objets/dame-echecs.png"
+      },
+      {
+       "t": "tējas rituāli",
+       "image": "images/objets/theiere.png"
+      },
+      {
+       "t": "skicēšana",
+       "image": "images/objets/ours-leonard.png"
+      }
+     ],
+     [
+      {
+       "t": "astronomija",
+       "image": "images/objets/globe-celeste.png"
+      },
+      {
+       "t": "māksla (artura)",
+       "image": "artura"
+      },
+      {
+       "t": "viduslaiku vēsture",
+       "image": "images/objets/casque-armet.png"
+      },
+      {
+       "t": "pulksteņu labošana",
+       "image": "images/objets/horloge-table.png"
+      }
+     ],
+     [
+      {
+       "t": "mirušās valodas",
+       "image": "images/objets/tablette-cuneiforme.png"
+      },
+      {
+       "t": "akmeņu vākšana",
+       "image": "images/objets/pierre-lettre.png"
+      },
+      {
+       "t": "ēģiptoloģija",
+       "image": "images/objets/faucon.png"
+      },
+      {
+       "t": "grieķu mīti",
+       "image": "images/objets/amphore.png"
+      }
+     ],
+     [
+      {
+       "t": "navigācija pēc zvaigznēm",
+       "image": "images/objets/astrolabe.png"
+      },
+      {
+       "t": "mācīties lautu",
+       "image": "images/objets/luth.png"
+      }
+     ],
+     [
+      {
+       "t": "polimātija",
+       "image": "images/objets/portrait-leonard.png"
+      }
+     ]
+    ],
+    "question": "nepiekrīti?"
+   },
+   "pt-BR": {
+    "etages": [
+     [
+      {
+       "t": "tocar um instrumento",
+       "image": "images/objets/violon.png"
+      },
+      {
+       "t": "xadrez",
+       "image": "images/objets/dame-echecs.png"
+      },
+      {
+       "t": "rituais do chá",
+       "image": "images/objets/theiere.png"
+      },
+      {
+       "t": "esboços",
+       "image": "images/objets/ours-leonard.png"
+      }
+     ],
+     [
+      {
+       "t": "astronomia",
+       "image": "images/objets/globe-celeste.png"
+      },
+      {
+       "t": "história da arte (artura)",
+       "image": "artura"
+      },
+      {
+       "t": "história medieval",
+       "image": "images/objets/casque-armet.png"
+      },
+      {
+       "t": "consertar relógios",
+       "image": "images/objets/horloge-table.png"
+      }
+     ],
+     [
+      {
+       "t": "línguas mortas",
+       "image": "images/objets/tablette-cuneiforme.png"
+      },
+      {
+       "t": "colecionar pedras",
+       "image": "images/objets/pierre-lettre.png"
+      },
+      {
+       "t": "egiptologia",
+       "image": "images/objets/faucon.png"
+      },
+      {
+       "t": "mitos gregos",
+       "image": "images/objets/amphore.png"
+      }
+     ],
+     [
+      {
+       "t": "navegar pelas estrelas",
+       "image": "images/objets/astrolabe.png"
+      },
+      {
+       "t": "aprender alaúde",
+       "image": "images/objets/luth.png"
+      }
+     ],
+     [
+      {
+       "t": "polimatia",
+       "image": "images/objets/portrait-leonard.png"
+      }
+     ]
+    ],
+    "question": "discorda?"
+   },
+   "sk": {
+    "etages": [
+     [
+      {
+       "t": "hra na nástroj",
+       "image": "images/objets/violon.png"
+      },
+      {
+       "t": "šach",
+       "image": "images/objets/dame-echecs.png"
+      },
+      {
+       "t": "čajové rituály",
+       "image": "images/objets/theiere.png"
+      },
+      {
+       "t": "skicovanie",
+       "image": "images/objets/ours-leonard.png"
+      }
+     ],
+     [
+      {
+       "t": "astronómia",
+       "image": "images/objets/globe-celeste.png"
+      },
+      {
+       "t": "umenie (artura)",
+       "image": "artura"
+      },
+      {
+       "t": "stredovek",
+       "image": "images/objets/casque-armet.png"
+      },
+      {
+       "t": "oprava hodín",
+       "image": "images/objets/horloge-table.png"
+      }
+     ],
+     [
+      {
+       "t": "mŕtve jazyky",
+       "image": "images/objets/tablette-cuneiforme.png"
+      },
+      {
+       "t": "zbieranie kameňov",
+       "image": "images/objets/pierre-lettre.png"
+      },
+      {
+       "t": "egyptológia",
+       "image": "images/objets/faucon.png"
+      },
+      {
+       "t": "grécke mýty",
+       "image": "images/objets/amphore.png"
+      }
+     ],
+     [
+      {
+       "t": "navigácia podľa hviezd",
+       "image": "images/objets/astrolabe.png"
+      },
+      {
+       "t": "hra na lutnu",
+       "image": "images/objets/luth.png"
+      }
+     ],
+     [
+      {
+       "t": "polyhistorstvo",
+       "image": "images/objets/portrait-leonard.png"
+      }
+     ]
+    ],
+    "question": "nesúhlasíš?"
+   },
+   "hr": {
+    "etages": [
+     [
+      {
+       "t": "sviranje instrumenta",
+       "image": "images/objets/violon.png"
+      },
+      {
+       "t": "šah",
+       "image": "images/objets/dame-echecs.png"
+      },
+      {
+       "t": "rituali uz čaj",
+       "image": "images/objets/theiere.png"
+      },
+      {
+       "t": "skiciranje",
+       "image": "images/objets/ours-leonard.png"
+      }
+     ],
+     [
+      {
+       "t": "astronomija",
+       "image": "images/objets/globe-celeste.png"
+      },
+      {
+       "t": "umjetnost (artura)",
+       "image": "artura"
+      },
+      {
+       "t": "srednji vijek",
+       "image": "images/objets/casque-armet.png"
+      },
+      {
+       "t": "popravak starih satova",
+       "image": "images/objets/horloge-table.png"
+      }
+     ],
+     [
+      {
+       "t": "mrtvi jezici",
+       "image": "images/objets/tablette-cuneiforme.png"
+      },
+      {
+       "t": "skupljanje kamenja",
+       "image": "images/objets/pierre-lettre.png"
+      },
+      {
+       "t": "egiptologija",
+       "image": "images/objets/faucon.png"
+      },
+      {
+       "t": "grčki mitovi",
+       "image": "images/objets/amphore.png"
+      }
+     ],
+     [
+      {
+       "t": "navigacija po zvijezdama",
+       "image": "images/objets/astrolabe.png"
+      },
+      {
+       "t": "učenje lutnje",
+       "image": "images/objets/luth.png"
+      }
+     ],
+     [
+      {
+       "t": "polimatija",
+       "image": "images/objets/portrait-leonard.png"
+      }
+     ]
+    ],
+    "question": "ne slažeš se?"
    }
   }
  ]

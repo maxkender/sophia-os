@@ -1,0 +1,732 @@
+{
+ "id": "bm-016",
+ "type_bleo": "full_test",
+ "source": {
+  "url": "https://www.tiktok.com/@thebiomechanic/photo/7694275661430656278",
+  "vues": 356700,
+  "publie_le": "2026-10-08",
+  "accroche": "Job Tierlist For Optimal Health (Science based)"
+ },
+ "titre": {
+  "en": "commute tierlist for optimal health",
+  "it": "tierlist del tragitto per una salute ottimale",
+  "hu": "ingázás tierlist az optimális egészségért",
+  "sr": "tierlista puta do posla za optimalno zdravlje",
+  "ro": "tierlist navetă pentru o sănătate optimă",
+  "de": "arbeitsweg tierlist für optimale gesundheit",
+  "tr": "işe gidiş yolu tier listesi optimal sağlık için"
+ },
+ "legendes": {
+  "en": "your commute is free training time 🚶 #commute #health #biohacking #running #fitness",
+  "it": "il tuo tragitto è allenamento gratis 🚶 #tragitto #salute #benessere #corsa #fitness",
+  "hu": "az ingázásod ingyen edzésidő 🚶 #ingázás #egészség #biohacking #futás #fitness",
+  "sr": "tvoj put do posla je besplatan trening 🚶 #putdoposla #zdravlje #biohacking #trčanje #fitnes",
+  "ro": "naveta ta e timp de antrenament gratuit 🚶 #navetă #sănătate #biohacking #alergare #fitness",
+  "de": "dein arbeitsweg ist gratis trainingszeit 🚶 #arbeitsweg #gesundheit #biohacking #laufen #fitness",
+  "tr": "işe gidiş yolun bedava antrenman zamanı 🚶 #işyolu #sağlık #biohacking #koşu #fitness"
+ },
+ "musique": {
+  "titre": "Becha (Sped Up)",
+  "url": "https://www.tiktok.com/music/Becha-Sped-Up-7680166793501575185"
+ },
+ "banque": {
+  "images/banque/tj-bouchons.jpg": "01b4ee56-7463-4c30-b19c-a1603ada7dd2",
+  "images/banque/tj-voiture.jpg": "000f02fb-c426-4748-a3a6-3d9495ab78df",
+  "images/banque/tj-train-scroll.jpg": "58fa2411-781e-4294-bf0c-0f0743fd7db3",
+  "images/banque/tj-escalator.jpg": "65c49b79-2816-4289-879c-dd488d60bb47",
+  "images/banque/tj-train-livre.jpg": "4a3d5781-a78b-4d7b-a8d9-d195cb15848b",
+  "images/banque/tj-escaliers.jpg": "2ba271c7-c367-4881-9b80-d99576ac9f21",
+  "images/banque/tj-marche.jpg": "22a2e5ee-2777-4c57-a1d3-6afa8dd06595",
+  "images/banque/tj-velo.jpg": "8c5be194-a9e2-4526-a8c6-47a7d7295f1f",
+  "images/banque/tj-course.jpg": "8a914cab-6806-430d-99be-943bf864103d",
+  "images/banque/tj-mi-course.jpg": "1c0b3d0a-ec23-40b3-a4ca-b5bc5a414427"
+ },
+ "notes": "Full test du 30/11 : « Commute Tierlist For Optimal Health (Science based) », idée de l'AGENT.md, voisine de sa famille « Job Tierlist » (357 k). Source gardée pour mémoire. 7 langues traduites à la main. Croquis : metiers.jpg. Slide Atala (10) : le premier S tier « Running Home From Work », une coureuse en ville (banque) et le logo d'Atala. Texte selon placement_atala : voix NEUTRE, un seul argument : la semaine complète (footings faciles comptés dans le plan) ; version « cta P' ». Faits : les longs trajets en voiture sont associés à plus de stress et de sédentarité (Sugiyama et al., Am J Prev Med 2016) ; le trajet actif (vélo, marche) est associé à une meilleure santé cardiovasculaire (Celis-Morales et al., BMJ 2017) ; quelques volées d'escaliers par jour élèvent rapidement la fréquence cardiaque (Allison et al., Appl Physiol Nutr Metab 2017) ; marche et lumière du jour. Rien de médical.",
+ "slides": [
+  {
+   "type": "couverture",
+   "icone": "images/dessins/tete.png",
+   "dessin": "images/dessins/metiers.jpg",
+   "en": {
+    "lignes": [
+     "Commute Tierlist",
+     "For *Optimal* Health"
+    ],
+    "note": "(Science based)"
+   },
+   "it": {
+    "lignes": [
+     "Tierlist del Tragitto",
+     "Salute *Ottimale*"
+    ],
+    "note": "(Basata sulla scienza)"
+   },
+   "hu": {
+    "lignes": [
+     "Ingázás Tierlist",
+     "*Optimális* Egészség"
+    ],
+    "note": "(Tudományosan megalapozva)"
+   },
+   "sr": {
+    "lignes": [
+     "Tierlista Puta",
+     "*Optimalno* Zdravlje"
+    ],
+    "note": "(Naučno zasnovano)"
+   },
+   "ro": {
+    "lignes": [
+     "Tierlist Navetă",
+     "Sănătate *Optimă*"
+    ],
+    "note": "(Bazat pe știință)"
+   },
+   "de": {
+    "lignes": [
+     "Arbeitsweg Tierlist",
+     "*Optimal* Gesund"
+    ],
+    "note": "(Wissenschaftlich belegt)"
+   },
+   "tr": {
+    "lignes": [
+     "İş Yolu Tier Listesi",
+     "*Optimal* Sağlık"
+    ],
+    "note": "(Bilime dayalı)"
+   }
+  },
+  {
+   "type": "tier",
+   "photo": "images/banque/tj-bouchons.jpg",
+   "cadrage": {
+    "y": 0.6
+   },
+   "en": {
+    "tier": "F",
+    "nom": "Driving In Rush Hour",
+    "paragraphes": [
+     "An hour a day sitting still, stuck in traffic, with your stress rising at every red light.",
+     "It's the commute most linked to stress and less movement."
+    ]
+   },
+   "it": {
+    "tier": "F",
+    "nom": "Auto nell'Ora di Punta",
+    "paragraphes": [
+     "Un'ora al giorno seduto, bloccato nel traffico, con lo stress che sale a ogni semaforo rosso.",
+     "È il tragitto più legato a stress e meno movimento."
+    ]
+   },
+   "hu": {
+    "tier": "F",
+    "nom": "Autózás Csúcsforgalomban",
+    "paragraphes": [
+     "Napi egy óra ülve, dugóban, és a stressz minden piros lámpánál nő.",
+     "Ez az ingázás jár leginkább stresszel és kevés mozgással."
+    ]
+   },
+   "sr": {
+    "tier": "F",
+    "nom": "Vožnja u Špicu",
+    "paragraphes": [
+     "Sat dnevno sediš, zaglavljen u saobraćaju, a stres raste na svakom crvenom svetlu.",
+     "To je put najviše povezan sa stresom i manje kretanja."
+    ]
+   },
+   "ro": {
+    "tier": "F",
+    "nom": "Mașina la Ora de Vârf",
+    "paragraphes": [
+     "O oră pe zi pe scaun, blocat în trafic, cu stresul crescând la fiecare semafor roșu.",
+     "E naveta cea mai legată de stres și mai puțină mișcare."
+    ]
+   },
+   "de": {
+    "tier": "F",
+    "nom": "Autofahren im Berufsverkehr",
+    "paragraphes": [
+     "Eine Stunde am Tag im Sitzen, im Stau, und der Stress steigt an jeder roten Ampel.",
+     "Der Arbeitsweg, der am stärksten mit Stress und wenig Bewegung verbunden ist."
+    ]
+   },
+   "tr": {
+    "tier": "F",
+    "nom": "Trafik Saatinde Araba",
+    "paragraphes": [
+     "Günde bir saat oturarak, trafikte sıkışmış, her kırmızı ışıkta artan stresle.",
+     "Stres ve az hareketle en çok bağlantılı yol bu."
+    ]
+   }
+  },
+  {
+   "type": "tier",
+   "photo": "images/banque/tj-voiture.jpg",
+   "cadrage": {
+    "y": 0.6
+   },
+   "en": {
+    "tier": "F",
+    "nom": "The Car For Every Short Trip",
+    "paragraphes": [
+     "Driving a distance you could walk in fifteen minutes. Every short trip is movement you give away.",
+     "Under two kilometres, leave the keys at home."
+    ]
+   },
+   "it": {
+    "tier": "F",
+    "nom": "L'Auto per Ogni Breve Tragitto",
+    "paragraphes": [
+     "Guidare per una distanza che faresti a piedi in quindici minuti. Ogni breve tragitto è movimento regalato.",
+     "Sotto i due chilometri, lascia le chiavi a casa."
+    ]
+   },
+   "hu": {
+    "tier": "F",
+    "nom": "Autó Minden Rövid Útra",
+    "paragraphes": [
+     "Olyan távot vezetsz, amit tizenöt perc alatt elsétálnál. Minden rövid út elajándékozott mozgás.",
+     "Két kilométer alatt hagyd otthon a kulcsot."
+    ]
+   },
+   "sr": {
+    "tier": "F",
+    "nom": "Auto za Svaku Kratku Vožnju",
+    "paragraphes": [
+     "Voziš razdaljinu koju bi prešao peške za petnaest minuta. Svaka kratka vožnja je poklonjeno kretanje.",
+     "Ispod dva kilometra, ostavi ključeve kod kuće."
+    ]
+   },
+   "ro": {
+    "tier": "F",
+    "nom": "Mașina la Orice Drum Scurt",
+    "paragraphes": [
+     "Conduci o distanță pe care ai face-o pe jos în cincisprezece minute. Fiecare drum scurt e mișcare dată degeaba.",
+     "Sub doi kilometri, lasă cheile acasă."
+    ]
+   },
+   "de": {
+    "tier": "F",
+    "nom": "Das Auto für Jede Kurze Strecke",
+    "paragraphes": [
+     "Du fährst eine Strecke, die du in fünfzehn Minuten laufen könntest. Jede kurze Fahrt ist verschenkte Bewegung.",
+     "Unter zwei Kilometern bleibt der Schlüssel zu Hause."
+    ]
+   },
+   "tr": {
+    "tier": "F",
+    "nom": "Her Kısa Yol İçin Araba",
+    "paragraphes": [
+     "On beş dakikada yürüyeceğin mesafeyi arabayla gidiyorsun. Her kısa yol, bedavaya verilen hareket.",
+     "İki kilometrenin altında anahtarı evde bırak."
+    ]
+   }
+  },
+  {
+   "type": "tier",
+   "photo": "images/banque/tj-train-scroll.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "tier": "D",
+    "nom": "Scrolling On The Train",
+    "paragraphes": [
+     "Better than driving, but you sit still and spend the whole ride on a feed.",
+     "The ride is free time. Most people waste it."
+    ]
+   },
+   "it": {
+    "tier": "D",
+    "nom": "Scrollare in Treno",
+    "paragraphes": [
+     "Meglio dell'auto, ma stai seduto e passi tutto il viaggio su un feed.",
+     "Il viaggio è tempo libero. Quasi tutti lo sprecano."
+    ]
+   },
+   "hu": {
+    "tier": "D",
+    "nom": "Görgetés a Vonaton",
+    "paragraphes": [
+     "Jobb, mint az autó, de ülsz, és az egész utat egy hírfolyamon töltöd.",
+     "Az út szabad idő. A legtöbben elpazarolják."
+    ]
+   },
+   "sr": {
+    "tier": "D",
+    "nom": "Skrolovanje u Vozu",
+    "paragraphes": [
+     "Bolje od auta, ali sediš i ceo put provedeš na fidu.",
+     "Vožnja je slobodno vreme. Većina ga protraći."
+    ]
+   },
+   "ro": {
+    "tier": "D",
+    "nom": "Scroll în Tren",
+    "paragraphes": [
+     "Mai bine decât mașina, dar stai jos și petreci tot drumul pe un feed.",
+     "Drumul e timp liber. Cei mai mulți îl irosesc."
+    ]
+   },
+   "de": {
+    "tier": "D",
+    "nom": "Scrollen im Zug",
+    "paragraphes": [
+     "Besser als das Auto, aber du sitzt und verbringst die ganze Fahrt in einem Feed.",
+     "Die Fahrt ist freie Zeit. Die meisten verschwenden sie."
+    ]
+   },
+   "tr": {
+    "tier": "D",
+    "nom": "Trende Telefonda Gezinmek",
+    "paragraphes": [
+     "Arabadan iyi, ama oturuyorsun ve tüm yolu bir akışta geçiriyorsun.",
+     "Yol boş zaman. Çoğu insan onu harcar."
+    ]
+   }
+  },
+  {
+   "type": "tier",
+   "photo": "images/banque/tj-escalator.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "tier": "D",
+    "nom": "The Escalator Every Time",
+    "paragraphes": [
+     "Standing still on moving stairs when there is a staircase right next to you.",
+     "Small choice, but you make it every single day."
+    ]
+   },
+   "it": {
+    "tier": "D",
+    "nom": "Sempre la Scala Mobile",
+    "paragraphes": [
+     "Fermo sui gradini che si muovono quando c'è una scala proprio accanto.",
+     "Piccola scelta, ma la fai ogni giorno."
+    ]
+   },
+   "hu": {
+    "tier": "D",
+    "nom": "Mindig a Mozgólépcső",
+    "paragraphes": [
+     "Állsz a mozgó lépcsőn, pedig ott a lépcső közvetlenül mellette.",
+     "Kis döntés, de minden nap meghozod."
+    ]
+   },
+   "sr": {
+    "tier": "D",
+    "nom": "Uvek Pokretne Stepenice",
+    "paragraphes": [
+     "Stojiš na pokretnim stepenicama iako su obične stepenice odmah pored.",
+     "Mala odluka, ali je donosiš svaki dan."
+    ]
+   },
+   "ro": {
+    "tier": "D",
+    "nom": "Mereu Scara Rulantă",
+    "paragraphes": [
+     "Stai pe scările care se mișcă deși scara obișnuită e chiar alături.",
+     "O alegere mică, dar o faci în fiecare zi."
+    ]
+   },
+   "de": {
+    "tier": "D",
+    "nom": "Immer die Rolltreppe",
+    "paragraphes": [
+     "Stillstehen auf der Rolltreppe, obwohl die Treppe direkt daneben ist.",
+     "Kleine Entscheidung, aber du triffst sie jeden Tag."
+    ]
+   },
+   "tr": {
+    "tier": "D",
+    "nom": "Her Seferinde Yürüyen Merdiven",
+    "paragraphes": [
+     "Hemen yanında merdiven varken hareket eden basamaklarda duruyorsun.",
+     "Küçük bir seçim, ama her gün yapıyorsun."
+    ]
+   }
+  },
+  {
+   "type": "tier",
+   "photo": "images/banque/tj-train-livre.jpg",
+   "cadrage": {
+    "y": 0.6
+   },
+   "en": {
+    "tier": "C",
+    "nom": "The Train With A Book",
+    "paragraphes": [
+     "You still sit, but reading on the way in calms your head before the day starts.",
+     "Good for your mind. Your body still waits."
+    ]
+   },
+   "it": {
+    "tier": "C",
+    "nom": "Il Treno con un Libro",
+    "paragraphes": [
+     "Stai ancora seduto, ma leggere all'andata calma la testa prima che la giornata inizi.",
+     "Bene per la mente. Il corpo aspetta ancora."
+    ]
+   },
+   "hu": {
+    "tier": "C",
+    "nom": "Vonat Egy Könyvvel",
+    "paragraphes": [
+     "Még mindig ülsz, de az olvasás útközben megnyugtatja a fejed, mielőtt a nap elkezdődik.",
+     "Jót tesz a fejnek. A tested még vár."
+    ]
+   },
+   "sr": {
+    "tier": "C",
+    "nom": "Voz sa Knjigom",
+    "paragraphes": [
+     "I dalje sediš, ali čitanje na putu smiri glavu pre nego što dan počne.",
+     "Dobro za um. Telo i dalje čeka."
+    ]
+   },
+   "ro": {
+    "tier": "C",
+    "nom": "Trenul cu o Carte",
+    "paragraphes": [
+     "Tot stai jos, dar cititul pe drum îți liniștește mintea înainte să înceapă ziua.",
+     "Bun pentru minte. Corpul încă așteaptă."
+    ]
+   },
+   "de": {
+    "tier": "C",
+    "nom": "Der Zug mit einem Buch",
+    "paragraphes": [
+     "Du sitzt immer noch, aber Lesen auf dem Hinweg beruhigt den Kopf, bevor der Tag beginnt.",
+     "Gut für den Kopf. Der Körper wartet noch."
+    ]
+   },
+   "tr": {
+    "tier": "C",
+    "nom": "Kitapla Tren",
+    "paragraphes": [
+     "Hâlâ oturuyorsun, ama yolda okumak gün başlamadan kafanı sakinleştirir.",
+     "Zihne iyi gelir. Vücudun hâlâ bekliyor."
+    ]
+   }
+  },
+  {
+   "type": "tier",
+   "photo": "images/banque/tj-escaliers.jpg",
+   "cadrage": {
+    "y": 0.6
+   },
+   "en": {
+    "tier": "C",
+    "nom": "Taking The Stairs",
+    "paragraphes": [
+     "A few flights a day push your heart rate up fast and work your legs hard.",
+     "Easy to add, and it adds up over a year."
+    ]
+   },
+   "it": {
+    "tier": "C",
+    "nom": "Fare le Scale",
+    "paragraphes": [
+     "Qualche rampa al giorno alza il battito in fretta e fa lavorare le gambe.",
+     "Facile da aggiungere, e in un anno si somma."
+    ]
+   },
+   "hu": {
+    "tier": "C",
+    "nom": "Lépcsőzés",
+    "paragraphes": [
+     "Napi pár emelet gyorsan felviszi a pulzust, és keményen dolgoztatja a lábad.",
+     "Könnyű beiktatni, és egy év alatt összeadódik."
+    ]
+   },
+   "sr": {
+    "tier": "C",
+    "nom": "Penjanje Stepenicama",
+    "paragraphes": [
+     "Par spratova dnevno brzo podigne puls i dobro radi noge.",
+     "Lako se doda, a za godinu se sabere."
+    ]
+   },
+   "ro": {
+    "tier": "C",
+    "nom": "Urcatul pe Scări",
+    "paragraphes": [
+     "Câteva etaje pe zi îți ridică repede pulsul și îți lucrează picioarele.",
+     "Ușor de adăugat, și într-un an se adună."
+    ]
+   },
+   "de": {
+    "tier": "C",
+    "nom": "Treppe Statt Aufzug",
+    "paragraphes": [
+     "Ein paar Stockwerke am Tag bringen den Puls schnell hoch und fordern deine Beine.",
+     "Leicht einzubauen, und über ein Jahr summiert es sich."
+    ]
+   },
+   "tr": {
+    "tier": "C",
+    "nom": "Merdivenleri Çıkmak",
+    "paragraphes": [
+     "Günde birkaç kat nabzını hızla yükseltir ve bacaklarını çalıştırır.",
+     "Eklemesi kolay ve bir yılda birikir."
+    ]
+   }
+  },
+  {
+   "type": "tier",
+   "photo": "images/banque/tj-marche.jpg",
+   "cadrage": {
+    "y": 0.55
+   },
+   "en": {
+    "tier": "B",
+    "nom": "Walking To Work",
+    "paragraphes": [
+     "Daylight, steps and time to think, before and after a day at a desk.",
+     "It misses A tier because it rarely raises your heart rate much."
+    ]
+   },
+   "it": {
+    "tier": "B",
+    "nom": "Andare al Lavoro a Piedi",
+    "paragraphes": [
+     "Luce del giorno, passi e tempo per pensare, prima e dopo una giornata alla scrivania.",
+     "Manca la A perché alza poco il battito."
+    ]
+   },
+   "hu": {
+    "tier": "B",
+    "nom": "Gyalog a Munkába",
+    "paragraphes": [
+     "Napfény, lépések és idő gondolkodni, egy asztalnál töltött nap előtt és után.",
+     "Azért nem A, mert ritkán emeli meg igazán a pulzust."
+    ]
+   },
+   "sr": {
+    "tier": "B",
+    "nom": "Peške do Posla",
+    "paragraphes": [
+     "Dnevno svetlo, koraci i vreme za razmišljanje, pre i posle dana za stolom.",
+     "Nije A jer retko zaista podigne puls."
+    ]
+   },
+   "ro": {
+    "tier": "B",
+    "nom": "Pe Jos la Muncă",
+    "paragraphes": [
+     "Lumină, pași și timp de gândit, înainte și după o zi la birou.",
+     "Nu e A pentru că rar îți ridică mult pulsul."
+    ]
+   },
+   "de": {
+    "tier": "B",
+    "nom": "Zu Fuß zur Arbeit",
+    "paragraphes": [
+     "Tageslicht, Schritte und Zeit zum Nachdenken, vor und nach einem Tag am Schreibtisch.",
+     "Kein A, weil der Puls selten richtig steigt."
+    ]
+   },
+   "tr": {
+    "tier": "B",
+    "nom": "İşe Yürüyerek",
+    "paragraphes": [
+     "Gün ışığı, adımlar ve düşünecek zaman, masa başında geçen bir günün önünde ve ardında.",
+     "A değil çünkü nabzı nadiren gerçekten yükseltir."
+    ]
+   }
+  },
+  {
+   "type": "tier",
+   "photo": "images/banque/tj-velo.jpg",
+   "cadrage": {
+    "y": 0.6
+   },
+   "en": {
+    "tier": "A",
+    "nom": "Cycling To Work",
+    "paragraphes": [
+     "Real cardio on the way in, and often as fast as the car in a city.",
+     "It only misses S tier because traffic and weather get in the way."
+    ]
+   },
+   "it": {
+    "tier": "A",
+    "nom": "In Bici al Lavoro",
+    "paragraphes": [
+     "Vero cardio lungo la strada, e in città spesso veloce quanto l'auto.",
+     "Manca la S solo perché traffico e meteo si mettono in mezzo."
+    ]
+   },
+   "hu": {
+    "tier": "A",
+    "nom": "Biciklivel a Munkába",
+    "paragraphes": [
+     "Igazi kardió útközben, és a városban gyakran olyan gyors, mint az autó.",
+     "Csak azért nem S, mert a forgalom és az időjárás közbeszól."
+    ]
+   },
+   "sr": {
+    "tier": "A",
+    "nom": "Biciklom do Posla",
+    "paragraphes": [
+     "Pravi kardio usput, a u gradu često brzo kao auto.",
+     "Nije S samo zato što saobraćaj i vreme smetaju."
+    ]
+   },
+   "ro": {
+    "tier": "A",
+    "nom": "Cu Bicicleta la Muncă",
+    "paragraphes": [
+     "Cardio adevărat pe drum, și în oraș deseori la fel de rapid ca mașina.",
+     "Nu e S doar pentru că traficul și vremea încurcă."
+    ]
+   },
+   "de": {
+    "tier": "A",
+    "nom": "Mit dem Rad zur Arbeit",
+    "paragraphes": [
+     "Echtes Cardio auf dem Weg, und in der Stadt oft so schnell wie das Auto.",
+     "Nur kein S, weil Verkehr und Wetter dazwischenkommen."
+    ]
+   },
+   "tr": {
+    "tier": "A",
+    "nom": "İşe Bisikletle",
+    "paragraphes": [
+     "Yolda gerçek kardiyo, ve şehirde çoğu zaman araba kadar hızlı.",
+     "S değil sadece trafik ve hava araya girdiği için."
+    ]
+   }
+  },
+  {
+   "type": "atala",
+   "photo": "images/banque/tj-course.jpg",
+   "cadrage": {
+    "y": 0.55
+   },
+   "format": "carre",
+   "en": {
+    "tier": "S",
+    "nom": "Running Home From Work",
+    "paragraphes": [
+     "Your commute becomes your training, and the run clears the day out of your head.",
+     "Run commutes fit easily into a week planned by a running coach app like Atala, which counts them as easy runs."
+    ]
+   },
+   "it": {
+    "tier": "S",
+    "nom": "Tornare a Casa di Corsa",
+    "paragraphes": [
+     "Il tragitto diventa allenamento, e la corsa ti toglie la giornata dalla testa.",
+     "Le corse del tragitto entrano facilmente in una settimana pianificata da un'app con coach per la corsa come Atala, che le conta come corse facili."
+    ]
+   },
+   "hu": {
+    "tier": "S",
+    "nom": "Hazafutás a Munkából",
+    "paragraphes": [
+     "Az ingázásból edzés lesz, és a futás kisöpri a napot a fejedből.",
+     "A hazafutások könnyen beférnek egy futóedző app, mint az Atala, által tervezett hétbe, ami könnyű futásnak számolja őket."
+    ]
+   },
+   "sr": {
+    "tier": "S",
+    "nom": "Trčanje Kući s Posla",
+    "paragraphes": [
+     "Put do kuće postane trening, a trčanje izbaci dan iz glave.",
+     "Trčanja do kuće se lako uklope u nedelju koju planira aplikacija sa trenerom za trčanje kao što je Atala, koja ih računa kao laka trčanja."
+    ]
+   },
+   "ro": {
+    "tier": "S",
+    "nom": "Acasă de la Muncă Alergând",
+    "paragraphes": [
+     "Naveta devine antrenament, iar alergarea îți scoate ziua din cap.",
+     "Alergările de navetă intră ușor într-o săptămână planificată de o aplicație de alergare cu antrenor precum Atala, care le socotește alergări ușoare."
+    ]
+   },
+   "de": {
+    "tier": "S",
+    "nom": "Nach Hause Laufen",
+    "paragraphes": [
+     "Dein Arbeitsweg wird zum Training, und der Lauf räumt den Tag aus dem Kopf.",
+     "Läufe nach Hause passen leicht in eine Woche, die eine Lauf-App mit Coach wie Atala plant, sie zählt sie als lockere Läufe."
+    ]
+   },
+   "tr": {
+    "tier": "S",
+    "nom": "İşten Eve Koşarak",
+    "paragraphes": [
+     "Yolun antrenmana dönüşür ve koşu günü kafandan atar.",
+     "Eve koşular, Atala gibi koçlu bir koşu uygulamasının planladığı haftaya kolayca sığar, onları kolay koşu olarak sayar."
+    ]
+   }
+  },
+  {
+   "type": "tier",
+   "photo": "images/banque/tj-mi-course.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "tier": "S",
+    "nom": "Running Part Of The Way",
+    "paragraphes": [
+     "Get off a few stops early and run the rest. Cardio done before you even sit down.",
+     "No traffic, no waiting, and half your training is done by 9 AM."
+    ]
+   },
+   "it": {
+    "tier": "S",
+    "nom": "Correre Parte del Tragitto",
+    "paragraphes": [
+     "Scendi qualche fermata prima e corri il resto. Cardio fatto prima ancora di sederti.",
+     "Niente traffico, niente attese, e metà allenamento è fatto entro le 9."
+    ]
+   },
+   "hu": {
+    "tier": "S",
+    "nom": "Futás az Út Egy Részén",
+    "paragraphes": [
+     "Szállj le pár megállóval korábban, és fusd le a többit. A kardió kész, mielőtt leülnél.",
+     "Nincs dugó, nincs várakozás, és az edzésed fele kész reggel 9-re."
+    ]
+   },
+   "sr": {
+    "tier": "S",
+    "nom": "Trčanje Dela Puta",
+    "paragraphes": [
+     "Siđi par stanica ranije i otrči ostatak. Kardio gotov pre nego što sedneš.",
+     "Bez gužve, bez čekanja, i pola treninga je gotovo do 9 ujutru."
+    ]
+   },
+   "ro": {
+    "tier": "S",
+    "nom": "O Parte din Drum Alergând",
+    "paragraphes": [
+     "Coboară cu câteva stații mai devreme și aleargă restul. Cardio gata înainte să te așezi.",
+     "Fără trafic, fără așteptat, și jumătate din antrenament e gata până la 9."
+    ]
+   },
+   "de": {
+    "tier": "S",
+    "nom": "Ein Teil des Wegs Laufen",
+    "paragraphes": [
+     "Steig ein paar Stationen früher aus und lauf den Rest. Cardio erledigt, bevor du dich hinsetzt.",
+     "Kein Stau, kein Warten, und dein halbes Training ist um 9 Uhr erledigt."
+    ]
+   },
+   "tr": {
+    "tier": "S",
+    "nom": "Yolun Bir Kısmını Koşmak",
+    "paragraphes": [
+     "Birkaç durak erken in ve kalanını koş. Kardiyo daha oturmadan biter.",
+     "Trafik yok, bekleme yok ve antrenmanının yarısı sabah 9'da bitmiş olur."
+    ]
+   }
+  }
+ ]
+}

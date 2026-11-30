@@ -1,0 +1,495 @@
+{
+  "id": "hl-020",
+  "type_bleo": "full_test",
+  "source": {
+    "url": "https://www.tiktok.com/@highlevelgame_/photo/7686199268775939350",
+    "vues": 1400000,
+    "publie_le": "2026-09-16",
+    "accroche": "HOW TO GIVE A GIRL BUTTERFLIES."
+  },
+  "musique": {
+    "titre": "Les (Instrumental Slowed)",
+    "url": "https://www.tiktok.com/music/Les-Instrumental-Slowed-7601037808778708993"
+  },
+  "notes": "Preuve de format : « HOW TO GIVE A GIRL BUTTERFLIES. » (1,4 M), famille « HOW TO … », conseils titrés. Accroche neuve « HOW TO WIN OVER HER FRIENDS. ». Carte Artura (4) : « Bring a good story. », Boudin, On the Beach, Sunset (The Met 438551), LOGO d'Artura ; cta B. Fait vérifié : Corot appelait Boudin « le roi des ciels ». Full test (accroche jamais faite chez nous), routine du 29/11. En en, el, es-419, it, hu, sr (latin), pt-BR, es.",
+  "oeuvres": {
+    "images/oeuvres/boudin-plage.jpg": {
+      "musee": "The Met",
+      "id": "438551",
+      "titre": "On the Beach, Sunset",
+      "artiste": "Eugène Boudin",
+      "date": "1865",
+      "url": "https://www.metmuseum.org/art/collection/search/438551"
+    }
+  },
+  "titre": {
+    "en": "How to win over her friends.",
+    "el": "Πώς να κερδίσεις τις φίλες της.",
+    "es-419": "Cómo ganarte a sus amigas.",
+    "it": "Come conquistare le sue amiche.",
+    "hu": "Hogyan nyerd meg a barátnőit.",
+    "sr": "Kako da osvojiš njene drugarice.",
+    "pt-BR": "Como conquistar as amigas dela.",
+    "es": "Cómo ganarte a sus amigas."
+  },
+  "legendes": {
+    "en": "#datingadvice #relationshipadvice #tipsformen ",
+    "el": "#συμβουλές #σχέσεις #ραντεβού #άντρες ",
+    "es-419": "#consejosdecitas #consejosparahombres #atraccion ",
+    "it": "#consiglidiappuntamento #consigliperuomini #attrazione ",
+    "hu": "#randitippek #tanácsokférfiaknak #vonzalom ",
+    "sr": "#savetizamuškarce #veze #zavođenje ",
+    "pt-BR": "#dicasdeencontro #dicasparahomens #conquista ",
+    "es": "#consejosdecitas #consejosparahombres #ligar "
+  },
+  "slides": [
+    {
+      "type": "couverture",
+      "en": {
+        "titre": "HOW TO WIN\nOVER HER\nFRIENDS."
+      },
+      "el": {
+        "titre": "ΠΩΣ ΝΑ\nΚΕΡΔΙΣΕΙΣ\nΤΙΣ ΦΙΛΕΣ ΤΗΣ."
+      },
+      "es-419": {
+        "titre": "CÓMO GANARTE\nA SUS AMIGAS."
+      },
+      "it": {
+        "titre": "COME CONQUISTARE\nLE SUE AMICHE."
+      },
+      "hu": {
+        "titre": "HOGYAN NYERD\nMEG A\nBARÁTNŐIT."
+      },
+      "sr": {
+        "titre": "KAKO DA\nOSVOJIŠ NJENE\nDRUGARICE."
+      },
+      "pt-BR": {
+        "titre": "COMO CONQUISTAR\nAS AMIGAS\nDELA."
+      },
+      "es": {
+        "titre": "CÓMO GANARTE\nA SUS AMIGAS."
+      }
+    },
+    {
+      "type": "conseil",
+      "en": {
+        "titre": "Learn their names.",
+        "paragraphes": [
+          "Before you meet them,\nask her who's who.",
+          "Remembering names is respect."
+        ]
+      },
+      "el": {
+        "titre": "Μάθε τα ονόματά τους.",
+        "paragraphes": [
+          "Πριν τις γνωρίσεις, ρώτα ποια είναι ποια.",
+          "Το να θυμάσαι ονόματα είναι σεβασμός."
+        ]
+      },
+      "es-419": {
+        "titre": "Aprende sus nombres.",
+        "paragraphes": [
+          "Antes de conocerlas, pregúntale quién es quién.",
+          "Recordar nombres es respeto."
+        ]
+      },
+      "it": {
+        "titre": "Impara i loro nomi.",
+        "paragraphes": [
+          "Prima di conoscerle, chiedile chi è chi.",
+          "Ricordare i nomi è rispetto."
+        ]
+      },
+      "hu": {
+        "titre": "Tanuld meg a nevüket.",
+        "paragraphes": [
+          "Mielőtt találkoznál velük, kérdezd meg, ki kicsoda.",
+          "A nevek megjegyzése tisztelet."
+        ]
+      },
+      "sr": {
+        "titre": "Nauči njihova imena.",
+        "paragraphes": [
+          "Pre nego što ih upoznaš, pitaj je ko je ko.",
+          "Pamćenje imena je poštovanje."
+        ]
+      },
+      "pt-BR": {
+        "titre": "Aprenda os nomes delas.",
+        "paragraphes": [
+          "Antes de conhecê-las, pergunte quem é quem.",
+          "Lembrar nomes é respeito."
+        ]
+      },
+      "es": {
+        "titre": "Aprende sus nombres.",
+        "paragraphes": [
+          "Antes de conocerlas, pregúntale quién es quién.",
+          "Recordar nombres es respeto."
+        ]
+      }
+    },
+    {
+      "type": "conseil",
+      "en": {
+        "titre": "Ask about them, too.",
+        "paragraphes": [
+          "Be curious about their lives.",
+          "They'll tell her everything later.\nMake it good."
+        ]
+      },
+      "el": {
+        "titre": "Ρώτα και για εκείνες.",
+        "paragraphes": [
+          "Δείξε ενδιαφέρον για τις ζωές τους.",
+          "Μετά θα της τα πουν όλα. Φρόντισε να είναι καλά."
+        ]
+      },
+      "es-419": {
+        "titre": "Pregunta por ellas también.",
+        "paragraphes": [
+          "Muestra interés por sus vidas.",
+          "Después le van a contar todo. Que sea bueno."
+        ]
+      },
+      "it": {
+        "titre": "Chiedi anche di loro.",
+        "paragraphes": [
+          "Mostra interesse per le loro vite.",
+          "Dopo le racconteranno tutto. Fai in modo che sia bello."
+        ]
+      },
+      "hu": {
+        "titre": "Róluk is kérdezz.",
+        "paragraphes": [
+          "Érdeklődj az életük iránt.",
+          "Utána mindent elmondanak neki. Legyen jó, amit mondanak."
+        ]
+      },
+      "sr": {
+        "titre": "Pitaj i o njima.",
+        "paragraphes": [
+          "Pokaži interesovanje za njihove živote.",
+          "Posle će joj sve ispričati. Neka bude lepo."
+        ]
+      },
+      "pt-BR": {
+        "titre": "Pergunte sobre elas também.",
+        "paragraphes": [
+          "Mostre interesse pela vida delas.",
+          "Depois elas vão contar tudo. Faça ser bom."
+        ]
+      },
+      "es": {
+        "titre": "Pregunta por ellas también.",
+        "paragraphes": [
+          "Muestra interés por sus vidas.",
+          "Después le van a contar todo. Que sea bueno."
+        ]
+      }
+    },
+    {
+      "type": "artura",
+      "image": "images/oeuvres/boudin-plage.jpg",
+      "en": {
+        "titre": "Bring a good story.",
+        "avant": [
+          "Corot called Boudin “the king of skies.” Look at this sunset and you'll see why."
+        ],
+        "apres": [
+          "Artura gives me one artwork a day\nand the story behind it.",
+          "Ten minutes, and you're the most\ninteresting man in the room."
+        ]
+      },
+      "el": {
+        "titre": "Φέρε μια καλή ιστορία.",
+        "avant": [
+          "Ο Κορό αποκαλούσε τον Μπουντέν «βασιλιά των ουρανών». Κοίτα αυτό το ηλιοβασίλεμα και θα καταλάβεις γιατί."
+        ],
+        "apres": [
+          "Το Artura μου δίνει ένα έργο τη μέρα και την ιστορία του.",
+          "Δέκα λεπτά, και είσαι ο πιο ενδιαφέρων άντρας στο δωμάτιο."
+        ]
+      },
+      "es-419": {
+        "titre": "Lleva una buena historia.",
+        "avant": [
+          "Corot llamaba a Boudin “el rey de los cielos”. Mira este atardecer y entenderás por qué."
+        ],
+        "apres": [
+          "Artura me da una obra al día y su historia.",
+          "Diez minutos, y eres el hombre más interesante del lugar."
+        ]
+      },
+      "it": {
+        "titre": "Porta una bella storia.",
+        "avant": [
+          "Corot chiamava Boudin “il re dei cieli”. Guarda questo tramonto e capirai perché."
+        ],
+        "apres": [
+          "Artura mi dà un'opera al giorno e la sua storia.",
+          "Dieci minuti, e sei l'uomo più interessante della stanza."
+        ]
+      },
+      "hu": {
+        "titre": "Vigyél egy jó történetet.",
+        "avant": [
+          "Corot „az egek királyának” nevezte Boudint. Nézd meg ezt a naplementét, és megérted, miért."
+        ],
+        "apres": [
+          "Az Artura naponta ad egy műalkotást és a történetét.",
+          "Tíz perc, és te vagy a legérdekesebb férfi a teremben."
+        ]
+      },
+      "sr": {
+        "titre": "Ponesi dobru priču.",
+        "avant": [
+          "Koro je Budena zvao „kraljem neba”. Pogledaj ovaj zalazak i shvatićeš zašto."
+        ],
+        "apres": [
+          "Artura mi daje jedno delo dnevno i njegovu priču.",
+          "Deset minuta, i ti si najzanimljiviji muškarac u sobi."
+        ]
+      },
+      "pt-BR": {
+        "titre": "Leve uma boa história.",
+        "avant": [
+          "Corot chamava Boudin de “rei dos céus”. Olhe este pôr do sol e você vai entender."
+        ],
+        "apres": [
+          "O Artura me dá uma obra por dia e a história dela.",
+          "Dez minutos, e você é o homem mais interessante da sala."
+        ]
+      },
+      "es": {
+        "titre": "Lleva una buena historia.",
+        "avant": [
+          "Corot llamaba a Boudin “el rey de los cielos”. Mira este atardecer y entenderás por qué."
+        ],
+        "apres": [
+          "Artura me da una obra al día y su historia.",
+          "Diez minutos, y eres el hombre más interesante del lugar."
+        ]
+      }
+    },
+    {
+      "type": "conseil",
+      "en": {
+        "titre": "Never flirt with them.",
+        "paragraphes": [
+          "Friendly, yes. Flirty, never.",
+          "It's the fastest way\nto lose all of them."
+        ]
+      },
+      "el": {
+        "titre": "Μη φλερτάρεις ποτέ μαζί τους.",
+        "paragraphes": [
+          "Φιλικός, ναι. Φλερτ, ποτέ.",
+          "Είναι ο πιο γρήγορος τρόπος να τις χάσεις όλες."
+        ]
+      },
+      "es-419": {
+        "titre": "Nunca coquetees con ellas.",
+        "paragraphes": [
+          "Amable, sí. Coqueto, nunca.",
+          "Es la forma más rápida de perderlas a todas."
+        ]
+      },
+      "it": {
+        "titre": "Non flirtare mai con loro.",
+        "paragraphes": [
+          "Gentile, sì. Flirt, mai.",
+          "È il modo più veloce per perderle tutte."
+        ]
+      },
+      "hu": {
+        "titre": "Velük soha ne flörtölj.",
+        "paragraphes": [
+          "Kedves, igen. Flörtölős, soha.",
+          "Ez a leggyorsabb módja, hogy mindet elveszítsd."
+        ]
+      },
+      "sr": {
+        "titre": "Nikad ne flertuj sa njima.",
+        "paragraphes": [
+          "Ljubazan, da. Flert, nikad.",
+          "To je najbrži način da ih izgubiš sve."
+        ]
+      },
+      "pt-BR": {
+        "titre": "Nunca flerte com elas.",
+        "paragraphes": [
+          "Simpático, sim. Flertando, nunca.",
+          "É o jeito mais rápido de perder todas."
+        ]
+      },
+      "es": {
+        "titre": "Nunca coquetees con ellas.",
+        "paragraphes": [
+          "Amable, sí. Coqueto, nunca.",
+          "Es la forma más rápida de perderlas a todas."
+        ]
+      }
+    },
+    {
+      "type": "conseil",
+      "en": {
+        "titre": "Give her space with them.",
+        "paragraphes": [
+          "Don't stick to her side all night.",
+          "A man at ease alone\nis a man they trust."
+        ]
+      },
+      "el": {
+        "titre": "Άφησέ της χώρο μαζί τους.",
+        "paragraphes": [
+          "Μη μένεις κολλημένος δίπλα της όλο το βράδυ.",
+          "Τον άντρα που νιώθει άνετα μόνος τον εμπιστεύονται."
+        ]
+      },
+      "es-419": {
+        "titre": "Dale espacio con ellas.",
+        "paragraphes": [
+          "No te le pegues toda la noche.",
+          "En un hombre cómodo solo, ellas confían."
+        ]
+      },
+      "it": {
+        "titre": "Lasciale spazio con loro.",
+        "paragraphes": [
+          "Non starle appiccicato tutta la sera.",
+          "Di un uomo a suo agio da solo, si fidano."
+        ]
+      },
+      "hu": {
+        "titre": "Hagyj neki teret velük.",
+        "paragraphes": [
+          "Ne ragadj mellé egész este.",
+          "Annak a férfinak, aki egyedül is jól érzi magát, megbíznak."
+        ]
+      },
+      "sr": {
+        "titre": "Daj joj prostora sa njima.",
+        "paragraphes": [
+          "Ne lepi se uz nju celo veče.",
+          "Muškarcu kome je prijatno i samom, one veruju."
+        ]
+      },
+      "pt-BR": {
+        "titre": "Dê espaço a ela com elas.",
+        "paragraphes": [
+          "Não fique grudado nela a noite toda.",
+          "Homem à vontade sozinho é homem em quem elas confiam."
+        ]
+      },
+      "es": {
+        "titre": "Dale espacio con ellas.",
+        "paragraphes": [
+          "No te pegues a ella toda la noche.",
+          "En un hombre cómodo solo, ellas confían."
+        ]
+      }
+    },
+    {
+      "type": "conseil",
+      "en": {
+        "titre": "The rule underneath all of it",
+        "paragraphes": [
+          "Her friends don't want a perfect guy.\nThey want to see her happy.",
+          "**A boy tries to impress them.**\n**A man makes her happy.**"
+        ]
+      },
+      "el": {
+        "titre": "Ο κανόνας πίσω από όλα",
+        "paragraphes": [
+          "Οι φίλες της δεν θέλουν τον τέλειο. Θέλουν να τη βλέπουν ευτυχισμένη.",
+          "**Το αγόρι θέλει να τις εντυπωσιάσει.**\n**Ο άντρας την κάνει ευτυχισμένη.**"
+        ]
+      },
+      "es-419": {
+        "titre": "La regla detrás de todo",
+        "paragraphes": [
+          "Sus amigas no quieren a alguien perfecto. Quieren verla feliz.",
+          "**Un niño quiere impresionarlas.**\n**Un hombre la hace feliz.**"
+        ]
+      },
+      "it": {
+        "titre": "La regola dietro a tutto",
+        "paragraphes": [
+          "Le sue amiche non vogliono un uomo perfetto. Vogliono vederla felice.",
+          "**Un ragazzino vuole impressionarle.**\n**Un uomo la rende felice.**"
+        ]
+      },
+      "hu": {
+        "titre": "A szabály mindezek mögött",
+        "paragraphes": [
+          "A barátnői nem tökéletes pasit akarnak. Boldognak akarják látni.",
+          "**A kisfiú lenyűgözni akarja őket.**\n**A férfi boldoggá teszi.**"
+        ]
+      },
+      "sr": {
+        "titre": "Pravilo iza svega",
+        "paragraphes": [
+          "Njene drugarice ne žele savršenog momka. Žele da je vide srećnu.",
+          "**Dečak hoće da ih impresionira.**\n**Muškarac je usrećuje.**"
+        ]
+      },
+      "pt-BR": {
+        "titre": "A regra por trás de tudo",
+        "paragraphes": [
+          "As amigas dela não querem um cara perfeito. Querem ver ela feliz.",
+          "**O garoto quer impressionar.**\n**O homem faz ela feliz.**"
+        ]
+      },
+      "es": {
+        "titre": "La regla detrás de todo",
+        "paragraphes": [
+          "Sus amigas no quieren a alguien perfecto. Quieren verla feliz.",
+          "**Un niño quiere impresionarlas.**\n**Un hombre la hace feliz.**"
+        ]
+      }
+    },
+    {
+      "type": "suivre",
+      "en": {
+        "gras": "Follow",
+        "suite": "what's next."
+      },
+      "el": {
+        "gras": "Ακολούθησε",
+        "milieu": " για να μη χάσεις",
+        "suite": "τι έρχεται μετά."
+      },
+      "es-419": {
+        "gras": "Sígueme",
+        "milieu": " para no perderte",
+        "suite": "lo que viene."
+      },
+      "it": {
+        "gras": "Seguimi",
+        "milieu": " per non perderti",
+        "suite": "il prossimo."
+      },
+      "hu": {
+        "gras": "Kövess,",
+        "milieu": " hogy ne maradj le",
+        "suite": "a következőről."
+      },
+      "sr": {
+        "gras": "Zaprati",
+        "milieu": " da ne propustiš",
+        "suite": "šta sledi."
+      },
+      "pt-BR": {
+        "gras": "Me siga",
+        "milieu": " para não perder",
+        "suite": "o que vem por aí."
+      },
+      "es": {
+        "gras": "Sígueme",
+        "milieu": " para no perderte",
+        "suite": "lo que viene."
+      }
+    }
+  ]
+}

@@ -1,0 +1,432 @@
+{
+ "id": "sm-037",
+ "type_bleo": "full_test",
+ "musique": {
+  "titre": "on & on",
+  "url": "https://www.tiktok.com/music/on-on-7122836057481021441"
+ },
+ "notes": "Full test du 30/11 (pods/ROUTINE.md §5.4) : accroche jamais faite chez nous, au format de ses listes d'applis (cartes en timbre, papier vert, stickers, bulle) : « 4 apps for a calm exam morning ». Sophia en 3e carte (cta A), ni première ni dernière. Autres applis douces, lues sur leur fiche App Store : Sleep Cycle (réveil intelligent), Calm (respiration), Structured (agenda visuel). Toutes sur l'App Store des 10 pays et sur Android (lookup iTunes du 20 et du 21/11). Musique : la sienne de « smart girls don't gatekeep » (268 k).",
+ "titre": {
+  "en": "4 apps for a calm exam morning",
+  "fr": "4 applis pour un matin d'exam serein",
+  "es": "4 apps para una mañana de examen tranquila",
+  "es-419": "4 apps para una mañana de examen tranquila",
+  "it": "4 app per una mattina d'esame tranquilla",
+  "tr": "sakin bir sınav sabahı için 4 uygulama",
+  "pt-BR": "4 apps pra uma manhã de prova tranquila",
+  "de": "4 apps für einen ruhigen prüfungstag",
+  "sl": "4 aplikacije za mirno jutro pred izpitom",
+  "hu": "4 app a nyugodt vizsganapra"
+ },
+ "legendes": {
+  "en": "exam day, but make it calm 🌤️✏️ #studytok #studytips #academicweapon #studentlife #college",
+  "fr": "jour d'exam, mais serein 🌤️✏️ #studytok #etudiante #conseilsetudes #fac #academicweapon",
+  "es": "día de examen, pero con calma 🌤️✏️ #studytok #estudiar #universidad #consejosdeestudio #academicweapon",
+  "es-419": "día de examen, pero con calma 🌤️✏️ #studytok #estudiar #universidad #tipsdeestudio #academicweapon",
+  "it": "giorno d'esame, ma con calma 🌤️✏️ #studytok #studiare #università #consiglistudio #academicweapon",
+  "tr": "sınav günü, ama sakin 🌤️✏️ #studytok #derscalis #üniversite #öğrenci #academicweapon",
+  "pt-BR": "dia de prova, mas com calma 🌤️✏️ #studytok #estudos #faculdade #dicasdeestudo #academicweapon",
+  "de": "prüfungstag, aber entspannt 🌤️✏️ #studytok #lernen #studium #lerntipps #academicweapon",
+  "sl": "dan izpita, ampak mirno 🌤️✏️ #studytok #učenje #študij #faks #academicweapon",
+  "hu": "vizsganap, de nyugodtan 🌤️✏️ #studytok #tanulás #egyetem #tanulásitippek #academicweapon"
+ },
+ "slides": [
+  {
+   "type": "couverture",
+   "fond": "images/fonds/vert.jpg",
+   "titre_largeur": 480,
+   "elements": [
+    {
+     "type": "sticker",
+     "image": "images/stickers/tasse.png",
+     "x": 40,
+     "y": 150,
+     "l": 220,
+     "rotation": -8
+    },
+    {
+     "type": "sticker",
+     "image": "images/stickers/crayon.png",
+     "x": 790,
+     "y": 120,
+     "l": 230,
+     "rotation": 20
+    },
+    {
+     "type": "sticker",
+     "image": "images/stickers/grenouille-casque.png",
+     "x": 40,
+     "y": 740,
+     "l": 240,
+     "rotation": -5
+    },
+    {
+     "type": "sticker",
+     "image": "images/stickers/oiseau.png",
+     "x": 830,
+     "y": 760,
+     "l": 180,
+     "rotation": 6
+    }
+   ],
+   "en": {
+    "titre": "4 apps for a\ncalm exam\nmorning",
+    "sous": "exam day\nroutine"
+   },
+   "fr": {
+    "titre": "4 applis pour\nun matin\nd'exam serein",
+    "sous": "routine du\njour d'exam"
+   },
+   "es": {
+    "titre": "4 apps para\nuna mañana de\nexamen",
+    "sous": "rutina del\ndía de examen"
+   },
+   "es-419": {
+    "titre": "4 apps para\nuna mañana de\nexamen",
+    "sous": "rutina del\ndía de examen"
+   },
+   "it": {
+    "titre": "4 app per una\nmattina\nd'esame serena",
+    "sous": "routine del\ngiorno d'esame"
+   },
+   "tr": {
+    "titre": "sakin bir sınav\nsabahı için\n4 uygulama",
+    "sous": "sınav günü\nrutini"
+   },
+   "pt-BR": {
+    "titre": "4 apps pra\numa manhã\nde prova\ntranquila",
+    "sous": "rotina do\ndia de prova"
+   },
+   "de": {
+    "titre": "4 apps für\neinen ruhigen\nprüfungstag",
+    "sous": "prüfungstag-\nroutine"
+   },
+   "sl": {
+    "titre": "4 aplikacije za\nmirno jutro\npred izpitom",
+    "sous": "rutina na\ndan izpita"
+   },
+   "hu": {
+    "titre": "4 app a\nnyugodt\nvizsganapra",
+    "sous": "vizsganapi\nrutin"
+   }
+  },
+  {
+   "type": "appli",
+   "fond": "images/fonds/vert.jpg",
+   "icone": "images/applis/sleep-cycle/icone.jpg",
+   "max_lignes": 6,
+   "elements": [
+    {
+     "type": "sticker",
+     "image": "images/stickers/nuage-son.png",
+     "x": 40,
+     "y": 730,
+     "l": 300,
+     "rotation": -4
+    },
+    {
+     "type": "sticker",
+     "image": "images/stickers/chat.png",
+     "x": 800,
+     "y": 720,
+     "l": 220,
+     "rotation": 5
+    }
+   ],
+   "en": {
+    "nom": "Sleep Cycle",
+    "plateformes": "iOS, Android",
+    "texte": "a smart alarm that wakes you in your lightest sleep phase. waking up gently is step one of a good exam day."
+   },
+   "fr": {
+    "nom": "Sleep Cycle",
+    "plateformes": "iOS, Android",
+    "texte": "un réveil intelligent qui te réveille dans ton sommeil le plus léger. se réveiller en douceur, c'est la première étape d'un bon jour d'exam."
+   },
+   "es": {
+    "nom": "Sleep Cycle",
+    "plateformes": "iOS, Android",
+    "texte": "un despertador inteligente que te despierta en tu sueño más ligero. despertar suave es el primer paso de un buen día de examen."
+   },
+   "es-419": {
+    "nom": "Sleep Cycle",
+    "plateformes": "iOS, Android",
+    "texte": "una alarma inteligente que te despierta en tu sueño más ligero. despertar suave es el primer paso de un buen día de examen."
+   },
+   "it": {
+    "nom": "Sleep Cycle",
+    "plateformes": "iOS, Android",
+    "texte": "una sveglia intelligente che ti sveglia nel sonno più leggero. svegliarsi con dolcezza è il primo passo di un buon giorno d'esame."
+   },
+   "tr": {
+    "nom": "Sleep Cycle",
+    "plateformes": "iOS, Android",
+    "texte": "seni en hafif uykunda uyandıran akıllı alarm. nazikçe uyanmak iyi bir sınav gününün ilk adımı."
+   },
+   "pt-BR": {
+    "nom": "Sleep Cycle",
+    "plateformes": "iOS, Android",
+    "texte": "um despertador inteligente que te acorda no sono mais leve. acordar com calma é o primeiro passo de um bom dia de prova."
+   },
+   "de": {
+    "nom": "Sleep Cycle",
+    "plateformes": "iOS, Android",
+    "texte": "ein smarter wecker, der dich in der leichtesten schlafphase weckt. sanft aufwachen ist schritt eins eines guten prüfungstags."
+   },
+   "sl": {
+    "nom": "Sleep Cycle",
+    "plateformes": "iOS, Android",
+    "texte": "pametna budilka, ki te zbudi v najlažjem spanju. nežno prebujanje je prvi korak dobrega izpitnega dne."
+   },
+   "hu": {
+    "nom": "Sleep Cycle",
+    "plateformes": "iOS, Android",
+    "texte": "okos ébresztő, ami a legkönnyebb alvásodban ébreszt. a szelíd ébredés a jó vizsganap első lépése."
+   }
+  },
+  {
+   "type": "appli",
+   "fond": "images/fonds/vert.jpg",
+   "icone": "images/applis/calm/icone.jpg",
+   "max_lignes": 6,
+   "elements": [
+    {
+     "type": "sticker",
+     "image": "images/stickers/bougie.png",
+     "x": 70,
+     "y": 740,
+     "l": 200,
+     "rotation": -6
+    },
+    {
+     "type": "sticker",
+     "image": "images/stickers/grenouille-2.png",
+     "x": 790,
+     "y": 710,
+     "l": 250,
+     "rotation": 6
+    }
+   ],
+   "en": {
+    "nom": "Calm",
+    "plateformes": "iOS, Android",
+    "texte": "two minutes of guided breathing before leaving the house. it slows my heart down before i walk into the room."
+   },
+   "fr": {
+    "nom": "Calm",
+    "plateformes": "iOS, Android",
+    "texte": "deux minutes de respiration guidée avant de partir. ça calme mon cœur avant d'entrer dans la salle."
+   },
+   "es": {
+    "nom": "Calm",
+    "plateformes": "iOS, Android",
+    "texte": "dos minutos de respiración guiada antes de salir de casa. me baja el pulso antes de entrar al aula."
+   },
+   "es-419": {
+    "nom": "Calm",
+    "plateformes": "iOS, Android",
+    "texte": "dos minutos de respiración guiada antes de salir de casa. me baja el pulso antes de entrar al salón."
+   },
+   "it": {
+    "nom": "Calm",
+    "plateformes": "iOS, Android",
+    "texte": "due minuti di respirazione guidata prima di uscire. mi rallenta il cuore prima di entrare in aula."
+   },
+   "tr": {
+    "nom": "Calm",
+    "plateformes": "iOS, Android",
+    "texte": "evden çıkmadan önce iki dakika rehberli nefes. salona girmeden kalbimi yavaşlatıyor."
+   },
+   "pt-BR": {
+    "nom": "Calm",
+    "plateformes": "iOS, Android",
+    "texte": "dois minutos de respiração guiada antes de sair de casa. acalma meu coração antes de entrar na sala."
+   },
+   "de": {
+    "nom": "Calm",
+    "plateformes": "iOS, Android",
+    "texte": "zwei minuten geführtes atmen, bevor ich losgehe. das beruhigt mein herz, bevor ich in den raum gehe."
+   },
+   "sl": {
+    "nom": "Calm",
+    "plateformes": "iOS, Android",
+    "texte": "dve minuti vodenega dihanja pred odhodom. umiri mi srce, preden vstopim v predavalnico."
+   },
+   "hu": {
+    "nom": "Calm",
+    "plateformes": "iOS, Android",
+    "texte": "két perc vezetett légzés indulás előtt. lelassítja a szívem, mielőtt belépek a terembe."
+   }
+  },
+  {
+   "type": "appli",
+   "sophia": true,
+   "fond": "images/fonds/vert.jpg",
+   "max_lignes": 5,
+   "elements": [
+    {
+     "type": "polaroid",
+     "image": "images/photos/bureau.jpg",
+     "x": 35,
+     "y": 695,
+     "l": 400,
+     "h": 315,
+     "rotation": -4
+    },
+    {
+     "type": "sticker",
+     "image": "images/stickers/fiches.png",
+     "x": 800,
+     "y": 110,
+     "l": 230,
+     "rotation": 14
+    },
+    {
+     "type": "bulle",
+     "x": 465,
+     "y": 700,
+     "l": 440,
+     "h": 250,
+     "queue": {
+      "x": 415,
+      "y": 850
+     }
+    }
+   ],
+   "en": {
+    "nom": "Sophia",
+    "plateformes": "iOS",
+    "texte": "a 10-minute lesson every day on history, philosophy or science, then a quiz so it actually sticks!",
+    "bulle": "a light lesson with breakfast, no cramming!"
+   },
+   "fr": {
+    "nom": "Sophia",
+    "plateformes": "iOS",
+    "texte": "une leçon de 10 minutes par jour en histoire, philo ou sciences, puis un quiz pour que ça reste vraiment !",
+    "bulle": "une leçon légère au petit-déj, pas de bachotage !"
+   },
+   "es": {
+    "nom": "Sophia",
+    "plateformes": "iOS",
+    "texte": "una lección de 10 minutos al día de historia, filosofía o ciencia, ¡y luego un quiz para que se te quede de verdad!",
+    "bulle": "¡una lección ligera en el desayuno, sin atracones!"
+   },
+   "es-419": {
+    "nom": "Sophia",
+    "plateformes": "iOS",
+    "texte": "una lección de 10 minutos al día de historia, filosofía o ciencia, ¡y después un quiz para que de verdad se te quede!",
+    "bulle": "¡una lección ligera en el desayuno, sin estudiar de golpe!"
+   },
+   "it": {
+    "nom": "Sophia",
+    "plateformes": "iOS",
+    "texte": "una lezione di 10 minuti al giorno di storia, filosofia o scienze, poi un quiz così ti resta davvero!",
+    "bulle": "una lezione leggera a colazione, niente ansia!"
+   },
+   "tr": {
+    "nom": "Sophia",
+    "plateformes": "iOS",
+    "texte": "her gün tarih, felsefe ya da bilim üzerine 10 dakikalık bir ders, sonra aklında kalsın diye kısa bir test!",
+    "bulle": "kahvaltıda hafif bir ders, son dakika ezberi yok!"
+   },
+   "pt-BR": {
+    "nom": "Sophia",
+    "plateformes": "iOS",
+    "texte": "uma aula de 10 minutos por dia de história, filosofia ou ciências, e depois um quiz pra fixar de verdade!",
+    "bulle": "uma aula leve no café da manhã, sem decoreba!"
+   },
+   "de": {
+    "nom": "Sophia",
+    "plateformes": "iOS",
+    "texte": "jeden tag 10 minuten geschichte, philosophie oder wissenschaft, dann ein quiz, damit es wirklich hängen bleibt!",
+    "bulle": "eine leichte lektion zum frühstück, kein pauken!"
+   },
+   "sl": {
+    "nom": "Sophia",
+    "plateformes": "iOS",
+    "texte": "vsak dan 10-minutna lekcija iz zgodovine, filozofije ali znanosti, nato pa kviz, da ti res ostane v glavi!",
+    "bulle": "lahka lekcija ob zajtrku, brez piflanja!"
+   },
+   "hu": {
+    "nom": "Sophia",
+    "plateformes": "iOS",
+    "texte": "napi 10 perc történelem, filozófia vagy tudomány, utána egy kvíz, hogy tényleg megmaradjon!",
+    "bulle": "könnyű lecke a reggelihez, magolás nélkül!"
+   }
+  },
+  {
+   "type": "appli",
+   "fond": "images/fonds/vert.jpg",
+   "icone": "images/applis/structured/icone.jpg",
+   "max_lignes": 6,
+   "elements": [
+    {
+     "type": "sticker",
+     "image": "images/stickers/pince.png",
+     "x": 70,
+     "y": 730,
+     "l": 220,
+     "rotation": -10
+    },
+    {
+     "type": "sticker",
+     "image": "images/stickers/grenouille-1.png",
+     "x": 790,
+     "y": 710,
+     "l": 250,
+     "rotation": 6
+    }
+   ],
+   "en": {
+    "nom": "Structured",
+    "plateformes": "iOS, Android",
+    "texte": "the whole day on one timeline: breakfast, review, exam, a treat after. knowing the plan keeps me calm."
+   },
+   "fr": {
+    "nom": "Structured",
+    "plateformes": "iOS, Android",
+    "texte": "toute la journée sur une frise : petit-déj, relecture, exam, une récompense après. connaître le plan me garde calme."
+   },
+   "es": {
+    "nom": "Structured",
+    "plateformes": "iOS, Android",
+    "texte": "todo el día en una línea de tiempo: desayuno, repaso, examen y un premio después. saber el plan me calma."
+   },
+   "es-419": {
+    "nom": "Structured",
+    "plateformes": "iOS, Android",
+    "texte": "todo el día en una línea de tiempo: desayuno, repaso, examen y un premio después. saber el plan me calma."
+   },
+   "it": {
+    "nom": "Structured",
+    "plateformes": "iOS, Android",
+    "texte": "tutta la giornata su una linea del tempo: colazione, ripasso, esame e un premio dopo. sapere il piano mi calma."
+   },
+   "tr": {
+    "nom": "Structured",
+    "plateformes": "iOS, Android",
+    "texte": "tüm gün tek bir zaman çizelgesinde: kahvaltı, tekrar, sınav ve sonrasında bir ödül. planı bilmek beni sakin tutuyor."
+   },
+   "pt-BR": {
+    "nom": "Structured",
+    "plateformes": "iOS, Android",
+    "texte": "o dia todo numa linha do tempo: café, revisão, prova e um mimo depois. saber o plano me deixa calma."
+   },
+   "de": {
+    "nom": "Structured",
+    "plateformes": "iOS, Android",
+    "texte": "der ganze tag auf einer zeitleiste: frühstück, wiederholen, prüfung, danach eine belohnung. der plan hält mich ruhig."
+   },
+   "sl": {
+    "nom": "Structured",
+    "plateformes": "iOS, Android",
+    "texte": "cel dan na eni časovnici: zajtrk, ponavljanje, izpit in nagrada potem. ko poznam načrt, sem mirna."
+   },
+   "hu": {
+    "nom": "Structured",
+    "plateformes": "iOS, Android",
+    "texte": "az egész nap egy idővonalon: reggeli, ismétlés, vizsga és utána egy jutalom. ha tudom a tervet, nyugodt vagyok."
+   }
+  }
+ ]
+}

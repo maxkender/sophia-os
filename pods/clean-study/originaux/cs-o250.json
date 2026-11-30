@@ -1,0 +1,54 @@
+{
+  "source_id": "cs-o250",
+  "type_bleo": "full_test",
+  "titre": "how i stay curious about subjects i'm forced to take #studytok #studymotivation #school",
+  "musique_titre": "Vibin",
+  "musique_url": "https://www.tiktok.com/music/Vibin-7668271352941742081",
+  "inspirations": [],
+  "notes": "Full test (BLEO, jauge du 30/11 : 5 full tests sur 13, plus 1 car la boîte n'a que 7 lignes utilisables). Accroche jamais faite chez nous ; trois accroches écrites, celle-ci retenue pour son moment précis et sa promesse modeste et vraie. Gestes vrais : chercher à quoi sert la matière, une question par cours, le côté histoire de la matière (slide Sophia, 4), relier à ce qu'on aime, en parler à quelqu'un, un petit défi par semaine. Le label sert Sophia (20/11) : texte de base sans appli, une seule slide avec texte_sophia (« a micro-learning app like the Sophia app », culture générale, jamais de révision), sur un item de pause ou d'habitude, sur une photo sans personne. Images de toute la banque, son alterné.",
+  "slides": [
+    {
+      "position": 1,
+      "media_id": "69bc2ae6",
+      "texte_overlay": "how i stay curious about subjects\ni'm forced to take",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/1.jpg"
+    },
+    {
+      "position": 2,
+      "media_id": "57ac1f01",
+      "texte_overlay": "i find out what it's actually used for.\nreal jobs, real problems.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/2.jpg"
+    },
+    {
+      "position": 3,
+      "media_id": "63c28c01",
+      "texte_overlay": "one question per class.\neven a silly one.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/3.jpg"
+    },
+    {
+      "position": 4,
+      "media_id": "099feccc",
+      "texte_overlay": "i learn the history behind it.\nwho first thought of it, and why.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/4.jpg",
+      "texte_sophia": "i learn the history behind it\non a micro-learning app like the Sophia app.\nwho first thought of it, and why."
+    },
+    {
+      "position": 5,
+      "media_id": "6ab9c973",
+      "texte_overlay": "i link it to something i love.\nchemistry in cooking, physics in music.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/5.jpg"
+    },
+    {
+      "position": 6,
+      "media_id": "90489cb3",
+      "texte_overlay": "i explain one thing to someone at home.\nif they're interested, so am i.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/6.jpg"
+    },
+    {
+      "position": 7,
+      "media_id": "ec100292",
+      "texte_overlay": "a tiny challenge each week.\n\"this week, i get one more answer right.\"",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/7.jpg"
+    }
+  ]
+}

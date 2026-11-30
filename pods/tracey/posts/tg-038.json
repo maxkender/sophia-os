@@ -1,0 +1,730 @@
+{
+ "id": "tg-038",
+ "type_bleo": "full_test",
+ "titre": {
+  "en": "5 sunday resets for a scattered brain",
+  "bg": "5 неделни рестарта за разпилян мозък",
+  "cs": "5 nedělních resetů pro roztěkaný mozek",
+  "de": "5 sonntags-resets für einen zerstreuten kopf",
+  "el": "5 κυριακάτικα resets για ένα σκόρπιο μυαλό",
+  "es-419": "5 resets de domingo para un cerebro disperso",
+  "fr": "5 resets du dimanche pour un cerveau éparpillé",
+  "hu": "5 vasárnapi reset egy szétszórt agynak",
+  "it": "5 reset della domenica per un cervello sparpagliato",
+  "lv": "5 svētdienas restarti izklaidīgām smadzenēm",
+  "pt-BR": "5 resets de domingo para um cérebro disperso",
+  "ro": "5 resetări de duminică pentru un creier împrăștiat",
+  "sr": "5 nedeljnih resetovanja za rasut mozak",
+  "tr": "dağınık bir beyin için 5 pazar sıfırlaması"
+ },
+ "legendes": {
+  "en": "#adhd #sundayreset #brain #focus #selfimprovement",
+  "bg": "#адхд #неделенрестарт #мозък #фокус #самоусъвършенстване",
+  "cs": "#adhd #nedelnireset #mozek #fokus #seberozvoj",
+  "de": "#adhs #sonntagsreset #gehirn #fokus #selbstverbesserung",
+  "el": "#δεπυ #κυριακη #εγκεφαλος #συγκεντρωση #αυτοβελτιωση",
+  "es-419": "#tdah #domingo #cerebro #enfoque #crecimientopersonal",
+  "fr": "#tdah #dimanche #cerveau #concentration #développementpersonnel",
+  "hu": "#adhd #vasárnap #agy #fókusz #önfejlesztés",
+  "it": "#adhd #domenica #cervello #concentrazione #crescitapersonale",
+  "lv": "#adhd #svētdienasrestarts #smadzenes #fokuss #pašattīstība",
+  "pt-BR": "#tdah #resetdedomingo #cerebro #foco #autodesenvolvimento",
+  "ro": "#adhd #resetduminica #creier #focus #dezvoltarepersonala",
+  "sr": "#adhd #nedelja #mozak #fokus #samorazvoj",
+  "tr": "#dehb #pazarsıfırlaması #beyin #odak #kişiselgelişim"
+ },
+ "musique": {
+  "titre": "original sound",
+  "url": "https://www.tiktok.com/music/original-sound-7695559841083427592"
+ },
+ "notes": "Full test (pas de post source) : « 5 sunday resets for a scattered brain », une accroche jamais faite chez nous, au ton de @traceygreen589 (ses listes de 5). Couverture : une IRM neuve (irm-038). Slide Atala sur une photo de course de la banque (499b4f60), slide Artura sur un tableau ou un musée de la banque (96ee3a56), cta A pour les deux. Les autres en Seedream.",
+ "banque": {
+  "images/banque/c-grillage.jpg": "499b4f60-9262-4341-925c-8d08e1bbe433",
+  "images/banque/a-cherubin.jpg": "96ee3a56-2fc0-482a-9df0-737e47e70841"
+ },
+ "slides": [
+  {
+   "type": "couverture",
+   "photo": "images/photos/irm-038.jpg",
+   "en": {
+    "titre": "5 sunday resets for a\nscattered brain",
+    "note": "(neuroscience backed)"
+   },
+   "bg": {
+    "titre": "5 неделни рестарта\nза разпилян мозък",
+    "note": "(подкрепено от невронауката)"
+   },
+   "cs": {
+    "titre": "5 nedělních resetů\npro roztěkaný mozek",
+    "note": "(podloženo neurovědou)"
+   },
+   "de": {
+    "titre": "5 sonntags-resets für\neinen zerstreuten kopf",
+    "note": "(neurowissenschaftlich belegt)"
+   },
+   "el": {
+    "titre": "5 κυριακάτικα resets για\nένα σκόρπιο μυαλό",
+    "note": "(με βάση τη νευροεπιστήμη)"
+   },
+   "es-419": {
+    "titre": "5 resets de domingo para\nun cerebro disperso",
+    "note": "(respaldado por la neurociencia)"
+   },
+   "fr": {
+    "titre": "5 resets du dimanche pour\nun cerveau éparpillé",
+    "note": "(selon les neurosciences)"
+   },
+   "hu": {
+    "titre": "5 vasárnapi reset egy\nszétszórt agynak",
+    "note": "(idegtudományi alapon)"
+   },
+   "it": {
+    "titre": "5 reset della domenica per\nun cervello sparpagliato",
+    "note": "(basato sulle neuroscienze)"
+   },
+   "lv": {
+    "titre": "5 svētdienas restarti\nizklaidīgām smadzenēm",
+    "note": "(balstīts neirozinātnē)"
+   },
+   "pt-BR": {
+    "titre": "5 resets de domingo para\num cérebro disperso",
+    "note": "(baseado em neurociência)"
+   },
+   "ro": {
+    "titre": "5 resetări de duminică\npentru un creier împrăștiat",
+    "note": "(susținut de neuroștiință)"
+   },
+   "sr": {
+    "titre": "5 nedeljnih resetovanja\nza rasut mozak",
+    "note": "(potvrđeno neuronaukom)"
+   },
+   "tr": {
+    "titre": "dağınık bir beyin için\n5 pazar sıfırlaması",
+    "note": "(nörobilim destekli)"
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/linge.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "fold the laundry",
+    "accroche": "a _small mess_ turned into _neat piles_",
+    "colonne": [
+     "folding is simple and repetitive, and finishing it gives a tired brain a quick sense of order"
+    ],
+    "chute": "put on one album and fold until it ends"
+   },
+   "bg": {
+    "nom": "сгъни прането",
+    "accroche": "_малка бъркотия_ става _подредени купчини_",
+    "colonne": [
+     "сгъването е просто и повтарящо се, а да го довършиш дава на уморения мозък бързо чувство за ред"
+    ],
+    "chute": "пусни един албум и сгъвай, докато свърши"
+   },
+   "cs": {
+    "nom": "poskládej prádlo",
+    "accroche": "_malý nepořádek_ se změní v _úhledné hromádky_",
+    "colonne": [
+     "skládání je jednoduché a opakované a jeho dokončení dá unavenému mozku rychlý pocit řádu"
+    ],
+    "chute": "pusť si jedno album a skládej, dokud neskončí"
+   },
+   "de": {
+    "nom": "wäsche falten",
+    "accroche": "ein _kleines chaos_ wird zu _ordentlichen stapeln_",
+    "colonne": [
+     "falten ist einfach und gleichförmig, und fertig zu werden gibt einem müden kopf schnell ein gefühl von ordnung"
+    ],
+    "chute": "leg ein album auf und falte, bis es endet"
+   },
+   "el": {
+    "nom": "δίπλωμα ρούχων",
+    "accroche": "ένα _μικρό χάος_ γίνεται _τακτοποιημένες στοίβες_",
+    "colonne": [
+     "το δίπλωμα είναι απλό και επαναλαμβανόμενο, και όταν τελειώνει δίνει σε ένα κουρασμένο μυαλό λίγη τάξη"
+    ],
+    "chute": "βάλε ένα άλμπουμ και δίπλωνε μέχρι να τελειώσει"
+   },
+   "es-419": {
+    "nom": "doblar la ropa",
+    "accroche": "un _desorden chico_ convertido en _pilas ordenadas_",
+    "colonne": [
+     "doblar es simple y repetitivo, y terminar le da a un cerebro cansado una rápida sensación de orden"
+    ],
+    "chute": "pon un álbum y dobla hasta que termine"
+   },
+   "fr": {
+    "nom": "plier le linge",
+    "accroche": "un _petit bazar_ devenu des _piles nettes_",
+    "colonne": [
+     "plier, c'est simple et répétitif, et finir donne à un cerveau fatigué un petit sentiment d'ordre"
+    ],
+    "chute": "mets un album et plie jusqu'à la fin"
+   },
+   "hu": {
+    "nom": "hajtogasd össze a ruhákat",
+    "accroche": "egy _kis káosz_ _rendes kupacokká_",
+    "colonne": [
+     "a hajtogatás egyszerű és ismétlődő, és ha kész, a fáradt agy gyorsan rendet érez"
+    ],
+    "chute": "tegyél be egy albumot, és hajtogass, amíg véget ér"
+   },
+   "it": {
+    "nom": "piegare il bucato",
+    "accroche": "un _piccolo caos_ diventato _pile ordinate_",
+    "colonne": [
+     "piegare è semplice e ripetitivo, e finire dà a un cervello stanco un veloce senso di ordine"
+    ],
+    "chute": "metti un album e piega fino alla fine"
+   },
+   "lv": {
+    "nom": "salocī veļu",
+    "accroche": "_mazs haoss_ pārvēršas _kārtīgās kaudzēs_",
+    "colonne": [
+     "locīšana ir vienkārša un atkārtota, un tās pabeigšana dod nogurušam prātam ātru kārtības sajūtu"
+    ],
+    "chute": "ieslēdz vienu albumu un loki, līdz tas beidzas"
+   },
+   "pt-BR": {
+    "nom": "dobre a roupa",
+    "accroche": "uma _bagunça_ virando _pilhas arrumadas_",
+    "colonne": [
+     "dobrar é simples e repetitivo, e terminar dá a um cérebro cansado uma sensação rápida de ordem"
+    ],
+    "chute": "coloque um álbum e dobre até ele acabar"
+   },
+   "ro": {
+    "nom": "împăturește rufele",
+    "accroche": "o _mică dezordine_ devine _teancuri ordonate_",
+    "colonne": [
+     "împăturitul e simplu și repetitiv, iar să-l termini dă unui creier obosit o senzație rapidă de ordine"
+    ],
+    "chute": "pune un album și împăturește până se termină"
+   },
+   "sr": {
+    "nom": "složi veš",
+    "accroche": "mali _haos_ u _uredne gomile_",
+    "colonne": [
+     "slaganje je jednostavno i ponavlja se, a kad završiš, umoran mozak brzo oseti red"
+    ],
+    "chute": "pusti jedan album i slaži dok se ne završi"
+   },
+   "tr": {
+    "nom": "çamaşırları katla",
+    "accroche": "_küçük bir dağınıklık_ _düzgün yığınlara_ döner",
+    "colonne": [
+     "katlamak basit ve tekrarlı, bitirmek yorgun bir beyne hızlı bir düzen hissi verir"
+    ],
+    "chute": "bir albüm aç ve bitene kadar katla"
+   }
+  },
+  {
+   "type": "atala",
+   "photo": "images/banque/c-grillage.jpg",
+   "cadrage": {
+    "y": 0.88
+   },
+   "en": {
+    "nom": "one easy run",
+    "accroche": "slow, _outside_ and _no pressure_",
+    "colonne": [
+     "an easy sunday run clears the week out of your head, and a plan tells you how far is enough",
+     "_pro tip_: i use atala, an ai running coach that plans my week around my goal"
+    ],
+    "chute": "run slow enough to talk"
+   },
+   "bg": {
+    "nom": "едно леко бягане",
+    "accroche": "бавно, _навън_ и _без натиск_",
+    "colonne": [
+     "лекото неделно бягане изчиства седмицата от главата ти, а планът ти казва колко е достатъчно",
+     "_съвет_: ползвам atala, ai треньор по бягане, който планира седмицата ми около целта ми"
+    ],
+    "chute": "бягай толкова бавно, че да можеш да говориш"
+   },
+   "cs": {
+    "nom": "jeden lehký běh",
+    "accroche": "pomalu, _venku_ a _bez tlaku_",
+    "colonne": [
+     "lehký nedělní běh vyčistí týden z hlavy a plán ti řekne, kolik stačí",
+     "_tip_: používám aplikaci atala, ai běžeckého trenéra, který plánuje můj týden podle mého cíle"
+    ],
+    "chute": "běž tak pomalu, abys mohl mluvit"
+   },
+   "de": {
+    "nom": "ein lockerer lauf",
+    "accroche": "langsam, _draußen_ und _ohne druck_",
+    "colonne": [
+     "ein lockerer sonntagslauf räumt die woche aus dem kopf, und ein plan sagt dir, wie weit reicht",
+     "_pro tipp_: ich nutze atala, einen ki-laufcoach, der meine woche um mein ziel herum plant"
+    ],
+    "chute": "lauf so langsam, dass du reden kannst"
+   },
+   "el": {
+    "nom": "ένα χαλαρό τρέξιμο",
+    "accroche": "αργά, _έξω_ και _χωρίς πίεση_",
+    "colonne": [
+     "ένα εύκολο κυριακάτικο τρέξιμο βγάζει την εβδομάδα από το κεφάλι σου, και ένα πλάνο σου λέει πόσο φτάνει",
+     "_μικρό tip_: χρησιμοποιώ το atala, έναν ai προπονητή τρεξίματος που οργανώνει την εβδομάδα μου γύρω από τον στόχο μου"
+    ],
+    "chute": "τρέξε τόσο αργά ώστε να μπορείς να μιλάς"
+   },
+   "es-419": {
+    "nom": "una corrida tranquila",
+    "accroche": "lento, _afuera_ y _sin presión_",
+    "colonne": [
+     "una corrida fácil el domingo te saca la semana de la cabeza, y un plan te dice cuánto es suficiente",
+     "_tip extra_: uso atala, un coach de running con ia que planea mi semana según mi meta"
+    ],
+    "chute": "corre tan lento que puedas hablar"
+   },
+   "fr": {
+    "nom": "une course tranquille",
+    "accroche": "lent, _dehors_ et _sans pression_",
+    "colonne": [
+     "une course facile le dimanche vide la semaine de ta tête, et un plan te dit quand c'est assez",
+     "_petite astuce_: j'utilise atala, un coach de course par ia qui planifie ma semaine selon mon objectif"
+    ],
+    "chute": "cours assez lentement pour parler"
+   },
+   "hu": {
+    "nom": "egy könnyű futás",
+    "accroche": "lassan, _kint_ és _nyomás nélkül_",
+    "colonne": [
+     "egy könnyű vasárnapi futás kiüríti a fejedből a hetet, egy terv pedig megmondja, mennyi elég",
+     "_pro tip_: az atala appot használom, egy ai futóedzőt, ami a célomhoz igazítja a hetemet"
+    ],
+    "chute": "fuss olyan lassan, hogy tudj beszélni"
+   },
+   "it": {
+    "nom": "una corsa tranquilla",
+    "accroche": "lento, _all'aperto_ e _senza pressione_",
+    "colonne": [
+     "una corsa facile la domenica ti toglie la settimana dalla testa, e un piano ti dice quanto basta",
+     "_piccolo consiglio_: uso atala, un coach di corsa con l'ia che organizza la mia settimana intorno al mio obiettivo"
+    ],
+    "chute": "corri abbastanza piano da poter parlare"
+   },
+   "lv": {
+    "nom": "viens viegls skrējiens",
+    "accroche": "lēni, _ārā_ un _bez spiediena_",
+    "colonne": [
+     "viegls svētdienas skrējiens izvēdina nedēļu no galvas, un plāns pasaka, cik ir gana",
+     "_padoms_: es izmantoju lietotni atala, mākslīgā intelekta skriešanas treneri, kas plāno manu nedēļu pēc mana mērķa"
+    ],
+    "chute": "skrien tik lēni, lai vari runāt"
+   },
+   "pt-BR": {
+    "nom": "uma corrida leve",
+    "accroche": "devagar, _ao ar livre_ e _sem pressão_",
+    "colonne": [
+     "uma corrida leve de domingo tira a semana da cabeça, e um plano diz quanto é suficiente",
+     "_dica_: eu uso o atala, um treinador de corrida com ia que planeja minha semana em torno do meu objetivo"
+    ],
+    "chute": "corra devagar o bastante para conversar"
+   },
+   "ro": {
+    "nom": "o alergare ușoară",
+    "accroche": "încet, _afară_ și _fără presiune_",
+    "colonne": [
+     "o alergare ușoară de duminică îți scoate săptămâna din cap, iar un plan îți spune cât e destul",
+     "_sfat_: folosesc aplicația atala, un antrenor de alergare cu ai care îmi planifică săptămâna după obiectivul meu"
+    ],
+    "chute": "aleargă destul de încet cât să poți vorbi"
+   },
+   "sr": {
+    "nom": "jedno lako trčanje",
+    "accroche": "polako, _napolju_ i _bez pritiska_",
+    "colonne": [
+     "lako nedeljno trčanje izbaci nedelju iz glave, a plan ti kaže koliko je dovoljno",
+     "_pro tip_: koristim aplikaciju atala, ai trenera za trčanje koji mi planira nedelju prema cilju"
+    ],
+    "chute": "trči dovoljno sporo da možeš da pričaš"
+   },
+   "tr": {
+    "nom": "bir kolay koşu",
+    "accroche": "yavaş, _dışarıda_ ve _baskısız_",
+    "colonne": [
+     "kolay bir pazar koşusu haftayı kafandan atar, bir plan da ne kadarın yeterli olduğunu söyler",
+     "_ipucu_: atala uygulamasını kullanıyorum, haftamı hedefime göre planlayan bir yapay zeka koşu koçu"
+    ],
+    "chute": "konuşabilecek kadar yavaş koş"
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/marche-courses.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "walk to the shops",
+    "accroche": "fresh air _and_ a _tiny mission_",
+    "colonne": [
+     "a short walk with a list is movement and a small task in one, perfect for a scattered brain"
+    ],
+    "chute": "leave the car and take a bag"
+   },
+   "bg": {
+    "nom": "пеша до магазина",
+    "accroche": "чист въздух _и_ _малка мисия_",
+    "colonne": [
+     "кратката разходка със списък е движение и малка задача наведнъж, идеално за разпилян мозък"
+    ],
+    "chute": "остави колата и вземи торба"
+   },
+   "cs": {
+    "nom": "dojdi pěšky na nákup",
+    "accroche": "čerstvý vzduch _a_ _malá mise_",
+    "colonne": [
+     "krátká procházka se seznamem je pohyb a malý úkol v jednom, ideální pro roztěkaný mozek"
+    ],
+    "chute": "nech auto doma a vezmi tašku"
+   },
+   "de": {
+    "nom": "zu fuß einkaufen",
+    "accroche": "frische luft _und_ eine _kleine mission_",
+    "colonne": [
+     "ein kurzer spaziergang mit liste ist bewegung und kleine aufgabe in einem, perfekt für einen zerstreuten kopf"
+    ],
+    "chute": "lass das auto stehen und nimm eine tasche"
+   },
+   "el": {
+    "nom": "περπάτημα για ψώνια",
+    "accroche": "καθαρός αέρας _και_ μια _μικρή αποστολή_",
+    "colonne": [
+     "μια σύντομη βόλτα με λίστα είναι κίνηση και μικρή δουλειά μαζί, ιδανικό για ένα σκόρπιο μυαλό"
+    ],
+    "chute": "άφησε το αμάξι και πάρε μια τσάντα"
+   },
+   "es-419": {
+    "nom": "caminar al súper",
+    "accroche": "aire fresco _y_ una _misión chiquita_",
+    "colonne": [
+     "una caminata corta con una lista es movimiento y una tarea pequeña en uno, perfecto para un cerebro disperso"
+    ],
+    "chute": "deja el carro y lleva una bolsa"
+   },
+   "fr": {
+    "nom": "aller faire les courses à pied",
+    "accroche": "de l'air _et_ une _petite mission_",
+    "colonne": [
+     "une courte marche avec une liste, c'est du mouvement et une petite tâche en un, parfait pour un cerveau éparpillé"
+    ],
+    "chute": "laisse la voiture et prends un sac"
+   },
+   "hu": {
+    "nom": "sétálj el a boltba",
+    "accroche": "friss levegő _és_ egy _kis küldetés_",
+    "colonne": [
+     "egy rövid séta egy listával mozgás és kis feladat egyben, tökéletes egy szétszórt agynak"
+    ],
+    "chute": "hagyd otthon az autót, vigyél egy szatyrot"
+   },
+   "it": {
+    "nom": "fare la spesa a piedi",
+    "accroche": "aria fresca _e_ una _piccola missione_",
+    "colonne": [
+     "una breve camminata con una lista è movimento e un piccolo compito insieme, perfetto per un cervello sparpagliato"
+    ],
+    "chute": "lascia la macchina e prendi una borsa"
+   },
+   "lv": {
+    "nom": "aizej uz veikalu kājām",
+    "accroche": "svaigs gaiss _un_ _maza misija_",
+    "colonne": [
+     "īsa pastaiga ar sarakstu ir kustība un mazs uzdevums vienā, ideāli izklaidīgam prātam"
+    ],
+    "chute": "atstāj mašīnu un paņem somu"
+   },
+   "pt-BR": {
+    "nom": "vá a pé ao mercado",
+    "accroche": "ar fresco _e_ uma _missãozinha_",
+    "colonne": [
+     "uma caminhada curta com uma lista é movimento e tarefa ao mesmo tempo, perfeito para um cérebro disperso"
+    ],
+    "chute": "deixe o carro e leve uma sacola"
+   },
+   "ro": {
+    "nom": "pe jos la cumpărături",
+    "accroche": "aer curat _și_ o _mică misiune_",
+    "colonne": [
+     "o plimbare scurtă cu o listă e mișcare și o mică sarcină în același timp, perfect pentru un creier împrăștiat"
+    ],
+    "chute": "lasă mașina și ia o sacoșă"
+   },
+   "sr": {
+    "nom": "prošetaj do prodavnice",
+    "accroche": "svež vazduh _i_ mala _misija_",
+    "colonne": [
+     "kratka šetnja sa spiskom je kretanje i mali zadatak u jednom, savršeno za rasut mozak"
+    ],
+    "chute": "ostavi auto i uzmi torbu"
+   },
+   "tr": {
+    "nom": "markete yürü",
+    "accroche": "temiz hava _ve_ _küçük bir görev_",
+    "colonne": [
+     "listeyle kısa bir yürüyüş hem hareket hem küçük bir görev, dağınık bir beyin için ideal"
+    ],
+    "chute": "arabayı bırak ve bir çanta al"
+   }
+  },
+  {
+   "type": "artura",
+   "photo": "images/banque/a-cherubin.jpg",
+   "cadrage": {
+    "y": 0.3
+   },
+   "en": {
+    "nom": "one quiet museum hour",
+    "accroche": "calm rooms and _one beautiful thing_",
+    "colonne": [
+     "a slow sunday visit gives your brain something new without any noise",
+     "_pro tip_: i use artura, one artwork a day with its story, zooming into the details you'd miss"
+    ],
+    "chute": "go when it opens, leave when you feel calm"
+   },
+   "bg": {
+    "nom": "един тих час в музея",
+    "accroche": "тихи зали и _едно красиво нещо_",
+    "colonne": [
+     "бавното неделно посещение дава на мозъка нещо ново без никакъв шум",
+     "_съвет_: ползвам artura, по едно произведение на ден с историята му и зуум върху детайлите, които иначе пропускаш"
+    ],
+    "chute": "отиди при отваряне, тръгни, когато си спокоен"
+   },
+   "cs": {
+    "nom": "jedna klidná hodina v muzeu",
+    "accroche": "tiché sály a _jedna krásná věc_",
+    "colonne": [
+     "pomalá nedělní návštěva dá tvému mozku něco nového bez hluku",
+     "_tip_: používám aplikaci artura, každý den jedno dílo s příběhem a zoomem na detaily, které bys přehlédl"
+    ],
+    "chute": "přijď při otevření, odejdi, až se zklidníš"
+   },
+   "de": {
+    "nom": "eine ruhige stunde im museum",
+    "accroche": "stille räume und _eine schöne sache_",
+    "colonne": [
+     "ein langsamer sonntagsbesuch gibt deinem kopf etwas neues, ganz ohne lärm",
+     "_pro tipp_: ich nutze artura, jeden tag ein kunstwerk mit seiner geschichte, mit zoom auf details, die man sonst übersieht"
+    ],
+    "chute": "geh zur öffnung, geh, wenn du ruhig bist"
+   },
+   "el": {
+    "nom": "μία ήσυχη ώρα στο μουσείο",
+    "accroche": "ήρεμες αίθουσες και _ένα όμορφο πράγμα_",
+    "colonne": [
+     "μια αργή κυριακάτικη επίσκεψη δίνει στο μυαλό κάτι καινούργιο χωρίς καθόλου θόρυβο",
+     "_μικρό tip_: χρησιμοποιώ το artura, ένα έργο τέχνης τη μέρα με την ιστορία του, με ζουμ στις λεπτομέρειες που θα έχανες"
+    ],
+    "chute": "πήγαινε με το άνοιγμα, φύγε όταν ηρεμήσεις"
+   },
+   "es-419": {
+    "nom": "una hora tranquila en el museo",
+    "accroche": "salas calmadas y _una cosa bonita_",
+    "colonne": [
+     "una visita lenta el domingo le da a tu cerebro algo nuevo sin nada de ruido",
+     "_tip extra_: uso artura, una obra al día con su historia, con zoom a los detalles que se te pasarían"
+    ],
+    "chute": "ve al abrir y sal cuando te sientas en calma"
+   },
+   "fr": {
+    "nom": "une heure calme au musée",
+    "accroche": "des salles calmes et _une belle chose_",
+    "colonne": [
+     "une visite lente le dimanche donne à ton cerveau du nouveau sans aucun bruit",
+     "_petite astuce_: j'utilise artura, une œuvre par jour avec son histoire, en zoomant sur les détails qu'on raterait"
+    ],
+    "chute": "vas-y à l'ouverture, pars quand tu te sens calme"
+   },
+   "hu": {
+    "nom": "egy csendes óra a múzeumban",
+    "accroche": "nyugodt termek és _egy szép dolog_",
+    "colonne": [
+     "egy lassú vasárnapi látogatás valami újat ad az agyadnak zaj nélkül",
+     "_pro tip_: az artura appot használom: napi egy műalkotás a történetével, ráközelítve a részletekre, amiket elsiklanál"
+    ],
+    "chute": "menj nyitáskor, gyere el, ha nyugodt vagy"
+   },
+   "it": {
+    "nom": "un'ora tranquilla al museo",
+    "accroche": "sale calme e _una cosa bella_",
+    "colonne": [
+     "una visita lenta la domenica dà al cervello qualcosa di nuovo senza nessun rumore",
+     "_piccolo consiglio_: uso artura, un'opera al giorno con la sua storia, zoomando sui dettagli che ti sfuggirebbero"
+    ],
+    "chute": "vai all'apertura, esci quando ti senti calmo"
+   },
+   "lv": {
+    "nom": "viena klusa stunda muzejā",
+    "accroche": "klusas zāles un _viena skaista lieta_",
+    "colonne": [
+     "lēna svētdienas vizīte dod tavām smadzenēm kaut ko jaunu bez trokšņa",
+     "_padoms_: es izmantoju lietotni artura, katru dienu viens mākslas darbs ar stāstu un tuvplāniem detaļām, ko tu palaistu garām"
+    ],
+    "chute": "ej, kad atver, ej prom, kad jūties mierīgs"
+   },
+   "pt-BR": {
+    "nom": "uma hora calma no museu",
+    "accroche": "salas tranquilas e _uma coisa bonita_",
+    "colonne": [
+     "uma visita lenta de domingo dá ao cérebro algo novo sem barulho",
+     "_dica_: eu uso o artura, uma obra de arte por dia com sua história, com zoom nos detalhes que você perderia"
+    ],
+    "chute": "vá na abertura, saia quando estiver calmo"
+   },
+   "ro": {
+    "nom": "o oră liniștită la muzeu",
+    "accroche": "săli calme și _un lucru frumos_",
+    "colonne": [
+     "o vizită lentă de duminică îi dă creierului ceva nou, fără niciun zgomot",
+     "_sfat_: folosesc aplicația artura, o operă de artă pe zi cu povestea ei, cu zoom pe detaliile pe care le-ai rata"
+    ],
+    "chute": "mergi la deschidere, pleacă când ești calm"
+   },
+   "sr": {
+    "nom": "jedan tih sat u muzeju",
+    "accroche": "mirne sale i _jedna lepa stvar_",
+    "colonne": [
+     "spora nedeljna poseta daje mozgu nešto novo bez buke",
+     "_pro tip_: koristim aplikaciju artura, jedno umetničko delo dnevno sa pričom, uz zumiranje detalja koje bi propustio"
+    ],
+    "chute": "idi kad otvore, izađi kad se smiriš"
+   },
+   "tr": {
+    "nom": "müzede sakin bir saat",
+    "accroche": "sakin salonlar ve _tek güzel şey_",
+    "colonne": [
+     "yavaş bir pazar ziyareti beynine gürültüsüz yeni bir şey verir",
+     "_ipucu_: artura uygulamasını kullanıyorum, her gün hikayesiyle bir eser ve kaçıracağın detaylara yakın çekim"
+    ],
+    "chute": "açılınca git, sakinleşince çık"
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/cuisine-simple.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "cook one big pot",
+    "accroche": "cook once, _eat well_ all _week_",
+    "colonne": [
+     "one pot of soup means fewer decisions later, and a busy brain loves fewer decisions"
+    ],
+    "chute": "one easy recipe, double the amount"
+   },
+   "bg": {
+    "nom": "сготви голяма тенджера",
+    "accroche": "готвиш веднъж, _ядеш добре_ _цяла седмица_",
+    "colonne": [
+     "една тенджера супа значи по-малко решения после, а зает мозък обича по-малко решения"
+    ],
+    "chute": "една лесна рецепта, двойно количество"
+   },
+   "cs": {
+    "nom": "uvař jeden velký hrnec",
+    "accroche": "vař jednou, _jez dobře_ celý _týden_",
+    "colonne": [
+     "jeden hrnec polévky znamená později méně rozhodnutí a zaneprázdněný mozek miluje méně rozhodnutí"
+    ],
+    "chute": "jeden snadný recept, dvojitá porce"
+   },
+   "de": {
+    "nom": "einen großen topf kochen",
+    "accroche": "einmal kochen, _die ganze woche_ _gut essen_",
+    "colonne": [
+     "ein topf suppe heißt später weniger entscheidungen, und ein voller kopf liebt weniger entscheidungen"
+    ],
+    "chute": "ein einfaches rezept, doppelte menge"
+   },
+   "el": {
+    "nom": "μαγείρεμα σε μεγάλη κατσαρόλα",
+    "accroche": "μαγειρεύεις μία φορά, _τρως καλά_ όλη _την εβδομάδα_",
+    "colonne": [
+     "μια κατσαρόλα σούπα σημαίνει λιγότερες αποφάσεις μετά, και ένα πολυάσχολο μυαλό λατρεύει τις λιγότερες αποφάσεις"
+    ],
+    "chute": "μια εύκολη συνταγή, διπλή ποσότητα"
+   },
+   "es-419": {
+    "nom": "cocinar una olla grande",
+    "accroche": "cocina una vez, _come bien_ toda _la semana_",
+    "colonne": [
+     "una olla de sopa significa menos decisiones después, y a un cerebro ocupado le encantan menos decisiones"
+    ],
+    "chute": "una receta fácil, el doble de cantidad"
+   },
+   "fr": {
+    "nom": "cuisiner une grande marmite",
+    "accroche": "cuisiner une fois, _bien manger_ toute _la semaine_",
+    "colonne": [
+     "une marmite de soupe, c'est moins de décisions ensuite, et un cerveau occupé adore les décisions en moins"
+    ],
+    "chute": "une recette facile, double la quantité"
+   },
+   "hu": {
+    "nom": "főzz egy nagy fazékkal",
+    "accroche": "főzz egyszer, _egyél jól_ egész _héten_",
+    "colonne": [
+     "egy fazék leves kevesebb döntést jelent később, és a pörgő agy szereti a kevesebb döntést"
+    ],
+    "chute": "egy könnyű recept, dupla adag"
+   },
+   "it": {
+    "nom": "cucinare una pentola grande",
+    "accroche": "cucini una volta, _mangi bene_ tutta _la settimana_",
+    "colonne": [
+     "una pentola di zuppa vuol dire meno decisioni dopo, e un cervello impegnato adora avere meno decisioni"
+    ],
+    "chute": "una ricetta facile, raddoppia le dosi"
+   },
+   "lv": {
+    "nom": "uzvāri vienu lielu katlu",
+    "accroche": "gatavo vienreiz, _ēd labi_ visu _nedēļu_",
+    "colonne": [
+     "viens zupas katls nozīmē mazāk lēmumu vēlāk, un aizņemts prāts mīl mazāk lēmumu"
+    ],
+    "chute": "viena viegla recepte, dubulta porcija"
+   },
+   "pt-BR": {
+    "nom": "faça uma panela grande",
+    "accroche": "cozinhe uma vez, _coma bem_ a _semana_ toda",
+    "colonne": [
+     "uma panela de sopa significa menos decisões depois, e um cérebro agitado adora menos decisões"
+    ],
+    "chute": "uma receita fácil, quantidade em dobro"
+   },
+   "ro": {
+    "nom": "gătește o oală mare",
+    "accroche": "gătești o dată, _mănânci bine_ _toată săptămâna_",
+    "colonne": [
+     "o oală de supă înseamnă mai puține decizii mai târziu, iar un creier ocupat iubește mai puține decizii"
+    ],
+    "chute": "o rețetă ușoară, cantitate dublă"
+   },
+   "sr": {
+    "nom": "skuvaj jedan veliki lonac",
+    "accroche": "skuvaj jednom, _jedi dobro_ celu _nedelju_",
+    "colonne": [
+     "jedan lonac supe znači manje odluka kasnije, a zauzet mozak voli manje odluka"
+    ],
+    "chute": "jedan lak recept, dupla količina"
+   },
+   "tr": {
+    "nom": "tek büyük tencere pişir",
+    "accroche": "bir kez pişir, _bütün hafta_ _iyi ye_",
+    "colonne": [
+     "bir tencere çorba sonra daha az karar demek, meşgul bir beyin daha az kararı sever"
+    ],
+    "chute": "kolay bir tarif, iki katı"
+   }
+  }
+ ]
+}

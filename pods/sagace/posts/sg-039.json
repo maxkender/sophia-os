@@ -19,7 +19,12 @@
   "cs": "Dovednosti na 10/10, které se naučíš za jeden den",
   "hu": "10/10-es készségek, amiket egy nap alatt megtanulhatsz",
   "el": "Δεξιότητες 10/10 που μπορείς να μάθεις σε μία μέρα",
-  "sr": "Veštine 10/10 koje možeš da naučiš za jedan dan"
+  "sr": "Veštine 10/10 koje možeš da naučiš za jedan dan",
+  "es-419": "Habilidades 10/10 que puedes aprender en un día",
+  "hr": "Vještine 10/10 koje možeš naučiti u jednom danu",
+  "lv": "10/10 prasmes, ko vari apgūt vienā dienā",
+  "pl": "Umiejętności 10/10, których nauczysz się w jeden dzień",
+  "sk": "Zručnosti 10/10, ktoré sa naučíš za jeden deň"
  },
  "legendes": {
   "fr": "Les compétences 10/10 que tu peux apprendre en un jour #apprendresurtiktok #learnontiktok #developpementpersonnel",
@@ -32,13 +37,18 @@
   "cs": "Dovednosti na 10/10, které se naučíš za jeden den #učímesenatiktoku #osobnírozvoj #dovednosti",
   "hu": "10/10-es készségek, amiket egy nap alatt megtanulhatsz #tanuljtiktokon #önfejlesztés #készségek",
   "el": "Δεξιότητες 10/10 που μπορείς να μάθεις σε μία μέρα #μάθεστοtiktok #αυτοβελτίωση #δεξιότητες",
-  "sr": "Veštine 10/10 koje možeš da naučiš za jedan dan #učinatiktoku #samorazvoj #veštine"
+  "sr": "Veštine 10/10 koje možeš da naučiš za jedan dan #učinatiktoku #samorazvoj #veštine",
+  "es-419": "Habilidades 10/10 que puedes aprender en un día #aprendeentiktok #desarrollopersonal #habilidades",
+  "hr": "Vještine 10/10 koje možeš naučiti u jednom danu #učinatiktoku #osobnirazvoj #vještine",
+  "lv": "10/10 prasmes, ko vari apgūt vienā dienā #mācītiestiktokā #pašattīstība #prasmes",
+  "pl": "Umiejętności 10/10, których nauczysz się w jeden dzień #uczsięnatiktoku #rozwójosobisty #umiejętności",
+  "sk": "Zručnosti 10/10, ktoré sa naučíš za jeden deň #učímesanatiktoku #osobnýrozvoj #zručnosti"
  },
  "musique": {
   "titre": "sonido original - Lexn🧛🏽",
   "url": "https://www.tiktok.com/music/sonido-original-7301405245357132549"
  },
- "notes": "Déclinaison G1 de sg-006 (« Les compétences 10/10 que tu peux apprendre en un jour », routine du 24/11) : titre, légende et couverture de sg-006 mot pour mot (hu, el, sr traduits). Autres compétences : œuf poché, PLS, mayonnaise maison, tour de cartes facile, couper un ananas ; autres vraies vidéos natives. Sophia en étape 4 sur 7, cta B « DEVENIR / INCOLLABLE ».",
+ "notes": "Déclinaison G1 de sg-006 (« Les compétences 10/10 que tu peux apprendre en un jour », routine du 24/11) : titre, légende et couverture de sg-006 mot pour mot (hu, el, sr traduits). Autres compétences : œuf poché, PLS, mayonnaise maison, tour de cartes facile, couper un ananas ; autres vraies vidéos natives. Sophia en étape 4 sur 7, cta B « DEVENIR / INCOLLABLE ». Rattrapage es-419, hr, lv, pl, sk (30/11) : titre et couverture de sg-006 ; lv « œuf poché » → « olu kultenis » (œufs brouillés) et « PLS » → « sniegt pirmo palīdzību » (aucune vidéo lettone libre) ; hr « PLS » → « oživljavanje » (Croix-Rouge croate, vidéos PLS croates déjà prises).",
  "slides": [
   {
    "type": "couverture",
@@ -261,6 +271,111 @@
      },
      {
       "t": "ZA JEDAN DAN",
+      "cap": 118
+     }
+    ]
+   },
+   "es-419": {
+    "lignes": [
+     {
+      "t": "HABILIDADES",
+      "cap": 138
+     },
+     {
+      "t": "QUE PUEDES",
+      "cap": 120
+     },
+     {
+      "t": "APRENDER",
+      "cap": 190,
+      "couleur": "brun"
+     },
+     {
+      "t": "EN UN DÍA",
+      "cap": 118
+     }
+    ]
+   },
+   "hr": {
+    "lignes": [
+     {
+      "t": "VJEŠTINE",
+      "cap": 138
+     },
+     {
+      "t": "KOJE MOŽEŠ",
+      "cap": 120
+     },
+     {
+      "t": "NAUČITI",
+      "couleur": "brun",
+      "cap": 190
+     },
+     {
+      "t": "U JEDNOM DANU",
+      "cap": 118
+     }
+    ]
+   },
+   "lv": {
+    "lignes": [
+     {
+      "t": "PRASMES,",
+      "cap": 138
+     },
+     {
+      "t": "KO VARI",
+      "cap": 120
+     },
+     {
+      "t": "APGŪT",
+      "cap": 190,
+      "couleur": "brun"
+     },
+     {
+      "t": "VIENĀ DIENĀ",
+      "cap": 118
+     }
+    ]
+   },
+   "pl": {
+    "lignes": [
+     {
+      "t": "UMIEJĘTNOŚCI,",
+      "cap": 138
+     },
+     {
+      "t": "KTÓRYCH",
+      "cap": 120
+     },
+     {
+      "t": "NAUCZYSZ SIĘ",
+      "couleur": "brun",
+      "cap": 190
+     },
+     {
+      "t": "W JEDEN DZIEŃ",
+      "cap": 118
+     }
+    ]
+   },
+   "sk": {
+    "lignes": [
+     {
+      "t": "ZRUČNOSTI,",
+      "cap": 138
+     },
+     {
+      "t": "KTORÉ SA",
+      "cap": 120
+     },
+     {
+      "t": "NAUČÍŠ",
+      "cap": 190,
+      "couleur": "brun"
+     },
+     {
+      "t": "ZA JEDEN DEŇ",
       "cap": 118
      }
     ]
@@ -520,6 +635,121 @@
     "sous": [
      "15 min za učenje"
     ]
+   },
+   "es-419": {
+    "titre": [
+     "HACER",
+     [
+      {
+       "t": "UN HUEVO POCHÉ",
+       "couleur": "#f2a516"
+      }
+     ]
+    ],
+    "video": {
+     "id": "BNtlAcMkqmw",
+     "titre": "Como hacer huevo poché o escalfado, el tip que nadie te cuenta!",
+     "chaine": "Senza Nervi Cocina",
+     "vues": "694 k vistas",
+     "date": "hace 5 años",
+     "duree": "2:35",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_mPNVclDlQ2kbb_rcB0GEk0fxlqv29hWSQBiVtN4k9gwA=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min para aprender"
+    ]
+   },
+   "hr": {
+    "titre": [
+     "NAPRAVITI",
+     [
+      {
+       "t": "POŠIRANO JAJE",
+       "couleur": "#f2a516"
+      }
+     ]
+    ],
+    "video": {
+     "id": "HxNR5xYnr7Q",
+     "titre": "Poširano Jaje - Luksuzni doručak | Gastro Brat",
+     "chaine": "GastroBrat®",
+     "vues": "37 tis. pregleda",
+     "date": "prije 5 godina",
+     "duree": "1:01",
+     "avatar": "https://yt3.ggpht.com/JM2JhivdUwDGznVHleyj2mcRoiDO5xfsbVr8JgBvOjQjNyTz4dujoqyUdAT46CJWIrsFi5qMSQ=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min učenja"
+    ]
+   },
+   "lv": {
+    "titre": [
+     "PAGATAVOT",
+     [
+      {
+       "t": "OLU KULTENI",
+       "couleur": "#f2a516"
+      }
+     ]
+    ],
+    "video": {
+     "id": "t711_pZcEuw",
+     "titre": "Olu kultenis",
+     "chaine": "RīgaTV 24",
+     "vues": "2,2 tūkst. skatījumu",
+     "date": "pirms 11 gadiem",
+     "duree": "1:38",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_lYjnsAxOei7LHA0ylbKZvu2VfZVRUIiEOZ_rX7Y1gN-nc=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "10 min mācību"
+    ]
+   },
+   "pl": {
+    "titre": [
+     "ZROBIĆ",
+     [
+      {
+       "t": "JAJKO W KOSZULCE",
+       "couleur": "#f2a516"
+      }
+     ]
+    ],
+    "video": {
+     "id": "e9XceazCCME",
+     "titre": "JAJKO W KOSZULCE - najłatwiejszy sposób na płynne żółtko!",
+     "chaine": "Uwaga Gotuję",
+     "vues": "61 tys. wyświetleń",
+     "date": "3 lata temu",
+     "duree": "1:36",
+     "avatar": "https://yt3.ggpht.com/Lhr9bsSxBXLz6huOyEi-ExxYoXUpBVI6G2VuAMhdVR2AVon4HcoRoL1AK1fXdZDEV5OtL-8=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min nauki"
+    ]
+   },
+   "sk": {
+    "titre": [
+     "UVARIŤ",
+     [
+      {
+       "t": "STRATENÉ VAJCE",
+       "couleur": "#f2a516"
+      }
+     ]
+    ],
+    "video": {
+     "id": "JWK4nH6OKTA",
+     "titre": "POŠÍROVANÉ VAJCE 🥚 AKO UROBIŤ POŠÍROVANÉ VAJCE - BAKLAZAN TV",
+     "chaine": "BAKLAZAN TV",
+     "vues": "6,8 tis. zhliadnutí",
+     "date": "pred 2 rokmi",
+     "duree": "1:35",
+     "avatar": "https://yt3.ggpht.com/5FtypOIGiNpOD_v4Qf3i8uc5FrEfOWT4aUux8YYwr4ydxH9YVYoHWegATBOmezZ2GB9M7niFfw=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min na naučenie"
+    ]
    }
   },
   {
@@ -776,6 +1006,121 @@
     "sous": [
      "30 min za učenje"
     ]
+   },
+   "es-419": {
+    "titre": [
+     "POSICIÓN",
+     [
+      {
+       "t": "LATERAL DE SEGURIDAD",
+       "couleur": "#d7263d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "nUYWcEKeBZQ",
+     "titre": "Aprende gestos de primeros auxilios - La posición lateral de seguridad",
+     "chaine": "SIKANA Español",
+     "vues": "135 k vistas",
+     "date": "hace 10 años",
+     "duree": "1:31",
+     "avatar": "https://yt3.ggpht.com/2UY78EdDjKStlcJhTNi0M3JPHtoL7bwfUGKS94_38imwBkuE1YkDB1o74Isee9y0tEPqMMkwRdw=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min para aprender"
+    ]
+   },
+   "hr": {
+    "titre": [
+     "ZNATI",
+     [
+      {
+       "t": "OŽIVLJAVANJE",
+       "couleur": "#d7263d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "gLLJApyDN1E",
+     "titre": "Postupak oživljavanja odrasle osobe",
+     "chaine": "Croatian Red Cross Hrvatski Crveni kriz",
+     "vues": "1,5 tis. pregleda",
+     "date": "prije 4 tjedna",
+     "duree": "1:32",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_lT4bqcKKpQdza7f35t5bbUbAnjCox5oIyPYJGbSVO7XpI=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min učenja"
+    ]
+   },
+   "lv": {
+    "titre": [
+     "SNIEGT",
+     [
+      {
+       "t": "PIRMO PALĪDZĪBU",
+       "couleur": "#d7263d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "om6QBt5Ppqg",
+     "titre": "Pirmā palīdzība - soļi, kas secīgi jāveic līdz ierodas mediķi",
+     "chaine": "Latvijas Samariešu apvienība",
+     "vues": "3,7 tūkst. skatījumu",
+     "date": "pirms 3 gadiem",
+     "duree": "32:00",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_k30XrinQ4h4fulZqH_IUkbgDOoMHS7uguMJbUybst4ow=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min mācību"
+    ]
+   },
+   "pl": {
+    "titre": [
+     "POZYCJA",
+     [
+      {
+       "t": "BOCZNA",
+       "couleur": "#d7263d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "BvYfJFjQrUo",
+     "titre": "Pozycja boczna 🚨 #pierwszapomoc",
+     "chaine": "Kursy pierwszej pomocy Adrian Zadorecki",
+     "vues": "283 tys. wyświetleń",
+     "date": "7 lat temu",
+     "duree": "2:58",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_lfV9kHj2uInlqhtUc-jXJD_nhb6wgZvz-eu01kHaNym363=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min nauki"
+    ]
+   },
+   "sk": {
+    "titre": [
+     "STABILIZOVANÁ",
+     [
+      {
+       "t": "POLOHA",
+       "couleur": "#d7263d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "HzbRArXYpjs",
+     "titre": "Bezvedomie (SK)",
+     "chaine": "Safety Training",
+     "vues": "97 tis. zhliadnutí",
+     "date": "pred 2 rokmi",
+     "duree": "3:48",
+     "avatar": "https://yt3.ggpht.com/c42ot8bPYcUIEARUFr5uifWwLC9gpmgNTCNFAb-GAyi182hDiYIuBcJDym2zTGU4X88w_XnxWA=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min na naučenie"
+    ]
    }
   },
   {
@@ -1010,6 +1355,111 @@
     },
     "sous": [
      "5 min dnevno"
+    ]
+   },
+   "es-419": {
+    "titre": [
+     "VOLVERTE",
+     [
+      {
+       "t": "IMBATIBLE",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "aprende algo nuevo",
+      "todos los días."
+     ]
+    },
+    "sous": [
+     "5 min al día"
+    ]
+   },
+   "hr": {
+    "titre": [
+     "POSTATI",
+     [
+      {
+       "t": "NEPOBJEDIV",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "nauči nešto novo",
+      "svaki dan."
+     ]
+    },
+    "sous": [
+     "5 min dnevno"
+    ]
+   },
+   "lv": {
+    "titre": [
+     "KĻŪT",
+     [
+      {
+       "t": "NEUZVARAMAM",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "uzzini ko jaunu",
+      "katru dienu."
+     ]
+    },
+    "sous": [
+     "5 min dienā"
+    ]
+   },
+   "pl": {
+    "titre": [
+     "STAĆ SIĘ",
+     [
+      {
+       "t": "NIEPOKONANYM",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "naucz się czegoś",
+      "nowego każdego dnia."
+     ]
+    },
+    "sous": [
+     "5 min dziennie"
+    ]
+   },
+   "sk": {
+    "titre": [
+     "BYŤ",
+     [
+      {
+       "t": "NEPORAZITEĽNÝ",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "nauč sa každý deň",
+      "niečo nové."
+     ]
+    },
+    "sous": [
+     "5 min denne"
     ]
    }
   },
@@ -1267,6 +1717,121 @@
     "sous": [
      "10 min za učenje"
     ]
+   },
+   "es-419": {
+    "titre": [
+     "HACER",
+     [
+      {
+       "t": "MAYONESA CASERA",
+       "couleur": "#a7863a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "2ONH4vEt-vw",
+     "titre": "COMO HACER MAYONESA CASERA | SUPER FACIL | Sazón y Corazón",
+     "chaine": "Sazón y Corazón",
+     "vues": "7.4 M de vistas",
+     "date": "hace 7 años",
+     "duree": "5:22",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_lqro6VyPIVEqdaa_8WlEG3lWI17ZOH7UWsaEedlAeHkZg=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "10 min para aprender"
+    ]
+   },
+   "hr": {
+    "titre": [
+     "DOMAĆA",
+     [
+      {
+       "t": "MAJONEZA",
+       "couleur": "#a7863a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "s0brwIUnwtM",
+     "titre": "Majoneza - Fini Recepti",
+     "chaine": "Fini Recepti by Crochef",
+     "vues": "79 tis. pregleda",
+     "date": "prije 11 godina",
+     "duree": "2:32",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_mWRw6dzLGO2y3zUoa385kRHt_AZ9hi9zQBmpVZ3qQz0g=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "10 min učenja"
+    ]
+   },
+   "lv": {
+    "titre": [
+     "MĀJAS",
+     [
+      {
+       "t": "MAJONĒZE",
+       "couleur": "#a7863a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "zWxafbrIAzE",
+     "titre": "Mājas gatavota majonēze",
+     "chaine": "Receptes Video Virtuve",
+     "vues": "34 tūkst. skatījumu",
+     "date": "pirms 12 gadiem",
+     "duree": "2:32",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_n2HpAB5lc6Cr2ZrWfuchTrxPkUs7kfRvwaGNj_LBFFH60=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "10 min mācību"
+    ]
+   },
+   "pl": {
+    "titre": [
+     "DOMOWY",
+     [
+      {
+       "t": "MAJONEZ",
+       "couleur": "#a7863a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "hzqfLXdZX9k",
+     "titre": "MAJONEZ domowy w 10 sekund! Zawsze się udaje. Nie kupisz już nigdy w  sklepie.",
+     "chaine": "kierunek zdrowie",
+     "vues": "839 tys. wyświetleń",
+     "date": "4 lata temu",
+     "duree": "2:49",
+     "avatar": "https://yt3.ggpht.com/9XPCJi6nAKjmZWWheosdjZ003UbeQ67qXxOyP4r3DFjpJSKC56LKF5_ThJXfmHgl_BPscRFPz7k=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "10 min nauki"
+    ]
+   },
+   "sk": {
+    "titre": [
+     "DOMÁCA",
+     [
+      {
+       "t": "MAJONÉZA",
+       "couleur": "#a7863a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "EhP6-Qfc49M",
+     "titre": "Domáca majonéza tyčovým / ponorným mixérom - jednoducho a rýchlo",
+     "chaine": "Marek Vida",
+     "vues": "31 tis. zhliadnutí",
+     "date": "pred 4 rokmi",
+     "duree": "0:42",
+     "avatar": "https://yt3.ggpht.com/pLjMTUg09xdN6Spib8GpKkcNBFibKlrCp-aLJGlDVDBwDXz4AOHDdHIIe7lcTer6XX2NVsT85A=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "10 min na naučenie"
+    ]
    }
   },
   {
@@ -1523,6 +2088,121 @@
     "sous": [
      "1 sat za učenje"
     ]
+   },
+   "es-419": {
+    "titre": [
+     "UN TRUCO",
+     [
+      {
+       "t": "DE CARTAS",
+       "couleur": "#7a3fa0"
+      }
+     ]
+    ],
+    "video": {
+     "id": "KqUkMewX6qA",
+     "titre": "El Truco de Cartas MÁS Fácil Para Principiantes",
+     "chaine": "ITALO CASTILLO",
+     "vues": "737 k vistas",
+     "date": "hace 3 años",
+     "duree": "2:09",
+     "avatar": "https://yt3.ggpht.com/aMo9jymoHAtQED1Qu5QAqWvZrCrKeUQ_U0BAI_6YrIDoIUqycFkzMpFZzBGzUHsLtIluigJZxWU=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 hora para aprender"
+    ]
+   },
+   "hr": {
+    "titre": [
+     "TRIK",
+     [
+      {
+       "t": "S KARTAMA",
+       "couleur": "#7a3fa0"
+      }
+     ]
+    ],
+    "video": {
+     "id": "jtmR3yehbGI",
+     "titre": "Trik sa kartama- ''David Blaine magic trick'' - Objašnjenje",
+     "chaine": "Tin Tibor Simunic",
+     "vues": "20 tis. pregleda",
+     "date": "prije 14 godina",
+     "duree": "5:00",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_mDvU3sTB78TkvDNF-kU0REp_PQchqp_oMGko_UgkI=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 sat učenja"
+    ]
+   },
+   "lv": {
+    "titre": [
+     "KĀRŠU",
+     [
+      {
+       "t": "TRIKS",
+       "couleur": "#7a3fa0"
+      }
+     ]
+    ],
+    "video": {
+     "id": "ztlOSLTXSbQ",
+     "titre": "Ļoti vienkāršs, bet izcils un efektīvs kāršu triks (ar pamācību).",
+     "chaine": "Christer The Magician",
+     "vues": "12 tūkst. skatījumu",
+     "date": "pirms 10 gadiem",
+     "duree": "5:55",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_lw3V79DeADu3ljo41T_LnQhiN4I3HOVyl0mWeONsA=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 stunda mācību"
+    ]
+   },
+   "pl": {
+    "titre": [
+     "SZTUCZKA",
+     [
+      {
+       "t": "Z KARTAMI",
+       "couleur": "#7a3fa0"
+      }
+     ]
+    ],
+    "video": {
+     "id": "V1ISTip8-9I",
+     "titre": "Sztuczki Karciane #15 |  Najłatwiejsza, ale jedna z bardziej spektakularnych sztuczek",
+     "chaine": "Miczuu",
+     "vues": "91 tys. wyświetleń",
+     "date": "6 lat temu",
+     "duree": "2:42",
+     "avatar": "https://yt3.ggpht.com/Z-IiJzt7KQYZEpLjI-d8tiDcPcdUyoydXgtaBtqBsugyCVJ7jEgcmzuUYW2sQHAiZyCMiBTNTw=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 godzina nauki"
+    ]
+   },
+   "sk": {
+    "titre": [
+     "KARTOVÝ",
+     [
+      {
+       "t": "TRIK",
+       "couleur": "#7a3fa0"
+      }
+     ]
+    ],
+    "video": {
+     "id": "fu65NW6i2k4",
+     "titre": "Ako naučiť karty kúzliť? - Kartový trik s návodom",
+     "chaine": "Magic Miracles",
+     "vues": "85 tis. zhliadnutí",
+     "date": "pred 7 rokmi",
+     "duree": "6:57",
+     "avatar": "https://yt3.ggpht.com/fn3cFPxHgtVu1j8ei8P_UdDxGs970uX3zCwoKeTq_8aEeMQyaer4V9bvD7ZYtfqoECUuQJrw1Q=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 hodina na naučenie"
+    ]
    }
   },
   {
@@ -1778,6 +2458,121 @@
     },
     "sous": [
      "5 min za učenje"
+    ]
+   },
+   "es-419": {
+    "titre": [
+     "CORTAR",
+     [
+      {
+       "t": "UNA PIÑA",
+       "couleur": "#2e9e5b"
+      }
+     ]
+    ],
+    "video": {
+     "id": "5cIqNZmX0dU",
+     "titre": "Cómo cortar una PlÑA🍍 - ¡FáciI y rápido!",
+     "chaine": "RecetasGratis.net",
+     "vues": "609 k vistas",
+     "date": "hace 6 años",
+     "duree": "1:10",
+     "avatar": "https://yt3.ggpht.com/q5izln8S7c7rbA075w2-QNo1dgIR3nU7J2SZ8tVGgmk2QdSj6dtpmqNdgTOdDh_MQ2hc-rVxDSA=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "5 min para aprender"
+    ]
+   },
+   "hr": {
+    "titre": [
+     "NAREZATI",
+     [
+      {
+       "t": "ANANAS",
+       "couleur": "#2e9e5b"
+      }
+     ]
+    ],
+    "video": {
+     "id": "VCUaVD8OmxQ",
+     "titre": "Kako se čisti ANANAS?",
+     "chaine": "3H Food by Anita Freimann",
+     "vues": "9 tis. pregleda",
+     "date": "prije 3 godine",
+     "duree": "6:40",
+     "avatar": "https://yt3.ggpht.com/zbNYGrSFV-EdIbjp2DufB-mCL-wNZNfd9V99YP3g_yA4LcobDwTikFYsE4siGIzxHrxthsKn=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "5 min učenja"
+    ]
+   },
+   "lv": {
+    "titre": [
+     "SAGRIEZT",
+     [
+      {
+       "t": "ANANASU",
+       "couleur": "#2e9e5b"
+      }
+     ]
+    ],
+    "video": {
+     "id": "Mq9kqPffgfs",
+     "titre": "🍍 Kā sagriezt ananasu? | Lidl Latvija",
+     "chaine": "Lidl Latvija",
+     "vues": "4,3 tūkst. skatījumu",
+     "date": "pirms 4 gadiem",
+     "duree": "2:38",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_n8-Y-O8T9haWYmiQtEgjQ1mXJmVrajVQ7mPHjk5BZLzQ=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "5 min mācību"
+    ]
+   },
+   "pl": {
+    "titre": [
+     "POKROIĆ",
+     [
+      {
+       "t": "ANANASA",
+       "couleur": "#2e9e5b"
+      }
+     ]
+    ],
+    "video": {
+     "id": "vZHH0eUbcnE",
+     "titre": "Jak pokroić ananasa 🍍 | Kuchnia Lidla",
+     "chaine": "Kuchnia Lidla",
+     "vues": "127 tys. wyświetleń",
+     "date": "5 lat temu",
+     "duree": "2:38",
+     "avatar": "https://yt3.ggpht.com/k-IKfOxM3UznZnSN4td9kiXqN5Pxe39ByeckOmENO7bk46DPxI4EjgTZCJmcLu17h_7uCPl3Mw=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "5 min nauki"
+    ]
+   },
+   "sk": {
+    "titre": [
+     "NAKRÁJAŤ",
+     [
+      {
+       "t": "ANANÁS",
+       "couleur": "#2e9e5b"
+      }
+     ]
+    ],
+    "video": {
+     "id": "pr7-aJRJ9Ik",
+     "titre": "Ako krájať ananás a zistiť či je zrelý? 🍍 | Marcel Ihnačák | Kuchyňa Lidla",
+     "chaine": "Kuchyňa Lidla",
+     "vues": "79 tis. zhliadnutí",
+     "date": "pred 10 rokmi",
+     "duree": "1:31",
+     "avatar": "https://yt3.ggpht.com/bnp4TW9sYNfOkq0H_87CNoectYSzqZ4QF19zCjTUJCHVtakEa5rkPSlbE4aNUFIjfVTf1yJl=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "5 min na naučenie"
     ]
    }
   }

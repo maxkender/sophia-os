@@ -1,0 +1,54 @@
+{
+  "source_id": "bsg-o374",
+  "type_bleo": "full_test",
+  "titre": "les grandes découvertes faites par hasard #sciences #histoire #pourtoi",
+  "musique_titre": "une barque sur l'océan",
+  "musique_url": "https://www.tiktok.com/music/une-barque-sur-locean-7221810714707495722",
+  "inspirations": [],
+  "notes": "full test. Accroche jamais faite chez nous, sans thème gagnant connu du label. cta B. Découvertes célèbres (pénicilline par Fleming, micro-ondes, post-it), sans date précise. Fait daté vérifié le 3/11 sur https://en.wikipedia.org/wiki/Marie_Curie. Routine du 30/11 sur BLEO (par_jour 18 ; toute la banque d'images, slide Sophia jamais sur une personne reconnaissable ni sur une appli concurrente ; son en rotation ; validation automatique à 1 h depuis le 29/11, donc aperçus relus avant dépôt). Jauge : 6 full tests et 12 déclinaisons ; seules les lignes 1 et 2 de la boîte se déclinent, donc 2 déclinaisons et 16 full tests. Lignes sautées : 3, 11, 14, 15 (« backed by science »), 4 et 6 (accroches de plus de 120 caractères), 5 (accroche exigée bancale), 7 (« tinas ai »), 8 (« neurosciences »), 9 (« je notes »), 10 (« ge things »), 12 (« enterimarnt »), 13 (« other then »).",
+  "slides": [
+    {
+      "position": 1,
+      "media_id": "3c9ea50a",
+      "texte_overlay": "les grandes découvertes\nfaites par hasard",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    },
+    {
+      "position": 2,
+      "media_id": "a244b6e2",
+      "texte_overlay": "1. la pénicilline\n\nfleming trouve une moisissure\ndans une boîte oubliée.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    },
+    {
+      "position": 3,
+      "media_id": "87bb7364",
+      "texte_overlay": "2. le micro-ondes\n\nune barre chocolatée fond\ndans la poche d'un ingénieur.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    },
+    {
+      "position": 4,
+      "media_id": "2caaaf3a",
+      "texte_overlay": "3. le post-it\n\nune colle ratée\ndevient un succès mondial.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    },
+    {
+      "position": 5,
+      "media_id": "ba2c8060",
+      "texte_overlay": "4. et les grandes pionnières\n\nce matin, j'ai appris que marie curie a été la première personne à recevoir deux prix nobel.\nle hasard aime les curieux.",
+      "texte_sophia": "4. et les grandes pionnières\n\nce matin, l'appli Sophia m'a appris que marie curie a été la première personne à recevoir deux prix nobel.\nle hasard aime les curieux.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    },
+    {
+      "position": 6,
+      "media_id": "2f74b462",
+      "texte_overlay": "5. la morale\n\nles découvertes arrivent\nà ceux qui regardent.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    },
+    {
+      "position": 7,
+      "media_id": "3c583674",
+      "texte_overlay": "tu connaissais laquelle ?",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    }
+  ]
+}

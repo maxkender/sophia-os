@@ -14,7 +14,13 @@
   "es": "Lo que te enseña un cuadro según adónde van primero tus ojos",
   "pt-BR": "O que uma pintura te ensina conforme para onde seus olhos vão primeiro",
   "nl": "Wat een schilderij je leert, afhankelijk van waar je ogen eerst heen gaan",
-  "pl": "Czego uczy cię obraz w zależności od tego, gdzie najpierw patrzysz"
+  "pl": "Czego uczy cię obraz w zależności od tego, gdzie najpierw patrzysz",
+  "tr": "Gözlerinin ilk gittiği yere göre bir tablonun sana öğrettikleri",
+  "sr": "Šta te slika uči prema tome gde ti oči prvo odu",
+  "cs": "Co tě obraz naučí podle toho, kam se podíváš nejdřív",
+  "ro": "Ce te învață un tablou după unde se duc întâi ochii tăi",
+  "hu": "Mit tanít egy festmény aszerint, hová néz először a szemed",
+  "lv": "Ko glezna tev iemāca atkarībā no tā, kur vispirms skatās tavas acis"
  },
  "legendes": {
   "en": "where did your eyes go first? 👀\n#art #paintings #arthistory #seeing #slowliving",
@@ -24,7 +30,13 @@
   "es": "¿adónde fueron primero tus ojos? 👀\n#arte #pintura #historiadelarte #mirar #slowliving",
   "pt-BR": "seus olhos foram pra onde primeiro? 👀\n#arte #pintura #historiadaarte #olhar #slowliving",
   "nl": "waar gingen jouw ogen als eerste heen? 👀\n#kunst #schilderijen #kunstgeschiedenis #kijken #slowliving",
-  "pl": "na co najpierw padł twój wzrok? 👀\n#sztuka #malarstwo #historiasztuki #patrzenie #slowliving"
+  "pl": "na co najpierw padł twój wzrok? 👀\n#sztuka #malarstwo #historiasztuki #patrzenie #slowliving",
+  "tr": "gözlerin ilk nereye gitti? 👀\n#sanat #tablolar #sanattarihi #bakmak #slowliving",
+  "sr": "gde su ti oči prvo otišle? 👀\n#umetnost #slike #istorijaumetnosti #gledanje #slowliving",
+  "cs": "kam ti padl pohled nejdřív? 👀\n#umění #obrazy #dějinyumění #dívání #slowliving",
+  "ro": "unde s-au dus întâi ochii tăi? 👀\n#artă #picturi #istoriaartei #privire #slowliving",
+  "hu": "hová nézett először a szemed? 👀\n#művészet #festmények #művészettörténet #látás #slowliving",
+  "lv": "kur tavas acis aizgāja vispirms? 👀\n#māksla #gleznas #mākslasvēsture #redzēšana #slowliving"
  },
  "musique": {
   "titre": "Much Better Off",
@@ -150,6 +162,24 @@
    },
    "pl": {
     "titre": "Czego uczy cię obraz w zależności od tego, {gdzie najpierw patrzysz}"
+   },
+   "tr": {
+    "titre": "{Gözlerinin ilk gittiği yere} göre bir tablonun sana öğrettikleri"
+   },
+   "sr": {
+    "titre": "Šta te slika uči prema tome {gde ti oči prvo odu}"
+   },
+   "cs": {
+    "titre": "Co tě obraz naučí podle toho, {kam se podíváš nejdřív}"
+   },
+   "ro": {
+    "titre": "Ce te învață un tablou după {unde se duc întâi ochii tăi}"
+   },
+   "hu": {
+    "titre": "Mit tanít egy festmény aszerint, {hová néz először a szemed}"
+   },
+   "lv": {
+    "titre": "Ko glezna tev iemāca atkarībā no tā, {kur vispirms skatās tavas acis}"
    }
   },
   {
@@ -186,6 +216,30 @@
    "pl": {
     "titre": "Jeśli najpierw patrzysz na twarze",
     "texte": "Czytasz ludzi, zanim zobaczysz miejsca. Cézanne wiele razy malował swoją żonę Hortense, a ona prawie nigdy się nie uśmiecha. Zostań minutę, a zaczniesz zgadywać, o czym myśli."
+   },
+   "tr": {
+    "titre": "İlk yüzlere bakıyorsan",
+    "texte": "İnsanları yerlerden önce okursun. Cézanne eşi Hortense'ı defalarca resmetti ve neredeyse hiç gülümsemiyor. Bir dakika kal, ne düşündüğünü tahmin etmeye başlarsın."
+   },
+   "sr": {
+    "titre": "Ako prvo gledaš lica",
+    "texte": "Čitaš ljude pre mesta. Sezan je mnogo puta slikao svoju ženu Ortans, a ona se skoro nikad ne smeši. Ostani minut i počećeš da pogađaš o čemu razmišlja."
+   },
+   "cs": {
+    "titre": "Pokud se nejdřív díváš na tváře",
+    "texte": "Čteš lidi dřív než místa. Cézanne maloval svou ženu Hortense mnohokrát a ona se skoro nikdy neusmívá. Zůstaň chvíli a začneš hádat, na co myslí."
+   },
+   "ro": {
+    "titre": "Dacă te uiți întâi la chipuri",
+    "texte": "Citești oamenii înaintea locurilor. Cézanne și-a pictat soția, pe Hortense, de multe ori, și ea aproape niciodată nu zâmbește. Stai un minut și începi să ghicești la ce se gândește."
+   },
+   "hu": {
+    "titre": "Ha először az arcokat nézed",
+    "texte": "Előbb olvasol az emberekből, mint a helyekből. Cézanne sokszor megfestette a feleségét, Hortense-ot, aki szinte sosem mosolyog. Maradj egy percig, és elkezded találgatni, mire gondol."
+   },
+   "lv": {
+    "titre": "Ja vispirms skaties uz sejām",
+    "texte": "Tu izlasi cilvēkus pirms vietām. Sezans daudzreiz gleznoja savu sievu Ortansu, un viņa gandrīz nekad nesmaida. Paliec minūti, un sāksi minēt, ko viņa domā."
    }
   },
   {
@@ -222,6 +276,30 @@
    "pl": {
     "titre": "Jeśli najpierw patrzysz na światło",
     "texte": "Najpierw czujesz nastrój, potem widzisz szczegóły. Boudin oddał niebu prawie całe płótno, a ludziom zostawił wąski pasek piasku. Prawdziwym tematem jest światło."
+   },
+   "tr": {
+    "titre": "İlk ışığa bakıyorsan",
+    "texte": "Ruh halini detaylardan önce fark edersin. Boudin tuvalin çoğunu gökyüzüne verdi, insanlara ince bir kum şeridi bıraktı. Asıl konu ışık."
+   },
+   "sr": {
+    "titre": "Ako prvo gledaš svetlo",
+    "texte": "Raspoloženje primećuješ pre detalja. Buden je nebu dao veći deo platna, a ljudima ostavio tanku traku peska. Svetlo je pravi motiv."
+   },
+   "cs": {
+    "titre": "Pokud se nejdřív díváš na světlo",
+    "texte": "Náladu vnímáš dřív než detaily. Boudin dal nebi většinu plátna a lidem nechal úzký pruh písku. Skutečným tématem je tu světlo."
+   },
+   "ro": {
+    "titre": "Dacă te uiți întâi la lumină",
+    "texte": "Observi starea înaintea detaliilor. Boudin a dat cerului mai toată pânza și le-a lăsat oamenilor o fâșie subțire de nisip. Lumina e adevăratul subiect."
+   },
+   "hu": {
+    "titre": "Ha először a fényt nézed",
+    "texte": "A hangulatot előbb veszed észre, mint a részleteket. Boudin a vászon nagy részét az égnek adta, az embereknek csak egy vékony homokcsík jutott. Az igazi téma a fény."
+   },
+   "lv": {
+    "titre": "Ja vispirms skaties uz gaismu",
+    "texte": "Tu pamani noskaņu pirms detaļām. Budēns lielāko audekla daļu atdeva debesīm, bet cilvēkiem atstāja šauru smilšu joslu. Īstais sižets ir gaisma."
    }
   },
   {
@@ -258,6 +336,30 @@
    "pl": {
     "titre": "Jeśli najpierw patrzysz na szczegóły",
     "texte": "Patrzysz wolniej niż inni i to jest dar. Seurat zbudował całą tę scenę z maleńkich kropek koloru. Na nowo uczę się patrzeć, obraz po obrazie, w aplikacji Artura."
+   },
+   "tr": {
+    "titre": "İlk detaylara bakıyorsan",
+    "texte": "Herkesten yavaş bakarsın ve bu bir armağan. Seurat bu sahnenin tamamını minik renk noktalarından kurdu. Artura'da her seferinde bir tabloyla yeniden bakmayı öğrendim."
+   },
+   "sr": {
+    "titre": "Ako prvo gledaš detalje",
+    "texte": "Gledaš sporije od svih ostalih, i to je dar. Sera je celu ovu scenu sagradio od sićušnih tačkica boje. U aplikaciji Artura ponovo učim da gledam, sliku po sliku."
+   },
+   "cs": {
+    "titre": "Pokud se nejdřív díváš na detaily",
+    "texte": "Díváš se pomaleji než ostatní, a to je dar. Seurat celou scénu poskládal z drobných barevných teček. V aplikaci Artura se znovu učím dívat, obraz po obrazu."
+   },
+   "ro": {
+    "titre": "Dacă te uiți întâi la detalii",
+    "texte": "Privești mai încet decât toți ceilalți, și asta e un dar. Seurat a construit toată scena din puncte mici de culoare. Am reînvățat să privesc, câte un tablou pe rând, pe Artura."
+   },
+   "hu": {
+    "titre": "Ha először a részleteket nézed",
+    "texte": "Lassabban nézel mindenkinél, és ez ajándék. Seurat az egész jelenetet apró színes pöttyökből rakta össze. Az Artura alkalmazásban tanultam meg újra nézni, festményről festményre."
+   },
+   "lv": {
+    "titre": "Ja vispirms skaties uz detaļām",
+    "texte": "Tu skaties lēnāk nekā citi, un tā ir dāvana. Sēra visu šo ainu uzbūvēja no sīkiem krāsu punktiņiem. Lietotnē Artura es no jauna iemācījos skatīties – pa vienai gleznai."
    }
   },
   {
@@ -294,6 +396,30 @@
    "pl": {
     "titre": "Jeśli najpierw patrzysz na kolory",
     "texte": "Czujesz obraz, zanim go zrozumiesz. Van Gogh postawił niebieskie irysy na tle jasnej ściany i zielonego stołu, żeby każdy kolor napierał na następny."
+   },
+   "tr": {
+    "titre": "İlk renklere bakıyorsan",
+    "texte": "Bir tabloyu anlamadan önce hissedersin. Van Gogh mavi süsenleri soluk bir duvar ve yeşil bir masanın önüne koydu, her renk yanındakini itiyor."
+   },
+   "sr": {
+    "titre": "Ako prvo gledaš boje",
+    "texte": "Sliku osetiš pre nego što je razumeš. Van Gog je stavio plave perunike uz bled zid i zeleni sto, pa svaka boja gura sledeću."
+   },
+   "cs": {
+    "titre": "Pokud se nejdřív díváš na barvy",
+    "texte": "Obraz cítíš dřív, než ho pochopíš. Van Gogh postavil modré kosatce proti bledé zdi a zelenému stolu, takže se každá barva tlačí do té vedlejší."
+   },
+   "ro": {
+    "titre": "Dacă te uiți întâi la culori",
+    "texte": "Simți un tablou înainte să-l înțelegi. Van Gogh a pus irișii albaștri lângă un perete palid și o masă verde, așa că fiecare culoare se împinge în următoarea."
+   },
+   "hu": {
+    "titre": "Ha először a színeket nézed",
+    "texte": "Előbb érzed a festményt, mint hogy megértenéd. Van Gogh a kék íriszeket halvány fal és zöld asztal elé tette, így minden szín a mellette lévőnek feszül."
+   },
+   "lv": {
+    "titre": "Ja vispirms skaties uz krāsām",
+    "texte": "Tu sajūti gleznu, pirms to saproti. Van Gogs nolika zilus īrisus pret bālu sienu un zaļu galdu, tāpēc katra krāsa spiežas pret nākamo."
    }
   }
  ]

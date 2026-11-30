@@ -12,7 +12,7 @@ export const APPLICATION = { slug: "sophia", id: "00000000-0000-4000-8000-000000
  * puis les dix langues ouvertes le 20/11 au soir (refonte des labels, un compte
  * par langue). Déclarée à l'OS à chaque `npm run boite` (0654).
  */
-export const LANGUES = ["en", "fr", "es", "es-419", "it", "tr", "pt-BR", "sl", "de", "sk", "sv"] as const;
+export const LANGUES = ["en", "fr", "es", "es-419", "it", "tr", "pt-BR", "sl", "de", "sk", "sv", "hu", "sr"] as const;
 /** La langue du deck de base déposé (l'OS l'exige dans `decks`). */
 export const LANGUE_SOURCE = "en";
 

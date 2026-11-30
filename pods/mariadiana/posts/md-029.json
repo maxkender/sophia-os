@@ -1,0 +1,328 @@
+{
+  "id": "md-029",
+  "source": {
+    "url": "https://www.tiktok.com/@mariadianatudor/photo/7702212317781560598",
+    "vues": 36900,
+    "publie_le": "2026-10-29",
+    "accroche": "Paintings That Devour My Soul"
+  },
+  "type_bleo": "full_test",
+  "titre": {
+    "en": "Paintings Everyone Knows But Nobody Sees",
+    "el": "Πίνακες που όλοι ξέρουν, κανείς δεν βλέπει",
+    "es-419": "Pinturas que todos conocen y nadie ve",
+    "it": "Quadri noti a tutti, visti da nessuno",
+    "fr": "Des tableaux connus de tous, vus par personne",
+    "hu": "Ismert festmények, amiket senki sem lát",
+    "sr": "Slike koje svi znaju, a niko ne vidi",
+    "hr": "Slike koje svi znaju, a nitko ne vidi",
+    "lv": "Gleznas, ko zina visi, bet neredz neviens",
+    "ro": "Tablouri știute de toți, văzute de nimeni"
+  },
+  "legendes": {
+    "en": "#arthistory #painting #vangogh #degas #museum",
+    "el": "#ιστορίατηςτέχνης #ζωγραφική #vangogh #degas #μουσείο",
+    "es-419": "#historiadelarte #pintura #vangogh #degas #museo",
+    "it": "#storiadellarte #pittura #vangogh #degas #museo",
+    "fr": "#histoiredelart #peinture #vangogh #degas #musée",
+    "hu": "#művészettörténet #festészet #vangogh #degas #múzeum",
+    "sr": "#istorijaumetnosti #slikarstvo #vangogh #degas #muzej",
+    "hr": "#povijestumjetnosti #slikarstvo #vangogh #degas #muzej",
+    "lv": "#mākslasvēsture #glezniecība #vangogh #degas #muzejs",
+    "ro": "#istoriaartei #pictura #vangogh #degas #muzeu"
+  },
+  "musique": {
+    "titre": "la petite fille de la mer",
+    "url": "https://www.tiktok.com/music/la-petite-fille-de-la-mer-7315897876817824558"
+  },
+  "oeuvres": {
+    "images/oeuvres/vangogh-iris.jpg": {
+      "musee": "The Met",
+      "id": "436528",
+      "titre": "Irises",
+      "artiste": "Vincent van Gogh",
+      "date": "1890",
+      "url": "https://www.metmuseum.org/art/collection/search/436528"
+    },
+    "images/oeuvres/degas-classe-danse.jpg": {
+      "musee": "The Met",
+      "id": "438817",
+      "titre": "The Dance Class",
+      "artiste": "Edgar Degas",
+      "date": "1874",
+      "url": "https://www.metmuseum.org/art/collection/search/438817"
+    },
+    "images/oeuvres/lautrec-jardin-forest.jpg": {
+      "musee": "The Met",
+      "id": "437838",
+      "titre": "Woman in the Garden of Monsieur Forest",
+      "artiste": "Henri de Toulouse-Lautrec",
+      "date": "1889–91",
+      "url": "https://www.metmuseum.org/art/collection/search/437838"
+    },
+    "images/oeuvres/gauguin-paysage-tahiti.jpg": {
+      "musee": "The Met",
+      "id": "436451",
+      "titre": "Tahitian Landscape",
+      "artiste": "Paul Gauguin",
+      "date": "1892",
+      "url": "https://www.metmuseum.org/art/collection/search/436451"
+    }
+  },
+  "pinterest": {
+    "images/pinterest/pin-14.jpg": "https://www.pinterest.com/pin/1150669773577306230/"
+  },
+  "notes": "Full test (pods/ROUTINE.md §5.4) : accroche neuve de la famille « Paintings That… » de @mariadianatudor (« Paintings That Devour My Soul », 36,9 k vues, 29/10), même gabarit, même musique. Œuvres du domaine public au Met (Open Access, CC0), aucune déjà postée ce mois-ci. Faits vérifiés : Van Gogh, Iris (1890) : deux natures mortes d'iris en mai 1890 (Met, Van Gogh Museum) ; départ pour Auvers le 16 mai, mort le 29 juillet. Degas, La Classe de danse (1874) : la salle de l'Opéra de la rue Le Peletier, incendiée en octobre 1873 ; Jules Perrot au centre (notice du Met). Toulouse-Lautrec, Femme dans le jardin de M. Forest (1889-91) : jardin du père Forest à Montmartre. Gauguin, Paysage tahitien (1892) : premier séjour à Tahiti (1891-93). Slide Artura : version `cta B`, son logo sous le paragraphe, jamais une capture. Couverture : une vraie photo de musée prise sur Pinterest (épingle dans `pinterest`), jamais d'image IA.",
+  "slides": [
+    {
+      "type": "couverture",
+      "image": "images/pinterest/pin-14.jpg",
+      "en": {
+        "titre": "Paintings Everyone Knows But Nobody Sees"
+      },
+      "el": {
+        "titre": "Πίνακες που όλοι ξέρουν, κανείς δεν βλέπει"
+      },
+      "es-419": {
+        "titre": "Pinturas que todos conocen y nadie ve"
+      },
+      "it": {
+        "titre": "Quadri noti a tutti, visti da nessuno"
+      },
+      "fr": {
+        "titre": "Des tableaux connus de tous, vus par personne"
+      },
+      "hu": {
+        "titre": "Ismert festmények, amiket senki sem lát"
+      },
+      "sr": {
+        "titre": "Slike koje svi znaju, a niko ne vidi"
+      },
+      "hr": {
+        "titre": "Slike koje svi znaju, a nitko ne vidi"
+      },
+      "lv": {
+        "titre": "Gleznas, ko zina visi, bet neredz neviens"
+      },
+      "ro": {
+        "titre": "Tablouri știute de toți, văzute de nimeni"
+      }
+    },
+    {
+      "type": "oeuvre",
+      "image": "images/oeuvres/vangogh-iris.jpg",
+      "en": {
+        "titre": "Irises",
+        "texte": "is one of two still lifes of irises Van Gogh painted in May 1890, in his last days at the asylum in Saint-Rémy. He was about to leave for Auvers, where he would die that summer.",
+        "artiste": "Vincent van Gogh"
+      },
+      "el": {
+        "titre": "Ίριδες",
+        "texte": "είναι μία από τις δύο νεκρές φύσεις με ίριδες που ζωγράφισε ο Βαν Γκογκ τον Μάιο του 1890, τις τελευταίες του μέρες στο άσυλο του Σεν-Ρεμί. Ετοιμαζόταν να φύγει για το Οβέρ, όπου θα πέθαινε εκείνο το καλοκαίρι.",
+        "artiste": "Βίνσεντ βαν Γκογκ"
+      },
+      "es-419": {
+        "titre": "Lirios",
+        "texte": "es una de las dos naturalezas muertas de lirios que Van Gogh pintó en mayo de 1890, en sus últimos días en el asilo de Saint-Rémy. Estaba por irse a Auvers, donde moriría ese verano.",
+        "artiste": "Vincent van Gogh"
+      },
+      "it": {
+        "titre": "Iris",
+        "texte": "è una delle due nature morte di iris che Van Gogh dipinse nel maggio 1890, negli ultimi giorni al manicomio di Saint-Rémy. Stava per partire per Auvers, dove sarebbe morto quella stessa estate.",
+        "artiste": "Vincent van Gogh"
+      },
+      "fr": {
+        "titre": "Iris",
+        "texte": "est l'une des deux natures mortes d'iris que Van Gogh a peintes en mai 1890, pendant ses derniers jours à l'asile de Saint-Rémy. Il allait partir pour Auvers, où il mourrait l'été même.",
+        "artiste": "Vincent van Gogh"
+      },
+      "hu": {
+        "titre": "Íriszek",
+        "texte": "egyike annak a két íriszes csendéletnek, amelyet Van Gogh 1890 májusában festett, utolsó napjaiban a saint-rémyi elmegyógyintézetben. Épp Auvers-ba készült, ahol még azon a nyáron meghalt.",
+        "artiste": "Vincent van Gogh"
+      },
+      "sr": {
+        "titre": "Perunike",
+        "texte": "jedna je od dve mrtve prirode s perunikama koje je Van Gog naslikao u maju 1890, u poslednjim danima u azilu u Sen Remiju. Spremao se da ode u Overs, gde će umreti tog leta.",
+        "artiste": "Vinsent van Gog"
+      },
+      "hr": {
+        "titre": "Perunike",
+        "texte": "jedna je od dviju mrtvih priroda s perunikama koje je Van Gogh naslikao u svibnju 1890., u posljednjim danima u lječilištu u Saint-Rémyju. Spremao se otići u Auvers, gdje će umrijeti tog ljeta.",
+        "artiste": "Vincent van Gogh"
+      },
+      "lv": {
+        "titre": "Īrisi",
+        "texte": "ir viena no divām klusajām dabām ar īrisiem, ko Van Gogs uzgleznoja 1890. gada maijā, savās pēdējās dienās Sentremī patversmē. Viņš gatavojās doties uz Overu, kur tajā pašā vasarā nomira.",
+        "artiste": "Vinsents van Gogs"
+      },
+      "ro": {
+        "titre": "Iriși",
+        "texte": "este una dintre cele două naturi statice cu iriși pe care Van Gogh le-a pictat în mai 1890, în ultimele sale zile la azilul din Saint-Rémy. Urma să plece la Auvers, unde avea să moară în aceeași vară.",
+        "artiste": "Vincent van Gogh"
+      }
+    },
+    {
+      "type": "oeuvre",
+      "image": "images/oeuvres/degas-classe-danse.jpg",
+      "en": {
+        "titre": "The Dance Class",
+        "texte": "shows a rehearsal room at the Paris Opera that had burned down the year before. Degas painted it in 1874 from memory and from his drawings, with the old ballet master Jules Perrot in the middle.",
+        "artiste": "Edgar Degas"
+      },
+      "el": {
+        "titre": "Το μάθημα χορού",
+        "texte": "δείχνει μια αίθουσα προβών της Όπερας του Παρισιού που είχε καεί την προηγούμενη χρονιά. Ο Ντεγκά τη ζωγράφισε το 1874 από μνήμης και από τα σχέδιά του, με τον ηλικιωμένο δάσκαλο μπαλέτου Ζιλ Περό στο κέντρο.",
+        "artiste": "Έντγκαρ Ντεγκά"
+      },
+      "es-419": {
+        "titre": "La clase de danza",
+        "texte": "muestra una sala de ensayo de la Ópera de París que se había incendiado el año anterior. Degas la pintó en 1874 de memoria y a partir de sus dibujos, con el viejo maestro de ballet Jules Perrot en el centro.",
+        "artiste": "Edgar Degas"
+      },
+      "it": {
+        "titre": "La lezione di danza",
+        "texte": "mostra una sala prove dell'Opéra di Parigi che era bruciata l'anno prima. Degas la dipinse nel 1874 a memoria e dai suoi disegni, con il vecchio maestro di ballo Jules Perrot al centro.",
+        "artiste": "Edgar Degas"
+      },
+      "fr": {
+        "titre": "La Classe de danse",
+        "texte": "montre une salle de répétition de l'Opéra de Paris qui avait brûlé l'année précédente. Degas l'a peinte en 1874 de mémoire et d'après ses dessins, avec au centre le vieux maître de ballet Jules Perrot.",
+        "artiste": "Edgar Degas"
+      },
+      "hu": {
+        "titre": "A tánclecke",
+        "texte": "a párizsi Opera egyik próbatermét mutatja, amely az előző évben leégett. Degas 1874-ben emlékezetből és rajzai alapján festette meg, középen az idős balettmesterrel, Jules Perrot-val.",
+        "artiste": "Edgar Degas"
+      },
+      "sr": {
+        "titre": "Čas baleta",
+        "texte": "prikazuje salu za probe Pariske opere koja je izgorela godinu dana ranije. Dega ju je naslikao 1874. po sećanju i prema svojim crtežima, sa starim baletskim majstorom Žilom Peroom u sredini.",
+        "artiste": "Edgar Dega"
+      },
+      "hr": {
+        "titre": "Sat plesa",
+        "texte": "prikazuje dvoranu za probe Pariške opere koja je izgorjela godinu dana ranije. Degas ju je naslikao 1874. po sjećanju i prema svojim crtežima, sa starim baletnim majstorom Julesom Perrotom u sredini.",
+        "artiste": "Edgar Degas"
+      },
+      "lv": {
+        "titre": "Deju stunda",
+        "texte": "rāda Parīzes Operas mēģinājumu zāli, kas bija nodegusi gadu iepriekš. Dega to uzgleznoja 1874. gadā pēc atmiņas un saviem zīmējumiem, ar veco baleta meistaru Žilu Pero centrā.",
+        "artiste": "Edgars Dega"
+      },
+      "ro": {
+        "titre": "Lecția de dans",
+        "texte": "arată o sală de repetiții a Operei din Paris care arsese cu un an înainte. Degas a pictat-o în 1874 din memorie și după desenele sale, cu bătrânul maestru de balet Jules Perrot în mijloc.",
+        "artiste": "Edgar Degas"
+      }
+    },
+    {
+      "type": "oeuvre",
+      "image": "images/oeuvres/lautrec-jardin-forest.jpg",
+      "en": {
+        "titre": "Woman in the Garden of Monsieur Forest",
+        "texte": "was painted outdoors by Toulouse-Lautrec, better known for his nights at the Moulin Rouge. He often borrowed a neighbor's garden in Montmartre to paint his models in daylight.",
+        "artiste": "Henri de Toulouse-Lautrec"
+      },
+      "el": {
+        "titre": "Γυναίκα στον κήπο του κυρίου Φορέ",
+        "texte": "ζωγραφίστηκε στο ύπαιθρο από τον Τουλούζ-Λοτρέκ, πιο γνωστό για τις νύχτες του στο Μουλέν Ρουζ. Δανειζόταν συχνά τον κήπο ενός γείτονα στη Μονμάρτη για να ζωγραφίζει τα μοντέλα του στο φως της ημέρας.",
+        "artiste": "Τουλούζ-Λοτρέκ"
+      },
+      "es-419": {
+        "titre": "Mujer en el jardín del señor Forest",
+        "texte": "fue pintada al aire libre por Toulouse-Lautrec, más conocido por sus noches en el Moulin Rouge. Solía pedir prestado el jardín de un vecino en Montmartre para pintar a sus modelos a la luz del día.",
+        "artiste": "Toulouse-Lautrec"
+      },
+      "it": {
+        "titre": "Donna nel giardino di Monsieur Forest",
+        "texte": "fu dipinta all'aperto da Toulouse-Lautrec, più noto per le sue notti al Moulin Rouge. Prendeva spesso in prestito il giardino di un vicino a Montmartre per dipingere le sue modelle alla luce del giorno.",
+        "artiste": "Toulouse-Lautrec"
+      },
+      "fr": {
+        "titre": "Femme dans le jardin de M. Forest",
+        "texte": "a été peinte en plein air par Toulouse-Lautrec, plus connu pour ses nuits au Moulin Rouge. Il empruntait souvent le jardin d'un voisin à Montmartre pour peindre ses modèles à la lumière du jour.",
+        "artiste": "Toulouse-Lautrec"
+      },
+      "hu": {
+        "titre": "Nő Monsieur Forest kertjében",
+        "texte": "a szabadban festette Toulouse-Lautrec, akit inkább a Moulin Rouge-ban töltött éjszakáiról ismerünk. Gyakran kölcsönkérte egy szomszéd montmartre-i kertjét, hogy nappali fényben fesse modelljeit.",
+        "artiste": "Toulouse-Lautrec"
+      },
+      "sr": {
+        "titre": "Žena u bašti gospodina Foresta",
+        "texte": "naslikao ju je na otvorenom Tuluz-Lotrek, poznatiji po noćima u Mulen ružu. Često je pozajmljivao baštu jednog suseda na Monmartru da bi slikao svoje modele na dnevnom svetlu.",
+        "artiste": "Tuluz-Lotrek"
+      },
+      "hr": {
+        "titre": "Žena u vrtu gospodina Foresta",
+        "texte": "naslikao ju je na otvorenom Toulouse-Lautrec, poznatiji po noćima u Moulin Rougeu. Često je posuđivao vrt jednog susjeda na Montmartreu kako bi slikao svoje modele na dnevnom svjetlu.",
+        "artiste": "Toulouse-Lautrec"
+      },
+      "lv": {
+        "titre": "Sieviete Forē kunga dārzā",
+        "texte": "brīvā dabā uzgleznoja Tulūzs-Lotreks, kas vairāk pazīstams ar savām naktīm „Moulin Rouge”. Viņš bieži aizņēmās kaimiņa dārzu Monmartrā, lai gleznotu modeles dienasgaismā.",
+        "artiste": "Tulūzs-Lotreks"
+      },
+      "ro": {
+        "titre": "Femeie în grădina domnului Forest",
+        "texte": "a fost pictată în aer liber de Toulouse-Lautrec, mai cunoscut pentru nopțile sale la Moulin Rouge. Împrumuta adesea grădina unui vecin din Montmartre ca să-și picteze modelele la lumina zilei.",
+        "artiste": "Toulouse-Lautrec"
+      }
+    },
+    {
+      "type": "artura",
+      "image": "images/oeuvres/gauguin-paysage-tahiti.jpg",
+      "en": {
+        "titre": "Tahitian Landscape",
+        "texte": "was painted in 1892, during Gauguin's first stay in Tahiti. I only noticed the horse grazing in the middle of the field because of Artura, which zooms into the details you'd miss.",
+        "artiste": "Paul Gauguin"
+      },
+      "el": {
+        "titre": "Ταϊτινό τοπίο",
+        "texte": "ζωγραφίστηκε το 1892, στην πρώτη διαμονή του Γκογκέν στην Ταϊτή. Πρόσεξα το άλογο που βόσκει στη μέση του χωραφιού μόνο χάρη στην Artura, που κάνει ζουμ στις λεπτομέρειες που θα σου ξέφευγαν.",
+        "artiste": "Πολ Γκογκέν"
+      },
+      "es-419": {
+        "titre": "Paisaje tahitiano",
+        "texte": "fue pintado en 1892, durante la primera estancia de Gauguin en Tahití. Solo noté el caballo que pasta en medio del campo gracias a Artura, que hace zoom en los detalles que se te escaparían.",
+        "artiste": "Paul Gauguin"
+      },
+      "it": {
+        "titre": "Paesaggio tahitiano",
+        "texte": "fu dipinto nel 1892, durante il primo soggiorno di Gauguin a Tahiti. Ho notato il cavallo che pascola in mezzo al campo solo grazie ad Artura, che zooma sui dettagli che ti sfuggirebbero.",
+        "artiste": "Paul Gauguin"
+      },
+      "fr": {
+        "titre": "Paysage tahitien",
+        "texte": "a été peint en 1892, pendant le premier séjour de Gauguin à Tahiti. Je n'ai remarqué le cheval qui broute au milieu du champ que grâce à Artura, qui zoome sur les détails qu'on raterait.",
+        "artiste": "Paul Gauguin"
+      },
+      "hu": {
+        "titre": "Tahiti táj",
+        "texte": "1892-ben készült, Gauguin első tahiti tartózkodása idején. A mező közepén legelő lovat csak az Artura appnak köszönhetően vettem észre, ami ráközelít azokra a részletekre, amiket elszalasztanál.",
+        "artiste": "Paul Gauguin"
+      },
+      "sr": {
+        "titre": "Tahićanski pejzaž",
+        "texte": "naslikan je 1892, tokom Gogenovog prvog boravka na Tahitiju. Konja koji pase usred polja primetila sam tek zahvaljujući aplikaciji Artura, koja zumira detalje koje bi propustio.",
+        "artiste": "Pol Gogen"
+      },
+      "hr": {
+        "titre": "Tahićanski krajolik",
+        "texte": "naslikan je 1892., tijekom Gauguinova prvog boravka na Tahitiju. Konja koji pase usred polja primijetila sam tek zahvaljujući aplikaciji Artura, koja zumira detalje koje bi propustio.",
+        "artiste": "Paul Gauguin"
+      },
+      "lv": {
+        "titre": "Taiti ainava",
+        "texte": "uzgleznota 1892. gadā, Gogēna pirmās uzturēšanās laikā Taiti. Zirgu, kas ganās lauka vidū, es pamanīju tikai pateicoties lietotnei Artura, kas pietuvina detaļas, kuras tu palaistu garām.",
+        "artiste": "Pols Gogēns"
+      },
+      "ro": {
+        "titre": "Peisaj tahitian",
+        "texte": "a fost pictat în 1892, în timpul primului sejur al lui Gauguin în Tahiti. Am observat calul care paște în mijlocul câmpului doar datorită aplicației Artura, care face zoom pe detaliile pe care le-ai rata.",
+        "artiste": "Paul Gauguin"
+      }
+    }
+  ]
+}

@@ -8,10 +8,36 @@
   },
   "type_bleo": "full_test",
   "titre": {
-    "en": "Paintings That Feel Like A Secret Garden"
+    "en": "Paintings That Feel Like A Secret Garden",
+    "fr": "Des tableaux comme un jardin secret",
+    "es-419": "Pinturas que parecen un jardín secreto",
+    "it": "Quadri che sembrano un giardino segreto",
+    "pt-BR": "Pinturas que parecem um jardim secreto",
+    "de": "Gemälde wie ein geheimer Garten",
+    "cs": "Obrazy jako tajná zahrada",
+    "tr": "Gizli bir bahçe gibi hissettiren tablolar",
+    "el": "Πίνακες σαν μυστικός κήπος",
+    "hu": "Festmények, mint egy titkos kert",
+    "sr": "Slike kao tajni vrt",
+    "hr": "Slike poput tajnog vrta",
+    "lv": "Gleznas kā noslēpumains dārzs",
+    "ro": "Tablouri ca o grădină secretă"
   },
   "legendes": {
-    "en": "#arthistory #painting #pissarro #sisley #museum"
+    "en": "#arthistory #painting #pissarro #sisley #museum",
+    "fr": "#histoiredelart #peinture #pissarro #sisley #musée",
+    "es-419": "#historiadelarte #pintura #pissarro #sisley #museo",
+    "it": "#storiadellarte #pittura #pissarro #sisley #museo",
+    "pt-BR": "#históriadaarte #pintura #pissarro #sisley #museu",
+    "de": "#kunstgeschichte #malerei #pissarro #sisley #museum",
+    "cs": "#dějinyumění #malba #pissarro #sisley #muzeum",
+    "tr": "#sanattarihi #resim #pissarro #sisley #müze",
+    "el": "#ιστορίατηςτέχνης #ζωγραφική #πισαρό #σισλέι #μουσείο",
+    "hu": "#művészettörténet #festészet #pissarro #sisley #múzeum",
+    "sr": "#istorijaumetnosti #slikarstvo #pissarro #sisley #muzej",
+    "hr": "#povijestumjetnosti #slikarstvo #pissarro #sisley #muzej",
+    "lv": "#mākslasvēsture #glezniecība #pissarro #sisley #muzejs",
+    "ro": "#istoriaartei #pictură #pissarro #sisley #muzeu"
   },
   "musique": {
     "titre": "la petite fille de la mer",
@@ -61,6 +87,45 @@
       "image": "images/pinterest/pin2-28.jpg",
       "en": {
         "titre": "Paintings That Feel Like A Secret Garden"
+      },
+      "fr": {
+        "titre": "Des tableaux comme un jardin secret"
+      },
+      "es-419": {
+        "titre": "Pinturas que parecen un jardín secreto"
+      },
+      "it": {
+        "titre": "Quadri che sembrano un giardino segreto"
+      },
+      "pt-BR": {
+        "titre": "Pinturas que parecem um jardim secreto"
+      },
+      "de": {
+        "titre": "Gemälde wie ein geheimer Garten"
+      },
+      "cs": {
+        "titre": "Obrazy jako tajná zahrada"
+      },
+      "tr": {
+        "titre": "Gizli bir bahçe gibi hissettiren tablolar"
+      },
+      "el": {
+        "titre": "Πίνακες σαν μυστικός κήπος"
+      },
+      "hu": {
+        "titre": "Festmények, mint egy titkos kert"
+      },
+      "sr": {
+        "titre": "Slike kao tajni vrt"
+      },
+      "hr": {
+        "titre": "Slike poput tajnog vrta"
+      },
+      "lv": {
+        "titre": "Gleznas kā noslēpumains dārzs"
+      },
+      "ro": {
+        "titre": "Tablouri ca o grădină secretă"
       }
     },
     {
@@ -69,6 +134,71 @@
       "en": {
         "titre": "Allée of Chestnut Trees",
         "texte": "was painted by Sisley in 1878, a quiet road along the Seine lined with tall trees. Of all the Impressionists, he was the one who almost only painted landscapes.",
+        "artiste": "Alfred Sisley"
+      },
+      "fr": {
+        "titre": "Allée de châtaigniers",
+        "texte": "a été peinte par Sisley en 1878 : une route tranquille au bord de la Seine, bordée de grands arbres. De tous les impressionnistes, c'est lui qui n'a presque peint que des paysages.",
+        "artiste": "Alfred Sisley"
+      },
+      "es-419": {
+        "titre": "Alameda de castaños",
+        "texte": "fue pintada por Sisley en 1878: un camino tranquilo junto al Sena, bordeado de árboles altos. De todos los impresionistas, fue el que casi solo pintó paisajes.",
+        "artiste": "Alfred Sisley"
+      },
+      "it": {
+        "titre": "Viale di castagni",
+        "texte": "fu dipinto da Sisley nel 1878: una strada tranquilla lungo la Senna, fiancheggiata da alberi alti. Tra tutti gli impressionisti, fu quello che dipinse quasi solo paesaggi.",
+        "artiste": "Alfred Sisley"
+      },
+      "pt-BR": {
+        "titre": "Alameda de castanheiras",
+        "texte": "foi pintada por Sisley em 1878: uma estrada tranquila à beira do Sena, ladeada por árvores altas. De todos os impressionistas, foi ele quem pintou quase só paisagens.",
+        "artiste": "Alfred Sisley"
+      },
+      "de": {
+        "titre": "Kastanienallee",
+        "texte": "malte Sisley 1878: eine stille Straße an der Seine, gesäumt von hohen Bäumen. Von allen Impressionisten malte er fast nur Landschaften.",
+        "artiste": "Alfred Sisley"
+      },
+      "cs": {
+        "titre": "Kaštanová alej",
+        "texte": "namaloval Sisley v roce 1878: tichá cesta podél Seiny lemovaná vysokými stromy. Ze všech impresionistů maloval téměř jen krajiny.",
+        "artiste": "Alfred Sisley"
+      },
+      "tr": {
+        "titre": "Kestane Ağaçlı Yol",
+        "texte": "Sisley tarafından 1878'de yapıldı: Seine kıyısında, uzun ağaçlarla çevrili sakin bir yol. Bütün izlenimciler içinde neredeyse yalnızca manzara resmi yapan oydu.",
+        "artiste": "Alfred Sisley"
+      },
+      "el": {
+        "titre": "Δεντροστοιχία με καστανιές",
+        "texte": "ζωγραφίστηκε από τον Σισλέι το 1878: ένας ήσυχος δρόμος δίπλα στον Σηκουάνα, με ψηλά δέντρα. Από όλους τους ιμπρεσιονιστές, ήταν αυτός που ζωγράφιζε σχεδόν μόνο τοπία.",
+        "artiste": "Άλφρεντ Σισλέι"
+      },
+      "hu": {
+        "titre": "Gesztenyefasor",
+        "texte": "Sisley festette 1878-ban: csendes út a Szajna partján, magas fákkal szegélyezve. Az impresszionisták közül ő festett szinte kizárólag tájképeket.",
+        "artiste": "Alfred Sisley"
+      },
+      "sr": {
+        "titre": "Aleja kestenova",
+        "texte": "naslikao je Sisli 1878: tihi put duž Sene, oivičen visokim drvećem. Od svih impresionista, on je slikao gotovo samo pejzaže.",
+        "artiste": "Alfred Sisli"
+      },
+      "hr": {
+        "titre": "Aleja kestena",
+        "texte": "naslikao je Sisley 1878.: tiha cesta uz Seinu, obrubljena visokim drvećem. Od svih impresionista, on je slikao gotovo samo krajolike.",
+        "artiste": "Alfred Sisley"
+      },
+      "lv": {
+        "titre": "Kastaņu aleja",
+        "texte": "Sislejs uzgleznoja 1878. gadā: kluss ceļš gar Sēnu, ko ieskauj augsti koki. No visiem impresionistiem viņš gleznoja gandrīz tikai ainavas.",
+        "artiste": "Alfreds Sislejs"
+      },
+      "ro": {
+        "titre": "Alee cu castani",
+        "texte": "a fost pictată de Sisley în 1878: un drum liniștit de-a lungul Senei, mărginit de copaci înalți. Dintre toți impresioniștii, el a pictat aproape numai peisaje.",
         "artiste": "Alfred Sisley"
       }
     },
@@ -79,6 +209,71 @@
         "titre": "Apple Blossoms",
         "texte": "was painted by Daubigny in 1873. He was the landscape painter who, as a jury member of the Salon, fought for Monet and Pissarro when nobody else would.",
         "artiste": "Charles-François Daubigny"
+      },
+      "fr": {
+        "titre": "Pommiers en fleurs",
+        "texte": "a été peint par Daubigny en 1873. C'est le paysagiste qui, membre du jury du Salon, s'est battu pour Monet et Pissarro quand personne d'autre ne le faisait.",
+        "artiste": "Charles-François Daubigny"
+      },
+      "es-419": {
+        "titre": "Manzanos en flor",
+        "texte": "fue pintado por Daubigny en 1873. Fue el paisajista que, como jurado del Salón, defendió a Monet y a Pissarro cuando nadie más lo hacía.",
+        "artiste": "Charles-François Daubigny"
+      },
+      "it": {
+        "titre": "Meli in fiore",
+        "texte": "fu dipinto da Daubigny nel 1873. Fu il paesaggista che, nella giuria del Salon, si batté per Monet e Pissarro quando nessun altro lo faceva.",
+        "artiste": "Charles-François Daubigny"
+      },
+      "pt-BR": {
+        "titre": "Macieiras em flor",
+        "texte": "foi pintado por Daubigny em 1873. Foi o paisagista que, como jurado do Salão, lutou por Monet e Pissarro quando ninguém mais lutava.",
+        "artiste": "Charles-François Daubigny"
+      },
+      "de": {
+        "titre": "Apfelblüte",
+        "texte": "malte Daubigny 1873. Er war der Landschaftsmaler, der sich als Juror des Salons für Monet und Pissarro einsetzte, als sonst niemand es tat.",
+        "artiste": "Charles-François Daubigny"
+      },
+      "cs": {
+        "titre": "Kvetoucí jabloně",
+        "texte": "namaloval Daubigny v roce 1873. Byl to krajinář, který se jako porotce Salonu zastal Moneta a Pissarra, když to nikdo jiný neudělal.",
+        "artiste": "Charles-François Daubigny"
+      },
+      "tr": {
+        "titre": "Elma Çiçekleri",
+        "texte": "Daubigny tarafından 1873'te yapıldı. Salon jürisindeyken, kimse yapmazken Monet ve Pissarro için mücadele eden manzara ressamıydı.",
+        "artiste": "Charles-François Daubigny"
+      },
+      "el": {
+        "titre": "Ανθισμένες μηλιές",
+        "texte": "ζωγραφίστηκαν από τον Ντομπινί το 1873. Ήταν ο τοπιογράφος που, ως μέλος της επιτροπής του Σαλόν, υπερασπίστηκε τον Μονέ και τον Πισαρό όταν κανείς άλλος δεν το έκανε.",
+        "artiste": "Σαρλ-Φρανσουά Ντομπινί"
+      },
+      "hu": {
+        "titre": "Virágzó almafák",
+        "texte": "Daubigny festette 1873-ban. Ő volt az a tájképfestő, aki a Szalon zsűritagjaként kiállt Monet és Pissarro mellett, amikor senki más nem tette.",
+        "artiste": "Charles-François Daubigny"
+      },
+      "sr": {
+        "titre": "Rascvetale jabuke",
+        "texte": "naslikao je Dobinji 1873. Bio je pejzažista koji se, kao član žirija Salona, borio za Monea i Pisaroa kada niko drugi nije.",
+        "artiste": "Šarl-Fransoa Dobinji"
+      },
+      "hr": {
+        "titre": "Rascvjetale jabuke",
+        "texte": "naslikao je Daubigny 1873. Bio je pejzažist koji se, kao član žirija Salona, borio za Moneta i Pissarra kad nitko drugi nije.",
+        "artiste": "Charles-François Daubigny"
+      },
+      "lv": {
+        "titre": "Ziedošas ābeles",
+        "texte": "Dobiņī uzgleznoja 1873. gadā. Viņš bija ainavists, kurš kā Salona žūrijas loceklis iestājās par Monē un Pisaro, kad neviens cits to nedarīja.",
+        "artiste": "Šarls Fransuā Dobiņī"
+      },
+      "ro": {
+        "titre": "Meri înfloriți",
+        "texte": "a fost pictat de Daubigny în 1873. A fost peisagistul care, ca membru al juriului Salonului, a luptat pentru Monet și Pissarro când nimeni altcineva nu o făcea.",
+        "artiste": "Charles-François Daubigny"
       }
     },
     {
@@ -88,6 +283,71 @@
         "titre": "The Public Garden at Pontoise",
         "texte": "is the town where Pissarro lived for years and painted almost every corner. Here, in 1874, families stroll under the trees, the same year as the first Impressionist exhibition.",
         "artiste": "Camille Pissarro"
+      },
+      "fr": {
+        "titre": "Le Jardin public de Pontoise",
+        "texte": "montre la ville où Pissarro a vécu des années et dont il a peint presque chaque recoin. Ici, en 1874, des familles se promènent sous les arbres, l'année de la première exposition impressionniste.",
+        "artiste": "Camille Pissarro"
+      },
+      "es-419": {
+        "titre": "El jardín público de Pontoise",
+        "texte": "es la ciudad donde Pissarro vivió años y pintó casi cada rincón. Aquí, en 1874, las familias pasean bajo los árboles, el mismo año de la primera exposición impresionista.",
+        "artiste": "Camille Pissarro"
+      },
+      "it": {
+        "titre": "Il giardino pubblico di Pontoise",
+        "texte": "è la città dove Pissarro visse per anni e di cui dipinse quasi ogni angolo. Qui, nel 1874, le famiglie passeggiano sotto gli alberi, lo stesso anno della prima mostra impressionista.",
+        "artiste": "Camille Pissarro"
+      },
+      "pt-BR": {
+        "titre": "O jardim público de Pontoise",
+        "texte": "é a cidade onde Pissarro viveu por anos e pintou quase cada canto. Aqui, em 1874, famílias passeiam sob as árvores, no mesmo ano da primeira exposição impressionista.",
+        "artiste": "Camille Pissarro"
+      },
+      "de": {
+        "titre": "Der öffentliche Garten von Pontoise",
+        "texte": "zeigt die Stadt, in der Pissarro jahrelang lebte und fast jeden Winkel malte. Hier spazieren 1874 Familien unter den Bäumen, im Jahr der ersten Impressionisten-Ausstellung.",
+        "artiste": "Camille Pissarro"
+      },
+      "cs": {
+        "titre": "Veřejná zahrada v Pontoise",
+        "texte": "je město, kde Pissarro žil celá léta a namaloval téměř každý jeho kout. Tady se v roce 1874 procházejí rodiny pod stromy, ve stejném roce jako první výstava impresionistů.",
+        "artiste": "Camille Pissarro"
+      },
+      "tr": {
+        "titre": "Pontoise'daki Halk Bahçesi",
+        "texte": "Pissarro'nun yıllarca yaşadığı ve neredeyse her köşesini resmettiği kasabayı gösteriyor. Burada, 1874'te, aileler ağaçların altında geziniyor; ilk izlenimci serginin açıldığı yıl.",
+        "artiste": "Camille Pissarro"
+      },
+      "el": {
+        "titre": "Ο δημόσιος κήπος της Ποντουάζ",
+        "texte": "είναι η πόλη όπου ο Πισαρό έζησε χρόνια και ζωγράφισε σχεδόν κάθε γωνιά της. Εδώ, το 1874, οικογένειες περπατούν κάτω από τα δέντρα, τη χρονιά της πρώτης έκθεσης των ιμπρεσιονιστών.",
+        "artiste": "Καμίλ Πισαρό"
+      },
+      "hu": {
+        "titre": "A pontoise-i közkert",
+        "texte": "abban a városban készült, ahol Pissarro évekig élt, és szinte minden szegletét megfestette. 1874-ben családok sétálnak a fák alatt, az első impresszionista kiállítás évében.",
+        "artiste": "Camille Pissarro"
+      },
+      "sr": {
+        "titre": "Javni vrt u Pontoazu",
+        "texte": "prikazuje grad u kom je Pisaro živeo godinama i naslikao gotovo svaki njegov kutak. Ovde, 1874, porodice šetaju ispod drveća, iste godine kada je održana prva impresionistička izložba.",
+        "artiste": "Kamij Pisaro"
+      },
+      "hr": {
+        "titre": "Javni vrt u Pontoiseu",
+        "texte": "prikazuje grad u kojem je Pissarro živio godinama i naslikao gotovo svaki njegov kutak. Ovdje, 1874., obitelji šeću ispod drveća, iste godine kad je održana prva impresionistička izložba.",
+        "artiste": "Camille Pissarro"
+      },
+      "lv": {
+        "titre": "Pontuāzas publiskais dārzs",
+        "texte": "rāda pilsētu, kur Pisaro dzīvoja gadiem un uzgleznoja gandrīz katru tās stūri. Šeit 1874. gadā ģimenes pastaigājas zem kokiem, pirmās impresionistu izstādes gadā.",
+        "artiste": "Kamils Pisaro"
+      },
+      "ro": {
+        "titre": "Grădina publică din Pontoise",
+        "texte": "este orașul unde Pissarro a trăit ani de zile și i-a pictat aproape fiecare colț. Aici, în 1874, familiile se plimbă pe sub copaci, în anul primei expoziții impresioniste.",
+        "artiste": "Camille Pissarro"
       }
     },
     {
@@ -96,6 +356,71 @@
       "en": {
         "titre": "Madame Cézanne in the Conservatory",
         "texte": "sits among plants in the greenhouse of the family estate in Aix, in 1891. Cézanne left her hands and the background unfinished. Artura gives me one painting a day and the story behind it; this one stayed with me.",
+        "artiste": "Paul Cézanne"
+      },
+      "fr": {
+        "titre": "Madame Cézanne dans la serre",
+        "texte": "est assise parmi les plantes, dans la serre de la propriété familiale d'Aix, en 1891. Cézanne a laissé ses mains et le fond inachevés. Artura me donne un tableau par jour et l'histoire qui va avec ; celui-ci m'est resté.",
+        "artiste": "Paul Cézanne"
+      },
+      "es-419": {
+        "titre": "Madame Cézanne en el invernadero",
+        "texte": "está sentada entre plantas, en el invernadero de la finca familiar en Aix, en 1891. Cézanne dejó sus manos y el fondo sin terminar. Artura me da una pintura al día y la historia que la acompaña; esta se quedó conmigo.",
+        "artiste": "Paul Cézanne"
+      },
+      "it": {
+        "titre": "Madame Cézanne nella serra",
+        "texte": "siede tra le piante, nella serra della tenuta di famiglia ad Aix, nel 1891. Cézanne lasciò incompiuti le mani e lo sfondo. Artura mi regala un quadro al giorno e la storia che c'è dietro; questo mi è rimasto dentro.",
+        "artiste": "Paul Cézanne"
+      },
+      "pt-BR": {
+        "titre": "Madame Cézanne na estufa",
+        "texte": "está sentada entre plantas, na estufa da propriedade da família em Aix, em 1891. Cézanne deixou as mãos dela e o fundo inacabados. A Artura me dá uma pintura por dia e a história por trás dela; esta ficou comigo.",
+        "artiste": "Paul Cézanne"
+      },
+      "de": {
+        "titre": "Madame Cézanne im Gewächshaus",
+        "texte": "sitzt 1891 zwischen Pflanzen im Gewächshaus des Familienguts in Aix. Cézanne ließ ihre Hände und den Hintergrund unvollendet. Die App Artura schenkt mir jeden Tag ein Gemälde und die Geschichte dazu; dieses ist mir geblieben.",
+        "artiste": "Paul Cézanne"
+      },
+      "cs": {
+        "titre": "Madame Cézanne ve skleníku",
+        "texte": "sedí mezi rostlinami ve skleníku rodinného sídla v Aix, v roce 1891. Cézanne nechal její ruce a pozadí nedokončené. Aplikace Artura mi každý den dá jeden obraz a příběh za ním; tenhle ve mně zůstal.",
+        "artiste": "Paul Cézanne"
+      },
+      "tr": {
+        "titre": "Limonlukta Madame Cézanne",
+        "texte": "1891'de Aix'teki aile malikânesinin limonluğunda, bitkilerin arasında oturuyor. Cézanne ellerini ve arka planı bitirmeden bıraktı. Artura uygulaması bana her gün bir tablo ve arkasındaki hikâyeyi veriyor; bu tablo aklımda kaldı.",
+        "artiste": "Paul Cézanne"
+      },
+      "el": {
+        "titre": "Η κυρία Σεζάν στο θερμοκήπιο",
+        "texte": "κάθεται ανάμεσα στα φυτά, στο θερμοκήπιο του οικογενειακού κτήματος στην Αιξ, το 1891. Ο Σεζάν άφησε τα χέρια της και το φόντο ημιτελή. Η Artura μού δίνει έναν πίνακα τη μέρα και την ιστορία του· αυτός μου έμεινε.",
+        "artiste": "Πωλ Σεζάν"
+      },
+      "hu": {
+        "titre": "Madame Cézanne az üvegházban",
+        "texte": "növények között ül a család aix-i birtokának üvegházában, 1891-ben. Cézanne befejezetlenül hagyta a kezét és a hátteret. Az Artura app minden nap ad egy festményt és a mögötte álló történetet; ez megmaradt bennem.",
+        "artiste": "Paul Cézanne"
+      },
+      "sr": {
+        "titre": "Gospođa Sezan u stakleniku",
+        "texte": "sedi među biljkama u stakleniku porodičnog imanja u Eksu, 1891. Sezan je ostavio njene ruke i pozadinu nedovršenim. Aplikacija Artura mi svakog dana daje jednu sliku i priču iza nje; ova mi je ostala u sećanju.",
+        "artiste": "Pol Sezan"
+      },
+      "hr": {
+        "titre": "Gospođa Cézanne u stakleniku",
+        "texte": "sjedi među biljkama u stakleniku obiteljskog imanja u Aixu, 1891. Cézanne je ostavio njezine ruke i pozadinu nedovršenima. Aplikacija Artura svaki mi dan daje jednu sliku i priču iza nje; ova mi je ostala u sjećanju.",
+        "artiste": "Paul Cézanne"
+      },
+      "lv": {
+        "titre": "Sezāna kundze oranžērijā",
+        "texte": "sēž starp augiem ģimenes muižas oranžērijā Eksā 1891. gadā. Sezāns atstāja viņas rokas un fonu nepabeigtus. Lietotne Artura man katru dienu dod vienu gleznu un stāstu aiz tās; šī man palika prātā.",
+        "artiste": "Pols Sezāns"
+      },
+      "ro": {
+        "titre": "Doamna Cézanne în seră",
+        "texte": "stă printre plante, în sera proprietății familiei din Aix, în 1891. Cézanne i-a lăsat mâinile și fundalul neterminate. Aplicația Artura îmi dă o pictură pe zi și povestea din spatele ei; aceasta mi-a rămas în minte.",
         "artiste": "Paul Cézanne"
       }
     }

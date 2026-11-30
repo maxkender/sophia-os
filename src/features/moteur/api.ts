@@ -2888,7 +2888,7 @@ async function lireVuesParJour(du: string, au: string) {
 const TOP_POSTS_VEILLE = 15;
 
 /**
- * Les posts d'hier les plus vus. `applicationId` : seulement ceux qui promeuvent cette application (0886) ; sans
+ * Les posts d'hier les plus vus. `applicationId` : seulement ceux qui promeuvent cette application (0887) ; sans
  * lui, toutes applications confondues.
  */
 function lireTopPostsVeille(veille: string, applicationId?: string | null) {
@@ -2915,7 +2915,7 @@ function versPostsVeille(lignes: any[] | null | undefined): PilotageDashboard["p
   }));
 }
 
-/** Pilotage, « Top posts d'hier » d'UNE application (0886). */
+/** Pilotage, « Top posts d'hier » d'UNE application (0887). */
 export async function chargerTopPostsVeilleApplication(applicationId: string): Promise<PilotageDashboard["postsVeille"]> {
   const veille = ajouterJoursParisCalendaire(aujourdhuiParis(), -1);
   const { data, error } = await lireTopPostsVeille(veille, applicationId);
@@ -2924,7 +2924,7 @@ export async function chargerTopPostsVeilleApplication(applicationId: string): P
 }
 
 /**
- * Pilotage, « Vues par jour » d'UNE application (0886) : la même série que `vuesSerie`, limitée aux posts qui
+ * Pilotage, « Vues par jour » d'UNE application (0887) : la même série que `vuesSerie`, limitée aux posts qui
  * promeuvent cette application (`vues_par_jour_publication_app`).
  */
 export async function chargerVuesParJourApplication(applicationId: string): Promise<PilotageDashboard["vuesSerie"]> {

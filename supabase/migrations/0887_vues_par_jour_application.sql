@@ -1,4 +1,4 @@
--- 0886 (30/11, Max : « diviser le Top posts d'hier par application, pareil pour le Vues par jour ») : le graphique
+-- 0887 (30/11, Max : « diviser le Top posts d'hier par application, pareil pour le Vues par jour ») : le graphique
 -- « Vues par jour » du Pilotage, application par application.
 --
 -- `vues_par_jour_publication_app` a les mêmes colonnes et le même calcul que `vues_par_jour_publication` (0732), avec
@@ -8,7 +8,7 @@
 --
 -- security_invoker : la vue lit `passages` avec les droits de l'appelant (les admins du Pilotage).
 --
--- ✅ Appliquée le 2026-11-30 (MCP). Vérifié sur 5 jours : la somme des applications égale le total de 0732.
+-- ✅ Appliquée le 2026-11-30 (MCP). Enregistrée en base sous le nom « 0886_vues_par_jour_application » (renumérotée 0887 ensuite : 0886 a été pris par un autre PR). Vérifié sur 5 jours : la somme des applications égale le total de 0732.
 --
 -- Retour arrière : drop view public.vues_par_jour_publication_app.
 
@@ -42,7 +42,7 @@ select p.date_publication_prevue as jour,
  group by p.date_publication_prevue, p.application_id;
 
 comment on view public.vues_par_jour_publication_app is
-  'Pilotage (0886) : les vues par jour de publication de 0732, par application promue (passages.application_id).';
+  'Pilotage (0887) : les vues par jour de publication de 0732, par application promue (passages.application_id).';
 
 revoke all on public.vues_par_jour_publication_app from anon;
 grant select on public.vues_par_jour_publication_app to authenticated;

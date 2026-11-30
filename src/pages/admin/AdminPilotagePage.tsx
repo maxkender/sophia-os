@@ -131,7 +131,7 @@ function ListeComptes({ comptes, vide, suffixe }: {
 }
 
 /**
- * 0886 : « Toutes » ou une application, sur une carte du Pilotage. Chaque carte garde son choix. Rien à choisir avec
+ * 0887 : « Toutes » ou une application, sur une carte du Pilotage. Chaque carte garde son choix. Rien à choisir avec
  * une seule application : le sélecteur ne s'affiche pas.
  */
 function ChoixApplication({ valeur, onChange }: { valeur: string | null; onChange: (id: string | null) => void }) {

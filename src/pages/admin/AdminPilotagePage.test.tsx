@@ -131,7 +131,7 @@ describe("AdminPilotagePage", () => {
     expect(within(posts).getByRole("img", { name: "Unswipe" })).toBeInTheDocument();
   });
 
-  it("0886 : « Top posts d'hier » et « Vues par jour » se lisent application par application", async () => {
+  it("0887 : « Top posts d'hier » et « Vues par jour » se lisent application par application", async () => {
     await i18n.changeLanguage("fr");
     renderPage();
 

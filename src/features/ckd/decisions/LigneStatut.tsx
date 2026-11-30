@@ -44,7 +44,7 @@ export function StatutCompte({ e, x }: { e: EvaluationCompte; x?: ExtrasCompte }
   );
 }
 
-/** Les autres infos de l'OS sur ce posteur, en badges : Needs you, Disputes, To read ; pas de contrat ; contrat à vérifier. */
+/** Les autres infos de l'OS sur ce posteur, en badges : Problèmes, Disputes, To read ; pas de contrat ; contrat à vérifier. */
 export function BadgesPosteur({ e, x }: { e: EvaluationCompte; x?: ExtrasCompte }) {
   const { t } = useTranslation();
   if (!x) return null;
@@ -52,7 +52,7 @@ export function BadgesPosteur({ e, x }: { e: EvaluationCompte; x?: ExtrasCompte 
     <span className="mt-0.5 inline-flex flex-wrap gap-1">
       {x.sans_contrat && <Badge variant="error">{t(`${P}.badges.sansContrat`)}</Badge>}
       {e.contratAVerifier && <Badge variant="warning">{t(`${P}.badges.verifierContrat`)}</Badge>}
-      {x.needs_you_n > 0 && <Badge variant="secondary">Needs you · {x.needs_you_n}</Badge>}
+      {x.needs_you_n > 0 && <Badge variant="secondary">{t("auto.pages.needs.titre")} · {x.needs_you_n}</Badge>}
       {x.disputes_n > 0 && <Badge variant="error">Disputes · {x.disputes_n}</Badge>}
       {x.to_read_n > 0 && <Badge variant="secondary">To read · {x.to_read_n}</Badge>}
     </span>

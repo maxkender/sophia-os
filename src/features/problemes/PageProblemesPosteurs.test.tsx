@@ -83,7 +83,7 @@ describe("PageProblemesPosteurs (5/11 : le quotidien ; les décisions dans Weekl
     expect(screen.queryByTestId("onglet-samedi")).toBeNull();
     expect(screen.getByTestId("onglet-urgent").textContent).toContain("(1)");
     expect(screen.getByTestId("onglet-bots").textContent).toContain("(1)");
-    expect(screen.getByTestId("vers-weekly-decisions").textContent).toContain("Weekly decisions (3)");
+    expect(screen.getByTestId("vers-weekly-decisions").textContent).toContain("Décisions de la semaine (3)");
     expect(screen.queryByText("Test A")).toBeNull();
     expect(screen.queryByText("Test D")).toBeNull();
   });

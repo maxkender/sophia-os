@@ -22,11 +22,9 @@ import { PAGES_AUTO } from "@/features/auto/pages";
 
 /** Les pages de l'espace admin ouvertes au Head of Ops. */
 export const ROUTES_HO: readonly string[] = [
-  // Prompt 22 : Recruitment Automation, les 8 pages (Overview et Messages sent
-  // en lecture : interrupteurs et textes admin seulement, vérifiés en base).
+  // Prompt 22 : Recruitment Automation, les 25 pages de PAGES_AUTO (Vue d'ensemble et
+  // Messages envoyés en lecture : interrupteurs et textes admin seulement, vérifiés en base).
   ...PAGES_AUTO.map((p) => p.to),
-  // Bloc C (2/11) : l'ancienne page Needs you, gardée pendant le test de « Problems ».
-  "/admin/auto/needs-you-ancien",
   "/admin/calendrier", // Schedule
   "/admin/posters", // Posters
   "/admin/posts-links", // Posts & links (contestations, sorties de Disputes le 31/10)

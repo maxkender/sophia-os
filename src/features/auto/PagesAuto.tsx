@@ -1,3 +1,5 @@
+import { useTranslation } from "react-i18next";
+
 import { CarteUpwork } from "@/features/upwork/CarteUpwork";
 import { Interrupteurs } from "@/features/interrupteurs/Interrupteurs";
 import { Lien1000Card } from "@/features/moteur/Lien1000Card";
@@ -6,7 +8,6 @@ import { FreinsEnvoi } from "@/features/auto/FreinsEnvoi";
 import { CompteursHm } from "@/features/envoisMain/CompteursHm";
 import { CarteSante } from "@/features/frequences/Frequences";
 import { PageDisputes } from "@/features/disputes/PageDisputes";
-import { PageNeedsYou } from "@/features/needsYou/PageNeedsYou";
 import { BandeauCoherence } from "@/features/coherence/BandeauCoherence";
 import { SectionDoubles } from "@/features/doubles/SectionDoubles";
 import { PageProblemesClaire } from "@/features/problemes/PageProblemesClaire";
@@ -23,14 +24,13 @@ import { SuiviParrainage } from "@/features/parrainageEmail/Branches";
 import { BonusLundi } from "@/features/bonus/BonusLundi";
 import { PageBonus } from "@/features/bonus/PageBonus";
 import { AgentRuul, DernierImportRuul } from "@/features/ruul/AgentRuul";
-import { PagePaieRuul } from "@/features/ruul/PagePaieRuul";
 import { PageRapportKills } from "@/features/ckd/rapportKills/PageRapportKills";
 import { InjoignablesRuul } from "@/features/ruul/InjoignablesRuul";
 import { SuiviRuul } from "@/features/ruul/SuiviRuul";
 import { PlateformesPosteurs } from "@/features/ruul/PlateformesPosteurs";
 import { StatutsRuulApi } from "@/features/ruul/StatutsRuulApi";
 import { VueParcoursRuul } from "@/features/ruul/VueParcoursRuul";
-import { PageAjoutRuul, PageCandidatsRuul, PageCohortesRuul } from "@/features/ruul/PagesRuul";
+import { PageAjoutRuul, PageCandidatsRuul } from "@/features/ruul/PagesRuul";
 import { PageRetirerSlack } from "@/features/slackRetrait/PageRetirerSlack";
 import { ResumeNeedsYou } from "@/features/needsYou/ResumeNeedsYou";
 import { PageReponses } from "@/features/reponses/PageReponses";
@@ -46,28 +46,25 @@ import { PageLogs } from "./PageLogs";
 import { PageProblemes } from "./PageProblemes";
 import { PageRecruits } from "./PageRecruits";
 import { CarteWhatsApp } from "@/features/whatsapp/CarteWhatsApp";
-import { PretLundi } from "./pret/PretLundi";
-import { ContratsTest } from "./test/ContratsTest";
 import { PageUpworkAAjouter } from "@/features/upworkAjouter/PageUpworkAAjouter";
 
 /**
- * Prompt 22 : les 9 pages de « Recruitment Automation ». Chacune reprend la
- * page d'avant ; les parties suivantes du prompt les refondent une à une.
+ * Prompt 22 : les pages de « Recruitment Automation » (les 25 de PAGES_AUTO,
+ * plus « Règles des bots », admin seulement). Chacune reprend la page d'avant ;
+ * les parties suivantes du prompt les refondent une à une.
  */
 
 /**
- * Partie 3 : tout voir sur une page. Le grand interrupteur, le résumé de
- * Needs you (prompt 21, U6 : en haut), Switches, Health, Today, This week ;
- * puis le détail de la connexion Upwork et le lien à 1 000 abonnés (carte
- * Réglages, partie 1).
+ * Partie 3 : tout voir sur une page. Le grand interrupteur, les freins, le
+ * résumé des problèmes (prompt 21, U6 : en haut), les interrupteurs, la santé,
+ * aujourd'hui, cette semaine ; puis le détail de la connexion Upwork et le lien
+ * à 1 000 abonnés (carte Réglages, partie 1).
  */
 export function OverviewPage() {
   return (
     <PageAuto cle="overview">
       <GrandInterrupteur />
-      {/* Lundi 2/11 : tout est-il prêt pour lundi ? (vert / rouge, avec la page qui corrige) */}
-      <PretLundi />
-      {/* Prompt 25 MAJ : un type de message en pause (frein) se voit tout de suite, avec « Resume ». */}
+      {/* Prompt 25 MAJ : un type de message en pause (frein) se voit tout de suite, avec « Reprendre ». */}
       <FreinsEnvoi />
       <ResumeNeedsYou />
       <Interrupteurs />
@@ -78,8 +75,6 @@ export function OverviewPage() {
       <CompteursHm />
       <CarteAujourdhui />
       <CarteSemaine />
-      {/* Prompt 25 v4 : les contrats de test (admin). */}
-      <ContratsTest />
       <CarteUpwork />
       <Lien1000Card />
     </PageAuto>
@@ -106,24 +101,25 @@ export function CohortsPage() {
   );
 }
 
-/** 5/11 : Weekly decisions = LA page où Max décide : « À décider maintenant », puis jeudi, samedi, dimanche. */
+/** 5/11 : Décisions de la semaine = LA page où Max décide : « À décider maintenant », puis jeudi, samedi, dimanche. */
 export function DecisionsPage() {
+  const { t } = useTranslation();
   return (
     <PageAuto cle="decisions">
       <div className="space-y-6">
-        <SectionSure nom="Cohérence">
+        <SectionSure nom={t("auto.decisions.sections.coherence")}>
           <BandeauCoherence />
         </SectionSure>
-        {/* 21/11 (Max) : « À décider maintenant » est sur « Aujourd'hui » (le composant reste, rien n'est supprimé). */}
+        {/* 21/11 (Max) : « À décider maintenant » est sur « Aujourd'hui ». */}
         {/* 0564 : les bonus du lundi (Comment Masters, parrainages, bonus en une phrase), envoyés au clic. */}
-        <SectionSure nom="Bonus de lundi">
+        <SectionSure nom={t("auto.decisions.sections.bonus")}>
           <BonusLundi lienPage />
         </SectionSure>
-        <SectionSure nom="Weekly decisions">
+        <SectionSure nom={t("auto.pages.decisions.titre")}>
           <AdminCheckKillDoublePage />
         </SectionSure>
         {/* 0559 : Doubler = une proposition au posteur ; son suivi. */}
-        <SectionSure nom="2e comptes proposés">
+        <SectionSure nom={t("auto.decisions.sections.doubles")}>
           <SectionDoubles />
         </SectionSure>
       </div>
@@ -147,7 +143,7 @@ export function ReceivedPage() {
   );
 }
 
-/** Bloc C (2/11) : « Problems » remplace Needs you (même place dans le menu). */
+/** Bloc C (2/11) : « Problèmes » remplace Needs you (même place dans le menu). */
 export function NeedsYouPage() {
   return (
     <PageAuto cle="needs">
@@ -156,7 +152,10 @@ export function NeedsYouPage() {
   );
 }
 
-/** 13/11 (Max) : l'ancienne vue des cartes Problèmes (hors menu, dans Réglages › Anciennes pages). */
+/**
+ * 13/11 (Max) : l'ancienne vue des cartes Problèmes (hors menu, dans Réglages › Anciennes pages).
+ * Gardée : l'autonomie des bots, leurs actions à annuler, les problèmes fermés n'existent qu'ici.
+ */
 export function CartesProblemesPage() {
   return (
     <PageAuto cle="cartes">
@@ -165,20 +164,11 @@ export function CartesProblemesPage() {
   );
 }
 
-/** 3/11 : « Règles des bots » (feedback → règles lues par les bots), sous Problèmes dans le menu. */
+/** 3/11 : « Règles des bots » (feedback → règles lues par les bots), admin seulement, rangée dans Réglages. */
 export function ReglesBotsPage() {
   return (
-    <PageAuto cle="needs">
+    <PageAuto cle="regles_bots">
       <PageReglesBots />
-    </PageAuto>
-  );
-}
-
-/** L'ancienne page Needs you, hors menu, ouverte pendant les 2 jours de test. */
-export function NeedsYouAncienPage() {
-  return (
-    <PageAuto cle="needs">
-      <PageNeedsYou />
     </PageAuto>
   );
 }
@@ -212,15 +202,6 @@ export function RapportKillsPage() {
   return (
     <PageAuto cle="rapport_kills">
       <PageRapportKills />
-    </PageAuto>
-  );
-}
-
-/** 18/11 (Max) : la paie Ruul sur sa page (lot de la semaine, payés / pas prêts / exclus, historique). */
-export function PaieRuulPage() {
-  return (
-    <PageAuto cle="paie_ruul">
-      <PagePaieRuul />
     </PageAuto>
   );
 }
@@ -318,15 +299,6 @@ export function CandidatsRuulPage() {
   return (
     <PageAuto cle="candidats_ruul">
       <PageCandidatsRuul />
-    </PageAuto>
-  );
-}
-
-/** 9/11 (0577) : les cohortes des posteurs du site, étape par étape. */
-export function CohortesRuulPage() {
-  return (
-    <PageAuto cle="cohortes_ruul">
-      <PageCohortesRuul />
     </PageAuto>
   );
 }

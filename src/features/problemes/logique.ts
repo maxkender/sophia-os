@@ -183,12 +183,12 @@ export function gestes(p: Pick<Probleme, "categorie" | "poster_id" | "compte_id"
       break;
     case "offre_hm_incorrecte":
       break;
-    // L'accueil en erreur ou à relier, et « retirer de Slack » : l'ancienne page Needs you (pendant le test).
+    // L'accueil en erreur ou à relier : la page Posteurs (son bloc Accueil) ; « retirer de Slack » : sa page.
     case "accueil":
-      g.push({ type: "page", cle: "geste.accueil", vers: "/admin/auto/needs-you-ancien" });
+      g.push({ type: "page", cle: "geste.accueil", vers: "/admin/auto/recruits" });
       break;
     case "retirer_slack":
-      g.push({ type: "page", cle: "geste.retirerSlack", vers: "/admin/auto/needs-you-ancien" });
+      g.push({ type: "page", cle: "geste.retirerSlack", vers: "/admin/auto/retirer-slack" });
       break;
     default:
       if (s?.bloque) g.push({ type: "page", cle: "geste.fiche", vers: fiche });

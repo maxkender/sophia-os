@@ -5,6 +5,7 @@ import { useMutation, useQueryClient } from "@tanstack/react-query";
 import { useTranslation } from "react-i18next";
 import { ChevronLeft, ChevronRight, RefreshCw } from "lucide-react";
 
+import { EnteteMasquee } from "@/components/layout/enteteMasquee";
 import { Button } from "@/components/ui/button";
 import { useAuth } from "@/features/auth/AuthContext";
 import { aujourdhuiParis, semaineIso } from "@/features/moteur/cohortes";
@@ -33,6 +34,8 @@ const ONGLETS_PAIE = ["liste", "reglages", "zones"] as const;
 export function PagePaie({ apres }: { apres?: React.ReactNode }) {
   const { t } = useTranslation();
   const { role } = useAuth();
+  // Dans « Recruitment Automation », le titre est celui de la page (PageAuto) : pas de 2e h1.
+  const enteteMasquee = React.useContext(EnteteMasquee);
   const queryClient = useQueryClient();
   const [semaine, setSemaine] = React.useState(() => semaineAPayer(aujourdhuiParis()));
   const recalculer = useMutation({
@@ -74,9 +77,11 @@ export function PagePaie({ apres }: { apres?: React.ReactNode }) {
       ) : (
         <>
           <div>
-            <h1 className="text-lg font-semibold tracking-tight">
-              {t("paie.liste.titre", { numero: semaineIso(semaine), debut: semaine, fin })}
-            </h1>
+            {!enteteMasquee && (
+              <h1 className="text-lg font-semibold tracking-tight">
+                {t("paie.liste.titre", { numero: semaineIso(semaine), debut: semaine, fin })}
+              </h1>
+            )}
             <p className="text-sm text-muted-foreground">{t("paie.liste.sous")}</p>
           </div>
 

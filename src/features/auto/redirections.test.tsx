@@ -1,3 +1,6 @@
+import fs from "node:fs";
+import path from "node:path";
+
 import { render, screen } from "@testing-library/react";
 import { MemoryRouter, Route, Routes, useLocation } from "react-router-dom";
 import { describe, expect, it } from "vitest";
@@ -43,5 +46,25 @@ describe("prompt 22 : les anciennes adresses redirigent", () => {
 
   it("garde les paramètres de l'adresse", () => {
     expect(rendu("/admin/check-kill-double?onglet=samedi")).toBe("/admin/auto/decisions?onglet=samedi");
+  });
+});
+
+describe("30/11 (nettoyage, étape 1) : les pages en double redirigent vers la page actuelle", () => {
+  it.each([
+    ["/admin/auto/needs-you", "/admin/auto/problemes"],
+    ["/admin/auto/needs-you-ancien", "/admin/auto/problemes"],
+    ["/admin/auto/problemes-v2", "/admin/auto/problemes"],
+    ["/admin/auto/paie-ruul", "/admin/auto/payroll"],
+    ["/admin/auto/cohortes-ruul", "/admin/auto/ruul"],
+  ])("%s → %s", (de, vers) => {
+    expect(rendu(de)).toBe(vers);
+  });
+
+  it("le routeur n'a plus de page à ces adresses : seulement la redirection", () => {
+    const routeur = fs.readFileSync(path.join(process.cwd(), "src/app/router.tsx"), "utf8");
+    for (const ancienne of ["/admin/auto/needs-you-ancien", "/admin/auto/problemes-v2", "/admin/auto/paie-ruul", "/admin/auto/cohortes-ruul"]) {
+      expect(routeur).not.toContain(`path="${ancienne}"`);
+      expect(ANCIENNES_ADRESSES[ancienne]).toBeTruthy();
+    }
   });
 });

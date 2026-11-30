@@ -8,17 +8,15 @@ import { RelancesRuul } from "@/features/ruul/RelancesRuul";
 import { ANCIENNES_PAGES, cheminAuto } from "./pages";
 
 /**
- * 12/11 (OS clair) : « Réglages ». Les interrupteurs (Vue d'ensemble) et toutes les pages
- * sorties du menu, rangées ici avec leur phrase : rien n'est supprimé, les adresses restent.
+ * 12/11 (OS clair) : « Réglages ». Les relances Ruul et toutes les pages sorties du
+ * menu, rangées ici avec leur phrase (les interrupteurs sont dans Vue d'ensemble).
  */
 export function PageReglagesAuto() {
   const { t } = useTranslation();
   const { role } = useAuth();
+  // « Règles des bots » : admin seulement (hors de PAGES_AUTO, ouvertes au Head of Ops).
   const extras = role === "admin"
-    ? [
-      { to: "/admin/auto/regles-bots", titre: "Règles des bots (ancienne)", phrase: "Les règles des bots de la page Problèmes." },
-      { to: "/admin/auto/problemes-v2", titre: "Problèmes v2 (aperçu)", phrase: "L'aperçu de la page Problèmes en français." },
-    ]
+    ? [{ to: "/admin/auto/regles-bots", titre: t("auto.pages.regles_bots.titre"), phrase: t("auto.phrases.regles_bots") }]
     : [];
   const pages = [
     ...ANCIENNES_PAGES.map((c) => ({ to: cheminAuto(c), titre: t(`auto.pages.${c}.titre`), phrase: t(`auto.phrases.${c}`) })),
@@ -27,7 +25,7 @@ export function PageReglagesAuto() {
   return (
     <div className="space-y-3" data-testid="page-reglages-auto">
       <RelancesRuul />
-      <h2 className="text-sm font-semibold text-muted-foreground">Pages rangées ici (adresses et données gardées)</h2>
+      <h2 className="text-sm font-semibold text-muted-foreground">{t("auto.reglages.pagesRangees")}</h2>
       <div className="grid gap-2 sm:grid-cols-2">
         {pages.map((p) => (
           <Link key={p.to} to={p.to} className="block" data-testid="page-rangee">

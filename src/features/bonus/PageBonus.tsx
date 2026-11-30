@@ -2,6 +2,7 @@ import { useQuery } from "@tanstack/react-query";
 
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
 import { ErreurChargement } from "@/components/ui/etats";
+import { Table, TBody, TCell, TH, THead, TRow } from "@/components/ui/tableau";
 
 import { lireHistoriqueBonus } from "./api";
 import { BonusLundi } from "./BonusLundi";
@@ -40,25 +41,25 @@ function HistoriqueBonus() {
       </CardHeader>
       <CardContent className="overflow-x-auto">
         {q.data.length === 0 ? <p className="text-sm text-muted-foreground">Aucun bonus envoyé pour l'instant.</p> : (
-          <table className="w-full text-sm">
-            <thead>
-              <tr className="border-b text-left text-xs text-muted-foreground">
-                {["Date", "Type", "Nom", "Détail", "Montant", "Statut"].map((h) => <th key={h} className="py-2 pr-3">{h}</th>)}
-              </tr>
-            </thead>
-            <tbody>
+          <Table>
+            <THead>
+              <TRow>
+                {["Date", "Type", "Nom", "Détail", "Montant", "Statut"].map((h) => <TH key={h}>{h}</TH>)}
+              </TRow>
+            </THead>
+            <TBody>
               {q.data.map((b) => (
-                <tr key={b.id} className="border-b border-border/40 align-top">
-                  <td className="py-1.5 pr-3 text-xs">{new Date(b.paye_at ?? b.envoi_at ?? b.lundi).toLocaleDateString("fr-FR", { timeZone: "Europe/Paris" })}</td>
-                  <td className="py-1.5 pr-3 text-xs">{LIBELLE_TYPE[b.type] ?? b.type}</td>
-                  <td className="py-1.5 pr-3 font-medium">{b.nom}</td>
-                  <td className="py-1.5 pr-3 text-xs">{b.detail}{b.erreur ? <span className="block text-destructive">{b.erreur}</span> : null}</td>
-                  <td className="py-1.5 pr-3">{Number(b.montant).toFixed(2)} $</td>
-                  <td className="py-1.5 pr-3 text-xs">{b.statut === "paye" ? "Payé" : "Échec"}</td>
-                </tr>
+                <TRow key={b.id} className="align-top">
+                  <TCell className="text-xs">{new Date(b.paye_at ?? b.envoi_at ?? b.lundi).toLocaleDateString("fr-FR", { timeZone: "Europe/Paris" })}</TCell>
+                  <TCell className="text-xs">{LIBELLE_TYPE[b.type] ?? b.type}</TCell>
+                  <TCell className="font-medium">{b.nom}</TCell>
+                  <TCell className="text-xs">{b.detail}{b.erreur ? <span className="block text-destructive">{b.erreur}</span> : null}</TCell>
+                  <TCell>{Number(b.montant).toFixed(2)} $</TCell>
+                  <TCell className="text-xs">{b.statut === "paye" ? "Payé" : "Échec"}</TCell>
+                </TRow>
               ))}
-            </tbody>
-          </table>
+            </TBody>
+          </Table>
         )}
       </CardContent>
     </Card>

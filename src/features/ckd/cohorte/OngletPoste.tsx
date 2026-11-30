@@ -7,6 +7,7 @@ import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardDescription, CardHeader, CardTitle, EmptyState } from "@/components/ui/card";
 import { StatGroup, StatTile } from "@/components/ui/stat";
 import { Chargement } from "@/components/ui/etats";
+import { Table, TBody, TCell, TH, THead, TRow } from "@/components/ui/tableau";
 import type { ActionCkd, ControleCkd, PersonneCkd, PropositionCkd, TypeControle } from "@/features/ckd/api";
 import { boutonDeLaDecision } from "@/features/ckd/logique";
 import { aujourdhuiParis } from "@/features/moteur/cohortes";
@@ -33,8 +34,6 @@ import {
   retardsDuJour,
 } from "./logique";
 
-const TH = "pb-2 pr-3 text-left text-[11px] font-medium uppercase tracking-wide text-muted-foreground last:pr-0";
-const TD = "py-2 pr-3 align-middle last:pr-0";
 
 /** La pastille de chaque action, comme dans le suivi global. */
 const POINT_ACTION: Record<ActionCkd, string> = {
@@ -338,30 +337,30 @@ export function OngletPoste({
             </div>
           </div>
           <div className="overflow-x-auto">
-            <table className="w-full min-w-[960px] border-collapse text-sm">
-              <thead>
-                <tr className="border-b">
-                  <th className={TH}>{t("ckd.cohorte.colonnes.compte")}</th>
+            <Table className="min-w-[960px]">
+              <THead>
+                <TRow>
+                  <TH>{t("ckd.cohorte.colonnes.compte")}</TH>
                   {jours.slice(0, 5).map((j) => (
-                    <th key={j} className={cn(TH, "text-center", j === jourSel && "text-foreground")}>
+                    <TH key={j} className={cn("text-center", j === jourSel && "text-foreground")}>
                       {date(j, { weekday: "short", day: "numeric" })}
-                    </th>
+                    </TH>
                   ))}
-                  <th className={cn(TH, "text-right")}>{t("ckd.cohorte.colonnes.publies")}</th>
-                  <th className={cn(TH, "text-right")}>{t("ckd.cohorte.colonnes.mediane")}</th>
-                  <th className={TH}>{t("ckd.cohorte.colonnes.signal")}</th>
-                </tr>
-              </thead>
-              <tbody>
+                  <TH className={cn("text-right")}>{t("ckd.cohorte.colonnes.publies")}</TH>
+                  <TH className={cn("text-right")}>{t("ckd.cohorte.colonnes.mediane")}</TH>
+                  <TH>{t("ckd.cohorte.colonnes.signal")}</TH>
+                </TRow>
+              </THead>
+              <TBody>
                 {visibles.map(({ compte: c, bilan: b, props: pr }) => {
                   const hm = c.hm_id ? personnes.get(c.hm_id) : undefined;
                   return (
-                    <tr key={c.compte_id} className="border-b border-border/40" data-testid={`ligne-poste-${c.handle}`}>
-                      <td className={TD}>
+                    <TRow key={c.compte_id} data-testid={`ligne-poste-${c.handle}`}>
+                      <TCell>
                         <CelluleCompte compte={c} poster={personnes.get(c.poster_id)} hm={hm} />
-                      </td>
+                      </TCell>
                       {jours.slice(0, 5).map((j) => (
-                        <td key={j} className={cn(TD, "text-center", j === jourSel && "bg-info/6")}>
+                        <TCell key={j} className={cn("text-center", j === jourSel && "bg-info/6")}>
                           <span className="inline-flex gap-1">
                             {c.posts
                               .filter((p) => p.jour === j)
@@ -380,20 +379,20 @@ export function OngletPoste({
                                 );
                               })}
                           </span>
-                        </td>
+                        </TCell>
                       ))}
-                      <td className={cn(TD, "text-right font-medium tabular-nums", b.manques > 0 && "text-warning-foreground")}>
+                      <TCell className={cn("text-right font-medium tabular-nums", b.manques> 0 && "text-warning-foreground")}>
                         {b.publies}/{b.prevus}
-                      </td>
-                      <td className={cn(TD, "text-right tabular-nums")}>{b.mediane !== null ? nombre(b.mediane) : "—"}</td>
-                      <td className={TD}>
+                      </TCell>
+                      <TCell className={cn("text-right tabular-nums")}>{b.mediane !== null ? nombre(b.mediane) : "—"}</TCell>
+                      <TCell>
                         <Signal props={pr} />
-                      </td>
-                    </tr>
+                      </TCell>
+                    </TRow>
                   );
                 })}
-              </tbody>
-            </table>
+              </TBody>
+            </Table>
             {visibles.length === 0 && <p className="py-4 text-sm text-muted-foreground">{t("ckd.cohorte.videFiltre")}</p>}
           </div>
         </CardContent>

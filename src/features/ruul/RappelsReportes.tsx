@@ -6,6 +6,7 @@ import { useQuery } from "@tanstack/react-query";
 
 import { Card } from "@/components/ui/card";
 import { MICRO_LABEL } from "@/components/ui/micro-label";
+import { Table, TBody, TCell, TH, THead, TRow } from "@/components/ui/tableau";
 import { supabase } from "@/lib/supabase/client";
 
 export interface RappelReporte {
@@ -38,32 +39,32 @@ export function RappelsReportes({ semaine }: { semaine: string }) {
     <section className="space-y-2" data-testid="rappels-reportes">
       <p className={MICRO_LABEL}>Rappels aux reportés · {q.data.length}</p>
       <Card className="overflow-x-auto p-0">
-        <table className="w-full text-sm">
-          <thead>
-            <tr className="border-b text-left text-xs text-muted-foreground">
-              <th className="px-3 py-2 font-medium">Posteur</th>
-              <th className="px-3 py-2 font-medium">Statut Ruul</th>
-              <th className="px-3 py-2 font-medium">Montant</th>
-              <th className="px-3 py-2 font-medium">Canaux</th>
-              <th className="px-3 py-2 font-medium">Envoyé</th>
-            </tr>
-          </thead>
-          <tbody>
+        <Table>
+          <THead>
+            <TRow>
+              <TH>Posteur</TH>
+              <TH>Statut Ruul</TH>
+              <TH>Montant</TH>
+              <TH>Canaux</TH>
+              <TH>Envoyé</TH>
+            </TRow>
+          </THead>
+          <TBody>
             {q.data.map((r, i) => (
-              <tr key={`${r.poster_id}-${i}`} className="border-b last:border-0">
-                <td className="px-3 py-2">{r.nom || "?"}</td>
-                <td className="px-3 py-2">{r.pret ? "READY ✅" : r.statut_ruul}</td>
-                <td className="px-3 py-2 tabular-nums">{r.montant != null ? `${r.montant} $` : "—"}</td>
-                <td className="px-3 py-2">
+              <TRow key={`${r.poster_id}-${i}`}>
+                <TCell>{r.nom || "?"}</TCell>
+                <TCell>{r.pret ? "READY ✅" : r.statut_ruul}</TCell>
+                <TCell className="tabular-nums">{r.montant != null ? `${r.montant} $` : "—"}</TCell>
+                <TCell>
                   {(r.canaux ?? []).map((c) => LIBELLE_CANAL[c] ?? c).join(" · ") || "—"}
                   {r.email && <span className="ml-1 text-xs text-muted-foreground">({r.email})</span>}
                   {r.erreur && <span className="block text-xs text-destructive">{r.erreur}</span>}
-                </td>
-                <td className="px-3 py-2 text-xs text-muted-foreground">{quand(r.envoye_at)}</td>
-              </tr>
+                </TCell>
+                <TCell className="text-xs text-muted-foreground">{quand(r.envoye_at)}</TCell>
+              </TRow>
             ))}
-          </tbody>
-        </table>
+          </TBody>
+        </Table>
       </Card>
     </section>
   );

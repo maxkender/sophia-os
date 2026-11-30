@@ -4,6 +4,7 @@ import * as React from "react";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
 import { Chargement, ErreurChargement } from "@/components/ui/etats";
+import { Table, TBody, TCell, TH, THead, TRow } from "@/components/ui/tableau";
 
 import { desactiver, lireEtat, lireListe, retirer, verifier, type EtatSlack, type PersonneSlack } from "./api";
 import { dateArret, etatCanaux, resume } from "./logique";
@@ -80,18 +81,18 @@ export function PageRetirerSlack() {
             <CardDescription>Une personne disparaît de la liste dès que son compte Slack est désactivé.</CardDescription>
           </CardHeader>
           <CardContent className="overflow-x-auto">
-            <table className="w-full text-sm">
-              <thead>
-                <tr className="border-b text-left text-xs text-muted-foreground">
-                  {["Nom", "Raison", "Arrêt", "Canaux", "Profil Slack", ""].map((h) => <th key={h} className="py-2 pr-3">{h}</th>)}
-                </tr>
-              </thead>
-              <tbody>
+            <Table>
+              <THead>
+                <TRow>
+                  {["Nom", "Raison", "Arrêt", "Canaux", "Profil Slack", ""].map((h) => <TH key={h}>{h}</TH>)}
+                </TRow>
+              </THead>
+              <TBody>
                 {personnes.map((p) => (
                   <Ligne key={p.poster_id} p={p} occupe={occupe} peutRetirer={peutRetirer} peutDesactiver={peutDesactiver} agir={agir} />
                 ))}
-              </tbody>
-            </table>
+              </TBody>
+            </Table>
           </CardContent>
         </Card>
       ) : null}
@@ -125,13 +126,13 @@ function Ligne({ p, occupe, peutRetirer, peutDesactiver, agir }: {
   const canaux = etatCanaux(p);
   const libre = occupe === null;
   return (
-    <tr className="border-b border-border/40 align-top" data-testid="retirer-slack-ligne">
-      <td className="py-2 pr-3 font-medium">{p.nom}</td>
-      <td className="py-2 pr-3">{p.raison ?? "—"}</td>
-      <td className="py-2 pr-3">{dateArret(p)}</td>
-      <td className={`py-2 pr-3 text-xs ${canaux.ton === "erreur" ? "text-destructive" : canaux.ton === "ok" ? "text-success-foreground" : "text-muted-foreground"}`}>{canaux.texte}</td>
-      <td className="py-2 pr-3"><a href={p.lien_slack} target="_blank" rel="noreferrer" className="text-xs underline">Ouvrir le profil</a></td>
-      <td className="py-2 pr-0">
+    <TRow className="align-top" data-testid="retirer-slack-ligne">
+      <TCell className="font-medium">{p.nom}</TCell>
+      <TCell>{p.raison ?? "—"}</TCell>
+      <TCell>{dateArret(p)}</TCell>
+      <TCell className={`py-2 pr-3 text-xs ${canaux.ton === "erreur" ? "text-destructive" : canaux.ton === "ok" ? "text-success-foreground" : "text-muted-foreground"}`}>{canaux.texte}</TCell>
+      <TCell><a href={p.lien_slack} target="_blank" rel="noreferrer" className="text-xs underline">Ouvrir le profil</a></TCell>
+      <TCell>
         <div className="flex flex-wrap justify-end gap-1.5">
           {!p.canaux_retires_at ? (
             <Button size="xs" variant="outline" disabled={!libre || !peutRetirer} onClick={() => agir(`r:${p.poster_id}`, async () => {
@@ -160,7 +161,7 @@ function Ligne({ p, occupe, peutRetirer, peutDesactiver, agir }: {
             </>
           )}
         </div>
-      </td>
-    </tr>
+      </TCell>
+    </TRow>
   );
 }

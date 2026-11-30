@@ -3,6 +3,7 @@ import * as React from "react";
 
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
 import { Chargement, ErreurChargement } from "@/components/ui/etats";
+import { Table, TBody, TCell, TH, THead, TRow } from "@/components/ui/tableau";
 
 import { changerPaysParrainage, inviterAmi, lireMonParrainage, lirePaysParrainage, lireSuiviParrainage, nomPays } from "./api";
 import { BlocParrainer } from "./BlocParrainer";
@@ -76,29 +77,29 @@ export function SuiviParrainage() {
         <CardHeader><CardTitle>Par pays et par semaine</CardTitle></CardHeader>
         <CardContent className="overflow-x-auto">
           {lignes.length === 0 ? <p className="text-sm text-muted-foreground">Aucun ami invité pour l'instant.</p> : (
-            <table className="w-full text-sm">
-              <thead>
-                <tr className="border-b text-left text-xs text-muted-foreground">
-                  {["Semaine", "Pays", "Amis", "Emails envoyés", "Ouverts", "Cliqués", "Candidatures", "Actifs", "Bonus payés", "Coût / recrue"].map((h) => <th key={h} className="py-2 pr-3">{h}</th>)}
-                </tr>
-              </thead>
-              <tbody>
+            <Table>
+              <THead>
+                <TRow>
+                  {["Semaine", "Pays", "Amis", "Emails envoyés", "Ouverts", "Cliqués", "Candidatures", "Actifs", "Bonus payés", "Coût / recrue"].map((h) => <TH key={h}>{h}</TH>)}
+                </TRow>
+              </THead>
+              <TBody>
                 {lignes.map((l) => (
-                  <tr key={`${l.semaine}-${l.pays}`} className="border-b border-border/40">
-                    <td className="py-1.5 pr-3">{l.semaine.slice(8, 10)}/{l.semaine.slice(5, 7)}</td>
-                    <td className="py-1.5 pr-3">{nomPays(l.pays, "fr")}</td>
-                    <td className="py-1.5 pr-3">{l.invites}</td>
-                    <td className="py-1.5 pr-3">{l.emails}</td>
-                    <td className="py-1.5 pr-3">{l.ouverts}</td>
-                    <td className="py-1.5 pr-3">{l.cliques}</td>
-                    <td className="py-1.5 pr-3">{l.candidatures}</td>
-                    <td className="py-1.5 pr-3">{l.actifs}</td>
-                    <td className="py-1.5 pr-3">{l.bonus_payes}</td>
-                    <td className="py-1.5 pr-3">{l.cout_par_recrue !== null ? `${l.cout_par_recrue} $` : "—"}</td>
-                  </tr>
+                  <TRow key={`${l.semaine}-${l.pays}`}>
+                    <TCell>{l.semaine.slice(8, 10)}/{l.semaine.slice(5, 7)}</TCell>
+                    <TCell>{nomPays(l.pays, "fr")}</TCell>
+                    <TCell>{l.invites}</TCell>
+                    <TCell>{l.emails}</TCell>
+                    <TCell>{l.ouverts}</TCell>
+                    <TCell>{l.cliques}</TCell>
+                    <TCell>{l.candidatures}</TCell>
+                    <TCell>{l.actifs}</TCell>
+                    <TCell>{l.bonus_payes}</TCell>
+                    <TCell>{l.cout_par_recrue !== null ? `${l.cout_par_recrue} $` : "—"}</TCell>
+                  </TRow>
                 ))}
-              </tbody>
-            </table>
+              </TBody>
+            </Table>
           )}
         </CardContent>
       </Card>

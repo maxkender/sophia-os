@@ -12,6 +12,7 @@ import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
 import { ErreurChargement } from "@/components/ui/etats";
+import { Table, TBody, TCell, TRow } from "@/components/ui/tableau";
 import { useAuth } from "@/features/auth/AuthContext";
 import { cn } from "@/lib/utils";
 
@@ -98,25 +99,25 @@ export function PlanPaie({ plan = "W47" }: { plan?: string }) {
                 )}
               </div>
               <div className="overflow-x-auto rounded-md border">
-                <table className="w-full text-xs">
-                  <tbody>
+                <Table className="text-xs">
+                  <TBody>
                     {ls.map((l) => {
                       const peut = !!relu.data && executable(l);
                       return (
-                        <tr key={l.id} className="border-b last:border-0">
-                          <td className="w-6 px-2 py-1">
+                        <TRow key={l.id}>
+                          <TCell className="w-6">
                             {g.bouton && <input type="checkbox" aria-label={`Cocher ${l.posteur}`} disabled={!peut} checked={coches.has(l.id)} onChange={() => basculer(l.id)} />}
-                          </td>
-                          <td className="px-2 py-1 font-medium">{l.posteur}</td>
-                          <td className="px-2 py-1 text-muted-foreground">{l.contrat_id}{l.jalon_id ? ` · #${l.jalon_id}` : ""}</td>
-                          <td className="px-2 py-1"><EtatLigne l={l} /></td>
-                          <td className="px-2 py-1"><Badge variant="outline">{LIBELLE_STATUT[l.statut] ?? l.statut}</Badge></td>
-                          <td className="px-2 py-1 text-muted-foreground">{l.resultat ?? l.note ?? ""}</td>
-                        </tr>
+                          </TCell>
+                          <TCell className="font-medium">{l.posteur}</TCell>
+                          <TCell className="text-muted-foreground">{l.contrat_id}{l.jalon_id ? ` · #${l.jalon_id}` : ""}</TCell>
+                          <TCell><EtatLigne l={l} /></TCell>
+                          <TCell><Badge variant="outline">{LIBELLE_STATUT[l.statut] ?? l.statut}</Badge></TCell>
+                          <TCell className="text-muted-foreground">{l.resultat ?? l.note ?? ""}</TCell>
+                        </TRow>
                       );
                     })}
-                  </tbody>
-                </table>
+                  </TBody>
+                </Table>
               </div>
             </div>
           );
@@ -178,19 +179,19 @@ function ContratsOuverts() {
       <p className="text-muted-foreground text-xs">Lecture seule, d'après le cache Upwork (date de lecture par contrat) : à relire chez Upwork avant toute action. L'OS n'y touche pas.</p>
       {ouvert && (
         <div className="max-h-96 overflow-auto rounded-md border">
-          <table className="w-full text-xs">
-            <tbody>
+          <Table className="text-xs">
+            <TBody>
               {q.data.map((c) => (
-                <tr key={c.contrat_id} className="border-b align-top last:border-0">
-                  <td className="px-2 py-1">{c.contrat_id}</td>
-                  <td className="px-2 py-1">{c.freelancer ?? "?"}</td>
-                  <td className="px-2 py-1">{c.jalons.map((j) => `${j.nom} ${j.montant} $ #${j.id}`).join(" · ") || "—"}</td>
-                  <td className="px-2 py-1 text-right font-medium">{c.total} $</td>
-                  <td className="px-2 py-1 text-muted-foreground">{c.cache_lu_at ? c.cache_lu_at.slice(0, 10) : "jamais lu"}</td>
-                </tr>
+                <TRow key={c.contrat_id} className="align-top">
+                  <TCell>{c.contrat_id}</TCell>
+                  <TCell>{c.freelancer ?? "?"}</TCell>
+                  <TCell>{c.jalons.map((j) => `${j.nom} ${j.montant} $ #${j.id}`).join(" · ") || "—"}</TCell>
+                  <TCell className="text-right font-medium">{c.total} $</TCell>
+                  <TCell className="text-muted-foreground">{c.cache_lu_at ? c.cache_lu_at.slice(0, 10) : "jamais lu"}</TCell>
+                </TRow>
               ))}
-            </tbody>
-          </table>
+            </TBody>
+          </Table>
         </div>
       )}
     </div>

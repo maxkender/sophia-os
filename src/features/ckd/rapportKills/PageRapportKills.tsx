@@ -10,6 +10,7 @@ import * as React from "react";
 import { Button } from "@/components/ui/button";
 import { MICRO_LABEL } from "@/components/ui/micro-label";
 import { ErreurChargement } from "@/components/ui/etats";
+import { Table, TBody, TCell, TH, THead, TRow } from "@/components/ui/tableau";
 import { invoke } from "@/features/moteur/api";
 import { supabase } from "@/lib/supabase/client";
 import { cn } from "@/lib/utils";
@@ -119,13 +120,13 @@ function Bloc({ titre, alerte, children }: { titre: string; alerte?: boolean; ch
 function Repartition({ titre, lignes }: { titre: string; lignes: { cle: string; c: number; p: number }[] }) {
   return (
     <Bloc titre={titre}>
-      <table className="w-full text-sm">
-        <thead><tr className="text-left"><th className={cn(MICRO_LABEL, "px-4 py-1.5 font-medium")}> </th><th className={cn(MICRO_LABEL, "px-4 py-1.5 text-right font-medium")}>Posteurs</th><th className={cn(MICRO_LABEL, "px-4 py-1.5 text-right font-medium")}>Comptes (2 comptes)</th></tr></thead>
-        <tbody className="divide-y">
-          {lignes.map((l) => <tr key={l.cle}><td className="px-4 py-1.5">{l.cle}</td><td className="px-4 py-1.5 text-right tabular-nums">{l.c}</td><td className="px-4 py-1.5 text-right tabular-nums">{l.p || "—"}</td></tr>)}
-          {!lignes.length && <tr><td colSpan={3} className="px-4 py-3 text-center text-xs text-muted-foreground">Aucun kill ce samedi.</td></tr>}
-        </tbody>
-      </table>
+      <Table>
+        <THead><TRow><TH className={cn(MICRO_LABEL, "px-4 py-1.5 font-medium")}> </TH><TH className={cn(MICRO_LABEL, "px-4 py-1.5 text-right font-medium")}>Posteurs</TH><TH className={cn(MICRO_LABEL, "px-4 py-1.5 text-right font-medium")}>Comptes (2 comptes)</TH></TRow></THead>
+        <TBody className="divide-y">
+          {lignes.map((l) => <TRow key={l.cle}><TCell>{l.cle}</TCell><TCell className="text-right tabular-nums">{l.c}</TCell><TCell className="text-right tabular-nums">{l.p || "—"}</TCell></TRow>)}
+          {!lignes.length && <TRow><TCell colSpan={3} className="text-center text-xs text-muted-foreground">Aucun kill ce samedi.</TCell></TRow>}
+        </TBody>
+      </Table>
     </Bloc>
   );
 }

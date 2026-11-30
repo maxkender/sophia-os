@@ -6,6 +6,7 @@ import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
 import { ErreurChargement } from "@/components/ui/etats";
+import { Table, TBody, TCell, TH, THead, TRow } from "@/components/ui/tableau";
 import { conversationDe, useConversations } from "@/features/upwork/conversation";
 import { LienConversation } from "@/features/upwork/LienConversation";
 
@@ -18,7 +19,7 @@ import {
   lireContratsSansPosteur,
   relireContratsSansPosteur,
 } from "./samediExhaustif";
-import { TD, TH } from "./TableauComptes";
+import { TD } from "./TableauComptes";
 
 const P = "autoOnglets.decisions.liste.samedi";
 
@@ -104,30 +105,29 @@ export function ContratsSansPosteur({ admin }: { admin: boolean }) {
             {(relire.error || fermer.error) && <span className="text-xs text-destructive">{((relire.error ?? fermer.error) as Error).message}</span>}
           </div>
         )}
-        <div className="overflow-x-auto">
-          <table className="w-full border-collapse text-xs">
-            <thead>
-              <tr className="border-b">
-                <th className={TH}>{t(`${P}.sansPosteur.colonnes.nom`)}</th>
-                <th className={TH}>{t(`${P}.sansPosteur.colonnes.debut`)}</th>
-                <th className={TH}>{t(`${P}.sansPosteur.colonnes.message`)}</th>
-                <th className={TH}>{t(`${P}.sansPosteur.colonnes.finance`)}</th>
-                <th className={TH}>{t(`${P}.sansPosteur.colonnes.proposition`)}</th>
-                <th className={TH} />
-              </tr>
-            </thead>
-            <tbody>
+          <Table className="text-xs">
+            <THead>
+              <TRow>
+                <TH>{t(`${P}.sansPosteur.colonnes.nom`)}</TH>
+                <TH>{t(`${P}.sansPosteur.colonnes.debut`)}</TH>
+                <TH>{t(`${P}.sansPosteur.colonnes.message`)}</TH>
+                <TH>{t(`${P}.sansPosteur.colonnes.finance`)}</TH>
+                <TH>{t(`${P}.sansPosteur.colonnes.proposition`)}</TH>
+                <TH  />
+              </TRow>
+            </THead>
+            <TBody>
               {liste.map((c) => (
-                <tr key={c.contrat_id} className="border-b border-border/40" data-contrat={c.contrat_id}>
-                  <td className={TD}>
+                <TRow key={c.contrat_id} data-contrat={c.contrat_id}>
+                  <TCell className={TD}>
                     <a className="font-medium underline" href={`https://www.upwork.com/nx/wm/workroom/${c.contrat_id}/overview`} target="_blank" rel="noreferrer">
                       {c.nom ?? c.contrat_id}
                     </a>
                     <p className="text-muted-foreground">{c.titre ?? "—"}</p>
                     <LienConversation c={conversationDe(conv.data, { contrat: c.contrat_id })} />
-                  </td>
-                  <td className={`${TD} whitespace-nowrap`}>{date(c.debut_at)}</td>
-                  <td className={`${TD} max-w-72`}>
+                  </TCell>
+                  <TCell className={`${TD} whitespace-nowrap`}>{date(c.debut_at)}</TCell>
+                  <TCell className={`${TD} max-w-72`}>
                     {c.dernier_message?.texte ? (
                       <>
                         <span className="text-muted-foreground">
@@ -138,8 +138,8 @@ export function ContratsSansPosteur({ admin }: { admin: boolean }) {
                     ) : (
                       <span className="text-muted-foreground">{c.salon_lu_at ? t(`${P}.sansPosteur.aucunMessage`) : t(`${P}.sansPosteur.pasLu`)}</span>
                     )}
-                  </td>
-                  <td className={TD}>
+                  </TCell>
+                  <TCell className={TD}>
                     {!c.jalons_lus_at ? (
                       <span className="text-muted-foreground">{t(`${P}.sansPosteur.pasLu`)}</span>
                     ) : c.finances.length ? (
@@ -147,14 +147,14 @@ export function ContratsSansPosteur({ admin }: { admin: boolean }) {
                     ) : (
                       <span className="text-muted-foreground">{t(`${P}.sansPosteur.rienFinance`)}</span>
                     )}
-                  </td>
-                  <td className={TD}>
+                  </TCell>
+                  <TCell className={TD}>
                     <Badge variant={c.proposition === "ancien" ? "error" : c.proposition === "hm" ? "secondary" : "info"} data-proposition={c.proposition}>
                       {t(`${P}.sansPosteur.propositions.${c.proposition}`)}
                     </Badge>
                     <p className="mt-0.5 text-muted-foreground">{c.raison}</p>
-                  </td>
-                  <td className={TD}>
+                  </TCell>
+                  <TCell className={TD}>
                     {admin && c.proposition === "ancien" && (
                       <Button
                         size="sm"
@@ -167,12 +167,11 @@ export function ContratsSansPosteur({ admin }: { admin: boolean }) {
                         {t(`${P}.sansPosteur.fermer`)}
                       </Button>
                     )}
-                  </td>
-                </tr>
+                  </TCell>
+                </TRow>
               ))}
-            </tbody>
-          </table>
-        </div>
+            </TBody>
+          </Table>
       </CardContent>
     </Card>
   );
@@ -189,33 +188,31 @@ export function ResultatSimulation({ lignes, autres }: { lignes: LigneSimulation
       </CardHeader>
       <CardContent className="space-y-2 text-sm">
         {lignes.length > 0 && (
-          <div className="overflow-x-auto">
-            <table className="w-full border-collapse text-xs">
-              <thead>
-                <tr className="border-b">
-                  <th className={TH}>{t(`${P}.simulation.colonnes.posteur`)}</th>
-                  <th className={TH}>{t(`${P}.simulation.colonnes.desactivation`)}</th>
-                  <th className={TH}>{t(`${P}.simulation.colonnes.slack`)}</th>
-                  <th className={TH}>{t(`${P}.simulation.colonnes.fermeture`)}</th>
-                  <th className={TH}>{t(`${P}.simulation.colonnes.remboursement`)}</th>
-                </tr>
-              </thead>
-              <tbody>
+            <Table className="text-xs">
+              <THead>
+                <TRow>
+                  <TH>{t(`${P}.simulation.colonnes.posteur`)}</TH>
+                  <TH>{t(`${P}.simulation.colonnes.desactivation`)}</TH>
+                  <TH>{t(`${P}.simulation.colonnes.slack`)}</TH>
+                  <TH>{t(`${P}.simulation.colonnes.fermeture`)}</TH>
+                  <TH>{t(`${P}.simulation.colonnes.remboursement`)}</TH>
+                </TRow>
+              </THead>
+              <TBody>
                 {lignes.map((l) => (
-                  <tr key={l.poster_id} className="border-b border-border/40" data-simulation={l.poster_id}>
-                    <td className={TD}>
+                  <TRow key={l.poster_id} data-simulation={l.poster_id}>
+                    <TCell className={TD}>
                       <span className="font-medium">{l.nom ?? "—"}</span> <BadgePosteur posterId={l.poster_id} />
                       <Badge variant="error" className="ml-1">{t(`${P}.choix.${l.choix}`)}</Badge>
-                    </td>
-                    <td className={TD}>{l.desactivation}</td>
-                    <td className={TD}>{l.slack}</td>
-                    <td className={TD}>{l.fermeture}</td>
-                    <td className={TD}>{l.remboursement}</td>
-                  </tr>
+                    </TCell>
+                    <TCell className={TD}>{l.desactivation}</TCell>
+                    <TCell className={TD}>{l.slack}</TCell>
+                    <TCell className={TD}>{l.fermeture}</TCell>
+                    <TCell className={TD}>{l.remboursement}</TCell>
+                  </TRow>
                 ))}
-              </tbody>
-            </table>
-          </div>
+              </TBody>
+            </Table>
         )}
         {autres.length > 0 && (
           <p className="text-xs text-muted-foreground">{t(`${P}.simulation.autres`, { liste: autres.join(" · ") })}</p>

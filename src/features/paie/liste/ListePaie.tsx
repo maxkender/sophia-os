@@ -17,6 +17,7 @@ import {
 import { Input } from "@/components/ui/input";
 import { BarreChargement } from "@/components/ui/progress";
 import { ErreurChargement } from "@/components/ui/etats";
+import { Table, TBody, TCell, TH, THead, TRow } from "@/components/ui/tableau";
 import { lireBonus, lireReglagesBonus, marquerBonusPaye } from "@/features/bonus/api";
 import { prochainLundiBonus } from "@/features/bonus/logique";
 import { ajouterJours } from "@/features/onboarding/datesRuul";
@@ -63,8 +64,6 @@ import {
   type ActionAffichee,
 } from "./logique";
 
-const TH = "px-2 py-2 text-left text-[11px] font-medium uppercase tracking-wide text-muted-foreground whitespace-nowrap";
-const TD = "px-2 py-2 align-top";
 
 const VARIANTE_ACTION: Record<ActionAffichee, "success" | "warning" | "error" | "info" | "secondary" | "outline"> = {
   a_verifier: "warning",
@@ -293,8 +292,8 @@ function LignePaie({
   const note = noteJalon(l, semaine);
   const raisons = raisonsLigne(l);
   return (
-    <tr data-paie={l.poster_nom ?? l.id} className={cn(l.exclu && "opacity-60", l.paye_at && "bg-success/5")}>
-      <td className={cn(TD, "font-medium")}>
+    <TRow data-paie={l.poster_nom ?? l.id} className={cn(l.exclu && "opacity-60", l.paye_at && "bg-success/5")}>
+      <TCell className={cn("align-top", "font-medium")}>
         <span className="inline-flex items-center gap-1.5">
           {l.poster_nom}
           <BadgePosteur posterId={l.poster_id} />
@@ -316,26 +315,26 @@ function LignePaie({
             {t("paie.liste.premiereSemaine", { bonus: dollars(l.bonus, langue) })}
           </p>
         )}
-      </td>
-      <td className={cn(TD, "text-xs text-muted-foreground")}>{l.upwork_compte ?? "—"}</td>
-      <td className={cn(TD, "tabular-nums")}>{l.nb_comptes}</td>
-      <td className={cn(TD, "text-xs tabular-nums")}>{postsParCompte(l) || "—"}</td>
-      <td className={cn(TD, "tabular-nums")}>{l.tarif === null ? "—" : dollars(l.tarif, langue)}</td>
-      <td className={cn(TD, "tabular-nums text-muted-foreground")}>
+      </TCell>
+      <TCell className={cn("align-top", "text-xs text-muted-foreground")}>{l.upwork_compte ?? "—"}</TCell>
+      <TCell className={cn("align-top", "tabular-nums")}>{l.nb_comptes}</TCell>
+      <TCell className={cn("align-top", "text-xs tabular-nums")}>{postsParCompte(l) || "—"}</TCell>
+      <TCell className={cn("align-top", "tabular-nums")}>{l.tarif === null ? "—" : dollars(l.tarif, langue)}</TCell>
+      <TCell className={cn("align-top", "tabular-nums text-muted-foreground")}>
         {tarif?.tarif_zone === null || tarif?.tarif_zone === undefined ? "—" : dollars(tarif.tarif_zone, langue)}
-      </td>
-      <td className={TD}>
+      </TCell>
+      <TCell className="align-top">
         <CelluleTarifContrat tarif={tarif} />
-      </td>
-      <td className={cn(TD, "tabular-nums")}>
+      </TCell>
+      <TCell className={cn("align-top", "tabular-nums")}>
         <span className="font-semibold">{action === "a_verifier" ? "—" : dollars(l.montant, langue)}</span>
         {l.montant_corrige !== null && (
           <p className="text-xs text-muted-foreground">
             {t("paie.liste.corrige", { raison: l.raison_correction, calcule: dollars(l.montant_calcule, langue) })}
           </p>
         )}
-      </td>
-      <td className={TD}>
+      </TCell>
+      <TCell className="align-top">
         <Badge variant={VARIANTE_ACTION[action]}>{texteAction(l)}</Badge>
         {texte && (
           <p className="mt-1 max-w-72 text-xs font-medium" data-consigne>
@@ -355,8 +354,8 @@ function LignePaie({
                 {t(`paie.liste.raisons.${r}`)}
               </p>
             ))}
-      </td>
-      <td className={TD}>
+      </TCell>
+      <TCell className="align-top">
         {!l.exclu && !simulation && besoinPaye(l) && (
           <Case
             coche={Boolean(l.paye_at)}
@@ -365,8 +364,8 @@ function LignePaie({
             basculer={(c) => marquerPayee(l.id, c)}
           />
         )}
-      </td>
-      <td className={TD}>
+      </TCell>
+      <TCell className="align-top">
         {!l.exclu && !simulation && besoinSuivante(l) && (
           <Case
             coche={Boolean(l.semaine_suivante_faite_at)}
@@ -375,8 +374,8 @@ function LignePaie({
             basculer={(c) => marquerSemaineSuivante(l.id, c)}
           />
         )}
-      </td>
-      <td className={TD}>
+      </TCell>
+      <TCell className="align-top">
         {etatApi ? (
           <EtatPaiementLigne etat={etatApi} admin={admin} />
         ) : (
@@ -387,9 +386,9 @@ function LignePaie({
             <BoutonPayer semaine={semaine} ids={[l.id]} titre={t("paie.api.titreLigne", { nom: l.poster_nom ?? "" })} libelle={t("paie.api.payer")} petit />
           )
         )}
-      </td>
-      <td className={cn(TD, "w-8")}>{!simulation && <MenuLigne l={l} tarif={tarif} />}</td>
-    </tr>
+      </TCell>
+      <TCell className={cn("align-top", "w-8")}>{!simulation && <MenuLigne l={l} tarif={tarif} />}</TCell>
+    </TRow>
   );
 }
 
@@ -413,26 +412,26 @@ function Tableau({
   const { t } = useTranslation();
   return (
     <div className="overflow-x-auto rounded-xl border">
-      <table className="w-full min-w-[1100px] text-sm">
-        <thead className="bg-muted/40">
-          <tr className="border-b">
+      <Table className="min-w-[1100px]">
+        <THead className="bg-muted/40">
+          <TRow>
             {(["posteur", "compteUpwork", "comptes", "posts", "tarif", "tarifZone", "tarifContrat", "montant", "action", "paye", "suivante"] as const).map(
               (c) => (
-                <th key={c} className={TH}>
+                <TH key={c} className="whitespace-nowrap">
                   {t(`paie.liste.cols.${c}`)}
-                </th>
+                </TH>
               ),
             )}
-            <th className={TH}>{t("paie.api.colonne")}</th>
-            <th className={TH} />
-          </tr>
-        </thead>
-        <tbody className="divide-y">
+            <TH className="whitespace-nowrap">{t("paie.api.colonne")}</TH>
+            <TH className="whitespace-nowrap" />
+          </TRow>
+        </THead>
+        <TBody className="divide-y">
           {lignes.map((l) => (
             <LignePaie key={l.id} l={l} semaine={semaine} simulation={simulation} etatApi={etatsApi.get(l.id)} admin={admin} tarif={tarifs.get(l.poster_id)} source={sources?.get(l.poster_id)} />
           ))}
-        </tbody>
-      </table>
+        </TBody>
+      </Table>
     </div>
   );
 }
@@ -532,22 +531,22 @@ function BlocCommentMasters({ lundi }: { lundi: string }) {
           <p className="text-sm text-muted-foreground">{t("paie.liste.cm.aucun")}</p>
         ) : (
           <div className="overflow-x-auto rounded-xl border">
-            <table className="w-full min-w-[720px] text-sm">
-              <thead className="bg-muted/40">
-                <tr className="border-b">
+            <Table className="min-w-[720px]">
+              <THead className="bg-muted/40">
+                <TRow>
                   {(["nom", "pays", "contrat", "done", "montant", "action", "paye"] as const).map((c) => (
-                    <th key={c} className={TH}>
+                    <TH key={c} className="whitespace-nowrap">
                       {t(`paie.liste.cm.cols.${c}`)}
-                    </th>
+                    </TH>
                   ))}
-                </tr>
-              </thead>
-              <tbody className="divide-y">
+                </TRow>
+              </THead>
+              <TBody className="divide-y">
                 {(donnees.data?.lignes ?? []).map((b) => (
-                  <tr key={b.id} data-cm={b.poster_id}>
-                    <td className={cn(TD, "font-medium")}>{donnees.data!.noms.get(b.poster_id) ?? "—"}</td>
-                    <td className={TD}>{donnees.data!.langues.get(b.poster_id) ?? "—"}</td>
-                    <td className={TD}>
+                  <TRow key={b.id} data-cm={b.poster_id}>
+                    <TCell className={cn("align-top", "font-medium")}>{donnees.data!.noms.get(b.poster_id) ?? "—"}</TCell>
+                    <TCell className="align-top">{donnees.data!.langues.get(b.poster_id) ?? "—"}</TCell>
+                    <TCell className="align-top">
                       {b.contrat_url ? (
                         <a
                           href={b.contrat_url}
@@ -561,29 +560,29 @@ function BlocCommentMasters({ lundi }: { lundi: string }) {
                       ) : (
                         <span className="text-xs font-medium text-destructive">{t("paie.lienManquant")}</span>
                       )}
-                    </td>
-                    <td className={cn(TD, "tabular-nums")}>
+                    </TCell>
+                    <TCell className={cn("align-top", "tabular-nums")}>
                       {b.quantite}
                       {b.verifies !== null && (
                         <p className="text-xs text-muted-foreground">{t("paie.liste.cm.verifies", { n: b.verifies })}</p>
                       )}
-                    </td>
-                    <td className={cn(TD, "font-semibold tabular-nums")}>{dollars(b.montant, langue)}</td>
-                    <td className={TD}>
+                    </TCell>
+                    <TCell className={cn("align-top", "font-semibold tabular-nums")}>{dollars(b.montant, langue)}</TCell>
+                    <TCell className="align-top">
                       <Badge variant="info">{t("paie.liste.cm.action")}</Badge>
-                    </td>
-                    <td className={TD}>
+                    </TCell>
+                    <TCell className="align-top">
                       <Case
                         coche={b.statut === "paye"}
                         libelle={t("paie.liste.cols.paye")}
                         aideAnnuler={t("paie.liste.cols.paye")}
                         basculer={(c) => marquerBonusPaye(b.id, c)}
                       />
-                    </td>
-                  </tr>
+                    </TCell>
+                  </TRow>
                 ))}
-              </tbody>
-            </table>
+              </TBody>
+            </Table>
           </div>
         )}
       </CardContent>

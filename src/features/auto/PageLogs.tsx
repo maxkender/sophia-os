@@ -9,6 +9,7 @@ import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
 import { Input } from "@/components/ui/input";
 import { ErreurChargement } from "@/components/ui/etats";
+import { Table, TBody, TCell, TH, THead, TRow } from "@/components/ui/tableau";
 import { localeDate } from "@/locales/localeDate";
 import { BandeauDisputes } from "@/features/disputes/PageDisputes";
 import { cn } from "@/lib/utils";
@@ -122,23 +123,23 @@ export function PageLogs() {
       <Card>
         <CardContent className="overflow-x-auto pt-6">
           <ErreurChargement erreur={lu.error} />
-          <table className="w-full min-w-[820px] border-collapse text-sm" data-testid="logs-table">
-            <thead>
-              <tr className="text-left text-xs text-muted-foreground">
-                <th className="px-2 py-1.5 font-medium">{t("auto.logs.col.heure")}</th>
-                <th className="px-2 py-1.5 font-medium">{t("auto.logs.col.auteur")}</th>
-                <th className="px-2 py-1.5 font-medium">{t("auto.logs.col.posteur")}</th>
-                <th className="px-2 py-1.5 font-medium">{t("auto.logs.col.action")}</th>
-                <th className="px-2 py-1.5 font-medium">{t("auto.logs.col.canal")}</th>
-                <th className="px-2 py-1.5 font-medium">{t("auto.logs.col.resultat")}</th>
-              </tr>
-            </thead>
-            <tbody className="divide-y">
+          <Table className="min-w-[820px]" data-testid="logs-table">
+            <THead>
+              <TRow>
+                <TH>{t("auto.logs.col.heure")}</TH>
+                <TH>{t("auto.logs.col.auteur")}</TH>
+                <TH>{t("auto.logs.col.posteur")}</TH>
+                <TH>{t("auto.logs.col.action")}</TH>
+                <TH>{t("auto.logs.col.canal")}</TH>
+                <TH>{t("auto.logs.col.resultat")}</TH>
+              </TRow>
+            </THead>
+            <TBody className="divide-y">
               {lignes.map((l, i) => (
-                <tr key={`${l.at}-${l.source}-${i}`} data-source={l.source} className="align-top">
-                  <td className="whitespace-nowrap px-2 py-1.5 tabular-nums text-muted-foreground">{quand.format(new Date(l.at))}</td>
-                  <td className="px-2 py-1.5">{l.auteur}</td>
-                  <td className="px-2 py-1.5">
+                <TRow key={`${l.at}-${l.source}-${i}`} data-source={l.source} className="align-top">
+                  <TCell className="whitespace-nowrap tabular-nums text-muted-foreground">{quand.format(new Date(l.at))}</TCell>
+                  <TCell>{l.auteur}</TCell>
+                  <TCell>
                     {/* Prompt 25 v4 : ce qui touche un contrat de test est marqué TEST. */}
                     {(l.action.startsWith("test_") || (l.poster_nom ?? "").startsWith("TEST")) && (
                       <Badge variant="info" className="mr-1" data-test-tag>
@@ -146,14 +147,14 @@ export function PageLogs() {
                       </Badge>
                     )}
                     {l.poster_nom ?? "—"}
-                  </td>
-                  <td className="px-2 py-1.5">
+                  </TCell>
+                  <TCell>
                     <span className="font-medium">{t(`auto.logs.sources.${l.source}`)}</span>{" "}
                     <span>{t(`auto.today.types.${l.action}`, { defaultValue: t(`pipeline.evenements.${l.action}`, { defaultValue: l.action }) })}</span>
                     {l.detail && <span className="block max-w-xl truncate text-xs text-muted-foreground" title={l.detail}>{l.detail}</span>}
-                  </td>
-                  <td className="px-2 py-1.5">{l.canal ? t(`auto.logs.canaux.${l.canal}`, { defaultValue: l.canal }) : "—"}</td>
-                  <td className={cn("px-2 py-1.5")}>
+                  </TCell>
+                  <TCell>{l.canal ? t(`auto.logs.canaux.${l.canal}`, { defaultValue: l.canal }) : "—"}</TCell>
+                  <TCell className={cn("px-2 py-1.5")}>
                     {l.resultat ? (
                       <Badge variant={VARIANTE_RESULTAT[l.resultat] ?? "secondary"} data-resultat={l.resultat}>
                         {t(`auto.logs.resultats.${l.resultat}`, { defaultValue: l.resultat })}
@@ -161,11 +162,11 @@ export function PageLogs() {
                     ) : (
                       "—"
                     )}
-                  </td>
-                </tr>
+                  </TCell>
+                </TRow>
               ))}
-            </tbody>
-          </table>
+            </TBody>
+          </Table>
           {lu.data && lignes.length === 0 && <p className="py-2 text-sm text-muted-foreground">{t("auto.logs.vide")}</p>}
         </CardContent>
       </Card>

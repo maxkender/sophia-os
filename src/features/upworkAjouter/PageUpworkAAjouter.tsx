@@ -4,6 +4,7 @@ import { ExternalLink } from "lucide-react";
 
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
 import { Chargement, ErreurChargement } from "@/components/ui/etats";
+import { Table, TBody, TCell, TH, THead, TRow } from "@/components/ui/tableau";
 import { supabase } from "@/lib/supabase/client";
 
 /**
@@ -77,42 +78,40 @@ export function PageUpworkAAjouter() {
         {erreur ? <p className="text-sm text-destructive">{erreur}</p> : null}
         {!q.isLoading && avecLien.length === 0 ? <p className="text-sm text-muted-foreground">Personne pour l'instant.</p> : null}
         {avecLien.length > 0 && (
-          <div className="overflow-x-auto">
-            <table className="w-full text-sm">
-              <thead>
-                <tr className="border-b text-left text-xs text-muted-foreground">
-                  {["Nom", "Email", "Pays", "Cohorte", "Profil Upwork", "Demande", "Source", "Statut"].map((h) => <th key={h} className="py-2 pr-3">{h}</th>)}
-                </tr>
-              </thead>
-              <tbody>
+            <Table>
+              <THead>
+                <TRow>
+                  {["Nom", "Email", "Pays", "Cohorte", "Profil Upwork", "Demande", "Source", "Statut"].map((h) => <TH key={h}>{h}</TH>)}
+                </TRow>
+              </THead>
+              <TBody>
                 {avecLien.map((l) => (
-                  <tr key={l.id} className="border-b border-border/40" data-ligne={l.id}>
-                    <td className="py-1.5 pr-3 font-medium">
+                  <TRow key={l.id} data-ligne={l.id}>
+                    <TCell className="font-medium">
                       {l.poster_id ? <a href={`/admin/posters?fiche=${l.poster_id}`} target="_blank" rel="noreferrer" className="hover:underline">{l.nom ?? "?"}</a> : l.nom ?? "?"}
-                    </td>
-                    <td className="py-1.5 pr-3">{l.email ?? "—"}</td>
-                    <td className="py-1.5 pr-3">{l.pays ?? "—"}</td>
-                    <td className="py-1.5 pr-3">{jour(l.cohorte)}</td>
-                    <td className="py-1.5 pr-3">
+                    </TCell>
+                    <TCell>{l.email ?? "—"}</TCell>
+                    <TCell>{l.pays ?? "—"}</TCell>
+                    <TCell>{jour(l.cohorte)}</TCell>
+                    <TCell>
                       {l.profil_url ? (
                         <a href={l.profil_url} target="_blank" rel="noreferrer" className="inline-flex items-center gap-1 text-primary hover:underline">
                           Profil <ExternalLink className="size-3" />
                         </a>
                       ) : "—"}
-                    </td>
-                    <td className="py-1.5 pr-3">{jour(l.demande_at)}</td>
-                    <td className="py-1.5 pr-3">{l.source}</td>
-                    <td className="py-1.5 pr-3">
+                    </TCell>
+                    <TCell>{jour(l.demande_at)}</TCell>
+                    <TCell>{l.source}</TCell>
+                    <TCell>
                       <select aria-label={`Statut de ${l.nom ?? "?"}`} className="h-8 rounded-md border bg-background px-2 text-xs" value={l.statut}
                         onChange={(e) => changer.mutate({ id: l.id, statut: e.target.value as StatutUpwork })}>
                         {(["a_inviter", "invite", "contrat_signe", "refuse"] as const).map((s) => <option key={s} value={s}>{LIBELLE_STATUT[s]}</option>)}
                       </select>
-                    </td>
-                  </tr>
+                    </TCell>
+                  </TRow>
                 ))}
-              </tbody>
-            </table>
-          </div>
+              </TBody>
+            </Table>
         )}
       </CardContent>
     </Card>

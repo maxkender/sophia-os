@@ -4,6 +4,7 @@ import * as React from "react";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
 import { ErreurChargement } from "@/components/ui/etats";
+import { Table, TBody, TCell, TH, THead, TRow } from "@/components/ui/tableau";
 
 import {
   deciderCandidatureRuul,
@@ -73,43 +74,41 @@ export function PageCandidatsRuul() {
         </div>
         {message ? <p className="text-sm" role="status">{message}</p> : null}
         {liste.length === 0 ? <p className="text-sm text-muted-foreground">Rien ici.</p> : (
-          <div className="overflow-x-auto">
-            <table className="w-full text-sm">
-              <thead>
-                <tr className="border-b text-left text-xs text-muted-foreground">
-                  {["Nom", "Pays", "Reçue", "Statut", "Ce qui manque", "HM", ""].map((h) => <th key={h} className="py-2 pr-3">{h}</th>)}
-                </tr>
-              </thead>
-              <tbody>
+            <Table>
+              <THead>
+                <TRow>
+                  {["Nom", "Pays", "Reçue", "Statut", "Ce qui manque", "HM", ""].map((h) => <TH key={h}>{h}</TH>)}
+                </TRow>
+              </THead>
+              <TBody>
                 {liste.map((c) => (
-                  <tr key={c.site_id} className="border-b border-border/40 align-top">
-                    <td className="py-1.5 pr-3 font-medium">
+                  <TRow key={c.site_id} className="align-top">
+                    <TCell className="font-medium">
                       {c.nom ?? "?"}{c.referral ? <span className="ml-1 text-xs text-emerald-600">referral{c.parrain_nom ? ` (${c.parrain_nom})` : ""}</span> : null}
-                    </td>
-                    <td className="py-1.5 pr-3">{c.pays ?? c.pays_brut ?? "?"}</td>
-                    <td className="py-1.5 pr-3 text-xs">{c.cree_at ? new Date(c.cree_at).toLocaleDateString("fr-FR") : "—"}</td>
-                    <td className="py-1.5 pr-3 text-xs">
+                    </TCell>
+                    <TCell>{c.pays ?? c.pays_brut ?? "?"}</TCell>
+                    <TCell className="text-xs">{c.cree_at ? new Date(c.cree_at).toLocaleDateString("fr-FR") : "—"}</TCell>
+                    <TCell className="text-xs">
                       {c.decision ? LIBELLE_DECISION[c.decision] : c.statut_site}
                       {c.envoi === "a_envoyer" ? " · en attente d'envoi" : c.envoi === "erreur" ? ` · erreur : ${c.envoi_erreur ?? "?"}` : ""}
                       {c.start_monday ? ` · cohorte ${jourMois(c.start_monday)}` : ""}
                       {c.relances_signature ? ` · ${c.relances_signature} relance(s)` : ""}
                       {c.desinscrit_at ? " · désinscrit" : ""}
-                    </td>
-                    <td className="py-1.5 pr-3 text-xs">{(c.manques ?? []).join(" · ") || "—"}</td>
-                    <td className="py-1.5 pr-3 text-xs">{c.hm_nom ?? "—"}</td>
-                    <td className="py-1.5 pr-3">
+                    </TCell>
+                    <TCell className="text-xs">{(c.manques ?? []).join(" · ") || "—"}</TCell>
+                    <TCell className="text-xs">{c.hm_nom ?? "—"}</TCell>
+                    <TCell>
                       {c.decision === "a_traiter" && c.statut_site === "pending" ? (
                         <div className="flex gap-1">
                           <Button size="sm" onClick={() => void decider(c, "acceptee")}>Accepter</Button>
                           <Button size="sm" variant="outline" onClick={() => void decider(c, "refusee")}>Refuser</Button>
                         </div>
                       ) : null}
-                    </td>
-                  </tr>
+                    </TCell>
+                  </TRow>
                 ))}
-              </tbody>
-            </table>
-          </div>
+              </TBody>
+            </Table>
         )}
       </CardContent>
     </Card>
@@ -181,45 +180,43 @@ export function PageAjoutRuul() {
                 Marquer ajouté dans Ruul ({choisis.length})
               </Button>
             </div>
-            <div className="overflow-x-auto">
-              <table className="w-full text-sm">
-                <thead>
-                  <tr className="border-b text-left text-xs text-muted-foreground">
-                    <th className="py-2 pr-2" aria-label="Cocher" />
-                    <th className="py-2 pr-3">Nom</th>
-                    <th className="py-2 pr-3">Email Ruul</th>
-                    <th className="py-2 pr-3">Pays</th>
-                    <th className="py-2 pr-3">Zone</th>
-                    <th className="py-2 pr-3">Tarif / semaine</th>
-                    <th className="py-2 pr-3" />
-                  </tr>
-                </thead>
-                <tbody>
+              <Table>
+                <THead>
+                  <TRow>
+                    <TH aria-label="Cocher" />
+                    <TH>Nom</TH>
+                    <TH>Email Ruul</TH>
+                    <TH>Pays</TH>
+                    <TH>Zone</TH>
+                    <TH>Tarif / semaine</TH>
+                    <TH />
+                  </TRow>
+                </THead>
+                <TBody>
                   {lignes.map((l) => (
-                    <tr key={l.poster_id} className="border-b border-border/40" data-testid={`ajout-ruul-${l.poster_id}`}>
-                      <td className="py-1.5 pr-2">
+                    <TRow key={l.poster_id} data-testid={`ajout-ruul-${l.poster_id}`}>
+                      <TCell>
                         <input
                           type="checkbox"
                           aria-label={`Cocher ${l.nom}`}
                           checked={coches.has(l.poster_id)}
                           onChange={(e) => cocher(l.poster_id, e.target.checked)}
                         />
-                      </td>
-                      <td className="py-1.5 pr-3 font-medium">{l.nom}</td>
-                      <td className="py-1.5 pr-3">{l.ruul_email}</td>
-                      <td className="py-1.5 pr-3">{l.pays ?? "?"}</td>
-                      <td className="py-1.5 pr-3">{l.zone ?? "?"}</td>
-                      <td className="py-1.5 pr-3">{l.tarif != null ? `${l.tarif} $` : "?"}</td>
-                      <td className="py-1.5 pr-3">
+                      </TCell>
+                      <TCell className="font-medium">{l.nom}</TCell>
+                      <TCell>{l.ruul_email}</TCell>
+                      <TCell>{l.pays ?? "?"}</TCell>
+                      <TCell>{l.zone ?? "?"}</TCell>
+                      <TCell>{l.tarif != null ? `${l.tarif} $` : "?"}</TCell>
+                      <TCell>
                         <Button size="sm" variant="outline" disabled={occupe} onClick={() => void marquer([l.poster_id])}>
                           Marquer ajouté
                         </Button>
-                      </td>
-                    </tr>
+                      </TCell>
+                    </TRow>
                   ))}
-                </tbody>
-              </table>
-            </div>
+                </TBody>
+              </Table>
           </>
         )}
         {message ? <p className="text-sm" role="status">{message}</p> : null}

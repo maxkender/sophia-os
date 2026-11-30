@@ -9,6 +9,7 @@ import type { ResumeProblemes } from "@/features/problemes/api";
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
 import { Input } from "@/components/ui/input";
 import { ErreurChargement } from "@/components/ui/etats";
+import { Table, TBody, TCell, TH, THead, TRow } from "@/components/ui/tableau";
 import { releverCompte } from "@/features/needsYou/api";
 import { aujourdhuiParis } from "@/features/moteur/cohortes";
 import { conversationDe, type Conversations, useConversations } from "@/features/upwork/conversation";
@@ -38,7 +39,7 @@ import {
   verifierALaMain,
 } from "./dimancheContexte";
 import { marquerRituelFait } from "./rituelsFaits";
-import { TD, TH } from "./TableauComptes";
+import { TD } from "./TableauComptes";
 import { plateformeDe, useIdsRuul, usePlateformeDecisions } from "@/features/ruul/canal";
 
 const P = "autoOnglets.decisions.dimanche";
@@ -224,8 +225,8 @@ function Ligne({
   const { choix: enregistre, prevu } = choixDe(l, c);
   const change = b.choix !== enregistre || (prevu && b.choix !== enregistre);
   return (
-    <tr className={cn("border-b border-border/40 align-top", x?.retrait && "border-l-4 border-l-destructive bg-destructive/10")} data-warmup={l.poster_id} data-statut={statut}>
-      <td className={TD}>
+    <TRow className={cn("border-b border-border/40 align-top", x?.retrait && "border-l-4 border-l-destructive bg-destructive/10")} data-warmup={l.poster_id} data-statut={statut}>
+      <TCell className={TD}>
         <p className="font-medium">{l.nom ?? "—"}</p>
         <p className="text-muted-foreground">{l.hm_nom ?? "—"}{l.pays ? ` · ${l.pays}` : ""}</p>
         <LienConversation c={conversationDe(conv, { posteur: l.poster_id, contrat: l.contrat_id })} />
@@ -238,10 +239,10 @@ function Ligne({
             <p className="text-muted-foreground">{jourHeure(x.retrait.at)}</p>
           </div>
         )}
-      </td>
-      <td className={TD}><Contexte x={x} /></td>
-      <td className={TD}><Lectures l={l} x={x} lundi={lundi} /></td>
-      <td className={TD}>
+      </TCell>
+      <TCell className={TD}><Contexte x={x} /></TCell>
+      <TCell className={TD}><Lectures l={l} x={x} lundi={lundi} /></TCell>
+      <TCell className={TD}>
         <Badge variant={statut === "risque" ? "error" : statut === "a_verifier" ? "warning" : "outline"} data-testid="statut">
           {t(`${P}.v2.statuts.${statut}`)}
         </Badge>
@@ -250,8 +251,8 @@ function Ligne({
             <Badge key={r} variant="error" data-risque={r}>{t(`${P}.risques.${r}`)}</Badge>
           ))}
         </div>
-      </td>
-      <td className={TD}>
+      </TCell>
+      <TCell className={TD}>
         <div className="flex flex-wrap gap-1" data-choix={b.choix}>
           {(ruul ? CHOIX_RUUL : CHOIX).map((k) => (
             <Button
@@ -290,8 +291,8 @@ function Ligne({
         <p className="mt-1 text-muted-foreground" data-testid="choix-etat">
           {change ? t(`${P}.v2.aValider`) : prevu ? t(`${P}.prevu.${enregistre}`) : t(`${P}.source.${c?.source ?? "manuel"}`, { date: jourHeure(c?.decide_at ?? l.decide_at) })}
         </p>
-      </td>
-    </tr>
+      </TCell>
+    </TRow>
   );
 }
 
@@ -405,17 +406,17 @@ export function CheckWarmup() {
         </div>
         <ErreurChargement erreur={lu.error ?? contexte.error} />
         <div className="overflow-x-auto">
-          <table className="w-full border-collapse text-xs">
-            <thead>
-              <tr className="border-b">
-                <th className={TH}>{t(`${P}.colonnes.recrue`)}</th>
-                <th className={TH}>{t(`${P}.v2.colonnes.contexte`)}</th>
-                <th className={TH}>{t(`${P}.v2.colonnes.lectures`)}</th>
-                <th className={TH}>{t(`${P}.colonnes.risques`)}</th>
-                <th className={TH}>{t(`${P}.colonnes.decision`)}</th>
-              </tr>
-            </thead>
-            <tbody>
+          <Table className="text-xs">
+            <THead>
+              <TRow>
+                <TH>{t(`${P}.colonnes.recrue`)}</TH>
+                <TH>{t(`${P}.v2.colonnes.contexte`)}</TH>
+                <TH>{t(`${P}.v2.colonnes.lectures`)}</TH>
+                <TH>{t(`${P}.colonnes.risques`)}</TH>
+                <TH>{t(`${P}.colonnes.decision`)}</TH>
+              </TRow>
+            </THead>
+            <TBody>
               {filtrees.map((l) => (
                 <Ligne
                   key={l.poster_id}
@@ -431,8 +432,8 @@ export function CheckWarmup() {
                   ruul={idsRuul.has(l.poster_id)}
                 />
               ))}
-            </tbody>
-          </table>
+            </TBody>
+          </Table>
           {filtrees.length === 0 && <p className="py-2 text-xs text-muted-foreground">{t(`${P}.rien`)}</p>}
         </div>
         {tues.length > 0 && (

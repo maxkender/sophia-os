@@ -9,10 +9,19 @@ import { cn } from "@/lib/utils";
  * Les chiffres clés d'une page, dans UNE carte découpée en cases plutôt qu'en
  * quatre cartes : on les lit comme une ligne de tableau.
  */
-export function StatGroup({ children, className }: { children: React.ReactNode; className?: string }) {
+export function StatGroup({
+  children,
+  className,
+  grilleClassName,
+  ...props
+}: Omit<React.HTMLAttributes<HTMLDivElement>, "children"> & {
+  children: React.ReactNode;
+  /** Remplace le nombre de colonnes (par défaut 2, puis 4 sur grand écran). */
+  grilleClassName?: string;
+}) {
   return (
-    <Card className={cn("overflow-hidden", className)}>
-      <div className="grid grid-cols-2 gap-px bg-border/70 lg:grid-cols-4">{children}</div>
+    <Card className={cn("overflow-hidden", className)} {...props}>
+      <div className={cn("grid grid-cols-2 gap-px bg-border/70 lg:grid-cols-4", grilleClassName)}>{children}</div>
     </Card>
   );
 }
@@ -24,6 +33,7 @@ export function StatGroup({ children, className }: { children: React.ReactNode; 
  */
 export function StatTile({
   label,
+  icone,
   value,
   unit,
   detail,
@@ -32,6 +42,8 @@ export function StatTile({
   tone = "neutre",
 }: {
   label: string;
+  /** Une petite icône devant l'intitulé (facultative). */
+  icone?: React.ReactNode;
   value: React.ReactNode;
   /** Après la valeur, en plus petit (« / 24 »). */
   unit?: React.ReactNode;
@@ -39,15 +51,24 @@ export function StatTile({
   /** L'aide « i » qui dit comment le chiffre est calculé, posée après l'intitulé. */
   aide?: React.ReactNode;
   trend?: ReadonlyArray<number | null>;
-  tone?: "neutre" | "alerte";
+  /** `alerte` en rouge, `attention` en orange, `succes` en vert (couleurs du thème). */
+  tone?: "neutre" | "alerte" | "attention" | "succes";
 }) {
   return (
     <div className="flex min-w-0 flex-col gap-1 bg-card px-5 py-4">
       <p className={cn(MICRO_LABEL, "flex items-start gap-1")}>
+        {icone}
         <span>{label}</span>
         {aide}
       </p>
-      <p className={cn("text-2xl font-semibold leading-tight", tone === "alerte" && "text-destructive")}>
+      <p
+        className={cn(
+          "text-2xl font-semibold leading-tight",
+          tone === "alerte" && "text-destructive",
+          tone === "attention" && "text-warning-foreground",
+          tone === "succes" && "text-success-foreground",
+        )}
+      >
         {value}
         {unit ? <span className="ml-1 text-sm font-medium text-muted-foreground">{unit}</span> : null}
       </p>

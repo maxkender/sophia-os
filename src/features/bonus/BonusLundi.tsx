@@ -4,6 +4,7 @@ import * as React from "react";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
 import { ErreurChargement } from "@/components/ui/etats";
+import { Table, TBody, TCell, TH, THead, TRow } from "@/components/ui/tableau";
 
 import { DonnerBonus } from "./DonnerBonus";
 import { envoyerBonus, lireCarteBonus, payerBonusRuul, retirerBonus, type LigneBonusLundi } from "./api";
@@ -71,14 +72,13 @@ export function BonusLundi({ avecDonner = true }: { avecDonner?: boolean }) {
         {c.lignes.length === 0 ? (
           <p className="text-sm text-muted-foreground">Aucun bonus pour ce lundi.</p>
         ) : (
-          <div className="overflow-x-auto">
-            <table className="w-full text-sm">
-              <thead>
-                <tr className="border-b text-left text-xs text-muted-foreground">
-                  {["Type", "Nom", "Détail", "Tarif", "Montant", "", ""].map((h, i) => <th key={i} className="py-2 pr-3">{h}</th>)}
-                </tr>
-              </thead>
-              <tbody>
+            <Table>
+              <THead>
+                <TRow>
+                  {["Type", "Nom", "Détail", "Tarif", "Montant", "", ""].map((h, i) => <TH key={i}>{h}</TH>)}
+                </TRow>
+              </THead>
+              <TBody>
                 {c.lignes.map((l) => (
                   <Ligne key={l.id} l={l} occupe={occupe} retirer={(r) => agir(`r:${l.id}`, async () => {
                     await retirerBonus(l.id, r);
@@ -88,9 +88,8 @@ export function BonusLundi({ avecDonner = true }: { avecDonner?: boolean }) {
                     return `${l.nom} : payé via Ruul.`;
                   })} />
                 ))}
-              </tbody>
-            </table>
-          </div>
+              </TBody>
+            </Table>
         )}
         {c.parrainages_a_confirmer > 0 ? (
           <p className="text-sm text-muted-foreground" data-testid="bonus-a-confirmer">
@@ -111,29 +110,29 @@ function Ligne({ l, occupe, retirer, payerRuul }: {
   const envoyee = Boolean(l.envoi_at) || l.statut === "paye";
   const ruul = l.canal_paie === "ruul";
   return (
-    <tr className={`border-b border-border/40 align-top ${retiree ? "opacity-50" : ""}`} data-testid="bonus-ligne">
-      <td className="py-1.5 pr-3 text-xs">{LIBELLE_TYPE[l.type]}</td>
-      <td className="py-1.5 pr-3 font-medium">
+    <TRow className={`border-b border-border/40 align-top ${retiree ? "opacity-50" : ""}`} data-testid="bonus-ligne">
+      <TCell className="text-xs">{LIBELLE_TYPE[l.type]}</TCell>
+      <TCell className="font-medium">
         {l.nom}
         {ruul ? <span className="ml-1 rounded bg-violet-100 px-1.5 py-0.5 text-xs text-violet-900 dark:bg-violet-950/40 dark:text-violet-200" data-testid="badge-ruul">à payer via Ruul</span> : null}
         {!l.contrat_ok ? <span className="block text-xs text-destructive">pas de contrat VIk relié</span> : null}
-      </td>
-      <td className="py-1.5 pr-3 text-xs">
+      </TCell>
+      <TCell className="text-xs">
         {l.detail}
         {delai ? <span className="block text-muted-foreground">{delai}</span> : null}
         {l.erreur ? <span className="block text-destructive">{l.erreur}</span> : null}
-      </td>
-      <td className="py-1.5 pr-3 text-xs">{l.tarif !== null ? `${l.tarif} $${l.zone ? ` (zone ${l.zone})` : ""}` : "—"}</td>
-      <td className="py-1.5 pr-3">{dollars(l.montant)}</td>
-      <td className="py-1.5 pr-3 text-xs">{l.statut === "paye" ? (ruul ? "Payé via Ruul" : "Payé") : retiree ? "Retirée" : envoyee ? "Envoi en cours / échec" : ruul ? "À payer via Ruul" : "À valider"}</td>
-      <td className="py-1.5 pr-0 text-right">
+      </TCell>
+      <TCell className="text-xs">{l.tarif !== null ? `${l.tarif} $${l.zone ? ` (zone ${l.zone})` : ""}` : "—"}</TCell>
+      <TCell>{dollars(l.montant)}</TCell>
+      <TCell className="text-xs">{l.statut === "paye" ? (ruul ? "Payé via Ruul" : "Payé") : retiree ? "Retirée" : envoyee ? "Envoi en cours / échec" : ruul ? "À payer via Ruul" : "À valider"}</TCell>
+      <TCell className="text-right">
         {ruul && !envoyee && !retiree ? (
           <Button size="xs" variant="outline" disabled={occupe !== null} onClick={payerRuul}>Payé via Ruul</Button>
         ) : null}
         {!envoyee ? (
           <Button size="xs" variant="ghost" disabled={occupe !== null} onClick={() => retirer(!retiree)}>{retiree ? "Remettre" : "Retirer"}</Button>
         ) : null}
-      </td>
-    </tr>
+      </TCell>
+    </TRow>
   );
 }

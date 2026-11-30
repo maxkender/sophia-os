@@ -3,6 +3,7 @@ import { useTranslation } from "react-i18next";
 
 import { lireCompteursUpwork } from "./api";
 import { ErreurChargement } from "@/components/ui/etats";
+import { Table, TBody, TCell, TH, THead, TRow } from "@/components/ui/tableau";
 
 /**
  * Décisions finales 4 : dans Health, les messages partis sur Upwork par jour
@@ -22,31 +23,29 @@ export function CompteursUpwork() {
       <ErreurChargement erreur={lu.error} />
       {d && jours.length === 0 && <p className="text-muted-foreground">{t("auto.sante.compteurs.vide")}</p>}
       {jours.length > 0 && (
-        <div className="overflow-x-auto">
-          <table className="text-xs">
-            <thead>
-              <tr>
-                <th className="pr-3 text-left font-medium">{t("auto.sante.compteurs.jour")}</th>
-                {types.map((ty) => <th key={ty} className="px-2 text-right font-medium">{libelle(ty)}</th>)}
-              </tr>
-            </thead>
-            <tbody>
+          <Table className="text-xs">
+            <THead>
+              <TRow>
+                <TH>{t("auto.sante.compteurs.jour")}</TH>
+                {types.map((ty) => <TH align="droite" key={ty}>{libelle(ty)}</TH>)}
+              </TRow>
+            </THead>
+            <TBody>
               {jours.map((j) => (
-                <tr key={j} data-jour={j}>
-                  <td className="pr-3 tabular-nums">{j.slice(8, 10)}/{j.slice(5, 7)}</td>
+                <TRow key={j} data-jour={j}>
+                  <TCell className="tabular-nums">{j.slice(8, 10)}/{j.slice(5, 7)}</TCell>
                   {types.map((ty) => {
                     const c = cellule(j, ty);
                     return (
-                      <td key={ty} className="px-2 text-right tabular-nums">
+                      <TCell key={ty} className="text-right tabular-nums">
                         {c ? t("auto.sante.compteurs.cellule", { upwork: c.upwork, hm: c.hm }) : "—"}
-                      </td>
+                      </TCell>
                     );
                   })}
-                </tr>
+                </TRow>
               ))}
-            </tbody>
-          </table>
-        </div>
+            </TBody>
+          </Table>
       )}
       {d && d.attente.length > 0 && (
         <p className="text-xs text-muted-foreground" data-testid="compteurs-attente">

@@ -3,6 +3,7 @@ import { useTranslation } from "react-i18next";
 import { Briefcase, Forward, Hash, LayoutDashboard, MousePointerClick } from "lucide-react";
 
 import { Badge } from "@/components/ui/badge";
+import { TCell } from "@/components/ui/tableau";
 import { cn } from "@/lib/utils";
 
 import { type ContextePosteur, joursDepuis, type MessageContexte } from "./contexte";
@@ -81,9 +82,9 @@ function Message({ m, maintenant }: { m: MessageContexte; maintenant: Date }) {
 export function CelluleContexte({ c, maintenant }: { c?: ContextePosteur; maintenant: Date }) {
   const { t, i18n } = useTranslation();
   const langue = i18n.resolvedLanguage ?? "en";
-  if (!c) return <td className={cn(TD, "w-64 text-xs text-muted-foreground")}>—</td>;
+  if (!c) return <TCell className={cn(TD, "w-64 text-xs text-muted-foreground")}>—</TCell>;
   return (
-    <td className={cn(TD, "w-64 min-w-56 max-w-72 space-y-1 text-xs")} data-testid="cellule-contexte">
+    <TCell className={cn(TD, "w-64 min-w-56 max-w-72 space-y-1 text-xs")} data-testid="cellule-contexte">
       {(c.badges ?? []).length > 0 && (
         <span className="flex flex-wrap gap-1">
           {(c.badges ?? []).map((b) => (
@@ -111,7 +112,7 @@ export function CelluleContexte({ c, maintenant }: { c?: ContextePosteur; mainte
         {" · "}
         {t(`${P}.post`, { quand: c.dernier_post_at ? jourParis(c.dernier_post_at, langue) : t(`${P}.aucun`) })}
       </p>
-    </td>
+    </TCell>
   );
 }
 
@@ -122,7 +123,7 @@ export function CelluleAway({ c }: { c?: ContextePosteur }) {
   const a = c?.absence;
   const jour = (d: string) => jourParis(`${d}T12:00:00Z`, langue);
   return (
-    <td className={cn(TD, "w-36 max-w-40 text-xs")} data-testid="cellule-away">
+    <TCell className={cn(TD, "w-36 max-w-40 text-xs")} data-testid="cellule-away">
       {a && (
         <p data-testid="absence">
           {t(`${P}.away`, { du: jour(a.debut), au: jour(a.fin) })}
@@ -132,6 +133,6 @@ export function CelluleAway({ c }: { c?: ContextePosteur }) {
         </p>
       )}
       {(c?.absences_30j ?? 0) > 1 && <p className="text-[11px] text-muted-foreground">{t(`${P}.absences30`, { n: c!.absences_30j })}</p>}
-    </td>
+    </TCell>
   );
 }

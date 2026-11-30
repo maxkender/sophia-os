@@ -5,6 +5,7 @@ import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
 import { ErreurChargement } from "@/components/ui/etats";
+import { Table, TBody, TCell, TRow } from "@/components/ui/tableau";
 import { invoke } from "@/features/moteur/api";
 import { aujourdhuiParis } from "@/features/moteur/cohortes";
 import { ajouterJours } from "@/features/onboarding/datesRuul";
@@ -73,20 +74,20 @@ const OPTIONS: { v: ChoixRattrapage; l: string }[] = [
 
 function Ligne({ l, choix, onChange }: { l: LigneRattrapage; choix: ChoixRattrapage; onChange: (c: ChoixRattrapage) => void }) {
   return (
-    <tr className="border-t" data-compte={l.compte_id}>
-      <td className="py-1.5 pr-3">
+    <TRow data-compte={l.compte_id}>
+      <TCell>
         <div className="font-medium">{l.nom ?? "?"}</div>
         <div className="text-xs text-muted-foreground">@{l.handle ?? "?"} · {l.canal_paie === "ruul" ? "Ruul" : "Upwork"}</div>
-      </td>
-      <td className="py-1.5 pr-3 text-xs">
+      </TCell>
+      <TCell className="text-xs">
         {l.regle ? LIBELLE_REGLE[l.regle] ?? l.regle : "choisi à la main"}
         {l.stop && <Badge variant="destructive" className="ml-1">STOP</Badge>}
-      </td>
-      <td className="py-1.5 pr-3 text-xs tabular-nums">{l.posts_semaine} cette semaine · {l.posts_total} au total</td>
-      <td className="py-1.5 pr-3 text-xs">
+      </TCell>
+      <TCell className="text-xs tabular-nums">{l.posts_semaine} cette semaine · {l.posts_total} au total</TCell>
+      <TCell className="text-xs">
         {l.paie_statut === "paye" ? `payé ${l.paie_montant ?? "?"} $` : l.paie_statut === "a_verifier" ? "paie à vérifier" : "pas de paie"}
-      </td>
-      <td className="py-1.5">
+      </TCell>
+      <TCell>
         <select
           aria-label={`Choix pour ${l.nom ?? l.handle ?? l.compte_id}`}
           className="h-8 rounded-md border bg-background px-2 text-sm"
@@ -95,8 +96,8 @@ function Ligne({ l, choix, onChange }: { l: LigneRattrapage; choix: ChoixRattrap
         >
           {OPTIONS.map((o) => <option key={o.v} value={o.v}>{o.l}</option>)}
         </select>
-      </td>
-    </tr>
+      </TCell>
+    </TRow>
   );
 }
 
@@ -153,11 +154,11 @@ export function RattrapageSamedi({ maintenant = new Date() }: { maintenant?: Dat
         ].filter((g) => g.l.length > 0).map((g) => (
           <section key={g.titre} className="space-y-1">
             <h3 className="text-sm font-semibold">{g.titre}</h3>
-            <table className="w-full text-sm">
-              <tbody>
+            <Table>
+              <TBody>
                 {g.l.map((l) => <Ligne key={l.compte_id} l={l} choix={choixDe(l)} onChange={fixer(l.compte_id)} />)}
-              </tbody>
-            </table>
+              </TBody>
+            </Table>
           </section>
         ))}
         <div className="flex flex-wrap items-center gap-3 border-t pt-3">

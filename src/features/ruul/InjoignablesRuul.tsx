@@ -9,6 +9,7 @@ import { MailX } from "lucide-react";
 import { Badge } from "@/components/ui/badge";
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
 import { Chargement, ErreurChargement } from "@/components/ui/etats";
+import { Table, TBody, TCell, TH, THead, TRow } from "@/components/ui/tableau";
 import { lireInjoignables, raisonLisible } from "./injoignables";
 
 const jjmm = (iso: string | null) => (iso ? `${iso.slice(8, 10)}/${iso.slice(5, 7)}` : "—");
@@ -38,27 +39,26 @@ export function InjoignablesRuul() {
             Personne : chaque posteur Ruul a une vraie adresse qui marche.
           </p>
         ) : (
-          <div className="overflow-x-auto">
-            <table className="w-full text-sm">
-              <thead>
-                <tr className="border-b text-left text-xs text-muted-foreground">
-                  <th className="py-2 pr-2">Posteur</th>
-                  <th className="py-2 pr-2">HM</th>
-                  <th className="py-2 pr-2">Adresses essayées</th>
-                  <th className="py-2 pr-2">Bandeau</th>
-                </tr>
-              </thead>
-              <tbody>
+            <Table>
+              <THead>
+                <TRow>
+                  <TH>Posteur</TH>
+                  <TH>HM</TH>
+                  <TH>Adresses essayées</TH>
+                  <TH>Bandeau</TH>
+                </TRow>
+              </THead>
+              <TBody>
                 {liste.map((p) => (
-                  <tr key={p.poster_id} className="border-b align-top last:border-0" data-testid="injoignable">
-                    <td className="py-2 pr-2">
+                  <TRow key={p.poster_id} className="align-top" data-testid="injoignable">
+                    <TCell>
                       <div className="font-medium">{p.nom ?? "—"}</div>
                       <div className="text-xs text-muted-foreground">
                         {p.handle ? `@${p.handle}` : "sans @"}{p.pays ? ` · ${p.pays}` : ""}{p.onboarding ? ` · ${p.onboarding}` : ""}
                       </div>
-                    </td>
-                    <td className="py-2 pr-2" data-testid="injoignable-hm">{p.hm_nom ?? "sans HM"}</td>
-                    <td className="py-2 pr-2 text-xs">
+                    </TCell>
+                    <TCell data-testid="injoignable-hm">{p.hm_nom ?? "sans HM"}</TCell>
+                    <TCell className="text-xs">
                       {p.adresses.length ? (
                         p.adresses.map((a) => (
                           <div key={a.adresse}>
@@ -68,15 +68,14 @@ export function InjoignablesRuul() {
                       ) : (
                         <span className="text-muted-foreground">aucune adresse perso</span>
                       )}
-                    </td>
-                    <td className="py-2 pr-2 text-xs">
+                    </TCell>
+                    <TCell className="text-xs">
                       {p.bandeau_at ? `posé le ${jjmm(p.bandeau_at)}${p.bandeau_vu_at ? ", vu" : ", pas encore vu"}` : "pas encore"}
-                    </td>
-                  </tr>
+                    </TCell>
+                  </TRow>
                 ))}
-              </tbody>
-            </table>
-          </div>
+              </TBody>
+            </Table>
         )}
       </CardContent>
     </Card>

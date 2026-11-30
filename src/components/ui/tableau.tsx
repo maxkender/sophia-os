@@ -42,7 +42,7 @@ export function TH({
   className,
   align,
   ...props
-}: React.ComponentProps<"th"> & { align?: "gauche" | "droite" }) {
+}: Omit<React.ComponentProps<"th">, "align"> & { align?: "gauche" | "droite" }) {
   return (
     <th
       className={cn(MICRO_LABEL, "py-2 pr-3 align-bottom last:pr-0", align === "droite" ? "text-right" : "text-left", className)}
@@ -55,6 +55,6 @@ export function TCell({
   className,
   align,
   ...props
-}: React.ComponentProps<"td"> & { align?: "gauche" | "droite" }) {
+}: Omit<React.ComponentProps<"td">, "align"> & { align?: "gauche" | "droite" }) {
   return <td className={cn("py-1.5 pr-3 last:pr-0", align === "droite" && "text-right tabular-nums", className)} {...props} />;
 }

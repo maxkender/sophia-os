@@ -7,6 +7,7 @@ import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
 import { Input } from "@/components/ui/input";
 import { Chargement, ErreurChargement } from "@/components/ui/etats";
+import { Table, TBody, TCell, TH, THead, TRow } from "@/components/ui/tableau";
 import { useAuth } from "@/features/auth/AuthContext";
 import { deciderCkd, recreerShadowban } from "@/features/ckd/api";
 import { arreterRecrueSamedi } from "@/features/cohortes/api";
@@ -79,7 +80,7 @@ import {
   ordreStatut,
   semaineCommencee,
 } from "./statutCompte";
-import { BarreFiltres, CelluleCompte, CellulesJours, CelluleVues, Choix, EnTetesJours, TD, TH } from "./TableauComptes";
+import { BarreFiltres, CelluleCompte, CellulesJours, CelluleVues, Choix, EnTetesJours, TD } from "./TableauComptes";
 import { useFicheSamedi } from "./useFicheSamedi";
 import { BadgePosteur } from "@/features/ruul/BadgePlateforme";
 import { plateformeDe, useIdsRuul, usePlateformeDecisions } from "@/features/ruul/canal";
@@ -529,8 +530,8 @@ export function ListeSamedi({ maintenant = new Date() }: { maintenant?: Date }) 
     const contratUrl = ex?.contrat_id ? `https://www.upwork.com/nx/wm/workroom/${ex.contrat_id}/overview` : null;
     return (
       <React.Fragment key={c.compte_id}>
-        <tr className={cn("border-b border-border/40", ev.statut === "rouge" && "bg-destructive/5")} data-compte={c.handle ?? c.compte_id}>
-          <td className={TD}>
+        <TRow className={cn("border-b border-border/40", ev.statut === "rouge" && "bg-destructive/5")} data-compte={c.handle ?? c.compte_id}>
+          <TCell className={TD}>
             <Choix
               valeur={autre ? "keep" : k}
               options={CHOIX}
@@ -557,8 +558,8 @@ export function ListeSamedi({ maintenant = new Date() }: { maintenant?: Date }) 
             {!prise && aVenir(c) && (
               <p className="mt-1 max-w-48 text-[11px] text-muted-foreground" data-testid="a-venir">{t("autoOnglets.decisions.liste.samedi.aVenir")}</p>
             )}
-          </td>
-          <td className={TD}>
+          </TCell>
+          <TCell className={TD}>
             <BadgePosteur posterId={c.poster_id} className="mr-1" />
             {demandeCompte(c) && !prise ? <BadgeDemande d={demandeCompte(c)!} /> : <StatutCompte e={ev} x={ex} />}
             {idsRuul.has(c.poster_id) && <InfosCarteRuul c={cartesRuul.data?.get(c.poster_id)} lundi={lundi} />}
@@ -593,11 +594,11 @@ export function ListeSamedi({ maintenant = new Date() }: { maintenant?: Date }) 
                 )}
               </p>
             )}
-          </td>
-          <td className={TD}>
+          </TCell>
+          <TCell className={TD}>
             <CelluleReports r={reportsDe(c.poster_id)} />
-          </td>
-          <td className={TD}>
+          </TCell>
+          <TCell className={TD}>
             <CelluleCompte c={c} />
             <BadgesPosteur e={ev} x={ex} />
             <LigneHandle compteId={c.compte_id} e={etats.data?.get(c.compte_id)} admin={admin} />
@@ -609,27 +610,27 @@ export function ListeSamedi({ maintenant = new Date() }: { maintenant?: Date }) 
             >
               {t(ouvert ? "autoOnglets.decisions.liste.samedi.fiche.masquer" : "autoOnglets.decisions.liste.samedi.fiche.voir")}
             </button>
-          </td>
+          </TCell>
           {ev.recrue ? (
             <CellulesEtapes x={ex} colonnes={jours.length + 1} />
           ) : (
             <>
               <CellulesJours c={c} aujourdhui={jusqu} onJour={(j) => setOuverts((v) => ({ ...v, [c.compte_id]: j }))} />
-              <td className={`${TD} text-right tabular-nums`}>{c.lien_total}/{attendusJusquIci(c)}</td>
+              <TCell className={`${TD} text-right tabular-nums`}>{c.lien_total}/{attendusJusquIci(c)}</TCell>
             </>
           )}
-          <td className={TD}>
+          <TCell className={TD}>
             <CelluleVues c={c} />
-          </td>
-          <td className={`${TD} text-xs`}>
+          </TCell>
+          <TCell className={`${TD} text-xs`}>
             {c.nudge_envoye_at ? <Badge variant="warning">{t("autoOnglets.decisions.liste.samedi.nudge")}</Badge> : <span className="text-muted-foreground">—</span>}
-          </td>
+          </TCell>
           <CelluleContexte c={contexte.data?.get(c.poster_id)} maintenant={maintenant} />
           <CelluleAway c={contexte.data?.get(c.poster_id)} />
-        </tr>
+        </TRow>
         {(np || ouvert) && (
-          <tr className="border-b border-border/40 bg-muted/20" data-fiche={c.handle ?? c.compte_id}>
-            <td className={TD} colSpan={nbCol}>
+          <TRow className="bg-muted/20" data-fiche={c.handle ?? c.compte_id}>
+            <TCell className={TD} colSpan={nbCol}>
               <div className="space-y-2">
                 {np && (
                   <RaisonSansPaieSaisie
@@ -644,28 +645,28 @@ export function ListeSamedi({ maintenant = new Date() }: { maintenant?: Date }) 
                 )}
                 {ouvert && <FicheSamedi posterId={c.poster_id} lundi={lundi} jour={typeof ouvert === "string" ? ouvert : null} />}
               </div>
-            </td>
-          </tr>
+            </TCell>
+          </TRow>
         )}
       </React.Fragment>
     );
   };
 
   const entetes = (
-    <thead>
-      <tr className="border-b">
-        <th className={TH}>{t("autoOnglets.decisions.liste.colonnes.choix")}</th>
-        <th className={TH}>{t("autoOnglets.decisions.liste.colonnes.statut")}</th>
-        <th className={TH}>{t("autoOnglets.decisions.liste.samedi.reports.titre")}</th>
-        <th className={TH}>{t("autoOnglets.decisions.liste.colonnes.compte")}</th>
+    <THead>
+      <TRow>
+        <TH>{t("autoOnglets.decisions.liste.colonnes.choix")}</TH>
+        <TH>{t("autoOnglets.decisions.liste.colonnes.statut")}</TH>
+        <TH>{t("autoOnglets.decisions.liste.samedi.reports.titre")}</TH>
+        <TH>{t("autoOnglets.decisions.liste.colonnes.compte")}</TH>
         <EnTetesJours jours={jours} />
-        <th className={`${TH} text-right`}>{t("autoOnglets.decisions.liste.colonnes.total")}</th>
-        <th className={TH}>{t("autoOnglets.decisions.liste.colonnes.vues")}</th>
-        <th className={TH}>{t("autoOnglets.decisions.liste.colonnes.jeudi")}</th>
-        <th className={TH}>{t("autoOnglets.decisions.liste.contexte.titre")}</th>
-        <th className={TH}>{t("autoOnglets.decisions.liste.contexte.awayTitre")}</th>
-      </tr>
-    </thead>
+        <TH align="droite">{t("autoOnglets.decisions.liste.colonnes.total")}</TH>
+        <TH>{t("autoOnglets.decisions.liste.colonnes.vues")}</TH>
+        <TH>{t("autoOnglets.decisions.liste.colonnes.jeudi")}</TH>
+        <TH>{t("autoOnglets.decisions.liste.contexte.titre")}</TH>
+        <TH>{t("autoOnglets.decisions.liste.contexte.awayTitre")}</TH>
+      </TRow>
+    </THead>
   );
 
   return (
@@ -730,10 +731,10 @@ export function ListeSamedi({ maintenant = new Date() }: { maintenant?: Date }) 
             {(contexte.error || relire.error) && <span className="text-xs text-destructive">{((contexte.error ?? relire.error) as Error).message}</span>}
           </div>
           <div className="relative overflow-x-auto">
-            <table className="w-full border-collapse text-sm">
+            <Table>
               {entetes}
-              <tbody>{principaux.map(ligne)}</tbody>
-            </table>
+              <TBody>{principaux.map(ligne)}</TBody>
+            </Table>
             {principaux.length === 0 && <p className="py-3 text-sm text-muted-foreground">{t("autoOnglets.decisions.liste.samedi.rienATraiter")}</p>}
           </div>
           {!tous && confiance.length > 0 && (
@@ -741,12 +742,10 @@ export function ListeSamedi({ maintenant = new Date() }: { maintenant?: Date }) 
               <summary className="cursor-pointer px-3 py-2 text-sm font-medium">
                 {t("autoOnglets.decisions.liste.samedi.confiance", { n: confiance.length })}
               </summary>
-              <div className="overflow-x-auto">
-                <table className="w-full border-collapse text-sm">
+                <Table>
                   {entetes}
-                  <tbody>{confiance.map(ligne)}</tbody>
-                </table>
-              </div>
+                  <TBody>{confiance.map(ligne)}</TBody>
+                </Table>
             </details>
           )}
         </CardContent>

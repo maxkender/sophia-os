@@ -10,9 +10,11 @@ import { useQuery } from "@tanstack/react-query";
 import { Link } from "react-router-dom";
 import { ArrowRight, Check, ChevronDown, CircleDollarSign, Clock3, Landmark, Users } from "lucide-react";
 
-import { Card } from "@/components/ui/card";
+import { Badge } from "@/components/ui/badge";
+import { Card, EmptyState } from "@/components/ui/card";
 import { MICRO_LABEL } from "@/components/ui/micro-label";
 import { Segments } from "@/components/ui/segments";
+import { StatTile } from "@/components/ui/stat";
 import { Chargement, ErreurChargement } from "@/components/ui/etats";
 import { drapeauPays } from "@/features/moteur/pays";
 import { cn } from "@/lib/utils";
@@ -23,19 +25,21 @@ import {
 } from "./paieRuulPage";
 import { RappelsReportes } from "./RappelsReportes";
 
-const TON_CATEGORIE: Record<CategoriePaie, { pastille: string; texte: string; fond: string }> = {
-  dans_lot: { pastille: "bg-sky-500", texte: "text-sky-700 dark:text-sky-300", fond: "bg-sky-50 dark:bg-sky-950/30" },
-  paye: { pastille: "bg-emerald-500", texte: "text-emerald-700 dark:text-emerald-300", fond: "bg-emerald-50 dark:bg-emerald-950/30" },
-  pas_pret: { pastille: "bg-amber-500", texte: "text-amber-700 dark:text-amber-300", fond: "bg-amber-50 dark:bg-amber-950/30" },
-  exclu: { pastille: "bg-zinc-400", texte: "text-zinc-600 dark:text-zinc-300", fond: "bg-zinc-50 dark:bg-zinc-900/40" },
+/** La couleur (du thème) de chaque catégorie : la pastille du filtre et le badge du nombre. */
+const VARIANTE_CATEGORIE: Record<CategoriePaie, "info" | "success" | "warning" | "neutral"> = {
+  dans_lot: "info",
+  paye: "success",
+  pas_pret: "warning",
+  exclu: "neutral",
+};
+const PASTILLE: Record<CategoriePaie, string> = {
+  dans_lot: "bg-info",
+  paye: "bg-success",
+  pas_pret: "bg-warning",
+  exclu: "bg-muted-foreground/40",
 };
 
-const TON_STATUT = {
-  attente: "border-amber-200 bg-amber-50 text-amber-800 dark:border-amber-900 dark:bg-amber-950/40 dark:text-amber-200",
-  ok: "border-emerald-200 bg-emerald-50 text-emerald-800 dark:border-emerald-900 dark:bg-emerald-950/40 dark:text-emerald-200",
-  alerte: "border-red-200 bg-red-50 text-red-800 dark:border-red-900 dark:bg-red-950/40 dark:text-red-200",
-  neutre: "border-border bg-muted/50 text-muted-foreground",
-} as const;
+const VARIANTE_STATUT = { attente: "warning", ok: "success", alerte: "error", neutre: "neutral" } as const;
 
 const dateHeure = (iso: string | null) =>
   iso ? new Date(iso).toLocaleString("fr-FR", { day: "numeric", month: "short", hour: "2-digit", minute: "2-digit", timeZone: "Europe/Paris" }) : null;
@@ -69,7 +73,7 @@ export function PagePaieRuul() {
               cle: c,
               contenu: (
                 <span className="flex items-center gap-1.5">
-                  <span className={cn("size-2 rounded-full", TON_CATEGORIE[c].pastille)} aria-hidden />
+                  <span className={cn("size-2 rounded-full", PASTILLE[c])} aria-hidden />
                   {LIBELLE_CATEGORIE[c]} · {comptes[c].nb}
                 </span>
               ),
@@ -78,7 +82,7 @@ export function PagePaieRuul() {
           <p className="text-xs text-muted-foreground">{AIDE_CATEGORIE[active]}</p>
         </div>
         {lignes.length === 0 ? (
-          <Card className="px-5 py-8 text-center text-sm text-muted-foreground">Personne dans « {LIBELLE_CATEGORIE[active]} » pour cette semaine.</Card>
+          <EmptyState title={`Personne dans « ${LIBELLE_CATEGORIE[active]} » pour cette semaine.`} />
         ) : active === "exclu" || active === "pas_pret" ? (
           <ParRaison lignes={lignes} categorie={active} semaine={d.semaine} />
         ) : (
@@ -130,25 +134,25 @@ function CarteLot({ data, comptes }: { data: NonNullable<Awaited<ReturnType<type
             {lot?.lu_at ? <> · relu chez Ruul le {dateHeure(lot.lu_at)}</> : null}
           </p>
         </div>
-        <span className={cn("inline-flex w-fit items-center gap-1.5 rounded-full border px-3 py-1 text-sm font-medium", TON_STATUT[statut.ton])} data-testid="statut-ruul">
-          {statut.ton === "ok" ? <Check className="size-4" /> : <Clock3 className="size-4" />}
+        <Badge size="lg" variant={VARIANTE_STATUT[statut.ton]} className="w-fit" data-testid="statut-ruul">
+          {statut.ton === "ok" ? <Check /> : <Clock3 />}
           {statut.texte}
-        </span>
+        </Badge>
       </div>
 
       <div className="grid grid-cols-2 gap-px bg-border/70 lg:grid-cols-4">
-        <Case icone={CircleDollarSign} label="Total du lot" valeur={dollars(lot?.total ?? comptes.dans_lot.total + comptes.paye.total)} detail="net versé aux posteurs" />
-        <Case icone={Users} label="Posteurs dans le lot" valeur={String(lot?.nb ?? comptes.dans_lot.nb + comptes.paye.nb)} detail={`${comptes.paye.nb} confirmé${comptes.paye.nb > 1 ? "s" : ""} par Ruul`} />
-        <Case
-          icone={Landmark}
+        <StatTile icone={<CircleDollarSign className="size-3.5" aria-hidden />} label="Total du lot" value={dollars(lot?.total ?? comptes.dans_lot.total + comptes.paye.total)} detail="net versé aux posteurs" />
+        <StatTile icone={<Users className="size-3.5" aria-hidden />} label="Posteurs dans le lot" value={String(lot?.nb ?? comptes.dans_lot.nb + comptes.paye.nb)} detail={`${comptes.paye.nb} confirmé${comptes.paye.nb > 1 ? "s" : ""} par Ruul`} />
+        <StatTile
+          icone={<Landmark className="size-3.5" aria-hidden />}
           label="Virement à faire"
-          valeur={lot?.a_virer != null ? `${Number(lot.a_virer).toLocaleString("fr-FR", { maximumFractionDigits: 2 })} ${lot.devise ?? ""}`.trim() : "—"}
+          value={lot?.a_virer != null ? `${Number(lot.a_virer).toLocaleString("fr-FR", { maximumFractionDigits: 2 })} ${lot.devise ?? ""}`.trim() : "—"}
           detail={lot?.reference ? `référence ${lot.reference}` : "frais Ruul compris"}
         />
-        <Case
-          icone={Clock3}
+        <StatTile
+          icone={<Clock3 className="size-3.5" aria-hidden />}
           label="En attente"
-          valeur={String(comptes.pas_pret.nb)}
+          value={String(comptes.pas_pret.nb)}
           detail={comptes.pas_pret.nb ? `${dollars(comptes.pas_pret.total)} gardés pour plus tard` : "personne"}
         />
       </div>
@@ -159,16 +163,16 @@ function CarteLot({ data, comptes }: { data: NonNullable<Awaited<ReturnType<type
             <span
               className={cn(
                 "flex size-7 shrink-0 items-center justify-center rounded-full border text-xs font-semibold",
-                e.fait ? "border-emerald-500 bg-emerald-500 text-white" : "border-dashed text-muted-foreground",
+                e.fait ? "border-success bg-success text-white" : "border-dashed text-muted-foreground",
               )}
             >
               {e.fait ? <Check className="size-3.5" /> : i + 1}
             </span>
             <div className="min-w-0">
               <p className={cn("text-sm", e.fait ? "font-medium" : "text-muted-foreground")}>{e.libelle}</p>
-              <p className="text-[11px] text-muted-foreground">{dateHeure(e.le) ?? (e.fait ? "fait" : "à venir")}</p>
+              <p className="text-xs text-muted-foreground">{dateHeure(e.le) ?? (e.fait ? "fait" : "à venir")}</p>
             </div>
-            {i < etapes.length - 1 && <span className={cn("mx-3 hidden h-px flex-1 sm:block", e.fait ? "bg-emerald-400" : "bg-border")} aria-hidden />}
+            {i < etapes.length - 1 && <span className={cn("mx-3 hidden h-px flex-1 sm:block", e.fait ? "bg-success/70" : "bg-border")} aria-hidden />}
           </li>
         ))}
       </ol>
@@ -182,16 +186,6 @@ function CarteLot({ data, comptes }: { data: NonNullable<Awaited<ReturnType<type
   );
 }
 
-function Case({ icone: Icone, label, valeur, detail }: { icone: typeof Users; label: string; valeur: string; detail: string }) {
-  return (
-    <div className="flex min-w-0 flex-col gap-1 bg-card px-5 py-4">
-      <p className={cn(MICRO_LABEL, "flex items-center gap-1.5")}><Icone className="size-3.5" aria-hidden /> {label}</p>
-      <p className="text-2xl font-semibold leading-tight tabular-nums">{valeur}</p>
-      <p className="truncate text-xs text-muted-foreground">{detail}</p>
-    </div>
-  );
-}
-
 function Posteur({ l, semaine }: { l: LignePaieRuul; semaine: string }) {
   return (
     <div className="min-w-0">
@@ -199,7 +193,7 @@ function Posteur({ l, semaine }: { l: LignePaieRuul; semaine: string }) {
         <span className="mr-1.5" aria-hidden>{drapeauPays(l.pays)}</span>
         {l.nom}
       </p>
-      <p className="text-[11px] text-muted-foreground">
+      <p className="text-xs text-muted-foreground">
         {l.ruul_onboarding === "READY" ? "Prêt chez Ruul" : libelleOnboarding(l.ruul_onboarding)}
         {l.semaine !== semaine ? ` · semaine du ${libelleSemaine(l.semaine)}` : ""}
         {l.rattrapage ? " · rattrapage" : ""}
@@ -212,7 +206,7 @@ function Montant({ l }: { l: LignePaieRuul }) {
   return (
     <div className="text-right">
       <p className="text-sm font-semibold tabular-nums">{dollars(montantLigne(l))}</p>
-      {Number(l.bonus ?? 0) > 0 && <p className="text-[11px] text-muted-foreground">dont bonus {dollars(l.bonus)}</p>}
+      {Number(l.bonus ?? 0) > 0 && <p className="text-xs text-muted-foreground">dont bonus {dollars(l.bonus)}</p>}
     </div>
   );
 }
@@ -235,8 +229,8 @@ function TableLignes({ lignes, semaine }: { lignes: LignePaieRuul[]; semaine: st
               {l.faits ?? 0}/{l.prevus ?? 0} posts{l.nb_comptes && l.nb_comptes > 1 ? ` · ${l.nb_comptes} comptes` : ""}
             </p>
             <p className="order-4 sm:order-none">
-              <span className={cn("inline-flex rounded-full border px-2 py-0.5 text-[11px] font-medium", TON_STATUT[s.ton])}>{s.texte}</span>
-              {l.ruul_echec && <span className="mt-0.5 block text-[11px] text-destructive">{l.ruul_echec}</span>}
+              <Badge variant={VARIANTE_STATUT[s.ton]}>{s.texte}</Badge>
+              {l.ruul_echec && <span className="mt-0.5 block text-xs text-destructive">{l.ruul_echec}</span>}
             </p>
             <Montant l={l} />
           </div>
@@ -249,7 +243,6 @@ function TableLignes({ lignes, semaine }: { lignes: LignePaieRuul[]; semaine: st
 function ParRaison({ lignes, categorie, semaine }: { lignes: LignePaieRuul[]; categorie: CategoriePaie; semaine: string }) {
   const groupes = grouperParRaison(lignes);
   const [ouverts, setOuverts] = React.useState<Set<string>>(() => new Set(groupes.length === 1 ? [groupes[0]!.raison] : []));
-  const ton = TON_CATEGORIE[categorie];
   return (
     <div className="space-y-2">
       {groupes.map((g) => {
@@ -260,9 +253,9 @@ function ParRaison({ lignes, categorie, semaine }: { lignes: LignePaieRuul[]; ca
               type="button"
               aria-expanded={ouvert}
               onClick={() => setOuverts((o) => { const n = new Set(o); if (n.has(g.raison)) n.delete(g.raison); else n.add(g.raison); return n; })}
-              className={cn("flex w-full items-center gap-3 px-5 py-3 text-left transition-colors hover:bg-muted/40", ouvert && ton.fond)}
+              className={cn("flex w-full items-center gap-3 px-5 py-3 text-left transition-colors hover:bg-muted/40", ouvert && "bg-muted/40")}
             >
-              <span className={cn("flex min-w-9 items-center justify-center rounded-md px-2 py-1 text-sm font-semibold tabular-nums", ton.fond, ton.texte)}>{g.lignes.length}</span>
+              <Badge size="lg" variant={VARIANTE_CATEGORIE[categorie]} className="min-w-9 font-semibold tabular-nums">{g.lignes.length}</Badge>
               <span className="min-w-0 flex-1 text-sm">{g.raison}</span>
               {categorie === "pas_pret" && <span className="text-sm font-medium tabular-nums">{dollars(g.total)}</span>}
               <ChevronDown className={cn("size-4 shrink-0 text-muted-foreground transition-transform", ouvert && "rotate-180")} aria-hidden />
@@ -312,9 +305,7 @@ function Historique({ historique, semaine, onChoisir }: { historique: LotHistori
             >
               <span className="font-medium">{libelleSemaine(h.semaine)}</span>
               <span>
-                <span className={cn("inline-flex rounded-full border px-2 py-0.5 text-[11px] font-medium", TON_STATUT[h.statut ? s.ton : "neutre"])}>
-                  {h.statut ? s.texte : "Pas de lot"}
-                </span>
+                <Badge variant={VARIANTE_STATUT[h.statut ? s.ton : "neutre"]}>{h.statut ? s.texte : "Pas de lot"}</Badge>
               </span>
               <span className="tabular-nums md:text-right">{h.total != null ? dollars(h.total) : "—"}</span>
               <span className="tabular-nums text-muted-foreground md:text-right">{h.nb ?? 0} posteur{(h.nb ?? 0) > 1 ? "s" : ""}</span>

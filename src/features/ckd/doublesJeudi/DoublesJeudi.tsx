@@ -10,6 +10,7 @@ import { Check, ExternalLink, Loader2, RefreshCw, Sparkles, Star, X } from "luci
 import { Button } from "@/components/ui/button";
 import { MICRO_LABEL } from "@/components/ui/micro-label";
 import { Chargement, ErreurChargement } from "@/components/ui/etats";
+import { Table, TBody, TCell, TH, THead, TRow } from "@/components/ui/tableau";
 import { aujourdhuiParis } from "@/features/moteur/cohortes";
 import { drapeauPays } from "@/features/moteur/pays";
 import { cn } from "@/lib/utils";
@@ -195,27 +196,27 @@ function ResumeLundi({ lundi, lignes }: { lundi: string; lignes: LigneLundi[] })
         <Chiffre n={tot.d} libelle="2e comptes" />
         <Chiffre n={tot.t} libelle="comptes" fort />
       </div>
-      <table className="w-full text-sm">
-        <thead>
-          <tr className="border-y bg-muted/20 text-left">
-            <th className={cn(MICRO_LABEL, "px-4 py-1.5 font-medium")}>Pays</th>
-            <th className={cn(MICRO_LABEL, "px-2 py-1.5 text-right font-medium")}>Nouv.</th>
-            <th className={cn(MICRO_LABEL, "px-2 py-1.5 text-right font-medium")}>2e</th>
-            <th className={cn(MICRO_LABEL, "px-4 py-1.5 text-right font-medium")}>Total</th>
-          </tr>
-        </thead>
-        <tbody className="divide-y">
+      <Table>
+        <THead>
+          <TRow className="border-y bg-muted/20">
+            <TH className={cn(MICRO_LABEL, "px-4 py-1.5 font-medium")}>Pays</TH>
+            <TH className={cn(MICRO_LABEL, "px-2 py-1.5 text-right font-medium")}>Nouv.</TH>
+            <TH className={cn(MICRO_LABEL, "px-2 py-1.5 text-right font-medium")}>2e</TH>
+            <TH className={cn(MICRO_LABEL, "px-4 py-1.5 text-right font-medium")}>Total</TH>
+          </TRow>
+        </THead>
+        <TBody className="divide-y">
           {lignes.map((l) => (
-            <tr key={l.pays}>
-              <td className="px-4 py-1.5"><span className="mr-1.5" aria-hidden>{drapeauPays(l.pays)}</span>{l.pays}</td>
-              <td className="px-2 py-1.5 text-right tabular-nums">{l.nouveaux}</td>
-              <td className="px-2 py-1.5 text-right tabular-nums">{l.doubles || "—"}</td>
-              <td className="px-4 py-1.5 text-right font-semibold tabular-nums">{l.total}</td>
-            </tr>
+            <TRow key={l.pays}>
+              <TCell><span className="mr-1.5" aria-hidden>{drapeauPays(l.pays)}</span>{l.pays}</TCell>
+              <TCell className="text-right tabular-nums">{l.nouveaux}</TCell>
+              <TCell className="text-right tabular-nums">{l.doubles || "—"}</TCell>
+              <TCell className="text-right font-semibold tabular-nums">{l.total}</TCell>
+            </TRow>
           ))}
-          {!lignes.length && <tr><td colSpan={4} className="px-4 py-4 text-center text-xs text-muted-foreground">Personne pour lundi pour l'instant.</td></tr>}
-        </tbody>
-      </table>
+          {!lignes.length && <TRow><TCell colSpan={4} className="text-center text-xs text-muted-foreground">Personne pour lundi pour l'instant.</TCell></TRow>}
+        </TBody>
+      </Table>
     </aside>
   );
 }

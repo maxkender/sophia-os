@@ -1,10 +1,16 @@
 import { useQuery, useQueryClient } from "@tanstack/react-query";
 import * as React from "react";
 
+import { Check, Landmark, TriangleAlert } from "lucide-react";
+
+import { Alert, AlertDescription, AlertTitle } from "@/components/ui/alert";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
 import { Input } from "@/components/ui/input";
+import { StatGroup, StatTile } from "@/components/ui/stat";
+
 import { ErreurChargement } from "@/components/ui/etats";
+import { Table, TBody, TCell, TH, THead, TRow } from "@/components/ui/tableau";
 import { telechargerCsv, versCsv } from "@/lib/csv";
 
 import {
@@ -147,31 +153,37 @@ function LotRuulCarte() {
         </CardDescription>
       </CardHeader>
       <CardContent className="space-y-4">
-        <div className="grid gap-3 sm:grid-cols-3" data-testid="totaux-ruul">
-          <div className="rounded-lg border border-emerald-500/40 bg-emerald-500/5 px-3 py-2">
-            <div className="text-2xl font-semibold" data-testid="total-payable">{dollars(d.totaux?.payable ?? total)}</div>
-            <div className="text-xs text-muted-foreground">
-              Payable (READY) · {d.totaux?.nb_payable ?? d.lignes.length} posteur(s)
-              {d.totaux?.pret !== undefined ? ` · prêt à envoyer ${dollars(d.totaux.pret)} (${d.totaux.nb_pret ?? 0})` : ""}
-            </div>
+        <StatGroup grilleClassName="sm:grid-cols-3 lg:grid-cols-3" data-testid="totaux-ruul">
+          <StatTile
+            label="Payable"
+            tone="succes"
+            value={<span data-testid="total-payable">{dollars(d.totaux?.payable ?? total)}</span>}
+            detail={
+              <>
+                Payable (READY) · {d.totaux?.nb_payable ?? d.lignes.length} posteur(s)
+                {d.totaux?.pret !== undefined ? ` · prêt à envoyer ${dollars(d.totaux.pret)} (${d.totaux.nb_pret ?? 0})` : ""}
+              </>
+            }
+          />
+          <StatTile
+            label="En attente"
+            tone="attention"
+            value={<span data-testid="total-attente">{dollars(d.totaux?.en_attente ?? attente)}</span>}
+            detail={<>En attente (pas encore READY) · {d.totaux?.nb_en_attente ?? new Set(enAttente.map((r) => r.poster_id)).size} posteur(s)</>}
+          />
+          <div className="contents" data-testid="total-frais">
+            <StatTile
+              label="À virer"
+              value={devis?.payment.total != null ? `${Number(devis.payment.total).toFixed(2)} ${devis.currency}` : "—"}
+              detail={
+                devis
+                  ? `Total à virer, frais Ruul compris (${devis.lignes} ligne(s), ${dollars(devis.net_usd)} nets${nbPaquets > 1 ? `, en ${nbPaquets} paiements Ruul donc ${nbPaquets} virements` : ""})${devis.env === "sandbox" ? " · SANDBOX" : ""}`
+                  : "Total avec les frais : clique « Calculer les frais »"
+              }
+            />
           </div>
-          <div className="rounded-lg border border-amber-500/40 bg-amber-500/5 px-3 py-2">
-            <div className="text-2xl font-semibold" data-testid="total-attente">{dollars(d.totaux?.en_attente ?? attente)}</div>
-            <div className="text-xs text-muted-foreground">
-              En attente (pas encore READY) · {d.totaux?.nb_en_attente ?? new Set(enAttente.map((r) => r.poster_id)).size} posteur(s)
-            </div>
-          </div>
-          <div className="rounded-lg border px-3 py-2" data-testid="total-frais">
-            <div className="text-2xl font-semibold">
-              {devis?.payment.total != null ? `${Number(devis.payment.total).toFixed(2)} ${devis.currency}` : "—"}
-            </div>
-            <div className="text-xs text-muted-foreground">
-              {devis
-                ? `Total à virer, frais Ruul compris (${devis.lignes} ligne(s), ${dollars(devis.net_usd)} nets${nbPaquets > 1 ? `, en ${nbPaquets} paiements Ruul donc ${nbPaquets} virements` : ""})${devis.env === "sandbox" ? " · SANDBOX" : ""}`
-                : "Total avec les frais : clique « Calculer les frais »"}
-            </div>
-          </div>
-        </div>
+
+        </StatGroup>
         {envois.length > 0 ? (
           <div className="space-y-3 text-sm" data-testid="paiements-ruul">
             {envois.map((e) => (
@@ -186,7 +198,7 @@ function LotRuulCarte() {
                   ) : e.resultat === "refuse" ? (
                     <span className="text-destructive"> · refusé par Ruul{e.erreur ? ` : ${e.erreur}` : ""} (reclique : il repart à neuf)</span>
                   ) : (
-                    <span className="text-amber-700"> · pas encore de réponse claire de Ruul : reclique, le même envoi repart sans doublon</span>
+                    <span className="text-warning-foreground"> · pas encore de réponse claire de Ruul : reclique, le même envoi repart sans doublon</span>
                   )}
                 </p>
                 {e.resultat === "cree" && e.funding ? <VirementRuul funding={e.funding} /> : null}
@@ -204,13 +216,15 @@ function LotRuulCarte() {
             {d.lot.ruul_funding ? <VirementRuul funding={d.lot.ruul_funding} /> : null}
           </div>
         ) : d.lot?.ruul_envoi?.resultat === "inconnu" ? (
-          <p className="text-sm text-amber-700" data-testid="envoi-inconnu">
+          <p className="text-sm text-warning-foreground" data-testid="envoi-inconnu">
             Le dernier envoi à Ruul n'a pas eu de réponse claire. Reclique « Créer le paiement Ruul » : le même envoi repart, sans doublon.
           </p>
         ) : null}
         {aValider.length > 0 ? (
-          <div className="space-y-1 rounded-lg border border-amber-500/40 bg-amber-500/5 px-3 py-2 text-sm" data-testid="a-valider-ruul">
-            <p className="font-medium">À valider avant l'envoi ({aValider.length})</p>
+          <Alert variant="warning" data-testid="a-valider-ruul">
+            <TriangleAlert />
+            <AlertTitle>À valider avant l'envoi ({aValider.length})</AlertTitle>
+            <AlertDescription className="gap-1 text-foreground">
             {aValider.map((l) => (
               <div key={l.poster_id} className="flex flex-wrap items-center gap-2">
                 <span>{l.nom} · {dollars(l.total)} · {(l.a_verifier ?? []).join(" · ")}</span>
@@ -222,12 +236,18 @@ function LotRuulCarte() {
                 ) : null}
               </div>
             ))}
-          </div>
+            </AlertDescription>
+          </Alert>
         ) : null}
         {alertes.length > 0 ? (
-          <ul className="space-y-0.5 rounded-lg border border-amber-500/40 bg-amber-500/5 px-3 py-2 text-sm" data-testid="alertes-ruul">
-            {alertes.map((a) => <li key={a}>⚠ {a}</li>)}
-          </ul>
+          <Alert variant="warning" data-testid="alertes-ruul">
+            <TriangleAlert />
+            <AlertDescription className="text-foreground">
+              <ul className="space-y-0.5">
+                {alertes.map((a) => <li key={a}>{a}</li>)}
+              </ul>
+            </AlertDescription>
+          </Alert>
         ) : null}
         <div className="flex flex-wrap items-center gap-2">
           {!statut || statut === "prepare" ? (
@@ -298,50 +318,48 @@ function LotRuulCarte() {
         </div>
         {message ? <p className="text-sm" role="status">{message}</p> : null}
         {d.lignes.length > 0 ? (
-          <div className="overflow-x-auto">
-            <table className="w-full text-sm" data-testid="lignes-ruul">
-              <thead>
-                <tr className="border-b text-left text-xs text-muted-foreground">
+            <Table data-testid="lignes-ruul">
+              <THead>
+                <TRow>
                   {["Nom", "Email Ruul", "Statut Ruul", "Comptes", "Posts faits / prévus", "Tarif", "Retenue", "Bonus", "Semaine(s)", "Pourquoi ce montant", "TOTAL net", "OK"].map((h) => (
-                    <th key={h} className="py-2 pr-3">{h}</th>
+                    <TH key={h}>{h}</TH>
                   ))}
-                </tr>
-              </thead>
-              <tbody>
+                </TRow>
+              </THead>
+              <TBody>
                 {d.lignes.map((l) => {
                   const bonus = l.semaines.flatMap((s) => s.bonus_detail ?? []);
                   const tarifs = [...new Set(l.semaines.map((s) => s.tarif).filter((t) => t != null))];
                   return (
-                    <tr key={l.poster_id} className="border-b border-border/40 align-top">
-                      <td className="py-1.5 pr-3 font-medium">{l.nom}</td>
-                      <td className="py-1.5 pr-3">{l.ruul_email ?? <span className="text-destructive">manquant</span>}</td>
-                      <td className="py-1.5 pr-3">{l.ruul_onboarding ? LIBELLE_ONBOARDING_COURT[l.ruul_onboarding] ?? l.ruul_onboarding : "—"}</td>
-                      <td className="py-1.5 pr-3 tabular-nums">{Math.max(0, ...l.semaines.map((s) => Number(s.nb_comptes ?? 0)))}</td>
-                      <td className="py-1.5 pr-3 tabular-nums">{somme(l, (s) => Number(s.faits ?? 0))} / {somme(l, (s) => Number(s.prevus ?? 0))}</td>
-                      <td className="py-1.5 pr-3 tabular-nums">{tarifs.length ? tarifs.map((t) => `${t} $`).join(", ") : "—"}</td>
-                      <td className="py-1.5 pr-3 tabular-nums">{somme(l, (s) => Number(s.retenue ?? 0)) ? dollars(somme(l, (s) => Number(s.retenue ?? 0))) : "—"}</td>
-                      <td className="py-1.5 pr-3 text-xs">
+                    <TRow key={l.poster_id} className="align-top">
+                      <TCell className="font-medium">{l.nom}</TCell>
+                      <TCell>{l.ruul_email ?? <span className="text-destructive">manquant</span>}</TCell>
+                      <TCell>{l.ruul_onboarding ? LIBELLE_ONBOARDING_COURT[l.ruul_onboarding] ?? l.ruul_onboarding : "—"}</TCell>
+                      <TCell className="tabular-nums">{Math.max(0, ...l.semaines.map((s) => Number(s.nb_comptes ?? 0)))}</TCell>
+                      <TCell className="tabular-nums">{somme(l, (s) => Number(s.faits ?? 0))} / {somme(l, (s) => Number(s.prevus ?? 0))}</TCell>
+                      <TCell className="tabular-nums">{tarifs.length ? tarifs.map((t) => `${t} $`).join(", ") : "—"}</TCell>
+                      <TCell className="tabular-nums">{somme(l, (s) => Number(s.retenue ?? 0)) ? dollars(somme(l, (s) => Number(s.retenue ?? 0))) : "—"}</TCell>
+                      <TCell className="text-xs">
                         {bonus.length ? bonus.map((b, i) => <div key={i}>{b.type} : {dollars(b.montant)}{b.detail ? ` (${b.detail})` : ""}</div>) : "—"}
-                      </td>
-                      <td className="py-1.5 pr-3 text-xs">
+                      </TCell>
+                      <TCell className="text-xs">
                         {l.semaines.map((s) => (
                           <div key={s.id}>
                             {jourMois(s.semaine)} : {dollars(s.montant)}{s.rattrapage ? " · rattrapage" : ""}{s.paye_at ? " · payé" : ""}
                             {s.ecart ? <span className="text-destructive"> · {s.ecart}</span> : null}
                           </div>
                         ))}
-                      </td>
-                      <td className="max-w-72 py-1.5 pr-3 text-xs text-muted-foreground" data-testid="pourquoi-montant">
+                      </TCell>
+                      <TCell className="max-w-72 text-xs text-muted-foreground" data-testid="pourquoi-montant">
                         {l.semaines.map((s) => s.pourquoi ? <div key={s.id}>{l.semaines.length > 1 ? `${jourMois(s.semaine)} : ` : ""}{s.pourquoi}</div> : null)}
-                      </td>
-                      <td className="py-1.5 pr-3 font-semibold tabular-nums">{dollars(l.total)}</td>
-                      <td className="py-1.5 pr-3 text-xs">{l.valide === false ? <span className="text-amber-600">à valider</span> : "✓"}</td>
-                    </tr>
+                      </TCell>
+                      <TCell className="font-semibold tabular-nums">{dollars(l.total)}</TCell>
+                      <TCell className="text-xs">{l.valide === false ? <span className="text-warning-foreground">à valider</span> : <Check className="size-3.5 text-success" aria-label="validée" />}</TCell>
+                    </TRow>
                   );
                 })}
-              </tbody>
-            </table>
-          </div>
+              </TBody>
+            </Table>
         ) : null}
         {enAttente.length > 0 ? (
           <div className="text-sm" data-testid="reportes-ruul">
@@ -390,7 +408,9 @@ const LIBELLE_CHAMP: Record<string, string> = {
 export function VirementRuul({ funding }: { funding: FundingRuul }) {
   const comptes = funding.accounts ?? [];
   return (
-    <div className="space-y-2 rounded-lg border border-sky-500/40 bg-sky-500/5 px-3 py-2 text-sm" data-testid="virement-ruul">
+    <Alert variant="info" data-testid="virement-ruul">
+      <Landmark />
+      <AlertDescription className="gap-2 text-foreground">
       <p className="font-medium">
         À virer depuis Qonto : <b>{funding.dueAmount != null ? `${Number(funding.dueAmount).toFixed(2)} ${funding.currency ?? ""}` : "?"}</b>
         {funding.reference ? <> · référence à mettre sur le virement : <b className="font-mono">{funding.reference}</b></> : null}
@@ -406,7 +426,8 @@ export function VirementRuul({ funding }: { funding: FundingRuul }) {
         </dl>
       ))}
       <p className="text-xs text-muted-foreground">Ruul paie chaque posteur dès que le virement arrive (et qu'il est READY).</p>
-    </div>
+      </AlertDescription>
+    </Alert>
   );
 }
 

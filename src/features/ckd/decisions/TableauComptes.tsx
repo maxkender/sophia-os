@@ -3,6 +3,7 @@ import { useTranslation } from "react-i18next";
 
 import { Badge } from "@/components/ui/badge";
 import { Input } from "@/components/ui/input";
+import { TCell, TH } from "@/components/ui/tableau";
 import { HandleTiktok } from "@/features/ckd/cohorte/liens";
 import { cn } from "@/lib/utils";
 import { localeDate } from "@/locales/localeDate";
@@ -19,8 +20,8 @@ import { type CompteSemaine, type FiltresListe, optionsFiltres, type Tri } from 
 const selectClass =
   "h-8 max-w-full rounded-md border border-input bg-background px-2 text-sm shadow-sm focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-ring";
 
-export const TH = "pb-2 pr-3 text-left text-[11px] font-medium uppercase tracking-wide text-muted-foreground";
-export const TD = "py-2 pr-3 align-top";
+/** Les cellules des tableaux de comptes restent alignées en haut (TCell donne le reste). */
+export const TD = "align-top";
 
 export function BarreFiltres({
   liste,
@@ -115,9 +116,9 @@ export function EnTetesJours({ jours }: { jours: readonly string[] }) {
   return (
     <>
       {jours.map((j) => (
-        <th key={j} className={cn(TH, "text-center")}>
+        <TH key={j} className={cn("text-center")}>
           {fmt.format(new Date(`${j}T12:00:00Z`))}
-        </th>
+        </TH>
       ))}
     </>
   );
@@ -132,7 +133,7 @@ export function CellulesJours({ c, aujourdhui, onJour }: { c: CompteSemaine; auj
         const texte = j.prevus === 0 && j.lien === 0 ? "–" : `${j.lien}/${j.prevus}`;
         const classe = cn(manque && "font-semibold text-warning-foreground", j.prevus === 0 && "text-muted-foreground");
         return (
-          <td key={j.jour} className={cn(TD, "text-center tabular-nums")} data-jour={j.jour}>
+          <TCell key={j.jour} className={cn(TD, "text-center tabular-nums")} data-jour={j.jour}>
             {/* Prompt 12 : un clic sur une case jour montre les liens de ce jour-là et leur statut. */}
             {onJour && j.prevus + j.lien > 0 ? (
               <button type="button" className={cn(classe, "underline-offset-2 hover:underline")} onClick={() => onJour(j.jour)}>
@@ -141,7 +142,7 @@ export function CellulesJours({ c, aujourdhui, onJour }: { c: CompteSemaine; auj
             ) : (
               <span className={classe}>{texte}</span>
             )}
-          </td>
+          </TCell>
         );
       })}
     </>

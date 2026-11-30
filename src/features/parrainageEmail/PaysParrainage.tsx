@@ -1,6 +1,7 @@
 import * as React from "react";
 
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
+import { Table, TBody, TCell, TH, THead, TRow } from "@/components/ui/tableau";
 
 export interface LignePaysParrainage {
   pays: string;
@@ -61,32 +62,30 @@ export function PaysParrainage({ lignes, changer }: PropsPaysParrainage) {
             </button>
           ))}
         </div>
-        <div className="overflow-x-auto">
-          <table className="w-full text-sm">
-            <thead>
-              <tr className="border-b text-left text-xs text-muted-foreground">
-                <th className="py-2 pr-3">Pays</th>
-                <th className="py-2 pr-3">Zone · tarif</th>
-                <th className="py-2 pr-3">Langue de l'email</th>
-                <th className="py-2 pr-3">Envoi automatique</th>
-                <th className="py-2 pr-3">Recrutement ouvert</th>
-                <th className="py-2 pr-3">En attente</th>
-              </tr>
-            </thead>
-            <tbody>
+          <Table>
+            <THead>
+              <TRow>
+                <TH>Pays</TH>
+                <TH>Zone · tarif</TH>
+                <TH>Langue de l'email</TH>
+                <TH>Envoi automatique</TH>
+                <TH>Recrutement ouvert</TH>
+                <TH>En attente</TH>
+              </TRow>
+            </THead>
+            <TBody>
               {vues.map((l) => (
-                <tr key={l.pays} className="border-b border-border/40">
-                  <td className="py-1.5 pr-3"><b>{l.nom}</b> <span className="text-xs text-muted-foreground">{l.pays}</span></td>
-                  <td className="py-1.5 pr-3">{l.zone ?? "—"}{l.tarif !== null ? ` · ${l.tarif} $` : ""}</td>
-                  <td className="py-1.5 pr-3">{l.langue}</td>
-                  <td className="py-1.5 pr-3"><Bascule on={l.envoi_auto} libelle={`Envoi automatique ${l.nom}`} onClick={() => changer(l.pays, "envoi_auto", !l.envoi_auto)} /></td>
-                  <td className="py-1.5 pr-3"><Bascule on={l.recrutement_ouvert} libelle={`Recrutement ouvert ${l.nom}`} onClick={() => changer(l.pays, "recrutement_ouvert", !l.recrutement_ouvert)} /></td>
-                  <td className="py-1.5 pr-3">{l.attente || ""}</td>
-                </tr>
+                <TRow key={l.pays}>
+                  <TCell><b>{l.nom}</b> <span className="text-xs text-muted-foreground">{l.pays}</span></TCell>
+                  <TCell>{l.zone ?? "—"}{l.tarif !== null ? ` · ${l.tarif} $` : ""}</TCell>
+                  <TCell>{l.langue}</TCell>
+                  <TCell><Bascule on={l.envoi_auto} libelle={`Envoi automatique ${l.nom}`} onClick={() => changer(l.pays, "envoi_auto", !l.envoi_auto)} /></TCell>
+                  <TCell><Bascule on={l.recrutement_ouvert} libelle={`Recrutement ouvert ${l.nom}`} onClick={() => changer(l.pays, "recrutement_ouvert", !l.recrutement_ouvert)} /></TCell>
+                  <TCell>{l.attente || ""}</TCell>
+                </TRow>
               ))}
-            </tbody>
-          </table>
-        </div>
+            </TBody>
+          </Table>
       </CardContent>
     </Card>
   );

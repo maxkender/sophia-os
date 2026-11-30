@@ -40,6 +40,7 @@ export function StatTile({
   aide,
   trend,
   tone = "neutre",
+  compact = false,
 }: {
   label: string;
   /** Une petite icône devant l'intitulé (facultative). */
@@ -53,9 +54,11 @@ export function StatTile({
   trend?: ReadonlyArray<number | null>;
   /** `alerte` en rouge, `attention` en orange, `succes` en vert (couleurs du thème). */
   tone?: "neutre" | "alerte" | "attention" | "succes";
+  /** Une case plus serrée, pour une carte étroite (trois chiffres côte à côte). */
+  compact?: boolean;
 }) {
   return (
-    <div className="flex min-w-0 flex-col gap-1 bg-card px-5 py-4">
+    <div className={cn("flex min-w-0 flex-col gap-1 bg-card", compact ? "px-3 py-2.5" : "px-5 py-4")}>
       <p className={cn(MICRO_LABEL, "flex items-start gap-1")}>
         {icone}
         <span>{label}</span>
@@ -63,7 +66,7 @@ export function StatTile({
       </p>
       <p
         className={cn(
-          "text-2xl font-semibold leading-tight",
+          compact ? "text-xl font-semibold leading-tight tabular-nums" : "text-2xl font-semibold leading-tight",
           tone === "alerte" && "text-destructive",
           tone === "attention" && "text-warning-foreground",
           tone === "succes" && "text-success-foreground",
@@ -72,7 +75,8 @@ export function StatTile({
         {value}
         {unit ? <span className="ml-1 text-sm font-medium text-muted-foreground">{unit}</span> : null}
       </p>
-      {detail ? <p className="text-xs text-muted-foreground">{detail}</p> : null}
+      {detail ? <p className={cn("text-xs text-muted-foreground", compact && "truncate")}>{detail}</p> : null}
+
       {trend ? <Sparkline values={trend} className="mt-1" /> : null}
     </div>
   );

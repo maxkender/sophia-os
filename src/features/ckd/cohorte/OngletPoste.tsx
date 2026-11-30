@@ -8,6 +8,7 @@ import { Card, CardContent, CardDescription, CardHeader, CardTitle, EmptyState }
 import { StatGroup, StatTile } from "@/components/ui/stat";
 import { Chargement } from "@/components/ui/etats";
 import { Table, TBody, TCell, TH, THead, TRow } from "@/components/ui/tableau";
+import { Badge } from "@/components/ui/badge";
 import type { ActionCkd, ControleCkd, PersonneCkd, PropositionCkd, TypeControle } from "@/features/ckd/api";
 import { boutonDeLaDecision } from "@/features/ckd/logique";
 import { aujourdhuiParis } from "@/features/moteur/cohortes";
@@ -47,7 +48,7 @@ const POINT_ACTION: Record<ActionCkd, string> = {
 const CASE: Record<EtatPost, string> = {
   bon: "border-success/35 bg-success/12 text-success-foreground",
   normal: "border-border bg-muted text-foreground/80",
-  mort: "border-orange-300 bg-orange-100 text-orange-800 dark:border-orange-500/40 dark:bg-orange-500/15 dark:text-orange-200",
+  mort: "border-warning/40 bg-warning/15 text-warning-foreground",
   attente: "border-dashed border-foreground/30 text-muted-foreground",
   manque: "border-destructive/35 bg-destructive/10 text-destructive-foreground",
   pas_encore: "border-dashed border-warning bg-warning/8 text-warning-foreground",
@@ -57,7 +58,8 @@ const CASE: Record<EtatPost, string> = {
 const COULEUR_ETAT: Record<EtatPost, string> = {
   bon: "var(--success)",
   normal: "color-mix(in srgb, var(--muted-foreground) 45%, transparent)",
-  mort: "var(--color-orange-500)",
+  // Entre « à surveiller » et « manque » : un orange fait des couleurs du thème.
+  mort: "color-mix(in srgb, var(--warning) 60%, var(--destructive))",
   attente: "color-mix(in srgb, var(--muted-foreground) 20%, transparent)",
   manque: "var(--destructive)",
   pas_encore: "var(--warning)",
@@ -157,10 +159,10 @@ export function OngletPoste({
                   {date(j, { weekday: "short", day: "numeric" })}
                   {j < aujourdhui && <Check className={cn("size-3", i === jour ? "text-background" : "text-success")} aria-hidden />}
                   {j === aujourdhui && (
-                    <span className="rounded-full bg-destructive px-1.5 text-[10px] font-bold text-white">{t("ckd.cohorte.frise.auj")}</span>
+                    <Badge size="sm" variant="destructive" className="rounded-full font-bold">{t("ckd.cohorte.frise.auj")}</Badge>
                   )}
                 </span>
-                <span className={cn("text-[11px]", i === jour ? "text-background/75" : "text-muted-foreground")}>
+                <span className={cn("text-xs", i === jour ? "text-background/75" : "text-muted-foreground")}>
                   {t(`ckd.cohorte.jalonsCourts.${cle}`)}
                 </span>
               </button>
@@ -551,7 +553,9 @@ function PosteurEtHm({
 
 function CasePost({ etat, texte, titre, url }: { etat: EtatPost; texte: string | null; titre: string; url: string | null }) {
   const classe = cn(
+    // Case de 24 px dans un tableau dense : text-[11px] voulu.
     "inline-flex h-6 w-11 items-center justify-center rounded-md border text-[11px] font-semibold tabular-nums",
+
     CASE[etat],
   );
   const contenu = texte ?? <IconeEtat etat={etat} nue />;

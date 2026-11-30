@@ -5,6 +5,7 @@ import { ArrowRight, CalendarCheck, Check, ChevronLeft, ChevronRight, Clock, Fla
 
 import { Button } from "@/components/ui/button";
 import { MICRO_LABEL } from "@/components/ui/micro-label";
+import { StatTile } from "@/components/ui/stat";
 import {
   listerControles,
   listerPersonnes,
@@ -384,7 +385,8 @@ function EnTetePaire({
             <div
               key={j}
               className={cn(
-                "text-center text-[11px] tabular-nums",
+                "text-center text-xs tabular-nums",
+
                 i === iAuj ? "font-semibold text-foreground" : "text-muted-foreground",
               )}
               style={{ gridRow: 1, gridColumn: i + 2 }}
@@ -408,7 +410,7 @@ function EnTetePaire({
             {sP}
           </span>
           <div
-            className="grid h-9 items-center rounded-md bg-foreground text-[11px] font-medium text-background"
+            className="grid h-9 items-center rounded-md bg-foreground text-xs font-medium text-background"
             style={{ gridRow: 2, gridColumn: "2 / 8", gridTemplateColumns: "repeat(6, minmax(0, 1fr))" }}
           >
             <span className="inline-flex items-center gap-1 truncate pl-2">
@@ -422,7 +424,7 @@ function EnTetePaire({
             <span className="truncate pl-1">{t("ckd.cohorte.frise.samedi")}</span>
           </div>
           <div
-            className="flex h-9 items-center truncate rounded-md border border-dashed px-2 text-[11px] text-muted-foreground"
+            className="flex h-9 items-center truncate rounded-md border border-dashed px-2 text-xs text-muted-foreground"
             style={{ gridRow: 2, gridColumn: "8 / 16" }}
           >
             {t("ckd.cohorte.frise.suite")}
@@ -432,14 +434,14 @@ function EnTetePaire({
             {sW}
           </span>
           <div
-            className="flex h-9 items-center gap-1.5 truncate rounded-md border border-orange-300 bg-orange-50 px-2 text-[11px] font-medium text-orange-800 dark:border-orange-500/40 dark:bg-orange-500/10 dark:text-orange-200"
+            className="flex h-9 items-center gap-1.5 truncate rounded-md border border-warning/40 bg-warning/8 px-2 text-xs font-medium text-warning-foreground"
             style={{ gridRow: 3, gridColumn: "2 / 9" }}
           >
             <Flame className="size-3.5 shrink-0" aria-hidden />
             <span className="truncate">{t("ckd.cohorte.frise.warmup")}</span>
           </div>
           <div
-            className="flex h-9 items-center truncate rounded-md border bg-muted px-2 text-[11px] font-medium"
+            className="flex h-9 items-center truncate rounded-md border bg-muted px-2 text-xs font-medium"
             style={{ gridRow: 3, gridColumn: "9 / 15" }}
           >
             {t("ckd.cohorte.frise.premiereSemaine")}
@@ -449,7 +451,7 @@ function EnTetePaire({
             {sSuivante}
           </span>
           <div
-            className="flex h-9 items-center truncate rounded-md border border-dashed border-orange-300 px-2 text-[11px] text-orange-800 dark:border-orange-500/40 dark:text-orange-200"
+            className="flex h-9 items-center truncate rounded-md border border-dashed border-warning/40 px-2 text-xs text-warning-foreground"
             style={{ gridRow: 4, gridColumn: "9 / 16" }}
           >
             {t("ckd.cohorte.frise.prochainWarmup", { s: sW })}
@@ -502,7 +504,7 @@ function CarteOnglet({
             "inline-flex size-10 shrink-0 items-center justify-center rounded-lg",
             ton === "poste"
               ? "bg-foreground text-background"
-              : "border border-orange-200 bg-orange-50 text-orange-700 dark:border-orange-500/30 dark:bg-orange-500/10 dark:text-orange-300",
+              : "border border-warning/30 bg-warning/8 text-warning-foreground",
           )}
         >
           {icone}
@@ -570,16 +572,13 @@ function Jalon({ etat, libelle }: { etat: "fait" | "jour" | "a_venir"; libelle: 
   );
 }
 
+/** Les trois chiffres d'une carte de cohorte (cases serrées, celles de StatTile). */
 function Chiffres({ cases }: { cases: { label: string; valeur: string; detail: string; alerte?: boolean }[] }) {
   return (
-    <dl className="grid grid-cols-3 gap-3 border-t pt-3">
+    <div className="grid grid-cols-3 gap-px overflow-hidden rounded-lg border bg-border/70">
       {cases.map((c) => (
-        <div key={c.label} className="min-w-0">
-          <dt className={MICRO_LABEL}>{c.label}</dt>
-          <dd className={cn("text-xl font-semibold tabular-nums", c.alerte && "text-warning-foreground")}>{c.valeur}</dd>
-          <dd className="truncate text-xs text-muted-foreground">{c.detail}</dd>
-        </div>
+        <StatTile key={c.label} compact label={c.label} value={c.valeur} detail={c.detail} tone={c.alerte ? "attention" : "neutre"} />
       ))}
-    </dl>
+    </div>
   );
 }

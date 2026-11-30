@@ -10,6 +10,7 @@ import { MICRO_LABEL } from "@/components/ui/micro-label";
 import { StatGroup, StatTile } from "@/components/ui/stat";
 import { Chargement } from "@/components/ui/etats";
 import { Table, TBody, TCell, TH, THead, TRow } from "@/components/ui/tableau";
+import { Badge } from "@/components/ui/badge";
 import type { PersonneCkd } from "@/features/ckd/api";
 import { aujourdhuiParis } from "@/features/moteur/cohortes";
 import { EtapeBadge } from "@/features/moteur/EtapeBadge";
@@ -392,10 +393,11 @@ function LigneWarmup({
           <span className="inline-flex items-center gap-1.5 text-xs text-muted-foreground">
             <LienPosteur compteId={c.compte_id} nom={nomPersonne(poster)} />
             {c.glisse_de && (
-              <span className="inline-flex items-center gap-0.5 rounded-full border border-violet-200 bg-violet-50 px-1.5 text-[10.5px] font-medium text-violet-700 dark:border-violet-500/30 dark:bg-violet-500/10 dark:text-violet-300">
-                <CornerDownRight className="size-3" aria-hidden />
+              <Badge size="sm" variant="info">
+                <CornerDownRight aria-hidden />
                 {t("ckd.cohorte.glisse", { s: libelleCohorte(c.glisse_de) })}
-              </span>
+              </Badge>
+
             )}
           </span>
         </div>

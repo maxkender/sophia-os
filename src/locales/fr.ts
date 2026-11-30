@@ -1608,6 +1608,37 @@ export const fr = {
       retenue: "retenue",
       iaCompteur: "IA : {{autorises}} appel(s) sur {{plafond}} autorisés, {{bloques}} bloqué(s)",
     },
+    iterationLabels: {
+      title: "Tester plusieurs labels et itérer",
+      subtitle:
+        "Le même test que « Tester la notation et le placement », mais pour plusieurs labels d'une application à la fois : quelques slideshows au hasard par label, tous testés en parallèle. Ensuite, modifie l'angle de chaque label et le placement de l'application sur la même page, et relance jusqu'à ce que ce soit bon.",
+      garantie:
+        "Les tests n'écrivent rien. Mais un angle ou un placement ENREGISTRÉ ici est le vrai : il sert partout dans l'OS, la nuit comprise.",
+      parLabel: "Slideshows par label (1–{{max}})",
+      labels: "Labels ({{n}}/{{max}})",
+      tousLesLabels: "Voir tous les labels",
+      aucunLabel: "Aucun label ne sert encore cette application : coche « Voir tous les labels ».",
+      toutLancer: "Lancer tous les labels",
+      toutRelancer: "Relancer tous les labels",
+      placementTitre: "Placement de {{app}} (toute l'application)",
+      placementDesc:
+        "Le prompt de placement de l'application, le même que dans la page Chaîne. L'enregistrer change le placement pour tous les labels de l'application ; relance les labels pour voir l'effet.",
+      placementOuvrir: "Modifier le placement",
+      neSertPas: "ne sert pas l'application",
+      teste: "testé",
+      retirer: "Retirer au hasard",
+      lancer: "Lancer ce label",
+      relancer: "Relancer ce label",
+      angleActif: "Angle actif du label",
+      angleAucun: "Pas encore d'angle actif : écris-en un pour le créer",
+      anglesEnTest_one: "{{count}} angle en test comparé aussi",
+      anglesEnTest_other: "{{count}} angles en test comparés aussi",
+      angleEnregistrer: "Enregistrer l'angle",
+      enregistrement: "Enregistrement…",
+      angleEnregistre: "Angle enregistré. Relance le label pour voir l'effet.",
+      angleNote: "Enregistré = utilisé partout, la nuit comprise.",
+      angleNeSertPas: "Ce label ne sert pas l'application : aucun angle n'est lu pour lui.",
+    },
     // A/B de la traduction et du placement (0620), page Tests.
     abTraduction: {
       title: "A/B traduction et placement",

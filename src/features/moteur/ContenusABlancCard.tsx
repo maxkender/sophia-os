@@ -383,7 +383,7 @@ export function ContenusABlancCard() {
   );
 }
 
-function ResultatContenus({ r, slidesParContenu }: { r: ContenusABlancResultat; slidesParContenu: Map<string, string[]> }) {
+export function ResultatContenus({ r, slidesParContenu }: { r: ContenusABlancResultat; slidesParContenu: Map<string, string[]> }) {
   const { t } = useTranslation();
   const nomApp = r.application?.nom ?? r.application?.slug ?? "—";
   return (
@@ -779,7 +779,7 @@ function ListeSlides({
 }
 
 /** 30/11 : la 1re slide en petit, dans la liste des slideshows à cocher. */
-function MiniatureSlide({ url, titre }: { url: string | undefined; titre: string | null }) {
+export function MiniatureSlide({ url, titre }: { url: string | undefined; titre: string | null }) {
   const { t } = useTranslation();
   if (!url) return <span className="block aspect-[9/16] w-6 shrink-0 rounded-sm bg-muted" aria-hidden />;
   return (

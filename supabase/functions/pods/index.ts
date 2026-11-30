@@ -212,6 +212,7 @@ Deno.serve(async (request) => {
     if (body?.action === "etat") return await etat(request, supabase, String(body.pod ?? ""));
     if (body?.action === "boite") return await boite(request, supabase, body);
     if (body?.action === "langues") return await languesDuPod(request, supabase, body);
+    if (body?.action === "angle") return await anglesDuPod(request, supabase, body);
     if (body?.action === "label") return await contenusDuLabel(request, supabase, body);
     if (body?.action === "images") return await imagesDuLabel(request, supabase, String(body.pod ?? ""));
     if (body?.action === "ajouter_image") return await ajouterImageBanque(request, supabase, body);
@@ -311,6 +312,41 @@ async function labelSertSophia(supabase: Supabase, labelId: string): Promise<boo
 }
 
 /** Pod authentifié par son jeton, ou null. */
+/**
+ * L'angle de placement du label du podz (0285, demande d'Adrien du 30/11) :
+ * les angles ACTIFS du label, un par application qu'il sert encore. Le podz
+ * le lit avant d'écrire ; liste vide = pas d'angle, il fait comme avant.
+ */
+async function anglesDuPod(request: Request, supabase: Supabase, body: Record<string, unknown>) {
+  const pod = await podDuJeton(request, supabase, String(body.pod ?? ""));
+  if (!pod) return json({ ok: false, error: "unauthorized" }, 401);
+  if (!pod.label_id) return json({ ok: true, pod: pod.slug, angles: [] });
+  const [{ data: angles, error }, { data: liens, error: lErr }] = await Promise.all([
+    supabase
+      .from("angles_placement")
+      .select("application_id, texte, updated_at, applications(slug, nom)")
+      .eq("label_id", pod.label_id)
+      .eq("statut", "actif"),
+    supabase.from("label_applications").select("application_id").eq("label_id", pod.label_id),
+  ]);
+  if (error) throw new Error(`angles_placement : ${messageErreur(error)}`);
+  if (lErr) throw new Error(`label_applications : ${messageErreur(lErr)}`);
+  const servies = new Set((liens ?? []).map((l) => String(l.application_id)));
+  const lignes = ((angles ?? []) as Array<{
+    application_id: string;
+    texte: string;
+    updated_at: string;
+    applications: { slug: string; nom: string } | { slug: string; nom: string }[] | null;
+  }>)
+    // Un angle reste en base quand l'application est décochée : il ne sert plus.
+    .filter((a) => servies.size === 0 || servies.has(String(a.application_id)))
+    .map((a) => {
+      const app = Array.isArray(a.applications) ? a.applications[0] : a.applications;
+      return { application: app?.slug ?? null, nom: app?.nom ?? null, texte: a.texte, maj: a.updated_at };
+    });
+  return json({ ok: true, pod: pod.slug, angles: lignes });
+}
+
 async function podDuJeton(request: Request, supabase: Supabase, slug: string) {
   const jeton = request.headers.get("x-pod-jeton") ?? "";
   const { data: pod } = await supabase

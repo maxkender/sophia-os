@@ -1,0 +1,709 @@
+{
+ "id": "pt-034",
+ "titre": {
+  "en": "things i stopped doing that made me smarter",
+  "fr": "ce que j'ai arrêté de faire et qui m'a rendue plus cultivée",
+  "es": "cosas que dejé de hacer y me hicieron más culta",
+  "es-419": "cosas que dejé de hacer y me hicieron más culta",
+  "it": "cose che ho smesso di fare e che mi hanno resa più colta",
+  "tr": "bırakınca beni daha bilgili yapan şeyler",
+  "pt-BR": "coisas que eu parei de fazer e me deixaram mais culta",
+  "sl": "stvari, ki sem jih nehala početi in so me naredile bolj razgledano",
+  "de": "dinge, mit denen ich aufgehört habe und die mich klüger gemacht haben",
+  "sk": "veci, s ktorými som prestala a vďaka ktorým som rozhľadenejšia",
+  "sv": "saker jag slutade göra som gjorde mig smartare",
+  "hu": "dolgok, amiket abbahagytam, és okosabb lettem tőlük",
+  "sr": "stvari koje sam prestala da radim i postala pametnija"
+ },
+ "legendes": {
+  "en": "smarter isn't always doing more. sometimes it's stopping. save it <3 #girlblogger #selfimprovement #learning #booktok #thatgirl",
+  "fr": "être plus intelligente, ce n'est pas toujours en faire plus. parfois, c'est arrêter. enregistre <3 #girlblogger #developpementpersonnel #apprendre #booktok #thatgirl",
+  "es": "ser más lista no siempre es hacer más. a veces es dejar de hacer. guárdalo <3 #girlblogger #desarrollopersonal #aprender #booktok #thatgirl",
+  "es-419": "ser más lista no siempre es hacer más. a veces es dejar de hacer. guárdalo <3 #girlblogger #desarrollopersonal #aprender #booktok #thatgirl",
+  "it": "diventare più intelligente non è sempre fare di più. a volte è smettere. salvalo <3 #girlblogger #crescitapersonale #imparare #booktok #thatgirl",
+  "tr": "daha akıllı olmak her zaman daha çok yapmak değil. bazen bırakmaktır. kaydet <3 #girlblogger #kişiselgelişim #öğrenmek #booktok #thatgirl",
+  "pt-BR": "ficar mais inteligente nem sempre é fazer mais. às vezes é parar. salva <3 #girlblogger #autodesenvolvimento #aprender #booktok #thatgirl",
+  "sl": "pametnejša nisi vedno, ko delaš več. včasih, ko nehaš. shrani si <3 #girlblogger #osebnirazvoj #učenje #booktok #thatgirl",
+  "de": "klüger werden heißt nicht immer mehr tun. manchmal heißt es aufhören. speicher es dir <3 #girlblogger #selbstverbesserung #lernen #booktok #thatgirl",
+  "sk": "byť múdrejšia neznamená vždy robiť viac. niekedy to znamená prestať. ulož si to <3 #girlblogger #osobnyrozvoj #ucenie #booktok #thatgirl",
+  "sv": "att bli klokare handlar inte alltid om att göra mer. ibland om att sluta. spara den <3 #girlblogger #självutveckling #lärande #booktok #thatgirl",
+  "hu": "okosabbnak lenni nem mindig azt jelenti, hogy többet csinálsz. néha azt, hogy abbahagyod. mentsd el <3 #girlblogger #önfejlesztés #tanulás #booktok #thatgirl",
+  "sr": "biti pametnija nije uvek raditi više. nekad je to prestati. sačuvaj <3 #girlblogger #samorazvoj #učenje #booktok #thatgirl"
+ },
+ "musique": {
+  "titre": "Contemplation",
+  "url": "https://www.tiktok.com/music/Contemplation-6834268077673154561"
+ },
+ "notes": "Déclinaison G1 (BLEO, 30/11) de pt-014 « things i stopped doing that made me smarter » (famille : es 699 ; sk 698 ; fr 693), titre du parent mot pour mot. Tout le reste change : autres éléments (je ne garde plus mes questions pour plus tard ; je n'abandonne plus aux échecs après une défaite ; Sophia dans les files d'attente ; je ne saute plus les sudokus difficiles ; je ne reste plus enfermée quand il fait froid : la neige fraîche absorbe le son, vrai), autres photos (neuves), cta B (pt-014 avait cta A).",
+ "banque": {
+  "images/banque/couv-lit-fenetre-ville.jpg": "0cfaf676-f8c4-43d0-8c54-dc578af37db9",
+  "images/banque/lune-fleurs.jpg": "1d3ea3ca-ae1c-45fd-9437-4f6ab7b2b78f",
+  "images/banque/ecrire-carnet-verre.jpg": "045f1f7b-5048-46a6-acea-687e59742792",
+  "images/banque/carnets-roses-lit.jpg": "020a378f-6177-45a5-a1b8-43b6351c8858",
+  "images/banque/main-echecs-cheminee.jpg": "7cfed955-c360-4471-9b75-6fb63bab4ca2",
+  "images/banque/echiquier-jambes.jpg": "ac4e0710-f049-4d91-9b37-306cdb832176",
+  "images/banque/couv-matcha-cafe-comptoir.jpg": "9fa40839-0280-49de-ad20-f9bb5ff1f640",
+  "images/banque/sudoku-lunettes-the.jpg": "457a43b8-2628-4113-a7c1-5522a8fd5b0e",
+  "images/banque/main-sudoku.jpg": "580bb143-b9fb-4f4a-9184-a895b2ce57d1",
+  "images/banque/chemin-neige-bouleaux.jpg": "4c1620a6-0b24-45db-a1bb-3d019dd2dffe",
+  "images/banque/chalet-neige-rue.jpg": "3172df8c-3867-4238-85cd-8f27cbc3117c"
+ },
+ "slides": [
+  {
+   "type": "couverture",
+   "photos": [
+    {
+     "image": "images/banque/couv-lit-fenetre-ville.jpg",
+     "x": 560,
+     "y": 94,
+     "l": 520,
+     "h": 800
+    },
+    {
+     "image": "images/banque/lune-fleurs.jpg",
+     "x": 0,
+     "y": 850,
+     "l": 660,
+     "h": 560
+    }
+   ],
+   "titre": {
+    "cx": 282,
+    "base": 560
+   },
+   "en": {
+    "titre": "things i stopped\ndoing that made\nme smarter"
+   },
+   "fr": {
+    "titre": "ce que j'ai arrêté\nde faire et qui m'a\nrendue plus cultivée"
+   },
+   "es": {
+    "titre": "cosas que dejé de\nhacer y me hicieron\nmás culta"
+   },
+   "es-419": {
+    "titre": "cosas que dejé de\nhacer y me hicieron\nmás culta"
+   },
+   "it": {
+    "titre": "cose che ho smesso\ndi fare e che mi\nhanno resa più colta"
+   },
+   "tr": {
+    "titre": "bırakınca beni\ndaha bilgili\nyapan şeyler"
+   },
+   "pt-BR": {
+    "titre": "coisas que eu parei\nde fazer e me\ndeixaram mais culta"
+   },
+   "sl": {
+    "titre": "stvari, ki sem jih\nnehala početi in so\nme naredile bolj\nrazgledano"
+   },
+   "de": {
+    "titre": "womit ich aufgehört\nhabe und was mich\nklüger gemacht hat"
+   },
+   "sk": {
+    "titre": "veci, s ktorými som\nprestala a vďaka\nktorým som\nrozhľadenejšia"
+   },
+   "sv": {
+    "titre": "saker jag slutade\ngöra som gjorde\nmig smartare"
+   },
+   "hu": {
+    "titre": "dolgok, amiket\nabbahagytam, és\nokosabb lettem\ntőlük"
+   },
+   "sr": {
+    "titre": "stvari koje sam\nprestala da radim\ni postala pametnija"
+   }
+  },
+  {
+   "type": "element",
+   "photos": [
+    {
+     "image": "images/banque/ecrire-carnet-verre.jpg",
+     "format": "paysage"
+    },
+    {
+     "image": "images/banque/carnets-roses-lit.jpg",
+     "format": "portrait"
+    }
+   ],
+   "en": {
+    "titre": "1. i stopped saving it for later",
+    "paragraphes": [
+     "When I wonder about something, I look it up right away and write the answer down. no more forty open tabs.",
+     "My questions don't pile up anymore, they turn into things I actually know"
+    ]
+   },
+   "fr": {
+    "titre": "1. je ne remets plus à plus tard",
+    "paragraphes": [
+     "Quand je me pose une question, je cherche tout de suite et je note la réponse. fini les quarante onglets ouverts.",
+     "Mes questions ne s'accumulent plus, elles deviennent des choses que je sais vraiment"
+    ]
+   },
+   "es": {
+    "titre": "1. dejé de dejarlo para luego",
+    "paragraphes": [
+     "Cuando me pregunto algo, lo busco al momento y apunto la respuesta. se acabaron las cuarenta pestañas abiertas.",
+     "Mis preguntas ya no se acumulan, se convierten en cosas que de verdad sé"
+    ]
+   },
+   "es-419": {
+    "titre": "1. dejé de dejarlo para después",
+    "paragraphes": [
+     "Cuando me pregunto algo, lo busco de inmediato y anoto la respuesta. se acabaron las cuarenta pestañas abiertas.",
+     "Mis preguntas ya no se acumulan, se vuelven cosas que de verdad sé"
+    ]
+   },
+   "it": {
+    "titre": "1. ho smesso di rimandare",
+    "paragraphes": [
+     "Quando mi chiedo qualcosa, lo cerco subito e scrivo la risposta. basta quaranta schede aperte.",
+     "Le domande non si accumulano più, diventano cose che so davvero"
+    ]
+   },
+   "tr": {
+    "titre": "1. sonraya bırakmayı bıraktım",
+    "paragraphes": [
+     "Bir şeyi merak ettiğimde hemen bakıp cevabı yazıyorum. artık kırk açık sekme yok.",
+     "Sorularım birikmiyor, gerçekten bildiğim şeylere dönüşüyor"
+    ]
+   },
+   "pt-BR": {
+    "titre": "1. parei de deixar pra depois",
+    "paragraphes": [
+     "Quando eu me pergunto alguma coisa, pesquiso na hora e anoto a resposta. chega de quarenta abas abertas.",
+     "Minhas perguntas não se acumulam mais, viram coisas que eu realmente sei"
+    ]
+   },
+   "sl": {
+    "titre": "1. nehala sem odlašati",
+    "paragraphes": [
+     "Ko se nekaj vprašam, takoj poiščem in zapišem odgovor. konec štiridesetih odprtih zavihkov.",
+     "Vprašanja se ne kopičijo več, postanejo stvari, ki jih res vem"
+    ]
+   },
+   "de": {
+    "titre": "1. ich schiebe es nicht mehr auf",
+    "paragraphes": [
+     "Wenn ich mich etwas frage, schlage ich es sofort nach und schreibe die antwort auf. keine vierzig offenen tabs mehr.",
+     "Meine fragen stapeln sich nicht mehr, sie werden zu dingen, die ich wirklich weiß"
+    ]
+   },
+   "sk": {
+    "titre": "1. prestala som odkladať",
+    "paragraphes": [
+     "Keď sa niečo pýtam, hneď si to vyhľadám a odpoveď zapíšem. koniec štyridsiatich otvorených kariet.",
+     "Otázky sa mi nehromadia, menia sa na veci, ktoré naozaj viem"
+    ]
+   },
+   "sv": {
+    "titre": "1. jag slutade spara det till sen",
+    "paragraphes": [
+     "När jag undrar något slår jag upp det direkt och skriver ner svaret. inga fler fyrtio öppna flikar.",
+     "Frågorna hopar sig inte längre, de blir saker jag faktiskt vet"
+    ]
+   },
+   "hu": {
+    "titre": "1. nem halogatom tovább",
+    "paragraphes": [
+     "Ha valamin elgondolkodom, azonnal utánanézek, és leírom a választ. nincs több negyven nyitott fül.",
+     "A kérdéseim nem gyűlnek, hanem olyan dolgokká válnak, amiket tényleg tudok"
+    ]
+   },
+   "sr": {
+    "titre": "1. prestala sam da odlažem",
+    "paragraphes": [
+     "Kad se nešto zapitam, odmah potražim i zapišem odgovor. nema više četrdeset otvorenih kartica.",
+     "Pitanja mi se više ne gomilaju, postaju stvari koje zaista znam"
+    ]
+   }
+  },
+  {
+   "type": "element",
+   "photos": [
+    {
+     "image": "images/banque/main-echecs-cheminee.jpg",
+     "format": "paysage"
+    },
+    {
+     "image": "images/banque/echiquier-jambes.jpg",
+     "format": "portrait"
+    }
+   ],
+   "en": {
+    "titre": "2. i stopped quitting after a loss",
+    "paragraphes": [
+     "I used to stop playing chess after losing. now I replay every lost game and find the one move that cost me.",
+     "Losing turned into the best lesson of my week"
+    ]
+   },
+   "fr": {
+    "titre": "2. plus d'abandon après une défaite",
+    "paragraphes": [
+     "Avant, j'arrêtais les échecs après avoir perdu. maintenant je rejoue chaque partie perdue et je trouve le coup qui m'a coûté.",
+     "Perdre est devenu la meilleure leçon de ma semaine"
+    ]
+   },
+   "es": {
+    "titre": "2. dejé de rendirme tras perder",
+    "paragraphes": [
+     "Antes dejaba el ajedrez después de perder. ahora repaso cada partida perdida y encuentro la jugada que me costó.",
+     "Perder se convirtió en la mejor lección de mi semana"
+    ]
+   },
+   "es-419": {
+    "titre": "2. dejé de rendirme al perder",
+    "paragraphes": [
+     "Antes dejaba el ajedrez después de perder. ahora repaso cada partida perdida y encuentro la jugada que me costó.",
+     "Perder se volvió la mejor lección de mi semana"
+    ]
+   },
+   "it": {
+    "titre": "2. non mollo più dopo una sconfitta",
+    "paragraphes": [
+     "Prima smettevo di giocare a scacchi dopo aver perso. ora rigioco ogni partita persa e trovo la mossa che mi è costata.",
+     "Perdere è diventata la lezione migliore della settimana"
+    ]
+   },
+   "tr": {
+    "titre": "2. kaybedince vazgeçmeyi bıraktım",
+    "paragraphes": [
+     "Eskiden kaybedince satrancı bırakırdım. şimdi kaybettiğim her oyunu yeniden oynayıp bana kaybettiren hamleyi buluyorum.",
+     "Kaybetmek haftamın en iyi dersine dönüştü"
+    ]
+   },
+   "pt-BR": {
+    "titre": "2. parei de desistir depois de perder",
+    "paragraphes": [
+     "Eu parava de jogar xadrez depois de perder. agora eu revejo cada partida perdida e acho o lance que me custou.",
+     "Perder virou a melhor aula da minha semana"
+    ]
+   },
+   "sl": {
+    "titre": "2. nehala sem obupati po porazu",
+    "paragraphes": [
+     "Prej sem po porazu nehala igrati šah. zdaj vsako izgubljeno partijo odigram znova in najdem potezo, ki me je stala.",
+     "Poraz je postal najboljša lekcija mojega tedna"
+    ]
+   },
+   "de": {
+    "titre": "2. ich gebe nach niederlagen nicht auf",
+    "paragraphes": [
+     "Früher habe ich nach einer niederlage mit schach aufgehört. jetzt spiele ich jede verlorene partie nach und finde den zug, der mich sie gekostet hat.",
+     "Verlieren wurde zur besten lektion meiner woche"
+    ]
+   },
+   "sk": {
+    "titre": "2. prestala som sa vzdávať po prehre",
+    "paragraphes": [
+     "Kedysi som po prehre prestala hrať šach. teraz si každú prehranú partiu prehrám znova a nájdem ťah, ktorý ma stál.",
+     "Prehra sa zmenila na najlepšiu lekciu môjho týždňa"
+    ]
+   },
+   "sv": {
+    "titre": "2. jag slutade ge upp efter en förlust",
+    "paragraphes": [
+     "Förut slutade jag spela schack efter en förlust. nu spelar jag om varje förlorat parti och hittar draget som kostade mig.",
+     "Att förlora blev veckans bästa lektion"
+    ]
+   },
+   "hu": {
+    "titre": "2. nem adom fel egy vereség után",
+    "paragraphes": [
+     "Régen egy vereség után abbahagytam a sakkot. most minden elvesztett partit újrajátszom, és megkeresem a lépést, ami eldöntötte.",
+     "A vereség lett a hetem legjobb leckéje"
+    ]
+   },
+   "sr": {
+    "titre": "2. više ne odustajem posle poraza",
+    "paragraphes": [
+     "Ranije sam posle poraza prestajala da igram šah. sada ponovo odigram svaku izgubljenu partiju i nađem potez koji me je koštao.",
+     "Poraz je postao najbolja lekcija moje nedelje"
+    ]
+   }
+  },
+  {
+   "type": "sophia",
+   "photos": [
+    {
+     "image": "images/banque/couv-matcha-cafe-comptoir.jpg",
+     "format": "paysage"
+    }
+   ],
+   "en": {
+    "titre": "3. i stopped killing time on my phone",
+    "paragraphes": [
+     "Sophia gives me one lesson a day, written by actual professors. I do it in queues and on the bus instead of scrolling.",
+     "All those lost minutes turned into history, art and science"
+    ]
+   },
+   "fr": {
+    "titre": "3. fini le temps perdu sur mon téléphone",
+    "paragraphes": [
+     "Sophia me donne une leçon par jour, écrite par de vrais profs. je la fais dans les files d'attente et dans le bus au lieu de scroller.",
+     "Toutes ces minutes perdues sont devenues de l'histoire, de l'art et des sciences"
+    ]
+   },
+   "es": {
+    "titre": "3. dejé de matar el tiempo con el móvil",
+    "paragraphes": [
+     "Sophia me da una lección al día, escrita por profesores de verdad. la hago en las colas y en el bus en vez de hacer scroll.",
+     "Todos esos minutos perdidos se convirtieron en historia, arte y ciencia"
+    ]
+   },
+   "es-419": {
+    "titre": "3. dejé de matar el tiempo en el celular",
+    "paragraphes": [
+     "Sophia me da una lección al día, escrita por profesores de verdad. la hago en las filas y en el camión en vez de scrollear.",
+     "Todos esos minutos perdidos se volvieron historia, arte y ciencia"
+    ]
+   },
+   "it": {
+    "titre": "3. niente più tempo perso col telefono",
+    "paragraphes": [
+     "Sophia mi dà una lezione al giorno, scritta da veri professori. la faccio in fila e sull'autobus invece di scrollare.",
+     "Tutti quei minuti persi sono diventati storia, arte e scienza"
+    ]
+   },
+   "tr": {
+    "titre": "3. telefonda vakit öldürmeyi bıraktım",
+    "paragraphes": [
+     "Sophia bana her gün gerçek profesörlerin yazdığı bir ders veriyor. kaydırmak yerine kuyruklarda ve otobüste yapıyorum.",
+     "Kaybolan o dakikalar tarihe, sanata ve bilime dönüştü"
+    ]
+   },
+   "pt-BR": {
+    "titre": "3. parei de matar tempo no celular",
+    "paragraphes": [
+     "O Sophia me dá uma aula por dia, escrita por professores de verdade. eu faço nas filas e no ônibus em vez de rolar o feed.",
+     "Todos aqueles minutos perdidos viraram história, arte e ciência"
+    ]
+   },
+   "sl": {
+    "titre": "3. nehala sem s telefonom ubijati čas",
+    "paragraphes": [
+     "Sophia mi da eno lekcijo na dan, ki jo napišejo pravi profesorji. delam jo v vrstah in na avtobusu namesto skrolanja.",
+     "Vse tiste izgubljene minute so postale zgodovina, umetnost in znanost"
+    ]
+   },
+   "de": {
+    "titre": "3. weniger zeit am handy",
+    "paragraphes": [
+     "Sophia gibt mir eine lektion am tag, geschrieben von echten professoren. ich mache sie in warteschlangen und im bus statt zu scrollen.",
+     "All die verlorenen minuten wurden zu geschichte, kunst und wissenschaft"
+    ]
+   },
+   "sk": {
+    "titre": "3. prestala som zabíjať čas na mobile",
+    "paragraphes": [
+     "Sophia mi dáva jednu lekciu denne od skutočných profesorov. robím ju v radoch a v autobuse namiesto scrollovania.",
+     "Všetky tie stratené minúty sa zmenili na históriu, umenie a vedu"
+    ]
+   },
+   "sv": {
+    "titre": "3. jag slutade döda tid med mobilen",
+    "paragraphes": [
+     "Sophia ger mig en lektion om dagen, skriven av riktiga professorer. jag gör den i köer och på bussen i stället för att scrolla.",
+     "Alla de där förlorade minuterna blev historia, konst och vetenskap"
+    ]
+   },
+   "hu": {
+    "titre": "3. nem ütöm el az időt a telefonnal",
+    "paragraphes": [
+     "A Sophia minden nap ad egy leckét, valódi professzorok írják. sorban állás közben és a buszon csinálom görgetés helyett.",
+     "Azok az elvesztegetett percek történelemmé, művészetté és tudománnyá váltak"
+    ]
+   },
+   "sr": {
+    "titre": "3. ne ubijam više vreme na telefonu",
+    "paragraphes": [
+     "Sophia mi daje jednu lekciju dnevno, koju pišu pravi profesori. radim je u redovima i u autobusu umesto skrolovanja.",
+     "Svi ti izgubljeni minuti postali su istorija, umetnost i nauka"
+    ]
+   }
+  },
+  {
+   "type": "element",
+   "photos": [
+    {
+     "image": "images/banque/sudoku-lunettes-the.jpg",
+     "format": "paysage"
+    },
+    {
+     "image": "images/banque/main-sudoku.jpg",
+     "format": "portrait"
+    }
+   ],
+   "en": {
+    "titre": "4. i stopped skipping the hard ones",
+    "paragraphes": [
+     "I used to only do the easy sudoku. now I pick the hard one and stay with it, even when I'm stuck.",
+     "Being stuck stopped scaring me, in puzzles and everywhere else"
+    ]
+   },
+   "fr": {
+    "titre": "4. je ne saute plus les difficiles",
+    "paragraphes": [
+     "Avant, je ne faisais que les sudokus faciles. maintenant je prends le difficile et je reste dessus, même quand je bloque.",
+     "Bloquer ne me fait plus peur, dans les puzzles comme ailleurs"
+    ]
+   },
+   "es": {
+    "titre": "4. dejé de saltarme los difíciles",
+    "paragraphes": [
+     "Antes solo hacía los sudokus fáciles. ahora elijo el difícil y me quedo con él, aunque me atasque.",
+     "Atascarme dejó de darme miedo, en los puzles y en todo lo demás"
+    ]
+   },
+   "es-419": {
+    "titre": "4. dejé de saltarme los difíciles",
+    "paragraphes": [
+     "Antes solo hacía los sudokus fáciles. ahora elijo el difícil y me quedo con él, aunque me atore.",
+     "Atorarme dejó de darme miedo, en los rompecabezas y en todo lo demás"
+    ]
+   },
+   "it": {
+    "titre": "4. ho smesso di saltare quelli difficili",
+    "paragraphes": [
+     "Prima facevo solo i sudoku facili. ora scelgo quello difficile e ci resto, anche quando sono bloccata.",
+     "Restare bloccata non mi spaventa più, nei puzzle e ovunque"
+    ]
+   },
+   "tr": {
+    "titre": "4. zorları atlamayı bıraktım",
+    "paragraphes": [
+     "Eskiden sadece kolay sudokuları çözerdim. şimdi zor olanı seçip takılsam bile bırakmıyorum.",
+     "Takılmak artık beni korkutmuyor, ne bulmacada ne de başka yerde"
+    ]
+   },
+   "pt-BR": {
+    "titre": "4. parei de pular os difíceis",
+    "paragraphes": [
+     "Eu só fazia os sudokus fáceis. agora escolho o difícil e fico nele, mesmo quando travo.",
+     "Travar parou de me assustar, nos quebra-cabeças e em tudo"
+    ]
+   },
+   "sl": {
+    "titre": "4. nehala sem preskakovati težke",
+    "paragraphes": [
+     "Prej sem reševala samo lahke sudokuje. zdaj izberem težkega in vztrajam, tudi ko obtičim.",
+     "Obtičati me ne straši več, ne v ugankah ne drugje"
+    ]
+   },
+   "de": {
+    "titre": "4. auch die schweren rätsel",
+    "paragraphes": [
+     "Früher habe ich nur die leichten sudokus gemacht. jetzt nehme ich das schwere und bleibe dran, auch wenn ich feststecke.",
+     "Feststecken macht mir keine angst mehr, beim rätseln und überall sonst"
+    ]
+   },
+   "sk": {
+    "titre": "4. prestala som preskakovať ťažké",
+    "paragraphes": [
+     "Kedysi som riešila len ľahké sudoku. teraz si vyberiem ťažké a vydržím pri ňom, aj keď sa zaseknem.",
+     "Zaseknúť sa ma už nestraší, v hádankách ani inde"
+    ]
+   },
+   "sv": {
+    "titre": "4. jag slutade hoppa över de svåra",
+    "paragraphes": [
+     "Förut gjorde jag bara de lätta sudokuna. nu väljer jag det svåra och stannar kvar, även när jag kör fast.",
+     "Att köra fast skrämmer mig inte längre, i pussel och överallt"
+    ]
+   },
+   "hu": {
+    "titre": "4. nem hagyom ki a nehezeket",
+    "paragraphes": [
+     "Régen csak a könnyű sudokukat csináltam. most a nehezet választom, és kitartok, akkor is, ha elakadok.",
+     "Az elakadás már nem ijeszt meg, sem a rejtvényekben, sem máshol"
+    ]
+   },
+   "sr": {
+    "titre": "4. prestala sam da preskačem teške",
+    "paragraphes": [
+     "Ranije sam rešavala samo lake sudokue. sada biram težak i ostajem uz njega, čak i kad zapnem.",
+     "Zapinjanje me više ne plaši, ni u zagonetkama ni bilo gde drugde"
+    ]
+   }
+  },
+  {
+   "type": "element",
+   "photos": [
+    {
+     "image": "images/banque/chemin-neige-bouleaux.jpg",
+     "format": "paysage"
+    },
+    {
+     "image": "images/banque/chalet-neige-rue.jpg",
+     "format": "portrait"
+    }
+   ],
+   "en": {
+    "titre": "5. i stopped staying in when it's cold",
+    "paragraphes": [
+     "I go for a walk anyway, and look up one thing I noticed: a bird, a tree, why fresh snow makes everything so quiet.",
+     "Winter got shorter, and a lot more interesting"
+    ]
+   },
+   "fr": {
+    "titre": "5. je sors même quand il fait froid",
+    "paragraphes": [
+     "Je sors marcher quand même, et je cherche une chose que j'ai vue : un oiseau, un arbre, pourquoi la neige fraîche rend tout si silencieux.",
+     "L'hiver est devenu plus court, et beaucoup plus intéressant"
+    ]
+   },
+   "es": {
+    "titre": "5. dejé de quedarme en casa con el frío",
+    "paragraphes": [
+     "Salgo a caminar igual, y busco una cosa que haya visto: un pájaro, un árbol, por qué la nieve recién caída lo vuelve todo tan silencioso.",
+     "El invierno se me hizo más corto, y mucho más interesante"
+    ]
+   },
+   "es-419": {
+    "titre": "5. dejé de quedarme adentro con el frío",
+    "paragraphes": [
+     "Salgo a caminar de todos modos, y busco una cosa que vi: un pájaro, un árbol, por qué la nieve recién caída hace todo tan silencioso.",
+     "El invierno se me hizo más corto, y mucho más interesante"
+    ]
+   },
+   "it": {
+    "titre": "5. esco anche quando fa freddo",
+    "paragraphes": [
+     "Esco a camminare lo stesso, e cerco una cosa che ho notato: un uccello, un albero, perché la neve fresca rende tutto così silenzioso.",
+     "L'inverno è diventato più corto, e molto più interessante"
+    ]
+   },
+   "tr": {
+    "titre": "5. soğukta evde kalmayı bıraktım",
+    "paragraphes": [
+     "Yine de yürüyüşe çıkıyor ve fark ettiğim bir şeye bakıyorum: bir kuş, bir ağaç, taze karın neden her şeyi bu kadar sessiz yaptığı.",
+     "Kış kısaldı, ve çok daha ilginç oldu"
+    ]
+   },
+   "pt-BR": {
+    "titre": "5. parei de ficar em casa no frio",
+    "paragraphes": [
+     "Saio pra caminhar mesmo assim, e pesquiso uma coisa que vi: um pássaro, uma árvore, por que a neve fresca deixa tudo tão silencioso.",
+     "O inverno ficou mais curto, e muito mais interessante"
+    ]
+   },
+   "sl": {
+    "titre": "5. ven grem tudi, ko je mraz",
+    "paragraphes": [
+     "Vseeno grem na sprehod in poiščem eno stvar, ki sem jo opazila: ptico, drevo, zakaj svež sneg naredi vse tako tiho.",
+     "Zima je postala krajša, in veliko bolj zanimiva"
+    ]
+   },
+   "de": {
+    "titre": "5. ich gehe auch bei kälte raus",
+    "paragraphes": [
+     "Ich gehe trotzdem spazieren und schaue eine sache nach: einen vogel, einen baum, warum frischer schnee alles so still macht.",
+     "Der winter wurde kürzer, und viel interessanter"
+    ]
+   },
+   "sk": {
+    "titre": "5. prestala som v zime sedieť doma",
+    "paragraphes": [
+     "Aj tak idem na prechádzku a vyhľadám si jednu vec, ktorú som videla: vtáka, strom, prečo čerstvý sneh všetko tak stíši.",
+     "Zima sa skrátila, a je oveľa zaujímavejšia"
+    ]
+   },
+   "sv": {
+    "titre": "5. jag slutade stanna inne när det är kallt",
+    "paragraphes": [
+     "Jag går ut ändå och slår upp en sak jag såg: en fågel, ett träd, varför nysnö gör allt så tyst.",
+     "Vintern blev kortare, och mycket mer intressant"
+    ]
+   },
+   "hu": {
+    "titre": "5. nem maradok bent, ha hideg van",
+    "paragraphes": [
+     "Akkor is elmegyek sétálni, és utánanézek egy dolognak, amit láttam: egy madárnak, egy fának, vagy hogy a friss hó miért tesz mindent ilyen csendessé.",
+     "A tél rövidebb lett, és sokkal érdekesebb"
+    ]
+   },
+   "sr": {
+    "titre": "5. izlazim i kad je hladno",
+    "paragraphes": [
+     "Svejedno izađem u šetnju i potražim jednu stvar koju sam primetila: pticu, drvo, zašto svež sneg sve čini tako tihim.",
+     "Zima je postala kraća, i mnogo zanimljivija"
+    ]
+   }
+  },
+  {
+   "type": "fin",
+   "en": {},
+   "fr": {
+    "lignes": [
+     "merci d'avoir regardé",
+     "enregistre & abonne-toi"
+    ]
+   },
+   "es": {
+    "lignes": [
+     "gracias por ver",
+     "guarda y sígueme"
+    ]
+   },
+   "es-419": {
+    "lignes": [
+     "gracias por ver",
+     "guárdalo y sígueme"
+    ]
+   },
+   "it": {
+    "lignes": [
+     "grazie per aver guardato",
+     "salva e seguimi"
+    ]
+   },
+   "tr": {
+    "lignes": [
+     "izlediğin için teşekkürler",
+     "kaydet & takip et"
+    ]
+   },
+   "pt-BR": {
+    "lignes": [
+     "obrigada por assistir",
+     "salva e me segue"
+    ]
+   },
+   "sl": {
+    "lignes": [
+     "hvala za ogled",
+     "shrani in sledi"
+    ]
+   },
+   "de": {
+    "lignes": [
+     "danke fürs anschauen",
+     "speichern & folgen"
+    ]
+   },
+   "sk": {
+    "lignes": [
+     "ďakujem za pozretie",
+     "ulož si & sleduj"
+    ]
+   },
+   "sv": {
+    "lignes": [
+     "tack för att du tittade",
+     "spara & följ"
+    ]
+   },
+   "hu": {
+    "lignes": [
+     "köszönöm, hogy megnézted",
+     "mentsd el & kövess"
+    ]
+   },
+   "sr": {
+    "lignes": [
+     "hvala što si pogledala",
+     "sačuvaj i zaprati"
+    ]
+   }
+  }
+ ],
+ "type_bleo": "declinaison",
+ "parent_contenu_id": "dfb5fe94-ea88-4d87-9d79-444c41e5d310"
+}

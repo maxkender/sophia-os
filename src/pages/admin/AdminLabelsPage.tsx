@@ -18,11 +18,11 @@ import { definirApplicationsLabel } from "@/features/moteur/apiMultiApp";
 import { useApplication } from "@/features/moteur/ApplicationContext";
 import { nomApplication } from "@/features/moteur/applications";
 import { ficheApplication } from "@/features/moteur/catalogueApplications";
-import { type AnglePlacement, listerAnglesPlacement } from "@/features/moteur/apiAngles";
+import { type AnglePlacement, listerAnglesPlacement, listerLabelsSlidesFinies } from "@/features/moteur/apiAngles";
 import { DetailLabel } from "@/features/moteur/labels/DetailLabel";
 import { ReferencesLabel } from "@/features/moteur/labels/ReferencesLabel";
 import { applicationsDuLabel } from "@/features/moteur/multiApp";
-import type { GroupeAngles } from "@/features/moteur/multiapp/angles";
+import { anglesManquants, estLabelNeuf, type GroupeAngles } from "@/features/moteur/multiapp/angles";
 import { ApplicationsCard } from "@/features/moteur/multiapp/ApplicationsCard";
 import { CarteAnglesLabel } from "@/features/moteur/multiapp/CarteAnglesLabel";
 import { grouperLabelsParApplication, identiteDuNom } from "@/features/moteur/multiapp/groupesLabels";
@@ -58,7 +58,7 @@ type ApplicationListee = ReturnType<typeof useApplication>["applications"][numbe
  * 23/11 : les angles du label pour l'application de son groupe (actif, en test, ajout), à la place de l'ancien style
  * d'écriture (thème, prompt, feed). Les mêmes cartes que dans Chaîne → Placement.
  */
-function AnglesDuLabel({ label, applicationId, nomApp, sert }: { label: LabelMoteur; applicationId: string | null; nomApp: string; sert: boolean }) {
+function AnglesDuLabel({ label, applicationId, nomApp, sert, aBlanc }: { label: LabelMoteur; applicationId: string | null; nomApp: string; sert: boolean; aBlanc: boolean }) {
   const { t } = useTranslation();
   const angles = useQuery({ queryKey: ["angles-placement"], queryFn: listerAnglesPlacement, enabled: Boolean(applicationId) });
   if (!applicationId) return <p className="text-xs text-muted-foreground">{t("labelsPage.anglesSansApp")}</p>;
@@ -74,7 +74,7 @@ function AnglesDuLabel({ label, applicationId, nomApp, sert }: { label: LabelMot
     actif: siens.find((a) => a.statut === "actif") ?? null,
     tests: siens.filter((a) => a.statut === "test"),
   };
-  return <CarteAnglesLabel groupe={groupe} applicationId={applicationId} nomApplication={nomApp} />;
+  return <CarteAnglesLabel groupe={groupe} applicationId={applicationId} nomApplication={nomApp} aBlanc={aBlanc} />;
 }
 
 /** Le stock du label pour l'application de son groupe, avec la barre de l'Allocation. */
@@ -131,6 +131,23 @@ function LigneLabel({
   const Chevron = ouvert ? ChevronDown : ChevronRight;
   const arreter = (e: React.SyntheticEvent) => e.stopPropagation();
 
+  // 30/11 : « new » (créé depuis moins de 3 jours) et « angles missing » (sert l'appli du groupe sans angle actif).
+  // Mêmes clés que la carte des angles : une seule lecture pour toutes les lignes. Tant que rien n'est lu, pas de badge.
+  const angles = useQuery({ queryKey: ["angles-placement"], queryFn: listerAnglesPlacement, enabled: Boolean(applicationId) });
+  const slidesFinies = useQuery({ queryKey: ["labels-slides-finies"], queryFn: listerLabelsSlidesFinies, enabled: Boolean(applicationId) });
+  const neuf = estLabelNeuf(label.created_at);
+  // Label livré par un podz en slides finies : ses angles sont « à blanc » (écrits, pas encore lus par personne).
+  const podzFini = (slidesFinies.data ?? []).includes(label.id);
+  const sansAngle = Boolean(angles.data && slidesFinies.data && servies !== null) && anglesManquants({
+    labelId: label.id,
+    applicationId,
+    sert: applicationId !== null && (servies ?? []).includes(applicationId),
+    manuel: label.manuel,
+    slidesFinies: podzFini,
+    angles: angles.data ?? [],
+  });
+  const angleABlanc = podzFini && (angles.data ?? []).some((a) => a.label_id === label.id && a.application_id === applicationId);
+
   return (
     <>
       <tr
@@ -142,6 +159,9 @@ function LigneLabel({
             <Chevron className="size-3.5 shrink-0 text-muted-foreground" aria-hidden />
             <span className="size-2.5 shrink-0 rounded-full" style={{ backgroundColor: label.couleur ?? "#888" }} aria-hidden />
             <span className="truncate font-mono text-xs">{label.nom}</span>
+            {neuf && <Badge variant="destructive" size="sm" title={t("labelsPage.neufAide")}>{t("labelsPage.neuf")}</Badge>}
+            {sansAngle && <Badge variant="error" size="sm" title={t("labelsPage.anglesManquantsAide")}>{t("labelsPage.anglesManquants")}</Badge>}
+            {angleABlanc && <Badge variant="neutral" size="sm" title={t("angles.aBlancAide")}>{t("labelsPage.angleABlanc")}</Badge>}
           </span>
         </td>
         <td className={TD} onClick={arreter}>
@@ -223,6 +243,7 @@ function LigneLabel({
                   label={label}
                   applicationId={applicationId}
                   sert={sertChoisie}
+                  aBlanc={podzFini}
                   nomApp={nomApplication(applications.find((a) => a.id === applicationId) ?? { slug: "" })}
                 />
               </div>

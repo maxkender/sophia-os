@@ -3852,6 +3852,11 @@ export const en = {
       colBien: "STAR + GOOD",
     },
     labelsPage: {
+      neuf: "new",
+      neufAide: "Label created less than 3 days ago.",
+      anglesManquants: "angles missing",
+      angleABlanc: "dry-run angle",
+      anglesManquantsAide: "This label serves this application without an active placement angle. Expand the row to add one.",
       detail: {
         titre: "Performance and accounts",
         comptes: "active accounts",
@@ -8319,6 +8324,8 @@ export const en = {
       aucunLabel: "No label serves {{nom}}.",
       statutActif: "Active",
       statutTest: "In test",
+      statutABlanc: "Dry run",
+      aBlancAide: "Label delivered by a podz as finished slides: its angles are kept as a dry run. The podz agents do not read them yet and nothing changes in what is published.",
       modifier: "Edit",
       modifierLabel: "Edit an angle of {{label}}",
       activer: "Activate",
@@ -8329,6 +8336,7 @@ export const en = {
       nouveauLabel: "New angle for {{label}}",
       placeholder: "E.g.: stress the time won back for what really matters.",
       ajouterTest: "Add in test",
+      ajouterABlanc: "Add as dry run",
       ajouterActif: "Add as active",
       neSertPlus: "no longer serves {{nom}}: angles kept, unused",
       resumeActif: "Active angle: used everywhere",

@@ -101,8 +101,9 @@ Les podz :
 
 Chaque podz lit l'angle de placement actif de son label avant d'écrire
 (`node ../angle.mjs`, `pods/ROUTINE.md` §1.4). Le script lit
-`pods/angles.json`, que **tu recopies de l'OS à chaque point du matin**,
-dans la même PR que le rythme : les angles actifs (table `angles_placement`,
+`pods/angles.json`, que **tu recopies de l'OS chaque nuit à 5 h 47**
+(tâche planifiée « Chef des podz : recopie des angles de placement », avant
+la première routine des podz ; une PR limitée à ce fichier, mergée) : les angles actifs (table `angles_placement`,
 `statut = 'actif'`) du label de chaque podz actif, pour les applications que
 le label sert encore (`label_applications`). Mets `maj` à la date du jour et
 réécris les textes tels quels, sans les retoucher. Un podz sans angle n'est

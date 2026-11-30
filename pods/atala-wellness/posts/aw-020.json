@@ -8,10 +8,22 @@
   "accroche": "ces habitudes que j'ai volées aux filles toujours parfaites <3"
  },
  "titre": {
-  "en": "habits i stole from girls with the prettiest slow mornings"
+  "en": "habits i stole from girls with the prettiest slow mornings",
+  "fr": "ce que j'ai piqué aux filles aux plus jolis matins lents",
+  "de": "was ich mir von slow-morning-mädels abgeschaut hab",
+  "it": "abitudini rubate alle ragazze dalle mattine lente più belle",
+  "hu": "ellesett szokások a legszebb lassú reggelű lányoktól",
+  "ro": "obiceiuri furate de la fetele cu cele mai frumoase dimineți lente",
+  "el": "όσα έκλεψα από κορίτσια με τα πιο όμορφα αργά πρωινά"
  },
  "legendes": {
-  "en": "slow mornings era 🤍 #wellness #healthyhabits #thatgirl #selfcare #slowmorning"
+  "en": "slow mornings era 🤍 #wellness #healthyhabits #thatgirl #selfcare #slowmorning",
+  "fr": "ère slow mornings 🤍 #wellness #healthyhabits #thatgirl #selfcare #slowmorning",
+  "de": "slow-mornings-ära 🤍 #wellness #healthyhabits #thatgirl #selfcare #slowmorning",
+  "it": "era slow mornings 🤍 #wellness #healthyhabits #thatgirl #selfcare #slowmorning",
+  "hu": "slow mornings éra 🤍 #wellness #healthyhabits #thatgirl #selfcare #slowmorning",
+  "ro": "era slow mornings 🤍 #wellness #healthyhabits #thatgirl #selfcare #slowmorning",
+  "el": "εποχή slow mornings 🤍 #wellness #healthyhabits #thatgirl #selfcare #slowmorning"
  },
  "musique": {
   "titre": "save a prayer",
@@ -38,6 +50,30 @@
    "en": {
     "titre": "habits i stole from girls with the prettiest slow mornings",
     "note": "(that actually work)"
+   },
+   "fr": {
+    "titre": "ce que j'ai piqué aux filles aux plus jolis matins lents",
+    "note": "(qui marchent vraiment)"
+   },
+   "de": {
+    "titre": "was ich mir von slow-morning-mädels abgeschaut hab",
+    "note": "(die echt wirken)"
+   },
+   "it": {
+    "titre": "abitudini rubate alle ragazze dalle mattine lente più belle",
+    "note": "(funzionano davvero)"
+   },
+   "hu": {
+    "titre": "ellesett szokások a legszebb lassú reggelű lányoktól",
+    "note": "(tényleg működnek)"
+   },
+   "ro": {
+    "titre": "obiceiuri furate de la fetele cu cele mai frumoase dimineți lente",
+    "note": "(chiar funcționează)"
+   },
+   "el": {
+    "titre": "όσα έκλεψα από κορίτσια με τα πιο όμορφα αργά πρωινά",
+    "note": "(που όντως πιάνουν)"
    }
   },
   {
@@ -51,6 +87,60 @@
      "bed made, window open, _plants watered_"
     ],
     "chute": "light first, _then the day_"
+   },
+   "fr": {
+    "titre": "ouvre _grand_ les rideaux",
+    "intro": "pas à moitié. _en entier_",
+    "paragraphes": [
+     "elles laissent la lumière remplir la pièce _avant tout le reste_",
+     "lit fait, fenêtre ouverte, _plantes arrosées_"
+    ],
+    "chute": "la lumière, _puis la journée_"
+   },
+   "de": {
+    "titre": "vorhänge _ganz auf_",
+    "intro": "nicht halb. _ganz und gar_",
+    "paragraphes": [
+     "sie lassen das morgenlicht ins zimmer, _noch vor allem anderen_",
+     "bett gemacht, fenster auf, _blumen gegossen_"
+    ],
+    "chute": "erst licht, _dann der tag_"
+   },
+   "it": {
+    "titre": "apri le tende _del tutto_",
+    "intro": "non a metà. _fino in fondo_",
+    "paragraphes": [
+     "lasciano che la luce del mattino riempia la stanza _prima di tutto_",
+     "letto fatto, aria fresca, _piante bagnate_"
+    ],
+    "chute": "prima la luce, _poi il giorno_"
+   },
+   "hu": {
+    "titre": "_tárd ki_ a függönyt",
+    "intro": "nem félig. _egészen_",
+    "paragraphes": [
+     "hagyják, hogy a reggeli fény betöltse a szobát _minden előtt_",
+     "ágy kész, ablak nyitva, _virág meglocsolva_"
+    ],
+    "chute": "előbb a fény, _aztán a nap_"
+   },
+   "ro": {
+    "titre": "trage draperiile _complet_",
+    "intro": "nu pe jumătate. _de tot_",
+    "paragraphes": [
+     "lasă lumina dimineții să umple camera _înainte de orice_",
+     "pat făcut, geam deschis, _plante udate_"
+    ],
+    "chute": "întâi lumina, _apoi ziua_"
+   },
+   "el": {
+    "titre": "κουρτίνες _διάπλατα_",
+    "intro": "όχι μισές. _τελείως_",
+    "paragraphes": [
+     "αφήνουν το πρωινό φως να γεμίσει το δωμάτιο _πριν από όλα_",
+     "κρεβάτι στρωτό, παράθυρο ανοιχτό, _πότισμα_"
+    ],
+    "chute": "πρώτα το φως, _μετά η μέρα_"
    }
   },
   {
@@ -64,6 +154,60 @@
      "kettle on, _phone away_"
     ],
     "chute": "the ritual _is the point_"
+   },
+   "fr": {
+    "titre": "un café _tout doux_",
+    "intro": "zéro capsule. _à l'ancienne_",
+    "paragraphes": [
+     "les 5 minutes à attendre l'eau sont _les plus calmes de la journée_",
+     "l'eau chauffe, _tel rangé_"
+    ],
+    "chute": "tout est _dans le rituel_"
+   },
+   "de": {
+    "titre": "kaffee _ganz langsam_",
+    "intro": "keine kapsel. _ganz in ruhe_",
+    "paragraphes": [
+     "die 5 minuten, bis das wasser kocht, sind _die ruhigsten des tages_",
+     "kessel an, _handy weg_"
+    ],
+    "chute": "das ritual _ist der sinn_"
+   },
+   "it": {
+    "titre": "il caffè, _con calma_",
+    "intro": "zero capsule. _con lentezza_",
+    "paragraphes": [
+     "i 5 minuti ad aspettare l'acqua sono _i più calmi della giornata_",
+     "acqua su, _telefono via_"
+    ],
+    "chute": "il rito _è tutto_"
+   },
+   "hu": {
+    "titre": "főzz kávét _lassan_",
+    "intro": "semmi kapszula. _a lassú út_",
+    "paragraphes": [
+     "a vízre várás 5 perce _a nap legnyugodtabb része_",
+     "víz fel, _telefon el_"
+    ],
+    "chute": "a rituálé _a lényeg_"
+   },
+   "ro": {
+    "titre": "fă cafeaua _încet_",
+    "intro": "fără capsule. _pe îndelete_",
+    "paragraphes": [
+     "cele 5 minute de așteptat apa sunt _cele mai calme din zi_",
+     "apa pe foc, _telefon jos_"
+    ],
+    "chute": "ritualul _e totul_"
+   },
+   "el": {
+    "titre": "καφές _αργά αργά_",
+    "intro": "όχι κάψουλα. _με την ησυχία_",
+    "paragraphes": [
+     "τα 5 λεπτά που περιμένεις το νερό είναι _τα πιο ήρεμα της μέρας_",
+     "νερό πάνω, _κινητό κάτω_"
+    ],
+    "chute": "το τελετουργικό _είναι όλο_"
    }
   },
   {
@@ -77,6 +221,60 @@
      "even 10 minutes _counts_"
     ],
     "chute": "eat like _you matter_"
+   },
+   "fr": {
+    "titre": "un _vrai petit-déj_, assise",
+    "intro": "pas une barre mangée _en partant_",
+    "paragraphes": [
+     "tartines, fruits, un truc chaud. _dans une assiette_, à table",
+     "même 10 minutes _comptent_"
+    ],
+    "chute": "tu _le mérites_"
+   },
+   "de": {
+    "titre": "ein _echtes frühstück_, im sitzen",
+    "intro": "kein riegel _im rausgehen_",
+    "paragraphes": [
+     "toast, obst, was warmes. _auf einem teller_, am tisch",
+     "auch 10 minuten _zählen_"
+    ],
+    "chute": "du _bist es wert_"
+   },
+   "it": {
+    "titre": "una _vera colazione_, seduta",
+    "intro": "non una barretta _uscendo di casa_",
+    "paragraphes": [
+     "toast, frutta, qualcosa di caldo. _nel piatto_, a tavola",
+     "anche 10 minuti _contano_"
+    ],
+    "chute": "tu _te lo meriti_"
+   },
+   "hu": {
+    "titre": "_igazi reggeli_, ülve",
+    "intro": "nem egy szelet _kifelé menet_",
+    "paragraphes": [
+     "pirítós, gyümölcs, valami meleg. _tányéron_, asztalnál",
+     "10 perc is _számít_"
+    ],
+    "chute": "te is _számítasz_"
+   },
+   "ro": {
+    "titre": "un _mic dejun adevărat_, la masă",
+    "intro": "nu un baton _pe drum spre ușă_",
+    "paragraphes": [
+     "pâine prăjită, fructe, ceva cald. _pe farfurie_, la masă",
+     "și 10 minute _contează_"
+    ],
+    "chute": "și tu _contezi_"
+   },
+   "el": {
+    "titre": "ένα _αληθινό πρωινό_, καθιστή",
+    "intro": "όχι μπάρα _στο πόδι_",
+    "paragraphes": [
+     "τοστ, φρούτα, κάτι ζεστό. _σε πιάτο_, σε τραπέζι",
+     "και 10 λεπτά _μετράνε_"
+    ],
+    "chute": "φάε σαν _να μετράς_"
    }
   },
   {
@@ -92,6 +290,72 @@
     "appli": "Atala : AI Running Coach",
     "sous": "Reach your running goals",
     "legende": "the app:"
+   },
+   "fr": {
+    "titre": "un run tôt, _même court_",
+    "intro": "les filles aux plus beaux matins _bougent d'abord_",
+    "paragraphes": [
+     "je prévoyais de courir le matin, puis sans plan, _je restais au lit_",
+     "mon tip : une appli de coaching running comme Atala cale _toute ta semaine_, t'as qu'à y aller"
+    ],
+    "appli": "Atala : AI Running Coach",
+    "sous": "Reach your running goals",
+    "legende": "l'appli :"
+   },
+   "de": {
+    "titre": "ein früher lauf, _auch ein kurzer_",
+    "intro": "mädels mit den besten morgen _bewegen sich zuerst_",
+    "paragraphes": [
+     "ich plante morgenläufe, wachte dann planlos auf und _blieb liegen_",
+     "mein tipp: eine lauf-coach-app wie Atala plant _deine ganze woche_, du schnürst nur die schuhe"
+    ],
+    "appli": "Atala : AI Running Coach",
+    "sous": "Reach your running goals",
+    "legende": "die app:"
+   },
+   "it": {
+    "titre": "una corsa presto, _anche breve_",
+    "intro": "chi ha le mattine più belle _si muove prima_",
+    "paragraphes": [
+     "pensavo di correre al mattino, poi senza piano _restavo a letto_",
+     "il mio consiglio: un'app coach per la corsa come Atala fissa _l'intera settimana_, allacci e via"
+    ],
+    "appli": "Atala : AI Running Coach",
+    "sous": "Reach your running goals",
+    "legende": "l'app:"
+   },
+   "hu": {
+    "titre": "korai futás, _akár rövid is_",
+    "intro": "a legszebb reggelű lányok _előbb mozognak_",
+    "paragraphes": [
+     "reggeli futást terveztem, aztán terv nélkül keltem és _ágyban maradtam_",
+     "a tippem: egy futóedző app, mint az Atala, kirakja _az egész heted_, te csak befűzöd a cipőd"
+    ],
+    "appli": "Atala : AI Running Coach",
+    "sous": "Reach your running goals",
+    "legende": "az app:"
+   },
+   "ro": {
+    "titre": "alergare matinală, _chiar scurtă_",
+    "intro": "fetele cu cele mai faine dimineți _se mișcă întâi_",
+    "paragraphes": [
+     "voiam să alerg dimineața, dar mă trezeam fără plan și _rămâneam în pat_",
+     "sfatul meu: o aplicație de running coach ca Atala îți face _toată săptămâna_, tu doar te încalți"
+    ],
+    "appli": "Atala : AI Running Coach",
+    "sous": "Reach your running goals",
+    "legende": "aplicația:"
+   },
+   "el": {
+    "titre": "ένα πρωινό τρέξιμο, _έστω και λίγο_",
+    "intro": "τα κορίτσια με τα καλύτερα πρωινά _κινούνται πρώτα_",
+    "paragraphes": [
+     "ήθελα να τρέχω το πρωί, αλλά ξυπνούσα χωρίς πλάνο κι _έμενα στο κρεβάτι_",
+     "το tip μου: μια εφαρμογή προπονητή όπως η Atala στήνει _όλη σου τη βδομάδα_, εσύ δένεις κορδόνια"
+    ],
+    "appli": "Atala : AI Running Coach",
+    "sous": "Reach your running goals",
+    "legende": "η εφαρμογή:"
    }
   },
   {
@@ -105,6 +369,60 @@
      "a glass, _water, done_"
     ],
     "chute": "pretty mornings _on purpose_"
+   },
+   "fr": {
+    "titre": "des fleurs _sur la table_",
+    "intro": "le petit-déj devient _une petite fête_",
+    "paragraphes": [
+     "un petit bouquet du marché tient _toute la semaine_",
+     "un verre d'eau, _fini_"
+    ],
+    "chute": "des jolis matins _exprès_"
+   },
+   "de": {
+    "titre": "frische blumen _auf dem tisch_",
+    "intro": "so wird frühstück _zum kleinen anlass_",
+    "paragraphes": [
+     "ein kleiner strauß vom markt hält _die ganze woche_",
+     "ein glas wasser, _fertig_"
+    ],
+    "chute": "schöne morgen _mit absicht_"
+   },
+   "it": {
+    "titre": "fiori freschi _in tavola_",
+    "intro": "fanno sembrare la colazione _un'occasione_",
+    "paragraphes": [
+     "un mazzetto del mercato dura _tutta la settimana_",
+     "bicchiere, _acqua e via_"
+    ],
+    "chute": "mattine belle _apposta_"
+   },
+   "hu": {
+    "titre": "friss virág _az asztalon_",
+    "intro": "a reggeli _ünnepnek tűnik_ tőlük",
+    "paragraphes": [
+     "egy kis piaci csokor kitart _az egész héten_",
+     "egy pohár víz, _kész_"
+    ],
+    "chute": "szép reggelek _szándékosan_"
+   },
+   "ro": {
+    "titre": "flori proaspete _pe masă_",
+    "intro": "fac micul dejun să pară _o ocazie_",
+    "paragraphes": [
+     "un buchețel din piață ține _toată săptămâna_",
+     "un pahar cu apă, _gata_"
+    ],
+    "chute": "dimineți frumoase _intenționat_"
+   },
+   "el": {
+    "titre": "φρέσκα λουλούδια _στο τραπέζι_",
+    "intro": "κάνουν το πρωινό _να μοιάζει γιορτή_",
+    "paragraphes": [
+     "ένα μικρό μπουκέτο από τη λαϊκή κρατάει _όλη τη βδομάδα_",
+     "ένα ποτήρι νερό, _τέλος_"
+    ],
+    "chute": "ωραία πρωινά _επίτηδες_"
    }
   },
   {
@@ -118,6 +436,60 @@
      "coffee in hand, _blanket on_"
     ],
     "chute": "slow start, _soft day_"
+   },
+   "fr": {
+    "titre": "5 minutes _à la fenêtre_",
+    "intro": "avant le tel, _avant les infos_",
+    "paragraphes": [
+     "regarde dehors, respire et _choisis l'ambiance de ta journée_",
+     "café en main, _plaid sur toi_"
+    ],
+    "chute": "matin lent, _jour doux_"
+   },
+   "de": {
+    "titre": "5 minuten _am fenster_",
+    "intro": "vor dem handy, _vor den news_",
+    "paragraphes": [
+     "schau raus, atme durch und _bestimm das gefühl deines tages_",
+     "kaffee in der hand, _decke um_"
+    ],
+    "chute": "ruhig rein, _sanfter tag_"
+   },
+   "it": {
+    "titre": "5 minuti _alla finestra_",
+    "intro": "prima del telefono, _prima delle news_",
+    "paragraphes": [
+     "guarda fuori, respira e _decidi come sarà la tua giornata_",
+     "caffè in mano, _coperta addosso_"
+    ],
+    "chute": "con calma, _giorno soft_"
+   },
+   "hu": {
+    "titre": "5 perc _az ablaknál_",
+    "intro": "telefon előtt, _hírek előtt_",
+    "paragraphes": [
+     "csak nézz ki, lélegezz, és _válaszd meg a napod hangulatát_",
+     "kávé a kézben, _pléd rajtad_"
+    ],
+    "chute": "lassú kezdés, _puha nap_"
+   },
+   "ro": {
+    "titre": "5 minute _la fereastră_",
+    "intro": "înainte de telefon, _înainte de știri_",
+    "paragraphes": [
+     "doar privește afară, respiră și _alege cum va fi ziua ta_",
+     "cafea în mână, _pătură pe umeri_"
+    ],
+    "chute": "start lent, _zi blândă_"
+   },
+   "el": {
+    "titre": "5 λεπτά _στο παράθυρο_",
+    "intro": "πριν το κινητό, _πριν τα νέα_",
+    "paragraphes": [
+     "κοίτα έξω, ανάπνευσε και _διάλεξε πώς θα νιώθει η μέρα σου_",
+     "καφές στο χέρι, _κουβερτούλα_"
+    ],
+    "chute": "αργή αρχή, _απαλή μέρα_"
    }
   }
  ]

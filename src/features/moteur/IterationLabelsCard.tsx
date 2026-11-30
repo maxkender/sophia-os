@@ -21,7 +21,8 @@ import {
   actionAngle,
   basculerLabel,
   bornerParLabel,
-  MAX_LABELS_ITERATION,
+  creerFile,
+  type FileLabels,
   MAX_PAR_LABEL,
   PAR_LABEL_DEFAUT,
 } from "./iterationLabels";
@@ -68,7 +69,8 @@ export function IterationLabelsCard() {
 
   const visibles = tousLesLabels ? labelsOrdonnes : labelsOrdonnes.filter((l) => l.sert || labelIds.includes(l.id));
   const choisis = labelIds.map((id) => labelsOrdonnes.find((l) => l.id === id)).filter((l): l is NonNullable<typeof l> => !!l);
-  const pleine = labelIds.length >= MAX_LABELS_ITERATION;
+  // Une seule file pour toute la page : les labels lancés ensemble passent chacun leur tour.
+  const file = React.useRef<FileLabels>(creerFile()).current;
 
   return (
     <div className="space-y-4">
@@ -132,7 +134,29 @@ export function IterationLabelsCard() {
 
           <div className="space-y-2">
             <div className="flex flex-wrap items-center justify-between gap-2">
-              <Label>{t("iterationLabels.labels", { n: labelIds.length, max: MAX_LABELS_ITERATION })}</Label>
+              <div className="flex flex-wrap items-center gap-2">
+                <Label>{t("iterationLabels.labels", { n: labelIds.length })}</Label>
+                <Button
+                  type="button"
+                  size="sm"
+                  variant="outline"
+                  className="h-7 px-2 text-xs"
+                  disabled={visibles.length === 0}
+                  onClick={() => setLabelIds((prev) => [...prev, ...visibles.map((l) => l.id).filter((id) => !prev.includes(id))])}
+                >
+                  {t("iterationLabels.toutCocher")}
+                </Button>
+                <Button
+                  type="button"
+                  size="sm"
+                  variant="ghost"
+                  className="h-7 px-2 text-xs"
+                  disabled={labelIds.length === 0}
+                  onClick={() => setLabelIds([])}
+                >
+                  {t("iterationLabels.toutDecocher")}
+                </Button>
+              </div>
               <label className="flex items-center gap-1.5 text-xs text-muted-foreground">
                 <input type="checkbox" checked={tousLesLabels} onChange={(e) => setTousLesLabels(e.target.checked)} />
                 {t("iterationLabels.tousLesLabels")}
@@ -145,12 +169,10 @@ export function IterationLabelsCard() {
                   <button
                     key={l.id}
                     type="button"
-                    disabled={!coche && pleine}
                     onClick={() => setLabelIds((prev) => basculerLabel(prev, l.id))}
                     className={cn(
                       "rounded-full border px-3 py-1 text-xs transition-colors",
                       coche ? "border-primary bg-primary text-primary-foreground" : "hover:bg-muted",
-                      !coche && pleine && "cursor-not-allowed opacity-50",
                     )}
                   >
                     {l.nom}
@@ -203,6 +225,7 @@ export function IterationLabelsCard() {
           langue={langue || null}
           lancement={lancement}
           nuit={nuit}
+          file={file}
         />
       ))}
     </div>
@@ -218,6 +241,7 @@ function SectionLabel({
   langue,
   lancement,
   nuit,
+  file,
 }: {
   applicationId: string;
   labelId: string;
@@ -227,6 +251,7 @@ function SectionLabel({
   langue: string | null;
   lancement: number;
   nuit: boolean;
+  file: FileLabels;
 }) {
   const { t } = useTranslation();
   const queryClient = useQueryClient();
@@ -250,11 +275,11 @@ function SectionLabel({
   const tester = useMutation({
     mutationFn: () => {
       setLogs([]);
-      return lancerContenusABlanc(
-        applicationId,
-        choisis.map((c) => c.id),
-        langue,
-        (ligne) => setLogs((prev) => [...prev, ligne]),
+      const ids = choisis.map((c) => c.id);
+      const log = (ligne: AssignationABlancLog) => setLogs((prev) => [...prev, ligne]);
+      return file(
+        () => lancerContenusABlanc(applicationId, ids, langue, log),
+        () => log({ at: new Date().toISOString(), detail: t("iterationLabels.enFile") }),
       );
     },
   });

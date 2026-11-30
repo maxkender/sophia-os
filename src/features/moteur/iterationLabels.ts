@@ -6,14 +6,17 @@
  */
 import { MAX_CONTENUS_A_BLANC } from "./contenusABlanc";
 
-/** Au plus 6 labels à la fois (6 appels serveur en parallèle). */
-export const MAX_LABELS_ITERATION = 6;
+/**
+ * 30/11 (Max) : plus de plafond de labels (« tous d'un coup »). Les tests passent par une file : au plus
+ * CONCURRENCE_LABELS à la fois, le serveur n'en faisant qu'un par instance.
+ */
+export const CONCURRENCE_LABELS = 2;
 /** Slideshows par label : un lot serveur, donc au plus MAX_CONTENUS_A_BLANC. */
 export const MAX_PAR_LABEL = MAX_CONTENUS_A_BLANC;
 export const PAR_LABEL_DEFAUT = 3;
 
 /** Coche ou décoche un label, dans l'ordre de clic, sans dépasser `max`. */
-export function basculerLabel(selection: readonly string[], id: string, max = MAX_LABELS_ITERATION): string[] {
+export function basculerLabel(selection: readonly string[], id: string, max = Number.POSITIVE_INFINITY): string[] {
   if (selection.includes(id)) return selection.filter((x) => x !== id);
   if (selection.length >= max) return [...selection];
   return [...selection, id];
@@ -39,3 +42,29 @@ export function actionAngle(
   if (actif.texte.trim() === propre) return { type: "rien" };
   return { type: "modifier", id: actif.id };
 }
+
+/**
+ * Une file d'attente : au plus `max` tâches en même temps, les autres attendent leur tour dans l'ordre d'arrivée.
+ * `onAttente` est appelé quand une tâche doit attendre.
+ */
+export function creerFile(max = CONCURRENCE_LABELS) {
+  let enCours = 0;
+  const attente: Array<() => void> = [];
+  const suivant = () => {
+    enCours -= 1;
+    attente.shift()?.();
+  };
+  return async function executer<T>(tache: () => Promise<T>, onAttente?: () => void): Promise<T> {
+    if (enCours >= max) {
+      onAttente?.();
+      await new Promise<void>((r) => attente.push(r));
+    }
+    enCours += 1;
+    try {
+      return await tache();
+    } finally {
+      suivant();
+    }
+  };
+}
+export type FileLabels = ReturnType<typeof creerFile>;

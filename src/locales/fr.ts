@@ -1611,11 +1611,14 @@ export const fr = {
     iterationLabels: {
       title: "Tester plusieurs labels et itérer",
       subtitle:
-        "Le même test que « Tester la notation et le placement », mais pour plusieurs labels d'une application à la fois : quelques slideshows au hasard par label, tous testés en parallèle. Ensuite, modifie l'angle de chaque label et le placement de l'application sur la même page, et relance jusqu'à ce que ce soit bon.",
+        "Le même test que « Tester la notation et le placement », mais pour autant de labels d'une application que tu veux : quelques slideshows au hasard par label, testés deux labels à la fois. Ensuite, modifie l'angle de chaque label et le placement de l'application sur la même page, et relance jusqu'à ce que ce soit bon.",
       garantie:
         "Les tests n'écrivent rien. Mais un angle ou un placement ENREGISTRÉ ici est le vrai : il sert partout dans l'OS, la nuit comprise.",
       parLabel: "Slideshows par label (1–{{max}})",
-      labels: "Labels ({{n}}/{{max}})",
+      labels: "Labels ({{n}})",
+      toutCocher: "Tout cocher",
+      toutDecocher: "Tout décocher",
+      enFile: "En file d'attente : les labels sont testés deux par deux…",
       tousLesLabels: "Voir tous les labels",
       aucunLabel: "Aucun label ne sert encore cette application : coche « Voir tous les labels ».",
       toutLancer: "Lancer tous les labels",

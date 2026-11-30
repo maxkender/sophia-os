@@ -1610,11 +1610,14 @@ export const en = {
     iterationLabels: {
       title: "Test multiple labels and iterate",
       subtitle:
-        "Same test as “Test scoring and placement”, but for several labels of one application at once: a few random slideshows per label, all tested in parallel. Then edit each label's angle and the application's placement on the same page, and re-run until it's right.",
+        "Same test as “Test scoring and placement”, but for as many labels of one application as you want: a few random slideshows per label, tested two labels at a time. Then edit each label's angle and the application's placement on the same page, and re-run until it's right.",
       garantie:
         "The tests write nothing. But an angle or a placement you SAVE here is the real one: it is used everywhere in the OS, including the night.",
       parLabel: "Slideshows per label (1–{{max}})",
-      labels: "Labels ({{n}}/{{max}})",
+      labels: "Labels ({{n}})",
+      toutCocher: "Tick all",
+      toutDecocher: "Untick all",
+      enFile: "Waiting in the queue: the labels are tested two at a time…",
       tousLesLabels: "Show all labels",
       aucunLabel: "No label serves this application yet: tick “Show all labels”.",
       toutLancer: "Run all labels",

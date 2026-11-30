@@ -9,10 +9,36 @@
  "type_bleo": "declinaison",
  "parent_contenu_id": "65ab3f8d-14fb-47ac-b2cc-c9a87993ee18",
  "titre": {
-  "en": "10/10 niche hobbies that actually work if you have adhd"
+  "en": "10/10 niche hobbies that actually work if you have adhd",
+  "bg": "10/10 нишови хобита, които наистина работят, ако имаш адхд",
+  "cs": "10/10 neobvyklých koníčků, které fakt fungují, když máš adhd",
+  "de": "10/10 nischen-hobbys, die wirklich funktionieren, wenn du adhs hast",
+  "el": "10/10 ιδιαίτερα χόμπι που πραγματικά δουλεύουν αν έχεις ΔΕΠΥ",
+  "es-419": "10/10 hobbies de nicho que sí funcionan si tienes tdah",
+  "fr": "10/10 loisirs de niche qui marchent vraiment quand on a un tdah",
+  "hu": "10/10 különleges hobbi, ami tényleg működik, ha adhd-s vagy",
+  "it": "10/10 hobby di nicchia che funzionano davvero se hai l'adhd",
+  "lv": "10/10 nišas hobiji, kas tiešām strādā, ja tev ir adhd",
+  "pt-BR": "10/10 hobbies de nicho que realmente funcionam se você tem tdah",
+  "ro": "10/10 hobby-uri de nișă care chiar funcționează dacă ai adhd",
+  "sr": "10/10 neobičnih hobija koji stvarno pomažu ako imaš adhd",
+  "tr": "10/10 dehb'de gerçekten işe yarayan niş hobiler"
  },
  "legendes": {
-  "en": "#adhd #hobbies #focus #brain #niche"
+  "en": "#adhd #hobbies #focus #brain #niche",
+  "bg": "#адхд #хобита #фокус #мозък #нишово",
+  "cs": "#adhd #konicky #fokus #mozek #nika",
+  "de": "#adhs #hobbys #fokus #gehirn #nische",
+  "el": "#δεπυ #χόμπι #συγκέντρωση #εγκέφαλος #niche",
+  "es-419": "#tdah #hobbies #enfoque #cerebro #nicho",
+  "fr": "#tdah #loisirs #concentration #cerveau #niche",
+  "hu": "#adhd #hobbi #fókusz #agy #különleges",
+  "it": "#adhd #hobby #concentrazione #cervello #nicchia",
+  "lv": "#adhd #hobiji #fokuss #smadzenes #niša",
+  "pt-BR": "#tdah #hobbies #foco #cerebro #nicho",
+  "ro": "#adhd #hobby #focus #creier #nișă",
+  "sr": "#adhd #hobi #fokus #mozak #neobično",
+  "tr": "#dehb #hobi #niş #odak #beyin"
  },
  "musique": {
   "titre": "original sound",
@@ -30,6 +56,58 @@
    "en": {
     "titre": "10/10 niche hobbies that\nactually work if you have adhd",
     "note": "(neuroscience backed)"
+   },
+   "bg": {
+    "titre": "10/10 нишови хобита, които\nнаистина работят при адхд",
+    "note": "(подкрепено от невронауката)"
+   },
+   "cs": {
+    "titre": "10/10 neobvyklých koníčků,\nkteré fakt fungují při adhd",
+    "note": "(podloženo neurovědou)"
+   },
+   "de": {
+    "titre": "10/10 nischen-hobbys, die\nbei adhs wirklich funktionieren",
+    "note": "(neurowissenschaftlich belegt)"
+   },
+   "el": {
+    "titre": "10/10 ιδιαίτερα χόμπι που\nδουλεύουν αν έχεις ΔΕΠΥ",
+    "note": "(με βάση τη νευροεπιστήμη)"
+   },
+   "es-419": {
+    "titre": "10/10 hobbies de nicho que sí\nfuncionan si tienes tdah",
+    "note": "(respaldado por la neurociencia)"
+   },
+   "fr": {
+    "titre": "10/10 loisirs de niche qui\nmarchent vraiment avec un tdah",
+    "note": "(selon les neurosciences)"
+   },
+   "hu": {
+    "titre": "10/10 különleges hobbi, ami\ntényleg működik, ha adhd-s vagy",
+    "note": "(idegtudományi alapon)"
+   },
+   "it": {
+    "titre": "10/10 hobby di nicchia che\nfunzionano davvero se hai l'adhd",
+    "note": "(basato sulle neuroscienze)"
+   },
+   "lv": {
+    "titre": "10/10 nišas hobiji, kas tiešām\nstrādā, ja tev ir adhd",
+    "note": "(balstīts neirozinātnē)"
+   },
+   "pt-BR": {
+    "titre": "10/10 hobbies de nicho que\nfuncionam de verdade com tdah",
+    "note": "(baseado em neurociência)"
+   },
+   "ro": {
+    "titre": "10/10 hobby-uri de nișă care\nchiar funcționează cu adhd",
+    "note": "(susținut de neuroștiință)"
+   },
+   "sr": {
+    "titre": "10/10 neobičnih hobija koji\nstvarno pomažu ako imaš adhd",
+    "note": "(potvrđeno neuronaukom)"
+   },
+   "tr": {
+    "titre": "10/10 dehb'de gerçekten\nişe yarayan niş hobiler",
+    "note": "(nörobilim destekli)"
    }
   },
   {
@@ -45,6 +123,110 @@
      "each stroke takes a second and you see right away if it worked, so a scattered brain locks onto the _pen_"
     ],
     "chute": "a broad nib pen and cheap ink to start"
+   },
+   "bg": {
+    "nom": "калиграфия",
+    "accroche": "един щрих, _един дъх_, _пълен фокус_",
+    "colonne": [
+     "всеки щрих трае секунда и веднага виждаш дали е станал, така разпиляният мозък остава на _перото_"
+    ],
+    "chute": "широко перо и евтино мастило стигат"
+   },
+   "cs": {
+    "nom": "kaligrafie",
+    "accroche": "jeden tah, _jeden nádech_, _plný fokus_",
+    "colonne": [
+     "každý tah trvá vteřinu a hned vidíš, jestli se povedl, takže roztěkaný mozek se přilepí k _peru_"
+    ],
+    "chute": "široké pero a levný inkoust na začátek"
+   },
+   "de": {
+    "nom": "kalligrafie",
+    "accroche": "ein strich, _ein atemzug_, _voller fokus_",
+    "colonne": [
+     "jeder strich dauert eine sekunde und du siehst sofort, ob er sitzt, also bleibt ein zerstreuter kopf an der _feder_"
+    ],
+    "chute": "eine breite feder und günstige tinte reichen"
+   },
+   "el": {
+    "nom": "καλλιγραφία",
+    "accroche": "μία πινελιά, _μία ανάσα_, _πλήρης προσοχή_",
+    "colonne": [
+     "κάθε γραμμή κρατάει ένα δευτερόλεπτο και βλέπεις αμέσως αν πέτυχε, οπότε το σκόρπιο μυαλό κολλάει στην _πένα_"
+    ],
+    "chute": "μια φαρδιά πένα και φθηνό μελάνι"
+   },
+   "es-419": {
+    "nom": "caligrafía",
+    "accroche": "un trazo, _una respiración_, _toda tu atención_",
+    "colonne": [
+     "cada trazo dura un segundo y ves al instante si salió bien, así que un cerebro disperso se engancha a la _pluma_"
+    ],
+    "chute": "una pluma ancha y tinta barata para empezar"
+   },
+   "fr": {
+    "nom": "la calligraphie",
+    "accroche": "un trait, _un souffle_, _pleine attention_",
+    "colonne": [
+     "chaque trait prend une seconde et tu vois tout de suite si c'est réussi, alors un cerveau éparpillé se fixe sur la _plume_"
+    ],
+    "chute": "une plume large et de l'encre pas chère"
+   },
+   "hu": {
+    "nom": "kalligráfia",
+    "accroche": "egy vonás, _egy levegő_, _teljes fókusz_",
+    "colonne": [
+     "minden vonás egy másodperc, és rögtön látod, sikerült-e, így a szétszórt agy rátapad a _tollra_"
+    ],
+    "chute": "egy széles hegyű toll és olcsó tinta elég"
+   },
+   "it": {
+    "nom": "calligrafia",
+    "accroche": "un tratto, _un respiro_, _tutta l'attenzione_",
+    "colonne": [
+     "ogni tratto dura un secondo e vedi subito se è riuscito, così un cervello sparpagliato si aggancia al _pennino_"
+    ],
+    "chute": "un pennino largo e inchiostro economico"
+   },
+   "lv": {
+    "nom": "kaligrāfija",
+    "accroche": "viens vilciens, _viena elpa_, _pilns fokuss_",
+    "colonne": [
+     "katrs vilciens aizņem sekundi, un tu uzreiz redzi, vai izdevās, tāpēc izklaidīgs prāts pieķeras _spalvai_"
+    ],
+    "chute": "plata spalva un lēta tinte sākumam"
+   },
+   "pt-BR": {
+    "nom": "caligrafia",
+    "accroche": "um traço, _um fôlego_, _foco total_",
+    "colonne": [
+     "cada traço leva um segundo e você vê na hora se deu certo, então um cérebro disperso gruda na _caneta_"
+    ],
+    "chute": "uma caneta de ponta larga e tinta barata"
+   },
+   "ro": {
+    "nom": "caligrafie",
+    "accroche": "o linie, _o respirație_, _focus total_",
+    "colonne": [
+     "fiecare linie durează o secundă și vezi imediat dacă a ieșit, așa că un creier împrăștiat rămâne pe _peniță_"
+    ],
+    "chute": "o peniță lată și cerneală ieftină ajung"
+   },
+   "sr": {
+    "nom": "kaligrafija",
+    "accroche": "jedan potez, _jedan dah_, _pun fokus_",
+    "colonne": [
+     "svaki potez traje sekundu i odmah vidiš da li je uspeo, pa se rasut mozak zalepi za _pero_"
+    ],
+    "chute": "široko pero i jeftino mastilo za početak"
+   },
+   "tr": {
+    "nom": "kaligrafi",
+    "accroche": "tek fırça darbesi, _tek nefes_, _tam odak_",
+    "colonne": [
+     "her darbe bir saniye sürer ve işe yarayıp yaramadığını hemen görürsün, böylece dağınık bir beyin _kaleme_ kilitlenir"
+    ],
+    "chute": "geniş uçlu bir kalem ve ucuz mürekkep yeter"
    }
   },
   {
@@ -61,6 +243,123 @@
      "_pro tip_: atala builds my runs around my goal and adjusts them every week"
     ],
     "chute": "go out before you check anything"
+   },
+   "bg": {
+    "nom": "бягане на зазоряване",
+    "accroche": "морето, _небето_ и _никой друг_",
+    "colonne": [
+     "ранното бягане изгаря неспокойната енергия, преди денят да те дърпа в десет посоки",
+     "_съвет_: atala нагласява бяганията ми около целта ми и ги променя всяка седмица"
+    ],
+    "chute": "излез, преди да провериш каквото и да е"
+   },
+   "cs": {
+    "nom": "běh za úsvitu",
+    "accroche": "moře, _nebe_ a _nikdo jiný_",
+    "colonne": [
+     "ranní běh spálí neklidnou energii dřív, než tě den začne tahat deseti směry",
+     "_tip_: aplikace atala staví moje běhy podle mého cíle a každý týden je upravuje"
+    ],
+    "chute": "vyraž dřív, než cokoli zkontroluješ"
+   },
+   "de": {
+    "nom": "laufen im morgengrauen",
+    "accroche": "das meer, _der himmel_ und _sonst niemand_",
+    "colonne": [
+     "ein früher lauf verbrennt unruhige energie, bevor der tag dich in zehn richtungen zieht",
+     "_pro tipp_: atala baut meine läufe um mein ziel herum und passt sie jede woche an"
+    ],
+    "chute": "geh raus, bevor du irgendwas checkst"
+   },
+   "el": {
+    "nom": "τρέξιμο την αυγή",
+    "accroche": "η θάλασσα, _ο ουρανός_ και _κανείς άλλος_",
+    "colonne": [
+     "ένα πρωινό τρέξιμο καίει την έξτρα ενέργεια πριν σε τραβήξει η μέρα προς δέκα κατευθύνσεις",
+     "_μικρό tip_: το atala χτίζει τα τρεξίματά μου γύρω από τον στόχο μου και τα προσαρμόζει κάθε εβδομάδα"
+    ],
+    "chute": "βγες πριν κοιτάξεις οτιδήποτε"
+   },
+   "es-419": {
+    "nom": "correr al amanecer",
+    "accroche": "el mar, _el cielo_ y _nadie más_",
+    "colonne": [
+     "una carrera temprano quema la energía de sobra antes de que el día te jale en diez direcciones",
+     "_tip extra_: atala arma mis carreras según mi meta y las ajusta cada semana"
+    ],
+    "chute": "sal antes de revisar cualquier cosa"
+   },
+   "fr": {
+    "nom": "courir à l'aube",
+    "accroche": "la mer, _le ciel_ et _personne d'autre_",
+    "colonne": [
+     "une course tôt le matin brûle l'énergie en trop avant que la journée te tire dans tous les sens",
+     "_petite astuce_: atala construit mes sorties autour de mon objectif et les ajuste chaque semaine"
+    ],
+    "chute": "sors avant de regarder quoi que ce soit"
+   },
+   "hu": {
+    "nom": "futás hajnalban",
+    "accroche": "a tenger, _az ég_ és _senki más_",
+    "colonne": [
+     "egy korai futás levezeti a nyugtalan energiát, mielőtt a nap tíz irányba húzna",
+     "_pro tip_: az atala a célomhoz igazítja a futásaimat, és minden héten finomít rajtuk"
+    ],
+    "chute": "menj ki, mielőtt bármit megnéznél"
+   },
+   "it": {
+    "nom": "correre all'alba",
+    "accroche": "il mare, _il cielo_ e _nessun altro_",
+    "colonne": [
+     "una corsa presto brucia l'energia in eccesso prima che la giornata ti tiri in dieci direzioni",
+     "_piccolo consiglio_: atala costruisce le mie corse intorno al mio obiettivo e le adatta ogni settimana"
+    ],
+    "chute": "esci prima di controllare qualsiasi cosa"
+   },
+   "lv": {
+    "nom": "skriešana rītausmā",
+    "accroche": "jūra, _debesis_ un _neviena cita_",
+    "colonne": [
+     "agrs skrējiens izlādē nemierīgo enerģiju, pirms diena sāk tevi raut uz desmit pusēm",
+     "_padoms_: lietotne atala veido manus skrējienus pēc mana mērķa un katru nedēļu tos pielāgo"
+    ],
+    "chute": "izej ārā, pirms kaut ko pārbaudi"
+   },
+   "pt-BR": {
+    "nom": "correr ao amanhecer",
+    "accroche": "o mar, _o céu_ e _mais ninguém_",
+    "colonne": [
+     "uma corrida cedo gasta a energia inquieta antes que o dia te puxe para dez lados",
+     "_dica_: o atala monta minhas corridas em torno do meu objetivo e ajusta toda semana"
+    ],
+    "chute": "saia antes de checar qualquer coisa"
+   },
+   "ro": {
+    "nom": "alergat în zori",
+    "accroche": "marea, _cerul_ și _nimeni altcineva_",
+    "colonne": [
+     "o alergare devreme arde energia agitată înainte ca ziua să te tragă în zece direcții",
+     "_sfat_: aplicația atala îmi construiește alergările după obiectivul meu și le ajustează în fiecare săptămână"
+    ],
+    "chute": "ieși înainte să verifici ceva"
+   },
+   "sr": {
+    "nom": "trčanje u zoru",
+    "accroche": "more, _nebo_ i _niko drugi_",
+    "colonne": [
+     "rano trčanje istroši nemirnu energiju pre nego što te dan povuče na deset strana",
+     "_pro tip_: atala pravi moja trčanja prema mom cilju i prilagođava ih svake nedelje"
+    ],
+    "chute": "izađi pre nego što bilo šta proveriš"
+   },
+   "tr": {
+    "nom": "şafakta koşu",
+    "accroche": "deniz, _gökyüzü_ ve _başka kimse_",
+    "colonne": [
+     "sabah erken koşu, gün seni on yöne çekmeden huzursuz enerjiyi atar",
+     "_ipucu_: atala uygulaması koşularımı hedefime göre kuruyor ve her hafta ayarlıyor"
+    ],
+    "chute": "hiçbir şeye bakmadan önce dışarı çık"
    }
   },
   {
@@ -76,6 +375,110 @@
      "every turn is new and a little scary, so a brain that bores fast stays switched on the whole time"
     ],
     "chute": "go with a club, never alone"
+   },
+   "bg": {
+    "nom": "пещерняшство",
+    "accroche": "цял свят _под земята_",
+    "colonne": [
+     "всеки завой е нов и малко страшен, така мозък, който бързо се отегчава, остава _буден_ през цялото време"
+    ],
+    "chute": "ходи с клуб, никога сам"
+   },
+   "cs": {
+    "nom": "jeskyňaření",
+    "accroche": "celý svět _pod zemí_",
+    "colonne": [
+     "každá zatáčka je nová a trochu strašidelná, takže mozek, který se rychle nudí, zůstane celou dobu zapnutý"
+    ],
+    "chute": "jdi s klubem, nikdy sám"
+   },
+   "de": {
+    "nom": "höhlenwandern",
+    "accroche": "eine ganze welt _unter der erde_",
+    "colonne": [
+     "jede biegung ist neu und ein bisschen unheimlich, also bleibt ein kopf, der sich schnell langweilt, die ganze zeit _wach_"
+    ],
+    "chute": "geh mit einem verein, nie allein"
+   },
+   "el": {
+    "nom": "σπηλαιολογία",
+    "accroche": "ένας ολόκληρος κόσμος _κάτω από τη γη_",
+    "colonne": [
+     "κάθε στροφή είναι καινούργια και λίγο τρομακτική, οπότε ένα μυαλό που βαριέται γρήγορα μένει _ξύπνιο_"
+    ],
+    "chute": "πήγαινε με σύλλογο, ποτέ μόνος"
+   },
+   "es-419": {
+    "nom": "espeleología",
+    "accroche": "todo un mundo _bajo tierra_",
+    "colonne": [
+     "cada curva es nueva y un poco intensa, así que un cerebro que se aburre rápido sigue _encendido_"
+    ],
+    "chute": "ve con un club, nunca solo"
+   },
+   "fr": {
+    "nom": "la spéléo",
+    "accroche": "tout un monde _sous la terre_",
+    "colonne": [
+     "chaque virage est nouveau et un peu flippant, alors un cerveau qui s'ennuie vite reste allumé _tout le long_"
+    ],
+    "chute": "va avec un club, jamais seul"
+   },
+   "hu": {
+    "nom": "barlangászat",
+    "accroche": "egy egész világ _a föld alatt_",
+    "colonne": [
+     "minden kanyar új és kicsit ijesztő, így a gyorsan unatkozó agy végig _bekapcsolva_ marad"
+    ],
+    "chute": "klubbal menj, sosem egyedül"
+   },
+   "it": {
+    "nom": "speleologia",
+    "accroche": "un mondo intero _sotto terra_",
+    "colonne": [
+     "ogni curva è nuova e un po' da brividi, così un cervello che si annoia in fretta resta _acceso_"
+    ],
+    "chute": "vai con un club, mai da solo"
+   },
+   "lv": {
+    "nom": "alu pētniecība",
+    "accroche": "vesela pasaule _zem zemes_",
+    "colonne": [
+     "katrs pagrieziens ir jauns un mazliet biedējošs, tāpēc prāts, kam ātri apnīk, paliek nomodā visu laiku"
+    ],
+    "chute": "ej ar klubu, nekad viens"
+   },
+   "pt-BR": {
+    "nom": "espeleologia",
+    "accroche": "um mundo inteiro _debaixo da terra_",
+    "colonne": [
+     "cada curva é nova e um pouco assustadora, então um cérebro que se entedia rápido fica _ligado_ o tempo todo"
+    ],
+    "chute": "vá com um clube, nunca sozinho"
+   },
+   "ro": {
+    "nom": "explorarea peșterilor",
+    "accroche": "o lume întreagă _sub pământ_",
+    "colonne": [
+     "fiecare cotitură e nouă și puțin înfricoșătoare, așa că un creier care se plictisește repede rămâne _treaz_ tot timpul"
+    ],
+    "chute": "mergi cu un club, niciodată singur"
+   },
+   "sr": {
+    "nom": "speleologija",
+    "accroche": "ceo svet _ispod zemlje_",
+    "colonne": [
+     "svaki zaokret je nov i malo strašan, pa mozak kom brzo dosadi ostaje _uključen_ sve vreme"
+    ],
+    "chute": "idi sa klubom, nikad sam"
+   },
+   "tr": {
+    "nom": "mağaracılık",
+    "accroche": "_yerin altında_ bütün bir dünya",
+    "colonne": [
+     "her dönemeç yeni ve biraz ürkütücü, böylece çabuk sıkılan bir beyin baştan sona uyanık kalır"
+    ],
+    "chute": "bir kulüple git, asla yalnız gitme"
    }
   },
   {
@@ -92,6 +495,123 @@
      "_pro tip_: artura gives me one painting a day and the story behind it, in a few minutes"
     ],
     "chute": "zoom into one corner of one painting"
+   },
+   "bg": {
+    "nom": "скрити детайли в стари картини",
+    "accroche": "едно _малко огледало_ може да скрие _цяла стая_",
+    "colonne": [
+     "старите художници са крили хора, стаи и шеги в малки ъгли, а да ги намериш е като загадка",
+     "_съвет_: artura ми дава по една картина на ден и историята зад нея, за няколко минути"
+    ],
+    "chute": "увеличи един ъгъл на една картина"
+   },
+   "cs": {
+    "nom": "skryté detaily ve starých obrazech",
+    "accroche": "_malé zrcátko_ může skrývat _celý pokoj_",
+    "colonne": [
+     "staří malíři schovávali lidi, pokoje a vtipy do malých koutů a jejich hledání je jako hádanka",
+     "_tip_: aplikace artura mi každý den dá jeden obraz a příběh za ním, za pár minut"
+    ],
+    "chute": "přibliž si jeden roh jednoho obrazu"
+   },
+   "de": {
+    "nom": "versteckte details in alten gemälden",
+    "accroche": "ein _kleiner spiegel_ kann einen _ganzen raum_ verstecken",
+    "colonne": [
+     "alte maler haben menschen, räume und witze in winzigen ecken versteckt, und sie zu finden ist wie ein rätsel",
+     "_pro tipp_: artura zeigt mir jeden tag ein gemälde und die geschichte dahinter, in ein paar minuten"
+    ],
+    "chute": "zoom in eine ecke eines gemäldes"
+   },
+   "el": {
+    "nom": "κρυφές λεπτομέρειες σε πίνακες",
+    "accroche": "ένας _μικρός καθρέφτης_ κρύβει _ένα ολόκληρο δωμάτιο_",
+    "colonne": [
+     "οι παλιοί ζωγράφοι έκρυβαν ανθρώπους, δωμάτια και αστεία στις γωνίες, και το ψάξιμο μοιάζει με γρίφο",
+     "_μικρό tip_: το artura μου δίνει έναν πίνακα τη μέρα και την ιστορία του, σε λίγα λεπτά"
+    ],
+    "chute": "κάνε ζουμ σε μια γωνία ενός πίνακα"
+   },
+   "es-419": {
+    "nom": "detalles ocultos en pinturas antiguas",
+    "accroche": "un _espejito_ puede esconder _un cuarto entero_",
+    "colonne": [
+     "los pintores escondían gente, cuartos y chistes en las esquinas, y encontrarlos se siente como un acertijo",
+     "_tip extra_: artura me da una pintura al día y la historia detrás, en pocos minutos"
+    ],
+    "chute": "haz zoom en una esquina de una sola pintura"
+   },
+   "fr": {
+    "nom": "les détails cachés des vieux tableaux",
+    "accroche": "un _petit miroir_ peut cacher _toute une pièce_",
+    "colonne": [
+     "les vieux peintres cachaient des gens, des pièces et des blagues dans les coins, et les trouver, c'est une énigme",
+     "_petite astuce_: artura me donne un tableau par jour et son histoire, en quelques minutes"
+    ],
+    "chute": "zoome sur un coin d'un seul tableau"
+   },
+   "hu": {
+    "nom": "rejtett részletek régi festményeken",
+    "accroche": "egy _apró tükör_ egy _egész szobát_ rejthet",
+    "colonne": [
+     "a régi festők embereket, szobákat és poénokat rejtettek apró sarkokba, megtalálni őket olyan, mint egy rejtvény",
+     "_pro tip_: az artura minden nap ad egy festményt és a mögötte lévő történetet, pár perc alatt"
+    ],
+    "chute": "közelíts rá egy festmény egyik sarkára"
+   },
+   "it": {
+    "nom": "dettagli nascosti nei quadri antichi",
+    "accroche": "un _piccolo specchio_ può nascondere _una stanza intera_",
+    "colonne": [
+     "i vecchi pittori nascondevano persone, stanze e scherzi negli angoli, e trovarli è un rompicapo",
+     "_piccolo consiglio_: artura mi dà un dipinto al giorno e la sua storia, in pochi minuti"
+    ],
+    "chute": "zooma su un angolo di un solo quadro"
+   },
+   "lv": {
+    "nom": "slēptas detaļas vecās gleznās",
+    "accroche": "_mazs spogulis_ var slēpt _veselu istabu_",
+    "colonne": [
+     "vecie gleznotāji slēpa cilvēkus, istabas un jokus mazos stūros, un to atrašana ir kā mīkla",
+     "_padoms_: lietotne artura man katru dienu dod vienu gleznu un tās stāstu, dažās minūtēs"
+    ],
+    "chute": "pietuvini viena gleznas stūri"
+   },
+   "pt-BR": {
+    "nom": "detalhes escondidos na arte",
+    "accroche": "um _espelho minúsculo_ pode esconder _uma sala inteira_",
+    "colonne": [
+     "pintores antigos escondiam pessoas, salas e piadas em cantos minúsculos, e achar isso é um quebra-cabeça",
+     "_dica_: o artura me dá uma pintura por dia e a história por trás dela, em poucos minutos"
+    ],
+    "chute": "dê zoom em um canto de uma pintura"
+   },
+   "ro": {
+    "nom": "detalii ascunse în tablouri vechi",
+    "accroche": "o _oglindă mică_ poate ascunde o _cameră întreagă_",
+    "colonne": [
+     "pictorii vechi au ascuns oameni, camere și glume în colțuri mici, iar să le găsești e ca un puzzle",
+     "_sfat_: aplicația artura îmi dă un tablou pe zi și povestea din spatele lui, în câteva minute"
+    ],
+    "chute": "mărește un colț dintr-un tablou"
+   },
+   "sr": {
+    "nom": "skriveni detalji na starim slikama",
+    "accroche": "malo _ogledalo_ može da sakrije _celu sobu_",
+    "colonne": [
+     "stari slikari su krili ljude, sobe i šale u malim uglovima, a pronaći ih je kao zagonetka",
+     "_pro tip_: artura mi daje jednu sliku dnevno i priču iza nje, za par minuta"
+    ],
+    "chute": "zumiraj jedan ugao jedne slike"
+   },
+   "tr": {
+    "nom": "eski tablolardaki gizli detaylar",
+    "accroche": "_küçük bir ayna_ koca bir _odayı_ saklayabilir",
+    "colonne": [
+     "eski ressamlar küçük köşelere insanlar, odalar ve şakalar sakladı; onları bulmak bir bulmaca gibi",
+     "_ipucu_: artura uygulaması bana her gün bir tablo ve arkasındaki hikayeyi birkaç dakikada veriyor"
+    ],
+    "chute": "tek bir tablonun tek bir köşesine yakınlaş"
    }
   },
   {
@@ -107,6 +627,110 @@
      "the steps are slow and physical, and a small wallet is finished in one weekend"
     ],
     "chute": "start with a small kit and two needles"
+   },
+   "bg": {
+    "nom": "работа с кожа",
+    "accroche": "пробиваш, _шиеш_ и е _твое_",
+    "colonne": [
+     "стъпките са бавни и с ръце, а малък портфейл е готов за един уикенд"
+    ],
+    "chute": "започни с малък комплект и две игли"
+   },
+   "cs": {
+    "nom": "práce s kůží",
+    "accroche": "prorazit, _sešít_ a je to _tvoje_",
+    "colonne": [
+     "kroky jsou pomalé a fyzické a malá peněženka je hotová za jeden víkend"
+    ],
+    "chute": "začni s malou sadou a dvěma jehlami"
+   },
+   "de": {
+    "nom": "leder nähen",
+    "accroche": "stanzen, _nähen_, und es ist _deins_",
+    "colonne": [
+     "die schritte sind langsam und körperlich, und eine kleine geldbörse ist an einem wochenende fertig"
+    ],
+    "chute": "fang mit einem kleinen set und zwei nadeln an"
+   },
+   "el": {
+    "nom": "δερματοτεχνία",
+    "accroche": "τρυπάς, _ράβεις_ και είναι _δικό σου_",
+    "colonne": [
+     "τα βήματα είναι αργά και χειροπιαστά, και ένα μικρό πορτοφόλι τελειώνει σε ένα _σαββατοκύριακο_"
+    ],
+    "chute": "ξεκίνα με ένα μικρό κιτ και δύο βελόνες"
+   },
+   "es-419": {
+    "nom": "trabajo en cuero",
+    "accroche": "perforar, _coser_ y es _tuyo_",
+    "colonne": [
+     "los pasos son lentos y físicos, y una cartera pequeña queda lista en un _fin de semana_"
+    ],
+    "chute": "empieza con un kit chico y dos agujas"
+   },
+   "fr": {
+    "nom": "le travail du cuir",
+    "accroche": "percer, _coudre_, et c'est _à toi_",
+    "colonne": [
+     "les étapes sont lentes et physiques, et un petit portefeuille est fini en un _week-end_"
+    ],
+    "chute": "commence avec un petit kit et deux aiguilles"
+   },
+   "hu": {
+    "nom": "bőrművesség",
+    "accroche": "lyukaszt, _varr_, és _a tiéd_",
+    "colonne": [
+     "a lépések lassúak és kézzelfoghatók, egy kis pénztárca egy hétvége alatt kész"
+    ],
+    "chute": "kezdd egy kis készlettel és két tűvel"
+   },
+   "it": {
+    "nom": "lavorare la pelle",
+    "accroche": "fora, _cuci_, ed è _tuo_",
+    "colonne": [
+     "i passaggi sono lenti e manuali, e un piccolo portafoglio è finito in un _weekend_"
+    ],
+    "chute": "inizia con un piccolo kit e due aghi"
+   },
+   "lv": {
+    "nom": "ādas darinājumi",
+    "accroche": "caurdur, _šuj_, un tas ir _tavs_",
+    "colonne": [
+     "soļi ir lēni un fiziski, un mazs maciņš ir gatavs vienā nedēļas nogalē"
+    ],
+    "chute": "sāc ar mazu komplektu un divām adatām"
+   },
+   "pt-BR": {
+    "nom": "artesanato em couro",
+    "accroche": "fura, _costura_ e é _seu_",
+    "colonne": [
+     "os passos são lentos e manuais, e uma carteira pequena fica pronta em um fim de semana"
+    ],
+    "chute": "comece com um kit pequeno e duas agulhas"
+   },
+   "ro": {
+    "nom": "lucru cu pielea",
+    "accroche": "perforezi, _coși_ și e _al tău_",
+    "colonne": [
+     "pașii sunt lenți și fizici, iar un portofel mic e gata într-un weekend"
+    ],
+    "chute": "începe cu un kit mic și două ace"
+   },
+   "sr": {
+    "nom": "rad sa kožom",
+    "accroche": "probuši, _prošij_ i _tvoje je_",
+    "colonne": [
+     "koraci su spori i fizički, a mali novčanik je gotov za jedan vikend"
+    ],
+    "chute": "počni sa malim kompletom i dve igle"
+   },
+   "tr": {
+    "nom": "deri işçiliği",
+    "accroche": "del, _dik_ ve _senin olsun_",
+    "colonne": [
+     "adımlar yavaş ve fiziksel, küçük bir cüzdan tek bir hafta sonunda biter"
+    ],
+    "chute": "küçük bir set ve iki iğneyle başla"
    }
   }
  ]

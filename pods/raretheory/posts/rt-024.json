@@ -7,7 +7,9 @@
     "ro": "teme de psihologie care explică oamenii",
     "sv": "psykologiska ämnen som förklarar folk",
     "de": "psychologie, die dir menschen erklärt",
-    "fr": "sujets de psycho qui expliquent les gens"
+    "fr": "sujets de psycho qui expliquent les gens",
+    "tr": "insanları açıklayan psikoloji konuları",
+    "hu": "pszichó témák, amik megfejtik az embert"
   },
   "legendes": {
     "en": "once u learn a little psychology, people stop being so confusing. including urself.\n\nhow groups think, what really motivates us, how memory works and lies to us, personality, and how our brains see the world.\n\npick one and start noticing it everywhere.\n\nsave this for ur next deep conversation.\n\n#psychology #learning #curiosity #studytok #selfimprovement",
@@ -15,7 +17,9 @@
     "ro": "odată ce înveți puțină psihologie, oamenii nu mai par atât de greu de înțeles. nici tu.\n\ncum gândesc grupurile, ce ne motivează de fapt, cum funcționează memoria și cum ne minte, personalitatea și cum vede creierul nostru lumea.\n\nalege unul și o să începi să-l vezi peste tot.\n\nsalvează asta pt următoarea conversație profundă.\n\n#studytok #learning #psihologie #curiozitati #romania",
     "sv": "när du lär dig lite psykologi blir folk inte lika förvirrande längre. inte ens du själv.\n\nhur grupper tänker, vad som verkligen motiverar oss, hur minnet funkar och ljuger för oss, personlighet och hur hjärnan ser världen.\n\nvälj ett och börja märka det överallt.\n\nspara det här till nästa djupa samtal.\n\n#psykologi #learning #studytok #allmänbildning #fördig",
     "de": "sobald du ein bisschen psychologie lernst, sind menschen nicht mehr so verwirrend. du selbst eingeschlossen.\n\nwie gruppen denken, was uns wirklich motiviert, wie das gedächtnis funktioniert und uns anlügt, persönlichkeit und wie unser gehirn die welt sieht.\n\nsuch dir eins aus und du bemerkst es plötzlich überall.\n\nspeicher dir das für dein nächstes tiefes gespräch.\n\n#studytok #learning #psychologie #allgemeinwissen #wissen",
-    "fr": "une fois que t'apprends un peu de psycho, les gens deviennent beaucoup moins confus. toi compris.\n\ncomment pensent les groupes, ce qui nous motive vraiment, comment la mémoire marche et nous ment, la personnalité, et comment notre cerveau voit le monde.\n\nchoisis-en un et tu vas commencer à le voir partout.\n\nenregistre ça pour ta prochaine conversation profonde.\n\n#psychologie #psycho #apprendresurtiktok #studytok #learning"
+    "fr": "une fois que t'apprends un peu de psycho, les gens deviennent beaucoup moins confus. toi compris.\n\ncomment pensent les groupes, ce qui nous motive vraiment, comment la mémoire marche et nous ment, la personnalité, et comment notre cerveau voit le monde.\n\nchoisis-en un et tu vas commencer à le voir partout.\n\nenregistre ça pour ta prochaine conversation profonde.\n\n#psychologie #psycho #apprendresurtiktok #studytok #learning",
+    "tr": "biraz psikoloji öğrenince insanlar o kadar kafa karıştırıcı olmaktan çıkıyor. sen de dahil.\n\ngruplar nasıl düşünür, bizi gerçekten ne motive eder, bellek nasıl çalışır ve bize nasıl yalan söyler, kişilik ve beynimizin dünyayı nasıl gördüğü.\n\nbirini seç ve her yerde fark etmeye başla.\n\nbir sonraki derin sohbetin için kaydet.\n\n#studytok #learning #psikoloji #keşfet #merak",
+    "hu": "ha egy kicsit tanulsz pszichológiát, az emberek már nem olyan zavarosak. te magad sem.\n\nhogyan gondolkodnak a csoportok, mi motivál minket igazán, hogyan működik és hogyan csap be minket az emlékezet, a személyiség, és hogyan látja az agyunk a világot.\n\nválassz egyet, és kezdd el mindenhol észrevenni.\n\nmentsd el a következő mély beszélgetésre.\n\n#pszichológia #tanulás #magyartiktok #studytok #learning"
   },
   "musique": {
     "titre": "original sound - starxedittt",
@@ -67,6 +71,14 @@
       "fr": {
         "titre": "sujets de psycho qui\nexpliquent les gens",
         "sous_titre": "toi compris"
+      },
+      "tr": {
+        "titre": "insanları açıklayan\npsikoloji konuları",
+        "sous_titre": "kendin de dahil"
+      },
+      "hu": {
+        "titre": "pszichó témák, amik\nmegfejtik az embert",
+        "sous_titre": "magadat is beleértve"
       }
     },
     {
@@ -172,6 +184,40 @@
           "Effet de faux consensus",
           "Ignorance pluraliste"
         ]
+      },
+      "tr": {
+        "titre": "Gruplar nasıl düşünür",
+        "sujets": [
+          "Uyma davranışı",
+          "Grup düşüncesi",
+          "Sosyal kanıt",
+          "Karşılıklılık",
+          "Bilişsel çelişki",
+          "İç grup kayırmacılığı",
+          "Sakarlık etkisi",
+          "Ben Franklin etkisi",
+          "Sorumluluğun dağılması",
+          "Sosyal kaytarma",
+          "Sahte uzlaşı etkisi",
+          "Çoğulcu cehalet"
+        ]
+      },
+      "hu": {
+        "titre": "Hogyan gondolkodnak a csoportok",
+        "sujets": [
+          "Konformitás",
+          "Csoportgondolkodás",
+          "Társas bizonyíték",
+          "Kölcsönösség",
+          "Kognitív disszonancia",
+          "Csoporton belüli torzítás",
+          "A botlás-hatás",
+          "A Ben Franklin-hatás",
+          "A felelősség megoszlása",
+          "Társas lazsálás",
+          "A hamis konszenzus hatás",
+          "Pluralisztikus tudatlanság"
+        ]
       }
     },
     {
@@ -270,6 +316,38 @@
           "Impuissance apprise",
           "Sentiment d'efficacité personnelle",
           "Effet de dotation"
+        ]
+      },
+      "tr": {
+        "titre": "Motivasyon",
+        "sujets": [
+          "İçsel motivasyon",
+          "Öz belirleme kuramı",
+          "Akış hâli",
+          "Zeigarnik etkisi",
+          "Hedef eğimi etkisi",
+          "Hazzı erteleme",
+          "Alışkanlık döngüleri",
+          "Aşırı gerekçelendirme etkisi",
+          "Öğrenilmiş çaresizlik",
+          "Öz yeterlik",
+          "Sahiplik etkisi"
+        ]
+      },
+      "hu": {
+        "titre": "Motiváció",
+        "sujets": [
+          "Belső motiváció",
+          "Az önmeghatározás-elmélet",
+          "Flow-élmény",
+          "A Zeigarnik-hatás",
+          "A célgradiens-hatás",
+          "Késleltetett jutalom",
+          "Szokáskörök",
+          "A túligazolási hatás",
+          "Tanult tehetetlenség",
+          "Énhatékonyság",
+          "A birtoklási hatás"
         ]
       }
     },
@@ -370,6 +448,38 @@
           "Mémoire flash",
           "Règle du pic-fin"
         ]
+      },
+      "tr": {
+        "titre": "Bellek",
+        "sujets": [
+          "Çalışma belleği",
+          "Sıralı konum etkisi",
+          "Sahte anılar",
+          "Yanlış bilgi etkisi",
+          "Hafıza teknikleri",
+          "Test etkisi",
+          "Aralık etkisi",
+          "Déjà vu",
+          "Dilinin ucunda olma hâli",
+          "Flaş bellek",
+          "Zirve-son kuralı"
+        ]
+      },
+      "hu": {
+        "titre": "Emlékezet",
+        "sujets": [
+          "Munkamemória",
+          "A sorozatpozíció-hatás",
+          "Hamis emlékek",
+          "A félretájékoztatási hatás",
+          "Mnemotechnikák",
+          "A tesztelési hatás",
+          "Az elosztott gyakorlás hatása",
+          "Déjà vu",
+          "A nyelvem hegyén van-jelenség",
+          "Villanófény-emlékek",
+          "A csúcs–vég szabály"
+        ]
       }
     },
     {
@@ -413,7 +523,21 @@
         "titre": "là où je l'apprends",
         "paragraphes": [
           "Sophia me donne une leçon par jour, écrite par de vrais profs, avec un petit quiz après. histoire, philosophie, sciences, géopolitique, littérature, économie.",
-          "10 minutes par jour, et j'ai commencé à beaucoup mieux comprendre les gens (et moi-même)."
+          "10 minutes par jour, et depuis, je comprends beaucoup mieux les gens (et moi-même)."
+        ]
+      },
+      "tr": {
+        "titre": "öğrendiğim yer",
+        "paragraphes": [
+          "Sophia bana günde bir ders veriyor, gerçek profesörlerin yazdığı, sonunda da küçük bir quiz olan. tarih, felsefe, bilim, jeopolitik, edebiyat, ekonomi.",
+          "günde 10 dakika, ve insanları (ve kendimi) çok daha iyi anlamaya başladım."
+        ]
+      },
+      "hu": {
+        "titre": "ahol tanulom",
+        "paragraphes": [
+          "a Sophia minden nap ad nekem egy leckét, amit igazi professzorok írnak, és utána van egy kis kvíz. történelem, filozófia, tudomány, geopolitika, irodalom, közgazdaságtan.",
+          "napi 10 perc, és sokkal jobban kezdtem érteni az embereket (és magamat)."
         ]
       }
     },
@@ -508,6 +632,36 @@
           "Effet Barnum",
           "Inné ou acquis"
         ]
+      },
+      "tr": {
+        "titre": "Kişilik",
+        "sujets": [
+          "Beş faktör kişilik modeli",
+          "İçe dönüklük ve dışa dönüklük",
+          "Denetim odağı",
+          "Duygusal zekâ",
+          "Bağlanma stilleri",
+          "Özsaygı",
+          "Psikolojik dayanıklılık",
+          "Azim",
+          "Barnum etkisi",
+          "Doğa mı yetiştirme mi"
+        ]
+      },
+      "hu": {
+        "titre": "Személyiség",
+        "sujets": [
+          "A Big Five",
+          "Introverzió és extraverzió",
+          "Kontrollhely",
+          "Érzelmi intelligencia",
+          "Kötődési stílusok",
+          "Önbecsülés",
+          "Reziliencia",
+          "Kitartás (grit)",
+          "A Barnum-hatás",
+          "Öröklés vs. környezet"
+        ]
       }
     },
     {
@@ -601,6 +755,36 @@
           "Attention sélective",
           "Effet de simple exposition"
         ]
+      },
+      "tr": {
+        "titre": "Dünyayı nasıl görürüz",
+        "sujets": [
+          "Değişim körlüğü",
+          "Dikkatsizlik körlüğü",
+          "McGurk etkisi",
+          "Pareidolia",
+          "Stroop etkisi",
+          "Gestalt ilkeleri",
+          "Renk sabitliği",
+          "Kokteyl parti etkisi",
+          "Seçici dikkat",
+          "Salt maruz kalma etkisi"
+        ]
+      },
+      "hu": {
+        "titre": "Hogyan látjuk a világot",
+        "sujets": [
+          "Változásvakság",
+          "Figyelmi vakság",
+          "A McGurk-hatás",
+          "Pareidólia",
+          "A Stroop-hatás",
+          "Gestalt-elvek",
+          "Színkonstancia",
+          "A koktélparti-jelenség",
+          "Szelektív figyelem",
+          "A puszta expozíció hatása"
+        ]
       }
     },
     {
@@ -628,6 +812,14 @@
       "fr": {
         "texte": "enregistre ça, puis choisis un sujet. cette semaine, repère-le chez tes potes, ta famille et toi-même.",
         "gras": "OU.. continue de te demander pourquoi les gens sont bizarres."
+      },
+      "tr": {
+        "texte": "bunu kaydet ve bir konu seç. bu hafta onu arkadaşlarında, ailende ve kendinde gözlemle.",
+        "gras": "YA DA.. insanlar neden tuhaf davranıyor diye merak et dur."
+      },
+      "hu": {
+        "texte": "mentsd el, és válassz egy témát. erre a hétre figyeld meg a barátaidon, a családodon és magadon.",
+        "gras": "VAGY.. csodálkozz tovább, miért furák az emberek."
       }
     }
   ]

@@ -11,8 +11,10 @@
     "it": "hobby che magari ti interessano",
     "ro": "hobby-uri care s-ar putea să te prindă",
     "sv": "hobbys som kanske fångar ditt intresse",
-    "de": "hobbys, die dich vielleicht packen",
-    "fr": "des loisirs qui vont peut-être te plaire"
+    "de": "hobbys, die dich mal packen könnten",
+    "fr": "des loisirs qui vont peut-être te plaire",
+    "tr": "belki ilgini çekecek birkaç hobi",
+    "hu": "hobbik, amik téged is érdekelhetnek"
   },
   "legendes": {
     "en": "some of these are hobbies, some of them turn into skills without u noticing.\n\noutdoor ones, things u make with ur hands, hobbies that make u smarter, quiet ones for slow evenings, and ones u can do with friends.\n\nmost of them cost almost nothing to start.\n\nsave this and try one this month.\n\n#hobbies #selfimprovement #learning #curiosity #studytok",
@@ -20,7 +22,9 @@
     "ro": "unele dintre astea sunt hobby-uri, altele devin skill-uri fără să-ți dai seama.\n\nunele în aer liber, lucruri pe care le faci cu mâinile, hobby-uri care îți ascut mintea, unele liniștite pt serile lente și unele de făcut cu prietenii.\n\nla majoritatea aproape nu costă nimic să începi.\n\nsalvează asta și încearcă unul luna asta.\n\n#studytok #learning #hobby #curiozitati #romania",
     "sv": "vissa av de här är hobbys, andra blir till skills utan att du ens märker det.\n\nsånt man gör utomhus, saker du gör med händerna, hobbys som gör dig smartare, lugna hobbys för sega kvällar och sånt du kan göra med kompisar.\n\nde flesta kostar nästan ingenting att börja med.\n\nspara det här och testa en den här månaden.\n\n#hobby #learning #studytok #allmänbildning #fördig",
     "de": "manche davon sind hobbys, manche werden zu skills, ohne dass du es merkst.\n\nhobbys für draußen, dinge, die du mit deinen händen machst, hobbys, die dich schlauer machen, ruhige für langsame abende und welche, die du mit freunden machen kannst.\n\ndie meisten kosten fast nichts, um anzufangen.\n\nspeicher dir das und probier diesen monat eins aus.\n\n#studytok #learning #hobbys #selbstverbesserung #allgemeinwissen",
-    "fr": "certains sont des loisirs, d'autres deviennent des compétences sans que tu t'en rendes compte.\n\ndes trucs à faire dehors, des trucs à fabriquer avec tes mains, des loisirs qui musclent ton cerveau, des calmes pour les soirées tranquilles, et d'autres à faire entre potes.\n\nla plupart coûtent presque rien pour commencer.\n\nenregistre ça et essaie-en un ce mois-ci.\n\n#loisirs #passions #apprendresurtiktok #studytok #learning"
+    "fr": "certains sont des loisirs, d'autres deviennent des compétences sans que tu t'en rendes compte.\n\ndes trucs à faire dehors, des trucs à fabriquer avec tes mains, des loisirs qui musclent ton cerveau, des calmes pour les soirées tranquilles, et d'autres à faire entre potes.\n\nla plupart coûtent presque rien pour commencer.\n\nenregistre ça et essaie-en un ce mois-ci.\n\n#loisirs #passions #apprendresurtiktok #studytok #learning",
+    "tr": "bunların bazıları hobi, bazıları da sen fark etmeden beceriye dönüşüyor.\n\naçık havada yapılanlar, elle yapılan şeyler, seni daha zeki yapan hobiler, sakin akşamlar için olanlar ve arkadaşlarla yapılanlar.\n\nçoğuna başlamak neredeyse hiç para gerektirmiyor.\n\nbunu kaydet ve bu ay birini dene.\n\n#studytok #learning #hobi #keşfet #kendinigeliştir",
+    "hu": "ezek közül néhány hobbi, néhányból pedig észrevétlenül skill lesz.\n\nszabadtériek, dolgok, amiket a két kezeddel készítesz, hobbik, amiktől okosabb leszel, csendesek a lassú estékre, és olyanok, amiket a barátaiddal csinálhatsz.\n\na legtöbbet szinte semmibe nem kerül elkezdeni.\n\nmentsd el, és próbálj ki egyet ebben a hónapban.\n\n#hobbi #önfejlesztés #magyartiktok #studytok #learning"
   },
   "musique": {
     "titre": "Solace - None",
@@ -66,12 +70,20 @@
         "sous_titre": "de flesta är billiga"
       },
       "de": {
-        "titre": "hobbys, die dich\nvielleicht packen",
+        "titre": "hobbys, die dich mal\npacken könnten",
         "sous_titre": "die meisten sind günstig"
       },
       "fr": {
         "titre": "des loisirs qui vont\npeut-être te plaire",
         "sous_titre": "la plupart coûtent pas cher"
+      },
+      "tr": {
+        "titre": "belki ilgini çekecek\nbirkaç hobi",
+        "sous_titre": "çoğu da ucuz"
+      },
+      "hu": {
+        "titre": "hobbik, amik téged\nis érdekelhetnek",
+        "sous_titre": "a legtöbb olcsó"
       }
     },
     {
@@ -176,6 +188,40 @@
           "Observation des nuages",
           "Géocaching",
           "Nage en eau libre"
+        ]
+      },
+      "tr": {
+        "titre": "Açık hava hobileri",
+        "sujets": [
+          "Gökyüzü gözlemi",
+          "Kaya tırmanışı",
+          "Kano",
+          "Disk golf",
+          "Slackline",
+          "Patika koşusu",
+          "Şehir eskizi",
+          "Metal dedektörüyle arama",
+          "Sahilde hazine avı",
+          "Bulut gözlemi",
+          "Geocaching",
+          "Doğada yüzme"
+        ]
+      },
+      "hu": {
+        "titre": "Szabadtéri hobbik",
+        "sujets": [
+          "Csillagnézés",
+          "Sziklamászás",
+          "Kenuzás",
+          "Frizbigolf",
+          "Slackline",
+          "Terepfutás",
+          "Városi rajzolás",
+          "Fémkeresőzés",
+          "Kincskeresés a parton",
+          "Felhőnézés",
+          "Geoládázás",
+          "Szabadvízi úszás"
         ]
       }
     },
@@ -282,6 +328,40 @@
           "Vitrail",
           "Cyanotype"
         ]
+      },
+      "tr": {
+        "titre": "Bir şeyler üretmek",
+        "sujets": [
+          "Ciltçilik",
+          "Linol baskı",
+          "Dokumacılık",
+          "Makrome",
+          "Deri işçiliği",
+          "Maket yapımı",
+          "Ebru",
+          "Teraryum yapımı",
+          "Reçine sanatı",
+          "Quilling",
+          "Vitray",
+          "Siyanotip baskı"
+        ]
+      },
+      "hu": {
+        "titre": "Alkotás kézzel",
+        "sujets": [
+          "Könyvkötés",
+          "Linómetszet",
+          "Szövés",
+          "Makramé",
+          "Bőrművesség",
+          "Makettezés",
+          "Papírmárványozás",
+          "Terráriumépítés",
+          "Műgyanta-művészet",
+          "Quilling",
+          "Ólomüveg",
+          "Cianotípia"
+        ]
       }
     },
     {
@@ -326,6 +406,20 @@
         "paragraphes": [
           "je fais pas toutes ces recherches de zéro. chaque soir je fais une courte leçon sur Sophia: histoire, philosophie, sciences, géopolitique, littérature, économie.",
           "elles sont écrites par de vrais profs, avec un petit quiz après. honnêtement, c'est le loisir le plus facile de la liste."
+        ]
+      },
+      "tr": {
+        "titre": "her gece bir ders",
+        "paragraphes": [
+          "bunların hepsini sıfırdan araştırmıyorum. her gece Sophia'da kısa bir ders yapıyorum: tarih, felsefe, bilim, jeopolitik, edebiyat, ekonomi.",
+          "dersleri gerçek profesörler yazıyor, sonunda da küçük bir quiz var. açıkçası bu listedeki en kolay hobi bu."
+        ]
+      },
+      "hu": {
+        "titre": "esténként egy lecke",
+        "paragraphes": [
+          "nem mindennek a nulláról nézek utána. minden este csinálok egy rövid leckét a Sophia appban: történelem, filozófia, tudomány, geopolitika, irodalom, közgazdaságtan.",
+          "igazi professzorok írják, és utána van egy kis kvíz. őszintén, ez a legkönnyebb hobbi ezen a listán."
         ]
       }
     },
@@ -430,6 +524,40 @@
           "Ouvertures aux échecs",
           "Astronomie amateur",
           "Apprendre une écriture ancienne",
+          "Speedcubing"
+        ]
+      },
+      "tr": {
+        "titre": "Seni daha zeki yapan hobiler",
+        "sujets": [
+          "Latince öğrenmek",
+          "Hafıza sarayları",
+          "Soy ağacı araştırmak",
+          "Harita çizmek",
+          "Mors alfabesi öğrenmek",
+          "Münazara",
+          "Kelime kökeni avcılığı",
+          "Klasikleri okumak",
+          "Satranç açılışları",
+          "Amatör astronomi",
+          "Antik bir yazı öğrenmek",
+          "Hızlı küp çözme"
+        ]
+      },
+      "hu": {
+        "titre": "Hobbik, amiktől okosabb leszel",
+        "sujets": [
+          "A latin tanulása",
+          "Memóriapalota",
+          "Családfakutatás",
+          "Térképrajzolás",
+          "A morzekód megtanulása",
+          "Vitázás",
+          "Szófejtés",
+          "A klasszikusok olvasása",
+          "Sakkmegnyitások",
+          "Amatőr csillagászat",
+          "Egy ókori írás megtanulása",
           "Speedcubing"
         ]
       }
@@ -537,6 +665,40 @@
           "Photo argentique",
           "Journal intime"
         ]
+      },
+      "tr": {
+        "titre": "Sakin hobiler",
+        "sujets": [
+          "Çiçek kurutma",
+          "Mektup yazmak",
+          "Mektup arkadaşlığı",
+          "Çay tadımı",
+          "Kartpostal biriktirmek",
+          "Pul koleksiyonu",
+          "Madeni para koleksiyonu",
+          "Sesli şiir okumak",
+          "Tek başına müze gezileri",
+          "Çalma listesi hazırlamak",
+          "Analog fotoğrafçılık",
+          "Günlük tutmak"
+        ]
+      },
+      "hu": {
+        "titre": "Csendes hobbik",
+        "sujets": [
+          "Virágpréselés",
+          "Levélírás",
+          "Levelezőtársak",
+          "Teakóstolás",
+          "Képeslapgyűjtés",
+          "Bélyeggyűjtés",
+          "Érmegyűjtés",
+          "Versek hangos felolvasása",
+          "Egyedül múzeumba járni",
+          "Lejátszási listák készítése",
+          "Analóg fotózás",
+          "Naplóírás"
+        ]
       }
     },
     {
@@ -642,6 +804,40 @@
           "Randos en groupe",
           "Pique-niques au parc"
         ]
+      },
+      "tr": {
+        "titre": "Arkadaşlarla hobiler",
+        "sujets": [
+          "Bilgi yarışması geceleri",
+          "Topluluk bahçeciliği",
+          "Gönüllülük",
+          "Koroda şarkı söylemek",
+          "Doğaçlama tiyatro",
+          "Kitap kulüpleri",
+          "Koşu kulüpleri",
+          "Dil değişimi buluşmaları",
+          "Dans dersleri",
+          "Birlikte yemek yapmak",
+          "Doğa yürüyüşü grupları",
+          "Parkta piknik"
+        ]
+      },
+      "hu": {
+        "titre": "Hobbik barátokkal",
+        "sujets": [
+          "Kvízestek",
+          "Közösségi kertészkedés",
+          "Önkéntesség",
+          "Kórusban éneklés",
+          "Improvizációs színház",
+          "Könyvklubok",
+          "Futóklubok",
+          "Nyelvcsere",
+          "Táncórák",
+          "Közös főzés",
+          "Túracsoportok",
+          "Piknik a parkban"
+        ]
       }
     },
     {
@@ -669,6 +865,14 @@
       "fr": {
         "texte": "enregistre ça et choisis un loisir à tester ce mois-ci. pas besoin d'avoir du talent, il faut juste commencer.",
         "gras": "OU.. continue de dire que t'as aucune passion."
+      },
+      "tr": {
+        "texte": "bunu kaydet ve bu ay denemek için bir hobi seç. iyi olman gerekmiyor, sadece başlaman gerekiyor.",
+        "gras": "YA DA.. hiç hobim yok demeye devam et."
+      },
+      "hu": {
+        "texte": "mentsd el, és válassz egy hobbit, amit ebben a hónapban kipróbálsz. nem kell jónak lenned benne, elég, ha elkezded.",
+        "gras": "VAGY.. mondogasd tovább, hogy nincs hobbid."
       }
     }
   ]

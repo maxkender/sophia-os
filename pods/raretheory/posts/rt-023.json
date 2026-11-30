@@ -7,7 +7,9 @@
     "ro": "subiecte care te fac să scrii mai bine",
     "sv": "ämnen som gör dig till en bättre skribent",
     "de": "themen, mit denen du besser schreibst",
-    "fr": "sujets qui t'aident à mieux écrire"
+    "fr": "sujets qui t'aident à mieux écrire",
+    "tr": "daha iyi yazmanı sağlayacak konular",
+    "hu": "témák, amiktől jobb író leszel"
   },
   "legendes": {
     "en": "good writing isn't talent, it's tools. once u know them, u see them in every book, speech and song.\n\nstorytelling, rhetoric, poetry forms, literary movements and genres worth trying.\n\npick one and use it in ur next essay.\n\nsave this before ur next english assignment.\n\n#writing #literature #learning #curiosity #studytok",
@@ -15,7 +17,9 @@
     "ro": "să scrii bine nu e talent, e o cutie de unelte. odată ce le știi, le vezi în fiecare carte, discurs și cântec.\n\narta povestirii, retorică, forme poetice, curente literare și genuri care merită încercate.\n\nalege una și folosește-o în următorul eseu.\n\nsalvează asta înainte de următoarea temă la română.\n\n#studytok #learning #literatura #scris #romania",
     "sv": "bra skrivande är inte talang, det är verktyg. när du väl kan dem ser du dem i varje bok, tal och låt.\n\nberättarteknik, retorik, diktformer, litterära strömningar och genrer som är värda att testa.\n\nvälj ett och använd det i din nästa uppsats.\n\nspara det här innan nästa svenskuppgift.\n\n#skrivande #litteratur #learning #studytok #fördig",
     "de": "gut schreiben ist kein talent, sondern werkzeug. sobald du die werkzeuge kennst, siehst du sie in jedem buch, jeder rede und jedem song.\n\nerzählen, rhetorik, gedichtformen, literarische epochen und genres, die sich lohnen.\n\nsuch dir eins aus und benutz es in deinem nächsten aufsatz.\n\nspeicher dir das vor deiner nächsten deutsch-hausaufgabe.\n\n#studytok #learning #schreiben #literatur #deutschunterricht",
-    "fr": "bien écrire, c'est pas du talent, c'est des outils. une fois que tu les connais, tu les vois dans chaque livre, chaque discours et chaque chanson.\n\nla narration, la rhétorique, les formes poétiques, les mouvements littéraires et des genres à tester.\n\nchoisis-en un et utilise-le dans ta prochaine rédac.\n\nenregistre ça avant ton prochain devoir de français.\n\n#ecriture #litterature #apprendresurtiktok #studytok #learning"
+    "fr": "bien écrire, c'est pas du talent, c'est des outils. une fois que tu les connais, tu les vois dans chaque livre, chaque discours et chaque chanson.\n\nla narration, la rhétorique, les formes poétiques, les mouvements littéraires et des genres à tester.\n\nchoisis-en un et utilise-le dans ta prochaine rédac.\n\nenregistre ça avant ton prochain devoir de français.\n\n#ecriture #litterature #apprendresurtiktok #studytok #learning",
+    "tr": "iyi yazmak yetenek değil, araç meselesi. bir kere öğrenince onları her kitapta, konuşmada ve şarkıda görüyorsun.\n\nhikâye anlatıcılığı, retorik, şiir biçimleri, edebi akımlar ve denemeye değer türler.\n\nbirini seç ve bir sonraki kompozisyonunda kullan.\n\nbir sonraki edebiyat ödevinden önce kaydet.\n\n#studytok #learning #edebiyat #yazmak #keşfet",
+    "hu": "a jó írás nem tehetség, hanem eszközök kérdése. ha egyszer ismered őket, minden könyvben, beszédben és dalban észreveszed őket.\n\ntörténetmesélés, retorika, versformák, irodalmi irányzatok és műfajok, amiket érdemes kipróbálni.\n\nválassz egyet, és használd a következő fogalmazásodban.\n\nmentsd el a következő magyar beadandó előtt.\n\n#írás #irodalom #magyartiktok #studytok #learning"
   },
   "musique": {
     "titre": "original sound - starxedittt",
@@ -66,7 +70,15 @@
       },
       "fr": {
         "titre": "sujets qui t'aident à\nmieux écrire",
-        "sous_titre": "même si tu détestes les rédacs"
+        "sous_titre": "même si t'aimes pas écrire"
+      },
+      "tr": {
+        "titre": "daha iyi yazmanı\nsağlayacak konular",
+        "sous_titre": "kompozisyonu sevmesen de"
+      },
+      "hu": {
+        "titre": "témák, amiktől jobb\níró leszel",
+        "sous_titre": "akkor is, ha utálod a fogalmazást"
       }
     },
     {
@@ -171,6 +183,40 @@
           "Écrire des dialogues",
           "Retournements de situation",
           "Élément déclencheur"
+        ]
+      },
+      "tr": {
+        "titre": "Hikâye anlatıcılığı",
+        "sujets": [
+          "Kahramanın yolculuğu",
+          "Üç perde yapısı",
+          "Çehov'un silahı",
+          "Anlatma, göster",
+          "Güvenilmez anlatıcılar",
+          "In medias res",
+          "Ön sezdirme",
+          "Bakış açısı",
+          "Karakter gelişimi",
+          "Diyalog yazmak",
+          "Ters köşeler",
+          "Tetikleyici olay"
+        ]
+      },
+      "hu": {
+        "titre": "Történetmesélés",
+        "sujets": [
+          "A hős útja",
+          "A háromfelvonásos szerkezet",
+          "Csehov puskája",
+          "Mutasd, ne mondd!",
+          "A megbízhatatlan elbeszélő",
+          "In medias res",
+          "Előreutalás",
+          "Nézőpont",
+          "Jellemfejlődés",
+          "Párbeszédírás",
+          "Csavarok a cselekményben",
+          "A kiváltó esemény"
         ]
       }
     },
@@ -277,6 +323,40 @@
           "Litote",
           "Kairos"
         ]
+      },
+      "tr": {
+        "titre": "Retorik",
+        "sujets": [
+          "Ethos, pathos, logos",
+          "Anafora",
+          "Retorik sorular",
+          "Üçler kuralı",
+          "Kiazmus",
+          "Antitez",
+          "Metafor",
+          "İroni",
+          "Mübalağa",
+          "Aliterasyon",
+          "Az söyleme",
+          "Kairos"
+        ]
+      },
+      "hu": {
+        "titre": "Retorika",
+        "sujets": [
+          "Ethosz, pathosz, logosz",
+          "Anafora",
+          "Szónoki kérdések",
+          "A hármas szabály",
+          "Kiazmus",
+          "Antitézis",
+          "Metafora",
+          "Irónia",
+          "Hiperbola",
+          "Alliteráció",
+          "Litotész",
+          "Kairosz"
+        ]
       }
     },
     {
@@ -321,6 +401,20 @@
         "paragraphes": [
           "avant de tomber dans un rabbit hole, je fais la leçon de 10 minutes sur Sophia. une courte leçon par jour: histoire, philosophie, sciences, géopolitique, littérature, économie.",
           "chacune est écrite par de vrais profs et finit par un petit quiz. celles de littérature ont changé ma façon d'écrire."
+        ]
+      },
+      "tr": {
+        "titre": "önce okuduğum şey",
+        "paragraphes": [
+          "bir tavşan deliğine dalmadan önce Sophia'da 10 dakikalık dersimi yapıyorum. günde kısa bir ders: tarih, felsefe, bilim, jeopolitik, edebiyat, ekonomi.",
+          "her birini gerçek profesörler yazıyor ve sonunda küçük bir quiz var. edebiyat dersleri yazma şeklimi değiştirdi."
+        ]
+      },
+      "hu": {
+        "titre": "amit először olvasok",
+        "paragraphes": [
+          "mielőtt lemegyek egy nyúlüregbe, megcsinálom a 10 perces leckét a Sophia appban. napi egy rövid lecke: történelem, filozófia, tudomány, geopolitika, irodalom, közgazdaságtan.",
+          "mindegyiket igazi professzorok írják, és a végén van egy kis kvíz. az irodalmi leckék megváltoztatták, ahogy írok."
         ]
       }
     },
@@ -427,6 +521,40 @@
           "Épopée",
           "Poème en prose"
         ]
+      },
+      "tr": {
+        "titre": "Şiir biçimleri",
+        "sujets": [
+          "Haiku",
+          "Sone",
+          "Villanel",
+          "Serbest şiir",
+          "Limerik",
+          "Od",
+          "Balad",
+          "Gazel",
+          "Tanka",
+          "Uyaksız ölçülü şiir",
+          "Destan",
+          "Mensur şiir"
+        ]
+      },
+      "hu": {
+        "titre": "Versformák",
+        "sujets": [
+          "Haiku",
+          "A szonett",
+          "A villanella",
+          "Szabad vers",
+          "A limerick",
+          "Az óda",
+          "A ballada",
+          "A gazel",
+          "Tanka",
+          "Rímtelen jambikus vers",
+          "Eposz",
+          "Prózavers"
+        ]
       }
     },
     {
@@ -531,6 +659,40 @@
           "Beat Generation",
           "Postmodernisme",
           "Dystopie"
+        ]
+      },
+      "tr": {
+        "titre": "Edebi akımlar",
+        "sujets": [
+          "Romantizm",
+          "Realizm",
+          "Natüralizm",
+          "Modernizm",
+          "Büyülü gerçekçilik",
+          "Gotik edebiyat",
+          "Bilinç akışı",
+          "Kayıp Kuşak",
+          "Harlem Rönesansı",
+          "Beat Kuşağı",
+          "Postmodernizm",
+          "Distopya"
+        ]
+      },
+      "hu": {
+        "titre": "Irodalmi irányzatok",
+        "sujets": [
+          "Romantika",
+          "Realizmus",
+          "Naturalizmus",
+          "Modernizmus",
+          "Mágikus realizmus",
+          "Gótikus regény",
+          "Tudatfolyam",
+          "Az elveszett nemzedék",
+          "A harlemi reneszánsz",
+          "A beatnemzedék",
+          "Posztmodern",
+          "Disztópia"
         ]
       }
     },
@@ -637,6 +799,40 @@
           "Microfiction",
           "Essai personnel"
         ]
+      },
+      "tr": {
+        "titre": "Denemeye değer türler",
+        "sujets": [
+          "Mektup roman",
+          "Oluşum romanı",
+          "Hiciv",
+          "Fabl",
+          "Polisiye",
+          "Bilimkurgu",
+          "Masal",
+          "Öykü",
+          "Anı",
+          "Gezi yazısı",
+          "Küçürek öykü",
+          "Kişisel deneme"
+        ]
+      },
+      "hu": {
+        "titre": "Műfajok, amiket érdemes kipróbálni",
+        "sujets": [
+          "Levélregény",
+          "A fejlődésregény",
+          "Szatíra",
+          "Fabulák",
+          "Detektívregény",
+          "Sci-fi",
+          "Tündérmesék",
+          "Novellák",
+          "Memoár",
+          "Útirajz",
+          "Villámnovella",
+          "Személyes esszé"
+        ]
       }
     },
     {
@@ -662,8 +858,16 @@
         "gras": "ODER.. schreib für immer gleich weiter."
       },
       "fr": {
-        "texte": "enregistre ça et choisis une technique cette semaine. utilise-la exprès dans un truc que t'écris, même un message à un pote.",
+        "texte": "enregistre ça et choisis une seule technique cette semaine. utilise-la exprès quand t'écris, même dans un message à un pote.",
         "gras": "OU.. continue d'écrire pareil pour toujours."
+      },
+      "tr": {
+        "texte": "bunu kaydet ve bu hafta bir teknik seç. yazdığın bir şeyde, arkadaşına attığın bir mesajda bile, bilerek kullan.",
+        "gras": "YA DA.. hep aynı şekilde yazmaya devam et."
+      },
+      "hu": {
+        "texte": "mentsd el, és válassz egy technikát a hétre. használd tudatosan valamiben, amit írsz, akár egy üzenetben egy barátodnak.",
+        "gras": "VAGY.. írj örökké ugyanúgy."
       }
     }
   ]

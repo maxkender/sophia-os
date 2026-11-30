@@ -1,0 +1,479 @@
+{
+  "id": "ch-019",
+  "type_bleo": "full_test",
+  "source": {
+    "url": "https://www.tiktok.com/@charl.focus/photo/7706258701463653664",
+    "vues": 254300,
+    "publie_le": "2026-11-09",
+    "accroche": "cómo dejar de PROCRASTINAR (de verdad)"
+  },
+  "titre": {
+    "es": "cómo planificar tu semana (según la neurociencia)",
+    "fr": "comment planifier ta semaine (selon les neurosciences)",
+    "it": "come pianificare la tua settimana (secondo le neuroscienze)",
+    "pt-BR": "como planejar a sua semana (segundo a neurociência)",
+    "de": "so planst du deine woche (laut neurowissenschaft)",
+    "ro": "cum să-ți planifici săptămâna (după neuroștiință)",
+    "hu": "hogyan tervezd meg a hetedet (az idegtudomány szerint)",
+    "es-419": "cómo planificar tu semana (según la neurociencia)"
+  },
+  "legendes": {
+    "es": "#planificacion #productividad #organizacion #habitos #disciplina",
+    "fr": "#organisation #productivite #planning #habitudes #discipline",
+    "it": "#organizzazione #produttivita #pianificazione #abitudini #disciplina",
+    "pt-BR": "#organizacao #produtividade #planejamento #habitos #disciplina",
+    "de": "#planung #produktivitaet #organisation #gewohnheiten #disziplin",
+    "ro": "#organizare #productivitate #planificare #obiceiuri #disciplina",
+    "hu": "#tervezes #produktivitas #szervezes #szokasok #fegyelem",
+    "es-419": "#planificacion #productividad #organizacion #habitos #disciplina"
+  },
+  "musique": {
+    "titre": "original sound - ridgeclub",
+    "url": "https://www.tiktok.com/music/original-sound-ridgeclub-7584564476481948428"
+  },
+  "notes": "Full test (jauge du 30/11) : accroche jamais faite chez nous, sa famille. Faits vérifiés : Buehler, Griffin et Ross (1994, Journal of Personality and Social Psychology, université Simon Fraser) : des étudiants prévoyaient de finir leur mémoire en 34 jours en moyenne et ont mis 55 jours (« planning fallacy ») ; Masicampo et Baumeister (2011, JPSP, Florida State) : un but inachevé occupe l'esprit, mais faire un plan précis fait cesser l'interférence ; Ariely et Wertenbroch (2002, Psychological Science, MIT) : des échéances intermédiaires espacées donnent de meilleurs résultats qu'une seule échéance finale. Rien de médical. Slide Sophia (4) : LOGO, cta A. Images : 11 Seedream (IRM, objets, silhouettes sans visage) et 1 de @charl.focus ; la slide Sophia sans personne (un café et un carnet).",
+  "slides": [
+    {
+      "type": "couverture",
+      "photos": [
+        {
+          "image": "images/photos/s19-irm.jpg"
+        },
+        {
+          "image": "images/photos/c-7711993952903253270-1-couv3.jpg"
+        },
+        {
+          "image": "images/photos/s19-cerveau.jpg"
+        },
+        {
+          "image": "images/photos/s19-escritorio.jpg"
+        },
+        {
+          "image": "images/photos/s19-coupes.jpg"
+        },
+        {
+          "image": "images/photos/s19-reloj.jpg"
+        }
+      ],
+      "es": {
+        "haut": "cómo planificar tu",
+        "mot": "SEMANA",
+        "note": "(según la neurociencia)"
+      },
+      "fr": {
+        "haut": "comment planifier ta",
+        "mot": "SEMAINE",
+        "note": "(selon les neurosciences)"
+      },
+      "it": {
+        "haut": "come pianificare la tua",
+        "mot": "SETTIMANA",
+        "note": "(secondo le neuroscienze)"
+      },
+      "pt-BR": {
+        "haut": "como planejar a sua",
+        "mot": "SEMANA",
+        "note": "(segundo a neurociência)"
+      },
+      "de": {
+        "haut": "so planst du deine",
+        "mot": "WOCHE",
+        "note": "(laut neurowissenschaft)"
+      },
+      "ro": {
+        "haut": "cum să-ți planifici",
+        "mot": "SĂPTĂMÂNA",
+        "note": "(după neuroștiință)"
+      },
+      "hu": {
+        "haut": "hogyan tervezd meg a",
+        "mot": "HETEDET",
+        "note": "(az idegtudomány szerint)"
+      },
+      "es-419": {
+        "haut": "cómo planificar tu",
+        "mot": "SEMANA",
+        "note": "(según la neurociencia)"
+      }
+    },
+    {
+      "type": "point",
+      "mise": "bas",
+      "photos": [
+        {
+          "image": "images/photos/s19-papeles.jpg"
+        },
+        {
+          "image": "images/photos/s19-agenda.jpg"
+        }
+      ],
+      "es": {
+        "titre": "siempre tardas más.",
+        "paragraphes": [
+          "crees que esto lo acabas **en un rato**. y se te va el día entero.",
+          "en canadá preguntaron a unos estudiantes cuándo acabarían su trabajo final: dijeron **34 días** de media. tardaron **55**.",
+          "tu cerebro **siempre calcula de menos**. cuéntalo."
+        ]
+      },
+      "fr": {
+        "titre": "toujours plus long.",
+        "paragraphes": [
+          "tu crois que tu boucles ça **en un rien de temps**. et ta journée entière y passe.",
+          "au canada, on a demandé à des étudiants quand ils finiraient leur mémoire: **34 jours** en moyenne. ils en ont mis **55**.",
+          "ton cerveau **sous-estime toujours**. prévois-le."
+        ]
+      },
+      "it": {
+        "titre": "ci metti sempre di più.",
+        "paragraphes": [
+          "pensi di finirla **in un attimo**. e ti va via tutta la giornata.",
+          "in canada chiesero ad alcuni studenti quando avrebbero finito la tesi: **34 giorni** in media. ce ne misero **55**.",
+          "il cervello **sottostima sempre**. mettilo in conto."
+        ]
+      },
+      "pt-BR": {
+        "titre": "sempre demora mais.",
+        "paragraphes": [
+          "você acha que termina isso **rapidinho**. e o dia inteiro vai embora.",
+          "no canadá perguntaram a alunos quando terminariam o tcc: **34 dias** em média. levaram **55**.",
+          "seu cérebro **sempre calcula de menos**. conta com isso."
+        ]
+      },
+      "de": {
+        "titre": "immer länger.",
+        "paragraphes": [
+          "du denkst, das hast du **schnell erledigt**. und der ganze tag ist weg.",
+          "in kanada fragte man studierende, wann sie ihre abschlussarbeit fertig hätten: im schnitt **34 tage**. es wurden **55**.",
+          "dein gehirn **schätzt immer zu knapp**. plan das ein."
+        ]
+      },
+      "ro": {
+        "titre": "mereu mai mult.",
+        "paragraphes": [
+          "crezi că termini asta **în două minute**. și-ți zboară toată ziua.",
+          "în canada au întrebat niște studenți când își vor termina lucrarea de licență: **34 de zile** în medie. le-au luat **55**.",
+          "creierul tău **subestimează mereu**. ține cont de asta."
+        ]
+      },
+      "hu": {
+        "titre": "mindig tovább tart.",
+        "paragraphes": [
+          "azt hiszed, ezt **egy pillanat alatt** megcsinálod. és elmegy rá az egész nap.",
+          "kanadában diákokat kérdeztek, mikor végeznek a szakdolgozatukkal: átlagosan **34 napot** mondtak. **55** lett belőle.",
+          "az agyad **mindig alábecsüli**. számolj vele."
+        ]
+      },
+      "es-419": {
+        "titre": "siempre tardas más.",
+        "paragraphes": [
+          "crees que esto lo acabas **en un rato**. y se te va el día entero.",
+          "en canadá preguntaron a unos estudiantes cuándo acabarían su trabajo final: dijeron **34 días** de media. tardaron **55**.",
+          "tu cerebro **siempre calcula de menos**. cuéntalo."
+        ]
+      }
+    },
+    {
+      "type": "point",
+      "photos": [
+        {
+          "image": "images/photos/s19-ventana.jpg"
+        },
+        {
+          "image": "images/photos/s19-escritorio-col.jpg"
+        }
+      ],
+      "es": {
+        "titre": "escríbelo y suéltalo",
+        "paragraphes": [
+          "una tarea sin terminar **se queda dando vueltas** en tu cabeza y te distrae.",
+          "en la universidad de florida state vieron que bastaba **hacer un plan concreto** para que esa tarea dejara de molestar.",
+          "no tienes que hacerlo ya: **tienes que decidir cuándo**."
+        ]
+      },
+      "fr": {
+        "titre": "écris-le et lâche-le",
+        "paragraphes": [
+          "une tâche pas finie **tourne en boucle** dans ta tête et te distrait.",
+          "à la florida state university, on a vu qu'il suffisait de **faire un plan précis** pour qu'elle arrête de gêner.",
+          "tu n'as pas à le faire maintenant: **tu dois décider quand**."
+        ]
+      },
+      "it": {
+        "titre": "scrivilo e lascialo",
+        "paragraphes": [
+          "un compito non finito **continua a girarti in testa** e ti distrae.",
+          "alla florida state university hanno visto che bastava **fare un piano preciso** perché smettesse di disturbare.",
+          "non devi farlo subito: **devi decidere quando**."
+        ]
+      },
+      "pt-BR": {
+        "titre": "escreve e solta",
+        "paragraphes": [
+          "uma tarefa não terminada **fica rodando** na sua cabeça e te distrai.",
+          "na florida state university viram que bastava **fazer um plano concreto** pra ela parar de incomodar.",
+          "você não precisa fazer agora: **precisa decidir quando**."
+        ]
+      },
+      "de": {
+        "titre": "schreib es auf",
+        "paragraphes": [
+          "eine unerledigte aufgabe **kreist im kopf** und lenkt dich ab.",
+          "an der florida state university reichte es, **einen konkreten plan** zu machen, damit sie nicht mehr störte.",
+          "du musst es nicht jetzt tun: **du musst entscheiden, wann**."
+        ]
+      },
+      "ro": {
+        "titre": "scrie-o și las-o",
+        "paragraphes": [
+          "o sarcină neterminată **se tot învârte** în mintea ta și te distrage.",
+          "la florida state university au văzut că era de ajuns **un plan concret** ca ea să nu mai deranjeze.",
+          "nu trebuie s-o faci acum: **trebuie să decizi când**."
+        ]
+      },
+      "hu": {
+        "titre": "írd le, és engedd el",
+        "paragraphes": [
+          "egy befejezetlen feladat **körbe-körbe jár** a fejedben, és elvonja a figyelmed.",
+          "a florida state egyetemen azt látták, hogy elég volt **egy konkrét tervet** készíteni, és megszűnt zavarni.",
+          "nem most kell megcsinálnod: **azt kell eldöntened, mikor**."
+        ]
+      },
+      "es-419": {
+        "titre": "escríbelo y suéltalo",
+        "paragraphes": [
+          "una tarea sin terminar **se queda dando vueltas** en tu cabeza y te distrae.",
+          "en la universidad de florida state vieron que bastaba **hacer un plan concreto** para que esa tarea dejara de molestar.",
+          "no tienes que hacerlo ya: **tienes que decidir cuándo**."
+        ]
+      }
+    },
+    {
+      "type": "sophia",
+      "photos": [
+        {
+          "image": "images/photos/s19-cafe.jpg"
+        }
+      ],
+      "es": {
+        "titre": "una cosa fija",
+        "paragraphes": [
+          "en una semana buena hay **cosas que no se mueven**.",
+          "yo cambié el primer scroll del día por **una lección corta en Sophia**: 10 minutos y un quiz al final.",
+          "**siempre a la misma hora**. el resto de la semana se organiza alrededor."
+        ]
+      },
+      "fr": {
+        "titre": "un repère fixe",
+        "paragraphes": [
+          "une bonne semaine a des **choses qui ne bougent pas**.",
+          "j'ai remplacé le premier scroll de la journée par **une leçon courte sur Sophia**: 10 minutes et un quiz à la fin.",
+          "**toujours à la même heure**. le reste de la semaine s'organise autour."
+        ]
+      },
+      "it": {
+        "titre": "un punto fisso",
+        "paragraphes": [
+          "in una buona settimana ci sono **cose che non si spostano**.",
+          "ho sostituito il primo scroll della giornata con **una lezione breve su Sophia**: 10 minuti e un quiz alla fine.",
+          "**sempre alla stessa ora**. il resto della settimana si organizza intorno."
+        ]
+      },
+      "pt-BR": {
+        "titre": "um ponto fixo",
+        "paragraphes": [
+          "numa semana boa tem **coisas que não mudam**.",
+          "eu troquei o primeiro scroll do dia por **uma lição curta no Sophia**: 10 minutos e um quiz no final.",
+          "**sempre no mesmo horário**. o resto da semana se organiza em volta."
+        ]
+      },
+      "de": {
+        "titre": "ein fester punkt",
+        "paragraphes": [
+          "eine gute woche hat **dinge, die sich nicht verschieben**.",
+          "ich habe das erste scrollen am tag gegen **eine kurze lektion in Sophia** getauscht: 10 minuten und ein quiz am ende.",
+          "**immer zur selben zeit**. der rest der woche ordnet sich drumherum."
+        ]
+      },
+      "ro": {
+        "titre": "un punct fix",
+        "paragraphes": [
+          "o săptămână bună are **lucruri care nu se mută**.",
+          "am înlocuit primul scroll al zilei cu **o lecție scurtă în Sophia**: 10 minute și un quiz la final.",
+          "**mereu la aceeași oră**. restul săptămânii se organizează în jur."
+        ]
+      },
+      "hu": {
+        "titre": "egy fix pont",
+        "paragraphes": [
+          "egy jó hétben vannak **dolgok, amik nem mozdulnak**.",
+          "én a nap első görgetését **egy rövid leckére cseréltem a Sophia appban**: 10 perc és egy kvíz a végén.",
+          "**mindig ugyanakkor**. a hét többi része köré szerveződik."
+        ]
+      },
+      "es-419": {
+        "titre": "una cosa fija",
+        "paragraphes": [
+          "en una semana buena hay **cosas que no se mueven**.",
+          "yo cambié el primer scroll del día por **una lección corta en Sophia**: 10 minutos y un quiz al final.",
+          "**siempre a la misma hora**. el resto de la semana se organiza alrededor."
+        ]
+      }
+    },
+    {
+      "type": "point",
+      "mise": "bas",
+      "photos": [
+        {
+          "image": "images/photos/s19-pluma.jpg"
+        },
+        {
+          "image": "images/photos/c-7712508671313317159-1-couv3.jpg"
+        }
+      ],
+      "es": {
+        "titre": "plazos pequeños.",
+        "paragraphes": [
+          "en el mit, unos alumnos con **varias fechas de entrega repartidas** lo hicieron mejor que los que tenían **una sola fecha al final**.",
+          "un plazo lejano **no empuja**. uno cercano, sí.",
+          "parte cada proyecto en **pasos con fecha**."
+        ]
+      },
+      "fr": {
+        "titre": "petites échéances.",
+        "paragraphes": [
+          "au mit, des élèves avec **plusieurs dates de rendu étalées** ont fait mieux que ceux qui avaient **une seule date à la fin**.",
+          "une échéance lointaine **ne pousse pas**. une proche, si.",
+          "découpe chaque projet en **étapes datées**."
+        ]
+      },
+      "it": {
+        "titre": "scadenze piccole.",
+        "paragraphes": [
+          "al mit, studenti con **più scadenze distribuite** fecero meglio di chi aveva **una sola scadenza alla fine**.",
+          "una scadenza lontana **non spinge**. una vicina sì.",
+          "dividi ogni progetto in **passi con una data**."
+        ]
+      },
+      "pt-BR": {
+        "titre": "cria prazos pequenos.",
+        "paragraphes": [
+          "no mit, alunos com **várias datas de entrega espalhadas** foram melhor do que quem tinha **uma data só no final**.",
+          "um prazo distante **não empurra**. um próximo, sim.",
+          "divide cada projeto em **etapas com data**."
+        ]
+      },
+      "de": {
+        "titre": "setz dir kleine fristen.",
+        "paragraphes": [
+          "am mit schnitten studierende mit **mehreren verteilten abgabeterminen** besser ab als die mit **nur einem termin am ende**.",
+          "eine ferne frist **treibt nicht an**. eine nahe schon.",
+          "teil jedes projekt in **schritte mit datum**."
+        ]
+      },
+      "ro": {
+        "titre": "pune-ți termene mici.",
+        "paragraphes": [
+          "la mit, studenții cu **mai multe termene de predare eșalonate** au avut rezultate mai bune decât cei cu **un singur termen la final**.",
+          "un termen îndepărtat **nu te împinge**. unul apropiat, da.",
+          "împarte fiecare proiect în **pași cu dată**."
+        ]
+      },
+      "hu": {
+        "titre": "kis határidők.",
+        "paragraphes": [
+          "az mit-n azok a diákok, akiknek **több, elosztott leadási határidejük** volt, jobban teljesítettek, mint akiknek **csak egy volt a végén**.",
+          "egy távoli határidő **nem hajt**. egy közeli igen.",
+          "bonts fel minden projektet **dátumos lépésekre**."
+        ]
+      },
+      "es-419": {
+        "titre": "plazos pequeños.",
+        "paragraphes": [
+          "en el mit, unos alumnos con **varias fechas de entrega repartidas** lo hicieron mejor que los que tenían **una sola fecha al final**.",
+          "un plazo lejano **no empuja**. uno cercano, sí.",
+          "parte cada proyecto en **pasos con fecha**."
+        ]
+      }
+    },
+    {
+      "type": "fin",
+      "photos": [
+        {
+          "image": "images/photos/s19-amanecer.jpg"
+        }
+      ],
+      "es": {
+        "titre": "decide tú.",
+        "paragraphes": [
+          "si no decides tú, **decide el móvil**.",
+          "diez minutos el domingo **te ahorran la semana entera**.",
+          "¿cuál vas a probar primero? comenta el número.",
+          "guárdalo y **planifica tu semana el domingo**."
+        ]
+      },
+      "fr": {
+        "titre": "décide, toi.",
+        "paragraphes": [
+          "si tu ne décides pas, **ton téléphone décide**.",
+          "dix minutes le dimanche **te font gagner toute la semaine**.",
+          "laquelle tu vas tester en premier? commente le numéro.",
+          "enregistre-le et **planifie ta semaine dimanche**."
+        ]
+      },
+      "it": {
+        "titre": "decidi tu.",
+        "paragraphes": [
+          "se non decidi tu, **decide il telefono**.",
+          "dieci minuti la domenica **ti salvano tutta la settimana**.",
+          "quale provi per primo? scrivi il numero nei commenti.",
+          "salvalo e **pianifica la settimana domenica**."
+        ]
+      },
+      "pt-BR": {
+        "titre": "a semana não se organiza só.",
+        "paragraphes": [
+          "se você não decide, **o celular decide**.",
+          "dez minutos no domingo **salvam a semana inteira**.",
+          "qual você vai testar primeiro? comenta o número.",
+          "salva e **planeja sua semana no domingo**."
+        ]
+      },
+      "de": {
+        "titre": "entscheide du.",
+        "paragraphes": [
+          "wenn du nicht entscheidest, **entscheidet das handy**.",
+          "zehn minuten am sonntag **retten die ganze woche**.",
+          "welchen probierst du zuerst? kommentier die nummer.",
+          "speicher es und **plan deine woche am sonntag**."
+        ]
+      },
+      "ro": {
+        "titre": "decide tu.",
+        "paragraphes": [
+          "dacă nu decizi tu, **decide telefonul**.",
+          "zece minute duminica **îți salvează toată săptămâna**.",
+          "pe care îl încerci primul? scrie numărul în comentarii.",
+          "salvează-l și **planifică-ți săptămâna duminică**."
+        ]
+      },
+      "hu": {
+        "titre": "te dönts.",
+        "paragraphes": [
+          "ha nem te döntesz, **a telefonod dönt**.",
+          "tíz perc vasárnap **megmenti az egész hetet**.",
+          "melyiket próbálod ki először? írd meg kommentben a számot.",
+          "mentsd el, és **tervezd meg a heted vasárnap**."
+        ]
+      },
+      "es-419": {
+        "titre": "decide tú.",
+        "paragraphes": [
+          "si no decides tú, **decide el celular**.",
+          "diez minutos el domingo **te ahorran la semana entera**.",
+          "¿cuál vas a probar primero? comenta el número.",
+          "guárdalo y **planifica tu semana el domingo**."
+        ]
+      }
+    }
+  ]
+}

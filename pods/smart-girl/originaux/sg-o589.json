@@ -1,0 +1,56 @@
+{
+  "source_id": "sg-o589",
+  "type_bleo": "full_test",
+  "titre": "famous fountains and the legends behind them #travel #rome #fountains #smartgirl #europe",
+  "musique_titre": "original sound",
+  "musique_url": "https://www.tiktok.com/music/original-sound-7562980421013736214",
+  "inspirations": [
+    "577cae13-0359-486e-ac83-6c2d0d347df6"
+  ],
+  "notes": "cta C. Full test 10/15 (la jauge en demande 15 sur 37) : accroche jamais faite chez nous (« fountains » absent des accroches du label et de nos originaux). Accroches écrites : « famous fountains and the legends behind them » (retenue : voyage + légendes), « places to visit in rome » (écartée : guide), « most beautiful fountains » (écartée : trop proche des « most beautiful » gagnants). Faits vérifiés : la fontaine de Trevi (une pièce par-dessus l'épaule pour revenir à Rome ; environ un million et demi d'euros par an reversés à une association), le Manneken-Pis de Bruxelles (des centaines de costumes), la fontaine des Quatre-Fleuves du Bernin, la fontaine Médicis à Paris, la fontaine de la Barcaccia (un bateau échoué lors d'une crue, selon la légende). Sophia à la fin comme rituel (cta C). CTA : cta A = dernier item, à la première personne ; cta B = au milieu du deck, sur un fait ou une histoire ; cta C = l'appli comme rituel à la place du scroll (« an app like Sophia »). Le texte de base ne cite jamais Sophia ; la version Sophia est dans texte_sophia.",
+  "slides": [
+    {
+      "position": 1,
+      "media_id": "e76b2d61",
+      "texte_overlay": "famous fountains and the\nlegends behind them",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7669401402870877460/1.jpg"
+    },
+    {
+      "position": 2,
+      "media_id": "08fa7826",
+      "texte_overlay": "trevi, rome\n\none coin over your shoulder\nand you'll come back.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7669401402870877460/2.jpg"
+    },
+    {
+      "position": 3,
+      "media_id": "52a6ef46",
+      "texte_overlay": "those coins go to charity\n\nabout €1.5 million a year.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7669401402870877460/3.jpg"
+    },
+    {
+      "position": 4,
+      "media_id": "eaa4bb36",
+      "texte_overlay": "la barcaccia, rome\n\nsaid to recall a boat left behind\nby a flood.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7669401402870877460/4.jpg"
+    },
+    {
+      "position": 5,
+      "media_id": "0e8cca18",
+      "texte_overlay": "manneken pis, brussels\n\nhe owns hundreds of costumes.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7669401402870877460/5.jpg"
+    },
+    {
+      "position": 6,
+      "media_id": "438ca892",
+      "texte_overlay": "the medici fountain, paris\n\nbuilt for a queen, marie de' medici.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7669401402870877460/6.jpg"
+    },
+    {
+      "position": 7,
+      "media_id": "17920453",
+      "texte_overlay": "one place a day, learned instead\nof scrolled past.",
+      "texte_sophia": "one place a day, learned on an app like\nSophia instead of scrolled past.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7669401402870877460/7.jpg"
+    }
+  ]
+}

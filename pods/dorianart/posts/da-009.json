@@ -14,7 +14,13 @@
   "ro": "Icebergul hobby-urilor ADHD (ediția muzică)",
   "cs": "Ledovec ADHD koníčků (hudební edice)",
   "sr": "Santa leda ADHD hobija (muzičko izdanje)",
-  "el": "Το παγόβουνο των χόμπι ΔΕΠΥ (μουσική έκδοση)"
+  "el": "Το παγόβουνο των χόμπι ΔΕΠΥ (μουσική έκδοση)",
+  "it": "Iceberg degli hobby ADHD (edizione musica)",
+  "de": "Eisberg der ADHS-Hobbys (Musik-Edition)",
+  "lv": "Aisbergs: ADHD hobiji (mūzikas izdevums)",
+  "pt-BR": "Iceberg de hobbies TDAH (edição música)",
+  "sk": "Ľadovec ADHD koníčkov (hudobná edícia)",
+  "hr": "Santa leda ADHD hobija (glazbeno izdanje)"
  },
  "legendes": {
   "en": "#lockedin #adhdtiktok #hobbies #selfimprovement #iceberg",
@@ -24,7 +30,13 @@
   "ro": "#adhd #hobby #iceberg #dezvoltarepersonala #lockedin",
   "cs": "#adhd #konicky #ledovec #seberozvoj #lockedin",
   "sr": "#adhd #hobi #santaleda #samorazvoj #lockedin",
-  "el": "#δεπυ #χόμπι #παγόβουνο #αυτοβελτίωση #lockedin"
+  "el": "#δεπυ #χόμπι #παγόβουνο #αυτοβελτίωση #lockedin",
+  "it": "#adhd #hobby #iceberg #crescitapersonale #lockedin",
+  "de": "#adhs #hobbys #eisberg #selbstverbesserung #lockedin",
+  "lv": "#adhd #hobiji #aisbergs #pašattīstība #lockedin",
+  "pt-BR": "#tdah #hobbies #iceberg #desenvolvimentopessoal #lockedin",
+  "sk": "#adhd #konicky #ladovec #sebarozvoj #lockedin",
+  "hr": "#adhd #hobiji #santaleda #samorazvoj #lockedin"
  },
  "musique": {
   "titre": "original sound",
@@ -163,6 +175,36 @@
     "haut": "Παγόβουνο:",
     "bas": "χόμπι ΔΕΠΥ",
     "note": "*μουσική έκδοση"
+   },
+   "it": {
+    "haut": "Iceberg degli",
+    "bas": "hobby ADHD",
+    "note": "*edizione musica"
+   },
+   "de": {
+    "haut": "Eisberg der",
+    "bas": "ADHS-Hobbys",
+    "note": "*Musik-Edition"
+   },
+   "lv": {
+    "haut": "Aisbergs:",
+    "bas": "ADHD hobiji",
+    "note": "*mūzikas izdevums"
+   },
+   "pt-BR": {
+    "haut": "Iceberg de",
+    "bas": "hobbies TDAH",
+    "note": "*edição música"
+   },
+   "sk": {
+    "haut": "Ľadovec",
+    "bas": "ADHD koníčkov",
+    "note": "*hudobná edícia"
+   },
+   "hr": {
+    "haut": "Santa leda",
+    "bas": "ADHD hobija",
+    "note": "*glazbeno izdanje"
    }
   },
   {
@@ -670,6 +712,384 @@
      ]
     ],
     "question": "διαφωνείς;"
+   },
+   "it": {
+    "etages": [
+     [
+      {
+       "t": "chitarra",
+       "image": "images/objets/guitare.png"
+      },
+      {
+       "t": "pianoforte",
+       "image": "images/objets/piano-carre.png"
+      },
+      {
+       "t": "fisarmonica",
+       "image": "images/objets/accordeon.png"
+      },
+      {
+       "t": "armonica",
+       "image": "images/objets/harmonica.png"
+      }
+     ],
+     [
+      {
+       "t": "mandolino",
+       "image": "images/objets/mandoline.png"
+      },
+      {
+       "t": "clarinetto",
+       "image": "images/objets/clarinette.png"
+      },
+      {
+       "t": "violoncello",
+       "image": "images/objets/violoncelle.png"
+      },
+      {
+       "t": "cornamusa",
+       "image": "images/objets/cornemuse.png"
+      }
+     ],
+     [
+      {
+       "t": "curiosità di museo (artura)",
+       "image": "artura"
+      },
+      {
+       "t": "arpa",
+       "image": "images/objets/harpe-pedale.png"
+      }
+     ],
+     [
+      {
+       "t": "violino barocco",
+       "image": "images/objets/violon.png"
+      }
+     ],
+     [
+      {
+       "t": "liuto",
+       "image": "images/objets/luth.png"
+      }
+     ]
+    ],
+    "question": "non sei d'accordo?"
+   },
+   "de": {
+    "etages": [
+     [
+      {
+       "t": "Gitarre",
+       "image": "images/objets/guitare.png"
+      },
+      {
+       "t": "Klavier",
+       "image": "images/objets/piano-carre.png"
+      },
+      {
+       "t": "Akkordeon",
+       "image": "images/objets/accordeon.png"
+      },
+      {
+       "t": "Harmonika",
+       "image": "images/objets/harmonica.png"
+      }
+     ],
+     [
+      {
+       "t": "Mandoline",
+       "image": "images/objets/mandoline.png"
+      },
+      {
+       "t": "Klarinette",
+       "image": "images/objets/clarinette.png"
+      },
+      {
+       "t": "Cello",
+       "image": "images/objets/violoncelle.png"
+      },
+      {
+       "t": "Dudelsack",
+       "image": "images/objets/cornemuse.png"
+      }
+     ],
+     [
+      {
+       "t": "Museen (artura)",
+       "image": "artura"
+      },
+      {
+       "t": "Harfe",
+       "image": "images/objets/harpe-pedale.png"
+      }
+     ],
+     [
+      {
+       "t": "Barockgeige",
+       "image": "images/objets/violon.png"
+      }
+     ],
+     [
+      {
+       "t": "Laute",
+       "image": "images/objets/luth.png"
+      }
+     ]
+    ],
+    "question": "Einspruch?"
+   },
+   "lv": {
+    "etages": [
+     [
+      {
+       "t": "ģitāra",
+       "image": "images/objets/guitare.png"
+      },
+      {
+       "t": "klavieres",
+       "image": "images/objets/piano-carre.png"
+      },
+      {
+       "t": "akordeons",
+       "image": "images/objets/accordeon.png"
+      },
+      {
+       "t": "mutes harmonikas",
+       "image": "images/objets/harmonica.png"
+      }
+     ],
+     [
+      {
+       "t": "mandolīna",
+       "image": "images/objets/mandoline.png"
+      },
+      {
+       "t": "klarnete",
+       "image": "images/objets/clarinette.png"
+      },
+      {
+       "t": "čells",
+       "image": "images/objets/violoncelle.png"
+      },
+      {
+       "t": "dūdas",
+       "image": "images/objets/cornemuse.png"
+      }
+     ],
+     [
+      {
+       "t": "muzeju fakti (artura)",
+       "image": "artura"
+      },
+      {
+       "t": "arfa",
+       "image": "images/objets/harpe-pedale.png"
+      }
+     ],
+     [
+      {
+       "t": "baroka vijole",
+       "image": "images/objets/violon.png"
+      }
+     ],
+     [
+      {
+       "t": "lauta",
+       "image": "images/objets/luth.png"
+      }
+     ]
+    ],
+    "question": "nepiekrīti?"
+   },
+   "pt-BR": {
+    "etages": [
+     [
+      {
+       "t": "violão",
+       "image": "images/objets/guitare.png"
+      },
+      {
+       "t": "piano",
+       "image": "images/objets/piano-carre.png"
+      },
+      {
+       "t": "acordeão",
+       "image": "images/objets/accordeon.png"
+      },
+      {
+       "t": "gaita de boca",
+       "image": "images/objets/harmonica.png"
+      }
+     ],
+     [
+      {
+       "t": "bandolim",
+       "image": "images/objets/mandoline.png"
+      },
+      {
+       "t": "clarinete",
+       "image": "images/objets/clarinette.png"
+      },
+      {
+       "t": "violoncelo",
+       "image": "images/objets/violoncelle.png"
+      },
+      {
+       "t": "gaita de foles",
+       "image": "images/objets/cornemuse.png"
+      }
+     ],
+     [
+      {
+       "t": "museus (artura)",
+       "image": "artura"
+      },
+      {
+       "t": "harpa",
+       "image": "images/objets/harpe-pedale.png"
+      }
+     ],
+     [
+      {
+       "t": "violino barroco",
+       "image": "images/objets/violon.png"
+      }
+     ],
+     [
+      {
+       "t": "alaúde",
+       "image": "images/objets/luth.png"
+      }
+     ]
+    ],
+    "question": "discorda?"
+   },
+   "sk": {
+    "etages": [
+     [
+      {
+       "t": "gitara",
+       "image": "images/objets/guitare.png"
+      },
+      {
+       "t": "klavír",
+       "image": "images/objets/piano-carre.png"
+      },
+      {
+       "t": "akordeón",
+       "image": "images/objets/accordeon.png"
+      },
+      {
+       "t": "ústna harmonika",
+       "image": "images/objets/harmonica.png"
+      }
+     ],
+     [
+      {
+       "t": "mandolína",
+       "image": "images/objets/mandoline.png"
+      },
+      {
+       "t": "klarinet",
+       "image": "images/objets/clarinette.png"
+      },
+      {
+       "t": "violončelo",
+       "image": "images/objets/violoncelle.png"
+      },
+      {
+       "t": "gajdy",
+       "image": "images/objets/cornemuse.png"
+      }
+     ],
+     [
+      {
+       "t": "múzejné fakty (artura)",
+       "image": "artura"
+      },
+      {
+       "t": "harfa",
+       "image": "images/objets/harpe-pedale.png"
+      }
+     ],
+     [
+      {
+       "t": "barokové husle",
+       "image": "images/objets/violon.png"
+      }
+     ],
+     [
+      {
+       "t": "lutna",
+       "image": "images/objets/luth.png"
+      }
+     ]
+    ],
+    "question": "nesúhlasíš?"
+   },
+   "hr": {
+    "etages": [
+     [
+      {
+       "t": "gitara",
+       "image": "images/objets/guitare.png"
+      },
+      {
+       "t": "klavir",
+       "image": "images/objets/piano-carre.png"
+      },
+      {
+       "t": "harmonika",
+       "image": "images/objets/accordeon.png"
+      },
+      {
+       "t": "usna harmonika",
+       "image": "images/objets/harmonica.png"
+      }
+     ],
+     [
+      {
+       "t": "mandolina",
+       "image": "images/objets/mandoline.png"
+      },
+      {
+       "t": "klarinet",
+       "image": "images/objets/clarinette.png"
+      },
+      {
+       "t": "violončelo",
+       "image": "images/objets/violoncelle.png"
+      },
+      {
+       "t": "gajde",
+       "image": "images/objets/cornemuse.png"
+      }
+     ],
+     [
+      {
+       "t": "muzeji (artura)",
+       "image": "artura"
+      },
+      {
+       "t": "harfa",
+       "image": "images/objets/harpe-pedale.png"
+      }
+     ],
+     [
+      {
+       "t": "barokna violina",
+       "image": "images/objets/violon.png"
+      }
+     ],
+     [
+      {
+       "t": "lutnja",
+       "image": "images/objets/luth.png"
+      }
+     ]
+    ],
+    "question": "ne slažeš se?"
    }
   }
  ],

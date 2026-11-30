@@ -46,7 +46,7 @@ rejette est validée toute seule 5 h après son dépôt.
 ## Effacer son texte (`npm run compte`)
 
 1. `npm run veille` garde chaque slide de ses posts en taille réelle dans `donnees/cache/tt_<id du post>_<n>.jpg` (1440 × 1440).
-2. Repère ses lignes : regarde la slide avec Read (une grille aide : ses lignes font ~62 px de haut, tous les 67 px), puis donne une `--zone x0,y0,x1,y1` par bloc (repère 1440, 10 px de marge autour des lettres, points des « i » compris), et `--encre` = la couleur de SON texte.
+2. Repère ses lignes : regarde la slide avec Read (une grille aide : ses lignes font ~62 px de haut, tous les 67 px), puis donne une `--zone x0,y0,x1,y1` par bloc (repère 1440, 10 px de marge autour des lettres, points des « i » compris), et `--encre` = la couleur de SON texte (un bloc d'une autre couleur : `--zone x0,y0,x1,y1,noir`).
 3. `npm run compte -- donnees/cache/tt_<id>_<n>.jpg <nom> --encre blanc --zone … --post https://www.tiktok.com/@ssazem/photo/<id> --slide <n>`.
 4. **Regarde l'aperçu** `sortie/compte/<nom>.jpg` (avant · masque en rouge · après) puis l'image en taille réelle : plus une lettre, plus un point. Une zone qui prend l'animal ou un visage (masque rouge dessus) : resserre-la. Des carrés visibles (ciel à nuages fins, eau à vagues) : pose ta phrase par-dessus, ou prends une autre image. Une slide où son texte a une ombre ou une autre police : passe ton chemin.
 5. Recopie la provenance (`images/compte/index.json`) dans `compte` du post.

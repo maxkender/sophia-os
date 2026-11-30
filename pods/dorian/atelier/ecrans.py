@@ -56,6 +56,12 @@ T={
 'hu':dict(foryou='Neked',following='Követett',science='Tudomány',titre='Miért álmodunk?',sous='Életedből nagyjából hat évet álmodással töltesz. És szinte mindet elfelejted.',team='A Sophia csapata',
    cat='TUDOMÁNY · 6. KÉRDÉS / 8',q=['Melyik elem jelzi egy nagy','tömegű csillag magjában','az összeomlást?'],opts=['Szén','Hidrogén','Hélium','Vas'],
    fini='Kurzus teljesítve!',sci='Tudomány',xp='· 62 a LVL 5-ig',earned='+10 XP megszerezve',like='Tetszik',follow='Muhamm... követése'),
+'sr':dict(foryou='Za tebe',following='Pratim',science='Nauka',titre='Zašto sanjamo?',sous='Oko šest godina života provedeš sanjajući. I skoro sve zaboraviš.',team='Sophia tim',
+   cat='NAUKA · PITANJE 6 OD 8',q=['Koji element, nagomilan u','jezgru masivne zvezde,','najavljuje njen kolaps?'],opts=['Ugljenik','Vodonik','Helijum','Gvožđe'],
+   fini='Kurs završen!',sci='Nauka',xp='· 62 do LVL 5',earned='+10 XP osvojeno',like='Sviđa mi se',follow='Prati Muhamm...'),
+'ro':dict(foryou='Pentru tine',following='Urmăriți',science='Știință',titre='De ce visăm?',sous='Petreci cam șase ani din viață visând. Și uiți aproape tot.',team='Echipa Sophia',
+   cat='ȘTIINȚĂ · ÎNTREBAREA 6 DIN 8',q=['Ce element, acumulat în','miezul unei stele masive,','îi anunță prăbușirea?'],opts=['Carbon','Hidrogen','Heliu','Fier'],
+   fini='Curs terminat!',sci='Știință',xp='· 62 până la LVL 5',earned='+10 XP câștigate',like='Îmi place',follow='Urmărește Muhamm...'),
 }
 EN=T['en']
 def accueil(l):

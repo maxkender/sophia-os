@@ -728,7 +728,7 @@ describe("une section par application", () => {
 
   it("Artura (du catalogue, inactive) a sa section ; UnSwipe n'en a pas ; une application créée dans l'OS arrive seule, avant Idées", async () => {
     const cles = () => SECTIONS.map((s) => s.cle);
-    expect(cles()).toEqual(["atala", "micabo", "sophia", "artura", "idees", "sans"]);
+    expect(cles()).toEqual(["atala", "micabo", "sophia", "artura", "calyra", "idees", "sans"]);
     expect(appsDe(["artura"])).toEqual({ application_ids: ["00000000-0000-4000-8000-000000000005"], apps_attente: [] });
     // La page lit les applications de la base : celle qui manque au code s'ajoute, sans doublon.
     api.lireApplications.mockImplementation(async () => {
@@ -740,12 +740,12 @@ describe("une section par application", () => {
     api.lireCartes.mockResolvedValue([carte({ id: "k9", nom: "tableaux_secrets", section: "lumen" })]);
     rendre();
     expect((await screen.findByText("tableaux_secrets")).closest("[data-section]")).toHaveAttribute("data-section", "lumen");
-    expect(cles()).toEqual(["atala", "micabo", "sophia", "artura", "lumen", "idees", "sans"]);
+    expect(cles()).toEqual(["atala", "micabo", "sophia", "artura", "calyra", "lumen", "idees", "sans"]);
     expect(within(screen.getByRole("group", { name: "App" })).getByRole("button", { name: /Lumen 1/ })).toBeInTheDocument();
     // Dans « Changer de label » → nouveau label, l'app se choisit parmi toutes, Artura et la nouvelle comprises.
     fireEvent.click(dansMenu(screen.getByText("@compte.un").closest("[data-compte]") as HTMLElement, "Changer de label"));
     fireEvent.change(await screen.findByLabelText("Label"), { target: { value: "__nouveau__" } });
-    expect(within(screen.getByRole("combobox", { name: "App" })).getAllByRole("option").map((o) => o.textContent)).toEqual(["Atala", "Micabo", "Sophia", "Artura", "Lumen", "Idées"]);
+    expect(within(screen.getByRole("combobox", { name: "App" })).getAllByRole("option").map((o) => o.textContent)).toEqual(["Atala", "Micabo", "Sophia", "Artura", "Calyra", "Lumen", "Idées"]);
     SECTIONS.splice(SECTIONS.findIndex((s) => s.cle === "lumen"), 1);
   });
 });

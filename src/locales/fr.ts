@@ -3873,6 +3873,8 @@ export const fr = {
       stockVide: "Aucun label ne sert cette application.",
       stockDormants: "Sans compte, donc sans stock mesurable : {{labels}}.",
       postsVeilleTitre: "Top posts d’hier",
+      toutesApplications: "Toutes",
+      applicationAria: "Application",
       colPost: "Post",
       colCompte: "Compte",
       colApp: "Appli",

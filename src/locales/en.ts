@@ -3866,6 +3866,8 @@ export const en = {
       stockVide: "No label serves this app.",
       stockDormants: "No account, so no measurable stock: {{labels}}.",
       postsVeilleTitre: "Yesterday’s top posts",
+      toutesApplications: "All",
+      applicationAria: "Application",
       colPost: "Post",
       colCompte: "Account",
       colApp: "App",

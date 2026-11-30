@@ -37,12 +37,13 @@ vi.mock("@/features/moteur/labels/apercuPodz", async (orig) => ({
   ...(await orig<typeof import("@/features/moteur/labels/apercuPodz")>()),
   lireApercuPodz: (id: string) => podzApercu.lireApercuPodz(id),
 }));
-const angles = vi.hoisted(() => ({ listerAnglesPlacement: vi.fn(), listerLabelsSlidesFinies: vi.fn(), listerLabels100Podz: vi.fn() }));
+const angles = vi.hoisted(() => ({ listerAnglesPlacement: vi.fn(), listerLabelsSlidesFinies: vi.fn(), listerLabels100Podz: vi.fn(), listerPodzDesLabels: vi.fn() }));
 vi.mock("@/features/moteur/apiAngles", async (orig) => ({
   ...(await orig<typeof import("@/features/moteur/apiAngles")>()),
   listerAnglesPlacement: () => angles.listerAnglesPlacement(),
   listerLabelsSlidesFinies: () => angles.listerLabelsSlidesFinies(),
   listerLabels100Podz: () => angles.listerLabels100Podz(),
+  listerPodzDesLabels: () => angles.listerPodzDesLabels(),
 }));
 vi.mock("@/features/moteur/apiMultiApp", () => ({
   definirApplicationsLabel: (id: string, apps: string[]) => api.definirApplicationsLabel(id, apps),
@@ -122,6 +123,7 @@ describe("AdminLabelsPage", () => {
     angles.listerAnglesPlacement.mockResolvedValue([]);
     angles.listerLabelsSlidesFinies.mockResolvedValue([]);
     angles.listerLabels100Podz.mockResolvedValue([]);
+    angles.listerPodzDesLabels.mockResolvedValue([]);
     podzApercu.lireApercuPodz.mockReset();
     podzApercu.lireApercuPodz.mockResolvedValue({ podz: [], contenus: [] });
     bible.lireSources.mockResolvedValue({ sources: [], file: null, semaine: null, regles: null, labels: [] });
@@ -258,6 +260,21 @@ describe("AdminLabelsPage", () => {
     expect(within(refs).getByText("2 comptes de référence")).toBeInTheDocument();
     expect(within(refs).getAllByRole("link").map((a) => a.textContent)).toEqual(["", "@careers.emmaMise à jour hebdo", "@vieux.compteArrêtées"]);
     expect(within(refs).queryByText(/autre\.label/)).not.toBeInTheDocument();
+  });
+
+  it("« + podz » sur un label normal dont le stock vient aussi d'un podz ; un 100 % podz garde son seul badge", async () => {
+    angles.listerLabels100Podz.mockResolvedValue([{ label_id: "l2", voie: 2 }]);
+    angles.listerPodzDesLabels.mockResolvedValue([
+      { label_id: "l1", nom: "Originaux RH", actif: true },
+      { label_id: "l2", nom: "Page blanche", actif: true },
+    ]);
+    renderPage();
+    await screen.findByTestId("groupe-labels-sophia");
+    const badge = await within(ligne("RH")).findByText("+ podz");
+    expect(badge).toHaveAttribute("title", "Ce label a des sources, et son stock est aussi nourri par un podz : Originaux RH.");
+    expect(within(ligne("RH")).queryByText("100 % podz")).toBeNull();
+    expect(within(ligne("white_bg")).getByText("100 % podz")).toBeInTheDocument();
+    expect(within(ligne("white_bg")).queryByText("+ podz")).toBeNull();
   });
 
   it("0888 : un label sans source nourri par un podz montre le contenu du podz et ses comptes modèles", async () => {

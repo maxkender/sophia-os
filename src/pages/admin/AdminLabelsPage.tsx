@@ -18,7 +18,7 @@ import { definirApplicationsLabel } from "@/features/moteur/apiMultiApp";
 import { useApplication } from "@/features/moteur/ApplicationContext";
 import { nomApplication } from "@/features/moteur/applications";
 import { ficheApplication } from "@/features/moteur/catalogueApplications";
-import { type AnglePlacement, listerAnglesPlacement, listerLabels100Podz } from "@/features/moteur/apiAngles";
+import { type AnglePlacement, listerAnglesPlacement, listerLabels100Podz, listerPodzDesLabels } from "@/features/moteur/apiAngles";
 import { DetailLabel } from "@/features/moteur/labels/DetailLabel";
 import { ReferencesLabel } from "@/features/moteur/labels/ReferencesLabel";
 import { applicationsDuLabel } from "@/features/moteur/multiApp";
@@ -137,6 +137,13 @@ function LigneLabel({
   // Les labels 100 % podz (tout le stock vient d'un podz) ; voie 2 : le podz livre des slides finies.
   const podz = useQuery({ queryKey: ["labels-100-podz"], queryFn: listerLabels100Podz });
   const ligne100Podz = podz.data?.find((l) => l.label_id === label.id);
+  // 30/11 : un label « normal » (il a des sources) dont le stock vient aussi d'un podz (alpha_male). Pas affiché
+  // tant que la liste des 100 % podz n'est pas lue : un 100 % podz ne doit pas passer pour un label mixte.
+  const tousPodz = useQuery({ queryKey: ["labels-podz"], queryFn: listerPodzDesLabels });
+  const sesPodz = podz.data && !ligne100Podz ? (tousPodz.data ?? []).filter((p) => p.label_id === label.id) : [];
+  const aidePodz = sesPodz.length > 0
+    ? t("labelsPage.aussiPodzAide", { noms: sesPodz.map((p) => (p.actif ? p.nom : t("labelsPage.podzEnPause", { nom: p.nom }))).join(", ") })
+    : undefined;
   const neuf = estLabelNeuf(label.created_at);
   // Label livré par un podz en slides finies : ses angles sont « à blanc » (écrits, pas encore lus par personne).
   const podzFini = ligne100Podz?.voie === 2;
@@ -163,6 +170,7 @@ function LigneLabel({
             <span className="truncate font-mono text-xs">{label.nom}</span>
             {neuf && <Badge variant="destructive" size="sm" title={t("labelsPage.neufAide")}>{t("labelsPage.neuf")}</Badge>}
             {ligne100Podz && <Badge variant="info" size="sm" title={t("labelsPage.centPodzAide")}>{t("labelsPage.centPodz")}</Badge>}
+            {sesPodz.length > 0 && <Badge variant="outline" size="sm" title={aidePodz}>{t("labelsPage.aussiPodz")}</Badge>}
             {sansAngle && <Badge variant="error" size="sm" title={t("labelsPage.anglesManquantsAide")}>{t("labelsPage.anglesManquants")}</Badge>}
             {angleABlanc && <Badge variant="neutral" size="sm" title={t("angles.aBlancAide")}>{t("labelsPage.angleABlanc")}</Badge>}
           </span>

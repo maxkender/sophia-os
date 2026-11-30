@@ -192,11 +192,23 @@ describe("AdminLabelsPage", () => {
     expect(within(ligne("RH", "unswipe")).getByText("angles missing")).toBeInTheDocument();
   });
 
-  it("30/11 : pas d'« angles missing » sur un label dont le podz livre des slides finies (l'OS n'y place rien)", async () => {
+  it("30/11 : « angles missing » aussi sur un label de podz à slides finies, tant qu'il n'a aucun angle", async () => {
     angles.listerLabels100Podz.mockResolvedValue([{ label_id: "l2", voie: 2 }]);
     renderPage();
     await screen.findByTestId("groupe-labels-sophia");
     expect(await within(ligne("RH")).findByText("angles missing")).toBeInTheDocument();
+    const badge = await within(ligne("white_bg")).findByText("angles missing");
+    expect(badge).toHaveAttribute("title", "Ce label de podz n’a aucun angle. Déplie la ligne pour en ajouter un, à blanc.");
+  });
+
+  it("30/11 : un angle à blanc suffit à un label de podz à slides finies : plus d'« angles missing »", async () => {
+    angles.listerLabels100Podz.mockResolvedValue([{ label_id: "l2", voie: 2 }]);
+    angles.listerAnglesPlacement.mockResolvedValue([
+      { id: "a9", label_id: "l2", application_id: ID_SOPHIA, texte: "La carte promet 5 minutes par jour", statut: "test", created_at: "2026-11-30T00:00:00Z" },
+    ]);
+    renderPage();
+    await screen.findByTestId("groupe-labels-sophia");
+    expect(await within(ligne("white_bg")).findByText("angle à blanc")).toBeInTheDocument();
     expect(within(ligne("white_bg")).queryByText("angles missing")).toBeNull();
   });
 
@@ -283,8 +295,8 @@ describe("AdminLabelsPage", () => {
         ? {
             podz: [{ slug: "page_blanche", nom: "Page blanche", actif: true, modeles: ["amayareading"] }],
             contenus: [
-              { id: "c1", titre: "5 books that rewire your brain", url: "https://img.test/p1.jpg", vues: 265_691, posts: 38 },
-              { id: "c2", titre: null, url: "https://img.test/p2.jpg", vues: null, posts: 0 },
+              { id: "c1", titre: "5 books that rewire your brain", url: "https://img.test/p1.jpg", slides: ["https://img.test/p1.jpg", "https://img.test/p1-2.jpg", "https://img.test/p1-3.jpg"], vues: 265_691, posts: 38 },
+              { id: "c2", titre: null, url: "https://img.test/p2.jpg", slides: ["https://img.test/p2.jpg"], vues: null, posts: 0 },
             ],
           }
         : { podz: [], contenus: [] });
@@ -299,6 +311,15 @@ describe("AdminLabelsPage", () => {
     expect(within(refs).getByRole("link", { name: /@amayareading/ })).toHaveAttribute("href", "https://www.tiktok.com/@amayareading");
     expect(within(refs).queryByText("Aucun compte de référence ne porte ce label.")).toBeNull();
     expect(podzApercu.lireApercuPodz).toHaveBeenCalledWith("l2");
+
+    // 0889 : au clic sur une miniature, le slideshow entier s'ouvre, toutes ses slides dans l'ordre.
+    fireEvent.click(within(bande).getByRole("button", { name: "Ouvrir le slideshow : 5 books that rewire your brain" }));
+    const visionneuse = await screen.findByTestId("slideshow-podz");
+    expect(within(visionneuse).getByText("5 books that rewire your brain")).toBeInTheDocument();
+    expect(within(visionneuse).getByText(/3 slides · 266 k vues sur 38 posts|3 slides · .* vues sur 38 posts/)).toBeInTheDocument();
+    expect(within(visionneuse).getAllByRole("img").map((i) => i.getAttribute("src"))).toEqual([
+      "https://img.test/p1.jpg", "https://img.test/p1-2.jpg", "https://img.test/p1-3.jpg",
+    ]);
   });
 
   it("0888 : un label sans source et sans podz garde le message d'avant", async () => {

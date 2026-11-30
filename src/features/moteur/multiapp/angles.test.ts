@@ -124,7 +124,7 @@ describe("page Labels : « new » et « angles missing » (30/11)", () => {
     expect(estLabelNeuf("pas une date", maintenant)).toBe(false);
   });
 
-  it("il manque un angle quand le label sert l'appli sans angle actif, sauf label manuel ou slides finies", async () => {
+  it("il manque un angle quand le label sert l'appli sans angle actif (sauf label manuel) ; slides finies : sans aucun angle", async () => {
     const { anglesManquants } = await import("./angles");
     const base = { labelId: "w", applicationId: SOPHIA, sert: true, manuel: false, slidesFinies: false, angles: [] as { label_id: string; application_id: string; statut: string }[] };
     expect(anglesManquants(base)).toBe(true);
@@ -135,6 +135,9 @@ describe("page Labels : « new » et « angles missing » (30/11)", () => {
     expect(anglesManquants({ ...base, sert: false })).toBe(false);
     expect(anglesManquants({ ...base, applicationId: null })).toBe(false);
     expect(anglesManquants({ ...base, manuel: true })).toBe(false);
-    expect(anglesManquants({ ...base, slidesFinies: true })).toBe(false);
+    // Podz à slides finies : il manque un angle tant qu'il n'en a aucun ; un angle à blanc (statut test) suffit.
+    expect(anglesManquants({ ...base, slidesFinies: true })).toBe(true);
+    expect(anglesManquants({ ...base, slidesFinies: true, angles: [{ label_id: "w", application_id: SOPHIA, statut: "test" }] })).toBe(false);
+    expect(anglesManquants({ ...base, slidesFinies: true, angles: [{ label_id: "w", application_id: UNSWIPE, statut: "test" }] })).toBe(true);
   });
 });

@@ -18,6 +18,8 @@ export interface ContenuPodz {
   titre: string | null;
   /** La 1re slide du slideshow. */
   url: string;
+  /** Toutes ses slides, dans l'ordre (0889) ; au moins la 1re. */
+  slides: string[];
   /** Vues de ses posts publiés chez nous ; nul : pas encore mesuré. */
   vues: number | null;
   posts: number;
@@ -38,6 +40,12 @@ export function modelesDuPodz(modeles: unknown, nom: string): string[] {
   return [...nom.matchAll(/@([A-Za-z0-9_.]+)/g)].map((m) => m[1]!.replace(/\.+$/, "")).filter(Boolean);
 }
 
+/** Les slides d'un slideshow, dans l'ordre ; avant 0889 (ou liste vide), sa seule 1re slide. */
+function slidesDuContenu(slides: unknown, premiere: string): string[] {
+  const urls = (Array.isArray(slides) ? slides : []).filter((u): u is string => typeof u === "string" && u !== "");
+  return urls.length > 0 ? urls : [premiere];
+}
+
 export function versApercuPodz(brut: unknown): ApercuPodz {
   const o = (brut ?? {}) as { podz?: unknown; contenus?: unknown };
   const liste = (x: unknown) => (Array.isArray(x) ? (x as Record<string, unknown>[]) : []);
@@ -54,6 +62,7 @@ export function versApercuPodz(brut: unknown): ApercuPodz {
         id: String(c.id),
         titre: typeof c.titre === "string" && c.titre.trim() ? c.titre.trim() : null,
         url: String(c.url),
+        slides: slidesDuContenu(c.slides, String(c.url)),
         vues: c.vues === null || c.vues === undefined || !Number.isFinite(Number(c.vues)) ? null : Number(c.vues),
         posts: Number(c.posts ?? 0) || 0,
       })),

@@ -9,10 +9,36 @@
   "type_bleo": "declinaison",
   "parent_contenu_id": "6bf9e3e4-3970-4803-bdf0-a12308f452ef",
   "titre": {
-    "en": "Paintings With Stories Darker Than They Look"
+    "en": "Paintings With Stories Darker Than They Look",
+    "fr": "Des tableaux plus sombres qu'il n'y paraît",
+    "es-419": "Pinturas más oscuras de lo que parecen",
+    "it": "Quadri più oscuri di quanto sembri",
+    "el": "Πίνακες πιο σκοτεινοί απ' όσο δείχνουν",
+    "hu": "Festmények, sötétebbek, mint hinnéd",
+    "sr": "Slike mračnije nego što izgledaju",
+    "hr": "Slike mračnije nego što izgledaju",
+    "lv": "Gleznas, tumšākas, nekā šķiet",
+    "ro": "Tablouri mai întunecate decât par",
+    "pt-BR": "Pinturas mais sombrias do que parecem",
+    "cs": "Obrazy temnější, než se zdá",
+    "de": "Gemälde, dunkler als sie aussehen",
+    "tr": "Göründüğünden karanlık tablolar"
   },
   "legendes": {
-    "en": "#arthistory #painting #elgreco #delacroix #museum"
+    "en": "#arthistory #painting #elgreco #delacroix #museum",
+    "fr": "#histoiredelart #peinture #elgreco #delacroix #musee",
+    "es-419": "#historiadelarte #pintura #elgreco #delacroix #museo",
+    "it": "#storiadellarte #pittura #elgreco #delacroix #museo",
+    "el": "#ιστορίατέχνης #ζωγραφική #ελγκρέκο #ντελακρουά #μουσείο",
+    "hu": "#művészettörténet #festészet #elgreco #delacroix #múzeum",
+    "sr": "#istorijaumetnosti #slikarstvo #elgreko #delakroa #muzej",
+    "hr": "#povijestumjetnosti #slikarstvo #elgreco #delacroix #muzej",
+    "lv": "#mākslasvēsture #glezniecība #elgreko #delakruā #muzejs",
+    "ro": "#istoriaartei #pictura #elgreco #delacroix #muzeu",
+    "pt-BR": "#historiadaarte #pintura #elgreco #delacroix #museu",
+    "cs": "#dějinyumění #malířství #elgreco #delacroix #muzeum",
+    "de": "#kunstgeschichte #malerei #elgreco #delacroix #museum",
+    "tr": "#sanattarihi #resim #elgreco #delacroix #müze"
   },
   "musique": {
     "titre": "la petite fille de la mer",
@@ -54,6 +80,45 @@
       "image": "images/pinterest/pin2-01.jpg",
       "en": {
         "titre": "Paintings With Stories Darker Than They Look"
+      },
+      "fr": {
+        "titre": "Des tableaux plus sombres qu'il n'y paraît"
+      },
+      "es-419": {
+        "titre": "Pinturas más oscuras de lo que parecen"
+      },
+      "it": {
+        "titre": "Quadri più oscuri di quanto sembri"
+      },
+      "el": {
+        "titre": "Πίνακες πιο σκοτεινοί απ' όσο δείχνουν"
+      },
+      "hu": {
+        "titre": "Festmények, sötétebbek, mint hinnéd"
+      },
+      "sr": {
+        "titre": "Slike mračnije nego što izgledaju"
+      },
+      "hr": {
+        "titre": "Slike mračnije nego što izgledaju"
+      },
+      "lv": {
+        "titre": "Gleznas, tumšākas, nekā šķiet"
+      },
+      "ro": {
+        "titre": "Tablouri mai întunecate decât par"
+      },
+      "pt-BR": {
+        "titre": "Pinturas mais sombrias do que parecem"
+      },
+      "cs": {
+        "titre": "Obrazy temnější, než se zdá"
+      },
+      "de": {
+        "titre": "Gemälde, dunkler als sie aussehen"
+      },
+      "tr": {
+        "titre": "Göründüğünden karanlık tablolar"
       }
     },
     {
@@ -62,6 +127,71 @@
       "en": {
         "titre": "Cardinal Niño de Guevara",
         "texte": "was the Grand Inquisitor of Spain when El Greco painted him around 1600. Behind the red silk and the round spectacles sits the man who presided over the trials of the Inquisition in Toledo.",
+        "artiste": "El Greco"
+      },
+      "fr": {
+        "titre": "Le Cardinal Niño de Guevara",
+        "texte": "était le Grand Inquisiteur d'Espagne quand le Greco l'a peint vers 1600. Derrière la soie rouge et les lunettes rondes se tient l'homme qui présidait les procès de l'Inquisition à Tolède.",
+        "artiste": "Le Greco"
+      },
+      "es-419": {
+        "titre": "El cardenal Niño de Guevara",
+        "texte": "era el Gran Inquisidor de España cuando El Greco lo pintó hacia 1600. Detrás de la seda roja y los anteojos redondos está el hombre que presidía los juicios de la Inquisición en Toledo.",
+        "artiste": "El Greco"
+      },
+      "it": {
+        "titre": "Il cardinale Niño de Guevara",
+        "texte": "era il Grande Inquisitore di Spagna quando El Greco lo ritrasse intorno al 1600. Dietro la seta rossa e gli occhiali tondi c'è l'uomo che presiedeva i processi dell'Inquisizione a Toledo.",
+        "artiste": "El Greco"
+      },
+      "el": {
+        "titre": "Ο καρδινάλιος Νίνιο ντε Γκεβάρα",
+        "texte": "ήταν ο Μέγας Ιεροεξεταστής της Ισπανίας όταν τον ζωγράφισε ο Γκρέκο γύρω στο 1600. Πίσω από το κόκκινο μετάξι και τα στρογγυλά γυαλιά κάθεται ο άνθρωπος που προέδρευε στις δίκες της Ιεράς Εξέτασης στο Τολέδο.",
+        "artiste": "Ελ Γκρέκο"
+      },
+      "hu": {
+        "titre": "Niño de Guevara bíboros",
+        "texte": "Spanyolország főinkvizítora volt, amikor El Greco 1600 körül megfestette. A vörös selyem és a kerek szemüveg mögött az az ember ül, aki az inkvizíció toledói pereinek elnöke volt.",
+        "artiste": "El Greco"
+      },
+      "sr": {
+        "titre": "Kardinal Ninjo de Gevara",
+        "texte": "bio je veliki inkvizitor Španije kada ga je El Greko naslikao oko 1600. godine. Iza crvene svile i okruglih naočara sedi čovek koji je predsedavao suđenjima inkvizicije u Toledu.",
+        "artiste": "El Greko"
+      },
+      "hr": {
+        "titre": "Kardinal Niño de Guevara",
+        "texte": "bio je veliki inkvizitor Španjolske kada ga je El Greco naslikao oko 1600. godine. Iza crvene svile i okruglih naočala sjedi čovjek koji je predsjedao suđenjima inkvizicije u Toledu.",
+        "artiste": "El Greco"
+      },
+      "lv": {
+        "titre": "Kardināls Ninjo de Gevara",
+        "texte": "bija Spānijas lielinkvizitors, kad El Greko viņu gleznoja ap 1600. gadu. Aiz sarkanā zīda un apaļajām brillēm sēž cilvēks, kurš vadīja inkvizīcijas tiesas Toledo.",
+        "artiste": "El Greko"
+      },
+      "ro": {
+        "titre": "Cardinalul Niño de Guevara",
+        "texte": "era Marele Inchizitor al Spaniei când El Greco l-a pictat, în jurul anului 1600. În spatele mătăsii roșii și al ochelarilor rotunzi stă omul care prezida procesele Inchiziției la Toledo.",
+        "artiste": "El Greco"
+      },
+      "pt-BR": {
+        "titre": "O cardeal Niño de Guevara",
+        "texte": "era o Grande Inquisidor da Espanha quando El Greco o pintou, por volta de 1600. Por trás da seda vermelha e dos óculos redondos está o homem que presidia os julgamentos da Inquisição em Toledo.",
+        "artiste": "El Greco"
+      },
+      "cs": {
+        "titre": "Kardinál Niño de Guevara",
+        "texte": "byl velkým inkvizitorem Španělska, když ho El Greco kolem roku 1600 namaloval. Za rudým hedvábím a kulatými brýlemi sedí muž, který předsedal procesům inkvizice v Toledu.",
+        "artiste": "El Greco"
+      },
+      "de": {
+        "titre": "Kardinal Niño de Guevara",
+        "texte": "war Großinquisitor von Spanien, als El Greco ihn um 1600 malte. Hinter der roten Seide und der runden Brille sitzt der Mann, der in Toledo den Prozessen der Inquisition vorstand.",
+        "artiste": "El Greco"
+      },
+      "tr": {
+        "titre": "Kardinal Niño de Guevara",
+        "texte": "El Greco onu 1600 civarında resmettiğinde İspanya'nın Büyük Engizisyoncusuydu. Kırmızı ipeğin ve yuvarlak gözlüklerin ardında, Toledo'daki Engizisyon mahkemelerine başkanlık eden adam oturuyor.",
         "artiste": "El Greco"
       }
     },
@@ -72,6 +202,71 @@
         "titre": "The Abduction of Rebecca",
         "texte": "comes from Walter Scott's Ivanhoe: a knight carries Rebecca away on horseback while the castle behind them burns. Delacroix showed it at the Salon of 1846, all fire, smoke and panic.",
         "artiste": "Eugène Delacroix"
+      },
+      "fr": {
+        "titre": "L'Enlèvement de Rébecca",
+        "texte": "vient d'Ivanhoé de Walter Scott : un chevalier emporte Rébecca à cheval pendant que le château brûle derrière eux. Delacroix l'a montré au Salon de 1846, tout en feu, en fumée et en panique.",
+        "artiste": "Eugène Delacroix"
+      },
+      "es-419": {
+        "titre": "El rapto de Rebeca",
+        "texte": "viene de Ivanhoe, de Walter Scott: un caballero se lleva a Rebeca a caballo mientras el castillo arde detrás de ellos. Delacroix la presentó en el Salón de 1846, toda fuego, humo y pánico.",
+        "artiste": "Eugène Delacroix"
+      },
+      "it": {
+        "titre": "Il rapimento di Rebecca",
+        "texte": "viene dall'Ivanhoe di Walter Scott: un cavaliere porta via Rebecca a cavallo mentre il castello alle loro spalle brucia. Delacroix lo espose al Salon del 1846, tutto fuoco, fumo e panico.",
+        "artiste": "Eugène Delacroix"
+      },
+      "el": {
+        "titre": "Η απαγωγή της Ρεβέκκας",
+        "texte": "προέρχεται από τον Αϊβανχόη του Γουόλτερ Σκοτ: ένας ιππότης αρπάζει τη Ρεβέκκα πάνω στο άλογο, ενώ το κάστρο πίσω τους καίγεται. Ο Ντελακρουά την έδειξε στο Σαλόν του 1846, όλη φωτιά, καπνός και πανικός.",
+        "artiste": "Εζέν Ντελακρουά"
+      },
+      "hu": {
+        "titre": "Rebeka elrablása",
+        "texte": "Walter Scott Ivanhoe-jából való: egy lovag lóháton viszi el Rebekát, miközben mögöttük ég a vár. Delacroix az 1846-os Szalonon mutatta be, csupa tűz, füst és pánik.",
+        "artiste": "Eugène Delacroix"
+      },
+      "sr": {
+        "titre": "Otmica Rebeke",
+        "texte": "potiče iz Ajvanhoa Voltera Skota: vitez odnosi Rebeku na konju dok zamak iza njih gori. Delakroa ju je izložio na Salonu 1846, sva u vatri, dimu i panici.",
+        "artiste": "Ežen Delakroa"
+      },
+      "hr": {
+        "titre": "Otmica Rebeke",
+        "texte": "potječe iz Ivanhoea Waltera Scotta: vitez odnosi Rebeku na konju dok dvorac iza njih gori. Delacroix ju je izložio na Salonu 1846., svu u vatri, dimu i panici.",
+        "artiste": "Eugène Delacroix"
+      },
+      "lv": {
+        "titre": "Rebekas nolaupīšana",
+        "texte": "ir no Valtera Skota „Aivenho”: bruņinieks zirgā aiznes Rebeku, kamēr pils aiz viņiem deg. Delakruā to izstādīja 1846. gada Salonā, visu ugunī, dūmos un panikā.",
+        "artiste": "Ežēns Delakruā"
+      },
+      "ro": {
+        "titre": "Răpirea Rebecăi",
+        "texte": "vine din Ivanhoe de Walter Scott: un cavaler o duce pe Rebeca pe cal, în timp ce castelul din spatele lor arde. Delacroix l-a expus la Salonul din 1846, numai foc, fum și panică.",
+        "artiste": "Eugène Delacroix"
+      },
+      "pt-BR": {
+        "titre": "O rapto de Rebeca",
+        "texte": "vem de Ivanhoé, de Walter Scott: um cavaleiro leva Rebeca a cavalo enquanto o castelo atrás deles pega fogo. Delacroix o mostrou no Salão de 1846, todo fogo, fumaça e pânico.",
+        "artiste": "Eugène Delacroix"
+      },
+      "cs": {
+        "titre": "Únos Rebeky",
+        "texte": "pochází z Ivanhoea Waltera Scotta: rytíř odnáší Rebeku na koni, zatímco hrad za nimi hoří. Delacroix ho vystavil na Salonu v roce 1846, samý oheň, kouř a panika.",
+        "artiste": "Eugène Delacroix"
+      },
+      "de": {
+        "titre": "Die Entführung der Rebecca",
+        "texte": "stammt aus Walter Scotts Ivanhoe: Ein Ritter trägt Rebecca auf dem Pferd davon, während hinter ihnen die Burg brennt. Delacroix zeigte das Bild im Salon von 1846, ganz Feuer, Rauch und Panik.",
+        "artiste": "Eugène Delacroix"
+      },
+      "tr": {
+        "titre": "Rebecca'nın Kaçırılışı",
+        "texte": "Walter Scott'ın Ivanhoe'sundan geliyor: bir şövalye Rebecca'yı atıyla kaçırırken arkalarındaki kale yanıyor. Delacroix tabloyu 1846 Salonu'nda sergiledi; baştan sona ateş, duman ve panik.",
+        "artiste": "Eugène Delacroix"
       }
     },
     {
@@ -80,6 +275,71 @@
       "en": {
         "titre": "Portrait of a Man",
         "texte": "was painted by Hugo van der Goes around 1475. A few years later the painter entered a monastery, fell into a deep depression and died in 1482. Artura gives me one painting a day and the story behind it; this one stayed with me.",
+        "artiste": "Hugo van der Goes"
+      },
+      "fr": {
+        "titre": "Portrait d'homme",
+        "texte": "a été peint par Hugo van der Goes vers 1475. Quelques années plus tard, le peintre est entré au monastère, a sombré dans une profonde dépression et il est mort en 1482. Artura me donne un tableau par jour et l'histoire qui va avec ; celui-ci ne m'a pas quittée.",
+        "artiste": "Hugo van der Goes"
+      },
+      "es-419": {
+        "titre": "Retrato de un hombre",
+        "texte": "fue pintado por Hugo van der Goes hacia 1475. Pocos años después, el pintor entró en un monasterio, cayó en una profunda depresión y murió en 1482. Artura me da una pintura al día y la historia detrás; esta se quedó conmigo.",
+        "artiste": "Hugo van der Goes"
+      },
+      "it": {
+        "titre": "Ritratto d'uomo",
+        "texte": "fu dipinto da Hugo van der Goes intorno al 1475. Pochi anni dopo il pittore entrò in un monastero, cadde in una profonda depressione e morì nel 1482. Artura mi dà un quadro al giorno e la storia che c'è dietro; questo mi è rimasto dentro.",
+        "artiste": "Hugo van der Goes"
+      },
+      "el": {
+        "titre": "Πορτρέτο ανδρός",
+        "texte": "ζωγραφίστηκε από τον Ούγκο φαν ντερ Γκους γύρω στο 1475. Λίγα χρόνια μετά ο ζωγράφος μπήκε σε μοναστήρι, βυθίστηκε σε βαθιά κατάθλιψη και πέθανε το 1482. Η Artura μού δίνει έναν πίνακα τη μέρα και την ιστορία του· αυτός έμεινε μαζί μου.",
+        "artiste": "Ούγκο φαν ντερ Γκους"
+      },
+      "hu": {
+        "titre": "Férfi portréja",
+        "texte": "Hugo van der Goes festette 1475 körül. Néhány évvel később a festő kolostorba vonult, mély depresszióba esett, és 1482-ben meghalt. Az Artura app minden nap ad egy festményt és a mögötte álló történetet; ez velem maradt.",
+        "artiste": "Hugo van der Goes"
+      },
+      "sr": {
+        "titre": "Portret muškarca",
+        "texte": "naslikao je Hugo van der Gus oko 1475. Nekoliko godina kasnije slikar je otišao u manastir, pao u duboku depresiju i umro 1482. Aplikacija Artura mi svakog dana daje jednu sliku i priču iza nje; ova mi je ostala u srcu.",
+        "artiste": "Hugo van der Gus"
+      },
+      "hr": {
+        "titre": "Portret muškarca",
+        "texte": "naslikao je Hugo van der Goes oko 1475. Nekoliko godina poslije slikar je otišao u samostan, pao u duboku depresiju i umro 1482. Aplikacija Artura svaki mi dan daje jednu sliku i priču iza nje; ova mi je ostala u srcu.",
+        "artiste": "Hugo van der Goes"
+      },
+      "lv": {
+        "titre": "Vīrieša portrets",
+        "texte": "gleznoja Hugo van der Huss ap 1475. gadu. Dažus gadus vēlāk gleznotājs iestājās klosterī, iekrita dziļā depresijā un nomira 1482. gadā. Lietotne Artura man katru dienu dod vienu gleznu un stāstu aiz tās; šī palika ar mani.",
+        "artiste": "Hugo van der Huss"
+      },
+      "ro": {
+        "titre": "Portretul unui bărbat",
+        "texte": "a fost pictat de Hugo van der Goes în jurul anului 1475. Câțiva ani mai târziu, pictorul a intrat într-o mănăstire, a căzut într-o depresie adâncă și a murit în 1482. Aplicația Artura îmi dă câte un tablou pe zi și povestea din spatele lui; acesta mi-a rămas în minte.",
+        "artiste": "Hugo van der Goes"
+      },
+      "pt-BR": {
+        "titre": "Retrato de um homem",
+        "texte": "foi pintado por Hugo van der Goes por volta de 1475. Poucos anos depois, o pintor entrou para um mosteiro, caiu numa depressão profunda e morreu em 1482. A Artura me dá uma pintura por dia e a história por trás dela; esta ficou comigo.",
+        "artiste": "Hugo van der Goes"
+      },
+      "cs": {
+        "titre": "Portrét muže",
+        "texte": "namaloval Hugo van der Goes kolem roku 1475. O pár let později malíř vstoupil do kláštera, upadl do hluboké deprese a v roce 1482 zemřel. Aplikace Artura mi každý den dá jeden obraz a příběh za ním; tenhle mi zůstal v hlavě.",
+        "artiste": "Hugo van der Goes"
+      },
+      "de": {
+        "titre": "Bildnis eines Mannes",
+        "texte": "wurde um 1475 von Hugo van der Goes gemalt. Wenige Jahre später trat der Maler in ein Kloster ein, verfiel in eine tiefe Depression und starb 1482. Artura schenkt mir jeden Tag ein Gemälde und die Geschichte dahinter; dieses ist mir geblieben.",
+        "artiste": "Hugo van der Goes"
+      },
+      "tr": {
+        "titre": "Bir Adamın Portresi",
+        "texte": "Hugo van der Goes tarafından 1475 civarında yapıldı. Birkaç yıl sonra ressam bir manastıra girdi, derin bir depresyona düştü ve 1482'de öldü. Artura bana her gün bir tablo ve ardındaki hikâyeyi veriyor; bu benimle kaldı.",
         "artiste": "Hugo van der Goes"
       }
     }

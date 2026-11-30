@@ -8,10 +8,36 @@
   },
   "type_bleo": "full_test",
   "titre": {
-    "en": "Paintings That Make Me Feel Seen"
+    "en": "Paintings That Make Me Feel Seen",
+    "fr": "Des tableaux qui me voient vraiment",
+    "es-419": "Pinturas que me ven de verdad",
+    "it": "Quadri che mi vedono davvero",
+    "el": "Πίνακες που με βλέπουν",
+    "hu": "Festmények, amelyek látnak engem",
+    "sr": "Slike koje me zaista vide",
+    "hr": "Slike koje me zaista vide",
+    "lv": "Gleznas, kas mani redz",
+    "ro": "Tablouri care mă văd cu adevărat",
+    "pt-BR": "Pinturas que me enxergam",
+    "cs": "Obrazy, které mě vidí",
+    "de": "Gemälde, die mich wirklich sehen",
+    "tr": "Beni gerçekten gören tablolar"
   },
   "legendes": {
-    "en": "#arthistory #painting #vangogh #franshals #museum"
+    "en": "#arthistory #painting #vangogh #franshals #museum",
+    "fr": "#histoiredelart #peinture #vangogh #franshals #musée",
+    "es-419": "#historiadelarte #pintura #vangogh #franshals #museo",
+    "it": "#storiadellarte #pittura #vangogh #franshals #museo",
+    "el": "#ιστορίατέχνης #ζωγραφική #vangogh #franshals #μουσείο",
+    "hu": "#művészettörténet #festészet #vangogh #franshals #múzeum",
+    "sr": "#istorijaumetnosti #slikarstvo #vangogh #franshals #muzej",
+    "hr": "#povijestumjetnosti #slikarstvo #vangogh #franshals #muzej",
+    "lv": "#mākslasvēsture #glezniecība #vangogh #franshals #muzejs",
+    "ro": "#istoriaartei #pictură #vangogh #franshals #muzeu",
+    "pt-BR": "#históriadaarte #pintura #vangogh #franshals #museu",
+    "cs": "#dějinyumění #malířství #vangogh #franshals #muzeum",
+    "de": "#kunstgeschichte #malerei #vangogh #franshals #museum",
+    "tr": "#sanattarihi #resim #vangogh #franshals #müze"
   },
   "musique": {
     "titre": "la petite fille de la mer",
@@ -53,6 +79,45 @@
       "image": "images/pinterest/pin2-27.jpg",
       "en": {
         "titre": "Paintings That Make Me Feel Seen"
+      },
+      "fr": {
+        "titre": "Des tableaux qui me voient vraiment"
+      },
+      "es-419": {
+        "titre": "Pinturas que me ven de verdad"
+      },
+      "it": {
+        "titre": "Quadri che mi vedono davvero"
+      },
+      "el": {
+        "titre": "Πίνακες που με βλέπουν"
+      },
+      "hu": {
+        "titre": "Festmények, amelyek látnak engem"
+      },
+      "sr": {
+        "titre": "Slike koje me zaista vide"
+      },
+      "hr": {
+        "titre": "Slike koje me zaista vide"
+      },
+      "lv": {
+        "titre": "Gleznas, kas mani redz"
+      },
+      "ro": {
+        "titre": "Tablouri care mă văd cu adevărat"
+      },
+      "pt-BR": {
+        "titre": "Pinturas que me enxergam"
+      },
+      "cs": {
+        "titre": "Obrazy, které mě vidí"
+      },
+      "de": {
+        "titre": "Gemälde, die mich wirklich sehen"
+      },
+      "tr": {
+        "titre": "Beni gerçekten gören tablolar"
       }
     },
     {
@@ -61,6 +126,71 @@
       "en": {
         "titre": "L'Arlésienne",
         "texte": "is Marie Ginoux, who ran the café in Arles where Van Gogh lived in 1888. He painted her leaning on her hand, two books on the table, tired and kind. She was one of the few people in Arles who looked after him.",
+        "artiste": "Vincent van Gogh"
+      },
+      "fr": {
+        "titre": "L'Arlésienne",
+        "texte": "est Marie Ginoux, qui tenait le café d'Arles où Van Gogh vivait en 1888. Il l'a peinte la joue dans la main, deux livres sur la table, lasse et bienveillante. Elle fut l'une des rares personnes d'Arles à prendre soin de lui.",
+        "artiste": "Vincent van Gogh"
+      },
+      "es-419": {
+        "titre": "La arlesiana",
+        "texte": "es Marie Ginoux, que atendía el café de Arlés donde vivía Van Gogh en 1888. La pintó con la mejilla apoyada en la mano y dos libros sobre la mesa, cansada y amable. Fue una de las pocas personas de Arlés que cuidaron de él.",
+        "artiste": "Vincent van Gogh"
+      },
+      "it": {
+        "titre": "L'Arlesiana",
+        "texte": "è Marie Ginoux, che gestiva il caffè di Arles dove Van Gogh viveva nel 1888. La dipinse con la guancia appoggiata alla mano, due libri sul tavolo, stanca e gentile. Fu una delle poche persone di Arles a prendersi cura di lui.",
+        "artiste": "Vincent van Gogh"
+      },
+      "el": {
+        "titre": "Η Αρλεζιάνα",
+        "texte": "είναι η Μαρί Ζινού, που κρατούσε το καφέ της Αρλ όπου ζούσε ο Βαν Γκογκ το 1888. Τη ζωγράφισε με το μάγουλο στο χέρι και δύο βιβλία στο τραπέζι, κουρασμένη και καλή. Ήταν από τους λίγους στην Αρλ που τον φρόντισαν.",
+        "artiste": "Βίνσεντ βαν Γκογκ"
+      },
+      "hu": {
+        "titre": "Az arles-i nő",
+        "texte": "Marie Ginoux, aki azt az arles-i kávézót vezette, ahol Van Gogh 1888-ban lakott. Tenyerébe támasztott arccal festette meg, két könyvvel az asztalon, fáradtan és kedvesen. Ő volt azon kevesek egyike Arles-ban, akik törődtek vele.",
+        "artiste": "Vincent van Gogh"
+      },
+      "sr": {
+        "titre": "Arležanka",
+        "texte": "je Mari Žinu, koja je držala kafe u Arlu u kom je Van Gog živeo 1888. Naslikao ju je s obrazom na dlanu i dve knjige na stolu, umornu i dobru. Bila je jedna od retkih osoba u Arlu koje su brinule o njemu.",
+        "artiste": "Vinsent van Gog"
+      },
+      "hr": {
+        "titre": "Arležanka",
+        "texte": "je Marie Ginoux, koja je vodila kavanu u Arlesu u kojoj je Van Gogh živio 1888. Naslikao ju je s obrazom na dlanu i dvjema knjigama na stolu, umornu i dobru. Bila je jedna od rijetkih osoba u Arlesu koje su brinule o njemu.",
+        "artiste": "Vincent van Gogh"
+      },
+      "lv": {
+        "titre": "Arlēziete",
+        "texte": "ir Marija Žinū, kas vadīja Arlas kafejnīcu, kur 1888. gadā dzīvoja Van Gogs. Viņš to uzgleznoja ar vaigu plaukstā un divām grāmatām uz galda, nogurušu un labsirdīgu. Viņa bija viena no retajiem Arlā, kas par viņu rūpējās.",
+        "artiste": "Vinsents van Gogs"
+      },
+      "ro": {
+        "titre": "Arleziana",
+        "texte": "este Marie Ginoux, care ținea cafeneaua din Arles unde a locuit Van Gogh în 1888. A pictat-o cu obrazul sprijinit în palmă și două cărți pe masă, obosită și blândă. A fost una dintre puținele persoane din Arles care au avut grijă de el.",
+        "artiste": "Vincent van Gogh"
+      },
+      "pt-BR": {
+        "titre": "A Arlesiana",
+        "texte": "é Marie Ginoux, que cuidava do café de Arles onde Van Gogh morava em 1888. Ele a pintou com o rosto apoiado na mão e dois livros sobre a mesa, cansada e gentil. Ela foi uma das poucas pessoas de Arles que cuidaram dele.",
+        "artiste": "Vincent van Gogh"
+      },
+      "cs": {
+        "titre": "Arlésanka",
+        "texte": "je Marie Ginoux, která vedla kavárnu v Arles, kde Van Gogh v roce 1888 bydlel. Namaloval ji s tváří opřenou o dlaň a dvěma knihami na stole, unavenou a laskavou. Patřila k těm několika lidem v Arles, kteří se o něj starali.",
+        "artiste": "Vincent van Gogh"
+      },
+      "de": {
+        "titre": "Die Arlesierin",
+        "texte": "ist Marie Ginoux, die das Café in Arles führte, in dem Van Gogh 1888 wohnte. Er malte sie, die Wange in die Hand gestützt, zwei Bücher auf dem Tisch, müde und gütig. Sie war einer der wenigen Menschen in Arles, die sich um ihn kümmerten.",
+        "artiste": "Vincent van Gogh"
+      },
+      "tr": {
+        "titre": "Arlesli Kadın",
+        "texte": "Marie Ginoux'dur; Van Gogh'un 1888'de kaldığı Arles'daki kafeyi işletiyordu. Onu yanağını eline dayamış, masada iki kitapla, yorgun ve şefkatli resmetti. Arles'da ona gerçekten ilgi gösteren az sayıdaki insandan biriydi.",
         "artiste": "Vincent van Gogh"
       }
     },
@@ -71,6 +201,71 @@
         "titre": "Portrait of a Woman in Gray",
         "texte": "has never been identified. Degas painted her around 1865, her black scarf thrown back, as if she has just stopped and turned to look at you.",
         "artiste": "Edgar Degas"
+      },
+      "fr": {
+        "titre": "Portrait de femme en gris",
+        "texte": "n'a jamais été identifiée. Degas l'a peinte vers 1865, son écharpe noire rejetée en arrière, comme si elle venait de s'arrêter pour se retourner vers vous.",
+        "artiste": "Edgar Degas"
+      },
+      "es-419": {
+        "titre": "Retrato de una mujer de gris",
+        "texte": "nunca ha sido identificada. Degas la pintó hacia 1865, con el chal negro echado hacia atrás, como si acabara de detenerse para voltear a mirarte.",
+        "artiste": "Edgar Degas"
+      },
+      "it": {
+        "titre": "Ritratto di donna in grigio",
+        "texte": "non è mai stata identificata. Degas la dipinse intorno al 1865, con la sciarpa nera gettata all'indietro, come se si fosse appena fermata per voltarsi a guardarti.",
+        "artiste": "Edgar Degas"
+      },
+      "el": {
+        "titre": "Πορτρέτο γυναίκας στα γκρι",
+        "texte": "δεν έχει ταυτιστεί ποτέ. Ο Ντεγκά τη ζωγράφισε γύρω στο 1865, με το μαύρο της σάλι ριγμένο πίσω, σαν να μόλις σταμάτησε για να γυρίσει να σε κοιτάξει.",
+        "artiste": "Έντγκαρ Ντεγκά"
+      },
+      "hu": {
+        "titre": "Szürke ruhás nő portréja",
+        "texte": "sosem azonosították. Degas 1865 körül festette meg, fekete sálját hátravetve, mintha épp megállt volna, hogy feléd forduljon.",
+        "artiste": "Edgar Degas"
+      },
+      "sr": {
+        "titre": "Portret žene u sivom",
+        "texte": "nikada nije identifikovana. Dega ju je naslikao oko 1865, s crnim šalom zabačenim unazad, kao da je upravo zastala da se okrene ka vama.",
+        "artiste": "Edgar Dega"
+      },
+      "hr": {
+        "titre": "Portret žene u sivom",
+        "texte": "nikada nije identificirana. Degas ju je naslikao oko 1865., s crnim šalom zabačenim unatrag, kao da je upravo zastala da se okrene prema vama.",
+        "artiste": "Edgar Degas"
+      },
+      "lv": {
+        "titre": "Pelēkā tērptas sievietes portrets",
+        "texte": "nekad nav identificēta. Degā viņu uzgleznoja ap 1865. gadu, ar melno šalli atmestu atpakaļ, it kā viņa tikko būtu apstājusies, lai pagrieztos pret tevi.",
+        "artiste": "Edgars Degā"
+      },
+      "ro": {
+        "titre": "Portretul unei femei în gri",
+        "texte": "nu a fost identificată niciodată. Degas a pictat-o în jurul anului 1865, cu eșarfa neagră aruncată pe spate, ca și cum tocmai s-ar fi oprit să se întoarcă spre tine.",
+        "artiste": "Edgar Degas"
+      },
+      "pt-BR": {
+        "titre": "Retrato de uma mulher de cinza",
+        "texte": "nunca foi identificada. Degas a pintou por volta de 1865, com o xale preto jogado para trás, como se ela tivesse acabado de parar para se virar e olhar para você.",
+        "artiste": "Edgar Degas"
+      },
+      "cs": {
+        "titre": "Portrét ženy v šedém",
+        "texte": "nebyla nikdy identifikována. Degas ji namaloval kolem roku 1865, s černým šátkem odhozeným dozadu, jako by se právě zastavila a otočila se k vám.",
+        "artiste": "Edgar Degas"
+      },
+      "de": {
+        "titre": "Bildnis einer Frau in Grau",
+        "texte": "wurde nie identifiziert. Degas malte sie um 1865, den schwarzen Schal zurückgeworfen, als wäre sie gerade stehen geblieben, um sich zu dir umzudrehen.",
+        "artiste": "Edgar Degas"
+      },
+      "tr": {
+        "titre": "Gri Giysili Bir Kadının Portresi",
+        "texte": "hiçbir zaman kimliği belirlenemedi. Degas onu 1865 civarında, siyah şalı arkaya atılmış, sanki tam durup sana dönmüş gibi resmetti.",
+        "artiste": "Edgar Degas"
       }
     },
     {
@@ -79,6 +274,71 @@
       "en": {
         "titre": "Petrus Scriverius",
         "texte": "was a Haarlem scholar and poet who loved history more than anything. Frans Hals painted him in 1626 on a panel barely larger than a hand. I learned to see how his glove seems to rest on the painted frame on Artura, one artwork a day with its story.",
+        "artiste": "Frans Hals"
+      },
+      "fr": {
+        "titre": "Petrus Scriverius",
+        "texte": "était un érudit et poète de Haarlem qui aimait l'histoire plus que tout. Frans Hals l'a peint en 1626 sur un panneau à peine plus grand qu'une main. J'ai appris à voir comment son gant semble posé sur le cadre peint sur Artura, une œuvre par jour avec son histoire.",
+        "artiste": "Frans Hals"
+      },
+      "es-419": {
+        "titre": "Petrus Scriverius",
+        "texte": "era un erudito y poeta de Haarlem que amaba la historia por encima de todo. Frans Hals lo pintó en 1626 en una tabla apenas más grande que una mano. Aprendí a ver cómo su guante parece apoyarse en el marco pintado en Artura, una obra al día con su historia.",
+        "artiste": "Frans Hals"
+      },
+      "it": {
+        "titre": "Petrus Scriverius",
+        "texte": "era uno studioso e poeta di Haarlem che amava la storia più di ogni cosa. Frans Hals lo dipinse nel 1626 su una tavola grande appena quanto una mano. Ho imparato a vedere come il suo guanto sembri appoggiato sulla cornice dipinta su Artura, un'opera al giorno con la sua storia.",
+        "artiste": "Frans Hals"
+      },
+      "el": {
+        "titre": "Πέτρους Σκριβέριους",
+        "texte": "ήταν λόγιος και ποιητής από το Χάαρλεμ που αγαπούσε την ιστορία πάνω απ' όλα. Ο Φρανς Χαλς τον ζωγράφισε το 1626 σε ένα ξύλο λίγο μεγαλύτερο από μια παλάμη. Έμαθα να βλέπω πώς το γάντι του μοιάζει να ακουμπά στη ζωγραφισμένη κορνίζα στην Artura, ένα έργο τη μέρα με την ιστορία του.",
+        "artiste": "Φρανς Χαλς"
+      },
+      "hu": {
+        "titre": "Petrus Scriverius",
+        "texte": "haarlemi tudós és költő volt, aki mindennél jobban szerette a történelmet. Frans Hals 1626-ban festette meg egy alig tenyérnyi táblán. Az Artura appban tanultam meg látni, ahogy a kesztyűje mintha a festett kereten nyugodna, minden nap egy mű a történetével.",
+        "artiste": "Frans Hals"
+      },
+      "sr": {
+        "titre": "Petrus Skriverijus",
+        "texte": "bio je učenjak i pesnik iz Harlema koji je istoriju voleo više od svega. Frans Hals ga je naslikao 1626. na dasci jedva većoj od dlana. Naučila sam da vidim kako njegova rukavica kao da počiva na naslikanom ramu u aplikaciji Artura, jedno delo dnevno sa svojom pričom.",
+        "artiste": "Frans Hals"
+      },
+      "hr": {
+        "titre": "Petrus Scriverius",
+        "texte": "bio je učenjak i pjesnik iz Haarlema koji je povijest volio više od svega. Frans Hals naslikao ga je 1626. na dasci jedva većoj od dlana. Naučila sam vidjeti kako njegova rukavica kao da počiva na naslikanom okviru u aplikaciji Artura, jedno djelo dnevno sa svojom pričom.",
+        "artiste": "Frans Hals"
+      },
+      "lv": {
+        "titre": "Petrus Skriverijs",
+        "texte": "bija Hārlemas zinātnieks un dzejnieks, kas vēsturi mīlēja vairāk par visu. Franss Halss viņu uzgleznoja 1626. gadā uz dēlīša, kas ir tik tikko lielāks par plaukstu. Lietotnē Artura iemācījos redzēt, kā viņa cimds šķietami balstās uz uzgleznotā rāmja, katru dienu viens darbs ar savu stāstu.",
+        "artiste": "Franss Halss"
+      },
+      "ro": {
+        "titre": "Petrus Scriverius",
+        "texte": "era un erudit și poet din Haarlem care iubea istoria mai presus de orice. Frans Hals l-a pictat în 1626 pe un panou abia mai mare decât o palmă. Am învățat să văd cum mănușa lui pare sprijinită pe rama pictată în aplicația Artura, o operă pe zi cu povestea ei.",
+        "artiste": "Frans Hals"
+      },
+      "pt-BR": {
+        "titre": "Petrus Scriverius",
+        "texte": "era um estudioso e poeta de Haarlem que amava a história acima de tudo. Frans Hals o pintou em 1626 num painel pouco maior que uma mão. Aprendi a ver como a luva dele parece apoiada na moldura pintada no Artura, uma obra por dia com a sua história.",
+        "artiste": "Frans Hals"
+      },
+      "cs": {
+        "titre": "Petrus Scriverius",
+        "texte": "byl haarlemský učenec a básník, který miloval historii nade vše. Frans Hals ho namaloval v roce 1626 na desku sotva větší než dlaň. Naučila jsem se vidět, jak jeho rukavice jako by spočívala na namalovaném rámu, v aplikaci Artura, jedno dílo denně s jeho příběhem.",
+        "artiste": "Frans Hals"
+      },
+      "de": {
+        "titre": "Petrus Scriverius",
+        "texte": "war ein Gelehrter und Dichter aus Haarlem, der die Geschichte über alles liebte. Frans Hals malte ihn 1626 auf eine Tafel, kaum größer als eine Hand. In der App Artura habe ich gelernt zu sehen, wie sein Handschuh auf dem gemalten Rahmen zu ruhen scheint, jeden Tag ein Werk mit seiner Geschichte.",
+        "artiste": "Frans Hals"
+      },
+      "tr": {
+        "titre": "Petrus Scriverius",
+        "texte": "tarihi her şeyden çok seven Haarlemli bir bilgin ve şairdi. Frans Hals onu 1626'da bir avuç içinden biraz büyük bir pano üzerine resmetti. Eldiveninin boyalı çerçevenin üstünde duruyormuş gibi göründüğünü Artura uygulamasında görmeyi öğrendim, her gün hikâyesiyle bir eser.",
         "artiste": "Frans Hals"
       }
     }

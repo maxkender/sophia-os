@@ -1,0 +1,479 @@
+{
+  "id": "ch-018",
+  "type_bleo": "full_test",
+  "source": {
+    "url": "https://www.tiktok.com/@charl.focus/photo/7713224660661407009",
+    "vues": 203500,
+    "publie_le": "2026-11-28",
+    "accroche": "cómo dejar de ser TÍMIDO (según la ciencia)"
+  },
+  "titre": {
+    "es": "cómo ser más interesante (según la neurociencia)",
+    "fr": "comment devenir plus intéressant (selon les neurosciences)",
+    "it": "come essere più interessante (secondo le neuroscienze)",
+    "pt-BR": "como ser mais interessante (segundo a neurociência)",
+    "de": "so wirst du interessanter (laut neurowissenschaft)",
+    "ro": "cum să fii mai interesant (după neuroștiință)",
+    "hu": "hogyan legyél érdekesebb (az idegtudomány szerint)",
+    "es-419": "cómo ser más interesante (según la neurociencia)"
+  },
+  "legendes": {
+    "es": "#conversacion #carisma #confianza #habitos #exito",
+    "fr": "#conversation #charisme #confiance #habitudes #reussite",
+    "it": "#conversazione #carisma #fiducia #abitudini #successo",
+    "pt-BR": "#conversa #carisma #confianca #habitos #sucesso",
+    "de": "#gespraech #charisma #selbstvertrauen #gewohnheiten #erfolg",
+    "ro": "#conversatie #carisma #incredere #obiceiuri #succes",
+    "hu": "#beszelgetes #karizma #onbizalom #szokasok #siker",
+    "es-419": "#conversacion #carisma #confianza #habitos #exito"
+  },
+  "musique": {
+    "titre": "original sound - star3d",
+    "url": "https://www.tiktok.com/music/original-sound-7647638316610833174"
+  },
+  "notes": "Full test (jauge du 30/11 : 2 full tests sur 3) : accroche jamais faite chez nous, sa famille « cómo … tu / MOT CLÉ ». Faits vérifiés : Huang, Yeomans, Brooks, Minson et Gino (2017, Journal of Personality and Social Psychology, Harvard) : poser plus de questions, surtout des questions de relance, rend plus apprécié (conversations en ligne, speed dating) ; Tamir et Mitchell (2012, PNAS, Harvard) : parler de soi active le système de récompense, et des participants renoncent à un peu d'argent pour le faire ; Aron et al. (1997, Personality and Social Psychology Bulletin, université de Stony Brook) : des questions de plus en plus personnelles, posées à tour de rôle pendant 45 minutes, rapprochent deux inconnus. Rien de médical. Slide Sophia (4) : LOGO, cta C. Images : 6 Seedream (une IRM, des silhouettes sans visage) et 4 de @charl.focus ; la slide Sophia sans visage (un carnet).",
+  "slides": [
+    {
+      "type": "couverture",
+      "photos": [
+        {
+          "image": "images/photos/c-7712508671313317159-1-couv1.jpg"
+        },
+        {
+          "image": "images/photos/c-7711993952903253270-1-couv1.jpg"
+        },
+        {
+          "image": "images/photos/c-7711993952903253270-2-p0.jpg"
+        },
+        {
+          "image": "images/photos/c-7711993952903253270-3-p0.jpg"
+        },
+        {
+          "image": "images/photos/s18-irm.jpg"
+        },
+        {
+          "image": "images/photos/c-7713224660661407009-1-couv3.jpg"
+        }
+      ],
+      "es": {
+        "haut": "cómo ser más",
+        "mot": "INTERESANTE",
+        "note": "(según la neurociencia)"
+      },
+      "fr": {
+        "haut": "comment devenir plus",
+        "mot": "INTÉRESSANT",
+        "note": "(selon les neurosciences)"
+      },
+      "it": {
+        "haut": "come essere più",
+        "mot": "INTERESSANTE",
+        "note": "(secondo le neuroscienze)"
+      },
+      "pt-BR": {
+        "haut": "como ser mais",
+        "mot": "INTERESSANTE",
+        "note": "(segundo a neurociência)"
+      },
+      "de": {
+        "haut": "so wirst du",
+        "mot": "INTERESSANTER",
+        "note": "(laut neurowissenschaft)"
+      },
+      "ro": {
+        "haut": "cum să fii mai",
+        "mot": "INTERESANT",
+        "note": "(după neuroștiință)"
+      },
+      "hu": {
+        "haut": "hogyan legyél",
+        "mot": "ÉRDEKESEBB",
+        "note": "(az idegtudomány szerint)"
+      },
+      "es-419": {
+        "haut": "cómo ser más",
+        "mot": "INTERESANTE",
+        "note": "(según la neurociencia)"
+      }
+    },
+    {
+      "type": "point",
+      "mise": "bas",
+      "photos": [
+        {
+          "image": "images/photos/s18-cafe.jpg"
+        },
+        {
+          "image": "images/photos/s18-mains.jpg"
+        }
+      ],
+      "es": {
+        "titre": "no es lo que cuentas.",
+        "paragraphes": [
+          "crees que para caer bien tienes que **tener cosas brillantes que contar**.",
+          "en harvard analizaron miles de conversaciones y citas rápidas: quien hacía **más preguntas**, sobre todo **de seguimiento**, caía mejor.",
+          "lo interesante es **interesarse**."
+        ]
+      },
+      "fr": {
+        "titre": "pas ce que tu dis.",
+        "paragraphes": [
+          "tu crois que pour plaire, il faut **avoir des choses brillantes à raconter**.",
+          "à harvard, on a analysé des milliers de conversations et de speed datings: ceux qui posaient **plus de questions**, surtout **de relance**, plaisaient plus.",
+          "être intéressant, c'est **s'intéresser**."
+        ]
+      },
+      "it": {
+        "titre": "non è cosa racconti.",
+        "paragraphes": [
+          "pensi che per piacere devi **avere cose brillanti da raccontare**.",
+          "ad harvard hanno analizzato migliaia di conversazioni e speed date: chi faceva **più domande**, soprattutto **di approfondimento**, piaceva di più.",
+          "essere interessante è **interessarsi**."
+        ]
+      },
+      "pt-BR": {
+        "titre": "não é o que conta.",
+        "paragraphes": [
+          "você acha que pra agradar precisa **ter coisas brilhantes pra contar**.",
+          "em harvard analisaram milhares de conversas e encontros rápidos: quem fazia **mais perguntas**, principalmente **de acompanhamento**, agradava mais.",
+          "ser interessante é **se interessar**."
+        ]
+      },
+      "de": {
+        "titre": "nicht, was du erzählst.",
+        "paragraphes": [
+          "du glaubst, um gut anzukommen, brauchst du **brillante geschichten**.",
+          "in harvard wurden tausende gespräche und speed-dates ausgewertet: wer **mehr fragen** stellte, vor allem **nachfragen**, kam besser an.",
+          "interessant ist, wer **sich interessiert**."
+        ]
+      },
+      "ro": {
+        "titre": "nu e ce povestești.",
+        "paragraphes": [
+          "crezi că, ca să placi, trebuie **să ai lucruri strălucite de povestit**.",
+          "la harvard au analizat mii de conversații și întâlniri rapide: cine punea **mai multe întrebări**, mai ales **de continuare**, plăcea mai mult.",
+          "interesant e cel care **se interesează**."
+        ]
+      },
+      "hu": {
+        "titre": "nem az, amit mesélsz.",
+        "paragraphes": [
+          "azt hiszed, ahhoz, hogy szeressenek, **ragyogó történetek** kellenek.",
+          "a harvardon beszélgetések és gyorsrandik ezreit elemezték: aki **több kérdést** tett fel, főleg **visszakérdezést**, az szimpatikusabb volt.",
+          "az az érdekes, aki **érdeklődik**."
+        ]
+      },
+      "es-419": {
+        "titre": "no es lo que cuentas.",
+        "paragraphes": [
+          "crees que para caer bien tienes que **tener cosas brillantes que contar**.",
+          "en harvard analizaron miles de conversaciones y citas rápidas: quien hacía **más preguntas**, sobre todo **de seguimiento**, caía mejor.",
+          "lo interesante es **interesarse**."
+        ]
+      }
+    },
+    {
+      "type": "point",
+      "photos": [
+        {
+          "image": "images/photos/s18-cerveau.jpg"
+        },
+        {
+          "image": "images/photos/s18-dos.jpg"
+        }
+      ],
+      "es": {
+        "titre": "a todos nos encanta",
+        "paragraphes": [
+          "en otro estudio de harvard, hablar de uno mismo activaba **el circuito de la recompensa**, como la comida o el dinero.",
+          "algunos incluso **renunciaban a un poco de dinero** a cambio de hablar de sí mismos.",
+          "deja hablar al otro: **le estás dando un premio**."
+        ]
+      },
+      "fr": {
+        "titre": "on adore tous ça",
+        "paragraphes": [
+          "dans une autre étude de harvard, parler de soi activait **le circuit de la récompense**, comme la nourriture ou l'argent.",
+          "certains **renonçaient même à un peu d'argent** pour pouvoir parler d'eux.",
+          "laisse l'autre parler: **tu lui fais un cadeau**."
+        ]
+      },
+      "it": {
+        "titre": "piace a tutti",
+        "paragraphes": [
+          "in un altro studio di harvard, parlare di sé attivava **il circuito della ricompensa**, come il cibo o il denaro.",
+          "alcuni **rinunciavano perfino a un po' di soldi** pur di parlare di sé.",
+          "lascia parlare l'altro: **gli stai facendo un regalo**."
+        ]
+      },
+      "pt-BR": {
+        "titre": "todo mundo ama",
+        "paragraphes": [
+          "em outro estudo de harvard, falar de si mesmo ativava **o circuito da recompensa**, como comida ou dinheiro.",
+          "alguns até **abriam mão de um pouco de dinheiro** pra poder falar de si.",
+          "deixa o outro falar: **você está dando um prêmio pra ele**."
+        ]
+      },
+      "de": {
+        "titre": "wir alle lieben es",
+        "paragraphes": [
+          "in einer anderen harvard-studie aktivierte über sich selbst zu reden **das belohnungssystem**, wie essen oder geld.",
+          "manche **verzichteten sogar auf etwas geld**, um über sich reden zu können.",
+          "lass den anderen reden: **du machst ihm ein geschenk**."
+        ]
+      },
+      "ro": {
+        "titre": "tuturor ne place",
+        "paragraphes": [
+          "într-un alt studiu de la harvard, să vorbești despre tine activa **circuitul recompensei**, ca mâncarea sau banii.",
+          "unii **renunțau chiar la puțini bani** ca să poată vorbi despre ei.",
+          "lasă-l pe celălalt să vorbească: **îi faci un cadou**."
+        ]
+      },
+      "hu": {
+        "titre": "mindenki imádja",
+        "paragraphes": [
+          "egy másik harvardi kutatásban a magunkról beszélés **a jutalmazási kört** kapcsolta be, mint az étel vagy a pénz.",
+          "egyesek még **egy kis pénzről is lemondtak**, hogy magukról beszélhessenek.",
+          "hagyd beszélni a másikat: **ajándékot adsz neki**."
+        ]
+      },
+      "es-419": {
+        "titre": "a todos nos encanta",
+        "paragraphes": [
+          "en otro estudio de harvard, hablar de uno mismo activaba **el circuito de la recompensa**, como la comida o el dinero.",
+          "algunos incluso **renunciaban a un poco de dinero** a cambio de hablar de sí mismos.",
+          "deja hablar al otro: **le estás dando un premio**."
+        ]
+      }
+    },
+    {
+      "type": "sophia",
+      "photos": [
+        {
+          "image": "images/photos/s18-libreta.jpg"
+        }
+      ],
+      "es": {
+        "titre": "ten algo que contar",
+        "paragraphes": [
+          "y cuando te toca hablar, ayuda **saber de muchas cosas**.",
+          "en el metro hago **una lección de 10 minutos en Sophia**, con un quiz al final: historia, filosofía, ciencia o economía.",
+          "así siempre tengo **una historia nueva** para la próxima conversación."
+        ]
+      },
+      "fr": {
+        "titre": "aie des choses à raconter",
+        "paragraphes": [
+          "et quand c'est ton tour, ça aide de **s'y connaître en plein de choses**.",
+          "dans le métro, je fais **une leçon de 10 minutes sur Sophia**, avec un quiz à la fin: histoire, philosophie, sciences ou économie.",
+          "comme ça, j'ai toujours **une nouvelle histoire** pour la prochaine conversation."
+        ]
+      },
+      "it": {
+        "titre": "abbi qualcosa da dire",
+        "paragraphes": [
+          "e quando tocca a te, aiuta **sapere di tante cose**.",
+          "in metro faccio **una lezione di 10 minuti su Sophia**, con un quiz alla fine: storia, filosofia, scienza o economia.",
+          "così ho sempre **una storia nuova** per la prossima conversazione."
+        ]
+      },
+      "pt-BR": {
+        "titre": "tenha algo pra contar",
+        "paragraphes": [
+          "e quando é a sua vez, ajuda **saber de muita coisa**.",
+          "no metrô eu faço **uma lição de 10 minutos no Sophia**, com um quiz no final: história, filosofia, ciência ou economia.",
+          "assim sempre tenho **uma história nova** pra próxima conversa."
+        ]
+      },
+      "de": {
+        "titre": "hab was zu erzählen",
+        "paragraphes": [
+          "und wenn du dran bist, hilft es, **von vielem etwas zu wissen**.",
+          "in der u-bahn mache ich **eine 10-minuten-lektion in Sophia**, mit einem quiz am ende: geschichte, philosophie, wissenschaft oder wirtschaft.",
+          "so habe ich immer **eine neue geschichte** fürs nächste gespräch."
+        ]
+      },
+      "ro": {
+        "titre": "ai ceva de povestit",
+        "paragraphes": [
+          "iar când e rândul tău, ajută **să știi câte ceva din multe**.",
+          "la metrou fac **o lecție de 10 minute în Sophia**, cu un quiz la final: istorie, filozofie, știință sau economie.",
+          "așa am mereu **o poveste nouă** pentru următoarea conversație."
+        ]
+      },
+      "hu": {
+        "titre": "legyen mit mesélned",
+        "paragraphes": [
+          "és amikor rád kerül a sor, segít, ha **sok mindenhez értesz egy kicsit**.",
+          "a metrón **egy 10 perces leckét csinálok a Sophia appban**, a végén egy kvízzel: történelem, filozófia, tudomány vagy közgazdaságtan.",
+          "így mindig van **egy új történetem** a következő beszélgetéshez."
+        ]
+      },
+      "es-419": {
+        "titre": "ten algo que contar",
+        "paragraphes": [
+          "y cuando te toca hablar, ayuda **saber de muchas cosas**.",
+          "en el metro hago **una lección de 10 minutos en Sophia**, con un quiz al final: historia, filosofía, ciencia o economía.",
+          "así siempre tengo **una historia nueva** para la próxima conversación."
+        ]
+      }
+    },
+    {
+      "type": "point",
+      "mise": "bas",
+      "photos": [
+        {
+          "image": "images/photos/s18-velas.jpg"
+        },
+        {
+          "image": "images/photos/s18-ventana.jpg"
+        }
+      ],
+      "es": {
+        "titre": "pregunta más hondo.",
+        "paragraphes": [
+          "en 1997, en nueva york, unas parejas de desconocidos se hicieron **36 preguntas** cada vez más personales, por turnos, durante 45 minutos.",
+          "acabaron sintiéndose **mucho más cerca** que los que solo hablaron de cosas superficiales.",
+          "cambia «¿qué tal?» por **«¿qué es lo mejor de tu semana?»**."
+        ]
+      },
+      "fr": {
+        "titre": "creuse plus.",
+        "paragraphes": [
+          "en 1997, à new york, des paires d'inconnus se sont posé **36 questions** de plus en plus personnelles, à tour de rôle, pendant 45 minutes.",
+          "ils se sont sentis **bien plus proches** que ceux qui ont seulement parlé de choses légères.",
+          "remplace «ça va?» par **«c'est quoi le meilleur moment de ta semaine?»**."
+        ]
+      },
+      "it": {
+        "titre": "chiedi più a fondo.",
+        "paragraphes": [
+          "nel 1997, a new york, coppie di sconosciuti si fecero **36 domande** sempre più personali, a turno, per 45 minuti.",
+          "finirono per sentirsi **molto più vicini** di chi aveva parlato solo di cose leggere.",
+          "cambia «come va?» con **«qual è la cosa più bella della tua settimana?»**."
+        ]
+      },
+      "pt-BR": {
+        "titre": "pergunta mais fundo.",
+        "paragraphes": [
+          "em 1997, em nova york, duplas de desconhecidos fizeram **36 perguntas** cada vez mais pessoais, revezando, durante 45 minutos.",
+          "terminaram se sentindo **muito mais próximos** do que quem só falou de coisas leves.",
+          "troca «tudo bem?» por **«qual foi a melhor parte da sua semana?»**."
+        ]
+      },
+      "de": {
+        "titre": "frag tiefer.",
+        "paragraphes": [
+          "1997 stellten sich in new york fremde paare **36 fragen**, die immer persönlicher wurden, abwechselnd, 45 minuten lang.",
+          "am ende fühlten sie sich **viel näher** als die, die nur über leichtes redeten.",
+          "tausch «wie geht's?» gegen **«was war das beste an deiner woche?»**."
+        ]
+      },
+      "ro": {
+        "titre": "întreabă mai profund.",
+        "paragraphes": [
+          "în 1997, la new york, perechi de necunoscuți și-au pus **36 de întrebări** tot mai personale, pe rând, timp de 45 de minute.",
+          "s-au simțit **mult mai apropiați** decât cei care au vorbit doar despre lucruri ușoare.",
+          "schimbă «ce faci?» cu **«care a fost cel mai bun moment al săptămânii tale?»**."
+        ]
+      },
+      "hu": {
+        "titre": "kérdezz mélyebben.",
+        "paragraphes": [
+          "1997-ben new yorkban idegen párok **36 egyre személyesebb kérdést** tettek fel egymásnak, felváltva, 45 percen át.",
+          "**sokkal közelebb** érezték magukat egymáshoz, mint akik csak könnyű témákról beszéltek.",
+          "a «hogy vagy?» helyett kérdezd: **«mi volt a heted legjobb része?»**."
+        ]
+      },
+      "es-419": {
+        "titre": "pregunta más hondo.",
+        "paragraphes": [
+          "en 1997, en nueva york, unas parejas de desconocidos se hicieron **36 preguntas** cada vez más personales, por turnos, durante 45 minutos.",
+          "acabaron sintiéndose **mucho más cerca** que los que solo hablaron de cosas superficiales.",
+          "cambia «¿qué tal?» por **«¿qué es lo mejor de tu semana?»**."
+        ]
+      }
+    },
+    {
+      "type": "fin",
+      "photos": [
+        {
+          "image": "images/photos/s18-fin.jpg"
+        }
+      ],
+      "es": {
+        "titre": "pregunta y escucha.",
+        "paragraphes": [
+          "la gente no recuerda lo que dijiste: **recuerda cómo la escuchaste**.",
+          "haz una pregunta más, y **deja que te cuenten**.",
+          "¿cuál vas a probar primero? comenta el número.",
+          "guárdalo para **tu próxima conversación**."
+        ]
+      },
+      "fr": {
+        "titre": "demande et écoute.",
+        "paragraphes": [
+          "les gens ne se souviennent pas de ce que tu as dit: **ils se souviennent de comment tu les as écoutés**.",
+          "pose une question de plus et **laisse-les raconter**.",
+          "laquelle tu vas tester en premier? commente le numéro.",
+          "enregistre-le pour **ta prochaine conversation**."
+        ]
+      },
+      "it": {
+        "titre": "chiedi e ascolta.",
+        "paragraphes": [
+          "la gente non ricorda cosa hai detto: **ricorda come l'hai ascoltata**.",
+          "fai una domanda in più e **lascia che ti raccontino**.",
+          "quale provi per primo? scrivi il numero nei commenti.",
+          "salvalo per **la tua prossima conversazione**."
+        ]
+      },
+      "pt-BR": {
+        "titre": "pergunta e escuta.",
+        "paragraphes": [
+          "as pessoas não lembram o que você disse: **lembram como você as ouviu**.",
+          "faz mais uma pergunta e **deixa contarem**.",
+          "qual você vai testar primeiro? comenta o número.",
+          "salva pra **sua próxima conversa**."
+        ]
+      },
+      "de": {
+        "titre": "frag und hör zu.",
+        "paragraphes": [
+          "menschen erinnern sich nicht, was du gesagt hast: **sondern wie du zugehört hast**.",
+          "stell eine frage mehr und **lass sie erzählen**.",
+          "welchen probierst du zuerst? kommentier die nummer.",
+          "speicher es für **dein nächstes gespräch**."
+        ]
+      },
+      "ro": {
+        "titre": "întreabă și ascultă.",
+        "paragraphes": [
+          "oamenii nu-și amintesc ce ai spus: **își amintesc cum i-ai ascultat**.",
+          "mai pune o întrebare și **lasă-i să povestească**.",
+          "pe care îl încerci primul? scrie numărul în comentarii.",
+          "salvează-l pentru **următoarea ta conversație**."
+        ]
+      },
+      "hu": {
+        "titre": "kérdezz és figyelj.",
+        "paragraphes": [
+          "az emberek nem arra emlékeznek, mit mondtál: **hanem arra, hogyan hallgattad meg őket**.",
+          "tegyél fel még egy kérdést, és **hagyd, hogy meséljenek**.",
+          "melyiket próbálod ki először? írd meg kommentben a számot.",
+          "mentsd el **a következő beszélgetésedre**."
+        ]
+      },
+      "es-419": {
+        "titre": "pregunta y escucha.",
+        "paragraphes": [
+          "la gente no recuerda lo que dijiste: **recuerda cómo la escuchaste**.",
+          "haz una pregunta más, y **deja que te cuenten**.",
+          "¿cuál vas a probar primero? comenta el número.",
+          "guárdalo para **tu próxima conversación**."
+        ]
+      }
+    }
+  ]
+}

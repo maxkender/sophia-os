@@ -1,0 +1,149 @@
+{
+ "id": "dr-081",
+ "format": "liste",
+ "titre": {
+  "en": "5 foods that are genuinely older than you think",
+  "sr": "5 namirnica koje su mnogo starije nego što misliš",
+  "ro": "5 alimente mult mai vechi decât crezi"
+ },
+ "legendes": {
+  "en": "#history #food #archaeology #smarttok",
+  "sr": "#istorija #hrana #arheologija #zanimljivosti",
+  "ro": "#istorie #mâncare #arheologie #curiozități"
+ },
+ "musique": {
+  "titre": "original sound - ale",
+  "url": "https://www.tiktok.com/music/original-sound-7644418890860202765"
+ },
+ "notes": "Full test (accroche neuve) au format de ses listes à cerveau en IRM. Faits : pain de Shubayqa 1 (Jordanie, ≈14 400 ans, Arranz-Otaegui et al. 2018) ; grotte de Raqefet (Israël, ≈13 000 ans, Liu et al. 2018) ; faisselles de Kuyavie (Pologne, ≈7 000 ans, Salque et al. 2013) ; cacao de Santa Ana-La Florida (Équateur, ≈5 300 ans, Zarrillo et al. 2018) ; nouilles de Lajia (≈4 000 ans, Lu et al. 2005). Images Seedream. En, sr, ro (nouvelles langues) ; une couverture par langue.",
+ "slides": [
+  {
+   "type": "couverture",
+   "en": {
+    "titre": "5 foods that are genuinely older than you think",
+    "image": "images/cerveau-35.jpg",
+    "legende": "(archaeology says so)"
+   },
+   "sr": {
+    "titre": "5 namirnica koje su mnogo starije nego što misliš",
+    "image": "images/cerveau-37.jpg",
+    "legende": "(kaže arheologija)"
+   },
+   "ro": {
+    "titre": "5 alimente mult mai vechi decât crezi",
+    "image": "images/cerveau-39.jpg",
+    "legende": "(spune arheologia)"
+   }
+  },
+  {
+   "type": "item",
+   "en": {
+    "titre": "Bread",
+    "texte": "charred flatbread found in jordan is about 14,400 years old, older than farming itself",
+    "image": "images/pain-ancien.jpg"
+   },
+   "sr": {
+    "titre": "Hleb",
+    "texte": "pougljeni somun pronađen u jordanu star je oko 14.400 godina, stariji od same zemljoradnje",
+    "image": "images/pain-ancien.jpg"
+   },
+   "ro": {
+    "titre": "Pâinea",
+    "texte": "o lipie carbonizată găsită în iordania are în jur de 14.400 de ani, e mai veche decât agricultura",
+    "image": "images/pain-ancien.jpg"
+   }
+  },
+  {
+   "type": "item",
+   "en": {
+    "titre": "Beer",
+    "texte": "traces of a beer-like brew in a cave in israel date back about 13,000 years. bread and beer may have started together",
+    "image": "images/biere-argile.jpg"
+   },
+   "sr": {
+    "titre": "Pivo",
+    "texte": "tragovi napitka nalik pivu u jednoj pećini u izraelu stari su oko 13.000 godina. hleb i pivo su možda počeli zajedno",
+    "image": "images/biere-argile.jpg"
+   },
+   "ro": {
+    "titre": "Berea",
+    "texte": "urme de băutură asemănătoare berii într-o peșteră din israel au în jur de 13.000 de ani. pâinea și berea poate au apărut împreună",
+    "image": "images/biere-argile.jpg"
+   }
+  },
+  {
+   "type": "item",
+   "app": "sophia",
+   "en": {
+    "titre": "One lesson a day on Sophia",
+    "texte": "10 minutes a day, a lesson written by an actual professor, then a quiz. history is full of stories like these",
+    "telephone": "cours"
+   },
+   "sr": {
+    "titre": "Jedna lekcija dnevno na Sophiji",
+    "texte": "10 minuta dnevno, lekcija koju je napisao pravi profesor, pa kviz. istorija je puna ovakvih priča",
+    "telephone": "cours"
+   },
+   "ro": {
+    "titre": "O lecție pe zi pe Sophia",
+    "texte": "10 minute pe zi, o lecție scrisă de un profesor adevărat, apoi un quiz. istoria e plină de povești ca astea",
+    "telephone": "cours"
+   }
+  },
+  {
+   "type": "item",
+   "en": {
+    "titre": "Cheese",
+    "texte": "clay strainers from poland with traces of milk fat show people were making cheese about 7,000 years ago",
+    "image": "images/fromage.jpg"
+   },
+   "sr": {
+    "titre": "Sir",
+    "texte": "glinena cediljka iz poljske sa tragovima mlečne masti pokazuje da su ljudi pravili sir pre oko 7.000 godina",
+    "image": "images/fromage.jpg"
+   },
+   "ro": {
+    "titre": "Brânza",
+    "texte": "strecurători din lut din polonia, cu urme de grăsime din lapte, arată că oamenii făceau brânză acum aproximativ 7.000 de ani",
+    "image": "images/fromage.jpg"
+   }
+  },
+  {
+   "type": "item",
+   "en": {
+    "titre": "Chocolate",
+    "texte": "cacao residue on pottery from ecuador is about 5,300 years old, older than the olmecs and the maya",
+    "image": "images/cacao.jpg"
+   },
+   "sr": {
+    "titre": "Čokolada",
+    "texte": "ostaci kakaoa na grnčariji iz ekvadora stari su oko 5.300 godina, stariji od olmeka i maja",
+    "image": "images/cacao.jpg"
+   },
+   "ro": {
+    "titre": "Ciocolata",
+    "texte": "urme de cacao pe ceramică din ecuador au în jur de 5.300 de ani, mai vechi decât olmecii și mayașii",
+    "image": "images/cacao.jpg"
+   }
+  },
+  {
+   "type": "item",
+   "en": {
+    "titre": "Noodles",
+    "texte": "a bowl of millet noodles found at lajia in china is about 4,000 years old. the noodles were still in the bowl",
+    "image": "images/nouilles.jpg"
+   },
+   "sr": {
+    "titre": "Rezanci",
+    "texte": "činija rezanaca od prosa pronađena na nalazištu lajia u kini stara je oko 4.000 godina. rezanci su još bili u činiji",
+    "image": "images/nouilles.jpg"
+   },
+   "ro": {
+    "titre": "Tăițeii",
+    "texte": "un castron cu tăiței de mei găsit la lajia, în china, are în jur de 4.000 de ani. tăițeii erau încă în castron",
+    "image": "images/nouilles.jpg"
+   }
+  }
+ ],
+ "type_bleo": "full_test"
+}

@@ -4,12 +4,22 @@
  "titre": {
   "en": "5 rare skills that make people want to talk to you",
   "tr": "insanların seninle konuşmak isteyeceği 5 nadir beceri",
-  "it": "5 abilità rare che fanno venire voglia di parlarti"
+  "it": "5 abilità rare che fanno venire voglia di parlarti",
+  "de": "5 seltene skills, wegen denen alle mit dir reden wollen",
+  "hu": "5 ritka készség a jó beszélgetésekhez",
+  "nl": "5 zeldzame skills waardoor mensen met je willen praten",
+  "pt-BR": "5 habilidades raras que atraem boas conversas",
+  "sv": "5 ovanliga färdigheter som får folk att vilja prata med dig"
  },
  "legendes": {
   "en": "#niche #skills #selfimprovement #lockedin",
   "tr": "#beceri #kişiselgelişim #bilgi #niş",
-  "it": "#skill #crescitapersonale #curiosità #nicchia"
+  "it": "#skill #crescitapersonale #curiosità #nicchia",
+  "de": "#skills #wissen #lernen #selbstverbesserung",
+  "hu": "#készségek #tudás #tanulás #önfejlesztés",
+  "nl": "#skills #weetjes #leren #zelfontwikkeling",
+  "pt-BR": "#habilidades #curiosidades #aprender #autodesenvolvimento",
+  "sv": "#färdigheter #kunskap #lärande #självutveckling"
  },
  "musique": {
   "titre": "original sound - mel - mel",
@@ -33,6 +43,31 @@
     "titre": "5 abilità rare che fanno venire voglia di parlarti",
     "image": "images/cerveau-44.jpg",
     "legende": "(tutte gratis)"
+   },
+   "de": {
+    "titre": "5 seltene skills, wegen denen alle mit dir reden wollen",
+    "image": "images/cerveau-13.jpg",
+    "legende": "(alle kostenlos)"
+   },
+   "hu": {
+    "titre": "5 ritka készség a jó beszélgetésekhez",
+    "image": "images/cerveau-15.jpg",
+    "legende": "(mind ingyenes)"
+   },
+   "nl": {
+    "titre": "5 zeldzame skills waardoor mensen met je willen praten",
+    "image": "images/cerveau-17.jpg",
+    "legende": "(allemaal gratis)"
+   },
+   "pt-BR": {
+    "titre": "5 habilidades raras que atraem boas conversas",
+    "image": "images/cerveau-19.jpg",
+    "legende": "(todas grátis)"
+   },
+   "sv": {
+    "titre": "5 ovanliga färdigheter som får folk att vilja prata med dig",
+    "image": "images/cerveau-21.jpg",
+    "legende": "(alla gratis)"
    }
   },
   {
@@ -51,6 +86,31 @@
     "titre": "Trovare la stella polare",
     "texte": "segui le due stelle in fondo al carro dell'orsa maggiore per circa cinque volte la loro distanza e arrivi alla polare. resta quasi ferma tutta la notte",
     "image": "images/ciel-etoiles.jpg"
+   },
+   "de": {
+    "titre": "Den polarstern finden",
+    "texte": "folge den zwei sternen am ende des großen wagens etwa fünfmal ihren abstand weiter, und du landest beim polarstern. er bewegt sich die ganze nacht kaum",
+    "image": "images/ciel-etoiles.jpg"
+   },
+   "hu": {
+    "titre": "A Sarkcsillag megtalálása",
+    "texte": "kövesd a göncölszekér végén lévő két csillagot a távolságuk nagyjából ötszöröséig, és a sarkcsillagnál kötsz ki. egész éjjel alig mozdul",
+    "image": "images/ciel-etoiles.jpg"
+   },
+   "nl": {
+    "titre": "De poolster vinden",
+    "texte": "volg de twee sterren aan het eind van de steelpan zo'n vijf keer hun afstand verder en je komt bij de poolster. die beweegt de hele nacht bijna niet",
+    "image": "images/ciel-etoiles.jpg"
+   },
+   "pt-BR": {
+    "titre": "Achar o sul pelas estrelas",
+    "texte": "no hemisfério sul, use o cruzeiro do sul: prolongue o braço maior da cruz umas quatro vezes e meia e você chega ao polo sul celeste",
+    "image": "images/ciel-etoiles.jpg"
+   },
+   "sv": {
+    "titre": "Hitta polstjärnan",
+    "texte": "följ de två stjärnorna längst ut i karlavagnen ungefär fem gånger deras avstånd så hamnar du på polstjärnan. den rör sig knappt på hela natten",
+    "image": "images/ciel-etoiles.jpg"
    }
   },
   {
@@ -68,6 +128,31 @@
    "it": {
     "titre": "Leggere gli anelli degli alberi",
     "texte": "ogni anello è circa un anno di crescita. anelli larghi vogliono dire anni buoni, stretti siccità o freddo. alcuni alberi custodiscono migliaia di anni",
+    "image": "images/souche.jpg"
+   },
+   "de": {
+    "titre": "Baumringe lesen",
+    "texte": "jeder ring ist etwa ein jahr wachstum. breite ringe heißen gute jahre, schmale heißen dürre oder kälte. manche bäume speichern tausende jahre",
+    "image": "images/souche.jpg"
+   },
+   "hu": {
+    "titre": "Évgyűrűk olvasása",
+    "texte": "minden gyűrű nagyjából egy év növekedés. a széles gyűrűk jó éveket jelentenek, a keskenyek aszályt vagy hideget. egyes fák évezredeket őriznek",
+    "image": "images/souche.jpg"
+   },
+   "nl": {
+    "titre": "Jaarringen lezen",
+    "texte": "elke ring is ongeveer één jaar groei. brede ringen betekenen goede jaren, smalle betekenen droogte of kou. sommige bomen bewaren duizenden jaren",
+    "image": "images/souche.jpg"
+   },
+   "pt-BR": {
+    "titre": "Ler os anéis das árvores",
+    "texte": "cada anel é mais ou menos um ano de crescimento. anéis largos são anos bons, estreitos são seca ou frio. algumas árvores guardam milhares de anos",
+    "image": "images/souche.jpg"
+   },
+   "sv": {
+    "titre": "Läsa årsringar",
+    "texte": "varje ring är ungefär ett års tillväxt. breda ringar betyder bra år, smala betyder torka eller kyla. vissa träd bär på tusentals år",
     "image": "images/souche.jpg"
    }
   },
@@ -88,6 +173,31 @@
     "titre": "Una lezione al giorno su Sophia",
     "texte": "quello che apro invece di scrollare: una lezione, un quiz, fine. sempre qualcosa di nuovo da raccontare a cena",
     "telephone": "accueil"
+   },
+   "de": {
+    "titre": "Eine Lektion am Tag auf Sophia",
+    "texte": "was ich statt scrollen öffne: eine lektion, ein quiz, fertig. immer etwas neues, das man beim abendessen erzählen kann",
+    "telephone": "accueil"
+   },
+   "hu": {
+    "titre": "Napi egy lecke a Sophián",
+    "texte": "amit görgetés helyett megnyitok: egy lecke, egy kvíz, kész. mindig van valami új, amit vacsoránál elmesélhetsz",
+    "telephone": "accueil"
+   },
+   "nl": {
+    "titre": "Elke dag een les op Sophia",
+    "texte": "wat ik open in plaats van scrollen: één les, één quiz, klaar. altijd iets nieuws om aan tafel te vertellen",
+    "telephone": "accueil"
+   },
+   "pt-BR": {
+    "titre": "Uma lição por dia no Sophia",
+    "texte": "o que eu abro em vez de rolar o feed: uma lição, um quiz, pronto. sempre tem coisa nova pra contar no jantar",
+    "telephone": "accueil"
+   },
+   "sv": {
+    "titre": "En lektion om dagen på Sophia",
+    "texte": "det jag öppnar i stället för att scrolla: en lektion, ett quiz, klart. alltid något nytt att ta upp vid middagen",
+    "telephone": "accueil"
    }
   },
   {
@@ -106,6 +216,31 @@
     "titre": "Leggere le nuvole",
     "texte": "una nuvola altissima con la cima piatta a forma di incudine è un cumulonembo: arriva un temporale. i cirri sottili e sfilacciati in alto spesso compaiono un giorno prima della pioggia",
     "image": "images/nuages.jpg"
+   },
+   "de": {
+    "titre": "Wolken lesen",
+    "texte": "eine hohe wolke mit flacher, ambossförmiger spitze ist ein cumulonimbus: ein gewitter kommt. dünne, fedrige zirren weit oben kommen oft etwa einen tag vor dem regen",
+    "image": "images/nuages.jpg"
+   },
+   "hu": {
+    "titre": "Felhők olvasása",
+    "texte": "egy magas felhő lapos, üllő alakú tetővel zivatarfelhő: jön a vihar. a magasan úszó vékony, fátyolos pehelyfelhők gyakran nagyjából egy nappal az eső előtt jelennek meg",
+    "image": "images/nuages.jpg"
+   },
+   "nl": {
+    "titre": "Wolken lezen",
+    "texte": "een hoge wolk met een platte, aambeeldvormige top is een cumulonimbus: er komt onweer. dunne, vederachtige cirrus hoog in de lucht verschijnt vaak zo'n dag voor regen",
+    "image": "images/nuages.jpg"
+   },
+   "pt-BR": {
+    "titre": "Ler as nuvens",
+    "texte": "uma nuvem alta com o topo achatado em forma de bigorna é um cumulonimbo: vem tempestade. cirros finos e fiapados lá no alto costumam aparecer um dia antes da chuva",
+    "image": "images/nuages.jpg"
+   },
+   "sv": {
+    "titre": "Läsa moln",
+    "texte": "ett högt moln med platt, städformad topp är ett cumulonimbus: åska på väg. tunna, fjäderlika cirrusmoln högt upp syns ofta ungefär ett dygn före regn",
+    "image": "images/nuages.jpg"
    }
   },
   {
@@ -123,6 +258,31 @@
    "it": {
     "titre": "Da dove vengono le parole",
     "texte": "\"salario\" viene dal latino sal, sale. si racconta che i soldati romani fossero pagati in sale. gli storici non ne sono sicuri, e questo rende la storia ancora migliore",
+    "image": "images/sel.jpg"
+   },
+   "de": {
+    "titre": "Woher wörter kommen",
+    "texte": "\"salär\" kommt vom lateinischen wort für salz. die geschichte sagt, römische soldaten wurden in salz bezahlt. historiker sind sich nicht sicher, was die geschichte noch besser macht",
+    "image": "images/sel.jpg"
+   },
+   "hu": {
+    "titre": "Honnan jönnek a szavak",
+    "texte": "az angol \"salary\" (fizetés) a só latin nevéből jön. a történet szerint a római katonákat sóval fizették. a történészek nem biztosak benne, és ettől még jobb a sztori",
+    "image": "images/sel.jpg"
+   },
+   "nl": {
+    "titre": "Waar woorden vandaan komen",
+    "texte": "\"salaris\" komt van het latijnse woord voor zout. het verhaal gaat dat romeinse soldaten in zout werden betaald. historici weten het niet zeker, wat het verhaal alleen maar beter maakt",
+    "image": "images/sel.jpg"
+   },
+   "pt-BR": {
+    "titre": "De onde vêm as palavras",
+    "texte": "\"salário\" vem do latim sal. dizem que os soldados romanos eram pagos em sal. os historiadores não têm certeza, o que deixa a história ainda melhor",
+    "image": "images/sel.jpg"
+   },
+   "sv": {
+    "titre": "Var orden kommer ifrån",
+    "texte": "\"salary\" (lön på engelska) kommer från det latinska ordet för salt. enligt historien fick romerska soldater betalt i salt. historiker är inte säkra, vilket gör historien ännu bättre",
     "image": "images/sel.jpg"
    }
   }

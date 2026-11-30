@@ -106,7 +106,7 @@ describe("Weekly decisions → Thursday (prompt 25, partie 3 ; prompt 12 : la no
     // Je change : « complet » en Nudge, « mort » en rien.
     fireEvent.click(within(ligne("complet")).getByRole("button", { name: "Nudge" }));
     fireEvent.click(within(ligne("mort")).getByRole("button", { name: "Rien" }));
-    fireEvent.click(screen.getByRole("button", { name: "Send" }));
+    fireEvent.click(screen.getByRole("button", { name: "Envoyer" }));
     await waitFor(() => expect(ckd.deciderCkd).toHaveBeenCalledWith("prop-1", "recreer", null));
     expect(api.validerNudgesJeudi).toHaveBeenCalledWith("2026-10-26", ["a", "b"]);
     expect(file.envoyerFile).toHaveBeenCalled();
@@ -146,7 +146,7 @@ describe("Weekly decisions → Thursday (prompt 25, partie 3 ; prompt 12 : la no
     rendu();
     await waitFor(() => expect(document.querySelectorAll("[data-compte]")).toHaveLength(5));
     expect(within(ligne("manque")).getByRole("button", { name: "Nudge" })).not.toBeDisabled();
-    expect(screen.getByRole("button", { name: "Send" })).toBeInTheDocument();
+    expect(screen.getByRole("button", { name: "Envoyer" })).toBeInTheDocument();
   });
 
   it("prompt 12 : seulement la nouvelle cohorte ; les anciens n'apparaissent pas ; rien à signaler en bas", async () => {
@@ -204,7 +204,7 @@ describe("19/11 : posteurs RUUL dans « Thursday: the new cohort »", () => {
     await waitFor(() => expect(document.querySelectorAll("[data-compte]")).toHaveLength(2));
     expect(screen.getByTestId("compteur-ruul")).toHaveTextContent("Ruul : 1 nudge (email + bandeau)");
     expect(screen.getByTestId("compteur-upwork")).toHaveTextContent("Upwork : 1 nudge");
-    fireEvent.click(screen.getByRole("button", { name: "Send" }));
+    fireEvent.click(screen.getByRole("button", { name: "Envoyer" }));
     await waitFor(() => expect(ruulApi.nudgerRuul).toHaveBeenCalledWith("2026-10-26", ["r1"]));
     expect(api.validerNudgesJeudi).toHaveBeenCalledWith("2026-10-26", ["u1"]);
   });

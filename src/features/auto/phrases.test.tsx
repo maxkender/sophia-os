@@ -1,7 +1,7 @@
 /**
- * Prompt 22, partie 11 : une phrase en haut de chaque page (10 pages, Needs you
- * compris), en français et en anglais, dans `auto.phrases.<page>`. Elle est
- * posée par PageAuto (en-tête commun) : aucune page n'a à l'écrire elle-même.
+ * Prompt 22, partie 11 : une phrase en haut de chaque page (les 25 de PAGES_AUTO,
+ * plus « Règles des bots »), en français et en anglais, dans `auto.phrases.<page>`.
+ * Elle est posée par PageAuto (en-tête commun) : aucune page n'a à l'écrire elle-même.
  */
 import fs from "node:fs";
 import path from "node:path";
@@ -30,8 +30,8 @@ describe("les phrases en haut des pages (prompt 22, partie 11)", () => {
     await i18n.changeLanguage("en");
   });
 
-  it("chacune des 22 pages a sa phrase, en anglais et en français", () => {
-    expect(PAGES_AUTO).toHaveLength(27);
+  it("chacune des 25 pages a sa phrase, en anglais et en français", () => {
+    expect(PAGES_AUTO).toHaveLength(25);
     for (const langue of ["en", "fr"]) {
       const t = i18n.getFixedT(langue);
       for (const p of PAGES_AUTO) {
@@ -63,6 +63,37 @@ describe("les phrases en haut des pages (prompt 22, partie 11)", () => {
     );
     expect(screen.getByText(i18n.t(`auto.phrases.${cle}`))).toBeTruthy();
     expect(screen.getByRole("heading", { name: i18n.t(`auto.pages.${cle}.titre`) })).toBeTruthy();
+  });
+
+  it("30/11 : « Règles des bots » a son propre nom et sa phrase (plus ceux de Problèmes)", () => {
+    for (const langue of ["en", "fr"]) {
+      const t = i18n.getFixedT(langue);
+      expect(t("auto.pages.regles_bots.titre")).not.toBe("auto.pages.regles_bots.titre");
+      expect(t("auto.pages.regles_bots.titre")).not.toBe(t("auto.pages.needs.titre"));
+      expect(t("auto.phrases.regles_bots").length).toBeGreaterThan(20);
+    }
+    expect(i18n.getFixedT("fr")("auto.pages.regles_bots.titre")).toBe("Règles des bots");
+    render(
+      <MemoryRouter>
+        <PageAuto cle="regles_bots">
+          <p>contenu</p>
+        </PageAuto>
+      </MemoryRouter>,
+    );
+    expect(screen.getByRole("heading", { name: i18n.t("auto.pages.regles_bots.titre") })).toBeTruthy();
+  });
+
+  it("30/11 : les titres en français suivent le menu, sans nom anglais d'avant", () => {
+    const fr = i18n.getFixedT("fr");
+    expect(fr("auto.pages.recruits.titre")).toBe("Posteurs");
+    expect(fr("auto.pages.recruits.titre")).toBe(fr("auto.menu.posteurs"));
+    for (const p of PAGES_AUTO) {
+      expect(fr(`auto.phrases.${p.cle}`), p.cle).not.toMatch(/Needs you|Overview|Switches|Messages sent|Weekly decisions/);
+    }
+    for (const mort of ["qualite", "cohortes", "candidats", "paie_ruul"]) {
+      expect(fr(`auto.menu.${mort}`)).toBe(`auto.menu.${mort}`);
+      expect(fr(`auto.menuDesc.${mort}`)).toBe(`auto.menuDesc.${mort}`);
+    }
   });
 
   it("OS clair : chaque entrée du menu a son nom et sa phrase, en anglais et en français", () => {

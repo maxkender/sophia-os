@@ -1,10 +1,14 @@
 /**
  * Prompt 22 : la section « Recruitment Automation » du menu admin. SOURCE
- * UNIQUE des 9 pages (lue par le menu, le routeur et les tests) et des
+ * UNIQUE des 25 pages (lue par le menu, le routeur et les tests) et des
  * anciennes adresses, qui redirigent : aucun lien cassé.
  */
 
-export type PageAuto = "aujourdhui" | "reglages" | "overview" | "recruits" | "cohorts" | "decisions" | "sent" | "received" | "needs" | "problems" | "disputes" | "payroll" | "paie_ruul" | "rapport_kills" | "bonus" | "candidats_ruul" | "cohortes_ruul" | "ruul_suivi" | "upwork_ajouter" | "faq" | "officielles" | "support" | "parrainage" | "slack" | "logs" | "cartes" | "qualite";
+/**
+ * Les clés des pages (titre et phrase : `auto.pages.<clé>.titre`, `auto.phrases.<clé>`).
+ * « regles_bots » est admin seulement : elle n'est pas dans PAGES_AUTO (ouvertes au Head of Ops).
+ */
+export type PageAuto = "aujourdhui" | "reglages" | "overview" | "recruits" | "cohorts" | "decisions" | "sent" | "received" | "needs" | "problems" | "disputes" | "payroll" | "rapport_kills" | "bonus" | "candidats_ruul" | "ruul_suivi" | "upwork_ajouter" | "faq" | "officielles" | "support" | "parrainage" | "slack" | "logs" | "cartes" | "qualite" | "regles_bots";
 
 export const PAGES_AUTO: readonly { cle: PageAuto; to: string }[] = [
   // 12/11 (OS clair) : ce que Max doit faire maintenant, et toutes les anciennes pages rangées.
@@ -17,25 +21,24 @@ export const PAGES_AUTO: readonly { cle: PageAuto; to: string }[] = [
   { cle: "decisions", to: "/admin/auto/decisions" },
   { cle: "sent", to: "/admin/auto/sent" },
   { cle: "received", to: "/admin/auto/received" },
-  // Bloc C (2/11) : « Problems » remplace Needs you (un problème par posteur et par catégorie).
-  // L'ancienne adresse redirige ici ; l'ancienne page reste ouverte pendant le test (/admin/auto/needs-you-ancien).
+  // Bloc C (2/11) : « Problèmes » remplace Needs you (un problème par posteur et par catégorie).
+  // Les anciennes adresses (needs-you, needs-you-ancien, problemes-v2) redirigent ici.
   { cle: "needs", to: "/admin/auto/problemes" },
-  // 13/11 (Max) : l'ancienne page des cartes Problèmes (la page du menu est la page claire en 3 sections).
+  // 13/11 (Max) : l'ancienne vue des cartes Problèmes. Gardée (30/11) : seule page avec l'autonomie
+  // des bots et leurs actions à annuler, leurs stats, les problèmes fermés et « Relire maintenant ».
   { cle: "cartes", to: "/admin/auto/problemes-cartes" },
   // Seulement les alertes graves (messages bloqués, trop d'appels à l'API, panne), avec une piste de débogage.
   { cle: "problems", to: "/admin/auto/problems" },
   // Prompt 21, R : quand un posteur dit que l'OS s'est trompé (entre Messages received et Payroll).
   { cle: "disputes", to: "/admin/auto/disputes" },
+  // Le bloc Ruul (lot de la semaine) est dans Paie ; l'ancienne page Paie Ruul y redirige.
   { cle: "payroll", to: "/admin/auto/payroll" },
-  // 18/11 (Max) : la paie Ruul sur sa page : le lot de la semaine, payés / pas prêts / exclus, l'historique.
-  { cle: "paie_ruul", to: "/admin/auto/paie-ruul" },
   // 18/11 (Max) : le rapport des kills du samedi et le contrôle de toute la base.
   { cle: "rapport_kills", to: "/admin/auto/rapport-kills" },
   // 8/11 : les bonus (Comment Masters, parrainage, manuels), à valider puis envoyés au clic.
   { cle: "bonus", to: "/admin/auto/bonus" },
   // 9/11 (0577) : les posteurs du site payés par Ruul, de la candidature à la 1re paie.
   { cle: "candidats_ruul", to: "/admin/auto/candidats-ruul" },
-  { cle: "cohortes_ruul", to: "/admin/auto/cohortes-ruul" },
   // 10/11 : Ruul, les posteurs à ajouter dans Ruul (puis le suivi complet, partie 6).
   { cle: "ruul_suivi", to: "/admin/auto/ruul" },
   // 17/11 (Max) : les posteurs qui demandent à être payés par Upwork (exception), lien de profil vérifié par le support.
@@ -63,11 +66,11 @@ export const cheminAuto = (cle: PageAuto): string => PAGES_AUTO.find((p) => p.cl
 export const HORS_MENU: readonly PageAuto[] = ["problems", "disputes"];
 
 /**
- * 12/11 (OS clair) : le menu de la section, 7 entrées. Les autres pages restent
- * ouvertes (même adresse) et rangées dans Réglages › Anciennes pages : rien n'est supprimé.
+ * 12/11 (OS clair) : le menu de la section, 10 entrées. Les autres pages restent
+ * ouvertes (même adresse) et rangées dans Réglages › Anciennes pages.
  * Posteurs, Ruul, Décisions et Paie pointent vers les pages actuelles jusqu'à leur refonte.
  */
-export type EntreeMenuAuto = "aujourdhui" | "problemes" | "posteurs" | "ruul" | "upwork" | "decisions" | "rapport_kills" | "paie" | "paie_ruul" | "support" | "reglages";
+export type EntreeMenuAuto = "aujourdhui" | "problemes" | "posteurs" | "ruul" | "upwork" | "decisions" | "rapport_kills" | "paie" | "support" | "reglages";
 export const MENU_AUTO: readonly { cle: EntreeMenuAuto; to: string; page: PageAuto }[] = [
   { cle: "aujourdhui", to: "/admin/auto/aujourdhui", page: "aujourdhui" },
   // 13/11 (Max) : UNE page « Problèmes » dans le menu (🔴 urgent, 🤖 chez les bots, 📅 samedi).
@@ -78,7 +81,6 @@ export const MENU_AUTO: readonly { cle: EntreeMenuAuto; to: string; page: PageAu
   { cle: "decisions", to: "/admin/auto/decisions", page: "decisions" },
   { cle: "rapport_kills", to: "/admin/auto/rapport-kills", page: "rapport_kills" },
   { cle: "paie", to: "/admin/auto/payroll", page: "payroll" },
-  { cle: "paie_ruul", to: "/admin/auto/paie-ruul", page: "paie_ruul" },
   { cle: "support", to: "/admin/auto/support", page: "support" },
   { cle: "reglages", to: "/admin/auto/reglages", page: "reglages" },
 ];
@@ -111,6 +113,11 @@ export const ANCIENNES_ADRESSES: Readonly<Record<string, string>> = {
   "/admin/reviews": "/admin/quality-feedback",
   "/admin/retours-contestes": "/admin/quality-feedback",
   "/admin/surveillance": "/admin/auto",
-  // Bloc C (2/11) : Needs you devient Problems.
+  // Bloc C (2/11) : Needs you devient Problèmes.
   "/admin/auto/needs-you": "/admin/auto/problemes",
+  // 30/11 (nettoyage, étape 1) : les pages en double ou d'avant redirigent vers la page actuelle.
+  "/admin/auto/needs-you-ancien": "/admin/auto/problemes",
+  "/admin/auto/problemes-v2": "/admin/auto/problemes",
+  "/admin/auto/paie-ruul": "/admin/auto/payroll",
+  "/admin/auto/cohortes-ruul": "/admin/auto/ruul",
 };

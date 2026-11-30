@@ -22,7 +22,7 @@ import { ACCUEIL_ADMIN, ANCIENNES_ADRESSES } from "@/features/auto/pages";
 import { ACCUEIL_HO, ROUTES_HO, hoVoitLien } from "./pagesHeadOfOps";
 
 const PAGES_DEMANDEES = [
-  // Prompt 22 : Recruitment Automation (les 8 pages).
+  // Prompt 22 : Recruitment Automation (les 25 pages).
   // 12/11 (OS clair) : Aujourd'hui et Réglages.
   "/admin/auto/aujourdhui",
   "/admin/auto/reglages",
@@ -34,15 +34,12 @@ const PAGES_DEMANDEES = [
   "/admin/auto/received",
   "/admin/auto/problemes",
   "/admin/auto/problemes-cartes",
-  "/admin/auto/needs-you-ancien",
   "/admin/auto/problems",
   "/admin/auto/disputes",
   "/admin/auto/payroll",
-  "/admin/auto/paie-ruul",
   "/admin/auto/rapport-kills",
   "/admin/auto/bonus",
   "/admin/auto/candidats-ruul",
-  "/admin/auto/cohortes-ruul",
   "/admin/auto/ruul",
   "/admin/auto/upwork-a-ajouter",
   "/admin/auto/faq",
@@ -159,7 +156,11 @@ describe("prompt 22 : les anciennes adresses", () => {
       expect(ROUTES_HO).toContain(vers.split("?")[0]);
       expect(ROUTES_HO).not.toContain(de);
     }
-    for (const ancienne of ["/admin/pipeline", "/admin/cohortes", "/admin/nudges", "/admin/reponses", "/admin/paie", "/admin/recrutements", "/admin/reviews"]) {
+    for (const ancienne of [
+      "/admin/pipeline", "/admin/cohortes", "/admin/nudges", "/admin/reponses", "/admin/paie", "/admin/recrutements", "/admin/reviews",
+      // 30/11 (nettoyage, étape 1) : les pages en double redirigent.
+      "/admin/auto/needs-you-ancien", "/admin/auto/problemes-v2", "/admin/auto/paie-ruul", "/admin/auto/cohortes-ruul",
+    ]) {
       expect(Object.keys(ANCIENNES_ADRESSES)).toContain(ancienne);
     }
   });

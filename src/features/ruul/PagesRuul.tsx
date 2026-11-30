@@ -8,11 +8,10 @@ import {
   deciderCandidatureRuul,
   lireAjoutsRuul,
   lireCandidaturesRuul,
-  lireCohortesRuul,
   marquerAjoutesRuul,
   type CandidatureRuul,
 } from "./api";
-import { ETAPES_RUUL, etapeBloquee, jourMois } from "./logique";
+import { jourMois } from "./logique";
 
 const LIBELLE_DECISION: Record<string, string> = {
   auto: "Acceptée automatiquement",
@@ -113,55 +112,6 @@ export function PageCandidatsRuul() {
         )}
       </CardContent>
     </Card>
-  );
-}
-
-/** Cohortes Ruul (0577) : par lundi de cohorte, chaque posteur et ses étapes ; en rouge, bloqué depuis plus de 48 h. */
-export function PageCohortesRuul() {
-  const q = useQuery({ queryKey: ["ruul-cohortes"], queryFn: lireCohortesRuul });
-  if (q.error) return <p className="text-sm text-destructive">{(q.error as Error).message}</p>;
-  if (!q.data) return null;
-  const parCohorte = new Map<string, typeof q.data>();
-  for (const l of q.data) parCohorte.set(l.cohorte ?? "sans cohorte", [...(parCohorte.get(l.cohorte ?? "sans cohorte") ?? []), l]);
-  return (
-    <div className="space-y-4" data-testid="cohortes-ruul">
-      {parCohorte.size === 0 ? <p className="text-sm text-muted-foreground">Aucune cohorte Ruul pour l'instant.</p> : null}
-      {[...parCohorte.entries()].map(([cohorte, lignes]) => (
-        <Card key={cohorte}>
-          <CardHeader>
-            <CardTitle>Cohorte du {cohorte === "sans cohorte" ? cohorte : jourMois(cohorte)}</CardTitle>
-            <CardDescription>{lignes.length} posteur(s)</CardDescription>
-          </CardHeader>
-          <CardContent className="overflow-x-auto">
-            <table className="w-full text-xs">
-              <thead>
-                <tr className="border-b text-left text-muted-foreground">
-                  <th className="py-2 pr-3">Nom</th>
-                  {ETAPES_RUUL.map((e) => <th key={e.cle} className="py-2 pr-2">{e.libelle}</th>)}
-                </tr>
-              </thead>
-              <tbody>
-                {lignes.map((l) => {
-                  const bloquee = etapeBloquee(l.etapes);
-                  return (
-                    <tr key={l.site_id} className="border-b border-border/40">
-                      <td className="py-1.5 pr-3 text-sm font-medium">
-                        {l.nom ?? "?"} <span className="text-xs text-muted-foreground">{l.pays ?? ""}{l.stop ? " · STOP" : ""}</span>
-                      </td>
-                      {ETAPES_RUUL.map((e) => (
-                        <td key={e.cle} className={`py-1.5 pr-2 ${bloquee === e.cle ? "font-semibold text-destructive" : ""}`}>
-                          {l.etapes[e.cle] ? `✓ ${new Date(String(l.etapes[e.cle])).toLocaleDateString("fr-FR", { day: "numeric", month: "numeric" })}` : bloquee === e.cle ? "bloqué" : "—"}
-                        </td>
-                      ))}
-                    </tr>
-                  );
-                })}
-              </tbody>
-            </table>
-          </CardContent>
-        </Card>
-      ))}
-    </div>
   );
 }
 

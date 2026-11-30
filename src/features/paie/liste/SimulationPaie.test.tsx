@@ -47,6 +47,6 @@ describe("Simulation de la paie", () => {
     expect(screen.getByTestId("simulation-hors-upwork")).toHaveTextContent("Hors Upwork (2) : pas de contrat Upwork, jamais payés par l'API : Max, Yanis Cottin");
     expect(screen.getByTestId("simulation-ecarts")).toHaveTextContent("Marieme Senghor");
     expect(screen.getByTestId("simulation-ecarts")).toHaveTextContent("2 comptes actifs · Week 44 financée pour 1 compte(s) (14 $)");
-    expect(screen.getByText("Irait dans Needs you (0)")).toBeInTheDocument();
+    expect(screen.getByText("Irait dans Problèmes (0)")).toBeInTheDocument();
   });
 });

@@ -2,6 +2,8 @@
  * 18/11 (Max) : la page « Paie Ruul ». Le lot d'une semaine (statut chez Ruul, total, posteurs, virement à faire),
  * chaque posteur rangé en dans le lot / payé / pas prêt / exclu avec la raison, et l'historique des lots.
  * Lecture seule : le lot se prépare, se valide et se crée dans Paie (rien ne part d'ici).
+ * 30/11 (nettoyage, étape 1) : plus une page à part ; repliée dans Paie, sous le bloc Ruul
+ * (l'ancienne adresse /admin/auto/paie-ruul redirige vers Paie).
  */
 import * as React from "react";
 import { useQuery } from "@tanstack/react-query";

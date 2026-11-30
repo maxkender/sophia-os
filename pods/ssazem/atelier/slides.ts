@@ -66,6 +66,8 @@ export type Post = {
   compte?: Record<string, { post: string; slide: number }>;
   /** Les photos de la banque de l'OS utilisées : chemin local → id dans la médiathèque. */
   banque?: Record<string, string>;
+  /** Les photos de Pinterest utilisées (accord d'Adrien du 30/11) : chemin local → l'épingle (images/pinterest/index.json). */
+  pinterest?: Record<string, string>;
   slides: Slide[];
   type_bleo?: "full_test" | "declinaison";
   parent_contenu_id?: string;

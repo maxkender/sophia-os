@@ -1543,7 +1543,7 @@ export const en = {
       aucunSlideshow: "No valid, imported slideshow for this label.",
       selection: "Selection",
       retirer: "Remove",
-      nuit: "Unavailable at night (midnight run and 4 am catch-up, UTC): the model is shared with the real assignment.",
+      nuit: "Unavailable from midnight to 1:30 am (Paris time) and during the 4 am UTC catch-up: the model is shared with the real assignment.",
       lancer: "Test (AI, nothing is saved)",
       enCours: "Testing…",
       promptPertinenceVide: "Prompt “{{cle}}” is empty: scoring is impossible (the backfill would refuse to start). Fill it in Prompts.",

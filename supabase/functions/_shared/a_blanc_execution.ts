@@ -62,24 +62,38 @@ export function demainParis(maintenant: Date = new Date()): string {
 }
 
 /**
- * Fenêtres (UTC) où la case IA est refusée : la nuit (cron 22:00 UTC + drain)
- * et le rattrapage (cron 04:00 UTC + drain). Les appels du test partagent la
- * clé Gemini de la nuit : lancés pendant le drain, ils pourraient lui coûter
- * des 429, donc des decks en échec et des replis RÉELS. C'est la seule voie
- * par laquelle un test à blanc pourrait changer une issue en production.
+ * Fenêtres où la case IA est refusée : la nuit et le rattrapage (cron 04:00 UTC + drain). Les appels du test
+ * partagent la clé Gemini de la nuit : lancés pendant le drain, ils pourraient lui coûter des 429, donc des decks en
+ * échec et des replis RÉELS. C'est la seule voie par laquelle un test à blanc pourrait changer une issue en production.
+ *
+ * 30/11 (Max) : la nuit commence à minuit HEURE DE PARIS (le run de minuit ne part qu'à 0 h à Paris, cron
+ * minuit-vnext) et finit à 1 h 30 à Paris ; avant, 21:45–00:30 UTC (22 h 45 à Paris l'hiver). Le run lui-même est
+ * aussi couvert par DELAI_APRES_RUN_MS.
  */
+const FENETRE_NUIT_PARIS: [number, number] = [0, 90];
 const FENETRES_NUIT_UTC: ReadonlyArray<[number, number]> = [
-  [21 * 60 + 45, 24 * 60],
-  [0, 30],
   [3 * 60 + 45, 5 * 60 + 30],
 ];
+
+/** L'heure de Paris en minutes depuis minuit (0–1439), heure d'été comprise. */
+export function minutesParis(d: Date): number {
+  const p = new Intl.DateTimeFormat("en-GB", { timeZone: "Europe/Paris", hour: "2-digit", minute: "2-digit", hourCycle: "h23" })
+    .formatToParts(d);
+  const h = Number(p.find((x) => x.type === "hour")?.value ?? 0);
+  const m = Number(p.find((x) => x.type === "minute")?.value ?? 0);
+  return (h % 24) * 60 + m;
+}
 /** Un run de minuit (ou un lot du drain) plus récent que ça : IA refusée. */
 const DELAI_APRES_RUN_MS = 30 * 60 * 1000;
 
 export function raisonRefusIA(maintenant: Date, dernierRunAt: string | null): string | null {
   const minutes = maintenant.getUTCHours() * 60 + maintenant.getUTCMinutes();
-  if (FENETRES_NUIT_UTC.some(([de, a]) => minutes >= de && minutes < a)) {
-    return "Option IA refusée pendant la nuit (assignation de minuit et rattrapage de 4 h, heure UTC) : " +
+  const paris = minutesParis(maintenant);
+  if (
+    (paris >= FENETRE_NUIT_PARIS[0] && paris < FENETRE_NUIT_PARIS[1]) ||
+    FENETRES_NUIT_UTC.some(([de, a]) => minutes >= de && minutes < a)
+  ) {
+    return "Option IA refusée pendant la nuit (assignation de minuit à 1 h 30, heure de Paris, et rattrapage de 4 h UTC) : " +
       "les appels du test partagent le quota du modèle avec la nuit. Relance sans l'IA, ou plus tard.";
   }
   const at = dernierRunAt ? Date.parse(dernierRunAt) : NaN;

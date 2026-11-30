@@ -86,7 +86,7 @@ const concLeg = langues.filter((l) => CONCURRENTES.test(post.legendes[l] ?? "") 
 if (concLeg.length) throw new Error(`${id} : une autre appli dans le titre ou la légende (${concLeg.join(", ")})`);
 const ailleurs = post.slides.flatMap((s, i) => (i !== app[0] && langues.some((l) => /calyra/i.test(textesSlide(s, l))) ? [i + 1] : []));
 if (ailleurs.length) throw new Error(`${id} : Calyra citée hors de sa slide (${ailleurs.join(", ")})`);
-const MOT_APPLI: Record<string, RegExp> = { fr: /appli\s+Calyra/i, en: /Calyra\s+app|app\s+like\s+Calyra/i, de: /Calyra-App/i, it: /app\s+Calyra/i, ro: /aplicați(a|ei)\s+Calyra/i, hu: /Calyra\s+(app|alkalmazás)/i, sr: /aplikacij[aieu]\s+Calyra/i };
+const MOT_APPLI: Record<string, RegExp> = { fr: /appli\s+Calyra/i, en: /Calyra\s+app|app\s+like\s+Calyra/i, de: /Calyra-App/i, it: /app\s+Calyra/i, ro: /aplicați(a|ei)\s+Calyra/i, hu: /Calyra\s+(app|alkalmazás)/i, sr: /aplikacij\w*\s+Calyra/i };
 const sansMot = langues.filter((l) => !(MOT_APPLI[l] ?? /app/i).test(textesSlide(post.slides[app[0]], l)));
 if (sansMot.length) throw new Error(`${id} : sur sa slide, Calyra va avec le mot « appli » de la langue (${sansMot.join(", ")})`);
 const enLegende = langues.filter((l) => /calyra/i.test(post.legendes[l] ?? "") || /calyra/i.test(post.titre[l] ?? ""));

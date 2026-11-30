@@ -183,7 +183,8 @@ function mots(t: string): Mot[] {
       continue;
     }
     const ch = t[i];
-    if (/\s/.test(ch)) {
+    // Seulement les espaces ordinaires : l'espace insécable (« construit : ») garde la ponctuation française avec son mot.
+    if (/[ \t\r\n]/.test(ch)) {
       fin();
       continue;
     }

@@ -1,0 +1,57 @@
+{
+  "source_id": "bsg-o370",
+  "type_bleo": "declinaison",
+  "parent_contenu_id": "310fa667-ddbf-4981-9d57-95e49ec50e4d",
+  "titre": "les mots savants à placer dans une conversation sans avoir l'air prétentieuse #vocabulaire #pourtoi",
+  "musique_titre": "Probe",
+  "musique_url": "https://www.tiktok.com/music/probe-7277602986661283842",
+  "inspirations": [
+    "310fa667-ddbf-4981-9d57-95e49ec50e4d"
+  ],
+  "notes": "G1, déclinaison de 310fa667 (« les mots savants à placer dans une conversation sans avoir l'air prétentieuse », génération 0 ; meilleur passage ro 4 k vues, r 3,7), en français. Famille de mon full test bsg-o294, gagnante. 1re déclinaison. cta B. Mots neufs (rien de bsg-o294) : définitions usuelles. Fait vérifié le 9/11 sur https://en.wikipedia.org/wiki/R.U.R. : le mot robot vient de cette pièce de 1920. Routine du 30/11 sur BLEO (par_jour 18 ; toute la banque d'images, slide Sophia jamais sur une personne reconnaissable ni sur une appli concurrente ; son en rotation ; validation automatique à 1 h depuis le 29/11, donc aperçus relus avant dépôt). Jauge : 6 full tests et 12 déclinaisons ; seules les lignes 1 et 2 de la boîte se déclinent, donc 2 déclinaisons et 16 full tests. Lignes sautées : 3, 11, 14, 15 (« backed by science »), 4 et 6 (accroches de plus de 120 caractères), 5 (accroche exigée bancale), 7 (« tinas ai »), 8 (« neurosciences »), 9 (« je notes »), 10 (« ge things »), 12 (« enterimarnt »), 13 (« other then »).",
+  "slides": [
+    {
+      "position": 1,
+      "media_id": "d7883b4c",
+      "texte_overlay": "les mots savants à placer\ndans une conversation\nsans avoir l'air prétentieuse",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    },
+    {
+      "position": 2,
+      "media_id": "d2189c51",
+      "texte_overlay": "1. ineffable\n\nce qui est trop beau\npour être dit avec des mots.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    },
+    {
+      "position": 3,
+      "media_id": "e3e83eab",
+      "texte_overlay": "2. velléitaire\n\nquelqu'un qui veut tout\net ne commence rien.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    },
+    {
+      "position": 4,
+      "media_id": "daae8ba6",
+      "texte_overlay": "3. palimpseste\n\nun texte écrit sur un autre,\neffacé mais encore visible.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    },
+    {
+      "position": 5,
+      "media_id": "ece919fd",
+      "texte_overlay": "4. sibyllin\n\nmystérieux, difficile à comprendre.\ncomme certains messages.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    },
+    {
+      "position": 6,
+      "media_id": "ef9c2bc0",
+      "texte_overlay": "5. et les mots qui ont une date de naissance\n\nce matin, j'ai appris que le mot robot vient d'une pièce de théâtre tchèque de 1920.\nje le place partout depuis.",
+      "texte_sophia": "5. et les mots qui ont une date de naissance\n\nce matin, l'appli Sophia m'a appris que le mot robot vient d'une pièce de théâtre tchèque de 1920.\nje le place partout depuis.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    },
+    {
+      "position": 7,
+      "media_id": "e41ab3be",
+      "texte_overlay": "tu connaissais lequel ?",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    }
+  ]
+}

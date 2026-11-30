@@ -1884,6 +1884,9 @@ async function relanceCohorte(supabase: Supabase, body: any) {
   const confirmer = body?.confirmer === true;
   const filtre = ids(body?.poster_ids);
   const exclureVoixJoin = body?.exclure_voix_join === true;
+  // 30/11 (Max) : WhatsApp allumé après l'envoi des emails du jour. Ce mode n'envoie QUE le WhatsApp (modèle approuvé),
+  // à ceux déjà relancés aujourd'hui sans WhatsApp ; jamais un 2e email, jamais un nouveau lien de mot de passe.
+  const waSeul = body?.whatsapp_seul === true;
   const max = Math.min(150, Math.max(1, Number(body?.max ?? 60)));
   const maintenant = new Date();
   const jour = jourParis(maintenant);
@@ -1926,8 +1929,11 @@ async function relanceCohorte(supabase: Supabase, body: any) {
   }
   const setDe = (x: unknown[]) => new Set((x as { poster_id: string }[]).map((y) => y.poster_id));
   const [nePlus, arretes, enPause] = [setDe(npc), setDe(arrets), setDe([...pauses, ...demandes])];
-  const dejaFait = new Set((deja as { poster_id: string; ok: boolean; canaux: string[] | null; erreur: string | null }[])
-    .filter((d) => d.ok || (d.canaux ?? []).length > 0 || d.erreur === EN_COURS).map((d) => d.poster_id));
+  const lignesDuJour = deja as { poster_id: string; ok: boolean; canaux: string[] | null; erreur: string | null }[];
+  const dejaFait = waSeul
+    ? new Set(lignesDuJour.filter((d) => (d.canaux ?? []).includes("whatsapp")).map((d) => d.poster_id))
+    : new Set(lignesDuJour.filter((d) => d.ok || (d.canaux ?? []).length > 0 || d.erreur === EN_COURS).map((d) => d.poster_id));
+  const relancesDuJour = new Set(lignesDuJour.filter((d) => (d.canaux ?? []).length > 0).map((d) => d.poster_id));
   const voix = await voixJoin(supabase);
   // Connecté : premiere_connexion_at, sinon la dernière connexion lue dans auth.users (last_sign_in_at).
   const connectes = new Set(liste.filter((p) => p.premiere_connexion_at).map((p) => p.id));
@@ -1986,8 +1992,9 @@ async function relanceCohorte(supabase: Supabase, body: any) {
     if (!exclusion && !r.email && wa?.refus) exclusion = `pas d'email, WhatsApp impossible (${wa.refus})`;
     return { p, r, sections, cas: casRelance(sections), exclusion, handle: handles.get(p.id) ?? null, adresse: adresses.get(p.id) ?? null, wa };
   });
-  const cibles = lignes.filter((l) => !l.exclusion);
   const waPart = (l: LigneCohorte) => !!l.wa && !l.wa.refus;
+  // whatsapp_seul : ceux déjà relancés aujourd'hui (email parti), avec un WhatsApp possible par modèle.
+  const cibles = lignes.filter((l) => !l.exclusion && (!waSeul || (relancesDuJour.has(l.p.id) && waPart(l) && !!l.wa!.modele)));
   const bilan = {
     ok: true, cohorte, jour, simulation: !confirmer,
     pause: await automationEnPause(supabase), fenetre_9h_20h_paris: dansFenetre(maintenant, "ruul"),
@@ -2089,6 +2096,38 @@ async function relanceCohorte(supabase: Supabase, body: any) {
   // 4. L'envoi : la ligne du journal d'abord (jamais deux fois le même jour), puis l'email et le WhatsApp.
   const debut = Date.now();
   const resultats: { poster_id: string; cas: string | null; canaux: string[]; erreur: string | null; ignore?: string }[] = [];
+  if (waSeul) {
+    // Le WhatsApp seul, par modèle approuvé, ajouté à la ligne du journal d'aujourd'hui (canaux + « whatsapp »).
+    await enParallele(cibles.slice(0, max), 4, async (l) => {
+      if (Date.now() - debut > 100_000) return;
+      const base = { poster_id: l.p.id, cas: l.cas, canaux: [] as string[], erreur: null as string | null };
+      const { data: ligne } = await supabase.from("ruul_parcours_envois").select("canaux").eq("poster_id", l.p.id).eq("cle", cle).maybeSingle();
+      const avant = ((ligne as { canaux: string[] | null } | null)?.canaux ?? []);
+      if (avant.includes("whatsapp")) return void resultats.push({ ...base, ignore: "WhatsApp déjà parti aujourd'hui" });
+      try {
+        const langue = await langueDuPosteur(supabase, l.p.id);
+        const w = await envoyerWhatsApp(supabase, {
+          e164: l.wa!.e164, posterId: l.p.id, motif: "relance_cohorte", cle: `relance_cohorte:${l.p.id}:${jour}`, modele: l.wa!.modele, langueCible: langue,
+        });
+        if (w.ok) base.canaux.push("whatsapp");
+        else base.erreur = `whatsapp : ${w.erreur ?? w.statut}`;
+      } catch (e) {
+        base.erreur = messageErreur(e);
+      }
+      if (base.canaux.length) {
+        await supabase.from("ruul_parcours_envois").update({ ok: true, canaux: [...avant, "whatsapp"] }).eq("poster_id", l.p.id).eq("cle", cle);
+      }
+      resultats.push(base);
+    });
+    return {
+      ...bilan, whatsapp_seul: true,
+      whatsapps: resultats.filter((x) => x.canaux.includes("whatsapp")).length,
+      echecs: resultats.filter((x) => !x.canaux.length && !x.ignore).length,
+      deja: resultats.filter((x) => x.ignore).length,
+      restants: Math.max(0, cibles.length - resultats.length),
+      erreurs: resultats.filter((x) => x.erreur).slice(0, 30),
+    };
+  }
   await enParallele(cibles.slice(0, max), 4, async (l) => {
     if (Date.now() - debut > 100_000) return;
     const base = { poster_id: l.p.id, cas: l.cas, canaux: [] as string[], erreur: null as string | null };

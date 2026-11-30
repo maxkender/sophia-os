@@ -128,3 +128,52 @@ export function pageSuivanteWorkmates(total: number | null, lus: number, cumul: 
   if (cumul >= total) return false;
   return page < PAGES_WORKMATES_MAX;
 }
+
+// --- Paiements en paquets (30/11) -----------------------------------------------------------------
+
+/**
+ * 30/11 (Max) : un lot Ruul part en plusieurs paiements Ruul. Le 30/11, POST /payouts/calculate a été refusé
+ * (HTTP 403 sans corps, en 23 ms : le pare-feu devant l'API de Ruul) pour 85 posteurs, soit un corps de 15 Ko ;
+ * 56 posteurs (10 Ko) étaient passés le 23/11. Chaque paquet reste sous PAQUET_OCTETS octets de JSON et
+ * PAQUET_LIGNES lignes (réglables dans ruul_api : paquet_octets, paquet_lignes).
+ */
+export const PAQUET_OCTETS = 8000;
+export const PAQUET_LIGNES = 50;
+
+/** La taille en octets du corps JSON envoyé (UTF-8 : un « — » compte 3 octets). */
+export function octetsJson(corps: unknown): number {
+  return new TextEncoder().encode(JSON.stringify(corps)).length;
+}
+
+/**
+ * Découpe des lignes en paquets dont le corps (corpsDe) reste sous maxOctets et maxLignes, dans l'ordre reçu.
+ * Le nombre de paquets est le plus petit trouvé ; les lignes y sont ensuite réparties à parts égales si ça tient
+ * (deux virements de 43 et 42 plutôt que 50 et 35). Une ligne seule trop grosse forme son propre paquet. Pure (testée).
+ */
+export function decouperPaquets<T>(
+  lignes: readonly T[],
+  corpsDe: (paquet: T[]) => unknown,
+  maxOctets = PAQUET_OCTETS,
+  maxLignes = PAQUET_LIGNES,
+): T[][] {
+  const tient = (p: T[]) => p.length <= maxLignes && octetsJson(corpsDe(p)) <= maxOctets;
+  const glouton: T[][] = [];
+  let courant: T[] = [];
+  for (const l of lignes) {
+    const essai = [...courant, l];
+    if (courant.length > 0 && !tient(essai)) {
+      glouton.push(courant);
+      courant = [l];
+    } else courant = essai;
+  }
+  if (courant.length > 0) glouton.push(courant);
+  if (glouton.length <= 1) return glouton;
+  const k = glouton.length;
+  const egaux: T[][] = [];
+  for (let i = 0, debut = 0; i < k; i++) {
+    const n = Math.floor(lignes.length / k) + (i < lignes.length % k ? 1 : 0);
+    egaux.push(lignes.slice(debut, debut + n));
+    debut += n;
+  }
+  return egaux.every(tient) ? egaux : glouton;
+}

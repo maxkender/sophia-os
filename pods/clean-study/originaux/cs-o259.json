@@ -1,56 +1,53 @@
 {
   "source_id": "cs-o259",
-  "type_bleo": "declinaison",
-  "parent_contenu_id": "0ed9ab5f-cbc7-4064-8f24-d8427938925c",
-  "titre": "things the BEST student in class never says #studytok #studytips #school",
+  "type_bleo": "full_test",
+  "titre": "how i write my own practice questions before a test #studytok #studytips #exams",
   "musique_titre": "Lemon Glow",
   "musique_url": "https://www.tiktok.com/music/lemon-glow-5000000001353635772",
-  "inspirations": [
-    "0ed9ab5f-cbc7-4064-8f24-d8427938925c"
-  ],
-  "notes": "Déclinaison G1 de 0ed9ab5f (notre cs-o126), ligne 11 de la boîte, 2e déclinaison de la famille. Accroche du parent mot pour mot. Phrases neuves, aucune du parent ni de cs-o126. Jamais de mépris des autres. Le label sert Sophia (20/11) : texte de base sans appli, une seule slide avec texte_sophia (« a micro-learning app like the Sophia app », culture générale, jamais de révision), sur un item de pause ou d'habitude, sur une photo sans personne. Images de toute la banque, son alterné.",
+  "inspirations": [],
+  "notes": "Full test (BLEO, jauge du 30/11). Remplace la déclinaison de 0ed9ab5f refusée (accroche_voisine avec cs-o255 du jour). Accroche jamais faite chez nous ; trois accroches écrites, celle-ci retenue pour son geste concret et sa promesse modeste et vraie. Gestes vrais : une question par titre du cours, les verbes du prof, des questions d'application et pas seulement de définition, les réponses au dos, une pause de curiosité (slide Sophia, 6), échanger ses questions avec un ami. Le label sert Sophia (20/11) : texte de base sans appli, une seule slide avec texte_sophia (« a micro-learning app like the Sophia app », culture générale, jamais de révision), sur un item de pause ou d'habitude, sur une photo sans personne. Images de toute la banque, son alterné.",
   "slides": [
     {
       "position": 1,
       "media_id": "83c3ec94",
-      "texte_overlay": "things the BEST student in class\nnever says",
+      "texte_overlay": "how i write my own practice questions\nbefore a test",
       "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/1.jpg"
     },
     {
       "position": 2,
       "media_id": "b4cfdb1a",
-      "texte_overlay": "\"this will never be useful\"\nshe asks where it's used instead.",
+      "texte_overlay": "one question for every heading in the lesson.\nthe headings are the plan of the test.",
       "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/2.jpg"
     },
     {
       "position": 3,
       "media_id": "7dab99dd",
-      "texte_overlay": "\"i'll copy it from someone later\"\nshe writes her own notes, even messy ones.",
+      "texte_overlay": "i use my teacher's words.\n\"explain\", \"compare\", \"give an example\".",
       "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/3.jpg"
     },
     {
       "position": 4,
       "media_id": "d7a098b4",
-      "texte_overlay": "\"i already know this\"\nshe proves it with an exercise.",
+      "texte_overlay": "not just definitions.\none question where i have to use the idea.",
       "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/4.jpg"
     },
     {
       "position": 5,
       "media_id": "11287cde",
-      "texte_overlay": "\"i'm too tired to start\"\nshe starts with 10 minutes. tired still counts.",
+      "texte_overlay": "answers go on the back.\nno peeking until i've tried.",
       "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/5.jpg"
     },
     {
       "position": 6,
       "media_id": "66ff6708",
-      "texte_overlay": "\"i'm bored\"\nshe learns one new thing instead of scrolling.",
+      "texte_overlay": "between two rounds, a real break.\none short lesson about something totally different.",
       "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/6.jpg",
-      "texte_sophia": "\"i'm bored\"\nshe opens a micro-learning app like the Sophia app\nand learns one new thing instead of scrolling."
+      "texte_sophia": "between two rounds, a real break.\none short lesson on a micro-learning app like the Sophia app\nabout something totally different."
     },
     {
       "position": 7,
       "media_id": "ff95c420",
-      "texte_overlay": "\"that's not fair\"\nshe asks what she can do better next time.",
+      "texte_overlay": "then i swap questions with a friend.\nher questions find my gaps.",
       "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/7.jpg"
     }
   ]

@@ -1607,6 +1607,37 @@ export const en = {
       retenue: "selected",
       iaCompteur: "AI: {{autorises}} call(s) out of {{plafond}} allowed, {{bloques}} blocked",
     },
+    iterationLabels: {
+      title: "Test multiple labels and iterate",
+      subtitle:
+        "Same test as “Test scoring and placement”, but for several labels of one application at once: a few random slideshows per label, all tested in parallel. Then edit each label's angle and the application's placement on the same page, and re-run until it's right.",
+      garantie:
+        "The tests write nothing. But an angle or a placement you SAVE here is the real one: it is used everywhere in the OS, including the night.",
+      parLabel: "Slideshows per label (1–{{max}})",
+      labels: "Labels ({{n}}/{{max}})",
+      tousLesLabels: "Show all labels",
+      aucunLabel: "No label serves this application yet: tick “Show all labels”.",
+      toutLancer: "Run all labels",
+      toutRelancer: "Re-run all labels",
+      placementTitre: "Placement of {{app}} (whole application)",
+      placementDesc:
+        "The placement prompt of the application, the same one as in the Chain page. Saving it changes the placement for every label of the application; re-run the labels to see the effect.",
+      placementOuvrir: "Edit the placement",
+      neSertPas: "doesn't serve the application",
+      teste: "tested",
+      retirer: "Draw again",
+      lancer: "Run this label",
+      relancer: "Re-run this label",
+      angleActif: "Active angle of the label",
+      angleAucun: "No active angle yet: write one to create it",
+      anglesEnTest_one: "{{count}} test angle compared too",
+      anglesEnTest_other: "{{count}} test angles compared too",
+      angleEnregistrer: "Save the angle",
+      enregistrement: "Saving…",
+      angleEnregistre: "Angle saved. Re-run the label to see the effect.",
+      angleNote: "Saved = used everywhere, including the night.",
+      angleNeSertPas: "This label doesn't serve the application: no angle is read for it.",
+    },
     // A/B of translation and placement (0620), Tests page.
     abTraduction: {
       title: "A/B translation and placement",

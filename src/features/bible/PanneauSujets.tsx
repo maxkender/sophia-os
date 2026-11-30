@@ -2,14 +2,17 @@
  * 24/11 (Adrien) : en tête de l'onglet « Propositions », les sujets donnés aux agents éclaireurs (0853). On écrit un
  * sujet, un agent le prend à son prochain réveil ; on voit qui cherche quoi, ce que ça a coûté, combien de cartes
  * sont arrivées, et le compte rendu une fois le sujet rendu. Sans sujet en attente, les agents cherchent librement.
+ *
+ * 30/11 (Adrien) : les agents passent chaque heure ; le panneau dit dans combien de minutes vient le prochain, et un
+ * bouton lance une recherche libre de plus en un clic.
  */
 import * as React from "react";
 import { useQuery, useQueryClient } from "@tanstack/react-query";
-import { Plus, X } from "lucide-react";
+import { Play, Plus, X } from "lucide-react";
 
 import { cn } from "@/lib/utils";
 
-import { ajouterSujet, annulerSujet, engageUsd, erreurSujet, lireBudgetEclaireurs, lireSujets, LIBELLE_STATUT, type NouveauSujet, rangerSujets, type SujetRecherche } from "./sujets";
+import { ajouterSujet, annulerSujet, dansCombien, engageUsd, erreurSujet, lancerRechercheLibre, lireBudgetEclaireurs, lireSujets, LIBELLE_STATUT, minutesAvantPassage, type NouveauSujet, rangerSujets, RECHERCHE_LIBRE, type SujetRecherche } from "./sujets";
 
 const VIDE: NouveauSujet = { sujet: "", consigne: "", langues: "", budgetUsd: null, cartesMax: null };
 const dollars = (n: number): string => `${n.toLocaleString("fr-FR", { minimumFractionDigits: n % 1 ? 2 : 0, maximumFractionDigits: 2 })} $`;
@@ -49,6 +52,13 @@ export function PanneauSujets() {
   const [occupe, setOccupe] = React.useState(false);
   const [erreur, setErreur] = React.useState<string | null>(null);
 
+  // L'attente avant le prochain passage, relue chaque minute.
+  const [attente, setAttente] = React.useState(() => minutesAvantPassage());
+  React.useEffect(() => {
+    const t = window.setInterval(() => setAttente(minutesAvantPassage()), 60_000);
+    return () => window.clearInterval(t);
+  }, []);
+
   const { ouverts, rendus } = rangerSujets(sujets.data ?? []);
   const engage = engageUsd(ouverts);
   const faire = async (action: () => Promise<void>) => {
@@ -83,8 +93,9 @@ export function PanneauSujets() {
         )}
       </div>
       <p className="text-[11px] leading-snug text-stone-500">
-        Trois agents cherchent chaque jour. Chacun prend le plus ancien sujet en attente ; s'il n'y en a pas, il cherche librement
-        (des sources pour les labels qui en manquent, des concepts nouveaux, les langues hors anglais).
+        Trois agents passent chaque heure de 8 h à 21 h, à 20 minutes d'écart. Celui qui passe prend le plus ancien sujet en attente ;
+        sans sujet, chacun cherche librement une fois par jour (des sources pour les labels qui en manquent, des concepts nouveaux,
+        les langues hors anglais). <span data-testid="prochain-passage">Prochain passage {dansCombien(attente)}.</span>
       </p>
 
       <form onSubmit={envoyer} className="flex flex-wrap items-start gap-2" aria-label="Nouveau sujet de recherche">
@@ -101,6 +112,11 @@ export function PanneauSujets() {
         <button type="submit" disabled={occupe || n.sujet.trim().length < 3}
           className="inline-flex h-8 items-center gap-1 rounded-full border border-stone-900 bg-stone-900 px-3 text-xs font-medium text-white transition hover:bg-stone-800 disabled:opacity-50 dark:border-white dark:bg-white dark:text-stone-900">
           <Plus className="size-3.5" aria-hidden />Donner le sujet
+        </button>
+        <button type="button" disabled={occupe} onClick={() => void faire(lancerRechercheLibre)}
+          title={`Met une recherche libre dans la file (${RECHERCHE_LIBRE.budgetUsd} $, ${RECHERCHE_LIBRE.cartesMax} cartes) : le prochain agent qui passe la prend.`}
+          className="inline-flex h-8 items-center gap-1 rounded-full border border-stone-300 bg-white px-3 text-xs font-medium text-stone-800 transition hover:bg-stone-100 disabled:opacity-50 dark:border-stone-700 dark:bg-stone-950 dark:text-stone-100">
+          <Play className="size-3.5" aria-hidden />Lancer une recherche libre
         </button>
       </form>
       {erreur && <p className="text-xs text-destructive" role="alert">{erreur}</p>}

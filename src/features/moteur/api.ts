@@ -104,7 +104,7 @@ import {
   type AssignationABlancLog,
   type AssignationABlancResultat,
 } from "./assignationABlanc";
-import type { ContenusABlancResultat, SlideshowABlanc } from "./contenusABlanc";
+import { type ContenusABlancResultat, mediasDesSlides, type SlideshowABlanc } from "./contenusABlanc";
 
 export type { EloImportRapport };
 export type { ApplicationOs };
@@ -5858,7 +5858,7 @@ export async function listerSlideshowsLabelABlanc(
 ): Promise<SlideshowABlanc[]> {
   let q = supabase
     .from("contenus")
-    .select("id, titre, langue_source, vues_source, created_at, contenu_labels!inner(label_id)")
+    .select("id, titre, langue_source, vues_source, created_at, structure_slides, contenu_labels!inner(label_id)")
     .eq("contenu_labels.label_id", labelId)
     .eq("statut", "valide")
     .eq("import_statut", "done")
@@ -5868,12 +5868,23 @@ export async function listerSlideshowsLabelABlanc(
   if (r) q = q.ilike("titre", `%${r}%`);
   const { data, error } = await q;
   if (error) throw error;
-  return ((data ?? []) as Array<Record<string, unknown>>).map((c) => ({
+  const lignes = (data ?? []) as Array<Record<string, unknown>>;
+  // 30/11 : les images des slides (aperçu dans la liste et les résultats), lues dans la médiathèque. Un échec de
+  // lecture ne bloque pas le test : la liste reste, sans images.
+  const medias = new Map(lignes.map((c) => [String(c.id), mediasDesSlides(c.structure_slides)]));
+  const ids = [...new Set([...medias.values()].flat())];
+  const urls = new Map<string, string>();
+  for (const lot of decouperEnLots(ids, 300)) {
+    const { data: m } = await supabase.from("media_library").select("id, url").in("id", lot);
+    for (const x of (m ?? []) as Array<{ id: string; url: string | null }>) if (x.url) urls.set(String(x.id), x.url);
+  }
+  return lignes.map((c) => ({
     id: String(c.id),
     titre: (c.titre as string | null) ?? null,
     langue_source: (c.langue_source as string | null) ?? null,
     vues_source: c.vues_source === null || c.vues_source === undefined ? null : Number(c.vues_source),
     created_at: String(c.created_at ?? ""),
+    slides: (medias.get(String(c.id)) ?? []).map((id) => urls.get(id)).filter((u): u is string => Boolean(u)),
   }));
 }
 

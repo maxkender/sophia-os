@@ -1,0 +1,160 @@
+{
+  "id": "rt-023",
+  "type_bleo": "full_test",
+  "titre": {
+    "en": "topics that make u a better writer"
+  },
+  "legendes": {
+    "en": "good writing isn't talent, it's tools. once u know them, u see them in every book, speech and song.\n\nstorytelling, rhetoric, poetry forms, literary movements and genres worth trying.\n\npick one and use it in ur next essay.\n\nsave this before ur next english assignment.\n\n#writing #literature #learning #curiosity #studytok"
+  },
+  "musique": {
+    "titre": "original sound - starxedittt",
+    "url": "https://www.tiktok.com/music/original-sound-7661656522539223815"
+  },
+  "banque": {
+    "images/banque/bureau-sablier.jpg": "0a80cdcb-79ae-4af8-96c7-d4ab2094dfff",
+    "images/banque/mains-feuilles.jpg": "05185a85-bc16-45bd-9843-b3f1d41cd963"
+  },
+  "notes": "Full test, sans post source : format et famille de @raretheory_ (« topic to research when u're bored », 652,5 k et 151,1 k), même gabarit, même musique. Accroche neuve. Notions réelles de littérature et de rhétorique, vérifiées. Slide Sophia (4, « 03 — what i read first ») : son LOGO, jamais une capture ; cta B. Photos : bureau avec carnet et sablier (0a80cdcb), mains qui tiennent des feuilles (05185a85, texte illisible), sans visage ni marque.",
+  "slides": [
+    {
+      "type": "couverture",
+      "photos": [
+        {
+          "image": "images/banque/bureau-sablier.jpg",
+          "cadrage": {
+            "y": 0.6
+          }
+        },
+        {
+          "image": "images/banque/mains-feuilles.jpg",
+          "cadrage": {
+            "x": 0.5,
+            "y": 0.45
+          }
+        }
+      ],
+      "en": {
+        "titre": "topics that make u\na better writer",
+        "sous_titre": "even if u hate essays"
+      }
+    },
+    {
+      "type": "categorie",
+      "en": {
+        "titre": "Storytelling",
+        "sujets": [
+          "The Hero's Journey",
+          "Three-Act Structure",
+          "Chekhov's Gun",
+          "Show, Don't Tell",
+          "Unreliable Narrators",
+          "In Medias Res",
+          "Foreshadowing",
+          "Point of View",
+          "Character Arcs",
+          "Writing Dialogue",
+          "Plot Twists",
+          "The Inciting Incident"
+        ]
+      }
+    },
+    {
+      "type": "categorie",
+      "en": {
+        "titre": "Rhetoric",
+        "sujets": [
+          "Ethos, Pathos, Logos",
+          "Anaphora",
+          "Rhetorical Questions",
+          "The Rule of Three",
+          "Chiasmus",
+          "Antithesis",
+          "Metaphor",
+          "Irony",
+          "Hyperbole",
+          "Alliteration",
+          "Understatement",
+          "Kairos"
+        ]
+      }
+    },
+    {
+      "type": "sophia",
+      "en": {
+        "titre": "what i read first",
+        "paragraphes": [
+          "before i go down a rabbit hole, i do the 10-minute lesson on Sophia. one short lesson a day: history, philosophy, science, geopolitics, literature, economics.",
+          "each one is written by actual professors and ends with a little quiz. the literature ones changed how i write."
+        ]
+      }
+    },
+    {
+      "type": "categorie",
+      "en": {
+        "titre": "Poetry Forms",
+        "sujets": [
+          "Haiku",
+          "The Sonnet",
+          "The Villanelle",
+          "Free Verse",
+          "The Limerick",
+          "The Ode",
+          "The Ballad",
+          "The Ghazal",
+          "Tanka",
+          "Blank Verse",
+          "Epic Poetry",
+          "Prose Poetry"
+        ]
+      }
+    },
+    {
+      "type": "categorie",
+      "en": {
+        "titre": "Literary Movements",
+        "sujets": [
+          "Romanticism",
+          "Realism",
+          "Naturalism",
+          "Modernism",
+          "Magical Realism",
+          "Gothic Fiction",
+          "Stream of Consciousness",
+          "The Lost Generation",
+          "The Harlem Renaissance",
+          "The Beat Generation",
+          "Postmodernism",
+          "Dystopian Fiction"
+        ]
+      }
+    },
+    {
+      "type": "categorie",
+      "en": {
+        "titre": "Genres Worth Trying",
+        "sujets": [
+          "Epistolary Novels",
+          "The Bildungsroman",
+          "Satire",
+          "Fables",
+          "Detective Fiction",
+          "Science Fiction",
+          "Fairy Tales",
+          "Short Stories",
+          "Memoir",
+          "Travel Writing",
+          "Flash Fiction",
+          "Personal Essays"
+        ]
+      }
+    },
+    {
+      "type": "fin",
+      "en": {
+        "texte": "save this and pick one technique this week. use it on purpose in something u write, even a text to a friend.",
+        "gras": "OR.. keep writing the same way forever."
+      }
+    }
+  ]
+}

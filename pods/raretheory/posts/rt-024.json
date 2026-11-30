@@ -1,0 +1,154 @@
+{
+  "id": "rt-024",
+  "type_bleo": "full_test",
+  "titre": {
+    "en": "psych topics that explain people"
+  },
+  "legendes": {
+    "en": "once u learn a little psychology, people stop being so confusing. including urself.\n\nhow groups think, what really motivates us, how memory works and lies to us, personality, and how our brains see the world.\n\npick one and start noticing it everywhere.\n\nsave this for ur next deep conversation.\n\n#psychology #learning #curiosity #studytok #selfimprovement"
+  },
+  "musique": {
+    "titre": "original sound - starxedittt",
+    "url": "https://www.tiktok.com/music/original-sound-7661656522539223815"
+  },
+  "banque": {
+    "images/banque/ombre-roi.jpg": "2ef26f8a-4c1c-4a6c-8587-501ce03c88f6",
+    "images/banque/puzzle.jpg": "2ddce69f-8231-4983-b608-6ea1499abe75"
+  },
+  "notes": "Full test, sans post source : format et famille de @raretheory_ (« topic to research when u're bored », 652,5 k et 151,1 k), même gabarit, même musique. Accroche neuve. Notions réelles de psychologie générale, vérifiées, rien de médical ni de clinique. Slide Sophia (5, « 04 — where i learn it ») : son LOGO, jamais une capture ; cta C. Photos : ombre d'un roi derrière un pion (2ef26f8a), puzzle cadré en haut (2ddce69f, mains seulement, sans visage).",
+  "slides": [
+    {
+      "type": "couverture",
+      "photos": [
+        {
+          "image": "images/banque/ombre-roi.jpg",
+          "cadrage": {
+            "y": 0.6
+          }
+        },
+        {
+          "image": "images/banque/puzzle.jpg",
+          "cadrage": {
+            "x": 0.5,
+            "y": 0.0
+          }
+        }
+      ],
+      "en": {
+        "titre": "psych topics that\nexplain people",
+        "sous_titre": "including urself"
+      }
+    },
+    {
+      "type": "categorie",
+      "en": {
+        "titre": "How Groups Think",
+        "sujets": [
+          "Conformity",
+          "Groupthink",
+          "Social Proof",
+          "Reciprocity",
+          "Cognitive Dissonance",
+          "Ingroup Bias",
+          "The Pratfall Effect",
+          "The Ben Franklin Effect",
+          "Diffusion of Responsibility",
+          "Social Loafing",
+          "The False Consensus Effect",
+          "Pluralistic Ignorance"
+        ]
+      }
+    },
+    {
+      "type": "categorie",
+      "en": {
+        "titre": "Motivation",
+        "sujets": [
+          "Intrinsic Motivation",
+          "Self-Determination Theory",
+          "Flow State",
+          "The Zeigarnik Effect",
+          "The Goal Gradient Effect",
+          "Delayed Gratification",
+          "Habit Loops",
+          "The Overjustification Effect",
+          "Learned Helplessness",
+          "Self-Efficacy",
+          "The Endowment Effect"
+        ]
+      }
+    },
+    {
+      "type": "categorie",
+      "en": {
+        "titre": "Memory",
+        "sujets": [
+          "Working Memory",
+          "The Serial Position Effect",
+          "False Memories",
+          "The Misinformation Effect",
+          "Mnemonics",
+          "The Testing Effect",
+          "The Spacing Effect",
+          "Déjà Vu",
+          "The Tip-of-the-Tongue State",
+          "Flashbulb Memories",
+          "The Peak-End Rule"
+        ]
+      }
+    },
+    {
+      "type": "sophia",
+      "en": {
+        "titre": "where i learn it",
+        "paragraphes": [
+          "Sophia gives me one lesson a day, written by actual professors, with a little quiz after. history, philosophy, science, geopolitics, literature, economics.",
+          "10 minutes a day, and i started understanding people (and myself) a lot better."
+        ]
+      }
+    },
+    {
+      "type": "categorie",
+      "en": {
+        "titre": "Personality",
+        "sujets": [
+          "The Big Five",
+          "Introversion and Extraversion",
+          "Locus of Control",
+          "Emotional Intelligence",
+          "Attachment Styles",
+          "Self-Esteem",
+          "Resilience",
+          "Grit",
+          "The Barnum Effect",
+          "Nature vs Nurture"
+        ]
+      }
+    },
+    {
+      "type": "categorie",
+      "en": {
+        "titre": "How We See the World",
+        "sujets": [
+          "Change Blindness",
+          "Inattentional Blindness",
+          "The McGurk Effect",
+          "Pareidolia",
+          "The Stroop Effect",
+          "Gestalt Principles",
+          "Color Constancy",
+          "The Cocktail Party Effect",
+          "Selective Attention",
+          "The Mere-Exposure Effect"
+        ]
+      }
+    },
+    {
+      "type": "fin",
+      "en": {
+        "texte": "save this and pick one topic. watch for it in ur friends, ur family and urself this week.",
+        "gras": "OR.. keep wondering why people act weird."
+      }
+    }
+  ]
+}

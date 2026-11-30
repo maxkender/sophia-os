@@ -104,4 +104,18 @@ describe("IterationLabelsCard", () => {
     fireEvent.click(screen.getAllByRole("button", { name: "Save the angle" })[1]);
     await waitFor(() => expect(creer).toHaveBeenCalledWith("L2", APP, "angle neuf", "actif"));
   });
+
+  it("« Tick all » coche tous les labels visibles, « Untick all » les retire", async () => {
+    rendre(<IterationLabelsCard />);
+    await screen.findByRole("button", { name: "gym_bro" });
+    fireEvent.click(screen.getByRole("button", { name: "Tick all" }));
+    expect(await screen.findByTestId("section-label-L1")).toBeTruthy();
+    expect(screen.getByTestId("section-label-L2")).toBeTruthy();
+    expect(screen.queryByTestId("section-label-L3")).toBeNull();
+    fireEvent.click(screen.getByRole("checkbox", { name: "Show all labels" }));
+    fireEvent.click(screen.getByRole("button", { name: "Tick all" }));
+    expect(await screen.findByTestId("section-label-L3")).toBeTruthy();
+    fireEvent.click(screen.getByRole("button", { name: "Untick all" }));
+    expect(screen.queryByTestId("section-label-L1")).toBeNull();
+  });
 });

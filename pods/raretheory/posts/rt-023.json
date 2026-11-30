@@ -8,7 +8,7 @@
     "sv": "ämnen som gör dig till en bättre skribent",
     "de": "themen, mit denen du besser schreibst",
     "fr": "sujets qui t'aident à mieux écrire",
-    "tr": "daha iyi yazmanı sağlayacak konular",
+    "tr": "seni daha iyi yazan biri yapacak konular",
     "hu": "témák, amiktől jobb író leszel"
   },
   "legendes": {
@@ -73,12 +73,12 @@
         "sous_titre": "même si t'aimes pas écrire"
       },
       "tr": {
-        "titre": "daha iyi yazmanı\nsağlayacak konular",
+        "titre": "seni daha iyi yazan\nbiri yapacak konular",
         "sous_titre": "kompozisyonu sevmesen de"
       },
       "hu": {
         "titre": "témák, amiktől jobb\níró leszel",
-        "sous_titre": "akkor is, ha utálod a fogalmazást"
+        "sous_titre": "még ha utálsz is fogalmazni"
       }
     },
     {

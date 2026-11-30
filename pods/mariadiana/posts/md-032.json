@@ -1,0 +1,103 @@
+{
+  "id": "md-032",
+  "source": {
+    "url": "https://www.tiktok.com/@mariadianatudor/photo/7702212317781560598",
+    "vues": 36900,
+    "publie_le": "2026-10-29",
+    "accroche": "Paintings That Devour My Soul"
+  },
+  "type_bleo": "full_test",
+  "titre": {
+    "en": "Paintings You Have To Look At Twice"
+  },
+  "legendes": {
+    "en": "#arthistory #painting #bosch #brueghel #museum"
+  },
+  "musique": {
+    "titre": "la petite fille de la mer",
+    "url": "https://www.tiktok.com/music/la-petite-fille-de-la-mer-7315897876817824558"
+  },
+  "oeuvres": {
+    "images/oeuvres/bosch-adoration.jpg": {
+      "musee": "The Met",
+      "id": "435724",
+      "titre": "The Adoration of the Magi",
+      "artiste": "Hieronymus Bosch",
+      "date": "ca. 1475",
+      "url": "https://www.metmuseum.org/art/collection/search/435724"
+    },
+    "images/oeuvres/brueghel-corbeille.jpg": {
+      "musee": "The Met",
+      "id": "435814",
+      "titre": "A Basket of Flowers",
+      "artiste": "Jan Brueghel the Younger",
+      "date": "probably 1620s",
+      "url": "https://www.metmuseum.org/art/collection/search/435814"
+    },
+    "images/oeuvres/christus-chartreux.jpg": {
+      "musee": "The Met",
+      "id": "435896",
+      "titre": "Portrait of a Carthusian",
+      "artiste": "Petrus Christus",
+      "date": "1446",
+      "url": "https://www.metmuseum.org/art/collection/search/435896"
+    },
+    "images/oeuvres/weyden-este.jpg": {
+      "musee": "The Met",
+      "id": "437487",
+      "titre": "Francesco d'Este (born ca. 1429, died after 1486)",
+      "artiste": "Rogier van der Weyden",
+      "date": "ca. 1460",
+      "url": "https://www.metmuseum.org/art/collection/search/437487"
+    }
+  },
+  "pinterest": {
+    "images/pinterest/pin2-08.jpg": "https://www.pinterest.com/pin/186195765840658523/"
+  },
+  "notes": "Full test (pods/ROUTINE.md §5.4) : accroche neuve de la famille « Paintings That… » de @mariadianatudor (« Paintings That Devour My Soul », 36,9 k vues, 29/10), même gabarit, même musique. Œuvres du domaine public au Met (Open Access, CC0), aucune déjà postée ce mois-ci. Faits vérifiés : Bosch, L'Adoration des Mages (vers 1475) : parmi les œuvres les plus anciennes attribuées à Bosch (notice du Met). Jan Brueghel le Jeune, Corbeille de fleurs (années 1620) : fleurs de saisons différentes réunies d'après études. Petrus Christus, Portrait d'un chartreux (1446) : la mouche en trompe-l'œil sur le rebord ; recadré sans le cadre de bois. Rogier van der Weyden, Francesco d'Este (vers 1460) : fils illégitime de Lionel d'Este, élevé à la cour de Bourgogne ; marteau et anneau, sens discuté (notice du Met) ; recadré sans le cadre doré. Slide Artura : version `cta B`, son logo sous le paragraphe, jamais une capture. Couverture : une vraie photo de musée prise sur Pinterest (épingle dans `pinterest`), jamais d'image IA.",
+  "slides": [
+    {
+      "type": "couverture",
+      "image": "images/pinterest/pin2-08.jpg",
+      "en": {
+        "titre": "Paintings You Have To Look At Twice"
+      }
+    },
+    {
+      "type": "oeuvre",
+      "image": "images/oeuvres/bosch-adoration.jpg",
+      "en": {
+        "titre": "The Adoration of the Magi",
+        "texte": "is one of the earliest paintings attributed to Hieronymus Bosch. Look past the kings: a ruined stable, a curtain hanging in the air, shepherds peeking in and tiny figures in the far landscape.",
+        "artiste": "Hieronymus Bosch"
+      }
+    },
+    {
+      "type": "oeuvre",
+      "image": "images/oeuvres/brueghel-corbeille.jpg",
+      "en": {
+        "titre": "A Basket of Flowers",
+        "texte": "could never exist in real life: these flowers bloom in different seasons. Jan Brueghel the Younger painted each one from separate studies, then gathered them in a single impossible bouquet.",
+        "artiste": "Jan Brueghel the Younger"
+      }
+    },
+    {
+      "type": "artura",
+      "image": "images/oeuvres/christus-chartreux.jpg",
+      "en": {
+        "titre": "Portrait of a Carthusian",
+        "texte": "shows a monk painted by Petrus Christus in Bruges in 1446. I only noticed the fly painted on the ledge at the bottom because of Artura, which zooms into the details you'd miss.",
+        "artiste": "Petrus Christus"
+      }
+    },
+    {
+      "type": "oeuvre",
+      "image": "images/oeuvres/weyden-este.jpg",
+      "en": {
+        "titre": "Francesco d'Este",
+        "texte": "was the son of the lord of Ferrara, sent to grow up at the court of Burgundy. Rogier van der Weyden painted him around 1460, holding a hammer and a ring whose meaning is still debated.",
+        "artiste": "Rogier van der Weyden"
+      }
+    }
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "id": "md-034",
+  "source": {
+    "url": "https://www.tiktok.com/@mariadianatudor/photo/7702212317781560598",
+    "vues": 36900,
+    "publie_le": "2026-10-29",
+    "accroche": "Paintings That Devour My Soul"
+  },
+  "type_bleo": "full_test",
+  "titre": {
+    "en": "Paintings That Make Me Feel Seen"
+  },
+  "legendes": {
+    "en": "#arthistory #painting #vangogh #franshals #museum"
+  },
+  "musique": {
+    "titre": "la petite fille de la mer",
+    "url": "https://www.tiktok.com/music/la-petite-fille-de-la-mer-7315897876817824558"
+  },
+  "oeuvres": {
+    "images/oeuvres/vangogh-arlesienne.jpg": {
+      "musee": "The Met",
+      "id": "436529",
+      "titre": "L'Arlésienne: Madame Joseph-Michel Ginoux (Marie Julien, 1848–1911)",
+      "artiste": "Vincent van Gogh",
+      "date": "1888–89",
+      "url": "https://www.metmuseum.org/art/collection/search/436529"
+    },
+    "images/oeuvres/degas-femme-gris.jpg": {
+      "musee": "The Met",
+      "id": "436152",
+      "titre": "Portrait of a Woman in Gray",
+      "artiste": "Edgar Degas",
+      "date": "ca. 1865",
+      "url": "https://www.metmuseum.org/art/collection/search/436152"
+    },
+    "images/oeuvres/hals-scriverius.jpg": {
+      "musee": "The Met",
+      "id": "436619",
+      "titre": "Petrus Scriverius (1576–1660)",
+      "artiste": "Frans Hals",
+      "date": "1626",
+      "url": "https://www.metmuseum.org/art/collection/search/436619"
+    }
+  },
+  "pinterest": {
+    "images/pinterest/pin2-27.jpg": "https://www.pinterest.com/pin/612278511876287721/"
+  },
+  "notes": "Full test (pods/ROUTINE.md §5.4) : accroche neuve de la famille « Paintings That… » de @mariadianatudor (« Paintings That Devour My Soul », 36,9 k vues, 29/10), même gabarit, même musique. Œuvres du domaine public au Met (Open Access, CC0), aucune déjà postée ce mois-ci. Faits vérifiés : Van Gogh, L'Arlésienne (1888-89) : Marie Ginoux, tenancière du café de la Gare à Arles, où Van Gogh logea en 1888. Degas, Portrait de femme en gris (vers 1865) : modèle non identifié. Hals, Petrus Scriverius (1626) : érudit et poète de Haarlem ; petit panneau (22 × 16,5 cm) ; la main gantée posée sur le cadre peint en trompe-l'œil (notice du Met). Slide Artura : version `cta A`, son logo sous le paragraphe, jamais une capture. Couverture : une vraie photo de musée prise sur Pinterest (épingle dans `pinterest`), jamais d'image IA.",
+  "slides": [
+    {
+      "type": "couverture",
+      "image": "images/pinterest/pin2-27.jpg",
+      "en": {
+        "titre": "Paintings That Make Me Feel Seen"
+      }
+    },
+    {
+      "type": "oeuvre",
+      "image": "images/oeuvres/vangogh-arlesienne.jpg",
+      "en": {
+        "titre": "L'Arlésienne",
+        "texte": "is Marie Ginoux, who ran the café in Arles where Van Gogh lived in 1888. He painted her leaning on her hand, two books on the table, tired and kind. She was one of the few people in Arles who looked after him.",
+        "artiste": "Vincent van Gogh"
+      }
+    },
+    {
+      "type": "oeuvre",
+      "image": "images/oeuvres/degas-femme-gris.jpg",
+      "en": {
+        "titre": "Portrait of a Woman in Gray",
+        "texte": "has never been identified. Degas painted her around 1865, her black scarf thrown back, as if she has just stopped and turned to look at you.",
+        "artiste": "Edgar Degas"
+      }
+    },
+    {
+      "type": "artura",
+      "image": "images/oeuvres/hals-scriverius.jpg",
+      "en": {
+        "titre": "Petrus Scriverius",
+        "texte": "was a Haarlem scholar and poet who loved history more than anything. Frans Hals painted him in 1626 on a panel barely larger than a hand. I learned to see how his glove seems to rest on the painted frame on Artura, one artwork a day with its story.",
+        "artiste": "Frans Hals"
+      }
+    }
+  ]
+}

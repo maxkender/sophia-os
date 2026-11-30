@@ -1,0 +1,103 @@
+{
+  "id": "md-033",
+  "source": {
+    "url": "https://www.tiktok.com/@mariadianatudor/photo/7702212317781560598",
+    "vues": 36900,
+    "publie_le": "2026-10-29",
+    "accroche": "Paintings That Devour My Soul"
+  },
+  "type_bleo": "full_test",
+  "titre": {
+    "en": "Paintings That Feel Like A Secret Garden"
+  },
+  "legendes": {
+    "en": "#arthistory #painting #pissarro #sisley #museum"
+  },
+  "musique": {
+    "titre": "la petite fille de la mer",
+    "url": "https://www.tiktok.com/music/la-petite-fille-de-la-mer-7315897876817824558"
+  },
+  "oeuvres": {
+    "images/oeuvres/sisley-allee.jpg": {
+      "musee": "The Met",
+      "id": "459121",
+      "titre": "Allée of Chestnut Trees",
+      "artiste": "Alfred Sisley",
+      "date": "1878",
+      "url": "https://www.metmuseum.org/art/collection/search/459121"
+    },
+    "images/oeuvres/daubigny-pommiers.jpg": {
+      "musee": "The Met",
+      "id": "436085",
+      "titre": "Apple Blossoms",
+      "artiste": "Charles-François Daubigny",
+      "date": "1873",
+      "url": "https://www.metmuseum.org/art/collection/search/436085"
+    },
+    "images/oeuvres/pissarro-pontoise.jpg": {
+      "musee": "The Met",
+      "id": "437301",
+      "titre": "The Public Garden at Pontoise",
+      "artiste": "Camille Pissarro",
+      "date": "1874",
+      "url": "https://www.metmuseum.org/art/collection/search/437301"
+    },
+    "images/oeuvres/cezanne-serre.jpg": {
+      "musee": "The Met",
+      "id": "435875",
+      "titre": "Madame Cézanne (Hortense Fiquet, 1850–1922) in the Conservatory",
+      "artiste": "Paul Cézanne",
+      "date": "1891",
+      "url": "https://www.metmuseum.org/art/collection/search/435875"
+    }
+  },
+  "pinterest": {
+    "images/pinterest/pin2-28.jpg": "https://www.pinterest.com/pin/626492998212318784/"
+  },
+  "notes": "Full test (pods/ROUTINE.md §5.4) : accroche neuve de la famille « Paintings That… » de @mariadianatudor (« Paintings That Devour My Soul », 36,9 k vues, 29/10), même gabarit, même musique. Œuvres du domaine public au Met (Open Access, CC0), aucune déjà postée ce mois-ci. Faits vérifiés : Sisley, Allée de châtaigniers (1878). Daubigny, Pommiers en fleurs (1873) : membre du jury du Salon de 1868, défend Monet, Pissarro, Renoir. Pissarro, Le Jardin public de Pontoise (1874) : vit à Pontoise de 1866 à 1883 (avec une interruption 1870-72) ; première exposition impressionniste en avril 1874. Cézanne, Madame Cézanne dans la serre (1891) : Jas de Bouffan à Aix ; inachevé. Slide Artura : version `cta C`, son logo sous le paragraphe, jamais une capture. Couverture : une vraie photo de musée prise sur Pinterest (épingle dans `pinterest`), jamais d'image IA.",
+  "slides": [
+    {
+      "type": "couverture",
+      "image": "images/pinterest/pin2-28.jpg",
+      "en": {
+        "titre": "Paintings That Feel Like A Secret Garden"
+      }
+    },
+    {
+      "type": "oeuvre",
+      "image": "images/oeuvres/sisley-allee.jpg",
+      "en": {
+        "titre": "Allée of Chestnut Trees",
+        "texte": "was painted by Sisley in 1878, a quiet road along the Seine lined with tall trees. Of all the Impressionists, he was the one who almost only painted landscapes.",
+        "artiste": "Alfred Sisley"
+      }
+    },
+    {
+      "type": "oeuvre",
+      "image": "images/oeuvres/daubigny-pommiers.jpg",
+      "en": {
+        "titre": "Apple Blossoms",
+        "texte": "was painted by Daubigny in 1873. He was the landscape painter who, as a jury member of the Salon, fought for Monet and Pissarro when nobody else would.",
+        "artiste": "Charles-François Daubigny"
+      }
+    },
+    {
+      "type": "oeuvre",
+      "image": "images/oeuvres/pissarro-pontoise.jpg",
+      "en": {
+        "titre": "The Public Garden at Pontoise",
+        "texte": "is the town where Pissarro lived for years and painted almost every corner. Here, in 1874, families stroll under the trees, the same year as the first Impressionist exhibition.",
+        "artiste": "Camille Pissarro"
+      }
+    },
+    {
+      "type": "artura",
+      "image": "images/oeuvres/cezanne-serre.jpg",
+      "en": {
+        "titre": "Madame Cézanne in the Conservatory",
+        "texte": "sits among plants in the greenhouse of the family estate in Aix, in 1891. Cézanne left her hands and the background unfinished. Artura gives me one painting a day and the story behind it; this one stayed with me.",
+        "artiste": "Paul Cézanne"
+      }
+    }
+  ]
+}

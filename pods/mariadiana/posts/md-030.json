@@ -1,0 +1,87 @@
+{
+  "id": "md-030",
+  "source": {
+    "url": "https://www.tiktok.com/@mariadianatudor/photo/7702212317781560598",
+    "vues": 36900,
+    "publie_le": "2026-10-29",
+    "accroche": "Paintings That Devour My Soul"
+  },
+  "type_bleo": "declinaison",
+  "parent_contenu_id": "6bf9e3e4-3970-4803-bdf0-a12308f452ef",
+  "titre": {
+    "en": "Paintings With Stories Darker Than They Look"
+  },
+  "legendes": {
+    "en": "#arthistory #painting #elgreco #delacroix #museum"
+  },
+  "musique": {
+    "titre": "la petite fille de la mer",
+    "url": "https://www.tiktok.com/music/la-petite-fille-de-la-mer-7315897876817824558"
+  },
+  "oeuvres": {
+    "images/oeuvres/greco-cardinal.jpg": {
+      "musee": "The Met",
+      "id": "436573",
+      "titre": "Cardinal Fernando Niño de Guevara (1541–1609)",
+      "artiste": "El Greco (Domenikos Theotokopoulos)",
+      "date": "ca. 1600",
+      "url": "https://www.metmuseum.org/art/collection/search/436573"
+    },
+    "images/oeuvres/delacroix-rebecca.jpg": {
+      "musee": "The Met",
+      "id": "438814",
+      "titre": "The Abduction of Rebecca",
+      "artiste": "Eugène Delacroix",
+      "date": "1846",
+      "url": "https://www.metmuseum.org/art/collection/search/438814"
+    },
+    "images/oeuvres/vandergoes-homme.jpg": {
+      "musee": "The Met",
+      "id": "436521",
+      "titre": "Portrait of a Man",
+      "artiste": "Hugo van der Goes",
+      "date": "ca. 1475",
+      "url": "https://www.metmuseum.org/art/collection/search/436521"
+    }
+  },
+  "pinterest": {
+    "images/pinterest/pin2-01.jpg": "https://www.pinterest.com/pin/1083678729106802592/"
+  },
+  "notes": "Œuvres du domaine public au Met (Open Access, CC0), aucune déjà postée ce mois-ci. Faits vérifiés : Déclinaison G2 de md-005 (« Paintings With The Darkest Stories », famille gagnante de la boîte du 30/11) : même promesse, autres mots. El Greco, Le Cardinal Niño de Guevara (vers 1600) : Grand Inquisiteur d'Espagne (1599-1602), lunettes rondes. Delacroix, L'Enlèvement de Rébecca (1846) : Ivanhoé de Walter Scott ; Salon de 1846. Hugo van der Goes, Portrait d'homme (vers 1475) : entré au Rouge-Cloître vers 1478, crise de folie vers 1481, mort en 1482. Slide Artura : version `cta C`, son logo sous le paragraphe, jamais une capture. Couverture : une vraie photo de musée prise sur Pinterest (épingle dans `pinterest`), jamais d'image IA.",
+  "slides": [
+    {
+      "type": "couverture",
+      "image": "images/pinterest/pin2-01.jpg",
+      "en": {
+        "titre": "Paintings With Stories Darker Than They Look"
+      }
+    },
+    {
+      "type": "oeuvre",
+      "image": "images/oeuvres/greco-cardinal.jpg",
+      "en": {
+        "titre": "Cardinal Niño de Guevara",
+        "texte": "was the Grand Inquisitor of Spain when El Greco painted him around 1600. Behind the red silk and the round spectacles sits the man who presided over the trials of the Inquisition in Toledo.",
+        "artiste": "El Greco"
+      }
+    },
+    {
+      "type": "oeuvre",
+      "image": "images/oeuvres/delacroix-rebecca.jpg",
+      "en": {
+        "titre": "The Abduction of Rebecca",
+        "texte": "comes from Walter Scott's Ivanhoe: a knight carries Rebecca away on horseback while the castle behind them burns. Delacroix showed it at the Salon of 1846, all fire, smoke and panic.",
+        "artiste": "Eugène Delacroix"
+      }
+    },
+    {
+      "type": "artura",
+      "image": "images/oeuvres/vandergoes-homme.jpg",
+      "en": {
+        "titre": "Portrait of a Man",
+        "texte": "was painted by Hugo van der Goes around 1475. A few years later the painter entered a monastery, fell into a deep depression and died in 1482. Artura gives me one painting a day and the story behind it; this one stayed with me.",
+        "artiste": "Hugo van der Goes"
+      }
+    }
+  ]
+}

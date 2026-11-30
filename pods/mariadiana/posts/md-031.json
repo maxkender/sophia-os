@@ -1,0 +1,103 @@
+{
+  "id": "md-031",
+  "source": {
+    "url": "https://www.tiktok.com/@mariadianatudor/photo/7702212317781560598",
+    "vues": 36900,
+    "publie_le": "2026-10-29",
+    "accroche": "Paintings That Devour My Soul"
+  },
+  "type_bleo": "full_test",
+  "titre": {
+    "en": "Paintings That Feel Like A Love Letter"
+  },
+  "legendes": {
+    "en": "#arthistory #painting #burnejones #cezanne #museum"
+  },
+  "musique": {
+    "titre": "la petite fille de la mer",
+    "url": "https://www.tiktok.com/music/la-petite-fille-de-la-mer-7315897876817824558"
+  },
+  "oeuvres": {
+    "images/oeuvres/burnejones-chant.jpg": {
+      "musee": "The Met",
+      "id": "435826",
+      "titre": "The Love Song",
+      "artiste": "Sir Edward Burne-Jones",
+      "date": "1868–77",
+      "url": "https://www.metmuseum.org/art/collection/search/435826"
+    },
+    "images/oeuvres/cezanne-robe-rouge.jpg": {
+      "musee": "The Met",
+      "id": "435876",
+      "titre": "Madame Cézanne (Hortense Fiquet, 1850–1922) in a Red Dress",
+      "artiste": "Paul Cézanne",
+      "date": "1888–90",
+      "url": "https://www.metmuseum.org/art/collection/search/435876"
+    },
+    "images/oeuvres/hals-auberge.jpg": {
+      "musee": "The Met",
+      "id": "436616",
+      "titre": "Young Man and Woman in an Inn",
+      "artiste": "Frans Hals",
+      "date": "1623",
+      "url": "https://www.metmuseum.org/art/collection/search/436616"
+    },
+    "images/oeuvres/vigee-chatre.jpg": {
+      "musee": "The Met",
+      "id": "437900",
+      "titre": "Comtesse de la Châtre (Marie Charlotte Louise Perrette Aglaé Bontemps, 1762–1848)",
+      "artiste": "Elisabeth Louise Vigée Le Brun",
+      "date": "1789",
+      "url": "https://www.metmuseum.org/art/collection/search/437900"
+    }
+  },
+  "pinterest": {
+    "images/pinterest/pin2-06.jpg": "https://www.pinterest.com/pin/15481192464051041/"
+  },
+  "notes": "Full test (pods/ROUTINE.md §5.4) : accroche neuve de la famille « Paintings That… » de @mariadianatudor (« Paintings That Devour My Soul », 36,9 k vues, 29/10), même gabarit, même musique. Œuvres du domaine public au Met (Open Access, CC0), aucune déjà postée ce mois-ci. Faits vérifiés : Burne-Jones, Le Chant d'amour (1868-77) : titre d'une vieille chanson bretonne « Hélas, je sais un chant d'amour, triste ou gai, tour à tour » (notice du Met). Cézanne, Madame Cézanne en robe rouge (1888-90) : Hortense Fiquet, une trentaine de portraits ; couple depuis 1869, fils Paul né en 1872, mariage en 1886. Hals, Jeune homme et jeune femme dans une auberge (1623), dit « Yonker Ramp et sa fiancée ». Vigée Le Brun, Comtesse de la Châtre (1789) : Vigée quitte Paris en octobre 1789 ; divorce de la comtesse, remariage avec le marquis de Jaucourt (notice du Met). Slide Artura : version `cta A`, son logo sous le paragraphe, jamais une capture. Couverture : une vraie photo de musée prise sur Pinterest (épingle dans `pinterest`), jamais d'image IA.",
+  "slides": [
+    {
+      "type": "couverture",
+      "image": "images/pinterest/pin2-06.jpg",
+      "en": {
+        "titre": "Paintings That Feel Like A Love Letter"
+      }
+    },
+    {
+      "type": "oeuvre",
+      "image": "images/oeuvres/burnejones-chant.jpg",
+      "en": {
+        "titre": "The Love Song",
+        "texte": "took Burne-Jones almost ten years. Its title comes from an old Breton song: alas, I know a love song, sad or happy, each in turn. A knight listens, lost, while a woman plays the organ.",
+        "artiste": "Edward Burne-Jones"
+      }
+    },
+    {
+      "type": "oeuvre",
+      "image": "images/oeuvres/cezanne-robe-rouge.jpg",
+      "en": {
+        "titre": "Madame Cézanne in a Red Dress",
+        "texte": "is Hortense Fiquet, who posed for Cézanne more than twenty-five times. They had a son together and lived as a couple for seventeen years before he finally married her, in 1886.",
+        "artiste": "Paul Cézanne"
+      }
+    },
+    {
+      "type": "artura",
+      "image": "images/oeuvres/hals-auberge.jpg",
+      "en": {
+        "titre": "Young Man and Woman in an Inn",
+        "texte": "shows a young man raising his glass while his sweetheart laughs over his shoulder. Frans Hals painted them in 1623. I learned to see how quick and loose every brushstroke is on Artura, one artwork a day with its story.",
+        "artiste": "Frans Hals"
+      }
+    },
+    {
+      "type": "oeuvre",
+      "image": "images/oeuvres/vigee-chatre.jpg",
+      "en": {
+        "titre": "Comtesse de la Châtre",
+        "texte": "was painted by Vigée Le Brun in 1789, months before the Revolution forced the painter to flee France. The countess later divorced and married the man she truly loved, the marquis de Jaucourt.",
+        "artiste": "Élisabeth Vigée Le Brun"
+      }
+    }
+  ]
+}

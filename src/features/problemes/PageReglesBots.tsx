@@ -8,6 +8,8 @@ import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
 import { Textarea } from "@/components/ui/textarea";
+import { ErreurChargement } from "@/components/ui/etats";
+import { Pencil, Save } from "lucide-react";
 import { localeDate } from "@/locales/localeDate";
 
 import { activerRegle, enregistrerRegle, lireFeedbacks, lireRegles, type BotFeedback, type BotRegle } from "./api";
@@ -68,7 +70,7 @@ export function PageReglesBots() {
   return (
     <div className="space-y-4" data-testid="page-regles-bots">
       <div className="flex flex-wrap items-center gap-2">
-        <h2 className="text-lg font-semibold">{t(`${P}.regles.titre`)}</h2>
+        <h2 className="text-base font-semibold">{t(`${P}.regles.titre`)}</h2>
         <Link to="/admin/auto/problemes" className="ml-auto text-xs underline">{t(`${P}.regles.retour`)}</Link>
       </div>
       <p className="text-sm text-muted-foreground">{t(`${P}.regles.aide`)}</p>
@@ -90,10 +92,10 @@ export function PageReglesBots() {
           <Textarea value={b.exemple ?? ""} onChange={(e) => setB({ ...b, exemple: e.target.value })} rows={2}
             placeholder={t(`${P}.regles.exemplePlaceholder`)} aria-label={t(`${P}.regles.exemple`)} />
           <div className="flex gap-2">
-            <Button size="sm" onClick={() => enregistrer.mutate()} disabled={!b.regle.trim() || enregistrer.isPending}>💾 {t(`${P}.enregistrer`)}</Button>
+            <Button size="sm" onClick={() => enregistrer.mutate()} disabled={!b.regle.trim() || enregistrer.isPending}><Save aria-hidden /> {t(`${P}.enregistrer`)}</Button>
             {(b.id || b.regle) && <Button size="sm" variant="outline" onClick={() => setB(VIDE)}>{t(`${P}.regles.annuler`)}</Button>}
           </div>
-          {enregistrer.error && <p className="text-xs text-destructive">{(enregistrer.error as Error).message}</p>}
+          <ErreurChargement erreur={enregistrer.error} />
         </CardContent>
       </Card>
 
@@ -108,7 +110,7 @@ export function PageReglesBots() {
                 <span className="text-xs text-muted-foreground">{nomBot(r.bot)} · {new Date(r.created_at).toLocaleDateString(localeDate())}</span>
                 <div className="ml-auto flex gap-2">
                   <Button size="sm" variant="outline" className="h-7 text-xs" onClick={() => setB({ id: r.id, bot: r.bot, regle: r.regle, exemple: r.exemple, sources: r.source_feedback_ids, active: r.active })}>
-                    ✏️ {t(`${P}.modifier`)}
+                    <Pencil aria-hidden /> {t(`${P}.modifier`)}
                   </Button>
                   <Button size="sm" variant="outline" className="h-7 text-xs" onClick={() => activer.mutate({ id: r.id, active: !r.active })} disabled={activer.isPending}>
                     {r.active ? t(`${P}.regles.desactiver`) : t(`${P}.regles.activer`)}

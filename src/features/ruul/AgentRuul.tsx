@@ -4,6 +4,7 @@ import * as React from "react";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
 import { Textarea } from "@/components/ui/textarea";
+import { ErreurChargement } from "@/components/ui/etats";
 
 import { lireAInviterRuul, lireEtatAgentRuul, marquerInvitesRuul, texteAInviter } from "./api";
 
@@ -16,7 +17,7 @@ export function DernierImportRuul() {
   const at = etat.data.dernier_import_at;
   const vieux = !at || Date.now() - Date.parse(at) > 48 * 3_600_000;
   return (
-    <p className={`text-sm ${vieux ? "text-amber-700 dark:text-amber-300" : "text-muted-foreground"}`} data-testid="ruul-dernier-import">
+    <p className={`text-sm ${vieux ? "text-warning-foreground" : "text-muted-foreground"}`} data-testid="ruul-dernier-import">
       Dernière lecture des statuts Ruul : <b>{at ? date(at) : "jamais"}</b>{vieux ? " · à refaire (plus de 48 h)" : ""}
     </p>
   );
@@ -48,7 +49,8 @@ export function AgentRuul() {
       <CardHeader>
         <CardTitle>Agent Ruul</CardTitle>
         <CardDescription>
-          Les statuts Ruul sont lus par l'API toutes les heures (bloc « Statuts Ruul (API) »). Emails A et B {e?.emails_ab ? "🟢 envoyés automatiquement" : "⚪ en pause (interrupteur ruul_emails_ab)"} ·
+          Les statuts Ruul sont lus par l'API toutes les heures (bloc « Statuts Ruul (API) »). Emails A et B{" "}
+          <span className={e?.emails_ab ? "font-medium text-success-foreground" : "font-medium"}>{e?.emails_ab ? "envoyés automatiquement" : "en pause (interrupteur ruul_emails_ab)"}</span> ·
           à envoyer : A {e?.a_envoyer_a ?? 0}, B {e?.a_envoyer_b ?? 0} · déjà envoyés : A {e?.envoyes_a ?? 0}, B {e?.envoyes_b ?? 0}.
         </CardDescription>
       </CardHeader>
@@ -74,7 +76,7 @@ export function AgentRuul() {
               {marquer.data.introuvables.length ? ` : ${marquer.data.introuvables.join(", ")}` : ""}
             </p>
           )}
-          {marquer.error && <p className="text-sm text-destructive">{(marquer.error as Error).message}</p>}
+          <ErreurChargement erreur={marquer.error} />
         </section>
 
         <section className="space-y-2" data-testid="agent-ruul-journal">
@@ -86,7 +88,7 @@ export function AgentRuul() {
                 <span className="text-muted-foreground">{date(j.at)}</span>
                 <span>{j.par}</span>
                 <span>{`Invités : ${j.appliques} marqués sur ${j.lignes}`}</span>
-                {j.introuvables.length > 0 && <span className="text-amber-700 dark:text-amber-300">{j.introuvables.length} introuvables</span>}
+                {j.introuvables.length > 0 && <span className="text-warning-foreground">{j.introuvables.length} introuvables</span>}
               </li>
             ))}
           </ul>

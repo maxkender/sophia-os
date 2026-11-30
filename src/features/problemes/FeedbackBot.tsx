@@ -5,6 +5,7 @@ import { Link } from "react-router-dom";
 
 import { Button } from "@/components/ui/button";
 import { Textarea } from "@/components/ui/textarea";
+import { ErreurChargement } from "@/components/ui/etats";
 import { cn } from "@/lib/utils";
 
 import { donnerFeedback, lireStatsBots, type BotFeedback, type Probleme, type Verdict } from "./api";
@@ -58,7 +59,7 @@ export function FeedbackBot({ p, dernier, compact = false }: { p: Pick<Probleme,
           </Button>
         </div>
       )}
-      {envoyer.error && <p className="text-xs text-destructive">{(envoyer.error as Error).message}</p>}
+      <ErreurChargement erreur={envoyer.error} />
       {vu && (
         <p className="text-xs text-muted-foreground" data-testid="feedback-donne">
           {t(`${P}.feedback.donne`, { verdict: `${EMOJI_VERDICT[vu.verdict]} ${t(`${P}.feedback.verdicts.${vu.verdict}`)}` })}
@@ -86,7 +87,7 @@ export function StatsBots() {
             <span className="font-medium">{t(`${P}.proprietaires.${s.bot}`)}</span>{" "}
             {pc === null ? t(`${P}.feedback.statsVide`) : t(`${P}.feedback.stats`, { pc, n: s.total })}
             {s.erreurs.length > 0 && (
-              <span className="text-amber-700">
+              <span className="text-warning-foreground">
                 {" "}· {t(`${P}.feedback.seTrompe`)}{" "}
                 {s.erreurs.map((e) => `${t(`${P}.categories.${e.categorie}`, { defaultValue: e.categorie })} (${e.n})`).join(", ")}
               </span>

@@ -130,7 +130,7 @@ describe("Weekly decisions → Thursday (prompt 25, partie 3 ; prompt 12 : la no
     // 0538 : la décision se prend ici (Weekly decisions) ; le lien vers Problèmes n'apparaît que pour un message en attente.
     expect(within(ligne("stoppe")).getByText("⚠ 2 problèmes ouverts")).toBeTruthy();
     expect(within(ligne("stoppe")).getByTestId("kill-samedi-prevu").textContent).toBe("Kill prévu samedi 31/10");
-    expect(presse("stoppe", "Kill Saturday")).toBe("true");
+    expect(presse("stoppe", "Kill samedi")).toBe("true");
     expect(within(ligne("stoppe")).getByRole("button", { name: "Nudge" })).toBeDisabled();
   });
 

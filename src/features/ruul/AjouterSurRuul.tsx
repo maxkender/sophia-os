@@ -4,6 +4,8 @@ import * as React from "react";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
 import { Input } from "@/components/ui/input";
+import { ErreurChargement } from "@/components/ui/etats";
+import { Table, TBody, TCell, TH, THead, TRow } from "@/components/ui/tableau";
 
 import { changerStatutRuul, libelleArret, lirePosteursRuul, type PosteurRuul } from "./api";
 import { jourMois } from "./logique";
@@ -27,7 +29,7 @@ export function AjouterSurRuul() {
   const q = useQuery({ queryKey: ["ruul-posteurs"], queryFn: lirePosteursRuul });
   const rafraichir = useRafraichir();
   const [message, setMessage] = React.useState<string | null>(null);
-  if (q.error) return <p className="text-sm text-destructive">{(q.error as Error).message}</p>;
+  if (q.error) return <ErreurChargement erreur={q.error} />;
   if (!q.data) return null;
   const actifs = q.data.filter((p) => p.actif);
   const aAjouter = actifs.filter((p) => p.ruul_statut === "a_ajouter");
@@ -58,18 +60,16 @@ export function AjouterSurRuul() {
       <CardContent className="space-y-4">
         {message ? <p className="text-sm text-destructive" role="status">{message}</p> : null}
         {aAjouter.length === 0 ? <p className="text-sm text-muted-foreground">Personne à ajouter.</p> : (
-          <div className="overflow-x-auto">
-            <table className="w-full text-sm">
-              <thead>
-                <tr className="border-b text-left text-xs text-muted-foreground">
-                  {["Nom", "Nom légal", "Email Ruul", "Pays", "Cohorte", ""].map((h) => <th key={h} className="py-2 pr-3">{h}</th>)}
-                </tr>
-              </thead>
-              <tbody>
+            <Table>
+              <THead>
+                <TRow>
+                  {["Nom", "Nom légal", "Email Ruul", "Pays", "Cohorte", ""].map((h) => <TH key={h}>{h}</TH>)}
+                </TRow>
+              </THead>
+              <TBody>
                 {aAjouter.map((p) => <LigneAjouter key={p.poster_id} p={p} onAgir={agir} />)}
-              </tbody>
-            </table>
-          </div>
+              </TBody>
+            </Table>
         )}
         {invites.length > 0 ? (
           <div className="space-y-1 text-sm" data-testid="invites-ruul">
@@ -110,19 +110,19 @@ function LigneAjouter({ p, onAgir }: { p: PosteurRuul; onAgir: (p: PosteurRuul, 
   const [email, setEmail] = React.useState(p.ruul_email ?? "");
   const change = email.trim() !== (p.ruul_email ?? "");
   return (
-    <tr className="border-b border-border/40 align-top">
-      <td className="py-1.5 pr-3 font-medium">{p.nom}</td>
-      <td className="py-1.5 pr-3">{[p.prenom_legal, p.nom_legal].filter(Boolean).join(" ") || "—"}</td>
-      <td className="py-1.5 pr-3">
+    <TRow className="align-top">
+      <TCell className="font-medium">{p.nom}</TCell>
+      <TCell>{[p.prenom_legal, p.nom_legal].filter(Boolean).join(" ") || "—"}</TCell>
+      <TCell>
         <Input className="h-8 min-w-[14rem]" value={email} onChange={(e) => setEmail(e.target.value)} aria-label={`Email Ruul de ${p.nom}`} />
-      </td>
-      <td className="py-1.5 pr-3">{p.pays ?? "?"}</td>
-      <td className="py-1.5 pr-3">{p.cohorte ? jourMois(p.cohorte) : "—"}</td>
-      <td className="py-1.5 pr-3">
+      </TCell>
+      <TCell>{p.pays ?? "?"}</TCell>
+      <TCell>{p.cohorte ? jourMois(p.cohorte) : "—"}</TCell>
+      <TCell>
         <Button size="sm" disabled={!email.trim()} onClick={() => void onAgir(p, "invite", change ? email.trim() : undefined)}>
           Ajouté sur Ruul
         </Button>
-      </td>
-    </tr>
+      </TCell>
+    </TRow>
   );
 }

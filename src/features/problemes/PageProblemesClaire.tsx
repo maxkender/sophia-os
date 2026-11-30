@@ -7,6 +7,9 @@ import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Replie } from "@/components/ui/replie";
+import { Chargement, ErreurChargement } from "@/components/ui/etats";
+import { Alert, AlertDescription } from "@/components/ui/alert";
+import { FlaskConical, Bot, CalendarDays, CircleAlert, CircleCheck } from "lucide-react";
 import { supabase } from "@/lib/supabase/client";
 import { localeDate } from "@/locales/localeDate";
 import { ConversationPosteur } from "@/features/support/Conversation";
@@ -42,26 +45,27 @@ export function PageProblemesClaire() {
   const q = useQuery({ queryKey: ["problemes", "ouverts"], queryFn: () => lireProblemes("ouverts"), refetchInterval: 60_000 });
   const mode = useQuery({ queryKey: ["problemes", "mode"], queryFn: lireModeProblemes });
   const passages = useQuery({ queryKey: ["problemes", "passages"], queryFn: lirePassages, refetchInterval: 120_000 });
-  if (q.error) return <p className="text-destructive text-sm">{(q.error as Error).message}</p>;
-  if (!q.data) return <p className="text-muted-foreground text-sm">Chargement…</p>;
+  if (q.error) return <ErreurChargement erreur={q.error} />;
+  if (!q.data) return <Chargement />;
   const s = sections(q.data.filter((p) => p.statut === "ouvert"));
   const m = mode.data ?? "test";
   const aDecider = q.data.filter((p) => p.rituel).length;
   return (
     <div className="space-y-4" data-testid="page-problemes-claire">
       {m === "test" && (
-        <p className="rounded-md border border-amber-300 bg-amber-50 p-2 text-sm text-amber-900 dark:bg-amber-950/30 dark:text-amber-200" data-testid="mode-test">
-          {t("problemes.modeTest")}
-        </p>
+        <Alert variant="warning" data-testid="mode-test">
+          <FlaskConical />
+          <AlertDescription className="text-foreground">{t("problemes.modeTest")}</AlertDescription>
+        </Alert>
       )}
       <BarreOutils aDecider={aDecider} />
-      <Section titre="🔴 Urgent (pour Max)" sous="Paie urgente, STOP, hors plateforme, demande de 2e compte, questions bloquantes urgentes." n={s.urgent.length} testid="section-urgent">
+      <Section icone={<CircleAlert className="size-4 text-destructive" aria-hidden />} titre="Urgent (pour Max)" sous="Paie urgente, STOP, hors plateforme, demande de 2e compte, questions bloquantes urgentes." n={s.urgent.length} testid="section-urgent">
         {s.urgent.map((p) => <Ligne key={p.id} p={p} mode={m} cible={p.id === carte} />)}
       </Section>
-      <Section titre="🤖 Chez les bots" sous="Ce que chaque bot est en train de régler. Après 2 passages sans action, ça remonte chez toi." n={s.bots.length} testid="section-bots">
+      <Section icone={<Bot className="size-4 text-info" aria-hidden />} titre="Chez les bots" sous="Ce que chaque bot est en train de régler. Après 2 passages sans action, ça remonte chez toi." n={s.bots.length} testid="section-bots">
         {s.bots.map((p) => <Ligne key={p.id} p={p} mode={m} passages={passages.data?.[p.id] ?? 0} cible={p.id === carte} />)}
       </Section>
-      <Section titre="📅 Samedi" sous="Le reste, regroupé par type." n={s.samedi.reduce((t, g) => t + g.liste.length, 0)} testid="section-samedi">
+      <Section icone={<CalendarDays className="size-4 text-muted-foreground" aria-hidden />} titre="Samedi" sous="Le reste, regroupé par type." n={s.samedi.reduce((t, g) => t + g.liste.length, 0)} testid="section-samedi">
         {s.samedi.map((g) => <GroupeSamedi key={g.categorie} categorie={g.categorie} liste={g.liste} mode={m} carte={carte} />)}
       </Section>
       <Replie titre={t("problemes.claire.bots")} aide={t("problemes.claire.botsAide")} paresseux testId="replie-bots">
@@ -101,7 +105,7 @@ function ProblemesFermes() {
   const lu = useQuery({ queryKey: ["problemes", "fermes"], queryFn: () => lireProblemes("fermes") });
   const quand = (iso: string | null | undefined) =>
     iso ? new Date(iso).toLocaleString(localeDate(), { dateStyle: "short", timeStyle: "short" }) : "—";
-  if (lu.error) return <p className="text-sm text-destructive">{(lu.error as Error).message}</p>;
+  if (lu.error) return <ErreurChargement erreur={lu.error} />;
   if (!lu.data) return <p className="text-sm text-muted-foreground">{t("problemes.chargement")}</p>;
   if (lu.data.length === 0) return <p className="text-sm text-muted-foreground">{t("problemes.claire.aucunFerme")}</p>;
   return (
@@ -118,14 +122,17 @@ function ProblemesFermes() {
   );
 }
 
-function Section({ titre, sous, n, testid, children }: { titre: string; sous: string; n: number; testid: string; children: React.ReactNode }) {
+function Section({ icone, titre, sous, n, testid, children }: { icone: React.ReactNode; titre: string; sous: string; n: number; testid: string; children: React.ReactNode }) {
   return (
     <Card data-testid={testid}>
       <CardHeader className="pb-2">
-        <CardTitle className="text-base">{titre} <span className="text-muted-foreground">({n})</span></CardTitle>
+        <CardTitle className="flex items-center gap-2">{icone}{titre} <span className="text-muted-foreground">({n})</span></CardTitle>
         <p className="text-muted-foreground text-xs">{sous}</p>
       </CardHeader>
-      <CardContent className="space-y-1">{n === 0 ? <p className="text-muted-foreground text-sm">Rien 👌</p> : children}</CardContent>
+      <CardContent className="space-y-1">
+        {n === 0 ? <p className="flex items-center gap-1.5 text-sm text-muted-foreground">Rien <CircleCheck className="size-4 text-success" aria-hidden /></p> : children}
+      </CardContent>
+
     </Card>
   );
 }
@@ -161,9 +168,10 @@ function Ligne({ p, mode, passages, cible = false }: { p: Probleme; mode: "test"
         <span className="min-w-0 flex-1 truncate">{p.resume}</span>
         <span className="text-muted-foreground text-xs">{depuis(p.created_at)}</span>
         {passages !== undefined && (
-          <span className="rounded-full bg-indigo-100 px-2 py-0.5 text-indigo-800 text-xs dark:bg-indigo-950 dark:text-indigo-200" data-testid="passages">
+          <Badge variant="info" className="rounded-full" data-testid="passages">
             {BOTS[p.proprietaire] ?? p.proprietaire} · passage {Math.min(passages, 2)}/2
-          </span>
+          </Badge>
+
         )}
         <Button size="sm" variant={ouvert ? "default" : "outline"} onClick={(e) => { e.stopPropagation(); setOuvert(!ouvert); }} data-testid="regler">Régler</Button>
       </div>

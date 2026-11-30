@@ -7,6 +7,7 @@ import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
 import { Input } from "@/components/ui/input";
 import { Textarea } from "@/components/ui/textarea";
+import { Chargement } from "@/components/ui/etats";
 
 import {
   activerReponseOfficielle,
@@ -77,7 +78,7 @@ export function PageReponsesOfficielles() {
       </Card>
 
       {erreur && <p className="text-sm text-destructive">{(erreur as Error).message}</p>}
-      {liste.isLoading && <p className="text-sm text-muted-foreground">{t(`${O}.chargement`)}</p>}
+      {liste.isLoading && <Chargement label={t(`${O}.chargement`)} />}
 
       <ul className="space-y-2">
         {(liste.data ?? []).map((r) => (
@@ -88,7 +89,7 @@ export function PageReponsesOfficielles() {
                   <span className="font-medium">{r.question}</span>
                   {r.valide_at
                     ? <Badge variant="secondary">{t(`${O}.validee`)}</Badge>
-                    : <Badge variant="outline" className="border-amber-400 text-amber-700">{t(`${O}.aValider`)}</Badge>}
+                    : <Badge variant="warning">{t(`${O}.aValider`)}</Badge>}
                   {!r.actif && <Badge variant="outline">{t(`${O}.inactive`)}</Badge>}
                   <span className="ml-auto flex gap-1">
                     {!r.valide_at && <Button size="sm" onClick={() => valider.mutate(r.id)}>{t(`${O}.valider`)}</Button>}

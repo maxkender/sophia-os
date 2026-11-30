@@ -16,6 +16,9 @@ import {
 } from "@/components/ui/dialog";
 import { Input } from "@/components/ui/input";
 import { BarreChargement } from "@/components/ui/progress";
+import { ErreurChargement } from "@/components/ui/etats";
+import { Table, TBody, TCell, TH, THead, TRow } from "@/components/ui/tableau";
+import { Alert, AlertTitle } from "@/components/ui/alert";
 import { lireBonus, lireReglagesBonus, marquerBonusPaye } from "@/features/bonus/api";
 import { prochainLundiBonus } from "@/features/bonus/logique";
 import { ajouterJours } from "@/features/onboarding/datesRuul";
@@ -62,8 +65,6 @@ import {
   type ActionAffichee,
 } from "./logique";
 
-const TH = "px-2 py-2 text-left text-[11px] font-medium uppercase tracking-wide text-muted-foreground whitespace-nowrap";
-const TD = "px-2 py-2 align-top";
 
 const VARIANTE_ACTION: Record<ActionAffichee, "success" | "warning" | "error" | "info" | "secondary" | "outline"> = {
   a_verifier: "warning",
@@ -173,7 +174,7 @@ function MenuLigne({ l, tarif }: { l: LigneListePaie; tarif?: TarifPaie }) {
                 </Button>
               )}
             </div>
-            {action.isError && <p className="text-sm text-destructive">{(action.error as Error).message}</p>}
+            <ErreurChargement erreur={action.error} />
             {/* Prompt 21, S : l'admin fixe le tarif d'un contrat impossible à déduire. */}
             {admin && tarif?.contrat_id && (
               <div className="space-y-1 border-t pt-3">
@@ -194,7 +195,7 @@ function MenuLigne({ l, tarif }: { l: LigneListePaie; tarif?: TarifPaie }) {
                     {t("paie.liste.tarifs.enregistrer")}
                   </Button>
                 </div>
-                {fixer.isError && <p className="text-sm text-destructive">{(fixer.error as Error).message}</p>}
+                <ErreurChargement erreur={fixer.error} />
               </div>
             )}
           </DialogPanel>
@@ -261,7 +262,7 @@ function CelluleTarifContrat({ tarif }: { tarif?: TarifPaie }) {
   return (
     <span className={cn("tabular-nums", different && "font-semibold text-warning-foreground")} title={tarif.raison ?? ""}>
       {tarif.tarif_contrat === null ? "—" : dollars(tarif.tarif_contrat, langue)}
-      {tarif.force && <span className="ml-1 text-[10px] text-muted-foreground">{t("paie.liste.tarifs.force")}</span>}
+      {tarif.force && <span className="ml-1 text-xs text-muted-foreground">{t("paie.liste.tarifs.force")}</span>}
     </span>
   );
 }
@@ -292,8 +293,8 @@ function LignePaie({
   const note = noteJalon(l, semaine);
   const raisons = raisonsLigne(l);
   return (
-    <tr data-paie={l.poster_nom ?? l.id} className={cn(l.exclu && "opacity-60", l.paye_at && "bg-success/5")}>
-      <td className={cn(TD, "font-medium")}>
+    <TRow data-paie={l.poster_nom ?? l.id} className={cn(l.exclu && "opacity-60", l.paye_at && "bg-success/5")}>
+      <TCell className={cn("align-top", "font-medium")}>
         <span className="inline-flex items-center gap-1.5">
           {l.poster_nom}
           <BadgePosteur posterId={l.poster_id} />
@@ -315,26 +316,26 @@ function LignePaie({
             {t("paie.liste.premiereSemaine", { bonus: dollars(l.bonus, langue) })}
           </p>
         )}
-      </td>
-      <td className={cn(TD, "text-xs text-muted-foreground")}>{l.upwork_compte ?? "—"}</td>
-      <td className={cn(TD, "tabular-nums")}>{l.nb_comptes}</td>
-      <td className={cn(TD, "text-xs tabular-nums")}>{postsParCompte(l) || "—"}</td>
-      <td className={cn(TD, "tabular-nums")}>{l.tarif === null ? "—" : dollars(l.tarif, langue)}</td>
-      <td className={cn(TD, "tabular-nums text-muted-foreground")}>
+      </TCell>
+      <TCell className={cn("align-top", "text-xs text-muted-foreground")}>{l.upwork_compte ?? "—"}</TCell>
+      <TCell className={cn("align-top", "tabular-nums")}>{l.nb_comptes}</TCell>
+      <TCell className={cn("align-top", "text-xs tabular-nums")}>{postsParCompte(l) || "—"}</TCell>
+      <TCell className={cn("align-top", "tabular-nums")}>{l.tarif === null ? "—" : dollars(l.tarif, langue)}</TCell>
+      <TCell className={cn("align-top", "tabular-nums text-muted-foreground")}>
         {tarif?.tarif_zone === null || tarif?.tarif_zone === undefined ? "—" : dollars(tarif.tarif_zone, langue)}
-      </td>
-      <td className={TD}>
+      </TCell>
+      <TCell className="align-top">
         <CelluleTarifContrat tarif={tarif} />
-      </td>
-      <td className={cn(TD, "tabular-nums")}>
+      </TCell>
+      <TCell className={cn("align-top", "tabular-nums")}>
         <span className="font-semibold">{action === "a_verifier" ? "—" : dollars(l.montant, langue)}</span>
         {l.montant_corrige !== null && (
           <p className="text-xs text-muted-foreground">
             {t("paie.liste.corrige", { raison: l.raison_correction, calcule: dollars(l.montant_calcule, langue) })}
           </p>
         )}
-      </td>
-      <td className={TD}>
+      </TCell>
+      <TCell className="align-top">
         <Badge variant={VARIANTE_ACTION[action]}>{texteAction(l)}</Badge>
         {texte && (
           <p className="mt-1 max-w-72 text-xs font-medium" data-consigne>
@@ -342,7 +343,7 @@ function LignePaie({
           </p>
         )}
         {note && (
-          <p className="mt-0.5 text-[11px] text-warning-foreground" data-note-jalon={note}>
+          <p className="mt-0.5 text-xs text-warning-foreground" data-note-jalon={note}>
             {TEXTES_NOTE_JALON[note]}
           </p>
         )}
@@ -350,12 +351,12 @@ function LignePaie({
           raisons
             .filter((r) => r !== "tarif_manquant")
             .map((r) => (
-              <p key={r} className="mt-0.5 text-[11px] text-muted-foreground">
+              <p key={r} className="mt-0.5 text-xs text-muted-foreground">
                 {t(`paie.liste.raisons.${r}`)}
               </p>
             ))}
-      </td>
-      <td className={TD}>
+      </TCell>
+      <TCell className="align-top">
         {!l.exclu && !simulation && besoinPaye(l) && (
           <Case
             coche={Boolean(l.paye_at)}
@@ -364,8 +365,8 @@ function LignePaie({
             basculer={(c) => marquerPayee(l.id, c)}
           />
         )}
-      </td>
-      <td className={TD}>
+      </TCell>
+      <TCell className="align-top">
         {!l.exclu && !simulation && besoinSuivante(l) && (
           <Case
             coche={Boolean(l.semaine_suivante_faite_at)}
@@ -374,8 +375,8 @@ function LignePaie({
             basculer={(c) => marquerSemaineSuivante(l.id, c)}
           />
         )}
-      </td>
-      <td className={TD}>
+      </TCell>
+      <TCell className="align-top">
         {etatApi ? (
           <EtatPaiementLigne etat={etatApi} admin={admin} />
         ) : (
@@ -386,9 +387,9 @@ function LignePaie({
             <BoutonPayer semaine={semaine} ids={[l.id]} titre={t("paie.api.titreLigne", { nom: l.poster_nom ?? "" })} libelle={t("paie.api.payer")} petit />
           )
         )}
-      </td>
-      <td className={cn(TD, "w-8")}>{!simulation && <MenuLigne l={l} tarif={tarif} />}</td>
-    </tr>
+      </TCell>
+      <TCell className={cn("align-top", "w-8")}>{!simulation && <MenuLigne l={l} tarif={tarif} />}</TCell>
+    </TRow>
   );
 }
 
@@ -412,26 +413,26 @@ function Tableau({
   const { t } = useTranslation();
   return (
     <div className="overflow-x-auto rounded-xl border">
-      <table className="w-full min-w-[1100px] text-sm">
-        <thead className="bg-muted/40">
-          <tr className="border-b">
+      <Table className="min-w-[1100px]">
+        <THead className="bg-muted/40">
+          <TRow>
             {(["posteur", "compteUpwork", "comptes", "posts", "tarif", "tarifZone", "tarifContrat", "montant", "action", "paye", "suivante"] as const).map(
               (c) => (
-                <th key={c} className={TH}>
+                <TH key={c} className="whitespace-nowrap">
                   {t(`paie.liste.cols.${c}`)}
-                </th>
+                </TH>
               ),
             )}
-            <th className={TH}>{t("paie.api.colonne")}</th>
-            <th className={TH} />
-          </tr>
-        </thead>
-        <tbody className="divide-y">
+            <TH className="whitespace-nowrap">{t("paie.api.colonne")}</TH>
+            <TH className="whitespace-nowrap" />
+          </TRow>
+        </THead>
+        <TBody className="divide-y">
           {lignes.map((l) => (
             <LignePaie key={l.id} l={l} semaine={semaine} simulation={simulation} etatApi={etatsApi.get(l.id)} admin={admin} tarif={tarifs.get(l.poster_id)} source={sources?.get(l.poster_id)} />
           ))}
-        </tbody>
-      </table>
+        </TBody>
+      </Table>
     </div>
   );
 }
@@ -531,22 +532,22 @@ function BlocCommentMasters({ lundi }: { lundi: string }) {
           <p className="text-sm text-muted-foreground">{t("paie.liste.cm.aucun")}</p>
         ) : (
           <div className="overflow-x-auto rounded-xl border">
-            <table className="w-full min-w-[720px] text-sm">
-              <thead className="bg-muted/40">
-                <tr className="border-b">
+            <Table className="min-w-[720px]">
+              <THead className="bg-muted/40">
+                <TRow>
                   {(["nom", "pays", "contrat", "done", "montant", "action", "paye"] as const).map((c) => (
-                    <th key={c} className={TH}>
+                    <TH key={c} className="whitespace-nowrap">
                       {t(`paie.liste.cm.cols.${c}`)}
-                    </th>
+                    </TH>
                   ))}
-                </tr>
-              </thead>
-              <tbody className="divide-y">
+                </TRow>
+              </THead>
+              <TBody className="divide-y">
                 {(donnees.data?.lignes ?? []).map((b) => (
-                  <tr key={b.id} data-cm={b.poster_id}>
-                    <td className={cn(TD, "font-medium")}>{donnees.data!.noms.get(b.poster_id) ?? "—"}</td>
-                    <td className={TD}>{donnees.data!.langues.get(b.poster_id) ?? "—"}</td>
-                    <td className={TD}>
+                  <TRow key={b.id} data-cm={b.poster_id}>
+                    <TCell className={cn("align-top", "font-medium")}>{donnees.data!.noms.get(b.poster_id) ?? "—"}</TCell>
+                    <TCell className="align-top">{donnees.data!.langues.get(b.poster_id) ?? "—"}</TCell>
+                    <TCell className="align-top">
                       {b.contrat_url ? (
                         <a
                           href={b.contrat_url}
@@ -560,29 +561,29 @@ function BlocCommentMasters({ lundi }: { lundi: string }) {
                       ) : (
                         <span className="text-xs font-medium text-destructive">{t("paie.lienManquant")}</span>
                       )}
-                    </td>
-                    <td className={cn(TD, "tabular-nums")}>
+                    </TCell>
+                    <TCell className={cn("align-top", "tabular-nums")}>
                       {b.quantite}
                       {b.verifies !== null && (
                         <p className="text-xs text-muted-foreground">{t("paie.liste.cm.verifies", { n: b.verifies })}</p>
                       )}
-                    </td>
-                    <td className={cn(TD, "font-semibold tabular-nums")}>{dollars(b.montant, langue)}</td>
-                    <td className={TD}>
+                    </TCell>
+                    <TCell className={cn("align-top", "font-semibold tabular-nums")}>{dollars(b.montant, langue)}</TCell>
+                    <TCell className="align-top">
                       <Badge variant="info">{t("paie.liste.cm.action")}</Badge>
-                    </td>
-                    <td className={TD}>
+                    </TCell>
+                    <TCell className="align-top">
                       <Case
                         coche={b.statut === "paye"}
                         libelle={t("paie.liste.cols.paye")}
                         aideAnnuler={t("paie.liste.cols.paye")}
                         basculer={(c) => marquerBonusPaye(b.id, c)}
                       />
-                    </td>
-                  </tr>
+                    </TCell>
+                  </TRow>
                 ))}
-              </tbody>
-            </table>
+              </TBody>
+            </Table>
           </div>
         )}
       </CardContent>
@@ -661,9 +662,9 @@ export function ListePaie({ semaine, simulation = false }: { semaine: string; si
   return (
     <div className="space-y-4" data-testid="liste-paie">
       {simulation && (
-        <p className="rounded-md border border-info/40 bg-info/8 px-3 py-2 text-sm font-medium" data-testid="paie-simulation">
-          {t("paie.liste.simulationBandeau")}
-        </p>
+        <Alert variant="info" data-testid="paie-simulation">
+          <AlertTitle>{t("paie.liste.simulationBandeau")}</AlertTitle>
+        </Alert>
       )}
       {!simulation && <PaieAuto semaine={semaine} />}
       {/* Prompt 26 : la paie du lundi, simulée (rien n'est payé). */}
@@ -715,7 +716,7 @@ export function ListePaie({ semaine, simulation = false }: { semaine: string; si
       {!simulation && <ContratsATerminer lundi={semaine} />}
 
       {liste.isLoading && <BarreChargement actif />}
-      {liste.error && <p className="text-sm text-destructive">{(liste.error as Error).message}</p>}
+      <ErreurChargement erreur={liste.error} />
       {liste.data && lignes.length === 0 && <p className="text-sm text-muted-foreground">{t("paie.liste.vide")}</p>}
       {liste.data && lignes.length > 0 && visibles.length === 0 && (
         <p className="text-sm text-muted-foreground">{t("paie.liste.toutFait")}</p>

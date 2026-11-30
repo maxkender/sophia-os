@@ -6,6 +6,7 @@ import { useQuery } from "@tanstack/react-query";
 import * as React from "react";
 
 import { Input } from "@/components/ui/input";
+import { ErreurChargement } from "@/components/ui/etats";
 import { BadgePlateforme } from "@/features/ruul/BadgePlateforme";
 import { supabase } from "@/lib/supabase/client";
 import { cn } from "@/lib/utils";
@@ -69,7 +70,7 @@ export function DetailPaie() {
           <input type="checkbox" checked={tous} onChange={(e) => setTous(e.target.checked)} /> Tous les posteurs
         </label>
       </div>
-      {q.error && <p className="mt-2 text-sm text-destructive">{(q.error as Error).message}</p>}
+      <ErreurChargement erreur={q.error} />
       <ul className="mt-2 divide-y text-sm">
         {lignes.map((l) => (
           <li key={l.poster_id} className={cn("flex flex-wrap items-baseline justify-between gap-2 py-1.5", l.au_dessus_plafond && "text-destructive")}>

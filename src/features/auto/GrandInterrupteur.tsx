@@ -4,6 +4,7 @@ import { OctagonX, Play } from "lucide-react";
 
 import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
+import { ErreurChargement } from "@/components/ui/etats";
 import { useAuth } from "@/features/auth/AuthContext";
 import { cn } from "@/lib/utils";
 
@@ -46,7 +47,7 @@ export function GrandInterrupteur() {
               : t("auto.pause.inactif")}
           </p>
           {!admin && <p className="text-xs text-muted-foreground">{t("reglagesOs.adminSeulement")}</p>}
-          {changer.error ? <p className="text-sm text-destructive">{(changer.error as Error).message}</p> : null}
+          <ErreurChargement erreur={changer.error} />
         </div>
         {admin && (
           <Button variant={actif ? "outline" : "destructive"} disabled={changer.isPending || etat.isPending} onClick={basculer}>

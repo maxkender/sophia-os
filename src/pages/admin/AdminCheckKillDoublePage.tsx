@@ -13,6 +13,9 @@ import { Card, CardAction, CardContent, CardDescription, CardHeader, CardTitle, 
 import { Input } from "@/components/ui/input";
 import { MICRO_LABEL } from "@/components/ui/micro-label";
 import { StatGroup, StatTile } from "@/components/ui/stat";
+import { Chargement } from "@/components/ui/etats";
+import { Table, TBody, TCell, TH, THead, TRow } from "@/components/ui/tableau";
+import { Segments } from "@/components/ui/segments";
 import {
   type ActionCkd,
   annulerCkd,
@@ -116,8 +119,6 @@ const selectClass =
   "h-8 max-w-full rounded-md border border-input bg-background px-2 text-sm shadow-sm focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-ring disabled:opacity-60";
 
 /** Les tableaux de la page Allocation : en-têtes en petites capitales, lignes fines. */
-const TH = "pb-2 pr-4 text-left text-[11px] font-medium uppercase tracking-wide text-muted-foreground last:pr-0";
-const TD = "py-2 pr-4 align-top last:pr-0";
 const LIGNE = "border-b border-border/40";
 
 /** La pastille de chaque action. La couleur dit le sens (kill, doubler…), le texte reste neutre. */
@@ -232,20 +233,12 @@ export function AdminCheckKillDoublePage() {
         alerte={["samedi"]}
       />
 
-      <div className="flex gap-2" role="tablist" aria-label="Plateforme" data-testid="plateforme-decisions">
-        {(["upwork", "ruul"] as const).map((p) => (
-          <Button
-            key={p}
-            size="sm"
-            role="tab"
-            aria-selected={plateforme === p}
-            variant={plateforme === p ? "default" : "outline"}
-            onClick={() => setPlateforme(p)}
-          >
-            {p === "upwork" ? "Upwork" : "Ruul"}
-          </Button>
-        ))}
-      </div>
+      <Segments
+        libelle="Plateforme"
+        options={[{ cle: "upwork", contenu: "Upwork" }, { cle: "ruul", contenu: "Ruul" }]}
+        actif={plateforme}
+        onChange={setPlateforme}
+      />
 
       {/* 16/11 : le samedi de la semaine passée pas validé (kills en brouillon) : à valider ici. */}
       <RattrapageSamedi />
@@ -488,12 +481,12 @@ function VueControles({ type, cohorte }: { type: TypeControle; cohorte?: FiltreC
       {/* La grille « To recruit » est partie dans Recruiting (28 oct., partie D). */}
 
       {controles.isPending ? (
-        <p className="text-sm text-muted-foreground">{t("common.loading")}</p>
+        <Chargement />
       ) : !controle ? (
         <EmptyState title={t(cohorte ? `ckd.cohorte.focus.pasDeControle.${type}` : `ckd.aucunControle.${type}`)} />
       ) : liste.length === 0 ? (
         propositions.isPending ? (
-          <p className="text-sm text-muted-foreground">{t("common.loading")}</p>
+          <Chargement />
         ) : (
           <EmptyState title={t(cohorte ? `ckd.cohorte.focus.vide.${type}` : `ckd.vide.${type}`)} />
         )
@@ -505,7 +498,7 @@ function VueControles({ type, cohorte }: { type: TypeControle; cohorte?: FiltreC
             return (
               <Card key={g.hmId ?? "sans-hm"} data-testid={`groupe-hm-${g.hmId ?? "aucun"}`}>
                 <CardHeader>
-                  <CardTitle className="text-base">{hm ? nomPersonne(hm) : t("ckd.sansHm")}</CardTitle>
+                  <CardTitle>{hm ? nomPersonne(hm) : t("ckd.sansHm")}</CardTitle>
                   <CardDescription>
                     {[hm?.zone_recrutement, t("ckd.comptes", { count: g.propositions.length })].filter(Boolean).join(" · ")}
                   </CardDescription>
@@ -649,48 +642,48 @@ function CarteManques({
   return (
     <Card data-testid="carte-manques">
       <CardHeader>
-        <CardTitle className="flex items-center gap-2 text-base">
+        <CardTitle className="flex items-center gap-2">
           {t("ckd.manques.titre", { n: lignes.length })}
           <Aide libelle={t("ckd.manques.titre", { n: lignes.length })}>{t("ckd.manques.aide")}</Aide>
         </CardTitle>
         <CardDescription>{t("ckd.aidesCourtes.manques")}</CardDescription>
       </CardHeader>
       <CardContent className="relative overflow-x-auto">
-        <table className="w-full border-collapse text-sm">
-          <thead>
-            <tr className="border-b">
-              <th className={TH}>{t("ckd.manques.compte")}</th>
-              <th className={TH}>{t("ckd.hm")}</th>
-              <th className={cn(TH, "text-right")}>{t("ckd.manques.publies")}</th>
-              <th className={cn(TH, "hidden w-32 sm:table-cell")}>
+        <Table>
+          <THead>
+            <TRow>
+              <TH>{t("ckd.manques.compte")}</TH>
+              <TH>{t("ckd.hm")}</TH>
+              <TH className={cn("text-right")}>{t("ckd.manques.publies")}</TH>
+              <TH className={cn("hidden w-32 sm:table-cell")}>
                 <span className="sr-only">{t("ckd.manques.publies")}</span>
-              </th>
-              <th className={TH}>{t("ckd.manques.jours")}</th>
-            </tr>
-          </thead>
-          <tbody>
+              </TH>
+              <TH>{t("ckd.manques.jours")}</TH>
+            </TRow>
+          </THead>
+          <TBody>
             {lignes.map((m) => (
-              <tr key={m.compte_id} className={LIGNE} data-testid={`manque-${m.handle}`}>
-                <td className={TD}>
+              <TRow key={m.compte_id} className={LIGNE} data-testid={`manque-${m.handle}`}>
+                <TCell className="align-top">
                   <HandleTiktok handle={m.handle} pays={m.pays} className="whitespace-nowrap font-normal" />
                   <Link to={`/admin/createurs/${m.compte_id}`} title={t("ckd.ficheCompte")} className="ml-1 text-xs text-muted-foreground underline-offset-2 hover:underline">
                     OS
                   </Link>
-                </td>
-                <td className={cn(TD, "whitespace-nowrap text-muted-foreground")}>
+                </TCell>
+                <TCell className={cn("align-top", "whitespace-nowrap text-muted-foreground")}>
                   {m.hm_id ? nomPersonne(parId.get(m.hm_id)) : t("ckd.sansHm")}
-                </td>
-                <td className={cn(TD, "text-right tabular-nums")}>
+                </TCell>
+                <TCell className={cn("align-top", "text-right tabular-nums")}>
                   {m.publies}/{m.prevus}
-                </td>
-                <td className={cn(TD, "hidden sm:table-cell")}>
+                </TCell>
+                <TCell className={cn("align-top", "hidden sm:table-cell")}>
                   <PartPubliee publies={m.publies} prevus={m.prevus} />
-                </td>
-                <td className={cn(TD, "text-xs text-muted-foreground")}>{m.jours.map((j) => date(j)).join(", ")}</td>
-              </tr>
+                </TCell>
+                <TCell className={cn("align-top", "text-xs text-muted-foreground")}>{m.jours.map((j) => date(j)).join(", ")}</TCell>
+              </TRow>
             ))}
-          </tbody>
-        </table>
+          </TBody>
+        </Table>
       </CardContent>
     </Card>
   );
@@ -857,7 +850,7 @@ function LigneProposition({
         {d.motifs.length > 0 && (
           <span className="ml-2 inline-flex flex-wrap gap-1 align-middle">
             {d.motifs.map((m) => (
-              <span key={m} className="rounded-full border px-1.5 py-px text-[11px] text-muted-foreground">
+              <span key={m} className="rounded-full border px-1.5 py-px text-xs text-muted-foreground">
                 {t(`ckd.motifs.${m}`)}
               </span>
             ))}
@@ -1202,7 +1195,7 @@ function PanneauNudge({ handle, perso }: { handle: string | null | undefined; pe
         <p className="font-medium">{t("ckd.texteNudge.titre")}</p>
         <p className="text-muted-foreground">{t("ckd.texteNudge.aide")}</p>
         {perso.apercuPopup.isLoading ? (
-          <p className="text-muted-foreground">{t("common.loading")}</p>
+          <Chargement />
         ) : perso.apercuPopup.error ? (
           <p role="alert" className="text-destructive">
             {t("ckd.texteNudge.erreur", { erreur: messageErreur(perso.apercuPopup.error) })}
@@ -1313,30 +1306,30 @@ function VueHistorique() {
       </CardHeader>
       <CardContent className="space-y-6">
         {historique.isPending ? (
-          <p className="text-sm text-muted-foreground">{t("common.loading")}</p>
+          <Chargement />
         ) : lignes.length === 0 ? (
           <EmptyState title={t("ckd.historique.vide")} />
         ) : (
           <>
             <ResumeHistorique resume={resume} filtre={filtre} onFiltre={setFiltre} />
             <div className="relative overflow-x-auto">
-              <table className="w-full border-collapse text-sm">
-                <thead>
-                  <tr className="border-b">
-                    <th className={TH}>{t("ckd.historique.colonnes.decision")}</th>
-                    <th className={TH}>{t("ckd.historique.colonnes.compte")}</th>
-                    <th className={TH}>{t("ckd.historique.colonnes.avant")}</th>
-                    <th className={TH}>{t("ckd.historique.colonnes.apres")}</th>
-                    <th className={TH}>{t("ckd.historique.colonnes.nouveau")}</th>
-                    <th className={TH}>{t("ckd.historique.colonnes.tendance")}</th>
-                  </tr>
-                </thead>
-                <tbody>
+              <Table>
+                <THead>
+                  <TRow>
+                    <TH>{t("ckd.historique.colonnes.decision")}</TH>
+                    <TH>{t("ckd.historique.colonnes.compte")}</TH>
+                    <TH>{t("ckd.historique.colonnes.avant")}</TH>
+                    <TH>{t("ckd.historique.colonnes.apres")}</TH>
+                    <TH>{t("ckd.historique.colonnes.nouveau")}</TH>
+                    <TH>{t("ckd.historique.colonnes.tendance")}</TH>
+                  </TRow>
+                </THead>
+                <TBody>
                   {visibles.map((h) => (
                     <LigneHistorique key={h.id} h={h} poster={parId.get(h.poster_id)} decideur={h.decision_par ? parId.get(h.decision_par) : undefined} />
                   ))}
-                </tbody>
-              </table>
+                </TBody>
+              </Table>
             </div>
           </>
         )}
@@ -1361,27 +1354,27 @@ function ResumeHistorique({
   const { t } = useTranslation();
   return (
     <div className="relative overflow-x-auto">
-      <table className="w-full border-collapse text-sm" data-testid="resume-historique">
-        <thead>
-          <tr className="border-b">
-            <th className={TH}>{t("ckd.resume.decision")}</th>
-            <th className={cn(TH, "text-right")}>{t("ckd.resume.total")}</th>
-            <th className={cn(TH, "text-right")}>{t("ckd.resume.suivies")}</th>
-            <th className={cn(TH, "w-1/2")}>{t("ckd.resume.apres")}</th>
-          </tr>
-        </thead>
-        <tbody>
+      <Table data-testid="resume-historique">
+        <THead>
+          <TRow>
+            <TH>{t("ckd.resume.decision")}</TH>
+            <TH className={cn("text-right")}>{t("ckd.resume.total")}</TH>
+            <TH className={cn("text-right")}>{t("ckd.resume.suivies")}</TH>
+            <TH className={cn("w-1/2")}>{t("ckd.resume.apres")}</TH>
+          </TRow>
+        </THead>
+        <TBody>
           {resume.map((r) => (
-            <tr
+            <TRow
               key={r.decision}
               title={t("ckd.resume.filtrer")}
               className={cn(LIGNE, "cursor-pointer hover:bg-muted/50", filtre === r.decision && "bg-muted/60")}
               onClick={() => onFiltre(filtre === r.decision ? "" : r.decision)}
             >
-              <td className={cn(TD, "font-medium")}>{t(`ckd.decisions.${r.decision}`)}</td>
-              <td className={cn(TD, "text-right tabular-nums")}>{r.total}</td>
-              <td className={cn(TD, "text-right tabular-nums")}>{r.complets}</td>
-              <td className={TD}>
+              <TCell className={cn("align-top", "font-medium")}>{t(`ckd.decisions.${r.decision}`)}</TCell>
+              <TCell className={cn("align-top", "text-right tabular-nums")}>{r.total}</TCell>
+              <TCell className={cn("align-top", "text-right tabular-nums")}>{r.complets}</TCell>
+              <TCell className="align-top">
                 {r.complets === 0 ? (
                   <span className="text-muted-foreground">—</span>
                 ) : (
@@ -1402,11 +1395,11 @@ function ResumeHistorique({
                     <span className="text-xs text-muted-foreground">{t("ckd.resume.tendances", { ...r })}</span>
                   </div>
                 )}
-              </td>
-            </tr>
+              </TCell>
+            </TRow>
           ))}
-        </tbody>
-      </table>
+        </TBody>
+      </Table>
     </div>
   );
 }
@@ -1429,15 +1422,15 @@ function LigneHistorique({ h, poster, decideur }: { h: HistoriqueCkd; poster?: P
   const tend = tendanceDecision(h);
   const pasCommence = !h.apres && !h.apres_nouveau && !h.arrete_at;
   return (
-    <tr className={cn(LIGNE, "text-xs")} data-testid={`historique-${h.handle}`}>
-      <td className={TD}>
+    <TRow className={cn(LIGNE, "text-xs")} data-testid={`historique-${h.handle}`}>
+      <TCell className="align-top">
         <span className="text-sm font-medium">{t(`ckd.decisions.${h.decision}`)}</span>
         <div className="mt-0.5 whitespace-nowrap text-muted-foreground">
           {t("ckd.historique.decide", { date: date(h.decision_at ?? h.jour), nom: nomPersonne(decideur) || "?" })}
         </div>
         {h.note && <div className="text-muted-foreground italic">{h.note}</div>}
-      </td>
-      <td className={TD}>
+      </TCell>
+      <TCell className="align-top">
         <HandleTiktok handle={h.handle} pays={h.pays} className="whitespace-nowrap text-sm font-normal" />
         <Link to={`/admin/createurs/${h.compte_id}`} title={t("ckd.ficheCompte")} className="ml-1 text-xs text-muted-foreground underline-offset-2 hover:underline">
           OS
@@ -1445,14 +1438,14 @@ function LigneHistorique({ h, poster, decideur }: { h: HistoriqueCkd; poster?: P
         <div className="text-muted-foreground">
           {[nomPersonne(poster), t(`ckd.reglesCourtes.${h.regle}`)].filter(Boolean).join(" · ")}
         </div>
-      </td>
-      <td className={TD}>
+      </TCell>
+      <TCell className="align-top">
         <Chiffres c={h.avant} />
         {h.mediane_ref !== null && (
           <div className="text-muted-foreground">{t("ckd.historique.reference", { n: h.mediane_ref.toLocaleString() })}</div>
         )}
-      </td>
-      <td className={TD}>
+      </TCell>
+      <TCell className="align-top">
         {h.arrete_at ? (
           <span className="text-muted-foreground">{t("ckd.historique.arrete", { date: date(h.arrete_at) })}</span>
         ) : pasCommence ? (
@@ -1463,8 +1456,8 @@ function LigneHistorique({ h, poster, decideur }: { h: HistoriqueCkd; poster?: P
         {!pasCommence && !h.complet && (
           <div className="text-muted-foreground">{t("ckd.historique.enCours", { date: date(h.au) })}</div>
         )}
-      </td>
-      <td className={TD}>
+      </TCell>
+      <TCell className="align-top">
         {h.nouveau_compte_id ? (
           <>
             <Link to={`/admin/createurs/${h.nouveau_compte_id}`} className="underline-offset-2 hover:underline">
@@ -1479,8 +1472,8 @@ function LigneHistorique({ h, poster, decideur }: { h: HistoriqueCkd; poster?: P
         ) : (
           <span className="text-muted-foreground">—</span>
         )}
-      </td>
-      <td className={TD}>
+      </TCell>
+      <TCell className="align-top">
         {tend ? (
           <span
             className={cn(
@@ -1496,8 +1489,8 @@ function LigneHistorique({ h, poster, decideur }: { h: HistoriqueCkd; poster?: P
         ) : (
           <span className="text-muted-foreground">—</span>
         )}
-      </td>
-    </tr>
+      </TCell>
+    </TRow>
   );
 }
 
@@ -1523,7 +1516,7 @@ function VueReglages() {
       </p>
     );
   }
-  if (!reglages.data) return <p className="text-sm text-muted-foreground">{t("common.loading")}</p>;
+  if (!reglages.data) return <Chargement />;
 
   return (
     <div className="space-y-8" data-testid="vue-reglages">
@@ -1550,7 +1543,7 @@ function VueReglages() {
 function EnTeteReglage({ titre, aide, resume }: { titre: string; aide?: string; resume?: string }) {
   return (
     <CardHeader>
-      <CardTitle className="flex items-center gap-2 text-base">
+      <CardTitle className="flex items-center gap-2">
         {titre}
         {aide && <Aide libelle={titre}>{aide}</Aide>}
       </CardTitle>
@@ -1637,7 +1630,7 @@ function CelluleReglage({
             if (!regler.isPending) setEdition(false);
           }}
         />
-        {erreur && <p className="text-[11px] text-destructive">{erreur}</p>}
+        {erreur && <p className="text-xs text-destructive">{erreur}</p>}
       </div>
     );
   }
@@ -1684,32 +1677,32 @@ function CartePays({ reglages, pays }: { reglages: ReglageCkd[]; pays: string[] 
     <Card>
       <EnTeteReglage titre={t("ckd.parPays")} aide={t("ckd.parPaysAide")} resume={t("ckd.aidesCourtes.parPays")} />
       <CardContent className="relative overflow-x-auto">
-        <table className="w-full border-collapse text-sm">
-          <thead>
-            <tr className="border-b">
-              <th className={TH}>{t("ckd.pays")}</th>
+        <Table>
+          <THead>
+            <TRow>
+              <TH>{t("ckd.pays")}</TH>
               {colonnes.map((r) => (
-                <th key={r.cle} className={cn(TH, "align-bottom")} title={t(`ckd.reglages.${r.cle}`)}>
+                <TH key={r.cle} className={cn("align-bottom")} title={t(`ckd.reglages.${r.cle}`)}>
                   {t(`ckd.reglagesCourts.${r.cle}`)}
-                </th>
+                </TH>
               ))}
-            </tr>
-          </thead>
-          <tbody>
+            </TRow>
+          </THead>
+          <TBody>
             {pays.map((code) => (
-              <tr key={code} className={LIGNE}>
-                <td className={cn(TD, "whitespace-nowrap")}>
+              <TRow key={code} className={LIGNE}>
+                <TCell className={cn("align-top", "whitespace-nowrap")}>
                   {drapeauPays(code)} {code}
-                </td>
+                </TCell>
                 {colonnes.map((r) => (
-                  <td key={r.cle} className="py-1 pr-4 last:pr-0">
+                  <TCell key={r.cle}>
                     <CelluleReglage def={r} reglages={reglages} pays={code} labelId={null} />
-                  </td>
+                  </TCell>
                 ))}
-              </tr>
+              </TRow>
             ))}
-          </tbody>
-        </table>
+          </TBody>
+        </Table>
       </CardContent>
     </Card>
   );
@@ -1750,30 +1743,30 @@ function CarteExceptions({ reglages, labels, pays }: { reglages: ReglageCkd[]; l
           <p className="text-sm text-muted-foreground">{t("ckd.aucuneException")}</p>
         ) : (
           <div className="relative overflow-x-auto">
-            <table className="w-full border-collapse text-sm">
-              <thead>
-                <tr className="border-b">
-                  <th className={TH}>{t("ckd.colonnesExceptions.label")}</th>
-                  <th className={TH}>{t("ckd.colonnesExceptions.pays")}</th>
-                  <th className={TH}>{t("ckd.colonnesExceptions.reglage")}</th>
-                  <th className={cn(TH, "text-right")}>{t("ckd.colonnesExceptions.valeur")}</th>
-                  <th className={TH}>
+            <Table>
+              <THead>
+                <TRow>
+                  <TH>{t("ckd.colonnesExceptions.label")}</TH>
+                  <TH>{t("ckd.colonnesExceptions.pays")}</TH>
+                  <TH>{t("ckd.colonnesExceptions.reglage")}</TH>
+                  <TH className={cn("text-right")}>{t("ckd.colonnesExceptions.valeur")}</TH>
+                  <TH>
                     <span className="sr-only">{t("common.delete")}</span>
-                  </th>
-                </tr>
-              </thead>
-              <tbody>
+                  </TH>
+                </TRow>
+              </THead>
+              <TBody>
                 {exceptions.map((r) => {
                   const def = defReglage(r.cle);
                   return (
-                    <tr key={r.id} className={LIGNE}>
-                      <td className={cn(TD, "font-mono")}>{labelParId.get(r.label_id ?? "")?.nom ?? r.label_id}</td>
-                      <td className={cn(TD, "whitespace-nowrap")}>{r.pays ? `${drapeauPays(r.pays)} ${r.pays}` : t("ckd.tousPays")}</td>
-                      <td className={cn(TD, "text-muted-foreground")}>{t(`ckd.reglages.${r.cle}`)}</td>
-                      <td className={cn(TD, "text-right font-semibold tabular-nums")}>
+                    <TRow key={r.id} className={LIGNE}>
+                      <TCell className={cn("align-top", "font-mono")}>{labelParId.get(r.label_id ?? "")?.nom ?? r.label_id}</TCell>
+                      <TCell className={cn("align-top", "whitespace-nowrap")}>{r.pays ? `${drapeauPays(r.pays)} ${r.pays}` : t("ckd.tousPays")}</TCell>
+                      <TCell className={cn("align-top", "text-muted-foreground")}>{t(`ckd.reglages.${r.cle}`)}</TCell>
+                      <TCell className={cn("align-top", "text-right font-semibold tabular-nums")}>
                         {formaterValeur(def, r.valeur, t("ckd.oui"), t("ckd.non"))}
-                      </td>
-                      <td className="py-1 text-right">
+                      </TCell>
+                      <TCell className="text-right">
                         <Button
                           size="xs"
                           variant="ghost"
@@ -1781,12 +1774,12 @@ function CarteExceptions({ reglages, labels, pays }: { reglages: ReglageCkd[]; l
                         >
                           {t("common.delete")}
                         </Button>
-                      </td>
-                    </tr>
+                      </TCell>
+                    </TRow>
                   );
                 })}
-              </tbody>
-            </table>
+              </TBody>
+            </Table>
           </div>
         )}
         <div className="flex flex-wrap items-end gap-2">
@@ -1838,36 +1831,36 @@ function CartePartBons() {
     <Card>
       <EnTeteReglage titre={t("ckd.partBons")} aide={t("ckd.partBonsAide")} resume={t("ckd.aidesCourtes.partBons")} />
       <CardContent className="relative overflow-x-auto">
-        <table className="w-full border-collapse text-sm">
-          <thead>
-            <tr className="border-b">
-              <th className={TH}>{t("ckd.pays")}</th>
-              <th className={cn(TH, "text-right")}>{t("ckd.seuilBon")}</th>
-              <th className={cn(TH, "text-right")}>{t("ckd.posts")}</th>
-              <th className={cn(TH, "text-right")}>{t("ckd.auDessus")}</th>
-              <th className={cn(TH, "hidden w-32 sm:table-cell")}>
+        <Table>
+          <THead>
+            <TRow>
+              <TH>{t("ckd.pays")}</TH>
+              <TH className={cn("text-right")}>{t("ckd.seuilBon")}</TH>
+              <TH className={cn("text-right")}>{t("ckd.posts")}</TH>
+              <TH className={cn("text-right")}>{t("ckd.auDessus")}</TH>
+              <TH className={cn("hidden w-32 sm:table-cell")}>
                 <span className="sr-only">{t("ckd.auDessus")}</span>
-              </th>
-              <th className={cn(TH, "text-right")}>{t("ckd.medianePays")}</th>
-            </tr>
-          </thead>
-          <tbody>
+              </TH>
+              <TH className={cn("text-right")}>{t("ckd.medianePays")}</TH>
+            </TRow>
+          </THead>
+          <TBody>
             {lignes.map((l) => {
               const pct = pourcentage(l.au_dessus, l.posts);
               const horsCible = pct < 3 || pct > 12;
               return (
-                <tr key={l.pays} className={LIGNE}>
-                  <td className={cn(TD, "whitespace-nowrap")}>
+                <TRow key={l.pays} className={LIGNE}>
+                  <TCell className={cn("align-top", "whitespace-nowrap")}>
                     {drapeauPays(l.pays)} {nomPaysIso(l.pays)}
-                  </td>
-                  <td className={cn(TD, "whitespace-nowrap text-right tabular-nums")}>
+                  </TCell>
+                  <TCell className={cn("align-top", "whitespace-nowrap text-right tabular-nums")}>
                     {l.seuil.toLocaleString()} <span className="text-xs text-muted-foreground">({t(`ckd.sources.${l.source}`)})</span>
-                  </td>
-                  <td className={cn(TD, "text-right tabular-nums")}>{l.posts.toLocaleString()}</td>
-                  <td className={cn(TD, "whitespace-nowrap text-right tabular-nums", horsCible && "font-semibold text-warning-foreground")}>
+                  </TCell>
+                  <TCell className={cn("align-top", "text-right tabular-nums")}>{l.posts.toLocaleString()}</TCell>
+                  <TCell className={cn("align-top", "whitespace-nowrap text-right tabular-nums", horsCible && "font-semibold text-warning-foreground")}>
                     {pct.toLocaleString()} %
-                  </td>
-                  <td className={cn(TD, "hidden sm:table-cell")}>
+                  </TCell>
+                  <TCell className={cn("align-top", "hidden sm:table-cell")}>
                     {/* La cible : entre 3 et 12 % des posts au-dessus du seuil ; l'échelle s'arrête à 20 %. */}
                     <div className="relative mt-1.5 h-2 w-full rounded-[3px] bg-muted" aria-hidden>
                       <div className="absolute inset-y-0 bg-foreground/10" style={{ left: "15%", width: "45%" }} />
@@ -1876,13 +1869,13 @@ function CartePartBons() {
                         style={{ width: `${Math.min(100, (100 * pct) / 20)}%` }}
                       />
                     </div>
-                  </td>
-                  <td className={cn(TD, "text-right tabular-nums")}>{(l.mediane ?? 0).toLocaleString()}</td>
-                </tr>
+                  </TCell>
+                  <TCell className={cn("align-top", "text-right tabular-nums")}>{(l.mediane ?? 0).toLocaleString()}</TCell>
+                </TRow>
               );
             })}
-          </tbody>
-        </table>
+          </TBody>
+        </Table>
       </CardContent>
     </Card>
   );
@@ -1899,11 +1892,11 @@ function LigneSlack({ hm }: { hm: HmCkd }) {
   const valide = texte.trim() === "" || /^[UW][A-Z0-9]{6,}$/.test(texte.trim());
   const change = texte.trim() !== (hm.slack_user_id ?? "");
   return (
-    <tr className={LIGNE}>
-      <td className={cn(TD, "whitespace-nowrap")}>{hm.nom}</td>
-      <td className={cn(TD, "text-muted-foreground")}>{hm.zone ?? "—"}</td>
-      <td className={cn(TD, "text-right tabular-nums")}>{hm.posters}</td>
-      <td className="py-1.5">
+    <TRow className={LIGNE}>
+      <TCell className={cn("align-top", "whitespace-nowrap")}>{hm.nom}</TCell>
+      <TCell className={cn("align-top", "text-muted-foreground")}>{hm.zone ?? "—"}</TCell>
+      <TCell className={cn("align-top", "text-right tabular-nums")}>{hm.posters}</TCell>
+      <TCell>
         <div className="flex items-center gap-2">
           <Input
             className={cn("h-7 w-36 font-mono text-xs", !valide && "border-destructive")}
@@ -1920,8 +1913,8 @@ function LigneSlack({ hm }: { hm: HmCkd }) {
           {!hm.slack_user_id && !change && <Badge variant="warning">{t("ckd.slackManquant")}</Badge>}
           {enregistrer.error && <span className="text-xs text-destructive">{messageErreur(enregistrer.error)}</span>}
         </div>
-      </td>
-    </tr>
+      </TCell>
+    </TRow>
   );
 }
 
@@ -1946,7 +1939,7 @@ function CarteCanalSlack() {
       <CardContent className="space-y-2 text-sm">
         <div className="flex flex-wrap items-center gap-2">
           <Input
-            className="h-8 w-48 font-mono text-xs"
+            className="h-8 w-full font-mono text-xs sm:w-48"
             aria-label={t("ckd.canalSlack")}
             value={valeur}
             onChange={(e) => setSaisie(e.target.value.toUpperCase())}
@@ -2050,21 +2043,21 @@ function CarteSlack() {
       <EnTeteReglage titre={t("ckd.slackHms")} aide={t("ckd.slackHmsAide")} resume={t("ckd.aidesCourtes.slackHms")} />
       <CardContent className="relative overflow-x-auto">
         {hms.error && <p className="text-xs text-destructive">{messageErreur(hms.error)}</p>}
-        <table className="w-full border-collapse text-sm">
-          <thead>
-            <tr className="border-b">
-              <th className={TH}>{t("ckd.hm")}</th>
-              <th className={TH}>{t("ckd.zone")}</th>
-              <th className={cn(TH, "text-right")}>{t("ckd.posters")}</th>
-              <th className={TH}>{t("ckd.idSlack")}</th>
-            </tr>
-          </thead>
-          <tbody>
+        <Table>
+          <THead>
+            <TRow>
+              <TH>{t("ckd.hm")}</TH>
+              <TH>{t("ckd.zone")}</TH>
+              <TH className={cn("text-right")}>{t("ckd.posters")}</TH>
+              <TH>{t("ckd.idSlack")}</TH>
+            </TRow>
+          </THead>
+          <TBody>
             {lignes.map((h) => (
               <LigneSlack key={`${h.profile_id}-${h.slack_user_id ?? ""}`} hm={h} />
             ))}
-          </tbody>
-        </table>
+          </TBody>
+        </Table>
       </CardContent>
     </Card>
   );
@@ -2093,38 +2086,38 @@ function CarteJournal({ labels }: { labels: LabelCkd[] }) {
         {lignes.length === 0 ? (
           <p className="text-sm text-muted-foreground">{t("ckd.journalVide")}</p>
         ) : (
-          <table className="w-full border-collapse text-sm">
-            <thead>
-              <tr className="border-b">
-                <th className={TH}>{t("ckd.colonnesJournal.quand")}</th>
-                <th className={TH}>{t("ckd.colonnesJournal.par")}</th>
-                <th className={TH}>{t("ckd.colonnesJournal.reglage")}</th>
-                <th className={TH}>{t("ckd.colonnesJournal.niveau")}</th>
-                <th className={TH}>{t("ckd.colonnesJournal.changement")}</th>
-              </tr>
-            </thead>
-            <tbody>
+          <Table>
+            <THead>
+              <TRow>
+                <TH>{t("ckd.colonnesJournal.quand")}</TH>
+                <TH>{t("ckd.colonnesJournal.par")}</TH>
+                <TH>{t("ckd.colonnesJournal.reglage")}</TH>
+                <TH>{t("ckd.colonnesJournal.niveau")}</TH>
+                <TH>{t("ckd.colonnesJournal.changement")}</TH>
+              </TRow>
+            </THead>
+            <TBody>
               {lignes.map((j) => {
                 const def = defReglage(j.cle);
                 const niveau =
                   [j.pays, j.label_id ? labelParId.get(j.label_id) : null].filter(Boolean).join(" × ") || t("ckd.niveauDefaut");
                 return (
-                  <tr key={j.id} className={cn(LIGNE, "text-xs")}>
-                    <td className={cn(TD, "whitespace-nowrap tabular-nums text-muted-foreground")}>
+                  <TRow key={j.id} className={cn(LIGNE, "text-xs")}>
+                    <TCell className={cn("align-top", "whitespace-nowrap tabular-nums text-muted-foreground")}>
                       {date(j.at, { day: "2-digit", month: "2-digit", hour: "2-digit", minute: "2-digit" })}
-                    </td>
-                    <td className={cn(TD, "whitespace-nowrap")}>{j.par ? nom.get(j.par) ?? "" : t("ckd.systeme")}</td>
-                    <td className={TD}>{t(`ckd.reglages.${j.cle}`)}</td>
-                    <td className={cn(TD, "whitespace-nowrap text-muted-foreground")}>{niveau}</td>
-                    <td className={cn(TD, "whitespace-nowrap tabular-nums")}>
+                    </TCell>
+                    <TCell className={cn("align-top", "whitespace-nowrap")}>{j.par ? nom.get(j.par) ?? "" : t("ckd.systeme")}</TCell>
+                    <TCell className="align-top">{t(`ckd.reglages.${j.cle}`)}</TCell>
+                    <TCell className={cn("align-top", "whitespace-nowrap text-muted-foreground")}>{niveau}</TCell>
+                    <TCell className={cn("align-top", "whitespace-nowrap tabular-nums")}>
                       {formaterValeur(def, j.ancienne, t("ckd.oui"), t("ckd.non"))} →{" "}
                       <span className="font-semibold">{formaterValeur(def, j.nouvelle, t("ckd.oui"), t("ckd.non"))}</span>
-                    </td>
-                  </tr>
+                    </TCell>
+                  </TRow>
                 );
               })}
-            </tbody>
-          </table>
+            </TBody>
+          </Table>
         )}
       </CardContent>
     </Card>

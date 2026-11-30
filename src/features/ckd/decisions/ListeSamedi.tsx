@@ -6,6 +6,12 @@ import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
 import { Input } from "@/components/ui/input";
+import { Chargement, ErreurChargement } from "@/components/ui/etats";
+import { Table, TBody, TCell, TH, THead, TRow } from "@/components/ui/tableau";
+import { Alert, AlertDescription, AlertTitle } from "@/components/ui/alert";
+import { localeDate } from "@/locales/localeDate";
+import { OngletsAuto } from "@/features/auto/OngletsAuto";
+import { TriangleAlert } from "lucide-react";
 import { useAuth } from "@/features/auth/AuthContext";
 import { deciderCkd, recreerShadowban } from "@/features/ckd/api";
 import { arreterRecrueSamedi } from "@/features/cohortes/api";
@@ -78,12 +84,15 @@ import {
   ordreStatut,
   semaineCommencee,
 } from "./statutCompte";
-import { BarreFiltres, CelluleCompte, CellulesJours, CelluleVues, Choix, EnTetesJours, TD, TH } from "./TableauComptes";
+import { BarreFiltres, CelluleCompte, CellulesJours, CelluleVues, Choix, EnTetesJours, TD } from "./TableauComptes";
 import { useFicheSamedi } from "./useFicheSamedi";
 import { BadgePosteur } from "@/features/ruul/BadgePlateforme";
 import { plateformeDe, useIdsRuul, usePlateformeDecisions } from "@/features/ruul/canal";
 import { InfosCarteRuul } from "./InfosCarteRuul";
 import { choixRuulImpose, lireCartesRuul } from "./ruulDecisions";
+
+// 30/11 (nettoyage /admin/auto, étape 3) : tableau dense ; les petites lignes sous un compte
+// restent en text-[11px] (text-xs les ferait passer à la ligne). Ailleurs, text-xs.
 
 const CHOIX: readonly ChoixSamedi[] = ["kill", "kill_np", "double", "keep", "repondre"];
 // Lundi 2/11 : le samedi ne reporte plus personne (les reports se décident le dimanche soir).
@@ -120,10 +129,11 @@ function RaisonSansPaieSaisie({ posterId, lundi, valeur, onChange }: { posterId:
   const fiche = useFicheSamedi(posterId, lundi, true);
   const p = "autoOnglets.decisions.liste.samedi.sansPaie";
   return (
-    <div className="space-y-1.5 rounded-md border border-destructive/40 bg-destructive/5 p-2 text-xs" data-testid="raison-sans-paie">
-      <p className="font-medium">{t(`${p}.enJeu`, { montant: fiche.data?.semaine?.montant ?? "…" })}</p>
+    <Alert variant="error" className="text-xs" data-testid="raison-sans-paie">
+      <AlertTitle>{t(`${p}.enJeu`, { montant: fiche.data?.semaine?.montant ?? "…" })}</AlertTitle>
+      <AlertDescription className="gap-1.5">
       <p className="text-destructive">{t(`${p}.avertissement`)}</p>
-      <div className="flex flex-wrap items-center gap-2">
+      <div className="flex flex-wrap items-center gap-2 text-foreground">
         <select
           className="h-8 rounded-md border bg-background px-2"
           aria-label={t(`${p}.raison`)}
@@ -136,7 +146,8 @@ function RaisonSansPaieSaisie({ posterId, lundi, valeur, onChange }: { posterId:
         <Input className="h-8 max-w-md" aria-label={t(`${p}.detail`)} placeholder={t(`${p}.detail`)} value={valeur.detail}
           onChange={(e) => onChange({ ...valeur, detail: e.target.value })} />
       </div>
-    </div>
+      </AlertDescription>
+    </Alert>
   );
 }
 
@@ -145,7 +156,7 @@ function CelluleReports({ r }: { r: ReportsPosteur | undefined }) {
   const { t } = useTranslation();
   if (!r) return <span className="text-xs text-muted-foreground">—</span>;
   const date = r.premiere_cohorte
-    ? new Intl.DateTimeFormat("en-GB", { day: "numeric", month: "short", timeZone: "UTC" }).format(new Date(`${r.premiere_cohorte}T12:00:00Z`))
+    ? new Intl.DateTimeFormat(localeDate(), { day: "numeric", month: "short", timeZone: "UTC" }).format(new Date(`${r.premiere_cohorte}T12:00:00Z`))
     : "—";
   return (
     <div className="max-w-48 space-y-0.5 text-xs" data-testid="reports" data-regle={r.regle ? "oui" : "non"}>
@@ -162,7 +173,7 @@ function CelluleReports({ r }: { r: ReportsPosteur | undefined }) {
 function BadgePreparee({ b }: { b: BrouillonSamedi }) {
   const { t } = useTranslation();
   const quand = b.maj_at
-    ? new Intl.DateTimeFormat("en-GB", { weekday: "short", day: "numeric", month: "short", timeZone: "Europe/Paris" }).format(new Date(b.maj_at))
+    ? new Intl.DateTimeFormat(localeDate(), { weekday: "short", day: "numeric", month: "short", timeZone: "Europe/Paris" }).format(new Date(b.maj_at))
     : "—";
   return (
     <div className="mt-1 max-w-64 space-y-0.5 text-xs" data-testid="decision-preparee">
@@ -528,8 +539,8 @@ export function ListeSamedi({ maintenant = new Date() }: { maintenant?: Date }) 
     const contratUrl = ex?.contrat_id ? `https://www.upwork.com/nx/wm/workroom/${ex.contrat_id}/overview` : null;
     return (
       <React.Fragment key={c.compte_id}>
-        <tr className={cn("border-b border-border/40", ev.statut === "rouge" && "bg-destructive/5")} data-compte={c.handle ?? c.compte_id}>
-          <td className={TD}>
+        <TRow className={cn("border-b border-border/40", ev.statut === "rouge" && "bg-destructive/5")} data-compte={c.handle ?? c.compte_id}>
+          <TCell className={TD}>
             <Choix
               valeur={autre ? "keep" : k}
               options={CHOIX}
@@ -556,8 +567,8 @@ export function ListeSamedi({ maintenant = new Date() }: { maintenant?: Date }) 
             {!prise && aVenir(c) && (
               <p className="mt-1 max-w-48 text-[11px] text-muted-foreground" data-testid="a-venir">{t("autoOnglets.decisions.liste.samedi.aVenir")}</p>
             )}
-          </td>
-          <td className={TD}>
+          </TCell>
+          <TCell className={TD}>
             <BadgePosteur posterId={c.poster_id} className="mr-1" />
             {demandeCompte(c) && !prise ? <BadgeDemande d={demandeCompte(c)!} /> : <StatutCompte e={ev} x={ex} />}
             {idsRuul.has(c.poster_id) && <InfosCarteRuul c={cartesRuul.data?.get(c.poster_id)} lundi={lundi} />}
@@ -569,7 +580,7 @@ export function ListeSamedi({ maintenant = new Date() }: { maintenant?: Date }) 
               <p className="mt-1 max-w-64 text-[11px] text-muted-foreground" data-testid="memoire-samedi">
                 {texteMemoire(memoire.data.get(c.poster_id)!)}
                 {alerteMemoire(memoire.data.get(c.poster_id), aujourdhui) && (
-                  <span className="block font-medium text-warning-foreground">⚠️ {alerteMemoire(memoire.data.get(c.poster_id), aujourdhui)!.texte}</span>
+                  <span className="flex items-center gap-1 font-medium text-warning-foreground"><TriangleAlert className="size-3.5 shrink-0" aria-hidden />{alerteMemoire(memoire.data.get(c.poster_id), aujourdhui)!.texte}</span>
                 )}
               </p>
             )}
@@ -584,7 +595,7 @@ export function ListeSamedi({ maintenant = new Date() }: { maintenant?: Date }) 
             {etats.data?.get(c.compte_id)?.kill_jeudi_at && (
               <p className="mt-1 max-w-56 text-[11px]" data-testid="kill-jeudi">
                 {t("autoOnglets.decisions.liste.handle.killJeudi", {
-                  date: new Intl.DateTimeFormat("en-GB", { day: "numeric", month: "short", timeZone: "Europe/Paris" }).format(new Date(etats.data.get(c.compte_id)!.kill_jeudi_at!)),
+                  date: new Intl.DateTimeFormat(localeDate(), { day: "numeric", month: "short", timeZone: "Europe/Paris" }).format(new Date(etats.data.get(c.compte_id)!.kill_jeudi_at!)),
                   phrase: etats.data.get(c.compte_id)!.kill_jeudi_phrase ?? "—",
                 })}
                 {postsDepuisJeudi(c) > 0 && (
@@ -592,11 +603,11 @@ export function ListeSamedi({ maintenant = new Date() }: { maintenant?: Date }) 
                 )}
               </p>
             )}
-          </td>
-          <td className={TD}>
+          </TCell>
+          <TCell className={TD}>
             <CelluleReports r={reportsDe(c.poster_id)} />
-          </td>
-          <td className={TD}>
+          </TCell>
+          <TCell className={TD}>
             <CelluleCompte c={c} />
             <BadgesPosteur e={ev} x={ex} />
             <LigneHandle compteId={c.compte_id} e={etats.data?.get(c.compte_id)} admin={admin} />
@@ -608,27 +619,27 @@ export function ListeSamedi({ maintenant = new Date() }: { maintenant?: Date }) 
             >
               {t(ouvert ? "autoOnglets.decisions.liste.samedi.fiche.masquer" : "autoOnglets.decisions.liste.samedi.fiche.voir")}
             </button>
-          </td>
+          </TCell>
           {ev.recrue ? (
             <CellulesEtapes x={ex} colonnes={jours.length + 1} />
           ) : (
             <>
               <CellulesJours c={c} aujourdhui={jusqu} onJour={(j) => setOuverts((v) => ({ ...v, [c.compte_id]: j }))} />
-              <td className={`${TD} text-right tabular-nums`}>{c.lien_total}/{attendusJusquIci(c)}</td>
+              <TCell className={`${TD} text-right tabular-nums`}>{c.lien_total}/{attendusJusquIci(c)}</TCell>
             </>
           )}
-          <td className={TD}>
+          <TCell className={TD}>
             <CelluleVues c={c} />
-          </td>
-          <td className={`${TD} text-xs`}>
+          </TCell>
+          <TCell className={`${TD} text-xs`}>
             {c.nudge_envoye_at ? <Badge variant="warning">{t("autoOnglets.decisions.liste.samedi.nudge")}</Badge> : <span className="text-muted-foreground">—</span>}
-          </td>
+          </TCell>
           <CelluleContexte c={contexte.data?.get(c.poster_id)} maintenant={maintenant} />
           <CelluleAway c={contexte.data?.get(c.poster_id)} />
-        </tr>
+        </TRow>
         {(np || ouvert) && (
-          <tr className="border-b border-border/40 bg-muted/20" data-fiche={c.handle ?? c.compte_id}>
-            <td className={TD} colSpan={nbCol}>
+          <TRow className="bg-muted/20" data-fiche={c.handle ?? c.compte_id}>
+            <TCell className={TD} colSpan={nbCol}>
               <div className="space-y-2">
                 {np && (
                   <RaisonSansPaieSaisie
@@ -643,28 +654,28 @@ export function ListeSamedi({ maintenant = new Date() }: { maintenant?: Date }) 
                 )}
                 {ouvert && <FicheSamedi posterId={c.poster_id} lundi={lundi} jour={typeof ouvert === "string" ? ouvert : null} />}
               </div>
-            </td>
-          </tr>
+            </TCell>
+          </TRow>
         )}
       </React.Fragment>
     );
   };
 
   const entetes = (
-    <thead>
-      <tr className="border-b">
-        <th className={TH}>{t("autoOnglets.decisions.liste.colonnes.choix")}</th>
-        <th className={TH}>{t("autoOnglets.decisions.liste.colonnes.statut")}</th>
-        <th className={TH}>{t("autoOnglets.decisions.liste.samedi.reports.titre")}</th>
-        <th className={TH}>{t("autoOnglets.decisions.liste.colonnes.compte")}</th>
+    <THead>
+      <TRow>
+        <TH>{t("autoOnglets.decisions.liste.colonnes.choix")}</TH>
+        <TH>{t("autoOnglets.decisions.liste.colonnes.statut")}</TH>
+        <TH>{t("autoOnglets.decisions.liste.samedi.reports.titre")}</TH>
+        <TH>{t("autoOnglets.decisions.liste.colonnes.compte")}</TH>
         <EnTetesJours jours={jours} />
-        <th className={`${TH} text-right`}>{t("autoOnglets.decisions.liste.colonnes.total")}</th>
-        <th className={TH}>{t("autoOnglets.decisions.liste.colonnes.vues")}</th>
-        <th className={TH}>{t("autoOnglets.decisions.liste.colonnes.jeudi")}</th>
-        <th className={TH}>{t("autoOnglets.decisions.liste.contexte.titre")}</th>
-        <th className={TH}>{t("autoOnglets.decisions.liste.contexte.awayTitre")}</th>
-      </tr>
-    </thead>
+        <TH align="droite">{t("autoOnglets.decisions.liste.colonnes.total")}</TH>
+        <TH>{t("autoOnglets.decisions.liste.colonnes.vues")}</TH>
+        <TH>{t("autoOnglets.decisions.liste.colonnes.jeudi")}</TH>
+        <TH>{t("autoOnglets.decisions.liste.contexte.titre")}</TH>
+        <TH>{t("autoOnglets.decisions.liste.contexte.awayTitre")}</TH>
+      </TRow>
+    </THead>
   );
 
   return (
@@ -677,22 +688,22 @@ export function ListeSamedi({ maintenant = new Date() }: { maintenant?: Date }) 
         <CardContent className="space-y-3">
           <BilanSamedi />
           {cover && <CompteurCouverture c={cover} />}
-          {(couverture.error || forces.error) && <p className="text-sm text-destructive">{((couverture.error ?? forces.error) as Error).message}</p>}
-          {lu.error && <p className="text-sm text-destructive">{(lu.error as Error).message}</p>}
+          <ErreurChargement erreur={couverture.error ?? forces.error} />
+          <ErreurChargement erreur={lu.error} />
           {(erreurBrouillon || brouillons.error) && (
             <p className="text-sm text-destructive" data-testid="erreur-brouillon">
               {t("autoOnglets.decisions.liste.samedi.brouillonErreur", { erreur: erreurBrouillon ?? (brouillons.error as Error).message })}
             </p>
           )}
-          {extras.error && <p className="text-sm text-destructive">{(extras.error as Error).message}</p>}
-          {lu.isPending && <p className="text-sm text-muted-foreground">{t("common.loading")}</p>}
-          <div className="flex flex-wrap gap-1" role="tablist" data-testid="onglets-samedi">
-            {ONGLETS.map((o) => (
-              <Button key={o} size="sm" variant={onglet === o ? "default" : "outline"} role="tab" aria-selected={onglet === o} data-onglet={o} onClick={() => setOnglet(o)}>
-                {t(`autoOnglets.decisions.liste.samedi.onglets.${o}`, { n: duOnglet(o).filter(aTraiter).length })}
-              </Button>
-            ))}
-          </div>
+          <ErreurChargement erreur={extras.error} />
+          {lu.isPending && <Chargement />}
+          <OngletsAuto
+            id="samedi"
+            libelle={t("autoOnglets.decisions.liste.samedi.ongletsAria")}
+            onglets={ONGLETS.map((o) => ({ cle: o, titre: t(`autoOnglets.decisions.liste.samedi.onglets.${o}`, { n: duOnglet(o).filter(aTraiter).length }) }))}
+            actif={onglet}
+            onChange={setOnglet}
+          />
           <p className="text-sm font-medium" data-testid="compteurs-statut">
             {t("autoOnglets.decisions.liste.statut.compteurs", compteurs)}
           </p>
@@ -729,10 +740,10 @@ export function ListeSamedi({ maintenant = new Date() }: { maintenant?: Date }) 
             {(contexte.error || relire.error) && <span className="text-xs text-destructive">{((contexte.error ?? relire.error) as Error).message}</span>}
           </div>
           <div className="relative overflow-x-auto">
-            <table className="w-full border-collapse text-sm">
+            <Table>
               {entetes}
-              <tbody>{principaux.map(ligne)}</tbody>
-            </table>
+              <TBody>{principaux.map(ligne)}</TBody>
+            </Table>
             {principaux.length === 0 && <p className="py-3 text-sm text-muted-foreground">{t("autoOnglets.decisions.liste.samedi.rienATraiter")}</p>}
           </div>
           {!tous && confiance.length > 0 && (
@@ -740,12 +751,10 @@ export function ListeSamedi({ maintenant = new Date() }: { maintenant?: Date }) 
               <summary className="cursor-pointer px-3 py-2 text-sm font-medium">
                 {t("autoOnglets.decisions.liste.samedi.confiance", { n: confiance.length })}
               </summary>
-              <div className="overflow-x-auto">
-                <table className="w-full border-collapse text-sm">
+                <Table>
                   {entetes}
-                  <tbody>{confiance.map(ligne)}</tbody>
-                </table>
-              </div>
+                  <TBody>{confiance.map(ligne)}</TBody>
+                </Table>
             </details>
           )}
         </CardContent>
@@ -754,7 +763,7 @@ export function ListeSamedi({ maintenant = new Date() }: { maintenant?: Date }) 
       {forcesSansCompte.length > 0 && (
         <Card data-testid="forces-sans-compte">
           <CardHeader>
-            <CardTitle className="text-base">{t("autoOnglets.decisions.liste.samedi.forces.titre", { n: forcesSansCompte.length })}</CardTitle>
+            <CardTitle>{t("autoOnglets.decisions.liste.samedi.forces.titre", { n: forcesSansCompte.length })}</CardTitle>
             <CardDescription>{t("autoOnglets.decisions.liste.samedi.forces.aide")}</CardDescription>
           </CardHeader>
           <CardContent>
@@ -805,7 +814,7 @@ export function ListeSamedi({ maintenant = new Date() }: { maintenant?: Date }) 
         <span className="text-xs text-muted-foreground">{t("autoOnglets.decisions.liste.samedi.quand")}</span>
       </div>
       {bilan && <p className="text-sm">{bilan}</p>}
-      {valider.error && <p className="text-sm text-destructive">{(valider.error as Error).message}</p>}
+      <ErreurChargement erreur={valider.error} />
     </div>
   );
 }

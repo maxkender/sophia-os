@@ -1,0 +1,54 @@
+{
+  "source_id": "cs-o249",
+  "type_bleo": "full_test",
+  "titre": "how i get through a long school day without crashing #studytok #studytips #school",
+  "musique_titre": "som original",
+  "musique_url": "https://www.tiktok.com/music/som-original-7320546915438430982",
+  "inspirations": [],
+  "notes": "Full test (BLEO, jauge du 30/11 : 5 full tests sur 13, plus 1 car la boîte n'a que 7 lignes utilisables). Accroche jamais faite chez nous ; trois accroches écrites, celle-ci retenue pour son moment précis et sa promesse modeste et vraie. Santé générale seulement, rien de médical. Gestes vrais : un vrai petit déjeuner, une gourde, un en-cas pour l'après-midi, se lever et marcher aux pauses, une pause d'esprit sans écran scolaire (slide Sophia, 5), le plus dur fait le matin à la maison. Le label sert Sophia (20/11) : texte de base sans appli, une seule slide avec texte_sophia (« a micro-learning app like the Sophia app », culture générale, jamais de révision), sur un item de pause ou d'habitude, sur une photo sans personne. Images de toute la banque, son alterné.",
+  "slides": [
+    {
+      "position": 1,
+      "media_id": "33c75f88",
+      "texte_overlay": "how i get through a long school day\nwithout crashing",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/1.jpg"
+    },
+    {
+      "position": 2,
+      "media_id": "43bc0138",
+      "texte_overlay": "a real breakfast.\nnot just a coffee.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/2.jpg"
+    },
+    {
+      "position": 3,
+      "media_id": "cb012efc",
+      "texte_overlay": "a water bottle on my desk all day.\nrefilled at lunch.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/3.jpg"
+    },
+    {
+      "position": 4,
+      "media_id": "161da445",
+      "texte_overlay": "a snack for 3pm.\nthat's when everyone fades.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/4.jpg"
+    },
+    {
+      "position": 5,
+      "media_id": "2304ab60",
+      "texte_overlay": "one break just for my brain.\na short story from history, nothing to memorize.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/5.jpg",
+      "texte_sophia": "one break just for my brain.\na short story from history on a micro-learning app\nlike the Sophia app. nothing to memorize."
+    },
+    {
+      "position": 6,
+      "media_id": "e20f13dd",
+      "texte_overlay": "at every break, i stand up and walk.\neven just to the window.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/6.jpg"
+    },
+    {
+      "position": 7,
+      "media_id": "65b2c420",
+      "texte_overlay": "at home, the hardest homework first.\nbefore the tired hits.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/7.jpg"
+    }
+  ]
+}

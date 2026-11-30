@@ -1,0 +1,744 @@
+{
+ "id": "mi-040",
+ "source": {
+  "url": "https://www.tiktok.com/@bdnf.milly/photo/7684514161577053471",
+  "vues": 310800,
+  "publie_le": "2026-09-24",
+  "accroche": "How to / Study / for 10+ / Hours"
+ },
+ "fond": "saumon",
+ "type_bleo": "full_test",
+ "musique": {
+  "titre": "825 hp",
+  "url": "https://www.tiktok.com/music/825-hp-6891746453606123521"
+ },
+ "notes": "Full test (jauge du 30/11 : 1 full test sur 3). Famille « How to [verbe] … » de @bdnf.milly, format de « How to Study for 10+ Hours » (310,8 k vues), fond saumon (texte noir). Slide Sophia (3) : une leçon chaque soir comme un entraînement, logo seul ; cta A. Faits vérifiés : la compréhension écrite est meilleure dans le calme ou avec une musique sans paroles qu'avec une musique à paroles, aimée ou non (Perham et Currie, Applied Cognitive Psychology 2014) ; des paroles qu'on ignore gênent quand même le souvenir d'une liste, effet de la parole non pertinente (Salamé et Baddeley, Journal of Verbal Learning and Verbal Behavior 1982) ; une musique de fond rapide et forte gêne la compréhension écrite (Thompson, Schellenberg et Letnic, Applied Cognitive Psychology 2012) ; écouter juste avant une musique entraînante qui met de bonne humeur améliore un test spatial, l'« effet Mozart » vient de l'humeur et de l'éveil (Thompson, Schellenberg et Husain, Psychological Science 2001). 11 langues. Images : banque (irm-surlignee, irm-axiale, cerveau-frontal), sans texte.",
+ "titre": {
+  "en": "How to Study with Music",
+  "fr": "Comment réviser en musique",
+  "es": "Cómo estudiar con música",
+  "es-419": "Cómo estudiar con música",
+  "it": "Come studiare con la musica",
+  "tr": "Müzikle nasıl ders çalışırsın",
+  "pt-BR": "Como estudar com música",
+  "sl": "Kako se učiti ob glasbi",
+  "hr": "Kako učiti uz glazbu",
+  "de": "Wie du mit Musik lernst",
+  "hu": "Hogyan tanulj zenével"
+ },
+ "legendes": {
+  "en": "your playlist matters #studymusic #studytips #focus #brain #learning",
+  "fr": "ta playlist compte #musiquepourréviser #méthodedetravail #concentration #cerveau #apprendre",
+  "es": "tu playlist importa #músicaparaestudiar #técnicasdeestudio #concentración #cerebro #aprender",
+  "es-419": "tu playlist importa #músicaparaestudiar #tipsdeestudio #concentración #cerebro #aprender",
+  "it": "la tua playlist conta #musicaperstudiare #metododistudio #concentrazione #cervello #imparare",
+  "tr": "çalma listen önemli #dersmüziği #dersçalışma #odaklanma #beyin #öğrenme",
+  "pt-BR": "sua playlist importa #musicaparaestudar #dicasdeestudo #foco #cerebro #aprender",
+  "sl": "tvoj seznam predvajanja šteje #glasbazaučenje #učnenavade #zbranost #možgani #učenje",
+  "hr": "tvoja playlista je važna #glazbazaučenje #tehnikeučenja #koncentracija #mozak #učenje",
+  "de": "deine playlist zählt #lernmusik #lerntipps #fokus #gehirn #lernen",
+  "hu": "számít a lejátszási listád #tanulózene #tanulásimódszerek #fókusz #agy #tanulás"
+ },
+ "slides": [
+  {
+   "type": "couverture",
+   "image": "images/irm-surlignee.jpg",
+   "en": {
+    "lignes": [
+     {
+      "t": "How to",
+      "taille": "petit"
+     },
+     {
+      "t": "Study",
+      "taille": "grand"
+     },
+     {
+      "t": "with",
+      "taille": "petit"
+     },
+     {
+      "t": "Music",
+      "taille": "grand"
+     }
+    ],
+    "image_apres": 2
+   },
+   "fr": {
+    "lignes": [
+     {
+      "t": "Comment",
+      "taille": "petit"
+     },
+     {
+      "t": "Réviser",
+      "taille": "grand"
+     },
+     {
+      "t": "en Musique",
+      "taille": "grand"
+     }
+    ],
+    "image_apres": 2
+   },
+   "es": {
+    "lignes": [
+     {
+      "t": "Cómo",
+      "taille": "petit"
+     },
+     {
+      "t": "Estudiar",
+      "taille": "grand"
+     },
+     {
+      "t": "con Música",
+      "taille": "grand"
+     }
+    ],
+    "image_apres": 2
+   },
+   "es-419": {
+    "lignes": [
+     {
+      "t": "Cómo",
+      "taille": "petit"
+     },
+     {
+      "t": "Estudiar",
+      "taille": "grand"
+     },
+     {
+      "t": "con Música",
+      "taille": "grand"
+     }
+    ],
+    "image_apres": 2
+   },
+   "it": {
+    "lignes": [
+     {
+      "t": "Come",
+      "taille": "petit"
+     },
+     {
+      "t": "Studiare",
+      "taille": "grand"
+     },
+     {
+      "t": "con la Musica",
+      "taille": "grand"
+     }
+    ],
+    "image_apres": 2
+   },
+   "tr": {
+    "lignes": [
+     {
+      "t": "Müzikle",
+      "taille": "grand"
+     },
+     {
+      "t": "nasıl ders",
+      "taille": "petit"
+     },
+     {
+      "t": "Çalışırsın",
+      "taille": "grand"
+     }
+    ],
+    "image_apres": 2
+   },
+   "pt-BR": {
+    "lignes": [
+     {
+      "t": "Como",
+      "taille": "petit"
+     },
+     {
+      "t": "Estudar",
+      "taille": "grand"
+     },
+     {
+      "t": "com Música",
+      "taille": "grand"
+     }
+    ],
+    "image_apres": 2
+   },
+   "sl": {
+    "lignes": [
+     {
+      "t": "Kako se",
+      "taille": "petit"
+     },
+     {
+      "t": "Učiti",
+      "taille": "grand"
+     },
+     {
+      "t": "ob Glasbi",
+      "taille": "grand"
+     }
+    ],
+    "image_apres": 2
+   },
+   "hr": {
+    "lignes": [
+     {
+      "t": "Kako",
+      "taille": "petit"
+     },
+     {
+      "t": "Učiti",
+      "taille": "grand"
+     },
+     {
+      "t": "uz Glazbu",
+      "taille": "grand"
+     }
+    ],
+    "image_apres": 2
+   },
+   "de": {
+    "lignes": [
+     {
+      "t": "Wie du mit",
+      "taille": "petit"
+     },
+     {
+      "t": "Musik",
+      "taille": "grand"
+     },
+     {
+      "t": "Lernst",
+      "taille": "grand"
+     }
+    ],
+    "image_apres": 2
+   },
+   "hu": {
+    "lignes": [
+     {
+      "t": "Hogyan",
+      "taille": "petit"
+     },
+     {
+      "t": "Tanulj",
+      "taille": "grand"
+     },
+     {
+      "t": "Zenével",
+      "taille": "grand"
+     }
+    ],
+    "image_apres": 2
+   }
+  },
+  {
+   "type": "contenu",
+   "en": {
+    "titre": "Skip The Lyrics",
+    "blocs": [
+     {
+      "p": "Words in your ears compete with words on the page. Students understood a text better in silence or with music without lyrics than with music with lyrics, whether they liked the songs or not."
+     },
+     {
+      "image": "images/irm-axiale.jpg"
+     },
+     {
+      "p": "Even speech you try to ignore makes it harder to remember lists. For reading and memorising, choose instrumental music, or nothing at all."
+     }
+    ]
+   },
+   "fr": {
+    "titre": "Évite les paroles",
+    "blocs": [
+     {
+      "p": "Les mots dans tes oreilles concurrencent les mots sur la page. Des étudiants comprenaient mieux un texte dans le silence ou avec une musique sans paroles qu'avec une musique à paroles, qu'ils aiment les chansons ou non."
+     },
+     {
+      "image": "images/irm-axiale.jpg"
+     },
+     {
+      "p": "Même une voix que tu essaies d'ignorer rend plus difficile de retenir une liste. Pour lire et mémoriser, choisis de la musique instrumentale, ou rien du tout."
+     }
+    ]
+   },
+   "es": {
+    "titre": "Evita las letras",
+    "blocs": [
+     {
+      "p": "Las palabras en tus oídos compiten con las palabras de la página. Los estudiantes entendían mejor un texto en silencio o con música sin letra que con música con letra, les gustaran o no las canciones."
+     },
+     {
+      "image": "images/irm-axiale.jpg"
+     },
+     {
+      "p": "Incluso una voz que intentas ignorar dificulta recordar una lista. Para leer y memorizar, elige música instrumental, o nada."
+     }
+    ]
+   },
+   "es-419": {
+    "titre": "Evita las letras",
+    "blocs": [
+     {
+      "p": "Las palabras en tus oídos compiten con las palabras de la página. Los estudiantes entendían mejor un texto en silencio o con música sin letra que con música con letra, les gustaran o no las canciones."
+     },
+     {
+      "image": "images/irm-axiale.jpg"
+     },
+     {
+      "p": "Hasta una voz que intentas ignorar hace más difícil recordar una lista. Para leer y memorizar, elige música instrumental, o nada."
+     }
+    ]
+   },
+   "it": {
+    "titre": "Evita i testi",
+    "blocs": [
+     {
+      "p": "Le parole nelle orecchie competono con le parole sulla pagina. Gli studenti capivano meglio un testo in silenzio o con musica senza parole che con musica cantata, che le canzoni piacessero o no."
+     },
+     {
+      "image": "images/irm-axiale.jpg"
+     },
+     {
+      "p": "Anche una voce che cerchi di ignorare rende più difficile ricordare un elenco. Per leggere e memorizzare scegli musica strumentale, o niente."
+     }
+    ]
+   },
+   "tr": {
+    "titre": "Sözlü şarkıları atla",
+    "blocs": [
+     {
+      "p": "Kulağındaki kelimeler sayfadaki kelimelerle yarışır. Öğrenciler bir metni sessizlikte ya da sözsüz müzikle, sözlü müziğe göre daha iyi anladı; şarkıları sevsinler ya da sevmesinler."
+     },
+     {
+      "image": "images/irm-axiale.jpg"
+     },
+     {
+      "p": "Görmezden gelmeye çalıştığın bir konuşma bile bir listeyi hatırlamayı zorlaştırır. Okumak ve ezberlemek için enstrümantal müzik seç ya da hiçbir şey dinleme."
+     }
+    ]
+   },
+   "pt-BR": {
+    "titre": "Evite as letras",
+    "blocs": [
+     {
+      "p": "Palavras nos ouvidos competem com as palavras da página. Os alunos entendiam melhor um texto em silêncio ou com música sem letra do que com música com letra, gostando ou não das canções."
+     },
+     {
+      "image": "images/irm-axiale.jpg"
+     },
+     {
+      "p": "Até uma voz que você tenta ignorar dificulta lembrar uma lista. Para ler e memorizar, escolha música instrumental, ou nada."
+     }
+    ]
+   },
+   "sl": {
+    "titre": "Izogni se besedilom",
+    "blocs": [
+     {
+      "p": "Besede v ušesih tekmujejo z besedami na strani. Študenti so besedilo bolje razumeli v tišini ali ob glasbi brez besedila kot ob glasbi z besedilom, ne glede na to, ali so jim bile pesmi všeč."
+     },
+     {
+      "image": "images/irm-axiale.jpg"
+     },
+     {
+      "p": "Celo govor, ki ga poskušaš preslišati, otežuje pomnjenje seznama. Za branje in učenje na pamet izberi instrumentalno glasbo ali nič."
+     }
+    ]
+   },
+   "hr": {
+    "titre": "Izbjegavaj tekstove pjesama",
+    "blocs": [
+     {
+      "p": "Riječi u ušima natječu se s riječima na stranici. Studenti su tekst bolje razumjeli u tišini ili uz glazbu bez riječi nego uz glazbu s riječima, bez obzira na to sviđaju li im se pjesme."
+     },
+     {
+      "image": "images/irm-axiale.jpg"
+     },
+     {
+      "p": "Čak i govor koji pokušavaš ignorirati otežava pamćenje popisa. Za čitanje i učenje napamet odaberi instrumentalnu glazbu ili ništa."
+     }
+    ]
+   },
+   "de": {
+    "titre": "Lass die Songtexte weg",
+    "blocs": [
+     {
+      "p": "Wörter im Ohr konkurrieren mit Wörtern auf der Seite. Studierende verstanden einen Text in Stille oder mit Musik ohne Gesang besser als mit Musik mit Gesang, egal ob sie die Songs mochten oder nicht."
+     },
+     {
+      "image": "images/irm-axiale.jpg"
+     },
+     {
+      "p": "Sogar Sprache, die du zu ignorieren versuchst, erschwert das Merken einer Liste. Zum Lesen und Auswendiglernen wähl Instrumentalmusik oder gar nichts."
+     }
+    ]
+   },
+   "hu": {
+    "titre": "Hagyd ki a dalszövegeket",
+    "blocs": [
+     {
+      "p": "A füledben lévő szavak versenyeznek a lapon lévőkkel. A diákok csendben vagy szöveg nélküli zenével jobban megértettek egy szöveget, mint énekes zenével, akár szerették a dalokat, akár nem."
+     },
+     {
+      "image": "images/irm-axiale.jpg"
+     },
+     {
+      "p": "Még az a beszéd is megnehezíti egy lista megjegyzését, amelyet próbálsz figyelmen kívül hagyni. Olvasáshoz és magoláshoz válassz instrumentális zenét, vagy semmit."
+     }
+    ]
+   }
+  },
+  {
+   "type": "contenu",
+   "sophia": true,
+   "en": {
+    "titre": "Keep It Quiet For The Hard Part",
+    "blocs": [
+     {
+      "p": "Tempo and volume matter too. In one experiment, fast and loud background music made reading comprehension worse, while slower, softer music did much less harm."
+     },
+     {
+      "p": "Save your hardest learning for a quiet moment. Every evening, like a training session: one short lesson in silence before bed."
+     },
+     {
+      "image": "sophia"
+     },
+     {
+      "p": "I use Sophia for this: one short lesson before bed, every night, like a training session for the mind."
+     }
+    ]
+   },
+   "fr": {
+    "titre": "Le calme pour le plus dur",
+    "blocs": [
+     {
+      "p": "Le tempo et le volume comptent aussi. Dans une expérience, une musique de fond rapide et forte faisait baisser la compréhension écrite, alors qu'une musique plus lente et plus douce gênait beaucoup moins."
+     },
+     {
+      "p": "Garde ce qui est le plus difficile pour un moment calme. Chaque soir, comme une séance d'entraînement : une courte leçon dans le silence avant de dormir."
+     },
+     {
+      "image": "sophia"
+     },
+     {
+      "p": "J'utilise Sophia pour ça : une courte leçon avant de dormir, chaque soir, comme une séance d'entraînement pour l'esprit."
+     }
+    ]
+   },
+   "es": {
+    "titre": "Silencio para lo difícil",
+    "blocs": [
+     {
+      "p": "El ritmo y el volumen también importan. En un experimento, una música de fondo rápida y alta empeoraba la comprensión lectora, mientras que una más lenta y suave perjudicaba mucho menos."
+     },
+     {
+      "p": "Guarda lo más difícil para un momento tranquilo. Cada noche, como una sesión de entrenamiento: una lección corta en silencio antes de dormir."
+     },
+     {
+      "image": "sophia"
+     },
+     {
+      "p": "Uso Sophia para esto: una lección corta antes de dormir, cada noche, como una sesión de entrenamiento para la mente."
+     }
+    ]
+   },
+   "es-419": {
+    "titre": "Silencio para lo difícil",
+    "blocs": [
+     {
+      "p": "El ritmo y el volumen también importan. En un experimento, una música de fondo rápida y fuerte empeoraba la comprensión de lectura, mientras que una más lenta y suave afectaba mucho menos."
+     },
+     {
+      "p": "Deja lo más difícil para un momento tranquilo. Cada noche, como una sesión de entrenamiento: una lección corta en silencio antes de dormir."
+     },
+     {
+      "image": "sophia"
+     },
+     {
+      "p": "Yo uso Sophia para esto: una lección corta antes de dormir, todas las noches, como una sesión de entrenamiento para la mente."
+     }
+    ]
+   },
+   "it": {
+    "titre": "Silenzio per la parte difficile",
+    "blocs": [
+     {
+      "p": "Contano anche ritmo e volume. In un esperimento, una musica di sottofondo veloce e forte peggiorava la comprensione del testo, mentre una più lenta e morbida disturbava molto meno."
+     },
+     {
+      "p": "Tieni la parte più difficile per un momento tranquillo. Ogni sera, come un allenamento: una breve lezione in silenzio prima di dormire."
+     },
+     {
+      "image": "sophia"
+     },
+     {
+      "p": "Io uso Sophia per questo: una breve lezione prima di dormire, ogni sera, come un allenamento per la mente."
+     }
+    ]
+   },
+   "tr": {
+    "titre": "Zor kısım için sessizlik",
+    "blocs": [
+     {
+      "p": "Tempo ve ses düzeyi de önemli. Bir deneyde hızlı ve yüksek sesli fon müziği okuduğunu anlamayı kötüleştirdi; daha yavaş ve yumuşak müzik ise çok daha az zarar verdi."
+     },
+     {
+      "p": "En zor öğrenmeyi sakin bir ana sakla. Her akşam bir antrenman gibi: yatmadan önce sessizlikte kısa bir ders."
+     },
+     {
+      "image": "sophia"
+     },
+     {
+      "p": "Bunun için Sophia kullanıyorum: her gece yatmadan önce kısa bir ders, zihin için bir antrenman gibi."
+     }
+    ]
+   },
+   "pt-BR": {
+    "titre": "Silêncio para a parte difícil",
+    "blocs": [
+     {
+      "p": "Ritmo e volume também contam. Num experimento, música de fundo rápida e alta piorava a compreensão de leitura, enquanto uma mais lenta e suave atrapalhava bem menos."
+     },
+     {
+      "p": "Deixe o mais difícil para um momento calmo. Toda noite, como um treino: uma lição curta em silêncio antes de dormir."
+     },
+     {
+      "image": "sophia"
+     },
+     {
+      "p": "Eu uso a Sophia para isso: uma lição curta antes de dormir, toda noite, como um treino para a mente."
+     }
+    ]
+   },
+   "sl": {
+    "titre": "Tišina za težji del",
+    "blocs": [
+     {
+      "p": "Pomembna sta tudi tempo in glasnost. V enem poskusu je hitra in glasna glasba v ozadju poslabšala bralno razumevanje, počasnejša in tišja pa je škodila veliko manj."
+     },
+     {
+      "p": "Najtežje učenje prihrani za miren trenutek. Vsak večer, kot trening: kratka lekcija v tišini pred spanjem."
+     },
+     {
+      "image": "sophia"
+     },
+     {
+      "p": "Za to uporabljam Sophio: kratka lekcija pred spanjem, vsak večer, kot trening za um."
+     }
+    ]
+   },
+   "hr": {
+    "titre": "Tišina za težak dio",
+    "blocs": [
+     {
+      "p": "Važni su i tempo i glasnoća. U jednom pokusu brza i glasna glazba u pozadini pogoršala je razumijevanje pročitanog, dok je sporija i tiša smetala mnogo manje."
+     },
+     {
+      "p": "Najteže učenje ostavi za miran trenutak. Svake večeri, kao trening: kratka lekcija u tišini prije spavanja."
+     },
+     {
+      "image": "sophia"
+     },
+     {
+      "p": "Za to koristim Sophiju: kratka lekcija prije spavanja, svake večeri, kao trening za um."
+     }
+    ]
+   },
+   "de": {
+    "titre": "Ruhe für den schweren Teil",
+    "blocs": [
+     {
+      "p": "Auch Tempo und Lautstärke zählen. In einem Experiment verschlechterte schnelle, laute Hintergrundmusik das Leseverständnis, langsamere, leisere Musik störte viel weniger."
+     },
+     {
+      "p": "Heb dir das schwerste Lernen für einen ruhigen Moment auf. Jeden Abend, wie eine Trainingseinheit: eine kurze Lektion in Stille vor dem Schlafen."
+     },
+     {
+      "image": "sophia"
+     },
+     {
+      "p": "Ich nutze Sophia dafür: eine kurze Lektion vor dem Schlafen, jeden Abend, wie ein Training für den Kopf."
+     }
+    ]
+   },
+   "hu": {
+    "titre": "Csend a nehéz részhez",
+    "blocs": [
+     {
+      "p": "A tempó és a hangerő is számít. Egy kísérletben a gyors és hangos háttérzene rontotta a szövegértést, a lassabb, halkabb zene viszont sokkal kevésbé zavart."
+     },
+     {
+      "p": "A legnehezebb tanulást hagyd egy csendes pillanatra. Minden este, mint egy edzés: egy rövid lecke csendben lefekvés előtt."
+     },
+     {
+      "image": "sophia"
+     },
+     {
+      "p": "Én erre a Sophiát használom: egy rövid lecke lefekvés előtt, minden este, mint egy edzés az elmének."
+     }
+    ]
+   }
+  },
+  {
+   "type": "contenu",
+   "en": {
+    "titre": "Play It Before, Not During",
+    "blocs": [
+     {
+      "p": "The famous Mozart effect is mostly about mood. People did better on a spatial test after listening to upbeat music that lifted their mood, and the same gain came from other enjoyable sounds, not only Mozart."
+     },
+     {
+      "image": "images/cerveau-frontal.jpg"
+     },
+     {
+      "p": "So use your favourite songs as a warm-up: play one or two before you start, then switch to quiet or instrumental music to work."
+     }
+    ]
+   },
+   "fr": {
+    "titre": "Écoute-la avant, pas pendant",
+    "blocs": [
+     {
+      "p": "Le fameux « effet Mozart » tient surtout à l'humeur. Des personnes réussissaient mieux un test spatial après une musique entraînante qui les mettait de bonne humeur, et d'autres sons agréables donnaient le même gain, pas seulement Mozart."
+     },
+     {
+      "image": "images/cerveau-frontal.jpg"
+     },
+     {
+      "p": "Utilise donc tes chansons préférées comme échauffement : écoutes-en une ou deux avant de commencer, puis passe au calme ou à l'instrumental pour travailler."
+     }
+    ]
+   },
+   "es": {
+    "titre": "Escúchala antes, no durante",
+    "blocs": [
+     {
+      "p": "El famoso «efecto Mozart» tiene que ver sobre todo con el ánimo. La gente rendía mejor en una prueba espacial tras escuchar música animada que la ponía de buen humor, y otros sonidos agradables daban la misma mejora, no solo Mozart."
+     },
+     {
+      "image": "images/cerveau-frontal.jpg"
+     },
+     {
+      "p": "Usa tus canciones favoritas como calentamiento: pon una o dos antes de empezar y luego cambia al silencio o a música instrumental para trabajar."
+     }
+    ]
+   },
+   "es-419": {
+    "titre": "Escúchala antes, no durante",
+    "blocs": [
+     {
+      "p": "El famoso «efecto Mozart» tiene que ver sobre todo con el ánimo. Las personas rendían mejor en una prueba espacial después de escuchar música animada que las ponía de buen humor, y otros sonidos agradables daban la misma mejora, no solo Mozart."
+     },
+     {
+      "image": "images/cerveau-frontal.jpg"
+     },
+     {
+      "p": "Usa tus canciones favoritas como calentamiento: pon una o dos antes de empezar y luego cambia al silencio o a música instrumental para trabajar."
+     }
+    ]
+   },
+   "it": {
+    "titre": "Ascoltala prima, non durante",
+    "blocs": [
+     {
+      "p": "Il famoso «effetto Mozart» dipende soprattutto dall'umore. Le persone andavano meglio in un test spaziale dopo una musica vivace che le metteva di buon umore, e altri suoni piacevoli davano lo stesso vantaggio, non solo Mozart."
+     },
+     {
+      "image": "images/cerveau-frontal.jpg"
+     },
+     {
+      "p": "Usa le tue canzoni preferite come riscaldamento: ascoltane una o due prima di iniziare, poi passa al silenzio o alla musica strumentale per lavorare."
+     }
+    ]
+   },
+   "tr": {
+    "titre": "Önce dinle, çalışırken değil",
+    "blocs": [
+     {
+      "p": "Ünlü Mozart etkisi çoğunlukla ruh haliyle ilgilidir. İnsanlar, onları neşelendiren hareketli bir müzikten sonra uzamsal bir testte daha iyi sonuç aldı; aynı kazanç yalnızca Mozart'tan değil, başka hoş seslerden de geldi."
+     },
+     {
+      "image": "images/cerveau-frontal.jpg"
+     },
+     {
+      "p": "Sevdiğin şarkıları ısınma olarak kullan: başlamadan önce bir iki tane dinle, sonra çalışmak için sessizliğe ya da enstrümantal müziğe geç."
+     }
+    ]
+   },
+   "pt-BR": {
+    "titre": "Ouça antes, não durante",
+    "blocs": [
+     {
+      "p": "O famoso «efeito Mozart» tem mais a ver com humor. As pessoas iam melhor num teste espacial depois de ouvir uma música animada que as deixava de bom humor, e outros sons agradáveis davam o mesmo ganho, não só Mozart."
+     },
+     {
+      "image": "images/cerveau-frontal.jpg"
+     },
+     {
+      "p": "Use suas músicas favoritas como aquecimento: ouça uma ou duas antes de começar e depois mude para silêncio ou música instrumental para estudar."
+     }
+    ]
+   },
+   "sl": {
+    "titre": "Poslušaj prej, ne med",
+    "blocs": [
+     {
+      "p": "Znameniti »Mozartov učinek« je predvsem stvar razpoloženja. Ljudje so prostorski test bolje opravili po živahni glasbi, ki jim je dvignila razpoloženje, enak učinek pa so imeli tudi drugi prijetni zvoki, ne le Mozart."
+     },
+     {
+      "image": "images/cerveau-frontal.jpg"
+     },
+     {
+      "p": "Najljubše pesmi uporabi kot ogrevanje: pred začetkom poslušaj eno ali dve, nato pa za delo preklopi na tišino ali instrumentalno glasbo."
+     }
+    ]
+   },
+   "hr": {
+    "titre": "Slušaj prije, ne tijekom",
+    "blocs": [
+     {
+      "p": "Slavni »Mozartov učinak« uglavnom je stvar raspoloženja. Ljudi su bolje riješili prostorni test nakon živahne glazbe koja im je popravila raspoloženje, a isti su dobitak dali i drugi ugodni zvukovi, ne samo Mozart."
+     },
+     {
+      "image": "images/cerveau-frontal.jpg"
+     },
+     {
+      "p": "Omiljene pjesme koristi kao zagrijavanje: poslušaj jednu ili dvije prije početka, a zatim za rad prijeđi na tišinu ili instrumentalnu glazbu."
+     }
+    ]
+   },
+   "de": {
+    "titre": "Hör sie vorher, nicht dabei",
+    "blocs": [
+     {
+      "p": "Der berühmte „Mozart-Effekt“ hängt vor allem mit der Stimmung zusammen. Menschen schnitten in einem räumlichen Test besser ab, nachdem sie flotte Musik gehört hatten, die ihre Laune hob, und andere angenehme Klänge brachten denselben Gewinn, nicht nur Mozart."
+     },
+     {
+      "image": "images/cerveau-frontal.jpg"
+     },
+     {
+      "p": "Nutz deine Lieblingssongs zum Aufwärmen: Hör vor dem Start ein oder zwei, dann wechsle zum Arbeiten zu Stille oder Instrumentalmusik."
+     }
+    ]
+   },
+   "hu": {
+    "titre": "Hallgasd előtte, ne közben",
+    "blocs": [
+     {
+      "p": "A híres „Mozart-hatás” főleg a hangulatról szól. Az emberek jobban teljesítettek egy térbeli teszten egy pörgős, jókedvre derítő zene után, és más kellemes hangok is ugyanezt a javulást hozták, nem csak Mozart."
+     },
+     {
+      "image": "images/cerveau-frontal.jpg"
+     },
+     {
+      "p": "Használd a kedvenc dalaidat bemelegítésnek: indulás előtt hallgass meg egyet-kettőt, aztán a munkához válts csendre vagy instrumentális zenére."
+     }
+    ]
+   }
+  }
+ ]
+}

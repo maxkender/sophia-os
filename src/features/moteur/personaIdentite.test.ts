@@ -149,7 +149,7 @@ describe("@ variés (running, Atala)", () => {
   };
 
   it("ne prend le format classique pour aucun label de running ; les autres labels le gardent", () => {
-    expect([...THEMES_VARIES]).toEqual(["running", "art"]);
+    expect([...THEMES_VARIES]).toEqual(["running", "art", "nutrition"]);
     const hasard = hasardFixe(2);
     const classiques = Array.from({ length: 200 }, () =>
       composerIdentite(
@@ -365,5 +365,44 @@ describe("composerBio", () => {
       composerBio({ prenom: "ana", langue: "xx", theme: "etude", annee: 2026 }, hasard),
     );
     expect(inconnue.some((b) => b.includes("library regular"))).toBe(true);
+  });
+});
+
+describe("thème nutrition (Calyra, 29/11)", () => {
+  it("reconnaît les labels de Calyra à leur mot entier, sans toucher aux labels d'avant", () => {
+    for (const nom of ["classic_female_fit", "faceless_female_fit", "blonde_female_fit", "go_muscu_1", "blond_male_fit", "dark_male_fit"]) {
+      expect(themeMotsDuLabel(nom), nom).toBe("nutrition");
+    }
+    // Le genre et la banque de photos ne bougent pas : seul le thème des mots change.
+    expect(themeDuLabel("blond_male_fit")).toBe("alpha_male");
+    expect(themeDuLabel("classic_female_fit")).toBe("default");
+    // Un morceau de mot n'est pas de la nutrition, et les labels existants gardent leur identité.
+    expect(themeMotsDuLabel("outfits")).toBe("default");
+    expect(themeMotsDuLabel("male_gym")).toBe("alpha_male");
+    expect(themeMotsDuLabel("debloat_food_girl")).toBe("smart_girl");
+    expect(themeMotsDuLabel("clean_girl_run")).toBe("running");
+    expect(themeMotsDuLabel("dark_male")).toBe("alpha_male");
+  });
+
+  it("donne des @ variés et valides, et des bios sans régime ni kilos", () => {
+    const hasard = hasardFixe(7);
+    const identites = LANGUES_CIBLES.flatMap((l) =>
+      Array.from({ length: 40 }, (_, i) =>
+        composerIdentite(
+          { langue: l.code, genre: i % 2 ? "homme" : "femme", labelNom: "blond_male_fit", racinesPrises: new Set(), nomsPris: new Set(), annee: 2026 },
+          hasard,
+        ),
+      ),
+    );
+    for (const { handle, bio } of identites) {
+      expect(handle, handle).toMatch(HANDLE_VALIDE);
+      expect(handle.length, handle).toBeLessThanOrEqual(HANDLE_MAX);
+      expect(handle, handle).toMatch(/\d{2,4}/);
+      expect([...bio].length, bio).toBeLessThanOrEqual(BIO_MAX);
+      expect(bio.toLowerCase(), bio).not.toMatch(/calor|kcal|\bkg\b|diet|régime|regime|weight|poids|deficit|déficit/);
+    }
+    const bios = Array.from({ length: 300 }, () => composerBio({ prenom: "lea", langue: "en", theme: "nutrition", annee: 2026 }, hasard));
+    expect(bios.some((b) => b.includes("meal prep sundays"))).toBe(true);
+    expect(bios.some((b) => b.includes("iced coffee all year"))).toBe(true);
   });
 });

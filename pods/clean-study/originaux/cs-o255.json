@@ -1,0 +1,57 @@
+{
+  "source_id": "cs-o255",
+  "type_bleo": "declinaison",
+  "parent_contenu_id": "8eb80645-e2df-4971-afa7-5f8a162dd196",
+  "titre": "what the BEST student in class does the night before a test #studytok #studytips #exams",
+  "musique_titre": "som original",
+  "musique_url": "https://www.tiktok.com/music/som-original-7320546915438430982",
+  "inspirations": [
+    "8eb80645-e2df-4971-afa7-5f8a162dd196"
+  ],
+  "notes": "Déclinaison G1 de 8eb80645 (notre cs-o083), ligne 7 de la boîte, 2e déclinaison de la famille. Accroche du parent mot pour mot. Gestes neufs, aucun du parent ni de cs-o083. Santé générale : dormir. Le label sert Sophia (20/11) : texte de base sans appli, une seule slide avec texte_sophia (« a micro-learning app like the Sophia app », culture générale, jamais de révision), sur un item de pause ou d'habitude, sur une photo sans personne. Images de toute la banque, son alterné.",
+  "slides": [
+    {
+      "position": 1,
+      "media_id": "64b44d3d",
+      "texte_overlay": "what the BEST student in class\ndoes the night before a test",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/1.jpg"
+    },
+    {
+      "position": 2,
+      "media_id": "6b2f16cd",
+      "texte_overlay": "she finishes revising before dinner.\nthe evening isn't for cramming.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/2.jpg"
+    },
+    {
+      "position": 3,
+      "media_id": "7bde9ca1",
+      "texte_overlay": "she explains the chapter to someone at home.\nin 5 minutes, no notes.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/3.jpg"
+    },
+    {
+      "position": 4,
+      "media_id": "4cf10bb1",
+      "texte_overlay": "she lays out her clothes for tomorrow.\none less decision in the morning.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/4.jpg"
+    },
+    {
+      "position": 5,
+      "media_id": "dc75e7fb",
+      "texte_overlay": "she reads something light and interesting.\nnothing to do with the test.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/5.jpg",
+      "texte_sophia": "she reads something light and interesting\non a micro-learning app like the Sophia app.\nnothing to do with the test."
+    },
+    {
+      "position": 6,
+      "media_id": "5d03cdfd",
+      "texte_overlay": "she puts her phone away an hour before bed.\nher brain gets to rest.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/6.jpg"
+    },
+    {
+      "position": 7,
+      "media_id": "1a798145",
+      "texte_overlay": "she goes to bed at her usual time.\nnot later, not earlier.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/7.jpg"
+    }
+  ]
+}

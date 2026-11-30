@@ -1,0 +1,811 @@
+{
+  "id": "hl-025",
+  "type_bleo": "full_test",
+  "source": {
+    "url": "https://www.tiktok.com/@highlevelgame_/photo/7686199268775939350",
+    "vues": 1400000,
+    "publie_le": "2026-09-16",
+    "accroche": "HOW TO GIVE A GIRL BUTTERFLIES."
+  },
+  "musique": {
+    "titre": "Les (Instrumental Slowed)",
+    "url": "https://www.tiktok.com/music/Les-Instrumental-Slowed-7601037808778708993"
+  },
+  "notes": "Full test (accroche jamais faite chez nous). Preuve de format : « HOW TO GIVE A GIRL BUTTERFLIES. » (1,4 M), famille « HOW TO … », conseils titrés. Accroche neuve « HOW TO KEEP THE SPARK ALIVE. ». Carte Artura (4) : « Share stories, not schedules. », Corot, River with a Distant Tower (The Met 435983), LOGO d'Artura ; cta C. Fait vérifié : Corot acheta une maison à Valmondois pour Daumier, presque aveugle et sans le sou. Routine du 30/11. En 14 langues : en, el, es-419, it, hu, sr (latin), pt-BR, es, ro, de, tr, lv, cs, sk (les 6 dernières prêtes pour leurs comptes à venir).",
+  "oeuvres": {
+    "images/oeuvres/corot-riviere.jpg": {
+      "musee": "The Met",
+      "id": "435983",
+      "titre": "River with a Distant Tower",
+      "artiste": "Camille Corot",
+      "date": "1865",
+      "url": "https://www.metmuseum.org/art/collection/search/435983"
+    }
+  },
+  "titre": {
+    "en": "How to keep the spark alive.",
+    "el": "Πώς να κρατήσεις τη φλόγα ζωντανή.",
+    "es-419": "Cómo mantener viva la chispa.",
+    "it": "Come tenere viva la scintilla.",
+    "hu": "Hogyan tartsd életben a szikrát.",
+    "sr": "Kako da održiš iskru.",
+    "pt-BR": "Como manter a chama acesa.",
+    "ro": "Cum să ții scânteia vie.",
+    "de": "Wie du den Funken am Leben hältst.",
+    "tr": "Kıvılcımı nasıl canlı tutarsın.",
+    "lv": "Kā uzturēt dzirksteli.",
+    "cs": "Jak udržet jiskru.",
+    "sk": "Ako udržať iskru.",
+    "es": "Cómo mantener viva la chispa."
+  },
+  "legendes": {
+    "en": "#relationshipadvice #datingadvice #tipsformen ",
+    "el": "#συμβουλές #σχέσεις #ραντεβού #άντρες ",
+    "es-419": "#consejosdecitas #consejosparahombres #atraccion ",
+    "it": "#consiglidiappuntamento #consigliperuomini #attrazione ",
+    "hu": "#randitippek #tanácsokférfiaknak #vonzalom ",
+    "sr": "#savetizamuškarce #veze #zavođenje ",
+    "pt-BR": "#dicasdeencontro #dicasparahomens #conquista ",
+    "ro": "#sfaturipentrubarbati #relatii #intalniri ",
+    "de": "#datingtipps #tippsfürmänner #beziehung ",
+    "tr": "#ilişkitavsiyeleri #erkeklereöneriler #flört ",
+    "lv": "#attiecības #padomivīriešiem #randiņi ",
+    "cs": "#vztahy #radyprochlapy #randění ",
+    "sk": "#vztahy #radyprechlapov #randenie ",
+    "es": "#consejosdecitas #consejosparahombres #ligar "
+  },
+  "slides": [
+    {
+      "type": "couverture",
+      "en": {
+        "titre": "HOW TO KEEP\nTHE SPARK\nALIVE."
+      },
+      "el": {
+        "titre": "ΠΩΣ ΝΑ ΚΡΑΤΗΣΕΙΣ\nΤΗ ΦΛΟΓΑ\nΖΩΝΤΑΝΗ."
+      },
+      "es-419": {
+        "titre": "CÓMO MANTENER\nVIVA LA\nCHISPA."
+      },
+      "it": {
+        "titre": "COME TENERE\nVIVA LA\nSCINTILLA."
+      },
+      "hu": {
+        "titre": "HOGYAN TARTSD\nÉLETBEN\nA SZIKRÁT."
+      },
+      "sr": {
+        "titre": "KAKO DA\nODRŽIŠ\nISKRU."
+      },
+      "pt-BR": {
+        "titre": "COMO MANTER\nA CHAMA\nACESA."
+      },
+      "ro": {
+        "titre": "CUM SĂ ȚII\nSCÂNTEIA\nVIE."
+      },
+      "de": {
+        "titre": "WIE DU\nDEN FUNKEN\nAM LEBEN HÄLTST."
+      },
+      "tr": {
+        "titre": "KIVILCIMI\nNASIL CANLI\nTUTARSIN."
+      },
+      "lv": {
+        "titre": "KĀ UZTURĒT\nDZIRKSTELI."
+      },
+      "cs": {
+        "titre": "JAK UDRŽET\nJISKRU."
+      },
+      "sk": {
+        "titre": "AKO UDRŽAŤ\nISKRU."
+      },
+      "es": {
+        "titre": "CÓMO MANTENER\nVIVA LA\nCHISPA."
+      }
+    },
+    {
+      "type": "conseil",
+      "en": {
+        "titre": "Keep dating her.",
+        "paragraphes": [
+          "A relationship isn't the finish line.",
+          "Plan a real date every week."
+        ]
+      },
+      "el": {
+        "titre": "Συνέχισε να τη φλερτάρεις.",
+        "paragraphes": [
+          "Η σχέση δεν είναι γραμμή τερματισμού.",
+          "Κανόνισε ένα αληθινό ραντεβού κάθε εβδομάδα."
+        ]
+      },
+      "es-419": {
+        "titre": "Sigue conquistándola.",
+        "paragraphes": [
+          "Una relación no es la meta final.",
+          "Planea una cita de verdad cada semana."
+        ]
+      },
+      "it": {
+        "titre": "Continua a corteggiarla.",
+        "paragraphes": [
+          "Una relazione non è il traguardo.",
+          "Organizza un vero appuntamento ogni settimana."
+        ]
+      },
+      "hu": {
+        "titre": "Továbbra is udvarolj neki.",
+        "paragraphes": [
+          "A kapcsolat nem a célvonal.",
+          "Szervezz egy igazi randit minden héten."
+        ]
+      },
+      "sr": {
+        "titre": "Nastavi da je osvajaš.",
+        "paragraphes": [
+          "Veza nije cilj.",
+          "Isplaniraj pravi sastanak svake nedelje."
+        ]
+      },
+      "pt-BR": {
+        "titre": "Continue conquistando ela.",
+        "paragraphes": [
+          "Relacionamento não é linha de chegada.",
+          "Planeje um encontro de verdade toda semana."
+        ]
+      },
+      "ro": {
+        "titre": "Continuă s-o cucerești.",
+        "paragraphes": [
+          "O relație nu e linia de sosire.",
+          "Plănuiește o întâlnire adevărată în fiecare săptămână."
+        ]
+      },
+      "de": {
+        "titre": "Hör nicht auf, sie zu daten.",
+        "paragraphes": [
+          "Eine Beziehung ist nicht die Ziellinie.",
+          "Plane jede Woche ein echtes Date."
+        ]
+      },
+      "tr": {
+        "titre": "Onu etkilemeye devam et.",
+        "paragraphes": [
+          "İlişki bitiş çizgisi değil.",
+          "Her hafta gerçek bir buluşma planla."
+        ]
+      },
+      "lv": {
+        "titre": "Turpini viņu iekarot.",
+        "paragraphes": [
+          "Attiecības nav finiša līnija.",
+          "Katru nedēļu ieplāno īstu randiņu."
+        ]
+      },
+      "cs": {
+        "titre": "Dál ji dobývej.",
+        "paragraphes": [
+          "Vztah není cílová páska.",
+          "Naplánuj každý týden opravdové rande."
+        ]
+      },
+      "sk": {
+        "titre": "Ďalej ju dobýjaj.",
+        "paragraphes": [
+          "Vzťah nie je cieľová páska.",
+          "Naplánuj každý týždeň skutočné rande."
+        ]
+      },
+      "es": {
+        "titre": "Sigue conquistándola.",
+        "paragraphes": [
+          "Una relación no es la meta final.",
+          "Planea una cita de verdad cada semana."
+        ]
+      }
+    },
+    {
+      "type": "conseil",
+      "en": {
+        "titre": "Notice the new things.",
+        "paragraphes": [
+          "A new haircut, a new book, a new worry.",
+          "See her as she is now,\nnot as she was."
+        ]
+      },
+      "el": {
+        "titre": "Πρόσεχε τα καινούργια.",
+        "paragraphes": [
+          "Νέο κούρεμα, νέο βιβλίο, νέα ανησυχία.",
+          "Δες τη όπως είναι τώρα, όχι όπως ήταν."
+        ]
+      },
+      "es-419": {
+        "titre": "Nota lo nuevo.",
+        "paragraphes": [
+          "Un corte nuevo, un libro nuevo, una preocupación nueva.",
+          "Mírala como es hoy, no como era."
+        ]
+      },
+      "it": {
+        "titre": "Nota le novità.",
+        "paragraphes": [
+          "Un taglio nuovo, un libro nuovo, una nuova preoccupazione.",
+          "Guardala com'è oggi, non com'era."
+        ]
+      },
+      "hu": {
+        "titre": "Vedd észre az újat.",
+        "paragraphes": [
+          "Új frizura, új könyv, új aggodalom.",
+          "Lásd olyannak, amilyen most, ne amilyen volt."
+        ]
+      },
+      "sr": {
+        "titre": "Primećuj novo.",
+        "paragraphes": [
+          "Nova frizura, nova knjiga, nova briga.",
+          "Gledaj je kakva je sada, ne kakva je bila."
+        ]
+      },
+      "pt-BR": {
+        "titre": "Repare no que é novo.",
+        "paragraphes": [
+          "Um corte novo, um livro novo, uma preocupação nova.",
+          "Veja ela como ela é hoje, não como era."
+        ]
+      },
+      "ro": {
+        "titre": "Observă ce e nou.",
+        "paragraphes": [
+          "O tunsoare nouă, o carte nouă, o grijă nouă.",
+          "Vez-o așa cum e acum, nu cum era."
+        ]
+      },
+      "de": {
+        "titre": "Bemerk das Neue.",
+        "paragraphes": [
+          "Ein neuer Haarschnitt, ein neues Buch, eine neue Sorge.",
+          "Sieh sie, wie sie heute ist, nicht wie sie war."
+        ]
+      },
+      "tr": {
+        "titre": "Yenilikleri fark et.",
+        "paragraphes": [
+          "Yeni bir saç, yeni bir kitap, yeni bir endişe.",
+          "Onu bugünkü haliyle gör, eskisiyle değil."
+        ]
+      },
+      "lv": {
+        "titre": "Pamani jauno.",
+        "paragraphes": [
+          "Jauns matu griezums, jauna grāmata, jaunas raizes.",
+          "Redzi viņu tādu, kāda viņa ir tagad, nevis bija."
+        ]
+      },
+      "cs": {
+        "titre": "Všímej si nového.",
+        "paragraphes": [
+          "Nový účes, nová kniha, nová starost.",
+          "Vnímej ji takovou, jaká je teď, ne jaká byla."
+        ]
+      },
+      "sk": {
+        "titre": "Všímaj si nové.",
+        "paragraphes": [
+          "Nový účes, nová kniha, nová starosť.",
+          "Vnímaj ju takú, aká je teraz, nie aká bola."
+        ]
+      },
+      "es": {
+        "titre": "Nota lo nuevo.",
+        "paragraphes": [
+          "Un corte nuevo, un libro nuevo, una preocupación nueva.",
+          "Mírala como es hoy, no como era."
+        ]
+      }
+    },
+    {
+      "type": "artura",
+      "image": "images/oeuvres/corot-riviere.jpg",
+      "en": {
+        "titre": "Share stories, not schedules.",
+        "avant": [
+          "Corot once bought a house for his friend Daumier, going blind and broke. Tell her stories like that."
+        ],
+        "apres": [
+          "I didn't know anything about art.\nArtura fixed that, one painting a day."
+        ]
+      },
+      "el": {
+        "titre": "Μοιράσου ιστορίες.",
+        "avant": [
+          "Ο Κορό αγόρασε κάποτε ένα σπίτι για τον φίλο του τον Ντομιέ, που έχανε την όρασή του και ήταν άφραγκος. Πες της τέτοιες ιστορίες."
+        ],
+        "apres": [
+          "Δεν ήξερα τίποτα για την τέχνη. Το Artura το έφτιαξε αυτό, έναν πίνακα τη μέρα."
+        ]
+      },
+      "es-419": {
+        "titre": "Comparte historias, no horarios.",
+        "avant": [
+          "Corot le compró una casa a su amigo Daumier, que se estaba quedando ciego y sin dinero. Cuéntale historias así."
+        ],
+        "apres": [
+          "No sabía nada de arte. Artura lo arregló, un cuadro al día."
+        ]
+      },
+      "it": {
+        "titre": "Condividi storie, non orari.",
+        "avant": [
+          "Corot comprò una casa al suo amico Daumier, che stava perdendo la vista ed era senza soldi. Raccontale storie così."
+        ],
+        "apres": [
+          "Non sapevo niente di arte. Artura ha sistemato tutto, un quadro al giorno."
+        ]
+      },
+      "hu": {
+        "titre": "Mesélj történeteket.",
+        "avant": [
+          "Corot egyszer házat vett barátjának, Daumier-nak, aki vakulóban és pénz nélkül volt. Mesélj neki ilyen történeteket."
+        ],
+        "apres": [
+          "Semmit sem tudtam a művészetről. Az Artura ezt megoldotta, napi egy festménnyel."
+        ]
+      },
+      "sr": {
+        "titre": "Deli priče, ne rasporede.",
+        "avant": [
+          "Koro je jednom kupio kuću prijatelju Domijeu, koji je gubio vid i bio bez novca. Pričaj joj takve priče."
+        ],
+        "apres": [
+          "Nisam znao ništa o umetnosti. Artura je to rešila, jedna slika dnevno."
+        ]
+      },
+      "pt-BR": {
+        "titre": "Divida histórias, não agendas.",
+        "avant": [
+          "Corot comprou uma casa para o amigo Daumier, que estava ficando cego e sem dinheiro. Conte histórias assim."
+        ],
+        "apres": [
+          "Eu não sabia nada de arte. O Artura resolveu isso, um quadro por dia."
+        ]
+      },
+      "ro": {
+        "titre": "Împarte povești, nu programe.",
+        "avant": [
+          "Corot i-a cumpărat odată o casă prietenului său Daumier, care orbea și rămăsese fără bani. Spune-i povești ca asta."
+        ],
+        "apres": [
+          "Nu știam nimic despre artă. Artura a rezolvat asta, câte un tablou pe zi."
+        ]
+      },
+      "de": {
+        "titre": "Teile Geschichten, nicht Termine.",
+        "avant": [
+          "Corot kaufte seinem Freund Daumier ein Haus, als der fast blind und pleite war. Erzähl ihr solche Geschichten."
+        ],
+        "apres": [
+          "Ich wusste nichts über Kunst. Artura hat das geändert, ein Gemälde pro Tag."
+        ]
+      },
+      "tr": {
+        "titre": "Program değil, hikâye paylaş.",
+        "avant": [
+          "Corot, gözleri görmez hale gelen ve parasız kalan arkadaşı Daumier'ye bir ev satın aldı. Ona böyle hikâyeler anlat."
+        ],
+        "apres": [
+          "Sanat hakkında hiçbir şey bilmiyordum. Artura bunu her gün bir tabloyla çözdü."
+        ]
+      },
+      "lv": {
+        "titre": "Dalies stāstos, ne grafikos.",
+        "avant": [
+          "Koro reiz nopirka māju draugam Domjē, kurš kļuva akls un bija bez naudas. Stāsti viņai šādus stāstus."
+        ],
+        "apres": [
+          "Es neko nezināju par mākslu. Artura to izlaboja, pa vienai gleznai dienā."
+        ]
+      },
+      "cs": {
+        "titre": "Sdílej příběhy, ne rozvrhy.",
+        "avant": [
+          "Corot jednou koupil dům svému příteli Daumierovi, který slepl a neměl peníze. Vyprávěj jí takové příběhy."
+        ],
+        "apres": [
+          "O umění jsem nevěděl nic. Artura to změnila, jeden obraz denně."
+        ]
+      },
+      "sk": {
+        "titre": "Zdieľaj príbehy, nie rozvrhy.",
+        "avant": [
+          "Corot raz kúpil dom svojmu priateľovi Daumierovi, ktorý slepol a nemal peniaze. Rozprávaj jej také príbehy."
+        ],
+        "apres": [
+          "O umení som nevedel nič. Artura to zmenila, jeden obraz denne."
+        ]
+      },
+      "es": {
+        "titre": "Comparte historias, no horarios.",
+        "avant": [
+          "Corot le compró una casa a su amigo Daumier, que se estaba quedando ciego y sin dinero. Cuéntale historias así."
+        ],
+        "apres": [
+          "No sabía nada de arte. Artura lo arregló, un cuadro al día."
+        ]
+      }
+    },
+    {
+      "type": "conseil",
+      "en": {
+        "titre": "Keep your own life.",
+        "paragraphes": [
+          "Your friends, your goals, your hobbies.",
+          "Two full lives make one strong couple."
+        ]
+      },
+      "el": {
+        "titre": "Κράτα τη δική σου ζωή.",
+        "paragraphes": [
+          "Τους φίλους σου, τους στόχους σου, τα χόμπι σου.",
+          "Δύο γεμάτες ζωές κάνουν ένα δυνατό ζευγάρι."
+        ]
+      },
+      "es-419": {
+        "titre": "Mantén tu propia vida.",
+        "paragraphes": [
+          "Tus amigos, tus metas, tus pasatiempos.",
+          "Dos vidas plenas hacen una pareja fuerte."
+        ]
+      },
+      "it": {
+        "titre": "Mantieni la tua vita.",
+        "paragraphes": [
+          "I tuoi amici, i tuoi obiettivi, i tuoi hobby.",
+          "Due vite piene fanno una coppia forte."
+        ]
+      },
+      "hu": {
+        "titre": "Tartsd meg a saját életed.",
+        "paragraphes": [
+          "A barátaidat, a céljaidat, a hobbijaidat.",
+          "Két teljes életből lesz egy erős pár."
+        ]
+      },
+      "sr": {
+        "titre": "Zadrži svoj život.",
+        "paragraphes": [
+          "Svoje prijatelje, ciljeve, hobije.",
+          "Dva puna života čine jak par."
+        ]
+      },
+      "pt-BR": {
+        "titre": "Mantenha sua vida.",
+        "paragraphes": [
+          "Seus amigos, seus objetivos, seus hobbies.",
+          "Duas vidas cheias fazem um casal forte."
+        ]
+      },
+      "ro": {
+        "titre": "Păstrează-ți viața ta.",
+        "paragraphes": [
+          "Prietenii, obiectivele, pasiunile tale.",
+          "Două vieți pline fac un cuplu puternic."
+        ]
+      },
+      "de": {
+        "titre": "Behalte dein eigenes Leben.",
+        "paragraphes": [
+          "Deine Freunde, deine Ziele, deine Hobbys.",
+          "Zwei volle Leben machen ein starkes Paar."
+        ]
+      },
+      "tr": {
+        "titre": "Kendi hayatını koru.",
+        "paragraphes": [
+          "Arkadaşların, hedeflerin, hobilerin.",
+          "İki dolu hayat güçlü bir çift yapar."
+        ]
+      },
+      "lv": {
+        "titre": "Saglabā savu dzīvi.",
+        "paragraphes": [
+          "Savus draugus, mērķus, hobijus.",
+          "Divas piepildītas dzīves veido stipru pāri."
+        ]
+      },
+      "cs": {
+        "titre": "Měj svůj vlastní život.",
+        "paragraphes": [
+          "Své přátele, cíle, koníčky.",
+          "Dva plné životy dělají silný pár."
+        ]
+      },
+      "sk": {
+        "titre": "Maj vlastný život.",
+        "paragraphes": [
+          "Svojich priateľov, ciele, koníčky.",
+          "Dva plné životy tvoria silný pár."
+        ]
+      },
+      "es": {
+        "titre": "Mantén tu propia vida.",
+        "paragraphes": [
+          "Tus amigos, tus metas, tus pasatiempos.",
+          "Dos vidas plenas hacen una pareja fuerte."
+        ]
+      }
+    },
+    {
+      "type": "conseil",
+      "en": {
+        "titre": "Say the small things.",
+        "paragraphes": [
+          "“You look beautiful today.”\n“Thank you for this.”",
+          "Small words, every day."
+        ]
+      },
+      "el": {
+        "titre": "Λέγε τα μικρά.",
+        "paragraphes": [
+          "«Είσαι πανέμορφη σήμερα.» «Σ' ευχαριστώ γι' αυτό.»",
+          "Μικρές λέξεις, κάθε μέρα."
+        ]
+      },
+      "es-419": {
+        "titre": "Di las cosas pequeñas.",
+        "paragraphes": [
+          "“Hoy te ves preciosa.” “Gracias por esto.”",
+          "Palabras pequeñas, cada día."
+        ]
+      },
+      "it": {
+        "titre": "Dì le piccole cose.",
+        "paragraphes": [
+          "“Oggi sei bellissima.” “Grazie per questo.”",
+          "Piccole parole, ogni giorno."
+        ]
+      },
+      "hu": {
+        "titre": "Mondd ki az apróságokat.",
+        "paragraphes": [
+          "„Gyönyörű vagy ma.” „Köszönöm ezt.”",
+          "Apró szavak, minden nap."
+        ]
+      },
+      "sr": {
+        "titre": "Govori sitnice.",
+        "paragraphes": [
+          "„Danas izgledaš prelepo.” „Hvala ti za ovo.”",
+          "Male reči, svaki dan."
+        ]
+      },
+      "pt-BR": {
+        "titre": "Diga as pequenas coisas.",
+        "paragraphes": [
+          "“Você está linda hoje.” “Obrigado por isso.”",
+          "Palavras pequenas, todo dia."
+        ]
+      },
+      "ro": {
+        "titre": "Spune lucrurile mici.",
+        "paragraphes": [
+          "„Arăți superb azi.” „Mulțumesc pentru asta.”",
+          "Cuvinte mici, în fiecare zi."
+        ]
+      },
+      "de": {
+        "titre": "Sag die kleinen Dinge.",
+        "paragraphes": [
+          "„Du siehst heute wunderschön aus.“ „Danke dafür.“",
+          "Kleine Worte, jeden Tag."
+        ]
+      },
+      "tr": {
+        "titre": "Küçük şeyleri söyle.",
+        "paragraphes": [
+          "“Bugün çok güzel görünüyorsun.” “Bunun için teşekkürler.”",
+          "Küçük kelimeler, her gün."
+        ]
+      },
+      "lv": {
+        "titre": "Saki mazās lietas.",
+        "paragraphes": [
+          "„Tu šodien izskaties brīnišķīgi.” „Paldies par šo.”",
+          "Mazi vārdi, katru dienu."
+        ]
+      },
+      "cs": {
+        "titre": "Říkej malé věci.",
+        "paragraphes": [
+          "„Dneska ti to moc sluší.“ „Díky za tohle.“",
+          "Malá slova, každý den."
+        ]
+      },
+      "sk": {
+        "titre": "Hovor malé veci.",
+        "paragraphes": [
+          "„Dnes ti to veľmi pristane.“ „Ďakujem za toto.“",
+          "Malé slová, každý deň."
+        ]
+      },
+      "es": {
+        "titre": "Di las cosas pequeñas.",
+        "paragraphes": [
+          "“Hoy estás preciosa.” “Gracias por esto.”",
+          "Palabras pequeñas, cada día."
+        ]
+      }
+    },
+    {
+      "type": "conseil",
+      "en": {
+        "titre": "The rule underneath all of it",
+        "paragraphes": [
+          "The spark doesn't die.\nIt gets ignored.",
+          "**A boy stops trying.**\n**A man keeps choosing her.**"
+        ]
+      },
+      "el": {
+        "titre": "Ο κανόνας πίσω από όλα",
+        "paragraphes": [
+          "Η φλόγα δεν πεθαίνει. Την αγνοούν.",
+          "**Το αγόρι σταματά να προσπαθεί.**\n**Ο άντρας συνεχίζει να τη διαλέγει.**"
+        ]
+      },
+      "es-419": {
+        "titre": "La regla detrás de todo",
+        "paragraphes": [
+          "La chispa no muere. Se descuida.",
+          "**Un niño deja de intentarlo.**\n**Un hombre la sigue eligiendo.**"
+        ]
+      },
+      "it": {
+        "titre": "La regola dietro a tutto",
+        "paragraphes": [
+          "La scintilla non muore. Viene trascurata.",
+          "**Un ragazzino smette di provarci.**\n**Un uomo continua a sceglierla.**"
+        ]
+      },
+      "hu": {
+        "titre": "A szabály mindezek mögött",
+        "paragraphes": [
+          "A szikra nem hal ki. Elhanyagolják.",
+          "**A kisfiú feladja.**\n**A férfi újra és újra őt választja.**"
+        ]
+      },
+      "sr": {
+        "titre": "Pravilo iza svega",
+        "paragraphes": [
+          "Iskra ne umire. Zanemari se.",
+          "**Dečak prestane da se trudi.**\n**Muškarac je i dalje bira.**"
+        ]
+      },
+      "pt-BR": {
+        "titre": "A regra por trás de tudo",
+        "paragraphes": [
+          "A chama não morre. É esquecida.",
+          "**O garoto para de tentar.**\n**O homem continua escolhendo ela.**"
+        ]
+      },
+      "ro": {
+        "titre": "Regula din spatele tuturor",
+        "paragraphes": [
+          "Scânteia nu moare. E neglijată.",
+          "**Băiatul nu se mai străduiește.**\n**Bărbatul o alege în continuare.**"
+        ]
+      },
+      "de": {
+        "titre": "Die Regel hinter allem",
+        "paragraphes": [
+          "Der Funke stirbt nicht. Er wird vernachlässigt.",
+          "**Ein Junge gibt sich keine Mühe mehr.**\n**Ein Mann wählt sie immer wieder.**"
+        ]
+      },
+      "tr": {
+        "titre": "Hepsinin altındaki kural",
+        "paragraphes": [
+          "Kıvılcım ölmez. İhmal edilir.",
+          "**Çocuk çabalamayı bırakır.**\n**Adam onu seçmeye devam eder.**"
+        ]
+      },
+      "lv": {
+        "titre": "Noteikums aiz visa",
+        "paragraphes": [
+          "Dzirkstele nenomirst. To atstāj novārtā.",
+          "**Puika pārstāj censties.**\n**Vīrietis viņu izvēlas atkal un atkal.**"
+        ]
+      },
+      "cs": {
+        "titre": "Pravidlo za tím vším",
+        "paragraphes": [
+          "Jiskra neumírá. Zanedbá se.",
+          "**Kluk se přestane snažit.**\n**Chlap si ji vybírá znovu a znovu.**"
+        ]
+      },
+      "sk": {
+        "titre": "Pravidlo za tým všetkým",
+        "paragraphes": [
+          "Iskra neumiera. Zanedbá sa.",
+          "**Chlapec sa prestane snažiť.**\n**Muž si ju vyberá znova a znova.**"
+        ]
+      },
+      "es": {
+        "titre": "La regla detrás de todo",
+        "paragraphes": [
+          "La chispa no muere. Se descuida.",
+          "**Un niño deja de intentarlo.**\n**Un hombre la sigue eligiendo.**"
+        ]
+      }
+    },
+    {
+      "type": "suivre",
+      "en": {
+        "gras": "Follow",
+        "suite": "what's next."
+      },
+      "el": {
+        "gras": "Ακολούθησε",
+        "milieu": " για να μη χάσεις",
+        "suite": "τι έρχεται μετά."
+      },
+      "es-419": {
+        "gras": "Sígueme",
+        "milieu": " para no perderte",
+        "suite": "lo que viene."
+      },
+      "it": {
+        "gras": "Seguimi",
+        "milieu": " per non perderti",
+        "suite": "il prossimo."
+      },
+      "hu": {
+        "gras": "Kövess,",
+        "milieu": " hogy ne maradj le",
+        "suite": "a következőről."
+      },
+      "sr": {
+        "gras": "Zaprati",
+        "milieu": " da ne propustiš",
+        "suite": "šta sledi."
+      },
+      "pt-BR": {
+        "gras": "Me siga",
+        "milieu": " para não perder",
+        "suite": "o que vem por aí."
+      },
+      "ro": {
+        "gras": "Urmărește-mă",
+        "milieu": " ca să nu ratezi",
+        "suite": "ce urmează."
+      },
+      "de": {
+        "gras": "Folge mir",
+        "milieu": ", damit du nichts",
+        "suite": "verpasst."
+      },
+      "tr": {
+        "gras": "Takip et,",
+        "milieu": " sıradakini",
+        "suite": "kaçırma."
+      },
+      "lv": {
+        "gras": "Seko,",
+        "milieu": " lai nepalaistu garām",
+        "suite": "nākamo."
+      },
+      "cs": {
+        "gras": "Sleduj mě,",
+        "milieu": " ať ti neuteče",
+        "suite": "další díl."
+      },
+      "sk": {
+        "gras": "Sleduj ma,",
+        "milieu": " nech ti neujde",
+        "suite": "ďalšia časť."
+      },
+      "es": {
+        "gras": "Sígueme",
+        "milieu": " para no perderte",
+        "suite": "lo que viene."
+      }
+    }
+  ]
+}

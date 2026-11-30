@@ -1544,7 +1544,7 @@ export const fr = {
       aucunSlideshow: "Aucun slideshow valide et importé pour ce label.",
       selection: "Sélection",
       retirer: "Retirer",
-      nuit: "Indisponible pendant la nuit (minuit et rattrapage de 4 h, heure UTC) : le modèle est partagé avec la vraie assignation.",
+      nuit: "Indisponible de minuit à 1 h 30 (heure de Paris) et pendant le rattrapage de 4 h UTC : le modèle est partagé avec la vraie assignation.",
       lancer: "Tester (IA, rien n'est enregistré)",
       enCours: "Test en cours…",
       promptPertinenceVide: "Prompt « {{cle}} » vide : la notation est impossible (le rattrapage refuserait de démarrer). Remplis-le dans Prompts.",

@@ -187,5 +187,9 @@ export function totalEcritures(r: Pick<AssignationABlancResultat, "ecrituresEvit
  */
 export function iaBloqueeParLaNuit(maintenant: Date = new Date()): boolean {
   const m = maintenant.getUTCHours() * 60 + maintenant.getUTCMinutes();
-  return (m >= 21 * 60 + 45) || m < 30 || (m >= 3 * 60 + 45 && m < 5 * 60 + 30);
+  // 30/11 (Max) : la nuit, de minuit à 1 h 30 heure de Paris (le run de minuit part à 0 h à Paris).
+  const p = new Intl.DateTimeFormat("en-GB", { timeZone: "Europe/Paris", hour: "2-digit", minute: "2-digit", hourCycle: "h23" })
+    .formatToParts(maintenant);
+  const paris = (Number(p.find((x) => x.type === "hour")?.value ?? 0) % 24) * 60 + Number(p.find((x) => x.type === "minute")?.value ?? 0);
+  return paris < 90 || (m >= 3 * 60 + 45 && m < 5 * 60 + 30);
 }

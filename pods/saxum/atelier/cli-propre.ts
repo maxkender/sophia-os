@@ -65,13 +65,15 @@ for (const [i, f] of fichiers.entries()) {
   ctx.drawImage(await loadImage(f), x, y, lv, hv);
   ctx.fillStyle = "#ffd76a";
   ctx.font = "20px 'Inter Medium'";
-  ctx.fillText(`#${i + 1}`, x + 6, y + 26);
-  const ref = await loadImage(join(RACINE, s.reference));
-  const rh = Math.round((rl * ref.height) / ref.width);
-  ctx.drawImage(ref, x + lv - rl, y + hv + 10, rl, rh);
+  ctx.fillText(`#${i + 1}${s.app ? " · slide de l'appli (l'OS écrit la pub)" : ""}`, x + 6, y + 26);
+  // La slide de l'appli n'existe pas chez lui : sa référence est l'image propre elle-même.
+  const ref = await loadImage(s.reference === "propre" ? f : join(RACINE, s.reference));
+  const k = Math.min(rl / ref.width, (ht - 16) / ref.height);
+  const rw = Math.round(ref.width * k), rh = Math.round(ref.height * k);
+  ctx.drawImage(ref, x + lv - rw, y + hv + 10, rw, rh);
   ctx.strokeStyle = "#ffd76a";
   ctx.lineWidth = 2;
-  ctx.strokeRect(x + lv - rl, y + hv + 10, rl, rh);
+  ctx.strokeRect(x + lv - rw, y + hv + 10, rw, rh);
   ctx.fillStyle = "#ffffff";
   ctx.font = "18px 'Inter Medium'";
   lignes(ctx, s.texte, lv - rl - 14).slice(0, 8).forEach((ln, k) => ctx.fillText(ln, x + 2, y + hv + 32 + k * 22));

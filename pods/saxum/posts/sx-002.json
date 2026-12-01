@@ -13,7 +13,7 @@
     "url": "https://www.tiktok.com/music/Originalton-7710353262696991520"
   },
   "type_bleo": "full_test",
-  "notes": "MODE TEXTE (Adrien, 01/12 : « je veux pas de texte burnt in », sx-001 rejeté). Son tube « Glow up tips for white guys » (213,5 k vues, 25/11) : ses 6 slides et une de ses grilles de repas (son post « 24H debloating guide », slide 5) en 5e, « Eat healthy and track your carbs », un conseil de la liste SANS appli (l'OS place lui-même la slide Calyra). Images propres : ses légendes effacées en recopiant la case propre de la diagonale (sa couverture : son texte refait en masque), ses marques effacées (Vaseline, betterbody foods, Earth's Finest, Beauty of Joseon), le badge du pot de coco effacé sans étiquette vide, son « join our free community link in bio » et un filigrane effacés. « Vaseline to moisturize lips » devient « Lip balm to moisturize lips ». Les images sont en 9:16 (sa grille 3:4 au centre, des bandes noires comme TikTok l'affiche) : la banque refuse un autre format.",
+  "notes": "MODE TEXTE (Adrien, 01/12 : « je veux pas de texte burnt in », sx-001 rejeté). Son tube « Glow up tips for white guys » (213,5 k vues, 25/11) : ses 6 slides et, en 5e, la slide de l'appli (Adrien, 01/12 : « juste ajouter une slide avec division en 4 avec de la bouffe et ajout de calyra », « pas forcément la dernière slide ») : sa grille de repas (son post « 24H debloating guide », slide 5) et, sur sa case du bas à gauche (une photo en double), le téléphone avec la vraie capture de Calyra (libellés en anglais), sans logo à part ; son texte « Eat healthy and track your carbs » reste sans appli, l'OS y écrit la pub (`slide_app`). Images propres : ses légendes effacées en recopiant la case propre de la diagonale (sa couverture : ses cases du haut recadrées sur leur partie propre), ses marques effacées (Vaseline, betterbody foods, Earth's Finest, Beauty of Joseon), l'étiquette du pot de coco refaite par un raccord, son « join our free community link in bio » et un filigrane effacés. « Vaseline to moisturize lips » devient « Lip balm to moisturize lips ». Les images sont en 9:16 (sa grille 3:4 au centre) : la banque refuse un autre format.",
   "images": {
     "images/source/7712186060532354343/1.jpg": {
       "source": "saxum",
@@ -423,8 +423,37 @@
       "texte": "Eat healthy and track your carbs",
       "reference": "images/source/7691742207736368416/5.jpg",
       "banque": {
-        "legende": "grid of healthy breakfast plates from above: avocado toast, scrambled eggs, eggs with spinach, berries and cherry tomatoes",
-        "media_id": "f75b7b9f-cc50-4c61-ab7a-0647192371c7"
+        "legende": "grid of healthy breakfast plates: avocado toast, scrambled eggs, berries, with a phone showing the Calyra calorie and macro tracker home screen on one square",
+        "media_id": "6caae0fd-6b3d-4c8c-8c5a-1baa8a9755e1"
+      },
+      "app": true,
+      "calyra": {
+        "box": [
+          60,
+          995,
+          420,
+          680
+        ],
+        "rotation": -3,
+        "carte": {
+          "mois": "February 2026",
+          "jours": [
+            "MON",
+            "TUE",
+            "WED",
+            "THU",
+            "FRI",
+            "SAT",
+            "SUN"
+          ],
+          "calories": "Calories",
+          "proteines": "Protein",
+          "lipides": "Fat",
+          "glucides": "Carbs",
+          "micronutriments": "Micronutrients",
+          "voir_tout": "See all",
+          "calcium": "Calcium"
+        }
       },
       "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/pods/remakes_saxum/references/sx-002/5.jpg"
     },

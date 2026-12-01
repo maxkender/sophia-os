@@ -6,6 +6,8 @@ import { useState } from "react";
 
 import { Badge } from "@/components/ui/badge";
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
+import { Chargement, ErreurChargement } from "@/components/ui/etats";
+import { Table, TBody, TCell, TH, THead, TRow } from "@/components/ui/tableau";
 import { cn } from "@/lib/utils";
 
 import { canalNudge, ETAPES, filtrerSuivi, lireSuiviRuul } from "./suivi";
@@ -31,7 +33,7 @@ export function SuiviRuul() {
   return (
     <Card data-testid="suivi-ruul">
       <CardHeader>
-        <CardTitle className="text-base">Suivi Ruul par posteur</CardTitle>
+        <CardTitle>Suivi Ruul par posteur</CardTitle>
         <CardDescription>Étape, dernier email (adresse, livré ?), dernier nudge et canal, STOP, paie prévue au prochain lot et pourquoi.</CardDescription>
         {a && (
           <div className="flex flex-wrap gap-2 pt-2" data-testid="alertes-ruul">
@@ -57,72 +59,70 @@ export function SuiviRuul() {
           ))}
         </div>
         {q.isLoading ? (
-          <p className="text-sm text-muted-foreground">Chargement…</p>
+          <Chargement />
         ) : q.error ? (
-          <p className="text-sm text-destructive">{(q.error as Error).message}</p>
+          <ErreurChargement erreur={q.error} />
         ) : !liste.length ? (
           <p className="text-sm text-muted-foreground">Personne dans ce filtre.</p>
         ) : (
-          <div className="overflow-x-auto">
-            <table className="w-full text-sm">
-              <thead>
-                <tr className="border-b text-left text-xs text-muted-foreground">
-                  <th className="py-2 pr-2">Posteur</th>
-                  <th className="py-2 pr-2">Étape</th>
-                  <th className="py-2 pr-2">Dernier email</th>
-                  <th className="py-2 pr-2">Dernier nudge</th>
-                  <th className="py-2 pr-2">STOP</th>
-                  <th className="py-2 pr-2">Paie prévue</th>
-                </tr>
-              </thead>
-              <tbody>
+            <Table>
+              <THead>
+                <TRow>
+                  <TH>Posteur</TH>
+                  <TH>Étape</TH>
+                  <TH>Dernier email</TH>
+                  <TH>Dernier nudge</TH>
+                  <TH>STOP</TH>
+                  <TH>Paie prévue</TH>
+                </TRow>
+              </THead>
+              <TBody>
                 {liste.map((p) => (
-                  <tr key={p.poster_id} className="border-b align-top last:border-0" data-testid="suivi-ruul-ligne">
-                    <td className="py-2 pr-2">
+                  <TRow key={p.poster_id} className="align-top" data-testid="suivi-ruul-ligne">
+                    <TCell>
                       <div className="font-medium">{p.nom ?? "—"}</div>
                       <div className="text-xs text-muted-foreground">
                         {p.handle ? `@${p.handle}` : "sans @"}
                         {p.jamais_trouve && <span className="ml-1 font-medium text-destructive">· jamais trouvé sur TikTok</span>}
                       </div>
-                    </td>
-                    <td className="py-2 pr-2">
+                    </TCell>
+                    <TCell>
                       <Badge variant={p.etape === "ready" ? "default" : "secondary"}>{ETAPES[p.etape]}</Badge>
                       {p.identite_refusee && <div className="text-xs text-destructive">identité refusée</div>}
-                    </td>
-                    <td className="py-2 pr-2 text-xs">
+                    </TCell>
+                    <TCell className="text-xs">
                       {p.dernier_email ? (
                         <>
                           <div>{p.dernier_email.objet ?? "Email"} · {jjmm(p.dernier_email.at)}</div>
                           <div className="text-muted-foreground">{p.dernier_email.destinataire}</div>
-                          <div className={p.dernier_email.livre ? "text-emerald-700 dark:text-emerald-300" : "text-destructive"}>
+                          <div className={p.dernier_email.livre ? "text-success-foreground" : "text-destructive"}>
                             {p.dernier_email.livre ? "livré" : `non livré (${p.dernier_email.statut ?? "?"})`}
                           </div>
                         </>
                       ) : "—"}
                       {!p.adresse && <div className="font-medium text-destructive">pas d'email valide</div>}
-                    </td>
-                    <td className="py-2 pr-2 text-xs">
+                    </TCell>
+                    <TCell className="text-xs">
                       {p.dernier_nudge ? (
                         <>
                           <div>{jjmm(p.dernier_nudge.at)} · {canalNudge(p.dernier_nudge)}</div>
                           {p.dernier_nudge.erreur && <div className="text-muted-foreground">{p.dernier_nudge.erreur}</div>}
                         </>
                       ) : "—"}
-                    </td>
-                    <td className="py-2 pr-2 text-xs">{p.stop_at ? <span className="font-medium text-destructive">STOP le {jjmm(p.stop_at)}</span> : "—"}</td>
-                    <td className="py-2 pr-2 text-xs">
+                    </TCell>
+                    <TCell className="text-xs">{p.stop_at ? <span className="font-medium text-destructive">STOP le {jjmm(p.stop_at)}</span> : "—"}</TCell>
+                    <TCell className="text-xs">
                       {p.paie ? (
                         <>
                           <div className="font-medium">{p.paie.montant} $ · semaine du {jjmm(p.paie.semaine)} · {p.paie.statut}</div>
                           {p.paie.pourquoi && <div className="text-muted-foreground">{p.paie.pourquoi}</div>}
                         </>
                       ) : "—"}
-                    </td>
-                  </tr>
+                    </TCell>
+                  </TRow>
                 ))}
-              </tbody>
-            </table>
-          </div>
+              </TBody>
+            </Table>
         )}
       </CardContent>
     </Card>

@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
 
-import { engageUsd, erreurSujet, lireLangues, rangerSujets, type SujetRecherche } from "./sujets";
+import { dansCombien, engageUsd, erreurSujet, lireLangues, minutesAvantPassage, rangerSujets, RECHERCHE_LIBRE, type SujetRecherche } from "./sujets";
 
 const sujet = (o: Partial<SujetRecherche>): SujetRecherche => ({
   id: "s1", sujet: "l'art : tableaux, sculptures", consigne: null, langues: [], labelNom: null, budgetUsd: 12, cartesMax: 15, jour: "2026-11-24",
@@ -40,5 +40,23 @@ describe("les sujets de recherche des éclaireurs", () => {
 
   it("compte ce que les sujets ouverts peuvent encore coûter", () => {
     expect(engageUsd([sujet({ budgetUsd: 12, depenseUsd: 4.5 }), sujet({ budgetUsd: 10, depenseUsd: 11 }), sujet({ budgetUsd: 3 })])).toBe(10.5);
+  });
+
+  it("dit dans combien de minutes passe le prochain agent, heure de Paris", () => {
+    // 30/11 : Paris est à UTC+1. 10 h 05 à Paris → passage de 10 h 23.
+    expect(minutesAvantPassage(new Date("2026-11-30T09:05:00Z"))).toBe(18);
+    // 10 h 23 pile : c'est le suivant, 10 h 43.
+    expect(minutesAvantPassage(new Date("2026-11-30T09:23:00Z"))).toBe(20);
+    // 21 h 50 : plus de passage ce soir, le premier du lendemain est à 8 h 03.
+    expect(minutesAvantPassage(new Date("2026-11-30T20:50:00Z"))).toBe(10 * 60 + 13);
+    // 6 h en été (UTC+2) : 8 h 03.
+    expect(minutesAvantPassage(new Date("2026-07-01T04:00:00Z"))).toBe(123);
+    expect(dansCombien(18)).toBe("dans 18 min");
+    expect(dansCombien(613)).toBe("dans 10 h 13");
+    expect(dansCombien(120)).toBe("dans 2 h");
+  });
+
+  it("la recherche libre d'un clic est un sujet valable", () => {
+    expect(erreurSujet(RECHERCHE_LIBRE)).toBeNull();
   });
 });

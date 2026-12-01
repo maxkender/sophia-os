@@ -1,0 +1,3397 @@
+{
+ "id": "sg-058",
+ "type_bleo": "full_test",
+ "titre": {
+  "fr": "Compétences 10/10 pour bien manger sans te ruiner",
+  "en": "10/10 skills to eat well without going broke",
+  "de": "10/10-Skills, um gut zu essen, ohne pleite zu gehen",
+  "it": "Abilità 10/10 per mangiare bene senza spendere una fortuna",
+  "pt-BR": "Habilidades 10/10 pra comer bem sem gastar muito",
+  "tr": "Para harcamadan iyi beslenmen için 10/10 beceriler",
+  "ro": "Abilități 10/10 ca să mănânci bine fără să te ruinezi",
+  "cs": "Dovednosti 10/10, se kterými budeš jíst dobře a levně",
+  "hu": "10/10-es készségek, hogy jól egyél és ne menj csődbe",
+  "el": "Δεξιότητες 10/10 για να τρως καλά χωρίς να ξοδεύεσαι",
+  "sr": "Veštine 10/10 da se dobro hraniš, a da ne bankrotiraš",
+  "es": "Habilidades 10/10 para comer bien sin arruinarte",
+  "es-419": "Habilidades 10/10 para comer bien sin gastar de más",
+  "pl": "Umiejętności 10/10, by dobrze jeść i nie zbankrutować",
+  "sk": "Zručnosti 10/10, vďaka ktorým budeš jesť dobre a lacno",
+  "hr": "Vještine 10/10 da se dobro hraniš, a ne bankrotiraš",
+  "sv": "10/10-färdigheter för att äta gott utan att bli pank",
+  "lv": "10/10 prasmes, lai labi ēstu un nebankrotētu",
+  "bg": "Умения 10/10, с които да ядеш добре, без да фалираш",
+  "fi": "10/10-taidot, joilla syöt hyvin ilman että rahat loppuvat",
+  "lt": "10/10 įgūdžiai, kad valgytum gerai ir nebankrutuotum"
+ },
+ "legendes": {
+  "fr": "Compétences 10/10 pour bien manger sans te ruiner #apprendresurtiktok #learnontiktok #developpementpersonnel",
+  "en": "10/10 skills to eat well without going broke #learnontiktok #selfimprovement #skills",
+  "de": "10/10-Skills, um gut zu essen, ohne pleite zu gehen #lernenmittiktok #persönlichkeitsentwicklung #skills",
+  "it": "Abilità 10/10 per mangiare bene senza spendere una fortuna #imparacontiktok #crescitapersonale #skills",
+  "pt-BR": "Habilidades 10/10 pra comer bem sem gastar muito #aprendanotiktok #desenvolvimentopessoal #habilidades",
+  "tr": "Para harcamadan iyi beslenmen için 10/10 beceriler #tiktoktaöğren #kişiselgelişim #beceriler",
+  "ro": "Abilități 10/10 ca să mănânci bine fără să te ruinezi #invatapetiktok #dezvoltarepersonala #abilitati",
+  "cs": "Dovednosti 10/10, se kterými budeš jíst dobře a levně #učímesenatiktoku #osobnírozvoj #dovednosti",
+  "hu": "10/10-es készségek, hogy jól egyél és ne menj csődbe #tanuljtiktokon #önfejlesztés #készségek",
+  "el": "Δεξιότητες 10/10 για να τρως καλά χωρίς να ξοδεύεσαι #μάθεστοtiktok #αυτοβελτίωση #δεξιότητες",
+  "sr": "Veštine 10/10 da se dobro hraniš, a da ne bankrotiraš #učinatiktoku #samorazvoj #veštine",
+  "es": "Habilidades 10/10 para comer bien sin arruinarte #aprendeentiktok #desarrollopersonal #habilidades",
+  "es-419": "Habilidades 10/10 para comer bien sin gastar de más #aprendeentiktok #desarrollopersonal #habilidades",
+  "pl": "Umiejętności 10/10, by dobrze jeść i nie zbankrutować #uczsięnatiktoku #rozwójosobisty #umiejętności",
+  "sk": "Zručnosti 10/10, vďaka ktorým budeš jesť dobre a lacno #učímesanatiktoku #osobnýrozvoj #zručnosti",
+  "hr": "Vještine 10/10 da se dobro hraniš, a ne bankrotiraš #učinatiktoku #osobnirazvoj #vještine",
+  "sv": "10/10-färdigheter för att äta gott utan att bli pank #lärdigpåtiktok #självutveckling #färdigheter",
+  "lv": "10/10 prasmes, lai labi ēstu un nebankrotētu #mācītiestiktokā #pašattīstība #prasmes",
+  "bg": "Умения 10/10, с които да ядеш добре, без да фалираш #учисвтикток #саморазвитие #умения",
+  "fi": "10/10-taidot, joilla syöt hyvin ilman että rahat loppuvat #opitiktokissa #itsensäkehittäminen #taidot",
+  "lt": "10/10 įgūdžiai, kad valgytum gerai ir nebankrutuotum #mokykistiktoke #saviugda #įgūdžiai"
+ },
+ "musique": {
+  "titre": "original sound - Jacob . P",
+  "url": "https://www.tiktok.com/music/original-sound-7579742033737239318"
+ },
+ "notes": "Full test du 01/12 : promesse neuve « bien manger sans te ruiner » (cuisine maison à petit budget). Étapes : pain maison, pâtes fraîches, sauce tomate, Sophia en étape 4 (cta C, « DÉVORER / DES LEÇONS »), crêpes, cuisiner pour la semaine (meal prep). Musique de sg-046. Vraies vidéos natives, titres d'origine. Écarts : en lv et bg, l'étape meal prep devient « planifier le menu de la semaine » (vidéos BIOR et Tina's Good Food) ; titres de/pl/sr/tr remis en natif (YouTube rendait la traduction de la chaîne).",
+ "slides": [
+  {
+   "type": "couverture",
+   "fr": {
+    "lignes": [
+     {
+      "t": "COMPÉTENCES",
+      "couleur": "brun",
+      "cap": 144
+     },
+     {
+      "t": "POUR BIEN MANGER",
+      "cap": 130
+     },
+     {
+      "t": "SANS TE",
+      "couleur": "brun",
+      "cap": 210
+     },
+     {
+      "t": "RUINER",
+      "cap": 150
+     }
+    ]
+   },
+   "en": {
+    "lignes": [
+     {
+      "t": "SKILLS",
+      "couleur": "brun",
+      "cap": 144
+     },
+     {
+      "t": "TO EAT WELL",
+      "cap": 130
+     },
+     {
+      "t": "WITHOUT",
+      "couleur": "brun",
+      "cap": 210
+     },
+     {
+      "t": "GOING BROKE",
+      "cap": 150
+     }
+    ]
+   },
+   "de": {
+    "lignes": [
+     {
+      "t": "SKILLS,",
+      "couleur": "brun",
+      "cap": 144
+     },
+     {
+      "t": "UM GUT ZU ESSEN,",
+      "cap": 130
+     },
+     {
+      "t": "OHNE PLEITE",
+      "couleur": "brun",
+      "cap": 210
+     },
+     {
+      "t": "ZU GEHEN",
+      "cap": 150
+     }
+    ]
+   },
+   "it": {
+    "lignes": [
+     {
+      "t": "ABILITÀ",
+      "couleur": "brun",
+      "cap": 144
+     },
+     {
+      "t": "PER MANGIARE BENE",
+      "cap": 130
+     },
+     {
+      "t": "SENZA SPENDERE",
+      "couleur": "brun",
+      "cap": 210
+     },
+     {
+      "t": "UNA FORTUNA",
+      "cap": 150
+     }
+    ]
+   },
+   "pt-BR": {
+    "lignes": [
+     {
+      "t": "HABILIDADES",
+      "couleur": "brun",
+      "cap": 144
+     },
+     {
+      "t": "PRA COMER BEM",
+      "cap": 130
+     },
+     {
+      "t": "SEM GASTAR",
+      "couleur": "brun",
+      "cap": 210
+     },
+     {
+      "t": "MUITO",
+      "cap": 150
+     }
+    ]
+   },
+   "tr": {
+    "lignes": [
+     {
+      "t": "PARA HARCAMADAN",
+      "couleur": "brun",
+      "cap": 144
+     },
+     {
+      "t": "İYİ BESLENMEN",
+      "cap": 130
+     },
+     {
+      "t": "İÇİN",
+      "couleur": "brun",
+      "cap": 210
+     },
+     {
+      "t": "BECERİLER",
+      "cap": 150
+     }
+    ]
+   },
+   "ro": {
+    "lignes": [
+     {
+      "t": "ABILITĂȚI",
+      "couleur": "brun",
+      "cap": 144
+     },
+     {
+      "t": "CA SĂ MĂNÂNCI BINE",
+      "cap": 130
+     },
+     {
+      "t": "FĂRĂ SĂ TE",
+      "couleur": "brun",
+      "cap": 210
+     },
+     {
+      "t": "RUINEZI",
+      "cap": 150
+     }
+    ]
+   },
+   "cs": {
+    "lignes": [
+     {
+      "t": "DOVEDNOSTI,",
+      "couleur": "brun",
+      "cap": 144
+     },
+     {
+      "t": "SE KTERÝMI BUDEŠ",
+      "cap": 130
+     },
+     {
+      "t": "JÍST DOBŘE",
+      "couleur": "brun",
+      "cap": 210
+     },
+     {
+      "t": "A LEVNĚ",
+      "cap": 150
+     }
+    ]
+   },
+   "hu": {
+    "lignes": [
+     {
+      "t": "KÉSZSÉGEK,",
+      "couleur": "brun",
+      "cap": 144
+     },
+     {
+      "t": "HOGY JÓL EGYÉL",
+      "cap": 130
+     },
+     {
+      "t": "ÉS NE MENJ",
+      "couleur": "brun",
+      "cap": 210
+     },
+     {
+      "t": "CSŐDBE",
+      "cap": 150
+     }
+    ]
+   },
+   "el": {
+    "lignes": [
+     {
+      "t": "ΔΕΞΙΟΤΗΤΕΣ",
+      "couleur": "brun",
+      "cap": 144
+     },
+     {
+      "t": "ΓΙΑ ΝΑ ΤΡΩΣ ΚΑΛΑ",
+      "cap": 130
+     },
+     {
+      "t": "ΧΩΡΙΣ ΝΑ",
+      "couleur": "brun",
+      "cap": 210
+     },
+     {
+      "t": "ΞΟΔΕΥΕΣΑΙ",
+      "cap": 150
+     }
+    ]
+   },
+   "sr": {
+    "lignes": [
+     {
+      "t": "VEŠTINE",
+      "couleur": "brun",
+      "cap": 144
+     },
+     {
+      "t": "DA SE DOBRO HRANIŠ,",
+      "cap": 130
+     },
+     {
+      "t": "A DA NE",
+      "couleur": "brun",
+      "cap": 210
+     },
+     {
+      "t": "BANKROTIRAŠ",
+      "cap": 150
+     }
+    ]
+   },
+   "es": {
+    "lignes": [
+     {
+      "t": "HABILIDADES",
+      "couleur": "brun",
+      "cap": 144
+     },
+     {
+      "t": "PARA COMER BIEN",
+      "cap": 130
+     },
+     {
+      "t": "SIN",
+      "couleur": "brun",
+      "cap": 210
+     },
+     {
+      "t": "ARRUINARTE",
+      "cap": 150
+     }
+    ]
+   },
+   "es-419": {
+    "lignes": [
+     {
+      "t": "HABILIDADES",
+      "couleur": "brun",
+      "cap": 144
+     },
+     {
+      "t": "PARA COMER BIEN",
+      "cap": 130
+     },
+     {
+      "t": "SIN GASTAR",
+      "couleur": "brun",
+      "cap": 210
+     },
+     {
+      "t": "DE MÁS",
+      "cap": 150
+     }
+    ]
+   },
+   "pl": {
+    "lignes": [
+     {
+      "t": "UMIEJĘTNOŚCI,",
+      "couleur": "brun",
+      "cap": 144
+     },
+     {
+      "t": "BY DOBRZE JEŚĆ",
+      "cap": 130
+     },
+     {
+      "t": "I NIE",
+      "couleur": "brun",
+      "cap": 210
+     },
+     {
+      "t": "ZBANKRUTOWAĆ",
+      "cap": 150
+     }
+    ]
+   },
+   "sk": {
+    "lignes": [
+     {
+      "t": "ZRUČNOSTI,",
+      "couleur": "brun",
+      "cap": 144
+     },
+     {
+      "t": "VĎAKA KTORÝM BUDEŠ",
+      "cap": 130
+     },
+     {
+      "t": "JESŤ DOBRE",
+      "couleur": "brun",
+      "cap": 210
+     },
+     {
+      "t": "A LACNO",
+      "cap": 150
+     }
+    ]
+   },
+   "hr": {
+    "lignes": [
+     {
+      "t": "VJEŠTINE",
+      "couleur": "brun",
+      "cap": 144
+     },
+     {
+      "t": "DA SE DOBRO HRANIŠ,",
+      "cap": 130
+     },
+     {
+      "t": "A NE",
+      "couleur": "brun",
+      "cap": 210
+     },
+     {
+      "t": "BANKROTIRAŠ",
+      "cap": 150
+     }
+    ]
+   },
+   "sv": {
+    "lignes": [
+     {
+      "t": "FÄRDIGHETER",
+      "couleur": "brun",
+      "cap": 144
+     },
+     {
+      "t": "FÖR ATT ÄTA GOTT",
+      "cap": 130
+     },
+     {
+      "t": "UTAN ATT",
+      "couleur": "brun",
+      "cap": 210
+     },
+     {
+      "t": "BLI PANK",
+      "cap": 150
+     }
+    ]
+   },
+   "lv": {
+    "lignes": [
+     {
+      "t": "PRASMES,",
+      "couleur": "brun",
+      "cap": 144
+     },
+     {
+      "t": "LAI LABI ĒSTU",
+      "cap": 130
+     },
+     {
+      "t": "UN",
+      "couleur": "brun",
+      "cap": 210
+     },
+     {
+      "t": "NEBANKROTĒTU",
+      "cap": 150
+     }
+    ]
+   },
+   "bg": {
+    "lignes": [
+     {
+      "t": "УМЕНИЯ,",
+      "couleur": "brun",
+      "cap": 144
+     },
+     {
+      "t": "С КОИТО ДА ЯДЕШ",
+      "cap": 130
+     },
+     {
+      "t": "ДОБРЕ, БЕЗ",
+      "couleur": "brun",
+      "cap": 210
+     },
+     {
+      "t": "ДА ФАЛИРАШ",
+      "cap": 150
+     }
+    ]
+   },
+   "fi": {
+    "lignes": [
+     {
+      "t": "TAIDOT,",
+      "couleur": "brun",
+      "cap": 144
+     },
+     {
+      "t": "JOILLA SYÖT HYVIN",
+      "cap": 130
+     },
+     {
+      "t": "ILMAN ETTÄ",
+      "couleur": "brun",
+      "cap": 210
+     },
+     {
+      "t": "RAHAT LOPPUVAT",
+      "cap": 150
+     }
+    ]
+   },
+   "lt": {
+    "lignes": [
+     {
+      "t": "ĮGŪDŽIAI,",
+      "couleur": "brun",
+      "cap": 144
+     },
+     {
+      "t": "KAD VALGYTUM",
+      "cap": 130
+     },
+     {
+      "t": "GERAI IR",
+      "couleur": "brun",
+      "cap": 210
+     },
+     {
+      "t": "NEBANKRUTUOTUM",
+      "cap": 150
+     }
+    ]
+   }
+  },
+  {
+   "type": "etape",
+   "fr": {
+    "titre": [
+     "FAIRE SON",
+     [
+      {
+       "t": "PAIN MAISON",
+       "couleur": "#d0a239"
+      }
+     ]
+    ],
+    "video": {
+     "id": "47Pw_P_RMdg",
+     "titre": "Pain maison : la recette facile pour faire son pain soi-même",
+     "chaine": "750g",
+     "vues": "1,2 M de vues",
+     "date": "il y a 14 ans",
+     "duree": "3:18",
+     "avatar": "https://yt3.ggpht.com/JcO3vwva6-fbfK_Rm2dIdIRQ4-owfjiYZKQabYPcNMvdsN9ClM0JRf5K9_fgQKhrVl8Qrpn5AHI=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "2-3 heures pour apprendre"
+    ]
+   },
+   "en": {
+    "titre": [
+     "BAKE YOUR",
+     [
+      {
+       "t": "OWN BREAD",
+       "couleur": "#d0a239"
+      }
+     ]
+    ],
+    "video": {
+     "id": "Vb1Am5uD3ss",
+     "titre": "4 Ingredients! No knead bread! Everyone can make this homemade bread!",
+     "chaine": "Liza’s Delicious recipes",
+     "vues": "5M views",
+     "date": "3 years ago",
+     "duree": "3:04",
+     "avatar": "https://yt3.ggpht.com/P1mmsGUjIZ5MnsZkbOL0aeAaYQHUtFzF9KS2g8IUAwTG-loWw74LexMXcIBs6MK2nYtCrOTJmcA=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "2-3 hours to learn"
+    ]
+   },
+   "de": {
+    "titre": [
+     "EIGENES",
+     [
+      {
+       "t": "BROT BACKEN",
+       "couleur": "#d0a239"
+      }
+     ]
+    ],
+    "video": {
+     "id": "s2BKbT5QiOw",
+     "titre": "Ich kaufe kein Brot - einfach und schnell selber backen!",
+     "chaine": "Brot selber machen",
+     "vues": "2,2 Mio. Aufrufe",
+     "date": "vor 6 Jahren",
+     "duree": "4:36",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_nUWcOBeIZ1EBzyHd2SOJQVKmpr3BWllLJYXHzTzte48A=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "2-3 Stunden zum Lernen"
+    ]
+   },
+   "it": {
+    "titre": [
+     "FARE IL",
+     [
+      {
+       "t": "PANE IN CASA",
+       "couleur": "#d0a239"
+      }
+     ]
+    ],
+    "video": {
+     "id": "dwhm3ILuGNk",
+     "titre": "Così facile che non comprerai più il pane !!!",
+     "chaine": "Fatto in Casa da Alba",
+     "vues": "343K visualizzazioni",
+     "date": "5 anni fa",
+     "duree": "4:28",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_m4Q-GkiuzMizM66koV-ijdgM8S0a_bcMPb-fpn3f_FxC8=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "2-3 ore per imparare"
+    ]
+   },
+   "pt-BR": {
+    "titre": [
+     "FAZER",
+     [
+      {
+       "t": "PÃO CASEIRO",
+       "couleur": "#d0a239"
+      }
+     ]
+    ],
+    "video": {
+     "id": "uVCSU8jrtOI",
+     "titre": "PÃO CASEIRO SIMPLES E ECONÔMICO, FOFINHO E FÁCIL DE FAZER - PÃO D'ÀGUA SEM SOVAR",
+     "chaine": "Bateu, ta pronto",
+     "vues": "2,1 mi visualizações",
+     "date": "há 4 anos",
+     "duree": "8:12",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_l9nfQUFW71FF9iwJFZ96AdVi5ZH9RrHbC469ZVQpwUiT0=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "2-3 horas para aprender"
+    ]
+   },
+   "tr": {
+    "titre": [
+     "EVDE",
+     [
+      {
+       "t": "EKMEK YAPMAK",
+       "couleur": "#d0a239"
+      }
+     ]
+    ],
+    "video": {
+     "id": "ciajEH_nnrw",
+     "titre": "HAMUR YOĞURMADAN ✅ En Kolay Ekmek Tarifi 🥖",
+     "chaine": "Nefis Yemek Tarifleri",
+     "vues": "258 B görüntüleme",
+     "date": "1 yıl önce",
+     "duree": "3:06",
+     "avatar": "https://yt3.ggpht.com/tX0tJPs42-5_5cy9RbtEDs90jzkQuKvgWO3Hj-lzIG8aQdtME1ffs1jloPkNzBtFDZ0GNqY0rA=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "2-3 saatte öğrenilir"
+    ]
+   },
+   "ro": {
+    "titre": [
+     "SĂ COCI",
+     [
+      {
+       "t": "PÂINE DE CASĂ",
+       "couleur": "#d0a239"
+      }
+     ]
+    ],
+    "video": {
+     "id": "hCiPhWD1ElM",
+     "titre": "Rețeta de Pâine de casă 🏡",
+     "chaine": "RadaȘoimu",
+     "vues": "333 K vizionări",
+     "date": "acum 4 ani",
+     "duree": "1:34",
+     "avatar": "https://yt3.ggpht.com/oQiAF9JyHloeRK_282nCidlWZmOlZwbpiS-kbs-yP4d7HJGAG1Z3nwm2F1MXPn79FOXAQ-8SnA=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "2-3 ore de învățat"
+    ]
+   },
+   "cs": {
+    "titre": [
+     "UPÉCT",
+     [
+      {
+       "t": "DOMÁCÍ CHLEBA",
+       "couleur": "#d0a239"
+      }
+     ]
+    ],
+    "video": {
+     "id": "f0Yk0FhiKuU",
+     "titre": "Domácí chleba jako z pece: Křupavý, voňavý a neuvěřitelně snadný! 🥖✨",
+     "chaine": "Toprecepty",
+     "vues": "131 tis. zhlédnutí",
+     "date": "před 5 lety",
+     "duree": "1:38",
+     "avatar": "https://yt3.ggpht.com/VfgzHQ5ovRF2e39ikbB_Xd273tP3FtJQivAmUF8OGS7GMGMWEoPMS-ZoOeFP45aV2rQVATU_=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "2-3 hodiny na naučení"
+    ]
+   },
+   "hu": {
+    "titre": [
+     "HÁZI",
+     [
+      {
+       "t": "KENYÉRSÜTÉS",
+       "couleur": "#d0a239"
+      }
+     ]
+    ],
+    "video": {
+     "id": "Dg5CXEBgi-I",
+     "titre": "Házi kenyér | Könnyű, gyors recept | Teca konyhája",
+     "chaine": "Teca Konyhája",
+     "vues": "285 E megtekintés",
+     "date": "4 évvel ezelőtt",
+     "duree": "7:11",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_k66gYK7jbCcb1s8DezWsdtU3W5PT3B5Jf6L9zXBIuz3A=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "2-3 óra a tanuláshoz"
+    ]
+   },
+   "el": {
+    "titre": [
+     "ΣΠΙΤΙΚΟ",
+     [
+      {
+       "t": "ΨΩΜΙ",
+       "couleur": "#d0a239"
+      }
+     ]
+    ],
+    "video": {
+     "id": "5SzfpWjngNk",
+     "titre": "Δεν θα Ξαναφάω άλλο Ψωμί - Σπιτικό χωριάτικο ψωμί Αυτή την συνταγή για ψωμι μου την ζητάνε κάθε μέρα",
+     "chaine": "LIVE KITCHEN CHANNEL",
+     "vues": "232 χιλ. προβολές",
+     "date": "πριν από 4 έτη",
+     "duree": "7:31",
+     "avatar": "https://yt3.ggpht.com/wHn36aFGmGLWR4BCplia4oFw_ttPCXBKDKnYg4LhzBkfAjUNJkLi-zyarBTyttvooP0AyYA9=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "2-3 ώρες για να μάθεις"
+    ]
+   },
+   "sr": {
+    "titre": [
+     "ISPEĆI",
+     [
+      {
+       "t": "DOMAĆI HLEB",
+       "couleur": "#d0a239"
+      }
+     ]
+    ],
+    "video": {
+     "id": "B-iz6I4mHjE",
+     "titre": "Kako napraviti Najbolji DOMAĆI HLEB? Veoma Lako - Recept za hleb",
+     "chaine": "CHEF MLADEN",
+     "vues": "667 hilj. pregleda",
+     "date": "pre 2 godine",
+     "duree": "5:10",
+     "avatar": "https://yt3.ggpht.com/x3MMhVOydGD5dCoOAMbI4xqq81a8YkOA9-_XNR17MvaC60IaTiqgSuu9OuOd3yvRNOt0FR0f=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "2-3 sata za učenje"
+    ]
+   },
+   "es": {
+    "titre": [
+     "HACER",
+     [
+      {
+       "t": "PAN CASERO",
+       "couleur": "#d0a239"
+      }
+     ]
+    ],
+    "video": {
+     "id": "Bc7KNDrheaQ",
+     "titre": "Pan casero fácil y rápido (con harina común)",
+     "chaine": "Anna recetasfaciles",
+     "vues": "10 M de visualizaciones",
+     "date": "hace 9 años",
+     "duree": "5:03",
+     "avatar": "https://yt3.ggpht.com/Qp2VJMIum6AmpgiyF-CDDE77NgBjdiZRzX5JRiaquHzgTzdrfPUCc6qg9PQfhU26je30e9Xq=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "2-3 horas para aprender"
+    ]
+   },
+   "es-419": {
+    "titre": [
+     "HACER",
+     [
+      {
+       "t": "PAN CASERO",
+       "couleur": "#d0a239"
+      }
+     ]
+    ],
+    "video": {
+     "id": "I-rhaseeqcM",
+     "titre": "Como hacer PAN ECONOMICO súper fácil y delicioso",
+     "chaine": "miel house",
+     "vues": "622 k vistas",
+     "date": "hace 2 años",
+     "duree": "9:01",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_nKARwCcapuHzndBP3WwJ0BNSkEKXMOA4d8GV0jPA36Kuw=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "2-3 horas para aprender"
+    ]
+   },
+   "pl": {
+    "titre": [
+     "UPIEC",
+     [
+      {
+       "t": "DOMOWY CHLEB",
+       "couleur": "#d0a239"
+      }
+     ]
+    ],
+    "video": {
+     "id": "lIapePQwWOo",
+     "titre": "Chrupiący domowy chleb - prosty przepis",
+     "chaine": "bonkol",
+     "vues": "2,7 mln wyświetleń",
+     "date": "6 lat temu",
+     "duree": "7:14",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_l7eCkj7HYrGqTIrxTrugD6LZu4En3Q8NGflb4EftF_jw=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "2-3 godziny nauki"
+    ]
+   },
+   "sk": {
+    "titre": [
+     "UPIECŤ",
+     [
+      {
+       "t": "DOMÁCI CHLIEB",
+       "couleur": "#d0a239"
+      }
+     ]
+    ],
+    "video": {
+     "id": "E-kwWr5SD7I",
+     "titre": "Najlepší domáci chlieb, bez ošatky, bez rozkvasu, skoro bez roboty -jednoduchý recept Žienky domácej",
+     "chaine": "Taká obyčajná žienka domáca",
+     "vues": "1,1 mil. zhliadnutí",
+     "date": "pred 6 rokmi",
+     "duree": "4:04",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_m1teaKzv1ugESVsLX-4AKk8g--9MI_pzu_CnuJrbDVFlQ=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "2-3 hodiny na naučenie"
+    ]
+   },
+   "hr": {
+    "titre": [
+     "ISPEĆI",
+     [
+      {
+       "t": "DOMAĆI KRUH",
+       "couleur": "#d0a239"
+      }
+     ]
+    ],
+    "video": {
+     "id": "1RX2nt4R_rI",
+     "titre": "Domaći pekarski kruh - Sašina kuhinja",
+     "chaine": "Sašina Kuhinja",
+     "vues": "307 tis. pregleda",
+     "date": "prije 9 godina",
+     "duree": "4:18",
+     "avatar": "https://yt3.ggpht.com/Cqvb3x_RrT0RzRXl4qO2ZaDlf_Rlfu9OSrDtr_mQDa9pETdhbLVc9MSRMxFLqqYjCk3qbfCp9g=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "2-3 sata za učenje"
+    ]
+   },
+   "sv": {
+    "titre": [
+     "BAKA",
+     [
+      {
+       "t": "EGET BRÖD",
+       "couleur": "#d0a239"
+      }
+     ]
+    ],
+    "video": {
+     "id": "cQdS2l-PPgs",
+     "titre": "VÄRLDENS ENKLASTE BRÖD | Ingen maskin | Inget knådande",
+     "chaine": "Matgeek",
+     "vues": "441 tn visningar",
+     "date": "för 2 år sedan",
+     "duree": "11:43",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_ncqqOM2gb-xTDXk4vIH5JLtnYqpCwEt_kdH2utzyzT5g=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "2-3 timmar att lära sig"
+    ]
+   },
+   "lv": {
+    "titre": [
+     "IZCEPT",
+     [
+      {
+       "t": "MĀJAS MAIZI",
+       "couleur": "#d0a239"
+      }
+     ]
+    ],
+    "video": {
+     "id": "arHmhGKql08",
+     "titre": "Mājās cepta maize bez mīcīšanas",
+     "chaine": "Receptes Video Virtuve",
+     "vues": "22 tūkst. skatījumu",
+     "date": "pirms 3 gadiem",
+     "duree": "10:06",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_n2HpAB5lc6Cr2ZrWfuchTrxPkUs7kfRvwaGNj_LBFFH60=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "2-3 stundas, lai iemācītos"
+    ]
+   },
+   "bg": {
+    "titre": [
+     "ДОМАШЕН",
+     [
+      {
+       "t": "ХЛЯБ",
+       "couleur": "#d0a239"
+      }
+     ]
+    ],
+    "video": {
+     "id": "7B06BpTnXh8",
+     "titre": "Супер лесен хляб без месене - готов за 50 минути!",
+     "chaine": "Кухнята на Звездев - La Cocina Búlgara",
+     "vues": "318 хил. показвания",
+     "date": "преди 6 години",
+     "duree": "5:56",
+     "avatar": "https://yt3.ggpht.com/EUNXVvgajfwBNsAn8J5HI757hKjdDvCNuAh0NnM5pTELYSqm_5DW04XLIAGzZDt7_4xAvl2UScg=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "2-3 часа за учене"
+    ]
+   },
+   "fi": {
+    "titre": [
+     "LEIVO",
+     [
+      {
+       "t": "OMA LEIPÄ",
+       "couleur": "#d0a239"
+      }
+     ]
+    ],
+    "video": {
+     "id": "ziQIftED71o",
+     "titre": "KUINKA TEHDÄÄN HERKULLISTA, TÄYDELLISTÄ LEIPÄÄ KOTONA (Leipä Resepti)",
+     "chaine": "RUOKA RESEPTEJÄ",
+     "vues": "26 t. katselukertaa",
+     "date": "6 vuotta sitten",
+     "duree": "7:06",
+     "avatar": "https://yt3.ggpht.com/mT1vPyUPYreXKFGJks61VUjV4kzOZ77bZ13srocp5tIlkXnm4p8xdBoTTc2kWOprFe-xs44ZLA=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "2-3 tuntia opetteluun"
+    ]
+   },
+   "lt": {
+    "titre": [
+     "IŠSIKEPTI",
+     [
+      {
+       "t": "NAMINĘ DUONĄ",
+       "couleur": "#d0a239"
+      }
+     ]
+    ],
+    "video": {
+     "id": "ThubouOiQAg",
+     "titre": "Naminė duona. Kaip išsikepti patiems namuose",
+     "chaine": "Margarita",
+     "vues": "58 tūkst. peržiūrų",
+     "date": "prieš 7 metus",
+     "duree": "11:35",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_kNIE2_neHs3uCvoW3YxY6zsvEcN6hvKT42at21rILxjZM=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "2-3 val. mokymosi"
+    ]
+   }
+  },
+  {
+   "type": "etape",
+   "fr": {
+    "titre": [
+     "FAIRE DES",
+     [
+      {
+       "t": "PÂTES FRAÎCHES",
+       "couleur": "#d9b07f"
+      }
+     ]
+    ],
+    "video": {
+     "id": "V1VT0y4cDzc",
+     "titre": "RECETTE | Pâtes fraîches maison (avec ou sans laminoir)",
+     "chaine": "La cuisine d'Adeline",
+     "vues": "210 k vues",
+     "date": "il y a 6 ans",
+     "duree": "4:31",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_ldjPgQdnsykURVjIn3g4AVRNP2FikQFyz75nBIqDhPPIw=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 heure pour apprendre"
+    ]
+   },
+   "en": {
+    "titre": [
+     "ROLL OUT",
+     [
+      {
+       "t": "FRESH PASTA",
+       "couleur": "#d9b07f"
+      }
+     ]
+    ],
+    "video": {
+     "id": "UNvxdqS4ll8",
+     "titre": "How to make Homemade Fresh Pasta",
+     "chaine": "OrsaraRecipes",
+     "vues": "557K views",
+     "date": "3 years ago",
+     "duree": "5:37",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_mNX6DBN9c6lDkBlRZ1ZYIX0oJaiUC8ptc_1OC1ghrQ3tM=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 hour to learn"
+    ]
+   },
+   "de": {
+    "titre": [
+     "NUDELN",
+     [
+      {
+       "t": "SELBER MACHEN",
+       "couleur": "#d9b07f"
+      }
+     ]
+    ],
+    "video": {
+     "id": "UAwwq_IEaMU",
+     "titre": "Nudeln selber machen | Chefkoch.de",
+     "chaine": "Chefkoch",
+     "vues": "627.879 Aufrufe",
+     "date": "vor 12 Jahren",
+     "duree": "17:33",
+     "avatar": "https://yt3.ggpht.com/vykxOIIIbfMY1Rdld2itE2iIZVXNBtmuKYqXwUfcm7fLPVhTQZ2fcC6AURH3D-iv7_GCw8MkzQ=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 Stunde zum Lernen"
+    ]
+   },
+   "it": {
+    "titre": [
+     "FARE LA",
+     [
+      {
+       "t": "PASTA FRESCA",
+       "couleur": "#d9b07f"
+      }
+     ]
+    ],
+    "video": {
+     "id": "nSZUHw61K24",
+     "titre": "PASTA FRESCA ALL'UOVO - TAGLIATELLE FATTE IN CASA  Ricetta Facile in Diretta (Versione Corta)",
+     "chaine": "Fatto in Casa da Benedetta",
+     "vues": "2 Mln visualizzazioni",
+     "date": "6 anni fa",
+     "duree": "15:39",
+     "avatar": "https://yt3.ggpht.com/9H-mqH7bg3p2YbjgO9kzFmQZhI3RGbne8qmfU8NOQsvWqWmL_4yR2I5swai5lSv8lGeyYFQ-CPw=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 ora per imparare"
+    ]
+   },
+   "pt-BR": {
+    "titre": [
+     "MACARRÃO",
+     [
+      {
+       "t": "CASEIRO",
+       "couleur": "#d9b07f"
+      }
+     ]
+    ],
+    "video": {
+     "id": "pEHwEbf9jUk",
+     "titre": "APRENDA A FAZER o seu MACARRÃO CASEIRO a melhor MASSA FRESCA SEM CILINDRO",
+     "chaine": "Cozinhando com a Ly",
+     "vues": "435 mil visualizações",
+     "date": "há 1 ano",
+     "duree": "8:26",
+     "avatar": "https://yt3.ggpht.com/KvJr8nNEm1aMjyHRjqEfjIu2ozn7YWCqS4EF4KabSKzjJriTGsCFZbN4qYowdDOkHEyVxiGKGg=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 hora para aprender"
+    ]
+   },
+   "tr": {
+    "titre": [
+     "EV YAPIMI",
+     [
+      {
+       "t": "MAKARNA",
+       "couleur": "#d9b07f"
+      }
+     ]
+    ],
+    "video": {
+     "id": "QJcc84gL_KM",
+     "titre": "Ev Yapımı Makarna Tarifi | Nasıl Yapılır?",
+     "chaine": "Nefis Yemek Tarifleri | Bugün Ne Pişirsem?",
+     "vues": "298 B görüntüleme",
+     "date": "3 yıl önce",
+     "duree": "3:38",
+     "avatar": "https://yt3.ggpht.com/SlYKkIpSlt9fYd_LAEq1jWrCwR1hUmTnmw1oC7JpwiPz6K4_U-0q6rFIjYqo9occ6Zmo0fiw=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 saatte öğrenilir"
+    ]
+   },
+   "ro": {
+    "titre": [
+     "SĂ FACI",
+     [
+      {
+       "t": "PASTE DE CASĂ",
+       "couleur": "#d9b07f"
+      }
+     ]
+    ],
+    "video": {
+     "id": "odr8Tuf_sfY",
+     "titre": "Cum se fac pastele de casa",
+     "chaine": "Bucataras TV",
+     "vues": "111 K vizionări",
+     "date": "acum 10 ani",
+     "duree": "6:36",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_mdv6lf5Fpwpm8Bwn3dO26qi3pJLXWsKZlT_qcHE29Il2I=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 oră de învățat"
+    ]
+   },
+   "cs": {
+    "titre": [
+     "UDĚLAT",
+     [
+      {
+       "t": "DOMÁCÍ TĚSTOVINY",
+       "couleur": "#d9b07f"
+      }
+     ]
+    ],
+    "video": {
+     "id": "i0-If3aVFKI",
+     "titre": "Domácí těstoviny | Pavel Berky",
+     "chaine": "Pavel Berky | Recepty & vaření",
+     "vues": "27 tis. zhlédnutí",
+     "date": "před 5 lety",
+     "duree": "3:21",
+     "avatar": "https://yt3.ggpht.com/9RoOq36wjA4KuCePB5VGaePsZLMQGosog359NQ1OuBvGnb9Rr5VOegq77VnTmK3DEPXDhz3c=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 hodina na naučení"
+    ]
+   },
+   "hu": {
+    "titre": [
+     "HÁZI",
+     [
+      {
+       "t": "TÉSZTA",
+       "couleur": "#d9b07f"
+      }
+     ]
+    ],
+    "video": {
+     "id": "vbWyBxyM7tA",
+     "titre": "Házi tészták 1. 🍴Házi gyúrt tészta készítése 🍴 - Lidl Főzőiskola Széll Tamással",
+     "chaine": "Lidl Magyarország",
+     "vues": "258 E megtekintés",
+     "date": "5 évvel ezelőtt",
+     "duree": "6:00",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_kKtBGk4-itgJpYw9YGiSpULdzspB5nZvfztDF0zfT8F0Y=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 óra a tanuláshoz"
+    ]
+   },
+   "el": {
+    "titre": [
+     "ΣΠΙΤΙΚΑ",
+     [
+      {
+       "t": "ΖΥΜΑΡΙΚΑ",
+       "couleur": "#d9b07f"
+      }
+     ]
+    ],
+    "video": {
+     "id": "0BK0JhD4jFM",
+     "titre": "Πως να φτιάξετε ζύμη για μακαρόνια",
+     "chaine": "IOANNIS DIMTSAS",
+     "vues": "119 χιλ. προβολές",
+     "date": "πριν από 15 έτη",
+     "duree": "2:32",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_lw7KEee9eDp6442rHqKlsjDngbTS4TGvz52pgqitCnLs0=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 ώρα για να μάθεις"
+    ]
+   },
+   "sr": {
+    "titre": [
+     "NAPRAVITI",
+     [
+      {
+       "t": "DOMAĆE REZANCE",
+       "couleur": "#d9b07f"
+      }
+     ]
+    ],
+    "video": {
+     "id": "0Q8LnsVxNZU",
+     "titre": "MAMINI DOMACI REZANCI",
+     "chaine": "Radine Poslastice",
+     "vues": "105 hilj. pregleda",
+     "date": "pre 4 godine",
+     "duree": "7:18",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_kc6uLASKHJeqCocUn5SkjkUu6QGzMqgBnIzTenJzVLuw=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 sat za učenje"
+    ]
+   },
+   "es": {
+    "titre": [
+     "AMASAR",
+     [
+      {
+       "t": "PASTA FRESCA",
+       "couleur": "#d9b07f"
+      }
+     ]
+    ],
+    "video": {
+     "id": "OjEIM0NEDt4",
+     "titre": "Cómo Hacer Pasta Fresca En Casa - Aprende Por Fin",
+     "chaine": "avozmechef",
+     "vues": "528 K visualizaciones",
+     "date": "hace 2 años",
+     "duree": "9:40",
+     "avatar": "https://yt3.ggpht.com/uDghmD8mFAlG80D28XTBJaW_918iLwcI8KDD9qAXKFqQtcskAzJtHuhOf73VyX7ztucb8yESbA=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 hora para aprender"
+    ]
+   },
+   "es-419": {
+    "titre": [
+     "AMASAR",
+     [
+      {
+       "t": "PASTA CASERA",
+       "couleur": "#d9b07f"
+      }
+     ]
+    ],
+    "video": {
+     "id": "vHUOllZIVmw",
+     "titre": "FIDEOS CASEROS completamente a mano | Pasta Casera - CUKit!",
+     "chaine": "Cuk-it!",
+     "vues": "238 k vistas",
+     "date": "hace 4 años",
+     "duree": "3:55",
+     "avatar": "https://yt3.ggpht.com/p0nJXmloU4VBHq4pGCIfANWzWxRAUAezuesh5FiPhgwLx_hs_DIbqj1820J6FPz5h-mH4TY8SQ=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 hora para aprender"
+    ]
+   },
+   "pl": {
+    "titre": [
+     "ZROBIĆ",
+     [
+      {
+       "t": "DOMOWY MAKARON",
+       "couleur": "#d9b07f"
+      }
+     ]
+    ],
+    "video": {
+     "id": "uWMTlofjCFw",
+     "titre": "Idealne ciasto na makaron. Jak zrobić domowy makaron? Jak przechowywać?",
+     "chaine": "Menu Dorotki",
+     "vues": "448 tys. wyświetleń",
+     "date": "7 lat temu",
+     "duree": "19:59",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_lPQ3MtCq9CKxrS7flD6tfnyvYJsXXeGPYylQWajFZkIQ=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 godzina nauki"
+    ]
+   },
+   "sk": {
+    "titre": [
+     "UROBIŤ",
+     [
+      {
+       "t": "DOMÁCE CESTOVINY",
+       "couleur": "#d9b07f"
+      }
+     ]
+    ],
+    "video": {
+     "id": "_dhGRFg733Y",
+     "titre": "Základné cesto pre domácé cestoviny",
+     "chaine": "METRO Slovakia",
+     "vues": "78 tis. zhliadnutí",
+     "date": "pred 10 rokmi",
+     "duree": "2:59",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_kcrKu9LrAMQzzjN6leb1gtmMTJFon9E22mRBT3dnlmEP8=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 hodina na naučenie"
+    ]
+   },
+   "hr": {
+    "titre": [
+     "NAPRAVITI",
+     [
+      {
+       "t": "DOMAĆU TJESTENINU",
+       "couleur": "#d9b07f"
+      }
+     ]
+    ],
+    "video": {
+     "id": "GVqssxKsEP4",
+     "titre": "Kako napraviti domaću tjesteninu (fuži, makaroni)🔹How to make homemade pasta (fusill, macaroni)",
+     "chaine": "SOS Kuhinja/Kitchen",
+     "vues": "138 tis. pregleda",
+     "date": "prije 7 godina",
+     "duree": "3:47",
+     "avatar": "https://yt3.ggpht.com/Lrq57BW4hQjE5wY9oKio9M93NiwViO5f2vNPLV0N_4qvP_lQQ78ne9-tAq3GXOBMAty1z__0uPE=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 sat za učenje"
+    ]
+   },
+   "sv": {
+    "titre": [
+     "GÖRA",
+     [
+      {
+       "t": "EGEN PASTA",
+       "couleur": "#d9b07f"
+      }
+     ]
+    ],
+    "video": {
+     "id": "6IPtwsHKBRU",
+     "titre": "Så lätt gör du hemgjord pasta",
+     "chaine": "Matgeek",
+     "vues": "40 tn visningar",
+     "date": "för 4 år sedan",
+     "duree": "11:28",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_ncqqOM2gb-xTDXk4vIH5JLtnYqpCwEt_kdH2utzyzT5g=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 timme att lära sig"
+    ]
+   },
+   "lv": {
+    "titre": [
+     "PAGATAVOT",
+     [
+      {
+       "t": "MĀJAS MAKARONUS",
+       "couleur": "#d9b07f"
+      }
+     ]
+    ],
+    "video": {
+     "id": "E1q27t0dyqI",
+     "titre": "Itāļu pasta mājas apstākļos",
+     "chaine": "TV24",
+     "vues": "1,3 tūkst. skatījumu",
+     "date": "pirms 12 gadiem",
+     "duree": "43:15",
+     "avatar": "https://yt3.ggpht.com/wGd3gmI3tT3L75CoPc_dmsGoLjbj0OZ1TgKNyRIFaT_5euPPoyoK-bJa9ghGjAPUUNdUSpicJxo=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 stunda, lai iemācītos"
+    ]
+   },
+   "bg": {
+    "titre": [
+     "ДОМАШНА",
+     [
+      {
+       "t": "ЮФКА",
+       "couleur": "#d9b07f"
+      }
+     ]
+    ],
+    "video": {
+     "id": "CW_uSMNfy2s",
+     "titre": "ДОМАШНА БЪЛГАРСКА ЮФКА",
+     "chaine": "Домашни Гозби-лесни,бързи и вкусни рецепти.",
+     "vues": "1,6 хил. показвания",
+     "date": "преди 3 години",
+     "duree": "1:15",
+     "avatar": "https://yt3.ggpht.com/ouMfx6gMeyjR2f4XweT1hEHnS3U-kYRFbaS9vq8dkx2-mBTgs2rHuHRkDms9JF3-dQW7t5IF=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 час за учене"
+    ]
+   },
+   "fi": {
+    "titre": [
+     "TEE",
+     [
+      {
+       "t": "TUOREPASTAA",
+       "couleur": "#d9b07f"
+      }
+     ]
+    ],
+    "video": {
+     "id": "RlNROcmT8iY",
+     "titre": "Miten tehdään tuorepastaa",
+     "chaine": "Myllyn Paras",
+     "vues": "23 t. katselukertaa",
+     "date": "10 vuotta sitten",
+     "duree": "1:38",
+     "avatar": "https://yt3.ggpht.com/wO8TtxHRZkgzwGz-_4BBstKZxlCwB8DcJRngKKNVbU_a7Z4ClBVYaptLso79axWggsvpuu0i=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 tunti opetteluun"
+    ]
+   },
+   "lt": {
+    "titre": [
+     "NAMINIAI",
+     [
+      {
+       "t": "MAKARONAI",
+       "couleur": "#d9b07f"
+      }
+     ]
+    ],
+    "video": {
+     "id": "zUzsNT5SRJU",
+     "titre": "Naminiai makaronai - kaip pasigaminti patiems?",
+     "chaine": "LaMaistas.lt",
+     "vues": "16 tūkst. peržiūrų",
+     "date": "prieš 6 metus",
+     "duree": "3:20",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_m-UJD0MCqHg5FDudpzZVAfXRUneKznWu69IMN0BTc=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 val. mokymosi"
+    ]
+   }
+  },
+  {
+   "type": "etape",
+   "fr": {
+    "titre": [
+     "UNE VRAIE",
+     [
+      {
+       "t": "SAUCE TOMATE",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "rDTrxCo5w8I",
+     "titre": "Sauce tomate MAISON inratable 🍅 | Recette facile pour des pâtes savoureuses",
+     "chaine": "Cuisine actuelle",
+     "vues": "447 k vues",
+     "date": "il y a 6 ans",
+     "duree": "0:47",
+     "avatar": "https://yt3.ggpht.com/JiREbqIgIgBB_vlDmcO1sNYEQIOuTz53_ug4qn7qhgW_fdP_U3Fi-MvhZ1TBHmfOulH4hdu55Q=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min pour apprendre"
+    ]
+   },
+   "en": {
+    "titre": [
+     "MAKE A REAL",
+     [
+      {
+       "t": "TOMATO SAUCE",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "NWtMaN-Pzg8",
+     "titre": "How To Make HOMEMADE TOMATO SAUCE Like an Italian Nonno",
+     "chaine": "Vincenzo's Plate",
+     "vues": "901K views",
+     "date": "5 years ago",
+     "duree": "23:01",
+     "avatar": "https://yt3.ggpht.com/0DqTjDWS0itjaVcXiKyS0haSnJ95r0ywoR6JtCuUSNAbU6IkBh_ieQvq5uTNBJRSRfVk4Tj4_w=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min to learn"
+    ]
+   },
+   "de": {
+    "titre": [
+     "ECHTE",
+     [
+      {
+       "t": "TOMATENSOSSE",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "p8zx2oQKByg",
+     "titre": "Schnelle Tomatensoße selber machen",
+     "chaine": "Heisse Himbeeren",
+     "vues": "66.267 Aufrufe",
+     "date": "vor 3 Jahren",
+     "duree": "1:01",
+     "avatar": "https://yt3.ggpht.com/lxMTa8_jzxC-efN4DoaXJsbJLWEfRXz2-wNVxrIX9e-dSfdDGV0YucksaMCt9_AS41hok24-lw=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 Min. zum Lernen"
+    ]
+   },
+   "it": {
+    "titre": [
+     "UN VERO",
+     [
+      {
+       "t": "SUGO DI POMODORO",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "eRbroG7J3Hg",
+     "titre": "Salsa di pomodoro: tutti i segreti per un ottimo sugo all'italiana",
+     "chaine": "Speziata",
+     "vues": "308K visualizzazioni",
+     "date": "10 anni fa",
+     "duree": "2:30",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_koCCQ6rFIQeU4wq0Y0ZEDSUMRM3CjL6X2ciD97kLKOW8U=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min per imparare"
+    ]
+   },
+   "pt-BR": {
+    "titre": [
+     "MOLHO DE",
+     [
+      {
+       "t": "TOMATE CASEIRO",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "_7HkXViiUQ4",
+     "titre": "MOLHO DE TOMATE CASEIRO SUPER FÁCIL I PERFEITO I SAUDÁVEL E NUTRITIVO - Receitas de Pai",
+     "chaine": "Receitas de Pai",
+     "vues": "771 mil visualizações",
+     "date": "há 2 anos",
+     "duree": "14:19",
+     "avatar": "https://yt3.ggpht.com/CKD4cd6Qz43POlCIWaSMKafxk0Xc_YEENsrhK7trkgHlVB3NnSOT0EQgpQPeSxxollEiqg0zqA=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min para aprender"
+    ]
+   },
+   "tr": {
+    "titre": [
+     "DOMATES SOSU",
+     [
+      {
+       "t": "YAPMAK",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "_Jlr56m79u8",
+     "titre": "Klasik Domates Sosu Nasıl Yapılır? #kısıkateşakademitv #domatessosu #temelsoslar #sostarifleri",
+     "chaine": "Kısık Ateş Akademi TV",
+     "vues": "54 B görüntüleme",
+     "date": "6 yıl önce",
+     "duree": "8:51",
+     "avatar": "https://yt3.ggpht.com/JR_ql8LVtD1oeFev9kDXooDJ_feubmGgLfEX3fZZxu_tEQWnQ5Zly1r2ang8qNw_A-Bwxmsvvw=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 dakikada öğrenilir"
+    ]
+   },
+   "ro": {
+    "titre": [
+     "UN SOS",
+     [
+      {
+       "t": "DE ROȘII",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "ncHG-bOJuNU",
+     "titre": "Sos de rosii facut in casa 🍅 ideal pentru paste, pizza sau pastrat pentru iarna",
+     "chaine": "JamilaCuisine",
+     "vues": "457 K vizionări",
+     "date": "acum 11 ani",
+     "duree": "4:02",
+     "avatar": "https://yt3.ggpht.com/s2Fxa4zotL6Fkm8JY4IT62dFuWBbYIZRVm27YvbpkVpv-79b3f9qaesA15ldMAQhI07WjcotwQ=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min de învățat"
+    ]
+   },
+   "cs": {
+    "titre": [
+     "RAJČATOVÁ",
+     [
+      {
+       "t": "OMÁČKA",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "wHuCzugKFC4",
+     "titre": "Rychlá rajčatová omáčka - Roman Paulus - Kulinářská Akademie Lidlu",
+     "chaine": "Kuchyně Lidlu",
+     "vues": "51 tis. zhlédnutí",
+     "date": "před 6 lety",
+     "duree": "2:12",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_nnHNf9fovCFxmB1zs1daJyyEKBWmYOXRObn13YH-Q1TaE=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min na naučení"
+    ]
+   },
+   "hu": {
+    "titre": [
+     "HÁZI",
+     [
+      {
+       "t": "PARADICSOMSZÓSZ",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "1TnfwynDc0M",
+     "titre": "Házi paradicsomszósz | Mindmegette.hu",
+     "chaine": "Mindmegette.hu",
+     "vues": "50 E megtekintés",
+     "date": "6 évvel ezelőtt",
+     "duree": "1:39",
+     "avatar": "https://yt3.ggpht.com/ZwTJhDTG2iC1XRY8pa6CE4GfXhB59QVr69UBWmE3gELM-rFB44TFQk_BHrKb-qMSLp3xZf_s2A=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 perc a tanuláshoz"
+    ]
+   },
+   "el": {
+    "titre": [
+     "ΣΑΛΤΣΑ",
+     [
+      {
+       "t": "ΝΤΟΜΑΤΑΣ",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "X5futXBTljU",
+     "titre": "Σάλτσα ντομάτας | Αργυρώ Μπαρμπαρίγου",
+     "chaine": "Argiro Barbarigou",
+     "vues": "160 χιλ. προβολές",
+     "date": "πριν από 3 έτη",
+     "duree": "2:46",
+     "avatar": "https://yt3.ggpht.com/iL-iCp7cOvaaxxzmie9b35OAy-FbfYURZoInHDLBiBxH1xK1tx5MqO9i5gFcp-42VTSHic7O=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 λεπτά για να μάθεις"
+    ]
+   },
+   "sr": {
+    "titre": [
+     "SOS OD",
+     [
+      {
+       "t": "PARADAJZA",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "ckaUgvAYzhw",
+     "titre": "Bakina kuhinja- kako se pravi paradajz sos uz rinflajš",
+     "chaine": "Bakina kuhinja",
+     "vues": "54 hilj. pregleda",
+     "date": "pre 3 godine",
+     "duree": "8:36",
+     "avatar": "https://yt3.ggpht.com/E21dYuUYsyhssjVEYhdp9pNQpT4ghmglZaZXjJqxM3bxq8T_SdWzsZFfpd6IAFQddX9_hMwwmg=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min za učenje"
+    ]
+   },
+   "es": {
+    "titre": [
+     "SALSA DE",
+     [
+      {
+       "t": "TOMATE CASERA",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "4gns1ixgZ48",
+     "titre": "Cómo hacer SALSA DE TOMATE casera FÁCIL en 10 minutos con tomates naturales🍅Bruno Oteiza-Hogarmanía",
+     "chaine": "Hogarmania",
+     "vues": "4,1 M de visualizaciones",
+     "date": "hace 8 años",
+     "duree": "2:09",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_mUQMVSQLqk8vbJSONmDjalQ8xzTfMlLQgqLzVphVuVnQ4A=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min para aprender"
+    ]
+   },
+   "es-419": {
+    "titre": [
+     "SALSA DE",
+     [
+      {
+       "t": "TOMATE CASERA",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "QVck20x-Ctw",
+     "titre": "SALSA de TOMATE casera ¡Receta de la ABUELA!",
+     "chaine": "¡Que Viva La Cocina!",
+     "vues": "775 k vistas",
+     "date": "hace 7 años",
+     "duree": "3:46",
+     "avatar": "https://yt3.ggpht.com/HbShqVuRoDLhhrAVh8X-rHb6-XkCkJVahOUk5Lpj6WJn50HaUouzIFCxHZ2zcvNpDiewbuH9K7o=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min para aprender"
+    ]
+   },
+   "pl": {
+    "titre": [
+     "DOMOWY",
+     [
+      {
+       "t": "SOS POMIDOROWY",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "YdeH98qmZ_g",
+     "titre": "Domowy sos pomidorowy. Można z niego zrobić dziesiątki potraw!",
+     "chaine": "CoNaObiad",
+     "vues": "1,5 tys. wyświetleń",
+     "date": "10 miesięcy temu",
+     "duree": "9:55",
+     "avatar": "https://yt3.ggpht.com/Qgh2Uv0hSMr-nChLmFC33NPXYpV-uyOJJ74hAawGnfDQ2wae8r6_25E8Xv8nBXQcUCEoaSX3rVg=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min nauki"
+    ]
+   },
+   "sk": {
+    "titre": [
+     "PARADAJKOVÁ",
+     [
+      {
+       "t": "OMÁČKA",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "3gVKAx-VN88",
+     "titre": "Paradajková omáčka - videorecept",
+     "chaine": "video-recept.sk",
+     "vues": "56 tis. zhliadnutí",
+     "date": "pred 12 rokmi",
+     "duree": "3:19",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_l6Ultkkr3h0IgPXhJRFBEieoZmNETg-VT8DRVjNvtAEg=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min na naučenie"
+    ]
+   },
+   "hr": {
+    "titre": [
+     "UMAK OD",
+     [
+      {
+       "t": "RAJČICE",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "0EAuqCcpxzE",
+     "titre": "Umak od rajčice - Fini Recepti",
+     "chaine": "Fini Recepti by Crochef",
+     "vues": "18 tis. pregleda",
+     "date": "prije 11 godina",
+     "duree": "3:11",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_mWRw6dzLGO2y3zUoa385kRHt_AZ9hi9zQBmpVZ3qQz0g=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min za učenje"
+    ]
+   },
+   "sv": {
+    "titre": [
+     "HEMGJORD",
+     [
+      {
+       "t": "TOMATSÅS",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "ADBu-4-LNyE",
+     "titre": "Pasta med tomatsås, kapris och oliver | Markus Aujalay",
+     "chaine": "Markus Aujalay",
+     "vues": "179 tn visningar",
+     "date": "för 6 år sedan",
+     "duree": "7:45",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_mGmdkN6x0TiB8jvGyudfplvC7jJOU5LJnujZyngyZ-Gw=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min att lära sig"
+    ]
+   },
+   "lv": {
+    "titre": [
+     "TOMĀTU",
+     [
+      {
+       "t": "MĒRCE",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "ezdYAK3lXrM",
+     "titre": "Tomātu mērce",
+     "chaine": "Easy Cooking",
+     "vues": "1,4 tūkst. skatījumu",
+     "date": "pirms 12 gadiem",
+     "duree": "3:33",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_lTl0I4BUFsCzwqPNXWijVsWlg--8o8Ro-G-JlBKOlWuKQ=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min, lai iemācītos"
+    ]
+   },
+   "bg": {
+    "titre": [
+     "ДОМАТЕН",
+     [
+      {
+       "t": "СОС",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "_Tsa8OHa_14",
+     "titre": "ДОМАТЕН СОС ЗА ПАСТА И ПИЦА-🍝|🍕",
+     "chaine": "Пекарната на Аня (Ania’s Bakery)",
+     "vues": "10 хил. показвания",
+     "date": "преди 3 години",
+     "duree": "3:51",
+     "avatar": "https://yt3.ggpht.com/RCVvljYcNfefxzRJBJN9tXHTGL9iDTWnMXI4wHQPK6Ec3nWIbOhuQ5XjmTAhE9Oejr-O3D0b=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 мин за учене"
+    ]
+   },
+   "fi": {
+    "titre": [
+     "TOMAATTI-",
+     [
+      {
+       "t": "KASTIKE",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "vRPrhBJcZtY",
+     "titre": "Helppo tomaattikastike",
+     "chaine": "Yhteishyvä",
+     "vues": "2,7 t. katselukertaa",
+     "date": "8 vuotta sitten",
+     "duree": "0:43",
+     "avatar": "https://yt3.ggpht.com/Jpqf5LzU7d6bZ0pTO8KkJDpwfGOGJWGSRgiGXGNkIQV1E3mTvkT2-f-EM_rFxPY3KV3g6QlQLg=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min opetteluun"
+    ]
+   },
+   "lt": {
+    "titre": [
+     "POMIDORŲ",
+     [
+      {
+       "t": "PADAŽAS",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "cTDy0voJzgg",
+     "titre": "Pomidorų padažas žiemai",
+     "chaine": "Ilona Juciūtė",
+     "vues": "64 tūkst. peržiūrų",
+     "date": "prieš 11 metų",
+     "duree": "7:02",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_lUR_y6CZRTbe14zaNgZ_3EFB2mGMP1P5NRTZgKHgtwTko3=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min mokymosi"
+    ]
+   }
+  },
+  {
+   "type": "etape",
+   "app": "sophia",
+   "fr": {
+    "titre": [
+     "DÉVORER",
+     [
+      {
+       "t": "DES LEÇONS",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "ce que j'ouvre",
+      "au lieu de scroller."
+     ]
+    },
+    "sous": [
+     "5 min par jour"
+    ]
+   },
+   "en": {
+    "titre": [
+     "EAT UP",
+     [
+      {
+       "t": "LESSONS",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "what I open",
+      "instead of scrolling."
+     ]
+    },
+    "sous": [
+     "5 min a day"
+    ]
+   },
+   "de": {
+    "titre": [
+     "LEKTIONEN",
+     [
+      {
+       "t": "VERSCHLINGEN",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "was ich öffne,",
+      "statt zu scrollen."
+     ]
+    },
+    "sous": [
+     "5 Min. am Tag"
+    ]
+   },
+   "it": {
+    "titre": [
+     "DIVORARE",
+     [
+      {
+       "t": "LEZIONI",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "quello che apro",
+      "invece di scrollare."
+     ]
+    },
+    "sous": [
+     "5 min al giorno"
+    ]
+   },
+   "pt-BR": {
+    "titre": [
+     "DEVORAR",
+     [
+      {
+       "t": "LIÇÕES",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "o que eu abro",
+      "em vez de rolar o feed."
+     ]
+    },
+    "sous": [
+     "5 min por dia"
+    ]
+   },
+   "tr": {
+    "titre": [
+     "BİLGİYE",
+     [
+      {
+       "t": "DOYMAK",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "kaydırmak yerine",
+      "açtığım şey."
+     ]
+    },
+    "sous": [
+     "günde 5 dk"
+    ]
+   },
+   "ro": {
+    "titre": [
+     "SĂ DEVOREZI",
+     [
+      {
+       "t": "LECȚII",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "ce deschid",
+      "în loc să dau scroll."
+     ]
+    },
+    "sous": [
+     "5 min pe zi"
+    ]
+   },
+   "cs": {
+    "titre": [
+     "HLTAT",
+     [
+      {
+       "t": "LEKCE",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "co otevírám",
+      "místo scrollování."
+     ]
+    },
+    "sous": [
+     "5 min denně"
+    ]
+   },
+   "hu": {
+    "titre": [
+     "FALNI",
+     [
+      {
+       "t": "A LECKÉKET",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "ezt nyitom meg",
+      "görgetés helyett."
+     ]
+    },
+    "sous": [
+     "napi 5 perc"
+    ]
+   },
+   "el": {
+    "titre": [
+     "ΝΑ ΧΟΡΤΑΙΝΕΙΣ",
+     [
+      {
+       "t": "ΓΝΩΣΗ",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "αυτό ανοίγω",
+      "αντί να σκρολάρω."
+     ]
+    },
+    "sous": [
+     "5 λεπτά τη μέρα"
+    ]
+   },
+   "sr": {
+    "titre": [
+     "GUTATI",
+     [
+      {
+       "t": "LEKCIJE",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "ovo otvaram",
+      "umesto skrolovanja."
+     ]
+    },
+    "sous": [
+     "5 min dnevno"
+    ]
+   },
+   "es": {
+    "titre": [
+     "DEVORAR",
+     [
+      {
+       "t": "LECCIONES",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "lo que abro",
+      "en vez de hacer scroll."
+     ]
+    },
+    "sous": [
+     "5 min al día"
+    ]
+   },
+   "es-419": {
+    "titre": [
+     "DEVORAR",
+     [
+      {
+       "t": "LECCIONES",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "lo que abro",
+      "en lugar de hacer scroll."
+     ]
+    },
+    "sous": [
+     "5 min al día"
+    ]
+   },
+   "pl": {
+    "titre": [
+     "POCHŁANIAĆ",
+     [
+      {
+       "t": "WIEDZĘ",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "to otwieram",
+      "zamiast scrollować."
+     ]
+    },
+    "sous": [
+     "5 min dziennie"
+    ]
+   },
+   "sk": {
+    "titre": [
+     "HLTAŤ",
+     [
+      {
+       "t": "LEKCIE",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "toto otváram",
+      "namiesto scrollovania."
+     ]
+    },
+    "sous": [
+     "5 min denne"
+    ]
+   },
+   "hr": {
+    "titre": [
+     "GUTATI",
+     [
+      {
+       "t": "LEKCIJE",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "ovo otvaram",
+      "umjesto skrolanja."
+     ]
+    },
+    "sous": [
+     "5 min dnevno"
+    ]
+   },
+   "sv": {
+    "titre": [
+     "SLUKA",
+     [
+      {
+       "t": "LEKTIONER",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "det jag öppnar",
+      "i stället för att scrolla."
+     ]
+    },
+    "sous": [
+     "5 min om dagen"
+    ]
+   },
+   "lv": {
+    "titre": [
+     "APRĪT",
+     [
+      {
+       "t": "ZINĀŠANAS",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "to es atveru",
+      "ritināšanas vietā."
+     ]
+    },
+    "sous": [
+     "5 min dienā"
+    ]
+   },
+   "bg": {
+    "titre": [
+     "ДА ПОГЛЪЩАШ",
+     [
+      {
+       "t": "ЗНАНИЯ",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "това отварям",
+      "вместо да скролвам."
+     ]
+    },
+    "sous": [
+     "5 мин на ден"
+    ]
+   },
+   "fi": {
+    "titre": [
+     "AHMI",
+     [
+      {
+       "t": "TIETOA",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "tämän avaan",
+      "selaamisen sijaan."
+     ]
+    },
+    "sous": [
+     "5 min päivässä"
+    ]
+   },
+   "lt": {
+    "titre": [
+     "RYTI",
+     [
+      {
+       "t": "ŽINIAS",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "tai atidarau",
+      "vietoj begalinio naršymo."
+     ]
+    },
+    "sous": [
+     "5 min per dieną"
+    ]
+   }
+  },
+  {
+   "type": "etape",
+   "fr": {
+    "titre": [
+     "RÉUSSIR",
+     [
+      {
+       "t": "SES CRÊPES",
+       "couleur": "#a9715d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "UGsvfsrP2fo",
+     "titre": "La recette des crêpes !",
+     "chaine": "Les Pépites de Cloé",
+     "vues": "13 M de vues",
+     "date": "il y a 6 ans",
+     "duree": "3:07",
+     "avatar": "https://yt3.ggpht.com/rFj7Ys9uDtdbytVLsRpi-tIDxcgECAqal9Xar7gKyJFfeRvO4rTmPA7kdQgQtSP7WWrKhzAt=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min pour apprendre"
+    ]
+   },
+   "en": {
+    "titre": [
+     "FLIP",
+     [
+      {
+       "t": "PERFECT CREPES",
+       "couleur": "#a9715d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "V1nSfqV7bmw",
+     "titre": "How to Make Crepes - Thin French Crepe Recipe",
+     "chaine": "Dished",
+     "vues": "252K views",
+     "date": "5 years ago",
+     "duree": "1:13",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_k1k0q0ddtgJrobwJUm2rfBAl0-3YzOfDkVXK09v5ANRE8=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min to learn"
+    ]
+   },
+   "de": {
+    "titre": [
+     "PERFEKTE",
+     [
+      {
+       "t": "CRÊPES",
+       "couleur": "#a9715d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "ES6e3Z51A_c",
+     "titre": "Crêpes - dünne Eierkuchen herzhaft und süß ein Genuss",
+     "chaine": "Kochen mit Muddi",
+     "vues": "33.945 Aufrufe",
+     "date": "vor 1 Jahr",
+     "duree": "10:43",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_mmPDKrQsZyer8kryAR5qHMsy_BGYN_zV8LMWdc-ZDg5Q=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 Min. zum Lernen"
+    ]
+   },
+   "it": {
+    "titre": [
+     "LE CREPES",
+     [
+      {
+       "t": "PERFETTE",
+       "couleur": "#a9715d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "Q2fnPF0aZCI",
+     "titre": "Come fare le crepes dolci e salate: ricetta infallibile e super facile!",
+     "chaine": "Tuorlo Rosso",
+     "vues": "102K visualizzazioni",
+     "date": "3 anni fa",
+     "duree": "3:38",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_mxIXScuyzXr_RXdH35g74JdVqkRa8EaOMGXt1_sZIDSQ=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min per imparare"
+    ]
+   },
+   "pt-BR": {
+    "titre": [
+     "CREPE",
+     [
+      {
+       "t": "PERFEITO",
+       "couleur": "#a9715d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "Czfj4Te_x4Y",
+     "titre": "MASSA DE CREPE SIMPLES DE FAZER",
+     "chaine": "Massa chef",
+     "vues": "180 mil visualizações",
+     "date": "há 4 anos",
+     "duree": "2:07",
+     "avatar": "https://yt3.ggpht.com/Ki5i4vfp_2yo2KRAhx8b4A8yta36wOrA3x_njttMta6nNLsLJwv8c8EFgqg1csKc9JWwH8Mh5F4=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min para aprender"
+    ]
+   },
+   "tr": {
+    "titre": [
+     "KREP",
+     [
+      {
+       "t": "YAPMAK",
+       "couleur": "#a9715d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "JXJ4UgAgv4w",
+     "titre": "Kahvaltılık Krep Nasıl Yapılır? | Krep Hamuru ve Malzemeleri",
+     "chaine": "Yemek.com",
+     "vues": "1,7 Mn görüntüleme",
+     "date": "8 yıl önce",
+     "duree": "1:18",
+     "avatar": "https://yt3.ggpht.com/IFImen8L8nEuZt_lo7YCzNS761j-Sl6-rzjhxwNczBZkxhU1Z4x8kxa4O1oEgp-Aczth8DU3Pw=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 dakikada öğrenilir"
+    ]
+   },
+   "ro": {
+    "titre": [
+     "CLĂTITE",
+     [
+      {
+       "t": "PERFECTE",
+       "couleur": "#a9715d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "1CmjVLq84yQ",
+     "titre": "Clătite simple rețetă pas cu pas. Clătite pas cu pas.",
+     "chaine": "Gatim gustos",
+     "vues": "383 K vizionări",
+     "date": "acum 5 ani",
+     "duree": "1:27",
+     "avatar": "https://yt3.ggpht.com/hFZ2IWigGtmKgKraKM2HgEMOkOunshF1bzwDU3YFIoMAs9mu3KaEqH6ioC1Ki_XTzBhkhVNk5AU=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min de învățat"
+    ]
+   },
+   "cs": {
+    "titre": [
+     "DOKONALÉ",
+     [
+      {
+       "t": "PALAČINKY",
+       "couleur": "#a9715d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "motqQMFs34o",
+     "titre": "Snadný recept na tenké a vláčné palačinky + tipy, aby se palačinky netrhaly ani nepřipalovaly",
+     "chaine": "Srdce z jeřabin",
+     "vues": "56 tis. zhlédnutí",
+     "date": "před 1 rokem",
+     "duree": "11:13",
+     "avatar": "https://yt3.ggpht.com/1f1MZvvBWhXGfCWK5HguoitDhDNmPony5MC5ZuuoPh2PcA_uf1A2iZMAdb2u4uiWbbC0_Y9zfg=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min na naučení"
+    ]
+   },
+   "hu": {
+    "titre": [
+     "TÖKÉLETES",
+     [
+      {
+       "t": "PALACSINTA",
+       "couleur": "#a9715d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "jQUhRCpxVJA",
+     "titre": "Hagyományos palacsinta recept",
+     "chaine": "Annuskám",
+     "vues": "276 E megtekintés",
+     "date": "6 évvel ezelőtt",
+     "duree": "7:33",
+     "avatar": "https://yt3.ggpht.com/gPkOGkja5tt3H9w_l6sxlEA9UfdLwcicTTFm3I5WeXe_jHT9E2hmHo6FTzJ7TN_WsvXoBQGiIQ=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 perc a tanuláshoz"
+    ]
+   },
+   "el": {
+    "titre": [
+     "ΤΕΛΕΙΕΣ",
+     [
+      {
+       "t": "ΚΡΕΠΕΣ",
+       "couleur": "#a9715d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "vcmiTf5BRVg",
+     "titre": "Η βασική συνταγή για ΚΡΕΠΕΣ (Γλυκές & Αλμυρές) | Dimitris Michailidis",
+     "chaine": "Dimitris Michailidis",
+     "vues": "308 χιλ. προβολές",
+     "date": "πριν από 3 έτη",
+     "duree": "3:03",
+     "avatar": "https://yt3.ggpht.com/lrO2VBTc90myjAmL_-prBUcrp41ADkV5R3Shk1LQuqqgW7OyxXbTs5zrW08HUAdAcRKOl0UhAdo=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 λεπτά για να μάθεις"
+    ]
+   },
+   "sr": {
+    "titre": [
+     "SAVRŠENE",
+     [
+      {
+       "t": "PALAČINKE",
+       "couleur": "#a9715d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "uO06bV-SNq8",
+     "titre": "Recept za palačinke, najlakši i najbolji! Bez miksera, uspeva svima, tačne mere 🥞",
+     "chaine": "Mala Brza Kuhinjica / Little Quick Kitchen",
+     "vues": "160 hilj. pregleda",
+     "date": "pre 1 godine",
+     "duree": "5:45",
+     "avatar": "https://yt3.ggpht.com/nK3IUukCEDUHAMaZ9NSqLdc8UfYd5o145cmkQHHuqEHJfQzRUAKK624fnaxAwrDP14s8QwO_xQ=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min za učenje"
+    ]
+   },
+   "es": {
+    "titre": [
+     "CREPES",
+     [
+      {
+       "t": "PERFECTOS",
+       "couleur": "#a9715d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "H_k_QutlKoE",
+     "titre": "Cómo hacer crepes caseros finos y tiernos",
+     "chaine": "Recetas de Esbieta",
+     "vues": "12 M de visualizaciones",
+     "date": "hace 8 años",
+     "duree": "8:00",
+     "avatar": "https://yt3.ggpht.com/xHJONnbQVIqDyS7V0zSSDN9zE2KBPCxS7L9tH0vBK15UQt4jSIFagtKUCLUvvce3I1A95_-J1-Q=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min para aprender"
+    ]
+   },
+   "es-419": {
+    "titre": [
+     "CREPAS",
+     [
+      {
+       "t": "PERFECTAS",
+       "couleur": "#a9715d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "_iJCrgOeI4g",
+     "titre": "CREPAS DULCES | #VickyRecetaFacil",
+     "chaine": "VICKY RECETA FACIL",
+     "vues": "4.3 M de vistas",
+     "date": "hace 10 años",
+     "duree": "10:36",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_nUgl3_KyfChJD9een5vfLCtixdOeMbnaeg4a2s_N4zKmY=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min para aprender"
+    ]
+   },
+   "pl": {
+    "titre": [
+     "IDEALNE",
+     [
+      {
+       "t": "NALEŚNIKI",
+       "couleur": "#a9715d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "LydvUXfGpyM",
+     "titre": "Tradycyjne NALEŚNIKI - prosty przepis",
+     "chaine": "Szefowa Kuchni",
+     "vues": "386 tys. wyświetleń",
+     "date": "5 lat temu",
+     "duree": "1:57",
+     "avatar": "https://yt3.ggpht.com/nw-ZDzdNsIPTCd4OM31okfq1PGN8iwFLzvpsXD1l0zYlocJjANJGzOlnFRUXtAJHkS7N3bTObw=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min nauki"
+    ]
+   },
+   "sk": {
+    "titre": [
+     "DOKONALÉ",
+     [
+      {
+       "t": "PALACINKY",
+       "couleur": "#a9715d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "BMrQHFSws_8",
+     "titre": "Ako pripraviť palacinkové cesto? | Adriana Poláková | Kuchyňa Lidla",
+     "chaine": "Kuchyňa Lidla",
+     "vues": "477 tis. zhliadnutí",
+     "date": "pred 10 rokmi",
+     "duree": "2:30",
+     "avatar": "https://yt3.ggpht.com/bnp4TW9sYNfOkq0H_87CNoectYSzqZ4QF19zCjTUJCHVtakEa5rkPSlbE4aNUFIjfVTf1yJl=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min na naučenie"
+    ]
+   },
+   "hr": {
+    "titre": [
+     "SAVRŠENE",
+     [
+      {
+       "t": "PALAČINKE",
+       "couleur": "#a9715d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "CCZa4o-tiTg",
+     "titre": "Crepes recipe Palačinke koje uvijek uspiju osnovni recept - Sašina kuhinja",
+     "chaine": "Sašina Kuhinja",
+     "vues": "1,3 mil. pregleda",
+     "date": "prije 6 godina",
+     "duree": "2:03",
+     "avatar": "https://yt3.ggpht.com/Cqvb3x_RrT0RzRXl4qO2ZaDlf_Rlfu9OSrDtr_mQDa9pETdhbLVc9MSRMxFLqqYjCk3qbfCp9g=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min za učenje"
+    ]
+   },
+   "sv": {
+    "titre": [
+     "PERFEKTA",
+     [
+      {
+       "t": "PANNKAKOR",
+       "couleur": "#a9715d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "rsvdnoshApg",
+     "titre": "PANNKAKOR - så blir de perfekt frasiga varje gång!",
+     "chaine": "ICA-köket",
+     "vues": "62 tn visningar",
+     "date": "för 6 år sedan",
+     "duree": "5:04",
+     "avatar": "https://yt3.ggpht.com/B9KHqIzLraCWhrx4FWarEdciGVLoZU0b1uEFB6RwTApUigVQpR5q1cLTYi6oLAa0KS3IGT0-YQ=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min att lära sig"
+    ]
+   },
+   "lv": {
+    "titre": [
+     "PLĀNĀS",
+     [
+      {
+       "t": "PANKŪKAS",
+       "couleur": "#a9715d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "H3-Ry7N59JQ",
+     "titre": "Plānās pankūkas x Receptes x Ņamm.lv",
+     "chaine": "Ņamm",
+     "vues": "7,9 tūkst. skatījumu",
+     "date": "pirms 7 gadiem",
+     "duree": "0:39",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_k4gXjx7wo9bdfPKZzE_B3PnC1a_v88TpZ4Y0QoaVDlog=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min, lai iemācītos"
+    ]
+   },
+   "bg": {
+    "titre": [
+     "ПЕРФЕКТНИ",
+     [
+      {
+       "t": "ПАЛАЧИНКИ",
+       "couleur": "#a9715d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "Cg7Me1wcaxA",
+     "titre": "Сладки Палачинки - Няколко тънкости за перфектни резултати",
+     "chaine": "ГОТВЕНЕ ЗА НАЧИНАЕЩИ",
+     "vues": "132 хил. показвания",
+     "date": "преди 7 години",
+     "duree": "15:47",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_nMhP_n-NxyxzzKi-YvT8VQLb7XgDbp0x2JN4EUWv2lyKI=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 мин за учене"
+    ]
+   },
+   "fi": {
+    "titre": [
+     "PAISTA",
+     [
+      {
+       "t": "LETUT",
+       "couleur": "#a9715d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "S8MbfFyAKi4",
+     "titre": "Näin teet lettutaikinan ja paistat letut",
+     "chaine": "Ruoka Wiki",
+     "vues": "20 t. katselukertaa",
+     "date": "5 vuotta sitten",
+     "duree": "1:55",
+     "avatar": "https://yt3.ggpht.com/MJ3W00JNxAhT5xKNdNja0lq8Hg9HelUOavfUIDVV_OBSFb_lpI8TP2KoJZlfe4pXKqydR6XtpQ=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min opetteluun"
+    ]
+   },
+   "lt": {
+    "titre": [
+     "LIETINIAI",
+     [
+      {
+       "t": "BLYNAI",
+       "couleur": "#a9715d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "ab_fKvjSyac",
+     "titre": "Lietiniai blyneliai | Lietiniai blynai su traškiais krašteliais | Kaip iškepti lietinius blynus",
+     "chaine": "maisto megeja",
+     "vues": "35 tūkst. peržiūrų",
+     "date": "prieš 4 metus",
+     "duree": "1:23",
+     "avatar": "https://yt3.ggpht.com/NKELUTc1hHjKLF-Bwjf3qWYQQTw66575LEgsVh5qR6I9TncjBfPkx0nDpzh8oU5RWp-DaSUxO3c=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min mokymosi"
+    ]
+   }
+  },
+  {
+   "type": "etape",
+   "fr": {
+    "titre": [
+     "CUISINER",
+     [
+      {
+       "t": "POUR LA SEMAINE",
+       "couleur": "#3a929a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "X39UQjdo9gI",
+     "titre": "MEAL PREP : 1 semaine de repas à 15€ (Budget Extrême contre l'Inflation) 🛒",
+     "chaine": "Amandine Poggioli",
+     "vues": "100 k vues",
+     "date": "il y a 6 mois",
+     "duree": "22:22",
+     "avatar": "https://yt3.ggpht.com/Yf3edUDyxfn0w1bKSpCrVzlbA0Ij3VFaAqKEckQoL6wKQlFsFhNN_VTMt0hic0VhYKPznHHGoDE=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "2 heures pour apprendre"
+    ]
+   },
+   "en": {
+    "titre": [
+     "MEAL PREP",
+     [
+      {
+       "t": "FOR THE WEEK",
+       "couleur": "#3a929a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "AYXfaVD5o40",
+     "titre": "Cheap And Healthy Meals For The Week, Done In 1 Hour",
+     "chaine": "Joshua Weissman",
+     "vues": "8.9M views",
+     "date": "3 years ago",
+     "duree": "11:24",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_nfXRvoxu5cFt2H4WhJfFLbL5SVdzmvEnFymnPzH3_1qPM=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "2 hours to learn"
+    ]
+   },
+   "de": {
+    "titre": [
+     "MEAL PREP",
+     [
+      {
+       "t": "FÜR DIE WOCHE",
+       "couleur": "#3a929a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "O-A0Zmt_jfA",
+     "titre": "Günstig kochen für eine Woche - so geht Meal Prep",
+     "chaine": "Einfach Thermomix",
+     "vues": "30.540 Aufrufe",
+     "date": "vor 6 Jahren",
+     "duree": "4:25",
+     "avatar": "https://yt3.ggpht.com/MeJZrCGuFA7cV5l9jp62X6Ktga-tg3ocrqQPdSlJN6nCliHr0Yu1HyQFwk9YoXxJ1251RDmaaQ=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "2 Stunden zum Lernen"
+    ]
+   },
+   "it": {
+    "titre": [
+     "CUCINARE",
+     [
+      {
+       "t": "PER LA SETTIMANA",
+       "couleur": "#3a929a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "Mo-_I5twjjE",
+     "titre": "MEAL PREP SETTIMANALE AUTUNNALE | 10+ Pasti sani in 1 Ora! ⏳🌱",
+     "chaine": "Valeria Zampini",
+     "vues": "34K visualizzazioni",
+     "date": "2 mesi fa",
+     "duree": "15:23",
+     "avatar": "https://yt3.ggpht.com/KY9ksMNy1-N8qPXT0QDnMis2nRxw9tqcSJKx-J7IoQ7yWT2DBTx62Vpj7Eb94i-WC9nd0udikQ=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "2 ore per imparare"
+    ]
+   },
+   "pt-BR": {
+    "titre": [
+     "MARMITAS",
+     [
+      {
+       "t": "DA SEMANA",
+       "couleur": "#3a929a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "eBmxMwz0XC4",
+     "titre": "PREPARANDO AS MARMITAS DA SEMANA | CARDÁPIO SIMPLES, ALIMENTAÇÃO SAUDÁVEL E PRÁTICA PARA CONGELAR",
+     "chaine": "Fernanda Gabriela",
+     "vues": "61 mil visualizações",
+     "date": "há 3 sem.",
+     "duree": "26:28",
+     "avatar": "https://yt3.ggpht.com/GebLz9r-y6BgNtJU0X-kUbz-Uly15s5XeRBKEjq39gLFE6LxVKlPj-arpktaGaTDs844OBmw=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "2 horas para aprender"
+    ]
+   },
+   "tr": {
+    "titre": [
+     "HAFTALIK",
+     [
+      {
+       "t": "YEMEK HAZIRLIĞI",
+       "couleur": "#3a929a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "8M0S1_B-Wdg",
+     "titre": "Tek Seferde Hallet, 5 Gün Rahat Et! Hafta İçine 5 Günlük Yemek Planı 🗓️ (Türkçe Meal Prep)",
+     "chaine": "Yemek.com",
+     "vues": "393 B görüntüleme",
+     "date": "6 yıl önce",
+     "duree": "18:51",
+     "avatar": "https://yt3.ggpht.com/IFImen8L8nEuZt_lo7YCzNS761j-Sl6-rzjhxwNczBZkxhU1Z4x8kxa4O1oEgp-Aczth8DU3Pw=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "2 saatte öğrenilir"
+    ]
+   },
+   "ro": {
+    "titre": [
+     "SĂ GĂTEȘTI",
+     [
+      {
+       "t": "PE O SĂPTĂMÂNĂ",
+       "couleur": "#3a929a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "f_Cft_1nexA",
+     "titre": "Meal prep - Mese pentru toată săptămâna (+congelator)",
+     "chaine": "Ioana Face Chestii",
+     "vues": "2,2 K vizionări",
+     "date": "acum 3 ani",
+     "duree": "4:52",
+     "avatar": "https://yt3.ggpht.com/lQN2JTvs_0V6hyXyb5RY2oLcEX1yNuONgjT3pDzIHUdkusNiInQ1GSQt7-MImlV59jMjqMTeRIM=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "2 ore de învățat"
+    ]
+   },
+   "cs": {
+    "titre": [
+     "VAŘIT",
+     [
+      {
+       "t": "NA CELÝ TÝDEN",
+       "couleur": "#3a929a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "jlKHqKj398A",
+     "titre": "MEAL PREP tipy & triky 🥗 (co vařit, jak začít a kolik to stojí)",
+     "chaine": "Kateřina Čížková",
+     "vues": "1,5 tis. zhlédnutí",
+     "date": "před 8 měsíci",
+     "duree": "25:47",
+     "avatar": "https://yt3.ggpht.com/AktcYQTCZB4lpMq_Sy8B7Wa5XIvwOxe5sn1rAAFJ00qwac2VCjHXKsv_WxSJBXPlKw8JUuQbViA=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "2 hodiny na naučení"
+    ]
+   },
+   "hu": {
+    "titre": [
+     "FŐZNI",
+     [
+      {
+       "t": "EGÉSZ HÉTRE",
+       "couleur": "#3a929a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "hrNaRQ4sXrQ",
+     "titre": "5 egyszerű családi étel 2 óra alatt | Heti meal prep megoldás kezdőknek is",
+     "chaine": "Hétköznapi anya",
+     "vues": "7,9 E megtekintés",
+     "date": "1 évvel ezelőtt",
+     "duree": "8:46",
+     "avatar": "https://yt3.ggpht.com/gVRKV6-lomveDKUzXhMOs78Omtbug8CORT2mtsehXB3KDGrVlrS0nLYTDbjcD14Mm-cvhniwQw=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "2 óra a tanuláshoz"
+    ]
+   },
+   "el": {
+    "titre": [
+     "ΜΑΓΕΙΡΕΜΑ",
+     [
+      {
+       "t": "ΓΙΑ ΤΗΝ ΕΒΔΟΜΑΔΑ",
+       "couleur": "#3a929a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "k14ruCkRHb4",
+     "titre": "Meal Preparation συστατικών για όλη την εβδομάδα για γέυματα σε 5' | Efi Koloverou Dietitian",
+     "chaine": "Efi Koloverou Dietitian",
+     "vues": "64 χιλ. προβολές",
+     "date": "πριν από 2 έτη",
+     "duree": "10:58",
+     "avatar": "https://yt3.ggpht.com/vZ_ltfsPqXc2CLf1pqwKS3g6swBnNdow-CBOGmq11cRDZx0XhAOSuBa7yo1YzJEJXnpMZ6RSXw=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "2 ώρες για να μάθεις"
+    ]
+   },
+   "sr": {
+    "titre": [
+     "KUVATI",
+     [
+      {
+       "t": "ZA CELU NEDELJU",
+       "couleur": "#3a929a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "MZcZFyhKNKw",
+     "titre": "PRIPREMA ZDRAVIH OBROKA ZA CELU NEDELJU",
+     "chaine": "vuk1vuk",
+     "vues": "112 hilj. pregleda",
+     "date": "pre 5 godina",
+     "duree": "21:57",
+     "avatar": "https://yt3.ggpht.com/Q-ZGiUSvQJBmRR-afVqRNG1FvEd7IuOqBxhYpWY5trI8aluNPGeHDAZLIgxRihno6Oo6hNsMhQ=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "2 sata za učenje"
+    ]
+   },
+   "es": {
+    "titre": [
+     "COCINAR",
+     [
+      {
+       "t": "PARA LA SEMANA",
+       "couleur": "#3a929a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "sTvR7fGhLY4",
+     "titre": "Mi método mejorado para hacer 10 tuppers en 2 horas",
+     "chaine": "Diegodoal",
+     "vues": "879 K visualizaciones",
+     "date": "hace 1 año",
+     "duree": "12:46",
+     "avatar": "https://yt3.ggpht.com/XvsZYGRryAsZR_JSk658l9IUKxbFyjrnTAMUwNMC2KWiEhu96N1Dx-E9q9a8iDHFliRkXhbt=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "2 horas para aprender"
+    ]
+   },
+   "es-419": {
+    "titre": [
+     "MEAL PREP",
+     [
+      {
+       "t": "PARA LA SEMANA",
+       "couleur": "#3a929a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "Wnq7Qz55iEc",
+     "titre": "Meal Prep Completo | Cómo me organizo para comer saludable toda la semana",
+     "chaine": "Michela Perleche",
+     "vues": "59 k vistas",
+     "date": "hace 1 año",
+     "duree": "11:48",
+     "avatar": "https://yt3.ggpht.com/GL1APR3lxgBSqSRUYHytJGwLkbE6xrbPRnVPDYYfLbrnv2598K59-hzSggNzRpsGknB0030cpg=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "2 horas para aprender"
+    ]
+   },
+   "pl": {
+    "titre": [
+     "GOTOWAĆ",
+     [
+      {
+       "t": "NA CAŁY TYDZIEŃ",
+       "couleur": "#3a929a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "Vo-96P4_pE0",
+     "titre": "WIELKI meal prep! | pudełka do pracy na 5 dni | wegetariańskie",
+     "chaine": "Mój meal plan",
+     "vues": "9,8 tys. wyświetleń",
+     "date": "2 lata temu",
+     "duree": "22:34",
+     "avatar": "https://yt3.ggpht.com/q511n8ZgDIudHg0qIFU2Bs2FUJU56QRMap3cMFobGZnOqIqUTpsVrqP3rFtNQoN-YBhrxTV0n0A=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "2 godziny nauki"
+    ]
+   },
+   "sk": {
+    "titre": [
+     "VARIŤ",
+     [
+      {
+       "t": "NA CELÝ TÝŽDEŇ",
+       "couleur": "#3a929a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "MhEWRqC44e0",
+     "titre": "Ako vyzerá môj mealprep (príprava jedla vopred)",
+     "chaine": "Martin Gregus",
+     "vues": "11 tis. zhliadnutí",
+     "date": "pred 3 rokmi",
+     "duree": "6:02",
+     "avatar": "https://yt3.ggpht.com/tV6BWA5w8pd4XOj8zDMqKChZgjDYpqs5LCktDXtH0ZLQSFr-buZeyfUJIYNvMwIZFHm1C62XM5A=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "2 hodiny na naučenie"
+    ]
+   },
+   "hr": {
+    "titre": [
+     "KUHATI",
+     [
+      {
+       "t": "ZA CIJELI TJEDAN",
+       "couleur": "#3a929a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "gDUM9aLP4CQ",
+     "titre": "PRIPREMA NAMIRNICA ZA LAKŠE I BRŽE KUHANJE CIJELI TJEDAN",
+     "chaine": "Suzana Emes",
+     "vues": "48 tis. pregleda",
+     "date": "prije 4 godine",
+     "duree": "15:52",
+     "avatar": "https://yt3.ggpht.com/LxxXA8xoTu9vk1zvr7lO-zXxP6GcwD2Z99FVrlDz2eqbXjj9pEPIN23_nhONgSGeIrHDDKS9ZQ=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "2 sata za učenje"
+    ]
+   },
+   "sv": {
+    "titre": [
+     "MATLÅDOR",
+     [
+      {
+       "t": "FÖR HELA VECKAN",
+       "couleur": "#3a929a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "TkDE2EGBvaw",
+     "titre": "25st Snabba Matlådor För 500kr",
+     "chaine": "Filip Poon",
+     "vues": "167 tn visningar",
+     "date": "för 3 år sedan",
+     "duree": "11:54",
+     "avatar": "https://yt3.ggpht.com/lOojMSNBHhSVAkuyRn-o6EjUeLxaGPSlP4xSUqibkwxN5qk4Vt4zmRO3hdJ8ACvriRytwmQj=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "2 timmar att lära sig"
+    ]
+   },
+   "lv": {
+    "titre": [
+     "PLĀNOT",
+     [
+      {
+       "t": "ĒDIENKARTI",
+       "couleur": "#3a929a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "zgkb5Acbbl8",
+     "titre": "BIOR uztura speciāliste sniedz ieteikumus par ģimenes ēdienkarti visai nedēļai",
+     "chaine": "Zinātniskais institūts BIOR",
+     "vues": "237 skatījumi",
+     "date": "pirms 4 gadiem",
+     "duree": "4:15",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_mNoX-mHb-wRe7EzLgILrDscSgHzq-RNcoM0q6Y5S0Pow=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "2 stundas, lai iemācītos"
+    ]
+   },
+   "bg": {
+    "titre": [
+     "МЕНЮ",
+     [
+      {
+       "t": "ЗА СЕДМИЦАТА",
+       "couleur": "#3a929a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "ENKbwY4zZrQ",
+     "titre": "Как си планирам менюто за седмицата? - Tina's Good Food",
+     "chaine": "Tina's Good Food",
+     "vues": "8,6 хил. показвания",
+     "date": "преди 3 години",
+     "duree": "10:33",
+     "avatar": "https://yt3.ggpht.com/6GOFJ7DKSxFqxKONbqrnJZUiDvXX3bk0LU5eZim07xQER8obUfWP2l2fzSiG36HlVG_q1RTL=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "2 часа за учене"
+    ]
+   },
+   "fi": {
+    "titre": [
+     "RUOAT",
+     [
+      {
+       "t": "KOKO VIIKOKSI",
+       "couleur": "#3a929a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "7C2E-o33qzM",
+     "titre": "MEAL PREP -RUTIINI 😋Lapsiperheen 4 päivän ruoat 🥗🥘🍚",
+     "chaine": "Maria ja Tommi",
+     "vues": "49 t. katselukertaa",
+     "date": "5 vuotta sitten",
+     "duree": "12:59",
+     "avatar": "https://yt3.ggpht.com/CDhcCyKIqDkTDSgezUaA2harPFp6BD2-pEhj1JzNsbmKwTGp5vII1W8lUAs3UCUWJhfJmBNxeA=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "2 tuntia opetteluun"
+    ]
+   },
+   "lt": {
+    "titre": [
+     "MAISTAS",
+     [
+      {
+       "t": "VISAI SAVAITEI",
+       "couleur": "#3a929a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "FoV6DtY7CgQ",
+     "titre": "BANDAU GAMINTIS MAISTĄ SAVAITEI be traumų neapsieita",
+     "chaine": "JustinaVaic",
+     "vues": "3,7 tūkst. peržiūrų",
+     "date": "prieš 2 metus",
+     "duree": "15:39",
+     "avatar": "https://yt3.ggpht.com/GxJjYocAcwiVfsyqLFTvBTQFtxYyIwpkUh2SpYa_eMu-k4GQnxWkp208qJ3s1vR8CE1HhqFhjg=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "2 val. mokymosi"
+    ]
+   }
+  }
+ ]
+}

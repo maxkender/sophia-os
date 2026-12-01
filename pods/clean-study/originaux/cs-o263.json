@@ -1,0 +1,54 @@
+{
+  "source_id": "cs-o263",
+  "type_bleo": "full_test",
+  "titre": "how i start studying when i have zero motivation #studytok #studymotivation #school",
+  "musique_titre": "white mustang instrumental lana del rey",
+  "musique_url": "https://www.tiktok.com/music/white-mustang-instrumental-lana-del-rey-7459581558995929889",
+  "inspirations": [],
+  "notes": "Full test (BLEO, jauge du 1/12 : 5 full tests sur 13, plus 3 car la boîte n'a que 5 lignes utilisables sans accroche voisine). Accroche jamais faite chez nous ; trois accroches écrites, celle-ci retenue pour son moment précis et sa promesse modeste et vraie. Angle motivation : un fait curieux qui donne envie d'ouvrir le manuel. Gestes vrais : la tâche la plus petite possible, le bureau prêt la veille, un minuteur de 10 minutes, un fait curieux sur le sujet (slide Sophia, 5), le téléphone dans une autre pièce, s'arrêter sur une envie de continuer. Le label sert Sophia (20/11) : texte de base sans appli, une seule slide avec texte_sophia (« a micro-learning app like the Sophia app », culture générale, jamais de révision), sur un item de pause ou d'habitude, sur une photo sans personne. Angle de placement du label (ROUTINE §1.4, 30/11) appliqué à la slide Sophia. Images de toute la banque, son alterné.",
+  "slides": [
+    {
+      "position": 1,
+      "media_id": "f7f1ba1e",
+      "texte_overlay": "how i start studying\nwhen i have zero motivation",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/1.jpg"
+    },
+    {
+      "position": 2,
+      "media_id": "f1a09dd3",
+      "texte_overlay": "i pick the smallest possible task.\n\"read one page.\" that's it.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/2.jpg"
+    },
+    {
+      "position": 3,
+      "media_id": "ddfab895",
+      "texte_overlay": "my desk is ready from the night before.\nnothing to set up, nothing to delay.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/3.jpg"
+    },
+    {
+      "position": 4,
+      "media_id": "a5659001",
+      "texte_overlay": "a 10-minute timer.\nanyone can do 10 minutes.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/4.jpg"
+    },
+    {
+      "position": 5,
+      "media_id": "0ccd6efc",
+      "texte_overlay": "i read one curious fact about the topic.\nsuddenly i want to open the textbook.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/5.jpg",
+      "texte_sophia": "i read one curious fact about the topic\non a micro-learning app like the Sophia app.\nsuddenly i want to open the textbook."
+    },
+    {
+      "position": 6,
+      "media_id": "10db142e",
+      "texte_overlay": "phone in another room.\nout of sight, out of reach.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/6.jpg"
+    },
+    {
+      "position": 7,
+      "media_id": "89ee2a70",
+      "texte_overlay": "motivation shows up after i start.\nnever before.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/7.jpg"
+    }
+  ]
+}

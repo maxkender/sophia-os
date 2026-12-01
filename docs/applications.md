@@ -174,7 +174,7 @@ application.
    les jours, le reste de curiosité ; mots du @ et bios dans les 32 langues.
 
    **La nutrition (Calyra, 29/11)** passe en dernier, comme l'art :
-   `blond_male_fit` prend l'identité nutrition, mais garde le genre et les
+   `male_fit` prend l'identité nutrition, mais garde le genre et les
    photos d'un label « male ». Mots ENTIERS seulement (`outfits` n'en est pas),
    et ni `gym` ni `food` : `male_gym` et `debloat_food_girl`, labels Atala
    d'avant, gardent leur identité. Un label Calyra se termine par `_fit`. Ses
@@ -432,8 +432,10 @@ Reste à faire, à l'écran :
 1. Relire `pertinence_calyra` et `placement_calyra`.
 2. Créer le lien `taap.it/calyra` (ou corriger le lien dans Réglages).
 3. Importer les sources de ses labels (29/11 : `classic_female_fit`,
-   `faceless_female_fit`, `blonde_female_fit`, `go_muscu_1`, `blond_male_fit`,
-   `dark_male_fit`, 17 comptes au prochain batch de la Bible). Ses comptes
+   `faceless_female_fit`, `go_muscu_1`, `male_fit` ; le 30/11
+   `blonde_female_fit` a été fusionné dans `classic_female_fit`, et
+   `blond_male_fit` avec `dark_male_fit` dans `male_fit` ; 17 comptes au
+   prochain batch de la Bible). Ses comptes
    prennent l'identité « nutrition » (§ 5), niche du warm-up « fitness and
    healthy eating » : un nouveau label Calyra se termine par `_fit`.
 4. Écrire sa fiche (Fiches), ajouter l'option « Calyra » au select « App » du

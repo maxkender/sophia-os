@@ -6,6 +6,8 @@ import { Badge } from "@/components/ui/badge";
 import { Button, buttonVariants } from "@/components/ui/button";
 import { Sheet, SheetHeader, SheetPanel, SheetPopup, SheetTitle } from "@/components/ui/sheet";
 import { Textarea } from "@/components/ui/textarea";
+import { Chargement, ErreurChargement } from "@/components/ui/etats";
+import { Check, ChevronDown, ChevronRight } from "lucide-react";
 import { type CanalReponse, canalDefaut, LIBELLE_CANAL, lireConversation, repondreCanal } from "@/features/support/conversation";
 import { cn } from "@/lib/utils";
 
@@ -48,8 +50,8 @@ export function PanneauLigne({ ligne, onFermer, refEdition }: { ligne: LigneJour
             </SheetHeader>
             <SheetPanel className="space-y-3">
               {!ligne.posteurs.length && <p className="text-sm text-muted-foreground">Pas de posteur sur cette ligne : le bouton ouvre la page qui la règle.</p>}
-              {details.error && <p className="text-sm text-destructive">{(details.error as Error).message}</p>}
-              {details.isLoading && <p className="text-sm text-muted-foreground">Chargement des posteurs…</p>}
+              <ErreurChargement erreur={details.error} />
+              {details.isLoading && <Chargement label="Chargement des posteurs…" />}
               {posteurs.map((p, i) => (
                 <BlocPosteur
                   key={p.id}
@@ -80,8 +82,8 @@ function BlocPosteur({ posteur, demandes, ouvertParDefaut, refEdition }: {
       <button type="button" className="flex w-full items-center gap-2 p-3 text-left" onClick={() => setOuvert((o) => !o)}>
         <span className="min-w-0 flex-1 truncate font-medium">{posteur.nom ?? "—"}</span>
         {handle && <span className="truncate text-xs text-muted-foreground">@{handle.replace(/^@/, "")}</span>}
-        <Badge variant="outline" className="text-[10px]">{posteur.plateforme === "ruul" ? "Ruul" : "Upwork"}</Badge>
-        <span className="text-xs text-muted-foreground">{ouvert ? "▾" : "▸"}</span>
+        <Badge size="sm" variant="outline">{posteur.plateforme === "ruul" ? "Ruul" : "Upwork"}</Badge>
+        {ouvert ? <ChevronDown className="size-3.5 text-muted-foreground" aria-hidden /> : <ChevronRight className="size-3.5 text-muted-foreground" aria-hidden />}
       </button>
       {ouvert && <DetailPosteur posteur={posteur} demandes={demandes} refEdition={refEdition} />}
     </div>
@@ -116,23 +118,23 @@ function DetailPosteur({ posteur, demandes, refEdition }: { posteur: PosteurJour
   const fil = c ? (tout ? c.fil : derniersEchanges(c.fil)) : [];
   return (
     <div className="space-y-3 border-t p-3 text-sm">
-      {q.error && <p className="text-destructive">{(q.error as Error).message}</p>}
+      <ErreurChargement erreur={q.error} />
       {f && (
         <div className="flex flex-wrap gap-x-3 gap-y-1 text-xs text-muted-foreground" data-testid="fiche-resume">
           {f.debut && <span>depuis le {new Date(f.debut).toLocaleDateString("fr-FR")}</span>}
           <span>{f.slack_relie ? "Slack relié" : "Slack non relié"}</span>
           {f.derniere_paie && <span>paie {f.derniere_paie.semaine ?? "—"} : {f.derniere_paie.statut ?? "—"}{f.derniere_paie.montant ? ` (${f.derniere_paie.montant} $)` : ""}</span>}
           {f.ruul?.statut && <span>Ruul : {f.ruul.statut}</span>}
-          {f.manque.length > 0 && <span className="text-amber-700 dark:text-amber-400">manque : {f.manque.join(", ")}</span>}
+          {f.manque.length > 0 && <span className="text-warning-foreground">manque : {f.manque.join(", ")}</span>}
           {posteur.email && <span>{posteur.email}</span>}
         </div>
       )}
       <div className="space-y-1.5" data-testid="fil-court">
-        {!c && !q.error && <p className="text-muted-foreground">Chargement de la conversation…</p>}
+        {!c && !q.error && <Chargement label="Chargement de la conversation…" />}
         {c && fil.length === 0 && <p className="text-muted-foreground">Aucun échange sur les 60 derniers jours.</p>}
         {fil.map((e, i) => (
           <div key={i} className={cn("rounded-md px-2.5 py-1.5", e.sens === "in" ? "mr-8 border bg-background" : e.sens === "action" ? "text-xs text-muted-foreground" : "ml-8 bg-primary/10")}>
-            <div className="text-[11px] text-muted-foreground">
+            <div className="text-xs text-muted-foreground">
               {e.sens === "in" ? "Posteur" : e.qui} · {LIBELLE_CANAL[e.canal] ?? e.canal} · {quand(e.at)}
             </div>
             <div className="whitespace-pre-wrap break-words">{(e.texte ?? "").slice(0, tout ? 4000 : 400)}</div>
@@ -159,7 +161,7 @@ function DetailPosteur({ posteur, demandes, refEdition }: { posteur: PosteurJour
         <Textarea ref={refEdition} value={texte} onChange={(ev) => setTexte(ev.target.value)} rows={4} data-testid="reponse-proposee" />
         <div className="flex items-center gap-2">
           <Button size="sm" disabled={!texte.trim() || envoyer.isPending || envoyer.isSuccess} onClick={() => envoyer.mutate()} data-testid="envoyer">
-            {envoyer.isSuccess ? "Envoyé ✓" : envoyer.isPending ? "Envoi…" : `Envoyer (${LIBELLE_CANAL[canalChoisi] ?? canalChoisi})`}
+            {envoyer.isSuccess ? <>Envoyé <Check aria-hidden /></> : envoyer.isPending ? "Envoi…" : `Envoyer (${LIBELLE_CANAL[canalChoisi] ?? canalChoisi})`}
           </Button>
           {envoyer.error && <span className="text-xs text-destructive">{(envoyer.error as Error).message}</span>}
         </div>

@@ -2,6 +2,7 @@ import { useTranslation } from "react-i18next";
 import { CheckCircle2, Circle } from "lucide-react";
 
 import { Badge } from "@/components/ui/badge";
+import { TCell } from "@/components/ui/tableau";
 import { cn } from "@/lib/utils";
 
 import type { EvaluationCompte, ExtrasCompte, Signal, Statut } from "./statutCompte";
@@ -44,7 +45,7 @@ export function StatutCompte({ e, x }: { e: EvaluationCompte; x?: ExtrasCompte }
   );
 }
 
-/** Les autres infos de l'OS sur ce posteur, en badges : Needs you, Disputes, To read ; pas de contrat ; contrat à vérifier. */
+/** Les autres infos de l'OS sur ce posteur, en badges : Problèmes, Disputes, To read ; pas de contrat ; contrat à vérifier. */
 export function BadgesPosteur({ e, x }: { e: EvaluationCompte; x?: ExtrasCompte }) {
   const { t } = useTranslation();
   if (!x) return null;
@@ -52,9 +53,9 @@ export function BadgesPosteur({ e, x }: { e: EvaluationCompte; x?: ExtrasCompte 
     <span className="mt-0.5 inline-flex flex-wrap gap-1">
       {x.sans_contrat && <Badge variant="error">{t(`${P}.badges.sansContrat`)}</Badge>}
       {e.contratAVerifier && <Badge variant="warning">{t(`${P}.badges.verifierContrat`)}</Badge>}
-      {x.needs_you_n > 0 && <Badge variant="secondary">Needs you · {x.needs_you_n}</Badge>}
+      {x.needs_you_n > 0 && <Badge variant="secondary">{t("auto.pages.needs.titre")} · {x.needs_you_n}</Badge>}
       {x.disputes_n > 0 && <Badge variant="error">Disputes · {x.disputes_n}</Badge>}
-      {x.to_read_n > 0 && <Badge variant="secondary">To read · {x.to_read_n}</Badge>}
+      {x.to_read_n > 0 && <Badge variant="secondary">{t(`${P}.badges.aLire`)} · {x.to_read_n}</Badge>}
     </span>
   );
 }
@@ -67,7 +68,7 @@ export function CellulesEtapes({ x, colonnes }: { x?: ExtrasCompte; colonnes: nu
     : [];
   const fmt = new Intl.DateTimeFormat(i18n.resolvedLanguage ?? "fr", { day: "numeric", month: "short", timeZone: "Europe/Paris" });
   return (
-    <td className={cn(TD, "text-xs")} colSpan={Math.max(1, colonnes)} data-testid="etapes-recrue">
+    <TCell className={cn(TD, "text-xs")} colSpan={Math.max(1, colonnes)} data-testid="etapes-recrue">
       <span className="inline-flex flex-wrap items-center gap-x-3 gap-y-1">
         {etapes.map(([cle, fait]) => (
           <span key={cle} className={cn("inline-flex items-center gap-1", !fait && "text-muted-foreground")} data-etape={cle} data-fait={fait}>
@@ -82,6 +83,6 @@ export function CellulesEtapes({ x, colonnes }: { x?: ExtrasCompte; colonnes: nu
           </span>
         )}
       </span>
-    </td>
+    </TCell>
   );
 }

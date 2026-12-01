@@ -15,7 +15,6 @@ import { Redirection } from "@/features/auto/Redirection";
 import {
   DecisionsPage,
   FaqPage,
-  ReponsesOfficiellesPage,
   SupportPage,
   AujourdhuiPage,
   ReglagesAutoPage,
@@ -23,23 +22,17 @@ import {
   RetirerSlackPage,
   BonusPage,
   CandidatsRuulPage,
-  CohortesRuulPage,
   RuulSuiviPage,
   UpworkAAjouterPage,
-  LogsPage,
   QualitePage,
-  NeedsYouAncienPage,
   NeedsYouPage,
-  CartesProblemesPage,
   ProblemsPage,
   DisputesPage,
   OverviewPage,
   PayrollPage,
-  PaieRuulPage,
   RapportKillsPage,
   ReceivedPage,
   RecruitsPage,
-  ReglesBotsPage,
   CohortsPage,
   SentPage,
 } from "@/features/auto/PagesAuto";
@@ -59,7 +52,6 @@ import { GUIDE_NOTION_HM, GUIDE_NOTION_POSTER } from "@/features/documents/Bouto
 import { RedirectionGuideNotion } from "@/features/documents/RedirectionGuideNotion";
 import { PageFaqPosteur } from "@/features/officielles/PageFaqPosteur";
 import { PageHelp } from "@/features/support/PageHelp";
-import { PageProblemesV2 } from "@/features/problemes/v2/PageProblemesV2";
 import { PageBot } from "@/features/bot/PageBot";
 import { AdminPilotagePage } from "@/pages/admin/AdminPilotagePage";
 import { AdminSourcesPage } from "@/pages/admin/AdminSourcesPage";
@@ -141,9 +133,10 @@ export function AppRouter() {
             vérifie que les deux ne peuvent pas diverger. */}
         <Route element={<RoleGate allow={["admin", "head_of_ops"]} />}>
           <Route element={<AdminLayout />}>
-            {/* Prompt 22 : Recruitment Automation, 8 pages. Overview et Messages
-                sent en lecture pour le Head of Ops (interrupteurs et textes :
-                admin seulement, vérifiés en base). */}
+            {/* Prompt 22 : Recruitment Automation, 22 pages. Réglages et Messages
+                envoyés en lecture pour le Head of Ops (interrupteurs et textes :
+                admin seulement, vérifiés en base). Les Règles des bots (onglet de
+                Bot) restent admin seulement : l'onglet n'est montré qu'à l'admin. */}
             <Route path="/admin/auto" element={<OverviewPage />} />
             <Route path="/admin/auto/aujourdhui" element={<AujourdhuiPage />} />
             <Route path="/admin/auto/reglages" element={<ReglagesAutoPage />} />
@@ -153,24 +146,18 @@ export function AppRouter() {
             <Route path="/admin/auto/sent" element={<SentPage />} />
             <Route path="/admin/auto/received" element={<ReceivedPage />} />
             <Route path="/admin/auto/problemes" element={<NeedsYouPage />} />
-            <Route path="/admin/auto/problemes-cartes" element={<CartesProblemesPage />} />
-            <Route path="/admin/auto/needs-you-ancien" element={<NeedsYouAncienPage />} />
             <Route path="/admin/auto/problems" element={<ProblemsPage />} />
             <Route path="/admin/auto/disputes" element={<DisputesPage />} />
             <Route path="/admin/auto/payroll" element={<PayrollPage />} />
-            <Route path="/admin/auto/paie-ruul" element={<PaieRuulPage />} />
             <Route path="/admin/auto/rapport-kills" element={<RapportKillsPage />} />
             <Route path="/admin/auto/bonus" element={<BonusPage />} />
             <Route path="/admin/auto/candidats-ruul" element={<CandidatsRuulPage />} />
-            <Route path="/admin/auto/cohortes-ruul" element={<CohortesRuulPage />} />
             <Route path="/admin/auto/ruul" element={<RuulSuiviPage />} />
             <Route path="/admin/auto/upwork-a-ajouter" element={<UpworkAAjouterPage />} />
             <Route path="/admin/auto/faq" element={<FaqPage />} />
-            <Route path="/admin/auto/reponses-officielles" element={<ReponsesOfficiellesPage />} />
             <Route path="/admin/auto/support" element={<SupportPage />} />
             <Route path="/admin/auto/parrainage" element={<ParrainagePage />} />
             <Route path="/admin/auto/retirer-slack" element={<RetirerSlackPage />} />
-            <Route path="/admin/auto/logs" element={<LogsPage />} />
             <Route path="/admin/auto/qualite" element={<QualitePage />} />
             {/* Les anciennes adresses redirigent : aucun lien cassé. */}
             {Object.entries(ANCIENNES_ADRESSES).map(([de, vers]) => (
@@ -194,9 +181,6 @@ export function AppRouter() {
 
             <Route element={<RoleGate allow={["admin"]} />}>
                 <Route path="/admin" element={<AdminPilotagePage />} />
-              {/* 3/11 : les règles des bots (feedback → règles), admin seulement. */}
-              <Route path="/admin/auto/regles-bots" element={<ReglesBotsPage />} />
-              <Route path="/admin/auto/problemes-v2" element={<PageProblemesV2 />} />
               {/* 12/11 (Support propre) : le bot du support (tester, catalogue, tests, suivi), admin seulement. */}
               <Route path="/admin/bot" element={<PageBot />} />
               {/* 15/11 : les questionnaires (lien, réponses, pop-up ciblé), admin seulement. */}

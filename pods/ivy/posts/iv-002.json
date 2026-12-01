@@ -1,0 +1,668 @@
+{
+ "id": "iv-002",
+ "theme": "elegante",
+ "source": {
+  "url": "https://www.tiktok.com/@ivy...quel/photo/7689277465910545671",
+  "vues": 35100,
+  "publie_le": "2026-09-25",
+  "accroche": "5 Habilidades que pueden cambiar tus conversaciones"
+ },
+ "titre": {
+  "es": "5 Habilidades que pueden cambiar tus conversaciones",
+  "en": "5 Skills that can change your conversations",
+  "sr": "5 veština koje mogu da promene tvoje razgovore",
+  "hu": "5 készség, amely megváltoztatja a beszélgetéseidet",
+  "it": "5 abilità che possono cambiare le tue conversazioni",
+  "ro": "5 abilități care îți pot schimba conversațiile",
+  "de": "5 Fähigkeiten, die deine Gespräche verändern können"
+ },
+ "legendes": {
+  "es": "Hablar bien también se aprende 💬✨ #conversacion #habilidades #comunicacion #crecimientopersonal #fyp",
+  "en": "Talking well can be learned too 💬✨ #conversation #skills #communication #selfimprovement #fyp",
+  "sr": "I lepo pričanje se uči 💬✨ #razgovor #veštine #komunikacija #samorazvoj #fyp",
+  "hu": "A jó beszélgetés is tanulható 💬✨ #beszélgetés #készségek #kommunikáció #önfejlesztés #fyp",
+  "it": "Anche parlare bene si impara 💬✨ #conversazione #abilità #comunicazione #crescitapersonale #fyp",
+  "ro": "Și conversația frumoasă se învață 💬✨ #conversatie #abilitati #comunicare #dezvoltarepersonala #fyp",
+  "de": "Gut reden kann man lernen 💬✨ #gespräch #fähigkeiten #kommunikation #selbstverbesserung #fyp"
+ },
+ "musique": {
+  "titre": "ecoute cherie",
+  "url": "https://www.tiktok.com/music/ecoute-cherie-7066841102959266566"
+ },
+ "notes": "Preuve : « 5 Habilidades que pueden cambiar tus conversaciones » (35,1 k vues, 25/9), même musique (ecoute cherie), thème « elegante ». Compétences à nous (retenir les prénoms, raconter, parler d’art, faire des compliments, changer de sujet), jamais les siennes. Artura au point 3 (« Hablar de ARTE »), logo au rendu. Objets du Met (éventail, théière, oiseaux de paradis, buste de femme, feuillet de manuscrit, flacon de parfum, tasse, horloge de table) et l’autoportrait au chapeau de paille de Van Gogh. Pas de célébrité (lui en met). 7 langues traduites à la main (30/11).",
+ "oeuvres": {
+  "images/objets/eventail.png": {
+   "musee": "The Met",
+   "id": "209504",
+   "titre": "Folding fan",
+   "artiste": "",
+   "date": "ca. 1774–93",
+   "url": "https://www.metmuseum.org/art/collection/search/209504"
+  },
+  "images/objets/theiere.png": {
+   "musee": "The Met",
+   "id": "687439",
+   "titre": "Teapot",
+   "artiste": "Saint-Cloud factory",
+   "date": "ca. 1720–30",
+   "url": "https://www.metmuseum.org/art/collection/search/687439"
+  },
+  "images/objets/oiseau-paradis.png": {
+   "musee": "The Met",
+   "id": "206504",
+   "titre": "Bird of paradise (quetzal) (one of a pair)",
+   "artiste": "Meissen Manufactory",
+   "date": "1733",
+   "url": "https://www.metmuseum.org/art/collection/search/206504"
+  },
+  "images/objets/buste-femme.png": {
+   "musee": "The Met",
+   "id": "250701",
+   "titre": "Marble bust of a woman",
+   "artiste": "",
+   "date": "mid–3rd century CE",
+   "url": "https://www.metmuseum.org/art/collection/search/250701"
+  },
+  "images/objets/manuscrit.png": {
+   "musee": "The Met",
+   "id": "469041",
+   "titre": "Manuscript Leaf",
+   "artiste": "",
+   "date": "14th century",
+   "url": "https://www.metmuseum.org/art/collection/search/469041"
+  },
+  "images/oeuvres/autoportrait-paille.jpg": {
+   "musee": "The Met",
+   "id": "436532",
+   "titre": "Self-Portrait with a Straw Hat (obverse: The Potato Peeler)",
+   "artiste": "Vincent van Gogh",
+   "date": "1887",
+   "url": "https://www.metmuseum.org/art/collection/search/436532"
+  },
+  "images/objets/flacon-parfum.png": {
+   "musee": "The Met",
+   "id": "204953",
+   "titre": "Perfume bottle",
+   "artiste": "Jasper Fysher",
+   "date": "foot 1577/78, body ca. 1585",
+   "url": "https://www.metmuseum.org/art/collection/search/204953"
+  },
+  "images/objets/tasse.png": {
+   "musee": "The Met",
+   "id": "211487",
+   "titre": "Teacup and saucer",
+   "artiste": "Barr, Flight and Barr",
+   "date": "ca. 1807–10",
+   "url": "https://www.metmuseum.org/art/collection/search/211487"
+  },
+  "images/objets/horloge-table.png": {
+   "musee": "The Met",
+   "id": "194107",
+   "titre": "Table clock",
+   "artiste": "Bartholomew Newsam",
+   "date": "1580–85",
+   "url": "https://www.metmuseum.org/art/collection/search/194107"
+  }
+ },
+ "slides": [
+  {
+   "type": "couverture",
+   "images": [
+    {
+     "image": "images/objets/eventail.png",
+     "x": -50,
+     "y": 50,
+     "l": 360,
+     "rot": -14
+    },
+    {
+     "image": "images/objets/theiere.png",
+     "x": 30,
+     "y": 1010,
+     "l": 300,
+     "rot": -6
+    },
+    {
+     "image": "images/objets/oiseau-paradis.png",
+     "x": 780,
+     "y": 900,
+     "l": 250
+    }
+   ],
+   "deco": [
+    {
+     "type": "perles",
+     "x": 930,
+     "y": 70,
+     "taille": 0.9
+    }
+   ],
+   "es": {
+    "numero": "5",
+    "lignes": [
+     "# Habilidades",
+     "que pueden",
+     "~ cambiar",
+     "tus",
+     "# Conversaciones"
+    ]
+   },
+   "en": {
+    "numero": "5",
+    "lignes": [
+     "# Skills",
+     "that can",
+     "~ change",
+     "your",
+     "# Conversations"
+    ]
+   },
+   "sr": {
+    "numero": "5",
+    "lignes": [
+     "# Veština",
+     "koje mogu da",
+     "~ promene",
+     "tvoje",
+     "# Razgovore"
+    ]
+   },
+   "hu": {
+    "numero": "5",
+    "lignes": [
+     "# Készség,",
+     "amely",
+     "~ megváltoztatja",
+     "a",
+     "# Beszélgetéseidet"
+    ]
+   },
+   "it": {
+    "numero": "5",
+    "lignes": [
+     "# Abilità",
+     "che possono",
+     "~ cambiare",
+     "le tue",
+     "# Conversazioni"
+    ]
+   },
+   "ro": {
+    "numero": "5",
+    "lignes": [
+     "# Abilități",
+     "care îți pot",
+     "~ schimba",
+     "# Conversațiile"
+    ]
+   },
+   "de": {
+    "numero": "5",
+    "lignes": [
+     "# Fähigkeiten,",
+     "die deine",
+     "# Gespräche",
+     "~ verändern",
+     "können"
+    ]
+   }
+  },
+  {
+   "type": "idee",
+   "images": [
+    {
+     "image": "images/objets/buste-femme.png",
+     "x": 715,
+     "y": 690,
+     "l": 340
+    }
+   ],
+   "deco": [
+    {
+     "type": "perles",
+     "x": 960,
+     "y": 60,
+     "taille": 0.8
+    }
+   ],
+   "es": {
+    "titre": "Recordar\nNOMBRES",
+    "chapo": "Úsalo en tu primera frase",
+    "texte": "Repetir el nombre de alguien al saludarle te ayuda a recordarlo y hace que la otra persona se sienta **importante**.",
+    "exemple": {
+     "titre": "Ejemplo",
+     "lignes": [
+      {
+       "t": "\"Hola, soy Ana\""
+      },
+      {
+       "t": "Encantada",
+       "marque": "non"
+      },
+      {
+       "t": "¡Encantada, Ana!",
+       "marque": "oui"
+      }
+     ]
+    }
+   },
+   "en": {
+    "titre": "Remember\nNAMES",
+    "chapo": "Use it in your first sentence",
+    "texte": "Repeating someone's name when you greet them helps you remember it and makes the other person feel **important**.",
+    "exemple": {
+     "titre": "Example",
+     "lignes": [
+      {
+       "t": "\"Hi, I'm Anna\""
+      },
+      {
+       "t": "Nice to meet you",
+       "marque": "non"
+      },
+      {
+       "t": "Nice to meet you, Anna!",
+       "marque": "oui"
+      }
+     ]
+    }
+   },
+   "sr": {
+    "titre": "Pamti\nIMENA",
+    "chapo": "Izgovori ga u prvoj rečenici",
+    "texte": "Kad ponoviš nečije ime dok se pozdravljaš, lakše ćeš ga zapamtiti, a ta osoba će se osećati **važnom**.",
+    "exemple": {
+     "titre": "Primer",
+     "lignes": [
+      {
+       "t": "\"Zdravo, ja sam Ana\""
+      },
+      {
+       "t": "Drago mi je",
+       "marque": "non"
+      },
+      {
+       "t": "Drago mi je, Ana!",
+       "marque": "oui"
+      }
+     ]
+    }
+   },
+   "hu": {
+    "titre": "Jegyezd meg a\nNEVEKET",
+    "chapo": "Mondd ki az első mondatodban",
+    "texte": "Ha köszönéskor megismétled valakinek a nevét, könnyebben megjegyzed, és a másik **fontosnak** érzi magát.",
+    "exemple": {
+     "titre": "Példa",
+     "lignes": [
+      {
+       "t": "\"Szia, Anna vagyok\""
+      },
+      {
+       "t": "Örülök",
+       "marque": "non"
+      },
+      {
+       "t": "Örülök, Anna!",
+       "marque": "oui"
+      }
+     ]
+    }
+   },
+   "it": {
+    "titre": "Ricordare\nI NOMI",
+    "chapo": "Usalo nella prima frase",
+    "texte": "Ripetere il nome di qualcuno quando lo saluti ti aiuta a ricordarlo e fa sentire l'altra persona **importante**.",
+    "exemple": {
+     "titre": "Esempio",
+     "lignes": [
+      {
+       "t": "\"Ciao, sono Anna\""
+      },
+      {
+       "t": "Piacere",
+       "marque": "non"
+      },
+      {
+       "t": "Piacere, Anna!",
+       "marque": "oui"
+      }
+     ]
+    }
+   },
+   "ro": {
+    "titre": "Ține minte\nNUMELE",
+    "chapo": "Folosește-l în prima frază",
+    "texte": "Când repeți numele cuiva la salut, îl reții mai ușor, iar persoana se simte **importantă**.",
+    "exemple": {
+     "titre": "Exemplu",
+     "lignes": [
+      {
+       "t": "\"Bună, sunt Ana\""
+      },
+      {
+       "t": "Încântată",
+       "marque": "non"
+      },
+      {
+       "t": "Încântată, Ana!",
+       "marque": "oui"
+      }
+     ]
+    }
+   },
+   "de": {
+    "titre": "Namen\nMERKEN",
+    "chapo": "Nutze ihn im ersten Satz",
+    "texte": "Wenn du beim Begrüßen den Namen wiederholst, merkst du ihn dir leichter, und die andere Person fühlt sich **wichtig**.",
+    "exemple": {
+     "titre": "Beispiel",
+     "lignes": [
+      {
+       "t": "\"Hallo, ich bin Anna\""
+      },
+      {
+       "t": "Freut mich",
+       "marque": "non"
+      },
+      {
+       "t": "Freut mich, Anna!",
+       "marque": "oui"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "type": "idee",
+   "images": [
+    {
+     "image": "images/objets/manuscrit.png",
+     "x": 720,
+     "y": 640,
+     "l": 310,
+     "rot": 5
+    }
+   ],
+   "deco": [
+    {
+     "type": "etincelles",
+     "x": 960,
+     "y": 90,
+     "couleur": "#C9A227"
+    }
+   ],
+   "es": {
+    "titre": "Contar\nHISTORIAS",
+    "chapo": "No des datos, cuenta lo que pasó",
+    "texte": "Una anécdota con un **principio**, un **problema** y un **final** se recuerda mucho más que una lista de hechos."
+   },
+   "en": {
+    "titre": "Tell\nSTORIES",
+    "chapo": "Don't list facts, tell what happened",
+    "texte": "An anecdote with a **beginning**, a **problem** and an **ending** is remembered far better than a list of facts."
+   },
+   "sr": {
+    "titre": "Pričaj\nPRIČE",
+    "chapo": "Ne nabrajaj činjenice, ispričaj šta se desilo",
+    "texte": "Anegdota sa **početkom**, **problemom** i **krajem** pamti se mnogo bolje od spiska činjenica."
+   },
+   "hu": {
+    "titre": "Mesélj\nTÖRTÉNETEKET",
+    "chapo": "Ne adatokat sorolj, meséld el, mi történt",
+    "texte": "Egy anekdotára, amelynek van **eleje**, **bonyodalma** és **vége**, sokkal jobban emlékeznek, mint egy tényekből álló listára."
+   },
+   "it": {
+    "titre": "Raccontare\nSTORIE",
+    "chapo": "Non elencare dati, racconta cosa è successo",
+    "texte": "Un aneddoto con un **inizio**, un **problema** e una **fine** si ricorda molto meglio di un elenco di fatti."
+   },
+   "ro": {
+    "titre": "Spune\nPOVEȘTI",
+    "chapo": "Nu înșira date, povestește ce s-a întâmplat",
+    "texte": "O anecdotă cu un **început**, o **problemă** și un **final** se ține minte mult mai bine decât o listă de fapte."
+   },
+   "de": {
+    "titre": "Geschichten\nERZÄHLEN",
+    "chapo": "Zähl keine Fakten auf, erzähl, was passiert ist",
+    "texte": "Eine Anekdote mit **Anfang**, **Problem** und **Ende** bleibt viel besser hängen als eine Liste von Fakten."
+   }
+  },
+  {
+   "type": "artura",
+   "images": [
+    {
+     "image": "images/oeuvres/autoportrait-paille.jpg",
+     "x": 730,
+     "y": 800,
+     "l": 320,
+     "rot": -3
+    },
+    {
+     "image": "assets/artura/icone.png",
+     "logo": true,
+     "x": 790,
+     "y": 470,
+     "l": 180
+    }
+   ],
+   "deco": [
+    {
+     "type": "perles",
+     "x": 960,
+     "y": 60,
+     "taille": 0.8
+    }
+   ],
+   "es": {
+    "titre": "Hablar de\nARTE",
+    "chapo": "Un cuadro siempre da conversación",
+    "texte": "Conocer la historia detrás de una obra te da temas para cualquier cena. Con **Artura** aprendes una obra al día y su historia en pocos minutos."
+   },
+   "largeur": {
+    "texte": 600
+   },
+   "en": {
+    "titre": "Talk about\nART",
+    "chapo": "A painting always gets people talking",
+    "texte": "Knowing the story behind an artwork gives you something to say at any dinner. With **Artura** you learn one artwork a day and its story in a few minutes."
+   },
+   "sr": {
+    "titre": "Pričaj o\nUMETNOSTI",
+    "chapo": "Slika je uvek dobra tema",
+    "texte": "Kad znaš priču iza nekog dela, imaš o čemu da pričaš na svakoj večeri. Uz aplikaciju **Artura** svakog dana upoznaš jedno delo i njegovu priču za par minuta."
+   },
+   "hu": {
+    "titre": "Beszélj a\nMŰVÉSZETRŐL",
+    "chapo": "Egy festményről mindig lehet beszélgetni",
+    "texte": "Ha ismered egy műalkotás történetét, minden vacsorán lesz miről beszélned. Az **Artura** appal naponta megismersz egy művet és a történetét, pár perc alatt."
+   },
+   "it": {
+    "titre": "Parlare\nD'ARTE",
+    "chapo": "Un quadro fa sempre conversazione",
+    "texte": "Conoscere la storia dietro un'opera ti dà argomenti per qualsiasi cena. Con **Artura** impari un'opera al giorno e la sua storia in pochi minuti."
+   },
+   "ro": {
+    "titre": "Vorbește despre\nARTĂ",
+    "chapo": "Un tablou e mereu un subiect bun",
+    "texte": "Când știi povestea din spatele unei opere, ai despre ce vorbi la orice cină. Cu **Artura** înveți o operă pe zi și povestea ei în câteva minute."
+   },
+   "de": {
+    "titre": "Über Kunst\nREDEN",
+    "chapo": "Ein Gemälde bringt jedes Gespräch in Gang",
+    "texte": "Wer die Geschichte hinter einem Kunstwerk kennt, hat bei jedem Abendessen etwas zu erzählen. Mit **Artura** lernst du jeden Tag ein Kunstwerk und seine Geschichte in wenigen Minuten kennen."
+   }
+  },
+  {
+   "type": "idee",
+   "images": [
+    {
+     "image": "images/objets/flacon-parfum.png",
+     "x": 770,
+     "y": 700,
+     "l": 250,
+     "rot": 4
+    }
+   ],
+   "deco": [
+    {
+     "type": "etincelles",
+     "x": 960,
+     "y": 90,
+     "couleur": "#C9A227"
+    }
+   ],
+   "es": {
+    "titre": "Hacer\nCUMPLIDOS",
+    "chapo": "Elogia lo que eligió, no lo que tiene",
+    "texte": "Un cumplido sobre una **decisión** (su estilo, el libro que lee, cómo explica algo) se siente más sincero que uno sobre su físico."
+   },
+   "en": {
+    "titre": "Give\nCOMPLIMENTS",
+    "chapo": "Praise their choices, not their looks",
+    "texte": "A compliment about a **choice** (their style, the book they're reading, the way they explain things) feels more sincere than one about their looks."
+   },
+   "sr": {
+    "titre": "Daj\nKOMPLIMENTE",
+    "chapo": "Hvali izbore, ne izgled",
+    "texte": "Kompliment za nečiji **izbor** (stil, knjigu koju čita, način na koji objašnjava) deluje iskrenije od komplimenta za izgled."
+   },
+   "hu": {
+    "titre": "Mondj\nBÓKOKAT",
+    "chapo": "A választását dicsérd, ne a külsejét",
+    "texte": "Egy **döntésre** tett bók (a stílusára, a könyvre, amit olvas, arra, ahogy elmagyaráz valamit) őszintébbnek hat, mint egy bók a külsejére."
+   },
+   "it": {
+    "titre": "Fare\nCOMPLIMENTI",
+    "chapo": "Loda le scelte, non l'aspetto",
+    "texte": "Un complimento su una **scelta** (il suo stile, il libro che legge, come spiega le cose) sembra più sincero di uno sul suo aspetto."
+   },
+   "ro": {
+    "titre": "Fă\nCOMPLIMENTE",
+    "chapo": "Laudă alegerile, nu aspectul",
+    "texte": "Un compliment despre o **alegere** (stilul, cartea pe care o citește, felul în care explică) pare mai sincer decât unul despre aspect."
+   },
+   "de": {
+    "titre": "Komplimente\nMACHEN",
+    "chapo": "Lob die Wahl, nicht das Aussehen",
+    "texte": "Ein Kompliment zu einer **Entscheidung** (der Stil, das Buch, das jemand liest, wie jemand etwas erklärt) wirkt ehrlicher als eines zum Aussehen."
+   }
+  },
+  {
+   "type": "idee",
+   "images": [
+    {
+     "image": "images/objets/tasse.png",
+     "x": 600,
+     "y": 930,
+     "l": 420,
+     "rot": -4
+    }
+   ],
+   "deco": [
+    {
+     "type": "perles",
+     "x": 960,
+     "y": 60,
+     "taille": 0.8
+    }
+   ],
+   "es": {
+    "titre": "Cambiar de\nTEMA",
+    "chapo": "Sin silencios incómodos",
+    "texte": "Engancha el tema nuevo a algo que la otra persona dijo antes: «Hablando de viajes…». La conversación fluye sola."
+   },
+   "en": {
+    "titre": "Change the\nSUBJECT",
+    "chapo": "No awkward silences",
+    "texte": "Link the new topic to something the other person said earlier: \"Speaking of travel…\". The conversation just flows."
+   },
+   "sr": {
+    "titre": "Promeni\nTEMU",
+    "chapo": "Bez neprijatne tišine",
+    "texte": "Poveži novu temu sa nečim što je druga osoba ranije rekla: „Kad smo već kod putovanja…”. Razgovor teče sam od sebe."
+   },
+   "hu": {
+    "titre": "Válts\nTÉMÁT",
+    "chapo": "Kínos csend nélkül",
+    "texte": "Kösd az új témát valamihez, amit a másik korábban mondott: „Ha már az utazásnál tartunk…”. A beszélgetés magától folyik."
+   },
+   "it": {
+    "titre": "Cambiare\nARGOMENTO",
+    "chapo": "Niente silenzi imbarazzanti",
+    "texte": "Aggancia il nuovo argomento a qualcosa che l'altra persona ha detto prima: «A proposito di viaggi…». La conversazione scorre da sola."
+   },
+   "ro": {
+    "titre": "Schimbă\nSUBIECTUL",
+    "chapo": "Fără tăceri stânjenitoare",
+    "texte": "Leagă subiectul nou de ceva ce a spus celălalt mai devreme: „Apropo de călătorii…”. Conversația curge de la sine."
+   },
+   "de": {
+    "titre": "Das Thema\nWECHSELN",
+    "chapo": "Ohne peinliche Stille",
+    "texte": "Knüpf das neue Thema an etwas an, das die andere Person vorher gesagt hat: „Apropos Reisen…“. Das Gespräch läuft von allein."
+   }
+  },
+  {
+   "type": "fin",
+   "images": [
+    {
+     "image": "images/objets/horloge-table.png",
+     "x": 740,
+     "y": 800,
+     "l": 280,
+     "rot": 5
+    }
+   ],
+   "deco": [
+    {
+     "type": "perles",
+     "x": 930,
+     "y": 70,
+     "taille": 0.9
+    },
+    {
+     "type": "etincelles",
+     "x": 150,
+     "y": 1080,
+     "couleur": "#C9A227"
+    }
+   ],
+   "es": {
+    "lignes": [
+     "Lo que aprendes hoy es lo que {CONTARÁS} mañana"
+    ]
+   },
+   "en": {
+    "lignes": [
+     "What you learn today is what you'll {TALK ABOUT} tomorrow"
+    ]
+   },
+   "sr": {
+    "lignes": [
+     "Ono što danas naučiš, sutra ćeš {PRIČATI}"
+    ]
+   },
+   "hu": {
+    "lignes": [
+     "Amit ma megtanulsz, arról {MESÉLSZ} holnap"
+    ]
+   },
+   "it": {
+    "lignes": [
+     "Quello che impari oggi è quello che {RACCONTERAI} domani"
+    ]
+   },
+   "ro": {
+    "lignes": [
+     "Ce înveți azi e ce vei {POVESTI} mâine"
+    ]
+   },
+   "de": {
+    "lignes": [
+     "Was du heute lernst, wirst du morgen {ERZÄHLEN}"
+    ]
+   }
+  }
+ ]
+}

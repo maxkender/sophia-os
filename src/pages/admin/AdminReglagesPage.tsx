@@ -242,11 +242,11 @@ export function AdminReglagesPage() {
         <p className="text-sm text-muted-foreground">{t("reglages.subtitleActions")}</p>
       </div>
 
-      {/* Prompt 22, partie 3 : les interrupteurs sont déplacés dans Overview → Switches. */}
+      {/* Prompt 22, partie 3, puis 30/11 (étape 2) : les interrupteurs sont dans Automatisation du recrutement → Réglages. */}
       <p className="rounded-md border px-3 py-2 text-sm" data-testid="interrupteurs-deplaces">
         {t("auto.switchesDeplaces")}{" "}
-        <Link to="/admin/auto#interrupteurs" className="text-primary underline-offset-2 hover:underline">
-          {t("auto.pages.overview.titre")}
+        <Link to="/admin/auto/reglages" className="text-primary underline-offset-2 hover:underline">
+          {t("auto.pages.reglages.titre")}
         </Link>
       </p>
 

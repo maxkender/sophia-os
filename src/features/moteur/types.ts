@@ -60,6 +60,10 @@ export interface CompteReference {
   /** Essai d'une source neuve (0686) : plafond de posts tant qu'elle n'est pas jugée. */
   essai_max?: number | null;
   essai_verdict?: "tient" | "ne_tient_pas" | null;
+  /** Début de l'essai (0686) ; il a une fin, `essai_jours_max` jours plus tard (0885). */
+  essai_depuis?: string | null;
+  /** Pourquoi ce verdict (0885) : son r, tous ses slideshows rejetés, le délai passé, ou levé à la main. */
+  essai_raison?: "r" | "aucun_garde" | "delai" | "main" | null;
   created_at: string;
 }
 

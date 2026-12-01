@@ -130,6 +130,16 @@ export interface SlideshowABlanc {
   langue_source: string | null;
   vues_source: number | null;
   created_at: string;
+  /** 30/11 : les images de ses slides, dans l'ordre (médiathèque) ; vide si aucune n'est lue. */
+  slides: string[];
+}
+
+/** Les `media_id` des slides d'un slideshow (`structure_slides`), dans l'ordre, sans les vides. Pure (testée). */
+export function mediasDesSlides(structure: unknown): string[] {
+  if (!Array.isArray(structure)) return [];
+  return structure
+    .map((s) => (s && typeof s === "object" ? (s as Record<string, unknown>).media_id : null))
+    .filter((m): m is string => typeof m === "string" && m.trim() !== "");
 }
 
 /** Clé i18n d'un motif de non-éligibilité. */

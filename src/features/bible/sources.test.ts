@@ -6,7 +6,7 @@ import type { CompteReference } from "@/features/moteur/types";
 
 import { blocageImport, blocsVersesDans, type CarteLabel, carteValidable, type CompteBible, estPodzValide, etapeAvantImport, labelsSansBloc, valeurDuLabel } from "./moodboard";
 import {
-  assemblerSources, bilanSemaine, compterSources, enImportEnBref, etapeDeLaSource, ligneResultat, phraseEtat, rangerSources, regleDeLaVue, REGLES_DEFAUT, type ReglesSources,
+  assemblerSources, bilanSemaine, compterSources, enImportEnBref, etapeDeLaSource, finEssai, ligneResultat, phraseEtat, rangerSources, regleDeLaVue, REGLES_DEFAUT, type ReglesSources,
   type SourceBible, type SourceNeuve, sourcesParHandle, versNeuves, versRegles,
 } from "./sources";
 import type { LabelBible } from "./types";
@@ -129,6 +129,12 @@ describe("l'état d'une source, en une phrase", () => {
   it("à l'essai : importés sur le plafond, mesurés sur ce qu'il faut pour juger", () => {
     expect(texte({ importes: 28, essaiMax: 30, perf: { posts: 16, r: 0.96, vuesMediane: 700 } })).toBe("Essai : 28 sur 30 importés, 10 sur 10 mesurés");
     expect(texte({ importes: 30, essaiMax: 30, perf: null })).toBe("Essai : 30 sur 30 importés, 0 sur 10 mesurés");
+    // 0885 : un essai a une fin, 21 jours après son début ; le lundi qui suit, la source est jugée sur ce qu'elle a.
+    expect(finEssai({ essaiDepuis: "2026-11-25T10:00:00Z" }, REGLES)).toBe("2026-12-16");
+    expect(finEssai({ essaiDepuis: "2026-11-25T10:00:00Z" }, { ...REGLES, essaiJoursMax: 0 })).toBeNull();
+    expect(finEssai({ essaiDepuis: null }, REGLES)).toBeNull();
+    expect(texte({ importes: 30, essaiMax: 30, essaiDepuis: "2026-11-25T10:00:00Z", perf: { posts: 2, r: 2.6, vuesMediane: 700 } }))
+      .toBe("Essai : 30 sur 30 importés, 2 sur 10 mesurés, jugée au plus tard après le 16/12");
   });
 
   it("weekly : la décision du lundi avec sa raison et le seuil en vigueur", () => {
@@ -148,6 +154,10 @@ describe("l'état d'une source, en une phrase", () => {
     });
     expect(texte({ importes: 30, valides: 1, essaiMax: 30, essaiVerdict: "ne_tient_pas" })).toBe("Essai raté : gardée avec ses 1 slideshow validé, plus d'import");
     expect(texte({ importes: 30, valides: 0, essaiMax: 30, essaiVerdict: "ne_tient_pas" })).toBe("Essai raté : gardée, plus d'import");
+    // 0885 : la raison se lit sur la tuile quand ce n'est pas le r.
+    expect(texte({ importes: 20, valides: 0, essaiMax: 30, essaiVerdict: "ne_tient_pas", essaiRaison: "aucun_garde" })).toBe("Essai raté (aucun slideshow gardé sur 20) : gardée, plus d'import");
+    expect(texte({ importes: 30, valides: 1, essaiMax: 30, essaiVerdict: "ne_tient_pas", essaiRaison: "delai" })).toBe("Essai raté (pas assez de mesures en 21 jours) : gardée avec ses 1 slideshow validé, plus d'import");
+    expect(texte({ importes: 30, valides: 24, essaiMax: 30, essaiVerdict: "ne_tient_pas", essaiRaison: "r" })).toBe("Essai raté : gardée avec ses 24 slideshows validés, plus d'import");
     expect(texte({ actif: false })).toBe("Désactivée");
     expect(compterSources([source({ essaiMax: 30, essaiVerdict: "ne_tient_pas" }), source({ id: "s2", actif: false })])).toEqual({
       en_import: 0, essai: 0, weekly: 0, essai_rate: 1, arretees: 1,
@@ -333,7 +343,7 @@ describe("rangement des sources", () => {
 describe("les règles, avec les vrais seuils", () => {
   it("lit les réglages ; un réglage absent prend la valeur par défaut des fonctions SQL", () => {
     expect(versRegles({ r_min: 0.95, r_vs_label_min: 0.95, lot_max: 8, nouvelles_par_jour: 1000, essai_posts: 30 })).toEqual({
-      rMin: 0.95, rVsLabelMin: 0.95, vuesCoup: 100_000, postsMin: 5, lotMax: 8, essaiPosts: 30, essaiMesuresMin: 10, postsMaxParMaj: 100, labelNeufJours: 5,
+      rMin: 0.95, rVsLabelMin: 0.95, vuesCoup: 100_000, postsMin: 5, lotMax: 8, essaiPosts: 30, essaiMesuresMin: 10, postsMaxParMaj: 100, labelNeufJours: 5, essaiJoursMax: 21,
     });
     expect(versRegles({ label_neuf_jours: 0 }).labelNeufJours).toBe(0);
     expect(versRegles(null)).toEqual(REGLES_DEFAUT);
@@ -359,6 +369,9 @@ describe("les règles, avec les vrais seuils", () => {
     expect(regleDeLaVue("essai", REGLES)).toContain("sinon elle va dans « Essai raté » (gardée, plus importée)");
     expect(regleDeLaVue("essai_rate", REGLES)).toContain("avec 10 posts mesurés chez nous, leur r est resté sous 0,95, et sous 0,95 face à leur label");
     expect(regleDeLaVue("essai_rate", REGLES)).toContain("Rien n'est effacé : la source reste, ses slideshows validés restent en stock");
+    expect(regleDeLaVue("essai", REGLES)).toContain("Un essai dure 21 jours au plus : passé ce délai, elle est jugée sur ce qu'elle a (5 posts mesurés au moins), sinon c'est un essai raté.");
+    expect(regleDeLaVue("essai", { ...REGLES, essaiJoursMax: 0 })).not.toContain("Un essai dure");
+    expect(regleDeLaVue("essai_rate", REGLES)).toContain("« Relancer » sur sa tuile : la suite de son catalogue s'importe, 100 posts à la fois.");
     expect(regleDeLaVue("arretees", REGLES)).toBe("Les sources désactivées à la main : elles ne sont plus mises à jour.");
   });
 

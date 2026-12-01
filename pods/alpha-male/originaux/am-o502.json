@@ -1,0 +1,45 @@
+{
+ "source_id": "am-o502",
+ "type_bleo": "declinaison",
+ "parent_contenu_id": "99f90f29-eb36-4ef8-b450-02854198b6cb",
+ "titre": "The 4 most famous laws in the world #laws #mindset #men #psychology #life",
+ "musique_titre": "Interstellar",
+ "musique_url": "https://www.tiktok.com/music/interstellar-7396002037526710273",
+ "inspirations": [
+  "99f90f29-eb36-4ef8-b450-02854198b6cb"
+ ],
+ "notes": "cta A. CTA : A = conseil « use a micro-learning app like the Sophia app », dernier item ; B = 1re personne, dernier item ; C = un item parmi d'autres au milieu, « on the Sophia app ». BLEO, 01/12. Déclinaison G1 de la ligne 73 de la boîte (parent 99f90f29, @millyjhino). Accroche du parent mot pour mot. Même format : une loi par slide, nom + explication. Items neufs, aucun du parent. reference_url du parent (1 à 5) vérifiées en 200. Toute la banque, sans tri de fond (Adrien, 17/11) ; images neuves (aucune déjà livrée par le podz, aucune partagée avec un autre post du jour) ; slide Sophia sans personne.  Angle de placement du label (node ../angle.mjs, 01/12) appliqué à la slide Sophia — habitudes/transformation : apprendre, une des habitudes qui le changent.",
+ "slides": [
+  {
+   "position": 1,
+   "media_id": "113f237d",
+   "texte_overlay": "The 4 most famous laws\nin the world",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7512140272009055493/1.jpg"
+  },
+  {
+   "position": 2,
+   "media_id": "f1ad7e68",
+   "texte_overlay": "1. Parkinson's law\n\nWork expands to fill the time you give it.\nGive it less.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7512140272009055493/2.jpg"
+  },
+  {
+   "position": 3,
+   "media_id": "12b4bc03",
+   "texte_overlay": "2. The Pareto principle\n\n20% of your efforts bring 80% of your results.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7512140272009055493/3.jpg"
+  },
+  {
+   "position": 4,
+   "media_id": "370b3a85",
+   "texte_overlay": "3. The compound effect\n\nTen minutes of learning a day\nmakes a different man in a year.",
+   "texte_sophia": "3. The compound effect\n\nTen minutes a day on the Sophia app\nmakes a different man in a year.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7512140272009055493/4.jpg"
+  },
+  {
+   "position": 5,
+   "media_id": "18ca525f",
+   "texte_overlay": "4. Murphy's law\n\nWhat can go wrong will.\nPrepare anyway.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7512140272009055493/5.jpg"
+  }
+ ]
+}

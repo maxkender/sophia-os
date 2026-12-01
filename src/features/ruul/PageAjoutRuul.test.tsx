@@ -6,7 +6,6 @@ const api = vi.hoisted(() => ({
   lireAjoutsRuul: vi.fn(),
   marquerAjoutesRuul: vi.fn(),
   lireCandidaturesRuul: vi.fn(),
-  lireCohortesRuul: vi.fn(),
   deciderCandidatureRuul: vi.fn(),
 }));
 vi.mock("./api", () => api);

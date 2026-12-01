@@ -370,11 +370,11 @@ describe("composerBio", () => {
 
 describe("thème nutrition (Calyra, 29/11)", () => {
   it("reconnaît les labels de Calyra à leur mot entier, sans toucher aux labels d'avant", () => {
-    for (const nom of ["classic_female_fit", "faceless_female_fit", "blonde_female_fit", "go_muscu_1", "blond_male_fit", "dark_male_fit"]) {
+    for (const nom of ["classic_female_fit", "faceless_female_fit", "go_muscu_1", "male_fit"]) {
       expect(themeMotsDuLabel(nom), nom).toBe("nutrition");
     }
     // Le genre et la banque de photos ne bougent pas : seul le thème des mots change.
-    expect(themeDuLabel("blond_male_fit")).toBe("alpha_male");
+    expect(themeDuLabel("male_fit")).toBe("alpha_male");
     expect(themeDuLabel("classic_female_fit")).toBe("default");
     // Un morceau de mot n'est pas de la nutrition, et les labels existants gardent leur identité.
     expect(themeMotsDuLabel("outfits")).toBe("default");
@@ -389,7 +389,7 @@ describe("thème nutrition (Calyra, 29/11)", () => {
     const identites = LANGUES_CIBLES.flatMap((l) =>
       Array.from({ length: 40 }, (_, i) =>
         composerIdentite(
-          { langue: l.code, genre: i % 2 ? "homme" : "femme", labelNom: "blond_male_fit", racinesPrises: new Set(), nomsPris: new Set(), annee: 2026 },
+          { langue: l.code, genre: i % 2 ? "homme" : "femme", labelNom: "male_fit", racinesPrises: new Set(), nomsPris: new Set(), annee: 2026 },
           hasard,
         ),
       ),

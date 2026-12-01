@@ -1,0 +1,851 @@
+{
+  "id": "rt-027",
+  "type_bleo": "full_test",
+  "titre": {
+    "en": "music topics that will change how u listen",
+    "it": "argomenti di musica che cambiano il modo in cui ascolti",
+    "ro": "teme muzicale după care asculți altfel",
+    "de": "musik-themen, die dein hören ändern",
+    "hu": "zenei témák, amiktől máshogy hallgatsz",
+    "sv": "saker om musik som ändrar hur du hör",
+    "tr": "sana müziği başka türlü dinletecek konular",
+    "fr": "sujets musicaux qui changent ton écoute"
+  },
+  "legendes": {
+    "en": "u listen to music every day. almost nobody knows why it makes them feel things.\n\nmusic theory, instruments from everywhere, genres, how sound actually works and famous pieces u already know.\n\npick one and put ur headphones on.\n\nsave this for ur next long walk.\n\n#music #musictheory #learning #curiosity #studytok",
+    "it": "ascolti musica ogni giorno. quasi nessuno sa perché ci fa provare delle emozioni.\n\nteoria musicale, strumenti da tutto il mondo, generi, come funziona davvero il suono e brani famosi che conosci già.\n\nscegline uno e mettiti le cuffie.\n\nsalvalo per la tua prossima lunga passeggiata.\n\n#music #musictheory #learning #curiosity #studytok #musica #imparaconte #perte",
+    "ro": "asculți muzică în fiecare zi. aproape nimeni nu știe de ce îl face să simtă ceva.\n\nteoria muzicii, instrumente de peste tot, genuri, cum funcționează de fapt sunetul și piese celebre pe care deja le știi.\n\nalege unul și pune-ți căștile.\n\nsalvează asta pt următoarea plimbare lungă.\n\n#studytok #learning #muzica #curiozitati #romania",
+    "de": "du hörst jeden tag musik. fast niemand weiß, warum sie einen etwas fühlen lässt.\n\nmusiktheorie, instrumente von überall, genres, wie schall eigentlich funktioniert und berühmte stücke, die du schon kennst.\n\nsuch dir eins aus und setz deine kopfhörer auf.\n\nspeicher dir das für deinen nächsten langen spaziergang.\n\n#studytok #learning #musik #musiktheorie #allgemeinwissen",
+    "hu": "minden nap hallgatsz zenét. szinte senki nem tudja, miért vált ki belőle érzéseket.\n\nzeneelmélet, hangszerek a világ minden tájáról, műfajok, hogyan működik valójában a hang, és híres darabok, amiket már ismersz.\n\nválassz egyet, és vedd fel a fejhallgatót.\n\nmentsd el a következő hosszú sétádra.\n\n#zene #zeneelmélet #magyartiktok #studytok #learning",
+    "sv": "du lyssnar på musik varje dag. nästan ingen vet varför den får en att känna saker.\n\nmusikteori, instrument från hela världen, genrer, hur ljud faktiskt funkar och kända verk som du redan kan.\n\nvälj ett och ta på dig hörlurarna.\n\nspara det här till nästa långa promenad.\n\n#musik #musikteori #learning #studytok #fördig",
+    "tr": "her gün müzik dinliyorsun. neredeyse kimse müziğin ona neden bir şeyler hissettirdiğini bilmiyor.\n\nmüzik teorisi, dünyanın her yerinden çalgılar, türler, sesin aslında nasıl çalıştığı ve zaten bildiğin ünlü eserler.\n\nbirini seç ve kulaklıklarını tak.\n\nbir sonraki uzun yürüyüşün için kaydet.\n\n#studytok #learning #müzik #keşfet #merak",
+    "fr": "tu écoutes de la musique tous les jours. presque personne sait pourquoi elle nous fait ressentir des trucs.\n\nla théorie musicale, des instruments du monde entier, les genres, comment le son marche vraiment et des morceaux célèbres que tu connais déjà.\n\nchoisis-en un et mets ton casque.\n\nenregistre ça pour ta prochaine longue balade.\n\n#musique #theoriemusicale #apprendresurtiktok #studytok #learning"
+  },
+  "musique": {
+    "titre": "original sound - starxedittt",
+    "url": "https://www.tiktok.com/music/original-sound-7661656522539223815"
+  },
+  "banque": {
+    "images/banque/guitares.jpg": "096f6be5-e51c-4a2f-b1e2-007ecb7a4cd1",
+    "images/banque/mains-piano.jpg": "7055ddbf-6c42-41c5-9b85-364f3375beb1"
+  },
+  "notes": "Full test, sans post source : format et famille de @raretheory_ (« topic to research when u're bored », 652,5 k et 151,1 k), même gabarit, même musique. Accroche neuve. Notions réelles de musique, œuvres du domaine public, aucune marque. Slide Sophia (4, « 03 — where i learn it ») : son LOGO, jamais une capture ; cta C. Photos : guitares sur un support (096f6be5), mains au piano avec partition (7055ddbf), sans visage ni marque.",
+  "slides": [
+    {
+      "type": "couverture",
+      "photos": [
+        {
+          "image": "images/banque/guitares.jpg",
+          "cadrage": {
+            "x": 0.6,
+            "y": 0.5
+          }
+        },
+        {
+          "image": "images/banque/mains-piano.jpg",
+          "cadrage": {
+            "x": 0.6,
+            "y": 0.5
+          }
+        }
+      ],
+      "en": {
+        "titre": "music topics that will\nchange how u listen",
+        "sous_titre": "songs won't sound the same"
+      },
+      "it": {
+        "titre": "musica: cose che ti\ncambiano l'ascolto",
+        "sous_titre": "le canzoni cambieranno"
+      },
+      "ro": {
+        "titre": "teme muzicale după\ncare asculți altfel",
+        "sous_titre": "piesele o să sune diferit"
+      },
+      "de": {
+        "titre": "musik-themen, die\ndein hören ändern",
+        "sous_titre": "songs klingen dann anders"
+      },
+      "hu": {
+        "titre": "zenei témák, amiktől\nmáshogy hallgatsz",
+        "sous_titre": "a dalok másképp szólnak"
+      },
+      "sv": {
+        "titre": "saker om musik som\nändrar hur du hör",
+        "sous_titre": "låtar låter aldrig som förut"
+      },
+      "tr": {
+        "titre": "müziği başka türlü\ndinletecek konular",
+        "sous_titre": "şarkılar aynı gelmeyecek"
+      },
+      "fr": {
+        "titre": "sujets musicaux qui\nchangent ton écoute",
+        "sous_titre": "tu entendras tout autrement"
+      }
+    },
+    {
+      "type": "categorie",
+      "en": {
+        "titre": "Music Theory",
+        "sujets": [
+          "Scales",
+          "Chords",
+          "Major vs Minor",
+          "The Circle of Fifths",
+          "Rhythm and Meter",
+          "Syncopation",
+          "Harmony",
+          "Counterpoint",
+          "Key Changes",
+          "Dissonance",
+          "Intervals",
+          "The Blues Scale"
+        ]
+      },
+      "it": {
+        "titre": "Teoria musicale",
+        "sujets": [
+          "Le scale",
+          "Gli accordi",
+          "Maggiore e minore",
+          "Il circolo delle quinte",
+          "Ritmo e metro",
+          "La sincope",
+          "L'armonia",
+          "Il contrappunto",
+          "Le modulazioni",
+          "La dissonanza",
+          "Gli intervalli",
+          "La scala blues"
+        ]
+      },
+      "ro": {
+        "titre": "Teoria muzicii",
+        "sujets": [
+          "Gamele",
+          "Acordurile",
+          "Major vs minor",
+          "Cercul cvintelor",
+          "Ritmul și măsura",
+          "Sincopa",
+          "Armonia",
+          "Contrapunctul",
+          "Modulațiile",
+          "Disonanța",
+          "Intervalele",
+          "Gama blues"
+        ]
+      },
+      "de": {
+        "titre": "Musiktheorie",
+        "sujets": [
+          "Tonleitern",
+          "Akkorde",
+          "Dur vs. Moll",
+          "Der Quintenzirkel",
+          "Rhythmus und Takt",
+          "Synkopen",
+          "Harmonie",
+          "Kontrapunkt",
+          "Tonartwechsel",
+          "Dissonanz",
+          "Intervalle",
+          "Die Blues-Tonleiter"
+        ]
+      },
+      "hu": {
+        "titre": "Zeneelmélet",
+        "sujets": [
+          "Skálák",
+          "Akkordok",
+          "Dúr vs. moll",
+          "A kvintkör",
+          "Ritmus és ütem",
+          "Szinkópa",
+          "Harmónia",
+          "Ellenpont",
+          "Hangnemváltás",
+          "Disszonancia",
+          "Hangközök",
+          "A blues-skála"
+        ]
+      },
+      "sv": {
+        "titre": "Musikteori",
+        "sujets": [
+          "Skalor",
+          "Ackord",
+          "Dur vs moll",
+          "Kvintcirkeln",
+          "Rytm och takt",
+          "Synkopering",
+          "Harmonik",
+          "Kontrapunkt",
+          "Modulation",
+          "Dissonans",
+          "Intervall",
+          "Bluesskalan"
+        ]
+      },
+      "tr": {
+        "titre": "Müzik teorisi",
+        "sujets": [
+          "Gamlar",
+          "Akorlar",
+          "Majör ve minör",
+          "Beşliler çemberi",
+          "Ritim ve ölçü",
+          "Senkop",
+          "Armoni",
+          "Kontrpuan",
+          "Ton değişimi",
+          "Disonans",
+          "Aralıklar",
+          "Blues gamı"
+        ]
+      },
+      "fr": {
+        "titre": "Théorie musicale",
+        "sujets": [
+          "Gammes",
+          "Accords",
+          "Majeur et mineur",
+          "Cycle des quintes",
+          "Rythme et mesure",
+          "Syncope",
+          "Harmonie",
+          "Contrepoint",
+          "Modulation",
+          "Dissonance",
+          "Intervalles",
+          "Gamme blues"
+        ]
+      }
+    },
+    {
+      "type": "categorie",
+      "en": {
+        "titre": "Instruments",
+        "sujets": [
+          "The Violin",
+          "The Pipe Organ",
+          "The Harpsichord",
+          "The Sitar",
+          "The Theremin",
+          "The Didgeridoo",
+          "The Bagpipes",
+          "The Kora",
+          "The Koto",
+          "The Steelpan",
+          "The Accordion",
+          "The Harp"
+        ]
+      },
+      "it": {
+        "titre": "Gli strumenti",
+        "sujets": [
+          "Il violino",
+          "L'organo a canne",
+          "Il clavicembalo",
+          "Il sitar",
+          "Il theremin",
+          "Il didgeridoo",
+          "La cornamusa",
+          "La kora",
+          "Il koto",
+          "Lo steelpan",
+          "La fisarmonica",
+          "L'arpa"
+        ]
+      },
+      "ro": {
+        "titre": "Instrumente",
+        "sujets": [
+          "Vioara",
+          "Orga",
+          "Clavecinul",
+          "Sitarul",
+          "Thereminul",
+          "Didgeridoo-ul",
+          "Cimpoiul",
+          "Kora",
+          "Koto",
+          "Steelpanul",
+          "Acordeonul",
+          "Harpa"
+        ]
+      },
+      "de": {
+        "titre": "Instrumente",
+        "sujets": [
+          "Die Geige",
+          "Die Orgel",
+          "Das Cembalo",
+          "Die Sitar",
+          "Das Theremin",
+          "Das Didgeridoo",
+          "Der Dudelsack",
+          "Die Kora",
+          "Die Koto",
+          "Die Steelpan",
+          "Das Akkordeon",
+          "Die Harfe"
+        ]
+      },
+      "hu": {
+        "titre": "Hangszerek",
+        "sujets": [
+          "A hegedű",
+          "Az orgona",
+          "A csembaló",
+          "A szitár",
+          "A teremin",
+          "A didzseridu",
+          "A duda",
+          "A kora",
+          "A koto",
+          "A steeldob",
+          "A harmonika",
+          "A hárfa"
+        ]
+      },
+      "sv": {
+        "titre": "Instrument",
+        "sujets": [
+          "Fiol",
+          "Piporgel",
+          "Cembalo",
+          "Sitar",
+          "Theremin",
+          "Didgeridoo",
+          "Säckpipa",
+          "Kora",
+          "Koto",
+          "Steelpan",
+          "Dragspel",
+          "Harpa"
+        ]
+      },
+      "tr": {
+        "titre": "Çalgılar",
+        "sujets": [
+          "Keman",
+          "Borulu org",
+          "Klavsen",
+          "Sitar",
+          "Theremin",
+          "Didgeridoo",
+          "Gayda",
+          "Kora",
+          "Koto",
+          "Steelpan",
+          "Akordeon",
+          "Arp"
+        ]
+      },
+      "fr": {
+        "titre": "Instruments",
+        "sujets": [
+          "Violon",
+          "Orgue",
+          "Clavecin",
+          "Sitar",
+          "Thérémine",
+          "Didgeridoo",
+          "Cornemuse",
+          "Kora",
+          "Koto",
+          "Steelpan",
+          "Accordéon",
+          "Harpe"
+        ]
+      }
+    },
+    {
+      "type": "categorie",
+      "en": {
+        "titre": "Genres",
+        "sujets": [
+          "Baroque",
+          "Jazz",
+          "Blues",
+          "Bossa Nova",
+          "Flamenco",
+          "Gospel",
+          "Reggae",
+          "Afrobeat",
+          "Opera",
+          "Funk",
+          "Indian Classical Music",
+          "Fado"
+        ]
+      },
+      "it": {
+        "titre": "I generi",
+        "sujets": [
+          "Il barocco",
+          "Il jazz",
+          "Il blues",
+          "La bossa nova",
+          "Il flamenco",
+          "Il gospel",
+          "Il reggae",
+          "L'afrobeat",
+          "L'opera",
+          "Il funk",
+          "La musica classica indiana",
+          "Il fado"
+        ]
+      },
+      "ro": {
+        "titre": "Genuri",
+        "sujets": [
+          "Muzica barocă",
+          "Jazzul",
+          "Bluesul",
+          "Bossa nova",
+          "Flamenco",
+          "Gospel",
+          "Reggae",
+          "Afrobeat",
+          "Opera",
+          "Funk",
+          "Muzica clasică indiană",
+          "Fado"
+        ]
+      },
+      "de": {
+        "titre": "Genres",
+        "sujets": [
+          "Barock",
+          "Jazz",
+          "Blues",
+          "Bossa Nova",
+          "Flamenco",
+          "Gospel",
+          "Reggae",
+          "Afrobeat",
+          "Oper",
+          "Funk",
+          "Klassische indische Musik",
+          "Fado"
+        ]
+      },
+      "hu": {
+        "titre": "Műfajok",
+        "sujets": [
+          "Barokk",
+          "Dzsessz",
+          "Blues",
+          "Bossa nova",
+          "Flamenco",
+          "Gospel",
+          "Reggae",
+          "Afrobeat",
+          "Opera",
+          "Funk",
+          "Indiai klasszikus zene",
+          "Fado"
+        ]
+      },
+      "sv": {
+        "titre": "Genrer",
+        "sujets": [
+          "Barock",
+          "Jazz",
+          "Blues",
+          "Bossa nova",
+          "Flamenco",
+          "Gospel",
+          "Reggae",
+          "Afrobeat",
+          "Opera",
+          "Funk",
+          "Indisk klassisk musik",
+          "Fado"
+        ]
+      },
+      "tr": {
+        "titre": "Türler",
+        "sujets": [
+          "Barok",
+          "Caz",
+          "Blues",
+          "Bossa nova",
+          "Flamenko",
+          "Gospel",
+          "Reggae",
+          "Afrobeat",
+          "Opera",
+          "Funk",
+          "Hint klasik müziği",
+          "Fado"
+        ]
+      },
+      "fr": {
+        "titre": "Genres",
+        "sujets": [
+          "Baroque",
+          "Jazz",
+          "Blues",
+          "Bossa nova",
+          "Flamenco",
+          "Gospel",
+          "Reggae",
+          "Afrobeat",
+          "Opéra",
+          "Funk",
+          "Musique classique indienne",
+          "Fado"
+        ]
+      }
+    },
+    {
+      "type": "sophia",
+      "en": {
+        "titre": "where i learn it",
+        "paragraphes": [
+          "Sophia gives me one lesson a day, written by actual professors, with a little quiz after. history, philosophy, science, geopolitics, literature, economics.",
+          "10 minutes a day, and now i notice things in songs i've heard a hundred times."
+        ]
+      },
+      "it": {
+        "titre": "dove l'ho imparato",
+        "paragraphes": [
+          "Sophia mi dà una lezione al giorno, scritta da veri professori, con un piccolo quiz alla fine. storia, filosofia, scienze, geopolitica, letteratura, economia.",
+          "10 minuti al giorno, e ora noto cose in canzoni che ho sentito cento volte."
+        ]
+      },
+      "ro": {
+        "titre": "unde învăț asta",
+        "paragraphes": [
+          "Sophia îmi dă o lecție pe zi, scrisă de profesori adevărați, cu un mic quiz la final. istorie, filozofie, științe, geopolitică, literatură, economie.",
+          "10 minute pe zi, și acum observ lucruri în melodii pe care le-am ascultat de o sută de ori."
+        ]
+      },
+      "de": {
+        "titre": "wo ich das lerne",
+        "paragraphes": [
+          "Sophia gibt mir jeden tag eine lektion, geschrieben von echten professoren, mit einem kleinen quiz danach. geschichte, philosophie, wissenschaft, geopolitik, literatur, wirtschaft.",
+          "10 minuten am tag, und jetzt höre ich in songs, die ich schon hundertmal gehört hab, plötzlich neue dinge."
+        ]
+      },
+      "hu": {
+        "titre": "ahol tanulom",
+        "paragraphes": [
+          "a Sophia minden nap ad nekem egy leckét, amit igazi professzorok írnak, és utána van egy kis kvíz. történelem, filozófia, tudomány, geopolitika, irodalom, közgazdaságtan.",
+          "napi 10 perc, és most már olyan dolgokat is észreveszek a dalokban, amiket százszor hallottam."
+        ]
+      },
+      "sv": {
+        "titre": "där jag lär mig det",
+        "paragraphes": [
+          "Sophia ger mig en lektion om dagen, skriven av riktiga professorer, med ett litet quiz efteråt. historia, filosofi, naturvetenskap, geopolitik, litteratur, ekonomi.",
+          "10 minuter om dagen, och nu märker jag saker i låtar som jag har hört hundra gånger."
+        ]
+      },
+      "tr": {
+        "titre": "öğrendiğim yer",
+        "paragraphes": [
+          "Sophia bana günde bir ders veriyor, gerçek profesörlerin yazdığı, sonunda da küçük bir quiz olan. tarih, felsefe, bilim, jeopolitik, edebiyat, ekonomi.",
+          "günde 10 dakika, ve artık yüz kez dinlediğim şarkılarda yeni şeyler fark ediyorum."
+        ]
+      },
+      "fr": {
+        "titre": "là où je l'apprends",
+        "paragraphes": [
+          "Sophia me donne une leçon par jour, écrite par de vrais profs, avec un petit quiz après. histoire, philosophie, sciences, géopolitique, littérature, économie.",
+          "10 minutes par jour, et maintenant je remarque des trucs dans des chansons que j'ai écoutées cent fois."
+        ]
+      }
+    },
+    {
+      "type": "categorie",
+      "en": {
+        "titre": "How Music Works",
+        "sujets": [
+          "Pitch and Frequency",
+          "Overtones",
+          "Perfect Pitch",
+          "Earworms",
+          "Why Songs Give Us Chills",
+          "The Mozart Effect",
+          "Equal Temperament",
+          "Sampling",
+          "Concert Hall Acoustics",
+          "Why Minor Keys Sound Sad",
+          "The Loudness War"
+        ]
+      },
+      "it": {
+        "titre": "Come funziona la musica",
+        "sujets": [
+          "Altezza e frequenza",
+          "Gli armonici",
+          "L'orecchio assoluto",
+          "Le canzoni che ti restano in testa",
+          "Perché certe canzoni ci danno i brividi",
+          "L'effetto Mozart",
+          "Il temperamento equabile",
+          "Il campionamento",
+          "L'acustica delle sale da concerto",
+          "Perché le tonalità minori sembrano tristi",
+          "La loudness war"
+        ]
+      },
+      "ro": {
+        "titre": "Cum funcționează muzica",
+        "sujets": [
+          "Înălțimea și frecvența",
+          "Armonicele",
+          "Auzul absolut",
+          "Melodiile care nu-ți ies din cap",
+          "De ce ne dă muzica fiori",
+          "Efectul Mozart",
+          "Temperarea egală",
+          "Samplingul",
+          "Acustica sălilor de concert",
+          "De ce tonalitățile minore sună trist",
+          "Războiul volumului"
+        ]
+      },
+      "de": {
+        "titre": "Wie Musik funktioniert",
+        "sujets": [
+          "Tonhöhe und Frequenz",
+          "Obertöne",
+          "Das absolute Gehör",
+          "Ohrwürmer",
+          "Warum Songs Gänsehaut machen",
+          "Der Mozart-Effekt",
+          "Die gleichstufige Stimmung",
+          "Sampling",
+          "Die Akustik von Konzertsälen",
+          "Warum Moll traurig klingt",
+          "Der Loudness War"
+        ]
+      },
+      "hu": {
+        "titre": "Hogyan működik a zene",
+        "sujets": [
+          "Hangmagasság és frekvencia",
+          "Felhangok",
+          "Abszolút hallás",
+          "Fülbemászó dallamok",
+          "Miért borzongunk a daloktól",
+          "A Mozart-hatás",
+          "Kiegyenlített hangolás",
+          "Sampling",
+          "Koncerttermek akusztikája",
+          "Miért szól szomorúan a moll",
+          "A hangerőháború"
+        ]
+      },
+      "sv": {
+        "titre": "Hur musik fungerar",
+        "sujets": [
+          "Tonhöjd och frekvens",
+          "Övertoner",
+          "Absolut gehör",
+          "Öronmaskar",
+          "Varför musik ger oss gåshud",
+          "Mozarteffekten",
+          "Liksvävande temperatur",
+          "Sampling",
+          "Konserthusakustik",
+          "Varför moll låter sorgset",
+          "Loudness war"
+        ]
+      },
+      "tr": {
+        "titre": "Müzik nasıl çalışır",
+        "sujets": [
+          "Perde ve frekans",
+          "Harmonikler",
+          "Mutlak kulak",
+          "Kulak kurdu",
+          "Şarkılar neden tüylerimizi diken diken eder",
+          "Mozart etkisi",
+          "Eşit tamperaman",
+          "Örnekleme (sampling)",
+          "Konser salonu akustiği",
+          "Minör tonlar neden hüzünlü gelir",
+          "Ses yüksekliği savaşı"
+        ]
+      },
+      "fr": {
+        "titre": "Comment marche la musique",
+        "sujets": [
+          "Hauteur et fréquence",
+          "Harmoniques",
+          "Oreille absolue",
+          "Airs entêtants",
+          "Pourquoi la musique donne des frissons",
+          "Effet Mozart",
+          "Tempérament égal",
+          "Sampling",
+          "Acoustique des salles de concert",
+          "Pourquoi le mineur sonne triste",
+          "Guerre du volume"
+        ]
+      }
+    },
+    {
+      "type": "categorie",
+      "en": {
+        "titre": "Famous Pieces",
+        "sujets": [
+          "The Four Seasons",
+          "Für Elise",
+          "Clair de Lune",
+          "The Rite of Spring",
+          "Boléro",
+          "Canon in D",
+          "Moonlight Sonata",
+          "Gymnopédies",
+          "Rhapsody in Blue",
+          "The Blue Danube"
+        ]
+      },
+      "it": {
+        "titre": "Brani famosi",
+        "sujets": [
+          "Le quattro stagioni",
+          "Per Elisa",
+          "Clair de lune",
+          "La sagra della primavera",
+          "Il Boléro",
+          "Il Canone di Pachelbel",
+          "La Sonata al chiaro di luna",
+          "Le Gymnopédies",
+          "Rhapsody in Blue",
+          "Sul bel Danubio blu"
+        ]
+      },
+      "ro": {
+        "titre": "Piese celebre",
+        "sujets": [
+          "Anotimpurile",
+          "Pentru Elisa",
+          "Clair de lune",
+          "Sacrul primăverii",
+          "Bolero",
+          "Canonul în re major",
+          "Sonata „Lunii”",
+          "Gymnopédies",
+          "Rhapsody in Blue",
+          "Dunărea albastră"
+        ]
+      },
+      "de": {
+        "titre": "Berühmte Werke",
+        "sujets": [
+          "Die vier Jahreszeiten",
+          "Für Elise",
+          "Clair de Lune",
+          "Le Sacre du printemps",
+          "Boléro",
+          "Pachelbels Kanon",
+          "Die Mondscheinsonate",
+          "Gymnopédies",
+          "Rhapsody in Blue",
+          "An der schönen blauen Donau"
+        ]
+      },
+      "hu": {
+        "titre": "Híres művek",
+        "sujets": [
+          "A négy évszak",
+          "Für Elise",
+          "Clair de lune",
+          "A tavaszi áldozat",
+          "Boléro",
+          "Pachelbel D-dúr kánonja",
+          "Holdfény-szonáta",
+          "Gymnopédie-k",
+          "Kék rapszódia",
+          "A kék Duna"
+        ]
+      },
+      "sv": {
+        "titre": "Kända verk",
+        "sujets": [
+          "De fyra årstiderna",
+          "Für Elise",
+          "Clair de lune",
+          "Våroffer",
+          "Boléro",
+          "Pachelbels kanon",
+          "Månskenssonaten",
+          "Gymnopédies",
+          "Rhapsody in Blue",
+          "An der schönen blauen Donau"
+        ]
+      },
+      "tr": {
+        "titre": "Ünlü eserler",
+        "sujets": [
+          "Dört Mevsim",
+          "Für Elise",
+          "Clair de Lune",
+          "Bahar Ayini",
+          "Bolero",
+          "Pachelbel'in Kanonu",
+          "Ay Işığı Sonatı",
+          "Gymnopédies",
+          "Rhapsody in Blue",
+          "Güzel Mavi Tuna"
+        ]
+      },
+      "fr": {
+        "titre": "Morceaux célèbres",
+        "sujets": [
+          "Les Quatre Saisons",
+          "La Lettre à Élise",
+          "Clair de lune",
+          "Le Sacre du printemps",
+          "Boléro",
+          "Canon de Pachelbel",
+          "Sonate au clair de lune",
+          "Gymnopédies",
+          "Rhapsody in Blue",
+          "Le Beau Danube bleu"
+        ]
+      }
+    },
+    {
+      "type": "fin",
+      "en": {
+        "texte": "save this and pick one topic. then listen to ur favorite song again and hear what u missed.",
+        "gras": "OR.. keep listening without really hearing."
+      },
+      "it": {
+        "texte": "salvalo e scegli un argomento, poi riascolta la tua canzone preferita e senti cosa ti era sfuggito.",
+        "gras": "O.. continua ad ascoltare la musica senza sentirla."
+      },
+      "ro": {
+        "texte": "salvează asta și alege un subiect. apoi ascultă iar melodia ta preferată și auzi ce ți-a scăpat.",
+        "gras": "SAU.. ascultă în continuare fără să auzi cu adevărat."
+      },
+      "de": {
+        "texte": "speicher dir das und nimm dir ein thema. hör dann nochmal deinen lieblingssong und achte auf das, was du verpasst hast.",
+        "gras": "ODER.. hör weiter zu, ohne wirklich hinzuhören."
+      },
+      "hu": {
+        "texte": "mentsd el, és válassz egy témát. aztán hallgasd meg újra a kedvenc dalodat, és halld meg, mi kerülte el a figyelmed.",
+        "gras": "VAGY.. hallgass zenét tovább úgy, hogy igazán nem is hallod."
+      },
+      "sv": {
+        "texte": "spara det här och välj ett ämne. lyssna sen på din favoritlåt igen och hör det du har missat.",
+        "gras": "ELLER.. fortsätt lyssna utan att riktigt höra."
+      },
+      "tr": {
+        "texte": "bunu kaydet ve bir konu seç. sonra en sevdiğin şarkıyı yeniden dinle ve kaçırdığın şeyleri duy.",
+        "gras": "YA DA.. gerçekten duymadan dinleyip dur."
+      },
+      "fr": {
+        "texte": "enregistre ça et choisis un sujet. après, remets ta chanson préférée pour entendre tout ce que t'avais raté.",
+        "gras": "OU.. continue d'écouter sans entendre."
+      }
+    }
+  ]
+}

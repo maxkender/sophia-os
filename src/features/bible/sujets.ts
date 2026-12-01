@@ -3,6 +3,10 @@
  * Bible, l'admin donne un sujet (« l'art : tableaux, sculptures, dans toutes les langues ») ; un des trois agents le
  * prend à son réveil, cherche dans le budget du sujet, dépose ses cartes et rend son compte rendu. Sans sujet en
  * attente, chaque agent cherche librement dans son couloir.
+ *
+ * 30/11 (Adrien : « plus régulier, même un clic peut lancer direct ») : les trois agents passent chaque heure de 8 h
+ * à 21 h (heure de Paris), à 20 minutes d'écart ; un sujet part donc en 20 minutes au plus dans la journée. Un clic
+ * lance une recherche libre de plus : c'est un sujet sans thème, que le prochain agent prend comme les autres.
  */
 import { supabase } from "@/lib/supabase/client";
 
@@ -134,3 +138,36 @@ export function rangerSujets(tous: SujetRecherche[], faitsMax = 6): { ouverts: S
 /** Ce que les sujets ouverts peuvent encore coûter : à comparer au reste du jour avant d'en ajouter un. */
 export const engageUsd = (ouverts: SujetRecherche[]): number =>
   Math.round(ouverts.reduce((s, x) => s + Math.max(x.budgetUsd - x.depenseUsd, 0), 0) * 100) / 100;
+
+/** Les passages des agents, chaque heure de 8 h à 21 h à Paris : la minute de chacun (tâches planifiées du 30/11). */
+export const PASSAGES = { premiereHeure: 8, derniereHeure: 21, minutes: [3, 23, 43] } as const;
+
+/** Dans combien de minutes le prochain agent passe (au moins 1). */
+export function minutesAvantPassage(maintenant: Date = new Date()): number {
+  const parts = new Intl.DateTimeFormat("fr-FR", { timeZone: "Europe/Paris", hour: "2-digit", minute: "2-digit", hourCycle: "h23" }).formatToParts(maintenant);
+  const lu = (t: string): number => Number(parts.find((x) => x.type === t)?.value ?? 0);
+  const m = lu("hour") * 60 + lu("minute");
+  for (let h = PASSAGES.premiereHeure; h <= PASSAGES.derniereHeure; h += 1) {
+    for (const min of PASSAGES.minutes) if (h * 60 + min > m) return h * 60 + min - m;
+  }
+  return 24 * 60 - m + PASSAGES.premiereHeure * 60 + PASSAGES.minutes[0];
+}
+
+/** « dans 12 min », « dans 10 h 40 ». */
+export function dansCombien(minutes: number): string {
+  if (minutes < 60) return `dans ${minutes} min`;
+  const h = Math.floor(minutes / 60);
+  const m = minutes % 60;
+  return m === 0 ? `dans ${h} h` : `dans ${h} h ${String(m).padStart(2, "0")}`;
+}
+
+/** Le sujet sans thème qu'un clic met dans la file : le prochain agent qui passe cherche librement dans son couloir. */
+export const RECHERCHE_LIBRE: NouveauSujet = {
+  sujet: "Recherche libre",
+  consigne: "Pas de thème imposé : cherche librement dans ton couloir, comme pour ta recherche libre du jour, avec le budget et les cartes de ce sujet.",
+  langues: "",
+  budgetUsd: 5,
+  cartesMax: 5,
+};
+
+export const lancerRechercheLibre = (): Promise<void> => ajouterSujet(RECHERCHE_LIBRE);

@@ -123,3 +123,34 @@ export function groupesAnglesApplication<A extends AngleLigne>(
   }
   return groupes.sort((a, b) => Number(b.sert) - Number(a.sert) || a.nom.localeCompare(b.nom, "fr"));
 }
+
+/** Un label créé depuis moins de tant de jours est « new » sur la page Labels (30/11). */
+export const LABEL_NEUF_JOURS = 7;
+
+/** Le label a-t-il été créé il y a moins de `LABEL_NEUF_JOURS` jours ? Date absente ou illisible : non. */
+export function estLabelNeuf(createdAt: string | null | undefined, maintenant: number = Date.now()): boolean {
+  const cree = Date.parse(createdAt ?? "");
+  if (!Number.isFinite(cree)) return false;
+  return maintenant - cree < LABEL_NEUF_JOURS * 86_400_000;
+}
+
+/**
+ * « angles missing » (30/11) : le label sert l'application mais n'a pas d'angle ACTIF pour elle, alors que l'OS place
+ * lui-même l'appli dans ses slideshows. Pas pour un label manuel.
+ *
+ * Un label dont un podz livre des slides finies (voie 2 de `labels_100_podz`) ne peut avoir que des angles « à
+ * blanc » (statut `test`, voir CarteAnglesLabel) : il lui en manque un tant qu'il n'en a AUCUN, quel que soit le
+ * statut (Max, 30/11 : « mets angles missing dans les podz aussi qui n'ont pas d'angle »).
+ */
+export function anglesManquants(o: {
+  labelId: string;
+  applicationId: string | null;
+  /** Le label sert cette application (`label_applications`). */
+  sert: boolean;
+  manuel?: boolean | null;
+  slidesFinies: boolean;
+  angles: ReadonlyArray<{ label_id: string; application_id: string; statut: string }>;
+}): boolean {
+  if (!o.applicationId || !o.sert || o.manuel) return false;
+  return !o.angles.some((a) => a.label_id === o.labelId && a.application_id === o.applicationId && (o.slidesFinies || a.statut === "actif"));
+}

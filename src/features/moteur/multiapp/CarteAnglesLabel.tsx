@@ -45,8 +45,11 @@ function LigneAngle({
   nomLabel,
   autresTextes,
   nonCompare,
+  aBlanc,
 }: {
   angle: AnglePlacement;
+  /** Label de podz à slides finies : un angle y reste « à blanc », il ne s'active pas (voir CarteAnglesLabel). */
+  aBlanc: boolean;
   nomLabel: string;
   /** Textes (normalisés) des autres angles de la paire : pas de doublon. */
   autresTextes: ReadonlySet<string>;
@@ -79,7 +82,9 @@ function LigneAngle({
   return (
     <li className="space-y-2 rounded-md border p-3" data-testid="angle" data-statut={angle.statut}>
       <div className="flex flex-wrap items-start gap-2">
-        <Badge variant={actif ? "success" : "warning"}>{actif ? t("angles.statutActif") : t("angles.statutTest")}</Badge>
+        <Badge variant={actif ? "success" : aBlanc ? "neutral" : "warning"}>
+          {actif ? t("angles.statutActif") : aBlanc ? t("angles.statutABlanc") : t("angles.statutTest")}
+        </Badge>
         {nonCompare && (
           <Badge variant="outline" data-testid="non-compare">
             {t(CLE_MOTIF[nonCompare], { max: MAX_ANGLES_TEST })}
@@ -109,7 +114,7 @@ function LigneAngle({
               <Button size="sm" variant="outline" disabled={occupe} onClick={() => action.mutate("tester")}>
                 {t("angles.passerEnTest")}
               </Button>
-            ) : (
+            ) : aBlanc ? null : (
               <Button size="sm" disabled={occupe} onClick={() => action.mutate("activer")}>
                 {t("angles.activer")}
               </Button>
@@ -156,9 +161,12 @@ function NouvelAngle({
   applicationId,
   nomLabel,
   textes,
+  aBlanc,
 }: {
   labelId: string;
   applicationId: string;
+  /** Label de podz à slides finies : l'ajout se fait « à blanc » seulement, jamais actif. */
+  aBlanc: boolean;
   nomLabel: string;
   /** Textes (normalisés) des angles de la paire : pas de doublon. */
   textes: ReadonlySet<string>;
@@ -190,11 +198,13 @@ function NouvelAngle({
       />
       <div className="flex flex-wrap items-center gap-2">
         <Button size="sm" variant="outline" disabled={vide || creer.isPending} onClick={() => creer.mutate("test")}>
-          {t("angles.ajouterTest")}
+          {aBlanc ? t("angles.ajouterABlanc") : t("angles.ajouterTest")}
         </Button>
-        <Button size="sm" disabled={vide || creer.isPending} onClick={() => creer.mutate("actif")}>
-          {t("angles.ajouterActif")}
-        </Button>
+        {!aBlanc && (
+          <Button size="sm" disabled={vide || creer.isPending} onClick={() => creer.mutate("actif")}>
+            {t("angles.ajouterActif")}
+          </Button>
+        )}
         <span className="text-[11px] text-muted-foreground">
           {t("angles.compteur", { n: texte.length, max: ANGLE_LONGUEUR_MAX })}
         </span>
@@ -209,15 +219,24 @@ function NouvelAngle({
   );
 }
 
-/** Un label pour l'application du sélecteur : son angle actif, ses angles en test, l'ajout. */
+/**
+ * Un label pour l'application du sélecteur : son angle actif, ses angles en test, l'ajout.
+ *
+ * `aBlanc` (30/11, Max : « ajoute la possibilité d'ajouter des angles sur les podz, mais pour l'instant à blanc ») :
+ * le label est livré par un podz en slides finies. On peut y écrire des angles, gardés au statut `test`, que le
+ * moteur ne lit jamais pour publier : pas de bouton « actif » ni « Activer ». Les agents des podz ne les lisent pas
+ * encore ; rien ne change dans ce qui est publié.
+ */
 export function CarteAnglesLabel({
   groupe,
   applicationId,
   nomApplication,
+  aBlanc = false,
 }: {
   groupe: GroupeAngles<AnglePlacement>;
   applicationId: string;
   nomApplication: string;
+  aBlanc?: boolean;
 }) {
   const { t } = useTranslation();
   const angles = groupe.actif ? [groupe.actif, ...groupe.tests] : groupe.tests;
@@ -231,12 +250,17 @@ export function CarteAnglesLabel({
         <CardTitle className="flex flex-wrap items-center gap-2 text-base">
           {groupe.nom}
           {!groupe.sert && <Badge variant="outline">{t("angles.neSertPlus", { nom: nomApplication })}</Badge>}
+          {aBlanc && <Badge variant="neutral">{t("angles.statutABlanc")}</Badge>}
         </CardTitle>
-        <p className="text-xs text-muted-foreground">
-          {groupe.actif ? t("angles.resumeActif") : t("angles.resumeSansActif")}
-          {" · "}
-          {t("angles.resumeTests", { count: compares.length })}
-        </p>
+        {aBlanc ? (
+          <p className="text-xs text-muted-foreground" data-testid="angles-a-blanc">{t("angles.aBlancAide")}</p>
+        ) : (
+          <p className="text-xs text-muted-foreground">
+            {groupe.actif ? t("angles.resumeActif") : t("angles.resumeSansActif")}
+            {" · "}
+            {t("angles.resumeTests", { count: compares.length })}
+          </p>
+        )}
       </CardHeader>
       <CardContent className="space-y-3">
         {angles.length > 0 && (
@@ -247,15 +271,16 @@ export function CarteAnglesLabel({
                 angle={a}
                 nomLabel={groupe.nom}
                 autresTextes={autresTextes(a)}
-                nonCompare={nonCompares.get(a.id)}
+                nonCompare={aBlanc ? undefined : nonCompares.get(a.id)}
+                aBlanc={aBlanc}
               />
             ))}
           </ul>
         )}
-        {[...nonCompares.values()].includes("au_dela_max") && (
+        {!aBlanc && [...nonCompares.values()].includes("au_dela_max") && (
           <p className="text-xs text-warning">{t("angles.tropDeTests", { max: MAX_ANGLES_TEST })}</p>
         )}
-        <NouvelAngle labelId={groupe.labelId} applicationId={applicationId} nomLabel={groupe.nom} textes={textes} />
+        <NouvelAngle labelId={groupe.labelId} applicationId={applicationId} nomLabel={groupe.nom} textes={textes} aBlanc={aBlanc} />
       </CardContent>
     </Card>
   );

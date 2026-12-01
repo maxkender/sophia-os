@@ -1,0 +1,51 @@
+{
+ "source_id": "wa-o373",
+ "type_bleo": "declinaison",
+ "parent_contenu_id": "bf1f08a1-cf4b-4e43-8561-53abbfbb16c3",
+ "titre": "simple health habits that really work #health #wellness #habits #selfcare #healthy",
+ "musique_titre": "stay high",
+ "musique_url": "https://www.tiktok.com/music/stay-high-7193063668878265094",
+ "inspirations": [
+  "96a3ff34-e565-42bd-91ff-16b7d5ecc6f4"
+ ],
+ "notes": "Inspiré d'un contenu du label weird_alpha qui a marché chez nous (@katsreset, 96a3ff34). déclinaison G2 de « random healthy hacks that actually help » (parent bf1f08a1). cta B. Slide Sophia en position 5.",
+ "slides": [
+  {
+   "position": 1,
+   "media_id": "db7e1f61-cda4-42f2-9cc5-344e493585ca",
+   "texte_overlay": "simple health habits\nthat really work",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7667597177455136014/1.jpg"
+  },
+  {
+   "position": 2,
+   "media_id": "1ac1bf8f-16ec-49d9-8ba0-fc00441ea7f4",
+   "texte_overlay": "daylight first thing\n\nget ten minutes of daylight soon after you wake up. it lifts your serotonin, sets your body clock and helps you fall asleep much more easily at night.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7667597177455136014/2.jpg"
+  },
+  {
+   "position": 3,
+   "media_id": "7d726b17-f925-4dc0-bade-46d30bf4a525",
+   "texte_overlay": "water before coffee\n\ndrink a full glass of water before your first coffee. you often wake up dehydrated rather than tired, and that one glass can make a surprising difference.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7667597177455136014/3.jpg"
+  },
+  {
+   "position": 4,
+   "media_id": "375ae002-1c86-4b40-9c52-61ccbe6b9e9d",
+   "texte_overlay": "a solo meal now and then\n\neat alone sometimes, without your phone. being comfortable in your own company is a small habit that quietly builds a calm, steady kind of confidence.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7667597177455136014/4.jpg"
+  },
+  {
+   "position": 5,
+   "media_id": "1f4fe33a-f420-4be8-8874-cf012c633b2f",
+   "texte_overlay": "caring for your mind\n\nyou look after your body, so look after your mind too, with a few calm minutes of learning each day. a curious mind is a calmer, healthier mind, and it costs almost nothing.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7667597177455136014/5.jpg",
+   "texte_sophia": "caring for your mind\n\nlook after your mind like your body. the Sophia app turns learning into one short lesson a day, and 5 calm minutes keep my mind sharp instead of foggy from scrolling."
+  },
+  {
+   "position": 6,
+   "media_id": "28f69184-d538-40cc-aec0-0c982cf25a1f",
+   "texte_overlay": "a walk after eating\n\ntake a short walk after your biggest meal. even ten minutes helps digestion, steadies your energy and clears your head before you get back to work or study.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7667597177455136014/6.jpg"
+  }
+ ]
+}

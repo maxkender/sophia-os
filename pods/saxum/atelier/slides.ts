@@ -54,7 +54,7 @@ export const STYLE: Record<"legende" | "petit", Style> = {
 export type Ancien = { texte: string; taille: number; x: number; base: number; espace?: number };
 export type Zone = {
   id: string;
-  type: "legende" | "petit" | "copie" | "flou" | "efface" | "image";
+  type: "legende" | "petit" | "copie" | "flou" | "efface" | "image" | "raccord";
   /** x, y, largeur, hauteur, dans sa slide (1080 × 1440). */
   box: [number, number, number, number];
   /** Taille de départ ; sinon celle du type. */
@@ -74,7 +74,14 @@ export type Zone = {
   /** `flou` : la largeur du bord fondu (12 px par défaut) et le rayon du flou (le cinquième du petit côté). */
   fondu?: number;
   rayon?: number;
+  /** `raccord` : le polygone à refaire (une étiquette de marque collée sur un bandeau), dans la slide. */
+  poly?: [number, number][];
+  /** `raccord` : le bandeau (haut et bas) mesuré sur une colonne propre de chaque côté du polygone. */
+  gauche?: Bandeau;
+  droite?: Bandeau;
 };
+/** Une colonne propre (x) et le haut / le bas d'un bandeau qui la traverse (le cerclage d'un pot). */
+export type Bandeau = { x: number; haut: number; bas: number };
 /** Une de SES slides (`image`) ; `page: "calyra"` sur la page ajoutée (une autre de ses grilles). */
 export type Slide = { image: string; page?: "calyra"; zones: Zone[]; [langue: string]: unknown };
 export type Source = { source: string; url?: string; slide?: number; banque?: string };
@@ -257,6 +264,80 @@ function retoucher(ctx: Ctx, [x, y, l, h]: Zone["box"], mode: "clair" | "lettres
   for (let j = 0; j < h; j++) masque[j * l] = masque[j * l + l - 1] = 0;
   remplir(ctx, x, y, l, h, masque);
 }
+/**
+ * Un raccord, sans IA : le polygone (une étiquette de marque collée à cheval
+ * sur le bandeau d'un pot, ses lettres effacées laissaient une étiquette vide)
+ * est refait à partir de deux colonnes propres, à gauche et à droite. Chaque
+ * pixel garde sa place par rapport au bandeau (au-dessus : le verre ; dedans :
+ * le bandeau ; dessous : l'étiquette du pot), le bandeau suivant une ligne
+ * droite entre les deux colonnes ; sa couleur mêle les deux colonnes selon la
+ * distance. Un anneau de 4 px autour du polygone fond le raccord dans la photo.
+ */
+function raccorder(ctx: Ctx, poly: [number, number][], g: Bandeau, dr: Bandeau, ou: string) {
+  if (poly.length < 3) throw new Error(`${ou} : raccord sans polygone`);
+  if (!(g.x < dr.x)) throw new Error(`${ou} : raccord, la colonne gauche doit être à gauche`);
+  const FONDU = 4;
+  const xs = poly.map((p) => p[0]), ys = poly.map((p) => p[1]);
+  const X0 = Math.max(0, Math.floor(Math.min(...xs)) - FONDU), X1 = Math.min(L - 1, Math.ceil(Math.max(...xs)) + FONDU);
+  const Y0 = Math.max(0, Math.floor(Math.min(...ys)) - FONDU), Y1 = Math.min(H - 1, Math.ceil(Math.max(...ys)) + FONDU);
+  if (g.x >= X0 || dr.x <= X1) throw new Error(`${ou} : raccord, les colonnes propres doivent être hors du polygone (${X0}–${X1})`);
+  const dedans = (px: number, py: number) => {
+    let c = false;
+    for (let i = 0, j = poly.length - 1; i < poly.length; j = i++) {
+      const [xi, yi] = poly[i], [xj, yj] = poly[j];
+      if (yi > py !== yj > py && px < ((xj - xi) * (py - yi)) / (yj - yi) + xi) c = !c;
+    }
+    return c;
+  };
+  const distanceBord = (px: number, py: number) => {
+    let m = Infinity;
+    for (let i = 0, j = poly.length - 1; i < poly.length; j = i++) {
+      const [ax, ay] = poly[j], [bx, by] = poly[i];
+      const vx = bx - ax, vy = by - ay;
+      const t = Math.max(0, Math.min(1, ((px - ax) * vx + (py - ay) * vy) / (vx * vx + vy * vy)));
+      m = Math.min(m, Math.hypot(px - ax - t * vx, py - ay - t * vy));
+    }
+    return m;
+  };
+  const colG = ctx.getImageData(g.x, 0, 1, H).data;
+  const colD = ctx.getImageData(dr.x, 0, 1, H).data;
+  const lire = (col: Uint8ClampedArray, y: number, c: number) => {
+    const yy = Math.max(0, Math.min(H - 1.001, y));
+    const j = Math.floor(yy), f = yy - j;
+    return col[j * 4 + c] * (1 - f) + col[Math.min(H - 1, j + 1) * 4 + c] * f;
+  };
+  const W = X1 - X0 + 1, Hh = Y1 - Y0 + 1;
+  const img = ctx.getImageData(X0, Y0, W, Hh);
+  const d = img.data;
+  for (let j = 0; j < Hh; j++)
+    for (let i = 0; i < W; i++) {
+      const px = X0 + i + 0.5, py = Y0 + j + 0.5;
+      const interieur = dedans(px, py);
+      const a = interieur ? 1 : Math.max(0, 1 - distanceBord(px, py) / FONDU);
+      if (a <= 0) continue;
+      const w = (px - g.x) / (dr.x - g.x);
+      const haut = g.haut + w * (dr.haut - g.haut), bas = g.bas + w * (dr.bas - g.bas);
+      let yg: number, yd: number;
+      if (py < haut) {
+        yg = g.haut - (haut - py);
+        yd = dr.haut - (haut - py);
+      } else if (py <= bas) {
+        const v = (py - haut) / Math.max(1e-6, bas - haut);
+        yg = g.haut + v * (g.bas - g.haut);
+        yd = dr.haut + v * (dr.bas - dr.haut);
+      } else {
+        yg = g.bas + (py - bas);
+        yd = dr.bas + (py - bas);
+      }
+      const k = (j * W + i) * 4;
+      for (let c = 0; c < 3; c++) {
+        const v = (1 - w) * lire(colG, yg, c) + w * lire(colD, yd, c);
+        d[k + c] = d[k + c] * (1 - a) + v * a;
+      }
+    }
+  ctx.putImageData(img, X0, Y0);
+}
+
 /** Recopie la même photo, propre, d'une autre case de sa grille (au pixel près ; `echelle` si sa copie est recadrée). */
 function copier(ctx: Ctx, source: Image | Canvas, [x, y, l, h]: Zone["box"], [sx, sy]: [number, number], echelle = 1) {
   ctx.drawImage(source, sx, sy, l * echelle, h * echelle, x, y, l, h);
@@ -365,17 +446,14 @@ export function ecrire(ctx: Ctx, st: Style, lignes: string[], taille: number, [x
 
 // ---------------------------------------------------------------------------
 
-export async function rendreSlide(post: Post, s: Slide, langue: string): Promise<Buffer> {
-  const n = post.slides.indexOf(s) + 1;
-  const ou = `${post.id} ${langue} #${n}`;
+/** Ses retouches, dans l'ordre du post, sur sa slide (1080 × 1440) : la toile retouchée, SANS aucun texte écrit. */
+async function retouches(zones: Zone[], chemin: string, ou: string): Promise<Canvas> {
   const c = createCanvas(L, H);
   const ctx = c.getContext("2d");
-  const src = await image(s.image);
-  if (src.width !== L || src.height !== H) throw new Error(`${ou} : ${s.image} fait ${src.width} × ${src.height}, attendu ${L} × ${H} (npm run source les y ramène)`);
+  const src = await image(chemin);
+  if (src.width !== L || src.height !== H) throw new Error(`${ou} : ${chemin} fait ${src.width} × ${src.height}, attendu ${L} × ${H} (npm run source les y ramène)`);
   ctx.drawImage(src, 0, 0);
-  const t = textes(s, langue) ?? {};
-  // D'abord les retouches (dans l'ordre du post), puis les textes par-dessus.
-  for (const z of s.zones) {
+  for (const z of zones) {
     const [x, y, l, h] = z.box;
     if (x < 0 || y < 0 || x + l > L || y + h > H) throw new Error(`${ou} : la zone ${z.id} sort de la slide`);
     if (z.type === "copie") {
@@ -391,11 +469,30 @@ export async function rendreSlide(post: Post, s: Slide, langue: string): Promise
       copier(ctx, source, z.box, z.de, e);
     } else if (z.type === "flou") flouter(ctx, z.box, z.fondu, z.rayon);
     else if (z.type === "efface") retoucher(ctx, z.box, z.masque);
+    else if (z.type === "raccord") {
+      if (!z.poly || !z.gauche || !z.droite) throw new Error(`${ou} : le raccord ${z.id} sans \`poly\`, \`gauche\` ou \`droite\``);
+      raccorder(ctx, z.poly, z.gauche, z.droite, `${ou} ${z.id}`);
+    }
     else if (z.type === "image") {
       if (!z.src) throw new Error(`${ou} : la zone image ${z.id} sans \`src\``);
       await remplacer(ctx, z.box, z.src);
     } else if (z.ancien) effacerAncien(ctx, z.ancien, STYLE[z.type].contour);
   }
+  return c;
+}
+
+/**
+ * ANCIEN MODE (sx-001, rejeté le 01/12) : sa slide retouchée et le texte
+ * ÉCRIT dans une langue. Depuis le 01/12 (Adrien : « je veux pas de texte
+ * burnt in »), le podz ne grave plus de texte : `rendrePropre`. Gardé pour
+ * relire sx-001 (`npm run rendu -- sx-001`) et pour `npm run zones`.
+ */
+export async function rendreSlide(post: Post, s: Slide, langue: string): Promise<Buffer> {
+  const n = post.slides.indexOf(s) + 1;
+  const ou = `${post.id} ${langue} #${n}`;
+  const c = await retouches(s.zones, s.image, ou);
+  const ctx = c.getContext("2d");
+  const t = textes(s, langue) ?? {};
   for (const z of s.zones) {
     if (z.type !== "legende" && z.type !== "petit") continue;
     const texte = t[z.id];
@@ -406,4 +503,68 @@ export async function rendreSlide(post: Post, s: Slide, langue: string): Promise
   }
   // Qualité 85 : 7 langues de photos doivent tenir dans un dépôt (la fonction `pods` refuse un corps trop lourd : HTTP 546).
   return retirerMetadonnees(c.toBuffer("image/jpeg", 85));
+}
+
+// ---------------------------------------------------------------------------
+// MODE TEXTE (depuis le 01/12) : des originaux, des images PROPRES.
+//
+// Adrien, 01/12 : « je veux pas de texte burnt in. juste du texte écrit en
+// anglais et après écrivable sur les slides de manière normale, distribuée et
+// traduite pas au niveau des podz. juste avoir les images créées par les
+// podz. » Le podz rend chaque slide SANS aucun texte (ses légendes et ses
+// marques effacées), en 9:16 pour la banque du label, et écrit le texte de
+// chaque slide en anglais, à part (`texte`). L'OS le traduit pour chaque
+// compte, le créateur le pose en TikTok en suivant la slide d'origine
+// (`reference`, « Original photo »), et l'OS place lui-même la slide Calyra :
+// aucun texte du podz ne cite une appli.
+
+/** Hauteur des images de la banque : 9:16 (la banque refuse un autre format), sa grille 3:4 au centre. */
+export const H_BANQUE = 1920;
+
+export type SlideOriginale = {
+  /** Sa slide (images/source/<post>/<n>.jpg, 1080 × 1440). */
+  image: string;
+  /** Les retouches seules : `copie`, `efface`, `flou`, `image`, et `legende` / `petit` avec `ancien` (son texte à effacer, rien n'est écrit). */
+  zones: Zone[];
+  /** Le texte de la slide, en ANGLAIS, à sa façon (`\n` : ses retours à la ligne) : l'OS le traduit, le créateur le pose. */
+  texte: string;
+  /** Sa slide d'origine, avec son texte (le modèle de mise en page du créateur), gardée dans images/source/. */
+  reference: string;
+  /** La banque du label : la légende anglaise qui décrit l'image propre, puis son id une fois ajoutée (`npm run banque`). */
+  banque: { legende: string; media_id?: string };
+  /** L'URL publique de la slide d'origine dans medias/brut/… : l'OS l'exige au dépôt (voir AGENT.md, « Le blocage »). */
+  reference_url?: string;
+};
+export type Original = {
+  id: string;
+  format: "original";
+  source: { url: string; vues: number; publie_le?: string; accroche: string };
+  /** Sa légende TikTok en anglais, avec des hashtags, sans appli ni @. */
+  titre: string;
+  musique: { titre: string; url: string };
+  notes?: string;
+  images?: Record<string, Source>;
+  type_bleo: "full_test" | "declinaison";
+  parent_contenu_id?: string;
+  slides: SlideOriginale[];
+};
+
+export function lireOriginal(id: string): Original {
+  const o = JSON.parse(readFileSync(join(RACINE, "posts", `${id}.json`), "utf8")) as Original;
+  if (o.format !== "original") throw new Error(`${id} : pas un original (format ${String(o.format)}) : le mode texte seulement`);
+  return o;
+}
+
+/** L'image propre d'une slide : ses retouches, AUCUN texte, sa grille 3:4 au centre d'un 9:16 noir (comme TikTok l'affiche). */
+export async function rendrePropre(o: Original, s: SlideOriginale): Promise<Buffer> {
+  const n = o.slides.indexOf(s) + 1;
+  const ecrit = s.zones.filter((z) => (z.type === "legende" || z.type === "petit") && !z.ancien);
+  if (ecrit.length) throw new Error(`${o.id} #${n} : zone de texte sans \`ancien\` (${ecrit.map((z) => z.id).join(", ")}) : rien ne s'écrit en mode texte`);
+  const c = await retouches(s.zones, s.image, `${o.id} #${n}`);
+  const sortie = createCanvas(L, H_BANQUE);
+  const ctx = sortie.getContext("2d");
+  ctx.fillStyle = "#000000";
+  ctx.fillRect(0, 0, L, H_BANQUE);
+  ctx.drawImage(c, 0, Math.round((H_BANQUE - H) / 2));
+  return retirerMetadonnees(sortie.toBuffer("image/jpeg", 90));
 }

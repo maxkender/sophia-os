@@ -1,0 +1,699 @@
+{
+  "id": "sx-002",
+  "format": "original",
+  "source": {
+    "url": "https://www.tiktok.com/@project.saxum/photo/7712186060532354343",
+    "vues": 213500,
+    "publie_le": "2026-11-25",
+    "accroche": "Glow up tips for white guys (best tips of all time)"
+  },
+  "titre": "Glow up tips for white guys, those are the best 🌟 #selfimprovement #glowup #routine #fyp #glowuptips",
+  "musique": {
+    "titre": "Originalton",
+    "url": "https://www.tiktok.com/music/Originalton-7710353262696991520"
+  },
+  "type_bleo": "full_test",
+  "notes": "MODE TEXTE (Adrien, 01/12 : « je veux pas de texte burnt in », sx-001 rejeté). Son tube « Glow up tips for white guys » (213,5 k vues, 25/11) : ses 6 slides et une de ses grilles de repas (son post « 24H debloating guide », slide 5) en 5e, « Eat healthy and track your carbs », un conseil de la liste SANS appli (l'OS place lui-même la slide Calyra). Images propres : ses légendes effacées en recopiant la case propre de la diagonale (sa couverture : son texte refait en masque), ses marques effacées (Vaseline, betterbody foods, Earth's Finest, Beauty of Joseon), le badge du pot de coco effacé sans étiquette vide, son « join our free community link in bio » et un filigrane effacés. « Vaseline to moisturize lips » devient « Lip balm to moisturize lips ». Les images sont en 9:16 (sa grille 3:4 au centre, des bandes noires comme TikTok l'affiche) : la banque refuse un autre format.",
+  "images": {
+    "images/source/7712186060532354343/1.jpg": {
+      "source": "saxum",
+      "url": "https://www.tiktok.com/@project.saxum/photo/7712186060532354343",
+      "slide": 1
+    },
+    "images/source/7712186060532354343/2.jpg": {
+      "source": "saxum",
+      "url": "https://www.tiktok.com/@project.saxum/photo/7712186060532354343",
+      "slide": 2
+    },
+    "images/source/7712186060532354343/3.jpg": {
+      "source": "saxum",
+      "url": "https://www.tiktok.com/@project.saxum/photo/7712186060532354343",
+      "slide": 3
+    },
+    "images/source/7712186060532354343/4.jpg": {
+      "source": "saxum",
+      "url": "https://www.tiktok.com/@project.saxum/photo/7712186060532354343",
+      "slide": 4
+    },
+    "images/source/7712186060532354343/5.jpg": {
+      "source": "saxum",
+      "url": "https://www.tiktok.com/@project.saxum/photo/7712186060532354343",
+      "slide": 5
+    },
+    "images/source/7712186060532354343/6.jpg": {
+      "source": "saxum",
+      "url": "https://www.tiktok.com/@project.saxum/photo/7712186060532354343",
+      "slide": 6
+    },
+    "images/source/7691742207736368416/5.jpg": {
+      "source": "saxum",
+      "url": "https://www.tiktok.com/@project.saxum/photo/7691742207736368416",
+      "slide": 5
+    }
+  },
+  "slides": [
+    {
+      "image": "images/source/7712186060532354343/1.jpg",
+      "zones": [
+        {
+          "id": "sous",
+          "type": "petit",
+          "box": [
+            70,
+            724,
+            940,
+            50
+          ],
+          "ancien": {
+            "texte": "(best tips of all time)",
+            "taille": 45,
+            "x": 538,
+            "base": 766,
+            "espace": -0.03
+          }
+        },
+        {
+          "id": "bl-jambage",
+          "type": "copie",
+          "box": [
+            150,
+            720,
+            390,
+            8
+          ],
+          "de": [
+            150,
+            729
+          ],
+          "depuis": "rendu"
+        },
+        {
+          "id": "tl-recadre",
+          "type": "copie",
+          "box": [
+            0,
+            0,
+            540,
+            720
+          ],
+          "de": [
+            42.01,
+            0
+          ],
+          "echelle": 0.8444
+        },
+        {
+          "id": "tr-recadre",
+          "type": "copie",
+          "box": [
+            540,
+            0,
+            540,
+            720
+          ],
+          "de": [
+            582.01,
+            0
+          ],
+          "echelle": 0.8444
+        },
+        {
+          "id": "br-recadre",
+          "type": "copie",
+          "box": [
+            540,
+            720,
+            540,
+            720
+          ],
+          "de": [
+            563.25,
+            782
+          ],
+          "echelle": 0.9139
+        }
+      ],
+      "texte": "Glow up tips for white guys\n(best tips of all time)",
+      "reference": "images/source/7712186060532354343/1.jpg",
+      "banque": {
+        "legende": "four photo grid of young men with styled wavy hair: leather jacket and tie, black hoodie, white t-shirt mirror selfie, close-up portrait",
+        "media_id": "0e1642fd-a94a-40b5-9eb5-a79e71bb76b5"
+      },
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/pods/remakes_saxum/references/sx-002/1.jpg"
+    },
+    {
+      "image": "images/source/7712186060532354343/2.jpg",
+      "zones": [
+        {
+          "id": "tl",
+          "type": "copie",
+          "box": [
+            0,
+            0,
+            540,
+            720
+          ],
+          "de": [
+            540,
+            720
+          ]
+        },
+        {
+          "id": "tr",
+          "type": "copie",
+          "box": [
+            540,
+            0,
+            540,
+            720
+          ],
+          "de": [
+            0,
+            720
+          ]
+        },
+        {
+          "id": "marque-baume-v",
+          "type": "efface",
+          "masque": "lettres",
+          "box": [
+            126,
+            345,
+            62,
+            64
+          ]
+        },
+        {
+          "id": "marque-baume",
+          "type": "efface",
+          "masque": "lettres",
+          "box": [
+            158,
+            314,
+            250,
+            92
+          ]
+        },
+        {
+          "id": "gamme-baume",
+          "type": "efface",
+          "masque": "lettres",
+          "box": [
+            188,
+            376,
+            176,
+            66
+          ]
+        },
+        {
+          "id": "marque-pot",
+          "type": "flou",
+          "box": [
+            746,
+            376,
+            72,
+            40
+          ],
+          "fondu": 6,
+          "rayon": 12
+        },
+        {
+          "id": "br",
+          "type": "copie",
+          "box": [
+            540,
+            720,
+            540,
+            720
+          ],
+          "de": [
+            0,
+            0
+          ],
+          "depuis": "rendu"
+        },
+        {
+          "id": "bl",
+          "type": "copie",
+          "box": [
+            0,
+            720,
+            540,
+            720
+          ],
+          "de": [
+            540,
+            0
+          ],
+          "depuis": "rendu"
+        }
+      ],
+      "texte": "Lip balm to moisturize lips",
+      "reference": "images/source/7712186060532354343/2.jpg",
+      "banque": {
+        "legende": "grid of red lip balm tins, open and closed, on a cream knit blanket, close-up from above",
+        "media_id": "f5342186-fcaf-4887-af00-82fad68efa95"
+      },
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/pods/remakes_saxum/references/sx-002/2.jpg"
+    },
+    {
+      "image": "images/source/7712186060532354343/3.jpg",
+      "zones": [
+        {
+          "id": "tr-legende",
+          "type": "copie",
+          "box": [
+            540,
+            640,
+            260,
+            80
+          ],
+          "de": [
+            0,
+            1360
+          ]
+        },
+        {
+          "id": "tl-legende",
+          "type": "copie",
+          "box": [
+            285,
+            640,
+            243,
+            80
+          ],
+          "de": [
+            861.5,
+            1308
+          ],
+          "echelle": 0.9
+        },
+        {
+          "id": "tl-bord",
+          "type": "copie",
+          "box": [
+            528,
+            640,
+            12,
+            80
+          ],
+          "de": [
+            508,
+            640
+          ],
+          "depuis": "rendu"
+        },
+        {
+          "id": "bl-pub",
+          "type": "copie",
+          "box": [
+            40,
+            1190,
+            450,
+            115
+          ],
+          "de": [
+            580,
+            470
+          ]
+        },
+        {
+          "id": "filigrane-tr",
+          "type": "efface",
+          "masque": "tout",
+          "box": [
+            828,
+            489,
+            112,
+            22
+          ]
+        },
+        {
+          "id": "filigrane-bl",
+          "type": "efface",
+          "masque": "tout",
+          "box": [
+            288,
+            1209,
+            112,
+            22
+          ]
+        }
+      ],
+      "texte": "Stop getting fades",
+      "reference": "images/source/7712186060532354343/3.jpg",
+      "banque": {
+        "legende": "grid of a young man in side profile with medium length wavy hair, striped shirt and dark sweater, sea and sky behind",
+        "media_id": "121d004f-737d-41ab-a25f-cbe490610a82"
+      },
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/pods/remakes_saxum/references/sx-002/3.jpg"
+    },
+    {
+      "image": "images/source/7712186060532354343/4.jpg",
+      "zones": [
+        {
+          "id": "tl",
+          "type": "copie",
+          "box": [
+            0,
+            0,
+            540,
+            720
+          ],
+          "de": [
+            540,
+            720
+          ]
+        },
+        {
+          "id": "tr",
+          "type": "copie",
+          "box": [
+            540,
+            0,
+            540,
+            720
+          ],
+          "de": [
+            0,
+            720
+          ]
+        }
+      ],
+      "texte": "Debloat with lemon balm",
+      "reference": "images/source/7712186060532354343/4.jpg",
+      "banque": {
+        "legende": "grid of infused water with lemon slices and fresh herbs in a swing-top glass bottle and a glass pitcher on beige linen",
+        "media_id": "7c333e16-3240-4444-b489-5d1ed251d121"
+      },
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/pods/remakes_saxum/references/sx-002/4.jpg"
+    },
+    {
+      "image": "images/source/7691742207736368416/5.jpg",
+      "zones": [
+        {
+          "id": "tl",
+          "type": "copie",
+          "box": [
+            0,
+            0,
+            540,
+            720
+          ],
+          "de": [
+            540,
+            720
+          ]
+        },
+        {
+          "id": "tr",
+          "type": "copie",
+          "box": [
+            540,
+            0,
+            540,
+            720
+          ],
+          "de": [
+            0,
+            720
+          ]
+        }
+      ],
+      "texte": "Eat healthy and track your carbs",
+      "reference": "images/source/7691742207736368416/5.jpg",
+      "banque": {
+        "legende": "grid of healthy breakfast plates from above: avocado toast, scrambled eggs, eggs with spinach, berries and cherry tomatoes",
+        "media_id": "f75b7b9f-cc50-4c61-ab7a-0647192371c7"
+      },
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/pods/remakes_saxum/references/sx-002/5.jpg"
+    },
+    {
+      "image": "images/source/7712186060532354343/5.jpg",
+      "zones": [
+        {
+          "id": "tl",
+          "type": "copie",
+          "box": [
+            0,
+            0,
+            540,
+            720
+          ],
+          "de": [
+            540,
+            720
+          ]
+        },
+        {
+          "id": "tr",
+          "type": "copie",
+          "box": [
+            540,
+            0,
+            540,
+            720
+          ],
+          "de": [
+            0,
+            720
+          ]
+        },
+        {
+          "id": "marque-tl",
+          "type": "efface",
+          "masque": "lettres",
+          "box": [
+            195,
+            348,
+            152,
+            62
+          ]
+        },
+        {
+          "id": "couvercle-tl",
+          "type": "flou",
+          "box": [
+            172,
+            70,
+            212,
+            72
+          ],
+          "fondu": 10,
+          "rayon": 5
+        },
+        {
+          "id": "marque-tr",
+          "type": "raccord",
+          "box": [
+            745,
+            200,
+            144,
+            110
+          ],
+          "poly": [
+            [
+              749.5,
+              242
+            ],
+            [
+              860,
+              204.5
+            ],
+            [
+              884,
+              263.5
+            ],
+            [
+              773,
+              304.5
+            ]
+          ],
+          "gauche": {
+            "x": 742,
+            "haut": 247.5,
+            "bas": 266
+          },
+          "droite": {
+            "x": 891,
+            "haut": 200.5,
+            "bas": 215.5
+          }
+        },
+        {
+          "id": "br",
+          "type": "copie",
+          "box": [
+            540,
+            720,
+            540,
+            720
+          ],
+          "de": [
+            0,
+            0
+          ],
+          "depuis": "rendu"
+        },
+        {
+          "id": "bl",
+          "type": "copie",
+          "box": [
+            0,
+            720,
+            540,
+            720
+          ],
+          "de": [
+            540,
+            0
+          ],
+          "depuis": "rendu"
+        }
+      ],
+      "texte": "White teeth with coconut oil",
+      "reference": "images/source/7712186060532354343/5.jpg",
+      "banque": {
+        "legende": "grid of jars of organic virgin coconut oil, closed and open, on a towel, close-up",
+        "media_id": "da0ae9e5-dba2-44d8-8d2c-3a774fe5fe07"
+      },
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/pods/remakes_saxum/references/sx-002/6.jpg"
+    },
+    {
+      "image": "images/source/7712186060532354343/6.jpg",
+      "zones": [
+        {
+          "id": "tl",
+          "type": "copie",
+          "box": [
+            0,
+            0,
+            540,
+            720
+          ],
+          "de": [
+            540,
+            720
+          ]
+        },
+        {
+          "id": "tr",
+          "type": "copie",
+          "box": [
+            540,
+            0,
+            540,
+            720
+          ],
+          "de": [
+            0,
+            720
+          ]
+        },
+        {
+          "id": "marque-boite-tl",
+          "type": "efface",
+          "masque": "sombres",
+          "box": [
+            140,
+            266,
+            84,
+            76
+          ]
+        },
+        {
+          "id": "texte-boite-tl",
+          "type": "efface",
+          "masque": "sombres",
+          "box": [
+            194,
+            186,
+            154,
+            134
+          ]
+        },
+        {
+          "id": "marque-tube-tl",
+          "type": "efface",
+          "masque": "sombres",
+          "box": [
+            298,
+            418,
+            94,
+            96
+          ]
+        },
+        {
+          "id": "texte-tube-tl",
+          "type": "efface",
+          "masque": "sombres",
+          "box": [
+            326,
+            318,
+            106,
+            124
+          ]
+        },
+        {
+          "id": "marque-boite-tr",
+          "type": "efface",
+          "masque": "sombres",
+          "box": [
+            684,
+            276,
+            76,
+            190
+          ]
+        },
+        {
+          "id": "marque-tube-tr",
+          "type": "efface",
+          "masque": "sombres",
+          "box": [
+            848,
+            250,
+            70,
+            172
+          ]
+        },
+        {
+          "id": "br",
+          "type": "copie",
+          "box": [
+            540,
+            720,
+            540,
+            720
+          ],
+          "de": [
+            0,
+            0
+          ],
+          "depuis": "rendu"
+        },
+        {
+          "id": "bl",
+          "type": "copie",
+          "box": [
+            0,
+            720,
+            540,
+            720
+          ],
+          "de": [
+            540,
+            0
+          ],
+          "depuis": "rendu"
+        }
+      ],
+      "texte": "Protect skin with SPF",
+      "reference": "images/source/7712186060532354343/6.jpg",
+      "banque": {
+        "legende": "grid of a white sunscreen tube and its grey box on rumpled grey bed sheets, from above",
+        "media_id": "5a0148b7-cd7c-42d4-a215-5c76471f55df"
+      },
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/pods/remakes_saxum/references/sx-002/7.jpg"
+    }
+  ]
+}

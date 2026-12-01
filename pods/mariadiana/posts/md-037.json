@@ -1,0 +1,103 @@
+{
+  "id": "md-037",
+  "source": {
+    "url": "https://www.tiktok.com/@mariadianatudor/photo/7702212317781560598",
+    "vues": 36900,
+    "publie_le": "2026-10-29",
+    "accroche": "Paintings That Devour My Soul"
+  },
+  "type_bleo": "full_test",
+  "titre": {
+    "en": "Paintings That Feel Like The Last Day Of Summer"
+  },
+  "legendes": {
+    "en": "#arthistory #painting #renoir #boudin #museum"
+  },
+  "musique": {
+    "titre": "la petite fille de la mer",
+    "url": "https://www.tiktok.com/music/la-petite-fille-de-la-mer-7315897876817824558"
+  },
+  "oeuvres": {
+    "images/oeuvres/renoir-naples.jpg": {
+      "musee": "The Met",
+      "id": "437427",
+      "titre": "The Bay of Naples",
+      "artiste": "Auguste Renoir",
+      "date": "1881",
+      "url": "https://www.metmuseum.org/art/collection/search/437427"
+    },
+    "images/oeuvres/boudin-couchant.jpg": {
+      "musee": "The Met",
+      "id": "438551",
+      "titre": "On the Beach, Sunset",
+      "artiste": "Eugène Boudin",
+      "date": "1865",
+      "url": "https://www.metmuseum.org/art/collection/search/438551"
+    },
+    "images/oeuvres/sisley-bougival.jpg": {
+      "musee": "The Met",
+      "id": "901617",
+      "titre": "The Seine at Bougival",
+      "artiste": "Alfred Sisley",
+      "date": "1876",
+      "url": "https://www.metmuseum.org/art/collection/search/901617"
+    },
+    "images/oeuvres/cuyp-vaches.jpg": {
+      "musee": "The Met",
+      "id": "436064",
+      "titre": "Young Herdsmen with Cows",
+      "artiste": "Aelbert Cuyp",
+      "date": "ca. 1655–60",
+      "url": "https://www.metmuseum.org/art/collection/search/436064"
+    }
+  },
+  "pinterest": {
+    "images/pinterest/pin3-28.jpg": "https://www.pinterest.com/pin/553379872955419591/"
+  },
+  "notes": "Full test (pods/ROUTINE.md §5.4) : accroche neuve de la famille « Paintings That… » de @mariadianatudor (« Paintings That Devour My Soul », 36,9 k vues, 29/10), même gabarit, même musique. Œuvres du domaine public au Met (Open Access, CC0), aucune déjà postée ce mois-ci. Faits vérifiés : Renoir, La Baie de Naples (1881) : voyage en Italie 1881-82, découverte de Raphaël. Boudin, Sur la plage, coucher de soleil (1865) : côte normande. Sisley, La Seine à Bougival (1876). Cuyp, Jeunes bouviers et leurs vaches (vers 1655-60) : la vogue de Cuyp chez les collectionneurs anglais à la fin du XVIIIe siècle. Slide Artura : version `cta A`, son logo sous le paragraphe, jamais une capture. Couverture : une vraie photo de musée prise sur Pinterest (épingle dans `pinterest`), jamais d'image IA.",
+  "slides": [
+    {
+      "type": "couverture",
+      "image": "images/pinterest/pin3-28.jpg",
+      "en": {
+        "titre": "Paintings That Feel Like The Last Day Of Summer"
+      }
+    },
+    {
+      "type": "oeuvre",
+      "image": "images/oeuvres/renoir-naples.jpg",
+      "en": {
+        "titre": "The Bay of Naples",
+        "texte": "was painted in 1881, when Renoir travelled to Italy to see Raphael's frescoes with his own eyes. Vesuvius floats in the haze above a city full of light.",
+        "artiste": "Auguste Renoir"
+      }
+    },
+    {
+      "type": "oeuvre",
+      "image": "images/oeuvres/boudin-couchant.jpg",
+      "en": {
+        "titre": "On the Beach, Sunset",
+        "texte": "is the end of a summer day in 1865 on the Normandy coast: the elegant crowd sits facing the sea, and the light is already turning gold.",
+        "artiste": "Eugène Boudin"
+      }
+    },
+    {
+      "type": "artura",
+      "image": "images/oeuvres/sisley-bougival.jpg",
+      "en": {
+        "titre": "The Seine at Bougival",
+        "texte": "was painted by Sisley in 1876, a river lined with trees just west of Paris. I learned to see how the wind moves through every leaf on Artura, one artwork a day with its story.",
+        "artiste": "Alfred Sisley"
+      }
+    },
+    {
+      "type": "oeuvre",
+      "image": "images/oeuvres/cuyp-vaches.jpg",
+      "en": {
+        "titre": "Young Herdsmen with Cows",
+        "texte": "rest by the river at the end of the afternoon. Aelbert Cuyp bathed his Dutch landscapes in a warm, golden light that collectors in England later fell in love with.",
+        "artiste": "Aelbert Cuyp"
+      }
+    }
+  ]
+}

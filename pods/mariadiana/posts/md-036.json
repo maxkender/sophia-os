@@ -1,0 +1,86 @@
+{
+  "id": "md-036",
+  "source": {
+    "url": "https://www.tiktok.com/@mariadianatudor/photo/7702212317781560598",
+    "vues": 36900,
+    "publie_le": "2026-10-29",
+    "accroche": "Paintings That Devour My Soul"
+  },
+  "type_bleo": "full_test",
+  "titre": {
+    "en": "Paintings That Feel Like A Quiet Morning"
+  },
+  "legendes": {
+    "en": "#arthistory #painting #vermeer #millet #museum"
+  },
+  "musique": {
+    "titre": "la petite fille de la mer",
+    "url": "https://www.tiktok.com/music/la-petite-fille-de-la-mer-7315897876817824558"
+  },
+  "oeuvres": {
+    "images/oeuvres/millet-rateau.jpg": {
+      "musee": "The Met",
+      "id": "437099",
+      "titre": "Woman with a Rake",
+      "artiste": "Jean-François Millet",
+      "date": "probably 1856–57",
+      "url": "https://www.metmuseum.org/art/collection/search/437099"
+    },
+    "images/oeuvres/vermeer-etude.jpg": {
+      "musee": "The Met",
+      "id": "437879",
+      "titre": "Study of a Young Woman",
+      "artiste": "Johannes Vermeer",
+      "date": "ca. 1665–67",
+      "url": "https://www.metmuseum.org/art/collection/search/437879"
+    },
+    "images/oeuvres/pissarro-meules.jpg": {
+      "musee": "The Met",
+      "id": "438738",
+      "titre": "Haystacks, Morning, Eragny",
+      "artiste": "Camille Pissarro",
+      "date": "1899",
+      "url": "https://www.metmuseum.org/art/collection/search/438738"
+    }
+  },
+  "pinterest": {
+    "images/pinterest/pin3-14.jpg": "https://www.pinterest.com/pin/3377768468816391/"
+  },
+  "notes": "Full test (pods/ROUTINE.md §5.4) : accroche neuve de la famille « Paintings That… » de @mariadianatudor (« Paintings That Devour My Soul », 36,9 k vues, 29/10), même gabarit, même musique. Œuvres du domaine public au Met (Open Access, CC0), aucune déjà postée ce mois-ci. Faits vérifiés : Millet, Femme au râteau (probablement 1856-57) : Barbizon, sujets paysans. Vermeer, Étude de jeune femme (vers 1665-67) : une tronie, pas le portrait d'une personne identifiée (notice du Met) ; don Wrightsman 1979. Pissarro, Meules, matin, Éragny (1899) : Pissarro à Éragny de 1884 à sa mort en 1903. Slide Artura : version `cta C`, son logo sous le paragraphe, jamais une capture. Couverture : une vraie photo de musée prise sur Pinterest (épingle dans `pinterest`), jamais d'image IA.",
+  "slides": [
+    {
+      "type": "couverture",
+      "image": "images/pinterest/pin3-14.jpg",
+      "en": {
+        "titre": "Paintings That Feel Like A Quiet Morning"
+      }
+    },
+    {
+      "type": "oeuvre",
+      "image": "images/oeuvres/millet-rateau.jpg",
+      "en": {
+        "titre": "Woman with a Rake",
+        "texte": "stands alone in a field at dawn, raking the hay. Millet lived in the village of Barbizon and spent his life painting the people who worked the land, slowly and with respect.",
+        "artiste": "Jean-François Millet"
+      }
+    },
+    {
+      "type": "artura",
+      "image": "images/oeuvres/vermeer-etude.jpg",
+      "en": {
+        "titre": "Study of a Young Woman",
+        "texte": "is not a portrait of anyone we know. Vermeer painted her around 1665 as a study of a face, turning toward us in the soft morning light. Artura gives me one painting a day and the story behind it; this one stayed with me.",
+        "artiste": "Johannes Vermeer"
+      }
+    },
+    {
+      "type": "oeuvre",
+      "image": "images/oeuvres/pissarro-meules.jpg",
+      "en": {
+        "titre": "Haystacks, Morning, Éragny",
+        "texte": "was painted in 1899 in the village where Pissarro spent the last twenty years of his life. The dew is still on the grass and the shadows are long.",
+        "artiste": "Camille Pissarro"
+      }
+    }
+  ]
+}

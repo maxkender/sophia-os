@@ -1,0 +1,104 @@
+{
+  "id": "md-035",
+  "source": {
+    "url": "https://www.tiktok.com/@mariadianatudor/photo/7702212317781560598",
+    "vues": 36900,
+    "publie_le": "2026-10-29",
+    "accroche": "Paintings That Devour My Soul"
+  },
+  "type_bleo": "declinaison",
+  "parent_contenu_id": "6bf9e3e4-3970-4803-bdf0-a12308f452ef",
+  "titre": {
+    "en": "Paintings With Stories Too Dark To Forget"
+  },
+  "legendes": {
+    "en": "#arthistory #painting #titian #rembrandt #museum"
+  },
+  "musique": {
+    "titre": "la petite fille de la mer",
+    "url": "https://www.tiktok.com/music/la-petite-fille-de-la-mer-7315897876817824558"
+  },
+  "oeuvres": {
+    "images/oeuvres/titien-alphonse.jpg": {
+      "musee": "The Met",
+      "id": "437828",
+      "titre": "Alfonso d'Este (1486–1534), Duke of Ferrara",
+      "artiste": "Titian",
+      "date": "",
+      "url": "https://www.metmuseum.org/art/collection/search/437828"
+    },
+    "images/oeuvres/rembrandt-pilate.jpg": {
+      "musee": "The Met",
+      "id": "437414",
+      "titre": "Pilate Washing His Hands",
+      "artiste": "Rembrandt",
+      "date": "probably 1660s",
+      "url": "https://www.metmuseum.org/art/collection/search/437414"
+    },
+    "images/oeuvres/guardi-ridotto.jpg": {
+      "musee": "The Met",
+      "id": "438024",
+      "titre": "The Ridotto Pubblico at Palazzo Dandolo",
+      "artiste": "Francesco Guardi",
+      "date": "ca. 1765–68",
+      "url": "https://www.metmuseum.org/art/collection/search/438024"
+    },
+    "images/oeuvres/delacroix-ivanhoe.jpg": {
+      "musee": "The Met",
+      "id": "438110",
+      "titre": "Rebecca and the Wounded Ivanhoe",
+      "artiste": "Eugène Delacroix",
+      "date": "1823",
+      "url": "https://www.metmuseum.org/art/collection/search/438110"
+    }
+  },
+  "pinterest": {
+    "images/pinterest/pin3-10.jpg": "https://www.pinterest.com/pin/125397170867638264/"
+  },
+  "notes": "Œuvres du domaine public au Met (Open Access, CC0), aucune déjà postée ce mois-ci. Faits vérifiés : Déclinaison G2 de md-005 (« Paintings With The Darkest Stories », famille gagnante de la boîte du 1/12) : même promesse, autres mots. Titien, Alphonse d'Este : la main sur un canon, duc de Ferrare réputé pour son artillerie ; épouse Lucrèce Borgia en 1502 (premier mariage annulé en 1497, second mari Alphonse d'Aragon assassiné en 1500). Rembrandt (et atelier, selon le Met), Pilate se lavant les mains (probablement années 1660) : Matthieu 27. Guardi, Le Ridotto au palais Dandolo (vers 1765-68) : maison de jeu publique de Venise (1638), masque obligatoire, fermée par le Grand Conseil en 1774. Delacroix, Rébecca et Ivanhoé blessé (1823) : Ivanhoé, chapitre 29 ; Delacroix né en 1798. Slide Artura : version `cta B`, son logo sous le paragraphe, jamais une capture. Couverture : une vraie photo de musée prise sur Pinterest (épingle dans `pinterest`), jamais d'image IA.",
+  "slides": [
+    {
+      "type": "couverture",
+      "image": "images/pinterest/pin3-10.jpg",
+      "en": {
+        "titre": "Paintings With Stories Too Dark To Forget"
+      }
+    },
+    {
+      "type": "oeuvre",
+      "image": "images/oeuvres/titien-alphonse.jpg",
+      "en": {
+        "titre": "Alfonso d'Este",
+        "texte": "rests his hand on a cannon: the Duke of Ferrara was famous for his artillery. He was also the third husband of Lucrezia Borgia, whose first marriage was annulled and whose second husband was murdered.",
+        "artiste": "Titian"
+      }
+    },
+    {
+      "type": "oeuvre",
+      "image": "images/oeuvres/rembrandt-pilate.jpg",
+      "en": {
+        "titre": "Pilate Washing His Hands",
+        "texte": "shows the Roman governor washing his hands in front of the crowd, as if water could clean him of the death he has just allowed. The painting comes from Rembrandt's last years, in the 1660s.",
+        "artiste": "Rembrandt"
+      }
+    },
+    {
+      "type": "artura",
+      "image": "images/oeuvres/guardi-ridotto.jpg",
+      "en": {
+        "titre": "The Ridotto",
+        "texte": "was the public gambling house of Venice, where everyone had to wear a mask. So many families lost everything there that the city closed it in 1774. I only noticed the masks on almost every face because of Artura, which zooms into the details you'd miss.",
+        "artiste": "Francesco Guardi"
+      }
+    },
+    {
+      "type": "oeuvre",
+      "image": "images/oeuvres/delacroix-ivanhoe.jpg",
+      "en": {
+        "titre": "Rebecca and the Wounded Ivanhoe",
+        "texte": "is the knight lying helpless while Rebecca watches the siege of the castle from the window and tells him what she sees. Delacroix was only 25 when he painted it, in 1823.",
+        "artiste": "Eugène Delacroix"
+      }
+    }
+  ]
+}

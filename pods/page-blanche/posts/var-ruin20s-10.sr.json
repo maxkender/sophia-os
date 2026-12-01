@@ -23,12 +23,12 @@
    "images": {
     "I1": {
      "remplacer": {
-      "source": "sources/os_03549bb7.jpg",
+      "source": "sources/os_04e46e61.jpg",
       "boite": [
        0,
-       0,
-       2048,
-       1536
+       1000,
+       1504,
+       1128
       ]
      }
     }
@@ -183,7 +183,7 @@
       "different room"
      ],
      "fr": "perso je remplace mon scroll par 5 min sur l'appli Sophia, sinon mets ton tel dans une autre pièce",
-     "texte": "fatalna greška: mojih 5 minuta danas u [[aplikaciji Sophia]] bilo je o tome zašto je renesansa nastala u Italiji. nova anegdota"
+     "texte": "fatalna greška: mojih 5 minuta danas u [[aplikaciji Sophia]] bilo je o tome zašto je renesansa nastala u Italiji. nova anegdota otključana"
     }
    },
    "images": {

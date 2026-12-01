@@ -23,12 +23,12 @@
    "images": {
     "I1": {
      "remplacer": {
-      "source": "sources/os_03549bb7.jpg",
+      "source": "sources/os_097bcf3f.jpg",
       "boite": [
        0,
-       0,
-       2048,
-       1536
+       700,
+       1664,
+       1248
       ]
      }
     }

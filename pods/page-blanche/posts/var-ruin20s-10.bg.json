@@ -23,12 +23,12 @@
    "images": {
     "I1": {
      "remplacer": {
-      "source": "sources/os_03549bb7.jpg",
+      "source": "sources/os_05661402.jpg",
       "boite": [
        0,
-       0,
-       2048,
-       1536
+       450,
+       1888,
+       1416
       ]
      }
     }
@@ -121,7 +121,7 @@
       "with everything you say"
      ],
      "fr": "entoure-toi de gens qui savent des trucs que tu sais pas, pas de gens qui te donnent raison sur tout",
-     "texte": "на другия ден всички говорят какво е станало в 1 през нощта. а ти? [[наспа се супер]]!"
+     "texte": "на другия ден всички говорят какво е станало в 1 през нощта. а ти? [[наспа се]]!"
     }
    },
    "images": {

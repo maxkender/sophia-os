@@ -23,12 +23,12 @@
    "images": {
     "I1": {
      "remplacer": {
-      "source": "sources/os_03549bb7.jpg",
+      "source": "sources/os_0214fa93.jpg",
       "boite": [
        0,
-       0,
-       2048,
-       1536
+       600,
+       1760,
+       1320
       ]
      }
     }
@@ -121,7 +121,7 @@
       "with everything you say"
      ],
      "fr": "entoure-toi de gens qui savent des trucs que tu sais pas, pas de gens qui te donnent raison sur tout",
-     "texte": "την επόμενη μέρα όλοι μιλάνε για ό,τι έγινε στη 1 τα ξημερώματα. εσύ; [[κοιμήθηκες τέλεια]]!"
+     "texte": "την άλλη μέρα όλοι μιλάνε για ό,τι έγινε στη 1 τη νύχτα. εσύ; [[κοιμήθηκες τέλεια]]!"
     }
    },
    "images": {
@@ -205,7 +205,7 @@
       "drums, whatever"
      ],
      "fr": "piano, guitare, batterie : au début t'es nulle, [[y'a pas de raccourci]]",
-     "texte": "από το ξύπνημα μέχρι το βραδινό, [[χωρίς να παραλείψεις ούτε λεπτό]]"
+     "texte": "από το ξύπνημα ως το βραδινό, [[χωρίς να χάσεις ούτε λεπτό]]"
     },
     "T3": {
      "en": [

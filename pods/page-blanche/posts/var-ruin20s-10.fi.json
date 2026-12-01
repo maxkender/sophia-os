@@ -23,12 +23,12 @@
    "images": {
     "I1": {
      "remplacer": {
-      "source": "sources/os_03549bb7.jpg",
+      "source": "sources/os_02213e75.jpg",
       "boite": [
        0,
        0,
-       2048,
-       1536
+       2368,
+       1760
       ]
      }
     }
@@ -59,7 +59,7 @@
       "pressure"
      ],
      "fr": "ça t'apprend à [[rester calme sous pression]]",
-     "texte": "kaveri lähettää meemin? vastaa [[”haha”]], ilman emojia"
+     "texte": "kaveri lähettää meemin? vastaa vain [[”haha”]] ilman emojia"
     },
     "T4": {
      "en": [
@@ -121,7 +121,7 @@
       "with everything you say"
      ],
      "fr": "entoure-toi de gens qui savent des trucs que tu sais pas, pas de gens qui te donnent raison sur tout",
-     "texte": "seuraavana päivänä kaikki puhuvat siitä, mitä tapahtui yöllä klo 1. entä sinä? [[nukuit kuin tukki]]!"
+     "texte": "seuraavana päivänä kaikki puhuvat siitä, mitä yöllä klo 1 tapahtui. sinä? [[nukuit hyvin]]!"
     }
    },
    "images": {

@@ -34,7 +34,7 @@
   "titre": "Housewife",
   "url": "https://www.tiktok.com/music/housewife-7697010651306838068"
  },
- "notes": "Full test (accroche jamais faite chez nous), au format de leur tube (@hannah.run5, 296 k), style `objets`. Objets neufs : canette, poumons, ballon ; couverture : coureuse-profil-1. Logo d'Atala au milieu des « Do » de la slide 3 (légende placement_atala, voix neutre, « app », jamais « AI »). Aucune page d'appli. Conseils : repas léger et pas de boisson sucrée avant, gainage, départ lent, boire par petites gorgées ; pendant : ralentir, respiration ventrale, étirement latéral. Livré dans les 9 langues du label.",
+ "notes": "Full test (accroche jamais faite chez nous), au format de leur tube (@hannah.run5, 296 k), style `objets`. Objets neufs : canette, poumons, ballon ; couverture : coureuse-profil-1. Logo d'Atala au milieu des « Do » de la slide 3 (légende placement_atala, voix neutre, « app », jamais « AI »). Aucune page d'appli. Conseils : repas léger et pas de boisson sucrée avant, gainage, départ lent, boire par petites gorgées ; pendant : ralentir, respiration ventrale, étirement latéral. Livré dans les 9 langues du label. — 01/12 : le podz sert Calyra (demande d'Adrien via le chef des podz) : le logo d'Atala et sa légende sont remplacés par le logo de Calyra et « l'appli Calyra » ; rien d'autre ne change.",
  "slides": [
   {
    "type": "couverture",
@@ -191,7 +191,7 @@
    "type": "dodont",
    "do": [
     "images/objets/cone.png",
-    "atala",
+    "calyra",
     "images/objets/montre.png"
    ],
    "dont": [
@@ -202,7 +202,7 @@
     "titre": "the run",
     "do": [
      "a slow warm-up",
-     "pacing from an\napp like atala",
+     "log meals in\nthe calyra app",
      "an even pace"
     ],
     "dont": [
@@ -214,7 +214,7 @@
     "titre": "la sortie",
     "do": [
      "échauffement\nen douceur",
-     "appli coach\ncomme atala",
+     "tes repas dans\nl’appli calyra",
      "une allure\nbien régulière"
     ],
     "dont": [
@@ -226,7 +226,7 @@
     "titre": "der lauf",
     "do": [
      "ruhiger start",
-     "coach-app\nwie atala",
+     "essen in der\ncalyra-app",
      "gleiches tempo"
     ],
     "dont": [
@@ -238,7 +238,7 @@
     "titre": "la corsa",
     "do": [
      "riscaldarsi\ncon calma",
-     "app coach\ncome atala",
+     "i pasti\nnell’app calyra",
      "ritmo costante"
     ],
     "dont": [
@@ -250,7 +250,7 @@
     "titre": "la salida",
     "do": [
      "calentar\ncon calma",
-     "app con coach\ncomo atala",
+     "tus comidas en\nla app calyra",
      "ritmo parejo"
     ],
     "dont": [
@@ -262,7 +262,7 @@
     "titre": "a futás",
     "do": [
      "laza kezdés",
-     "edzős app,\nmint az atala",
+     "a calyra\nalkalmazásban",
      "állandó tempó"
     ],
     "dont": [
@@ -274,7 +274,7 @@
     "titre": "alergarea",
     "do": [
      "începi\nfoarte încet",
-     "aplicație de\ncoach ca atala",
+     "aplicația\ncalyra",
      "ritm constant"
     ],
     "dont": [
@@ -286,7 +286,7 @@
     "titre": "koşu",
     "do": [
      "yavaş ısınma",
-     "atala gibi\nkoç uygulaması",
+     "calyra\nuygulaması",
      "sabit tempo"
     ],
     "dont": [
@@ -298,7 +298,7 @@
     "titre": "η έξοδος",
     "do": [
      "αργό ζέσταμα",
-     "εφαρμογή coach\nσαν το atala",
+     "η εφαρμογή\ncalyra",
      "ίδιος ρυθμός"
     ],
     "dont": [

@@ -34,7 +34,7 @@
   "titre": "Run Boy Run - Instrumental",
   "url": "https://www.tiktok.com/music/run-boy-run-instrumental-6929219807355078657"
  },
- "notes": "Full test (accroche jamais faite chez nous), au format de leur tube (@hannah.run5, 279 k), style `objets`. Aucun objet neuf ; couverture : coureuse-matin. Logo d'Atala au milieu des « Do » de la slide 2. Légende du logo selon placement_atala (vignettes très courtes : voix NEUTRE, Atala toujours avec le mot pour « appli », jamais « AI »). Aucune page d'appli. Livré dans les 9 langues du label.",
+ "notes": "Full test (accroche jamais faite chez nous), au format de leur tube (@hannah.run5, 279 k), style `objets`. Aucun objet neuf ; couverture : coureuse-matin. Logo d'Atala au milieu des « Do » de la slide 2. Légende du logo selon placement_atala (vignettes très courtes : voix NEUTRE, Atala toujours avec le mot pour « appli », jamais « AI »). Aucune page d'appli. Livré dans les 9 langues du label. — 01/12 : le podz sert Calyra (demande d'Adrien via le chef des podz) : le logo d'Atala et sa légende sont remplacés par le logo de Calyra et « l'appli Calyra » ; rien d'autre ne change.",
  "slides": [
   {
    "type": "couverture",
@@ -71,7 +71,7 @@
    "type": "dodont",
    "do": [
     "images/objets/sac-sport.png",
-    "atala",
+    "calyra",
     "images/objets/epingles.png"
    ],
    "dont": [
@@ -82,7 +82,7 @@
     "titre": "the night before",
     "do": [
      "bag packed\nat night",
-     "a plan from an\napp like atala",
+     "log meals in\nthe calyra app",
      "bib and pins"
     ],
     "dont": [
@@ -94,7 +94,7 @@
     "titre": "la veille",
     "do": [
      "sac prêt\nla veille",
-     "appli de coach\ncomme atala",
+     "tes repas dans\nl’appli calyra",
      "dossard\net épingles"
     ],
     "dont": [
@@ -106,7 +106,7 @@
     "titre": "am vorabend",
     "do": [
      "tasche\nabends fertig",
-     "coach-app\nwie atala",
+     "essen in der\ncalyra-app",
      "startnummer\nund nadeln"
     ],
     "dont": [
@@ -118,7 +118,7 @@
     "titre": "la sera prima",
     "do": [
      "borsa pronta\nla sera",
-     "app coach\ncome atala",
+     "i pasti\nnell’app calyra",
      "pettorale\ne spille"
     ],
     "dont": [
@@ -130,7 +130,7 @@
     "titre": "la noche antes",
     "do": [
      "maleta lista\nla noche antes",
-     "app con coach\ncomo atala",
+     "tus comidas en\nla app calyra",
      "número\ny seguritos"
     ],
     "dont": [
@@ -142,7 +142,7 @@
     "titre": "előző este",
     "do": [
      "táska már\neste kész",
-     "edzős app,\nmint az atala",
+     "a calyra\nalkalmazásban",
      "rajtszám\nés tűk"
     ],
     "dont": [
@@ -154,7 +154,7 @@
     "titre": "seara dinainte",
     "do": [
      "geanta gata\nde aseară",
-     "aplicație de\ncoach ca atala",
+     "aplicația\ncalyra",
      "număr\nși ace"
     ],
     "dont": [
@@ -166,7 +166,7 @@
     "titre": "önceki akşam",
     "do": [
      "akşamdan\nhazır çanta",
-     "atala gibi\nkoç uygulaması",
+     "calyra\nuygulaması",
      "numara\nve iğneler"
     ],
     "dont": [
@@ -178,7 +178,7 @@
     "titre": "το βράδυ πριν",
     "do": [
      "έτοιμη τσάντα\nαπό το βράδυ",
-     "εφαρμογή coach\nσαν το atala",
+     "η εφαρμογή\ncalyra",
      "νούμερο\nκαι παραμάνες"
     ],
     "dont": [

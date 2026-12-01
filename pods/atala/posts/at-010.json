@@ -19,7 +19,7 @@
   "titre": "La Mentira",
   "url": "https://www.tiktok.com/music/la-mentira-6705056394258679809"
  },
- "notes": "Preuve : « beginner runner / do and don’ts » de @katrina.run (176 k vues, 19/10) ; même gabarit (objets), un sujet voisin (reprendre après une pause, listé dans AGENT.md). Aucun objet neuf ; couverture : coureuse-pluie. Logo d'Atala : vignette du milieu des « Do » de la slide 2 (la 1re semaine : un plan qui repart de ton niveau). Légende selon placement_atala (vignettes très courtes : voix NEUTRE) : « a plan from an app like atala » / « appli de coach comme atala ». Aucune page d'appli.",
+ "notes": "Preuve : « beginner runner / do and don’ts » de @katrina.run (176 k vues, 19/10) ; même gabarit (objets), un sujet voisin (reprendre après une pause, listé dans AGENT.md). Aucun objet neuf ; couverture : coureuse-pluie. Logo d'Atala : vignette du milieu des « Do » de la slide 2 (la 1re semaine : un plan qui repart de ton niveau). Légende selon placement_atala (vignettes très courtes : voix NEUTRE) : « a plan from an app like atala » / « appli de coach comme atala ». Aucune page d'appli. — 01/12 : le podz sert Calyra (demande d'Adrien via le chef des podz) : le logo d'Atala et sa légende sont remplacés par le logo de Calyra et « l'appli Calyra » ; rien d'autre ne change.",
  "slides": [
   {
    "type": "couverture",
@@ -35,7 +35,7 @@
    "type": "dodont",
    "do": [
     "images/objets/montre.png",
-    "atala",
+    "calyra",
     "images/objets/rouleau.png"
    ],
    "dont": [
@@ -46,7 +46,7 @@
     "titre": "week one",
     "do": [
      "short runs,\nslow pace",
-     "a plan from an\napp like atala",
+     "log meals in\nthe calyra app",
      "a foam roller"
     ],
     "dont": [
@@ -58,7 +58,7 @@
     "titre": "la reprise",
     "do": [
      "courir court\net lent",
-     "appli de coach\ncomme atala",
+     "tes repas dans\nl’appli calyra",
      "ton rouleau"
     ],
     "dont": [

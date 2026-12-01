@@ -33,7 +33,7 @@
   "titre": "Housewife",
   "url": "https://www.tiktok.com/music/housewife-7697010651306838068"
  },
- "notes": "Preuve : « courir l’hiver : / les do & don’ts » de @hannah.run5 (279 k vues, 31/10), leur tube ; même gabarit, nos conseils et nos objets. Style `objets`. Objets neufs (Seedream détourés) : coureuse-hiver, gants, bonnet, doudoune, tshirt-coton, frontale, gilet, the, pommeau ; les autres viennent d'at-001. Logo d'Atala : vignette du milieu des « Do » de la slide 2 (`cta B` « your atala coach » / « ton coach atala »). Aucune page d'appli à la fin. Légende du logo réécrite le 20/11 selon le prompt placement_atala (Atala toujours avec « app »/« appli », jamais seule, jamais « AI »).",
+ "notes": "Preuve : « courir l’hiver : / les do & don’ts » de @hannah.run5 (279 k vues, 31/10), leur tube ; même gabarit, nos conseils et nos objets. Style `objets`. Objets neufs (Seedream détourés) : coureuse-hiver, gants, bonnet, doudoune, tshirt-coton, frontale, gilet, the, pommeau ; les autres viennent d'at-001. Logo d'Atala : vignette du milieu des « Do » de la slide 2 (`cta B` « your atala coach » / « ton coach atala »). Aucune page d'appli à la fin. Légende du logo réécrite le 20/11 selon le prompt placement_atala (Atala toujours avec « app »/« appli », jamais seule, jamais « AI »). — 01/12 : le podz sert Calyra (demande d'Adrien via le chef des podz) : le logo d'Atala et sa légende sont remplacés par le logo de Calyra et « l'appli Calyra » ; rien d'autre ne change.",
  "slides": [
   {
    "type": "couverture",
@@ -70,7 +70,7 @@
    "type": "dodont",
    "do": [
     "images/objets/gants.png",
-    "atala",
+    "calyra",
     "images/objets/bonnet.png"
    ],
    "dont": [
@@ -81,7 +81,7 @@
     "titre": "before you go",
     "do": [
      "thin gloves",
-     "a coach app\nlike atala",
+     "log meals in\nthe calyra app",
      "a beanie"
     ],
     "dont": [
@@ -93,7 +93,7 @@
     "titre": "avant de sortir",
     "do": [
      "des gants fins",
-     "appli coach\ncomme atala",
+     "tes repas dans\nl’appli calyra",
      "un bonnet"
     ],
     "dont": [
@@ -105,7 +105,7 @@
     "titre": "vor dem lauf",
     "do": [
      "handschuhe",
-     "coach-app\nwie atala",
+     "essen in der\ncalyra-app",
      "eine mütze"
     ],
     "dont": [
@@ -117,7 +117,7 @@
     "titre": "prima di uscire",
     "do": [
      "guanti sottili",
-     "app coach\ncome atala",
+     "i pasti\nnell’app calyra",
      "un berretto"
     ],
     "dont": [
@@ -129,7 +129,7 @@
     "titre": "antes de salir",
     "do": [
      "guantes finos",
-     "app con coach\ncomo atala",
+     "tus comidas en\nla app calyra",
      "un gorro"
     ],
     "dont": [
@@ -141,7 +141,7 @@
     "titre": "indulás előtt",
     "do": [
      "vékony kesztyű",
-     "edzős app,\nmint az atala",
+     "a calyra\nalkalmazásban",
      "egy sapka"
     ],
     "dont": [
@@ -153,7 +153,7 @@
     "titre": "înainte să ieși",
     "do": [
      "mănuși subțiri",
-     "aplicație de\ncoach ca atala",
+     "aplicația\ncalyra",
      "o căciulă"
     ],
     "dont": [
@@ -165,7 +165,7 @@
     "titre": "çıkmadan önce",
     "do": [
      "ince eldiven",
-     "atala gibi\nkoç uygulaması",
+     "calyra\nuygulaması",
      "bir bere"
     ],
     "dont": [
@@ -177,7 +177,7 @@
     "titre": "πριν βγεις",
     "do": [
      "λεπτά γάντια",
-     "εφαρμογή coach\nσαν το atala",
+     "η εφαρμογή\ncalyra",
      "ένας σκούφος"
     ],
     "dont": [

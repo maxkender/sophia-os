@@ -33,7 +33,7 @@
   "titre": "La Mentira",
   "url": "https://www.tiktok.com/music/la-mentira-6705056394258679809"
  },
- "notes": "Preuve : « beginner runner / do and don’ts » de @katrina.run (176 k vues, 19/10) ; même gabarit (objets), un sujet voisin (courir avec une amie). Aucun objet neuf ; couverture : coureuse-profil-2. Logo d'Atala au milieu des « Do » de la slide 2. Légende du logo selon placement_atala (vignettes très courtes : voix NEUTRE, Atala toujours avec le mot pour « appli », jamais « AI »). Aucune page d'appli. Livré dans les 9 langues du label.",
+ "notes": "Preuve : « beginner runner / do and don’ts » de @katrina.run (176 k vues, 19/10) ; même gabarit (objets), un sujet voisin (courir avec une amie). Aucun objet neuf ; couverture : coureuse-profil-2. Logo d'Atala au milieu des « Do » de la slide 2. Légende du logo selon placement_atala (vignettes très courtes : voix NEUTRE, Atala toujours avec le mot pour « appli », jamais « AI »). Aucune page d'appli. Livré dans les 9 langues du label. — 01/12 : le podz sert Calyra (demande d'Adrien via le chef des podz) : le logo d'Atala et sa légende sont remplacés par le logo de Calyra et « l'appli Calyra » ; rien d'autre ne change.",
  "slides": [
   {
    "type": "couverture",
@@ -70,7 +70,7 @@
    "type": "dodont",
    "do": [
     "images/objets/telephone.png",
-    "atala",
+    "calyra",
     "images/objets/chaussures.png"
    ],
    "dont": [
@@ -81,7 +81,7 @@
     "titre": "before",
     "do": [
      "a set time\nand place",
-     "a plan from an\napp like atala",
+     "log meals in\nthe calyra app",
      "a buddy at\nyour level"
     ],
     "dont": [
@@ -93,7 +93,7 @@
     "titre": "avant",
     "do": [
      "un rdv fixe",
-     "appli de coach\ncomme atala",
+     "tes repas dans\nl’appli calyra",
      "une amie\nde ton niveau"
     ],
     "dont": [
@@ -105,7 +105,7 @@
     "titre": "vorher",
     "do": [
      "feste zeit,\nfester ort",
-     "coach-app\nwie atala",
+     "essen in der\ncalyra-app",
      "partnerin auf\ndeinem level"
     ],
     "dont": [
@@ -117,7 +117,7 @@
     "titre": "prima",
     "do": [
      "orario\ne posto fissi",
-     "app coach\ncome atala",
+     "i pasti\nnell’app calyra",
      "un’amica\ndel tuo passo"
     ],
     "dont": [
@@ -129,7 +129,7 @@
     "titre": "antes",
     "do": [
      "hora y lugar",
-     "app con coach\ncomo atala",
+     "tus comidas en\nla app calyra",
      "una amiga\nde tu nivel"
     ],
     "dont": [
@@ -141,7 +141,7 @@
     "titre": "előtte",
     "do": [
      "fix időpont\nés hely",
-     "edzős app,\nmint az atala",
+     "a calyra\nalkalmazásban",
      "egy barátnő\na szintedről"
     ],
     "dont": [
@@ -153,7 +153,7 @@
     "titre": "înainte",
     "do": [
      "ora și locul",
-     "aplicație de\ncoach ca atala",
+     "aplicația\ncalyra",
      "o prietenă\nde nivelul tău"
     ],
     "dont": [
@@ -165,7 +165,7 @@
     "titre": "önce",
     "do": [
      "belli saat\nve yer",
-     "atala gibi\nkoç uygulaması",
+     "calyra\nuygulaması",
      "seviyene uygun\nbir arkadaş"
     ],
     "dont": [
@@ -177,7 +177,7 @@
     "titre": "πριν",
     "do": [
      "σταθερή ώρα\nκαι σημείο",
-     "εφαρμογή coach\nσαν το atala",
+     "η εφαρμογή\ncalyra",
      "φίλη στο\nεπίπεδό σου"
     ],
     "dont": [

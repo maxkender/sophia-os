@@ -20,7 +20,7 @@
   "titre": "Run Boy Run - Instrumental",
   "url": "https://www.tiktok.com/music/run-boy-run-instrumental-6929219807355078657"
  },
- "notes": "Full test (accroche jamais faite chez nous), au format de leur tube (@hannah.run5, 279 k), style `objets`. Objet neuf : cone ; couverture : coureuse-longue. Logo d'Atala au milieu des « Do » de la slide 2 (l'allure : le coach dit quand ralentir et accélérer) : « pacing from an app like atala » / « appli coach comme atala ». Légende du logo selon placement_atala (vignettes très courtes : voix NEUTRE, Atala toujours avec « app »/« appli », jamais « AI »). Aucune page d'appli.",
+ "notes": "Full test (accroche jamais faite chez nous), au format de leur tube (@hannah.run5, 279 k), style `objets`. Objet neuf : cone ; couverture : coureuse-longue. Logo d'Atala au milieu des « Do » de la slide 2 (l'allure : le coach dit quand ralentir et accélérer) : « pacing from an app like atala » / « appli coach comme atala ». Légende du logo selon placement_atala (vignettes très courtes : voix NEUTRE, Atala toujours avec « app »/« appli », jamais « AI »). Aucune page d'appli. — 01/12 : le podz sert Calyra (demande d'Adrien via le chef des podz) : le logo d'Atala et sa légende sont remplacés par le logo de Calyra et « l'appli Calyra » ; rien d'autre ne change.",
  "slides": [
   {
    "type": "couverture",
@@ -36,7 +36,7 @@
    "type": "dodont",
    "do": [
     "images/objets/banane.png",
-    "atala",
+    "calyra",
     "images/objets/chaussures.png"
    ],
    "dont": [
@@ -47,7 +47,7 @@
     "titre": "before",
     "do": [
      "a banana",
-     "pacing from an\napp like atala",
+     "log meals in\nthe calyra app",
      "15 min of\neasy warm-up"
     ],
     "dont": [
@@ -59,7 +59,7 @@
     "titre": "avant",
     "do": [
      "une banane",
-     "appli coach\ncomme atala",
+     "tes repas dans\nl’appli calyra",
      "échauffe-toi\n15 min"
     ],
     "dont": [

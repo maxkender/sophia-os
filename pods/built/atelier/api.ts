@@ -5,8 +5,13 @@
 export const POD = "originaux_atala_built";
 /** Le compte modèle : @built.not.born61 (self-improvement pour hommes, « Stop waiting. Start building. »), ses listes de conseils en slides blanches. */
 export const COMPTES_SOURCE = ["built.not.born61"] as const;
-/** L'appli servie : Atala (coach de course par IA), id du catalogue de l'OS. */
-export const APPLICATION = { slug: "atala", id: "00000000-0000-4000-8000-000000000004", nom: "Atala" } as const;
+/** L'appli servie : Calyra (compteur de calories par photo) depuis le 01/12 (0899, ordre d'Adrien ; Atala avant), id du catalogue de l'OS. */
+export const APPLICATION = { slug: "calyra", id: "00000000-0000-4000-8000-000000000006", nom: "Calyra" } as const;
+/**
+ * L'id déposé à l'OS : `bn-001-c` pour les posts refaits avec Calyra (01/12) ;
+ * les posts Atala gardent `bn-001`, déjà en ligne.
+ */
+export const idDepot = (id: string) => `${id}-c`;
 /**
  * Les langues livrées : l'anglais, celle du compte modèle (19/11), puis hu, it, de, el, ro, tr, es-419, pl et sr (ordre d'Adrien du 24/11 ; serbe en alphabet latin, grec avec Manrope en repli pour les titres). Cette liste est déclarée à l'OS à chaque `npm run boite` (0654) et
  * remplace `pods.langues` : l'attribution des comptes la lit.

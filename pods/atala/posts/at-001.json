@@ -19,7 +19,7 @@
   "titre": "Run Boy Run - Instrumental",
   "url": "https://www.tiktok.com/music/run-boy-run-instrumental-6929219807355078657"
  },
- "notes": "Preuve : « first 5k / do and don’ts » de @katrina.run (191 k vues, 27/10), même gabarit, sujet voisin (le premier 10 km), nos objets à nous. Style `objets` (celui de @hannah.run5, 279 k). Objets et coureuse : Seedream détourés par BiRefNet (images/objets). Logo d'Atala : vignette du milieu des « Do » de la slide 2 (« an atala plan » / « un plan atala »). Aucune page d'appli à la fin. Légende du logo réécrite le 20/11 selon le prompt placement_atala (Atala toujours avec « app »/« appli », jamais seule, jamais « AI »).",
+ "notes": "Preuve : « first 5k / do and don’ts » de @katrina.run (191 k vues, 27/10), même gabarit, sujet voisin (le premier 10 km), nos objets à nous. Style `objets` (celui de @hannah.run5, 279 k). Objets et coureuse : Seedream détourés par BiRefNet (images/objets). Logo d'Atala : vignette du milieu des « Do » de la slide 2 (« an atala plan » / « un plan atala »). Aucune page d'appli à la fin. Légende du logo réécrite le 20/11 selon le prompt placement_atala (Atala toujours avec « app »/« appli », jamais seule, jamais « AI »). — 01/12 : le podz sert Calyra (demande d'Adrien via le chef des podz) : le logo d'Atala et sa légende sont remplacés par le logo de Calyra et « l'appli Calyra » ; rien d'autre ne change.",
  "slides": [
   {
    "type": "couverture",
@@ -35,7 +35,7 @@
    "type": "dodont",
    "do": [
     "images/objets/chaussures.png",
-    "atala",
+    "calyra",
     "images/objets/rouleau.png"
    ],
    "dont": [
@@ -46,7 +46,7 @@
     "titre": "the weeks before",
     "do": [
      "shoes you’ve broken in",
-     "a plan from an\napp like atala",
+     "log meals in\nthe calyra app",
      "a foam roller"
     ],
     "dont": [
@@ -58,7 +58,7 @@
     "titre": "les semaines avant",
     "do": [
      "des baskets déjà rodées",
-     "appli de coach\ncomme atala",
+     "tes repas dans\nl’appli calyra",
      "un rouleau de massage"
     ],
     "dont": [

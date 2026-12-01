@@ -29,10 +29,10 @@
   "titre": "original sound",
   "url": "https://www.tiktok.com/music/original-sound-7695559841083427592"
  },
- "notes": "Full test (pas de post source) : « 10/10 weekend hobbies that actually work if you have adhd », une accroche jamais faite chez nous, au format « 10/10 … if you have adhd » de @traceygreen589 (sa famille à 705 k, 532 k, 169 k). Slide Atala sur une photo de course de la banque (3955cda1), slide Artura sur un tableau ou un musée de la banque (065c5865), cta A pour les deux. Les autres loisirs en Seedream.",
+ "notes": "Full test (pas de post source) : « 10/10 weekend hobbies that actually work if you have adhd », une accroche jamais faite chez nous, au format « 10/10 … if you have adhd » de @traceygreen589 (sa famille à 705 k, 532 k, 169 k). Slide Atala sur une photo de course de la banque (3955cda1), slide Artura sur un tableau ou un musée de la banque (065c5865), cta A pour les deux. Les autres loisirs en Seedream. · 01/12 : la slide Atala devient une slide Calyra (« a healthier brunch », angle « manger plus sain, comprendre son assiette » d'Adrien, photo de repas de la banque, sans logo ni « pro tip »).",
  "banque": {
-  "images/banque/c-club.jpg": "3955cda1-90eb-458e-baae-1fc4ff4a1dfa",
-  "images/banque/a-couloir.jpg": "065c5865-a1f1-46bb-b75b-d49000c4c8c3"
+  "images/banque/a-couloir.jpg": "065c5865-a1f1-46bb-b75b-d49000c4c8c3",
+  "images/banque/repas-011.jpg": "09128ee5-cafa-443a-96ff-e01cc87084c4"
  },
  "slides": [
   {
@@ -167,100 +167,136 @@
    }
   },
   {
-   "type": "atala",
-   "photo": "images/banque/c-club.jpg",
+   "type": "calyra",
+   "photo": "images/banque/repas-011.jpg",
    "cadrage": {
-    "y": 0.55
+    "y": 0.5
    },
    "en": {
-    "nom": "a running club",
-    "accroche": "people _waiting for you_ makes you _show up_",
+    "nom": "a healthier brunch",
+    "accroche": "brunch that _keeps you_ going",
     "colonne": [
-     "running with a group gives your week structure, and a shared goal keeps a busy brain _accountable_",
-     "_pro tip_: i use atala, an ai running coach that plans my week around my goal"
+     "eggs, fruit and whole grains give the weekend a start without the sugar crash at 2pm",
+     "i snapped my brunch with the calyra app and swapped the pastry for eggs"
     ],
-    "chute": "most clubs have a free saturday run"
-   },
-   "bg": {
-    "nom": "клуб по бягане",
-    "accroche": "хора, които _те чакат_, те карат _да дойдеш_",
-    "colonne": [
-     "бягането в група дава структура на седмицата, а общата цел те държи _ангажирана_",
-     "_съвет_: ползвам atala, ai треньор по бягане, който планира седмицата ми около целта ми"
-    ],
-    "chute": "много клубове имат безплатно бягане в събота"
+    "chute": "eggs, toast, fruit, and coffee in a real mug"
    },
    "de": {
-    "nom": "ein lauftreff",
-    "accroche": "leute, die _auf dich warten_, bringen dich _hin_",
+    "nom": "ein gesünderer brunch",
+    "accroche": "brunch, der _dich trägt_",
     "colonne": [
-     "in der gruppe laufen gibt der woche struktur, und ein gemeinsames ziel hält dich _dran_",
-     "_pro tipp_: ich nutze atala, einen ki-laufcoach, der meine woche um mein ziel herum plant"
+     "eier, obst und vollkorn geben dem wochenende einen start ohne zuckertief um 14 uhr",
+     "ich habe meinen brunch mit der calyra-app fotografiert und das gebäck gegen eier getauscht"
     ],
-    "chute": "viele lauftreffs laufen samstags gratis"
+    "chute": "eier, toast, obst und kaffee in einer echten tasse"
    },
-   "el": {
-    "nom": "ομάδα τρεξίματος",
-    "accroche": "όταν κάποιοι _σε περιμένουν_, _έρχεσαι_",
+   "bg": {
+    "nom": "по-здравословен брънч",
+    "accroche": "брънч, който _те държи_",
     "colonne": [
-     "το τρέξιμο σε ομάδα δίνει δομή, και ο κοινός στόχος κρατά το μυαλό _συγκεντρωμένο_",
-     "_μικρό tip_: χρησιμοποιώ το atala, έναν ai προπονητή τρεξίματος που οργανώνει την εβδομάδα μου γύρω από τον στόχο μου"
+     "яйца, плодове и пълнозърнести дават старт на уикенда без захарния срив следобед",
+     "снимах брънча си с приложението calyra и смених тестената закуска с яйца"
     ],
-    "chute": "πολλές ομάδες έχουν δωρεάν τρέξιμο το σάββατο"
+    "chute": "яйца, препечен хляб, плод и кафе в истинска чаша"
    },
-   "es-419": {
-    "nom": "un club de running",
-    "accroche": "si alguien _te espera_, _llegas_",
+   "ro": {
+    "nom": "un brunch mai sănătos",
+    "accroche": "un brunch care _te ține_",
     "colonne": [
-     "correr en grupo le da estructura a tu semana, y una meta compartida mantiene a un cerebro lleno _enfocado_",
-     "_tip extra_: uso atala, un coach de running con ia que planea mi semana según mi meta"
+     "ouăle, fructele și cerealele integrale dau weekendului un start fără căderea de zahăr de după-amiază",
+     "mi-am fotografiat brunchul cu aplicația calyra și am schimbat patiseria pe ouă"
     ],
-    "chute": "muchos clubes tienen una carrera gratis el sábado"
-   },
-   "fr": {
-    "nom": "un club de course",
-    "accroche": "des gens _t'attendent_, alors tu _viens_",
-    "colonne": [
-     "courir en groupe structure ta semaine, et un objectif commun garde un cerveau chargé _sur les rails_",
-     "_petite astuce_: j'utilise atala, un coach de course par ia qui planifie ma semaine selon mon objectif"
-    ],
-    "chute": "beaucoup de clubs font une sortie gratuite le samedi"
+    "chute": "ouă, pâine prăjită, fructe și cafea într-o cană adevărată"
    },
    "hu": {
-    "nom": "futóklub",
-    "accroche": "ha _várnak rád_, _elmész_",
+    "nom": "egészségesebb brunch",
+    "accroche": "brunch, ami _kitart_",
     "colonne": [
-     "a csoportos futás keretet ad a hetednek, a közös cél pedig _számon tartja_ a zsúfolt agyat",
-     "_pro tip_: az atala appot használom, egy ai futóedzőt, ami a célomhoz igazítja a hetemet"
+     "a tojás, a gyümölcs és a teljes kiőrlés cukorcsúcs nélkül indítja a hétvégét",
+     "a calyra alkalmazással lefotóztam a brunchom, és a péksüti helyett tojást eszem"
     ],
-    "chute": "a legtöbb klubnak van ingyenes szombati futása"
-   },
-   "it": {
-    "nom": "un gruppo di corsa",
-    "accroche": "se qualcuno _ti aspetta_, ti _presenti_",
-    "colonne": [
-     "correre in gruppo dà struttura alla settimana, e un obiettivo comune tiene un cervello pieno _sul pezzo_",
-     "_piccolo consiglio_: uso atala, un coach di corsa con l'ia che organizza la mia settimana intorno al mio obiettivo"
-    ],
-    "chute": "molti gruppi hanno un'uscita gratis il sabato"
-   },
-   "pt-BR": {
-    "nom": "um grupo de corrida",
-    "accroche": "gente _te esperando_ faz você _aparecer_",
-    "colonne": [
-     "correr em grupo dá estrutura à semana, e uma meta em comum mantém o cérebro _no compromisso_",
-     "_dica_: eu uso o atala, um coach de corrida com ia que planeja minha semana em torno do meu objetivo"
-    ],
-    "chute": "muitos grupos têm corrida grátis no sábado"
+    "chute": "tojás, pirítós, gyümölcs és kávé igazi bögrében"
    },
    "sr": {
-    "nom": "klub trčanja",
-    "accroche": "kad te _neko čeka_, _dođeš_",
+    "nom": "zdraviji branč",
+    "accroche": "branč koji _drži dugo_",
     "colonne": [
-     "trčanje u grupi daje nedelji strukturu, a zajednički cilj drži prenatrpan mozak _odgovornim_",
-     "_pro tip_: koristim aplikaciju atala, ai trenera za trčanje koji mi planira nedelju prema cilju"
+     "jaja, voće i integralne žitarice započnu vikend bez pada šećera u dva",
+     "slikala sam branč aplikacijom calyra i zamenila pecivo jajima"
     ],
-    "chute": "većina klubova ima besplatno subotnje trčanje"
+    "chute": "jaja, tost, voće i kafa u pravoj šolji"
+   },
+   "pt-BR": {
+    "nom": "um brunch mais saudável",
+    "accroche": "brunch que _segura_ o dia",
+    "colonne": [
+     "ovos, fruta e integrais começam o fim de semana sem a queda de açúcar das duas da tarde",
+     "fotografei meu brunch com o app calyra e troquei o doce por ovos"
+    ],
+    "chute": "ovos, torrada, fruta e café numa caneca de verdade"
+   },
+   "fr": {
+    "nom": "un brunch plus sain",
+    "accroche": "un brunch _qui tient_ la route",
+    "colonne": [
+     "œufs, fruits et céréales complètes lancent le week-end sans le coup de barre sucré de 14 h",
+     "j'ai pris mon brunch en photo avec l'appli calyra et j'ai remplacé la viennoiserie par des œufs"
+    ],
+    "chute": "œufs, pain, fruits et un vrai café"
+   },
+   "it": {
+    "nom": "un brunch più sano",
+    "accroche": "un brunch _che ti_ tiene in piedi",
+    "colonne": [
+     "uova, frutta e cereali integrali avviano il weekend senza il crollo di zuccheri delle 14",
+     "ho fotografato il brunch con l'app calyra e ho cambiato il cornetto con le uova"
+    ],
+    "chute": "uova, pane, frutta e caffè in una tazza vera"
+   },
+   "es-419": {
+    "nom": "un brunch más sano",
+    "accroche": "un brunch _que te_ sostiene",
+    "colonne": [
+     "huevos, fruta y granos integrales arrancan el fin de semana sin el bajón de azúcar de las 2",
+     "fotografié mi brunch con la app calyra y cambié el pan dulce por huevos"
+    ],
+    "chute": "huevos, pan, fruta y café en una taza de verdad"
+   },
+   "el": {
+    "nom": "ένα πιο υγιεινό brunch",
+    "accroche": "brunch _που σε_ κρατάει",
+    "colonne": [
+     "αυγά, φρούτα και δημητριακά ολικής ξεκινούν το σαββατοκύριακο χωρίς την πτώση ζάχαρης στις 2",
+     "φωτογράφισα το brunch με την εφαρμογή calyra και άλλαξα το γλυκό με αυγά"
+    ],
+    "chute": "αυγά, ψωμί, φρούτα και καφές σε κανονική κούπα"
+   },
+   "tr": {
+    "nom": "daha sağlıklı bir brunch",
+    "accroche": "seni _ayakta tutan_ brunch",
+    "colonne": [
+     "yumurta, meyve ve tam tahıl, saat ikideki şeker düşüşü olmadan hafta sonuna başlatır",
+     "brunch'ımı calyra uygulamasıyla çektim ve hamur işini yumurtayla değiştirdim"
+    ],
+    "chute": "yumurta, ekmek, meyve ve gerçek bir fincanda kahve"
+   },
+   "lv": {
+    "nom": "veselīgāks brančs",
+    "accroche": "brančs, kas _notur tevi_",
+    "colonne": [
+     "olas, augļi un pilngraudi dod nedēļas nogalei sākumu bez cukura krituma pēcpusdienā",
+     "nofotografēju branču ar lietotni calyra un nomainīju smalkmaizīti pret olām"
+    ],
+    "chute": "olas, grauzdiņš, augļi un kafija īstā krūzē"
+   },
+   "cs": {
+    "nom": "zdravější brunch",
+    "accroche": "brunch, který _tě udrží_",
+    "colonne": [
+     "vejce, ovoce a celozrnné pečivo nastartují víkend bez cukrového propadu ve dvě odpoledne",
+     "vyfotila jsem brunch v aplikaci calyra a vyměnila sladké pečivo za vejce"
+    ],
+    "chute": "vejce, toast, ovoce a káva v pořádném hrnku"
    }
   },
   {

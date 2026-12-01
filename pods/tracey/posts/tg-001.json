@@ -34,10 +34,10 @@
   "titre": "original sound",
   "url": "https://www.tiktok.com/music/original-sound-7695559841083427592"
  },
- "notes": "Preuve : « 10/10 hobbies that actually work if you have adhd » de @traceygreen589 (704,7 k vues, 11/11), même gabarit (couverture à l'IRM et « (neuroscience backed) », un loisir par slide : nom, accroche aux mots soulignés, photo à gauche, colonne, chute). Loisirs à nous (les siens : escrime, natation, surf, instrument, cuisine). Deux slides d'appli (demande d'Adrien du 24/11, podz multi-applis) : 3 « running », le logo d'Atala sur une coureuse de la banque (clean_girl_run, 1bf65860), cta A « i use atala, an ai running coach that plans my week around my goal » ; 5 « learning to look at art », le logo d'Artura sur un tableau de la banque (smart_girl, 41d463bd), cta A « i use artura, one artwork a day with its story, zooming into the details you'd miss » (fiche App Store d'Artura, migration 0846). Sa pub (Brainmaxx) et ses phrases sur les médicaments ne viennent jamais chez nous. Images : IRM, tennis de table, pain et chorale en Seedream (images/photos).",
+ "notes": "Preuve : « 10/10 hobbies that actually work if you have adhd » de @traceygreen589 (704,7 k vues, 11/11), même gabarit (couverture à l'IRM et « (neuroscience backed) », un loisir par slide : nom, accroche aux mots soulignés, photo à gauche, colonne, chute). Loisirs à nous (les siens : escrime, natation, surf, instrument, cuisine). Deux slides d'appli (demande d'Adrien du 24/11, podz multi-applis) : 3 « running », le logo d'Atala sur une coureuse de la banque (clean_girl_run, 1bf65860), cta A « i use atala, an ai running coach that plans my week around my goal » ; 5 « learning to look at art », le logo d'Artura sur un tableau de la banque (smart_girl, 41d463bd), cta A « i use artura, one artwork a day with its story, zooming into the details you'd miss » (fiche App Store d'Artura, migration 0846). Sa pub (Brainmaxx) et ses phrases sur les médicaments ne viennent jamais chez nous. Images : IRM, tennis de table, pain et chorale en Seedream (images/photos). · 01/12 : la slide Atala devient une slide Calyra (« eating healthier », angle « manger plus sain, comprendre son assiette et ses nutriments » demandé par Adrien, photo de repas de la banque, sans « pro tip » (Adrien : intégré dans le texte)).",
  "banque": {
-  "images/banque/course.jpg": "1bf65860-4ee5-4adb-a0df-6fa7f49fc28b",
-  "images/banque/tableau.jpg": "41d463bd-b6a4-4327-94a8-4141922850f5"
+  "images/banque/tableau.jpg": "41d463bd-b6a4-4327-94a8-4141922850f5",
+  "images/banque/repas-009.jpg": "0e528bec-c7d6-461d-97dc-2fc6b85b911b"
  },
  "slides": [
   {
@@ -169,100 +169,136 @@
    }
   },
   {
-   "type": "atala",
-   "photo": "images/banque/course.jpg",
+   "type": "calyra",
+   "photo": "images/banque/repas-009.jpg",
    "cadrage": {
-    "y": 0.62
+    "y": 0.5
    },
    "en": {
-    "nom": "running",
-    "accroche": "the one hobby you can _start tonight_ with no gear",
+    "nom": "eating healthier",
+    "accroche": "understand _what's on_ your plate",
     "colonne": [
-     "steady cardio gives a restless brain somewhere to put the energy, and a goal like a first 5k gives it a _finish line_",
-     "_pro tip_: i use atala, an ai running coach that plans my week around my goal"
+     "a brain that hates vague goals does better with clear ones: more protein, more color, fewer empty calories",
+     "what made it click for me was snapping my plates with the calyra app and seeing the nutrients"
     ],
-    "chute": "20 minutes, 3 times a week, before anything with a screen"
-   },
-   "fr": {
-    "nom": "la course à pied",
-    "accroche": "le seul loisir à _commencer ce soir_ sans matériel",
-    "colonne": [
-     "le cardio donne à un cerveau agité un endroit où mettre son énergie, et un objectif comme un premier 5 km lui donne une _ligne d'arrivée_",
-     "_petite astuce_: j'utilise atala, un coach de course par ia qui planifie ma semaine selon mon objectif"
-    ],
-    "chute": "20 minutes, 3 fois par semaine, avant tout écran"
-   },
-   "hu": {
-    "nom": "futás",
-    "accroche": "az egyetlen hobbi, amit _ma este_ elkezdhetsz",
-    "colonne": [
-     "a kitartó kardió levezeti a nyugtalan energiát, egy első 5 km pedig _célvonalat_ ad neki",
-     "_pro tip_: az atala appot használom, egy ai futóedzőt, ami a célomhoz igazítja a hetemet"
-    ],
-    "chute": "20 perc, hetente 3-szor, minden képernyő előtt"
-   },
-   "it": {
-    "nom": "la corsa",
-    "accroche": "l'unico hobby che puoi _iniziare stasera_ senza attrezzatura",
-    "colonne": [
-     "il cardio dà a un cervello irrequieto un posto dove mettere l'energia, e un obiettivo come i primi 5 km gli dà un _traguardo_",
-     "_piccolo consiglio_: uso atala, un coach di corsa con l'ia che organizza la mia settimana intorno al mio obiettivo"
-    ],
-    "chute": "20 minuti, 3 volte a settimana, prima di qualsiasi schermo"
-   },
-   "sr": {
-    "nom": "trčanje",
-    "accroche": "jedini hobi koji možeš da počneš _večeras_",
-    "colonne": [
-     "ujednačen kardio daje nemirnom mozgu gde da istroši energiju, a prvih 5 km mu daje _ciljnu liniju_",
-     "_pro tip_: koristim aplikaciju atala, ai trenera za trčanje koji mi planira nedelju prema cilju"
-    ],
-    "chute": "20 minuta, 3 puta nedeljno, pre bilo kog ekrana"
-   },
-   "es-419": {
-    "nom": "correr",
-    "accroche": "el único hobby que puedes _empezar hoy_ sin equipo",
-    "colonne": [
-     "el cardio le da a un cerebro inquieto dónde poner la energía, y una meta como tus primeros 5 km le da una _meta final_",
-     "_tip extra_: uso atala, un coach de running con ia que planea mi semana según mi meta"
-    ],
-    "chute": "20 minutos, 3 veces por semana, antes de cualquier pantalla"
-   },
-   "el": {
-    "nom": "τρέξιμο",
-    "accroche": "το μόνο χόμπι που ξεκινάς _απόψε_ χωρίς εξοπλισμό",
-    "colonne": [
-     "το καρδιο δίνει στο ανήσυχο μυαλό διέξοδο, και τα πρώτα 5 χλμ του δίνουν _τερματισμό_",
-     "_μικρό tip_: χρησιμοποιώ το atala, έναν ai προπονητή τρεξίματος που οργανώνει την εβδομάδα μου γύρω από τον στόχο μου"
-    ],
-    "chute": "20 λεπτά, 3 φορές την εβδομάδα, πριν από κάθε οθόνη"
-   },
-   "bg": {
-    "nom": "бягане",
-    "accroche": "хобито, което можеш да _започнеш довечера_",
-    "colonne": [
-     "редовното кардио дава на неспокойния мозък къде да вложи енергията, а цел като първите 5 км му дава _финална линия_",
-     "_съвет_: ползвам atala, ai треньор по бягане, който планира седмицата ми около целта ми"
-    ],
-    "chute": "20 минути, 3 пъти седмично, преди всеки екран"
+    "chute": "start by adding one vegetable to every dinner"
    },
    "de": {
-    "nom": "laufen",
-    "accroche": "starte _heute abend_, ganz ohne ausrüstung",
+    "nom": "gesünder essen",
+    "accroche": "versteh, _was auf_ deinem teller ist",
     "colonne": [
-     "regelmäßiges cardio gibt einem unruhigen gehirn ein ventil für die energie, und ein ziel wie die ersten 5 km gibt ihm eine _ziellinie_",
-     "_pro tipp_: ich nutze atala, einen ki-laufcoach, der meine woche um mein ziel herum plant"
+     "ein gehirn, das vage ziele hasst, mag klare: mehr protein, mehr farbe, weniger leere kalorien",
+     "klick gemacht hat es, als ich meine teller mit der calyra-app fotografiert und die nährstoffe gesehen habe"
     ],
-    "chute": "20 minuten, 3-mal pro woche, vor jedem bildschirm"
+    "chute": "pack zu jedem abendessen ein gemüse dazu"
+   },
+   "bg": {
+    "nom": "да ядеш по-здравословно",
+    "accroche": "разбери _какво има_ в чинията ти",
+    "colonne": [
+     "мозък, който мрази неясни цели, се справя по-добре с ясни: повече протеин, повече цвят, по-малко празни калории",
+     "за мен всичко щракна, когато снимах чиниите си с приложението calyra и видях хранителните вещества"
+    ],
+    "chute": "добавяй по един зеленчук към всяка вечеря"
+   },
+   "ro": {
+    "nom": "să mănânci mai sănătos",
+    "accroche": "înțelege _ce ai_ în farfurie",
+    "colonne": [
+     "un creier care urăște obiectivele vagi se descurcă mai bine cu unele clare: mai multe proteine, mai multă culoare, mai puține calorii goale",
+     "pentru mine a făcut clic când mi-am fotografiat farfuriile cu aplicația calyra și am văzut nutrienții"
+    ],
+    "chute": "adaugă o legumă la fiecare cină"
+   },
+   "hu": {
+    "nom": "egészségesebb evés",
+    "accroche": "értsd, _mi van_ a tányérodon",
+    "colonne": [
+     "egy agy, ami utálja a homályos célokat, jobban megy tiszta célokkal: több fehérje, több szín",
+     "nekem az segített, hogy a calyra alkalmazással lefotóztam a tányéromat és láttam a tápanyagokat"
+    ],
+    "chute": "kezdd egy zöldséggel minden vacsoránál"
+   },
+   "sr": {
+    "nom": "zdravija ishrana",
+    "accroche": "shvati _šta je_ na tvom tanjiru",
+    "colonne": [
+     "mozak koji mrzi nejasne ciljeve bolje radi s jasnim: više proteina, više boja, manje praznih kalorija",
+     "meni je kliknulo kad sam slikala tanjir aplikacijom calyra i videla nutrijente"
+    ],
+    "chute": "počni s jednim povrćem uz svaku večeru"
    },
    "pt-BR": {
-    "nom": "corrida",
-    "accroche": "o único hobby que dá pra _começar hoje_ sem nada",
+    "nom": "comer mais saudável",
+    "accroche": "entenda _o que tem_ no seu prato",
     "colonne": [
-     "cardio constante dá a um cérebro inquieto onde gastar energia, e uma meta como os primeiros 5 km dá uma _linha de chegada_",
-     "_dica_: eu uso o atala, um coach de corrida com ia que planeja minha semana em torno do meu objetivo"
+     "um cérebro que odeia metas vagas vai melhor com metas claras: mais proteína, mais cor, menos calorias vazias",
+     "o que fez sentido pra mim foi fotografar o prato com o app calyra e ver os nutrientes"
     ],
-    "chute": "20 minutos, 3 vezes por semana, antes de qualquer tela"
+    "chute": "comece com um legume em todo jantar"
+   },
+   "fr": {
+    "nom": "manger plus sain",
+    "accroche": "comprendre _ce qu'il y a_ dans ton assiette",
+    "colonne": [
+     "un cerveau qui déteste les objectifs flous s'en sort mieux avec des clairs : plus de protéines, plus de couleurs, moins de calories vides",
+     "le déclic, c'est quand j'ai pris mes assiettes en photo avec l'appli calyra et vu les nutriments"
+    ],
+    "chute": "commence par un légume à chaque dîner"
+   },
+   "it": {
+    "nom": "mangiare più sano",
+    "accroche": "capire _cosa c'è_ nel tuo piatto",
+    "colonne": [
+     "un cervello che odia gli obiettivi vaghi va meglio con quelli chiari: più proteine, più colori, meno calorie vuote",
+     "la svolta è stata fotografare i miei piatti con l'app calyra e vedere i nutrienti"
+    ],
+    "chute": "inizia con una verdura a ogni cena"
+   },
+   "es-419": {
+    "nom": "comer más sano",
+    "accroche": "entiende _qué hay_ en tu plato",
+    "colonne": [
+     "un cerebro que odia las metas vagas funciona mejor con metas claras: más proteína, más color, menos calorías vacías",
+     "lo que me hizo clic fue fotografiar mis platos con la app calyra y ver los nutrientes"
+    ],
+    "chute": "empieza con una verdura en cada cena"
+   },
+   "el": {
+    "nom": "να τρως πιο υγιεινά",
+    "accroche": "κατάλαβε _τι έχει_ το πιάτο σου",
+    "colonne": [
+     "ένας εγκέφαλος που μισεί τους θολούς στόχους τα πάει καλύτερα με σαφείς: πιο πολλή πρωτεΐνη, πιο πολύ χρώμα, λιγότερες άδειες θερμίδες",
+     "το κλικ έγινε όταν φωτογράφισα τα πιάτα μου με την εφαρμογή calyra και είδα τα θρεπτικά"
+    ],
+    "chute": "ξεκίνα με ένα λαχανικό σε κάθε δείπνο"
+   },
+   "tr": {
+    "nom": "daha sağlıklı beslenmek",
+    "accroche": "tabağında _ne olduğunu_ anla",
+    "colonne": [
+     "belirsiz hedeflerden sıkılan bir beyin net hedeflerle daha iyi çalışır: daha çok protein, daha çok renk, daha az boş kalori",
+     "her şey, tabaklarımın fotoğrafını calyra uygulamasıyla çekip besinleri görünce oturdu"
+    ],
+    "chute": "her akşam yemeğine bir sebze ekleyerek başla"
+   },
+   "lv": {
+    "nom": "ēst veselīgāk",
+    "accroche": "saproti, _kas ir_ tavā šķīvī",
+    "colonne": [
+     "smadzenes, kas ienīst neskaidrus mērķus, labāk strādā ar skaidriem: vairāk olbaltumvielu, vairāk krāsu, mazāk tukšu kaloriju",
+     "man viss saslēdzās, kad fotografēju šķīvjus ar lietotni calyra un redzēju uzturvielas"
+    ],
+    "chute": "sāc ar vienu dārzeni katrās vakariņās"
+   },
+   "cs": {
+    "nom": "jíst zdravěji",
+    "accroche": "pochop, _co máš_ na talíři",
+    "colonne": [
+     "mozek, který nesnáší vágní cíle, funguje líp s jasnými: víc bílkovin, víc barev, míň prázdných kalorií",
+     "zlom přišel, když jsem fotila talíře v aplikaci calyra a viděla živiny"
+    ],
+    "chute": "začni jednou zeleninou ke každé večeři"
    }
   },
   {

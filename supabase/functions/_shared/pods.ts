@@ -989,8 +989,14 @@ const AUTRE_APPLI = new RegExp(
   })\b`,
   "i",
 );
-/** Les slides d'inspiration viennent du stockage de l'OS (`medias/brut/`), jamais d'un CDN qui expire. */
-export const REFERENCE_VALIDE = /^https:\/\/[a-z0-9]+\.supabase\.co\/storage\/v1\/object\/public\/medias\/brut\//;
+/**
+ * Les slides d'inspiration viennent du stockage de l'OS, jamais d'un CDN qui
+ * expire : `medias/brut/` (l'import), ou `medias/pods/<pod>/references/` (les
+ * slides d'origine qu'un podz de remakes en mode texte envoie lui-même par
+ * `upload_url`, podz 42 et 52, Adrien 01/12).
+ */
+export const REFERENCE_VALIDE =
+  /^https:\/\/[a-z0-9]+\.supabase\.co\/storage\/v1\/object\/public\/medias\/(brut\/|pods\/[a-z0-9_-]{3,60}\/references\/[a-z0-9_-]{3,60}\/\d{1,2}\.jpg$)/;
 
 /**
  * Contrôles d'un original AVANT tout accès base. `sophia` : le label du pod
@@ -1021,7 +1027,7 @@ export function verifierOriginal(
     else if (t.length > max) erreurs.push(`#${s.position} : ${t.length} caractères (max ${max})`);
     if (MOT_SOPHIA.test(t)) erreurs.push(`#${s.position} : le texte de base cite Sophia (mettre la version Sophia dans texte_sophia)`);
     if (AUTRE_APPLI.test(t)) erreurs.push(`#${s.position} : mention d'appli interdite`);
-    if (!REFERENCE_VALIDE.test(String(s.reference_url ?? ""))) erreurs.push(`#${s.position} : slide d'inspiration manquante (medias/brut/…)`);
+    if (!REFERENCE_VALIDE.test(String(s.reference_url ?? ""))) erreurs.push(`#${s.position} : slide d'inspiration manquante (medias/brut/… ou medias/pods/<pod>/references/…)`);
     const ts = String(s.texte_sophia ?? "").trim();
     if (ts) {
       if (Number(s.position) === 1) erreurs.push("#1 : la slide Sophia ne peut pas être la couverture");
@@ -1138,11 +1144,13 @@ export interface ItemVideo {
 
 /**
  * Fichiers qu'un pod peut envoyer au stockage (chemins relatifs à pods/<pod>/) :
- * le persona d'un compte, la réaction livrée d'un compte, et les entrées de
- * l'animation (la réaction source coupée, l'image de départ de chaque compte).
+ * le persona d'un compte, la réaction livrée d'un compte, les entrées de
+ * l'animation (la réaction source coupée, l'image de départ de chaque compte),
+ * et les slides d'origine d'un original (`references/<post>/<n>.jpg`, montrées
+ * au créateur pour placer le texte).
  */
 export const CHEMIN_POD =
-  /^(personas\/[0-9a-f-]{36}\.(jpg|png)|reactions\/[a-z0-9_-]{3,60}\/[0-9a-f-]{36}\.mp4|sources\/[a-z0-9_-]{3,60}\/(reaction\.mp4|[0-9a-f-]{36}\.(jpg|png)))$/i;
+  /^(personas\/[0-9a-f-]{36}\.(jpg|png)|reactions\/[a-z0-9_-]{3,60}\/[0-9a-f-]{36}\.mp4|sources\/[a-z0-9_-]{3,60}\/(reaction\.mp4|[0-9a-f-]{36}\.(jpg|png))|references\/[a-z0-9_-]{3,60}\/\d{1,2}\.jpg)$/i;
 
 export function verifierVideo(pod: string, items: Partial<ItemVideo>[] | null | undefined): string[] {
   const liste = items ?? [];

@@ -7,10 +7,24 @@
     "accroche": "New skill ideas that you might want to try"
   },
   "titre": {
-    "en": "new skill ideas u might want to try"
+    "en": "new skill ideas u might want to try",
+    "it": "idee di skill nuove che potresti voler provare",
+    "ro": "idei de skill-uri noi pe care să le încerci",
+    "de": "neue skill-ideen zum ausprobieren",
+    "hu": "új skillek, amiket szívesen kipróbálnál",
+    "sv": "nya skills du kanske vill testa",
+    "tr": "deneyebileceğin yeni beceri fikirleri",
+    "fr": "compétences que tu pourrais essayer"
   },
   "legendes": {
-    "en": "skills are the only thing u collect that nobody can take from u.\n\npractical ones, digital ones, skills that make u think better, creative ones and people skills.\n\nu don't need to master them. 30 days is enough to change how u see urself.\n\nsave this and pick one for this month.\n\n#skills #selfimprovement #learning #personaldevelopment #studytok"
+    "en": "skills are the only thing u collect that nobody can take from u.\n\npractical ones, digital ones, skills that make u think better, creative ones and people skills.\n\nu don't need to master them. 30 days is enough to change how u see urself.\n\nsave this and pick one for this month.\n\n#skills #selfimprovement #learning #personaldevelopment #studytok",
+    "it": "le skill sono l'unica cosa che collezioni e che nessuno può toglierti.\n\nquelle pratiche, quelle digitali, skill che ti fanno ragionare meglio, quelle creative e quelle con le persone.\n\nnon serve padroneggiarle. bastano 30 giorni per cambiare come ti vedi.\n\nsalvalo e scegline una per questo mese.\n\n#skills #selfimprovement #learning #personaldevelopment #studytok #crescitapersonale #imparaconte #perte",
+    "ro": "skill-urile sunt singurul lucru pe care îl colecționezi și pe care nu ți-l poate lua nimeni.\n\npractice, digitale, skill-uri care te ajută să gândești mai bine, creative și sociale.\n\nnu trebuie să le stăpânești perfect. 30 de zile sunt de ajuns ca să te vezi altfel.\n\nsalvează asta și alege unul pt luna asta.\n\n#studytok #learning #skilluri #dezvoltarepersonala #romania",
+    "de": "skills sind das einzige, was du sammelst und was dir niemand wegnehmen kann.\n\npraktische, digitale, skills, mit denen du besser denkst, kreative und soziale.\n\ndu musst sie nicht meistern. 30 tage reichen, um zu verändern, wie du dich selbst siehst.\n\nspeicher dir das und such dir einen für diesen monat aus.\n\n#studytok #learning #skills #selbstverbesserung #persönlichkeitsentwicklung",
+    "hu": "a skillek az egyetlen dolgok, amiket úgy gyűjtesz, hogy senki nem veheti el tőled.\n\ngyakorlatiak, digitálisak, skillek, amiktől jobban gondolkodsz, kreatívak és társasak.\n\nnem kell mesterré válnod bennük. 30 nap elég ahhoz, hogy máshogy lásd magad.\n\nmentsd el, és válassz egyet erre a hónapra.\n\n#skillek #önfejlesztés #magyartiktok #studytok #learning",
+    "sv": "skills är det enda du samlar på som ingen kan ta ifrån dig.\n\npraktiska, digitala, skills som får dig att tänka bättre, kreativa och sociala.\n\ndu behöver inte bemästra dem. 30 dagar räcker för att ändra hur du ser på dig själv.\n\nspara det här och välj en för den här månaden.\n\n#skills #självutveckling #learning #studytok #fördig",
+    "tr": "beceriler, biriktirdiğin ve kimsenin senden alamayacağı tek şey.\n\npratik olanlar, dijital olanlar, daha iyi düşünmeni sağlayanlar, yaratıcı olanlar ve sosyal beceriler.\n\nustalaşman gerekmiyor. kendine bakışını değiştirmek için 30 gün yeter.\n\nbunu kaydet ve bu ay için birini seç.\n\n#studytok #learning #beceri #kendinigeliştir #keşfet",
+    "fr": "les compétences, c'est la seule chose que tu collectionnes et que personne peut te prendre.\n\ndes pratiques, des numériques, des compétences pour mieux réfléchir, des créatives et des relationnelles.\n\npas besoin de les maîtriser. 30 jours suffisent pour changer ta façon de te voir.\n\nenregistre ça et choisis-en une pour ce mois-ci.\n\n#competences #developpementpersonnel #apprendresurtiktok #studytok #learning"
   },
   "musique": {
     "titre": "Early Under New Beginnings",
@@ -42,6 +56,34 @@
       "en": {
         "titre": "new skill ideas that\nu might want to try",
         "sous_titre": "pick one and give it 30 days"
+      },
+      "it": {
+        "titre": "idee di skill nuove\nche potresti provare",
+        "sous_titre": "scegline una e dalle 30 giorni"
+      },
+      "ro": {
+        "titre": "idei de skill-uri noi\npe care să le încerci",
+        "sous_titre": "alege unul și dă-i 30 de zile"
+      },
+      "de": {
+        "titre": "neue skill-ideen zum\nausprobieren",
+        "sous_titre": "nimm einen, gib ihm 30 tage"
+      },
+      "hu": {
+        "titre": "új skillek, amiket\nszívesen kipróbálnál",
+        "sous_titre": "válassz egyet, és adj neki 30 napot"
+      },
+      "sv": {
+        "titre": "nya skills du kanske\nvill testa",
+        "sous_titre": "välj en och ge den 30 dagar"
+      },
+      "tr": {
+        "titre": "deneyebileceğin\nyeni beceri fikirleri",
+        "sous_titre": "birini seç, ona 30 gün ver"
+      },
+      "fr": {
+        "titre": "compétences que tu\npourrais essayer",
+        "sous_titre": "choisis-en une et donne-lui 30 jours"
       }
     },
     {
@@ -62,6 +104,125 @@
           "Fixing a Bike",
           "Sewing a Button"
         ]
+      },
+      "it": {
+        "titre": "Skill pratiche",
+        "sujets": [
+          "Cucinare senza ricetta",
+          "Il primo soccorso",
+          "Cambiare una gomma",
+          "Gestire un budget",
+          "Le piccole riparazioni in casa",
+          "Usare bene il coltello",
+          "Leggere una cartina",
+          "Stirare una camicia",
+          "Fare i nodi",
+          "Il giardinaggio",
+          "Riparare la bici",
+          "Attaccare un bottone"
+        ]
+      },
+      "ro": {
+        "titre": "Skill-uri practice",
+        "sujets": [
+          "Să gătești fără rețetă",
+          "Primul ajutor de bază",
+          "Schimbatul unei roți",
+          "Bugetul",
+          "Reparațiile simple prin casă",
+          "Tehnica cuțitului",
+          "Cititul unei hărți",
+          "Călcatul unei cămăși",
+          "Nodurile",
+          "Grădinăritul",
+          "Reparatul bicicletei",
+          "Cusutul unui nasture"
+        ]
+      },
+      "de": {
+        "titre": "Praktische Skills",
+        "sujets": [
+          "Kochen ohne Rezept",
+          "Erste Hilfe",
+          "Einen Reifen wechseln",
+          "Ein Budget planen",
+          "Kleine Reparaturen zu Hause",
+          "Schneidetechniken",
+          "Karten lesen",
+          "Ein Hemd bügeln",
+          "Knoten binden",
+          "Gärtnern",
+          "Ein Fahrrad reparieren",
+          "Einen Knopf annähen"
+        ]
+      },
+      "hu": {
+        "titre": "Gyakorlati skillek",
+        "sujets": [
+          "Főzés recept nélkül",
+          "Elsősegély-alapok",
+          "Kerékcsere",
+          "Költségvetés készítése",
+          "Alap házi javítások",
+          "Késtechnika",
+          "Térképolvasás",
+          "Ingvasalás",
+          "Csomókötés",
+          "Kertészkedés",
+          "Bicikliszerelés",
+          "Gombfelvarrás"
+        ]
+      },
+      "sv": {
+        "titre": "Praktiska färdigheter",
+        "sujets": [
+          "Laga mat utan recept",
+          "Första hjälpen",
+          "Byta däck",
+          "Budgetering",
+          "Enkla reparationer hemma",
+          "Knivteknik",
+          "Läsa karta",
+          "Stryka en skjorta",
+          "Knyta knopar",
+          "Trädgårdsodling",
+          "Laga cykeln",
+          "Sy i en knapp"
+        ]
+      },
+      "tr": {
+        "titre": "Pratik beceriler",
+        "sujets": [
+          "Tarifsiz yemek yapmak",
+          "Temel ilk yardım",
+          "Lastik değiştirmek",
+          "Bütçe yapmak",
+          "Basit ev tamirleri",
+          "Bıçak kullanma teknikleri",
+          "Harita okumak",
+          "Gömlek ütülemek",
+          "Düğüm atmak",
+          "Bahçecilik",
+          "Bisiklet tamiri",
+          "Düğme dikmek"
+        ]
+      },
+      "fr": {
+        "titre": "Compétences pratiques",
+        "sujets": [
+          "Cuisiner sans recette",
+          "Premiers secours",
+          "Changer une roue",
+          "Faire un budget",
+          "Petites réparations à la maison",
+          "Techniques de couteau",
+          "Lire une carte",
+          "Repasser une chemise",
+          "Faire des nœuds",
+          "Jardinage",
+          "Réparer un vélo",
+          "Coudre un bouton"
+        ]
       }
     },
     {
@@ -81,6 +242,118 @@
           "Making Good Slides",
           "Spotting Fake News"
         ]
+      },
+      "it": {
+        "titre": "Skill digitali",
+        "sujets": [
+          "Scrivere a dieci dita",
+          "I fogli di calcolo",
+          "Il fotoritocco",
+          "Il montaggio video",
+          "Le basi della programmazione",
+          "Le scorciatoie da tastiera",
+          "Creare un sito web",
+          "La sicurezza delle password",
+          "La grafica",
+          "Fare slide fatte bene",
+          "Riconoscere le fake news"
+        ]
+      },
+      "ro": {
+        "titre": "Skill-uri digitale",
+        "sujets": [
+          "Tastatul rapid",
+          "Foile de calcul",
+          "Editarea foto",
+          "Editarea video",
+          "Programarea de bază",
+          "Scurtăturile de tastatură",
+          "Construirea unui site",
+          "Siguranța parolelor",
+          "Designul grafic",
+          "Prezentările bune",
+          "Cum recunoști știrile false"
+        ]
+      },
+      "de": {
+        "titre": "Digitale Skills",
+        "sujets": [
+          "Zehnfingersystem",
+          "Tabellenkalkulation",
+          "Bildbearbeitung",
+          "Videoschnitt",
+          "Programmier-Grundlagen",
+          "Tastenkürzel",
+          "Eine Website bauen",
+          "Sichere Passwörter",
+          "Grafikdesign",
+          "Gute Präsentationen bauen",
+          "Fake News erkennen"
+        ]
+      },
+      "hu": {
+        "titre": "Digitális skillek",
+        "sujets": [
+          "Tízujjas gépírás",
+          "Táblázatkezelés",
+          "Fotószerkesztés",
+          "Videóvágás",
+          "Programozási alapok",
+          "Billentyűparancsok",
+          "Weboldalkészítés",
+          "Jelszóbiztonság",
+          "Grafikai tervezés",
+          "Jó prezentációk készítése",
+          "Álhírek felismerése"
+        ]
+      },
+      "sv": {
+        "titre": "Digitala färdigheter",
+        "sujets": [
+          "Blindskrivning",
+          "Kalkylark",
+          "Bildredigering",
+          "Videoredigering",
+          "Grundläggande programmering",
+          "Kortkommandon",
+          "Bygga en hemsida",
+          "Lösenordssäkerhet",
+          "Grafisk design",
+          "Göra bra presentationer",
+          "Känna igen falska nyheter"
+        ]
+      },
+      "tr": {
+        "titre": "Dijital beceriler",
+        "sujets": [
+          "10 parmak klavye",
+          "E-tablolar",
+          "Fotoğraf düzenleme",
+          "Video kurgusu",
+          "Temel kodlama",
+          "Klavye kısayolları",
+          "Web sitesi kurmak",
+          "Şifre güvenliği",
+          "Grafik tasarım",
+          "İyi sunum hazırlamak",
+          "Sahte haberleri fark etmek"
+        ]
+      },
+      "fr": {
+        "titre": "Compétences numériques",
+        "sujets": [
+          "Taper sans regarder",
+          "Tableurs",
+          "Retouche photo",
+          "Montage vidéo",
+          "Bases du code",
+          "Raccourcis clavier",
+          "Créer un site web",
+          "Sécurité des mots de passe",
+          "Graphisme",
+          "Faire de bonnes slides",
+          "Repérer les fake news"
+        ]
       }
     },
     {
@@ -90,6 +363,55 @@
         "paragraphes": [
           "the skill i actually kept: every night i do one short lesson on Sophia. history, philosophy, science, geopolitics, literature, economics.",
           "they're written by actual professors, with a little quiz after. it's the easiest one on this list to start tonight."
+        ]
+      },
+      "it": {
+        "titre": "una lezione ogni sera",
+        "paragraphes": [
+          "la skill che ho davvero mantenuto: ogni sera faccio una lezione breve su Sophia. storia, filosofia, scienze, geopolitica, letteratura, economia.",
+          "sono scritte da veri professori, con un piccolo quiz alla fine. è la più facile di questa lista da iniziare stasera."
+        ]
+      },
+      "ro": {
+        "titre": "o lecție pe seară",
+        "paragraphes": [
+          "skill-ul pe care chiar l-am păstrat: în fiecare seară fac o lecție scurtă pe Sophia. istorie, filozofie, științe, geopolitică, literatură, economie.",
+          "sunt scrise de profesori adevărați, cu un mic quiz la final. e cel mai ușor de început diseară de pe lista asta."
+        ]
+      },
+      "de": {
+        "titre": "eine lektion pro abend",
+        "paragraphes": [
+          "der skill, bei dem ich wirklich geblieben bin: jeden abend mache ich eine kurze lektion bei Sophia. geschichte, philosophie, wissenschaft, geopolitik, literatur, wirtschaft.",
+          "sie sind von echten professoren geschrieben, mit einem kleinen quiz danach. mit keinem auf dieser liste fängst du heute abend leichter an."
+        ]
+      },
+      "hu": {
+        "titre": "esténként egy lecke",
+        "paragraphes": [
+          "a skill, amit tényleg megtartottam: minden este csinálok egy rövid leckét a Sophia appban. történelem, filozófia, tudomány, geopolitika, irodalom, közgazdaságtan.",
+          "igazi professzorok írják, és utána van egy kis kvíz. ezen a listán ezt a legkönnyebb elkezdeni, akár már ma este."
+        ]
+      },
+      "sv": {
+        "titre": "en lektion varje kväll",
+        "paragraphes": [
+          "den skill jag faktiskt höll fast vid: varje kväll gör jag en kort lektion på Sophia. historia, filosofi, naturvetenskap, geopolitik, litteratur, ekonomi.",
+          "de är skrivna av riktiga professorer, med ett litet quiz efteråt. det är den lättaste på listan att börja med i kväll."
+        ]
+      },
+      "tr": {
+        "titre": "her gece bir ders",
+        "paragraphes": [
+          "gerçekten devam ettirdiğim beceri: her gece Sophia'da kısa bir ders yapıyorum. tarih, felsefe, bilim, jeopolitik, edebiyat, ekonomi.",
+          "dersleri gerçek profesörler yazıyor, sonunda da küçük bir quiz var. bu listede bu gece başlaması en kolay olan bu."
+        ]
+      },
+      "fr": {
+        "titre": "une leçon par soir",
+        "paragraphes": [
+          "la compétence que j'ai vraiment gardée: chaque soir je fais une courte leçon sur Sophia. histoire, philosophie, sciences, géopolitique, littérature, économie.",
+          "elles sont écrites par de vrais profs, avec un petit quiz après. c'est la plus facile de la liste à commencer ce soir."
         ]
       }
     },
@@ -109,6 +431,118 @@
           "Spotting Logical Fallacies",
           "Asking Better Questions",
           "Learning How to Learn"
+        ]
+      },
+      "it": {
+        "titre": "Skill per pensare",
+        "sujets": [
+          "Il pensiero critico",
+          "La lettura veloce",
+          "Prendere appunti",
+          "Il calcolo mentale",
+          "Le tecniche di memoria",
+          "I rompicapi logici",
+          "Prendere decisioni",
+          "Risolvere i problemi",
+          "Riconoscere le fallacie logiche",
+          "Fare domande migliori",
+          "Imparare a imparare"
+        ]
+      },
+      "ro": {
+        "titre": "Skill-uri de gândire",
+        "sujets": [
+          "Gândirea critică",
+          "Cititul rapid",
+          "Luatul notițelor",
+          "Calculul mintal",
+          "Tehnicile de memorare",
+          "Puzzle-urile logice",
+          "Luarea deciziilor",
+          "Rezolvarea problemelor",
+          "Cum recunoști erorile logice",
+          "Cum pui întrebări mai bune",
+          "Să înveți cum să înveți"
+        ]
+      },
+      "de": {
+        "titre": "Denk-Skills",
+        "sujets": [
+          "Kritisches Denken",
+          "Schnelllesen",
+          "Mitschreiben",
+          "Kopfrechnen",
+          "Gedächtnistechniken",
+          "Logikrätsel",
+          "Entscheidungen treffen",
+          "Probleme lösen",
+          "Logische Fehlschlüsse erkennen",
+          "Bessere Fragen stellen",
+          "Lernen lernen"
+        ]
+      },
+      "hu": {
+        "titre": "Gondolkodási skillek",
+        "sujets": [
+          "Kritikai gondolkodás",
+          "Gyorsolvasás",
+          "Jegyzetelés",
+          "Fejszámolás",
+          "Memóriatechnikák",
+          "Logikai feladványok",
+          "Döntéshozatal",
+          "Problémamegoldás",
+          "Logikai hibák felismerése",
+          "Jobb kérdések feltevése",
+          "Megtanulni tanulni"
+        ]
+      },
+      "sv": {
+        "titre": "Tankeförmågor",
+        "sujets": [
+          "Kritiskt tänkande",
+          "Snabbläsning",
+          "Anteckningsteknik",
+          "Huvudräkning",
+          "Minnestekniker",
+          "Logiska gåtor",
+          "Att fatta beslut",
+          "Problemlösning",
+          "Att känna igen logiska felslut",
+          "Att ställa bättre frågor",
+          "Att lära sig att lära"
+        ]
+      },
+      "tr": {
+        "titre": "Düşünme becerileri",
+        "sujets": [
+          "Eleştirel düşünme",
+          "Hızlı okuma",
+          "Not alma",
+          "Zihinden hesap",
+          "Hafıza teknikleri",
+          "Mantık bulmacaları",
+          "Karar verme",
+          "Problem çözme",
+          "Mantık hatalarını fark etmek",
+          "Daha iyi sorular sormak",
+          "Öğrenmeyi öğrenmek"
+        ]
+      },
+      "fr": {
+        "titre": "Mieux réfléchir",
+        "sujets": [
+          "Esprit critique",
+          "Lecture rapide",
+          "Prise de notes",
+          "Calcul mental",
+          "Techniques de mémorisation",
+          "Énigmes logiques",
+          "Prise de décision",
+          "Résolution de problèmes",
+          "Repérer les sophismes",
+          "Poser de meilleures questions",
+          "Apprendre à apprendre"
         ]
       }
     },
@@ -130,6 +564,125 @@
           "Watercolor Painting",
           "Singing"
         ]
+      },
+      "it": {
+        "titre": "Skill creative",
+        "sujets": [
+          "Il disegno",
+          "La calligrafia",
+          "La fotografia",
+          "La ceramica",
+          "Il lavoro a maglia",
+          "L'uncinetto",
+          "Suonare il pianoforte",
+          "Scrivere canzoni",
+          "La scrittura creativa",
+          "Il ricamo",
+          "L'acquerello",
+          "Il canto"
+        ]
+      },
+      "ro": {
+        "titre": "Skill-uri creative",
+        "sujets": [
+          "Desenul",
+          "Caligrafia",
+          "Fotografia",
+          "Olăritul",
+          "Tricotatul",
+          "Croșetatul",
+          "Cântatul la pian",
+          "Compusul de cântece",
+          "Scrierea creativă",
+          "Broderia",
+          "Pictura în acuarelă",
+          "Cântatul vocal"
+        ]
+      },
+      "de": {
+        "titre": "Kreative Skills",
+        "sujets": [
+          "Zeichnen",
+          "Kalligrafie",
+          "Fotografie",
+          "Töpfern",
+          "Stricken",
+          "Häkeln",
+          "Klavier spielen",
+          "Songwriting",
+          "Kreatives Schreiben",
+          "Sticken",
+          "Aquarellmalerei",
+          "Singen"
+        ]
+      },
+      "hu": {
+        "titre": "Kreatív skillek",
+        "sujets": [
+          "Rajzolás",
+          "Kalligráfia",
+          "Fotózás",
+          "Fazekasság",
+          "Kötés",
+          "Horgolás",
+          "Zongorázás",
+          "Dalszerzés",
+          "Kreatív írás",
+          "Hímzés",
+          "Akvarellfestés",
+          "Éneklés"
+        ]
+      },
+      "sv": {
+        "titre": "Kreativa färdigheter",
+        "sujets": [
+          "Teckning",
+          "Kalligrafi",
+          "Fotografering",
+          "Keramik",
+          "Stickning",
+          "Virkning",
+          "Spela piano",
+          "Låtskrivande",
+          "Kreativt skrivande",
+          "Broderi",
+          "Akvarellmålning",
+          "Sång"
+        ]
+      },
+      "tr": {
+        "titre": "Yaratıcı beceriler",
+        "sujets": [
+          "Çizim",
+          "Kaligrafi",
+          "Fotoğrafçılık",
+          "Çömlekçilik",
+          "Örgü",
+          "Tığ işi",
+          "Piyano çalmak",
+          "Şarkı sözü yazmak",
+          "Yaratıcı yazarlık",
+          "Nakış",
+          "Suluboya resim",
+          "Şarkı söylemek"
+        ]
+      },
+      "fr": {
+        "titre": "Compétences créatives",
+        "sujets": [
+          "Dessin",
+          "Calligraphie",
+          "Photographie",
+          "Poterie",
+          "Tricot",
+          "Crochet",
+          "Piano",
+          "Écrire des chansons",
+          "Écriture créative",
+          "Broderie",
+          "Aquarelle",
+          "Chant"
+        ]
       }
     },
     {
@@ -150,6 +703,125 @@
           "Saying No",
           "Networking"
         ]
+      },
+      "it": {
+        "titre": "Skill con le persone",
+        "sujets": [
+          "Parlare in pubblico",
+          "L'ascolto attivo",
+          "La negoziazione",
+          "Le chiacchiere di circostanza",
+          "Lo storytelling",
+          "Dare un feedback",
+          "Ricordarsi i nomi",
+          "Il linguaggio del corpo",
+          "Risolvere i conflitti",
+          "Il contatto visivo",
+          "Saper dire di no",
+          "Il networking"
+        ]
+      },
+      "ro": {
+        "titre": "Skill-uri sociale",
+        "sujets": [
+          "Vorbitul în public",
+          "Ascultarea activă",
+          "Negocierea",
+          "Small talk-ul",
+          "Arta povestirii",
+          "Cum dai feedback",
+          "Cum ții minte numele",
+          "Limbajul corpului",
+          "Rezolvarea conflictelor",
+          "Contactul vizual",
+          "Să spui nu",
+          "Networking-ul"
+        ]
+      },
+      "de": {
+        "titre": "Soziale Skills",
+        "sujets": [
+          "Öffentliches Reden",
+          "Aktives Zuhören",
+          "Verhandeln",
+          "Smalltalk",
+          "Storytelling",
+          "Feedback geben",
+          "Sich Namen merken",
+          "Körpersprache",
+          "Konfliktlösung",
+          "Blickkontakt",
+          "Nein sagen",
+          "Netzwerken"
+        ]
+      },
+      "hu": {
+        "titre": "Társas skillek",
+        "sujets": [
+          "Nyilvános beszéd",
+          "Aktív hallgatás",
+          "Tárgyalás",
+          "Small talk",
+          "Történetmesélés",
+          "Visszajelzés adása",
+          "Nevek megjegyzése",
+          "Testbeszéd",
+          "Konfliktuskezelés",
+          "Szemkontaktus",
+          "Nemet mondani",
+          "Kapcsolatépítés"
+        ]
+      },
+      "sv": {
+        "titre": "Sociala färdigheter",
+        "sujets": [
+          "Att tala inför publik",
+          "Aktivt lyssnande",
+          "Förhandling",
+          "Småprat",
+          "Berättande",
+          "Att ge feedback",
+          "Komma ihåg namn",
+          "Kroppsspråk",
+          "Konfliktlösning",
+          "Ögonkontakt",
+          "Att säga nej",
+          "Nätverkande"
+        ]
+      },
+      "tr": {
+        "titre": "Sosyal beceriler",
+        "sujets": [
+          "Topluluk önünde konuşma",
+          "Aktif dinleme",
+          "Müzakere",
+          "Ufak sohbet",
+          "Hikâye anlatıcılığı",
+          "Geri bildirim vermek",
+          "İsimleri hatırlamak",
+          "Beden dili",
+          "Çatışma çözümü",
+          "Göz teması",
+          "Hayır demek",
+          "Çevre edinmek"
+        ]
+      },
+      "fr": {
+        "titre": "Compétences relationnelles",
+        "sujets": [
+          "Prise de parole en public",
+          "Écoute active",
+          "Négociation",
+          "Small talk",
+          "Storytelling",
+          "Faire un retour",
+          "Retenir les prénoms",
+          "Langage corporel",
+          "Résolution de conflits",
+          "Contact visuel",
+          "Savoir dire non",
+          "Réseautage"
+        ]
       }
     },
     {
@@ -157,6 +829,34 @@
       "en": {
         "texte": "save this and pick one skill for the next 30 days. u don't have to be good at it, u just have to start.",
         "gras": "OR.. stay exactly the same person next year."
+      },
+      "it": {
+        "texte": "salvalo e scegli una skill per i prossimi 30 giorni. non devi farla alla perfezione, devi solo iniziare.",
+        "gras": "O.. resta esattamente la stessa persona anche l'anno prossimo."
+      },
+      "ro": {
+        "texte": "salvează asta și alege un skill pt următoarele 30 de zile. nu trebuie să-ți iasă perfect, trebuie doar să începi.",
+        "gras": "SAU.. rămâi exact același om și la anul."
+      },
+      "de": {
+        "texte": "speicher dir das und such dir einen skill für die nächsten 30 tage aus. du musst darin nicht gut sein, nur anfangen.",
+        "gras": "ODER.. bleib nächstes jahr genau die gleiche person."
+      },
+      "hu": {
+        "texte": "mentsd el, és válassz egy skillt a következő 30 napra. nem kell jónak lenned benne, elég, ha belekezdesz.",
+        "gras": "VAGY.. maradj jövőre is pontosan ugyanaz az ember."
+      },
+      "sv": {
+        "texte": "spara det här och välj en skill för de kommande 30 dagarna. du behöver inte vara bra på den, du måste bara börja.",
+        "gras": "ELLER.. var exakt samma person nästa år."
+      },
+      "tr": {
+        "texte": "bunu kaydet ve önümüzdeki 30 gün için bir beceri seç. iyi olman gerekmiyor, başlaman yeterli.",
+        "gras": "YA DA.. seneye de tıpatıp aynı insan ol."
+      },
+      "fr": {
+        "texte": "enregistre ça et choisis une seule compétence pour les 30 prochains jours. t'as pas besoin de talent, juste de commencer.",
+        "gras": "OU.. reste la même personne l'année prochaine."
       }
     }
   ]

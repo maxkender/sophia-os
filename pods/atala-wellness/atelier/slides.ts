@@ -36,8 +36,7 @@ export const COULEUR = {
 } as const;
 
 const ICONE_ATALA = "assets/atala/icone.png";
-/** Calyra (01/12) : son logo et la vraie capture de l'appli (copiés de pods/maya). */
-export const LOGO_CALYRA = "assets/calyra/logo.png";
+/** Calyra (01/12) : la vraie capture de l'appli (copiée de pods/maya) ; pas de logo (Adrien, 01/12). */
 export const CAPTURE_CALYRA = "assets/calyra/capture-accueil.png";
 
 export type TypeSlide = "couverture" | "habitude" | "atala" | "calyra";
@@ -290,21 +289,25 @@ async function atala(ctx: Ctx, s: Slide, c: TexteAtala) {
   const basPhoto = hautPhoto + m.photo.h;
   const yIcone = basPhoto + k.ecart;
   ctx.fillStyle = COULEUR.filet;
-  ctx.fillRect(k.filetX0, basPhoto + 2, k.filetX1 - k.filetX0, 1.5);
-  ctx.save();
-  rectArrondi(ctx, k.x, yIcone, k.icone, k.icone, k.icone * 0.2237);
-  ctx.clip();
-  ctx.drawImage(await image(calyra ? LOGO_CALYRA : ICONE_ATALA), k.x, yIcone, k.icone, k.icone);
-  ctx.restore();
+  ctx.fillRect(calyra ? m.photo.x : k.filetX0, basPhoto + 2, k.filetX1 - (calyra ? m.photo.x : k.filetX0), 1.5);
+  // Calyra (01/12, Adrien) : sans logo, le nom et le sous-titre seuls.
+  if (!calyra) {
+    ctx.save();
+    rectArrondi(ctx, k.x, yIcone, k.icone, k.icone, k.icone * 0.2237);
+    ctx.clip();
+    ctx.drawImage(await image(ICONE_ATALA), k.x, yIcone, k.icone, k.icone);
+    ctx.restore();
+  }
+  const texteX = calyra ? m.photo.x : k.texteX;
   ctx.fillStyle = COULEUR.texte;
   ctx.textAlign = "left";
   ctx.font = `${k.nom}px "${POLICE.gras}"`;
-  ctx.fillText(c.appli, k.texteX, yIcone + 50);
+  ctx.fillText(c.appli, texteX, yIcone + 50);
   ctx.fillStyle = COULEUR.gris;
   ctx.font = `${k.sous}px "${POLICE.texte}"`;
-  ctx.fillText(c.sous, k.texteX, yIcone + 91);
+  ctx.fillText(c.sous, texteX, yIcone + 91);
   ctx.fillStyle = COULEUR.filet;
-  ctx.fillRect(k.filetX0, yIcone + k.icone + 4, k.filetX1 - k.filetX0, 1.5);
+  ctx.fillRect(calyra ? m.photo.x : k.filetX0, yIcone + k.icone + 4, k.filetX1 - (calyra ? m.photo.x : k.filetX0), 1.5);
   ctx.fillStyle = COULEUR.texte;
   ctx.textAlign = "center";
   ctx.font = `${m.legende.taille}px "${POLICE.gras}"`;

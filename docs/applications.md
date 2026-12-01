@@ -455,9 +455,20 @@ publient dès le lendemain.
 - Les identités déjà créées (@, bio, photo) n'ont pas bougé ; les comptes qui
   n'en avaient pas encore naissent avec l'identité « nutrition ».
 - La part d'Atala dans le recrutement (20) est passée à Calyra.
-- Les labels Atala gardent leur stock et leurs sources : ils ne servent pas
-  Calyra. Quand Atala redémarre, elle n'a plus de comptes : il faudra en
-  recruter, ou en ramener (le retour arrière est en tête de 0880).
+- Les labels Atala gardaient leur stock et leurs sources, sans servir Calyra.
+  **Changé le 1/12 (0899)** : `male_gym` est fusionné dans `go_muscu_1`
+  (sources, contenus, images, familles BLEO ; le label reste, vide, sans
+  application cochée), et `classic_girl_run`, `clean_girl_run`,
+  `debloat_food_girl`, `looksmaxxing_man`, `male_run` et `manga_tok` servent
+  Calyra à la place d'Atala, chacun avec un angle de placement Calyra écrit
+  sur le modèle de son angle Atala (qui reste en base). Ils gardent leur nom :
+  un compte créé sur un label en `_run` naît encore avec l'identité
+  « running » (§ 5). Il ne reste à Atala que ses labels 100 % podz
+  (`dos_donts_run`, `built_run`, `wellness_run`, `biomechanic_run`, et
+  `tracey` avec Artura).
+- Quand Atala redémarre, elle n'a plus de comptes ni de labels de sources :
+  il faudra en recruter, ou en ramener (retours arrière en tête de 0880 et de
+  0899).
 - Le plan du lendemain était déjà tiré (14 h) quand les comptes ont basculé :
   la première nuit, ils sont servis comme « comptes absents du plan »
   (remplaçants BLEO, puis tierlist).

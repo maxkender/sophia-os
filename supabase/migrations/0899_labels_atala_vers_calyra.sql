@@ -28,12 +28,12 @@
 -- `wellness_run`, `biomechanic_run`, `tracey`), dont les posts portent le logo
 -- d'Atala.
 --
--- Après la migration, à la main : allumer le rattrapage de
+-- Après la migration, à la main (fait le 1/12) : allumer le rattrapage de
 -- pertinence de Calyra (`reglages.backfill_pertinence`), pour que le stock
 -- déplacé soit noté avec `pertinence_calyra`. Tant qu'un contenu n'a pas sa
 -- note Calyra, il n'est servi à personne.
 --
--- ⏳ Pas encore appliquée.
+-- ✅ Appliquée le 2026-12-01 (MCP).
 --
 -- Retour arrière :
 --   A. select set_labels_source(id, array[(select id from labels where nom = 'male_gym')])
@@ -74,7 +74,10 @@ begin
   end if;
 
   -- Sources, contenus, images : le label de la source décide de tout le reste.
-  for v_source in select compte_reference_id from public.compte_reference_labels where label_id = v_de loop
+  -- (liste lue d'abord : `set_labels_source` fait un ALTER TABLE, refusé tant
+  -- qu'une lecture de la table est ouverte.)
+  foreach v_source in array coalesce(
+    (select array_agg(compte_reference_id) from public.compte_reference_labels where label_id = v_de), '{}') loop
     if (select count(*) from public.compte_reference_labels where compte_reference_id = v_source) <> 1 then
       raise exception 'source % : plusieurs labels, fusion à faire à la main', v_source;
     end if;

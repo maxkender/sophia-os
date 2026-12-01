@@ -42,7 +42,23 @@ en masque, à sa taille et à sa place mesurées, et retouché de ses voisins.
 Ses conseils parlent déjà d'assiette (« Debloat with lemon balm », son
 « 24H debloating guide » et sa grille « High protein, low carb meal ») :
 une page « Eat healthy and track your carbs » s'y glisse naturellement. Elle
-reprend SA grille de repas (œufs brouillés, tartines d'avocat, fruits rouges)
-et cite l'appli dans sa petite ligne entre parenthèses : « (I snap my plate
-in the Calyra app: it estimates the carbs, protein and fat for me) ». Sans
-logo ni capture (Adrien, 01/12).
+reprend SA grille de repas (œufs brouillés, tartines d'avocat, fruits rouges).
+
+Depuis le 01/12 au soir, le podz est en **mode texte** (Adrien : « je veux
+pas de texte burnt in ») : cette grille reste un conseil de sa liste, SANS
+appli dans son texte, et c'est **l'OS qui place la slide Calyra** dans chaque
+post, traduite pour chaque compte (sx-001, qui citait l'appli dans une petite
+ligne gravée, a été rejeté ; sx-002 est le premier original en texte).
+
+## Le mode texte, en pratique
+
+- Ses grilles sont en 3:4 (1080 × 1440) ; la banque du label n'accepte que
+  du 9:16 : l'image propre pose sa grille au centre d'un 1080 × 1920 noir,
+  comme TikTok l'affiche. Ses slides d'origine sont cadrées pareil : le
+  créateur pose le texte au même endroit que lui (au centre, sur la ligne
+  entre les cases du haut et du bas).
+- Sans notre texte par-dessus, chaque reste se voit : sa couverture n'est plus
+  retouchée sous son titre (des taches sur le cuir et le sweat) mais ses cases
+  du haut sont recadrées sur leur partie propre ; l'étiquette de marque du pot
+  de coco (collée à cheval sur le bandeau) est refaite par un `raccord`, sans
+  étiquette vide.

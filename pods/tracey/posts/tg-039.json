@@ -2,10 +2,36 @@
  "id": "tg-039",
  "type_bleo": "full_test",
  "titre": {
-  "en": "5 small things that make boring tasks bearable with adhd"
+  "en": "5 small things that make boring tasks bearable with adhd",
+  "bg": "5 малки неща, които правят скучните задачи поносими при адхд",
+  "cs": "5 drobností, díky kterým jsou nudné úkoly s adhd snesitelné",
+  "de": "5 kleine dinge, die langweilige aufgaben mit adhs erträglich machen",
+  "el": "5 μικρά πράγματα που κάνουν τις βαρετές δουλειές υποφερτές με ΔΕΠΥ",
+  "es-419": "5 cositas que hacen soportables las tareas aburridas con tdah",
+  "fr": "5 petits trucs qui rendent les tâches ennuyeuses supportables avec un tdah",
+  "hu": "5 apróság, amitől az unalmas feladat is kibírható adhd-val",
+  "it": "5 piccole cose che rendono sopportabili i compiti noiosi con l'adhd",
+  "lv": "5 sīkumi, kas padara garlaicīgus darbus panesamus ar adhd",
+  "pt-BR": "5 coisinhas que deixam tarefas chatas suportáveis com tdah",
+  "ro": "5 lucruri mici care fac sarcinile plictisitoare suportabile cu adhd",
+  "sr": "5 sitnica koje dosadne zadatke čine podnošljivim uz adhd",
+  "tr": "dehb'de sıkıcı işleri katlanılır yapan 5 küçük şey"
  },
  "legendes": {
-  "en": "#adhd #productivity #focus #brain #selfimprovement"
+  "en": "#adhd #productivity #focus #brain #selfimprovement",
+  "bg": "#адхд #продуктивност #фокус #мозък #самоусъвършенстване",
+  "cs": "#adhd #produktivita #fokus #mozek #seberozvoj",
+  "de": "#adhs #produktivität #fokus #gehirn #selbstverbesserung",
+  "el": "#δεπυ #παραγωγικοτητα #συγκεντρωση #εγκεφαλος #αυτοβελτιωση",
+  "es-419": "#tdah #productividad #enfoque #cerebro #crecimientopersonal",
+  "fr": "#tdah #productivité #concentration #cerveau #développementpersonnel",
+  "hu": "#adhd #produktivitás #fókusz #agy #önfejlesztés",
+  "it": "#adhd #produttività #concentrazione #cervello #crescitapersonale",
+  "lv": "#adhd #produktivitāte #fokuss #smadzenes #pašattīstība",
+  "pt-BR": "#tdah #produtividade #foco #cerebro #autodesenvolvimento",
+  "ro": "#adhd #productivitate #focus #creier #dezvoltarepersonală",
+  "sr": "#adhd #produktivnost #fokus #mozak #samorazvoj",
+  "tr": "#dehb #verimlilik #odak #beyin #kişiselgelişim"
  },
  "musique": {
   "titre": "original sound",
@@ -23,6 +49,58 @@
    "en": {
     "titre": "5 small things that make boring\ntasks bearable with adhd",
     "note": "(neuroscience backed)"
+   },
+   "bg": {
+    "titre": "5 малки неща за скучните\nзадачи при адхд",
+    "note": "(подкрепено от невронауката)"
+   },
+   "cs": {
+    "titre": "5 drobností, díky kterým\njsou nudné úkoly snesitelné",
+    "note": "(podloženo neurovědou)"
+   },
+   "de": {
+    "titre": "5 kleinigkeiten, die öde\naufgaben mit adhs erleichtern",
+    "note": "(neurowissenschaftlich belegt)"
+   },
+   "el": {
+    "titre": "5 μικρά πράγματα για τις\nβαρετές δουλειές (ΔΕΠΥ)",
+    "note": "(με βάση τη νευροεπιστήμη)"
+   },
+   "es-419": {
+    "titre": "5 cositas que hacen soportable\nlo aburrido si tienes tdah",
+    "note": "(respaldado por la neurociencia)"
+   },
+   "fr": {
+    "titre": "5 petits trucs qui rendent\nl'ennui supportable (tdah)",
+    "note": "(selon les neurosciences)"
+   },
+   "hu": {
+    "titre": "5 apróság, amitől az unalmas\nfeladat kibírható adhd-val",
+    "note": "(idegtudományi alapon)"
+   },
+   "it": {
+    "titre": "5 piccole cose che rendono\nsopportabile la noia (adhd)",
+    "note": "(basato sulle neuroscienze)"
+   },
+   "lv": {
+    "titre": "5 sīkumi, kas padara\ngarlaicīgus darbus panesamus",
+    "note": "(balstīts neirozinātnē)"
+   },
+   "pt-BR": {
+    "titre": "5 coisinhas que deixam tarefas\nchatas suportáveis com tdah",
+    "note": "(baseado em neurociência)"
+   },
+   "ro": {
+    "titre": "5 lucruri mici pentru\nsarcini plictisitoare cu adhd",
+    "note": "(susținut de neuroștiință)"
+   },
+   "sr": {
+    "titre": "5 sitnica koje dosadne zadatke\nčine podnošljivim uz adhd",
+    "note": "(potvrđeno neuronaukom)"
+   },
+   "tr": {
+    "titre": "sıkıcı işleri katlanılır\nyapan 5 küçük şey (dehb)",
+    "note": "(nörobilim destekli)"
    }
   },
   {
@@ -38,6 +116,110 @@
      "a boring task feels shorter when your hands have something real to do and your mind can wander a bit"
     ],
     "chute": "start with the dishes, five minutes only"
+   },
+   "bg": {
+    "nom": "направи го с ръце",
+    "accroche": "топла вода, _пяна_ и _заети ръце_",
+    "colonne": [
+     "скучната задача минава по-бързо, когато ръцете вършат нещо истинско, а умът може малко да се разсее"
+    ],
+    "chute": "започни със съдовете, само пет минути"
+   },
+   "cs": {
+    "nom": "udělej to fyzické",
+    "accroche": "teplá voda, _bublinky_ a _zaměstnané ruce_",
+    "colonne": [
+     "nudný úkol uteče rychleji, když mají ruce něco skutečného na práci a mysl se může trochu toulat"
+    ],
+    "chute": "začni nádobím, jen pět minut"
+   },
+   "de": {
+    "nom": "mach es körperlich",
+    "accroche": "warmes wasser, _schaum_ und _hände_ in action",
+    "colonne": [
+     "eine öde aufgabe fühlt sich kürzer an, wenn deine hände etwas echtes tun und der kopf ein bisschen wandern darf"
+    ],
+    "chute": "fang mit dem abwasch an, nur fünf minuten"
+   },
+   "el": {
+    "nom": "κάν' το σωματικό",
+    "accroche": "ζεστό νερό, _αφρός_ και _απασχολημένα χέρια_",
+    "colonne": [
+     "μια βαρετή δουλειά μοιάζει πιο σύντομη όταν τα χέρια έχουν κάτι αληθινό να κάνουν και το μυαλό ξεφεύγει λίγο"
+    ],
+    "chute": "ξεκίνα από τα πιάτα, μόνο πέντε λεπτά"
+   },
+   "es-419": {
+    "nom": "hazlo físico",
+    "accroche": "agua tibia, _burbujas_ y _manos ocupadas_",
+    "colonne": [
+     "una tarea aburrida se siente más corta cuando tus manos tienen algo real que hacer y tu mente puede divagar un poco"
+    ],
+    "chute": "empieza con los platos, solo cinco minutos"
+   },
+   "fr": {
+    "nom": "rends-le physique",
+    "accroche": "eau chaude, _bulles_ et _mains occupées_",
+    "colonne": [
+     "une tâche ennuyeuse paraît plus courte quand tes mains ont un vrai truc à faire et que ton esprit peut un peu vagabonder"
+    ],
+    "chute": "commence par la vaisselle, cinq minutes seulement"
+   },
+   "hu": {
+    "nom": "legyen kézzelfogható",
+    "accroche": "meleg víz, _buborékok_ és _dolgozó kezek_",
+    "colonne": [
+     "egy unalmas feladat rövidebbnek tűnik, ha a kezednek valódi dolga van, és a gondolataid kicsit kalandozhatnak"
+    ],
+    "chute": "kezdd a mosogatással, csak öt percig"
+   },
+   "it": {
+    "nom": "rendilo fisico",
+    "accroche": "acqua calda, _bolle_ e _mani occupate_",
+    "colonne": [
+     "un compito noioso sembra più corto quando le mani hanno qualcosa di vero da fare e la mente può vagare un po'"
+    ],
+    "chute": "inizia dai piatti, solo cinque minuti"
+   },
+   "lv": {
+    "nom": "padari to fizisku",
+    "accroche": "silts ūdens, _burbuļi_ un _aizņemtas rokas_",
+    "colonne": [
+     "garlaicīgs darbs šķiet īsāks, kad rokām ir īsts darbs un prāts drīkst nedaudz klīst"
+    ],
+    "chute": "sāc ar traukiem, tikai piecas minūtes"
+   },
+   "pt-BR": {
+    "nom": "deixe a tarefa física",
+    "accroche": "água quente, _espuma_ e _mãos ocupadas_",
+    "colonne": [
+     "uma tarefa chata parece mais curta quando as mãos têm algo real pra fazer e a mente pode viajar um pouco"
+    ],
+    "chute": "comece pela louça, só cinco minutos"
+   },
+   "ro": {
+    "nom": "fă-o cu mâinile",
+    "accroche": "apă caldă, _spumă_ și _mâini ocupate_",
+    "colonne": [
+     "o sarcină plictisitoare pare mai scurtă când mâinile fac ceva real și mintea poate hoinări puțin"
+    ],
+    "chute": "începe cu vasele, doar cinci minute"
+   },
+   "sr": {
+    "nom": "neka bude fizički",
+    "accroche": "topla voda, _pena_ i _zauzete ruke_",
+    "colonne": [
+     "dosadan zadatak deluje kraće kad ruke imaju nešto stvarno da rade, a misli smeju malo da lutaju"
+    ],
+    "chute": "počni od sudova, samo pet minuta"
+   },
+   "tr": {
+    "nom": "işi fiziksel yap",
+    "accroche": "ılık su, _köpükler_ ve _meşgul ellerin_",
+    "colonne": [
+     "elleri gerçek bir şeyle meşgul olunca sıkıcı iş daha kısa gelir, zihnin de biraz gezinebilir"
+    ],
+    "chute": "bulaşıkla başla, sadece beş dakika"
    }
   },
   {
@@ -54,6 +236,123 @@
      "_pro tip_: atala builds my runs around my goal and adjusts them every week"
     ],
     "chute": "15 minutes, then straight to the task"
+   },
+   "bg": {
+    "nom": "първо бягане, после задачата",
+    "accroche": "първо _движение_, _после_ сядаш",
+    "colonne": [
+     "кратко бягане изгаря неспокойната енергия, заради която скучните задачи изглеждат невъзможни",
+     "_съвет_: atala нагласява бяганията ми около целта ми и ги променя всяка седмица"
+    ],
+    "chute": "15 минути, после право към задачата"
+   },
+   "cs": {
+    "nom": "nejdřív běh, pak úkol",
+    "accroche": "nejdřív se hýbej, _pak_ _si sedni_",
+    "colonne": [
+     "krátký běh spálí neklidnou energii, kvůli které nudné úkoly působí nemožně",
+     "_tip_: aplikace atala staví moje běhy podle mého cíle a každý týden je upravuje"
+    ],
+    "chute": "15 minut, pak rovnou k úkolu"
+   },
+   "de": {
+    "nom": "erst laufen, dann die aufgabe",
+    "accroche": "erst _bewegen_, _dann_ hinsetzen",
+    "colonne": [
+     "ein kurzer lauf baut die unruhige energie ab, die öde aufgaben unmöglich wirken lässt",
+     "_pro tipp_: atala baut meine läufe um mein ziel herum und passt sie jede woche an"
+    ],
+    "chute": "15 minuten, dann direkt an die aufgabe"
+   },
+   "el": {
+    "nom": "πρώτα τρέξιμο, μετά δουλειά",
+    "accroche": "κινήσου πρώτα, _κάτσε_ _μετά_",
+    "colonne": [
+     "ένα σύντομο τρέξιμο καίει την ανήσυχη ενέργεια που κάνει τις βαρετές δουλειές αδύνατες",
+     "_μικρό tip_: το atala χτίζει τα τρεξίματά μου γύρω από τον στόχο μου και τα προσαρμόζει κάθε εβδομάδα"
+    ],
+    "chute": "15 λεπτά και κατευθείαν στη δουλειά"
+   },
+   "es-419": {
+    "nom": "primero corre, luego la tarea",
+    "accroche": "muévete primero, _siéntate_ _después_",
+    "colonne": [
+     "una carrera corta quema la energía inquieta que hace imposibles las tareas aburridas",
+     "_tip extra_: atala arma mis carreras según mi meta y las ajusta cada semana"
+    ],
+    "chute": "15 minutos y directo a la tarea"
+   },
+   "fr": {
+    "nom": "cours d'abord, puis la tâche",
+    "accroche": "bouge d'abord, _assieds-toi_ _après_",
+    "colonne": [
+     "une petite course brûle l'énergie agitée qui rend les tâches ennuyeuses impossibles",
+     "_petite astuce_: atala construit mes sorties autour de mon objectif et les ajuste chaque semaine"
+    ],
+    "chute": "15 minutes, puis direct à la tâche"
+   },
+   "hu": {
+    "nom": "előbb futás, aztán a feladat",
+    "accroche": "előbb mozogj, _aztán_ _ülj le_",
+    "colonne": [
+     "egy rövid futás elégeti azt a nyugtalan energiát, amitől az unalmas feladat lehetetlennek tűnik",
+     "_pro tip_: az atala a célomhoz igazítja a futásaimat, és minden héten finomít rajtuk"
+    ],
+    "chute": "15 perc, aztán egyenesen a feladathoz"
+   },
+   "it": {
+    "nom": "prima corri, poi il compito",
+    "accroche": "muoviti prima, _siediti_ _dopo_",
+    "colonne": [
+     "una corsa breve brucia l'energia irrequieta che rende impossibili i compiti noiosi",
+     "_piccolo consiglio_: atala costruisce le mie corse intorno al mio obiettivo e le adatta ogni settimana"
+    ],
+    "chute": "15 minuti, poi dritto al compito"
+   },
+   "lv": {
+    "nom": "vispirms skrien, tad darbs",
+    "accroche": "vispirms kusties, _tad_ _apsēdies_",
+    "colonne": [
+     "īss skrējiens izlādē nemierīgo enerģiju, kas garlaicīgus darbus padara neiespējamus",
+     "_padoms_: lietotne atala veido manus skrējienus pēc mana mērķa un katru nedēļu tos pielāgo"
+    ],
+    "chute": "15 minūtes, tad uzreiz pie darba"
+   },
+   "pt-BR": {
+    "nom": "primeiro a corrida, depois a tarefa",
+    "accroche": "primeiro _se mexa_, depois _sente_",
+    "colonne": [
+     "uma corrida curta queima a energia inquieta que faz tarefas chatas parecerem impossíveis",
+     "_dica_: o atala monta minhas corridas em torno do meu objetivo e ajusta toda semana"
+    ],
+    "chute": "15 minutos, depois direto pra tarefa"
+   },
+   "ro": {
+    "nom": "întâi alergi, apoi sarcina",
+    "accroche": "întâi te _miști_, _apoi_ te așezi",
+    "colonne": [
+     "o alergare scurtă arde energia agitată care face sarcinile plictisitoare să pară imposibile",
+     "_sfat_: aplicația atala îmi construiește alergările după obiectivul meu și le ajustează în fiecare săptămână"
+    ],
+    "chute": "15 minute, apoi direct la sarcină"
+   },
+   "sr": {
+    "nom": "prvo trčanje, pa zadatak",
+    "accroche": "prvo se _pokreni_, pa _sedni_",
+    "colonne": [
+     "kratko trčanje sagori nemirnu energiju zbog koje dosadni zadaci deluju nemoguće",
+     "_pro tip_: atala pravi moja trčanja prema mom cilju i prilagođava ih svake nedelje"
+    ],
+    "chute": "15 minuta, pa pravo na zadatak"
+   },
+   "tr": {
+    "nom": "önce koş, sonra iş",
+    "accroche": "önce hareket et, _sonra_ _otur_",
+    "colonne": [
+     "kısa bir koşu, sıkıcı işleri imkansız gösteren huzursuz enerjiyi atar",
+     "_ipucu_: atala uygulaması koşularımı hedefime göre kuruyor ve her hafta ayarlıyor"
+    ],
+    "chute": "15 dakika, sonra doğrudan işe"
    }
   },
   {
@@ -69,6 +368,110 @@
      "sitting next to a friend who's also working makes it easier to stay on one thing"
     ],
     "chute": "invite a friend to a quiet cafe for an hour"
+   },
+   "bg": {
+    "nom": "работи до някого",
+    "accroche": "човек, който _работи_, държи и _теб_",
+    "colonne": [
+     "да седиш до приятел, който също работи, прави по-лесно да останеш на едно нещо"
+    ],
+    "chute": "покани приятел в тихо кафене за час"
+   },
+   "cs": {
+    "nom": "pracuj vedle někoho",
+    "accroche": "někdo, kdo _pracuje_, nutí _pracovat i tebe_",
+    "colonne": [
+     "když sedíš vedle kamaráda, který taky pracuje, je snazší zůstat u jedné věci"
+    ],
+    "chute": "pozvi kamaráda na hodinu do klidné kavárny"
+   },
+   "de": {
+    "nom": "neben jemandem arbeiten",
+    "accroche": "wer _arbeitet_, hält _dich_ am arbeiten",
+    "colonne": [
+     "neben einer freundin zu sitzen, die auch arbeitet, macht es leichter, bei einer sache zu bleiben"
+    ],
+    "chute": "lad jemanden auf eine stunde ins café ein"
+   },
+   "el": {
+    "nom": "δούλεψε δίπλα σε κάποιον",
+    "accroche": "κάποιος που _δουλεύει_ σε κάνει να _δουλεύεις_",
+    "colonne": [
+     "όταν κάθεσαι δίπλα σε έναν φίλο που δουλεύει, μένεις πιο εύκολα σε ένα πράγμα"
+    ],
+    "chute": "κάλεσε έναν φίλο σε ένα ήσυχο καφέ για μια ώρα"
+   },
+   "es-419": {
+    "nom": "trabaja junto a alguien",
+    "accroche": "alguien _trabajando_ te hace _trabajar_",
+    "colonne": [
+     "sentarte junto a un amigo que también trabaja ayuda a quedarte en una sola cosa"
+    ],
+    "chute": "invita a un amigo a un café tranquilo una hora"
+   },
+   "fr": {
+    "nom": "travaille à côté de quelqu'un",
+    "accroche": "quelqu'un qui _bosse_ te fait _bosser_",
+    "colonne": [
+     "s'asseoir à côté d'un ami qui travaille aussi aide à rester sur une seule chose"
+    ],
+    "chute": "invite un ami dans un café calme pour une heure"
+   },
+   "hu": {
+    "nom": "dolgozz valaki mellett",
+    "accroche": "ha más _dolgozik_, te is _dolgozol_",
+    "colonne": [
+     "ha egy barátod melletted ül és ő is dolgozik, könnyebb egy dolognál maradni"
+    ],
+    "chute": "hívj meg egy barátot egy csendes kávézóba egy órára"
+   },
+   "it": {
+    "nom": "lavora accanto a qualcuno",
+    "accroche": "qualcuno che _lavora_ fa _lavorare_ anche te",
+    "colonne": [
+     "sedersi accanto a un amico che lavora aiuta a restare su una cosa sola"
+    ],
+    "chute": "invita un amico in un bar tranquillo per un'ora"
+   },
+   "lv": {
+    "nom": "strādā blakus kādam",
+    "accroche": "otrs, kas _strādā_, liek _strādāt arī tev_",
+    "colonne": [
+     "sēžot blakus draugam, kurš arī strādā, ir vieglāk palikt pie viena darba"
+    ],
+    "chute": "uzaicini draugu uz klusu kafejnīcu uz stundu"
+   },
+   "pt-BR": {
+    "nom": "trabalhe do lado de alguém",
+    "accroche": "outra pessoa _trabalhando_ te faz _trabalhar_",
+    "colonne": [
+     "sentar do lado de um amigo que também está trabalhando facilita ficar numa coisa só"
+    ],
+    "chute": "chame um amigo pra um café tranquilo por uma hora"
+   },
+   "ro": {
+    "nom": "lucrează lângă cineva",
+    "accroche": "cineva care _lucrează_ te ține _și pe tine_",
+    "colonne": [
+     "să stai lângă o prietenă care lucrează și ea face mai ușor să rămâi la un singur lucru"
+    ],
+    "chute": "invită pe cineva într-o cafenea liniștită o oră"
+   },
+   "sr": {
+    "nom": "radi pored nekoga",
+    "accroche": "kad neko _radi_, i _ti radiš_",
+    "colonne": [
+     "kad pored tebe sedi prijatelj koji takođe radi, lakše ostaješ na jednoj stvari"
+    ],
+    "chute": "pozovi prijatelja u miran kafić na sat vremena"
+   },
+   "tr": {
+    "nom": "biriyle yan yana çalış",
+    "accroche": "yanında _çalışan_ biri, _seni de_ çalıştırır",
+    "colonne": [
+     "aynı anda çalışan bir arkadaşın yanında oturmak, tek bir işte kalmayı kolaylaştırır"
+    ],
+    "chute": "bir arkadaşını bir saatliğine sakin bir kafeye çağır"
    }
   },
   {
@@ -85,6 +488,123 @@
      "_pro tip_: artura gives me one painting a day and the story behind it, in a few minutes"
     ],
     "chute": "save one painting for after the task"
+   },
+   "bg": {
+    "nom": "картина като малка награда",
+    "accroche": "довърши, _после_ _нещо красиво_",
+    "colonne": [
+     "кратък поглед към една картина е награда, която не те завлича в час скролване",
+     "_съвет_: artura ми дава по една картина на ден и историята зад нея, за няколко минути"
+    ],
+    "chute": "запази една картина за след задачата"
+   },
+   "cs": {
+    "nom": "obraz jako malá odměna",
+    "accroche": "dokonči úkol, _pak se podívej_ na _něco krásného_",
+    "colonne": [
+     "krátký pohled na jeden obraz je odměna, která tě nevtáhne do hodiny scrollování",
+     "_tip_: aplikace artura mi každý den dá jeden obraz a příběh za ním, za pár minut"
+    ],
+    "chute": "nech si jeden obraz na potom"
+   },
+   "de": {
+    "nom": "ein gemälde als mini-belohnung",
+    "accroche": "erst fertig, _dann_ _etwas schönes_",
+    "colonne": [
+     "ein kurzer blick auf ein gemälde ist eine belohnung, die dich nicht in eine stunde scrollen zieht",
+     "_pro tipp_: artura zeigt mir jeden tag ein gemälde und die geschichte dahinter, in ein paar minuten"
+    ],
+    "chute": "heb dir ein gemälde für danach auf"
+   },
+   "el": {
+    "nom": "ένας πίνακας για ανταμοιβή",
+    "accroche": "τέλειωσε, _μετά κοίτα_ _κάτι όμορφο_",
+    "colonne": [
+     "μια ματιά σε έναν πίνακα είναι ανταμοιβή που δεν σε ρουφάει σε μια ώρα σκρολ",
+     "_μικρό tip_: το artura μου δίνει έναν πίνακα τη μέρα και την ιστορία του, σε λίγα λεπτά"
+    ],
+    "chute": "κράτα έναν πίνακα για μετά"
+   },
+   "es-419": {
+    "nom": "una pintura como premio",
+    "accroche": "termina la tarea, _luego mira_ _algo bonito_",
+    "colonne": [
+     "mirar una pintura un ratito es un premio que no te arrastra a una hora de scroll",
+     "_tip extra_: artura me da una pintura al día y la historia detrás, en pocos minutos"
+    ],
+    "chute": "guarda una pintura para después de la tarea"
+   },
+   "fr": {
+    "nom": "un tableau en mini récompense",
+    "accroche": "finis la tâche, _puis regarde_ _quelque chose de beau_",
+    "colonne": [
+     "un court regard sur un tableau est une récompense qui ne t'aspire pas dans une heure de scroll",
+     "_petite astuce_: artura me donne un tableau par jour et son histoire, en quelques minutes"
+    ],
+    "chute": "garde un tableau pour après la tâche"
+   },
+   "hu": {
+    "nom": "egy festmény mint kis jutalom",
+    "accroche": "fejezd be, _aztán nézz_ valami _szépet_",
+    "colonne": [
+     "egy rövid pillantás egy festményre olyan jutalom, ami nem ránt bele egy órás görgetésbe",
+     "_pro tip_: az artura minden nap ad egy festményt és a mögötte lévő történetet, pár perc alatt"
+    ],
+    "chute": "tegyél félre egy festményt a feladat utánra"
+   },
+   "it": {
+    "nom": "un dipinto come premio",
+    "accroche": "finisci il compito, _poi guarda_ _qualcosa di bello_",
+    "colonne": [
+     "un'occhiata a un dipinto è un premio che non ti trascina in un'ora di scroll",
+     "_piccolo consiglio_: artura mi dà un dipinto al giorno e la sua storia, in pochi minuti"
+    ],
+    "chute": "tieni un dipinto per dopo il compito"
+   },
+   "lv": {
+    "nom": "glezna kā mazs atalgojums",
+    "accroche": "pabeidz darbu, _tad_ _paskaties uz skaisto_",
+    "colonne": [
+     "īss skatiens uz vienu gleznu ir atalgojums, kas neievelk tevi stundu garā ritināšanā",
+     "_padoms_: lietotne artura man katru dienu dod vienu gleznu un tās stāstu, dažās minūtēs"
+    ],
+    "chute": "pataupi vienu gleznu laikam pēc darba"
+   },
+   "pt-BR": {
+    "nom": "uma pintura como recompensa",
+    "accroche": "termine e _depois olhe_ algo _bonito_",
+    "colonne": [
+     "uma olhada rápida numa pintura é uma recompensa que não te puxa pra uma hora de rolagem",
+     "_dica_: o artura me dá uma pintura por dia e a história por trás dela, em poucos minutos"
+    ],
+    "chute": "guarde uma pintura pra depois da tarefa"
+   },
+   "ro": {
+    "nom": "un tablou ca mică recompensă",
+    "accroche": "termini, _apoi_ _ceva frumos_",
+    "colonne": [
+     "o privire scurtă la un tablou e o recompensă care nu te trage într-o oră de scroll",
+     "_sfat_: aplicația artura îmi dă un tablou pe zi și povestea din spatele lui, în câteva minute"
+    ],
+    "chute": "păstrează un tablou pentru după sarcină"
+   },
+   "sr": {
+    "nom": "slika kao mala nagrada",
+    "accroche": "završi, _pa pogledaj_ nešto _lepo_",
+    "colonne": [
+     "kratak pogled na jednu sliku je nagrada koja te ne uvuče u sat vremena skrolovanja",
+     "_pro tip_: artura mi daje jednu sliku dnevno i priču iza nje, za par minuta"
+    ],
+    "chute": "sačuvaj jednu sliku za posle zadatka"
+   },
+   "tr": {
+    "nom": "küçük ödül olarak bir tablo",
+    "accroche": "işi bitir, _sonra_ _güzel bir şeye_ bak",
+    "colonne": [
+     "bir tabloya kısa bir bakış, seni bir saatlik kaydırmaya çekmeyen bir ödüldür",
+     "_ipucu_: artura uygulaması bana her gün bir tablo ve arkasındaki hikayeyi birkaç dakikada veriyor"
+    ],
+    "chute": "işten sonrası için bir tablo sakla"
    }
   },
   {
@@ -100,6 +620,110 @@
      "knowing exactly what you get at the end gives a bored brain a reason to keep going"
     ],
     "chute": "pick the reward before you start"
+   },
+   "bg": {
+    "nom": "планирай наградата първо",
+    "accroche": "_сладкиш_ те чака _на финала_",
+    "colonne": [
+     "когато знаеш какво получаваш накрая, отегченият мозък има причина да продължи"
+    ],
+    "chute": "избери наградата, преди да започнеш"
+   },
+   "cs": {
+    "nom": "naplánuj si odměnu předem",
+    "accroche": "_zákusek_ čeká v _cíli_",
+    "colonne": [
+     "když přesně víš, co tě na konci čeká, znuděný mozek má důvod pokračovat"
+    ],
+    "chute": "vyber si odměnu, než začneš"
+   },
+   "de": {
+    "nom": "die belohnung zuerst planen",
+    "accroche": "ein _gebäck_ wartet am _ziel_",
+    "colonne": [
+     "wenn du genau weißt, was am ende wartet, hat ein gelangweiltes gehirn einen grund weiterzumachen"
+    ],
+    "chute": "wähl die belohnung, bevor du anfängst"
+   },
+   "el": {
+    "nom": "όρισε πρώτα την ανταμοιβή",
+    "accroche": "ένα _γλυκάκι_ σε περιμένει στον _τερματισμό_",
+    "colonne": [
+     "όταν ξέρεις τι κερδίζεις στο τέλος, ο βαριεστημένος εγκέφαλος έχει λόγο να συνεχίσει"
+    ],
+    "chute": "διάλεξε την ανταμοιβή πριν ξεκινήσεις"
+   },
+   "es-419": {
+    "nom": "planea el premio antes",
+    "accroche": "un _pancito dulce_ esperándote en la _meta_",
+    "colonne": [
+     "saber exactamente qué te toca al final le da a un cerebro aburrido una razón para seguir"
+    ],
+    "chute": "elige el premio antes de empezar"
+   },
+   "fr": {
+    "nom": "prévois la récompense avant",
+    "accroche": "une _viennoiserie_ qui t'attend à _l'arrivée_",
+    "colonne": [
+     "savoir exactement ce que tu gagnes à la fin donne à un cerveau qui s'ennuie une raison de continuer"
+    ],
+    "chute": "choisis la récompense avant de commencer"
+   },
+   "hu": {
+    "nom": "előre tervezd meg a jutalmat",
+    "accroche": "egy _sütemény_ vár a _célvonalnál_",
+    "colonne": [
+     "ha pontosan tudod, mit kapsz a végén, az unatkozó agynak is van oka folytatni"
+    ],
+    "chute": "válaszd ki a jutalmat, mielőtt elkezded"
+   },
+   "it": {
+    "nom": "decidi prima il premio",
+    "accroche": "un _dolcetto_ che ti aspetta al _traguardo_",
+    "colonne": [
+     "sapere esattamente cosa ti aspetta alla fine dà a un cervello annoiato un motivo per continuare"
+    ],
+    "chute": "scegli il premio prima di iniziare"
+   },
+   "lv": {
+    "nom": "izplāno atalgojumu iepriekš",
+    "accroche": "_smalkmaizīte_ gaida pie _finiša_",
+    "colonne": [
+     "zinot, ko tieši saņemsi beigās, garlaikotām smadzenēm ir iemesls turpināt"
+    ],
+    "chute": "izvēlies atalgojumu, pirms sāc"
+   },
+   "pt-BR": {
+    "nom": "planeje a recompensa antes",
+    "accroche": "um _docinho_ te esperando no _final_",
+    "colonne": [
+     "saber exatamente o que você ganha no fim dá a um cérebro entediado um motivo pra continuar"
+    ],
+    "chute": "escolha a recompensa antes de começar"
+   },
+   "ro": {
+    "nom": "plănuiește recompensa",
+    "accroche": "o _prăjitură_ te așteaptă _la final_",
+    "colonne": [
+     "când știi exact ce primești la sfârșit, un creier plictisit are un motiv să continue"
+    ],
+    "chute": "alege recompensa înainte să începi"
+   },
+   "sr": {
+    "nom": "isplaniraj nagradu unapred",
+    "accroche": "_kolač_ te čeka na _cilju_",
+    "colonne": [
+     "kad tačno znaš šta dobijaš na kraju, mozak kome je dosadno ima razlog da nastavi"
+    ],
+    "chute": "izaberi nagradu pre nego što počneš"
+   },
+   "tr": {
+    "nom": "ödülü önceden planla",
+    "accroche": "bitiş çizgisinde _bekleyen_ bir _tatlı_",
+    "colonne": [
+     "sonunda tam olarak ne alacağını bilmek, sıkılmış bir beyne devam etmek için sebep verir"
+    ],
+    "chute": "ödülü başlamadan seç"
    }
   }
  ]

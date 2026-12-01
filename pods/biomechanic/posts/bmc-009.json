@@ -11,13 +11,19 @@
   "en": "weekend habits ranked for optimal health",
   "it": "tierlist del weekend per una salute ottimale",
   "hu": "hétvége tierlist az optimális egészségért",
-  "sr": "tierlista vikenda za optimalno zdravlje"
+  "sr": "tierlista vikenda za optimalno zdravlje",
+  "ro": "obiceiuri de weekend clasate pentru o sănătate optimă",
+  "de": "wochenend-gewohnheiten im ranking für optimale gesundheit",
+  "tr": "optimal sağlık için hafta sonu alışkanlıkları sıralaması"
  },
  "legendes": {
   "en": "how you spend your weekend matters more than you think 🌿 #weekend #health #biohacking #running #wellness",
   "it": "come passi il weekend conta più di quanto pensi 🌿 #weekend #salute #benessere #corsa #biohacking",
   "hu": "az, hogy hogyan töltöd a hétvégét, többet számít, mint gondolnád 🌿 #hétvége #egészség #biohacking #futás #wellness",
-  "sr": "kako provodiš vikend važnije je nego što misliš 🌿 #vikend #zdravlje #biohacking #trčanje #wellness"
+  "sr": "kako provodiš vikend važnije je nego što misliš 🌿 #vikend #zdravlje #biohacking #trčanje #wellness",
+  "ro": "cum îți petreci weekendul contează mai mult decât crezi 🌿 #weekend #sănătate #biohacking #alergare #wellness",
+  "de": "wie du dein wochenende verbringst, zählt mehr als du denkst 🌿 #wochenende #gesundheit #biohacking #laufen #wellness",
+  "tr": "hafta sonunu nasıl geçirdiğin sandığından önemli 🌿 #haftasonu #sağlık #biohacking #koşu #wellness"
  },
  "musique": {
   "titre": "Becha (Sped Up)",
@@ -68,6 +74,27 @@
      "*Optimalno* Zdravlje"
     ],
     "note": "(Naučno zasnovano)"
+   },
+   "ro": {
+    "lignes": [
+     "Tierlist Weekend",
+     "Sănătate *Optimă*"
+    ],
+    "note": "(Bazat pe știință)"
+   },
+   "de": {
+    "lignes": [
+     "Wochenend Tierlist",
+     "*Optimal* Gesund"
+    ],
+    "note": "(Wissenschaftlich belegt)"
+   },
+   "tr": {
+    "lignes": [
+     "Hafta Sonu Tierlist",
+     "*Optimal* Sağlık"
+    ],
+    "note": "(Bilime dayalı)"
    }
   },
   {
@@ -106,6 +133,30 @@
     "paragraphes": [
      "Ogromno spavanje pomera unutrašnji sat, pa u nedelju uveče ne možeš da zaspiš, a ponedeljak je brutalan.",
      "Malo više sna je u redu. Pola dana u krevetu nije."
+    ]
+   },
+   "ro": {
+    "tier": "F",
+    "nom": "Dormit Până la Prânz",
+    "paragraphes": [
+     "Un lenevit uriaș îți mută ceasul, așa că duminică seara nu poți dormi și lunea e brutală.",
+     "Puțin somn în plus e ok. Jumătate de zi în pat nu."
+    ]
+   },
+   "de": {
+    "tier": "F",
+    "nom": "Schlafen Bis Mittag",
+    "paragraphes": [
+     "Langes Ausschlafen verschiebt deine innere Uhr, sodass du Sonntagnacht nicht schlafen kannst und der Montag brutal wird.",
+     "Ein bisschen mehr Schlaf ist okay. Den halben Tag im Bett nicht."
+    ]
+   },
+   "tr": {
+    "tier": "F",
+    "nom": "Öğlene Kadar Uyumak",
+    "paragraphes": [
+     "Uzun bir uyku vücut saatini kaydırır, pazar gecesi uyuyamazsın ve pazartesi acımasız geçer.",
+     "Biraz fazla uyku sorun değil. Günün yarısı yatakta, değil."
     ]
    }
   },
@@ -146,6 +197,30 @@
      "Posle nedelje za stolom, vikend ležanja znači da se telo jedva pomera sedam dana zaredom.",
      "Odmor je dobar. Potpuna nepokretnost nije odmor."
     ]
+   },
+   "ro": {
+    "tier": "F",
+    "nom": "Două Zile pe Canapea",
+    "paragraphes": [
+     "După o săptămână la birou, un weekend întins înseamnă că abia te miști șapte zile la rând.",
+     "Odihna e bună. Nemișcarea totală nu e odihnă."
+    ]
+   },
+   "de": {
+    "tier": "F",
+    "nom": "Zwei Tage Auf Dem Sofa",
+    "paragraphes": [
+     "Nach einer Woche am Schreibtisch heißt ein Wochenende im Liegen, dass sich dein Körper sieben Tage am Stück kaum bewegt.",
+     "Ruhe ist gut. Totaler Stillstand ist keine Ruhe."
+    ]
+   },
+   "tr": {
+    "tier": "F",
+    "nom": "İki Gün Kanepede",
+    "paragraphes": [
+     "Masa başında bir haftadan sonra yatarak geçen hafta sonu, vücudunun yedi gün boyunca zar zor kıpırdaması demek.",
+     "Dinlenmek iyi. Tam hareketsizlik dinlenme değil."
+    ]
    }
   },
   {
@@ -184,6 +259,30 @@
     "paragraphes": [
      "Stres se nikad ne isključi, a mozak ne dobije pauzu koja mu treba za oporavak.",
      "Nekad mora. Svakog vikenda, iscrpljuje te."
+    ]
+   },
+   "ro": {
+    "tier": "D",
+    "nom": "Recuperat Munca",
+    "paragraphes": [
+     "Stresul nu se oprește niciodată, iar creierul nu primește pauza de care are nevoie să se refacă.",
+     "Uneori e nevoie. În fiecare weekend, te epuizează."
+    ]
+   },
+   "de": {
+    "tier": "D",
+    "nom": "Arbeit Nachholen",
+    "paragraphes": [
+     "Dein Stress schaltet nie ab, und dein Gehirn bekommt nie die Pause, die es zur Erholung braucht.",
+     "Manchmal nötig. Jedes Wochenende brennt es dich aus."
+    ]
+   },
+   "tr": {
+    "tier": "D",
+    "nom": "İş Yetiştirmek",
+    "paragraphes": [
+     "Stresin hiç kapanmaz ve beynin toparlanmak için ihtiyaç duyduğu molayı hiç almaz.",
+     "Bazen gerekli. Her hafta sonu, seni tüketir."
     ]
    }
   },
@@ -224,6 +323,30 @@
      "Sati prolaze bez kretanja, razgovora i dnevnog svetla, i osećaš se umornije nego pre.",
      "Deluje kao odmor. Tvoje telo se ne slaže."
     ]
+   },
+   "ro": {
+    "tier": "D",
+    "nom": "Scroll Toată Sâmbăta",
+    "paragraphes": [
+     "Orele trec fără să te miști, să vorbești cu cineva sau să vezi lumina zilei, și te simți mai obosit ca înainte.",
+     "Pare odihnă. Corpul nu e de acord."
+    ]
+   },
+   "de": {
+    "tier": "D",
+    "nom": "Den Ganzen Samstag Scrollen",
+    "paragraphes": [
+     "Stunden vergehen ohne Bewegung, ohne Gespräch und ohne Tageslicht, und du bist müder als vorher.",
+     "Es fühlt sich nach Ruhe an. Dein Körper sieht das anders."
+    ]
+   },
+   "tr": {
+    "tier": "D",
+    "nom": "Bütün Cumartesi Scroll",
+    "paragraphes": [
+     "Hareket etmeden, kimseyle konuşmadan ya da gün ışığı görmeden saatler geçer ve öncekinden daha yorgun hissedersin.",
+     "Dinlenme gibi gelir. Vücudun aynı fikirde değil."
+    ]
    }
   },
   {
@@ -262,6 +385,30 @@
     "paragraphes": [
      "Vreme sa ljudima koje voliš smanjuje stres i jedna je od najboljih navika za dug život.",
      "Odlično za um, ali sediš sve vreme."
+    ]
+   },
+   "ro": {
+    "tier": "C",
+    "nom": "Cafea cu Prietenii",
+    "paragraphes": [
+     "Timpul cu oameni dragi reduce stresul și e unul dintre cele mai bune obiceiuri pentru o viață lungă.",
+     "Grozav pentru minte, dar stai jos tot timpul."
+    ]
+   },
+   "de": {
+    "tier": "C",
+    "nom": "Kaffee Mit Freunden",
+    "paragraphes": [
+     "Zeit mit Menschen, die du magst, senkt Stress und ist eine der besten Gewohnheiten für ein langes Leben.",
+     "Super für den Kopf, aber du sitzt die ganze Zeit."
+    ]
+   },
+   "tr": {
+    "tier": "C",
+    "nom": "Arkadaşlarla Kahve",
+    "paragraphes": [
+     "Sevdiğin insanlarla zaman stresi azaltır ve uzun bir ömür için en iyi alışkanlıklardan biridir.",
+     "Zihnin için harika ama bütün süre oturuyorsun."
     ]
    }
   },
@@ -302,6 +449,30 @@
      "Jaki mišići pomažu zglobovima, kostima i energiji cele nedelje.",
      "Nije A: drži te dalje od dnevnog svetla."
     ]
+   },
+   "ro": {
+    "tier": "B",
+    "nom": "O Sesiune de Forță",
+    "paragraphes": [
+     "Mușchii puternici îți ajută articulațiile, oasele și energia toată săptămâna.",
+     "Ratează nivelul A: te ține departe de lumina zilei."
+    ]
+   },
+   "de": {
+    "tier": "B",
+    "nom": "Eine Krafteinheit",
+    "paragraphes": [
+     "Starke Muskeln helfen Gelenken, Knochen und deiner Energie die ganze Woche.",
+     "Kein A: Sie hält dich vom Tageslicht fern."
+    ]
+   },
+   "tr": {
+    "tier": "B",
+    "nom": "Bir Kuvvet Seansı",
+    "paragraphes": [
+     "Kaslarını güçlü tutmak bütün hafta eklemlerine, kemiklerine ve enerjine yardım eder.",
+     "A tier'ı kaçırıyor: seni gün ışığından uzak tutuyor."
+    ]
    }
   },
   {
@@ -341,6 +512,30 @@
      "Dnevno svetlo, svež vazduh i ljudi koje voliš, sve u jednom popodnevu.",
      "Savršeno za raspoloženje. Idi peške i penje se."
     ]
+   },
+   "ro": {
+    "tier": "B",
+    "nom": "Un Picnic Afară",
+    "paragraphes": [
+     "Lumina zilei, aer curat și oameni dragi, toate într-o după-amiază.",
+     "Perfect pentru stare. Mergi pe jos până acolo și urcă."
+    ]
+   },
+   "de": {
+    "tier": "B",
+    "nom": "Ein Picknick Draußen",
+    "paragraphes": [
+     "Tageslicht, frische Luft und Menschen, die du liebst, an einem Nachmittag.",
+     "Perfekt für die Laune. Geh zu Fuß hin und es steigt auf."
+    ]
+   },
+   "tr": {
+    "tier": "B",
+    "nom": "Dışarıda Piknik",
+    "paragraphes": [
+     "Gün ışığı, temiz hava ve sevdiklerin, tek bir öğleden sonrada.",
+     "Ruh halin için mükemmel. Yürüyerek git, yükselir."
+    ]
    }
   },
   {
@@ -379,6 +574,30 @@
     "paragraphes": [
      "Sati na nogama napolju, dok srce radi sve vreme a da ne primetiš.",
      "Nije S: malo ko stigne do staze svake nedelje."
+    ]
+   },
+   "ro": {
+    "tier": "A",
+    "nom": "O Drumeție Lungă",
+    "paragraphes": [
+     "Ore în picioare afară, cu inima lucrând tot timpul fără să observi.",
+     "Ratează nivelul S: puțini ajung pe un traseu în fiecare săptămână."
+    ]
+   },
+   "de": {
+    "tier": "A",
+    "nom": "Eine Lange Wanderung",
+    "paragraphes": [
+     "Stunden draußen auf den Beinen, dein Herz arbeitet die ganze Zeit, ohne dass du es merkst.",
+     "Kein S: Nur wenige erreichen jede Woche einen Wanderweg."
+    ]
+   },
+   "tr": {
+    "tier": "A",
+    "nom": "Uzun Bir Doğa Yürüyüşü",
+    "paragraphes": [
+     "Dışarıda saatlerce ayakta, kalbin sen fark etmeden bütün süre çalışırken.",
+     "S tier'ı kaçırıyor: çok az insan her hafta bir patikaya gidebilir."
     ]
    }
   },
@@ -420,6 +639,30 @@
      "Jedan miran sat u kuhinji, i naporna nedelja već ima dobru hranu u sebi.",
      "Slikam kutije aplikacijom Calyra, pa svaki ručak već pokazuje kalorije i proteine."
     ]
+   },
+   "ro": {
+    "tier": "S",
+    "nom": "Mesele Pregătite Duminica",
+    "paragraphes": [
+     "O oră liniștită în bucătărie, iar săptămâna aglomerată are deja mâncare bună în ea.",
+     "Fotografiez caserolele cu aplicația Calyra, așa că fiecare prânz își arată deja caloriile și proteinele."
+    ]
+   },
+   "de": {
+    "tier": "S",
+    "nom": "Sonntags Vorkochen",
+    "paragraphes": [
+     "Eine ruhige Stunde in der Küche, und die volle Woche hat schon gutes Essen drin.",
+     "Ich fotografiere die Boxen mit der Calyra-App, so zeigt jedes Mittagessen schon Kalorien und Eiweiß."
+    ]
+   },
+   "tr": {
+    "tier": "S",
+    "nom": "Pazar Yemek Hazırlığı",
+    "paragraphes": [
+     "Mutfakta sakin bir saat ve önündeki yoğun haftada zaten iyi yemek var.",
+     "Kutuları Calyra uygulamasıyla fotoğraflarım, böylece her öğle yemeği kalorisini ve proteinini zaten gösterir."
+    ]
    }
   },
   {
@@ -458,6 +701,30 @@
     "paragraphes": [
      "Kretanje, dnevno svetlo, hladna voda i ljudi koje voliš. Pobeđuju i telo i um.",
      "Savršeno vikend popodne, ako je voda blizu."
+    ]
+   },
+   "ro": {
+    "tier": "S",
+    "nom": "Înot cu Prietenii",
+    "paragraphes": [
+     "Mișcare, lumina zilei, apă rece și oameni dragi. Câștigă și corpul, și mintea.",
+     "După-amiaza perfectă de weekend, dacă ai apă aproape."
+    ]
+   },
+   "de": {
+    "tier": "S",
+    "nom": "Schwimmen Mit Freunden",
+    "paragraphes": [
+     "Bewegung, Tageslicht, kaltes Wasser und Menschen, die du liebst. Körper und Kopf gewinnen.",
+     "Der perfekte Wochenendnachmittag, wenn Wasser in der Nähe ist."
+    ]
+   },
+   "tr": {
+    "tier": "S",
+    "nom": "Arkadaşlarla Yüzmek",
+    "paragraphes": [
+     "Hareket, gün ışığı, soğuk su ve sevdiğin insanlar. Hem vücudun hem zihnin kazanır.",
+     "Su yakınsa mükemmel bir hafta sonu öğleden sonrası."
     ]
    }
   }

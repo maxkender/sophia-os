@@ -29,10 +29,10 @@
   "titre": "original sound",
   "url": "https://www.tiktok.com/music/original-sound-7695559841083427592"
  },
- "notes": "Full test (pas de post source) : « 10/10 night hobbies that actually work if you have adhd », une accroche jamais faite chez nous, au format « 10/10 … if you have adhd » de @traceygreen589 (sa famille à 705 k, 532 k, 169 k). Couverture : une IRM neuve, propre à ce post (irm-026). Slide Atala sur une photo de course de la banque (231396d9, déjà en tg-008), slide Artura sur un tableau ou un musée de la banque (0e8cca18), cta B pour les deux. Les autres loisirs en Seedream.",
+ "notes": "Full test (pas de post source) : « 10/10 night hobbies that actually work if you have adhd », une accroche jamais faite chez nous, au format « 10/10 … if you have adhd » de @traceygreen589 (sa famille à 705 k, 532 k, 169 k). Couverture : une IRM neuve, propre à ce post (irm-026). Slide Atala sur une photo de course de la banque (231396d9, déjà en tg-008), slide Artura sur un tableau ou un musée de la banque (0e8cca18), cta B pour les deux. Les autres loisirs en Seedream. · 01/12 : la slide Atala devient une slide Calyra (« a lighter late dinner », angle « manger plus sain, comprendre son assiette » d'Adrien, photo de repas de la banque, sans logo ni « pro tip »).",
  "banque": {
   "images/banque/a-cascade.jpg": "0e8cca18-c32a-44e6-a4bf-33f7c5ca1ccd",
-  "images/banque/c-couchant.jpg": "231396d9-2ed5-458a-89e8-1480ab6be172"
+  "images/banque/repas-026.jpg": "198339a8-eda8-44b4-aeaa-07b58bc41565"
  },
  "slides": [
   {
@@ -167,100 +167,136 @@
    }
   },
   {
-   "type": "atala",
-   "photo": "images/banque/c-couchant.jpg",
+   "type": "calyra",
+   "photo": "images/banque/repas-026.jpg",
    "cadrage": {
     "y": 0.5
    },
    "en": {
-    "nom": "a late run",
-    "accroche": "the city is _quiet_ and so is your _head_",
+    "nom": "a lighter late dinner",
+    "accroche": "end the day _at the table_",
     "colonne": [
-     "an evening run burns off the day's energy, so a busy brain is calmer by bedtime",
-     "_pro tip_: atala builds my runs around my goal and adjusts them every week"
+     "a balanced dinner without a screen tells your brain the day is actually over",
+     "i snap my dinner with the calyra app and then leave the phone in the other room"
     ],
-    "chute": "pick a lit route and keep it easy"
-   },
-   "bg": {
-    "nom": "късно бягане",
-    "accroche": "градът е _тих_, а и _главата_ ти",
-    "colonne": [
-     "вечерното бягане изгаря енергията от деня, така че неспокойният мозък е по-спокоен преди сън",
-     "_съвет_: atala нагласява бяганията ми около целта ми и ги променя всяка седмица"
-    ],
-    "chute": "избери осветен маршрут и тичай леко"
+    "chute": "potatoes, greens and chicken on one plate"
    },
    "de": {
-    "nom": "ein später lauf",
-    "accroche": "die stadt ist _ruhig_ und dein _kopf_ auch",
+    "nom": "ein leichteres spätes essen",
+    "accroche": "beende den tag _am tisch_",
     "colonne": [
-     "ein abendlauf baut die energie des tages ab, also ist ein unruhiger kopf vor dem schlafen ruhiger",
-     "_pro tipp_: atala baut meine läufe um mein ziel herum und passt sie jede woche an"
+     "ein ausgewogenes abendessen ohne bildschirm sagt deinem gehirn, dass der tag vorbei ist",
+     "ich fotografiere mein abendessen mit der calyra-app und lasse das handy im anderen zimmer"
     ],
-    "chute": "nimm eine beleuchtete strecke und lauf locker"
+    "chute": "kartoffeln, grünes und hähnchen auf einem teller"
    },
-   "el": {
-    "nom": "ένα αργό τρέξιμο",
-    "accroche": "η πόλη _ησυχάζει_ και το _μυαλό_ σου επίσης",
+   "bg": {
+    "nom": "по-лека късна вечеря",
+    "accroche": "завърши деня _на масата_",
     "colonne": [
-     "ένα βραδινό τρέξιμο καίει την ενέργεια της μέρας, οπότε το μυαλό είναι πιο ήρεμο πριν τον ύπνο",
-     "_μικρό tip_: το atala χτίζει τα τρεξίματά μου γύρω από τον στόχο μου και τα προσαρμόζει κάθε εβδομάδα"
+     "балансирана вечеря без екран казва на мозъка ти, че денят наистина е свършил",
+     "снимам вечерята си с приложението calyra и оставям телефона в другата стая"
     ],
-    "chute": "διάλεξε φωτισμένη διαδρομή και πήγαινε χαλαρά"
+    "chute": "картофи, зеленчуци и пиле в една чиния"
    },
-   "es-419": {
-    "nom": "correr de noche",
-    "accroche": "la ciudad _se calma_ y tu _cabeza_ también",
+   "ro": {
+    "nom": "o cină târzie mai ușoară",
+    "accroche": "încheie ziua _la masă_",
     "colonne": [
-     "correr en la noche quema la energía del día, así que tu cerebro llega más tranquilo a dormir",
-     "_tip extra_: atala arma mis carreras según mi meta y las ajusta cada semana"
+     "o cină echilibrată fără ecran îi spune creierului că ziua chiar s-a terminat",
+     "îmi fotografiez cina cu aplicația calyra și las telefonul în cealaltă cameră"
     ],
-    "chute": "elige una ruta iluminada y ve suave"
-   },
-   "fr": {
-    "nom": "une course tardive",
-    "accroche": "la ville est _calme_ et ta _tête_ aussi",
-    "colonne": [
-     "courir le soir brûle l'énergie de la journée, donc ton cerveau arrive plus calme au coucher",
-     "_petite astuce_: atala construit mes sorties autour de mon objectif et les ajuste chaque semaine"
-    ],
-    "chute": "choisis un parcours éclairé et vas-y doucement"
+    "chute": "cartofi, verdețuri și pui într-o farfurie"
    },
    "hu": {
-    "nom": "késői futás",
-    "accroche": "a város _csendes_, és a _fejed_ is",
+    "nom": "könnyebb késői vacsora",
+    "accroche": "zárd a napot _az asztalnál_",
     "colonne": [
-     "egy esti futás levezeti a nap energiáját, így a pörgő agy lefekvésre megnyugszik",
-     "_pro tip_: az atala a célomhoz igazítja a futásaimat, és minden héten finomít rajtuk"
+     "egy kiegyensúlyozott vacsora képernyő nélkül jelzi az agynak, hogy a nap tényleg véget ért",
+     "a calyra alkalmazással lefotózom a vacsorám, aztán a telefon a másik szobába kerül"
     ],
-    "chute": "válassz kivilágított útvonalat, és fuss lazán"
-   },
-   "it": {
-    "nom": "una corsa tardi",
-    "accroche": "la città è _tranquilla_ e anche la tua _testa_",
-    "colonne": [
-     "una corsa serale brucia l'energia della giornata, così il cervello arriva più calmo a letto",
-     "_piccolo consiglio_: atala costruisce le mie corse intorno al mio obiettivo e le adatta ogni settimana"
-    ],
-    "chute": "scegli un percorso illuminato e vai piano"
-   },
-   "pt-BR": {
-    "nom": "uma corrida tarde",
-    "accroche": "a cidade fica _quieta_ e a sua _cabeça_ também",
-    "colonne": [
-     "uma corrida no fim do dia queima a energia acumulada, então um cérebro agitado fica mais calmo na hora de dormir",
-     "_dica_: o atala monta minhas corridas em torno do meu objetivo e ajusta toda semana"
-    ],
-    "chute": "escolha um caminho iluminado e vá com calma"
+    "chute": "krumpli, zöldség és csirke egy tányéron"
    },
    "sr": {
-    "nom": "kasno trčanje",
-    "accroche": "grad je _miran_, a i tvoja _glava_",
+    "nom": "lakša kasna večera",
+    "accroche": "završi dan _za stolom_",
     "colonne": [
-     "večernje trčanje izbaci energiju dana, pa je užurban mozak mirniji pred spavanje",
-     "_pro tip_: atala pravi moja trčanja prema mom cilju i prilagođava ih svake nedelje"
+     "izbalansirana večera bez ekrana kaže mozgu da je dan stvarno gotov",
+     "slikam večeru aplikacijom calyra i ostavim telefon u drugoj sobi"
     ],
-    "chute": "izaberi osvetljenu rutu i trči lagano"
+    "chute": "krompir, zelenje i piletina na jednom tanjiru"
+   },
+   "pt-BR": {
+    "nom": "um jantar tardio mais leve",
+    "accroche": "termine o dia _à mesa_",
+    "colonne": [
+     "um jantar equilibrado sem tela diz ao cérebro que o dia acabou mesmo",
+     "fotografo o jantar com o app calyra e deixo o celular em outro cômodo"
+    ],
+    "chute": "batata, folhas e frango num prato só"
+   },
+   "fr": {
+    "nom": "un dîner léger le soir",
+    "accroche": "finis la journée _à table_",
+    "colonne": [
+     "un dîner équilibré sans écran dit à ton cerveau que la journée est vraiment finie",
+     "je prends mon dîner avec l'appli calyra puis je laisse le téléphone dans l'autre pièce"
+    ],
+    "chute": "pommes de terre, verdure et poulet dans une assiette"
+   },
+   "it": {
+    "nom": "una cena leggera",
+    "accroche": "chiudi la giornata _a tavola_",
+    "colonne": [
+     "una cena equilibrata senza schermi dice al cervello che la giornata è davvero finita",
+     "fotografo la cena con l'app calyra e poi lascio il telefono nell'altra stanza"
+    ],
+    "chute": "patate, verdure e pollo in un piatto"
+   },
+   "es-419": {
+    "nom": "una cena ligera",
+    "accroche": "cierra el día _en la_ mesa",
+    "colonne": [
+     "una cena balanceada sin pantalla le dice a tu cerebro que el día de verdad terminó",
+     "fotografío mi cena con la app calyra y dejo el celular en otro cuarto"
+    ],
+    "chute": "papas, verdes y pollo en un plato"
+   },
+   "el": {
+    "nom": "ένα ελαφρύ δείπνο",
+    "accroche": "κλείσε τη μέρα _στο τραπέζι_",
+    "colonne": [
+     "ένα ισορροπημένο δείπνο χωρίς οθόνη λέει στον εγκέφαλο ότι η μέρα τελείωσε στ' αλήθεια",
+     "φωτογραφίζω το δείπνο με την εφαρμογή calyra και αφήνω το κινητό στο άλλο δωμάτιο"
+    ],
+    "chute": "πατάτες, χόρτα και κοτόπουλο σε ένα πιάτο"
+   },
+   "tr": {
+    "nom": "daha hafif bir geç akşam yemeği",
+    "accroche": "günü _masada_ bitir",
+    "colonne": [
+     "ekransız dengeli bir akşam yemeği beynine günün gerçekten bittiğini söyler",
+     "akşam yemeğimi calyra uygulamasıyla çekip telefonu diğer odada bırakıyorum"
+    ],
+    "chute": "patates, yeşillik ve tavuk tek tabakta"
+   },
+   "lv": {
+    "nom": "vieglākas vēlās vakariņas",
+    "accroche": "beidz dienu _pie galda_",
+    "colonne": [
+     "sabalansētas vakariņas bez ekrāna pasaka smadzenēm, ka diena tiešām ir galā",
+     "nofotografēju vakariņas ar lietotni calyra un atstāju telefonu citā istabā"
+    ],
+    "chute": "kartupeļi, zaļumi un vista vienā šķīvī"
+   },
+   "cs": {
+    "nom": "lehčí pozdní večeře",
+    "accroche": "zakonči den _u stolu_",
+    "colonne": [
+     "vyvážená večeře bez obrazovky řekne mozku, že den opravdu skončil",
+     "večeři vyfotím v aplikaci calyra a telefon nechám v jiném pokoji"
+    ],
+    "chute": "brambory, zelenina a kuře na jednom talíři"
    }
   },
   {

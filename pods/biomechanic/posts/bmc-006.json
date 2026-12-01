@@ -11,13 +11,19 @@
   "en": "sleep habits ranked for optimal health",
   "it": "tierlist del sonno per una salute ottimale",
   "hu": "alvás tierlist az optimális egészségért",
-  "sr": "tierlista sna za optimalno zdravlje"
+  "sr": "tierlista sna za optimalno zdravlje",
+  "ro": "obiceiuri de somn clasate pentru o sănătate optimă",
+  "de": "schlaf-gewohnheiten im ranking für optimale gesundheit",
+  "tr": "optimal sağlık için uyku alışkanlıkları sıralaması"
  },
  "legendes": {
   "en": "your sleep starts in the morning 🌙 #sleep #health #biohacking #running #wellness",
   "it": "il tuo sonno inizia al mattino 🌙 #sonno #salute #benessere #corsa #biohacking",
   "hu": "az alvásod reggel kezdődik 🌙 #alvás #egészség #biohacking #futás #wellness",
-  "sr": "tvoj san počinje ujutru 🌙 #san #zdravlje #biohacking #trčanje #wellness"
+  "sr": "tvoj san počinje ujutru 🌙 #san #zdravlje #biohacking #trčanje #wellness",
+  "ro": "somnul tău începe dimineața 🌙 #somn #sănătate #biohacking #alergare #wellness",
+  "de": "dein schlaf beginnt am morgen 🌙 #schlaf #gesundheit #biohacking #laufen #wellness",
+  "tr": "uykun sabah başlar 🌙 #uyku #sağlık #biohacking #koşu #wellness"
  },
  "musique": {
   "titre": "Becha (Sped Up)",
@@ -69,6 +75,27 @@
      "*Optimalno* Zdravlje"
     ],
     "note": "(Naučno zasnovano)"
+   },
+   "ro": {
+    "lignes": [
+     "Tierlist Somn",
+     "Sănătate *Optimă*"
+    ],
+    "note": "(Bazat pe știință)"
+   },
+   "de": {
+    "lignes": [
+     "Schlaf Tierlist",
+     "*Optimal* Gesund"
+    ],
+    "note": "(Wissenschaftlich belegt)"
+   },
+   "tr": {
+    "lignes": [
+     "Uyku Tier Listesi",
+     "*Optimal* Sağlık"
+    ],
+    "note": "(Bilime dayalı)"
    }
   },
   {
@@ -107,6 +134,30 @@
     "paragraphes": [
      "Svetli ekrani i beskrajni fidovi drže mozak budnim baš kad bi trebalo da uspori.",
      "Zaspiš kasnije nego što si planirao, a san koji dobiješ je plići."
+    ]
+   },
+   "ro": {
+    "tier": "F",
+    "nom": "Ecrane Până Adormi",
+    "paragraphes": [
+     "Ecranele luminoase și feedurile fără sfârșit îți țin creierul alert exact când ar trebui să se liniștească.",
+     "Adormi mai târziu decât ai plănuit, iar somnul pe care îl prinzi e mai ușor."
+    ]
+   },
+   "de": {
+    "tier": "F",
+    "nom": "Bildschirm Bis Zum Einschlafen",
+    "paragraphes": [
+     "Helle Bildschirme und endlose Feeds halten dein Gehirn wach, genau wenn es runterfahren sollte.",
+     "Du schläfst später ein als geplant, und der Schlaf, den du bekommst, ist leichter."
+    ]
+   },
+   "tr": {
+    "tier": "F",
+    "nom": "Bayılana Kadar Ekran",
+    "paragraphes": [
+     "Parlak ekranlar ve bitmeyen akışlar, beynin yavaşlaması gereken anda onu uyanık tutar.",
+     "Planladığından geç uyursun ve aldığın uyku daha hafif olur."
     ]
    }
   },
@@ -147,6 +198,30 @@
      "Kofein ostaje u telu satima. Popodnevna kafa i dalje deluje kad ležeš.",
      "Možda ćeš i zaspati, ali dubok san plaća cenu."
     ]
+   },
+   "ro": {
+    "tier": "F",
+    "nom": "Cafea După Ora 15",
+    "paragraphes": [
+     "Cafeina rămâne în corp ore întregi. O cafea de după-amiază încă lucrează la ora de culcare.",
+     "Poate tot adormi, dar somnul profund plătește."
+    ]
+   },
+   "de": {
+    "tier": "F",
+    "nom": "Kaffee Nach 15 Uhr",
+    "paragraphes": [
+     "Koffein bleibt stundenlang im Körper. Ein Kaffee am Nachmittag wirkt beim Schlafengehen noch.",
+     "Vielleicht schläfst du trotzdem ein, aber dein Tiefschlaf zahlt dafür."
+    ]
+   },
+   "tr": {
+    "tier": "F",
+    "nom": "15.00'ten Sonra Kahve",
+    "paragraphes": [
+     "Kafein saatlerce vücudunda kalır. Öğleden sonraki kahve yatma saatinde hâlâ çalışıyor.",
+     "Yine de uyuyabilirsin ama derin uykun bedel öder."
+    ]
    }
   },
   {
@@ -185,6 +260,30 @@
     "paragraphes": [
      "Spavanje satima duže vikendom pomera unutrašnji sat, kao da svakog petka menjaš vremensku zonu.",
      "Ponedeljak je užasan jer tvoje telo misli da je još sred noći."
+    ]
+   },
+   "ro": {
+    "tier": "D",
+    "nom": "Lenevit Ore în Weekend",
+    "paragraphes": [
+     "Dormitul ore în plus în weekend îți mută ceasul, ca un zbor peste câteva fusuri orare în fiecare vineri.",
+     "Lunea dimineață e groaznică pentru că pentru corp e încă miezul nopții."
+    ]
+   },
+   "de": {
+    "tier": "D",
+    "nom": "Lange Ausschlafen Am Wochenende",
+    "paragraphes": [
+     "Am Wochenende stundenlang ausschlafen verschiebt deine innere Uhr, als würdest du jeden Freitag ein paar Zeitzonen fliegen.",
+     "Der Montagmorgen ist furchtbar, weil dein Körper denkt, es sei noch mitten in der Nacht."
+    ]
+   },
+   "tr": {
+    "tier": "D",
+    "nom": "Hafta Sonu Uzun Uyumak",
+    "paragraphes": [
+     "Hafta sonu saatlerce uyumak vücut saatini kaydırır, her cuma birkaç saat dilimi uçmuş gibi.",
+     "Pazartesi sabahı berbat hissettirir çünkü vücudun hâlâ gecenin ortasında olduğunu sanır."
     ]
    }
   },
@@ -225,6 +324,30 @@
      "Deluje mirnije od skrolovanja, ali ekran te drži budnim, a sledeće obaveštenje je na jedan dodir.",
      "Bolje od društvenih mreža. Ali to nije isključivanje."
     ]
+   },
+   "ro": {
+    "tier": "D",
+    "nom": "Citit pe Telefon",
+    "paragraphes": [
+     "Pare mai calm decât scrollul, dar ecranul te ține alert, iar următoarea notificare e la un tap distanță.",
+     "Mai bine decât rețelele sociale. Tot nu te deconectezi."
+    ]
+   },
+   "de": {
+    "tier": "D",
+    "nom": "Lesen Am Handy",
+    "paragraphes": [
+     "Es fühlt sich ruhiger an als Scrollen, aber der Bildschirm hält dich wach und die nächste Nachricht ist nur einen Tipp entfernt.",
+     "Besser als Social Media. Trotzdem kein Abschalten."
+    ]
+   },
+   "tr": {
+    "tier": "D",
+    "nom": "Telefondan Okumak",
+    "paragraphes": [
+     "Scroll'dan daha sakin gelir ama ekran seni uyanık tutar ve bir sonraki bildirim bir dokunuş uzakta.",
+     "Sosyal medyadan iyi. Yine de kapanmak değil."
+    ]
    }
   },
   {
@@ -263,6 +386,30 @@
     "paragraphes": [
      "Topla kupka sat-dva pre spavanja pomaže telu da se posle ohladi, a to je signal za san.",
      "Prijatno, i malo pomaže. Lošu rutinu ne popravlja."
+    ]
+   },
+   "ro": {
+    "tier": "C",
+    "nom": "Baie Caldă Înainte de Somn",
+    "paragraphes": [
+     "O baie caldă cu o oră-două înainte de culcare ajută corpul să se răcească după, ceea ce îi spune să doarmă.",
+     "Plăcută și ajută puțin. Nu poate repara o rutină proastă."
+    ]
+   },
+   "de": {
+    "tier": "C",
+    "nom": "Warmes Bad Vor Dem Schlafen",
+    "paragraphes": [
+     "Ein warmes Bad ein bis zwei Stunden vor dem Schlafen hilft dem Körper, danach abzukühlen, und das signalisiert Schlaf.",
+     "Schön, und es hilft ein wenig. Eine schlechte Routine rettet es nicht."
+    ]
+   },
+   "tr": {
+    "tier": "C",
+    "nom": "Yatmadan Önce Ilık Banyo",
+    "paragraphes": [
+     "Yatmadan bir iki saat önce ılık bir banyo vücudunun sonrasında soğumasına yardım eder, bu da ona uyku sinyali verir.",
+     "Güzel ve biraz yardımcı olur. Kötü bir rutini düzeltemez."
     ]
    }
   },
@@ -303,6 +450,30 @@
      "Jako svetlo uveče govori mozgu da je još dan. Prigušeno pomaže telu da se spremi za san.",
      "Lako je, ali samo po sebi jedva nešto menja."
     ]
+   },
+   "ro": {
+    "tier": "C",
+    "nom": "Lumini Slabe Seara",
+    "paragraphes": [
+     "Lumina puternică noaptea îi spune creierului că e încă zi. Dacă o reduci, corpul se pregătește de somn.",
+     "Ușor de făcut, dar singură abia schimbă ceva."
+    ]
+   },
+   "de": {
+    "tier": "C",
+    "nom": "Gedimmtes Licht Am Abend",
+    "paragraphes": [
+     "Helles Licht am Abend sagt deinem Gehirn, es sei noch Tag. Gedimmt hilft es deinem Körper, sich auf den Schlaf vorzubereiten.",
+     "Leicht umzusetzen, aber allein bewegt es kaum etwas."
+    ]
+   },
+   "tr": {
+    "tier": "C",
+    "nom": "Akşam Loş Işıklar",
+    "paragraphes": [
+     "Gece parlak ışıklar beynine hâlâ gündüz olduğunu söyler. Onları kısmak vücudunun uykuya hazırlanmasına yardım eder.",
+     "Yapması kolay ama tek başına pek bir şey değiştirmez."
+    ]
    }
   },
   {
@@ -341,6 +512,30 @@
     "paragraphes": [
      "Telesna temperatura mora da padne da bi zaspao. Sveža, mračna soba to mnogo olakšava.",
      "Lako se sredi, ali ne poništava dan koji radi protiv sna."
+    ]
+   },
+   "ro": {
+    "tier": "B",
+    "nom": "Dormitor Întunecat și Răcoros",
+    "paragraphes": [
+     "Temperatura corpului trebuie să scadă ca să adormi. O cameră răcoroasă și întunecată ușurează mult asta.",
+     "Ușor de rezolvat, dar nu poate anula o zi care luptă cu somnul."
+    ]
+   },
+   "de": {
+    "tier": "B",
+    "nom": "Dunkles, Kühles Zimmer",
+    "paragraphes": [
+     "Deine Körpertemperatur muss sinken, damit du einschläfst. Ein kühler, dunkler Raum macht das viel leichter.",
+     "Leicht zu ändern, kann aber einen Tag gegen den Schlaf nicht ausgleichen."
+    ]
+   },
+   "tr": {
+    "tier": "B",
+    "nom": "Karanlık, Serin Bir Yatak Odası",
+    "paragraphes": [
+     "Uykuya dalmak için vücut ısının düşmesi gerekir. Serin, karanlık bir oda bunu çok kolaylaştırır.",
+     "Düzeltmesi kolay ama uykuyla savaşan bir günü geri alamaz."
     ]
    }
   },
@@ -381,6 +576,30 @@
      "Tvoj unutrašnji sat živi od ritma. Leganje u isto vreme pomaže da brže zaspiš.",
      "Nije A: vreme buđenja je najvažnije."
     ]
+   },
+   "ro": {
+    "tier": "B",
+    "nom": "Aceeași Oră de Culcare",
+    "paragraphes": [
+     "Ceasul intern merge pe ritm. Culcarea la aceeași oră te ajută să adormi repede.",
+     "Ratează nivelul A: ora de trezire contează cel mai mult."
+    ]
+   },
+   "de": {
+    "tier": "B",
+    "nom": "Jeden Abend Gleiche Zeit",
+    "paragraphes": [
+     "Deine innere Uhr lebt vom Rhythmus. Zur gleichen Zeit ins Bett gehen hilft dir, schnell einzuschlafen.",
+     "Kein A: Deine Aufstehzeit zählt am meisten."
+    ]
+   },
+   "tr": {
+    "tier": "B",
+    "nom": "Her Gece Aynı Yatma Saati",
+    "paragraphes": [
+     "İç saatin ritimle çalışır. Aynı saatte yatmak hızlı uykuya dalmayı kolaylaştırır.",
+     "A tier'ı kaçırıyor: en önemlisi uyanma saatin."
+    ]
    }
   },
   {
@@ -419,6 +638,30 @@
     "paragraphes": [
      "Jako svetlo rano u danu podešava unutrašnji sat, pa uveče postaneš pospan u pravo vreme.",
      "Nije S samo zato što većini treba razlog da izađe."
+    ]
+   },
+   "ro": {
+    "tier": "A",
+    "nom": "Lumină Dimineața",
+    "paragraphes": [
+     "Lumina puternică devreme îți setează ceasul intern, așa că te simți somnoros la ora potrivită seara.",
+     "Ratează nivelul S doar pentru că majoritatea au nevoie de un motiv să iasă afară."
+    ]
+   },
+   "de": {
+    "tier": "A",
+    "nom": "Tageslicht Am Morgen",
+    "paragraphes": [
+     "Helles Licht früh am Tag stellt deine innere Uhr, so wirst du abends zur richtigen Zeit müde.",
+     "Nur kein S, weil die meisten einen Grund brauchen, um rauszugehen."
+    ]
+   },
+   "tr": {
+    "tier": "A",
+    "nom": "Sabah Gün Işığı",
+    "paragraphes": [
+     "Günün erken saatlerindeki parlak ışık iç saatini ayarlar, böylece gece doğru saatte uykun gelir.",
+     "S tier'ı sadece çoğu insanın dışarı çıkmak için bir sebebe ihtiyacı olduğu için kaçırıyor."
     ]
    }
   },
@@ -460,6 +703,30 @@
      "Ogroman, težak obrok pred spavanje drži telo zauzetim varenjem kad bi trebalo da uspori.",
      "Lakši tanjir par sati ranije pomaže. Aplikacija Calyra mi pokaže kolika mi je zapravo bila večera."
     ]
+   },
+   "ro": {
+    "tier": "A",
+    "nom": "O Cină Mai Ușoară",
+    "paragraphes": [
+     "O masă uriașă și grea chiar înainte de culcare ține corpul ocupat cu digestia când ar trebui să se liniștească.",
+     "O farfurie mai ușoară cu câteva ore înainte ajută. Aplicația Calyra îmi arată cât de mare era de fapt cina."
+    ]
+   },
+   "de": {
+    "tier": "A",
+    "nom": "Ein Leichteres Abendessen",
+    "paragraphes": [
+     "Eine riesige, schwere Mahlzeit kurz vor dem Schlafen hält deinen Körper mit Verdauen beschäftigt, wenn er runterfahren sollte.",
+     "Ein leichterer Teller ein paar Stunden früher hilft. Die Calyra-App zeigt mir, wie groß mein Abendessen wirklich war."
+    ]
+   },
+   "tr": {
+    "tier": "A",
+    "nom": "Daha Hafif Bir Akşam Yemeği",
+    "paragraphes": [
+     "Yatmadan hemen önce dev, ağır bir öğün, vücudunu yavaşlaması gerekirken sindirimle meşgul eder.",
+     "Birkaç saat önce daha hafif bir tabak yardımcı olur. Calyra uygulaması akşam yemeğimin gerçek boyutunu gösteriyor."
+    ]
    }
   },
   {
@@ -498,6 +765,30 @@
     "paragraphes": [
      "Stalno vreme buđenja drži ceo tvoj ritam: energiju, glad i trenutak kad postaneš pospan.",
      "Svaka druga navika sa liste radi bolje uz nju."
+    ]
+   },
+   "ro": {
+    "tier": "S",
+    "nom": "Aceeași Oră de Trezire",
+    "paragraphes": [
+     "O oră fixă de trezire îți ancorează tot ritmul: energia, foamea și momentul în care ți se face somn.",
+     "Orice alt obicei de pe listă merge mai bine cu ea."
+    ]
+   },
+   "de": {
+    "tier": "S",
+    "nom": "Immer Gleich Aufwachen",
+    "paragraphes": [
+     "Eine feste Aufstehzeit verankert deinen ganzen Rhythmus: deine Energie, deinen Hunger und wann du müde wirst.",
+     "Jede andere Gewohnheit auf dieser Liste wirkt damit besser."
+    ]
+   },
+   "tr": {
+    "tier": "S",
+    "nom": "Aynı Saatte Uyanmak",
+    "paragraphes": [
+     "Sabit bir uyanma saati tüm ritmini sabitler: enerjini, açlığını ve ne zaman uykun geldiğini.",
+     "Bu listedeki diğer her alışkanlık onunla daha iyi işler."
     ]
    }
   }

@@ -1,613 +1,613 @@
 {
-  "id": "tg-037",
-  "type_bleo": "full_test",
-  "titre": {
-    "en": "5 tiny things that quietly help an adhd brain focus",
-    "bg": "5 малки неща, които тихо помагат на адхд мозъка да се фокусира",
-    "cs": "5 drobností, které potichu pomáhají adhd mozku se soustředit",
-    "de": "5 kleine dinge, die einem adhs-gehirn leise beim fokus helfen",
-    "el": "5 μικρά πράγματα που βοηθούν αθόρυβα έναν εγκέφαλο με ΔΕΠΥ να συγκεντρωθεί",
-    "es-419": "5 cositas que ayudan en silencio a un cerebro con tdah a enfocarse",
-    "fr": "5 petits trucs qui aident en douce un cerveau tdah à se concentrer",
-    "hu": "5 apró dolog, ami csendben segít az adhd-s agynak fókuszálni",
-    "it": "5 piccole cose che aiutano in silenzio un cervello adhd a concentrarsi",
-    "lv": "5 sīkumi, kas klusi palīdz adhd smadzenēm koncentrēties",
-    "pt-BR": "5 coisinhas que ajudam em silêncio um cérebro com tdah a focar",
-    "ro": "5 lucruri mici care ajută în liniște un creier cu adhd să se concentreze",
-    "sr": "5 sitnica koje tiho pomažu adhd mozgu da se fokusira",
-    "tr": "dehb'li beynin odaklanmasına sessizce yardım eden 5 küçük şey"
+ "id": "tg-037",
+ "type_bleo": "full_test",
+ "titre": {
+  "en": "5 tiny things that quietly help an adhd brain focus",
+  "bg": "5 малки неща, които тихо помагат на адхд мозъка да се фокусира",
+  "cs": "5 drobností, které potichu pomáhají adhd mozku se soustředit",
+  "de": "5 kleine dinge, die einem adhs-gehirn leise beim fokus helfen",
+  "el": "5 μικρά πράγματα που βοηθούν αθόρυβα έναν εγκέφαλο με ΔΕΠΥ να συγκεντρωθεί",
+  "es-419": "5 cositas que ayudan en silencio a un cerebro con tdah a enfocarse",
+  "fr": "5 petits trucs qui aident en douce un cerveau tdah à se concentrer",
+  "hu": "5 apró dolog, ami csendben segít az adhd-s agynak fókuszálni",
+  "it": "5 piccole cose che aiutano in silenzio un cervello adhd a concentrarsi",
+  "lv": "5 sīkumi, kas klusi palīdz adhd smadzenēm koncentrēties",
+  "pt-BR": "5 coisinhas que ajudam em silêncio um cérebro com tdah a focar",
+  "ro": "5 lucruri mici care ajută în liniște un creier cu adhd să se concentreze",
+  "sr": "5 sitnica koje tiho pomažu adhd mozgu da se fokusira",
+  "tr": "dehb'li beynin odaklanmasına sessizce yardım eden 5 küçük şey"
+ },
+ "legendes": {
+  "en": "#adhd #focus #brain #productivity #selfimprovement",
+  "bg": "#адхд #фокус #мозък #продуктивност #самоусъвършенстване",
+  "cs": "#adhd #fokus #mozek #produktivita #seberozvoj",
+  "de": "#adhs #fokus #gehirn #produktivität #selbstverbesserung",
+  "el": "#δεπυ #συγκεντρωση #εγκεφαλος #παραγωγικοτητα #αυτοβελτιωση",
+  "es-419": "#tdah #enfoque #cerebro #productividad #crecimientopersonal",
+  "fr": "#tdah #concentration #cerveau #productivité #développementpersonnel",
+  "hu": "#adhd #fókusz #agy #produktivitás #önfejlesztés",
+  "it": "#adhd #concentrazione #cervello #produttività #crescitapersonale",
+  "lv": "#adhd #fokuss #smadzenes #produktivitāte #pašattīstība",
+  "pt-BR": "#tdah #foco #cerebro #produtividade #autodesenvolvimento",
+  "ro": "#adhd #focus #creier #productivitate #dezvoltarepersonala",
+  "sr": "#adhd #fokus #mozak #produktivnost #samorazvoj",
+  "tr": "#dehb #odak #beyin #verimlilik #kişiselgelişim"
+ },
+ "musique": {
+  "titre": "original sound",
+  "url": "https://www.tiktok.com/music/original-sound-7695559841083427592"
+ },
+ "notes": "Full test (pas de post source) : « 5 tiny things that quietly help an adhd brain focus », une accroche jamais faite chez nous, au ton de @traceygreen589 (ses listes « 5 signs… », « 10/10 habits… »). Photo « lecture » reprise de tg-016. Couverture : une IRM neuve (irm-037). Slide Atala sur une photo de course de la banque (5cfbcf1b), slide Artura sur un tableau ou un musée de la banque (6dd6a585), cta B pour les deux. Les autres en Seedream. · 01/12 : la slide Atala devient une slide Calyra (#3, « a real lunch », photo de repas de la banque 11078157, cta Calyra A).",
+ "banque": {
+  "images/banque/a-zeus.jpg": "6dd6a585-f141-488e-994e-1191e6be87f6",
+  "images/banque/repas-037.jpg": "11078157-9f04-4d68-967a-8a2a827a00d8"
+ },
+ "slides": [
+  {
+   "type": "couverture",
+   "photo": "images/photos/irm-037.jpg",
+   "en": {
+    "titre": "5 tiny things that quietly help\nan adhd brain focus",
+    "note": "(neuroscience backed)"
+   },
+   "bg": {
+    "titre": "5 малки неща, които тихо\nпомагат на адхд фокуса",
+    "note": "(подкрепено от невронауката)"
+   },
+   "cs": {
+    "titre": "5 drobností, které potichu\npomáhají adhd mozku",
+    "note": "(podloženo neurovědou)"
+   },
+   "de": {
+    "titre": "5 kleine dinge, die adhs-\nköpfen leise beim fokus helfen",
+    "note": "(neurowissenschaftlich belegt)"
+   },
+   "el": {
+    "titre": "5 μικρά πράγματα που βοηθούν\nτη συγκέντρωση με ΔΕΠΥ",
+    "note": "(με βάση τη νευροεπιστήμη)"
+   },
+   "es-419": {
+    "titre": "5 cositas que ayudan a un\ncerebro con tdah a enfocarse",
+    "note": "(respaldado por la neurociencia)"
+   },
+   "fr": {
+    "titre": "5 petits trucs qui aident\nun cerveau tdah à se concentrer",
+    "note": "(selon les neurosciences)"
+   },
+   "hu": {
+    "titre": "5 apró dolog, ami segít az\nadhd-s agynak fókuszálni",
+    "note": "(idegtudományi alapon)"
+   },
+   "it": {
+    "titre": "5 piccole cose che aiutano\nun cervello adhd a concentrarsi",
+    "note": "(basato sulle neuroscienze)"
+   },
+   "lv": {
+    "titre": "5 sīkumi, kas klusi palīdz\nadhd smadzenēm fokusēties",
+    "note": "(balstīts neirozinātnē)"
+   },
+   "pt-BR": {
+    "titre": "5 coisinhas que ajudam um\ncérebro com tdah a focar",
+    "note": "(baseado em neurociência)"
+   },
+   "ro": {
+    "titre": "5 lucruri mici care ajută\nfocusul unui creier cu adhd",
+    "note": "(susținut de neuroștiință)"
+   },
+   "sr": {
+    "titre": "5 sitnica koje pomažu adhd\nmozgu da se fokusira",
+    "note": "(potvrđeno neuronaukom)"
+   },
+   "tr": {
+    "titre": "dehb'li beyne sessizce\nodak veren 5 küçük şey",
+    "note": "(nörobilim destekli)"
+   }
   },
-  "legendes": {
-    "en": "#adhd #focus #brain #productivity #selfimprovement",
-    "bg": "#адхд #фокус #мозък #продуктивност #самоусъвършенстване",
-    "cs": "#adhd #fokus #mozek #produktivita #seberozvoj",
-    "de": "#adhs #fokus #gehirn #produktivität #selbstverbesserung",
-    "el": "#δεπυ #συγκεντρωση #εγκεφαλος #παραγωγικοτητα #αυτοβελτιωση",
-    "es-419": "#tdah #enfoque #cerebro #productividad #crecimientopersonal",
-    "fr": "#tdah #concentration #cerveau #productivité #développementpersonnel",
-    "hu": "#adhd #fókusz #agy #produktivitás #önfejlesztés",
-    "it": "#adhd #concentrazione #cervello #produttività #crescitapersonale",
-    "lv": "#adhd #fokuss #smadzenes #produktivitāte #pašattīstība",
-    "pt-BR": "#tdah #foco #cerebro #produtividade #autodesenvolvimento",
-    "ro": "#adhd #focus #creier #productivitate #dezvoltarepersonala",
-    "sr": "#adhd #fokus #mozak #produktivnost #samorazvoj",
-    "tr": "#dehb #odak #beyin #verimlilik #kişiselgelişim"
+  {
+   "type": "loisir",
+   "photo": "images/photos/lumiere-matin.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "work next to a window",
+    "accroche": "daylight makes the _first hour_ _easier_",
+    "colonne": [
+     "natural light and a view outside make it easier to sit down and start, without a screen to hide behind"
+    ],
+    "chute": "move your desk closer to the light"
+   },
+   "bg": {
+    "nom": "работа до прозореца",
+    "accroche": "дневната светлина прави _първия час_ _по-лесен_",
+    "colonne": [
+     "естествената светлина и гледката навън улесняват сядането и започването, без екран, зад който да се скриеш"
+    ],
+    "chute": "премести бюрото си по-близо до светлината"
+   },
+   "cs": {
+    "nom": "pracuj u okna",
+    "accroche": "denní světlo _usnadní_ _první hodinu_",
+    "colonne": [
+     "přirozené světlo a výhled ven usnadní si sednout a začít, bez obrazovky, za kterou se schovat"
+    ],
+    "chute": "posuň stůl blíž ke světlu"
+   },
+   "de": {
+    "nom": "am fenster arbeiten",
+    "accroche": "tageslicht macht die _erste stunde_ _leichter_",
+    "colonne": [
+     "natürliches licht und ein blick nach draußen machen es leichter, sich hinzusetzen und anzufangen, ohne bildschirm als versteck"
+    ],
+    "chute": "rück deinen tisch näher ans licht"
+   },
+   "el": {
+    "nom": "δουλειά δίπλα στο παράθυρο",
+    "accroche": "το φως κάνει _την πρώτη_ _ώρα_ πιο εύκολη",
+    "colonne": [
+     "το φυσικό φως και η θέα έξω κάνουν πιο εύκολο να κάτσεις και να ξεκινήσεις, χωρίς οθόνη για να κρυφτείς"
+    ],
+    "chute": "φέρε το γραφείο πιο κοντά στο φως"
+   },
+   "es-419": {
+    "nom": "trabajar junto a una ventana",
+    "accroche": "la luz hace _la primera_ _hora_ más fácil",
+    "colonne": [
+     "la luz natural y una vista afuera hacen más fácil sentarte y empezar, sin pantalla detrás de la cual esconderte"
+    ],
+    "chute": "acerca tu escritorio a la luz"
+   },
+   "fr": {
+    "nom": "travailler près d'une fenêtre",
+    "accroche": "la lumière rend _la première_ _heure_ plus facile",
+    "colonne": [
+     "la lumière du jour et une vue dehors aident à s'asseoir et commencer, sans écran derrière lequel se cacher"
+    ],
+    "chute": "rapproche ton bureau de la lumière"
+   },
+   "hu": {
+    "nom": "dolgozz ablak mellett",
+    "accroche": "a nappali fény _könnyebbé_ teszi _az első órát_",
+    "colonne": [
+     "a természetes fény és a kilátás segít leülni és elkezdeni, képernyő nélkül, ami mögé bújhatnál"
+    ],
+    "chute": "tedd az asztalod közelebb a fényhez"
+   },
+   "it": {
+    "nom": "lavorare vicino a una finestra",
+    "accroche": "la luce rende _la prima_ _ora_ più facile",
+    "colonne": [
+     "la luce naturale e una vista fuori rendono più facile sedersi e iniziare, senza uno schermo dietro cui nascondersi"
+    ],
+    "chute": "avvicina la scrivania alla luce"
+   },
+   "lv": {
+    "nom": "strādā pie loga",
+    "accroche": "dienasgaisma padara _pirmo stundu_ _vieglāku_",
+    "colonne": [
+     "dabiskā gaisma un skats ārā atvieglo apsēšanos un sākšanu, bez ekrāna, aiz kura slēpties"
+    ],
+    "chute": "pabīdi galdu tuvāk gaismai"
+   },
+   "pt-BR": {
+    "nom": "trabalhe perto da janela",
+    "accroche": "a luz do dia deixa _a primeira hora_ _mais fácil_",
+    "colonne": [
+     "luz natural e uma vista lá fora ajudam a sentar e começar, sem uma tela para se esconder"
+    ],
+    "chute": "leve sua mesa para perto da luz"
+   },
+   "ro": {
+    "nom": "lucrul lângă fereastră",
+    "accroche": "lumina zilei face _prima oră_ _mai ușoară_",
+    "colonne": [
+     "lumina naturală și o privire afară fac mai ușor să te așezi și să începi, fără un ecran în spatele căruia să te ascunzi"
+    ],
+    "chute": "mută-ți biroul mai aproape de lumină"
+   },
+   "sr": {
+    "nom": "radi pored prozora",
+    "accroche": "dnevno svetlo _olakšava_ _prvi sat_",
+    "colonne": [
+     "prirodno svetlo i pogled napolje olakšavaju da sedneš i počneš, bez ekrana iza kog se kriješ"
+    ],
+    "chute": "pomeri sto bliže svetlu"
+   },
+   "tr": {
+    "nom": "pencere kenarında çalış",
+    "accroche": "gün ışığı _ilk saati_ _kolaylaştırır_",
+    "colonne": [
+     "doğal ışık ve dışarıya bakan bir manzara, arkasına saklanacak bir ekran olmadan oturup başlamayı kolaylaştırır"
+    ],
+    "chute": "masanı ışığa yaklaştır"
+   }
   },
-  "musique": {
-    "titre": "original sound",
-    "url": "https://www.tiktok.com/music/original-sound-7695559841083427592"
+  {
+   "type": "calyra",
+   "photo": "images/banque/repas-037.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "a real lunch",
+    "accroche": "not chips at _your desk_",
+    "colonne": [
+     "a meal with protein keeps your energy flat instead of spiking and crashing mid-afternoon",
+     "_pro tip_: i snap my plate with the calyra app and it estimates the calories and macros"
+    ],
+    "chute": "a bowl you can eat in ten minutes away from the screen"
+   }
   },
-  "notes": "Full test (pas de post source) : « 5 tiny things that quietly help an adhd brain focus », une accroche jamais faite chez nous, au ton de @traceygreen589 (ses listes « 5 signs… », « 10/10 habits… »). Photo « lecture » reprise de tg-016. Couverture : une IRM neuve (irm-037). Slide Atala sur une photo de course de la banque (5cfbcf1b), slide Artura sur un tableau ou un musée de la banque (6dd6a585), cta B pour les deux. Les autres en Seedream. · 01/12 : la slide Atala devient une slide Calyra (#3, « a real lunch », photo de repas de la banque 11078157, cta Calyra A).",
-  "banque": {
-    "images/banque/a-zeus.jpg": "6dd6a585-f141-488e-994e-1191e6be87f6",
-    "images/banque/repas-037.jpg": "11078157-9f04-4d68-967a-8a2a827a00d8"
+  {
+   "type": "loisir",
+   "photo": "images/photos/bureau-vide.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "one thing on your desk",
+    "accroche": "nothing else to _pick up_, nothing to _distract_",
+    "colonne": [
+     "a clear desk means fewer things pulling at your attention, so the one task wins"
+    ],
+    "chute": "clear it every night before bed"
+   },
+   "bg": {
+    "nom": "едно нещо на бюрото",
+    "accroche": "нищо за _вдигане_, нищо за _разсейване_",
+    "colonne": [
+     "празното бюро значи по-малко неща, които дърпат вниманието ти, така задачата печели"
+    ],
+    "chute": "разчиствай го всяка вечер преди сън"
+   },
+   "cs": {
+    "nom": "jedna věc na stole",
+    "accroche": "nic dalšího _do ruky_, nic, co _rozptyluje_",
+    "colonne": [
+     "prázdný stůl znamená méně věcí, které tahají tvou pozornost, takže vyhraje ten jeden úkol"
+    ],
+    "chute": "ukliď ho každý večer před spaním"
+   },
+   "de": {
+    "nom": "ein ding auf dem tisch",
+    "accroche": "nichts zum _aufheben_, nichts zum _ablenken_",
+    "colonne": [
+     "ein leerer tisch heißt weniger dinge, die an deiner aufmerksamkeit ziehen, also gewinnt die eine aufgabe"
+    ],
+    "chute": "räum ihn jeden abend vor dem schlafen auf"
+   },
+   "el": {
+    "nom": "ένα πράγμα στο γραφείο",
+    "accroche": "τίποτα άλλο να _πιάσεις_, τίποτα να _σε αποσπάσει_",
+    "colonne": [
+     "ένα άδειο γραφείο σημαίνει λιγότερα πράγματα που τραβάνε την προσοχή σου, οπότε κερδίζει η δουλειά"
+    ],
+    "chute": "άδειασέ το κάθε βράδυ πριν τον ύπνο"
+   },
+   "es-419": {
+    "nom": "una sola cosa en tu escritorio",
+    "accroche": "nada más que _agarrar_, nada que _te distraiga_",
+    "colonne": [
+     "un escritorio despejado significa menos cosas jalando tu atención, así que gana la tarea"
+    ],
+    "chute": "despéjalo cada noche antes de dormir"
+   },
+   "fr": {
+    "nom": "une seule chose sur ton bureau",
+    "accroche": "rien d'autre à _attraper_, rien pour _te distraire_",
+    "colonne": [
+     "un bureau vide, c'est moins de choses qui tirent sur ton attention, alors la tâche gagne"
+    ],
+    "chute": "vide-le chaque soir avant de dormir"
+   },
+   "hu": {
+    "nom": "egy dolog az asztalon",
+    "accroche": "semmi mást _felvenni_, semmi _zavaró_",
+    "colonne": [
+     "az üres asztal kevesebb dolgot jelent, ami a figyelmedet húzza, így az az egy feladat nyer"
+    ],
+    "chute": "minden este lefekvés előtt pakold le"
+   },
+   "it": {
+    "nom": "una sola cosa sulla scrivania",
+    "accroche": "niente altro da _prendere_, niente che _distragga_",
+    "colonne": [
+     "una scrivania sgombra vuol dire meno cose che tirano la tua attenzione, così vince il compito"
+    ],
+    "chute": "sgomberala ogni sera prima di dormire"
+   },
+   "lv": {
+    "nom": "viena lieta uz galda",
+    "accroche": "nekā cita, ko _paņemt_, nekā, kas _novērš_",
+    "colonne": [
+     "tukšs galds nozīmē mazāk lietu, kas rauj tavu uzmanību, tāpēc uzvar viens uzdevums"
+    ],
+    "chute": "satīri to katru vakaru pirms gulētiešanas"
+   },
+   "pt-BR": {
+    "nom": "uma coisa só na mesa",
+    "accroche": "nada mais para _pegar_, nada para _distrair_",
+    "colonne": [
+     "uma mesa limpa significa menos coisas puxando sua atenção, então a tarefa ganha"
+    ],
+    "chute": "arrume toda noite antes de dormir"
+   },
+   "ro": {
+    "nom": "un singur lucru pe birou",
+    "accroche": "nimic de _luat_, nimic care să te _distragă_",
+    "colonne": [
+     "un birou liber înseamnă mai puține lucruri care îți trag atenția, așa că sarcina câștigă"
+    ],
+    "chute": "golește-l în fiecare seară înainte de somn"
+   },
+   "sr": {
+    "nom": "jedna stvar na stolu",
+    "accroche": "ništa drugo da _uzmeš_, ništa da te _ometa_",
+    "colonne": [
+     "čist sto znači manje stvari koje ti vuku pažnju, pa jedan zadatak pobeđuje"
+    ],
+    "chute": "raščisti ga svako veče pred spavanje"
+   },
+   "tr": {
+    "nom": "masanda tek bir şey",
+    "accroche": "_alacak_ başka bir şey yok, _dağıtacak_ hiçbir şey",
+    "colonne": [
+     "boş bir masa, dikkatini çeken daha az şey demek, böylece tek görev kazanır"
+    ],
+    "chute": "her gece yatmadan önce topla"
+   }
   },
-  "slides": [
-    {
-      "type": "couverture",
-      "photo": "images/photos/irm-037.jpg",
-      "en": {
-        "titre": "5 tiny things that quietly help\nan adhd brain focus",
-        "note": "(neuroscience backed)"
-      },
-      "bg": {
-        "titre": "5 малки неща, които тихо\nпомагат на адхд фокуса",
-        "note": "(подкрепено от невронауката)"
-      },
-      "cs": {
-        "titre": "5 drobností, které potichu\npomáhají adhd mozku",
-        "note": "(podloženo neurovědou)"
-      },
-      "de": {
-        "titre": "5 kleine dinge, die adhs-\nköpfen leise beim fokus helfen",
-        "note": "(neurowissenschaftlich belegt)"
-      },
-      "el": {
-        "titre": "5 μικρά πράγματα που βοηθούν\nτη συγκέντρωση με ΔΕΠΥ",
-        "note": "(με βάση τη νευροεπιστήμη)"
-      },
-      "es-419": {
-        "titre": "5 cositas que ayudan a un\ncerebro con tdah a enfocarse",
-        "note": "(respaldado por la neurociencia)"
-      },
-      "fr": {
-        "titre": "5 petits trucs qui aident\nun cerveau tdah à se concentrer",
-        "note": "(selon les neurosciences)"
-      },
-      "hu": {
-        "titre": "5 apró dolog, ami segít az\nadhd-s agynak fókuszálni",
-        "note": "(idegtudományi alapon)"
-      },
-      "it": {
-        "titre": "5 piccole cose che aiutano\nun cervello adhd a concentrarsi",
-        "note": "(basato sulle neuroscienze)"
-      },
-      "lv": {
-        "titre": "5 sīkumi, kas klusi palīdz\nadhd smadzenēm fokusēties",
-        "note": "(balstīts neirozinātnē)"
-      },
-      "pt-BR": {
-        "titre": "5 coisinhas que ajudam um\ncérebro com tdah a focar",
-        "note": "(baseado em neurociência)"
-      },
-      "ro": {
-        "titre": "5 lucruri mici care ajută\nfocusul unui creier cu adhd",
-        "note": "(susținut de neuroștiință)"
-      },
-      "sr": {
-        "titre": "5 sitnica koje pomažu adhd\nmozgu da se fokusira",
-        "note": "(potvrđeno neuronaukom)"
-      },
-      "tr": {
-        "titre": "dehb'li beyne sessizce\nodak veren 5 küçük şey",
-        "note": "(nörobilim destekli)"
-      }
-    },
-    {
-      "type": "loisir",
-      "photo": "images/photos/lumiere-matin.jpg",
-      "cadrage": {
-        "y": 0.5
-      },
-      "en": {
-        "nom": "work next to a window",
-        "accroche": "daylight makes the _first hour_ _easier_",
-        "colonne": [
-          "natural light and a view outside make it easier to sit down and start, without a screen to hide behind"
-        ],
-        "chute": "move your desk closer to the light"
-      },
-      "bg": {
-        "nom": "работа до прозореца",
-        "accroche": "дневната светлина прави _първия час_ _по-лесен_",
-        "colonne": [
-          "естествената светлина и гледката навън улесняват сядането и започването, без екран, зад който да се скриеш"
-        ],
-        "chute": "премести бюрото си по-близо до светлината"
-      },
-      "cs": {
-        "nom": "pracuj u okna",
-        "accroche": "denní světlo _usnadní_ _první hodinu_",
-        "colonne": [
-          "přirozené světlo a výhled ven usnadní si sednout a začít, bez obrazovky, za kterou se schovat"
-        ],
-        "chute": "posuň stůl blíž ke světlu"
-      },
-      "de": {
-        "nom": "am fenster arbeiten",
-        "accroche": "tageslicht macht die _erste stunde_ _leichter_",
-        "colonne": [
-          "natürliches licht und ein blick nach draußen machen es leichter, sich hinzusetzen und anzufangen, ohne bildschirm als versteck"
-        ],
-        "chute": "rück deinen tisch näher ans licht"
-      },
-      "el": {
-        "nom": "δουλειά δίπλα στο παράθυρο",
-        "accroche": "το φως κάνει _την πρώτη_ _ώρα_ πιο εύκολη",
-        "colonne": [
-          "το φυσικό φως και η θέα έξω κάνουν πιο εύκολο να κάτσεις και να ξεκινήσεις, χωρίς οθόνη για να κρυφτείς"
-        ],
-        "chute": "φέρε το γραφείο πιο κοντά στο φως"
-      },
-      "es-419": {
-        "nom": "trabajar junto a una ventana",
-        "accroche": "la luz hace _la primera_ _hora_ más fácil",
-        "colonne": [
-          "la luz natural y una vista afuera hacen más fácil sentarte y empezar, sin pantalla detrás de la cual esconderte"
-        ],
-        "chute": "acerca tu escritorio a la luz"
-      },
-      "fr": {
-        "nom": "travailler près d'une fenêtre",
-        "accroche": "la lumière rend _la première_ _heure_ plus facile",
-        "colonne": [
-          "la lumière du jour et une vue dehors aident à s'asseoir et commencer, sans écran derrière lequel se cacher"
-        ],
-        "chute": "rapproche ton bureau de la lumière"
-      },
-      "hu": {
-        "nom": "dolgozz ablak mellett",
-        "accroche": "a nappali fény _könnyebbé_ teszi _az első órát_",
-        "colonne": [
-          "a természetes fény és a kilátás segít leülni és elkezdeni, képernyő nélkül, ami mögé bújhatnál"
-        ],
-        "chute": "tedd az asztalod közelebb a fényhez"
-      },
-      "it": {
-        "nom": "lavorare vicino a una finestra",
-        "accroche": "la luce rende _la prima_ _ora_ più facile",
-        "colonne": [
-          "la luce naturale e una vista fuori rendono più facile sedersi e iniziare, senza uno schermo dietro cui nascondersi"
-        ],
-        "chute": "avvicina la scrivania alla luce"
-      },
-      "lv": {
-        "nom": "strādā pie loga",
-        "accroche": "dienasgaisma padara _pirmo stundu_ _vieglāku_",
-        "colonne": [
-          "dabiskā gaisma un skats ārā atvieglo apsēšanos un sākšanu, bez ekrāna, aiz kura slēpties"
-        ],
-        "chute": "pabīdi galdu tuvāk gaismai"
-      },
-      "pt-BR": {
-        "nom": "trabalhe perto da janela",
-        "accroche": "a luz do dia deixa _a primeira hora_ _mais fácil_",
-        "colonne": [
-          "luz natural e uma vista lá fora ajudam a sentar e começar, sem uma tela para se esconder"
-        ],
-        "chute": "leve sua mesa para perto da luz"
-      },
-      "ro": {
-        "nom": "lucrul lângă fereastră",
-        "accroche": "lumina zilei face _prima oră_ _mai ușoară_",
-        "colonne": [
-          "lumina naturală și o privire afară fac mai ușor să te așezi și să începi, fără un ecran în spatele căruia să te ascunzi"
-        ],
-        "chute": "mută-ți biroul mai aproape de lumină"
-      },
-      "sr": {
-        "nom": "radi pored prozora",
-        "accroche": "dnevno svetlo _olakšava_ _prvi sat_",
-        "colonne": [
-          "prirodno svetlo i pogled napolje olakšavaju da sedneš i počneš, bez ekrana iza kog se kriješ"
-        ],
-        "chute": "pomeri sto bliže svetlu"
-      },
-      "tr": {
-        "nom": "pencere kenarında çalış",
-        "accroche": "gün ışığı _ilk saati_ _kolaylaştırır_",
-        "colonne": [
-          "doğal ışık ve dışarıya bakan bir manzara, arkasına saklanacak bir ekran olmadan oturup başlamayı kolaylaştırır"
-        ],
-        "chute": "masanı ışığa yaklaştır"
-      }
-    },
-    {
-      "type": "calyra",
-      "photo": "images/banque/repas-037.jpg",
-      "cadrage": {
-        "y": 0.5
-      },
-      "en": {
-        "nom": "a real lunch",
-        "accroche": "not chips at _your desk_",
-        "colonne": [
-          "a meal with protein keeps your energy flat instead of spiking and crashing mid-afternoon",
-          "_pro tip_: i snap my plate with the calyra app and it estimates the calories and macros"
-        ],
-        "chute": "a bowl you can eat in ten minutes away from the screen"
-      }
-    },
-    {
-      "type": "loisir",
-      "photo": "images/photos/bureau-vide.jpg",
-      "cadrage": {
-        "y": 0.5
-      },
-      "en": {
-        "nom": "one thing on your desk",
-        "accroche": "nothing else to _pick up_, nothing to _distract_",
-        "colonne": [
-          "a clear desk means fewer things pulling at your attention, so the one task wins"
-        ],
-        "chute": "clear it every night before bed"
-      },
-      "bg": {
-        "nom": "едно нещо на бюрото",
-        "accroche": "нищо за _вдигане_, нищо за _разсейване_",
-        "colonne": [
-          "празното бюро значи по-малко неща, които дърпат вниманието ти, така задачата печели"
-        ],
-        "chute": "разчиствай го всяка вечер преди сън"
-      },
-      "cs": {
-        "nom": "jedna věc na stole",
-        "accroche": "nic dalšího _do ruky_, nic, co _rozptyluje_",
-        "colonne": [
-          "prázdný stůl znamená méně věcí, které tahají tvou pozornost, takže vyhraje ten jeden úkol"
-        ],
-        "chute": "ukliď ho každý večer před spaním"
-      },
-      "de": {
-        "nom": "ein ding auf dem tisch",
-        "accroche": "nichts zum _aufheben_, nichts zum _ablenken_",
-        "colonne": [
-          "ein leerer tisch heißt weniger dinge, die an deiner aufmerksamkeit ziehen, also gewinnt die eine aufgabe"
-        ],
-        "chute": "räum ihn jeden abend vor dem schlafen auf"
-      },
-      "el": {
-        "nom": "ένα πράγμα στο γραφείο",
-        "accroche": "τίποτα άλλο να _πιάσεις_, τίποτα να _σε αποσπάσει_",
-        "colonne": [
-          "ένα άδειο γραφείο σημαίνει λιγότερα πράγματα που τραβάνε την προσοχή σου, οπότε κερδίζει η δουλειά"
-        ],
-        "chute": "άδειασέ το κάθε βράδυ πριν τον ύπνο"
-      },
-      "es-419": {
-        "nom": "una sola cosa en tu escritorio",
-        "accroche": "nada más que _agarrar_, nada que _te distraiga_",
-        "colonne": [
-          "un escritorio despejado significa menos cosas jalando tu atención, así que gana la tarea"
-        ],
-        "chute": "despéjalo cada noche antes de dormir"
-      },
-      "fr": {
-        "nom": "une seule chose sur ton bureau",
-        "accroche": "rien d'autre à _attraper_, rien pour _te distraire_",
-        "colonne": [
-          "un bureau vide, c'est moins de choses qui tirent sur ton attention, alors la tâche gagne"
-        ],
-        "chute": "vide-le chaque soir avant de dormir"
-      },
-      "hu": {
-        "nom": "egy dolog az asztalon",
-        "accroche": "semmi mást _felvenni_, semmi _zavaró_",
-        "colonne": [
-          "az üres asztal kevesebb dolgot jelent, ami a figyelmedet húzza, így az az egy feladat nyer"
-        ],
-        "chute": "minden este lefekvés előtt pakold le"
-      },
-      "it": {
-        "nom": "una sola cosa sulla scrivania",
-        "accroche": "niente altro da _prendere_, niente che _distragga_",
-        "colonne": [
-          "una scrivania sgombra vuol dire meno cose che tirano la tua attenzione, così vince il compito"
-        ],
-        "chute": "sgomberala ogni sera prima di dormire"
-      },
-      "lv": {
-        "nom": "viena lieta uz galda",
-        "accroche": "nekā cita, ko _paņemt_, nekā, kas _novērš_",
-        "colonne": [
-          "tukšs galds nozīmē mazāk lietu, kas rauj tavu uzmanību, tāpēc uzvar viens uzdevums"
-        ],
-        "chute": "satīri to katru vakaru pirms gulētiešanas"
-      },
-      "pt-BR": {
-        "nom": "uma coisa só na mesa",
-        "accroche": "nada mais para _pegar_, nada para _distrair_",
-        "colonne": [
-          "uma mesa limpa significa menos coisas puxando sua atenção, então a tarefa ganha"
-        ],
-        "chute": "arrume toda noite antes de dormir"
-      },
-      "ro": {
-        "nom": "un singur lucru pe birou",
-        "accroche": "nimic de _luat_, nimic care să te _distragă_",
-        "colonne": [
-          "un birou liber înseamnă mai puține lucruri care îți trag atenția, așa că sarcina câștigă"
-        ],
-        "chute": "golește-l în fiecare seară înainte de somn"
-      },
-      "sr": {
-        "nom": "jedna stvar na stolu",
-        "accroche": "ništa drugo da _uzmeš_, ništa da te _ometa_",
-        "colonne": [
-          "čist sto znači manje stvari koje ti vuku pažnju, pa jedan zadatak pobeđuje"
-        ],
-        "chute": "raščisti ga svako veče pred spavanje"
-      },
-      "tr": {
-        "nom": "masanda tek bir şey",
-        "accroche": "_alacak_ başka bir şey yok, _dağıtacak_ hiçbir şey",
-        "colonne": [
-          "boş bir masa, dikkatini çeken daha az şey demek, böylece tek görev kazanır"
-        ],
-        "chute": "her gece yatmadan önce topla"
-      }
-    },
-    {
-      "type": "artura",
-      "photo": "images/banque/a-zeus.jpg",
-      "cadrage": {
-        "y": 0.4
-      },
-      "en": {
-        "nom": "one painting as a break",
-        "accroche": "a _real_ break that isn't _a feed_",
-        "colonne": [
-          "a few minutes with one painting rests your eyes and your brain without dragging you into a scroll",
-          "_pro tip_: artura gives me one painting a day and the story behind it, in a few minutes"
-        ],
-        "chute": "look at one painting between two tasks"
-      },
-      "bg": {
-        "nom": "една картина за почивка",
-        "accroche": "_истинска_ почивка, която _не е фийд_",
-        "colonne": [
-          "няколко минути с една картина отпускат очите и мозъка, без да те дърпат в скролване",
-          "_съвет_: artura ми дава по една картина на ден и историята зад нея, за няколко минути"
-        ],
-        "chute": "гледай една картина между две задачи"
-      },
-      "cs": {
-        "nom": "jeden obraz jako pauza",
-        "accroche": "_skutečná_ pauza, která _není feed_",
-        "colonne": [
-          "pár minut s jedním obrazem odpočine očím i mozku, aniž by tě vtáhl do scrollování",
-          "_tip_: aplikace artura mi každý den dá jeden obraz a příběh za ním, za pár minut"
-        ],
-        "chute": "podívej se na obraz mezi dvěma úkoly"
-      },
-      "de": {
-        "nom": "ein gemälde als pause",
-        "accroche": "eine _echte_ pause, die _kein feed_ ist",
-        "colonne": [
-          "ein paar minuten mit einem gemälde entspannen augen und kopf, ohne dich ins scrollen zu ziehen",
-          "_pro tipp_: artura zeigt mir jeden tag ein gemälde und die geschichte dahinter, in ein paar minuten"
-        ],
-        "chute": "schau zwischen zwei aufgaben ein gemälde an"
-      },
-      "el": {
-        "nom": "ένας πίνακας για διάλειμμα",
-        "accroche": "ένα _αληθινό διάλειμμα_ που δεν είναι _feed_",
-        "colonne": [
-          "λίγα λεπτά με έναν πίνακα ξεκουράζουν τα μάτια και το μυαλό χωρίς να σε ρουφήξει το σκρολ",
-          "_μικρό tip_: το artura μου δίνει έναν πίνακα τη μέρα και την ιστορία του, σε λίγα λεπτά"
-        ],
-        "chute": "κοίτα έναν πίνακα ανάμεσα σε δύο δουλειές"
-      },
-      "es-419": {
-        "nom": "una pintura como pausa",
-        "accroche": "una _pausa real_ que no es _un feed_",
-        "colonne": [
-          "unos minutos con una pintura descansan tus ojos y tu cerebro sin arrastrarte a un scroll",
-          "_tip extra_: artura me da una pintura al día y la historia detrás, en pocos minutos"
-        ],
-        "chute": "mira una pintura entre dos tareas"
-      },
-      "fr": {
-        "nom": "un tableau comme pause",
-        "accroche": "une _vraie pause_ qui n'est pas _un feed_",
-        "colonne": [
-          "quelques minutes avec un tableau reposent tes yeux et ton cerveau sans t'entraîner dans un scroll",
-          "_petite astuce_: artura me donne un tableau par jour et son histoire, en quelques minutes"
-        ],
-        "chute": "regarde un tableau entre deux tâches"
-      },
-      "hu": {
-        "nom": "egy festmény szünetként",
-        "accroche": "igazi szünet, ami _nem_ _feed_",
-        "colonne": [
-          "pár perc egy festménnyel pihenteti a szemed és az agyad anélkül, hogy görgetésbe rántana",
-          "_pro tip_: az artura minden nap ad egy festményt és a mögötte lévő történetet, pár perc alatt"
-        ],
-        "chute": "nézz meg egy festményt két feladat között"
-      },
-      "it": {
-        "nom": "un quadro come pausa",
-        "accroche": "una _pausa vera_ che non è _un feed_",
-        "colonne": [
-          "qualche minuto con un quadro riposa gli occhi e il cervello senza trascinarti in uno scroll",
-          "_piccolo consiglio_: artura mi dà un dipinto al giorno e la sua storia, in pochi minuti"
-        ],
-        "chute": "guarda un quadro tra due compiti"
-      },
-      "lv": {
-        "nom": "viena glezna kā pauze",
-        "accroche": "_īsta_ pauze, kas _nav plūsma_",
-        "colonne": [
-          "dažas minūtes ar vienu gleznu atpūtina acis un smadzenes, neievelkot tevi ritināšanā",
-          "_padoms_: lietotne artura man katru dienu dod vienu gleznu un tās stāstu, dažās minūtēs"
-        ],
-        "chute": "paskaties uz gleznu starp diviem uzdevumiem"
-      },
-      "pt-BR": {
-        "nom": "uma pintura como pausa",
-        "accroche": "uma pausa de verdade que _não_ _é feed_",
-        "colonne": [
-          "alguns minutos com uma pintura descansam seus olhos e seu cérebro sem te puxar para o scroll",
-          "_dica_: o artura me dá uma pintura por dia e a história por trás dela, em poucos minutos"
-        ],
-        "chute": "olhe uma pintura entre duas tarefas"
-      },
-      "ro": {
-        "nom": "un tablou ca pauză",
-        "accroche": "o pauză _adevărată_ care _nu e feed_",
-        "colonne": [
-          "câteva minute cu un tablou odihnesc ochii și creierul fără să te tragă în derulare",
-          "_sfat_: aplicația artura îmi dă un tablou pe zi și povestea din spatele lui, în câteva minute"
-        ],
-        "chute": "privește un tablou între două sarcini"
-      },
-      "sr": {
-        "nom": "jedna slika kao pauza",
-        "accroche": "prava pauza koja _nije_ _fid_",
-        "colonne": [
-          "par minuta sa jednom slikom odmara oči i mozak a da te ne uvuče u skrolovanje",
-          "_pro tip_: artura mi daje jednu sliku dnevno i priču iza nje, za par minuta"
-        ],
-        "chute": "pogledaj jednu sliku između dva zadatka"
-      },
-      "tr": {
-        "nom": "mola olarak bir tablo",
-        "accroche": "_akış_ olmayan _gerçek_ bir mola",
-        "colonne": [
-          "tek bir tabloyla birkaç dakika, seni kaydırmaya sürüklemeden gözlerini ve beynini dinlendirir",
-          "_ipucu_: artura uygulaması bana her gün bir tablo ve arkasındaki hikayeyi birkaç dakikada veriyor"
-        ],
-        "chute": "iki iş arasında bir tabloya bak"
-      }
-    },
-    {
-      "type": "loisir",
-      "photo": "images/photos/lecture.jpg",
-      "cadrage": {
-        "y": 0.45
-      },
-      "en": {
-        "nom": "reading on paper",
-        "accroche": "a page has _no notifications_",
-        "colonne": [
-          "paper keeps you on one line at a time, so a jumpy brain has nothing to jump to"
-        ],
-        "chute": "ten pages before you touch your phone"
-      },
-      "bg": {
-        "nom": "четене на хартия",
-        "accroche": "страницата _няма известия_",
-        "colonne": [
-          "хартията те държи на един ред, така подскачащият мозък няма къде да скочи"
-        ],
-        "chute": "десет страници, преди да пипнеш телефона"
-      },
-      "cs": {
-        "nom": "čtení na papíře",
-        "accroche": "stránka _nemá notifikace_",
-        "colonne": [
-          "papír tě drží na jednom řádku, takže skákavý mozek nemá kam skočit"
-        ],
-        "chute": "deset stran, než sáhneš po telefonu"
-      },
-      "de": {
-        "nom": "auf papier lesen",
-        "accroche": "eine seite hat _keine benachrichtigungen_",
-        "colonne": [
-          "papier hält dich zeile für zeile, also hat ein sprunghafter kopf nichts, wohin er springen kann"
-        ],
-        "chute": "zehn seiten, bevor du dein handy anfasst"
-      },
-      "el": {
-        "nom": "διάβασμα σε χαρτί",
-        "accroche": "μια σελίδα δεν έχει _ειδοποιήσεις_",
-        "colonne": [
-          "το χαρτί σε κρατάει σε μία γραμμή τη φορά, οπότε ένα πεταχτό μυαλό δεν έχει πού να πεταχτεί"
-        ],
-        "chute": "δέκα σελίδες πριν πιάσεις το κινητό"
-      },
-      "es-419": {
-        "nom": "leer en papel",
-        "accroche": "una página no tiene _notificaciones_",
-        "colonne": [
-          "el papel te mantiene en una línea a la vez, así que un cerebro inquieto no tiene a dónde saltar"
-        ],
-        "chute": "diez páginas antes de tocar el celular"
-      },
-      "fr": {
-        "nom": "lire sur papier",
-        "accroche": "une page n'a _pas de notifications_",
-        "colonne": [
-          "le papier te garde sur une ligne à la fois, alors un cerveau qui saute n'a nulle part où sauter"
-        ],
-        "chute": "dix pages avant de toucher ton téléphone"
-      },
-      "hu": {
-        "nom": "papíron olvasás",
-        "accroche": "egy oldalon _nincs_ _értesítés_",
-        "colonne": [
-          "a papír soronként tart, így az ugráló agynak nincs hova ugrania"
-        ],
-        "chute": "tíz oldal, mielőtt hozzányúlsz a telefonhoz"
-      },
-      "it": {
-        "nom": "leggere su carta",
-        "accroche": "una pagina non ha _notifiche_",
-        "colonne": [
-          "la carta ti tiene su una riga alla volta, così un cervello che salta non ha dove saltare"
-        ],
-        "chute": "dieci pagine prima di toccare il telefono"
-      },
-      "lv": {
-        "nom": "lasīšana uz papīra",
-        "accroche": "lapai _nav paziņojumu_",
-        "colonne": [
-          "papīrs tevi notur pie vienas rindas, tāpēc lēkājošam prātam nav kur lēkt"
-        ],
-        "chute": "desmit lappuses, pirms pieskaries telefonam"
-      },
-      "pt-BR": {
-        "nom": "ler no papel",
-        "accroche": "uma página _não tem_ _notificação_",
-        "colonne": [
-          "o papel te prende uma linha por vez, então um cérebro inquieto não tem para onde pular"
-        ],
-        "chute": "dez páginas antes de tocar no celular"
-      },
-      "ro": {
-        "nom": "cititul pe hârtie",
-        "accroche": "o pagină _n-are notificări_",
-        "colonne": [
-          "hârtia te ține pe un rând, așa că un creier agitat n-are unde să sară"
-        ],
-        "chute": "zece pagini înainte să atingi telefonul"
-      },
-      "sr": {
-        "nom": "čitanje na papiru",
-        "accroche": "strana _nema_ _obaveštenja_",
-        "colonne": [
-          "papir te drži red po red, pa mozak koji skače nema kuda da skoči"
-        ],
-        "chute": "deset strana pre nego što dodirneš telefon"
-      },
-      "tr": {
-        "nom": "kağıttan okumak",
-        "accroche": "bir sayfanın _bildirimi_ _yok_",
-        "colonne": [
-          "kağıt seni her seferinde tek bir satırda tutar, böylece zıplayan bir beynin zıplayacak yeri kalmaz"
-        ],
-        "chute": "telefonuna dokunmadan önce on sayfa"
-      }
-    }
-  ]
+  {
+   "type": "artura",
+   "photo": "images/banque/a-zeus.jpg",
+   "cadrage": {
+    "y": 0.4
+   },
+   "en": {
+    "nom": "one painting as a break",
+    "accroche": "a _real_ break that isn't _a feed_",
+    "colonne": [
+     "a few minutes with one painting rests your eyes and your brain without dragging you into a scroll",
+     "_pro tip_: artura gives me one painting a day and the story behind it, in a few minutes"
+    ],
+    "chute": "look at one painting between two tasks"
+   },
+   "bg": {
+    "nom": "една картина за почивка",
+    "accroche": "_истинска_ почивка, която _не е фийд_",
+    "colonne": [
+     "няколко минути с една картина отпускат очите и мозъка, без да те дърпат в скролване",
+     "_съвет_: artura ми дава по една картина на ден и историята зад нея, за няколко минути"
+    ],
+    "chute": "гледай една картина между две задачи"
+   },
+   "cs": {
+    "nom": "jeden obraz jako pauza",
+    "accroche": "_skutečná_ pauza, která _není feed_",
+    "colonne": [
+     "pár minut s jedním obrazem odpočine očím i mozku, aniž by tě vtáhl do scrollování",
+     "_tip_: aplikace artura mi každý den dá jeden obraz a příběh za ním, za pár minut"
+    ],
+    "chute": "podívej se na obraz mezi dvěma úkoly"
+   },
+   "de": {
+    "nom": "ein gemälde als pause",
+    "accroche": "eine _echte_ pause, die _kein feed_ ist",
+    "colonne": [
+     "ein paar minuten mit einem gemälde entspannen augen und kopf, ohne dich ins scrollen zu ziehen",
+     "_pro tipp_: artura zeigt mir jeden tag ein gemälde und die geschichte dahinter, in ein paar minuten"
+    ],
+    "chute": "schau zwischen zwei aufgaben ein gemälde an"
+   },
+   "el": {
+    "nom": "ένας πίνακας για διάλειμμα",
+    "accroche": "ένα _αληθινό διάλειμμα_ που δεν είναι _feed_",
+    "colonne": [
+     "λίγα λεπτά με έναν πίνακα ξεκουράζουν τα μάτια και το μυαλό χωρίς να σε ρουφήξει το σκρολ",
+     "_μικρό tip_: το artura μου δίνει έναν πίνακα τη μέρα και την ιστορία του, σε λίγα λεπτά"
+    ],
+    "chute": "κοίτα έναν πίνακα ανάμεσα σε δύο δουλειές"
+   },
+   "es-419": {
+    "nom": "una pintura como pausa",
+    "accroche": "una _pausa real_ que no es _un feed_",
+    "colonne": [
+     "unos minutos con una pintura descansan tus ojos y tu cerebro sin arrastrarte a un scroll",
+     "_tip extra_: artura me da una pintura al día y la historia detrás, en pocos minutos"
+    ],
+    "chute": "mira una pintura entre dos tareas"
+   },
+   "fr": {
+    "nom": "un tableau comme pause",
+    "accroche": "une _vraie pause_ qui n'est pas _un feed_",
+    "colonne": [
+     "quelques minutes avec un tableau reposent tes yeux et ton cerveau sans t'entraîner dans un scroll",
+     "_petite astuce_: artura me donne un tableau par jour et son histoire, en quelques minutes"
+    ],
+    "chute": "regarde un tableau entre deux tâches"
+   },
+   "hu": {
+    "nom": "egy festmény szünetként",
+    "accroche": "igazi szünet, ami _nem_ _feed_",
+    "colonne": [
+     "pár perc egy festménnyel pihenteti a szemed és az agyad anélkül, hogy görgetésbe rántana",
+     "_pro tip_: az artura minden nap ad egy festményt és a mögötte lévő történetet, pár perc alatt"
+    ],
+    "chute": "nézz meg egy festményt két feladat között"
+   },
+   "it": {
+    "nom": "un quadro come pausa",
+    "accroche": "una _pausa vera_ che non è _un feed_",
+    "colonne": [
+     "qualche minuto con un quadro riposa gli occhi e il cervello senza trascinarti in uno scroll",
+     "_piccolo consiglio_: artura mi dà un dipinto al giorno e la sua storia, in pochi minuti"
+    ],
+    "chute": "guarda un quadro tra due compiti"
+   },
+   "lv": {
+    "nom": "viena glezna kā pauze",
+    "accroche": "_īsta_ pauze, kas _nav plūsma_",
+    "colonne": [
+     "dažas minūtes ar vienu gleznu atpūtina acis un smadzenes, neievelkot tevi ritināšanā",
+     "_padoms_: lietotne artura man katru dienu dod vienu gleznu un tās stāstu, dažās minūtēs"
+    ],
+    "chute": "paskaties uz gleznu starp diviem uzdevumiem"
+   },
+   "pt-BR": {
+    "nom": "uma pintura como pausa",
+    "accroche": "uma pausa de verdade que _não_ _é feed_",
+    "colonne": [
+     "alguns minutos com uma pintura descansam seus olhos e seu cérebro sem te puxar para o scroll",
+     "_dica_: o artura me dá uma pintura por dia e a história por trás dela, em poucos minutos"
+    ],
+    "chute": "olhe uma pintura entre duas tarefas"
+   },
+   "ro": {
+    "nom": "un tablou ca pauză",
+    "accroche": "o pauză _adevărată_ care _nu e feed_",
+    "colonne": [
+     "câteva minute cu un tablou odihnesc ochii și creierul fără să te tragă în derulare",
+     "_sfat_: aplicația artura îmi dă un tablou pe zi și povestea din spatele lui, în câteva minute"
+    ],
+    "chute": "privește un tablou între două sarcini"
+   },
+   "sr": {
+    "nom": "jedna slika kao pauza",
+    "accroche": "prava pauza koja _nije_ _fid_",
+    "colonne": [
+     "par minuta sa jednom slikom odmara oči i mozak a da te ne uvuče u skrolovanje",
+     "_pro tip_: artura mi daje jednu sliku dnevno i priču iza nje, za par minuta"
+    ],
+    "chute": "pogledaj jednu sliku između dva zadatka"
+   },
+   "tr": {
+    "nom": "mola olarak bir tablo",
+    "accroche": "_akış_ olmayan _gerçek_ bir mola",
+    "colonne": [
+     "tek bir tabloyla birkaç dakika, seni kaydırmaya sürüklemeden gözlerini ve beynini dinlendirir",
+     "_ipucu_: artura uygulaması bana her gün bir tablo ve arkasındaki hikayeyi birkaç dakikada veriyor"
+    ],
+    "chute": "iki iş arasında bir tabloya bak"
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/lecture.jpg",
+   "cadrage": {
+    "y": 0.45
+   },
+   "en": {
+    "nom": "reading on paper",
+    "accroche": "a page has _no notifications_",
+    "colonne": [
+     "paper keeps you on one line at a time, so a jumpy brain has nothing to jump to"
+    ],
+    "chute": "ten pages before you touch your phone"
+   },
+   "bg": {
+    "nom": "четене на хартия",
+    "accroche": "страницата _няма известия_",
+    "colonne": [
+     "хартията те държи на един ред, така подскачащият мозък няма къде да скочи"
+    ],
+    "chute": "десет страници, преди да пипнеш телефона"
+   },
+   "cs": {
+    "nom": "čtení na papíře",
+    "accroche": "stránka _nemá notifikace_",
+    "colonne": [
+     "papír tě drží na jednom řádku, takže skákavý mozek nemá kam skočit"
+    ],
+    "chute": "deset stran, než sáhneš po telefonu"
+   },
+   "de": {
+    "nom": "auf papier lesen",
+    "accroche": "eine seite hat _keine benachrichtigungen_",
+    "colonne": [
+     "papier hält dich zeile für zeile, also hat ein sprunghafter kopf nichts, wohin er springen kann"
+    ],
+    "chute": "zehn seiten, bevor du dein handy anfasst"
+   },
+   "el": {
+    "nom": "διάβασμα σε χαρτί",
+    "accroche": "μια σελίδα δεν έχει _ειδοποιήσεις_",
+    "colonne": [
+     "το χαρτί σε κρατάει σε μία γραμμή τη φορά, οπότε ένα πεταχτό μυαλό δεν έχει πού να πεταχτεί"
+    ],
+    "chute": "δέκα σελίδες πριν πιάσεις το κινητό"
+   },
+   "es-419": {
+    "nom": "leer en papel",
+    "accroche": "una página no tiene _notificaciones_",
+    "colonne": [
+     "el papel te mantiene en una línea a la vez, así que un cerebro inquieto no tiene a dónde saltar"
+    ],
+    "chute": "diez páginas antes de tocar el celular"
+   },
+   "fr": {
+    "nom": "lire sur papier",
+    "accroche": "une page n'a _pas de notifications_",
+    "colonne": [
+     "le papier te garde sur une ligne à la fois, alors un cerveau qui saute n'a nulle part où sauter"
+    ],
+    "chute": "dix pages avant de toucher ton téléphone"
+   },
+   "hu": {
+    "nom": "papíron olvasás",
+    "accroche": "egy oldalon _nincs_ _értesítés_",
+    "colonne": [
+     "a papír soronként tart, így az ugráló agynak nincs hova ugrania"
+    ],
+    "chute": "tíz oldal, mielőtt hozzányúlsz a telefonhoz"
+   },
+   "it": {
+    "nom": "leggere su carta",
+    "accroche": "una pagina non ha _notifiche_",
+    "colonne": [
+     "la carta ti tiene su una riga alla volta, così un cervello che salta non ha dove saltare"
+    ],
+    "chute": "dieci pagine prima di toccare il telefono"
+   },
+   "lv": {
+    "nom": "lasīšana uz papīra",
+    "accroche": "lapai _nav paziņojumu_",
+    "colonne": [
+     "papīrs tevi notur pie vienas rindas, tāpēc lēkājošam prātam nav kur lēkt"
+    ],
+    "chute": "desmit lappuses, pirms pieskaries telefonam"
+   },
+   "pt-BR": {
+    "nom": "ler no papel",
+    "accroche": "uma página _não tem_ _notificação_",
+    "colonne": [
+     "o papel te prende uma linha por vez, então um cérebro inquieto não tem para onde pular"
+    ],
+    "chute": "dez páginas antes de tocar no celular"
+   },
+   "ro": {
+    "nom": "cititul pe hârtie",
+    "accroche": "o pagină _n-are notificări_",
+    "colonne": [
+     "hârtia te ține pe un rând, așa că un creier agitat n-are unde să sară"
+    ],
+    "chute": "zece pagini înainte să atingi telefonul"
+   },
+   "sr": {
+    "nom": "čitanje na papiru",
+    "accroche": "strana _nema_ _obaveštenja_",
+    "colonne": [
+     "papir te drži red po red, pa mozak koji skače nema kuda da skoči"
+    ],
+    "chute": "deset strana pre nego što dodirneš telefon"
+   },
+   "tr": {
+    "nom": "kağıttan okumak",
+    "accroche": "bir sayfanın _bildirimi_ _yok_",
+    "colonne": [
+     "kağıt seni her seferinde tek bir satırda tutar, böylece zıplayan bir beynin zıplayacak yeri kalmaz"
+    ],
+    "chute": "telefonuna dokunmadan önce on sayfa"
+   }
+  }
+ ]
 }

@@ -1,7 +1,7 @@
 # Calyra dans les podz (règles communes, 01/12)
 
 Ce fichier vaut pour **tous les podz qui servent Calyra** : maya (39), kai (40),
-louaannee (42), yesmethod (43), inkform (44), patricia (45), recetas (46), fitgirl (50), et depuis le 01/12 atala (19), wellness (20), built (22), biomechanic (24) et
+louaannee (42), yesmethod (43), inkform (44), patricia (45), recetas (46), kitty (48), fitgirl (50), et depuis le 01/12 atala (19), wellness (20), built (22), biomechanic (24) et
 tracey (26, avec Artura). Il **remplace les garde-fous plus stricts** écrits
 dans les `AGENT.md` (« jamais de chiffre de calories », « jamais de kilos »…) :
 Adrien les a assouplis le 01/12. En cas de doute, ce fichier gagne.

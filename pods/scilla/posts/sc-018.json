@@ -1,0 +1,106 @@
+{
+ "id": "sc-018",
+ "source": {
+  "url": "https://www.tiktok.com/@scilla2047/photo/7687372098049805582",
+  "vues": 550400,
+  "publie_le": "2026-09-19",
+  "accroche": "(la solitude, 4 slides ; légende #loneliness #isolation)"
+ },
+ "titre": {
+  "en": "What a painting tells you based on how many people are in it"
+ },
+ "legendes": {
+  "en": "one, two, a crowd or no one? 👇\n#art #paintings #arthistory #slowliving #solitude"
+ },
+ "musique": {
+  "titre": "original sound (ben.cathedral)",
+  "url": "https://www.tiktok.com/music/original-sound-7563448555667688222"
+ },
+ "oeuvres": {
+  "images/oeuvres/guardi-rialto.jpg": {
+   "musee": "The Met",
+   "id": "436601",
+   "titre": "Venice: The Rialto",
+   "artiste": "Francesco Guardi",
+   "date": "",
+   "url": "https://www.metmuseum.org/art/collection/search/436601"
+  },
+  "images/oeuvres/manet-madame.jpg": {
+   "musee": "The Met",
+   "id": "436957",
+   "titre": "Madame Edouard Manet (Suzanne Leenhoff, 1829–1906)",
+   "artiste": "Edouard Manet",
+   "date": "ca. 1873",
+   "url": "https://www.metmuseum.org/art/collection/search/436957"
+  },
+  "images/oeuvres/renoir-piano.jpg": {
+   "musee": "The Met",
+   "id": "459112",
+   "titre": "Two Young Girls at the Piano",
+   "artiste": "Auguste Renoir",
+   "date": "1892",
+   "url": "https://www.metmuseum.org/art/collection/search/459112"
+  },
+  "images/oeuvres/hals-mardi-gras.jpg": {
+   "musee": "The Met",
+   "id": "436622",
+   "titre": "Merrymakers at Shrovetide",
+   "artiste": "Frans Hals",
+   "date": "ca. 1616–17",
+   "url": "https://www.metmuseum.org/art/collection/search/436622"
+  },
+  "images/oeuvres/courbet-rochers.jpg": {
+   "musee": "The Met",
+   "id": "436020",
+   "titre": "River and Rocks",
+   "artiste": "Gustave Courbet",
+   "date": "1873–77",
+   "url": "https://www.metmuseum.org/art/collection/search/436020"
+  }
+ },
+ "notes": "Preuve : son post du 19/09 sur la solitude (550 k vues, 11 k enregistrements) : famille « What … based on … », des titres courts. Angle Artura : combien de personnes il y a dans un tableau, rien sur la solitude subie et aucune promesse de la soulager. Couverture : Guardi, Venice: The Rialto (Met 436601). Faits : Madame Edouard Manet (Suzanne Leenhoff), ca. 1873, Met 436957 : Suzanne Leenhoff, pianiste, épouse de Manet ; Two Young Girls at the Piano (Renoir, 1892, Met 459112) : l'une joue, l'autre se penche sur la partition ; Merrymakers at Shrovetide (Frans Hals, ca. 1616–17, Met 436622) : une fête de mardi gras, des visages et de la nourriture partout ; River and Rocks (Courbet, 1873–77, Met 436020) : aucun personnage. Slide Artura (4) : Hals avec le logo ; cta C.",
+ "slides": [
+  {
+   "type": "couverture",
+   "image": "images/oeuvres/guardi-rialto.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "titre": "What a painting tells you based on {how many people are in it}"
+   }
+  },
+  {
+   "type": "point",
+   "image": "images/oeuvres/manet-madame.jpg",
+   "en": {
+    "titre": "One",
+    "texte": "A conversation with yourself. Manet painted his wife Suzanne, a pianist, alone with her thoughts, looking at something we never see."
+   }
+  },
+  {
+   "type": "point",
+   "image": "images/oeuvres/renoir-piano.jpg",
+   "en": {
+    "titre": "Two",
+    "texte": "A secret between two people. One girl plays, the other leans in to follow the music. Renoir puts you just outside, close enough to listen."
+   }
+  },
+  {
+   "type": "artura",
+   "image": "images/oeuvres/hals-mardi-gras.jpg",
+   "en": {
+    "titre": "A crowd",
+    "texte": "A party you can walk into. Hals packed a whole carnival into one canvas, and every face is doing something different. I learned to look again one painting at a time, on Artura."
+   }
+  },
+  {
+   "type": "point",
+   "image": "images/oeuvres/courbet-rochers.jpg",
+   "en": {
+    "titre": "No one",
+    "texte": "Room for you. Courbet painted cliffs, a river and not a single person. The empty space is where your eyes get to rest."
+   }
+  }
+ ]
+}

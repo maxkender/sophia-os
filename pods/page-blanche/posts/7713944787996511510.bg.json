@@ -79,7 +79,17 @@
     }
    },
    "images": {
-    "I1": "garder"
+    "I1": {
+     "remplacer": {
+      "source": "sources/os_0e57631f.jpg",
+      "boite": [
+       0,
+       0,
+       1760,
+       2368
+      ]
+     }
+    }
    },
    "scissions": {
     "T1": 1
@@ -102,7 +112,7 @@
       "actually done anything"
      ],
      "fr": "raconter tes objectifs à tout le monde te file [[une dose de dopamine]] avant d'avoir fait quoi que ce soit",
-     "texte": "като разказваш целите си на всички, получаваш [[доза допамин]] още преди да има какъвто и да е резултат"
+     "texte": "като казваш на всички целите си, получаваш [[доза допамин]], преди да има резултат"
     },
     "T3": {
      "en": [

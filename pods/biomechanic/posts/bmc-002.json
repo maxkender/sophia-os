@@ -10,13 +10,19 @@
   "en": "morning tierlist for optimal health",
   "it": "tierlist del mattino per una salute ottimale",
   "hu": "reggeli tierlist az optimális egészségért",
-  "sr": "jutarnja tierlista za optimalno zdravlje"
+  "sr": "jutarnja tierlista za optimalno zdravlje",
+  "ro": "tierlist dimineață pentru o sănătate optimă",
+  "de": "morgen-tierlist für optimale gesundheit",
+  "tr": "optimal sağlık için sabah tier listesi"
  },
  "legendes": {
   "en": "rate your morning honestly ☀️ #morningroutine #health #biohacking #running #wellness",
   "it": "dai un voto sincero alla tua mattina ☀️ #routinemattutina #salute #benessere #corsa #biohacking",
   "hu": "értékeld őszintén a reggeled ☀️ #reggelirutin #egészség #biohacking #futás #wellness",
-  "sr": "oceni iskreno svoje jutro ☀️ #jutarnjarutina #zdravlje #biohacking #trčanje #wellness"
+  "sr": "oceni iskreno svoje jutro ☀️ #jutarnjarutina #zdravlje #biohacking #trčanje #wellness",
+  "ro": "fii sincer cu dimineața ta ☀️ #rutinadedimineata #sănătate #biohacking #alergare #wellness",
+  "de": "bewerte deinen morgen ehrlich ☀️ #morgenroutine #gesundheit #biohacking #laufen #wellness",
+  "tr": "sabahını dürüstçe puanla ☀️ #sabahrutini #sağlık #biohacking #koşu #wellness"
  },
  "musique": {
   "titre": "Becha (Sped Up)",
@@ -68,6 +74,27 @@
      "*Optimalno* Zdravlje"
     ],
     "note": "(Naučno zasnovano)"
+   },
+   "ro": {
+    "lignes": [
+     "Tierlist Dimineață",
+     "Sănătate *Optimă*"
+    ],
+    "note": "(Bazat pe știință)"
+   },
+   "de": {
+    "lignes": [
+     "Morgen Tierlist",
+     "*Optimal* Gesund"
+    ],
+    "note": "(Wissenschaftlich belegt)"
+   },
+   "tr": {
+    "lignes": [
+     "Sabah Tier Listesi",
+     "*Optimal* Sağlık"
+    ],
+    "note": "(Bilime dayalı)"
    }
   },
   {
@@ -106,6 +133,30 @@
     "paragraphes": [
      "Svako odlaganje te na par minuta vrati u lak san, pa te opet izvuče. Ustaneš ošamućeniji nego da si ustao odmah.",
      "Navij alarm za trenutak kad stvarno moraš da ustaneš i ostavi telefon na drugom kraju sobe."
+    ]
+   },
+   "ro": {
+    "tier": "F",
+    "nom": "Amâni Alarma",
+    "paragraphes": [
+     "Fiecare amânare te aruncă înapoi în somn ușor câteva minute, apoi te scoate iar. Te trezești mai amețit decât dacă te ridicai prima dată.",
+     "Pune alarma pentru ora la care chiar trebuie să te trezești și lasă telefonul în celălalt capăt al camerei."
+    ]
+   },
+   "de": {
+    "tier": "F",
+    "nom": "Die Schlummertaste",
+    "paragraphes": [
+     "Jedes Schlummern schickt dich für ein paar Minuten in leichten Schlaf und reißt dich dann wieder raus. Du stehst benommener auf als beim ersten Klingeln.",
+     "Stell den Wecker auf die Zeit, zu der du wirklich aufstehen musst, und leg das Handy ans andere Ende des Zimmers."
+    ]
+   },
+   "tr": {
+    "tier": "F",
+    "nom": "Alarmı Ertelemek",
+    "paragraphes": [
+     "Her erteleme seni birkaç dakikalığına hafif uykuya geri atar, sonra yeniden çeker. İlk seferde kalksaydın olacağından daha sersem kalkarsın.",
+     "Alarmı gerçekten kalkman gereken saate kur ve telefonu odanın öbür ucuna koy."
     ]
    }
   },
@@ -146,6 +197,30 @@
      "Prvo što tvoj mozak vidi je fid napravljen da te drži u krevetu. Deset minuta postane trideset.",
      "Prvo stopala na pod. Telefon može da čeka dok ne budeš na nogama."
     ]
+   },
+   "ro": {
+    "tier": "F",
+    "nom": "Scroll în Pat",
+    "paragraphes": [
+     "Primul lucru pe care îl vede creierul e un feed făcut să te țină în pat. Zece minute devin treizeci, iar ziua începe cu știrile altora.",
+     "Întâi picioarele pe podea. Telefonul poate aștepta până te miști."
+    ]
+   },
+   "de": {
+    "tier": "F",
+    "nom": "Scrollen Im Bett",
+    "paragraphes": [
+     "Das Erste, was dein Gehirn sieht, ist ein Feed, der dich liegen lassen soll. Aus zehn Minuten werden dreißig, und der Tag beginnt mit den News anderer.",
+     "Erst die Füße auf den Boden. Das Handy kann warten, bis du auf und in Bewegung bist."
+    ]
+   },
+   "tr": {
+    "tier": "F",
+    "nom": "Yatakta Scroll",
+    "paragraphes": [
+     "Beyninin gördüğü ilk şey, seni orada yatırmak için yapılmış bir akış. On dakika otuza dönüşür ve gün başkalarının haberleriyle başlar.",
+     "Önce ayaklar yere. Telefon, kalkıp hareket edene kadar bekleyebilir."
+    ]
    }
   },
   {
@@ -184,6 +259,30 @@
     "paragraphes": [
      "Kofein blokira adenozin, molekul koji gradi potrebu za snom. Skriva umor, ne uklanja ga.",
      "Kafa nije problem. U D je jer je većina pije pre ijedne čaše vode."
+    ]
+   },
+   "ro": {
+    "tier": "D",
+    "nom": "Cafea Înainte de Orice",
+    "paragraphes": [
+     "Cafeina blochează adenozina, molecula care creează presiunea de somn. Ascunde oboseala, nu o elimină.",
+     "Cafeaua nu e problema. E în D pentru că majoritatea o beau înainte de un singur pahar cu apă."
+    ]
+   },
+   "de": {
+    "tier": "D",
+    "nom": "Kaffee Vor Allem Anderen",
+    "paragraphes": [
+     "Koffein blockiert Adenosin, das Molekül, das den Schlafdruck aufbaut. Es versteckt die Müdigkeit, es beseitigt sie nicht.",
+     "Kaffee ist nicht das Problem. Er landet in D, weil die meisten ihn vor einem einzigen Glas Wasser trinken."
+    ]
+   },
+   "tr": {
+    "tier": "D",
+    "nom": "Her Şeyden Önce Kahve",
+    "paragraphes": [
+     "Kafein, uyku baskısını oluşturan adenozin molekülünü bloke ederek çalışır. Yorgunluğu gizler, ortadan kaldırmaz.",
+     "Sorun kahve değil. D'de çünkü çoğu insan onu tek bir bardak sudan önce içiyor."
     ]
    }
   },
@@ -224,6 +323,30 @@
      "Budiš se posle sedam ili osam sati bez pića. I blaga dehidracija povezana je sa lošijim raspoloženjem, fokusom i energijom.",
      "Čaša vode pre svega je najlakša pobeda celog jutra."
     ]
+   },
+   "ro": {
+    "tier": "D",
+    "nom": "Fără Apă Până la Prânz",
+    "paragraphes": [
+     "Te trezești după șapte-opt ore fără să bei. Chiar și o deshidratare ușoară e legată de stare, concentrare și energie mai slabe.",
+     "Un pahar cu apă înainte de orice e cel mai ușor câștig al dimineții."
+    ]
+   },
+   "de": {
+    "tier": "D",
+    "nom": "Kein Wasser Bis Mittag",
+    "paragraphes": [
+     "Du wachst nach sieben oder acht Stunden ohne Trinken auf. Schon leichter Wassermangel wird mit schlechterer Laune, Konzentration und Energie verbunden.",
+     "Ein Glas Wasser vor allem anderen ist der leichteste Gewinn des ganzen Morgens."
+    ]
+   },
+   "tr": {
+    "tier": "D",
+    "nom": "Öğlene Kadar Su Yok",
+    "paragraphes": [
+     "Yedi sekiz saat su içmeden uyanırsın. Hafif susuzluk bile daha düşük ruh hali, odak ve enerjiyle ilişkilendirilmiştir.",
+     "Her şeyden önce bir bardak su, tüm sabahın en kolay kazancı."
+    ]
    }
   },
   {
@@ -262,6 +385,30 @@
     "paragraphes": [
      "Hladna voda na trenutak podigne puls i disanje, i većina se posle oseća potpuno budno.",
      "Jak budilnik, ali veća obećanja o njima još nemaju čvrste dokaze."
+    ]
+   },
+   "ro": {
+    "tier": "C",
+    "nom": "Dușuri Reci",
+    "paragraphes": [
+     "Apa rece îți face pulsul și respirația să sară pentru o clipă, iar majoritatea se simt foarte treji după.",
+     "E o trezire puternică, dar marile promisiuni din jurul ei încă nu au dovezi solide."
+    ]
+   },
+   "de": {
+    "tier": "C",
+    "nom": "Kalt Duschen",
+    "paragraphes": [
+     "Kaltes Wasser lässt Puls und Atmung kurz hochschnellen, und die meisten fühlen sich danach hellwach.",
+     "Ein starker Weckruf, aber für die meisten größeren Versprechen fehlen noch solide Belege."
+    ]
+   },
+   "tr": {
+    "tier": "C",
+    "nom": "Soğuk Duşlar",
+    "paragraphes": [
+     "Soğuk su nabzını ve nefesini bir anlığına sıçratır ve çoğu insan sonrasında keskin şekilde uyanık hisseder.",
+     "Güçlü bir uyandırma ama etrafındaki büyük vaatlerin çoğu hâlâ sağlam kanıttan yoksun."
     ]
    }
   },
@@ -302,6 +449,30 @@
      "Posle sati ležanja, kukovi, leđa i listovi su ukočeni. Nekoliko sporih istezanja pokrene krv.",
      "Korisno, ne menja život. Ostaje u C dok ne dođe pravo kretanje napolju."
     ]
+   },
+   "ro": {
+    "tier": "C",
+    "nom": "Cinci Minute de Stretching",
+    "paragraphes": [
+     "După ore nemișcat, șoldurile, spatele și gambele sunt rigide. Câteva întinderi lente pun sângele în mișcare și ușurează primii pași.",
+     "Util, nu revoluționar. Rămâne în C până vine cu mișcare reală afară."
+    ]
+   },
+   "de": {
+    "tier": "C",
+    "nom": "Fünf Minuten Dehnen",
+    "paragraphes": [
+     "Nach Stunden im Liegen sind Hüfte, Rücken und Waden steif. Ein paar langsame Dehnungen bringen das Blut in Gang und machen die ersten Schritte leichter.",
+     "Hilfreich, nicht lebensverändernd. Es bleibt in C, bis echte Bewegung draußen dazukommt."
+    ]
+   },
+   "tr": {
+    "tier": "C",
+    "nom": "Beş Dakikalık Esneme",
+    "paragraphes": [
+     "Saatlerce hareketsiz yattıktan sonra kalçaların, sırtın ve baldırların sertleşir. Birkaç yavaş esneme kanı harekete geçirir ve günün ilk adımlarını kolaylaştırır.",
+     "Faydalı ama hayat değiştirmez. Dışarıda gerçek hareketle gelene kadar C'de kalır."
+    ]
    }
   },
   {
@@ -340,6 +511,30 @@
     "paragraphes": [
      "Jaja, jogurt, ovsene pahuljice ili voće daju proteine i stabilnu energiju umesto šećera iz peciva u prolazu.",
      "Nije A jer je hrana manje važna od toga da rano izađeš na svetlo."
+    ]
+   },
+   "ro": {
+    "tier": "B",
+    "nom": "Un Mic Dejun Adevărat",
+    "paragraphes": [
+     "Ouăle, iaurtul, ovăzul sau fructele îți dau proteine și energie constantă, nu zahărul rapid al unui croissant pe fugă.",
+     "Ratează nivelul A pentru că ce mănânci contează mai puțin decât să ieși afară devreme."
+    ]
+   },
+   "de": {
+    "tier": "B",
+    "nom": "Ein Echtes Frühstück",
+    "paragraphes": [
+     "Eier, Joghurt, Haferflocken oder Obst geben dir Eiweiß und stabile Energie statt des schnellen Zuckerkicks eines Gebäcks unterwegs.",
+     "Kein A, weil was du isst weniger zählt als früh rauszugehen."
+    ]
+   },
+   "tr": {
+    "tier": "B",
+    "nom": "Gerçek Bir Kahvaltı",
+    "paragraphes": [
+     "Yumurta, yoğurt, yulaf ya da meyve, yolda yenen bir hamur işinin hızlı şekeri yerine protein ve dengeli enerji verir.",
+     "A tier'ı kaçırıyor çünkü ne yediğin, erken dışarı çıkmaktan daha az önemli."
     ]
    }
   },
@@ -380,6 +575,30 @@
      "Svetlo je glavni signal po kojem tvoj unutrašnji sat zna da je dan počeo. Pusti ga odmah i brže se razbudiš.",
      "Svetlo kroz prozor je i dalje mnogo slabije od onog napolju, pa ostaje u B."
     ]
+   },
+   "ro": {
+    "tier": "B",
+    "nom": "Deschide Jaluzelele",
+    "paragraphes": [
+     "Lumina e principalul semnal prin care ceasul intern știe că a început ziua. Dacă o lași să intre imediat, te trezești mai repede.",
+     "Lumina prin geam e totuși mult mai slabă decât afară, așa că rămâne în B."
+    ]
+   },
+   "de": {
+    "tier": "B",
+    "nom": "Die Rollos Hoch",
+    "paragraphes": [
+     "Licht ist das Hauptsignal, mit dem deine innere Uhr merkt, dass der Tag begonnen hat. Es sofort reinzulassen macht dich schneller wach.",
+     "Tageslicht durchs Fenster ist trotzdem viel schwächer als draußen zu sein, daher bleibt es in B."
+    ]
+   },
+   "tr": {
+    "tier": "B",
+    "nom": "Perdeleri Açmak",
+    "paragraphes": [
+     "Işık, iç saatinin günün başladığını anlamak için kullandığı ana sinyal. Onu hemen içeri almak daha erken uyanık hissetmeni sağlar.",
+     "Pencereden gelen gün ışığı yine de dışarıda olmaktan çok daha zayıf, bu yüzden B'de kalır."
+    ]
    }
   },
   {
@@ -418,6 +637,30 @@
     "paragraphes": [
      "Jutarnje svetlo napolju je mnogo jače od onog u kući, čak i kad je oblačno. Podešava unutrašnji sat, pa noću lakše zaspiš.",
      "Nije S samo zato što ti trčanje daje svetlo i kardio u isto vreme."
+    ]
+   },
+   "ro": {
+    "tier": "A",
+    "nom": "O Plimbare la Lumină",
+    "paragraphes": [
+     "Lumina de dimineață de afară e de multe ori mai puternică decât cea din casă, chiar și pe nori. Îți setează ceasul, deci adormi mai ușor.",
+     "Ratează nivelul S doar pentru că o alergare îți dă lumina și cardio în același timp."
+    ]
+   },
+   "de": {
+    "tier": "A",
+    "nom": "Ein Spaziergang Im Tageslicht",
+    "paragraphes": [
+     "Morgenlicht draußen ist um ein Vielfaches heller als Licht drinnen, selbst bei Wolken. Es stellt deine innere Uhr, und abends schläfst du leichter ein.",
+     "Nur kein S, weil ein Lauf dir Tageslicht und Ausdauer gleichzeitig gibt."
+    ]
+   },
+   "tr": {
+    "tier": "A",
+    "nom": "Gün Işığında Yürüyüş",
+    "paragraphes": [
+     "Sabah dış ışığı, bulutlu bir günde bile iç mekân ışığından kat kat parlaktır. Vücut saatini ayarlar, böylece gece uyku daha kolay gelir.",
+     "S tier'ı sadece koşu gün ışığını ve kardiyoyu aynı anda verdiği için kaçırıyor."
     ]
    }
   },
@@ -459,6 +702,30 @@
      "Jaja, tost i avokado daju proteine i stabilnu energiju do ručka, umesto pada šećera u 10.",
      "Slikam ga aplikacijom Calyra: oko 450 kcal i 25 g proteina. Sad znam kako izgleda dobro jutro."
     ]
+   },
+   "ro": {
+    "tier": "S",
+    "nom": "Un Mic Dejun Urmărit",
+    "paragraphes": [
+     "Ouăle, pâinea prăjită și avocado îți dau proteine și energie constantă până la prânz, nu o cădere de zahăr la 10.",
+     "Îl fotografiez cu aplicația Calyra: cam 450 kcal și 25 g de proteine. Acum știu cum arată o dimineață bună."
+    ]
+   },
+   "de": {
+    "tier": "S",
+    "nom": "Ein Frühstück Mit Überblick",
+    "paragraphes": [
+     "Eier, Toast und Avocado geben dir Eiweiß und stabile Energie bis Mittag statt eines Zuckertiefs um 10.",
+     "Ich fotografiere es mit der Calyra-App: etwa 450 kcal und 25 g Eiweiß. Jetzt weiß ich, wie ein guter Morgen aussieht."
+    ]
+   },
+   "tr": {
+    "tier": "S",
+    "nom": "Takip Ettiğin Bir Kahvaltı",
+    "paragraphes": [
+     "Yumurta, tost ve avokado, saat 10'daki şeker çöküşü yerine öğlene kadar protein ve dengeli enerji verir.",
+     "Calyra uygulamasıyla fotoğraflarım: yaklaşık 450 kcal ve 25 g protein. Artık iyi bir sabahın neye benzediğini biliyorum."
+    ]
    }
   },
   {
@@ -497,6 +764,30 @@
     "paragraphes": [
      "Tvoj unutrašnji sat živi od ritma. Buđenje u isto vreme svaki dan, i vikendom, olakšava i uspavljivanje i ustajanje.",
      "Na vrhu je jer svaka druga navika postaje lakša kad su ti jutra predvidiva."
+    ]
+   },
+   "ro": {
+    "tier": "S",
+    "nom": "Aceeași Oră de Trezire",
+    "paragraphes": [
+     "Ceasul intern merge pe ritm. Trezirea la aceeași oră zilnic, inclusiv în weekend, ușurează și adormitul, și trezitul.",
+     "E în vârf pentru că orice alt obicei de pe listă devine mai ușor când diminețile sunt previzibile."
+    ]
+   },
+   "de": {
+    "tier": "S",
+    "nom": "Feste Aufstehzeit",
+    "paragraphes": [
+     "Deine innere Uhr lebt vom Rhythmus. Jeden Tag zur gleichen Zeit aufzuwachen, auch am Wochenende, macht Einschlafen und Aufwachen leichter.",
+     "Ganz oben, weil jede andere Gewohnheit hier leichter wird, sobald deine Morgen planbar sind."
+    ]
+   },
+   "tr": {
+    "tier": "S",
+    "nom": "Sabit Uyanma Saati",
+    "paragraphes": [
+     "İç saatin ritimle çalışır. Hafta sonları dahil her gün aynı saatte uyanmak hem uykuya dalmayı hem uyanmayı kolaylaştırır.",
+     "En tepede çünkü sabahların öngörülebilir olunca bu listedeki diğer her alışkanlık kolaylaşır."
     ]
    }
   }

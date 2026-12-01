@@ -11,13 +11,19 @@
   "en": "stress habits ranked for optimal health",
   "it": "tierlist dello stress per una salute ottimale",
   "hu": "stressz tierlist az optimális egészségért",
-  "sr": "tierlista stresa za optimalno zdravlje"
+  "sr": "tierlista stresa za optimalno zdravlje",
+  "ro": "obiceiuri anti-stres clasate pentru o sănătate optimă",
+  "de": "stress-gewohnheiten im ranking für optimale gesundheit",
+  "tr": "optimal sağlık için stres alışkanlıkları sıralaması"
  },
  "legendes": {
   "en": "what actually calms you down 🧠 #stress #health #biohacking #running #mentalhealth",
   "it": "cosa ti calma davvero 🧠 #stress #salute #benessere #corsa #biohacking",
   "hu": "mi nyugtat meg igazán 🧠 #stressz #egészség #biohacking #futás #lelkiegészség",
-  "sr": "šta te zaista smiruje 🧠 #stres #zdravlje #biohacking #trčanje #mentalnozdravlje"
+  "sr": "šta te zaista smiruje 🧠 #stres #zdravlje #biohacking #trčanje #mentalnozdravlje",
+  "ro": "ce te calmează de fapt 🧠 #stres #sănătate #biohacking #alergare #sanatatemintala",
+  "de": "was dich wirklich beruhigt 🧠 #stress #gesundheit #biohacking #laufen #mentalegesundheit",
+  "tr": "seni gerçekten ne sakinleştiriyor 🧠 #stres #sağlık #biohacking #koşu #ruhsağlığı"
  },
  "musique": {
   "titre": "Becha (Sped Up)",
@@ -68,6 +74,27 @@
      "*Optimalno* Zdravlje"
     ],
     "note": "(Naučno zasnovano)"
+   },
+   "ro": {
+    "lignes": [
+     "Tierlist Stres",
+     "Sănătate *Optimă*"
+    ],
+    "note": "(Bazat pe știință)"
+   },
+   "de": {
+    "lignes": [
+     "Stress Tierlist",
+     "*Optimal* Gesund"
+    ],
+    "note": "(Wissenschaftlich belegt)"
+   },
+   "tr": {
+    "lignes": [
+     "Stres Tier Listesi",
+     "*Optimal* Sağlık"
+    ],
+    "note": "(Bilime dayalı)"
    }
   },
   {
@@ -106,6 +133,30 @@
     "paragraphes": [
      "Loše vesti, jako svetlo i bez sna. Mozak ostaje u pripravnosti baš kad bi trebalo da se isključi.",
      "Budiš se umorniji i napetiji nego pre."
+    ]
+   },
+   "ro": {
+    "tier": "F",
+    "nom": "Scroll la 2 Noaptea",
+    "paragraphes": [
+     "Știri proaste, lumină puternică și fără somn. Creierul rămâne în alertă exact când ar trebui să se oprească.",
+     "Te trezești mai obosit și mai tensionat."
+    ]
+   },
+   "de": {
+    "tier": "F",
+    "nom": "Scrollen Um 2 Uhr",
+    "paragraphes": [
+     "Schlechte News, helles Licht und kein Schlaf. Dein Gehirn bleibt in Alarm, genau wenn es abschalten sollte.",
+     "Du wachst müder und gereizter auf."
+    ]
+   },
+   "tr": {
+    "tier": "F",
+    "nom": "Gece 2'de Scroll",
+    "paragraphes": [
+     "Kötü haberler, parlak ışık ve uykusuzluk. Beynin kapanması gereken anda alarmda kalır.",
+     "Daha yorgun ve daha gergin uyanırsın."
     ]
    }
   },
@@ -146,6 +197,30 @@
      "Bez ručka daleko od stola, bez šetnje. Stres se gomila ceo dan.",
      "Deset minuta napolju resetuje više nego što misliš."
     ]
+   },
+   "ro": {
+    "tier": "F",
+    "nom": "Muncit în Fiecare Pauză",
+    "paragraphes": [
+     "Fără prânz departe de birou, fără plimbare, fără pauză. Stresul se adună toată ziua fără ieșire.",
+     "Zece minute afară resetează mai mult decât crezi."
+    ]
+   },
+   "de": {
+    "tier": "F",
+    "nom": "Jede Pause Durcharbeiten",
+    "paragraphes": [
+     "Kein Mittagessen weg vom Schreibtisch, kein Spaziergang, keine Pause. Der Stress staut sich den ganzen Tag.",
+     "Zehn Minuten draußen setzen mehr zurück, als du denkst."
+    ]
+   },
+   "tr": {
+    "tier": "F",
+    "nom": "Her Molada Çalışmak",
+    "paragraphes": [
+     "Masadan uzakta öğle yemeği yok, yürüyüş yok, mola yok. Stres bütün gün gidecek yeri olmadan birikir.",
+     "Dışarıda on dakika sandığından fazlasını sıfırlar."
+    ]
    }
   },
   {
@@ -184,6 +259,30 @@
     "paragraphes": [
      "Kad si već napet, još kofeina pojačava nervozu umesto da pomogne.",
      "Jedna kafa je u redu. Četvrta ne pomaže."
+    ]
+   },
+   "ro": {
+    "tier": "D",
+    "nom": "Cafea ca Să Rezisți",
+    "paragraphes": [
+     "Când ești deja agitat, mai multă cafeină adaugă la tremurat în loc să-l repare.",
+     "O cafea e ok. A patra nu ajută."
+    ]
+   },
+   "de": {
+    "tier": "D",
+    "nom": "Kaffee Zum Durchhalten",
+    "paragraphes": [
+     "Wenn du schon aufgedreht bist, verstärkt mehr Koffein das zittrige Gefühl, statt es zu lösen.",
+     "Ein Kaffee ist okay. Der vierte hilft nicht."
+    ]
+   },
+   "tr": {
+    "tier": "D",
+    "nom": "Dayanmak İçin Kahve",
+    "paragraphes": [
+     "Zaten gerginken daha fazla kafein titrek hissi düzeltmek yerine artırır.",
+     "Bir kahve sorun değil. Dördüncüsü yardım etmiyor."
     ]
    }
   },
@@ -224,6 +323,30 @@
      "Ne raditi ništa deluje kao odmor, ali hormonima stresa treba kretanje da bi pali.",
      "Odmor je dobar. Potpuno mirovanje retko smiruje."
     ]
+   },
+   "ro": {
+    "tier": "D",
+    "nom": "Nemișcat Toată Ziua",
+    "paragraphes": [
+     "Să nu faci nimic pare odihnă, dar hormonii de stres au nevoie de mișcare ca să scadă.",
+     "Odihna e bună. Nemișcarea totală rar te calmează."
+    ]
+   },
+   "de": {
+    "tier": "D",
+    "nom": "Den Ganzen Tag Liegen",
+    "paragraphes": [
+     "Nichts tun fühlt sich nach Ruhe an, aber Stresshormone brauchen Bewegung, um wieder zu sinken.",
+     "Ruhe ist gut. Totaler Stillstand beruhigt selten."
+    ]
+   },
+   "tr": {
+    "tier": "D",
+    "nom": "Bütün Gün Hareketsiz Yatmak",
+    "paragraphes": [
+     "Hiçbir şey yapmamak dinlenme gibi gelir ama stres hormonlarının düşmesi için hareket gerekir.",
+     "Dinlenmek iyi. Tam hareketsizlik nadiren sakinleştirir."
+    ]
    }
   },
   {
@@ -262,6 +385,30 @@
     "paragraphes": [
      "Kad brige staviš na papir, mozak prestane da se vrti u krug, posebno uveče.",
      "Jeftino i korisno, ali to je pauza, ne reset."
+    ]
+   },
+   "ro": {
+    "tier": "C",
+    "nom": "Să Le Scrii",
+    "paragraphes": [
+     "Grijile puse pe hârtie ajută creierul să nu se mai învârtă în cerc, mai ales înainte de culcare.",
+     "Ieftin și util, dar e o pauză, nu o resetare."
+    ]
+   },
+   "de": {
+    "tier": "C",
+    "nom": "Es Aufschreiben",
+    "paragraphes": [
+     "Sorgen aufs Papier zu bringen hilft deinem Gehirn, nicht im Kreis zu drehen, besonders vor dem Schlafen.",
+     "Günstig und nützlich, aber eine Pause, kein Neustart."
+    ]
+   },
+   "tr": {
+    "tier": "C",
+    "nom": "Yazıya Dökmek",
+    "paragraphes": [
+     "Endişeleri kâğıda dökmek beyninin daireler çizmeyi bırakmasına yardım eder, özellikle yatmadan önce.",
+     "Ucuz ve faydalı ama bir mola, bir sıfırlama değil."
     ]
    }
   },
@@ -302,6 +449,30 @@
      "Muzika koju voliš i spora šetnja napolju mogu da podignu raspoloženje za par minuta.",
      "U C je jer telo jedva radi."
     ]
+   },
+   "ro": {
+    "tier": "C",
+    "nom": "O Plimbare cu Muzică",
+    "paragraphes": [
+     "Muzica preferată și o plimbare lentă afară îți pot ridica starea în câteva minute.",
+     "Rămâne în C pentru că abia îți lucrează corpul."
+    ]
+   },
+   "de": {
+    "tier": "C",
+    "nom": "Gehen Mit Musik",
+    "paragraphes": [
+     "Musik, die du liebst, und ein langsamer Spaziergang draußen können deine Laune in Minuten heben.",
+     "Es bleibt in C, weil dein Körper kaum arbeitet."
+    ]
+   },
+   "tr": {
+    "tier": "C",
+    "nom": "Müzikle Yürüyüş",
+    "paragraphes": [
+     "Sevdiğin müzik ve dışarıda yavaş bir yürüyüş dakikalar içinde moralini yükseltebilir.",
+     "C'de, çünkü vücudun zar zor çalışıyor."
+    ]
    }
   },
   {
@@ -341,6 +512,30 @@
      "Razgovor sa ljudima kojima veruješ jedna je od najjačih zaštita od stresa koju znamo.",
      "Nije A jer ne pokreće telo."
     ]
+   },
+   "ro": {
+    "tier": "B",
+    "nom": "Timp cu Prietenii",
+    "paragraphes": [
+     "Discuțiile cu oameni de încredere sunt printre cele mai puternice protecții împotriva stresului.",
+     "Ratează nivelul A pentru că nu îți mișcă corpul."
+    ]
+   },
+   "de": {
+    "tier": "B",
+    "nom": "Zeit Mit Freunden",
+    "paragraphes": [
+     "Mit Menschen reden, denen du vertraust, ist einer der stärksten Puffer gegen Stress, die wir kennen.",
+     "Kein A, weil es deinen Körper nicht bewegt."
+    ]
+   },
+   "tr": {
+    "tier": "B",
+    "nom": "Arkadaşlarla Zaman",
+    "paragraphes": [
+     "Güvendiğin insanlarla konuşmak, bildiğimiz en güçlü stres tamponlarından biri.",
+     "A tier'ı kaçırıyor çünkü vücudunu hareket ettirmiyor."
+    ]
    }
   },
   {
@@ -379,6 +574,30 @@
     "paragraphes": [
      "I kratko vreme među drvećem i na otvorenom povezano je sa manje stresa i mirnijim umom.",
      "Odlično samo po sebi, još bolje uz kretanje."
+    ]
+   },
+   "ro": {
+    "tier": "B",
+    "nom": "Timp în Natură",
+    "paragraphes": [
+     "Chiar și puțin timp printre copaci și spațiu deschis e legat de stres mai mic și o minte mai calmă.",
+     "Grozav singur, și mai bun când te miști."
+    ]
+   },
+   "de": {
+    "tier": "B",
+    "nom": "Zeit In Der Natur",
+    "paragraphes": [
+     "Schon kurze Zeit zwischen Bäumen und Weite ist mit weniger Stress und mehr Ruhe verbunden.",
+     "Allein super, noch besser mit Bewegung."
+    ]
+   },
+   "tr": {
+    "tier": "B",
+    "nom": "Doğada Zaman",
+    "paragraphes": [
+     "Ağaçlar ve açık alan arasında kısa bir süre bile daha düşük stres ve daha sakin bir zihinle ilişkili.",
+     "Tek başına harika, hareket edince daha da iyi."
     ]
    }
   },
@@ -420,6 +639,30 @@
      "Preskakanje obroka u stresnim danima često se završi jedenjem bilo čega u 21h.",
      "Tri prava obroka drže energiju stabilnom. Aplikacija Calyra mi pomaže da vidim da li sam danas zaista jeo."
     ]
+   },
+   "ro": {
+    "tier": "S",
+    "nom": "Mese Reale și Regulate",
+    "paragraphes": [
+     "Mesele sărite în zilele stresante se termină des cu mâncat orice la 21:00.",
+     "Trei mese reale îți țin energia constantă. Aplicația Calyra mă ajută să văd dacă azi chiar am mâncat."
+    ]
+   },
+   "de": {
+    "tier": "S",
+    "nom": "Regelmäßige, Echte Mahlzeiten",
+    "paragraphes": [
+     "Mahlzeiten an stressigen Tagen auslassen endet oft damit, um 21 Uhr irgendwas zu essen.",
+     "Drei echte Mahlzeiten halten deine Energie stabil. Die Calyra-App zeigt mir, ob ich heute wirklich gegessen habe."
+    ]
+   },
+   "tr": {
+    "tier": "S",
+    "nom": "Düzenli, Gerçek Öğünler",
+    "paragraphes": [
+     "Stresli günlerde öğün atlamak çoğu zaman saat 21'de ne bulursan yemekle biter.",
+     "Üç gerçek öğün enerjini dengede tutar. Calyra uygulaması bugün gerçekten yiyip yemediğimi gösteriyor."
+    ]
    }
   },
   {
@@ -458,6 +701,30 @@
     "paragraphes": [
      "Kretanje, svež vazduh i ljudi koje voliš, sve u jednom satu. Stres nema gde da se sakrije.",
      "Najbolji reset na listi, i najlakši za održati."
+    ]
+   },
+   "ro": {
+    "tier": "S",
+    "nom": "Alergat cu Prietenii",
+    "paragraphes": [
+     "Mișcare, aer curat și oameni dragi, toate într-o oră. Stresul nu are unde să se ascundă.",
+     "Cea mai bună resetare de pe listă și cea mai ușor de păstrat."
+    ]
+   },
+   "de": {
+    "tier": "S",
+    "nom": "Laufen Mit Freunden",
+    "paragraphes": [
+     "Bewegung, frische Luft und Menschen, die du magst, in einer Stunde. Dein Stress kann sich nirgends verstecken.",
+     "Der beste Neustart auf dieser Liste und der leichteste zum Dranbleiben."
+    ]
+   },
+   "tr": {
+    "tier": "S",
+    "nom": "Arkadaşlarla Koşmak",
+    "paragraphes": [
+     "Hareket, temiz hava ve sevdiğin insanlar, hepsi bir saatte. Stresinin saklanacak yeri yok.",
+     "Bu listedeki en iyi sıfırlama ve sürdürmesi en kolay olan."
     ]
    }
   }

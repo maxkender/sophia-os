@@ -11,13 +11,19 @@
   "en": "jobs ranked for optimal health",
   "it": "tierlist dei lavori per una salute ottimale",
   "hu": "munka tierlist az optimális egészségért",
-  "sr": "tierlista poslova za optimalno zdravlje"
+  "sr": "tierlista poslova za optimalno zdravlje",
+  "ro": "joburi clasate pentru o sănătate optimă",
+  "de": "berufe im ranking für optimale gesundheit",
+  "tr": "optimal sağlık için meslekler sıralaması"
  },
  "legendes": {
   "en": "where does your job rank? 💼 #health #job #running #biohacking #fitness",
   "it": "il tuo lavoro dove si piazza? 💼 #salute #lavoro #corsa #biohacking #fitness",
   "hu": "hol áll a munkád? 💼 #egészség #munka #futás #biohacking #fitness",
-  "sr": "gde je tvoj posao? 💼 #zdravlje #posao #trčanje #biohacking #fitnes"
+  "sr": "gde je tvoj posao? 💼 #zdravlje #posao #trčanje #biohacking #fitnes",
+  "ro": "unde se clasează jobul tău? 💼 #sănătate #job #alergare #biohacking #fitness",
+  "de": "wo landet dein job? 💼 #gesundheit #job #laufen #biohacking #fitness",
+  "tr": "senin işin kaçıncı sırada? 💼 #sağlık #iş #koşu #biohacking #fitness"
  },
  "musique": {
   "titre": "Becha (Sped Up)",
@@ -69,6 +75,27 @@
      "*Optimalno* Zdravlje"
     ],
     "note": "(Naučno zasnovano)"
+   },
+   "ro": {
+    "lignes": [
+     "Tierlist ~Joburi~",
+     "Sănătate *Optimă*"
+    ],
+    "note": "(Bazat pe știință)"
+   },
+   "de": {
+    "lignes": [
+     "~Job~ Tierlist",
+     "*Optimal* Gesund"
+    ],
+    "note": "(Wissenschaftlich belegt)"
+   },
+   "tr": {
+    "lignes": [
+     "~İş~ Tier Listesi",
+     "*Optimal* Sağlık"
+    ],
+    "note": "(Bilime dayalı)"
    }
   },
   {
@@ -107,6 +134,30 @@
     "paragraphes": [
      "Rad noću ide protiv tvog unutrašnjeg sata. Telo bi da spava dok radiš i da se budi dok pokušavaš da se odmoriš.",
      "Godine toga povezane su sa lošijim snom i lošijim zdravljem. Malo poslova se ovako bori protiv tvoje biologije."
+    ]
+   },
+   "ro": {
+    "tier": "F",
+    "nom": "Tura de Noapte",
+    "paragraphes": [
+     "Munca de noapte merge împotriva ceasului intern. Corpului i se spune să doarmă când lucrezi și să se trezească când încerci să te odihnești.",
+     "Anii de ture de noapte sunt legați de somn mai slab și sănătate mai proastă. Puține joburi luptă așa cu biologia ta."
+    ]
+   },
+   "de": {
+    "tier": "F",
+    "nom": "Nachtschicht",
+    "paragraphes": [
+     "Nachts arbeiten geht gegen deine innere Uhr. Dein Körper soll schlafen, während du arbeitest, und wach werden, wenn du dich ausruhen willst.",
+     "Jahrelang ist das mit schlechterem Schlaf und schlechterer Gesundheit verbunden. Kaum ein Job kämpft so gegen die Biologie."
+    ]
+   },
+   "tr": {
+    "tier": "F",
+    "nom": "Gece Vardiyası",
+    "paragraphes": [
+     "Gece boyunca çalışmak iç saatine ters düşer. Vücuduna çalışırken uyu, dinlenmeye çalışırken uyan denir.",
+     "Bunun yılları daha kötü uyku ve daha kötü sağlıkla ilişkilendirilir. Çok az iş biyolojinle bu kadar savaşır."
     ]
    }
   },
@@ -147,6 +198,30 @@
      "Sati na istom sedištu, oči na putu, gotovo bez kretanja i sa malo dnevnog svetla.",
      "Dugo sedenje bez pauza je jedna od navika najviše povezanih sa lošim zdravljem. Ovde je to ceo posao."
     ]
+   },
+   "ro": {
+    "tier": "F",
+    "nom": "Șofer de Cursă Lungă",
+    "paragraphes": [
+     "Ore pe același scaun, cu ochii pe drum, aproape fără mișcare și cu puțină lumină pe piele.",
+     "Statul îndelungat fără pauze e unul dintre obiceiurile cele mai legate de sănătate precară. Aici, e tot jobul."
+    ]
+   },
+   "de": {
+    "tier": "F",
+    "nom": "Fernfahrer",
+    "paragraphes": [
+     "Stunden auf demselben Sitz, Augen auf der Straße, fast ohne Bewegung und mit wenig Tageslicht auf der Haut.",
+     "Langes Sitzen ohne Pausen ist eine der Gewohnheiten, die am stärksten mit schlechter Gesundheit verbunden sind. Hier ist es der ganze Job."
+    ]
+   },
+   "tr": {
+    "tier": "F",
+    "nom": "Uzun Yol Şoförü",
+    "paragraphes": [
+     "Aynı koltukta saatler, gözler yolda, neredeyse hiç hareket yok ve tene çok az gün ışığı değiyor.",
+     "Mola vermeden uzun süre oturmak kötü sağlıkla en çok ilişkilendirilen alışkanlıklardan biri. Burada işin kendisi bu."
+    ]
    }
   },
   {
@@ -185,6 +260,30 @@
     "paragraphes": [
      "Veći deo dana sediš, često ručaš za stolom i napraviš tek nekoliko stotina koraka.",
      "Ne škodi ti sto, nego to što od njega nikad ne ustaješ. Kratke pauze za šetnju menjaju mnogo."
+    ]
+   },
+   "ro": {
+    "tier": "D",
+    "nom": "Job de Birou",
+    "paragraphes": [
+     "Mare parte din zi pe scaun, des cu prânzul la birou și abia câteva sute de pași.",
+     "Nu biroul te afectează, ci faptul că nu pleci niciodată de la el. Pauzele scurte de mers schimbă mult."
+    ]
+   },
+   "de": {
+    "tier": "D",
+    "nom": "Bürojob Am Schreibtisch",
+    "paragraphes": [
+     "Fast den ganzen Tag sitzen, oft mit Mittagessen am Schreibtisch und kaum ein paar hundert Schritten.",
+     "Nicht der Schreibtisch schadet dir, sondern ihn nie zu verlassen. Kurze Gehpausen ändern viel."
+    ]
+   },
+   "tr": {
+    "tier": "D",
+    "nom": "Masa Başı Ofis İşi",
+    "paragraphes": [
+     "Günün çoğu oturarak geçer, öğle yemeği sık sık masada ve zar zor birkaç yüz adım.",
+     "Sana zarar veren masa değil, ondan hiç kalkmamak. Kısa yürüyüş molaları çok şey değiştirir."
     ]
    }
   },
@@ -225,6 +324,30 @@
      "Bez putovanja na posao zvuči super, ali to znači i bez šetnje i dane kad jedva izađeš iz sobe.",
      "U D je samo zato što se može popraviti: šetnja napolju pre početka, svaki dan."
     ]
+   },
+   "ro": {
+    "tier": "D",
+    "nom": "Lucrul din Pat",
+    "paragraphes": [
+     "Fără navetă sună bine, dar înseamnă și fără drum pe jos și zile în care abia ieși dintr-o cameră.",
+     "Rămâne în D doar pentru că se poate repara: o plimbare afară înainte să începi, în fiecare zi."
+    ]
+   },
+   "de": {
+    "tier": "D",
+    "nom": "Arbeiten Aus Dem Bett",
+    "paragraphes": [
+     "Kein Pendeln klingt toll, heißt aber auch kein Weg zur Arbeit und Tage, an denen du kaum ein Zimmer verlässt.",
+     "Es bleibt nur in D, weil du es ändern kannst: ein Spaziergang draußen vor Arbeitsbeginn, jeden Tag."
+    ]
+   },
+   "tr": {
+    "tier": "D",
+    "nom": "Yataktan Çalışmak",
+    "paragraphes": [
+     "İşe gidip gelmemek harika görünür ama işe yürümek de yok demek ve tek bir odadan zar zor çıktığın günler.",
+     "D'de kalıyor çünkü düzeltebilirsin: başlamadan önce, dışarıda, her gün bir yürüyüş."
+    ]
    }
   },
   {
@@ -263,6 +386,30 @@
     "paragraphes": [
      "Na nogama ceo dan i stalno u pokretu, daleko od posla sedenja.",
      "Kasne noći, vrućina i beskrajne smene ga vuku dole. Samo kretanje ne čini posao zdravim."
+    ]
+   },
+   "ro": {
+    "tier": "C",
+    "nom": "Bucătar",
+    "paragraphes": [
+     "Toată ziua în picioare și mereu în mișcare, deci departe de un job de stat pe scaun.",
+     "Serile lungi, căldura și turele nesfârșite îl trag în jos. Mișcarea singură nu face un job sănătos."
+    ]
+   },
+   "de": {
+    "tier": "C",
+    "nom": "Koch",
+    "paragraphes": [
+     "Den ganzen Tag auf den Beinen und ständig in Bewegung, also weit weg von einem Sitzjob.",
+     "Späte Abende, Hitze und endlose Schichten ziehen es runter. Bewegung allein macht einen Job nicht gesund."
+    ]
+   },
+   "tr": {
+    "tier": "C",
+    "nom": "Aşçı",
+    "paragraphes": [
+     "Bütün gün ayakta ve sürekli hareket halinde, yani oturarak yapılan bir işten çok uzak.",
+     "Geç saatler, sıcak ve bitmeyen vardiyalar onu aşağı çeker. Hareket tek başına bir işi sağlıklı yapmaz."
     ]
    }
   },
@@ -303,6 +450,30 @@
      "Stojiš, hodaš između klupa, nikad zapravo ne sediš. Telo je mnogo aktivnije nego u kancelariji.",
      "U C je jer te stres i ispravljanje radova često prate i kući uveče."
     ]
+   },
+   "ro": {
+    "tier": "C",
+    "nom": "Profesor",
+    "paragraphes": [
+     "În picioare, plimbându-te printre bănci, fără să stai cu adevărat jos. Corpul e mult mai activ decât la birou.",
+     "Rămâne în C pentru că stresul și corectatul te urmează des acasă seara."
+    ]
+   },
+   "de": {
+    "tier": "C",
+    "nom": "Lehrer",
+    "paragraphes": [
+     "Stehen, zwischen den Tischen gehen, nie wirklich still sitzen. Dein Körper ist viel aktiver als im Büro.",
+     "Es bleibt in C, weil Stress und Korrekturen dich abends oft bis nach Hause verfolgen."
+    ]
+   },
+   "tr": {
+    "tier": "C",
+    "nom": "Öğretmen",
+    "paragraphes": [
+     "Ayakta durmak, sıraların arasında yürümek, hiç gerçekten oturmamak. Vücudun bir ofistekinden çok daha aktif.",
+     "C'de kalıyor çünkü stres ve kâğıt okumak çoğu zaman akşam seni eve kadar takip ediyor."
+    ]
    }
   },
   {
@@ -341,6 +512,30 @@
     "paragraphes": [
      "Fizički rad napolju, na dnevnom svetlu. Kopanje, nošenje i klečanje drže celo telo u pokretu.",
      "Nije A jer posle godina teško pada leđima i kolenima."
+    ]
+   },
+   "ro": {
+    "tier": "B",
+    "nom": "Grădinar",
+    "paragraphes": [
+     "Muncă fizică, afară, la lumina zilei. Săpatul, căratul și îngenuncheatul îți țin tot corpul ocupat.",
+     "Ratează nivelul A pentru că e greu pentru spate și genunchi când îl faci ani la rând."
+    ]
+   },
+   "de": {
+    "tier": "B",
+    "nom": "Gärtner",
+    "paragraphes": [
+     "Körperliche Arbeit, draußen, im Tageslicht. Graben, Tragen und Knien halten den ganzen Körper beschäftigt.",
+     "Kein A, weil es über Jahre hart für Rücken und Knie ist."
+    ]
+   },
+   "tr": {
+    "tier": "B",
+    "nom": "Bahçıvan",
+    "paragraphes": [
+     "Fiziksel iş, dışarıda, gün ışığında. Kazmak, taşımak ve diz çökmek tüm vücudunu meşgul eder.",
+     "A tier'ı kaçırıyor çünkü yıllarca yapılınca sırta ve dizlere zor gelir."
     ]
    }
   },
@@ -381,6 +576,30 @@
      "Sati hodanja napolju svaki dan, po svakom vremenu, uz mnogo dnevnog svetla.",
      "Ravnomerno kretanje, ali retko dovoljno jako da zaista pokrene srce i pluća."
     ]
+   },
+   "ro": {
+    "tier": "B",
+    "nom": "Plimbător de Câini",
+    "paragraphes": [
+     "Ore de mers afară în fiecare zi, pe orice vreme, cu multă lumină naturală.",
+     "E mișcare constantă, dar rar destul de intensă ca să-ți solicite cu adevărat inima și plămânii."
+    ]
+   },
+   "de": {
+    "tier": "B",
+    "nom": "Hundesitter",
+    "paragraphes": [
+     "Jeden Tag stundenlang draußen gehen, bei jedem Wetter, mit viel Tageslicht.",
+     "Gleichmäßige Bewegung, aber selten hart genug, um Herz und Lunge wirklich zu fordern."
+    ]
+   },
+   "tr": {
+    "tier": "B",
+    "nom": "Köpek Gezdirici",
+    "paragraphes": [
+     "Hava nasıl olursa olsun her gün dışarıda saatlerce yürüyüş, bol gün ışığıyla.",
+     "Düzenli hareket ama kalbini ve ciğerlerini gerçekten zorlayacak kadar sert nadiren olur."
+    ]
    }
   },
   {
@@ -419,6 +638,30 @@
     "paragraphes": [
      "Dani napolju na neravnom terenu, a prirodno svetlo podešava tvoj unutrašnji sat.",
      "Nije S samo zato što posao nije uvek toliko aktivan koliko izgleda."
+    ]
+   },
+   "ro": {
+    "tier": "A",
+    "nom": "Pădurar",
+    "paragraphes": [
+     "Zile petrecute afară, mers pe teren denivelat, cu lumina naturală care îți setează ceasul intern.",
+     "Ratează nivelul S doar pentru că munca nu e mereu atât de activă cât pare."
+    ]
+   },
+   "de": {
+    "tier": "A",
+    "nom": "Ranger",
+    "paragraphes": [
+     "Tage draußen, Gehen auf unebenem Boden, natürliches Licht stellt deine innere Uhr.",
+     "Nur kein S, weil die Arbeit nicht immer so aktiv ist, wie sie aussieht."
+    ]
+   },
+   "tr": {
+    "tier": "A",
+    "nom": "Park Bekçisi",
+    "paragraphes": [
+     "Dışarıda geçen günler, engebeli zeminde yürüyüş ve iç saatini ayarlayan doğal ışık.",
+     "S tier'ı sadece iş her zaman göründüğü kadar aktif olmadığı için kaçırıyor."
     ]
    }
   },
@@ -460,6 +703,30 @@
      "Koji god posao da radiš, menza i automati odlučuju šta jedeš tokom nedelje.",
      "Ručak od kuće to menja. Slikam ga aplikacijom Calyra i vidim kalorije i proteine pre nego što sednem."
     ]
+   },
+   "ro": {
+    "tier": "S",
+    "nom": "Orice Job, Prânz de Acasă",
+    "paragraphes": [
+     "Oricare ar fi jobul, cantina și automatul decid mare parte din ce mănânci în timpul săptămânii.",
+     "Un prânz de acasă schimbă asta. Îl fotografiez cu aplicația Calyra și văd caloriile și proteinele înainte să mă așez."
+    ]
+   },
+   "de": {
+    "tier": "S",
+    "nom": "Jeder Job, Eigenes Essen",
+    "paragraphes": [
+     "Egal welcher Job, Kantine und Automat bestimmen das meiste, was du unter der Woche isst.",
+     "Ein mitgebrachtes Mittagessen ändert das. Ich fotografiere es mit der Calyra-App und sehe Kalorien und Eiweiß, bevor ich mich hinsetze."
+    ]
+   },
+   "tr": {
+    "tier": "S",
+    "nom": "Her İş, Evden Öğle Yemeği",
+    "paragraphes": [
+     "İş ne olursa olsun, hafta boyunca ne yediğinin çoğuna kantin ve otomat karar verir.",
+     "Evden getirilen öğle yemeği bunu değiştirir. Calyra uygulamasıyla fotoğraflarım ve oturmadan önce kalori ve proteini görürüm."
+    ]
    }
   },
   {
@@ -498,6 +765,30 @@
     "paragraphes": [
      "Dugi usponi ravnomernim tempom, svež vazduh, dnevno svetlo i sopstvena težina na leđima.",
      "Najaktivniji posao na listi, gde je dobra forma prosto deo posla."
+    ]
+   },
+   "ro": {
+    "tier": "S",
+    "nom": "Ghid Montan",
+    "paragraphes": [
+     "Urcări lungi într-un efort constant, aer curat, lumina zilei și propria greutate de dus.",
+     "Cel mai activ job de pe listă și cel în care a fi în formă face pur și simplu parte din muncă."
+    ]
+   },
+   "de": {
+    "tier": "S",
+    "nom": "Bergführer",
+    "paragraphes": [
+     "Lange Anstiege in gleichmäßiger Anstrengung, frische Luft, Tageslicht und das eigene Gewicht zu tragen.",
+     "Der aktivste Job auf dieser Liste, bei dem Fitbleiben einfach zur Arbeit gehört."
+    ]
+   },
+   "tr": {
+    "tier": "S",
+    "nom": "Dağ Rehberi",
+    "paragraphes": [
+     "Dengeli bir eforla uzun tırmanışlar, temiz hava, gün ışığı ve taşınacak kendi ağırlığın.",
+     "Bu listedeki en aktif iş ve formda kalmanın basitçe işin bir parçası olduğu iş."
     ]
    }
   }

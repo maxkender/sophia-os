@@ -32,6 +32,21 @@ export const COULEUR = { fond: "#ffffff", texte: "#000000" } as const;
 /** L'image qui veut dire « le logo de l'appli » (Calyra depuis le 01/12) dans une liste de vignettes. */
 export const APP = "calyra";
 const ICONE_APP = "assets/calyra/logo.png";
+const CAPTURE_APP = "assets/calyra/capture-accueil.png";
+/** Les libellés de la carte Calyra, réécrits dans la langue (la capture a des fautes : « Prateines », « Upides »). */
+const CARTE: Record<string, { calories: string; proteines: string; lipides: string; glucides: string }> = {
+  en: { calories: "Calories", proteines: "Protein", lipides: "Fat", glucides: "Carbs" },
+  fr: { calories: "Calories", proteines: "Protéines", lipides: "Lipides", glucides: "Glucides" },
+  de: { calories: "Kalorien", proteines: "Eiweiß", lipides: "Fett", glucides: "Kohlenhydrate" },
+  it: { calories: "Calorie", proteines: "Proteine", lipides: "Grassi", glucides: "Carboidrati" },
+  "es-419": { calories: "Calorías", proteines: "Proteínas", lipides: "Grasas", glucides: "Carbohidratos" },
+  hu: { calories: "Kalória", proteines: "Fehérje", lipides: "Zsír", glucides: "Szénhidrát" },
+  ro: { calories: "Calorii", proteines: "Proteine", lipides: "Grăsimi", glucides: "Carbohidrați" },
+  tr: { calories: "Kalori", proteines: "Protein", lipides: "Yağ", glucides: "Karbonhidrat" },
+  el: { calories: "Θερμίδες", proteines: "Πρωτεΐνες", lipides: "Λιπαρά", glucides: "Υδατάνθρακες" },
+};
+/** La langue de la slide en cours de rendu (pour les libellés de la carte). */
+let langueRendu = "en";
 
 export type Style = "objets" | "photos";
 export type TypeSlide = "couverture" | "dodont" | "grille";
@@ -144,6 +159,60 @@ async function logoApp(ctx: Ctx, cx: number, cy: number, cote: number) {
   ctx.clip();
   ctx.drawImage(img, bord, bord, img.width - 2 * bord, img.height - 2 * bord, cx - cote / 2, cy - cote / 2, cote, cote);
   ctx.restore();
+}
+
+/** La carte Calyra dans une vignette : la vraie carte « calories et macros » de l'appli (sa capture), libellés
+ * réécrits dans la langue, et le logo de l'appli en pastille sur son coin (le logo une seule fois dans le post). */
+async function carteApp(ctx: Ctx, cx: number, cy: number, larg: number) {
+  const cap = await image(CAPTURE_APP);
+  const sx = 86, sy = 652, sl = 460, sh = 314; // la carte flottante de la capture (648 × 1400)
+  const k = larg / sl, l = larg, h = sh * k, x = cx - l / 2, y = cy - h / 2 + 12;
+  ctx.save();
+  ctx.shadowColor = "rgba(0,0,0,0.22)";
+  ctx.shadowBlur = 40;
+  ctx.shadowOffsetY = 10;
+  rectArrondi(ctx, x, y, l, h, 24 * k);
+  ctx.fillStyle = "#FFFFFF";
+  ctx.fill();
+  ctx.restore();
+  ctx.save();
+  rectArrondi(ctx, x, y, l, h, 24 * k);
+  ctx.clip();
+  ctx.drawImage(cap, sx, sy, sl, sh, x, y, l, h);
+  const t = CARTE[langueRendu] ?? CARTE.en;
+  const efface = (ax: number, ay: number, al: number, ah: number) => {
+    ctx.fillStyle = "#FFFFFF";
+    ctx.fillRect(x + ax * k, y + ay * k, al * k, ah * k);
+  };
+  const ecrit = (txt: string, ax: number, ay: number, max: number, taille: number, centre = false) => {
+    let tt = taille;
+    ctx.font = `${tt * k}px ${FAMILLE.carte}`;
+    while (ctx.measureText(txt).width > max * k && tt > 9) ctx.font = `${(tt -= 0.5) * k}px ${FAMILLE.carte}`;
+    ctx.fillStyle = "#5B5B5B";
+    const w = ctx.measureText(txt).width;
+    ctx.fillText(txt, x + (centre ? ax * k - w / 2 : ax * k), y + ay * k);
+  };
+  efface(182, 86, 104, 30);
+  ecrit(t.calories, 232, 107, 100, 18, true);
+  // Les libellés des macros et leurs petites icônes, effacés puis réécrits à leur place.
+  efface(52, 218, 140, 30);
+  efface(178, 218, 136, 30);
+  efface(300, 218, 158, 30);
+  ecrit(t.proteines, 58, 239, 128, 17);
+  ecrit(t.lipides, 184, 239, 120, 17);
+  ecrit(t.glucides, 306, 239, 140, 17);
+  ctx.restore();
+  // Le logo de Calyra en pastille sur le coin haut gauche de la carte.
+  const lg = 104;
+  ctx.save();
+  ctx.shadowColor = "rgba(0,0,0,0.18)";
+  ctx.shadowBlur = 16;
+  ctx.shadowOffsetY = 5;
+  rectArrondi(ctx, x - lg * 0.3, y - lg * 0.45, lg, lg, lg * 0.2237);
+  ctx.fillStyle = "#1F4A3B";
+  ctx.fill();
+  ctx.restore();
+  await logoApp(ctx, x - lg * 0.3 + lg / 2, y - lg * 0.45 + lg / 2, lg);
 }
 
 /** Coupe une légende en lignes de `max` caractères au plus (police à chasse fixe) ; « \n » force une ligne. */
@@ -285,7 +354,7 @@ const DODONT = {
 async function vignette(ctx: Ctx, chemin: string, style: Style, cx: number, haut: number) {
   const m = DODONT[style];
   const cy = haut + m.boite.h / 2;
-  if (chemin === APP) return logoApp(ctx, cx, cy, m.logo);
+  if (chemin === APP) return style === "objets" ? carteApp(ctx, cx, cy, 520) : logoApp(ctx, cx, cy, m.logo);
   const img = await image(chemin);
   if (style === "objets") contenir(ctx, img, cx, cy, m.boite.l, m.boite.h);
   else remplir(ctx, img, cx - m.boite.l / 2, haut, m.boite.l, m.boite.h);
@@ -340,6 +409,7 @@ export async function rendreSlide(post: Post, s: Slide, langue: string): Promise
   ctx.textBaseline = "alphabetic";
   const c = contenu<Record<string, unknown>>(s, langue);
   if (!c) throw new Error(`${post.id} : slide ${s.type} sans texte en ${langue}`);
+  langueRendu = langue;
   if (s.type === "couverture") await couverture(ctx, s, c as TexteCouverture);
   else if (s.type === "dodont") await dodont(ctx, s, s.style ?? post.style, c as TexteDodont);
   else if (s.type === "grille") await grille(ctx, s, c as TexteGrille);

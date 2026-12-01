@@ -1,0 +1,28 @@
+{
+ "_note": "Images Seedream du 01/12 regardées et gardées pour le programme dos (à venir) : leur origine, à recopier dans images du post qui les prend. La planche anatomique du dos manque encore.",
+ "images/exercices/tirage-vertical-3d.jpg": {
+  "source": "généré (fal)",
+  "modele": "seedream_v4",
+  "prompt": "Clean 3D anatomical fitness illustration on a pure white background: a female figure with smooth light grey skin and visible muscle definition performing a wide-grip lat pulldown seated at a plain cable machine, bar pulled to the upper chest, viewed from behind, the latissimus dorsi in red. The worked muscles are highlighted in red, everything else neutral grey. Exercise-guide style render, soft studio lighting, no text, no logo, no watermark, centered with margin."
+ },
+ "images/exercices/rowing-haltere-3d.jpg": {
+  "source": "généré (fal)",
+  "modele": "seedream_v4",
+  "prompt": "Clean 3D anatomical fitness illustration on a pure white background: a female figure with smooth light grey skin and visible muscle definition performing a one-arm dumbbell row: left knee and left hand resting on a flat bench, right foot on the floor, back flat and parallel to the floor, right hand pulling a dumbbell up to the hip with the elbow close to the body, side view, the latissimus dorsi (side of the back) in red. The worked muscles are highlighted in red, everything else neutral grey. Exercise-guide style render, soft studio lighting, no text, no logo, no watermark, centered with margin."
+ },
+ "images/exercices/rowing-poulie-3d.jpg": {
+  "source": "généré (fal)",
+  "modele": "seedream_v4",
+  "prompt": "Clean 3D anatomical fitness illustration on a pure white background: a female figure with smooth light grey skin and visible muscle definition full body, seated on a low cable row machine with feet on the foot plate and knees slightly bent, torso upright, pulling a V handle to the stomach with elbows back and shoulder blades squeezed, side view, the middle back between the shoulder blades (rhomboids and middle trapezius) in red. The worked muscles are highlighted in red, everything else neutral grey. Exercise-guide style render, soft studio lighting, no text, no logo, no watermark, centered with margin."
+ },
+ "images/exercices/traction-assistee.jpg": {
+  "source": "généré (fal)",
+  "modele": "seedream_v4",
+  "prompt": "Clean 3D anatomical fitness illustration on a pure white background: a female figure with smooth light grey skin and visible muscle definition performing an assisted pull-up on a plain assisted pull-up machine, kneeling on the assistance pad, wide grip, chin rising toward the bar, viewed from behind, the latissimus dorsi (wide side muscles of the back) in red. The worked muscles are highlighted in red, everything else neutral grey. Exercise-guide style render, soft studio lighting, no text, no logo, no watermark, centered with margin."
+ },
+ "images/photos/couverture-dos-b.jpg": {
+  "source": "généré (fal)",
+  "modele": "seedream_v4",
+  "prompt": "Realistic phone photo, mirror selfie in a softly lit minimalist gym with only a plain white wall and a plain black bench behind her, nothing else in the frame, lots of empty space above her head, a young woman with long light brown wavy hair seen from behind and slightly to the side, wearing a plain solid black open-back sports bra and plain grey leggings, toned back visible: a young woman holds a plain phone in front of her face so her face is completely hidden, wearing plain solid sportswear, toned midriff. All clothing and equipment plain and unbranded, no lettering, no logos, no text anywhere."
+ }
+}

@@ -1,0 +1,56 @@
+{
+  "source_id": "sg-o629",
+  "type_bleo": "full_test",
+  "titre": "the stories behind famous bridges #bridges #travel #architecture #smartgirl #history",
+  "musique_titre": "salvatore",
+  "musique_url": "https://www.tiktok.com/music/salvatore-7287171432126532384",
+  "inspirations": [
+    "905ac33d-906a-4223-9d93-29df2e258b6f"
+  ],
+  "notes": "cta B. Full test 13/15 (la jauge en demande 15 sur 37) : accroche jamais faite chez nous (« bridges » absent des accroches du label et de nos originaux). Angle de placement appliqué. Accroches écrites : « the stories behind famous bridges » (retenue : voyage + anecdotes), « most beautiful bridges » (écartée : trop proche des « most beautiful » gagnants), « architecture facts » (écartée : vague). Faits vérifiés : le Pont Neuf (le plus ancien pont de Paris malgré son nom, 1607), le Ponte Vecchio (les bouchers remplacés par des orfèvres en 1593), le Golden Gate (couleur « international orange »), le pont de Brooklyn (Emily Roebling en supervise le chantier, première à le traverser en 1883), le pont Charles (la légende des jaunes d'œufs dans le mortier). Sophia au milieu (cta B). CTA : cta A = dernier item, à la première personne ; cta B = au milieu du deck, sur un fait ou une histoire ; cta C = l'appli comme rituel à la place du scroll (« an app like Sophia »). Le texte de base ne cite jamais Sophia ; la version Sophia est dans texte_sophia.",
+  "slides": [
+    {
+      "position": 1,
+      "media_id": "4bdb29cb",
+      "texte_overlay": "the stories behind famous bridges",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7671621634410777877/1.jpg"
+    },
+    {
+      "position": 2,
+      "media_id": "20bca421",
+      "texte_overlay": "pont neuf, paris\n\n\"new bridge\", but the oldest\nin the city. 1607.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7671621634410777877/2.jpg"
+    },
+    {
+      "position": 3,
+      "media_id": "2d0da370",
+      "texte_overlay": "ponte vecchio, florence\n\nbutchers were replaced by\ngoldsmiths in 1593.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7671621634410777877/3.jpg"
+    },
+    {
+      "position": 4,
+      "media_id": "25c9c10b",
+      "texte_overlay": "brooklyn bridge\n\nemily roebling ran the work.\nshe crossed it first, in 1883.",
+      "texte_sophia": "emily roebling ran the brooklyn bridge work. i\nread it on an app like Sophia.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7671621634410777877/4.jpg"
+    },
+    {
+      "position": 5,
+      "media_id": "bfd2acbb",
+      "texte_overlay": "golden gate\n\nits colour is \"international orange\".",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7671621634410777877/5.jpg"
+    },
+    {
+      "position": 6,
+      "media_id": "c901bc5b",
+      "texte_overlay": "charles bridge, prague\n\nlegend says egg yolks went\ninto the mortar.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7671621634410777877/6.jpg"
+    },
+    {
+      "position": 7,
+      "media_id": "ac889a81",
+      "texte_overlay": "which one have you crossed?",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7671621634410777877/7.jpg"
+    }
+  ]
+}

@@ -8,10 +8,36 @@
   },
   "type_bleo": "full_test",
   "titre": {
-    "en": "Paintings That Feel Like A Quiet Morning"
+    "en": "Paintings That Feel Like A Quiet Morning",
+    "el": "Πίνακες σαν ένα ήσυχο πρωινό",
+    "es-419": "Pinturas como una mañana tranquila",
+    "it": "Quadri che sembrano una mattina tranquilla",
+    "fr": "Des tableaux comme un matin calme",
+    "hu": "Festmények, mint egy csendes reggel",
+    "sr": "Slike kao jedno tiho jutro",
+    "hr": "Slike kao jedno tiho jutro",
+    "lv": "Gleznas kā kluss rīts",
+    "ro": "Tablouri ca o dimineață liniștită",
+    "pt-BR": "Pinturas como uma manhã tranquila",
+    "cs": "Obrazy jako tiché ráno",
+    "de": "Gemälde wie ein stiller Morgen",
+    "tr": "Sakin bir sabah gibi tablolar"
   },
   "legendes": {
-    "en": "#arthistory #painting #vermeer #millet #museum"
+    "en": "#arthistory #painting #vermeer #millet #museum",
+    "el": "#ιστορίατέχνης #ζωγραφική #vermeer #millet #μουσείο",
+    "es-419": "#historiadelarte #pintura #vermeer #millet #museo",
+    "it": "#storiadellarte #pittura #vermeer #millet #museo",
+    "fr": "#histoiredelart #peinture #vermeer #millet #musée",
+    "hu": "#művészettörténet #festészet #vermeer #millet #múzeum",
+    "sr": "#istorijaumetnosti #slikarstvo #vermeer #millet #muzej",
+    "hr": "#povijestumjetnosti #slikarstvo #vermeer #millet #muzej",
+    "lv": "#mākslasvēsture #glezniecība #vermeer #millet #muzejs",
+    "ro": "#istoriaartei #pictură #vermeer #millet #muzeu",
+    "pt-BR": "#históriadaarte #pintura #vermeer #millet #museu",
+    "cs": "#dějinyumění #malířství #vermeer #millet #muzeum",
+    "de": "#kunstgeschichte #malerei #vermeer #millet #museum",
+    "tr": "#sanattarihi #resim #vermeer #millet #müze"
   },
   "musique": {
     "titre": "la petite fille de la mer",
@@ -53,6 +79,45 @@
       "image": "images/pinterest/pin3-14.jpg",
       "en": {
         "titre": "Paintings That Feel Like A Quiet Morning"
+      },
+      "el": {
+        "titre": "Πίνακες σαν ένα ήσυχο πρωινό"
+      },
+      "es-419": {
+        "titre": "Pinturas como una mañana tranquila"
+      },
+      "it": {
+        "titre": "Quadri che sembrano una mattina tranquilla"
+      },
+      "fr": {
+        "titre": "Des tableaux comme un matin calme"
+      },
+      "hu": {
+        "titre": "Festmények, mint egy csendes reggel"
+      },
+      "sr": {
+        "titre": "Slike kao jedno tiho jutro"
+      },
+      "hr": {
+        "titre": "Slike kao jedno tiho jutro"
+      },
+      "lv": {
+        "titre": "Gleznas kā kluss rīts"
+      },
+      "ro": {
+        "titre": "Tablouri ca o dimineață liniștită"
+      },
+      "pt-BR": {
+        "titre": "Pinturas como uma manhã tranquila"
+      },
+      "cs": {
+        "titre": "Obrazy jako tiché ráno"
+      },
+      "de": {
+        "titre": "Gemälde wie ein stiller Morgen"
+      },
+      "tr": {
+        "titre": "Sakin bir sabah gibi tablolar"
       }
     },
     {
@@ -61,6 +126,71 @@
       "en": {
         "titre": "Woman with a Rake",
         "texte": "stands alone in a field at dawn, raking the hay. Millet lived in the village of Barbizon and spent his life painting the people who worked the land, slowly and with respect.",
+        "artiste": "Jean-François Millet"
+      },
+      "el": {
+        "titre": "Γυναίκα με τσουγκράνα",
+        "texte": "στέκεται μόνη σε ένα χωράφι την αυγή και μαζεύει το σανό. Ο Μιγιέ ζούσε στο χωριό Μπαρμπιζόν και πέρασε τη ζωή του ζωγραφίζοντας τους ανθρώπους που δούλευαν τη γη, αργά και με σεβασμό.",
+        "artiste": "Ζαν-Φρανσουά Μιγιέ"
+      },
+      "es-419": {
+        "titre": "Mujer con rastrillo",
+        "texte": "está sola en un campo al amanecer, rastrillando el heno. Millet vivía en el pueblo de Barbizon y pasó su vida pintando a la gente que trabajaba la tierra, con calma y con respeto.",
+        "artiste": "Jean-François Millet"
+      },
+      "it": {
+        "titre": "Donna con rastrello",
+        "texte": "è sola in un campo all'alba e rastrella il fieno. Millet viveva nel villaggio di Barbizon e passò la vita a dipingere le persone che lavoravano la terra, con lentezza e rispetto.",
+        "artiste": "Jean-François Millet"
+      },
+      "fr": {
+        "titre": "Femme au râteau",
+        "texte": "se tient seule dans un champ à l'aube, en ratissant le foin. Millet vivait au village de Barbizon et a passé sa vie à peindre ceux qui travaillaient la terre, lentement et avec respect.",
+        "artiste": "Jean-François Millet"
+      },
+      "hu": {
+        "titre": "Nő gereblyével",
+        "texte": "egyedül áll a mezőn hajnalban, és a szénát gereblyézi. Millet Barbizon faluban élt, és egész életében a földet művelő embereket festette, lassan és tisztelettel.",
+        "artiste": "Jean-François Millet"
+      },
+      "sr": {
+        "titre": "Žena sa grabuljama",
+        "texte": "stoji sama u polju u zoru i grabulja seno. Mile je živeo u selu Barbizon i ceo život je slikao ljude koji su obrađivali zemlju, polako i s poštovanjem.",
+        "artiste": "Žan-Fransoa Mile"
+      },
+      "hr": {
+        "titre": "Žena s grabljama",
+        "texte": "stoji sama u polju u zoru i grabi sijeno. Millet je živio u selu Barbizonu i cijeli je život slikao ljude koji su obrađivali zemlju, polako i s poštovanjem.",
+        "artiste": "Jean-François Millet"
+      },
+      "lv": {
+        "titre": "Sieviete ar grābekli",
+        "texte": "stāv viena laukā rītausmā un grābj sienu. Mijē dzīvoja Barbizonas ciemā un visu mūžu gleznoja cilvēkus, kas strādāja zemi, lēni un ar cieņu.",
+        "artiste": "Žans Fransuā Mijē"
+      },
+      "ro": {
+        "titre": "Femeie cu grebla",
+        "texte": "stă singură pe un câmp în zori și strânge fânul. Millet locuia în satul Barbizon și și-a petrecut viața pictând oamenii care lucrau pământul, încet și cu respect.",
+        "artiste": "Jean-François Millet"
+      },
+      "pt-BR": {
+        "titre": "Mulher com ancinho",
+        "texte": "está sozinha num campo ao amanhecer, juntando o feno. Millet vivia no vilarejo de Barbizon e passou a vida pintando quem trabalhava a terra, com calma e respeito.",
+        "artiste": "Jean-François Millet"
+      },
+      "cs": {
+        "titre": "Žena s hráběmi",
+        "texte": "stojí sama na poli za úsvitu a shrabuje seno. Millet žil ve vesnici Barbizon a celý život maloval lidi, kteří obdělávali půdu, pomalu a s úctou.",
+        "artiste": "Jean-François Millet"
+      },
+      "de": {
+        "titre": "Frau mit Rechen",
+        "texte": "steht allein auf einem Feld im Morgengrauen und recht das Heu. Millet lebte im Dorf Barbizon und malte sein Leben lang die Menschen, die das Land bestellten, langsam und mit Respekt.",
+        "artiste": "Jean-François Millet"
+      },
+      "tr": {
+        "titre": "Tırmıklı Kadın",
+        "texte": "şafakta bir tarlada yalnız başına durup samanı tırmıklıyor. Millet, Barbizon köyünde yaşadı ve hayatını toprağı işleyen insanları yavaşça ve saygıyla resmederek geçirdi.",
         "artiste": "Jean-François Millet"
       }
     },
@@ -71,6 +201,71 @@
         "titre": "Study of a Young Woman",
         "texte": "is not a portrait of anyone we know. Vermeer painted her around 1665 as a study of a face, turning toward us in the soft morning light. Artura gives me one painting a day and the story behind it; this one stayed with me.",
         "artiste": "Johannes Vermeer"
+      },
+      "el": {
+        "titre": "Μελέτη νεαρής γυναίκας",
+        "texte": "δεν είναι το πορτρέτο κάποιου γνωστού προσώπου. Ο Βερμέερ τη ζωγράφισε γύρω στο 1665 ως μελέτη ενός προσώπου, που στρέφεται προς εμάς στο απαλό πρωινό φως. Η Artura μού δίνει έναν πίνακα τη μέρα και την ιστορία του· αυτός μου έμεινε.",
+        "artiste": "Γιοχάνες Βερμέερ"
+      },
+      "es-419": {
+        "titre": "Estudio de una joven",
+        "texte": "no es el retrato de nadie que conozcamos. Vermeer la pintó hacia 1665 como el estudio de un rostro que se gira hacia nosotros con la suave luz de la mañana. Artura me da una pintura al día y la historia detrás; esta se quedó conmigo.",
+        "artiste": "Johannes Vermeer"
+      },
+      "it": {
+        "titre": "Studio di giovane donna",
+        "texte": "non è il ritratto di qualcuno che conosciamo. Vermeer la dipinse verso il 1665 come studio di un volto che si gira verso di noi nella luce morbida del mattino. Artura mi dà un quadro al giorno e la storia che c'è dietro; questo mi è rimasto dentro.",
+        "artiste": "Johannes Vermeer"
+      },
+      "fr": {
+        "titre": "Étude de jeune femme",
+        "texte": "n'est le portrait de personne que l'on connaisse. Vermeer l'a peinte vers 1665 comme l'étude d'un visage qui se tourne vers nous dans la douce lumière du matin. Artura me donne un tableau par jour et son histoire ; celui-ci m'est resté.",
+        "artiste": "Johannes Vermeer"
+      },
+      "hu": {
+        "titre": "Fiatal nő tanulmánya",
+        "texte": "nem egy általunk ismert személy portréja. Vermeer 1665 körül festette egy arc tanulmányaként, amely felénk fordul a puha reggeli fényben. Az Artura app minden nap ad egy festményt és a mögötte álló történetet; ez megmaradt bennem.",
+        "artiste": "Johannes Vermeer"
+      },
+      "sr": {
+        "titre": "Studija mlade žene",
+        "texte": "nije portret nikoga koga poznajemo. Vermer ju je naslikao oko 1665. kao studiju lica koje se okreće ka nama u mekom jutarnjem svetlu. Aplikacija Artura mi svaki dan daje jednu sliku i priču iza nje; ova mi je ostala u sećanju.",
+        "artiste": "Johanes Vermer"
+      },
+      "hr": {
+        "titre": "Studija mlade žene",
+        "texte": "nije portret nikoga koga poznajemo. Vermeer ju je naslikao oko 1665. kao studiju lica koje se okreće prema nama u mekom jutarnjem svjetlu. Aplikacija Artura svaki mi dan daje jednu sliku i priču iza nje; ova mi je ostala u sjećanju.",
+        "artiste": "Johannes Vermeer"
+      },
+      "lv": {
+        "titre": "Jaunas sievietes studija",
+        "texte": "nav neviena mums zināma cilvēka portrets. Vermērs viņu gleznoja ap 1665. gadu kā sejas studiju, kas pagriežas pret mums maigajā rīta gaismā. Lietotne Artura man katru dienu dod vienu gleznu un stāstu aiz tās; šī palika ar mani.",
+        "artiste": "Johanness Vermērs"
+      },
+      "ro": {
+        "titre": "Studiu de tânără femeie",
+        "texte": "nu este portretul cuiva pe care îl cunoaștem. Vermeer a pictat-o în jurul anului 1665 ca studiu al unui chip care se întoarce spre noi în lumina blândă a dimineții. Aplicația Artura îmi dă un tablou pe zi și povestea din spatele lui; acesta mi-a rămas în minte.",
+        "artiste": "Johannes Vermeer"
+      },
+      "pt-BR": {
+        "titre": "Estudo de uma jovem",
+        "texte": "não é o retrato de ninguém que conheçamos. Vermeer a pintou por volta de 1665 como o estudo de um rosto que se vira para nós na luz suave da manhã. Artura me dá uma pintura por dia e a história por trás dela; esta ficou comigo.",
+        "artiste": "Johannes Vermeer"
+      },
+      "cs": {
+        "titre": "Studie mladé ženy",
+        "texte": "není portrétem nikoho, koho bychom znali. Vermeer ji namaloval kolem roku 1665 jako studii tváře, která se k nám otáčí v jemném ranním světle. Aplikace Artura mi každý den dává jeden obraz a příběh za ním; tenhle mi zůstal v paměti.",
+        "artiste": "Johannes Vermeer"
+      },
+      "de": {
+        "titre": "Studie einer jungen Frau",
+        "texte": "ist kein Porträt einer bekannten Person. Vermeer malte sie um 1665 als Studie eines Gesichts, das sich im weichen Morgenlicht zu uns dreht. Die App Artura gibt mir jeden Tag ein Gemälde und die Geschichte dahinter; dieses ist mir geblieben.",
+        "artiste": "Johannes Vermeer"
+      },
+      "tr": {
+        "titre": "Genç Bir Kadın Etüdü",
+        "texte": "tanıdığımız birinin portresi değil. Vermeer onu 1665 civarında, sabahın yumuşak ışığında bize dönen bir yüzün etüdü olarak resmetti. Artura uygulaması bana her gün bir tablo ve ardındaki hikâyeyi veriyor; bu aklımda kaldı.",
+        "artiste": "Johannes Vermeer"
       }
     },
     {
@@ -79,6 +274,71 @@
       "en": {
         "titre": "Haystacks, Morning, Éragny",
         "texte": "was painted in 1899 in the village where Pissarro spent the last twenty years of his life. The dew is still on the grass and the shadows are long.",
+        "artiste": "Camille Pissarro"
+      },
+      "el": {
+        "titre": "Θημωνιές, πρωί, Ερανί",
+        "texte": "ζωγραφίστηκε το 1899 στο χωριό όπου ο Πισαρό πέρασε τα τελευταία είκοσι χρόνια της ζωής του. Η δροσιά είναι ακόμα στο γρασίδι και οι σκιές είναι μακριές.",
+        "artiste": "Καμίγ Πισαρό"
+      },
+      "es-419": {
+        "titre": "Almiares, mañana, Éragny",
+        "texte": "fue pintado en 1899 en el pueblo donde Pissarro pasó los últimos veinte años de su vida. El rocío sigue sobre la hierba y las sombras son largas.",
+        "artiste": "Camille Pissarro"
+      },
+      "it": {
+        "titre": "Covoni, mattino, Éragny",
+        "texte": "fu dipinto nel 1899 nel villaggio dove Pissarro trascorse gli ultimi vent'anni della sua vita. La rugiada è ancora sull'erba e le ombre sono lunghe.",
+        "artiste": "Camille Pissarro"
+      },
+      "fr": {
+        "titre": "Meules, matin, Éragny",
+        "texte": "a été peint en 1899 dans le village où Pissarro a passé les vingt dernières années de sa vie. La rosée est encore sur l'herbe et les ombres sont longues.",
+        "artiste": "Camille Pissarro"
+      },
+      "hu": {
+        "titre": "Szénaboglyák, reggel, Éragny",
+        "texte": "1899-ben készült abban a faluban, ahol Pissarro élete utolsó húsz évét töltötte. A harmat még a füvön ül, és az árnyékok hosszúak.",
+        "artiste": "Camille Pissarro"
+      },
+      "sr": {
+        "titre": "Plastovi sena, jutro, Erani",
+        "texte": "naslikani su 1899. u selu u kom je Pisaro proveo poslednjih dvadeset godina života. Rosa je još na travi, a senke su duge.",
+        "artiste": "Kamij Pisaro"
+      },
+      "hr": {
+        "titre": "Plastovi sijena, jutro, Éragny",
+        "texte": "naslikani su 1899. u selu u kojem je Pissarro proveo posljednjih dvadeset godina života. Rosa je još na travi, a sjene su duge.",
+        "artiste": "Camille Pissarro"
+      },
+      "lv": {
+        "titre": "Siena kaudzes, rīts, Erani",
+        "texte": "gleznotas 1899. gadā ciemā, kur Pisaro pavadīja savas dzīves pēdējos divdesmit gadus. Rasa vēl ir uz zāles, un ēnas ir garas.",
+        "artiste": "Kamils Pisaro"
+      },
+      "ro": {
+        "titre": "Căpițe, dimineața, Éragny",
+        "texte": "a fost pictat în 1899 în satul unde Pissarro și-a petrecut ultimii douăzeci de ani din viață. Roua e încă pe iarbă, iar umbrele sunt lungi.",
+        "artiste": "Camille Pissarro"
+      },
+      "pt-BR": {
+        "titre": "Medas de feno, manhã, Éragny",
+        "texte": "foi pintado em 1899 no vilarejo onde Pissarro passou os últimos vinte anos da vida. O orvalho ainda está na grama e as sombras são longas.",
+        "artiste": "Camille Pissarro"
+      },
+      "cs": {
+        "titre": "Stohy, ráno, Éragny",
+        "texte": "vznikly v roce 1899 ve vesnici, kde Pissarro strávil posledních dvacet let života. Rosa je ještě na trávě a stíny jsou dlouhé.",
+        "artiste": "Camille Pissarro"
+      },
+      "de": {
+        "titre": "Heuhaufen, Morgen, Éragny",
+        "texte": "entstand 1899 in dem Dorf, in dem Pissarro die letzten zwanzig Jahre seines Lebens verbrachte. Der Tau liegt noch auf dem Gras, und die Schatten sind lang.",
+        "artiste": "Camille Pissarro"
+      },
+      "tr": {
+        "titre": "Saman Yığınları, Sabah, Éragny",
+        "texte": "1899'da Pissarro'nun hayatının son yirmi yılını geçirdiği köyde yapıldı. Çiy hâlâ çimenlerin üzerinde ve gölgeler uzun.",
         "artiste": "Camille Pissarro"
       }
     }

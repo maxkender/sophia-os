@@ -9,10 +9,36 @@
   "type_bleo": "declinaison",
   "parent_contenu_id": "6bf9e3e4-3970-4803-bdf0-a12308f452ef",
   "titre": {
-    "en": "Paintings With Stories Too Dark To Forget"
+    "en": "Paintings With Stories Too Dark To Forget",
+    "fr": "Des tableaux aux histoires trop sombres pour être oubliées",
+    "es-419": "Pinturas con historias demasiado oscuras para olvidar",
+    "it": "Quadri con storie troppo oscure per dimenticarle",
+    "pt-BR": "Pinturas com histórias sombrias demais para esquecer",
+    "el": "Πίνακες με ιστορίες πολύ σκοτεινές για να ξεχαστούν",
+    "hu": "Festmények túl sötét történetekkel",
+    "sr": "Slike sa pričama previše mračnim da se zaborave",
+    "hr": "Slike s pričama premračnim da bi se zaboravile",
+    "lv": "Gleznas ar pārāk tumšiem stāstiem, lai aizmirstu",
+    "ro": "Tablouri cu povești prea întunecate ca să le uiți",
+    "cs": "Obrazy s příběhy příliš temnými na zapomenutí",
+    "de": "Gemälde mit Geschichten, zu dunkel zum Vergessen",
+    "tr": "Unutulamayacak kadar karanlık hikâyeli tablolar"
   },
   "legendes": {
-    "en": "#arthistory #painting #titian #rembrandt #museum"
+    "en": "#arthistory #painting #titian #rembrandt #museum",
+    "fr": "#histoiredelart #peinture #titien #rembrandt #musee",
+    "es-419": "#historiadelarte #pintura #tiziano #rembrandt #museo",
+    "it": "#storiadellarte #pittura #tiziano #rembrandt #museo",
+    "pt-BR": "#historiadaarte #pintura #ticiano #rembrandt #museu",
+    "el": "#ιστορίατηςτέχνης #ζωγραφική #τιτσιάνο #ρέμπραντ #μουσείο",
+    "hu": "#művészettörténet #festészet #tiziano #rembrandt #múzeum",
+    "sr": "#istorijaumetnosti #slikarstvo #ticijan #rembrant #muzej",
+    "hr": "#povijestumjetnosti #slikarstvo #tizian #rembrandt #muzej",
+    "lv": "#mākslasvēsture #glezniecība #ticiāns #rembrants #muzejs",
+    "ro": "#istoriaartei #pictura #tițian #rembrandt #muzeu",
+    "cs": "#dejinyumeni #malba #tizian #rembrandt #muzeum",
+    "de": "#kunstgeschichte #malerei #tizian #rembrandt #museum",
+    "tr": "#sanattarihi #resim #titian #rembrandt #müze"
   },
   "musique": {
     "titre": "la petite fille de la mer",
@@ -62,6 +88,45 @@
       "image": "images/pinterest/pin3-10.jpg",
       "en": {
         "titre": "Paintings With Stories Too Dark To Forget"
+      },
+      "fr": {
+        "titre": "Des tableaux aux histoires trop sombres pour être oubliées"
+      },
+      "es-419": {
+        "titre": "Pinturas con historias demasiado oscuras para olvidar"
+      },
+      "it": {
+        "titre": "Quadri con storie troppo oscure per dimenticarle"
+      },
+      "pt-BR": {
+        "titre": "Pinturas com histórias sombrias demais para esquecer"
+      },
+      "el": {
+        "titre": "Πίνακες με ιστορίες πολύ σκοτεινές για να ξεχαστούν"
+      },
+      "hu": {
+        "titre": "Festmények túl sötét történetekkel"
+      },
+      "sr": {
+        "titre": "Slike sa pričama previše mračnim da se zaborave"
+      },
+      "hr": {
+        "titre": "Slike s pričama premračnim da bi se zaboravile"
+      },
+      "lv": {
+        "titre": "Gleznas ar pārāk tumšiem stāstiem, lai aizmirstu"
+      },
+      "ro": {
+        "titre": "Tablouri cu povești prea întunecate ca să le uiți"
+      },
+      "cs": {
+        "titre": "Obrazy s příběhy příliš temnými na zapomenutí"
+      },
+      "de": {
+        "titre": "Gemälde mit Geschichten, zu dunkel zum Vergessen"
+      },
+      "tr": {
+        "titre": "Unutulamayacak kadar karanlık hikâyeli tablolar"
       }
     },
     {
@@ -70,6 +135,71 @@
       "en": {
         "titre": "Alfonso d'Este",
         "texte": "rests his hand on a cannon: the Duke of Ferrara was famous for his artillery. He was also the third husband of Lucrezia Borgia, whose first marriage was annulled and whose second husband was murdered.",
+        "artiste": "Titian"
+      },
+      "fr": {
+        "titre": "Alphonse d'Este",
+        "texte": "pose la main sur un canon : le duc de Ferrare était célèbre pour son artillerie. Il fut aussi le troisième mari de Lucrèce Borgia, dont le premier mariage fut annulé et le deuxième mari assassiné.",
+        "artiste": "Titien"
+      },
+      "es-419": {
+        "titre": "Alfonso de Este",
+        "texte": "apoya la mano sobre un cañón: el duque de Ferrara era famoso por su artillería. También fue el tercer esposo de Lucrecia Borgia, cuyo primer matrimonio fue anulado y cuyo segundo esposo fue asesinado.",
+        "artiste": "Tiziano"
+      },
+      "it": {
+        "titre": "Alfonso d'Este",
+        "texte": "posa la mano su un cannone: il duca di Ferrara era famoso per la sua artiglieria. Fu anche il terzo marito di Lucrezia Borgia, il cui primo matrimonio fu annullato e il secondo marito assassinato.",
+        "artiste": "Tiziano"
+      },
+      "pt-BR": {
+        "titre": "Alfonso d'Este",
+        "texte": "apoia a mão sobre um canhão: o duque de Ferrara era famoso por sua artilharia. Também foi o terceiro marido de Lucrécia Bórgia, cujo primeiro casamento foi anulado e cujo segundo marido foi assassinado.",
+        "artiste": "Ticiano"
+      },
+      "el": {
+        "titre": "Αλφόνσο ντ' Έστε",
+        "texte": "ακουμπά το χέρι σε ένα κανόνι: ο δούκας της Φερράρας ήταν διάσημος για το πυροβολικό του. Ήταν επίσης ο τρίτος σύζυγος της Λουκρητίας Βοργία, που ο πρώτος της γάμος ακυρώθηκε και ο δεύτερος σύζυγός της δολοφονήθηκε.",
+        "artiste": "Τιτσιάνο"
+      },
+      "hu": {
+        "titre": "Alfonso d'Este",
+        "texte": "egy ágyún nyugtatja a kezét: Ferrara hercege a tüzérségéről volt híres. Ő volt Lucrezia Borgia harmadik férje is, akinek első házasságát érvénytelenítették, második férjét pedig meggyilkolták.",
+        "artiste": "Tiziano"
+      },
+      "sr": {
+        "titre": "Alfonso d'Este",
+        "texte": "drži ruku na topu: vojvoda od Ferare bio je poznat po svojoj artiljeriji. Bio je i treći muž Lukrecije Bordžije, čiji je prvi brak poništen, a drugi muž ubijen.",
+        "artiste": "Ticijan"
+      },
+      "hr": {
+        "titre": "Alfonso d'Este",
+        "texte": "drži ruku na topu: vojvoda od Ferrare bio je poznat po svojem topništvu. Bio je i treći muž Lukrecije Borgie, čiji je prvi brak poništen, a drugi muž ubijen.",
+        "artiste": "Tizian"
+      },
+      "lv": {
+        "titre": "Alfonso d'Este",
+        "texte": "atbalsta roku uz lielgabala: Ferāras hercogs bija slavens ar savu artilēriju. Viņš bija arī Lukrēcijas Bordžijas trešais vīrs; viņas pirmā laulība tika anulēta, bet otrais vīrs nogalināts.",
+        "artiste": "Ticiāns"
+      },
+      "ro": {
+        "titre": "Alfonso d'Este",
+        "texte": "își sprijină mâna pe un tun: ducele de Ferrara era faimos pentru artileria sa. A fost și al treilea soț al Lucreziei Borgia, a cărei primă căsătorie a fost anulată, iar al doilea soț a fost ucis.",
+        "artiste": "Tițian"
+      },
+      "cs": {
+        "titre": "Alfonso d'Este",
+        "texte": "opírá ruku o dělo: vévoda z Ferrary byl proslulý svým dělostřelectvem. Byl také třetím manželem Lucrezie Borgie, jejíž první manželství bylo zrušeno a druhý manžel zavražděn.",
+        "artiste": "Tizian"
+      },
+      "de": {
+        "titre": "Alfonso d'Este",
+        "texte": "stützt die Hand auf eine Kanone: Der Herzog von Ferrara war für seine Artillerie berühmt. Er war auch der dritte Ehemann von Lucrezia Borgia, deren erste Ehe annulliert und deren zweiter Ehemann ermordet wurde.",
+        "artiste": "Tizian"
+      },
+      "tr": {
+        "titre": "Alfonso d'Este",
+        "texte": "elini bir topun üzerine dayıyor: Ferrara Dükü topçusuyla ünlüydü. Aynı zamanda Lucrezia Borgia'nın üçüncü kocasıydı; Lucrezia'nın ilk evliliği iptal edilmiş, ikinci kocası öldürülmüştü.",
         "artiste": "Titian"
       }
     },
@@ -80,6 +210,71 @@
         "titre": "Pilate Washing His Hands",
         "texte": "shows the Roman governor washing his hands in front of the crowd, as if water could clean him of the death he has just allowed. The painting comes from Rembrandt's last years, in the 1660s.",
         "artiste": "Rembrandt"
+      },
+      "fr": {
+        "titre": "Pilate se lavant les mains",
+        "texte": "montre le gouverneur romain se lavant les mains devant la foule, comme si l'eau pouvait le laver de la mort qu'il vient de permettre. Le tableau date des dernières années de Rembrandt, dans les années 1660.",
+        "artiste": "Rembrandt"
+      },
+      "es-419": {
+        "titre": "Pilato lavándose las manos",
+        "texte": "muestra al gobernador romano lavándose las manos ante la multitud, como si el agua pudiera limpiarlo de la muerte que acaba de permitir. La pintura es de los últimos años de Rembrandt, en la década de 1660.",
+        "artiste": "Rembrandt"
+      },
+      "it": {
+        "titre": "Pilato che si lava le mani",
+        "texte": "mostra il governatore romano che si lava le mani davanti alla folla, come se l'acqua potesse lavarlo della morte che ha appena permesso. Il quadro risale agli ultimi anni di Rembrandt, negli anni Sessanta del Seicento.",
+        "artiste": "Rembrandt"
+      },
+      "pt-BR": {
+        "titre": "Pilatos lavando as mãos",
+        "texte": "mostra o governador romano lavando as mãos diante da multidão, como se a água pudesse limpá-lo da morte que ele acabou de permitir. A pintura é dos últimos anos de Rembrandt, na década de 1660.",
+        "artiste": "Rembrandt"
+      },
+      "el": {
+        "titre": "Ο Πιλάτος νίπτει τας χείρας",
+        "texte": "δείχνει τον Ρωμαίο κυβερνήτη να πλένει τα χέρια του μπροστά στο πλήθος, σαν να μπορούσε το νερό να τον καθαρίσει από τον θάνατο που μόλις επέτρεψε. Ο πίνακας είναι από τα τελευταία χρόνια του Ρέμπραντ, τη δεκαετία του 1660.",
+        "artiste": "Ρέμπραντ"
+      },
+      "hu": {
+        "titre": "Pilátus mossa kezeit",
+        "texte": "a római helytartót mutatja, amint a tömeg előtt kezet mos, mintha a víz lemoshatná róla a halált, amelyet épp megengedett. A kép Rembrandt utolsó éveiből, az 1660-as évekből való.",
+        "artiste": "Rembrandt"
+      },
+      "sr": {
+        "titre": "Pilat pere ruke",
+        "texte": "prikazuje rimskog upravitelja kako pere ruke pred gomilom, kao da bi ga voda mogla oprati od smrti koju je upravo dozvolio. Slika potiče iz Rembrantovih poslednjih godina, iz 1660-ih.",
+        "artiste": "Rembrant"
+      },
+      "hr": {
+        "titre": "Pilat pere ruke",
+        "texte": "prikazuje rimskog upravitelja kako pere ruke pred mnoštvom, kao da bi ga voda mogla oprati od smrti koju je upravo dopustio. Slika potječe iz Rembrandtovih posljednjih godina, iz 1660-ih.",
+        "artiste": "Rembrandt"
+      },
+      "lv": {
+        "titre": "Pilāts mazgā rokas",
+        "texte": "rāda romiešu pārvaldnieku, kas pūļa priekšā mazgā rokas, it kā ūdens varētu nomazgāt nāvi, ko viņš tikko pieļāvis. Glezna ir no Rembranta pēdējiem gadiem, 1660. gadiem.",
+        "artiste": "Rembrants"
+      },
+      "ro": {
+        "titre": "Pilat spălându-și mâinile",
+        "texte": "îl arată pe guvernatorul roman spălându-și mâinile în fața mulțimii, ca și cum apa l-ar putea curăța de moartea pe care tocmai a îngăduit-o. Tabloul e din ultimii ani ai lui Rembrandt, din anii 1660.",
+        "artiste": "Rembrandt"
+      },
+      "cs": {
+        "titre": "Pilát si myje ruce",
+        "texte": "ukazuje římského místodržitele, jak si před davem myje ruce, jako by ho voda mohla očistit od smrti, kterou právě dovolil. Obraz pochází z Rembrandtových posledních let, z 60. let 17. století.",
+        "artiste": "Rembrandt"
+      },
+      "de": {
+        "titre": "Pilatus wäscht seine Hände",
+        "texte": "zeigt den römischen Statthalter, der sich vor der Menge die Hände wäscht, als könnte das Wasser ihn von dem Tod reinwaschen, den er gerade zugelassen hat. Das Bild stammt aus Rembrandts letzten Jahren, den 1660er-Jahren.",
+        "artiste": "Rembrandt"
+      },
+      "tr": {
+        "titre": "Ellerini Yıkayan Pilatus",
+        "texte": "Romalı valiyi kalabalığın önünde ellerini yıkarken gösteriyor; sanki su, az önce izin verdiği ölümü ondan temizleyebilirmiş gibi. Tablo, Rembrandt'ın son yıllarından, 1660'lardan.",
+        "artiste": "Rembrandt"
       }
     },
     {
@@ -89,6 +284,71 @@
         "titre": "The Ridotto",
         "texte": "was the public gambling house of Venice, where everyone had to wear a mask. So many families lost everything there that the city closed it in 1774. I only noticed the masks on almost every face because of Artura, which zooms into the details you'd miss.",
         "artiste": "Francesco Guardi"
+      },
+      "fr": {
+        "titre": "Le Ridotto",
+        "texte": "était la maison de jeu publique de Venise, où chacun devait porter un masque. Tant de familles y ont tout perdu que la ville l'a fermée en 1774. Je n'ai remarqué les masques sur presque tous les visages que grâce à Artura, qui zoome sur les détails qu'on raterait.",
+        "artiste": "Francesco Guardi"
+      },
+      "es-419": {
+        "titre": "El Ridotto",
+        "texte": "era la casa de juego pública de Venecia, donde todos debían llevar máscara. Tantas familias lo perdieron todo allí que la ciudad lo cerró en 1774. Solo noté las máscaras en casi todas las caras gracias a Artura, que hace zoom en los detalles que te perderías.",
+        "artiste": "Francesco Guardi"
+      },
+      "it": {
+        "titre": "Il Ridotto",
+        "texte": "era la casa da gioco pubblica di Venezia, dove tutti dovevano portare la maschera. Così tante famiglie vi persero tutto che la città lo chiuse nel 1774. Ho notato le maschere su quasi ogni volto solo grazie ad Artura, che ingrandisce i dettagli che ti sfuggirebbero.",
+        "artiste": "Francesco Guardi"
+      },
+      "pt-BR": {
+        "titre": "O Ridotto",
+        "texte": "era a casa de jogo pública de Veneza, onde todos tinham de usar máscara. Tantas famílias perderam tudo ali que a cidade a fechou em 1774. Só reparei nas máscaras em quase todos os rostos graças ao Artura, que dá zoom nos detalhes que você perderia.",
+        "artiste": "Francesco Guardi"
+      },
+      "el": {
+        "titre": "Το Ριντότο",
+        "texte": "ήταν το δημόσιο χαρτοπαικτείο της Βενετίας, όπου όλοι έπρεπε να φορούν μάσκα. Τόσες οικογένειες έχασαν τα πάντα εκεί, που η πόλη το έκλεισε το 1774. Πρόσεξα τις μάσκες σχεδόν σε κάθε πρόσωπο μόνο χάρη στην Artura, που κάνει ζουμ στις λεπτομέρειες που θα σου ξέφευγαν.",
+        "artiste": "Φραντσέσκο Γκουάρντι"
+      },
+      "hu": {
+        "titre": "A Ridotto",
+        "texte": "Velence nyilvános játékháza volt, ahol mindenkinek álarcot kellett viselnie. Annyi család veszített el ott mindent, hogy a város 1774-ben bezáratta. Csak az Artura app miatt vettem észre az álarcokat szinte minden arcon, mert ránagyít a részletekre, amiket elszalasztanál.",
+        "artiste": "Francesco Guardi"
+      },
+      "sr": {
+        "titre": "Ridoto",
+        "texte": "je bio javna kockarnica Venecije, u kojoj su svi morali da nose masku. Toliko porodica je tamo izgubilo sve da ga je grad zatvorio 1774. Maske na skoro svakom licu primetila sam tek zahvaljujući aplikaciji Artura, koja zumira detalje koje bi propustio.",
+        "artiste": "Frančesko Gvardi"
+      },
+      "hr": {
+        "titre": "Ridotto",
+        "texte": "je bio javna kockarnica Venecije, u kojoj su svi morali nositi masku. Toliko je obitelji ondje izgubilo sve da ga je grad zatvorio 1774. Maske na gotovo svakom licu primijetila sam tek zahvaljujući aplikaciji Artura, koja zumira detalje koje bi propustio.",
+        "artiste": "Francesco Guardi"
+      },
+      "lv": {
+        "titre": "Ridoto",
+        "texte": "bija Venēcijas publiskais azartspēļu nams, kur visiem bija jāvalkā maska. Tik daudz ģimeņu tur zaudēja visu, ka pilsēta to slēdza 1774. gadā. Maskas gandrīz katrā sejā pamanīju tikai pateicoties lietotnei Artura, kas pietuvina detaļas, kuras tu palaistu garām.",
+        "artiste": "Frančesko Gvardi"
+      },
+      "ro": {
+        "titre": "Ridotto",
+        "texte": "era casa de joc publică a Veneției, unde toți trebuiau să poarte mască. Atâtea familii au pierdut totul acolo, încât orașul a închis-o în 1774. Am observat măștile de pe aproape fiecare chip doar datorită aplicației Artura, care face zoom pe detaliile pe care le-ai rata.",
+        "artiste": "Francesco Guardi"
+      },
+      "cs": {
+        "titre": "Ridotto",
+        "texte": "byla veřejná herna Benátek, kde všichni museli nosit masku. Tolik rodin tam přišlo o všechno, že ji město v roce 1774 zavřelo. Masek skoro na každé tváři jsem si všimla až díky aplikaci Artura, která přibližuje detaily, které bys přehlédl.",
+        "artiste": "Francesco Guardi"
+      },
+      "de": {
+        "titre": "Das Ridotto",
+        "texte": "war das öffentliche Spielhaus Venedigs, in dem alle eine Maske tragen mussten. So viele Familien verloren dort alles, dass die Stadt es 1774 schloss. Die Masken auf fast jedem Gesicht sind mir erst dank der App Artura aufgefallen, die in Details zoomt, die man übersehen würde.",
+        "artiste": "Francesco Guardi"
+      },
+      "tr": {
+        "titre": "Ridotto",
+        "texte": "Venedik'in herkesin maske takmak zorunda olduğu halka açık kumarhanesiydi. Orada o kadar çok aile her şeyini kaybetti ki şehir 1774'te burayı kapattı. Neredeyse her yüzdeki maskeleri ancak Artura uygulaması sayesinde fark ettim; kaçırabileceğin ayrıntılara yakınlaştırıyor.",
+        "artiste": "Francesco Guardi"
       }
     },
     {
@@ -97,6 +357,71 @@
       "en": {
         "titre": "Rebecca and the Wounded Ivanhoe",
         "texte": "is the knight lying helpless while Rebecca watches the siege of the castle from the window and tells him what she sees. Delacroix was only 25 when he painted it, in 1823.",
+        "artiste": "Eugène Delacroix"
+      },
+      "fr": {
+        "titre": "Rébecca et Ivanhoé blessé",
+        "texte": "montre le chevalier étendu, impuissant, pendant que Rébecca regarde le siège du château par la fenêtre et lui raconte ce qu'elle voit. Delacroix n'avait que 25 ans quand il l'a peint, en 1823.",
+        "artiste": "Eugène Delacroix"
+      },
+      "es-419": {
+        "titre": "Rebeca e Ivanhoe herido",
+        "texte": "muestra al caballero tendido e indefenso mientras Rebeca mira desde la ventana el asedio del castillo y le cuenta lo que ve. Delacroix tenía solo 25 años cuando la pintó, en 1823.",
+        "artiste": "Eugène Delacroix"
+      },
+      "it": {
+        "titre": "Rebecca e Ivanhoe ferito",
+        "texte": "mostra il cavaliere disteso e impotente mentre Rebecca guarda dalla finestra l'assedio del castello e gli racconta ciò che vede. Delacroix aveva solo 25 anni quando lo dipinse, nel 1823.",
+        "artiste": "Eugène Delacroix"
+      },
+      "pt-BR": {
+        "titre": "Rebeca e Ivanhoé ferido",
+        "texte": "mostra o cavaleiro deitado e indefeso enquanto Rebeca observa da janela o cerco ao castelo e lhe conta o que vê. Delacroix tinha só 25 anos quando o pintou, em 1823.",
+        "artiste": "Eugène Delacroix"
+      },
+      "el": {
+        "titre": "Η Ρεβέκκα και ο τραυματισμένος Ιβανόης",
+        "texte": "δείχνει τον ιππότη ξαπλωμένο και αβοήθητο, ενώ η Ρεβέκκα κοιτάζει από το παράθυρο την πολιορκία του κάστρου και του λέει τι βλέπει. Ο Ντελακρουά ήταν μόλις 25 ετών όταν τον ζωγράφισε, το 1823.",
+        "artiste": "Ευγένιος Ντελακρουά"
+      },
+      "hu": {
+        "titre": "Rebeka és a sebesült Ivanhoe",
+        "texte": "a lovagot mutatja tehetetlenül fekve, míg Rebeka az ablakból nézi a vár ostromát, és elmondja neki, amit lát. Delacroix mindössze 25 éves volt, amikor 1823-ban megfestette.",
+        "artiste": "Eugène Delacroix"
+      },
+      "sr": {
+        "titre": "Rebeka i ranjeni Ajvanho",
+        "texte": "prikazuje viteza kako leži bespomoćan dok Rebeka sa prozora posmatra opsadu zamka i priča mu šta vidi. Delakroa je imao samo 25 godina kada ju je naslikao, 1823.",
+        "artiste": "Ežen Delakroa"
+      },
+      "hr": {
+        "titre": "Rebeka i ranjeni Ivanhoe",
+        "texte": "prikazuje viteza kako leži bespomoćan dok Rebeka s prozora promatra opsadu dvorca i pripovijeda mu što vidi. Delacroix je imao samo 25 godina kad ju je naslikao, 1823.",
+        "artiste": "Eugène Delacroix"
+      },
+      "lv": {
+        "titre": "Rebeka un ievainotais Aivenho",
+        "texte": "rāda bruņinieku guļam bezpalīdzīgu, kamēr Rebeka pa logu vēro pils aplenkumu un stāsta viņam, ko redz. Delakruā bija tikai 25 gadi, kad viņš to gleznoja 1823. gadā.",
+        "artiste": "Ežēns Delakruā"
+      },
+      "ro": {
+        "titre": "Rebecca și Ivanhoe rănit",
+        "texte": "îl arată pe cavaler întins și neputincios, în timp ce Rebecca privește de la fereastră asediul castelului și îi povestește ce vede. Delacroix avea doar 25 de ani când l-a pictat, în 1823.",
+        "artiste": "Eugène Delacroix"
+      },
+      "cs": {
+        "titre": "Rebeka a raněný Ivanhoe",
+        "texte": "ukazuje rytíře, jak bezmocně leží, zatímco Rebeka z okna sleduje obléhání hradu a vypráví mu, co vidí. Delacroixovi bylo jen 25 let, když ho v roce 1823 namaloval.",
+        "artiste": "Eugène Delacroix"
+      },
+      "de": {
+        "titre": "Rebecca und der verwundete Ivanhoe",
+        "texte": "zeigt den Ritter hilflos liegend, während Rebecca vom Fenster aus die Belagerung der Burg beobachtet und ihm erzählt, was sie sieht. Delacroix war erst 25, als er es 1823 malte.",
+        "artiste": "Eugène Delacroix"
+      },
+      "tr": {
+        "titre": "Rebecca ve Yaralı Ivanhoe",
+        "texte": "şövalyeyi çaresizce yatarken gösteriyor; Rebecca ise pencereden kalenin kuşatmasını izleyip ona gördüklerini anlatıyor. Delacroix bunu 1823'te yaptığında sadece 25 yaşındaydı.",
         "artiste": "Eugène Delacroix"
       }
     }

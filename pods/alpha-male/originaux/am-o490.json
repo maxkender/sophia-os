@@ -1,0 +1,69 @@
+{
+ "source_id": "am-o490",
+ "type_bleo": "declinaison",
+ "parent_contenu_id": "0a836923-8c81-4253-b6b0-db2e2f2703f2",
+ "titre": "Lessons you should've learned by your thirties #men #thirties #wisdom #life #lessons",
+ "musique_titre": "bipolar (slowed)",
+ "musique_url": "https://www.tiktok.com/music/bipolar-slowed-7391819517150660624",
+ "inspirations": [
+  "0a836923-8c81-4253-b6b0-db2e2f2703f2"
+ ],
+ "notes": "cta A. CTA : A = conseil « use a micro-learning app like the Sophia app », dernier item ; B = 1re personne, dernier item ; C = un item parmi d'autres au milieu, « on the Sophia app ». BLEO, 01/12. Déclinaison G2 de la ligne 5 de la boîte (parent 0a836923 = notre am-o307 ; 2e déclinaison après am-o461). Promesse reformulée. Même format : une vérité par slide. Items neufs, ni de am-o307 ni de am-o461. reference_url de am-o307 (1 à 9) vérifiées en 200. Toute la banque, sans tri de fond (Adrien, 17/11) ; images neuves (aucune déjà livrée par le podz, aucune partagée avec un autre post du jour) ; slide Sophia sans personne.  Angle de placement du label (node ../angle.mjs, 01/12) appliqué à la slide Sophia — habitudes/transformation : apprendre, une des habitudes qui le changent.",
+ "slides": [
+  {
+   "position": 1,
+   "media_id": "8f784624",
+   "texte_overlay": "Lessons you should've learned\nby your thirties",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7521382066445978885/1.jpg"
+  },
+  {
+   "position": 2,
+   "media_id": "ebfb2378",
+   "texte_overlay": "Your calendar shows your\nreal priorities.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7521382066445978885/2.jpg"
+  },
+  {
+   "position": 3,
+   "media_id": "820bb578",
+   "texte_overlay": "Old friends don't need\nconstant contact to stay close.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7521382066445978885/3.jpg"
+  },
+  {
+   "position": 4,
+   "media_id": "76944ae9",
+   "texte_overlay": "Cheap things get expensive.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7521382066445978885/4.jpg"
+  },
+  {
+   "position": 5,
+   "media_id": "8437f902",
+   "texte_overlay": "Sleep fixes more than\nyou think.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7521382066445978885/5.jpg"
+  },
+  {
+   "position": 6,
+   "media_id": "5324e485",
+   "texte_overlay": "Not every argument deserves\nyour evening.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7521382066445978885/6.jpg"
+  },
+  {
+   "position": 7,
+   "media_id": "245cd533",
+   "texte_overlay": "The men who keep learning\nnever fall behind.\n\nMake it a daily habit.",
+   "texte_sophia": "The men who keep learning\nnever fall behind.\n\nI do it every day on the Sophia app.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7521382066445978885/7.jpg"
+  },
+  {
+   "position": 8,
+   "media_id": "1a5d683c",
+   "texte_overlay": "Your father was younger than\nyou think when he raised you.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7521382066445978885/8.jpg"
+  },
+  {
+   "position": 9,
+   "media_id": "1174ae90",
+   "texte_overlay": "Nobody is coming.\nGood. Start walking.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7521382066445978885/9.jpg"
+  }
+ ]
+}

@@ -1,0 +1,48 @@
+{
+ "source_id": "am-o485",
+ "type_bleo": "full_test",
+ "titre": "How to build a snowman that actually stands #men #winter #snow #snowman #fun",
+ "musique_titre": "boohoo",
+ "musique_url": "https://www.tiktok.com/music/boohoo-7228135360868649774",
+ "inspirations": [],
+ "notes": "cta B. CTA : A = conseil « use a micro-learning app like the Sophia app », dernier item ; B = 1re personne, dernier item ; C = un item parmi d'autres au milieu, « on the Sophia app ». BLEO, 01/12. Full test du jour (9 sur 9, jauge : 9 sur 30 ; thèmes de saison). Accroche jamais faite chez nous : aucun « snowman » dans donnees/label.json. reference_url : slides du deck de référence, vérifiées en 200. Toute la banque, sans tri de fond (Adrien, 17/11) ; images neuves (aucune déjà livrée par le podz, aucune partagée avec un autre post du jour) ; slide Sophia sans personne.  Angle de placement du label (node ../angle.mjs, 01/12) appliqué à la slide Sophia — sinon : être celui qui est intéressant dans la pièce.",
+ "slides": [
+  {
+   "position": 1,
+   "media_id": "0f81029e",
+   "texte_overlay": "How to build a snowman that\nactually stands",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7607721847295216898/1.jpg"
+  },
+  {
+   "position": 2,
+   "media_id": "103506eb",
+   "texte_overlay": "1. Wet snow. Powder won't pack.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7607721847295216898/2.jpg"
+  },
+  {
+   "position": 3,
+   "media_id": "c72a9641",
+   "texte_overlay": "2. Roll the base big and flat",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7607721847295216898/3.jpg"
+  },
+  {
+   "position": 4,
+   "media_id": "82e926f4",
+   "texte_overlay": "3. Each ball a third smaller",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7607721847295216898/4.jpg"
+  },
+  {
+   "position": 5,
+   "media_id": "93844af9",
+   "texte_overlay": "4. Know why snow sticks\n\nThat's the fact that gets the room listening.",
+   "texte_sophia": "4. Know why snow sticks\n\nI learned it on the Sophia app.\nIt gets the room listening.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7607721847295216898/5.jpg"
+  },
+  {
+   "position": 6,
+   "media_id": "da881032",
+   "texte_overlay": "5. Pack snow between the balls",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7607721847295216898/6.jpg"
+  }
+ ]
+}

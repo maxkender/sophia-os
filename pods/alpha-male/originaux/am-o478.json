@@ -1,0 +1,48 @@
+{
+ "source_id": "am-o478",
+ "type_bleo": "full_test",
+ "titre": "How to drive on icy roads #men #winter #driving #ice #cars",
+ "musique_titre": "Expansion",
+ "musique_url": "https://www.tiktok.com/music/expansion-7383085187666184209",
+ "inspirations": [],
+ "notes": "cta C. CTA : A = conseil « use a micro-learning app like the Sophia app », dernier item ; B = 1re personne, dernier item ; C = un item parmi d'autres au milieu, « on the Sophia app ». BLEO, 01/12. Full test du jour (2 sur 9, jauge : 9 sur 30 ; thèmes de saison). Accroche jamais faite chez nous : aucun « icy road » dans donnees/label.json. reference_url : slides du deck de référence, vérifiées en 200. Toute la banque, sans tri de fond (Adrien, 17/11) ; images neuves (aucune déjà livrée par le podz, aucune partagée avec un autre post du jour) ; slide Sophia sans personne.  Angle de placement du label (node ../angle.mjs, 01/12) appliqué à la slide Sophia — sinon : être celui qui est intéressant dans la pièce.",
+ "slides": [
+  {
+   "position": 1,
+   "media_id": "17dcc1ad",
+   "texte_overlay": "How to drive on icy roads",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7607721847295216898/1.jpg"
+  },
+  {
+   "position": 2,
+   "media_id": "1690db9f",
+   "texte_overlay": "1. Clear every window, not a hole",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7607721847295216898/2.jpg"
+  },
+  {
+   "position": 3,
+   "media_id": "f2ca54cd",
+   "texte_overlay": "2. Know why black ice forms\n\nThe guy who knows explains it on the drive.",
+   "texte_sophia": "2. Know why black ice forms\n\nI read it on the Sophia app. Now I'm\nthe one explaining it on the drive.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7607721847295216898/3.jpg"
+  },
+  {
+   "position": 4,
+   "media_id": "4d82ebeb",
+   "texte_overlay": "3. Double your following distance",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7607721847295216898/4.jpg"
+  },
+  {
+   "position": 5,
+   "media_id": "203273fe",
+   "texte_overlay": "4. Brake early, gently, in a straight line",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7607721847295216898/5.jpg"
+  },
+  {
+   "position": 6,
+   "media_id": "9ad0e719",
+   "texte_overlay": "5. Skidding? Look where you want to go",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7607721847295216898/6.jpg"
+  }
+ ]
+}

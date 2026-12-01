@@ -1,0 +1,48 @@
+{
+ "source_id": "am-o479",
+ "type_bleo": "full_test",
+ "titre": "How to jump-start a dead car battery #men #cars #winter #skills #battery",
+ "musique_titre": "the sopranos audio",
+ "musique_url": "https://www.tiktok.com/music/the-sopranos-audio-7454354398911744814",
+ "inspirations": [],
+ "notes": "cta B. CTA : A = conseil « use a micro-learning app like the Sophia app », dernier item ; B = 1re personne, dernier item ; C = un item parmi d'autres au milieu, « on the Sophia app ». BLEO, 01/12. Full test du jour (3 sur 9, jauge : 9 sur 30 ; thèmes de saison). Accroche jamais faite chez nous : aucun « dead battery » ni « jump start » dans donnees/label.json. reference_url : slides du deck de référence, vérifiées en 200. Toute la banque, sans tri de fond (Adrien, 17/11) ; images neuves (aucune déjà livrée par le podz, aucune partagée avec un autre post du jour) ; slide Sophia sans personne.  Angle de placement du label (node ../angle.mjs, 01/12) appliqué à la slide Sophia — sinon : être celui qui est intéressant dans la pièce.",
+ "slides": [
+  {
+   "position": 1,
+   "media_id": "1d2aa51a",
+   "texte_overlay": "How to jump-start a\ndead car battery",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7689579601852468487/1.jpg"
+  },
+  {
+   "position": 2,
+   "media_id": "18ab3642",
+   "texte_overlay": "1. Red clamp on the dead battery's +",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7689579601852468487/3.jpg"
+  },
+  {
+   "position": 3,
+   "media_id": "201130d3",
+   "texte_overlay": "2. Other red on the good battery's +",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7689579601852468487/4.jpg"
+  },
+  {
+   "position": 4,
+   "media_id": "f759d06e",
+   "texte_overlay": "3. Black on good −, then bare metal",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7689579601852468487/5.jpg"
+  },
+  {
+   "position": 5,
+   "media_id": "1b2c6824",
+   "texte_overlay": "4. Start the good car, wait, then yours",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7689579601852468487/6.jpg"
+  },
+  {
+   "position": 6,
+   "media_id": "c7279419",
+   "texte_overlay": "5. Understand what a battery actually does\n\nThat's how you become the guy people call.",
+   "texte_sophia": "5. Understand what a battery actually does\n\nI learned it on the Sophia app.\nNow I'm the guy people call.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7689579601852468487/7.jpg"
+  }
+ ]
+}

@@ -1,0 +1,31 @@
+{
+ "nom": "couverture-psych",
+ "slides": [
+  "images/source/7560793699752348950/1.jpg"
+ ],
+ "secours": [
+  {
+   "slide": "images/source/7562870516273483030/1.jpg",
+   "s": 1.0455,
+   "dx": -24,
+   "dy": -14,
+   "ecart": 5.27
+  },
+  {
+   "slide": "images/source/7561848911275494678/1.jpg",
+   "s": 1.053,
+   "dx": -30,
+   "dy": 8,
+   "ecart": 5.12
+  }
+ ],
+ "zone": [
+  150,
+  860,
+  790,
+  190
+ ],
+ "pixels_secours": 37610,
+ "pixels_refaits": 1396,
+ "le": "2026-12-01"
+}

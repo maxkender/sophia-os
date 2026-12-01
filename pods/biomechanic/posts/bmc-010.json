@@ -1,5 +1,5 @@
 {
- "id": "bm-010",
+ "id": "bmc-010",
  "type_bleo": "full_test",
  "source": {
   "url": "https://www.tiktok.com/@thebiomechanic/photo/7698426564106554646",
@@ -8,7 +8,7 @@
   "accroche": "Morning Tierlist For Optimal Health (Science based)"
  },
  "titre": {
-  "en": "winter tierlist for optimal health",
+  "en": "winter habits ranked for optimal health",
   "it": "tierlist dell'inverno per una salute ottimale",
   "hu": "téli tierlist az optimális egészségért",
   "sr": "zimska tierlista za optimalno zdravlje"
@@ -32,10 +32,10 @@
   "images/banque/hv-pluie.jpg": "4af34a09-85ae-444b-91b1-6cbe6339ae3a",
   "images/banque/hv-couches.jpg": "6f72178e-5eca-433d-8ec2-661b2fe370b5",
   "images/banque/hv-marche.jpg": "45449141-d6ce-4dea-b27e-3a37812434f3",
-  "images/banque/hv-neige.jpg": "8b71f358-4738-41c4-9afe-e0f4445f7e7a",
-  "images/banque/hv-aube.jpg": "7cef1fe2-e938-4ca2-98bf-aaf550c697fc"
+  "images/banque/hv-aube.jpg": "7cef1fe2-e938-4ca2-98bf-aaf550c697fc",
+  "images/banque/cy-010.jpg": "07f69968-ba63-4a14-a157-93a5f6d51d7c"
  },
- "notes": "Full test du 25/11 : « Winter Tierlist For Optimal Health (Science based) », sujet de vie quotidienne au format de son tube « Morning Tierlist » (718 k) ; source gardée pour mémoire. En, it, hu, sr (traduits à la main). Croquis neuf (hiver.jpg, Seedream). Slide Atala (10) : le premier S tier « Easy Runs In The Cold », une coureuse dans la neige (banque) et le logo d'Atala. Texte selon placement_atala : hook de 5 mots → NEUTRE/TU, un seul argument : écrire au coach quand la semaine coince (verglas), il déplace les sorties ; version « cta J' ». Faits : l'obscurité du matin et la lumière comme synchroniseur de l'horloge circadienne ; la lumière du jour dehors, même l'hiver, dépasse de loin l'éclairage intérieur ; le froid atténue la sensation de soif (Kenefick et al., 2004) ; règle courante d'habillement pour courir par temps froid (s'habiller pour environ 10 °C de plus) ; courir à allure facile par temps froid est sans danger pour une personne en bonne santé bien couverte. Rien de médical.",
+ "notes": "Full test du 25/11 : « Winter Tierlist For Optimal Health (Science based) », sujet de vie quotidienne au format de son tube « Morning Tierlist » (718 k) ; source gardée pour mémoire. En, it, hu, sr (traduits à la main). Croquis neuf (hiver.jpg, Seedream). Slide Atala (10) : le premier S tier « Easy Runs In The Cold », une coureuse dans la neige (banque) et le logo d'Atala. Texte selon placement_atala : hook de 5 mots → NEUTRE/TU, un seul argument : écrire au coach quand la semaine coince (verglas), il déplace les sorties ; version « cta J' ». Faits : l'obscurité du matin et la lumière comme synchroniseur de l'horloge circadienne ; la lumière du jour dehors, même l'hiver, dépasse de loin l'éclairage intérieur ; le froid atténue la sensation de soif (Kenefick et al., 2004) ; règle courante d'habillement pour courir par temps froid (s'habiller pour environ 10 °C de plus) ; courir à allure facile par temps froid est sans danger pour une personne en bonne santé bien couverte. Rien de médical. | 01/12 : Atala remplacée par Calyra ; redéposé comme post neuf bmc-010 (le bm-010 validé servait Atala, qui est en pause), sans logo à la demande d'Adrien (ordre d'Adrien, migration 0899, pods/CALYRA.md) : la slide 10 devient l'élément Calyra « Warm, High-Protein Meals » au même tier, une photo de repas de la banque et le logo de Calyra ; le reste du post est inchangé. Chiffres de repas donnés comme estimations, jamais garantis. Titre anglais changé de « winter tierlist for optimal health » en « winter habits ranked for optimal health » : BLEO refuse une accroche déjà dans le label.",
  "slides": [
   {
    "type": "couverture",
@@ -383,42 +383,42 @@
    }
   },
   {
-   "type": "atala",
-   "photo": "images/banque/hv-neige.jpg",
+   "type": "calyra",
+   "photo": "images/banque/cy-010.jpg",
+   "format": "carre",
    "cadrage": {
     "y": 0.5
    },
-   "format": "carre",
    "en": {
     "tier": "S",
-    "nom": "Easy Runs In The Cold",
+    "nom": "Warm, High-Protein Meals",
     "paragraphes": [
-     "Cold air is no reason to stop. An easy pace keeps you warm, and your aerobic base won't wait for spring.",
-     "Icy week? A running coach app like Atala lets you message the coach, and it moves your runs."
+     "Cold months push you toward comfort food. A warm bowl with rice and protein keeps you full and steady.",
+     "The Calyra app shows me what's in my bowl, so winter comfort food doesn't quietly add up."
     ]
    },
    "it": {
     "tier": "S",
-    "nom": "Corsa Facile al Freddo",
+    "nom": "Pasti Caldi e Proteici",
     "paragraphes": [
-     "L'aria fredda non è un motivo per fermarsi. Un ritmo facile ti tiene caldo, e la base aerobica non aspetta la primavera.",
-     "Settimana di ghiaccio? Con un'app con coach per la corsa come Atala scrivi al coach e lui sposta le uscite."
+     "I mesi freddi spingono verso il cibo consolatorio. Una ciotola calda con riso e proteine sazia e dà energia stabile.",
+     "L'app Calyra mi mostra cosa c'è nella ciotola, così il cibo consolatorio d'inverno non si accumula in silenzio."
     ]
    },
    "hu": {
     "tier": "S",
-    "nom": "Könnyű Futás a Hidegben",
+    "nom": "Meleg, Fehérjedús Ételek",
     "paragraphes": [
-     "A hideg levegő nem ok a megállásra. A könnyű tempó melegen tart, és az aerob alap nem vár tavaszig.",
-     "Jeges hét? Egy futóedző appban, mint az Atala, írsz az edzőnek, és ő áthelyezi a futásaidat."
+     "A hideg hónapok a vigasztaló étel felé tolnak. Egy meleg tál rizzsel és fehérjével jóllakat és egyenletes energiát ad.",
+     "A Calyra alkalmazás megmutatja, mi van a tálamban, így a téli vigasztaló étel nem halmozódik észrevétlenül."
     ]
    },
    "sr": {
     "tier": "S",
-    "nom": "Lagano Trčanje po Hladnoći",
+    "nom": "Topli Obroci Puni Proteina",
     "paragraphes": [
-     "Hladan vazduh nije razlog da staneš. Lagan tempo te greje, a aerobna baza ne čeka proleće.",
-     "Ledena nedelja? U aplikaciji sa trenerom za trčanje kao što je Atala napišeš treneru, i on pomeri tvoja trčanja."
+     "Hladni meseci vuku ka hrani za utehu. Topla činija sa pirinčem i proteinima drži te sitim i stabilnim.",
+     "Aplikacija Calyra mi pokaže šta je u činiji, pa se zimska hrana za utehu ne gomila neprimetno."
     ]
    }
   },

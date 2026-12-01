@@ -1,5 +1,5 @@
 {
- "id": "bm-012",
+ "id": "bmc-012",
  "type_bleo": "full_test",
  "source": {
   "url": "https://www.tiktok.com/@thebiomechanic/photo/7699181996311923990",
@@ -8,7 +8,7 @@
   "accroche": "Recovery Tierlist For Optimal Health (Science based)"
  },
  "titre": {
-  "en": "stress tierlist for optimal health",
+  "en": "stress habits ranked for optimal health",
   "it": "tierlist dello stress per una salute ottimale",
   "hu": "stressz tierlist az optimális egészségért",
   "sr": "tierlista stresa za optimalno zdravlje"
@@ -32,10 +32,10 @@
   "images/banque/st-musique.jpg": "6747bf28-ad8e-4954-8143-b16b1d756c8a",
   "images/banque/st-amis.jpg": "a7447a3c-5a14-40b9-a436-930eb67c05ee",
   "images/banque/st-nature.jpg": "43df1553-b6d9-4794-bdd3-3697ad238114",
-  "images/banque/st-course.jpg": "594bc63a-47d4-4537-8ce3-b6a703311cb2",
-  "images/banque/st-groupe.jpg": "38cb0552-f32a-4a61-b7e6-644abaea7e76"
+  "images/banque/st-groupe.jpg": "38cb0552-f32a-4a61-b7e6-644abaea7e76",
+  "images/banque/cy-012.jpg": "195b0f5c-35b7-4029-b300-bfb999076213"
  },
- "notes": "Full test du 26/11 : « Stress Tierlist For Optimal Health (Science based) », sujet de vie quotidienne au format de ses tier lists (Recovery 130 k, Morning 718 k) ; la jauge CORTISOL de sa couverture colle au sujet. Source gardée pour mémoire. En, it, hu, sr (traduits à la main). Croquis neuf (stress.jpg, Seedream). Slide Atala (10) : le premier S tier « Easy Runs », des coureuses de la banque et le logo d'Atala. Texte selon placement_atala : hook de 5 mots → NEUTRE, ligne « il lâche / la paix » : la semaine déjà prévue, il n'a qu'à y aller ; version « cta L' ». Faits : écrans et lumière le soir (Chang et al. 2015) ; écriture expressive et rumination (Pennebaker ; Scullin et al., J Exp Psychol Gen 2018, liste écrite avant le coucher) ; soutien social et stress (Holt-Lunstad 2010) ; nature et stress (Hunter et al., Front Psychol 2019, 20 min dehors) ; activité physique, humeur et anxiété (revues Cochrane et méta-analyses, Singh et al., Br J Sports Med 2023) ; caféine et nervosité. Rien de médical : aucun traitement, aucun conseil d'anxiété clinique.",
+ "notes": "Full test du 26/11 : « Stress Tierlist For Optimal Health (Science based) », sujet de vie quotidienne au format de ses tier lists (Recovery 130 k, Morning 718 k) ; la jauge CORTISOL de sa couverture colle au sujet. Source gardée pour mémoire. En, it, hu, sr (traduits à la main). Croquis neuf (stress.jpg, Seedream). Slide Atala (10) : le premier S tier « Easy Runs », des coureuses de la banque et le logo d'Atala. Texte selon placement_atala : hook de 5 mots → NEUTRE, ligne « il lâche / la paix » : la semaine déjà prévue, il n'a qu'à y aller ; version « cta L' ». Faits : écrans et lumière le soir (Chang et al. 2015) ; écriture expressive et rumination (Pennebaker ; Scullin et al., J Exp Psychol Gen 2018, liste écrite avant le coucher) ; soutien social et stress (Holt-Lunstad 2010) ; nature et stress (Hunter et al., Front Psychol 2019, 20 min dehors) ; activité physique, humeur et anxiété (revues Cochrane et méta-analyses, Singh et al., Br J Sports Med 2023) ; caféine et nervosité. Rien de médical : aucun traitement, aucun conseil d'anxiété clinique. | 01/12 : Atala remplacée par Calyra ; redéposé comme post neuf bmc-012 (le bm-012 validé servait Atala, qui est en pause), sans logo à la demande d'Adrien (ordre d'Adrien, migration 0899, pods/CALYRA.md) : la slide 10 devient l'élément Calyra « Regular, Real Meals » au même tier, une photo de repas de la banque et le logo de Calyra ; le reste du post est inchangé. Chiffres de repas donnés comme estimations, jamais garantis. Titre anglais changé de « stress tierlist for optimal health » en « stress habits ranked for optimal health » : BLEO refuse une accroche déjà dans le label.",
  "slides": [
   {
    "type": "couverture",
@@ -383,42 +383,42 @@
    }
   },
   {
-   "type": "atala",
-   "photo": "images/banque/st-course.jpg",
+   "type": "calyra",
+   "photo": "images/banque/cy-012.jpg",
+   "format": "carre",
    "cadrage": {
     "y": 0.5
    },
-   "format": "carre",
    "en": {
     "tier": "S",
-    "nom": "Easy Runs",
+    "nom": "Regular, Real Meals",
     "paragraphes": [
-     "Regular running lowers stress, improves mood and helps you sleep deeper, even at an easy pace.",
-     "You don't need to decide anything. A running coach app like Atala has your week planned, you just go."
+     "Skipping meals on stressful days often ends in eating anything at 9 PM.",
+     "Three real meals keep your energy steady. The Calyra app helps me see if I actually ate today."
     ]
    },
    "it": {
     "tier": "S",
-    "nom": "Corse Facili",
+    "nom": "Pasti Veri e Regolari",
     "paragraphes": [
-     "Correre con regolarità abbassa lo stress, migliora l'umore e aiuta a dormire più profondo, anche a ritmo facile.",
-     "Non devi decidere niente. Un'app con coach per la corsa come Atala ha già pronta la tua settimana, tu vai."
+     "Saltare i pasti nei giorni stressanti finisce spesso col mangiare qualsiasi cosa alle 21.",
+     "Tre pasti veri tengono l'energia stabile. L'app Calyra mi aiuta a vedere se oggi ho mangiato davvero."
     ]
    },
    "hu": {
     "tier": "S",
-    "nom": "Könnyű Futás",
+    "nom": "Rendszeres, Igazi Étkezések",
     "paragraphes": [
-     "A rendszeres futás csökkenti a stresszt, javítja a hangulatot és mélyebb alvást segít, könnyű tempóban is.",
-     "Nem kell semmit eldöntened. Egy futóedző app, mint az Atala, már megtervezte a heted, neked csak menned kell."
+     "Ha stresszes napokon kihagyod az étkezést, gyakran este 9-kor bármit megeszel.",
+     "Három igazi étkezés egyenletesen tartja az energiát. A Calyra alkalmazás segít látni, ettem-e ma rendesen."
     ]
    },
    "sr": {
     "tier": "S",
-    "nom": "Lagano Trčanje",
+    "nom": "Redovni, Pravi Obroci",
     "paragraphes": [
-     "Redovno trčanje smanjuje stres, popravlja raspoloženje i pomaže dubljem snu, čak i laganim tempom.",
-     "Ne moraš ništa da odlučuješ. Aplikacija sa trenerom za trčanje kao što je Atala već je isplanirala tvoju nedelju, ti samo kreneš."
+     "Preskakanje obroka u stresnim danima često se završi jedenjem bilo čega u 21h.",
+     "Tri prava obroka drže energiju stabilnom. Aplikacija Calyra mi pomaže da vidim da li sam danas zaista jeo."
     ]
    }
   },

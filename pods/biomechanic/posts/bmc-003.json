@@ -1,5 +1,5 @@
 {
- "id": "bm-003",
+ "id": "bmc-003",
  "type_bleo": "full_test",
  "source": {
   "url": "https://www.tiktok.com/@thebiomechanic/photo/7695054241534168342",
@@ -8,7 +8,7 @@
   "accroche": "Sports Tierlist For Optimal Health (Science based)"
  },
  "titre": {
-  "en": "cardio tierlist for optimal health",
+  "en": "cardio habits ranked for optimal health",
   "it": "tierlist del cardio per una salute ottimale",
   "hu": "kardió tierlist az optimális egészségért",
   "sr": "kardio tierlista za optimalno zdravlje"
@@ -32,11 +32,11 @@
   "images/banque/velo.jpg": "937fda15-fe2c-41ad-a900-9956d909cb29",
   "images/banque/nage.jpg": "2eae272f-76e9-4861-8ad0-e5b0f74936c9",
   "images/banque/rando.jpg": "9bd8c2eb-2c05-4e2b-aa1d-98dc6f8ccac3",
-  "images/banque/footing-facile.jpg": "dcb001c3-c255-4077-b0ed-a1190b3c40de",
   "images/banque/piste-8020.jpg": "4b0f3f1c-e89e-4033-be02-8f82c78efabc",
-  "images/banque/sprints.jpg": "81b93090-5fb9-4574-96b0-a8bde17e006c"
+  "images/banque/sprints.jpg": "81b93090-5fb9-4574-96b0-a8bde17e006c",
+  "images/banque/cy-003.jpg": "118fd63a-ebed-4575-9bd2-ab8285fbd8f6"
  },
- "notes": "Full test du 22/11 (boîte vide, jauge : 1 full test) : accroche neuve chez nous, « Cardio Tierlist For Optimal Health (Science based) », famille « Sports Tierlist » de @thebiomechanic (397,5 k, 10/10) ; `source` gardée pour mémoire, non envoyée (full test). Même gabarit que bm-001/002 ; croquis de couverture neuf (cardio.jpg, Seedream : course, vélo, nage). Slide Atala (11) : le premier S tier « Easy Runs », une coureuse de la banque et le logo d'Atala. Texte selon placement_atala : titre de 7 mots → voix TU, forme « a running coach app like Atala », un seul argument : le plan part de ton niveau et monte petit à petit (bm-001 : l'allure ; bm-002 : la séance déjà prévue) ; version « cta C' ». Faits : faible capacité cardiorespiratoire, l'un des plus forts prédicteurs de mortalité (Kodama et al., JAMA 2009 ; Mandsager et al., JAMA Netw Open 2018) ; le désentraînement remonte la fréquence cardiaque de repos ; vélo et natation chargent peu l'os, la course et la marche en côte le chargent (Rector et al., Osteoporos Int 2008 ; revues sur la densité osseuse des nageurs et cyclistes) ; la plupart des athlètes d'endurance font l'essentiel de leur entraînement à faible intensité (Seiler, distribution polarisée) ; HIIT : 2 à 3 séances par semaine dans les recommandations courantes. Rien de médical. Photos : banque de l'OS, aucune célébrité, aucune marque lisible.",
+ "notes": "Full test du 22/11 (boîte vide, jauge : 1 full test) : accroche neuve chez nous, « Cardio Tierlist For Optimal Health (Science based) », famille « Sports Tierlist » de @thebiomechanic (397,5 k, 10/10) ; `source` gardée pour mémoire, non envoyée (full test). Même gabarit que bm-001/002 ; croquis de couverture neuf (cardio.jpg, Seedream : course, vélo, nage). Slide Atala (11) : le premier S tier « Easy Runs », une coureuse de la banque et le logo d'Atala. Texte selon placement_atala : titre de 7 mots → voix TU, forme « a running coach app like Atala », un seul argument : le plan part de ton niveau et monte petit à petit (bm-001 : l'allure ; bm-002 : la séance déjà prévue) ; version « cta C' ». Faits : faible capacité cardiorespiratoire, l'un des plus forts prédicteurs de mortalité (Kodama et al., JAMA 2009 ; Mandsager et al., JAMA Netw Open 2018) ; le désentraînement remonte la fréquence cardiaque de repos ; vélo et natation chargent peu l'os, la course et la marche en côte le chargent (Rector et al., Osteoporos Int 2008 ; revues sur la densité osseuse des nageurs et cyclistes) ; la plupart des athlètes d'endurance font l'essentiel de leur entraînement à faible intensité (Seiler, distribution polarisée) ; HIIT : 2 à 3 séances par semaine dans les recommandations courantes. Rien de médical. Photos : banque de l'OS, aucune célébrité, aucune marque lisible. | 01/12 : Atala remplacée par Calyra ; redéposé comme post neuf bmc-003 (le bm-003 validé servait Atala, qui est en pause), sans logo à la demande d'Adrien (ordre d'Adrien, migration 0899, pods/CALYRA.md) : la slide 11 devient l'élément Calyra « Protein After Cardio » au même tier, une photo de repas de la banque et le logo de Calyra ; le reste du post est inchangé. Chiffres de repas donnés comme estimations, jamais garantis. Titre anglais changé de « cardio tierlist for optimal health » en « cardio habits ranked for optimal health » : BLEO refuse une accroche déjà dans le label.",
  "slides": [
   {
    "type": "couverture",
@@ -423,42 +423,42 @@
    }
   },
   {
-   "type": "atala",
-   "photo": "images/banque/footing-facile.jpg",
+   "type": "calyra",
+   "photo": "images/banque/cy-003.jpg",
    "format": "carre",
    "cadrage": {
-    "y": 0.65
+    "y": 0.5
    },
    "en": {
     "tier": "S",
-    "nom": "Easy Runs",
+    "nom": "Protein After Cardio",
     "paragraphes": [
-     "Running at a relaxed pace trains your heart, loads your bones and needs nothing but shoes and a door.",
-     "Most beginners do too much too soon and stop after two weeks. A running coach app like Atala starts from your level and builds up little by little."
+     "After a hard session, your muscles need protein to repair. A bowl like this gives you more than 30 g.",
+     "Snapping my plate with the Calyra app shows the protein right away, so I stop guessing."
     ]
    },
    "it": {
     "tier": "S",
-    "nom": "Corsa Facile",
+    "nom": "Proteine Dopo il Cardio",
     "paragraphes": [
-     "Correre tranquillo allena il cuore, carica le ossa e richiede solo scarpe e una porta.",
-     "Molti principianti fanno troppo, troppo presto, e mollano dopo due settimane. Un'app con coach per la corsa come Atala parte dal tuo livello e sale poco a poco."
+     "Dopo una seduta dura, i muscoli hanno bisogno di proteine per ripararsi. Una ciotola così ne dà più di 30 g.",
+     "Fotografare il piatto con l'app Calyra mi mostra subito le proteine, così smetto di andare a occhio."
     ]
    },
    "hu": {
     "tier": "S",
-    "nom": "Könnyű Futás",
+    "nom": "Fehérje Kardió Után",
     "paragraphes": [
-     "A laza futás edzi a szívet, terheli a csontokat, és csak egy cipő meg egy ajtó kell hozzá.",
-     "A kezdők többsége túl sokat fut túl hamar, és két hét után feladja. Egy futóedző app, mint az Atala, a szintedről indul, és apránként emel."
+     "Egy kemény edzés után az izmaidnak fehérje kell a helyreállításhoz. Egy ilyen tál több mint 30 g-ot ad.",
+     "Ha lefotózom a tányért a Calyra alkalmazással, rögtön látom a fehérjét, és nem kell találgatnom."
     ]
    },
    "sr": {
     "tier": "S",
-    "nom": "Lagano Trčanje",
+    "nom": "Proteini Posle Kardija",
     "paragraphes": [
-     "Opušteno trčanje trenira srce, opterećuje kosti i traži samo patike i vrata.",
-     "Većina početnika radi previše prebrzo i odustane posle dve nedelje. Aplikacija sa trenerom za trčanje kao što je Atala kreće od tvog nivoa i diže malo po malo."
+     "Posle teškog treninga mišićima trebaju proteini za oporavak. Ovakva činija daje više od 30 g.",
+     "Kad slikam tanjir aplikacijom Calyra, odmah vidim proteine i prestajem da nagađam."
     ]
    }
   },

@@ -1,5 +1,5 @@
 {
- "id": "bm-005",
+ "id": "bmc-005",
  "type_bleo": "full_test",
  "source": {
   "url": "https://www.tiktok.com/@thebiomechanic/photo/7699181996311923990",
@@ -8,7 +8,7 @@
   "accroche": "Recovery Tierlist For Optimal Health (Science based)"
  },
  "titre": {
-  "en": "recovery tierlist for optimal health",
+  "en": "recovery habits ranked for optimal health",
   "it": "tierlist del recupero per una salute ottimale",
   "hu": "regeneráció tierlist az optimális egészségért",
   "sr": "tierlista oporavka za optimalno zdravlje"
@@ -33,10 +33,10 @@
   "images/banque/rc-eau.jpg": "225b03d1-c2e8-49a5-bbb1-9cfc84b177f2",
   "images/banque/rc-repas.jpg": "31d82fec-b0f7-4b04-a565-0fc68cffa6eb",
   "images/banque/rc-marche.jpg": "190182ef-8e88-4226-9fb6-67b557ac3bfc",
-  "images/banque/rc-footing.jpg": "8844ed39-0371-4951-8df6-ae3045857c2b",
-  "images/banque/rc-sommeil.jpg": "06e99919-cba3-4d6c-940e-440f4aef69a4"
+  "images/banque/rc-sommeil.jpg": "06e99919-cba3-4d6c-940e-440f4aef69a4",
+  "images/banque/cy-005.jpg": "11e36364-5e29-4de9-8f2a-34f6f6a6a61e"
  },
- "notes": "Full test du 24/11 (boîte vide, 5 livraisons calculées : 1 compte du label depuis le 24/11 ; aucun post neuf du compte modèle) : « Recovery Tierlist For Optimal Health (Science based) », sa famille à 130 k (21/10) ; éléments à nous ; `source` gardée pour mémoire, non envoyée. Croquis de couverture neuf (recup.jpg, Seedream). Slide Atala (11) : le second A tier « Easy Recovery Runs », une coureuse de la banque et le logo d'Atala. Texte selon placement_atala : titre de 6 mots → voix TOUCHE PERSO (« I let a running coach app like Atala… ») ; un seul argument : les jours faciles prévus dans la semaine ; version « cta E' ». Faits : l'adaptation se fait pendant la récupération (principe de surcompensation) ; le manque de sommeil nuit à la récupération et à la performance (Fullagar et al., Sports Med 2015) ; protéines et glucides après l'effort pour reconstruire et refaire les réserves (ISSN, Kerksick et al. 2017) ; l'immersion froide après chaque séance peut atténuer certains gains de force (Roberts et al., J Physiol 2015) ; une déshydratation légère baisse humeur et vigilance (Armstrong 2012) ; l'hormone de croissance est surtout sécrétée en sommeil profond. Rien de médical. Photos : banque de l'OS, aucune célébrité, aucune marque lisible.",
+ "notes": "Full test du 24/11 (boîte vide, 5 livraisons calculées : 1 compte du label depuis le 24/11 ; aucun post neuf du compte modèle) : « Recovery Tierlist For Optimal Health (Science based) », sa famille à 130 k (21/10) ; éléments à nous ; `source` gardée pour mémoire, non envoyée. Croquis de couverture neuf (recup.jpg, Seedream). Slide Atala (11) : le second A tier « Easy Recovery Runs », une coureuse de la banque et le logo d'Atala. Texte selon placement_atala : titre de 6 mots → voix TOUCHE PERSO (« I let a running coach app like Atala… ») ; un seul argument : les jours faciles prévus dans la semaine ; version « cta E' ». Faits : l'adaptation se fait pendant la récupération (principe de surcompensation) ; le manque de sommeil nuit à la récupération et à la performance (Fullagar et al., Sports Med 2015) ; protéines et glucides après l'effort pour reconstruire et refaire les réserves (ISSN, Kerksick et al. 2017) ; l'immersion froide après chaque séance peut atténuer certains gains de force (Roberts et al., J Physiol 2015) ; une déshydratation légère baisse humeur et vigilance (Armstrong 2012) ; l'hormone de croissance est surtout sécrétée en sommeil profond. Rien de médical. Photos : banque de l'OS, aucune célébrité, aucune marque lisible. | 01/12 : Atala remplacée par Calyra ; redéposé comme post neuf bmc-005 (le bm-005 validé servait Atala, qui est en pause), sans logo à la demande d'Adrien (ordre d'Adrien, migration 0899, pods/CALYRA.md) : la slide 11 devient l'élément Calyra « Protein At Every Meal » au même tier, une photo de repas de la banque et le logo de Calyra ; le reste du post est inchangé. Chiffres de repas donnés comme estimations, jamais garantis. Titre anglais changé de « recovery tierlist for optimal health » en « recovery habits ranked for optimal health » : BLEO refuse une accroche déjà dans le label.",
  "slides": [
   {
    "type": "couverture",
@@ -423,42 +423,42 @@
    }
   },
   {
-   "type": "atala",
-   "photo": "images/banque/rc-footing.jpg",
+   "type": "calyra",
+   "photo": "images/banque/cy-005.jpg",
+   "format": "carre",
    "cadrage": {
     "y": 0.5
    },
    "en": {
     "tier": "A",
-    "nom": "Easy Recovery Runs",
+    "nom": "Protein At Every Meal",
     "paragraphes": [
-     "A slow, short run keeps your legs moving and builds your aerobic base without adding much fatigue.",
-     "Keep them truly slow. I let a running coach app like Atala plan which days stay easy."
+     "Your muscles rebuild all day, not only after training. Spreading protein over your meals gives them what they need.",
+     "With the Calyra app I snap each plate and see if I'm close to my protein goal by dinner."
     ]
    },
-   "format": "carre",
    "it": {
     "tier": "A",
-    "nom": "Corse di Recupero Facili",
+    "nom": "Proteine a Ogni Pasto",
     "paragraphes": [
-     "Una corsa lenta e breve tiene le gambe in movimento e costruisce la base aerobica senza aggiungere fatica.",
-     "Tienile davvero lente. Lascio a un'app con coach per la corsa come Atala decidere quali giorni restano facili."
+     "I muscoli si ricostruiscono tutto il giorno, non solo dopo l'allenamento. Distribuire le proteine nei pasti dà loro ciò che serve.",
+     "Con l'app Calyra fotografo ogni piatto e vedo se a cena sono vicino al mio obiettivo di proteine."
     ]
    },
    "hu": {
     "tier": "A",
-    "nom": "Könnyű Regeneráló Futás",
+    "nom": "Fehérje Minden Étkezésnél",
     "paragraphes": [
-     "Egy lassú, rövid futás mozgásban tartja a lábad, és építi az aerob alapot, kevés fáradtsággal.",
-     "Tényleg lassan. Én egy futóedző appra bízom, mint az Atala, hogy mely napok maradjanak könnyűek."
+     "Az izmaid egész nap épülnek, nem csak edzés után. Ha elosztod a fehérjét az étkezések között, megkapják, amire szükségük van.",
+     "A Calyra alkalmazással minden tányért lefotózok, és látom, közel vagyok-e a fehérjecélomhoz vacsorára."
     ]
    },
    "sr": {
     "tier": "A",
-    "nom": "Laka Trčanja za Oporavak",
+    "nom": "Proteini u Svakom Obroku",
     "paragraphes": [
-     "Sporo, kratko trčanje drži noge u pokretu i gradi aerobnu bazu bez mnogo umora.",
-     "Neka budu zaista spora. Prepuštam aplikaciji sa trenerom za trčanje kao što je Atala da odredi koji dani ostaju laki."
+     "Mišići se obnavljaju ceo dan, ne samo posle treninga. Kad rasporediš proteine kroz obroke, dobiju šta im treba.",
+     "Aplikacijom Calyra slikam svaki tanjir i vidim da li sam do večere blizu cilja za proteine."
     ]
    }
   },
@@ -473,7 +473,7 @@
     "nom": "Seven To Nine Hours Of Sleep",
     "paragraphes": [
      "Deep sleep is when your body releases growth hormone and does most of its repair work.",
-     "Nothing on this list comes close. It's free, and it makes every other habit work better."
+     "Nothing on this list comes close, and it makes every other habit work better."
     ]
    },
    "it": {

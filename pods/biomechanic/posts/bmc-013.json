@@ -1,5 +1,5 @@
 {
- "id": "bm-013",
+ "id": "bmc-013",
  "type_bleo": "full_test",
  "source": {
   "url": "https://www.tiktok.com/@thebiomechanic/photo/7695054241534168342",
@@ -8,7 +8,7 @@
   "accroche": "Sports Tierlist For Optimal Health (Science based)"
  },
  "titre": {
-  "en": "new runner tierlist for optimal health",
+  "en": "new runner habits ranked for optimal health",
   "it": "tierlist del nuovo runner per una salute ottimale",
   "hu": "kezdő futó tierlist az optimális egészségért",
   "sr": "tierlista početnika u trčanju za optimalno zdravlje"
@@ -32,10 +32,10 @@
   "images/banque/db-marche.jpg": "1a353d73-96a5-4ae9-baab-fcf9497f5948",
   "images/banque/db-amis.jpg": "0f7d97ec-d9e0-4e83-9e49-b106b3191749",
   "images/banque/db-trois.jpg": "688dd1a8-29fe-455c-81a1-d82779a0a62b",
-  "images/banque/db-plan.jpg": "6b0e946d-5cbc-4b50-b6da-e75b41479381",
-  "images/banque/db-patience.jpg": "8fca54d8-3b36-4bef-8882-94b5e8b7f00d"
+  "images/banque/db-patience.jpg": "8fca54d8-3b36-4bef-8882-94b5e8b7f00d",
+  "images/banque/cy-013.jpg": "0aada4d9-9632-4e03-be20-6419b14f5509"
  },
- "notes": "Full test du 27/11 : « New Runner Tierlist For Optimal Health (Science based) », famille « Sports Tierlist » de @thebiomechanic (398 k), sujet course débutant. Source gardée pour mémoire. En, it, hu, sr (traduits à la main). Croquis neuf (debutant.jpg, Seedream). Slide Atala (10) : le premier S tier « A Plan At Your Level », une coureuse de la banque et le logo d'Atala. Texte selon placement_atala : hook de 6 mots → TOUCHE PERSO (« I started from zero with a running coach app like Atala… »), ligne « il débute », un seul argument : un plan qui part de son niveau, même de zéro, et monte petit à petit ; prévention par la méthode seulement ; version « cta M' ». Faits : les structures conjonctives (tendons, os) s'adaptent plus lentement que le système cardiorespiratoire (Magnusson et al., 2010) ; la majorité de l'entraînement des coureurs d'endurance à allure facile (Seiler) ; méthode course-marche pour débutants ; 2 à 3 séances hebdomadaires suffisent à progresser au début ; douleur aiguë qui s'aggrave pendant l'effort : s'arrêter (conseil de prudence générale, aucun diagnostic). Rien de médical.",
+ "notes": "Full test du 27/11 : « New Runner Tierlist For Optimal Health (Science based) », famille « Sports Tierlist » de @thebiomechanic (398 k), sujet course débutant. Source gardée pour mémoire. En, it, hu, sr (traduits à la main). Croquis neuf (debutant.jpg, Seedream). Slide Atala (10) : le premier S tier « A Plan At Your Level », une coureuse de la banque et le logo d'Atala. Texte selon placement_atala : hook de 6 mots → TOUCHE PERSO (« I started from zero with a running coach app like Atala… »), ligne « il débute », un seul argument : un plan qui part de son niveau, même de zéro, et monte petit à petit ; prévention par la méthode seulement ; version « cta M' ». Faits : les structures conjonctives (tendons, os) s'adaptent plus lentement que le système cardiorespiratoire (Magnusson et al., 2010) ; la majorité de l'entraînement des coureurs d'endurance à allure facile (Seiler) ; méthode course-marche pour débutants ; 2 à 3 séances hebdomadaires suffisent à progresser au début ; douleur aiguë qui s'aggrave pendant l'effort : s'arrêter (conseil de prudence générale, aucun diagnostic). Rien de médical. | 01/12 : Atala remplacée par Calyra ; redéposé comme post neuf bmc-013 (le bm-013 validé servait Atala, qui est en pause), sans logo à la demande d'Adrien (ordre d'Adrien, migration 0899, pods/CALYRA.md) : la slide 10 devient l'élément Calyra « Eating Enough To Train » au même tier, une photo de repas de la banque et le logo de Calyra ; le reste du post est inchangé. Chiffres de repas donnés comme estimations, jamais garantis. Titre anglais changé de « new runner tierlist for optimal health » en « new runner habits ranked for optimal health » : BLEO refuse une accroche déjà dans le label.",
  "slides": [
   {
    "type": "couverture",
@@ -383,42 +383,42 @@
    }
   },
   {
-   "type": "atala",
-   "photo": "images/banque/db-plan.jpg",
+   "type": "calyra",
+   "photo": "images/banque/cy-013.jpg",
+   "format": "carre",
    "cadrage": {
     "y": 0.5
    },
-   "format": "carre",
    "en": {
     "tier": "S",
-    "nom": "A Plan At Your Level",
+    "nom": "Eating Enough To Train",
     "paragraphes": [
-     "Most beginners do too much, too soon, and stop after a few weeks.",
-     "I started from zero with a running coach app like Atala, which builds up from my level, little by little."
+     "New runners often eat less to see faster results, then feel empty on every run.",
+     "Snapping my plates with the Calyra app showed me I was short on carbs and protein. Runs got easier."
     ]
    },
    "it": {
     "tier": "S",
-    "nom": "Un Piano al Tuo Livello",
+    "nom": "Mangiare per Allenarsi",
     "paragraphes": [
-     "Quasi tutti i principianti fanno troppo, troppo presto, e smettono dopo poche settimane.",
-     "Io sono partito da zero con un'app con coach per la corsa come Atala, che sale dal mio livello poco a poco."
+     "Chi inizia a correre spesso mangia meno per vedere risultati prima, poi si sente vuoto a ogni uscita.",
+     "Fotografare i piatti con l'app Calyra mi ha mostrato che mi mancavano carboidrati e proteine. Le corse sono diventate più facili."
     ]
    },
    "hu": {
     "tier": "S",
-    "nom": "Terv a Szintedhez",
+    "nom": "Elég Étel az Edzéshez",
     "paragraphes": [
-     "A legtöbb kezdő túl sokat fut túl hamar, és pár hét után abbahagyja.",
-     "Én nulláról kezdtem egy futóedző appal, mint az Atala, ami a szintemről apránként emel."
+     "A kezdő futók gyakran kevesebbet esznek a gyorsabb eredményért, aztán minden futáson üresnek érzik magukat.",
+     "A tányérjaim fotózása a Calyra alkalmazással megmutatta, hogy kevés volt a szénhidrát és a fehérje. A futás könnyebb lett."
     ]
    },
    "sr": {
     "tier": "S",
-    "nom": "Plan po Tvom Nivou",
+    "nom": "Jesti Dovoljno za Trening",
     "paragraphes": [
-     "Većina početnika radi previše prebrzo i odustane posle nekoliko nedelja.",
-     "Krenuo sam od nule sa aplikacijom sa trenerom za trčanje kao što je Atala, koja diže od mog nivoa malo po malo."
+     "Početnici često jedu manje da bi brže videli rezultate, pa se na svakom trčanju osećaju prazno.",
+     "Slikanje tanjira aplikacijom Calyra mi je pokazalo da mi fale ugljeni hidrati i proteini. Trčanje je postalo lakše."
     ]
    }
   },

@@ -1,5 +1,5 @@
 {
- "id": "bm-004",
+ "id": "bmc-004",
  "type_bleo": "full_test",
  "source": {
   "url": "https://www.tiktok.com/@thebiomechanic/photo/7694275661430656278",
@@ -8,7 +8,7 @@
   "accroche": "Job Tierlist For Optimal Health (Science based)"
  },
  "titre": {
-  "en": "job tierlist for optimal health",
+  "en": "jobs ranked for optimal health",
   "it": "tierlist dei lavori per una salute ottimale",
   "hu": "munka tierlist az optimális egészségért",
   "sr": "tierlista poslova za optimalno zdravlje"
@@ -33,10 +33,10 @@
   "images/banque/jardin.jpg": "02213e75-48d7-4ceb-b0b3-05742073d149",
   "images/banque/chien.jpg": "ada5219a-9076-4994-885b-f38d6728ef44",
   "images/banque/garde-foret.jpg": "475d1633-2d6d-45eb-8f55-3cb4f9124938",
-  "images/banque/coach-course.jpg": "07022962-4079-40a1-9c1d-4bcddd820b9c",
-  "images/banque/guide-montagne.jpg": "eaa2e53d-41fb-4b45-a976-f1b7948527b3"
+  "images/banque/guide-montagne.jpg": "eaa2e53d-41fb-4b45-a976-f1b7948527b3",
+  "images/banque/cy-004.jpg": "01cc209e-9d97-45c1-918c-7f9ca3c30c27"
  },
- "notes": "Full test du 23/11 (boîte vide, aucun post neuf du compte modèle à la veille du lundi : dernier post le 1/11) : « Job Tierlist For Optimal Health (Science based) », sa famille à 357 k (8/10) et 316 k (10/10), « Job » en rouge comme lui ; métiers à nous ; `source` gardée pour mémoire, non envoyée. Croquis de couverture neuf (metiers.jpg, Seedream). Slide Atala (11) : le premier S tier « Running Coach », deux coureuses de la banque et le logo d'Atala. Texte selon placement_atala : titre de 6 mots → voix TU (bm-001 : l'allure ; bm-002 : la séance déjà prévue ; bm-003 : le plan à ton niveau) ; ici un seul argument : les sorties calées sur les jours où tu es libre ; version « cta D' ». Faits : le travail de nuit désynchronise l'horloge circadienne et s'associe à un sommeil plus pauvre et à des risques pour la santé (revues sur le travail posté, Kecklund & Axelsson BMJ 2016) ; la sédentarité prolongée est associée à une moins bonne santé, les pauses actives l'atténuent (Ekelund et al., Lancet 2016) ; la lumière du jour cale l'horloge interne. Rien de médical. Photos : banque de l'OS, aucune célébrité, aucune marque lisible.",
+ "notes": "Full test du 23/11 (boîte vide, aucun post neuf du compte modèle à la veille du lundi : dernier post le 1/11) : « Job Tierlist For Optimal Health (Science based) », sa famille à 357 k (8/10) et 316 k (10/10), « Job » en rouge comme lui ; métiers à nous ; `source` gardée pour mémoire, non envoyée. Croquis de couverture neuf (metiers.jpg, Seedream). Slide Atala (11) : le premier S tier « Running Coach », deux coureuses de la banque et le logo d'Atala. Texte selon placement_atala : titre de 6 mots → voix TU (bm-001 : l'allure ; bm-002 : la séance déjà prévue ; bm-003 : le plan à ton niveau) ; ici un seul argument : les sorties calées sur les jours où tu es libre ; version « cta D' ». Faits : le travail de nuit désynchronise l'horloge circadienne et s'associe à un sommeil plus pauvre et à des risques pour la santé (revues sur le travail posté, Kecklund & Axelsson BMJ 2016) ; la sédentarité prolongée est associée à une moins bonne santé, les pauses actives l'atténuent (Ekelund et al., Lancet 2016) ; la lumière du jour cale l'horloge interne. Rien de médical. Photos : banque de l'OS, aucune célébrité, aucune marque lisible. | 01/12 : Atala remplacée par Calyra ; redéposé comme post neuf bmc-004 (le bm-004 validé servait Atala, qui est en pause), sans logo à la demande d'Adrien (ordre d'Adrien, migration 0899, pods/CALYRA.md) : la slide 11 devient l'élément Calyra « Any Job, Packed Lunch » au même tier, une photo de repas de la banque et le logo de Calyra ; le reste du post est inchangé. Chiffres de repas donnés comme estimations, jamais garantis. Titre anglais changé de « job tierlist for optimal health » en « jobs ranked for optimal health » : BLEO refuse une accroche déjà dans le label.",
  "slides": [
   {
    "type": "couverture",
@@ -423,42 +423,42 @@
    }
   },
   {
-   "type": "atala",
-   "photo": "images/banque/coach-course.jpg",
+   "type": "calyra",
+   "photo": "images/banque/cy-004.jpg",
    "format": "carre",
    "cadrage": {
     "y": 0.5
    },
    "en": {
     "tier": "S",
-    "nom": "Running Coach",
+    "nom": "Any Job, Packed Lunch",
     "paragraphes": [
-     "Hours outside at an easy pace, every week, with your heart and lungs doing the work.",
-     "No need for the job. A running coach app like Atala plans your runs on the days you're free."
+     "Whatever the job, the canteen and the vending machine decide most of what you eat during the week.",
+     "A packed lunch changes that. I snap it with the Calyra app and see the calories and protein before I even sit down."
     ]
    },
    "it": {
     "tier": "S",
-    "nom": "Allenatore di Corsa",
+    "nom": "Ogni Lavoro, Pranzo da Casa",
     "paragraphes": [
-     "Ore all'aperto a ritmo facile, ogni settimana, con cuore e polmoni che fanno il lavoro.",
-     "Non serve il lavoro. Un'app con coach per la corsa come Atala ti pianifica le uscite nei giorni liberi."
+     "Qualunque sia il lavoro, mensa e distributori decidono quasi tutto quello che mangi in settimana.",
+     "Un pranzo da casa cambia tutto. Lo fotografo con l'app Calyra e vedo calorie e proteine prima ancora di sedermi."
     ]
    },
    "hu": {
     "tier": "S",
-    "nom": "Futóedző",
+    "nom": "Bármilyen Munka, Saját Ebéd",
     "paragraphes": [
-     "Órák kint könnyű tempóban, minden héten, a szív és a tüdő végzi a munkát.",
-     "Ehhez nem kell a szakma. Egy futóedző app, mint az Atala, a szabad napjaidra tervezi a futásaidat."
+     "Bármi is a munkád, a menza és az automata dönti el, mit eszel a héten.",
+     "A saját ebéd ezt megváltoztatja. Lefotózom a Calyra alkalmazással, és már leülés előtt látom a kalóriát és a fehérjét."
     ]
    },
    "sr": {
     "tier": "S",
-    "nom": "Trener Trčanja",
+    "nom": "Bilo Koji Posao, Ručak od Kuće",
     "paragraphes": [
-     "Sati napolju laganim tempom, svake nedelje, dok srce i pluća rade svoj posao.",
-     "Ne treba ti taj posao. Aplikacija sa trenerom za trčanje kao što je Atala planira tvoja trčanja u dane kad si slobodan."
+     "Koji god posao da radiš, menza i automati odlučuju šta jedeš tokom nedelje.",
+     "Ručak od kuće to menja. Slikam ga aplikacijom Calyra i vidim kalorije i proteine pre nego što sednem."
     ]
    }
   },

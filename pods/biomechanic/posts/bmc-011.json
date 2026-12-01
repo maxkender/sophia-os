@@ -1,5 +1,5 @@
 {
- "id": "bm-011",
+ "id": "bmc-011",
  "type_bleo": "full_test",
  "source": {
   "url": "https://www.tiktok.com/@thebiomechanic/photo/7695383642104761622",
@@ -8,7 +8,7 @@
   "accroche": "Sleep Tierlist For Optimal Health (Science based)"
  },
  "titre": {
-  "en": "evening tierlist for optimal health",
+  "en": "evening habits ranked for optimal health",
   "it": "tierlist della sera per una salute ottimale",
   "hu": "esti tierlist az optimális egészségért",
   "sr": "večernja tierlista za optimalno zdravlje"
@@ -32,10 +32,10 @@
   "images/banque/ev-bougies.jpg": "4cdbc7fa-3337-4bb1-883a-c97ae42e3726",
   "images/banque/ev-livre.jpg": "38d562a6-d390-4fe7-a295-e300e93a6606",
   "images/banque/ev-marche.jpg": "0a110ba9-9ddb-42ca-a1e8-2a620987ff10",
-  "images/banque/ev-course.jpg": "a9a08b5b-aa80-45e5-b546-4a879e13ef58",
-  "images/banque/ev-coucher.jpg": "1e941665-338e-4b8d-a0ac-8babaf30eaa6"
+  "images/banque/ev-coucher.jpg": "1e941665-338e-4b8d-a0ac-8babaf30eaa6",
+  "images/banque/cy-011.jpg": "0e528bec-c7d6-461d-97dc-2fc6b85b911b"
  },
- "notes": "Full test du 25/11 : « Evening Tierlist For Optimal Health (Science based) », idée de l'AGENT.md, au format de ses tier lists de vie quotidienne (Morning 718 k, Sleep 93 k) ; source gardée pour mémoire. En, it, hu, sr (traduits à la main). Croquis neuf (soir.jpg, Seedream). Slide Atala (10) : le A tier « An Easy Evening Run », une silhouette qui court (banque) et le logo d'Atala ; la S tier finale reste le coucher régulier. Texte selon placement_atala : hook de 5 mots → NEUTRE, un seul argument : la séance du soir déjà prévue ; version « cta K' ». Faits : écrans et lumière le soir retardent l'endormissement (Chang et al., PNAS 2015) ; la lumière de la pièce le soir supprime la mélatonine (Gooley et al., JCEM 2011) ; caféine, demi-vie de plusieurs heures (Drake et al. 2013) ; effort intense dans l'heure avant le coucher, effort modéré non (Stutz et al., Sports Med 2019) ; marche après repas et glycémie (Buffey et al., Sports Med 2022) ; régularité du coucher. Aucun effet attribué à une plante. Rien de médical.",
+ "notes": "Full test du 25/11 : « Evening Tierlist For Optimal Health (Science based) », idée de l'AGENT.md, au format de ses tier lists de vie quotidienne (Morning 718 k, Sleep 93 k) ; source gardée pour mémoire. En, it, hu, sr (traduits à la main). Croquis neuf (soir.jpg, Seedream). Slide Atala (10) : le A tier « An Easy Evening Run », une silhouette qui court (banque) et le logo d'Atala ; la S tier finale reste le coucher régulier. Texte selon placement_atala : hook de 5 mots → NEUTRE, un seul argument : la séance du soir déjà prévue ; version « cta K' ». Faits : écrans et lumière le soir retardent l'endormissement (Chang et al., PNAS 2015) ; la lumière de la pièce le soir supprime la mélatonine (Gooley et al., JCEM 2011) ; caféine, demi-vie de plusieurs heures (Drake et al. 2013) ; effort intense dans l'heure avant le coucher, effort modéré non (Stutz et al., Sports Med 2019) ; marche après repas et glycémie (Buffey et al., Sports Med 2022) ; régularité du coucher. Aucun effet attribué à une plante. Rien de médical. | 01/12 : Atala remplacée par Calyra ; redéposé comme post neuf bmc-011 (le bm-011 validé servait Atala, qui est en pause), sans logo à la demande d'Adrien (ordre d'Adrien, migration 0899, pods/CALYRA.md) : la slide 10 devient l'élément Calyra « A Planned Dinner » au même tier, une photo de repas de la banque et le logo de Calyra ; le reste du post est inchangé. Chiffres de repas donnés comme estimations, jamais garantis. Titre anglais changé de « evening tierlist for optimal health » en « evening habits ranked for optimal health » : BLEO refuse une accroche déjà dans le label.",
  "slides": [
   {
    "type": "couverture",
@@ -234,7 +234,7 @@
    },
    "en": {
     "tier": "C",
-    "nom": "A Caffeine-Free Tea",
+    "nom": "A Herbal Tea",
     "paragraphes": [
      "A warm drink without caffeine is an easy signal that the day is over, and it replaces the late coffee.",
      "Nice ritual, but on its own it changes little."
@@ -383,42 +383,42 @@
    }
   },
   {
-   "type": "atala",
-   "photo": "images/banque/ev-course.jpg",
+   "type": "calyra",
+   "photo": "images/banque/cy-011.jpg",
+   "format": "carre",
    "cadrage": {
     "y": 0.5
    },
-   "format": "carre",
    "en": {
     "tier": "A",
-    "nom": "An Easy Evening Run",
+    "nom": "A Planned Dinner",
     "paragraphes": [
-     "An easy run after work releases the day's stress and helps you sleep deeper, unless it's late and hard.",
-     "Deciding what to run when you're tired is the hard part. A running coach app like Atala already has tonight's run planned."
+     "When dinner is decided in advance, you skip the late snacking and the takeaway you didn't really want.",
+     "I check the plate with the Calyra app: around 600 kcal and 40 g of protein, and nothing after."
     ]
    },
    "it": {
     "tier": "A",
-    "nom": "Una Corsa Facile la Sera",
+    "nom": "Una Cena Pianificata",
     "paragraphes": [
-     "Una corsa facile dopo il lavoro scarica lo stress e aiuta a dormire più profondo, se non è troppo tardi o troppo dura.",
-     "Decidere cosa correre da stanco è la parte difficile. Un'app con coach per la corsa come Atala ha già pronta la corsa di stasera."
+     "Quando la cena è decisa in anticipo, eviti gli spuntini tardi e il cibo d'asporto che non volevi davvero.",
+     "Controllo il piatto con l'app Calyra: circa 600 kcal e 40 g di proteine, e niente dopo."
     ]
    },
    "hu": {
     "tier": "A",
-    "nom": "Könnyű Esti Futás",
+    "nom": "Megtervezett Vacsora",
     "paragraphes": [
-     "Egy könnyű futás munka után levezeti a nap stresszét, és mélyebb alvást segít, ha nem túl késő és nem túl kemény.",
-     "Fáradtan eldönteni, mit fuss, a nehéz rész. Egy futóedző appban, mint az Atala, a mai esti futás már készen vár."
+     "Ha a vacsora előre el van döntve, elmarad a késői nassolás és a rendelés, amit nem is akartál.",
+     "Ellenőrzöm a tányért a Calyra alkalmazással: kb. 600 kcal és 40 g fehérje, utána semmi."
     ]
    },
    "sr": {
     "tier": "A",
-    "nom": "Lagano Večernje Trčanje",
+    "nom": "Isplanirana Večera",
     "paragraphes": [
-     "Lagano trčanje posle posla izbaci stres dana i pomaže dubljem snu, ako nije prekasno ni preteško.",
-     "Kad si umoran, teško je odlučiti šta da trčiš. Aplikacija sa trenerom za trčanje kao što je Atala već ima spremno večerašnje trčanje."
+     "Kad je večera unapred odlučena, preskočiš kasne grickalice i hranu za poneti koju nisi ni želeo.",
+     "Proverim tanjir aplikacijom Calyra: oko 600 kcal i 40 g proteina, i ništa posle."
     ]
    }
   },

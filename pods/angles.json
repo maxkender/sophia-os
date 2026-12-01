@@ -1,6 +1,6 @@
 {
  "_doc": "Angles de placement ACTIFS du label de chaque podz, recopiés de l'OS (table angles_placement) par le chef des podz à chaque point du matin. Un podz absent = pas d'angle. Lus par `node ../angle.mjs`.",
- "maj": "2026-11-30",
+ "maj": "2026-12-01",
  "podz": {
   "originaux_adhd": [
    {
@@ -48,6 +48,14 @@
     "application": "sophia",
     "maj": "2026-11-24",
     "texte": "clean_study\nIF the post is about exams, revision or grades: the culture beyond the syllabus that makes essays and orals stand out, learned in courses written by university professors on Sophia. IF it's about forgetting what you study or understanding in class: reading the same topic told as a story, which is how she finally remembered it. IF it's about motivation: one curious fact that made her want to open the textbook. OTHERWISE: being the student who gets the references. Tone: calm, organized study girl, personal. PERSONA: female creator, use feminine agreements."
+   }
+  ],
+  "originaux_ivy": [
+   {
+    "label": "ivy_art",
+    "application": "artura",
+    "maj": "2026-11-30",
+    "texte": "ALWAYS name it as an app, with the word \"app\" right next to the name, so the reader knows it's an app to download: \"the Artura app\" (en), \"la app Artura\" (es), \"l'appli Artura\" (fr), \"die Artura-App\" (de), \"l'app Artura\" (it), \"o app Artura\" (pt). Never \"Artura\" alone, never \"on Artura\" without the word app.\nIF the deck is about memory or studying (memory palace, learning with images, Pomodoro blocks, \"do you forget everything you study?\"): keep the method and its slide title; Artura fits on the \"learn with images\" idea: with the Artura app she looks at one painting a day and its story, and an image with a story stays in memory. Never replace a study method.\nIF it's \"hobbies that make you more interesting\" or \"skills that change your conversations\": one item in the exact same format (title + \"what you learn\" lines): art history with the Artura app, one painting a day and the hidden details behind it.\nIF it's about curiosity or doomscrolling: swap a scroll for one painting and its story in the Artura app.\nOTHERWISE: knowing the story behind a painting makes you the most interesting person in the room.\nTone: simple, curious, never snobbish. Always in the deck's language."
    }
   ],
   "originaux_rh": [

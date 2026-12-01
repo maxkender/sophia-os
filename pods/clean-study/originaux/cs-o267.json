@@ -1,0 +1,54 @@
+{
+  "source_id": "cs-o267",
+  "type_bleo": "full_test",
+  "titre": "how i stay focused in a 2-hour class #studytok #studytips #school",
+  "musique_titre": "som original",
+  "musique_url": "https://www.tiktok.com/music/som-original-7320546915438430982",
+  "inspirations": [],
+  "notes": "Full test (BLEO, jauge du 1/12 : 5 full tests sur 13, plus 3 car la boîte n'a que 5 lignes utilisables sans accroche voisine). Accroche jamais faite chez nous ; trois accroches écrites, celle-ci retenue pour son moment précis et sa promesse modeste et vraie. Angle comprendre : le même sujet raconté comme une histoire. Santé générale. Gestes vrais : de l'eau, prendre des notes à la main, une question par partie, se redresser, le sujet raconté comme une histoire le soir (slide Sophia, 6), une pause à mi-cours si le prof le propose. Le label sert Sophia (20/11) : texte de base sans appli, une seule slide avec texte_sophia (« a micro-learning app like the Sophia app », culture générale, jamais de révision), sur un item de pause ou d'habitude, sur une photo sans personne. Angle de placement du label (ROUTINE §1.4, 30/11) appliqué à la slide Sophia. Images de toute la banque, son alterné.",
+  "slides": [
+    {
+      "position": 1,
+      "media_id": "12b04baf",
+      "texte_overlay": "how i stay focused in a 2-hour class",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/1.jpg"
+    },
+    {
+      "position": 2,
+      "media_id": "512c1e38",
+      "texte_overlay": "a bottle of water on my desk.\nsmall sips keep me awake.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/2.jpg"
+    },
+    {
+      "position": 3,
+      "media_id": "b5998dff",
+      "texte_overlay": "notes by hand, always.\nmy hand keeps my head in the room.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/3.jpg"
+    },
+    {
+      "position": 4,
+      "media_id": "0306ea97",
+      "texte_overlay": "one question per part of the lesson.\nwritten in the margin.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/4.jpg"
+    },
+    {
+      "position": 5,
+      "media_id": "89301f1d",
+      "texte_overlay": "i sit up straight when i drift.\nit sounds silly. it works.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/5.jpg"
+    },
+    {
+      "position": 6,
+      "media_id": "ae08f99e",
+      "texte_overlay": "that evening, i read the topic told as a story.\nthe 2 hours finally make sense.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/6.jpg",
+      "texte_sophia": "that evening, i read the same topic told as a story\non a micro-learning app like the Sophia app.\nthe 2 hours finally make sense."
+    },
+    {
+      "position": 7,
+      "media_id": "0b6ab875",
+      "texte_overlay": "and i use the break if there is one.\nwindow, stretch, back to it.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/7.jpg"
+    }
+  ]
+}

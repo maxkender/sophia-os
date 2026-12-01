@@ -30,7 +30,7 @@
    "images": {
     "I1": {
      "remplacer": {
-      "source": "sources/os_040f6f73.jpg",
+      "source": "sources/os_0e9049c5.jpg",
       "boite": [
        0,
        50,
@@ -41,12 +41,12 @@
     },
     "I2": {
      "remplacer": {
-      "source": "sources/os_0161939d.jpg",
+      "source": "sources/os_0d7a42d3.jpg",
       "boite": [
-       43,
        0,
-       858,
-       1104
+       8,
+       896,
+       1180
       ]
      }
     }

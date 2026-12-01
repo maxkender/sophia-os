@@ -197,7 +197,7 @@
    "images": {
     "I1": {
      "remplacer": {
-      "source": "sources/os_2ce0ba07.jpg",
+      "source": "sources/os_061d6833.jpg",
       "boite": [
        0,
        0,
@@ -240,12 +240,12 @@
    "images": {
     "I1": {
      "remplacer": {
-      "source": "sources/os_08340823.jpg",
+      "source": "sources/os_9e26d608.jpg",
       "boite": [
        0,
        0,
-       1664,
-       2496
+       2048,
+       2048
       ]
      }
     }

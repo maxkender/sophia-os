@@ -15,7 +15,7 @@ Ton label `built_run` sert **Calyra seule** : un compteur de calories par photo 
 - **Ton angle** : général, donc Calyra côté **perte de gras et nutrition**. Le conseil « courir » d'Atala devient **un conseil glow-up nutrition** au même format : « 3. Know your protein », « Meal prep your lunches », « Hit your protein daily », « Know what you eat »… Un vrai conseil d'abord, Calyra dedans comme le moyen de l'appliquer, une seule mention.
 - **Toujours avec le mot « app » de la langue** collé au nom : en « the Calyra app », de « die Calyra-App », it « l'app Calyra », es-419 « la app Calyra », pl « aplikacja Calyra », tr « Calyra uygulaması », hu « a Calyra alkalmazás », el « η εφαρμογή Calyra », ro « aplicația Calyra », sr « aplikacija Calyra ».
 - **La slide** : un objet de nutrition détouré en noir et blanc (`assiette`, `shaker`, `boite-repas`, ou un neuf avec `npm run image`) et **le logo de Calyra à côté** (`assets/calyra/logo.png`, copié de `pods/maya/assets/calyra/`, ajouté au rendu). `"calyra": true` sur la slide. Jamais une capture inventée.
-- **Les 28 posts Atala (bn-001 à bn-028)** ont été refaits le 01/12 : seul le conseil 3 change (4 variantes V1 à V4, notées dans `notes`). Ils partent sous un nouvel id, `bn-001-c` (`idDepot` dans `atelier/api.ts`) ; les versions Atala restent en ligne sous `bn-001`.
+- **Les 28 posts Atala (bn-001 à bn-028)** ont été refaits le 01/12 : seul le conseil 3 change (4 variantes V1 à V4, notées dans `notes`). Ils ont été redéposés le 01/12 sous leur id (`bn-001`…) : l'OS leur ajoute la variante Calyra (il refuse un second full test de même accroche sous un autre id).
 
 ## La mission
 
@@ -66,7 +66,7 @@ Lance `npm install` une fois par session. `photos`, `livrer`, `etat` et `boite` 
 | `npm run photos -- "<mots>" [--toute-banque]` | (Du temps d'Atala : les coureurs.) Cherche dans la banque du label **male_run** (chaque mot en début de mot : « man » ne trouve pas « woman »), personnes entières permises, sans texte : `donnees/photos.json` et la planche `sortie/photos/<mots>.jpg`. `--toute-banque` : toute la banque de l'OS. |
 | `npm run detourer -- <id> <nom> [--couleur]` | Détoure une photo de la dernière recherche dans `images/detoures/<nom>.png` (noir et blanc) et note son id dans `donnees/banque.json`. |
 | `npm run rendu -- <id>` (ou `apercu`) | Rend chaque slide (`sortie/<id>/en/<n>.jpg`) et la planche `sortie/apercus/<id>.en.jpg`. |
-| `npm run livrer -- <id> [--essai <dossier>]` | Rend et dépose dans la file. Dépose sous `<id>-c`. Contrôle (`pods/CALYRA.md`) : plus de slide Atala, une slide Calyra (un conseil) qui nomme l'appli, aucune image deux fois, aucune autre appli, ni pub ni « exact » sur la slide Calyra, Calyra citée nulle part ailleurs (ni titre ni légende). |
+| `npm run livrer -- <id> [--essai <dossier>]` | Rend et dépose dans la file. Contrôle (`pods/CALYRA.md`) : plus de slide Atala, une slide Calyra (un conseil) qui nomme l'appli, aucune image deux fois, aucune autre appli, ni pub ni « exact » sur la slide Calyra, Calyra citée nulle part ailleurs (ni titre ni légende). |
 | `npm run etat` | Les comptes du label, la file, le rang, puis les vues et le r de chaque original en ligne. |
 | `npm run boite` | La journée BLEO (`pods/ROUTINE.md` §5) : le rythme, les full tests, puis les familles gagnantes à décliner. |
 

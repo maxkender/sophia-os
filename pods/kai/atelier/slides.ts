@@ -55,6 +55,10 @@ export type Zone = {
   largeur?: number;
   /** `conseil` : nombre de lignes maximal (2 par défaut). */
   lignes?: number;
+  /** `entete` : écart entre la ligne de base et le soulignement (10 par défaut ; 39 sur ses « HOW TO BECOME FINE »). */
+  ecart?: number;
+  /** `pastille` : « bebas » pour ses pastilles en capitales condensées (« HIGH-SALT FOODS ») ; Barlow sinon. */
+  police?: "bebas";
 };
 export type TexteCalyra = { calories: string; proteines: string; lipides: string; glucides: string };
 export type Slide = { image: string; zones: Zone[]; [langue: string]: unknown };
@@ -411,7 +415,7 @@ export async function rendreSlide(post: Post, s: Slide, langue: string): Promise
       // Le soulignement de la dernière ligne : rouge sous ses mots en rouge, noir sous les autres.
       const der = morceaux(r.lignes.at(-1)!);
       let ux = cx - largeurLigne(ctx, der) / 2;
-      const uy = base + (r.lignes.length - 1) * pasL + 10;
+      const uy = base + (r.lignes.length - 1) * pasL + (z.ecart ?? 10);
       for (const p of der) {
         const w = ctx.measureText(p.t).width;
         ctx.fillStyle = p.rouge ? ROUGE : NOIR;
@@ -420,8 +424,9 @@ export async function rendreSlide(post: Post, s: Slide, langue: string): Promise
       }
     } else if (z.type === "pastille") {
       const ph = Math.min(76, h - 6);
-      const r = ajuste(ctx, POLICE.pastille, texte, z.taille ?? 57, l - 80, ph, 1, 1, `${ou} ${z.id}`);
-      police(ctx, POLICE.pastille, r.taille);
+      const nomP = z.police === "bebas" ? POLICE.entete : POLICE.pastille;
+      const r = ajuste(ctx, nomP, z.police === "bebas" ? texte.toUpperCase() : texte, z.taille ?? 57, l - 80, ph, 1, 1, `${ou} ${z.id}`);
+      police(ctx, nomP, r.taille);
       const tw = ctx.measureText(r.lignes[0]).width;
       const pw = Math.min(l - 20, Math.max(z.largeur ?? 460, tw + 80));
       const py = y + (h - ph) / 2;

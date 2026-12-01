@@ -2,6 +2,10 @@
 // jeton du pod (POD_JETON). Le jeton ne s'écrit jamais dans un fichier : il
 // vient de l'environnement.
 
+import { readFileSync, writeFileSync } from "node:fs";
+import { join } from "node:path";
+import type { Zone } from "./slides.ts";
+
 export const POD = "remakes_louaannee";
 /**
  * Les comptes modèles : @louaannee_healthy (en français, 553 abonnés), ses diaporamas d'idées de snacks et de repas
@@ -22,8 +26,12 @@ export const APPLICATION = { slug: "calyra", id: "00000000-0000-4000-8000-000000
  * Au palier 2 (14 langues), l'OS en ouvre 7 de plus : `npm run boite` les montre « à PRÉPARER ».
  */
 export const LANGUES = ["fr", "en", "hu", "sr", "it", "ro", "pt-BR"] as const;
-/** La langue du deck de base déposé (l'OS l'exige dans `decks`) : le français de @louaannee_healthy ; un post de @thatgirlvaultco donne la sienne (`langue_source: "en"`). */
-export const LANGUE_SOURCE = "fr";
+/**
+ * La langue des originaux (mode texte, depuis le 01/12) : l'ANGLAIS. Le podz écrit le
+ * texte de chaque slide en anglais ; l'OS le traduit pour chaque compte du label.
+ * (Les remakes lo-001 et lo-002 avaient leur langue source à eux : fr, en.)
+ */
+export const LANGUE_SOURCE = "en";
 
 const URL_DEFAUT = "https://mbikecieskoobeizixig.supabase.co";
 
@@ -40,27 +48,107 @@ export async function appelPod<T = Record<string, unknown>>(corps: Record<string
   return json;
 }
 
-/**
- * Les langues du podz vues par l'OS (0654). Il déclare `LANGUES` (l'attribution
- * des comptes la lit) et l'OS rend celles à livrer : les langues où le label a
- * un compte actif. `null` sans jeton (essai) ou si l'OS ne répond pas : on
- * livre alors `LANGUES` comme avant.
- */
-export async function languesDuLabel(): Promise<{ a_livrer: string[] | null; comptes: Record<string, number> } | null> {
-  if (!process.env.POD_JETON) return null;
-  try {
-    const r = await appelPod<{ a_livrer?: string[] | null; comptes?: Record<string, number> }>({ action: "langues", langues: [...LANGUES] });
-    if (!r.ok) throw new Error(r.error);
-    return { a_livrer: r.a_livrer ?? null, comptes: r.comptes ?? {} };
-  } catch (e) {
-    console.warn(`langues de l'OS indisponibles (${e instanceof Error ? e.message : String(e)}) : toutes les langues de LANGUES`);
-    return null;
-  }
-}
-
 /** Repères de la veille (`npm run veille`) : un post qui vaut preuve dans la niche. */
 export const PREUVE_VUES_MIN = 30_000;
 export const PREUVE_JOURS_MAX = 30;
 export const aujourdhui = () => new Date().toISOString().slice(0, 10);
 export const jours = (debut: string, fin: string) =>
   Math.round((Date.parse(`${fin}T00:00:00Z`) - Date.parse(`${debut}T00:00:00Z`)) / 86_400_000);
+
+// ---------------------------------------------------------------------------
+// Les originaux (mode texte, demande d'Adrien du 01/12 : « je veux pas de texte
+// burnt in. juste du texte écrit en anglais et après écrivable sur les slides de
+// manière normale, distribuée et traduite pas au niveau des podz. juste avoir
+// les images créées par les podz »).
+// ---------------------------------------------------------------------------
+
+/** Une slide d'original : SA slide (ses zones pour l'effacer), le texte anglais, puis ce que l'OS a rangé. */
+export type SlideOriginale = {
+  position: number;
+  /** Sa slide (images/source/<post>/<n>.jpg, 1080 × 1920, `npm run source`), ou une photo de la banque de l'OS. */
+  image: string;
+  /** Ce qu'on efface pour l'image propre : ses textes (`tiktok`, `legende`…), ses marques (`masque`, `flou`, `efface`), ses photos remplacées (`image`). */
+  zones: Zone[];
+  /** Le texte de la slide, en ANGLAIS, SANS appli : l'OS le traduit et le créateur le pose comme sur la référence. */
+  texte_overlay: string;
+  /** La description anglaise de l'image propre pour la banque (3 mots au moins, 300 caractères au plus). */
+  legende_banque: string;
+  /** L'image propre dans la banque du label (`npm run banque -- <id> --envoyer` l'écrit). */
+  media_id?: string | null;
+  /** Sa slide d'origine, son texte dessus (medias/pods/<pod>/references/<id>/<n>.jpg) : le modèle du créateur. */
+  reference_url?: string | null;
+};
+
+/** Un original, tel qu'écrit dans originaux/<source_id>.json. */
+export type Original = {
+  source_id: string;
+  /** Le compte modèle dont viennent ses slides. */
+  compte: (typeof COMPTES_SOURCE)[number];
+  /** Son post : la preuve (vues) et la mise en page reprise. */
+  source: { url: string; vues: number; publie_le?: string; accroche: string };
+  /** La légende du post, en anglais, avec des hashtags (sans appli ni @). */
+  titre: string;
+  langue_source?: string;
+  musique_titre?: string | null;
+  musique_url?: string | null;
+  /** Contenus du label dont l'original s'inspire (ids). */
+  inspirations?: string[];
+  notes?: string;
+  /** BLEO : « full_test » (accroche neuve) ou « declinaison » (avec son parent, voir npm run boite). */
+  type_bleo?: "full_test" | "declinaison";
+  parent_contenu_id?: string;
+  /** D'où vient chaque image (sa slide, la banque de l'OS). */
+  images?: Record<string, { source: string; url?: string; slide?: number; banque?: string }>;
+  slides: SlideOriginale[];
+};
+
+export const DOSSIER_ORIGINAUX = join(import.meta.dirname, "..", "originaux");
+export function lireOriginal(id: string): Original {
+  return JSON.parse(readFileSync(join(DOSSIER_ORIGINAUX, `${id}.json`), "utf8")) as Original;
+}
+export function ecrireOriginal(o: Original) {
+  writeFileSync(join(DOSSIER_ORIGINAUX, `${o.source_id}.json`), `${JSON.stringify(o, null, 2)}\n`);
+}
+
+/**
+ * BLEO : ce que l'original déclare (voir npm run boite). `full_test` : une
+ * accroche neuve pour le label, sans parent. `declinaison` : une famille de la
+ * boîte, avec son `parent_contenu_id` complet. Obligatoire.
+ */
+export function declarationBleo(o: { type_bleo?: string; parent_contenu_id?: string }):
+  | { champs: { type_bleo: string; parent_contenu_id: string | null }; resume: string }
+  | { erreur: string } {
+  if (o.type_bleo !== "full_test" && o.type_bleo !== "declinaison") {
+    return { erreur: `type_bleo « ${o.type_bleo ?? ""} » : « full_test » ou « declinaison » (obligatoire)` };
+  }
+  if (o.type_bleo === "full_test") {
+    if (o.parent_contenu_id) return { erreur: "full test : pas de parent_contenu_id (sinon type_bleo « declinaison »)" };
+    return { champs: { type_bleo: "full_test", parent_contenu_id: null }, resume: "full test" };
+  }
+  const parent = (o.parent_contenu_id ?? "").trim().toLowerCase();
+  if (!/^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/.test(parent)) {
+    return { erreur: "déclinaison : parent_contenu_id complet (36 caractères), copié de npm run boite" };
+  }
+  return { champs: { type_bleo: "declinaison", parent_contenu_id: parent }, resume: `déclinaison de ${parent.slice(0, 8)}` };
+}
+
+/**
+ * Envoie sa slide d'origine (JPEG déjà sans métadonnées) dans
+ * medias/pods/<pod>/references/<id>/<n>.jpg : une URL d'envoi signée de l'OS
+ * (`upload_url`), puis un PUT. Rend l'URL publique : la `reference_url` de la slide.
+ */
+export async function envoyerReference(id: string, n: number, jpeg: Buffer): Promise<string> {
+  const chemin = `references/${id}/${n}.jpg`;
+  const u = await appelPod<{ chemin: string; upload_url: string; url: string }>({ action: "upload_url", chemin });
+  if (!u.ok) throw new Error(`upload_url ${chemin} : ${u.error}`);
+  const r = await fetch(u.upload_url, { method: "PUT", headers: { "content-type": "image/jpeg", "x-upsert": "true" }, body: new Uint8Array(jpeg) });
+  if (!r.ok) throw new Error(`envoi ${chemin} : HTTP ${r.status} ${await r.text()}`);
+  return u.url;
+}
+
+/** Ajoute une image propre (JPEG 9:16 sans métadonnées) à la banque du label (`ajouter_image`, 40 par 24 h). */
+export async function ajouterALaBanque(jpeg: Buffer, legende: string): Promise<{ id: string; url: string }> {
+  const r = await appelPod<{ id: string; url: string }>({ action: "ajouter_image", jpeg_base64: jpeg.toString("base64"), legende });
+  if (!r.ok) throw new Error(`ajouter_image : ${r.error}`);
+  return { id: r.id, url: r.url };
+}

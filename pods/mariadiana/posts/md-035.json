@@ -10,19 +10,19 @@
   "parent_contenu_id": "6bf9e3e4-3970-4803-bdf0-a12308f452ef",
   "titre": {
     "en": "Paintings With Stories Too Dark To Forget",
-    "fr": "Des tableaux aux histoires trop sombres pour être oubliées",
-    "es-419": "Pinturas con historias demasiado oscuras para olvidar",
-    "it": "Quadri con storie troppo oscure per dimenticarle",
-    "pt-BR": "Pinturas com histórias sombrias demais para esquecer",
-    "el": "Πίνακες με ιστορίες πολύ σκοτεινές για να ξεχαστούν",
+    "fr": "Des tableaux trop sombres pour les oublier",
+    "es-419": "Pinturas demasiado oscuras para olvidar",
+    "it": "Quadri troppo oscuri per dimenticarli",
+    "pt-BR": "Pinturas sombrias demais para esquecer",
+    "el": "Πίνακες πολύ σκοτεινοί για να ξεχαστούν",
     "hu": "Festmények túl sötét történetekkel",
-    "sr": "Slike sa pričama previše mračnim da se zaborave",
-    "hr": "Slike s pričama premračnim da bi se zaboravile",
-    "lv": "Gleznas ar pārāk tumšiem stāstiem, lai aizmirstu",
-    "ro": "Tablouri cu povești prea întunecate ca să le uiți",
-    "cs": "Obrazy s příběhy příliš temnými na zapomenutí",
-    "de": "Gemälde mit Geschichten, zu dunkel zum Vergessen",
-    "tr": "Unutulamayacak kadar karanlık hikâyeli tablolar"
+    "sr": "Slike previše mračne da se zaborave",
+    "hr": "Slike premračne da bi se zaboravile",
+    "lv": "Gleznas, pārāk tumšas, lai aizmirstu",
+    "ro": "Tablouri prea întunecate ca să le uiți",
+    "cs": "Obrazy příliš temné na zapomenutí",
+    "de": "Gemälde, zu dunkel zum Vergessen",
+    "tr": "Unutulamayacak kadar karanlık tablolar"
   },
   "legendes": {
     "en": "#arthistory #painting #titian #rembrandt #museum",
@@ -90,43 +90,43 @@
         "titre": "Paintings With Stories Too Dark To Forget"
       },
       "fr": {
-        "titre": "Des tableaux aux histoires trop sombres pour être oubliées"
+        "titre": "Des tableaux trop sombres pour les oublier"
       },
       "es-419": {
-        "titre": "Pinturas con historias demasiado oscuras para olvidar"
+        "titre": "Pinturas demasiado oscuras para olvidar"
       },
       "it": {
-        "titre": "Quadri con storie troppo oscure per dimenticarle"
+        "titre": "Quadri troppo oscuri per dimenticarli"
       },
       "pt-BR": {
-        "titre": "Pinturas com histórias sombrias demais para esquecer"
+        "titre": "Pinturas sombrias demais para esquecer"
       },
       "el": {
-        "titre": "Πίνακες με ιστορίες πολύ σκοτεινές για να ξεχαστούν"
+        "titre": "Πίνακες πολύ σκοτεινοί για να ξεχαστούν"
       },
       "hu": {
         "titre": "Festmények túl sötét történetekkel"
       },
       "sr": {
-        "titre": "Slike sa pričama previše mračnim da se zaborave"
+        "titre": "Slike previše mračne da se zaborave"
       },
       "hr": {
-        "titre": "Slike s pričama premračnim da bi se zaboravile"
+        "titre": "Slike premračne da bi se zaboravile"
       },
       "lv": {
-        "titre": "Gleznas ar pārāk tumšiem stāstiem, lai aizmirstu"
+        "titre": "Gleznas, pārāk tumšas, lai aizmirstu"
       },
       "ro": {
-        "titre": "Tablouri cu povești prea întunecate ca să le uiți"
+        "titre": "Tablouri prea întunecate ca să le uiți"
       },
       "cs": {
-        "titre": "Obrazy s příběhy příliš temnými na zapomenutí"
+        "titre": "Obrazy příliš temné na zapomenutí"
       },
       "de": {
-        "titre": "Gemälde mit Geschichten, zu dunkel zum Vergessen"
+        "titre": "Gemälde, zu dunkel zum Vergessen"
       },
       "tr": {
-        "titre": "Unutulamayacak kadar karanlık hikâyeli tablolar"
+        "titre": "Unutulamayacak kadar karanlık tablolar"
       }
     },
     {

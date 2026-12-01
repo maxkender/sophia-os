@@ -9,7 +9,7 @@
       "extremely disciplined"
      ],
      "fr": "",
-     "texte": "tes mains sont toujours sur ton tel ? [[donne-leur un autre job]]"
+     "texte": "tes mains tiennent ton tel H24, [[donne-leur un autre job]]"
     },
     "T2": {
      "en": [
@@ -30,12 +30,12 @@
    "images": {
     "I1": {
      "remplacer": {
-      "source": "sources/os_0023cd6f.jpg",
+      "source": "sources/os_39b44bbe.jpg",
       "boite": [
        0,
        0,
-       1000,
-       800
+       2368,
+       1760
       ]
      }
     }
@@ -88,12 +88,12 @@
    "images": {
     "I1": {
      "remplacer": {
-      "source": "sources/os_0023cd6f.jpg",
+      "source": "sources/os_63ea7c6d.jpg",
       "boite": [
+       300,
        0,
-       0,
-       800,
-       800
+       1400,
+       1760
       ]
      }
     }
@@ -139,12 +139,12 @@
    "images": {
     "I1": {
      "remplacer": {
-      "source": "sources/os_0023cd6f.jpg",
+      "source": "sources/os_27c54892.jpg",
       "boite": [
        0,
-       0,
-       800,
-       800
+       600,
+       1760,
+       1260
       ]
      }
     }
@@ -191,12 +191,12 @@
    "images": {
     "I1": {
      "remplacer": {
-      "source": "sources/os_0023cd6f.jpg",
+      "source": "sources/os_c8b6f398.jpg",
       "boite": [
+       400,
        0,
-       0,
-       800,
-       800
+       1500,
+       1760
       ]
      }
     }
@@ -241,12 +241,12 @@
    "images": {
     "I1": {
      "remplacer": {
-      "source": "sources/os_0023cd6f.jpg",
+      "source": "sources/os_eef60cec.jpg",
       "boite": [
        0,
        0,
-       800,
-       800
+       2368,
+       1760
       ]
      }
     }
@@ -260,7 +260,7 @@
       "payoff"
      ],
      "fr": "",
-     "texte": "recouds enfin [[ce bouton]] toi-même"
+     "texte": "fais enfin [[l'ourlet]] de ce jean"
     },
     "T2": {
      "en": [
@@ -270,7 +270,7 @@
       "genuinely interests you"
      ],
      "fr": "",
-     "texte": "une aiguille, une bobine de fil, et la chemise qui attend sur la chaise depuis des semaines"
+     "texte": "une machine à coudre, une bobine de fil, et le jean qui attend sur la chaise depuis des semaines"
     },
     "T3": {
      "en": [
@@ -278,7 +278,7 @@
       "make money"
      ],
      "fr": "",
-     "texte": "[[une aiguille, pas un écran]]"
+     "texte": "[[une pédale, pas un écran]]"
     },
     "T4": {
      "en": [
@@ -287,25 +287,25 @@
       "something"
      ],
      "fr": "",
-     "texte": "enfile l'aiguille, fais un nœud au bout, passe plusieurs fois dans les trous et finis par un nœud solide derrière"
+     "texte": "replie le bas deux fois, épingle, pique bien droit en guidant le tissu des deux mains, puis repasse"
     },
     "T5": {
      "en": [
       "also, it is just fun to be knowledgable!!"
      ],
      "fr": "",
-     "texte": "et en plus, [[ta chemise revit !!]]"
+     "texte": "et en plus, [[ton jean tombe pile !!]]"
     }
    },
    "images": {
     "I1": {
      "remplacer": {
-      "source": "sources/os_0023cd6f.jpg",
+      "source": "sources/os_1554cc4c.jpg",
       "boite": [
+       700,
        0,
-       0,
-       800,
-       800
+       1500,
+       1760
       ]
      }
     }

@@ -30,12 +30,12 @@
    "images": {
     "I1": {
      "remplacer": {
-      "source": "sources/os_0023cd6f.jpg",
+      "source": "sources/os_44fd86c5.jpg",
       "boite": [
        0,
        0,
-       1000,
-       800
+       2368,
+       1760
       ]
      }
     }
@@ -88,12 +88,12 @@
    "images": {
     "I1": {
      "remplacer": {
-      "source": "sources/os_0023cd6f.jpg",
+      "source": "sources/os_63ea7c6d.jpg",
       "boite": [
+       300,
        0,
-       0,
-       800,
-       800
+       1400,
+       1760
       ]
      }
     }
@@ -139,12 +139,12 @@
    "images": {
     "I1": {
      "remplacer": {
-      "source": "sources/os_0023cd6f.jpg",
+      "source": "sources/os_27c54892.jpg",
       "boite": [
        0,
-       0,
-       800,
-       800
+       600,
+       1760,
+       1260
       ]
      }
     }
@@ -191,12 +191,12 @@
    "images": {
     "I1": {
      "remplacer": {
-      "source": "sources/os_0023cd6f.jpg",
+      "source": "sources/os_c8b6f398.jpg",
       "boite": [
+       400,
        0,
-       0,
-       800,
-       800
+       1500,
+       1760
       ]
      }
     }
@@ -241,12 +241,12 @@
    "images": {
     "I1": {
      "remplacer": {
-      "source": "sources/os_0023cd6f.jpg",
+      "source": "sources/os_eef60cec.jpg",
       "boite": [
        0,
        0,
-       800,
-       800
+       2368,
+       1760
       ]
      }
     }
@@ -260,7 +260,7 @@
       "payoff"
      ],
      "fr": "",
-     "texte": "konačno prišij taj [[otpali gumb]]"
+     "texte": "konačno skrati [[nogavice]] tih traperica"
     },
     "T2": {
      "en": [
@@ -270,7 +270,7 @@
       "genuinely interests you"
      ],
      "fr": "",
-     "texte": "igla, špula konca i košulja koja tjednima čeka na stolici"
+     "texte": "šivaći stroj, špula konca i traperice koje tjednima čekaju na stolici"
     },
     "T3": {
      "en": [
@@ -278,7 +278,7 @@
       "make money"
      ],
      "fr": "",
-     "texte": "[[igla u ruci, ne ekran]]"
+     "texte": "[[papučica, ne ekran]]"
     },
     "T4": {
      "en": [
@@ -287,25 +287,25 @@
       "something"
      ],
      "fr": "",
-     "texte": "uvuci konac u iglu, napravi čvor na kraju, provuci ga nekoliko puta kroz rupice i završi čvrstim čvorom straga"
+     "texte": "dvaput preklopi rub, pribodi iglicama, šivaj ravno vodeći tkaninu objema rukama i onda ispeglaj"
     },
     "T5": {
      "en": [
       "also, it is just fun to be knowledgable!!"
      ],
      "fr": "",
-     "texte": "i usput, [[košulja opet živi!!]]"
+     "texte": "i usput, [[traperice sjede savršeno!!]]"
     }
    },
    "images": {
     "I1": {
      "remplacer": {
-      "source": "sources/os_0023cd6f.jpg",
+      "source": "sources/os_1554cc4c.jpg",
       "boite": [
+       700,
        0,
-       0,
-       800,
-       800
+       1500,
+       1760
       ]
      }
     }

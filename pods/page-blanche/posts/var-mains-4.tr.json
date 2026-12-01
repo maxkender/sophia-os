@@ -30,12 +30,12 @@
    "images": {
     "I1": {
      "remplacer": {
-      "source": "sources/os_0023cd6f.jpg",
+      "source": "sources/os_00ba245c.jpg",
       "boite": [
        0,
        0,
-       1000,
-       800
+       2368,
+       1760
       ]
      }
     }
@@ -88,12 +88,12 @@
    "images": {
     "I1": {
      "remplacer": {
-      "source": "sources/os_0023cd6f.jpg",
+      "source": "sources/os_63ea7c6d.jpg",
       "boite": [
+       300,
        0,
-       0,
-       800,
-       800
+       1400,
+       1760
       ]
      }
     }
@@ -139,12 +139,12 @@
    "images": {
     "I1": {
      "remplacer": {
-      "source": "sources/os_0023cd6f.jpg",
+      "source": "sources/os_27c54892.jpg",
       "boite": [
        0,
-       0,
-       800,
-       800
+       600,
+       1760,
+       1260
       ]
      }
     }
@@ -191,12 +191,12 @@
    "images": {
     "I1": {
      "remplacer": {
-      "source": "sources/os_0023cd6f.jpg",
+      "source": "sources/os_c8b6f398.jpg",
       "boite": [
+       400,
        0,
-       0,
-       800,
-       800
+       1500,
+       1760
       ]
      }
     }
@@ -241,12 +241,12 @@
    "images": {
     "I1": {
      "remplacer": {
-      "source": "sources/os_0023cd6f.jpg",
+      "source": "sources/os_eef60cec.jpg",
       "boite": [
        0,
        0,
-       800,
-       800
+       2368,
+       1760
       ]
      }
     }
@@ -260,7 +260,7 @@
       "payoff"
      ],
      "fr": "",
-     "texte": "o [[kopuk düğmeyi]] sonunda kendin dik"
+     "texte": "o kotun [[paçasını]] sonunda kendin kısalt"
     },
     "T2": {
      "en": [
@@ -270,7 +270,7 @@
       "genuinely interests you"
      ],
      "fr": "",
-     "texte": "bir iğne, bir makara iplik ve haftalardır sandalyede bekleyen o gömlek"
+     "texte": "bir dikiş makinesi, bir makara iplik ve haftalardır sandalyede bekleyen o kot"
     },
     "T3": {
      "en": [
@@ -278,7 +278,7 @@
       "make money"
      ],
      "fr": "",
-     "texte": "[[iğne tutan el kaydırmaz]]"
+     "texte": "[[pedal var, ekran yok]]"
     },
     "T4": {
      "en": [
@@ -287,25 +287,25 @@
       "something"
      ],
      "fr": "",
-     "texte": "iğneye ipliği geçir, ucunu düğümle, deliklerden birkaç kez geçir ve arkada sağlam bir düğüm at"
+     "texte": "paçayı iki kez kıvır, toplu iğneyle tuttur, kumaşı iki elinle yönlendirerek düz dik ve ütüle"
     },
     "T5": {
      "en": [
       "also, it is just fun to be knowledgable!!"
      ],
      "fr": "",
-     "texte": "üstelik [[gömleğin yeniden giyilir!!]]"
+     "texte": "üstelik [[kot tam boyunda!!]]"
     }
    },
    "images": {
     "I1": {
      "remplacer": {
-      "source": "sources/os_0023cd6f.jpg",
+      "source": "sources/os_1554cc4c.jpg",
       "boite": [
+       700,
        0,
-       0,
-       800,
-       800
+       1500,
+       1760
       ]
      }
     }

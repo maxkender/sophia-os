@@ -1,0 +1,60 @@
+{
+  "source_id": "bsg-o390",
+  "type_bleo": "full_test",
+  "titre": "les livres d'art à feuilleter quand on ne sait rien sur l'art #art #livres #pourtoi",
+  "musique_titre": "effycore",
+  "musique_url": "https://www.tiktok.com/music/effycore-7668805365308114961",
+  "inspirations": [],
+  "notes": "full test. Accroche jamais faite chez nous, sans thème gagnant connu du label. cta C. Livres classiques de vulgarisation (L'Histoire de l'art de Gombrich, Ways of Seeing de John Berger), sans date. Angle : les références qui font enfin tilt. Routine du 1/12 sur BLEO (par_jour 18 ; angle de placement du label lu avec node ../angle.mjs et appliqué à la slide Sophia ; toute la banque d'images, slide Sophia jamais sur une personne reconnaissable ni sur une appli concurrente ; son en rotation ; validation automatique à 1 h, donc aperçus relus avant dépôt). Jauge : 5 full tests et 13 déclinaisons ; seules les lignes 1 et 2 de la boîte se déclinent (une par thème et par jour), donc 2 déclinaisons et 16 full tests. Lignes sautées : 3, 11, 14 à 16 (« backed by science »), 4 et 6 (accroches de plus de 120 caractères), 5 (accroche exigée bancale), 7 (« tinas ai »), 8 (« neurosciences »), 9 (« je notes »), 10 (« ge things »), 12 (« enterimarnt »), 13 (« other then »).",
+  "slides": [
+    {
+      "position": 1,
+      "media_id": "1800cb51",
+      "texte_overlay": "les livres d'art à feuilleter\nquand on ne sait rien sur l'art",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    },
+    {
+      "position": 2,
+      "media_id": "8638502c",
+      "texte_overlay": "si tu ne testes qu'un truc de cette liste :\napprendre un truc sur le monde chaque matin, pendant 7 jours.\ntu me diras.",
+      "texte_sophia": "si tu ne testes qu'un truc de cette liste :\nl'appli Sophia chaque matin, pendant 7 jours.\ntu me diras.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    },
+    {
+      "position": 3,
+      "media_id": "c52daa11",
+      "texte_overlay": "1. histoire de l'art, de gombrich\n\nécrit pour les jeunes,\naimé par tout le monde.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    },
+    {
+      "position": 4,
+      "media_id": "47f2555c",
+      "texte_overlay": "2. voir le voir, de john berger\n\ncomment on regarde une image.\nça change tout.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    },
+    {
+      "position": 5,
+      "media_id": "c057304e",
+      "texte_overlay": "3. un catalogue d'exposition\n\nacheté d'occasion.\nles plus belles images, pour rien.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    },
+    {
+      "position": 6,
+      "media_id": "5dda34ed",
+      "texte_overlay": "4. les carnets d'un peintre\n\nles lettres de van gogh à son frère.\nl'art de l'intérieur.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    },
+    {
+      "position": 7,
+      "media_id": "a8a4bd24",
+      "texte_overlay": "5. un livre de tableaux expliqués\n\nun tableau, une page.\non s'y plonge le soir.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    },
+    {
+      "position": 8,
+      "media_id": "5055a1e5",
+      "texte_overlay": "tu en as lu un ?",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    }
+  ]
+}

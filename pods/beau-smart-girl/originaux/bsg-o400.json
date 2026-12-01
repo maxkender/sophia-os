@@ -1,0 +1,54 @@
+{
+  "source_id": "bsg-o400",
+  "type_bleo": "full_test",
+  "titre": "les habitudes d'une fille qui sait toujours quoi dire en entretien #entretien #carriere #pourtoi",
+  "musique_titre": "Probe",
+  "musique_url": "https://www.tiktok.com/music/probe-7277602986661283842",
+  "inspirations": [],
+  "notes": "full test. Accroche jamais faite chez nous, sans thème gagnant connu du label. cta A. Conseils généraux, aucun fait daté. Angle : la culture comme avantage dans les parcours ambitieux. Routine du 1/12 sur BLEO (par_jour 18 ; angle de placement du label lu avec node ../angle.mjs et appliqué à la slide Sophia ; toute la banque d'images, slide Sophia jamais sur une personne reconnaissable ni sur une appli concurrente ; son en rotation ; validation automatique à 1 h, donc aperçus relus avant dépôt). Jauge : 5 full tests et 13 déclinaisons ; seules les lignes 1 et 2 de la boîte se déclinent (une par thème et par jour), donc 2 déclinaisons et 16 full tests. Lignes sautées : 3, 11, 14 à 16 (« backed by science »), 4 et 6 (accroches de plus de 120 caractères), 5 (accroche exigée bancale), 7 (« tinas ai »), 8 (« neurosciences »), 9 (« je notes »), 10 (« ge things »), 12 (« enterimarnt »), 13 (« other then »).",
+  "slides": [
+    {
+      "position": 1,
+      "media_id": "f233a646",
+      "texte_overlay": "les habitudes d'une fille\nqui sait toujours quoi dire en entretien",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    },
+    {
+      "position": 2,
+      "media_id": "f1c40f34",
+      "texte_overlay": "1. elle lit sur l'entreprise\n\nson histoire, ses projets,\nses fondateurs.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    },
+    {
+      "position": 3,
+      "media_id": "a61716e7",
+      "texte_overlay": "2. elle prépare trois histoires\n\nune réussite, un échec,\nune leçon.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    },
+    {
+      "position": 4,
+      "media_id": "651dc90d",
+      "texte_overlay": "3. elle pose une vraie question\n\n« qu'est-ce qui vous plaît ici ? »",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    },
+    {
+      "position": 5,
+      "media_id": "3e3363cf",
+      "texte_overlay": "4. elle suit l'actualité de son domaine\n\nun article par jour suffit.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    },
+    {
+      "position": 6,
+      "media_id": "badeaa29",
+      "texte_overlay": "5. elle a une culture qui dépasse son cv\n\navant, je ne savais pas parler d'autre chose que de mes notes.\nmaintenant, j'apprends un truc sur le monde chaque matin. et je trouve toujours un sujet commun.",
+      "texte_sophia": "5. elle a une culture qui dépasse son cv\n\navant, je ne savais pas parler d'autre chose que de mes notes.\nmaintenant, j'ouvre l'appli Sophia chaque matin. et je trouve toujours un sujet commun.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    },
+    {
+      "position": 7,
+      "media_id": "d2454eac",
+      "texte_overlay": "tu as un entretien bientôt ?",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    }
+  ]
+}

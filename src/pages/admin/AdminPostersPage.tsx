@@ -1490,6 +1490,20 @@ export function AdminPostersPage() {
     Boolean(rechercheNormalisee) &&
     [nomAffiche(r), r.email].some((v) => v && sansAccents(v).includes(rechercheNormalisee));
 
+  // 1/12 (Max) : les compteurs des filtres (pays, cohorte, RUUL) comptent les posteurs que la liste montre :
+  // actifs, hors Archive. Avant, « Mon 30 Nov (702) » comptait aussi 473 posteurs désactivés.
+  const posteursEnPlace = repartirArchive((posters.data ?? []).filter((p) => p.role === "poster"), comptes.data).actifs;
+  const nbParPays = new Map<string, number>();
+  let nbSansPays = 0;
+  for (const p of posteursEnPlace) {
+    const siens = comptesParPoster.get(p.id) ?? [];
+    for (const code of new Set(siens.map((c) => c.pays).filter((x): x is string => Boolean(x)))) {
+      nbParPays.set(code, (nbParPays.get(code) ?? 0) + 1);
+    }
+    if (siens.some((c) => !c.pays)) nbSansPays += 1;
+  }
+  const nbRuulEnPlace = zonesCohorteRuul ? posteursEnPlace.filter((p) => zonesCohorteRuul.has(p.id)).length : 0;
+
   const barreFiltres = (
     <div className="grid gap-3 rounded-lg border bg-muted/20 p-3 sm:grid-cols-2 lg:grid-cols-6">
       <div className="space-y-1 sm:col-span-2 lg:col-span-6">
@@ -1603,12 +1617,12 @@ export function AdminPostersPage() {
           {paysOptions.map((p) => (
             <option key={p.code} value={p.code}>
               {drapeauPays(p.code)} {p.nom}
-              {p.n > 0 ? ` (${p.n})` : ""}
+              {(nbParPays.get(p.code) ?? 0) > 0 ? ` (${nbParPays.get(p.code)})` : ""}
             </option>
           ))}
-          {comptesSansPays > 0 && (
+          {(comptesSansPays > 0 || nbSansPays > 0) && (
             <option value={CLE_SANS_PAYS}>
-              {t("posters.paysARenseigner")} ({comptesSansPays})
+              {t("posters.paysARenseigner")} ({nbSansPays})
             </option>
           )}
         </select>
@@ -1648,7 +1662,7 @@ export function AdminPostersPage() {
           onChange={(e) => majParam("cohorte", e.target.value)}
         >
           <option value="">{t("posters.cohorteToutes")}</option>
-          {optionsCohortes((posters.data ?? []).filter((p) => p.role === "poster").map((p) => cohorteDe(p.id))).map(
+          {optionsCohortes(posteursEnPlace.map((p) => cohorteDe(p.id))).map(
             (o) => (
               <option key={o.cle} value={o.cle}>
                 {o.cle === COHORTE_PAS_DEMARRE
@@ -1683,7 +1697,7 @@ export function AdminPostersPage() {
           checked={filtreRuul}
           onChange={(e) => setFiltreRuul(e.target.checked)}
         />
-        {t("posters.filtreRuul", { n: zonesCohorteRuul?.size ?? 0 })}
+        {t("posters.filtreRuul", { n: nbRuulEnPlace })}
       </label>
       <label className="flex items-center gap-2 text-sm sm:col-span-2 lg:col-span-6">
         <input

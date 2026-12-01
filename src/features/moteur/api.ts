@@ -1970,16 +1970,18 @@ export async function lireCohorteAccueil(): Promise<ContexteAccueil> {
  * (null s'il n'est pas connu). Lecture admin (RLS de `hub_posteurs`).
  */
 export async function lireZonesCohorteRuul(): Promise<Map<string, string | null>> {
-  const { data, error } = await supabase
-    .from("hub_posteurs")
-    .select("profile_id, hm_zone_id")
-    .eq("statut", "cree");
-  if (error) {
-    console.warn(`[posters] cohorte Ruul non lue : ${error.message}`);
+  // 1/12 : par pages (plus de 1 000 fiches du site à venir).
+  let data: { profile_id: string | null; hm_zone_id: string | null }[];
+  try {
+    data = await toutesLesLignes((de, a) =>
+      supabase.from("hub_posteurs").select("profile_id, hm_zone_id").eq("statut", "cree").order("hub_id").range(de, a),
+    );
+  } catch (e) {
+    console.warn(`[posters] cohorte Ruul non lue : ${e instanceof Error ? e.message : String(e)}`);
     return new Map();
   }
   return new Map(
-    ((data ?? []) as { profile_id: string | null; hm_zone_id: string | null }[])
+    data
       .filter((r) => r.profile_id)
       .map((r) => [r.profile_id as string, r.hm_zone_id]),
   );
@@ -8246,7 +8248,9 @@ export async function aDejaPublie(): Promise<boolean> {
  * des labels de tous les comptes.
  */
 export async function comptesDuLabel(labelId: string): Promise<Set<string>> {
-  const { data, error } = await supabase.from("compte_labels").select("compte_id").eq("label_id", labelId);
-  if (error) throw error;
-  return new Set((data ?? []).map((r) => (r as { compte_id: string }).compte_id));
+  // 1/12 : par pages (un label peut porter plus de 1 000 comptes).
+  const data = await toutesLesLignes<{ compte_id: string }>((de, a) =>
+    supabase.from("compte_labels").select("compte_id").eq("label_id", labelId).order("compte_id").range(de, a),
+  );
+  return new Set(data.map((r) => r.compte_id));
 }

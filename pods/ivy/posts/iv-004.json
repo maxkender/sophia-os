@@ -29,7 +29,7 @@
   "titre": "Ghibli-style nostalgic waltz",
   "url": "https://www.tiktok.com/music/Ghibli-style-nostalgic-waltz-6817306569852585985"
  },
- "notes": "Preuve : son post « 3 Hobbies que puedes aprender si estás aburrida » (439,9 k vues, 24,2 k enregistrements, 25/8), même musique, thème « amarillo ». Hobbies à nous (calligraphie, lire un tableau, broderie), jamais les siens. Artura au point 2 (« Una obra al día en Artura »), logo au rendu. Fait : La Madeleine pénitente de Georges de La Tour (Met 436839, vers 1640) montre Marie-Madeleine la main sur un crâne, devant une bougie et un miroir ; crâne et bougie sont des symboles de vanité (la mort, le temps qui passe) selon la notice du Met (metmuseum.org/art/collection/search/436839). Objets du Met détourés sans IA. 7 langues traduites à la main (1/12).",
+ "notes": "Preuve : son post « 3 Hobbies que puedes aprender si estás aburrida » (439,9 k vues, 24,2 k enregistrements, 25/8), même musique, thème « amarillo ». Hobbies à nous (calligraphie, lire un tableau, broderie), jamais les siens. Artura au point 2 (« Una obra al día en Artura »), logo au rendu. Fait : La Madeleine pénitente de Georges de La Tour (Met 436839, vers 1640) montre Marie-Madeleine la main sur un crâne, devant une bougie et un miroir ; crâne et bougie sont des symboles de vanité (la mort, le temps qui passe) selon la notice du Met (metmuseum.org/art/collection/search/436839). Objets du Met détourés sans IA (boîte à couture vers 1840, ciseaux 1738, plumier et encrier XIXe ; éventail, buste et manuscrit repris d’iv-002). 7 langues traduites à la main (1/12).",
  "oeuvres": {
   "images/objets/encrier-plumier.png": {
    "musee": "The Met",
@@ -54,12 +54,58 @@
    "artiste": "Pedro Diaz",
    "date": "1738 (?)",
    "url": "https://www.metmuseum.org/art/collection/search/188525"
+  },
+  "images/objets/eventail.png": {
+   "musee": "The Met",
+   "id": "209504",
+   "titre": "Folding fan",
+   "artiste": "",
+   "date": "ca. 1774–93",
+   "url": "https://www.metmuseum.org/art/collection/search/209504"
+  },
+  "images/objets/buste-femme.png": {
+   "musee": "The Met",
+   "id": "250701",
+   "titre": "Marble bust of a woman",
+   "artiste": "",
+   "date": "mid–3rd century CE",
+   "url": "https://www.metmuseum.org/art/collection/search/250701"
+  },
+  "images/objets/manuscrit.png": {
+   "musee": "The Met",
+   "id": "469041",
+   "titre": "Manuscript Leaf",
+   "artiste": "",
+   "date": "14th century",
+   "url": "https://www.metmuseum.org/art/collection/search/469041"
+  },
+  "images/objets/boite-couture.png": {
+   "musee": "The Met",
+   "id": "7404",
+   "titre": "Sewing Box",
+   "artiste": "",
+   "date": "ca. 1840",
+   "url": "https://www.metmuseum.org/art/collection/search/7404"
   }
  },
  "slides": [
   {
    "type": "couverture",
-   "images": [],
+   "images": [
+    {
+     "image": "images/objets/eventail.png",
+     "x": -40,
+     "y": -40,
+     "l": 400,
+     "rot": -14
+    },
+    {
+     "image": "images/objets/buste-femme.png",
+     "x": 790,
+     "y": 1010,
+     "l": 260
+    }
+   ],
    "deco": [
     {
      "type": "etoiles",
@@ -139,10 +185,17 @@
    "type": "idee",
    "images": [
     {
+     "image": "images/objets/manuscrit.png",
+     "x": 770,
+     "y": 330,
+     "l": 280,
+     "rot": 6
+    },
+    {
      "image": "images/objets/encrier-plumier.png",
-     "x": 690,
-     "y": 760,
-     "l": 520,
+     "x": 800,
+     "y": 680,
+     "l": 440,
      "rot": -72
     }
    ],
@@ -234,8 +287,8 @@
     "liste": [
      "Die Feder richtig halten",
      "Dünne und dicke Striche",
-     "Das Schreibschrift-Alphabet",
-     "Deine eigene Unterschrift"
+     "Die Schreibschrift",
+     "Deine Unterschrift"
     ]
    },
    "largeur": {
@@ -353,11 +406,18 @@
    "type": "idee",
    "images": [
     {
+     "image": "images/objets/boite-couture.png",
+     "x": 740,
+     "y": 420,
+     "l": 330,
+     "rot": 4
+    },
+    {
      "image": "images/objets/ciseaux-acier.png",
-     "x": 700,
-     "y": 760,
-     "l": 520,
-     "rot": -65
+     "x": 800,
+     "y": 680,
+     "l": 440,
+     "rot": -62
     }
    ],
    "deco": [

@@ -15,6 +15,6 @@ sept) et les commandes (`npm run boite | veille | source | zones | photos |
 rendu | livrer | etat` dans `pods/yesmethod/` ; la routine du matin suit
 `pods/ROUTINE.md` §5). `pods/yesmethod/ANALYSE.md` analyse le compte,
 `pods/yesmethod/sources/manifeste.json` donne ses posts (la preuve), et
-`pods/yesmethod/posts/ym-001.json` est le premier remake complet. Tout passe
+`pods/yesmethod/posts/ym-002.json` est le premier remake complet. Tout passe
 par la file de validation (Pilotage → Pods) : tu proposes, l'humain valide,
 ou la livraison est validée toute seule 1 h après son dépôt.

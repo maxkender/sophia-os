@@ -38,10 +38,12 @@ abonnés. Deux périodes :
 
 ## L'angle de Calyra
 
-Sa dernière slide devient la slide Calyra : la vraie capture de l'appli
-(l'accueil, la carte calories et macros, libellés traduits), inclinée comme
-ses téléphones, et « j'utilise l'appli Calyra : une photo de mon plat
-suffit ! » : c'est exactement ce que fait Calyra.
+Depuis le 01/12 au soir (mode texte, demande d'Adrien), **c'est l'OS qui
+place Calyra** dans chaque langue, comme pour les labels d'import : le podz
+ne fait plus de slide d'appli et son texte ne cite aucune appli. Ses idées de
+snacks sains, avec leurs aliments nommés, amènent naturellement « savoir ce
+qu'il y a dans son assiette ». (Avant, lo-001 refaisait sa slide Ora en slide
+Calyra, texte gravé.)
 
 ## @thatgirlvaultco (2e compte, ajouté le 01/12)
 
@@ -65,12 +67,14 @@ abonnés, en anglais ; « tips • inspo • lifestyle ».
   y = 960), une envie en haut (« burger »), son alternative saine en bas
   (« homemade burger bowl »), chacune avec son texte de TikTok : TikTok Sans
   SemiBold serré (−0,035), 57 à 76 px, blanc, centré, une ombre légère.
-- Aucune slide d'appli, aucune conclusion : chez nous, une page Calyra ajoutée
-  à la fin (une photo de la banque, la vraie capture de l'appli, son texte de
-  TikTok en haut et en bas).
+- Aucune slide d'appli, aucune conclusion.
+- En mode texte (lo-003) : ses textes effacés (retouche par exemples, sans
+  IA), un seul texte anglais par slide, l'envie et l'alternative sur deux
+  lignes (« burger\nhomemade burger bowl ») ; la photo du milieu de sa
+  couverture (son texte sur un bras, des cheveux et un haut blanc, qu'on ne
+  sait pas rendre propre sans IA) remplacée par la banque sur l'image propre.
 
 ### L'angle de Calyra
 
-Ses alternatives saines disent déjà « mange mieux sans te priver » : la page
-ajoutée continue la liste, « bonus: track your macros too! » et « i use the
-Calyra app: one photo of my plate is enough! », sans promesse.
+Ses alternatives saines disent déjà « mange mieux sans te priver ». L'OS y
+place Calyra lui-même (mode texte, 01/12) ; le podz n'ajoute plus de page.

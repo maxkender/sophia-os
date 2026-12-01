@@ -3,6 +3,7 @@ import { useTranslation } from "react-i18next";
 import { Play } from "lucide-react";
 
 import { Button } from "@/components/ui/button";
+import { ErreurChargement } from "@/components/ui/etats";
 import { useAuth } from "@/features/auth/AuthContext";
 import { lancerPaieAuto, lireEtatPaieAuto, lireReglagesPaiementApi } from "@/features/paie/api-upwork/api";
 import { cn } from "@/lib/utils";
@@ -54,7 +55,7 @@ export function PaieAuto({ semaine }: { semaine: string }) {
           </p>
         )}
         {lancer.data?.ignore && <p className="text-muted-foreground">{lancer.data.ignore}</p>}
-        {lancer.error && <p className="text-destructive">{(lancer.error as Error).message}</p>}
+        <ErreurChargement erreur={lancer.error} />
       </div>
       {peutLancer && (
         <Button

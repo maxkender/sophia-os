@@ -1,0 +1,532 @@
+{
+ "id": "th-004",
+ "type_bleo": "full_test",
+ "source": {
+  "url": "https://www.tiktok.com/@thinkuke/photo/7698401560526589197",
+  "vues": 292700,
+  "publie_le": "2026-10-19",
+  "accroche": "7 niche habits of superintelligent people (variante : 6 habitudes)"
+ },
+ "titre": {
+  "en": "6 niche habits of superintelligent people",
+  "sr": "6 neobičnih navika superinteligentnih ljudi",
+  "hu": "a szuperintelligens emberek 6 különös szokása",
+  "it": "6 abitudini di nicchia delle persone superintelligenti",
+  "ro": "6 obiceiuri de nișă ale oamenilor superinteligenți",
+  "de": "6 ungewöhnliche Gewohnheiten superintelligenter Menschen",
+  "tr": "süper zeki insanların 6 niş alışkanlığı",
+  "lv": "6 nišas ieradumi superinteliģentiem cilvēkiem",
+  "pt-BR": "6 hábitos de nicho de pessoas superinteligentes",
+  "sk": "6 netypických zvykov superinteligentných ľudí",
+  "cs": "6 netypických zvyků superinteligentních lidí",
+  "hr": "6 neobičnih navika superinteligentnih ljudi",
+  "lt": "6 neįprasti superprotingų žmonių įpročiai",
+  "pl": "6 niszowych nawyków superinteligentnych ludzi"
+ },
+ "legendes": {
+  "en": "#personaldevelopment #brainreset #superintelligence #habits #selfimprovement",
+  "sr": "#licnirazvoj #navike #samorazvoj #ucenje #hobi",
+  "hu": "#önfejlesztés #szokások #személyiségfejlesztés #tanulás #hobbi",
+  "it": "#crescitapersonale #abitudini #miglioramentopersonale #imparare #hobby",
+  "ro": "#dezvoltarepersonala #obiceiuri #autodezvoltare #invatare #hobby",
+  "de": "#persönlichkeitsentwicklung #gewohnheiten #selbstverbesserung #lernen #hobbies",
+  "tr": "#kişiselgelişim #alışkanlıklar #kendinigeliştir #öğrenme #hobi",
+  "lv": "#pašattīstība #ieradumi #personībasizaugsme #mācīšanās #hobiji",
+  "pt-BR": "#desenvolvimentopessoal #habitos #autoconhecimento #aprendizado #hobbies",
+  "sk": "#osobnyrozvoj #zvyky #sebazdokonalovanie #ucenie #hobby",
+  "cs": "#osobnirozvoj #zvyky #seberozvoj #uceni #konicky",
+  "hr": "#osobnirazvoj #navike #samorazvoj #ucenje #hobi",
+  "lt": "#asmeninistobulejimas #iprociai #saviugda #mokymasis #hobis",
+  "pl": "#rozwojosobisty #nawyki #samorozwoj #nauka #hobby"
+ },
+ "musique": {
+  "titre": "original sound",
+  "url": "https://www.tiktok.com/music/original-sound-7338361942392048385"
+ },
+ "notes": "Full test (boîte vide, 30/11) dans sa famille prouvée « N niche habits of superintelligent people » (292,7 k le 19/10, 50,5 k le 16/10) ; habitudes à nous. Sources : pre-mortem, Gary Klein, « Performing a Project Premortem », Harvard Business Review, septembre 2007 ; Benjamin Franklin réécrivait de mémoire des essais du Spectator puis les comparait à l'original (Autobiographie, 1791) ; Manet a copié « La Barque de Dante » de Delacroix au Louvre vers 1859 (sa copie est au Met, 436949) ; « une partie de l'attention reste derrière » : le résidu attentionnel, Sophie Leroy, Organizational Behavior and Human Decision Processes, 2009 ; deviner avant d'apprendre aide à retenir : Kornell, Hays et Bjork, Journal of Experimental Psychology: LMC, 2009. Artura en dernière habitude (« reading a painting »). 14 langues traduites à la main (30/11).",
+ "oeuvres": {
+  "images/oeuvres/lavoisier.jpg": {
+   "musee": "The Met",
+   "id": "436106",
+   "titre": "Antoine Laurent Lavoisier (1743–1794) and Marie Anne Lavoisier (Marie Anne Pierrette Paulze, 1758–1836)",
+   "artiste": "Jacques Louis David",
+   "date": "1788",
+   "url": "https://www.metmuseum.org/art/collection/search/436106"
+  },
+  "images/oeuvres/piazza-san-marco.jpg": {
+   "musee": "The Met",
+   "id": "435839",
+   "titre": "Piazza San Marco",
+   "artiste": "Canaletto (Giovanni Antonio Canal)",
+   "date": "late 1720s",
+   "url": "https://www.metmuseum.org/art/collection/search/435839"
+  },
+  "images/oeuvres/charlotte-du-val-dognes.jpg": {
+   "musee": "The Met",
+   "id": "437903",
+   "titre": "Marie Joséphine Charlotte du Val d'Ognes (1786–1868)",
+   "artiste": "Marie Denise Villers",
+   "date": "1801",
+   "url": "https://www.metmuseum.org/art/collection/search/437903"
+  },
+  "images/oeuvres/joueurs-cartes-cezanne.jpg": {
+   "musee": "The Met",
+   "id": "435868",
+   "titre": "The Card Players",
+   "artiste": "Paul Cézanne",
+   "date": "1890–92",
+   "url": "https://www.metmuseum.org/art/collection/search/435868"
+  },
+  "images/oeuvres/eplucheuse-pommes.jpg": {
+   "musee": "The Met",
+   "id": "436934",
+   "titre": "Young Woman Peeling Apples",
+   "artiste": "Nicolaes Maes",
+   "date": "ca. 1655",
+   "url": "https://www.metmuseum.org/art/collection/search/436934"
+  },
+  "images/oeuvres/sainte-victoire-viaduc.jpg": {
+   "musee": "The Met",
+   "id": "435877",
+   "titre": "Mont Sainte-Victoire and the Viaduct of the Arc River Valley",
+   "artiste": "Paul Cézanne",
+   "date": "1882–85",
+   "url": "https://www.metmuseum.org/art/collection/search/435877"
+  },
+  "images/oeuvres/etude-jeune-femme.jpg": {
+   "musee": "The Met",
+   "id": "437879",
+   "titre": "Study of a Young Woman",
+   "artiste": "Johannes Vermeer",
+   "date": "ca. 1665–67",
+   "url": "https://www.metmuseum.org/art/collection/search/437879"
+  }
+ },
+ "slides": [
+  {
+   "type": "couverture",
+   "image": "images/oeuvres/lavoisier.jpg",
+   "en": {
+    "titre": "6 niche habits of\nsuperintelligent people",
+    "legende": "(copy them)"
+   },
+   "sr": {
+    "titre": "6 neobičnih navika\nsuperinteligentnih ljudi",
+    "legende": "(kopiraj ih)"
+   },
+   "hu": {
+    "titre": "a szuperintelligens emberek\n6 különös szokása",
+    "legende": "(másold le őket)"
+   },
+   "it": {
+    "titre": "6 abitudini di nicchia\ndelle persone superintelligenti",
+    "legende": "(copiale)"
+   },
+   "ro": {
+    "titre": "6 obiceiuri de nișă\nale oamenilor superinteligenți",
+    "legende": "(copiază-le)"
+   },
+   "de": {
+    "titre": "6 ungewöhnliche Gewohnheiten\nsuperintelligenter Menschen",
+    "legende": "(kopier sie)"
+   },
+   "tr": {
+    "titre": "süper zeki insanların\n6 niş alışkanlığı",
+    "legende": "(kopyala)"
+   },
+   "lv": {
+    "titre": "6 nišas ieradumi\nsuperinteliģentiem cilvēkiem",
+    "legende": "(nokopē tos)"
+   },
+   "pt-BR": {
+    "titre": "6 hábitos de nicho\nde pessoas superinteligentes",
+    "legende": "(copie)"
+   },
+   "sk": {
+    "titre": "6 netypických zvykov\nsuperinteligentných ľudí",
+    "legende": "(skopíruj ich)"
+   },
+   "cs": {
+    "titre": "6 netypických zvyků\nsuperinteligentních lidí",
+    "legende": "(zkopíruj je)"
+   },
+   "hr": {
+    "titre": "6 neobičnih navika\nsuperinteligentnih ljudi",
+    "legende": "(kopiraj ih)"
+   },
+   "lt": {
+    "titre": "6 neįprasti superprotingų\nžmonių įpročiai",
+    "legende": "(nusikopijuok)"
+   },
+   "pl": {
+    "titre": "6 niszowych nawyków\nsuperinteligentnych ludzi",
+    "legende": "(skopiuj je)"
+   }
+  },
+  {
+   "type": "habitude",
+   "image": "images/oeuvres/piazza-san-marco.jpg",
+   "mise": "large",
+   "en": {
+    "titre": "estimating before googling",
+    "texte": "before looking anything up, they guess. how many windows on this square? how far is that town? a wrong guess followed by the real answer sticks far better than the answer alone."
+   },
+   "sr": {
+    "titre": "procena pre guglanja",
+    "texte": "pre nego što bilo šta potraže, pogađaju. koliko prozora ima na ovom trgu? koliko je daleko onaj grad? pogrešna procena pa pravi odgovor pamti se mnogo bolje od samog odgovora."
+   },
+   "hu": {
+    "titre": "becslés guglizás előtt",
+    "texte": "mielőtt bármit kikeresnének, tippelnek. hány ablak van ezen a téren? milyen messze van az a város? egy rossz tipp, utána a valódi válasz sokkal jobban megmarad, mint maga a válasz."
+   },
+   "it": {
+    "titre": "stimare prima di googlare",
+    "texte": "prima di cercare qualcosa, provano a indovinare. quante finestre ci sono in questa piazza? quanto dista quella città? una stima sbagliata seguita dalla risposta vera resta in testa molto più della sola risposta."
+   },
+   "ro": {
+    "titre": "estimează înainte să caute",
+    "texte": "înainte să caute ceva, ghicesc. câte ferestre are piața asta? cât de departe e orașul acela? o estimare greșită urmată de răspunsul corect se ține minte mult mai bine decât răspunsul singur."
+   },
+   "de": {
+    "titre": "schätzen vor dem Googeln",
+    "texte": "bevor sie etwas nachschlagen, schätzen sie. wie viele Fenster hat dieser Platz? wie weit ist die Stadt dort entfernt? eine falsche Schätzung plus die echte Antwort bleibt viel besser hängen als die Antwort allein."
+   },
+   "tr": {
+    "titre": "google'dan önce tahmin",
+    "texte": "bir şeye bakmadan önce tahmin ederler. bu meydanda kaç pencere var? o kasaba ne kadar uzakta? yanlış bir tahminin ardından gelen doğru cevap, tek başına cevaptan çok daha iyi akılda kalır."
+   },
+   "lv": {
+    "titre": "minēt pirms googlēšanas",
+    "texte": "pirms kaut ko meklēt, viņi min. cik logu ir šajā laukumā? cik tālu ir tā pilsēta? nepareizs minējums, pēc kura nāk īstā atbilde, paliek atmiņā daudz labāk nekā tikai atbilde."
+   },
+   "pt-BR": {
+    "titre": "estimar antes de googlar",
+    "texte": "antes de pesquisar qualquer coisa, eles chutam. quantas janelas tem essa praça? qual a distância até aquela cidade? um chute errado seguido da resposta certa fica na cabeça muito mais do que só a resposta."
+   },
+   "sk": {
+    "titre": "odhad pred googlením",
+    "texte": "skôr než si niečo vyhľadajú, tipujú. koľko okien má toto námestie? ako ďaleko je to mesto? zlý odhad a potom správna odpoveď sa zapamätá oveľa lepšie než samotná odpoveď."
+   },
+   "cs": {
+    "titre": "odhad před googlením",
+    "texte": "než si něco vyhledají, tipují. kolik oken má tohle náměstí? jak daleko je to město? špatný odhad a pak správná odpověď se zapamatuje mnohem líp než samotná odpověď."
+   },
+   "hr": {
+    "titre": "procjena prije guglanja",
+    "texte": "prije nego što išta potraže, pogađaju. koliko prozora ima na ovom trgu? koliko je daleko onaj grad? kriva procjena pa pravi odgovor pamti se puno bolje od samog odgovora."
+   },
+   "lt": {
+    "titre": "spėti prieš googlinant",
+    "texte": "prieš ką nors ieškodami, jie spėja. kiek langų yra šioje aikštėje? kiek toli tas miestas? klaidingas spėjimas, o po jo tikras atsakymas įsimena daug geriau nei vien atsakymas."
+   },
+   "pl": {
+    "titre": "zgadywanie przed googlowaniem",
+    "texte": "zanim cokolwiek sprawdzą, zgadują. ile okien ma ten plac? jak daleko jest tamto miasto? błędny strzał, a potem prawdziwa odpowiedź zapada w pamięć dużo lepiej niż sama odpowiedź."
+   }
+  },
+  {
+   "type": "habitude",
+   "image": "images/oeuvres/charlotte-du-val-dognes.jpg",
+   "mise": "colonne",
+   "en": {
+    "titre": "copying the masters",
+    "texte": "they copy great sentences by hand to see how they're built. benjamin franklin rewrote essays from memory, then compared them to the originals. manet copied delacroix."
+   },
+   "sr": {
+    "titre": "kopiranje majstora",
+    "texte": "prepisuju velike rečenice rukom da vide kako su sklopljene. bendžamin frenklin je pisao eseje iz sećanja, pa ih poredio sa originalima. mane je kopirao delakroa."
+   },
+   "hu": {
+    "titre": "a mesterek másolása",
+    "texte": "kézzel másolnak le nagy mondatokat, hogy lássák, hogyan épülnek fel. benjamin franklin emlékezetből írta újra az esszéket, aztán összevetette őket az eredetivel. manet delacroix-t másolta."
+   },
+   "it": {
+    "titre": "copiare i maestri",
+    "texte": "copiano a mano le grandi frasi per capire come sono costruite. benjamin franklin riscriveva saggi a memoria e poi li confrontava con gli originali. manet copiava delacroix."
+   },
+   "ro": {
+    "titre": "copiatul maeștrilor",
+    "texte": "copiază de mână frazele mari ca să vadă cum sunt construite. benjamin franklin rescria eseuri din memorie, apoi le compara cu originalele. manet l-a copiat pe delacroix."
+   },
+   "de": {
+    "titre": "die Meister kopieren",
+    "texte": "sie schreiben große Sätze von Hand ab, um zu sehen, wie sie gebaut sind. Benjamin Franklin schrieb Essays aus dem Gedächtnis neu und verglich sie mit dem Original. Manet kopierte Delacroix."
+   },
+   "tr": {
+    "titre": "ustaları kopyalamak",
+    "texte": "büyük cümleleri nasıl kurulduklarını görmek için elle kopyalarlar. benjamin franklin denemeleri ezberden yeniden yazıp orijinalleriyle karşılaştırırdı. manet de delacroix'yı kopyaladı."
+   },
+   "lv": {
+    "titre": "meistaru kopēšana",
+    "texte": "viņi ar roku pārraksta izcilus teikumus, lai redzētu, kā tie uzbūvēti. bendžamins franklins pārrakstīja esejas no atmiņas un salīdzināja tās ar oriģināliem. manē kopēja delakruā."
+   },
+   "pt-BR": {
+    "titre": "copiar os mestres",
+    "texte": "eles copiam grandes frases à mão para ver como são construídas. benjamin franklin reescrevia ensaios de memória e depois comparava com os originais. manet copiou delacroix."
+   },
+   "sk": {
+    "titre": "kopírovanie majstrov",
+    "texte": "ručne si odpisujú skvelé vety, aby videli, ako sú postavené. benjamin franklin prepisoval eseje spamäti a porovnával ich s originálmi. manet kopíroval delacroixa."
+   },
+   "cs": {
+    "titre": "kopírování mistrů",
+    "texte": "ručně si opisují skvělé věty, aby viděli, jak jsou postavené. benjamin franklin přepisoval eseje zpaměti a porovnával je s originály. manet kopíroval delacroixe."
+   },
+   "hr": {
+    "titre": "kopiranje majstora",
+    "texte": "prepisuju velike rečenice rukom da vide kako su složene. benjamin franklin pisao je eseje iz sjećanja, pa ih uspoređivao s originalima. manet je kopirao delacroixa."
+   },
+   "lt": {
+    "titre": "meistrų kopijavimas",
+    "texte": "jie ranka perrašo puikius sakinius, kad pamatytų, kaip jie sudėti. benjaminas franklinas iš atminties perrašydavo esė ir lygindavo jas su originalais. manet kopijavo delacroix."
+   },
+   "pl": {
+    "titre": "kopiowanie mistrzów",
+    "texte": "przepisują ręcznie świetne zdania, żeby zobaczyć, jak są zbudowane. benjamin franklin pisał eseje z pamięci, a potem porównywał je z oryginałami. manet kopiował delacroix."
+   }
+  },
+  {
+   "type": "habitude",
+   "image": "images/oeuvres/joueurs-cartes-cezanne.jpg",
+   "mise": "large",
+   "en": {
+    "titre": "the pre-mortem",
+    "texte": "before a big plan, they imagine it has already failed and ask why. the weak spots show up in five minutes, while there's still time to fix them."
+   },
+   "sr": {
+    "titre": "pre-mortem",
+    "texte": "pre velikog plana zamisle da je već propao i pitaju se zašto. slabe tačke se pokažu za pet minuta, dok još ima vremena da se poprave."
+   },
+   "hu": {
+    "titre": "a pre-mortem",
+    "texte": "egy nagy terv előtt elképzelik, hogy már kudarcot vallott, és megkérdezik, miért. a gyenge pontok öt perc alatt előjönnek, amíg még van idő kijavítani őket."
+   },
+   "it": {
+    "titre": "il pre-mortem",
+    "texte": "prima di un grande piano, immaginano che sia già fallito e si chiedono perché. i punti deboli saltano fuori in cinque minuti, quando c'è ancora tempo per sistemarli."
+   },
+   "ro": {
+    "titre": "pre-mortemul",
+    "texte": "înainte de un plan mare, își imaginează că a eșuat deja și se întreabă de ce. punctele slabe apar în cinci minute, cât încă mai e timp să le repare."
+   },
+   "de": {
+    "titre": "das Pre-Mortem",
+    "texte": "vor einem großen Plan stellen sie sich vor, er sei schon gescheitert, und fragen: warum? die Schwachstellen zeigen sich in fünf Minuten, solange man sie noch beheben kann."
+   },
+   "tr": {
+    "titre": "başarısızlık provası",
+    "texte": "büyük bir plandan önce, planın çoktan başarısız olduğunu hayal edip nedenini sorarlar. zayıf noktalar beş dakikada ortaya çıkar, hâlâ düzeltecek zaman varken."
+   },
+   "lv": {
+    "titre": "iedomāta neveiksme",
+    "texte": "pirms liela plāna viņi iztēlojas, ka tas jau ir izgāzies, un jautā, kāpēc. vājās vietas parādās piecās minūtēs, kamēr vēl ir laiks tās salabot."
+   },
+   "pt-BR": {
+    "titre": "o pré-mortem",
+    "texte": "antes de um grande plano, eles imaginam que ele já deu errado e perguntam por quê. os pontos fracos aparecem em cinco minutos, enquanto ainda dá tempo de corrigir."
+   },
+   "sk": {
+    "titre": "pre-mortem",
+    "texte": "pred veľkým plánom si predstavia, že už zlyhal, a pýtajú sa prečo. slabé miesta sa ukážu za päť minút, kým je ešte čas ich opraviť."
+   },
+   "cs": {
+    "titre": "pre-mortem",
+    "texte": "před velkým plánem si představí, že už selhal, a ptají se proč. slabá místa se ukážou za pět minut, dokud je ještě čas je opravit."
+   },
+   "hr": {
+    "titre": "pre-mortem",
+    "texte": "prije velikog plana zamisle da je već propao i pitaju se zašto. slabe točke pokažu se za pet minuta, dok još ima vremena da se poprave."
+   },
+   "lt": {
+    "titre": "įsivaizduota nesėkmė",
+    "texte": "prieš didelį planą jie įsivaizduoja, kad jis jau žlugo, ir klausia kodėl. silpnos vietos išryškėja per penkias minutes, kol dar yra laiko jas pataisyti."
+   },
+   "pl": {
+    "titre": "pre-mortem",
+    "texte": "przed dużym planem wyobrażają sobie, że już się nie udał, i pytają dlaczego. słabe punkty wychodzą w pięć minut, póki jeszcze jest czas je naprawić."
+   }
+  },
+  {
+   "type": "habitude",
+   "image": "images/oeuvres/eplucheuse-pommes.jpg",
+   "mise": "colonne",
+   "en": {
+    "titre": "one tab at a time",
+    "texte": "one task, one tab, until it's done. switching feels fast, but part of their attention stays behind each time. they'd rather finish one thing than half-do five."
+   },
+   "sr": {
+    "titre": "jedan tab u isto vreme",
+    "texte": "jedan zadatak, jedan tab, dok se ne završi. prebacivanje deluje brzo, ali deo pažnje svaki put ostane iza. radije završe jednu stvar nego pola od pet."
+   },
+   "hu": {
+    "titre": "egyszerre egy fül",
+    "texte": "egy feladat, egy fül, amíg kész nincs. a váltogatás gyorsnak tűnik, de a figyelmük egy része minden alkalommal ott marad. inkább befejeznek egy dolgot, mint félig ötöt."
+   },
+   "it": {
+    "titre": "una scheda alla volta",
+    "texte": "un compito, una scheda, finché non è finito. saltare da una cosa all'altra sembra veloce, ma ogni volta un pezzo di attenzione resta indietro. meglio finire una cosa che farne cinque a metà."
+   },
+   "ro": {
+    "titre": "câte un tab pe rând",
+    "texte": "o sarcină, un tab, până e gata. schimbatul pare rapid, dar de fiecare dată o parte din atenție rămâne în urmă. preferă să termine un lucru decât să facă cinci pe jumătate."
+   },
+   "de": {
+    "titre": "ein Tab nach dem anderen",
+    "texte": "eine Aufgabe, ein Tab, bis sie fertig ist. Wechseln fühlt sich schnell an, aber jedes Mal bleibt ein Teil der Aufmerksamkeit hängen. lieber eine Sache fertig als fünf halb."
+   },
+   "tr": {
+    "titre": "aynı anda tek sekme",
+    "texte": "tek iş, tek sekme, bitene kadar. geçiş yapmak hızlı gibi gelir ama her seferinde dikkatin bir kısmı geride kalır. beş şeyi yarım yapmaktansa birini bitirmeyi seçerler."
+   },
+   "lv": {
+    "titre": "pa vienai cilnei",
+    "texte": "viens uzdevums, viena cilne, līdz tas ir pabeigts. pārslēgšanās šķiet ātra, bet katru reizi daļa uzmanības paliek iepriekšējā. labāk pabeigt vienu lietu nekā izdarīt piecas pa pusei."
+   },
+   "pt-BR": {
+    "titre": "uma aba por vez",
+    "texte": "uma tarefa, uma aba, até terminar. trocar parece rápido, mas cada vez um pedaço da atenção fica para trás. eles preferem terminar uma coisa a fazer cinco pela metade."
+   },
+   "sk": {
+    "titre": "jedna karta naraz",
+    "texte": "jedna úloha, jedna karta, kým nie je hotová. prepínanie pôsobí rýchlo, ale zakaždým časť pozornosti zostane vzadu. radšej dokončia jednu vec, než by urobili päť napoly."
+   },
+   "cs": {
+    "titre": "jedna karta najednou",
+    "texte": "jeden úkol, jedna karta, dokud není hotový. přepínání působí rychle, ale pokaždé kus pozornosti zůstane vzadu. radši dokončí jednu věc, než aby udělali pět napůl."
+   },
+   "hr": {
+    "titre": "jedan tab odjednom",
+    "texte": "jedan zadatak, jedan tab, dok se ne završi. prebacivanje se čini brzim, ali dio pažnje svaki put ostane iza. radije završe jednu stvar nego pola od pet."
+   },
+   "lt": {
+    "titre": "po vieną skirtuką",
+    "texte": "viena užduotis, vienas skirtukas, kol baigta. perjunginėti atrodo greita, bet kaskart dalis dėmesio lieka ankstesnėje. jie verčiau užbaigia vieną dalyką, nei padaro penkis per pusę."
+   },
+   "pl": {
+    "titre": "jedna karta naraz",
+    "texte": "jedno zadanie, jedna karta, aż do końca. przełączanie wydaje się szybkie, ale za każdym razem część uwagi zostaje z tyłu. wolą skończyć jedną rzecz niż zrobić pięć do połowy."
+   }
+  },
+  {
+   "type": "habitude",
+   "image": "images/oeuvres/sainte-victoire-viaduc.jpg",
+   "mise": "large",
+   "en": {
+    "titre": "a decision journal",
+    "texte": "before a big decision, they write down what they expect and why. months later, they read it again. it's the only honest way to know if they were right or just lucky."
+   },
+   "sr": {
+    "titre": "dnevnik odluka",
+    "texte": "pre velike odluke zapišu šta očekuju i zašto. mesecima kasnije to ponovo pročitaju. to je jedini pošten način da znaju da li su bili u pravu ili su samo imali sreće."
+   },
+   "hu": {
+    "titre": "döntésnapló",
+    "texte": "egy nagy döntés előtt leírják, mire számítanak és miért. hónapokkal később újra elolvassák. csak így tudhatják meg őszintén, hogy igazuk volt, vagy csak szerencséjük."
+   },
+   "it": {
+    "titre": "un diario delle decisioni",
+    "texte": "prima di una grande decisione, scrivono cosa si aspettano e perché. mesi dopo lo rileggono. è l'unico modo onesto per sapere se avevano ragione o se sono stati solo fortunati."
+   },
+   "ro": {
+    "titre": "un jurnal al deciziilor",
+    "texte": "înainte de o decizie mare, își notează ce se așteaptă să se întâmple și de ce. după câteva luni, citesc din nou. e singurul mod sincer de a afla dacă au avut dreptate sau doar noroc."
+   },
+   "de": {
+    "titre": "ein Entscheidungstagebuch",
+    "texte": "vor einer großen Entscheidung schreiben sie auf, was sie erwarten und warum. Monate später lesen sie es wieder. nur so wissen sie ehrlich, ob sie recht hatten oder einfach Glück."
+   },
+   "tr": {
+    "titre": "karar günlüğü",
+    "texte": "büyük bir karardan önce ne beklediklerini ve nedenini yazarlar. aylar sonra tekrar okurlar. haklı mı yoksa sadece şanslı mı olduklarını anlamanın tek dürüst yolu budur."
+   },
+   "lv": {
+    "titre": "lēmumu dienasgrāmata",
+    "texte": "pirms liela lēmuma viņi pieraksta, ko sagaida un kāpēc. pēc mēnešiem viņi to izlasa vēlreiz. tas ir vienīgais godīgais veids, kā zināt, vai viņiem bija taisnība vai tikai paveicās."
+   },
+   "pt-BR": {
+    "titre": "um diário de decisões",
+    "texte": "antes de uma grande decisão, eles anotam o que esperam e por quê. meses depois, leem de novo. é o único jeito honesto de saber se estavam certos ou só tiveram sorte."
+   },
+   "sk": {
+    "titre": "denník rozhodnutí",
+    "texte": "pred veľkým rozhodnutím si zapíšu, čo očakávajú a prečo. o mesiace neskôr si to znova prečítajú. je to jediný úprimný spôsob, ako zistiť, či mali pravdu, alebo len šťastie."
+   },
+   "cs": {
+    "titre": "deník rozhodnutí",
+    "texte": "před velkým rozhodnutím si zapíšou, co čekají a proč. o měsíce později si to znovu přečtou. je to jediný upřímný způsob, jak zjistit, jestli měli pravdu, nebo jen štěstí."
+   },
+   "hr": {
+    "titre": "dnevnik odluka",
+    "texte": "prije velike odluke zapišu što očekuju i zašto. mjesecima kasnije to ponovno pročitaju. to je jedini pošten način da znaju jesu li bili u pravu ili su samo imali sreće."
+   },
+   "lt": {
+    "titre": "sprendimų dienoraštis",
+    "texte": "prieš didelį sprendimą jie užsirašo, ko tikisi ir kodėl. po kelių mėnesių perskaito vėl. tai vienintelis sąžiningas būdas sužinoti, ar jie buvo teisūs, ar tiesiog jiems pasisekė."
+   },
+   "pl": {
+    "titre": "dziennik decyzji",
+    "texte": "przed dużą decyzją zapisują, czego się spodziewają i dlaczego. po kilku miesiącach czytają to znowu. to jedyny uczciwy sposób, żeby wiedzieć, czy mieli rację, czy po prostu szczęście."
+   }
+  },
+  {
+   "type": "artura",
+   "image": "images/oeuvres/etude-jeune-femme.jpg",
+   "en": {
+    "titre": "reading a painting",
+    "texte": "they know how to read a painting: where the light comes from, why she's looking at you, what the empty wall means. one story a day, and museums start talking back."
+   },
+   "sr": {
+    "titre": "čitanje slike",
+    "texte": "znaju da čitaju sliku: odakle dolazi svetlo, zašto te ona gleda, šta znači prazan zid. jedna priča dnevno i muzeji počnu da ti odgovaraju."
+   },
+   "hu": {
+    "titre": "egy festmény olvasása",
+    "texte": "tudják, hogyan kell olvasni egy festményt: honnan jön a fény, miért néz rád a lány, mit jelent az üres fal. napi egy történet, és a múzeumok elkezdenek visszabeszélni."
+   },
+   "it": {
+    "titre": "leggere un quadro",
+    "texte": "sanno leggere un quadro: da dove arriva la luce, perché lei ti guarda, cosa significa il muro vuoto. una storia al giorno, e i musei iniziano a risponderti."
+   },
+   "ro": {
+    "titre": "cum citești un tablou",
+    "texte": "știu să citească un tablou: de unde vine lumina, de ce te privește ea, ce înseamnă peretele gol. o poveste pe zi, și muzeele încep să-ți răspundă."
+   },
+   "de": {
+    "titre": "ein Gemälde lesen",
+    "texte": "sie können ein Gemälde lesen: woher das Licht kommt, warum sie dich ansieht, was die leere Wand bedeutet. eine Geschichte am Tag, und Museen fangen an zu antworten."
+   },
+   "tr": {
+    "titre": "bir tabloyu okumak",
+    "texte": "bir tabloyu okumayı bilirler: ışık nereden geliyor, kız neden sana bakıyor, boş duvar ne anlama geliyor. günde bir hikâye, ve müzeler sana cevap vermeye başlar."
+   },
+   "lv": {
+    "titre": "gleznas lasīšana",
+    "texte": "viņi prot lasīt gleznu: no kurienes nāk gaisma, kāpēc viņa skatās uz tevi, ko nozīmē tukšā siena. viens stāsts dienā, un muzeji sāk tev atbildēt."
+   },
+   "pt-BR": {
+    "titre": "ler uma pintura",
+    "texte": "eles sabem ler uma pintura: de onde vem a luz, por que ela está olhando para você, o que a parede vazia quer dizer. uma história por dia, e os museus começam a responder."
+   },
+   "sk": {
+    "titre": "čítanie obrazu",
+    "texte": "vedia čítať obraz: odkiaľ prichádza svetlo, prečo sa na teba pozerá, čo znamená prázdna stena. jeden príbeh denne a múzeá ti začnú odpovedať."
+   },
+   "cs": {
+    "titre": "čtení obrazu",
+    "texte": "umí číst obraz: odkud přichází světlo, proč se na tebe dívá, co znamená prázdná zeď. jeden příběh denně a muzea ti začnou odpovídat."
+   },
+   "hr": {
+    "titre": "čitanje slike",
+    "texte": "znaju čitati sliku: odakle dolazi svjetlo, zašto te ona gleda, što znači prazan zid. jedna priča dnevno i muzeji ti počnu odgovarati."
+   },
+   "lt": {
+    "titre": "paveikslo skaitymas",
+    "texte": "jie moka skaityti paveikslą: iš kur krinta šviesa, kodėl ji žiūri į tave, ką reiškia tuščia siena. viena istorija per dieną, ir muziejai pradeda tau atsakyti."
+   },
+   "pl": {
+    "titre": "czytanie obrazu",
+    "texte": "umieją czytać obraz: skąd pada światło, dlaczego ona na ciebie patrzy, co znaczy pusta ściana. jedna historia dziennie i muzea zaczynają ci odpowiadać."
+   }
+  }
+ ]
+}

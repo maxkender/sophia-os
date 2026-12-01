@@ -49,7 +49,6 @@ import { assurerDeckApplication, type DeckApplicationResultat } from "./deck_app
 import { baseDeTraduction, type LigneLangueBase } from "./deck_langue.ts";
 import { integrateSophia, scoreRelevance } from "./gemini.ts";
 import {
-  deckSophiaDuPod,
   eloParLangue,
   lirePisteSource,
   lireScoring,
@@ -529,13 +528,9 @@ async function preparerBaseSophia(
   if (deckSource.length === 0 || !deckSource.some((s) => s.texte_overlay)) {
     return { statut: "echec", refus: "deck de la langue source vide" };
   }
-  const { data: brut } = await supabase.from("contenus").select("pod").eq("id", contenu.id).maybeSingle();
-  if (deckSophiaDuPod({ pod: (brut as { pod?: string | null } | null)?.pod ?? null }, source as never)) {
-    return {
-      statut: "ineligible",
-      refus: "original de pod : la slide Sophia est écrite par le pod puis traduite, l'angle Sophia ne s'y applique pas",
-    };
-  }
+  // 30/11 (Adrien) : un original de pod n'est plus refusé ici. Les podz
+  // appliquent eux-mêmes l'angle actif en écrivant (pods/ROUTINE.md §1.4) ; la
+  // page Tests place l'angle sur leur deck comme sur les autres, pour comparer.
 
   let deck: SlideLangue[];
   if (langue === langueSource) {

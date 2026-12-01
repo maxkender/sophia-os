@@ -1,0 +1,3397 @@
+{
+ "id": "sg-055",
+ "type_bleo": "full_test",
+ "titre": {
+  "fr": "Compétences 10/10 pour tout réparer toi-même",
+  "en": "10/10 skills to fix everything yourself",
+  "de": "10/10-Skills, um alles selbst zu reparieren",
+  "it": "Abilità 10/10 per riparare tutto da solo",
+  "pt-BR": "Habilidades 10/10 pra consertar tudo sozinho",
+  "tr": "Her şeyi kendin tamir etmen için 10/10 beceriler",
+  "ro": "Abilități 10/10 ca să repari singur orice",
+  "cs": "Dovednosti 10/10, se kterými si všechno opravíš sám",
+  "hu": "10/10-es készségek, hogy mindent megjavíts magad",
+  "el": "Δεξιότητες 10/10 για να τα φτιάχνεις όλα μόνος σου",
+  "sr": "Veštine 10/10 da sve popraviš sam",
+  "es": "Habilidades 10/10 para arreglarlo todo tú mismo",
+  "es-419": "Habilidades 10/10 para arreglar todo tú mismo",
+  "pl": "Umiejętności 10/10, by wszystko naprawić samemu",
+  "sk": "Zručnosti 10/10, s ktorými si všetko opravíš sám",
+  "hr": "Vještine 10/10 da sve popraviš sam",
+  "sv": "10/10-färdigheter för att fixa allt själv",
+  "lv": "10/10 prasmes, lai visu salabotu pats",
+  "bg": "Умения 10/10, с които да поправиш всичко сам",
+  "fi": "10/10-taidot, joilla korjaat kaiken itse",
+  "lt": "10/10 įgūdžiai, kad viską susitaisytum pats"
+ },
+ "legendes": {
+  "fr": "Compétences 10/10 pour tout réparer toi-même #apprendresurtiktok #learnontiktok #developpementpersonnel",
+  "en": "10/10 skills to fix everything yourself #learnontiktok #selfimprovement #skills",
+  "de": "10/10-Skills, um alles selbst zu reparieren #lernenmittiktok #persönlichkeitsentwicklung #skills",
+  "it": "Abilità 10/10 per riparare tutto da solo #imparacontiktok #crescitapersonale #skills",
+  "pt-BR": "Habilidades 10/10 pra consertar tudo sozinho #aprendanotiktok #desenvolvimentopessoal #habilidades",
+  "tr": "Her şeyi kendin tamir etmen için 10/10 beceriler #tiktoktaöğren #kişiselgelişim #beceriler",
+  "ro": "Abilități 10/10 ca să repari singur orice #invatapetiktok #dezvoltarepersonala #abilitati",
+  "cs": "Dovednosti 10/10, se kterými si všechno opravíš sám #učímesenatiktoku #osobnírozvoj #dovednosti",
+  "hu": "10/10-es készségek, hogy mindent megjavíts magad #tanuljtiktokon #önfejlesztés #készségek",
+  "el": "Δεξιότητες 10/10 για να τα φτιάχνεις όλα μόνος σου #μάθεστοtiktok #αυτοβελτίωση #δεξιότητες",
+  "sr": "Veštine 10/10 da sve popraviš sam #učinatiktoku #samorazvoj #veštine",
+  "es": "Habilidades 10/10 para arreglarlo todo tú mismo #aprendeentiktok #desarrollopersonal #habilidades",
+  "es-419": "Habilidades 10/10 para arreglar todo tú mismo #aprendeentiktok #desarrollopersonal #habilidades",
+  "pl": "Umiejętności 10/10, by wszystko naprawić samemu #uczsięnatiktoku #rozwójosobisty #umiejętności",
+  "sk": "Zručnosti 10/10, s ktorými si všetko opravíš sám #učímesanatiktoku #osobnýrozvoj #zručnosti",
+  "hr": "Vještine 10/10 da sve popraviš sam #učinatiktoku #osobnirazvoj #vještine",
+  "sv": "10/10-färdigheter för att fixa allt själv #lärdigpåtiktok #självutveckling #färdigheter",
+  "lv": "10/10 prasmes, lai visu salabotu pats #mācītiestiktokā #pašattīstība #prasmes",
+  "bg": "Умения 10/10, с които да поправиш всичко сам #учисвтикток #саморазвитие #умения",
+  "fi": "10/10-taidot, joilla korjaat kaiken itse #opitiktokissa #itsensäkehittäminen #taidot",
+  "lt": "10/10 įgūdžiai, kad viską susitaisytum pats #mokykistiktoke #saviugda #įgūdžiai"
+ },
+ "musique": {
+  "titre": "original sound - Notmaster",
+  "url": "https://www.tiktok.com/music/original-sound-7229869367767485227"
+ },
+ "notes": "Full test du 30/11 : « Compétences 10/10 pour tout réparer toi-même » (bricolage de la maison, promesse jamais testée). Étapes : déboucher un évier (15 min), réparer un robinet qui fuit (30 min), reboucher un trou (20 min), Sophia en étape 4 (cta B, « BRICOLER / SA CULTURE »), réparer la chasse d'eau (30 min), fixer une étagère (1 h). Vraies vidéos natives dans les 21 langues, titres natifs vérifiés. Écarts : lv, faute de tutos lettons, devient changer le joint silicone / nettoyer l'aérateur du robinet / enduire un mur / régler sa porte d'entrée / fixer une étagère (vidéos de 1 à 35 k vues) ; sk : la chasse d'eau devient régler une porte qui tombe (aucun tuto slovaque) ; sv et bg : l'étagère devient fixer dans une cloison / poser une cheville (vidéo de la chaîne).",
+ "slides": [
+  {
+   "type": "couverture",
+   "fr": {
+    "lignes": [
+     {
+      "t": "COMPÉTENCES",
+      "couleur": "brun",
+      "cap": 144
+     },
+     {
+      "t": "POUR TOUT",
+      "cap": 130
+     },
+     {
+      "t": "RÉPARER",
+      "couleur": "brun",
+      "cap": 210
+     },
+     {
+      "t": "TOI-MÊME",
+      "cap": 150
+     }
+    ]
+   },
+   "en": {
+    "lignes": [
+     {
+      "t": "SKILLS",
+      "couleur": "brun",
+      "cap": 144
+     },
+     {
+      "t": "TO FIX",
+      "cap": 130
+     },
+     {
+      "t": "EVERYTHING",
+      "couleur": "brun",
+      "cap": 210
+     },
+     {
+      "t": "YOURSELF",
+      "cap": 150
+     }
+    ]
+   },
+   "de": {
+    "lignes": [
+     {
+      "t": "SKILLS,",
+      "couleur": "brun",
+      "cap": 144
+     },
+     {
+      "t": "UM ALLES",
+      "cap": 130
+     },
+     {
+      "t": "SELBST ZU",
+      "couleur": "brun",
+      "cap": 210
+     },
+     {
+      "t": "REPARIEREN",
+      "cap": 150
+     }
+    ]
+   },
+   "it": {
+    "lignes": [
+     {
+      "t": "ABILITÀ",
+      "couleur": "brun",
+      "cap": 144
+     },
+     {
+      "t": "PER RIPARARE",
+      "cap": 130
+     },
+     {
+      "t": "TUTTO",
+      "couleur": "brun",
+      "cap": 210
+     },
+     {
+      "t": "DA SOLO",
+      "cap": 150
+     }
+    ]
+   },
+   "pt-BR": {
+    "lignes": [
+     {
+      "t": "HABILIDADES",
+      "couleur": "brun",
+      "cap": 144
+     },
+     {
+      "t": "PRA CONSERTAR",
+      "cap": 130
+     },
+     {
+      "t": "TUDO",
+      "couleur": "brun",
+      "cap": 210
+     },
+     {
+      "t": "SOZINHO",
+      "cap": 150
+     }
+    ]
+   },
+   "tr": {
+    "lignes": [
+     {
+      "t": "HER ŞEYİ",
+      "couleur": "brun",
+      "cap": 144
+     },
+     {
+      "t": "KENDİN TAMİR",
+      "cap": 130
+     },
+     {
+      "t": "ETMEN İÇİN",
+      "couleur": "brun",
+      "cap": 210
+     },
+     {
+      "t": "BECERİLER",
+      "cap": 150
+     }
+    ]
+   },
+   "ro": {
+    "lignes": [
+     {
+      "t": "ABILITĂȚI",
+      "couleur": "brun",
+      "cap": 144
+     },
+     {
+      "t": "CA SĂ REPARI",
+      "cap": 130
+     },
+     {
+      "t": "SINGUR",
+      "couleur": "brun",
+      "cap": 210
+     },
+     {
+      "t": "ORICE",
+      "cap": 150
+     }
+    ]
+   },
+   "cs": {
+    "lignes": [
+     {
+      "t": "DOVEDNOSTI,",
+      "couleur": "brun",
+      "cap": 144
+     },
+     {
+      "t": "SE KTERÝMI SI",
+      "cap": 130
+     },
+     {
+      "t": "VŠECHNO",
+      "couleur": "brun",
+      "cap": 210
+     },
+     {
+      "t": "OPRAVÍŠ SÁM",
+      "cap": 150
+     }
+    ]
+   },
+   "hu": {
+    "lignes": [
+     {
+      "t": "KÉSZSÉGEK,",
+      "couleur": "brun",
+      "cap": 144
+     },
+     {
+      "t": "HOGY MINDENT",
+      "cap": 130
+     },
+     {
+      "t": "MEGJAVÍTS",
+      "couleur": "brun",
+      "cap": 210
+     },
+     {
+      "t": "MAGAD",
+      "cap": 150
+     }
+    ]
+   },
+   "el": {
+    "lignes": [
+     {
+      "t": "ΔΕΞΙΟΤΗΤΕΣ",
+      "couleur": "brun",
+      "cap": 144
+     },
+     {
+      "t": "ΓΙΑ ΝΑ ΤΑ",
+      "cap": 130
+     },
+     {
+      "t": "ΦΤΙΑΧΝΕΙΣ",
+      "couleur": "brun",
+      "cap": 210
+     },
+     {
+      "t": "ΟΛΑ ΜΟΝΟΣ",
+      "cap": 150
+     }
+    ]
+   },
+   "sr": {
+    "lignes": [
+     {
+      "t": "VEŠTINE",
+      "couleur": "brun",
+      "cap": 144
+     },
+     {
+      "t": "DA SVE",
+      "cap": 130
+     },
+     {
+      "t": "POPRAVIŠ",
+      "couleur": "brun",
+      "cap": 210
+     },
+     {
+      "t": "SAM",
+      "cap": 150
+     }
+    ]
+   },
+   "es": {
+    "lignes": [
+     {
+      "t": "HABILIDADES",
+      "couleur": "brun",
+      "cap": 144
+     },
+     {
+      "t": "PARA ARREGLARLO",
+      "cap": 130
+     },
+     {
+      "t": "TODO",
+      "couleur": "brun",
+      "cap": 210
+     },
+     {
+      "t": "TÚ MISMO",
+      "cap": 150
+     }
+    ]
+   },
+   "es-419": {
+    "lignes": [
+     {
+      "t": "HABILIDADES",
+      "couleur": "brun",
+      "cap": 144
+     },
+     {
+      "t": "PARA ARREGLAR",
+      "cap": 130
+     },
+     {
+      "t": "TODO",
+      "couleur": "brun",
+      "cap": 210
+     },
+     {
+      "t": "TÚ MISMO",
+      "cap": 150
+     }
+    ]
+   },
+   "pl": {
+    "lignes": [
+     {
+      "t": "UMIEJĘTNOŚCI,",
+      "couleur": "brun",
+      "cap": 144
+     },
+     {
+      "t": "BY WSZYSTKO",
+      "cap": 130
+     },
+     {
+      "t": "NAPRAWIĆ",
+      "couleur": "brun",
+      "cap": 210
+     },
+     {
+      "t": "SAMEMU",
+      "cap": 150
+     }
+    ]
+   },
+   "sk": {
+    "lignes": [
+     {
+      "t": "ZRUČNOSTI,",
+      "couleur": "brun",
+      "cap": 144
+     },
+     {
+      "t": "S KTORÝMI SI",
+      "cap": 130
+     },
+     {
+      "t": "VŠETKO",
+      "couleur": "brun",
+      "cap": 210
+     },
+     {
+      "t": "OPRAVÍŠ SÁM",
+      "cap": 150
+     }
+    ]
+   },
+   "hr": {
+    "lignes": [
+     {
+      "t": "VJEŠTINE",
+      "couleur": "brun",
+      "cap": 144
+     },
+     {
+      "t": "DA SVE",
+      "cap": 130
+     },
+     {
+      "t": "POPRAVIŠ",
+      "couleur": "brun",
+      "cap": 210
+     },
+     {
+      "t": "SAM",
+      "cap": 150
+     }
+    ]
+   },
+   "sv": {
+    "lignes": [
+     {
+      "t": "FÄRDIGHETER",
+      "couleur": "brun",
+      "cap": 144
+     },
+     {
+      "t": "FÖR ATT",
+      "cap": 130
+     },
+     {
+      "t": "FIXA ALLT",
+      "couleur": "brun",
+      "cap": 210
+     },
+     {
+      "t": "SJÄLV",
+      "cap": 150
+     }
+    ]
+   },
+   "lv": {
+    "lignes": [
+     {
+      "t": "PRASMES,",
+      "couleur": "brun",
+      "cap": 144
+     },
+     {
+      "t": "LAI VISU",
+      "cap": 130
+     },
+     {
+      "t": "SALABOTU",
+      "couleur": "brun",
+      "cap": 210
+     },
+     {
+      "t": "PATS",
+      "cap": 150
+     }
+    ]
+   },
+   "bg": {
+    "lignes": [
+     {
+      "t": "УМЕНИЯ,",
+      "couleur": "brun",
+      "cap": 144
+     },
+     {
+      "t": "С КОИТО ДА",
+      "cap": 130
+     },
+     {
+      "t": "ПОПРАВИШ",
+      "couleur": "brun",
+      "cap": 210
+     },
+     {
+      "t": "ВСИЧКО САМ",
+      "cap": 150
+     }
+    ]
+   },
+   "fi": {
+    "lignes": [
+     {
+      "t": "TAIDOT,",
+      "couleur": "brun",
+      "cap": 144
+     },
+     {
+      "t": "JOILLA KORJAAT",
+      "cap": 130
+     },
+     {
+      "t": "KAIKEN",
+      "couleur": "brun",
+      "cap": 210
+     },
+     {
+      "t": "ITSE",
+      "cap": 150
+     }
+    ]
+   },
+   "lt": {
+    "lignes": [
+     {
+      "t": "ĮGŪDŽIAI,",
+      "couleur": "brun",
+      "cap": 144
+     },
+     {
+      "t": "KAD VISKĄ",
+      "cap": 130
+     },
+     {
+      "t": "SUSITAISYTUM",
+      "couleur": "brun",
+      "cap": 210
+     },
+     {
+      "t": "PATS",
+      "cap": 150
+     }
+    ]
+   }
+  },
+  {
+   "type": "etape",
+   "fr": {
+    "titre": [
+     "DÉBOUCHER",
+     [
+      {
+       "t": "UN ÉVIER",
+       "couleur": "#3a929a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "rYC6-2lFbB0",
+     "titre": "Comment déboucher un évier ?",
+     "chaine": "La Compagnie des Déboucheurs",
+     "vues": "191 k vues",
+     "date": "il y a 9 ans",
+     "duree": "2:45",
+     "avatar": "https://yt3.ggpht.com/HyAWc_bIow5voQ61GUGOS8b46UyqZrBtuq-xyr4Hxsuw0969glWFcdQVoAkizsxuv71t3MVHHy0=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min pour apprendre"
+    ]
+   },
+   "en": {
+    "titre": [
+     "UNCLOG",
+     [
+      {
+       "t": "A SINK",
+       "couleur": "#3a929a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "D32Hay6IQQQ",
+     "titre": "How to Unclog a Kitchen Sink | The Home Depot",
+     "chaine": "The Home Depot",
+     "vues": "347K views",
+     "date": "8 years ago",
+     "duree": "3:12",
+     "avatar": "https://yt3.ggpht.com/zb-CeccQq1pm8B_zvan3SZ5LGJ1EATwU6EeLye35F8wjG3nClyIzhNPA53xoUjGA4BEk6mYLmRg=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min to learn"
+    ]
+   },
+   "de": {
+    "titre": [
+     "ABFLUSS",
+     [
+      {
+       "t": "FREI MACHEN",
+       "couleur": "#3a929a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "nZcM16MKBiQ",
+     "titre": "Waschbecken verstopft ?! Was nun ? Anleitung",
+     "chaine": "MrHandwerk",
+     "vues": "214.004 Aufrufe",
+     "date": "vor 12 Jahren",
+     "duree": "4:20",
+     "avatar": "https://yt3.ggpht.com/ruHLftEZTpC46o4ovJbq53xvWT_MeThgYPpV_T4K2RnUukm8ZzaYjwLRxmTCLo_hBq4gE2Pk=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 Min. zum Lernen"
+    ]
+   },
+   "it": {
+    "titre": [
+     "STURARE",
+     [
+      {
+       "t": "IL LAVANDINO",
+       "couleur": "#3a929a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "BdGs6OOvJhU",
+     "titre": "COME STURARE IL LAVANDINO, rimedio semplice e naturale al bicarbonato #coseutili | FoodVlogger",
+     "chaine": "Carlo Gaiano",
+     "vues": "422K visualizzazioni",
+     "date": "10 anni fa",
+     "duree": "3:32",
+     "avatar": "https://yt3.ggpht.com/ECM1XeHU5PBh7_RbRbNnBNAQaHwgHkaBlDDNyFTbcwUi4kb98EsTbEQ2679sA5rUxGv-UBBBJA=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min per imparare"
+    ]
+   },
+   "pt-BR": {
+    "titre": [
+     "DESENTUPIR",
+     [
+      {
+       "t": "A PIA",
+       "couleur": "#3a929a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "LiE0LqnQ_08",
+     "titre": "Como Desentupir Pia Cozinha de Forma Rápida, Fácil e Funcional",
+     "chaine": "Rei Caça Vazamentos",
+     "vues": "643 mil visualizações",
+     "date": "há 4 anos",
+     "duree": "8:48",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_n1mqf-dQ_TcCXR6cDR53hNpo-qfBhO07WI1VmESz3Lug=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min para aprender"
+    ]
+   },
+   "tr": {
+    "titre": [
+     "TIKANAN",
+     [
+      {
+       "t": "LAVABOYU AÇMAK",
+       "couleur": "#3a929a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "YhNFK79g-l4",
+     "titre": "SADECE 1 DAKİKA'DA TIKANAN LAVABO NASIL AÇILIR? KOKUYA SON!",
+     "chaine": "Pratik Tamir Videoları",
+     "vues": "47 B görüntüleme",
+     "date": "5 yıl önce",
+     "duree": "5:12",
+     "avatar": "https://yt3.ggpht.com/cIcLF9ymaNIAjrm9EJwBxFRC4fmLUOaG5OWeFjX1E2MyGneMHcaxMolIlYSvEpSjbkUCThst=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 dakikada öğrenilir"
+    ]
+   },
+   "ro": {
+    "titre": [
+     "SĂ DESFUNZI",
+     [
+      {
+       "t": "CHIUVETA",
+       "couleur": "#3a929a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "gLxbCQaL_ng",
+     "titre": "5 metode prin care desfunzi  chiuveta si tevile | Arborele vietii",
+     "chaine": "Arborele vietii",
+     "vues": "309 K vizionări",
+     "date": "acum 7 ani",
+     "duree": "3:44",
+     "avatar": "https://yt3.ggpht.com/V9TXqsZJzmigWYquH2RC6q1cZLUMV814xCXjBXofU4HPY0ti1_Jnm48n_f8mFdLF19-rY2lq_Y0=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min de învățat"
+    ]
+   },
+   "cs": {
+    "titre": [
+     "VYČISTIT",
+     [
+      {
+       "t": "UCPANÝ ODTOK",
+       "couleur": "#3a929a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "4DVvt-N8MRI",
+     "titre": "Jak vyřešit UCPANÝ ODTOK umyvadla nebo dřezu",
+     "chaine": "Buildex Magazín",
+     "vues": "13 tis. zhlédnutí",
+     "date": "před 1 rokem",
+     "duree": "9:17",
+     "avatar": "https://yt3.ggpht.com/K-Wh2tf2vj_-zwa1hp4LQg3m-lyzYnOfyezsTiLYXCuseoyJHvF3NCYtjWgnavSM_lCLNcak_8Q=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min na naučení"
+    ]
+   },
+   "hu": {
+    "titre": [
+     "DUGULÁST",
+     [
+      {
+       "t": "ELHÁRÍTANI",
+       "couleur": "#3a929a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "YC7c6amXjDg",
+     "titre": "DUGULÁS ELHÁRÍTÁSA EGYSZERŰEN",
+     "chaine": "Praktiker Magyarország",
+     "vues": "102 E megtekintés",
+     "date": "7 évvel ezelőtt",
+     "duree": "1:53",
+     "avatar": "https://yt3.ggpht.com/lfdHIMpWHkWdNcLrC-h8qRvBgQnV4gOjrxCOLjjHBSOf0k1sCsKGaxeb_yyaDeCyNadZj3CJTjg=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 perc a tanuláshoz"
+    ]
+   },
+   "el": {
+    "titre": [
+     "ΞΕΒΟΥΛΩΣΕ",
+     [
+      {
+       "t": "ΤΟ ΝΕΡΟΧΥΤΗ",
+       "couleur": "#3a929a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "Uf5Ai0ZvH_Q",
+     "titre": "Ξεβούλωμα Νεροχύτη - Κάν' το μόνος/-η σου, χωρίς χημικά!",
+     "chaine": "Douleutaras",
+     "vues": "48 χιλ. προβολές",
+     "date": "πριν από 8 έτη",
+     "duree": "1:07",
+     "avatar": "https://yt3.ggpht.com/zL0SDk-o_EGT_eNJREY175s6TyiapKDsr-B3altOc5pVRjBBb8mmZEbcXcxQG_wGovzmJ4O2Ew=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 λεπτά για να μάθεις"
+    ]
+   },
+   "sr": {
+    "titre": [
+     "ODČEPITI",
+     [
+      {
+       "t": "SUDOPERU",
+       "couleur": "#3a929a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "z4wz7C3iZaM",
+     "titre": "Neverovatno! Odvod i sudopera čisti za 5 minuta uz ovaj trik😮",
+     "chaine": "Uradi Sama- Ideje za kreativce",
+     "vues": "245 hilj. pregleda",
+     "date": "pre 3 godine",
+     "duree": "3:36",
+     "avatar": "https://yt3.ggpht.com/Elrl7_yFdGLgE1FROiPS0Q3s818ibiSfrSaUhbBEirHJwkOL8nsCYw38DssF1_nVM-wtAjLCQA=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min za učenje"
+    ]
+   },
+   "es": {
+    "titre": [
+     "DESATASCAR",
+     [
+      {
+       "t": "EL FREGADERO",
+       "couleur": "#3a929a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "0DjC--FJxJw",
+     "titre": "Cómo desatascar el fregadero de la cocina",
+     "chaine": "Occident",
+     "vues": "231 K visualizaciones",
+     "date": "hace 4 años",
+     "duree": "1:48",
+     "avatar": "https://yt3.ggpht.com/OfoCO965juVLheNFFF4lhkKnGoHuOao82dMIrhs6rqj5taWdITwCnl4b-_S58oC9RFrQgU-hzA=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min para aprender"
+    ]
+   },
+   "es-419": {
+    "titre": [
+     "DESTAPAR",
+     [
+      {
+       "t": "EL LAVAPLATOS",
+       "couleur": "#3a929a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "-y1eQxi_JCk",
+     "titre": "Asi de FACIL DESTAPO un LAVAPLATOS muy tapado✅/Como puedo DESTAPAR el fregadero de la cocina Rápido",
+     "chaine": "Como hacer en casa",
+     "vues": "544 k vistas",
+     "date": "hace 4 años",
+     "duree": "2:37",
+     "avatar": "https://yt3.ggpht.com/mGxdeA8QQPRrJg8-nXFyIADtBO0a0bEV6CKQIiORtonc8GApBNT8mVMvL9QSH8XkZGKJuIFMig=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min para aprender"
+    ]
+   },
+   "pl": {
+    "titre": [
+     "UDROŻNIĆ",
+     [
+      {
+       "t": "ODPŁYW",
+       "couleur": "#3a929a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "UH5FOywnCvo",
+     "titre": "Jak odetkać całkowicie zatkany odpływ w umywalce | 3 proste kroki do drożnego odpływu",
+     "chaine": "Take Look",
+     "vues": "160 tys. wyświetleń",
+     "date": "5 lat temu",
+     "duree": "3:52",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_nEKmwsc9fr_67YHQh44UxmJIFGQ8rZmuBYeDPQzOrr1H0=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min nauki"
+    ]
+   },
+   "sk": {
+    "titre": [
+     "VYČISTIŤ",
+     [
+      {
+       "t": "UPCHATÝ ODTOK",
+       "couleur": "#3a929a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "gREwRRmdBzw",
+     "titre": "5 typov ako vyčistiť upchatý odtok",
+     "chaine": "Krtkovanie - Inštalatéri",
+     "vues": "18 tis. zhliadnutí",
+     "date": "pred 4 rokmi",
+     "duree": "1:22",
+     "avatar": "https://yt3.ggpht.com/2xe76s3cVfhWCXDIFAWgRdf82bLNx9OLgGvtxDWc_a7ScuRMfdNI_-hOl20ZkPtWGcmOlqX5Ew=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min na naučenie"
+    ]
+   },
+   "hr": {
+    "titre": [
+     "ODČEPITI",
+     [
+      {
+       "t": "SUDOPER",
+       "couleur": "#3a929a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "Q9wftqoXauU",
+     "titre": "Odcepljivanje odvoda sudopera",
+     "chaine": "Vodoinstalater Osijek",
+     "vues": "45 tis. pregleda",
+     "date": "prije 5 godina",
+     "duree": "0:36",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_lnWEoqE3h3P8nwSkoarhujLYJgb2o96hKfzxA_eb7Cjw=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min za učenje"
+    ]
+   },
+   "sv": {
+    "titre": [
+     "RENSA",
+     [
+      {
+       "t": "STOPP I DISKHON",
+       "couleur": "#3a929a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "2nyn5Gdus7E",
+     "titre": "Så här fixar du ett stopp i diskhon",
+     "chaine": "AB Eidar, Trollhättans Bostadsbolag",
+     "vues": "17 tn visningar",
+     "date": "för 3 år sedan",
+     "duree": "0:56",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_kp3P6lhgWWxbm9z2YifigGe8rKioG0zjMErHbZadqFNw=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min att lära sig"
+    ]
+   },
+   "lv": {
+    "titre": [
+     "NOMAINĪT",
+     [
+      {
+       "t": "HERMĒTIĶI",
+       "couleur": "#3a929a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "Boc4unu30C4",
+     "titre": "Kā samainīt hermētiķi vannasistabā? PENOSIL piedāvā risinājumu!",
+     "chaine": "Wolf Group Latvia",
+     "vues": "20 tūkst. skatījumu",
+     "date": "pirms 7 gadiem",
+     "duree": "0:47",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_lDyvlk8qHg07jXQ4_ZqQyQgg-nG7K05AGnnTJQ6xOuwaM=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min, lai iemācītos"
+    ]
+   },
+   "bg": {
+    "titre": [
+     "ОТПУШИ",
+     [
+      {
+       "t": "МИВКАТА",
+       "couleur": "#3a929a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "JAs3A0klCBU",
+     "titre": "Отпушване на мивка",
+     "chaine": "Mr.Bricolage Bulgaria",
+     "vues": "9 хил. показвания",
+     "date": "преди 10 години",
+     "duree": "1:30",
+     "avatar": "https://yt3.ggpht.com/7bNkj7q-qZUr7F5gZ9y-VTd8k-r2cxM9WSyGObx0VhQKc-9v0cekFkUyYlSgWbHykF1mmuZM_w=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 мин за учене"
+    ]
+   },
+   "fi": {
+    "titre": [
+     "PUHDISTA",
+     [
+      {
+       "t": "VESILUKKO",
+       "couleur": "#3a929a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "dLPSw4GvD0c",
+     "titre": "Viemärin vesilukon puhdistaminen",
+     "chaine": "Basic stuff",
+     "vues": "19 t. katselukertaa",
+     "date": "6 vuotta sitten",
+     "duree": "2:36",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_mBivjE7Ic45VWTDw4PuPRcrAuc27_eu3c99mV3A2Qrkw=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min opetteluun"
+    ]
+   },
+   "lt": {
+    "titre": [
+     "ATKIMŠTI",
+     [
+      {
+       "t": "KANALIZACIJĄ",
+       "couleur": "#3a929a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "hEDh8p8NMoY",
+     "titre": "Kaip atkimšti kanalizacija",
+     "chaine": "Jonas Gedgaudas",
+     "vues": "9,8 tūkst. peržiūrų",
+     "date": "prieš 6 metus",
+     "duree": "1:18",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_neE_5FfG-XL64kE82nCUCYVlwe6in1YHttwEmVu5g=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min mokytis"
+    ]
+   }
+  },
+  {
+   "type": "etape",
+   "fr": {
+    "titre": [
+     "RÉPARER UN",
+     [
+      {
+       "t": "ROBINET QUI FUIT",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "_Ig1uUb4zXY",
+     "titre": "Comment contrôler et changer les joints d'un robinet ? Leroy Merlin",
+     "chaine": "Leroy Merlin",
+     "vues": "267 k vues",
+     "date": "il y a 12 ans",
+     "duree": "3:17",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_mdjlRQIG3NXfQOsS2vWP4eVJ-p1hkSowSU57I7mf1lTg=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min pour apprendre"
+    ]
+   },
+   "en": {
+    "titre": [
+     "FIX A",
+     [
+      {
+       "t": "LEAKY FAUCET",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "0MyvS5lacgE",
+     "titre": "How to fix a dripping tap",
+     "chaine": "B&Q",
+     "vues": "2.1M views",
+     "date": "14 years ago",
+     "duree": "2:06",
+     "avatar": "https://yt3.ggpht.com/K4IsAEbwIekrkAFigaQ-EYMTbSHtlUbvJhSmB76L0wy5cDxtPj7GUzBY2fhA3BFfixxWk-uB550=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min to learn"
+    ]
+   },
+   "de": {
+    "titre": [
+     "WASSERHAHN",
+     [
+      {
+       "t": "REPARIEREN",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "Ccg6P8FNI78",
+     "titre": "Wasserhahn tropft - so repariert oder tauscht man das Ventil! [TOP]",
+     "chaine": "Thomas Krueger",
+     "vues": "141.066 Aufrufe",
+     "date": "vor 3 Jahren",
+     "duree": "1:18",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_lyqf1TqlAaWlooM8TiJYalA-jXw_iXIOk2zsHb5QL0csg=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 Min. zum Lernen"
+    ]
+   },
+   "it": {
+    "titre": [
+     "RIPARARE UN",
+     [
+      {
+       "t": "RUBINETTO",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "3C7siFdG8C0",
+     "titre": "Rubinetto che gocciola - Sostituzione della guarnizione",
+     "chaine": "TechAbility",
+     "vues": "19K visualizzazioni",
+     "date": "4 anni fa",
+     "duree": "4:32",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_lLMEC5DN4r7rG1YYrUnLc_ueGejhsrDCT9MdWk0cnD7Q=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min per imparare"
+    ]
+   },
+   "pt-BR": {
+    "titre": [
+     "CONSERTAR",
+     [
+      {
+       "t": "A TORNEIRA",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "-XVeurLl9l4",
+     "titre": "COMO CONSERTAR TORNEIRA PINGANDO",
+     "chaine": "Perguntas e Respostas",
+     "vues": "118 mil visualizações",
+     "date": "há 9 anos",
+     "duree": "4:09",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_mGC-0I9WnIvaR2kscCMbhOJ3wFG-hOQaXNdInGvdr8TQ=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min para aprender"
+    ]
+   },
+   "tr": {
+    "titre": [
+     "DAMLAYAN",
+     [
+      {
+       "t": "MUSLUĞU ONARMAK",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "KbWzr9cPzZU",
+     "titre": "damlayan musluk tamiri",
+     "chaine": "Tingoo",
+     "vues": "540 B görüntüleme",
+     "date": "10 yıl önce",
+     "duree": "3:22",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_kIbacTaXcJEYbQehdSaHel76QUXhxBhgLvCqKbPUxoSg=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 dakikada öğrenilir"
+    ]
+   },
+   "ro": {
+    "titre": [
+     "SĂ REPARI",
+     [
+      {
+       "t": "ROBINETUL",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "yTVa6PnYCR0",
+     "titre": "Tutorial pas cu pas cum se schimba cartusul bateriei monocomanda de la chiuveta",
+     "chaine": "Webdape",
+     "vues": "159 K vizionări",
+     "date": "acum 9 ani",
+     "duree": "7:30",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_kvs79San-I9tiSUtgx2r2q87IGma2V8eyveKdq87xwscw=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min de învățat"
+    ]
+   },
+   "cs": {
+    "titre": [
+     "VYMĚNIT",
+     [
+      {
+       "t": "KARTUŠI BATERIE",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "DZC6mUdczD8",
+     "titre": "Výměna kartuše ve vodovodní baterii",
+     "chaine": "Aleš Kalabis (OBCHOD-VTP)",
+     "vues": "239 tis. zhlédnutí",
+     "date": "před 8 lety",
+     "duree": "5:01",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_m9ZiPA54lFkTT3OiQ-yzfzIBPHoixeDIoQnJ7V028TUA=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min na naučení"
+    ]
+   },
+   "hu": {
+    "titre": [
+     "CSÖPÖGŐ CSAPOT",
+     [
+      {
+       "t": "MEGJAVÍTANI",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "jz_zknVS5XA",
+     "titre": "Csöpög a csap? itt a megoldás! | Green Cottage DIY BASICS",
+     "chaine": "Green Cottage DIY BASICS",
+     "vues": "49 E megtekintés",
+     "date": "3 évvel ezelőtt",
+     "duree": "5:31",
+     "avatar": "https://yt3.ggpht.com/4ZMZYCtcodCCqWG9oPSLACjbtPOF86HQg6XtVY06bPEK7jydW7FfLGLMomoMIVazoI2fpFgKhw=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 perc a tanuláshoz"
+    ]
+   },
+   "el": {
+    "titre": [
+     "ΦΤΙΑΞΕ ΒΡΥΣΗ",
+     [
+      {
+       "t": "ΠΟΥ ΣΤΑΖΕΙ",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "sc7v4EWTIu0",
+     "titre": "Βρύση που στάζει - Πως αλλάζω το λαστιχάκι",
+     "chaine": "Aritoni DIY",
+     "vues": "62 χιλ. προβολές",
+     "date": "πριν από 2 έτη",
+     "duree": "5:03",
+     "avatar": "https://yt3.ggpht.com/lbbcdNaamB9BDj9NfoMw1yZtohG5DW3aI6EQG8Rs4d9up_fR_IMJ0pn7qLUATBu--hscIkoqlQ=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 λεπτά για να μάθεις"
+    ]
+   },
+   "sr": {
+    "titre": [
+     "POPRAVITI",
+     [
+      {
+       "t": "SLAVINU",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "vjLqMFn060U",
+     "titre": "Kako Popraviti Slavinu Koja Curi? / URADI SAM",
+     "chaine": "Uradi Sam",
+     "vues": "250 hilj. pregleda",
+     "date": "pre 9 godina",
+     "duree": "1:57",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_mNAOZ32v3JNwvBbkUMVx5heRAo1FShVta2TdtpluJuzhs=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min za učenje"
+    ]
+   },
+   "es": {
+    "titre": [
+     "ARREGLAR UN",
+     [
+      {
+       "t": "GRIFO QUE GOTEA",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "oQgcbvSuUTs",
+     "titre": "Cambio de cartucho cerámico monomando - Bricomanía",
+     "chaine": "Bricomania",
+     "vues": "378 K visualizaciones",
+     "date": "hace 8 años",
+     "duree": "1:17",
+     "avatar": "https://yt3.ggpht.com/R1UsGadaPlQmgrLAsMn-Ci_6FofRMxe2Yc1iq3huocKIMc3vN2hhx9j4_N6HkTqNvwY39Bm7TA=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min para aprender"
+    ]
+   },
+   "es-419": {
+    "titre": [
+     "REPARAR UNA",
+     [
+      {
+       "t": "LLAVE QUE GOTEA",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "nDy4z_OwpkA",
+     "titre": "Cómo reparar una llave que gotea",
+     "chaine": "Hágalo Usted Mismo con Sodimac",
+     "vues": "1.1 M de vistas",
+     "date": "hace 9 años",
+     "duree": "0:57",
+     "avatar": "https://yt3.ggpht.com/uaZgosdNrWj9rHiVkUv2-kYWSyFE07KZu7tj-3ICpy4_sG3CBUtSMs-tCeJMufTVCY7ytsxdMQ=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min para aprender"
+    ]
+   },
+   "pl": {
+    "titre": [
+     "NAPRAWIĆ",
+     [
+      {
+       "t": "CIEKNĄCY KRAN",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "RYji3k4jRU0",
+     "titre": "Jak naprawić cieknący kran w kuchni i łazience? | Wymiana uszczelek rowkowych baterii | KFA Armatura",
+     "chaine": "KFA Armatura",
+     "vues": "100 tys. wyświetleń",
+     "date": "2 lata temu",
+     "duree": "2:15",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_meMknnGyEJ0wAnhXpa_ns5_4bHAyk3H1xvMkpMvUadrRw=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min nauki"
+    ]
+   },
+   "sk": {
+    "titre": [
+     "VYMENIŤ",
+     [
+      {
+       "t": "KARTUŠU BATÉRIE",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "2zYh1uW0cJU",
+     "titre": "Ako jednoducho a rýchlo vymeniť kartušu vodovodnej batérie",
+     "chaine": "VODOTECH",
+     "vues": "12 tis. zhliadnutí",
+     "date": "pred 2 rokmi",
+     "duree": "1:39",
+     "avatar": "https://yt3.ggpht.com/0kbyd0ag-hzO8fXVawXADTItY5uqnn55rx2d24KrPlXLhG7W6OdW_xVdMhnaebkVgYBD4K5JNg=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min na naučenie"
+    ]
+   },
+   "hr": {
+    "titre": [
+     "ZAMIJENITI",
+     [
+      {
+       "t": "KARTUŠU SLAVINE",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "UH7BSoGgaUQ",
+     "titre": "Zamjena kartuše na slavini",
+     "chaine": "Vodoinstalater Osijek",
+     "vues": "27 tis. pregleda",
+     "date": "prije 5 godina",
+     "duree": "4:04",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_lnWEoqE3h3P8nwSkoarhujLYJgb2o96hKfzxA_eb7Cjw=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min za učenje"
+    ]
+   },
+   "sv": {
+    "titre": [
+     "BYTA PACKNING",
+     [
+      {
+       "t": "PÅ KRANEN",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "YRiY-STh6oA",
+     "titre": "Byta packning på vattenkranen",
+     "chaine": "Handyman Hultman",
+     "vues": "53 tn visningar",
+     "date": "för 6 år sedan",
+     "duree": "4:59",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_kk8V5JizwpPVjPiePMIBxzeFbyhalLNR3advweJTKPHw=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min att lära sig"
+    ]
+   },
+   "lv": {
+    "titre": [
+     "IZTĪRĪT",
+     [
+      {
+       "t": "KRĀNA AERATORU",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "vUKmmE_q9uA",
+     "titre": "Jaucējkrāna aeratora tīrīšana - Water faucet aerator cleaning",
+     "chaine": "Vizdaris",
+     "vues": "1,2 tūkst. skatījumu",
+     "date": "pirms 16 gadiem",
+     "duree": "2:12",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_lyiPVpD9e_GkNb64b09qx4i3HHtqiVch03YCKXbLym=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min, lai iemācītos"
+    ]
+   },
+   "bg": {
+    "titre": [
+     "ПОПРАВИ",
+     [
+      {
+       "t": "ТЕЧАЩ КРАН",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "2IutxDBGWmI",
+     "titre": "Ремонт на течащи кранчета на смесител в банята / кухнята",
+     "chaine": "Направи си сам",
+     "vues": "18 хил. показвания",
+     "date": "преди 3 години",
+     "duree": "1:51",
+     "avatar": "https://yt3.ggpht.com/Fw0gZ0mjzFjKC1CLebnU1b2QbAzhDtlfOcMPPMLkOW7ViziEIggBOaE_pdYR4TwmS35NXU24fg=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 мин за учене"
+    ]
+   },
+   "fi": {
+    "titre": [
+     "VAIHDA HANAN",
+     [
+      {
+       "t": "TIIVISTEET",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "M3FLOXe9owE",
+     "titre": "Oras Suomi - Keittiöhanan tiivisteiden vaihto",
+     "chaine": "Oras International",
+     "vues": "309 t. katselukertaa",
+     "date": "13 vuotta sitten",
+     "duree": "2:08",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_nqjqZPUNd-pVHgSLF9jqTSYgcHqmApiClIyG73_bH_kLg=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min opetteluun"
+    ]
+   },
+   "lt": {
+    "titre": [
+     "PAKEISTI",
+     [
+      {
+       "t": "MAIŠYTUVO KASETĘ",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "zjRT6BCFfYo",
+     "titre": "Jaukurai Vandens maišytuvo kasetės keitimas",
+     "chaine": "Jaukurai",
+     "vues": "28 tūkst. peržiūrų",
+     "date": "prieš 14 metų",
+     "duree": "1:41",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_lqmBER53i-EKWoxQMKRjYKzbsxXQ3lVv5wr_eLY1jQHw=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min mokytis"
+    ]
+   }
+  },
+  {
+   "type": "etape",
+   "fr": {
+    "titre": [
+     "REBOUCHER",
+     [
+      {
+       "t": "UN TROU",
+       "couleur": "#a9715d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "4Qvvcmdrpm8",
+     "titre": "Comment reboucher une fissure ou un trou ?",
+     "chaine": "Maison & Travaux",
+     "vues": "549 k vues",
+     "date": "il y a 11 ans",
+     "duree": "2:00",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_nW_Ia6c5BmnkGT2S585GdJBonOXNcrcMii24ol8LjV6bs=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "20 min pour apprendre"
+    ]
+   },
+   "en": {
+    "titre": [
+     "PATCH",
+     [
+      {
+       "t": "A HOLE",
+       "couleur": "#a9715d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "Fdy9uRvpI-E",
+     "titre": "How to Repair Drywall",
+     "chaine": "Lowe's Home Improvement",
+     "vues": "7.5M views",
+     "date": "11 years ago",
+     "duree": "3:10",
+     "avatar": "https://yt3.ggpht.com/3IMXuKaa7NJS66xVhwJunUN-M_kY_9S5V3wfXM5lGZvB-IAMhWCSQo5mO96VCi6RMk9i8NNdSIw=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "20 min to learn"
+    ]
+   },
+   "de": {
+    "titre": [
+     "LÖCHER",
+     [
+      {
+       "t": "ZUSPACHTELN",
+       "couleur": "#a9715d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "FXkBKoNPmeE",
+     "titre": "Wände spachteln und ausbessern | OBI",
+     "chaine": "OBI HowTo",
+     "vues": "359.643 Aufrufe",
+     "date": "vor 5 Jahren",
+     "duree": "7:20",
+     "avatar": "https://yt3.ggpht.com/BUeQSI6ao9bqDSb5WAh9eYPGDnzPuvbYbFULr-kA1DvDJeI340Pm8VC8Rpui2KJ-mIHePpVh=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "20 Min. zum Lernen"
+    ]
+   },
+   "it": {
+    "titre": [
+     "STUCCARE",
+     [
+      {
+       "t": "UN BUCO",
+       "couleur": "#a9715d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "Z_9l9OdnAmM",
+     "titre": "Come Stuccare un Foro sul Muro",
+     "chaine": "Last Action Maker",
+     "vues": "202K visualizzazioni",
+     "date": "4 anni fa",
+     "duree": "6:35",
+     "avatar": "https://yt3.ggpht.com/TwnDhEVhcbTKD__XaoHiyiSyLPsN0K0HzUdFk65-ofkxVmzJKp-lC1Tl39RF-VDSkZvXe8LFcQ=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "20 min per imparare"
+    ]
+   },
+   "pt-BR": {
+    "titre": [
+     "TAPAR",
+     [
+      {
+       "t": "BURACOS",
+       "couleur": "#a9715d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "dEwNeNaZG3o",
+     "titre": "Como Tapar Buracos e Furos na Parede de Forma Rápida e Fácil",
+     "chaine": "Universidade da Pintura",
+     "vues": "282 mil visualizações",
+     "date": "há 5 anos",
+     "duree": "5:24",
+     "avatar": "https://yt3.ggpht.com/7otrxXnXukQZer6sRNZAykDYW8eDmS203oibjh9MaTLxs4HAcgl0cV1lAsXfBeU_p4qlJFJ8vEA=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "20 min para aprender"
+    ]
+   },
+   "tr": {
+    "titre": [
+     "DUVAR DELİĞİ",
+     [
+      {
+       "t": "KAPATMAK",
+       "couleur": "#a9715d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "IJaNXxPu1rc",
+     "titre": "Dübel Deliği Kapatma. Duvardaki Büyük Delikler Nasıl Kapatılır? Duvar Delik Kapatma Macunu Hazırlama",
+     "chaine": "Benim Evim",
+     "vues": "65 B görüntüleme",
+     "date": "3 yıl önce",
+     "duree": "2:32",
+     "avatar": "https://yt3.ggpht.com/y7Rj4Ns8CKYJ9qXKT5Za0sGi4GCiyob85xrr37CrqujsTegK50rdMufseKu4bA-j5XEhtiSOAQ=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "20 dakikada öğrenilir"
+    ]
+   },
+   "ro": {
+    "titre": [
+     "SĂ ASTUPI",
+     [
+      {
+       "t": "GĂURI ÎN PERETE",
+       "couleur": "#a9715d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "H-WG2uyKbSE",
+     "titre": "Cum astupam gaurile din pereti, cu glet si spaclu",
+     "chaine": "Gospodarul Casei",
+     "vues": "47 K vizionări",
+     "date": "acum 3 ani",
+     "duree": "8:06",
+     "avatar": "https://yt3.ggpht.com/ggQgOJgKPD0Jk1qL_hh-FwNXSfFyY38NTRcGJWt0neDNIiDumyZHFhYTQ7LzaNUHq74buoaN=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "20 min de învățat"
+    ]
+   },
+   "cs": {
+    "titre": [
+     "OPRAVIT",
+     [
+      {
+       "t": "DÍRU VE ZDI",
+       "couleur": "#a9715d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "y2I9yzJ-Gfw",
+     "titre": "Rigips praxe z dílny: JAK OPRAVIT DÍRU V SÁDROKARTONU",
+     "chaine": "Rigips CZ",
+     "vues": "25 tis. zhlédnutí",
+     "date": "před 4 lety",
+     "duree": "1:42",
+     "avatar": "https://yt3.ggpht.com/1eX5mEmvSbFl_hz2Hvosy4Et2av6yzL9xCPh-xkjL4PJt7qHpjmOh36hhDyVcBcLpbtev8Mw=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "20 min na naučení"
+    ]
+   },
+   "hu": {
+    "titre": [
+     "FALI LYUKAT",
+     [
+      {
+       "t": "BETÖMNI",
+       "couleur": "#a9715d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "_-_RMHjYPT0",
+     "titre": "Falhibák, lyukak, repedések javítása",
+     "chaine": "Dulux Let's Colour HU",
+     "vues": "74 E megtekintés",
+     "date": "6 évvel ezelőtt",
+     "duree": "0:48",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_kefvpjlzuSwiCCI07jH7BKcaYC0W51BTxZecq4PiyXlGI=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "20 perc a tanuláshoz"
+    ]
+   },
+   "el": {
+    "titre": [
+     "ΚΛΕΙΣΕ",
+     [
+      {
+       "t": "ΤΡΥΠΕΣ ΣΤΟΝ ΤΟΙΧΟ",
+       "couleur": "#a9715d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "6sHCWsWD3vw",
+     "titre": "Το απόλυτο όπλο για τις τρύπες στους τοίχους",
+     "chaine": "Homade",
+     "vues": "56 χιλ. προβολές",
+     "date": "πριν από 2 έτη",
+     "duree": "5:57",
+     "avatar": "https://yt3.ggpht.com/znZHAgzpl8qtx9VAHqbS7B05aXWa-zVhvFGzCdgURa-cKNVJ-cE7dkak6V6GWFfpRSflCVxz=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "20 λεπτά για να μάθεις"
+    ]
+   },
+   "sr": {
+    "titre": [
+     "ZAKRPITI",
+     [
+      {
+       "t": "RUPU U ZIDU",
+       "couleur": "#a9715d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "hHNJRSs3rWA",
+     "titre": "KAKO DA POPUNITE RUPU U ZIDU?",
+     "chaine": "Maxima",
+     "vues": "8,5 hilj. pregleda",
+     "date": "pre 3 godine",
+     "duree": "1:25",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_njT3tIzh4Wg6fwZgejnk-00rsvl0Kb6T8aBV03BEOe9Q=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "20 min za učenje"
+    ]
+   },
+   "es": {
+    "titre": [
+     "TAPAR",
+     [
+      {
+       "t": "AGUJEROS",
+       "couleur": "#a9715d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "cvgqnqI9zHs",
+     "titre": "Microconsejo \"Cómo tapar agujeros en las paredes\"",
+     "chaine": "HomeServe Iberia",
+     "vues": "83 K visualizaciones",
+     "date": "hace 9 años",
+     "duree": "0:34",
+     "avatar": "https://yt3.ggpht.com/r-RN2_MTZJGusD69xaST3u5tAuyeaPst67ezVTQITi5fO2C-ooBebmbqeh-ZwiswGs6dWwXC=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "20 min para aprender"
+    ]
+   },
+   "es-419": {
+    "titre": [
+     "RESANAR",
+     [
+      {
+       "t": "HOYOS EN LA PARED",
+       "couleur": "#a9715d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "8ZuJuuI_pJ8",
+     "titre": "Como RESANAR hoyos en pared | Fácil y Rápido |  Arturo Mendez",
+     "chaine": "Arturo Mendez DIY",
+     "vues": "515 k vistas",
+     "date": "hace 6 años",
+     "duree": "6:22",
+     "avatar": "https://yt3.ggpht.com/ppygtEosAIk7oQvWoeuIdeHr8fOMq-Kx00cOgHMUy1ICZM84lVnRQ6-NbQmjytACFAZjtFMdoQ=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "20 min para aprender"
+    ]
+   },
+   "pl": {
+    "titre": [
+     "ZASZPACHLOWAĆ",
+     [
+      {
+       "t": "DZIURĘ",
+       "couleur": "#a9715d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "4yJ8_LvIAnU",
+     "titre": "Dziury w ścianie, uszkodzona ściana - pokazujemy jak ją naprawić - DOMOWE SOS",
+     "chaine": "Murator tv",
+     "vues": "535 tys. wyświetleń",
+     "date": "10 lat temu",
+     "duree": "4:11",
+     "avatar": "https://yt3.ggpht.com/Wx7XoGsoEAhQI4-19il49npW83gOvT-ryUhVEHHDDcG0ch2MAKz5Kw8GRJWGgVOe1A0zgAU4EA=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "20 min nauki"
+    ]
+   },
+   "sk": {
+    "titre": [
+     "OPRAVIŤ",
+     [
+      {
+       "t": "DIERY V STENE",
+       "couleur": "#a9715d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "TwD5PsyUupE",
+     "titre": "Fixujeme diery v stene alebo ako opraviť diery a ryhy, skrášliť inštaláciu, ... [M.T.J. Show]",
+     "chaine": "M.T.J.",
+     "vues": "30 tis. zhliadnutí",
+     "date": "pred 7 rokmi",
+     "duree": "15:48",
+     "avatar": "https://yt3.ggpht.com/0DY-3N-7Wc4Q1fsl0Q3nDLt-cvV42Nl_SicvBW8Z4M315cMQQ7XmHaZss8VDTUvAiwNBoyhrcMU=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "20 min na naučenie"
+    ]
+   },
+   "hr": {
+    "titre": [
+     "ZAKRPATI",
+     [
+      {
+       "t": "RUPU U ZIDU",
+       "couleur": "#a9715d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "XjQD-sRWC20",
+     "titre": "Uradi sam - Krpanje rupe u zidu - Majstorska Radionica by Pevex",
+     "chaine": "Pevex",
+     "vues": "94 tis. pregleda",
+     "date": "prije 4 godine",
+     "duree": "2:33",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_lesWaPMxrHYeTf85AXfLoV1h75-dM4xc91bsS4k8OYE_k=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "20 min za učenje"
+    ]
+   },
+   "sv": {
+    "titre": [
+     "LAGA",
+     [
+      {
+       "t": "HÅL I VÄGGEN",
+       "couleur": "#a9715d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "af6Bi22XcIs",
+     "titre": "Så här reparerar du hål i väggen med punktspackling",
+     "chaine": "Flügger Sverige",
+     "vues": "169 tn visningar",
+     "date": "för 10 år sedan",
+     "duree": "0:51",
+     "avatar": "https://yt3.ggpht.com/S6C82_fNd3sFK8FR18e_ovNm3k6E5rYM-9j6w1L509WzgyFl0yVWtknwPkmrT6FWedUl4_6CEg=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "20 min att lära sig"
+    ]
+   },
+   "lv": {
+    "titre": [
+     "NOŠPAKTELĒT",
+     [
+      {
+       "t": "SIENU",
+       "couleur": "#a9715d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "lb8IdmdMqJw",
+     "titre": "Sienu špaktelēšana.Kā nošpaktelēt sienu",
+     "chaine": "Andris Ramba",
+     "vues": "35 tūkst. skatījumu",
+     "date": "pirms 6 gadiem",
+     "duree": "6:29",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_lheA_vF2RVWaVRkwHDZjJudO_8_fGzB7oTuGDSgbycgQ=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "20 min, lai iemācītos"
+    ]
+   },
+   "bg": {
+    "titre": [
+     "ЗАМАЖИ",
+     [
+      {
+       "t": "ДУПКИ В СТЕНАТА",
+       "couleur": "#a9715d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "7xYaCJv6exQ",
+     "titre": "Как да замажем дупки от дюбели?",
+     "chaine": "MANA BULGARIA",
+     "vues": "5 хил. показвания",
+     "date": "преди 6 години",
+     "duree": "5:02",
+     "avatar": "https://yt3.ggpht.com/nOrRsPBBk3RT6KTFcBPijvRDTa_Qkk3jCrf75eZKAaUypr5TI98pQGKmY91vaqJjiwHidpoXYQ=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "20 мин за учене"
+    ]
+   },
+   "fi": {
+    "titre": [
+     "PAIKKAA",
+     [
+      {
+       "t": "SEINÄN REIÄT",
+       "couleur": "#a9715d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "e515i4v7U_U",
+     "titre": "Seinän kolojen ja reikien paikkaaminen",
+     "chaine": "KRautaSuomi",
+     "vues": "26 t. katselukertaa",
+     "date": "3 vuotta sitten",
+     "duree": "0:37",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_kXmKde3IgfxR3cAnUh-QMLbvj-VuPOK068u2vlMRldfQ=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "20 min opetteluun"
+    ]
+   },
+   "lt": {
+    "titre": [
+     "NUGLAISTYTI",
+     [
+      {
+       "t": "SIENAS",
+       "couleur": "#a9715d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "JP04Q43Nja0",
+     "titre": "Sienų glaistymas",
+     "chaine": "ASA.LT TV",
+     "vues": "9,6 tūkst. peržiūrų",
+     "date": "prieš 1 metus",
+     "duree": "22:50",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_kvMxWuhjuwnIBGiBFL-WDeeVykPqfJ4TGDq7SbDets3A=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "20 min mokytis"
+    ]
+   }
+  },
+  {
+   "type": "etape",
+   "app": "sophia",
+   "fr": {
+    "titre": [
+     "BRICOLER",
+     [
+      {
+       "t": "SA CULTURE",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "apprends un truc nouveau",
+      "chaque jour."
+     ]
+    },
+    "sous": [
+     "5 min par jour"
+    ]
+   },
+   "en": {
+    "titre": [
+     "TUNE UP",
+     [
+      {
+       "t": "YOUR MIND",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "learn something new",
+      "every day."
+     ]
+    },
+    "sous": [
+     "5 min a day"
+    ]
+   },
+   "de": {
+    "titre": [
+     "DIE BILDUNG",
+     [
+      {
+       "t": "AUFMÖBELN",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "lern jeden Tag",
+      "etwas Neues."
+     ]
+    },
+    "sous": [
+     "5 Min. am Tag"
+    ]
+   },
+   "it": {
+    "titre": [
+     "RINFRESCARE",
+     [
+      {
+       "t": "LA CULTURA",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "impara qualcosa di nuovo",
+      "ogni giorno."
+     ]
+    },
+    "sous": [
+     "5 min al giorno"
+    ]
+   },
+   "pt-BR": {
+    "titre": [
+     "TURBINAR",
+     [
+      {
+       "t": "A CULTURA",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "aprenda algo novo",
+      "todo dia."
+     ]
+    },
+    "sous": [
+     "5 min por dia"
+    ]
+   },
+   "tr": {
+    "titre": [
+     "ZİHNİNİ",
+     [
+      {
+       "t": "ÇALIŞTIRMAK",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "her gün yeni",
+      "bir şey öğren."
+     ]
+    },
+    "sous": [
+     "günde 5 dk"
+    ]
+   },
+   "ro": {
+    "titre": [
+     "SĂ-ȚI CREȘTI",
+     [
+      {
+       "t": "CULTURA",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "învață ceva nou",
+      "în fiecare zi."
+     ]
+    },
+    "sous": [
+     "5 min pe zi"
+    ]
+   },
+   "cs": {
+    "titre": [
+     "TRÉNOVAT",
+     [
+      {
+       "t": "HLAVU",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "nauč se každý den",
+      "něco nového."
+     ]
+    },
+    "sous": [
+     "5 min denně"
+    ]
+   },
+   "hu": {
+    "titre": [
+     "EDZENI",
+     [
+      {
+       "t": "AZ AGYAD",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "tanulj valami újat",
+      "minden nap."
+     ]
+    },
+    "sous": [
+     "napi 5 perc"
+    ]
+   },
+   "el": {
+    "titre": [
+     "ΓΥΜΝΑΣΕ",
+     [
+      {
+       "t": "ΤΟ ΜΥΑΛΟ",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "μάθε κάτι καινούργιο",
+      "κάθε μέρα."
+     ]
+    },
+    "sous": [
+     "5 λεπτά τη μέρα"
+    ]
+   },
+   "sr": {
+    "titre": [
+     "TRENIRATI",
+     [
+      {
+       "t": "MOZAK",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "nauči nešto novo",
+      "svaki dan."
+     ]
+    },
+    "sous": [
+     "5 min dnevno"
+    ]
+   },
+   "es": {
+    "titre": [
+     "ENTRENAR",
+     [
+      {
+       "t": "LA MENTE",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "aprende algo nuevo",
+      "cada día."
+     ]
+    },
+    "sous": [
+     "5 min al día"
+    ]
+   },
+   "es-419": {
+    "titre": [
+     "ENTRENAR",
+     [
+      {
+       "t": "LA MENTE",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "aprende algo nuevo",
+      "todos los días."
+     ]
+    },
+    "sous": [
+     "5 min al día"
+    ]
+   },
+   "pl": {
+    "titre": [
+     "TRENOWAĆ",
+     [
+      {
+       "t": "GŁOWĘ",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "naucz się czegoś",
+      "nowego każdego dnia."
+     ]
+    },
+    "sous": [
+     "5 min dziennie"
+    ]
+   },
+   "sk": {
+    "titre": [
+     "TRÉNOVAŤ",
+     [
+      {
+       "t": "HLAVU",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "nauč sa každý deň",
+      "niečo nové."
+     ]
+    },
+    "sous": [
+     "5 min denne"
+    ]
+   },
+   "hr": {
+    "titre": [
+     "TRENIRATI",
+     [
+      {
+       "t": "MOZAK",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "nauči nešto novo",
+      "svaki dan."
+     ]
+    },
+    "sous": [
+     "5 min dnevno"
+    ]
+   },
+   "sv": {
+    "titre": [
+     "TRÄNA",
+     [
+      {
+       "t": "HJÄRNAN",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "lär dig något nytt",
+      "varje dag."
+     ]
+    },
+    "sous": [
+     "5 min om dagen"
+    ]
+   },
+   "lv": {
+    "titre": [
+     "TRENĒT",
+     [
+      {
+       "t": "PRĀTU",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "uzzini ko jaunu",
+      "katru dienu."
+     ]
+    },
+    "sous": [
+     "5 min dienā"
+    ]
+   },
+   "bg": {
+    "titre": [
+     "ТРЕНИРАЙ",
+     [
+      {
+       "t": "УМА СИ",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "научи нещо ново",
+      "всеки ден."
+     ]
+    },
+    "sous": [
+     "5 мин на ден"
+    ]
+   },
+   "fi": {
+    "titre": [
+     "TREENAA",
+     [
+      {
+       "t": "AIVOJASI",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "opi jotain uutta",
+      "joka päivä."
+     ]
+    },
+    "sous": [
+     "5 min päivässä"
+    ]
+   },
+   "lt": {
+    "titre": [
+     "TRENIRUOK",
+     [
+      {
+       "t": "PROTĄ",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "išmok ką nors naujo",
+      "kiekvieną dieną."
+     ]
+    },
+    "sous": [
+     "5 min per dieną"
+    ]
+   }
+  },
+  {
+   "type": "etape",
+   "fr": {
+    "titre": [
+     "RÉPARER LA",
+     [
+      {
+       "t": "CHASSE D'EAU",
+       "couleur": "#d0a239"
+      }
+     ]
+    ],
+    "video": {
+     "id": "GoawzFxp0Iw",
+     "titre": "WC qui fuit eau coule et se remplit lentement (flotteur fuite d'eau du joint Diaphragme Rondelle)",
+     "chaine": "bricovideo.ovh",
+     "vues": "860 k vues",
+     "date": "il y a 6 ans",
+     "duree": "3:05",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_nf_mSzVkUcxK41nBG-S4XJ4u1tT73fVWyU_rSxlqozEA=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min pour apprendre"
+    ]
+   },
+   "en": {
+    "titre": [
+     "FIX A",
+     [
+      {
+       "t": "RUNNING TOILET",
+       "couleur": "#d0a239"
+      }
+     ]
+    ],
+    "video": {
+     "id": "MOKn9j6cmZ4",
+     "titre": "How to Fix a Running Toilet",
+     "chaine": "Dad, how do I?",
+     "vues": "1.4M views",
+     "date": "6 years ago",
+     "duree": "4:22",
+     "avatar": "https://yt3.ggpht.com/yUgLBMhcFWIXszs2BOojkGbNhLkj5yM1RAgpR3pYf7NeQZGAKhRAHDBQvTlXI433eEiAmbGX5A=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min to learn"
+    ]
+   },
+   "de": {
+    "titre": [
+     "SPÜLKASTEN",
+     [
+      {
+       "t": "REPARIEREN",
+       "couleur": "#d0a239"
+      }
+     ]
+    ],
+    "video": {
+     "id": "Wy5Obkg_NTg",
+     "titre": "Spülkasten vom WC selbst reparieren",
+     "chaine": "Ricos Tipp",
+     "vues": "583.650 Aufrufe",
+     "date": "vor 12 Jahren",
+     "duree": "4:29",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_kG82ZJqnYR1LFaLwU6gEyfBwLW4YO9iWFOjEshT9PB6RMv=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 Min. zum Lernen"
+    ]
+   },
+   "it": {
+    "titre": [
+     "AGGIUSTARE",
+     [
+      {
+       "t": "LO SCIACQUONE",
+       "couleur": "#d0a239"
+      }
+     ]
+    ],
+    "video": {
+     "id": "m7JjqL55hbQ",
+     "titre": "Perchè la cassetta di scarico  wc gocciola? Ecco cosa fare",
+     "chaine": "Manutenzione casa e giardinaggio fai da te",
+     "vues": "558K visualizzazioni",
+     "date": "8 anni fa",
+     "duree": "3:39",
+     "avatar": "https://yt3.ggpht.com/q2Nxomx5msapi_jChGWy2RYU3WeoNKXXpFoySkqhfgNkoP5NC14z0ucdobNlo8pKtD83Nk__nsw=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min per imparare"
+    ]
+   },
+   "pt-BR": {
+    "titre": [
+     "CONSERTAR A",
+     [
+      {
+       "t": "CAIXA ACOPLADA",
+       "couleur": "#d0a239"
+      }
+     ]
+    ],
+    "video": {
+     "id": "I5G4nP-UDY8",
+     "titre": "Vazamento caixa acoplada - Como eliminar [PASSO A PASSO]",
+     "chaine": "Trabalho Doméstico",
+     "vues": "729 mil visualizações",
+     "date": "há 4 anos",
+     "duree": "6:51",
+     "avatar": "https://yt3.ggpht.com/ECeq63YjzHQG609FcDF947YbBdScIWA5jIcBNTg8shDHmqj18ajyfw701qO_kq2OlHD3HjULDA=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min para aprender"
+    ]
+   },
+   "tr": {
+    "titre": [
+     "KLOZETİ",
+     [
+      {
+       "t": "TAMİR ETMEK",
+       "couleur": "#d0a239"
+      }
+     ]
+    ],
+    "video": {
+     "id": "U3uNRutqttg",
+     "titre": "Klozet Su Kaçırıyorsa Çok Basit Tamiri Kendin Yap - Klozet Su Kaçırıyor, Sifon Su Kaçırıyor Çözümü",
+     "chaine": "Tesisatçı Genç",
+     "vues": "1,3 Mn görüntüleme",
+     "date": "2 yıl önce",
+     "duree": "6:31",
+     "avatar": "https://yt3.ggpht.com/RPlfZ4MmZVKOixOVyoLWQyGQSnb8IzSh4lBvzD6Vln_OAmKCmc5sySLT5g0FkELOtPxkOoeeyA=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 dakikada öğrenilir"
+    ]
+   },
+   "ro": {
+    "titre": [
+     "SĂ REPARI",
+     [
+      {
+       "t": "REZERVORUL WC",
+       "couleur": "#d0a239"
+      }
+     ]
+    ],
+    "video": {
+     "id": "BFTTBuwFs7o",
+     "titre": "Cum se schimba mecanismul de evacuare din rezervorul WC - Tutorial Video Leroy Merlin",
+     "chaine": "Leroy Merlin România",
+     "vues": "205 K vizionări",
+     "date": "acum 9 ani",
+     "duree": "2:53",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_mNEbhag4yTr9Wmwr0pHR-QCP0BSJ15JazWYdLEy_vrR44=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min de învățat"
+    ]
+   },
+   "cs": {
+    "titre": [
+     "OPRAVIT",
+     [
+      {
+       "t": "PROTÉKAJÍCÍ WC",
+       "couleur": "#d0a239"
+      }
+     ]
+    ],
+    "video": {
+     "id": "W-qu3wUkrYk",
+     "titre": "Co dělat, když začne protékat WC Geberit ve zdi - demontáž, čištění a montáž (Dílna pro začátečníky)",
+     "chaine": "Dominik Shaim",
+     "vues": "113 tis. zhlédnutí",
+     "date": "před 1 rokem",
+     "duree": "11:20",
+     "avatar": "https://yt3.ggpht.com/Dp59uLRwnfEjV7X4XI8UYQUXV3gpLsKGww4h2tcMEIG7gcfIkA8o_bbv3mt2fUTKhqO4Hic1=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min na naučení"
+    ]
+   },
+   "hu": {
+    "titre": [
+     "WC-TARTÁLYT",
+     [
+      {
+       "t": "MEGJAVÍTANI",
+       "couleur": "#d0a239"
+      }
+     ]
+    ],
+    "video": {
+     "id": "PMJYDeYZWRg",
+     "titre": "Wc tartály javítása",
+     "chaine": "Péter Makkos",
+     "vues": "39 E megtekintés",
+     "date": "3 évvel ezelőtt",
+     "duree": "1:39",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_m3Ax-phR3spqJ0EIydq6ZBKLXWFSNZl43YRDUpcTs=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 perc a tanuláshoz"
+    ]
+   },
+   "el": {
+    "titre": [
+     "ΦΤΙΑΞΕ",
+     [
+      {
+       "t": "ΤΟ ΚΑΖΑΝΑΚΙ",
+       "couleur": "#d0a239"
+      }
+     ]
+    ],
+    "video": {
+     "id": "2hhUXHcmn2U",
+     "titre": "mastorakos: ΕΠΙΣΚΕΥΗ ΔΙΑΡΡΟΗΣ ΣΕ ΚΑΖΑΝΑΚΙ",
+     "chaine": "mastorakos",
+     "vues": "51 χιλ. προβολές",
+     "date": "πριν από 5 έτη",
+     "duree": "2:49",
+     "avatar": "https://yt3.ggpht.com/AYpN1pL72XnE9yDjDjQqrqQDF07vOCQ3rhEPi94tNm1iG7Puy2SJyckQNvlKGJxpE_z7BYEd=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 λεπτά για να μάθεις"
+    ]
+   },
+   "sr": {
+    "titre": [
+     "POPRAVITI",
+     [
+      {
+       "t": "VODOKOTLIĆ",
+       "couleur": "#d0a239"
+      }
+     ]
+    ],
+    "video": {
+     "id": "6ttfZd_q8u0",
+     "titre": "Popravka vodokotlića koji stalno puni i preliva – zamena mehanizma plovka za 3 minuta!",
+     "chaine": "Marko Radulovic",
+     "vues": "93 hilj. pregleda",
+     "date": "pre 5 godina",
+     "duree": "4:19",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_l6l7FsyzphBt16M8xn4QNaeNZ7sKBVxS7YMnqAkwXHUmA=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min za učenje"
+    ]
+   },
+   "es": {
+    "titre": [
+     "ARREGLAR",
+     [
+      {
+       "t": "LA CISTERNA",
+       "couleur": "#d0a239"
+      }
+     ]
+    ],
+    "video": {
+     "id": "ECJN_8JQqio",
+     "titre": "Cómo reparar fuga en cisterna ¡Guía paso a paso! | LEROY MERLIN",
+     "chaine": "Leroy Merlin España",
+     "vues": "1,9 M de visualizaciones",
+     "date": "hace 10 años",
+     "duree": "3:35",
+     "avatar": "https://yt3.ggpht.com/_UMeybp5CYzsMhyWrddPWitD2iobGHdShX74ReFZ6chFZsjjPdYcN29Wx75euyugPHWDVagIyA=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min para aprender"
+    ]
+   },
+   "es-419": {
+    "titre": [
+     "ARREGLAR",
+     [
+      {
+       "t": "EL INODORO",
+       "couleur": "#d0a239"
+      }
+     ]
+    ],
+    "video": {
+     "id": "TSiecO7uRLc",
+     "titre": "Cómo arreglar un inodoro que no llena parte 1",
+     "chaine": "MN Home Center",
+     "vues": "2.4 M de vistas",
+     "date": "hace 9 años",
+     "duree": "1:56",
+     "avatar": "https://yt3.ggpht.com/lPfAIjng6mZSojtq7D_txEOObrSpPUIcwDZ2dfwUA318MkzF7D_qcHjv6egGPenNzVpDxj4o=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min para aprender"
+    ]
+   },
+   "pl": {
+    "titre": [
+     "NAPRAWIĆ",
+     [
+      {
+       "t": "SPŁUCZKĘ",
+       "couleur": "#d0a239"
+      }
+     ]
+    ],
+    "video": {
+     "id": "NLnaD7MMlD0",
+     "titre": "Cieknąca woda w toalecie - Naprawa Usterki",
+     "chaine": "Akademia majsterkowicza",
+     "vues": "430 tys. wyświetleń",
+     "date": "6 lat temu",
+     "duree": "4:23",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_n9KKLKNxEVNhJGfOH4v3thELwHH4eYsWoSz-LSelpa_sE=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min nauki"
+    ]
+   },
+   "sk": {
+    "titre": [
+     "NASTAVIŤ",
+     [
+      {
+       "t": "OVISNUTÉ DVERE",
+       "couleur": "#d0a239"
+      }
+     ]
+    ],
+    "video": {
+     "id": "2-EXxa3z0zI",
+     "titre": "Nastavenie ovisnutých  interiérových dverí",
+     "chaine": "Garážmajster Majo",
+     "vues": "27 tis. zhliadnutí",
+     "date": "pred 2 rokmi",
+     "duree": "5:59",
+     "avatar": "https://yt3.ggpht.com/P6edk8W9ENEvPvenetvoZz4xn9oI45yrruQKZCYQ4-DHPPx8e58MQwdOIbBqo8ep28LkXYw=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min na naučenie"
+    ]
+   },
+   "hr": {
+    "titre": [
+     "POPRAVITI",
+     [
+      {
+       "t": "VODOKOTLIĆ",
+       "couleur": "#d0a239"
+      }
+     ]
+    ],
+    "video": {
+     "id": "VzEK6mWk9Lk",
+     "titre": "Ugradbeni vodokotlić pušta vodu, riješite problem sami BEZ POTREBE ZA MAJSTOROM",
+     "chaine": "Keramičar, zašto ne!? Tile setter, why not!?",
+     "vues": "466 tis. pregleda",
+     "date": "prije 4 godine",
+     "duree": "15:40",
+     "avatar": "https://yt3.ggpht.com/UPA1CtSTI9H-dSu6UDx3ZFOHmT3ru6kg56mlh18HbyXy73YerRUr0q34NkkIHZ2_E1thjCmvzg=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min za učenje"
+    ]
+   },
+   "sv": {
+    "titre": [
+     "FIXA EN",
+     [
+      {
+       "t": "RINNANDE TOALETT",
+       "couleur": "#d0a239"
+      }
+     ]
+    ],
+    "video": {
+     "id": "1iREQXh3_1w",
+     "titre": "Felsökning av en rinnande toalett och rengöring av membranet i inloppsventilen",
+     "chaine": "Gustavsberg badrum Sverige",
+     "vues": "101 tn visningar",
+     "date": "för 6 år sedan",
+     "duree": "3:02",
+     "avatar": "https://yt3.ggpht.com/ce5EGCEEFAP0b6hoDNBDRrwKdeDKxWdyJCO3S4flK4VW4anQ6irxOW11gpuaCErI65PcQ-TUXe8=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min att lära sig"
+    ]
+   },
+   "lv": {
+    "titre": [
+     "NOREGULĒT",
+     [
+      {
+       "t": "ĀRDURVIS",
+       "couleur": "#d0a239"
+      }
+     ]
+    ],
+    "video": {
+     "id": "WdzoM8-eQik",
+     "titre": "Kā pašam regulēt savas ārdurvis?",
+     "chaine": "Eirodurvis",
+     "vues": "1 tūkst. skatījumu",
+     "date": "pirms 1 gada",
+     "duree": "2:04",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_lfTd1vlrqN1A_wqZ8T5PRsA9_4_0vJun_vDwsWUb3QOw=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min, lai iemācītos"
+    ]
+   },
+   "bg": {
+    "titre": [
+     "ПОПРАВИ",
+     [
+      {
+       "t": "КАЗАНЧЕТО",
+       "couleur": "#d0a239"
+      }
+     ]
+    ],
+    "video": {
+     "id": "wRxoAJrAe0Q",
+     "titre": "Поправяне на теч от тоалетното казанче",
+     "chaine": "Mr.Bricolage Bulgaria",
+     "vues": "163 хил. показвания",
+     "date": "преди 10 години",
+     "duree": "2:25",
+     "avatar": "https://yt3.ggpht.com/7bNkj7q-qZUr7F5gZ9y-VTd8k-r2cxM9WSyGObx0VhQKc-9v0cekFkUyYlSgWbHykF1mmuZM_w=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 мин за учене"
+    ]
+   },
+   "fi": {
+    "titre": [
+     "KORJAA",
+     [
+      {
+       "t": "VUOTAVA WC",
+       "couleur": "#d0a239"
+      }
+     ]
+    ],
+    "video": {
+     "id": "tt2vBW33m9I",
+     "titre": "Vuotavan WC:n korjaaminen",
+     "chaine": "Mobiilisti Hanke",
+     "vues": "325 t. katselukertaa",
+     "date": "14 vuotta sitten",
+     "duree": "6:48",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_n7wUiSgBGBSmAda9yOD0nGzUWkzX6WkN8jeonxFIE=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min opetteluun"
+    ]
+   },
+   "lt": {
+    "titre": [
+     "SUTAISYTI",
+     [
+      {
+       "t": "KLOZETĄ",
+       "couleur": "#d0a239"
+      }
+     ]
+    ],
+    "video": {
+     "id": "P51EszKiPGo",
+     "titre": "Kaip greitai ir lengvai suremontuoti klozetą, kad vanduo nebėgtų",
+     "chaine": "APDAILOS STANDARTAS - BUTŲ IR NAMŲ REMONTAS",
+     "vues": "33 tūkst. peržiūrų",
+     "date": "prieš 3 metus",
+     "duree": "4:26",
+     "avatar": "https://yt3.ggpht.com/tpO2vvDbQqk7kgClnA4l3C49nJdL0mc73oqetsbDWp_R17F5zS5_jsazrIuxRZRso6tBrXQR4g=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min mokytis"
+    ]
+   }
+  },
+  {
+   "type": "etape",
+   "fr": {
+    "titre": [
+     "FIXER UNE",
+     [
+      {
+       "t": "ÉTAGÈRE",
+       "couleur": "#7b4fa0"
+      }
+     ]
+    ],
+    "video": {
+     "id": "bFKz8c09NjY",
+     "titre": "C'votre maison - Poser une étagère",
+     "chaine": "La WebTV E.Leclerc & Vous",
+     "vues": "390 k vues",
+     "date": "il y a 12 ans",
+     "duree": "1:36",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_kCoIIQyXm_RgLBd_VxVzblfDnX-VGso7IGdFLM0QTgTpg=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 heure pour apprendre"
+    ]
+   },
+   "en": {
+    "titre": [
+     "HANG",
+     [
+      {
+       "t": "A SHELF",
+       "couleur": "#7b4fa0"
+      }
+     ]
+    ],
+    "video": {
+     "id": "PaRXakZ5lCY",
+     "titre": "How to Hang Shelves | DIY Projects | The Home Depot",
+     "chaine": "The Home Depot",
+     "vues": "472K views",
+     "date": "6 years ago",
+     "duree": "1:56",
+     "avatar": "https://yt3.ggpht.com/zb-CeccQq1pm8B_zvan3SZ5LGJ1EATwU6EeLye35F8wjG3nClyIzhNPA53xoUjGA4BEk6mYLmRg=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 hour to learn"
+    ]
+   },
+   "de": {
+    "titre": [
+     "REGAL",
+     [
+      {
+       "t": "ANBRINGEN",
+       "couleur": "#7b4fa0"
+      }
+     ]
+    ],
+    "video": {
+     "id": "8YYlE4W7wlI",
+     "titre": "REGAL ANBRINGEN - Anleitung zum Bohren, Dübel, Wand",
+     "chaine": "TOBI‘S TOOL TIME",
+     "vues": "37.988 Aufrufe",
+     "date": "vor 5 Jahren",
+     "duree": "5:02",
+     "avatar": "https://yt3.ggpht.com/p1_CgMCl7xRge1w_UtK6C1aIiuX2q_l8J3CJwYtqq3vWf-RgfcVXkoW1zDn47RVlOe1lxE5xcD8=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 Stunde zum Lernen"
+    ]
+   },
+   "it": {
+    "titre": [
+     "MONTARE",
+     [
+      {
+       "t": "UNA MENSOLA",
+       "couleur": "#7b4fa0"
+      }
+     ]
+    ],
+    "video": {
+     "id": "mms4dO0Hqwc",
+     "titre": "Imparalo in 1 minuto: come montare una mensola con staffe | Leroy Merlin",
+     "chaine": "leroymerlinitalia",
+     "vues": "254K visualizzazioni",
+     "date": "4 anni fa",
+     "duree": "1:28",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_mPcfe_mCS9FDE7Ui_20cQV-qU_87rk2UPX5c6xbSaHWw=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 ora per imparare"
+    ]
+   },
+   "pt-BR": {
+    "titre": [
+     "INSTALAR UMA",
+     [
+      {
+       "t": "PRATELEIRA",
+       "couleur": "#7b4fa0"
+      }
+     ]
+    ],
+    "video": {
+     "id": "2Tl7oLoKYEM",
+     "titre": "Como INSTALAR uma PRATELEIRA Na PAREDE | GUIA COMPLETO para INICIANTES!",
+     "chaine": "Design e Oficina",
+     "vues": "147 mil visualizações",
+     "date": "há 5 anos",
+     "duree": "12:08",
+     "avatar": "https://yt3.ggpht.com/PkEa-b0c4MdAn1kikURPx7jkc_qGDRo18ZQCRcCCBU3GM3OEKsXozstCg7M4HC2YJeh0TrbhiA=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 hora para aprender"
+    ]
+   },
+   "tr": {
+    "titre": [
+     "DUVARA",
+     [
+      {
+       "t": "RAF TAKMAK",
+       "couleur": "#7b4fa0"
+      }
+     ]
+    ],
+    "video": {
+     "id": "Wnnw5dbIozw",
+     "titre": "BASİT DUVAR RAFI MONTAJI",
+     "chaine": "Yapıyapıve",
+     "vues": "53 B görüntüleme",
+     "date": "4 yıl önce",
+     "duree": "5:12",
+     "avatar": "https://yt3.ggpht.com/5Z7VOgc1T05OG1VcSZhMe9dMPOqLSjSq8QcbQXgWjI46ipKpSg_dmlCdx3yIXr6--ITjVjSCLGo=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 saatte öğrenilir"
+    ]
+   },
+   "ro": {
+    "titre": [
+     "SĂ MONTEZI",
+     [
+      {
+       "t": "UN RAFT",
+       "couleur": "#7b4fa0"
+      }
+     ]
+    ],
+    "video": {
+     "id": "xhuCNYDciuY",
+     "titre": "Tutorial VIDEO - Cum se monteaza un raft cu fixare ascunsa?",
+     "chaine": "Leroy Merlin România",
+     "vues": "62 K vizionări",
+     "date": "acum 8 ani",
+     "duree": "2:28",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_mNEbhag4yTr9Wmwr0pHR-QCP0BSJ15JazWYdLEy_vrR44=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 oră de învățat"
+    ]
+   },
+   "cs": {
+    "titre": [
+     "PŘIVRTAT",
+     [
+      {
+       "t": "POLIČKU",
+       "couleur": "#7b4fa0"
+      }
+     ]
+    ],
+    "video": {
+     "id": "AHAlVoi90rc",
+     "titre": "Tipy jak přivrtat poličku - základy vercajku",
+     "chaine": "Hustej Vercajk",
+     "vues": "61 tis. zhlédnutí",
+     "date": "před 8 lety",
+     "duree": "3:34",
+     "avatar": "https://yt3.ggpht.com/XbPCYorgL_wG8YaJdZJaE70EsPXsZ5A0ItOF7yZDRrlQ2y7GWjvoI5tkx99MyKzm1qzBDV5X=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 hodina na naučení"
+    ]
+   },
+   "hu": {
+    "titre": [
+     "POLCOT",
+     [
+      {
+       "t": "FELSZERELNI",
+       "couleur": "#7b4fa0"
+      }
+     ]
+    ],
+    "video": {
+     "id": "1y1FnwY0OOE",
+     "titre": "Lebegőpolc konzol választás, felszerelés",
+     "chaine": "Bútor",
+     "vues": "23 E megtekintés",
+     "date": "6 évvel ezelőtt",
+     "duree": "7:07",
+     "avatar": "https://yt3.ggpht.com/mUqIEXhLrgc8EGzTPF79FXXWAXN7okhi4mgwVPwpGxj5cDoM-kjox8plhrK19-oZolKaaRVv7g=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 óra a tanuláshoz"
+    ]
+   },
+   "el": {
+    "titre": [
+     "ΒΑΛΕ ΟΥΠΑ",
+     [
+      {
+       "t": "ΣΤΟΝ ΤΟΙΧΟ",
+       "couleur": "#7b4fa0"
+      }
+     ]
+    ],
+    "video": {
+     "id": "zTrhuraMpf0",
+     "titre": "μαστορέματα, τρύπημα και τοποθέτηση ουπατ !",
+     "chaine": "Agelos Dertilis",
+     "vues": "224 χιλ. προβολές",
+     "date": "πριν από 13 έτη",
+     "duree": "3:41",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_mYU7CwDITqrhmpZVycqVf4u0xsUvWCX-n9dqb1jevfrhs=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 ώρα για να μάθεις"
+    ]
+   },
+   "sr": {
+    "titre": [
+     "MONTIRATI",
+     [
+      {
+       "t": "POLICU",
+       "couleur": "#7b4fa0"
+      }
+     ]
+    ],
+    "video": {
+     "id": "FYLiU7l7i5c",
+     "titre": "Montaža ravnih polica",
+     "chaine": "Nebojsa Vasiljevic",
+     "vues": "11 hilj. pregleda",
+     "date": "pre 5 godina",
+     "duree": "3:19",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_kDA8JxqLuo-DdFP2I0OAP2c432ObecyuqsMkEcnhmQkCA=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 sat za učenje"
+    ]
+   },
+   "es": {
+    "titre": [
+     "COLOCAR",
+     [
+      {
+       "t": "BALDAS",
+       "couleur": "#7b4fa0"
+      }
+     ]
+    ],
+    "video": {
+     "id": "R0pF-h4voDA",
+     "titre": "Instalar baldas flotantes: Os enseñamos como colocar repisas flotantes // Bricomania",
+     "chaine": "Bricomania",
+     "vues": "60 K visualizaciones",
+     "date": "hace 2 años",
+     "duree": "9:37",
+     "avatar": "https://yt3.ggpht.com/R1UsGadaPlQmgrLAsMn-Ci_6FofRMxe2Yc1iq3huocKIMc3vN2hhx9j4_N6HkTqNvwY39Bm7TA=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 hora para aprender"
+    ]
+   },
+   "es-419": {
+    "titre": [
+     "INSTALAR UNA",
+     [
+      {
+       "t": "REPISA",
+       "couleur": "#7b4fa0"
+      }
+     ]
+    ],
+    "video": {
+     "id": "UwBw4xQhy_E",
+     "titre": "¿Cómo instalar una repisa flotante?",
+     "chaine": "The Home Depot México",
+     "vues": "888 k vistas",
+     "date": "hace 11 años",
+     "duree": "2:00",
+     "avatar": "https://yt3.ggpht.com/KUjoxZQHtFJTbYlCsmb1a5BX2HnktlPWxtYHSH-jNfECe1Z9l93InFMLlL5Wnqm3Y0SgXTFqeA=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 hora para aprender"
+    ]
+   },
+   "pl": {
+    "titre": [
+     "POWIESIĆ",
+     [
+      {
+       "t": "PÓŁKĘ",
+       "couleur": "#7b4fa0"
+      }
+     ]
+    ],
+    "video": {
+     "id": "ZlBVkTzibYE",
+     "titre": "Jak powiesić półkę na ścianie [Wiesiek rusza na pomoc]",
+     "chaine": "Bricomarché z pasją",
+     "vues": "69 tys. wyświetleń",
+     "date": "6 lat temu",
+     "duree": "2:29",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_naVnXCToyW4D3CtPD4Q0sh5PJogxLEU2v9peZI37iH1x4=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 godzina nauki"
+    ]
+   },
+   "sk": {
+    "titre": [
+     "ZAVESIŤ",
+     [
+      {
+       "t": "POLIČKU",
+       "couleur": "#7b4fa0"
+      }
+     ]
+    ],
+    "video": {
+     "id": "rN34L64LSh4",
+     "titre": "Priprava policky na zavesenie na stenu - preparing shelves for hanging",
+     "chaine": "Ľuboš Herda",
+     "vues": "5,7 tis. zhliadnutí",
+     "date": "pred 9 rokmi",
+     "duree": "3:59",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_lDuIM6CZStCs5btE-bwSftxpnwSblJnMxkaWXcgIP7W8I=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 hodina na naučenie"
+    ]
+   },
+   "hr": {
+    "titre": [
+     "MONTIRATI",
+     [
+      {
+       "t": "POLICU",
+       "couleur": "#7b4fa0"
+      }
+     ]
+    ],
+    "video": {
+     "id": "596k-5V5PzI",
+     "titre": "Kako samostalno montirati policu na zid [DOBAR TEMELJ S2E4]",
+     "chaine": "Koordinacija",
+     "vues": "6,9 tis. pregleda",
+     "date": "prije 2 godine",
+     "duree": "3:15",
+     "avatar": "https://yt3.ggpht.com/oqyBU6WZWX_djZLrWDvobZimE0uDaZledpfKYZNP8--ZKSBexFlYfVqzpW1OmPngAFHmz9flwns=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 sat za učenje"
+    ]
+   },
+   "sv": {
+    "titre": [
+     "FÄSTA",
+     [
+      {
+       "t": "I GIPSVÄGG",
+       "couleur": "#7b4fa0"
+      }
+     ]
+    ],
+    "video": {
+     "id": "gN0xAY-on4U",
+     "titre": "Fästa i gipsvägg | Tips & råd [HORNBACH]",
+     "chaine": "HORNBACHsverige",
+     "vues": "76 tn visningar",
+     "date": "för 4 år sedan",
+     "duree": "2:10",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_nmHEknGL4Z0_tlI-Nha-KCkrH0WnaUWKrlYyCroPQjWpQ=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 timme att lära sig"
+    ]
+   },
+   "lv": {
+    "titre": [
+     "PIESTIPRINĀT",
+     [
+      {
+       "t": "PLAUKTU",
+       "couleur": "#7b4fa0"
+      }
+     ]
+    ],
+    "video": {
+     "id": "fazgDoTXbxI",
+     "titre": "Kā piestiprināt pie sienas plauktu 90 sekundēs, nesabojājot sienu!",
+     "chaine": "tesa Latvia",
+     "vues": "1 tūkst. skatījumu",
+     "date": "pirms 9 gadiem",
+     "duree": "1:23",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_nRfavB_RpNYHAcSS-e6imBgCcGlziN78z35mNmDbJu1w=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 stunda, lai iemācītos"
+    ]
+   },
+   "bg": {
+    "titre": [
+     "СЛОЖИ ДЮБЕЛ",
+     [
+      {
+       "t": "В СТЕНАТА",
+       "couleur": "#7b4fa0"
+      }
+     ]
+    ],
+    "video": {
+     "id": "iYAIoN2P7i4",
+     "titre": "Как се слагат дюбел/дюбели в тухлена стена | HOW TO?",
+     "chaine": "Stefan K",
+     "vues": "10 хил. показвания",
+     "date": "преди 4 години",
+     "duree": "1:35",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_kiU3-07u3ADLvbFV6eXZ2xJdULySSv75VcaWxCi-wFeE8=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 час за учене"
+    ]
+   },
+   "fi": {
+    "titre": [
+     "ASENNA",
+     [
+      {
+       "t": "SEINÄHYLLY",
+       "couleur": "#7b4fa0"
+      }
+     ]
+    ],
+    "video": {
+     "id": "Ch3pJyFVYY8",
+     "titre": "Remppasarja jakso 3: Seinähyllyn asennus",
+     "chaine": "Tokmanni",
+     "vues": "33 t. katselukertaa",
+     "date": "9 kuukautta sitten",
+     "duree": "12:14",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_k3Zc9l6Aate4E5EFt87AxL8IwANeZogut4X98Y0E7gMoM=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 tunti opetteluun"
+    ]
+   },
+   "lt": {
+    "titre": [
+     "PAKABINTI",
+     [
+      {
+       "t": "LENTYNĖLĘ",
+       "couleur": "#7b4fa0"
+      }
+     ]
+    ],
+    "video": {
+     "id": "yNgbGGBmq5A",
+     "titre": "Kaip pakabinti vonios lentynėlę",
+     "chaine": "APDAILOS STANDARTAS - BUTŲ IR NAMŲ REMONTAS",
+     "vues": "1,2 tūkst. peržiūrų",
+     "date": "prieš 3 metus",
+     "duree": "5:18",
+     "avatar": "https://yt3.ggpht.com/tpO2vvDbQqk7kgClnA4l3C49nJdL0mc73oqetsbDWp_R17F5zS5_jsazrIuxRZRso6tBrXQR4g=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 valanda mokytis"
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,745 @@
+{
+ "id": "mi-039",
+ "source": {
+  "url": "https://www.tiktok.com/@bdnf.milly/photo/7681333188714646814",
+  "vues": 367000,
+  "publie_le": "2026-09-03",
+  "accroche": "The secret / to / Memorizing / Anything"
+ },
+ "fond": "rouge",
+ "type_bleo": "declinaison",
+ "parent_contenu_id": "23ed3673-d80e-47cf-96a2-e94ff4f17010",
+ "musique": {
+  "titre": "original sound",
+  "url": "https://www.tiktok.com/music/original-sound-7358342888574470945"
+ },
+ "notes": "Déclinaison G2 de mi-024 « The secret to Learning Faster » (ligne 2 de la boîte du 30/11, passage pt-BR 4,5 k vues r 6,4) : même promesse, autres mots (« How to Learn Things Faster »), autres conseils que mi-004 et mi-024, autres images, autre fond, autre CTA. Slide Sophia (3) : une leçon chaque soir comme un entraînement, logo seul ; cta C. Faits vérifiés : apprendre en deux séances séparées par une nuit de sommeil a demandé environ deux fois moins d'essais pour réapprendre et mieux fait retenir six mois plus tard qu'en deux séances le même jour (Mazza et al., Psychological Science 2016) ; parmi dix techniques d'étude, se tester et espacer ont la plus grande utilité, relire et surligner une faible utilité (Dunlosky, Rawson, Marsh, Nathan et Willingham, Psychological Science in the Public Interest 2013) ; au début de l'apprentissage d'un geste, les progrès apparaissent pendant de courtes pauses de 10 secondes plutôt que pendant la pratique (Bönstrup et al., Current Biology 2019). 11 langues. Images : banque (irmf-axiale, synapse, neurones), sans texte, aucune du parent.",
+ "titre": {
+  "en": "How to Learn Things Faster",
+  "fr": "Comment apprendre plus vite",
+  "es": "Cómo aprender más rápido",
+  "es-419": "Cómo aprender más rápido",
+  "it": "Come imparare più in fretta",
+  "tr": "Daha hızlı nasıl öğrenirsin",
+  "pt-BR": "Como aprender mais rápido",
+  "sl": "Kako se hitreje učiti",
+  "hr": "Kako brže učiti",
+  "de": "Wie du schneller lernst",
+  "hu": "Hogyan tanulj gyorsabban"
+ },
+ "legendes": {
+  "en": "sleep, test, rest, repeat #learning #studytips #memory #brain #sleep",
+  "fr": "dormir, se tester, souffler, recommencer #apprendre #méthodedetravail #mémoire #cerveau #sommeil",
+  "es": "dormir, ponerte a prueba, descansar, repetir #aprender #técnicasdeestudio #memoria #cerebro #sueño",
+  "es-419": "dormir, ponerte a prueba, descansar, repetir #aprender #tipsdeestudio #memoria #cerebro #sueño",
+  "it": "dormire, mettersi alla prova, riposare, ripetere #imparare #metododistudio #memoria #cervello #sonno",
+  "tr": "uyu, kendini test et, dinlen, tekrarla #öğrenme #dersçalışma #hafıza #beyin #uyku",
+  "pt-BR": "dormir, se testar, descansar, repetir #aprender #dicasdeestudo #memoria #cerebro #sono",
+  "sl": "spi, preizkusi se, počij, ponovi #učenje #učnenavade #spomin #možgani #spanje",
+  "hr": "spavaj, testiraj se, odmori, ponovi #učenje #tehnikeučenja #pamćenje #mozak #spavanje",
+  "de": "schlafen, abfragen, pausieren, wiederholen #lernen #lerntipps #gedächtnis #gehirn #schlaf",
+  "hu": "alvás, önellenőrzés, pihenő, ismétlés #tanulás #tanulásimódszerek #memória #agy #alvás"
+ },
+ "slides": [
+  {
+   "type": "couverture",
+   "image": "images/irmf-axiale.jpg",
+   "en": {
+    "lignes": [
+     {
+      "t": "How to",
+      "taille": "petit"
+     },
+     {
+      "t": "Learn",
+      "taille": "grand"
+     },
+     {
+      "t": "things",
+      "taille": "petit"
+     },
+     {
+      "t": "Faster",
+      "taille": "grand"
+     }
+    ],
+    "image_apres": 2
+   },
+   "fr": {
+    "lignes": [
+     {
+      "t": "Comment",
+      "taille": "petit"
+     },
+     {
+      "t": "Apprendre",
+      "taille": "grand"
+     },
+     {
+      "t": "plus Vite",
+      "taille": "grand"
+     }
+    ],
+    "image_apres": 2
+   },
+   "es": {
+    "lignes": [
+     {
+      "t": "Cómo",
+      "taille": "petit"
+     },
+     {
+      "t": "Aprender",
+      "taille": "grand"
+     },
+     {
+      "t": "más Rápido",
+      "taille": "grand"
+     }
+    ],
+    "image_apres": 2
+   },
+   "es-419": {
+    "lignes": [
+     {
+      "t": "Cómo",
+      "taille": "petit"
+     },
+     {
+      "t": "Aprender",
+      "taille": "grand"
+     },
+     {
+      "t": "más Rápido",
+      "taille": "grand"
+     }
+    ],
+    "image_apres": 2
+   },
+   "it": {
+    "lignes": [
+     {
+      "t": "Come",
+      "taille": "petit"
+     },
+     {
+      "t": "Imparare",
+      "taille": "grand"
+     },
+     {
+      "t": "più in Fretta",
+      "taille": "grand"
+     }
+    ],
+    "image_apres": 2
+   },
+   "tr": {
+    "lignes": [
+     {
+      "t": "Daha Hızlı",
+      "taille": "grand"
+     },
+     {
+      "t": "nasıl",
+      "taille": "petit"
+     },
+     {
+      "t": "Öğrenirsin",
+      "taille": "grand"
+     }
+    ],
+    "image_apres": 2
+   },
+   "pt-BR": {
+    "lignes": [
+     {
+      "t": "Como",
+      "taille": "petit"
+     },
+     {
+      "t": "Aprender",
+      "taille": "grand"
+     },
+     {
+      "t": "mais Rápido",
+      "taille": "grand"
+     }
+    ],
+    "image_apres": 2
+   },
+   "sl": {
+    "lignes": [
+     {
+      "t": "Kako se",
+      "taille": "petit"
+     },
+     {
+      "t": "Hitreje",
+      "taille": "grand"
+     },
+     {
+      "t": "Učiti",
+      "taille": "grand"
+     }
+    ],
+    "image_apres": 2
+   },
+   "hr": {
+    "lignes": [
+     {
+      "t": "Kako",
+      "taille": "petit"
+     },
+     {
+      "t": "Brže",
+      "taille": "grand"
+     },
+     {
+      "t": "Učiti",
+      "taille": "grand"
+     }
+    ],
+    "image_apres": 2
+   },
+   "de": {
+    "lignes": [
+     {
+      "t": "Wie du",
+      "taille": "petit"
+     },
+     {
+      "t": "Schneller",
+      "taille": "grand"
+     },
+     {
+      "t": "Lernst",
+      "taille": "grand"
+     }
+    ],
+    "image_apres": 2
+   },
+   "hu": {
+    "lignes": [
+     {
+      "t": "Hogyan",
+      "taille": "petit"
+     },
+     {
+      "t": "Tanulj",
+      "taille": "grand"
+     },
+     {
+      "t": "Gyorsabban",
+      "taille": "grand"
+     }
+    ],
+    "image_apres": 2
+   }
+  },
+  {
+   "type": "contenu",
+   "en": {
+    "titre": "Sleep Between Sessions",
+    "blocs": [
+     {
+      "p": "Split your learning around a night of sleep. In one study, people who learned in the evening and relearned the next morning needed about half as many attempts to relearn the material, and remembered it better six months later, than people who did both sessions on the same day."
+     },
+     {
+      "image": "images/synapse.jpg"
+     },
+     {
+      "p": "So don't cram it all in one day. Learn tonight, sleep, then review tomorrow morning."
+     }
+    ]
+   },
+   "fr": {
+    "titre": "Dors entre deux séances",
+    "blocs": [
+     {
+      "p": "Coupe ton apprentissage par une nuit de sommeil. Dans une étude, les personnes qui apprenaient le soir et réapprenaient le lendemain matin ont eu besoin d'environ deux fois moins d'essais pour réapprendre, et s'en souvenaient mieux six mois plus tard, que celles qui faisaient les deux séances le même jour."
+     },
+     {
+      "image": "images/synapse.jpg"
+     },
+     {
+      "p": "Alors ne bachote pas tout en une journée. Apprends ce soir, dors, puis révise demain matin."
+     }
+    ]
+   },
+   "es": {
+    "titre": "Duerme entre sesiones",
+    "blocs": [
+     {
+      "p": "Parte tu aprendizaje con una noche de sueño. En un estudio, quienes aprendían por la noche y volvían a aprender a la mañana siguiente necesitaron cerca de la mitad de intentos para reaprender, y lo recordaban mejor seis meses después, que quienes hacían ambas sesiones el mismo día."
+     },
+     {
+      "image": "images/synapse.jpg"
+     },
+     {
+      "p": "Así que no lo metas todo en un día. Aprende esta noche, duerme y repasa mañana por la mañana."
+     }
+    ]
+   },
+   "es-419": {
+    "titre": "Duerme entre sesiones",
+    "blocs": [
+     {
+      "p": "Divide tu aprendizaje con una noche de sueño. En un estudio, quienes aprendían en la noche y volvían a aprender a la mañana siguiente necesitaron cerca de la mitad de intentos para reaprender, y lo recordaban mejor seis meses después, que quienes hacían las dos sesiones el mismo día."
+     },
+     {
+      "image": "images/synapse.jpg"
+     },
+     {
+      "p": "Así que no lo metas todo en un día. Aprende hoy en la noche, duerme y repasa mañana temprano."
+     }
+    ]
+   },
+   "it": {
+    "titre": "Dormi tra una sessione e l'altra",
+    "blocs": [
+     {
+      "p": "Dividi l'apprendimento con una notte di sonno. In uno studio, chi imparava la sera e ripassava la mattina dopo ha avuto bisogno di circa la metà dei tentativi per reimparare, e ricordava meglio sei mesi dopo, rispetto a chi faceva entrambe le sessioni nello stesso giorno."
+     },
+     {
+      "image": "images/synapse.jpg"
+     },
+     {
+      "p": "Quindi non concentrare tutto in un giorno. Impara stasera, dormi, poi ripassa domattina."
+     }
+    ]
+   },
+   "tr": {
+    "titre": "Oturumlar arasında uyu",
+    "blocs": [
+     {
+      "p": "Öğrenmeni bir gece uykusuyla böl. Bir çalışmada akşam öğrenip ertesi sabah yeniden öğrenenler, iki oturumu aynı gün yapanlara göre yeniden öğrenmek için yaklaşık yarısı kadar denemeye ihtiyaç duydu ve altı ay sonra daha iyi hatırladı."
+     },
+     {
+      "image": "images/synapse.jpg"
+     },
+     {
+      "p": "Yani her şeyi bir güne sıkıştırma. Bu akşam öğren, uyu, sonra yarın sabah tekrar et."
+     }
+    ]
+   },
+   "pt-BR": {
+    "titre": "Durma entre as sessões",
+    "blocs": [
+     {
+      "p": "Divida seu aprendizado com uma noite de sono. Num estudo, quem aprendia à noite e reaprendia na manhã seguinte precisou de cerca de metade das tentativas para reaprender, e lembrava melhor seis meses depois, do que quem fazia as duas sessões no mesmo dia."
+     },
+     {
+      "image": "images/synapse.jpg"
+     },
+     {
+      "p": "Então não enfie tudo num dia só. Aprenda hoje à noite, durma e revise amanhã de manhã."
+     }
+    ]
+   },
+   "sl": {
+    "titre": "Med učenjema spi",
+    "blocs": [
+     {
+      "p": "Učenje razdeli z nočjo spanja. V eni raziskavi so ljudje, ki so se učili zvečer in snov ponovili naslednje jutro, za ponovno učenje potrebovali približno pol manj poskusov in so si jo šest mesecev pozneje bolje zapomnili kot tisti, ki so oba dela opravili isti dan."
+     },
+     {
+      "image": "images/synapse.jpg"
+     },
+     {
+      "p": "Zato ne natlači vsega v en dan. Uči se nocoj, prespi, nato ponovi jutri zjutraj."
+     }
+    ]
+   },
+   "hr": {
+    "titre": "Spavaj između dva učenja",
+    "blocs": [
+     {
+      "p": "Podijeli učenje noću sna. U jednom istraživanju ljudi koji su učili navečer i ponovno učili sljedeće jutro trebali su otprilike upola manje pokušaja da ponovno nauče gradivo i bolje su ga pamtili šest mjeseci kasnije od onih koji su oba dijela odradili isti dan."
+     },
+     {
+      "image": "images/synapse.jpg"
+     },
+     {
+      "p": "Zato ne trpaj sve u jedan dan. Uči večeras, prespavaj, pa ponovi sutra ujutro."
+     }
+    ]
+   },
+   "de": {
+    "titre": "Schlaf zwischen den Einheiten",
+    "blocs": [
+     {
+      "p": "Teil dein Lernen durch eine Nacht Schlaf. In einer Studie brauchten Menschen, die abends lernten und am nächsten Morgen wiederholten, etwa halb so viele Versuche zum Wiederlernen und erinnerten sich sechs Monate später besser als jene, die beide Einheiten am selben Tag machten."
+     },
+     {
+      "image": "images/synapse.jpg"
+     },
+     {
+      "p": "Pack also nicht alles in einen Tag. Lern heute Abend, schlaf, dann wiederhol morgen früh."
+     }
+    ]
+   },
+   "hu": {
+    "titre": "Aludj a két alkalom között",
+    "blocs": [
+     {
+      "p": "Oszd ketté a tanulást egy éjszakai alvással. Egy vizsgálatban akik este tanultak, és másnap reggel újratanulták az anyagot, nagyjából feleannyi próbálkozásból tanulták meg újra, és hat hónappal később is jobban emlékeztek rá, mint akik mindkét alkalmat ugyanazon a napon tartották."
+     },
+     {
+      "image": "images/synapse.jpg"
+     },
+     {
+      "p": "Ne zsúfolj tehát mindent egy napba. Tanulj ma este, aludj rá, aztán ismételj holnap reggel."
+     }
+    ]
+   }
+  },
+  {
+   "type": "contenu",
+   "sophia": true,
+   "en": {
+    "titre": "Stop Re-Reading, Start Testing",
+    "blocs": [
+     {
+      "p": "A major review of ten popular study methods found that testing yourself and spacing out your sessions were the most useful. Re-reading and highlighting, the two most common habits, were rated among the least useful."
+     },
+     {
+      "p": "Make every evening a short testing session, like a training rep: one lesson, then answer the questions without looking back."
+     },
+     {
+      "image": "sophia"
+     },
+     {
+      "p": "My nightly rep is one lesson on Sophia before I sleep."
+     }
+    ]
+   },
+   "fr": {
+    "titre": "Arrête de relire, teste-toi",
+    "blocs": [
+     {
+      "p": "Une grande revue de dix méthodes d'étude populaires a montré que se tester et espacer ses séances étaient les plus utiles. Relire et surligner, les deux habitudes les plus courantes, figuraient parmi les moins utiles."
+     },
+     {
+      "p": "Fais de chaque soir une courte séance de test, comme une répétition à l'entraînement : une leçon, puis réponds aux questions sans regarder en arrière."
+     },
+     {
+      "image": "sophia"
+     },
+     {
+      "p": "Ma répétition du soir, c'est une leçon sur Sophia avant de dormir."
+     }
+    ]
+   },
+   "es": {
+    "titre": "Deja de releer, ponte a prueba",
+    "blocs": [
+     {
+      "p": "Una gran revisión de diez métodos de estudio populares halló que ponerse a prueba y espaciar las sesiones eran los más útiles. Releer y subrayar, los dos hábitos más comunes, estaban entre los menos útiles."
+     },
+     {
+      "p": "Convierte cada noche en una sesión corta de prueba, como una repetición de entrenamiento: una lección y luego responde a las preguntas sin mirar atrás."
+     },
+     {
+      "image": "sophia"
+     },
+     {
+      "p": "Mi repetición de cada noche es una lección en Sophia antes de dormir."
+     }
+    ]
+   },
+   "es-419": {
+    "titre": "Deja de releer, ponte a prueba",
+    "blocs": [
+     {
+      "p": "Una gran revisión de diez métodos de estudio populares encontró que ponerte a prueba y espaciar las sesiones eran los más útiles. Releer y subrayar, los dos hábitos más comunes, quedaron entre los menos útiles."
+     },
+     {
+      "p": "Haz de cada noche una sesión corta de prueba, como una repetición de entrenamiento: una lección y luego responde las preguntas sin regresar a ver."
+     },
+     {
+      "image": "sophia"
+     },
+     {
+      "p": "Mi repetición de cada noche es una lección en Sophia antes de dormir."
+     }
+    ]
+   },
+   "it": {
+    "titre": "Smetti di rileggere, mettiti alla prova",
+    "blocs": [
+     {
+      "p": "Un'ampia rassegna di dieci metodi di studio diffusi ha trovato che mettersi alla prova e distanziare le sessioni erano i più utili. Rileggere ed evidenziare, le due abitudini più comuni, erano tra i meno utili."
+     },
+     {
+      "p": "Fai di ogni sera una breve sessione di verifica, come una ripetizione in allenamento: una lezione, poi rispondi alle domande senza guardare indietro."
+     },
+     {
+      "image": "sophia"
+     },
+     {
+      "p": "La mia ripetizione serale è una lezione su Sophia prima di dormire."
+     }
+    ]
+   },
+   "tr": {
+    "titre": "Yeniden okumayı bırak, kendini test et",
+    "blocs": [
+     {
+      "p": "Popüler on çalışma yöntemini inceleyen büyük bir derleme, kendini test etmenin ve oturumları aralıklı yapmanın en faydalı yöntemler olduğunu buldu. En yaygın iki alışkanlık olan yeniden okumak ve fosforlu kalemle işaretlemek en az faydalılar arasındaydı."
+     },
+     {
+      "p": "Her akşamı bir antrenman tekrarı gibi kısa bir test seansına çevir: bir ders, sonra geri bakmadan soruları cevapla."
+     },
+     {
+      "image": "sophia"
+     },
+     {
+      "p": "Benim akşam tekrarım, uyumadan önce Sophia'da bir ders."
+     }
+    ]
+   },
+   "pt-BR": {
+    "titre": "Pare de reler, se teste",
+    "blocs": [
+     {
+      "p": "Uma grande revisão de dez métodos de estudo populares mostrou que se testar e espaçar as sessões eram os mais úteis. Reler e grifar, os dois hábitos mais comuns, ficaram entre os menos úteis."
+     },
+     {
+      "p": "Faça de cada noite uma sessão curta de teste, como uma repetição de treino: uma lição e depois responda às perguntas sem olhar para trás."
+     },
+     {
+      "image": "sophia"
+     },
+     {
+      "p": "Minha repetição da noite é uma lição na Sophia antes de dormir."
+     }
+    ]
+   },
+   "sl": {
+    "titre": "Nehaj ponovno brati, preizkusi se",
+    "blocs": [
+     {
+      "p": "Obsežen pregled desetih priljubljenih učnih metod je pokazal, da sta najbolj koristna samopreizkušanje in razporejanje učenja. Ponovno branje in podčrtovanje, najpogostejši navadi, sta bili med najmanj koristnimi."
+     },
+     {
+      "p": "Vsak večer naj bo kratko preverjanje, kot ponovitev na treningu: ena lekcija, nato odgovori na vprašanja, ne da bi gledal nazaj."
+     },
+     {
+      "image": "sophia"
+     },
+     {
+      "p": "Moja večerna ponovitev je ena lekcija na Sophii pred spanjem."
+     }
+    ]
+   },
+   "hr": {
+    "titre": "Prestani ponovno čitati, testiraj se",
+    "blocs": [
+     {
+      "p": "Velik pregled deset popularnih metoda učenja pokazao je da su testiranje samog sebe i raspoređivanje učenja najkorisniji. Ponovno čitanje i podcrtavanje, dvije najčešće navike, bili su među najmanje korisnima."
+     },
+     {
+      "p": "Neka svaka večer bude kratko testiranje, kao ponavljanje na treningu: jedna lekcija, a zatim odgovori na pitanja bez gledanja unatrag."
+     },
+     {
+      "image": "sophia"
+     },
+     {
+      "p": "Moje večernje ponavljanje je jedna lekcija na Sophiji prije spavanja."
+     }
+    ]
+   },
+   "de": {
+    "titre": "Hör auf zu wiederlesen, frag dich ab",
+    "blocs": [
+     {
+      "p": "Eine große Übersicht über zehn beliebte Lernmethoden ergab: Sich selbst abfragen und Lernzeiten verteilen sind am nützlichsten. Wiederlesen und Markieren, die zwei häufigsten Gewohnheiten, gehörten zu den am wenigsten nützlichen."
+     },
+     {
+      "p": "Mach jeden Abend zu einer kurzen Abfragerunde, wie eine Wiederholung im Training: eine Lektion, dann die Fragen beantworten, ohne zurückzublättern."
+     },
+     {
+      "image": "sophia"
+     },
+     {
+      "p": "Meine Abendwiederholung ist eine Lektion auf Sophia vor dem Schlafen."
+     }
+    ]
+   },
+   "hu": {
+    "titre": "Ne olvasd újra, kérdezd ki magad",
+    "blocs": [
+     {
+      "p": "Tíz népszerű tanulási módszer nagy áttekintése szerint az önellenőrzés és a tanulás időbeli elosztása a leghasznosabb. Az újraolvasás és a kiemelés, a két leggyakoribb szokás, a legkevésbé hasznosak közé került."
+     },
+     {
+      "p": "Legyen minden este egy rövid önellenőrzés, mint egy ismétlés az edzésen: egy lecke, aztán válaszolj a kérdésekre visszalapozás nélkül."
+     },
+     {
+      "image": "sophia"
+     },
+     {
+      "p": "Az én esti ismétlésem egy lecke a Sophián lefekvés előtt."
+     }
+    ]
+   }
+  },
+  {
+   "type": "contenu",
+   "en": {
+    "titre": "Rest Between Rounds",
+    "blocs": [
+     {
+      "p": "Your brain keeps learning while you pause. When people practised a new typing sequence, most of their early improvement appeared during short 10-second breaks, not while they were actually typing."
+     },
+     {
+      "image": "images/neurones.jpg"
+     },
+     {
+      "p": "When you practise a skill, work in short rounds with tiny breaks instead of grinding without stopping."
+     }
+    ]
+   },
+   "fr": {
+    "titre": "Souffle entre les manches",
+    "blocs": [
+     {
+      "p": "Ton cerveau continue d'apprendre pendant les pauses. Quand des personnes s'entraînaient à une nouvelle séquence au clavier, l'essentiel de leurs premiers progrès apparaissait pendant de courtes pauses de 10 secondes, pas pendant qu'elles tapaient."
+     },
+     {
+      "image": "images/neurones.jpg"
+     },
+     {
+      "p": "Quand tu travailles une compétence, avance par petites manches avec de mini-pauses au lieu de t'acharner sans t'arrêter."
+     }
+    ]
+   },
+   "es": {
+    "titre": "Descansa entre rondas",
+    "blocs": [
+     {
+      "p": "Tu cerebro sigue aprendiendo mientras haces una pausa. Cuando unas personas practicaban una nueva secuencia en el teclado, la mayor parte de su mejora inicial aparecía durante pausas cortas de 10 segundos, no mientras tecleaban."
+     },
+     {
+      "image": "images/neurones.jpg"
+     },
+     {
+      "p": "Cuando practiques una habilidad, trabaja en rondas cortas con mini pausas en lugar de machacar sin parar."
+     }
+    ]
+   },
+   "es-419": {
+    "titre": "Descansa entre rondas",
+    "blocs": [
+     {
+      "p": "Tu cerebro sigue aprendiendo mientras haces una pausa. Cuando unas personas practicaban una nueva secuencia en el teclado, casi toda su mejora inicial aparecía durante pausas cortas de 10 segundos, no mientras tecleaban."
+     },
+     {
+      "image": "images/neurones.jpg"
+     },
+     {
+      "p": "Cuando practiques una habilidad, trabaja en rondas cortas con mini pausas en lugar de darle sin parar."
+     }
+    ]
+   },
+   "it": {
+    "titre": "Riposa tra un round e l'altro",
+    "blocs": [
+     {
+      "p": "Il cervello continua a imparare mentre fai una pausa. Quando alcune persone si esercitavano su una nuova sequenza alla tastiera, gran parte dei primi progressi compariva durante brevi pause di 10 secondi, non mentre digitavano."
+     },
+     {
+      "image": "images/neurones.jpg"
+     },
+     {
+      "p": "Quando alleni un'abilità, lavora a round brevi con mini pause invece di insistere senza fermarti."
+     }
+    ]
+   },
+   "tr": {
+    "titre": "Turlar arasında dinlen",
+    "blocs": [
+     {
+      "p": "Sen ara verirken beynin öğrenmeye devam eder. İnsanlar klavyede yeni bir diziyi çalışırken ilk gelişmelerinin çoğu, yazarken değil, 10 saniyelik kısa molalarda ortaya çıktı."
+     },
+     {
+      "image": "images/neurones.jpg"
+     },
+     {
+      "p": "Bir beceri çalışırken durmadan zorlamak yerine kısa turlar ve minik molalarla ilerle."
+     }
+    ]
+   },
+   "pt-BR": {
+    "titre": "Descanse entre as rodadas",
+    "blocs": [
+     {
+      "p": "Seu cérebro continua aprendendo enquanto você pausa. Quando pessoas praticavam uma nova sequência no teclado, a maior parte da melhora inicial aparecia durante pausas curtas de 10 segundos, não enquanto digitavam."
+     },
+     {
+      "image": "images/neurones.jpg"
+     },
+     {
+      "p": "Quando praticar uma habilidade, trabalhe em rodadas curtas com mini pausas em vez de insistir sem parar."
+     }
+    ]
+   },
+   "sl": {
+    "titre": "Počivaj med krogi",
+    "blocs": [
+     {
+      "p": "Možgani se učijo tudi med premorom. Ko so ljudje vadili novo zaporedje na tipkovnici, se je večina zgodnjega napredka pokazala med kratkimi 10-sekundnimi premori, ne med samim tipkanjem."
+     },
+     {
+      "image": "images/neurones.jpg"
+     },
+     {
+      "p": "Ko vadiš veščino, delaj v kratkih krogih z mini premori, namesto da vztrajaš brez ustavljanja."
+     }
+    ]
+   },
+   "hr": {
+    "titre": "Odmori između rundi",
+    "blocs": [
+     {
+      "p": "Mozak nastavlja učiti dok radiš pauzu. Kad su ljudi vježbali novi niz na tipkovnici, većina ranog napretka pojavila se tijekom kratkih pauza od 10 sekundi, a ne dok su tipkali."
+     },
+     {
+      "image": "images/neurones.jpg"
+     },
+     {
+      "p": "Kad vježbaš vještinu, radi u kratkim rundama s malim pauzama umjesto da mučiš bez prestanka."
+     }
+    ]
+   },
+   "de": {
+    "titre": "Pausier zwischen den Runden",
+    "blocs": [
+     {
+      "p": "Dein Gehirn lernt in der Pause weiter. Als Menschen eine neue Tippfolge übten, zeigte sich der größte Teil ihres frühen Fortschritts in kurzen 10-Sekunden-Pausen, nicht beim Tippen selbst."
+     },
+     {
+      "image": "images/neurones.jpg"
+     },
+     {
+      "p": "Wenn du eine Fähigkeit übst, arbeite in kurzen Runden mit Mini-Pausen, statt ohne Unterbrechung durchzuziehen."
+     }
+    ]
+   },
+   "hu": {
+    "titre": "Pihenj a körök között",
+    "blocs": [
+     {
+      "p": "Az agyad a szünetben is tovább tanul. Amikor az emberek egy új billentyűsort gyakoroltak, a korai fejlődésük nagy része a rövid, 10 másodperces szünetekben jelent meg, nem gépelés közben."
+     },
+     {
+      "image": "images/neurones.jpg"
+     },
+     {
+      "p": "Ha egy készséget gyakorolsz, dolgozz rövid körökben apró szünetekkel, ahelyett hogy megállás nélkül hajtanál."
+     }
+    ]
+   }
+  }
+ ]
+}

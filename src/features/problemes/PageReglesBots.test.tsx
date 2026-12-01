@@ -22,7 +22,7 @@ vi.mock("./api", () => ({
   activerRegle: (...a: unknown[]) => activer(...(a as [])),
 }));
 
-function rendre(url = "/admin/auto/regles-bots") {
+function rendre(url = "/admin/auto/faq?onglet=regles") {
   const qc = new QueryClient({ defaultOptions: { queries: { retry: false } } });
   return render(
     <QueryClientProvider client={qc}>
@@ -52,7 +52,7 @@ describe("PageReglesBots", () => {
 
   it("?feedback=<id> (lien depuis une carte) pré-remplit le formulaire", async () => {
     await i18n.changeLanguage("fr");
-    rendre("/admin/auto/regles-bots?feedback=f1");
+    rendre("/admin/auto/faq?onglet=regles&feedback=f1");
     const form = await screen.findByTestId("form-regle");
     await vi.waitFor(() => expect((within(form).getByLabelText("Règle") as HTMLTextAreaElement).value).toBe("Le posteur montre son travail"));
   });

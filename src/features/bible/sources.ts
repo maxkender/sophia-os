@@ -12,7 +12,7 @@
  * source.
  */
 import { contenusParSource, listerSources, performanceSources, type SemaineSources, type SourceLundi, sourcesDeLaSemaine } from "@/features/moteur/api";
-import { type FileSources, type SourceEnAttente, versFileSources } from "@/features/moteur/fileSources";
+import { type FileSources, leverEssaiSource, type SourceEnAttente, versFileSources } from "@/features/moteur/fileSources";
 import type { PerfSource } from "@/features/moteur/perfSource";
 import type { CompteReference } from "@/features/moteur/types";
 import { supabase } from "@/lib/supabase/client";
@@ -51,11 +51,13 @@ export interface ReglesSources {
   postsMaxParMaj: number;
   /** Un label créé depuis moins de tant de jours est « neuf » : ses sources s'importent sans essai (0766). */
   labelNeufJours: number;
+  /** Un essai dure au plus tant de jours : au lundi suivant, la source est jugée sur ce qu'elle a (0885). 0 : pas de délai. */
+  essaiJoursMax: number;
 }
 
 /** Les valeurs que les fonctions SQL prennent quand le réglage est absent. */
 export const REGLES_DEFAUT: ReglesSources = {
-  rMin: 1, rVsLabelMin: 1, vuesCoup: 100_000, postsMin: 5, lotMax: 6, essaiPosts: 30, essaiMesuresMin: 10, postsMaxParMaj: 100, labelNeufJours: 5,
+  rMin: 1, rVsLabelMin: 1, vuesCoup: 100_000, postsMin: 5, lotMax: 6, essaiPosts: 30, essaiMesuresMin: 10, postsMaxParMaj: 100, labelNeufJours: 5, essaiJoursMax: 21,
 };
 
 export function versRegles(brut: Record<string, unknown> | null | undefined): ReglesSources {
@@ -73,6 +75,7 @@ export function versRegles(brut: Record<string, unknown> | null | undefined): Re
     essaiMesuresMin: n("essai_mesures_min", REGLES_DEFAUT.essaiMesuresMin),
     postsMaxParMaj: n("posts_max_par_maj", REGLES_DEFAUT.postsMaxParMaj),
     labelNeufJours: n("label_neuf_jours", REGLES_DEFAUT.labelNeufJours),
+    essaiJoursMax: n("essai_jours_max", REGLES_DEFAUT.essaiJoursMax),
   };
 }
 
@@ -136,6 +139,10 @@ export interface SourceBible {
   perf: PerfSource | null;
   essaiMax: number | null;
   essaiVerdict: "tient" | "ne_tient_pas" | null;
+  /** Pourquoi ce verdict (0885) ; nul : pas jugée, ou jugée avant 0885. */
+  essaiRaison?: "r" | "aucun_garde" | "delai" | "main" | null;
+  /** Début de l'essai. */
+  essaiDepuis?: string | null;
   dernierImport: string | null;
   /** Source neuve dont le premier import n'est pas fini : profil à relever, relevé en cours, ou slideshows en traitement. */
   neuve: SourceNeuve | null;
@@ -202,6 +209,8 @@ export function assemblerSources(o: {
       perf: o.perf[r.id] ?? null,
       essaiMax: r.essai_max ?? null,
       essaiVerdict: r.essai_verdict ?? null,
+      essaiRaison: r.essai_raison ?? null,
+      essaiDepuis: r.essai_depuis ?? null,
       dernierImport: r.dernier_scrape_at,
       neuve: neuves.get(r.id) ?? null,
       attente: attente.get(r.id) ?? null,
@@ -227,6 +236,15 @@ export async function lireSources(): Promise<DonneesSources> {
     listerSources(), lireImportes(), performanceSources(), contenusParSource(), lireFile(), sourcesDeLaSemaine(), lireReglesSources(), lireLabels(),
   ]);
   return { sources: assemblerSources({ refs, importes, perf, stocks, file, neuves, semaine }), file, semaine, regles, labels };
+}
+
+/**
+ * Lève l'essai d'une source depuis sa tuile (0885) : en cours (« Lever l'essai », sans attendre le verdict) ou raté
+ * (« Relancer »). La suite de son catalogue s'importe par la file, `postsMaxParMaj` posts à la fois, et la source
+ * passe en « Mise à jour hebdo ».
+ */
+export async function leverEssai(compteReferenceId: string): Promise<void> {
+  await leverEssaiSource(compteReferenceId);
 }
 
 /** La source de chaque handle, vue du compte de la Bible (pour savoir s'il reste quelque chose à importer). */
@@ -267,6 +285,23 @@ export function raisonLundi(l: SourceLundi, regles: ReglesSources): string | nul
   }
 }
 
+/**
+ * Le jour où l'essai prend fin (AAAA-MM-JJ) : `essaiJoursMax` jours après son début. Le lundi qui suit, la source est
+ * jugée sur ce qu'elle a (0885). `null` : pas de délai, ou début inconnu.
+ */
+export function finEssai(s: Pick<SourceBible, "essaiDepuis">, regles: ReglesSources): string | null {
+  const debut = Date.parse(s.essaiDepuis ?? "");
+  if (!Number.isFinite(debut) || regles.essaiJoursMax <= 0) return null;
+  return new Date(debut + regles.essaiJoursMax * 86_400_000).toISOString().slice(0, 10);
+}
+
+/** Pourquoi l'essai est raté, en clair. */
+function raisonEssaiRate(s: SourceBible, regles: ReglesSources): string | null {
+  if (s.essaiRaison === "aucun_garde") return `aucun slideshow gardé sur ${s.importes}`;
+  if (s.essaiRaison === "delai") return `pas assez de mesures en ${regles.essaiJoursMax} jours`;
+  return null;
+}
+
 export type TonEtat = "neutre" | "attente" | "bon" | "alerte";
 
 /** Où en est la source, en une phrase. */
@@ -274,7 +309,8 @@ export function phraseEtat(s: SourceBible, regles: ReglesSources): { texte: stri
   if (!s.actif) return { texte: "Désactivée", ton: "neutre" };
   if (s.essaiVerdict === "ne_tient_pas") {
     const gardes = s.valides > 0 ? `gardée avec ses ${s.valides} slideshow${s.valides > 1 ? "s" : ""} validé${s.valides > 1 ? "s" : ""}` : "gardée";
-    return { texte: `Essai raté : ${gardes}, plus d'import`, ton: "alerte" };
+    const raison = raisonEssaiRate(s, regles);
+    return { texte: `Essai raté${raison ? ` (${raison})` : ""} : ${gardes}, plus d'import`, ton: "alerte" };
   }
 
   if (s.etape === "en_import") {
@@ -297,7 +333,8 @@ export function phraseEtat(s: SourceBible, regles: ReglesSources): { texte: stri
 
   if (s.etape === "essai") {
     const mesures = Math.min(s.perf?.posts ?? 0, regles.essaiMesuresMin);
-    return { texte: `Essai : ${s.importes} sur ${s.essaiMax} importés, ${mesures} sur ${regles.essaiMesuresMin} mesurés`, ton: "attente" };
+    const fin = finEssai(s, regles);
+    return { texte: `Essai : ${s.importes} sur ${s.essaiMax} importés, ${mesures} sur ${regles.essaiMesuresMin} mesurés${fin ? `, jugée au plus tard après le ${jourCourt(fin)}` : ""}`, ton: "attente" };
   }
 
   if (s.sequence === "en_cours") return { texte: "Mise à jour en cours", ton: "attente" };
@@ -436,11 +473,11 @@ export function regleDeLaVue(vue: Vue, r: ReglesSources): string {
     case "en_import":
       return `Une source part dès qu'elle est créée, sans attendre les autres : l'OS relève son profil (une à deux minutes), puis ses slideshows passent dans la file d'import (lecture, pertinence, note, nettoyage : 20 à 30 minutes). Tout traité, elle passe seule à l'étape suivante : À l'essai, ou Mise à jour hebdo dans un label neuf. Seules les mises à jour de la semaine sont étalées, ${r.lotMax} sources par jour.`;
     case "essai":
-      return `Une source neuve n'importe d'abord que ses ${r.essaiPosts} posts les plus vus. Le lundi, dès ${r.essaiMesuresMin} posts mesurés chez nous : avec un r au-dessus de ${seuil(r.rMin)} (ou de ${seuil(r.rVsLabelMin)} face à son label) elle passe en Mise à jour hebdo, sinon elle va dans « Essai raté » (gardée, plus importée). Pas d'essai dans un label neuf (${labelNeuf(r)}) : la source va droit en Mise à jour hebdo avec ses ${r.postsMaxParMaj} posts les plus vus.`;
+      return `Une source neuve n'importe d'abord que ses ${r.essaiPosts} posts les plus vus. Le lundi, dès ${r.essaiMesuresMin} posts mesurés chez nous : avec un r au-dessus de ${seuil(r.rMin)} (ou de ${seuil(r.rVsLabelMin)} face à son label) elle passe en Mise à jour hebdo, sinon elle va dans « Essai raté » (gardée, plus importée). ${r.essaiJoursMax > 0 ? `Un essai dure ${r.essaiJoursMax} jours au plus : passé ce délai, elle est jugée sur ce qu'elle a (${r.postsMin} posts mesurés au moins), sinon c'est un essai raté. ` : ""}Une source dont tous les slideshows sont rejetés à l'import rate son essai dès le lundi. « Lever l'essai » importe la suite sans attendre le verdict. Pas d'essai dans un label neuf (${labelNeuf(r)}) : la source va droit en Mise à jour hebdo avec ses ${r.postsMaxParMaj} posts les plus vus.`;
     case "weekly":
       return `Le lundi à 6 h, l'OS choisit les sources à mettre à jour dans la semaine : celles dont le r dépasse ${seuil(r.rMin)}, ou ${seuil(r.rVsLabelMin)} face à leur label, qui ont un post à ${nombre(r.vuesCoup)} vues, ou moins de ${r.postsMin} posts mesurés. Les mises à jour partent ensuite chaque matin à 6 h 37, ${r.lotMax} sources par jour, ${r.postsMaxParMaj} posts de plus au maximum par source. Les autres sont rejugées le lundi suivant. Les labels à podzer validés y figurent à part, avec leurs comptes, à titre indicatif.`;
     case "essai_rate":
-      return `Les sources qui n'ont pas passé l'essai : le lundi, avec ${r.essaiMesuresMin} posts mesurés chez nous, leur r est resté sous ${seuil(r.rMin)}, et sous ${seuil(r.rVsLabelMin)} face à leur label. Rien n'est effacé : la source reste, ses slideshows validés restent en stock, elle n'importe simplement plus rien. Pour lui redonner sa chance, lève son essai dans Sources : la suite de son catalogue s'importe.`;
+      return `Les sources qui n'ont pas passé l'essai : le lundi, avec ${r.essaiMesuresMin} posts mesurés chez nous, leur r est resté sous ${seuil(r.rMin)}, et sous ${seuil(r.rVsLabelMin)} face à leur label${r.essaiJoursMax > 0 ? ` ; ou elles n'ont pas eu assez de mesures en ${r.essaiJoursMax} jours, ou aucun de leurs slideshows n'a été gardé` : ""}. Rien n'est effacé : la source reste, ses slideshows validés restent en stock, elle n'importe simplement plus rien. Pour lui redonner sa chance, « Relancer » sur sa tuile : la suite de son catalogue s'importe, ${r.postsMaxParMaj} posts à la fois.`;
     case "arretees":
       return "Les sources désactivées à la main : elles ne sont plus mises à jour.";
     case "corbeille":

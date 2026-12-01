@@ -14,15 +14,22 @@
  *       0584 : aux parrains dont des amis sont déclarés sans email, un message
  *       (Slack, sinon Upwork) qui demande l'email. Sans « envoyer » : l'aperçu.
  *       L'email trouvé dans la réponse est enregistré (parrainage_email_recu_tg).
+ *   POST { action: "relance_join", confirmer?: boolean, max?: number }  (x-cron-secret)
+ *       30/11 (Max) : un email (J0, lien Join) aux filleuls en attente que la séquence a laissés sans suite
+ *       (parrainage_relance_join_cibles : jamais à qui a postulé, est désinscrit, déjà candidat ou posteur, pays fermé
+ *       ou bloqué chez Ruul). Une seule fois par filleul (parrainage_relances_join). Sans « confirmer » : l'aperçu.
+ *   POST { action: "suivi", jours?: number }  (cron horaire, x-cron-secret)
+ *       30/11 : les ouvertures et les clics des emails de parrainage relus chez Brevo (tag « parrainage ») et notés
+ *       sur l'invitation (parrainage_evenement_date), à la date de l'événement.
  *   GET ?desinscrire=<token>
  *       Le lien de l'email : plus jamais rien à cette adresse.
  */
 import { LANGUE_PAR_PAYS } from "../_shared/hub_posteurs.ts";
 import { secretValide } from "../_shared/hub_posteurs.ts";
-import { type EtapeEmail, lienCreators, prochaineEtape, rendreEmail } from "../_shared/parrainage_email.ts";
+import { type EtapeEmail, lienJoin, premiersEvenements, prochaineEtape, rendreEmail } from "../_shared/parrainage_email.ts";
 import { ecrireAuPosteur } from "../_shared/slack_posteur.ts";
 import { estSecretCron, json, messageErreur, secretCron, serviceClient } from "../_shared/supabase.ts";
-import { envoyerSuivi } from "../_shared/emails.ts";
+import { envoyerSuivi, evenementsBrevo } from "../_shared/emails.ts";
 import { urlEmailSite } from "../_shared/site.ts";
 
 const URL_FONCTION = "https://mbikecieskoobeizixig.supabase.co/functions/v1/parrainage";
@@ -70,6 +77,8 @@ Deno.serve(async (request) => {
     if (!(await estSecretCron(request.headers.get("x-cron-secret")))) return json({ ok: false, error: "unauthorized" }, 401);
     if (body?.action === "test") return json(await envoyerTest(supabase, String(body.to ?? ""), String(body.langue ?? "en")));
     if (body?.action === "demander_emails") return json(await demanderEmails(supabase, body?.envoyer === true));
+    if (body?.action === "relance_join") return json(await relanceJoin(supabase, body?.confirmer === true, Number(body?.max) || 200));
+    if (body?.action === "suivi") return json(await suiviBrevo(supabase, Number(body?.jours) || 3));
     if (body?.action !== "envoyer") return json({ ok: false, error: "action inconnue" }, 400);
     return json(await envoyer(supabase));
   } catch (e) {
@@ -101,7 +110,7 @@ async function envoyer(supabase: Supabase) {
       prenom: String(d.prenom ?? ""),
       referrer: String(d.referrer ?? "A friend"),
       tarif: Number(d.tarif ?? 10),
-      lien: lienCreators(langue, String(d.code ?? "")),
+      lien: lienJoin(String(d.code ?? "")),
       lienDesinscription: `${URL_FONCTION}?desinscrire=${d.token}`,
     });
     // 13/11 : par l'envoi suivi (journal emails_envois, file de réessai si Brevo refuse ou n'a plus de crédit).
@@ -138,7 +147,7 @@ async function envoyerTest(supabase: Supabase, to: string, langue: string) {
   if (!permises.has(adresse)) return { ok: false, error: "envoi test : adresse d'un admin seulement" };
   const email = rendreEmail({
     etape: 0, langue, prenom: "Max", referrer: "Sarah", tarif: 14,
-    lien: lienCreators(langue, "TEST"), lienDesinscription: `${URL_FONCTION}?desinscrire=00000000-0000-0000-0000-000000000000`,
+    lien: lienJoin("TEST"), lienDesinscription: `${URL_FONCTION}?desinscrire=00000000-0000-0000-0000-000000000000`,
   });
   const r = await fetch(urlEnvoi, {
     method: "POST",
@@ -197,3 +206,69 @@ async function demanderEmails(supabase: Supabase, envoyer: boolean) {
   }
   return { ok: true, envoyes: bilan.filter((b) => b.ok).length, bilan };
 }
+
+/** 30/11 (Max) : la relance Join des filleuls en attente (un email par filleul, une seule fois). */
+async function relanceJoin(supabase: Supabase, confirmer: boolean, max: number) {
+  const { data: toutes, error: errTous } = await supabase.rpc("parrainage_relance_join_cibles", { p_limite: 1000, p_tous: true });
+  if (errTous) return { ok: false, error: errTous.message };
+  const lignes = (toutes ?? []) as Record<string, unknown>[];
+  const exclus: Record<string, number> = {};
+  for (const l of lignes) if (l.raison) exclus[String(l.raison)] = (exclus[String(l.raison)] ?? 0) + 1;
+  const cibles = lignes.filter((l) => !l.raison).slice(0, Math.max(1, Math.min(max, 500)));
+  const parLangue: Record<string, number> = {};
+  for (const c of cibles) parLangue[String(c.langue)] = (parLangue[String(c.langue)] ?? 0) + 1;
+  if (!confirmer) {
+    return { ok: true, apercu: true, a_envoyer: cibles.length, exclus, par_langue: parLangue, ruul_bloques: lignes.filter((l) => l.raison === "ruul_bloque").map((l) => ({ prenom: l.prenom, pays: l.pays })) };
+  }
+  const urlEnvoi = urlEmailSite();
+  const secret = Deno.env.get("OS_HUB_SECRET") ?? "";
+  if (!urlEnvoi || !secret) return { ok: false, error: "HUB_EMAIL_URL non configuré" };
+  let envoyes = 0;
+  const echecs: Record<string, unknown>[] = [];
+  for (const d of cibles) {
+    const langue = String(d.langue ?? "en");
+    const code = String(d.code ?? "");
+    const stop = d.token ? `${URL_FONCTION}?desinscrire=${d.token}` : `${URL_FONCTION}?desinscrire=00000000-0000-0000-0000-000000000000`;
+    const email = rendreEmail({
+      etape: 0, langue, prenom: String(d.prenom ?? ""), referrer: String(d.referrer ?? "A friend"), tarif: Number(d.tarif ?? 10),
+      lien: lienJoin(code), lienDesinscription: stop,
+    });
+    const pays = String(d.pays ?? "");
+    const r = await envoyerSuivi({
+      to: String(d.email), objet: email.objet, html: email.html, texte: email.texte,
+      tags: ["parrainage", "relance-join", ...(pays && pays !== "??" ? [`pays-${pays}`] : [])], stop,
+    });
+    await supabase.rpc("parrainage_relance_join_noter", {
+      p_referral: d.referral_id, p_invitation: d.invitation_id ?? null, p_email: String(d.email), p_langue: email.langue, p_code: code,
+      p_ok: r.ok, p_message_id: r.message_id ?? null, p_erreur: r.ok ? null : (r.erreur ?? "échec"),
+    });
+    if (r.ok) envoyes++;
+    else echecs.push({ prenom: d.prenom, erreur: r.erreur ?? null });
+  }
+  return { ok: true, envoyes, echecs: echecs.length, detail_echecs: echecs, exclus, par_langue: parLangue };
+}
+
+/** 30/11 : ouvertures et clics des emails de parrainage, relus chez Brevo. */
+async function suiviBrevo(supabase: Supabase, jours: number) {
+  const bilan = { ok: true, lus: 0, notes: 0, sans_invitation: 0, erreurs: [] as string[] };
+  for (const event of ["opened", "clicks"]) {
+    for (let offset = 0; offset < 50_000; offset += 2500) {
+      const r = await evenementsBrevo({ tags: "parrainage", event, days: Math.min(90, Math.max(1, jours)), limit: 2500, offset });
+      if (!r.ok) {
+        bilan.erreurs.push(`${event} : ${r.erreur}`);
+        break;
+      }
+      bilan.lus += r.evenements.length;
+      for (const e of premiersEvenements(r.evenements)) {
+        const { data, error } = await supabase.rpc("parrainage_evenement_date", { p_message_id: e.messageId, p_type: e.type, p_at: e.at });
+        if (error) bilan.erreurs.push(error.message);
+        else if (data === true) bilan.notes++;
+        else bilan.sans_invitation++;
+      }
+      if (r.evenements.length < 2500) break;
+    }
+  }
+  bilan.ok = bilan.erreurs.length === 0;
+  return bilan;
+}
+

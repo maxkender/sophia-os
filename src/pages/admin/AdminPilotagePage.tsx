@@ -24,6 +24,8 @@ import { StatGroup, StatTile } from "@/components/ui/stat";
 import { BadgeClassement } from "@/features/moteur/BadgeClassement";
 import {
   chargerPilotageDashboard,
+  chargerTopPostsVeilleApplication,
+  chargerVuesParJourApplication,
   compterContestationsAVerifier,
   listerLabels,
   type PilotageDashboard,
@@ -128,9 +130,39 @@ function ListeComptes({ comptes, vide, suffixe }: {
   );
 }
 
-function CarteVues({ serie }: { serie: PilotageDashboard["vuesSerie"] }) {
+/**
+ * 0887 : « Toutes » ou une application, sur une carte du Pilotage. Chaque carte garde son choix. Rien à choisir avec
+ * une seule application : le sélecteur ne s'affiche pas.
+ */
+function ChoixApplication({ valeur, onChange }: { valeur: string | null; onChange: (id: string | null) => void }) {
+  const { t } = useTranslation();
+  const { applications } = useApplication();
+  if (applications.length < 2) return null;
+  return (
+    <div className="inline-flex flex-wrap gap-1" role="group" aria-label={t("pilotage.applicationAria")}>
+      <Button size="xs" variant={valeur === null ? "secondary" : "ghost"} aria-pressed={valeur === null} onClick={() => onChange(null)}>
+        {t("pilotage.toutesApplications")}
+      </Button>
+      {applications.map((a) => (
+        <Button key={a.id} size="xs" variant={valeur === a.id ? "secondary" : "ghost"} aria-pressed={valeur === a.id} onClick={() => onChange(a.id)}>
+          <LogoApplication slug={a.slug} taille="xs" decoratif />
+          {a.nom}
+        </Button>
+      ))}
+    </div>
+  );
+}
+
+function CarteVues({ serie: serieToutes }: { serie: PilotageDashboard["vuesSerie"] }) {
   const { t, i18n } = useTranslation();
   const langue = i18n.language;
+  const [appId, setAppId] = React.useState<string | null>(null);
+  const parApp = useQuery({
+    queryKey: ["pilotage-vues-application", appId],
+    queryFn: () => chargerVuesParJourApplication(appId!),
+    enabled: appId !== null,
+  });
+  const serie = React.useMemo(() => (appId === null ? serieToutes : (parApp.data ?? [])), [appId, serieToutes, parApp.data]);
   const [periode, setPeriode] = React.useState<Periode>(30);
   const [mesure, setMesure] = React.useState<MesureVues>("vues");
   const [calculChoisi, setCalcul] = React.useState<CalculVues>("total");
@@ -188,6 +220,7 @@ function CarteVues({ serie }: { serie: PilotageDashboard["vuesSerie"] }) {
               : t("pilotage.vuesDescJalon", { age: t(`pilotage.mesure.${mesure}`) })}
         </CardDescription>
         <CardAction className="flex flex-wrap items-center justify-end gap-2">
+          <ChoixApplication valeur={appId} onChange={setAppId} />
           <div className="inline-flex gap-1" role="group" aria-label={t("pilotage.mesureAria")}>
             {MESURES_VUES.map((m) => (
               <Button
@@ -232,7 +265,11 @@ function CarteVues({ serie }: { serie: PilotageDashboard["vuesSerie"] }) {
         </CardAction>
       </CardHeader>
       <CardContent className="space-y-3">
-        {points.length === 0 ? (
+        {appId !== null && parApp.isPending ? (
+          <p className="text-sm text-muted-foreground">{t("common.loading")}</p>
+        ) : appId !== null && parApp.isError ? (
+          <p className="text-sm text-destructive">{(parApp.error as Error).message || t("common.error")}</p>
+        ) : points.length === 0 ? (
           <p className="text-sm text-muted-foreground">{t("pilotage.vuesVide")}</p>
         ) : (
           <>
@@ -565,17 +602,32 @@ function CarteStock({ lignes, dormants, slug }: { lignes: LigneStock[]; dormants
   );
 }
 
-function CartePostsVeille({ posts }: { posts: PilotageDashboard["postsVeille"] }) {
+function CartePostsVeille({ posts: postsToutes }: { posts: PilotageDashboard["postsVeille"] }) {
   const { t, i18n } = useTranslation();
   const { applications } = useApplication();
   const appParId = new Map(applications.map((a) => [a.id, a]));
+  const [appId, setAppId] = React.useState<string | null>(null);
+  const parApp = useQuery({
+    queryKey: ["pilotage-top-posts-application", appId],
+    queryFn: () => chargerTopPostsVeilleApplication(appId!),
+    enabled: appId !== null,
+  });
+  const posts = appId === null ? postsToutes : (parApp.data ?? []);
   const max = Math.max(1, ...posts.map((p) => p.vues));
   return (
     <Card>
       <CardHeader>
         <CardTitle>{t("pilotage.postsVeilleTitre")}</CardTitle>
+        <CardAction>
+          <ChoixApplication valeur={appId} onChange={setAppId} />
+        </CardAction>
       </CardHeader>
       <CardContent>
+        {appId !== null && parApp.isPending ? (
+          <p className="text-sm text-muted-foreground">{t("common.loading")}</p>
+        ) : appId !== null && parApp.isError ? (
+          <p className="text-sm text-destructive">{(parApp.error as Error).message || t("common.error")}</p>
+        ) : (
         <Defilant>
           <Tableau
             lignes={posts.slice(0, 8)}
@@ -630,6 +682,7 @@ function CartePostsVeille({ posts }: { posts: PilotageDashboard["postsVeille"] }
             ]}
           />
         </Defilant>
+        )}
       </CardContent>
     </Card>
   );

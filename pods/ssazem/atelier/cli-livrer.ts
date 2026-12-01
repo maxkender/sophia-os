@@ -13,7 +13,7 @@
 // Environnement : POD_JETON. --essai écrit le corps de la requête sur disque
 // au lieu de l'envoyer.
 
-import { mkdirSync, readdirSync, readFileSync, writeFileSync } from "node:fs";
+import { existsSync, mkdirSync, readdirSync, readFileSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 import { appelPod, LANGUE_SOURCE, LANGUES, languesDuLabel, POD } from "./api.ts";
 import { metadonneesRestantes } from "./metadonnees.ts";
@@ -62,17 +62,21 @@ for (const l of langues) {
   }
 }
 // Chaque photo est une des siennes reprise (`compte` : chemin → son post et sa slide, texte effacé par
-// `npm run compte`) ou une photo de la banque de l'OS (`banque` : chemin → id), jamais deux fois dans le post.
+// `npm run compte`), une photo de la banque de l'OS (`banque` : chemin → id) ou de Pinterest (`pinterest` : chemin → épingle), jamais deux fois dans le post.
 // Aucune image générée (demande d'Adrien du 27/11 : pas d'IA sur ce podz).
 const photos = post.slides.flatMap(photosSlide);
 const indexCompte = JSON.parse(readFileSync(join(RACINE, "images", "compte", "index.json"), "utf8")) as Record<string, { post: string; slide: number }>;
+const fichierPinterest = join(RACINE, "images", "pinterest", "index.json");
+const indexPinterest = (existsSync(fichierPinterest) ? JSON.parse(readFileSync(fichierPinterest, "utf8")) : {}) as Record<string, { pin: string }>;
 for (const p of photos) {
   if (p.startsWith("images/compte/")) {
     const c = post.compte?.[p];
     if (!c || !indexCompte[p] || indexCompte[p].post !== c.post || indexCompte[p].slide !== c.slide) throw new Error(`${id} : ${p} : sa provenance (\`compte\` du post) doit être celle de images/compte/index.json`);
   } else if (p.startsWith("images/banque/")) {
     if (!post.banque?.[p]) throw new Error(`${id} : ${p} : sans id de la banque (\`banque\` du post)`);
-  } else throw new Error(`${id} : ${p} : seulement ses photos reprises (images/compte/) ou la banque de l'OS (images/banque/), aucune image générée`);
+  } else if (p.startsWith("images/pinterest/")) {
+    if (!post.pinterest?.[p] || indexPinterest[p]?.pin !== post.pinterest[p]) throw new Error(`${id} : ${p} : sa provenance (\`pinterest\` du post) doit être l'épingle de images/pinterest/index.json`);
+  } else throw new Error(`${id} : ${p} : seulement ses photos reprises (images/compte/), la banque de l'OS (images/banque/) ou Pinterest (images/pinterest/), aucune image générée`);
 }
 if (new Set(photos).size !== photos.length) throw new Error(`${id} : une photo sert deux fois`);
 // Jamais une capture de l'appli (demande d'Adrien du 20/11) : seul le logo, posé au rendu.

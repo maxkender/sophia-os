@@ -71,6 +71,9 @@ Les podz :
 | 35 · Originaux adhd (Artura) | `adhd` | `session_017c8FRVr919jNwgLkFrpp4B` | adhd (label d'import, Artura seule, 17 langues ; originaux EN TEXTE en anglais sur la banque du label, aux formats de @fraserparkinson0 : listes relatables, Fake vs Real, hacks ; aucune slide d'appli, l'OS traduit et place Artura ; voie 1, BLEO ; lancé par Adrien le 27/11, réserve du label à 0,9 jour, pilote ad-001 ; Artura encore inactive) |
 | 36 · Originaux art_histoire (Artura) | `arthistoire` | `session_017c8FRYDukdZwJaJyqFR2bh` | art_analyse (label d'import `art-analyse` ; `art_histoire` y a été fusionné le 29/11, le podz livre maintenant sur `art_analyse` ; Artura seule, 24 langues ; originaux EN TEXTE en français aux formats de @glacis1 : un tableau, une histoire, un détail par slide, sur des tableaux du domaine public du Met recadrés et ajoutés à la banque, 40 images par jour au plus ; aucune slide d'appli, l'OS traduit et place Artura ; voie 1, BLEO ; lancé par Adrien le 27/11, réserve du label à 0 jour, pilote ah-001 « Madame X » ; Artura encore inactive) |
 | 37 · Originaux @thinkuke (Artura) | `thinkuke` | `session_017c8FRYhhaMGSX41dq2vwF4` | thinkuke_art (Artura seule, images finies, SANS IA ; lancé par Adrien le 29/11 **directement au palier 2** : 14 langues, en, sr latin, hu, it, ro, de, tr, lv, pt-BR, sk, cs, hr, lt, pl, chaque original traduit à la main dans les quatorze ; le format de @thinkuke, « 7 niche habits of superintelligent people » : fond blanc, Google Sans Flex, une habitude par slide et un tableau du Met ; Artura en dernière habitude avec sa carte App Store, jamais une capture ; th-001 à th-003 livrés dans les 14 langues le jour du lancement ; routine à 9 h 41) |
+| 38 · Originaux @ivy...quel (Artura) | `ivy` | `session_017c8FRWx6TVc1EJYNUdvPZa` | ivy_art (Artura seule, images finies, SANS IA ni célébrité ; lancé par Adrien le 30/11 au **palier 1** : 7 langues, es, en, sr latin, hu, it, ro, de, chaque original traduit à la main dans les sept ; ses collages Canva de listes en trois thèmes, ceux de ses trois derniers posts : « 3 Hobbies que te harán más interesante » surligné en jaune, « 5 Habilidades… » en bordeaux, « ¿Olvidas todo lo que estudias? » sur papier quadrillé ; de vrais objets du Met détourés et des tableaux du domaine public ; Artura en point du milieu avec son logo, jamais une capture ; iv-001 à iv-003 livrés dans les 7 langues le jour du lancement ; routine à 9 h 34) |
+| 39 · Originaux @maya.muscu (Calyra) | `maya` | `session_017c8FRYQNXuvYo2RBw9jNyt` | maya_calyra (Calyra seule, genre femme, images finies générées sans visage ni marque ; lancé par Adrien le 30/11 au **palier 1** : 7 langues, fr, en, sr latin, hu, it, ro, de, chaque original traduit à la main dans les sept ; ses diaporamas de musculation en deux formats : le programme « Tes fessiers ne grossiront pas tant que… » (les 3 fessiers, une grille de 4 exercices par muscle) et les listes « taille fine » ; sa slide « calories & protéines » porte la vraie carte calories et macros de Calyra, libellés traduits, et son logo ; garde-fous de Calyra : ni kilos, ni chiffre de calories, ni restriction ; my-001 et my-002 livrés dans les 7 langues le jour du lancement ; routine à 9 h 27) |
+| 40 · Remakes @kai.maxed (Calyra) | `kai` | `session_017c8FRXuLXyMgsPFUR6bJde` | kai_calyra (Calyra seule, genre homme, remakes en images finies SANS IA : ses slides et son personnage au pixel près, ses textes effacés et réécrits ; lancé par Adrien le 30/11 au **palier 1** : 7 langues, en, sr latin, hu, it, ro, de, tr, chaque remake traduit à la main dans les sept ; ses infographies glow-up pour hommes « HOW TO BECOME ATTRACTIVE AS F**K » (1,3 M vues) ; sa case d'appli (LooksLab, Skinmaxx) devient la case Calyra, la vraie carte calories et macros de l'appli, libellés traduits, et son logo ; garde-fous de Calyra : ni kilos, ni chiffre de calories, ni restriction ; kx-001 livré dans les 7 langues le jour du lancement ; routine à 9 h 17) |
 
 ## Règles absolues
 
@@ -93,6 +96,19 @@ Les podz :
 - **Jamais de secret sur Slack**, ni dans un fichier ou un commit. **Aucun
   identifiant de modèle** dans les commits, PR ou messages.
 - **Tout message que tu postes commence par `🤖`**, en français, court.
+
+## Les angles de placement des podz (30/11)
+
+Chaque podz lit l'angle de placement actif de son label avant d'écrire
+(`node ../angle.mjs`, `pods/ROUTINE.md` §1.4). Le script lit
+`pods/angles.json`, que **tu recopies de l'OS chaque nuit à 5 h 47**
+(tâche planifiée « Chef des podz : recopie des angles de placement », avant
+la première routine des podz ; une PR limitée à ce fichier, mergée) : les angles actifs (table `angles_placement`,
+`statut = 'actif'`) du label de chaque podz actif, pour les applications que
+le label sert encore (`label_applications`). Mets `maj` à la date du jour et
+réécris les textes tels quels, sans les retoucher. Un podz sans angle n'est
+pas dans le fichier. Requête :
+`select p.slug, l.slug label, a.slug app, ap.updated_at::date, ap.texte from pods p join labels l on l.id = p.label_id join angles_placement ap on ap.label_id = l.id and ap.statut = 'actif' join applications a on a.id = ap.application_id where p.actif and exists (select 1 from label_applications la where la.label_id = l.id and la.application_id = ap.application_id) order by 1, 3;`
 
 ## Les paliers des labels 100 % podz (0874, depuis le 27/11)
 
@@ -119,9 +135,9 @@ vaut `true` (bascule le dimanche 1/11 au soir : les routines du lundi 2/11 sont 
   la jauge le demande (`pods/ROUTINE.md` §4). Les règles 5 (le rythme ne
   baisse jamais) et 6 ci-dessous ne valent plus pour eux : leur rythme suit
   la jauge (plus bas).
-- **La voie 2** (podz 1, 10, 11, 13, 15 à 34 et 37 ; le 6, relancé le 15/11, y
-  revient à son premier remake validé ; 16 à 22, 24 à 30, 33, 34 et 37 sont des originaux
-  en images finies, 23, 31 et 32 des remakes en images finies) a aussi sa boîte et
+- **La voie 2** (podz 1, 10, 11, 13, 15 à 34, 37 à 40 ; le 6, relancé le 15/11, y
+  revient à son premier remake validé ; 16 à 22, 24 à 30, 33, 34, 37 à 39 sont des originaux
+  en images finies, 23, 31, 32 et 40 des remakes en images finies) a aussi sa boîte et
   sa jauge depuis le 5/11 (0653) : ses podz refont les posts neufs de leur
   compte modèle, déclinent leur boîte dans l'ordre et déposent les full tests
   de la jauge (`pods/ROUTINE.md` §5). Une déclinaison ou un full test déclaré

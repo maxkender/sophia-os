@@ -10,19 +10,18 @@ import { cn } from "@/lib/utils";
 
 import { emailRevenu, enPause, type InfoRuul, jjmm, payableLundi } from "./ruulDecisions";
 
+// 30/11 (nettoyage /admin/auto, étape 3) : tableau dense ; les petites lignes sous un compte
+// restent en text-[11px] (text-xs les ferait passer à la ligne). Ailleurs, text-xs.
+
 export { BadgePlateforme } from "@/features/ruul/BadgePlateforme";
 
 function Pastille({ ok, libelle }: { ok: boolean; libelle: string }) {
   return (
-    <span
-      className={cn(
-        "inline-flex items-center gap-0.5 rounded-full px-1.5 py-px text-[10px] font-medium ring-1",
-        ok ? "bg-emerald-50 text-emerald-700 ring-emerald-200 dark:bg-emerald-950/40 dark:text-emerald-200" : "bg-rose-50 text-rose-700 ring-rose-200 dark:bg-rose-950/40 dark:text-rose-200",
-      )}
-    >
+    <Badge size="sm" variant={ok ? "success" : "error"} className="gap-0.5 rounded-full">
       {ok ? <Check className="size-2.5" aria-hidden /> : <X className="size-2.5" aria-hidden />}
       {libelle}
-    </span>
+    </Badge>
+
   );
 }
 
@@ -78,7 +77,7 @@ export function LigneRuul({ i, maintenant = new Date() }: { i: InfoRuul | undefi
         )}
         {demande && (
           <p className="line-clamp-2">
-            <Badge variant="secondary" className="mr-1 h-4 px-1 text-[10px]">Support</Badge>
+            <Badge size="sm" variant="secondary" className="mr-1">Support</Badge>
             {demande.categorie ?? "demande"} · {demande.statut ?? "?"} · {ilYa(demande.at, maintenant)}{demande.texte ? ` : ${demande.texte}` : ""}
           </p>
         )}

@@ -1,0 +1,54 @@
+{
+  "source_id": "cs-o251",
+  "type_bleo": "full_test",
+  "titre": "how i learn from a teacher i find hard to follow #studytok #studytips #school",
+  "musique_titre": "white mustang instrumental lana del rey",
+  "musique_url": "https://www.tiktok.com/music/white-mustang-instrumental-lana-del-rey-7459581558995929889",
+  "inspirations": [],
+  "notes": "Full test (BLEO, jauge du 30/11 : 5 full tests sur 13, plus 1 car la boîte n'a que 7 lignes utilisables). Accroche jamais faite chez nous ; trois accroches écrites, celle-ci retenue pour son moment précis et sa promesse modeste et vraie. Respect du prof, jamais de mépris. Gestes vrais : lire le chapitre avant, s'asseoir devant, noter les mots clés, demander à la fin, compléter avec le manuel, une autre façon de voir le sujet (slide Sophia, 6). Le label sert Sophia (20/11) : texte de base sans appli, une seule slide avec texte_sophia (« a micro-learning app like the Sophia app », culture générale, jamais de révision), sur un item de pause ou d'habitude, sur une photo sans personne. Images de toute la banque, son alterné.",
+  "slides": [
+    {
+      "position": 1,
+      "media_id": "493de23c",
+      "texte_overlay": "how i learn from a teacher\ni find hard to follow",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/1.jpg"
+    },
+    {
+      "position": 2,
+      "media_id": "9ce4c770",
+      "texte_overlay": "i read the chapter before class.\nthen i'm not discovering everything at once.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/2.jpg"
+    },
+    {
+      "position": 3,
+      "media_id": "5d24a286",
+      "texte_overlay": "i sit near the front.\nit's easier to catch everything.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/3.jpg"
+    },
+    {
+      "position": 4,
+      "media_id": "5ed80b8f",
+      "texte_overlay": "i write key words only.\nthe full sentences come later from the textbook.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/4.jpg"
+    },
+    {
+      "position": 5,
+      "media_id": "5d3e1924",
+      "texte_overlay": "i ask my question at the end of class.\nteachers are usually happy to explain again.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/5.jpg"
+    },
+    {
+      "position": 6,
+      "media_id": "68a5115d",
+      "texte_overlay": "i look for another angle on the topic.\na short lesson that tells it like a story.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/6.jpg",
+      "texte_sophia": "i look for another angle on the topic.\na short lesson on a micro-learning app\nlike the Sophia app that tells it like a story."
+    },
+    {
+      "position": 7,
+      "media_id": "6598e123",
+      "texte_overlay": "and i remember: different, not bad.\nsome teachers just explain differently.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/7.jpg"
+    }
+  ]
+}

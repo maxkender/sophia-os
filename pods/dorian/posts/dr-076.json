@@ -4,12 +4,22 @@
  "titre": {
   "en": "5 philosophy ideas you can't unsee once you know them",
   "de": "5 philosophische ideen, die du nie wieder vergisst",
-  "nl": "5 filosofische ideeën die je nooit meer kwijtraakt"
+  "nl": "5 filosofische ideeën die je nooit meer kwijtraakt",
+  "hu": "5 filozófiai gondolat, amit nem tudsz elfelejteni",
+  "it": "5 idee filosofiche che non puoi più dimenticare",
+  "pt-BR": "5 ideias da filosofia que você nunca mais esquece",
+  "sv": "5 filosofiska idéer du aldrig kan glömma",
+  "tr": "öğrendikten sonra unutamayacağın 5 felsefi fikir"
  },
  "legendes": {
   "en": "#philosophy #mindset #stoicism #lockedin",
   "de": "#philosophie #denken #wissen #selbstverbesserung",
-  "nl": "#filosofie #denken #kennis #zelfontwikkeling"
+  "nl": "#filosofie #denken #kennis #zelfontwikkeling",
+  "hu": "#filozófia #gondolkodás #tudás #önfejlesztés",
+  "it": "#filosofia #pensiero #cultura #crescitapersonale",
+  "pt-BR": "#filosofia #reflexão #conhecimento #autodesenvolvimento",
+  "sv": "#filosofi #tankar #kunskap #självutveckling",
+  "tr": "#felsefe #düşünce #bilgi #kişiselgelişim"
  },
  "musique": {
   "titre": "оригинальный звук - butazer",
@@ -33,6 +43,31 @@
     "titre": "5 filosofische ideeën die je nooit meer kwijtraakt",
     "image": "images/cerveau-06.jpg",
     "legende": "(deel vier)"
+   },
+   "hu": {
+    "titre": "5 filozófiai gondolat, amit nem tudsz elfelejteni",
+    "image": "images/cerveau-03.jpg",
+    "legende": "(negyedik rész)"
+   },
+   "it": {
+    "titre": "5 idee filosofiche che non puoi più dimenticare",
+    "image": "images/cerveau-05.jpg",
+    "legende": "(parte quattro)"
+   },
+   "pt-BR": {
+    "titre": "5 ideias da filosofia que você nunca mais esquece",
+    "image": "images/cerveau-07.jpg",
+    "legende": "(parte quatro)"
+   },
+   "sv": {
+    "titre": "5 filosofiska idéer du aldrig kan glömma",
+    "image": "images/cerveau-09.jpg",
+    "legende": "(del fyra)"
+   },
+   "tr": {
+    "titre": "öğrendikten sonra unutamayacağın 5 felsefi fikir",
+    "image": "images/cerveau-11.jpg",
+    "legende": "(dördüncü bölüm)"
    }
   },
   {
@@ -51,6 +86,31 @@
     "titre": "Het scheermes van Ockham",
     "texte": "willem van ockham, 14e eeuw: voeg geen aannames toe die je niet nodig hebt. als twee verklaringen kloppen, begin bij de eenvoudigste",
     "image": "images/rasoir.jpg"
+   },
+   "hu": {
+    "titre": "Ockham borotvája",
+    "texte": "ockhami vilmos, 14. század: ne vegyél fel olyan feltevést, amire nincs szükség. ha két magyarázat is működik, kezdd az egyszerűbbel",
+    "image": "images/rasoir.jpg"
+   },
+   "it": {
+    "titre": "Il rasoio di Occam",
+    "texte": "guglielmo di occam, XIV secolo: non aggiungere ipotesi che non servono. se due spiegazioni funzionano, parti dalla più semplice",
+    "image": "images/rasoir.jpg"
+   },
+   "pt-BR": {
+    "titre": "A navalha de Occam",
+    "texte": "guilherme de ockham, século 14: não acrescente suposições que você não precisa. se duas explicações funcionam, comece pela mais simples",
+    "image": "images/rasoir.jpg"
+   },
+   "sv": {
+    "titre": "Ockhams rakkniv",
+    "texte": "william av ockham, 1300-talet: lägg inte till antaganden du inte behöver. när två förklaringar passar, börja med den enklaste",
+    "image": "images/rasoir.jpg"
+   },
+   "tr": {
+    "titre": "Ockham'ın usturası",
+    "texte": "ockhamlı william, 14. yüzyıl: ihtiyacın olmayan varsayımları ekleme. iki açıklama da uyuyorsa, daha basit olandan başla",
+    "image": "images/rasoir.jpg"
    }
   },
   {
@@ -68,6 +128,31 @@
    "nl": {
     "titre": "Zijn en behoren",
     "texte": "david hume, 1739: feiten over hoe de wereld is, vertellen je op zichzelf niet hoe ze zou moeten zijn. in elk \"zou moeten\" sluipt een waarde",
+    "image": "images/balance.jpg"
+   },
+   "hu": {
+    "titre": "Van és kell",
+    "texte": "david hume, 1739: az, hogy milyen a világ, önmagában nem mondja meg, milyennek kellene lennie. minden \"kell\" mögé becsúszik egy érték",
+    "image": "images/balance.jpg"
+   },
+   "it": {
+    "titre": "Essere e dover essere",
+    "texte": "david hume, 1739: i fatti su come è il mondo non ti dicono, da soli, come dovrebbe essere. in ogni \"si dovrebbe\" si infila un valore",
+    "image": "images/balance.jpg"
+   },
+   "pt-BR": {
+    "titre": "Ser e dever ser",
+    "texte": "david hume, 1739: fatos sobre como o mundo é não dizem, sozinhos, como ele deveria ser. em todo \"deveria\" entra um valor escondido",
+    "image": "images/balance.jpg"
+   },
+   "sv": {
+    "titre": "Vara och böra",
+    "texte": "david hume, 1739: fakta om hur världen är kan inte ensamma säga hur den borde vara. i varje \"borde\" smyger sig ett värde in",
+    "image": "images/balance.jpg"
+   },
+   "tr": {
+    "titre": "Olan ve olması gereken",
+    "texte": "david hume, 1739: dünyanın nasıl olduğuna dair gerçekler, tek başına nasıl olması gerektiğini söylemez. her \"gerekir\"in içine bir değer sızar",
     "image": "images/balance.jpg"
    }
   },
@@ -88,6 +173,31 @@
     "titre": "Elke dag een les op Sophia",
     "texte": "wat ik open in plaats van scrollen: één les, één quiz, klaar. elke dag één groot idee",
     "telephone": "quiz"
+   },
+   "hu": {
+    "titre": "Napi egy lecke a Sophián",
+    "texte": "amit görgetés helyett megnyitok: egy lecke, egy kvíz, kész. minden nap egy nagy gondolat",
+    "telephone": "quiz"
+   },
+   "it": {
+    "titre": "Una lezione al giorno su Sophia",
+    "texte": "quello che apro invece di scrollare: una lezione, un quiz, fine. una grande idea, ogni singolo giorno",
+    "telephone": "quiz"
+   },
+   "pt-BR": {
+    "titre": "Uma lição por dia no Sophia",
+    "texte": "o que eu abro em vez de rolar o feed: uma lição, um quiz, pronto. uma grande ideia, todo santo dia",
+    "telephone": "quiz"
+   },
+   "sv": {
+    "titre": "En lektion om dagen på Sophia",
+    "texte": "det jag öppnar i stället för att scrolla: en lektion, ett quiz, klart. en stor idé, varenda dag",
+    "telephone": "quiz"
+   },
+   "tr": {
+    "titre": "Sophia'da günde bir ders",
+    "texte": "ekranı kaydırmak yerine açtığım şey: bir ders, bir quiz, bitti. her gün büyük bir fikir",
+    "telephone": "quiz"
    }
   },
   {
@@ -106,6 +216,31 @@
     "titre": "Amor fati",
     "texte": "nietzsches \"liefde voor het lot\": niet alleen verdragen wat er gebeurt, maar niets anders willen, de moeilijke stukken inbegrepen",
     "image": "images/voilier-tempete.jpg"
+   },
+   "hu": {
+    "titre": "Amor fati",
+    "texte": "nietzsche \"sorsszeretete\": nem csak elviselni, ami történik, hanem semmit sem akarni másképp, a nehéz részeket is beleértve",
+    "image": "images/voilier-tempete.jpg"
+   },
+   "it": {
+    "titre": "Amor fati",
+    "texte": "l'\"amore del destino\" di nietzsche: non solo sopportare quello che succede, ma non volere niente di diverso, comprese le parti difficili",
+    "image": "images/voilier-tempete.jpg"
+   },
+   "pt-BR": {
+    "titre": "Amor fati",
+    "texte": "o \"amor ao destino\" de nietzsche: não só aguentar o que acontece, mas não querer nada diferente, as partes difíceis incluídas",
+    "image": "images/voilier-tempete.jpg"
+   },
+   "sv": {
+    "titre": "Amor fati",
+    "texte": "nietzsches \"kärlek till ödet\": inte bara stå ut med det som händer, utan inte vilja att något var annorlunda, de svåra delarna också",
+    "image": "images/voilier-tempete.jpg"
+   },
+   "tr": {
+    "titre": "Amor fati",
+    "texte": "nietzsche'nin \"kader sevgisi\": olanlara sadece katlanmak değil, zor kısımlar dahil hiçbir şeyin farklı olmasını istememek",
+    "image": "images/voilier-tempete.jpg"
    }
   },
   {
@@ -123,6 +258,31 @@
    "nl": {
     "titre": "De kaart is niet het gebied",
     "texte": "alfred korzybski, 1931: je idee van iets is nooit het ding zelf. de meeste ruzies zijn twee mensen die hun eigen kaart verdedigen",
+    "image": "images/objets/globe-ancien.png"
+   },
+   "hu": {
+    "titre": "A térkép nem a terület",
+    "texte": "alfred korzybski, 1931: amit gondolsz valamiről, az sosem maga a dolog. a legtöbb vita két ember, akik a saját térképüket védik",
+    "image": "images/objets/globe-ancien.png"
+   },
+   "it": {
+    "titre": "La mappa non è il territorio",
+    "texte": "alfred korzybski, 1931: l'idea che hai di una cosa non è mai la cosa stessa. quasi tutte le discussioni sono due persone che difendono le loro mappe",
+    "image": "images/objets/globe-ancien.png"
+   },
+   "pt-BR": {
+    "titre": "O mapa não é o território",
+    "texte": "alfred korzybski, 1931: sua ideia de uma coisa nunca é a coisa em si. a maioria das brigas é duas pessoas defendendo seus mapas",
+    "image": "images/objets/globe-ancien.png"
+   },
+   "sv": {
+    "titre": "Kartan är inte terrängen",
+    "texte": "alfred korzybski, 1931: din bild av något är aldrig saken själv. de flesta bråk är två personer som försvarar sina kartor",
+    "image": "images/objets/globe-ancien.png"
+   },
+   "tr": {
+    "titre": "Harita bölge değildir",
+    "texte": "alfred korzybski, 1931: bir şey hakkındaki fikrin asla o şeyin kendisi değildir. çoğu tartışma, kendi haritasını savunan iki kişidir",
     "image": "images/objets/globe-ancien.png"
    }
   }

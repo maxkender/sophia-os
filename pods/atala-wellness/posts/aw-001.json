@@ -295,6 +295,108 @@
      "lipides": "Fat",
      "glucides": "Carbs"
     }
+   },
+   "fr": {
+    "titre": "connais _ton assiette_",
+    "intro": "bien manger, c'est simple quand tu _sais vraiment_ ce que tu manges",
+    "paragraphes": [
+     "je pensais manger sain, mais j'avais _aucune idée_ de mes protéines",
+     "mon tip : l'appli Calyra me donne _les calories et macros_ de mon assiette en une photo"
+    ],
+    "appli": "Calyra",
+    "sous": "Calorie tracker by photo",
+    "legende": "l'appli :",
+    "carte": {
+     "calories": "Calories",
+     "proteines": "Protéines",
+     "lipides": "Lipides",
+     "glucides": "Glucides"
+    }
+   },
+   "de": {
+    "titre": "kenn _deinen teller_",
+    "intro": "gesund essen ist leichter, wenn du _wirklich weißt_, was du isst",
+    "paragraphes": [
+     "ich dachte, ich esse gesund, aber ich hatte _keine ahnung_ von meinem protein",
+     "mein tipp: die Calyra-App zeigt mir _kalorien und makros_ meines tellers mit einem foto"
+    ],
+    "appli": "Calyra",
+    "sous": "Calorie tracker by photo",
+    "legende": "die app:",
+    "carte": {
+     "calories": "Kalorien",
+     "proteines": "Protein",
+     "lipides": "Fett",
+     "glucides": "Kohlenhydrate"
+    }
+   },
+   "it": {
+    "titre": "sappi _cosa hai nel piatto_",
+    "intro": "mangiare bene è più facile se _sai davvero_ cosa mangi",
+    "paragraphes": [
+     "credevo di mangiare sano, ma _non avevo idea_ di quante proteine prendessi",
+     "il mio consiglio: l'app Calyra mi dà _calorie e macro_ del mio piatto da una foto"
+    ],
+    "appli": "Calyra",
+    "sous": "Calorie tracker by photo",
+    "legende": "l'app:",
+    "carte": {
+     "calories": "Calorie",
+     "proteines": "Proteine",
+     "lipides": "Grassi",
+     "glucides": "Carboidrati"
+    }
+   },
+   "hu": {
+    "titre": "tudd, _mi van a tányérodon_",
+    "intro": "egészségesen enni könnyebb, ha _tényleg tudod_, mit eszel",
+    "paragraphes": [
+     "azt hittem, egészségesen eszem, de _fogalmam sem volt_, mennyi fehérjét viszek be",
+     "a tippem: a Calyra alkalmazás egy fotóból megadja a tányérom _kalóriáit és makróit_"
+    ],
+    "appli": "Calyra",
+    "sous": "Calorie tracker by photo",
+    "legende": "az app:",
+    "carte": {
+     "calories": "Kalória",
+     "proteines": "Fehérje",
+     "lipides": "Zsír",
+     "glucides": "Szénhidrát"
+    }
+   },
+   "ro": {
+    "titre": "știi _ce ai în farfurie_",
+    "intro": "e mai ușor să mănânci bine când _chiar știi_ ce mănânci",
+    "paragraphes": [
+     "credeam că mănânc sănătos, dar _nu aveam idee_ câte proteine luam",
+     "sfatul meu: aplicația Calyra îmi dă _caloriile și macronutrienții_ farfuriei dintr-o poză"
+    ],
+    "appli": "Calyra",
+    "sous": "Calorie tracker by photo",
+    "legende": "aplicația:",
+    "carte": {
+     "calories": "Calorii",
+     "proteines": "Proteine",
+     "lipides": "Grăsimi",
+     "glucides": "Carbohidrați"
+    }
+   },
+   "el": {
+    "titre": "μάθε _τι έχει το πιάτο σου_",
+    "intro": "το καλό φαγητό είναι πιο εύκολο όταν _ξέρεις πραγματικά_ τι τρως",
+    "paragraphes": [
+     "νόμιζα ότι έτρωγα υγιεινά, αλλά _δεν είχα ιδέα_ πόση πρωτεΐνη έπαιρνα",
+     "το tip μου: η εφαρμογή Calyra μου δίνει _θερμίδες και macros_ του πιάτου μου από μία φωτό"
+    ],
+    "appli": "Calyra",
+    "sous": "Calorie tracker by photo",
+    "legende": "η εφαρμογή:",
+    "carte": {
+     "calories": "Θερμίδες",
+     "proteines": "Πρωτεΐνες",
+     "lipides": "Λιπαρά",
+     "glucides": "Υδατάνθρακες"
+    }
    }
   },
   {

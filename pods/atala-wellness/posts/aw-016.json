@@ -295,6 +295,108 @@
      "lipides": "Fat",
      "glucides": "Carbs"
     }
+   },
+   "fr": {
+    "titre": "_protéines_ au petit-déj",
+    "intro": "un petit-déj sucré, et t'as _faim dès 10h_",
+    "paragraphes": [
+     "les protéines calent plus longtemps, donc tu _grignotes moins_ le matin",
+     "mon tip : je shoote mon bol avec l'appli Calyra et je vois _mes protéines_ direct"
+    ],
+    "appli": "Calyra",
+    "sous": "Calorie tracker by photo",
+    "legende": "l'appli :",
+    "carte": {
+     "calories": "Calories",
+     "proteines": "Protéines",
+     "lipides": "Lipides",
+     "glucides": "Glucides"
+    }
+   },
+   "de": {
+    "titre": "_protein_ zum frühstück",
+    "intro": "ein süßes frühstück macht dich _um 10 hungrig_",
+    "paragraphes": [
+     "protein hält länger satt, also _snackst du weniger_ am vormittag",
+     "mein tipp: ich knipse meine bowl mit der Calyra-App und sehe sofort _mein protein_"
+    ],
+    "appli": "Calyra",
+    "sous": "Calorie tracker by photo",
+    "legende": "die app:",
+    "carte": {
+     "calories": "Kalorien",
+     "proteines": "Protein",
+     "lipides": "Fett",
+     "glucides": "Kohlenhydrate"
+    }
+   },
+   "it": {
+    "titre": "_proteine_ a colazione",
+    "intro": "una colazione dolce ti lascia _con la fame alle 10_",
+    "paragraphes": [
+     "le proteine saziano più a lungo, così _sgranocchi meno_ tutta la mattina",
+     "il mio consiglio: scatto la bowl con l'app Calyra e vedo _le proteine_ in un attimo"
+    ],
+    "appli": "Calyra",
+    "sous": "Calorie tracker by photo",
+    "legende": "l'app:",
+    "carte": {
+     "calories": "Calorie",
+     "proteines": "Proteine",
+     "lipides": "Grassi",
+     "glucides": "Carboidrati"
+    }
+   },
+   "hu": {
+    "titre": "_fehérje_ reggelire",
+    "intro": "egy édes reggelitől _tízre éhes leszel_",
+    "paragraphes": [
+     "a fehérje tovább tart jóllakottan, így _kevesebbet nassolsz_ délelőtt",
+     "a tippem: lefotózom a tálam a Calyra alkalmazással, és rögtön látom _a fehérjémet_"
+    ],
+    "appli": "Calyra",
+    "sous": "Calorie tracker by photo",
+    "legende": "az app:",
+    "carte": {
+     "calories": "Kalória",
+     "proteines": "Fehérje",
+     "lipides": "Zsír",
+     "glucides": "Szénhidrát"
+    }
+   },
+   "ro": {
+    "titre": "_proteine_ la micul dejun",
+    "intro": "un mic dejun dulce te lasă _flămândă la 10_",
+    "paragraphes": [
+     "proteinele te țin sătulă mai mult, deci _ronțăi mai puțin_ dimineața",
+     "sfatul meu: fac o poză bolului cu aplicația Calyra și văd imediat _proteinele_"
+    ],
+    "appli": "Calyra",
+    "sous": "Calorie tracker by photo",
+    "legende": "aplicația:",
+    "carte": {
+     "calories": "Calorii",
+     "proteines": "Proteine",
+     "lipides": "Grăsimi",
+     "glucides": "Carbohidrați"
+    }
+   },
+   "el": {
+    "titre": "_πρωτεΐνη_ στο πρωινό",
+    "intro": "ένα γλυκό πρωινό σε αφήνει _πεινασμένη στις 10_",
+    "paragraphes": [
+     "η πρωτεΐνη σε χορταίνει περισσότερο, οπότε _τσιμπολογάς λιγότερο_ το πρωί",
+     "το tip μου: φωτό στο μπολ με την εφαρμογή Calyra και βλέπω _την πρωτεΐνη_ αμέσως"
+    ],
+    "appli": "Calyra",
+    "sous": "Calorie tracker by photo",
+    "legende": "η εφαρμογή:",
+    "carte": {
+     "calories": "Θερμίδες",
+     "proteines": "Πρωτεΐνες",
+     "lipides": "Λιπαρά",
+     "glucides": "Υδατάνθρακες"
+    }
    }
   },
   {

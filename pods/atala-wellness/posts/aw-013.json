@@ -296,6 +296,108 @@
      "lipides": "Fat",
      "glucides": "Carbs"
     }
+   },
+   "fr": {
+    "titre": "_assiette équilibrée_, toujours",
+    "intro": "protéines, légumes, _féculents_",
+    "paragraphes": [
+     "une assiette équilibrée et ton énergie _tient bon_ tout l'aprèm",
+     "mon tip : l'appli Calyra me montre _les macros_ de mon assiette en photo, je vois ce qui manque"
+    ],
+    "appli": "Calyra",
+    "sous": "Calorie tracker by photo",
+    "legende": "l'appli :",
+    "carte": {
+     "calories": "Calories",
+     "proteines": "Protéines",
+     "lipides": "Lipides",
+     "glucides": "Glucides"
+    }
+   },
+   "de": {
+    "titre": "_ausgewogener teller_, immer",
+    "intro": "protein, gemüse, _gute carbs_",
+    "paragraphes": [
+     "ein ausgewogener teller hält deine energie _stabil bis abends_",
+     "mein tipp: die Calyra-App zeigt mir per foto _die makros_ meines tellers, so seh ich, was fehlt"
+    ],
+    "appli": "Calyra",
+    "sous": "Calorie tracker by photo",
+    "legende": "die app:",
+    "carte": {
+     "calories": "Kalorien",
+     "proteines": "Protein",
+     "lipides": "Fett",
+     "glucides": "Kohlenhydrate"
+    }
+   },
+   "it": {
+    "titre": "un _piatto bilanciato_, ogni pasto",
+    "intro": "proteine, verdure, _carbo buoni_",
+    "paragraphes": [
+     "un piatto bilanciato ti tiene _carica tutto il pomeriggio_",
+     "il mio consiglio: l'app Calyra mi mostra _i macro_ del piatto da una foto, così vedo cosa manca"
+    ],
+    "appli": "Calyra",
+    "sous": "Calorie tracker by photo",
+    "legende": "l'app:",
+    "carte": {
+     "calories": "Calorie",
+     "proteines": "Proteine",
+     "lipides": "Grassi",
+     "glucides": "Carboidrati"
+    }
+   },
+   "hu": {
+    "titre": "_kiegyensúlyozott tányér_, mindig",
+    "intro": "fehérje, zöldség, _jó szénhidrát_",
+    "paragraphes": [
+     "a kiegyensúlyozott tányértól _egész délután bírod_",
+     "a tippem: a Calyra alkalmazás fotóból mutatja a tányérom _makróit_, így látom, mi hiányzik"
+    ],
+    "appli": "Calyra",
+    "sous": "Calorie tracker by photo",
+    "legende": "az app:",
+    "carte": {
+     "calories": "Kalória",
+     "proteines": "Fehérje",
+     "lipides": "Zsír",
+     "glucides": "Szénhidrát"
+    }
+   },
+   "ro": {
+    "titre": "_farfurie echilibrată_ mereu",
+    "intro": "proteine, legume, _carbo buni_",
+    "paragraphes": [
+     "o farfurie echilibrată îți ține energia _constantă până seara_",
+     "sfatul meu: aplicația Calyra îmi arată _macronutrienții_ din farfurie dintr-o poză, ca să văd ce lipsește"
+    ],
+    "appli": "Calyra",
+    "sous": "Calorie tracker by photo",
+    "legende": "aplicația:",
+    "carte": {
+     "calories": "Calorii",
+     "proteines": "Proteine",
+     "lipides": "Grăsimi",
+     "glucides": "Carbohidrați"
+    }
+   },
+   "el": {
+    "titre": "_ισορροπημένο πιάτο_, πάντα",
+    "intro": "πρωτεΐνη, λαχανικά, _καλά carbs_",
+    "paragraphes": [
+     "το ισορροπημένο πιάτο σε κρατά _σταθερή όλο το απόγευμα_",
+     "το tip μου: η εφαρμογή Calyra μου δείχνει _τα macros_ του πιάτου από μια φωτό, και βλέπω τι λείπει"
+    ],
+    "appli": "Calyra",
+    "sous": "Calorie tracker by photo",
+    "legende": "η εφαρμογή:",
+    "carte": {
+     "calories": "Θερμίδες",
+     "proteines": "Πρωτεΐνες",
+     "lipides": "Λιπαρά",
+     "glucides": "Υδατάνθρακες"
+    }
    }
   },
   {

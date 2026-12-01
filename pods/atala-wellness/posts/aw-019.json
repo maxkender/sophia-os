@@ -296,6 +296,108 @@
      "lipides": "Fat",
      "glucides": "Carbs"
     }
+   },
+   "fr": {
+    "titre": "meal prep _le dimanche_",
+    "intro": "un déj prêt, _le meilleur cadeau_ en semaine",
+    "paragraphes": [
+     "quelques boîtes au frigo, et fini de _commander de la malbouffe_",
+     "mon tip : je shoote une boîte avec l'appli Calyra et je connais _les macros_ de ma semaine"
+    ],
+    "appli": "Calyra",
+    "sous": "Calorie tracker by photo",
+    "legende": "l'appli :",
+    "carte": {
+     "calories": "Calories",
+     "proteines": "Protéines",
+     "lipides": "Lipides",
+     "glucides": "Glucides"
+    }
+   },
+   "de": {
+    "titre": "meal prep _am sonntag_",
+    "intro": "ein fertiger lunch ist _das beste geschenk_ der woche",
+    "paragraphes": [
+     "ein paar boxen im kühlschrank und du _bestellst nie wieder junkfood_",
+     "mein tipp: ich knipse eine box mit der Calyra-App und kenne _die makros_ meiner ganzen woche"
+    ],
+    "appli": "Calyra",
+    "sous": "Calorie tracker by photo",
+    "legende": "die app:",
+    "carte": {
+     "calories": "Kalorien",
+     "proteines": "Protein",
+     "lipides": "Fett",
+     "glucides": "Kohlenhydrate"
+    }
+   },
+   "it": {
+    "titre": "meal prep _la domenica_",
+    "intro": "un pranzo pronto è _il regalo migliore_ in settimana",
+    "paragraphes": [
+     "qualche box in frigo e non finisci mai a _ordinare schifezze_",
+     "il mio consiglio: scatto un box con l'app Calyra e so _i macro_ di tutta la settimana"
+    ],
+    "appli": "Calyra",
+    "sous": "Calorie tracker by photo",
+    "legende": "l'app:",
+    "carte": {
+     "calories": "Calorie",
+     "proteines": "Proteine",
+     "lipides": "Grassi",
+     "glucides": "Carboidrati"
+    }
+   },
+   "hu": {
+    "titre": "meal prep _vasárnap_",
+    "intro": "egy kész ebéd _a legjobb ajándék_ egy zsúfolt hétre",
+    "paragraphes": [
+     "pár doboz a hűtőben, és sosem _rendelsz gyorskaját_",
+     "a tippem: egy dobozt lefotózom a Calyra alkalmazással, így tudom az egész hetem _makróit_"
+    ],
+    "appli": "Calyra",
+    "sous": "Calorie tracker by photo",
+    "legende": "az app:",
+    "carte": {
+     "calories": "Kalória",
+     "proteines": "Fehérje",
+     "lipides": "Zsír",
+     "glucides": "Szénhidrát"
+    }
+   },
+   "ro": {
+    "titre": "meal prep _duminica_",
+    "intro": "un prânz gata e _cel mai bun cadou_ în săptămâni pline",
+    "paragraphes": [
+     "câteva cutii în frigider și nu mai ajungi să _comanzi junk food_",
+     "sfatul meu: pozez o cutie cu aplicația Calyra și știu _macronutrienții_ săptămânii"
+    ],
+    "appli": "Calyra",
+    "sous": "Calorie tracker by photo",
+    "legende": "aplicația:",
+    "carte": {
+     "calories": "Calorii",
+     "proteines": "Proteine",
+     "lipides": "Grăsimi",
+     "glucides": "Carbohidrați"
+    }
+   },
+   "el": {
+    "titre": "meal prep _την κυριακή_",
+    "intro": "ένα έτοιμο φαγητό, _το καλύτερο δώρο_ της βδομάδας",
+    "paragraphes": [
+     "λίγα δοχεία στο ψυγείο και δεν καταλήγεις ποτέ _να παραγγέλνεις junk_",
+     "το tip μου: φωτό σε ένα δοχείο με την εφαρμογή Calyra και ξέρω _τα macros_ όλης της βδομάδας"
+    ],
+    "appli": "Calyra",
+    "sous": "Calorie tracker by photo",
+    "legende": "η εφαρμογή:",
+    "carte": {
+     "calories": "Θερμίδες",
+     "proteines": "Πρωτεΐνες",
+     "lipides": "Λιπαρά",
+     "glucides": "Υδατάνθρακες"
+    }
    }
   },
   {

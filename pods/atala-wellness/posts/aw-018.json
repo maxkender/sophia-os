@@ -296,6 +296,108 @@
      "lipides": "Fat",
      "glucides": "Carbs"
     }
+   },
+   "fr": {
+    "titre": "maigrir _sans te priver_",
+    "intro": "un déficit, c'est juste connaître _ton assiette_",
+    "paragraphes": [
+     "j'ai maigri quand j'ai enfin _su ce que je mangeais_, pas en mangeant toujours moins",
+     "mon tip : l'appli Calyra estime _mes calories_ sur une photo, alors je garde de vrais repas"
+    ],
+    "appli": "Calyra",
+    "sous": "Calorie tracker by photo",
+    "legende": "l'appli :",
+    "carte": {
+     "calories": "Calories",
+     "proteines": "Protéines",
+     "lipides": "Lipides",
+     "glucides": "Glucides"
+    }
+   },
+   "de": {
+    "titre": "abnehmen _ohne zu hungern_",
+    "intro": "ein defizit heißt nur, _deinen teller zu kennen_",
+    "paragraphes": [
+     "ich hab abgenommen, als ich endlich _mein essen kannte_, nicht durch immer weniger essen",
+     "mein tipp: die Calyra-App schätzt _meine kalorien_ per foto, so esse ich weiter echte mahlzeiten"
+    ],
+    "appli": "Calyra",
+    "sous": "Calorie tracker by photo",
+    "legende": "die app:",
+    "carte": {
+     "calories": "Kalorien",
+     "proteines": "Protein",
+     "lipides": "Fett",
+     "glucides": "Kohlenhydrate"
+    }
+   },
+   "it": {
+    "titre": "dimagrire _senza fame_",
+    "intro": "un deficit è solo sapere _cosa hai nel piatto_",
+    "paragraphes": [
+     "ho perso peso quando ho finalmente _saputo cosa mangiavo_, non mangiando sempre meno",
+     "il mio consiglio: l'app Calyra stima _le mie calorie_ da una foto, così faccio pasti veri"
+    ],
+    "appli": "Calyra",
+    "sous": "Calorie tracker by photo",
+    "legende": "l'app:",
+    "carte": {
+     "calories": "Calorie",
+     "proteines": "Proteine",
+     "lipides": "Grassi",
+     "glucides": "Carboidrati"
+    }
+   },
+   "hu": {
+    "titre": "fogyj _éhezés nélkül_",
+    "intro": "a deficit csak annyi: tudod, _mi van a tányérodon_",
+    "paragraphes": [
+     "akkor fogytam, amikor végre _átláttam az étkezésem_, nem az egyre kevesebb evéstől",
+     "a tippem: a Calyra alkalmazás fotóból becsli _a kalóriáimat_, így maradnak az igazi étkezések"
+    ],
+    "appli": "Calyra",
+    "sous": "Calorie tracker by photo",
+    "legende": "az app:",
+    "carte": {
+     "calories": "Kalória",
+     "proteines": "Fehérje",
+     "lipides": "Zsír",
+     "glucides": "Szénhidrát"
+    }
+   },
+   "ro": {
+    "titre": "slăbește _fără să flămânzești_",
+    "intro": "un deficit înseamnă doar să știi _ce ai în farfurie_",
+    "paragraphes": [
+     "am slăbit când am _știut în sfârșit ce mănânc_, nu mâncând tot mai puțin",
+     "sfatul meu: aplicația Calyra îmi estimează _caloriile_ dintr-o poză, așa că mănânc mese adevărate"
+    ],
+    "appli": "Calyra",
+    "sous": "Calorie tracker by photo",
+    "legende": "aplicația:",
+    "carte": {
+     "calories": "Calorii",
+     "proteines": "Proteine",
+     "lipides": "Grăsimi",
+     "glucides": "Carbohidrați"
+    }
+   },
+   "el": {
+    "titre": "χάσε κιλά _χωρίς πείνα_",
+    "intro": "έλλειμμα σημαίνει να ξέρεις _τι έχει το πιάτο σου_",
+    "paragraphes": [
+     "έχασα κιλά όταν επιτέλους _ήξερα τι τρώω_, όχι τρώγοντας όλο και λιγότερο",
+     "το tip μου: η εφαρμογή Calyra εκτιμά _τις θερμίδες μου_ από μια φωτό, κι εγώ τρώω κανονικά γεύματα"
+    ],
+    "appli": "Calyra",
+    "sous": "Calorie tracker by photo",
+    "legende": "η εφαρμογή:",
+    "carte": {
+     "calories": "Θερμίδες",
+     "proteines": "Πρωτεΐνες",
+     "lipides": "Λιπαρά",
+     "glucides": "Υδατάνθρακες"
+    }
    }
   },
   {

@@ -303,6 +303,108 @@
      "lipides": "Fat",
      "glucides": "Carbs"
     }
+   },
+   "fr": {
+    "titre": "_snacks malins_",
+    "intro": "mon goûter de 16h valait _la moitié du jour_",
+    "paragraphes": [
+     "fruit, yaourt, noix : des snacks qui _calent vraiment_",
+     "mon tip : je photographie mon snack avec l'appli Calyra et je vois _ses calories_ direct"
+    ],
+    "appli": "Calyra",
+    "sous": "Calorie tracker by photo",
+    "legende": "l'appli :",
+    "carte": {
+     "calories": "Calories",
+     "proteines": "Protéines",
+     "lipides": "Lipides",
+     "glucides": "Glucides"
+    }
+   },
+   "de": {
+    "titre": "_klügere snacks_",
+    "intro": "im 16-uhr-snack steckte _mein halber tag_",
+    "paragraphes": [
+     "obst, joghurt, nüsse: snacks, die _wirklich satt machen_",
+     "mein tipp: ich knipse meinen snack mit der Calyra-App und sehe sofort _seine kalorien_"
+    ],
+    "appli": "Calyra",
+    "sous": "Calorie tracker by photo",
+    "legende": "die app:",
+    "carte": {
+     "calories": "Kalorien",
+     "proteines": "Protein",
+     "lipides": "Fett",
+     "glucides": "Kohlenhydrate"
+    }
+   },
+   "it": {
+    "titre": "_snack più furbi_",
+    "intro": "alle 16 lo snack si prendeva _mezza giornata_",
+    "paragraphes": [
+     "frutta, yogurt, frutta secca: snack che _saziano davvero_",
+     "il mio consiglio: scatto lo snack con l'app Calyra e vedo _le calorie_ in un attimo"
+    ],
+    "appli": "Calyra",
+    "sous": "Calorie tracker by photo",
+    "legende": "l'app:",
+    "carte": {
+     "calories": "Calorie",
+     "proteines": "Proteine",
+     "lipides": "Grassi",
+     "glucides": "Carboidrati"
+    }
+   },
+   "hu": {
+    "titre": "_okosabb nasik_",
+    "intro": "a délutáni nasi vitte el _a napom felét_",
+    "paragraphes": [
+     "gyümölcs, joghurt, dió: nasik, amik _tényleg eltelítenek_",
+     "a tippem: lefotózom a nasim a Calyra alkalmazással, és rögtön látom _a kalóriáit_"
+    ],
+    "appli": "Calyra",
+    "sous": "Calorie tracker by photo",
+    "legende": "az app:",
+    "carte": {
+     "calories": "Kalória",
+     "proteines": "Fehérje",
+     "lipides": "Zsír",
+     "glucides": "Szénhidrát"
+    }
+   },
+   "ro": {
+    "titre": "_gustări smart_",
+    "intro": "gustarea de la 4 îmi mânca _jumătate din zi_",
+    "paragraphes": [
+     "fructe, iaurt, nuci: gustări care _chiar te satură_",
+     "sfatul meu: pozez gustarea cu aplicația Calyra și văd _caloriile_ în câteva secunde"
+    ],
+    "appli": "Calyra",
+    "sous": "Calorie tracker by photo",
+    "legende": "aplicația:",
+    "carte": {
+     "calories": "Calorii",
+     "proteines": "Proteine",
+     "lipides": "Grăsimi",
+     "glucides": "Carbohidrați"
+    }
+   },
+   "el": {
+    "titre": "_πιο έξυπνα σνακ_",
+    "intro": "στο σνακ των 4 πήγαινε _η μισή μου μέρα_",
+    "paragraphes": [
+     "φρούτα, γιαούρτι, καρποί: σνακ που _χορταίνουν αληθινά_",
+     "το tip μου: φωτό στο σνακ με την εφαρμογή Calyra και βλέπω _τις θερμίδες του_ αμέσως"
+    ],
+    "appli": "Calyra",
+    "sous": "Calorie tracker by photo",
+    "legende": "η εφαρμογή:",
+    "carte": {
+     "calories": "Θερμίδες",
+     "proteines": "Πρωτεΐνες",
+     "lipides": "Λιπαρά",
+     "glucides": "Υδατάνθρακες"
+    }
    }
   },
   {

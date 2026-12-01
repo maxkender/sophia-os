@@ -1,0 +1,60 @@
+{
+  "source_id": "bsg-o394",
+  "type_bleo": "full_test",
+  "titre": "les romans courts à offrir à quelqu'un qui ne lit jamais #livres #cadeaux #pourtoi",
+  "musique_titre": "Probe",
+  "musique_url": "https://www.tiktok.com/music/probe-7277602986661283842",
+  "inspirations": [],
+  "notes": "full test. Accroche jamais faite chez nous, sans thème gagnant connu du label. cta C. Romans courts connus, sans date. Routine du 1/12 sur BLEO (par_jour 18 ; angle de placement du label lu avec node ../angle.mjs et appliqué à la slide Sophia ; toute la banque d'images, slide Sophia jamais sur une personne reconnaissable ni sur une appli concurrente ; son en rotation ; validation automatique à 1 h, donc aperçus relus avant dépôt). Jauge : 5 full tests et 13 déclinaisons ; seules les lignes 1 et 2 de la boîte se déclinent (une par thème et par jour), donc 2 déclinaisons et 16 full tests. Lignes sautées : 3, 11, 14 à 16 (« backed by science »), 4 et 6 (accroches de plus de 120 caractères), 5 (accroche exigée bancale), 7 (« tinas ai »), 8 (« neurosciences »), 9 (« je notes »), 10 (« ge things »), 12 (« enterimarnt »), 13 (« other then »).",
+  "slides": [
+    {
+      "position": 1,
+      "media_id": "a7dd38b5",
+      "texte_overlay": "les romans courts à offrir\nà quelqu'un qui ne lit jamais",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    },
+    {
+      "position": 2,
+      "media_id": "67339c1a",
+      "texte_overlay": "si tu ne testes qu'un truc de cette liste :\napprendre un truc sur le monde chaque matin, pendant 7 jours.\ntu me diras.",
+      "texte_sophia": "si tu ne testes qu'un truc de cette liste :\nl'appli Sophia chaque matin, pendant 7 jours.\ntu me diras.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    },
+    {
+      "position": 3,
+      "media_id": "b17ed2f8",
+      "texte_overlay": "1. la ferme des animaux\n\norwell. des animaux,\nune leçon sur le pouvoir.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    },
+    {
+      "position": 4,
+      "media_id": "a80a9bf7",
+      "texte_overlay": "2. le joueur d'échecs\n\nzweig. un bateau,\nune partie, un mystère.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    },
+    {
+      "position": 5,
+      "media_id": "3005fa83",
+      "texte_overlay": "3. des souris et des hommes\n\nsteinbeck. deux amis,\nune fin qu'on n'oublie pas.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    },
+    {
+      "position": 6,
+      "media_id": "c86bb6ff",
+      "texte_overlay": "4. la promesse de l'aube\n\ngary. une mère extraordinaire.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    },
+    {
+      "position": 7,
+      "media_id": "c36cdd6c",
+      "texte_overlay": "5. no et moi\n\nde vigan. une amitié\nqui bouscule tout.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    },
+    {
+      "position": 8,
+      "media_id": "b97fd251",
+      "texte_overlay": "tu offrirais lequel ?",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    }
+  ]
+}

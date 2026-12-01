@@ -2,7 +2,7 @@ import { supabase } from "@/lib/supabase/client";
 
 /**
  * Prompt 21, ajout : la fréquence des passages Upwork (0421). Réglée par
- * l'admin dans Overview → Switches ; doublée pour la journée après un 429.
+ * l'admin dans Réglages → Interrupteurs (ex-Overview → Switches) ; doublée pour la journée après un 429.
  */
 export type TacheUpwork = "accueil" | "reponses" | "etapes";
 export const TACHES: readonly TacheUpwork[] = ["accueil", "reponses", "etapes"];

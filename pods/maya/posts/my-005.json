@@ -1,0 +1,950 @@
+{
+ "id": "my-005",
+ "format": "programme",
+ "source": {
+  "url": "https://www.tiktok.com/@maya.muscu/photo/7711764777319648534",
+  "vues": 23700,
+  "publie_le": "2026-11-24",
+  "accroche": "Tes fessiers ne grossirons pas tant que tu ne comprendras pas ça :"
+ },
+ "titre": {
+  "fr": "Ton ventre ne sera pas plus tonique tant que tu ne feras que des crunchs",
+  "en": "Your stomach won't look more toned as long as all you do is crunches",
+  "sr": "Stomak ti neće biti zategnutiji dok god radiš samo trbušnjake",
+  "hu": "A hasad nem lesz feszesebb, amíg csak hasprést csinálsz",
+  "it": "La tua pancia non sarà più tonica finché fai solo crunch",
+  "ro": "Abdomenul tău nu va fi mai tonifiat cât timp faci doar abdomene",
+  "de": "Dein Bauch wird nicht straffer, solange du nur Crunches machst"
+ },
+ "legendes": {
+  "fr": "enregistre-la pour ta prochaine séance abdos 🤍 #abdos #gainage #gymgirls #conseilsmuscu",
+  "en": "save it for your next abs session 🤍 #absworkout #core #gymgirls #gymtips",
+  "sr": "sačuvaj za sledeći trening stomaka 🤍 #trbušnjaci #core #gymgirls #teretana",
+  "hu": "mentsd el a következő hasizomedzésedre 🤍 #hasizom #torzsedzes #gymgirls #edzestippek",
+  "it": "salvalo per il tuo prossimo allenamento addominali 🤍 #addominali #core #gymgirls #consiglipalestra",
+  "ro": "salvează-l pentru următorul antrenament de abdomen 🤍 #abdomen #core #gymgirls #salasport",
+  "de": "speicher es dir für dein nächstes Bauchtraining 🤍 #bauchtraining #core #gymgirls #fitnesstipps"
+ },
+ "musique": {
+  "titre": "original sound - Campbell Vernon",
+  "url": "https://www.tiktok.com/music/original-sound-7533445459421252365"
+ },
+ "notes": "Preuve : son programme « Tes fessiers ne grossirons pas tant que tu ne comprendras pas ça : » (23,7 k vues, 24/11) et l’accroche « tant que tu feras des crunchs » de sa liste taille fine (26,3 k) ; programme abdos : transverse, grand droit, obliques. Jamais « ventre plat » : « un ventre plus tonique ». Slide Calyra au milieu (03). Rendus 3D et couverture générés (Higgsfield). 7 langues traduites à la main (30/11).",
+ "images": {
+  "images/exercices/anatomie-3-abdos.jpg": {
+   "source": "généré (Higgsfield)",
+   "modele": "gpt_image_2_6",
+   "prompt": "Three side-by-side 3D anatomical renders of a grey fitness anatomy mannequin showing the abdominal muscles, torso seen from the front, on a pure white background, same grey muscle model in each: in the left one only the rectus abdominis is highlighted in red; in the middle one only the external obliques on the sides of the waist are highlighted in red; in the right one only the deep transverse abdominis is highlighted in red. Clean medical exercise-guide illustration, soft lighting, evenly spaced, no text, no labels, no watermark.",
+   "id": "066544a5-c398-4e11-befb-799b423348eb"
+  },
+  "images/exercices/bird-dog-3d.jpg": {
+   "source": "généré (Higgsfield)",
+   "modele": "gpt_image_2_6",
+   "prompt": "Clean 3D anatomical fitness illustration on a pure white background: a female figure with smooth light grey skin and visible muscle definition on all fours on a mat performing a bird dog, opposite arm and leg extended in a straight line, side view. The core and lower back muscles are highlighted in red, everything else neutral grey. Exercise-guide style render, soft studio lighting, no text, no logo, no watermark, centered with margin.",
+   "id": "21f1fd18-ed09-491f-b138-4983a5017010"
+  },
+  "images/exercices/bucheron-poulie.jpg": {
+   "source": "généré (Higgsfield)",
+   "modele": "gpt_image_2_6",
+   "prompt": "Clean 3D anatomical fitness illustration on a pure white background: a female figure with smooth light grey skin and visible muscle definition performing a cable woodchopper, rotating her torso as she pulls the handle diagonally across her body, front view. The oblique muscles are highlighted in red, everything else neutral grey. Exercise-guide style render, soft studio lighting, no text, no logo, no watermark, centered with margin.",
+   "id": "8f2b0078-4d94-4b2f-9bd4-5187e982f69e"
+  },
+  "images/exercices/crunch-inverse.jpg": {
+   "source": "généré (Higgsfield)",
+   "modele": "gpt_image_2_6",
+   "prompt": "Clean 3D anatomical fitness illustration on a pure white background: a female figure with smooth light grey skin and visible muscle definition lying on her back on a mat performing a reverse crunch, knees pulled toward the chest and hips lifting off the floor, side view. The rectus abdominis muscles are highlighted in red, everything else neutral grey. Exercise-guide style render, soft studio lighting, no text, no logo, no watermark, centered with margin.",
+   "id": "735c1231-e527-47f7-be74-4e8dd016adb4"
+  },
+  "images/exercices/crunch-poulie.jpg": {
+   "source": "généré (Higgsfield)",
+   "modele": "gpt_image_2_6",
+   "prompt": "Clean 3D anatomical fitness illustration on a pure white background: a female figure with smooth light grey skin and visible muscle definition kneeling in front of a cable machine performing a rope cable crunch, curling her torso down, side view. The rectus abdominis muscles are highlighted in red, everything else neutral grey. Exercise-guide style render, soft studio lighting, no text, no logo, no watermark, centered with margin.",
+   "id": "ae269c0b-3bb9-4a2c-95d7-749e6628eedd"
+  },
+  "images/exercices/dead-bug-3d.jpg": {
+   "source": "généré (Higgsfield)",
+   "modele": "gpt_image_2_6",
+   "prompt": "Clean 3D anatomical fitness illustration on a pure white background: a female figure with smooth light grey skin and visible muscle definition lying on her back on a mat performing a dead bug, opposite arm and leg extended, side view. The deep core muscles are highlighted in red, everything else neutral grey. Exercise-guide style render, soft studio lighting, no text, no logo, no watermark, centered with margin.",
+   "id": "8318d2b9-f8ea-4175-98db-cb97912d9c1d"
+  },
+  "images/exercices/marche-fermier.jpg": {
+   "source": "généré (Higgsfield)",
+   "modele": "gpt_image_2_6",
+   "prompt": "Clean 3D anatomical fitness illustration on a pure white background: a female figure with smooth light grey skin and visible muscle definition walking upright holding one heavy dumbbell in one hand at her side (suitcase carry), front view. The oblique muscles are highlighted in red, everything else neutral grey. Exercise-guide style render, soft studio lighting, no text, no logo, no watermark, centered with margin.",
+   "id": "bf0bb0b7-000b-4d58-a87c-c6231938c4f8"
+  },
+  "images/exercices/pallof-press.jpg": {
+   "source": "généré (Higgsfield)",
+   "modele": "gpt_image_2_6",
+   "prompt": "Clean 3D anatomical fitness illustration on a pure white background: a female figure with smooth light grey skin and visible muscle definition standing sideways to a cable machine performing a Pallof press, arms pressing the handle straight out in front of her chest, front view. The oblique and core muscles are highlighted in red, everything else neutral grey. Exercise-guide style render, soft studio lighting, no text, no logo, no watermark, centered with margin.",
+   "id": "b0ad1445-3a92-4e60-8d48-f942c91f1ed1"
+  },
+  "images/exercices/planche-3d.jpg": {
+   "source": "généré (Higgsfield)",
+   "modele": "gpt_image_2_6",
+   "prompt": "Clean 3D anatomical fitness illustration on a pure white background: a female figure with smooth light grey skin and visible muscle definition holding a forearm plank on a mat, body in a straight line, side view. The abdominal and core muscles are highlighted in red, everything else neutral grey. Exercise-guide style render, soft studio lighting, no text, no logo, no watermark, centered with margin.",
+   "id": "4524fab7-766a-4281-a519-19adda40a2b3"
+  },
+  "images/exercices/planche-laterale-3d.jpg": {
+   "source": "généré (Higgsfield)",
+   "modele": "gpt_image_2_6",
+   "prompt": "Clean 3D anatomical fitness illustration on a pure white background: a female figure with smooth light grey skin and visible muscle definition holding a side plank on her forearm on a mat, body in a straight line, front view. The oblique muscles are highlighted in red, everything else neutral grey. Exercise-guide style render, soft studio lighting, no text, no logo, no watermark, centered with margin.",
+   "id": "2e99d2fb-365a-4649-a24d-5623e7135f1f"
+  },
+  "images/exercices/releves-jambes.jpg": {
+   "source": "généré (Higgsfield)",
+   "modele": "gpt_image_2_6",
+   "prompt": "Clean 3D anatomical fitness illustration on a pure white background: a female figure with smooth light grey skin and visible muscle definition hanging from a pull-up bar performing a hanging knee raise, knees lifted to the chest, side view. The rectus abdominis muscles are highlighted in red, everything else neutral grey. Exercise-guide style render, soft studio lighting, no text, no logo, no watermark, centered with margin.",
+   "id": "5ae68df4-ef4d-4319-8c7b-ddbb27955f27"
+  },
+  "images/exercices/roue-abdominale.jpg": {
+   "source": "généré (Higgsfield)",
+   "modele": "gpt_image_2_6",
+   "prompt": "Clean 3D anatomical fitness illustration on a pure white background: a female figure with smooth light grey skin and visible muscle definition kneeling on a mat performing an ab wheel rollout, arms extended forward on the wheel, side view. The rectus abdominis and core muscles are highlighted in red, everything else neutral grey. Exercise-guide style render, soft studio lighting, no text, no logo, no watermark, centered with margin.",
+   "id": "09298eb7-f48d-4113-bd82-9b3ff65497e8"
+  },
+  "images/exercices/vacuum-3d.jpg": {
+   "source": "généré (Higgsfield)",
+   "modele": "gpt_image_2_6",
+   "prompt": "Clean 3D anatomical fitness illustration on a pure white background: a female figure with smooth light grey skin and visible muscle definition standing upright performing a stomach vacuum, belly drawn in, hands on hips, side view. The deep transverse abdominal muscles are highlighted in red, everything else neutral grey. Exercise-guide style render, soft studio lighting, no text, no logo, no watermark, centered with margin.",
+   "id": "f464f19c-9143-4c6b-88fb-fd6d2b5b4c57"
+  },
+  "images/photos/bol-yaourt.png": {
+   "source": "généré (Higgsfield)",
+   "modele": "gpt_image_2_6",
+   "prompt": "Top-down food photo of a round ceramic bowl of thick greek yogurt topped with blueberries, blackberries, banana slices and a little granola, centered, isolated on a plain pure white background with a soft shadow, natural light, appetizing, no text, no logo.",
+   "detoure": "remove_background (Higgsfield)"
+  },
+  "images/photos/couverture-abdos-b.jpg": {
+   "source": "généré (Higgsfield)",
+   "modele": "soul_2",
+   "prompt": "Realistic phone photo, mirror selfie in a gym changing area with warm light: a young woman with straight black hair in a low ponytail holds a plain phone in front of her face so her face is completely hidden, wearing a plain solid beige sports bra and plain grey joggers, toned midriff, hand on hip. All clothing plain and unbranded, no lettering, no logos, no text anywhere.",
+   "id": "79c63b0b-5d0b-4ed8-9c0d-62b4b2d9cfa1"
+  },
+  "assets/calyra/capture-accueil.png": {
+   "source": "capture de l’appli Calyra fournie par Adrien (30/11), détourée et agrandie (Higgsfield remove_background + upscale) ; libellés réécrits au rendu"
+  },
+  "assets/calyra/logo.png": {
+   "source": "logo de Calyra fourni par Adrien (30/11), agrandi (Higgsfield upscale)"
+  }
+ },
+ "slides": [
+  {
+   "type": "couverture",
+   "image": "images/photos/couverture-abdos-b.jpg",
+   "texte_y": 175,
+   "fr": {
+    "texte": "Ton ventre NE SERA PAS plus tonique tant que tu ne feras que des crunchs, fais plutôt ça :"
+   },
+   "en": {
+    "texte": "Your stomach WON'T look more toned as long as all you do is crunches, do this instead:"
+   },
+   "sr": {
+    "texte": "Stomak ti NEĆE biti zategnutiji dok god radiš samo trbušnjake, radi ovo:"
+   },
+   "hu": {
+    "texte": "A hasad NEM lesz feszesebb, amíg csak hasprést csinálsz, csináld inkább ezt:"
+   },
+   "it": {
+    "texte": "La tua pancia NON sarà più tonica finché fai solo crunch, fai piuttosto questo:"
+   },
+   "ro": {
+    "texte": "Abdomenul tău NU va fi mai tonifiat cât timp faci doar abdomene, fă mai bine asta:"
+   },
+   "de": {
+    "texte": "Dein Bauch wird NICHT straffer, solange du nur Crunches machst, mach lieber das:"
+   }
+  },
+  {
+   "type": "muscles",
+   "numero": "01",
+   "image": "images/exercices/anatomie-3-abdos.jpg",
+   "fr": {
+    "titre": [
+     "pour un ventre",
+     "plus tonique"
+    ],
+    "sous_titre": "tes abdos, ce sont 3 muscles",
+    "muscles": [
+     {
+      "nom": "grand droit",
+      "role": "l’avant du ventre"
+     },
+     {
+      "nom": "obliques",
+      "role": "les côtés, la taille"
+     },
+     {
+      "nom": "transverse",
+      "role": "la ceinture profonde"
+     }
+    ],
+    "pied": "travaille les trois, et ton ventre se tient sous tous les angles"
+   },
+   "en": {
+    "titre": [
+     "for a stomach",
+     "that looks toned"
+    ],
+    "sous_titre": "your abs are 3 muscles",
+    "muscles": [
+     {
+      "nom": "rectus abdominis",
+      "role": "the front of your stomach"
+     },
+     {
+      "nom": "obliques",
+      "role": "the sides, your waist"
+     },
+     {
+      "nom": "transverse",
+      "role": "the deep inner belt"
+     }
+    ],
+    "pied": "train all three, and your core holds strong from every angle"
+   },
+   "sr": {
+    "titre": [
+     "za zategnutiji",
+     "stomak"
+    ],
+    "sous_titre": "trbušnjake čine 3 mišića",
+    "muscles": [
+     {
+      "nom": "pravi trbušni",
+      "role": "prednji deo stomaka"
+     },
+     {
+      "nom": "kosi trbušni",
+      "role": "bočno, struk"
+     },
+     {
+      "nom": "poprečni trbušni",
+      "role": "duboki pojas"
+     }
+    ],
+    "pied": "treniraj sva tri, i stomak drži iz svakog ugla"
+   },
+   "hu": {
+    "titre": [
+     "hogy a hasad",
+     "feszesebb legyen"
+    ],
+    "sous_titre": "a hasizom 3 izomból áll",
+    "muscles": [
+     {
+      "nom": "egyenes hasizom",
+      "role": "a has eleje"
+     },
+     {
+      "nom": "ferde hasizmok",
+      "role": "oldalt, a derék"
+     },
+     {
+      "nom": "haránt hasizom",
+      "role": "a mély öv"
+     }
+    ],
+    "pied": "edzd mindhármat, és a törzsed minden szögből stabil lesz"
+   },
+   "it": {
+    "titre": [
+     "per una pancia",
+     "più tonica"
+    ],
+    "sous_titre": "gli addominali sono 3 muscoli",
+    "muscles": [
+     {
+      "nom": "retto dell’addome",
+      "role": "la parte davanti"
+     },
+     {
+      "nom": "obliqui",
+      "role": "i lati, il punto vita"
+     },
+     {
+      "nom": "trasverso",
+      "role": "la cintura profonda"
+     }
+    ],
+    "pied": "allenali tutti e tre e il tuo core tiene da ogni angolazione"
+   },
+   "ro": {
+    "titre": [
+     "pentru un abdomen",
+     "mai tonifiat"
+    ],
+    "sous_titre": "abdomenul are 3 mușchi",
+    "muscles": [
+     {
+      "nom": "dreptul abdominal",
+      "role": "partea din față"
+     },
+     {
+      "nom": "oblicii",
+      "role": "lateralele, talia"
+     },
+     {
+      "nom": "transversul",
+      "role": "centura profundă"
+     }
+    ],
+    "pied": "lucrează-i pe toți trei și abdomenul ține din orice unghi"
+   },
+   "de": {
+    "titre": [
+     "für einen",
+     "strafferen Bauch"
+    ],
+    "sous_titre": "deine Bauchmuskeln sind 3 Muskeln",
+    "muscles": [
+     {
+      "nom": "gerader Bauchmuskel",
+      "role": "die Vorderseite"
+     },
+     {
+      "nom": "schräge Bauchmuskeln",
+      "role": "die Seiten, die Taille"
+     },
+     {
+      "nom": "querer Bauchmuskel",
+      "role": "der tiefe Gürtel"
+     }
+    ],
+    "pied": "trainiere alle drei, und dein Core hält aus jedem Winkel"
+   }
+  },
+  {
+   "type": "grille",
+   "numero": "02",
+   "cartes": [
+    {
+     "image": "images/exercices/planche-3d.jpg"
+    },
+    {
+     "image": "images/exercices/dead-bug-3d.jpg"
+    },
+    {
+     "image": "images/exercices/vacuum-3d.jpg"
+    },
+    {
+     "image": "images/exercices/bird-dog-3d.jpg"
+    }
+   ],
+   "fr": {
+    "titre": "transverse",
+    "sous_titre": "la ceinture · le gainage",
+    "cartes": [
+     {
+      "nom": "Planche",
+      "detail": "dos droit · 3×30-45 sec"
+     },
+     {
+      "nom": "Dead bug",
+      "detail": "lent · 3×10 par côté"
+     },
+     {
+      "nom": "Vacuum",
+      "detail": "debout · 5×20 sec"
+     },
+     {
+      "nom": "Bird dog",
+      "detail": "équilibre · 3×10 par côté"
+     }
+    ],
+    "pied": "garde **2 exercices** par séance"
+   },
+   "en": {
+    "titre": "transverse",
+    "sous_titre": "the inner belt · core",
+    "cartes": [
+     {
+      "nom": "Plank",
+      "detail": "straight back · 3×30-45 sec"
+     },
+     {
+      "nom": "Dead bug",
+      "detail": "slow · 3×10 per side"
+     },
+     {
+      "nom": "Stomach vacuum",
+      "detail": "standing · 5×20 sec"
+     },
+     {
+      "nom": "Bird dog",
+      "detail": "balance · 3×10 per side"
+     }
+    ],
+    "pied": "keep **2 exercises** per session"
+   },
+   "sr": {
+    "titre": "poprečni trbušni",
+    "sous_titre": "pojas · core",
+    "cartes": [
+     {
+      "nom": "Plank",
+      "detail": "prava leđa · 3×30-45 sek"
+     },
+     {
+      "nom": "Dead bug",
+      "detail": "polako · 3×10 po strani"
+     },
+     {
+      "nom": "Vakuum",
+      "detail": "stojeći · 5×20 sek"
+     },
+     {
+      "nom": "Bird dog",
+      "detail": "ravnoteža · 3×10 po strani"
+     }
+    ],
+    "pied": "zadrži **2 vežbe** po treningu"
+   },
+   "hu": {
+    "titre": "haránt hasizom",
+    "sous_titre": "a mély öv · törzs",
+    "cartes": [
+     {
+      "nom": "Plank",
+      "detail": "egyenes hát · 3×30-45 mp"
+     },
+     {
+      "nom": "Dead bug",
+      "detail": "lassan · 3×10 oldalanként"
+     },
+     {
+      "nom": "Vákuum",
+      "detail": "állva · 5×20 mp"
+     },
+     {
+      "nom": "Bird dog",
+      "detail": "egyensúly · 3×10 oldalanként"
+     }
+    ],
+    "pied": "edzésenként **2 gyakorlat** elég"
+   },
+   "it": {
+    "titre": "trasverso",
+    "sous_titre": "la cintura · il core",
+    "cartes": [
+     {
+      "nom": "Plank",
+      "detail": "schiena dritta · 3×30-45 sec"
+     },
+     {
+      "nom": "Dead bug",
+      "detail": "lento · 3×10 per lato"
+     },
+     {
+      "nom": "Vacuum",
+      "detail": "in piedi · 5×20 sec"
+     },
+     {
+      "nom": "Bird dog",
+      "detail": "equilibrio · 3×10 per lato"
+     }
+    ],
+    "pied": "tieni **2 esercizi** per allenamento"
+   },
+   "ro": {
+    "titre": "transversul",
+    "sous_titre": "centura · core",
+    "cartes": [
+     {
+      "nom": "Planșă",
+      "detail": "spatele drept · 3×30-45 sec"
+     },
+     {
+      "nom": "Dead bug",
+      "detail": "lent · 3×10 pe parte"
+     },
+     {
+      "nom": "Vacuum",
+      "detail": "în picioare · 5×20 sec"
+     },
+     {
+      "nom": "Bird dog",
+      "detail": "echilibru · 3×10 pe parte"
+     }
+    ],
+    "pied": "păstrează **2 exerciții** pe antrenament"
+   },
+   "de": {
+    "titre": "querer bauchmuskel",
+    "sous_titre": "der Gürtel · Core",
+    "cartes": [
+     {
+      "nom": "Plank",
+      "detail": "gerader Rücken · 3×30-45 Sek."
+     },
+     {
+      "nom": "Dead Bug",
+      "detail": "langsam · 3×10 pro Seite"
+     },
+     {
+      "nom": "Vacuum",
+      "detail": "im Stehen · 5×20 Sek."
+     },
+     {
+      "nom": "Bird Dog",
+      "detail": "Balance · 3×10 pro Seite"
+     }
+    ],
+    "pied": "behalte **2 Übungen** pro Training"
+   }
+  },
+  {
+   "type": "calyra",
+   "numero": "03",
+   "fr": {
+    "titre": [
+     "calories &",
+     "protéines"
+    ],
+    "texte": "Un ventre plus tonique, c’est du gainage et un muscle bien nourri : des protéines à chaque repas et des assiettes complètes, même les jours de repos. **L’appli Calyra** te dit ce qu’il y a dans ton assiette à partir d’une photo, sans rien peser.",
+    "carte": {
+     "calories": "Calories",
+     "proteines": "Protéines",
+     "lipides": "Lipides",
+     "glucides": "Glucides"
+    }
+   },
+   "en": {
+    "titre": [
+     "calories &",
+     "protein"
+    ],
+    "texte": "A more toned stomach comes from core work and well-fed muscle: protein at every meal and full plates, even on rest days. **The Calyra app** tells you what's on your plate from a photo, no weighing needed.",
+    "carte": {
+     "calories": "Calories",
+     "proteines": "Protein",
+     "lipides": "Fat",
+     "glucides": "Carbs"
+    }
+   },
+   "sr": {
+    "titre": [
+     "kalorije &",
+     "proteini"
+    ],
+    "texte": "Zategnutiji stomak dolazi od core treninga i dobro nahranjenih mišića: proteini u svakom obroku i puni tanjiri, čak i danima odmora. **Aplikacija Calyra** ti sa fotografije kaže šta je na tanjiru, bez merenja.",
+    "carte": {
+     "calories": "Kalorije",
+     "proteines": "Proteini",
+     "lipides": "Masti",
+     "glucides": "Ugljeni hidrati"
+    }
+   },
+   "hu": {
+    "titre": [
+     "kalória &",
+     "fehérje"
+    ],
+    "texte": "A feszesebb has törzsedzésből és jól táplált izomból jön: fehérje minden étkezésnél és teljes értékű tányérok, a pihenőnapokon is. **A Calyra alkalmazás** egy fotóból megmondja, mi van a tányérodon, mérlegelés nélkül.",
+    "carte": {
+     "calories": "Kalória",
+     "proteines": "Fehérje",
+     "lipides": "Zsír",
+     "glucides": "Szénhidrát"
+    }
+   },
+   "it": {
+    "titre": [
+     "calorie &",
+     "proteine"
+    ],
+    "texte": "Una pancia più tonica nasce dal core e da un muscolo ben nutrito: proteine a ogni pasto e piatti completi, anche nei giorni di riposo. **L’app Calyra** ti dice cosa c’è nel piatto da una foto, senza pesare niente.",
+    "carte": {
+     "calories": "Calorie",
+     "proteines": "Proteine",
+     "lipides": "Grassi",
+     "glucides": "Carboidrati"
+    }
+   },
+   "ro": {
+    "titre": [
+     "calorii &",
+     "proteine"
+    ],
+    "texte": "Un abdomen mai tonifiat vine din core și dintr-un mușchi bine hrănit: proteine la fiecare masă și farfurii complete, chiar și în zilele de pauză. **Aplicația Calyra** îți spune ce e în farfurie dintr-o fotografie, fără să cântărești nimic.",
+    "carte": {
+     "calories": "Calorii",
+     "proteines": "Proteine",
+     "lipides": "Grăsimi",
+     "glucides": "Carbohidrați"
+    }
+   },
+   "de": {
+    "titre": [
+     "kalorien &",
+     "protein"
+    ],
+    "texte": "Ein straffer Bauch kommt von Core-Training und gut versorgten Muskeln: Protein zu jeder Mahlzeit und volle Teller, auch an Ruhetagen. Die **Calyra-App** zeigt dir anhand eines Fotos, was auf deinem Teller ist, ganz ohne Wiegen.",
+    "carte": {
+     "calories": "Kalorien",
+     "proteines": "Protein",
+     "lipides": "Fett",
+     "glucides": "Kohlenhydrate"
+    }
+   }
+  },
+  {
+   "type": "grille",
+   "numero": "04",
+   "cartes": [
+    {
+     "image": "images/exercices/crunch-poulie.jpg"
+    },
+    {
+     "image": "images/exercices/releves-jambes.jpg"
+    },
+    {
+     "image": "images/exercices/crunch-inverse.jpg"
+    },
+    {
+     "image": "images/exercices/roue-abdominale.jpg"
+    }
+   ],
+   "fr": {
+    "titre": "grand droit",
+    "sous_titre": "l’avant · la sangle",
+    "cartes": [
+     {
+      "nom": "Crunch à la poulie",
+      "detail": "à genoux · 3×12-15"
+     },
+     {
+      "nom": "Relevés de genoux",
+      "detail": "suspendue à la barre · 3×10-12"
+     },
+     {
+      "nom": "Crunch inversé",
+      "detail": "le bassin décolle · 3×12"
+     },
+     {
+      "nom": "Roue abdominale",
+      "detail": "à genoux · 3×8-10"
+     }
+    ],
+    "pied": "garde **2 exercices** par séance"
+   },
+   "en": {
+    "titre": "rectus abdominis",
+    "sous_titre": "the front · the wall",
+    "cartes": [
+     {
+      "nom": "Cable crunch",
+      "detail": "kneeling · 3×12-15"
+     },
+     {
+      "nom": "Hanging knee raise",
+      "detail": "from a bar · 3×10-12"
+     },
+     {
+      "nom": "Reverse crunch",
+      "detail": "hips lift off · 3×12"
+     },
+     {
+      "nom": "Ab wheel",
+      "detail": "on your knees · 3×8-10"
+     }
+    ],
+    "pied": "keep **2 exercises** per session"
+   },
+   "sr": {
+    "titre": "pravi trbušni",
+    "sous_titre": "prednji deo · zid",
+    "cartes": [
+     {
+      "nom": "Pregib na sajli",
+      "detail": "klečeći · 3×12-15"
+     },
+     {
+      "nom": "Podizanje kolena u visu",
+      "detail": "na šipki · 3×10-12"
+     },
+     {
+      "nom": "Obrnuti trbušnjak",
+      "detail": "karlica se odiže · 3×12"
+     },
+     {
+      "nom": "Točak za trbušnjake",
+      "detail": "na kolenima · 3×8-10"
+     }
+    ],
+    "pied": "zadrži **2 vežbe** po treningu"
+   },
+   "hu": {
+    "titre": "egyenes hasizom",
+    "sous_titre": "elöl · a fal",
+    "cartes": [
+     {
+      "nom": "Hasprés csigán",
+      "detail": "térdelve · 3×12-15"
+     },
+     {
+      "nom": "Függő térdemelés",
+      "detail": "rúdon · 3×10-12"
+     },
+     {
+      "nom": "Fordított hasprés",
+      "detail": "a csípő felemelkedik · 3×12"
+     },
+     {
+      "nom": "Haskerék",
+      "detail": "térdelve · 3×8-10"
+     }
+    ],
+    "pied": "edzésenként **2 gyakorlat** elég"
+   },
+   "it": {
+    "titre": "retto dell’addome",
+    "sous_titre": "davanti · la parete",
+    "cartes": [
+     {
+      "nom": "Crunch al cavo",
+      "detail": "in ginocchio · 3×12-15"
+     },
+     {
+      "nom": "Knee raise alla sbarra",
+      "detail": "in sospensione · 3×10-12"
+     },
+     {
+      "nom": "Crunch inverso",
+      "detail": "il bacino si stacca · 3×12"
+     },
+     {
+      "nom": "Ruota per addominali",
+      "detail": "in ginocchio · 3×8-10"
+     }
+    ],
+    "pied": "tieni **2 esercizi** per allenamento"
+   },
+   "ro": {
+    "titre": "dreptul abdominal",
+    "sous_titre": "fața · peretele",
+    "cartes": [
+     {
+      "nom": "Abdomene la scripete",
+      "detail": "în genunchi · 3×12-15"
+     },
+     {
+      "nom": "Ridicări de genunchi",
+      "detail": "atârnând la bară · 3×10-12"
+     },
+     {
+      "nom": "Abdomene inverse",
+      "detail": "bazinul se ridică · 3×12"
+     },
+     {
+      "nom": "Roata abdominală",
+      "detail": "din genunchi · 3×8-10"
+     }
+    ],
+    "pied": "păstrează **2 exerciții** pe antrenament"
+   },
+   "de": {
+    "titre": "gerader bauchmuskel",
+    "sous_titre": "vorne · die Wand",
+    "cartes": [
+     {
+      "nom": "Kabel-Crunch",
+      "detail": "kniend · 3×12-15"
+     },
+     {
+      "nom": "Hängendes Knieheben",
+      "detail": "an der Stange · 3×10-12"
+     },
+     {
+      "nom": "Reverse Crunch",
+      "detail": "Becken hebt ab · 3×12"
+     },
+     {
+      "nom": "Bauchroller",
+      "detail": "auf den Knien · 3×8-10"
+     }
+    ],
+    "pied": "behalte **2 Übungen** pro Training"
+   }
+  },
+  {
+   "type": "grille",
+   "numero": "05",
+   "cartes": [
+    {
+     "image": "images/exercices/planche-laterale-3d.jpg"
+    },
+    {
+     "image": "images/exercices/pallof-press.jpg"
+    },
+    {
+     "image": "images/exercices/bucheron-poulie.jpg"
+    },
+    {
+     "image": "images/exercices/marche-fermier.jpg"
+    }
+   ],
+   "fr": {
+    "titre": "obliques",
+    "sous_titre": "les côtés · la taille",
+    "cartes": [
+     {
+      "nom": "Planche latérale",
+      "detail": "3×30 sec par côté"
+     },
+     {
+      "nom": "Pallof press",
+      "detail": "à la poulie · 3×10 par côté"
+     },
+     {
+      "nom": "Bûcheron à la poulie",
+      "detail": "rotation contrôlée · 3×12"
+     },
+     {
+      "nom": "Marche du fermier à une main",
+      "detail": "buste droit · 3×30 m"
+     }
+    ],
+    "pied": "garde **1 exercice** par séance"
+   },
+   "en": {
+    "titre": "obliques",
+    "sous_titre": "the sides · the waist",
+    "cartes": [
+     {
+      "nom": "Side plank",
+      "detail": "3×30 sec per side"
+     },
+     {
+      "nom": "Pallof press",
+      "detail": "cable · 3×10 per side"
+     },
+     {
+      "nom": "Cable woodchopper",
+      "detail": "controlled rotation · 3×12"
+     },
+     {
+      "nom": "Suitcase carry",
+      "detail": "one dumbbell · 3×30 m"
+     }
+    ],
+    "pied": "keep **1 exercise** per session"
+   },
+   "sr": {
+    "titre": "kosi trbušni",
+    "sous_titre": "bočno · struk",
+    "cartes": [
+     {
+      "nom": "Bočni plank",
+      "detail": "3×30 sek po strani"
+     },
+     {
+      "nom": "Pallof potisak",
+      "detail": "na sajli · 3×10 po strani"
+     },
+     {
+      "nom": "Drvoseča na sajli",
+      "detail": "kontrolisana rotacija · 3×12"
+     },
+     {
+      "nom": "Nošenje u jednoj ruci",
+      "detail": "jedna bučica · 3×30 m"
+     }
+    ],
+    "pied": "zadrži **1 vežbu** po treningu"
+   },
+   "hu": {
+    "titre": "ferde hasizmok",
+    "sous_titre": "oldalt · a derék",
+    "cartes": [
+     {
+      "nom": "Oldalsó plank",
+      "detail": "3×30 mp oldalanként"
+     },
+     {
+      "nom": "Pallof-nyomás",
+      "detail": "csigán · 3×10 oldalanként"
+     },
+     {
+      "nom": "Favágó csigán",
+      "detail": "kontrollált forgatás · 3×12"
+     },
+     {
+      "nom": "Egykezes cipelés",
+      "detail": "egy súlyzó · 3×30 m"
+     }
+    ],
+    "pied": "edzésenként **1 gyakorlat** elég"
+   },
+   "it": {
+    "titre": "obliqui",
+    "sous_titre": "i lati · il punto vita",
+    "cartes": [
+     {
+      "nom": "Plank laterale",
+      "detail": "3×30 sec per lato"
+     },
+     {
+      "nom": "Pallof press",
+      "detail": "al cavo · 3×10 per lato"
+     },
+     {
+      "nom": "Woodchopper al cavo",
+      "detail": "rotazione controllata · 3×12"
+     },
+     {
+      "nom": "Suitcase carry",
+      "detail": "un manubrio · 3×30 m"
+     }
+    ],
+    "pied": "tieni **1 esercizio** per allenamento"
+   },
+   "ro": {
+    "titre": "oblicii",
+    "sous_titre": "lateralele · talia",
+    "cartes": [
+     {
+      "nom": "Planșă laterală",
+      "detail": "3×30 sec pe parte"
+     },
+     {
+      "nom": "Pallof press",
+      "detail": "la scripete · 3×10 pe parte"
+     },
+     {
+      "nom": "Tăietorul de lemne",
+      "detail": "la scripete · 3×12"
+     },
+     {
+      "nom": "Mers cu o ganteră",
+      "detail": "bustul drept · 3×30 m"
+     }
+    ],
+    "pied": "păstrează **1 exercițiu** pe antrenament"
+   },
+   "de": {
+    "titre": "schräge bauchmuskeln",
+    "sous_titre": "Seiten · Taille",
+    "cartes": [
+     {
+      "nom": "Seitstütz",
+      "detail": "3×30 Sek. pro Seite"
+     },
+     {
+      "nom": "Pallof Press",
+      "detail": "am Kabelzug · 3×10 pro Seite"
+     },
+     {
+      "nom": "Holzhacker am Kabelzug",
+      "detail": "kontrollierte Rotation · 3×12"
+     },
+     {
+      "nom": "Einarmiger Farmer's Walk",
+      "detail": "eine Kurzhantel · 3×30 m"
+     }
+    ],
+    "pied": "behalte **1 Übung** pro Training"
+   }
+  }
+ ]
+}

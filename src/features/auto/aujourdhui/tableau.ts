@@ -7,16 +7,20 @@ import type { CleSection, LigneJour, PosteurJour, SectionJour, Ton } from "./api
 
 export const ORDRE_SECTIONS: readonly CleSection[] = ["valider", "argent", "posteurs", "contenu", "technique"];
 
-/** Les couleurs des sections (bordure à gauche, pastille du compteur). */
+/** Les couleurs des sections (bordure à gauche), celles du thème : le mode sombre suit. */
 export const COULEUR_SECTION: Record<CleSection, string> = {
-  valider: "border-l-violet-500",
-  argent: "border-l-red-500",
-  posteurs: "border-l-amber-500",
-  contenu: "border-l-sky-500",
-  technique: "border-l-slate-500",
+  valider: "border-l-primary",
+  argent: "border-l-destructive",
+  posteurs: "border-l-warning",
+  contenu: "border-l-info",
+  technique: "border-l-muted-foreground",
 };
 
-export const PASTILLE: Record<Ton, string> = { rouge: "bg-red-500", orange: "bg-amber-500", gris: "bg-slate-300 dark:bg-slate-600" };
+export const PASTILLE: Record<Ton, string> = { rouge: "bg-destructive", orange: "bg-warning", gris: "bg-muted-foreground/40" };
+
+/** L'urgence d'une ligne, en variante de Badge. */
+export const VARIANTE_TON: Record<Ton, "error" | "warning" | "neutral"> = { rouge: "error", orange: "warning", gris: "neutral" };
+
 
 export interface FiltresJour {
   recherche: string;

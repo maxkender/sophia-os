@@ -1,0 +1,54 @@
+{
+  "source_id": "bsg-o398",
+  "type_bleo": "full_test",
+  "titre": "comment j'ai rendu ma fac plus intéressante qu'un simple diplôme #etudes #fac #pourtoi",
+  "musique_titre": "une barque sur l'océan",
+  "musique_url": "https://www.tiktok.com/music/une-barque-sur-locean-7221810714707495722",
+  "inspirations": [],
+  "notes": "full test. Accroche jamais faite chez nous, sans thème gagnant connu du label. cta A. Récit « je », aucun fait daté. Angle : études, culture comme avantage. Routine du 1/12 sur BLEO (par_jour 18 ; angle de placement du label lu avec node ../angle.mjs et appliqué à la slide Sophia ; toute la banque d'images, slide Sophia jamais sur une personne reconnaissable ni sur une appli concurrente ; son en rotation ; validation automatique à 1 h, donc aperçus relus avant dépôt). Jauge : 5 full tests et 13 déclinaisons ; seules les lignes 1 et 2 de la boîte se déclinent (une par thème et par jour), donc 2 déclinaisons et 16 full tests. Lignes sautées : 3, 11, 14 à 16 (« backed by science »), 4 et 6 (accroches de plus de 120 caractères), 5 (accroche exigée bancale), 7 (« tinas ai »), 8 (« neurosciences »), 9 (« je notes »), 10 (« ge things »), 12 (« enterimarnt »), 13 (« other then »).",
+  "slides": [
+    {
+      "position": 1,
+      "media_id": "54824617",
+      "texte_overlay": "comment j'ai rendu ma fac\nplus intéressante qu'un simple diplôme",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    },
+    {
+      "position": 2,
+      "media_id": "f007b819",
+      "texte_overlay": "1. j'assiste à des cours d'autres filières\n\nhistoire de l'art, philo.\nsouvent, c'est ouvert.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    },
+    {
+      "position": 3,
+      "media_id": "f15eb734",
+      "texte_overlay": "2. je vais aux conférences\n\ndes chercheurs passionnés,\ngratuitement.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    },
+    {
+      "position": 4,
+      "media_id": "f20aff48",
+      "texte_overlay": "3. je fréquente la bibliothèque\n\npas seulement pour réviser.\npour flâner dans les rayons.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    },
+    {
+      "position": 5,
+      "media_id": "7287c105",
+      "texte_overlay": "4. je rejoins une association\n\nthéâtre, journal, ciné-club.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    },
+    {
+      "position": 6,
+      "media_id": "b8c451a6",
+      "texte_overlay": "5. j'apprends au-delà du programme\n\navant, je ne faisais que mes partiels.\nmaintenant, j'apprends un truc sur le monde chaque matin. et ma culture me sert à chaque entretien.",
+      "texte_sophia": "5. j'apprends au-delà du programme\n\navant, je ne faisais que mes partiels.\nmaintenant, j'ouvre l'appli Sophia chaque matin. et ma culture me sert à chaque entretien.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    },
+    {
+      "position": 7,
+      "media_id": "bde1c30b",
+      "texte_overlay": "tu fais quelles études ?",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    }
+  ]
+}

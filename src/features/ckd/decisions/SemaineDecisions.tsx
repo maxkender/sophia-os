@@ -8,6 +8,7 @@ import { cn } from "@/lib/utils";
 
 import { lireSemaine, type SemaineDecisions as Semaine } from "./api";
 import { etatMoment, lundiAffiche, MOMENTS, type EtatMoment, type Moment } from "./logique";
+import { ErreurChargement } from "@/components/ui/etats";
 
 const STYLE: Record<EtatMoment, string> = {
   fait: "border-success/40 bg-success/5",
@@ -45,7 +46,7 @@ export function SemaineDecisions({ maintenant = new Date() }: { maintenant?: Dat
   const lundi = lundiAffiche(aujourdhuiParis(maintenant));
   const semaine = useQuery({ queryKey: ["ckd", "semaine-decisions", lundi], queryFn: () => lireSemaine(lundi) });
   const fmt = new Intl.DateTimeFormat(localeDate(i18n.resolvedLanguage ?? "fr"), { day: "numeric", month: "short", timeZone: "UTC" });
-  if (semaine.error) return <p className="text-sm text-destructive">{(semaine.error as Error).message}</p>;
+  if (semaine.error) return <ErreurChargement erreur={semaine.error} />;
   if (!semaine.data) return null;
   const s = semaine.data;
   return (

@@ -1,0 +1,51 @@
+{
+ "source_id": "am-o487",
+ "type_bleo": "declinaison",
+ "parent_contenu_id": "50527bdf-9695-44b9-96ee-ed9b93b08dec",
+ "titre": "Scars a man keeps for life #men #life #family #feelings #truth",
+ "musique_titre": "i dont like sand",
+ "musique_url": "https://www.tiktok.com/music/i-dont-like-sand-7504007316666993430",
+ "inspirations": [
+  "50527bdf-9695-44b9-96ee-ed9b93b08dec"
+ ],
+ "notes": "cta A. CTA : A = conseil « use a micro-learning app like the Sophia app », dernier item ; B = 1re personne, dernier item ; C = un item parmi d'autres au milieu, « on the Sophia app ». BLEO, 01/12. Déclinaison G2 de la ligne 2 de la boîte (parent 50527bdf = notre am-o241 ; 3e déclinaison après am-o431 et am-o459). Promesse reformulée. Même format « N. When…: » + lignes courtes. Items neufs, ni de am-o241 ni de am-o431 et am-o459. reference_url de am-o241 (1 à 6) vérifiées en 200. Toute la banque, sans tri de fond (Adrien, 17/11) ; images neuves (aucune déjà livrée par le podz, aucune partagée avec un autre post du jour) ; slide Sophia sans personne.  Angle de placement du label (node ../angle.mjs, 01/12) appliqué à la slide Sophia — sinon : être celui qui est intéressant dans la pièce.",
+ "slides": [
+  {
+   "position": 1,
+   "media_id": "8169f418",
+   "texte_overlay": "Scars a man keeps for life",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7704375468497095944/1.jpg"
+  },
+  {
+   "position": 2,
+   "media_id": "27049a11",
+   "texte_overlay": "1. When he locks his old home\none last time:\n\nThe key still in his pocket.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7704375468497095944/2.jpg"
+  },
+  {
+   "position": 3,
+   "media_id": "50232311",
+   "texte_overlay": "2. When a message stays unanswered:\n\nHe stops writing first.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7704375468497095944/3.jpg"
+  },
+  {
+   "position": 4,
+   "media_id": "f0449fc1",
+   "texte_overlay": "3. When his mother calls him\nfor directions:\n\nShe used to drive him everywhere.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7704375468497095944/4.jpg"
+  },
+  {
+   "position": 5,
+   "media_id": "124362d9",
+   "texte_overlay": "4. When he's the one carving\nat family dinner:\n\nThat was always his father's job.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7704375468497095944/5.jpg"
+  },
+  {
+   "position": 6,
+   "media_id": "e5cef136",
+   "texte_overlay": "5. When he realises he has\nnothing to say:\n\nSo he starts learning. Every day.",
+   "texte_sophia": "5. When he realises he has\nnothing to say:\n\nSo he learns on the Sophia app.\nNow he's the one they listen to.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7704375468497095944/6.jpg"
+  }
+ ]
+}

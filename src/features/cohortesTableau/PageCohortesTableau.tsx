@@ -5,6 +5,8 @@ import { Link, useSearchParams } from "react-router-dom";
 import { Badge } from "@/components/ui/badge";
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
 import { StatGroup, StatTile } from "@/components/ui/stat";
+import { ErreurChargement } from "@/components/ui/etats";
+import { Table, TBody, TCell, TH, THead, TRow } from "@/components/ui/tableau";
 import { CourbesCumul } from "@/features/ckd/cohorte/graphes";
 import { minuitParis, resteAvant } from "@/features/ckd/cohorte/logique";
 import { ajouterJours, partiesParis } from "@/features/onboarding/datesRuul";
@@ -29,10 +31,8 @@ import {
 } from "./logique";
 
 const selectClass = "h-9 rounded-md border bg-background px-2 text-sm";
-const TH = "px-2 py-1.5 text-left text-xs font-medium text-muted-foreground";
-const TD = "px-2 py-1.5 align-top";
 /** Une cellule de nombre : à droite, sur une ligne (le tableau défile en largeur sur un petit écran). */
-const TDN = `${TD} whitespace-nowrap text-right tabular-nums`;
+const TDN = "align-top whitespace-nowrap text-right tabular-nums";
 
 function useFormats() {
   const { i18n } = useTranslation();
@@ -89,7 +89,7 @@ export function PageCohortesTableau({ maintenant = new Date() }: { maintenant?: 
         {lu.data && <span className="text-xs text-muted-foreground">{t("cohortesTableau.majA", { heure: f.heure(lu.data.lu_at) })}</span>}
         {lu.isFetching && <span className="text-xs text-muted-foreground">{t("common.loading")}</span>}
       </div>
-      {lu.error && <p className="text-sm text-destructive">{(lu.error as Error).message}</p>}
+      <ErreurChargement erreur={lu.error} />
       {lu.data && choisie && (
         choisie.statut === "prochaine"
           ? <VueProchaine donnees={lu.data} lundi={choisie.lundi} maintenant={maintenant} />
@@ -159,7 +159,7 @@ function VueProchaine({ donnees, lundi, maintenant }: { donnees: DonneesCohortes
 
       <Card>
         <CardHeader>
-          <CardTitle className="text-base">{t("cohortesTableau.bloques.titre")}</CardTitle>
+          <CardTitle>{t("cohortesTableau.bloques.titre")}</CardTitle>
           <CardDescription>{t("cohortesTableau.bloques.aide")}</CardDescription>
         </CardHeader>
         <CardContent className="space-y-2">
@@ -171,35 +171,33 @@ function VueProchaine({ donnees, lundi, maintenant }: { donnees: DonneesCohortes
                 <summary className="cursor-pointer px-3 py-2 text-sm font-medium">
                   {t("cohortesTableau.bloques.etape", { etape: t(`cohortesTableau.etapes.${e}`), n: liste.length })}
                 </summary>
-                <div className="overflow-x-auto">
-                  <table className="w-full text-sm">
-                    <thead>
-                      <tr className="border-b">
-                        <th className={TH}>{t("cohortesTableau.colonnes.recrue")}</th>
-                        <th className={TH}>{t("cohortesTableau.colonnes.hm")}</th>
-                        <th className={TH}>{t("cohortesTableau.colonnes.depuis")}</th>
-                        <th className={TH}>{t("cohortesTableau.colonnes.relances")}</th>
-                        <th className={TH}>{t("cohortesTableau.colonnes.reaction")}</th>
-                      </tr>
-                    </thead>
-                    <tbody>
+                  <Table>
+                    <THead>
+                      <TRow>
+                        <TH>{t("cohortesTableau.colonnes.recrue")}</TH>
+                        <TH>{t("cohortesTableau.colonnes.hm")}</TH>
+                        <TH>{t("cohortesTableau.colonnes.depuis")}</TH>
+                        <TH>{t("cohortesTableau.colonnes.relances")}</TH>
+                        <TH>{t("cohortesTableau.colonnes.reaction")}</TH>
+                      </TRow>
+                    </THead>
+                    <TBody>
                       {liste.map(({ p, depuis }) => (
-                        <tr key={p.poster_id} className="border-b border-border/40" data-bloque={p.poster_id}>
-                          <td className={TD}>
+                        <TRow key={p.poster_id} data-bloque={p.poster_id}>
+                          <TCell className="align-top">
                             <Link to={`/admin/auto/recruits#recrue-${p.poster_id}`} className="font-medium underline-offset-2 hover:underline">
                               {p.nom ?? "—"}
                             </Link>
                             <MarqueReporte p={p} />
-                          </td>
-                          <td className={TD}>{p.hm_nom ?? "—"}</td>
-                          <td className={`${TD} tabular-nums`}>{depuis ? f.instant(depuis) : "—"}</td>
-                          <td className={`${TD} tabular-nums`}>{t("cohortesTableau.bloques.relances", { slack: p.relances_slack, upwork: p.relances_upwork })}</td>
-                          <td className={`${TD} tabular-nums`}>{p.derniere_reaction ? f.instant(p.derniere_reaction) : t("cohortesTableau.bloques.aucune")}</td>
-                        </tr>
+                          </TCell>
+                          <TCell className="align-top">{p.hm_nom ?? "—"}</TCell>
+                          <TCell className="align-top tabular-nums">{depuis ? f.instant(depuis) : "—"}</TCell>
+                          <TCell className="align-top tabular-nums">{t("cohortesTableau.bloques.relances", { slack: p.relances_slack, upwork: p.relances_upwork })}</TCell>
+                          <TCell className="align-top tabular-nums">{p.derniere_reaction ? f.instant(p.derniere_reaction) : t("cohortesTableau.bloques.aucune")}</TCell>
+                        </TRow>
                       ))}
-                    </tbody>
-                  </table>
-                </div>
+                    </TBody>
+                  </Table>
               </details>
             );
           })}
@@ -208,7 +206,7 @@ function VueProchaine({ donnees, lundi, maintenant }: { donnees: DonneesCohortes
 
       <Card>
         <CardHeader>
-          <CardTitle className="text-base">{t("cohortesTableau.reportes.titre", { n: reportes.length, date: f.jour(ajouterJours(lundi, -7)) })}</CardTitle>
+          <CardTitle>{t("cohortesTableau.reportes.titre", { n: reportes.length, date: f.jour(ajouterJours(lundi, -7)) })}</CardTitle>
         </CardHeader>
         <CardContent className="text-sm">
           {reportes.length === 0 ? (
@@ -248,33 +246,33 @@ function TableauGroupes({ titre, lignes, premier }: { titre: string; lignes: Ret
   return (
     <Card>
       <CardHeader>
-        <CardTitle className="text-base">{titre}</CardTitle>
+        <CardTitle>{titre}</CardTitle>
       </CardHeader>
       <CardContent className="overflow-x-auto">
-        <table className="w-full text-sm">
-          <thead>
-            <tr className="border-b">
-              <th className={TH}>{premier}</th>
-              <th className={`${TH} text-right`}>{t("cohortesTableau.colonnes.total")}</th>
+        <Table>
+          <THead>
+            <TRow>
+              <TH>{premier}</TH>
+              <TH align="droite">{t("cohortesTableau.colonnes.total")}</TH>
               {ETAPES.slice(1).map((e) => (
-                <th key={e} className={`${TH} text-right`}>{t(`cohortesTableau.etapesCourt.${e}`)}</th>
+                <TH key={e} className="text-right">{t(`cohortesTableau.etapesCourt.${e}`)}</TH>
               ))}
-            </tr>
-          </thead>
-          <tbody>
+            </TRow>
+          </THead>
+          <TBody>
             {lignes.map((l) => (
-              <tr key={l.cle} className="border-b border-border/40">
-                <td className={TD}>{l.libelle}</td>
-                <td className={TDN}>{l.total}</td>
+              <TRow key={l.cle}>
+                <TCell className="align-top">{l.libelle}</TCell>
+                <TCell className={TDN}>{l.total}</TCell>
                 {l.n.slice(1).map((n, i) => (
-                  <td key={i} className={TDN} title={`${n} / ${l.total}`}>
+                  <TCell key={i} className={TDN} title={`${n} / ${l.total}`}>
                     {n} <span className="text-xs text-muted-foreground">{pourcent(n, l.total)} %</span>
-                  </td>
+                  </TCell>
                 ))}
-              </tr>
+              </TRow>
             ))}
-          </tbody>
-        </table>
+          </TBody>
+        </Table>
       </CardContent>
     </Card>
   );
@@ -325,7 +323,7 @@ function VuePassee({ donnees, lundi, aujourdhui }: { donnees: DonneesCohortes; l
       <div className="grid gap-6 xl:grid-cols-2">
         <Card>
           <CardHeader>
-            <CardTitle className="text-base">{t("cohortesTableau.passee.retention")}</CardTitle>
+            <CardTitle>{t("cohortesTableau.passee.retention")}</CardTitle>
             <CardDescription>{t("cohortesTableau.passee.retentionAide")}</CardDescription>
           </CardHeader>
           <CardContent>
@@ -342,7 +340,7 @@ function VuePassee({ donnees, lundi, aujourdhui }: { donnees: DonneesCohortes; l
         </Card>
         <Card>
           <CardHeader>
-            <CardTitle className="text-base">{t("cohortesTableau.passee.posts")}</CardTitle>
+            <CardTitle>{t("cohortesTableau.passee.posts")}</CardTitle>
             <CardDescription>{t("cohortesTableau.passee.postsAide")}</CardDescription>
           </CardHeader>
           <CardContent>
@@ -368,7 +366,7 @@ function VuePassee({ donnees, lundi, aujourdhui }: { donnees: DonneesCohortes; l
         </Card>
         <Card>
           <CardHeader>
-            <CardTitle className="text-base">{t("cohortesTableau.passee.vues")}</CardTitle>
+            <CardTitle>{t("cohortesTableau.passee.vues")}</CardTitle>
           </CardHeader>
           <CardContent>
             <Barres
@@ -386,34 +384,34 @@ function VuePassee({ donnees, lundi, aujourdhui }: { donnees: DonneesCohortes; l
         </Card>
         <Card>
           <CardHeader>
-            <CardTitle className="text-base">{t("cohortesTableau.passee.departs")}</CardTitle>
+            <CardTitle>{t("cohortesTableau.passee.departs")}</CardTitle>
           </CardHeader>
           <CardContent className="text-sm">
             {liste.length === 0 ? (
               <p className="text-muted-foreground">{t("cohortesTableau.passee.aucunDepart")}</p>
             ) : (
-              <table className="w-full">
-                <thead>
-                  <tr className="border-b">
-                    <th className={TH}>{t("cohortesTableau.colonnes.semaine")}</th>
-                    <th className={TH}>{t("cohortesTableau.passee.kills")}</th>
-                    <th className={TH}>{t("cohortesTableau.passee.arrets")}</th>
-                  </tr>
-                </thead>
-                <tbody>
+              <Table>
+                <THead>
+                  <TRow>
+                    <TH>{t("cohortesTableau.colonnes.semaine")}</TH>
+                    <TH>{t("cohortesTableau.passee.kills")}</TH>
+                    <TH>{t("cohortesTableau.passee.arrets")}</TH>
+                  </TRow>
+                </THead>
+                <TBody>
                   {[...parSemaine.entries()].map(([cle, ds]) => {
                     const kills = ds.filter((d) => d.type === "kill");
                     const arrets = ds.filter((d) => d.type === "arret");
                     return (
-                      <tr key={cle} className="border-b border-border/40" data-depart-semaine={cle}>
-                        <td className={TD}>{cle === "?" ? t("cohortesTableau.dateInconnue") : cle === "0" ? t("cohortesTableau.avantDepart") : libS(Number(cle))}</td>
-                        <td className={TD}>{kills.length ? `${kills.length} · ${resume(kills)}` : "—"}</td>
-                        <td className={TD}>{arrets.length ? `${arrets.length} · ${resume(arrets)}` : "—"}</td>
-                      </tr>
+                      <TRow key={cle} data-depart-semaine={cle}>
+                        <TCell className="align-top">{cle === "?" ? t("cohortesTableau.dateInconnue") : cle === "0" ? t("cohortesTableau.avantDepart") : libS(Number(cle))}</TCell>
+                        <TCell className="align-top">{kills.length ? `${kills.length} · ${resume(kills)}` : "—"}</TCell>
+                        <TCell className="align-top">{arrets.length ? `${arrets.length} · ${resume(arrets)}` : "—"}</TCell>
+                      </TRow>
                     );
                   })}
-                </tbody>
-              </table>
+                </TBody>
+              </Table>
             )}
           </CardContent>
         </Card>
@@ -421,45 +419,45 @@ function VuePassee({ donnees, lundi, aujourdhui }: { donnees: DonneesCohortes; l
 
       <Card>
         <CardHeader>
-          <CardTitle className="text-base">{t("cohortesTableau.passee.parHm")}</CardTitle>
+          <CardTitle>{t("cohortesTableau.passee.parHm")}</CardTitle>
         </CardHeader>
         <CardContent className="overflow-x-auto">
-          <table className="w-full text-sm">
-            <thead>
-              <tr className="border-b">
-                <th className={TH}>{t("cohortesTableau.colonnes.hm")}</th>
-                <th className={`${TH} text-right`}>{t("cohortesTableau.colonnes.taille")}</th>
-                <th className={`${TH} text-right`}>{t("cohortesTableau.passee.demarres")}</th>
-                <th className={`${TH} text-right`}>{t("cohortesTableau.passee.actifs")}</th>
-                <th className={`${TH} text-right`}>{t("cohortesTableau.passee.kills")}</th>
-                <th className={`${TH} text-right`}>{t("cohortesTableau.passee.arrets")}</th>
-                <th className={`${TH} text-right`}>{t("cohortesTableau.passee.doubles")}</th>
+          <Table>
+            <THead>
+              <TRow>
+                <TH>{t("cohortesTableau.colonnes.hm")}</TH>
+                <TH align="droite">{t("cohortesTableau.colonnes.taille")}</TH>
+                <TH align="droite">{t("cohortesTableau.passee.demarres")}</TH>
+                <TH align="droite">{t("cohortesTableau.passee.actifs")}</TH>
+                <TH align="droite">{t("cohortesTableau.passee.kills")}</TH>
+                <TH align="droite">{t("cohortesTableau.passee.arrets")}</TH>
+                <TH align="droite">{t("cohortesTableau.passee.doubles")}</TH>
                 {semaines.slice(0, 4).map((s) => (
-                  <th key={s.k} className={`${TH} text-right`}>{libS(s.k)}</th>
+                  <TH key={s.k} className="text-right">{libS(s.k)}</TH>
                 ))}
-                <th className={`${TH} text-right`}>{t("cohortesTableau.colonnes.moyenneS1")}</th>
-                <th className={`${TH} text-right`}>{t("cohortesTableau.colonnes.mediane")}</th>
-              </tr>
-            </thead>
-            <tbody>
+                <TH align="droite">{t("cohortesTableau.colonnes.moyenneS1")}</TH>
+                <TH align="droite">{t("cohortesTableau.colonnes.mediane")}</TH>
+              </TRow>
+            </THead>
+            <TBody>
               {hms.map((h) => (
-                <tr key={h.cle} className="border-b border-border/40" data-hm={h.cle}>
-                  <td className={TD}>{h.libelle}</td>
-                  <td className={TDN}>{h.bilan.taille}</td>
-                  <td className={TDN}>{h.bilan.demarres}</td>
-                  <td className={TDN}>{h.bilan.actifs}</td>
-                  <td className={TDN}>{h.bilan.kills}</td>
-                  <td className={TDN}>{h.bilan.arrets}</td>
-                  <td className={TDN}>{h.bilan.doubles}</td>
+                <TRow key={h.cle} data-hm={h.cle}>
+                  <TCell className="align-top">{h.libelle}</TCell>
+                  <TCell className={TDN}>{h.bilan.taille}</TCell>
+                  <TCell className={TDN}>{h.bilan.demarres}</TCell>
+                  <TCell className={TDN}>{h.bilan.actifs}</TCell>
+                  <TCell className={TDN}>{h.bilan.kills}</TCell>
+                  <TCell className={TDN}>{h.bilan.arrets}</TCell>
+                  <TCell className={TDN}>{h.bilan.doubles}</TCell>
                   {semaines.slice(0, 4).map((s) => (
-                    <td key={s.k} className={TDN}>{h.semaines.find((x) => x.k === s.k)?.retention ?? "—"} %</td>
+                    <TCell key={s.k} className={TDN}>{h.semaines.find((x) => x.k === s.k)?.retention ?? "—"} %</TCell>
                   ))}
-                  <td className={TDN}>{h.semaines[0]?.moyenne == null ? "—" : f.nombre(h.semaines[0].moyenne)}</td>
-                  <td className={TDN}>{h.mediane === null ? "—" : f.nombre(h.mediane)}</td>
-                </tr>
+                  <TCell className={TDN}>{h.semaines[0]?.moyenne == null ? "—" : f.nombre(h.semaines[0].moyenne)}</TCell>
+                  <TCell className={TDN}>{h.mediane === null ? "—" : f.nombre(h.mediane)}</TCell>
+                </TRow>
               ))}
-            </tbody>
-          </table>
+            </TBody>
+          </Table>
         </CardContent>
       </Card>
     </div>
@@ -483,28 +481,28 @@ function TableauComparaison({ donnees, aujourdhui, choisie, choisir }: {
   return (
     <Card>
       <CardHeader>
-        <CardTitle className="text-base">{t("cohortesTableau.comparaison.titre")}</CardTitle>
+        <CardTitle>{t("cohortesTableau.comparaison.titre")}</CardTitle>
         <CardDescription>{t("cohortesTableau.comparaison.aide")}</CardDescription>
       </CardHeader>
       <CardContent className="overflow-x-auto">
-        <table className="w-full text-sm" data-testid="comparaison">
-          <thead>
-            <tr className="border-b">
-              <th className={TH}>{t("cohortesTableau.colonnes.depart")}</th>
-              <th className={`${TH} text-right`}>{t("cohortesTableau.colonnes.taille")}</th>
-              <th className={`${TH} text-right`}>{t("cohortesTableau.colonnes.pret")}</th>
-              <th className={`${TH} text-right`}>{t("cohortesTableau.semaine", { k: 1 })}</th>
-              <th className={`${TH} text-right`}>{t("cohortesTableau.semaine", { k: 2 })}</th>
-              <th className={`${TH} text-right`}>{t("cohortesTableau.semaine", { k: 4 })}</th>
-              <th className={`${TH} text-right`}>{t("cohortesTableau.colonnes.moyenneS1")}</th>
-              <th className={`${TH} text-right`}>{t("cohortesTableau.passee.kills")}</th>
-              <th className={`${TH} text-right`}>{t("cohortesTableau.passee.doubles")}</th>
-              <th className={`${TH} text-right`}>{t("cohortesTableau.colonnes.mediane")}</th>
-            </tr>
-          </thead>
-          <tbody>
+        <Table data-testid="comparaison">
+          <THead>
+            <TRow>
+              <TH>{t("cohortesTableau.colonnes.depart")}</TH>
+              <TH align="droite">{t("cohortesTableau.colonnes.taille")}</TH>
+              <TH align="droite">{t("cohortesTableau.colonnes.pret")}</TH>
+              <TH align="droite">{t("cohortesTableau.semaine", { k: 1 })}</TH>
+              <TH align="droite">{t("cohortesTableau.semaine", { k: 2 })}</TH>
+              <TH align="droite">{t("cohortesTableau.semaine", { k: 4 })}</TH>
+              <TH align="droite">{t("cohortesTableau.colonnes.moyenneS1")}</TH>
+              <TH align="droite">{t("cohortesTableau.passee.kills")}</TH>
+              <TH align="droite">{t("cohortesTableau.passee.doubles")}</TH>
+              <TH align="droite">{t("cohortesTableau.colonnes.mediane")}</TH>
+            </TRow>
+          </THead>
+          <TBody>
             {lignes.map((l) => (
-              <tr
+              <TRow
                 key={l.lundi}
                 data-cohorte={l.lundi}
                 tabIndex={0}
@@ -518,23 +516,23 @@ function TableauComparaison({ donnees, aujourdhui, choisie, choisir }: {
                   }
                 }}
               >
-                <td className={`${TD} whitespace-nowrap`}>
+                <TCell className="align-top whitespace-nowrap">
                   {f.jour(l.lundi)}
                   {l.statut === "prochaine" && <Badge variant="info" className="ml-2">{t("cohortesTableau.comparaison.prochaine")}</Badge>}
-                </td>
-                <td className={TDN}>{l.taille}</td>
-                <td className={TDN}>{pct(l.pret)}</td>
-                <td className={TDN}>{pct(l.r1)}</td>
-                <td className={TDN}>{pct(l.r2)}</td>
-                <td className={TDN}>{pct(l.r4)}</td>
-                <td className={TDN}>{l.moyenneS1 === null ? "—" : f.nombre(l.moyenneS1)}</td>
-                <td className={TDN}>{l.kills}</td>
-                <td className={TDN}>{l.doubles}</td>
-                <td className={TDN}>{l.mediane === null ? "—" : f.nombre(l.mediane)}</td>
-              </tr>
+                </TCell>
+                <TCell className={TDN}>{l.taille}</TCell>
+                <TCell className={TDN}>{pct(l.pret)}</TCell>
+                <TCell className={TDN}>{pct(l.r1)}</TCell>
+                <TCell className={TDN}>{pct(l.r2)}</TCell>
+                <TCell className={TDN}>{pct(l.r4)}</TCell>
+                <TCell className={TDN}>{l.moyenneS1 === null ? "—" : f.nombre(l.moyenneS1)}</TCell>
+                <TCell className={TDN}>{l.kills}</TCell>
+                <TCell className={TDN}>{l.doubles}</TCell>
+                <TCell className={TDN}>{l.mediane === null ? "—" : f.nombre(l.mediane)}</TCell>
+              </TRow>
             ))}
-          </tbody>
-        </table>
+          </TBody>
+        </Table>
       </CardContent>
     </Card>
   );

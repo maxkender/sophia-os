@@ -1,0 +1,730 @@
+{
+ "id": "tg-041",
+ "type_bleo": "full_test",
+ "titre": {
+  "en": "5 things to do when your brain feels foggy",
+  "bg": "5 неща, когато мозъкът ти е в мъгла",
+  "cs": "5 věcí, co dělat, když máš v hlavě mlhu",
+  "de": "5 dinge, die du tun kannst, wenn dein kopf vernebelt ist",
+  "el": "5 πράγματα να κάνεις όταν το μυαλό σου είναι θολό",
+  "es-419": "5 cosas que hacer cuando tu cerebro está nublado",
+  "fr": "5 choses à faire quand ton cerveau est dans le brouillard",
+  "hu": "5 dolog, amit tehetsz, ha ködös az agyad",
+  "it": "5 cose da fare quando il cervello è nella nebbia",
+  "lv": "5 lietas, ko darīt, kad smadzenes šķiet miglā",
+  "pt-BR": "5 coisas pra fazer quando o cérebro está nublado",
+  "ro": "5 lucruri de făcut când ai mintea în ceață",
+  "sr": "5 stvari koje da uradiš kad ti je mozak u magli",
+  "tr": "beynin bulanık hissettiğinde yapılacak 5 şey"
+ },
+ "legendes": {
+  "en": "#adhd #brainfog #focus #brain #selfimprovement",
+  "bg": "#адхд #мозъчнамъгла #фокус #мозък #самоусъвършенстване",
+  "cs": "#adhd #mozkovamlha #fokus #mozek #seberozvoj",
+  "de": "#adhs #brainfog #fokus #gehirn #selbstverbesserung",
+  "el": "#δεπυ #θολουρα #συγκεντρωση #εγκεφαλος #αυτοβελτιωση",
+  "es-419": "#tdah #nieblamental #enfoque #cerebro #crecimientopersonal",
+  "fr": "#tdah #brouillardmental #concentration #cerveau #développementpersonnel",
+  "hu": "#adhd #agyköd #fókusz #agy #önfejlesztés",
+  "it": "#adhd #nebbiamentale #concentrazione #cervello #crescitapersonale",
+  "lv": "#adhd #smadzeņumigla #fokuss #smadzenes #pašattīstība",
+  "pt-BR": "#tdah #nevoamental #foco #cerebro #autodesenvolvimento",
+  "ro": "#adhd #ceațămentală #focus #creier #dezvoltarepersonală",
+  "sr": "#adhd #magla #fokus #mozak #samorazvoj",
+  "tr": "#dehb #beyinsisi #odak #beyin #kişiselgelişim"
+ },
+ "musique": {
+  "titre": "original sound",
+  "url": "https://www.tiktok.com/music/original-sound-7695559841083427592"
+ },
+ "notes": "Full test (pas de post source) : « 5 things to do when your brain feels foggy », une accroche jamais faite chez nous, au ton de @traceygreen589 (ses listes de 5). Couverture : une IRM neuve (irm-041). Slide Atala sur une photo de course de la banque (801fd57b), slide Artura sur un tableau ou un musée de la banque (3e48bc91), cta B pour les deux. Les autres en Seedream.",
+ "banque": {
+  "images/banque/c-duo-route.jpg": "801fd57b-54a3-44c5-8e78-6465d65636f4",
+  "images/banque/a-temple.jpg": "3e48bc91-f140-494f-8cb7-3e5e6f3d53c5"
+ },
+ "slides": [
+  {
+   "type": "couverture",
+   "photo": "images/photos/irm-041.jpg",
+   "en": {
+    "titre": "5 things to do when your\nbrain feels foggy",
+    "note": "(neuroscience backed)"
+   },
+   "bg": {
+    "titre": "5 неща, когато мозъкът\nти е в мъгла",
+    "note": "(подкрепено от невронауката)"
+   },
+   "cs": {
+    "titre": "5 věcí, co dělat, když\nmáš v hlavě mlhu",
+    "note": "(podloženo neurovědou)"
+   },
+   "de": {
+    "titre": "5 dinge für tage, an denen\ndein kopf vernebelt ist",
+    "note": "(neurowissenschaftlich belegt)"
+   },
+   "el": {
+    "titre": "5 πράγματα να κάνεις όταν\nτο μυαλό σου είναι θολό",
+    "note": "(με βάση τη νευροεπιστήμη)"
+   },
+   "es-419": {
+    "titre": "5 cosas que hacer cuando tu\ncerebro está nublado",
+    "note": "(respaldado por la neurociencia)"
+   },
+   "fr": {
+    "titre": "5 choses à faire quand ton\ncerveau est dans le flou",
+    "note": "(selon les neurosciences)"
+   },
+   "hu": {
+    "titre": "5 dolog, amit tehetsz,\nha ködös az agyad",
+    "note": "(idegtudományi alapon)"
+   },
+   "it": {
+    "titre": "5 cose da fare quando il\ncervello è nella nebbia",
+    "note": "(basato sulle neuroscienze)"
+   },
+   "lv": {
+    "titre": "5 lietas, ko darīt, kad\nsmadzenes ir miglā",
+    "note": "(balstīts neirozinātnē)"
+   },
+   "pt-BR": {
+    "titre": "5 coisas pra fazer quando\no cérebro está nublado",
+    "note": "(baseado em neurociência)"
+   },
+   "ro": {
+    "titre": "5 lucruri de făcut când\nai mintea în ceață",
+    "note": "(susținut de neuroștiință)"
+   },
+   "sr": {
+    "titre": "5 stvari koje da uradiš\nkad ti je mozak u magli",
+    "note": "(potvrđeno neuronaukom)"
+   },
+   "tr": {
+    "titre": "beynin bulanıkken\nyapılacak 5 şey",
+    "note": "(nörobilim destekli)"
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/verre-eau.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "drink a glass of water",
+    "accroche": "the _easiest_ first step there _is_",
+    "colonne": [
+     "it takes ten seconds and gets you out of your chair, which is often all a stuck brain needs"
+    ],
+    "chute": "keep a glass on your desk"
+   },
+   "bg": {
+    "nom": "изпий чаша вода",
+    "accroche": "_най-лесната_ първа стъпка, която _има_",
+    "colonne": [
+     "отнема десет секунди и те вдига от стола, а често само това трябва на заседнал мозък"
+    ],
+    "chute": "дръж чаша вода на бюрото"
+   },
+   "cs": {
+    "nom": "vypij sklenici vody",
+    "accroche": "ten _nejsnazší_ první _krok_",
+    "colonne": [
+     "trvá to deset vteřin a zvedne tě to ze židle, což je často přesně to, co zaseknutý mozek potřebuje"
+    ],
+    "chute": "měj sklenici na stole"
+   },
+   "de": {
+    "nom": "trink ein glas wasser",
+    "accroche": "der _einfachste_ erste schritt, den es _gibt_",
+    "colonne": [
+     "es dauert zehn sekunden und holt dich vom stuhl, oft alles, was ein festgefahrener kopf braucht"
+    ],
+    "chute": "stell ein glas auf deinen schreibtisch"
+   },
+   "el": {
+    "nom": "πιες ένα ποτήρι νερό",
+    "accroche": "το _πιο εύκολο_ πρώτο _βήμα_",
+    "colonne": [
+     "παίρνει δέκα δευτερόλεπτα και σε σηκώνει από την καρέκλα, συχνά αυτό αρκεί σε ένα κολλημένο μυαλό"
+    ],
+    "chute": "κράτα ένα ποτήρι στο γραφείο"
+   },
+   "es-419": {
+    "nom": "toma un vaso de agua",
+    "accroche": "el primer paso _más fácil_ _que hay_",
+    "colonne": [
+     "toma diez segundos y te saca de la silla, que muchas veces es todo lo que necesita un cerebro trabado"
+    ],
+    "chute": "ten un vaso en tu escritorio"
+   },
+   "fr": {
+    "nom": "boire un verre d'eau",
+    "accroche": "le premier pas _le plus facile_ _qui soit_",
+    "colonne": [
+     "ça prend dix secondes et ça te fait lever de ta chaise, souvent tout ce qu'il faut à un cerveau bloqué"
+    ],
+    "chute": "garde un verre sur ton bureau"
+   },
+   "hu": {
+    "nom": "igyál meg egy pohár vizet",
+    "accroche": "a _legkönnyebb_ első _lépés_",
+    "colonne": [
+     "tíz másodperc, és felállsz a székből, ami gyakran minden, amire egy beragadt agynak szüksége van"
+    ],
+    "chute": "tarts egy poharat az asztalodon"
+   },
+   "it": {
+    "nom": "bere un bicchiere d'acqua",
+    "accroche": "il primo passo _più facile_ _che esista_",
+    "colonne": [
+     "ci vogliono dieci secondi e ti alzi dalla sedia, spesso è tutto ciò che serve a un cervello bloccato"
+    ],
+    "chute": "tieni un bicchiere sulla scrivania"
+   },
+   "lv": {
+    "nom": "izdzer glāzi ūdens",
+    "accroche": "_vieglākais_ pirmais _solis_",
+    "colonne": [
+     "tas aizņem desmit sekundes un izceļ tevi no krēsla, bieži tieši tas iestrēgušām smadzenēm vajadzīgs"
+    ],
+    "chute": "turi glāzi uz galda"
+   },
+   "pt-BR": {
+    "nom": "beba um copo de água",
+    "accroche": "o primeiro passo _mais fácil_ que _existe_",
+    "colonne": [
+     "leva dez segundos e te tira da cadeira, que muitas vezes é tudo que um cérebro travado precisa"
+    ],
+    "chute": "deixe um copo na sua mesa"
+   },
+   "ro": {
+    "nom": "bea un pahar cu apă",
+    "accroche": "_cel mai ușor_ prim pas care _există_",
+    "colonne": [
+     "durează zece secunde și te ridică de pe scaun, adesea tot ce îi trebuie unui creier blocat"
+    ],
+    "chute": "ține un pahar pe birou"
+   },
+   "sr": {
+    "nom": "popij čašu vode",
+    "accroche": "_najlakši_ prvi korak koji _postoji_",
+    "colonne": [
+     "traje deset sekundi i diže te sa stolice, a to je često sve što zaglavljenom mozgu treba"
+    ],
+    "chute": "drži čašu na stolu"
+   },
+   "tr": {
+    "nom": "bir bardak su iç",
+    "accroche": "var olan _en kolay_ ilk _adım_",
+    "colonne": [
+     "on saniye sürer ve seni sandalyeden kaldırır, çoğu zaman sıkışmış bir beynin ihtiyacı tam da budur"
+    ],
+    "chute": "masanda bir bardak su tut"
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/etirement.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "stretch for two minutes",
+    "accroche": "arms up, _deep breath_, _reset_",
+    "colonne": [
+     "moving your body for a moment wakes you up faster than another coffee"
+    ],
+    "chute": "stand up every hour and stretch"
+   },
+   "bg": {
+    "nom": "протегни се за две минути",
+    "accroche": "ръцете горе, _дълбоко вдишване_, _рестарт_",
+    "colonne": [
+     "малко движение те събужда по-бързо от още едно кафе"
+    ],
+    "chute": "ставай на всеки час и се протягай"
+   },
+   "cs": {
+    "nom": "dvě minuty se protahuj",
+    "accroche": "ruce nahoru, _hluboký nádech_, _restart_",
+    "colonne": [
+     "chvilka pohybu tě probudí rychleji než další káva"
+    ],
+    "chute": "každou hodinu vstaň a protáhni se"
+   },
+   "de": {
+    "nom": "zwei minuten dehnen",
+    "accroche": "arme hoch, _tief atmen_, _reset_",
+    "colonne": [
+     "den körper kurz zu bewegen macht dich schneller wach als noch ein kaffee"
+    ],
+    "chute": "steh jede stunde auf und dehn dich"
+   },
+   "el": {
+    "nom": "τεντώσου δύο λεπτά",
+    "accroche": "χέρια ψηλά, _βαθιά ανάσα_, _reset_",
+    "colonne": [
+     "λίγη κίνηση σε ξυπνάει πιο γρήγορα από έναν ακόμα καφέ"
+    ],
+    "chute": "σήκω κάθε ώρα και τεντώσου"
+   },
+   "es-419": {
+    "nom": "estírate dos minutos",
+    "accroche": "brazos arriba, _respira hondo_, _reset_",
+    "colonne": [
+     "mover el cuerpo un momento te despierta más rápido que otro café"
+    ],
+    "chute": "párate cada hora y estírate"
+   },
+   "fr": {
+    "nom": "t'étirer deux minutes",
+    "accroche": "bras en l'air, _grande inspiration_, _reset_",
+    "colonne": [
+     "bouger un instant te réveille plus vite qu'un café de plus"
+    ],
+    "chute": "lève-toi chaque heure et étire-toi"
+   },
+   "hu": {
+    "nom": "nyújts két percig",
+    "accroche": "karok fel, _mély levegő_, _újraindítás_",
+    "colonne": [
+     "ha egy pillanatra megmozgatod a tested, gyorsabban felébredsz, mint egy újabb kávétól"
+    ],
+    "chute": "óránként állj fel és nyújtózz"
+   },
+   "it": {
+    "nom": "allungarsi due minuti",
+    "accroche": "braccia su, _respiro profondo_, _reset_",
+    "colonne": [
+     "muovere il corpo per un attimo ti sveglia più di un altro caffè"
+    ],
+    "chute": "alzati ogni ora e allungati"
+   },
+   "lv": {
+    "nom": "izstaipies divas minūtes",
+    "accroche": "rokas augšā, _dziļa elpa_, _restarts_",
+    "colonne": [
+     "mirklīgi pakustinot ķermeni, tu pamosties ātrāk nekā no vēl vienas kafijas"
+    ],
+    "chute": "piecelies katru stundu un izstaipies"
+   },
+   "pt-BR": {
+    "nom": "alongue por dois minutos",
+    "accroche": "braços pra cima, _respira fundo_, _reset_",
+    "colonne": [
+     "mexer o corpo por um momento te acorda mais rápido que outro café"
+    ],
+    "chute": "levante a cada hora e alongue"
+   },
+   "ro": {
+    "nom": "întinde-te două minute",
+    "accroche": "brațele sus, _respiră adânc_, _reset_",
+    "colonne": [
+     "să-ți miști corpul puțin te trezește mai repede decât încă o cafea"
+    ],
+    "chute": "ridică-te în fiecare oră și întinde-te"
+   },
+   "sr": {
+    "nom": "istegni se dva minuta",
+    "accroche": "ruke gore, _dubok udah_, _reset_",
+    "colonne": [
+     "kad pokreneš telo na trenutak, razbudiš se brže nego od još jedne kafe"
+    ],
+    "chute": "ustani svakog sata i istegni se"
+   },
+   "tr": {
+    "nom": "iki dakika esne",
+    "accroche": "kollar yukarı, _derin nefes_, _sıfırla_",
+    "colonne": [
+     "vücudunu bir an hareket ettirmek seni bir kahveden daha hızlı uyandırır"
+    ],
+    "chute": "her saat kalk ve esne"
+   }
+  },
+  {
+   "type": "atala",
+   "photo": "images/banque/c-duo-route.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "a short run outside",
+    "accroche": "fresh air _clears_ the _fog_",
+    "colonne": [
+     "a short run outside gets your blood moving and your head clearer, and a plan keeps it short",
+     "_pro tip_: atala builds my runs around my goal and adjusts them every week"
+    ],
+    "chute": "15 minutes is enough"
+   },
+   "bg": {
+    "nom": "кратко бягане навън",
+    "accroche": "чистият въздух _разсейва_ _мъглата_",
+    "colonne": [
+     "кратко бягане навън раздвижва кръвта и избистря главата",
+     "_съвет_: atala нагласява бяганията ми около целта ми и ги променя всяка седмица"
+    ],
+    "chute": "15 минути стигат"
+   },
+   "cs": {
+    "nom": "krátký běh venku",
+    "accroche": "čerstvý vzduch _rozežene_ _mlhu_",
+    "colonne": [
+     "krátký běh venku rozproudí krev a vyčistí hlavu a plán ho udrží krátký",
+     "_tip_: aplikace atala staví moje běhy podle mého cíle a každý týden je upravuje"
+    ],
+    "chute": "stačí 15 minut"
+   },
+   "de": {
+    "nom": "ein kurzer lauf draußen",
+    "accroche": "frische luft _vertreibt_ den _nebel_",
+    "colonne": [
+     "ein kurzer lauf draußen bringt den kreislauf in gang und den kopf klarer",
+     "_pro tipp_: atala baut meine läufe um mein ziel herum und passt sie jede woche an"
+    ],
+    "chute": "15 minuten reichen"
+   },
+   "el": {
+    "nom": "ένα σύντομο τρέξιμο έξω",
+    "accroche": "ο καθαρός αέρας _διώχνει_ τη _θολούρα_",
+    "colonne": [
+     "ένα σύντομο τρέξιμο έξω κινεί το αίμα και καθαρίζει το κεφάλι, και ένα πλάνο το κρατά σύντομο",
+     "_μικρό tip_: το atala χτίζει τα τρεξίματά μου γύρω από τον στόχο μου και τα προσαρμόζει κάθε εβδομάδα"
+    ],
+    "chute": "15 λεπτά αρκούν"
+   },
+   "es-419": {
+    "nom": "una carrerita afuera",
+    "accroche": "el aire fresco _despeja_ la _niebla_",
+    "colonne": [
+     "una carrera corta afuera mueve la sangre y aclara la cabeza, y un plan la mantiene corta",
+     "_tip extra_: atala arma mis carreras según mi meta y las ajusta cada semana"
+    ],
+    "chute": "con 15 minutos alcanza"
+   },
+   "fr": {
+    "nom": "une petite course dehors",
+    "accroche": "l'air frais _chasse_ le _flou_",
+    "colonne": [
+     "une petite course dehors fait circuler le sang et éclaircit la tête, et un plan la garde courte",
+     "_petite astuce_: atala construit mes sorties autour de mon objectif et les ajuste chaque semaine"
+    ],
+    "chute": "15 minutes suffisent"
+   },
+   "hu": {
+    "nom": "egy rövid futás kint",
+    "accroche": "a friss levegő _eloszlatja_ a _ködöt_",
+    "colonne": [
+     "egy rövid futás a szabadban megmozgatja a véred és kitisztítja a fejed, egy terv pedig röviden tartja",
+     "_pro tip_: az atala a célomhoz igazítja a futásaimat, és minden héten finomít rajtuk"
+    ],
+    "chute": "15 perc elég"
+   },
+   "it": {
+    "nom": "una corsetta fuori",
+    "accroche": "l'aria fresca _scaccia_ la _nebbia_",
+    "colonne": [
+     "una corsa breve all'aperto muove il sangue e schiarisce la testa, e un piano la tiene corta",
+     "_piccolo consiglio_: atala costruisce le mie corse intorno al mio obiettivo e le adatta ogni settimana"
+    ],
+    "chute": "bastano 15 minuti"
+   },
+   "lv": {
+    "nom": "īss skrējiens ārā",
+    "accroche": "svaigs gaiss _izkliedē_ _miglu_",
+    "colonne": [
+     "īss skrējiens ārā iekustina asinis un noskaidro galvu, un plāns to notur īsu",
+     "_padoms_: lietotne atala veido manus skrējienus pēc mana mērķa un katru nedēļu tos pielāgo"
+    ],
+    "chute": "pietiek ar 15 minūtēm"
+   },
+   "pt-BR": {
+    "nom": "uma corrida curta lá fora",
+    "accroche": "o ar fresco _limpa_ a _névoa_",
+    "colonne": [
+     "uma corrida curta ao ar livre faz o sangue circular e clareia a cabeça, e um plano mantém tudo curto",
+     "_dica_: o atala monta minhas corridas em torno do meu objetivo e ajusta toda semana"
+    ],
+    "chute": "15 minutos já bastam"
+   },
+   "ro": {
+    "nom": "o alergare scurtă afară",
+    "accroche": "aerul curat _risipește_ _ceața_",
+    "colonne": [
+     "o alergare scurtă afară pune sângele în mișcare și îți limpezește mintea",
+     "_sfat_: aplicația atala îmi construiește alergările după obiectivul meu și le ajustează în fiecare săptămână"
+    ],
+    "chute": "15 minute sunt de ajuns"
+   },
+   "sr": {
+    "nom": "kratko trčanje napolju",
+    "accroche": "svež vazduh _rasteruje_ _maglu_",
+    "colonne": [
+     "kratko trčanje napolju pokrene krv i razbistri glavu, a plan ga drži kratkim",
+     "_pro tip_: atala pravi moja trčanja prema mom cilju i prilagođava ih svake nedelje"
+    ],
+    "chute": "15 minuta je dovoljno"
+   },
+   "tr": {
+    "nom": "dışarıda kısa bir koşu",
+    "accroche": "temiz hava _sisi_ _dağıtır_",
+    "colonne": [
+     "dışarıda kısa bir koşu kanını hareketlendirir, kafanı netleştirir, bir plan da onu kısa tutar",
+     "_ipucu_: atala uygulaması koşularımı hedefime göre kuruyor ve her hafta ayarlıyor"
+    ],
+    "chute": "15 dakika yeterli"
+   }
+  },
+  {
+   "type": "artura",
+   "photo": "images/banque/a-temple.jpg",
+   "cadrage": {
+    "y": 0.3
+   },
+   "en": {
+    "nom": "one picture to wake up your eyes",
+    "accroche": "something _new_ for a _tired brain_",
+    "colonne": [
+     "looking closely at one painting is a small, calm task that gets your attention working again",
+     "_pro tip_: artura gives me one painting a day and the story behind it, in a few minutes"
+    ],
+    "chute": "look for one detail you'd never notice"
+   },
+   "bg": {
+    "nom": "картина, която буди очите",
+    "accroche": "нещо _ново_ за _уморен мозък_",
+    "colonne": [
+     "да разгледаш внимателно една картина е малка спокойна задача, която пак включва вниманието",
+     "_съвет_: artura ми дава по една картина на ден и историята зад нея, за няколко минути"
+    ],
+    "chute": "търси детайл, който никога не би забелязал"
+   },
+   "cs": {
+    "nom": "obraz, který probudí oči",
+    "accroche": "něco _nového_ pro _unavený mozek_",
+    "colonne": [
+     "pozorný pohled na jeden obraz je malý, klidný úkol, který znovu nastartuje pozornost",
+     "_tip_: aplikace artura mi každý den dá jeden obraz a příběh za ním, za pár minut"
+    ],
+    "chute": "hledej jeden detail, kterého by sis nevšiml"
+   },
+   "de": {
+    "nom": "ein bild, das die augen weckt",
+    "accroche": "etwas _neues_ für ein _müdes gehirn_",
+    "colonne": [
+     "ein gemälde genau anzuschauen ist eine kleine, ruhige aufgabe, die deine aufmerksamkeit wieder anwirft",
+     "_pro tipp_: artura zeigt mir jeden tag ein gemälde und die geschichte dahinter, in ein paar minuten"
+    ],
+    "chute": "such ein detail, das dir nie auffallen würde"
+   },
+   "el": {
+    "nom": "μια εικόνα να ξυπνήσουν τα μάτια",
+    "accroche": "κάτι _καινούργιο_ για ένα _κουρασμένο μυαλό_",
+    "colonne": [
+     "να κοιτάς από κοντά έναν πίνακα είναι μια μικρή ήρεμη δουλειά που ξυπνά την προσοχή",
+     "_μικρό tip_: το artura μου δίνει έναν πίνακα τη μέρα και την ιστορία του, σε λίγα λεπτά"
+    ],
+    "chute": "ψάξε μια λεπτομέρεια που δεν θα πρόσεχες"
+   },
+   "es-419": {
+    "nom": "una imagen para despertar",
+    "accroche": "algo _nuevo_ para un _cerebro cansado_",
+    "colonne": [
+     "mirar de cerca una pintura es una tarea chiquita y tranquila que reactiva tu atención",
+     "_tip extra_: artura me da una pintura al día y la historia detrás, en pocos minutos"
+    ],
+    "chute": "busca un detalle que nunca notarías"
+   },
+   "fr": {
+    "nom": "une image pour réveiller tes yeux",
+    "accroche": "du _neuf_ pour un _cerveau fatigué_",
+    "colonne": [
+     "regarder de près un tableau est une petite tâche calme qui remet ton attention en marche",
+     "_petite astuce_: artura me donne un tableau par jour et son histoire, en quelques minutes"
+    ],
+    "chute": "cherche un détail que tu n'aurais jamais vu"
+   },
+   "hu": {
+    "nom": "egy kép, ami felébreszti a szemed",
+    "accroche": "valami _új_ egy _fáradt agynak_",
+    "colonne": [
+     "egy festmény alapos megnézése kicsi, nyugodt feladat, ami újra működésbe hozza a figyelmed",
+     "_pro tip_: az artura minden nap ad egy festményt és a mögötte lévő történetet, pár perc alatt"
+    ],
+    "chute": "keress egy részletet, amit soha nem vennél észre"
+   },
+   "it": {
+    "nom": "un'immagine per svegliare gli occhi",
+    "accroche": "qualcosa di _nuovo_ per un _cervello stanco_",
+    "colonne": [
+     "guardare da vicino un dipinto è un piccolo compito calmo che rimette in moto l'attenzione",
+     "_piccolo consiglio_: artura mi dà un dipinto al giorno e la sua storia, in pochi minuti"
+    ],
+    "chute": "cerca un dettaglio che non avresti mai notato"
+   },
+   "lv": {
+    "nom": "viena bilde, kas pamodina acis",
+    "accroche": "kaut kas _jauns_ _nogurušām smadzenēm_",
+    "colonne": [
+     "uzmanīgi skatoties uz vienu gleznu, tu dari mazu, mierīgu darbu, kas atkal iedarbina uzmanību",
+     "_padoms_: lietotne artura man katru dienu dod vienu gleznu un tās stāstu, dažās minūtēs"
+    ],
+    "chute": "meklē vienu detaļu, ko nekad nepamanītu"
+   },
+   "pt-BR": {
+    "nom": "uma imagem pra acordar os olhos",
+    "accroche": "algo _novo_ pra um _cérebro cansado_",
+    "colonne": [
+     "olhar com atenção pra uma pintura é uma tarefa pequena e calma que faz a atenção voltar a funcionar",
+     "_dica_: o artura me dá uma pintura por dia e a história por trás dela, em poucos minutos"
+    ],
+    "chute": "procure um detalhe que você nunca notaria"
+   },
+   "ro": {
+    "nom": "un tablou care trezește ochii",
+    "accroche": "ceva _nou_ pentru un _creier obosit_",
+    "colonne": [
+     "să privești atent un tablou e o sarcină mică și calmă care îți repornește atenția",
+     "_sfat_: aplicația artura îmi dă un tablou pe zi și povestea din spatele lui, în câteva minute"
+    ],
+    "chute": "caută un detaliu pe care nu l-ai observa niciodată"
+   },
+   "sr": {
+    "nom": "slika koja budi oči",
+    "accroche": "nešto _novo_ za _umoran mozak_",
+    "colonne": [
+     "pažljivo gledanje jedne slike je mali, miran zadatak koji ponovo pokreće pažnju",
+     "_pro tip_: artura mi daje jednu sliku dnevno i priču iza nje, za par minuta"
+    ],
+    "chute": "potraži jedan detalj koji nikad ne bi primetio"
+   },
+   "tr": {
+    "nom": "gözlerini uyandıran bir resim",
+    "accroche": "_yorgun bir beyin_ için _yeni bir şey_",
+    "colonne": [
+     "bir tabloya yakından bakmak, dikkatini yeniden çalıştıran küçük ve sakin bir iştir",
+     "_ipucu_: artura uygulaması bana her gün bir tablo ve arkasındaki hikayeyi birkaç dakikada veriyor"
+    ],
+    "chute": "asla fark etmeyeceğin bir detay ara"
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/tiroir.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "tidy one small drawer",
+    "accroche": "one tiny _finished_ thing",
+    "colonne": [
+     "a small task with a clear end gives a foggy brain a quick win and a reason to keep going"
+    ],
+    "chute": "one drawer, five minutes, then stop"
+   },
+   "bg": {
+    "nom": "подреди едно малко чекмедже",
+    "accroche": "едно мъничко _свършено_ нещо",
+    "colonne": [
+     "малка задача с ясен край дава на замъгления мозък бърза победа"
+    ],
+    "chute": "едно чекмедже, пет минути, и стоп"
+   },
+   "cs": {
+    "nom": "ukliď jeden malý šuplík",
+    "accroche": "jedna malinká _hotová_ věc",
+    "colonne": [
+     "malý úkol s jasným koncem dá zamlženému mozku rychlou výhru a důvod pokračovat"
+    ],
+    "chute": "jeden šuplík, pět minut, pak stop"
+   },
+   "de": {
+    "nom": "eine kleine schublade aufräumen",
+    "accroche": "eine winzige _erledigte_ sache",
+    "colonne": [
+     "eine kleine aufgabe mit klarem ende gibt einem vernebelten kopf einen schnellen erfolg"
+    ],
+    "chute": "eine schublade, fünf minuten, dann stopp"
+   },
+   "el": {
+    "nom": "τακτοποίησε ένα συρτάρι",
+    "accroche": "ένα μικρό πράγμα _τελειωμένο_",
+    "colonne": [
+     "μια μικρή δουλειά με καθαρό τέλος δίνει σε ένα θολό μυαλό μια γρήγορη νίκη"
+    ],
+    "chute": "ένα συρτάρι, πέντε λεπτά, τέλος"
+   },
+   "es-419": {
+    "nom": "ordena un cajón chiquito",
+    "accroche": "una cosita _terminada_",
+    "colonne": [
+     "una tarea chiquita con un final claro le da a un cerebro nublado una victoria rápida"
+    ],
+    "chute": "un cajón, cinco minutos y listo"
+   },
+   "fr": {
+    "nom": "ranger un petit tiroir",
+    "accroche": "un tout petit truc _fini_",
+    "colonne": [
+     "une petite tâche avec une fin claire donne à un cerveau dans le flou une victoire rapide"
+    ],
+    "chute": "un tiroir, cinq minutes, puis stop"
+   },
+   "hu": {
+    "nom": "rendezz el egy kis fiókot",
+    "accroche": "egy apró, _befejezett_ dolog",
+    "colonne": [
+     "egy kis feladat világos véggel gyors sikert ad a ködös agynak és okot a folytatásra"
+    ],
+    "chute": "egy fiók, öt perc, aztán állj meg"
+   },
+   "it": {
+    "nom": "riordinare un cassetto",
+    "accroche": "una piccola cosa _finita_",
+    "colonne": [
+     "un compito piccolo con una fine chiara dà a un cervello annebbiato una vittoria veloce"
+    ],
+    "chute": "un cassetto, cinque minuti, poi basta"
+   },
+   "lv": {
+    "nom": "sakārto vienu atvilktni",
+    "accroche": "viena maza _pabeigta_ lieta",
+    "colonne": [
+     "mazs darbs ar skaidrām beigām dod miglainām smadzenēm ātru uzvaru un iemeslu turpināt"
+    ],
+    "chute": "viena atvilktne, piecas minūtes, tad stop"
+   },
+   "pt-BR": {
+    "nom": "arrume uma gaveta pequena",
+    "accroche": "uma coisinha _terminada_",
+    "colonne": [
+     "uma tarefa pequena com fim claro dá a um cérebro nublado uma vitória rápida e um motivo pra seguir"
+    ],
+    "chute": "uma gaveta, cinco minutos, e para"
+   },
+   "ro": {
+    "nom": "ordonează un sertar mic",
+    "accroche": "un lucru mic _terminat_",
+    "colonne": [
+     "o sarcină mică cu un final clar îi dă unei minți încețoșate o victorie rapidă"
+    ],
+    "chute": "un sertar, cinci minute, apoi stop"
+   },
+   "sr": {
+    "nom": "sredi jednu malu fioku",
+    "accroche": "jedna mala _završena_ stvar",
+    "colonne": [
+     "mali zadatak sa jasnim krajem daje mozgu u magli brzu pobedu i razlog da nastavi"
+    ],
+    "chute": "jedna fioka, pet minuta, pa stani"
+   },
+   "tr": {
+    "nom": "küçük bir çekmeceyi topla",
+    "accroche": "minicik _bitmiş_ bir şey",
+    "colonne": [
+     "net bir sonu olan küçük bir iş, bulanık bir beyne hızlı bir kazanç ve devam etmek için sebep verir"
+    ],
+    "chute": "bir çekmece, beş dakika, sonra dur"
+   }
+  }
+ ]
+}

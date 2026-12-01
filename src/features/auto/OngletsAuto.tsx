@@ -68,7 +68,7 @@ export function OngletsAuto<O extends string>({
               <span
                 data-compteur={o.cle}
                 className={cn(
-                  "rounded-full px-1.5 text-[11px] tabular-nums",
+                  "rounded-full px-1.5 text-xs tabular-nums",
                   alerte.includes(o.cle) && n > 0 ? "bg-warning/15 text-warning-foreground" : "bg-muted text-muted-foreground",
                 )}
               >

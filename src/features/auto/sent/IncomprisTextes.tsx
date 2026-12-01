@@ -4,6 +4,8 @@ import { useTranslation } from "react-i18next";
 
 import { Badge } from "@/components/ui/badge";
 import { Card, CardContent } from "@/components/ui/card";
+import { ErreurChargement } from "@/components/ui/etats";
+import { CircleHelp } from "lucide-react";
 import { localeDate } from "@/locales/localeDate";
 
 import { lireTextesIncompris, tauxIncompris } from "./incomprisApi";
@@ -33,7 +35,7 @@ export function IncomprisTextes() {
         </div>
         <p className="text-xs text-muted-foreground">{t(`${S}.aide`)}</p>
         {lu.isLoading && <p className="text-xs text-muted-foreground">…</p>}
-        {lu.error && <p className="text-xs text-destructive">{(lu.error as Error).message}</p>}
+        <ErreurChargement erreur={lu.error} />
         <ul className="divide-y">
           {(lu.data ?? []).map((x) => (
             <li key={x.type} className="py-2" data-testid="texte-incompris">
@@ -42,7 +44,7 @@ export function IncomprisTextes() {
                   <span className="font-medium">{t(`${S}.types.${x.type.replace(/[:.]/g, "_")}`, { defaultValue: x.type })}</span>
                   <span className="text-xs text-muted-foreground">{t(`${S}.envoyes`, { n: x.envoyes, p: x.posteurs })}</span>
                   {x.incompris > 0
-                    ? <Badge variant="outline" className="border-amber-400 text-amber-700">{t(`${S}.nb`, { n: x.incompris })} · {tauxIncompris(x)}</Badge>
+                    ? <Badge variant="warning">{t(`${S}.nb`, { n: x.incompris })} · {tauxIncompris(x)}</Badge>
                     : <Badge variant="secondary">{t(`${S}.aucun`)}</Badge>}
                   <span className="ml-auto text-xs text-muted-foreground">{quand(x.dernier_at)}</span>
                 </summary>
@@ -50,7 +52,7 @@ export function IncomprisTextes() {
                   {x.dernier_texte && <p className="whitespace-pre-wrap rounded-md bg-muted/40 p-2 text-xs">{x.dernier_texte}</p>}
                   {x.exemples.length > 0 && (
                     <ul className="space-y-1 text-xs">
-                      {x.exemples.map((e, i) => <li key={i}>❓ « {e.texte} » <span className="text-muted-foreground">· {quand(e.at)}</span></li>)}
+                      {x.exemples.map((e, i) => <li key={i} className="flex items-start gap-1"><CircleHelp className="mt-0.5 size-3.5 shrink-0 text-muted-foreground" aria-hidden /><span>« {e.texte} » <span className="text-muted-foreground">· {quand(e.at)}</span></span></li>)}
                     </ul>
                   )}
                 </div>

@@ -2,16 +2,17 @@
  * 19/11 (Adrien) : l'onglet « Propositions » de la Bible. Les comptes trouvés par l'agent éclaireur, rangés par
  * jour : ceux à décider et ceux mis à plus tard. Chaque tuile dit pourquoi l'agent propose le compte (ses chiffres,
  * son format, ses meilleurs posts) et le fait passer dans « À importer » ou « Prochain batch ».
+ * 30/11 : dans un jour, les cartes d'un sujet de recherche (0853) sont réunies dans le cadre de ce sujet.
  */
 import * as React from "react";
-import { ArrowRight, Clock, ImageOff, Loader2, Rocket, RotateCcw, X } from "lucide-react";
+import { ArrowRight, Clock, ImageOff, Loader2, Rocket, RotateCcw, Search, X } from "lucide-react";
 
 import { vuesCourtes } from "@/features/moteur/candidatsSources";
 import { drapeauLangue, nomLangue } from "@/features/moteur/langues";
 import { cn } from "@/lib/utils";
 
 import type { EtapeManuelle, Section } from "./moodboard";
-import { compterPropositions, type FiltreStatut, jourEnLettres, type Proposition, rangerPropositions } from "./propositions";
+import { compterPropositions, type FiltreStatut, jourEnLettres, parSujet, type Proposition, rangerPropositions } from "./propositions";
 
 export interface ActionsProposition {
   onPasser: (p: Proposition, etape: EtapeManuelle) => void;
@@ -134,6 +135,7 @@ export function VuePropositions({ propositions, recherche, section, sectionDe, h
   const [statut, setStatut] = React.useState<FiltreStatut>("toutes");
   const n = compterPropositions(propositions);
   const jours = rangerPropositions(propositions, { statut, recherche, section }, sectionDe);
+  const tuile = (p: Proposition) => <TuileProposition key={p.id} p={p} dejaBible={handlesBible.has(p.handle)} actions={actions} occupe={occupes.has(p.id)} />;
 
   return (
     <>
@@ -159,17 +161,39 @@ export function VuePropositions({ propositions, recherche, section, sectionDe, h
 
       <div className="space-y-7" data-testid="moodboard-propositions">
         {jours.length === 0 && <p className="py-10 text-center text-sm text-stone-500">Aucune proposition ici.</p>}
-        {jours.map((j) => (
+        {jours.map((j) => {
+          const groupes = parSujet(j.propositions);
+          return (
           <section key={j.jour} className="space-y-3" data-jour={j.jour}>
             <h2 className="flex items-baseline gap-2.5">
               <span className="text-base font-semibold tracking-tight text-stone-900 first-letter:uppercase dark:text-white">{jourEnLettres(j.jour)}</span>
               <span className="text-xs tabular-nums text-stone-400">· {j.propositions.length} proposition{j.propositions.length > 1 ? "s" : ""}</span>
             </h2>
-            <div className="flex flex-wrap gap-3">
-              {j.propositions.map((p) => <TuileProposition key={p.id} p={p} dejaBible={handlesBible.has(p.handle)} actions={actions} occupe={occupes.has(p.id)} />)}
-            </div>
+            {groupes.sujets.map((s) => (
+              <div key={s.id} className="space-y-2.5 rounded-xl border border-sky-200 bg-sky-50/50 p-3 dark:border-sky-900 dark:bg-sky-950/20" data-cadre-sujet={s.id}>
+                <h3 className="flex flex-wrap items-baseline gap-x-2 gap-y-0.5">
+                  <span className="inline-flex items-center gap-1 rounded-full bg-sky-100 px-1.5 py-px text-[10px] font-medium text-sky-800 ring-1 ring-sky-200 dark:bg-sky-900/60 dark:text-sky-100 dark:ring-sky-800">
+                    <Search className="size-3" aria-hidden />Sujet demandé
+                  </span>
+                  <span className="min-w-0 text-[13px] font-semibold text-stone-900 dark:text-stone-100">{s.sujet}</span>
+                  <span className="text-xs tabular-nums text-stone-500">· {s.propositions.length} proposition{s.propositions.length > 1 ? "s" : ""}</span>
+                </h3>
+                <div className="flex flex-wrap gap-3">
+                  {s.propositions.map(tuile)}
+                </div>
+              </div>
+            ))}
+            {groupes.libres.length > 0 && (
+              <div className="space-y-2" data-testid={groupes.sujets.length > 0 ? `libres-${j.jour}` : undefined}>
+                {groupes.sujets.length > 0 && <p className="text-[11px] font-medium text-stone-500">Recherche libre · {groupes.libres.length} proposition{groupes.libres.length > 1 ? "s" : ""}</p>}
+                <div className="flex flex-wrap gap-3">
+                  {groupes.libres.map(tuile)}
+                </div>
+              </div>
+            )}
           </section>
-        ))}
+          );
+        })}
       </div>
     </>
   );

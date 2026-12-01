@@ -1,0 +1,432 @@
+{
+ "id": "sm-041",
+ "type_bleo": "full_test",
+ "musique": {
+  "titre": "on & on",
+  "url": "https://www.tiktok.com/music/on-on-7122836057481021441"
+ },
+ "notes": "Full test du 01/12 (pods/ROUTINE.md §5.4) : accroche jamais faite chez nous, au format de ses listes d'applis (cartes en timbre, papier vert, stickers, bulle) : « apps that make my mornings slower ». Sophia en 2e carte (slide 3, cta B), ni première ni dernière. Angle de placement du label (sinon : une vie douce, lente et curieuse) appliqué à la bulle ; la phrase de la carte reste celle de l'AGENT.md. Autres applis douces, lues sur leur fiche App Store : Tiimo (planning visuel), Daylio (micro-journal), Calm (respiration, méditations). Toutes sur l'App Store des 10 pays et sur Android (lookup iTunes du 20 et du 21/11). Musique : la sienne de « smart girls don't gatekeep » (268 k).",
+ "titre": {
+  "en": "apps that make my mornings slower",
+  "fr": "les applis qui rendent mes matins plus lents",
+  "es": "apps que hacen mis mañanas más lentas",
+  "es-419": "apps que hacen mis mañanas más lentas",
+  "it": "app che rendono le mie mattine più lente",
+  "tr": "sabahlarımı yavaşlatan uygulamalar",
+  "pt-BR": "apps que deixam minhas manhãs mais lentas",
+  "de": "apps, die meine morgen langsamer machen",
+  "sl": "aplikacije, ki upočasnijo moja jutra",
+  "hu": "appok, amiktől lassabbak a reggeleim"
+ },
+ "legendes": {
+  "en": "slow mornings are a love language 🍵☁️ #studytok #studytips #academicweapon #studentlife #college",
+  "fr": "les matins lents, c'est un mode de vie 🍵☁️ #studytok #etudiante #conseilsetudes #fac #academicweapon",
+  "es": "las mañanas lentas son un lenguaje del amor 🍵☁️ #studytok #estudiar #universidad #consejosdeestudio #academicweapon",
+  "es-419": "las mañanas lentas son un lenguaje del amor 🍵☁️ #studytok #estudiar #universidad #tipsdeestudio #academicweapon",
+  "it": "le mattine lente sono un linguaggio d'amore 🍵☁️ #studytok #studiare #università #consiglistudio #academicweapon",
+  "tr": "yavaş sabahlar bir sevgi dili 🍵☁️ #studytok #derscalis #üniversite #öğrenci #academicweapon",
+  "pt-BR": "manhãs lentas são uma linguagem do amor 🍵☁️ #studytok #estudos #faculdade #dicasdeestudo #academicweapon",
+  "de": "langsame morgen sind eine liebessprache 🍵☁️ #studytok #lernen #studium #lerntipps #academicweapon",
+  "sl": "počasna jutra so jezik ljubezni 🍵☁️ #studytok #učenje #študij #faks #academicweapon",
+  "hu": "a lassú reggel egy szeretetnyelv 🍵☁️ #studytok #tanulás #egyetem #tanulásitippek #academicweapon"
+ },
+ "slides": [
+  {
+   "type": "couverture",
+   "fond": "images/fonds/vert.jpg",
+   "titre_largeur": 480,
+   "elements": [
+    {
+     "type": "sticker",
+     "image": "images/stickers/tasse.png",
+     "x": 40,
+     "y": 150,
+     "l": 220,
+     "rotation": -8
+    },
+    {
+     "type": "sticker",
+     "image": "images/stickers/reveil.png",
+     "x": 820,
+     "y": 130,
+     "l": 200,
+     "rotation": 10
+    },
+    {
+     "type": "sticker",
+     "image": "images/stickers/grenouille-2.png",
+     "x": 30,
+     "y": 730,
+     "l": 280,
+     "rotation": -6
+    },
+    {
+     "type": "sticker",
+     "image": "images/stickers/plante.png",
+     "x": 830,
+     "y": 740,
+     "l": 190,
+     "rotation": 6
+    }
+   ],
+   "en": {
+    "titre": "apps that make\nmy mornings\nslower",
+    "sous": "slow girl\nmornings"
+   },
+   "fr": {
+    "titre": "les applis de\nmes matins\nlents",
+    "sous": "matins tout\ndoux"
+   },
+   "es": {
+    "titre": "apps para\nmañanas\nlentas",
+    "sous": "mañanas\nsin prisa"
+   },
+   "es-419": {
+    "titre": "apps para\nmañanas\nlentas",
+    "sous": "mañanas\nsin prisa"
+   },
+   "it": {
+    "titre": "app per\nmattine lente",
+    "sous": "mattine\nsenza fretta"
+   },
+   "tr": {
+    "titre": "yavaş\nsabahlar için\nuygulamalar",
+    "sous": "acelesiz\nsabahlar"
+   },
+   "pt-BR": {
+    "titre": "apps pra\nmanhãs\nlentas",
+    "sous": "manhãs\nsem pressa"
+   },
+   "de": {
+    "titre": "apps für\nlangsame\nmorgen",
+    "sous": "morgen\nohne eile"
+   },
+   "sl": {
+    "titre": "aplikacije\nza počasna\njutra",
+    "sous": "jutra\nbrez naglice"
+   },
+   "hu": {
+    "titre": "appok a\nlassú\nreggelekhez",
+    "sous": "kapkodás\nnélkül"
+   }
+  },
+  {
+   "type": "appli",
+   "fond": "images/fonds/vert.jpg",
+   "icone": "images/applis/tiimo/icone.jpg",
+   "max_lignes": 6,
+   "elements": [
+    {
+     "type": "sticker",
+     "image": "images/stickers/crayon.png",
+     "x": 60,
+     "y": 770,
+     "l": 290,
+     "rotation": -20
+    },
+    {
+     "type": "sticker",
+     "image": "images/stickers/chat.png",
+     "x": 800,
+     "y": 720,
+     "l": 220,
+     "rotation": 5
+    }
+   ],
+   "en": {
+    "nom": "Tiimo",
+    "plateformes": "iOS, Android",
+    "texte": "my morning as soft colored blocks with a gentle timer. no rushing, just one little thing after another."
+   },
+   "fr": {
+    "nom": "Tiimo",
+    "plateformes": "iOS, Android",
+    "texte": "ma matinée en petits blocs de couleur avec un minuteur doux. pas de course, juste une petite chose après l'autre."
+   },
+   "es": {
+    "nom": "Tiimo",
+    "plateformes": "iOS, Android",
+    "texte": "mi mañana en bloques de colores suaves con un temporizador tranquilo. sin prisas, una cosita detrás de otra."
+   },
+   "es-419": {
+    "nom": "Tiimo",
+    "plateformes": "iOS, Android",
+    "texte": "mi mañana en bloques de colores suaves con un temporizador tranquilo. sin prisas, una cosita tras otra."
+   },
+   "it": {
+    "nom": "Tiimo",
+    "plateformes": "iOS, Android",
+    "texte": "la mia mattina in blocchi di colori tenui con un timer gentile. niente corse, una piccola cosa dopo l'altra."
+   },
+   "tr": {
+    "nom": "Tiimo",
+    "plateformes": "iOS, Android",
+    "texte": "sabahım yumuşak renkli bloklar ve nazik bir zamanlayıcıyla. acele yok, sadece birbiri ardına küçük şeyler."
+   },
+   "pt-BR": {
+    "nom": "Tiimo",
+    "plateformes": "iOS, Android",
+    "texte": "minha manhã em blocos de cores suaves com um timer tranquilo. sem correria, uma coisinha depois da outra."
+   },
+   "de": {
+    "nom": "Tiimo",
+    "plateformes": "iOS, Android",
+    "texte": "mein morgen in sanften farbblöcken mit einem ruhigen timer. keine hektik, eine kleine sache nach der anderen."
+   },
+   "sl": {
+    "nom": "Tiimo",
+    "plateformes": "iOS, Android",
+    "texte": "moje jutro v nežnih barvnih blokih z mirnim časovnikom. brez hitenja, ena majhna stvar za drugo."
+   },
+   "hu": {
+    "nom": "Tiimo",
+    "plateformes": "iOS, Android",
+    "texte": "a reggelem lágy színes blokkokban, egy nyugodt időzítővel. semmi rohanás, csak egyik kis dolog a másik után."
+   }
+  },
+  {
+   "type": "appli",
+   "sophia": true,
+   "fond": "images/fonds/vert.jpg",
+   "max_lignes": 5,
+   "elements": [
+    {
+     "type": "polaroid",
+     "image": "images/photos/cafe.jpg",
+     "x": 35,
+     "y": 695,
+     "l": 400,
+     "h": 315,
+     "rotation": -4
+    },
+    {
+     "type": "sticker",
+     "image": "images/stickers/matcha.png",
+     "x": 850,
+     "y": 100,
+     "l": 170,
+     "rotation": 12
+    },
+    {
+     "type": "bulle",
+     "x": 465,
+     "y": 700,
+     "l": 440,
+     "h": 250,
+     "queue": {
+      "x": 415,
+      "y": 850
+     }
+    }
+   ],
+   "en": {
+    "nom": "Sophia",
+    "plateformes": "iOS",
+    "texte": "short lessons written by actual professors, so you learn something new every day in 10 minutes!",
+    "bulle": "one curious thing with my coffee!"
+   },
+   "fr": {
+    "nom": "Sophia",
+    "plateformes": "iOS",
+    "texte": "des leçons courtes écrites par de vrais profs, pour apprendre un truc nouveau chaque jour en 10 minutes !",
+    "bulle": "un truc curieux avec mon café !"
+   },
+   "es": {
+    "nom": "Sophia",
+    "plateformes": "iOS",
+    "texte": "lecciones cortas escritas por profesores de verdad, ¡para aprender algo nuevo cada día en 10 minutos!",
+    "bulle": "una curiosidad con mi café!"
+   },
+   "es-419": {
+    "nom": "Sophia",
+    "plateformes": "iOS",
+    "texte": "lecciones cortas escritas por profesores de verdad, ¡para aprender algo nuevo cada día en 10 minutos!",
+    "bulle": "una curiosidad con mi café!"
+   },
+   "it": {
+    "nom": "Sophia",
+    "plateformes": "iOS",
+    "texte": "lezioni brevi scritte da veri professori, così impari qualcosa di nuovo ogni giorno in 10 minuti!",
+    "bulle": "una curiosità con il mio caffè!"
+   },
+   "tr": {
+    "nom": "Sophia",
+    "plateformes": "iOS",
+    "texte": "gerçek öğretmenlerin yazdığı kısa dersler, her gün 10 dakikada yeni bir şey öğrenmek için!",
+    "bulle": "kahvemle meraklı bir şey!"
+   },
+   "pt-BR": {
+    "nom": "Sophia",
+    "plateformes": "iOS",
+    "texte": "aulas curtas escritas por professores de verdade, pra aprender algo novo todo dia em 10 minutos!",
+    "bulle": "uma curiosidade com meu café!"
+   },
+   "de": {
+    "nom": "Sophia",
+    "plateformes": "iOS",
+    "texte": "kurze lektionen von echten profs, damit du jeden tag in 10 minuten etwas neues lernst!",
+    "bulle": "etwas spannendes zum kaffee!"
+   },
+   "sl": {
+    "nom": "Sophia",
+    "plateformes": "iOS",
+    "texte": "kratke lekcije, ki jih pišejo pravi profesorji, da se vsak dan v 10 minutah naučiš nekaj novega!",
+    "bulle": "nekaj zanimivega ob kavi!"
+   },
+   "hu": {
+    "nom": "Sophia",
+    "plateformes": "iOS",
+    "texte": "rövid leckék, amiket igazi tanárok írnak, hogy minden nap 10 perc alatt tanulj valami újat!",
+    "bulle": "valami érdekes a kávém mellé!"
+   }
+  },
+  {
+   "type": "appli",
+   "fond": "images/fonds/vert.jpg",
+   "icone": "images/applis/daylio/icone.jpg",
+   "max_lignes": 6,
+   "elements": [
+    {
+     "type": "sticker",
+     "image": "images/stickers/carnet.png",
+     "x": 70,
+     "y": 740,
+     "l": 210,
+     "rotation": -10
+    },
+    {
+     "type": "sticker",
+     "image": "images/stickers/oiseau.png",
+     "x": 820,
+     "y": 750,
+     "l": 190,
+     "rotation": 6
+    }
+   ],
+   "en": {
+    "nom": "Daylio",
+    "plateformes": "iOS, Android",
+    "texte": "two taps to write down how i woke up. a tiny moment to check in with myself before the day."
+   },
+   "fr": {
+    "nom": "Daylio",
+    "plateformes": "iOS, Android",
+    "texte": "deux clics pour noter comment je me suis réveillée. un mini moment pour prendre de mes nouvelles avant la journée."
+   },
+   "es": {
+    "nom": "Daylio",
+    "plateformes": "iOS, Android",
+    "texte": "dos toques para apuntar cómo me he despertado. un momento chiquito para escucharme antes del día."
+   },
+   "es-419": {
+    "nom": "Daylio",
+    "plateformes": "iOS, Android",
+    "texte": "dos toques para anotar cómo me desperté. un momentito para escucharme antes del día."
+   },
+   "it": {
+    "nom": "Daylio",
+    "plateformes": "iOS, Android",
+    "texte": "due tocchi per scrivere come mi sono svegliata. un momento per ascoltarmi prima della giornata."
+   },
+   "tr": {
+    "nom": "Daylio",
+    "plateformes": "iOS, Android",
+    "texte": "nasıl uyandığımı iki dokunuşla yazıyorum. günden önce kendimi dinlediğim minik bir an."
+   },
+   "pt-BR": {
+    "nom": "Daylio",
+    "plateformes": "iOS, Android",
+    "texte": "dois toques pra anotar como eu acordei. um momentinho pra me escutar antes do dia."
+   },
+   "de": {
+    "nom": "Daylio",
+    "plateformes": "iOS, Android",
+    "texte": "zwei taps, um festzuhalten, wie ich aufgewacht bin. ein kleiner moment für mich vor dem tag."
+   },
+   "sl": {
+    "nom": "Daylio",
+    "plateformes": "iOS, Android",
+    "texte": "dva dotika, da zapišem, kako sem se zbudila. majhen trenutek zase pred dnevom."
+   },
+   "hu": {
+    "nom": "Daylio",
+    "plateformes": "iOS, Android",
+    "texte": "két koppintás, hogy leírjam, hogyan ébredtem. egy kis pillanat magamra a nap előtt."
+   }
+  },
+  {
+   "type": "appli",
+   "fond": "images/fonds/vert.jpg",
+   "icone": "images/applis/calm/icone.jpg",
+   "max_lignes": 6,
+   "elements": [
+    {
+     "type": "sticker",
+     "image": "images/stickers/bougie.png",
+     "x": 70,
+     "y": 740,
+     "l": 200,
+     "rotation": -6
+    },
+    {
+     "type": "sticker",
+     "image": "images/stickers/grenouille-1.png",
+     "x": 790,
+     "y": 710,
+     "l": 250,
+     "rotation": 6
+    }
+   ],
+   "en": {
+    "nom": "Calm",
+    "plateformes": "iOS, Android",
+    "texte": "three minutes of breathing before i leave. it sets the pace for the whole day."
+   },
+   "fr": {
+    "nom": "Calm",
+    "plateformes": "iOS, Android",
+    "texte": "trois minutes de respiration avant de partir. ça donne le rythme de toute la journée."
+   },
+   "es": {
+    "nom": "Calm",
+    "plateformes": "iOS, Android",
+    "texte": "tres minutos de respiración antes de salir. marca el ritmo de todo el día."
+   },
+   "es-419": {
+    "nom": "Calm",
+    "plateformes": "iOS, Android",
+    "texte": "tres minutos de respiración antes de salir. marca el ritmo de todo el día."
+   },
+   "it": {
+    "nom": "Calm",
+    "plateformes": "iOS, Android",
+    "texte": "tre minuti di respirazione prima di uscire. dà il ritmo a tutta la giornata."
+   },
+   "tr": {
+    "nom": "Calm",
+    "plateformes": "iOS, Android",
+    "texte": "çıkmadan önce üç dakika nefes egzersizi. bütün günün temposunu belirliyor."
+   },
+   "pt-BR": {
+    "nom": "Calm",
+    "plateformes": "iOS, Android",
+    "texte": "três minutos de respiração antes de sair. dá o ritmo do dia inteiro."
+   },
+   "de": {
+    "nom": "Calm",
+    "plateformes": "iOS, Android",
+    "texte": "drei minuten atmen, bevor ich losgehe. das gibt dem ganzen tag sein tempo."
+   },
+   "sl": {
+    "nom": "Calm",
+    "plateformes": "iOS, Android",
+    "texte": "tri minute dihanja, preden grem od doma. to določi tempo celega dne."
+   },
+   "hu": {
+    "nom": "Calm",
+    "plateformes": "iOS, Android",
+    "texte": "három perc légzés, mielőtt elindulok. ez adja meg az egész nap tempóját."
+   }
+  }
+ ]
+}

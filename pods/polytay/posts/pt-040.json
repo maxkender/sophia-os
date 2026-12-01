@@ -1,0 +1,708 @@
+{
+ "id": "pt-040",
+ "titre": {
+  "en": "small ways to become more cultured this winter",
+  "fr": "petites façons de devenir plus cultivée cet hiver",
+  "es": "pequeñas formas de ser más culta este invierno",
+  "es-419": "pequeñas formas de ser más culta este invierno",
+  "it": "piccoli modi per diventare più colta quest'inverno",
+  "tr": "bu kış daha kültürlü olmanın küçük yolları",
+  "pt-BR": "pequenas formas de ficar mais culta nesse inverno",
+  "sl": "drobni načini, kako postati bolj razgledana to zimo",
+  "de": "kleine wege, diesen winter kultivierter zu werden",
+  "sk": "drobné spôsoby, ako byť túto zimu kultivovanejšia",
+  "sv": "små sätt att bli mer bildad i vinter",
+  "hu": "apró módok, hogy műveltebb legyél ezen a télen",
+  "sr": "mali načini da postaneš kulturnija ove zime"
+ },
+ "legendes": {
+  "en": "culture isn't fancy, it's just small habits. save one for tonight <3 #girlblogger #culture #winter #learning #booktok",
+  "fr": "la culture, ce n'est pas chic, c'est juste des petites habitudes. garde-en une pour ce soir <3 #girlblogger #culture #hiver #apprendre #booktok",
+  "es": "la cultura no es pretenciosa, son solo pequeños hábitos. guarda uno para esta noche <3 #girlblogger #cultura #invierno #aprender #booktok",
+  "es-419": "la cultura no es pretenciosa, son solo pequeños hábitos. guarda uno para hoy en la noche <3 #girlblogger #cultura #invierno #aprender #booktok",
+  "it": "la cultura non è snob, sono solo piccole abitudini. salvane una per stasera <3 #girlblogger #cultura #inverno #imparare #booktok",
+  "tr": "kültür gösteriş değil, sadece küçük alışkanlıklar. bu akşam için birini kaydet <3 #girlblogger #kültür #kış #öğrenmek #booktok",
+  "pt-BR": "cultura não é chique, são só pequenos hábitos. salva um pra hoje à noite <3 #girlblogger #cultura #inverno #aprender #booktok",
+  "sl": "kultura ni vzvišena, je le nekaj majhnih navad. eno shrani za nocoj <3 #girlblogger #kultura #zima #učenje #booktok",
+  "de": "kultur ist nicht abgehoben, es sind nur kleine gewohnheiten. speicher dir eine für heute abend <3 #girlblogger #kultur #winter #lernen #booktok",
+  "sk": "kultúra nie je nóbl, sú to len malé zvyky. jeden si ulož na dnes večer <3 #girlblogger #kultura #zima #ucenie #booktok",
+  "sv": "kultur är inte fint, det är bara små vanor. spara en till ikväll <3 #girlblogger #kultur #vinter #lärande #booktok",
+  "hu": "a kultúra nem flancos, csak apró szokások. ments el egyet ma estére <3 #girlblogger #kultúra #tél #tanulás #booktok",
+  "sr": "kultura nije otmena, to su samo male navike. sačuvaj jednu za večeras <3 #girlblogger #kultura #zima #učenje #booktok"
+ },
+ "musique": {
+  "titre": "original sound",
+  "url": "https://www.tiktok.com/music/original-sound-7600125086699391774"
+ },
+ "notes": "Full test (BLEO, 01/12) : accroche neuve chez nous (« more cultured »), au gabarit des listes de @polytay (famille « things that made me smarter »). Éléments : un opéra à la maison (Carmen de Bizet, vrai) ; une civilisation ancienne par mois (les lignes de Nazca au Pérou, tracées il y a plus de deux mille ans, vrai) ; Sophia ; une pièce de musique classique par semaine ; cinq tableaux par cœur (La Nuit étoilée de Van Gogh, 1889, vrai). cta B.",
+ "banque": {
+  "images/banque/couv-salle-concert.jpg": "593a6597-0775-4eef-be2a-93f31f52e346",
+  "images/banque/concert-silhouettes.jpg": "f02eb4e3-28cd-45df-b015-7780688a2f3a",
+  "images/banque/colonnes-ruines.jpg": "0ff363e9-0553-4d6a-ad63-d512decab75e",
+  "images/banque/platine-verre.jpg": "3431ced2-a421-4845-abd9-158a4a031eb9",
+  "images/banque/nazca-araignee.jpg": "ff0401b7-17b3-40a9-a838-0789d0fa9b3f",
+  "images/banque/galerie-tableau.jpg": "6480f2e8-7580-4125-94aa-d7aede0f051a",
+  "images/banque/platine-lumiere.jpg": "5725ca38-2431-4e20-88f1-2ec212536b7a",
+  "images/banque/galerie-sombre-2.jpg": "0c839a5a-827d-4442-82c1-6e774a3fd4bd",
+  "images/banque/piano-salon-chaud.jpg": "48b8dce4-27e7-439b-a2df-112301487e5e",
+  "images/banque/piano-studio.jpg": "eb104ce4-96f4-43e0-8157-ea566130f618",
+  "images/banque/nuages-soleil.jpg": "0266a076-dbff-42a1-8eb4-97fb98020b21"
+ },
+ "slides": [
+  {
+   "type": "couverture",
+   "photos": [
+    {
+     "image": "images/banque/couv-salle-concert.jpg",
+     "x": 560,
+     "y": 94,
+     "l": 520,
+     "h": 800
+    },
+    {
+     "image": "images/banque/platine-verre.jpg",
+     "x": 0,
+     "y": 850,
+     "l": 660,
+     "h": 560
+    }
+   ],
+   "titre": {
+    "cx": 282,
+    "base": 560
+   },
+   "en": {
+    "titre": "small ways to\nbecome more\ncultured this\nwinter"
+   },
+   "fr": {
+    "titre": "petites façons de\ndevenir plus\ncultivée cet hiver"
+   },
+   "es": {
+    "titre": "pequeñas formas\nde ser más culta\neste invierno"
+   },
+   "es-419": {
+    "titre": "pequeñas formas\nde ser más culta\neste invierno"
+   },
+   "it": {
+    "titre": "piccoli modi per\ndiventare più colta\nquest'inverno"
+   },
+   "tr": {
+    "titre": "bu kış daha\nkültürlü olmanın\nküçük yolları"
+   },
+   "pt-BR": {
+    "titre": "pequenas formas\nde ficar mais culta\nnesse inverno"
+   },
+   "sl": {
+    "titre": "drobni načini,\nkako postati bolj\nrazgledana to zimo"
+   },
+   "de": {
+    "titre": "kleine wege,\ndiesen winter\nkultivierter\nzu werden"
+   },
+   "sk": {
+    "titre": "drobné spôsoby,\nako byť túto zimu\nkultivovanejšia"
+   },
+   "sv": {
+    "titre": "små sätt att bli\nmer bildad\ni vinter"
+   },
+   "hu": {
+    "titre": "apró módok, hogy\nműveltebb legyél\nezen a télen"
+   },
+   "sr": {
+    "titre": "mali načini da\npostaneš kulturnija\nove zime"
+   }
+  },
+  {
+   "type": "element",
+   "photos": [
+    {
+     "image": "images/banque/platine-lumiere.jpg",
+     "format": "paysage"
+    },
+    {
+     "image": "images/banque/concert-silhouettes.jpg",
+     "format": "portrait"
+    }
+   ],
+   "en": {
+    "titre": "1. one opera at home",
+    "paragraphes": [
+     "Pick one famous opera, like carmen by bizet, read the story first, then listen to the whole thing at home.",
+     "You'll recognise the music everywhere, and you'll know what it's about"
+    ]
+   },
+   "fr": {
+    "titre": "1. un opéra à la maison",
+    "paragraphes": [
+     "Choisis un opéra célèbre, comme carmen de bizet, lis l'histoire d'abord, puis écoute-le en entier chez toi.",
+     "Tu reconnaîtras la musique partout, et tu sauras de quoi elle parle"
+    ]
+   },
+   "es": {
+    "titre": "1. una ópera en casa",
+    "paragraphes": [
+     "Elige una ópera famosa, como carmen de bizet, lee primero la historia y luego escúchala entera en casa.",
+     "Reconocerás la música en todas partes, y sabrás de qué trata"
+    ]
+   },
+   "es-419": {
+    "titre": "1. una ópera en casa",
+    "paragraphes": [
+     "Elige una ópera famosa, como carmen de bizet, lee primero la historia y luego escúchala completa en casa.",
+     "Vas a reconocer la música en todos lados, y vas a saber de qué trata"
+    ]
+   },
+   "it": {
+    "titre": "1. un'opera a casa",
+    "paragraphes": [
+     "Scegli un'opera famosa, come la carmen di bizet, leggi prima la trama, poi ascoltala tutta a casa.",
+     "Riconoscerai la musica ovunque, e saprai di cosa parla"
+    ]
+   },
+   "tr": {
+    "titre": "1. evde bir opera",
+    "paragraphes": [
+     "Bizet'nin carmen'i gibi ünlü bir opera seç, önce hikâyesini oku, sonra evde baştan sona dinle.",
+     "Müziği her yerde tanırsın, ve neyi anlattığını bilirsin"
+    ]
+   },
+   "pt-BR": {
+    "titre": "1. uma ópera em casa",
+    "paragraphes": [
+     "Escolhe uma ópera famosa, tipo carmen de bizet, lê a história antes e depois ouve ela inteira em casa.",
+     "Você vai reconhecer a música em todo lugar, e vai saber do que ela fala"
+    ]
+   },
+   "sl": {
+    "titre": "1. opera doma",
+    "paragraphes": [
+     "Izberi slavno opero, recimo bizetovo carmen, najprej preberi zgodbo, nato jo doma poslušaj v celoti.",
+     "Glasbo boš prepoznala povsod, in vedela boš, o čem govori"
+    ]
+   },
+   "de": {
+    "titre": "1. eine oper zu hause",
+    "paragraphes": [
+     "Such dir eine berühmte oper aus, wie carmen von bizet, lies zuerst die geschichte und hör sie dann zu hause ganz an.",
+     "Du erkennst die musik überall wieder, und weißt, worum es geht"
+    ]
+   },
+   "sk": {
+    "titre": "1. opera doma",
+    "paragraphes": [
+     "Vyber si slávnu operu, napríklad carmen od bizeta, najprv si prečítaj príbeh a potom si ju doma vypočuj celú.",
+     "Hudbu spoznáš všade, a budeš vedieť, o čom je"
+    ]
+   },
+   "sv": {
+    "titre": "1. en opera hemma",
+    "paragraphes": [
+     "Välj en berömd opera, som carmen av bizet, läs handlingen först och lyssna sedan på hela hemma.",
+     "Du känner igen musiken överallt, och du vet vad den handlar om"
+    ]
+   },
+   "hu": {
+    "titre": "1. egy opera otthon",
+    "paragraphes": [
+     "Válassz egy híres operát, például bizet carmenjét, előbb olvasd el a történetet, aztán hallgasd végig otthon.",
+     "Mindenhol felismered majd a zenét, és tudod, miről szól"
+    ]
+   },
+   "sr": {
+    "titre": "1. jedna opera kod kuće",
+    "paragraphes": [
+     "Izaberi poznatu operu, na primer bizeovu karmen, prvo pročitaj priču, pa je kod kuće poslušaj celu.",
+     "Prepoznaćeš muziku svuda, i znaćeš o čemu govori"
+    ]
+   }
+  },
+  {
+   "type": "element",
+   "photos": [
+    {
+     "image": "images/banque/colonnes-ruines.jpg",
+     "format": "paysage"
+    },
+    {
+     "image": "images/banque/nazca-araignee.jpg",
+     "format": "portrait"
+    }
+   ],
+   "en": {
+    "titre": "2. one ancient civilisation a month",
+    "paragraphes": [
+     "Each month, pick one ancient civilisation and read about it. the nazca in peru drew giant animals in the desert more than two thousand years ago.",
+     "History stops being a list of dates and turns into people"
+    ]
+   },
+   "fr": {
+    "titre": "2. une civilisation par mois",
+    "paragraphes": [
+     "Chaque mois, choisis une civilisation ancienne et lis sur elle. les nazcas, au pérou, ont dessiné des animaux géants dans le désert il y a plus de deux mille ans.",
+     "L'histoire n'est plus une liste de dates, elle devient des gens"
+    ]
+   },
+   "es": {
+    "titre": "2. una civilización al mes",
+    "paragraphes": [
+     "Cada mes, elige una civilización antigua y lee sobre ella. los nazca, en perú, dibujaron animales gigantes en el desierto hace más de dos mil años.",
+     "La historia deja de ser una lista de fechas y se convierte en personas"
+    ]
+   },
+   "es-419": {
+    "titre": "2. una civilización al mes",
+    "paragraphes": [
+     "Cada mes, elige una civilización antigua y lee sobre ella. los nazca, en perú, dibujaron animales gigantes en el desierto hace más de dos mil años.",
+     "La historia deja de ser una lista de fechas y se vuelve personas"
+    ]
+   },
+   "it": {
+    "titre": "2. una civiltà al mese",
+    "paragraphes": [
+     "Ogni mese, scegli una civiltà antica e leggi di lei. i nazca, in perù, disegnarono animali giganti nel deserto più di duemila anni fa.",
+     "La storia smette di essere un elenco di date e diventa persone"
+    ]
+   },
+   "tr": {
+    "titre": "2. ayda bir antik uygarlık",
+    "paragraphes": [
+     "Her ay bir antik uygarlık seç ve onu oku. peru'daki nazcalar iki bin yıldan uzun süre önce çöle dev hayvanlar çizdi.",
+     "Tarih bir tarih listesi olmaktan çıkar ve insanlara dönüşür"
+    ]
+   },
+   "pt-BR": {
+    "titre": "2. uma civilização por mês",
+    "paragraphes": [
+     "Todo mês, escolhe uma civilização antiga e lê sobre ela. os nazca, no peru, desenharam animais gigantes no deserto há mais de dois mil anos.",
+     "A história deixa de ser uma lista de datas e vira pessoas"
+    ]
+   },
+   "sl": {
+    "titre": "2. ena civilizacija na mesec",
+    "paragraphes": [
+     "Vsak mesec izberi eno starodavno civilizacijo in preberi o njej. ljudstvo naska v peruju je pred več kot dva tisoč leti v puščavo narisalo velikanske živali.",
+     "Zgodovina ni več seznam letnic, postane ljudje"
+    ]
+   },
+   "de": {
+    "titre": "2. eine hochkultur pro monat",
+    "paragraphes": [
+     "Such dir jeden monat eine antike kultur aus und lies über sie. die nazca in peru zeichneten vor über zweitausend jahren riesige tiere in die wüste.",
+     "Geschichte ist keine liste von jahreszahlen mehr, sondern menschen"
+    ]
+   },
+   "sk": {
+    "titre": "2. jedna civilizácia mesačne",
+    "paragraphes": [
+     "Každý mesiac si vyber jednu starovekú civilizáciu a čítaj o nej. kultúra nazca v peru nakreslila do púšte obrovské zvieratá pred viac ako dvetisíc rokmi.",
+     "História prestane byť zoznamom dátumov a stanú sa z nej ľudia"
+    ]
+   },
+   "sv": {
+    "titre": "2. en civilisation i månaden",
+    "paragraphes": [
+     "Välj varje månad en forntida civilisation och läs om den. nazcafolket i peru ritade jättelika djur i öknen för över tvåtusen år sedan.",
+     "Historia slutar vara en lista med årtal och blir människor"
+    ]
+   },
+   "hu": {
+    "titre": "2. havonta egy ősi civilizáció",
+    "paragraphes": [
+     "Minden hónapban válassz egy ősi civilizációt, és olvass róla. a perui nazcák több mint kétezer éve hatalmas állatokat rajzoltak a sivatagba.",
+     "A történelem már nem évszámok listája, hanem emberek"
+    ]
+   },
+   "sr": {
+    "titre": "2. jedna civilizacija mesečno",
+    "paragraphes": [
+     "Svakog meseca izaberi jednu drevnu civilizaciju i čitaj o njoj. narod naska u peruu nacrtao je ogromne životinje u pustinji pre više od dve hiljade godina.",
+     "Istorija prestaje da bude spisak datuma i postaje ljudi"
+    ]
+   }
+  },
+  {
+   "type": "sophia",
+   "photos": [
+    {
+     "image": "images/banque/nuages-soleil.jpg",
+     "format": "paysage"
+    }
+   ],
+   "en": {
+    "titre": "3. one lesson a day",
+    "paragraphes": [
+     "Sophia gives me one lesson a day, written by actual professors. history, philosophy, art, with a little quiz after.",
+     "Ten minutes, and culture stops feeling like something for other people"
+    ]
+   },
+   "fr": {
+    "titre": "3. une leçon par jour",
+    "paragraphes": [
+     "Sophia me donne une leçon par jour, écrite par de vrais profs. histoire, philo, art, avec un petit quiz après.",
+     "Dix minutes, et la culture n'a plus l'air d'être réservée aux autres"
+    ]
+   },
+   "es": {
+    "titre": "3. una lección al día",
+    "paragraphes": [
+     "Sophia me da una lección al día, escrita por profesores de verdad. historia, filosofía, arte, con un pequeño quiz al final.",
+     "Diez minutos, y la cultura deja de parecer algo de otros"
+    ]
+   },
+   "es-419": {
+    "titre": "3. una lección al día",
+    "paragraphes": [
+     "Sophia me da una lección al día, escrita por profesores de verdad. historia, filosofía, arte, con un pequeño quiz al final.",
+     "Diez minutos, y la cultura deja de parecer algo para otros"
+    ]
+   },
+   "it": {
+    "titre": "3. una lezione al giorno",
+    "paragraphes": [
+     "Sophia mi dà una lezione al giorno, scritta da veri professori. storia, filosofia, arte, con un piccolo quiz alla fine.",
+     "Dieci minuti, e la cultura smette di sembrare una cosa per gli altri"
+    ]
+   },
+   "tr": {
+    "titre": "3. günde bir ders",
+    "paragraphes": [
+     "Sophia bana her gün gerçek profesörlerin yazdığı bir ders veriyor. tarih, felsefe, sanat, sonunda küçük bir test.",
+     "On dakika, ve kültür artık başkalarına ait bir şey gibi gelmiyor"
+    ]
+   },
+   "pt-BR": {
+    "titre": "3. uma aula por dia",
+    "paragraphes": [
+     "O Sophia me dá uma aula por dia, escrita por professores de verdade. história, filosofia, arte, com um quiz no final.",
+     "Dez minutos, e cultura para de parecer coisa dos outros"
+    ]
+   },
+   "sl": {
+    "titre": "3. ena lekcija na dan",
+    "paragraphes": [
+     "Sophia mi da eno lekcijo na dan, ki jo napišejo pravi profesorji. zgodovina, filozofija, umetnost, na koncu pa kratek kviz.",
+     "Deset minut, in kultura ni več videti kot nekaj za druge"
+    ]
+   },
+   "de": {
+    "titre": "3. eine lektion am tag",
+    "paragraphes": [
+     "Sophia gibt mir eine lektion am tag, geschrieben von echten professoren. geschichte, philosophie, kunst, mit einem kleinen quiz danach.",
+     "Zehn minuten, und kultur fühlt sich nicht mehr wie etwas für andere an"
+    ]
+   },
+   "sk": {
+    "titre": "3. jedna lekcia denne",
+    "paragraphes": [
+     "Sophia mi dáva jednu lekciu denne od skutočných profesorov. história, filozofia, umenie, a na konci malý kvíz.",
+     "Desať minút a kultúra už nepôsobí ako niečo pre iných"
+    ]
+   },
+   "sv": {
+    "titre": "3. en lektion om dagen",
+    "paragraphes": [
+     "Sophia ger mig en lektion om dagen, skriven av riktiga professorer. historia, filosofi, konst, med ett litet quiz efteråt.",
+     "Tio minuter, och kultur känns inte längre som något för andra"
+    ]
+   },
+   "hu": {
+    "titre": "3. naponta egy lecke",
+    "paragraphes": [
+     "A Sophia minden nap ad egy leckét, valódi professzorok írják. történelem, filozófia, művészet, a végén egy kis kvízzel.",
+     "Tíz perc, és a kultúra már nem tűnik mások dolgának"
+    ]
+   },
+   "sr": {
+    "titre": "3. jedna lekcija dnevno",
+    "paragraphes": [
+     "Sophia mi daje jednu lekciju dnevno, koju pišu pravi profesori. istorija, filozofija, umetnost, sa malim kvizom na kraju.",
+     "Deset minuta, i kultura više ne deluje kao nešto za druge"
+    ]
+   }
+  },
+  {
+   "type": "element",
+   "photos": [
+    {
+     "image": "images/banque/piano-salon-chaud.jpg",
+     "format": "paysage"
+    },
+    {
+     "image": "images/banque/piano-studio.jpg",
+     "format": "portrait"
+    }
+   ],
+   "en": {
+    "titre": "4. one classical piece a week",
+    "paragraphes": [
+     "Once a week, put on one piece of classical music and read what the composer was living through when they wrote it.",
+     "The music sounds completely different once you know the story"
+    ]
+   },
+   "fr": {
+    "titre": "4. du classique chaque semaine",
+    "paragraphes": [
+     "Une fois par semaine, mets un morceau de musique classique et lis ce que vivait le compositeur quand il l'a écrit.",
+     "La musique sonne complètement autrement quand tu connais l'histoire"
+    ]
+   },
+   "es": {
+    "titre": "4. una pieza clásica por semana",
+    "paragraphes": [
+     "Una vez por semana, pon una pieza de música clásica y lee qué estaba viviendo el compositor cuando la escribió.",
+     "La música suena totalmente distinta cuando conoces la historia"
+    ]
+   },
+   "es-419": {
+    "titre": "4. una pieza clásica por semana",
+    "paragraphes": [
+     "Una vez a la semana, pon una pieza de música clásica y lee qué estaba viviendo el compositor cuando la escribió.",
+     "La música suena completamente distinta cuando conoces la historia"
+    ]
+   },
+   "it": {
+    "titre": "4. un brano classico a settimana",
+    "paragraphes": [
+     "Una volta a settimana, metti un brano di musica classica e leggi cosa stava vivendo il compositore quando lo scrisse.",
+     "La musica suona completamente diversa quando conosci la storia"
+    ]
+   },
+   "tr": {
+    "titre": "4. haftada bir klasik eser",
+    "paragraphes": [
+     "Haftada bir klasik müzikten bir eser aç ve besteci onu yazarken neler yaşadığını oku.",
+     "Hikâyesini bilince müzik bambaşka duyulur"
+    ]
+   },
+   "pt-BR": {
+    "titre": "4. uma peça clássica por semana",
+    "paragraphes": [
+     "Uma vez por semana, coloca uma peça de música clássica e lê o que o compositor estava vivendo quando escreveu.",
+     "A música soa completamente diferente quando você conhece a história"
+    ]
+   },
+   "sl": {
+    "titre": "4. ena klasična skladba na teden",
+    "paragraphes": [
+     "Enkrat na teden zavrti klasično skladbo in preberi, kaj je skladatelj doživljal, ko jo je pisal.",
+     "Glasba zveni povsem drugače, ko poznaš zgodbo"
+    ]
+   },
+   "de": {
+    "titre": "4. ein klassisches stück pro woche",
+    "paragraphes": [
+     "Leg einmal pro woche ein klassisches stück auf und lies, was der komponist erlebte, als er es schrieb.",
+     "Die musik klingt völlig anders, wenn du die geschichte kennst"
+    ]
+   },
+   "sk": {
+    "titre": "4. jedna klasická skladba týždenne",
+    "paragraphes": [
+     "Raz týždenne si pusti klasickú skladbu a prečítaj si, čo skladateľ prežíval, keď ju písal.",
+     "Hudba znie úplne inak, keď poznáš príbeh"
+    ]
+   },
+   "sv": {
+    "titre": "4. ett klassiskt stycke i veckan",
+    "paragraphes": [
+     "En gång i veckan, sätt på ett klassiskt stycke och läs vad kompositören gick igenom när det skrevs.",
+     "Musiken låter helt annorlunda när du vet historien"
+    ]
+   },
+   "hu": {
+    "titre": "4. hetente egy klasszikus mű",
+    "paragraphes": [
+     "Hetente egyszer tegyél fel egy klasszikus zeneművet, és olvass utána, min ment keresztül a zeneszerző, amikor írta.",
+     "A zene egészen másképp szól, ha ismered a történetét"
+    ]
+   },
+   "sr": {
+    "titre": "4. jedno klasično delo nedeljno",
+    "paragraphes": [
+     "Jednom nedeljno pusti jedno delo klasične muzike i pročitaj kroz šta je kompozitor prolazio dok ga je pisao.",
+     "Muzika zvuči potpuno drugačije kad znaš priču"
+    ]
+   }
+  },
+  {
+   "type": "element",
+   "photos": [
+    {
+     "image": "images/banque/galerie-tableau.jpg",
+     "format": "paysage"
+    },
+    {
+     "image": "images/banque/galerie-sombre-2.jpg",
+     "format": "portrait"
+    }
+   ],
+   "en": {
+    "titre": "5. five paintings by heart",
+    "paragraphes": [
+     "Learn five famous paintings by heart: the title, the painter and the year. start with the starry night, 1889.",
+     "Every museum suddenly feels like meeting old friends"
+    ]
+   },
+   "fr": {
+    "titre": "5. cinq tableaux par cœur",
+    "paragraphes": [
+     "Apprends cinq tableaux célèbres par cœur : le titre, le peintre et l'année. commence par la nuit étoilée, 1889.",
+     "Chaque musée devient une rencontre avec de vieux amis"
+    ]
+   },
+   "es": {
+    "titre": "5. cinco cuadros de memoria",
+    "paragraphes": [
+     "Apréndete cinco cuadros famosos: el título, el pintor y el año. empieza por la noche estrellada, 1889.",
+     "Cada museo de pronto se siente como ver a viejos amigos"
+    ]
+   },
+   "es-419": {
+    "titre": "5. cinco pinturas de memoria",
+    "paragraphes": [
+     "Apréndete cinco pinturas famosas: el título, el pintor y el año. empieza con la noche estrellada, 1889.",
+     "Cada museo de repente se siente como ver a viejos amigos"
+    ]
+   },
+   "it": {
+    "titre": "5. cinque quadri a memoria",
+    "paragraphes": [
+     "Impara cinque quadri famosi a memoria: titolo, pittore e anno. comincia da notte stellata, 1889.",
+     "Ogni museo all'improvviso è come rivedere vecchi amici"
+    ]
+   },
+   "tr": {
+    "titre": "5. ezbere beş tablo",
+    "paragraphes": [
+     "Beş ünlü tabloyu ezberle: adını, ressamını ve yılını. yıldızlı gece, 1889 ile başla.",
+     "Her müze birden eski dostlarla buluşmak gibi gelir"
+    ]
+   },
+   "pt-BR": {
+    "titre": "5. cinco quadros de cor",
+    "paragraphes": [
+     "Aprende cinco quadros famosos de cor: o título, o pintor e o ano. começa com a noite estrelada, 1889.",
+     "Todo museu de repente parece um reencontro com velhos amigos"
+    ]
+   },
+   "sl": {
+    "titre": "5. pet slik na pamet",
+    "paragraphes": [
+     "Nauči se pet slavnih slik na pamet: naslov, slikarja in letnico. začni z zvezdno nočjo, 1889.",
+     "Vsak muzej je naenkrat kot srečanje s starimi prijatelji"
+    ]
+   },
+   "de": {
+    "titre": "5. fünf gemälde auswendig",
+    "paragraphes": [
+     "Lern fünf berühmte gemälde auswendig: titel, maler und jahr. fang mit der sternennacht von 1889 an.",
+     "Jedes museum fühlt sich plötzlich an wie ein treffen mit alten freunden"
+    ]
+   },
+   "sk": {
+    "titre": "5. päť obrazov naspamäť",
+    "paragraphes": [
+     "Nauč sa päť slávnych obrazov naspamäť: názov, maliara a rok. začni hviezdnou nocou z roku 1889.",
+     "Každé múzeum zrazu pôsobí ako stretnutie so starými priateľmi"
+    ]
+   },
+   "sv": {
+    "titre": "5. fem målningar utantill",
+    "paragraphes": [
+     "Lär dig fem berömda målningar utantill: titeln, konstnären och året. börja med stjärnenatten, 1889.",
+     "Varje museum känns plötsligt som att träffa gamla vänner"
+    ]
+   },
+   "hu": {
+    "titre": "5. öt festmény fejből",
+    "paragraphes": [
+     "Tanulj meg fejből öt híres festményt: a címét, a festőjét és az évét. kezdd a csillagos éjjel 1889-ből.",
+     "Minden múzeum hirtelen olyan, mint egy találkozó régi barátokkal"
+    ]
+   },
+   "sr": {
+    "titre": "5. pet slika napamet",
+    "paragraphes": [
+     "Nauči napamet pet poznatih slika: naziv, slikara i godinu. počni od zvezdane noći iz 1889.",
+     "Svaki muzej odjednom liči na susret sa starim prijateljima"
+    ]
+   }
+  },
+  {
+   "type": "fin",
+   "en": {},
+   "fr": {
+    "lignes": [
+     "merci d'avoir regardé",
+     "enregistre & abonne-toi"
+    ]
+   },
+   "es": {
+    "lignes": [
+     "gracias por ver",
+     "guarda y sígueme"
+    ]
+   },
+   "es-419": {
+    "lignes": [
+     "gracias por ver",
+     "guárdalo y sígueme"
+    ]
+   },
+   "it": {
+    "lignes": [
+     "grazie per aver guardato",
+     "salva e seguimi"
+    ]
+   },
+   "tr": {
+    "lignes": [
+     "izlediğin için teşekkürler",
+     "kaydet & takip et"
+    ]
+   },
+   "pt-BR": {
+    "lignes": [
+     "obrigada por assistir",
+     "salva e me segue"
+    ]
+   },
+   "sl": {
+    "lignes": [
+     "hvala za ogled",
+     "shrani in sledi"
+    ]
+   },
+   "de": {
+    "lignes": [
+     "danke fürs anschauen",
+     "speichern & folgen"
+    ]
+   },
+   "sk": {
+    "lignes": [
+     "ďakujem za pozretie",
+     "ulož si & sleduj"
+    ]
+   },
+   "sv": {
+    "lignes": [
+     "tack för att du tittade",
+     "spara & följ"
+    ]
+   },
+   "hu": {
+    "lignes": [
+     "köszönöm, hogy megnézted",
+     "mentsd el & kövess"
+    ]
+   },
+   "sr": {
+    "lignes": [
+     "hvala što si pogledala",
+     "sačuvaj i zaprati"
+    ]
+   }
+  }
+ ],
+ "type_bleo": "full_test"
+}

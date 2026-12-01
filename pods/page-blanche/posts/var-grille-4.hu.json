@@ -1,0 +1,413 @@
+{
+ "post_id": "var-grille-4",
+ "slides": {
+  "1": {
+   "textes": {
+    "T1": {
+     "en": [
+      "10/10 habits that are secretly",
+      "destroying your brain"
+     ],
+     "texte": "10/10 szokás, ami észrevétlenül tönkreteszi az agyad"
+    },
+    "T2": {
+     "en": [
+      "(neuroscience backed)"
+     ],
+     "texte": "(kutatások igazolják)",
+     "alignement": "droite"
+    },
+    "T3": {
+     "en": [
+      ""
+     ],
+     "fr": "",
+     "texte": "",
+     "garder": true
+    }
+   },
+   "images": {
+    "I1": {
+     "remplacer": {
+      "source": "sources/os_008c05fe.jpg",
+      "boite": [
+       0,
+       0,
+       1504,
+       2784
+      ]
+     }
+    }
+   }
+  },
+  "2": {
+   "textes": {
+    "T1": {
+     "en": [
+      "get your sleep in order"
+     ],
+     "texte": "hagyod, hogy [[az AI gondolkodjon]] helyetted"
+    },
+    "T2": {
+     "en": [
+      "when you’re tired, the part of your brain behind",
+      "self-control is the first to slow down"
+     ],
+     "texte": "e-mail, beadandó, még egy sima üzenet is: minden megy az AI-ba, mielőtt [[eszedbe jutna valami]]"
+    },
+    "T3": {
+     "en": [
+      "that’s why it’s so",
+      "much harder to say",
+      "no to junk food and",
+      "scrolling after a bad",
+      "night"
+     ],
+     "texte": "egy 2025-ös kutatás 666 emberrel: minél több AI, annál [[gyengébb a kritikai gondolkodás]]"
+    },
+    "T4": {
+     "en": [
+      "a lot of the time you’re not lazy, you’re just tired, so",
+      "fix your sleep first"
+     ],
+     "texte": "először írd meg a saját verziódat, akár rosszul is, és [[csak utána kérdezd az AI-t]]"
+    }
+   },
+   "images": {
+    "I1": {
+     "remplacer": {
+      "source": "sources/os_00e98159.jpg",
+      "boite": [
+       0,
+       0,
+       2368,
+       1760
+      ]
+     }
+    }
+   }
+  },
+  "3": {
+   "textes": {
+    "T1": {
+     "en": [
+      "learn to write clearly"
+     ],
+     "texte": "minden nap [[máskor fekszel]] le"
+    },
+    "T2": {
+     "en": [
+      "your thoughts feel messy and unclear until you",
+      "try to write them down"
+     ],
+     "texte": "hétköznap 1-kor fekszel, hétvégén 4-kor, és [[délig alszol]]"
+    },
+    "T3": {
+     "en": [
+      "writing forces your",
+      "brain to put your",
+      "ideas in order and",
+      "find the parts that",
+      "don't make sense"
+     ],
+     "texte": "61 egyetemistát követtek 30 napig: a rendszertelen alvás [[rosszabb jegyekkel]] járt"
+    },
+    "T4": {
+     "en": [
+      "and people who can explain things clearly get",
+      "taken seriously everywhere they go"
+     ],
+     "texte": "feküdj le és kelj fel minden nap ugyanakkor, [[hétvégén is]]"
+    }
+   },
+   "images": {
+    "I1": {
+     "remplacer": {
+      "source": "sources/os_04352c26.jpg",
+      "boite": [
+       0,
+       0,
+       1504,
+       2784
+      ]
+     }
+    }
+   }
+  },
+  "4": {
+   "textes": {
+    "T1": {
+     "en": [
+      "read books instead of scrolling"
+     ],
+     "texte": "[[ugyanazon pörögsz]] újra és újra"
+    },
+    "T2": {
+     "en": [
+      "we are entering a LITERARY CRISIS. less people",
+      "are reading than ever before"
+     ],
+     "texte": "a sötétben századszor játszod le azt a beszélgetést és [[azt a hülye mondatot]]"
+    },
+    "T3": {
+     "en": [
+      "reading builds patience,",
+      "focus, and the ability to",
+      "keep going without",
+      "constant stimulation"
+     ],
+     "texte": "2020-as kutatás, 55 felettiek: több rágódás, [[gyorsabban romló memória]]"
+    },
+    "T4": {
+     "en": [
+      "if you struggle with",
+      "doomscrolling"
+     ],
+     "texte": "amikor este rám tör és előveszem a telefont,"
+    },
+    "T5": {
+     "en": [
+      "i recommend this thing",
+      "that blocks tiktok until i",
+      "read a book for 20 minutes"
+     ],
+     "texte": "ma esti 5 percem [[a Sophia appban]]: miért Itáliában kezdődött a reneszánsz"
+    }
+   },
+   "images": {
+    "I1": "sophia_capture"
+   }
+  },
+  "5": {
+   "textes": {
+    "T1": {
+     "en": [
+      "learn to speak in front of people"
+     ],
+     "texte": "lemondasz [[minden programot]]"
+    },
+    "T2": {
+     "en": [
+      "most people would rather do anything than talk in",
+      "front of a room"
+     ],
+     "texte": "kanapé, sorozat és üzenetek egy kávé helyett: [[egy hétvége emberek nélkül]]"
+    },
+    "T3": {
+     "en": [
+      "every time you do it",
+      "anyway, your brain",
+      "learns that the fear",
+      "doesn't actually stop",
+      "you"
+     ],
+     "texte": "460 000+ felnőtt, közel 12 év: az elszigeteltség [[nagyobb demenciakockázattal]] járt"
+    },
+    "T4": {
+     "en": [
+      "and once you can do that, you stay calm under",
+      "pressure and almost nothing feels scary anymore"
+     ],
+     "texte": "nem kell buliba menni: heti egy élő kávé is számít, az agyad [[szereti a társaságot]]"
+    }
+   },
+   "images": {
+    "I1": {
+     "remplacer": {
+      "source": "sources/os_0306ea97.jpg",
+      "boite": [
+       0,
+       0,
+       2368,
+       1760
+      ]
+     }
+    }
+   },
+   "geometrie": [
+    {
+     "id": "T1",
+     "type": "texte",
+     "boite": {
+      "x": 44,
+      "y": 224,
+      "l": 862,
+      "h": 62
+     },
+     "lignes": [
+      {
+       "x": 44,
+       "y": 224,
+       "l": 862,
+       "h": 62,
+       "base": 283
+      }
+     ],
+     "pas": 0,
+     "alignement": "gauche"
+    },
+    {
+     "id": "T2",
+     "type": "texte",
+     "boite": {
+      "x": 40,
+      "y": 366,
+      "l": 897,
+      "h": 82
+     },
+     "lignes": [
+      {
+       "x": 43,
+       "y": 366,
+       "l": 894,
+       "h": 41,
+       "base": 404
+      },
+      {
+       "x": 40,
+       "y": 414,
+       "l": 860,
+       "h": 34,
+       "base": 445
+      }
+     ],
+     "pas": 41,
+     "alignement": "gauche"
+    },
+    {
+     "id": "I1",
+     "type": "image",
+     "boite": {
+      "x": 441,
+      "y": 470,
+      "l": 558,
+      "h": 377
+     }
+    },
+    {
+     "id": "T3",
+     "type": "texte",
+     "boite": {
+      "x": 36,
+      "y": 539,
+      "l": 379,
+      "h": 233
+     },
+     "lignes": [
+      {
+       "x": 39,
+       "y": 539,
+       "l": 356,
+       "h": 39,
+       "base": 569
+      },
+      {
+       "x": 39,
+       "y": 587,
+       "l": 337,
+       "h": 40,
+       "base": 617
+      },
+      {
+       "x": 40,
+       "y": 635,
+       "l": 341,
+       "h": 32,
+       "base": 666
+      },
+      {
+       "x": 36,
+       "y": 684,
+       "l": 379,
+       "h": 40,
+       "base": 721
+      },
+      {
+       "x": 37,
+       "y": 740,
+       "l": 67,
+       "h": 32,
+       "base": 769
+      }
+     ],
+     "pas": 49,
+     "alignement": "gauche"
+    },
+    {
+     "id": "T4",
+     "type": "texte",
+     "boite": {
+      "x": 36,
+      "y": 884,
+      "l": 892,
+      "h": 88
+     },
+     "lignes": [
+      {
+       "x": 39,
+       "y": 884,
+       "l": 848,
+       "h": 39,
+       "base": 921
+      },
+      {
+       "x": 36,
+       "y": 931,
+       "l": 892,
+       "h": 41,
+       "base": 969
+      }
+     ],
+     "pas": 48,
+     "alignement": "gauche"
+    }
+   ]
+  },
+  "6": {
+   "textes": {
+    "T1": {
+     "en": [
+      "learn to touch type"
+     ],
+     "texte": "órákig [[egyetlen szünet nélkül]]"
+    },
+    "T2": {
+     "en": [
+      "you'll spend thousands of hours typing in your life,",
+      "and most people still look down at the keyboard"
+     ],
+     "texte": "4 óra az asztalnál felállás nélkül, mert „csak ezt még”, aztán ezt, aztán [[még ezt]]"
+    },
+    "T3": {
+     "en": [
+      "touch typing lets you",
+      "think and type at the",
+      "same time"
+     ],
+     "texte": "2022-es metaanalízis: a max. 10 perces szünetek [[csökkentik a fáradtságot]]"
+    },
+    "T4": {
+     "en": [
+      "instead of losing your",
+      "train of thought every",
+      "time you look for a key"
+     ],
+     "texte": "óránként állj fel 5 percre, és [[nézz ki az ablakon]]"
+    }
+   },
+   "images": {
+    "I1": {
+     "remplacer": {
+      "source": "sources/os_03374b2e.jpg",
+      "boite": [
+       0,
+       0,
+       1760,
+       2368
+      ]
+     }
+    }
+   }
+  }
+ }
+}

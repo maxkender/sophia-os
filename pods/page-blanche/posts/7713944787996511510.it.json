@@ -21,7 +21,17 @@
     }
    },
    "images": {
-    "I1": "garder"
+    "I1": {
+     "remplacer": {
+      "source": "sources/os_04ae1908.jpg",
+      "boite": [
+       0,
+       0,
+       832,
+       1248
+      ]
+     }
+    }
    }
   },
   "2": {
@@ -158,7 +168,7 @@
       "read for 20 minutes"
      ],
      "fr": "avant je [[doomscrollais]], maintenant quand je prends mon tel je fais [[5 min de leçon sur l'appli Sophia]]",
-     "texte": "prima facevo [[doomscroll]], ora quando prendo il telefono faccio [[una lezione di 5 min sull'app Sophia]]"
+     "texte": "prima facevo [[doomscroll]] e ora quando prendo il telefono faccio [[una lezione di 5 min sull'app Sophia]]"
     }
    },
    "zones": [
@@ -255,7 +265,17 @@
     }
    },
    "images": {
-    "I1": "garder"
+    "I1": {
+     "remplacer": {
+      "source": "sources/os_04b6c542.jpg",
+      "boite": [
+       0,
+       0,
+       1888,
+       2208
+      ]
+     }
+    }
    }
   },
   "7": {

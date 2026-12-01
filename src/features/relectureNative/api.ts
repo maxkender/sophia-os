@@ -7,6 +7,7 @@
  */
 import { invoke } from "@/features/moteur/api";
 import { supabase } from "@/lib/supabase/client";
+import { toutesLesLignes } from "@/lib/supabase/toutesLesLignes";
 
 import type { StatutRelecteur } from "./logique";
 
@@ -337,15 +338,18 @@ export interface ResumeAjoutExemples {
   ignorees: string[];
 }
 
-/** Toute la banque, toutes langues (quelques centaines de lignes au plus). */
+/** Toute la banque, toutes langues. */
 export async function listerExemplesNatifs(): Promise<ExempleNatif[]> {
-  const { data, error } = await supabase
-    .from("exemples_natifs")
-    .select("id, langue, source_url, handle, label_id, slides, vues, statut, erreur, pris_le, created_at, updated_at")
-    .order("created_at", { ascending: false })
-    .limit(2000);
-  if (error) throw error;
-  return (data ?? []) as ExempleNatif[];
+  // 30/11 : 1 590 exemples ; `.limit(2000)` s'arrêtait à 1 000 (la base plafonne chaque requête). Page par page.
+  const data = await toutesLesLignes((de, a) =>
+    supabase
+      .from("exemples_natifs")
+      .select("id, langue, source_url, handle, label_id, slides, vues, statut, erreur, pris_le, created_at, updated_at")
+      .order("created_at", { ascending: false })
+      .order("id")
+      .range(de, a),
+  );
+  return data as ExempleNatif[];
 }
 
 /** Les comptes collés, du plus récent au plus ancien. */

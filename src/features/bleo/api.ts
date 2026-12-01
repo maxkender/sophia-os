@@ -5,6 +5,7 @@
 // (`bleo_boite`, `bleo_jauge`) et `reglages.bleo`. Rien ici n'écrit.
 
 import { supabase } from "@/lib/supabase/client";
+import { toutesLesLignes } from "@/lib/supabase/toutesLesLignes";
 
 export const TAILLE_PAGE = 50;
 
@@ -434,13 +435,18 @@ export interface ValeurLangue {
 /** Les valeurs de la dernière nuit pour ces contenus, langue par langue (les couples à 0 ne sont plus candidats). */
 export async function listerValeursFamille(contenuIds: string[]): Promise<ValeurLangue[]> {
   if (contenuIds.length === 0) return [];
-  const { data, error } = await supabase
-    .from("bleo_valeurs")
-    .select("contenu_id, langue, forme, n_post, n_accroche, facteur_age, valeur, calcule_le")
-    .in("contenu_id", contenuIds)
-    .gt("valeur", 0);
-  if (error) throw error;
-  return ((data ?? []) as ValeurLangue[]).map((v) => ({
+  // 30/11 : page par page (une famille de 120 contenus a jusqu'à 3 240 valeurs : la grille était incomplète).
+  const data = await toutesLesLignes((de, a) =>
+    supabase
+      .from("bleo_valeurs")
+      .select("contenu_id, langue, forme, n_post, n_accroche, facteur_age, valeur, calcule_le")
+      .in("contenu_id", contenuIds)
+      .gt("valeur", 0)
+      .order("contenu_id")
+      .order("langue")
+      .range(de, a),
+  );
+  return (data as ValeurLangue[]).map((v) => ({
     ...v,
     forme: Number(v.forme),
     facteur_age: Number(v.facteur_age),

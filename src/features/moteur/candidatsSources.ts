@@ -1,4 +1,5 @@
 import { supabase } from "@/lib/supabase/client";
+import { toutesLesLignes } from "@/lib/supabase/toutesLesLignes";
 
 /**
  * Les propositions de sources (0684) : des comptes TikTok trouvés par l'agent
@@ -158,14 +159,18 @@ export function vuesCourtes(n: number | null): string {
 // --- Base -------------------------------------------------------------------
 
 export async function listerCandidatsSources(): Promise<CandidatSource[]> {
-  const { data, error } = await supabase
-    .from("sources_candidats")
-    .select(
-      "id, handle_tiktok, langue, sorte, label_id, concept, pourquoi, risques, score, chiffres, exemples, piste, statut, raison_refus, note",
-    )
-    .order("score", { ascending: false });
-  if (error) throw error;
-  return (data ?? []).map((l) => versCandidat(l as Record<string, unknown>));
+  // 30/11 : page par page (1 738 candidats : les moins bien notés manquaient).
+  const data = await toutesLesLignes((de, a) =>
+    supabase
+      .from("sources_candidats")
+      .select(
+        "id, handle_tiktok, langue, sorte, label_id, concept, pourquoi, risques, score, chiffres, exemples, piste, statut, raison_refus, note",
+      )
+      .order("score", { ascending: false })
+      .order("id")
+      .range(de, a),
+  );
+  return data.map((l) => versCandidat(l as Record<string, unknown>));
 }
 
 /** Crée la source, pose son label et la met dans la file des mises à jour. */

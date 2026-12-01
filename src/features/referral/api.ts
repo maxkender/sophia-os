@@ -1,4 +1,5 @@
 import { supabase } from "@/lib/supabase/client";
+import { parPaquets, toutesLesLignes } from "@/lib/supabase/toutesLesLignes";
 import {
   texteOuNull,
   validerReferral,
@@ -75,22 +76,30 @@ export async function creerReferral(payload: ReferralPayload): Promise<void> {
 
 /** Toutes les propositions, avec le profil du parrain (admin). */
 export async function listerReferralsAdmin(): Promise<CreatorReferralAdmin[]> {
-  const { data, error } = await supabase
-    .from("creator_referrals")
-    .select(COLONNES)
-    .order("created_at", { ascending: false });
-  if (error) throw error;
-  const rows = (data ?? []) as CreatorReferral[];
+  // 30/11 : page par page (460 propositions, 383 en 30 jours : bientôt plus de 1 000), et les parrains par
+  // paquets de 100 ids (taille d'URL).
+  const rows = (await toutesLesLignes((de, a) =>
+    supabase
+      .from("creator_referrals")
+      .select(COLONNES)
+      .order("created_at", { ascending: false })
+      .order("id")
+      .range(de, a),
+  )) as CreatorReferral[];
   const ids = [...new Set(rows.map((r) => r.referrer_id))];
   if (ids.length === 0) return [];
 
-  const { data: profils, error: errProfils } = await supabase
-    .from("profiles")
-    .select("id, prenom, nom, email")
-    .in("id", ids);
-  if (errProfils) throw errProfils;
+  const profils = (
+    await Promise.all(
+      parPaquets(ids, 100).map(async (paquet) => {
+        const { data, error } = await supabase.from("profiles").select("id, prenom, nom, email").in("id", paquet);
+        if (error) throw error;
+        return data ?? [];
+      }),
+    )
+  ).flat();
   const parId = new Map(
-    (profils ?? []).map((p) => [
+    profils.map((p) => [
       p.id as string,
       {
         prenom: (p.prenom as string | null) ?? null,

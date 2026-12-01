@@ -5,6 +5,7 @@
  * côté de `lirePrompt` / `ecrirePrompt` (moteur/api.ts) qui portent l'édition.
  */
 import { supabase } from "@/lib/supabase/client";
+import { toutesLesLignes } from "@/lib/supabase/toutesLesLignes";
 
 import type { RetourApplication } from "./retoursApplication";
 
@@ -31,10 +32,12 @@ export async function listerPromptsMeta(prefixe: string): Promise<PromptMeta[]> 
 
 /** Comptes posteurs actifs par langue (code en minuscules). */
 export async function compterComptesParLangue(): Promise<Record<string, number>> {
-  const { data, error } = await supabase.from("comptes").select("langue").eq("is_active", true);
-  if (error) throw error;
+  // 30/11 : page par page (1 108 comptes actifs : les comptes au-delà de 1 000 n'étaient pas comptés).
+  const data = await toutesLesLignes((de, a) =>
+    supabase.from("comptes").select("langue").eq("is_active", true).order("id").range(de, a),
+  );
   const n: Record<string, number> = {};
-  for (const c of (data ?? []) as Array<{ langue: string | null }>) {
+  for (const c of data as Array<{ langue: string | null }>) {
     const l = (c.langue ?? "").toLowerCase();
     if (l) n[l] = (n[l] ?? 0) + 1;
   }

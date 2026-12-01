@@ -5,8 +5,8 @@
 export const POD = "originaux_atala_wellness";
 /** Le compte modèle : @healthy_with_emma6 (en français), ses habitudes « wellness » en slides façon notes (UGC de CleanMenu). */
 export const COMPTES_SOURCE = ["healthy_with_emma6"] as const;
-/** L'appli servie : Atala (coach de course par IA), id du catalogue de l'OS. */
-export const APPLICATION = { slug: "atala", id: "00000000-0000-4000-8000-000000000004", nom: "Atala" } as const;
+/** L'appli servie : Calyra (compteur de calories par photo) depuis le 01/12 (Atala avant, en pause), id du catalogue de l'OS. */
+export const APPLICATION = { slug: "calyra", id: "00000000-0000-4000-8000-000000000006", nom: "Calyra" } as const;
 /**
  * Les langues livrées : anglais (19/11), puis fr, de, it, hu, ro et el (ordre d'Adrien du 24/11), lancement
  * du 19/11. Cette liste est déclarée à l'OS à chaque `npm run boite` (0654) et

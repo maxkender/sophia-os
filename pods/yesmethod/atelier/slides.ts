@@ -11,9 +11,10 @@
 //   effacé en repeignant en rose tout ce qui est entre le premier et le
 //   dernier pixel rose de chaque rangée (ses lettres sont dans ses
 //   pastilles) ; puis le nouveau texte est écrit au centre de sa forme, avec
-//   une pastille par ligne, au moins aussi large que la sienne sur les mêmes
-//   rangées et réparties sur toute sa hauteur (sa forme disparaît sous la
-//   nôtre ; elles débordent si la langue est plus longue) ;
+//   une pastille par ligne AJUSTÉE à son texte quand elles recouvrent toute
+//   sa forme (le style Canva), sinon dans un seul bloc arrondi qui contient
+//   sa forme et tout le texte (jamais une pastille trop large pour son texte
+//   ni un reste de la sienne : « le surlignage est mal maîtrisé », Adrien) ;
 // - `calyra` : un panneau blanc avec la vraie carte calories et macros de
 //   l'appli (libellés traduits, `carte`) et son logo avec son nom ;
 // - `efface` : une zone rendue à son fond : chaque rangée en dégradé de la
@@ -195,38 +196,45 @@ function ecrirePastilles(ctx: Ctx, z: Zone, texte: string, forme: Forme, ou: str
   // Sa forme rose : ses rangées pleines, du haut au bas.
   const pleines = forme.rangs.flatMap((r, j) => (r ? [j] : []));
   const haut = y + (pleines[0] ?? 0), bas = y + (pleines.at(-1) ?? h - 1) + 1;
-  // Le pas : le sien, ou plus grand si la langue a moins de lignes, pour couvrir toute sa forme.
-  const pas = Math.max(t * pasK, (bas - haut) / lignes.length);
-  const bloc = lignes.length * pas;
-  const cx = (() => {
-    const xs = forme.rangs.filter((r): r is [number, number] => !!r);
-    return xs.length ? (Math.min(...xs.map((r) => r[0])) + Math.max(...xs.map((r) => r[1]))) / 2 : x + l / 2;
-  })();
-  const y0 = (haut + bas) / 2 - bloc / 2;
+  const xs = forme.rangs.filter((r): r is [number, number] => !!r);
+  const cx = xs.length ? (Math.min(...xs.map((r) => r[0])) + Math.max(...xs.map((r) => r[1]))) / 2 : x + l / 2;
   const padX = t * 0.42;
-  const r = Math.min(t * 0.32, pas * 0.3);
-  ctx.fillStyle = `rgb(${forme.rose[0]},${forme.rose[1]},${forme.rose[2]})`;
-  for (const [i, s] of lignes.entries()) {
+  const rose = `rgb(${forme.rose[0]},${forme.rose[1]},${forme.rose[2]})`;
+  // 1. Ses pastilles, une par ligne, ajustées à leur texte (le style Canva), centrées sur sa forme.
+  const pas = t * pasK;
+  const y0 = (haut + bas) / 2 - (lignes.length * pas) / 2;
+  const boites = lignes.map((s, i) => {
     const w = ctx.measureText(s).width + 2 * padX;
-    let gauche = cx - w / 2, droite = cx + w / 2;
-    // Au moins aussi large que sa pastille sur ces rangées : sa forme disparaît sous la nôtre.
-    for (let yy = Math.floor(y0 + i * pas); yy < Math.ceil(y0 + (i + 1) * pas); yy++) {
-      const e = forme.rangs[yy - y];
-      if (e) {
-        gauche = Math.min(gauche, e[0] - 2);
-        droite = Math.max(droite, e[1] + 2);
-      }
+    return { x0: Math.max(4, cx - w / 2), x1: Math.min(L - 4, cx + w / 2), y0: y0 + i * pas, y1: y0 + (i + 1) * pas };
+  });
+  // 2. Elles couvrent sa forme ? Chaque rangée rose doit tomber dans une de nos pastilles, de bord à bord.
+  const couvre = forme.rangs.every((e, j) => {
+    if (!e) return true;
+    const yy = y + j + 0.5;
+    const b = boites.find((q) => yy >= q.y0 - 0.5 && yy <= q.y1 + 0.5);
+    return !!b && b.x0 <= e[0] + 1 && b.x1 >= e[1] - 1;
+  });
+  ctx.fillStyle = rose;
+  if (couvre) {
+    const r = Math.min(t * 0.32, pas * 0.3);
+    for (const q of boites) {
+      rectArrondi(ctx, q.x0, q.y0, q.x1 - q.x0, q.y1 - q.y0 + 1, r);
+      ctx.fill();
     }
-    gauche = Math.max(4, gauche);
-    droite = Math.min(L - 4, droite);
-    rectArrondi(ctx, gauche, y0 + i * pas, droite - gauche, pas + 1, r);
-    ctx.fill();
+    ctx.fillStyle = NOIR;
+    for (const [i, s] of lignes.entries()) ctx.fillText(s, cx - ctx.measureText(s).width / 2, y0 + i * pas + pas / 2 + t * 0.36);
+    return;
   }
+  // 3. Sinon, un seul bloc arrondi qui contient sa forme et tout notre texte : propre, sans reste de la sienne.
+  const bx0 = Math.max(4, Math.min(...boites.map((q) => q.x0), ...xs.map((e) => e[0] - 1)));
+  const bx1 = Math.min(L - 4, Math.max(...boites.map((q) => q.x1), ...xs.map((e) => e[1] + 1)));
+  const by0 = Math.min(boites[0].y0, haut - 1), by1 = Math.max(boites.at(-1)!.y1, bas + 1);
+  rectArrondi(ctx, bx0, by0, bx1 - bx0, by1 - by0, Math.min(t * 0.45, 34));
+  ctx.fill();
   ctx.fillStyle = NOIR;
-  for (const [i, s] of lignes.entries()) {
-    const w = ctx.measureText(s).width;
-    ctx.fillText(s, cx - w / 2, y0 + i * pas + pas / 2 + t * 0.36);
-  }
+  const yc = (by0 + by1) / 2 - (lignes.length * pas) / 2;
+  const mx = (bx0 + bx1) / 2;
+  for (const [i, s] of lignes.entries()) ctx.fillText(s, mx - ctx.measureText(s).width / 2, yc + i * pas + pas / 2 + t * 0.36);
 }
 
 // --- La case Calyra ---------------------------------------------------------------

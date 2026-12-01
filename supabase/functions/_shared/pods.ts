@@ -969,6 +969,15 @@ export interface SlideOriginale {
    */
   texte_sophia?: string | null;
   /**
+   * Label qui ne sert PAS Sophia (podz 42 et 52 en mode texte, Adrien 01/12) :
+   * UNE slide au plus, jamais la couverture, dont l'image est la slide de
+   * l'appli faite par le podz (un plat et la vraie capture de l'appli). Son
+   * texte de base reste SANS appli ; l'OS y écrit la pub de l'application du
+   * compte, dans chaque langue (position imposée du placement). Sans elle,
+   * l'OS choisit lui-même la slide à réécrire.
+   */
+  slide_app?: boolean | null;
+  /**
    * Slide TikTok d'inspiration (texte d'origine posé dessus), stockée dans
    * `medias/brut/` : le poster s'en sert de modèle pour placer le texte.
    */
@@ -1020,6 +1029,10 @@ export function verifierOriginal(
   if (!labelSophia && sophia.length) {
     erreurs.push(`${sophia.length} slide(s) Sophia : le label ne sert pas Sophia, l'OS place l'appli de chaque compte (aucune attendue)`);
   }
+  const apps = deck.filter((s) => s.slide_app === true);
+  if (labelSophia && apps.length) erreurs.push(`${apps.length} slide(s) d'appli : un label qui sert Sophia met sa version Sophia dans texte_sophia`);
+  if (!labelSophia && apps.length > 1) erreurs.push(`${apps.length} slides d'appli (une au plus)`);
+  if (apps.some((s) => Number(s.position) === 1)) erreurs.push("#1 : la slide d'appli ne peut pas être la couverture");
   for (const s of deck) {
     const t = String(s.texte_overlay ?? "").trim();
     const max = Number(s.position) === 1 ? LONGUEUR_MAX_ACCROCHE : LONGUEUR_MAX_SLIDE;

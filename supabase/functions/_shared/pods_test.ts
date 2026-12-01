@@ -233,6 +233,16 @@ Deno.test("verifierOriginal : un label sans Sophia (pod 12) n'a aucune slide d'a
   assertEquals(verifierOriginal(avec({ texte_overlay: "i make my flashcards on Quizlet" }), sansSophia), ["#4 : mention d'appli interdite"]);
   assertEquals(verifierOriginal(avec({ texte_overlay: "Penman... best app out there" }), sansSophia), ["#4 : mention d'appli interdite"]);
   assertEquals(verifierOriginal(base.slice(0, 3), sansSophia), ["3 slides (4 à 10 attendues)"]);
+  // Mode texte (podz 42 et 52) : UNE slide d'appli marquée, jamais la couverture.
+  const slot = (p: number) => base.map((s) => (s.position === p ? { ...s, slide_app: true } : s));
+  assertEquals(verifierOriginal(slot(6), sansSophia), []);
+  assertEquals(verifierOriginal(slot(1), sansSophia), ["#1 : la slide d'appli ne peut pas être la couverture"]);
+  assertEquals(verifierOriginal(slot(6).map((s) => (s.position === 5 ? { ...s, slide_app: true } : s)), sansSophia), ["2 slides d'appli (une au plus)"]);
+  assertEquals(verifierOriginal(avecSophia.map((s) => (s.position === 3 ? { ...s, slide_app: true } : s))), [
+    "1 slide(s) d'appli : un label qui sert Sophia met sa version Sophia dans texte_sophia",
+  ]);
+  // Son texte de base reste sans appli : l'OS y écrit la pub.
+  assertEquals(verifierOriginal(slot(6).map((s) => (s.position === 6 ? { ...s, texte_overlay: "i use the calyra app" } : s)), sansSophia), ["#6 : mention d'appli interdite"]);
 });
 
 Deno.test("PODS_AVEC_PREUVE : pods 4, 5, 7, 8, 9 et 12 seulement", () => {

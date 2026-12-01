@@ -29,9 +29,10 @@ const ENCRE = "#000000";
 // a un bord noir hors de son carré arrondi, rogné au rendu (`rogne`, la part
 // coupée de chaque côté).
 export const APPLIS = {
-  calyra: { logo: "assets/calyra/logo.png", rogne: 0.03 },
+  // Adrien, 01/12 : pas de logo sur la slide Calyra (l'appli est citée dans le texte).
+  calyra: { logo: null, rogne: 0.03 },
   artura: { logo: "assets/artura/icone.png", rogne: 0 },
-} as const;
+} as const satisfies Record<string, { logo: string | null; rogne: number }>;
 export type SlugAppli = keyof typeof APPLIS;
 
 export type TypeSlide = "couverture" | "loisir" | SlugAppli;
@@ -207,7 +208,8 @@ async function loisir(ctx: Ctx, s: Slide, c: TexteLoisir) {
   const hPhoto = LOISIR.photo.l / RATIOS[s.format ?? "paysage"];
   remplir(ctx, await image(s.photo), LOISIR.photo.x, yPhoto, LOISIR.photo.l, hPhoto, s.cadrage);
   const appli = appliDeSlide(s);
-  if (appli) {
+  const fichierLogo = appli ? APPLIS[appli].logo : null;
+  if (appli && fichierLogo) {
     const { cote, marge } = LOISIR.logo;
     const xl = LOISIR.photo.x + LOISIR.photo.l - cote - marge;
     const yl = yPhoto + hPhoto - cote - marge;
@@ -222,7 +224,7 @@ async function loisir(ctx: Ctx, s: Slide, c: TexteLoisir) {
     ctx.save();
     rectArrondi(ctx, xl, yl, cote, cote, cote * 0.2237);
     ctx.clip();
-    const logo = await image(APPLIS[appli].logo);
+    const logo = await image(fichierLogo);
     const r = APPLIS[appli].rogne * logo.width;
     ctx.drawImage(logo, r, r, logo.width - 2 * r, logo.height - 2 * r, xl, yl, cote, cote);
     ctx.restore();

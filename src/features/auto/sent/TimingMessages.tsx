@@ -3,6 +3,7 @@ import { useTranslation } from "react-i18next";
 
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
 import { Input } from "@/components/ui/input";
+import { Chargement, ErreurChargement } from "@/components/ui/etats";
 import { useAuth } from "@/features/auth/AuthContext";
 import { KILL_H_MIN } from "@/features/nudges/api";
 import { lireReglagesBruts } from "@/features/reglagesOs/api";
@@ -44,8 +45,8 @@ export function TimingMessages() {
   React.useEffect(() => {
     if (lu.data) setB(lireTiming(lu.data));
   }, [lu.data]);
-  if (lu.error) return <p className="text-sm text-destructive">{(lu.error as Error).message}</p>;
-  if (!b) return <p className="text-sm text-muted-foreground">{t("common.loading")}</p>;
+  if (lu.error) return <ErreurChargement erreur={lu.error} />;
+  if (!b) return <Chargement />;
   const erreurs = erreursTiming(b);
   const champ = (k: Champ) => {
     const libelle = t(`autoOnglets.timing.champs.${k}`);

@@ -2,11 +2,16 @@ import { useMutation, useQueryClient } from "@tanstack/react-query";
 import { useTranslation } from "react-i18next";
 
 import { Button } from "@/components/ui/button";
+import { ErreurChargement } from "@/components/ui/etats";
+import { localeDate } from "@/locales/localeDate";
 
 import { demanderHandle, type EtatHandle, utiliserHandle } from "./handlesEtat";
 
+// 30/11 (nettoyage /admin/auto, étape 3) : tableau dense ; les petites lignes sous un compte
+// restent en text-[11px] (text-xs les ferait passer à la ligne). Ailleurs, text-xs.
+
 const P = "autoOnglets.decisions.liste.handle";
-const jour = (iso: string) => new Intl.DateTimeFormat("en-GB", { day: "numeric", month: "short", timeZone: "Europe/Paris" }).format(new Date(iso));
+const jour = (iso: string) => new Intl.DateTimeFormat(localeDate(), { day: "numeric", month: "short", timeZone: "Europe/Paris" }).format(new Date(iso));
 
 /**
  * Sous le compte (jeudi et samedi) : le @ corrigé depuis les liens, le @ d'un
@@ -49,7 +54,7 @@ export function LigneHandle({ compteId, e, admin }: { compteId: string; e?: Etat
           {t(`${P}.demander`)}
         </Button>
       )}
-      {(utiliser.error || demander.error) && <p className="text-destructive">{((utiliser.error ?? demander.error) as Error).message}</p>}
+      <ErreurChargement erreur={utiliser.error ?? demander.error} />
     </div>
   );
 }

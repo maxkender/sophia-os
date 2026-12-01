@@ -1,0 +1,54 @@
+{
+  "source_id": "bsg-o396",
+  "type_bleo": "full_test",
+  "titre": "les choses à savoir sur jane austen avant de la lire #janeausten #livres #pourtoi",
+  "musique_titre": "effycore",
+  "musique_url": "https://www.tiktok.com/music/effycore-7668805365308114961",
+  "inspirations": [],
+  "notes": "full test. Accroche jamais faite chez nous, sans thème gagnant connu du label. cta B. Fait vérifié le 8/11 sur https://en.wikipedia.org/wiki/Sense_and_Sensibility : publié anonymement, « By A Lady ». Romans connus (Orgueil et préjugés, Emma, Persuasion). Routine du 1/12 sur BLEO (par_jour 18 ; angle de placement du label lu avec node ../angle.mjs et appliqué à la slide Sophia ; toute la banque d'images, slide Sophia jamais sur une personne reconnaissable ni sur une appli concurrente ; son en rotation ; validation automatique à 1 h, donc aperçus relus avant dépôt). Jauge : 5 full tests et 13 déclinaisons ; seules les lignes 1 et 2 de la boîte se déclinent (une par thème et par jour), donc 2 déclinaisons et 16 full tests. Lignes sautées : 3, 11, 14 à 16 (« backed by science »), 4 et 6 (accroches de plus de 120 caractères), 5 (accroche exigée bancale), 7 (« tinas ai »), 8 (« neurosciences »), 9 (« je notes »), 10 (« ge things »), 12 (« enterimarnt »), 13 (« other then »).",
+  "slides": [
+    {
+      "position": 1,
+      "media_id": "c035b4fa",
+      "texte_overlay": "les choses à savoir sur jane austen\navant de la lire",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    },
+    {
+      "position": 2,
+      "media_id": "43103ba5",
+      "texte_overlay": "1. ses romans sont drôles\n\nl'ironie est partout.\non rit beaucoup.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    },
+    {
+      "position": 3,
+      "media_id": "c588abd5",
+      "texte_overlay": "2. elle parle d'argent\n\nl'amour, oui.\nmais aussi les héritages et les dots.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    },
+    {
+      "position": 4,
+      "media_id": "702c5ed4",
+      "texte_overlay": "3. elle publiait sans son nom\n\nce matin, j'ai appris que son premier roman a été publié signé « by a lady ».\nje l'ai lue autrement.",
+      "texte_sophia": "3. elle publiait sans son nom\n\nce matin, l'appli Sophia m'a appris que son premier roman a été publié signé « by a lady ».\nje l'ai lue autrement.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    },
+    {
+      "position": 5,
+      "media_id": "1cbe5ae2",
+      "texte_overlay": "4. commencer par orgueil et préjugés\n\npuis emma,\npuis persuasion.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    },
+    {
+      "position": 6,
+      "media_id": "a4b79f84",
+      "texte_overlay": "5. les adaptations après\n\nle livre d'abord.\nles films, ensuite.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    },
+    {
+      "position": 7,
+      "media_id": "9df43f77",
+      "texte_overlay": "tu as lu lequel ?",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    }
+  ]
+}

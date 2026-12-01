@@ -5,6 +5,7 @@ import { useTranslation } from "react-i18next";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
 import { Input } from "@/components/ui/input";
+import { ErreurChargement } from "@/components/ui/etats";
 
 import { enregistrerSeuilsConfiance, lireSeuilsConfiance } from "./statutCompte";
 
@@ -35,7 +36,7 @@ export function CarteSeuilsConfiance() {
   return (
     <Card data-testid="carte-seuils-confiance">
       <CardHeader>
-        <CardTitle className="text-base">{t(`${P}.titre`)}</CardTitle>
+        <CardTitle>{t(`${P}.titre`)}</CardTitle>
         <CardDescription>{t(`${P}.aide`)}</CardDescription>
       </CardHeader>
       <CardContent className="flex flex-wrap items-end gap-4 text-sm">
@@ -50,8 +51,8 @@ export function CarteSeuilsConfiance() {
         <Button size="sm" disabled={!valide || !change || enregistrer.isPending} onClick={() => enregistrer.mutate()}>
           {t("common.save")}
         </Button>
-        {enregistrer.error && <p className="text-xs text-destructive">{(enregistrer.error as Error).message}</p>}
-        {lu.error && <p className="text-xs text-destructive">{(lu.error as Error).message}</p>}
+        <ErreurChargement erreur={enregistrer.error} />
+        <ErreurChargement erreur={lu.error} />
       </CardContent>
     </Card>
   );

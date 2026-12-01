@@ -7,7 +7,7 @@ import { Badge } from "@/components/ui/badge";
 import { Replie } from "@/components/ui/replie";
 import { Segments } from "@/components/ui/segments";
 import { listerLabels } from "@/features/moteur/api";
-import { listerAnglesPlacement } from "@/features/moteur/apiAngles";
+import { listerAnglesPlacement, listerLabelsSlidesFinies } from "@/features/moteur/apiAngles";
 import { listerLiensLabels } from "@/features/moteur/apiMultiApp";
 import { FiltreApplication } from "@/features/moteur/FiltreApplication";
 import { useApplication } from "@/features/moteur/ApplicationContext";
@@ -35,6 +35,8 @@ export function SectionPlacement() {
   const sophia = estSlugSophia(slug);
   const [filtre, setFiltre] = React.useState<Filtre>("tous");
   const angles = useQuery({ queryKey: ["angles-placement"], queryFn: listerAnglesPlacement });
+  // 30/11 : sur un label livré par un podz en slides finies, les angles restent « à blanc ». Lecture tolérante.
+  const slidesFinies = useQuery({ queryKey: ["labels-slides-finies"], queryFn: listerLabelsSlidesFinies });
   const liens = useQuery({ queryKey: ["label-applications"], queryFn: listerLiensLabels });
   const labels = useQuery({ queryKey: ["labels"], queryFn: () => listerLabels() });
   const groupes = React.useMemo(
@@ -124,7 +126,7 @@ export function SectionPlacement() {
         {pret &&
           applicationId &&
           visibles.map((g) => (
-            <CarteAnglesLabel key={`${applicationId}:${g.labelId}`} groupe={g} applicationId={applicationId} nomApplication={nom} />
+            <CarteAnglesLabel key={`${applicationId}:${g.labelId}`} groupe={g} applicationId={applicationId} nomApplication={nom} aBlanc={(slidesFinies.data ?? []).includes(g.labelId)} />
           ))}
       </div>
     </div>

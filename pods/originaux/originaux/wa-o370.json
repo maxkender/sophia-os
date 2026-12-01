@@ -1,0 +1,50 @@
+{
+ "source_id": "wa-o370",
+ "type_bleo": "full_test",
+ "titre": "signs you're spending too much time on your screen #screentime #dopamine #mentalhealth #digitaldetox #signs",
+ "musique_titre": "Take Me (To The Moon)",
+ "musique_url": "https://www.tiktok.com/music/take-me-to-the-moon-7644041584786426654",
+ "inspirations": [
+  "6c7b2cb7-2b3a-4b87-a05c-3d0b173c20b2"
+ ],
+ "notes": "Inspiré d'un contenu du label weird_alpha qui a marché chez nous (@katsreset, 6c7b2cb7). full test BLEO : accroche jamais faite (format « signs you're spending too much time on X »). cta B. Slide Sophia en position 5.",
+ "slides": [
+  {
+   "position": 1,
+   "media_id": "50a03d79-0b4f-4b17-8f05-6384c6e4238c",
+   "texte_overlay": "signs you're spending too\nmuch time on your screen",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7666942115481390349/1.jpg"
+  },
+  {
+   "position": 2,
+   "media_id": "0e3d1c7e-026b-4eb4-ad20-241be430e75a",
+   "texte_overlay": "you can't sit still\n\nwaiting in a queue for two minutes without your phone feels unbearable. that restlessness is your brain asking for constant stimulation it has learned to expect.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7666942115481390349/2.jpg"
+  },
+  {
+   "position": 3,
+   "media_id": "30082ffd-9110-4135-a008-5acf4930d82e",
+   "texte_overlay": "books feel impossible\n\nyou read the same paragraph three times and your mind drifts away. short videos slowly train your attention to give up after just a few seconds of effort.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7666942115481390349/3.jpg"
+  },
+  {
+   "position": 4,
+   "media_id": "857a0686-48b8-4ebd-8c07-6029db5b2c5a",
+   "texte_overlay": "you reach for it without thinking\n\nyou unlock your phone and forget why you picked it up. reaching for it on autopilot is one of the clearest signs the habit is quietly running you, not the other way round.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7666942115481390349/4.jpg"
+  },
+  {
+   "position": 5,
+   "media_id": "f28d77de-0fd8-4b05-abee-a5fcf039c5af",
+   "texte_overlay": "your mind feels foggy\n\nyour brain feels tired but you haven't done anything difficult. swapping some scrolling for real learning helps clear it. a mind that gets something real to chew on stops feeling so tired.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7666942115481390349/5.jpg",
+   "texte_sophia": "your mind feels foggy\n\nmy mind felt foggy all the time. the Sophia app turns learning into one short lesson a day, a myth or a planet, and swapping some scrolling for it made my head feel clear again."
+  },
+  {
+   "position": 6,
+   "media_id": "27e5b981-c658-41b5-b045-6307fa0ee8f2",
+   "texte_overlay": "sleep doesn't refresh you\n\nyou scroll in bed, then wake up tired. screens right before sleep delay your body clock, so even a full night can leave you feeling heavy, foggy and slow.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7666942115481390349/6.jpg"
+  }
+ ]
+}

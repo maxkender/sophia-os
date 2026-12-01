@@ -7,6 +7,7 @@ import { useQuery } from "@tanstack/react-query";
 import { supabase } from "@/lib/supabase/client";
 
 import { BadgePlateforme } from "./BadgePlateforme";
+import { ErreurChargement } from "@/components/ui/etats";
 
 interface Chiffres {
   ruul: number;
@@ -30,7 +31,7 @@ async function lire(): Promise<{ c: Chiffres; inc: Incoherence[] }> {
 
 export function PlateformesPosteurs() {
   const q = useQuery({ queryKey: ["plateformes-posteurs"], queryFn: lire });
-  if (q.error) return <p className="text-sm text-destructive">{(q.error as Error).message}</p>;
+  if (q.error) return <ErreurChargement erreur={q.error} />;
   if (!q.data) return null;
   const { c, inc } = q.data;
   const groupes = [...new Set(inc.map((i) => i.libelle))];

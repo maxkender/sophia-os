@@ -1,0 +1,24 @@
+{
+  "name": "pod-maya",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Podz 39 — originaux au format de @maya.muscu (programmes « Tes fessiers ne grossiront pas tant que… » : les muscles puis une grille de 4 exercices par muscle ; listes « taille fine » #1 #2 #3), pour Calyra, au palier 1 (7 langues) : illustrations et rendus d'exercices générés, couvertures sans visage ; sa slide « calories & protéines » porte la carte de l'appli Calyra (libellés traduits) et son logo.",
+  "dependencies": {
+    "@napi-rs/canvas": "^0.1.65"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.4",
+    "typescript": "^7.0.2"
+  },
+  "scripts": {
+    "typecheck": "tsc -p .",
+    "veille": "NODE_USE_ENV_PROXY=1 node atelier/cli-veille.ts",
+    "rendu": "NODE_USE_ENV_PROXY=1 node atelier/cli-rendu.ts",
+    "apercu": "NODE_USE_ENV_PROXY=1 node atelier/cli-rendu.ts",
+    "livrer": "NODE_USE_ENV_PROXY=1 node atelier/cli-livrer.ts",
+    "etat": "NODE_USE_ENV_PROXY=1 node atelier/cli-etat.ts",
+    "boite": "NODE_USE_ENV_PROXY=1 node atelier/cli-boite.ts",
+    "image": "NODE_USE_ENV_PROXY=1 node atelier/cli-image.ts"
+  }
+}

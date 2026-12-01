@@ -6,6 +6,9 @@ import { LogoApplication } from "@/components/brand/LogoApplication";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardDescription, CardHeader, CardTitle, EmptyState } from "@/components/ui/card";
 import { StatGroup, StatTile } from "@/components/ui/stat";
+import { Chargement } from "@/components/ui/etats";
+import { Table, TBody, TCell, TH, THead, TRow } from "@/components/ui/tableau";
+import { Badge } from "@/components/ui/badge";
 import type { ActionCkd, ControleCkd, PersonneCkd, PropositionCkd, TypeControle } from "@/features/ckd/api";
 import { boutonDeLaDecision } from "@/features/ckd/logique";
 import { aujourdhuiParis } from "@/features/moteur/cohortes";
@@ -32,8 +35,6 @@ import {
   retardsDuJour,
 } from "./logique";
 
-const TH = "pb-2 pr-3 text-left text-[11px] font-medium uppercase tracking-wide text-muted-foreground last:pr-0";
-const TD = "py-2 pr-3 align-middle last:pr-0";
 
 /** La pastille de chaque action, comme dans le suivi global. */
 const POINT_ACTION: Record<ActionCkd, string> = {
@@ -47,7 +48,7 @@ const POINT_ACTION: Record<ActionCkd, string> = {
 const CASE: Record<EtatPost, string> = {
   bon: "border-success/35 bg-success/12 text-success-foreground",
   normal: "border-border bg-muted text-foreground/80",
-  mort: "border-orange-300 bg-orange-100 text-orange-800 dark:border-orange-500/40 dark:bg-orange-500/15 dark:text-orange-200",
+  mort: "border-warning/40 bg-warning/15 text-warning-foreground",
   attente: "border-dashed border-foreground/30 text-muted-foreground",
   manque: "border-destructive/35 bg-destructive/10 text-destructive-foreground",
   pas_encore: "border-dashed border-warning bg-warning/8 text-warning-foreground",
@@ -57,7 +58,8 @@ const CASE: Record<EtatPost, string> = {
 const COULEUR_ETAT: Record<EtatPost, string> = {
   bon: "var(--success)",
   normal: "color-mix(in srgb, var(--muted-foreground) 45%, transparent)",
-  mort: "var(--color-orange-500)",
+  // Entre « à surveiller » et « manque » : un orange fait des couleurs du thème.
+  mort: "color-mix(in srgb, var(--warning) 60%, var(--destructive))",
   attente: "color-mix(in srgb, var(--muted-foreground) 20%, transparent)",
   manque: "var(--destructive)",
   pas_encore: "var(--warning)",
@@ -109,7 +111,7 @@ export function OngletPoste({
   const ids = React.useMemo(() => new Set(comptes.map((c) => c.compte_id)), [comptes]);
   const s = libelleCohorte(lundi);
 
-  if (chargement) return <p className="text-sm text-muted-foreground">{t("common.loading")}</p>;
+  if (chargement) return <Chargement />;
   if (comptes.length === 0) return <EmptyState title={t("ckd.cohorte.poste.aucun", { s })} />;
 
   const bilan = bilanSemaine(comptes, lundi, aujourdhui);
@@ -135,7 +137,7 @@ export function OngletPoste({
     <div className="space-y-5" data-testid="onglet-poste">
       <div className="flex flex-wrap items-end justify-between gap-3">
         <div className="min-w-0">
-          <h2 className="text-lg font-semibold">{t("ckd.cohorte.poste.titre", { s })}</h2>
+          <h2 className="text-base font-semibold">{t("ckd.cohorte.poste.titre", { s })}</h2>
           <p className="text-sm text-muted-foreground">{t("ckd.cohorte.poste.aide")}</p>
         </div>
         <div role="group" aria-label={t("ckd.cohorte.poste.joursAria")} className="flex flex-wrap gap-1.5">
@@ -157,10 +159,10 @@ export function OngletPoste({
                   {date(j, { weekday: "short", day: "numeric" })}
                   {j < aujourdhui && <Check className={cn("size-3", i === jour ? "text-background" : "text-success")} aria-hidden />}
                   {j === aujourdhui && (
-                    <span className="rounded-full bg-destructive px-1.5 text-[10px] font-bold text-white">{t("ckd.cohorte.frise.auj")}</span>
+                    <Badge size="sm" variant="destructive" className="rounded-full font-bold">{t("ckd.cohorte.frise.auj")}</Badge>
                   )}
                 </span>
-                <span className={cn("text-[11px]", i === jour ? "text-background/75" : "text-muted-foreground")}>
+                <span className={cn("text-xs", i === jour ? "text-background/75" : "text-muted-foreground")}>
                   {t(`ckd.cohorte.jalonsCourts.${cle}`)}
                 </span>
               </button>
@@ -201,7 +203,7 @@ export function OngletPoste({
       <div className="grid grid-cols-1 gap-4 lg:grid-cols-2">
         <Card>
           <CardHeader>
-            <CardTitle className="text-base">{t("ckd.cohorte.poste.parJour")}</CardTitle>
+            <CardTitle>{t("ckd.cohorte.poste.parJour")}</CardTitle>
             <CardDescription>{t("ckd.cohorte.poste.parJourAide")}</CardDescription>
           </CardHeader>
           <CardContent>
@@ -233,7 +235,7 @@ export function OngletPoste({
 
         <Card>
           <CardHeader>
-            <CardTitle className="text-base">{t("ckd.cohorte.poste.repartition", { n: totalSemaine })}</CardTitle>
+            <CardTitle>{t("ckd.cohorte.poste.repartition", { n: totalSemaine })}</CardTitle>
             <CardDescription>{t("ckd.cohorte.poste.repartitionAide")}</CardDescription>
           </CardHeader>
           <CardContent className="space-y-3">
@@ -322,7 +324,7 @@ export function OngletPoste({
 
       <Card>
         <CardHeader>
-          <CardTitle className="text-base">{t("ckd.cohorte.poste.tableau")}</CardTitle>
+          <CardTitle>{t("ckd.cohorte.poste.tableau")}</CardTitle>
           <CardDescription>{t("ckd.cohorte.poste.tableauAide")}</CardDescription>
         </CardHeader>
         <CardContent className="space-y-3">
@@ -337,30 +339,30 @@ export function OngletPoste({
             </div>
           </div>
           <div className="overflow-x-auto">
-            <table className="w-full min-w-[960px] border-collapse text-sm">
-              <thead>
-                <tr className="border-b">
-                  <th className={TH}>{t("ckd.cohorte.colonnes.compte")}</th>
+            <Table className="min-w-[960px]">
+              <THead>
+                <TRow>
+                  <TH>{t("ckd.cohorte.colonnes.compte")}</TH>
                   {jours.slice(0, 5).map((j) => (
-                    <th key={j} className={cn(TH, "text-center", j === jourSel && "text-foreground")}>
+                    <TH key={j} className={cn("text-center", j === jourSel && "text-foreground")}>
                       {date(j, { weekday: "short", day: "numeric" })}
-                    </th>
+                    </TH>
                   ))}
-                  <th className={cn(TH, "text-right")}>{t("ckd.cohorte.colonnes.publies")}</th>
-                  <th className={cn(TH, "text-right")}>{t("ckd.cohorte.colonnes.mediane")}</th>
-                  <th className={TH}>{t("ckd.cohorte.colonnes.signal")}</th>
-                </tr>
-              </thead>
-              <tbody>
+                  <TH className={cn("text-right")}>{t("ckd.cohorte.colonnes.publies")}</TH>
+                  <TH className={cn("text-right")}>{t("ckd.cohorte.colonnes.mediane")}</TH>
+                  <TH>{t("ckd.cohorte.colonnes.signal")}</TH>
+                </TRow>
+              </THead>
+              <TBody>
                 {visibles.map(({ compte: c, bilan: b, props: pr }) => {
                   const hm = c.hm_id ? personnes.get(c.hm_id) : undefined;
                   return (
-                    <tr key={c.compte_id} className="border-b border-border/40" data-testid={`ligne-poste-${c.handle}`}>
-                      <td className={TD}>
+                    <TRow key={c.compte_id} data-testid={`ligne-poste-${c.handle}`}>
+                      <TCell>
                         <CelluleCompte compte={c} poster={personnes.get(c.poster_id)} hm={hm} />
-                      </td>
+                      </TCell>
                       {jours.slice(0, 5).map((j) => (
-                        <td key={j} className={cn(TD, "text-center", j === jourSel && "bg-info/6")}>
+                        <TCell key={j} className={cn("text-center", j === jourSel && "bg-info/6")}>
                           <span className="inline-flex gap-1">
                             {c.posts
                               .filter((p) => p.jour === j)
@@ -379,20 +381,20 @@ export function OngletPoste({
                                 );
                               })}
                           </span>
-                        </td>
+                        </TCell>
                       ))}
-                      <td className={cn(TD, "text-right font-medium tabular-nums", b.manques > 0 && "text-warning-foreground")}>
+                      <TCell className={cn("text-right font-medium tabular-nums", b.manques> 0 && "text-warning-foreground")}>
                         {b.publies}/{b.prevus}
-                      </td>
-                      <td className={cn(TD, "text-right tabular-nums")}>{b.mediane !== null ? nombre(b.mediane) : "—"}</td>
-                      <td className={TD}>
+                      </TCell>
+                      <TCell className={cn("text-right tabular-nums")}>{b.mediane !== null ? nombre(b.mediane) : "—"}</TCell>
+                      <TCell>
                         <Signal props={pr} />
-                      </td>
-                    </tr>
+                      </TCell>
+                    </TRow>
                   );
                 })}
-              </tbody>
-            </table>
+              </TBody>
+            </Table>
             {visibles.length === 0 && <p className="py-4 text-sm text-muted-foreground">{t("ckd.cohorte.videFiltre")}</p>}
           </div>
         </CardContent>
@@ -551,7 +553,9 @@ function PosteurEtHm({
 
 function CasePost({ etat, texte, titre, url }: { etat: EtatPost; texte: string | null; titre: string; url: string | null }) {
   const classe = cn(
+    // Case de 24 px dans un tableau dense : text-[11px] voulu.
     "inline-flex h-6 w-11 items-center justify-center rounded-md border text-[11px] font-semibold tabular-nums",
+
     CASE[etat],
   );
   const contenu = texte ?? <IconeEtat etat={etat} nue />;

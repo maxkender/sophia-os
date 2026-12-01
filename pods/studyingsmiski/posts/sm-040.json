@@ -1,0 +1,432 @@
+{
+ "id": "sm-040",
+ "type_bleo": "full_test",
+ "musique": {
+  "titre": "Cute Circus",
+  "url": "https://www.tiktok.com/music/cute-circus-7015613917703440386"
+ },
+ "notes": "Full test du 01/12 (pods/ROUTINE.md §5.4) : accroche jamais faite chez nous, au format de ses listes d'applis (cartes en timbre, son ciel, stickers, bulle) : « apps for the last week before winter break ». Sophia en 3e carte (cta A), ni première ni dernière. Angle de placement du label (révisions) appliqué à la bulle : le moment cosy où elle lit un truc hors programme ; la phrase de la carte reste celle de l'AGENT.md. Autres applis douces, lues sur leur fiche App Store : Todoist (liste de tâches), Goodnotes (notes manuscrites), Tide (minuteur de concentration et sons de nature). Toutes sur l'App Store des 10 pays et sur Android (lookup iTunes du 20 et du 21/11). Musique : la sienne de son post à 210 k.",
+ "titre": {
+  "en": "apps for the last week before winter break",
+  "fr": "les applis de ma dernière semaine avant les vacances d'hiver",
+  "es": "apps para la última semana antes de las vacaciones de invierno",
+  "es-419": "apps para la última semana antes de las vacaciones de invierno",
+  "it": "app per l'ultima settimana prima delle vacanze invernali",
+  "tr": "tatilden önceki son hafta için uygulamalar",
+  "pt-BR": "apps pra última semana antes das férias de inverno",
+  "de": "apps für die letzte woche vor den winterferien",
+  "sl": "aplikacije za zadnji teden pred zimskimi počitnicami",
+  "hu": "appok a téli szünet előtti utolsó hétre"
+ },
+ "legendes": {
+  "en": "one more week, then cocoa and blankets ❄️📚 #studytok #studytips #academicweapon #studentlife #college",
+  "fr": "encore une semaine, puis chocolat chaud et plaid ❄️📚 #studytok #etudiante #conseilsetudes #fac #academicweapon",
+  "es": "una semana más y luego chocolate y mantita ❄️📚 #studytok #estudiar #universidad #consejosdeestudio #academicweapon",
+  "es-419": "una semana más y luego chocolate y cobijita ❄️📚 #studytok #estudiar #universidad #tipsdeestudio #academicweapon",
+  "it": "ancora una settimana, poi cioccolata e coperta ❄️📚 #studytok #studiare #università #consiglistudio #academicweapon",
+  "tr": "bir hafta daha, sonra sıcak çikolata ve battaniye ❄️📚 #studytok #derscalis #üniversite #öğrenci #academicweapon",
+  "pt-BR": "mais uma semana, depois chocolate quente e cobertor ❄️📚 #studytok #estudos #faculdade #dicasdeestudo #academicweapon",
+  "de": "noch eine woche, dann kakao und kuscheldecke ❄️📚 #studytok #lernen #studium #lerntipps #academicweapon",
+  "sl": "še en teden, potem pa kakav in odeja ❄️📚 #studytok #učenje #študij #faks #academicweapon",
+  "hu": "még egy hét, aztán kakaó és pléd ❄️📚 #studytok #tanulás #egyetem #tanulásitippek #academicweapon"
+ },
+ "slides": [
+  {
+   "type": "couverture",
+   "fond": "images/fonds/ciel.jpg",
+   "titre_largeur": 480,
+   "elements": [
+    {
+     "type": "sticker",
+     "image": "images/stickers/fiches.png",
+     "x": 30,
+     "y": 140,
+     "l": 240,
+     "rotation": -8
+    },
+    {
+     "type": "sticker",
+     "image": "images/stickers/matcha.png",
+     "x": 830,
+     "y": 130,
+     "l": 180,
+     "rotation": 10
+    },
+    {
+     "type": "sticker",
+     "image": "images/stickers/grenouille-casque.png",
+     "x": 30,
+     "y": 730,
+     "l": 260,
+     "rotation": -6
+    },
+    {
+     "type": "sticker",
+     "image": "images/stickers/chat.png",
+     "x": 800,
+     "y": 720,
+     "l": 230,
+     "rotation": 6
+    }
+   ],
+   "en": {
+    "titre": "apps for the\nlast week\nbefore break",
+    "sous": "almost\nthere, bestie"
+   },
+   "fr": {
+    "titre": "les applis de\nma dernière\nsemaine",
+    "sous": "on y est\npresque"
+   },
+   "es": {
+    "titre": "apps para la\núltima semana\nantes de\nvacaciones",
+    "sous": "ya casi\nllegamos"
+   },
+   "es-419": {
+    "titre": "apps para la\núltima semana\nantes de\nvacaciones",
+    "sous": "ya casi\nllegamos"
+   },
+   "it": {
+    "titre": "app per\nl'ultima\nsettimana",
+    "sous": "ci siamo\nquasi"
+   },
+   "tr": {
+    "titre": "tatilden\nönceki son\nhafta",
+    "sous": "az kaldı\nkızlar"
+   },
+   "pt-BR": {
+    "titre": "apps pra\núltima semana\nantes das\nférias",
+    "sous": "falta\npouco"
+   },
+   "de": {
+    "titre": "apps für die\nletzte woche\nvor den ferien",
+    "sous": "fast\ngeschafft"
+   },
+   "sl": {
+    "titre": "aplikacije za\nzadnji teden\npred počitnicami",
+    "sous": "skoraj\nsmo tam"
+   },
+   "hu": {
+    "titre": "appok a\nszünet előtti\nutolsó hétre",
+    "sous": "mindjárt\nott vagyunk"
+   }
+  },
+  {
+   "type": "appli",
+   "fond": "images/fonds/ciel.jpg",
+   "icone": "images/applis/todoist/icone.jpg",
+   "max_lignes": 6,
+   "elements": [
+    {
+     "type": "sticker",
+     "image": "images/stickers/crayon.png",
+     "x": 60,
+     "y": 770,
+     "l": 290,
+     "rotation": -20
+    },
+    {
+     "type": "sticker",
+     "image": "images/stickers/grenouille-2.png",
+     "x": 790,
+     "y": 710,
+     "l": 250,
+     "rotation": 6
+    }
+   ],
+   "en": {
+    "nom": "Todoist",
+    "plateformes": "iOS, Android",
+    "texte": "every deadline before break in one list, sorted by day. ticking them off one by one feels so good."
+   },
+   "fr": {
+    "nom": "Todoist",
+    "plateformes": "iOS, Android",
+    "texte": "toutes les deadlines avant les vacances dans une seule liste, triées par jour. les cocher une par une, ça fait tellement de bien."
+   },
+   "es": {
+    "nom": "Todoist",
+    "plateformes": "iOS, Android",
+    "texte": "todas las entregas antes de vacaciones en una sola lista, ordenadas por día. tacharlas una a una sienta genial."
+   },
+   "es-419": {
+    "nom": "Todoist",
+    "plateformes": "iOS, Android",
+    "texte": "todas las entregas antes de vacaciones en una sola lista, ordenadas por día. tacharlas una por una se siente increíble."
+   },
+   "it": {
+    "nom": "Todoist",
+    "plateformes": "iOS, Android",
+    "texte": "tutte le scadenze prima delle vacanze in una sola lista, ordinate per giorno. spuntarle una a una fa stare benissimo."
+   },
+   "tr": {
+    "nom": "Todoist",
+    "plateformes": "iOS, Android",
+    "texte": "tatilden önceki tüm teslimler tek bir listede, günlere göre sıralı. tek tek işaretlemek çok iyi hissettiriyor."
+   },
+   "pt-BR": {
+    "nom": "Todoist",
+    "plateformes": "iOS, Android",
+    "texte": "todos os prazos antes das férias numa lista só, organizados por dia. riscar um por um é muito bom."
+   },
+   "de": {
+    "nom": "Todoist",
+    "plateformes": "iOS, Android",
+    "texte": "alle abgaben vor den ferien in einer liste, nach tagen sortiert. sie eine nach der anderen abzuhaken tut so gut."
+   },
+   "sl": {
+    "nom": "Todoist",
+    "plateformes": "iOS, Android",
+    "texte": "vsi roki pred počitnicami na enem seznamu, razvrščeni po dnevih. odkljukati jih enega za drugim je tako dobro."
+   },
+   "hu": {
+    "nom": "Todoist",
+    "plateformes": "iOS, Android",
+    "texte": "a szünet előtti összes határidő egy listában, napok szerint rendezve. egyenként kipipálni őket olyan jó érzés."
+   }
+  },
+  {
+   "type": "appli",
+   "fond": "images/fonds/ciel.jpg",
+   "icone": "images/applis/goodnotes/icone.jpg",
+   "max_lignes": 5,
+   "elements": [
+    {
+     "type": "sticker",
+     "image": "images/stickers/tablette.png",
+     "x": 50,
+     "y": 700,
+     "l": 300,
+     "rotation": -8
+    },
+    {
+     "type": "sticker",
+     "image": "images/stickers/oiseau.png",
+     "x": 820,
+     "y": 750,
+     "l": 190,
+     "rotation": 6
+    }
+   ],
+   "en": {
+    "nom": "Goodnotes",
+    "plateformes": "iOS, Android",
+    "texte": "all my notes for the finals in one notebook on my tablet, with my highlights in pretty colors."
+   },
+   "fr": {
+    "nom": "Goodnotes",
+    "plateformes": "iOS, Android",
+    "texte": "toutes mes notes pour les partiels dans un seul cahier sur ma tablette, avec mes surlignages en jolies couleurs."
+   },
+   "es": {
+    "nom": "Goodnotes",
+    "plateformes": "iOS, Android",
+    "texte": "todos mis apuntes para los finales en un solo cuaderno en la tablet, con mis subrayados en colores bonitos."
+   },
+   "es-419": {
+    "nom": "Goodnotes",
+    "plateformes": "iOS, Android",
+    "texte": "todos mis apuntes para los finales en un solo cuaderno en la tablet, con mis subrayados en colores bonitos."
+   },
+   "it": {
+    "nom": "Goodnotes",
+    "plateformes": "iOS, Android",
+    "texte": "tutti gli appunti per gli esami in un solo quaderno sul tablet, con le mie evidenziature in bei colori."
+   },
+   "tr": {
+    "nom": "Goodnotes",
+    "plateformes": "iOS, Android",
+    "texte": "finaller için tüm notlarım tabletimde tek bir defterde, işaretlemelerim güzel renklerde."
+   },
+   "pt-BR": {
+    "nom": "Goodnotes",
+    "plateformes": "iOS, Android",
+    "texte": "todas as minhas anotações pras provas num caderno só no tablet, com meus grifos em cores bonitas."
+   },
+   "de": {
+    "nom": "Goodnotes",
+    "plateformes": "iOS, Android",
+    "texte": "alle notizen für die prüfungen in einem heft auf meinem tablet, mit markierungen in schönen farben."
+   },
+   "sl": {
+    "nom": "Goodnotes",
+    "plateformes": "iOS, Android",
+    "texte": "vsi zapiski za izpite v enem zvezku na tablici, s podčrtanim v lepih barvah."
+   },
+   "hu": {
+    "nom": "Goodnotes",
+    "plateformes": "iOS, Android",
+    "texte": "az összes jegyzetem a vizsgákra egy füzetben a tabletemen, szép színű kiemelésekkel."
+   }
+  },
+  {
+   "type": "appli",
+   "sophia": true,
+   "fond": "images/fonds/ciel.jpg",
+   "max_lignes": 5,
+   "elements": [
+    {
+     "type": "polaroid",
+     "image": "images/photos/bureau.jpg",
+     "x": 35,
+     "y": 695,
+     "l": 400,
+     "h": 315,
+     "rotation": -4
+    },
+    {
+     "type": "sticker",
+     "image": "images/stickers/dango.png",
+     "x": 850,
+     "y": 100,
+     "l": 170,
+     "rotation": 14
+    },
+    {
+     "type": "bulle",
+     "x": 465,
+     "y": 700,
+     "l": 440,
+     "h": 250,
+     "queue": {
+      "x": 415,
+      "y": 850
+     }
+    }
+   ],
+   "en": {
+    "nom": "Sophia",
+    "plateformes": "iOS",
+    "texte": "a 10-minute lesson every day on history, philosophy or science, then a quiz so it actually sticks!",
+    "bulle": "my cozy break: reading off the syllabus!"
+   },
+   "fr": {
+    "nom": "Sophia",
+    "plateformes": "iOS",
+    "texte": "une leçon de 10 minutes par jour en histoire, philo ou sciences, puis un quiz pour que ça reste vraiment !",
+    "bulle": "ma pause cosy : un truc hors programme !"
+   },
+   "es": {
+    "nom": "Sophia",
+    "plateformes": "iOS",
+    "texte": "una lección de 10 minutos al día de historia, filosofía o ciencia, ¡y luego un quiz para que se te quede de verdad!",
+    "bulle": "mi pausa cozy: algo que no entra en el examen!"
+   },
+   "es-419": {
+    "nom": "Sophia",
+    "plateformes": "iOS",
+    "texte": "una lección de 10 minutos al día de historia, filosofía o ciencia, ¡y después un quiz para que de verdad se te quede!",
+    "bulle": "mi pausa cozy: algo que no viene en el examen!"
+   },
+   "it": {
+    "nom": "Sophia",
+    "plateformes": "iOS",
+    "texte": "una lezione di 10 minuti al giorno di storia, filosofia o scienze, poi un quiz così ti resta davvero!",
+    "bulle": "la mia pausa cozy: qualcosa fuori programma!"
+   },
+   "tr": {
+    "nom": "Sophia",
+    "plateformes": "iOS",
+    "texte": "her gün tarih, felsefe ya da bilim üzerine 10 dakikalık bir ders, sonra aklında kalsın diye kısa bir test!",
+    "bulle": "cozy molam: müfredatta olmayan bir şey!"
+   },
+   "pt-BR": {
+    "nom": "Sophia",
+    "plateformes": "iOS",
+    "texte": "uma aula de 10 minutos por dia de história, filosofia ou ciências, e depois um quiz pra fixar de verdade!",
+    "bulle": "minha pausa cozy: algo fora da matéria!"
+   },
+   "de": {
+    "nom": "Sophia",
+    "plateformes": "iOS",
+    "texte": "jeden tag 10 minuten geschichte, philosophie oder wissenschaft, dann ein quiz, damit es wirklich hängen bleibt!",
+    "bulle": "meine cozy pause: etwas, das nicht im stoff ist!"
+   },
+   "sl": {
+    "nom": "Sophia",
+    "plateformes": "iOS",
+    "texte": "vsak dan 10-minutna lekcija iz zgodovine, filozofije ali znanosti, nato pa kviz, da ti res ostane v glavi!",
+    "bulle": "moj cozy odmor: nekaj, kar ni v snovi!"
+   },
+   "hu": {
+    "nom": "Sophia",
+    "plateformes": "iOS",
+    "texte": "napi 10 perc történelem, filozófia vagy tudomány, utána egy kvíz, hogy tényleg megmaradjon!",
+    "bulle": "a cozy szünetem: valami, ami nincs a tananyagban!"
+   }
+  },
+  {
+   "type": "appli",
+   "fond": "images/fonds/ciel.jpg",
+   "icone": "images/applis/tide/icone.jpg",
+   "max_lignes": 6,
+   "elements": [
+    {
+     "type": "sticker",
+     "image": "images/stickers/nuage-son.png",
+     "x": 40,
+     "y": 730,
+     "l": 300,
+     "rotation": -4
+    },
+    {
+     "type": "sticker",
+     "image": "images/stickers/grenouille-1.png",
+     "x": 790,
+     "y": 710,
+     "l": 250,
+     "rotation": 6
+    }
+   ],
+   "en": {
+    "nom": "Tide",
+    "plateformes": "iOS, Android",
+    "texte": "a focus timer with soft rain sounds for the last long study days. one session at a time."
+   },
+   "fr": {
+    "nom": "Tide",
+    "plateformes": "iOS, Android",
+    "texte": "un minuteur de concentration avec un bruit de pluie pour les dernières longues journées de révision. une session à la fois."
+   },
+   "es": {
+    "nom": "Tide",
+    "plateformes": "iOS, Android",
+    "texte": "un temporizador de concentración con sonido de lluvia para los últimos días largos de estudio. una sesión cada vez."
+   },
+   "es-419": {
+    "nom": "Tide",
+    "plateformes": "iOS, Android",
+    "texte": "un temporizador de concentración con sonido de lluvia para los últimos días largos de estudio. una sesión a la vez."
+   },
+   "it": {
+    "nom": "Tide",
+    "plateformes": "iOS, Android",
+    "texte": "un timer per la concentrazione con il suono della pioggia per gli ultimi lunghi giorni di studio. una sessione alla volta."
+   },
+   "tr": {
+    "nom": "Tide",
+    "plateformes": "iOS, Android",
+    "texte": "son uzun ders günleri için yağmur sesli bir odak zamanlayıcısı. her seferinde bir seans."
+   },
+   "pt-BR": {
+    "nom": "Tide",
+    "plateformes": "iOS, Android",
+    "texte": "um timer de foco com som de chuva pros últimos dias longos de estudo. uma sessão de cada vez."
+   },
+   "de": {
+    "nom": "Tide",
+    "plateformes": "iOS, Android",
+    "texte": "ein fokus-timer mit regengeräuschen für die letzten langen lerntage. eine session nach der anderen."
+   },
+   "sl": {
+    "nom": "Tide",
+    "plateformes": "iOS, Android",
+    "texte": "časovnik za zbranost z zvokom dežja za zadnje dolge dneve učenja. ena seja naenkrat."
+   },
+   "hu": {
+    "nom": "Tide",
+    "plateformes": "iOS, Android",
+    "texte": "fókuszidőzítő esőhanggal az utolsó hosszú tanulós napokra. egyszerre csak egy menet."
+   }
+  }
+ ]
+}

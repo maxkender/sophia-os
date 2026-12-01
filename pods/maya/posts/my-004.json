@@ -1,0 +1,949 @@
+{
+ "id": "my-004",
+ "format": "programme",
+ "source": {
+  "url": "https://www.tiktok.com/@maya.muscu/photo/7710645065701575939",
+  "vues": 30100,
+  "publie_le": "2026-11-21",
+  "accroche": "Tes fessiers NE GROSSIRONT PAS tant que tu feras que des squats, fais plutôt ça :"
+ },
+ "titre": {
+  "fr": "Tes jambes ne se dessineront pas tant que tu ne feras que des squats",
+  "en": "Your legs won't look toned as long as all you do is squats",
+  "sr": "Noge ti neće biti izvajane dok god radiš samo čučnjeve",
+  "hu": "A lábad nem lesz formás, amíg csak guggolsz",
+  "it": "Le tue gambe non saranno toniche finché fai solo squat",
+  "ro": "Picioarele tale nu vor fi tonifiate cât timp faci doar genuflexiuni",
+  "de": "Deine Beine werden nicht definiert, solange du nur Squats machst"
+ },
+ "legendes": {
+  "fr": "enregistre-la pour ton prochain leg day 💗 #legday #jambes #gymgirls #conseilsmuscu",
+  "en": "save it for your next leg day 💗 #legday #legs #gymgirls #gymtips",
+  "sr": "sačuvaj za sledeći trening nogu 💗 #legday #noge #gymgirls #teretana",
+  "hu": "mentsd el a következő lábnapodra 💗 #labnap #labedzes #gymgirls #edzestippek",
+  "it": "salvalo per il tuo prossimo leg day 💗 #legday #gambe #gymgirls #consiglipalestra",
+  "ro": "salvează-l pentru următorul leg day 💗 #legday #picioare #gymgirls #salasport",
+  "de": "speicher es dir für deinen nächsten Leg Day 💗 #legday #beine #gymgirls #fitnesstipps"
+ },
+ "musique": {
+  "titre": "SOMA SOMA (SLOWED) - DJ Oliver Mendes & JASSSIXX",
+  "url": "https://www.tiktok.com/music/SOMA-SOMA-SLOWED-7488424623136000017"
+ },
+ "notes": "Preuve : « Tes fessiers NE GROSSIRONT PAS tant que tu feras que des squats, fais plutôt ça : » (30,1 k vues, 21/11), même accroche sur les jambes (« tant que tu ne feras que des squats »), même musique ; programme ischio-jambiers, quadriceps, mollets. Slide Calyra au milieu (03), en confession. Rendus 3D et couverture générés (Higgsfield), sans visage ni marque. 7 langues traduites à la main (30/11).",
+ "images": {
+  "images/exercices/anatomie-3-jambes.jpg": {
+   "source": "généré (Higgsfield)",
+   "modele": "gpt_image_2_6",
+   "prompt": "Three side-by-side 3D anatomical renders of a grey fitness anatomy mannequin showing the leg muscles, on a pure white background, same grey muscle model in each: in the left one, seen from the front, only the quadriceps are highlighted in red; in the middle one, seen from behind, only the hamstrings are highlighted in red; in the right one, seen from behind, only the calf muscles are highlighted in red. Clean medical exercise-guide illustration, soft lighting, evenly spaced, no text, no labels, no watermark.",
+   "id": "95a51187-3dd7-426a-b9ab-6f15c604ae4c"
+  },
+  "images/exercices/goblet-squat.jpg": {
+   "source": "généré (Higgsfield)",
+   "modele": "gpt_image_2_6",
+   "prompt": "Clean 3D anatomical fitness illustration on a pure white background: a female figure with smooth light grey skin and visible muscle definition performing a goblet squat holding one dumbbell at her chest, deep squat, side view. The quadriceps and glutes are highlighted in red, everything else neutral grey. Exercise-guide style render, soft studio lighting, no text, no logo, no watermark, centered with margin.",
+   "id": "505dc6df-18e4-4393-83a0-6b1915df248f"
+  },
+  "images/exercices/good-morning.jpg": {
+   "source": "généré (Higgsfield)",
+   "modele": "gpt_image_2_6",
+   "prompt": "Clean 3D anatomical fitness illustration on a pure white background: a female figure with smooth light grey skin and visible muscle definition performing a barbell good morning, barbell across the upper back, hinging forward at the hips with a flat back and soft knees, side view. The hamstrings and glutes are highlighted in red, everything else neutral grey. Exercise-guide style render, soft studio lighting, no text, no logo, no watermark, centered with margin.",
+   "id": "0f18894e-13e0-44ee-9dfc-271c5b77dff3"
+  },
+  "images/exercices/leg-curl-allonge.jpg": {
+   "source": "généré (Higgsfield)",
+   "modele": "gpt_image_2_6",
+   "prompt": "Clean 3D anatomical fitness illustration on a pure white background: a female figure with smooth light grey skin and visible muscle definition lying face down on a lying leg curl machine, curling the pad toward her glutes, side view. The hamstring muscles are highlighted in red, everything else neutral grey. Exercise-guide style render, soft studio lighting, no text, no logo, no watermark, centered with margin.",
+   "id": "3cc69ce8-752b-40e2-bc99-6a43dde32f4d"
+  },
+  "images/exercices/leg-curl-assis.jpg": {
+   "source": "généré (Higgsfield)",
+   "modele": "gpt_image_2_6",
+   "prompt": "Clean 3D anatomical fitness illustration on a pure white background: a female figure with smooth light grey skin and visible muscle definition seated in a seated leg curl machine, legs pushing the pad down and back, side view. The hamstring muscles are highlighted in red, everything else neutral grey. Exercise-guide style render, soft studio lighting, no text, no logo, no watermark, centered with margin.",
+   "id": "89fe5cfa-bc69-4e3f-91b9-8486ddadae0c"
+  },
+  "images/exercices/leg-extension.jpg": {
+   "source": "généré (Higgsfield)",
+   "modele": "gpt_image_2_6",
+   "prompt": "Clean 3D anatomical fitness illustration on a pure white background: a female figure with smooth light grey skin and visible muscle definition seated on a leg extension machine, legs extended straight, side view. The quadriceps muscles are highlighted in red, everything else neutral grey. Exercise-guide style render, soft studio lighting, no text, no logo, no watermark, centered with margin.",
+   "id": "3add4046-ba87-413c-8a77-5793c9ddd9dd"
+  },
+  "images/exercices/mollets-assis.jpg": {
+   "source": "généré (Higgsfield)",
+   "modele": "gpt_image_2_6",
+   "prompt": "Clean 3D anatomical fitness illustration on a pure white background: a female figure with smooth light grey skin and visible muscle definition seated on a seated calf raise machine, knees under the pad, raising her heels, side view. The calf muscles are highlighted in red, everything else neutral grey. Exercise-guide style render, soft studio lighting, no text, no logo, no watermark, centered with margin.",
+   "id": "70682a17-6b64-41c6-8469-c8996e78236d"
+  },
+  "images/exercices/mollets-debout.jpg": {
+   "source": "généré (Higgsfield)",
+   "modele": "gpt_image_2_6",
+   "prompt": "Clean 3D anatomical fitness illustration on a pure white background: a female figure with smooth light grey skin and visible muscle definition on a standing calf raise machine, rising onto her toes, side view. The calf muscles are highlighted in red, everything else neutral grey. Exercise-guide style render, soft studio lighting, no text, no logo, no watermark, centered with margin.",
+   "id": "64080075-30c9-4529-a00e-58e7277cffa7"
+  },
+  "images/exercices/mollets-presse.jpg": {
+   "source": "généré (Higgsfield)",
+   "modele": "gpt_image_2_6",
+   "prompt": "Clean 3D anatomical fitness illustration on a pure white background: a female figure with smooth light grey skin and visible muscle definition on a leg press machine doing calf presses, pushing the platform with the balls of her feet, legs straight, side view. The calf muscles are highlighted in red, everything else neutral grey. Exercise-guide style render, soft studio lighting, no text, no logo, no watermark, centered with margin.",
+   "id": "8d791cbb-3654-4840-8c7b-170f03abb77a"
+  },
+  "images/exercices/montees-pointes.jpg": {
+   "source": "généré (Higgsfield)",
+   "modele": "gpt_image_2_6",
+   "prompt": "Clean 3D anatomical fitness illustration on a pure white background: a female figure with smooth light grey skin and visible muscle definition performing a single-leg calf raise standing on the edge of a step, holding a dumbbell in one hand, side view. The calf muscles are highlighted in red, everything else neutral grey. Exercise-guide style render, soft studio lighting, no text, no logo, no watermark, centered with margin.",
+   "id": "3126bc31-e6d3-4031-9461-441f019bda5b"
+  },
+  "images/exercices/presse-cuisses.jpg": {
+   "source": "généré (Higgsfield)",
+   "modele": "gpt_image_2_6",
+   "prompt": "Clean 3D anatomical fitness illustration on a pure white background: a female figure with smooth light grey skin and visible muscle definition on a 45-degree leg press machine, pushing the platform with both feet, side view. The quadriceps muscles are highlighted in red, everything else neutral grey. Exercise-guide style render, soft studio lighting, no text, no logo, no watermark, centered with margin.",
+   "id": "7231ba2c-2dc2-4347-bdf3-6af08e759139"
+  },
+  "images/exercices/souleve-de-terre-roumain.jpg": {
+   "source": "généré (Higgsfield)",
+   "modele": "gpt_image_2_6",
+   "prompt": "Clean 3D anatomical fitness illustration on a pure white background: a female figure with smooth light grey skin and visible muscle definition performing a Romanian deadlift with a barbell, hips pushed back, slight knee bend, flat back, side view. The glutes and hamstrings are highlighted in red, everything else neutral grey. Exercise-guide style render, soft studio lighting, no text, no logo, no watermark, centered with margin."
+  },
+  "images/exercices/squat-bulgare.jpg": {
+   "source": "généré (Higgsfield)",
+   "modele": "gpt_image_2_6",
+   "prompt": "Clean 3D anatomical fitness illustration on a pure white background: a female figure with smooth light grey skin and visible muscle definition performing a dumbbell Bulgarian split squat, rear foot on a bench, front knee bent, side view. The quadriceps and glutes are highlighted in red, everything else neutral grey. Exercise-guide style render, soft studio lighting, no text, no logo, no watermark, centered with margin.",
+   "id": "9cd11ce3-4548-4ca8-ad69-21027b6169b3"
+  },
+  "images/photos/bol-yaourt.png": {
+   "source": "généré (Higgsfield)",
+   "modele": "gpt_image_2_6",
+   "prompt": "Top-down food photo of a round ceramic bowl of thick greek yogurt topped with blueberries, blackberries, banana slices and a little granola, centered, isolated on a plain pure white background with a soft shadow, natural light, appetizing, no text, no logo.",
+   "detoure": "remove_background (Higgsfield)"
+  },
+  "images/photos/couverture-jambes-c.jpg": {
+   "source": "généré (Higgsfield)",
+   "modele": "soul_2",
+   "prompt": "Realistic phone photo, full-body mirror selfie in a bright gym with a leg press and squat racks, wide framing with lots of empty space above her head (ceiling and lights visible in the top third): a young woman with dark brown wavy hair holds a plain dark phone in front of her face so her face is completely hidden, wearing a plain solid sage green sports bra and matching plain leggings, toned legs, standing with one knee slightly bent. All clothing plain and unbranded, no lettering, no logos, no text anywhere.",
+   "id": "bf20da63-67d3-4cc9-960f-9ad17961390d"
+  },
+  "assets/calyra/capture-accueil.png": {
+   "source": "capture de l’appli Calyra fournie par Adrien (30/11), détourée et agrandie (Higgsfield remove_background + upscale) ; libellés réécrits au rendu"
+  },
+  "assets/calyra/logo.png": {
+   "source": "logo de Calyra fourni par Adrien (30/11), agrandi (Higgsfield upscale)"
+  }
+ },
+ "slides": [
+  {
+   "type": "couverture",
+   "image": "images/photos/couverture-jambes-c.jpg",
+   "texte_y": 175,
+   "fr": {
+    "texte": "Tes jambes NE SE DESSINERONT PAS tant que tu ne feras que des squats, fais plutôt ça :"
+   },
+   "en": {
+    "texte": "Your legs WON'T look toned as long as all you do is squats, do this instead:"
+   },
+   "sr": {
+    "texte": "Noge ti NEĆE biti izvajane dok god radiš samo čučnjeve, radi ovo:"
+   },
+   "hu": {
+    "texte": "A lábad NEM lesz formás, amíg csak guggolsz, csináld inkább ezt:"
+   },
+   "it": {
+    "texte": "Le tue gambe NON saranno toniche finché fai solo squat, fai piuttosto questo:"
+   },
+   "ro": {
+    "texte": "Picioarele tale NU vor fi tonifiate cât timp faci doar genuflexiuni, fă mai bine asta:"
+   },
+   "de": {
+    "texte": "Deine Beine werden NICHT definiert, solange du nur Squats machst, mach lieber das:"
+   }
+  },
+  {
+   "type": "muscles",
+   "numero": "01",
+   "image": "images/exercices/anatomie-3-jambes.jpg",
+   "fr": {
+    "titre": [
+     "pour des jambes",
+     "bien galbées"
+    ],
+    "sous_titre": "tes jambes, ce sont 3 groupes de muscles",
+    "muscles": [
+     {
+      "nom": "quadriceps",
+      "role": "l’avant de la cuisse"
+     },
+     {
+      "nom": "ischio-jambiers",
+      "role": "l’arrière, sous les fessiers"
+     },
+     {
+      "nom": "mollets",
+      "role": "le bas de la jambe"
+     }
+    ],
+    "pied": "travaille les trois, et tes jambes se galbent de tous les côtés"
+   },
+   "en": {
+    "titre": [
+     "for legs",
+     "that look toned"
+    ],
+    "sous_titre": "your legs are 3 muscle groups",
+    "muscles": [
+     {
+      "nom": "quads",
+      "role": "the front of the thigh"
+     },
+     {
+      "nom": "hamstrings",
+      "role": "the back, under the glutes"
+     },
+     {
+      "nom": "calves",
+      "role": "the lower leg"
+     }
+    ],
+    "pied": "train all three, and your legs look toned from every side"
+   },
+   "sr": {
+    "titre": [
+     "za izvajane",
+     "noge"
+    ],
+    "sous_titre": "noge čine 3 grupe mišića",
+    "muscles": [
+     {
+      "nom": "kvadricepsi",
+      "role": "prednji deo butine"
+     },
+     {
+      "nom": "zadnja loža",
+      "role": "zadnji deo, ispod gluteusa"
+     },
+     {
+      "nom": "listovi",
+      "role": "donji deo noge"
+     }
+    ],
+    "pied": "treniraj sve tri, i noge se vajaju sa svih strana"
+   },
+   "hu": {
+    "titre": [
+     "hogy a lábad",
+     "formás legyen"
+    ],
+    "sous_titre": "a láb 3 izomcsoportból áll",
+    "muscles": [
+     {
+      "nom": "négyfejű combizom",
+      "role": "a comb eleje"
+     },
+     {
+      "nom": "combhajlítók",
+      "role": "hátul, a fenék alatt"
+     },
+     {
+      "nom": "vádli",
+      "role": "a lábszár"
+     }
+    ],
+    "pied": "edzd mindhármat, és a lábad minden oldalról formás lesz"
+   },
+   "it": {
+    "titre": [
+     "per gambe",
+     "ben toniche"
+    ],
+    "sous_titre": "le gambe sono 3 gruppi muscolari",
+    "muscles": [
+     {
+      "nom": "quadricipiti",
+      "role": "la parte davanti della coscia"
+     },
+     {
+      "nom": "femorali",
+      "role": "dietro, sotto i glutei"
+     },
+     {
+      "nom": "polpacci",
+      "role": "la parte bassa"
+     }
+    ],
+    "pied": "allenali tutti e tre e le tue gambe si tonificano da ogni lato"
+   },
+   "ro": {
+    "titre": [
+     "pentru picioare",
+     "bine tonifiate"
+    ],
+    "sous_titre": "picioarele au 3 grupe de mușchi",
+    "muscles": [
+     {
+      "nom": "cvadricepși",
+      "role": "partea din față a coapsei"
+     },
+     {
+      "nom": "ischiogambieri",
+      "role": "spatele, sub fesieri"
+     },
+     {
+      "nom": "gambe",
+      "role": "partea de jos a piciorului"
+     }
+    ],
+    "pied": "lucrează-le pe toate trei și picioarele se tonifiază din orice parte"
+   },
+   "de": {
+    "titre": [
+     "für definierte",
+     "Beine"
+    ],
+    "sous_titre": "deine Beine sind 3 Muskelgruppen",
+    "muscles": [
+     {
+      "nom": "Quadrizeps",
+      "role": "die Vorderseite des Oberschenkels"
+     },
+     {
+      "nom": "Beinbeuger",
+      "role": "hinten, unter dem Po"
+     },
+     {
+      "nom": "Waden",
+      "role": "der Unterschenkel"
+     }
+    ],
+    "pied": "trainiere alle drei, und deine Beine wirken von jeder Seite definiert"
+   }
+  },
+  {
+   "type": "grille",
+   "numero": "02",
+   "cartes": [
+    {
+     "image": "images/exercices/souleve-de-terre-roumain.jpg"
+    },
+    {
+     "image": "images/exercices/leg-curl-allonge.jpg"
+    },
+    {
+     "image": "images/exercices/leg-curl-assis.jpg"
+    },
+    {
+     "image": "images/exercices/good-morning.jpg"
+    }
+   ],
+   "fr": {
+    "titre": "ischio-jambiers",
+    "sous_titre": "l’arrière · le galbe",
+    "cartes": [
+     {
+      "nom": "Soulevé de terre roumain",
+      "detail": "étirement · 4×10"
+     },
+     {
+      "nom": "Leg curl allongé",
+      "detail": "à la machine · 3×12"
+     },
+     {
+      "nom": "Leg curl assis",
+      "detail": "lent à la descente · 3×12"
+     },
+     {
+      "nom": "Good morning",
+      "detail": "dos plat · 3×10"
+     }
+    ],
+    "pied": "garde **2 exercices** par séance"
+   },
+   "en": {
+    "titre": "hamstrings",
+    "sous_titre": "the back · the shape",
+    "cartes": [
+     {
+      "nom": "Romanian deadlift",
+      "detail": "stretch · 4×10"
+     },
+     {
+      "nom": "Lying leg curl",
+      "detail": "machine · 3×12"
+     },
+     {
+      "nom": "Seated leg curl",
+      "detail": "slow on the way back · 3×12"
+     },
+     {
+      "nom": "Good morning",
+      "detail": "flat back · 3×10"
+     }
+    ],
+    "pied": "keep **2 exercises** per session"
+   },
+   "sr": {
+    "titre": "zadnja loža",
+    "sous_titre": "zadnji deo · oblik",
+    "cartes": [
+     {
+      "nom": "Rumunsko mrtvo dizanje",
+      "detail": "istezanje · 4×10"
+     },
+     {
+      "nom": "Ležeći pregib nogu",
+      "detail": "mašina · 3×12"
+     },
+     {
+      "nom": "Sedeći pregib nogu",
+      "detail": "polako nazad · 3×12"
+     },
+     {
+      "nom": "Good morning",
+      "detail": "ravna leđa · 3×10"
+     }
+    ],
+    "pied": "zadrži **2 vežbe** po treningu"
+   },
+   "hu": {
+    "titre": "combhajlítók",
+    "sous_titre": "hátul · forma",
+    "cartes": [
+     {
+      "nom": "Román felhúzás",
+      "detail": "nyújtás · 4×10"
+     },
+     {
+      "nom": "Fekvő lábhajlítás",
+      "detail": "gépen · 3×12"
+     },
+     {
+      "nom": "Ülő lábhajlítás",
+      "detail": "lassan vissza · 3×12"
+     },
+     {
+      "nom": "Good morning",
+      "detail": "egyenes hát · 3×10"
+     }
+    ],
+    "pied": "edzésenként **2 gyakorlat** elég"
+   },
+   "it": {
+    "titre": "femorali",
+    "sous_titre": "dietro · la forma",
+    "cartes": [
+     {
+      "nom": "Stacco rumeno",
+      "detail": "allungamento · 4×10"
+     },
+     {
+      "nom": "Leg curl sdraiata",
+      "detail": "alla macchina · 3×12"
+     },
+     {
+      "nom": "Leg curl seduta",
+      "detail": "lenta al ritorno · 3×12"
+     },
+     {
+      "nom": "Good morning",
+      "detail": "schiena dritta · 3×10"
+     }
+    ],
+    "pied": "tieni **2 esercizi** per allenamento"
+   },
+   "ro": {
+    "titre": "ischiogambieri",
+    "sous_titre": "spatele · forma",
+    "cartes": [
+     {
+      "nom": "Îndreptări românești",
+      "detail": "întindere · 4×10"
+     },
+     {
+      "nom": "Flexii culcat",
+      "detail": "la aparat · 3×12"
+     },
+     {
+      "nom": "Flexii șezând",
+      "detail": "lent la revenire · 3×12"
+     },
+     {
+      "nom": "Good morning",
+      "detail": "spatele drept · 3×10"
+     }
+    ],
+    "pied": "păstrează **2 exerciții** pe antrenament"
+   },
+   "de": {
+    "titre": "beinbeuger",
+    "sous_titre": "hinten · die Form",
+    "cartes": [
+     {
+      "nom": "Rumänisches Kreuzheben",
+      "detail": "Dehnung · 4×10"
+     },
+     {
+      "nom": "Liegender Beinbeuger",
+      "detail": "an der Maschine · 3×12"
+     },
+     {
+      "nom": "Sitzender Beinbeuger",
+      "detail": "langsam zurück · 3×12"
+     },
+     {
+      "nom": "Good Morning",
+      "detail": "gerader Rücken · 3×10"
+     }
+    ],
+    "pied": "behalte **2 Übungen** pro Training"
+   }
+  },
+  {
+   "type": "calyra",
+   "numero": "03",
+   "fr": {
+    "titre": [
+     "calories &",
+     "protéines"
+    ],
+    "texte": "Tes jambes travaillent dur : donne-leur de quoi se reconstruire, avec des protéines à chaque repas et assez d’énergie pour tes séances. Je prends mes assiettes en photo sur **l’appli Calyra** pour savoir où j’en suis côté protéines.",
+    "carte": {
+     "calories": "Calories",
+     "proteines": "Protéines",
+     "lipides": "Lipides",
+     "glucides": "Glucides"
+    }
+   },
+   "en": {
+    "titre": [
+     "calories &",
+     "protein"
+    ],
+    "texte": "Your legs work hard: give them what they need to rebuild, with protein at every meal and enough energy for your workouts. I snap my plates in **the Calyra app** to see where I'm at with protein.",
+    "carte": {
+     "calories": "Calories",
+     "proteines": "Protein",
+     "lipides": "Fat",
+     "glucides": "Carbs"
+    }
+   },
+   "sr": {
+    "titre": [
+     "kalorije &",
+     "proteini"
+    ],
+    "texte": "Tvoje noge rade naporno: daj im čime da se obnove, proteine u svakom obroku i dovoljno energije za treninge. Slikam tanjire u **aplikaciji Calyra** da vidim kako stojim sa proteinima.",
+    "carte": {
+     "calories": "Kalorije",
+     "proteines": "Proteini",
+     "lipides": "Masti",
+     "glucides": "Ugljeni hidrati"
+    }
+   },
+   "hu": {
+    "titre": [
+     "kalória &",
+     "fehérje"
+    ],
+    "texte": "A lábad keményen dolgozik: adj neki miből újraépülni, fehérjét minden étkezésnél és elég energiát az edzésekhez. A tányéraimat a **Calyra alkalmazásban** fotózom le, hogy lássam, hol tartok a fehérjével.",
+    "carte": {
+     "calories": "Kalória",
+     "proteines": "Fehérje",
+     "lipides": "Zsír",
+     "glucides": "Szénhidrát"
+    }
+   },
+   "it": {
+    "titre": [
+     "calorie &",
+     "proteine"
+    ],
+    "texte": "Le tue gambe lavorano tanto: dagli di che ricostruirsi, con proteine a ogni pasto ed energia sufficiente per gli allenamenti. Fotografo i miei piatti con **l’app Calyra** per vedere a che punto sono con le proteine.",
+    "carte": {
+     "calories": "Calorie",
+     "proteines": "Proteine",
+     "lipides": "Grassi",
+     "glucides": "Carboidrati"
+    }
+   },
+   "ro": {
+    "titre": [
+     "calorii &",
+     "proteine"
+    ],
+    "texte": "Picioarele tale muncesc din greu: dă-le din ce să se refacă, cu proteine la fiecare masă și destulă energie pentru antrenamente. Îmi fotografiez farfuriile în **aplicația Calyra** ca să văd cum stau cu proteinele.",
+    "carte": {
+     "calories": "Calorii",
+     "proteines": "Proteine",
+     "lipides": "Grăsimi",
+     "glucides": "Carbohidrați"
+    }
+   },
+   "de": {
+    "titre": [
+     "kalorien &",
+     "protein"
+    ],
+    "texte": "Deine Beine arbeiten hart: gib ihnen, was sie zum Aufbauen brauchen, mit Protein zu jeder Mahlzeit und genug Energie fürs Training. Ich fotografiere meine Teller mit der **Calyra-App**, um zu sehen, wo ich beim Protein stehe.",
+    "carte": {
+     "calories": "Kalorien",
+     "proteines": "Protein",
+     "lipides": "Fett",
+     "glucides": "Kohlenhydrate"
+    }
+   }
+  },
+  {
+   "type": "grille",
+   "numero": "04",
+   "cartes": [
+    {
+     "image": "images/exercices/squat-bulgare.jpg"
+    },
+    {
+     "image": "images/exercices/presse-cuisses.jpg"
+    },
+    {
+     "image": "images/exercices/leg-extension.jpg"
+    },
+    {
+     "image": "images/exercices/goblet-squat.jpg"
+    }
+   ],
+   "fr": {
+    "titre": "quadriceps",
+    "sous_titre": "l’avant · la force",
+    "cartes": [
+     {
+      "nom": "Squat bulgare",
+      "detail": "haltères · 3×10 par jambe"
+     },
+     {
+      "nom": "Presse à cuisses",
+      "detail": "pieds au milieu · 4×10-12"
+     },
+     {
+      "nom": "Leg extension",
+      "detail": "serre en haut · 3×12-15"
+     },
+     {
+      "nom": "Goblet squat",
+      "detail": "un haltère · 3×12"
+     }
+    ],
+    "pied": "garde **2 exercices** par séance"
+   },
+   "en": {
+    "titre": "quads",
+    "sous_titre": "the front · strength",
+    "cartes": [
+     {
+      "nom": "Bulgarian split squat",
+      "detail": "dumbbells · 3×10 per leg"
+     },
+     {
+      "nom": "Leg press",
+      "detail": "feet in the middle · 4×10-12"
+     },
+     {
+      "nom": "Leg extension",
+      "detail": "squeeze at the top · 3×12-15"
+     },
+     {
+      "nom": "Goblet squat",
+      "detail": "one dumbbell · 3×12"
+     }
+    ],
+    "pied": "keep **2 exercises** per session"
+   },
+   "sr": {
+    "titre": "kvadricepsi",
+    "sous_titre": "prednji deo · snaga",
+    "cartes": [
+     {
+      "nom": "Bugarski čučanj",
+      "detail": "bučice · 3×10 po nozi"
+     },
+     {
+      "nom": "Nožna presa",
+      "detail": "stopala u sredini · 4×10-12"
+     },
+     {
+      "nom": "Ekstenzija nogu",
+      "detail": "stisni gore · 3×12-15"
+     },
+     {
+      "nom": "Goblet čučanj",
+      "detail": "jedna bučica · 3×12"
+     }
+    ],
+    "pied": "zadrži **2 vežbe** po treningu"
+   },
+   "hu": {
+    "titre": "négyfejű combizom",
+    "sous_titre": "elöl · erő",
+    "cartes": [
+     {
+      "nom": "Bolgár guggolás",
+      "detail": "kézisúlyzók · 3×10 lábanként"
+     },
+     {
+      "nom": "Lábtolás",
+      "detail": "láb középen · 4×10-12"
+     },
+     {
+      "nom": "Lábnyújtás",
+      "detail": "szorítsd meg fent · 3×12-15"
+     },
+     {
+      "nom": "Serleg guggolás",
+      "detail": "egy súlyzó · 3×12"
+     }
+    ],
+    "pied": "edzésenként **2 gyakorlat** elég"
+   },
+   "it": {
+    "titre": "quadricipiti",
+    "sous_titre": "davanti · la forza",
+    "cartes": [
+     {
+      "nom": "Squat bulgaro",
+      "detail": "manubri · 3×10 per gamba"
+     },
+     {
+      "nom": "Leg press",
+      "detail": "piedi al centro · 4×10-12"
+     },
+     {
+      "nom": "Leg extension",
+      "detail": "stringi in alto · 3×12-15"
+     },
+     {
+      "nom": "Goblet squat",
+      "detail": "un manubrio · 3×12"
+     }
+    ],
+    "pied": "tieni **2 esercizi** per allenamento"
+   },
+   "ro": {
+    "titre": "cvadricepși",
+    "sous_titre": "fața · forța",
+    "cartes": [
+     {
+      "nom": "Genuflexiuni bulgărești",
+      "detail": "gantere · 3×10 pe picior"
+     },
+     {
+      "nom": "Presă pentru picioare",
+      "detail": "tălpile la mijloc · 4×10-12"
+     },
+     {
+      "nom": "Extensii la aparat",
+      "detail": "strânge sus · 3×12-15"
+     },
+     {
+      "nom": "Goblet squat",
+      "detail": "o ganteră · 3×12"
+     }
+    ],
+    "pied": "păstrează **2 exerciții** pe antrenament"
+   },
+   "de": {
+    "titre": "quadrizeps",
+    "sous_titre": "vorne · Kraft",
+    "cartes": [
+     {
+      "nom": "Bulgarian Split Squat",
+      "detail": "Kurzhanteln · 3×10 pro Bein"
+     },
+     {
+      "nom": "Beinpresse",
+      "detail": "Füße mittig · 4×10-12"
+     },
+     {
+      "nom": "Beinstrecker",
+      "detail": "oben anspannen · 3×12-15"
+     },
+     {
+      "nom": "Goblet Squat",
+      "detail": "eine Kurzhantel · 3×12"
+     }
+    ],
+    "pied": "behalte **2 Übungen** pro Training"
+   }
+  },
+  {
+   "type": "grille",
+   "numero": "05",
+   "cartes": [
+    {
+     "image": "images/exercices/mollets-debout.jpg"
+    },
+    {
+     "image": "images/exercices/mollets-assis.jpg"
+    },
+    {
+     "image": "images/exercices/mollets-presse.jpg"
+    },
+    {
+     "image": "images/exercices/montees-pointes.jpg"
+    }
+   ],
+   "fr": {
+    "titre": "mollets",
+    "sous_titre": "le bas · la finition",
+    "cartes": [
+     {
+      "nom": "Mollets debout",
+      "detail": "à la machine · 4×12-15"
+     },
+     {
+      "nom": "Mollets assis",
+      "detail": "pause en bas · 3×15"
+     },
+     {
+      "nom": "Mollets à la presse",
+      "detail": "amplitude complète · 3×15"
+     },
+     {
+      "nom": "Montées sur pointes",
+      "detail": "une jambe, un haltère · 3×12"
+     }
+    ],
+    "pied": "garde **1 exercice** par séance"
+   },
+   "en": {
+    "titre": "calves",
+    "sous_titre": "the lower leg · the finish",
+    "cartes": [
+     {
+      "nom": "Standing calf raise",
+      "detail": "machine · 4×12-15"
+     },
+     {
+      "nom": "Seated calf raise",
+      "detail": "pause at the bottom · 3×15"
+     },
+     {
+      "nom": "Leg press calf raise",
+      "detail": "full range · 3×15"
+     },
+     {
+      "nom": "Single-leg calf raise",
+      "detail": "one dumbbell · 3×12"
+     }
+    ],
+    "pied": "keep **1 exercise** per session"
+   },
+   "sr": {
+    "titre": "listovi",
+    "sous_titre": "donji deo · završnica",
+    "cartes": [
+     {
+      "nom": "Listovi stojeći",
+      "detail": "mašina · 4×12-15"
+     },
+     {
+      "nom": "Listovi sedeći",
+      "detail": "pauza dole · 3×15"
+     },
+     {
+      "nom": "Listovi na presi",
+      "detail": "pun opseg · 3×15"
+     },
+     {
+      "nom": "Listovi na jednoj nozi",
+      "detail": "jedna bučica · 3×12"
+     }
+    ],
+    "pied": "zadrži **1 vežbu** po treningu"
+   },
+   "hu": {
+    "titre": "vádli",
+    "sous_titre": "lent · a finis",
+    "cartes": [
+     {
+      "nom": "Álló vádliemelés",
+      "detail": "gépen · 4×12-15"
+     },
+     {
+      "nom": "Ülő vádliemelés",
+      "detail": "szünet lent · 3×15"
+     },
+     {
+      "nom": "Vádli a lábtolón",
+      "detail": "teljes mozgás · 3×15"
+     },
+     {
+      "nom": "Egylábas vádliemelés",
+      "detail": "egy súlyzó · 3×12"
+     }
+    ],
+    "pied": "edzésenként **1 gyakorlat** elég"
+   },
+   "it": {
+    "titre": "polpacci",
+    "sous_titre": "in basso · il tocco finale",
+    "cartes": [
+     {
+      "nom": "Calf raise in piedi",
+      "detail": "alla macchina · 4×12-15"
+     },
+     {
+      "nom": "Calf raise seduta",
+      "detail": "pausa in basso · 3×15"
+     },
+     {
+      "nom": "Calf alla leg press",
+      "detail": "ampiezza completa · 3×15"
+     },
+     {
+      "nom": "Calf raise su una gamba",
+      "detail": "un manubrio · 3×12"
+     }
+    ],
+    "pied": "tieni **1 esercizio** per allenamento"
+   },
+   "ro": {
+    "titre": "gambe",
+    "sous_titre": "jos · finisajul",
+    "cartes": [
+     {
+      "nom": "Ridicări pe vârfuri",
+      "detail": "în picioare, la aparat · 4×12-15"
+     },
+     {
+      "nom": "Ridicări șezând",
+      "detail": "pauză jos · 3×15"
+     },
+     {
+      "nom": "Gambe la presă",
+      "detail": "amplitudine completă · 3×15"
+     },
+     {
+      "nom": "Ridicări pe un picior",
+      "detail": "o ganteră · 3×12"
+     }
+    ],
+    "pied": "păstrează **1 exercițiu** pe antrenament"
+   },
+   "de": {
+    "titre": "waden",
+    "sous_titre": "unten · der Feinschliff",
+    "cartes": [
+     {
+      "nom": "Wadenheben stehend",
+      "detail": "an der Maschine · 4×12-15"
+     },
+     {
+      "nom": "Wadenheben sitzend",
+      "detail": "Pause unten · 3×15"
+     },
+     {
+      "nom": "Wadendrücken",
+      "detail": "an der Beinpresse · 3×15"
+     },
+     {
+      "nom": "Einbeiniges Wadenheben",
+      "detail": "eine Kurzhantel · 3×12"
+     }
+    ],
+    "pied": "behalte **1 Übung** pro Training"
+   }
+  }
+ ]
+}

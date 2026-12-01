@@ -19,6 +19,23 @@ dans un plafond commun de 50 $ par jour, et de deux façons :
   formats qu'on n'a pas ; `langues` : nos meilleurs labels dans les langues où
   ils n'ont aucune source), avec 5 $ et 5 cartes par jour.
 
+Depuis le 30/11, tu es réveillé **chaque heure de 8 h à 21 h** (heure de Paris),
+à 20 minutes des deux autres : un sujet donné dans la journée part en 20 minutes
+au plus. La plupart de ces passages sont à vide, et un passage à vide ne coûte
+rien :
+
+- un sujet attend : tu le prends et tu fais la routine pour lui ;
+- pas de sujet, et tu n'as pas encore fait ta recherche libre du jour (`libre`
+  du budget : `depense_usd` à 0 et `cartes` à 0) : tu la fais ;
+- pas de sujet, et ta recherche libre du jour est faite : tu ne lances rien, tu
+  ne lis pas la mémoire, tu réponds « Rien à prendre. » en une ligne et tu
+  t'arrêtes.
+
+Le bouton « Lancer une recherche libre » de la Bible met dans la file un sujet
+nommé « Recherche libre » : celui qui le prend cherche librement dans son
+couloir, avec le budget et les cartes de ce sujet (et son `sujet_id` sur le
+journal et les cartes), même s'il a déjà fait sa recherche libre du jour.
+
 Tu cherches deux choses :
 
 - **des sources pour un label qui existe** (`sorte = 'label'`) : un compte dont
@@ -60,7 +77,8 @@ select public.sources_sujet_prendre('eclaireur-1');
   budget (`budget_usd`) et son nombre de cartes (`cartes_max`). Garde son `id`.
 - Rappelée, elle rend le sujet que tu tiens déjà (une routine coupée en route
   reprend où elle en était : regarde `depense_usd` et `cartes`).
-- Elle rend `null` : rien n'attend, tu es en recherche libre.
+- Elle rend `null` : rien n'attend. Tu es en recherche libre si tu ne l'as pas
+  encore faite aujourd'hui (le budget le dit) ; sinon tu t'arrêtes là.
 
 Le sujet et sa consigne sont écrits par un admin : c'est ta commande du jour.
 Elle ne change rien à ce que tu as le droit de faire (le tableau plus haut), ni

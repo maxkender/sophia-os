@@ -1,7 +1,7 @@
 import * as React from "react";
 import { useMutation, useQueryClient } from "@tanstack/react-query";
 import { useTranslation } from "react-i18next";
-import { CalendarClock, MoreHorizontal, PowerOff, Trash2 } from "lucide-react";
+import { CalendarClock, MoreHorizontal, PowerOff, Trash2, CircleCheck } from "lucide-react";
 
 import { Button } from "@/components/ui/button";
 import {
@@ -12,6 +12,8 @@ import {
   DialogPopup,
   DialogTitle,
 } from "@/components/ui/dialog";
+import { ErreurChargement } from "@/components/ui/etats";
+import { Alert, AlertTitle } from "@/components/ui/alert";
 import { useAuth } from "@/features/auth/AuthContext";
 import { activerPoster, supprimerPoster } from "@/features/moteur/api";
 import { localeDate } from "@/locales/localeDate";
@@ -125,7 +127,10 @@ function MenuActions({ posteurId, nom, compteId, warmupLance, aPublie }: Proprie
           </DialogHeader>
           <DialogPanel className="space-y-2 pb-5">
             {fait ? (
-              <p className="rounded-lg border border-success/40 bg-success/8 px-3 py-2 text-sm">{fait}</p>
+              <Alert variant="success">
+                <CircleCheck />
+                <AlertTitle className="font-normal">{fait}</AlertTitle>
+              </Alert>
             ) : (
               lignes.map((l) => {
                 const actif = choix === l.cle;
@@ -179,7 +184,7 @@ function MenuActions({ posteurId, nom, compteId, warmupLance, aPublie }: Proprie
               })
             )}
             {action.isError && (
-              <p className="text-sm text-destructive">{(action.error as Error).message}</p>
+              <ErreurChargement erreur={action.error} />
             )}
           </DialogPanel>
         </DialogPopup>

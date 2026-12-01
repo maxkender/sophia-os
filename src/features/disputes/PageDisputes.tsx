@@ -9,6 +9,8 @@ import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Input } from "@/components/ui/input";
 import { Segments } from "@/components/ui/segments";
 import { Textarea } from "@/components/ui/textarea";
+import { ErreurChargement } from "@/components/ui/etats";
+import { Alert, AlertDescription } from "@/components/ui/alert";
 import { DialogPaiement } from "@/features/paie/api-upwork/DialogPaiement";
 import { cn } from "@/lib/utils";
 
@@ -68,7 +70,7 @@ export function PageDisputes({ onglets = ONGLETS_DISPUTES }: { onglets?: readonl
         actif={onglet}
         onChange={choisir}
       />
-      {lu.error && <p className="text-sm text-destructive">{(lu.error as Error).message}</p>}
+      <ErreurChargement erreur={lu.error} />
       {lu.data && visibles.length === 0 && <p className="text-sm text-muted-foreground">{t("disputes.vide")}</p>}
       <div className="space-y-3">
         {visibles.map((c) => <CarteContestation key={c.id} c={c} conv={conversationDe(conv.data, { posteur: c.poster_id })} />)}
@@ -84,9 +86,11 @@ function RaisonKillSansPaie({ posterId }: { posterId: string }) {
   const lu = useQuery({ queryKey: ["disputes", "kill-sans-paie", posterId], queryFn: () => lireKillSansPaie(posterId) });
   if (!lu.data) return null;
   return (
-    <p className="rounded-md border border-warning/40 bg-warning/10 px-2 py-1" data-testid="raison-kill-sans-paie">
-      {t("disputes.killSansPaie", { raison: lu.data.raison, semaine: lu.data.semaine, montant: lu.data.montant ?? "?" })}
-    </p>
+    <Alert variant="warning" data-testid="raison-kill-sans-paie">
+      <AlertDescription className="text-foreground">
+        {t("disputes.killSansPaie", { raison: lu.data.raison, semaine: lu.data.semaine, montant: lu.data.montant ?? "?" })}
+      </AlertDescription>
+    </Alert>
   );
 }
 
@@ -141,7 +145,7 @@ function DossierContestation({ c }: { c: Contestation }) {
     },
   });
 
-  if (lu.error) return <p className="text-destructive">{(lu.error as Error).message}</p>;
+  if (lu.error) return <ErreurChargement erreur={lu.error} />;
   if (!lu.data) return <p className="text-muted-foreground">{t("disputes.chargement")}</p>;
   const d = lu.data;
   const p = proposerVerdict(d);
@@ -194,7 +198,7 @@ function DossierContestation({ c }: { c: Contestation }) {
         <Button size="sm" variant="outline" onClick={() => agir.mutate({ action: "rouvrir_contestation" })}>{t("disputes.actions.rouvrirContestation")}</Button>
       )}
       {message && <p className="text-xs text-muted-foreground">{message}</p>}
-      {agir.error && <p className="text-xs text-destructive">{(agir.error as Error).message}</p>}
+      <ErreurChargement erreur={agir.error} />
       {d.contestation.journal.length > 0 && (
         <details className="text-xs text-muted-foreground">
           <summary>{t("disputes.journal", { n: d.contestation.journal.length })}</summary>
@@ -271,7 +275,7 @@ function SectionPosts({ d, ouverte, onCompter }: { d: Dossier; ouverte: boolean;
               <>
                 {!p.url && (
                   <Input
-                    className="h-7 w-56"
+                    className="h-7 w-full sm:w-56"
                     placeholder="https://www.tiktok.com/…"
                     aria-label={t("disputes.posts.lienAAjouter")}
                     value={liens[p.id] ?? ""}
@@ -428,7 +432,7 @@ function Fermer({ verdictPropose, enCours, onFermer }: { verdictPropose: Verdict
         <option value="os_tort">{t("disputes.verdicts.os_tort")}</option>
         <option value="os_raison">{t("disputes.verdicts.os_raison")}</option>
       </select>
-      <Input className="h-9 w-72" placeholder={t("disputes.fermer.raison")} aria-label={t("disputes.fermer.raison")} value={raison} onChange={(e) => setRaison(e.target.value)} />
+      <Input className="h-9 w-full sm:w-72" placeholder={t("disputes.fermer.raison")} aria-label={t("disputes.fermer.raison")} value={raison} onChange={(e) => setRaison(e.target.value)} />
       <Button
         size="sm"
         variant="outline"
@@ -463,7 +467,7 @@ function TextesContestation() {
   return (
     <Card>
       <CardHeader>
-        <CardTitle className="text-base">{t("disputes.textes.titre")}</CardTitle>
+        <CardTitle>{t("disputes.textes.titre")}</CardTitle>
       </CardHeader>
       <CardContent className="space-y-3 text-sm">
         {(Object.keys(CLES_TEXTES_CONTESTATION) as CleTexteContestation[]).map((cle) => (
@@ -476,7 +480,7 @@ function TextesContestation() {
         <Button size="sm" disabled={Object.keys(brouillon).length === 0 || enregistrer.isPending} onClick={() => enregistrer.mutate()}>
           {t("disputes.textes.enregistrer")}
         </Button>
-        {enregistrer.error && <p className="text-xs text-destructive">{(enregistrer.error as Error).message}</p>}
+        <ErreurChargement erreur={enregistrer.error} />
       </CardContent>
     </Card>
   );

@@ -14,18 +14,23 @@ export interface Proposition extends CandidatSource {
   creeLe: string;
   /** Le nom du label proposé (ou du plus proche, pour un concept). */
   labelNom: string | null;
+  /** Le sujet de recherche auquel la carte répond (0853) ; `null` pour une recherche libre. */
+  sujetId: string | null;
+  /** Le sujet tel que l'admin l'a écrit : « weight loss, gym, fitness ». */
+  sujetNom: string | null;
 }
 
 export async function lirePropositions(): Promise<Proposition[]> {
   const { data, error } = await supabase
     .from("sources_candidats")
-    .select("id, handle_tiktok, langue, sorte, label_id, concept, pourquoi, risques, score, chiffres, exemples, piste, statut, raison_refus, note, created_at, labels(nom)")
+    .select("id, handle_tiktok, langue, sorte, label_id, concept, pourquoi, risques, score, chiffres, exemples, piste, statut, raison_refus, note, created_at, sujet_id, labels(nom), sources_sujets(sujet)")
     .in("statut", ["propose", "plus_tard"])
     .order("created_at", { ascending: false })
     .limit(2000);
   if (error) throw new Error(error.message);
-  return ((data ?? []) as unknown as (Record<string, unknown> & { created_at: string; labels: { nom: string } | null })[])
-    .map((l) => ({ ...versCandidat(l), creeLe: l.created_at, labelNom: l.labels?.nom ?? null }));
+  type Ligne = Record<string, unknown> & { created_at: string; sujet_id: string | null; labels: { nom: string } | null; sources_sujets: { sujet: string } | null };
+  return ((data ?? []) as unknown as Ligne[])
+    .map((l) => ({ ...versCandidat(l), creeLe: l.created_at, labelNom: l.labels?.nom ?? null, sujetId: l.sujet_id ?? null, sujetNom: l.sources_sujets?.sujet ?? null }));
 }
 
 /**
@@ -118,4 +123,20 @@ export function rangerPropositions(
   return [...parJour.entries()]
     .sort((a, b) => b[0].localeCompare(a[0]))
     .map(([jour, propositions]) => ({ jour, propositions: propositions.sort((a, b) => b.score - a.score || a.handle.localeCompare(b.handle)) }));
+}
+
+/**
+ * 30/11 (Adrien) : dans un jour, les cartes qui répondent à un sujet de recherche se rangent dans le cadre de leur
+ * sujet, à part des recherches libres. Les sujets gardent l'ordre de leur meilleure carte, les cartes celui du jour.
+ */
+export function parSujet(propositions: Proposition[]): { sujets: { id: string; sujet: string; propositions: Proposition[] }[]; libres: Proposition[] } {
+  const sujets: { id: string; sujet: string; propositions: Proposition[] }[] = [];
+  const libres: Proposition[] = [];
+  for (const p of propositions) {
+    if (!p.sujetId) { libres.push(p); continue; }
+    const cadre = sujets.find((s) => s.id === p.sujetId);
+    if (cadre) cadre.propositions.push(p);
+    else sujets.push({ id: p.sujetId, sujet: p.sujetNom ?? "Sujet de recherche", propositions: [p] });
+  }
+  return { sujets, libres };
 }

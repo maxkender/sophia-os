@@ -1,0 +1,149 @@
+{
+ "id": "dr-084",
+ "format": "liste",
+ "titre": {
+  "en": "5 things that were genuinely invented by teenagers",
+  "hu": "5 dolog, amit tényleg tinédzserek találtak fel",
+  "pt-BR": "5 coisas que foram inventadas por adolescentes"
+ },
+ "legendes": {
+  "en": "#history #inventions #facts #smarttok",
+  "hu": "#történelem #találmányok #érdekességek #tudás",
+  "pt-BR": "#história #invenções #curiosidades #aprender"
+ },
+ "musique": {
+  "titre": "original sound - LanguFilms",
+  "url": "https://www.tiktok.com/music/original-sound-7291278974100622112"
+ },
+ "notes": "Full test (accroche neuve) au format de ses listes à cerveau en IRM. Faits : Louis Braille (aveugle à 3-5 ans, système en 1824 à 15 ans) ; Chester Greenwood (15 ans, brevet 1877) ; George Nissen (16 ans, 1930) ; Frank Epperson (11 ans, 1905, brevet 1924, présenté comme une histoire) ; Joseph-Armand Bombardier (15 ans, 1922). Images Seedream. En, hu, pt-BR ; une couverture par langue.",
+ "slides": [
+  {
+   "type": "couverture",
+   "en": {
+    "titre": "5 things that were genuinely invented by teenagers",
+    "image": "images/cerveau-17.jpg",
+    "legende": "(not a joke)"
+   },
+   "hu": {
+    "titre": "5 dolog, amit tényleg tinédzserek találtak fel",
+    "image": "images/cerveau-19.jpg",
+    "legende": "(nem vicc)"
+   },
+   "pt-BR": {
+    "titre": "5 coisas que foram inventadas por adolescentes",
+    "image": "images/cerveau-21.jpg",
+    "legende": "(não é piada)"
+   }
+  },
+  {
+   "type": "item",
+   "en": {
+    "titre": "Braille",
+    "texte": "louis braille lost his sight in an accident as a small child. at 15, in 1824, he created the raised-dot alphabet blind people still read today",
+    "image": "images/braille.jpg"
+   },
+   "hu": {
+    "titre": "A Braille-írás",
+    "texte": "louis braille kisgyerekként egy balesetben elvesztette a látását. 15 évesen, 1824-ben megalkotta a kidomborodó pontokból álló írást, amit a vakok ma is olvasnak",
+    "image": "images/braille.jpg"
+   },
+   "pt-BR": {
+    "titre": "O braille",
+    "texte": "louis braille perdeu a visão num acidente quando era pequeno. aos 15 anos, em 1824, criou o alfabeto de pontos em relevo que os cegos leem até hoje",
+    "image": "images/braille.jpg"
+   }
+  },
+  {
+   "type": "item",
+   "en": {
+    "titre": "Earmuffs",
+    "texte": "chester greenwood was 15 when he bent some wire and had his grandmother sew on fur, because his ears froze while skating. he patented them in 1877",
+    "image": "images/cache-oreilles.jpg"
+   },
+   "hu": {
+    "titre": "A fülvédő",
+    "texte": "chester greenwood 15 éves volt, amikor drótot hajlított, a nagymamája pedig szőrmét varrt rá, mert korcsolyázás közben fázott a füle. 1877-ben szabadalmaztatta",
+    "image": "images/cache-oreilles.jpg"
+   },
+   "pt-BR": {
+    "titre": "O protetor de orelha",
+    "texte": "chester greenwood tinha 15 anos quando dobrou um arame e pediu pra avó costurar pele nele, porque as orelhas congelavam na patinação. ele patenteou em 1877",
+    "image": "images/cache-oreilles.jpg"
+   }
+  },
+  {
+   "type": "item",
+   "app": "sophia",
+   "en": {
+    "titre": "One lesson a day on Sophia",
+    "texte": "what i open instead of scrolling: one lesson, one quiz, done. history is full of people who started young",
+    "telephone": "accueil"
+   },
+   "hu": {
+    "titre": "Napi egy lecke a Sophián",
+    "texte": "amit görgetés helyett megnyitok: egy lecke, egy kvíz, kész. a történelem tele van fiatalon kezdőkkel",
+    "telephone": "accueil"
+   },
+   "pt-BR": {
+    "titre": "Uma lição por dia no Sophia",
+    "texte": "o que eu abro em vez de rolar o feed: uma lição, um quiz, pronto. a história tá cheia de gente que começou cedo",
+    "telephone": "accueil"
+   }
+  },
+  {
+   "type": "item",
+   "en": {
+    "titre": "The trampoline",
+    "texte": "george nissen built the first modern trampoline at 16, in 1930, from scrap iron and canvas in his parents' garage",
+    "image": "images/trampoline.jpg"
+   },
+   "hu": {
+    "titre": "A trambulin",
+    "texte": "george nissen 16 évesen, 1930-ban építette az első modern trambulint ócskavasból és vászonból a szülei garázsában",
+    "image": "images/trampoline.jpg"
+   },
+   "pt-BR": {
+    "titre": "A cama elástica",
+    "texte": "george nissen construiu a primeira cama elástica moderna aos 16 anos, em 1930, com ferro velho e lona na garagem dos pais",
+    "image": "images/trampoline.jpg"
+   }
+  },
+  {
+   "type": "item",
+   "en": {
+    "titre": "The popsicle",
+    "texte": "the story goes that frank epperson, 11, left a cup of soda with a stirring stick out on a cold night in 1905. he patented the idea in 1924",
+    "image": "images/glace-baton.jpg"
+   },
+   "hu": {
+    "titre": "A pálcikás jégkrém",
+    "texte": "a történet szerint a 11 éves frank epperson 1905-ben egy hideg éjszakán kint hagyott egy pohár üdítőt, benne egy keverőpálcával. 1924-ben szabadalmaztatta az ötletet",
+    "image": "images/glace-baton.jpg"
+   },
+   "pt-BR": {
+    "titre": "O picolé",
+    "texte": "dizem que frank epperson, de 11 anos, deixou um copo de refrigerante com um palitinho do lado de fora numa noite fria de 1905. ele patenteou a ideia em 1924",
+    "image": "images/glace-baton.jpg"
+   }
+  },
+  {
+   "type": "item",
+   "en": {
+    "titre": "The snowmobile",
+    "texte": "joseph-armand bombardier was 15 in 1922 when he built a sled pushed by a propeller and a car engine. his company later made snowmobiles famous",
+    "image": "images/motoneige.jpg"
+   },
+   "hu": {
+    "titre": "A motoros szán",
+    "texte": "joseph-armand bombardier 15 éves volt 1922-ben, amikor épített egy szánt, amit légcsavar és egy autómotor hajtott. a cége később a motoros szánt tette híressé",
+    "image": "images/motoneige.jpg"
+   },
+   "pt-BR": {
+    "titre": "O snowmobile",
+    "texte": "joseph-armand bombardier tinha 15 anos em 1922 quando construiu um trenó movido a hélice e motor de carro. depois, a empresa dele tornou o snowmobile famoso",
+    "image": "images/motoneige.jpg"
+   }
+  }
+ ],
+ "type_bleo": "full_test"
+}

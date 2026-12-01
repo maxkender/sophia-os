@@ -109,11 +109,20 @@ export function langueSite(langue: string | null | undefined): string {
 }
 
 /**
- * Le lien de l'email (J0, J+2, J+5, toutes les langues) : 10/11 (Max), le site
- * vik-studios-creators.com, page /{lang}/creators/slideshow, avec ?ref= (le code du parrain).
+ * L'ancien lien (10/11) : le site vik-studios-creators.com, page /{lang}/creators/slideshow, avec ?ref=. Plus utilisé
+ * par les emails depuis le 30/11 (lienJoin), gardé pour les liens déjà envoyés.
  */
 export function lienCreators(langue: string | null | undefined, code: string): string {
   return `${URL_SITE}/${langueSite(langue)}/creators/slideshow?ref=${encodeURIComponent(code)}`;
+}
+
+/**
+ * 30/11 (Max) : le lien des emails de parrainage (J0, J+2, J+5, relance) va directement sur Join,
+ * join.vikstudios.com/?ref=<code du parrain>, sans passer par l'ancien site.
+ */
+export const JOIN_URL_PARRAINAGE = "https://join.vikstudios.com";
+export function lienJoin(code: string): string {
+  return `${JOIN_URL_PARRAINAGE}/?ref=${encodeURIComponent(code.trim().toUpperCase())}`;
 }
 
 export interface DonneesEmail {
@@ -161,3 +170,23 @@ ${t.signature.map((s) => `<tr><td style="font-size:15px;line-height:1.4">${echap
 export function prochaineEtape(envoyes: number): EtapeEmail | null {
   return envoyes === 0 ? 0 : envoyes === 1 ? 2 : envoyes === 2 ? 5 : null;
 }
+
+/**
+ * 30/11 : les ouvertures et les clics relus chez Brevo (ils ne remontaient plus depuis le 10/11). Un seul événement
+ * par message et par type, le plus ancien (la première ouverture, le premier clic).
+ */
+export function premiersEvenements(
+  evenements: readonly { messageId?: string; event?: string; date?: string }[],
+): { messageId: string; type: "ouvert" | "clique"; at: string }[] {
+  const parCle = new Map<string, { messageId: string; type: "ouvert" | "clique"; at: string }>();
+  for (const e of evenements) {
+    const type = e.event === "opened" ? "ouvert" : e.event === "clicks" ? "clique" : null;
+    if (!type || !e.messageId || !e.date || Number.isNaN(Date.parse(e.date))) continue;
+    const at = new Date(e.date).toISOString();
+    const cle = `${e.messageId}|${type}`;
+    const deja = parCle.get(cle);
+    if (!deja || at < deja.at) parCle.set(cle, { messageId: e.messageId, type, at });
+  }
+  return [...parCle.values()];
+}
+

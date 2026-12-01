@@ -4,6 +4,7 @@ import { Ban, ChevronDown, ExternalLink } from "lucide-react";
 
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
+import { ErreurChargement } from "@/components/ui/etats";
 import { CelluleContrat } from "@/features/paie/TableauPaie";
 
 import { lireContratsATerminer, marquerContratTermine, type ContratATerminer } from "./contratsATerminer";
@@ -77,7 +78,7 @@ function Ligne({ c, lundi }: { c: ContratATerminer; lundi: string }) {
           </Button>
         )}
       </div>
-      {basculer.isError && <p className="w-full text-xs text-destructive">{(basculer.error as Error).message}</p>}
+      <ErreurChargement erreur={basculer.error} />
     </li>
   );
 }

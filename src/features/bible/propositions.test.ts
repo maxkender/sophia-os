@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
 
-import { compterPropositions, jourDe, jourEnLettres, type Proposition, rangerPropositions } from "./propositions";
+import { compterPropositions, jourDe, jourEnLettres, parSujet, type Proposition, rangerPropositions } from "./propositions";
 import { sectionDuLabel } from "./sources";
 import type { CarteLabel } from "./moodboard";
 import type { LabelBible } from "./types";
@@ -11,7 +11,7 @@ const ATALA = "00000000-0000-4000-8000-000000000004";
 
 const proposition = (o: Partial<Proposition>): Proposition => ({
   id: "p1", handle: "un.compte", langue: "en", sorte: "label", labelId: "L1", labelNom: "smart_girl", concept: null, pourquoi: "", risques: null, score: 50,
-  piste: "accroches", statut: "propose", raisonRefus: null, note: null, creeLe: "2026-11-19T07:00:00Z",
+  piste: "accroches", statut: "propose", raisonRefus: null, note: null, creeLe: "2026-11-19T07:00:00Z", sujetId: null, sujetNom: null,
   chiffres: { posts: null, slideshows: null, vuesMediane: null, vuesMax: null, posts10k: null, posts100k: null, abonnes: null, postsTotal: null, dernierSlideshow: null, releveLe: null },
   exemples: [], ...o,
 });
@@ -53,6 +53,27 @@ describe("les propositions de l'éclaireur, par jour", () => {
     expect(handles({ section: "micabo" }).flatMap((j) => j[1])).toEqual(["etude"]);
     // Un concept n'a pas de label : il n'est d'aucune app.
     expect(handles({ section: "sans" }).flatMap((j) => j[1])).toEqual(["matin"]);
+  });
+});
+
+describe("les cartes d'un sujet de recherche, dans leur cadre", () => {
+  it("les cartes d'un même sujet vont ensemble, dans l'ordre du jour ; les recherches libres restent à part", () => {
+    const g = parSujet([
+      proposition({ id: "a", handle: "poids", sujetId: "S1", sujetNom: "weight loss, gym, fitness" }),
+      proposition({ id: "b", handle: "libre" }),
+      proposition({ id: "c", handle: "tdah", sujetId: "S2", sujetNom: "contenu pour adhd" }),
+      proposition({ id: "d", handle: "salle", sujetId: "S1", sujetNom: "weight loss, gym, fitness" }),
+    ]);
+    expect(g.sujets.map((s) => [s.sujet, s.propositions.map((p) => p.handle)])).toEqual([
+      ["weight loss, gym, fitness", ["poids", "salle"]],
+      ["contenu pour adhd", ["tdah"]],
+    ]);
+    expect(g.libres.map((p) => p.handle)).toEqual(["libre"]);
+  });
+
+  it("sans sujet, tout est libre ; un sujet dont le nom n'a pas été lu garde un cadre", () => {
+    expect(parSujet([proposition({})])).toEqual({ sujets: [], libres: [proposition({})] });
+    expect(parSujet([proposition({ sujetId: "S9" })]).sujets[0].sujet).toBe("Sujet de recherche");
   });
 });
 

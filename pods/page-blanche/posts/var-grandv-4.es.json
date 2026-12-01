@@ -30,23 +30,23 @@
    "images": {
     "I1": {
      "remplacer": {
-      "source": "sources/os_0d28f7d4.jpg",
+      "source": "sources/os_16767d8f.jpg",
       "boite": [
        0,
        0,
-       2048,
-       2048
+       2368,
+       1760
       ]
      }
     },
     "I2": {
      "remplacer": {
-      "source": "sources/os_24e05be4.jpg",
+      "source": "sources/os_080e99c7.jpg",
       "boite": [
        0,
        0,
-       1504,
-       2784
+       1760,
+       2368
       ]
      }
     }

@@ -1,0 +1,601 @@
+{
+ "id": "th-006",
+ "type_bleo": "full_test",
+ "source": {
+  "url": "https://www.tiktok.com/@thinkuke/photo/7698401560526589197",
+  "vues": 292700,
+  "publie_le": "2026-10-19",
+  "accroche": "7 niche habits of superintelligent people (variante : highly intelligent people)"
+ },
+ "titre": {
+  "en": "7 niche habits of highly intelligent people",
+  "sr": "7 neobičnih navika veoma inteligentnih ljudi",
+  "hu": "a nagyon intelligens emberek 7 különös szokása",
+  "it": "7 abitudini di nicchia delle persone molto intelligenti",
+  "ro": "7 obiceiuri de nișă ale oamenilor foarte inteligenți",
+  "de": "7 ungewöhnliche Gewohnheiten hochintelligenter Menschen",
+  "tr": "çok zeki insanların 7 niş alışkanlığı",
+  "lv": "7 nišas ieradumi ļoti gudriem cilvēkiem",
+  "pt-BR": "7 hábitos de nicho de pessoas muito inteligentes",
+  "sk": "7 netypických zvykov veľmi inteligentných ľudí",
+  "cs": "7 netypických zvyků velmi inteligentních lidí",
+  "hr": "7 neobičnih navika vrlo inteligentnih ljudi",
+  "lt": "7 neįprasti labai protingų žmonių įpročiai",
+  "pl": "7 niszowych nawyków bardzo inteligentnych ludzi"
+ },
+ "legendes": {
+  "en": "#personaldevelopment #habits #selfimprovement #brainreset #learning",
+  "sr": "#licnirazvoj #navike #samorazvoj #ucenje #hobi",
+  "hu": "#önfejlesztés #szokások #személyiségfejlesztés #tanulás #hobbi",
+  "it": "#crescitapersonale #abitudini #miglioramentopersonale #imparare #hobby",
+  "ro": "#dezvoltarepersonala #obiceiuri #autodezvoltare #invatare #hobby",
+  "de": "#persönlichkeitsentwicklung #gewohnheiten #selbstverbesserung #lernen #hobbies",
+  "tr": "#kişiselgelişim #alışkanlıklar #kendinigeliştir #öğrenme #hobi",
+  "lv": "#pašattīstība #ieradumi #personībasizaugsme #mācīšanās #hobiji",
+  "pt-BR": "#desenvolvimentopessoal #habitos #autoconhecimento #aprendizado #hobbies",
+  "sk": "#osobnyrozvoj #zvyky #sebazdokonalovanie #ucenie #hobby",
+  "cs": "#osobnirozvoj #zvyky #seberozvoj #uceni #konicky",
+  "hr": "#osobnirazvoj #navike #samorazvoj #ucenje #hobi",
+  "lt": "#asmeninistobulejimas #iprociai #saviugda #mokymasis #hobis",
+  "pl": "#rozwojosobisty #nawyki #samorozwoj #nauka #hobby"
+ },
+ "musique": {
+  "titre": "original sound",
+  "url": "https://www.tiktok.com/music/original-sound-7338361942392048385"
+ },
+ "notes": "Full test (boîte vide, 30/11) dans sa famille prouvée « 7 niche habits of superintelligent people » (292,7 k le 19/10), variante « highly intelligent people » à 7 habitudes ; habitudes à nous. Sources : « salary » vient du latin salarium, dérivé de sal (sel), et « disaster » de l'italien disastro, « mauvaise étoile » (Online Etymology Dictionary) ; le téléphone simplement posé sur le bureau réduit la mémoire de travail disponible : Ward, Duke, Gneezy et Bos, « Brain Drain », Journal of the Association for Consumer Research, 2017. La toile de la slide « one poem by heart » est la copie par Manet de « La Barque de Dante » (Dante, l'Enfer). Artura en dernière habitude (« the story behind the painting »). 14 langues traduites à la main (30/11).",
+ "oeuvres": {
+  "images/oeuvres/tuileries-printemps.jpg": {
+   "musee": "The Met",
+   "id": "437313",
+   "titre": "The Garden of the Tuileries on a Spring Morning",
+   "artiste": "Camille Pissarro",
+   "date": "1899",
+   "url": "https://www.metmuseum.org/art/collection/search/437313"
+  },
+  "images/oeuvres/venise-bacino.jpg": {
+   "musee": "The Met",
+   "id": "436596",
+   "titre": "Venice from the Bacino di San Marco",
+   "artiste": "Francesco Guardi",
+   "date": "ca. 1765–75",
+   "url": "https://www.metmuseum.org/art/collection/search/436596"
+  },
+  "images/oeuvres/femme-lisant-corot.jpg": {
+   "musee": "The Met",
+   "id": "435991",
+   "titre": "A Woman Reading",
+   "artiste": "Camille Corot",
+   "date": "1869 and 1870",
+   "url": "https://www.metmuseum.org/art/collection/search/435991"
+  },
+  "images/oeuvres/la-mare.jpg": {
+   "musee": "The Met",
+   "id": "459115",
+   "titre": "The Pond (La Mare)",
+   "artiste": "Théodore Rousseau",
+   "date": "1855",
+   "url": "https://www.metmuseum.org/art/collection/search/459115"
+  },
+  "images/oeuvres/jeune-femme-tricotant.jpg": {
+   "musee": "The Met",
+   "id": "437159",
+   "titre": "Young Woman Knitting",
+   "artiste": "Berthe Morisot",
+   "date": "ca. 1883",
+   "url": "https://www.metmuseum.org/art/collection/search/437159"
+  },
+  "images/oeuvres/copie-delacroix.jpg": {
+   "musee": "The Met",
+   "id": "436949",
+   "titre": "Copy after Delacroix's \"Bark of Dante\"",
+   "artiste": "Edouard Manet",
+   "date": "ca. 1859",
+   "url": "https://www.metmuseum.org/art/collection/search/436949"
+  },
+  "images/oeuvres/architecte-goya.jpg": {
+   "musee": "The Met",
+   "id": "436544",
+   "titre": "Tiburcio Pérez y Cuervo (1785/86–1841), the Architect",
+   "artiste": "Goya (Francisco de Goya y Lucientes)",
+   "date": "1820",
+   "url": "https://www.metmuseum.org/art/collection/search/436544"
+  },
+  "images/oeuvres/servante-endormie.jpg": {
+   "musee": "The Met",
+   "id": "437878",
+   "titre": "A Maid Asleep",
+   "artiste": "Johannes Vermeer",
+   "date": "ca. 1656–57",
+   "url": "https://www.metmuseum.org/art/collection/search/437878"
+  }
+ },
+ "slides": [
+  {
+   "type": "couverture",
+   "image": "images/oeuvres/tuileries-printemps.jpg",
+   "en": {
+    "titre": "7 niche habits of\nhighly intelligent people",
+    "legende": "(try them)"
+   },
+   "sr": {
+    "titre": "7 neobičnih navika\nveoma inteligentnih ljudi",
+    "legende": "(isprobaj ih)"
+   },
+   "hu": {
+    "titre": "a nagyon intelligens emberek\n7 különös szokása",
+    "legende": "(próbáld ki őket)"
+   },
+   "it": {
+    "titre": "7 abitudini di nicchia\ndelle persone molto intelligenti",
+    "legende": "(provale)"
+   },
+   "ro": {
+    "titre": "7 obiceiuri de nișă\nale oamenilor foarte inteligenți",
+    "legende": "(încearcă-le)"
+   },
+   "de": {
+    "titre": "7 ungewöhnliche Gewohnheiten\nhochintelligenter Menschen",
+    "legende": "(probier sie aus)"
+   },
+   "tr": {
+    "titre": "çok zeki insanların\n7 niş alışkanlığı",
+    "legende": "(dene)"
+   },
+   "lv": {
+    "titre": "7 nišas ieradumi\nļoti gudriem cilvēkiem",
+    "legende": "(izmēģini tos)"
+   },
+   "pt-BR": {
+    "titre": "7 hábitos de nicho\nde pessoas muito inteligentes",
+    "legende": "(teste)"
+   },
+   "sk": {
+    "titre": "7 netypických zvykov\nveľmi inteligentných ľudí",
+    "legende": "(vyskúšaj ich)"
+   },
+   "cs": {
+    "titre": "7 netypických zvyků\nvelmi inteligentních lidí",
+    "legende": "(vyzkoušej je)"
+   },
+   "hr": {
+    "titre": "7 neobičnih navika\nvrlo inteligentnih ljudi",
+    "legende": "(isprobaj ih)"
+   },
+   "lt": {
+    "titre": "7 neįprasti labai protingų\nžmonių įpročiai",
+    "legende": "(išbandyk)"
+   },
+   "pl": {
+    "titre": "7 niszowych nawyków\nbardzo inteligentnych ludzi",
+    "legende": "(wypróbuj je)"
+   }
+  },
+  {
+   "type": "habitude",
+   "image": "images/oeuvres/venise-bacino.jpg",
+   "mise": "large",
+   "en": {
+    "titre": "where words come from",
+    "texte": "they look up where words come from. \"salary\" comes from the latin for salt, \"disaster\" means a bad star. once you know the story, you never forget the word."
+   },
+   "sr": {
+    "titre": "odakle dolaze reči",
+    "texte": "proveravaju odakle dolaze reči. „salary“ dolazi od latinske reči za so, a „disaster“ znači loša zvezda. kad znaš priču, reč više nikad ne zaboraviš."
+   },
+   "hu": {
+    "titre": "honnan jönnek a szavak",
+    "texte": "utánanéznek, honnan jönnek a szavak. a „salary“ a só latin nevéből ered, a „disaster“ rossz csillagot jelent. ha ismered a történetet, a szót sosem felejted el."
+   },
+   "it": {
+    "titre": "da dove vengono le parole",
+    "texte": "cercano da dove vengono le parole. \"salario\" viene dal latino per sale, \"disastro\" vuol dire cattiva stella. quando conosci la storia, la parola non la dimentichi più."
+   },
+   "ro": {
+    "titre": "de unde vin cuvintele",
+    "texte": "caută de unde vin cuvintele. „salariu“ vine de la cuvântul latin pentru sare, iar „dezastru“ înseamnă stea rea. când știi povestea, nu mai uiți niciodată cuvântul."
+   },
+   "de": {
+    "titre": "woher Wörter kommen",
+    "texte": "sie schlagen nach, woher Wörter kommen. „Salär“ kommt vom lateinischen Wort für Salz, „Desaster“ heißt böser Stern. wer die Geschichte kennt, vergisst das Wort nie wieder."
+   },
+   "tr": {
+    "titre": "kelimeler nereden geliyor",
+    "texte": "kelimelerin kökenine bakarlar. „maaş“ anlamındaki „salary“ latincede tuz demek olan kelimeden gelir, „felaket“ anlamındaki „disaster“ kötü yıldız demektir. hikâyesini bilince kelimeyi hiç unutmazsın."
+   },
+   "lv": {
+    "titre": "no kurienes nāk vārdi",
+    "texte": "viņi noskaidro, no kurienes nāk vārdi. „salary“ cēlies no latīņu vārda „sāls“, bet „disaster“ nozīmē sliktu zvaigzni. kad zini stāstu, vārdu vairs neaizmirsti."
+   },
+   "pt-BR": {
+    "titre": "de onde vêm as palavras",
+    "texte": "eles pesquisam de onde vêm as palavras. \"salário\" vem do latim para sal, \"desastre\" quer dizer estrela ruim. quando você conhece a história, nunca mais esquece a palavra."
+   },
+   "sk": {
+    "titre": "odkiaľ pochádzajú slová",
+    "texte": "zisťujú, odkiaľ pochádzajú slová. anglické „salary“ pochádza z latinského slova pre soľ a „disaster“ znamená zlá hviezda. keď poznáš príbeh, slovo už nezabudneš."
+   },
+   "cs": {
+    "titre": "odkud pocházejí slova",
+    "texte": "zjišťují, odkud pocházejí slova. anglické „salary“ pochází z latinského slova pro sůl a „disaster“ znamená špatná hvězda. když znáš příběh, slovo už nezapomeneš."
+   },
+   "hr": {
+    "titre": "odakle dolaze riječi",
+    "texte": "provjeravaju odakle dolaze riječi. „salary“ dolazi od latinske riječi za sol, a „disaster“ znači loša zvijezda. kad znaš priču, riječ više nikad ne zaboraviš."
+   },
+   "lt": {
+    "titre": "iš kur kilę žodžiai",
+    "texte": "jie pasidomi, iš kur kilę žodžiai. „salary“ kilęs iš lotyniško žodžio „druska“, o „disaster“ reiškia blogą žvaigždę. kai žinai istoriją, žodžio niekada nepamiršti."
+   },
+   "pl": {
+    "titre": "skąd się biorą słowa",
+    "texte": "sprawdzają, skąd się biorą słowa. „salary“ pochodzi od łacińskiego słowa oznaczającego sól, a „disaster“ to zła gwiazda. kiedy znasz historię, nigdy nie zapomnisz słowa."
+   }
+  },
+  {
+   "type": "habitude",
+   "image": "images/oeuvres/femme-lisant-corot.jpg",
+   "mise": "colonne",
+   "en": {
+    "titre": "reading the footnotes",
+    "texte": "the best part of a book is often at the bottom of the page. footnotes are where authors admit doubts, settle arguments and hide the stories that didn't fit."
+   },
+   "sr": {
+    "titre": "čitanje fusnota",
+    "texte": "najbolji deo knjige često je na dnu strane. u fusnotama autori priznaju sumnje, rešavaju rasprave i kriju priče koje nisu stale u tekst."
+   },
+   "hu": {
+    "titre": "a lábjegyzetek olvasása",
+    "texte": "egy könyv legjobb része gyakran az oldal alján van. a lábjegyzetekben vallják be a szerzők a kételyeiket, ott zárnak le vitákat, és ott rejtik el a kimaradt történeteket."
+   },
+   "it": {
+    "titre": "leggere le note",
+    "texte": "la parte migliore di un libro spesso è in fondo alla pagina. nelle note gli autori ammettono i dubbi, chiudono le discussioni e nascondono le storie che non ci stavano."
+   },
+   "ro": {
+    "titre": "cititul notelor de subsol",
+    "texte": "cea mai bună parte a unei cărți e adesea jos pe pagină. în notele de subsol autorii își recunosc îndoielile, închid dispute și ascund poveștile care n-au încăput."
+   },
+   "de": {
+    "titre": "Fußnoten lesen",
+    "texte": "das Beste an einem Buch steht oft unten auf der Seite. in Fußnoten geben Autoren Zweifel zu, klären Streitfragen und verstecken die Geschichten, die nicht reingepasst haben."
+   },
+   "tr": {
+    "titre": "dipnotları okumak",
+    "texte": "bir kitabın en iyi kısmı çoğu zaman sayfanın altındadır. yazarlar dipnotlarda şüphelerini itiraf eder, tartışmaları kapatır ve sığmayan hikâyeleri saklar."
+   },
+   "lv": {
+    "titre": "zemsvītras piezīmju lasīšana",
+    "texte": "grāmatas labākā daļa bieži ir lapas apakšā. zemsvītras piezīmēs autori atzīst šaubas, izšķir strīdus un paslēpj stāstus, kas tekstā neietilpa."
+   },
+   "pt-BR": {
+    "titre": "ler as notas de rodapé",
+    "texte": "a melhor parte de um livro muitas vezes fica no pé da página. é nas notas de rodapé que os autores admitem dúvidas, encerram discussões e escondem as histórias que não couberam."
+   },
+   "sk": {
+    "titre": "čítanie poznámok pod čiarou",
+    "texte": "najlepšia časť knihy je často na spodku strany. v poznámkach pod čiarou autori priznávajú pochybnosti, uzatvárajú spory a skrývajú príbehy, ktoré sa nezmestili."
+   },
+   "cs": {
+    "titre": "čtení poznámek pod čarou",
+    "texte": "nejlepší část knihy je často dole na stránce. v poznámkách pod čarou autoři přiznávají pochybnosti, uzavírají spory a schovávají příběhy, které se nevešly."
+   },
+   "hr": {
+    "titre": "čitanje fusnota",
+    "texte": "najbolji dio knjige često je na dnu stranice. u fusnotama autori priznaju sumnje, rješavaju rasprave i skrivaju priče koje nisu stale u tekst."
+   },
+   "lt": {
+    "titre": "išnašų skaitymas",
+    "texte": "geriausia knygos dalis dažnai būna puslapio apačioje. išnašose autoriai prisipažįsta abejoję, užbaigia ginčus ir paslepia istorijas, kurios netilpo."
+   },
+   "pl": {
+    "titre": "czytanie przypisów",
+    "texte": "najlepsza część książki często jest na dole strony. w przypisach autorzy przyznają się do wątpliwości, rozstrzygają spory i chowają historie, które się nie zmieściły."
+   }
+  },
+  {
+   "type": "habitude",
+   "image": "images/oeuvres/la-mare.jpg",
+   "mise": "large",
+   "en": {
+    "titre": "friends much older than them",
+    "texte": "they keep friends twenty or forty years older. it's the easiest way to get advice from someone who has already lived through what they're scared of."
+   },
+   "sr": {
+    "titre": "prijatelji mnogo stariji od njih",
+    "texte": "imaju prijatelje dvadeset ili četrdeset godina starije. to je najlakši način da dobiju savet od nekoga ko je već prošao kroz ono čega se oni plaše."
+   },
+   "hu": {
+    "titre": "náluk sokkal idősebb barátok",
+    "texte": "vannak húsz-negyven évvel idősebb barátaik. így kaphatnak a legkönnyebben tanácsot valakitől, aki már átélte azt, amitől ők félnek."
+   },
+   "it": {
+    "titre": "amici molto più grandi",
+    "texte": "hanno amici di venti o quarant'anni più grandi. è il modo più semplice per avere consigli da chi ha già vissuto proprio ciò che li spaventa."
+   },
+   "ro": {
+    "titre": "prieteni mult mai în vârstă",
+    "texte": "au prieteni cu douăzeci sau patruzeci de ani mai mari. e cel mai simplu mod de a primi sfaturi de la cineva care a trecut deja prin ce îi sperie pe ei."
+   },
+   "de": {
+    "titre": "viel ältere Freunde",
+    "texte": "sie haben Freunde, die zwanzig oder vierzig Jahre älter sind. so bekommen sie am einfachsten Rat von jemandem, der schon erlebt hat, wovor sie Angst haben."
+   },
+   "tr": {
+    "titre": "kendilerinden çok büyük arkadaşlar",
+    "texte": "yirmi ya da kırk yaş büyük arkadaşları vardır. korktukları şeyi zaten yaşamış birinden tavsiye almanın en kolay yolu budur."
+   },
+   "lv": {
+    "titre": "daudz vecāki draugi",
+    "texte": "viņiem ir draugi, kas ir divdesmit vai četrdesmit gadus vecāki. tas ir vieglākais veids, kā saņemt padomu no kāda, kurš jau ir piedzīvojis to, no kā viņi baidās."
+   },
+   "pt-BR": {
+    "titre": "amigos bem mais velhos",
+    "texte": "eles têm amigos vinte ou quarenta anos mais velhos. é o jeito mais fácil de ouvir conselhos de alguém que já passou pelo que eles têm medo de viver."
+   },
+   "sk": {
+    "titre": "oveľa starší priatelia",
+    "texte": "majú priateľov o dvadsať či štyridsať rokov starších. je to najľahší spôsob, ako dostať radu od niekoho, kto už prežil to, čoho sa oni boja."
+   },
+   "cs": {
+    "titre": "o hodně starší přátelé",
+    "texte": "mají přátele o dvacet nebo čtyřicet let starší. je to nejsnazší způsob, jak dostat radu od někoho, kdo už prožil to, čeho se oni bojí."
+   },
+   "hr": {
+    "titre": "prijatelji puno stariji od njih",
+    "texte": "imaju prijatelje dvadeset ili četrdeset godina starije. to je najlakši način da dobiju savjet od nekoga tko je već prošao kroz ono čega se oni boje."
+   },
+   "lt": {
+    "titre": "daug vyresni draugai",
+    "texte": "jie turi draugų, dvidešimt ar keturiasdešimt metų vyresnių. tai lengviausias būdas gauti patarimą iš žmogaus, kuris jau išgyveno tai, ko jie bijo."
+   },
+   "pl": {
+    "titre": "dużo starsi przyjaciele",
+    "texte": "mają przyjaciół starszych o dwadzieścia czy czterdzieści lat. to najprostszy sposób, żeby dostać radę od kogoś, kto już przeżył to, czego oni się boją."
+   }
+  },
+  {
+   "type": "habitude",
+   "image": "images/oeuvres/jeune-femme-tricotant.jpg",
+   "mise": "colonne",
+   "en": {
+    "titre": "making things with their hands",
+    "texte": "knitting, cooking, fixing a chair. work with their hands gives the brain a problem it can see, and some of their best ideas show up halfway through."
+   },
+   "sr": {
+    "titre": "rad rukama",
+    "texte": "pletenje, kuvanje, popravka stolice. rad rukama daje mozgu problem koji može da vidi, a neke od najboljih ideja dođu im usred posla."
+   },
+   "hu": {
+    "titre": "kézzel alkotni",
+    "texte": "kötés, főzés, egy szék megjavítása. a kétkezi munka olyan feladatot ad az agynak, amit lát is, és a legjobb ötleteik egy része munka közben jön."
+   },
+   "it": {
+    "titre": "fare cose con le mani",
+    "texte": "lavorare a maglia, cucinare, aggiustare una sedia. il lavoro manuale dà al cervello un problema che può vedere, e alcune delle loro idee migliori arrivano a metà."
+   },
+   "ro": {
+    "titre": "lucrul cu mâinile",
+    "texte": "tricotat, gătit, reparat un scaun. lucrul cu mâinile îi dă creierului o problemă pe care o poate vedea, iar unele dintre cele mai bune idei le vin pe la jumătate."
+   },
+   "de": {
+    "titre": "mit den Händen arbeiten",
+    "texte": "Stricken, Kochen, einen Stuhl reparieren. Handarbeit gibt dem Gehirn ein Problem, das es sehen kann, und einige ihrer besten Ideen kommen mittendrin."
+   },
+   "tr": {
+    "titre": "elleriyle bir şey yapmak",
+    "texte": "örgü örmek, yemek yapmak, bir sandalyeyi tamir etmek. el işi beyne görebileceği bir problem verir ve en iyi fikirlerinin bazıları işin ortasında gelir."
+   },
+   "lv": {
+    "titre": "darīt kaut ko ar rokām",
+    "texte": "adīšana, ēst gatavošana, krēsla labošana. darbs ar rokām dod smadzenēm problēmu, ko tās var redzēt, un dažas no labākajām idejām atnāk pašā darba vidū."
+   },
+   "pt-BR": {
+    "titre": "fazer coisas com as mãos",
+    "texte": "tricotar, cozinhar, consertar uma cadeira. o trabalho manual dá ao cérebro um problema que ele consegue ver, e algumas das melhores ideias aparecem no meio do caminho."
+   },
+   "sk": {
+    "titre": "tvorenie rukami",
+    "texte": "pletenie, varenie, oprava stoličky. práca rukami dá mozgu problém, ktorý vidí, a niektoré ich najlepšie nápady prídu uprostred roboty."
+   },
+   "cs": {
+    "titre": "tvoření rukama",
+    "texte": "pletení, vaření, oprava židle. práce rukama dá mozku problém, který vidí, a některé jejich nejlepší nápady přijdou uprostřed práce."
+   },
+   "hr": {
+    "titre": "rad rukama",
+    "texte": "pletenje, kuhanje, popravak stolice. rad rukama daje mozgu problem koji može vidjeti, a neke od najboljih ideja dođu im usred posla."
+   },
+   "lt": {
+    "titre": "darbas rankomis",
+    "texte": "mezgimas, maisto gaminimas, kėdės taisymas. darbas rankomis duoda smegenims problemą, kurią jos mato, o kai kurios geriausios idėjos ateina darbo viduryje."
+   },
+   "pl": {
+    "titre": "robienie czegoś rękami",
+    "texte": "robienie na drutach, gotowanie, naprawa krzesła. praca rękami daje mózgowi problem, który widać, a niektóre z ich najlepszych pomysłów przychodzą w połowie."
+   }
+  },
+  {
+   "type": "habitude",
+   "image": "images/oeuvres/copie-delacroix.jpg",
+   "mise": "large",
+   "en": {
+    "titre": "one poem by heart",
+    "texte": "every month they learn one poem by heart. it takes ten minutes a day, and years later the lines still come back exactly when they need them."
+   },
+   "sr": {
+    "titre": "jedna pesma napamet",
+    "texte": "svakog meseca nauče jednu pesmu napamet. to traje deset minuta dnevno, a godinama kasnije stihovi se vrate baš kad im zatrebaju."
+   },
+   "hu": {
+    "titre": "egy vers kívülről",
+    "texte": "minden hónapban megtanulnak kívülről egy verset. napi tíz perc, és évekkel később is pont akkor jutnak eszükbe a sorok, amikor szükségük van rájuk."
+   },
+   "it": {
+    "titre": "una poesia a memoria",
+    "texte": "ogni mese imparano una poesia a memoria. bastano dieci minuti al giorno, e anni dopo i versi tornano proprio quando servono."
+   },
+   "ro": {
+    "titre": "o poezie pe de rost",
+    "texte": "în fiecare lună învață o poezie pe de rost. durează zece minute pe zi, iar ani mai târziu versurile le revin exact când au nevoie de ele."
+   },
+   "de": {
+    "titre": "ein Gedicht auswendig",
+    "texte": "jeden Monat lernen sie ein Gedicht auswendig. das dauert zehn Minuten am Tag, und Jahre später kommen die Zeilen genau dann zurück, wenn sie sie brauchen."
+   },
+   "tr": {
+    "titre": "ezbere bir şiir",
+    "texte": "her ay bir şiiri ezberlerler. günde on dakika sürer ve yıllar sonra dizeler tam ihtiyaç duydukları anda akıllarına gelir."
+   },
+   "lv": {
+    "titre": "viens dzejolis no galvas",
+    "texte": "katru mēnesi viņi iemācās no galvas vienu dzejoli. tas prasa desmit minūtes dienā, un pēc gadiem rindas atgriežas tieši tad, kad tās vajag."
+   },
+   "pt-BR": {
+    "titre": "um poema de cor",
+    "texte": "todo mês eles decoram um poema. leva dez minutos por dia, e anos depois os versos voltam exatamente quando eles precisam."
+   },
+   "sk": {
+    "titre": "jedna báseň naspamäť",
+    "texte": "každý mesiac sa naučia jednu báseň naspamäť. zaberie to desať minút denne a po rokoch sa verše vrátia presne vtedy, keď ich potrebujú."
+   },
+   "cs": {
+    "titre": "jedna báseň zpaměti",
+    "texte": "každý měsíc se naučí jednu báseň zpaměti. zabere to deset minut denně a po letech se verše vrátí přesně ve chvíli, kdy je potřebují."
+   },
+   "hr": {
+    "titre": "jedna pjesma napamet",
+    "texte": "svaki mjesec nauče jednu pjesmu napamet. to traje deset minuta dnevno, a godinama kasnije stihovi se vrate baš kad im zatrebaju."
+   },
+   "lt": {
+    "titre": "vienas eilėraštis atmintinai",
+    "texte": "kiekvieną mėnesį jie išmoksta vieną eilėraštį atmintinai. tai užtrunka dešimt minučių per dieną, o po daugelio metų eilutės sugrįžta būtent tada, kai jų reikia."
+   },
+   "pl": {
+    "titre": "jeden wiersz na pamięć",
+    "texte": "co miesiąc uczą się jednego wiersza na pamięć. to dziesięć minut dziennie, a po latach wersy wracają dokładnie wtedy, kiedy są potrzebne."
+   }
+  },
+  {
+   "type": "habitude",
+   "image": "images/oeuvres/architecte-goya.jpg",
+   "mise": "colonne",
+   "en": {
+    "titre": "the phone in another room",
+    "texte": "when they need to think, the phone goes in another room, not just face down. in one study, people with their phone simply on the desk did worse on memory tests."
+   },
+   "sr": {
+    "titre": "telefon u drugoj sobi",
+    "texte": "kad treba da razmišljaju, telefon ide u drugu sobu, a ne samo ekranom nadole. u jednoj studiji ljudi kojima je telefon samo stajao na stolu bili su lošiji na testovima pamćenja."
+   },
+   "hu": {
+    "titre": "a telefon egy másik szobában",
+    "texte": "amikor gondolkodniuk kell, a telefon átkerül egy másik szobába, nem csak lefordítják. egy kutatásban akiknek csak ott volt a telefonjuk az asztalon, rosszabbul teljesítettek a memóriateszteken."
+   },
+   "it": {
+    "titre": "il telefono in un'altra stanza",
+    "texte": "quando devono pensare, il telefono va in un'altra stanza, non solo a faccia in giù. in uno studio, chi aveva il telefono semplicemente sulla scrivania andava peggio nei test di memoria."
+   },
+   "ro": {
+    "titre": "telefonul în altă cameră",
+    "texte": "când trebuie să gândească, telefonul merge în altă cameră, nu doar cu ecranul în jos. într-un studiu, cei care aveau telefonul doar pe birou s-au descurcat mai prost la testele de memorie."
+   },
+   "de": {
+    "titre": "das Handy im anderen Zimmer",
+    "texte": "wenn sie nachdenken müssen, kommt das Handy in ein anderes Zimmer, nicht nur umgedreht auf den Tisch. in einer Studie schnitten Leute schlechter bei Gedächtnistests ab, wenn ihr Handy einfach nur auf dem Tisch lag."
+   },
+   "tr": {
+    "titre": "telefon başka odada",
+    "texte": "düşünmeleri gerektiğinde telefon sadece ters çevrilmez, başka odaya gider. bir araştırmada telefonu sadece masada duran kişiler hafıza testlerinde daha kötü sonuç aldı."
+   },
+   "lv": {
+    "titre": "telefons citā istabā",
+    "texte": "kad jādomā, telefons nonāk citā istabā, nevis tikai ar ekrānu uz leju. vienā pētījumā cilvēki, kuriem telefons vienkārši stāvēja uz galda, atmiņas testos uzrādīja sliktākus rezultātus."
+   },
+   "pt-BR": {
+    "titre": "o celular em outro cômodo",
+    "texte": "quando precisam pensar, o celular vai para outro cômodo, não só de tela para baixo. num estudo, quem estava com o celular simplesmente em cima da mesa foi pior nos testes de memória."
+   },
+   "sk": {
+    "titre": "telefón v inej izbe",
+    "texte": "keď potrebujú premýšľať, telefón ide do inej izby, nie len displejom nadol. v jednej štúdii ľuďom, ktorým telefón len ležal na stole, išli pamäťové testy horšie."
+   },
+   "cs": {
+    "titre": "telefon v jiném pokoji",
+    "texte": "když potřebují přemýšlet, telefon jde do jiného pokoje, ne jen displejem dolů. v jedné studii lidem, kterým telefon jen ležel na stole, šly paměťové testy hůř."
+   },
+   "hr": {
+    "titre": "mobitel u drugoj sobi",
+    "texte": "kad trebaju razmišljati, mobitel ide u drugu sobu, a ne samo ekranom prema dolje. u jednom istraživanju ljudi kojima je mobitel samo stajao na stolu bili su lošiji na testovima pamćenja."
+   },
+   "lt": {
+    "titre": "telefonas kitame kambaryje",
+    "texte": "kai reikia pagalvoti, telefonas keliauja į kitą kambarį, o ne tik apverčiamas ekranu žemyn. viename tyrime žmonės, kurių telefonas tiesiog gulėjo ant stalo, prasčiau atliko atminties testus."
+   },
+   "pl": {
+    "titre": "telefon w innym pokoju",
+    "texte": "kiedy muszą pomyśleć, telefon ląduje w innym pokoju, a nie tylko ekranem w dół. w jednym badaniu ludzie, którym telefon po prostu leżał na biurku, gorzej wypadli w testach pamięci."
+   }
+  },
+  {
+   "type": "artura",
+   "image": "images/oeuvres/servante-endormie.jpg",
+   "en": {
+    "titre": "the story behind the painting",
+    "texte": "they never just walk past a painting. they know who it was for, what went wrong, what's hidden in the corner. one story a day, and every museum becomes a mystery to solve."
+   },
+   "sr": {
+    "titre": "priča iza slike",
+    "texte": "nikad ne prođu samo pored slike. znaju za koga je naslikana, šta je pošlo po zlu, šta je skriveno u uglu. jedna priča dnevno i svaki muzej postaje misterija koju treba rešiti."
+   },
+   "hu": {
+    "titre": "a festmény mögötti történet",
+    "texte": "sosem sétálnak el csak úgy egy festmény mellett. tudják, kinek készült, mi ment félre, mi rejtőzik a sarokban. napi egy történet, és minden múzeum megfejtendő rejtéllyé válik."
+   },
+   "it": {
+    "titre": "la storia dietro il quadro",
+    "texte": "non passano mai davanti a un quadro e basta. sanno per chi è stato fatto, cosa è andato storto, cosa si nasconde nell'angolo. una storia al giorno, e ogni museo diventa un mistero da risolvere."
+   },
+   "ro": {
+    "titre": "povestea din spatele tabloului",
+    "texte": "nu trec niciodată pur și simplu pe lângă un tablou. știu pentru cine a fost pictat, ce a mers prost, ce se ascunde în colț. o poveste pe zi, și fiecare muzeu devine un mister de rezolvat."
+   },
+   "de": {
+    "titre": "die Geschichte hinter dem Bild",
+    "texte": "sie laufen nie einfach an einem Gemälde vorbei. sie wissen, für wen es war, was schiefging, was in der Ecke versteckt ist. eine Geschichte am Tag, und jedes Museum wird zum Rätsel."
+   },
+   "tr": {
+    "titre": "tablonun arkasındaki hikâye",
+    "texte": "bir tablonun önünden öylece geçmezler. kimin için yapıldığını, neyin ters gittiğini, köşede neyin saklandığını bilirler. günde bir hikâye, ve her müze çözülecek bir gizeme dönüşür."
+   },
+   "lv": {
+    "titre": "stāsts aiz gleznas",
+    "texte": "viņi nekad vienkārši nepaiet garām gleznai. viņi zina, kam tā bija domāta, kas nogāja greizi, kas paslēpts stūrī. viens stāsts dienā, un katrs muzejs kļūst par mīklu, ko atminēt."
+   },
+   "pt-BR": {
+    "titre": "a história por trás do quadro",
+    "texte": "eles nunca só passam por um quadro. sabem para quem ele foi feito, o que deu errado, o que está escondido no canto. uma história por dia, e todo museu vira um mistério para resolver."
+   },
+   "sk": {
+    "titre": "príbeh za obrazom",
+    "texte": "nikdy len neprejdú okolo obrazu. vedia, pre koho bol, čo sa pokazilo, čo je skryté v rohu. jeden príbeh denne a každé múzeum sa zmení na záhadu, ktorú treba vyriešiť."
+   },
+   "cs": {
+    "titre": "příběh za obrazem",
+    "texte": "nikdy jen neprojdou kolem obrazu. vědí, pro koho byl, co se pokazilo, co je schované v rohu. jeden příběh denně a každé muzeum se změní v záhadu, kterou je třeba vyřešit."
+   },
+   "hr": {
+    "titre": "priča iza slike",
+    "texte": "nikad samo ne prođu pokraj slike. znaju za koga je naslikana, što je pošlo po zlu, što je skriveno u kutu. jedna priča dnevno i svaki muzej postaje misterij koji treba riješiti."
+   },
+   "lt": {
+    "titre": "istorija už paveikslo",
+    "texte": "jie niekada tiesiog nepraeina pro paveikslą. jie žino, kam jis buvo skirtas, kas nepavyko, kas paslėpta kampe. viena istorija per dieną, ir kiekvienas muziejus tampa mįsle, kurią reikia įminti."
+   },
+   "pl": {
+    "titre": "historia za obrazem",
+    "texte": "nigdy po prostu nie mijają obrazu. wiedzą, dla kogo powstał, co poszło nie tak, co kryje się w rogu. jedna historia dziennie i każde muzeum staje się zagadką do rozwiązania."
+   }
+  }
+ ]
+}

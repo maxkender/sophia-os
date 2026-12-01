@@ -4,7 +4,7 @@ import { beforeEach, describe, expect, it, vi } from "vitest";
 
 import type { SujetRecherche } from "./sujets";
 
-const api = vi.hoisted(() => ({ lireSujets: vi.fn(), lireBudgetEclaireurs: vi.fn(), ajouterSujet: vi.fn(), annulerSujet: vi.fn() }));
+const api = vi.hoisted(() => ({ lireSujets: vi.fn(), lireBudgetEclaireurs: vi.fn(), ajouterSujet: vi.fn(), annulerSujet: vi.fn(), lancerRechercheLibre: vi.fn() }));
 vi.mock("./sujets", async (orig) => ({ ...(await orig<typeof import("./sujets")>()), ...api }));
 
 import { PanneauSujets } from "./PanneauSujets";
@@ -21,6 +21,16 @@ describe("le panneau des sujets de recherche", () => {
     api.lireBudgetEclaireurs.mockResolvedValue({ plafondUsd: 50, depenseUsd: 6.5, resteUsd: 43.5, sujetsEnAttente: 1 });
     api.ajouterSujet.mockResolvedValue(undefined);
     api.annulerSujet.mockResolvedValue(undefined);
+    api.lancerRechercheLibre.mockResolvedValue(undefined);
+  });
+
+  it("dit quand passe le prochain agent, et lance une recherche libre en un clic", async () => {
+    api.lireSujets.mockResolvedValue([]);
+    rendre();
+    expect(await screen.findByTestId("prochain-passage")).toHaveTextContent(/Prochain passage dans \d+ (min|h)/);
+    fireEvent.click(screen.getByRole("button", { name: /Lancer une recherche libre/ }));
+    await waitFor(() => expect(api.lancerRechercheLibre).toHaveBeenCalledTimes(1));
+    await waitFor(() => expect(api.lireSujets).toHaveBeenCalledTimes(2));
   });
 
   it("sans sujet, dit que les agents cherchent librement, et montre le budget du jour", async () => {

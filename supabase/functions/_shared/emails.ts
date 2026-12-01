@@ -242,16 +242,22 @@ export function statutLivraison(evenements: EvenementBrevo[]): { statut: StatutL
 
 /** Les événements Brevo d'un message_id (ou d'une adresse sur une période). */
 export async function evenementsBrevo(
-  q: { messageId?: string; email?: string; startDate?: string; endDate?: string; tags?: string },
+  q: {
+    messageId?: string; email?: string; startDate?: string; endDate?: string; tags?: string;
+    /** 30/11 : un type d'événement (opened, clicks…), une page (offset) et sa taille (5 000 au plus). */
+    event?: string; offset?: number; limit?: number; days?: number;
+  },
   fetchFn: typeof fetch = fetch,
 ): Promise<{ ok: boolean; evenements: EvenementBrevo[]; erreur: string | null }> {
-  const p = new URLSearchParams({ limit: "500", sort: "desc" });
+  const p = new URLSearchParams({ limit: String(Math.min(5000, Math.max(1, q.limit ?? 500))), sort: "desc" });
+  if (q.event) p.set("event", q.event);
+  if (q.offset) p.set("offset", String(q.offset));
   if (q.messageId) p.set("messageId", q.messageId);
   if (q.email) p.set("email", q.email);
   if (q.startDate) p.set("startDate", q.startDate);
   if (q.endDate) p.set("endDate", q.endDate);
   if (q.tags) p.set("tags", q.tags);
-  if (!q.startDate && !q.endDate) p.set("days", "30");
+  if (!q.startDate && !q.endDate) p.set("days", String(Math.min(90, Math.max(1, q.days ?? 30))));
   const r = await brevoGet(`/smtp/statistics/events?${p}`, fetchFn);
   if (!r.ok) return { ok: false, evenements: [], erreur: r.erreur };
   const ev = (r.data as { events?: EvenementBrevo[] } | null)?.events;

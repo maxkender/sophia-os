@@ -1,3 +1,6 @@
+import fs from "node:fs";
+import path from "node:path";
+
 import { fireEvent, render, screen, waitFor, within } from "@testing-library/react";
 import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
 import { MemoryRouter } from "react-router-dom";
@@ -15,7 +18,6 @@ const api = vi.hoisted(() => ({
 }));
 vi.mock("./api", () => api);
 
-import { BonusLundi } from "./BonusLundi";
 import { PageBonus } from "./PageBonus";
 
 const ligne = (o: Partial<LigneBonusLundi>): LigneBonusLundi => ({
@@ -104,9 +106,11 @@ describe("Page Bonus", () => {
     expect(await screen.findByText(/Personne ne ressemble à « zzqx »/)).toBeInTheDocument();
   });
 
-  it("Weekly decisions : la carte a le lien vers la page", async () => {
-    rendu(<BonusLundi lienPage />);
-    const lien = await screen.findByTestId("lien-page-bonus");
-    expect(lien).toHaveAttribute("href", "/admin/auto/bonus");
+  it("30/11 (étape 2) : la carte n'est plus dans Décisions, qui a seulement le lien « Bonus de la semaine → »", () => {
+    const source = fs.readFileSync(path.join(process.cwd(), "src/features/auto/PagesAuto.tsx"), "utf8");
+    const decisions = source.slice(source.indexOf("export function DecisionsPage"), source.indexOf("export function SentPage"));
+    expect(decisions).not.toContain("<BonusLundi");
+    expect(decisions).toContain('to="/admin/auto/bonus"');
+    expect(decisions).toContain('t("auto.decisions.lienBonus")');
   });
 });

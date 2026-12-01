@@ -1,0 +1,1097 @@
+{
+ "id": "da-014",
+ "type_bleo": "full_test",
+ "source": {
+  "url": "https://www.tiktok.com/@dorian.frog/photo/7698126851037875477",
+  "vues": 2100000,
+  "publie_le": "2026-10-18",
+  "accroche": "Iceberg of Autistic hobbies"
+ },
+ "titre": {
+  "en": "Iceberg of Autistic hobbies (science edition)",
+  "es-419": "Iceberg de hobbies autistas (edición ciencia)",
+  "tr": "Otistik hobiler buzdağı (bilim özel)",
+  "hu": "Autista hobbik jéghegye (tudományos kiadás)",
+  "ro": "Icebergul hobby-urilor autiste (ediția știință)",
+  "cs": "Ledovec autistických koníčků (vědecká edice)",
+  "sr": "Santa leda autističnih hobija (naučno izdanje)",
+  "el": "Το παγόβουνο των αυτιστικών χόμπι (επιστημονική έκδοση)",
+  "it": "Iceberg degli hobby autistici (edizione scienza)",
+  "de": "Eisberg der autistischen Hobbys (Wissenschafts-Edition)",
+  "lv": "Aisbergs: autistu hobiji (zinātnes izdevums)",
+  "pt-BR": "Iceberg de hobbies autistas (edição ciência)",
+  "sk": "Ľadovec autistických koníčkov (vedecká edícia)",
+  "hr": "Santa leda autističnih hobija (znanstveno izdanje)"
+ },
+ "legendes": {
+  "en": "#autismtok #iceberg #hobbies #lockedin #selfimprovement",
+  "es-419": "#autismo #hobbies #iceberg #superacionpersonal #lockedin",
+  "tr": "#otizm #hobiler #buzdağı #kişiselgelişim #lockedin",
+  "hu": "#autizmus #hobbik #jéghegy #önfejlesztés #lockedin",
+  "ro": "#autism #hobby #iceberg #dezvoltarepersonala #lockedin",
+  "cs": "#autismus #konicky #ledovec #seberozvoj #lockedin",
+  "sr": "#autizam #hobi #santaleda #samorazvoj #lockedin",
+  "el": "#αυτισμός #χόμπι #παγόβουνο #αυτοβελτίωση #lockedin",
+  "it": "#autismo #hobby #iceberg #crescitapersonale #lockedin",
+  "de": "#autismus #hobbys #eisberg #selbstverbesserung #lockedin",
+  "lv": "#autisms #hobiji #aisbergs #pašattīstība #lockedin",
+  "pt-BR": "#autismo #hobbies #iceberg #desenvolvimentopessoal #lockedin",
+  "sk": "#autizmus #konicky #ladovec #sebarozvoj #lockedin",
+  "hr": "#autizam #hobiji #santaleda #samorazvoj #lockedin"
+ },
+ "musique": {
+  "titre": "оригинальный звук",
+  "url": "https://www.tiktok.com/music/original-sound-7695439871377722133"
+ },
+ "oeuvres": {
+  "images/objets/thermometre.png": {
+   "musee": "The Met",
+   "id": "238980",
+   "titre": "Wall thermometer",
+   "artiste": "",
+   "date": "ca. 1760–70",
+   "url": "https://www.metmuseum.org/art/collection/search/238980"
+  },
+  "images/objets/astrolabe.png": {
+   "musee": "The Met",
+   "id": "923639",
+   "titre": "Astrolabe",
+   "artiste": "Regiomontanus",
+   "date": "1462",
+   "url": "https://www.metmuseum.org/art/collection/search/923639"
+  },
+  "images/objets/insectes.png": {
+   "musee": "The Met",
+   "id": "385463",
+   "titre": "Studies of a Blue Beetle and Insects",
+   "artiste": "Pieter Holsteyn II",
+   "date": "ca. 1650–60",
+   "url": "https://www.metmuseum.org/art/collection/search/385463"
+  },
+  "images/objets/cadran-solaire.png": {
+   "musee": "The Met",
+   "id": "188849",
+   "titre": "Portable diptych sundial",
+   "artiste": "Hans Tröschel the Elder",
+   "date": "ca. 1598",
+   "url": "https://www.metmuseum.org/art/collection/search/188849"
+  },
+  "images/objets/sablier-2.png": {
+   "musee": "The Met",
+   "id": "191871",
+   "titre": "Half-hour sandglass",
+   "artiste": "",
+   "date": "ca. 1500–25",
+   "url": "https://www.metmuseum.org/art/collection/search/191871"
+  },
+  "images/objets/nautile.png": {
+   "musee": "The Met",
+   "id": "186640",
+   "titre": "Nautilus shell cup with cover",
+   "artiste": "",
+   "date": "19th century, after 16th century original",
+   "url": "https://www.metmuseum.org/art/collection/search/186640"
+  },
+  "images/objets/tablette-cuneiforme.png": {
+   "musee": "The Met",
+   "id": "321878",
+   "titre": "Cuneiform tablet: student exercise tablet",
+   "artiste": "",
+   "date": "ca. 20th–16th century BCE",
+   "url": "https://www.metmuseum.org/art/collection/search/321878"
+  },
+  "images/objets/tortue-netsuke.png": {
+   "musee": "The Met",
+   "id": "59362",
+   "titre": "Netsuke of Turtle",
+   "artiste": "",
+   "date": "19th century",
+   "url": "https://www.metmuseum.org/art/collection/search/59362"
+  },
+  "images/objets/horloge-astronomique.png": {
+   "musee": "The Met",
+   "id": "209211",
+   "titre": "Astronomical table clock",
+   "artiste": "Jeremias Metzger",
+   "date": "1568",
+   "url": "https://www.metmuseum.org/art/collection/search/209211"
+  },
+  "images/objets/piece-monnaie.png": {
+   "musee": "The Met",
+   "id": "444866",
+   "titre": "Coin",
+   "artiste": "",
+   "date": "dated 1028 AH/1619 CE",
+   "url": "https://www.metmuseum.org/art/collection/search/444866"
+  },
+  "images/objets/encyclopedie.png": {
+   "musee": "The Met",
+   "id": "591843",
+   "titre": "Encyclopédie, ou Dictionnaire raisonné des sciences, des arts et des métiers",
+   "artiste": "Denis Diderot",
+   "date": "1751–65",
+   "url": "https://www.metmuseum.org/art/collection/search/591843"
+  }
+ },
+ "notes": "Full test : « Iceberg of Autistic hobbies (science edition) ». Nouvel objet : thermomètre mural. Artura au 3e étage : « one artura painting a day », cta B. Sans IA, en 14 langues.",
+ "slides": [
+  {
+   "type": "iceberg_couverture",
+   "en": {
+    "haut": "Iceberg of",
+    "bas": "Autistic hobbies",
+    "note": "*science edition"
+   },
+   "es-419": {
+    "haut": "Iceberg de",
+    "bas": "hobbies autistas",
+    "note": "*edición ciencia"
+   },
+   "tr": {
+    "haut": "Buzdağı:",
+    "bas": "Otistik hobiler",
+    "note": "*bilim özel"
+   },
+   "hu": {
+    "haut": "Jéghegy:",
+    "bas": "Autista hobbik",
+    "note": "*tudományos kiadás"
+   },
+   "ro": {
+    "haut": "Icebergul",
+    "bas": "hobby-urilor autiste",
+    "note": "*ediția știință"
+   },
+   "cs": {
+    "haut": "Ledovec",
+    "bas": "autistických koníčků",
+    "note": "*vědecká edice"
+   },
+   "sr": {
+    "haut": "Santa leda",
+    "bas": "autističnih hobija",
+    "note": "*naučno izdanje"
+   },
+   "el": {
+    "haut": "Παγόβουνο:",
+    "bas": "αυτιστικά χόμπι",
+    "note": "*επιστημονική έκδοση"
+   },
+   "it": {
+    "haut": "Iceberg degli",
+    "bas": "hobby autistici",
+    "note": "*edizione scienza"
+   },
+   "de": {
+    "haut": "Eisberg der",
+    "bas": "autistischen Hobbys",
+    "note": "*Wissenschafts-Edition"
+   },
+   "lv": {
+    "haut": "Aisbergs:",
+    "bas": "autistu hobiji",
+    "note": "*zinātnes izdevums"
+   },
+   "pt-BR": {
+    "haut": "Iceberg de",
+    "bas": "hobbies autistas",
+    "note": "*edição ciência"
+   },
+   "sk": {
+    "haut": "Ľadovec",
+    "bas": "autistických koníčkov",
+    "note": "*vedecká edícia"
+   },
+   "hr": {
+    "haut": "Santa leda",
+    "bas": "autističnih hobija",
+    "note": "*znanstveno izdanje"
+   }
+  },
+  {
+   "type": "iceberg",
+   "en": {
+    "etages": [
+     [
+      {
+       "t": "weather logging",
+       "image": "images/objets/thermometre.png"
+      },
+      {
+       "t": "astronomy",
+       "image": "images/objets/astrolabe.png"
+      },
+      {
+       "t": "bug collecting",
+       "image": "images/objets/insectes.png"
+      },
+      {
+       "t": "sundials",
+       "image": "images/objets/cadran-solaire.png"
+      }
+     ],
+     [
+      {
+       "t": "hourglasses",
+       "image": "images/objets/sablier-2.png"
+      },
+      {
+       "t": "shell collecting",
+       "image": "images/objets/nautile.png"
+      },
+      {
+       "t": "ancient math",
+       "image": "images/objets/tablette-cuneiforme.png"
+      },
+      {
+       "t": "turtle facts",
+       "image": "images/objets/tortue-netsuke.png"
+      }
+     ],
+     [
+      {
+       "t": "one artura painting a day",
+       "image": "artura"
+      },
+      {
+       "t": "astronomical clocks",
+       "image": "images/objets/horloge-astronomique.png"
+      }
+     ],
+     [
+      {
+       "t": "numismatics",
+       "image": "images/objets/piece-monnaie.png"
+      }
+     ],
+     [
+      {
+       "t": "18th century science",
+       "image": "images/objets/encyclopedie.png"
+      }
+     ]
+    ],
+    "question": "disagreed?"
+   },
+   "es-419": {
+    "etages": [
+     [
+      {
+       "t": "registrar el clima",
+       "image": "images/objets/thermometre.png"
+      },
+      {
+       "t": "astronomía",
+       "image": "images/objets/astrolabe.png"
+      },
+      {
+       "t": "coleccionar insectos",
+       "image": "images/objets/insectes.png"
+      },
+      {
+       "t": "relojes de sol",
+       "image": "images/objets/cadran-solaire.png"
+      }
+     ],
+     [
+      {
+       "t": "relojes de arena",
+       "image": "images/objets/sablier-2.png"
+      },
+      {
+       "t": "coleccionar conchas",
+       "image": "images/objets/nautile.png"
+      },
+      {
+       "t": "matemáticas antiguas",
+       "image": "images/objets/tablette-cuneiforme.png"
+      },
+      {
+       "t": "tortugas",
+       "image": "images/objets/tortue-netsuke.png"
+      }
+     ],
+     [
+      {
+       "t": "un cuadro de artura al día",
+       "image": "artura"
+      },
+      {
+       "t": "relojes astronómicos",
+       "image": "images/objets/horloge-astronomique.png"
+      }
+     ],
+     [
+      {
+       "t": "numismática",
+       "image": "images/objets/piece-monnaie.png"
+      }
+     ],
+     [
+      {
+       "t": "ciencia del siglo XVIII",
+       "image": "images/objets/encyclopedie.png"
+      }
+     ]
+    ],
+    "question": "¿en desacuerdo?"
+   },
+   "tr": {
+    "etages": [
+     [
+      {
+       "t": "hava günlüğü",
+       "image": "images/objets/thermometre.png"
+      },
+      {
+       "t": "astronomi",
+       "image": "images/objets/astrolabe.png"
+      },
+      {
+       "t": "böcek toplamak",
+       "image": "images/objets/insectes.png"
+      },
+      {
+       "t": "güneş saatleri",
+       "image": "images/objets/cadran-solaire.png"
+      }
+     ],
+     [
+      {
+       "t": "kum saatleri",
+       "image": "images/objets/sablier-2.png"
+      },
+      {
+       "t": "deniz kabukları",
+       "image": "images/objets/nautile.png"
+      },
+      {
+       "t": "antik matematik",
+       "image": "images/objets/tablette-cuneiforme.png"
+      },
+      {
+       "t": "kaplumbağa",
+       "image": "images/objets/tortue-netsuke.png"
+      }
+     ],
+     [
+      {
+       "t": "günlük tablo (artura)",
+       "image": "artura"
+      },
+      {
+       "t": "astronomik saatler",
+       "image": "images/objets/horloge-astronomique.png"
+      }
+     ],
+     [
+      {
+       "t": "nümismatik",
+       "image": "images/objets/piece-monnaie.png"
+      }
+     ],
+     [
+      {
+       "t": "18. yüzyıl bilimi",
+       "image": "images/objets/encyclopedie.png"
+      }
+     ]
+    ],
+    "question": "katılmıyor musun?"
+   },
+   "hu": {
+    "etages": [
+     [
+      {
+       "t": "időjárás napló",
+       "image": "images/objets/thermometre.png"
+      },
+      {
+       "t": "csillagászat",
+       "image": "images/objets/astrolabe.png"
+      },
+      {
+       "t": "bogárgyűjtés",
+       "image": "images/objets/insectes.png"
+      },
+      {
+       "t": "napórák",
+       "image": "images/objets/cadran-solaire.png"
+      }
+     ],
+     [
+      {
+       "t": "homokórák",
+       "image": "images/objets/sablier-2.png"
+      },
+      {
+       "t": "kagylók gyűjtése",
+       "image": "images/objets/nautile.png"
+      },
+      {
+       "t": "ókori matek",
+       "image": "images/objets/tablette-cuneiforme.png"
+      },
+      {
+       "t": "teknősök",
+       "image": "images/objets/tortue-netsuke.png"
+      }
+     ],
+     [
+      {
+       "t": "napi festmény (artura)",
+       "image": "artura"
+      },
+      {
+       "t": "csillagászati órák",
+       "image": "images/objets/horloge-astronomique.png"
+      }
+     ],
+     [
+      {
+       "t": "numizmatika",
+       "image": "images/objets/piece-monnaie.png"
+      }
+     ],
+     [
+      {
+       "t": "18. századi tudomány",
+       "image": "images/objets/encyclopedie.png"
+      }
+     ]
+    ],
+    "question": "nem értesz egyet?"
+   },
+   "ro": {
+    "etages": [
+     [
+      {
+       "t": "jurnal meteo",
+       "image": "images/objets/thermometre.png"
+      },
+      {
+       "t": "astronomie",
+       "image": "images/objets/astrolabe.png"
+      },
+      {
+       "t": "colecționat insecte",
+       "image": "images/objets/insectes.png"
+      },
+      {
+       "t": "cadrane solare",
+       "image": "images/objets/cadran-solaire.png"
+      }
+     ],
+     [
+      {
+       "t": "clepsidre",
+       "image": "images/objets/sablier-2.png"
+      },
+      {
+       "t": "colecționat scoici",
+       "image": "images/objets/nautile.png"
+      },
+      {
+       "t": "matematică antică",
+       "image": "images/objets/tablette-cuneiforme.png"
+      },
+      {
+       "t": "țestoase",
+       "image": "images/objets/tortue-netsuke.png"
+      }
+     ],
+     [
+      {
+       "t": "un tablou pe zi pe artura",
+       "image": "artura"
+      },
+      {
+       "t": "ceasuri astronomice",
+       "image": "images/objets/horloge-astronomique.png"
+      }
+     ],
+     [
+      {
+       "t": "numismatică",
+       "image": "images/objets/piece-monnaie.png"
+      }
+     ],
+     [
+      {
+       "t": "știința secolului XVIII",
+       "image": "images/objets/encyclopedie.png"
+      }
+     ]
+    ],
+    "question": "nu ești de acord?"
+   },
+   "cs": {
+    "etages": [
+     [
+      {
+       "t": "deník počasí",
+       "image": "images/objets/thermometre.png"
+      },
+      {
+       "t": "astronomie",
+       "image": "images/objets/astrolabe.png"
+      },
+      {
+       "t": "sbírání brouků",
+       "image": "images/objets/insectes.png"
+      },
+      {
+       "t": "sluneční hodiny",
+       "image": "images/objets/cadran-solaire.png"
+      }
+     ],
+     [
+      {
+       "t": "přesýpací hodiny",
+       "image": "images/objets/sablier-2.png"
+      },
+      {
+       "t": "sbírání mušlí",
+       "image": "images/objets/nautile.png"
+      },
+      {
+       "t": "starověká matematika",
+       "image": "images/objets/tablette-cuneiforme.png"
+      },
+      {
+       "t": "želvy",
+       "image": "images/objets/tortue-netsuke.png"
+      }
+     ],
+     [
+      {
+       "t": "jeden obraz denně (artura)",
+       "image": "artura"
+      },
+      {
+       "t": "astronomické hodiny",
+       "image": "images/objets/horloge-astronomique.png"
+      }
+     ],
+     [
+      {
+       "t": "numismatika",
+       "image": "images/objets/piece-monnaie.png"
+      }
+     ],
+     [
+      {
+       "t": "věda 18. století",
+       "image": "images/objets/encyclopedie.png"
+      }
+     ]
+    ],
+    "question": "nesouhlasíš?"
+   },
+   "sr": {
+    "etages": [
+     [
+      {
+       "t": "dnevnik vremena",
+       "image": "images/objets/thermometre.png"
+      },
+      {
+       "t": "astronomija",
+       "image": "images/objets/astrolabe.png"
+      },
+      {
+       "t": "skupljanje buba",
+       "image": "images/objets/insectes.png"
+      },
+      {
+       "t": "sunčani satovi",
+       "image": "images/objets/cadran-solaire.png"
+      }
+     ],
+     [
+      {
+       "t": "peščani satovi",
+       "image": "images/objets/sablier-2.png"
+      },
+      {
+       "t": "skupljanje školjki",
+       "image": "images/objets/nautile.png"
+      },
+      {
+       "t": "antička matematika",
+       "image": "images/objets/tablette-cuneiforme.png"
+      },
+      {
+       "t": "kornjače",
+       "image": "images/objets/tortue-netsuke.png"
+      }
+     ],
+     [
+      {
+       "t": "slika dnevno (artura)",
+       "image": "artura"
+      },
+      {
+       "t": "astronomski satovi",
+       "image": "images/objets/horloge-astronomique.png"
+      }
+     ],
+     [
+      {
+       "t": "numizmatika",
+       "image": "images/objets/piece-monnaie.png"
+      }
+     ],
+     [
+      {
+       "t": "nauka 18. veka",
+       "image": "images/objets/encyclopedie.png"
+      }
+     ]
+    ],
+    "question": "ne slažeš se?"
+   },
+   "el": {
+    "etages": [
+     [
+      {
+       "t": "ημερολόγιο καιρού",
+       "image": "images/objets/thermometre.png"
+      },
+      {
+       "t": "αστρονομία",
+       "image": "images/objets/astrolabe.png"
+      },
+      {
+       "t": "συλλογή εντόμων",
+       "image": "images/objets/insectes.png"
+      },
+      {
+       "t": "ηλιακά ρολόγια",
+       "image": "images/objets/cadran-solaire.png"
+      }
+     ],
+     [
+      {
+       "t": "κλεψύδρες",
+       "image": "images/objets/sablier-2.png"
+      },
+      {
+       "t": "συλλογή κοχυλιών",
+       "image": "images/objets/nautile.png"
+      },
+      {
+       "t": "αρχαία μαθηματικά",
+       "image": "images/objets/tablette-cuneiforme.png"
+      },
+      {
+       "t": "χελώνες",
+       "image": "images/objets/tortue-netsuke.png"
+      }
+     ],
+     [
+      {
+       "t": "πίνακας τη μέρα (artura)",
+       "image": "artura"
+      },
+      {
+       "t": "αστρονομικά ρολόγια",
+       "image": "images/objets/horloge-astronomique.png"
+      }
+     ],
+     [
+      {
+       "t": "νομισματική",
+       "image": "images/objets/piece-monnaie.png"
+      }
+     ],
+     [
+      {
+       "t": "επιστήμη του 18ου αιώνα",
+       "image": "images/objets/encyclopedie.png"
+      }
+     ]
+    ],
+    "question": "διαφωνείς;"
+   },
+   "it": {
+    "etages": [
+     [
+      {
+       "t": "diario meteo",
+       "image": "images/objets/thermometre.png"
+      },
+      {
+       "t": "astronomia",
+       "image": "images/objets/astrolabe.png"
+      },
+      {
+       "t": "collezionare insetti",
+       "image": "images/objets/insectes.png"
+      },
+      {
+       "t": "meridiane",
+       "image": "images/objets/cadran-solaire.png"
+      }
+     ],
+     [
+      {
+       "t": "clessidre",
+       "image": "images/objets/sablier-2.png"
+      },
+      {
+       "t": "collezionare conchiglie",
+       "image": "images/objets/nautile.png"
+      },
+      {
+       "t": "matematica antica",
+       "image": "images/objets/tablette-cuneiforme.png"
+      },
+      {
+       "t": "tartarughe",
+       "image": "images/objets/tortue-netsuke.png"
+      }
+     ],
+     [
+      {
+       "t": "quadro del giorno (artura)",
+       "image": "artura"
+      },
+      {
+       "t": "orologi astronomici",
+       "image": "images/objets/horloge-astronomique.png"
+      }
+     ],
+     [
+      {
+       "t": "numismatica",
+       "image": "images/objets/piece-monnaie.png"
+      }
+     ],
+     [
+      {
+       "t": "scienza del Settecento",
+       "image": "images/objets/encyclopedie.png"
+      }
+     ]
+    ],
+    "question": "non sei d'accordo?"
+   },
+   "de": {
+    "etages": [
+     [
+      {
+       "t": "Wetter notieren",
+       "image": "images/objets/thermometre.png"
+      },
+      {
+       "t": "Astronomie",
+       "image": "images/objets/astrolabe.png"
+      },
+      {
+       "t": "Käfer sammeln",
+       "image": "images/objets/insectes.png"
+      },
+      {
+       "t": "Sonnenuhren",
+       "image": "images/objets/cadran-solaire.png"
+      }
+     ],
+     [
+      {
+       "t": "Sanduhren",
+       "image": "images/objets/sablier-2.png"
+      },
+      {
+       "t": "Muscheln sammeln",
+       "image": "images/objets/nautile.png"
+      },
+      {
+       "t": "antike Mathematik",
+       "image": "images/objets/tablette-cuneiforme.png"
+      },
+      {
+       "t": "Schildkröten",
+       "image": "images/objets/tortue-netsuke.png"
+      }
+     ],
+     [
+      {
+       "t": "ein Bild am Tag (artura)",
+       "image": "artura"
+      },
+      {
+       "t": "astronomische Uhren",
+       "image": "images/objets/horloge-astronomique.png"
+      }
+     ],
+     [
+      {
+       "t": "Numismatik",
+       "image": "images/objets/piece-monnaie.png"
+      }
+     ],
+     [
+      {
+       "t": "Wissenschaft im 18. Jh.",
+       "image": "images/objets/encyclopedie.png"
+      }
+     ]
+    ],
+    "question": "Einspruch?"
+   },
+   "lv": {
+    "etages": [
+     [
+      {
+       "t": "laika piezīmes",
+       "image": "images/objets/thermometre.png"
+      },
+      {
+       "t": "astronomija",
+       "image": "images/objets/astrolabe.png"
+      },
+      {
+       "t": "kukaiņu vākšana",
+       "image": "images/objets/insectes.png"
+      },
+      {
+       "t": "saules pulksteņi",
+       "image": "images/objets/cadran-solaire.png"
+      }
+     ],
+     [
+      {
+       "t": "smilšu pulksteņi",
+       "image": "images/objets/sablier-2.png"
+      },
+      {
+       "t": "gliemežvāku vākšana",
+       "image": "images/objets/nautile.png"
+      },
+      {
+       "t": "senā matemātika",
+       "image": "images/objets/tablette-cuneiforme.png"
+      },
+      {
+       "t": "bruņurupuči",
+       "image": "images/objets/tortue-netsuke.png"
+      }
+     ],
+     [
+      {
+       "t": "glezna dienā (artura)",
+       "image": "artura"
+      },
+      {
+       "t": "astronomiskie pulksteņi",
+       "image": "images/objets/horloge-astronomique.png"
+      }
+     ],
+     [
+      {
+       "t": "numismātika",
+       "image": "images/objets/piece-monnaie.png"
+      }
+     ],
+     [
+      {
+       "t": "18. gadsimta zinātne",
+       "image": "images/objets/encyclopedie.png"
+      }
+     ]
+    ],
+    "question": "nepiekrīti?"
+   },
+   "pt-BR": {
+    "etages": [
+     [
+      {
+       "t": "diário do clima",
+       "image": "images/objets/thermometre.png"
+      },
+      {
+       "t": "astronomia",
+       "image": "images/objets/astrolabe.png"
+      },
+      {
+       "t": "colecionar insetos",
+       "image": "images/objets/insectes.png"
+      },
+      {
+       "t": "relógios de sol",
+       "image": "images/objets/cadran-solaire.png"
+      }
+     ],
+     [
+      {
+       "t": "ampulhetas",
+       "image": "images/objets/sablier-2.png"
+      },
+      {
+       "t": "colecionar conchas",
+       "image": "images/objets/nautile.png"
+      },
+      {
+       "t": "matemática antiga",
+       "image": "images/objets/tablette-cuneiforme.png"
+      },
+      {
+       "t": "tartarugas",
+       "image": "images/objets/tortue-netsuke.png"
+      }
+     ],
+     [
+      {
+       "t": "pintura do dia (artura)",
+       "image": "artura"
+      },
+      {
+       "t": "relógios astronômicos",
+       "image": "images/objets/horloge-astronomique.png"
+      }
+     ],
+     [
+      {
+       "t": "numismática",
+       "image": "images/objets/piece-monnaie.png"
+      }
+     ],
+     [
+      {
+       "t": "ciência do século XVIII",
+       "image": "images/objets/encyclopedie.png"
+      }
+     ]
+    ],
+    "question": "discorda?"
+   },
+   "sk": {
+    "etages": [
+     [
+      {
+       "t": "denník počasia",
+       "image": "images/objets/thermometre.png"
+      },
+      {
+       "t": "astronómia",
+       "image": "images/objets/astrolabe.png"
+      },
+      {
+       "t": "zbieranie chrobákov",
+       "image": "images/objets/insectes.png"
+      },
+      {
+       "t": "slnečné hodiny",
+       "image": "images/objets/cadran-solaire.png"
+      }
+     ],
+     [
+      {
+       "t": "presýpacie hodiny",
+       "image": "images/objets/sablier-2.png"
+      },
+      {
+       "t": "zbieranie mušlí",
+       "image": "images/objets/nautile.png"
+      },
+      {
+       "t": "staroveká matematika",
+       "image": "images/objets/tablette-cuneiforme.png"
+      },
+      {
+       "t": "korytnačky",
+       "image": "images/objets/tortue-netsuke.png"
+      }
+     ],
+     [
+      {
+       "t": "obraz denne (artura)",
+       "image": "artura"
+      },
+      {
+       "t": "astronomické hodiny",
+       "image": "images/objets/horloge-astronomique.png"
+      }
+     ],
+     [
+      {
+       "t": "numizmatika",
+       "image": "images/objets/piece-monnaie.png"
+      }
+     ],
+     [
+      {
+       "t": "veda 18. storočia",
+       "image": "images/objets/encyclopedie.png"
+      }
+     ]
+    ],
+    "question": "nesúhlasíš?"
+   },
+   "hr": {
+    "etages": [
+     [
+      {
+       "t": "dnevnik vremena",
+       "image": "images/objets/thermometre.png"
+      },
+      {
+       "t": "astronomija",
+       "image": "images/objets/astrolabe.png"
+      },
+      {
+       "t": "skupljanje kukaca",
+       "image": "images/objets/insectes.png"
+      },
+      {
+       "t": "sunčani satovi",
+       "image": "images/objets/cadran-solaire.png"
+      }
+     ],
+     [
+      {
+       "t": "pješčani satovi",
+       "image": "images/objets/sablier-2.png"
+      },
+      {
+       "t": "skupljanje školjki",
+       "image": "images/objets/nautile.png"
+      },
+      {
+       "t": "antička matematika",
+       "image": "images/objets/tablette-cuneiforme.png"
+      },
+      {
+       "t": "kornjače",
+       "image": "images/objets/tortue-netsuke.png"
+      }
+     ],
+     [
+      {
+       "t": "slika dnevno (artura)",
+       "image": "artura"
+      },
+      {
+       "t": "astronomski satovi",
+       "image": "images/objets/horloge-astronomique.png"
+      }
+     ],
+     [
+      {
+       "t": "numizmatika",
+       "image": "images/objets/piece-monnaie.png"
+      }
+     ],
+     [
+      {
+       "t": "znanost 18. stoljeća",
+       "image": "images/objets/encyclopedie.png"
+      }
+     ]
+    ],
+    "question": "ne slažeš se?"
+   }
+  }
+ ]
+}

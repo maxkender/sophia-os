@@ -5,6 +5,7 @@ import { useTranslation } from "react-i18next";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
+import { ErreurChargement } from "@/components/ui/etats";
 
 import { lireApercu, lireBudgetUpwork, lireDoublons, TYPES_MESSAGES } from "./attenteApi";
 
@@ -63,7 +64,7 @@ export function ApercuMessages() {
     <div className="space-y-4" data-testid="apercu-messages">
       <Card>
         <CardHeader>
-          <CardTitle className="text-base">{t("autoOnglets.apercu.titre")}</CardTitle>
+          <CardTitle>{t("autoOnglets.apercu.titre")}</CardTitle>
           <p className="text-sm text-muted-foreground">{t("autoOnglets.apercu.aide")}</p>
         </CardHeader>
         <CardContent className="space-y-4 text-sm">
@@ -76,7 +77,7 @@ export function ApercuMessages() {
               {lu.isFetching ? t("autoOnglets.apercu.calcul") : t("autoOnglets.apercu.calculer")}
             </Button>
           </div>
-          {lu.error && <p className="text-destructive">{(lu.error as Error).message}</p>}
+          <ErreurChargement erreur={lu.error} />
           {lu.data &&
             TYPES_MESSAGES.map((type) => {
               const bloc = lu.data.types[type];
@@ -116,7 +117,7 @@ export function ApercuMessages() {
       </Card>
       <Card data-testid="doublons">
         <CardHeader>
-          <CardTitle className="text-base">{t("autoOnglets.apercu.doublonsTitre", { n: doublons.data?.length ?? 0 })}</CardTitle>
+          <CardTitle>{t("autoOnglets.apercu.doublonsTitre", { n: doublons.data?.length ?? 0 })}</CardTitle>
           <p className="text-sm text-muted-foreground">{t("autoOnglets.apercu.doublonsAide")}</p>
         </CardHeader>
         <CardContent className="space-y-1 text-sm">

@@ -1,0 +1,604 @@
+{
+ "id": "mc-015",
+ "type_bleo": "full_test",
+ "titre": {
+  "en": "How To Make People Feel Important",
+  "de": "So fühlen sich Menschen wichtig",
+  "it": "Come far sentire le persone importanti",
+  "fr": "Comment faire sentir aux gens qu'ils comptent",
+  "pt-BR": "Como fazer as pessoas se sentirem importantes",
+  "es-419": "Cómo hacer que la gente se sienta importante",
+  "pl": "Jak sprawić, żeby ludzie czuli się ważni",
+  "cs": "Jak zařídit, aby se lidé cítili důležití"
+ },
+ "legendes": {
+  "en": "People forget what you said. They don't forget that you remembered.\n\n#psychology #socialskills #charisma #friendship #communication",
+  "de": "Menschen vergessen, was du gesagt hast. Aber nicht, dass du dich erinnert hast.\n\n#psychologie #socialskills #charisma #freundschaft #kommunikation",
+  "it": "Le persone dimenticano cosa hai detto. Non dimenticano che ti sei ricordato.\n\n#psicologia #socialskills #carisma #amicizia #comunicazione",
+  "fr": "On oublie ce que tu as dit. On n'oublie pas que tu t'en es souvenu.\n\n#psychologie #charisme #amitie #confianceensoi #communication",
+  "pt-BR": "As pessoas esquecem o que você disse. Não esquecem que você lembrou.\n\n#psicologia #habilidadessociais #carisma #amizade #comunicacao",
+  "es-419": "La gente olvida lo que dijiste. No olvida que te acordaste.\n\n#psicologia #habilidadessociales #carisma #amistad #comunicacion",
+  "pl": "Ludzie zapominają, co powiedziałeś. Nie zapominają, że pamiętałeś.\n\n#psychologia #umiejetnoscispoleczne #charyzma #przyjazn #komunikacja",
+  "cs": "Lidé zapomenou, co jsi řekl. Nezapomenou, že sis to pamatoval.\n\n#psychologie #socialniinteligence #charisma #pratelstvi #komunikace"
+ },
+ "musique": {
+  "titre": "abandoned (Slowed) - ANGUISH & LMG & ily",
+  "url": "https://www.tiktok.com/music/abandoned-slowed-7375246696198260753"
+ },
+ "compte": {
+  "images/compte/persee.jpg": {
+   "post": "https://www.tiktok.com/@msclzz/photo/7697297174450703638",
+   "slide": 5
+  },
+  "images/compte/deux-silhouettes.jpg": {
+   "post": "https://www.tiktok.com/@msclzz/photo/7692894810088148246",
+   "slide": 4
+  },
+  "images/compte/regard.jpg": {
+   "post": "https://www.tiktok.com/@msclzz/photo/7694645452783799574",
+   "slide": 6
+  },
+  "images/compte/orchidee.jpg": {
+   "post": "https://www.tiktok.com/@msclzz/photo/7701734159739325718",
+   "slide": 6
+  },
+  "images/compte/tete-gribouillis.jpg": {
+   "post": "https://www.tiktok.com/@msclzz/photo/7701103253655768342",
+   "slide": 6
+  },
+  "images/compte/visage-fragmente.jpg": {
+   "post": "https://www.tiktok.com/@msclzz/photo/7694645452783799574",
+   "slide": 2
+  }
+ },
+ "notes": "Full test (accroche neuve, jamais faite chez nous) à son format exact : faire se sentir important (le prénom, un détail retenu, laisser finir). Texte à nous, dans sa voix ; ses images reprises, toutes déjà découpées. Slide Sophia (5) : « BRING THEM SOMETHING » ; cta A.",
+ "slides": [
+  {
+   "type": "couverture",
+   "en": {
+    "titre": "How To Make People {Feel Important}"
+   },
+   "image": "images/compte/persee.jpg",
+   "de": {
+    "titre": "So fühlen sich Menschen {wichtig}"
+   },
+   "it": {
+    "titre": "Come far sentire le persone {importanti}"
+   },
+   "fr": {
+    "titre": "Comment faire sentir aux gens {qu'ils comptent}"
+   },
+   "pt-BR": {
+    "titre": "Como fazer as pessoas se sentirem {importantes}"
+   },
+   "es-419": {
+    "titre": "Cómo hacer que la gente se sienta {importante}"
+   },
+   "pl": {
+    "titre": "Jak sprawić, żeby ludzie {czuli się ważni}"
+   },
+   "cs": {
+    "titre": "Jak zařídit, aby se lidé {cítili důležití}"
+   }
+  },
+  {
+   "type": "avertissement",
+   "en": {
+    "surtitre": "DISCLAIMER",
+    "titre": "READ THIS BEFORE YOU TRY IT",
+    "avant": [
+     "Most people think charm is about what you say.",
+     "It is mostly about what you remember.",
+     "[Fake it, and people feel it instantly.]"
+    ]
+   },
+   "image": "images/compte/deux-silhouettes.jpg",
+   "de": {
+    "surtitre": "ACHTUNG",
+    "titre": "LIES DAS, BEVOR DU ES AUSPROBIERST",
+    "avant": [
+     "Die meisten denken, Charme hängt davon ab, was du sagst.",
+     "Er hängt vor allem davon ab, woran du dich erinnerst.",
+     "[Spiel es nur, und die Leute spüren es sofort.]"
+    ]
+   },
+   "it": {
+    "surtitre": "ATTENZIONE",
+    "titre": "LEGGI PRIMA DI PROVARLO",
+    "avant": [
+     "Quasi tutti pensano che il fascino dipenda da cosa dici.",
+     "Dipende soprattutto da cosa ricordi.",
+     "[Se lo fingi, la gente se ne accorge subito.]"
+    ]
+   },
+   "fr": {
+    "surtitre": "ATTENTION",
+    "titre": "LIS ÇA AVANT D'ESSAYER",
+    "avant": [
+     "La plupart des gens pensent que le charme dépend de ce que tu dis.",
+     "Il dépend surtout de ce dont tu te souviens.",
+     "[Fais semblant, et ça se sent tout de suite.]"
+    ]
+   },
+   "pt-BR": {
+    "surtitre": "AVISO",
+    "titre": "LEIA ISSO ANTES DE TENTAR",
+    "avant": [
+     "A maioria acha que carisma é sobre o que você fala.",
+     "É principalmente sobre o que você lembra.",
+     "[Se for fingido, as pessoas sentem na hora.]"
+    ]
+   },
+   "es-419": {
+    "surtitre": "AVISO",
+    "titre": "LEE ESTO ANTES DE PROBARLO",
+    "avant": [
+     "Casi todos creen que el carisma depende de lo que dices.",
+     "Depende sobre todo de lo que recuerdas.",
+     "[Si lo finges, la gente lo nota al instante.]"
+    ]
+   },
+   "pl": {
+    "surtitre": "UWAGA",
+    "titre": "PRZECZYTAJ, ZANIM SPRÓBUJESZ",
+    "avant": [
+     "Większość myśli, że urok zależy od tego, co mówisz.",
+     "Zależy głównie od tego, co pamiętasz.",
+     "[Udawaj, a ludzie poczują to od razu.]"
+    ]
+   },
+   "cs": {
+    "surtitre": "UPOZORNĚNÍ",
+    "titre": "PŘEČTI SI TO, NEŽ TO ZKUSÍŠ",
+    "avant": [
+     "Většina si myslí, že šarm je o tom, co říkáš.",
+     "Je hlavně o tom, co si pamatuješ.",
+     "[Když to hraješ, lidé to hned poznají.]"
+    ]
+   }
+  },
+  {
+   "type": "etape",
+   "en": {
+    "titre": "USE THEIR {NAME}",
+    "avant": [
+     "Say it once when you meet. Once when you leave.",
+     "Not every sentence. That sounds like a sales pitch."
+    ],
+    "apres": [
+     "{Hearing your own name tells you someone was paying attention.}"
+    ]
+   },
+   "image": "images/compte/regard.jpg",
+   "de": {
+    "titre": "SAG IHREN {NAMEN}",
+    "avant": [
+     "Einmal, wenn ihr euch trefft. Einmal, wenn du gehst.",
+     "Nicht in jedem Satz. Das klingt nach Verkaufsgespräch."
+    ],
+    "apres": [
+     "{Den eigenen Namen zu hören heißt: Jemand hat aufgepasst.}"
+    ]
+   },
+   "it": {
+    "titre": "USA IL SUO {NOME}",
+    "avant": [
+     "Dillo una volta quando vi conoscete. Una volta quando te ne vai.",
+     "Non in ogni frase. Sembra un discorso di vendita."
+    ],
+    "apres": [
+     "{Sentire il proprio nome ti dice che qualcuno era attento.}"
+    ]
+   },
+   "fr": {
+    "titre": "DIS SON {PRÉNOM}",
+    "avant": [
+     "Une fois quand vous vous rencontrez. Une fois quand tu pars.",
+     "Pas à chaque phrase. Ça sonne comme un vendeur."
+    ],
+    "apres": [
+     "{Entendre son prénom, c'est savoir que quelqu'un faisait attention.}"
+    ]
+   },
+   "pt-BR": {
+    "titre": "USE O {NOME} DELA",
+    "avant": [
+     "Uma vez quando vocês se conhecem. Uma vez quando você vai embora.",
+     "Não em toda frase. Isso soa como vendedor."
+    ],
+    "apres": [
+     "{Ouvir o próprio nome mostra que alguém estava prestando atenção.}"
+    ]
+   },
+   "es-419": {
+    "titre": "USA SU {NOMBRE}",
+    "avant": [
+     "Dilo una vez cuando se conocen. Una vez cuando te vas.",
+     "No en cada frase. Eso suena a vendedor."
+    ],
+    "apres": [
+     "{Escuchar tu propio nombre te dice que alguien estaba poniendo atención.}"
+    ]
+   },
+   "pl": {
+    "titre": "UŻYWAJ ICH {IMIENIA}",
+    "avant": [
+     "Raz, kiedy się poznajecie. Raz, kiedy wychodzisz.",
+     "Nie w każdym zdaniu. To brzmi jak sprzedawca."
+    ],
+    "apres": [
+     "{Usłyszeć swoje imię to wiedzieć, że ktoś uważał.}"
+    ]
+   },
+   "cs": {
+    "titre": "OSLOVUJ JE {JMÉNEM}",
+    "avant": [
+     "Jednou, když se seznámíte. Jednou, když odcházíš.",
+     "Ne v každé větě. To zní jako prodejce."
+    ],
+    "apres": [
+     "{Slyšet své jméno znamená, že někdo dával pozor.}"
+    ]
+   }
+  },
+  {
+   "type": "etape",
+   "en": {
+    "titre": "REMEMBER {ONE DETAIL}",
+    "avant": [
+     "Their sister's exam. The trip they were nervous about. The dog that was sick.",
+     "Next time you see them, ask about it first."
+    ],
+    "apres": [
+     "{“How did the exam go?” beats any compliment.}"
+    ]
+   },
+   "image": "images/compte/orchidee.jpg",
+   "de": {
+    "titre": "MERK DIR {EIN DETAIL}",
+    "avant": [
+     "Die Prüfung der Schwester. Die Reise, vor der sie nervös waren. Der Hund, der krank war.",
+     "Wenn du sie das nächste Mal siehst, frag zuerst danach."
+    ],
+    "apres": [
+     "{„Wie lief die Prüfung?“ schlägt jedes Kompliment.}"
+    ]
+   },
+   "it": {
+    "titre": "RICORDA {UN DETTAGLIO}",
+    "avant": [
+     "L'esame della sorella. Il viaggio che lo agitava. Il cane che stava male.",
+     "La prossima volta che lo vedi, chiedi prima di quello."
+    ],
+    "apres": [
+     "{“Com'è andato l'esame?” batte qualsiasi complimento.}"
+    ]
+   },
+   "fr": {
+    "titre": "RETIENS {UN DÉTAIL}",
+    "avant": [
+     "L'examen de sa sœur. Le voyage qui le stressait. Le chien qui était malade.",
+     "La prochaine fois que tu le vois, demande-lui ça en premier."
+    ],
+    "apres": [
+     "{« Alors, cet examen ? » bat n'importe quel compliment.}"
+    ]
+   },
+   "pt-BR": {
+    "titre": "LEMBRE {UM DETALHE}",
+    "avant": [
+     "A prova da irmã. A viagem que deixava ela nervosa. O cachorro que estava doente.",
+     "Da próxima vez que encontrar, pergunte disso primeiro."
+    ],
+    "apres": [
+     "{“Como foi a prova?” ganha de qualquer elogio.}"
+    ]
+   },
+   "es-419": {
+    "titre": "RECUERDA {UN DETALLE}",
+    "avant": [
+     "El examen de su hermana. El viaje que lo tenía nervioso. El perro que estaba enfermo.",
+     "La próxima vez que lo veas, pregúntale eso primero."
+    ],
+    "apres": [
+     "{“¿Cómo te fue en el examen?” le gana a cualquier cumplido.}"
+    ]
+   },
+   "pl": {
+    "titre": "ZAPAMIĘTAJ {JEDEN SZCZEGÓŁ}",
+    "avant": [
+     "Egzamin siostry. Podróż, którą się stresowali. Pies, który chorował.",
+     "Kiedy następnym razem ich zobaczysz, zapytaj o to najpierw."
+    ],
+    "apres": [
+     "{„Jak poszedł egzamin?” bije każdy komplement.}"
+    ]
+   },
+   "cs": {
+    "titre": "ZAPAMATUJ SI {JEDEN DETAIL}",
+    "avant": [
+     "Zkoušku jeho sestry. Cestu, ze které byl nervózní. Psa, který byl nemocný.",
+     "Až ho příště uvidíš, zeptej se nejdřív na tohle."
+    ],
+    "apres": [
+     "{„Jak dopadla ta zkouška?“ porazí jakýkoli kompliment.}"
+    ]
+   }
+  },
+  {
+   "type": "sophia",
+   "en": {
+    "titre": "{BRING THEM} SOMETHING",
+    "avant": [
+     "“This made me think of you” is rare, and it lands every time.",
+     "A fact about the band they love. A story about the city they want to visit."
+    ],
+    "apres": [
+     "I learn one short lesson a day on {Sophia,} so I always have one ready.",
+     "{Being thought of is what feels important.}"
+    ]
+   },
+   "de": {
+    "titre": "{BRING IHNEN} ETWAS MIT",
+    "avant": [
+     "„Da musste ich an dich denken“ hört man selten, und es wirkt jedes Mal.",
+     "Ein Fakt über die Band, die sie lieben. Eine Geschichte über die Stadt, die sie besuchen wollen."
+    ],
+    "apres": [
+     "Ich lerne jeden Tag eine kurze Lektion auf {Sophia,} also habe ich immer eine parat.",
+     "{An jemanden gedacht zu werden, fühlt sich wichtig an.}"
+    ]
+   },
+   "it": {
+    "titre": "{PORTAGLI} QUALCOSA",
+    "avant": [
+     "“Questa mi ha fatto pensare a te” è raro, e colpisce ogni volta.",
+     "Un fatto sulla band che ama. Una storia sulla città che vuole visitare."
+    ],
+    "apres": [
+     "Imparo una breve lezione al giorno su {Sophia,} così ne ho sempre una pronta.",
+     "{Essere pensati è ciò che fa sentire importanti.}"
+    ]
+   },
+   "fr": {
+    "titre": "{APPORTE-LUI} QUELQUE CHOSE",
+    "avant": [
+     "« Ça m'a fait penser à toi », c'est rare, et ça touche à chaque fois.",
+     "Un fait sur le groupe qu'il adore. Une histoire sur la ville qu'il veut visiter."
+    ],
+    "apres": [
+     "J'apprends une courte leçon par jour sur {Sophia,} comme ça j'en ai toujours une sous la main.",
+     "{Savoir qu'on a pensé à toi, c'est ça qui fait se sentir important.}"
+    ]
+   },
+   "pt-BR": {
+    "titre": "{LEVE ALGO} PRA ELA",
+    "avant": [
+     "“Isso me fez lembrar de você” é raro, e funciona toda vez.",
+     "Um fato sobre a banda que ela ama. Uma história sobre a cidade que ela quer conhecer."
+    ],
+    "apres": [
+     "Eu aprendo uma lição curta por dia no {Sophia,} então sempre tenho uma pronta.",
+     "{Ser lembrado é o que faz alguém se sentir importante.}"
+    ]
+   },
+   "es-419": {
+    "titre": "{LLÉVALE} ALGO",
+    "avant": [
+     "“Esto me hizo pensar en ti” es raro, y pega cada vez.",
+     "Un dato sobre la banda que ama. Una historia sobre la ciudad que quiere visitar."
+    ],
+    "apres": [
+     "Aprendo una lección corta al día en {Sophia,} así que siempre tengo una lista.",
+     "{Que alguien piense en ti es lo que te hace sentir importante.}"
+    ]
+   },
+   "pl": {
+    "titre": "{PRZYNIEŚ IM} COŚ",
+    "avant": [
+     "„Pomyślałem o tobie, jak to zobaczyłem” słyszy się rzadko, a działa za każdym razem.",
+     "Fakt o zespole, który kochają. Historia o mieście, które chcą odwiedzić."
+    ],
+    "apres": [
+     "Codziennie przerabiam jedną krótką lekcję w {Sophia,} więc zawsze mam coś w zanadrzu.",
+     "{To, że ktoś o tobie pomyślał, sprawia, że czujesz się ważny.}"
+    ]
+   },
+   "cs": {
+    "titre": "{PŘINES MU} NĚCO",
+    "avant": [
+     "„Tohle mi připomnělo tebe“ je vzácné a zabere pokaždé.",
+     "Fakt o kapele, kterou miluje. Příběh o městě, které chce navštívit."
+    ],
+    "apres": [
+     "Každý den si projdu jednu krátkou lekci na {Sophia,} takže vždycky nějakou mám po ruce.",
+     "{Když na tebe někdo myslí, cítíš se důležitý.}"
+    ]
+   }
+  },
+  {
+   "type": "etape",
+   "en": {
+    "titre": "LET THEM {FINISH}",
+    "avant": [
+     "Most people listen just long enough to jump in.",
+     "Wait one extra second after they stop. Sometimes the best part comes after the pause."
+    ],
+    "apres": [
+     "{Nobody feels important while being interrupted.}"
+    ]
+   },
+   "image": "images/compte/tete-gribouillis.jpg",
+   "de": {
+    "titre": "LASS SIE {AUSREDEN}",
+    "avant": [
+     "Die meisten hören nur so lange zu, bis sie selbst reinspringen können.",
+     "Warte nach dem letzten Wort eine Sekunde länger. Manchmal kommt das Beste nach der Pause."
+    ],
+    "apres": [
+     "{Niemand fühlt sich wichtig, während er unterbrochen wird.}"
+    ]
+   },
+   "it": {
+    "titre": "LASCIALO {FINIRE}",
+    "avant": [
+     "Quasi tutti ascoltano giusto il tempo di poter intervenire.",
+     "Aspetta un secondo in più dopo che ha finito. A volte la parte migliore arriva dopo la pausa."
+    ],
+    "apres": [
+     "{Nessuno si sente importante mentre viene interrotto.}"
+    ]
+   },
+   "fr": {
+    "titre": "LAISSE-LE {FINIR}",
+    "avant": [
+     "La plupart des gens écoutent juste le temps de pouvoir placer leur phrase.",
+     "Attends une seconde de plus quand il s'arrête. Parfois, le meilleur arrive après le blanc."
+    ],
+    "apres": [
+     "{Personne ne se sent important pendant qu'on lui coupe la parole.}"
+    ]
+   },
+   "pt-BR": {
+    "titre": "DEIXE ELA {TERMINAR}",
+    "avant": [
+     "A maioria só escuta o suficiente pra poder entrar na conversa.",
+     "Espere um segundo a mais depois que ela parar. Às vezes a melhor parte vem depois da pausa."
+    ],
+    "apres": [
+     "{Ninguém se sente importante sendo interrompido.}"
+    ]
+   },
+   "es-419": {
+    "titre": "DÉJALO {TERMINAR}",
+    "avant": [
+     "Casi todos escuchan solo lo suficiente para poder meterse.",
+     "Espera un segundo más cuando termine. A veces lo mejor llega después de la pausa."
+    ],
+    "apres": [
+     "{Nadie se siente importante mientras lo interrumpen.}"
+    ]
+   },
+   "pl": {
+    "titre": "DAJ IM {SKOŃCZYĆ}",
+    "avant": [
+     "Większość słucha tylko tyle, żeby móc się wtrącić.",
+     "Poczekaj sekundę dłużej, kiedy skończą. Czasem najlepsze przychodzi po pauzie."
+    ],
+    "apres": [
+     "{Nikt nie czuje się ważny, kiedy mu się przerywa.}"
+    ]
+   },
+   "cs": {
+    "titre": "NECH HO {DOMLUVIT}",
+    "avant": [
+     "Většina poslouchá jen tak dlouho, aby mohla skočit do řeči.",
+     "Počkej vteřinu navíc, když přestane. Někdy to nejlepší přijde po pauze."
+    ],
+    "apres": [
+     "{Nikdo se necítí důležitý, když mu skáčou do řeči.}"
+    ]
+   }
+  },
+  {
+   "type": "etape",
+   "en": {
+    "titre": "SAVE THIS {FOR LATER}",
+    "avant": [
+     "Use their name.",
+     "Remember one detail.",
+     "Bring them something.",
+     "Let them finish."
+    ],
+    "apres": [
+     "{People forget what you said. They don't forget that you remembered.}"
+    ]
+   },
+   "image": "images/compte/visage-fragmente.jpg",
+   "de": {
+    "titre": "SPEICHER DAS {FÜR SPÄTER}",
+    "avant": [
+     "Sag ihren Namen.",
+     "Merk dir ein Detail.",
+     "Bring ihnen etwas mit.",
+     "Lass sie ausreden."
+    ],
+    "apres": [
+     "{Menschen vergessen, was du gesagt hast. Aber nicht, dass du dich erinnert hast.}"
+    ]
+   },
+   "it": {
+    "titre": "SALVALO {PER DOPO}",
+    "avant": [
+     "Usa il suo nome.",
+     "Ricorda un dettaglio.",
+     "Portagli qualcosa.",
+     "Lascialo finire."
+    ],
+    "apres": [
+     "{Le persone dimenticano cosa hai detto. Non dimenticano che ti sei ricordato.}"
+    ]
+   },
+   "fr": {
+    "titre": "GARDE ÇA {POUR PLUS TARD}",
+    "avant": [
+     "Dis son prénom.",
+     "Retiens un détail.",
+     "Apporte-lui quelque chose.",
+     "Laisse-le finir."
+    ],
+    "apres": [
+     "{On oublie ce que tu as dit. On n'oublie pas que tu t'en es souvenu.}"
+    ]
+   },
+   "pt-BR": {
+    "titre": "SALVA ISSO {PRA DEPOIS}",
+    "avant": [
+     "Use o nome.",
+     "Lembre um detalhe.",
+     "Leve algo pra ela.",
+     "Deixe ela terminar."
+    ],
+    "apres": [
+     "{As pessoas esquecem o que você disse. Não esquecem que você lembrou.}"
+    ]
+   },
+   "es-419": {
+    "titre": "GUARDA ESTO {PARA DESPUÉS}",
+    "avant": [
+     "Usa su nombre.",
+     "Recuerda un detalle.",
+     "Llévale algo.",
+     "Déjalo terminar."
+    ],
+    "apres": [
+     "{La gente olvida lo que dijiste. No olvida que te acordaste.}"
+    ]
+   },
+   "pl": {
+    "titre": "ZAPISZ TO {NA PÓŹNIEJ}",
+    "avant": [
+     "Używaj imienia.",
+     "Zapamiętaj jeden szczegół.",
+     "Przynieś im coś.",
+     "Daj im skończyć."
+    ],
+    "apres": [
+     "{Ludzie zapominają, co powiedziałeś. Nie zapominają, że pamiętałeś.}"
+    ]
+   },
+   "cs": {
+    "titre": "ULOŽ SI TO {NA POTOM}",
+    "avant": [
+     "Oslovuj jménem.",
+     "Zapamatuj si jeden detail.",
+     "Přines mu něco.",
+     "Nech ho domluvit."
+    ],
+    "apres": [
+     "{Lidé zapomenou, co jsi řekl. Nezapomenou, že sis to pamatoval.}"
+    ]
+   }
+  }
+ ]
+}

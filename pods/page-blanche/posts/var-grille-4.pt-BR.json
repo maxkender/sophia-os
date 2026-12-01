@@ -1,0 +1,413 @@
+{
+ "post_id": "var-grille-4",
+ "slides": {
+  "1": {
+   "textes": {
+    "T1": {
+     "en": [
+      "10/10 habits that are secretly",
+      "destroying your brain"
+     ],
+     "texte": "10/10 hábitos que tão fritando seu cérebro sem você perceber"
+    },
+    "T2": {
+     "en": [
+      "(neuroscience backed)"
+     ],
+     "texte": "(os estudos confirmam)",
+     "alignement": "droite"
+    },
+    "T3": {
+     "en": [
+      ""
+     ],
+     "fr": "",
+     "texte": "",
+     "garder": true
+    }
+   },
+   "images": {
+    "I1": {
+     "remplacer": {
+      "source": "sources/os_01a898ee.jpg",
+      "boite": [
+       0,
+       0,
+       1760,
+       1354
+      ]
+     }
+    }
+   }
+  },
+  "2": {
+   "textes": {
+    "T1": {
+     "en": [
+      "get your sleep in order"
+     ],
+     "texte": "deixar [[a IA pensar]] por você"
+    },
+    "T2": {
+     "en": [
+      "when you’re tired, the part of your brain behind",
+      "self-control is the first to slow down"
+     ],
+     "texte": "e-mail, trabalho, até uma mensagem: vai tudo pra IA antes de [[você ter uma ideia]]"
+    },
+    "T3": {
+     "en": [
+      "that’s why it’s so",
+      "much harder to say",
+      "no to junk food and",
+      "scrolling after a bad",
+      "night"
+     ],
+     "texte": "estudo de 2025 com 666 pessoas: quanto mais usam IA, mais [[fraco o pensamento crítico]]"
+    },
+    "T4": {
+     "en": [
+      "a lot of the time you’re not lazy, you’re just tired, so",
+      "fix your sleep first"
+     ],
+     "texte": "escreve primeiro a sua versão, mesmo ruim, e [[só depois pergunta pra IA]]"
+    }
+   },
+   "images": {
+    "I1": {
+     "remplacer": {
+      "source": "sources/os_00e98159.jpg",
+      "boite": [
+       0,
+       0,
+       2368,
+       1760
+      ]
+     }
+    }
+   }
+  },
+  "3": {
+   "textes": {
+    "T1": {
+     "en": [
+      "learn to write clearly"
+     ],
+     "texte": "[[horário de sono]] bagunçado"
+    },
+    "T2": {
+     "en": [
+      "your thoughts feel messy and unclear until you",
+      "try to write them down"
+     ],
+     "texte": "na semana deita à 1h, no fim de semana às 4h e dorme [[até meio-dia]]"
+    },
+    "T3": {
+     "en": [
+      "writing forces your",
+      "brain to put your",
+      "ideas in order and",
+      "find the parts that",
+      "don't make sense"
+     ],
+     "texte": "61 universitários acompanhados por 30 dias: sono irregular veio com [[notas mais baixas]]"
+    },
+    "T4": {
+     "en": [
+      "and people who can explain things clearly get",
+      "taken seriously everywhere they go"
+     ],
+     "texte": "deita e acorda no mesmo horário todo dia, [[até no fim de semana]]"
+    }
+   },
+   "images": {
+    "I1": {
+     "remplacer": {
+      "source": "sources/os_04352c26.jpg",
+      "boite": [
+       0,
+       0,
+       1504,
+       2784
+      ]
+     }
+    }
+   }
+  },
+  "4": {
+   "textes": {
+    "T1": {
+     "en": [
+      "read books instead of scrolling"
+     ],
+     "texte": "[[remoer]] as mesmas coisas"
+    },
+    "T2": {
+     "en": [
+      "we are entering a LITERARY CRISIS. less people",
+      "are reading than ever before"
+     ],
+     "texte": "no escuro, você repassa pela centésima vez uma conversa e [[uma frase idiota]]"
+    },
+    "T3": {
+     "en": [
+      "reading builds patience,",
+      "focus, and the ability to",
+      "keep going without",
+      "constant stimulation"
+     ],
+     "texte": "estudo de 2020, acima dos 55: mais ruminação, [[memória caindo mais rápido]]"
+    },
+    "T4": {
+     "en": [
+      "if you struggle with",
+      "doomscrolling"
+     ],
+     "texte": "quando isso bate à noite e eu pego o celular,"
+    },
+    "T5": {
+     "en": [
+      "i recommend this thing",
+      "that blocks tiktok until i",
+      "read a book for 20 minutes"
+     ],
+     "texte": "hoje, 5 min no [[app Sophia]]: por que o renascimento nasceu na itália"
+    }
+   },
+   "images": {
+    "I1": "sophia_capture"
+   }
+  },
+  "5": {
+   "textes": {
+    "T1": {
+     "en": [
+      "learn to speak in front of people"
+     ],
+     "texte": "cancelar [[todos os rolês]] com os amigos"
+    },
+    "T2": {
+     "en": [
+      "most people would rather do anything than talk in",
+      "front of a room"
+     ],
+     "texte": "sofá, série e mensagem no lugar de um café: [[um fim de semana sem ninguém]]"
+    },
+    "T3": {
+     "en": [
+      "every time you do it",
+      "anyway, your brain",
+      "learns that the fear",
+      "doesn't actually stop",
+      "you"
+     ],
+     "texte": "mais de 460 mil adultos por quase 12 anos: isolamento veio com [[mais risco de demência]]"
+    },
+    "T4": {
+     "en": [
+      "and once you can do that, you stay calm under",
+      "pressure and almost nothing feels scary anymore"
+     ],
+     "texte": "não precisa de festa: um café ao vivo por semana já conta, seu cérebro [[gosta de gente]]"
+    }
+   },
+   "images": {
+    "I1": {
+     "remplacer": {
+      "source": "sources/os_0306ea97.jpg",
+      "boite": [
+       0,
+       0,
+       2368,
+       1760
+      ]
+     }
+    }
+   },
+   "geometrie": [
+    {
+     "id": "T1",
+     "type": "texte",
+     "boite": {
+      "x": 44,
+      "y": 224,
+      "l": 862,
+      "h": 62
+     },
+     "lignes": [
+      {
+       "x": 44,
+       "y": 224,
+       "l": 862,
+       "h": 62,
+       "base": 283
+      }
+     ],
+     "pas": 0,
+     "alignement": "gauche"
+    },
+    {
+     "id": "T2",
+     "type": "texte",
+     "boite": {
+      "x": 40,
+      "y": 366,
+      "l": 897,
+      "h": 82
+     },
+     "lignes": [
+      {
+       "x": 43,
+       "y": 366,
+       "l": 894,
+       "h": 41,
+       "base": 404
+      },
+      {
+       "x": 40,
+       "y": 414,
+       "l": 860,
+       "h": 34,
+       "base": 445
+      }
+     ],
+     "pas": 41,
+     "alignement": "gauche"
+    },
+    {
+     "id": "I1",
+     "type": "image",
+     "boite": {
+      "x": 441,
+      "y": 470,
+      "l": 558,
+      "h": 377
+     }
+    },
+    {
+     "id": "T3",
+     "type": "texte",
+     "boite": {
+      "x": 36,
+      "y": 539,
+      "l": 379,
+      "h": 233
+     },
+     "lignes": [
+      {
+       "x": 39,
+       "y": 539,
+       "l": 356,
+       "h": 39,
+       "base": 569
+      },
+      {
+       "x": 39,
+       "y": 587,
+       "l": 337,
+       "h": 40,
+       "base": 617
+      },
+      {
+       "x": 40,
+       "y": 635,
+       "l": 341,
+       "h": 32,
+       "base": 666
+      },
+      {
+       "x": 36,
+       "y": 684,
+       "l": 379,
+       "h": 40,
+       "base": 721
+      },
+      {
+       "x": 37,
+       "y": 740,
+       "l": 67,
+       "h": 32,
+       "base": 769
+      }
+     ],
+     "pas": 49,
+     "alignement": "gauche"
+    },
+    {
+     "id": "T4",
+     "type": "texte",
+     "boite": {
+      "x": 36,
+      "y": 884,
+      "l": 892,
+      "h": 88
+     },
+     "lignes": [
+      {
+       "x": 39,
+       "y": 884,
+       "l": 848,
+       "h": 39,
+       "base": 921
+      },
+      {
+       "x": 36,
+       "y": 931,
+       "l": 892,
+       "h": 41,
+       "base": 969
+      }
+     ],
+     "pas": 48,
+     "alignement": "gauche"
+    }
+   ]
+  },
+  "6": {
+   "textes": {
+    "T1": {
+     "en": [
+      "learn to touch type"
+     ],
+     "texte": "[[zero pausa]] por horas"
+    },
+    "T2": {
+     "en": [
+      "you'll spend thousands of hours typing in your life,",
+      "and most people still look down at the keyboard"
+     ],
+     "texte": "4 horas na mesa sem levantar, porque “só mais isso”, depois isso, depois [[mais isso]]"
+    },
+    "T3": {
+     "en": [
+      "touch typing lets you",
+      "think and type at the",
+      "same time"
+     ],
+     "texte": "meta-análise 2022: pausas de até 10 min [[reduzem o cansaço]]"
+    },
+    "T4": {
+     "en": [
+      "instead of losing your",
+      "train of thought every",
+      "time you look for a key"
+     ],
+     "texte": "a cada hora levanta 5 minutos e [[olha pela janela]]"
+    }
+   },
+   "images": {
+    "I1": {
+     "remplacer": {
+      "source": "sources/os_03374b2e.jpg",
+      "boite": [
+       0,
+       0,
+       1760,
+       2368
+      ]
+     }
+    }
+   }
+  }
+ }
+}

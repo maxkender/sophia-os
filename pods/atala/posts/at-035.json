@@ -1,0 +1,431 @@
+{
+ "id": "at-035",
+ "style": "objets",
+ "type_bleo": "full_test",
+ "source": {
+  "url": "https://www.tiktok.com/@hannah.run5/photo/7702850679013952800",
+  "vues": 296100,
+  "publie_le": "2026-10-31",
+  "accroche": "courir l’hiver : / les do & don’ts"
+ },
+ "titre": {
+  "en": "side stitches do and don’ts",
+  "fr": "point de côté : les do & don’ts",
+  "de": "seitenstechen: die do & don’ts",
+  "it": "fitta al fianco: i do & don’ts",
+  "es-419": "dolor de caballo: los do & don’ts",
+  "hu": "oldalszúrás: a do & don’ts",
+  "ro": "junghi lateral: do & don’ts",
+  "tr": "yan ağrısı: do & don’ts",
+  "el": "σουβλιά στο πλευρό: τα do & don’ts"
+ },
+ "legendes": {
+  "en": "#running #sidestitch #runningtips #girlswhorun #beginnerrunner",
+  "fr": "#courseapied #pointdecote #running #conseil #girlswhorun",
+  "de": "#laufen #running #lauftipps #girlswhorun #läuferin",
+  "it": "#corsa #running #consiglirunning #girlswhorun #correre",
+  "es-419": "#correr #running #tipsderunning #girlswhorun #runner",
+  "hu": "#futás #running #futótippek #girlswhorun #futóedzés",
+  "ro": "#alergare #running #sfaturi #girlswhorun #alergat",
+  "tr": "#koşu #running #koşuipuçları #girlswhorun #koşucu",
+  "el": "#τρέξιμο #running #runningtips #girlswhorun #τρέχω"
+ },
+ "musique": {
+  "titre": "Housewife",
+  "url": "https://www.tiktok.com/music/housewife-7697010651306838068"
+ },
+ "notes": "Full test (accroche jamais faite chez nous), au format de leur tube (@hannah.run5, 296 k), style `objets`. Objets neufs : canette, poumons, ballon ; couverture : coureuse-profil-1. Logo d'Atala au milieu des « Do » de la slide 3 (légende placement_atala, voix neutre, « app », jamais « AI »). Aucune page d'appli. Conseils : repas léger et pas de boisson sucrée avant, gainage, départ lent, boire par petites gorgées ; pendant : ralentir, respiration ventrale, étirement latéral. Livré dans les 9 langues du label.",
+ "slides": [
+  {
+   "type": "couverture",
+   "image": "images/objets/coureuse-profil-1.png",
+   "en": {
+    "titre": "side stitches\ndo and don’ts"
+   },
+   "fr": {
+    "titre": "point de côté :\nles do & don’ts"
+   },
+   "de": {
+    "titre": "seitenstechen:\ndie do & don’ts"
+   },
+   "it": {
+    "titre": "fitta al fianco:\ni do & don’ts"
+   },
+   "es-419": {
+    "titre": "dolor de caballo:\nlos do & don’ts"
+   },
+   "hu": {
+    "titre": "oldalszúrás:\na do & don’ts"
+   },
+   "ro": {
+    "titre": "junghi lateral:\ndo & don’ts"
+   },
+   "tr": {
+    "titre": "yan ağrısı:\ndo & don’ts"
+   },
+   "el": {
+    "titre": "σουβλιά στο πλευρό:\nτα do & don’ts"
+   }
+  },
+  {
+   "type": "dodont",
+   "do": [
+    "images/objets/banane.png",
+    "images/objets/gourde.png",
+    "images/objets/halteres.png"
+   ],
+   "dont": [
+    "images/objets/pates.png",
+    "images/objets/canette.png"
+   ],
+   "en": {
+    "titre": "the hours before",
+    "do": [
+     "a light snack\n2 h before",
+     "small sips",
+     "core work\nin the week"
+    ],
+    "dont": [
+     "a big meal\njust before",
+     "sugary drinks"
+    ]
+   },
+   "fr": {
+    "titre": "les heures avant",
+    "do": [
+     "un en-cas\n2 h avant",
+     "quelques\ngorgées d’eau",
+     "du gainage\nla semaine"
+    ],
+    "dont": [
+     "un gros repas\njuste avant",
+     "un soda sucré"
+    ]
+   },
+   "de": {
+    "titre": "die stunden davor",
+    "do": [
+     "kleiner snack\n2 h vorher",
+     "schluckweise",
+     "core-training\nin der woche"
+    ],
+    "dont": [
+     "großes essen\nkurz davor",
+     "süße limo"
+    ]
+   },
+   "it": {
+    "titre": "le ore prima",
+    "do": [
+     "uno spuntino\n2 ore prima",
+     "piccoli sorsi",
+     "addominali\nin settimana"
+    ],
+    "dont": [
+     "pasto pesante\nappena prima",
+     "bibite dolci"
+    ]
+   },
+   "es-419": {
+    "titre": "las horas antes",
+    "do": [
+     "un snack\n2 h antes",
+     "tomar\na sorbitos",
+     "abdominales\nen la semana"
+    ],
+    "dont": [
+     "comida pesada\njusto antes",
+     "refresco dulce"
+    ]
+   },
+   "hu": {
+    "titre": "a futás előtt",
+    "do": [
+     "egy kis falat",
+     "kis kortyok",
+     "törzserősítés"
+    ],
+    "dont": [
+     "kiadós ebéd\nindulás előtt",
+     "cukros üdítő"
+    ]
+   },
+   "ro": {
+    "titre": "înainte",
+    "do": [
+     "gustare ușoară\n2 h înainte",
+     "apă puțină\nși des",
+     "abdomene\nîn săptămână"
+    ],
+    "dont": [
+     "masă mare\nchiar înainte",
+     "suc dulce"
+    ]
+   },
+   "tr": {
+    "titre": "öncesinde",
+    "do": [
+     "2 saat önce\nhafif atıştır",
+     "küçük yudumlar",
+     "hafta içi\ncore çalışması"
+    ],
+    "dont": [
+     "hemen önce\nağır yemek",
+     "şekerli içecek"
+    ]
+   },
+   "el": {
+    "titre": "πριν το τρέξιμο",
+    "do": [
+     "ελαφρύ σνακ\n2 ώρες πριν",
+     "μικρές γουλιές",
+     "ενδυνάμωση\nτου κορμού"
+    ],
+    "dont": [
+     "βαρύ φαγητό\nλίγο πριν",
+     "αναψυκτικά"
+    ]
+   }
+  },
+  {
+   "type": "dodont",
+   "do": [
+    "images/objets/cone.png",
+    "atala",
+    "images/objets/montre.png"
+   ],
+   "dont": [
+    "images/objets/chrono.png",
+    "images/objets/gobelet.png"
+   ],
+   "en": {
+    "titre": "the run",
+    "do": [
+     "a slow warm-up",
+     "pacing from an\napp like atala",
+     "an even pace"
+    ],
+    "dont": [
+     "a fast start",
+     "gulping at\naid stations"
+    ]
+   },
+   "fr": {
+    "titre": "la sortie",
+    "do": [
+     "échauffement\nen douceur",
+     "appli coach\ncomme atala",
+     "une allure\nbien régulière"
+    ],
+    "dont": [
+     "partir\ntrop vite",
+     "tout boire\nau ravito"
+    ]
+   },
+   "de": {
+    "titre": "der lauf",
+    "do": [
+     "ruhiger start",
+     "coach-app\nwie atala",
+     "gleiches tempo"
+    ],
+    "dont": [
+     "zu schnell los",
+     "alles auf\neinmal trinken"
+    ]
+   },
+   "it": {
+    "titre": "la corsa",
+    "do": [
+     "riscaldarsi\ncon calma",
+     "app coach\ncome atala",
+     "ritmo costante"
+    ],
+    "dont": [
+     "partire\ntroppo forte",
+     "bere tutto\nal ristoro"
+    ]
+   },
+   "es-419": {
+    "titre": "la salida",
+    "do": [
+     "calentar\ncon calma",
+     "app con coach\ncomo atala",
+     "ritmo parejo"
+    ],
+    "dont": [
+     "salir\nmuy rápido",
+     "el vaso\nde un trago"
+    ]
+   },
+   "hu": {
+    "titre": "a futás",
+    "do": [
+     "laza kezdés",
+     "edzős app,\nmint az atala",
+     "állandó tempó"
+    ],
+    "dont": [
+     "túl gyors rajt",
+     "egy hajtásra\na frissítőnél"
+    ]
+   },
+   "ro": {
+    "titre": "alergarea",
+    "do": [
+     "începi\nfoarte încet",
+     "aplicație de\ncoach ca atala",
+     "ritm constant"
+    ],
+    "dont": [
+     "pornire\nprea rapidă",
+     "tot paharul\ndintr-o dată"
+    ]
+   },
+   "tr": {
+    "titre": "koşu",
+    "do": [
+     "yavaş ısınma",
+     "atala gibi\nkoç uygulaması",
+     "sabit tempo"
+    ],
+    "dont": [
+     "hızlı başlamak",
+     "istasyonda\ntek dikişte"
+    ]
+   },
+   "el": {
+    "titre": "η έξοδος",
+    "do": [
+     "αργό ζέσταμα",
+     "εφαρμογή coach\nσαν το atala",
+     "ίδιος ρυθμός"
+    ],
+    "dont": [
+     "πολύ γρήγορα\nστην αρχή",
+     "μονορούφι\nστον σταθμό"
+    ]
+   }
+  },
+  {
+   "type": "dodont",
+   "do": [
+    "images/objets/chaussures.png",
+    "images/objets/poumons.png",
+    "images/objets/tapis-yoga.png"
+   ],
+   "dont": [
+    "images/objets/medaille.png",
+    "images/objets/ballon.png"
+   ],
+   "en": {
+    "titre": "when it hits",
+    "do": [
+     "slow to\na walk",
+     "breathe into\nyour belly",
+     "a side stretch"
+    ],
+    "dont": [
+     "chasing\na pr anyway",
+     "holding\nyour breath"
+    ]
+   },
+   "fr": {
+    "titre": "quand il arrive",
+    "do": [
+     "passer\nà la marche",
+     "respirer\npar le ventre",
+     "un étirement\nsur le côté"
+    ],
+    "dont": [
+     "un record\nquand même",
+     "bloquer\nta respiration"
+    ]
+   },
+   "de": {
+    "titre": "wenn es sticht",
+    "do": [
+     "kurz gehen",
+     "tief in den\nbauch atmen",
+     "dehnen\nzur seite"
+    ],
+    "dont": [
+     "trotzdem\nbestzeit jagen",
+     "atem anhalten"
+    ]
+   },
+   "it": {
+    "titre": "quando arriva",
+    "do": [
+     "passare\nal passo",
+     "respirare\ncon la pancia",
+     "allungare\nil fianco"
+    ],
+    "dont": [
+     "un record\nlo stesso",
+     "trattenere\nil respiro"
+    ]
+   },
+   "es-419": {
+    "titre": "cuando aparece",
+    "do": [
+     "bajar\na caminar",
+     "respirar\ncon la panza",
+     "estirar\nel costado"
+    ],
+    "dont": [
+     "buscar un\nrécord igual",
+     "contener\nel aire"
+    ]
+   },
+   "hu": {
+    "titre": "amikor jön",
+    "do": [
+     "lassíts le",
+     "hasi légzés",
+     "oldalnyújtás"
+    ],
+    "dont": [
+     "rekordhajsza",
+     "nem lélegezni"
+    ]
+   },
+   "ro": {
+    "titre": "când apare",
+    "do": [
+     "treci\nla mers",
+     "respiri\ndin burtă",
+     "întindere\npe lateral"
+    ],
+    "dont": [
+     "tot vrei\nun record",
+     "ții aerul\nîn piept"
+    ]
+   },
+   "tr": {
+    "titre": "geldiğinde",
+    "do": [
+     "yürüyüşe geç",
+     "karından\nderin nefes",
+     "yana esneme"
+    ],
+    "dont": [
+     "yine de rekor",
+     "nefes tutmak"
+    ]
+   },
+   "el": {
+    "titre": "όταν έρθει",
+    "do": [
+     "κόψε\nσε περπάτημα",
+     "ανάσα\nαπό την κοιλιά",
+     "διάταση\nστο πλάι"
+    ],
+    "dont": [
+     "ρεκόρ\nπαρ’ όλα αυτά",
+     "κράτημα\nτης ανάσας"
+    ]
+   }
+  }
+ ]
+}

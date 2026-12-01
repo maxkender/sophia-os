@@ -1,0 +1,709 @@
+{
+ "id": "pt-035",
+ "titre": {
+  "en": "sunday habits that make you smarter by monday",
+  "fr": "habitudes du dimanche pour être plus cultivée le lundi",
+  "es": "hábitos de domingo para ser más culta el lunes",
+  "es-419": "hábitos de domingo para ser más culta el lunes",
+  "it": "abitudini della domenica per essere più colta il lunedì",
+  "tr": "pazartesiye daha bilgili başlatan pazar alışkanlıkları",
+  "pt-BR": "hábitos de domingo que te deixam mais culta na segunda",
+  "sl": "nedeljske navade, da si v ponedeljek bolj razgledana",
+  "de": "was ich sonntags mache, um montags klüger zu sein",
+  "sk": "nedeľné zvyky, vďaka ktorým si v pondelok rozhľadenejšia",
+  "sv": "söndagsvanor som gör dig smartare till måndag",
+  "hu": "vasárnapi szokások, amiktől okosabb leszel hétfőre",
+  "sr": "nedeljne navike koje te do ponedeljka čine pametnijom"
+ },
+ "legendes": {
+  "en": "a slow sunday, a full head on monday. save it for the weekend <3 #girlblogger #selfimprovement #sundayreset #learning #thatgirl",
+  "fr": "un dimanche lent, une tête pleine le lundi. enregistre pour le week-end <3 #girlblogger #developpementpersonnel #dimanche #apprendre #thatgirl",
+  "es": "un domingo lento, una cabeza llena el lunes. guárdalo para el finde <3 #girlblogger #desarrollopersonal #domingo #aprender #thatgirl",
+  "es-419": "un domingo lento, una cabeza llena el lunes. guárdalo para el fin <3 #girlblogger #desarrollopersonal #domingo #aprender #thatgirl",
+  "it": "una domenica lenta, una testa piena il lunedì. salvalo per il weekend <3 #girlblogger #crescitapersonale #domenica #imparare #thatgirl",
+  "tr": "yavaş bir pazar, pazartesi dolu bir kafa. hafta sonu için kaydet <3 #girlblogger #kişiselgelişim #pazar #öğrenmek #thatgirl",
+  "pt-BR": "um domingo devagar, uma cabeça cheia na segunda. salva pro fim de semana <3 #girlblogger #autodesenvolvimento #domingo #aprender #thatgirl",
+  "sl": "počasna nedelja, polna glava v ponedeljek. shrani za vikend <3 #girlblogger #osebnirazvoj #nedelja #učenje #thatgirl",
+  "de": "ein langsamer sonntag, ein voller kopf am montag. speicher es für das wochenende <3 #girlblogger #selbstverbesserung #sonntag #lernen #thatgirl",
+  "sk": "pomalá nedeľa, plná hlava v pondelok. ulož si to na víkend <3 #girlblogger #osobnyrozvoj #nedela #ucenie #thatgirl",
+  "sv": "en långsam söndag, ett fullt huvud på måndagen. spara till helgen <3 #girlblogger #självutveckling #söndag #lärande #thatgirl",
+  "hu": "egy lassú vasárnap, tele fej hétfőn. mentsd el a hétvégére <3 #girlblogger #önfejlesztés #vasárnap #tanulás #thatgirl",
+  "sr": "spora nedelja, puna glava u ponedeljak. sačuvaj za vikend <3 #girlblogger #samorazvoj #nedelja #učenje #thatgirl"
+ },
+ "musique": {
+  "titre": "Solace",
+  "url": "https://www.tiktok.com/music/Solace-7629352188019509265"
+ },
+ "notes": "Déclinaison G1 (BLEO, 30/11) de pt-008 « sunday habits that make you smarter by monday » (famille : es 1,1 k r 0,92 ; it 904 ; fr 748), titre du parent mot pour mot. Tout le reste change : autres éléments (un concert du dimanche après-midi ; une balade dans la vieille ville ; Sophia ; regarder les gens dans un café ; une église ou une cathédrale : celle de Cologne a mis plus de six cents ans à être construite, 1248-1880, vrai), autres photos (neuves), cta C (pt-008 avait cta B).",
+ "banque": {
+  "images/banque/couv-eglise-village.jpg": "78173f28-2488-4969-8192-59ca2bc5baa0",
+  "images/banque/couv-chambre-lampe-nuit.jpg": "f9f3cc34-0705-4325-8824-4f5b8e45df0d",
+  "images/banque/violon-gros-plan.jpg": "0fc9d4c4-8735-42cb-a3a7-bc2abb23b411",
+  "images/banque/violon-mains-noir.jpg": "93336485-4685-4305-a136-dea757e2a324",
+  "images/banque/rue-automne.jpg": "1033a1a8-daed-4649-90d6-b88c61dc8f7c",
+  "images/banque/ruelle-bleue.jpg": "02ce2ffb-0836-4135-a034-a8272d569327",
+  "images/banque/immeubles-heure-bleue.jpg": "0ebdb014-8c7a-4899-8bf8-9ade22b81350",
+  "images/banque/latte-eau-bois.jpg": "9fdd47e1-90ec-4aac-ba31-94eb867c5fe7",
+  "images/banque/terrasse-cafe-sombre.jpg": "0bb0d621-35b5-4c4d-b7ea-444887250f76",
+  "images/banque/rosace.jpg": "16ef2b9f-2d70-438b-a302-cd19ac3db38b",
+  "images/banque/nef-cathedrale.jpg": "298a78f1-07c4-4790-92ce-81de43d245a0"
+ },
+ "slides": [
+  {
+   "type": "couverture",
+   "photos": [
+    {
+     "image": "images/banque/couv-eglise-village.jpg",
+     "x": 560,
+     "y": 94,
+     "l": 520,
+     "h": 800
+    },
+    {
+     "image": "images/banque/couv-chambre-lampe-nuit.jpg",
+     "x": 0,
+     "y": 850,
+     "l": 660,
+     "h": 560
+    }
+   ],
+   "titre": {
+    "cx": 282,
+    "base": 560
+   },
+   "en": {
+    "titre": "sunday habits that\nmake you smarter\nby monday"
+   },
+   "fr": {
+    "titre": "habitudes du\ndimanche pour être\nplus cultivée\nle lundi"
+   },
+   "es": {
+    "titre": "hábitos de domingo\npara ser más culta\nel lunes"
+   },
+   "es-419": {
+    "titre": "hábitos de domingo\npara ser más culta\nel lunes"
+   },
+   "it": {
+    "titre": "abitudini della\ndomenica per essere\npiù colta il lunedì"
+   },
+   "tr": {
+    "titre": "pazartesiye daha\nbilgili başlatan\npazar alışkanlıkları"
+   },
+   "pt-BR": {
+    "titre": "hábitos de domingo\nque te deixam\nmais culta\nna segunda"
+   },
+   "sl": {
+    "titre": "nedeljske navade,\nda si v ponedeljek\nbolj razgledana"
+   },
+   "de": {
+    "titre": "was ich sonntags\nmache, um montags\nklüger zu sein"
+   },
+   "sk": {
+    "titre": "nedeľné zvyky,\nvďaka ktorým si\nv pondelok\nrozhľadenejšia"
+   },
+   "sv": {
+    "titre": "söndagsvanor som\ngör dig smartare\ntill måndag"
+   },
+   "hu": {
+    "titre": "vasárnapi szokások,\namiktől okosabb\nleszel hétfőre"
+   },
+   "sr": {
+    "titre": "nedeljne navike\nkoje te do\nponedeljka čine\npametnijom"
+   }
+  },
+  {
+   "type": "element",
+   "photos": [
+    {
+     "image": "images/banque/violon-gros-plan.jpg",
+     "format": "paysage"
+    },
+    {
+     "image": "images/banque/violon-mains-noir.jpg",
+     "format": "portrait"
+    }
+   ],
+   "en": {
+    "titre": "1. a sunday concert",
+    "paragraphes": [
+     "Find a sunday afternoon concert, often in an old church, and read about the composer before you go.",
+     "You hear it differently when you know the story, and you leave with a new name to look up"
+    ]
+   },
+   "fr": {
+    "titre": "1. un concert du dimanche",
+    "paragraphes": [
+     "Trouve un concert le dimanche après-midi, souvent dans une vieille église, et lis sur le compositeur avant d'y aller.",
+     "Tu l'entends autrement quand tu connais l'histoire, et tu repars avec un nouveau nom à chercher"
+    ]
+   },
+   "es": {
+    "titre": "1. un concierto de domingo",
+    "paragraphes": [
+     "Busca un concierto el domingo por la tarde, muchas veces en una iglesia antigua, y lee sobre el compositor antes de ir.",
+     "Lo escuchas distinto cuando conoces la historia, y te vas con un nombre nuevo que buscar"
+    ]
+   },
+   "es-419": {
+    "titre": "1. un concierto de domingo",
+    "paragraphes": [
+     "Busca un concierto el domingo en la tarde, muchas veces en una iglesia antigua, y lee sobre el compositor antes de ir.",
+     "Lo escuchas distinto cuando conoces la historia, y te vas con un nombre nuevo que buscar"
+    ]
+   },
+   "it": {
+    "titre": "1. un concerto della domenica",
+    "paragraphes": [
+     "Trova un concerto la domenica pomeriggio, spesso in una vecchia chiesa, e leggi del compositore prima di andarci.",
+     "Lo senti diversamente quando conosci la storia, e torni a casa con un nuovo nome da cercare"
+    ]
+   },
+   "tr": {
+    "titre": "1. bir pazar konseri",
+    "paragraphes": [
+     "Pazar öğleden sonrası, çoğu zaman eski bir kilisede olan bir konser bul ve gitmeden önce besteciyi oku.",
+     "Hikâyesini bilince farklı duyarsın, ve araştıracak yeni bir isimle dönersin"
+    ]
+   },
+   "pt-BR": {
+    "titre": "1. um concerto de domingo",
+    "paragraphes": [
+     "Acha um concerto no domingo à tarde, muitas vezes numa igreja antiga, e lê sobre o compositor antes de ir.",
+     "Você ouve diferente quando conhece a história, e sai com um nome novo pra pesquisar"
+    ]
+   },
+   "sl": {
+    "titre": "1. nedeljski koncert",
+    "paragraphes": [
+     "Poišči koncert v nedeljo popoldne, pogosto v stari cerkvi, in pred tem preberi o skladatelju.",
+     "Ko poznaš zgodbo, ga slišiš drugače, in odideš z novim imenom za raziskovanje"
+    ]
+   },
+   "de": {
+    "titre": "1. ein sonntagskonzert",
+    "paragraphes": [
+     "Such dir ein konzert am sonntagnachmittag, oft in einer alten kirche, und lies vorher etwas über den komponisten.",
+     "Du hörst es anders, wenn du die geschichte kennst, und gehst mit einem neuen namen zum nachschlagen"
+    ]
+   },
+   "sk": {
+    "titre": "1. nedeľný koncert",
+    "paragraphes": [
+     "Nájdi koncert v nedeľu popoludní, často v starom kostole, a pred ním si prečítaj o skladateľovi.",
+     "Keď poznáš príbeh, počuješ to inak, a odchádzaš s novým menom na vyhľadanie"
+    ]
+   },
+   "sv": {
+    "titre": "1. en söndagskonsert",
+    "paragraphes": [
+     "Hitta en konsert på söndagseftermiddagen, ofta i en gammal kyrka, och läs om kompositören innan du går.",
+     "Du hör den annorlunda när du kan historien, och går därifrån med ett nytt namn att slå upp"
+    ]
+   },
+   "hu": {
+    "titre": "1. egy vasárnapi koncert",
+    "paragraphes": [
+     "Keress egy vasárnap délutáni koncertet, gyakran egy régi templomban, és indulás előtt olvass a zeneszerzőről.",
+     "Másképp hallod, ha ismered a történetét, és egy új névvel térsz haza"
+    ]
+   },
+   "sr": {
+    "titre": "1. nedeljni koncert",
+    "paragraphes": [
+     "Pronađi koncert u nedelju popodne, često u nekoj staroj crkvi, i pre odlaska pročitaj nešto o kompozitoru.",
+     "Drugačije ga čuješ kad znaš priču, i odlaziš sa novim imenom za istraživanje"
+    ]
+   }
+  },
+  {
+   "type": "element",
+   "photos": [
+    {
+     "image": "images/banque/rue-automne.jpg",
+     "format": "paysage"
+    },
+    {
+     "image": "images/banque/ruelle-bleue.jpg",
+     "format": "portrait"
+    }
+   ],
+   "en": {
+    "titre": "2. the old town, slowly",
+    "paragraphes": [
+     "Walk through the oldest part of your town, find the oldest building and read who built it.",
+     "Your own town suddenly has layers you never noticed"
+    ]
+   },
+   "fr": {
+    "titre": "2. la vieille ville, lentement",
+    "paragraphes": [
+     "Promène-toi dans le quartier le plus ancien de ta ville, trouve le plus vieux bâtiment et lis qui l'a construit.",
+     "Ta propre ville a soudain des couches que tu n'avais jamais vues"
+    ]
+   },
+   "es": {
+    "titre": "2. el casco antiguo, despacio",
+    "paragraphes": [
+     "Pasea por la parte más antigua de tu ciudad, encuentra el edificio más viejo y lee quién lo construyó.",
+     "Tu propia ciudad de pronto tiene capas que nunca habías visto"
+    ]
+   },
+   "es-419": {
+    "titre": "2. el centro histórico, despacio",
+    "paragraphes": [
+     "Camina por la parte más antigua de tu ciudad, encuentra el edificio más viejo y lee quién lo construyó.",
+     "Tu propia ciudad de repente tiene capas que nunca habías notado"
+    ]
+   },
+   "it": {
+    "titre": "2. il centro storico, piano",
+    "paragraphes": [
+     "Cammina nella parte più antica della tua città, trova l'edificio più vecchio e leggi chi l'ha costruito.",
+     "La tua città all'improvviso ha strati che non avevi mai notato"
+    ]
+   },
+   "tr": {
+    "titre": "2. eski şehir, yavaşça",
+    "paragraphes": [
+     "Şehrinin en eski kısmında yürü, en eski binayı bul ve onu kimin yaptığını oku.",
+     "Kendi şehrinin birden hiç fark etmediğin katmanları olur"
+    ]
+   },
+   "pt-BR": {
+    "titre": "2. o centro antigo, devagar",
+    "paragraphes": [
+     "Caminha pela parte mais antiga da sua cidade, acha o prédio mais velho e lê quem construiu.",
+     "Sua própria cidade de repente tem camadas que você nunca tinha notado"
+    ]
+   },
+   "sl": {
+    "titre": "2. staro mestno jedro, počasi",
+    "paragraphes": [
+     "Sprehodi se po najstarejšem delu svojega mesta, poišči najstarejšo stavbo in preberi, kdo jo je zgradil.",
+     "Tvoje mesto ima naenkrat plasti, ki jih prej nisi opazila"
+    ]
+   },
+   "de": {
+    "titre": "2. die altstadt, langsam",
+    "paragraphes": [
+     "Lauf durch den ältesten teil deiner stadt, finde das älteste gebäude und lies, wer es gebaut hat.",
+     "Deine eigene stadt hat plötzlich schichten, die du nie bemerkt hast"
+    ]
+   },
+   "sk": {
+    "titre": "2. staré mesto, pomaly",
+    "paragraphes": [
+     "Prejdi sa najstaršou časťou svojho mesta, nájdi najstaršiu budovu a prečítaj si, kto ju postavil.",
+     "Tvoje mesto má zrazu vrstvy, ktoré si predtým nevidela"
+    ]
+   },
+   "sv": {
+    "titre": "2. gamla stan, långsamt",
+    "paragraphes": [
+     "Gå genom den äldsta delen av din stad, hitta den äldsta byggnaden och läs om vem som byggde den.",
+     "Din egen stad får plötsligt lager du aldrig märkt"
+    ]
+   },
+   "hu": {
+    "titre": "2. az óváros, lassan",
+    "paragraphes": [
+     "Sétálj a városod legrégebbi részén, keresd meg a legrégebbi épületet, és olvass utána, ki építette.",
+     "A saját városodnak hirtelen olyan rétegei lesznek, amiket sosem vettél észre"
+    ]
+   },
+   "sr": {
+    "titre": "2. stari grad, polako",
+    "paragraphes": [
+     "Prošetaj najstarijim delom svog grada, pronađi najstariju zgradu i pročitaj ko ju je sagradio.",
+     "Tvoj grad odjednom ima slojeve koje nikad nisi primetila"
+    ]
+   }
+  },
+  {
+   "type": "sophia",
+   "photos": [
+    {
+     "image": "images/banque/immeubles-heure-bleue.jpg",
+     "format": "paysage"
+    }
+   ],
+   "en": {
+    "titre": "3. one lesson before the week",
+    "paragraphes": [
+     "One lesson a day on Sophia, like why we dream, with a little quiz after. on sundays I take my time with it.",
+     "Ten minutes, and monday starts with a new idea in my head"
+    ]
+   },
+   "fr": {
+    "titre": "3. une leçon avant la semaine",
+    "paragraphes": [
+     "Une leçon par jour sur Sophia, genre pourquoi on rêve, avec un petit quiz après. le dimanche, je prends mon temps.",
+     "Dix minutes, et lundi commence avec une nouvelle idée en tête"
+    ]
+   },
+   "es": {
+    "titre": "3. una lección antes de la semana",
+    "paragraphes": [
+     "Una lección al día en Sophia, como por qué soñamos, con un pequeño quiz al final. los domingos me la tomo con calma.",
+     "Diez minutos, y el lunes empieza con una idea nueva en la cabeza"
+    ]
+   },
+   "es-419": {
+    "titre": "3. una lección antes de la semana",
+    "paragraphes": [
+     "Una lección al día en Sophia, como por qué soñamos, con un pequeño quiz al final. los domingos me la tomo con calma.",
+     "Diez minutos, y el lunes empieza con una idea nueva en la cabeza"
+    ]
+   },
+   "it": {
+    "titre": "3. una lezione prima della settimana",
+    "paragraphes": [
+     "Una lezione al giorno su Sophia, tipo perché sogniamo, con un piccolo quiz alla fine. la domenica me la prendo con calma.",
+     "Dieci minuti, e il lunedì inizia con un'idea nuova in testa"
+    ]
+   },
+   "tr": {
+    "titre": "3. haftadan önce bir ders",
+    "paragraphes": [
+     "Her gün Sophia'da bir ders, mesela neden rüya görürüz, sonunda da küçük bir test. pazar günleri acele etmiyorum.",
+     "On dakika, ve pazartesi kafamda yeni bir fikirle başlıyor"
+    ]
+   },
+   "pt-BR": {
+    "titre": "3. uma aula antes da semana",
+    "paragraphes": [
+     "Uma aula por dia no Sophia, tipo por que a gente sonha, com um quiz no final. no domingo eu faço com calma.",
+     "Dez minutos, e a segunda começa com uma ideia nova na cabeça"
+    ]
+   },
+   "sl": {
+    "titre": "3. lekcija pred tednom",
+    "paragraphes": [
+     "Ena lekcija na dan v aplikaciji Sophia, recimo zakaj sanjamo, na koncu pa kratek kviz. ob nedeljah si vzamem čas.",
+     "Deset minut, in ponedeljek se začne z novo idejo v glavi"
+    ]
+   },
+   "de": {
+    "titre": "3. eine lektion vor der woche",
+    "paragraphes": [
+     "Eine lektion am tag auf Sophia, zum beispiel warum wir träumen, mit einem kleinen quiz danach. sonntags nehme ich mir zeit dafür.",
+     "Zehn minuten, und der montag beginnt mit einer neuen idee im kopf"
+    ]
+   },
+   "sk": {
+    "titre": "3. lekcia pred týždňom",
+    "paragraphes": [
+     "Jedna lekcia denne v aplikácii Sophia, napríklad prečo snívame, a na konci malý kvíz. v nedeľu si na ňu dám čas.",
+     "Desať minút a pondelok začína s novou myšlienkou v hlave"
+    ]
+   },
+   "sv": {
+    "titre": "3. en lektion före veckan",
+    "paragraphes": [
+     "En lektion om dagen på Sophia, som varför vi drömmer, med ett litet quiz efteråt. på söndagar tar jag god tid på mig.",
+     "Tio minuter, och måndagen börjar med en ny idé i huvudet"
+    ]
+   },
+   "hu": {
+    "titre": "3. egy lecke a hét előtt",
+    "paragraphes": [
+     "Minden nap egy lecke a Sophia appban, például hogy miért álmodunk, a végén egy kis kvízzel. vasárnap ráérősen csinálom.",
+     "Tíz perc, és a hétfő egy új gondolattal indul"
+    ]
+   },
+   "sr": {
+    "titre": "3. lekcija pre nedelje",
+    "paragraphes": [
+     "Jedna lekcija dnevno u aplikaciji Sophia, na primer zašto sanjamo, sa malim kvizom na kraju. nedeljom joj posvetim vreme.",
+     "Deset minuta, i ponedeljak počinje sa novom idejom u glavi"
+    ]
+   }
+  },
+  {
+   "type": "element",
+   "photos": [
+    {
+     "image": "images/banque/latte-eau-bois.jpg",
+     "format": "paysage"
+    },
+    {
+     "image": "images/banque/terrasse-cafe-sombre.jpg",
+     "format": "portrait"
+    }
+   ],
+   "en": {
+    "titre": "4. a café window",
+    "paragraphes": [
+     "Sit by a café window, watch people walk past and write one tiny story about someone in your notebook.",
+     "Your imagination wakes up, and you see your street differently"
+    ]
+   },
+   "fr": {
+    "titre": "4. une fenêtre de café",
+    "paragraphes": [
+     "Assieds-toi à la fenêtre d'un café, regarde les gens passer et écris une petite histoire sur quelqu'un dans ton carnet.",
+     "Ton imagination se réveille, et tu vois ta rue autrement"
+    ]
+   },
+   "es": {
+    "titre": "4. la ventana de un café",
+    "paragraphes": [
+     "Siéntate junto a la ventana de un café, mira pasar a la gente y escribe una pequeña historia sobre alguien en tu cuaderno.",
+     "Tu imaginación se despierta, y ves tu calle de otra manera"
+    ]
+   },
+   "es-419": {
+    "titre": "4. la ventana de un café",
+    "paragraphes": [
+     "Siéntate junto a la ventana de un café, mira pasar a la gente y escribe una pequeña historia sobre alguien en tu cuaderno.",
+     "Tu imaginación despierta, y ves tu calle de otra forma"
+    ]
+   },
+   "it": {
+    "titre": "4. la vetrina di un caffè",
+    "paragraphes": [
+     "Siediti alla vetrina di un caffè, guarda passare la gente e scrivi una piccola storia su qualcuno nel tuo quaderno.",
+     "La fantasia si sveglia, e vedi la tua strada in un altro modo"
+    ]
+   },
+   "tr": {
+    "titre": "4. bir kafe penceresi",
+    "paragraphes": [
+     "Bir kafenin penceresinin önüne otur, geçen insanları izle ve defterine biri hakkında küçük bir hikâye yaz.",
+     "Hayal gücün uyanır, ve sokağını başka türlü görürsün"
+    ]
+   },
+   "pt-BR": {
+    "titre": "4. a janela de um café",
+    "paragraphes": [
+     "Senta na janela de um café, olha as pessoas passando e escreve uma historinha sobre alguém no seu caderno.",
+     "Sua imaginação acorda, e você vê sua rua de outro jeito"
+    ]
+   },
+   "sl": {
+    "titre": "4. okno kavarne",
+    "paragraphes": [
+     "Sedi k oknu kavarne, opazuj ljudi in v zvezek napiši kratko zgodbo o nekom.",
+     "Domišljija se zbudi, in svojo ulico vidiš drugače"
+    ]
+   },
+   "de": {
+    "titre": "4. ein caféfenster",
+    "paragraphes": [
+     "Setz dich ans fenster eines cafés, schau den leuten zu und schreib eine kleine geschichte über jemanden in dein notizbuch.",
+     "Deine fantasie wacht auf, und du siehst deine straße anders"
+    ]
+   },
+   "sk": {
+    "titre": "4. okno kaviarne",
+    "paragraphes": [
+     "Sadni si k oknu kaviarne, sleduj ľudí a napíš si do zošita krátky príbeh o niekom.",
+     "Fantázia sa prebudí, a svoju ulicu vidíš inak"
+    ]
+   },
+   "sv": {
+    "titre": "4. ett kaféfönster",
+    "paragraphes": [
+     "Sätt dig vid ett kaféfönster, titta på folk som går förbi och skriv en liten berättelse om någon i din anteckningsbok.",
+     "Fantasin vaknar, och du ser din gata på ett nytt sätt"
+    ]
+   },
+   "hu": {
+    "titre": "4. egy kávézó ablaka",
+    "paragraphes": [
+     "Ülj le egy kávézó ablakához, nézd az arra járókat, és írj a füzetedbe egy kis történetet valakiről.",
+     "Felébred a képzeleted, és másképp látod az utcádat"
+    ]
+   },
+   "sr": {
+    "titre": "4. prozor kafića",
+    "paragraphes": [
+     "Sedi kraj prozora kafića, posmatraj ljude kako prolaze i napiši u svesku kratku priču o nekome.",
+     "Mašta ti se probudi, i svoju ulicu vidiš drugačije"
+    ]
+   }
+  },
+  {
+   "type": "element",
+   "photos": [
+    {
+     "image": "images/banque/rosace.jpg",
+     "format": "paysage"
+    },
+    {
+     "image": "images/banque/nef-cathedrale.jpg",
+     "format": "portrait"
+    }
+   ],
+   "en": {
+    "titre": "5. ten minutes in a cathedral",
+    "paragraphes": [
+     "Walk into an old church or cathedral, sit for ten minutes and look up how long it took to build. cologne cathedral took more than six hundred years.",
+     "You leave quieter, with a story about the people who built it"
+    ]
+   },
+   "fr": {
+    "titre": "5. dix minutes dans une cathédrale",
+    "paragraphes": [
+     "Entre dans une vieille église ou une cathédrale, assieds-toi dix minutes et cherche combien de temps il a fallu pour la construire. la cathédrale de cologne a pris plus de six cents ans.",
+     "Tu repars plus calme, avec l'histoire de ceux qui l'ont bâtie"
+    ]
+   },
+   "es": {
+    "titre": "5. diez minutos en una catedral",
+    "paragraphes": [
+     "Entra en una iglesia antigua o una catedral, siéntate diez minutos y busca cuánto se tardó en construirla. la catedral de colonia tardó más de seiscientos años.",
+     "Sales más tranquila, con la historia de quienes la construyeron"
+    ]
+   },
+   "es-419": {
+    "titre": "5. diez minutos en una catedral",
+    "paragraphes": [
+     "Entra a una iglesia antigua o una catedral, siéntate diez minutos y busca cuánto tardaron en construirla. la catedral de colonia tardó más de seiscientos años.",
+     "Sales más tranquila, con la historia de quienes la construyeron"
+    ]
+   },
+   "it": {
+    "titre": "5. dieci minuti in una cattedrale",
+    "paragraphes": [
+     "Entra in una vecchia chiesa o in una cattedrale, siediti dieci minuti e cerca quanto ci è voluto per costruirla. il duomo di colonia ha richiesto più di seicento anni.",
+     "Esci più calma, con la storia di chi l'ha costruita"
+    ]
+   },
+   "tr": {
+    "titre": "5. bir katedralde on dakika",
+    "paragraphes": [
+     "Eski bir kiliseye ya da katedrale gir, on dakika otur ve yapımının ne kadar sürdüğüne bak. köln katedrali altı yüz yıldan fazla sürdü.",
+     "Daha sakin çıkarsın, onu inşa edenlerin hikâyesiyle"
+    ]
+   },
+   "pt-BR": {
+    "titre": "5. dez minutos numa catedral",
+    "paragraphes": [
+     "Entra numa igreja antiga ou numa catedral, senta dez minutos e pesquisa quanto tempo levou pra construir. a catedral de colônia levou mais de seiscentos anos.",
+     "Você sai mais calma, com a história de quem a construiu"
+    ]
+   },
+   "sl": {
+    "titre": "5. deset minut v katedrali",
+    "paragraphes": [
+     "Vstopi v staro cerkev ali katedralo, sedi deset minut in poišči, koliko časa so jo gradili. kölnsko katedralo so gradili več kot šeststo let.",
+     "Odideš bolj mirna, z zgodbo o ljudeh, ki so jo zgradili"
+    ]
+   },
+   "de": {
+    "titre": "5. zehn minuten im dom",
+    "paragraphes": [
+     "Geh in eine alte kirche oder einen dom, setz dich zehn minuten und schau nach, wie lange der bau gedauert hat. am kölner dom wurde über sechshundert jahre gebaut.",
+     "Du gehst ruhiger, mit der geschichte der menschen, die ihn gebaut haben"
+    ]
+   },
+   "sk": {
+    "titre": "5. desať minút v katedrále",
+    "paragraphes": [
+     "Vojdi do starého kostola alebo katedrály, sadni si na desať minút a zisti, ako dlho ju stavali. kolínsky dóm stavali viac ako šesťsto rokov.",
+     "Odchádzaš pokojnejšia, s príbehom ľudí, ktorí ho postavili"
+    ]
+   },
+   "sv": {
+    "titre": "5. tio minuter i en katedral",
+    "paragraphes": [
+     "Gå in i en gammal kyrka eller katedral, sitt i tio minuter och ta reda på hur länge den tog att bygga. kölnerdomen tog över sexhundra år.",
+     "Du går därifrån lugnare, med en berättelse om dem som byggde den"
+    ]
+   },
+   "hu": {
+    "titre": "5. tíz perc egy katedrálisban",
+    "paragraphes": [
+     "Menj be egy régi templomba vagy katedrálisba, ülj le tíz percre, és nézz utána, mennyi ideig épült. a kölni dóm több mint hatszáz évig épült.",
+     "Nyugodtabban jössz ki, az építők történetével"
+    ]
+   },
+   "sr": {
+    "titre": "5. deset minuta u katedrali",
+    "paragraphes": [
+     "Uđi u staru crkvu ili katedralu, sedi deset minuta i potraži koliko je dugo građena. katedrala u kelnu građena je više od šest stotina godina.",
+     "Izlaziš mirnija, sa pričom o ljudima koji su je sagradili"
+    ]
+   }
+  },
+  {
+   "type": "fin",
+   "en": {},
+   "fr": {
+    "lignes": [
+     "merci d'avoir regardé",
+     "enregistre & abonne-toi"
+    ]
+   },
+   "es": {
+    "lignes": [
+     "gracias por ver",
+     "guarda y sígueme"
+    ]
+   },
+   "es-419": {
+    "lignes": [
+     "gracias por ver",
+     "guárdalo y sígueme"
+    ]
+   },
+   "it": {
+    "lignes": [
+     "grazie per aver guardato",
+     "salva e seguimi"
+    ]
+   },
+   "tr": {
+    "lignes": [
+     "izlediğin için teşekkürler",
+     "kaydet & takip et"
+    ]
+   },
+   "pt-BR": {
+    "lignes": [
+     "obrigada por assistir",
+     "salva e me segue"
+    ]
+   },
+   "sl": {
+    "lignes": [
+     "hvala za ogled",
+     "shrani in sledi"
+    ]
+   },
+   "de": {
+    "lignes": [
+     "danke fürs anschauen",
+     "speichern & folgen"
+    ]
+   },
+   "sk": {
+    "lignes": [
+     "ďakujem za pozretie",
+     "ulož si & sleduj"
+    ]
+   },
+   "sv": {
+    "lignes": [
+     "tack för att du tittade",
+     "spara & följ"
+    ]
+   },
+   "hu": {
+    "lignes": [
+     "köszönöm, hogy megnézted",
+     "mentsd el & kövess"
+    ]
+   },
+   "sr": {
+    "lignes": [
+     "hvala što si pogledala",
+     "sačuvaj i zaprati"
+    ]
+   }
+  }
+ ],
+ "type_bleo": "declinaison",
+ "parent_contenu_id": "f1d859ec-6307-4495-ae84-e5585c02b9e1"
+}

@@ -1,0 +1,430 @@
+{
+ "id": "at-036",
+ "style": "objets",
+ "source": {
+  "url": "https://www.tiktok.com/@katrina.run/photo/7706681331048025374",
+  "vues": 52700,
+  "publie_le": "2026-11-10",
+  "accroche": "beginner running mistakes / and how to fix them"
+ },
+ "titre": {
+  "en": "sore legs do and don’ts",
+  "fr": "courbatures : les do & don’ts",
+  "de": "muskelkater: die do & don’ts",
+  "it": "gambe indolenzite: i do & don’ts",
+  "es-419": "piernas adoloridas: los do & don’ts",
+  "hu": "izomláz: a do & don’ts",
+  "ro": "febra musculară: do & don’ts",
+  "tr": "kas ağrısı: do & don’ts",
+  "el": "πιασμένα πόδια: τα do & don’ts"
+ },
+ "legendes": {
+  "en": "#running #runningtips #recovery #girlswhorun #beginnerrunner",
+  "fr": "#courseapied #courbatures #running #conseil #girlswhorun",
+  "de": "#laufen #running #lauftipps #girlswhorun #läuferin",
+  "it": "#corsa #running #consiglirunning #girlswhorun #correre",
+  "es-419": "#correr #running #tipsderunning #girlswhorun #runner",
+  "hu": "#futás #running #futótippek #girlswhorun #futóedzés",
+  "ro": "#alergare #running #sfaturi #girlswhorun #alergat",
+  "tr": "#koşu #running #koşuipuçları #girlswhorun #koşucu",
+  "el": "#τρέξιμο #running #runningtips #girlswhorun #τρέχω"
+ },
+ "musique": {
+  "titre": "Housewife",
+  "url": "https://www.tiktok.com/music/housewife-7697010651306838068"
+ },
+ "notes": "Original tiré de leur « beginner running mistakes » (@katrina.run, 53 k : courir dans la douleur, jours de repos), au format do & don'ts de leur tube, style `objets`. Objets neufs : bouillotte, comprimes ; couverture : coureuse-matin. Logo d'Atala au milieu des « Do » de la slide 3 (placement_atala, voix neutre, « app »). Aucune page d'appli. Pas d'angle de placement pour le label (relevé du 01/12). Livré dans les 9 langues.",
+ "slides": [
+  {
+   "type": "couverture",
+   "image": "images/objets/coureuse-matin.png",
+   "en": {
+    "titre": "sore legs\ndo and don’ts"
+   },
+   "fr": {
+    "titre": "courbatures :\nles do & don’ts"
+   },
+   "de": {
+    "titre": "muskelkater:\ndie do & don’ts"
+   },
+   "it": {
+    "titre": "gambe indolenzite:\ni do & don’ts"
+   },
+   "es-419": {
+    "titre": "piernas adoloridas:\nlos do & don’ts"
+   },
+   "hu": {
+    "titre": "izomláz:\na do & don’ts"
+   },
+   "ro": {
+    "titre": "febra musculară:\ndo & don’ts"
+   },
+   "tr": {
+    "titre": "kas ağrısı:\ndo & don’ts"
+   },
+   "el": {
+    "titre": "πιασμένα πόδια:\nτα do & don’ts"
+   }
+  },
+  {
+   "type": "dodont",
+   "do": [
+    "images/objets/rouleau.png",
+    "images/objets/chaussures.png",
+    "images/objets/serviette.png"
+   ],
+   "dont": [
+    "images/objets/halteres.png",
+    "images/objets/chrono.png"
+   ],
+   "en": {
+    "titre": "the day after",
+    "do": [
+     "a foam roller",
+     "a 20 min walk",
+     "a warm shower"
+    ],
+    "dont": [
+     "heavy squats",
+     "hard intervals"
+    ]
+   },
+   "fr": {
+    "titre": "le lendemain",
+    "do": [
+     "un rouleau\nde massage",
+     "20 min\nde marche",
+     "une douche\nchaude"
+    ],
+    "dont": [
+     "une séance\nde squats",
+     "du fractionné"
+    ]
+   },
+   "de": {
+    "titre": "der tag danach",
+    "do": [
+     "faszienrolle",
+     "20 min gehen",
+     "warme dusche"
+    ],
+    "dont": [
+     "schwere squats",
+     "intervalle"
+    ]
+   },
+   "it": {
+    "titre": "il giorno dopo",
+    "do": [
+     "un foam roller",
+     "20 minuti\ndi cammino",
+     "doccia calda"
+    ],
+    "dont": [
+     "squat pesanti",
+     "ripetute"
+    ]
+   },
+   "es-419": {
+    "titre": "el día después",
+    "do": [
+     "un rodillo",
+     "20 min\nde caminata",
+     "ducha caliente"
+    ],
+    "dont": [
+     "pierna pesada\nen el gym",
+     "series\nde velocidad"
+    ]
+   },
+   "hu": {
+    "titre": "másnap",
+    "do": [
+     "masszázshenger",
+     "20 perc séta",
+     "meleg zuhany"
+    ],
+    "dont": [
+     "nehéz lábnap",
+     "résztávok"
+    ]
+   },
+   "ro": {
+    "titre": "a doua zi",
+    "do": [
+     "rola de masaj",
+     "20 min\nde mers",
+     "duș cald"
+    ],
+    "dont": [
+     "zi de picioare\nla sală",
+     "intervale"
+    ]
+   },
+   "tr": {
+    "titre": "ertesi gün",
+    "do": [
+     "köpük rulo",
+     "20 dk yürüyüş",
+     "sıcak duş"
+    ],
+    "dont": [
+     "ağır squat",
+     "interval"
+    ]
+   },
+   "el": {
+    "titre": "την επομένη",
+    "do": [
+     "ρολό μασάζ",
+     "περπάτημα\n20 λεπτών",
+     "ζεστό ντους"
+    ],
+    "dont": [
+     "βαριά squats",
+     "interval"
+    ]
+   }
+  },
+  {
+   "type": "dodont",
+   "do": [
+    "images/objets/masque.png",
+    "atala",
+    "images/objets/tapis-yoga.png"
+   ],
+   "dont": [
+    "images/objets/medaille.png",
+    "images/objets/sac-sport.png"
+   ],
+   "en": {
+    "titre": "the week",
+    "do": [
+     "real sleep",
+     "a plan from an\napp like atala",
+     "gentle yoga"
+    ],
+    "dont": [
+     "a race\nevery weekend",
+     "no rest days"
+    ]
+   },
+   "fr": {
+    "titre": "la semaine",
+    "do": [
+     "bien dormir",
+     "appli coach\ncomme atala",
+     "un yoga doux"
+    ],
+    "dont": [
+     "une course\npar week-end",
+     "zéro jour\nde repos"
+    ]
+   },
+   "de": {
+    "titre": "die woche",
+    "do": [
+     "genug schlaf",
+     "coach-app\nwie atala",
+     "sanftes yoga"
+    ],
+    "dont": [
+     "ein rennen\npro woche",
+     "kein ruhetag"
+    ]
+   },
+   "it": {
+    "titre": "la settimana",
+    "do": [
+     "dormire bene",
+     "app coach\ncome atala",
+     "yoga dolce"
+    ],
+    "dont": [
+     "una gara\nogni weekend",
+     "niente riposo"
+    ]
+   },
+   "es-419": {
+    "titre": "la semana",
+    "do": [
+     "dormir bien",
+     "app con coach\ncomo atala",
+     "yoga suave"
+    ],
+    "dont": [
+     "una carrera\ncada finde",
+     "cero descanso"
+    ]
+   },
+   "hu": {
+    "titre": "a hét",
+    "do": [
+     "sok alvás",
+     "edzős app,\nmint az atala",
+     "lágy jóga"
+    ],
+    "dont": [
+     "verseny\nminden héten",
+     "nincs pihenő"
+    ]
+   },
+   "ro": {
+    "titre": "săptămâna",
+    "do": [
+     "somn bun",
+     "aplicație de\ncoach ca atala",
+     "yoga blândă"
+    ],
+    "dont": [
+     "o cursă\npe săptămână",
+     "fără pauză"
+    ]
+   },
+   "tr": {
+    "titre": "hafta",
+    "do": [
+     "iyi uyku",
+     "atala gibi\nkoç uygulaması",
+     "hafif yoga"
+    ],
+    "dont": [
+     "her hafta\nbir yarış",
+     "sıfır dinlenme"
+    ]
+   },
+   "el": {
+    "titre": "η εβδομάδα",
+    "do": [
+     "καλός ύπνος",
+     "εφαρμογή coach\nσαν το atala",
+     "ήπια γιόγκα"
+    ],
+    "dont": [
+     "αγώνας\nκάθε εβδομάδα",
+     "χωρίς ρεπό"
+    ]
+   }
+  },
+  {
+   "type": "dodont",
+   "do": [
+    "images/objets/gourde.png",
+    "images/objets/pates.png",
+    "images/objets/montre.png"
+   ],
+   "dont": [
+    "images/objets/bouillotte.png",
+    "images/objets/comprimes.png"
+   ],
+   "en": {
+    "titre": "the pain",
+    "do": [
+     "plenty\nof water",
+     "a real meal",
+     "slower runs\nall week"
+    ],
+    "dont": [
+     "ignoring\nsharp pain",
+     "painkillers\nbefore a run"
+    ]
+   },
+   "fr": {
+    "titre": "la douleur",
+    "do": [
+     "boire\nbeaucoup d’eau",
+     "un vrai repas",
+     "des sorties\nplus lentes"
+    ],
+    "dont": [
+     "ignorer\nla douleur",
+     "un cachet\npour courir"
+    ]
+   },
+   "de": {
+    "titre": "der schmerz",
+    "do": [
+     "viel wasser",
+     "richtig essen",
+     "alle läufe\nganz locker"
+    ],
+    "dont": [
+     "trotz schmerz\neinfach weiter",
+     "tabletten\nvor dem lauf"
+    ]
+   },
+   "it": {
+    "titre": "il dolore",
+    "do": [
+     "tanta acqua",
+     "un vero pasto",
+     "ritmo lento\nper giorni"
+    ],
+    "dont": [
+     "ignorare\nil dolore",
+     "una pastiglia\nper correre"
+    ]
+   },
+   "es-419": {
+    "titre": "el dolor",
+    "do": [
+     "mucha agua",
+     "una comida\nde verdad",
+     "salidas\nmás suaves"
+    ],
+    "dont": [
+     "ignorar\nel dolor",
+     "una pastilla\npara correr"
+    ]
+   },
+   "hu": {
+    "titre": "a fájdalom",
+    "do": [
+     "sok víz",
+     "rendes étkezés",
+     "lassú futás\negész héten"
+    ],
+    "dont": [
+     "fájdalom?\nfutok tovább",
+     "gyógyszer\nfutás előtt"
+    ]
+   },
+   "ro": {
+    "titre": "durerea",
+    "do": [
+     "multă apă",
+     "o masă bună",
+     "alergări\nmai lente"
+    ],
+    "dont": [
+     "ignori\no durere vie",
+     "o pastilă\nca să alergi"
+    ]
+   },
+   "tr": {
+    "titre": "ağrı",
+    "do": [
+     "bol su",
+     "doyurucu öğün",
+     "bütün hafta\nyavaş koşu"
+    ],
+    "dont": [
+     "keskin ağrıyı\nyok saymak",
+     "koşudan önce\nağrı kesici"
+    ]
+   },
+   "el": {
+    "titre": "ο πόνος",
+    "do": [
+     "πολύ νερό",
+     "σωστό φαγητό",
+     "αργό τρέξιμο\nγια μέρες"
+    ],
+    "dont": [
+     "αγνοείς\nτον πόνο",
+     "παυσίπονο\nπριν τρέξεις"
+    ]
+   }
+  }
+ ]
+}

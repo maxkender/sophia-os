@@ -1,0 +1,62 @@
+{
+ "source_id": "sg-o626",
+ "type_bleo": "full_test",
+ "titre": "the women behind famous fashion houses #fashionhistory #womeninhistory #fashion #smartgirl #paris",
+ "musique_titre": "original sound",
+ "musique_url": "https://www.tiktok.com/music/original-sound-7562980421013736214",
+ "inspirations": [
+  "577cae13-0359-486e-ac83-6c2d0d347df6"
+ ],
+ "notes": "cta B. Full test 10/15 (la jauge en demande 15 sur 37) : accroche jamais faite chez nous (« fashion houses » absent des accroches du label et de nos originaux). Angle de placement appliqué. Accroches écrites : « the women behind famous fashion houses » (retenue : mode + femmes), « famous designers » (écartée : plate), « fashion history » (écartée : vague). Faits vérifiés : Jeanne Lanvin (1889, la plus ancienne maison parisienne en activité), Coco Chanel, Elsa Schiaparelli (le rose « shocking »), Madeleine Vionnet (la coupe en biais), Miuccia Prada (petite-fille du fondateur), Carolina Herrera (1981). Sophia au milieu (cta B). CTA : cta A = dernier item, à la première personne ; cta B = au milieu du deck, sur un fait ou une histoire ; cta C = l'appli comme rituel à la place du scroll (« an app like Sophia »). Le texte de base ne cite jamais Sophia ; la version Sophia est dans texte_sophia.",
+ "slides": [
+  {
+   "position": 1,
+   "media_id": "fd460c9c",
+   "texte_overlay": "the women behind famous\nfashion houses",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7669401402870877460/1.jpg"
+  },
+  {
+   "position": 2,
+   "media_id": "489388be",
+   "texte_overlay": "jeanne lanvin\n\nthe oldest paris house still\nrunning, since 1889.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7669401402870877460/2.jpg"
+  },
+  {
+   "position": 3,
+   "media_id": "9e58bc91",
+   "texte_overlay": "coco chanel",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7669401402870877460/3.jpg"
+  },
+  {
+   "position": 4,
+   "media_id": "f56153fc",
+   "texte_overlay": "elsa schiaparelli\n\nshe invented \"shocking pink\".",
+   "texte_sophia": "elsa schiaparelli invented \"shocking pink\".\ni read it on an app like Sophia.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7669401402870877460/4.jpg"
+  },
+  {
+   "position": 5,
+   "media_id": "32fb8158",
+   "texte_overlay": "madeleine vionnet\n\nthe bias cut.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7669401402870877460/5.jpg"
+  },
+  {
+   "position": 6,
+   "media_id": "5b511311",
+   "texte_overlay": "miuccia prada",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7669401402870877460/6.jpg"
+  },
+  {
+   "position": 7,
+   "media_id": "779f7eae",
+   "texte_overlay": "carolina herrera, 1981",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7669401402870877460/7.jpg"
+  },
+  {
+   "position": 8,
+   "media_id": "667055af",
+   "texte_overlay": "which one is your favourite?",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7669401402870877460/8.jpg"
+  }
+ ]
+}

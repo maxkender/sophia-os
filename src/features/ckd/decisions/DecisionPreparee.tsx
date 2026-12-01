@@ -5,6 +5,8 @@ import { useTranslation } from "react-i18next";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
+import { MICRO_LABEL } from "@/components/ui/micro-label";
+import { localeDate } from "@/locales/localeDate";
 import { aujourdhuiParis } from "@/features/moteur/cohortes";
 import { ajouterJours } from "@/features/onboarding/datesRuul";
 
@@ -20,7 +22,7 @@ import { semaineCommencee } from "./statutCompte";
 const CHOIX_PREPARABLES: readonly ChoixSamedi[] = ["keep", "kill", "kill_np", "double", "repondre", "recreate", "pause"];
 
 const dateCourte = (jour: string) =>
-  new Intl.DateTimeFormat("en-GB", { weekday: "short", day: "numeric", month: "short", timeZone: "UTC" }).format(new Date(`${jour}T12:00:00Z`));
+  new Intl.DateTimeFormat(localeDate(), { weekday: "short", day: "numeric", month: "short", timeZone: "UTC" }).format(new Date(`${jour}T12:00:00Z`));
 
 function LigneCompte({ compteId, handle, lundi, desactive }: { compteId: string; handle: string | null; lundi: string; desactive: boolean }) {
   const { t } = useTranslation();
@@ -91,7 +93,7 @@ function LigneCompte({ compteId, handle, lundi, desactive }: { compteId: string;
             key={k}
             size="sm"
             variant={actuel?.choix === k || (!actuel && k === "keep") ? "default" : "outline"}
-            className={k === "kill" ? "h-7 border-red-300 text-xs" : "h-7 text-xs"}
+            className={k === "kill" ? "h-7 border-destructive/50 text-xs" : "h-7 text-xs"}
             disabled={desactive || rapide.isPending}
             onClick={() => rapide.mutate(k)}
             data-action={`decision-${k}`}
@@ -101,14 +103,14 @@ function LigneCompte({ compteId, handle, lundi, desactive }: { compteId: string;
         ))}
       </div>
       {actuel?.maj_at && (
-        <p className="text-[11px] text-muted-foreground">
+        <p className="text-xs text-muted-foreground">
           {t(`${p}.notePar`, {
             par: actuel.par_nom ?? "—",
-            date: new Intl.DateTimeFormat("en-GB", { day: "numeric", month: "short", hour: "2-digit", minute: "2-digit", timeZone: "Europe/Paris" }).format(new Date(actuel.maj_at)),
+            date: new Intl.DateTimeFormat(localeDate(), { day: "numeric", month: "short", hour: "2-digit", minute: "2-digit", timeZone: "Europe/Paris" }).format(new Date(actuel.maj_at)),
           })}
         </p>
       )}
-      {choixVu === "kill_np" && <p className="text-[11px] text-muted-foreground">{t(`${p}.killNp`)}</p>}
+      {choixVu === "kill_np" && <p className="text-xs text-muted-foreground">{t(`${p}.killNp`)}</p>}
       {(enregistrer.error || rapide.error || brouillons.error) && (
         <p className="text-xs text-destructive">{((enregistrer.error ?? rapide.error ?? brouillons.error) as Error).message}</p>
       )}
@@ -139,11 +141,11 @@ export function DecisionPreparee({
   const p = "posters.decisionSamedi";
   return (
     <div className="space-y-2 rounded-lg border border-dashed p-3" data-testid="decision-preparee">
-      <p className="text-[10px] font-medium uppercase tracking-wide text-muted-foreground">
+      <p className={MICRO_LABEL}>
         {t(`${p}.titre`, { date: dateCourte(samedi) })}
       </p>
       <p className="text-xs text-muted-foreground">{t(`${p}.aide`)}</p>
-      {aVenir && <p className="text-xs text-amber-700 dark:text-amber-400" data-testid="decision-a-venir">{t(`${p}.aVenir`, { date: dateCourte(cohorteLundi!) })}</p>}
+      {aVenir && <p className="text-xs text-warning-foreground" data-testid="decision-a-venir">{t(`${p}.aVenir`, { date: dateCourte(cohorteLundi!) })}</p>}
       {comptes.length === 0 ? (
         <p className="text-xs text-muted-foreground">{t(`${p}.aucunCompte`)}</p>
       ) : (

@@ -16,7 +16,8 @@
   "el": "10/10 ιδιαίτερα χόμπι που πραγματικά δουλεύουν αν έχεις ΔΕΠΥ",
   "bg": "10/10 нишови хобита, които наистина работят, ако имаш адхд",
   "de": "10/10 nischen-hobbys, die wirklich funktionieren, wenn du adhs hast",
-  "pt-BR": "10/10 hobbies de nicho que realmente funcionam se você tem tdah"
+  "pt-BR": "10/10 hobbies de nicho que realmente funcionam se você tem tdah",
+  "tr": "10/10 dehb'de gerçekten işe yarayan niş hobiler"
  },
  "legendes": {
   "en": "#adhd #hobbies #focus #brain #niche",
@@ -28,7 +29,8 @@
   "el": "#δεπυ #χόμπι #συγκέντρωση #εγκέφαλος #niche",
   "bg": "#адхд #хобита #фокус #мозък #нишово",
   "de": "#adhs #hobbys #fokus #gehirn #nische",
-  "pt-BR": "#tdah #hobbies #foco #cerebro #nicho"
+  "pt-BR": "#tdah #hobbies #foco #cerebro #nicho",
+  "tr": "#dehb #hobi #niş #odak #beyin"
  },
  "musique": {
   "titre": "original sound",
@@ -82,6 +84,10 @@
    "pt-BR": {
     "titre": "10/10 hobbies de nicho que\nfuncionam de verdade com tdah",
     "note": "(baseado em neurociência)"
+   },
+   "tr": {
+    "titre": "10/10 dehb'de gerçekten\nişe yarayan niş hobiler",
+    "note": "(nörobilim destekli)"
    }
   },
   {
@@ -169,6 +175,14 @@
      "cada etapa é pequena e feita à mão, então um cérebro disperso sempre sabe _o que vem depois_"
     ],
     "chute": "agulha, linha e papel sulfite já bastam"
+   },
+   "tr": {
+    "nom": "kitap ciltleme",
+    "accroche": "katlar, diker, yapıştırırsın: _gerçek bir kitap_",
+    "colonne": [
+     "her adım küçük ve elle yapılır, böylece dağınık bir beyin her zaman _sırada ne var_ bilir"
+    ],
+    "chute": "bir iğne, iplik ve yazıcı kağıdı yeter"
    }
   },
   {
@@ -266,6 +280,15 @@
      "_dica_: eu uso o artura, uma obra por dia com a sua história, com zoom nos detalhes que você perderia"
     ],
     "chute": "salve uma que você goste e olhe de novo amanhã"
+   },
+   "tr": {
+    "nom": "haftada bir tablo",
+    "accroche": "_aynı tablo_, yedi gün üst üste",
+    "colonne": [
+     "her gün yeni bir yüz, yeni bir renk, yeni bir detay fark edersin; yenilik isteyen beyin bunu _tek bir resimden_ alır",
+     "_ipucu_: artura uygulamasını kullanıyorum, her gün hikayesiyle bir eser ve kaçıracağın detaylara yakın çekim"
+    ],
+    "chute": "sevdiğin birini kaydet, yarın tekrar bak"
    }
   },
   {
@@ -353,6 +376,14 @@
      "vasculhar as árvores mantém seus olhos ocupados, e cada pássaro novo que você vê é uma pequena _vitória_ pro cérebro"
     ],
     "chute": "um binóculo barato e o parque mais perto"
+   },
+   "tr": {
+    "nom": "kuş gözlemi",
+    "accroche": "_hareket eden_ bir şeyin _peşindesin_",
+    "colonne": [
+     "ağaçları taramak gözlerini meşgul eder ve fark ettiğin her yeni kuş beynin için küçük bir _zafer_"
+    ],
+    "chute": "ucuz bir dürbün ve en yakın park"
    }
   },
   {
@@ -450,6 +481,15 @@
      "_dica_: eu uso o atala, um coach de corrida com ia que planeja minha semana em torno do meu objetivo"
     ],
     "chute": "deixe o tênis separado na noite anterior"
+   },
+   "tr": {
+    "nom": "gün doğumunda koşu",
+    "accroche": "gün seni _dağıtmadan_ _önce_ bitirirsin",
+    "colonne": [
+     "sokaklar boş, ışık yumuşak; sabah koşusu huzursuz bir bedene _enerjisini_ atacak bir yer verir",
+     "_ipucu_: atala uygulamasını kullanıyorum, haftamı hedefime göre planlayan bir yapay zeka koşu koçu"
+    ],
+    "chute": "ayakkabılarını bir gece önceden hazırla"
    }
   },
   {
@@ -537,6 +577,14 @@
      "você respira, mira e solta, e vê na hora onde acertou, então seu foco tem _retorno imediato_"
     ],
     "chute": "a maioria dos clubes empresta o arco nas primeiras aulas"
+   },
+   "tr": {
+    "nom": "okçuluk",
+    "accroche": "tek hedef, tek ok, _başka hiçbir şey_",
+    "colonne": [
+     "nefes alır, nişan alır ve bırakırsın; okun nereye düştüğünü hemen görürsün, odağın _anında geri bildirim_ alır"
+    ],
+    "chute": "çoğu kulüp ilk derslerde yay ödünç verir"
    }
   }
  ]

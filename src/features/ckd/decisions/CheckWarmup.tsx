@@ -8,6 +8,11 @@ import { BadgeProblemesPosteur, useResumeProblemes } from "@/features/problemes/
 import type { ResumeProblemes } from "@/features/problemes/api";
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
 import { Input } from "@/components/ui/input";
+import { ErreurChargement } from "@/components/ui/etats";
+import { Table, TBody, TCell, TH, THead, TRow } from "@/components/ui/tableau";
+import { Segments } from "@/components/ui/segments";
+import { localeDate } from "@/locales/localeDate";
+import { Check, X } from "lucide-react";
 import { releverCompte } from "@/features/needsYou/api";
 import { aujourdhuiParis } from "@/features/moteur/cohortes";
 import { conversationDe, type Conversations, useConversations } from "@/features/upwork/conversation";
@@ -37,17 +42,17 @@ import {
   verifierALaMain,
 } from "./dimancheContexte";
 import { marquerRituelFait } from "./rituelsFaits";
-import { TD, TH } from "./TableauComptes";
+import { TD } from "./TableauComptes";
 import { plateformeDe, useIdsRuul, usePlateformeDecisions } from "@/features/ruul/canal";
 
 const P = "autoOnglets.decisions.dimanche";
 
 const jourHeure = (iso: string | null | undefined) =>
   iso
-    ? new Intl.DateTimeFormat("en-GB", { day: "numeric", month: "short", hour: "2-digit", minute: "2-digit", timeZone: "Europe/Paris" }).format(new Date(iso))
+    ? new Intl.DateTimeFormat(localeDate(), { day: "numeric", month: "short", hour: "2-digit", minute: "2-digit", timeZone: "Europe/Paris" }).format(new Date(iso))
     : "—";
 const jour = (iso: string | null | undefined) =>
-  iso ? new Intl.DateTimeFormat("en-GB", { day: "numeric", month: "short", timeZone: "Europe/Paris" }).format(new Date(iso)) : "—";
+  iso ? new Intl.DateTimeFormat(localeDate(), { day: "numeric", month: "short", timeZone: "Europe/Paris" }).format(new Date(iso)) : "—";
 
 const CHOIX: readonly ChoixDimanche[] = ["keep", "mardi", "reporter", "kill"];
 // Parcours Ruul (point 8) : « Start Tuesday » et « Postpone » sont pour Upwork seulement ; un posteur Ruul
@@ -81,7 +86,9 @@ function Contexte({ x }: { x: ContexteRecrue | undefined }) {
   const { t } = useTranslation();
   if (!x) return <span className="text-muted-foreground">—</span>;
   const etape = (ok: boolean, cle: string) => (
-    <span className={ok ? "text-emerald-700 dark:text-emerald-400" : "text-destructive"}>{ok ? "✓" : "✗"} {t(`${P}.v2.etapes.${cle}`)}</span>
+    <span className={ok ? "inline-flex items-center gap-1 text-success-foreground" : "inline-flex items-center gap-1 text-destructive"}>
+      {ok ? <Check className="size-3.5 shrink-0" aria-hidden /> : <X className="size-3.5 shrink-0" aria-hidden />} {t(`${P}.v2.etapes.${cle}`)}
+    </span>
   );
   return (
     <div className="max-w-80 space-y-1" data-testid="contexte">
@@ -170,13 +177,13 @@ function Lectures({ l, x, lundi }: { l: LigneWarmup; x: ContexteRecrue | undefin
           {lectures.slice(0, 4).map((r) => (
             <li key={`${r.at}-${r.methode}`} title={r.brut ?? undefined}>
               <span className="text-muted-foreground">{jourHeure(r.at)} · </span>
-              <Badge variant="outline" className="px-1 py-0 text-[10px]">{t(`${P}.v2.methodes.${r.methode}`)}</Badge>{" "}
+              <Badge size="sm" variant="outline">{t(`${P}.v2.methodes.${r.methode}`)}</Badge>{" "}
               {r.existe === false
                 ? t(`${P}.releve.introuvable`)
                 : r.existe === null
                 ? t(`${P}.releve.illisible`)
                 : t(`${P}.releve.ok`, { abonnements: r.abonnements ?? 0, posts: r.videos ?? 0 })}
-              {r.brut && <span className="block truncate text-[10px] text-muted-foreground">{r.brut}</span>}
+              {r.brut && <span className="block truncate text-xs text-muted-foreground">{r.brut}</span>}
             </li>
           ))}
         </ul>
@@ -198,7 +205,7 @@ function Lectures({ l, x, lundi }: { l: LigneWarmup; x: ContexteRecrue | undefin
         )}
       </div>
       {x?.verif_main && <Badge variant="success">{t(`${P}.v2.verifieMain`, { date: jourHeure(x.verif_main.at) })}</Badge>}
-      {(relire.error || main.error) && <p className="text-destructive">{((relire.error ?? main.error) as Error).message}</p>}
+      <ErreurChargement erreur={relire.error ?? main.error} />
     </div>
   );
 }
@@ -223,8 +230,8 @@ function Ligne({
   const { choix: enregistre, prevu } = choixDe(l, c);
   const change = b.choix !== enregistre || (prevu && b.choix !== enregistre);
   return (
-    <tr className={cn("border-b border-border/40 align-top", x?.retrait && "border-l-4 border-l-destructive bg-destructive/10")} data-warmup={l.poster_id} data-statut={statut}>
-      <td className={TD}>
+    <TRow className={cn("border-b border-border/40 align-top", x?.retrait && "border-l-4 border-l-destructive bg-destructive/10")} data-warmup={l.poster_id} data-statut={statut}>
+      <TCell className={TD}>
         <p className="font-medium">{l.nom ?? "—"}</p>
         <p className="text-muted-foreground">{l.hm_nom ?? "—"}{l.pays ? ` · ${l.pays}` : ""}</p>
         <LienConversation c={conversationDe(conv, { posteur: l.poster_id, contrat: l.contrat_id })} />
@@ -237,10 +244,10 @@ function Ligne({
             <p className="text-muted-foreground">{jourHeure(x.retrait.at)}</p>
           </div>
         )}
-      </td>
-      <td className={TD}><Contexte x={x} /></td>
-      <td className={TD}><Lectures l={l} x={x} lundi={lundi} /></td>
-      <td className={TD}>
+      </TCell>
+      <TCell className={TD}><Contexte x={x} /></TCell>
+      <TCell className={TD}><Lectures l={l} x={x} lundi={lundi} /></TCell>
+      <TCell className={TD}>
         <Badge variant={statut === "risque" ? "error" : statut === "a_verifier" ? "warning" : "outline"} data-testid="statut">
           {t(`${P}.v2.statuts.${statut}`)}
         </Badge>
@@ -249,8 +256,8 @@ function Ligne({
             <Badge key={r} variant="error" data-risque={r}>{t(`${P}.risques.${r}`)}</Badge>
           ))}
         </div>
-      </td>
-      <td className={TD}>
+      </TCell>
+      <TCell className={TD}>
         <div className="flex flex-wrap gap-1" data-choix={b.choix}>
           {(ruul ? CHOIX_RUUL : CHOIX).map((k) => (
             <Button
@@ -289,8 +296,8 @@ function Ligne({
         <p className="mt-1 text-muted-foreground" data-testid="choix-etat">
           {change ? t(`${P}.v2.aValider`) : prevu ? t(`${P}.prevu.${enregistre}`) : t(`${P}.source.${c?.source ?? "manuel"}`, { date: jourHeure(c?.decide_at ?? l.decide_at) })}
         </p>
-      </td>
-    </tr>
+      </TCell>
+    </TRow>
   );
 }
 
@@ -382,39 +389,38 @@ export function CheckWarmup() {
   return (
     <Card data-testid="check-warmup">
       <CardHeader>
-        <CardTitle className="text-base">{t(`${P}.titre`, { date: lundi })}</CardTitle>
+        <CardTitle>{t(`${P}.titre`, { date: lundi })}</CardTitle>
         <CardDescription>{t(`${P}.v2.aide`)}</CardDescription>
       </CardHeader>
       <CardContent className="space-y-4 text-sm">
         <div className="flex flex-wrap items-center gap-2">
           <label className="flex items-center gap-2 text-xs">
             {t(`${P}.cohorte`)}
-            <Input type="date" className="h-8 w-40" value={lundi} onChange={(e) => e.target.value && setLundi(e.target.value)} />
+            <Input type="date" className="h-8 w-full sm:w-40" value={lundi} onChange={(e) => e.target.value && setLundi(e.target.value)} />
           </label>
           <span className="text-xs text-muted-foreground" data-testid="compteur-warmup">
             {t(`${P}.v2.compteur`, { risque: compte("risque"), verifier: compte("a_verifier"), ok: compte("ok") + compte("ok_main"), report: compte("report"), retraits: liste.filter(retrait).length })}
           </span>
         </div>
-        <div className="flex flex-wrap gap-1" role="tablist">
-          {FILTRES.map((f) => (
-            <Button key={f} size="sm" variant={filtre === f ? "default" : "outline"} role="tab" aria-selected={filtre === f} onClick={() => setFiltre(f)} data-filtre={f}>
-              {t(`${P}.v2.filtres.${f}`)}
-            </Button>
-          ))}
-        </div>
-        {(lu.error || contexte.error) && <p className="text-destructive">{((lu.error ?? contexte.error) as Error).message}</p>}
+        <Segments
+          libelle={t(`${P}.v2.filtresAria`)}
+          options={FILTRES.map((f) => ({ cle: f, contenu: t(`${P}.v2.filtres.${f}`) }))}
+          actif={filtre}
+          onChange={setFiltre}
+        />
+        <ErreurChargement erreur={lu.error ?? contexte.error} />
         <div className="overflow-x-auto">
-          <table className="w-full border-collapse text-xs">
-            <thead>
-              <tr className="border-b">
-                <th className={TH}>{t(`${P}.colonnes.recrue`)}</th>
-                <th className={TH}>{t(`${P}.v2.colonnes.contexte`)}</th>
-                <th className={TH}>{t(`${P}.v2.colonnes.lectures`)}</th>
-                <th className={TH}>{t(`${P}.colonnes.risques`)}</th>
-                <th className={TH}>{t(`${P}.colonnes.decision`)}</th>
-              </tr>
-            </thead>
-            <tbody>
+          <Table className="text-xs">
+            <THead>
+              <TRow>
+                <TH>{t(`${P}.colonnes.recrue`)}</TH>
+                <TH>{t(`${P}.v2.colonnes.contexte`)}</TH>
+                <TH>{t(`${P}.v2.colonnes.lectures`)}</TH>
+                <TH>{t(`${P}.colonnes.risques`)}</TH>
+                <TH>{t(`${P}.colonnes.decision`)}</TH>
+              </TRow>
+            </THead>
+            <TBody>
               {filtrees.map((l) => (
                 <Ligne
                   key={l.poster_id}
@@ -430,8 +436,8 @@ export function CheckWarmup() {
                   ruul={idsRuul.has(l.poster_id)}
                 />
               ))}
-            </tbody>
-          </table>
+            </TBody>
+          </Table>
           {filtrees.length === 0 && <p className="py-2 text-xs text-muted-foreground">{t(`${P}.rien`)}</p>}
         </div>
         {tues.length > 0 && (
@@ -463,7 +469,7 @@ export function CheckWarmup() {
           </Button>
         </div>
         {bilan && <p className="text-sm" data-testid="bilan-dimanche">{bilan}</p>}
-        {valider.error && <p className="text-destructive">{(valider.error as Error).message}</p>}
+        <ErreurChargement erreur={valider.error} />
       </CardContent>
     </Card>
   );

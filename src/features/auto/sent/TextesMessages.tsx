@@ -6,6 +6,7 @@ import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
 import { Textarea } from "@/components/ui/textarea";
+import { Chargement, ErreurChargement } from "@/components/ui/etats";
 import { useAuth } from "@/features/auth/AuthContext";
 import { ecrireReglages, lireReglagesBruts, remplirVariables, variablesInconnues } from "@/features/reglagesOs/api";
 import { JournalReglages } from "@/features/reglagesOs/JournalReglages";
@@ -26,8 +27,8 @@ export function TextesMessages() {
   const { role } = useAuth();
   const admin = role === "admin";
   const lu = useQuery({ queryKey: CLE, queryFn: () => lireReglagesBruts([...CLES_TEXTES, ...CLES_APERCU]) });
-  if (lu.error) return <p className="text-sm text-destructive">{(lu.error as Error).message}</p>;
-  if (!lu.data) return <p className="text-sm text-muted-foreground">{t("common.loading")}</p>;
+  if (lu.error) return <ErreurChargement erreur={lu.error} />;
+  if (!lu.data) return <Chargement />;
   const vars = exemples(lu.data);
   return (
     <div className="space-y-6" data-testid="textes-messages">
@@ -37,7 +38,7 @@ export function TextesMessages() {
       {GROUPES_TEXTES.map((g) => (
         <Card key={g} data-groupe-texte={g}>
           <CardHeader>
-            <CardTitle className="text-base">{t(`autoOnglets.textes.groupes.${g}.titre`)}</CardTitle>
+            <CardTitle>{t(`autoOnglets.textes.groupes.${g}.titre`)}</CardTitle>
             <CardDescription>{t(`autoOnglets.textes.groupes.${g}.quand`)}</CardDescription>
           </CardHeader>
           <CardContent className="space-y-5">
@@ -85,7 +86,7 @@ function ChampTexte({
     <div className="space-y-1.5" data-texte={x.id}>
       <label htmlFor={id} className="flex flex-wrap items-center gap-2 text-sm font-medium">
         {t(`autoOnglets.textes.items.${x.id}`)}
-        <code className="text-[11px] font-normal text-muted-foreground">
+        <code className="text-xs font-normal text-muted-foreground">
           {x.cle}
           {x.chemin ? `.${x.chemin}` : ""}
         </code>
@@ -102,7 +103,7 @@ function ChampTexte({
       )}
       {texte.trim() && (
         <div className="space-y-0.5">
-          <p className="text-[11px] font-medium text-muted-foreground">{t("reglagesOs.apercu")}</p>
+          <p className="text-xs font-medium text-muted-foreground">{t("reglagesOs.apercu")}</p>
           <pre className="whitespace-pre-wrap rounded-md border bg-muted/40 p-2 text-xs" data-testid={`apercu-${x.id}`}>
             {remplirVariables(texte, vars)}
           </pre>

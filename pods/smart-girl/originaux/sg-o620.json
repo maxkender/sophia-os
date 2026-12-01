@@ -1,0 +1,56 @@
+{
+ "source_id": "sg-o620",
+ "type_bleo": "full_test",
+ "titre": "the stories behind famous cocktails #cocktails #history #bar #smartgirl #didyouknow",
+ "musique_titre": "salvatore",
+ "musique_url": "https://www.tiktok.com/music/salvatore-7287171432126532384",
+ "inspirations": [
+  "577cae13-0359-486e-ac83-6c2d0d347df6"
+ ],
+ "notes": "cta B. Full test 4/15 (la jauge en demande 15 sur 37) : accroche jamais faite chez nous (« cocktails » absent des accroches du label et de nos originaux). Angle de placement appliqué. Accroches écrites : « the stories behind famous cocktails » (retenue : conversation de dîner ; angle « something to bring up »), « classic cocktails to know » (écartée : recette), « bar facts » (écartée : vague). Faits vérifiés : le Negroni (le comte Camillo Negroni, Florence, vers 1919), le Bellini (Harry's Bar, Venise, Giuseppe Cipriani, 1948, nommé d'après le peintre), le French 75 (nommé d'après un canon de 75 mm), le Bloody Mary (revendiqué par le Harry's New York Bar de Paris dans les années 1920), le Mimosa (revendiqué par le Ritz de Paris, 1925). Sophia au milieu (cta B). CTA : cta A = dernier item, à la première personne ; cta B = au milieu du deck, sur un fait ou une histoire ; cta C = l'appli comme rituel à la place du scroll (« an app like Sophia »). Le texte de base ne cite jamais Sophia ; la version Sophia est dans texte_sophia.",
+ "slides": [
+  {
+   "position": 1,
+   "media_id": "b7fe2c11",
+   "texte_overlay": "the stories behind famous cocktails",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7669401402870877460/1.jpg"
+  },
+  {
+   "position": 2,
+   "media_id": "2aea19ba",
+   "texte_overlay": "the negroni\n\nflorence, around 1919: a count\nasked for something stronger.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7669401402870877460/2.jpg"
+  },
+  {
+   "position": 3,
+   "media_id": "5c8ffa42",
+   "texte_overlay": "the bellini\n\nvenice, 1948. named after\nthe painter.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7669401402870877460/3.jpg"
+  },
+  {
+   "position": 4,
+   "media_id": "347f252b",
+   "texte_overlay": "the french 75\n\nnamed after a field gun.",
+   "texte_sophia": "the french 75 was named after a field gun.\nmy kind of dinner-table fact, from an app like Sophia.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7669401402870877460/4.jpg"
+  },
+  {
+   "position": 5,
+   "media_id": "2840becb",
+   "texte_overlay": "the bloody mary\n\nclaimed by a paris bar\nin the 1920s.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7669401402870877460/5.jpg"
+  },
+  {
+   "position": 6,
+   "media_id": "f261bc9b",
+   "texte_overlay": "the mimosa\n\nclaimed by the ritz in paris.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7669401402870877460/6.jpg"
+  },
+  {
+   "position": 7,
+   "media_id": "012614df",
+   "texte_overlay": "which one is yours?",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7669401402870877460/7.jpg"
+  }
+ ]
+}

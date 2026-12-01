@@ -1,0 +1,463 @@
+{
+ "id": "th-005",
+ "type_bleo": "full_test",
+ "source": {
+  "url": "https://www.tiktok.com/@thinkuke/photo/7697139700313754894",
+  "vues": 50500,
+  "publie_le": "2026-10-16",
+  "accroche": "5 niche habits of superintelligent people (variante : people who learn fast)"
+ },
+ "titre": {
+  "en": "5 niche habits of people who learn fast",
+  "sr": "5 neobičnih navika ljudi koji brzo uče",
+  "hu": "a gyorsan tanuló emberek 5 különös szokása",
+  "it": "5 abitudini di nicchia di chi impara in fretta",
+  "ro": "5 obiceiuri de nișă ale celor care învață repede",
+  "de": "5 ungewöhnliche Gewohnheiten von schnellen Lernern",
+  "tr": "hızlı öğrenen insanların 5 niş alışkanlığı",
+  "lv": "5 nišas ieradumi cilvēkiem, kas mācās ātri",
+  "pt-BR": "5 hábitos de nicho de quem aprende rápido",
+  "sk": "5 netypických zvykov ľudí, ktorí sa učia rýchlo",
+  "cs": "5 netypických zvyků lidí, kteří se učí rychle",
+  "hr": "5 neobičnih navika ljudi koji brzo uče",
+  "lt": "5 neįprasti greitai besimokančių žmonių įpročiai",
+  "pl": "5 niszowych nawyków ludzi, którzy szybko się uczą"
+ },
+ "legendes": {
+  "en": "#learning #studytips #brainreset #habits #selfimprovement",
+  "sr": "#licnirazvoj #navike #samorazvoj #ucenje #hobi",
+  "hu": "#önfejlesztés #szokások #személyiségfejlesztés #tanulás #hobbi",
+  "it": "#crescitapersonale #abitudini #miglioramentopersonale #imparare #hobby",
+  "ro": "#dezvoltarepersonala #obiceiuri #autodezvoltare #invatare #hobby",
+  "de": "#persönlichkeitsentwicklung #gewohnheiten #selbstverbesserung #lernen #hobbies",
+  "tr": "#kişiselgelişim #alışkanlıklar #kendinigeliştir #öğrenme #hobi",
+  "lv": "#pašattīstība #ieradumi #personībasizaugsme #mācīšanās #hobiji",
+  "pt-BR": "#desenvolvimentopessoal #habitos #autoconhecimento #aprendizado #hobbies",
+  "sk": "#osobnyrozvoj #zvyky #sebazdokonalovanie #ucenie #hobby",
+  "cs": "#osobnirozvoj #zvyky #seberozvoj #uceni #konicky",
+  "hr": "#osobnirazvoj #navike #samorazvoj #ucenje #hobi",
+  "lt": "#asmeninistobulejimas #iprociai #saviugda #mokymasis #hobis",
+  "pl": "#rozwojosobisty #nawyki #samorozwoj #nauka #hobby"
+ },
+ "musique": {
+  "titre": "WISTED - Slowed",
+  "url": "https://www.tiktok.com/music/WISTED-Slowed-7498688645760944129"
+ },
+ "notes": "Full test (boîte vide, 30/11) dans sa famille prouvée « N niche habits of … » (5 niche habits : 50,5 k le 16/10), variante « people who learn fast » (AGENT.md) ; habitudes à nous. Sources : test contre relecture, Roediger et Karpicke, « Test-Enhanced Learning », Psychological Science, 2006 (meilleur rappel une semaine après) ; espacement : Cepeda et al., Psychological Bulletin, 2006 ; mélange des types d'exercices : Rohrer et Taylor, Instructional Science, 2007 ; Hemingway s'arrêtait quand il savait ce qui venait ensuite (« Paris est une fête », 1964). Artura en dernière habitude (« five minutes of art »). 14 langues traduites à la main (30/11).",
+ "oeuvres": {
+  "images/oeuvres/muse-histoire.jpg": {
+   "musee": "The Met",
+   "id": "435978",
+   "titre": "The Muse: History",
+   "artiste": "Camille Corot",
+   "date": "ca. 1865",
+   "url": "https://www.metmuseum.org/art/collection/search/435978"
+  },
+  "images/oeuvres/titus.jpg": {
+   "musee": "The Met",
+   "id": "437420",
+   "titre": "Rembrandt's Son Titus (1641–1668)",
+   "artiste": "Rembrandt",
+   "date": "",
+   "url": "https://www.metmuseum.org/art/collection/search/437420"
+  },
+  "images/oeuvres/boulevard-montmartre.jpg": {
+   "musee": "The Met",
+   "id": "437310",
+   "titre": "The Boulevard Montmartre on a Winter Morning",
+   "artiste": "Camille Pissarro",
+   "date": "1897",
+   "url": "https://www.metmuseum.org/art/collection/search/437310"
+  },
+  "images/oeuvres/sibylle.jpg": {
+   "musee": "The Met",
+   "id": "435984",
+   "titre": "Sibylle",
+   "artiste": "Camille Corot",
+   "date": "ca. 1870",
+   "url": "https://www.metmuseum.org/art/collection/search/435984"
+  },
+  "images/oeuvres/famille-monet.jpg": {
+   "musee": "The Met",
+   "id": "436965",
+   "titre": "The Monet Family in Their Garden at Argenteuil",
+   "artiste": "Edouard Manet",
+   "date": "1874",
+   "url": "https://www.metmuseum.org/art/collection/search/436965"
+  },
+  "images/oeuvres/madame-cezanne-rouge.jpg": {
+   "musee": "The Met",
+   "id": "435876",
+   "titre": "Madame Cézanne (Hortense Fiquet, 1850–1922) in a Red Dress",
+   "artiste": "Paul Cézanne",
+   "date": "1888–90",
+   "url": "https://www.metmuseum.org/art/collection/search/435876"
+  }
+ },
+ "slides": [
+  {
+   "type": "couverture",
+   "image": "images/oeuvres/muse-histoire.jpg",
+   "en": {
+    "titre": "5 niche habits of\npeople who learn fast",
+    "legende": "(steal them)"
+   },
+   "sr": {
+    "titre": "5 neobičnih navika\nljudi koji brzo uče",
+    "legende": "(ukradi ih)"
+   },
+   "hu": {
+    "titre": "a gyorsan tanuló emberek\n5 különös szokása",
+    "legende": "(lopd el őket)"
+   },
+   "it": {
+    "titre": "5 abitudini di nicchia\ndi chi impara in fretta",
+    "legende": "(rubale)"
+   },
+   "ro": {
+    "titre": "5 obiceiuri de nișă\nale celor care învață repede",
+    "legende": "(fură-le)"
+   },
+   "de": {
+    "titre": "5 ungewöhnliche Gewohnheiten\nvon schnellen Lernern",
+    "legende": "(klau sie)"
+   },
+   "tr": {
+    "titre": "hızlı öğrenen insanların\n5 niş alışkanlığı",
+    "legende": "(çal bunları)"
+   },
+   "lv": {
+    "titre": "5 nišas ieradumi\ncilvēkiem, kas mācās ātri",
+    "legende": "(nozodz tos)"
+   },
+   "pt-BR": {
+    "titre": "5 hábitos de nicho\nde quem aprende rápido",
+    "legende": "(roube)"
+   },
+   "sk": {
+    "titre": "5 netypických zvykov\nľudí, ktorí sa učia rýchlo",
+    "legende": "(ukradni ich)"
+   },
+   "cs": {
+    "titre": "5 netypických zvyků\nlidí, kteří se učí rychle",
+    "legende": "(ukradni je)"
+   },
+   "hr": {
+    "titre": "5 neobičnih navika\nljudi koji brzo uče",
+    "legende": "(ukradi ih)"
+   },
+   "lt": {
+    "titre": "5 neįprasti greitai\nbesimokančių žmonių įpročiai",
+    "legende": "(pasivok)"
+   },
+   "pl": {
+    "titre": "5 niszowych nawyków\nludzi, którzy szybko się uczą",
+    "legende": "(ukradnij je)"
+   }
+  },
+  {
+   "type": "habitude",
+   "image": "images/oeuvres/titus.jpg",
+   "mise": "colonne",
+   "en": {
+    "titre": "testing before rereading",
+    "texte": "rereading feels like learning, but mostly it isn't. they close the book and try to recall it first. in one study, testing beat rereading a week later."
+   },
+   "sr": {
+    "titre": "provera pre ponovnog čitanja",
+    "texte": "ponovno čitanje deluje kao učenje, ali uglavnom nije. zatvore knjigu i prvo pokušaju da se sete. u jednoj studiji, provera je nedelju dana kasnije pobedila ponovno čitanje."
+   },
+   "hu": {
+    "titre": "kikérdezés újraolvasás előtt",
+    "texte": "az újraolvasás tanulásnak tűnik, de többnyire nem az. becsukják a könyvet, és először megpróbálják felidézni. egy kutatásban egy héttel később a kikérdezés legyőzte az újraolvasást."
+   },
+   "it": {
+    "titre": "interrogarsi prima di rileggere",
+    "texte": "rileggere sembra studiare, ma quasi sempre non lo è. chiudono il libro e prima provano a ricordare. in uno studio, una settimana dopo, interrogarsi batteva il rileggere."
+   },
+   "ro": {
+    "titre": "testare înainte de recitire",
+    "texte": "recititul pare învățare, dar de cele mai multe ori nu e. închid cartea și încearcă întâi să-și amintească. într-un studiu, după o săptămână, testarea a bătut recititul."
+   },
+   "de": {
+    "titre": "abfragen statt nochmal lesen",
+    "texte": "nochmal lesen fühlt sich nach Lernen an, ist es aber meistens nicht. sie klappen das Buch zu und versuchen zuerst, sich zu erinnern. in einer Studie schlug Abfragen das Nochmal-Lesen eine Woche später."
+   },
+   "tr": {
+    "titre": "tekrar okumadan önce test",
+    "texte": "tekrar okumak öğrenmek gibi hissettirir ama çoğu zaman değildir. kitabı kapatıp önce hatırlamaya çalışırlar. bir araştırmada, bir hafta sonra kendini test etmek tekrar okumayı geçti."
+   },
+   "lv": {
+    "titre": "pārbaude pirms pārlasīšanas",
+    "texte": "pārlasīšana šķiet kā mācīšanās, bet lielākoties tā nav. viņi aizver grāmatu un vispirms mēģina atcerēties. vienā pētījumā pēc nedēļas pārbaude pārspēja pārlasīšanu."
+   },
+   "pt-BR": {
+    "titre": "se testar antes de reler",
+    "texte": "reler parece estudar, mas quase sempre não é. eles fecham o livro e tentam lembrar primeiro. num estudo, uma semana depois, se testar venceu reler."
+   },
+   "sk": {
+    "titre": "skúšanie pred opakovaným čítaním",
+    "texte": "opakované čítanie pôsobí ako učenie, ale väčšinou ním nie je. zavrú knihu a najprv sa snažia spomenúť. v jednej štúdii skúšanie o týždeň neskôr porazilo opakované čítanie."
+   },
+   "cs": {
+    "titre": "zkoušení před opakovaným čtením",
+    "texte": "opakované čtení působí jako učení, ale většinou jím není. zavřou knihu a nejdřív se snaží vybavit si to. v jedné studii zkoušení o týden později porazilo opakované čtení."
+   },
+   "hr": {
+    "titre": "provjera prije ponovnog čitanja",
+    "texte": "ponovno čitanje čini se kao učenje, ali uglavnom nije. zatvore knjigu i prvo se pokušaju sjetiti. u jednom istraživanju provjera je tjedan dana kasnije pobijedila ponovno čitanje."
+   },
+   "lt": {
+    "titre": "pasitikrinti prieš perskaitant",
+    "texte": "perskaitymas atrodo kaip mokymasis, bet dažniausiai juo nėra. jie užverčia knygą ir pirmiausia bando prisiminti. viename tyrime po savaitės pasitikrinimas aplenkė perskaitymą."
+   },
+   "pl": {
+    "titre": "sprawdzanie zamiast czytania",
+    "texte": "ponowne czytanie wygląda jak nauka, ale zwykle nią nie jest. zamykają książkę i najpierw próbują sobie przypomnieć. w jednym badaniu po tygodniu sprawdzanie się wygrało z ponownym czytaniem."
+   }
+  },
+  {
+   "type": "habitude",
+   "image": "images/oeuvres/boulevard-montmartre.jpg",
+   "mise": "large",
+   "en": {
+    "titre": "a little, often",
+    "texte": "twenty minutes a day beats three hours on sunday. forgetting a bit between sessions is the point: each time they pull it back, it sticks harder."
+   },
+   "sr": {
+    "titre": "malo, ali često",
+    "texte": "dvadeset minuta dnevno pobeđuje tri sata nedeljom. malo zaborava između dva učenja je poenta: svaki put kad se toga ponovo sete, ostaje čvršće."
+   },
+   "hu": {
+    "titre": "keveset, de gyakran",
+    "texte": "napi húsz perc többet ér, mint három óra vasárnap. a két alkalom közti kis felejtés a lényeg: minden alkalommal, amikor visszahozzák, jobban megragad."
+   },
+   "it": {
+    "titre": "poco, ma spesso",
+    "texte": "venti minuti al giorno battono tre ore la domenica. dimenticare un po' tra una sessione e l'altra è proprio il punto: ogni volta che lo recuperano, resta più saldo."
+   },
+   "ro": {
+    "titre": "puțin, dar des",
+    "texte": "douăzeci de minute pe zi bat trei ore duminica. puțină uitare între sesiuni e chiar ideea: de fiecare dată când își amintesc din nou, se fixează mai bine."
+   },
+   "de": {
+    "titre": "wenig, aber oft",
+    "texte": "zwanzig Minuten am Tag schlagen drei Stunden am Sonntag. ein bisschen Vergessen zwischen den Einheiten ist genau der Punkt: jedes Mal, wenn sie es zurückholen, sitzt es fester."
+   },
+   "tr": {
+    "titre": "az ama sık",
+    "texte": "günde yirmi dakika, pazar günü üç saatten iyidir. aradaki küçük unutma işin ta kendisi: her geri hatırlayışta bilgi daha sağlam yerleşir."
+   },
+   "lv": {
+    "titre": "maz, bet bieži",
+    "texte": "divdesmit minūtes dienā pārspēj trīs stundas svētdienā. mazliet aizmirst starp reizēm ir tieši tas, kas vajadzīgs: katru reizi, kad viņi to atsauc atmiņā, tas nostiprinās."
+   },
+   "pt-BR": {
+    "titre": "pouco, mas sempre",
+    "texte": "vinte minutos por dia vencem três horas no domingo. esquecer um pouco entre uma sessão e outra é justamente a ideia: cada vez que eles puxam de volta, fixa mais."
+   },
+   "sk": {
+    "titre": "málo, ale často",
+    "texte": "dvadsať minút denne poráža tri hodiny v nedeľu. trochu zabudnúť medzi sedeniami je presne pointa: zakaždým, keď si to vybavia, drží to pevnejšie."
+   },
+   "cs": {
+    "titre": "málo, ale často",
+    "texte": "dvacet minut denně poráží tři hodiny v neděli. trochu zapomenout mezi sezeními je přesně pointa: pokaždé, když si to vybaví, drží to pevněji."
+   },
+   "hr": {
+    "titre": "malo, ali često",
+    "texte": "dvadeset minuta dnevno pobjeđuje tri sata nedjeljom. malo zaborava između dva učenja upravo je poanta: svaki put kad se toga ponovno sjete, ostaje čvršće."
+   },
+   "lt": {
+    "titre": "po truputį, bet dažnai",
+    "texte": "dvidešimt minučių per dieną geriau nei trys valandos sekmadienį. truputį pamiršti tarp kartų ir yra esmė: kaskart tai prisiminus, žinios įsitvirtina stipriau."
+   },
+   "pl": {
+    "titre": "mało, ale często",
+    "texte": "dwadzieścia minut dziennie wygrywa z trzema godzinami w niedzielę. trochę zapomnieć między sesjami to właśnie sedno: za każdym razem, gdy to sobie przypominają, trzyma się mocniej."
+   }
+  },
+  {
+   "type": "habitude",
+   "image": "images/oeuvres/sibylle.jpg",
+   "mise": "colonne",
+   "en": {
+    "titre": "mixing it up",
+    "texte": "instead of fifty problems of the same kind, they shuffle different kinds together. it feels harder and slower, and that's exactly why it works on the real test."
+   },
+   "sr": {
+    "titre": "mešanje gradiva",
+    "texte": "umesto pedeset zadataka iste vrste, izmešaju različite vrste. deluje teže i sporije, i baš zato radi na pravom ispitu."
+   },
+   "hu": {
+    "titre": "összekeverés",
+    "texte": "ötven egyforma feladat helyett összekeverik a különböző típusokat. nehezebbnek és lassabbnak tűnik, és pont ezért működik az igazi vizsgán."
+   },
+   "it": {
+    "titre": "mescolare",
+    "texte": "invece di cinquanta esercizi dello stesso tipo, mescolano tipi diversi. sembra più difficile e più lento, ed è proprio per questo che funziona all'esame vero."
+   },
+   "ro": {
+    "titre": "amestecatul",
+    "texte": "în loc de cincizeci de exerciții de același fel, amestecă tipuri diferite. pare mai greu și mai lent, și tocmai de aceea funcționează la examenul adevărat."
+   },
+   "de": {
+    "titre": "durchmischen",
+    "texte": "statt fünfzig Aufgaben derselben Art mischen sie verschiedene Arten. es fühlt sich schwerer und langsamer an, und genau deshalb klappt es in der echten Prüfung."
+   },
+   "tr": {
+    "titre": "karıştırmak",
+    "texte": "aynı türden elli soru yerine farklı türleri karıştırırlar. daha zor ve yavaş gelir, gerçek sınavda işe yaramasının sebebi de tam olarak bu."
+   },
+   "lv": {
+    "titre": "sajaukšana",
+    "texte": "piecdesmit vienāda veida uzdevumu vietā viņi sajauc dažādus veidus. tas šķiet grūtāk un lēnāk, un tieši tāpēc tas strādā īstajā eksāmenā."
+   },
+   "pt-BR": {
+    "titre": "misturar tudo",
+    "texte": "em vez de cinquenta exercícios do mesmo tipo, eles misturam tipos diferentes. parece mais difícil e mais lento, e é exatamente por isso que funciona na prova de verdade."
+   },
+   "sk": {
+    "titre": "miešanie",
+    "texte": "namiesto päťdesiatich úloh rovnakého druhu zamiešajú rôzne druhy. pôsobí to ťažšie a pomalšie, a presne preto to funguje na skutočnej skúške."
+   },
+   "cs": {
+    "titre": "míchání",
+    "texte": "místo padesáti úloh stejného druhu zamíchají různé druhy. působí to těžší a pomalejší, a přesně proto to funguje u skutečné zkoušky."
+   },
+   "hr": {
+    "titre": "miješanje gradiva",
+    "texte": "umjesto pedeset zadataka iste vrste, izmiješaju različite vrste. čini se teže i sporije, i baš zato djeluje na pravom ispitu."
+   },
+   "lt": {
+    "titre": "sumaišymas",
+    "texte": "vietoj penkiasdešimties vienodų užduočių jie sumaišo skirtingas rūšis. atrodo sunkiau ir lėčiau, ir būtent todėl tai veikia per tikrą egzaminą."
+   },
+   "pl": {
+    "titre": "mieszanie",
+    "texte": "zamiast pięćdziesięciu zadań jednego typu mieszają różne typy. wydaje się trudniej i wolniej, i właśnie dlatego działa na prawdziwym egzaminie."
+   }
+  },
+  {
+   "type": "habitude",
+   "image": "images/oeuvres/famille-monet.jpg",
+   "mise": "large",
+   "en": {
+    "titre": "stopping mid-sentence",
+    "texte": "they stop while they still know what comes next. hemingway did it with his writing every day. the next session starts in seconds instead of with a blank page."
+   },
+   "sr": {
+    "titre": "stati usred rečenice",
+    "texte": "stanu dok još znaju šta sledi. hemingvej je tako pisao svaki dan. sledeće učenje počne za par sekundi, a ne pred praznom stranom."
+   },
+   "hu": {
+    "titre": "megállni a mondat közepén",
+    "texte": "akkor hagyják abba, amikor még tudják, mi jön. hemingway minden nap így írt. a következő alkalom pár másodperc alatt beindul, nem egy üres lappal kezdődik."
+   },
+   "it": {
+    "titre": "fermarsi a metà frase",
+    "texte": "si fermano quando sanno ancora cosa viene dopo. hemingway lo faceva ogni giorno con la sua scrittura. la volta dopo si riparte in pochi secondi, non da una pagina bianca."
+   },
+   "ro": {
+    "titre": "oprește-te la mijlocul frazei",
+    "texte": "se opresc cât încă știu ce urmează. hemingway făcea asta în fiecare zi când scria. următoarea sesiune pornește în câteva secunde, nu de la o pagină goală."
+   },
+   "de": {
+    "titre": "mitten im Satz aufhören",
+    "texte": "sie hören auf, solange sie noch wissen, was als Nächstes kommt. Hemingway schrieb jeden Tag so. die nächste Runde startet in Sekunden statt vor einem leeren Blatt."
+   },
+   "tr": {
+    "titre": "cümlenin ortasında durmak",
+    "texte": "sırada ne olduğunu hâlâ bilirken dururlar. hemingway her gün yazarken bunu yapardı. bir sonraki seferde boş sayfaya bakmak yerine saniyeler içinde başlarlar."
+   },
+   "lv": {
+    "titre": "apstāties teikuma vidū",
+    "texte": "viņi apstājas, kamēr vēl zina, kas sekos. hemingvejs tā rakstīja katru dienu. nākamā reize sākas dažās sekundēs, nevis ar tukšu lapu."
+   },
+   "pt-BR": {
+    "titre": "parar no meio da frase",
+    "texte": "eles param enquanto ainda sabem o que vem depois. hemingway fazia isso todo dia quando escrevia. a próxima sessão começa em segundos, e não diante de uma página em branco."
+   },
+   "sk": {
+    "titre": "prestať uprostred vety",
+    "texte": "prestanú, kým ešte vedia, čo príde ďalej. hemingway tak písal každý deň. ďalšie sedenie sa rozbehne za pár sekúnd, nie pred prázdnou stranou."
+   },
+   "cs": {
+    "titre": "přestat uprostřed věty",
+    "texte": "přestanou, dokud ještě vědí, co přijde dál. hemingway tak psal každý den. další sezení se rozjede za pár vteřin, ne před prázdnou stránkou."
+   },
+   "hr": {
+    "titre": "stati usred rečenice",
+    "texte": "stanu dok još znaju što slijedi. hemingway je tako pisao svaki dan. sljedeće učenje krene za par sekundi, a ne pred praznom stranicom."
+   },
+   "lt": {
+    "titre": "sustoti sakinio viduryje",
+    "texte": "jie sustoja, kol dar žino, kas bus toliau. hemingway'us taip rašydavo kiekvieną dieną. kitas kartas prasideda per kelias sekundes, o ne nuo tuščio lapo."
+   },
+   "pl": {
+    "titre": "przerwać w pół zdania",
+    "texte": "kończą, kiedy jeszcze wiedzą, co będzie dalej. hemingway tak pisał każdego dnia. następna sesja rusza w kilka sekund, a nie od pustej kartki."
+   }
+  },
+  {
+   "type": "artura",
+   "image": "images/oeuvres/madame-cezanne-rouge.jpg",
+   "en": {
+    "titre": "five minutes of art",
+    "texte": "they learn art the way they learn everything: small and daily. one masterpiece and its story every morning, and a year later every museum feels full of old friends."
+   },
+   "sr": {
+    "titre": "pet minuta umetnosti",
+    "texte": "umetnost uče kao i sve ostalo: malo i svaki dan. jedno remek-delo i njegova priča svakog jutra, i posle godinu dana svaki muzej je pun starih prijatelja."
+   },
+   "hu": {
+    "titre": "öt perc művészet",
+    "texte": "a művészetet is úgy tanulják, mint mindent: keveset és naponta. minden reggel egy mestermű és a története, és egy év múlva minden múzeum tele van régi ismerősökkel."
+   },
+   "it": {
+    "titre": "cinque minuti d'arte",
+    "texte": "imparano l'arte come imparano tutto: poco e ogni giorno. un capolavoro e la sua storia ogni mattina, e dopo un anno ogni museo è pieno di vecchi amici."
+   },
+   "ro": {
+    "titre": "cinci minute de artă",
+    "texte": "învață arta cum învață orice: puțin și zilnic. o capodoperă și povestea ei în fiecare dimineață, iar după un an fiecare muzeu e plin de prieteni vechi."
+   },
+   "de": {
+    "titre": "fünf Minuten Kunst",
+    "texte": "sie lernen Kunst wie alles andere: wenig und täglich. jeden Morgen ein Meisterwerk und seine Geschichte, und nach einem Jahr ist jedes Museum voller alter Freunde."
+   },
+   "tr": {
+    "titre": "beş dakikalık sanat",
+    "texte": "sanatı her şeyi öğrendikleri gibi öğrenirler: az ve her gün. her sabah bir şaheser ve hikâyesi, bir yıl sonra her müze eski dostlarla dolu gibi gelir."
+   },
+   "lv": {
+    "titre": "piecas minūtes mākslas",
+    "texte": "mākslu viņi mācās tāpat kā visu: maz un katru dienu. katru rītu viens šedevrs un tā stāsts, un pēc gada katrs muzejs ir pilns ar veciem draugiem."
+   },
+   "pt-BR": {
+    "titre": "cinco minutos de arte",
+    "texte": "eles aprendem arte do jeito que aprendem tudo: pouco e todo dia. uma obra-prima e a sua história toda manhã, e um ano depois todo museu parece cheio de velhos amigos."
+   },
+   "sk": {
+    "titre": "päť minút umenia",
+    "texte": "umenie sa učia ako všetko ostatné: po troškách a denne. každé ráno jedno majstrovské dielo a jeho príbeh a o rok je každé múzeum plné starých priateľov."
+   },
+   "cs": {
+    "titre": "pět minut umění",
+    "texte": "umění se učí jako všechno ostatní: po troškách a denně. každé ráno jedno mistrovské dílo a jeho příběh a za rok je každé muzeum plné starých přátel."
+   },
+   "hr": {
+    "titre": "pet minuta umjetnosti",
+    "texte": "umjetnost uče kao i sve ostalo: malo i svaki dan. jedno remek-djelo i njegova priča svako jutro, i nakon godinu dana svaki muzej pun je starih prijatelja."
+   },
+   "lt": {
+    "titre": "penkios minutės meno",
+    "texte": "meno jie mokosi kaip ir visko: po truputį ir kasdien. kiekvieną rytą vienas šedevras ir jo istorija, o po metų kiekvienas muziejus pilnas senų draugų."
+   },
+   "pl": {
+    "titre": "pięć minut sztuki",
+    "texte": "sztuki uczą się tak jak wszystkiego: po trochu i codziennie. co rano jedno arcydzieło i jego historia, a po roku każde muzeum jest pełne starych przyjaciół."
+   }
+  }
+ ]
+}

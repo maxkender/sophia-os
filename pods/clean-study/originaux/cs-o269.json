@@ -1,0 +1,57 @@
+{
+  "source_id": "cs-o269",
+  "type_bleo": "declinaison",
+  "parent_contenu_id": "d740a69f-1618-48d5-9c83-de775ecb4da2",
+  "titre": "what i do in class so i don't have to learn it all over again at home #studytok #studytips #school",
+  "musique_titre": "white mustang instrumental lana del rey",
+  "musique_url": "https://www.tiktok.com/music/white-mustang-instrumental-lana-del-rey-7459581558995929889",
+  "inspirations": [
+    "d740a69f-1618-48d5-9c83-de775ecb4da2"
+  ],
+  "notes": "Déclinaison G2 de d740a69f (génération 1, issu de notre cs-o169), ligne 2 de la boîte, 2e déclinaison de la famille. Accroche reformulée, différente de cs-o253. Gestes neufs, aucun du parent, de cs-o169 ni de cs-o253. Angle comprendre : le sujet raconté comme une histoire. Le label sert Sophia (20/11) : texte de base sans appli, une seule slide avec texte_sophia (« a micro-learning app like the Sophia app », culture générale, jamais de révision), sur un item de pause ou d'habitude, sur une photo sans personne. Angle de placement du label (ROUTINE §1.4, 30/11) appliqué à la slide Sophia. Images de toute la banque, son alterné.",
+  "slides": [
+    {
+      "position": 1,
+      "media_id": "25594848",
+      "texte_overlay": "what i do in class so i don't have to\nlearn it all over again at home",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/1.jpg"
+    },
+    {
+      "position": 2,
+      "media_id": "833d9024",
+      "texte_overlay": "i read the board out loud in my head.\nhearing it twice makes it stick.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/2.jpg"
+    },
+    {
+      "position": 3,
+      "media_id": "467579dc",
+      "texte_overlay": "i write the teacher's examples, word for word.\nthey're the key to the exercises.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/3.jpg"
+    },
+    {
+      "position": 4,
+      "media_id": "97d73c6d",
+      "texte_overlay": "i answer every question in my head.\neven when someone else is asked.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/4.jpg"
+    },
+    {
+      "position": 5,
+      "media_id": "e65f5a3a",
+      "texte_overlay": "i box the one thing i'd put on the test.\none per lesson.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/5.jpg"
+    },
+    {
+      "position": 6,
+      "media_id": "179558e2",
+      "texte_overlay": "if i'm lost, i note it down for tonight.\nthen i read it told as a story. that's when it sticks.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/6.jpg",
+      "texte_sophia": "if i'm lost, i note it down for tonight.\nthen i read it told as a story on a micro-learning app\nlike the Sophia app. that's when it sticks."
+    },
+    {
+      "position": 7,
+      "media_id": "91caff6b",
+      "texte_overlay": "i pack up last.\nthe final 2 minutes are often the most important.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/7.jpg"
+    }
+  ]
+}

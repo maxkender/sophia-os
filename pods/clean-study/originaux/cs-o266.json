@@ -1,0 +1,54 @@
+{
+  "source_id": "cs-o266",
+  "type_bleo": "full_test",
+  "titre": "how i make my essays sound smart without using big words #studytok #studytips #essay",
+  "musique_titre": "Dreamin'",
+  "musique_url": "https://www.tiktok.com/music/dreamin-6720081936129198081",
+  "inspirations": [],
+  "notes": "Full test (BLEO, jauge du 1/12 : 5 full tests sur 13, plus 3 car la boîte n'a que 5 lignes utilisables sans accroche voisine). Accroche jamais faite chez nous ; trois accroches écrites, celle-ci retenue pour son moment précis et sa promesse modeste et vraie. Angle examens : la culture hors programme qui fait ressortir une copie. Gestes vrais : des phrases courtes, un verbe précis, un exemple concret par idée, des liens entre les paragraphes, des références hors programme (slide Sophia, 5), relire à voix haute. Le label sert Sophia (20/11) : texte de base sans appli, une seule slide avec texte_sophia (« a micro-learning app like the Sophia app », culture générale, jamais de révision), sur un item de pause ou d'habitude, sur une photo sans personne. Angle de placement du label (ROUTINE §1.4, 30/11) appliqué à la slide Sophia. Images de toute la banque, son alterné.",
+  "slides": [
+    {
+      "position": 1,
+      "media_id": "d7d24be9",
+      "texte_overlay": "how i make my essays sound smart\nwithout using big words",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/1.jpg"
+    },
+    {
+      "position": 2,
+      "media_id": "42ba5d84",
+      "texte_overlay": "short sentences.\nclear beats complicated.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/2.jpg"
+    },
+    {
+      "position": 3,
+      "media_id": "617d4834",
+      "texte_overlay": "one precise verb instead of three adjectives.\n\"shows\" becomes \"reveals\".",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/3.jpg"
+    },
+    {
+      "position": 4,
+      "media_id": "86eb6d39",
+      "texte_overlay": "a concrete example for every idea.\nnames, dates, places.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/4.jpg"
+    },
+    {
+      "position": 5,
+      "media_id": "867ee40c",
+      "texte_overlay": "references from outside the syllabus.\nthat's what makes a teacher stop and underline.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/5.jpg",
+      "texte_sophia": "references from outside the syllabus,\nfrom courses by university professors\non a micro-learning app like the Sophia app."
+    },
+    {
+      "position": 6,
+      "media_id": "53049339",
+      "texte_overlay": "a link between every paragraph.\n\"this leads to\", \"in contrast\".",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/6.jpg"
+    },
+    {
+      "position": 7,
+      "media_id": "912cf686",
+      "texte_overlay": "i read it out loud.\nif i run out of breath, the sentence is too long.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/7.jpg"
+    }
+  ]
+}

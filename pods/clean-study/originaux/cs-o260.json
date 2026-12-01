@@ -1,0 +1,54 @@
+{
+  "source_id": "cs-o260",
+  "type_bleo": "full_test",
+  "titre": "how i outline an essay in 10 minutes #studytok #studytips #essay",
+  "musique_titre": "Dreamin'",
+  "musique_url": "https://www.tiktok.com/music/dreamin-6720081936129198081",
+  "inspirations": [],
+  "notes": "Full test (BLEO, jauge du 1/12 : 5 full tests sur 13, plus 3 car la boîte n'a que 5 lignes utilisables sans accroche voisine). Accroche jamais faite chez nous ; trois accroches écrites, celle-ci retenue pour son moment précis et sa promesse modeste et vraie. Angle examens : la culture hors programme qui fait ressortir une copie. Gestes vrais : souligner les mots de la question, trois idées en une ligne chacune, un exemple par idée, l'ordre du plus faible au plus fort, un exemple de culture générale (slide Sophia, 5), la phrase de conclusion écrite d'abord. Le label sert Sophia (20/11) : texte de base sans appli, une seule slide avec texte_sophia (« a micro-learning app like the Sophia app », culture générale, jamais de révision), sur un item de pause ou d'habitude, sur une photo sans personne. Angle de placement du label (ROUTINE §1.4, 30/11) appliqué à la slide Sophia. Images de toute la banque, son alterné.",
+  "slides": [
+    {
+      "position": 1,
+      "media_id": "2c0f41d6",
+      "texte_overlay": "how i outline an essay\nin 10 minutes",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/1.jpg"
+    },
+    {
+      "position": 2,
+      "media_id": "c6b86032",
+      "texte_overlay": "2 minutes: i underline every key word of the question.\nthat's what the teacher grades.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/2.jpg"
+    },
+    {
+      "position": 3,
+      "media_id": "32868b90",
+      "texte_overlay": "3 minutes: three ideas, one line each.\nno full sentences yet.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/3.jpg"
+    },
+    {
+      "position": 4,
+      "media_id": "175984dc",
+      "texte_overlay": "one example per idea.\nan essay without examples is just opinions.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/4.jpg"
+    },
+    {
+      "position": 5,
+      "media_id": "c01ae7b8",
+      "texte_overlay": "my best examples come from outside the syllabus.\na painting, a discovery, a moment in history.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/5.jpg",
+      "texte_sophia": "my best examples come from outside the syllabus.\nshort courses written by university professors\non a micro-learning app like the Sophia app."
+    },
+    {
+      "position": 6,
+      "media_id": "d6b201aa",
+      "texte_overlay": "i order them from weakest to strongest.\nend on the best one.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/6.jpg"
+    },
+    {
+      "position": 7,
+      "media_id": "bc976313",
+      "texte_overlay": "last: i write the conclusion's first line.\nnow i know where i'm going.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/7.jpg"
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "source_id": "cs-o272",
+  "type_bleo": "declinaison",
+  "parent_contenu_id": "670a6846-7ed3-42ee-9176-f3621965648c",
+  "titre": "toxic reminders for when everyone's out and you have a test monday #studytok #studymotivation #exams",
+  "musique_titre": "Dreamin'",
+  "musique_url": "https://www.tiktok.com/music/dreamin-6720081936129198081",
+  "inspirations": [
+    "670a6846-7ed3-42ee-9176-f3621965648c"
+  ],
+  "notes": "Déclinaison G1 de 670a6846 (notre cs-o132), ligne 11 de la boîte, 2e déclinaison de la famille. Accroche du parent mot pour mot. « Toxic » = rivalité avec soi-même, jamais le mépris des autres. Rappels neufs, aucun du parent ni de cs-o132. Angle examens : la culture hors programme, avec les cours de profs d'université. Le label sert Sophia (20/11) : texte de base sans appli, une seule slide avec texte_sophia (« a micro-learning app like the Sophia app », culture générale, jamais de révision), sur un item de pause ou d'habitude, sur une photo sans personne. Angle de placement du label (ROUTINE §1.4, 30/11) appliqué à la slide Sophia. Images de toute la banque, son alterné.",
+  "slides": [
+    {
+      "position": 1,
+      "media_id": "e4f57588",
+      "texte_overlay": "toxic reminders for when everyone's out\nand you have a test monday",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/1.jpg"
+    },
+    {
+      "position": 2,
+      "media_id": "598a3047",
+      "texte_overlay": "they'll post the photos tomorrow.\nyou'll post the grade in two weeks.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/2.jpg"
+    },
+    {
+      "position": 3,
+      "media_id": "0c4d8fcc",
+      "texte_overlay": "saturday night is long.\n2 hours of studying is not.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/3.jpg"
+    },
+    {
+      "position": 4,
+      "media_id": "cd6495a8",
+      "texte_overlay": "the test doesn't care how fun the party was.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/4.jpg"
+    },
+    {
+      "position": 5,
+      "media_id": "12aa2ce1",
+      "texte_overlay": "your friends will still be your friends on sunday.\nthe chapter won't learn itself.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/5.jpg"
+    },
+    {
+      "position": 6,
+      "media_id": "9fac8752",
+      "texte_overlay": "want to stand out monday? go beyond the syllabus.\nthat's what teachers remember.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/6.jpg",
+      "texte_sophia": "want to stand out monday? go beyond the syllabus.\ncourses by university professors\non a micro-learning app like the Sophia app."
+    },
+    {
+      "position": 7,
+      "media_id": "8ce059bc",
+      "texte_overlay": "study saturday, go out next weekend.\nzero guilt is the best party.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/7.jpg"
+    }
+  ]
+}

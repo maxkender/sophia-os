@@ -1,0 +1,50 @@
+{
+ "source_id": "wa-o369",
+ "type_bleo": "full_test",
+ "titre": "how to learn anything faster than most people #learning #study #brain #selfimprovement #productivity",
+ "musique_titre": "Cinderella (Instrumental)",
+ "musique_url": "https://www.tiktok.com/music/cinderella-instrumental-7638943072840910864",
+ "inspirations": [
+  "f2a2fb13-9622-47f4-9285-a376d980bb68"
+ ],
+ "notes": "Inspiré d'un contenu du label weird_alpha qui a marché chez nous (@mindcarefiles, f2a2fb13). full test BLEO : accroche jamais faite (format « how to learn anything X than most people »). cta C (slide Sophia en position 4, conseil à la 1re personne). Slide Sophia en position 4.",
+ "slides": [
+  {
+   "position": 1,
+   "media_id": "c2703fcf-9bf8-4451-bd25-aa991a8052ac",
+   "texte_overlay": "how to learn anything\nfaster than most people",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7660633729068518670/1.jpg"
+  },
+  {
+   "position": 2,
+   "media_id": "e2472b92-3320-4f30-8bc7-ed3c4553bbde",
+   "texte_overlay": "teach it right away\n\nexplain what you just learned to someone else, or even to an empty room. teaching shows you exactly which parts you don't truly understand yet, so you can fix them.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7660633729068518670/2.jpg"
+  },
+  {
+   "position": 3,
+   "media_id": "406aa166-fddf-4e9e-b63e-a49641381c1d",
+   "texte_overlay": "test yourself, don't reread\n\nclose the book and try to recall the main points from memory. testing yourself feels harder than rereading, but it makes knowledge stick far, far longer.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7660633729068518670/3.jpg"
+  },
+  {
+   "position": 4,
+   "media_id": "4a109f4a-6d96-4120-a2a2-bb4c97cead34",
+   "texte_overlay": "learn a little every day\n\nshort daily sessions beat long weekend cramming, because your brain loves steady repetition. five calm minutes a day adds up faster than you'd ever expect.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7660633729068518670/4.jpg",
+   "texte_sophia": "learn a little every day\n\ni used to cram and forget everything. now i spend 5 minutes a day on one lesson in the Sophia app, a planet or a painting, and short daily doses stay with me for months."
+  },
+  {
+   "position": 5,
+   "media_id": "17788c0d-8f4a-4d73-a1e7-94cdfb8e8419",
+   "texte_overlay": "connect it to what you know\n\nlink every new idea to something you already understand. the more hooks a fact has in your memory, the easier it is to find again later, even weeks afterwards.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7660633729068518670/5.jpg"
+  },
+  {
+   "position": 6,
+   "media_id": "26bc5200-574b-4810-ae0a-0853e9559bb9",
+   "texte_overlay": "sleep on it\n\nreview the hardest part right before bed. your brain sorts and stores what you learned while you sleep, so the next morning it often feels much clearer.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7660633729068518670/6.jpg"
+  }
+ ]
+}

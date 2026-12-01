@@ -1,0 +1,64 @@
+{
+ "source_id": "rh-o410",
+ "type_bleo": "declinaison",
+ "parent_contenu_id": "0224d4f7-16ca-4cb5-9da6-797742479b30",
+ "titre": "ex-rh : ton premier appel, je le notais sur 6 points #recrutement #entretien #rechercheemploi #emploi #jobtips",
+ "musique_titre": "Raindance",
+ "musique_url": "https://www.tiktok.com/music/raindance-7591537888661703446",
+ "inspirations": [
+  "d3d9cd2f-2ef4-4c9e-87df-b06c6dbdb1c8",
+  "b80c0573-ff44-459e-beeb-e54be7ea617d"
+ ],
+ "notes": "BLEO voie 1, routine du 01/12 (toute la banque, sans tri de fond, angle de placement appliqué). cta B (consigne : « utilise l'appli Sophia… »), slide Sophia en position 5. Déclinaison G2 de la ligne #3 (parent 0224d4f7), 3e et dernière : même promesse, autres mots, points différents de rh-o210, rh-o318 et rh-o375. Angle : en entretien, la culture générale rend mémorable. Inspirations reprises de rh-o210. On recadre sans rien inventer, aucune vraie entreprise.",
+ "slides": [
+  {
+   "position": 1,
+   "media_id": "459613fe",
+   "texte_overlay": "ex-rh :\nton premier appel,\nje le notais sur 6 points",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7686892050838588704/1.jpg"
+  },
+  {
+   "position": 2,
+   "media_id": "03349b82",
+   "texte_overlay": "1. ta voix\ncalme, même si t'es surprise",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7686892050838588704/2.jpg"
+  },
+  {
+   "position": 3,
+   "media_id": "ca762cf5",
+   "texte_overlay": "2. ta phrase d'intro\nqui tu es, en une ligne",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7615203554717945110/2.jpg"
+  },
+  {
+   "position": 4,
+   "media_id": "3ea6204c",
+   "texte_overlay": "3. ta connaissance de nous\nun mot sur notre boîte suffit",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7686892050838588704/3.jpg"
+  },
+  {
+   "position": 5,
+   "media_id": "d7c7c190",
+   "texte_overlay": "4. ta curiosité\nun sujet qui t'anime. celles qui apprenaient un peu chaque jour, je les retenais",
+   "texte_sophia": "4. ta curiosité\nun sujet qui t'anime. utilise l'appli Sophia 5 minutes par jour, t'en auras toujours un",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7615203554717945110/3.jpg"
+  },
+  {
+   "position": 6,
+   "media_id": "d4019843",
+   "texte_overlay": "5. tes dispos\nclaires",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7686892050838588704/4.jpg"
+  },
+  {
+   "position": 7,
+   "media_id": "838f4420",
+   "texte_overlay": "6. ton mail de suivi\nle soir même",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7615203554717945110/6.jpg"
+  },
+  {
+   "position": 8,
+   "media_id": "b2987e2a",
+   "texte_overlay": "envoie ça à quelqu'un qui attend un appel",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7686892050838588704/7.jpg"
+  }
+ ]
+}

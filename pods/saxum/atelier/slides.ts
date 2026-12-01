@@ -30,7 +30,8 @@
 // SES grilles (ses photos de repas, son post « 24H debloating guide »), sa
 // légende réécrite en « Eat healthy and track your carbs » et une petite ligne
 // qui cite l'appli Calyra ; SANS logo ni capture (demande d'Adrien), au milieu
-// du post (ni la couverture ni la dernière, pods/CALYRA.md).
+// du post (ni la couverture ni la dernière, pods/CALYRA.md). C'était l'ANCIEN
+// mode (sx-001) ; le mode texte est plus bas (`rendrePropre`).
 // Coordonnées en 1080 × 1440, la sortie aussi.
 
 import { type Canvas, createCanvas, loadImage, type Image } from "@napi-rs/canvas";
@@ -515,8 +516,10 @@ export async function rendreSlide(post: Post, s: Slide, langue: string): Promise
 // marques effacées), en 9:16 pour la banque du label, et écrit le texte de
 // chaque slide en anglais, à part (`texte`). L'OS le traduit pour chaque
 // compte, le créateur le pose en TikTok en suivant la slide d'origine
-// (`reference`, « Original photo »), et l'OS place lui-même la slide Calyra :
-// aucun texte du podz ne cite une appli.
+// (`reference`, « Original photo »). Une slide au milieu est celle de l'appli
+// (`app`, `slide_app` au dépôt) : son image porte le téléphone de Calyra, son
+// texte reste sans appli et l'OS y écrit la pub : aucun texte du podz ne cite
+// une appli.
 
 /** Hauteur des images de la banque : 9:16 (la banque refuse un autre format), sa grille 3:4 au centre. */
 export const H_BANQUE = 1920;
@@ -528,13 +531,31 @@ export type SlideOriginale = {
   zones: Zone[];
   /** Le texte de la slide, en ANGLAIS, à sa façon (`\n` : ses retours à la ligne) : l'OS le traduit, le créateur le pose. */
   texte: string;
-  /** Sa slide d'origine, avec son texte (le modèle de mise en page du créateur), gardée dans images/source/. */
+  /** Sa slide d'origine, avec son texte (le modèle de mise en page du créateur), gardée dans images/source/ ; `"propre"` : l'image propre elle-même (la slide Calyra, qui n'existe pas chez lui). */
   reference: string;
   /** La banque du label : la légende anglaise qui décrit l'image propre, puis son id une fois ajoutée (`npm run banque`). */
   banque: { legende: string; media_id?: string };
-  /** L'URL publique de la slide d'origine dans medias/brut/… : l'OS l'exige au dépôt (voir AGENT.md, « Le blocage »). */
+  /** L'URL publique de la slide d'origine (medias/pods/remakes_saxum/references/…, `npm run references`) : l'OS l'exige au dépôt. */
   reference_url?: string;
+  /** La slide de l'appli (`slide_app` au dépôt) : une seule, jamais la couverture, pas forcément la dernière (sx-002 : sa grille de repas en 5e) ; son texte reste SANS appli, l'OS y écrit la pub de Calyra dans chaque langue. */
+  app?: boolean;
+  /** La slide de l'appli : le téléphone de Calyra (la vraie capture, libellés en anglais) posé sur sa grille de repas, dans l'image 9:16. */
+  calyra?: TelephoneCalyra;
 };
+/** Les libellés de la capture de Calyra (elle est en français) : en anglais, la langue du texte déposé. */
+export type TexteCalyra = {
+  mois: string;
+  jours: [string, string, string, string, string, string, string];
+  calories: string;
+  proteines: string;
+  lipides: string;
+  glucides: string;
+  micronutriments: string;
+  voir_tout: string;
+  calcium: string;
+};
+/** Le téléphone de Calyra sur l'image propre (coordonnées dans le 1080 × 1920) : sa boîte, son inclinaison en degrés, ses libellés. */
+export type TelephoneCalyra = { box: [number, number, number, number]; rotation?: number; carte: TexteCalyra };
 export type Original = {
   id: string;
   format: "original";
@@ -560,11 +581,102 @@ export async function rendrePropre(o: Original, s: SlideOriginale): Promise<Buff
   const n = o.slides.indexOf(s) + 1;
   const ecrit = s.zones.filter((z) => (z.type === "legende" || z.type === "petit") && !z.ancien);
   if (ecrit.length) throw new Error(`${o.id} #${n} : zone de texte sans \`ancien\` (${ecrit.map((z) => z.id).join(", ")}) : rien ne s'écrit en mode texte`);
+  if (s.app && !s.calyra) throw new Error(`${o.id} #${n} : la slide de l'appli sans son téléphone de Calyra (\`calyra\`)`);
+  if (!s.app && s.calyra) throw new Error(`${o.id} #${n} : le téléphone de Calyra hors de la slide de l'appli (\`app: true\`)`);
   const c = await retouches(s.zones, s.image, `${o.id} #${n}`);
   const sortie = createCanvas(L, H_BANQUE);
   const ctx = sortie.getContext("2d");
   ctx.fillStyle = "#000000";
   ctx.fillRect(0, 0, L, H_BANQUE);
   ctx.drawImage(c, 0, Math.round((H_BANQUE - H) / 2));
+  if (s.calyra) await telephoneCalyra(ctx, s.calyra, `${o.id} #${n}`);
   return retirerMetadonnees(sortie.toBuffer("image/jpeg", 90));
+}
+
+// --- La slide de l'appli : le téléphone de Calyra -------------------------------
+//
+// Adrien (01/12) : « il faut rajouter la slide sur calyra du coup […] avec
+// texte promo calyra », puis « c'est pas forcément la dernière slide […] juste
+// ajouter une slide avec division en 4 avec de la bouffe et ajout de
+// calyra ». L'image est faite ici : SA grille de repas et, posé sur une case
+// en double (aucun plat perdu), le téléphone avec la VRAIE capture de Calyra
+// (pods/CALYRA.md : jamais une fausse interface), ses libellés en anglais ;
+// aucun texte par-dessus, aucun logo à part (la page des glucides « sans le
+// logo »). Le texte de la slide reste sans appli : l'OS y écrit la pub.
+
+export const CAPTURE_CALYRA = "assets/calyra/capture-accueil.png";
+/** La capture (648 × 1400, fond transparent) : le téléphone et sa carte flottante, x 77-553, y 336-1268. */
+const CAP = { x: 77, y: 336, l: 477, h: 933 };
+const carteComplete = (c?: TexteCalyra) =>
+  !!c && c.jours?.length === 7 && [c.mois, c.calories, c.proteines, c.lipides, c.glucides, c.micronutriments, c.voir_tout, c.calcium, ...c.jours].every((v) => typeof v === "string" && v.trim() !== "");
+
+/** La capture (en français) avec ses libellés réécrits dans la langue (podz 42, 45, 51 : mêmes coordonnées). */
+async function captureCalyra(t: TexteCalyra): Promise<Canvas> {
+  const cap = await image(CAPTURE_CALYRA);
+  const c = createCanvas(cap.width, cap.height);
+  const g = c.getContext("2d");
+  g.drawImage(cap, 0, 0);
+  const efface = (x: number, y: number, l: number, h: number) => {
+    // La couleur du fond : la médiane des rangées juste au-dessus et juste en dessous de la zone.
+    const px: number[][] = [];
+    for (const yy of [y - 2, y + h + 1]) {
+      const d = g.getImageData(x, yy, l, 1).data;
+      for (let i = 0; i < l; i++) px.push([d[i * 4], d[i * 4 + 1], d[i * 4 + 2]]);
+    }
+    const med = (k: number) => px.map((p) => p[k]).sort((a, b) => a - b)[Math.floor(px.length / 2)];
+    g.fillStyle = `rgb(${med(0)},${med(1)},${med(2)})`;
+    g.fillRect(x, y, l, h);
+  };
+  const ecrit = (s: string, x: number, base: number, taille: number, nom: string, couleur: string, centre: boolean, max: number) => {
+    let tt = taille;
+    police(g, nom, tt);
+    while (g.measureText(s).width > max && tt > 8) police(g, nom, (tt -= 0.5));
+    g.fillStyle = couleur;
+    const w = g.measureText(s).width;
+    g.fillText(s, centre ? x - w / 2 : x, base);
+    g.letterSpacing = "0px";
+  };
+  // Le mois et les jours.
+  efface(262, 500, 116, 24);
+  ecrit(t.mois, 320, 518, 17, POLICE.gras, "#2A2A2A", true, 150);
+  efface(150, 539, 340, 22);
+  const xs = [172, 221, 271, 320, 370, 420, 469];
+  t.jours.forEach((j, i) => ecrit(j, xs[i], 555, 16.5, POLICE.gras, "#2A2A2A", true, 46));
+  // La carte calories et macros.
+  efface(280, 742, 76, 20);
+  ecrit(t.calories, 317, 757, 15, POLICE.texte, "#5B5B5B", true, 110);
+  efface(173, 872, 72, 22);
+  ecrit(t.proteines, 174, 889, 14.5, POLICE.texte, "#5B5B5B", false, 92);
+  efface(305, 872, 52, 22);
+  ecrit(t.lipides, 306, 889, 14.5, POLICE.texte, "#5B5B5B", false, 80);
+  efface(423, 872, 62, 22);
+  ecrit(t.glucides, 424, 889, 14.5, POLICE.texte, "#5B5B5B", false, 80);
+  // Le reste de l'accueil.
+  efface(134, 1005, 160, 22);
+  ecrit(t.micronutriments, 136, 1022, 17.5, POLICE.gras, "#1E1E1E", false, 250);
+  efface(418, 1006, 58, 18);
+  ecrit(t.voir_tout, 446, 1020, 12.5, POLICE.texte, "#6A6A6A", true, 54);
+  efface(210, 1079, 68, 20);
+  ecrit(t.calcium, 212, 1094, 15.5, POLICE.gras, "#1E1E1E", false, 110);
+  // Les libellés de la barre du bas (illisibles sur la capture) : effacés, les icônes restent.
+  efface(130, 1181, 375, 13);
+  return c;
+}
+
+/** Le téléphone de Calyra posé sur sa grille de repas : dans sa boîte, incliné, avec une ombre douce. */
+async function telephoneCalyra(ctx: Ctx, tel: TelephoneCalyra, ou: string) {
+  if (!carteComplete(tel.carte)) throw new Error(`${ou} : la capture de Calyra sans ses libellés (carte)`);
+  const [x, y, l, h] = tel.box;
+  if (x < 0 || y < 0 || x + l > L || y + h > H_BANQUE) throw new Error(`${ou} : le téléphone de Calyra sort de l'image`);
+  const cap = await captureCalyra(tel.carte);
+  const k = Math.min(l / CAP.l, h / CAP.h);
+  const w = CAP.l * k, hh = CAP.h * k;
+  ctx.save();
+  ctx.translate(x + l / 2, y + h / 2);
+  ctx.rotate(((tel.rotation ?? 0) * Math.PI) / 180);
+  ctx.shadowColor = "rgba(0,0,0,0.45)";
+  ctx.shadowBlur = 50;
+  ctx.shadowOffsetY = 24;
+  ctx.drawImage(cap, CAP.x, CAP.y, CAP.l, CAP.h, -w / 2, -hh / 2, w, hh);
+  ctx.restore();
 }

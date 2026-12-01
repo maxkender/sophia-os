@@ -22,17 +22,20 @@ tips for white guys (best tips of all time) ») :
 - **ses slides d'origine**, envoyées au stockage de l'OS : le modèle de mise
   en page que voit le créateur.
 
-**L'OS traduit** pour chaque compte, le créateur pose le texte en TikTok, et
-**l'OS place lui-même la slide Calyra** : le texte du podz ne cite aucune
-appli. La grille de repas « Eat healthy and track your carbs » (la demande
-d'Adrien) reste au milieu de chaque post, comme un conseil de sa liste. sx-001
+**L'OS traduit** pour chaque compte et le créateur pose le texte en TikTok.
+Chaque post a, au milieu, **la slide de l'appli** (`slide_app`, Adrien :
+« juste ajouter une slide avec division en 4 avec de la bouffe et ajout de
+calyra ») : une de ses grilles de repas et, sur une case en double, le
+téléphone avec la vraie capture de Calyra (libellés en anglais), sans logo à
+part ; son texte « Eat healthy and track your carbs » ne cite
+aucune appli, **l'OS y écrit la pub de Calyra** dans chaque langue. sx-001
 (l'ancien remake, texte gravé dans les 7 langues) a été rejeté ; sx-002 est le
 premier original.
 
 ```
 atelier/
   api.ts            constantes du podz (remakes_saxum, Calyra, les langues), appels à la fonction `pods`, la déclaration BLEO
-  slides.ts         ses retouches (cases recopiées, marques effacées, raccord d'étiquette) ; `rendrePropre` : l'image sans texte, en 9:16
+  slides.ts         ses retouches (cases recopiées, marques effacées, raccord d'étiquette) ; `rendrePropre` : l'image sans texte, en 9:16 (et le téléphone de Calyra sur la slide de l'appli)
   cli-propre.ts     les images propres d'un original et la planche de contrôle (images, texte anglais, slides d'origine)
   cli-references.ts ses slides d'origine envoyées au stockage de l'OS (`reference_url`)
   cli-banque.ts     les images propres ajoutées à la banque du label (`media_id`)
@@ -42,6 +45,7 @@ atelier/
   cli-photos.ts     cherche et garde une photo de la banque de l'OS
   cli-rendu.ts      l'ancien mode (texte gravé) : relire sx-001 seulement
   cli-*.ts          veille, etat, boite
+assets/calyra/      la vraie capture de Calyra (le téléphone, en français : ses libellés réécrits en anglais)
 images/source/      ses slides, par post (1080 × 1440)
 posts/sx-NNN.json   les originaux (versionnés) : retouches, texte anglais, banque, références
 sources/manifeste.json  ses 30 posts les plus vus : la preuve

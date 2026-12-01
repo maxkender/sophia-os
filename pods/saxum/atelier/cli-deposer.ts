@@ -8,10 +8,12 @@
 //
 // Contrôles locaux (l'OS recontrôle tout) : 4 à 10 slides ; une image de la
 // banque différente par slide ; la couverture en 120 caractères au plus, les
-// autres slides en 320 ; sa slide d'origine envoyée ; AUCUNE appli (ni Calyra,
-// ni une autre, ni le mot « app »), aucun @, aucune pub, aucun médicament,
-// aucune marque, ni dans le texte des slides ni dans la légende ; la
-// déclaration BLEO (« full_test », ou « declinaison » avec son parent).
+// autres slides en 320 ; sa slide d'origine envoyée ; UNE slide de l'appli
+// (`slide_app`), jamais la couverture, avec le téléphone de Calyra sur son image ;
+// AUCUNE appli dans le texte (ni Calyra, ni une autre, ni le mot « app » :
+// l'OS écrit la pub sur la slide de l'appli), aucun @, aucune pub, aucun
+// médicament, aucune marque, ni dans le texte des slides ni dans la légende ;
+// la déclaration BLEO (« full_test », ou « declinaison » avec son parent).
 // Un original en attente est remplacé ; un original déjà validé ou rejeté est
 // refusé (créer un nouvel id).
 // --essai : contrôles locaux seulement, rien n'est envoyé (marche sans jeton).
@@ -57,9 +59,16 @@ const slides = o.slides.map((s, i) => {
   verifier(`#${position}`, t);
   if (!UUID.test(s.banque?.media_id ?? "")) erreurs.push(`#${position} : image pas encore dans la banque (npm run banque -- ${o.id})`);
   if (!REFERENCE.test(s.reference_url ?? "")) erreurs.push(`#${position} : slide d'origine pas encore envoyée (npm run references -- ${o.id})`);
-  return { position, media_id: s.banque?.media_id ?? "", texte_overlay: t, reference_url: s.reference_url ?? "" };
+  if (s.app && !s.calyra) erreurs.push(`#${position} : la slide de l'appli sans le téléphone de Calyra`);
+  if (!s.app && s.calyra) erreurs.push(`#${position} : le téléphone de Calyra hors de la slide de l'appli`);
+  return { position, media_id: s.banque?.media_id ?? "", texte_overlay: t, reference_url: s.reference_url ?? "", ...(s.app ? { slide_app: true } : {}) };
 });
 if (new Set(slides.map((s) => s.media_id)).size !== slides.length) erreurs.push("la même image deux fois");
+// La slide de l'appli (Adrien, 01/12 : « juste ajouter une slide avec division en 4 avec de la bouffe et ajout
+// de calyra », « pas forcément la dernière slide ») : une seule, jamais la couverture.
+const apps = slides.filter((s) => s.slide_app);
+if (apps.length !== 1) erreurs.push(`${apps.length} slide(s) de l'appli (une seule)`);
+else if (apps[0].position === 1) erreurs.push("la slide de l'appli ne peut pas être la couverture");
 if (erreurs.length) {
   console.log(`${o.id} : REFUSÉ\n  - ${erreurs.join("\n  - ")}`);
   process.exit(1);

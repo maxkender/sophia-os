@@ -45,10 +45,14 @@ une page « Eat healthy and track your carbs » s'y glisse naturellement. Elle
 reprend SA grille de repas (œufs brouillés, tartines d'avocat, fruits rouges).
 
 Depuis le 01/12 au soir, le podz est en **mode texte** (Adrien : « je veux
-pas de texte burnt in ») : cette grille reste un conseil de sa liste, SANS
-appli dans son texte, et c'est **l'OS qui place la slide Calyra** dans chaque
-post, traduite pour chaque compte (sx-001, qui citait l'appli dans une petite
-ligne gravée, a été rejeté ; sx-002 est le premier original en texte).
+pas de texte burnt in ») : cette grille, au milieu du post, devient la slide
+de l'appli (« juste ajouter une slide avec division en 4 avec de la bouffe et
+ajout de calyra ») : sa grille de repas et, sur une case en double, le
+téléphone avec la vraie capture de Calyra, sans logo ; son texte
+« Eat healthy and track your carbs » reste sans appli, et c'est **l'OS qui y
+écrit la pub de Calyra**, traduite pour chaque compte (sx-001, qui citait
+l'appli dans une petite ligne gravée, a été rejeté ; sx-002 est le premier
+original en texte).
 
 ## Le mode texte, en pratique
 

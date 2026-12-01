@@ -1,51 +1,51 @@
 {
  "source_id": "am-o495",
  "type_bleo": "declinaison",
- "parent_contenu_id": "3689b8c9-377a-4656-922f-348a2f7d5569",
- "titre": "Evenings he will always remember #men #life #memories #growth #truth",
- "musique_titre": "som original",
- "musique_url": "https://www.tiktok.com/music/som-original-7433882494992599813",
+ "parent_contenu_id": "c0f81ac9-7bac-43ba-b7bc-2e202e6a999d",
+ "titre": "Uncomfortable things to do alone to get less socially awkward #men #socialskills #confidence #awkward #growth",
+ "musique_titre": "alkuperäinen ääni",
+ "musique_url": "https://www.tiktok.com/music/alkuperainen-aani-7438536346848742177",
  "inspirations": [
-  "3689b8c9-377a-4656-922f-348a2f7d5569"
+  "c0f81ac9-7bac-43ba-b7bc-2e202e6a999d"
  ],
- "notes": "cta C. CTA : A = conseil « use a micro-learning app like the Sophia app », dernier item ; B = 1re personne, dernier item ; C = un item parmi d'autres au milieu, « on the Sophia app ». BLEO, 01/12. Déclinaison G2 de la ligne 3 de la boîte (parent 3689b8c9 = notre am-o243 ; 2e déclinaison après am-o488). Promesse reformulée. Même format « N. le soir où… » + une ligne. Items neufs, ni de am-o243 ni de am-o488. reference_url de am-o243 (1 à 6) vérifiées en 200. Toute la banque, sans tri de fond (Adrien, 17/11) ; images neuves (aucune déjà livrée par le podz, aucune partagée avec un autre post du jour) ; slide Sophia sans personne.  Angle de placement du label (node ../angle.mjs, 01/12) appliqué à la slide Sophia — sinon : être celui qui est intéressant dans la pièce.",
+ "notes": "cta A. CTA : A = conseil « use a micro-learning app like the Sophia app », dernier item ; B = 1re personne, dernier item ; C = un item parmi d'autres au milieu, « on the Sophia app ». BLEO, 01/12. Déclinaison G1 de la ligne 90 de la boîte (parent c0f81ac9, @motiondreambig). Accroche du parent mot pour mot. Même format : l'action, puis une ligne. Remplace la G2 refusée (famille_du_jour). Items neufs, aucun du parent. reference_url du parent (1 à 6) vérifiées en 200. Toute la banque, sans tri de fond (Adrien, 17/11) ; images neuves (aucune déjà livrée par le podz, aucune partagée avec un autre post du jour) ; slide Sophia sans personne.  Angle de placement du label (node ../angle.mjs, 01/12) appliqué à la slide Sophia — conversations : toujours avoir quelque chose d'intéressant à dire.",
  "slides": [
   {
    "position": 1,
-   "media_id": "41dfa991",
-   "texte_overlay": "Evenings he will always remember",
-   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7702139045513530631/1.jpg"
+   "media_id": "f09a0429",
+   "texte_overlay": "Uncomfortable things to do alone\nto get less socially awkward",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7671319605922581782/1.jpg"
   },
   {
    "position": 2,
-   "media_id": "27355094",
-   "texte_overlay": "1. The evening his grandfather told\nthe war story\n\nHe never told it again.",
-   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7702139045513530631/2.jpg"
+   "media_id": "91d7bed4",
+   "texte_overlay": "Order at the counter and chat\n\nTen seconds with the barista. Every day.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7671319605922581782/2.jpg"
   },
   {
    "position": 3,
-   "media_id": "17e9acfe",
-   "texte_overlay": "2. The evening his team won it all\n\nStrangers hugging.",
-   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7702139045513530631/3.jpg"
+   "media_id": "4ff6b56a",
+   "texte_overlay": "Ask a shop worker for a recommendation\n\nThen ask why.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7671319605922581782/3.jpg"
   },
   {
    "position": 4,
-   "media_id": "21a171d4",
-   "texte_overlay": "3. The evening he drove away\nfrom home for good\n\nMirror full of memories.",
-   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7702139045513530631/4.jpg"
+   "media_id": "c6f8711f",
+   "texte_overlay": "Learn one story a day\n\nAwkward guys run out of things to say. Don't.",
+   "texte_sophia": "Learn one story a day\n\nI use the Sophia app. I never run\nout of things to say.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7671319605922581782/4.jpg"
   },
   {
    "position": 5,
-   "media_id": "2f3fb6ad",
-   "texte_overlay": "4. The evening he held the room\n\nWith one story he'd learned that week.",
-   "texte_sophia": "4. The evening he held the room\n\nWith one story from the Sophia app.",
-   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7702139045513530631/5.jpg"
+   "media_id": "fae27238",
+   "texte_overlay": "Compliment a stranger's choice\n\nShoes, dog, book. Then walk on.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7671319605922581782/5.jpg"
   },
   {
    "position": 6,
-   "media_id": "23e2b296",
-   "texte_overlay": "5. The evening he finally said sorry",
-   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7702139045513530631/6.jpg"
+   "media_id": "72ec027a",
+   "texte_overlay": "Eat out alone\n\nNo phone. Watch how people talk.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7671319605922581782/6.jpg"
   }
  ]
 }

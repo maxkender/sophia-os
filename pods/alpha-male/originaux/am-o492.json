@@ -1,57 +1,57 @@
 {
  "source_id": "am-o492",
  "type_bleo": "declinaison",
- "parent_contenu_id": "340a8d36-d495-4b95-b8e5-e55c36b15ac5",
- "titre": "What sharp talkers know that you don't #socialskills #men #conversation #charisma #talk",
- "musique_titre": "even the sky doesn't answer",
- "musique_url": "https://www.tiktok.com/music/even-the-sky-doesn-t-answer-7395531748757293072",
+ "parent_contenu_id": "b0ca007c-02b1-4b29-b9b9-4ab22db34e0e",
+ "titre": "6 habits that make you emotionally independent #men #habits #mindset #independence #selfimprovement",
+ "musique_titre": "dźwięk oryginalny",
+ "musique_url": "https://www.tiktok.com/music/dzwiek-oryginalny-7378481013607533345",
  "inspirations": [
-  "340a8d36-d495-4b95-b8e5-e55c36b15ac5"
+  "b0ca007c-02b1-4b29-b9b9-4ab22db34e0e"
  ],
- "notes": "cta C. CTA : A = conseil « use a micro-learning app like the Sophia app », dernier item ; B = 1re personne, dernier item ; C = un item parmi d'autres au milieu, « on the Sophia app ». BLEO, 01/12. Déclinaison G2 de la ligne 6 de la boîte (parent 340a8d36 = notre am-o313 ; 2e déclinaison après am-o491). Promesse reformulée. Format resserré : une idée par slide + une ligne. Items neufs, ni de am-o313 ni de am-o491. reference_url de am-o313 (1 à 7) vérifiées en 200. Toute la banque, sans tri de fond (Adrien, 17/11) ; images neuves (aucune déjà livrée par le podz, aucune partagée avec un autre post du jour) ; slide Sophia sans personne.  Angle de placement du label (node ../angle.mjs, 01/12) appliqué à la slide Sophia — conversations : toujours avoir quelque chose d'intéressant à dire.",
+ "notes": "cta C. CTA : A = conseil « use a micro-learning app like the Sophia app », dernier item ; B = 1re personne, dernier item ; C = un item parmi d'autres au milieu, « on the Sophia app ». BLEO, 01/12. Déclinaison G1 de la ligne 84 de la boîte (parent b0ca007c, @relatableoutof10). Accroche du parent mot pour mot. Même format : une habitude par slide, phrase courte. Remplace la G2 refusée (famille_du_jour). Items neufs, aucun du parent. reference_url du parent (1 à 7) vérifiées en 200. Toute la banque, sans tri de fond (Adrien, 17/11) ; images neuves (aucune déjà livrée par le podz, aucune partagée avec un autre post du jour) ; slide Sophia sans personne.  Angle de placement du label (node ../angle.mjs, 01/12) appliqué à la slide Sophia — habitudes/transformation : apprendre, une des habitudes qui le changent.",
  "slides": [
   {
    "position": 1,
-   "media_id": "41bc205f",
-   "texte_overlay": "What sharp talkers know\nthat you don't",
-   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7562959574941125900/1.jpg"
+   "media_id": "f918f33d",
+   "texte_overlay": "6 habits that make you\nemotionally independent",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7620020743232867606/1.jpg"
   },
   {
    "position": 2,
-   "media_id": "7d891a98",
-   "texte_overlay": "1. Questions beat opinions\n\nAsk one more than you answer.",
-   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7562959574941125900/2.jpg"
+   "media_id": "2e35fd2a",
+   "texte_overlay": "1. Eat a meal alone, phone away",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7620020743232867606/2.jpg"
   },
   {
    "position": 3,
-   "media_id": "2a9b496f",
-   "texte_overlay": "2. Stories beat facts\n\nTell it like it happened to you.",
-   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7562959574941125900/3.jpg"
+   "media_id": "151e0b98",
+   "texte_overlay": "2. Name what you feel, in one word",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7620020743232867606/3.jpg"
   },
   {
    "position": 4,
-   "media_id": "587b42d8",
-   "texte_overlay": "3. Range beats depth in small talk\n\nKnow a little about a lot.",
-   "texte_sophia": "3. Range beats depth in small talk\n\nI learn a bit of everything\non the Sophia app.",
-   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7562959574941125900/4.jpg"
+   "media_id": "c71defce",
+   "texte_overlay": "3. Make decisions without a poll",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7620020743232867606/4.jpg"
   },
   {
    "position": 5,
-   "media_id": "8d6587f1",
-   "texte_overlay": "4. Short beats long\n\nStop one sentence early.",
-   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7562959574941125900/5.jpg"
+   "media_id": "9845fb13",
+   "texte_overlay": "4. Keep promises nobody else hears",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7620020743232867606/5.jpg"
   },
   {
    "position": 6,
-   "media_id": "105895f3",
-   "texte_overlay": "5. Warmth beats wit\n\nPeople remember how you made them feel.",
-   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7562959574941125900/6.jpg"
+   "media_id": "587b42d8",
+   "texte_overlay": "5. Learn something every day, for you\n\nIt's the habit that changes you quietly.",
+   "texte_sophia": "5. Learn something every day, for you\n\nUse a micro-learning app like the\nSophia app. It changes you quietly.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7620020743232867606/6.jpg"
   },
   {
    "position": 7,
-   "media_id": "11a31e9d",
-   "texte_overlay": "6. Listening beats waiting to talk",
-   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7562959574941125900/7.jpg"
+   "media_id": "3b17ef6c",
+   "texte_overlay": "6. Let plans fall through without a scene",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7620020743232867606/7.jpg"
   }
  ]
 }

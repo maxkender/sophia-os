@@ -38,4 +38,20 @@ describe("20/11 : le gras dans une annonce", () => {
     expect(texteAvecGras("Plain text.")).toEqual(["Plain text."]);
     expect(texteAvecGras("Rated **5 stars")).toEqual(["Rated **5 stars"]);
   });
+
+  it("30/11 : les adresses https:// deviennent des liens cliquables", () => {
+    render(
+      <p data-testid="l">
+        {texteAvecGras("Watch it: https://www.loom.com/share/abc. **Example: https://www.tiktok.com/@a/photo/1**")}
+      </p>,
+    );
+    const liens = screen.getAllByRole("link");
+    expect(liens.map((l) => l.getAttribute("href"))).toEqual([
+      "https://www.loom.com/share/abc",
+      "https://www.tiktok.com/@a/photo/1",
+    ]);
+    expect(liens[0].getAttribute("target")).toBe("_blank");
+    expect(screen.getByTestId("l").textContent).toBe("Watch it: https://www.loom.com/share/abc. Example: https://www.tiktok.com/@a/photo/1");
+  });
 });
+

@@ -1,0 +1,57 @@
+{
+ "source_id": "rh-o407",
+ "type_bleo": "full_test",
+ "titre": "les 5 trucs que je fais le premier lundi de chaque mois au travail #travail #organisation #carriere #routine #jobtips",
+ "musique_titre": "New Flag",
+ "musique_url": "https://www.tiktok.com/music/new-flag-7645695542928312362",
+ "inspirations": [
+  "d3d9cd2f-2ef4-4c9e-87df-b06c6dbdb1c8",
+  "b80c0573-ff44-459e-beeb-e54be7ea617d"
+ ],
+ "notes": "BLEO voie 1, routine du 01/12 (toute la banque, sans tri de fond, angle de placement appliqué). cta D (l'appli est un item d'une liste), slide Sophia en position 6. Full test : accroche jamais faite chez nous (le premier lundi du mois). Angle : être prise au sérieux au travail. Inspirations reprises de rh-o236. On recadre sans rien inventer, aucune vraie entreprise.",
+ "slides": [
+  {
+   "position": 1,
+   "media_id": "dc5df4f7",
+   "texte_overlay": "les 5 trucs que je fais\nle premier lundi de chaque mois\nau travail",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7686892050838588704/1.jpg"
+  },
+  {
+   "position": 2,
+   "media_id": "1b105e56",
+   "texte_overlay": "je relis mes objectifs\net je coche ce qui avance",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7686892050838588704/2.jpg"
+  },
+  {
+   "position": 3,
+   "media_id": "8fcfed36",
+   "texte_overlay": "je note mes 3 réussites du mois d'avant\ndans mon dossier « preuves »",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7615203554717945110/2.jpg"
+  },
+  {
+   "position": 4,
+   "media_id": "72064543",
+   "texte_overlay": "je fais le tri dans mes mails et mes fichiers",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7686892050838588704/3.jpg"
+  },
+  {
+   "position": 5,
+   "media_id": "02b9abc1",
+   "texte_overlay": "je fixe un café avec quelqu'un d'une autre équipe",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7615203554717945110/3.jpg"
+  },
+  {
+   "position": 6,
+   "media_id": "a8f98d95",
+   "texte_overlay": "je choisis le sujet que j'apprends ce mois-ci\nmes 3 sources : un livre, un podcast, 5 minutes par jour",
+   "texte_sophia": "je choisis le sujet que j'apprends ce mois-ci\nmes 3 sources : un livre, un podcast, 5 minutes par jour sur l'appli Sophia",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7686892050838588704/7.jpg"
+  },
+  {
+   "position": 7,
+   "media_id": "c35780e8",
+   "texte_overlay": "tu fais quoi, toi, en début de mois ?",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7686892050838588704/7.jpg"
+  }
+ ]
+}

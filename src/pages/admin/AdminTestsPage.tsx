@@ -18,6 +18,7 @@ import { SimulerRetourCard } from "@/features/reviews/SimulerRetourCard";
 import { AbTraductionCard } from "@/features/abTraduction/AbTraductionCard";
 import { AssignationABlancCard } from "@/features/moteur/AssignationABlancCard";
 import { ContenusABlancCard } from "@/features/moteur/ContenusABlancCard";
+import { IterationLabelsCard } from "@/features/moteur/IterationLabelsCard";
 import { SimulerMinuitCompteCard } from "@/features/moteur/SimulerMinuitCompteCard";
 import { TestBrulerTexteCard } from "@/features/moteur/TestBrulerTexteCard";
 import { TestStickersCard } from "@/features/moteur/TestStickersCard";
@@ -332,6 +333,12 @@ const TESTS = [
     titreKey: "contenusABlanc.title",
     descKey: "contenusABlanc.subtitle",
     render: () => <ContenusABlancCard />,
+  },
+  {
+    value: "iteration-labels",
+    titreKey: "iterationLabels.title",
+    descKey: "iterationLabels.subtitle",
+    render: () => <IterationLabelsCard />,
   },
   { value: "tiktok", titreKey: "tests.tiktokTitre", descKey: "tests.tiktokDesc", render: () => <TesterUnTikTok /> },
   { value: "traduction", titreKey: "tests.tradTitre", descKey: "tests.tradDesc", render: () => <TestTraduction /> },

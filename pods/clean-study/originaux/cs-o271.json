@@ -1,0 +1,57 @@
+{
+  "source_id": "cs-o271",
+  "type_bleo": "declinaison",
+  "parent_contenu_id": "9421f9e1-72d5-443c-b17a-2d3908baeab0",
+  "titre": "doing my homework at 11pm every single night even though i get home at 4 #studytok #studytips #homework",
+  "musique_titre": "Lemon Glow",
+  "musique_url": "https://www.tiktok.com/music/lemon-glow-5000000001353635772",
+  "inspirations": [
+    "9421f9e1-72d5-443c-b17a-2d3908baeab0"
+  ],
+  "notes": "Déclinaison G1 de 9421f9e1 (notre cs-o119), ligne 9 de la boîte, 3e et dernière déclinaison de la famille. Accroche du parent mot pour mot. Étapes neuves, aucune du parent, de cs-o119 ni de cs-o256. Angle motivation : un fait curieux qui donne envie d'ouvrir le manuel. Le label sert Sophia (20/11) : texte de base sans appli, une seule slide avec texte_sophia (« a micro-learning app like the Sophia app », culture générale, jamais de révision), sur un item de pause ou d'habitude, sur une photo sans personne. Angle de placement du label (ROUTINE §1.4, 30/11) appliqué à la slide Sophia. Images de toute la banque, son alterné.",
+  "slides": [
+    {
+      "position": 1,
+      "media_id": "ba3d4c2b",
+      "texte_overlay": "doing my homework at 11pm every single night\neven though i get home at 4",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/1.jpg"
+    },
+    {
+      "position": 2,
+      "media_id": "02ef9f78",
+      "texte_overlay": "what finally worked:",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/2.jpg"
+    },
+    {
+      "position": 3,
+      "media_id": "a38e29cd",
+      "texte_overlay": "i start at 4:30 with the easiest thing.\njust to get moving.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/3.jpg"
+    },
+    {
+      "position": 4,
+      "media_id": "11b6d69f",
+      "texte_overlay": "when i don't feel like it, i read one curious fact about the topic.\nthen i actually want to open the book.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/4.jpg",
+      "texte_sophia": "when i don't feel like it, one curious fact about the topic,\non a micro-learning app like the Sophia app.\nthen i actually want to open the book."
+    },
+    {
+      "position": 5,
+      "media_id": "010cd88d",
+      "texte_overlay": "i study at the kitchen table.\nnot in my room, not on my bed.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/5.jpg"
+    },
+    {
+      "position": 6,
+      "media_id": "ddf82fe0",
+      "texte_overlay": "i tell someone my finish time.\nnow it's a promise.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/6.jpg"
+    },
+    {
+      "position": 7,
+      "media_id": "6bf3298b",
+      "texte_overlay": "done by 7, most nights.\n11pm is for sleep now.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/7.jpg"
+    }
+  ]
+}

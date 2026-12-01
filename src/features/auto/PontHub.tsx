@@ -3,6 +3,7 @@ import { useTranslation } from "react-i18next";
 import { AlertTriangle, CheckCircle2 } from "lucide-react";
 
 import { Badge } from "@/components/ui/badge";
+import { ErreurChargement } from "@/components/ui/etats";
 import { localeDate } from "@/locales/localeDate";
 import { cn } from "@/lib/utils";
 
@@ -28,7 +29,7 @@ export function PontHub() {
         {t("auto.sante.pont.titre")}
         {e && <Badge variant={rouge ? "error" : "success"}>{t(rouge ? "auto.sante.pont.panne" : "auto.sante.pont.ok")}</Badge>}
       </p>
-      {lu.error && <p className="text-destructive">{(lu.error as Error).message}</p>}
+      <ErreurChargement erreur={lu.error} />
       {e?.incidents.map((i) => (
         <p key={i.action} role="alert" className="flex items-start gap-2 rounded-md bg-destructive/10 px-3 py-2 font-medium text-destructive">
           <AlertTriangle className="mt-0.5 size-3.5 shrink-0" aria-hidden />

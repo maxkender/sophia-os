@@ -12,7 +12,7 @@ const heure = (iso: string | null) =>
   iso ? new Intl.DateTimeFormat("fr-FR", { timeStyle: "short", timeZone: "Europe/Paris" }).format(new Date(iso)) : "—";
 
 /**
- * Overview → Switches : « Welcome check », « Upwork replies » et « Step
+ * Réglages → Interrupteurs (ex-Overview → Switches) : « Welcome check », « Upwork replies » et « Step
  * checks », chacun 15 min, 30 min, 1 h ou 2 h (admin). Les crons passent
  * toutes les 15 minutes ; le changement vaut au passage suivant. Après un 429,
  * l'intervalle réellement utilisé (doublé pour la journée) est affiché.

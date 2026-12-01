@@ -1,0 +1,950 @@
+{
+ "id": "my-003",
+ "format": "programme",
+ "source": {
+  "url": "https://www.tiktok.com/@maya.muscu/photo/7706951681539378464",
+  "vues": 548900,
+  "publie_le": "2026-11-11",
+  "accroche": "Tes fessiers ne grossiront pas tant que tu n’auras pas compris ça :"
+ },
+ "titre": {
+  "fr": "Tes épaules ne se dessineront pas tant que tu travailleras un seul faisceau",
+  "en": "Your shoulders won't look sculpted as long as you only train one head",
+  "sr": "Ramena ti neće biti izvajana dok god treniraš samo jedan deo",
+  "hu": "A vállad nem lesz formás, amíg csak egy részét edzed",
+  "it": "Le tue spalle non saranno scolpite finché alleni un solo fascio",
+  "ro": "Umerii tăi nu vor arăta conturați cât timp lucrezi un singur fascicul",
+  "de": "Deine Schultern werden nicht definiert, solange du nur einen Kopf trainierst"
+ },
+ "legendes": {
+  "fr": "garde-la pour ta prochaine séance épaules 💗 #seanceepaules #epaules #gymgirls #conseilsmuscu",
+  "en": "save it for your next shoulder day 💗 #shoulderworkout #shoulders #gymgirls #gymtips",
+  "sr": "sačuvaj za sledeći trening ramena 💗 #ramena #trening #gymgirls #teretana",
+  "hu": "mentsd el a következő válledzésedre 💗 #valledzes #vall #gymgirls #edzestippek",
+  "it": "salvalo per il tuo prossimo allenamento spalle 💗 #allenamentospalle #spalle #gymgirls #consiglipalestra",
+  "ro": "salvează-l pentru următorul antrenament de umeri 💗 #antrenamentumeri #umeri #gymgirls #salasport",
+  "de": "speicher es dir für deinen nächsten Schulter-Tag 💗 #schultertraining #schultern #gymgirls #fitnesstipps"
+ },
+ "musique": {
+  "titre": "son original - Miss Grand International",
+  "url": "https://www.tiktok.com/music/original-sound-7285951632413362950"
+ },
+ "notes": "Preuve : son tube « Tes fessiers ne grossiront pas tant que tu n’auras pas compris ça : » (548,9 k vues, 11/11), même format (programme) sur un autre muscle : les 3 faisceaux du deltoïde, une grille de 4 exercices par faisceau. Slide Calyra au milieu (03). Rendus 3D et couverture générés (Higgsfield), sans visage ni marque. 7 langues traduites à la main (30/11).",
+ "images": {
+  "images/exercices/anatomie-3-deltoides.jpg": {
+   "source": "généré (Higgsfield)",
+   "modele": "gpt_image_2_6",
+   "prompt": "Three side-by-side 3D anatomical close-up renders of a grey fitness anatomy mannequin, cropped from the waist up (shoulders, upper back and arms), on a pure white background, same grey muscle model in each: in the left one, seen from the front, only the front (anterior) deltoid is highlighted in red; in the middle one, seen from the side, only the side (lateral) deltoid is highlighted in red; in the right one, seen from behind, only the rear (posterior) deltoid is highlighted in red. Clean medical exercise-guide illustration, soft lighting, evenly spaced, no text, no labels, no watermark.",
+   "id": "589332da-0637-45cf-9037-74a438e5cad9"
+  },
+  "images/exercices/developpe-arnold.jpg": {
+   "source": "généré (Higgsfield)",
+   "modele": "gpt_image_2_6",
+   "prompt": "Clean 3D anatomical fitness illustration on a pure white background: a female figure with smooth light grey skin and visible muscle definition performing an Arnold press seated on an upright bench, dumbbells rotating as they are pressed overhead, front view. The front deltoid muscles are highlighted in red, everything else neutral grey. Exercise-guide style render, soft studio lighting, no text, no logo, no watermark, centered with margin.",
+   "id": "3421995a-dd19-4777-9cc1-ddfd21525208"
+  },
+  "images/exercices/developpe-epaules-machine.jpg": {
+   "source": "généré (Higgsfield)",
+   "modele": "gpt_image_2_6",
+   "prompt": "Clean 3D anatomical fitness illustration on a pure white background: a female figure with smooth light grey skin and visible muscle definition seated in a shoulder press machine, pressing the handles overhead, side view. The front and side deltoid muscles are highlighted in red, everything else neutral grey. Exercise-guide style render, soft studio lighting, no text, no logo, no watermark, centered with margin.",
+   "id": "6abd85f0-5dba-4c7d-809b-8ba7b6966db0"
+  },
+  "images/exercices/developpe-halteres-assis.jpg": {
+   "source": "généré (Higgsfield)",
+   "modele": "gpt_image_2_6",
+   "prompt": "Clean 3D anatomical fitness illustration on a pure white background: a female figure with smooth light grey skin and visible muscle definition performing a seated dumbbell shoulder press on an upright bench, dumbbells pressed overhead, front view. The front and side deltoid muscles are highlighted in red, everything else neutral grey. Exercise-guide style render, soft studio lighting, no text, no logo, no watermark, centered with margin.",
+   "id": "4ef3519d-edef-44dc-ba48-89dfba614278"
+  },
+  "images/exercices/ecarte-inverse-poulie.jpg": {
+   "source": "généré (Higgsfield)",
+   "modele": "gpt_image_2_6",
+   "prompt": "Clean 3D anatomical fitness illustration on a pure white background: a female figure with smooth light grey skin and visible muscle definition performing a standing cable reverse fly between two cable towers, arms opening out to the sides at shoulder height, viewed from behind. The rear deltoid muscles are highlighted in red, everything else neutral grey. Exercise-guide style render, soft studio lighting, no text, no logo, no watermark, centered with margin.",
+   "id": "eab83e7c-044c-4f42-af76-0a7df1b8d82c"
+  },
+  "images/exercices/elevation-laterale-poulie.jpg": {
+   "source": "généré (Higgsfield)",
+   "modele": "gpt_image_2_6",
+   "prompt": "Clean 3D anatomical fitness illustration on a pure white background: a female figure with smooth light grey skin and visible muscle definition performing a single-arm cable lateral raise, standing sideways next to a cable machine, the arm raised out to the side, front view. The side deltoid muscles are highlighted in red, everything else neutral grey. Exercise-guide style render, soft studio lighting, no text, no logo, no watermark, centered with margin.",
+   "id": "272ef9f3-1e82-4cbd-9306-50a4b7ef112f"
+  },
+  "images/exercices/elevations-frontales.jpg": {
+   "source": "généré (Higgsfield)",
+   "modele": "gpt_image_2_6",
+   "prompt": "Clean 3D anatomical fitness illustration on a pure white background: a female figure with smooth light grey skin and visible muscle definition performing a dumbbell front raise, standing, both arms raised straight in front to shoulder height, side view. The front deltoid muscles are highlighted in red, everything else neutral grey. Exercise-guide style render, soft studio lighting, no text, no logo, no watermark, centered with margin.",
+   "id": "482d24fd-d533-48e4-87eb-9d2ce3b500be"
+  },
+  "images/exercices/elevations-laterales-3d.jpg": {
+   "source": "généré (Higgsfield)",
+   "modele": "gpt_image_2_6",
+   "prompt": "Clean 3D anatomical fitness illustration on a pure white background: a female figure with smooth light grey skin and visible muscle definition performing a dumbbell lateral raise, standing, arms raised out to the sides to shoulder height, front view. The side deltoid muscles are highlighted in red, everything else neutral grey. Exercise-guide style render, soft studio lighting, no text, no logo, no watermark, centered with margin.",
+   "id": "ba04ed60-0c77-43c0-9b4d-cf0e717bc856"
+  },
+  "images/exercices/elevations-laterales-machine.jpg": {
+   "source": "généré (Higgsfield)",
+   "modele": "gpt_image_2_6",
+   "prompt": "Clean 3D anatomical fitness illustration on a pure white background: a female figure with smooth light grey skin and visible muscle definition seated in a lateral raise machine, arms pushing the pads out to the sides to shoulder height, front view. The side deltoid muscles are highlighted in red, everything else neutral grey. Exercise-guide style render, soft studio lighting, no text, no logo, no watermark, centered with margin.",
+   "id": "0830165a-a047-4192-be1c-68eadbc86c3c"
+  },
+  "images/exercices/elevations-y.jpg": {
+   "source": "généré (Higgsfield)",
+   "modele": "gpt_image_2_6",
+   "prompt": "Clean 3D anatomical fitness illustration on a pure white background: a female figure with smooth light grey skin and visible muscle definition lying chest-down on an incline bench, raising two light dumbbells up and out in a Y shape, side view. The side and rear deltoid muscles are highlighted in red, everything else neutral grey. Exercise-guide style render, soft studio lighting, no text, no logo, no watermark, centered with margin.",
+   "id": "418e6d27-e6ac-47df-a59a-acd94ecaa0b8"
+  },
+  "images/exercices/face-pull-3d.jpg": {
+   "source": "généré (Higgsfield)",
+   "modele": "gpt_image_2_6",
+   "prompt": "Clean 3D anatomical fitness illustration on a pure white background: a female figure with smooth light grey skin and visible muscle definition performing a cable face pull with a rope, standing, pulling the rope toward her face with elbows high, side view. The rear deltoid muscles are highlighted in red, everything else neutral grey. Exercise-guide style render, soft studio lighting, no text, no logo, no watermark, centered with margin.",
+   "id": "4966346a-c8ce-4e85-8b2a-ed368192a79e"
+  },
+  "images/exercices/oiseau-buste-penche.jpg": {
+   "source": "généré (Higgsfield)",
+   "modele": "gpt_image_2_6",
+   "prompt": "Clean 3D anatomical fitness illustration on a pure white background: a female figure with smooth light grey skin and visible muscle definition performing a bent-over dumbbell reverse fly, torso leaning forward, arms opening out to the sides, side view. The rear deltoid muscles are highlighted in red, everything else neutral grey. Exercise-guide style render, soft studio lighting, no text, no logo, no watermark, centered with margin.",
+   "id": "51392076-4720-49ad-9341-21956d3dfbb8"
+  },
+  "images/exercices/pec-deck-inverse.jpg": {
+   "source": "généré (Higgsfield)",
+   "modele": "gpt_image_2_6",
+   "prompt": "Clean 3D anatomical fitness illustration on a pure white background: a female figure with smooth light grey skin and visible muscle definition seated facing a pec deck machine performing a reverse fly, arms opening backwards, viewed from behind. The rear deltoid muscles are highlighted in red, everything else neutral grey. Exercise-guide style render, soft studio lighting, no text, no logo, no watermark, centered with margin.",
+   "id": "6f79e68e-0b6d-4f3b-b85b-0419b2d898ff"
+  },
+  "images/photos/bol-yaourt.png": {
+   "source": "généré (Higgsfield)",
+   "modele": "gpt_image_2_6",
+   "prompt": "Top-down food photo of a round ceramic bowl of thick greek yogurt topped with blueberries, blackberries, banana slices and a little granola, centered, isolated on a plain pure white background with a soft shadow, natural light, appetizing, no text, no logo.",
+   "detoure": "remove_background (Higgsfield)"
+  },
+  "images/photos/couverture-epaules-d.jpg": {
+   "source": "généré (Higgsfield)",
+   "modele": "soul_2",
+   "prompt": "Realistic phone photo, mirror selfie in a bright minimalist gym with plain unbranded equipment and no signs, lots of empty space above her head: a young woman with long blonde hair in a high ponytail holds a large plain white phone directly in front of her face, so her whole face, eyes and nose are completely covered, wearing a plain solid white sports bra and plain black leggings, toned shoulders and arms. All clothing and equipment plain and unbranded, no lettering, no logos, no tattoos, no text anywhere.",
+   "id": "fc28298c-767d-440b-bbef-50e5a9f99dcb"
+  },
+  "assets/calyra/capture-accueil.png": {
+   "source": "capture de l’appli Calyra fournie par Adrien (30/11), détourée et agrandie (Higgsfield remove_background + upscale) ; libellés réécrits au rendu"
+  },
+  "assets/calyra/logo.png": {
+   "source": "logo de Calyra fourni par Adrien (30/11), agrandi (Higgsfield upscale)"
+  }
+ },
+ "slides": [
+  {
+   "type": "couverture",
+   "image": "images/photos/couverture-epaules-d.jpg",
+   "texte_y": 175,
+   "fr": {
+    "texte": "Tes épaules NE SE DESSINERONT PAS tant que tu travailleras un seul faisceau :"
+   },
+   "en": {
+    "texte": "Your shoulders WON'T look sculpted as long as you only train one head:"
+   },
+   "sr": {
+    "texte": "Ramena ti NEĆE biti izvajana dok god treniraš samo jedan deo:"
+   },
+   "hu": {
+    "texte": "A vállad NEM lesz formás, amíg csak egy részét edzed:"
+   },
+   "it": {
+    "texte": "Le tue spalle NON saranno scolpite finché alleni un solo fascio:"
+   },
+   "ro": {
+    "texte": "Umerii tăi NU vor arăta conturați cât timp lucrezi un singur fascicul:"
+   },
+   "de": {
+    "texte": "Deine Schultern werden NICHT definiert, solange du nur einen Kopf trainierst:"
+   }
+  },
+  {
+   "type": "muscles",
+   "numero": "01",
+   "image": "images/exercices/anatomie-3-deltoides.jpg",
+   "fr": {
+    "titre": [
+     "pour des épaules",
+     "bien dessinées"
+    ],
+    "sous_titre": "l’épaule, ce sont 3 faisceaux",
+    "muscles": [
+     {
+      "nom": "deltoïde avant",
+      "role": "le galbe, de face"
+     },
+     {
+      "nom": "deltoïde latéral",
+      "role": "la largeur, l’arrondi sur le côté"
+     },
+     {
+      "nom": "deltoïde arrière",
+      "role": "l’arrière, une posture droite"
+     }
+    ],
+    "pied": "travaille les trois, et tes épaules se dessinent sous tous les angles"
+   },
+   "en": {
+    "titre": [
+     "for shoulders",
+     "that look sculpted"
+    ],
+    "sous_titre": "your shoulder has 3 heads",
+    "muscles": [
+     {
+      "nom": "front delt",
+      "role": "the shape, from the front"
+     },
+     {
+      "nom": "side delt",
+      "role": "the width, the rounded side"
+     },
+     {
+      "nom": "rear delt",
+      "role": "the back, an upright posture"
+     }
+    ],
+    "pied": "train all three, and your shoulders look sculpted from every angle"
+   },
+   "sr": {
+    "titre": [
+     "za izvajana",
+     "ramena"
+    ],
+    "sous_titre": "rame čine 3 dela",
+    "muscles": [
+     {
+      "nom": "prednje rame",
+      "role": "oblik, spreda"
+     },
+     {
+      "nom": "bočno rame",
+      "role": "širina, oblina sa strane"
+     },
+     {
+      "nom": "zadnje rame",
+      "role": "zadnji deo, uspravno držanje"
+     }
+    ],
+    "pied": "treniraj sva tri, i ramena se vajaju iz svakog ugla"
+   },
+   "hu": {
+    "titre": [
+     "hogy a vállad",
+     "formás legyen"
+    ],
+    "sous_titre": "a váll 3 részből áll",
+    "muscles": [
+     {
+      "nom": "elülső deltaizom",
+      "role": "elölről a forma"
+     },
+     {
+      "nom": "oldalsó deltaizom",
+      "role": "a szélesség, az oldalsó ív"
+     },
+     {
+      "nom": "hátsó deltaizom",
+      "role": "hátul, az egyenes tartás"
+     }
+    ],
+    "pied": "edzd mindhármat, és a vállad minden szögből formás lesz"
+   },
+   "it": {
+    "titre": [
+     "per spalle",
+     "ben scolpite"
+    ],
+    "sous_titre": "la spalla ha 3 fasci",
+    "muscles": [
+     {
+      "nom": "deltoide anteriore",
+      "role": "la forma, davanti"
+     },
+     {
+      "nom": "deltoide laterale",
+      "role": "la larghezza, la curva sul lato"
+     },
+     {
+      "nom": "deltoide posteriore",
+      "role": "dietro, una postura dritta"
+     }
+    ],
+    "pied": "allenali tutti e tre e le tue spalle si scolpiscono da ogni angolazione"
+   },
+   "ro": {
+    "titre": [
+     "pentru umeri",
+     "bine conturați"
+    ],
+    "sous_titre": "umărul are 3 fascicule",
+    "muscles": [
+     {
+      "nom": "deltoid anterior",
+      "role": "forma, din față"
+     },
+     {
+      "nom": "deltoid lateral",
+      "role": "lățimea, rotunjimea laterală"
+     },
+     {
+      "nom": "deltoid posterior",
+      "role": "spatele, o postură dreaptă"
+     }
+    ],
+    "pied": "lucrează-le pe toate trei și umerii se conturează din orice unghi"
+   },
+   "de": {
+    "titre": [
+     "für Schultern,",
+     "die definiert sind"
+    ],
+    "sous_titre": "deine Schulter hat 3 Köpfe",
+    "muscles": [
+     {
+      "nom": "vorderer Delta",
+      "role": "die Form von vorn"
+     },
+     {
+      "nom": "seitlicher Delta",
+      "role": "die Breite, die Rundung"
+     },
+     {
+      "nom": "hinterer Delta",
+      "role": "hinten, eine aufrechte Haltung"
+     }
+    ],
+    "pied": "trainiere alle drei, und deine Schultern wirken aus jedem Winkel definiert"
+   }
+  },
+  {
+   "type": "grille",
+   "numero": "02",
+   "cartes": [
+    {
+     "image": "images/exercices/elevations-laterales-3d.jpg"
+    },
+    {
+     "image": "images/exercices/elevation-laterale-poulie.jpg"
+    },
+    {
+     "image": "images/exercices/elevations-y.jpg"
+    },
+    {
+     "image": "images/exercices/elevations-laterales-machine.jpg"
+    }
+   ],
+   "fr": {
+    "titre": "deltoïde latéral",
+    "sous_titre": "la largeur · l’arrondi",
+    "cartes": [
+     {
+      "nom": "Élévations latérales",
+      "detail": "le classique · 4×12-15"
+     },
+     {
+      "nom": "Élévation latérale à la poulie",
+      "detail": "un bras à la fois · 3×12"
+     },
+     {
+      "nom": "Élévations en Y",
+      "detail": "banc incliné · 3×12"
+     },
+     {
+      "nom": "Élévations à la machine",
+      "detail": "lent et contrôlé · 3×15"
+     }
+    ],
+    "pied": "garde **2 exercices** par séance"
+   },
+   "en": {
+    "titre": "side delt",
+    "sous_titre": "width · the rounded side",
+    "cartes": [
+     {
+      "nom": "Lateral raises",
+      "detail": "the classic · 4×12-15"
+     },
+     {
+      "nom": "Cable lateral raise",
+      "detail": "one arm at a time · 3×12"
+     },
+     {
+      "nom": "Y raises",
+      "detail": "incline bench · 3×12"
+     },
+     {
+      "nom": "Machine lateral raises",
+      "detail": "slow and controlled · 3×15"
+     }
+    ],
+    "pied": "keep **2 exercises** per session"
+   },
+   "sr": {
+    "titre": "bočno rame",
+    "sous_titre": "širina · oblina",
+    "cartes": [
+     {
+      "nom": "Bočna odručenja",
+      "detail": "klasika · 4×12-15"
+     },
+     {
+      "nom": "Odručenje na sajli",
+      "detail": "jedna ruka · 3×12"
+     },
+     {
+      "nom": "Y podizanje",
+      "detail": "kosa klupa · 3×12"
+     },
+     {
+      "nom": "Odručenja na mašini",
+      "detail": "polako i kontrolisano · 3×15"
+     }
+    ],
+    "pied": "zadrži **2 vežbe** po treningu"
+   },
+   "hu": {
+    "titre": "oldalsó deltaizom",
+    "sous_titre": "szélesség · ív",
+    "cartes": [
+     {
+      "nom": "Oldalemelés",
+      "detail": "a klasszikus · 4×12-15"
+     },
+     {
+      "nom": "Oldalemelés csigán",
+      "detail": "egy kézzel · 3×12"
+     },
+     {
+      "nom": "Y-emelés",
+      "detail": "ferde padon · 3×12"
+     },
+     {
+      "nom": "Oldalemelés gépen",
+      "detail": "lassan, kontrolláltan · 3×15"
+     }
+    ],
+    "pied": "edzésenként **2 gyakorlat** elég"
+   },
+   "it": {
+    "titre": "deltoide laterale",
+    "sous_titre": "larghezza · la curva",
+    "cartes": [
+     {
+      "nom": "Alzate laterali",
+      "detail": "il classico · 4×12-15"
+     },
+     {
+      "nom": "Alzata laterale al cavo",
+      "detail": "un braccio alla volta · 3×12"
+     },
+     {
+      "nom": "Alzate a Y",
+      "detail": "panca inclinata · 3×12"
+     },
+     {
+      "nom": "Alzate alla macchina",
+      "detail": "lente e controllate · 3×15"
+     }
+    ],
+    "pied": "tieni **2 esercizi** per allenamento"
+   },
+   "ro": {
+    "titre": "deltoid lateral",
+    "sous_titre": "lățime · rotunjime",
+    "cartes": [
+     {
+      "nom": "Ridicări laterale",
+      "detail": "clasicul · 4×12-15"
+     },
+     {
+      "nom": "Ridicare la scripete",
+      "detail": "câte un braț · 3×12"
+     },
+     {
+      "nom": "Ridicări în Y",
+      "detail": "bancă înclinată · 3×12"
+     },
+     {
+      "nom": "Ridicări la aparat",
+      "detail": "lent și controlat · 3×15"
+     }
+    ],
+    "pied": "păstrează **2 exerciții** pe antrenament"
+   },
+   "de": {
+    "titre": "seitlicher delta",
+    "sous_titre": "Breite · Rundung",
+    "cartes": [
+     {
+      "nom": "Seitheben",
+      "detail": "der Klassiker · 4×12-15"
+     },
+     {
+      "nom": "Seitheben am Kabelzug",
+      "detail": "einarmig · 3×12"
+     },
+     {
+      "nom": "Y-Heben",
+      "detail": "Schrägbank · 3×12"
+     },
+     {
+      "nom": "Seitheben an der Maschine",
+      "detail": "langsam und kontrolliert · 3×15"
+     }
+    ],
+    "pied": "behalte **2 Übungen** pro Training"
+   }
+  },
+  {
+   "type": "calyra",
+   "numero": "03",
+   "fr": {
+    "titre": [
+     "calories &",
+     "protéines"
+    ],
+    "texte": "Des épaules dessinées, c’est du muscle, et le muscle se nourrit : des protéines à chaque repas, des repas qui te tiennent. Avec **l’appli Calyra**, tu prends ton assiette en photo et tu vois tes calories et tes macros en quelques secondes.",
+    "carte": {
+     "calories": "Calories",
+     "proteines": "Protéines",
+     "lipides": "Lipides",
+     "glucides": "Glucides"
+    }
+   },
+   "en": {
+    "titre": [
+     "calories &",
+     "protein"
+    ],
+    "texte": "Sculpted shoulders are muscle, and muscle needs feeding: protein at every meal, meals that keep you full. With **the Calyra app**, you snap your plate and see your calories and macros in seconds.",
+    "carte": {
+     "calories": "Calories",
+     "proteines": "Protein",
+     "lipides": "Fat",
+     "glucides": "Carbs"
+    }
+   },
+   "sr": {
+    "titre": [
+     "kalorije &",
+     "proteini"
+    ],
+    "texte": "Izvajana ramena su mišić, a mišić treba hranu: proteini u svakom obroku, obroci koji te drže sitom. Sa **aplikacijom Calyra** slikaš tanjir i za par sekundi vidiš kalorije i makroe.",
+    "carte": {
+     "calories": "Kalorije",
+     "proteines": "Proteini",
+     "lipides": "Masti",
+     "glucides": "Ugljeni hidrati"
+    }
+   },
+   "hu": {
+    "titre": [
+     "kalória &",
+     "fehérje"
+    ],
+    "texte": "A formás váll izom, és az izomnak táplálék kell: fehérje minden étkezésnél, laktató ételek. **A Calyra alkalmazással** lefotózod a tányérod, és pár másodperc alatt látod a kalóriáidat és a makróidat.",
+    "carte": {
+     "calories": "Kalória",
+     "proteines": "Fehérje",
+     "lipides": "Zsír",
+     "glucides": "Szénhidrát"
+    }
+   },
+   "it": {
+    "titre": [
+     "calorie &",
+     "proteine"
+    ],
+    "texte": "Spalle scolpite vuol dire muscolo, e il muscolo va nutrito: proteine a ogni pasto, pasti che ti saziano. Con **l’app Calyra** fotografi il piatto e vedi calorie e macro in pochi secondi.",
+    "carte": {
+     "calories": "Calorie",
+     "proteines": "Proteine",
+     "lipides": "Grassi",
+     "glucides": "Carboidrati"
+    }
+   },
+   "ro": {
+    "titre": [
+     "calorii &",
+     "proteine"
+    ],
+    "texte": "Umerii conturați înseamnă mușchi, iar mușchiul are nevoie de hrană: proteine la fiecare masă, mese care te satură. Cu **aplicația Calyra** fotografiezi farfuria și vezi caloriile și macronutrienții în câteva secunde.",
+    "carte": {
+     "calories": "Calorii",
+     "proteines": "Proteine",
+     "lipides": "Grăsimi",
+     "glucides": "Carbohidrați"
+    }
+   },
+   "de": {
+    "titre": [
+     "kalorien &",
+     "protein"
+    ],
+    "texte": "Definierte Schultern sind Muskeln, und Muskeln brauchen Futter: Protein zu jeder Mahlzeit, Mahlzeiten, die satt machen. Mit der **Calyra-App** fotografierst du deinen Teller und siehst in Sekunden deine Kalorien und Makros.",
+    "carte": {
+     "calories": "Kalorien",
+     "proteines": "Protein",
+     "lipides": "Fett",
+     "glucides": "Kohlenhydrate"
+    }
+   }
+  },
+  {
+   "type": "grille",
+   "numero": "04",
+   "cartes": [
+    {
+     "image": "images/exercices/developpe-halteres-assis.jpg"
+    },
+    {
+     "image": "images/exercices/developpe-arnold.jpg"
+    },
+    {
+     "image": "images/exercices/elevations-frontales.jpg"
+    },
+    {
+     "image": "images/exercices/developpe-epaules-machine.jpg"
+    }
+   ],
+   "fr": {
+    "titre": "deltoïde avant",
+    "sous_titre": "le galbe · de face",
+    "cartes": [
+     {
+      "nom": "Développé haltères assis",
+      "detail": "le classique · 4×8-10"
+     },
+     {
+      "nom": "Développé Arnold",
+      "detail": "avec rotation · 3×10"
+     },
+     {
+      "nom": "Élévations frontales",
+      "detail": "haltères · 3×12"
+     },
+     {
+      "nom": "Développé à la machine",
+      "detail": "guidé · 3×10-12"
+     }
+    ],
+    "pied": "garde **1 exercice** par séance"
+   },
+   "en": {
+    "titre": "front delt",
+    "sous_titre": "the shape · from the front",
+    "cartes": [
+     {
+      "nom": "Seated dumbbell press",
+      "detail": "the classic · 4×8-10"
+     },
+     {
+      "nom": "Arnold press",
+      "detail": "with a twist · 3×10"
+     },
+     {
+      "nom": "Front raises",
+      "detail": "dumbbells · 3×12"
+     },
+     {
+      "nom": "Machine shoulder press",
+      "detail": "guided · 3×10-12"
+     }
+    ],
+    "pied": "keep **1 exercise** per session"
+   },
+   "sr": {
+    "titre": "prednje rame",
+    "sous_titre": "oblik · spreda",
+    "cartes": [
+     {
+      "nom": "Potisak bučicama sedeći",
+      "detail": "klasika · 4×8-10"
+     },
+     {
+      "nom": "Arnold potisak",
+      "detail": "sa rotacijom · 3×10"
+     },
+     {
+      "nom": "Prednja podizanja",
+      "detail": "bučice · 3×12"
+     },
+     {
+      "nom": "Potisak na mašini",
+      "detail": "vođeno · 3×10-12"
+     }
+    ],
+    "pied": "zadrži **1 vežbu** po treningu"
+   },
+   "hu": {
+    "titre": "elülső deltaizom",
+    "sous_titre": "forma · elölről",
+    "cartes": [
+     {
+      "nom": "Ülő vállból nyomás",
+      "detail": "a klasszikus · 4×8-10"
+     },
+     {
+      "nom": "Arnold-nyomás",
+      "detail": "forgatással · 3×10"
+     },
+     {
+      "nom": "Előreemelés",
+      "detail": "kézisúlyzók · 3×12"
+     },
+     {
+      "nom": "Vállból nyomás gépen",
+      "detail": "vezetett · 3×10-12"
+     }
+    ],
+    "pied": "edzésenként **1 gyakorlat** elég"
+   },
+   "it": {
+    "titre": "deltoide anteriore",
+    "sous_titre": "la forma · davanti",
+    "cartes": [
+     {
+      "nom": "Lento con manubri seduta",
+      "detail": "il classico · 4×8-10"
+     },
+     {
+      "nom": "Arnold press",
+      "detail": "con rotazione · 3×10"
+     },
+     {
+      "nom": "Alzate frontali",
+      "detail": "manubri · 3×12"
+     },
+     {
+      "nom": "Shoulder press alla macchina",
+      "detail": "guidata · 3×10-12"
+     }
+    ],
+    "pied": "tieni **1 esercizio** per allenamento"
+   },
+   "ro": {
+    "titre": "deltoid anterior",
+    "sous_titre": "forma · din față",
+    "cartes": [
+     {
+      "nom": "Presă cu gantere șezând",
+      "detail": "clasicul · 4×8-10"
+     },
+     {
+      "nom": "Presă Arnold",
+      "detail": "cu rotație · 3×10"
+     },
+     {
+      "nom": "Ridicări frontale",
+      "detail": "gantere · 3×12"
+     },
+     {
+      "nom": "Presă la aparat",
+      "detail": "ghidată · 3×10-12"
+     }
+    ],
+    "pied": "păstrează **1 exercițiu** pe antrenament"
+   },
+   "de": {
+    "titre": "vorderer delta",
+    "sous_titre": "Form · von vorn",
+    "cartes": [
+     {
+      "nom": "Kurzhantel-Schulterdrücken",
+      "detail": "der Klassiker · 4×8-10"
+     },
+     {
+      "nom": "Arnold Press",
+      "detail": "mit Drehung · 3×10"
+     },
+     {
+      "nom": "Frontheben",
+      "detail": "Kurzhanteln · 3×12"
+     },
+     {
+      "nom": "Schulterpresse",
+      "detail": "geführt · 3×10-12"
+     }
+    ],
+    "pied": "behalte **1 Übung** pro Training"
+   }
+  },
+  {
+   "type": "grille",
+   "numero": "05",
+   "cartes": [
+    {
+     "image": "images/exercices/oiseau-buste-penche.jpg"
+    },
+    {
+     "image": "images/exercices/face-pull-3d.jpg"
+    },
+    {
+     "image": "images/exercices/pec-deck-inverse.jpg"
+    },
+    {
+     "image": "images/exercices/ecarte-inverse-poulie.jpg"
+    }
+   ],
+   "fr": {
+    "titre": "deltoïde arrière",
+    "sous_titre": "l’arrière · la posture",
+    "cartes": [
+     {
+      "nom": "Oiseau buste penché",
+      "detail": "haltères légers · 3×15"
+     },
+     {
+      "nom": "Face pull",
+      "detail": "à la corde · 3×15"
+     },
+     {
+      "nom": "Pec deck inversé",
+      "detail": "à la machine · 3×12-15"
+     },
+     {
+      "nom": "Écarté inversé à la poulie",
+      "detail": "bras tendus · 3×12"
+     }
+    ],
+    "pied": "garde **2 exercices** par séance"
+   },
+   "en": {
+    "titre": "rear delt",
+    "sous_titre": "the back · posture",
+    "cartes": [
+     {
+      "nom": "Bent-over reverse fly",
+      "detail": "light dumbbells · 3×15"
+     },
+     {
+      "nom": "Face pull",
+      "detail": "rope · 3×15"
+     },
+     {
+      "nom": "Reverse pec deck",
+      "detail": "machine · 3×12-15"
+     },
+     {
+      "nom": "Cable reverse fly",
+      "detail": "straight arms · 3×12"
+     }
+    ],
+    "pied": "keep **2 exercises** per session"
+   },
+   "sr": {
+    "titre": "zadnje rame",
+    "sous_titre": "zadnji deo · držanje",
+    "cartes": [
+     {
+      "nom": "Razvlačenje u pretklonu",
+      "detail": "lake bučice · 3×15"
+     },
+     {
+      "nom": "Face pull",
+      "detail": "uže · 3×15"
+     },
+     {
+      "nom": "Obrnuti pec deck",
+      "detail": "mašina · 3×12-15"
+     },
+     {
+      "nom": "Razvlačenje na sajli",
+      "detail": "ispružene ruke · 3×12"
+     }
+    ],
+    "pied": "zadrži **2 vežbe** po treningu"
+   },
+   "hu": {
+    "titre": "hátsó deltaizom",
+    "sous_titre": "hátul · tartás",
+    "cartes": [
+     {
+      "nom": "Döntött törzsű széttárás",
+      "detail": "könnyű súlyzók · 3×15"
+     },
+     {
+      "nom": "Face pull",
+      "detail": "kötéllel · 3×15"
+     },
+     {
+      "nom": "Fordított pec deck",
+      "detail": "gépen · 3×12-15"
+     },
+     {
+      "nom": "Széttárás csigán",
+      "detail": "nyújtott karral · 3×12"
+     }
+    ],
+    "pied": "edzésenként **2 gyakorlat** elég"
+   },
+   "it": {
+    "titre": "deltoide posteriore",
+    "sous_titre": "dietro · la postura",
+    "cartes": [
+     {
+      "nom": "Alzate a busto flesso",
+      "detail": "manubri leggeri · 3×15"
+     },
+     {
+      "nom": "Face pull",
+      "detail": "con la corda · 3×15"
+     },
+     {
+      "nom": "Pec deck inverso",
+      "detail": "alla macchina · 3×12-15"
+     },
+     {
+      "nom": "Croci inverse al cavo",
+      "detail": "braccia tese · 3×12"
+     }
+    ],
+    "pied": "tieni **2 esercizi** per allenamento"
+   },
+   "ro": {
+    "titre": "deltoid posterior",
+    "sous_titre": "spatele · postura",
+    "cartes": [
+     {
+      "nom": "Fluturări din aplecat",
+      "detail": "gantere ușoare · 3×15"
+     },
+     {
+      "nom": "Face pull",
+      "detail": "cu frânghie · 3×15"
+     },
+     {
+      "nom": "Pec deck invers",
+      "detail": "la aparat · 3×12-15"
+     },
+     {
+      "nom": "Fluturări la scripete",
+      "detail": "brațe întinse · 3×12"
+     }
+    ],
+    "pied": "păstrează **2 exerciții** pe antrenament"
+   },
+   "de": {
+    "titre": "hinterer delta",
+    "sous_titre": "hinten · Haltung",
+    "cartes": [
+     {
+      "nom": "Vorgebeugtes Reverse Fly",
+      "detail": "leichte Kurzhanteln · 3×15"
+     },
+     {
+      "nom": "Face Pull",
+      "detail": "am Seil · 3×15"
+     },
+     {
+      "nom": "Reverse Butterfly",
+      "detail": "an der Maschine · 3×12-15"
+     },
+     {
+      "nom": "Reverse Fly am Kabelzug",
+      "detail": "gestreckte Arme · 3×12"
+     }
+    ],
+    "pied": "behalte **2 Übungen** pro Training"
+   }
+  }
+ ]
+}

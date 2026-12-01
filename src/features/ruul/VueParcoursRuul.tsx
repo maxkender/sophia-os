@@ -3,6 +3,8 @@ import * as React from "react";
 
 import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
+import { ErreurChargement } from "@/components/ui/etats";
+import { Table, TBody, TCell, TH, THead, TRow } from "@/components/ui/tableau";
 
 import {
   cohorteParDefaut,
@@ -35,7 +37,7 @@ function Pastille({ ok, libelle }: { ok: boolean; libelle: string }) {
     <span
       title={`${libelle} : ${ok ? "oui" : "non"}`}
       aria-label={`${libelle} : ${ok ? "oui" : "non"}`}
-      className={`inline-block h-3 w-3 rounded-full ${ok ? "bg-emerald-500" : "bg-muted-foreground/25"}`}
+      className={`inline-block h-3 w-3 rounded-full ${ok ? "bg-success" : "bg-muted-foreground/25"}`}
     />
   );
 }
@@ -45,24 +47,24 @@ function Ligne({ e, maintenant }: { e: EtatParcoursRuul; maintenant: Date }) {
   const der = derniereRelance(e);
   const pro = prochaineRelance(e, maintenant);
   return (
-    <tr className="border-b border-border/40" data-testid="ligne-parcours">
-      <td className="py-1.5 pr-3">
+    <TRow data-testid="ligne-parcours">
+      <TCell>
         <div className="text-sm font-medium">{nom(e)}</div>
         <div className="text-xs text-muted-foreground">
           {e.login ?? ""}
           {e.relances_stop_at ? " · STOP" : ""}
         </div>
-      </td>
+      </TCell>
       {PASTILLES.map((x) => (
-        <td key={x.cle} className="py-1.5 pr-2 text-center">
+        <TCell key={x.cle} className="text-center">
           <Pastille ok={p[x.cle]} libelle={x.libelle} />
-        </td>
+        </TCell>
       ))}
-      <td className="py-1.5 pr-2 text-xs">{der ? `${LIBELLES_ENVOI[der.type] ?? der.type} · ${jourCourt(der.at)}` : "—"}</td>
-      <td className="py-1.5 pr-2 text-xs">
+      <TCell className="text-xs">{der ? `${LIBELLES_ENVOI[der.type] ?? der.type} · ${jourCourt(der.at)}` : "—"}</TCell>
+      <TCell className="text-xs">
         {pro ? `${LIBELLES_ENVOI[pro.type] ?? pro.type}${pro.le ? ` · ${jourCourt(pro.le)}` : ""}` : "—"}
-      </td>
-    </tr>
+      </TCell>
+    </TRow>
   );
 }
 
@@ -120,7 +122,7 @@ export function VueParcoursRuul() {
   const [etape, setEtape] = React.useState<CleEtape | null>(null);
   const [manque, setManque] = React.useState(false);
   const maintenant = React.useMemo(() => new Date(q.dataUpdatedAt || Date.now()), [q.dataUpdatedAt]);
-  if (q.error) return <p className="text-sm text-destructive">{(q.error as Error).message}</p>;
+  if (q.error) return <ErreurChargement erreur={q.error} />;
   if (!q.data) return null;
 
   const lundis = cohortes(q.data);
@@ -178,7 +180,7 @@ export function VueParcoursRuul() {
                 >
                   <span className="font-medium">{x.libelle}</span>
                   <span className="h-2.5 overflow-hidden rounded-full bg-muted-foreground/15">
-                    <span className="block h-full rounded-full bg-emerald-500" style={{ width: `${pct}%` }} />
+                    <span className="block h-full rounded-full bg-success" style={{ width: `${pct}%` }} />
                   </span>
                   <span className="text-right tabular-nums text-muted-foreground">
                     {x.n} / {total}
@@ -213,23 +215,21 @@ export function VueParcoursRuul() {
               </Button>
             ))}
           </div>
-          <div className="overflow-x-auto">
-            <table className="w-full text-xs">
-              <thead>
-                <tr className="border-b text-left text-muted-foreground">
-                  <th className="py-2 pr-3">Posteur</th>
+            <Table className="text-xs">
+              <THead>
+                <TRow>
+                  <TH>Posteur</TH>
                   {PASTILLES.map((x) => (
-                    <th key={x.cle} className="py-2 pr-2 text-center font-normal">{x.libelle}</th>
+                    <TH key={x.cle} className="text-center">{x.libelle}</TH>
                   ))}
-                  <th className="py-2 pr-2">Dernière relance</th>
-                  <th className="py-2 pr-2">Prochaine relance</th>
-                </tr>
-              </thead>
-              <tbody>
+                  <TH>Dernière relance</TH>
+                  <TH>Prochaine relance</TH>
+                </TRow>
+              </THead>
+              <TBody>
                 {liste.map((e) => <Ligne key={e.poster_id} e={e} maintenant={maintenant} />)}
-              </tbody>
-            </table>
-          </div>
+              </TBody>
+            </Table>
           {liste.length === 0 ? <p className="pt-3 text-sm text-muted-foreground">Personne dans ce filtre.</p> : null}
         </div>
       </CardContent>

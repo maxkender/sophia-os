@@ -1,21 +1,25 @@
 import { useQuery, useQueryClient } from "@tanstack/react-query";
 import * as React from "react";
 
+import { Check, Landmark, TriangleAlert } from "lucide-react";
+
+import { Alert, AlertDescription, AlertTitle } from "@/components/ui/alert";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
 import { Input } from "@/components/ui/input";
+import { StatGroup, StatTile } from "@/components/ui/stat";
+
+import { ErreurChargement } from "@/components/ui/etats";
+import { Table, TBody, TCell, TH, THead, TRow } from "@/components/ui/tableau";
 import { telechargerCsv, versCsv } from "@/lib/csv";
 
 import {
-  changerStatutRuul,
   creerPaiementRuul,
   deciderVerifRuul,
   importerHistoriqueRuul,
   lireVerifRuul,
   devisLotRuul,
-  libelleArret,
   lireLotRuul,
-  lirePosteursRuul,
   lireTableauRuul,
   payerLotRuul,
   preparerLotRuul,
@@ -25,7 +29,6 @@ import {
   validerLigneRuul,
   type FundingRuul,
   type LigneLot,
-  type PosteurRuul,
 } from "./api";
 import { dollars, jourMois, LIBELLE_STATUT, lignesCsvRuul, lireExportRuul } from "./logique";
 
@@ -33,14 +36,15 @@ const CLES = [["ruul-tableau"], ["ruul-posteurs"], ["ruul-lot"], ["ruul-verif"]]
 
 /**
  * Page Paie → Ruul (0574) : les posteurs du site payés par Ruul. Le tableau
- * de bord, la carte « À ajouter sur Ruul » et le lot de la semaine
- * (préparé → saisi → payé → rapproché). L'OS ne paie jamais : Max paie sur Ruul.
+ * de bord et le lot de la semaine (préparé → saisi → payé → rapproché), les
+ * virements et le paiement. L'OS ne paie jamais : Max paie sur Ruul.
+ * 30/11 (nettoyage, étape 2) : la carte « À ajouter sur Ruul » est sur la page
+ * Ruul (/admin/auto/ruul), avec les autres listes à inviter : un seul endroit.
  */
 export function PaieRuul() {
   return (
     <div className="space-y-4" data-testid="paie-ruul">
       <TableauRuulBloc />
-      <AjouterSurRuul />
       <LotRuulCarte />
       <VerifRuulCarte />
     </div>
@@ -54,7 +58,7 @@ function useRafraichir() {
 
 function TableauRuulBloc() {
   const q = useQuery({ queryKey: ["ruul-tableau"], queryFn: lireTableauRuul });
-  if (q.error) return <p className="text-sm text-destructive">{(q.error as Error).message}</p>;
+  if (q.error) return <ErreurChargement erreur={q.error} />;
   if (!q.data) return null;
   const t = q.data;
   return (
@@ -82,110 +86,6 @@ function TableauRuulBloc() {
   );
 }
 
-function AjouterSurRuul() {
-  const q = useQuery({ queryKey: ["ruul-posteurs"], queryFn: lirePosteursRuul });
-  const rafraichir = useRafraichir();
-  const [message, setMessage] = React.useState<string | null>(null);
-  if (q.error) return <p className="text-sm text-destructive">{(q.error as Error).message}</p>;
-  if (!q.data) return null;
-  const actifs = q.data.filter((p) => p.actif);
-  const aAjouter = actifs.filter((p) => p.ruul_statut === "a_ajouter");
-  const invites = actifs.filter((p) => p.ruul_statut === "invite");
-  // 0694 : les posteurs arrêtés (Kill du samedi, arrêt par le posteur, 14 jours inactif), le plus récent d'abord.
-  const arretes = q.data.filter((p) => !p.actif && p.arret).sort((a, b) => (b.arret!.at > a.arret!.at ? 1 : -1));
-
-  const agir = async (p: PosteurRuul, statut: "invite" | "pret" | null, email?: string) => {
-    setMessage(null);
-    try {
-      const r = await changerStatutRuul(p.poster_id, statut, email);
-      if (!r.ok) setMessage(`${p.nom} : ${r.erreur}`);
-      await rafraichir();
-    } catch (e) {
-      setMessage((e as Error).message);
-    }
-  };
-
-  return (
-    <Card data-testid="ajouter-ruul">
-      <CardHeader>
-        <CardTitle>À ajouter sur Ruul ({aAjouter.length})</CardTitle>
-        <CardDescription>
-          Ajoute chaque posteur sur Ruul (Contractors → New Contractor) avec son nom légal et cet email, puis clique « Ajouté sur Ruul » :
-          il reçoit le message pour créer son compte et valider son identité.
-        </CardDescription>
-      </CardHeader>
-      <CardContent className="space-y-4">
-        {message ? <p className="text-sm text-destructive" role="status">{message}</p> : null}
-        {aAjouter.length === 0 ? <p className="text-sm text-muted-foreground">Personne à ajouter.</p> : (
-          <div className="overflow-x-auto">
-            <table className="w-full text-sm">
-              <thead>
-                <tr className="border-b text-left text-xs text-muted-foreground">
-                  {["Nom", "Nom légal", "Email Ruul", "Pays", "Cohorte", ""].map((h) => <th key={h} className="py-2 pr-3">{h}</th>)}
-                </tr>
-              </thead>
-              <tbody>
-                {aAjouter.map((p) => <LigneAjouter key={p.poster_id} p={p} onAgir={agir} />)}
-              </tbody>
-            </table>
-          </div>
-        )}
-        {invites.length > 0 ? (
-          <div className="space-y-1 text-sm" data-testid="invites-ruul">
-            <p className="font-medium">Invités, compte pas encore prêt ({invites.length})</p>
-            {invites.map((p) => (
-              <div key={p.poster_id} className="flex flex-wrap items-center gap-2">
-                <span>{p.nom}</span>
-                <span className="text-xs text-muted-foreground">
-                  {p.ruul_email} · ajouté le {p.ajoute_at ? new Date(p.ajoute_at).toLocaleDateString("fr-FR") : "?"} · {p.relances} message(s)
-                  {p.stop_at ? " · a demandé STOP" : ""}
-                </span>
-                <Button size="sm" variant="outline" onClick={() => void agir(p, "pret")}>Marquer prêt</Button>
-              </div>
-            ))}
-          </div>
-        ) : null}
-        {arretes.length > 0 ? (
-          <div className="space-y-1 text-sm" data-testid="arretes-ruul">
-            <p className="font-medium">Arrêtés ({arretes.length})</p>
-            {arretes.map((p) => (
-              <div key={p.poster_id} className="flex flex-wrap items-center gap-2">
-                <span>{p.nom}</span>
-                <span className="text-xs text-muted-foreground">
-                  {libelleArret(p.arret!)}
-                  {p.arret!.motif ? ` · ${p.arret!.motif}` : ""}
-                  {` · dernière semaine due : ${Number(p.du) > 0 ? `${p.du} $` : "0 (pas posté)"}`}
-                </span>
-              </div>
-            ))}
-          </div>
-        ) : null}
-      </CardContent>
-    </Card>
-  );
-}
-
-function LigneAjouter({ p, onAgir }: { p: PosteurRuul; onAgir: (p: PosteurRuul, s: "invite" | null, email?: string) => Promise<void> }) {
-  const [email, setEmail] = React.useState(p.ruul_email ?? "");
-  const change = email.trim() !== (p.ruul_email ?? "");
-  return (
-    <tr className="border-b border-border/40 align-top">
-      <td className="py-1.5 pr-3 font-medium">{p.nom}</td>
-      <td className="py-1.5 pr-3">{[p.prenom_legal, p.nom_legal].filter(Boolean).join(" ") || "—"}</td>
-      <td className="py-1.5 pr-3">
-        <Input className="h-8 min-w-[14rem]" value={email} onChange={(e) => setEmail(e.target.value)} aria-label={`Email Ruul de ${p.nom}`} />
-      </td>
-      <td className="py-1.5 pr-3">{p.pays ?? "?"}</td>
-      <td className="py-1.5 pr-3">{p.cohorte ? jourMois(p.cohorte) : "—"}</td>
-      <td className="py-1.5 pr-3">
-        <Button size="sm" disabled={!email.trim()} onClick={() => void onAgir(p, "invite", change ? email.trim() : undefined)}>
-          Ajouté sur Ruul
-        </Button>
-      </td>
-    </tr>
-  );
-}
-
 const LIBELLE_ONBOARDING_COURT: Record<string, string> = {
   READY: "READY",
   PENDING_AGREEMENTS: "contrats à signer",
@@ -202,7 +102,7 @@ function LotRuulCarte() {
   const [facture, setFacture] = React.useState("");
   const [message, setMessage] = React.useState<string | null>(null);
   const [occupe, setOccupe] = React.useState(false);
-  if (q.error) return <p className="text-sm text-destructive">{(q.error as Error).message}</p>;
+  if (q.error) return <ErreurChargement erreur={q.error} />;
   if (!q.data) return null;
   const d = q.data;
   const statut = d.lot?.statut ?? null;
@@ -213,6 +113,11 @@ function LotRuulCarte() {
   const attente = enAttente.reduce((s, r) => s + Number(r.montant), 0);
   const aValider = d.lignes.filter((l) => l.valide === false);
   const devis = d.devis ?? null;
+  // 0884 : les paiements Ruul du lot (un par paquet) ; un paquet pas encore créé se reprend avec le même bouton.
+  const envois = d.envois ?? [];
+  const envoisCrees = envois.filter((e) => e.resultat === "cree");
+  const aReprendre = envois.some((e) => e.resultat !== "cree");
+  const nbPaquets = devis?.paquets?.length ?? 1;
 
   const agir = async (f: () => Promise<{ ok: boolean; erreur?: string; error?: string } & Record<string, unknown>>, ok: string) => {
     setOccupe(true);
@@ -248,32 +153,59 @@ function LotRuulCarte() {
         </CardDescription>
       </CardHeader>
       <CardContent className="space-y-4">
-        <div className="grid gap-3 sm:grid-cols-3" data-testid="totaux-ruul">
-          <div className="rounded-lg border border-emerald-500/40 bg-emerald-500/5 px-3 py-2">
-            <div className="text-2xl font-semibold" data-testid="total-payable">{dollars(d.totaux?.payable ?? total)}</div>
-            <div className="text-xs text-muted-foreground">
-              Payable (READY) · {d.totaux?.nb_payable ?? d.lignes.length} posteur(s)
-              {d.totaux?.pret !== undefined ? ` · prêt à envoyer ${dollars(d.totaux.pret)} (${d.totaux.nb_pret ?? 0})` : ""}
-            </div>
+        <StatGroup grilleClassName="sm:grid-cols-3 lg:grid-cols-3" data-testid="totaux-ruul">
+          <StatTile
+            label="Payable"
+            tone="succes"
+            value={<span data-testid="total-payable">{dollars(d.totaux?.payable ?? total)}</span>}
+            detail={
+              <>
+                Payable (READY) · {d.totaux?.nb_payable ?? d.lignes.length} posteur(s)
+                {d.totaux?.pret !== undefined ? ` · prêt à envoyer ${dollars(d.totaux.pret)} (${d.totaux.nb_pret ?? 0})` : ""}
+              </>
+            }
+          />
+          <StatTile
+            label="En attente"
+            tone="attention"
+            value={<span data-testid="total-attente">{dollars(d.totaux?.en_attente ?? attente)}</span>}
+            detail={<>En attente (pas encore READY) · {d.totaux?.nb_en_attente ?? new Set(enAttente.map((r) => r.poster_id)).size} posteur(s)</>}
+          />
+          <div className="contents" data-testid="total-frais">
+            <StatTile
+              label="À virer"
+              value={devis?.payment.total != null ? `${Number(devis.payment.total).toFixed(2)} ${devis.currency}` : "—"}
+              detail={
+                devis
+                  ? `Total à virer, frais Ruul compris (${devis.lignes} ligne(s), ${dollars(devis.net_usd)} nets${nbPaquets > 1 ? `, en ${nbPaquets} paiements Ruul donc ${nbPaquets} virements` : ""})${devis.env === "sandbox" ? " · SANDBOX" : ""}`
+                  : "Total avec les frais : clique « Calculer les frais »"
+              }
+            />
           </div>
-          <div className="rounded-lg border border-amber-500/40 bg-amber-500/5 px-3 py-2">
-            <div className="text-2xl font-semibold" data-testid="total-attente">{dollars(d.totaux?.en_attente ?? attente)}</div>
-            <div className="text-xs text-muted-foreground">
-              En attente (pas encore READY) · {d.totaux?.nb_en_attente ?? new Set(enAttente.map((r) => r.poster_id)).size} posteur(s)
-            </div>
+
+        </StatGroup>
+        {envois.length > 0 ? (
+          <div className="space-y-3 text-sm" data-testid="paiements-ruul">
+            {envois.map((e) => (
+              <div key={e.id} className="space-y-2" data-testid="paiement-ruul">
+                <p>
+                  Paiement {e.numero}/{envois.length} · {e.lignes} posteur(s) · {dollars(e.net_usd)} nets
+                  {e.resultat === "cree" ? (
+                    <>
+                      {" "}· Ruul n° <b>{e.batch_id}</b>{e.env === "sandbox" ? " (SANDBOX)" : ""} · statut <b>{e.statut_ruul ?? "?"}</b>
+                      {e.resume?.byStatus ? ` · ${Object.entries(e.resume.byStatus).map(([k, n]) => `${n} ${k}`).join(", ")}` : ""}
+                    </>
+                  ) : e.resultat === "refuse" ? (
+                    <span className="text-destructive"> · refusé par Ruul{e.erreur ? ` : ${e.erreur}` : ""} (reclique : il repart à neuf)</span>
+                  ) : (
+                    <span className="text-warning-foreground"> · pas encore de réponse claire de Ruul : reclique, le même envoi repart sans doublon</span>
+                  )}
+                </p>
+                {e.resultat === "cree" && e.funding ? <VirementRuul funding={e.funding} /> : null}
+              </div>
+            ))}
           </div>
-          <div className="rounded-lg border px-3 py-2" data-testid="total-frais">
-            <div className="text-2xl font-semibold">
-              {devis?.payment.total != null ? `${Number(devis.payment.total).toFixed(2)} ${devis.currency}` : "—"}
-            </div>
-            <div className="text-xs text-muted-foreground">
-              {devis
-                ? `Total à virer, frais Ruul compris (${devis.lignes} ligne(s), ${dollars(devis.net_usd)} nets)${devis.env === "sandbox" ? " · SANDBOX" : ""}`
-                : "Total avec les frais : clique « Calculer les frais »"}
-            </div>
-          </div>
-        </div>
-        {d.lot?.ruul_batch_id ? (
+        ) : d.lot?.ruul_batch_id ? (
           <div className="space-y-2 text-sm" data-testid="paiement-ruul">
             <p>
               Paiement Ruul n° <b>{d.lot.ruul_batch_id}</b>{d.lot.ruul_env === "sandbox" ? " (SANDBOX)" : ""} · statut <b>{d.lot.ruul_statut ?? "?"}</b>
@@ -284,13 +216,15 @@ function LotRuulCarte() {
             {d.lot.ruul_funding ? <VirementRuul funding={d.lot.ruul_funding} /> : null}
           </div>
         ) : d.lot?.ruul_envoi?.resultat === "inconnu" ? (
-          <p className="text-sm text-amber-700" data-testid="envoi-inconnu">
+          <p className="text-sm text-warning-foreground" data-testid="envoi-inconnu">
             Le dernier envoi à Ruul n'a pas eu de réponse claire. Reclique « Créer le paiement Ruul » : le même envoi repart, sans doublon.
           </p>
         ) : null}
         {aValider.length > 0 ? (
-          <div className="space-y-1 rounded-lg border border-amber-500/40 bg-amber-500/5 px-3 py-2 text-sm" data-testid="a-valider-ruul">
-            <p className="font-medium">À valider avant l'envoi ({aValider.length})</p>
+          <Alert variant="warning" data-testid="a-valider-ruul">
+            <TriangleAlert />
+            <AlertTitle>À valider avant l'envoi ({aValider.length})</AlertTitle>
+            <AlertDescription className="gap-1 text-foreground">
             {aValider.map((l) => (
               <div key={l.poster_id} className="flex flex-wrap items-center gap-2">
                 <span>{l.nom} · {dollars(l.total)} · {(l.a_verifier ?? []).join(" · ")}</span>
@@ -302,12 +236,18 @@ function LotRuulCarte() {
                 ) : null}
               </div>
             ))}
-          </div>
+            </AlertDescription>
+          </Alert>
         ) : null}
         {alertes.length > 0 ? (
-          <ul className="space-y-0.5 rounded-lg border border-amber-500/40 bg-amber-500/5 px-3 py-2 text-sm" data-testid="alertes-ruul">
-            {alertes.map((a) => <li key={a}>⚠ {a}</li>)}
-          </ul>
+          <Alert variant="warning" data-testid="alertes-ruul">
+            <TriangleAlert />
+            <AlertDescription className="text-foreground">
+              <ul className="space-y-0.5">
+                {alertes.map((a) => <li key={a}>{a}</li>)}
+              </ul>
+            </AlertDescription>
+          </Alert>
         ) : null}
         <div className="flex flex-wrap items-center gap-2">
           {!statut || statut === "prepare" ? (
@@ -321,21 +261,25 @@ function LotRuulCarte() {
               Calculer les frais
             </Button>
           ) : null}
-          {statut === "prepare" && !d.lot?.ruul_batch_id && ((devis && (d.totaux?.nb_pret ?? 0) > 0) || d.lot?.ruul_envoi?.resultat === "inconnu") ? (
+          {!d.lot?.ruul_batch_id && (aReprendre || (statut === "prepare" && envois.length === 0 &&
+              ((devis && (d.totaux?.nb_pret ?? 0) > 0) || d.lot?.ruul_envoi?.resultat === "inconnu"))) ? (
             <Button
               size="sm"
               disabled={occupe}
               data-testid="creer-paiement-ruul"
               onClick={() => {
-                const dus = devis?.payment.total != null ? Number(devis.payment.total).toFixed(2) : "?";
-                if (!window.confirm(`Créer le paiement Ruul : ${d.totaux?.nb_pret} posteur(s), ${dollars(d.totaux?.pret ?? 0)} nets, ${dus}${devis ? ` ${devis.currency}` : ""} à virer frais compris. Ruul crée les factures ; l'argent part seulement quand tu fais le virement. Continuer ?`)) return;
-                void agir(() => creerPaiementRuul(d.semaine), "Paiement créé chez Ruul : fais le virement ci-dessous depuis Qonto.");
+                if (!aReprendre) {
+                  const dus = devis?.payment.total != null ? Number(devis.payment.total).toFixed(2) : "?";
+                  const enPaquets = nbPaquets > 1 ? ` Le lot part en ${nbPaquets} paiements Ruul : ${nbPaquets} virements à faire.` : "";
+                  if (!window.confirm(`Créer le paiement Ruul : ${d.totaux?.nb_pret} posteur(s), ${dollars(d.totaux?.pret ?? 0)} nets, ${dus}${devis ? ` ${devis.currency}` : ""} à virer frais compris.${enPaquets} Ruul crée les factures ; l'argent part seulement quand tu fais le virement. Continuer ?`)) return;
+                }
+                void agir(() => creerPaiementRuul(d.semaine), "Paiement(s) créé(s) chez Ruul : fais le ou les virements ci-dessous depuis Qonto.");
               }}
             >
-              Créer le paiement Ruul
+              {aReprendre ? "Reprendre l'envoi à Ruul" : "Créer le paiement Ruul"}
             </Button>
           ) : null}
-          {d.lot?.ruul_batch_id ? (
+          {d.lot?.ruul_batch_id || envoisCrees.length > 0 ? (
             <Button size="sm" variant="outline" disabled={occupe}
               onClick={() => void agir(() => relirePaiementRuul(d.semaine), "Statuts relus chez Ruul.")}>
               Relire chez Ruul
@@ -349,7 +293,7 @@ function LotRuulCarte() {
           ) : null}
           {statut === "prepare" && d.lignes.length > 0 ? (
             <>
-              <Input className="h-8 w-48" placeholder="N° de facture Ruul" value={facture} onChange={(e) => setFacture(e.target.value)} aria-label="Numéro de facture Ruul" />
+              <Input className="h-8 w-full sm:w-48" placeholder="N° de facture Ruul" value={facture} onChange={(e) => setFacture(e.target.value)} aria-label="Numéro de facture Ruul" />
               <Button size="sm" disabled={occupe || !facture.trim()} onClick={() => void agir(() => saisirLotRuul(d.semaine, facture.trim()), "Lot saisi.")}>Saisi</Button>
             </>
           ) : null}
@@ -374,50 +318,48 @@ function LotRuulCarte() {
         </div>
         {message ? <p className="text-sm" role="status">{message}</p> : null}
         {d.lignes.length > 0 ? (
-          <div className="overflow-x-auto">
-            <table className="w-full text-sm" data-testid="lignes-ruul">
-              <thead>
-                <tr className="border-b text-left text-xs text-muted-foreground">
+            <Table data-testid="lignes-ruul">
+              <THead>
+                <TRow>
                   {["Nom", "Email Ruul", "Statut Ruul", "Comptes", "Posts faits / prévus", "Tarif", "Retenue", "Bonus", "Semaine(s)", "Pourquoi ce montant", "TOTAL net", "OK"].map((h) => (
-                    <th key={h} className="py-2 pr-3">{h}</th>
+                    <TH key={h}>{h}</TH>
                   ))}
-                </tr>
-              </thead>
-              <tbody>
+                </TRow>
+              </THead>
+              <TBody>
                 {d.lignes.map((l) => {
                   const bonus = l.semaines.flatMap((s) => s.bonus_detail ?? []);
                   const tarifs = [...new Set(l.semaines.map((s) => s.tarif).filter((t) => t != null))];
                   return (
-                    <tr key={l.poster_id} className="border-b border-border/40 align-top">
-                      <td className="py-1.5 pr-3 font-medium">{l.nom}</td>
-                      <td className="py-1.5 pr-3">{l.ruul_email ?? <span className="text-destructive">manquant</span>}</td>
-                      <td className="py-1.5 pr-3">{l.ruul_onboarding ? LIBELLE_ONBOARDING_COURT[l.ruul_onboarding] ?? l.ruul_onboarding : "—"}</td>
-                      <td className="py-1.5 pr-3 tabular-nums">{Math.max(0, ...l.semaines.map((s) => Number(s.nb_comptes ?? 0)))}</td>
-                      <td className="py-1.5 pr-3 tabular-nums">{somme(l, (s) => Number(s.faits ?? 0))} / {somme(l, (s) => Number(s.prevus ?? 0))}</td>
-                      <td className="py-1.5 pr-3 tabular-nums">{tarifs.length ? tarifs.map((t) => `${t} $`).join(", ") : "—"}</td>
-                      <td className="py-1.5 pr-3 tabular-nums">{somme(l, (s) => Number(s.retenue ?? 0)) ? dollars(somme(l, (s) => Number(s.retenue ?? 0))) : "—"}</td>
-                      <td className="py-1.5 pr-3 text-xs">
+                    <TRow key={l.poster_id} className="align-top">
+                      <TCell className="font-medium">{l.nom}</TCell>
+                      <TCell>{l.ruul_email ?? <span className="text-destructive">manquant</span>}</TCell>
+                      <TCell>{l.ruul_onboarding ? LIBELLE_ONBOARDING_COURT[l.ruul_onboarding] ?? l.ruul_onboarding : "—"}</TCell>
+                      <TCell className="tabular-nums">{Math.max(0, ...l.semaines.map((s) => Number(s.nb_comptes ?? 0)))}</TCell>
+                      <TCell className="tabular-nums">{somme(l, (s) => Number(s.faits ?? 0))} / {somme(l, (s) => Number(s.prevus ?? 0))}</TCell>
+                      <TCell className="tabular-nums">{tarifs.length ? tarifs.map((t) => `${t} $`).join(", ") : "—"}</TCell>
+                      <TCell className="tabular-nums">{somme(l, (s) => Number(s.retenue ?? 0)) ? dollars(somme(l, (s) => Number(s.retenue ?? 0))) : "—"}</TCell>
+                      <TCell className="text-xs">
                         {bonus.length ? bonus.map((b, i) => <div key={i}>{b.type} : {dollars(b.montant)}{b.detail ? ` (${b.detail})` : ""}</div>) : "—"}
-                      </td>
-                      <td className="py-1.5 pr-3 text-xs">
+                      </TCell>
+                      <TCell className="text-xs">
                         {l.semaines.map((s) => (
                           <div key={s.id}>
                             {jourMois(s.semaine)} : {dollars(s.montant)}{s.rattrapage ? " · rattrapage" : ""}{s.paye_at ? " · payé" : ""}
                             {s.ecart ? <span className="text-destructive"> · {s.ecart}</span> : null}
                           </div>
                         ))}
-                      </td>
-                      <td className="max-w-72 py-1.5 pr-3 text-xs text-muted-foreground" data-testid="pourquoi-montant">
+                      </TCell>
+                      <TCell className="max-w-72 text-xs text-muted-foreground" data-testid="pourquoi-montant">
                         {l.semaines.map((s) => s.pourquoi ? <div key={s.id}>{l.semaines.length > 1 ? `${jourMois(s.semaine)} : ` : ""}{s.pourquoi}</div> : null)}
-                      </td>
-                      <td className="py-1.5 pr-3 font-semibold tabular-nums">{dollars(l.total)}</td>
-                      <td className="py-1.5 pr-3 text-xs">{l.valide === false ? <span className="text-amber-600">à valider</span> : "✓"}</td>
-                    </tr>
+                      </TCell>
+                      <TCell className="font-semibold tabular-nums">{dollars(l.total)}</TCell>
+                      <TCell className="text-xs">{l.valide === false ? <span className="text-warning-foreground">à valider</span> : <Check className="size-3.5 text-success" aria-label="validée" />}</TCell>
+                    </TRow>
                   );
                 })}
-              </tbody>
-            </table>
-          </div>
+              </TBody>
+            </Table>
         ) : null}
         {enAttente.length > 0 ? (
           <div className="text-sm" data-testid="reportes-ruul">
@@ -466,7 +408,9 @@ const LIBELLE_CHAMP: Record<string, string> = {
 export function VirementRuul({ funding }: { funding: FundingRuul }) {
   const comptes = funding.accounts ?? [];
   return (
-    <div className="space-y-2 rounded-lg border border-sky-500/40 bg-sky-500/5 px-3 py-2 text-sm" data-testid="virement-ruul">
+    <Alert variant="info" data-testid="virement-ruul">
+      <Landmark />
+      <AlertDescription className="gap-2 text-foreground">
       <p className="font-medium">
         À virer depuis Qonto : <b>{funding.dueAmount != null ? `${Number(funding.dueAmount).toFixed(2)} ${funding.currency ?? ""}` : "?"}</b>
         {funding.reference ? <> · référence à mettre sur le virement : <b className="font-mono">{funding.reference}</b></> : null}
@@ -482,7 +426,8 @@ export function VirementRuul({ funding }: { funding: FundingRuul }) {
         </dl>
       ))}
       <p className="text-xs text-muted-foreground">Ruul paie chaque posteur dès que le virement arrive (et qu'il est READY).</p>
-    </div>
+      </AlertDescription>
+    </Alert>
   );
 }
 
@@ -493,7 +438,7 @@ function VerifRuulCarte() {
   const [message, setMessage] = React.useState<string | null>(null);
   const [occupe, setOccupe] = React.useState(false);
   const lignes = (q.data ?? []).filter((p) => (p.du ?? []).some((d) => d.verif));
-  if (q.error) return <p className="text-sm text-destructive">{(q.error as Error).message}</p>;
+  if (q.error) return <ErreurChargement erreur={q.error} />;
   const agir = async (f: () => Promise<{ ok: boolean; erreur?: string; error?: string } & Record<string, unknown>>, ok: string) => {
     setOccupe(true);
     setMessage(null);

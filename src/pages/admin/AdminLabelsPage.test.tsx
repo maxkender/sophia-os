@@ -32,10 +32,18 @@ vi.mock("@/features/bible/moodboard", async (orig) => ({
   ...(await orig<typeof import("@/features/bible/moodboard")>()),
   lireCartes: () => bible.lireCartes(),
 }));
-const angles = vi.hoisted(() => ({ listerAnglesPlacement: vi.fn() }));
+const podzApercu = vi.hoisted(() => ({ lireApercuPodz: vi.fn() }));
+vi.mock("@/features/moteur/labels/apercuPodz", async (orig) => ({
+  ...(await orig<typeof import("@/features/moteur/labels/apercuPodz")>()),
+  lireApercuPodz: (id: string) => podzApercu.lireApercuPodz(id),
+}));
+const angles = vi.hoisted(() => ({ listerAnglesPlacement: vi.fn(), listerLabelsSlidesFinies: vi.fn(), listerLabels100Podz: vi.fn(), listerPodzDesLabels: vi.fn() }));
 vi.mock("@/features/moteur/apiAngles", async (orig) => ({
   ...(await orig<typeof import("@/features/moteur/apiAngles")>()),
   listerAnglesPlacement: () => angles.listerAnglesPlacement(),
+  listerLabelsSlidesFinies: () => angles.listerLabelsSlidesFinies(),
+  listerLabels100Podz: () => angles.listerLabels100Podz(),
+  listerPodzDesLabels: () => angles.listerPodzDesLabels(),
 }));
 vi.mock("@/features/moteur/apiMultiApp", () => ({
   definirApplicationsLabel: (id: string, apps: string[]) => api.definirApplicationsLabel(id, apps),
@@ -113,6 +121,11 @@ describe("AdminLabelsPage", () => {
   beforeEach(async () => {
     await i18n.changeLanguage("fr");
     angles.listerAnglesPlacement.mockResolvedValue([]);
+    angles.listerLabelsSlidesFinies.mockResolvedValue([]);
+    angles.listerLabels100Podz.mockResolvedValue([]);
+    angles.listerPodzDesLabels.mockResolvedValue([]);
+    podzApercu.lireApercuPodz.mockReset();
+    podzApercu.lireApercuPodz.mockResolvedValue({ podz: [], contenus: [] });
     bible.lireSources.mockResolvedValue({ sources: [], file: null, semaine: null, regles: null, labels: [] });
     bible.lireCartes.mockResolvedValue([]);
     Object.values(api).forEach((f) => f.mockReset());
@@ -158,6 +171,83 @@ describe("AdminLabelsPage", () => {
     expect(screen.queryByRole("button", { name: "Enregistrer le style" })).not.toBeInTheDocument();
   });
 
+  it("30/11 : « new » sur un label de moins de 7 jours ; « angles missing » sans angle actif pour l'appli du groupe", async () => {
+    const ilYA = (jours: number) => new Date(Date.now() - jours * 86_400_000).toISOString();
+    api.listerLabels.mockResolvedValue([
+      { ...LABELS[0], created_at: ilYA(6) },
+      { ...LABELS[1], created_at: ilYA(40) },
+    ]);
+    // RH : un angle actif pour Sophia, un angle seulement en test pour Unswipe. white_bg : aucun angle.
+    angles.listerAnglesPlacement.mockResolvedValue([
+      { id: "a1", label_id: "l1", application_id: ID_SOPHIA, texte: "Le temps récupéré", statut: "actif", created_at: "2026-11-01T00:00:00Z" },
+      { id: "a2", label_id: "l1", application_id: ID_UNSWIPE, texte: "À l'essai", statut: "test", created_at: "2026-11-01T00:00:00Z" },
+    ]);
+    renderPage();
+    await screen.findByTestId("groupe-labels-sophia");
+    expect(within(ligne("RH")).getByText("new")).toBeInTheDocument();
+    expect(within(ligne("white_bg")).queryByText("new")).toBeNull();
+    expect(await within(ligne("white_bg")).findByText("angles missing")).toBeInTheDocument();
+    expect(within(ligne("RH")).queryByText("angles missing")).toBeNull();
+    // Un angle en test ne suffit pas : le moteur ne lit que l'actif.
+    expect(within(ligne("RH", "unswipe")).getByText("angles missing")).toBeInTheDocument();
+  });
+
+  it("30/11 : « angles missing » aussi sur un label de podz à slides finies, tant qu'il n'a aucun angle", async () => {
+    angles.listerLabels100Podz.mockResolvedValue([{ label_id: "l2", voie: 2 }]);
+    renderPage();
+    await screen.findByTestId("groupe-labels-sophia");
+    expect(await within(ligne("RH")).findByText("angles missing")).toBeInTheDocument();
+    const badge = await within(ligne("white_bg")).findByText("angles missing");
+    expect(badge).toHaveAttribute("title", "Ce label de podz n’a aucun angle. Déplie la ligne pour en ajouter un, à blanc.");
+  });
+
+  it("30/11 : un angle à blanc suffit à un label de podz à slides finies : plus d'« angles missing »", async () => {
+    angles.listerLabels100Podz.mockResolvedValue([{ label_id: "l2", voie: 2 }]);
+    angles.listerAnglesPlacement.mockResolvedValue([
+      { id: "a9", label_id: "l2", application_id: ID_SOPHIA, texte: "La carte promet 5 minutes par jour", statut: "test", created_at: "2026-11-30T00:00:00Z" },
+    ]);
+    renderPage();
+    await screen.findByTestId("groupe-labels-sophia");
+    expect(await within(ligne("white_bg")).findByText("angle à blanc")).toBeInTheDocument();
+    expect(within(ligne("white_bg")).queryByText("angles missing")).toBeNull();
+  });
+
+  it("« 100 % podz » sur un label dont tout le stock vient d'un podz, qu'il livre des slides finies ou du texte", async () => {
+    angles.listerLabels100Podz.mockResolvedValue([{ label_id: "l2", voie: 1 }]);
+    angles.listerAnglesPlacement.mockResolvedValue([
+      { id: "a1", label_id: "l1", application_id: ID_SOPHIA, texte: "Le temps récupéré", statut: "actif", created_at: "2026-11-01T00:00:00Z" },
+    ]);
+    renderPage();
+    await screen.findByTestId("groupe-labels-sophia");
+    expect(await within(ligne("white_bg")).findByText("100 % podz")).toBeInTheDocument();
+    expect(within(ligne("RH")).queryByText("100 % podz")).toBeNull();
+    // Voie 1 : l'OS place l'appli lui-même, donc l'angle est attendu comme sur un label d'import.
+    expect(within(ligne("white_bg")).getByText("angles missing")).toBeInTheDocument();
+  });
+
+  it("30/11 : sur un label de podz à slides finies, un angle s'ajoute à blanc seulement, jamais actif", async () => {
+    angles.listerLabels100Podz.mockResolvedValue([{ label_id: "l2", voie: 2 }]);
+    angles.listerAnglesPlacement.mockResolvedValue([
+      { id: "a9", label_id: "l2", application_id: ID_SOPHIA, texte: "La carte promet 5 minutes par jour", statut: "test", created_at: "2026-11-30T00:00:00Z" },
+    ]);
+    renderPage();
+    await screen.findByTestId("groupe-labels-sophia");
+    expect(await within(ligne("white_bg")).findByText("angle à blanc")).toBeInTheDocument();
+    const rangee = ligne("white_bg");
+    fireEvent.click(rangee);
+    const carte = await screen.findByTestId("carte-angles");
+    expect(await within(carte).findByTestId("angles-a-blanc")).toHaveTextContent("Les agents des podz ne les lisent pas encore");
+    expect(within(carte).getByRole("button", { name: "Ajouter à blanc" })).toBeInTheDocument();
+    expect(within(carte).queryByRole("button", { name: "Ajouter actif" })).toBeNull();
+    expect(within(carte).queryByRole("button", { name: "Activer" })).toBeNull();
+    // Un label que l'OS place lui-même garde ses deux boutons.
+    fireEvent.click(rangee);
+    fireEvent.click(ligne("RH"));
+    const carteRh = await screen.findByTestId("carte-angles");
+    expect(within(carteRh).getByRole("button", { name: "Ajouter actif" })).toBeInTheDocument();
+    expect(within(carteRh).getByRole("button", { name: "Ajouter en test" })).toBeInTheDocument();
+  });
+
   it("une ligne dépliée montre la DA du label en petit et ses comptes de référence", async () => {
     const src = (o: Record<string, unknown>) => ({
       id: "s1", handle: "une.source", langue: "fr", actif: true, labels: [{ id: "l1", nom: "RH" }], slides: [], importes: 10, valides: 5,
@@ -182,6 +272,63 @@ describe("AdminLabelsPage", () => {
     expect(within(refs).getByText("2 comptes de référence")).toBeInTheDocument();
     expect(within(refs).getAllByRole("link").map((a) => a.textContent)).toEqual(["", "@careers.emmaMise à jour hebdo", "@vieux.compteArrêtées"]);
     expect(within(refs).queryByText(/autre\.label/)).not.toBeInTheDocument();
+  });
+
+  it("« + podz » sur un label normal dont le stock vient aussi d'un podz ; un 100 % podz garde son seul badge", async () => {
+    angles.listerLabels100Podz.mockResolvedValue([{ label_id: "l2", voie: 2 }]);
+    angles.listerPodzDesLabels.mockResolvedValue([
+      { label_id: "l1", nom: "Originaux RH", actif: true },
+      { label_id: "l2", nom: "Page blanche", actif: true },
+    ]);
+    renderPage();
+    await screen.findByTestId("groupe-labels-sophia");
+    const badge = await within(ligne("RH")).findByText("+ podz");
+    expect(badge).toHaveAttribute("title", "Ce label a des sources, et son stock est aussi nourri par un podz : Originaux RH.");
+    expect(within(ligne("RH")).queryByText("100 % podz")).toBeNull();
+    expect(within(ligne("white_bg")).getByText("100 % podz")).toBeInTheDocument();
+    expect(within(ligne("white_bg")).queryByText("+ podz")).toBeNull();
+  });
+
+  it("0888 : un label sans source nourri par un podz montre le contenu du podz et ses comptes modèles", async () => {
+    podzApercu.lireApercuPodz.mockImplementation(async (id: string) =>
+      id === "l2"
+        ? {
+            podz: [{ slug: "page_blanche", nom: "Page blanche", actif: true, modeles: ["amayareading"] }],
+            contenus: [
+              { id: "c1", titre: "5 books that rewire your brain", url: "https://img.test/p1.jpg", slides: ["https://img.test/p1.jpg", "https://img.test/p1-2.jpg", "https://img.test/p1-3.jpg"], vues: 265_691, posts: 38 },
+              { id: "c2", titre: null, url: "https://img.test/p2.jpg", slides: ["https://img.test/p2.jpg"], vues: null, posts: 0 },
+            ],
+          }
+        : { podz: [], contenus: [] });
+    renderPage();
+    await screen.findByTestId("groupe-labels-sophia");
+    fireEvent.click(ligne("white_bg"));
+    const refs = await screen.findByTestId("references-label");
+    const bande = await within(refs).findByTestId("apercu-podz");
+    expect(within(bande).getByRole("img", { name: "Slide du podz : 5 books that rewire your brain" })).toHaveAttribute("src", "https://img.test/p1.jpg");
+    expect(within(bande).getByRole("img", { name: "Slide du podz : sans titre" })).toBeInTheDocument();
+    expect(within(refs).getByText("Podz : Page blanche · ses 2 slideshows les plus vus chez nous")).toBeInTheDocument();
+    expect(within(refs).getByRole("link", { name: /@amayareading/ })).toHaveAttribute("href", "https://www.tiktok.com/@amayareading");
+    expect(within(refs).queryByText("Aucun compte de référence ne porte ce label.")).toBeNull();
+    expect(podzApercu.lireApercuPodz).toHaveBeenCalledWith("l2");
+
+    // 0889 : au clic sur une miniature, le slideshow entier s'ouvre, toutes ses slides dans l'ordre.
+    fireEvent.click(within(bande).getByRole("button", { name: "Ouvrir le slideshow : 5 books that rewire your brain" }));
+    const visionneuse = await screen.findByTestId("slideshow-podz");
+    expect(within(visionneuse).getByText("5 books that rewire your brain")).toBeInTheDocument();
+    expect(within(visionneuse).getByText(/3 slides · 266 k vues sur 38 posts|3 slides · .* vues sur 38 posts/)).toBeInTheDocument();
+    expect(within(visionneuse).getAllByRole("img").map((i) => i.getAttribute("src"))).toEqual([
+      "https://img.test/p1.jpg", "https://img.test/p1-2.jpg", "https://img.test/p1-3.jpg",
+    ]);
+  });
+
+  it("0888 : un label sans source et sans podz garde le message d'avant", async () => {
+    renderPage();
+    await screen.findByTestId("groupe-labels-sophia");
+    fireEvent.click(ligne("white_bg"));
+    const refs = await screen.findByTestId("references-label");
+    expect(await within(refs).findByText("Aucun compte de référence ne porte ce label.")).toBeInTheDocument();
+    expect(within(refs).queryByTestId("apercu-podz")).toBeNull();
   });
 
   it("changer le genre écrit le label sans déplier la ligne", async () => {

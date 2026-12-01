@@ -150,7 +150,7 @@ describe("AdminPostersPage — par zone", () => {
     expect(screen.queryByTestId("posters-onboarding")).toBeNull();
     fireEvent.click(screen.getByLabelText(/Only posters who have already posted/));
     expect((await screen.findByTestId("posters-onboarding")).textContent).toMatch(/1 recruits not posting yet/);
-    expect(screen.getByRole("link", { name: "Onboarding posters" }).getAttribute("href")).toBe("/admin/auto/recruits");
+    expect(screen.getByRole("link", { name: "Posters (Recruitment Automation)" }).getAttribute("href")).toBe("/admin/auto/recruits");
     expect(within(sectionZone("Turkey + Israel")).getByText("Beyza")).toBeTruthy();
     expect(screen.queryByText("Solo")).toBeNull();
   });

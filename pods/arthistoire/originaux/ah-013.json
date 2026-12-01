@@ -1,0 +1,55 @@
+{
+  "source_id": "ah-013",
+  "type_bleo": "full_test",
+  "titre": "Un rêve de silence, peint en 1880. Freud, Lénine et Hitler en avaient tous une image. 🌑 #art #histoire #peinture #bocklin",
+  "musique_titre": "Golden Brown (Slowed Down Version)",
+  "musique_url": "https://www.tiktok.com/music/golden-brown-slowed-down-version-7528025040475179025",
+  "inspirations": [
+    "1caf3295-4d52-449c-9d0f-174e5c75a123"
+  ],
+  "notes": "Full test, format « un tableau, une histoire » (modèle : 1caf3295). Tableau : Island of the Dead, Arnold Böcklin, 1880, The Met 26.90, objet 435683, domaine public. Faits (Wikipédia en « Isle of the Dead (painting) ») : Freud en gardait une reproduction dans son bureau, Lénine une au-dessus de son lit, Hitler acheta en 1933 l'une des versions originales (la 3e, de 1883, aujourd'hui à Berlin) ; une barque arrive à l'île, un rameur, une silhouette debout tout en blanc, devant elle un objet blanc qu'on prend pour un cercueil ; cyprès, arbres des cimetières ; tombeaux creusés dans la roche ; peint à Florence, près du cimetière des Anglais où était enterrée sa petite fille Maria, il perdit 8 de ses 14 enfants ; Böcklin l'appelait « un tableau de rêve » ; le titre fut donné par le marchand Fritz Gurlitt en 1883 ; la version du Met (juin 1880) fut peinte pour Marie Berna, veuve. Accroches écartées : « HITLER AVAIT CE TABLEAU CHEZ LUI » (c'est une autre version), « L'ÎLE OÙ L'ON EMMÈNE LES MORTS ».",
+  "slides": [
+    {
+      "position": 1,
+      "media_id": "418c1569",
+      "texte_overlay": "FREUD, LÉNINE ET HITLER\nAVAIENT CE TABLEAU CHEZ EUX",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7611667019158539552/1.jpg"
+    },
+    {
+      "position": 2,
+      "media_id": "f36b84a1",
+      "texte_overlay": "Une barque glisse vers une île.\nDebout, une silhouette blanche,\ndevant ce qui ressemble à un cercueil.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7611667019158539552/2.jpg"
+    },
+    {
+      "position": 3,
+      "media_id": "408a32e8",
+      "texte_overlay": "Des cyprès,\nl'arbre des cimetières.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7611667019158539552/3.jpg"
+    },
+    {
+      "position": 4,
+      "media_id": "0b0250ba",
+      "texte_overlay": "Dans la roche,\ndes tombeaux.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7611667019158539552/4.jpg"
+    },
+    {
+      "position": 5,
+      "media_id": "0123ff2e",
+      "texte_overlay": "Böcklin peint près du cimetière de Florence\noù repose sa petite fille.\nIl perdra 8 de ses 14 enfants.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7611667019158539552/5.jpg"
+    },
+    {
+      "position": 6,
+      "media_id": "988044a2",
+      "texte_overlay": "Il l'appelle « un tableau de rêve ».\nLe titre viendra d'un marchand :\nL'Île des morts.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7611667019158539552/6.jpg"
+    },
+    {
+      "position": 7,
+      "media_id": "e39aa6ed",
+      "texte_overlay": "L'Île des morts\nArnold Böcklin\n1880",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7611667019158539552/12.jpg"
+    }
+  ]
+}

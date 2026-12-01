@@ -4,6 +4,7 @@
  * Même tuile qu'un compte repéré, avec ce que la page Sources montre : son état en une phrase, son r, son r face au
  * label, son stock, et 3 slides de ses posts les plus vus (nos médias).
  */
+import { useMutation, useQueryClient } from "@tanstack/react-query";
 import { ImageOff, Settings2 } from "lucide-react";
 import { Link } from "react-router-dom";
 
@@ -11,7 +12,7 @@ import { drapeauLangue } from "@/features/moteur/langues";
 import { POSTS_MIN_R, tonPerf, tonVsLabel, type TonPerf } from "@/features/moteur/perfSource";
 import { cn } from "@/lib/utils";
 
-import { phraseEtat, r2, type ReglesSources, type SourceBible, type TonEtat } from "./sources";
+import { leverEssai, phraseEtat, r2, type ReglesSources, type SourceBible, type TonEtat } from "./sources";
 
 const TON_ETAT: Record<TonEtat, string> = {
   neutre: "text-stone-500",
@@ -27,6 +28,37 @@ const TON_R: Record<TonPerf, string> = {
   incertain: "text-stone-400",
   aucun: "text-stone-400",
 };
+
+/**
+ * 0885 : la sortie d'essai à la main, sur la tuile. « Relancer » redonne sa chance à un essai raté, « Lever l'essai »
+ * n'attend pas le verdict du lundi. Dans les deux cas la suite du catalogue s'importe et la source passe en « Mise à
+ * jour hebdo ».
+ */
+function BoutonEssai({ s, regles }: { s: SourceBible; regles: ReglesSources }) {
+  const qc = useQueryClient();
+  const lever = useMutation({
+    mutationFn: () => leverEssai(s.id),
+    onSuccess: () => qc.invalidateQueries({ queryKey: ["bible"] }),
+  });
+  const rate = s.etape === "essai_rate";
+  const question = rate
+    ? `Relancer @${s.handle} ? Son essai raté est levé : la suite de son catalogue s'importe, ${regles.postsMaxParMaj} posts à la fois, et elle passe en « Mise à jour hebdo ».`
+    : `Lever l'essai de @${s.handle} sans attendre le verdict ? La suite de son catalogue s'importe, ${regles.postsMaxParMaj} posts à la fois.`;
+  return (
+    <>
+      <button
+        type="button"
+        disabled={lever.isPending}
+        onClick={() => { if (window.confirm(question)) lever.mutate(); }}
+        title={rate ? "Lève l'essai raté : la suite de son catalogue s'importe" : "N'attend pas le verdict du lundi : la suite de son catalogue s'importe"}
+        className="mt-1 inline-flex h-6 items-center rounded-full border border-stone-200 bg-white px-2 text-[11px] font-medium text-stone-700 transition hover:border-stone-400 disabled:opacity-50 dark:border-stone-700 dark:bg-stone-900 dark:text-stone-200"
+      >
+        {lever.isPending ? "En cours…" : rate ? "Relancer" : "Lever l'essai"}
+      </button>
+      {lever.error && <p className="mt-0.5 text-[11px] text-red-600" role="alert">{(lever.error as Error).message}</p>}
+    </>
+  );
+}
 
 export function TuileSource({ s, aussi, regles }: { s: SourceBible; aussi?: boolean; regles: ReglesSources }) {
   const etat = phraseEtat(s, regles);
@@ -67,6 +99,7 @@ export function TuileSource({ s, aussi, regles }: { s: SourceBible; aussi?: bool
             stock <b className="font-medium text-stone-700 dark:text-stone-300">{s.valides}</b> / {s.importes}
           </span>
         </p>
+        {!aussi && (s.etape === "essai" || s.etape === "essai_rate") && <BoutonEssai s={s} regles={regles} />}
       </div>
 
       <div className="grid grid-cols-3 gap-1">

@@ -69,7 +69,7 @@ if (new Set(images).size !== images.length) throw new Error(`${id} : une œuvre 
 const captures = images.filter((p) => /artura|capture|screenshot/i.test(p));
 if (captures.length) throw new Error(`${id} : pas de capture d'Artura, seulement son logo (posé au rendu) : ${captures.join(", ")}`);
 // Artura n'est écrite que sur sa slide ; nulle part une concurrente (applis d'art) ni une autre appli de l'OS.
-const CONCURRENTES = /spiel|smartify|dailyart|daily\s+art|pocket\s+museum|artsy|google\s+arts|arts\s*&\s*culture|art\s*basel|artstory|the\s+art\s+story|magnus|wikiart|sophia|atala|micabo|unswipe|duolingo|headway|imprint|blinkist/i;
+const CONCURRENTES = /\bspiel\b|smartify|dailyart|daily\s+art|pocket\s+museum|artsy|google\s+arts|arts\s*&\s*culture|art\s*basel|artstory|the\s+art\s+story|magnus|wikiart|sophia|atala|micabo|unswipe|duolingo|headway|imprint|blinkist/i;
 const conc = post.slides.flatMap((s, i) => (langues.some((l) => CONCURRENTES.test(textesSlide(s, l))) || langues.some((l) => CONCURRENTES.test(post.legendes[l] ?? "")) ? [i + 1] : []));
 if (conc.length) throw new Error(`${id} : une autre appli est citée (slides ${conc.join(", ")}) : seulement Artura, sur sa slide`);
 const ailleurs = post.slides.flatMap((s, i) => (i !== app[0] && langues.some((l) => /artura/i.test(textesSlide(s, l))) ? [i + 1] : []));

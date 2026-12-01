@@ -1,0 +1,1097 @@
+{
+ "id": "da-013",
+ "type_bleo": "full_test",
+ "source": {
+  "url": "https://www.tiktok.com/@dorian.frog/photo/7696990065343532309",
+  "vues": 1100000,
+  "publie_le": "2026-10-15",
+  "accroche": "Iceberg of ADHD hobbies"
+ },
+ "titre": {
+  "en": "Iceberg of ADHD hobbies (part 3)",
+  "es-419": "Iceberg de hobbies TDAH (parte 3)",
+  "tr": "DEHB hobileri buzdağı (3. bölüm)",
+  "hu": "ADHD-s hobbik jéghegye (3. rész)",
+  "ro": "Icebergul hobby-urilor ADHD (partea a 3-a)",
+  "cs": "Ledovec ADHD koníčků (3. část)",
+  "sr": "Santa leda ADHD hobija (3. deo)",
+  "el": "Το παγόβουνο των χόμπι ΔΕΠΥ (μέρος 3)",
+  "it": "Iceberg degli hobby ADHD (parte 3)",
+  "de": "Eisberg der ADHS-Hobbys (Teil 3)",
+  "lv": "Aisbergs: ADHD hobiji (3. daļa)",
+  "pt-BR": "Iceberg de hobbies TDAH (parte 3)",
+  "sk": "Ľadovec ADHD koníčkov (3. časť)",
+  "hr": "Santa leda ADHD hobija (3. dio)"
+ },
+ "legendes": {
+  "en": "#lockedin #adhdtiktok #hobbies #selfimprovement #iceberg",
+  "es-419": "#tdah #hobbies #iceberg #superacionpersonal #lockedin",
+  "tr": "#dehb #hobiler #buzdağı #kişiselgelişim #lockedin",
+  "hu": "#adhd #hobbik #jéghegy #önfejlesztés #lockedin",
+  "ro": "#adhd #hobby #iceberg #dezvoltarepersonala #lockedin",
+  "cs": "#adhd #konicky #ledovec #seberozvoj #lockedin",
+  "sr": "#adhd #hobi #santaleda #samorazvoj #lockedin",
+  "el": "#δεπυ #χόμπι #παγόβουνο #αυτοβελτίωση #lockedin",
+  "it": "#adhd #hobby #iceberg #crescitapersonale #lockedin",
+  "de": "#adhs #hobbys #eisberg #selbstverbesserung #lockedin",
+  "lv": "#adhd #hobiji #aisbergs #pašattīstība #lockedin",
+  "pt-BR": "#tdah #hobbies #iceberg #desenvolvimentopessoal #lockedin",
+  "sk": "#adhd #konicky #ladovec #sebarozvoj #lockedin",
+  "hr": "#adhd #hobiji #santaleda #samorazvoj #lockedin"
+ },
+ "musique": {
+  "titre": "original sound",
+  "url": "https://www.tiktok.com/music/original-sound-7603872322981874462"
+ },
+ "oeuvres": {
+  "images/objets/tambour-militaire.png": {
+   "musee": "The Met",
+   "id": "503818",
+   "titre": "Side Drum",
+   "artiste": "",
+   "date": "1694–1733",
+   "url": "https://www.metmuseum.org/art/collection/search/503818"
+  },
+  "images/objets/ours-leonard.png": {
+   "musee": "The Met",
+   "id": "459184",
+   "titre": "A Bear Walking",
+   "artiste": "Leonardo da Vinci",
+   "date": "ca. 1482–85",
+   "url": "https://www.metmuseum.org/art/collection/search/459184"
+  },
+  "images/objets/tasse.png": {
+   "musee": "The Met",
+   "id": "211487",
+   "titre": "Teacup and saucer",
+   "artiste": "Barr, Flight and Barr",
+   "date": "ca. 1807–10",
+   "url": "https://www.metmuseum.org/art/collection/search/211487"
+  },
+  "images/objets/harmonica.png": {
+   "musee": "The Met",
+   "id": "501241",
+   "titre": "Harmonica",
+   "artiste": "Ch. Weiss",
+   "date": "ca. 1895",
+   "url": "https://www.metmuseum.org/art/collection/search/501241"
+  },
+  "images/objets/stereoscope.png": {
+   "musee": "The Met",
+   "id": "7901",
+   "titre": "Stereoscope",
+   "artiste": "Alex Beckers",
+   "date": "1859",
+   "url": "https://www.metmuseum.org/art/collection/search/7901"
+  },
+  "images/objets/cerf-volant.png": {
+   "musee": "The Met",
+   "id": "54541",
+   "titre": "Kite Flying",
+   "artiste": "Suzuki Harunobu",
+   "date": "ca. 1766",
+   "url": "https://www.metmuseum.org/art/collection/search/54541"
+  },
+  "images/objets/pierre-lettre.png": {
+   "musee": "The Met",
+   "id": "61762",
+   "titre": "Scholar's rock",
+   "artiste": "",
+   "date": "18th–19th century",
+   "url": "https://www.metmuseum.org/art/collection/search/61762"
+  },
+  "images/objets/lapin-netsuke.png": {
+   "musee": "The Met",
+   "id": "59689",
+   "titre": "Rabbit",
+   "artiste": "Ōhara Mitsuhiro",
+   "date": "mid-19th century",
+   "url": "https://www.metmuseum.org/art/collection/search/59689"
+  },
+  "images/objets/masque-noh.png": {
+   "musee": "The Met",
+   "id": "60222",
+   "titre": "Noh mask",
+   "artiste": "",
+   "date": "18th century",
+   "url": "https://www.metmuseum.org/art/collection/search/60222"
+  },
+  "images/objets/singe-netsuke.png": {
+   "musee": "The Met",
+   "id": "59240",
+   "titre": "Netsuke of Monkey",
+   "artiste": "",
+   "date": "19th century",
+   "url": "https://www.metmuseum.org/art/collection/search/59240"
+  },
+  "images/objets/portrait-leonard.png": {
+   "musee": "The Met",
+   "id": "411913",
+   "titre": "Portrait of Leonardo da Vinci, from \"Characaturas by Leonardo da Vinci, from Drawings by Wincelslaus Hollar, out of the Portland Museum\"",
+   "artiste": "Leonardo da Vinci",
+   "date": "1786",
+   "url": "https://www.metmuseum.org/art/collection/search/411913"
+  }
+ },
+ "notes": "Full test : « Iceberg of ADHD hobbies (part 3) ». Nouveaux objets : tambour militaire (1694-1700), stéréoscope (1859), masque nô. Artura au 3e étage : « art history on artura », cta A. Sans IA, en 14 langues.",
+ "slides": [
+  {
+   "type": "iceberg_couverture",
+   "en": {
+    "haut": "Iceberg of",
+    "bas": "ADHD hobbies",
+    "note": "*part 3"
+   },
+   "es-419": {
+    "haut": "Iceberg de",
+    "bas": "hobbies TDAH",
+    "note": "*parte 3"
+   },
+   "tr": {
+    "haut": "Buzdağı:",
+    "bas": "DEHB hobileri",
+    "note": "*3. bölüm"
+   },
+   "hu": {
+    "haut": "Jéghegy:",
+    "bas": "ADHD-s hobbik",
+    "note": "*3. rész"
+   },
+   "ro": {
+    "haut": "Icebergul",
+    "bas": "hobby-urilor ADHD",
+    "note": "*partea a 3-a"
+   },
+   "cs": {
+    "haut": "Ledovec",
+    "bas": "ADHD koníčků",
+    "note": "*3. část"
+   },
+   "sr": {
+    "haut": "Santa leda",
+    "bas": "ADHD hobija",
+    "note": "*3. deo"
+   },
+   "el": {
+    "haut": "Παγόβουνο:",
+    "bas": "χόμπι ΔΕΠΥ",
+    "note": "*μέρος 3"
+   },
+   "it": {
+    "haut": "Iceberg degli",
+    "bas": "hobby ADHD",
+    "note": "*parte 3"
+   },
+   "de": {
+    "haut": "Eisberg der",
+    "bas": "ADHS-Hobbys",
+    "note": "*Teil 3"
+   },
+   "lv": {
+    "haut": "Aisbergs:",
+    "bas": "ADHD hobiji",
+    "note": "*3. daļa"
+   },
+   "pt-BR": {
+    "haut": "Iceberg de",
+    "bas": "hobbies TDAH",
+    "note": "*parte 3"
+   },
+   "sk": {
+    "haut": "Ľadovec",
+    "bas": "ADHD koníčkov",
+    "note": "*3. časť"
+   },
+   "hr": {
+    "haut": "Santa leda",
+    "bas": "ADHD hobija",
+    "note": "*3. dio"
+   }
+  },
+  {
+   "type": "iceberg",
+   "en": {
+    "etages": [
+     [
+      {
+       "t": "drumming",
+       "image": "images/objets/tambour-militaire.png"
+      },
+      {
+       "t": "sketching",
+       "image": "images/objets/ours-leonard.png"
+      },
+      {
+       "t": "tea tasting",
+       "image": "images/objets/tasse.png"
+      },
+      {
+       "t": "harmonica",
+       "image": "images/objets/harmonica.png"
+      }
+     ],
+     [
+      {
+       "t": "3d photography",
+       "image": "images/objets/stereoscope.png"
+      },
+      {
+       "t": "kite flying",
+       "image": "images/objets/cerf-volant.png"
+      },
+      {
+       "t": "rock collecting",
+       "image": "images/objets/pierre-lettre.png"
+      },
+      {
+       "t": "pet rabbits",
+       "image": "images/objets/lapin-netsuke.png"
+      }
+     ],
+     [
+      {
+       "t": "art history on artura",
+       "image": "artura"
+      },
+      {
+       "t": "noh theatre",
+       "image": "images/objets/masque-noh.png"
+      }
+     ],
+     [
+      {
+       "t": "netsuke carving",
+       "image": "images/objets/singe-netsuke.png"
+      }
+     ],
+     [
+      {
+       "t": "polymathy",
+       "image": "images/objets/portrait-leonard.png"
+      }
+     ]
+    ],
+    "question": "disagreed?"
+   },
+   "es-419": {
+    "etages": [
+     [
+      {
+       "t": "tocar batería",
+       "image": "images/objets/tambour-militaire.png"
+      },
+      {
+       "t": "bocetos",
+       "image": "images/objets/ours-leonard.png"
+      },
+      {
+       "t": "catas de té",
+       "image": "images/objets/tasse.png"
+      },
+      {
+       "t": "armónica",
+       "image": "images/objets/harmonica.png"
+      }
+     ],
+     [
+      {
+       "t": "fotos 3d antiguas",
+       "image": "images/objets/stereoscope.png"
+      },
+      {
+       "t": "volar cometas",
+       "image": "images/objets/cerf-volant.png"
+      },
+      {
+       "t": "coleccionar piedras",
+       "image": "images/objets/pierre-lettre.png"
+      },
+      {
+       "t": "conejos",
+       "image": "images/objets/lapin-netsuke.png"
+      }
+     ],
+     [
+      {
+       "t": "historia del arte (artura)",
+       "image": "artura"
+      },
+      {
+       "t": "teatro noh",
+       "image": "images/objets/masque-noh.png"
+      }
+     ],
+     [
+      {
+       "t": "tallar netsuke",
+       "image": "images/objets/singe-netsuke.png"
+      }
+     ],
+     [
+      {
+       "t": "polimatía",
+       "image": "images/objets/portrait-leonard.png"
+      }
+     ]
+    ],
+    "question": "¿en desacuerdo?"
+   },
+   "tr": {
+    "etages": [
+     [
+      {
+       "t": "davul çalmak",
+       "image": "images/objets/tambour-militaire.png"
+      },
+      {
+       "t": "eskiz çizmek",
+       "image": "images/objets/ours-leonard.png"
+      },
+      {
+       "t": "çay tadımı",
+       "image": "images/objets/tasse.png"
+      },
+      {
+       "t": "mızıka",
+       "image": "images/objets/harmonica.png"
+      }
+     ],
+     [
+      {
+       "t": "3d fotoğraf",
+       "image": "images/objets/stereoscope.png"
+      },
+      {
+       "t": "uçurtma uçurmak",
+       "image": "images/objets/cerf-volant.png"
+      },
+      {
+       "t": "taş biriktirmek",
+       "image": "images/objets/pierre-lettre.png"
+      },
+      {
+       "t": "tavşan bakımı",
+       "image": "images/objets/lapin-netsuke.png"
+      }
+     ],
+     [
+      {
+       "t": "artura'da sanat tarihi",
+       "image": "artura"
+      },
+      {
+       "t": "noh tiyatrosu",
+       "image": "images/objets/masque-noh.png"
+      }
+     ],
+     [
+      {
+       "t": "netsuke oymacılığı",
+       "image": "images/objets/singe-netsuke.png"
+      }
+     ],
+     [
+      {
+       "t": "polimatlık",
+       "image": "images/objets/portrait-leonard.png"
+      }
+     ]
+    ],
+    "question": "katılmıyor musun?"
+   },
+   "hu": {
+    "etages": [
+     [
+      {
+       "t": "dobolás",
+       "image": "images/objets/tambour-militaire.png"
+      },
+      {
+       "t": "vázlatrajz",
+       "image": "images/objets/ours-leonard.png"
+      },
+      {
+       "t": "teakóstolás",
+       "image": "images/objets/tasse.png"
+      },
+      {
+       "t": "fújós harmonika",
+       "image": "images/objets/harmonica.png"
+      }
+     ],
+     [
+      {
+       "t": "3d fotók",
+       "image": "images/objets/stereoscope.png"
+      },
+      {
+       "t": "sárkányozás",
+       "image": "images/objets/cerf-volant.png"
+      },
+      {
+       "t": "kőgyűjtés",
+       "image": "images/objets/pierre-lettre.png"
+      },
+      {
+       "t": "nyuszik",
+       "image": "images/objets/lapin-netsuke.png"
+      }
+     ],
+     [
+      {
+       "t": "művészet (artura)",
+       "image": "artura"
+      },
+      {
+       "t": "nó színház",
+       "image": "images/objets/masque-noh.png"
+      }
+     ],
+     [
+      {
+       "t": "netsuke faragás",
+       "image": "images/objets/singe-netsuke.png"
+      }
+     ],
+     [
+      {
+       "t": "polihisztorság",
+       "image": "images/objets/portrait-leonard.png"
+      }
+     ]
+    ],
+    "question": "nem értesz egyet?"
+   },
+   "ro": {
+    "etages": [
+     [
+      {
+       "t": "cântat la tobă",
+       "image": "images/objets/tambour-militaire.png"
+      },
+      {
+       "t": "schițe",
+       "image": "images/objets/ours-leonard.png"
+      },
+      {
+       "t": "degustat ceai",
+       "image": "images/objets/tasse.png"
+      },
+      {
+       "t": "muzicuță",
+       "image": "images/objets/harmonica.png"
+      }
+     ],
+     [
+      {
+       "t": "fotografie 3d",
+       "image": "images/objets/stereoscope.png"
+      },
+      {
+       "t": "zmeie",
+       "image": "images/objets/cerf-volant.png"
+      },
+      {
+       "t": "colecționat pietre",
+       "image": "images/objets/pierre-lettre.png"
+      },
+      {
+       "t": "iepuri de casă",
+       "image": "images/objets/lapin-netsuke.png"
+      }
+     ],
+     [
+      {
+       "t": "istoria artei pe artura",
+       "image": "artura"
+      },
+      {
+       "t": "teatru noh",
+       "image": "images/objets/masque-noh.png"
+      }
+     ],
+     [
+      {
+       "t": "sculptat netsuke",
+       "image": "images/objets/singe-netsuke.png"
+      }
+     ],
+     [
+      {
+       "t": "polimatie",
+       "image": "images/objets/portrait-leonard.png"
+      }
+     ]
+    ],
+    "question": "nu ești de acord?"
+   },
+   "cs": {
+    "etages": [
+     [
+      {
+       "t": "bubnování",
+       "image": "images/objets/tambour-militaire.png"
+      },
+      {
+       "t": "skicování",
+       "image": "images/objets/ours-leonard.png"
+      },
+      {
+       "t": "ochutnávání čaje",
+       "image": "images/objets/tasse.png"
+      },
+      {
+       "t": "foukací harmonika",
+       "image": "images/objets/harmonica.png"
+      }
+     ],
+     [
+      {
+       "t": "3d fotografie",
+       "image": "images/objets/stereoscope.png"
+      },
+      {
+       "t": "pouštění draků",
+       "image": "images/objets/cerf-volant.png"
+      },
+      {
+       "t": "sbírání kamenů",
+       "image": "images/objets/pierre-lettre.png"
+      },
+      {
+       "t": "králíci",
+       "image": "images/objets/lapin-netsuke.png"
+      }
+     ],
+     [
+      {
+       "t": "dějiny umění (artura)",
+       "image": "artura"
+      },
+      {
+       "t": "divadlo nó",
+       "image": "images/objets/masque-noh.png"
+      }
+     ],
+     [
+      {
+       "t": "řezba netsuke",
+       "image": "images/objets/singe-netsuke.png"
+      }
+     ],
+     [
+      {
+       "t": "polymatie",
+       "image": "images/objets/portrait-leonard.png"
+      }
+     ]
+    ],
+    "question": "nesouhlasíš?"
+   },
+   "sr": {
+    "etages": [
+     [
+      {
+       "t": "bubnjanje",
+       "image": "images/objets/tambour-militaire.png"
+      },
+      {
+       "t": "skiciranje",
+       "image": "images/objets/ours-leonard.png"
+      },
+      {
+       "t": "degustacija čaja",
+       "image": "images/objets/tasse.png"
+      },
+      {
+       "t": "usna harmonika",
+       "image": "images/objets/harmonica.png"
+      }
+     ],
+     [
+      {
+       "t": "3d fotografija",
+       "image": "images/objets/stereoscope.png"
+      },
+      {
+       "t": "puštanje zmaja",
+       "image": "images/objets/cerf-volant.png"
+      },
+      {
+       "t": "skupljanje kamenja",
+       "image": "images/objets/pierre-lettre.png"
+      },
+      {
+       "t": "zečevi",
+       "image": "images/objets/lapin-netsuke.png"
+      }
+     ],
+     [
+      {
+       "t": "umetnost (artura)",
+       "image": "artura"
+      },
+      {
+       "t": "noh pozorište",
+       "image": "images/objets/masque-noh.png"
+      }
+     ],
+     [
+      {
+       "t": "rezbarenje netsukea",
+       "image": "images/objets/singe-netsuke.png"
+      }
+     ],
+     [
+      {
+       "t": "polimatija",
+       "image": "images/objets/portrait-leonard.png"
+      }
+     ]
+    ],
+    "question": "ne slažeš se?"
+   },
+   "el": {
+    "etages": [
+     [
+      {
+       "t": "ντραμς",
+       "image": "images/objets/tambour-militaire.png"
+      },
+      {
+       "t": "σκίτσο",
+       "image": "images/objets/ours-leonard.png"
+      },
+      {
+       "t": "γευσιγνωσία τσαγιού",
+       "image": "images/objets/tasse.png"
+      },
+      {
+       "t": "φυσαρμόνικα",
+       "image": "images/objets/harmonica.png"
+      }
+     ],
+     [
+      {
+       "t": "3d φωτογραφία",
+       "image": "images/objets/stereoscope.png"
+      },
+      {
+       "t": "χαρταετός",
+       "image": "images/objets/cerf-volant.png"
+      },
+      {
+       "t": "συλλογή πετρών",
+       "image": "images/objets/pierre-lettre.png"
+      },
+      {
+       "t": "κουνέλια",
+       "image": "images/objets/lapin-netsuke.png"
+      }
+     ],
+     [
+      {
+       "t": "τέχνη στο artura",
+       "image": "artura"
+      },
+      {
+       "t": "θέατρο νο",
+       "image": "images/objets/masque-noh.png"
+      }
+     ],
+     [
+      {
+       "t": "γλυπτά netsuke",
+       "image": "images/objets/singe-netsuke.png"
+      }
+     ],
+     [
+      {
+       "t": "πολυμάθεια",
+       "image": "images/objets/portrait-leonard.png"
+      }
+     ]
+    ],
+    "question": "διαφωνείς;"
+   },
+   "it": {
+    "etages": [
+     [
+      {
+       "t": "suonare la batteria",
+       "image": "images/objets/tambour-militaire.png"
+      },
+      {
+       "t": "schizzi",
+       "image": "images/objets/ours-leonard.png"
+      },
+      {
+       "t": "degustare tè",
+       "image": "images/objets/tasse.png"
+      },
+      {
+       "t": "armonica",
+       "image": "images/objets/harmonica.png"
+      }
+     ],
+     [
+      {
+       "t": "foto 3d",
+       "image": "images/objets/stereoscope.png"
+      },
+      {
+       "t": "aquiloni",
+       "image": "images/objets/cerf-volant.png"
+      },
+      {
+       "t": "collezionare pietre",
+       "image": "images/objets/pierre-lettre.png"
+      },
+      {
+       "t": "conigli",
+       "image": "images/objets/lapin-netsuke.png"
+      }
+     ],
+     [
+      {
+       "t": "arte su artura",
+       "image": "artura"
+      },
+      {
+       "t": "teatro nō",
+       "image": "images/objets/masque-noh.png"
+      }
+     ],
+     [
+      {
+       "t": "intagliare netsuke",
+       "image": "images/objets/singe-netsuke.png"
+      }
+     ],
+     [
+      {
+       "t": "poliedricità",
+       "image": "images/objets/portrait-leonard.png"
+      }
+     ]
+    ],
+    "question": "non sei d'accordo?"
+   },
+   "de": {
+    "etages": [
+     [
+      {
+       "t": "Trommeln",
+       "image": "images/objets/tambour-militaire.png"
+      },
+      {
+       "t": "Skizzieren",
+       "image": "images/objets/ours-leonard.png"
+      },
+      {
+       "t": "Tee probieren",
+       "image": "images/objets/tasse.png"
+      },
+      {
+       "t": "Harmonika",
+       "image": "images/objets/harmonica.png"
+      }
+     ],
+     [
+      {
+       "t": "3D-Fotos",
+       "image": "images/objets/stereoscope.png"
+      },
+      {
+       "t": "Drachen steigen",
+       "image": "images/objets/cerf-volant.png"
+      },
+      {
+       "t": "Steine sammeln",
+       "image": "images/objets/pierre-lettre.png"
+      },
+      {
+       "t": "Kaninchen",
+       "image": "images/objets/lapin-netsuke.png"
+      }
+     ],
+     [
+      {
+       "t": "Kunst (artura)",
+       "image": "artura"
+      },
+      {
+       "t": "Nō-Theater",
+       "image": "images/objets/masque-noh.png"
+      }
+     ],
+     [
+      {
+       "t": "Netsuke schnitzen",
+       "image": "images/objets/singe-netsuke.png"
+      }
+     ],
+     [
+      {
+       "t": "Polymathie",
+       "image": "images/objets/portrait-leonard.png"
+      }
+     ]
+    ],
+    "question": "Einspruch?"
+   },
+   "lv": {
+    "etages": [
+     [
+      {
+       "t": "bungošana",
+       "image": "images/objets/tambour-militaire.png"
+      },
+      {
+       "t": "skicēšana",
+       "image": "images/objets/ours-leonard.png"
+      },
+      {
+       "t": "tējas degustācija",
+       "image": "images/objets/tasse.png"
+      },
+      {
+       "t": "mutes harmonikas",
+       "image": "images/objets/harmonica.png"
+      }
+     ],
+     [
+      {
+       "t": "3d foto",
+       "image": "images/objets/stereoscope.png"
+      },
+      {
+       "t": "pūķu laišana",
+       "image": "images/objets/cerf-volant.png"
+      },
+      {
+       "t": "akmeņu vākšana",
+       "image": "images/objets/pierre-lettre.png"
+      },
+      {
+       "t": "truši",
+       "image": "images/objets/lapin-netsuke.png"
+      }
+     ],
+     [
+      {
+       "t": "māksla (artura)",
+       "image": "artura"
+      },
+      {
+       "t": "nō teātris",
+       "image": "images/objets/masque-noh.png"
+      }
+     ],
+     [
+      {
+       "t": "netsuke grebšana",
+       "image": "images/objets/singe-netsuke.png"
+      }
+     ],
+     [
+      {
+       "t": "polimātija",
+       "image": "images/objets/portrait-leonard.png"
+      }
+     ]
+    ],
+    "question": "nepiekrīti?"
+   },
+   "pt-BR": {
+    "etages": [
+     [
+      {
+       "t": "tocar bateria",
+       "image": "images/objets/tambour-militaire.png"
+      },
+      {
+       "t": "esboços",
+       "image": "images/objets/ours-leonard.png"
+      },
+      {
+       "t": "degustar chá",
+       "image": "images/objets/tasse.png"
+      },
+      {
+       "t": "gaita de boca",
+       "image": "images/objets/harmonica.png"
+      }
+     ],
+     [
+      {
+       "t": "fotos 3d",
+       "image": "images/objets/stereoscope.png"
+      },
+      {
+       "t": "soltar pipa",
+       "image": "images/objets/cerf-volant.png"
+      },
+      {
+       "t": "colecionar pedras",
+       "image": "images/objets/pierre-lettre.png"
+      },
+      {
+       "t": "coelhos",
+       "image": "images/objets/lapin-netsuke.png"
+      }
+     ],
+     [
+      {
+       "t": "história da arte (artura)",
+       "image": "artura"
+      },
+      {
+       "t": "teatro nô",
+       "image": "images/objets/masque-noh.png"
+      }
+     ],
+     [
+      {
+       "t": "entalhar netsuke",
+       "image": "images/objets/singe-netsuke.png"
+      }
+     ],
+     [
+      {
+       "t": "polimatia",
+       "image": "images/objets/portrait-leonard.png"
+      }
+     ]
+    ],
+    "question": "discorda?"
+   },
+   "sk": {
+    "etages": [
+     [
+      {
+       "t": "bubnovanie",
+       "image": "images/objets/tambour-militaire.png"
+      },
+      {
+       "t": "skicovanie",
+       "image": "images/objets/ours-leonard.png"
+      },
+      {
+       "t": "ochutnávanie čaju",
+       "image": "images/objets/tasse.png"
+      },
+      {
+       "t": "ústna harmonika",
+       "image": "images/objets/harmonica.png"
+      }
+     ],
+     [
+      {
+       "t": "3d fotografie",
+       "image": "images/objets/stereoscope.png"
+      },
+      {
+       "t": "púšťanie šarkana",
+       "image": "images/objets/cerf-volant.png"
+      },
+      {
+       "t": "zbieranie kameňov",
+       "image": "images/objets/pierre-lettre.png"
+      },
+      {
+       "t": "králiky",
+       "image": "images/objets/lapin-netsuke.png"
+      }
+     ],
+     [
+      {
+       "t": "umenie (artura)",
+       "image": "artura"
+      },
+      {
+       "t": "divadlo nó",
+       "image": "images/objets/masque-noh.png"
+      }
+     ],
+     [
+      {
+       "t": "rezba netsuke",
+       "image": "images/objets/singe-netsuke.png"
+      }
+     ],
+     [
+      {
+       "t": "polyhistorstvo",
+       "image": "images/objets/portrait-leonard.png"
+      }
+     ]
+    ],
+    "question": "nesúhlasíš?"
+   },
+   "hr": {
+    "etages": [
+     [
+      {
+       "t": "bubnjanje",
+       "image": "images/objets/tambour-militaire.png"
+      },
+      {
+       "t": "skiciranje",
+       "image": "images/objets/ours-leonard.png"
+      },
+      {
+       "t": "kušanje čaja",
+       "image": "images/objets/tasse.png"
+      },
+      {
+       "t": "usna harmonika",
+       "image": "images/objets/harmonica.png"
+      }
+     ],
+     [
+      {
+       "t": "3d fotografija",
+       "image": "images/objets/stereoscope.png"
+      },
+      {
+       "t": "puštanje zmaja",
+       "image": "images/objets/cerf-volant.png"
+      },
+      {
+       "t": "skupljanje kamenja",
+       "image": "images/objets/pierre-lettre.png"
+      },
+      {
+       "t": "zečevi",
+       "image": "images/objets/lapin-netsuke.png"
+      }
+     ],
+     [
+      {
+       "t": "umjetnost (artura)",
+       "image": "artura"
+      },
+      {
+       "t": "noh kazalište",
+       "image": "images/objets/masque-noh.png"
+      }
+     ],
+     [
+      {
+       "t": "rezbarenje netsukea",
+       "image": "images/objets/singe-netsuke.png"
+      }
+     ],
+     [
+      {
+       "t": "polimatija",
+       "image": "images/objets/portrait-leonard.png"
+      }
+     ]
+    ],
+    "question": "ne slažeš se?"
+   }
+  }
+ ]
+}

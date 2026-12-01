@@ -1,0 +1,756 @@
+{
+ "id": "mi-043",
+ "source": {
+  "url": "https://www.tiktok.com/@bdnf.milly/photo/7684514161577053471",
+  "vues": 310800,
+  "publie_le": "2026-09-24",
+  "accroche": "How to / Study / for 10+ / Hours"
+ },
+ "fond": "chocolat",
+ "type_bleo": "full_test",
+ "musique": {
+  "titre": "825 hp",
+  "url": "https://www.tiktok.com/music/825-hp-6891746453606123521"
+ },
+ "notes": "Full test (jauge du 01/12 : 1 full test sur 3). Famille « How to [verbe] … » de @bdnf.milly, format de « How to Study for 10+ Hours » (310,8 k vues), fond chocolat (texte noir). Rien de médical ; ce sont des habitudes de tous les jours. Slide Sophia (3) : une leçon chaque soir comme un entraînement, logo seul ; cta A. Faits vérifiés : huit minutes de distraction ont amélioré une humeur déprimée, huit minutes de rumination non (Nolen-Hoeksema et Morrow, Cognition and Emotion 1993) ; repousser ses soucis à un « moment d'inquiétude » fixe de 30 minutes par jour a réduit le temps passé à s'inquiéter (Borkovec, Wilkinson, Folensbee et Lerman, Behaviour Research and Therapy 1983) ; repenser à un souvenir pénible en se voyant de l'extérieur, comme un observateur, réduit la réaction émotionnelle et la rumination par rapport à le revivre de l'intérieur (Kross, Ayduk et Mischel, Psychological Science 2005). 11 langues. Images : banque (cerveau-brume, irmf-axiale, neurones), sans texte.",
+ "titre": {
+  "en": "How to Stop Overthinking",
+  "fr": "Comment arrêter de trop réfléchir",
+  "es": "Cómo dejar de pensar demasiado",
+  "es-419": "Cómo dejar de pensar demasiado",
+  "it": "Come smettere di rimuginare",
+  "tr": "Fazla düşünmeyi nasıl bırakırsın",
+  "pt-BR": "Como parar de pensar demais",
+  "sl": "Kako nehati preveč razmišljati",
+  "hr": "Kako prestati previše razmišljati",
+  "de": "Wie du aufhörst, alles zu zerdenken",
+  "hu": "Hogyan hagyd abba a túlgondolást"
+ },
+ "legendes": {
+  "en": "give your mind something better to do #overthinking #mindset #brain #psychology #habits",
+  "fr": "donne à ton esprit mieux à faire #overthinking #étatdesprit #cerveau #psychologie #habitudes",
+  "es": "dale a tu mente algo mejor que hacer #sobrepensar #mentalidad #cerebro #psicología #hábitos",
+  "es-419": "dale a tu mente algo mejor que hacer #sobrepensar #mentalidad #cerebro #psicología #hábitos",
+  "it": "dai alla mente qualcosa di meglio da fare #overthinking #mentalità #cervello #psicologia #abitudini",
+  "tr": "zihnine daha iyi bir iş ver #fazladüşünmek #zihniyet #beyin #psikoloji #alışkanlıklar",
+  "pt-BR": "dê à sua mente algo melhor para fazer #overthinking #mentalidade #cerebro #psicologia #habitos",
+  "sl": "umu daj nekaj boljšega za početi #prevečrazmišljanja #miselnost #možgani #psihologija #navade",
+  "hr": "umu daj nešto bolje za raditi #previšerazmišljanja #mentalitet #mozak #psihologija #navike",
+  "de": "gib deinem kopf etwas besseres zu tun #overthinking #mindset #gehirn #psychologie #gewohnheiten",
+  "hu": "adj az elmédnek jobb dolgot #túlgondolás #gondolkodásmód #agy #pszichológia #szokások"
+ },
+ "slides": [
+  {
+   "type": "couverture",
+   "image": "images/cerveau-brume.jpg",
+   "en": {
+    "lignes": [
+     {
+      "t": "How to",
+      "taille": "petit"
+     },
+     {
+      "t": "Stop",
+      "taille": "grand"
+     },
+     {
+      "t": "Overthinking",
+      "taille": "grand"
+     }
+    ],
+    "image_apres": 2
+   },
+   "fr": {
+    "lignes": [
+     {
+      "t": "Comment",
+      "taille": "petit"
+     },
+     {
+      "t": "arrêter de",
+      "taille": "petit"
+     },
+     {
+      "t": "trop Réfléchir",
+      "taille": "grand"
+     }
+    ],
+    "image_apres": 2
+   },
+   "es": {
+    "lignes": [
+     {
+      "t": "Cómo",
+      "taille": "petit"
+     },
+     {
+      "t": "dejar de",
+      "taille": "petit"
+     },
+     {
+      "t": "Pensar",
+      "taille": "grand"
+     },
+     {
+      "t": "Demasiado",
+      "taille": "grand"
+     }
+    ],
+    "image_apres": 2
+   },
+   "es-419": {
+    "lignes": [
+     {
+      "t": "Cómo",
+      "taille": "petit"
+     },
+     {
+      "t": "dejar de",
+      "taille": "petit"
+     },
+     {
+      "t": "Pensar",
+      "taille": "grand"
+     },
+     {
+      "t": "Demasiado",
+      "taille": "grand"
+     }
+    ],
+    "image_apres": 2
+   },
+   "it": {
+    "lignes": [
+     {
+      "t": "Come",
+      "taille": "petit"
+     },
+     {
+      "t": "smettere di",
+      "taille": "petit"
+     },
+     {
+      "t": "Rimuginare",
+      "taille": "grand"
+     }
+    ],
+    "image_apres": 2
+   },
+   "tr": {
+    "lignes": [
+     {
+      "t": "Fazla",
+      "taille": "petit"
+     },
+     {
+      "t": "Düşünmeyi",
+      "taille": "grand"
+     },
+     {
+      "t": "nasıl",
+      "taille": "petit"
+     },
+     {
+      "t": "Bırakırsın",
+      "taille": "grand"
+     }
+    ],
+    "image_apres": 2
+   },
+   "pt-BR": {
+    "lignes": [
+     {
+      "t": "Como",
+      "taille": "petit"
+     },
+     {
+      "t": "parar de",
+      "taille": "petit"
+     },
+     {
+      "t": "Pensar",
+      "taille": "grand"
+     },
+     {
+      "t": "Demais",
+      "taille": "grand"
+     }
+    ],
+    "image_apres": 2
+   },
+   "sl": {
+    "lignes": [
+     {
+      "t": "Kako nehati",
+      "taille": "petit"
+     },
+     {
+      "t": "Preveč",
+      "taille": "grand"
+     },
+     {
+      "t": "Razmišljati",
+      "taille": "grand"
+     }
+    ],
+    "image_apres": 2
+   },
+   "hr": {
+    "lignes": [
+     {
+      "t": "Kako prestati",
+      "taille": "petit"
+     },
+     {
+      "t": "Previše",
+      "taille": "grand"
+     },
+     {
+      "t": "Razmišljati",
+      "taille": "grand"
+     }
+    ],
+    "image_apres": 2
+   },
+   "de": {
+    "lignes": [
+     {
+      "t": "Wie du aufhörst,",
+      "taille": "petit"
+     },
+     {
+      "t": "alles zu",
+      "taille": "petit"
+     },
+     {
+      "t": "Zerdenken",
+      "taille": "grand"
+     }
+    ],
+    "image_apres": 2
+   },
+   "hu": {
+    "lignes": [
+     {
+      "t": "Hogyan hagyd",
+      "taille": "petit"
+     },
+     {
+      "t": "abba a",
+      "taille": "petit"
+     },
+     {
+      "t": "Túlgondolást",
+      "taille": "grand"
+     }
+    ],
+    "image_apres": 2
+   }
+  },
+  {
+   "type": "contenu",
+   "en": {
+    "titre": "Schedule Your Worrying",
+    "blocs": [
+     {
+      "p": "Instead of worrying all day, give it an appointment. In one study, people who postponed their worries to a fixed 30-minute “worry period” each day ended up spending less time worrying overall."
+     },
+     {
+      "image": "images/irmf-axiale.jpg"
+     },
+     {
+      "p": "When a worry pops up, write it down and tell yourself: later. At worry time, go through the list. Many items no longer seem urgent."
+     }
+    ]
+   },
+   "fr": {
+    "titre": "Donne rendez-vous à tes soucis",
+    "blocs": [
+     {
+      "p": "Au lieu de t'inquiéter toute la journée, donne un rendez-vous à tes soucis. Dans une étude, les personnes qui repoussaient leurs inquiétudes à un « moment d'inquiétude » fixe de 30 minutes par jour finissaient par passer moins de temps à s'inquiéter."
+     },
+     {
+      "image": "images/irmf-axiale.jpg"
+     },
+     {
+      "p": "Quand un souci surgit, note-le et dis-toi : plus tard. Au moment prévu, reprends la liste. Beaucoup de points ne paraissent plus urgents."
+     }
+    ]
+   },
+   "es": {
+    "titre": "Dale una cita a tus preocupaciones",
+    "blocs": [
+     {
+      "p": "En vez de preocuparte todo el día, dale una hora fija. En un estudio, quienes aplazaban sus preocupaciones a un «rato para preocuparse» de 30 minutos al día acabaron pasando menos tiempo preocupados en total."
+     },
+     {
+      "image": "images/irmf-axiale.jpg"
+     },
+     {
+      "p": "Cuando aparezca una preocupación, apúntala y dite: luego. A la hora fijada, repasa la lista. Muchas cosas ya no parecen urgentes."
+     }
+    ]
+   },
+   "es-419": {
+    "titre": "Dale una cita a tus preocupaciones",
+    "blocs": [
+     {
+      "p": "En lugar de preocuparte todo el día, dale una hora fija. En un estudio, quienes posponían sus preocupaciones a un «rato para preocuparse» de 30 minutos al día terminaron pasando menos tiempo preocupados en total."
+     },
+     {
+      "image": "images/irmf-axiale.jpg"
+     },
+     {
+      "p": "Cuando aparezca una preocupación, anótala y dite: después. A la hora fijada, revisa la lista. Muchas cosas ya no se ven urgentes."
+     }
+    ]
+   },
+   "it": {
+    "titre": "Dai un appuntamento alle preoccupazioni",
+    "blocs": [
+     {
+      "p": "Invece di preoccuparti tutto il giorno, dai alle preoccupazioni un orario. In uno studio, chi rimandava le preoccupazioni a un «momento delle preoccupazioni» fisso di 30 minuti al giorno finiva per preoccuparsi meno in totale."
+     },
+     {
+      "image": "images/irmf-axiale.jpg"
+     },
+     {
+      "p": "Quando arriva un pensiero, scrivilo e dì a te stesso: dopo. All'orario fissato, riprendi la lista. Molte cose non sembrano più urgenti."
+     }
+    ]
+   },
+   "tr": {
+    "titre": "Endişelerine randevu ver",
+    "blocs": [
+     {
+      "p": "Bütün gün endişelenmek yerine endişelerine bir saat belirle. Bir çalışmada endişelerini her gün 30 dakikalık sabit bir “endişe zamanına” erteleyen kişiler, toplamda daha az zaman endişelenerek geçirdi."
+     },
+     {
+      "image": "images/irmf-axiale.jpg"
+     },
+     {
+      "p": "Bir endişe aklına geldiğinde onu yaz ve kendine “sonra” de. Endişe zamanı gelince listeye bak. Birçoğu artık acil görünmez."
+     }
+    ]
+   },
+   "pt-BR": {
+    "titre": "Marque hora para se preocupar",
+    "blocs": [
+     {
+      "p": "Em vez de se preocupar o dia todo, dê um horário às preocupações. Num estudo, quem adiava as preocupações para um «momento de preocupação» fixo de 30 minutos por dia acabou passando menos tempo preocupado no total."
+     },
+     {
+      "image": "images/irmf-axiale.jpg"
+     },
+     {
+      "p": "Quando uma preocupação aparecer, anote e diga a si mesmo: depois. Na hora marcada, revise a lista. Muita coisa já não parece urgente."
+     }
+    ]
+   },
+   "sl": {
+    "titre": "Skrbem določi termin",
+    "blocs": [
+     {
+      "p": "Namesto da skrbiš ves dan, skrbem določi uro. V eni raziskavi so ljudje, ki so skrbi preložili na stalen, 30-minutni »čas za skrbi« vsak dan, skupno porabili manj časa za skrbi."
+     },
+     {
+      "image": "images/irmf-axiale.jpg"
+     },
+     {
+      "p": "Ko se pojavi skrb, jo zapiši in si reci: pozneje. Ob določenem času preglej seznam. Marsikaj ni več videti nujno."
+     }
+    ]
+   },
+   "hr": {
+    "titre": "Brigama odredi termin",
+    "blocs": [
+     {
+      "p": "Umjesto da se brineš cijeli dan, brigama odredi vrijeme. U jednom istraživanju ljudi koji su brige odgađali na stalno, 30-minutno »vrijeme za brige« svaki dan ukupno su manje vremena proveli brinući se."
+     },
+     {
+      "image": "images/irmf-axiale.jpg"
+     },
+     {
+      "p": "Kad se pojavi briga, zapiši je i reci si: poslije. U zakazano vrijeme prođi popis. Mnogo toga više ne djeluje hitno."
+     }
+    ]
+   },
+   "de": {
+    "titre": "Gib deinen Sorgen einen Termin",
+    "blocs": [
+     {
+      "p": "Statt dir den ganzen Tag Sorgen zu machen, gib ihnen eine feste Zeit. In einer Studie verbrachten Menschen, die ihre Sorgen auf eine feste „Sorgenzeit“ von 30 Minuten pro Tag verschoben, insgesamt weniger Zeit mit Grübeln."
+     },
+     {
+      "image": "images/irmf-axiale.jpg"
+     },
+     {
+      "p": "Wenn eine Sorge auftaucht, schreib sie auf und sag dir: später. Zur Sorgenzeit gehst du die Liste durch. Vieles wirkt dann nicht mehr dringend."
+     }
+    ]
+   },
+   "hu": {
+    "titre": "Adj időpontot az aggodalmaidnak",
+    "blocs": [
+     {
+      "p": "Ahelyett, hogy egész nap aggódnál, adj az aggodalmaidnak időpontot. Egy vizsgálatban azok, akik az aggodalmaikat egy napi 30 perces, fix „aggódási időre” halasztották, összességében kevesebb időt töltöttek aggódással."
+     },
+     {
+      "image": "images/irmf-axiale.jpg"
+     },
+     {
+      "p": "Ha felbukkan egy aggodalom, írd le, és mondd magadnak: majd később. Az aggódási időben menj végig a listán. Sok minden már nem tűnik sürgősnek."
+     }
+    ]
+   }
+  },
+  {
+   "type": "contenu",
+   "sophia": true,
+   "en": {
+    "titre": "Give Your Mind Something To Chew On",
+    "blocs": [
+     {
+      "p": "Going over the same thoughts rarely solves them. In one experiment, eight minutes spent focusing on something else lifted a low mood, while eight minutes of brooding did not."
+     },
+     {
+      "p": "Evenings are when overthinking loves to start. Replace the late-night spiral with something absorbing, like a training session: one short lesson before bed."
+     },
+     {
+      "image": "sophia"
+     },
+     {
+      "p": "I use Sophia for this: one short lesson before bed, every night, like a training session for the mind."
+     }
+    ]
+   },
+   "fr": {
+    "titre": "Donne à ton esprit de quoi mâcher",
+    "blocs": [
+     {
+      "p": "Ressasser les mêmes pensées les résout rarement. Dans une expérience, huit minutes passées à se concentrer sur autre chose ont remonté une humeur basse, alors que huit minutes à ruminer non."
+     },
+     {
+      "p": "Le soir, c'est là que la machine s'emballe. Remplace la spirale de fin de soirée par quelque chose d'absorbant, comme une séance d'entraînement : une courte leçon avant de dormir."
+     },
+     {
+      "image": "sophia"
+     },
+     {
+      "p": "J'utilise Sophia pour ça : une courte leçon avant de dormir, chaque soir, comme une séance d'entraînement pour l'esprit."
+     }
+    ]
+   },
+   "es": {
+    "titre": "Dale a tu mente algo que masticar",
+    "blocs": [
+     {
+      "p": "Darle vueltas a lo mismo rara vez lo resuelve. En un experimento, ocho minutos concentrados en otra cosa mejoraron un ánimo bajo, mientras que ocho minutos rumiando no."
+     },
+     {
+      "p": "Por la noche es cuando más se dispara la cabeza. Cambia la espiral nocturna por algo absorbente, como una sesión de entrenamiento: una lección corta antes de dormir."
+     },
+     {
+      "image": "sophia"
+     },
+     {
+      "p": "Uso Sophia para esto: una lección corta antes de dormir, cada noche, como una sesión de entrenamiento para la mente."
+     }
+    ]
+   },
+   "es-419": {
+    "titre": "Dale a tu mente algo que masticar",
+    "blocs": [
+     {
+      "p": "Darle vueltas a lo mismo casi nunca lo resuelve. En un experimento, ocho minutos concentrados en otra cosa mejoraron un ánimo bajo, mientras que ocho minutos rumiando no."
+     },
+     {
+      "p": "En la noche es cuando más se acelera la cabeza. Cambia la espiral nocturna por algo que te atrape, como una sesión de entrenamiento: una lección corta antes de dormir."
+     },
+     {
+      "image": "sophia"
+     },
+     {
+      "p": "Yo uso Sophia para esto: una lección corta antes de dormir, todas las noches, como una sesión de entrenamiento para la mente."
+     }
+    ]
+   },
+   "it": {
+    "titre": "Dai alla mente qualcosa da masticare",
+    "blocs": [
+     {
+      "p": "Ripensare sempre alle stesse cose raramente le risolve. In un esperimento, otto minuti passati a concentrarsi su altro hanno sollevato un umore basso, mentre otto minuti di rimuginio no."
+     },
+     {
+      "p": "La sera è il momento preferito dal rimuginio. Sostituisci la spirale notturna con qualcosa che ti assorba, come un allenamento: una breve lezione prima di dormire."
+     },
+     {
+      "image": "sophia"
+     },
+     {
+      "p": "Io uso Sophia per questo: una breve lezione prima di dormire, ogni sera, come un allenamento per la mente."
+     }
+    ]
+   },
+   "tr": {
+    "titre": "Zihnine çiğneyecek bir şey ver",
+    "blocs": [
+     {
+      "p": "Aynı düşünceleri evirip çevirmek onları nadiren çözer. Bir deneyde başka bir şeye odaklanarak geçen sekiz dakika düşük bir ruh halini yükseltti; kafa yorarak geçen sekiz dakika ise yükseltmedi."
+     },
+     {
+      "p": "Akşamlar, fazla düşünmenin en sevdiği zamandır. Gece sarmalını bir antrenman gibi seni içine çeken bir şeyle değiştir: yatmadan önce kısa bir ders."
+     },
+     {
+      "image": "sophia"
+     },
+     {
+      "p": "Bunun için Sophia kullanıyorum: her gece yatmadan önce kısa bir ders, zihin için bir antrenman gibi."
+     }
+    ]
+   },
+   "pt-BR": {
+    "titre": "Dê à mente algo para mastigar",
+    "blocs": [
+     {
+      "p": "Remoer os mesmos pensamentos raramente os resolve. Num experimento, oito minutos focando em outra coisa melhoraram um humor baixo, enquanto oito minutos remoendo não."
+     },
+     {
+      "p": "A noite é quando a cabeça mais dispara. Troque a espiral da madrugada por algo que prenda sua atenção, como um treino: uma lição curta antes de dormir."
+     },
+     {
+      "image": "sophia"
+     },
+     {
+      "p": "Eu uso a Sophia para isso: uma lição curta antes de dormir, toda noite, como um treino para a mente."
+     }
+    ]
+   },
+   "sl": {
+    "titre": "Umu daj nekaj za žvečiti",
+    "blocs": [
+     {
+      "p": "Premlevanje istih misli jih le redko reši. V enem poskusu je osem minut osredotočanja na nekaj drugega izboljšalo slabo razpoloženje, osem minut premlevanja pa ne."
+     },
+     {
+      "p": "Večer je čas, ko se misli najraje zavrtijo. Nočno spiralo zamenjaj z nečim, kar te posrka, kot trening: kratka lekcija pred spanjem."
+     },
+     {
+      "image": "sophia"
+     },
+     {
+      "p": "Za to uporabljam Sophio: kratka lekcija pred spanjem, vsak večer, kot trening za um."
+     }
+    ]
+   },
+   "hr": {
+    "titre": "Daj umu nešto za žvakati",
+    "blocs": [
+     {
+      "p": "Vrtjeti iste misli rijetko ih rješava. U jednom pokusu osam minuta usredotočenosti na nešto drugo podiglo je loše raspoloženje, dok osam minuta premetanja misli nije."
+     },
+     {
+      "p": "Večer je kad se misli najviše zavrte. Zamijeni noćnu spiralu nečim što te zaokupi, kao trening: kratka lekcija prije spavanja."
+     },
+     {
+      "image": "sophia"
+     },
+     {
+      "p": "Za to koristim Sophiju: kratka lekcija prije spavanja, svake večeri, kao trening za um."
+     }
+    ]
+   },
+   "de": {
+    "titre": "Gib deinem Kopf etwas zu kauen",
+    "blocs": [
+     {
+      "p": "Dieselben Gedanken immer wieder zu wälzen, löst sie selten. In einem Experiment hoben acht Minuten Konzentration auf etwas anderes eine gedrückte Stimmung, acht Minuten Grübeln dagegen nicht."
+     },
+     {
+      "p": "Abends dreht das Kopfkino am liebsten auf. Ersetz die nächtliche Spirale durch etwas, das dich fesselt, wie eine Trainingseinheit: eine kurze Lektion vor dem Schlafen."
+     },
+     {
+      "image": "sophia"
+     },
+     {
+      "p": "Ich nutze Sophia dafür: eine kurze Lektion vor dem Schlafen, jeden Abend, wie ein Training für den Kopf."
+     }
+    ]
+   },
+   "hu": {
+    "titre": "Adj az elmédnek valami lekötőt",
+    "blocs": [
+     {
+      "p": "Ugyanazokon a gondolatokon rágódni ritkán oldja meg őket. Egy kísérletben nyolc perc, amelyet valami másra összpontosítva töltöttek, javított a rossz hangulaton, nyolc perc rágódás viszont nem."
+     },
+     {
+      "p": "Este indul be leginkább a túlgondolás. Cseréld le az éjszakai spirált valami lekötőre, mint egy edzés: egy rövid lecke lefekvés előtt."
+     },
+     {
+      "image": "sophia"
+     },
+     {
+      "p": "Én erre a Sophiát használom: egy rövid lecke lefekvés előtt, minden este, mint egy edzés az elmének."
+     }
+    ]
+   }
+  },
+  {
+   "type": "contenu",
+   "en": {
+    "titre": "Step Back And Watch",
+    "blocs": [
+     {
+      "p": "How you replay a memory matters. People who thought about a painful moment as if watching themselves from the outside, like a fly on the wall, reacted less strongly and dwelled on it less than those who relived it through their own eyes."
+     },
+     {
+      "image": "images/neurones.jpg"
+     },
+     {
+      "p": "Next time you are stuck in your head, picture the scene from a distance and describe it as an observer would. It turns a loop into something you can look at."
+     }
+    ]
+   },
+   "fr": {
+    "titre": "Prends du recul et observe",
+    "blocs": [
+     {
+      "p": "La façon de repenser à un souvenir compte. Les personnes qui repensaient à un moment pénible comme si elles se voyaient de l'extérieur, en simple observateur, réagissaient moins fort et ressassaient moins que celles qui le revivaient à travers leurs propres yeux."
+     },
+     {
+      "image": "images/neurones.jpg"
+     },
+     {
+      "p": "La prochaine fois que tu tournes en boucle, imagine la scène de loin et décris-la comme le ferait un observateur. La boucle devient quelque chose que tu peux regarder."
+     }
+    ]
+   },
+   "es": {
+    "titre": "Da un paso atrás y observa",
+    "blocs": [
+     {
+      "p": "Cómo revives un recuerdo importa. Quienes pensaban en un momento doloroso como si se vieran desde fuera, como un observador, reaccionaban con menos intensidad y le daban menos vueltas que quienes lo revivían con sus propios ojos."
+     },
+     {
+      "image": "images/neurones.jpg"
+     },
+     {
+      "p": "La próxima vez que estés atrapado en tu cabeza, imagina la escena desde lejos y descríbela como lo haría un observador. El bucle se convierte en algo que puedes mirar."
+     }
+    ]
+   },
+   "es-419": {
+    "titre": "Da un paso atrás y observa",
+    "blocs": [
+     {
+      "p": "Cómo revives un recuerdo importa. Quienes pensaban en un momento doloroso como si se vieran desde afuera, como un observador, reaccionaban con menos intensidad y le daban menos vueltas que quienes lo revivían con sus propios ojos."
+     },
+     {
+      "image": "images/neurones.jpg"
+     },
+     {
+      "p": "La próxima vez que estés atrapado en tu cabeza, imagina la escena desde lejos y descríbela como lo haría un observador. El ciclo se vuelve algo que puedes mirar."
+     }
+    ]
+   },
+   "it": {
+    "titre": "Fai un passo indietro e osserva",
+    "blocs": [
+     {
+      "p": "Come rivivi un ricordo conta. Chi ripensava a un momento doloroso come se si guardasse da fuori, da osservatore, reagiva meno intensamente e ci rimuginava meno di chi lo riviveva con i propri occhi."
+     },
+     {
+      "image": "images/neurones.jpg"
+     },
+     {
+      "p": "La prossima volta che ti blocchi nella tua testa, immagina la scena da lontano e descrivila come farebbe un osservatore. Il circolo diventa qualcosa che puoi guardare."
+     }
+    ]
+   },
+   "tr": {
+    "titre": "Bir adım geri çekil ve izle",
+    "blocs": [
+     {
+      "p": "Bir anıyı nasıl yeniden yaşadığın önemlidir. Acı veren bir anı, kendilerini dışarıdan izleyen bir gözlemci gibi düşünen kişiler, onu kendi gözlerinden yeniden yaşayanlara göre daha az güçlü tepki verdi ve üzerinde daha az durdu."
+     },
+     {
+      "image": "images/neurones.jpg"
+     },
+     {
+      "p": "Bir dahaki sefere kafanın içinde sıkıştığında, sahneyi uzaktan hayal et ve bir gözlemcinin anlatacağı gibi anlat. Döngü, bakabileceğin bir şeye dönüşür."
+     }
+    ]
+   },
+   "pt-BR": {
+    "titre": "Dê um passo atrás e observe",
+    "blocs": [
+     {
+      "p": "O jeito de reviver uma lembrança importa. Quem pensava num momento doloroso como se visse a si mesmo de fora, como um observador, reagia com menos intensidade e remoía menos do que quem o revivia pelos próprios olhos."
+     },
+     {
+      "image": "images/neurones.jpg"
+     },
+     {
+      "p": "Da próxima vez que ficar preso na sua cabeça, imagine a cena de longe e descreva como um observador faria. O ciclo vira algo que você pode olhar."
+     }
+    ]
+   },
+   "sl": {
+    "titre": "Stopi korak nazaj in opazuj",
+    "blocs": [
+     {
+      "p": "Pomembno je, kako podoživiš spomin. Ljudje, ki so o bolečem trenutku razmišljali, kot da se gledajo od zunaj, kot opazovalec, so se odzvali manj močno in manj premlevali kot tisti, ki so ga podoživeli s svojimi očmi."
+     },
+     {
+      "image": "images/neurones.jpg"
+     },
+     {
+      "p": "Ko se naslednjič zatakneš v svoji glavi, si prizor predstavljaj od daleč in ga opiši, kot bi ga opazovalec. Zanka postane nekaj, kar lahko pogledaš."
+     }
+    ]
+   },
+   "hr": {
+    "titre": "Odmakni se i promatraj",
+    "blocs": [
+     {
+      "p": "Važno je kako proživljavaš sjećanje. Ljudi koji su o bolnom trenutku razmišljali kao da se gledaju izvana, poput promatrača, reagirali su slabije i manje su se vrtjeli oko toga od onih koji su ga ponovno proživjeli vlastitim očima."
+     },
+     {
+      "image": "images/neurones.jpg"
+     },
+     {
+      "p": "Sljedeći put kad zapneš u svojoj glavi, zamisli prizor izdaleka i opiši ga kako bi to učinio promatrač. Petlja postaje nešto što možeš pogledati."
+     }
+    ]
+   },
+   "de": {
+    "titre": "Tritt zurück und schau zu",
+    "blocs": [
+     {
+      "p": "Wie du eine Erinnerung durchlebst, zählt. Menschen, die an einen schmerzhaften Moment dachten, als sähen sie sich von außen wie ein Beobachter, reagierten schwächer und grübelten weniger als jene, die ihn mit eigenen Augen erneut durchlebten."
+     },
+     {
+      "image": "images/neurones.jpg"
+     },
+     {
+      "p": "Wenn du das nächste Mal im Kopf festhängst, stell dir die Szene aus der Ferne vor und beschreib sie, wie ein Beobachter es täte. Aus der Schleife wird etwas, das du ansehen kannst."
+     }
+    ]
+   },
+   "hu": {
+    "titre": "Lépj hátrébb, és figyeld",
+    "blocs": [
+     {
+      "p": "Számít, hogyan éled újra egy emléked. Akik egy fájdalmas pillanatra úgy gondoltak vissza, mintha kívülről, megfigyelőként látnák magukat, kevésbé erősen reagáltak és kevesebbet rágódtak, mint akik a saját szemükön keresztül élték újra."
+     },
+     {
+      "image": "images/neurones.jpg"
+     },
+     {
+      "p": "Ha legközelebb beragadsz a fejedbe, képzeld el a jelenetet messziről, és írd le úgy, ahogy egy megfigyelő tenné. A hurokból valami lesz, amire rá tudsz nézni."
+     }
+    ]
+   }
+  }
+ ]
+}

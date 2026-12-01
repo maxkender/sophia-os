@@ -28,6 +28,8 @@ export const badgeVariants = cva(
         error:
           "bg-destructive/8 text-destructive-foreground dark:bg-destructive/16",
         info: "bg-info/8 text-info-foreground dark:bg-info/16",
+        /** Un statut sans couleur (exclu, en pause, inconnu). */
+        neutral: "bg-muted text-muted-foreground",
         outline:
           "border-input bg-background text-foreground dark:bg-input/32 [button&,a&]:hover:bg-accent/50 dark:[button&,a&]:hover:bg-input/48",
         secondary:

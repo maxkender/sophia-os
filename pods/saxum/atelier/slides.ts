@@ -1,0 +1,409 @@
+// Le rendu des remakes de @project.saxum (Calyra).
+//
+// Demande d'Adrien du 01/12 : « un label 100 % podz sur Calyra sur ce compte,
+// en y ajoutant une page "eat healthy and track carbs" avec mention de Calyra
+// (sans le logo) ». Sans IA : on part de SES slides (`npm run source`,
+// ramenées à 1080 × 1440, sa grille coupée pile au milieu : 540 / 720).
+// Chaque slide est une grille de quatre photos : DEUX photos, chacune posée
+// deux fois en diagonale (en haut à gauche = en bas à droite, en haut à
+// droite = en bas à gauche), et sa légende au centre, en blanc cerclé de noir
+// (le texte de TikTok, TikTok Sans Medium). Seuls ses TEXTES sont réécrits
+// dans la langue du compte :
+// - `legende` : sa légende (« Debloat with lemon balm »), sur la ligne qui
+//   sépare les photos du haut et celles du bas ;
+// - `petit` : sa petite ligne entre parenthèses, sous la légende
+//   (« (best tips of all time) ») ; sur la page Calyra, la phrase qui cite
+//   l'appli ;
+// - `copie` : efface un texte en recopiant la même photo, propre, de l'autre
+//   case de la diagonale (`de` : le coin haut-gauche de la source ;
+//   `echelle` si sa copie est recadrée ; `depuis: "rendu"` pour recopier la
+//   case déjà retouchée, floutée comprise) ;
+// - `flou` : une marque lisible (un flou doux, en ellipse) ;
+// - `efface` : un petit texte blanc retouché à partir de ses voisins (un
+//   filigrane) ;
+// - `image` : une photo remplacée par une photo de la banque de l'OS.
+// Sur sa couverture (quatre photos différentes, pas de copie) : `ancien` sur
+// la zone de texte décrit son texte (`npm run zones` le mesure) ; ses lettres
+// et leur contour noir sont refaits à partir de leurs voisins, puis le nôtre
+// est posé par-dessus.
+// La PAGE CALYRA (`page: "calyra"`) n'existe pas chez lui : c'est une autre de
+// SES grilles (ses photos de repas, son post « 24H debloating guide »), sa
+// légende réécrite en « Eat healthy and track your carbs » et une petite ligne
+// qui cite l'appli Calyra ; SANS logo ni capture (demande d'Adrien), au milieu
+// du post (ni la couverture ni la dernière, pods/CALYRA.md).
+// Coordonnées en 1080 × 1440, la sortie aussi.
+
+import { type Canvas, createCanvas, loadImage, type Image } from "@napi-rs/canvas";
+import { existsSync, readFileSync } from "node:fs";
+import { join } from "node:path";
+import { retirerMetadonnees } from "./metadonnees.ts";
+import { POLICE } from "./polices.ts";
+
+export const RACINE = join(import.meta.dirname, "..");
+export const L = 1080;
+export const H = 1440;
+
+type Style = { police: string; taille: number; espace: number; pas: number; min: number; lignes: number; contour: number };
+/** Ses réglages, mesurés sur ses slides (01/12, `npm run zones`) : le texte de TikTok, blanc cerclé de noir. */
+export const STYLE: Record<"legende" | "petit", Style> = {
+  legende: { police: POLICE.moyen, taille: 55, espace: -0.0125, pas: 1.15, min: 0.6, lignes: 3, contour: 0.1 },
+  petit: { police: POLICE.moyen, taille: 45, espace: -0.03, pas: 1.12, min: 0.65, lignes: 4, contour: 0.1 },
+};
+
+/** Son texte d'origine, pour l'effacer là où aucune copie propre n'existe (sa couverture). */
+export type Ancien = { texte: string; taille: number; x: number; base: number; espace?: number };
+export type Zone = {
+  id: string;
+  type: "legende" | "petit" | "copie" | "flou" | "efface" | "image";
+  /** x, y, largeur, hauteur, dans sa slide (1080 × 1440). */
+  box: [number, number, number, number];
+  /** Taille de départ ; sinon celle du type. */
+  taille?: number;
+  /** `legende` / `petit` : son texte d'origine à effacer d'abord (sans copie propre). */
+  ancien?: Ancien;
+  /** `copie` : le coin haut-gauche de la source (dans la slide). */
+  de?: [number, number];
+  /** `copie` : l'échelle de la source (0,9 : sa copie est 10 % plus petite). */
+  echelle?: number;
+  /** `copie` : "source" (sa slide d'origine, par défaut) ou "rendu" (la slide en cours, retouches comprises). */
+  depuis?: "source" | "rendu";
+  /** `image` : la photo qui remplace la sienne (images/banque/…, id dans `images` du post). */
+  src?: string;
+  /** `efface` : quels pixels refaire ("clair" par défaut, "lettres", "sombres", "tout" : voir `retoucher`). */
+  masque?: "clair" | "lettres" | "sombres" | "tout";
+  /** `flou` : la largeur du bord fondu (12 px par défaut) et le rayon du flou (le cinquième du petit côté). */
+  fondu?: number;
+  rayon?: number;
+};
+/** Une de SES slides (`image`) ; `page: "calyra"` sur la page ajoutée (une autre de ses grilles). */
+export type Slide = { image: string; page?: "calyra"; zones: Zone[]; [langue: string]: unknown };
+export type Source = { source: string; url?: string; slide?: number; banque?: string };
+export type Post = {
+  id: string;
+  format: "remake";
+  source: { url: string; vues: number; publie_le?: string; accroche: string };
+  titre: Record<string, string>;
+  legendes: Record<string, string>;
+  musique: { titre: string; url: string };
+  notes?: string;
+  /** D'où vient chaque image : ses slides (son post, sa slide), la banque de l'OS (id). */
+  images?: Record<string, Source>;
+  slides: Slide[];
+  type_bleo?: "full_test" | "declinaison";
+  parent_contenu_id?: string;
+};
+
+export function lirePost(id: string): Post {
+  return JSON.parse(readFileSync(join(RACINE, "posts", `${id}.json`), "utf8")) as Post;
+}
+const AVEC_TEXTE = new Set(["legende", "petit"]);
+type Textes = Record<string, string>;
+export const textes = (s: Slide, langue: string) => s[langue] as Textes | undefined;
+/** Une langue est complète quand le titre, la légende et chaque zone de texte ont le leur. */
+export function languesCompletes(post: Post): string[] {
+  return Object.keys(post.titre).filter(
+    (l) =>
+      post.legendes[l] &&
+      post.slides.every((s) => {
+        const besoin = s.zones.filter((z) => AVEC_TEXTE.has(z.type));
+        if (!besoin.length) return true;
+        const t = textes(s, l);
+        return !!t && besoin.every((z) => typeof t[z.id] === "string" && t[z.id].trim() !== "");
+      }),
+  );
+}
+/** La page de l'appli, que l'OS marque `position_app: "calyra"`. */
+export const estSlideApp = (s: Slide) => s.page === "calyra";
+export function textesSlide(s: Slide, langue: string): string {
+  const t = textes(s, langue);
+  if (!t) return "";
+  return s.zones
+    .filter((z) => AVEC_TEXTE.has(z.type))
+    .map((z) => t[z.id] ?? "")
+    .join(" — ")
+    .replace(/\n/g, " ");
+}
+
+// ---------------------------------------------------------------------------
+
+type Ctx = ReturnType<ReturnType<typeof createCanvas>["getContext"]>;
+
+const cache = new Map<string, Image>();
+async function image(chemin: string): Promise<Image> {
+  const f = join(RACINE, chemin);
+  if (!existsSync(f)) throw new Error(`image introuvable : ${chemin}`);
+  if (!cache.has(f)) cache.set(f, await loadImage(f));
+  return cache.get(f)!;
+}
+export function police(ctx: Ctx, nom: string, taille: number, espace = 0) {
+  ctx.font = `${taille}px "${nom}"`;
+  ctx.letterSpacing = `${espace * taille}px`;
+}
+
+// --- Effacer un texte, sans IA ------------------------------------------------
+
+/** Pelure d'oignon : chaque pixel du masque prend la moyenne de ses voisins connus, puis un léger lissage. */
+function remplir(ctx: Ctx, X: number, Y: number, W: number, Hh: number, masque: Uint8Array) {
+  const img = ctx.getImageData(X, Y, W, Hh);
+  const d = img.data;
+  const rempli = masque.slice();
+  let reste = masque.reduce((a, v) => a + v, 0);
+  for (let tour = 0; reste > 0 && tour < 600; tour++) {
+    const maj: [number, number, number, number][] = [];
+    for (let j = 0; j < Hh; j++)
+      for (let i = 0; i < W; i++) {
+        if (!masque[j * W + i]) continue;
+        let r = 0, g = 0, b = 0, n = 0;
+        for (let dj = -2; dj <= 2; dj++)
+          for (let di = -2; di <= 2; di++) {
+            const ii = i + di, jj = j + dj;
+            if (ii < 0 || jj < 0 || ii >= W || jj >= Hh || masque[jj * W + ii]) continue;
+            const k = (jj * W + ii) * 4;
+            const p = 1 / (1 + Math.abs(di) + Math.abs(dj));
+            r += d[k] * p; g += d[k + 1] * p; b += d[k + 2] * p; n += p;
+          }
+        if (n > 0) maj.push([j * W + i, r / n, g / n, b / n]);
+      }
+    for (const [q, r, g, b] of maj) {
+      d[q * 4] = r; d[q * 4 + 1] = g; d[q * 4 + 2] = b;
+      masque[q] = 0;
+    }
+    reste -= maj.length;
+    if (!maj.length) break;
+  }
+  for (let pass = 0; pass < 2; pass++) {
+    const src = new Uint8ClampedArray(d);
+    for (let j = 1; j < Hh - 1; j++)
+      for (let i = 1; i < W - 1; i++) {
+        if (!rempli[j * W + i]) continue;
+        for (let c = 0; c < 3; c++) {
+          let s = 0;
+          for (let dj = -1; dj <= 1; dj++) for (let di = -1; di <= 1; di++) s += src[((j + dj) * W + i + di) * 4 + c];
+          d[(j * W + i) * 4 + c] = s / 9;
+        }
+      }
+  }
+  ctx.putImageData(img, X, Y);
+}
+/** Son texte d'origine (`ancien`), redessiné en masque (ses lettres, leur contour noir et 2 px de plus), refait de ses voisins. */
+export function masqueAncien(a: Ancien, contour: number, marge = 2): { X: number; Y: number; W: number; H: number; masque: Uint8Array } {
+  const c = createCanvas(L, H);
+  const g = c.getContext("2d");
+  police(g, POLICE.moyen, a.taille, a.espace ?? STYLE.legende.espace);
+  const w = g.measureText(a.texte).width;
+  g.lineJoin = "round";
+  g.lineWidth = 2 * (contour * a.taille + marge);
+  g.strokeStyle = "#000";
+  g.fillStyle = "#000";
+  g.strokeText(a.texte, a.x - w / 2, a.base);
+  g.fillText(a.texte, a.x - w / 2, a.base);
+  const X = Math.max(0, Math.floor(a.x - w / 2 - 20)), Y = Math.max(0, Math.floor(a.base - a.taille * 1.15));
+  const W = Math.min(L, Math.ceil(a.x + w / 2 + 20)) - X, Hh = Math.min(H, Math.ceil(a.base + a.taille * 0.45)) - Y;
+  const d = g.getImageData(X, Y, W, Hh).data;
+  const masque = new Uint8Array(W * Hh);
+  for (let i = 0; i < W * Hh; i++) if (d[i * 4 + 3] > 10) masque[i] = 1;
+  return { X, Y, W, H: Hh, masque };
+}
+function effacerAncien(ctx: Ctx, a: Ancien, contour: number) {
+  const m = masqueAncien(a, contour);
+  remplir(ctx, m.X, m.Y, m.W, m.H, m.masque);
+}
+/** Un texte retouché à partir de ses voisins, selon `masque` :
+ * - "clair" (défaut) : ses pixels plus clairs que le fond de la zone, élargis de 2 px ;
+ * - "lettres" : seulement les taches claires qui ne touchent pas le bord de la zone (les lettres d'une
+ *   marque, sans le blanc d'un couvercle qui déborde dans la zone), élargies de 5 px ;
+ * - "sombres" : pareil pour des lettres sombres sur une étiquette claire (un logo, son cadre compris) ;
+ * - "tout" : toute la zone, refaite de son bord (un filigrane presque invisible sur un mur uni). */
+function retoucher(ctx: Ctx, [x, y, l, h]: Zone["box"], mode: "clair" | "lettres" | "sombres" | "tout" = "clair") {
+  const d = ctx.getImageData(x, y, l, h).data;
+  const lum = (k: number) => 0.299 * d[k] + 0.587 * d[k + 1] + 0.114 * d[k + 2];
+  const ls: number[] = [];
+  for (let i = 0; i < l * h; i++) ls.push(lum(i * 4));
+  ls.sort((a, b) => a - b);
+  const med = ls[Math.floor(ls.length / 2)];
+  let masque = new Uint8Array(l * h);
+  if (mode === "tout") masque.fill(1);
+  else if (mode === "sombres") for (let i = 0; i < l * h; i++) masque[i] = lum(i * 4) < med - 20 ? 1 : 0;
+  else for (let i = 0; i < l * h; i++) if (lum(i * 4) > med + (mode === "lettres" ? 30 : 10)) masque[i] = 1;
+  if (mode === "lettres" || mode === "sombres") {
+    // Les taches claires qui touchent le bord de la zone restent (un fond clair qui déborde).
+    const garde = new Uint8Array(l * h);
+    const pile: number[] = [];
+    const pousse = (q: number) => { if (masque[q] && !garde[q]) { garde[q] = 1; pile.push(q); } };
+    for (let i = 0; i < l; i++) { pousse(i); pousse((h - 1) * l + i); }
+    for (let j = 0; j < h; j++) { pousse(j * l); pousse(j * l + l - 1); }
+    while (pile.length) {
+      const q = pile.pop()!;
+      const i = q % l, j = (q - i) / l;
+      if (i > 0) pousse(q - 1);
+      if (i < l - 1) pousse(q + 1);
+      if (j > 0) pousse(q - l);
+      if (j < h - 1) pousse(q + l);
+    }
+    masque = masque.map((v, i) => (v && !garde[i] ? 1 : 0));
+  }
+  const elargir = (m: Uint8Array, fois: number) => {
+    for (let pass = 0; pass < fois; pass++) {
+      const avant = m.slice();
+      for (let j = 1; j < h - 1; j++)
+        for (let i = 1; i < l - 1; i++)
+          if (!avant[j * l + i] && (avant[j * l + i - 1] || avant[j * l + i + 1] || avant[(j - 1) * l + i] || avant[(j + 1) * l + i])) m[j * l + i] = 1;
+    }
+  };
+  // Élargi : 2 px pour un texte clair ; 5 px pour des lettres imprimées (leur liseré flou).
+  if (mode !== "tout") elargir(masque, mode === "clair" ? 2 : 5);
+  // Le bord de la zone reste connu : la retouche part de là.
+  for (let i = 0; i < l; i++) masque[i] = masque[(h - 1) * l + i] = 0;
+  for (let j = 0; j < h; j++) masque[j * l] = masque[j * l + l - 1] = 0;
+  remplir(ctx, x, y, l, h, masque);
+}
+/** Recopie la même photo, propre, d'une autre case de sa grille (au pixel près ; `echelle` si sa copie est recadrée). */
+function copier(ctx: Ctx, source: Image | Canvas, [x, y, l, h]: Zone["box"], [sx, sy]: [number, number], echelle = 1) {
+  ctx.drawImage(source, sx, sy, l * echelle, h * echelle, x, y, l, h);
+}
+
+/** Une zone floutée : une marque lisible. Un flou gaussien (trois flous en boîte de rayon `rayon`, par
+ * défaut le cinquième du petit côté de la zone : ses lettres ne se lisent plus), posé plein dans la zone et
+ * fondu sur ses `fondu` px de bord (pas de rectangle net). */
+function flouter(ctx: Ctx, [x, y, l, h]: Zone["box"], fondu = 12, rayon = Math.max(6, Math.round(Math.min(l, h) / 5))) {
+  const m = 3 * rayon;
+  const X = Math.max(0, x - m), Y = Math.max(0, y - m);
+  const W = Math.min(L, x + l + m) - X, Hh = Math.min(H, y + h + m) - Y;
+  const img = ctx.getImageData(X, Y, W, Hh);
+  const d = img.data;
+  const flou = new Float32Array(W * Hh * 3);
+  for (let i = 0; i < W * Hh; i++) for (let c = 0; c < 3; c++) flou[i * 3 + c] = d[i * 4 + c];
+  const tmp = new Float32Array(flou.length);
+  const boite = (src: Float32Array, dst: Float32Array, horizontal: boolean) => {
+    const n = horizontal ? W : Hh, lignes = horizontal ? Hh : W;
+    for (let a = 0; a < lignes; a++)
+      for (let c = 0; c < 3; c++) {
+        const at = (k: number) => { const kk = Math.max(0, Math.min(n - 1, k)); return (horizontal ? a * W + kk : kk * W + a) * 3 + c; };
+        let somme = 0;
+        for (let k = -rayon; k <= rayon; k++) somme += src[at(k)];
+        for (let k = 0; k < n; k++) {
+          dst[(horizontal ? a * W + k : k * W + a) * 3 + c] = somme / (2 * rayon + 1);
+          somme += src[at(k + rayon + 1)] - src[at(k - rayon)];
+        }
+      }
+  };
+  for (let pass = 0; pass < 3; pass++) {
+    boite(flou, tmp, true);
+    boite(tmp, flou, false);
+  }
+  const lisse = (v: number) => v * v * (3 - 2 * v);
+  for (let j = y - Y; j < y - Y + h; j++)
+    for (let i = x - X; i < x - X + l; i++) {
+      const bord = Math.min(i - (x - X) + 0.5, x - X + l - i - 0.5, j - (y - Y) + 0.5, y - Y + h - j - 0.5);
+      const a = lisse(Math.max(0, Math.min(1, bord / fondu)));
+      const q = j * W + i;
+      for (let c = 0; c < 3; c++) d[q * 4 + c] = d[q * 4 + c] * (1 - a) + flou[q * 3 + c] * a;
+    }
+  ctx.putImageData(img, X, Y);
+}
+async function remplacer(ctx: Ctx, [x, y, l, h]: Zone["box"], src: string) {
+  const im = await image(src);
+  const k = Math.max(l / im.width, h / im.height);
+  const sw = l / k, sh = h / k;
+  ctx.drawImage(im, (im.width - sw) / 2, (im.height - sh) / 2, sw, sh, x, y, l, h);
+}
+
+// --- Le texte ---------------------------------------------------------------
+
+function coupe(ctx: Ctx, texte: string, max: number): string[] {
+  const out: string[] = [];
+  for (const para of texte.split("\n")) {
+    let cur = "";
+    // Seulement les espaces ordinaires : l'espace insécable garde la ponctuation avec son mot.
+    for (const mot of para.split(" ").filter(Boolean)) {
+      const essai = cur ? `${cur} ${mot}` : mot;
+      if (ctx.measureText(essai).width > max && cur) {
+        out.push(cur);
+        cur = mot;
+      } else cur = essai;
+    }
+    out.push(cur);
+  }
+  return out;
+}
+/** La plus grande taille qui tient : d'abord sur aussi peu de lignes que chez lui (une, réduite jusqu'à 80 %), puis sur plus. */
+function ajuste(ctx: Ctx, st: Style, texte: string, depart: number, l: number, h: number, ou: string): { taille: number; lignes: string[] } {
+  const naturelles = texte.split("\n").length;
+  for (const [maxL, min] of [[naturelles, 0.8], [st.lignes, st.min]] as const) {
+    for (let t = depart; t >= depart * min; t -= Math.max(0.5, depart * 0.015)) {
+      police(ctx, st.police, t, st.espace);
+      const ls = coupe(ctx, texte, l);
+      if (!ls.some((x) => ctx.measureText(x).width > l) && ls.length <= maxL && (ls.length - 1) * t * st.pas + t * 0.95 <= h) return { taille: t, lignes: ls };
+    }
+  }
+  throw new Error(`${ou} : « ${texte.slice(0, 80)} » ne tient pas dans sa zone (${l} × ${h}), même réduit à ${Math.round(st.min * 100)} %`);
+}
+/** Son texte : blanc, cerclé de noir (le contour du texte de TikTok), centré. */
+export function ecrire(ctx: Ctx, st: Style, lignes: string[], taille: number, [x, y, l, h]: Zone["box"]) {
+  police(ctx, st.police, taille, st.espace);
+  const pasL = taille * st.pas;
+  const bloc = (lignes.length - 1) * pasL + taille * 0.74;
+  const base0 = y + (h - bloc) / 2 + taille * 0.74;
+  ctx.lineJoin = "round";
+  ctx.miterLimit = 2;
+  for (const [i, ln] of lignes.entries()) {
+    const w = ctx.measureText(ln).width;
+    const lx = x + (l - w) / 2;
+    const ly = base0 + i * pasL;
+    ctx.save();
+    ctx.shadowColor = "rgba(0,0,0,0.35)";
+    ctx.shadowBlur = 3;
+    ctx.lineWidth = 2 * st.contour * taille;
+    ctx.strokeStyle = "#000000";
+    ctx.strokeText(ln, lx, ly);
+    ctx.restore();
+    ctx.fillStyle = "#FFFFFF";
+    ctx.fillText(ln, lx, ly);
+  }
+  ctx.letterSpacing = "0px";
+}
+
+// ---------------------------------------------------------------------------
+
+export async function rendreSlide(post: Post, s: Slide, langue: string): Promise<Buffer> {
+  const n = post.slides.indexOf(s) + 1;
+  const ou = `${post.id} ${langue} #${n}`;
+  const c = createCanvas(L, H);
+  const ctx = c.getContext("2d");
+  const src = await image(s.image);
+  if (src.width !== L || src.height !== H) throw new Error(`${ou} : ${s.image} fait ${src.width} × ${src.height}, attendu ${L} × ${H} (npm run source les y ramène)`);
+  ctx.drawImage(src, 0, 0);
+  const t = textes(s, langue) ?? {};
+  // D'abord les retouches (dans l'ordre du post), puis les textes par-dessus.
+  for (const z of s.zones) {
+    const [x, y, l, h] = z.box;
+    if (x < 0 || y < 0 || x + l > L || y + h > H) throw new Error(`${ou} : la zone ${z.id} sort de la slide`);
+    if (z.type === "copie") {
+      if (!z.de) throw new Error(`${ou} : la copie ${z.id} sans \`de\``);
+      const e = z.echelle ?? 1;
+      if (z.de[0] < 0 || z.de[1] < 0 || z.de[0] + l * e > L + 0.5 || z.de[1] + h * e > H + 0.5) throw new Error(`${ou} : la source de la copie ${z.id} sort de la slide`);
+      let source: Image | Canvas = src;
+      if (z.depuis === "rendu") {
+        const cliche = createCanvas(L, H);
+        cliche.getContext("2d").drawImage(c, 0, 0);
+        source = cliche;
+      }
+      copier(ctx, source, z.box, z.de, e);
+    } else if (z.type === "flou") flouter(ctx, z.box, z.fondu, z.rayon);
+    else if (z.type === "efface") retoucher(ctx, z.box, z.masque);
+    else if (z.type === "image") {
+      if (!z.src) throw new Error(`${ou} : la zone image ${z.id} sans \`src\``);
+      await remplacer(ctx, z.box, z.src);
+    } else if (z.ancien) effacerAncien(ctx, z.ancien, STYLE[z.type].contour);
+  }
+  for (const z of s.zones) {
+    if (z.type !== "legende" && z.type !== "petit") continue;
+    const texte = t[z.id];
+    if (typeof texte !== "string" || !texte.trim()) throw new Error(`${ou} : texte manquant pour la zone ${z.id}`);
+    const st = STYLE[z.type];
+    const r = ajuste(ctx, st, texte, z.taille ?? st.taille, z.box[2], z.box[3], `${ou} ${z.id}`);
+    ecrire(ctx, st, r.lignes, r.taille, z.box);
+  }
+  // Qualité 85 : 7 langues de photos doivent tenir dans un dépôt (la fonction `pods` refuse un corps trop lourd : HTTP 546).
+  return retirerMetadonnees(c.toBuffer("image/jpeg", 85));
+}

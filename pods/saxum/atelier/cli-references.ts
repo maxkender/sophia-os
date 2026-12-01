@@ -16,7 +16,7 @@ import { readFileSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 import { appelPod } from "./api.ts";
 import { retirerMetadonnees } from "./metadonnees.ts";
-import { H, H_BANQUE, L, lireOriginal, RACINE } from "./slides.ts";
+import { H, H_BANQUE, L, lireOriginal, RACINE, rendrePropre } from "./slides.ts";
 
 const id = process.argv[2];
 if (!id) throw new Error("usage : POD_JETON=… npm run references -- <id> [--force]");
@@ -28,14 +28,20 @@ for (const [i, s] of o.slides.entries()) {
     console.log(`#${i + 1} : déjà envoyée ${s.reference_url}`);
     continue;
   }
-  const im = await loadImage(join(RACINE, s.reference));
-  if (im.width !== L || im.height !== H) throw new Error(`#${i + 1} : ${s.reference} fait ${im.width} × ${im.height}, attendu ${L} × ${H}`);
-  const c = createCanvas(L, H_BANQUE);
-  const ctx = c.getContext("2d");
-  ctx.fillStyle = "#000000";
-  ctx.fillRect(0, 0, L, H_BANQUE);
-  ctx.drawImage(im, 0, Math.round((H_BANQUE - H) / 2));
-  const octets = retirerMetadonnees(c.toBuffer("image/jpeg", 85));
+  let octets: Buffer;
+  if (s.reference === "propre") {
+    // La slide de l'appli n'existe pas chez lui : sa référence est l'image propre elle-même.
+    octets = await rendrePropre(o, s);
+  } else {
+    const im = await loadImage(join(RACINE, s.reference));
+    if (im.width !== L || im.height !== H) throw new Error(`#${i + 1} : ${s.reference} fait ${im.width} × ${im.height}, attendu ${L} × ${H}`);
+    const c = createCanvas(L, H_BANQUE);
+    const ctx = c.getContext("2d");
+    ctx.fillStyle = "#000000";
+    ctx.fillRect(0, 0, L, H_BANQUE);
+    ctx.drawImage(im, 0, Math.round((H_BANQUE - H) / 2));
+    octets = retirerMetadonnees(c.toBuffer("image/jpeg", 85));
+  }
   const chemin = `references/${o.id}/${i + 1}.jpg`;
   const u = await appelPod<{ chemin: string; upload_url: string; url: string }>({ action: "upload_url", chemin });
   if (!u.ok) throw new Error(`#${i + 1} : upload_url ${chemin} REFUSÉ ${u.error}`);

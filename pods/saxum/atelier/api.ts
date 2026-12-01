@@ -8,16 +8,34 @@ export const COMPTES_SOURCE = ["project.saxum"] as const;
 /** L'appli servie : Calyra (compteur de calories et de macros en photo), id du catalogue de l'OS. */
 export const APPLICATION = { slug: "calyra", id: "00000000-0000-4000-8000-000000000006", nom: "Calyra" } as const;
 /**
- * Les langues livrées : les 7 du palier 1 (`pods/LANCEMENT.md`), ouvertes par
+ * Les langues du label : les 7 du palier 1 (`pods/LANCEMENT.md`), ouvertes par
  * l'OS à la création du podz (01/12) : l'anglais, sa langue, puis les plus
- * recrutées sur 28 jours. Traduites à la main ; sx-001 prêt dans les sept.
+ * recrutées sur 28 jours. Depuis le MODE TEXTE (01/12), le podz ne traduit
+ * plus rien : il écrit en anglais, l'OS traduit pour chaque compte.
  * Déclarée à l'OS à chaque `npm run boite` (0654) : une langue ajoutée ici
- * s'OUVRE pour le label (0781) ; ne l'ajoute qu'une fois prête (pods/ROUTINE.md §5.6).
- * Au palier 2 (14 langues), l'OS en ouvre 7 de plus : `npm run boite` les montre « à PRÉPARER ».
+ * s'OUVRE pour le label (0781) (pods/ROUTINE.md §5.6).
  */
 export const LANGUES = ["en", "hu", "sr", "it", "ro", "pt-BR", "tr"] as const;
-/** La langue du deck de base déposé (l'OS l'exige dans `decks`). */
+/** La langue du texte déposé : l'anglais, sa langue (l'OS traduit le reste). */
 export const LANGUE_SOURCE = "en";
+
+/** La déclaration BLEO d'un original (voie 1, pods/ROUTINE.md §4) : « full_test », ou « declinaison » avec son parent. */
+export function declarationBleo(o: { type_bleo?: string; parent_contenu_id?: string }):
+  | { champs: { type_bleo: string; parent_contenu_id: string | null }; resume: string }
+  | { erreur: string } {
+  if (o.type_bleo !== "full_test" && o.type_bleo !== "declinaison") {
+    return { erreur: `type_bleo « ${o.type_bleo ?? ""} » : « full_test » ou « declinaison » (obligatoire)` };
+  }
+  if (o.type_bleo === "full_test") {
+    if (o.parent_contenu_id) return { erreur: "full test : pas de parent_contenu_id (sinon type_bleo « declinaison »)" };
+    return { champs: { type_bleo: "full_test", parent_contenu_id: null }, resume: "full test" };
+  }
+  const parent = (o.parent_contenu_id ?? "").trim().toLowerCase();
+  if (!/^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/.test(parent)) {
+    return { erreur: "déclinaison : parent_contenu_id complet (36 caractères), copié de npm run boite" };
+  }
+  return { champs: { type_bleo: "declinaison", parent_contenu_id: parent }, resume: `déclinaison de ${parent.slice(0, 8)}` };
+}
 
 const URL_DEFAUT = "https://mbikecieskoobeizixig.supabase.co";
 

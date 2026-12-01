@@ -3,7 +3,7 @@
   "private": true,
   "version": "0.1.0",
   "type": "module",
-  "description": "Podz 52 — remakes de @project.saxum (listes de glow-up pour hommes : une grille de quatre photos, la légende au centre en blanc cerclé de noir) pour Calyra, au palier 1 (7 langues) : SES photos au pixel près, ses textes effacés sans IA (la case propre recopiée) et réécrits dans chaque langue, une page « Eat healthy and track your carbs » ajoutée au milieu, qui cite l’appli Calyra sans logo.",
+  "description": "Podz 52 — originaux en MODE TEXTE d'après @project.saxum (listes de glow-up pour hommes : une grille de quatre photos, la légende au centre) pour Calyra : SES photos rendues propres sans IA (ses légendes et ses marques effacées) pour la banque du label, le texte de chaque slide en anglais ; l'OS traduit pour chaque compte et place lui-même la slide Calyra.",
   "dependencies": {
     "@napi-rs/canvas": "^0.1.65"
   },
@@ -14,9 +14,11 @@
   "scripts": {
     "typecheck": "tsc -p .",
     "veille": "NODE_USE_ENV_PROXY=1 node atelier/cli-veille.ts",
+    "propre": "node atelier/cli-propre.ts",
+    "banque": "NODE_USE_ENV_PROXY=1 node atelier/cli-banque.ts",
+    "references": "NODE_USE_ENV_PROXY=1 node atelier/cli-references.ts",
+    "deposer": "NODE_USE_ENV_PROXY=1 node atelier/cli-deposer.ts",
     "rendu": "NODE_USE_ENV_PROXY=1 node atelier/cli-rendu.ts",
-    "apercu": "NODE_USE_ENV_PROXY=1 node atelier/cli-rendu.ts",
-    "livrer": "NODE_USE_ENV_PROXY=1 node atelier/cli-livrer.ts",
     "etat": "NODE_USE_ENV_PROXY=1 node atelier/cli-etat.ts",
     "boite": "NODE_USE_ENV_PROXY=1 node atelier/cli-boite.ts",
     "zones": "node atelier/cli-zones.ts",

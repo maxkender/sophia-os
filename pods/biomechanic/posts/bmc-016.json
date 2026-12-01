@@ -1,5 +1,5 @@
 {
- "id": "bm-016",
+ "id": "bmc-016",
  "type_bleo": "full_test",
  "source": {
   "url": "https://www.tiktok.com/@thebiomechanic/photo/7694275661430656278",
@@ -8,7 +8,7 @@
   "accroche": "Job Tierlist For Optimal Health (Science based)"
  },
  "titre": {
-  "en": "commute tierlist for optimal health",
+  "en": "commutes ranked for optimal health",
   "it": "tierlist del tragitto per una salute ottimale",
   "hu": "ingázás tierlist az optimális egészségért",
   "sr": "tierlista puta do posla za optimalno zdravlje",
@@ -17,11 +17,11 @@
   "tr": "işe gidiş yolu tier listesi optimal sağlık için"
  },
  "legendes": {
-  "en": "your commute is free training time 🚶 #commute #health #biohacking #running #fitness",
+  "en": "your commute is training time you already have 🚶 #commute #health #biohacking #running #fitness",
   "it": "il tuo tragitto è allenamento gratis 🚶 #tragitto #salute #benessere #corsa #fitness",
   "hu": "az ingázásod ingyen edzésidő 🚶 #ingázás #egészség #biohacking #futás #fitness",
   "sr": "tvoj put do posla je besplatan trening 🚶 #putdoposla #zdravlje #biohacking #trčanje #fitnes",
-  "ro": "naveta ta e timp de antrenament gratuit 🚶 #navetă #sănătate #biohacking #alergare #fitness",
+  "ro": "naveta ta e timp de antrenament pe care îl ai deja 🚶 #navetă #sănătate #biohacking #alergare #fitness",
   "de": "dein arbeitsweg ist gratis trainingszeit 🚶 #arbeitsweg #gesundheit #biohacking #laufen #fitness",
   "tr": "işe gidiş yolun bedava antrenman zamanı 🚶 #işyolu #sağlık #biohacking #koşu #fitness"
  },
@@ -38,10 +38,10 @@
   "images/banque/tj-escaliers.jpg": "2ba271c7-c367-4881-9b80-d99576ac9f21",
   "images/banque/tj-marche.jpg": "22a2e5ee-2777-4c57-a1d3-6afa8dd06595",
   "images/banque/tj-velo.jpg": "8c5be194-a9e2-4526-a8c6-47a7d7295f1f",
-  "images/banque/tj-course.jpg": "8a914cab-6806-430d-99be-943bf864103d",
-  "images/banque/tj-mi-course.jpg": "1c0b3d0a-ec23-40b3-a4ca-b5bc5a414427"
+  "images/banque/tj-mi-course.jpg": "1c0b3d0a-ec23-40b3-a4ca-b5bc5a414427",
+  "images/banque/cy-016.jpg": "07a50a29-6e2d-4a38-9d9a-d2b3ba447a8f"
  },
- "notes": "Full test du 30/11 : « Commute Tierlist For Optimal Health (Science based) », idée de l'AGENT.md, voisine de sa famille « Job Tierlist » (357 k). Source gardée pour mémoire. 7 langues traduites à la main. Croquis : metiers.jpg. Slide Atala (10) : le premier S tier « Running Home From Work », une coureuse en ville (banque) et le logo d'Atala. Texte selon placement_atala : voix NEUTRE, un seul argument : la semaine complète (footings faciles comptés dans le plan) ; version « cta P' ». Faits : les longs trajets en voiture sont associés à plus de stress et de sédentarité (Sugiyama et al., Am J Prev Med 2016) ; le trajet actif (vélo, marche) est associé à une meilleure santé cardiovasculaire (Celis-Morales et al., BMJ 2017) ; quelques volées d'escaliers par jour élèvent rapidement la fréquence cardiaque (Allison et al., Appl Physiol Nutr Metab 2017) ; marche et lumière du jour. Rien de médical.",
+ "notes": "Full test du 30/11 : « Commute Tierlist For Optimal Health (Science based) », idée de l'AGENT.md, voisine de sa famille « Job Tierlist » (357 k). Source gardée pour mémoire. 7 langues traduites à la main. Croquis : metiers.jpg. Slide Atala (10) : le premier S tier « Running Home From Work », une coureuse en ville (banque) et le logo d'Atala. Texte selon placement_atala : voix NEUTRE, un seul argument : la semaine complète (footings faciles comptés dans le plan) ; version « cta P' ». Faits : les longs trajets en voiture sont associés à plus de stress et de sédentarité (Sugiyama et al., Am J Prev Med 2016) ; le trajet actif (vélo, marche) est associé à une meilleure santé cardiovasculaire (Celis-Morales et al., BMJ 2017) ; quelques volées d'escaliers par jour élèvent rapidement la fréquence cardiaque (Allison et al., Appl Physiol Nutr Metab 2017) ; marche et lumière du jour. Rien de médical. | 01/12 : Atala remplacée par Calyra ; redéposé comme post neuf bmc-016 (le bm-016 validé servait Atala, qui est en pause), sans logo à la demande d'Adrien (ordre d'Adrien, migration 0899, pods/CALYRA.md) : la slide 10 devient l'élément Calyra « Packing Your Lunch » au même tier, une photo de repas de la banque et le logo de Calyra ; le reste du post est inchangé. Chiffres de repas donnés comme estimations, jamais garantis. Titre anglais changé de « commute tierlist for optimal health » en « commutes ranked for optimal health » : BLEO refuse une accroche déjà dans le label.",
  "slides": [
   {
    "type": "couverture",
@@ -234,7 +234,7 @@
     "nom": "Scrolling On The Train",
     "paragraphes": [
      "Better than driving, but you sit still and spend the whole ride on a feed.",
-     "The ride is free time. Most people waste it."
+     "The ride is time you already have. Most people waste it."
     ]
    },
    "it": {
@@ -602,66 +602,66 @@
    }
   },
   {
-   "type": "atala",
-   "photo": "images/banque/tj-course.jpg",
-   "cadrage": {
-    "y": 0.55
-   },
+   "type": "calyra",
+   "photo": "images/banque/cy-016.jpg",
    "format": "carre",
+   "cadrage": {
+    "y": 0.5
+   },
    "en": {
     "tier": "S",
-    "nom": "Running Home From Work",
+    "nom": "Packing Your Lunch",
     "paragraphes": [
-     "Your commute becomes your training, and the run clears the day out of your head.",
-     "Run commutes fit easily into a week planned by a running coach app like Atala, which counts them as easy runs."
+     "Lunch from home beats whatever is near the office: more protein, more vegetables, and no queue.",
+     "I snap the box with the Calyra app before I leave, so I already know its calories and protein."
     ]
    },
    "it": {
     "tier": "S",
-    "nom": "Tornare a Casa di Corsa",
+    "nom": "Il Pranzo da Casa",
     "paragraphes": [
-     "Il tragitto diventa allenamento, e la corsa ti toglie la giornata dalla testa.",
-     "Le corse del tragitto entrano facilmente in una settimana pianificata da un'app con coach per la corsa come Atala, che le conta come corse facili."
+     "Il pranzo da casa batte qualunque cosa vicino all'ufficio: più proteine, più verdure e nessuna fila.",
+     "Fotografo il contenitore con l'app Calyra prima di uscire, così ne conosco già calorie e proteine."
     ]
    },
    "hu": {
     "tier": "S",
-    "nom": "Hazafutás a Munkából",
+    "nom": "Saját Ebéd Csomagolása",
     "paragraphes": [
-     "Az ingázásból edzés lesz, és a futás kisöpri a napot a fejedből.",
-     "A hazafutások könnyen beférnek egy futóedző app, mint az Atala, által tervezett hétbe, ami könnyű futásnak számolja őket."
+     "Az otthoni ebéd jobb bárminél az iroda közelében: több fehérje, több zöldség és nincs sor.",
+     "Indulás előtt lefotózom a dobozt a Calyra alkalmazással, így már tudom a kalóriáját és a fehérjéjét."
     ]
    },
    "sr": {
     "tier": "S",
-    "nom": "Trčanje Kući s Posla",
+    "nom": "Ručak od Kuće",
     "paragraphes": [
-     "Put do kuće postane trening, a trčanje izbaci dan iz glave.",
-     "Trčanja do kuće se lako uklope u nedelju koju planira aplikacija sa trenerom za trčanje kao što je Atala, koja ih računa kao laka trčanja."
+     "Ručak od kuće je bolji od svega oko kancelarije: više proteina, više povrća i bez reda.",
+     "Pre polaska slikam kutiju aplikacijom Calyra, pa već znam njene kalorije i proteine."
     ]
    },
    "ro": {
     "tier": "S",
-    "nom": "Acasă de la Muncă Alergând",
+    "nom": "Prânzul Luat de Acasă",
     "paragraphes": [
-     "Naveta devine antrenament, iar alergarea îți scoate ziua din cap.",
-     "Alergările de navetă intră ușor într-o săptămână planificată de o aplicație de alergare cu antrenor precum Atala, care le socotește alergări ușoare."
+     "Prânzul de acasă bate orice de lângă birou: mai multe proteine, mai multe legume și fără coadă.",
+     "Îmi fotografiez caserola cu aplicația Calyra înainte să plec, așa că îi știu deja caloriile și proteinele."
     ]
    },
    "de": {
     "tier": "S",
-    "nom": "Nach Hause Laufen",
+    "nom": "Mittagessen von Zuhause",
     "paragraphes": [
-     "Dein Arbeitsweg wird zum Training, und der Lauf räumt den Tag aus dem Kopf.",
-     "Läufe nach Hause passen leicht in eine Woche, die eine Lauf-App mit Coach wie Atala plant, sie zählt sie als lockere Läufe."
+     "Essen von Zuhause schlägt alles rund ums Büro: mehr Eiweiß, mehr Gemüse und keine Schlange.",
+     "Ich fotografiere die Box vor dem Losgehen mit der Calyra-App und kenne schon Kalorien und Eiweiß."
     ]
    },
    "tr": {
     "tier": "S",
-    "nom": "İşten Eve Koşarak",
+    "nom": "Evden Öğle Yemeği",
     "paragraphes": [
-     "Yolun antrenmana dönüşür ve koşu günü kafandan atar.",
-     "Eve koşular, Atala gibi koçlu bir koşu uygulamasının planladığı haftaya kolayca sığar, onları kolay koşu olarak sayar."
+     "Evden getirilen öğle yemeği ofis yakınındaki her şeyden iyidir: daha çok protein, daha çok sebze ve sıra yok.",
+     "Çıkmadan önce kutuyu Calyra uygulamasıyla fotoğraflarım, böylece kalorisini ve proteinini önceden bilirim."
     ]
    }
   },

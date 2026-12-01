@@ -1,5 +1,5 @@
 {
- "id": "bm-007",
+ "id": "bmc-007",
  "type_bleo": "full_test",
  "source": {
   "url": "https://www.tiktok.com/@thebiomechanic/photo/7701732296717536534",
@@ -8,7 +8,7 @@
   "accroche": "Longevity Tierlist For Optimal Health (Science based)"
  },
  "titre": {
-  "en": "longevity tierlist for optimal health",
+  "en": "longevity habits ranked for optimal health",
   "it": "tierlist della longevità per una salute ottimale",
   "hu": "hosszú élet tierlist az optimális egészségért",
   "sr": "tierlista dugovečnosti za optimalno zdravlje"
@@ -33,10 +33,10 @@
   "images/banque/lg-marche-repas.jpg": "4a365e89-c386-4c28-a6a8-137288345200",
   "images/banque/lg-nature.jpg": "63a06b2f-05ef-44f9-9eb4-95e25abe4426",
   "images/banque/lg-muscu.jpg": "680de5cc-c22d-4a40-8271-52b6475a0196",
-  "images/banque/lg-course.jpg": "1ee6c671-2a57-48dc-8023-1c2a7c403ce9",
-  "images/banque/lg-amis.jpg": "0b445d59-ffda-4bcf-8a7f-05da005fb823"
+  "images/banque/lg-amis.jpg": "0b445d59-ffda-4bcf-8a7f-05da005fb823",
+  "images/banque/cy-007.jpg": "0ee58d17-4091-4e48-8243-d09d9c58a53a"
  },
- "notes": "Full test du 24/11 : « Longevity Tierlist For Optimal Health (Science based) », sa famille à 98 k (28/10) ; éléments à nous. Croquis de couverture neuf (longevite.jpg, Seedream). Slide Atala (11) : le second A tier « Running A Few Times A Week », deux coureuses de la banque et le logo d'Atala. Texte selon placement_atala : voix TU ; un seul argument : la semaine complète, avec le renforcement prévu dedans ; version « cta G' ». Faits : sédentarité prolongée et mortalité (Ekelund et al., Lancet 2016) ; sommeil court et risque cardiovasculaire et mortalité (Cappuccio et al., Sleep 2010) ; solitude et mortalité, effet comparable à des facteurs de risque majeurs (Holt-Lunstad et al., PLoS Med 2010) ; bénéfice des pas qui plafonne vers 6 000 à 10 000 selon l'âge (Paluch et al., Lancet Public Health 2022) ; marche après repas et glycémie (Buffey et al., Sports Med 2022) ; 120 min par semaine dans la nature (White et al., Sci Rep 2019) ; perte de masse musculaire avec l'âge et renforcement associé à une mortalité plus basse (Momma et al., Br J Sports Med 2022) ; coureurs : environ 3 ans d'espérance de vie en plus, même à faible volume (Lee et al., Prog Cardiovasc Dis 2017) ; Harvard Study of Adult Development (Waldinger). Rien de médical.",
+ "notes": "Full test du 24/11 : « Longevity Tierlist For Optimal Health (Science based) », sa famille à 98 k (28/10) ; éléments à nous. Croquis de couverture neuf (longevite.jpg, Seedream). Slide Atala (11) : le second A tier « Running A Few Times A Week », deux coureuses de la banque et le logo d'Atala. Texte selon placement_atala : voix TU ; un seul argument : la semaine complète, avec le renforcement prévu dedans ; version « cta G' ». Faits : sédentarité prolongée et mortalité (Ekelund et al., Lancet 2016) ; sommeil court et risque cardiovasculaire et mortalité (Cappuccio et al., Sleep 2010) ; solitude et mortalité, effet comparable à des facteurs de risque majeurs (Holt-Lunstad et al., PLoS Med 2010) ; bénéfice des pas qui plafonne vers 6 000 à 10 000 selon l'âge (Paluch et al., Lancet Public Health 2022) ; marche après repas et glycémie (Buffey et al., Sports Med 2022) ; 120 min par semaine dans la nature (White et al., Sci Rep 2019) ; perte de masse musculaire avec l'âge et renforcement associé à une mortalité plus basse (Momma et al., Br J Sports Med 2022) ; coureurs : environ 3 ans d'espérance de vie en plus, même à faible volume (Lee et al., Prog Cardiovasc Dis 2017) ; Harvard Study of Adult Development (Waldinger). Rien de médical. | 01/12 : Atala remplacée par Calyra ; redéposé comme post neuf bmc-007 (le bm-007 validé servait Atala, qui est en pause), sans logo à la demande d'Adrien (ordre d'Adrien, migration 0899, pods/CALYRA.md) : la slide 11 devient l'élément Calyra « Enough Protein As You Age » au même tier, une photo de repas de la banque et le logo de Calyra ; le reste du post est inchangé. Chiffres de repas donnés comme estimations, jamais garantis. Titre anglais changé de « longevity tierlist for optimal health » en « longevity habits ranked for optimal health » : BLEO refuse une accroche déjà dans le label.",
  "slides": [
   {
    "type": "couverture",
@@ -423,42 +423,42 @@
    }
   },
   {
-   "type": "atala",
-   "photo": "images/banque/lg-course.jpg",
+   "type": "calyra",
+   "photo": "images/banque/cy-007.jpg",
+   "format": "carre",
    "cadrage": {
-    "y": 0.55
+    "y": 0.5
    },
    "en": {
     "tier": "A",
-    "nom": "Running A Few Times A Week",
+    "nom": "Enough Protein As You Age",
     "paragraphes": [
-     "Runners tend to live several years longer than non-runners, even at slow paces and low mileage.",
-     "The trick is the strength work too. A running coach app like Atala puts it into your week."
+     "Eating enough protein helps you keep the muscle that keeps you strong and independent later in life.",
+     "Most people think they eat enough. The Calyra app showed me I was far from it at breakfast."
     ]
    },
-   "format": "carre",
    "it": {
     "tier": "A",
-    "nom": "Correre Qualche Volta a Settimana",
+    "nom": "Proteine a Ogni Età",
     "paragraphes": [
-     "Chi corre tende a vivere diversi anni in più, anche a ritmo lento e con pochi chilometri.",
-     "Il trucco è anche la forza. Un'app con coach per la corsa come Atala la mette nella tua settimana."
+     "Mangiare abbastanza proteine aiuta a mantenere i muscoli che ti tengono forte e autonomo negli anni.",
+     "Quasi tutti pensano di mangiarne abbastanza. L'app Calyra mi ha mostrato che a colazione ero lontanissimo."
     ]
    },
    "hu": {
     "tier": "A",
-    "nom": "Futás Hetente Néhányszor",
+    "nom": "Elég Fehérje az Évek Során",
     "paragraphes": [
-     "A futók általában több évvel tovább élnek, mint a nem futók, lassú tempóban és kevés kilométerrel is.",
-     "A titok az erősítés is. Egy futóedző app, mint az Atala, beteszi a hetedbe."
+     "Az elég fehérje segít megtartani az izmot, ami később is erősen és önállóan tart.",
+     "A legtöbben azt hiszik, eleget esznek. A Calyra alkalmazás megmutatta, hogy reggelinél messze voltam tőle."
     ]
    },
    "sr": {
     "tier": "A",
-    "nom": "Trčanje Par Puta Nedeljno",
+    "nom": "Dovoljno Proteina s Godinama",
     "paragraphes": [
-     "Trkači obično žive nekoliko godina duže od onih koji ne trče, čak i sporim tempom i sa malo kilometara.",
-     "Trik je i u treningu snage. Aplikacija sa trenerom za trčanje kao što je Atala ga ubaci u tvoju nedelju."
+     "Dovoljno proteina pomaže da sačuvaš mišiće koji te kasnije drže jakim i samostalnim.",
+     "Većina misli da jede dovoljno. Aplikacija Calyra mi je pokazala da sam za doručkom bio daleko od toga."
     ]
    }
   },

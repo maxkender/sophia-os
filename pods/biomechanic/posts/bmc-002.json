@@ -1,5 +1,5 @@
 {
- "id": "bm-002",
+ "id": "bmc-002",
  "source": {
   "url": "https://www.tiktok.com/@thebiomechanic/photo/7698426564106554646",
   "vues": 717600,
@@ -32,10 +32,10 @@
   "images/banque/petit-dej.jpg": "605b8545-48ee-4818-ae69-1b8bdd7a6793",
   "images/banque/stores.jpg": "81323bee-6245-49dd-987d-9f45fcf3d96e",
   "images/banque/marche-jour.jpg": "6cf67dce-acf4-483a-81b9-e3903b889de4",
-  "images/banque/footing-matin.jpg": "4b88f93a-47ba-4eed-a9c2-4ece5c47eb9b",
-  "images/banque/lever-mer.jpg": "55e0e3a5-7fa1-4718-ad08-5a0a86dcbcfb"
+  "images/banque/lever-mer.jpg": "55e0e3a5-7fa1-4718-ad08-5a0a86dcbcfb",
+  "images/banque/cy-002.jpg": "0583a995-6532-4734-93d3-29a54a3a9859"
  },
- "notes": "Preuve : son tube « Morning Tierlist For Optimal Health (Science based) » (717,6 k vues, 19/10). Même gabarit que bm-001 (couverture : tête, croquis du réveil, jauge CORTISOL ; un élément par slide de F à S). Même famille d'accroche (« Morning Tierlist ») ; tous les éléments et les textes sont à nous. Slide Atala (11) : le premier S tier « An Easy Morning Run », une coureuse de la banque au soleil du matin et le logo d'Atala. Texte selon le prompt placement_atala du 20/11 : titre de 7 mots → voix TU, forme « a running coach app like Atala », un seul argument : la séance du jour déjà prévue (bm-001 : l'allure) ; version notée « cta B' ». Faits : le snooze fragmente le dernier sommeil et accroît l'inertie du réveil (Tassi & Muzet 2000, inertie du sommeil) ; la caféine bloque les récepteurs de l'adénosine (Fredholm 1999) ; une déshydratation légère baisse humeur et concentration (Armstrong et al., J Nutr 2012 ; Ganio et al., Br J Nutr 2011) ; douche froide : éveil ressenti, preuves limitées au-delà (Buijze et al., PLoS One 2016) ; la lumière est le premier synchroniseur de l'horloge circadienne, la lumière du jour dehors (milliers à dizaines de milliers de lux) dépasse de loin l'intérieur (quelques centaines) ; horaires de lever réguliers et sommeil (régularité du sommeil, Phillips et al. 2017). Rien de médical. Photos : banque de l'OS, aucune célébrité, aucune marque lisible.",
+ "notes": "Preuve : son tube « Morning Tierlist For Optimal Health (Science based) » (717,6 k vues, 19/10). Même gabarit que bm-001 (couverture : tête, croquis du réveil, jauge CORTISOL ; un élément par slide de F à S). Même famille d'accroche (« Morning Tierlist ») ; tous les éléments et les textes sont à nous. Slide Atala (11) : le premier S tier « An Easy Morning Run », une coureuse de la banque au soleil du matin et le logo d'Atala. Texte selon le prompt placement_atala du 20/11 : titre de 7 mots → voix TU, forme « a running coach app like Atala », un seul argument : la séance du jour déjà prévue (bm-001 : l'allure) ; version notée « cta B' ». Faits : le snooze fragmente le dernier sommeil et accroît l'inertie du réveil (Tassi & Muzet 2000, inertie du sommeil) ; la caféine bloque les récepteurs de l'adénosine (Fredholm 1999) ; une déshydratation légère baisse humeur et concentration (Armstrong et al., J Nutr 2012 ; Ganio et al., Br J Nutr 2011) ; douche froide : éveil ressenti, preuves limitées au-delà (Buijze et al., PLoS One 2016) ; la lumière est le premier synchroniseur de l'horloge circadienne, la lumière du jour dehors (milliers à dizaines de milliers de lux) dépasse de loin l'intérieur (quelques centaines) ; horaires de lever réguliers et sommeil (régularité du sommeil, Phillips et al. 2017). Rien de médical. Photos : banque de l'OS, aucune célébrité, aucune marque lisible. | 01/12 : Atala remplacée par Calyra ; redéposé comme post neuf bmc-002 (le bm-002 validé servait Atala, qui est en pause), sans logo à la demande d'Adrien (ordre d'Adrien, migration 0899, pods/CALYRA.md) : la slide 11 devient l'élément Calyra « A Breakfast You Tracked » au même tier, une photo de repas de la banque et le logo de Calyra ; le reste du post est inchangé. Chiffres de repas donnés comme estimations, jamais garantis.",
  "slides": [
   {
    "type": "couverture",
@@ -422,42 +422,42 @@
    }
   },
   {
-   "type": "atala",
-   "photo": "images/banque/footing-matin.jpg",
+   "type": "calyra",
+   "photo": "images/banque/cy-002.jpg",
    "format": "carre",
    "cadrage": {
-    "y": 0.45
+    "y": 0.5
    },
    "en": {
     "tier": "S",
-    "nom": "An Easy Morning Run",
+    "nom": "A Breakfast You Tracked",
     "paragraphes": [
-     "A relaxed jog early in the day gets you daylight, raises your heart rate gently and leaves you clear-headed for the hours that follow.",
-     "Most people quit because they're deciding what to run half-awake. A running coach app like Atala tells you what to run today, so you just head out."
+     "Eggs, toast and avocado give you protein and steady energy until lunch, instead of a sugar crash at 10.",
+     "I snap it with the Calyra app: about 450 kcal and 25 g of protein. Now I know what a good morning looks like."
     ]
    },
    "it": {
     "tier": "S",
-    "nom": "Una Corsa Facile al Mattino",
+    "nom": "Una Colazione Tracciata",
     "paragraphes": [
-     "Una corsetta tranquilla presto ti dà luce, alza piano il battito e ti lascia la testa lucida per le ore dopo.",
-     "Molti mollano perché decidono cosa correre mezzi addormentati. Un'app con coach per la corsa come Atala ti dice cosa correre oggi, tu esci e basta."
+     "Uova, pane e avocado danno proteine ed energia stabile fino a pranzo, invece del crollo di zuccheri alle 10.",
+     "La fotografo con l'app Calyra: circa 450 kcal e 25 g di proteine. Ora so com'è una buona mattina."
     ]
    },
    "hu": {
     "tier": "S",
-    "nom": "Könnyű Reggeli Futás",
+    "nom": "Egy Követett Reggeli",
     "paragraphes": [
-     "Egy laza kocogás korán fényt ad, finoman emeli a pulzust, és tiszta fejet hagy a következő órákra.",
-     "Sokan feladják, mert félálomban döntik el, mit fussanak. Egy futóedző app, mint az Atala, megmondja a mai futást, neked csak ki kell menned."
+     "Tojás, pirítós és avokádó fehérjét és egyenletes energiát ad ebédig, a 10 órás cukorzuhanás helyett.",
+     "Lefotózom a Calyra alkalmazással: kb. 450 kcal és 25 g fehérje. Most már tudom, milyen egy jó reggel."
     ]
    },
    "sr": {
     "tier": "S",
-    "nom": "Lagano Jutarnje Trčanje",
+    "nom": "Doručak Koji Pratiš",
     "paragraphes": [
-     "Opušteno trčanje rano ujutru daje ti svetlo, nežno podiže puls i ostavlja te bistre glave za ostatak dana.",
-     "Mnogi odustanu jer polusneni odlučuju šta da trče. Aplikacija sa trenerom za trčanje kao što je Atala ti kaže šta trčiš danas, ti samo izađeš."
+     "Jaja, tost i avokado daju proteine i stabilnu energiju do ručka, umesto pada šećera u 10.",
+     "Slikam ga aplikacijom Calyra: oko 450 kcal i 25 g proteina. Sad znam kako izgleda dobro jutro."
     ]
    }
   },

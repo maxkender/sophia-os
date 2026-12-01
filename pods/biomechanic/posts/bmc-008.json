@@ -1,5 +1,5 @@
 {
- "id": "bm-008",
+ "id": "bmc-008",
  "type_bleo": "full_test",
  "source": {
   "url": "https://www.tiktok.com/@thebiomechanic/photo/7695757365949287702",
@@ -8,7 +8,7 @@
   "accroche": "Hobbies Tierlist For Optimal Health (Science based)"
  },
  "titre": {
-  "en": "hobbies tierlist for optimal health",
+  "en": "hobbies ranked for optimal health",
   "it": "tierlist degli hobby per una salute ottimale",
   "hu": "hobbi tierlist az optimális egészségért",
   "sr": "tierlista hobija za optimalno zdravlje"
@@ -32,10 +32,10 @@
   "images/banque/hb-danse.jpg": "560fdf0e-0b91-4c39-9938-d535e849a963",
   "images/banque/hb-yoga.jpg": "3045b2c7-6abc-4647-9f2e-0d66379fa079",
   "images/banque/hb-escalade.jpg": "56e57c32-1b4b-4474-86b0-2c278b7c53fe",
-  "images/banque/hb-course.jpg": "4b54aed1-64dc-4ca1-bd6a-7d03906bd7eb",
-  "images/banque/hb-rando.jpg": "ba46a9b6-5965-48ee-9d98-687813547ab8"
+  "images/banque/hb-rando.jpg": "ba46a9b6-5965-48ee-9d98-687813547ab8",
+  "images/banque/cy-008.jpg": "55e23e16-2aa4-45cb-92ef-92595c277de9"
  },
- "notes": "Full test du 24/11 : « Hobbies Tierlist For Optimal Health (Science based) », sa famille à 84 k (12/10) ; éléments à nous. Croquis de couverture neuf (loisirs.jpg, Seedream). 11 slides (lui en fait 13 : un tier de moins ici). Slide Atala (10) : le premier S tier « Running » (la course en S, comme le veut l'AGENT.md pour les loisirs), une coureuse de la banque et le logo d'Atala. Texte selon placement_atala : voix TOUCHE PERSO (hook de 6 mots), un seul argument : l'allure affichée à côté de celle prévue ; version « cta H' ». Faits : sédentarité devant les écrans ; écrans et jeux tard le soir et sommeil (Hale & Guan, Sleep Med Rev 2015) ; échecs et fonctions exécutives ; cuisiner chez soi et qualité de l'alimentation (Wolfson & Bleich 2015) ; apprentissage musical et fonctions cognitives ; course à pied et santé cardiovasculaire (Lee et al. 2017) ; nature et santé (White et al. 2019). Rien de médical.",
+ "notes": "Full test du 24/11 : « Hobbies Tierlist For Optimal Health (Science based) », sa famille à 84 k (12/10) ; éléments à nous. Croquis de couverture neuf (loisirs.jpg, Seedream). 11 slides (lui en fait 13 : un tier de moins ici). Slide Atala (10) : le premier S tier « Running » (la course en S, comme le veut l'AGENT.md pour les loisirs), une coureuse de la banque et le logo d'Atala. Texte selon placement_atala : voix TOUCHE PERSO (hook de 6 mots), un seul argument : l'allure affichée à côté de celle prévue ; version « cta H' ». Faits : sédentarité devant les écrans ; écrans et jeux tard le soir et sommeil (Hale & Guan, Sleep Med Rev 2015) ; échecs et fonctions exécutives ; cuisiner chez soi et qualité de l'alimentation (Wolfson & Bleich 2015) ; apprentissage musical et fonctions cognitives ; course à pied et santé cardiovasculaire (Lee et al. 2017) ; nature et santé (White et al. 2019). Rien de médical. | 01/12 : Atala remplacée par Calyra ; redéposé comme post neuf bmc-008 (le bm-008 validé servait Atala, qui est en pause), sans logo à la demande d'Adrien (ordre d'Adrien, migration 0899, pods/CALYRA.md) : la slide 10 devient l'élément Calyra « Meal Prepping » au même tier, une photo de repas de la banque et le logo de Calyra ; le reste du post est inchangé. Chiffres de repas donnés comme estimations, jamais garantis. Titre anglais changé de « hobbies tierlist for optimal health » en « hobbies ranked for optimal health » : BLEO refuse une accroche déjà dans le label.",
  "slides": [
   {
    "type": "couverture",
@@ -383,42 +383,42 @@
    }
   },
   {
-   "type": "atala",
-   "photo": "images/banque/hb-course.jpg",
+   "type": "calyra",
+   "photo": "images/banque/cy-008.jpg",
+   "format": "carre",
    "cadrage": {
     "y": 0.5
    },
    "en": {
     "tier": "S",
-    "nom": "Running",
+    "nom": "Meal Prepping",
     "paragraphes": [
-     "Your heart, lungs, legs and mood all get better, and you only need shoes and a door.",
-     "The hard part is the pace. I use a running coach app like Atala, which shows mine next to the plan."
+     "An hour on Sunday, five lunches ready. You eat better all week without thinking about it.",
+     "I snap each box with the Calyra app once, and I know the calories and protein of my whole week."
     ]
    },
-   "format": "carre",
    "it": {
     "tier": "S",
-    "nom": "Correre",
+    "nom": "Preparare i Pasti",
     "paragraphes": [
-     "Cuore, polmoni, gambe e umore migliorano, e ti bastano scarpe e una porta.",
-     "Il difficile è il ritmo. Uso un'app con coach per la corsa come Atala, che mostra il mio accanto a quello del piano."
+     "Un'ora la domenica, cinque pranzi pronti. Mangi meglio tutta la settimana senza pensarci.",
+     "Fotografo ogni contenitore una volta con l'app Calyra e conosco calorie e proteine di tutta la settimana."
     ]
    },
    "hu": {
     "tier": "S",
-    "nom": "Futás",
+    "nom": "Előre Főzés",
     "paragraphes": [
-     "A szíved, a tüdőd, a lábad és a hangulatod is jobb lesz, és csak egy cipő meg egy ajtó kell hozzá.",
-     "A nehéz rész a tempó. Egy futóedző appot használok, mint az Atala, ami a tervezett mellett mutatja az enyémet."
+     "Egy óra vasárnap, öt ebéd kész. Egész héten jobban eszel, gondolkodás nélkül.",
+     "Minden dobozt egyszer lefotózok a Calyra alkalmazással, és tudom az egész hetem kalóriáját és fehérjéjét."
     ]
    },
    "sr": {
     "tier": "S",
-    "nom": "Trčanje",
+    "nom": "Spremanje Obroka Unapred",
     "paragraphes": [
-     "Srce, pluća, noge i raspoloženje postaju bolji, a trebaju ti samo patike i vrata.",
-     "Teški deo je tempo. Koristim aplikaciju sa trenerom za trčanje kao što je Atala, koja pokazuje moj tempo pored planiranog."
+     "Sat vremena nedeljom, pet ručkova spremno. Celu nedelju jedeš bolje bez razmišljanja.",
+     "Svaku kutiju jednom slikam aplikacijom Calyra i znam kalorije i proteine za celu nedelju."
     ]
    }
   },

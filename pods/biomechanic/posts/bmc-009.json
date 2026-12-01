@@ -1,5 +1,5 @@
 {
- "id": "bm-009",
+ "id": "bmc-009",
  "type_bleo": "full_test",
  "source": {
   "url": "https://www.tiktok.com/@thebiomechanic/photo/7698426564106554646",
@@ -8,7 +8,7 @@
   "accroche": "Morning Tierlist For Optimal Health (Science based)"
  },
  "titre": {
-  "en": "weekend tierlist for optimal health",
+  "en": "weekend habits ranked for optimal health",
   "it": "tierlist del weekend per una salute ottimale",
   "hu": "hétvége tierlist az optimális egészségért",
   "sr": "tierlista vikenda za optimalno zdravlje"
@@ -32,10 +32,10 @@
   "images/banque/we-muscu.jpg": "33c693ee-62ec-4844-8ad0-e24030a49690",
   "images/banque/we-picnic.jpg": "2b7d7f03-c01a-4772-b8c2-55d78bbc4dcc",
   "images/banque/we-rando.jpg": "c0ed1bde-5753-426a-be87-f03820b5d5c4",
-  "images/banque/we-longue.jpg": "7a7931d2-69ad-4898-ab62-e7e752b2f918",
-  "images/banque/we-lac.jpg": "0c07266a-3ba3-450d-8604-4b62d08d5504"
+  "images/banque/we-lac.jpg": "0c07266a-3ba3-450d-8604-4b62d08d5504",
+  "images/banque/cy-009.jpg": "5b5c288b-0e70-4c79-9001-6bbc99b7b461"
  },
- "notes": "Full test du 24/11 : « Weekend Tierlist For Optimal Health (Science based) », idée de sujet de l'AGENT.md ; même format et famille que son tube « Morning Tierlist » (718 k, 19/10), source gardée pour mémoire. Croquis de couverture neuf (weekend.jpg, Seedream). 11 slides. Slide Atala (10) : le premier S tier « A Long, Easy Run », des coureuses de la banque et le logo d'Atala. Texte selon placement_atala : voix TOUCHE PERSO (hook de 6 mots), un seul argument : la sortie longue prévue dans la semaine, qui augmente petit à petit ; version « cta I' ». Faits : décalage du week-end (social jetlag, Wittmann 2006) ; sédentarité ; liens sociaux et mortalité (Holt-Lunstad 2010) ; renforcement et santé musculaire et osseuse ; lumière du jour et horloge interne ; la sortie longue développe l'endurance aérobie (principe d'entraînement). Rien de médical.",
+ "notes": "Full test du 24/11 : « Weekend Tierlist For Optimal Health (Science based) », idée de sujet de l'AGENT.md ; même format et famille que son tube « Morning Tierlist » (718 k, 19/10), source gardée pour mémoire. Croquis de couverture neuf (weekend.jpg, Seedream). 11 slides. Slide Atala (10) : le premier S tier « A Long, Easy Run », des coureuses de la banque et le logo d'Atala. Texte selon placement_atala : voix TOUCHE PERSO (hook de 6 mots), un seul argument : la sortie longue prévue dans la semaine, qui augmente petit à petit ; version « cta I' ». Faits : décalage du week-end (social jetlag, Wittmann 2006) ; sédentarité ; liens sociaux et mortalité (Holt-Lunstad 2010) ; renforcement et santé musculaire et osseuse ; lumière du jour et horloge interne ; la sortie longue développe l'endurance aérobie (principe d'entraînement). Rien de médical. | 01/12 : Atala remplacée par Calyra ; redéposé comme post neuf bmc-009 (le bm-009 validé servait Atala, qui est en pause), sans logo à la demande d'Adrien (ordre d'Adrien, migration 0899, pods/CALYRA.md) : la slide 10 devient l'élément Calyra « A Sunday Meal Prep » au même tier, une photo de repas de la banque et le logo de Calyra ; le reste du post est inchangé. Chiffres de repas donnés comme estimations, jamais garantis. Titre anglais changé de « weekend tierlist for optimal health » en « weekend habits ranked for optimal health » : BLEO refuse une accroche déjà dans le label.",
  "slides": [
   {
    "type": "couverture",
@@ -383,42 +383,42 @@
    }
   },
   {
-   "type": "atala",
-   "photo": "images/banque/we-longue.jpg",
+   "type": "calyra",
+   "photo": "images/banque/cy-009.jpg",
+   "format": "carre",
    "cadrage": {
     "y": 0.5
    },
    "en": {
     "tier": "S",
-    "nom": "A Long, Easy Run",
+    "nom": "A Sunday Meal Prep",
     "paragraphes": [
-     "A slow long run builds your endurance more than any other session, and it clears your head.",
-     "Mine is on Saturdays. I follow a running coach app like Atala, which sets how far, week by week."
+     "One calm hour in the kitchen, and the busy week ahead already has good food in it.",
+     "I snap the boxes with the Calyra app, so every lunch already shows its calories and protein."
     ]
    },
-   "format": "carre",
    "it": {
     "tier": "S",
-    "nom": "Un Lungo Lento",
+    "nom": "Il Meal Prep della Domenica",
     "paragraphes": [
-     "Un lungo lento costruisce la resistenza più di ogni altra seduta, e ti svuota la testa.",
-     "Il mio è il sabato. Seguo un'app con coach per la corsa come Atala, che decide quanto lungo, settimana dopo settimana."
+     "Un'ora tranquilla in cucina, e la settimana piena ha già del buon cibo dentro.",
+     "Fotografo i contenitori con l'app Calyra, così ogni pranzo mostra già calorie e proteine."
     ]
    },
    "hu": {
     "tier": "S",
-    "nom": "Hosszú, Könnyű Futás",
+    "nom": "Vasárnapi Előre Főzés",
     "paragraphes": [
-     "Egy lassú hosszú futás minden más edzésnél jobban építi az állóképességet, és kitisztítja a fejed.",
-     "Nálam szombaton van. Egy futóedző appot követek, mint az Atala, ami hétről hétre megadja a távot."
+     "Egy nyugodt óra a konyhában, és a zsúfolt hétben már ott a jó étel.",
+     "Lefotózom a dobozokat a Calyra alkalmazással, így minden ebédnél látszik a kalória és a fehérje."
     ]
    },
    "sr": {
     "tier": "S",
-    "nom": "Dugo, Lagano Trčanje",
+    "nom": "Nedeljna Priprema Obroka",
     "paragraphes": [
-     "Sporo dugo trčanje gradi izdržljivost više od bilo kog drugog treninga i razbistri glavu.",
-     "Moje je subotom. Pratim aplikaciju sa trenerom za trčanje kao što je Atala, koja iz nedelje u nedelju određuje dužinu."
+     "Jedan miran sat u kuhinji, i naporna nedelja već ima dobru hranu u sebi.",
+     "Slikam kutije aplikacijom Calyra, pa svaki ručak već pokazuje kalorije i proteine."
     ]
    }
   },

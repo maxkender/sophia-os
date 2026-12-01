@@ -1,5 +1,5 @@
 {
- "id": "bm-014",
+ "id": "bmc-014",
  "type_bleo": "full_test",
  "source": {
   "url": "https://www.tiktok.com/@thebiomechanic/photo/7695054241534168342",
@@ -8,7 +8,7 @@
   "accroche": "Sports Tierlist For Optimal Health (Science based)"
  },
  "titre": {
-  "en": "running surface tierlist for optimal health",
+  "en": "running surfaces ranked for optimal health",
   "it": "tierlist delle superfici per una salute ottimale",
   "hu": "futófelület tierlist az optimális egészségért",
   "sr": "tierlista podloga za optimalno zdravlje",
@@ -39,10 +39,10 @@
   "images/banque/sf-piste.jpg": "0da9a6fa-1ea2-488a-ab02-f037e8d4d003",
   "images/banque/sf-gravier.jpg": "0b7a634c-e646-469b-a747-9da6b047d217",
   "images/banque/sf-herbe.jpg": "2000d9a6-49ae-4a21-affb-4d110119fb51",
-  "images/banque/sf-foret.jpg": "1a7d7c63-385c-411b-825c-f914dfd61bb8",
-  "images/banque/sf-mix.jpg": "0796eb0a-cad8-4ab8-8291-ded78d671cd7"
+  "images/banque/sf-mix.jpg": "0796eb0a-cad8-4ab8-8291-ded78d671cd7",
+  "images/banque/cy-014.jpg": "5ded7800-684d-4a5d-8db9-1cd5bd241421"
  },
- "notes": "Full test du 28/11 : « Surface Tierlist For Optimal Health (Science based) », famille « Sports Tierlist » (398 k), sujet course. Source gardée pour mémoire. 7 langues : en, it, hu, sr, et ro, de, tr ouvertes par le palier 1 du label (0874), préparées ce jour (jauge traduite, polices complètes). Croquis : coureurs.jpg (le nouveau croquis Seedream était raté, supprimé). Slide Atala (10) : le premier S tier « Forest Trails », une coureuse en forêt (banque) et le logo d'Atala. Texte selon placement_atala : voix NEUTRE, un seul argument : la semaine complète, quelles sorties restent faciles ; version « cta N' ». Faits : le sable mou augmente le coût énergétique de la course d'environ 1,6 fois (Lejeune et al., J Exp Biol 1998) ; les coureurs ajustent la raideur de leurs jambes à la dureté du sol (Ferris et al., Proc R Soc B 1998), et la dureté du sol n'est pas clairement liée au risque de blessure (revues) ; terrain irrégulier et sollicitation des muscles stabilisateurs du pied et de la cheville ; varier les surfaces répartit les contraintes. Rien de médical : aucune blessure nommée, seulement la prudence (verglas).",
+ "notes": "Full test du 28/11 : « Surface Tierlist For Optimal Health (Science based) », famille « Sports Tierlist » (398 k), sujet course. Source gardée pour mémoire. 7 langues : en, it, hu, sr, et ro, de, tr ouvertes par le palier 1 du label (0874), préparées ce jour (jauge traduite, polices complètes). Croquis : coureurs.jpg (le nouveau croquis Seedream était raté, supprimé). Slide Atala (10) : le premier S tier « Forest Trails », une coureuse en forêt (banque) et le logo d'Atala. Texte selon placement_atala : voix NEUTRE, un seul argument : la semaine complète, quelles sorties restent faciles ; version « cta N' ». Faits : le sable mou augmente le coût énergétique de la course d'environ 1,6 fois (Lejeune et al., J Exp Biol 1998) ; les coureurs ajustent la raideur de leurs jambes à la dureté du sol (Ferris et al., Proc R Soc B 1998), et la dureté du sol n'est pas clairement liée au risque de blessure (revues) ; terrain irrégulier et sollicitation des muscles stabilisateurs du pied et de la cheville ; varier les surfaces répartit les contraintes. Rien de médical : aucune blessure nommée, seulement la prudence (verglas). | 01/12 : Atala remplacée par Calyra ; redéposé comme post neuf bmc-014 (le bm-014 validé servait Atala, qui est en pause), sans logo à la demande d'Adrien (ordre d'Adrien, migration 0899, pods/CALYRA.md) : la slide 11 devient l'élément Calyra « Fueling Long Trail Runs » au même tier, une photo de repas de la banque et le logo de Calyra ; le reste du post est inchangé. Chiffres de repas donnés comme estimations, jamais garantis. Titre anglais changé de « running surface tierlist for optimal health » en « running surfaces ranked for optimal health » : BLEO refuse une accroche déjà dans le label.",
  "slides": [
   {
    "type": "couverture",
@@ -666,66 +666,66 @@
    }
   },
   {
-   "type": "atala",
-   "photo": "images/banque/sf-foret.jpg",
+   "type": "calyra",
+   "photo": "images/banque/cy-014.jpg",
+   "format": "carre",
    "cadrage": {
     "y": 0.5
    },
-   "format": "carre",
    "en": {
     "tier": "S",
-    "nom": "Forest Trails",
+    "nom": "Fueling Long Trail Runs",
     "paragraphes": [
-     "Soft ground, shade, roots and turns. Your whole body works and the run goes by in no time.",
-     "Trails make easy days easy. A running coach app like Atala marks which runs stay easy, so trail days fit right in."
+     "Trails take longer than roads for the same distance, so you burn more and need a real meal after.",
+     "I snap my plate with the Calyra app to check I ate enough carbs and protein to recover."
     ]
    },
    "it": {
     "tier": "S",
-    "nom": "Sentieri nel Bosco",
+    "nom": "Mangiare Dopo i Lunghi nel Bosco",
     "paragraphes": [
-     "Terreno morbido, ombra, radici e curve. Lavora tutto il corpo e la corsa vola.",
-     "I sentieri rendono facili i giorni facili. Un'app con coach per la corsa come Atala segna quali corse restano facili, così i giorni nel bosco ci stanno."
+     "I sentieri richiedono più tempo delle strade a parità di distanza, quindi bruci di più e serve un vero pasto dopo.",
+     "Fotografo il piatto con l'app Calyra per controllare di aver mangiato abbastanza carboidrati e proteine per recuperare."
     ]
    },
    "hu": {
     "tier": "S",
-    "nom": "Erdei Ösvények",
+    "nom": "Étel a Hosszú Terepfutásokhoz",
     "paragraphes": [
-     "Puha talaj, árnyék, gyökerek és kanyarok. Az egész tested dolgozik, és a futás elrepül.",
-     "Az ösvények könnyűvé teszik a könnyű napokat. Egy futóedző app, mint az Atala, jelöli, mely futások maradnak könnyűek, így az erdei napok is beférnek."
+     "Az ösvény ugyanazon a távon tovább tart, mint az út, így többet égetsz, és utána igazi étel kell.",
+     "Lefotózom a tányérom a Calyra alkalmazással, hogy lássam, elég szénhidrátot és fehérjét ettem-e a regenerációhoz."
     ]
    },
    "sr": {
     "tier": "S",
-    "nom": "Šumske Staze",
+    "nom": "Obrok Posle Dugih Staza",
     "paragraphes": [
-     "Meko tlo, hlad, korenje i krivine. Radi celo telo, a trčanje proleti.",
-     "Staze čine lake dane lakim. Aplikacija sa trenerom za trčanje kao što je Atala označi koja trčanja ostaju laka, pa se šumski dani lako uklope."
+     "Staze traju duže od puta za istu razdaljinu, pa trošiš više i posle ti treba pravi obrok.",
+     "Slikam tanjir aplikacijom Calyra da proverim da li sam pojeo dovoljno ugljenih hidrata i proteina za oporavak."
     ]
    },
    "ro": {
     "tier": "S",
-    "nom": "Poteci prin Pădure",
+    "nom": "Mâncare După Alergări Lungi pe Potecă",
     "paragraphes": [
-     "Teren moale, umbră, rădăcini și curbe. Tot corpul lucrează, iar alergarea trece într-o clipă.",
-     "Potecile fac zilele ușoare ușoare. O aplicație de alergare cu antrenor precum Atala marchează ce alergări rămân ușoare, așa că zilele în pădure își găsesc locul."
+     "Potecile durează mai mult decât drumul pentru aceeași distanță, deci arzi mai mult și ai nevoie de o masă adevărată după.",
+     "Îmi fotografiez farfuria cu aplicația Calyra ca să verific dacă am mâncat destui carbohidrați și proteine."
     ]
    },
    "de": {
     "tier": "S",
-    "nom": "Waldwege",
+    "nom": "Essen Nach Langen Trailläufen",
     "paragraphes": [
-     "Weicher Boden, Schatten, Wurzeln und Kurven. Dein ganzer Körper arbeitet und der Lauf vergeht im Nu.",
-     "Trails machen lockere Tage leicht. Eine Lauf-App mit Coach wie Atala markiert, welche Läufe locker bleiben, so passen die Waldtage rein."
+     "Trails dauern bei gleicher Distanz länger als Straßen, du verbrennst mehr und brauchst danach eine echte Mahlzeit.",
+     "Ich fotografiere meinen Teller mit der Calyra-App und sehe, ob ich genug Kohlenhydrate und Eiweiß gegessen habe."
     ]
    },
    "tr": {
     "tier": "S",
-    "nom": "Orman Patikaları",
+    "nom": "Uzun Patika Koşularından Sonra",
     "paragraphes": [
-     "Yumuşak zemin, gölge, kökler ve virajlar. Bütün vücudun çalışır ve koşu bir anda biter.",
-     "Patikalar kolay günleri kolay tutar. Atala gibi koçlu bir koşu uygulaması hangi koşuların kolay kalacağını işaretler, orman günleri de rahatça sığar."
+     "Patikalar aynı mesafede yoldan daha uzun sürer, daha çok yakarsın ve sonrasında gerçek bir öğün gerekir.",
+     "Toparlanmak için yeterli karbonhidrat ve protein yedim mi diye tabağımı Calyra uygulamasıyla fotoğraflarım."
     ]
    }
   },

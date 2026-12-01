@@ -1,5 +1,5 @@
 {
- "id": "bm-001",
+ "id": "bmc-001",
  "source": {
   "url": "https://www.tiktok.com/@thebiomechanic/photo/7695054241534168342",
   "vues": 397500,
@@ -22,7 +22,7 @@
   "titre": "Becha (Sped Up)",
   "url": "https://www.tiktok.com/music/Becha-Sped-Up-7680166793501575185"
  },
- "notes": "Preuve : « Sports Tierlist For Optimal Health (Science based) » de @thebiomechanic (397,5 k vues, 10/10), même famille d'accroche que son tube « Morning Tierlist » (717,6 k) ; même gabarit (couverture : tête au cerveau, titre Playfair, croquis, jauge CORTISOL ; un élément par slide de F à S, nom, deux paragraphes, photo). Slide Atala (11) : le S tier « Easy Zone 2 Runs », une coureuse de la banque (label de course) et le logo d'Atala à côté ; texte réécrit le 20/11 selon le prompt placement_atala (voix TU, forme « a running coach app like Atala », un argument : l'allure, quand ralentir), à la place du cta A. Toutes les photos viennent des banques de course de l'OS (male_run, clean_girl_run, classic_girl_run), demande d'Adrien du 20/11 ; aucune marque lisible. Faits : ~80 % d'entraînement à allure facile chez les athlètes d'endurance (Seiler, polarisé) ; un effort intense dans l'heure avant le coucher peut retarder l'endormissement (Stutz et al., Sports Med 2019), un effort modéré non ; les intervalles améliorent la VO2 max (méta-analyses HIIT) ; la lumière du matin cale l'horloge interne. Rien de médical (pas de complément, pas de produit). Images de couverture : Seedream (images/dessins).",
+ "notes": "Preuve : « Sports Tierlist For Optimal Health (Science based) » de @thebiomechanic (397,5 k vues, 10/10), même famille d'accroche que son tube « Morning Tierlist » (717,6 k) ; même gabarit (couverture : tête au cerveau, titre Playfair, croquis, jauge CORTISOL ; un élément par slide de F à S, nom, deux paragraphes, photo). Slide Atala (11) : le S tier « Easy Zone 2 Runs », une coureuse de la banque (label de course) et le logo d'Atala à côté ; texte réécrit le 20/11 selon le prompt placement_atala (voix TU, forme « a running coach app like Atala », un argument : l'allure, quand ralentir), à la place du cta A. Toutes les photos viennent des banques de course de l'OS (male_run, clean_girl_run, classic_girl_run), demande d'Adrien du 20/11 ; aucune marque lisible. Faits : ~80 % d'entraînement à allure facile chez les athlètes d'endurance (Seiler, polarisé) ; un effort intense dans l'heure avant le coucher peut retarder l'endormissement (Stutz et al., Sports Med 2019), un effort modéré non ; les intervalles améliorent la VO2 max (méta-analyses HIIT) ; la lumière du matin cale l'horloge interne. Rien de médical (pas de complément, pas de produit). Images de couverture : Seedream (images/dessins). | 01/12 : Atala remplacée par Calyra ; redéposé comme post neuf bmc-001 (le bm-001 validé servait Atala, qui est en pause), sans logo à la demande d'Adrien (ordre d'Adrien, migration 0899, pods/CALYRA.md) : la slide 11 devient l'élément Calyra « Eating Enough Around Runs » au même tier, une photo de repas de la banque et le logo de Calyra ; le reste du post est inchangé. Chiffres de repas donnés comme estimations, jamais garantis.",
  "banque": {
   "images/banque/effort-max.jpg": "22c9b504-90cd-429d-ad86-3cec30b6e3c1",
   "images/banque/genou.jpg": "aa8cde8e-3d5f-45f4-a305-62dfa711b638",
@@ -33,8 +33,8 @@
   "images/banque/piste.jpg": "5aadac81-9008-4fe7-9e87-cb8e6d6f901e",
   "images/banque/groupe.jpg": "3955cda1-90eb-458e-baae-1fc4ff4a1dfa",
   "images/banque/lever-soleil.jpg": "24c63301-733c-4750-b5f9-cd0f040261ce",
-  "images/banque/foret.jpg": "c98c9e9a-0651-49e4-b30f-9c0df1a75cbb",
-  "images/banque/repos.jpg": "0f7919eb-6899-49e4-bf31-b2618cf25acf"
+  "images/banque/repos.jpg": "0f7919eb-6899-49e4-bf31-b2618cf25acf",
+  "images/banque/cy-001.jpg": "09434366-cf2c-401b-b1df-fea14d476ec8"
  },
  "slides": [
   {
@@ -422,42 +422,42 @@
    }
   },
   {
-   "type": "atala",
-   "photo": "images/banque/foret.jpg",
+   "type": "calyra",
+   "photo": "images/banque/cy-001.jpg",
    "format": "carre",
    "cadrage": {
-    "y": 0.55
+    "y": 0.5
    },
    "en": {
     "tier": "S",
-    "nom": "Easy Zone 2 Runs",
+    "nom": "Eating Enough Around Runs",
     "paragraphes": [
-     "Running at a pace where you can still hold a conversation. It builds your aerobic base, trains your heart and leaves you fresher, not drained.",
-     "Most runners do them too fast. A running coach app like Atala tells you when to slow down."
+     "Running more means burning more. Many runners under-eat without noticing, and their legs feel heavy for days.",
+     "I snap my plates with the Calyra app to see the calories and protein, so I know I ate enough to recover."
     ]
    },
    "it": {
     "tier": "S",
-    "nom": "Corsa Facile in Zona 2",
+    "nom": "Mangiare Abbastanza",
     "paragraphes": [
-     "Correre a un ritmo in cui riesci ancora a parlare. Costruisce la base aerobica, allena il cuore e ti lascia fresco, non svuotato.",
-     "Quasi tutti la corrono troppo veloce. Un'app con coach per la corsa come Atala ti dice quando rallentare."
+     "Correre di più vuol dire bruciare di più. Molti runner mangiano troppo poco senza accorgersene, e le gambe restano pesanti per giorni.",
+     "Fotografo i miei piatti con l'app Calyra per vedere calorie e proteine, così so di aver mangiato abbastanza per recuperare."
     ]
    },
    "hu": {
     "tier": "S",
-    "nom": "Könnyű Futás a 2-es Zónában",
+    "nom": "Elég Étel a Futások Körül",
     "paragraphes": [
-     "Olyan tempó, amiben még beszélgetni tudsz. Építi az aerob alapot, edzi a szíved, és frissen hagy, nem kimerülten.",
-     "A legtöbben túl gyorsan futják. Egy futóedző app, mint az Atala, megmondja, mikor lassíts."
+     "Több futás több égetést jelent. Sok futó észrevétlenül túl keveset eszik, és napokig nehéz a lába.",
+     "Lefotózom a tányéromat a Calyra alkalmazással, és látom a kalóriát meg a fehérjét, így tudom, hogy eleget ettem."
     ]
    },
    "sr": {
     "tier": "S",
-    "nom": "Lagano Trčanje u Zoni 2",
+    "nom": "Dovoljno Hrane Uz Trčanje",
     "paragraphes": [
-     "Tempo u kojem još možeš da pričaš. Gradi aerobnu bazu, trenira srce i ostavlja te svežim, ne iscrpljenim.",
-     "Većina ga trči prebrzo. Aplikacija sa trenerom za trčanje kao što je Atala ti kaže kad da usporiš."
+     "Više trčanja znači više potrošnje. Mnogi trkači jedu premalo a da ne primete, pa su im noge danima teške.",
+     "Slikam tanjir aplikacijom Calyra da vidim kalorije i proteine, pa znam da sam pojeo dovoljno za oporavak."
     ]
    }
   },

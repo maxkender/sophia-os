@@ -14,7 +14,8 @@
   "pt-BR": "Iceberg de hobbies de superdotado",
   "tr": "Üstün yeteneklilerin hobi buzdağı",
   "sv": "Isberget av särbegåvade hobbyer",
-  "nl": "IJsberg van hoogbegaafde hobby's"
+  "nl": "IJsberg van hoogbegaafde hobby's",
+  "hu": "A tehetséges gyerekek hobbijainak jéghegye"
  },
  "legendes": {
   "en": "#iceberg #hobbies #giftedkid #lockedin #selfimprovement",
@@ -23,7 +24,8 @@
   "pt-BR": "#iceberg #hobbies #superdotado #autoconhecimento",
   "tr": "#buzdağı #hobi #üstünyetenekli #kişiselgelişim",
   "sv": "#isberg #hobbyer #särbegåvad #självutveckling",
-  "nl": "#ijsberg #hobbys #hoogbegaafd #zelfontwikkeling"
+  "nl": "#ijsberg #hobbys #hoogbegaafd #zelfontwikkeling",
+  "hu": "#jéghegy #hobbi #tehetséges #önfejlesztés"
  },
  "musique": {
   "titre": "original sound - 432pa.hp",
@@ -60,6 +62,11 @@
    "nl": {
     "haut": "IJsberg van",
     "bas": "hoogbegaafde hobby's"
+   },
+   "hu": {
+    "haut": "A tehetséges gyerek",
+    "bas": "hobbik jéghegye",
+    "variante": 6
    }
   },
   {
@@ -617,6 +624,85 @@
      ]
     ],
     "question": "oneens?"
+   },
+   "hu": {
+    "etages": [
+     [
+      {
+       "t": "olvasás",
+       "image": "images/objets/pile-livres.png"
+      },
+      {
+       "t": "vázlatrajz",
+       "image": "images/objets/carnet-croquis.png"
+      },
+      {
+       "t": "zongora",
+       "image": "images/objets/piano.png"
+      },
+      {
+       "t": "dokufilmek",
+       "image": "images/objets/tele-vintage.png"
+      }
+     ],
+     [
+      {
+       "t": "sakk",
+       "image": "images/objets/pion-echecs.png"
+      },
+      {
+       "t": "vitakör",
+       "image": "images/objets/pupitre.png"
+      },
+      {
+       "t": "napi sophia",
+       "image": "sophia"
+      },
+      {
+       "t": "görög mitológia",
+       "image": "images/objets/amphore.png"
+      }
+     ],
+     [
+      {
+       "t": "programozás",
+       "image": "images/objets/ordinateur.png"
+      },
+      {
+       "t": "csillagászat",
+       "image": "images/objets/telescope.png"
+      },
+      {
+       "t": "latintanulás",
+       "image": "images/objets/buste-romain.png"
+      },
+      {
+       "t": "versírás",
+       "image": "images/objets/plume.png"
+      }
+     ],
+     [
+      {
+       "t": "középkori történelem",
+       "image": "images/objets/heaume.png"
+      },
+      {
+       "t": "filozófia hajnali 3-kor",
+       "image": "images/objets/bougie.png"
+      },
+      {
+       "t": "lexikonok olvasása",
+       "image": "images/objets/livre-ancien.png"
+      }
+     ],
+     [
+      {
+       "t": "befejezetlen projektek",
+       "image": "images/objets/papiers-froisses.png"
+      }
+     ]
+    ],
+    "question": "nem értesz egyet?"
    }
   }
  ]

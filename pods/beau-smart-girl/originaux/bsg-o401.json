@@ -1,0 +1,54 @@
+{
+  "source_id": "bsg-o401",
+  "type_bleo": "full_test",
+  "titre": "les monuments de paris et leur anecdote méconnue #paris #monuments #pourtoi",
+  "musique_titre": "Touch daft punk",
+  "musique_url": "https://www.tiktok.com/music/touch-daft-punk-6933882638743063297",
+  "inspirations": [],
+  "notes": "full test. Accroche jamais faite chez nous, sans thème gagnant connu du label. cta B. Faits vérifiés : https://en.wikipedia.org/wiki/Eiffel_Tower (plus haute structure jusqu'en 1930) ; Pont-Neuf (12/11) ; Louvre (9/11). Routine du 1/12 sur BLEO (par_jour 18 ; angle de placement du label lu avec node ../angle.mjs et appliqué à la slide Sophia ; toute la banque d'images, slide Sophia jamais sur une personne reconnaissable ni sur une appli concurrente ; son en rotation ; validation automatique à 1 h, donc aperçus relus avant dépôt). Jauge : 5 full tests et 13 déclinaisons ; seules les lignes 1 et 2 de la boîte se déclinent (une par thème et par jour), donc 2 déclinaisons et 16 full tests. Lignes sautées : 3, 11, 14 à 16 (« backed by science »), 4 et 6 (accroches de plus de 120 caractères), 5 (accroche exigée bancale), 7 (« tinas ai »), 8 (« neurosciences »), 9 (« je notes »), 10 (« ge things »), 12 (« enterimarnt »), 13 (« other then »).",
+  "slides": [
+    {
+      "position": 1,
+      "media_id": "20720ba0",
+      "texte_overlay": "les monuments de paris\net leur anecdote méconnue",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    },
+    {
+      "position": 2,
+      "media_id": "ed24c037",
+      "texte_overlay": "1. la tour eiffel\n\nce matin, j'ai appris que la tour eiffel a été la plus haute structure du monde jusqu'en 1930.\nje l'ai regardée autrement.",
+      "texte_sophia": "1. la tour eiffel\n\nce matin, l'appli Sophia m'a appris que la tour eiffel a été la plus haute structure du monde jusqu'en 1930.\nje l'ai regardée autrement.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    },
+    {
+      "position": 3,
+      "media_id": "35b282ed",
+      "texte_overlay": "2. le pont-neuf\n\nmalgré son nom,\nle plus vieux pont de paris sur la seine.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    },
+    {
+      "position": 4,
+      "media_id": "f3ec8cc2",
+      "texte_overlay": "3. le louvre\n\nun palais royal\navant de devenir un musée.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    },
+    {
+      "position": 5,
+      "media_id": "cf5289d7",
+      "texte_overlay": "4. le panthéon\n\nd'abord une église,\npuis un lieu pour les grands hommes.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    },
+    {
+      "position": 6,
+      "media_id": "f2867654",
+      "texte_overlay": "5. l'arc de triomphe\n\nsous la voûte,\nla tombe du soldat inconnu.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    },
+    {
+      "position": 7,
+      "media_id": "32f7974f",
+      "texte_overlay": "c'est quoi ton monument préféré ?",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    }
+  ]
+}

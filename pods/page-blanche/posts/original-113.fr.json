@@ -21,12 +21,12 @@
    "images": {
     "I1": {
      "remplacer": {
-      "source": "sources/os_034f34be.jpg",
+      "source": "sources/os_11287cde.jpg",
       "boite": [
        0,
        0,
-       1760,
-       2368
+       2368,
+       1760
       ]
      }
     }
@@ -38,14 +38,14 @@
      "en": [
       "try body doubling"
      ],
-     "texte": "un bain chaud [[avec un livre]]"
+     "texte": "une douche chaude, puis [[un livre au lit]]"
     },
     "T2": {
      "en": [
       "work next to someone else, a friend on facetime,",
       "a library, a café full of people"
      ],
-     "texte": "lumière tamisée, une tisane sur le bord, un livre que t'as pas peur de mouiller, le tel dans une autre pièce"
+     "texte": "un pyjama tout doux, une petite lampe, un livre qui te donne envie, le tel qui charge dans une autre pièce"
     },
     "T3": {
      "en": [
@@ -54,7 +54,7 @@
       "way easier to start",
       "and stay on task"
      ],
-     "texte": "l'eau te ralentit et les pages [[t'occupent les mains]]"
+     "texte": "la douche te ralentit et le livre [[t'occupe les mains]]"
     },
     "T4": {
      "en": [
@@ -65,18 +65,18 @@
       "can't make yourself",
       "start"
      ],
-     "texte": "quand tu sors, t'as chaud, t'as sommeil, et t'as lu [[un chapitre entier]] au lieu de scroller une heure"
+     "texte": "tu t'endors au chaud, au milieu [[d'un vrai chapitre]] au lieu d'un fil sans fin"
     }
    },
    "images": {
     "I1": {
      "remplacer": {
-      "source": "sources/os_00736c3e.jpg",
+      "source": "sources/os_03299b03.jpg",
       "boite": [
        0,
        0,
-       1760,
-       2368
+       832,
+       1248
       ]
      }
     }
@@ -124,12 +124,12 @@
    "images": {
     "I1": {
      "remplacer": {
-      "source": "sources/os_049eef13.jpg",
+      "source": "sources/os_00909c1a.jpg",
       "boite": [
        0,
        0,
-       1504,
-       2784
+       2368,
+       1760
       ]
      }
     }
@@ -141,7 +141,7 @@
      "en": [
       "write it down the second you think of it"
      ],
-     "texte": "laisse [[un puzzle]] sur la table"
+     "texte": "fais [[des mots croisés ou un sudoku]]"
     },
     "T2": {
      "en": [
@@ -149,7 +149,7 @@
       "don't write it down right away, it's gone in 30",
       "seconds"
      ],
-     "texte": "un 500 pièces suffit. mets de la musique, commence par les bords et dis-toi [[encore dix pièces]]"
+     "texte": "un stylo, une grille, un truc chaud à boire. une case te bloque ? passe et dis-toi [[encore une ligne]]"
     },
     "T3": {
      "en": [
@@ -164,18 +164,18 @@
       "stop trying to remember",
       "everything."
      ],
-     "texte": "et le lendemain soir il est toujours là, [[à t'attendre à la place du feed]]"
+     "texte": "et la grille pas finie t'attend demain, [[à la place du feed]]"
     }
    },
    "images": {
     "I1": {
      "remplacer": {
-      "source": "sources/os_0088e5f9.jpg",
+      "source": "sources/os_069f4e51.jpg",
       "boite": [
        0,
        0,
-       1760,
-       2368
+       2368,
+       1760
       ]
      }
     }

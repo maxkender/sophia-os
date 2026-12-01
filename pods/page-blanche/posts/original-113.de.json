@@ -21,12 +21,12 @@
    "images": {
     "I1": {
      "remplacer": {
-      "source": "sources/os_01a898ee.jpg",
+      "source": "sources/os_098497fd.jpg",
       "boite": [
        0,
        0,
-       1760,
-       2368
+       2368,
+       1760
       ]
      }
     }
@@ -38,14 +38,14 @@
      "en": [
       "try body doubling"
      ],
-     "texte": "ein heißes bad [[mit einem buch]]"
+     "texte": "heiß duschen, dann [[ein buch im bett]]"
     },
     "T2": {
      "en": [
       "work next to someone else, a friend on facetime,",
       "a library, a café full of people"
      ],
-     "texte": "gedimmtes licht, ein tee am wannenrand, ein buch, das nass werden darf, das handy im anderen zimmer"
+     "texte": "ein weicher pyjama, eine kleine lampe, ein buch, auf das du lust hast, das handy lädt im anderen zimmer"
     },
     "T3": {
      "en": [
@@ -54,7 +54,7 @@
       "way easier to start",
       "and stay on task"
      ],
-     "texte": "das wasser bremst dich runter und die seiten [[beschäftigen deine hände]]"
+     "texte": "die dusche bremst dich runter und das buch [[beschäftigt deine hände]]"
     },
     "T4": {
      "en": [
@@ -65,18 +65,18 @@
       "can't make yourself",
       "start"
      ],
-     "texte": "danach ist dir warm, du bist müde und hast [[ein ganzes kapitel]] gelesen statt eine stunde zu scrollen"
+     "texte": "du schläfst warm ein, mitten in [[einem echten kapitel]] statt mitten im endlosen feed"
     }
    },
    "images": {
     "I1": {
      "remplacer": {
-      "source": "sources/os_00736c3e.jpg",
+      "source": "sources/os_03299b03.jpg",
       "boite": [
        0,
        0,
-       1760,
-       2368
+       832,
+       1248
       ]
      }
     }
@@ -124,12 +124,12 @@
    "images": {
     "I1": {
      "remplacer": {
-      "source": "sources/os_049eef13.jpg",
+      "source": "sources/os_00909c1a.jpg",
       "boite": [
        0,
        0,
-       1504,
-       2784
+       2368,
+       1760
       ]
      }
     }
@@ -141,7 +141,7 @@
      "en": [
       "write it down the second you think of it"
      ],
-     "texte": "leg [[ein puzzle]] auf den tisch"
+     "texte": "lös [[ein kreuzworträtsel oder sudoku]]"
     },
     "T2": {
      "en": [
@@ -149,7 +149,7 @@
       "don't write it down right away, it's gone in 30",
       "seconds"
      ],
-     "texte": "500 teile reichen. musik an, zuerst die ränder, und sag dir [[nur noch zehn teile]]"
+     "texte": "ein stift, ein raster auf papier, was warmes zu trinken. ein feld klemmt? überspring es und sag dir [[nur noch eine zeile]]"
     },
     "T3": {
      "en": [
@@ -164,18 +164,18 @@
       "stop trying to remember",
       "everything."
      ],
-     "texte": "und am nächsten abend liegt es noch da und [[wartet auf dich statt dem feed]]"
+     "texte": "und das halbe rätsel wartet morgen noch auf dich. [[besser als jeder feed]]"
     }
    },
    "images": {
     "I1": {
      "remplacer": {
-      "source": "sources/os_0088e5f9.jpg",
+      "source": "sources/os_069f4e51.jpg",
       "boite": [
        0,
        0,
-       1760,
-       2368
+       2368,
+       1760
       ]
      }
     }
@@ -187,7 +187,7 @@
      "en": [
       "dont scroll 1 hour before sleep"
      ],
-     "texte": "eine [[5-minuten-lektion]] vorm schlafen"
+     "texte": "[[5-minuten-lektion]] vorm schlafen"
     },
     "T2": {
      "en": [

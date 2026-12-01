@@ -8643,6 +8643,32 @@
    "notes": "declinaison G2 de var-grille-1, cta B",
    "type_bleo": "declinaison",
    "parent_contenu_id": "dc0ff750-fbd0-4c3a-bdb8-cfccf8744c9d"
+  },
+  {
+   "post_id": "original-113",
+   "url": "",
+   "publie_le": null,
+   "vues": null,
+   "slides": 6,
+   "legende": "#soir #doomscroll #routine",
+   "musique": {
+    "titre": "original sound",
+    "auteur": "levxpiano",
+    "original": true,
+    "id": "7636068211729599264",
+    "url_tiktok": "https://www.tiktok.com/music/x-7636068211729599264"
+   },
+   "statut": "original",
+   "composition": {
+    "1": "7710658274160430358_1",
+    "2": "7712142199261154582_2",
+    "3": "7710658274160430358_2",
+    "4": "7712142199261154582_6",
+    "5": "7683630825610513686_5",
+    "6": "7710658274160430358_6"
+   },
+   "notes": "full test BLEO, cta A",
+   "type_bleo": "full_test"
   }
  ]
 }

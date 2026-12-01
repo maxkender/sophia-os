@@ -21,12 +21,12 @@
    "images": {
     "I1": {
      "remplacer": {
-      "source": "sources/os_0278531a.jpg",
+      "source": "sources/os_0acfe446.jpg",
       "boite": [
        0,
        0,
-       1760,
-       2368
+       2368,
+       1760
       ]
      }
     }
@@ -38,14 +38,14 @@
      "en": [
       "try body doubling"
      ],
-     "texte": "a hot bath [[with a book]]"
+     "texte": "a hot shower, then [[a book in bed]]"
     },
     "T2": {
      "en": [
       "work next to someone else, a friend on facetime,",
       "a library, a café full of people"
      ],
-     "texte": "lights low, a warm drink on the edge, a book you don't mind getting wet, phone in another room"
+     "texte": "warm pyjamas, one small lamp, a book you actually want to read, phone charging in another room"
     },
     "T3": {
      "en": [
@@ -54,7 +54,7 @@
       "way easier to start",
       "and stay on task"
      ],
-     "texte": "the water slows you down and the pages [[keep your hands busy]]"
+     "texte": "the shower slows you down and the book [[keeps your hands busy]]"
     },
     "T4": {
      "en": [
@@ -65,18 +65,18 @@
       "can't make yourself",
       "start"
      ],
-     "texte": "when you get out you're warm, sleepy, and you've read [[a whole chapter]] instead of scrolling for an hour"
+     "texte": "you fall asleep warm, halfway through [[a real chapter]] instead of halfway through an endless feed"
     }
    },
    "images": {
     "I1": {
      "remplacer": {
-      "source": "sources/os_00736c3e.jpg",
+      "source": "sources/os_03299b03.jpg",
       "boite": [
        0,
        0,
-       1760,
-       2368
+       832,
+       1248
       ]
      }
     }
@@ -124,12 +124,12 @@
    "images": {
     "I1": {
      "remplacer": {
-      "source": "sources/os_049eef13.jpg",
+      "source": "sources/os_00909c1a.jpg",
       "boite": [
        0,
        0,
-       1504,
-       2784
+       2368,
+       1760
       ]
      }
     }
@@ -141,7 +141,7 @@
      "en": [
       "write it down the second you think of it"
      ],
-     "texte": "leave [[a puzzle]] on the table"
+     "texte": "do [[a crossword or a sudoku]]"
     },
     "T2": {
      "en": [
@@ -149,7 +149,7 @@
       "don't write it down right away, it's gone in 30",
       "seconds"
      ],
-     "texte": "500 pieces is plenty. put some music on, do the edges first and tell yourself [[just ten more pieces]]"
+     "texte": "a pen, a paper grid, a hot drink. stuck on one? skip it and tell yourself [[just one more line]]"
     },
     "T3": {
      "en": [
@@ -164,18 +164,18 @@
       "stop trying to remember",
       "everything."
      ],
-     "texte": "and the next night it's still there, [[waiting for you instead of the feed]]"
+     "texte": "and the unfinished grid is still there tomorrow, [[waiting for you instead of the feed]]"
     }
    },
    "images": {
     "I1": {
      "remplacer": {
-      "source": "sources/os_0088e5f9.jpg",
+      "source": "sources/os_069f4e51.jpg",
       "boite": [
        0,
        0,
-       1760,
-       2368
+       2368,
+       1760
       ]
      }
     }

@@ -3,8 +3,14 @@
 // vient de l'environnement.
 
 export const POD = "remakes_louaannee";
-/** Le compte modèle : @louaannee_healthy (en français, 553 abonnés), ses diaporamas d'idées de snacks et de repas sains (« INSPI SNACKS HEALTHY ») avec un compteur de calories en photo (Ora) sur sa dernière slide. */
-export const COMPTES_SOURCE = ["louaannee_healthy"] as const;
+/**
+ * Les comptes modèles : @louaannee_healthy (en français, 553 abonnés), ses diaporamas d'idées de snacks et de repas
+ * sains (« INSPI SNACKS HEALTHY ») avec un compteur de calories en photo (Ora) sur sa dernière slide ; et depuis le
+ * 01/12 (Adrien : « rajoute ce compte sur le podz qui met des photos de bouffe avant une dernière page sur Calyra »)
+ * @thatgirlvaultco (en anglais, 14,2 k abonnés), ses « healthy alternatives for your cravings » (3,9 M vues) : une envie
+ * en haut, son alternative saine en bas, en texte de TikTok ; chez nous, une page Calyra ajoutée à la fin.
+ */
+export const COMPTES_SOURCE = ["louaannee_healthy", "thatgirlvaultco"] as const;
 /** L'appli servie : Calyra (compteur de calories et de macros en photo), id du catalogue de l'OS. */
 export const APPLICATION = { slug: "calyra", id: "00000000-0000-4000-8000-000000000006", nom: "Calyra" } as const;
 /**
@@ -16,7 +22,7 @@ export const APPLICATION = { slug: "calyra", id: "00000000-0000-4000-8000-000000
  * Au palier 2 (14 langues), l'OS en ouvre 7 de plus : `npm run boite` les montre « à PRÉPARER ».
  */
 export const LANGUES = ["fr", "en", "hu", "sr", "it", "ro", "pt-BR"] as const;
-/** La langue du deck de base déposé (l'OS l'exige dans `decks`). */
+/** La langue du deck de base déposé (l'OS l'exige dans `decks`) : le français de @louaannee_healthy ; un post de @thatgirlvaultco donne la sienne (`langue_source: "en"`). */
 export const LANGUE_SOURCE = "fr";
 
 const URL_DEFAUT = "https://mbikecieskoobeizixig.supabase.co";

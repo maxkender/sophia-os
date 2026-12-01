@@ -1,16 +1,26 @@
-// Le rendu des remakes de @louaannee_healthy (Calyra).
+// Le rendu des remakes de @louaannee_healthy et de @thatgirlvaultco (Calyra).
 //
 // Demande d'Adrien du 01/12 : « seul changement c'est la dernière slide,
-// parler de Calyra à la place d'Ora ». Sans IA : on part de SES slides
-// (9:16, ramenées à 1080 × 1920 par `npm run source`) ; ses photos de plats
-// restent au pixel près. Seuls ses TEXTES sont réécrits dans la langue du
-// compte, et seule sa slide d'appli change de fond :
+// parler de Calyra à la place d'Ora », puis « rajoute ce compte
+// (@thatgirlvaultco) sur le podz qui met des photos de bouffe avant une
+// dernière page sur Calyra ». Sans IA : on part de LEURS slides (9:16,
+// ramenées à 1080 × 1920 par `npm run source`) ; leurs photos de plats
+// restent au pixel près. Seuls leurs TEXTES sont réécrits dans la langue du
+// compte, et seule la dernière slide (sa slide d'appli, ou une page ajoutée
+// sur une photo de la banque de l'OS) parle de Calyra :
 // - `legende` : la petite légende blanche posée sur la photo (« carottes &
 //   houmous »), en EB Garamond espacé, centrée, avec une ombre douce ;
 // - `titre` : le titre blanc en gras de la couverture (« INSPI SNACKS
 //   HEALTHY »), en TikTok Sans, en capitales ;
 // - `texte` : le texte noir cerné de blanc de sa slide d'appli (« n'oublie
 //   pas de tracker tes macros ! »), en TikTok Sans ;
+// - `tiktok` : le texte « Classique » de TikTok que pose @thatgirlvaultco
+//   (« burger », « homemade burger bowl »), blanc, en TikTok Sans SemiBold
+//   serré, centré, avec l'ombre légère de TikTok. `ancien` donne SON texte :
+//   il est recalé au pixel sur sa slide (sa police, sa taille, sa place), et
+//   seuls les pixels de ses lettres (et leur ombre) sont refaits ; le nouveau
+//   texte prend sa place et sa taille. Dans sa langue, un texte inchangé
+//   garde ses pixels (rien n'est effacé ni réécrit) ;
 // - `calyra` : la vraie capture de Calyra (l'accueil et sa carte calories et
 //   macros), libellés réécrits dans la langue, inclinée comme ses téléphones ;
 // - `image` : une de ses photos qu'on ne reprend pas (une célébrité, une
@@ -24,7 +34,12 @@
 // - "rangs" (défaut du texte de la slide d'appli) : chaque rangée reprend la
 //   couleur des bords de la zone (son fond uni, son dégradé) ;
 // - [dx, dy] : on recopie la photo décalée de (dx, dy), bords fondus (un
-//   texte gras sur une texture : le bois de sa planche).
+//   texte gras sur une texture : le bois de sa planche) ;
+// - "police" (défaut d'une zone qui a son `ancien`) : la forme exacte de ses
+//   lettres (sa police recalée sur sa slide), élargie de son ombre, refaite
+//   à partir de la photo décalée de `decalage` (la texture d'à côté : des
+//   frites, une salade), ou de ses voisins sans `decalage` (un fond lisse) ;
+// - "aucun" : rien n'est effacé (un texte posé sur une page ajoutée).
 // Coordonnées en 1080 × 1920, la sortie aussi. Un texte qui ne tient pas
 // dans sa zone (même réduit) arrête le rendu.
 
@@ -42,16 +57,18 @@ export const LOGO_CALYRA = "assets/calyra/logo.png";
 
 type Style = { police: string; taille: number; espace: number; pas: number; min: number; lignes: number; casse?: "majuscules" };
 /** Ses réglages, mesurés sur ses slides (01/12). */
-const STYLE: Record<"legende" | "titre" | "texte", Style> = {
+const STYLE: Record<"legende" | "titre" | "texte" | "tiktok", Style> = {
   legende: { police: POLICE.legende, taille: 31, espace: 0.07, pas: 1.27, min: 0.72, lignes: 6 },
   titre: { police: POLICE.gras, taille: 44, espace: 0.01, pas: 1.12, min: 0.7, lignes: 3, casse: "majuscules" },
   texte: { police: POLICE.gras, taille: 62, espace: -0.015, pas: 1.18, min: 0.7, lignes: 4 },
+  // @thatgirlvaultco (01/12) : « homemade burger bowl » fait 706 px de large en 66 px (SemiBold serré), interligne 1,13.
+  tiktok: { police: POLICE.gras, taille: 67, espace: -0.035, pas: 1.13, min: 0.62, lignes: 3 },
 };
 
-export type Effacement = "masque" | "rangs" | [number, number];
+export type Effacement = "masque" | "rangs" | "police" | "aucun" | [number, number];
 export type Zone = {
   id: string;
-  type: "legende" | "titre" | "texte" | "calyra" | "image" | "masque" | "efface" | "flou";
+  type: "legende" | "titre" | "texte" | "tiktok" | "calyra" | "image" | "masque" | "efface" | "flou";
   /** x, y, largeur, hauteur, dans sa slide (1080 × 1920). */
   box: [number, number, number, number];
   /** Taille de départ ; sinon celle du type. */
@@ -64,6 +81,16 @@ export type Zone = {
   rotation?: number;
   /** `image` : la photo qui remplace la sienne (images/banque/…, id dans `images` du post). */
   src?: string;
+  /** `tiktok` : SON texte, tel qu'il est sur sa slide (`\n` entre ses lignes) : recalé pour effacer ses lettres. */
+  ancien?: string;
+  /** `tiktok` : d'où vient la texture qui refait ses lettres : la photo décalée de [dx, dy] (une texture : des frites, une salade), ou sans : ses voisins (un fond lisse). */
+  decalage?: [number, number];
+  /** `tiktok` : les lettres posées sur un décor à part (x de début et de fin), refaites de la photo décalée qui le continue. */
+  pieces?: { x: [number, number]; decalage: [number, number] }[];
+  /** `tiktok` : largeur où le nouveau texte peut s’étaler, centré sur le sien (840 par défaut, comme les retours à la ligne de TikTok). */
+  largeur?: number;
+  /** `flou` : un flou doux en ellipse de ce rayon (px) au lieu de la pixellisation (le relief d'une marque). */
+  doux?: number;
 };
 /** Les libellés de la capture de Calyra, dans la langue du compte. */
 export type TexteCalyra = {
@@ -86,6 +113,8 @@ export type Post = {
   titre: Record<string, string>;
   legendes: Record<string, string>;
   musique: { titre: string; url: string };
+  /** La langue de son compte (le deck de base déposé) ; `LANGUE_SOURCE` (fr) par défaut. */
+  langue_source?: string;
   notes?: string;
   /** D'où vient chaque image : ses slides (son post, sa slide), la banque de l'OS (id). */
   images?: Record<string, Source>;
@@ -97,7 +126,7 @@ export type Post = {
 export function lirePost(id: string): Post {
   return JSON.parse(readFileSync(join(RACINE, "posts", `${id}.json`), "utf8")) as Post;
 }
-const AVEC_TEXTE = new Set(["legende", "titre", "texte"]);
+const AVEC_TEXTE = new Set(["legende", "titre", "texte", "tiktok"]);
 type Textes = Record<string, string> & { carte?: TexteCalyra };
 export const textes = (s: Slide, langue: string) => s[langue] as Textes | undefined;
 const carteComplete = (c?: TexteCalyra) => !!c && c.jours?.length === 7 && [c.mois, c.calories, c.proteines, c.lipides, c.glucides, c.micronutriments, c.voir_tout, c.calcium, ...c.jours].every((v) => typeof v === "string" && v.trim() !== "");
@@ -290,6 +319,319 @@ function ajuste(ctx: Ctx, st: Style, texte: string, depart: number, l: number, h
   throw new Error(`${ou} : « ${texte.slice(0, 80)} » ne tient pas dans sa zone (${l} × ${h}), même réduit à ${Math.round(st.min * 100)} %`);
 }
 
+// --- Effacer ses lettres par leur forme (`tiktok`, efface "police") -----------
+
+/** Les pixels de sa slide (1080 × 1920, RGBA). */
+type Pixels = { data: Uint8ClampedArray };
+/** Une de ses lignes recalée sur sa slide : sa taille, le centre de son encre, sa ligne de base. */
+type Calage = { taille: number; cx: number; base: number; haut: number; bas: number };
+
+/** Le blanc de son texte : 1 sur ses lettres (presque blanches, peu saturées), 0 sur la photo. */
+function blancheur(r: number, g: number, b: number): number {
+  const mn = Math.min(r, g, b), mx = Math.max(r, g, b);
+  return Math.max(0, Math.min(1, (mn - 180) / 55)) * (mx - mn < 45 ? 1 : 0.4);
+}
+/** L'encre d'une ligne en TikTok Sans SemiBold serré : ses débords autour du point d'écriture. */
+function encre(g: Ctx, ligne: string, taille: number) {
+  police(g, STYLE.tiktok.police, taille, STYLE.tiktok.espace);
+  const m = g.measureText(ligne);
+  return { gauche: m.actualBoundingBoxLeft, droite: m.actualBoundingBoxRight, haut: m.actualBoundingBoxAscent, bas: m.actualBoundingBoxDescent };
+}
+/** Le point d'écriture qui centre l'encre de la ligne sur cx. */
+const xCentre = (cx: number, e: ReturnType<typeof encre>) => cx - (e.droite - e.gauche) / 2;
+
+/**
+ * Recale une de SES lignes (`ligne`, dans la zone `[bx, by, bl, bh]`) : on rend
+ * la ligne dans sa police et on cherche la taille, le centre et la ligne de base
+ * où ses lettres tombent sur le blanc de sa slide (et leurs creux sur la photo).
+ */
+function calerLigne(base: Pixels, ligne: string, [bx, by, bl, bh]: Zone["box"], ou: string, fixe?: { taille: number; cx: number }): Calage & { score: number } {
+  const m = 18;
+  const X = Math.max(0, bx - m), Y = Math.max(0, by - m);
+  const W = Math.min(L, bx + bl + m) - X, Hh = Math.min(H, by + bh + m) - Y;
+  const w = new Float32Array(W * Hh);
+  for (let j = 0; j < Hh; j++)
+    for (let i = 0; i < W; i++) {
+      const k = ((Y + j) * L + X + i) * 4;
+      w[j * W + i] = blancheur(base.data[k], base.data[k + 1], base.data[k + 2]);
+    }
+  // Une première estimation : l'étendue du blanc dans la zone.
+  const col = new Float32Array(W), rang = new Float32Array(Hh);
+  for (let j = by - Y; j < by - Y + bh; j++)
+    for (let i = bx - X; i < bx - X + bl; i++) {
+      col[i] += w[j * W + i];
+      rang[j] += w[j * W + i];
+    }
+  const etendue = (p: Float32Array, seuil: number) => {
+    let max = 0;
+    for (const v of p) max = Math.max(max, v);
+    let a = -1, b = -1;
+    p.forEach((v, i) => {
+      if (v > max * seuil) {
+        if (a < 0) a = i;
+        b = i;
+      }
+    });
+    return [a, b];
+  };
+  // En hauteur, un seuil bas : le haut de ses lettres montantes (t, f, l), pas celui des minuscules.
+  const [x0, x1] = etendue(col, 0.2), [y0] = etendue(rang, 0.04);
+  if (x0 < 0) throw new Error(`${ou} : aucun texte blanc dans la zone pour recaler « ${ligne} »`);
+  const tmp = createCanvas(W, Hh);
+  const g = tmp.getContext("2d");
+  const e100 = encre(g, ligne, 100);
+  const s0 = fixe?.taille ?? (100 * (x1 - x0 + 1)) / (e100.gauche + e100.droite);
+  const cx0 = fixe?.cx ?? X + (x0 + x1) / 2;
+  const base0 = Y + y0 + encre(g, ligne, s0).haut;
+  const score = (taille: number, cx: number, b: number) => {
+    const e = encre(g, ligne, taille);
+    g.clearRect(0, 0, W, Hh);
+    g.fillStyle = "#FFFFFF";
+    g.fillText(ligne, xCentre(cx, e) - X, b - Y);
+    const ix0 = Math.max(0, Math.floor(cx - X - (e.gauche + e.droite) / 2) - 2), ix1 = Math.min(W, Math.ceil(cx - X + (e.gauche + e.droite) / 2) + 2);
+    const iy0 = Math.max(0, Math.floor(b - Y - e.haut) - 2), iy1 = Math.min(Hh, Math.ceil(b - Y + e.bas) + 2);
+    if (ix1 <= ix0 || iy1 <= iy0) return -1;
+    const a = g.getImageData(ix0, iy0, ix1 - ix0, iy1 - iy0).data;
+    let sa = 0, saw = 0, n0 = 0, s0w = 0;
+    for (let j = iy0; j < iy1; j++)
+      for (let i = ix0; i < ix1; i++) {
+        const al = a[((j - iy0) * (ix1 - ix0) + (i - ix0)) * 4 + 3] / 255;
+        const v = w[j * W + i];
+        if (al > 0) {
+          sa += al;
+          saw += al * v;
+        } else {
+          n0++;
+          s0w += v;
+        }
+      }
+    return saw / Math.max(1, sa) - s0w / Math.max(1, n0);
+  };
+  let best = { taille: s0, cx: cx0, base: base0, s: -Infinity };
+  if (fixe) {
+    // Une autre ligne du même bloc : sa taille et son centre sont ceux de la ligne la plus nette, seule sa ligne de base reste à trouver.
+    for (let dy = -14; dy <= 14; dy += 0.5) {
+      const s = score(s0, cx0, base0 + dy);
+      if (s > best.s) best = { taille: s0, cx: cx0, base: base0 + dy, s };
+    }
+  } else {
+    // D'abord la hauteur seule, large (un fond clair trompe l'estimation), puis taille, centre et hauteur ensemble.
+    let by0 = base0, sy = -Infinity;
+    for (let dy = -30; dy <= 30; dy += 1) {
+      const s = score(s0, cx0, base0 + dy);
+      if (s > sy) [sy, by0] = [s, base0 + dy];
+    }
+    for (let k = -6; k <= 6; k++)
+      for (let dx = -8; dx <= 8; dx += 2)
+        for (let dy = -6; dy <= 6; dy += 2) {
+          const t = s0 * (1 + k * 0.012), s = score(t, cx0 + dx, by0 + dy);
+          if (s > best.s) best = { taille: t, cx: cx0 + dx, base: by0 + dy, s };
+        }
+    const b1 = best;
+    for (let k = -2; k <= 2; k++)
+      for (let dx = -1.5; dx <= 1.5; dx += 0.5)
+        for (let dy = -1.5; dy <= 1.5; dy += 0.5) {
+          const t = b1.taille * (1 + k * 0.004), s = score(t, b1.cx + dx, b1.base + dy);
+          if (s > best.s) best = { taille: t, cx: b1.cx + dx, base: b1.base + dy, s };
+        }
+  }
+  if (process.env.CALAGE) console.log(`${ou} « ${ligne} » : ${best.taille.toFixed(1)} px, centre ${best.cx.toFixed(1)}, base ${best.base.toFixed(1)}, score ${best.s.toFixed(2)}`);
+  const e = encre(g, ligne, best.taille);
+  return { taille: best.taille, cx: best.cx, base: best.base, haut: best.base - e.haut, bas: best.base + e.bas, score: best.s };
+}
+/** Ses lignes (`ancien`, séparées par `\n`) recalées, chacune dans sa part de la zone. */
+export function caler(base: Pixels, z: Zone, ou: string): Calage[] {
+  const lignes = (z.ancien ?? "").split("\n");
+  const [x, y, l, h] = z.box;
+  const part = (i: number): Zone["box"] => [x, Math.round(y + (i * h) / lignes.length), l, Math.round(h / lignes.length)];
+  const net = (c: Calage & { score: number }, ln: string, min: number) => {
+    if (c.score < min) throw new Error(`${ou} ${z.id} : « ${ln} » mal recalé sur sa slide (score ${c.score.toFixed(2)}) : vérifie \`ancien\` et la zone`);
+    return c;
+  };
+  const cal = lignes.map((ln, i) => calerLigne(base, ln, part(i), `${ou} ${z.id}`));
+  if (cal.length < 2) return [net(cal[0], lignes[0], Number(process.env.CALAGE_MIN ?? 0.3))];
+  // TikTok pose un bloc : une taille, des lignes centrées. La ligne la plus nette donne la taille et le centre des autres.
+  const ref = net(cal.reduce((a, b) => (b.score > a.score ? b : a)), "", 0.3);
+  return lignes.map((ln, i) => (cal[i] === ref ? ref : net(calerLigne(base, ln, part(i), `${ou} ${z.id}`, { taille: ref.taille, cx: ref.cx }), ln, 0.1)));
+}
+
+/** Efface ses lettres : leur forme recalée, élargie de son ombre, refaite de la photo décalée (`decalage`) ou de ses voisins. */
+function effacerPolice(ctx: Ctx, base: Pixels, z: Zone, cal: Calage[], lignes: string[]) {
+  const m = 14;
+  const X = Math.max(0, Math.floor(Math.min(...cal.map((c) => c.cx - 560))));
+  const Xd = Math.min(L, Math.ceil(Math.max(...cal.map((c) => c.cx + 560))));
+  const Y = Math.max(0, Math.floor(Math.min(...cal.map((c) => c.haut)) - m));
+  const Yb = Math.min(H, Math.ceil(Math.max(...cal.map((c) => c.bas)) + m));
+  const W = Xd - X, Hh = Yb - Y;
+  const tmp = createCanvas(W, Hh);
+  const g = tmp.getContext("2d");
+  g.fillStyle = "#FFFFFF";
+  cal.forEach((c, i) => {
+    const e = encre(g, lignes[i], c.taille);
+    g.fillText(lignes[i], xCentre(c.cx, e) - X, c.base - Y);
+  });
+  const a = g.getImageData(0, 0, W, Hh).data;
+  const masque = new Uint8Array(W * Hh);
+  for (let p = 0; p < W * Hh; p++) if (a[p * 4 + 3] > 8) masque[p] = 1;
+  const dilate = (mq: Uint8Array, passes: number, condition?: (p: number) => boolean) => {
+    for (let pass = 0; pass < passes; pass++) {
+      const av = mq.slice();
+      for (let j = 1; j < Hh - 1; j++)
+        for (let i = 1; i < W - 1; i++) {
+          const p = j * W + i;
+          if (!av[p] && (av[p - 1] || av[p + 1] || av[p - W] || av[p + W]) && (!condition || condition(p))) mq[p] = 1;
+        }
+    }
+  };
+  // Ses lettres, leur liseré, puis l'ombre de TikTok (un peu plus bas).
+  dilate(masque, 4);
+  const ombre = masque.slice();
+  for (let j = Hh - 1; j >= 4; j--) for (let i = 0; i < W; i++) if (ombre[(j - 2) * W + i] || ombre[(j - 3) * W + i] || ombre[(j - 4) * W + i]) masque[j * W + i] = 1;
+  // Les franges claires qui restent autour (jusqu'à 4 px de plus).
+  const cur = ctx.getImageData(X, Y, W, Hh);
+  const d = cur.data;
+  dilate(masque, 4, (p) => blancheur(d[p * 4], d[p * 4 + 1], d[p * 4 + 2]) > 0.2);
+  // Ses lettres posées sur un décor à part (le cadre d'une fenêtre) : la photo décalée qui le continue, avant le reste.
+  for (const pc of z.pieces ?? []) {
+    const [dx, dy] = pc.decalage;
+    for (let j = 0; j < Hh; j++)
+      for (let i = 0; i < W; i++) {
+        const p = j * W + i;
+        if (!masque[p] || X + i < pc.x[0] || X + i >= pc.x[1]) continue;
+        const k = ((Math.min(H - 1, Math.max(0, Y + j + dy))) * L + Math.min(L - 1, Math.max(0, X + i + dx))) * 4;
+        for (let c = 0; c < 3; c++) d[p * 4 + c] = base.data[k + c];
+        masque[p] = 0;
+      }
+  }
+  if (z.decalage) {
+    const [dx, dy] = z.decalage;
+    // Le masque adouci d'un pixel vers l'extérieur : la texture recopiée se fond dans la photo.
+    const large = masque.slice();
+    dilate(large, 1);
+    const alpha = Float32Array.from(large);
+    for (let pass = 0; pass < 2; pass++) {
+      const av = alpha.slice();
+      for (let j = 1; j < Hh - 1; j++)
+        for (let i = 1; i < W - 1; i++) {
+          let s = 0;
+          for (let dj = -1; dj <= 1; dj++) for (let di = -1; di <= 1; di++) s += av[(j + dj) * W + i + di];
+          alpha[j * W + i] = s / 9;
+        }
+    }
+    for (let p = 0; p < W * Hh; p++) if (masque[p]) alpha[p] = 1;
+    for (let j = 0; j < Hh; j++)
+      for (let i = 0; i < W; i++) {
+        const p = j * W + i, al = alpha[p];
+        if (al <= 0) continue;
+        const sx = Math.min(L - 1, Math.max(0, X + i + dx)), sy = Math.min(H - 1, Math.max(0, Y + j + dy));
+        const k = (sy * L + sx) * 4;
+        for (let c = 0; c < 3; c++) d[p * 4 + c] = al * base.data[k + c] + (1 - al) * d[p * 4 + c];
+      }
+  } else diffuser(d, masque, W, Hh);
+  ctx.putImageData(cur, X, Y);
+}
+/** Pelure d'oignon : chaque pixel du masque prend la moyenne de ses voisins connus, puis un léger lissage des pixels refaits. */
+function diffuser(d: Uint8ClampedArray, masque: Uint8Array, W: number, Hh: number) {
+  const rempli = masque.slice();
+  let reste = masque.reduce((a, v) => a + v, 0);
+  for (let tour = 0; reste > 0 && tour < 400; tour++) {
+    const maj: [number, number, number, number][] = [];
+    for (let j = 0; j < Hh; j++)
+      for (let i = 0; i < W; i++) {
+        if (!masque[j * W + i]) continue;
+        let r = 0, g = 0, b = 0, n = 0;
+        for (let dj = -2; dj <= 2; dj++)
+          for (let di = -2; di <= 2; di++) {
+            const ii = i + di, jj = j + dj;
+            if (ii < 0 || jj < 0 || ii >= W || jj >= Hh || masque[jj * W + ii]) continue;
+            const k = (jj * W + ii) * 4;
+            const p = 1 / (1 + Math.abs(di) + Math.abs(dj));
+            r += d[k] * p; g += d[k + 1] * p; b += d[k + 2] * p; n += p;
+          }
+        if (n > 0) maj.push([j * W + i, r / n, g / n, b / n]);
+      }
+    for (const [q, r, g, b] of maj) {
+      d[q * 4] = r; d[q * 4 + 1] = g; d[q * 4 + 2] = b;
+      masque[q] = 0;
+    }
+    reste -= maj.length;
+    if (!maj.length) break;
+  }
+  for (let pass = 0; pass < 2; pass++) {
+    const src = new Uint8ClampedArray(d);
+    for (let j = 1; j < Hh - 1; j++)
+      for (let i = 1; i < W - 1; i++) {
+        if (!rempli[j * W + i]) continue;
+        for (let c = 0; c < 3; c++) {
+          let s = 0;
+          for (let dj = -1; dj <= 1; dj++) for (let di = -1; di <= 1; di++) s += src[((j + dj) * W + i + di) * 4 + c];
+          d[(j * W + i) * 4 + c] = s / 9;
+        }
+      }
+  }
+}
+/** Écrit un texte `tiktok` : blanc, TikTok Sans SemiBold serré, centré sur le sien (sa taille, sa ligne de base), avec l'ombre légère de TikTok. */
+function ecrireTiktok(ctx: Ctx, texte: string, z: Zone, cal: Calage[] | null, ou: string) {
+  const st = STYLE.tiktok;
+  const [x, y, l, h] = z.box;
+  const cx = cal ? cal.reduce((s, c) => s + c.cx, 0) / cal.length : x + l / 2;
+  const depart = z.taille ?? (cal ? cal.reduce((s, c) => s + c.taille, 0) / cal.length : st.taille);
+  const largeur = Math.min(z.largeur ?? (cal ? 840 : l), 2 * Math.min(cx - 28, L - 28 - cx));
+  // Sans son texte (une page ajoutée) : le bloc tient dans la zone.
+  const hauteur = cal ? Infinity : h;
+  let r: { taille: number; lignes: string[] } | null = null;
+  for (let t = depart; t >= depart * st.min && !r; t -= Math.max(0.5, depart * 0.015)) {
+    police(ctx, st.police, t, st.espace);
+    const ls = coupe(ctx, texte, largeur);
+    const tient = !ls.some((ln) => ctx.measureText(ln).width > largeur) && ls.length <= st.lignes && (ls.length - 1) * t * st.pas + t * 0.95 <= hauteur;
+    if (tient) r = { taille: t, lignes: ls };
+  }
+  if (!r) throw new Error(`${ou} : « ${texte.slice(0, 80)} » ne tient pas (${Math.round(largeur)} px de large, ${st.lignes} lignes)`);
+  const { taille, lignes } = r;
+  const pas = taille * st.pas;
+  // La ligne de base du milieu du bloc : celle de ses lignes (leur moyenne), ou le centre de la zone.
+  const ref = cal ? cal.reduce((s, c) => s + c.base, 0) / cal.length : y + h / 2 + taille * 0.36;
+  lignes.forEach((ln, i) => {
+    const e = encre(ctx, ln, taille);
+    const by = ref + (i - (lignes.length - 1) / 2) * pas;
+    ctx.save();
+    ctx.shadowColor = "rgba(0,0,0,0.28)";
+    ctx.shadowBlur = 4;
+    ctx.shadowOffsetY = 1.5;
+    ctx.fillStyle = "#FDFDFB";
+    ctx.fillText(ln, xCentre(cx, e), by);
+    ctx.restore();
+  });
+  ctx.letterSpacing = "0px";
+}
+/** Un flou doux en ellipse : le relief d'une marque (une tablette de chocolat), une étiquette. */
+function flouDoux(c: Canvas, ctx: Ctx, [x, y, l, h]: Zone["box"], rayon: number) {
+  const pad = Math.ceil(rayon * 3);
+  const X = Math.max(0, x - pad), Y = Math.max(0, y - pad);
+  const W = Math.min(L, x + l + pad) - X, Hh = Math.min(H, y + h + pad) - Y;
+  const flou = createCanvas(W, Hh);
+  const g = flou.getContext("2d");
+  g.filter = `blur(${rayon}px)`;
+  g.drawImage(c, X, Y, W, Hh, 0, 0, W, Hh);
+  g.filter = "none";
+  // L'ellipse : floue au centre, fondue sur ses bords.
+  const masque = createCanvas(W, Hh);
+  const mg = masque.getContext("2d");
+  mg.translate(x - X + l / 2, y - Y + h / 2);
+  mg.scale(l / 2, h / 2);
+  const grad = mg.createRadialGradient(0, 0, 0, 0, 0, 1);
+  grad.addColorStop(0, "rgba(0,0,0,1)");
+  grad.addColorStop(0.7, "rgba(0,0,0,1)");
+  grad.addColorStop(1, "rgba(0,0,0,0)");
+  mg.fillStyle = grad;
+  mg.beginPath();
+  mg.arc(0, 0, 1, 0, Math.PI * 2);
+  mg.fill();
+  g.globalCompositeOperation = "destination-in";
+  g.drawImage(masque, 0, 0);
+  ctx.drawImage(flou, X, Y);
+}
+
 // --- La capture de Calyra -----------------------------------------------------
 
 /** La capture (648 × 1400, fond transparent) : le téléphone et sa carte flottante, x 77-553, y 336-1268. */
@@ -384,20 +726,48 @@ async function remplacer(ctx: Ctx, [x, y, l, h]: Zone["box"], src: string) {
 
 // ---------------------------------------------------------------------------
 
+/** Ses textes recalés, gardés d'une langue à l'autre (le recalage ne dépend que de sa slide). */
+const CALAGES = new Map<string, Calage[]>();
+
 export async function rendreSlide(post: Post, s: Slide, langue: string): Promise<Buffer> {
   const n = post.slides.indexOf(s) + 1;
   const ou = `${post.id} ${langue} #${n}`;
   const src = await image(s.image);
-  if (src.width !== L || src.height !== H) throw new Error(`${ou} : ${s.image} fait ${src.width} × ${src.height}, attendu ${L} × ${H} (npm run source les y ramène)`);
   const c = createCanvas(L, H);
   const ctx = c.getContext("2d");
-  ctx.drawImage(src, 0, 0);
+  if (src.width === L && src.height === H) ctx.drawImage(src, 0, 0);
+  else if (s.image.startsWith("images/banque/")) {
+    // Une page ajoutée (la page Calyra de @thatgirlvaultco) : une photo de la banque de l'OS, en plein cadre.
+    ctx.imageSmoothingQuality = "high";
+    await remplacer(ctx, [0, 0, L, H], s.image);
+  } else throw new Error(`${ou} : ${s.image} fait ${src.width} × ${src.height}, attendu ${L} × ${H} (npm run source les y ramène)`);
+  // Sa slide telle quelle : on y recale ses textes et on y prend la texture qui refait ses lettres.
+  const base = ctx.getImageData(0, 0, L, H);
   const t = textes(s, langue) ?? {};
   for (const z of s.zones) {
     const [x, y, l, h] = z.box;
     if (x < 0 || y < 0 || x + l > L || y + h > H) throw new Error(`${ou} : la zone ${z.id} sort de la slide`);
     if (z.type === "flou") {
-      flouter(ctx, z.box);
+      if (z.doux) flouDoux(c, ctx, z.box, z.doux);
+      else flouter(ctx, z.box);
+      continue;
+    }
+    if (z.type === "tiktok") {
+      const texte = t[z.id];
+      if (typeof texte !== "string" || !texte.trim()) throw new Error(`${ou} : texte manquant pour la zone ${z.id}`);
+      // Dans sa langue, son texte inchangé garde ses pixels.
+      if (z.ancien !== undefined && texte === z.ancien) continue;
+      const cle = `${s.image}|${z.id}|${z.box.join(",")}|${z.ancien}`;
+      if (z.ancien && !CALAGES.has(cle)) CALAGES.set(cle, caler(base, z, `${post.id} #${n}`));
+      const cal = z.ancien ? CALAGES.get(cle)! : null;
+      const methode: Effacement = z.efface ?? (z.ancien ? "police" : "aucun");
+      if (methode === "police") {
+        if (!cal) throw new Error(`${ou} : la zone ${z.id} efface « police » sans son texte (\`ancien\`)`);
+        effacerPolice(ctx, base, z, cal, z.ancien!.split("\n"));
+      } else if (methode === "masque") retoucher(ctx, z.box);
+      else if (methode === "rangs") rangs(ctx, z.box);
+      else if (Array.isArray(methode)) rapiecer(ctx, src, z.box, methode);
+      ecrireTiktok(ctx, texte, z, cal, `${ou} ${z.id}`);
       continue;
     }
     if (z.type === "image") {
@@ -408,7 +778,8 @@ export async function rendreSlide(post: Post, s: Slide, langue: string): Promise
     const methode: Effacement = z.efface ?? (z.type === "texte" || z.type === "efface" || z.type === "calyra" ? "rangs" : "masque");
     if (methode === "masque") retoucher(ctx, z.box);
     else if (methode === "rangs") rangs(ctx, z.box);
-    else rapiecer(ctx, src, z.box, methode);
+    else if (Array.isArray(methode)) rapiecer(ctx, src, z.box, methode);
+    else if (methode === "police") throw new Error(`${ou} : l'effacement « police » ne sert qu'aux zones \`tiktok\``);
     if (z.type === "masque" || z.type === "efface") continue;
     if (z.type === "calyra") {
       if (!carteComplete(t.carte)) throw new Error(`${ou} : la capture de Calyra sans ses libellés (carte)`);

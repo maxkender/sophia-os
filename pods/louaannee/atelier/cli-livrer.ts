@@ -8,19 +8,21 @@
 //
 // Le label du pod (louaannee_calyra) sert Calyra seule : un deck par langue,
 // LA slide Calyra (sa slide d'appli, Ora, refaite avec la vraie capture de
-// Calyra et ses libellés traduits) marquée `position_app: "calyra"` : une
-// seule, jamais la couverture ; ici la DERNIÈRE, comme chez elle (demande
-// d'Adrien du 01/12 : « seul changement c'est la dernière slide »). Chaque
-// slide est SA slide, avec sa provenance ; une photo remplacée (célébrité,
-// marque) vient de la banque de l'OS, jamais d'IA. Règles de Calyra :
-// pods/CALYRA.md (01/12).
+// Calyra et ses libellés traduits ; ou, chez @thatgirlvaultco qui n'en a pas,
+// une page AJOUTÉE sur une photo de la banque de l'OS) marquée
+// `position_app: "calyra"` : une seule, jamais la couverture ; ici la DERNIÈRE
+// (demandes d'Adrien du 01/12 : « seul changement c'est la dernière slide »,
+// puis « le podz qui met des photos de bouffe avant une dernière page sur
+// Calyra »). Chaque autre slide est SA slide, avec sa provenance ; une photo
+// remplacée (célébrité, marque) vient de la banque de l'OS, jamais d'IA.
+// Règles de Calyra : pods/CALYRA.md (01/12).
 //
 // Environnement : POD_JETON. --essai écrit le corps de la requête sur disque
 // au lieu de l'envoyer.
 
 import { existsSync, mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
-import { appelPod, LANGUE_SOURCE, LANGUES, languesDuLabel, POD } from "./api.ts";
+import { appelPod, COMPTES_SOURCE, LANGUE_SOURCE as LANGUE_PODZ, LANGUES, languesDuLabel, POD } from "./api.ts";
 import { metadonneesRestantes } from "./metadonnees.ts";
 import { estSlideApp, languesCompletes, lirePost, RACINE, rendreSlide, textesSlide } from "./slides.ts";
 
@@ -31,6 +33,9 @@ const opt = (n: string) => (args.includes(n) ? args[args.indexOf(n) + 1] : undef
 const essai = opt("--essai");
 
 const post = lirePost(id);
+// La langue de son compte (lo-002, @thatgirlvaultco : l'anglais) ; le français pour @louaannee_healthy.
+const LANGUE_SOURCE = post.langue_source ?? LANGUE_PODZ;
+if (!(LANGUES as readonly string[]).includes(LANGUE_SOURCE)) throw new Error(`${id} : langue_source ${LANGUE_SOURCE} hors des langues du podz`);
 const completes = languesCompletes(post);
 // 0654 : seulement les langues où le label a un compte (l'OS les donne), la
 // langue source toujours pour un post neuf. --complement : un rattrapage (post
@@ -57,14 +62,20 @@ const app = post.slides.flatMap((s, i) => (estSlideApp(s) ? [i] : []));
 if (app.length !== 1) throw new Error(`${id} : une seule slide avec la capture de Calyra (zone « calyra » ; trouvé : ${app.map((i) => i + 1).join(", ") || "aucune"})`);
 if (post.format !== "remake") throw new Error(`${id} : format « remake »`);
 if (app[0] === 0) throw new Error(`${id} : Calyra n'est jamais sur la couverture`);
+if (app[0] !== post.slides.length - 1) throw new Error(`${id} : la slide Calyra est la dernière (demande d'Adrien du 01/12), trouvée en ${app[0] + 1}`);
 if (post.slides.length < 3 || post.slides.length > 15) throw new Error(`${id} : 3 à 15 slides, comme les siennes (trouvé ${post.slides.length})`);
 for (const s of post.slides) if (s.zones.filter((z) => z.type === "calyra").length > 1) throw new Error(`${id} : une seule capture de Calyra par slide`);
-// Chaque slide : SA slide (images/source/<son post>/<n>.jpg), jamais deux fois, avec sa provenance.
-const SON_POST = /^https:\/\/www\.tiktok\.com\/@louaannee_healthy\/photo\/\d+$/;
+// Chaque slide : SA slide (images/source/<son post>/<n>.jpg), jamais deux fois, avec sa provenance ;
+// seule la page Calyra ajoutée (la dernière) peut être une photo de la banque de l'OS.
+const SON_POST = new RegExp(`^https://www\\.tiktok\\.com/@(${COMPTES_SOURCE.join("|").replace(/\./g, "\\.")})/photo/\\d+$`);
 const images = post.slides.map((s) => s.image);
 for (const [i, s] of post.slides.entries()) {
-  if (!/^images\/source\/\d+\/\d+\.jpg$/.test(s.image)) throw new Error(`${id} slide ${i + 1} : l'image est une de ses slides (images/source/<son post>/<n>.jpg, npm run source)`);
   const o = post.images?.[s.image];
+  if (i === app[0] && s.image.startsWith("images/banque/")) {
+    if (!o?.banque || !existsSync(join(RACINE, s.image))) throw new Error(`${id} slide ${i + 1} : la page Calyra ajoutée est une photo de la banque de l'OS (images/banque/, id dans \`images\` du post)`);
+    continue;
+  }
+  if (!/^images\/source\/\d+\/\d+\.jpg$/.test(s.image)) throw new Error(`${id} slide ${i + 1} : l'image est une de ses slides (images/source/<son post>/<n>.jpg, npm run source)`);
   if (!o?.source || !o.url || !SON_POST.test(o.url)) throw new Error(`${id} slide ${i + 1} : provenance manquante (\`images\` du post : source, url de son post, slide) pour ${s.image}`);
 }
 if (new Set(images).size !== images.length) throw new Error(`${id} : une de ses slides sert deux fois`);
@@ -90,8 +101,8 @@ const appliAilleurs = langues.filter((l) => l !== "fr" && /\bl.appli\b/i.test(to
 if (appliAilleurs.length) throw new Error(`${id} : « l'appli » dans une langue qui n'est pas le français (${appliAilleurs.join(", ")})`);
 const enLegende = langues.filter((l) => /calyra/i.test(post.legendes[l] ?? "") || /calyra/i.test(post.titre[l] ?? ""));
 if (enLegende.length) throw new Error(`${id} : pas de Calyra dans le titre ni la légende TikTok (${enLegende.join(", ")})`);
-// Jamais un @ (son @, ou le « by @… » des photos qu'elle reprend).
-const arobase = langues.filter((l) => /@|louaannee/i.test(tout(l)));
+// Jamais un @ (leur @, ou le « by @… » des photos qu'elles reprennent), ni leur nom.
+const arobase = langues.filter((l) => /@|louaannee|thatgirlvault|nadinecooks/i.test(tout(l)));
 if (arobase.length) throw new Error(`${id} : aucun @ ni son nom (${arobase.join(", ")})`);
 // Ce qui reste interdit (pods/CALYRA.md) : une promesse garantie, l'extrême, le médical, « exact ».
 const INTERDIT: [string, RegExp][] = [
@@ -124,8 +135,8 @@ for (const langue of langues) {
 // Les textes lus par la note de pertinence : chaque slide, dans l'ordre.
 const textes = post.slides.map((s) => textesSlide(s, LANGUE_SOURCE)).filter(Boolean);
 
-// L'OS refuse deux contenus de même source_url, et plusieurs originaux
-// partent du même post de @louaannee_healthy : chacun TOUJOURS avec « ?variante=<id> ».
+// L'OS refuse deux contenus de même source_url, et plusieurs remakes
+// peuvent partir du même post : chacun TOUJOURS avec « ?variante=<id> ».
 const sourceUrl = post.source?.url ? `${post.source.url.split("?")[0]}?variante=${id}` : post.source?.url;
 
 const corps = {

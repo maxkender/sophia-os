@@ -3,7 +3,7 @@
   "private": true,
   "version": "0.1.0",
   "type": "module",
-  "description": "Podz 42 — remakes de @louaannee_healthy (idées de snacks et de repas sains : « INSPI SNACKS HEALTHY ») pour Calyra, au palier 1 (7 langues) : SES photos au pixel près, ses légendes effacées sans IA et réécrites dans chaque langue ; sa slide d'appli (Ora) devient la slide Calyra.",
+  "description": "Podz 42 — remakes de @louaannee_healthy (idées de snacks et de repas sains : « INSPI SNACKS HEALTHY ») et, depuis le 01/12, de @thatgirlvaultco (« healthy alternatives for your cravings ») pour Calyra, au palier 1 (7 langues) : LEURS photos au pixel près, leurs textes effacés sans IA et réécrits dans chaque langue ; la dernière slide parle de Calyra (sa slide Ora refaite, ou une page ajoutée).",
   "dependencies": {
     "@napi-rs/canvas": "^0.1.65"
   },

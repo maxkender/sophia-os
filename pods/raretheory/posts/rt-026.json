@@ -1,0 +1,866 @@
+{
+  "id": "rt-026",
+  "type_bleo": "full_test",
+  "titre": {
+    "en": "city topics that will make u see ur town differently",
+    "it": "argomenti sulle città che ti fanno vedere la tua con altri occhi",
+    "ro": "teme despre orașe care te fac să-ți vezi orașul altfel",
+    "de": "stadt-themen, durch die du deine stadt anders siehst",
+    "hu": "városi témák, amik után máshogy látod a saját városod",
+    "sv": "stadsämnen som får dig att se din stad på ett nytt sätt",
+    "tr": "şehrine başka gözle bakmanı sağlayacak konular",
+    "fr": "sujets sur les villes qui vont changer ton regard sur ta ville"
+  },
+  "legendes": {
+    "en": "every city is a history book u walk through without reading.\n\nhow cities grew, how we move around them, the buildings, the hidden parts and the cities that were planned on paper.\n\npick one and look around next time u're outside.\n\nsave this for ur next city trip.\n\n#cities #history #architecture #curiosity #studytok",
+    "it": "ogni città è un libro di storia che attraversi senza leggerlo.\n\ncome sono cresciute le città, come ci muoviamo, gli edifici, le parti nascoste e le città progettate sulla carta.\n\nscegline uno e guardati intorno la prossima volta che esci.\n\nsalvalo per la tua prossima gita in città.\n\n#cities #history #architecture #curiosity #studytok #architettura #storia #perte",
+    "ro": "fiecare oraș e o carte de istorie prin care treci fără s-o citești.\n\ncum au crescut orașele, cum ne mișcăm prin ele, clădirile, părțile ascunse și orașele plănuite pe hârtie.\n\nalege unul și uită-te în jur data viitoare când ieși.\n\nsalvează asta pt următoarea excursie într-un oraș.\n\n#studytok #learning #orase #arhitectura #romania",
+    "de": "jede stadt ist ein geschichtsbuch, durch das du läufst, ohne es zu lesen.\n\nwie städte gewachsen sind, wie wir uns in ihnen bewegen, die gebäude, die versteckten ecken und die städte, die auf dem reißbrett geplant wurden.\n\nsuch dir eins aus und schau dich beim nächsten mal draußen genauer um.\n\nspeicher dir das für deinen nächsten städtetrip.\n\n#studytok #learning #architektur #geschichte #allgemeinwissen",
+    "hu": "minden város egy történelemkönyv, amin végigsétálsz anélkül, hogy elolvasnád.\n\nhogyan nőttek a városok, hogyan közlekedünk bennük, az épületek, a rejtett részek és a papíron megtervezett városok.\n\nválassz egyet, és nézz körül, amikor legközelebb kint vagy.\n\nmentsd el a következő városnézésre.\n\n#városok #építészet #magyartiktok #studytok #learning",
+    "sv": "varje stad är en historiebok som du går igenom utan att läsa.\n\nhur städer växte, hur vi tar oss runt i dem, byggnaderna, de dolda delarna och städerna som planerades på papper.\n\nvälj ett och titta dig omkring nästa gång du är ute.\n\nspara det här till nästa stadsresa.\n\n#städer #historia #arkitektur #learning #studytok",
+    "tr": "her şehir, okumadan içinden yürüdüğün bir tarih kitabı.\n\nşehirler nasıl büyüdü, içlerinde nasıl dolaşıyoruz, binalar, gizli köşeler ve kâğıt üzerinde planlanan şehirler.\n\nbirini seç ve bir dahaki sefere dışarıdayken etrafına bak.\n\nbir sonraki şehir gezin için kaydet.\n\n#studytok #learning #şehir #mimari #keşfet",
+    "fr": "chaque ville est un livre d'histoire que tu traverses sans le lire.\n\ncomment les villes ont grandi, comment on s'y déplace, les bâtiments, les parties cachées et les villes dessinées sur papier.\n\nchoisis-en un et regarde autour de toi la prochaine fois que tu sors.\n\nenregistre ça pour ton prochain voyage en ville.\n\n#villes #histoire #architecture #studytok #learning"
+  },
+  "musique": {
+    "titre": "original sound - starxedittt",
+    "url": "https://www.tiktok.com/music/original-sound-7661656522539223815"
+  },
+  "banque": {
+    "images/banque/rue-pagode.jpg": "0d6edf09-aa3e-42de-9353-3851ba32fc12",
+    "images/banque/rue-nuit.jpg": "0201ee23-9864-4050-bb43-27a73b41517b"
+  },
+  "notes": "Full test, sans post source : format et famille de @raretheory_ (« topic to research when u're bored », 652,5 k et 151,1 k), même gabarit, même musique. Accroche neuve. Sujets réels d'urbanisme et d'histoire des villes, vérifiés. Slide Sophia (3, « 02 — what i read first ») : son LOGO, jamais une capture ; cta B. Photos : rue de Kyoto et pagode le soir (0d6edf09), rue la nuit vue d'un balcon (0201ee23), sans visage ni marque.",
+  "slides": [
+    {
+      "type": "couverture",
+      "photos": [
+        {
+          "image": "images/banque/rue-pagode.jpg",
+          "cadrage": {
+            "y": 0.5
+          }
+        },
+        {
+          "image": "images/banque/rue-nuit.jpg",
+          "cadrage": {
+            "x": 0.4,
+            "y": 0.5
+          }
+        }
+      ],
+      "en": {
+        "titre": "city topics that will\nmake u see ur town\ndifferently"
+      },
+      "it": {
+        "titre": "argomenti sulle città\nche ti fanno vedere\nla tua con altri occhi"
+      },
+      "ro": {
+        "titre": "teme despre orașe\ncare te fac să-ți vezi\norașul altfel"
+      },
+      "de": {
+        "titre": "stadt-themen, durch\ndie du deine stadt\nanders siehst"
+      },
+      "hu": {
+        "titre": "városi témák, amik\nután máshogy látod\na saját városod"
+      },
+      "sv": {
+        "titre": "stadsämnen som får\ndig att se din stad\npå ett nytt sätt"
+      },
+      "tr": {
+        "titre": "şehrine başka gözle\nbakmanı sağlayacak\nkonular"
+      },
+      "fr": {
+        "titre": "sujets sur les villes\nqui vont changer ton\nregard sur ta ville"
+      }
+    },
+    {
+      "type": "categorie",
+      "en": {
+        "titre": "How Cities Grew",
+        "sujets": [
+          "Ancient Rome",
+          "Çatalhöyük",
+          "Mohenjo-daro",
+          "Uruk",
+          "Medieval Walled Towns",
+          "Market Squares",
+          "The Industrial Revolution",
+          "Suburbs",
+          "Boomtowns",
+          "Ghost Towns",
+          "Megacities",
+          "Urban Sprawl"
+        ]
+      },
+      "it": {
+        "titre": "Come sono nate le città",
+        "sujets": [
+          "L'antica Roma",
+          "Çatalhöyük",
+          "Mohenjo-daro",
+          "Uruk",
+          "I borghi medievali fortificati",
+          "Le piazze del mercato",
+          "La rivoluzione industriale",
+          "Le periferie",
+          "Le città del boom",
+          "Le città fantasma",
+          "Le megalopoli",
+          "La dispersione urbana"
+        ]
+      },
+      "ro": {
+        "titre": "Cum au crescut orașele",
+        "sujets": [
+          "Roma antică",
+          "Çatalhöyük",
+          "Mohenjo-daro",
+          "Uruk",
+          "Orașele medievale fortificate",
+          "Piețele centrale",
+          "Revoluția industrială",
+          "Suburbiile",
+          "Orașele crescute peste noapte",
+          "Orașele-fantomă",
+          "Megaorașele",
+          "Extinderea urbană haotică"
+        ]
+      },
+      "de": {
+        "titre": "Wie Städte wuchsen",
+        "sujets": [
+          "Das antike Rom",
+          "Çatalhöyük",
+          "Mohenjo-Daro",
+          "Uruk",
+          "Mittelalterliche Stadtmauern",
+          "Marktplätze",
+          "Die Industrielle Revolution",
+          "Vororte",
+          "Boomtowns",
+          "Geisterstädte",
+          "Megastädte",
+          "Zersiedelung"
+        ]
+      },
+      "hu": {
+        "titre": "Hogyan nőttek a városok",
+        "sujets": [
+          "Az ókori Róma",
+          "Çatalhöyük",
+          "Mohendzsodaro",
+          "Uruk",
+          "Fallal körülvett középkori városok",
+          "Piacterek",
+          "Az ipari forradalom",
+          "Elővárosok",
+          "Gombamód nőtt városok",
+          "Szellemvárosok",
+          "Megavárosok",
+          "Városi terjeszkedés"
+        ]
+      },
+      "sv": {
+        "titre": "Hur städer växte",
+        "sujets": [
+          "Antikens Rom",
+          "Çatalhöyük",
+          "Mohenjo-daro",
+          "Uruk",
+          "Medeltida murstäder",
+          "Salutorg",
+          "Industriella revolutionen",
+          "Förorter",
+          "Boomstäder",
+          "Spökstäder",
+          "Megastäder",
+          "Stadsutbredning"
+        ]
+      },
+      "tr": {
+        "titre": "Şehirler nasıl büyüdü",
+        "sujets": [
+          "Antik Roma",
+          "Çatalhöyük",
+          "Mohenjo-daro",
+          "Uruk",
+          "Surlu Orta Çağ kasabaları",
+          "Pazar meydanları",
+          "Sanayi Devrimi",
+          "Banliyöler",
+          "Bir anda büyüyen kasabalar",
+          "Hayalet kasabalar",
+          "Megakentler",
+          "Kentsel yayılma"
+        ]
+      },
+      "fr": {
+        "titre": "Comment les villes ont grandi",
+        "sujets": [
+          "Rome antique",
+          "Çatal Höyük",
+          "Mohenjo-daro",
+          "Uruk",
+          "Villes fortifiées médiévales",
+          "Places du marché",
+          "Révolution industrielle",
+          "Banlieues",
+          "Villes champignons",
+          "Villes fantômes",
+          "Mégapoles",
+          "Étalement urbain"
+        ]
+      }
+    },
+    {
+      "type": "categorie",
+      "en": {
+        "titre": "Transport",
+        "sujets": [
+          "The London Underground",
+          "The Paris Métro",
+          "Trams",
+          "Cable Cars",
+          "The Canals of Venice",
+          "Funiculars",
+          "Roundabouts",
+          "Bike Lanes",
+          "High-Speed Rail",
+          "Traffic Lights",
+          "Pedestrian Streets",
+          "Ring Roads"
+        ]
+      },
+      "it": {
+        "titre": "I trasporti",
+        "sujets": [
+          "La metropolitana di Londra",
+          "La metropolitana di Parigi",
+          "I tram",
+          "Le funivie",
+          "I canali di Venezia",
+          "Le funicolari",
+          "Le rotatorie",
+          "Le piste ciclabili",
+          "L'alta velocità",
+          "I semafori",
+          "Le zone pedonali",
+          "Le tangenziali"
+        ]
+      },
+      "ro": {
+        "titre": "Transport",
+        "sujets": [
+          "Metroul din Londra",
+          "Metroul din Paris",
+          "Tramvaiele",
+          "Telecabinele",
+          "Canalele Veneției",
+          "Funicularele",
+          "Sensurile giratorii",
+          "Pistele de biciclete",
+          "Trenurile de mare viteză",
+          "Semafoarele",
+          "Străzile pietonale",
+          "Centurile ocolitoare"
+        ]
+      },
+      "de": {
+        "titre": "Verkehr",
+        "sujets": [
+          "Die Londoner U-Bahn",
+          "Die Pariser Métro",
+          "Straßenbahnen",
+          "Seilbahnen",
+          "Die Kanäle von Venedig",
+          "Standseilbahnen",
+          "Kreisverkehre",
+          "Radwege",
+          "Hochgeschwindigkeitszüge",
+          "Ampeln",
+          "Fußgängerzonen",
+          "Ringstraßen"
+        ]
+      },
+      "hu": {
+        "titre": "Közlekedés",
+        "sujets": [
+          "A londoni metró",
+          "A párizsi metró",
+          "Villamosok",
+          "Drótkötélpályák",
+          "A velencei csatornák",
+          "Siklók",
+          "Körforgalmak",
+          "Kerékpársávok",
+          "Nagysebességű vasút",
+          "Közlekedési lámpák",
+          "Sétálóutcák",
+          "Körgyűrűk"
+        ]
+      },
+      "sv": {
+        "titre": "Att ta sig fram",
+        "sujets": [
+          "Londons tunnelbana",
+          "Paris metro",
+          "Spårvagnar",
+          "Linbanor",
+          "Kanalerna i Venedig",
+          "Bergbanor",
+          "Rondeller",
+          "Cykelbanor",
+          "Höghastighetståg",
+          "Trafikljus",
+          "Gågator",
+          "Ringleder"
+        ]
+      },
+      "tr": {
+        "titre": "Ulaşım",
+        "sujets": [
+          "Londra Metrosu",
+          "Paris Metrosu",
+          "Tramvaylar",
+          "Teleferikler",
+          "Venedik kanalları",
+          "Füniküler",
+          "Dönel kavşaklar",
+          "Bisiklet yolları",
+          "Hızlı tren",
+          "Trafik ışıkları",
+          "Yaya sokakları",
+          "Çevre yolları"
+        ]
+      },
+      "fr": {
+        "titre": "Transports",
+        "sujets": [
+          "Métro de Londres",
+          "Métro de Paris",
+          "Tramways",
+          "Téléphériques",
+          "Canaux de Venise",
+          "Funiculaires",
+          "Ronds-points",
+          "Pistes cyclables",
+          "Trains à grande vitesse",
+          "Feux de circulation",
+          "Rues piétonnes",
+          "Périphériques"
+        ]
+      }
+    },
+    {
+      "type": "sophia",
+      "en": {
+        "titre": "what i read first",
+        "paragraphes": [
+          "before i go down a rabbit hole, i do the 10-minute lesson on Sophia. one short lesson a day: history, philosophy, science, geopolitics, literature, economics.",
+          "each one is written by actual professors and ends with a little quiz. now i can't walk anywhere without noticing things."
+        ]
+      },
+      "it": {
+        "titre": "cosa leggo prima",
+        "paragraphes": [
+          "prima di perdermi in un rabbit hole, faccio la lezione da 10 minuti su Sophia. una lezione breve al giorno: storia, filosofia, scienze, geopolitica, letteratura, economia.",
+          "ognuna è scritta da veri professori e finisce con un piccolo quiz. ora non riesco a camminare da nessuna parte senza notare qualcosa."
+        ]
+      },
+      "ro": {
+        "titre": "ce citesc mai întâi",
+        "paragraphes": [
+          "înainte să intru într-un rabbit hole, fac lecția de 10 minute pe Sophia. o lecție scurtă pe zi: istorie, filozofie, științe, geopolitică, literatură, economie.",
+          "fiecare e scrisă de profesori adevărați și se termină cu un mic quiz. acum nu mai pot merge nicăieri fără să observ lucruri."
+        ]
+      },
+      "de": {
+        "titre": "was ich zuerst lese",
+        "paragraphes": [
+          "bevor ich in ein rabbit hole abtauche, mache ich die 10-minuten-lektion bei Sophia. eine kurze lektion am tag: geschichte, philosophie, wissenschaft, geopolitik, literatur, wirtschaft.",
+          "jede ist von echten professoren geschrieben und endet mit einem kleinen quiz. jetzt kann ich nirgendwo mehr hingehen, ohne dinge zu bemerken."
+        ]
+      },
+      "hu": {
+        "titre": "amit először olvasok",
+        "paragraphes": [
+          "mielőtt lemegyek egy nyúlüregbe, megcsinálom a 10 perces leckét a Sophia appban. napi egy rövid lecke: történelem, filozófia, tudomány, geopolitika, irodalom, közgazdaságtan.",
+          "mindegyiket igazi professzorok írják, és a végén van egy kis kvíz. most már nem tudok úgy végigmenni sehol, hogy ne vegyek észre dolgokat."
+        ]
+      },
+      "sv": {
+        "titre": "det jag läser först",
+        "paragraphes": [
+          "innan jag går ner i ett kaninhål gör jag 10-minuterslektionen på Sophia. en kort lektion om dagen: historia, filosofi, naturvetenskap, geopolitik, litteratur, ekonomi.",
+          "varje lektion är skriven av riktiga professorer och slutar med ett litet quiz. nu kan jag inte gå någonstans utan att lägga märke till saker."
+        ]
+      },
+      "tr": {
+        "titre": "önce okuduğum şey",
+        "paragraphes": [
+          "bir tavşan deliğine dalmadan önce Sophia'da 10 dakikalık dersimi yapıyorum. günde kısa bir ders: tarih, felsefe, bilim, jeopolitik, edebiyat, ekonomi.",
+          "her birini gerçek profesörler yazıyor ve sonunda küçük bir quiz var. artık hiçbir yerde bir şeyleri fark etmeden yürüyemiyorum."
+        ]
+      },
+      "fr": {
+        "titre": "ce que je lis d'abord",
+        "paragraphes": [
+          "avant de tomber dans un rabbit hole, je fais la leçon de 10 minutes sur Sophia. une courte leçon par jour: histoire, philosophie, sciences, géopolitique, littérature, économie.",
+          "chacune est écrite par de vrais profs et finit par un petit quiz. maintenant je peux plus marcher nulle part sans remarquer des trucs."
+        ]
+      }
+    },
+    {
+      "type": "categorie",
+      "en": {
+        "titre": "Buildings",
+        "sujets": [
+          "Gothic Cathedrals",
+          "Skyscrapers",
+          "Brutalism",
+          "Art Nouveau",
+          "Art Deco",
+          "Bauhaus",
+          "Half-Timbered Houses",
+          "Pagodas",
+          "Minarets",
+          "Townhouses",
+          "Covered Markets",
+          "Shopping Arcades"
+        ]
+      },
+      "it": {
+        "titre": "Gli edifici",
+        "sujets": [
+          "Le cattedrali gotiche",
+          "I grattacieli",
+          "Il brutalismo",
+          "L'Art Nouveau",
+          "L'Art déco",
+          "Il Bauhaus",
+          "Le case a graticcio",
+          "Le pagode",
+          "I minareti",
+          "Le case a schiera",
+          "I mercati coperti",
+          "Le gallerie commerciali"
+        ]
+      },
+      "ro": {
+        "titre": "Clădiri",
+        "sujets": [
+          "Catedralele gotice",
+          "Zgârie-norii",
+          "Brutalismul",
+          "Art Nouveau",
+          "Art Deco",
+          "Bauhaus",
+          "Casele cu grinzi aparente",
+          "Pagodele",
+          "Minaretele",
+          "Casele înșiruite",
+          "Halele",
+          "Pasajele comerciale"
+        ]
+      },
+      "de": {
+        "titre": "Gebäude",
+        "sujets": [
+          "Gotische Kathedralen",
+          "Wolkenkratzer",
+          "Brutalismus",
+          "Jugendstil",
+          "Art déco",
+          "Bauhaus",
+          "Fachwerkhäuser",
+          "Pagoden",
+          "Minarette",
+          "Stadthäuser",
+          "Markthallen",
+          "Einkaufspassagen"
+        ]
+      },
+      "hu": {
+        "titre": "Épületek",
+        "sujets": [
+          "Gótikus katedrálisok",
+          "Felhőkarcolók",
+          "Brutalizmus",
+          "Szecesszió",
+          "Art déco",
+          "Bauhaus",
+          "Favázas házak",
+          "Pagodák",
+          "Minaretek",
+          "Sorházak",
+          "Vásárcsarnokok",
+          "Passzázsok"
+        ]
+      },
+      "sv": {
+        "titre": "Byggnader",
+        "sujets": [
+          "Gotiska katedraler",
+          "Skyskrapor",
+          "Brutalism",
+          "Jugendstil",
+          "Art déco",
+          "Bauhaus",
+          "Korsvirkeshus",
+          "Pagoder",
+          "Minareter",
+          "Radhus",
+          "Saluhallar",
+          "Passager"
+        ]
+      },
+      "tr": {
+        "titre": "Binalar",
+        "sujets": [
+          "Gotik katedraller",
+          "Gökdelenler",
+          "Brütalist mimari",
+          "Art nouveau",
+          "Art deco",
+          "Bauhaus",
+          "Yarı ahşap evler",
+          "Pagodalar",
+          "Minareler",
+          "Sıra evler",
+          "Kapalı çarşılar",
+          "Pasajlar"
+        ]
+      },
+      "fr": {
+        "titre": "Bâtiments",
+        "sujets": [
+          "Cathédrales gothiques",
+          "Gratte-ciel",
+          "Brutalisme",
+          "Art nouveau",
+          "Art déco",
+          "Bauhaus",
+          "Maisons à colombages",
+          "Pagodes",
+          "Minarets",
+          "Maisons de ville",
+          "Halles",
+          "Passages couverts"
+        ]
+      }
+    },
+    {
+      "type": "categorie",
+      "en": {
+        "titre": "Hidden City",
+        "sujets": [
+          "Sewers",
+          "Lost Rivers of London",
+          "Abandoned Metro Stations",
+          "Ruins Under Cities",
+          "Old City Walls",
+          "The Traboules of Lyon",
+          "Street Names",
+          "Manhole Covers",
+          "Ghost Signs",
+          "Desire Paths",
+          "Hidden Courtyards",
+          "Rooftop Gardens"
+        ]
+      },
+      "it": {
+        "titre": "La città nascosta",
+        "sujets": [
+          "Le fogne",
+          "I fiumi sotterranei di Londra",
+          "Le stazioni fantasma della metro",
+          "Le rovine sotto le città",
+          "Le antiche mura",
+          "Le traboules di Lione",
+          "I nomi delle strade",
+          "I tombini",
+          "Le vecchie insegne dipinte",
+          "I sentieri del desiderio",
+          "I cortili nascosti",
+          "I giardini sui tetti"
+        ]
+      },
+      "ro": {
+        "titre": "Orașul ascuns",
+        "sujets": [
+          "Canalizarea",
+          "Râurile pierdute ale Londrei",
+          "Stațiile de metrou abandonate",
+          "Ruinele de sub orașe",
+          "Vechile ziduri de cetate",
+          "Traboulele din Lyon",
+          "Numele străzilor",
+          "Capacele de canal",
+          "Reclamele vechi de pe ziduri",
+          "Cărările dorinței",
+          "Curțile ascunse",
+          "Grădinile de pe acoperișuri"
+        ]
+      },
+      "de": {
+        "titre": "Die versteckte Stadt",
+        "sujets": [
+          "Die Kanalisation",
+          "Londons verschwundene Flüsse",
+          "Verlassene U-Bahnhöfe",
+          "Ruinen unter Städten",
+          "Alte Stadtmauern",
+          "Die Traboules von Lyon",
+          "Straßennamen",
+          "Kanaldeckel",
+          "Alte Fassadenwerbung",
+          "Trampelpfade",
+          "Versteckte Innenhöfe",
+          "Dachgärten"
+        ]
+      },
+      "hu": {
+        "titre": "A rejtett város",
+        "sujets": [
+          "Csatornarendszerek",
+          "London eltűnt folyói",
+          "Elhagyott metróállomások",
+          "Romok a városok alatt",
+          "Régi városfalak",
+          "A lyoni traboule-ok",
+          "Utcanevek",
+          "Csatornafedlapok",
+          "Kopott falfeliratok",
+          "Vágyösvények",
+          "Rejtett udvarok",
+          "Tetőkertek"
+        ]
+      },
+      "sv": {
+        "titre": "Den dolda staden",
+        "sujets": [
+          "Kloaker",
+          "Londons försvunna floder",
+          "Övergivna tunnelbanestationer",
+          "Ruiner under städer",
+          "Gamla stadsmurar",
+          "Traboulerna i Lyon",
+          "Gatunamn",
+          "Brunnslock",
+          "Spökskyltar",
+          "Elefantstigar",
+          "Dolda innergårdar",
+          "Takträdgårdar"
+        ]
+      },
+      "tr": {
+        "titre": "Gizli şehir",
+        "sujets": [
+          "Kanalizasyonlar",
+          "Londra'nın kayıp nehirleri",
+          "Terk edilmiş metro istasyonları",
+          "Şehirlerin altındaki kalıntılar",
+          "Eski şehir surları",
+          "Lyon'un traboule'ları",
+          "Sokak isimleri",
+          "Rögar kapakları",
+          "Hayalet tabelalar",
+          "Kestirme patikalar",
+          "Gizli avlular",
+          "Çatı bahçeleri"
+        ]
+      },
+      "fr": {
+        "titre": "La ville cachée",
+        "sujets": [
+          "Égouts",
+          "Rivières disparues de Londres",
+          "Stations de métro fantômes",
+          "Ruines sous les villes",
+          "Anciens remparts",
+          "Traboules de Lyon",
+          "Noms de rues",
+          "Plaques d'égout",
+          "Vieilles pubs peintes",
+          "Chemins de désir",
+          "Cours cachées",
+          "Jardins sur les toits"
+        ]
+      }
+    },
+    {
+      "type": "categorie",
+      "en": {
+        "titre": "Famous Plans",
+        "sujets": [
+          "Brasília",
+          "Canberra",
+          "Chandigarh",
+          "The Eixample of Barcelona",
+          "The Manhattan Grid",
+          "Washington, D.C.",
+          "Haussmann's Paris",
+          "St. Petersburg",
+          "New Delhi",
+          "Garden Cities",
+          "Masdar City",
+          "Songdo"
+        ]
+      },
+      "it": {
+        "titre": "Piani famosi",
+        "sujets": [
+          "Brasília",
+          "Canberra",
+          "Chandigarh",
+          "L'Eixample di Barcellona",
+          "La griglia di Manhattan",
+          "Washington",
+          "La Parigi di Haussmann",
+          "San Pietroburgo",
+          "Nuova Delhi",
+          "Le città giardino",
+          "Masdar City",
+          "Songdo"
+        ]
+      },
+      "ro": {
+        "titre": "Planuri celebre",
+        "sujets": [
+          "Brasília",
+          "Canberra",
+          "Chandigarh",
+          "Eixample din Barcelona",
+          "Grila din Manhattan",
+          "Washington, D.C.",
+          "Parisul lui Haussmann",
+          "Sankt Petersburg",
+          "New Delhi",
+          "Orașele-grădină",
+          "Masdar City",
+          "Songdo"
+        ]
+      },
+      "de": {
+        "titre": "Berühmte Stadtplanungen",
+        "sujets": [
+          "Brasília",
+          "Canberra",
+          "Chandigarh",
+          "Das Eixample in Barcelona",
+          "Das Straßenraster von Manhattan",
+          "Washington, D.C.",
+          "Das Paris von Haussmann",
+          "Sankt Petersburg",
+          "Neu-Delhi",
+          "Gartenstädte",
+          "Masdar City",
+          "Songdo"
+        ]
+      },
+      "hu": {
+        "titre": "Híres várostervek",
+        "sujets": [
+          "Brasília",
+          "Canberra",
+          "Csandígarh",
+          "A barcelonai Eixample",
+          "A manhattani utcarács",
+          "Washington, D.C.",
+          "Haussmann Párizsa",
+          "Szentpétervár",
+          "Újdelhi",
+          "Kertvárosok",
+          "Maszdar City",
+          "Szongdo"
+        ]
+      },
+      "sv": {
+        "titre": "Kända stadsplaner",
+        "sujets": [
+          "Brasília",
+          "Canberra",
+          "Chandigarh",
+          "Eixample i Barcelona",
+          "Manhattans rutnät",
+          "Washington D.C.",
+          "Haussmanns Paris",
+          "Sankt Petersburg",
+          "New Delhi",
+          "Trädgårdsstäder",
+          "Masdar City",
+          "Songdo"
+        ]
+      },
+      "tr": {
+        "titre": "Ünlü şehir planları",
+        "sujets": [
+          "Brasília",
+          "Canberra",
+          "Chandigarh",
+          "Barselona'nın Eixample'ı",
+          "Manhattan'ın ızgara planı",
+          "Washington",
+          "Haussmann'ın Paris'i",
+          "Sankt-Peterburg",
+          "Yeni Delhi",
+          "Bahçe şehirler",
+          "Masdar City",
+          "Songdo"
+        ]
+      },
+      "fr": {
+        "titre": "Plans célèbres",
+        "sujets": [
+          "Brasília",
+          "Canberra",
+          "Chandigarh",
+          "L'Eixample de Barcelone",
+          "Le quadrillage de Manhattan",
+          "Washington",
+          "Paris haussmannien",
+          "Saint-Pétersbourg",
+          "New Delhi",
+          "Cités-jardins",
+          "Masdar",
+          "Songdo"
+        ]
+      }
+    },
+    {
+      "type": "fin",
+      "en": {
+        "texte": "save this and pick one topic. next time u're out, look up and look down.",
+        "gras": "OR.. keep walking past history every day."
+      },
+      "it": {
+        "texte": "salvalo e scegli un argomento. la prossima volta che esci, guarda in alto e guarda in basso.",
+        "gras": "O.. continua a passare ogni giorno davanti alla storia."
+      },
+      "ro": {
+        "texte": "salvează asta și alege un subiect. data viitoare când ieși, uită-te în sus și uită-te în jos.",
+        "gras": "SAU.. treci în continuare zilnic pe lângă istorie."
+      },
+      "de": {
+        "texte": "speicher dir das und such dir ein thema aus. wenn du das nächste mal unterwegs bist, schau nach oben und nach unten.",
+        "gras": "ODER.. lauf weiter jeden tag an der geschichte vorbei."
+      },
+      "hu": {
+        "texte": "mentsd el, és válassz egy témát. ha legközelebb kint vagy, nézz fel, és nézz le.",
+        "gras": "VAGY.. sétálj el továbbra is minden nap a történelem mellett."
+      },
+      "sv": {
+        "texte": "spara det här och välj ett ämne. nästa gång du är ute, titta upp och titta ner.",
+        "gras": "ELLER.. fortsätt gå förbi historien varje dag."
+      },
+      "tr": {
+        "texte": "bunu kaydet ve bir konu seç. bir dahaki sefere dışarıdayken yukarı bak, aşağı bak.",
+        "gras": "YA DA.. her gün tarihin yanından geçip gitmeye devam et."
+      },
+      "fr": {
+        "texte": "enregistre ça et choisis un des sujets. la prochaine fois que tu sors, lève les yeux et regarde aussi par terre.",
+        "gras": "OU.. continue de passer devant l'histoire tous les jours."
+      }
+    }
+  ]
+}

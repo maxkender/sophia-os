@@ -110,13 +110,19 @@ describe("libellés du test à blanc", () => {
   });
 });
 
-describe("iaBloqueeParLaNuit (mêmes fenêtres UTC que le serveur)", () => {
+describe("iaBloqueeParLaNuit (mêmes fenêtres que le serveur : minuit–1 h 30 à Paris, rattrapage UTC)", () => {
   it.each([
-    ["2026-10-09T21:44:00Z", false],
-    ["2026-10-09T21:45:00Z", true],
-    ["2026-10-09T23:59:00Z", true],
-    ["2026-10-10T00:29:00Z", true],
-    ["2026-10-10T00:30:00Z", false],
+    // Hiver (Paris = UTC+1) : 23:00 UTC = minuit à Paris.
+    ["2026-11-30T21:55:00Z", false],
+    ["2026-11-30T22:59:00Z", false],
+    ["2026-11-30T23:00:00Z", true],
+    ["2026-12-01T00:29:00Z", true],
+    ["2026-12-01T00:30:00Z", false],
+    // Été (Paris = UTC+2) : 22:00 UTC = minuit à Paris.
+    ["2026-10-09T21:59:00Z", false],
+    ["2026-10-09T22:00:00Z", true],
+    ["2026-10-09T23:29:00Z", true],
+    ["2026-10-09T23:30:00Z", false],
     ["2026-10-10T03:45:00Z", true],
     ["2026-10-10T05:29:00Z", true],
     ["2026-10-10T05:30:00Z", false],

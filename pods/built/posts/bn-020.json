@@ -35,10 +35,7 @@
   "titre": "Originalton",
   "url": "https://www.tiktok.com/music/originalton-7204936507338001158"
  },
- "notes": "Full test (boîte vide). Famille « How To Become Extremely Attractive. » de @built.not.born61 (101.4 k vues, 2026-11-10), même gabarit. Slide Atala (conseil 3) : un homme qui court détouré (banque male_run : 8378e69b, aucune marque lisible, pas ceux de la veille) et le logo d'Atala. placement_atala : voix NEUTRE (hook de 5 mots), argument « s'adapter : un plan au niveau de chacun ». En 10 langues, traduites à la main. Images : Seedream détourées par BiRefNet, en noir et blanc.",
- "banque": {
-  "images/detoures/coureur-colline.png": "8378e69b-3ec0-4691-af1c-29cc81e6b64e"
- },
+ "notes": "Full test (boîte vide). Famille « How To Become Extremely Attractive. » de @built.not.born61 (101.4 k vues, 2026-11-10), même gabarit. En 10 langues, traduites à la main. Images : Seedream détourées par BiRefNet, en noir et blanc. Refait avec Calyra le 01/12 (0899, ordre d'Adrien relayé par le chef des podz) : le conseil « courir » d'Atala devient un conseil nutrition Calyra (V4, objet assiette, logo de Calyra), le reste ne change pas ; déposé sous bn-020-c.",
  "slides": [
   {
    "type": "couverture",
@@ -168,49 +165,49 @@
   },
   {
    "type": "conseil",
-   "atala": true,
-   "image": "images/detoures/coureur-colline.png",
+   "calyra": true,
+   "image": "images/detoures/assiette.png",
    "mode": "objet",
-   "taille": 560,
+   "taille": 460,
    "en": {
-    "titre": "3. Run three times a week",
-    "texte": "Regular runs build stamina and a leaner frame. Running coach apps like Atala adjust the plan to your level."
+    "titre": "3. Know what you eat",
+    "texte": "Guessing calories rarely works. Snap your meals on the Calyra app for a week and see where they really come from."
    },
    "de": {
-    "titre": "3. Lauf dreimal pro Woche",
-    "texte": "Regelmäßiges Laufen baut Ausdauer und eine schlankere Figur auf. Lauf-Apps mit Coach wie Atala passen den Plan an dein Niveau an."
+    "titre": "3. Wisse, was du isst",
+    "texte": "Kalorien schätzen klappt selten. Fotografier eine Woche lang deine Mahlzeiten in der Calyra-App und sieh, woher sie kommen."
    },
    "es-419": {
-    "titre": "3. Corre tres veces por semana",
-    "texte": "Correr seguido construye resistencia y un cuerpo más delgado. Las apps de running con entrenador como Atala ajustan el plan a tu nivel."
+    "titre": "3. Sabe lo que comes",
+    "texte": "Adivinar calorías casi nunca funciona. Toma foto de tus comidas en la app Calyra una semana y ve de dónde vienen."
    },
    "it": {
-    "titre": "3. Corri tre volte a settimana",
-    "texte": "Correre con costanza costruisce fiato e un fisico più asciutto. Le app con coach per la corsa come Atala adattano il piano al tuo livello."
+    "titre": "3. Sappi cosa mangi",
+    "texte": "Indovinare le calorie raramente funziona. Fotografa i pasti con l'app Calyra per una settimana e vedi da dove arrivano."
    },
    "pl": {
-    "titre": "3. Biegaj trzy razy w tygodniu",
-    "texte": "Regularne bieganie buduje kondycję i szczuplejszą sylwetkę. Aplikacje z trenerem biegania, takie jak Atala, dopasowują plan do twojego poziomu."
+    "titre": "3. Wiedz, co jesz",
+    "texte": "Zgadywanie kalorii rzadko działa. Przez tydzień rób zdjęcia posiłków w aplikacji Calyra i zobacz, skąd naprawdę się biorą."
    },
    "tr": {
-    "titre": "3. Haftada üç kez koş",
-    "texte": "Düzenli koşu dayanıklılık ve daha fit bir vücut kazandırır. Atala gibi koşu koçu uygulamaları planı seviyene göre ayarlar."
+    "titre": "3. Ne yediğini bil",
+    "texte": "Kaloriyi tahmin etmek nadiren işe yarar. Bir hafta yemeklerini Calyra uygulamasında çek, gerçekte nereden geldiklerini gör."
    },
    "hu": {
-    "titre": "3. Fuss hetente háromszor",
-    "texte": "A rendszeres futás állóképességet és szálkásabb alkatot épít. Az olyan futóedzős appok, mint az Atala, a szintedhez igazítják a tervet."
+    "titre": "3. Tudd, mit eszel",
+    "texte": "A kalóriák becslése ritkán működik. Egy hétig fotózd az étkezéseid a Calyra alkalmazásban, és lásd, honnan jönnek."
    },
    "el": {
-    "titre": "3. Τρέχα τρεις φορές",
-    "texte": "Το τακτικό τρέξιμο χτίζει αντοχή και πιο λεπτό σώμα. Οι εφαρμογές προπονητή τρεξίματος όπως το Atala προσαρμόζουν το πλάνο στο επίπεδό σου."
+    "titre": "3. Μάθε τι τρως",
+    "texte": "Το να μαντεύεις θερμίδες σπάνια δουλεύει. Φωτογράφιζε τα γεύματά σου στην εφαρμογή Calyra για μια βδομάδα."
    },
    "ro": {
-    "titre": "3. Aleargă de trei ori pe săptămână",
-    "texte": "Alergarea regulată construiește rezistență și un corp mai suplu. Aplicațiile cu antrenor de alergare, ca Atala, adaptează planul la nivelul tău."
+    "titre": "3. Știi ce mănânci",
+    "texte": "Ghicitul caloriilor rar funcționează. Fă poze meselor în aplicația Calyra o săptămână și vezi de unde vin de fapt."
    },
    "sr": {
-    "titre": "3. Trči tri puta nedeljno",
-    "texte": "Redovno trčanje gradi izdržljivost i vitkije telo. Aplikacije sa trenerom za trčanje, kao što je Atala, prilagođavaju plan tvom nivou."
+    "titre": "3. Znaj šta jedeš",
+    "texte": "Pogađanje kalorija retko uspeva. Nedelju dana slikaj obroke u aplikaciji Calyra i vidi odakle stvarno dolaze."
    }
   },
   {

@@ -35,10 +35,7 @@
   "titre": "Keep On Winning",
   "url": "https://www.tiktok.com/music/keep-on-winning-7686584884982269978"
  },
- "notes": "Full test (boîte vide). Famille « N RULES FOR MEN » : « 6 RULES FOR MEN. » de @built.not.born61 (60,4 k vues, 16/11), même gabarit. Angle : discipline du quotidien. Slide Atala (4, conseil 3) : la silhouette d'un homme qui court (banque male_run : 8378e69b, déjà prise le 20/11 pour bn-002, pas la veille ; aucun autre coureur sans marque ni célébrité dans la banque ce jour) et le logo d'Atala. placement_atala : voix TU (hook de 7 mots), forme « a running coach app like Atala », argument « il lâche : écrire au coach quand la semaine déborde ». Chiffres prudents : 2 à 3 séances de force par semaine (recommandation OMS : renforcement 2 jours ou plus par semaine). Images : Seedream détourées par BiRefNet, en noir et blanc.",
- "banque": {
-  "images/detoures/coureur-colline.png": "8378e69b-3ec0-4691-af1c-29cc81e6b64e"
- },
+ "notes": "Full test (boîte vide). Famille « N RULES FOR MEN » : « 6 RULES FOR MEN. » de @built.not.born61 (60,4 k vues, 16/11), même gabarit. Angle : discipline du quotidien. Refait avec Calyra le 01/12 (0899, ordre d'Adrien relayé par le chef des podz) : le conseil « courir » d'Atala devient un conseil nutrition Calyra (V4, objet assiette, logo de Calyra), le reste ne change pas ; déposé sous bn-004-c.",
  "slides": [
   {
    "type": "couverture",
@@ -168,49 +165,49 @@
   },
   {
    "type": "conseil",
-   "atala": true,
-   "image": "images/detoures/coureur-colline.png",
+   "calyra": true,
+   "image": "images/detoures/assiette.png",
    "mode": "objet",
-   "taille": 560,
+   "taille": 460,
    "en": {
-    "titre": "3. Run every week",
-    "texte": "Discipline is running on busy weeks too. A running coach app like Atala adjusts your plan when your week gets packed."
+    "titre": "3. Know what you eat",
+    "texte": "Guessing calories rarely works. Snap your meals on the Calyra app for a week and see where they really come from."
    },
    "de": {
-    "titre": "3. Lauf jede Woche",
-    "texte": "Disziplin heißt, auch in vollen Wochen zu laufen. Eine Lauf-App mit Coach wie Atala passt deinen Plan an, wenn die Woche eng wird."
+    "titre": "3. Wisse, was du isst",
+    "texte": "Kalorien schätzen klappt selten. Fotografier eine Woche lang deine Mahlzeiten in der Calyra-App und sieh, woher sie kommen."
    },
    "es-419": {
-    "titre": "3. Corre cada semana",
-    "texte": "Disciplina es correr también en semanas llenas. Una app de running con entrenador como Atala ajusta tu plan cuando tu semana se complica."
+    "titre": "3. Sabe lo que comes",
+    "texte": "Adivinar calorías casi nunca funciona. Toma foto de tus comidas en la app Calyra una semana y ve de dónde vienen."
    },
    "it": {
-    "titre": "3. Corri ogni settimana",
-    "texte": "Disciplina è correre anche nelle settimane piene. Un'app con coach per la corsa come Atala adatta il piano quando la settimana si riempie."
+    "titre": "3. Sappi cosa mangi",
+    "texte": "Indovinare le calorie raramente funziona. Fotografa i pasti con l'app Calyra per una settimana e vedi da dove arrivano."
    },
    "pl": {
-    "titre": "3. Biegaj co tydzień",
-    "texte": "Dyscyplina to bieganie także w zawalone tygodnie. Aplikacja z trenerem biegania, taka jak Atala, dopasuje plan, gdy tydzień się zapełni."
+    "titre": "3. Wiedz, co jesz",
+    "texte": "Zgadywanie kalorii rzadko działa. Przez tydzień rób zdjęcia posiłków w aplikacji Calyra i zobacz, skąd naprawdę się biorą."
    },
    "tr": {
-    "titre": "3. Her hafta koş",
-    "texte": "Disiplin, yoğun haftalarda da koşmaktır. Atala gibi bir koşu koçu uygulaması haftan dolunca planını ayarlar."
+    "titre": "3. Ne yediğini bil",
+    "texte": "Kaloriyi tahmin etmek nadiren işe yarar. Bir hafta yemeklerini Calyra uygulamasında çek, gerçekte nereden geldiklerini gör."
    },
    "hu": {
-    "titre": "3. Fuss minden héten",
-    "texte": "A fegyelem az, hogy a zsúfolt héten is futsz. Egy futóedzős app, mint az Atala, igazít a terveden, ha betelik a heted."
+    "titre": "3. Tudd, mit eszel",
+    "texte": "A kalóriák becslése ritkán működik. Egy hétig fotózd az étkezéseid a Calyra alkalmazásban, és lásd, honnan jönnek."
    },
    "el": {
-    "titre": "3. Τρέχα κάθε βδομάδα",
-    "texte": "Πειθαρχία είναι να τρέχεις και τις φορτωμένες βδομάδες. Μια εφαρμογή προπονητή τρεξίματος όπως το Atala προσαρμόζει το πλάνο όταν η βδομάδα γεμίζει."
+    "titre": "3. Μάθε τι τρως",
+    "texte": "Το να μαντεύεις θερμίδες σπάνια δουλεύει. Φωτογράφιζε τα γεύματά σου στην εφαρμογή Calyra για μια βδομάδα."
    },
    "ro": {
-    "titre": "3. Aleargă în fiecare săptămână",
-    "texte": "Disciplina înseamnă să alergi și în săptămânile pline. O aplicație cu antrenor de alergare, ca Atala, îți ajustează planul când săptămâna se aglomerează."
+    "titre": "3. Știi ce mănânci",
+    "texte": "Ghicitul caloriilor rar funcționează. Fă poze meselor în aplicația Calyra o săptămână și vezi de unde vin de fapt."
    },
    "sr": {
-    "titre": "3. Trči svake nedelje",
-    "texte": "Disciplina je trčati i kad je nedelja puna. Aplikacija sa trenerom za trčanje, kao što je Atala, prilagodi ti plan kad se nedelja zatrpa."
+    "titre": "3. Znaj šta jedeš",
+    "texte": "Pogađanje kalorija retko uspeva. Nedelju dana slikaj obroke u aplikaciji Calyra i vidi odakle stvarno dolaze."
    }
   },
   {

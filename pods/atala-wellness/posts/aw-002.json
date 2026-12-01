@@ -28,16 +28,16 @@
   "titre": "save a prayer",
   "url": "https://www.tiktok.com/music/save-a-prayer-7676605388539693838"
  },
- "notes": "Full test (boîte vide, voie 1 tant qu'aw-001 n'est pas validé). Famille « N habitudes en une semaine » de @healthy_with_emma6 (« 6 habitudes wellness qui font leurs effets au bout d'une semaine », 12,3 k ; ici sa variante « … qui se voient sur ton visage au bout d'une semaine », 3,1 k), sujet : la peau / le visage (aw-001 : l'énergie). 7 slides, Atala en 5e. cta B. Faits vérifiés : visages après une nuit de manque de sommeil jugés plus fatigués et moins en bonne santé (Axelsson et al., BMJ 2010 ; Sundelin et al., Sleep 2013) ; crème solaire chaque jour, aucune augmentation détectable du vieillissement de la peau sur 4,5 ans (Hughes et al., Annals of Internal Medicine 2013) ; plus de fruits et légumes, teint plus chaud jugé plus sain en 6 semaines (Whitehead et al., PLoS ONE 2012) ; acné aggravée pendant le stress des examens (Chiu, Chon et Kimball, Archives of Dermatology 2003) ; maquillage laissé la nuit et pores bouchés (conseil dermatologique, sans chiffre). Photos : banque de l'OS ; Atala : 5552c0e1 (coucher de soleil rose, montagne, de dos), autre que dcb001c3 d'aw-001. Slide Atala réécrite le 20/11 selon le prompt placement_atala (un seul argument, « app like Atala », sans « AI ») : placement B (20/11) : « a running coach app like Atala plans my whole week, so i just show up ».",
+ "notes": "Full test (boîte vide, voie 1 tant qu'aw-001 n'est pas validé). Famille « N habitudes en une semaine » de @healthy_with_emma6 (« 6 habitudes wellness qui font leurs effets au bout d'une semaine », 12,3 k ; ici sa variante « … qui se voient sur ton visage au bout d'une semaine », 3,1 k), sujet : la peau / le visage (aw-001 : l'énergie). 7 slides, Atala en 5e. cta B. Faits vérifiés : visages après une nuit de manque de sommeil jugés plus fatigués et moins en bonne santé (Axelsson et al., BMJ 2010 ; Sundelin et al., Sleep 2013) ; crème solaire chaque jour, aucune augmentation détectable du vieillissement de la peau sur 4,5 ans (Hughes et al., Annals of Internal Medicine 2013) ; plus de fruits et légumes, teint plus chaud jugé plus sain en 6 semaines (Whitehead et al., PLoS ONE 2012) ; acné aggravée pendant le stress des examens (Chiu, Chon et Kimball, Archives of Dermatology 2003) ; maquillage laissé la nuit et pores bouchés (conseil dermatologique, sans chiffre). Photos : banque de l'OS ; Atala : 5552c0e1 (coucher de soleil rose, montagne, de dos), autre que dcb001c3 d'aw-001. Slide Atala réécrite le 20/11 selon le prompt placement_atala (un seul argument, « app like Atala », sans « AI ») : placement B (20/11) : « a running coach app like Atala plans my whole week, so i just show up ». 01/12 : Atala en pause (29/11), le podz sert Calyra (ordre d'Adrien, pods/CALYRA.md) : la slide d'appli devient la slide Calyra (variante V2, photo de repas repas-02.jpg, la vraie carte calories et macros de l'appli posée dessus).",
  "banque": {
   "images/banque/couverture-c.jpg": "8e1cd414-7d20-4cc3-91f6-a8f21904d65c",
   "images/banque/sommeil.jpg": "0ac5acd9-e2e5-4ce5-974d-86778d74314f",
   "images/banque/couverture-d.jpg": "04645869-7db5-4cd4-8297-9fe97dee0f5c",
   "images/banque/creme.jpg": "0e14e78f-c81b-4298-a0a3-d3b5f39355a4",
   "images/banque/fruits.jpg": "74657cee-7220-475a-b153-ff3c979cbbb7",
-  "images/banque/course-rose.jpg": "5552c0e1-dcb3-4393-8749-24be5a4b20a2",
   "images/banque/demaquillage.jpg": "dfb274fa-303d-42cb-97c8-0d171bf64fa6",
-  "images/banque/souffle.jpg": "5c90b9b2-9608-409f-bb4c-4e6081e25091"
+  "images/banque/souffle.jpg": "5c90b9b2-9608-409f-bb4c-4e6081e25091",
+  "images/banque/repas-02.jpg": "28f6692a-67db-441a-8cda-371e47237963"
  },
  "slides": [
   {
@@ -288,84 +288,126 @@
    }
   },
   {
-   "type": "atala",
-   "photo": "images/banque/course-rose.jpg",
+   "type": "calyra",
+   "photo": "images/banque/repas-02.jpg",
    "en": {
-    "titre": "go for _a run_",
-    "intro": "nothing gives me _that glow_ like a run",
+    "titre": "_protein_ at breakfast",
+    "intro": "a sweet breakfast leaves you _hungry by 10am_",
     "paragraphes": [
-     "i always wanted to run but i _kept quitting_ after a few days because i never knew what to do",
-     "my tip: a running coach app like Atala plans _my whole week_, so i just show up"
+     "protein keeps you full for longer, so you _snack less_ all morning",
+     "my tip: i snap my bowl with the Calyra app and see _my protein_ in seconds"
     ],
-    "appli": "Atala : AI Running Coach",
-    "sous": "Reach your running goals",
-    "legende": "the app:"
+    "appli": "Calyra",
+    "sous": "Calorie tracker by photo",
+    "legende": "the app:",
+    "carte": {
+     "calories": "Calories",
+     "proteines": "Protein",
+     "lipides": "Fat",
+     "glucides": "Carbs"
+    }
    },
    "fr": {
-    "titre": "va _courir_",
-    "intro": "rien ne me donne _ce glow_ comme courir",
+    "titre": "_protéines_ au petit-déj",
+    "intro": "un petit-déj sucré, et t'as _faim dès 10h_",
     "paragraphes": [
-     "j'ai toujours voulu courir mais _je lâchais_ après quelques jours, je savais jamais quoi faire",
-     "mon tip : une appli de coaching running comme Atala planifie _toute ma semaine_, j'y vais"
+     "les protéines calent plus longtemps, donc tu _grignotes moins_ le matin",
+     "mon tip : je shoote mon bol avec l'appli Calyra et je vois _mes protéines_ direct"
     ],
-    "appli": "Atala : AI Running Coach",
-    "sous": "Reach your running goals",
-    "legende": "l'appli :"
+    "appli": "Calyra",
+    "sous": "Calorie tracker by photo",
+    "legende": "l'appli :",
+    "carte": {
+     "calories": "Calories",
+     "proteines": "Protéines",
+     "lipides": "Lipides",
+     "glucides": "Glucides"
+    }
    },
    "de": {
-    "titre": "geh _laufen_",
-    "intro": "nichts gibt mir _diesen glow_ wie laufen",
+    "titre": "_protein_ zum frühstück",
+    "intro": "ein süßes frühstück macht dich _um 10 hungrig_",
     "paragraphes": [
-     "ich wollte immer laufen, aber nach ein paar tagen _gab ich ständig auf_, ich wusste nie, was tun",
-     "mein tipp: eine lauf-coach-app wie Atala plant _meine ganze woche_, ich muss nur los"
+     "protein hält länger satt, also _snackst du weniger_ am vormittag",
+     "mein tipp: ich knipse meine bowl mit der Calyra-App und sehe sofort _mein protein_"
     ],
-    "appli": "Atala : AI Running Coach",
-    "sous": "Reach your running goals",
-    "legende": "die app:"
+    "appli": "Calyra",
+    "sous": "Calorie tracker by photo",
+    "legende": "die app:",
+    "carte": {
+     "calories": "Kalorien",
+     "proteines": "Protein",
+     "lipides": "Fett",
+     "glucides": "Kohlenhydrate"
+    }
    },
    "it": {
-    "titre": "vai _a correre_",
-    "intro": "niente mi dà _quel glow_ come una corsa",
+    "titre": "_proteine_ a colazione",
+    "intro": "una colazione dolce ti lascia _con la fame alle 10_",
     "paragraphes": [
-     "ho sempre voluto correre ma _mollavo sempre_ dopo pochi giorni, non sapevo mai cosa fare",
-     "il mio consiglio: un'app coach per la corsa come Atala prepara _l'intera settimana_, io vado"
+     "le proteine saziano più a lungo, così _sgranocchi meno_ tutta la mattina",
+     "il mio consiglio: scatto la bowl con l'app Calyra e vedo _le proteine_ in un attimo"
     ],
-    "appli": "Atala : AI Running Coach",
-    "sous": "Reach your running goals",
-    "legende": "l'app:"
+    "appli": "Calyra",
+    "sous": "Calorie tracker by photo",
+    "legende": "l'app:",
+    "carte": {
+     "calories": "Calorie",
+     "proteines": "Proteine",
+     "lipides": "Grassi",
+     "glucides": "Carboidrati"
+    }
    },
    "hu": {
-    "titre": "menj el _futni_",
-    "intro": "semmi sem ad _olyan glow-t_, mint a futás",
+    "titre": "_fehérje_ reggelire",
+    "intro": "egy édes reggelitől _tízre éhes leszel_",
     "paragraphes": [
-     "mindig futni akartam, de pár nap után _mindig feladtam_, mert sosem tudtam, mit csináljak",
-     "a tippem: egy futóedző app, mint az Atala, megtervezi _az egész hetem_, én csak megyek"
+     "a fehérje tovább tart jóllakottan, így _kevesebbet nassolsz_ délelőtt",
+     "a tippem: lefotózom a tálam a Calyra alkalmazással, és rögtön látom _a fehérjémet_"
     ],
-    "appli": "Atala : AI Running Coach",
-    "sous": "Reach your running goals",
-    "legende": "az app:"
+    "appli": "Calyra",
+    "sous": "Calorie tracker by photo",
+    "legende": "az app:",
+    "carte": {
+     "calories": "Kalória",
+     "proteines": "Fehérje",
+     "lipides": "Zsír",
+     "glucides": "Szénhidrát"
+    }
    },
    "ro": {
-    "titre": "ieși _la alergat_",
-    "intro": "nimic nu-mi dă _glow-ul ăla_ ca alergatul",
+    "titre": "_proteine_ la micul dejun",
+    "intro": "un mic dejun dulce te lasă _flămândă la 10_",
     "paragraphes": [
-     "mereu am vrut să alerg, dar _renunțam_ după câteva zile, pentru că nu știam niciodată ce să fac",
-     "sfatul meu: o aplicație de running coach ca Atala îmi face _toată săptămâna_, eu doar ies"
+     "proteinele te țin sătulă mai mult, deci _ronțăi mai puțin_ dimineața",
+     "sfatul meu: fac o poză bolului cu aplicația Calyra și văd imediat _proteinele_"
     ],
-    "appli": "Atala : AI Running Coach",
-    "sous": "Reach your running goals",
-    "legende": "aplicația:"
+    "appli": "Calyra",
+    "sous": "Calorie tracker by photo",
+    "legende": "aplicația:",
+    "carte": {
+     "calories": "Calorii",
+     "proteines": "Proteine",
+     "lipides": "Grăsimi",
+     "glucides": "Carbohidrați"
+    }
    },
    "el": {
-    "titre": "βγες _για τρέξιμο_",
-    "intro": "τίποτα δεν δίνει _τέτοιο glow_ σαν το τρέξιμο",
+    "titre": "_πρωτεΐνη_ στο πρωινό",
+    "intro": "ένα γλυκό πρωινό σε αφήνει _πεινασμένη στις 10_",
     "paragraphes": [
-     "πάντα ήθελα να τρέξω αλλά _τα παρατούσα_ μετά από λίγες μέρες, γιατί δεν ήξερα τι να κάνω",
-     "το tip μου: μια εφαρμογή προπονητή όπως η Atala στήνει _όλη μου τη βδομάδα_, εγώ απλώς πάω"
+     "η πρωτεΐνη σε χορταίνει περισσότερο, οπότε _τσιμπολογάς λιγότερο_ το πρωί",
+     "το tip μου: φωτό στο μπολ με την εφαρμογή Calyra και βλέπω _την πρωτεΐνη_ αμέσως"
     ],
-    "appli": "Atala : AI Running Coach",
-    "sous": "Reach your running goals",
-    "legende": "η εφαρμογή:"
+    "appli": "Calyra",
+    "sous": "Calorie tracker by photo",
+    "legende": "η εφαρμογή:",
+    "carte": {
+     "calories": "Θερμίδες",
+     "proteines": "Πρωτεΐνες",
+     "lipides": "Λιπαρά",
+     "glucides": "Υδατάνθρακες"
+    }
    }
   },
   {
@@ -502,5 +544,6 @@
     "chute": "κι η ηρεμία _skincare_ είναι"
    }
   }
- ]
+ ],
+ "calyra": "V2"
 }

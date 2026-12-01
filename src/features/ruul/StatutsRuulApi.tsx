@@ -2,6 +2,8 @@ import { useMutation, useQuery, useQueryClient } from "@tanstack/react-query";
 
 import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
+import { ErreurChargement } from "@/components/ui/etats";
+import { Table, TBody, TCell, TH, THead, TRow } from "@/components/ui/tableau";
 import { invoke } from "@/features/moteur/api";
 import { supabase } from "@/lib/supabase/client";
 
@@ -97,28 +99,26 @@ export function StatutsRuulApi() {
             Dernière erreur ({quand(e.derniere_erreur.at)}, {e.derniere_erreur.action}) : {e.derniere_erreur.erreur}
           </p>
         )}
-        <div className="overflow-x-auto">
-          <table className="w-full text-sm">
-            <thead>
-              <tr className="text-left text-xs text-muted-foreground">
-                <th className="py-1 pr-3">Cohorte</th>
-                {colonnes.map((s) => <th key={s} className="py-1 pr-3">{LIBELLE_ONBOARDING[s]}</th>)}
-              </tr>
-            </thead>
-            <tbody>
+          <Table>
+            <THead>
+              <TRow>
+                <TH>Cohorte</TH>
+                {colonnes.map((s) => <TH key={s}>{LIBELLE_ONBOARDING[s]}</TH>)}
+              </TRow>
+            </THead>
+            <TBody>
               {cohortes.map((c) => (
-                <tr key={c ?? "aucune"} className="border-t">
-                  <td className="py-1 pr-3">{jour(c)}</td>
-                  {colonnes.map((s) => <td key={s} className="py-1 pr-3 tabular-nums">{n(c, s) || ""}</td>)}
-                </tr>
+                <TRow key={c ?? "aucune"}>
+                  <TCell>{jour(c)}</TCell>
+                  {colonnes.map((s) => <TCell key={s} className="tabular-nums">{n(c, s) || ""}</TCell>)}
+                </TRow>
               ))}
-              <tr className="border-t font-semibold">
-                <td className="py-1 pr-3">Total</td>
-                {colonnes.map((s) => <td key={s} className="py-1 pr-3 tabular-nums">{total(s)}</td>)}
-              </tr>
-            </tbody>
-          </table>
-        </div>
+              <TRow className="font-semibold">
+                <TCell>Total</TCell>
+                {colonnes.map((s) => <TCell key={s} className="tabular-nums">{total(s)}</TCell>)}
+              </TRow>
+            </TBody>
+          </Table>
         <label className="flex items-center gap-2 text-sm" data-testid="ruul-connect-actif">
           <input type="checkbox" checked={e?.connect_actif ?? false} disabled={!e || regler.isPending}
             onChange={(x) => regler.mutate(x.target.checked)} />
@@ -128,7 +128,7 @@ export function StatutsRuulApi() {
             <b>{e?.connect_actif ? "Allumée" : "Éteinte (ancien guide app.ruul.io/register)"}</b>
           </span>
         </label>
-        {regler.error && <p className="text-sm text-destructive">{(regler.error as Error).message}</p>}
+        <ErreurChargement erreur={regler.error} />
         <div className="flex items-center gap-3">
           <Button size="sm" variant="outline" loading={relire.isPending} onClick={() => relire.mutate()} data-testid="statuts-ruul-relire">
             Relire maintenant

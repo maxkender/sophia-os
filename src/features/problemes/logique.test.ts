@@ -102,6 +102,12 @@ describe("3/11 : une carte = un diagnostic", () => {
     expect(gestes(nonPayee)[0]).toMatchObject({ type: "page", vers: "/admin/auto/payroll" });
   });
 
+  it("30/11 : l'accueil ouvre Posteurs et « retirer de Slack » sa page (plus l'ancienne page Needs you)", () => {
+    const carte = (categorie: string) => ({ categorie, poster_id: "p1", compte_id: null, contrat_id: null, situation: null });
+    expect(gestes(carte("accueil"))).toEqual([{ type: "page", cle: "geste.accueil", vers: "/admin/auto/recruits" }]);
+    expect(gestes(carte("retirer_slack"))).toEqual([{ type: "page", cle: "geste.retirerSlack", vers: "/admin/auto/retirer-slack" }]);
+  });
+
   it("tri : qui a écrit et attend, puis qui est bloqué(e), puis le reste ; plus vieux d'abord", () => {
     const c = (id: string, o: Partial<Situation>, created_at: string) => ({ id, categorie: "question_bloquante", created_at, situation: sit(o) });
     const liste = [

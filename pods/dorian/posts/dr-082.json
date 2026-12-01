@@ -1,0 +1,150 @@
+{
+ "id": "dr-082",
+ "format": "liste",
+ "titre": {
+  "en": "5 animals that are way smarter than they look",
+  "de": "5 tiere, die viel schlauer sind, als sie aussehen",
+  "nl": "5 dieren die veel slimmer zijn dan ze eruitzien"
+ },
+ "legendes": {
+  "en": "#animals #science #facts #smarttok",
+  "de": "#tiere #wissenschaft #wissen #fakten",
+  "nl": "#dieren #wetenschap #weetjes #kennis"
+ },
+ "musique": {
+  "titre": "original sound - ale",
+  "url": "https://www.tiktok.com/music/original-sound-7644418890860202765"
+ },
+ "notes": "Déclinaison G2 de dr-067 (meilleur passage de 3,8 k, r 4,37) : accroche reformulée (« way smarter than they look »), autres animaux. Faits : Kabadayi et Osvath 2017 (corbeaux) ; Inoue et Matsuzawa 2007 (Ayumu) ; Schnell et al. 2021 (seiches, jusqu'à ≈130 s) ; Dona et al. 2022 (bourdons) ; Pepperberg et Alex (≈50 objets, concept de « none »). Images Seedream. En, de, nl ; une couverture par langue.",
+ "slides": [
+  {
+   "type": "couverture",
+   "en": {
+    "titre": "5 animals that are way smarter than they look",
+    "image": "images/cerveau-05.jpg",
+    "legende": "(science backed)"
+   },
+   "de": {
+    "titre": "5 tiere, die viel schlauer sind, als sie aussehen",
+    "image": "images/cerveau-07.jpg",
+    "legende": "(wissenschaftlich belegt)"
+   },
+   "nl": {
+    "titre": "5 dieren die veel slimmer zijn dan ze eruitzien",
+    "image": "images/cerveau-09.jpg",
+    "legende": "(wetenschappelijk onderbouwd)"
+   }
+  },
+  {
+   "type": "item",
+   "en": {
+    "titre": "Ravens",
+    "texte": "in a 2017 study, ravens chose a tool they would only need the next day and kept it. planning ahead was thought to be a human and great ape thing",
+    "image": "images/corbeau-baton.jpg"
+   },
+   "de": {
+    "titre": "Raben",
+    "texte": "in einer studie von 2017 wählten raben ein werkzeug, das sie erst am nächsten tag brauchten, und behielten es. vorausplanen galt als sache von menschen und menschenaffen",
+    "image": "images/corbeau-baton.jpg"
+   },
+   "nl": {
+    "titre": "Raven",
+    "texte": "in een studie uit 2017 kozen raven een stuk gereedschap dat ze pas de volgende dag nodig hadden, en bewaarden het. vooruitplannen gold als iets van mensen en mensapen",
+    "image": "images/corbeau-baton.jpg"
+   }
+  },
+  {
+   "type": "item",
+   "en": {
+    "titre": "Chimpanzees",
+    "texte": "a young chimp named ayumu saw the numbers 1 to 9 flash on a screen for a split second, then tapped where they had been, in order, better than university students",
+    "image": "images/chimpanze.jpg"
+   },
+   "de": {
+    "titre": "Schimpansen",
+    "texte": "ein junger schimpanse namens ayumu sah die zahlen 1 bis 9 für einen sekundenbruchteil auf einem bildschirm und tippte dann der reihe nach ihre positionen an, besser als studierende",
+    "image": "images/chimpanze.jpg"
+   },
+   "nl": {
+    "titre": "Chimpansees",
+    "texte": "een jonge chimpansee, ayumu, zag de getallen 1 tot 9 een fractie van een seconde op een scherm en tikte daarna op volgorde aan waar ze stonden, beter dan studenten",
+    "image": "images/chimpanze.jpg"
+   }
+  },
+  {
+   "type": "item",
+   "app": "sophia",
+   "en": {
+    "titre": "One lesson a day on Sophia",
+    "texte": "what i open instead of scrolling: one lesson, one quiz, done. biology, history, science, a bit every day",
+    "telephone": "quiz"
+   },
+   "de": {
+    "titre": "Eine Lektion am Tag auf Sophia",
+    "texte": "was ich statt scrollen öffne: eine lektion, ein quiz, fertig. biologie, geschichte, wissenschaft, jeden tag ein bisschen",
+    "telephone": "quiz"
+   },
+   "nl": {
+    "titre": "Elke dag een les op Sophia",
+    "texte": "wat ik open in plaats van scrollen: één les, één quiz, klaar. biologie, geschiedenis, wetenschap, elke dag een beetje",
+    "telephone": "quiz"
+   }
+  },
+  {
+   "type": "item",
+   "en": {
+    "titre": "Cuttlefish",
+    "texte": "in a 2021 study, cuttlefish waited up to two minutes for a snack they liked instead of eating a worse one right away. a sea version of the marshmallow test",
+    "image": "images/seiche.jpg"
+   },
+   "de": {
+    "titre": "Sepien",
+    "texte": "in einer studie von 2021 warteten sepien bis zu zwei minuten auf einen lieblingssnack, statt sofort einen schlechteren zu fressen. der marshmallow-test, unter wasser",
+    "image": "images/seiche.jpg"
+   },
+   "nl": {
+    "titre": "Zeekatten",
+    "texte": "in een studie uit 2021 wachtten zeekatten tot twee minuten op een lievelingshapje in plaats van meteen een minder lekker te eten. de marshmallowtest, onder water",
+    "image": "images/seiche.jpg"
+   }
+  },
+  {
+   "type": "item",
+   "en": {
+    "titre": "Bumblebees",
+    "texte": "in 2022 researchers watched bumblebees roll little balls again and again, with no reward at all. it looked a lot like play",
+    "image": "images/bourdon.jpg"
+   },
+   "de": {
+    "titre": "Hummeln",
+    "texte": "2022 beobachteten forscher, wie hummeln immer wieder kleine kugeln rollten, ganz ohne belohnung. es sah sehr nach spielen aus",
+    "image": "images/bourdon.jpg"
+   },
+   "nl": {
+    "titre": "Hommels",
+    "texte": "in 2022 zagen onderzoekers hommels steeds weer kleine balletjes rollen, zonder enige beloning. het leek heel erg op spelen",
+    "image": "images/bourdon.jpg"
+   }
+  },
+  {
+   "type": "item",
+   "en": {
+    "titre": "African grey parrots",
+    "texte": "alex, studied for 30 years by irene pepperberg, could name about 50 objects plus colours and shapes, and seemed to grasp something like \"none\"",
+    "image": "images/perroquet.jpg"
+   },
+   "de": {
+    "titre": "Graupapageien",
+    "texte": "alex, 30 jahre lang von irene pepperberg erforscht, konnte rund 50 gegenstände sowie farben und formen benennen und schien so etwas wie \"keins\" zu verstehen",
+    "image": "images/perroquet.jpg"
+   },
+   "nl": {
+    "titre": "Grijze papegaaien",
+    "texte": "alex, 30 jaar lang onderzocht door irene pepperberg, kon zo'n 50 voorwerpen plus kleuren en vormen benoemen, en leek iets als \"geen\" te begrijpen",
+    "image": "images/perroquet.jpg"
+   }
+  }
+ ],
+ "type_bleo": "declinaison",
+ "parent_contenu_id": "c07521fe-fe7e-4087-bf10-c874c9d5fc51"
+}

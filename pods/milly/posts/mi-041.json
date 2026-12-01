@@ -1,0 +1,745 @@
+{
+ "id": "mi-041",
+ "source": {
+  "url": "https://www.tiktok.com/@bdnf.milly/photo/7684514161577053471",
+  "vues": 310800,
+  "publie_le": "2026-09-24",
+  "accroche": "How to / Study / for 10+ / Hours"
+ },
+ "fond": "vert_fonce",
+ "type_bleo": "declinaison",
+ "parent_contenu_id": "23678c06-0d63-4265-a6dd-f75c9eba7546",
+ "musique": {
+  "titre": "original sound - glow 💯",
+  "url": "https://www.tiktok.com/music/original-sound-7605402756827941640"
+ },
+ "notes": "Déclinaison G2 de mi-025 « How to Train your Intelligence » (ligne 1 de la boîte du 01/12, 2/3 ; passages es-419 2,5 k vues r 3,4) : même promesse, autres mots (« How to become more Intelligent »), autres conseils que mi-001, mi-025 et mi-038, autres images, autre fond, autre CTA. Slide Sophia (3) : une leçon chaque soir comme un entraînement, logo seul ; cta B. Faits vérifiés : des enfants de 6 ans qui ont suivi un an de cours de clavier ou de chant ont gagné un peu plus de points de QI que ceux qui faisaient du théâtre ou rien (Schellenberg, Psychological Science 2004) ; chez plus de 1 300 personnes, le meilleur écart entre deux révisions s'allonge avec la durée pendant laquelle il faut retenir, environ trois semaines pour retenir un an (Cepeda, Vul, Rohrer, Wixted et Pashler, Psychological Science 2008) ; se demander « et si c'était l'inverse ? » réduit les jugements biaisés plus que la simple consigne d'être impartial (Lord, Lepper et Preston, Journal of Personality and Social Psychology 1984). 11 langues. Images : banque (irm-sagittale, golgi, irm-activite), sans texte, aucune du parent.",
+ "titre": {
+  "en": "How to become more Intelligent",
+  "fr": "Comment muscler ton intelligence",
+  "es": "Cómo desarrollar tu inteligencia",
+  "es-419": "Cómo desarrollar tu inteligencia",
+  "it": "Come sviluppare la tua intelligenza",
+  "tr": "Zekânı nasıl geliştirirsin",
+  "pt-BR": "Como desenvolver sua inteligência",
+  "sl": "Kako razviti svojo inteligenco",
+  "hr": "Kako razviti svoju inteligenciju",
+  "de": "Wie du deine Intelligenz steigerst",
+  "hu": "Hogyan fejleszd az intelligenciádat"
+ },
+ "legendes": {
+  "en": "intelligence is a habit #intelligence #iq #learning #brain #criticalthinking",
+  "fr": "l'intelligence, c'est une habitude #intelligence #QI #apprendre #cerveau #espritcritique",
+  "es": "la inteligencia es un hábito #inteligencia #CI #aprender #cerebro #pensamientocrítico",
+  "es-419": "la inteligencia es un hábito #inteligencia #CI #aprender #cerebro #pensamientocrítico",
+  "it": "l'intelligenza è un'abitudine #intelligenza #QI #imparare #cervello #pensierocritico",
+  "tr": "zekâ bir alışkanlıktır #zeka #IQ #öğrenme #beyin #eleştireldüşünme",
+  "pt-BR": "inteligência é um hábito #inteligencia #QI #aprender #cerebro #pensamentocritico",
+  "sl": "inteligenca je navada #inteligenca #IQ #učenje #možgani #kritičnomišljenje",
+  "hr": "inteligencija je navika #inteligencija #IQ #učenje #mozak #kritičkomišljenje",
+  "de": "intelligenz ist eine gewohnheit #intelligenz #IQ #lernen #gehirn #kritischesdenken",
+  "hu": "az intelligencia szokás #intelligencia #IQ #tanulás #agy #kritikusgondolkodás"
+ },
+ "slides": [
+  {
+   "type": "couverture",
+   "image": "images/irm-sagittale.jpg",
+   "en": {
+    "lignes": [
+     {
+      "t": "How to",
+      "taille": "petit"
+     },
+     {
+      "t": "Become",
+      "taille": "grand"
+     },
+     {
+      "t": "more",
+      "taille": "petit"
+     },
+     {
+      "t": "Intelligent",
+      "taille": "grand"
+     }
+    ],
+    "image_apres": 2
+   },
+   "fr": {
+    "lignes": [
+     {
+      "t": "Comment",
+      "taille": "petit"
+     },
+     {
+      "t": "Muscler",
+      "taille": "grand"
+     },
+     {
+      "t": "ton Intelligence",
+      "taille": "grand"
+     }
+    ],
+    "image_apres": 2
+   },
+   "es": {
+    "lignes": [
+     {
+      "t": "Cómo",
+      "taille": "petit"
+     },
+     {
+      "t": "Desarrollar",
+      "taille": "grand"
+     },
+     {
+      "t": "tu Inteligencia",
+      "taille": "grand"
+     }
+    ],
+    "image_apres": 2
+   },
+   "es-419": {
+    "lignes": [
+     {
+      "t": "Cómo",
+      "taille": "petit"
+     },
+     {
+      "t": "Desarrollar",
+      "taille": "grand"
+     },
+     {
+      "t": "tu Inteligencia",
+      "taille": "grand"
+     }
+    ],
+    "image_apres": 2
+   },
+   "it": {
+    "lignes": [
+     {
+      "t": "Come",
+      "taille": "petit"
+     },
+     {
+      "t": "Sviluppare",
+      "taille": "grand"
+     },
+     {
+      "t": "la tua Intelligenza",
+      "taille": "grand"
+     }
+    ],
+    "image_apres": 2
+   },
+   "tr": {
+    "lignes": [
+     {
+      "t": "Zekânı",
+      "taille": "grand"
+     },
+     {
+      "t": "nasıl",
+      "taille": "petit"
+     },
+     {
+      "t": "Geliştirirsin",
+      "taille": "grand"
+     }
+    ],
+    "image_apres": 2
+   },
+   "pt-BR": {
+    "lignes": [
+     {
+      "t": "Como",
+      "taille": "petit"
+     },
+     {
+      "t": "Desenvolver",
+      "taille": "grand"
+     },
+     {
+      "t": "sua Inteligência",
+      "taille": "grand"
+     }
+    ],
+    "image_apres": 2
+   },
+   "sl": {
+    "lignes": [
+     {
+      "t": "Kako",
+      "taille": "petit"
+     },
+     {
+      "t": "Razviti",
+      "taille": "grand"
+     },
+     {
+      "t": "svojo Inteligenco",
+      "taille": "grand"
+     }
+    ],
+    "image_apres": 2
+   },
+   "hr": {
+    "lignes": [
+     {
+      "t": "Kako",
+      "taille": "petit"
+     },
+     {
+      "t": "Razviti",
+      "taille": "grand"
+     },
+     {
+      "t": "svoju Inteligenciju",
+      "taille": "grand"
+     }
+    ],
+    "image_apres": 2
+   },
+   "de": {
+    "lignes": [
+     {
+      "t": "Wie du deine",
+      "taille": "petit"
+     },
+     {
+      "t": "Intelligenz",
+      "taille": "grand"
+     },
+     {
+      "t": "Steigerst",
+      "taille": "grand"
+     }
+    ],
+    "image_apres": 2
+   },
+   "hu": {
+    "lignes": [
+     {
+      "t": "Hogyan",
+      "taille": "petit"
+     },
+     {
+      "t": "Fejleszd",
+      "taille": "grand"
+     },
+     {
+      "t": "az Intelligenciádat",
+      "taille": "grand"
+     }
+    ],
+    "image_apres": 2
+   }
+  },
+  {
+   "type": "contenu",
+   "en": {
+    "titre": "Learn An Instrument",
+    "blocs": [
+     {
+      "p": "Music lessons train attention, memory and patience all at once. In one study, six-year-olds who took a year of keyboard or singing lessons gained slightly more IQ points than children who took drama lessons or none at all."
+     },
+     {
+      "image": "images/golgi.jpg"
+     },
+     {
+      "p": "It is never too late to start. A few minutes of deliberate practice a day, on something you can't play yet, is the point."
+     }
+    ]
+   },
+   "fr": {
+    "titre": "Apprends un instrument",
+    "blocs": [
+     {
+      "p": "Les cours de musique entraînent à la fois l'attention, la mémoire et la patience. Dans une étude, des enfants de six ans qui ont suivi un an de cours de clavier ou de chant ont gagné un peu plus de points de QI que ceux qui faisaient du théâtre ou rien du tout."
+     },
+     {
+      "image": "images/golgi.jpg"
+     },
+     {
+      "p": "Il n'est jamais trop tard pour commencer. Quelques minutes de pratique réfléchie par jour, sur quelque chose que tu ne sais pas encore jouer, c'est tout l'intérêt."
+     }
+    ]
+   },
+   "es": {
+    "titre": "Aprende un instrumento",
+    "blocs": [
+     {
+      "p": "Las clases de música entrenan a la vez la atención, la memoria y la paciencia. En un estudio, niños de seis años que tomaron un año de clases de teclado o de canto ganaron algo más de puntos de CI que los que hicieron teatro o nada."
+     },
+     {
+      "image": "images/golgi.jpg"
+     },
+     {
+      "p": "Nunca es tarde para empezar. Unos minutos al día de práctica deliberada, con algo que todavía no sabes tocar, es lo que cuenta."
+     }
+    ]
+   },
+   "es-419": {
+    "titre": "Aprende un instrumento",
+    "blocs": [
+     {
+      "p": "Las clases de música entrenan al mismo tiempo la atención, la memoria y la paciencia. En un estudio, niños de seis años que tomaron un año de clases de teclado o de canto ganaron un poco más de puntos de CI que los que hicieron teatro o nada."
+     },
+     {
+      "image": "images/golgi.jpg"
+     },
+     {
+      "p": "Nunca es tarde para empezar. Unos minutos al día de práctica deliberada, con algo que todavía no sabes tocar, es lo que importa."
+     }
+    ]
+   },
+   "it": {
+    "titre": "Impara uno strumento",
+    "blocs": [
+     {
+      "p": "Le lezioni di musica allenano insieme attenzione, memoria e pazienza. In uno studio, bambini di sei anni che hanno seguito un anno di lezioni di tastiera o di canto hanno guadagnato qualche punto di QI in più di chi faceva teatro o niente."
+     },
+     {
+      "image": "images/golgi.jpg"
+     },
+     {
+      "p": "Non è mai troppo tardi per iniziare. Pochi minuti al giorno di pratica mirata, su qualcosa che non sai ancora suonare, sono il punto."
+     }
+    ]
+   },
+   "tr": {
+    "titre": "Bir enstrüman öğren",
+    "blocs": [
+     {
+      "p": "Müzik dersleri dikkati, hafızayı ve sabrı aynı anda çalıştırır. Bir çalışmada bir yıl boyunca klavye ya da şan dersi alan altı yaşındaki çocuklar, drama dersi alanlara ya da hiç ders almayanlara göre biraz daha fazla IQ puanı kazandı."
+     },
+     {
+      "image": "images/golgi.jpg"
+     },
+     {
+      "p": "Başlamak için asla geç değil. Henüz çalamadığın bir şey üzerinde günde birkaç dakikalık bilinçli pratik, işin özü budur."
+     }
+    ]
+   },
+   "pt-BR": {
+    "titre": "Aprenda um instrumento",
+    "blocs": [
+     {
+      "p": "Aulas de música treinam ao mesmo tempo atenção, memória e paciência. Num estudo, crianças de seis anos que fizeram um ano de aulas de teclado ou de canto ganharam um pouco mais de pontos de QI do que as que fizeram teatro ou nada."
+     },
+     {
+      "image": "images/golgi.jpg"
+     },
+     {
+      "p": "Nunca é tarde para começar. Alguns minutos por dia de prática deliberada, em algo que você ainda não sabe tocar, é o que importa."
+     }
+    ]
+   },
+   "sl": {
+    "titre": "Nauči se igrati inštrument",
+    "blocs": [
+     {
+      "p": "Glasbene ure hkrati trenirajo pozornost, spomin in potrpežljivost. V eni raziskavi so šestletniki, ki so eno leto obiskovali ure klaviatur ali petja, pridobili nekoliko več točk IQ kot otroci pri dramskih urah ali brez ur."
+     },
+     {
+      "image": "images/golgi.jpg"
+     },
+     {
+      "p": "Nikoli ni prepozno za začetek. Nekaj minut premišljene vaje na dan, na nečem, česar še ne znaš zaigrati, je bistvo."
+     }
+    ]
+   },
+   "hr": {
+    "titre": "Nauči svirati instrument",
+    "blocs": [
+     {
+      "p": "Satovi glazbe istodobno treniraju pažnju, pamćenje i strpljenje. U jednom istraživanju šestogodišnjaci koji su godinu dana išli na satove klavijatura ili pjevanja dobili su nešto više bodova IQ-a od djece na dramskim satovima ili bez satova."
+     },
+     {
+      "image": "images/golgi.jpg"
+     },
+     {
+      "p": "Nikad nije kasno za početak. Nekoliko minuta promišljenog vježbanja dnevno, na nečemu što još ne znaš svirati, u tome je poanta."
+     }
+    ]
+   },
+   "de": {
+    "titre": "Lern ein Instrument",
+    "blocs": [
+     {
+      "p": "Musikunterricht trainiert Aufmerksamkeit, Gedächtnis und Geduld zugleich. In einer Studie gewannen Sechsjährige, die ein Jahr Keyboard- oder Gesangsunterricht hatten, etwas mehr IQ-Punkte als Kinder mit Theaterunterricht oder ohne Unterricht."
+     },
+     {
+      "image": "images/golgi.jpg"
+     },
+     {
+      "p": "Es ist nie zu spät anzufangen. Ein paar Minuten gezieltes Üben am Tag, an etwas, das du noch nicht spielen kannst, darum geht es."
+     }
+    ]
+   },
+   "hu": {
+    "titre": "Tanulj meg egy hangszeren",
+    "blocs": [
+     {
+      "p": "A zeneórák egyszerre edzik a figyelmet, a memóriát és a türelmet. Egy vizsgálatban azok a hatévesek, akik egy évig szintetizátor- vagy énekórára jártak, valamivel több IQ-pontot nyertek, mint a drámaórára járók vagy akik semmilyen órára nem jártak."
+     },
+     {
+      "image": "images/golgi.jpg"
+     },
+     {
+      "p": "Soha nem késő elkezdeni. Napi néhány perc tudatos gyakorlás valamin, amit még nem tudsz eljátszani: ez a lényeg."
+     }
+    ]
+   }
+  },
+  {
+   "type": "contenu",
+   "sophia": true,
+   "en": {
+    "titre": "Learn A Little, For Months",
+    "blocs": [
+     {
+      "p": "Knowledge that lasts is built slowly. In a study of more than 1,300 people, the best gap between study sessions grew with how long they needed to remember: to remember something for a year, reviewing about three weeks later worked best."
+     },
+     {
+      "p": "So think in months, not nights. One short lesson every evening, like a training session, and come back to old topics from time to time."
+     },
+     {
+      "image": "sophia"
+     },
+     {
+      "p": "Sophia makes this easy: one short lesson a night, on a different subject each time."
+     }
+    ]
+   },
+   "fr": {
+    "titre": "Un peu, pendant des mois",
+    "blocs": [
+     {
+      "p": "Un savoir qui dure se construit lentement. Dans une étude sur plus de 1 300 personnes, le meilleur écart entre deux séances grandissait avec la durée pendant laquelle il fallait retenir : pour retenir quelque chose un an, réviser environ trois semaines plus tard marchait le mieux."
+     },
+     {
+      "p": "Pense donc en mois, pas en nuits. Une courte leçon chaque soir, comme une séance d'entraînement, et reviens de temps en temps sur les anciens sujets."
+     },
+     {
+      "image": "sophia"
+     },
+     {
+      "p": "Sophia rend ça facile : une courte leçon par soir, sur un sujet différent à chaque fois."
+     }
+    ]
+   },
+   "es": {
+    "titre": "Un poco, durante meses",
+    "blocs": [
+     {
+      "p": "El conocimiento que dura se construye despacio. En un estudio con más de 1.300 personas, el mejor intervalo entre sesiones crecía con el tiempo que había que recordar: para recordar algo un año, repasarlo unas tres semanas después funcionaba mejor."
+     },
+     {
+      "p": "Así que piensa en meses, no en noches. Una lección corta cada noche, como una sesión de entrenamiento, y vuelve de vez en cuando a temas antiguos."
+     },
+     {
+      "image": "sophia"
+     },
+     {
+      "p": "Sophia lo pone fácil: una lección corta por noche, cada vez sobre un tema distinto."
+     }
+    ]
+   },
+   "es-419": {
+    "titre": "Un poco, durante meses",
+    "blocs": [
+     {
+      "p": "El conocimiento que dura se construye despacio. En un estudio con más de 1,300 personas, el mejor intervalo entre sesiones crecía con el tiempo que había que recordar: para recordar algo un año, repasarlo unas tres semanas después funcionaba mejor."
+     },
+     {
+      "p": "Entonces piensa en meses, no en noches. Una lección corta cada noche, como una sesión de entrenamiento, y regresa de vez en cuando a temas anteriores."
+     },
+     {
+      "image": "sophia"
+     },
+     {
+      "p": "Sophia lo hace fácil: una lección corta cada noche, sobre un tema diferente cada vez."
+     }
+    ]
+   },
+   "it": {
+    "titre": "Poco, per mesi",
+    "blocs": [
+     {
+      "p": "Il sapere che dura si costruisce lentamente. In uno studio su oltre 1.300 persone, l'intervallo migliore tra due sessioni cresceva con il tempo per cui bisognava ricordare: per ricordare qualcosa un anno, ripassarlo circa tre settimane dopo funzionava meglio."
+     },
+     {
+      "p": "Quindi ragiona in mesi, non in notti. Una breve lezione ogni sera, come un allenamento, e ogni tanto torna sugli argomenti vecchi."
+     },
+     {
+      "image": "sophia"
+     },
+     {
+      "p": "Sophia lo rende facile: una breve lezione a sera, ogni volta su un argomento diverso."
+     }
+    ]
+   },
+   "tr": {
+    "titre": "Aylarca, azar azar",
+    "blocs": [
+     {
+      "p": "Kalıcı bilgi yavaş inşa edilir. 1.300'den fazla kişiyle yapılan bir çalışmada, iki çalışma oturumu arasındaki en iyi aralık, bir şeyi ne kadar süre hatırlamak gerektiğiyle birlikte uzadı: bir şeyi bir yıl hatırlamak için yaklaşık üç hafta sonra tekrar etmek en iyisiydi."
+     },
+     {
+      "p": "Yani gecelerle değil aylarla düşün. Her akşam bir antrenman gibi kısa bir ders, ve arada bir eski konulara geri dön."
+     },
+     {
+      "image": "sophia"
+     },
+     {
+      "p": "Sophia bunu kolaylaştırıyor: her gece kısa bir ders, her seferinde farklı bir konuda."
+     }
+    ]
+   },
+   "pt-BR": {
+    "titre": "Um pouco, por meses",
+    "blocs": [
+     {
+      "p": "Conhecimento que dura se constrói devagar. Num estudo com mais de 1.300 pessoas, o melhor intervalo entre sessões crescia com o tempo que era preciso lembrar: para lembrar algo por um ano, revisar cerca de três semanas depois funcionou melhor."
+     },
+     {
+      "p": "Então pense em meses, não em noites. Uma lição curta toda noite, como um treino, e volte de vez em quando aos assuntos antigos."
+     },
+     {
+      "image": "sophia"
+     },
+     {
+      "p": "A Sophia facilita isso: uma lição curta por noite, cada vez sobre um assunto diferente."
+     }
+    ]
+   },
+   "sl": {
+    "titre": "Malo, več mesecev",
+    "blocs": [
+     {
+      "p": "Trajno znanje se gradi počasi. V raziskavi z več kot 1300 ljudmi se je najboljši razmik med učenjema daljšal s tem, kako dolgo si je bilo treba stvar zapomniti: če si jo želiš zapomniti za eno leto, jo je najbolje ponoviti po približno treh tednih."
+     },
+     {
+      "p": "Zato razmišljaj v mesecih, ne v nočeh. Kratka lekcija vsak večer, kot trening, in občasno se vrni k starim temam."
+     },
+     {
+      "image": "sophia"
+     },
+     {
+      "p": "Sophia to olajša: ena kratka lekcija na večer, vsakič o drugi temi."
+     }
+    ]
+   },
+   "hr": {
+    "titre": "Malo, mjesecima",
+    "blocs": [
+     {
+      "p": "Trajno znanje gradi se polako. U istraživanju s više od 1300 ljudi najbolji razmak između dvaju učenja rastao je s tim koliko dugo je trebalo pamtiti: da bi nešto zapamtio godinu dana, najbolje je bilo ponoviti otprilike tri tjedna kasnije."
+     },
+     {
+      "p": "Zato razmišljaj u mjesecima, ne u noćima. Kratka lekcija svake večeri, kao trening, i povremeno se vrati starim temama."
+     },
+     {
+      "image": "sophia"
+     },
+     {
+      "p": "Sophia to olakšava: jedna kratka lekcija navečer, svaki put o drugoj temi."
+     }
+    ]
+   },
+   "de": {
+    "titre": "Ein bisschen, über Monate",
+    "blocs": [
+     {
+      "p": "Wissen, das bleibt, entsteht langsam. In einer Studie mit über 1.300 Menschen wuchs der beste Abstand zwischen zwei Lerneinheiten mit der Zeit, die man sich etwas merken musste: Für ein Jahr war eine Wiederholung nach etwa drei Wochen am besten."
+     },
+     {
+      "p": "Denk also in Monaten, nicht in Nächten. Eine kurze Lektion jeden Abend, wie eine Trainingseinheit, und geh ab und zu zu alten Themen zurück."
+     },
+     {
+      "image": "sophia"
+     },
+     {
+      "p": "Sophia macht es leicht: eine kurze Lektion pro Abend, jedes Mal zu einem anderen Thema."
+     }
+    ]
+   },
+   "hu": {
+    "titre": "Keveset, hónapokon át",
+    "blocs": [
+     {
+      "p": "A tartós tudás lassan épül. Egy több mint 1300 fős vizsgálatban a két tanulás közti legjobb szünet annál hosszabb volt, minél tovább kellett emlékezni: ha valamit egy évig akarsz tudni, nagyjából három hét múlva érdemes ismételni."
+     },
+     {
+      "p": "Gondolkodj tehát hónapokban, ne éjszakákban. Egy rövid lecke minden este, mint egy edzés, és időnként térj vissza a régi témákhoz."
+     },
+     {
+      "image": "sophia"
+     },
+     {
+      "p": "A Sophia ezt könnyűvé teszi: egy rövid lecke esténként, mindig más témáról."
+     }
+    ]
+   }
+  },
+  {
+   "type": "contenu",
+   "en": {
+    "titre": "Argue With Yourself",
+    "blocs": [
+     {
+      "p": "Smart people still fall for their own biases. In a classic experiment, asking people to imagine the opposite conclusion before judging evidence made their judgements far less biased than simply telling them to be fair."
+     },
+     {
+      "image": "images/irm-activite.jpg"
+     },
+     {
+      "p": "Before you settle on an opinion, ask: what if the opposite were true, and what would convince me? Then look for that evidence."
+     }
+    ]
+   },
+   "fr": {
+    "titre": "Contredis-toi",
+    "blocs": [
+     {
+      "p": "Les gens intelligents tombent aussi dans leurs propres biais. Dans une expérience classique, demander aux participants d'imaginer la conclusion inverse avant de juger des preuves rendait leur jugement bien moins biaisé que leur demander simplement d'être impartiaux."
+     },
+     {
+      "image": "images/irm-activite.jpg"
+     },
+     {
+      "p": "Avant de te faire un avis, demande-toi : et si c'était l'inverse, et qu'est-ce qui me convaincrait ? Puis cherche ces preuves-là."
+     }
+    ]
+   },
+   "es": {
+    "titre": "Discute contigo mismo",
+    "blocs": [
+     {
+      "p": "La gente inteligente también cae en sus propios sesgos. En un experimento clásico, pedir a las personas que imaginaran la conclusión contraria antes de juzgar las pruebas hizo su juicio mucho menos sesgado que pedirles simplemente que fueran imparciales."
+     },
+     {
+      "image": "images/irm-activite.jpg"
+     },
+     {
+      "p": "Antes de quedarte con una opinión, pregúntate: ¿y si fuera al revés, y qué me convencería? Luego busca esas pruebas."
+     }
+    ]
+   },
+   "es-419": {
+    "titre": "Discute contigo mismo",
+    "blocs": [
+     {
+      "p": "La gente inteligente también cae en sus propios sesgos. En un experimento clásico, pedirles a las personas que imaginaran la conclusión contraria antes de juzgar las pruebas hizo su juicio mucho menos sesgado que solo pedirles que fueran imparciales."
+     },
+     {
+      "image": "images/irm-activite.jpg"
+     },
+     {
+      "p": "Antes de quedarte con una opinión, pregúntate: ¿y si fuera al revés, y qué me convencería? Luego busca esas pruebas."
+     }
+    ]
+   },
+   "it": {
+    "titre": "Contraddici te stesso",
+    "blocs": [
+     {
+      "p": "Anche le persone intelligenti cadono nei propri pregiudizi. In un esperimento classico, chiedere di immaginare la conclusione opposta prima di giudicare le prove rendeva il giudizio molto meno distorto che chiedere semplicemente di essere imparziali."
+     },
+     {
+      "image": "images/irm-activite.jpg"
+     },
+     {
+      "p": "Prima di farti un'opinione, chiediti: e se fosse vero il contrario, e cosa mi convincerebbe? Poi cerca quelle prove."
+     }
+    ]
+   },
+   "tr": {
+    "titre": "Kendinle tartış",
+    "blocs": [
+     {
+      "p": "Zeki insanlar da kendi önyargılarına kapılır. Klasik bir deneyde, kanıtları değerlendirmeden önce insanlardan tersi bir sonucu hayal etmeleri istendiğinde, sadece tarafsız olmaları söylenmesine göre çok daha az önyargılı yargıya vardılar."
+     },
+     {
+      "image": "images/irm-activite.jpg"
+     },
+     {
+      "p": "Bir fikre karar vermeden önce kendine sor: ya tersi doğruysa, beni ne ikna ederdi? Sonra o kanıtı ara."
+     }
+    ]
+   },
+   "pt-BR": {
+    "titre": "Discuta com você mesmo",
+    "blocs": [
+     {
+      "p": "Pessoas inteligentes também caem nos próprios vieses. Num experimento clássico, pedir que as pessoas imaginassem a conclusão oposta antes de julgar as evidências deixou o julgamento bem menos enviesado do que só pedir que fossem imparciais."
+     },
+     {
+      "image": "images/irm-activite.jpg"
+     },
+     {
+      "p": "Antes de fechar uma opinião, pergunte: e se o contrário fosse verdade, o que me convenceria? Depois procure essa evidência."
+     }
+    ]
+   },
+   "sl": {
+    "titre": "Prepiraj se sam s sabo",
+    "blocs": [
+     {
+      "p": "Tudi pametni ljudje padejo v lastne pristranskosti. V klasičnem poskusu je prošnja, naj si ljudje pred presojo dokazov zamislijo nasprotni sklep, njihovo presojo naredila veliko manj pristransko kot zgolj prošnja, naj bodo nepristranski."
+     },
+     {
+      "image": "images/irm-activite.jpg"
+     },
+     {
+      "p": "Preden se odločiš za mnenje, se vprašaj: kaj, če je res nasprotno, in kaj bi me prepričalo? Nato poišči te dokaze."
+     }
+    ]
+   },
+   "hr": {
+    "titre": "Svađaj se sa sobom",
+    "blocs": [
+     {
+      "p": "I pametni ljudi upadaju u vlastite pristranosti. U klasičnom pokusu, kad su ljudi prije procjene dokaza zamislili suprotan zaključak, njihov je sud bio mnogo manje pristran nego kad im se samo reklo da budu nepristrani."
+     },
+     {
+      "image": "images/irm-activite.jpg"
+     },
+     {
+      "p": "Prije nego što se odlučiš za mišljenje, pitaj se: što ako je istina suprotno, i što bi me uvjerilo? Zatim potraži te dokaze."
+     }
+    ]
+   },
+   "de": {
+    "titre": "Streite mit dir selbst",
+    "blocs": [
+     {
+      "p": "Auch kluge Menschen fallen auf ihre eigenen Denkfehler herein. In einem klassischen Experiment urteilten Menschen, die sich vor dem Bewerten von Belegen den gegenteiligen Schluss vorstellen sollten, viel weniger verzerrt als jene, denen man nur sagte, sie sollten unparteiisch sein."
+     },
+     {
+      "image": "images/irm-activite.jpg"
+     },
+     {
+      "p": "Bevor du dich auf eine Meinung festlegst, frag dich: Was, wenn das Gegenteil stimmt, und was würde mich überzeugen? Dann such genau diese Belege."
+     }
+    ]
+   },
+   "hu": {
+    "titre": "Vitatkozz magaddal",
+    "blocs": [
+     {
+      "p": "Az okos emberek is beleesnek a saját torzításaikba. Egy klasszikus kísérletben ha a résztvevők a bizonyítékok megítélése előtt elképzelték az ellenkező következtetést, sokkal kevésbé torz ítéletet hoztak, mint ha csak azt kérték tőlük, hogy legyenek pártatlanok."
+     },
+     {
+      "image": "images/irm-activite.jpg"
+     },
+     {
+      "p": "Mielőtt kialakítasz egy véleményt, kérdezd meg: mi van, ha az ellenkezője igaz, és mi győzne meg? Aztán keresd meg azt a bizonyítékot."
+     }
+    ]
+   }
+  }
+ ]
+}

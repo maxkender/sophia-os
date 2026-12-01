@@ -160,3 +160,12 @@ describe("contenusABlanc — aides pures", () => {
     }
   });
 });
+
+describe("mediasDesSlides (30/11 : aperçu du post testé)", () => {
+  it("rend les media_id dans l'ordre, sans les vides ni ce qui n'est pas une liste", async () => {
+    const { mediasDesSlides } = await import("./contenusABlanc");
+    expect(mediasDesSlides([{ media_id: "a" }, { media_id: "" }, { texte: "x" }, null, { media_id: "b" }])).toEqual(["a", "b"]);
+    expect(mediasDesSlides(null)).toEqual([]);
+    expect(mediasDesSlides({ media_id: "a" })).toEqual([]);
+  });
+});

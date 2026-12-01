@@ -12,8 +12,9 @@ import { CATEGORIES, lireNeedsYou } from "./api";
 import { parCategorie, trier } from "./logique";
 
 /**
- * Prompt 21, U6 : le haut d'Overview. Les compteurs de « Needs you » et les
- * 10 cas les plus urgents (ce qui bloque lundi ou la paie d'abord).
+ * Prompt 21, U6 : le haut de Vue d'ensemble. Les compteurs des problèmes et les
+ * 10 cas les plus urgents (ce qui bloque lundi ou la paie d'abord) ; chacun
+ * mène à la page Problèmes.
  */
 export function ResumeNeedsYou() {
   const { t } = useTranslation();
@@ -28,7 +29,7 @@ export function ResumeNeedsYou() {
       <CardHeader className="flex flex-row flex-wrap items-center justify-between gap-2 space-y-0">
         <CardTitle className="text-base">{t("needsYou.resume.titre", { n: tous.length, urgents })}</CardTitle>
         <Button size="sm" asChild>
-          <Link to="/admin/auto/needs-you">{t("needsYou.resume.ouvrir")}</Link>
+          <Link to="/admin/auto/problemes">{t("needsYou.resume.ouvrir")}</Link>
         </Button>
       </CardHeader>
       <CardContent className="space-y-3 text-sm">
@@ -52,9 +53,9 @@ export function ResumeNeedsYou() {
               <Badge variant={c.urgence === "rien" ? "secondary" : "warning"}>{t(`needsYou.urgence.${c.urgence}`)}</Badge>
               <span className="font-medium">{c.nom ?? t("needsYou.inconnu")}</span>
               <span className="text-muted-foreground">{t(`needsYou.types.${c.type}`, { defaultValue: c.type })}</span>
-              {/* Prompt 22, partie 3 : « Fix » mène là où le cas se règle (Needs you, filtré sur son type). */}
+              {/* Prompt 22, partie 3 : « Régler » mène là où le cas se règle (la page Problèmes). */}
               <Button size="sm" variant="outline" className="ml-auto h-7" asChild>
-                <Link to={`/admin/auto/needs-you?type=${encodeURIComponent(c.type)}`} data-fix={c.cle}>
+                <Link to="/admin/auto/problemes" data-fix={c.cle}>
                   {t("needsYou.resume.fix")}
                 </Link>
               </Button>

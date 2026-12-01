@@ -1,0 +1,435 @@
+{
+ "post_id": "7713944787996511510",
+ "slides": {
+  "1": {
+   "textes": {
+    "T1": {
+     "en": [
+      "6 habits to become",
+      "dangerously productive"
+     ],
+     "fr": "6 habitudes pour être dangereusement efficace",
+     "texte": "6 szokás, amitől veszélyesen produktív leszel"
+    },
+    "T2": {
+     "en": [
+      "(niche edition)"
+     ],
+     "fr": "(version niche)",
+     "texte": "(niche verzió)",
+     "alignement": "droite"
+    }
+   },
+   "images": {
+    "I1": {
+     "remplacer": {
+      "source": "sources/os_795caf02.jpg",
+      "boite": [
+       0,
+       0,
+       1760,
+       2368
+      ]
+     }
+    }
+   }
+  },
+  "2": {
+   "textes": {
+    "T1a": {
+     "en": [
+      "stop reading ao3"
+     ],
+     "fr": "arrête les [[fanfics à 3h du mat]]",
+     "texte": "ne olvass [[fanficet hajnali 3-kor]]"
+    },
+    "T1b": {
+     "en": [
+      "stop reading slop!! it feels better than tiktok because at",
+      "least you're reading, but it's still a feed that never ends"
+     ],
+     "fr": "[[arrête de lire du slop !!]] ça passe mieux que tiktok parce qu'[[au moins tu lis]], mais ça reste [[un fil qui s'arrête jamais]]",
+     "texte": "[[ne olvass szemetet!!]] jobb érzés, mint a tiktok, mert [[legalább olvasol]], de ez is csak [[egy végtelen feed]]"
+    },
+    "T2": {
+     "en": [
+      "you open one fic at 11pm",
+      "and suddenly it's 3am and",
+      "you're on chapter 40"
+     ],
+     "fr": "t'ouvres une fic à 23h et d'un coup il est [[3h]] et t'en es au chapitre 40",
+     "texte": "este 11-kor megnyitsz egy ficet, és hirtelen [[hajnali 3]] van, te meg a 40. fejezetnél tartasz"
+    },
+    "T3": {
+     "en": [
+      "then you refresh for the",
+      "next update the same way",
+      "you refresh tiktok"
+     ],
+     "fr": "puis tu rafraîchis [[pour la prochaine màj]] comme tu rafraîchis tiktok",
+     "texte": "aztán frissítgetsz [[a következő részért]], ahogy a tiktokot is"
+    },
+    "T4": {
+     "en": [
+      "and your whole next day is gone before it even",
+      "started"
+     ],
+     "fr": "et toute ta journée du lendemain est [[foutue]] avant même d'avoir commencé",
+     "texte": "és az egész következő napod [[elúszik]], mielőtt elkezdődne"
+    }
+   },
+   "images": {
+    "I1": {
+     "remplacer": {
+      "source": "sources/os_0e57631f.jpg",
+      "boite": [
+       0,
+       0,
+       1760,
+       2368
+      ]
+     }
+    }
+   },
+   "scissions": {
+    "T1": 1
+   }
+  },
+  "3": {
+   "textes": {
+    "T1": {
+     "en": [
+      "stop announcing your plans"
+     ],
+     "fr": "arrête d'annoncer [[tes projets]]",
+     "texte": "ne harangozd be [[a terveidet]]"
+    },
+    "T2": {
+     "en": [
+      "telling everyone your",
+      "goals gives you a hit of",
+      "dopamine before you've",
+      "actually done anything"
+     ],
+     "fr": "raconter tes objectifs à tout le monde te file [[une dose de dopamine]] avant d'avoir fait quoi que ce soit",
+     "texte": "ha mindenkinek elmondod a céljaidat, [[kapsz egy adag dopamint]], mielőtt bármit is csináltál volna"
+    },
+    "T3": {
+     "en": [
+      "your brain already got",
+      "the reward, so the actual",
+      "work feels way less",
+      "exciting"
+     ],
+     "fr": "ton cerveau a déjà eu sa récompense, du coup le vrai boulot paraît [[beaucoup moins excitant]]",
+     "texte": "az agyad már megkapta a jutalmat, így a valódi munka [[sokkal kevésbé izgalmas]]"
+    },
+    "T4": {
+     "en": [
+      "do it quietly and tell people after it's done"
+     ],
+     "fr": "fais-le en silence et raconte [[une fois que c'est fait]]",
+     "texte": "csináld csendben, és [[majd ha kész]], meséld el"
+    }
+   },
+   "images": {
+    "I1": "garder"
+   }
+  },
+  "4": {
+   "textes": {
+    "T1": {
+     "en": [
+      "read classic books"
+     ],
+     "fr": "apprends [[un vrai truc]] par jour",
+     "texte": "tanulj meg [[egy igazi dolgot]] naponta"
+    },
+    "T2": {
+     "en": [
+      "do you remember what tiktok you saw",
+      "5 scrolls ago?"
+     ],
+     "fr": "tu te souviens du tiktok que t'as vu [[il y a 5 scrolls]] ?",
+     "texte": "emlékszel, milyen tiktokot láttál [[5 görgetéssel ezelőtt]]?"
+    },
+    "T3": {
+     "en": [
+      "exactly. short form content",
+      "is frying your attention span"
+     ],
+     "fr": "[[voilà]]. les vidéos courtes [[te grillent la concentration]]",
+     "texte": "[[na ugye]]. a rövid videók [[szétsütik a figyelmedet]]"
+    },
+    "T4": {
+     "en": [
+      "books that survived 100+",
+      "years usually survived for a",
+      "reason"
+     ],
+     "fr": "les idées qui ont tenu plus de 100 ans ont tenu [[pour une raison]]",
+     "texte": "a 100+ évet túlélt gondolatok általában [[okkal]] élték túl"
+    },
+    "T5": {
+     "en": [
+      "i used to doomscroll but",
+      "now use this thing that",
+      "blocks my apps until i",
+      "read for 20 minutes"
+     ],
+     "fr": "avant je [[doomscrollais]], maintenant quand je prends mon tel je fais [[5 min de leçon sur l'appli Sophia]]",
+     "texte": "régen [[doomscrolloztam]], most ha előveszem a telót, [[egy 5 perces leckét csinálok a Sophia appban]]"
+    }
+   },
+   "zones": [
+    {
+     "elements": [
+      "I1",
+      "T6"
+     ],
+     "action": "sophia_capture"
+    }
+   ]
+  },
+  "5": {
+   "textes": {
+    "T1": {
+     "en": [
+      "never miss twice"
+     ],
+     "fr": "[[jamais deux fois de suite]]",
+     "texte": "[[soha ne hagyd ki kétszer]]"
+    },
+    "T2": {
+     "en": [
+      "missing one day",
+      "doesn't ruin anything"
+     ],
+     "fr": "sauter un jour, [[ça gâche rien]]",
+     "texte": "egy kihagyott nap [[semmit sem ront el]]"
+    },
+    "T3": {
+     "en": [
+      "missing two days in a",
+      "row is how you start a",
+      "new habit of not",
+      "doing it"
+     ],
+     "fr": "sauter deux jours d'affilée, c'est comme ça que tu [[prends l'habitude]] de pas le faire",
+     "texte": "két kihagyott nap egymás után: így [[alakul ki az új szokás]], hogy nem csinálod"
+    },
+    "T4": {
+     "en": [
+      "so if you skip a day,",
+      "the next day is the",
+      "only one that matters"
+     ],
+     "fr": "donc si tu sautes un jour, [[le lendemain]] est le seul qui compte",
+     "texte": "szóval ha kihagysz egy napot, [[a következő nap]] az egyetlen, ami számít"
+    },
+    "T5": {
+     "en": [
+      "just show up, even for 5 minutes!!"
+     ],
+     "fr": "pointe-toi, [[même pour 5 minutes !!]]",
+     "texte": "csak csináld, [[akár 5 percig is!!]]"
+    }
+   },
+   "images": {
+    "I1": "garder"
+   }
+  },
+  "6": {
+   "textes": {
+    "T1": {
+     "en": [
+      "no phone for the first 30 minutes"
+     ],
+     "fr": "pas de tel [[les 30 premières minutes]]",
+     "texte": "semmi telefon [[az első 30 percben]]"
+    },
+    "T2": {
+     "en": [
+      "checking your phone when you wake up fills your head with",
+      "everyone else's priorities"
+     ],
+     "fr": "regarder ton tel au réveil te remplit la tête avec [[les priorités des autres]]",
+     "texte": "ha ébredés után rögtön a telefonod nézed, [[mások prioritásaival]] telik meg a fejed"
+    },
+    "T3": {
+     "en": [
+      "your focus is highest in",
+      "the morning, don't waste",
+      "it on notifications"
+     ],
+     "fr": "[[ta concentration est au max]] le matin, la gâche pas sur des notifs",
+     "texte": "[[reggel a legjobb a fókuszod]], ne pazarold értesítésekre"
+    },
+    "T4": {
+     "en": [
+      "get smarter every day,",
+      "read a book every day"
+     ],
+     "fr": "muscle ton cerveau chaque jour, lis un livre chaque jour",
+     "texte": "legyél minden nap okosabb, olvass minden nap"
+    }
+   },
+   "images": {
+    "I1": {
+     "remplacer": {
+      "source": "sources/os_04b6c542.jpg",
+      "boite": [
+       0,
+       0,
+       1888,
+       2208
+      ]
+     }
+    }
+   }
+  },
+  "7": {
+   "textes": {
+    "T1": {
+     "en": [
+      "do a brain dump every night"
+     ],
+     "fr": "[[vide ta tête]] chaque soir",
+     "texte": "[[írd ki a fejedből]] minden este"
+    },
+    "T2": {
+     "en": [
+      "write down every unfinished",
+      "task in your head before",
+      "bed, even the tiny ones"
+     ],
+     "fr": "note [[chaque truc pas fini]] qui te trotte dans la tête avant de dormir, même les plus petits",
+     "texte": "írj le [[minden befejezetlen feladatot]] lefekvés előtt, még a legkisebbeket is"
+    },
+    "T3": {
+     "en": [
+      "your brain keeps looping",
+      "on unfinished things, so",
+      "once it's on paper you can",
+      "actually switch off"
+     ],
+     "fr": "ton cerveau [[tourne en boucle sur ce qui est pas fini]], alors une fois sur papier tu peux [[vraiment décrocher]]",
+     "texte": "az agyad [[folyton a befejezetlen dolgokon pörög]], de ha papíron van, [[tényleg ki tudsz kapcsolni]]"
+    }
+   },
+   "images": {
+    "I1": "garder"
+   },
+   "geometrie": [
+    {
+     "id": "T1",
+     "type": "texte",
+     "boite": {
+      "x": 41,
+      "y": 245,
+      "l": 709,
+      "h": 56
+     },
+     "lignes": [
+      {
+       "x": 41,
+       "y": 245,
+       "l": 709,
+       "h": 56,
+       "base": 297
+      }
+     ],
+     "pas": 0,
+     "alignement": "gauche"
+    },
+    {
+     "id": "I1",
+     "type": "image",
+     "boite": {
+      "x": 37,
+      "y": 391,
+      "l": 440,
+      "h": 465
+     }
+    },
+    {
+     "id": "T2",
+     "type": "texte",
+     "boite": {
+      "x": 499,
+      "y": 410,
+      "l": 464,
+      "h": 125
+     },
+     "lignes": [
+      {
+       "x": 501,
+       "y": 410,
+       "l": 462,
+       "h": 37,
+       "base": 444
+      },
+      {
+       "x": 499,
+       "y": 454,
+       "l": 396,
+       "h": 36,
+       "base": 482
+      },
+      {
+       "x": 502,
+       "y": 496,
+       "l": 380,
+       "h": 39,
+       "base": 525
+      }
+     ],
+     "pas": 43,
+     "alignement": "gauche"
+    },
+    {
+     "id": "T3",
+     "type": "texte",
+     "boite": {
+      "x": 502,
+      "y": 658,
+      "l": 428,
+      "h": 166
+     },
+     "lignes": [
+      {
+       "x": 503,
+       "y": 658,
+       "l": 400,
+       "h": 37,
+       "base": 685
+      },
+      {
+       "x": 503,
+       "y": 701,
+       "l": 330,
+       "h": 37,
+       "base": 729
+      },
+      {
+       "x": 504,
+       "y": 745,
+       "l": 426,
+       "h": 37,
+       "base": 772
+      },
+      {
+       "x": 503,
+       "y": 788,
+       "l": 298,
+       "h": 36,
+       "base": 822
+      }
+     ],
+     "pas": 43,
+     "alignement": "gauche"
+    }
+   ]
+  }
+ }
+}

@@ -63,3 +63,18 @@ zone où était la sienne. Le manifeste liste, pour ses 40 posts les plus vus,
 les slides reprenables (61 au 27/11). La banque alpha_male de l'OS reste un
 dernier recours : surtout des images de voitures et de restaurants, loin de
 son style.
+
+## Relevé du 30/11 (100 posts, jusqu'au 16/08)
+
+- Ses posts d'août (48 k, 40 k, 39 k, 34 k, 32 k…) sont dans un **autre
+  gabarit** : images non carrées (1206 × 1142, 1206 × 898), Arial condensé,
+  souvent des carrés de couleur sur les visages. `npm run compte` ne les prend
+  pas (il attend sa carte de 1440) : on n'y reprend ni photo ni mise en page.
+  Leurs phrases restent les siennes, mais il faut des photos de ses posts carrés.
+- **Ce qui s'efface proprement** : son texte posé sur un fond lisse (ciel uni,
+  ciel gris, brume plate, mur, flou de vitre). Sur nuages, herbe, eau,
+  montagnes ou brume texturée, la copie de texture laisse des carrés : 14 essais
+  écartés du 28 au 30/11 sur 24. Les photos propres de ses 40 posts carrés sont
+  presque toutes prises (sz-001 à sz-003).
+- `npm run compte` accepte une encre par zone (`--zone x0,y0,x1,y1,noir`) pour
+  les slides où ses deux blocs n'ont pas la même couleur.

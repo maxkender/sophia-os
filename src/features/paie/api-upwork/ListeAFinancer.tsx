@@ -3,6 +3,7 @@ import { useTranslation } from "react-i18next";
 
 import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
+import { ErreurChargement } from "@/components/ui/etats";
 import { useAuth } from "@/features/auth/AuthContext";
 import { conversationDe, useConversations } from "@/features/upwork/conversation";
 import { LienConversation } from "@/features/upwork/LienConversation";
@@ -32,11 +33,11 @@ export function ListeAFinancer() {
   return (
     <Card data-testid="a-financer-main">
       <CardHeader>
-        <CardTitle className="text-base">{t("paie.aFinancer.titre", { n: liste.length, total: Math.round(total * 100) / 100 })}</CardTitle>
+        <CardTitle>{t("paie.aFinancer.titre", { n: liste.length, total: Math.round(total * 100) / 100 })}</CardTitle>
         <CardDescription>{t("paie.aFinancer.aide")}</CardDescription>
       </CardHeader>
       <CardContent className="space-y-2 text-sm">
-        {lu.error && <p className="text-destructive">{(lu.error as Error).message}</p>}
+        <ErreurChargement erreur={lu.error} />
         {(role === "admin" || role === "head_of_ops") && (
           <div className="flex items-center gap-2">
             <Button size="sm" variant="outline" loading={relire.isPending} onClick={() => relire.mutate()}>

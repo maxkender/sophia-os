@@ -1,0 +1,56 @@
+{
+  "source_id": "sg-o621",
+  "type_bleo": "full_test",
+  "titre": "how we wrote before the ballpoint pen #handwriting #stationery #history #smartgirl #journaling",
+  "musique_titre": "Swan Lake 01 (Full Oke Normal Edition)(982830)",
+  "musique_url": "https://www.tiktok.com/music/swan-lake-01-full-oke-normal-edition-982-6940662992498919425",
+  "inspirations": [
+    "905ac33d-906a-4223-9d93-29df2e258b6f"
+  ],
+  "notes": "cta A. Full test 5/15 (la jauge en demande 15 sur 37) : accroche jamais faite chez nous (« ballpoint » absent des accroches du label et de nos originaux). Angle de placement appliqué. Accroches écrites : « how we wrote before the ballpoint pen » (retenue : papeterie + histoire), « history of writing » (écartée : large), « stationery facts » (écartée : vague). Faits vérifiés : plumes d'oie taillées au canif (d'où « penknife »), graphite découvert à Borrowdale (Angleterre) au XVIe siècle, encre ferro-gallique (noix de galle), stylo-plume à réservoir de Lewis Waterman (1884), le stylo à bille de László Bíró (brevet 1938). Sophia sur le dernier à la première personne (cta A). CTA : cta A = dernier item, à la première personne ; cta B = au milieu du deck, sur un fait ou une histoire ; cta C = l'appli comme rituel à la place du scroll (« an app like Sophia »). Le texte de base ne cite jamais Sophia ; la version Sophia est dans texte_sophia.",
+  "slides": [
+    {
+      "position": 1,
+      "media_id": "4bc24422",
+      "texte_overlay": "how we wrote before the\nballpoint pen",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7671621634410777877/1.jpg"
+    },
+    {
+      "position": 2,
+      "media_id": "457a43b8",
+      "texte_overlay": "the quill\n\na goose feather, cut with a small knife:\nthat's why it's called a penknife.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7671621634410777877/2.jpg"
+    },
+    {
+      "position": 3,
+      "media_id": "6b55c07a",
+      "texte_overlay": "iron gall ink\n\nmade from oak galls.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7671621634410777877/3.jpg"
+    },
+    {
+      "position": 4,
+      "media_id": "c64bd052",
+      "texte_overlay": "graphite\n\nfound in an english valley\nin the 1500s.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7671621634410777877/4.jpg"
+    },
+    {
+      "position": 5,
+      "media_id": "0e9049c5",
+      "texte_overlay": "the fountain pen, 1884\n\nno more dipping.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7671621634410777877/5.jpg"
+    },
+    {
+      "position": 6,
+      "media_id": "add2e15c",
+      "texte_overlay": "the ballpoint, 1938\n\ninvented by lászló bíró. i read about\nit this morning.",
+      "texte_sophia": "the ballpoint, 1938\n\ninvented by lászló bíró. i read about it on an\napp like Sophia.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7671621634410777877/6.jpg"
+    },
+    {
+      "position": 7,
+      "media_id": "904dc32a",
+      "texte_overlay": "save this, journal girls",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7671621634410777877/7.jpg"
+    }
+  ]
+}

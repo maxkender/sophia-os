@@ -5,6 +5,8 @@ import { useTranslation } from "react-i18next";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
+import { Chargement, ErreurChargement } from "@/components/ui/etats";
+import { Table, TBody, TCell, TH, THead, TRow } from "@/components/ui/tableau";
 import { envoyerFile } from "@/features/auto/sent/attenteApi";
 import { useAuth } from "@/features/auth/AuthContext";
 import { deciderCkd, recreerShadowban } from "@/features/ckd/api";
@@ -41,7 +43,10 @@ import {
   trierComptes,
   validerNudgesJeudi,
 } from "./semaineComptes";
-import { BarreFiltres, CelluleCompte, CellulesJours, CelluleVues, Choix, EnTetesJours, Signaux, TD, TH } from "./TableauComptes";
+import { BarreFiltres, CelluleCompte, CellulesJours, CelluleVues, Choix, EnTetesJours, Signaux, TD } from "./TableauComptes";
+
+// 30/11 (nettoyage /admin/auto, étape 3) : tableau dense ; les petites lignes sous un compte
+// restent en text-[11px] (text-xs les ferait passer à la ligne). Ailleurs, text-xs.
 
 const CHOIX: readonly ChoixJeudi[] = ["nudge", "recreate", "kill_samedi", "rien"];
 
@@ -193,8 +198,8 @@ export function ListeJeudi({ maintenant = new Date() }: { maintenant?: Date }) {
   const ligne = (c: CompteSemaine) => (
     <React.Fragment key={c.compte_id}>
 
-                <tr className={cn("border-b border-border/40", ev(c).statut === "rouge" && "bg-destructive/5")} data-compte={c.handle ?? c.compte_id}>
-                  <td className={TD}>
+                <TRow className={cn("border-b border-border/40", ev(c).statut === "rouge" && "bg-destructive/5")} data-compte={c.handle ?? c.compte_id}>
+                  <TCell className={TD}>
                     <Choix
                       valeur={choixDe(c)}
                       options={CHOIX}
@@ -223,11 +228,11 @@ export function ListeJeudi({ maintenant = new Date() }: { maintenant?: Date }) {
                     {c.nudge_en_file && !c.nudge_envoye_at && (
                       <p className="mt-1 text-[11px] text-muted-foreground">{t("autoOnglets.decisions.liste.jeudi.enFile")}</p>
                     )}
-                  </td>
-                  <td className={TD}>
+                  </TCell>
+                  <TCell className={TD}>
                     <StatutCompte e={ev(c)} x={extras.data?.get(c.compte_id)} />
-                  </td>
-                  <td className={TD}>
+                  </TCell>
+                  <TCell className={TD}>
                     <div className="flex items-center gap-1.5">
                       <BadgePlateforme ruul={estRuul(c)} />
                       <CelluleCompte c={c} />
@@ -254,28 +259,28 @@ export function ListeJeudi({ maintenant = new Date() }: { maintenant?: Date }) {
                     >
                       {t(ouverts[c.compte_id] ? "autoOnglets.decisions.liste.samedi.fiche.masquer" : "autoOnglets.decisions.liste.samedi.fiche.voir")}
                     </button>
-                  </td>
-                  <td className={`${TD} text-xs`}>{c.pays ?? "—"}</td>
+                  </TCell>
+                  <TCell className={`${TD} text-xs`}>{c.pays ?? "—"}</TCell>
                   <CellulesJours c={c} aujourdhui={aujourdhui} onJour={(j) => setOuverts((v) => ({ ...v, [c.compte_id]: j }))} />
-                  <td className={`${TD} text-right tabular-nums`}>
+                  <TCell className={`${TD} text-right tabular-nums`}>
                     <span className={c.lien_total < attendusJusquIci(c) ? "font-semibold text-warning-foreground" : undefined}>
                       {c.lien_total}/{attendusJusquIci(c)}
                     </span>
-                  </td>
-                  <td className={TD}>
+                  </TCell>
+                  <TCell className={TD}>
                     <CelluleVues c={c} />
-                  </td>
-                  <td className={TD}>
+                  </TCell>
+                  <TCell className={TD}>
                     <Signaux c={c} />
-                  </td>
-                </tr>
+                  </TCell>
+                </TRow>
 
       {ouverts[c.compte_id] && (
-        <tr className="border-b border-border/40 bg-muted/20" data-fiche={c.handle ?? c.compte_id}>
-          <td className={TD} colSpan={jours.length + 7}>
+        <TRow className="bg-muted/20" data-fiche={c.handle ?? c.compte_id}>
+          <TCell className={TD} colSpan={jours.length + 7}>
             <FicheSamedi posterId={c.poster_id} lundi={lundi} jour={typeof ouverts[c.compte_id] === "string" ? (ouverts[c.compte_id] as string) : null} />
-          </td>
-        </tr>
+          </TCell>
+        </TRow>
       )}
     </React.Fragment>
   );
@@ -287,8 +292,8 @@ export function ListeJeudi({ maintenant = new Date() }: { maintenant?: Date }) {
         <CardDescription>{t("autoOnglets.decisions.liste.jeudi.aide")}</CardDescription>
       </CardHeader>
       <CardContent className="space-y-3">
-        {lu.error && <p className="text-sm text-destructive">{(lu.error as Error).message}</p>}
-        {lu.isPending && <p className="text-sm text-muted-foreground">{t("common.loading")}</p>}
+        <ErreurChargement erreur={lu.error} />
+        {lu.isPending && <Chargement />}
         <div className="flex flex-wrap items-start gap-2">
           <select
             className="h-8 rounded-md border bg-background px-2 text-sm"
@@ -309,23 +314,23 @@ export function ListeJeudi({ maintenant = new Date() }: { maintenant?: Date }) {
           {t("autoOnglets.decisions.liste.affiches", { n: visibles.length, total: parPlateforme.length })}
         </p>
         <div className="relative overflow-x-auto">
-          <table className="w-full border-collapse text-sm">
-            <thead>
-              <tr className="border-b">
-                <th className={TH}>{t("autoOnglets.decisions.liste.colonnes.choix")}</th>
-                <th className={TH}>{t("autoOnglets.decisions.liste.colonnes.statut")}</th>
-                <th className={TH}>{t("autoOnglets.decisions.liste.colonnes.compte")}</th>
-                <th className={TH}>{t("autoOnglets.decisions.liste.colonnes.pays")}</th>
+          <Table>
+            <THead>
+              <TRow>
+                <TH>{t("autoOnglets.decisions.liste.colonnes.choix")}</TH>
+                <TH>{t("autoOnglets.decisions.liste.colonnes.statut")}</TH>
+                <TH>{t("autoOnglets.decisions.liste.colonnes.compte")}</TH>
+                <TH>{t("autoOnglets.decisions.liste.colonnes.pays")}</TH>
                 <EnTetesJours jours={jours} />
-                <th className={`${TH} text-right`}>{t("autoOnglets.decisions.liste.colonnes.total")}</th>
-                <th className={TH}>{t("autoOnglets.decisions.liste.colonnes.vues")}</th>
-                <th className={TH}>{t("autoOnglets.decisions.liste.colonnes.signaux")}</th>
-              </tr>
-            </thead>
-            <tbody>
+                <TH align="droite">{t("autoOnglets.decisions.liste.colonnes.total")}</TH>
+                <TH>{t("autoOnglets.decisions.liste.colonnes.vues")}</TH>
+                <TH>{t("autoOnglets.decisions.liste.colonnes.signaux")}</TH>
+              </TRow>
+            </THead>
+            <TBody>
               {principaux.map(ligne)}
-            </tbody>
-          </table>
+            </TBody>
+          </Table>
           {principaux.length === 0 && <p className="py-3 text-sm text-muted-foreground">{t("autoOnglets.decisions.liste.samedi.rienATraiter")}</p>}
         </div>
         {rienASignaler.length > 0 && (
@@ -333,11 +338,9 @@ export function ListeJeudi({ maintenant = new Date() }: { maintenant?: Date }) {
             <summary className="cursor-pointer px-3 py-2 text-sm font-medium">
               {t("autoOnglets.decisions.liste.jeudi.rienASignaler", { n: rienASignaler.length })}
             </summary>
-            <div className="overflow-x-auto">
-              <table className="w-full border-collapse text-sm">
-                <tbody>{rienASignaler.map(ligne)}</tbody>
-              </table>
-            </div>
+              <Table>
+                <TBody>{rienASignaler.map(ligne)}</TBody>
+              </Table>
           </details>
         )}
         <div className="sticky bottom-0 flex flex-wrap items-center gap-3 border-t bg-background py-3">
@@ -358,7 +361,7 @@ export function ListeJeudi({ maintenant = new Date() }: { maintenant?: Date }) {
           <span className="text-xs text-muted-foreground">{t("autoOnglets.decisions.liste.jeudi.rythme")}</span>
         </div>
         {bilan && <p className="text-sm">{bilan}</p>}
-        {envoyer.error && <p className="text-sm text-destructive">{(envoyer.error as Error).message}</p>}
+        <ErreurChargement erreur={envoyer.error} />
       </CardContent>
     </Card>
   );

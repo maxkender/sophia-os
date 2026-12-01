@@ -11,6 +11,7 @@ import * as React from "react";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
+import { Table, TBody, TCell, TH, THead, TRow } from "@/components/ui/tableau";
 import { useAuth } from "@/features/auth/AuthContext";
 import { cn } from "@/lib/utils";
 
@@ -22,7 +23,7 @@ function Statut({ l }: { l: LigneRattrapage }) {
   if (l.statut === "propose") return <span className="text-muted-foreground">en attente</span>;
   if (l.statut === "erreur") return <span className="text-destructive">erreur : {l.resultat}</span>;
   return (
-    <span className="text-emerald-700 dark:text-emerald-300">
+    <span className="text-success-foreground">
       {l.resultat}
       {l.message_statut ? ` · message : ${l.message_statut}` : ""}
     </span>
@@ -51,10 +52,10 @@ export function RattrapagePaie() {
         const r = recap(ls);
         const fini = r.executables === 0 && r.messages_en_attente === 0;
         return (
-          <Card key={semaine} className={cn(!fini && "border-amber-300 dark:border-amber-800")}>
+          <Card key={semaine} className={cn(!fini && "border-warning/50")}>
             <CardHeader>
-              <CardTitle className="flex flex-wrap items-center gap-2 text-base">
-                <CircleAlert className="size-4 text-amber-600" aria-hidden />
+              <CardTitle className="flex flex-wrap items-center gap-2">
+                <CircleAlert className="size-4 text-warning-foreground" aria-hidden />
                 Paie bloquée par le nom de la semaine : semaine du {jjmm(semaine)}
                 <Badge variant="secondary">{ls.length} lignes</Badge>
               </CardTitle>
@@ -66,39 +67,37 @@ export function RattrapagePaie() {
               </CardDescription>
             </CardHeader>
             <CardContent className="space-y-3">
-              <div className="overflow-x-auto">
-                <table className="w-full text-xs">
-                  <thead>
-                    <tr className="border-b text-left text-muted-foreground">
-                      <th className="py-1.5 pr-2">Posteur</th>
-                      <th className="py-1.5 pr-2">Contrat</th>
-                      <th className="py-1.5 pr-2">Posts</th>
-                      <th className="py-1.5 pr-2">Dû</th>
-                      <th className="py-1.5 pr-2">Milestone sur Upwork</th>
-                      <th className="py-1.5 pr-2">Proposition</th>
-                      <th className="py-1.5 pr-2">Statut</th>
-                    </tr>
-                  </thead>
-                  <tbody>
+                <Table className="text-xs">
+                  <THead>
+                    <TRow>
+                      <TH>Posteur</TH>
+                      <TH>Contrat</TH>
+                      <TH>Posts</TH>
+                      <TH>Dû</TH>
+                      <TH>Milestone sur Upwork</TH>
+                      <TH>Proposition</TH>
+                      <TH>Statut</TH>
+                    </TRow>
+                  </THead>
+                  <TBody>
                     {ls.map((l) => (
-                      <tr key={l.id} className="border-b align-top last:border-0" data-testid="rattrapage-ligne">
-                        <td className="py-1.5 pr-2 font-medium">{l.poster_nom ?? "—"}</td>
-                        <td className="py-1.5 pr-2 tabular-nums">{l.contrat_id ?? "—"}</td>
-                        <td className="py-1.5 pr-2 tabular-nums">{l.faits}/{l.prevus}</td>
-                        <td className="py-1.5 pr-2 tabular-nums">{l.du} $</td>
-                        <td className="py-1.5 pr-2">
+                      <TRow key={l.id} className="align-top" data-testid="rattrapage-ligne">
+                        <TCell className="font-medium">{l.poster_nom ?? "—"}</TCell>
+                        <TCell className="tabular-nums">{l.contrat_id ?? "—"}</TCell>
+                        <TCell className="tabular-nums">{l.faits}/{l.prevus}</TCell>
+                        <TCell className="tabular-nums">{l.du} $</TCell>
+                        <TCell>
                           {l.jalon_nom ? `« ${l.jalon_nom} » · ${l.jalon_etat ?? "?"}${l.jalon_montant !== null ? ` · ${l.jalon_montant} $` : ""}` : "aucune"}
-                        </td>
-                        <td className="py-1.5 pr-2">
+                        </TCell>
+                        <TCell>
                           <span className="font-medium">{LIBELLE_ACTION[l.action]}</span>
                           <span className="block text-muted-foreground">{l.proposition}</span>
-                        </td>
-                        <td className="py-1.5 pr-2"><Statut l={l} /></td>
-                      </tr>
+                        </TCell>
+                        <TCell><Statut l={l} /></TCell>
+                      </TRow>
                     ))}
-                  </tbody>
-                </table>
-              </div>
+                  </TBody>
+                </Table>
               {role === "admin" && !fini && (
                 <div className="flex flex-wrap items-center gap-2">
                   {!confirme ? (

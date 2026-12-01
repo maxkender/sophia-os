@@ -157,7 +157,7 @@ describe("Weekly decisions → Saturday, la masterlist v2 (prompts 12 et 14)", (
     fireEvent.click(within(ligne("bon")).getByRole("button", { name: "Keep" }));
     fireEvent.change(within(ligne("hussein")).getByRole("combobox", { name: "Autre…" }), { target: { value: "recreate" } });
     expect(screen.getByTestId("recap-samedi")).toHaveTextContent("Récap : 1 Kill & pay, 1 Recreate");
-    fireEvent.click(screen.getByRole("button", { name: "Validate" }));
+    fireEvent.click(screen.getByRole("button", { name: "Valider" }));
     expect(confirm.mock.calls[0]![0]).toContain("1 Kill & pay, 1 Recreate");
     await waitFor(() => expect(moteur.invoke).toHaveBeenCalledWith("upwork", { action: "arrets" }));
     expect(ckd.deciderCkd).toHaveBeenCalledWith("s1", "ne_pas_renouveler", null);
@@ -203,7 +203,7 @@ describe("Weekly decisions → Saturday, la masterlist v2 (prompts 12 et 14)", (
     // La demande d'arrêt d'une recrue de la cohorte qui arrive se traite à Onboarding posters.
     expect(screen.queryByTestId("samedi-recrues")).toBeNull();
     fireEvent.click(within(ligne("envie")).getByRole("button", { name: "Keep" }));
-    fireEvent.click(screen.getByRole("button", { name: "Validate" }));
+    fireEvent.click(screen.getByRole("button", { name: "Valider" }));
     await waitFor(() => expect(api.garderMalgreDemande).toHaveBeenCalledWith("pe"));
     expect(api.garderMalgreDemande).toHaveBeenCalledTimes(1);
     expect(api.choisirSamedi).toHaveBeenCalledWith("c", "ne_pas_renouveler");
@@ -284,7 +284,7 @@ describe("Weekly decisions → Saturday, la masterlist v2 (prompts 12 et 14)", (
     rendu();
     await waitFor(() => expect(document.querySelector('[data-compte="absent"]')).not.toBeNull());
     expect(await screen.findByTestId("validate-test")).toHaveTextContent("Full stop est sur Test");
-    fireEvent.click(screen.getByRole("button", { name: "Validate" }));
+    fireEvent.click(screen.getByRole("button", { name: "Valider" }));
     const sim = await screen.findByTestId("simulation-validate");
     expect(sim).toHaveTextContent("poster deactivated in the OS");
     expect(sim).toHaveTextContent("To remove from Slack");
@@ -299,7 +299,7 @@ describe("Weekly decisions → Saturday, la masterlist v2 (prompts 12 et 14)", (
     expect(api.choisirSamedi).not.toHaveBeenCalled();
     expect(cohortes.arreterRecrueSamedi).not.toHaveBeenCalled();
     expect(moteur.invoke).not.toHaveBeenCalledWith("upwork", { action: "arrets" });
-    expect(screen.getByText("Test : rien n'a été fait. Passe Full stop sur On, puis Validate pour de vrai.")).toBeInTheDocument();
+    expect(screen.getByText("Test : rien n'a été fait. Passe Full stop sur On, puis « Valider » pour de vrai.")).toBeInTheDocument();
   });
 
   it("0492 : une décision préparée depuis Posters est pré-cochée, dans « To handle », et le filtre par décision", async () => {
@@ -337,7 +337,7 @@ describe("Weekly decisions → Saturday, la masterlist v2 (prompts 12 et 14)", (
     expect(presse("recrue1", "Kill & pay")).toBe("true");
     expect(within(ligne("recrue1")).getByTestId("kill-problemes").textContent).toContain("Kill · décidé le 03/11 dans Problèmes");
     expect(within(ligne("recrue1")).queryByTestId("a-venir")).toBeNull();
-    fireEvent.click(screen.getByRole("button", { name: "Validate" }));
+    fireEvent.click(screen.getByRole("button", { name: "Valider" }));
     await waitFor(() => expect(api.choisirSamedi).toHaveBeenCalledWith("r", "ne_pas_renouveler"));
     expect(ckd.deciderCkd).toHaveBeenCalledWith("manuel-r", "ne_pas_renouveler", null);
     confirm.mockRestore();

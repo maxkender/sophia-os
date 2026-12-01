@@ -1,5 +1,5 @@
 // Usage :
-//   npm run compte -- <slide.jpg> <nom> --encre blanc|noir --zone x0,y0,x1,y1 [--zone …] --post <url> --slide <n> [--seuil 45]
+//   npm run compte -- <slide.jpg> <nom> --encre blanc|noir --zone x0,y0,x1,y1[,blanc|noir] [--zone …] --post <url> --slide <n> [--seuil 45]
 //
 // Reprend une image de son compte (demande d'Adrien du 27/11 : « reprendre le
 // compte », sans IA) : sa slide de 1440 × 1440 (donnees/cache/tt_<post>_<n>.jpg,
@@ -40,7 +40,10 @@ const encre = opt("--encre");
 const post = opt("--post");
 const slide = Number(opt("--slide"));
 const seuil = Number(opt("--seuil") ?? 45);
-const zones = args.flatMap((a, i) => (a === "--zone" ? [args[i + 1].split(",").map(Number)] : []));
+// Une zone peut porter sa propre encre (« x0,y0,x1,y1,noir ») quand ses deux blocs n'ont pas la même couleur.
+const zonesBrutes = args.flatMap((a, i) => (a === "--zone" ? [args[i + 1].split(",")] : []));
+const encres = zonesBrutes.map((z) => (z[4] === "blanc" || z[4] === "noir" ? z[4] : encre));
+const zones = zonesBrutes.map((z) => z.slice(0, 4).map(Number));
 if (!source || !nom || !/^[a-z0-9-]{2,50}$/.test(nom) || (encre !== "blanc" && encre !== "noir") || !post || !slide) {
   throw new Error("usage : npm run compte -- <slide.jpg> <nom> --encre blanc|noir --zone x0,y0,x1,y1 [--zone …] --post <url> --slide <n> [--seuil 45]");
 }
@@ -63,7 +66,8 @@ const lum = (i: number) => 0.2126 * px[i * 4] + 0.7152 * px[i * 4 + 1] + 0.0722 
 
 // Le masque : son encre dans les zones, et les coins hors de sa carte arrondie.
 const masque = new Uint8Array(W * Hh);
-for (const [x0, y0, x1, y1] of zones) {
+for (const [k, [x0, y0, x1, y1]] of zones.entries()) {
+  const encreZone = encres[k];
   const ax = Math.max(0, Math.round(x0 - C.x));
   const ay = Math.max(0, Math.round(y0 - C.y));
   const bx = Math.min(W, Math.round(x1 - C.x));
@@ -77,7 +81,7 @@ for (const [x0, y0, x1, y1] of zones) {
   for (let y = ay; y < by; y++)
     for (let x = ax; x < bx; x++) {
       const v = lum(y * W + x);
-      if (encre === "blanc" ? v > Math.min(fond + seuil, 238) : v < Math.max(fond - seuil, 50)) masque[y * W + x] = 1;
+      if (encreZone === "blanc" ? v > Math.min(fond + seuil, 238) : v < Math.max(fond - seuil, 50)) masque[y * W + x] = 1;
     }
 }
 // Élargi de 4 px (l'anticrénelage et le halo des lettres).

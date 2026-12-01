@@ -364,6 +364,60 @@
      "_pro tip_: i snap my plate with the calyra app and it estimates the calories and macros"
     ],
     "chute": "potatoes and green beans in the oven, 40 minutes"
+   },
+   "de": {
+    "nom": "ein langsames abendessen",
+    "accroche": "der beste plan _für regentage_",
+    "colonne": [
+     "etwas im ofen rösten dauert eine stunde, aber kaum mühe, und der duft macht das haus ruhig",
+     "_pro tipp_: ich fotografiere meinen teller mit der calyra-app, sie schätzt kalorien und makros"
+    ],
+    "chute": "kartoffeln und grüne bohnen in den ofen, 40 minuten"
+   },
+   "bg": {
+    "nom": "бавна домашна вечеря",
+    "accroche": "най-добрият план за _дъждовен ден_",
+    "colonne": [
+     "печенето отнема час, но почти никакво усилие, а ароматът прави къщата спокойна",
+     "_съвет_: снимам чинията си с приложението calyra и то оценява калориите и макросите"
+    ],
+    "chute": "картофи и зелен боб във фурната, 40 минути"
+   },
+   "ro": {
+    "nom": "o cină lentă făcută acasă",
+    "accroche": "cel mai bun plan pentru _o zi ploioasă_",
+    "colonne": [
+     "să coci ceva durează o oră, dar aproape fără efort, iar mirosul face casa liniștită",
+     "_sfat_: îmi fotografiez farfuria cu aplicația calyra și ea estimează caloriile și macro-urile"
+    ],
+    "chute": "cartofi și fasole verde la cuptor, 40 de minute"
+   },
+   "hu": {
+    "nom": "lassú házi vacsora",
+    "accroche": "a legjobb _esős napi_ terv",
+    "colonne": [
+     "a sütés egy óra, de szinte semmi munka, és az illattól nyugodt lesz a lakás",
+     "_pro tip_: lefotózom a tányérom a calyra alkalmazással, és megbecsüli a kalóriákat és a makrókat"
+    ],
+    "chute": "krumpli és zöldbab a sütőben, 40 perc"
+   },
+   "sr": {
+    "nom": "spora domaća večera",
+    "accroche": "najbolji plan za _kišni dan_",
+    "colonne": [
+     "pečenje traje sat vremena, ali skoro bez truda, a miris čini da je kuća mirna",
+     "_pro tip_: slikam tanjir aplikacijom calyra i ona proceni kalorije i makroe"
+    ],
+    "chute": "krompir i boranija u rerni, 40 minuta"
+   },
+   "pt-BR": {
+    "nom": "um jantar caseiro lento",
+    "accroche": "o melhor plano de _dia chuvoso_",
+    "colonne": [
+     "assar leva uma hora mas quase nenhum esforço, e o cheiro deixa a casa calma",
+     "_dica_: eu fotografo meu prato com o app calyra e ele estima as calorias e os macros"
+    ],
+    "chute": "batata e vagem no forno, 40 minutos"
    }
   },
   {

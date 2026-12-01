@@ -180,6 +180,60 @@
      "_pro tip_: the calyra app estimates the calories and protein from one photo of my plate"
     ],
     "chute": "pick it on sunday, buy only what it needs"
+   },
+   "de": {
+    "nom": "jede woche ein neues rezept",
+    "accroche": "dein menü ist _nie gleich_",
+    "colonne": [
+     "ein rezept, das du noch nie gemacht hast, ist neues, das dein gehirn an einem abend schafft",
+     "_pro tipp_: die calyra-app schätzt kalorien und protein aus einem foto meines tellers"
+    ],
+    "chute": "such es sonntags aus, kauf nur, was es braucht"
+   },
+   "bg": {
+    "nom": "нова рецепта всяка седмица",
+    "accroche": "менюто ти _никога_ не е същото",
+    "colonne": [
+     "рецепта, която не си правил, е новост, която мозъкът ти може да завърши за една вечер",
+     "_съвет_: приложението calyra оценява калориите и протеина от една снимка на чинията ми"
+    ],
+    "chute": "избери я в неделя, купи само каквото ѝ трябва"
+   },
+   "ro": {
+    "nom": "o rețetă nouă în fiecare săptămână",
+    "accroche": "meniul tău _nu e niciodată_ la fel",
+    "colonne": [
+     "o rețetă pe care n-ai făcut-o e o noutate pe care creierul o poate termina într-o seară",
+     "_sfat_: aplicația calyra estimează caloriile și proteinele dintr-o poză a farfuriei mele"
+    ],
+    "chute": "alege-o duminica, cumpără doar ce-ți trebuie"
+   },
+   "hu": {
+    "nom": "minden héten egy új recept",
+    "accroche": "a menüd sosem _ugyanaz_",
+    "colonne": [
+     "egy sosem főzött recept olyan újdonság, amit az agyad egy este alatt be is fejez",
+     "_pro tip_: a calyra alkalmazás egy fotóból megbecsüli a tányérom kalóriáit és fehérjéjét"
+    ],
+    "chute": "vasárnap válaszd ki, csak azt vedd meg, ami kell"
+   },
+   "sr": {
+    "nom": "novi recept svake nedelje",
+    "accroche": "tvoj meni nikad nije _isti_",
+    "colonne": [
+     "recept koji nikad nisi pravio je novina koju mozak može da završi za jedno veče",
+     "_pro tip_: aplikacija calyra proceni kalorije i proteine iz jedne slike mog tanjira"
+    ],
+    "chute": "izaberi ga u nedelju, kupi samo ono što treba"
+   },
+   "pt-BR": {
+    "nom": "uma receita nova por semana",
+    "accroche": "seu cardápio nunca é _o mesmo_",
+    "colonne": [
+     "uma receita que você nunca fez é novidade que o cérebro consegue terminar numa noite",
+     "_dica_: o app calyra estima as calorias e a proteína a partir de uma foto do meu prato"
+    ],
+    "chute": "escolha no domingo e compre só o que ela pede"
    }
   },
   {

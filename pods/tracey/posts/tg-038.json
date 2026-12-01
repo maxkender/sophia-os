@@ -236,6 +236,60 @@
      "_pro tip_: the calyra app estimates the calories and protein from one photo of my plate"
     ],
     "chute": "write five dinners, shop once, done"
+   },
+   "de": {
+    "nom": "die mahlzeiten der woche planen",
+    "accroche": "sonntag ist _menütag_",
+    "colonne": [
+     "einmal über die mahlzeiten entscheiden nimmt den vollen tagen eine ganze kategorie an entscheidungen ab",
+     "_pro tipp_: die calyra-app schätzt kalorien und protein aus einem foto meines tellers"
+    ],
+    "chute": "fünf abendessen aufschreiben, einmal einkaufen, fertig"
+   },
+   "bg": {
+    "nom": "план за храната за седмицата",
+    "accroche": "неделята е _ден за меню_",
+    "colonne": [
+     "да решиш храната веднъж маха цяла категория избори от натоварените дни",
+     "_съвет_: приложението calyra оценява калориите и протеина от една снимка на чинията ми"
+    ],
+    "chute": "напиши пет вечери, пазарувай веднъж, готово"
+   },
+   "ro": {
+    "nom": "să-ți planifici mesele săptămânii",
+    "accroche": "duminica e _ziua meniului_",
+    "colonne": [
+     "să decizi mesele o dată scoate o categorie întreagă de alegeri din zilele aglomerate",
+     "_sfat_: aplicația calyra estimează caloriile și proteinele dintr-o poză a farfuriei mele"
+    ],
+    "chute": "scrie cinci cine, cumpărături o dată, gata"
+   },
+   "hu": {
+    "nom": "a heti menü megtervezése",
+    "accroche": "a vasárnap _menünap_",
+    "colonne": [
+     "ha egyszer döntesz az ételekről, a sűrű napokon egy egész választáskör eltűnik",
+     "_pro tip_: a calyra alkalmazás egy fotóból megbecsüli a tányérom kalóriáit és fehérjéjét"
+    ],
+    "chute": "írj fel öt vacsorát, vásárolj egyszer, kész"
+   },
+   "sr": {
+    "nom": "planiranje obroka za nedelju",
+    "accroche": "nedelja je _dan za meni_",
+    "colonne": [
+     "kad jednom odlučiš o obrocima, nestaje cela grupa izbora u zauzetim danima",
+     "_pro tip_: aplikacija calyra proceni kalorije i proteine iz jedne slike mog tanjira"
+    ],
+    "chute": "zapiši pet večera, kupi jednom, gotovo"
+   },
+   "pt-BR": {
+    "nom": "planejar as refeições da semana",
+    "accroche": "domingo é _dia de cardápio_",
+    "colonne": [
+     "decidir as refeições uma vez tira uma categoria inteira de escolhas dos dias corridos",
+     "_dica_: o app calyra estima as calorias e a proteína a partir de uma foto do meu prato"
+    ],
+    "chute": "escreva cinco jantares, compre uma vez, pronto"
    }
   },
   {

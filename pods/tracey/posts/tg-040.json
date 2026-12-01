@@ -236,6 +236,60 @@
      "_pro tip_: the calyra app estimates the calories and protein from one photo of my plate"
     ],
     "chute": "phone in another room, eat slowly, notice the taste"
+   },
+   "de": {
+    "nom": "essen ohne bildschirm",
+    "accroche": "nur du und _deine schüssel_",
+    "colonne": [
+     "eine mahlzeit ohne input sind zehn minuten ruhe, die dein gehirn fast nie bekommt",
+     "_pro tipp_: die calyra-app schätzt kalorien und protein aus einem foto meines tellers"
+    ],
+    "chute": "handy in ein anderes zimmer, langsam essen, schmecken"
+   },
+   "bg": {
+    "nom": "храна без екран",
+    "accroche": "само ти и _купата ти_",
+    "colonne": [
+     "хранене без входящи сигнали е десет минути почивка, които мозъкът ти почти никога не получава",
+     "_съвет_: приложението calyra оценява калориите и протеина от една снимка на чинията ми"
+    ],
+    "chute": "телефонът в друга стая, яж бавно, усети вкуса"
+   },
+   "ro": {
+    "nom": "să mănânci fără ecran",
+    "accroche": "doar tu și _bolul tău_",
+    "colonne": [
+     "o masă fără niciun input e zece minute de odihnă pe care creierul aproape nu le primește",
+     "_sfat_: aplicația calyra estimează caloriile și proteinele dintr-o poză a farfuriei mele"
+    ],
+    "chute": "telefonul în altă cameră, mănâncă încet, simte gustul"
+   },
+   "hu": {
+    "nom": "evés képernyő nélkül",
+    "accroche": "csak te és _a tálad_",
+    "colonne": [
+     "egy étkezés inger nélkül tíz perc pihenés, amit az agyad szinte sosem kap meg",
+     "_pro tip_: a calyra alkalmazás egy fotóból megbecsüli a tányérom kalóriáit és fehérjéjét"
+    ],
+    "chute": "telefon a másik szobában, egyél lassan, figyeld az ízeket"
+   },
+   "sr": {
+    "nom": "jelo bez ekrana",
+    "accroche": "samo ti i _tvoja činija_",
+    "colonne": [
+     "obrok bez sadržaja je deset minuta odmora koje mozak skoro nikad ne dobije",
+     "_pro tip_: aplikacija calyra proceni kalorije i proteine iz jedne slike mog tanjira"
+    ],
+    "chute": "telefon u drugoj sobi, jedi polako, primeti ukus"
+   },
+   "pt-BR": {
+    "nom": "comer sem tela",
+    "accroche": "só você e _sua tigela_",
+    "colonne": [
+     "uma refeição sem estímulos são dez minutos de descanso que o cérebro quase nunca tem",
+     "_dica_: o app calyra estima as calorias e a proteína a partir de uma foto do meu prato"
+    ],
+    "chute": "celular em outro cômodo, coma devagar, sinta o sabor"
    }
   },
   {

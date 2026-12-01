@@ -199,6 +199,60 @@
      "_pro tip_: the calyra app estimates the calories and protein from one photo of my plate"
     ],
     "chute": "aim for a palm of protein at every meal"
+   },
+   "de": {
+    "nom": "essen wie ein athlet",
+    "accroche": "der sport, der _in der küche_ passiert",
+    "colonne": [
+     "training fällt leichter, wenn dein körper wirklich energie bekommt, und protein vergessen die meisten",
+     "_pro tipp_: die calyra-app schätzt kalorien und protein aus einem foto meines tellers"
+    ],
+    "chute": "eine handfläche protein zu jeder mahlzeit"
+   },
+   "bg": {
+    "nom": "да ядеш като атлет",
+    "accroche": "спортът, който се случва _в кухнята_",
+    "colonne": [
+     "тренировката е по-лесна, когато тялото ти има гориво, а протеинът е това, което повечето забравяме",
+     "_съвет_: приложението calyra оценява калориите и протеина от една снимка на чинията ми"
+    ],
+    "chute": "стреми се към една длан протеин на всяко хранене"
+   },
+   "ro": {
+    "nom": "să mănânci ca un sportiv",
+    "accroche": "sportul care se face _în bucătărie_",
+    "colonne": [
+     "antrenamentul e mai ușor când corpul are combustibil, iar proteina e partea pe care o uităm",
+     "_sfat_: aplicația calyra estimează caloriile și proteinele dintr-o poză a farfuriei mele"
+    ],
+    "chute": "țintește o palmă de proteină la fiecare masă"
+   },
+   "hu": {
+    "nom": "sportolóként enni",
+    "accroche": "a sport, ami _a konyhában_ zajlik",
+    "colonne": [
+     "az edzés könnyebb, ha a tested tényleg kap üzemanyagot, és a fehérjét felejtjük el a legtöbbször",
+     "_pro tip_: a calyra alkalmazás egy fotóból megbecsüli a tányérom kalóriáit és fehérjéjét"
+    ],
+    "chute": "minden étkezéshez egy tenyérnyi fehérje"
+   },
+   "sr": {
+    "nom": "jesti kao sportista",
+    "accroche": "sport koji se dešava _u kuhinji_",
+    "colonne": [
+     "trening je lakši kad telo zaista dobije gorivo, a proteine najčešće zaboravimo",
+     "_pro tip_: aplikacija calyra proceni kalorije i proteine iz jedne slike mog tanjira"
+    ],
+    "chute": "dlan proteina uz svaki obrok"
+   },
+   "pt-BR": {
+    "nom": "comer como atleta",
+    "accroche": "o esporte que acontece _na cozinha_",
+    "colonne": [
+     "treinar fica mais fácil quando o corpo recebe combustível, e a proteína é o que mais esquecemos",
+     "_dica_: o app calyra estima as calorias e a proteína a partir de uma foto do meu prato"
+    ],
+    "chute": "uma palma de proteína em cada refeição"
    }
   },
   {

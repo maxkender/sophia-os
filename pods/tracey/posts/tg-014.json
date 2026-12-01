@@ -364,6 +364,60 @@
      "_pro tip_: the calyra app estimates the calories and protein from one photo of my plate"
     ],
     "chute": "use a big white plate, it makes everything look good"
+   },
+   "de": {
+    "nom": "essen anrichten",
+    "accroche": "mach dein essen _zu kunst_",
+    "colonne": [
+     "farben auf einem teller anzuordnen ist ein kleines kreatives projekt, fertig in fünf minuten",
+     "_pro tipp_: die calyra-app schätzt kalorien und protein aus einem foto meines tellers"
+    ],
+    "chute": "nimm einen großen weißen teller, da sieht alles gut aus"
+   },
+   "bg": {
+    "nom": "подреждане на храната",
+    "accroche": "направи вечерята _като изкуство_",
+    "colonne": [
+     "да подреждаш цветове в чинията е малък творчески проект, готов за пет минути",
+     "_съвет_: приложението calyra оценява калориите и протеина от една снимка на чинията ми"
+    ],
+    "chute": "вземи голяма бяла чиния, на нея всичко изглежда добре"
+   },
+   "ro": {
+    "nom": "să-ți aranjezi mâncarea",
+    "accroche": "fă cina să arate _ca arta_",
+    "colonne": [
+     "să aranjezi culori pe o farfurie e un mic proiect creativ gata în cinci minute",
+     "_sfat_: aplicația calyra estimează caloriile și proteinele dintr-o poză a farfuriei mele"
+    ],
+    "chute": "folosește o farfurie mare și albă, totul arată bine pe ea"
+   },
+   "hu": {
+    "nom": "a tányér díszítése",
+    "accroche": "a vacsora _mint egy műalkotás_",
+    "colonne": [
+     "a színek elrendezése a tányéron kis kreatív projekt, amit öt perc alatt befejezel",
+     "_pro tip_: a calyra alkalmazás egy fotóból megbecsüli a tányérom kalóriáit és fehérjéjét"
+    ],
+    "chute": "nagy fehér tányér, azon minden jól mutat"
+   },
+   "sr": {
+    "nom": "aranžiranje hrane",
+    "accroche": "neka večera izgleda _kao umetnost_",
+    "colonne": [
+     "slaganje boja na tanjiru je mali kreativni projekat koji završiš za pet minuta",
+     "_pro tip_: aplikacija calyra proceni kalorije i proteine iz jedne slike mog tanjira"
+    ],
+    "chute": "koristi veliki beli tanjir, na njemu sve lepo izgleda"
+   },
+   "pt-BR": {
+    "nom": "montar o prato",
+    "accroche": "deixe o jantar _como arte_",
+    "colonne": [
+     "arrumar cores no prato é um projeto criativo pequeno que você termina em cinco minutos",
+     "_dica_: o app calyra estima as calorias e a proteína a partir de uma foto do meu prato"
+    ],
+    "chute": "use um prato branco grande, tudo fica bonito nele"
    }
   },
   {

@@ -241,6 +241,60 @@
      "_pro tip_: the calyra app estimates the calories and protein from one photo of my plate"
     ],
     "chute": "even avocado toast with eggs counts"
+   },
+   "de": {
+    "nom": "du kochst mehr, als du bestellst",
+    "accroche": "deine küche _fühlt sich an wie deine_",
+    "colonne": [
+     "du hast endlich den fokus für ein rezept, und du weißt, was du isst",
+     "_pro tipp_: die calyra-app schätzt kalorien und protein aus einem foto meines tellers"
+    ],
+    "chute": "auch avocado-toast mit ei zählt"
+   },
+   "bg": {
+    "nom": "готвиш повече, отколкото поръчваш",
+    "accroche": "кухнята ти _най-сетне е твоя_",
+    "colonne": [
+     "най-накрая имаш фокус да следваш рецепта и знаеш какво ядеш",
+     "_съвет_: приложението calyra оценява калориите и протеина от една снимка на чинията ми"
+    ],
+    "chute": "дори тост с авокадо и яйца се брои"
+   },
+   "ro": {
+    "nom": "gătești mai mult decât comanzi",
+    "accroche": "bucătăria _e în sfârșit a ta_",
+    "colonne": [
+     "în sfârșit ai focusul să urmezi o rețetă și știi ce mănânci",
+     "_sfat_: aplicația calyra estimează caloriile și proteinele dintr-o poză a farfuriei mele"
+    ],
+    "chute": "chiar și pâinea prăjită cu avocado și ouă se pune"
+   },
+   "hu": {
+    "nom": "többet főzöl, mint rendelsz",
+    "accroche": "a konyhád _a tiéd lett_",
+    "colonne": [
+     "végre van fókuszod követni egy receptet, és tudod, mit eszel",
+     "_pro tip_: a calyra alkalmazás egy fotóból megbecsüli a tányérom kalóriáit és fehérjéjét"
+    ],
+    "chute": "az avokádós pirítós tojással is számít"
+   },
+   "sr": {
+    "nom": "kuvaš više nego što naručuješ",
+    "accroche": "kuhinja ti _deluje kao tvoja_",
+    "colonne": [
+     "konačno imaš fokus da pratiš recept, i znaš šta jedeš",
+     "_pro tip_: aplikacija calyra proceni kalorije i proteine iz jedne slike mog tanjira"
+    ],
+    "chute": "i tost sa avokadom i jajima se računa"
+   },
+   "pt-BR": {
+    "nom": "você cozinha mais do que pede",
+    "accroche": "sua cozinha _parece sua_",
+    "colonne": [
+     "você finalmente tem foco para seguir uma receita, e sabe o que está comendo",
+     "_dica_: o app calyra estima as calorias e a proteína a partir de uma foto do meu prato"
+    ],
+    "chute": "até torrada com abacate e ovos conta"
    }
   },
   {

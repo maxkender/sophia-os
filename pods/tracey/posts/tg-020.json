@@ -364,6 +364,60 @@
      "_pro tip_: the calyra app estimates the calories and protein from one photo of my plate"
     ],
     "chute": "start by noticing which meals keep you full"
+   },
+   "de": {
+    "nom": "lernen, was auf dem teller ist",
+    "accroche": "ernährung ist _eine wissenschaft_ zum essen",
+    "colonne": [
+     "du lernst bei jeder mahlzeit etwas neues, und für ein neugieriges gehirn ist wissen besser als raten",
+     "_pro tipp_: die calyra-app schätzt kalorien und protein aus einem foto meines tellers"
+    ],
+    "chute": "achte zuerst darauf, welche mahlzeiten dich satt halten"
+   },
+   "bg": {
+    "nom": "да знаеш какво има в чинията",
+    "accroche": "храненето е _наука_, която ядеш",
+    "colonne": [
+     "научаваш нещо ново на всяко хранене, а за любопитния мозък знанието бие гадаенето",
+     "_съвет_: приложението calyra оценява калориите и протеина от една снимка на чинията ми"
+    ],
+    "chute": "започни, като забележиш кои ястия те държат сит"
+   },
+   "ro": {
+    "nom": "să afli ce ai în farfurie",
+    "accroche": "nutriția e _o știință_ pe care o mănânci",
+    "colonne": [
+     "afli ceva nou la fiecare masă, iar pentru un creier curios a ști e mai bine decât a ghici",
+     "_sfat_: aplicația calyra estimează caloriile și proteinele dintr-o poză a farfuriei mele"
+    ],
+    "chute": "începe prin a observa ce mese te țin sătul"
+   },
+   "hu": {
+    "nom": "megtudni, mi van a tányérodon",
+    "accroche": "a táplálkozás egy _tudomány_, amit megeszel",
+    "colonne": [
+     "minden étkezésnél tanulsz valami újat, és a kíváncsi agynak a tudás jobb a találgatásnál",
+     "_pro tip_: a calyra alkalmazás egy fotóból megbecsüli a tányérom kalóriáit és fehérjéjét"
+    ],
+    "chute": "figyeld meg, melyik étel tart jóllakottan"
+   },
+   "sr": {
+    "nom": "učiti šta ti je na tanjiru",
+    "accroche": "ishrana je _nauka_ koju jedeš",
+    "colonne": [
+     "svaki obrok naučiš nešto novo, a radoznalom mozgu znanje je bolje od nagađanja",
+     "_pro tip_: aplikacija calyra proceni kalorije i proteine iz jedne slike mog tanjira"
+    ],
+    "chute": "počni tako što primetiš koji obroci te drže sitim"
+   },
+   "pt-BR": {
+    "nom": "entender o que tem no prato",
+    "accroche": "nutrição é uma _ciência_ que você come",
+    "colonne": [
+     "você aprende algo novo a cada refeição, e saber é melhor que chutar para um cérebro curioso",
+     "_dica_: o app calyra estima as calorias e a proteína a partir de uma foto do meu prato"
+    ],
+    "chute": "comece notando quais refeições te deixam saciado"
    }
   },
   {

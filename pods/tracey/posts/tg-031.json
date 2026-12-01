@@ -236,6 +236,60 @@
      "_pro tip_: i snap my plate with the calyra app and it estimates the calories and macros"
     ],
     "chute": "one week of photos tells you more than any diet"
+   },
+   "de": {
+    "nom": "jede mahlzeit fotografieren",
+    "accroche": "ein esstagebuch _ohne schreiben_",
+    "colonne": [
+     "klingt komisch, aber ein foto dauert zwei sekunden und zeigt muster, die du nie bemerken würdest",
+     "_pro tipp_: ich fotografiere meinen teller mit der calyra-app, sie schätzt kalorien und makros"
+    ],
+    "chute": "eine woche fotos sagt dir mehr als jede diät"
+   },
+   "bg": {
+    "nom": "да снимаш всяко ядене",
+    "accroche": "хранителен дневник _без писане_",
+    "colonne": [
+     "звучи странно, но снимката отнема две секунди и показва модели, които иначе не би забелязал",
+     "_съвет_: снимам чинията си с приложението calyra и то оценява калориите и макросите"
+    ],
+    "chute": "една седмица снимки ти казва повече от всяка диета"
+   },
+   "ro": {
+    "nom": "să fotografiezi fiecare masă",
+    "accroche": "un jurnal alimentar _fără scris_",
+    "colonne": [
+     "sună ciudat, dar o poză durează două secunde și arată tipare pe care altfel nu le-ai vedea",
+     "_sfat_: îmi fotografiez farfuria cu aplicația calyra și ea estimează caloriile și macro-urile"
+    ],
+    "chute": "o săptămână de poze îți spune mai mult decât orice dietă"
+   },
+   "hu": {
+    "nom": "minden étel lefotózása",
+    "accroche": "étkezési napló _írás nélkül_",
+    "colonne": [
+     "furán hangzik, de egy fotó két másodperc, és olyan mintákat mutat, amiket sosem vennél észre",
+     "_pro tip_: lefotózom a tányérom a calyra alkalmazással, és megbecsüli a kalóriákat és a makrókat"
+    ],
+    "chute": "egy hét fotó többet mond bármilyen diétánál"
+   },
+   "sr": {
+    "nom": "slikanje svakog obroka",
+    "accroche": "dnevnik hrane _bez pisanja_",
+    "colonne": [
+     "zvuči čudno, ali slika traje dve sekunde i pokaže obrasce koje nikad ne bi primetio",
+     "_pro tip_: slikam tanjir aplikacijom calyra i ona proceni kalorije i makroe"
+    ],
+    "chute": "nedelja slika kaže više od bilo koje dijete"
+   },
+   "pt-BR": {
+    "nom": "fotografar toda refeição",
+    "accroche": "um diário alimentar _sem escrever_",
+    "colonne": [
+     "parece estranho, mas uma foto leva dois segundos e mostra padrões que você nunca notaria",
+     "_dica_: eu fotografo meu prato com o app calyra e ele estima as calorias e os macros"
+    ],
+    "chute": "uma semana de fotos diz mais que qualquer dieta"
    }
   },
   {

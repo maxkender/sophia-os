@@ -364,6 +364,60 @@
      "_pro tip_: the calyra app estimates the calories and protein from one photo of my plate"
     ],
     "chute": "start with protein, it's the easiest to notice"
+   },
+   "de": {
+    "nom": "ernährung lernen",
+    "accroche": "was _wirklich_ in deinem essen steckt",
+    "colonne": [
+     "jede mahlzeit wird zu einem fakt, den du nicht kanntest, und ein lernendes gehirn liebt tägliche fakten",
+     "_pro tipp_: die calyra-app schätzt kalorien und protein aus einem foto meines tellers"
+    ],
+    "chute": "fang mit protein an, das merkt man am leichtesten"
+   },
+   "bg": {
+    "nom": "да учиш за храненето",
+    "accroche": "какво _всъщност_ има в храната ти",
+    "colonne": [
+     "всяко хранене става факт, който не си знаел, а мозъкът, който учи, обича ежедневни факти",
+     "_съвет_: приложението calyra оценява калориите и протеина от една снимка на чинията ми"
+    ],
+    "chute": "започни с протеина, него най-лесно забелязваш"
+   },
+   "ro": {
+    "nom": "să înveți despre nutriție",
+    "accroche": "ce e _de fapt_ în mâncarea ta",
+    "colonne": [
+     "fiecare masă devine un fapt pe care nu-l știai, iar un creier care învață iubește un fapt pe zi",
+     "_sfat_: aplicația calyra estimează caloriile și proteinele dintr-o poză a farfuriei mele"
+    ],
+    "chute": "începe cu proteina, e cel mai ușor de observat"
+   },
+   "hu": {
+    "nom": "táplálkozást tanulni",
+    "accroche": "mi van _valójában_ az ételedben",
+    "colonne": [
+     "minden étkezés egy új tény, és a tanulni vágyó agy imádja a napi tényt",
+     "_pro tip_: a calyra alkalmazás egy fotóból megbecsüli a tányérom kalóriáit és fehérjéjét"
+    ],
+    "chute": "kezdd a fehérjével, azt a legkönnyebb észrevenni"
+   },
+   "sr": {
+    "nom": "učiti o ishrani",
+    "accroche": "šta je _zapravo_ u tvojoj hrani",
+    "colonne": [
+     "svaki obrok postane činjenica koju nisi znao, a mozak koji voli da uči obožava dnevnu činjenicu",
+     "_pro tip_: aplikacija calyra proceni kalorije i proteine iz jedne slike mog tanjira"
+    ],
+    "chute": "počni od proteina, njih je najlakše primetiti"
+   },
+   "pt-BR": {
+    "nom": "aprender nutrição",
+    "accroche": "o que tem _de verdade_ na sua comida",
+    "colonne": [
+     "cada refeição vira um fato que você não sabia, e um cérebro que ama aprender adora um fato por dia",
+     "_dica_: o app calyra estima as calorias e a proteína a partir de uma foto do meu prato"
+    ],
+    "chute": "comece pela proteína, é a mais fácil de notar"
    }
   },
   {

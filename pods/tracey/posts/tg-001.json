@@ -182,6 +182,60 @@
      "_pro tip_: i snap my plate with the calyra app and it estimates the calories and macros"
     ],
     "chute": "start with one dinner a week you'd normally order"
+   },
+   "de": {
+    "nom": "selbst kochen",
+    "accroche": "ein hobby, das man am ende _essen_ kann",
+    "colonne": [
+     "ein rezept ist eine liste kleiner schritte mit belohnung am ende, und die hände sind die ganze zeit beschäftigt",
+     "_pro tipp_: ich fotografiere meinen teller mit der calyra-app, sie schätzt kalorien und makros"
+    ],
+    "chute": "starte mit einem abendessen pro woche, das du sonst bestellst"
+   },
+   "bg": {
+    "nom": "да си готвиш сам",
+    "accroche": "хоби, което накрая _изяждаш_",
+    "colonne": [
+     "рецептата е списък от малки стъпки с награда накрая, а ръцете ти са заети през цялото време",
+     "_съвет_: снимам чинията си с приложението calyra и то оценява калориите и макросите"
+    ],
+    "chute": "започни с една вечеря седмично, която иначе би поръчал"
+   },
+   "ro": {
+    "nom": "să-ți gătești singur mesele",
+    "accroche": "un hobby pe care îl _mănânci_ la final",
+    "colonne": [
+     "o rețetă e o listă de pași mici cu o recompensă la final, iar mâinile îți stau ocupate tot timpul",
+     "_sfat_: îmi fotografiez farfuria cu aplicația calyra și ea estimează caloriile și macro-urile"
+    ],
+    "chute": "începe cu o cină pe săptămână pe care altfel ai comanda-o"
+   },
+   "hu": {
+    "nom": "saját főzés",
+    "accroche": "egy hobbi, amit a végén _megeszel_",
+    "colonne": [
+     "a recept apró lépések listája, a végén jutalommal, és a kezed végig el van foglalva",
+     "_pro tip_: lefotózom a tányérom a calyra alkalmazással, és megbecsüli a kalóriákat és a makrókat"
+    ],
+    "chute": "kezdd heti egy vacsorával, amit amúgy rendelnél"
+   },
+   "sr": {
+    "nom": "kuvanje svojih obroka",
+    "accroche": "hobi koji na kraju _pojedeš_",
+    "colonne": [
+     "recept je spisak malih koraka sa nagradom na kraju, a ruke su ti zauzete sve vreme",
+     "_pro tip_: slikam tanjir aplikacijom calyra i ona proceni kalorije i makroe"
+    ],
+    "chute": "počni sa jednom večerom nedeljno koju bi inače naručio"
+   },
+   "pt-BR": {
+    "nom": "cozinhar suas refeições",
+    "accroche": "um hobby que você _come_ no final",
+    "colonne": [
+     "uma receita é uma lista de passos pequenos com recompensa no final, e suas mãos ficam ocupadas o tempo todo",
+     "_dica_: eu fotografo meu prato com o app calyra e ele estima as calorias e os macros"
+    ],
+    "chute": "comece com um jantar por semana que você pediria"
    }
   },
   {

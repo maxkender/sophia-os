@@ -364,6 +364,60 @@
      "_pro tip_: the calyra app estimates the calories and protein from one photo of my plate"
     ],
     "chute": "rice in the microwave, chicken in the pan, done"
+   },
+   "de": {
+    "nom": "ein abendessen in 15 minuten",
+    "accroche": "schneller als _auf die lieferung warten_",
+    "colonne": [
+     "nach der arbeit ist dein kopf mit entscheiden fertig, ein standardgericht nimmt die letzte entscheidung ab",
+     "_pro tipp_: die calyra-app schätzt kalorien und protein aus einem foto meines tellers"
+    ],
+    "chute": "reis in die mikrowelle, hähnchen in die pfanne, fertig"
+   },
+   "bg": {
+    "nom": "вечеря за 15 минути",
+    "accroche": "по-бързо от _чакането на доставка_",
+    "colonne": [
+     "след работа мозъкът ти е приключил с решенията, а едно любимо ястие маха последното",
+     "_съвет_: приложението calyra оценява калориите и протеина от една снимка на чинията ми"
+    ],
+    "chute": "ориз в микровълновата, пиле в тигана, готово"
+   },
+   "ro": {
+    "nom": "o cină în 15 minute",
+    "accroche": "mai rapid decât _să aștepți livrarea_",
+    "colonne": [
+     "după muncă creierul a terminat cu deciziile, iar o masă de bază îți ia ultima decizie",
+     "_sfat_: aplicația calyra estimează caloriile și proteinele dintr-o poză a farfuriei mele"
+    ],
+    "chute": "orez la microunde, pui în tigaie, gata"
+   },
+   "hu": {
+    "nom": "15 perces vacsora",
+    "accroche": "gyorsabb, mint _a kiszállításra várni_",
+    "colonne": [
+     "munka után az agyad már nem akar dönteni, egy bevált étel elveszi az utolsó döntést",
+     "_pro tip_: a calyra alkalmazás egy fotóból megbecsüli a tányérom kalóriáit és fehérjéjét"
+    ],
+    "chute": "rizs a mikróban, csirke a serpenyőben, kész"
+   },
+   "sr": {
+    "nom": "večera za 15 minuta",
+    "accroche": "brže od _čekanja dostave_",
+    "colonne": [
+     "posle posla mozak je završio sa odlukama, a jedan siguran obrok uklanja poslednju",
+     "_pro tip_: aplikacija calyra proceni kalorije i proteine iz jedne slike mog tanjira"
+    ],
+    "chute": "pirinač u mikrotalasnoj, piletina u tiganju, gotovo"
+   },
+   "pt-BR": {
+    "nom": "um jantar de 15 minutos",
+    "accroche": "mais rápido que _esperar o delivery_",
+    "colonne": [
+     "depois do trabalho o cérebro cansou de decidir, e uma refeição certa tira a última decisão",
+     "_dica_: o app calyra estima as calorias e a proteína a partir de uma foto do meu prato"
+    ],
+    "chute": "arroz no micro-ondas, frango na frigideira, pronto"
    }
   },
   {

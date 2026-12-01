@@ -180,6 +180,60 @@
      "_pro tip_: i snap my plate with the calyra app and it estimates the calories and macros"
     ],
     "chute": "a grain, a protein, two colors, one sauce"
+   },
+   "de": {
+    "nom": "jeden tag eine neue bowl",
+    "accroche": "eine andere bowl _jeden tag_",
+    "colonne": [
+     "gleiche basis, neue toppings: genug abwechslung für spannung, genug routine für leichtigkeit",
+     "_pro tipp_: ich fotografiere meinen teller mit der calyra-app, sie schätzt kalorien und makros"
+    ],
+    "chute": "ein getreide, ein protein, zwei farben, eine soße"
+   },
+   "bg": {
+    "nom": "нова купа всеки ден",
+    "accroche": "различна купа _всеки ден_",
+    "colonne": [
+     "същата основа, нови добавки: достатъчно промяна, за да е интересно, достатъчно рутина, за да е лесно",
+     "_съвет_: снимам чинията си с приложението calyra и то оценява калориите и макросите"
+    ],
+    "chute": "зърно, протеин, два цвята и един сос"
+   },
+   "ro": {
+    "nom": "un bol nou",
+    "accroche": "alt bol _în fiecare zi_",
+    "colonne": [
+     "aceeași bază, toppinguri noi: destulă schimbare ca să fie interesant, destulă rutină ca să fie ușor",
+     "_sfat_: îmi fotografiez farfuria cu aplicația calyra și ea estimează caloriile și macro-urile"
+    ],
+    "chute": "o cereală, o proteină, două culori, un sos"
+   },
+   "hu": {
+    "nom": "egy új tál összerakása",
+    "accroche": "_minden nap_ más tál",
+    "colonne": [
+     "ugyanaz az alap, új feltét: elég változás, hogy érdekes maradjon, elég rutin, hogy könnyű",
+     "_pro tip_: lefotózom a tányérom a calyra alkalmazással, és megbecsüli a kalóriákat és a makrókat"
+    ],
+    "chute": "egy gabona, egy fehérje, két szín, egy szósz"
+   },
+   "sr": {
+    "nom": "slaganje nove činije",
+    "accroche": "druga činija _svaki dan_",
+    "colonne": [
+     "ista osnova, novi dodaci: dovoljno promene da bude zanimljivo, dovoljno rutine da bude lako",
+     "_pro tip_: slikam tanjir aplikacijom calyra i ona proceni kalorije i makroe"
+    ],
+    "chute": "žitarica, protein, dve boje, jedan sos"
+   },
+   "pt-BR": {
+    "nom": "montar uma tigela nova",
+    "accroche": "uma tigela diferente _todo dia_",
+    "colonne": [
+     "mesma base, coberturas novas: mudança para ficar interessante, rotina para ficar fácil",
+     "_dica_: eu fotografo meu prato com o app calyra e ele estima as calorias e os macros"
+    ],
+    "chute": "um grão, uma proteína, duas cores, um molho"
    }
   },
   {

@@ -180,6 +180,60 @@
      "_pro tip_: the calyra app estimates the calories and protein from one photo of my plate"
     ],
     "chute": "greek yogurt, berries, chia, done in two minutes"
+   },
+   "de": {
+    "nom": "ein protein-frühstück",
+    "accroche": "ein morgen _ohne absturz_",
+    "colonne": [
+     "protein am morgen hält länger satt, so läufst du mittags nicht nur auf kaffee und willenskraft",
+     "_pro tipp_: die calyra-app schätzt kalorien und protein aus einem foto meines tellers"
+    ],
+    "chute": "griechischer joghurt, beeren, chia, in zwei minuten fertig"
+   },
+   "bg": {
+    "nom": "протеинова закуска",
+    "accroche": "сутрин, която _не се срива_",
+    "colonne": [
+     "протеинът рано те държи сит по-дълго, така че до обед не караш само на кафе и воля",
+     "_съвет_: приложението calyra оценява калориите и протеина от една снимка на чинията ми"
+    ],
+    "chute": "гръцко кисело мляко, горски плодове, чиа, за две минути"
+   },
+   "ro": {
+    "nom": "un mic dejun proteic",
+    "accroche": "o dimineață care _nu se prăbușește_",
+    "colonne": [
+     "proteina de dimineață te ține sătul mai mult, așa că la prânz nu mergi doar pe cafea și voință",
+     "_sfat_: aplicația calyra estimează caloriile și proteinele dintr-o poză a farfuriei mele"
+    ],
+    "chute": "iaurt grecesc, fructe de pădure, chia, gata în două minute"
+   },
+   "hu": {
+    "nom": "fehérjés reggeli",
+    "accroche": "egy reggel, ami _nem omlik össze_",
+    "colonne": [
+     "a korai fehérje tovább tart jóllakottan, így délre nem csak kávén és akaraterőn mész",
+     "_pro tip_: a calyra alkalmazás egy fotóból megbecsüli a tányérom kalóriáit és fehérjéjét"
+    ],
+    "chute": "görög joghurt, bogyók, chia, két perc alatt"
+   },
+   "sr": {
+    "nom": "proteinski doručak",
+    "accroche": "jutro koje _ne pada_",
+    "colonne": [
+     "protein rano te drži sitim duže, pa do podneva ne guraš samo na kafi i volji",
+     "_pro tip_: aplikacija calyra proceni kalorije i proteine iz jedne slike mog tanjira"
+    ],
+    "chute": "grčki jogurt, bobice, čia, gotovo za dva minuta"
+   },
+   "pt-BR": {
+    "nom": "café da manhã com proteína",
+    "accroche": "uma manhã que _não despenca_",
+    "colonne": [
+     "proteína cedo te deixa saciado por mais tempo, sem viver de café e força de vontade até o meio-dia",
+     "_dica_: o app calyra estima as calorias e a proteína a partir de uma foto do meu prato"
+    ],
+    "chute": "iogurte grego, frutas vermelhas, chia, em dois minutos"
    }
   },
   {

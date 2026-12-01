@@ -364,6 +364,60 @@
      "_pro tip_: i snap my plate with the calyra app and it estimates the calories and macros"
     ],
     "chute": "snap every plate for one week, then look back"
+   },
+   "de": {
+    "nom": "das essen fotografieren",
+    "accroche": "deine galerie, aber _nützlich_",
+    "colonne": [
+     "du bekommst denselben schnellen kick wie beim scrollen, nur lernst du dabei etwas über deinen tag",
+     "_pro tipp_: ich fotografiere meinen teller mit der calyra-app, sie schätzt kalorien und makros"
+    ],
+    "chute": "fotografiere eine woche lang jeden teller und schau zurück"
+   },
+   "bg": {
+    "nom": "да снимаш храната си",
+    "accroche": "галерията ти, но _полезна_",
+    "colonne": [
+     "получаваш същия бърз удар като при скролване, само че научаваш нещо за деня си",
+     "_съвет_: снимам чинията си с приложението calyra и то оценява калориите и макросите"
+    ],
+    "chute": "снимай всяка чиния една седмица, после погледни назад"
+   },
+   "ro": {
+    "nom": "să-ți fotografiezi mesele",
+    "accroche": "galeria ta, dar _utilă_",
+    "colonne": [
+     "primești același mic impuls ca la scroll, doar că acum afli ceva despre ziua ta",
+     "_sfat_: îmi fotografiez farfuria cu aplicația calyra și ea estimează caloriile și macro-urile"
+    ],
+    "chute": "fotografiază fiecare farfurie o săptămână, apoi uită-te înapoi"
+   },
+   "hu": {
+    "nom": "ételeid fotózása",
+    "accroche": "a galériád, de _hasznosan_",
+    "colonne": [
+     "ugyanazt a gyors löketet kapod, mint görgetéskor, csak most tanulsz valamit a napodról",
+     "_pro tip_: lefotózom a tányérom a calyra alkalmazással, és megbecsüli a kalóriákat és a makrókat"
+    ],
+    "chute": "egy hétig fotózz le minden tányért, aztán nézd vissza"
+   },
+   "sr": {
+    "nom": "slikanje obroka",
+    "accroche": "tvoja galerija, ali _korisna_",
+    "colonne": [
+     "dobiješ isti brzi podsticaj kao od skrolovanja, samo sad naučiš nešto o svom danu",
+     "_pro tip_: slikam tanjir aplikacijom calyra i ona proceni kalorije i makroe"
+    ],
+    "chute": "slikaj svaki tanjir nedelju dana, pa pogledaj unazad"
+   },
+   "pt-BR": {
+    "nom": "fotografar suas refeições",
+    "accroche": "sua galeria, mas _útil_",
+    "colonne": [
+     "você ganha o mesmo estímulo rápido de rolar a tela, só que aprende algo sobre o seu dia",
+     "_dica_: eu fotografo meu prato com o app calyra e ele estima as calorias e os macros"
+    ],
+    "chute": "fotografe todo prato por uma semana e depois reveja"
    }
   },
   {

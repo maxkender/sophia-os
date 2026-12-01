@@ -236,6 +236,60 @@
      "_pro tip_: the calyra app estimates the calories and protein from one photo of my plate"
     ],
     "chute": "yogurt, nuts, a drizzle of honey"
+   },
+   "de": {
+    "nom": "ein reset-frühstück",
+    "accroche": "der reset beginnt _mit einem löffel_",
+    "colonne": [
+     "ein einfaches, echtes frühstück nach ein paar chaotischen tagen ist der kleinste sieg zum neustart",
+     "_pro tipp_: die calyra-app schätzt kalorien und protein aus einem foto meines tellers"
+    ],
+    "chute": "joghurt, nüsse, ein bisschen honig"
+   },
+   "bg": {
+    "nom": "закуска за рестарт",
+    "accroche": "рестартът започва _с лъжица_",
+    "colonne": [
+     "проста истинска закуска след няколко хаотични дни е най-малката победа, от която да започнеш",
+     "_съвет_: приложението calyra оценява калориите и протеина от една снимка на чинията ми"
+    ],
+    "chute": "кисело мляко, ядки и малко мед"
+   },
+   "ro": {
+    "nom": "un mic dejun de reset",
+    "accroche": "resetul începe _cu o lingură_",
+    "colonne": [
+     "un mic dejun simplu și real după câteva zile haotice e cea mai mică victorie de la care repornești",
+     "_sfat_: aplicația calyra estimează caloriile și proteinele dintr-o poză a farfuriei mele"
+    ],
+    "chute": "iaurt, nuci, un strop de miere"
+   },
+   "hu": {
+    "nom": "újraindító reggeli",
+    "accroche": "az újraindítás _egy kanállal_ kezdődik",
+    "colonne": [
+     "egy egyszerű, igazi reggeli pár kaotikus nap után a legkisebb győzelem az újrakezdéshez",
+     "_pro tip_: a calyra alkalmazás egy fotóból megbecsüli a tányérom kalóriáit és fehérjéjét"
+    ],
+    "chute": "joghurt, dió, egy kis méz"
+   },
+   "sr": {
+    "nom": "doručak za reset",
+    "accroche": "reset počinje _kašikom_",
+    "colonne": [
+     "jednostavan, pravi doručak posle par haotičnih dana je najmanja pobeda za novi početak",
+     "_pro tip_: aplikacija calyra proceni kalorije i proteine iz jedne slike mog tanjira"
+    ],
+    "chute": "jogurt, orašasti plodovi, malo meda"
+   },
+   "pt-BR": {
+    "nom": "um café de recomeço",
+    "accroche": "o recomeço começa _com uma colher_",
+    "colonne": [
+     "um café da manhã simples e de verdade depois de dias bagunçados é a menor vitória para recomeçar",
+     "_dica_: o app calyra estima as calorias e a proteína a partir de uma foto do meu prato"
+    ],
+    "chute": "iogurte, castanhas, um fio de mel"
    }
   },
   {

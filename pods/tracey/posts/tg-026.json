@@ -180,6 +180,60 @@
      "_pro tip_: the calyra app estimates the calories and protein from one photo of my plate"
     ],
     "chute": "potatoes, greens and chicken on one plate"
+   },
+   "de": {
+    "nom": "ein ruhiges spätes essen",
+    "accroche": "beende den tag _am tisch_",
+    "colonne": [
+     "langsam essen ohne bildschirm sagt deinem gehirn, dass der tag wirklich vorbei ist",
+     "_pro tipp_: die calyra-app schätzt kalorien und protein aus einem foto meines tellers"
+    ],
+    "chute": "kartoffeln, grünzeug und hähnchen auf einem teller"
+   },
+   "bg": {
+    "nom": "спокойна късна вечеря",
+    "accroche": "завърши деня _на масата_",
+    "colonne": [
+     "да ядеш бавно без екран казва на мозъка ти, че денят наистина свърши",
+     "_съвет_: приложението calyra оценява калориите и протеина от една снимка на чинията ми"
+    ],
+    "chute": "картофи, зеленчуци и пиле в една чиния"
+   },
+   "ro": {
+    "nom": "o cină târzie liniștită",
+    "accroche": "încheie ziua _la masă_",
+    "colonne": [
+     "să mănânci încet fără ecran îi spune creierului că ziua chiar s-a terminat",
+     "_sfat_: aplicația calyra estimează caloriile și proteinele dintr-o poză a farfuriei mele"
+    ],
+    "chute": "cartofi, verdețuri și pui într-o farfurie"
+   },
+   "hu": {
+    "nom": "nyugodt késői vacsora",
+    "accroche": "zárd a napot _az asztalnál_",
+    "colonne": [
+     "ha lassan, képernyő nélkül eszel, az agyad megérti, hogy a nap tényleg véget ért",
+     "_pro tip_: a calyra alkalmazás egy fotóból megbecsüli a tányérom kalóriáit és fehérjéjét"
+    ],
+    "chute": "krumpli, zöldség és csirke egy tányéron"
+   },
+   "sr": {
+    "nom": "mirna kasna večera",
+    "accroche": "završi dan _za stolom_",
+    "colonne": [
+     "kad jedeš polako bez ekrana, mozak shvati da je dan stvarno gotov",
+     "_pro tip_: aplikacija calyra proceni kalorije i proteine iz jedne slike mog tanjira"
+    ],
+    "chute": "krompir, zelenje i piletina na jednom tanjiru"
+   },
+   "pt-BR": {
+    "nom": "um jantar tarde e calmo",
+    "accroche": "termine o dia _à mesa_",
+    "colonne": [
+     "comer devagar e sem tela avisa o cérebro que o dia acabou de verdade",
+     "_dica_: o app calyra estima as calorias e a proteína a partir de uma foto do meu prato"
+    ],
+    "chute": "batata, verdes e frango num prato só"
    }
   },
   {

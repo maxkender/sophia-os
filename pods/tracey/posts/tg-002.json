@@ -366,6 +366,60 @@
      "_pro tip_: the calyra app estimates the calories and protein from one photo of my plate"
     ],
     "chute": "salmon, rice and one vegetable is enough to start"
+   },
+   "de": {
+    "nom": "fisch zu hause braten",
+    "accroche": "vier minuten pro seite, _kein scrollen_",
+    "colonne": [
+     "eine heiße pfanne will deine volle aufmerksamkeit, dein kopf kann nicht zu zehn anderen tabs abdriften",
+     "_pro tipp_: die calyra-app schätzt kalorien und protein aus einem foto meines tellers"
+    ],
+    "chute": "lachs, reis und ein gemüse reichen für den anfang"
+   },
+   "bg": {
+    "nom": "риба вкъщи",
+    "accroche": "четири минути на страна, _без скролване_",
+    "colonne": [
+     "горещият тиган иска цялото ти внимание и мозъкът ти не може да избяга в десет други таба",
+     "_съвет_: приложението calyra оценява калориите и протеина от една снимка на чинията ми"
+    ],
+    "chute": "сьомга, ориз и един зеленчук стигат за начало"
+   },
+   "ro": {
+    "nom": "pește gătit acasă",
+    "accroche": "patru minute pe parte, _fără scroll_",
+    "colonne": [
+     "o tigaie încinsă îți cere toată atenția, așa că mintea nu fuge la alte zece taburi",
+     "_sfat_: aplicația calyra estimează caloriile și proteinele dintr-o poză a farfuriei mele"
+    ],
+    "chute": "somon, orez și o legumă sunt de ajuns ca să începi"
+   },
+   "hu": {
+    "nom": "halsütés otthon",
+    "accroche": "oldalanként négy perc, _semmi görgetés_",
+    "colonne": [
+     "a forró serpenyő teljes figyelmet kér, így az agyad nem kalandozik el tíz másik fülre",
+     "_pro tip_: a calyra alkalmazás egy fotóból megbecsüli a tányérom kalóriáit és fehérjéjét"
+    ],
+    "chute": "lazac, rizs és egy zöldség elég a kezdéshez"
+   },
+   "sr": {
+    "nom": "riba kod kuće",
+    "accroche": "četiri minuta po strani, _bez skrolovanja_",
+    "colonne": [
+     "vrel tiganj traži svu tvoju pažnju, pa mozak ne odluta na deset drugih tabova",
+     "_pro tip_: aplikacija calyra proceni kalorije i proteine iz jedne slike mog tanjira"
+    ],
+    "chute": "losos, pirinač i jedno povrće su dovoljni za početak"
+   },
+   "pt-BR": {
+    "nom": "peixe em casa",
+    "accroche": "quatro minutos de cada lado, _sem rolar_",
+    "colonne": [
+     "uma frigideira quente pede toda a sua atenção, então o cérebro não foge para dez abas",
+     "_dica_: o app calyra estima as calorias e a proteína a partir de uma foto do meu prato"
+    ],
+    "chute": "salmão, arroz e um legume bastam para começar"
    }
   },
   {

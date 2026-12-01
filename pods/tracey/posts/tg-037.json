@@ -236,6 +236,60 @@
      "_pro tip_: i snap my plate with the calyra app and it estimates the calories and macros"
     ],
     "chute": "a bowl you can eat in ten minutes away from the screen"
+   },
+   "de": {
+    "nom": "ein echtes mittagessen",
+    "accroche": "keine chips _am schreibtisch_",
+    "colonne": [
+     "eine mahlzeit mit protein hält deine energie gleichmäßig, statt am nachmittag zu steigen und abzustürzen",
+     "_pro tipp_: ich fotografiere meinen teller mit der calyra-app, sie schätzt kalorien und makros"
+    ],
+    "chute": "eine bowl, in zehn minuten gegessen, weg vom bildschirm"
+   },
+   "bg": {
+    "nom": "истински обяд",
+    "accroche": "не чипс _на бюрото_",
+    "colonne": [
+     "храна с протеин държи енергията ти равна, вместо да скача и да се срива следобед",
+     "_съвет_: снимам чинията си с приложението calyra и то оценява калориите и макросите"
+    ],
+    "chute": "купа, която изяждаш за десет минути далеч от екрана"
+   },
+   "ro": {
+    "nom": "un prânz adevărat",
+    "accroche": "nu chipsuri _la birou_",
+    "colonne": [
+     "o masă cu proteină îți ține energia constantă în loc să urce și să cadă după-amiaza",
+     "_sfat_: îmi fotografiez farfuria cu aplicația calyra și ea estimează caloriile și macro-urile"
+    ],
+    "chute": "un bol pe care îl mănânci în zece minute, departe de ecran"
+   },
+   "hu": {
+    "nom": "egy igazi ebéd",
+    "accroche": "nem chips _az asztalodnál_",
+    "colonne": [
+     "egy fehérjés étel egyenletesen tartja az energiád, nem ugrik meg és zuhan délután",
+     "_pro tip_: lefotózom a tányérom a calyra alkalmazással, és megbecsüli a kalóriákat és a makrókat"
+    ],
+    "chute": "egy tál, amit tíz perc alatt megeszel a képernyőtől távol"
+   },
+   "sr": {
+    "nom": "pravi ručak",
+    "accroche": "ne čips _za stolom_",
+    "colonne": [
+     "obrok sa proteinom drži energiju ravnom umesto da skače i pada popodne",
+     "_pro tip_: slikam tanjir aplikacijom calyra i ona proceni kalorije i makroe"
+    ],
+    "chute": "činija koju pojedeš za deset minuta, daleko od ekrana"
+   },
+   "pt-BR": {
+    "nom": "um almoço real",
+    "accroche": "não salgadinho _na sua mesa_",
+    "colonne": [
+     "uma refeição com proteína mantém a energia estável em vez de subir e cair à tarde",
+     "_dica_: eu fotografo meu prato com o app calyra e ele estima as calorias e os macros"
+    ],
+    "chute": "uma tigela para comer em dez minutos longe da tela"
    }
   },
   {

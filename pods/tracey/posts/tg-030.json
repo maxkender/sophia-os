@@ -488,6 +488,60 @@
      "_pro tip_: the calyra app estimates the calories and protein from one photo of my plate"
     ],
     "chute": "one tray of meat, one of vegetables, one pot of grains"
+   },
+   "de": {
+    "nom": "meal prep am sonntag",
+    "accroche": "einmal kochen, _die ganze woche_ essen",
+    "colonne": [
+     "ein sonntags-vorrat heißt fünf entscheidungen weniger an tagen, an denen dein kopf schon müde ist",
+     "_pro tipp_: die calyra-app schätzt kalorien und protein aus einem foto meines tellers"
+    ],
+    "chute": "ein blech fleisch, eins gemüse, ein topf getreide"
+   },
+   "bg": {
+    "nom": "неделен meal prep",
+    "accroche": "готвиш веднъж, _ядеш цяла седмица_",
+    "colonne": [
+     "неделната партида значи пет решения по-малко в дните, когато мозъкът ти вече е уморен",
+     "_съвет_: приложението calyra оценява калориите и протеина от една снимка на чинията ми"
+    ],
+    "chute": "тава месо, тава зеленчуци и тенджера зърнени"
+   },
+   "ro": {
+    "nom": "meal prep duminica",
+    "accroche": "gătești o dată, _mănânci toată săptămâna_",
+    "colonne": [
+     "o tură de duminică înseamnă cinci decizii mai puțin în zilele în care creierul e deja obosit",
+     "_sfat_: aplicația calyra estimează caloriile și proteinele dintr-o poză a farfuriei mele"
+    ],
+    "chute": "o tavă de carne, una de legume, o oală de cereale"
+   },
+   "hu": {
+    "nom": "vasárnapi meal prep",
+    "accroche": "főzz egyszer, _egyél egész héten_",
+    "colonne": [
+     "egy vasárnapi adag öt döntéssel kevesebb azokon a napokon, amikor az agyad már fáradt",
+     "_pro tip_: a calyra alkalmazás egy fotóból megbecsüli a tányérom kalóriáit és fehérjéjét"
+    ],
+    "chute": "egy tepsi hús, egy tepsi zöldség, egy fazék gabona"
+   },
+   "sr": {
+    "nom": "nedeljni meal prep",
+    "accroche": "skuvaj jednom, _jedi celu nedelju_",
+    "colonne": [
+     "nedeljna tura znači pet odluka manje u danima kad je mozak već umoran",
+     "_pro tip_: aplikacija calyra proceni kalorije i proteine iz jedne slike mog tanjira"
+    ],
+    "chute": "pleh mesa, pleh povrća, lonac žitarica"
+   },
+   "pt-BR": {
+    "nom": "meal prep de domingo",
+    "accroche": "cozinhe uma vez, _coma a semana_",
+    "colonne": [
+     "um lote no domingo são cinco decisões a menos nos dias em que o cérebro já está cansado",
+     "_dica_: o app calyra estima as calorias e a proteína a partir de uma foto do meu prato"
+    ],
+    "chute": "uma assadeira de carne, uma de legumes, uma panela de grãos"
    }
   },
   {

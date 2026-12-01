@@ -180,6 +180,60 @@
      "_pro tip_: the calyra app estimates the calories and protein from one photo of my plate"
     ],
     "chute": "one pan, one plate, one podcast if you want"
+   },
+   "de": {
+    "nom": "für sich selbst kochen",
+    "accroche": "ein date _mit dir selbst_",
+    "colonne": [
+     "allein kochen ist ruhige fokuszeit, niemand redet, nur eine aufgabe mit klarem ende",
+     "_pro tipp_: die calyra-app schätzt kalorien und protein aus einem foto meines tellers"
+    ],
+    "chute": "eine pfanne, ein teller, ein podcast, wenn du willst"
+   },
+   "bg": {
+    "nom": "готвене за един",
+    "accroche": "среща _със себе си_",
+    "colonne": [
+     "да готвиш сам е тихо време за фокус, никой не говори, само една задача с ясен край",
+     "_съвет_: приложението calyra оценява калориите и протеина от една снимка на чинията ми"
+    ],
+    "chute": "един тиган, една чиния, един подкаст, ако искаш"
+   },
+   "ro": {
+    "nom": "să gătești pentru unul",
+    "accroche": "o întâlnire _cu tine_",
+    "colonne": [
+     "să gătești singur e timp liniștit de focus, nimeni nu vorbește, doar o sarcină cu final clar",
+     "_sfat_: aplicația calyra estimează caloriile și proteinele dintr-o poză a farfuriei mele"
+    ],
+    "chute": "o tigaie, o farfurie, un podcast dacă vrei"
+   },
+   "hu": {
+    "nom": "főzés egy főre",
+    "accroche": "randi _önmagaddal_",
+    "colonne": [
+     "egyedül főzni csendes fókuszidő, senki nem beszél, csak egy feladat világos véggel",
+     "_pro tip_: a calyra alkalmazás egy fotóból megbecsüli a tányérom kalóriáit és fehérjéjét"
+    ],
+    "chute": "egy serpenyő, egy tányér, ha kell, egy podcast"
+   },
+   "sr": {
+    "nom": "kuvanje za jednog",
+    "accroche": "večera _sa samim sobom_",
+    "colonne": [
+     "kuvanje u samoći je tiho vreme fokusa, niko ne priča, samo jedan zadatak sa jasnim krajem",
+     "_pro tip_: aplikacija calyra proceni kalorije i proteine iz jedne slike mog tanjira"
+    ],
+    "chute": "jedan tiganj, jedan tanjir, podkast ako želiš"
+   },
+   "pt-BR": {
+    "nom": "cozinhar para um",
+    "accroche": "um encontro _com você mesmo_",
+    "colonne": [
+     "cozinhar sozinho é tempo de foco tranquilo, ninguém falando, só uma tarefa com fim claro",
+     "_dica_: o app calyra estima as calorias e a proteína a partir de uma foto do meu prato"
+    ],
+    "chute": "uma panela, um prato, um podcast se quiser"
    }
   },
   {

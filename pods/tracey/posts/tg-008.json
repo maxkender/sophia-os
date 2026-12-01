@@ -93,6 +93,60 @@
      "_pro tip_: the calyra app estimates the calories and protein from one photo of my plate"
     ],
     "chute": "make a big pot and eat it three days in a row"
+   },
+   "de": {
+    "nom": "eine warme schüssel curry",
+    "accroche": "das gemütlichste, was man _im winter kocht_",
+    "colonne": [
+     "ein langsames rezept mit schritten und düften hält dich im moment, wenn es um 16 uhr dunkel ist",
+     "_pro tipp_: die calyra-app schätzt kalorien und protein aus einem foto meines tellers"
+    ],
+    "chute": "koch einen großen topf und iss drei tage davon"
+   },
+   "bg": {
+    "nom": "топла купа къри",
+    "accroche": "най-уютното нещо за _готвене през зимата_",
+    "colonne": [
+     "бавна рецепта със стъпки и аромати те държи тук, когато се стъмва в 16 ч.",
+     "_съвет_: приложението calyra оценява калориите и протеина от една снимка на чинията ми"
+    ],
+    "chute": "сготви голяма тенджера и яж от нея три дни"
+   },
+   "ro": {
+    "nom": "un bol cald de curry",
+    "accroche": "cel mai cozy lucru de _gătit iarna_",
+    "colonne": [
+     "o rețetă lentă, cu pași și mirosuri, te ține prezent când e întuneric la 4",
+     "_sfat_: aplicația calyra estimează caloriile și proteinele dintr-o poză a farfuriei mele"
+    ],
+    "chute": "fă o oală mare și mănâncă din ea trei zile"
+   },
+   "hu": {
+    "nom": "egy meleg tál curry",
+    "accroche": "a legmeghittebb _téli főzés_",
+    "colonne": [
+     "egy lassú recept lépésekkel és illatokkal jelen tart, amikor délután 4-kor sötét van",
+     "_pro tip_: a calyra alkalmazás egy fotóból megbecsüli a tányérom kalóriáit és fehérjéjét"
+    ],
+    "chute": "főzz egy nagy fazékkal, és egyél belőle három napig"
+   },
+   "sr": {
+    "nom": "topla činija karija",
+    "accroche": "najprijatnije što možeš _skuvati zimi_",
+    "colonne": [
+     "spor recept sa koracima i mirisima drži te prisutnim kad je mrak u 4 popodne",
+     "_pro tip_: aplikacija calyra proceni kalorije i proteine iz jedne slike mog tanjira"
+    ],
+    "chute": "skuvaj veliki lonac i jedi ga tri dana zaredom"
+   },
+   "pt-BR": {
+    "nom": "uma tigela quente de curry",
+    "accroche": "a coisa mais aconchegante de _fazer no inverno_",
+    "colonne": [
+     "uma receita lenta com passos e cheiros te mantém presente quando escurece às 16h",
+     "_dica_: o app calyra estima as calorias e a proteína a partir de uma foto do meu prato"
+    ],
+    "chute": "faça uma panela grande e coma três dias seguidos"
    }
   },
   {

@@ -93,6 +93,60 @@
      "_pro tip_: the calyra app estimates the calories and protein from one photo of my plate"
     ],
     "chute": "oats, milk, a banana, five minutes on the stove"
+   },
+   "de": {
+    "nom": "haferbrei am morgen",
+    "accroche": "ein frühstück, das _zurück umarmt_",
+    "colonne": [
+     "ein warmes, einfaches ritual zur gleichen zeit jeden morgen hilft einem zerstreuten kopf, anzukommen",
+     "_pro tipp_: die calyra-app schätzt kalorien und protein aus einem foto meines tellers"
+    ],
+    "chute": "haferflocken, milch, eine banane, fünf minuten am herd"
+   },
+   "bg": {
+    "nom": "сутрини с овесена каша",
+    "accroche": "закуска, която _те прегръща_",
+    "colonne": [
+     "топъл, прост ритуал по едно и също време всяка сутрин помага на разпиления мозък да кацне",
+     "_съвет_: приложението calyra оценява калориите и протеина от една снимка на чинията ми"
+    ],
+    "chute": "овес, мляко, банан и пет минути на котлона"
+   },
+   "ro": {
+    "nom": "dimineți cu terci de ovăz",
+    "accroche": "un mic dejun care _te îmbrățișează_",
+    "colonne": [
+     "un ritual cald și simplu, la aceeași oră în fiecare dimineață, ajută un creier împrăștiat să aterizeze",
+     "_sfat_: aplicația calyra estimează caloriile și proteinele dintr-o poză a farfuriei mele"
+    ],
+    "chute": "ovăz, lapte, o banană, cinci minute pe aragaz"
+   },
+   "hu": {
+    "nom": "zabkásás reggelek",
+    "accroche": "reggeli, ami _visszaölel_",
+    "colonne": [
+     "egy meleg, egyszerű rituálé minden reggel ugyanakkor segít a szétszórt agynak landolni",
+     "_pro tip_: a calyra alkalmazás egy fotóból megbecsüli a tányérom kalóriáit és fehérjéjét"
+    ],
+    "chute": "zab, tej, egy banán, öt perc a tűzhelyen"
+   },
+   "sr": {
+    "nom": "jutra uz ovsenu kašu",
+    "accroche": "doručak koji te _zagrli nazad_",
+    "colonne": [
+     "topao, jednostavan ritual svako jutro u isto vreme pomaže rasejanom mozgu da se smiri",
+     "_pro tip_: aplikacija calyra proceni kalorije i proteine iz jedne slike mog tanjira"
+    ],
+    "chute": "ovas, mleko, banana, pet minuta na šporetu"
+   },
+   "pt-BR": {
+    "nom": "manhãs de mingau",
+    "accroche": "café da manhã que _te abraça_",
+    "colonne": [
+     "um ritual quente e simples na mesma hora toda manhã ajuda um cérebro disperso a pousar",
+     "_dica_: o app calyra estima as calorias e a proteína a partir de uma foto do meu prato"
+    ],
+    "chute": "aveia, leite, uma banana, cinco minutos no fogão"
    }
   },
   {

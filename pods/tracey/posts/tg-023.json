@@ -180,6 +180,60 @@
      "_pro tip_: i snap my plate with the calyra app and it estimates the calories and macros"
     ],
     "chute": "write your guess, then compare after"
+   },
+   "de": {
+    "nom": "den teller schätzen",
+    "accroche": "ein spiel _dreimal am tag_",
+    "colonne": [
+     "schätz das protein, bevor du nachschaust: sofortiges feedback ist genau das, was ein gelangweiltes gehirn liebt",
+     "_pro tipp_: ich fotografiere meinen teller mit der calyra-app, sie schätzt kalorien und makros"
+    ],
+    "chute": "schreib deine schätzung auf und vergleich danach"
+   },
+   "bg": {
+    "nom": "познай чинията си",
+    "accroche": "игра _три пъти на ден_",
+    "colonne": [
+     "познай протеина, преди да провериш: мигновената обратна връзка е точно каквото обича отегченият мозък",
+     "_съвет_: снимам чинията си с приложението calyra и то оценява калориите и макросите"
+    ],
+    "chute": "запиши предположението си и после сравни"
+   },
+   "ro": {
+    "nom": "să-ți ghicești farfuria",
+    "accroche": "un joc de _trei ori pe zi_",
+    "colonne": [
+     "ghicește proteina înainte să verifici: feedbackul imediat e chiar ce iubește un creier plictisit",
+     "_sfat_: îmi fotografiez farfuria cu aplicația calyra și ea estimează caloriile și macro-urile"
+    ],
+    "chute": "scrie ce ai ghicit, apoi compară"
+   },
+   "hu": {
+    "nom": "tippeld meg a tányérod",
+    "accroche": "egy játék _naponta háromszor_",
+    "colonne": [
+     "tippeld meg a fehérjét, mielőtt megnézed: az azonnali visszajelzést imádja az unatkozó agy",
+     "_pro tip_: lefotózom a tányérom a calyra alkalmazással, és megbecsüli a kalóriákat és a makrókat"
+    ],
+    "chute": "írd le a tipped, aztán hasonlítsd össze"
+   },
+   "sr": {
+    "nom": "pogađanje tanjira",
+    "accroche": "igra koju igraš _tri puta dnevno_",
+    "colonne": [
+     "pogodi protein pre nego što proveriš: trenutnu povratnu informaciju mozak koji se dosađuje obožava",
+     "_pro tip_: slikam tanjir aplikacijom calyra i ona proceni kalorije i makroe"
+    ],
+    "chute": "zapiši procenu, pa uporedi posle"
+   },
+   "pt-BR": {
+    "nom": "adivinhar o prato",
+    "accroche": "um jogo que você joga _três vezes por dia_",
+    "colonne": [
+     "chute a proteína antes de conferir: retorno imediato é tudo que um cérebro entediado ama",
+     "_dica_: eu fotografo meu prato com o app calyra e ele estima as calorias e os macros"
+    ],
+    "chute": "anote o chute e compare depois"
    }
   },
   {

@@ -11,13 +11,19 @@
   "en": "winter habits ranked for optimal health",
   "it": "tierlist dell'inverno per una salute ottimale",
   "hu": "téli tierlist az optimális egészségért",
-  "sr": "zimska tierlista za optimalno zdravlje"
+  "sr": "zimska tierlista za optimalno zdravlje",
+  "ro": "obiceiuri de iarnă clasate pentru o sănătate optimă",
+  "de": "winter-gewohnheiten im ranking für optimale gesundheit",
+  "tr": "optimal sağlık için kış alışkanlıkları sıralaması"
  },
  "legendes": {
   "en": "how you spend the dark months matters ❄️ #winter #health #biohacking #running #wellness",
   "it": "come passi i mesi bui conta ❄️ #inverno #salute #benessere #corsa #biohacking",
   "hu": "számít, hogyan töltöd a sötét hónapokat ❄️ #tél #egészség #biohacking #futás #wellness",
-  "sr": "važno je kako provodiš mračne mesece ❄️ #zima #zdravlje #biohacking #trčanje #wellness"
+  "sr": "važno je kako provodiš mračne mesece ❄️ #zima #zdravlje #biohacking #trčanje #wellness",
+  "ro": "cum petreci lunile întunecate contează ❄️ #iarna #sănătate #biohacking #alergare #wellness",
+  "de": "wie du die dunklen monate verbringst, zählt ❄️ #winter #gesundheit #biohacking #laufen #wellness",
+  "tr": "karanlık ayları nasıl geçirdiğin önemli ❄️ #kış #sağlık #biohacking #koşu #wellness"
  },
  "musique": {
   "titre": "Becha (Sped Up)",
@@ -68,6 +74,27 @@
      "*Optimalno* Zdravlje"
     ],
     "note": "(Naučno zasnovano)"
+   },
+   "ro": {
+    "lignes": [
+     "Tierlist Iarnă",
+     "Sănătate *Optimă*"
+    ],
+    "note": "(Bazat pe știință)"
+   },
+   "de": {
+    "lignes": [
+     "Winter Tierlist",
+     "*Optimal* Gesund"
+    ],
+    "note": "(Wissenschaftlich belegt)"
+   },
+   "tr": {
+    "lignes": [
+     "Kış Tier Listesi",
+     "*Optimal* Sağlık"
+    ],
+    "note": "(Bilime dayalı)"
    }
   },
   {
@@ -106,6 +133,30 @@
     "paragraphes": [
      "Kad je u 7 još mrak, ustajanje deluje nemoguće. Ostajanje u krevetu samo pomera tvoj unutrašnji sat kasnije.",
      "Ustani u uobičajeno vreme i odmah upali jako svetlo."
+    ]
+   },
+   "ro": {
+    "tier": "F",
+    "nom": "În Pat în Diminețile Întunecate",
+    "paragraphes": [
+     "Când e încă întuneric la 7, trezitul pare imposibil. Statul în pat îți împinge ceasul și mai târziu.",
+     "Trezește-te la ora obișnuită și aprinde lumini puternice."
+    ]
+   },
+   "de": {
+    "tier": "F",
+    "nom": "Liegen An Dunklen Morgen",
+    "paragraphes": [
+     "Wenn es um 7 noch dunkel ist, wirkt Aufstehen unmöglich. Im Bett bleiben verschiebt deine innere Uhr nur nach hinten.",
+     "Steh zur gewohnten Zeit auf und mach helles Licht an."
+    ]
+   },
+   "tr": {
+    "tier": "F",
+    "nom": "Karanlık Sabahlarda Yatmak",
+    "paragraphes": [
+     "Saat 7'de hâlâ karanlıkken kalkmak imkânsız gelir. Yatakta kalmak vücut saatini sadece daha geç iter.",
+     "Her zamanki saatinde kalk ve parlak ışıkları aç."
     ]
    }
   },
@@ -146,6 +197,30 @@
      "Izlaziš po mraku, vraćaš se po mraku. Bez dnevnog svetla unutrašnji sat se pomera, a energija pada.",
      "I 20 minuta napolju za vreme ručka je bolje od bilo kog svetla u kući."
     ]
+   },
+   "ro": {
+    "tier": "F",
+    "nom": "O Săptămână Fără Lumină",
+    "paragraphes": [
+     "Pleci pe întuneric, te întorci pe întuneric. Fără lumina zilei, ceasul intern o ia razna și energia scade.",
+     "Chiar și 20 de minute afară la prânz bat orice lumină din casă."
+    ]
+   },
+   "de": {
+    "tier": "F",
+    "nom": "Eine Woche Ohne Tageslicht",
+    "paragraphes": [
+     "Im Dunkeln raus, im Dunkeln zurück. Ohne Tageslicht driftet deine innere Uhr und deine Energie sinkt.",
+     "Schon 20 Minuten draußen am Mittag schlagen jedes Licht drinnen."
+    ]
+   },
+   "tr": {
+    "tier": "F",
+    "nom": "Gün Işığı Olmayan Bir Hafta",
+    "paragraphes": [
+     "Karanlıkta çık, karanlıkta dön. Gün ışığı olmadan iç saatin kayar ve enerjin düşer.",
+     "Öğlen dışarıda 20 dakika bile içerideki her ışıktan iyidir."
+    ]
    }
   },
   {
@@ -184,6 +259,30 @@
     "paragraphes": [
      "Hladnoća slabi žeđ, pa zimi većina pije manje a da ne primeti.",
      "Topli napici se računaju, ali drži i čašu vode nadohvat ruke."
+    ]
+   },
+   "ro": {
+    "tier": "D",
+    "nom": "Uiți Să Bei Apă",
+    "paragraphes": [
+     "Frigul îți reduce setea, așa că majoritatea beau mai puțin iarna fără să observe.",
+     "Băuturile calde contează, dar ține și apă la îndemână."
+    ]
+   },
+   "de": {
+    "tier": "D",
+    "nom": "Vergessen Zu Trinken",
+    "paragraphes": [
+     "Kälte dämpft den Durst, also trinken die meisten im Winter unbemerkt weniger.",
+     "Heiße Getränke zählen, aber halt etwas Wasser griffbereit."
+    ]
+   },
+   "tr": {
+    "tier": "D",
+    "nom": "Su İçmeyi Unutmak",
+    "paragraphes": [
+     "Soğuk hava susuzluk hissini köreltir, bu yüzden çoğu insan kışın fark etmeden daha az içer.",
+     "Sıcak içecekler sayılır ama yanında biraz su tut."
     ]
    }
   },
@@ -224,6 +323,30 @@
      "Ušuškane večeri su lepe, ali nedelje na kauču znače da se do proleća jedva krećeš.",
      "Zadrži ušuškane večeri. Samo ne sve."
     ]
+   },
+   "ro": {
+    "tier": "D",
+    "nom": "Canapeaua în Fiecare Seară",
+    "paragraphes": [
+     "Serile cozy sunt minunate, dar săptămâni întregi pe canapea înseamnă că abia te miști până în primăvară.",
+     "Păstrează serile cozy. Doar nu pe toate."
+    ]
+   },
+   "de": {
+    "tier": "D",
+    "nom": "Jeden Abend Das Sofa",
+    "paragraphes": [
+     "Gemütliche Abende sind toll, aber ganze Wochen auf dem Sofa heißen kaum Bewegung bis zum Frühling.",
+     "Behalte die gemütlichen Abende. Nur nicht jeden."
+    ]
+   },
+   "tr": {
+    "tier": "D",
+    "nom": "Her Gece Kanepe",
+    "paragraphes": [
+     "Sıcacık akşamlar harika ama koca haftalar kanepede, vücudunun bahara kadar zar zor hareket etmesi demek.",
+     "Sıcacık geceleri koru. Sadece hepsini değil."
+    ]
    }
   },
   {
@@ -262,6 +385,30 @@
     "paragraphes": [
      "Toplo, suvo i bez leda. Savršeno da ne staneš ni u najgorim danima.",
      "Ali propuštaš dnevno svetlo koje ti zimi najviše treba."
+    ]
+   },
+   "ro": {
+    "tier": "C",
+    "nom": "Bandă Toată Iarna",
+    "paragraphes": [
+     "Cald, uscat și ferit de polei. Perfectă ca să-ți continui alergările în cele mai rele zile.",
+     "Dar pierzi lumina zilei de care ai cea mai mare nevoie iarna."
+    ]
+   },
+   "de": {
+    "tier": "C",
+    "nom": "Den Ganzen Winter Laufband",
+    "paragraphes": [
+     "Warm, trocken und sicher vor Glätte. Perfekt, um an den schlimmsten Tagen weiterzulaufen.",
+     "Aber dir fehlt das Tageslicht, das du im Winter am meisten brauchst."
+    ]
+   },
+   "tr": {
+    "tier": "C",
+    "nom": "Bütün Kış Koşu Bandı",
+    "paragraphes": [
+     "Sıcak, kuru ve buzdan güvende. En kötü günlerde koşularını sürdürmek için mükemmel.",
+     "Ama kışın en çok ihtiyacın olan gün ışığını kaçırırsın."
     ]
    }
   },
@@ -302,6 +449,30 @@
      "Kiša kroz prozor izgleda gore nego napolju. Posle deset minuta već ti je toplo.",
      "Posle osuši patike. To je jedina prava cena."
     ]
+   },
+   "ro": {
+    "tier": "B",
+    "nom": "Alergat în Ploaie",
+    "paragraphes": [
+     "Ploaia arată mai rău de la geam decât se simte afară. După zece minute, ți-e cald.",
+     "Usucă-ți pantofii după. Ăsta e singurul cost real."
+    ]
+   },
+   "de": {
+    "tier": "B",
+    "nom": "Laufen Im Regen",
+    "paragraphes": [
+     "Regen sieht vom Fenster schlimmer aus, als er sich draußen anfühlt. Nach zehn Minuten ist dir warm.",
+     "Trockne danach die Schuhe. Das ist der einzige echte Preis."
+    ]
+   },
+   "tr": {
+    "tier": "B",
+    "nom": "Yağmurda Koşmak",
+    "paragraphes": [
+     "Yağmur pencereden dışarıda hissettirdiğinden daha kötü görünür. On dakika sonra ısınırsın.",
+     "Sonra ayakkabılarını kurula. Tek gerçek bedel bu."
+    ]
    }
   },
   {
@@ -341,6 +512,30 @@
      "Obuci se kao da je 10 stepeni toplije. Kreneš malo prozebao i zagreješ se za par minuta.",
      "Kapa i rukavice rade ostalo. Hladnoća nije izgovor."
     ]
+   },
+   "ro": {
+    "tier": "B",
+    "nom": "Îmbrăcat în Straturi",
+    "paragraphes": [
+     "Îmbracă-te ca pentru 10 grade în plus. Pornești puțin înfrigurat și te încălzești repede.",
+     "Căciula și mănușile fac restul. Frigul nu e o scuză."
+    ]
+   },
+   "de": {
+    "tier": "B",
+    "nom": "Zwiebelprinzip",
+    "paragraphes": [
+     "Zieh dich an, als wäre es 10 Grad wärmer. Du startest etwas kalt und wirst nach ein paar Minuten warm.",
+     "Mütze und Handschuhe erledigen den Rest. Kälte ist keine Ausrede."
+    ]
+   },
+   "tr": {
+    "tier": "B",
+    "nom": "Katmanlı Giyinmek",
+    "paragraphes": [
+     "Hava 10 derece daha sıcakmış gibi giyin. Biraz üşüyerek başlar, birkaç dakika sonra ısınırsın.",
+     "Bere ve eldiven gerisini halleder. Soğuk bir bahane değil."
+    ]
    }
   },
   {
@@ -379,6 +574,30 @@
     "paragraphes": [
      "U podne je zimsko svetlo najjače. Kratka šetnja tada daje više svetla od celog dana u kući.",
      "Nije S samo zato što ti trčanje daje i svetlo i kardio."
+    ]
+   },
+   "ro": {
+    "tier": "A",
+    "nom": "O Plimbare la Prânz",
+    "paragraphes": [
+     "La prânz lumina de iarnă e cea mai puternică. O plimbare scurtă atunci îți dă mai multă lumină decât o zi în casă.",
+     "Ratează nivelul S doar pentru că o alergare îți dă și lumina, și cardio."
+    ]
+   },
+   "de": {
+    "tier": "A",
+    "nom": "Ein Spaziergang Am Mittag",
+    "paragraphes": [
+     "Mittags ist das Winterlicht am stärksten. Ein kurzer Spaziergang gibt dir mehr Tageslicht als ein Tag drinnen.",
+     "Nur kein S, weil ein Lauf dir Licht und Ausdauer gibt."
+    ]
+   },
+   "tr": {
+    "tier": "A",
+    "nom": "Öğle Yürüyüşü",
+    "paragraphes": [
+     "Kış ışığı en güçlü öğlen olur. O saatte kısa bir yürüyüş, içeride geçen bir günden daha çok gün ışığı verir.",
+     "S tier'ı sadece koşu ışığı ve kardiyoyu birlikte verdiği için kaçırıyor."
     ]
    }
   },
@@ -420,6 +639,30 @@
      "Hladni meseci vuku ka hrani za utehu. Topla činija sa pirinčem i proteinima drži te sitim i stabilnim.",
      "Aplikacija Calyra mi pokaže šta je u činiji, pa se zimska hrana za utehu ne gomila neprimetno."
     ]
+   },
+   "ro": {
+    "tier": "S",
+    "nom": "Mese Calde și Proteice",
+    "paragraphes": [
+     "Lunile reci te împing spre mâncarea de consolare. Un bol cald cu orez și proteine te ține sătul și constant.",
+     "Aplicația Calyra îmi arată ce e în bol, așa că mâncarea de iarnă nu se adună pe nesimțite."
+    ]
+   },
+   "de": {
+    "tier": "S",
+    "nom": "Warme Eiweißreiche Mahlzeiten",
+    "paragraphes": [
+     "Die kalten Monate ziehen dich zu Wohlfühlessen. Eine warme Bowl mit Reis und Eiweiß macht satt und gibt stabile Energie.",
+     "Die Calyra-App zeigt mir, was in meiner Bowl ist, so summiert sich das Winteressen nicht heimlich."
+    ]
+   },
+   "tr": {
+    "tier": "S",
+    "nom": "Sıcak, Proteinli Öğünler",
+    "paragraphes": [
+     "Soğuk aylar seni teselli yemeklerine iter. Pirinçli ve proteinli sıcak bir kase seni tok ve dengede tutar.",
+     "Calyra uygulaması kasemde ne olduğunu gösteriyor, böylece kış yemekleri sessizce birikmiyor."
+    ]
    }
   },
   {
@@ -458,6 +701,30 @@
     "paragraphes": [
      "Mračna jutra mame na duže spavanje. Stalno vreme buđenja ne da satu da klizi cele zime.",
      "Svaka druga navika je lakša kad ova stoji."
+    ]
+   },
+   "ro": {
+    "tier": "S",
+    "nom": "Aceeași Oră de Trezire",
+    "paragraphes": [
+     "Diminețile întunecate te îmbie să dormi mai mult. O oră fixă de trezire îți oprește ceasul să alunece tot sezonul.",
+     "Orice alt obicei devine mai ușor când ăsta rezistă."
+    ]
+   },
+   "de": {
+    "tier": "S",
+    "nom": "Gleiche Aufstehzeit",
+    "paragraphes": [
+     "Dunkle Morgen verführen zum Ausschlafen. Eine feste Aufstehzeit hält deine Uhr die ganze Saison stabil.",
+     "Jede andere Gewohnheit wird leichter, wenn diese hält."
+    ]
+   },
+   "tr": {
+    "tier": "S",
+    "nom": "Aynı Uyanma Saati",
+    "paragraphes": [
+     "Karanlık sabahlar uyumaya ayartır. Sabit bir uyanma saati, saatinin bütün sezon kaymasını önler.",
+     "Bu tutunca diğer her alışkanlık kolaylaşır."
     ]
    }
   }

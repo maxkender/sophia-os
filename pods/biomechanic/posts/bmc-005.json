@@ -11,13 +11,19 @@
   "en": "recovery habits ranked for optimal health",
   "it": "tierlist del recupero per una salute ottimale",
   "hu": "regeneráció tierlist az optimális egészségért",
-  "sr": "tierlista oporavka za optimalno zdravlje"
+  "sr": "tierlista oporavka za optimalno zdravlje",
+  "ro": "obiceiuri de recuperare clasate pentru o sănătate optimă",
+  "de": "erholungs-gewohnheiten im ranking für optimale gesundheit",
+  "tr": "optimal sağlık için toparlanma alışkanlıkları sıralaması"
  },
  "legendes": {
   "en": "recovery is where you actually get fitter 🛌 #recovery #running #health #biohacking #fitness",
   "it": "è nel recupero che migliori davvero 🛌 #recupero #corsa #salute #fitness #biohacking",
   "hu": "a pihenésben leszel igazán fittebb 🛌 #regeneráció #futás #egészség #biohacking #fitness",
-  "sr": "u oporavku zaista napreduješ 🛌 #oporavak #trčanje #zdravlje #biohacking #fitnes"
+  "sr": "u oporavku zaista napreduješ 🛌 #oporavak #trčanje #zdravlje #biohacking #fitnes",
+  "ro": "în recuperare chiar progresezi 🛌 #recuperare #alergare #sănătate #biohacking #fitness",
+  "de": "in der erholung wirst du wirklich fitter 🛌 #erholung #laufen #gesundheit #biohacking #fitness",
+  "tr": "asıl formda olduğun yer toparlanma 🛌 #toparlanma #koşu #sağlık #biohacking #fitness"
  },
  "musique": {
   "titre": "Becha (Sped Up)",
@@ -69,6 +75,27 @@
      "*Optimalno* Zdravlje"
     ],
     "note": "(Naučno zasnovano)"
+   },
+   "ro": {
+    "lignes": [
+     "Tierlist Recuperare",
+     "Sănătate *Optimă*"
+    ],
+    "note": "(Bazat pe știință)"
+   },
+   "de": {
+    "lignes": [
+     "Erholung Tierlist",
+     "*Optimal* Gesund"
+    ],
+    "note": "(Wissenschaftlich belegt)"
+   },
+   "tr": {
+    "lignes": [
+     "Toparlanma Tierlist",
+     "*Optimal* Sağlık"
+    ],
+    "note": "(Bilime dayalı)"
    }
   },
   {
@@ -107,6 +134,30 @@
     "paragraphes": [
      "Telo ne napreduje tokom treninga. Prilagođava se u satima i danima posle, kad popravlja ono što je trening razgradio.",
      "Teško svaki dan znači da ti ti sati nikad ne dođu. Više truda, manje napretka."
+    ]
+   },
+   "ro": {
+    "tier": "F",
+    "nom": "Antrenament Greu Zilnic",
+    "paragraphes": [
+     "Corpul nu devine mai în formă în timpul sesiunii. Se adaptează în orele și zilele de după, când repară ce a stricat antrenamentul.",
+     "Greu în fiecare zi înseamnă că nu primești niciodată acele ore. Mai mult efort, mai puțin progres."
+    ]
+   },
+   "de": {
+    "tier": "F",
+    "nom": "Jeden Tag Hart Trainieren",
+    "paragraphes": [
+     "Dein Körper wird im Training nicht fitter. Er passt sich in den Stunden und Tagen danach an, wenn er repariert, was das Training beansprucht hat.",
+     "Jeden Tag hart heißt, du bekommst diese Stunden nie. Mehr Aufwand, weniger Fortschritt."
+    ]
+   },
+   "tr": {
+    "tier": "F",
+    "nom": "Her Gün Sert Antrenman",
+    "paragraphes": [
+     "Vücudun seans sırasında formda olmaz. Antrenmanın yıprattığını onardığı sonraki saatlerde ve günlerde uyum sağlar.",
+     "Her gün sert demek o saatleri hiç almamak demek. Daha çok efor, daha az gelişim."
     ]
    }
   },
@@ -147,6 +198,30 @@
      "Većina popravke se dešava dok spavaš. Skrati san i sutradan plaćaju mišići, raspoloženje i fokus.",
      "Nijedan trik sa ove liste ne nadoknađuje kratku noć."
     ]
+   },
+   "ro": {
+    "tier": "F",
+    "nom": "Sub Șase Ore de Somn",
+    "paragraphes": [
+     "Mare parte din reparații se întâmplă în somn. Dacă îl scurtezi, mușchii, starea și concentrarea plătesc a doua zi.",
+     "Niciun truc de recuperare de aici nu compensează o noapte scurtă."
+    ]
+   },
+   "de": {
+    "tier": "F",
+    "nom": "Unter Sechs Stunden Schlaf",
+    "paragraphes": [
+     "Der Großteil der Reparatur passiert im Schlaf. Kürzt du ihn, zahlen Muskeln, Laune und Konzentration am nächsten Tag.",
+     "Kein Erholungstrick hier gleicht eine kurze Nacht aus."
+    ]
+   },
+   "tr": {
+    "tier": "F",
+    "nom": "Altı Saatten Az Uyku",
+    "paragraphes": [
+     "Onarım işinin çoğu sen uyurken olur. Kısa kesersen kasların, ruh halin ve odağın ertesi gün bunun bedelini öder.",
+     "Buradaki hiçbir toparlanma numarası kısa bir geceyi telafi edemez."
+    ]
    }
   },
   {
@@ -185,6 +260,30 @@
     "paragraphes": [
      "Posle treninga mišićima trebaju proteini i ugljeni hidrati. Ledena kafa im ne daje gotovo ništa.",
      "U redu kao poslastica. U D je kad je to jedino do večere."
+    ]
+   },
+   "ro": {
+    "tier": "D",
+    "nom": "Cafea în Loc de Masă",
+    "paragraphes": [
+     "După antrenament, mușchii au nevoie de proteine și carbohidrați ca să se refacă. O cafea cu gheață nu le dă aproape nimic.",
+     "E ok ca răsfăț. Ajunge în D când e singurul lucru până la cină."
+    ]
+   },
+   "de": {
+    "tier": "D",
+    "nom": "Kaffee Statt Mahlzeit",
+    "paragraphes": [
+     "Nach dem Training brauchen deine Muskeln Eiweiß und Kohlenhydrate zum Aufbauen und Auffüllen. Ein Eiskaffee gibt ihnen fast nichts davon.",
+     "Als Genuss okay. In D, wenn es bis zum Abendessen das Einzige ist."
+    ]
+   },
+   "tr": {
+    "tier": "D",
+    "nom": "Öğün Yerine Kahve",
+    "paragraphes": [
+     "Antrenmandan sonra kasların yeniden yapılanmak ve dolmak için protein ve karbonhidrata ihtiyaç duyar. Buzlu bir kahve onlara neredeyse hiçbir şey vermez.",
+     "Ara sıra sorun değil. Akşam yemeğine kadar tek aldığın şey olunca D'ye düşer."
     ]
    }
   },
@@ -225,6 +324,30 @@
      "Potpun odmor deluje kao oporavak, ali ležanje ceo dan te sutradan ostavi ukočenijim.",
      "Dani odmora bolje rade uz malo laganog kretanja."
     ]
+   },
+   "ro": {
+    "tier": "D",
+    "nom": "O Zi Întreagă pe Canapea",
+    "paragraphes": [
+     "Odihna totală pare recuperare, dar statul nemișcat toată ziua te lasă mai rigid și mai greoi a doua zi.",
+     "Zilele de pauză merg mai bine cu puțină mișcare ușoară."
+    ]
+   },
+   "de": {
+    "tier": "D",
+    "nom": "Ein Ganzer Tag Auf Dem Sofa",
+    "paragraphes": [
+     "Totale Ruhe fühlt sich nach Erholung an, aber den ganzen Tag liegen macht dich am nächsten Morgen steifer und schwerer.",
+     "Ruhetage wirken besser mit etwas sanfter Bewegung."
+    ]
+   },
+   "tr": {
+    "tier": "D",
+    "nom": "Bütün Gün Kanepede",
+    "paragraphes": [
+     "Tam dinlenme toparlanma gibi gelir ama bütün gün hareketsiz yatmak ertesi sabah seni daha sert ve ağır bırakır.",
+     "Dinlenme günleri biraz hafif hareketle daha iyi işler."
+    ]
    }
   },
   {
@@ -263,6 +386,30 @@
     "paragraphes": [
      "Hladna voda može da ublaži upalu mišića i osveži te posle teškog treninga.",
      "Odmah posle svakog treninga može da umanji deo napretka. Prijatno, ne neophodno."
+    ]
+   },
+   "ro": {
+    "tier": "C",
+    "nom": "Băi în Apă Rece",
+    "paragraphes": [
+     "Apa rece poate calma febra musculară și te face să te simți iar proaspăt după o sesiune grea.",
+     "Folosită după fiecare antrenament, poate reduce din câștigurile pentru care ai muncit. Plăcută, nu esențială."
+    ]
+   },
+   "de": {
+    "tier": "C",
+    "nom": "Eisbäder",
+    "paragraphes": [
+     "Kaltes Wasser kann Muskelkater lindern und dich nach einer harten Einheit wieder frisch fühlen lassen.",
+     "Direkt nach jedem Training kann es einen Teil des Trainingseffekts dämpfen. Nett, nicht nötig."
+    ]
+   },
+   "tr": {
+    "tier": "C",
+    "nom": "Buz Banyosu",
+    "paragraphes": [
+     "Soğuk su ağrıyı hafifletebilir ve sert bir seanstan sonra yeniden zinde hissettirebilir.",
+     "Her antrenmandan hemen sonra yapılırsa, çalıştığın kazanımların bir kısmını köreltebilir. Güzel, şart değil."
     ]
    }
   },
@@ -303,6 +450,30 @@
      "Par minuta istezanja te opusti i olakša početak sledećeg treninga.",
      "Prija, ali samo po sebi pomaže oporavku mnogo manje nego što se misli."
     ]
+   },
+   "ro": {
+    "tier": "C",
+    "nom": "Stretching",
+    "paragraphes": [
+     "Câteva minute de întinderi te ajută să te simți relaxat și fac următoarea sesiune mai ușor de început.",
+     "E plăcut, dar singur face mult mai puțin pentru recuperare decât cred majoritatea."
+    ]
+   },
+   "de": {
+    "tier": "C",
+    "nom": "Dehnen",
+    "paragraphes": [
+     "Ein paar Minuten Dehnen lockern dich und machen den Start der nächsten Einheit leichter.",
+     "Fühlt sich gut an, bringt allein aber viel weniger für die Erholung, als viele denken."
+    ]
+   },
+   "tr": {
+    "tier": "C",
+    "nom": "Esneme",
+    "paragraphes": [
+     "Birkaç dakikalık esneme gevşek hissetmene yardım eder ve sonraki seansa başlamayı kolaylaştırır.",
+     "İyi hissettirir ama tek başına toparlanmaya çoğu insanın sandığından çok daha az katkı yapar."
+    ]
    }
   },
   {
@@ -341,6 +512,30 @@
     "paragraphes": [
      "Gubiš vodu na svakom treningu, a i blaga dehidracija te ostavi umornim i manje oštrim.",
      "Jednostavno i jeftino. Nije A samo zato što je većina već dovoljno blizu."
+    ]
+   },
+   "ro": {
+    "tier": "B",
+    "nom": "Destulă Apă",
+    "paragraphes": [
+     "Pierzi apă la fiecare sesiune, iar chiar și o deshidratare ușoară te lasă obosit și mai puțin atent.",
+     "Simplu și ieftin. Nu e în A doar pentru că majoritatea se apropie deja destul."
+    ]
+   },
+   "de": {
+    "tier": "B",
+    "nom": "Genug Wasser Trinken",
+    "paragraphes": [
+     "Bei jeder Einheit verlierst du Wasser, und schon leichter Mangel macht dich müde und weniger klar.",
+     "Einfach und günstig. Nur kein A, weil die meisten schon nah genug dran sind."
+    ]
+   },
+   "tr": {
+    "tier": "B",
+    "nom": "Yeterince Su İçmek",
+    "paragraphes": [
+     "Her seansta su kaybedersin ve hafif susuzluk bile seni yorgun ve daha az keskin bırakır.",
+     "Basit ve ucuz. A tier değil çünkü çoğu insan zaten yeterince yaklaşıyor."
     ]
    }
   },
@@ -381,6 +576,30 @@
      "Proteini za gradnju mišića, ugljeni hidrati za punjenje energije. Time se telo oporavlja.",
      "Nije A jer je vreme obroka mnogo manje važno od dobre ishrane tokom dana."
     ]
+   },
+   "ro": {
+    "tier": "B",
+    "nom": "O Masă Adevărată După",
+    "paragraphes": [
+     "Proteine ca să refaci mușchii, carbohidrați ca să-ți refaci energia. Cu asta se recuperează corpul.",
+     "Ratează nivelul A pentru că momentul contează mult mai puțin decât să mănânci bine toată ziua."
+    ]
+   },
+   "de": {
+    "tier": "B",
+    "nom": "Echtes Essen Nach Dem Training",
+    "paragraphes": [
+     "Eiweiß für die Muskeln, Kohlenhydrate für die Energie. Damit erholt sich dein Körper.",
+     "Kein A, weil das Timing viel weniger zählt als gut über den Tag zu essen."
+    ]
+   },
+   "tr": {
+    "tier": "B",
+    "nom": "Antrenman Sonrası Gerçek Öğün",
+    "paragraphes": [
+     "Kas onarmak için protein, enerjini doldurmak için karbonhidrat. Vücudun bununla toparlanır.",
+     "A tier'ı kaçırıyor çünkü zamanlama, gün boyunca iyi beslenmekten çok daha az önemli."
+    ]
    }
   },
   {
@@ -419,6 +638,30 @@
     "paragraphes": [
      "Lagana šetnja pokrene krv kroz umorne noge bez pravog stresa za telo.",
      "Najlakši način za brži oporavak, a izvede te i na dnevno svetlo."
+    ]
+   },
+   "ro": {
+    "tier": "A",
+    "nom": "Plimbări în Zilele de Pauză",
+    "paragraphes": [
+     "O plimbare ușoară pune sângele în mișcare prin picioarele obosite fără să adauge stres real corpului.",
+     "E cel mai ușor mod de a te recupera mai repede și te scoate și la lumina zilei."
+    ]
+   },
+   "de": {
+    "tier": "A",
+    "nom": "Gehen An Ruhetagen",
+    "paragraphes": [
+     "Ein lockerer Spaziergang bringt Blut in müde Beine, ohne echten Stress für den Körper.",
+     "Der einfachste Weg, schneller zu erholen, und du kommst dabei ins Tageslicht."
+    ]
+   },
+   "tr": {
+    "tier": "A",
+    "nom": "Dinlenme Günü Yürüyüşü",
+    "paragraphes": [
+     "Kolay bir yürüyüş, vücuduna gerçek bir stres eklemeden yorgun bacaklarında kanı dolaştırır.",
+     "Daha hızlı toparlanmanın en kolay yolu ve seni gün ışığında dışarı da çıkarır."
     ]
    }
   },
@@ -460,6 +703,30 @@
      "Mišići se obnavljaju ceo dan, ne samo posle treninga. Kad rasporediš proteine kroz obroke, dobiju šta im treba.",
      "Aplikacijom Calyra slikam svaki tanjir i vidim da li sam do večere blizu cilja za proteine."
     ]
+   },
+   "ro": {
+    "tier": "A",
+    "nom": "Proteine la Fiecare Masă",
+    "paragraphes": [
+     "Mușchii se refac toată ziua, nu doar după antrenament. Dacă împarți proteinele pe mese, primesc ce le trebuie.",
+     "Cu aplicația Calyra fotografiez fiecare farfurie și văd dacă sunt aproape de ținta de proteine până la cină."
+    ]
+   },
+   "de": {
+    "tier": "A",
+    "nom": "Eiweiß Bei Jeder Mahlzeit",
+    "paragraphes": [
+     "Deine Muskeln bauen den ganzen Tag auf, nicht nur nach dem Training. Eiweiß über die Mahlzeiten verteilt gibt ihnen, was sie brauchen.",
+     "Mit der Calyra-App fotografiere ich jeden Teller und sehe, ob ich bis zum Abendessen nah an meinem Eiweißziel bin."
+    ]
+   },
+   "tr": {
+    "tier": "A",
+    "nom": "Her Öğünde Protein",
+    "paragraphes": [
+     "Kasların sadece antrenmandan sonra değil, bütün gün yeniden yapılanır. Proteini öğünlerine yaymak onlara ihtiyaçlarını verir.",
+     "Calyra uygulamasıyla her tabağı fotoğraflarım ve akşam yemeğine kadar protein hedefime yakın mıyım görürüm."
+    ]
    }
   },
   {
@@ -498,6 +765,30 @@
     "paragraphes": [
      "U dubokom snu telo luči hormon rasta i obavlja najveći deo popravke.",
      "Ništa na ovoj listi nije ni blizu. Besplatno je i čini svaku drugu naviku boljom."
+    ]
+   },
+   "ro": {
+    "tier": "S",
+    "nom": "Șapte-Nouă Ore de Somn",
+    "paragraphes": [
+     "Somnul profund e momentul în care corpul eliberează hormonul de creștere și face mare parte din reparații.",
+     "Nimic de pe listă nu se apropie și face ca orice alt obicei să meargă mai bine."
+    ]
+   },
+   "de": {
+    "tier": "S",
+    "nom": "Sieben Bis Neun Stunden Schlaf",
+    "paragraphes": [
+     "Im Tiefschlaf schüttet dein Körper Wachstumshormon aus und erledigt den Großteil der Reparatur.",
+     "Nichts auf dieser Liste kommt da ran, und es macht jede andere Gewohnheit wirksamer."
+    ]
+   },
+   "tr": {
+    "tier": "S",
+    "nom": "Yedi Ila Dokuz Saat Uyku",
+    "paragraphes": [
+     "Derin uyku, vücudunun büyüme hormonu salgıladığı ve onarım işinin çoğunu yaptığı zamandır.",
+     "Bu listede hiçbir şey ona yaklaşamaz ve diğer her alışkanlığın daha iyi işlemesini sağlar."
     ]
    }
   }

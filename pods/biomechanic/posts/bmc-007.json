@@ -11,13 +11,19 @@
   "en": "longevity habits ranked for optimal health",
   "it": "tierlist della longevità per una salute ottimale",
   "hu": "hosszú élet tierlist az optimális egészségért",
-  "sr": "tierlista dugovečnosti za optimalno zdravlje"
+  "sr": "tierlista dugovečnosti za optimalno zdravlje",
+  "ro": "obiceiuri de longevitate clasate pentru o sănătate optimă",
+  "de": "langlebigkeits-gewohnheiten im ranking für optimale gesundheit",
+  "tr": "optimal sağlık için uzun ömür alışkanlıkları sıralaması"
  },
  "legendes": {
   "en": "the habits that add years ⏳ #longevity #health #biohacking #running #wellness",
   "it": "le abitudini che ti regalano anni ⏳ #longevità #salute #benessere #corsa #biohacking",
   "hu": "a szokások, amik éveket adnak ⏳ #hosszúélet #egészség #biohacking #futás #wellness",
-  "sr": "navike koje dodaju godine ⏳ #dugovečnost #zdravlje #biohacking #trčanje #wellness"
+  "sr": "navike koje dodaju godine ⏳ #dugovečnost #zdravlje #biohacking #trčanje #wellness",
+  "ro": "obiceiurile care adaugă ani ⏳ #longevitate #sănătate #biohacking #alergare #wellness",
+  "de": "die gewohnheiten, die jahre bringen ⏳ #langlebigkeit #gesundheit #biohacking #laufen #wellness",
+  "tr": "ömre yıl katan alışkanlıklar ⏳ #uzunömür #sağlık #biohacking #koşu #wellness"
  },
  "musique": {
   "titre": "Becha (Sped Up)",
@@ -69,6 +75,27 @@
      "*Optimalno* Zdravlje"
     ],
     "note": "(Naučno zasnovano)"
+   },
+   "ro": {
+    "lignes": [
+     "Tierlist Longevitate",
+     "Sănătate *Optimă*"
+    ],
+    "note": "(Bazat pe știință)"
+   },
+   "de": {
+    "lignes": [
+     "Longevity Tierlist",
+     "*Optimal* Gesund"
+    ],
+    "note": "(Wissenschaftlich belegt)"
+   },
+   "tr": {
+    "lignes": [
+     "Uzun Ömür Tierlist",
+     "*Optimal* Sağlık"
+    ],
+    "note": "(Bilime dayalı)"
    }
   },
   {
@@ -107,6 +134,30 @@
     "paragraphes": [
      "Dugi sati bez kretanja usporavaju metabolizam i slabe mišiće koji te kasnije u životu drže samostalnim.",
      "Jedna je od navika najviše povezanih sa kraćim životom. Prekinuti je je prva pobeda."
+    ]
+   },
+   "ro": {
+    "tier": "F",
+    "nom": "Stat Jos Toată Ziua",
+    "paragraphes": [
+     "Orele lungi fără mișcare îți încetinesc metabolismul și slăbesc mușchii care te țin independent mai târziu.",
+     "E unul dintre obiceiurile cele mai legate de o viață mai scurtă. Să-l întrerupi e primul câștig."
+    ]
+   },
+   "de": {
+    "tier": "F",
+    "nom": "Den Ganzen Tag Sitzen",
+    "paragraphes": [
+     "Lange Stunden ohne Bewegung bremsen den Stoffwechsel und schwächen die Muskeln, die dich im Alter selbstständig halten.",
+     "Eine der Gewohnheiten, die am stärksten mit einem kürzeren Leben verbunden sind. Sie zu unterbrechen ist der erste Gewinn."
+    ]
+   },
+   "tr": {
+    "tier": "F",
+    "nom": "Bütün Gün Oturmak",
+    "paragraphes": [
+     "Hareketsiz geçen uzun saatler metabolizmanı yavaşlatır ve ileride seni bağımsız tutan kasları zayıflatır.",
+     "Daha kısa bir ömürle en çok ilişkilendirilen alışkanlıklardan biri. Onu bölmek ilk kazanç."
     ]
    }
   },
@@ -147,6 +198,30 @@
      "Kratak san, noć za noći, povezan je sa većim rizikom od srčanih problema i kraćim životom.",
      "Nijedna druga navika sa liste ne može to da nadoknadi."
     ]
+   },
+   "ro": {
+    "tier": "F",
+    "nom": "Cinci Ore de Somn",
+    "paragraphes": [
+     "Somnul scurt, noapte de noapte, e legat de un risc mai mare de probleme cu inima și de o viață mai scurtă.",
+     "Niciun alt obicei de pe listă nu îl poate compensa."
+    ]
+   },
+   "de": {
+    "tier": "F",
+    "nom": "Fünf Stunden Schlaf",
+    "paragraphes": [
+     "Kurzer Schlaf, Nacht für Nacht, ist mit einem höheren Risiko für Herzprobleme und einem kürzeren Leben verbunden.",
+     "Keine andere Gewohnheit auf dieser Liste gleicht das aus."
+    ]
+   },
+   "tr": {
+    "tier": "F",
+    "nom": "Beş Saat Uyku",
+    "paragraphes": [
+     "Gece üstüne gece kısa uyku, daha yüksek kalp sorunu riski ve daha kısa bir ömürle ilişkilendirilir.",
+     "Bu listedeki başka hiçbir alışkanlık bunu telafi edemez."
+    ]
    }
   },
   {
@@ -185,6 +260,30 @@
     "paragraphes": [
      "Stalni stres drži telo u stanju uzbune. Godinama troši srce, san i raspoloženje.",
      "Problem nije stres. Problem je što ga nikad ne izbaciš."
+    ]
+   },
+   "ro": {
+    "tier": "D",
+    "nom": "Stres Fără Supapă",
+    "paragraphes": [
+     "Stresul constant îți ține corpul în alertă. În ani, asta îți uzează inima, somnul și starea.",
+     "Stresul în sine nu e problema. Problema e să nu-l lași niciodată să iasă."
+    ]
+   },
+   "de": {
+    "tier": "D",
+    "nom": "Stress Ohne Ventil",
+    "paragraphes": [
+     "Dauerstress hält deinen Körper in Alarmbereitschaft. Über Jahre zermürbt das Herz, Schlaf und Laune.",
+     "Stress selbst ist nicht das Problem. Ihn nie rauszulassen schon."
+    ]
+   },
+   "tr": {
+    "tier": "D",
+    "nom": "Çıkışı Olmayan Stres",
+    "paragraphes": [
+     "Sürekli stres vücudunu yüksek alarmda tutar. Yıllar içinde bu kalbini, uykunu ve ruh halini yıpratır.",
+     "Sorun stresin kendisi değil. Onu hiç dışarı atmamak."
     ]
    }
   },
@@ -225,6 +324,30 @@
      "Usamljenost je povezana sa kraćim životom skoro koliko i neke od najgorih navika koje znamo.",
      "U D je, a ne u F, jer može da se popravi već danas."
     ]
+   },
+   "ro": {
+    "tier": "D",
+    "nom": "Nimeni Săptămâni Întregi",
+    "paragraphes": [
+     "Singurătatea e legată de o viață mai scurtă cam la fel de puternic ca unele dintre cele mai rele obiceiuri.",
+     "E în D, nu în F, pentru că e cel mai ușor de reparat chiar azi."
+    ]
+   },
+   "de": {
+    "tier": "D",
+    "nom": "Wochenlang Niemanden Sehen",
+    "paragraphes": [
+     "Einsamkeit ist etwa so stark mit einem kürzeren Leben verbunden wie einige der schlimmsten Gewohnheiten, die wir kennen.",
+     "In D, nicht F, weil sie sich heute am leichtesten ändern lässt."
+    ]
+   },
+   "tr": {
+    "tier": "D",
+    "nom": "Haftalarca Kimseyi Görmemek",
+    "paragraphes": [
+     "Yalnızlık, bildiğimiz en kötü alışkanlıkların bazıları kadar güçlü şekilde daha kısa bir ömürle ilişkilendirilir.",
+     "F'de değil D'de çünkü bugün düzeltmesi en kolay olan bu."
+    ]
    }
   },
   {
@@ -263,6 +386,30 @@
     "paragraphes": [
      "Više hodanja povezano je sa dužim životom, ali korist se ustali mnogo pre čuvenog broja.",
      "Odlična navika. Tačan broj je manje važan nego što misliš."
+    ]
+   },
+   "ro": {
+    "tier": "C",
+    "nom": "Goana După 10.000 de Pași",
+    "paragraphes": [
+     "Mai mult mers e legat de o viață mai lungă, dar beneficiul se aplatizează mult înaintea faimosului număr.",
+     "Obicei excelent. Numărul exact contează mai puțin decât crezi."
+    ]
+   },
+   "de": {
+    "tier": "C",
+    "nom": "Jagd Nach 10.000 Schritten",
+    "paragraphes": [
+     "Mehr gehen ist mit einem längeren Leben verbunden, aber der Nutzen flacht lange vor der berühmten Zahl ab.",
+     "Tolle Gewohnheit. Die genaue Zahl zählt weniger, als du denkst."
+    ]
+   },
+   "tr": {
+    "tier": "C",
+    "nom": "10.000 Adım Peşinde",
+    "paragraphes": [
+     "Daha çok yürümek daha uzun yaşamakla ilişkili ama fayda o ünlü sayıdan çok önce düzleşir.",
+     "Harika alışkanlık. Tam sayı sandığından daha az önemli."
     ]
    }
   },
@@ -303,6 +450,30 @@
      "Nekoliko mirnih minuta dnevno može da smanji stres i pomogne snu, a oba su važna za dug život.",
      "Korisno, ali direktnih dokaza za duži život je malo."
     ]
+   },
+   "ro": {
+    "tier": "C",
+    "nom": "Meditație",
+    "paragraphes": [
+     "Câteva minute calme pe zi pot reduce stresul și te ajută să dormi, ambele importante pentru o viață lungă.",
+     "Utilă, dar dovezile directe pentru o viață mai lungă sunt slabe."
+    ]
+   },
+   "de": {
+    "tier": "C",
+    "nom": "Meditation",
+    "paragraphes": [
+     "Ein paar ruhige Minuten am Tag können Stress senken und beim Schlafen helfen, beides zählt für ein langes Leben.",
+     "Hilfreich, aber direkte Belege für ein längeres Leben sind dünn."
+    ]
+   },
+   "tr": {
+    "tier": "C",
+    "nom": "Meditasyon",
+    "paragraphes": [
+     "Günde birkaç sakin dakika stresi azaltabilir ve uyumana yardım edebilir, ikisi de uzun bir ömür için önemli.",
+     "Faydalı ama daha uzun ömür için doğrudan kanıt zayıf."
+    ]
    }
   },
   {
@@ -341,6 +512,30 @@
     "paragraphes": [
      "Kratka šetnja posle jela pomaže telu da obradi šećer iz obroka, gotovo bez napora.",
      "Malo, lako, a sabira se kroz hiljade obroka."
+    ]
+   },
+   "ro": {
+    "tier": "B",
+    "nom": "Plimbare După Masă",
+    "paragraphes": [
+     "O plimbare scurtă după masă ajută corpul să gestioneze zahărul din mâncare, aproape fără efort.",
+     "Mică, ușoară și se adună în mii de mese."
+    ]
+   },
+   "de": {
+    "tier": "B",
+    "nom": "Gehen Nach Dem Essen",
+    "paragraphes": [
+     "Ein kurzer Spaziergang nach dem Essen hilft deinem Körper, den Zucker der Mahlzeit zu verarbeiten, fast ohne Aufwand.",
+     "Klein, einfach, und über Tausende Mahlzeiten summiert es sich."
+    ]
+   },
+   "tr": {
+    "tier": "B",
+    "nom": "Yemekten Sonra Yürüyüş",
+    "paragraphes": [
+     "Yemekten sonra kısa bir yürüyüş, vücudunun öğündeki şekerle başa çıkmasına neredeyse hiç efor harcamadan yardım eder.",
+     "Küçük, kolay ve binlerce öğün boyunca birikir."
     ]
    }
   },
@@ -381,6 +576,30 @@
      "Ljudi koji provedu oko dva sata nedeljno u prirodi prijavljuju bolje zdravlje i osećaj blagostanja.",
      "Nije A jer najbolje radi uz pravo kretanje."
     ]
+   },
+   "ro": {
+    "tier": "B",
+    "nom": "Timp în Natură",
+    "paragraphes": [
+     "Cei care petrec cam două ore pe săptămână în natură raportează sănătate și stare mai bune.",
+     "Ratează nivelul A pentru că merge cel mai bine cu mișcare reală pe deasupra."
+    ]
+   },
+   "de": {
+    "tier": "B",
+    "nom": "Zeit In Der Natur",
+    "paragraphes": [
+     "Wer etwa zwei Stunden pro Woche in der Natur verbringt, berichtet von besserer Gesundheit und mehr Wohlbefinden.",
+     "Kein A, weil es mit echter Bewegung dazu am besten wirkt."
+    ]
+   },
+   "tr": {
+    "tier": "B",
+    "nom": "Doğada Zaman",
+    "paragraphes": [
+     "Haftada yaklaşık iki saat doğada geçiren insanlar daha iyi sağlık ve iyi oluş bildiriyor.",
+     "A tier'ı kaçırıyor çünkü üstüne gerçek hareketle en iyi işliyor."
+    ]
    }
   },
   {
@@ -419,6 +638,30 @@
     "paragraphes": [
      "Posle 30. godine polako gubiš mišiće svake decenije. Snaga to usporava, a jači ljudi obično žive duže.",
      "Dva treninga nedeljno su dovoljna da sačuvaš mišiće koji će ti trebati sa 80."
+    ]
+   },
+   "ro": {
+    "tier": "A",
+    "nom": "Ridicat de Greutăți",
+    "paragraphes": [
+     "După 30 de ani pierzi mușchi în fiecare deceniu. Forța încetinește asta, iar cei puternici trăiesc de obicei mai mult.",
+     "Două sesiuni pe săptămână păstrează mușchii de care vei avea nevoie la 80."
+    ]
+   },
+   "de": {
+    "tier": "A",
+    "nom": "Krafttraining",
+    "paragraphes": [
+     "Ab 30 verlierst du jedes Jahrzehnt langsam Muskeln. Krafttraining bremst das, und stärkere Menschen leben oft länger.",
+     "Zwei Einheiten pro Woche reichen, um die Muskeln zu halten, die du mit 80 brauchst."
+    ]
+   },
+   "tr": {
+    "tier": "A",
+    "nom": "Ağırlık Kaldırmak",
+    "paragraphes": [
+     "30'dan sonra her on yılda yavaşça kas kaybedersin. Kuvvet antrenmanı bunu yavaşlatır ve daha güçlü insanlar daha uzun yaşama eğiliminde.",
+     "Haftada iki seans, 80 yaşında ihtiyaç duyacağın kası korumaya yeter."
     ]
    }
   },
@@ -460,6 +703,30 @@
      "Dovoljno proteina pomaže da sačuvaš mišiće koji te kasnije drže jakim i samostalnim.",
      "Većina misli da jede dovoljno. Aplikacija Calyra mi je pokazala da sam za doručkom bio daleko od toga."
     ]
+   },
+   "ro": {
+    "tier": "A",
+    "nom": "Destule Proteine cu Vârsta",
+    "paragraphes": [
+     "Destule proteine te ajută să păstrezi mușchii care te țin puternic și independent mai târziu.",
+     "Majoritatea cred că mănâncă destul. Aplicația Calyra mi-a arătat că la micul dejun eram departe."
+    ]
+   },
+   "de": {
+    "tier": "A",
+    "nom": "Genug Eiweiß Im Alter",
+    "paragraphes": [
+     "Genug Eiweiß hilft dir, die Muskeln zu halten, die dich später stark und selbstständig halten.",
+     "Die meisten denken, sie essen genug. Die Calyra-App hat mir gezeigt, dass ich beim Frühstück weit davon weg war."
+    ]
+   },
+   "tr": {
+    "tier": "A",
+    "nom": "Yaşlandıkça Yeterli Protein",
+    "paragraphes": [
+     "Yeterince protein yemek, ileride seni güçlü ve bağımsız tutan kası korumana yardım eder.",
+     "Çoğu insan yeterince yediğini sanır. Calyra uygulaması kahvaltıda bundan çok uzak olduğumu gösterdi."
+    ]
    }
   },
   {
@@ -498,6 +765,30 @@
     "paragraphes": [
      "Najduže istraživanje odraslog života pokazalo je da dobri odnosi najbolje predviđaju dug i zdrav život.",
      "Ništa na ovoj listi nije toliko važno."
+    ]
+   },
+   "ro": {
+    "tier": "S",
+    "nom": "Prietenii Apropiate",
+    "paragraphes": [
+     "Cel mai lung studiu despre viața adultă a arătat că relațiile bune prezic cel mai bine o viață lungă și sănătoasă.",
+     "Nimic altceva de pe listă nu contează atât de mult."
+    ]
+   },
+   "de": {
+    "tier": "S",
+    "nom": "Enge Freundschaften",
+    "paragraphes": [
+     "Die längste Studie über das Erwachsenenleben fand: Gute Beziehungen sagen ein langes, gesundes Leben am besten voraus.",
+     "Nichts anderes auf dieser Liste zählt so viel."
+    ]
+   },
+   "tr": {
+    "tier": "S",
+    "nom": "Yakın Arkadaşlıklar",
+    "paragraphes": [
+     "Yetişkin hayatı üzerine yapılan en uzun çalışma, uzun ve sağlıklı bir hayatı en iyi iyi ilişkilerin öngördüğünü buldu.",
+     "Bu listedeki hiçbir şey bunun kadar önemli değil."
     ]
    }
   }

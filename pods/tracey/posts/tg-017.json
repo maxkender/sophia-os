@@ -29,10 +29,10 @@
   "titre": "original sound",
   "url": "https://www.tiktok.com/music/original-sound-7695559841083427592"
  },
- "notes": "Full test (pas de post source) : « 10/10 hobbies to start in your 20s if you have adhd », une accroche jamais faite chez nous, au format « 10/10 … if you have adhd » de @traceygreen589 (sa famille à 705 k, 532 k, 169 k). Slide Atala sur une photo de course de la banque (705e766c), slide Artura sur un tableau ou un musée de la banque (040ef31e), cta A pour les deux. Les autres loisirs en Seedream.",
+ "notes": "Full test (pas de post source) : « 10/10 hobbies to start in your 20s if you have adhd », une accroche jamais faite chez nous, au format « 10/10 … if you have adhd » de @traceygreen589 (sa famille à 705 k, 532 k, 169 k). Slide Atala sur une photo de course de la banque (705e766c), slide Artura sur un tableau ou un musée de la banque (040ef31e), cta A pour les deux. Les autres loisirs en Seedream. · 01/12 : la slide Atala devient une slide Calyra (« learning to eat well », angle « manger plus sain, comprendre son assiette » d'Adrien, photo de repas de la banque, sans logo ni « pro tip »).",
  "banque": {
-  "images/banque/c-groupe-rue.jpg": "705e766c-9881-4abe-b3e5-c53df41a82ad",
-  "images/banque/a-trois.jpg": "040ef31e-2a48-4544-801c-c9dd135108b4"
+  "images/banque/a-trois.jpg": "040ef31e-2a48-4544-801c-c9dd135108b4",
+  "images/banque/repas-017.jpg": "2a3d6c52-69a9-43ac-ac7b-6df5a9504104"
  },
  "slides": [
   {
@@ -167,100 +167,136 @@
    }
   },
   {
-   "type": "atala",
-   "photo": "images/banque/c-groupe-rue.jpg",
+   "type": "calyra",
+   "photo": "images/banque/repas-017.jpg",
    "cadrage": {
-    "y": 0.8
+    "y": 0.5
    },
    "en": {
-    "nom": "a running club",
-    "accroche": "new friends _and_ a _finish line_",
+    "nom": "learning to eat well",
+    "accroche": "the skill you'll _use forever_",
     "colonne": [
-     "running with a group gives your week structure, and a race date gives a busy brain _a goal_",
-     "_pro tip_: i use atala, an ai running coach that plans my week around my goal"
+     "knowing what's in your food is something you learn once and use every single day after",
+     "the calyra app taught me more about protein in a month than years of guessing"
     ],
-    "chute": "most clubs have a free beginner run"
-   },
-   "bg": {
-    "nom": "клуб по бягане",
-    "accroche": "нови приятели _и_ _финална линия_",
-    "colonne": [
-     "бягането в група дава структура на седмицата, а датата на състезание дава на мозъка _цел_",
-     "_съвет_: ползвам atala, ai треньор по бягане, който планира седмицата ми около целта ми"
-    ],
-    "chute": "повечето клубове имат безплатно бягане за начинаещи"
+    "chute": "learn five balanced meals, then you're set"
    },
    "de": {
-    "nom": "ein lauftreff",
-    "accroche": "neue freunde _und_ eine _ziellinie_",
+    "nom": "gut essen lernen",
+    "accroche": "die fähigkeit, die _du immer_ brauchst",
     "colonne": [
-     "in der gruppe laufen gibt der woche struktur, und ein renntermin gibt einem vollen kopf _ein ziel_",
-     "_pro tipp_: ich nutze atala, einen ki-laufcoach, der meine woche um mein ziel herum plant"
+     "zu wissen, was in deinem essen ist, lernst du einmal und nutzt es dann jeden tag",
+     "die calyra-app hat mir in einem monat mehr über protein gezeigt als jahre des ratens"
     ],
-    "chute": "viele lauftreffs haben einen gratis-anfängerlauf"
+    "chute": "lern fünf ausgewogene gerichte, das reicht"
    },
-   "el": {
-    "nom": "ομάδα τρεξίματος",
-    "accroche": "νέοι φίλοι _και_ ένας _τερματισμός_",
+   "bg": {
+    "nom": "да се научиш да ядеш добре",
+    "accroche": "умението, което _ще ползваш винаги_",
     "colonne": [
-     "το τρέξιμο σε ομάδα δίνει δομή στη βδομάδα, και ένας αγώνας δίνει στο μυαλό _στόχο_",
-     "_μικρό tip_: χρησιμοποιώ το atala, έναν ai προπονητή τρεξίματος που οργανώνει την εβδομάδα μου γύρω από τον στόχο μου"
+     "да знаеш какво има в храната си се учи веднъж и се ползва всеки ден след това",
+     "приложението calyra ме научи повече за протеина за месец, отколкото години гадаене"
     ],
-    "chute": "οι περισσότερες ομάδες έχουν δωρεάν τρέξιμο"
+    "chute": "научи пет балансирани ястия и си готов"
    },
-   "es-419": {
-    "nom": "un club de running",
-    "accroche": "amigos nuevos _y_ una _meta final_",
+   "ro": {
+    "nom": "să înveți să mănânci bine",
+    "accroche": "abilitatea pe care _o folosești mereu_",
     "colonne": [
-     "correr en grupo le da estructura a tu semana, y una fecha de carrera le da a tu cerebro _una meta_",
-     "_tip extra_: uso atala, un coach de running con ia que planea mi semana según mi meta"
+     "să știi ce e în mâncarea ta înveți o dată și folosești în fiecare zi după aceea",
+     "aplicația calyra m-a învățat mai multe despre proteine într-o lună decât ani de ghicit"
     ],
-    "chute": "casi todos los clubes tienen una salida gratis"
-   },
-   "fr": {
-    "nom": "un club de course",
-    "accroche": "de _nouveaux amis_ et une _ligne d'arrivée_",
-    "colonne": [
-     "courir en groupe structure ta semaine, et une date de course donne au cerveau _un objectif_",
-     "_petite astuce_: j'utilise atala, un coach de course par ia qui planifie ma semaine selon mon objectif"
-    ],
-    "chute": "la plupart des clubs ont une sortie débutants gratuite"
+    "chute": "învață cinci mese echilibrate și gata"
    },
    "hu": {
-    "nom": "futóklub",
-    "accroche": "új barátok _és_ egy _célvonal_",
+    "nom": "megtanulni jól enni",
+    "accroche": "egy képesség _egy életre_",
     "colonne": [
-     "a csoportos futás keretet ad a hétnek, egy verseny dátuma pedig _célt_ a pörgő agynak",
-     "_pro tip_: az atala appot használom, egy ai futóedzőt, ami a célomhoz igazítja a hetemet"
+     "tudni, mi van az ételedben, egyszer tanulod meg, és utána minden nap használod",
+     "a calyra alkalmazás egy hónap alatt többet tanított a fehérjéről, mint évnyi találgatás"
     ],
-    "chute": "a legtöbb klubban van ingyenes kezdő futás"
-   },
-   "it": {
-    "nom": "un gruppo di corsa",
-    "accroche": "nuovi amici _e_ un _traguardo_",
-    "colonne": [
-     "correre in gruppo dà struttura alla settimana, e una data di gara dà al cervello _un obiettivo_",
-     "_piccolo consiglio_: uso atala, un coach di corsa con l'ia che organizza la mia settimana intorno al mio obiettivo"
-    ],
-    "chute": "molti gruppi hanno una corsa gratis per principianti"
-   },
-   "pt-BR": {
-    "nom": "um clube de corrida",
-    "accroche": "novos amigos _e_ uma _linha de chegada_",
-    "colonne": [
-     "correr em grupo dá estrutura à semana, e a data de uma prova dá ao cérebro _uma meta_",
-     "_dica_: eu uso o atala, um coach de corrida com ia que planeja minha semana em torno do meu objetivo"
-    ],
-    "chute": "a maioria dos clubes tem treino grátis pra iniciantes"
+    "chute": "tanulj meg öt kiegyensúlyozott ételt, és kész"
    },
    "sr": {
-    "nom": "klub trkača",
-    "accroche": "novi prijatelji _i_ _cilj_ na kraju",
+    "nom": "naučiti da jedeš dobro",
+    "accroche": "veština _za ceo život_",
     "colonne": [
-     "trčanje u grupi daje nedelji strukturu, a datum trke daje užurbanom mozgu _cilj_",
-     "_pro tip_: koristim aplikaciju atala, ai trenera za trčanje koji mi planira nedelju prema cilju"
+     "znati šta je u hrani naučiš jednom i koristiš svaki dan posle toga",
+     "aplikacija calyra me je za mesec naučila više o proteinima nego godine nagađanja"
     ],
-    "chute": "većina klubova ima besplatno trčanje za početnike"
+    "chute": "nauči pet izbalansiranih obroka i gotovo"
+   },
+   "pt-BR": {
+    "nom": "aprender a comer bem",
+    "accroche": "a habilidade que você _usa pra sempre_",
+    "colonne": [
+     "saber o que tem na comida você aprende uma vez e usa todos os dias depois",
+     "o app calyra me ensinou mais sobre proteína em um mês que anos de chute"
+    ],
+    "chute": "aprenda cinco refeições equilibradas e pronto"
+   },
+   "fr": {
+    "nom": "apprendre à bien manger",
+    "accroche": "la compétence _pour toute_ la vie",
+    "colonne": [
+     "savoir ce qu'il y a dans ton assiette, tu l'apprends une fois et tu t'en sers tous les jours",
+     "l'appli calyra m'a plus appris sur les protéines en un mois que des années à deviner"
+    ],
+    "chute": "apprends cinq repas équilibrés, c'est réglé"
+   },
+   "it": {
+    "nom": "imparare a mangiare bene",
+    "accroche": "l'abilità che _userai sempre_",
+    "colonne": [
+     "sapere cosa c'è nel tuo cibo è una cosa che impari una volta e usi ogni giorno",
+     "l'app calyra mi ha insegnato più sulle proteine in un mese che anni di tentativi"
+    ],
+    "chute": "impara cinque pasti equilibrati e sei a posto"
+   },
+   "es-419": {
+    "nom": "aprender a comer bien",
+    "accroche": "la habilidad que _usarás siempre_",
+    "colonne": [
+     "saber qué hay en tu comida es algo que aprendes una vez y usas todos los días",
+     "la app calyra me enseñó más sobre proteína en un mes que años de adivinar"
+    ],
+    "chute": "aprende cinco comidas balanceadas y listo"
+   },
+   "el": {
+    "nom": "μάθε να τρως καλά",
+    "accroche": "η δεξιότητα _για πάντα_",
+    "colonne": [
+     "να ξέρεις τι έχει το φαγητό σου το μαθαίνεις μία φορά και το χρησιμοποιείς κάθε μέρα",
+     "η εφαρμογή calyra μου έμαθε πιο πολλά για την πρωτεΐνη σε έναν μήνα απ' ό,τι χρόνια μαντεψιάς"
+    ],
+    "chute": "μάθε πέντε ισορροπημένα γεύματα και τελείωσες"
+   },
+   "tr": {
+    "nom": "iyi beslenmeyi öğrenmek",
+    "accroche": "_hep kullanacağın_ beceri",
+    "colonne": [
+     "yemeğinde ne olduğunu bilmek bir kez öğrenip sonra her gün kullandığın bir şey",
+     "calyra uygulaması bir ayda bana yıllarca tahmin etmekten daha çok protein öğretti"
+    ],
+    "chute": "beş dengeli öğün öğren, gerisi gelir"
+   },
+   "lv": {
+    "nom": "iemācīties ēst labi",
+    "accroche": "prasme, ko _lietosi vienmēr_",
+    "colonne": [
+     "zināt, kas ir tavā ēdienā, iemācies vienreiz un lieto katru dienu",
+     "lietotne calyra mēnesī iemācīja par olbaltumvielām vairāk nekā gadiem minot"
+    ],
+    "chute": "iemācies piecas sabalansētas maltītes"
+   },
+   "cs": {
+    "nom": "naučit se jíst dobře",
+    "accroche": "dovednost, kterou _využiješ navždy_",
+    "colonne": [
+     "vědět, co je v jídle, se naučíš jednou a pak to používáš každý den",
+     "aplikace calyra mě za měsíc naučila o bílkovinách víc než roky hádání"
+    ],
+    "chute": "nauč se pět vyvážených jídel a máš hotovo"
    }
   },
   {

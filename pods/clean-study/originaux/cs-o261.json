@@ -1,0 +1,54 @@
+{
+  "source_id": "cs-o261",
+  "type_bleo": "full_test",
+  "titre": "how i make a hard chapter finally click #studytok #studytips #school",
+  "musique_titre": "som original",
+  "musique_url": "https://www.tiktok.com/music/som-original-7320546915438430982",
+  "inspirations": [],
+  "notes": "Full test (BLEO, jauge du 1/12 : 5 full tests sur 13, plus 3 car la boîte n'a que 5 lignes utilisables sans accroche voisine). Accroche jamais faite chez nous ; trois accroches écrites, celle-ci retenue pour son moment précis et sa promesse modeste et vraie. Angle comprendre : le même sujet raconté comme une histoire. Gestes vrais : lire le résumé avant le chapitre, chercher la question à laquelle il répond, un schéma, le même sujet raconté comme une histoire (slide Sophia, 5), l'expliquer à voix haute, refaire un exercice. Le label sert Sophia (20/11) : texte de base sans appli, une seule slide avec texte_sophia (« a micro-learning app like the Sophia app », culture générale, jamais de révision), sur un item de pause ou d'habitude, sur une photo sans personne. Angle de placement du label (ROUTINE §1.4, 30/11) appliqué à la slide Sophia. Images de toute la banque, son alterné.",
+  "slides": [
+    {
+      "position": 1,
+      "media_id": "b47a4b7a",
+      "texte_overlay": "how i make a hard chapter\nfinally click",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/1.jpg"
+    },
+    {
+      "position": 2,
+      "media_id": "bc70e57f",
+      "texte_overlay": "i read the summary first.\nthen the chapter has a map.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/2.jpg"
+    },
+    {
+      "position": 3,
+      "media_id": "b2ae9cd0",
+      "texte_overlay": "i ask: what question is this chapter answering?\neverything hangs on that.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/3.jpg"
+    },
+    {
+      "position": 4,
+      "media_id": "9118b6b7",
+      "texte_overlay": "one diagram for the whole thing.\nboxes and arrows.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/4.jpg"
+    },
+    {
+      "position": 5,
+      "media_id": "d24fbbd6",
+      "texte_overlay": "then i read the same topic told as a story.\nthat's when it finally stays.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/5.jpg",
+      "texte_sophia": "then i read the same topic told as a story\non a micro-learning app like the Sophia app.\nthat's when it finally stays."
+    },
+    {
+      "position": 6,
+      "media_id": "56c02c70",
+      "texte_overlay": "i explain it out loud, to no one.\nwhere i stumble is what i don't get yet.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/6.jpg"
+    },
+    {
+      "position": 7,
+      "media_id": "f8b73bd3",
+      "texte_overlay": "one exercise to prove it.\nunderstanding isn't the same as recognising.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/7.jpg"
+    }
+  ]
+}

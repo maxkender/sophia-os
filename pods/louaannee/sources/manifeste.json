@@ -1,0 +1,459 @@
+{
+ "compte": "louaannee_healthy",
+ "releve_le": "2026-12-01",
+ "abonnes": 553,
+ "posts_releves": 60,
+ "note": "Ses 30 posts les plus vus parmi les 60 derniers (Apify, 01/12), des diaporamas en français : en mars, des astuces glow-up (#pourtoi #glowup, ses deux tubes à 358 k et 275 k) ; depuis novembre, des idées de snacks et de repas sains (#nutrition #healthy), des photos de plats avec une petite légende, et sur la dernière slide un compteur de calories en photo (Ora) : chez nous, Calyra à sa place. Ses slides sont reprises au pixel près (npm run source), ses légendes réécrites dans chaque langue.",
+ "posts": [
+  {
+   "rang": 1,
+   "url": "https://www.tiktok.com/@louaannee_healthy/photo/7613420337534897430",
+   "publie_le": "2026-03-04",
+   "vues": 358300,
+   "likes": 11200,
+   "enregistrements": 3746,
+   "partages": 319,
+   "slides": 6,
+   "legende": "#pourtoi #glowup #girls #tips #france ",
+   "musique": {
+    "titre": "original sound",
+    "id": "7363415323275823905"
+   }
+  },
+  {
+   "rang": 2,
+   "url": "https://www.tiktok.com/@louaannee_healthy/photo/7616812813234867479",
+   "publie_le": "2026-03-13",
+   "vues": 274800,
+   "likes": 8061,
+   "enregistrements": 3756,
+   "partages": 232,
+   "slides": 5,
+   "legende": "#pourtoi #astuces #glowup #tips ",
+   "musique": {
+    "titre": "Eu Sento Gabu!",
+    "id": "7358093655477110801"
+   }
+  },
+  {
+   "rang": 3,
+   "url": "https://www.tiktok.com/@louaannee_healthy/photo/7709557972590021920",
+   "publie_le": "2026-11-18",
+   "vues": 70600,
+   "likes": 3660,
+   "enregistrements": 691,
+   "partages": 58,
+   "slides": 7,
+   "legende": "#nutrition #healthy #bienetre #sains ",
+   "musique": {
+    "titre": "Levent - orijinal ses",
+    "id": "7228652265563802373"
+   }
+  },
+  {
+   "rang": 4,
+   "url": "https://www.tiktok.com/@louaannee_healthy/photo/7712890801583295777",
+   "publie_le": "2026-11-27",
+   "vues": 49900,
+   "likes": 3525,
+   "enregistrements": 2347,
+   "partages": 201,
+   "slides": 6,
+   "legende": "#nutrition #healthy #alimentation ",
+   "musique": {
+    "titre": "Can't Get You out of My Head",
+    "id": "222333046409191424"
+   }
+  },
+  {
+   "rang": 5,
+   "url": "https://www.tiktok.com/@louaannee_healthy/photo/7618561972883213590",
+   "publie_le": "2026-03-18",
+   "vues": 35700,
+   "likes": 249,
+   "enregistrements": 99,
+   "partages": 3,
+   "slides": 5,
+   "legende": "#pourtoi #astuces #glowup ",
+   "musique": {
+    "titre": "Come Check This (Quickie Edit)",
+    "id": "7231091243878795265"
+   }
+  },
+  {
+   "rang": 6,
+   "url": "https://www.tiktok.com/@louaannee_healthy/photo/7704722160060730657",
+   "publie_le": "2026-11-05",
+   "vues": 16600,
+   "likes": 1906,
+   "enregistrements": 722,
+   "partages": 91,
+   "slides": 8,
+   "legende": "#nutrition #healthy #bienetre ",
+   "musique": {
+    "titre": "origineel geluid",
+    "id": "7659447223876799264"
+   }
+  },
+  {
+   "rang": 7,
+   "url": "https://www.tiktok.com/@louaannee_healthy/photo/7705369625923570976",
+   "publie_le": "2026-11-07",
+   "vues": 11600,
+   "likes": 1303,
+   "enregistrements": 441,
+   "partages": 25,
+   "slides": 6,
+   "legende": "#nutrition #healthy ",
+   "musique": {
+    "titre": "sonido original",
+    "id": "7271691136788318982"
+   }
+  },
+  {
+   "rang": 8,
+   "url": "https://www.tiktok.com/@louaannee_healthy/photo/7708754450432773408",
+   "publie_le": "2026-11-16",
+   "vues": 7196,
+   "likes": 736,
+   "enregistrements": 241,
+   "partages": 19,
+   "slides": 4,
+   "legende": "#nutrition #healthy #bienetre #repas ",
+   "musique": {
+    "titre": "original sound",
+    "id": "7659972282496486157"
+   }
+  },
+  {
+   "rang": 9,
+   "url": "https://www.tiktok.com/@louaannee_healthy/photo/7615753877874314518",
+   "publie_le": "2026-03-10",
+   "vues": 6822,
+   "likes": 103,
+   "enregistrements": 29,
+   "partages": 6,
+   "slides": 5,
+   "legende": "#pourtoi #astuces #glowup #tips #girls",
+   "musique": {
+    "titre": "GOZALO",
+    "id": "7551063377700653072"
+   }
+  },
+  {
+   "rang": 10,
+   "url": "https://www.tiktok.com/@louaannee_healthy/photo/7616404641718291734",
+   "publie_le": "2026-03-12",
+   "vues": 6382,
+   "likes": 120,
+   "enregistrements": 40,
+   "partages": 10,
+   "slides": 5,
+   "legende": "#pourtoi #glowup #astuces #girls ",
+   "musique": {
+    "titre": "som original",
+    "id": "7528886631966690054"
+   }
+  },
+  {
+   "rang": 11,
+   "url": "https://www.tiktok.com/@louaannee_healthy/photo/7705007551909219616",
+   "publie_le": "2026-11-06",
+   "vues": 6256,
+   "likes": 451,
+   "enregistrements": 140,
+   "partages": 18,
+   "slides": 8,
+   "legende": "#nutrition #healthy #bienetre ",
+   "musique": {
+    "titre": "original sound",
+    "id": "7584180604263238402"
+   }
+  },
+  {
+   "rang": 12,
+   "url": "https://www.tiktok.com/@louaannee_healthy/photo/7709063287069068577",
+   "publie_le": "2026-11-17",
+   "vues": 5793,
+   "likes": 395,
+   "enregistrements": 148,
+   "partages": 19,
+   "slides": 15,
+   "legende": "#nutrition #healthy #bienetre #sains ",
+   "musique": {
+    "titre": "September",
+    "id": "7217254015225187077"
+   }
+  },
+  {
+   "rang": 13,
+   "url": "https://www.tiktok.com/@louaannee_healthy/photo/7615284350648651030",
+   "publie_le": "2026-03-09",
+   "vues": 5738,
+   "likes": 127,
+   "enregistrements": 59,
+   "partages": 7,
+   "slides": 5,
+   "legende": "#pourtoi #astuces #glowup #tips #",
+   "musique": {
+    "titre": "LOUCURA LETAL",
+    "id": "7549030629532633089"
+   }
+  },
+  {
+   "rang": 14,
+   "url": "https://www.tiktok.com/@louaannee_healthy/photo/7710908131169094944",
+   "publie_le": "2026-11-22",
+   "vues": 5689,
+   "likes": 485,
+   "enregistrements": 207,
+   "partages": 15,
+   "slides": 7,
+   "legende": "#nutrition #alimentation #healthy #bienetre #ideerecette ",
+   "musique": {
+    "titre": "original sound",
+    "id": "7532631325242428182"
+   }
+  },
+  {
+   "rang": 15,
+   "url": "https://www.tiktok.com/@louaannee_healthy/photo/7709933082228296993",
+   "publie_le": "2026-11-19",
+   "vues": 5614,
+   "likes": 813,
+   "enregistrements": 195,
+   "partages": 35,
+   "slides": 9,
+   "legende": "#nutrition #healthy #bienetre ",
+   "musique": {
+    "titre": "Bliss",
+    "id": "7346226879747917826"
+   }
+  },
+  {
+   "rang": 16,
+   "url": "https://www.tiktok.com/@louaannee_healthy/photo/7612657603931344150",
+   "publie_le": "2026-03-02",
+   "vues": 5404,
+   "likes": 378,
+   "enregistrements": 128,
+   "partages": 7,
+   "slides": 5,
+   "legende": "#pourtoi #girls #glowup #tips #france ",
+   "musique": {
+    "titre": "original sound - 𝕯𝖋𝖎𝖗𝖙𝖘",
+    "id": "7460584476230290182"
+   }
+  },
+  {
+   "rang": 17,
+   "url": "https://www.tiktok.com/@louaannee_healthy/photo/7706207477750058273",
+   "publie_le": "2026-11-09",
+   "vues": 4422,
+   "likes": 814,
+   "enregistrements": 219,
+   "partages": 19,
+   "slides": 6,
+   "legende": "#nutrition #healthy #bienetre #sains ",
+   "musique": {
+    "titre": "heaven can wait",
+    "id": "7687266973537422102"
+   }
+  },
+  {
+   "rang": 18,
+   "url": "https://www.tiktok.com/@louaannee_healthy/photo/7618949800133676310",
+   "publie_le": "2026-03-19",
+   "vues": 4178,
+   "likes": 67,
+   "enregistrements": 19,
+   "partages": 1,
+   "slides": 5,
+   "legende": "#pourtoi #glowup #astuces ",
+   "musique": {
+    "titre": "original sound",
+    "id": "7616392935579372306"
+   }
+  },
+  {
+   "rang": 19,
+   "url": "https://www.tiktok.com/@louaannee_healthy/photo/7709178682002263329",
+   "publie_le": "2026-11-17",
+   "vues": 3389,
+   "likes": 355,
+   "enregistrements": 73,
+   "partages": 5,
+   "slides": 7,
+   "legende": "#nutrition #healthy #bienetre ",
+   "musique": {
+    "titre": "take care of yourself",
+    "id": "7219800380074167045"
+   }
+  },
+  {
+   "rang": 20,
+   "url": "https://www.tiktok.com/@louaannee_healthy/photo/7617162429180448022",
+   "publie_le": "2026-03-14",
+   "vues": 3358,
+   "likes": 108,
+   "enregistrements": 39,
+   "partages": 2,
+   "slides": 5,
+   "legende": "#pourtoi #astuces #glowup ",
+   "musique": {
+    "titre": "GOZALO (Super Slowed)",
+    "id": "7551063301666686977"
+   }
+  },
+  {
+   "rang": 21,
+   "url": "https://www.tiktok.com/@louaannee_healthy/photo/7706490196656770337",
+   "publie_le": "2026-11-10",
+   "vues": 3075,
+   "likes": 318,
+   "enregistrements": 104,
+   "partages": 8,
+   "slides": 6,
+   "legende": "#nutrition #healthy #bienetre #snacks ",
+   "musique": {
+    "titre": "original sound - Ronin",
+    "id": "7140578154413886234"
+   }
+  },
+  {
+   "rang": 22,
+   "url": "https://www.tiktok.com/@louaannee_healthy/photo/7706966103603285280",
+   "publie_le": "2026-11-11",
+   "vues": 2942,
+   "likes": 223,
+   "enregistrements": 65,
+   "partages": 9,
+   "slides": 6,
+   "legende": "#nutrition #healthy #bienetre #snacks ",
+   "musique": {
+    "titre": "original sound",
+    "id": "7672314893344721695"
+   }
+  },
+  {
+   "rang": 23,
+   "url": "https://www.tiktok.com/@louaannee_healthy/photo/7613818616995220758",
+   "publie_le": "2026-03-05",
+   "vues": 2758,
+   "likes": 90,
+   "enregistrements": 20,
+   "partages": 2,
+   "slides": 5,
+   "legende": "#pourtoi #glowup #tips #astuces #france ",
+   "musique": {
+    "titre": "sonido original - 💚 A.V.Sylphie 💚",
+    "id": "7445863858470750981"
+   }
+  },
+  {
+   "rang": 24,
+   "url": "https://www.tiktok.com/@louaannee_healthy/photo/7711067434387590433",
+   "publie_le": "2026-11-22",
+   "vues": 2705,
+   "likes": 324,
+   "enregistrements": 145,
+   "partages": 11,
+   "slides": 6,
+   "legende": "#nutrition #alimentation #healthy #bienetre ",
+   "musique": {
+    "titre": "Bancroft by Lemtom",
+    "id": "7220987005978168069"
+   }
+  },
+  {
+   "rang": 25,
+   "url": "https://www.tiktok.com/@louaannee_healthy/photo/7709457301001833761",
+   "publie_le": "2026-11-18",
+   "vues": 2465,
+   "likes": 338,
+   "enregistrements": 104,
+   "partages": 9,
+   "slides": 10,
+   "legende": "#nutrition #healthy #bienetre ",
+   "musique": {
+    "titre": "original sound",
+    "id": "7672314893344721695"
+   }
+  },
+  {
+   "rang": 26,
+   "url": "https://www.tiktok.com/@louaannee_healthy/photo/7707231171553316128",
+   "publie_le": "2026-11-12",
+   "vues": 2434,
+   "likes": 225,
+   "enregistrements": 74,
+   "partages": 5,
+   "slides": 6,
+   "legende": "#nutrition #healthy #bienetre ",
+   "musique": {
+    "titre": "son original",
+    "id": "7622721659492928288"
+   }
+  },
+  {
+   "rang": 27,
+   "url": "https://www.tiktok.com/@louaannee_healthy/photo/7709830804230163744",
+   "publie_le": "2026-11-19",
+   "vues": 2412,
+   "likes": 358,
+   "enregistrements": 55,
+   "partages": 10,
+   "slides": 7,
+   "legende": "#nutrition #healthy #bienetre #sains ",
+   "musique": {
+    "titre": "original sound",
+    "id": "7216877142737537834"
+   }
+  },
+  {
+   "rang": 28,
+   "url": "https://www.tiktok.com/@louaannee_healthy/photo/7614540902706482454",
+   "publie_le": "2026-03-07",
+   "vues": 2160,
+   "likes": 56,
+   "enregistrements": 13,
+   "partages": 2,
+   "slides": 5,
+   "legende": "#pourtoi #astuces #glowup #girls ",
+   "musique": {
+    "titre": "original sound",
+    "id": "7208725800466631466"
+   }
+  },
+  {
+   "rang": 29,
+   "url": "https://www.tiktok.com/@louaannee_healthy/photo/7707962471788645664",
+   "publie_le": "2026-11-14",
+   "vues": 1924,
+   "likes": 207,
+   "enregistrements": 66,
+   "partages": 8,
+   "slides": 6,
+   "legende": "#nutrition #healthy #bienetre ",
+   "musique": {
+    "titre": "Original Sound",
+    "id": "6992986864140372737"
+   }
+  },
+  {
+   "rang": 30,
+   "url": "https://www.tiktok.com/@louaannee_healthy/photo/7614246166166768918",
+   "publie_le": "2026-03-06",
+   "vues": 1864,
+   "likes": 62,
+   "enregistrements": 25,
+   "partages": 0,
+   "slides": 5,
+   "legende": "#pourtoi #glowup #tips #astuces #france ",
+   "musique": {
+    "titre": "sonido original - 💚 A.V.Sylphie 💚",
+    "id": "7445863858470750981"
+   }
+  }
+ ]
+}

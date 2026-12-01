@@ -29,16 +29,16 @@
   "titre": "save a prayer",
   "url": "https://www.tiktok.com/music/save-a-prayer-7676605388539693838"
  },
- "notes": "Full test (jauge : 1, boîte vide). Famille « les habitudes que j'ai volées aux filles toujours parfaites » de @healthy_with_emma6 (155,5 k ; 5,7 k et 4,6 k pour ses reprises), sujet : les matins lents (aw-003 : le quotidien, aw-009 : l'hiver). 7 slides, Atala en 5e, texte selon placement_atala (un seul argument : la semaine complète ; « a running coach app like Atala » ; sans « AI »). Aucun chiffre ni étude : des habitudes, sans promesse. Photos : banque de l'OS (sans célébrité, sans marque) ; Atala : 14266c9b (chemin au bord d'un lac au coucher du soleil, de dos).",
+ "notes": "Full test (jauge : 1, boîte vide). Famille « les habitudes que j'ai volées aux filles toujours parfaites » de @healthy_with_emma6 (155,5 k ; 5,7 k et 4,6 k pour ses reprises), sujet : les matins lents (aw-003 : le quotidien, aw-009 : l'hiver). 7 slides, Atala en 5e, texte selon placement_atala (un seul argument : la semaine complète ; « a running coach app like Atala » ; sans « AI »). Aucun chiffre ni étude : des habitudes, sans promesse. Photos : banque de l'OS (sans célébrité, sans marque) ; Atala : 14266c9b (chemin au bord d'un lac au coucher du soleil, de dos). 01/12 : Atala en pause (29/11), le podz sert Calyra (ordre d'Adrien, pods/CALYRA.md) : la slide d'appli devient la slide Calyra (variante V6, photo de repas repas-20.jpg, la vraie carte calories et macros de l'appli posée dessus).",
  "banque": {
   "images/banque/sm-couv-a.jpg": "4fc9d3d3-a835-4947-8ddc-05e8f152c947",
   "images/banque/sm-couv-b.jpg": "6ee277b5-5ea3-40ce-a10a-ba05afba9063",
   "images/banque/sm-rideaux.jpg": "8e77c395-b67e-4dd7-9ca4-336252ef0065",
   "images/banque/sm-bouilloire.jpg": "91846e39-be81-4ac6-aeed-7926a5baa3ec",
   "images/banque/sm-pain.jpg": "e17202a2-99b9-4de4-b39b-781a02fc2f13",
-  "images/banque/sm-course.jpg": "14266c9b-6a67-4efa-b81f-b8f3862dd421",
   "images/banque/sm-fleurs.jpg": "07321e82-afcd-4dca-bdf1-2163885fcde5",
-  "images/banque/sm-fenetre.jpg": "57f0105a-1412-44db-92d5-86bc1f9fb8e3"
+  "images/banque/sm-fenetre.jpg": "57f0105a-1412-44db-92d5-86bc1f9fb8e3",
+  "images/banque/repas-20.jpg": "3c42a290-9d2a-4455-bacb-8787fd94b59f"
  },
  "slides": [
   {
@@ -278,84 +278,126 @@
    }
   },
   {
-   "type": "atala",
-   "photo": "images/banque/sm-course.jpg",
+   "type": "calyra",
+   "photo": "images/banque/repas-20.jpg",
    "en": {
-    "titre": "an early run, _even a short one_",
-    "intro": "the girls with the best mornings _move first_",
+    "titre": "a _balanced plate_, every meal",
+    "intro": "protein, veggies, _good carbs_",
     "paragraphes": [
-     "i'd plan morning runs, then wake up with no plan and _stay in bed_",
-     "my tip: a running coach app like Atala lays out _your whole week_, so you just lace up"
+     "a balanced plate keeps your energy _steady all afternoon_",
+     "my tip: the Calyra app shows me _the macros_ of my plate from a photo, so i see what's missing"
     ],
-    "appli": "Atala : AI Running Coach",
-    "sous": "Reach your running goals",
-    "legende": "the app:"
+    "appli": "Calyra",
+    "sous": "Calorie tracker by photo",
+    "legende": "the app:",
+    "carte": {
+     "calories": "Calories",
+     "proteines": "Protein",
+     "lipides": "Fat",
+     "glucides": "Carbs"
+    }
    },
    "fr": {
-    "titre": "un run tôt, _même court_",
-    "intro": "les filles aux plus beaux matins _bougent d'abord_",
+    "titre": "_assiette équilibrée_, toujours",
+    "intro": "protéines, légumes, _féculents_",
     "paragraphes": [
-     "je prévoyais de courir le matin, puis sans plan, _je restais au lit_",
-     "mon tip : une appli de coaching running comme Atala cale _toute ta semaine_, t'as qu'à y aller"
+     "une assiette équilibrée et ton énergie _tient bon_ tout l'aprèm",
+     "mon tip : l'appli Calyra me montre _les macros_ de mon assiette en photo, je vois ce qui manque"
     ],
-    "appli": "Atala : AI Running Coach",
-    "sous": "Reach your running goals",
-    "legende": "l'appli :"
+    "appli": "Calyra",
+    "sous": "Calorie tracker by photo",
+    "legende": "l'appli :",
+    "carte": {
+     "calories": "Calories",
+     "proteines": "Protéines",
+     "lipides": "Lipides",
+     "glucides": "Glucides"
+    }
    },
    "de": {
-    "titre": "ein früher lauf, _auch ein kurzer_",
-    "intro": "mädels mit den besten morgen _bewegen sich zuerst_",
+    "titre": "_ausgewogener teller_, immer",
+    "intro": "protein, gemüse, _gute carbs_",
     "paragraphes": [
-     "ich plante morgenläufe, wachte dann planlos auf und _blieb liegen_",
-     "mein tipp: eine lauf-coach-app wie Atala plant _deine ganze woche_, du schnürst nur die schuhe"
+     "ein ausgewogener teller hält deine energie _stabil bis abends_",
+     "mein tipp: die Calyra-App zeigt mir per foto _die makros_ meines tellers, so seh ich, was fehlt"
     ],
-    "appli": "Atala : AI Running Coach",
-    "sous": "Reach your running goals",
-    "legende": "die app:"
+    "appli": "Calyra",
+    "sous": "Calorie tracker by photo",
+    "legende": "die app:",
+    "carte": {
+     "calories": "Kalorien",
+     "proteines": "Protein",
+     "lipides": "Fett",
+     "glucides": "Kohlenhydrate"
+    }
    },
    "it": {
-    "titre": "una corsa presto, _anche breve_",
-    "intro": "chi ha le mattine più belle _si muove prima_",
+    "titre": "un _piatto bilanciato_, ogni pasto",
+    "intro": "proteine, verdure, _carbo buoni_",
     "paragraphes": [
-     "pensavo di correre al mattino, poi senza piano _restavo a letto_",
-     "il mio consiglio: un'app coach per la corsa come Atala fissa _l'intera settimana_, allacci e via"
+     "un piatto bilanciato ti tiene _carica tutto il pomeriggio_",
+     "il mio consiglio: l'app Calyra mi mostra _i macro_ del piatto da una foto, così vedo cosa manca"
     ],
-    "appli": "Atala : AI Running Coach",
-    "sous": "Reach your running goals",
-    "legende": "l'app:"
+    "appli": "Calyra",
+    "sous": "Calorie tracker by photo",
+    "legende": "l'app:",
+    "carte": {
+     "calories": "Calorie",
+     "proteines": "Proteine",
+     "lipides": "Grassi",
+     "glucides": "Carboidrati"
+    }
    },
    "hu": {
-    "titre": "korai futás, _akár rövid is_",
-    "intro": "a legszebb reggelű lányok _előbb mozognak_",
+    "titre": "_kiegyensúlyozott tányér_, mindig",
+    "intro": "fehérje, zöldség, _jó szénhidrát_",
     "paragraphes": [
-     "reggeli futást terveztem, aztán terv nélkül keltem és _ágyban maradtam_",
-     "a tippem: egy futóedző app, mint az Atala, kirakja _az egész heted_, te csak befűzöd a cipőd"
+     "a kiegyensúlyozott tányértól _egész délután bírod_",
+     "a tippem: a Calyra alkalmazás fotóból mutatja a tányérom _makróit_, így látom, mi hiányzik"
     ],
-    "appli": "Atala : AI Running Coach",
-    "sous": "Reach your running goals",
-    "legende": "az app:"
+    "appli": "Calyra",
+    "sous": "Calorie tracker by photo",
+    "legende": "az app:",
+    "carte": {
+     "calories": "Kalória",
+     "proteines": "Fehérje",
+     "lipides": "Zsír",
+     "glucides": "Szénhidrát"
+    }
    },
    "ro": {
-    "titre": "alergare matinală, _chiar scurtă_",
-    "intro": "fetele cu cele mai faine dimineți _se mișcă întâi_",
+    "titre": "_farfurie echilibrată_ mereu",
+    "intro": "proteine, legume, _carbo buni_",
     "paragraphes": [
-     "voiam să alerg dimineața, dar mă trezeam fără plan și _rămâneam în pat_",
-     "sfatul meu: o aplicație de running coach ca Atala îți face _toată săptămâna_, tu doar te încalți"
+     "o farfurie echilibrată îți ține energia _constantă până seara_",
+     "sfatul meu: aplicația Calyra îmi arată _macronutrienții_ din farfurie dintr-o poză, ca să văd ce lipsește"
     ],
-    "appli": "Atala : AI Running Coach",
-    "sous": "Reach your running goals",
-    "legende": "aplicația:"
+    "appli": "Calyra",
+    "sous": "Calorie tracker by photo",
+    "legende": "aplicația:",
+    "carte": {
+     "calories": "Calorii",
+     "proteines": "Proteine",
+     "lipides": "Grăsimi",
+     "glucides": "Carbohidrați"
+    }
    },
    "el": {
-    "titre": "ένα πρωινό τρέξιμο, _έστω και λίγο_",
-    "intro": "τα κορίτσια με τα καλύτερα πρωινά _κινούνται πρώτα_",
+    "titre": "_ισορροπημένο πιάτο_, πάντα",
+    "intro": "πρωτεΐνη, λαχανικά, _καλά carbs_",
     "paragraphes": [
-     "ήθελα να τρέχω το πρωί, αλλά ξυπνούσα χωρίς πλάνο κι _έμενα στο κρεβάτι_",
-     "το tip μου: μια εφαρμογή προπονητή όπως η Atala στήνει _όλη σου τη βδομάδα_, εσύ δένεις κορδόνια"
+     "το ισορροπημένο πιάτο σε κρατά _σταθερή όλο το απόγευμα_",
+     "το tip μου: η εφαρμογή Calyra μου δείχνει _τα macros_ του πιάτου από μια φωτό, και βλέπω τι λείπει"
     ],
-    "appli": "Atala : AI Running Coach",
-    "sous": "Reach your running goals",
-    "legende": "η εφαρμογή:"
+    "appli": "Calyra",
+    "sous": "Calorie tracker by photo",
+    "legende": "η εφαρμογή:",
+    "carte": {
+     "calories": "Θερμίδες",
+     "proteines": "Πρωτεΐνες",
+     "lipides": "Λιπαρά",
+     "glucides": "Υδατάνθρακες"
+    }
    }
   },
   {
@@ -492,5 +534,6 @@
     "chute": "αργή αρχή, _απαλή μέρα_"
    }
   }
- ]
+ ],
+ "calyra": "V6"
 }

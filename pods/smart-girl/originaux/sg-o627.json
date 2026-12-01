@@ -1,0 +1,56 @@
+{
+ "source_id": "sg-o627",
+ "type_bleo": "full_test",
+ "titre": "famous cafés where history was written #cafe #paris #literature #smartgirl #travel",
+ "musique_titre": "i love this song",
+ "musique_url": "https://www.tiktok.com/music/i-love-this-song-7305905594472024865",
+ "inspirations": [
+  "905ac33d-906a-4223-9d93-29df2e258b6f"
+ ],
+ "notes": "cta A. Full test 11/15 (la jauge en demande 15 sur 37) : accroche jamais faite chez nous (« cafés where » absent des accroches du label et de nos originaux). Angle de placement appliqué. Accroches écrites : « famous cafés where history was written » (retenue : voyage + littérature ; angle « getting the references »), « best cafés in europe » (écartée : guide), « writers' cafés » (écartée : proche de « things you didn't know about famous writers »). Faits vérifiés : Le Procope (Paris, 1686), Les Deux Magots et le Café de Flore (Sartre, Simone de Beauvoir), le Caffè Florian (Venise, 1720), le Café Central (Vienne), A Brasileira (Lisbonne, la statue de Pessoa en terrasse). Sophia sur le dernier à la première personne (cta A). CTA : cta A = dernier item, à la première personne ; cta B = au milieu du deck, sur un fait ou une histoire ; cta C = l'appli comme rituel à la place du scroll (« an app like Sophia »). Le texte de base ne cite jamais Sophia ; la version Sophia est dans texte_sophia.",
+ "slides": [
+  {
+   "position": 1,
+   "media_id": "6e53b49f",
+   "texte_overlay": "famous cafés where history\nwas written",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7671621634410777877/1.jpg"
+  },
+  {
+   "position": 2,
+   "media_id": "c784831d",
+   "texte_overlay": "le procope, paris, 1686",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7671621634410777877/2.jpg"
+  },
+  {
+   "position": 3,
+   "media_id": "be358f26",
+   "texte_overlay": "les deux magots & café de flore\n\nsartre and simone de beauvoir\nwrote there.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7671621634410777877/3.jpg"
+  },
+  {
+   "position": 4,
+   "media_id": "ee658035",
+   "texte_overlay": "caffè florian, venice, 1720",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7671621634410777877/4.jpg"
+  },
+  {
+   "position": 5,
+   "media_id": "8620f56a",
+   "texte_overlay": "café central, vienna",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7671621634410777877/5.jpg"
+  },
+  {
+   "position": 6,
+   "media_id": "f9e9e740",
+   "texte_overlay": "a brasileira, lisbon\n\npessoa still sits outside, in bronze.\ni read about it this morning.",
+   "texte_sophia": "a brasileira, lisbon\n\npessoa still sits outside, in bronze. i read about\nit on an app like Sophia.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7671621634410777877/6.jpg"
+  },
+  {
+   "position": 7,
+   "media_id": "a7515fb9",
+   "texte_overlay": "which one would you write in?",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7671621634410777877/7.jpg"
+  }
+ ]
+}

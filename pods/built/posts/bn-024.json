@@ -35,10 +35,7 @@
   "titre": "FUNDO DE VIDEO",
   "url": "https://www.tiktok.com/music/fundo-de-video-7517337106206656513"
  },
- "notes": "Full test (boîte vide). Famille « GLOW UP HACKS FOR MEN. » de @built.not.born61 (494.6 k vues, 2026-11-14), même gabarit. Slide Atala (conseil 3) : un homme qui court détouré (banque male_run : dfb645a3, aucune marque lisible, pas ceux de la veille) et le logo d'Atala. placement_atala : voix TU (hook de 7 mots), argument « débuter : un plan qui part de sorties courtes ». En 10 langues, traduites à la main. Images : Seedream détourées par BiRefNet, en noir et blanc.",
- "banque": {
-  "images/detoures/coureur-pluie.png": "dfb645a3-052b-4998-8a88-b67092f1b321"
- },
+ "notes": "Full test (boîte vide). Famille « GLOW UP HACKS FOR MEN. » de @built.not.born61 (494.6 k vues, 2026-11-14), même gabarit. En 10 langues, traduites à la main. Images : Seedream détourées par BiRefNet, en noir et blanc. Refait avec Calyra le 01/12 (0899, ordre d'Adrien relayé par le chef des podz) : le conseil « courir » d'Atala devient un conseil nutrition Calyra (V4, objet assiette, logo de Calyra), le reste ne change pas ; déposé sous bn-024-c.",
  "slides": [
   {
    "type": "couverture",
@@ -168,49 +165,49 @@
   },
   {
    "type": "conseil",
-   "atala": true,
-   "image": "images/detoures/coureur-pluie.png",
+   "calyra": true,
+   "image": "images/detoures/assiette.png",
    "mode": "objet",
-   "taille": 560,
+   "taille": 460,
    "en": {
-    "titre": "3. Start running now",
-    "texte": "Starting young builds a habit that lasts. A running coach app like Atala builds your plan from short, easy runs."
+    "titre": "3. Know what you eat",
+    "texte": "Guessing calories rarely works. Snap your meals on the Calyra app for a week and see where they really come from."
    },
    "de": {
-    "titre": "3. Fang jetzt mit Laufen an",
-    "texte": "Wer jung anfängt, baut eine Gewohnheit, die bleibt. Eine Lauf-App mit Coach wie Atala baut deinen Plan aus kurzen, lockeren Läufen auf."
+    "titre": "3. Wisse, was du isst",
+    "texte": "Kalorien schätzen klappt selten. Fotografier eine Woche lang deine Mahlzeiten in der Calyra-App und sieh, woher sie kommen."
    },
    "es-419": {
-    "titre": "3. Empieza a correr ya",
-    "texte": "Empezar joven crea un hábito que dura. Una app de running con entrenador como Atala arma tu plan con salidas cortas y suaves."
+    "titre": "3. Sabe lo que comes",
+    "texte": "Adivinar calorías casi nunca funciona. Toma foto de tus comidas en la app Calyra una semana y ve de dónde vienen."
    },
    "it": {
-    "titre": "3. Inizia a correre ora",
-    "texte": "Iniziare da giovane crea un'abitudine che dura. Un'app con coach per la corsa come Atala costruisce il piano partendo da uscite brevi e facili."
+    "titre": "3. Sappi cosa mangi",
+    "texte": "Indovinare le calorie raramente funziona. Fotografa i pasti con l'app Calyra per una settimana e vedi da dove arrivano."
    },
    "pl": {
-    "titre": "3. Zacznij biegać teraz",
-    "texte": "Kto zaczyna młodo, buduje nawyk na lata. Aplikacja z trenerem biegania, taka jak Atala, układa plan od krótkich, spokojnych biegów."
+    "titre": "3. Wiedz, co jesz",
+    "texte": "Zgadywanie kalorii rzadko działa. Przez tydzień rób zdjęcia posiłków w aplikacji Calyra i zobacz, skąd naprawdę się biorą."
    },
    "tr": {
-    "titre": "3. Koşmaya şimdi başla",
-    "texte": "Genç başlamak kalıcı bir alışkanlık kazandırır. Atala gibi bir koşu koçu uygulaması planını kısa ve rahat koşulardan kurar."
+    "titre": "3. Ne yediğini bil",
+    "texte": "Kaloriyi tahmin etmek nadiren işe yarar. Bir hafta yemeklerini Calyra uygulamasında çek, gerçekte nereden geldiklerini gör."
    },
    "hu": {
-    "titre": "3. Kezdj el futni most",
-    "texte": "Aki fiatalon kezd, tartós szokást épít. Egy futóedzős app, mint az Atala, rövid, könnyű futásokból építi fel a terved."
+    "titre": "3. Tudd, mit eszel",
+    "texte": "A kalóriák becslése ritkán működik. Egy hétig fotózd az étkezéseid a Calyra alkalmazásban, és lásd, honnan jönnek."
    },
    "el": {
-    "titre": "3. Ξεκίνα τρέξιμο τώρα",
-    "texte": "Όποιος ξεκινά νέος χτίζει μια συνήθεια που μένει. Μια εφαρμογή προπονητή τρεξίματος όπως το Atala χτίζει το πλάνο σου από μικρά, εύκολα τρεξίματα."
+    "titre": "3. Μάθε τι τρως",
+    "texte": "Το να μαντεύεις θερμίδες σπάνια δουλεύει. Φωτογράφιζε τα γεύματά σου στην εφαρμογή Calyra για μια βδομάδα."
    },
    "ro": {
-    "titre": "3. Începe să alergi acum",
-    "texte": "Când începi de tânăr, obiceiul rămâne. O aplicație cu antrenor de alergare, ca Atala, îți construiește planul din alergări scurte și ușoare."
+    "titre": "3. Știi ce mănânci",
+    "texte": "Ghicitul caloriilor rar funcționează. Fă poze meselor în aplicația Calyra o săptămână și vezi de unde vin de fapt."
    },
    "sr": {
-    "titre": "3. Počni da trčiš sada",
-    "texte": "Ko počne mlad, stiče naviku koja ostaje. Aplikacija sa trenerom za trčanje, kao što je Atala, slaže ti plan od kratkih, laganih trčanja."
+    "titre": "3. Znaj šta jedeš",
+    "texte": "Pogađanje kalorija retko uspeva. Nedelju dana slikaj obroke u aplikaciji Calyra i vidi odakle stvarno dolaze."
    }
   },
   {

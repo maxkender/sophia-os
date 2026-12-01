@@ -10,12 +10,22 @@
  "titre": {
   "en": "5 languages even polyglots struggle with",
   "hu": "5 nyelv, amivel még a poliglottok is szenvednek",
-  "sr": "5 jezika s kojima se muče čak i poligloti"
+  "sr": "5 jezika s kojima se muče čak i poligloti",
+  "de": "5 sprachen, an denen selbst polyglotte scheitern",
+  "it": "5 lingue su cui sbattono anche i poliglotti",
+  "nl": "5 talen waar zelfs polyglotten mee worstelen",
+  "pt-BR": "5 idiomas que até poliglotas sofrem pra aprender",
+  "tr": "poliglotların bile zorlandığı 5 dil"
  },
  "legendes": {
   "en": "#niche #languagelearning #polyglot #lockedin",
   "hu": "#nyelvtanulás #nyelvek #poliglott #tanulás",
-  "sr": "#jezici #učenje #poliglota #znanje"
+  "sr": "#jezici #učenje #poliglota #znanje",
+  "de": "#sprachenlernen #sprachen #polyglott #lernen",
+  "it": "#lingue #imparare #poliglotta #nicchia",
+  "nl": "#talenleren #talen #polyglot #leren",
+  "pt-BR": "#idiomas #aprender #poliglota #nicho",
+  "tr": "#dilöğrenmek #yabancıdil #poliglot #niş"
  },
  "musique": {
   "titre": "original sound - Spëāķèř",
@@ -39,6 +49,31 @@
     "titre": "5 jezika s kojima se muče čak i poligloti",
     "image": "images/cerveau-27.jpg",
     "legende": "(budi iskren)"
+   },
+   "de": {
+    "titre": "5 sprachen, an denen selbst polyglotte scheitern",
+    "image": "images/cerveau-30.jpg",
+    "legende": "(sei ehrlich)"
+   },
+   "it": {
+    "titre": "5 lingue su cui sbattono anche i poliglotti",
+    "image": "images/cerveau-32.jpg",
+    "legende": "(sii sincero)"
+   },
+   "nl": {
+    "titre": "5 talen waar zelfs polyglotten mee worstelen",
+    "image": "images/cerveau-34.jpg",
+    "legende": "(wees eerlijk)"
+   },
+   "pt-BR": {
+    "titre": "5 idiomas que até poliglotas sofrem pra aprender",
+    "image": "images/cerveau-36.jpg",
+    "legende": "(seja sincero)"
+   },
+   "tr": {
+    "titre": "poliglotların bile zorlandığı 5 dil",
+    "image": "images/cerveau-38.jpg",
+    "legende": "(dürüst ol)"
    }
   },
   {
@@ -60,6 +95,36 @@
     "difficulte": "29/50",
     "texte": "mutacije: \"cath\" (mačka) postaje \"gath\", \"nghath\" ili \"chath\" zavisno od reči ispred. početak reči se stalno menja",
     "image": "images/pays-galles.jpg"
+   },
+   "de": {
+    "titre": "Walisisch",
+    "difficulte": "29/50",
+    "texte": "mutationen: \"cath\" (katze) kann je nach wort davor zu \"gath\", \"nghath\" oder \"chath\" werden. der wortanfang ändert sich ständig",
+    "image": "images/pays-galles.jpg"
+   },
+   "it": {
+    "titre": "Gallese",
+    "difficulte": "29/50",
+    "texte": "mutazioni: \"cath\" (gatto) può diventare \"gath\", \"nghath\" o \"chath\" a seconda della parola prima. l'inizio delle parole cambia di continuo",
+    "image": "images/pays-galles.jpg"
+   },
+   "nl": {
+    "titre": "Welsh",
+    "difficulte": "29/50",
+    "texte": "mutaties: \"cath\" (kat) kan \"gath\", \"nghath\" of \"chath\" worden, afhankelijk van het woord ervoor. het begin van woorden verandert steeds",
+    "image": "images/pays-galles.jpg"
+   },
+   "pt-BR": {
+    "titre": "Galês",
+    "difficulte": "29/50",
+    "texte": "mutações: \"cath\" (gato) pode virar \"gath\", \"nghath\" ou \"chath\" dependendo da palavra antes. o começo das palavras vive mudando",
+    "image": "images/pays-galles.jpg"
+   },
+   "tr": {
+    "titre": "Galce",
+    "difficulte": "29/50",
+    "texte": "mutasyonlar: \"cath\" (kedi), önündeki kelimeye göre \"gath\", \"nghath\" ya da \"chath\" olabilir. kelimelerin başı sürekli değişir",
+    "image": "images/pays-galles.jpg"
    }
   },
   {
@@ -80,6 +145,36 @@
     "titre": "Amharski",
     "difficulte": "34/50",
     "texte": "piše se pismom u kom je svaki znak spoj suglasnika i samoglasnika. ima ih preko 200",
+    "image": "images/ethiopie.jpg"
+   },
+   "de": {
+    "titre": "Amharisch",
+    "difficulte": "34/50",
+    "texte": "geschrieben in einer schrift, in der jedes zeichen ein konsonant plus vokal ist. es gibt mehr als 200 davon",
+    "image": "images/ethiopie.jpg"
+   },
+   "it": {
+    "titre": "Amarico",
+    "difficulte": "34/50",
+    "texte": "si scrive con un alfabeto in cui ogni segno è una consonante più una vocale. ce ne sono più di 200",
+    "image": "images/ethiopie.jpg"
+   },
+   "nl": {
+    "titre": "Amhaars",
+    "difficulte": "34/50",
+    "texte": "geschreven in een schrift waarin elk teken een medeklinker plus een klinker is. er zijn er meer dan 200",
+    "image": "images/ethiopie.jpg"
+   },
+   "pt-BR": {
+    "titre": "Amárico",
+    "difficulte": "34/50",
+    "texte": "escrito num alfabeto em que cada símbolo é uma consoante mais uma vogal. são mais de 200",
+    "image": "images/ethiopie.jpg"
+   },
+   "tr": {
+    "titre": "Amharca",
+    "difficulte": "34/50",
+    "texte": "her işaretin bir ünsüz artı bir ünlü olduğu bir yazıyla yazılır. 200'den fazla işaret var",
     "image": "images/ethiopie.jpg"
    }
   },
@@ -103,6 +198,36 @@
     "difficulte": "4/50",
     "texte": "10 minuta, lekcija koju je napisao pravi profesor, pa kviz da se zapamti. najlakša stvar na ovoj listi",
     "telephone": "cours"
+   },
+   "de": {
+    "titre": "Eine Lektion am Tag auf Sophia",
+    "difficulte": "4/50",
+    "texte": "10 minuten, eine lektion von einem echten professor, dann ein quiz, damit es hängen bleibt. das leichteste auf dieser liste",
+    "telephone": "cours"
+   },
+   "it": {
+    "titre": "Una lezione al giorno su Sophia",
+    "difficulte": "4/50",
+    "texte": "10 minuti, una lezione scritta da un vero professore, poi un quiz per fissarla. la cosa più facile di questa lista",
+    "telephone": "cours"
+   },
+   "nl": {
+    "titre": "Elke dag een les op Sophia",
+    "difficulte": "4/50",
+    "texte": "10 minuten, een les geschreven door een echte professor, daarna een quiz zodat het blijft hangen. het makkelijkste op deze lijst",
+    "telephone": "cours"
+   },
+   "pt-BR": {
+    "titre": "Uma lição por dia no Sophia",
+    "difficulte": "4/50",
+    "texte": "10 minutos, uma lição escrita por um professor de verdade, e depois um quiz pra fixar. a coisa mais fácil desta lista",
+    "telephone": "cours"
+   },
+   "tr": {
+    "titre": "Sophia'da günde bir ders",
+    "difficulte": "4/50",
+    "texte": "10 dakika, gerçek bir profesörün yazdığı bir ders, sonra akılda kalsın diye bir quiz. bu listedeki en kolay şey",
+    "telephone": "cours"
    }
   },
   {
@@ -123,6 +248,36 @@
     "titre": "Grenlandski",
     "difficulte": "40/50",
     "texte": "reči se grade nizanjem nastavaka, pa jedna reč može da kaže ono za šta engleskom treba cela rečenica",
+    "image": "images/groenland.jpg"
+   },
+   "de": {
+    "titre": "Grönländisch",
+    "difficulte": "40/50",
+    "texte": "wörter entstehen durch aneinandergehängte endungen, sodass ein wort sagt, wofür das deutsche einen ganzen satz braucht",
+    "image": "images/groenland.jpg"
+   },
+   "it": {
+    "titre": "Groenlandese",
+    "difficulte": "40/50",
+    "texte": "le parole si costruiscono impilando suffissi, così una sola parola dice quello che in italiano richiede una frase intera",
+    "image": "images/groenland.jpg"
+   },
+   "nl": {
+    "titre": "Groenlands",
+    "difficulte": "40/50",
+    "texte": "woorden worden gebouwd door achtervoegsels te stapelen, dus één woord zegt wat het nederlands met een hele zin doet",
+    "image": "images/groenland.jpg"
+   },
+   "pt-BR": {
+    "titre": "Groenlandês",
+    "difficulte": "40/50",
+    "texte": "as palavras são montadas empilhando sufixos, então uma palavra só diz o que o português precisa de uma frase inteira pra dizer",
+    "image": "images/groenland.jpg"
+   },
+   "tr": {
+    "titre": "Grönlandca",
+    "difficulte": "40/50",
+    "texte": "kelimeler ekler üst üste eklenerek kurulur, yani tek bir kelime bütün bir cümlenin anlattığını anlatabilir",
     "image": "images/groenland.jpg"
    }
   },
@@ -145,6 +300,36 @@
     "difficulte": "43/50",
     "texte": "više od 15 suglasnika-klikova, koji se prave jezikom uz zube, nepce ili bočnu stranu usta",
     "image": "images/cap-oriental.jpg"
+   },
+   "de": {
+    "titre": "Xhosa",
+    "difficulte": "43/50",
+    "texte": "mehr als 15 klicklaute, gebildet mit der zunge an den zähnen, am gaumen oder an der seite des mundes",
+    "image": "images/cap-oriental.jpg"
+   },
+   "it": {
+    "titre": "Xhosa",
+    "difficulte": "43/50",
+    "texte": "più di 15 consonanti a clic, fatte con la lingua contro i denti, il palato o il lato della bocca",
+    "image": "images/cap-oriental.jpg"
+   },
+   "nl": {
+    "titre": "Xhosa",
+    "difficulte": "43/50",
+    "texte": "meer dan 15 klikmedeklinkers, gemaakt met de tong tegen de tanden, het gehemelte of de zijkant van de mond",
+    "image": "images/cap-oriental.jpg"
+   },
+   "pt-BR": {
+    "titre": "Xhosa",
+    "difficulte": "43/50",
+    "texte": "mais de 15 consoantes de clique, feitas com a língua nos dentes, no céu da boca ou na lateral da boca",
+    "image": "images/cap-oriental.jpg"
+   },
+   "tr": {
+    "titre": "Xhosa",
+    "difficulte": "43/50",
+    "texte": "15'ten fazla tık ünsüzü var; dil dişlere, damağa ya da ağzın yanına vurularak çıkarılır",
+    "image": "images/cap-oriental.jpg"
    }
   },
   {
@@ -165,6 +350,36 @@
     "titre": "Navaho",
     "difficulte": "47/50",
     "texte": "glagoli nose najveći deo značenja i menjaju oblik na složene načine. u drugom svetskom ratu amerika je koristila navaho šifrante, i šifra nikad nije provaljena",
+    "image": "images/monument-valley.jpg"
+   },
+   "de": {
+    "titre": "Navajo",
+    "difficulte": "47/50",
+    "texte": "die verben tragen den großteil der bedeutung und ändern ihre form auf komplizierte weise. im zweiten weltkrieg setzten die usa navajo-codesprecher ein, und der code wurde nie geknackt",
+    "image": "images/monument-valley.jpg"
+   },
+   "it": {
+    "titre": "Navajo",
+    "difficulte": "47/50",
+    "texte": "i verbi portano quasi tutto il significato e cambiano forma in modi complessi. nella seconda guerra mondiale gli usa usarono i code talker navajo, e il codice non fu mai decifrato",
+    "image": "images/monument-valley.jpg"
+   },
+   "nl": {
+    "titre": "Navajo",
+    "difficulte": "47/50",
+    "texte": "werkwoorden dragen het grootste deel van de betekenis en veranderen op ingewikkelde manieren van vorm. in de tweede wereldoorlog gebruikten de vs navajo-codesprekers, en de code is nooit gekraakt",
+    "image": "images/monument-valley.jpg"
+   },
+   "pt-BR": {
+    "titre": "Navajo",
+    "difficulte": "47/50",
+    "texte": "os verbos carregam quase todo o sentido e mudam de forma de jeitos complicados. na segunda guerra, os eua usaram falantes de navajo como código, e ele nunca foi quebrado",
+    "image": "images/monument-valley.jpg"
+   },
+   "tr": {
+    "titre": "Navajo",
+    "difficulte": "47/50",
+    "texte": "fiiller anlamın çoğunu taşır ve karmaşık şekillerde biçim değiştirir. ikinci dünya savaşında abd navajo şifre konuşmacılarını kullandı ve şifre hiç çözülemedi",
     "image": "images/monument-valley.jpg"
    }
   }

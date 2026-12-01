@@ -1,0 +1,732 @@
+{
+ "id": "bmc-011",
+ "type_bleo": "full_test",
+ "source": {
+  "url": "https://www.tiktok.com/@thebiomechanic/photo/7695383642104761622",
+  "vues": 93400,
+  "publie_le": "2026-10-11",
+  "accroche": "Sleep Tierlist For Optimal Health (Science based)"
+ },
+ "titre": {
+  "en": "evening habits ranked for optimal health",
+  "it": "tierlist della sera per una salute ottimale",
+  "hu": "esti tierlist az optimális egészségért",
+  "sr": "večernja tierlista za optimalno zdravlje",
+  "ro": "obiceiuri de seară clasate pentru o sănătate optimă",
+  "de": "abend-gewohnheiten im ranking für optimale gesundheit",
+  "tr": "optimal sağlık için akşam alışkanlıkları sıralaması"
+ },
+ "legendes": {
+  "en": "your tomorrow starts tonight 🌙 #eveningroutine #health #biohacking #running #sleep",
+  "it": "il tuo domani inizia stasera 🌙 #routineserale #salute #benessere #corsa #sonno",
+  "hu": "a holnapod ma este kezdődik 🌙 #estirutin #egészség #biohacking #futás #alvás",
+  "sr": "tvoje sutra počinje večeras 🌙 #večernjarutina #zdravlje #biohacking #trčanje #san",
+  "ro": "ziua de mâine începe în seara asta 🌙 #rutinadeseara #sănătate #biohacking #alergare #somn",
+  "de": "dein morgen beginnt heute abend 🌙 #abendroutine #gesundheit #biohacking #laufen #schlaf",
+  "tr": "yarının bu gece başlar 🌙 #akşamrutini #sağlık #biohacking #koşu #uyku"
+ },
+ "musique": {
+  "titre": "Becha (Sped Up)",
+  "url": "https://www.tiktok.com/music/Becha-Sped-Up-7680166793501575185"
+ },
+ "banque": {
+  "images/banque/ev-scroll.jpg": "13155a41-988e-4bbb-9383-a12997aa2a24",
+  "images/banque/ev-hiit.jpg": "c26ace5d-3872-4f56-8c13-2b9ed07253c8",
+  "images/banque/ev-cafe.jpg": "6a3edc02-7a5e-47ca-a257-70934690d768",
+  "images/banque/ev-diner.jpg": "4ee44fde-123a-4b7e-a800-2ed6762ebc78",
+  "images/banque/ev-tisane.jpg": "26d975bf-b74e-4dbc-89b5-65bbac420dfd",
+  "images/banque/ev-bougies.jpg": "4cdbc7fa-3337-4bb1-883a-c97ae42e3726",
+  "images/banque/ev-livre.jpg": "38d562a6-d390-4fe7-a295-e300e93a6606",
+  "images/banque/ev-marche.jpg": "0a110ba9-9ddb-42ca-a1e8-2a620987ff10",
+  "images/banque/ev-coucher.jpg": "1e941665-338e-4b8d-a0ac-8babaf30eaa6",
+  "images/banque/cy-011.jpg": "0e528bec-c7d6-461d-97dc-2fc6b85b911b"
+ },
+ "notes": "Full test du 25/11 : « Evening Tierlist For Optimal Health (Science based) », idée de l'AGENT.md, au format de ses tier lists de vie quotidienne (Morning 718 k, Sleep 93 k) ; source gardée pour mémoire. En, it, hu, sr (traduits à la main). Croquis neuf (soir.jpg, Seedream). Slide Atala (10) : le A tier « An Easy Evening Run », une silhouette qui court (banque) et le logo d'Atala ; la S tier finale reste le coucher régulier. Texte selon placement_atala : hook de 5 mots → NEUTRE, un seul argument : la séance du soir déjà prévue ; version « cta K' ». Faits : écrans et lumière le soir retardent l'endormissement (Chang et al., PNAS 2015) ; la lumière de la pièce le soir supprime la mélatonine (Gooley et al., JCEM 2011) ; caféine, demi-vie de plusieurs heures (Drake et al. 2013) ; effort intense dans l'heure avant le coucher, effort modéré non (Stutz et al., Sports Med 2019) ; marche après repas et glycémie (Buffey et al., Sports Med 2022) ; régularité du coucher. Aucun effet attribué à une plante. Rien de médical. | 01/12 : Atala remplacée par Calyra ; redéposé comme post neuf bmc-011 (le bm-011 validé servait Atala, qui est en pause), sans logo à la demande d'Adrien (ordre d'Adrien, migration 0899, pods/CALYRA.md) : la slide 10 devient l'élément Calyra « A Planned Dinner » au même tier, une photo de repas de la banque et le logo de Calyra ; le reste du post est inchangé. Chiffres de repas donnés comme estimations, jamais garantis. Titre anglais changé de « evening tierlist for optimal health » en « evening habits ranked for optimal health » : BLEO refuse une accroche déjà dans le label.",
+ "slides": [
+  {
+   "type": "couverture",
+   "icone": "images/dessins/tete.png",
+   "dessin": "images/dessins/soir.jpg",
+   "en": {
+    "lignes": [
+     "Evening Tierlist",
+     "For *Optimal* Health"
+    ],
+    "note": "(Science based)"
+   },
+   "it": {
+    "lignes": [
+     "Tierlist della Sera",
+     "Salute *Ottimale*"
+    ],
+    "note": "(Basata sulla scienza)"
+   },
+   "hu": {
+    "lignes": [
+     "Esti Tierlist",
+     "*Optimális* Egészség"
+    ],
+    "note": "(Tudományosan megalapozva)"
+   },
+   "sr": {
+    "lignes": [
+     "Večernja Tierlista",
+     "*Optimalno* Zdravlje"
+    ],
+    "note": "(Naučno zasnovano)"
+   },
+   "ro": {
+    "lignes": [
+     "Tierlist Seară",
+     "Sănătate *Optimă*"
+    ],
+    "note": "(Bazat pe știință)"
+   },
+   "de": {
+    "lignes": [
+     "Abend Tierlist",
+     "*Optimal* Gesund"
+    ],
+    "note": "(Wissenschaftlich belegt)"
+   },
+   "tr": {
+    "lignes": [
+     "Akşam Tier Listesi",
+     "*Optimal* Sağlık"
+    ],
+    "note": "(Bilime dayalı)"
+   }
+  },
+  {
+   "type": "tier",
+   "photo": "images/banque/ev-scroll.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "tier": "F",
+    "nom": "Scrolling Until Midnight",
+    "paragraphes": [
+     "Endless feeds and bright screens keep your brain switched on long after your body wants to rest.",
+     "You sleep later and lighter, and wake up tired."
+    ]
+   },
+   "it": {
+    "tier": "F",
+    "nom": "Scrollare Fino a Mezzanotte",
+    "paragraphes": [
+     "Feed infiniti e schermi luminosi tengono il cervello acceso molto dopo che il corpo vuole riposare.",
+     "Dormi più tardi e più leggero, e domani inizi stanco."
+    ]
+   },
+   "hu": {
+    "tier": "F",
+    "nom": "Görgetés Éjfélig",
+    "paragraphes": [
+     "A végtelen hírfolyam és a világos képernyő ébren tartja az agyad, jóval azután is, hogy a tested pihenne.",
+     "Később és felületesebben alszol, és fáradtan indul a holnap."
+    ]
+   },
+   "sr": {
+    "tier": "F",
+    "nom": "Skrolovanje do Ponoći",
+    "paragraphes": [
+     "Beskrajni fidovi i svetli ekrani drže mozak uključenim dugo pošto telo želi da se odmori.",
+     "Zaspiš kasnije i pliće, a sutra počinješ umoran."
+    ]
+   },
+   "ro": {
+    "tier": "F",
+    "nom": "Scroll Până la Miezul Nopții",
+    "paragraphes": [
+     "Feedurile fără sfârșit și ecranele luminoase îți țin creierul pornit mult după ce corpul vrea odihnă.",
+     "Dormi mai târziu și mai ușor și te trezești obosit."
+    ]
+   },
+   "de": {
+    "tier": "F",
+    "nom": "Scrollen Bis Mitternacht",
+    "paragraphes": [
+     "Endlose Feeds und helle Bildschirme halten dein Gehirn an, lange nachdem dein Körper ruhen will.",
+     "Du schläfst später und leichter und wachst müde auf."
+    ]
+   },
+   "tr": {
+    "tier": "F",
+    "nom": "Gece Yarısına Kadar Scroll",
+    "paragraphes": [
+     "Bitmeyen akışlar ve parlak ekranlar, vücudun dinlenmek istedikten çok sonra bile beynini açık tutar.",
+     "Daha geç ve daha hafif uyursun, yorgun uyanırsın."
+    ]
+   }
+  },
+  {
+   "type": "tier",
+   "photo": "images/banque/ev-hiit.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "tier": "F",
+    "nom": "Hard Training At 10 PM",
+    "paragraphes": [
+     "An all-out session right before bed keeps your heart rate and temperature up when they should drop.",
+     "Train earlier, or keep late sessions truly easy."
+    ]
+   },
+   "it": {
+    "tier": "F",
+    "nom": "Allenamento Duro alle 22",
+    "paragraphes": [
+     "Una seduta a tutta prima di dormire tiene alti battito e temperatura quando dovrebbero scendere.",
+     "Allenati prima, o tieni davvero facili le sedute tardive."
+    ]
+   },
+   "hu": {
+    "tier": "F",
+    "nom": "Kemény Edzés Este 10-kor",
+    "paragraphes": [
+     "Egy maximális edzés lefekvés előtt magasan tartja a pulzust és a testhőt, amikor csökkenniük kellene.",
+     "Eddz korábban, vagy legyenek a késői edzések tényleg könnyűek."
+    ]
+   },
+   "sr": {
+    "tier": "F",
+    "nom": "Težak Trening u 22h",
+    "paragraphes": [
+     "Trening punom snagom pred spavanje drži puls i telesnu temperaturu visoko kad bi trebalo da padaju.",
+     "Treniraj ranije, ili neka kasni treninzi budu zaista laki."
+    ]
+   },
+   "ro": {
+    "tier": "F",
+    "nom": "Antrenament Greu la 22:00",
+    "paragraphes": [
+     "O sesiune la maxim înainte de culcare îți ține pulsul și temperatura sus când ar trebui să scadă.",
+     "Antrenează-te mai devreme sau ține-le târzii foarte ușoare."
+    ]
+   },
+   "de": {
+    "tier": "F",
+    "nom": "Hartes Training Um 22 Uhr",
+    "paragraphes": [
+     "Eine Vollgas-Einheit kurz vor dem Schlafen hält Puls und Temperatur oben, wenn sie sinken sollten.",
+     "Trainiere früher, oder halte späte Einheiten wirklich locker."
+    ]
+   },
+   "tr": {
+    "tier": "F",
+    "nom": "Gece 10'da Sert Antrenman",
+    "paragraphes": [
+     "Yatmadan hemen önce son gaz bir seans, düşmeleri gerekirken nabzını ve ısını yüksek tutar.",
+     "Daha erken antrenman yap ya da geç seansları gerçekten kolay tut."
+    ]
+   }
+  },
+  {
+   "type": "tier",
+   "photo": "images/banque/ev-cafe.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "tier": "D",
+    "nom": "Coffee After Dinner",
+    "paragraphes": [
+     "Caffeine stays in your body for hours. An evening espresso is still working when you turn off the light.",
+     "Switch to something without caffeine after lunch."
+    ]
+   },
+   "it": {
+    "tier": "D",
+    "nom": "Caffè Dopo Cena",
+    "paragraphes": [
+     "La caffeina resta nel corpo per ore. Un espresso serale lavora ancora quando spegni la luce.",
+     "Dopo pranzo passa a qualcosa senza caffeina."
+    ]
+   },
+   "hu": {
+    "tier": "D",
+    "nom": "Kávé Vacsora Után",
+    "paragraphes": [
+     "A koffein órákig a szervezetedben marad. Egy esti eszpresszó még akkor is hat, amikor lekapcsolod a villanyt.",
+     "Ebéd után válts valamire koffein nélkül."
+    ]
+   },
+   "sr": {
+    "tier": "D",
+    "nom": "Kafa Posle Večere",
+    "paragraphes": [
+     "Kofein ostaje u telu satima. Večernji espreso i dalje deluje kad ugasiš svetlo.",
+     "Posle ručka pređi na nešto bez kofeina."
+    ]
+   },
+   "ro": {
+    "tier": "D",
+    "nom": "Cafea După Cină",
+    "paragraphes": [
+     "Cafeina rămâne în corp ore întregi. Un espresso de seară încă lucrează când stingi lumina.",
+     "Trece la ceva fără cafeină după prânz."
+    ]
+   },
+   "de": {
+    "tier": "D",
+    "nom": "Kaffee Nach Dem Essen",
+    "paragraphes": [
+     "Koffein bleibt stundenlang im Körper. Ein Espresso am Abend wirkt noch, wenn du das Licht ausmachst.",
+     "Nach dem Mittag lieber etwas ohne Koffein."
+    ]
+   },
+   "tr": {
+    "tier": "D",
+    "nom": "Akşam Yemeğinden Sonra Kahve",
+    "paragraphes": [
+     "Kafein saatlerce vücudunda kalır. Akşamki espresso ışığı kapattığında hâlâ çalışıyor.",
+     "Öğleden sonra kafeinsiz bir şeye geç."
+    ]
+   }
+  },
+  {
+   "type": "tier",
+   "photo": "images/banque/ev-diner.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "tier": "D",
+    "nom": "Dinner In The Dark",
+    "paragraphes": [
+     "Eating late and fast, in front of a screen, means a full stomach right when you lie down.",
+     "Eat a little earlier and slower. Your sleep wins."
+    ]
+   },
+   "it": {
+    "tier": "D",
+    "nom": "Cena al Buio",
+    "paragraphes": [
+     "Mangiare tardi e in fretta, davanti a uno schermo, vuol dire stomaco pieno proprio quando ti sdrai.",
+     "Mangia un po' prima e più piano. Il sonno ringrazia."
+    ]
+   },
+   "hu": {
+    "tier": "D",
+    "nom": "Vacsora a Sötétben",
+    "paragraphes": [
+     "Későn és gyorsan enni, képernyő előtt, azt jelenti, hogy tele gyomorral fekszel le.",
+     "Egyél kicsit korábban és lassabban. Az alvásod meghálálja."
+    ]
+   },
+   "sr": {
+    "tier": "D",
+    "nom": "Večera u Mraku",
+    "paragraphes": [
+     "Jesti kasno i brzo, ispred ekrana, znači pun stomak baš kad legneš.",
+     "Jedi malo ranije i sporije. San će ti biti zahvalan."
+    ]
+   },
+   "ro": {
+    "tier": "D",
+    "nom": "Cina pe Întuneric",
+    "paragraphes": [
+     "Mâncatul târziu și repede, în fața unui ecran, înseamnă stomac plin exact când te întinzi.",
+     "Mănâncă puțin mai devreme și mai încet. Câștigă somnul."
+    ]
+   },
+   "de": {
+    "tier": "D",
+    "nom": "Abendessen Im Dunkeln",
+    "paragraphes": [
+     "Spät und schnell vor einem Bildschirm essen heißt: voller Magen, genau wenn du dich hinlegst.",
+     "Iss etwas früher und langsamer. Dein Schlaf gewinnt."
+    ]
+   },
+   "tr": {
+    "tier": "D",
+    "nom": "Karanlıkta Akşam Yemeği",
+    "paragraphes": [
+     "Geç ve hızlı, ekran karşısında yemek, tam yattığında dolu bir mide demek.",
+     "Biraz daha erken ve yavaş ye. Uykun kazanır."
+    ]
+   }
+  },
+  {
+   "type": "tier",
+   "photo": "images/banque/ev-tisane.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "tier": "C",
+    "nom": "A Herbal Tea",
+    "paragraphes": [
+     "A warm drink without caffeine is an easy signal that the day is over, and it replaces the late coffee.",
+     "Nice ritual, but on its own it changes little."
+    ]
+   },
+   "it": {
+    "tier": "C",
+    "nom": "Una Tisana Senza Caffeina",
+    "paragraphes": [
+     "Una bevanda calda senza caffeina è un segnale facile che la giornata è finita, e sostituisce il caffè tardivo.",
+     "Bel rituale, ma da solo cambia poco."
+    ]
+   },
+   "hu": {
+    "tier": "C",
+    "nom": "Koffeinmentes Tea",
+    "paragraphes": [
+     "Egy meleg, koffeinmentes ital egyszerű jel, hogy vége a napnak, és kiváltja a késői kávét.",
+     "Szép rituálé, de egymagában keveset változtat."
+    ]
+   },
+   "sr": {
+    "tier": "C",
+    "nom": "Čaj Bez Kofeina",
+    "paragraphes": [
+     "Topao napitak bez kofeina je lak signal da je dan gotov, i zamenjuje kasnu kafu.",
+     "Lep ritual, ali sam po sebi malo menja."
+    ]
+   },
+   "ro": {
+    "tier": "C",
+    "nom": "Un Ceai de Plante",
+    "paragraphes": [
+     "O băutură caldă fără cafeină e un semnal simplu că ziua s-a terminat și înlocuiește cafeaua târzie.",
+     "Ritual plăcut, dar singur schimbă puțin."
+    ]
+   },
+   "de": {
+    "tier": "C",
+    "nom": "Ein Kräutertee",
+    "paragraphes": [
+     "Ein warmes Getränk ohne Koffein ist ein einfaches Signal, dass der Tag vorbei ist, und ersetzt den späten Kaffee.",
+     "Schönes Ritual, aber allein ändert es wenig."
+    ]
+   },
+   "tr": {
+    "tier": "C",
+    "nom": "Bitki Çayı",
+    "paragraphes": [
+     "Kafeinsiz sıcak bir içecek günün bittiğinin kolay bir sinyali ve geç kahvenin yerini alır.",
+     "Güzel bir ritüel ama tek başına pek bir şey değiştirmez."
+    ]
+   }
+  },
+  {
+   "type": "tier",
+   "photo": "images/banque/ev-bougies.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "tier": "C",
+    "nom": "Candles And Dim Lights",
+    "paragraphes": [
+     "Bright light in the evening holds back melatonin, the hormone that makes you sleepy. Dim light lets it rise.",
+     "Easy and cosy. It only helps if the screens go off too."
+    ]
+   },
+   "it": {
+    "tier": "C",
+    "nom": "Candele e Luci Basse",
+    "paragraphes": [
+     "La luce forte di sera frena la melatonina, l'ormone che fa venire sonno. Le luci basse la lasciano salire.",
+     "Facile e accogliente. Aiuta solo se spegni anche gli schermi."
+    ]
+   },
+   "hu": {
+    "tier": "C",
+    "nom": "Gyertyák és Tompa Fény",
+    "paragraphes": [
+     "Az esti erős fény visszafogja a melatonint, az álmosító hormont. A tompa fény hagyja emelkedni.",
+     "Könnyű és hangulatos. Csak akkor segít, ha a képernyők is kikapcsolnak."
+    ]
+   },
+   "sr": {
+    "tier": "C",
+    "nom": "Sveće i Prigušeno Svetlo",
+    "paragraphes": [
+     "Jako svetlo uveče koči melatonin, hormon koji te uspavljuje. Prigušeno svetlo ga pušta da raste.",
+     "Lako i prijatno. Pomaže samo ako se ugase i ekrani."
+    ]
+   },
+   "ro": {
+    "tier": "C",
+    "nom": "Lumânări și Lumini Slabe",
+    "paragraphes": [
+     "Lumina puternică seara oprește melatonina, hormonul care te face somnoros. Lumina slabă o lasă să crească.",
+     "Ușor și cozy. Ajută doar dacă se închid și ecranele."
+    ]
+   },
+   "de": {
+    "tier": "C",
+    "nom": "Kerzen Und Gedimmtes Licht",
+    "paragraphes": [
+     "Helles Licht am Abend bremst Melatonin, das Hormon, das dich müde macht. Gedimmtes Licht lässt es steigen.",
+     "Einfach und gemütlich. Hilft nur, wenn auch die Bildschirme ausgehen."
+    ]
+   },
+   "tr": {
+    "tier": "C",
+    "nom": "Mumlar ve Loş Işıklar",
+    "paragraphes": [
+     "Akşam parlak ışık, uykunu getiren hormon melatonini baskılar. Loş ışık onun yükselmesine izin verir.",
+     "Kolay ve sıcacık. Sadece ekranlar da kapanırsa işe yarar."
+    ]
+   }
+  },
+  {
+   "type": "tier",
+   "photo": "images/banque/ev-livre.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "tier": "B",
+    "nom": "A Paper Book In Bed",
+    "paragraphes": [
+     "Reading on paper relaxes you without the bright light of a screen, so you fall asleep sooner.",
+     "It misses A tier: it can't undo a day without movement."
+    ]
+   },
+   "it": {
+    "tier": "B",
+    "nom": "Un Libro di Carta a Letto",
+    "paragraphes": [
+     "Leggere su carta rilassa senza la luce forte di uno schermo, così ti addormenti prima.",
+     "Manca la A perché non compensa una giornata senza movimento."
+    ]
+   },
+   "hu": {
+    "tier": "B",
+    "nom": "Papírkönyv az Ágyban",
+    "paragraphes": [
+     "A papíron olvasás képernyőfény nélkül nyugtat meg, így hamarabb elalszol.",
+     "Azért nem A, mert nem pótolja a mozgás nélküli napot."
+    ]
+   },
+   "sr": {
+    "tier": "B",
+    "nom": "Knjiga od Papira u Krevetu",
+    "paragraphes": [
+     "Čitanje sa papira opušta bez jakog svetla ekrana, pa brže zaspiš.",
+     "Nije A jer ne nadoknađuje dan bez kretanja."
+    ]
+   },
+   "ro": {
+    "tier": "B",
+    "nom": "O Carte în Pat",
+    "paragraphes": [
+     "Cititul pe hârtie te relaxează fără lumina puternică a ecranului, așa că adormi mai repede.",
+     "Ratează nivelul A: nu poate anula o zi fără mișcare."
+    ]
+   },
+   "de": {
+    "tier": "B",
+    "nom": "Ein Papierbuch Im Bett",
+    "paragraphes": [
+     "Auf Papier lesen entspannt dich ohne das helle Licht eines Bildschirms, so schläfst du schneller ein.",
+     "Kein A: Es gleicht einen Tag ohne Bewegung nicht aus."
+    ]
+   },
+   "tr": {
+    "tier": "B",
+    "nom": "Yatakta Kâğıt Kitap",
+    "paragraphes": [
+     "Kâğıttan okumak ekranın parlak ışığı olmadan seni rahatlatır, böylece daha çabuk uyursun.",
+     "A tier'ı kaçırıyor: hareketsiz bir günü geri alamaz."
+    ]
+   }
+  },
+  {
+   "type": "tier",
+   "photo": "images/banque/ev-marche.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "tier": "B",
+    "nom": "A Walk After Dinner",
+    "paragraphes": [
+     "A short walk after eating helps your body handle the sugar from your meal and clears your head.",
+     "Small, easy, and you sleep better for it."
+    ]
+   },
+   "it": {
+    "tier": "B",
+    "nom": "Una Passeggiata Dopo Cena",
+    "paragraphes": [
+     "Una breve camminata dopo mangiato aiuta il corpo a gestire lo zucchero del pasto e libera la testa.",
+     "Piccola, facile, e dormi meglio."
+    ]
+   },
+   "hu": {
+    "tier": "B",
+    "nom": "Séta Vacsora Után",
+    "paragraphes": [
+     "Egy rövid séta evés után segít a testnek kezelni az étel cukrát, és kitisztítja a fejed.",
+     "Kicsi, könnyű, és jobban alszol tőle."
+    ]
+   },
+   "sr": {
+    "tier": "B",
+    "nom": "Šetnja Posle Večere",
+    "paragraphes": [
+     "Kratka šetnja posle jela pomaže telu da obradi šećer iz obroka i razbistri glavu.",
+     "Malo, lako, a bolje spavaš."
+    ]
+   },
+   "ro": {
+    "tier": "B",
+    "nom": "O Plimbare După Cină",
+    "paragraphes": [
+     "O plimbare scurtă după masă ajută corpul să gestioneze zahărul din mâncare și îți limpezește mintea.",
+     "Mică, ușoară și dormi mai bine datorită ei."
+    ]
+   },
+   "de": {
+    "tier": "B",
+    "nom": "Gehen Nach Dem Abendessen",
+    "paragraphes": [
+     "Ein kurzer Spaziergang nach dem Essen hilft deinem Körper mit dem Zucker der Mahlzeit und macht den Kopf frei.",
+     "Klein, einfach, und du schläfst besser."
+    ]
+   },
+   "tr": {
+    "tier": "B",
+    "nom": "Akşam Yemeğinden Sonra Yürüyüş",
+    "paragraphes": [
+     "Yemekten sonra kısa bir yürüyüş vücudunun öğündeki şekerle başa çıkmasına yardım eder ve kafanı boşaltır.",
+     "Küçük, kolay ve sayesinde daha iyi uyursun."
+    ]
+   }
+  },
+  {
+   "type": "calyra",
+   "photo": "images/banque/cy-011.jpg",
+   "format": "carre",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "tier": "A",
+    "nom": "A Planned Dinner",
+    "paragraphes": [
+     "When dinner is decided in advance, you skip the late snacking and the takeaway you didn't really want.",
+     "I check the plate with the Calyra app: around 600 kcal and 40 g of protein, and nothing after."
+    ]
+   },
+   "it": {
+    "tier": "A",
+    "nom": "Una Cena Pianificata",
+    "paragraphes": [
+     "Quando la cena è decisa in anticipo, eviti gli spuntini tardi e il cibo d'asporto che non volevi davvero.",
+     "Controllo il piatto con l'app Calyra: circa 600 kcal e 40 g di proteine, e niente dopo."
+    ]
+   },
+   "hu": {
+    "tier": "A",
+    "nom": "Megtervezett Vacsora",
+    "paragraphes": [
+     "Ha a vacsora előre el van döntve, elmarad a késői nassolás és a rendelés, amit nem is akartál.",
+     "Ellenőrzöm a tányért a Calyra alkalmazással: kb. 600 kcal és 40 g fehérje, utána semmi."
+    ]
+   },
+   "sr": {
+    "tier": "A",
+    "nom": "Isplanirana Večera",
+    "paragraphes": [
+     "Kad je večera unapred odlučena, preskočiš kasne grickalice i hranu za poneti koju nisi ni želeo.",
+     "Proverim tanjir aplikacijom Calyra: oko 600 kcal i 40 g proteina, i ništa posle."
+    ]
+   },
+   "ro": {
+    "tier": "A",
+    "nom": "O Cină Planificată",
+    "paragraphes": [
+     "Când cina e decisă dinainte, sari peste ronțăitul târziu și mâncarea comandată pe care nu o voiai cu adevărat.",
+     "Verific farfuria cu aplicația Calyra: cam 600 kcal și 40 g de proteine, și nimic după."
+    ]
+   },
+   "de": {
+    "tier": "A",
+    "nom": "Ein Geplantes Abendessen",
+    "paragraphes": [
+     "Wenn das Abendessen vorher feststeht, lässt du das späte Naschen und das Essen zum Mitnehmen aus, das du gar nicht wolltest.",
+     "Ich prüfe den Teller mit der Calyra-App: etwa 600 kcal und 40 g Eiweiß, und danach nichts mehr."
+    ]
+   },
+   "tr": {
+    "tier": "A",
+    "nom": "Planlanmış Bir Akşam Yemeği",
+    "paragraphes": [
+     "Akşam yemeği önceden kararlaştırılınca, geç atıştırmaları ve aslında istemediğin paket yemeği atlarsın.",
+     "Tabağı Calyra uygulamasıyla kontrol ederim: yaklaşık 600 kcal ve 40 g protein, sonrasında hiçbir şey."
+    ]
+   }
+  },
+  {
+   "type": "tier",
+   "photo": "images/banque/ev-coucher.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "tier": "S",
+    "nom": "The Same Bedtime Every Night",
+    "paragraphes": [
+     "A fixed bedtime keeps your internal clock steady, so you fall asleep faster and wake up easier.",
+     "Everything else on this list works better with it."
+    ]
+   },
+   "it": {
+    "tier": "S",
+    "nom": "Stessa Ora per Dormire",
+    "paragraphes": [
+     "Andare a letto alla stessa ora tiene stabile l'orologio interno: ti addormenti prima e ti svegli meglio.",
+     "Tutto il resto della lista funziona meglio con questo."
+    ]
+   },
+   "hu": {
+    "tier": "S",
+    "nom": "Mindig Ugyanakkor Feküdni",
+    "paragraphes": [
+     "Ha ugyanakkor fekszel le, stabil marad a belső órád: gyorsabban alszol el, és könnyebben kelsz.",
+     "Minden más ezen a listán jobban működik vele."
+    ]
+   },
+   "sr": {
+    "tier": "S",
+    "nom": "Isto Vreme za Spavanje",
+    "paragraphes": [
+     "Leganje u isto vreme drži unutrašnji sat stabilnim: brže zaspiš i lakše ustaneš.",
+     "Sve ostalo sa liste radi bolje uz to."
+    ]
+   },
+   "ro": {
+    "tier": "S",
+    "nom": "Aceeași Oră de Culcare",
+    "paragraphes": [
+     "O oră fixă de culcare îți ține ceasul intern stabil, așa că adormi mai repede și te trezești mai ușor.",
+     "Orice altceva de pe listă merge mai bine cu ea."
+    ]
+   },
+   "de": {
+    "tier": "S",
+    "nom": "Jeden Abend Gleiche Bettzeit",
+    "paragraphes": [
+     "Eine feste Bettzeit hält deine innere Uhr stabil, so schläfst du schneller ein und wachst leichter auf.",
+     "Alles andere auf dieser Liste wirkt damit besser."
+    ]
+   },
+   "tr": {
+    "tier": "S",
+    "nom": "Her Gece Aynı Yatma Saati",
+    "paragraphes": [
+     "Sabit bir yatma saati iç saatini dengede tutar, böylece daha hızlı uykuya dalar ve daha kolay uyanırsın.",
+     "Bu listedeki diğer her şey onunla daha iyi işler."
+    ]
+   }
+  }
+ ]
+}

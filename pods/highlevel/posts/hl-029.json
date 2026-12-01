@@ -1,0 +1,825 @@
+{
+  "id": "hl-029",
+  "type_bleo": "full_test",
+  "source": {
+    "url": "https://www.tiktok.com/@highlevelgame_/photo/7686199268775939350",
+    "vues": 1400000,
+    "publie_le": "2026-09-16",
+    "accroche": "HOW TO GIVE A GIRL BUTTERFLIES."
+  },
+  "musique": {
+    "titre": "Les (Instrumental Slowed)",
+    "url": "https://www.tiktok.com/music/Les-Instrumental-Slowed-7601037808778708993"
+  },
+  "notes": "Full test (accroche jamais faite chez nous). Preuve de format : « HOW TO GIVE A GIRL BUTTERFLIES. » (1,4 M), famille « HOW TO … », conseils titrés. Accroche neuve « HOW TO MAKE HER LAUGH. ». Carte Artura (4) : « Tell her a painting's secret. », Vermeer, A Maid Asleep (The Met 437878), LOGO d'Artura ; cta B. Fait vérifié : la radiographie montre que Vermeer avait d'abord peint un chien sur le seuil et un homme dans la pièce du fond, puis les a recouverts (fiche du Met). Routine du 01/12. En 14 langues (livrées dans les 8 où le label a un compte). Tableau repris d'un autre podz avec sa fiche du Met : l'API du Met renvoie 403 depuis cette machine.",
+  "oeuvres": {
+    "images/oeuvres/vermeer-servante.jpg": {
+      "musee": "The Met",
+      "id": "437878",
+      "titre": "A Maid Asleep",
+      "artiste": "Johannes Vermeer",
+      "date": "ca. 1656–57",
+      "url": "https://www.metmuseum.org/art/collection/search/437878"
+    }
+  },
+  "titre": {
+    "en": "How to make her laugh.",
+    "el": "Πώς να την κάνεις να γελάσει.",
+    "es-419": "Cómo hacerla reír.",
+    "it": "Come farla ridere.",
+    "hu": "Hogyan nevettesd meg.",
+    "sr": "Kako da je nasmeješ.",
+    "pt-BR": "Como fazer ela rir.",
+    "ro": "Cum s-o faci să râdă.",
+    "de": "Wie du sie zum Lachen bringst.",
+    "tr": "Onu nasıl güldürürsün.",
+    "lv": "Kā viņu sasmīdināt.",
+    "cs": "Jak ji rozesmát.",
+    "sk": "Ako ju rozosmiať.",
+    "es": "Cómo hacerla reír."
+  },
+  "legendes": {
+    "en": "#datingadvice #humor #tipsformen ",
+    "el": "#συμβουλές #σχέσεις #ραντεβού #άντρες ",
+    "es-419": "#consejosdecitas #consejosparahombres #atraccion ",
+    "it": "#consiglidiappuntamento #consigliperuomini #attrazione ",
+    "hu": "#randitippek #tanácsokférfiaknak #vonzalom ",
+    "sr": "#savetizamuškarce #veze #zavođenje ",
+    "pt-BR": "#dicasdeencontro #dicasparahomens #conquista ",
+    "ro": "#sfaturipentrubarbati #relatii #intalniri ",
+    "de": "#datingtipps #tippsfürmänner #beziehung ",
+    "tr": "#ilişkitavsiyeleri #erkeklereöneriler #flört ",
+    "lv": "#attiecības #padomivīriešiem #randiņi ",
+    "cs": "#vztahy #radyprochlapy #randění ",
+    "sk": "#vztahy #radyprechlapov #randenie ",
+    "es": "#consejosdecitas #consejosparahombres #ligar "
+  },
+  "slides": [
+    {
+      "type": "couverture",
+      "en": {
+        "titre": "HOW TO MAKE\nHER LAUGH."
+      },
+      "el": {
+        "titre": "ΠΩΣ ΝΑ ΤΗΝ\nΚΑΝΕΙΣ ΝΑ\nΓΕΛΑΣΕΙ."
+      },
+      "es-419": {
+        "titre": "CÓMO HACERLA\nREÍR."
+      },
+      "it": {
+        "titre": "COME FARLA\nRIDERE."
+      },
+      "hu": {
+        "titre": "HOGYAN\nNEVETTESD MEG."
+      },
+      "sr": {
+        "titre": "KAKO DA JE\nNASMEJEŠ."
+      },
+      "pt-BR": {
+        "titre": "COMO FAZER\nELA RIR."
+      },
+      "ro": {
+        "titre": "CUM S-O\nFACI SĂ RÂDĂ."
+      },
+      "de": {
+        "titre": "WIE DU SIE\nZUM LACHEN\nBRINGST."
+      },
+      "tr": {
+        "titre": "ONU NASIL\nGÜLDÜRÜRSÜN."
+      },
+      "lv": {
+        "titre": "KĀ VIŅU\nSASMĪDINĀT."
+      },
+      "cs": {
+        "titre": "JAK JI\nROZESMÁT."
+      },
+      "sk": {
+        "titre": "AKO JU\nROZOSMIAŤ."
+      },
+      "es": {
+        "titre": "CÓMO HACERLA\nREÍR."
+      }
+    },
+    {
+      "type": "conseil",
+      "en": {
+        "titre": "Laugh at yourself first.",
+        "paragraphes": [
+          "Tell her about your worst\ncooking disaster.",
+          "Confidence is being able\nto be the joke."
+        ]
+      },
+      "el": {
+        "titre": "Γέλα πρώτα με τον εαυτό σου.",
+        "paragraphes": [
+          "Πες της για τη χειρότερη μαγειρική σου αποτυχία.",
+          "Αυτοπεποίθηση είναι να μπορείς να είσαι εσύ το αστείο."
+        ]
+      },
+      "es-419": {
+        "titre": "Ríete de ti primero.",
+        "paragraphes": [
+          "Cuéntale tu peor desastre en la cocina.",
+          "La seguridad es poder ser el chiste."
+        ]
+      },
+      "it": {
+        "titre": "Ridi prima di te stesso.",
+        "paragraphes": [
+          "Raccontale il tuo peggior disastro in cucina.",
+          "Sicurezza è saper essere tu la battuta."
+        ]
+      },
+      "hu": {
+        "titre": "Először magadon nevess.",
+        "paragraphes": [
+          "Meséld el a legnagyobb konyhai katasztrófádat.",
+          "Az a magabiztosság, ha te lehetsz a poén."
+        ]
+      },
+      "sr": {
+        "titre": "Prvo se nasmej sebi.",
+        "paragraphes": [
+          "Ispričaj joj svoju najgoru katastrofu u kuhinji.",
+          "Samopouzdanje je kad možeš ti da budeš šala."
+        ]
+      },
+      "pt-BR": {
+        "titre": "Ria de si mesmo primeiro.",
+        "paragraphes": [
+          "Conte o seu pior desastre na cozinha.",
+          "Confiança é conseguir ser a piada."
+        ]
+      },
+      "ro": {
+        "titre": "Râzi întâi de tine.",
+        "paragraphes": [
+          "Povestește-i cel mai mare dezastru al tău în bucătărie.",
+          "Încrederea înseamnă să poți fi tu gluma."
+        ]
+      },
+      "de": {
+        "titre": "Lach zuerst über dich selbst.",
+        "paragraphes": [
+          "Erzähl ihr von deinem schlimmsten Kochdesaster.",
+          "Selbstbewusst ist, wer selbst der Witz sein kann."
+        ]
+      },
+      "tr": {
+        "titre": "Önce kendine gül.",
+        "paragraphes": [
+          "Ona mutfaktaki en büyük felaketini anlat.",
+          "Özgüven, şakanın konusu olabilmektir."
+        ]
+      },
+      "lv": {
+        "titre": "Vispirms pasmejies par sevi.",
+        "paragraphes": [
+          "Pastāsti viņai par savu lielāko neveiksmi virtuvē.",
+          "Pārliecība ir spēt būt pašam jokam."
+        ]
+      },
+      "cs": {
+        "titre": "Nejdřív se zasměj sám sobě.",
+        "paragraphes": [
+          "Řekni jí o své nejhorší katastrofě v kuchyni.",
+          "Sebevědomí je umět být tím vtipem."
+        ]
+      },
+      "sk": {
+        "titre": "Najprv sa zasmej sám na sebe.",
+        "paragraphes": [
+          "Povedz jej o svojej najhoršej katastrofe v kuchyni.",
+          "Sebavedomie je vedieť byť tým vtipom."
+        ]
+      },
+      "es": {
+        "titre": "Ríete de ti primero.",
+        "paragraphes": [
+          "Cuéntale tu peor desastre en la cocina.",
+          "La seguridad es poder ser el chiste."
+        ]
+      }
+    },
+    {
+      "type": "conseil",
+      "en": {
+        "titre": "Use what's around you.",
+        "paragraphes": [
+          "The waiter's dramatic menu speech.\nThe dog at the next table.",
+          "Shared moments beat prepared jokes."
+        ]
+      },
+      "el": {
+        "titre": "Χρησιμοποίησε ό,τι είναι γύρω σου.",
+        "paragraphes": [
+          "Ο θεατρικός σερβιτόρος, ο σκύλος στο διπλανό τραπέζι.",
+          "Οι κοινές στιγμές νικούν τα έτοιμα αστεία."
+        ]
+      },
+      "es-419": {
+        "titre": "Usa lo que te rodea.",
+        "paragraphes": [
+          "El mesero y su discurso dramático, el perro de la mesa de al lado.",
+          "Los momentos compartidos ganan a los chistes preparados."
+        ]
+      },
+      "it": {
+        "titre": "Usa quello che hai intorno.",
+        "paragraphes": [
+          "Il cameriere col suo discorso teatrale, il cane al tavolo accanto.",
+          "I momenti condivisi battono le battute preparate."
+        ]
+      },
+      "hu": {
+        "titre": "Használd, ami körülötted van.",
+        "paragraphes": [
+          "A pincér drámai beszéde, a szomszéd asztal kutyája.",
+          "A közös pillanat jobb, mint a betanult vicc."
+        ]
+      },
+      "sr": {
+        "titre": "Koristi ono što je oko tebe.",
+        "paragraphes": [
+          "Konobar i njegov dramatični govor, pas za susednim stolom.",
+          "Zajednički trenuci pobeđuju pripremljene šale."
+        ]
+      },
+      "pt-BR": {
+        "titre": "Use o que está à sua volta.",
+        "paragraphes": [
+          "O garçom com seu discurso dramático, o cachorro da mesa ao lado.",
+          "Momentos compartilhados ganham de piadas prontas."
+        ]
+      },
+      "ro": {
+        "titre": "Folosește ce e în jur.",
+        "paragraphes": [
+          "Chelnerul cu discursul lui dramatic, câinele de la masa vecină.",
+          "Momentele trăite împreună bat glumele pregătite."
+        ]
+      },
+      "de": {
+        "titre": "Nutze, was um dich herum ist.",
+        "paragraphes": [
+          "Der Kellner mit seiner dramatischen Rede, der Hund am Nachbartisch.",
+          "Gemeinsame Momente schlagen auswendig gelernte Witze."
+        ]
+      },
+      "tr": {
+        "titre": "Etrafındakini kullan.",
+        "paragraphes": [
+          "Garsonun dramatik konuşması, yan masadaki köpek.",
+          "Paylaşılan anlar hazır esprileri yener."
+        ]
+      },
+      "lv": {
+        "titre": "Izmanto to, kas apkārt.",
+        "paragraphes": [
+          "Viesmīļa dramatiskā runa, suns pie blakus galdiņa.",
+          "Kopīgi brīži pārspēj sagatavotus jokus."
+        ]
+      },
+      "cs": {
+        "titre": "Využij, co je kolem.",
+        "paragraphes": [
+          "Číšník a jeho dramatický proslov, pes u vedlejšího stolu.",
+          "Společné chvíle porazí připravené vtipy."
+        ]
+      },
+      "sk": {
+        "titre": "Využi, čo je okolo.",
+        "paragraphes": [
+          "Čašník a jeho dramatický prejav, pes pri vedľajšom stole.",
+          "Spoločné chvíle porazia pripravené vtipy."
+        ]
+      },
+      "es": {
+        "titre": "Usa lo que te rodea.",
+        "paragraphes": [
+          "El camarero y su discurso dramático, el perro de la mesa de al lado.",
+          "Los momentos compartidos ganan a los chistes preparados."
+        ]
+      }
+    },
+    {
+      "type": "artura",
+      "image": "images/oeuvres/vermeer-servante.jpg",
+      "en": {
+        "titre": "Tell her a painting's secret.",
+        "avant": [
+          "X-rays show Vermeer first painted a man and a dog in this room. Then he painted them out."
+        ],
+        "apres": [
+          "Artura gives me one artwork a day\nand the story behind it.",
+          "Ten minutes, and you're the most\ninteresting man in the room."
+        ]
+      },
+      "el": {
+        "titre": "Πες της το μυστικό ενός πίνακα.",
+        "avant": [
+          "Οι ακτίνες Χ δείχνουν ότι ο Βερμέερ είχε ζωγραφίσει έναν άντρα κι έναν σκύλο. Μετά τους έσβησε."
+        ],
+        "apres": [
+          "Το Artura μου δίνει ένα έργο τη μέρα και την ιστορία του.",
+          "Δέκα λεπτά, και είσαι ο πιο ενδιαφέρων άντρας στο δωμάτιο."
+        ]
+      },
+      "es-419": {
+        "titre": "Cuéntale el secreto de un cuadro.",
+        "avant": [
+          "Los rayos X muestran que Vermeer pintó primero a un hombre y un perro aquí. Luego los borró."
+        ],
+        "apres": [
+          "Artura me da una obra al día y su historia.",
+          "Diez minutos, y eres el hombre más interesante del lugar."
+        ]
+      },
+      "it": {
+        "titre": "Raccontale il segreto di un quadro.",
+        "avant": [
+          "I raggi X mostrano che Vermeer aveva dipinto un uomo e un cane qui. Poi li ha cancellati."
+        ],
+        "apres": [
+          "Artura mi dà un'opera al giorno e la sua storia.",
+          "Dieci minuti, e sei l'uomo più interessante della stanza."
+        ]
+      },
+      "hu": {
+        "titre": "Mondd el egy festmény titkát.",
+        "avant": [
+          "A röntgen szerint Vermeer előbb egy férfit és egy kutyát festett ide. Aztán átfestette őket."
+        ],
+        "apres": [
+          "Az Artura naponta ad egy műalkotást és a történetét.",
+          "Tíz perc, és te vagy a legérdekesebb férfi a teremben."
+        ]
+      },
+      "sr": {
+        "titre": "Otkrij joj tajnu jedne slike.",
+        "avant": [
+          "Rendgen pokazuje da je Vermer prvo naslikao muškarca i psa. Onda ih je preslikao."
+        ],
+        "apres": [
+          "Artura mi daje jedno delo dnevno i njegovu priču.",
+          "Deset minuta, i ti si najzanimljiviji muškarac u sobi."
+        ]
+      },
+      "pt-BR": {
+        "titre": "Conte o segredo de um quadro.",
+        "avant": [
+          "Raios X mostram que Vermeer pintou primeiro um homem e um cachorro aqui. Depois, cobriu os dois."
+        ],
+        "apres": [
+          "O Artura me dá uma obra por dia e a história dela.",
+          "Dez minutos, e você é o homem mais interessante da sala."
+        ]
+      },
+      "ro": {
+        "titre": "Spune-i secretul unui tablou.",
+        "avant": [
+          "Razele X arată că Vermeer a pictat întâi un bărbat și un câine aici. Apoi i-a acoperit."
+        ],
+        "apres": [
+          "Artura îmi dă o operă pe zi și povestea ei.",
+          "Zece minute, și ești cel mai interesant bărbat din cameră."
+        ]
+      },
+      "de": {
+        "titre": "Verrat ihr das Geheimnis eines Bildes.",
+        "avant": [
+          "Röntgenbilder zeigen: Vermeer malte zuerst einen Mann und einen Hund hinein. Dann übermalte er sie."
+        ],
+        "apres": [
+          "Artura gibt mir jeden Tag ein Kunstwerk und seine Geschichte.",
+          "Zehn Minuten, und du bist der interessanteste Mann im Raum."
+        ]
+      },
+      "tr": {
+        "titre": "Ona bir tablonun sırrını anlat.",
+        "avant": [
+          "Röntgen, Vermeer'in buraya önce bir adam ve bir köpek çizdiğini gösteriyor. Sonra üstlerini boyadı."
+        ],
+        "apres": [
+          "Artura bana her gün bir eser ve hikâyesini veriyor.",
+          "On dakika, ve odadaki en ilginç adam sensin."
+        ]
+      },
+      "lv": {
+        "titre": "Atklāj viņai gleznas noslēpumu.",
+        "avant": [
+          "Rentgens rāda, ka Vermērs vispirms uzgleznoja vīrieti un suni. Tad viņš tos aizkrāsoja."
+        ],
+        "apres": [
+          "Artura man katru dienu dod vienu mākslas darbu un tā stāstu.",
+          "Desmit minūtes, un tu esi interesantākais vīrietis telpā."
+        ]
+      },
+      "cs": {
+        "titre": "Prozraď jí tajemství obrazu.",
+        "avant": [
+          "Rentgen ukazuje, že Vermeer nejdřív namaloval muže a psa. Pak je přemaloval."
+        ],
+        "apres": [
+          "Artura mi každý den dá jedno umělecké dílo a jeho příběh.",
+          "Deset minut, a jsi nejzajímavější chlap v místnosti."
+        ]
+      },
+      "sk": {
+        "titre": "Prezraď jej tajomstvo obrazu.",
+        "avant": [
+          "Röntgen ukazuje, že Vermeer najprv namaľoval muža a psa. Potom ich premaľoval."
+        ],
+        "apres": [
+          "Artura mi každý deň dá jedno umelecké dielo a jeho príbeh.",
+          "Desať minút, a si najzaujímavejší chlap v miestnosti."
+        ]
+      },
+      "es": {
+        "titre": "Cuéntale el secreto de un cuadro.",
+        "avant": [
+          "Los rayos X muestran que Vermeer pintó primero a un hombre y un perro aquí. Luego los borró."
+        ],
+        "apres": [
+          "Artura me da una obra al día y su historia.",
+          "Diez minutos, y eres el hombre más interesante del lugar."
+        ]
+      }
+    },
+    {
+      "type": "conseil",
+      "en": {
+        "titre": "Exaggerate, don't insult.",
+        "paragraphes": [
+          "“You ordered the spiciest thing here.\nI'm calling the fire department.”",
+          "Big and silly, never mean."
+        ]
+      },
+      "el": {
+        "titre": "Υπερβάλλε, μην προσβάλλεις.",
+        "paragraphes": [
+          "«Παρήγγειλες το πιο καυτερό πιάτο. Καλώ την πυροσβεστική.»",
+          "Μεγάλο και χαζό, ποτέ κακό."
+        ]
+      },
+      "es-419": {
+        "titre": "Exagera, no insultes.",
+        "paragraphes": [
+          "“Pediste lo más picante del menú. Voy a llamar a los bomberos.”",
+          "Grande y tonto, nunca cruel."
+        ]
+      },
+      "it": {
+        "titre": "Esagera, non offendere.",
+        "paragraphes": [
+          "“Hai ordinato la cosa più piccante del menù. Chiamo i pompieri.”",
+          "Grande e sciocco, mai cattivo."
+        ]
+      },
+      "hu": {
+        "titre": "Túlozz, ne sérts.",
+        "paragraphes": [
+          "„A legcsípősebbet rendelted. Hívom a tűzoltókat.”",
+          "Nagy és bolondos, soha nem bántó."
+        ]
+      },
+      "sr": {
+        "titre": "Preteruj, ne vređaj.",
+        "paragraphes": [
+          "„Naručila si najljuće jelo. Zovem vatrogasce.”",
+          "Veliko i blesavo, nikad zlobno."
+        ]
+      },
+      "pt-BR": {
+        "titre": "Exagere, não ofenda.",
+        "paragraphes": [
+          "“Você pediu o prato mais apimentado. Vou chamar os bombeiros.”",
+          "Grande e bobo, nunca maldoso."
+        ]
+      },
+      "ro": {
+        "titre": "Exagerează, nu insulta.",
+        "paragraphes": [
+          "„Ai comandat cel mai picant fel. Chem pompierii.”",
+          "Mare și caraghios, niciodată răutăcios."
+        ]
+      },
+      "de": {
+        "titre": "Übertreib, beleidige nicht.",
+        "paragraphes": [
+          "„Du hast das Schärfste auf der Karte bestellt. Ich ruf die Feuerwehr.“",
+          "Groß und albern, nie gemein."
+        ]
+      },
+      "tr": {
+        "titre": "Abart, hakaret etme.",
+        "paragraphes": [
+          "“Menüdeki en acı şeyi söyledin. İtfaiyeyi arıyorum.”",
+          "Büyük ve komik, asla kırıcı değil."
+        ]
+      },
+      "lv": {
+        "titre": "Pārspīlē, neapvaino.",
+        "paragraphes": [
+          "„Tu pasūtīji asāko ēdienu. Saucu ugunsdzēsējus.”",
+          "Lieli un muļķīgi, nekad ļauni."
+        ]
+      },
+      "cs": {
+        "titre": "Přeháněj, neurážej.",
+        "paragraphes": [
+          "„Objednala sis to nejpálivější z menu. Volám hasiče.“",
+          "Velké a praštěné, nikdy zlé."
+        ]
+      },
+      "sk": {
+        "titre": "Preháňaj, neurážaj.",
+        "paragraphes": [
+          "„Objednala si si to najpálivejšie z menu. Volám hasičov.“",
+          "Veľké a bláznivé, nikdy zlé."
+        ]
+      },
+      "es": {
+        "titre": "Exagera, no insultes.",
+        "paragraphes": [
+          "“Has pedido lo más picante de la carta. Voy a llamar a los bomberos.”",
+          "Grande y tonto, nunca cruel."
+        ]
+      }
+    },
+    {
+      "type": "conseil",
+      "en": {
+        "titre": "Let her be funny too.",
+        "paragraphes": [
+          "Laugh at her jokes. Really laugh.",
+          "Nothing is more attractive\nthan a good audience."
+        ]
+      },
+      "el": {
+        "titre": "Άφησέ τη να είναι κι εκείνη αστεία.",
+        "paragraphes": [
+          "Γέλα με τα αστεία της. Αληθινά.",
+          "Τίποτα δεν είναι πιο ελκυστικό από ένα καλό κοινό."
+        ]
+      },
+      "es-419": {
+        "titre": "Deja que ella también sea graciosa.",
+        "paragraphes": [
+          "Ríete de sus chistes. De verdad.",
+          "Nada atrae más que un buen público."
+        ]
+      },
+      "it": {
+        "titre": "Lascia che sia divertente anche lei.",
+        "paragraphes": [
+          "Ridi alle sue battute. Ridi davvero.",
+          "Niente attrae più di un buon pubblico."
+        ]
+      },
+      "hu": {
+        "titre": "Hagyd, hogy ő is vicces legyen.",
+        "paragraphes": [
+          "Nevess a poénjain. Tényleg nevess.",
+          "Semmi sem vonzóbb egy jó közönségnél."
+        ]
+      },
+      "sr": {
+        "titre": "Pusti i nju da bude duhovita.",
+        "paragraphes": [
+          "Smej se njenim šalama. Iskreno.",
+          "Ništa nije privlačnije od dobre publike."
+        ]
+      },
+      "pt-BR": {
+        "titre": "Deixe ela ser engraçada também.",
+        "paragraphes": [
+          "Ria das piadas dela. Ria de verdade.",
+          "Nada atrai mais que uma boa plateia."
+        ]
+      },
+      "ro": {
+        "titre": "Las-o și pe ea să fie amuzantă.",
+        "paragraphes": [
+          "Râzi la glumele ei. Râzi de-adevăratelea.",
+          "Nimic nu atrage mai mult decât un public bun."
+        ]
+      },
+      "de": {
+        "titre": "Lass sie auch witzig sein.",
+        "paragraphes": [
+          "Lach über ihre Witze. Richtig.",
+          "Nichts ist anziehender als ein gutes Publikum."
+        ]
+      },
+      "tr": {
+        "titre": "Onun da komik olmasına izin ver.",
+        "paragraphes": [
+          "Esprilerine gül. Gerçekten gül.",
+          "İyi bir dinleyiciden daha çekici bir şey yoktur."
+        ]
+      },
+      "lv": {
+        "titre": "Ļauj arī viņai būt asprātīgai.",
+        "paragraphes": [
+          "Smejies par viņas jokiem. Patiesi.",
+          "Nekas nav pievilcīgāks par labu publiku."
+        ]
+      },
+      "cs": {
+        "titre": "Nech ji být vtipnou taky.",
+        "paragraphes": [
+          "Směj se jejím vtipům. Doopravdy.",
+          "Nic není přitažlivější než dobré publikum."
+        ]
+      },
+      "sk": {
+        "titre": "Nechaj ju byť vtipnú tiež.",
+        "paragraphes": [
+          "Smej sa na jej vtipoch. Naozaj.",
+          "Nič nie je príťažlivejšie ako dobré publikum."
+        ]
+      },
+      "es": {
+        "titre": "Deja que ella también sea graciosa.",
+        "paragraphes": [
+          "Ríete de sus chistes. De verdad.",
+          "Nada atrae más que un buen público."
+        ]
+      }
+    },
+    {
+      "type": "conseil",
+      "en": {
+        "titre": "The rule underneath all of it",
+        "paragraphes": [
+          "Laughter isn't about being clever.\nIt's feeling safe enough to play.",
+          "**A boy performs jokes.**\n**A man shares the fun.**"
+        ]
+      },
+      "el": {
+        "titre": "Ο κανόνας πίσω από όλα",
+        "paragraphes": [
+          "Το γέλιο δεν είναι εξυπνάδα. Είναι να νιώθεις ασφάλεια να παίξεις.",
+          "**Το αγόρι λέει ανέκδοτα.**\n**Ο άντρας μοιράζεται τη χαρά.**"
+        ]
+      },
+      "es-419": {
+        "titre": "La regla detrás de todo",
+        "paragraphes": [
+          "La risa no es ser ingenioso. Es sentirse seguro para jugar.",
+          "**Un niño cuenta chistes.**\n**Un hombre comparte la diversión.**"
+        ]
+      },
+      "it": {
+        "titre": "La regola dietro a tutto",
+        "paragraphes": [
+          "Ridere non è essere brillanti. È sentirsi liberi di giocare.",
+          "**Un ragazzino racconta barzellette.**\n**Un uomo condivide il divertimento.**"
+        ]
+      },
+      "hu": {
+        "titre": "A szabály mindezek mögött",
+        "paragraphes": [
+          "A nevetés nem okosság. Hanem az, hogy biztonságban játszhatsz.",
+          "**A kisfiú vicceket mesél.**\n**A férfi megosztja a jókedvet.**"
+        ]
+      },
+      "sr": {
+        "titre": "Pravilo iza svega",
+        "paragraphes": [
+          "Smeh nije pametovanje. To je osećaj da je bezbedno igrati se.",
+          "**Dečak priča viceve.**\n**Muškarac deli zabavu.**"
+        ]
+      },
+      "pt-BR": {
+        "titre": "A regra por trás de tudo",
+        "paragraphes": [
+          "Rir não é ser esperto. É se sentir à vontade pra brincar.",
+          "**O garoto conta piadas.**\n**O homem divide a diversão.**"
+        ]
+      },
+      "ro": {
+        "titre": "Regula din spatele tuturor",
+        "paragraphes": [
+          "Râsul nu ține de istețime. Ține de a te simți liber să te joci.",
+          "**Băiatul spune bancuri.**\n**Bărbatul împarte distracția.**"
+        ]
+      },
+      "de": {
+        "titre": "Die Regel hinter allem",
+        "paragraphes": [
+          "Lachen heißt nicht, schlau zu sein. Es heißt, sich sicher genug zum Spielen zu fühlen.",
+          "**Ein Junge erzählt Witze.**\n**Ein Mann teilt den Spaß.**"
+        ]
+      },
+      "tr": {
+        "titre": "Hepsinin altındaki kural",
+        "paragraphes": [
+          "Gülmek zeki olmak değil. Oynamakta kendini güvende hissetmek.",
+          "**Çocuk fıkra anlatır.**\n**Adam eğlenceyi paylaşır.**"
+        ]
+      },
+      "lv": {
+        "titre": "Noteikums aiz visa",
+        "paragraphes": [
+          "Smiekli nav gudrība. Tā ir sajūta, ka drīkst spēlēties.",
+          "**Puika stāsta jokus.**\n**Vīrietis dalās priekā.**"
+        ]
+      },
+      "cs": {
+        "titre": "Pravidlo za tím vším",
+        "paragraphes": [
+          "Smích není o chytrosti. Je o pocitu, že si můžete hrát.",
+          "**Kluk vypráví vtipy.**\n**Chlap sdílí zábavu.**"
+        ]
+      },
+      "sk": {
+        "titre": "Pravidlo za tým všetkým",
+        "paragraphes": [
+          "Smiech nie je o šikovnosti. Je o pocite, že sa môžete hrať.",
+          "**Chlapec rozpráva vtipy.**\n**Muž zdieľa zábavu.**"
+        ]
+      },
+      "es": {
+        "titre": "La regla detrás de todo",
+        "paragraphes": [
+          "La risa no es ser ingenioso. Es sentirse seguro para jugar.",
+          "**Un niño cuenta chistes.**\n**Un hombre comparte la diversión.**"
+        ]
+      }
+    },
+    {
+      "type": "suivre",
+      "en": {
+        "gras": "Follow",
+        "suite": "what's next."
+      },
+      "el": {
+        "gras": "Ακολούθησε",
+        "milieu": " για να μη χάσεις",
+        "suite": "τι έρχεται μετά."
+      },
+      "es-419": {
+        "gras": "Sígueme",
+        "milieu": " para no perderte",
+        "suite": "lo que viene."
+      },
+      "it": {
+        "gras": "Seguimi",
+        "milieu": " per non perderti",
+        "suite": "il prossimo."
+      },
+      "hu": {
+        "gras": "Kövess,",
+        "milieu": " hogy ne maradj le",
+        "suite": "a következőről."
+      },
+      "sr": {
+        "gras": "Zaprati",
+        "milieu": " da ne propustiš",
+        "suite": "šta sledi."
+      },
+      "pt-BR": {
+        "gras": "Me siga",
+        "milieu": " para não perder",
+        "suite": "o que vem por aí."
+      },
+      "ro": {
+        "gras": "Urmărește-mă",
+        "milieu": " ca să nu ratezi",
+        "suite": "ce urmează."
+      },
+      "de": {
+        "gras": "Folge mir",
+        "milieu": ", damit du nichts",
+        "suite": "verpasst."
+      },
+      "tr": {
+        "gras": "Takip et,",
+        "milieu": " sıradakini",
+        "suite": "kaçırma."
+      },
+      "lv": {
+        "gras": "Seko,",
+        "milieu": " lai nepalaistu garām",
+        "suite": "nākamo."
+      },
+      "cs": {
+        "gras": "Sleduj mě,",
+        "milieu": " ať ti neuteče",
+        "suite": "další díl."
+      },
+      "sk": {
+        "gras": "Sleduj ma,",
+        "milieu": " nech ti neujde",
+        "suite": "ďalšia časť."
+      },
+      "es": {
+        "gras": "Sígueme",
+        "milieu": " para no perderte",
+        "suite": "lo que viene."
+      }
+    }
+  ]
+}

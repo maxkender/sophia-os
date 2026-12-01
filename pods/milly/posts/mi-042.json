@@ -1,0 +1,773 @@
+{
+ "id": "mi-042",
+ "source": {
+  "url": "https://www.tiktok.com/@bdnf.milly/photo/7681333188714646814",
+  "vues": 367000,
+  "publie_le": "2026-09-03",
+  "accroche": "The secret / to / Memorizing / Anything"
+ },
+ "fond": "creme",
+ "type_bleo": "declinaison",
+ "parent_contenu_id": "23ed3673-d80e-47cf-96a2-e94ff4f17010",
+ "musique": {
+  "titre": "original sound",
+  "url": "https://www.tiktok.com/music/original-sound-7358342888574470945"
+ },
+ "notes": "Déclinaison G2 de mi-024 « The secret to Learning Faster » (ligne 2 de la boîte du 01/12, 2/3 ; passage pt-BR 4,5 k vues r 6,4) : même promesse, autres mots (« The trick to Learning in less Time »), autres conseils que mi-004, mi-024 et mi-039, autres images, autre fond, autre CTA. Slide Sophia (3) : une leçon chaque soir comme un entraînement, logo seul ; cta C. Faits vérifiés : le retour (feedback) fait partie des influences les plus fortes sur la réussite scolaire, effet moyen d'environ 0,79 (Hattie et Timperley, Review of Educational Research 2007) ; des postiers qui apprenaient la frappe une heure par jour ont atteint l'objectif en moins d'heures au total que ceux qui faisaient deux séances de deux heures par jour (Baddeley et Longman, Ergonomics 1978) ; des étudiants qui écoutaient l'explication d'une pompe à vélo en regardant une animation résolvaient bien mieux de nouveaux problèmes que ceux qui n'avaient que les mots (Mayer et Anderson, Journal of Educational Psychology 1991). 11 langues. Images : banque (tractographie, neurones-reseau, tep), sans texte, aucune du parent.",
+ "titre": {
+  "en": "The trick to Learning in less Time",
+  "fr": "L'astuce pour apprendre en moins de temps",
+  "es": "El truco para aprender en menos tiempo",
+  "es-419": "El truco para aprender en menos tiempo",
+  "it": "Il trucco per imparare in meno tempo",
+  "tr": "Daha kısa sürede öğrenmenin püf noktası",
+  "pt-BR": "O truque para aprender em menos tempo",
+  "sl": "Trik, kako se naučiti v manj časa",
+  "hr": "Trik kako naučiti u manje vremena",
+  "de": "Der Trick, in weniger Zeit zu lernen",
+  "hu": "A trükk, hogy kevesebb idő alatt tanulj"
+ },
+ "legendes": {
+  "en": "less time, more learning #learning #studytips #productivity #brain #memory",
+  "fr": "moins de temps, plus d'apprentissage #apprendre #méthodedetravail #productivité #cerveau #mémoire",
+  "es": "menos tiempo, más aprendizaje #aprender #técnicasdeestudio #productividad #cerebro #memoria",
+  "es-419": "menos tiempo, más aprendizaje #aprender #tipsdeestudio #productividad #cerebro #memoria",
+  "it": "meno tempo, più apprendimento #imparare #metododistudio #produttività #cervello #memoria",
+  "tr": "daha az zaman, daha çok öğrenme #öğrenme #dersçalışma #verimlilik #beyin #hafıza",
+  "pt-BR": "menos tempo, mais aprendizado #aprender #dicasdeestudo #produtividade #cerebro #memoria",
+  "sl": "manj časa, več znanja #učenje #učnenavade #produktivnost #možgani #spomin",
+  "hr": "manje vremena, više znanja #učenje #tehnikeučenja #produktivnost #mozak #pamćenje",
+  "de": "weniger zeit, mehr gelernt #lernen #lerntipps #produktivität #gehirn #gedächtnis",
+  "hu": "kevesebb idő, több tudás #tanulás #tanulásimódszerek #produktivitás #agy #memória"
+ },
+ "slides": [
+  {
+   "type": "couverture",
+   "image": "images/tractographie.jpg",
+   "en": {
+    "lignes": [
+     {
+      "t": "The trick to",
+      "taille": "petit"
+     },
+     {
+      "t": "Learning",
+      "taille": "grand"
+     },
+     {
+      "t": "in less",
+      "taille": "petit"
+     },
+     {
+      "t": "Time",
+      "taille": "grand"
+     }
+    ],
+    "image_apres": 2
+   },
+   "fr": {
+    "lignes": [
+     {
+      "t": "L'astuce pour",
+      "taille": "petit"
+     },
+     {
+      "t": "Apprendre",
+      "taille": "grand"
+     },
+     {
+      "t": "en moins de",
+      "taille": "petit"
+     },
+     {
+      "t": "Temps",
+      "taille": "grand"
+     }
+    ],
+    "image_apres": 2
+   },
+   "es": {
+    "lignes": [
+     {
+      "t": "El truco para",
+      "taille": "petit"
+     },
+     {
+      "t": "Aprender",
+      "taille": "grand"
+     },
+     {
+      "t": "en menos",
+      "taille": "petit"
+     },
+     {
+      "t": "Tiempo",
+      "taille": "grand"
+     }
+    ],
+    "image_apres": 2
+   },
+   "es-419": {
+    "lignes": [
+     {
+      "t": "El truco para",
+      "taille": "petit"
+     },
+     {
+      "t": "Aprender",
+      "taille": "grand"
+     },
+     {
+      "t": "en menos",
+      "taille": "petit"
+     },
+     {
+      "t": "Tiempo",
+      "taille": "grand"
+     }
+    ],
+    "image_apres": 2
+   },
+   "it": {
+    "lignes": [
+     {
+      "t": "Il trucco per",
+      "taille": "petit"
+     },
+     {
+      "t": "Imparare",
+      "taille": "grand"
+     },
+     {
+      "t": "in meno",
+      "taille": "petit"
+     },
+     {
+      "t": "Tempo",
+      "taille": "grand"
+     }
+    ],
+    "image_apres": 2
+   },
+   "tr": {
+    "lignes": [
+     {
+      "t": "Daha kısa sürede",
+      "taille": "petit"
+     },
+     {
+      "t": "Öğrenmenin",
+      "taille": "grand"
+     },
+     {
+      "t": "Püf Noktası",
+      "taille": "grand"
+     }
+    ],
+    "image_apres": 2
+   },
+   "pt-BR": {
+    "lignes": [
+     {
+      "t": "O truque para",
+      "taille": "petit"
+     },
+     {
+      "t": "Aprender",
+      "taille": "grand"
+     },
+     {
+      "t": "em menos",
+      "taille": "petit"
+     },
+     {
+      "t": "Tempo",
+      "taille": "grand"
+     }
+    ],
+    "image_apres": 2
+   },
+   "sl": {
+    "lignes": [
+     {
+      "t": "Trik, kako se",
+      "taille": "petit"
+     },
+     {
+      "t": "Naučiti",
+      "taille": "grand"
+     },
+     {
+      "t": "v manj",
+      "taille": "petit"
+     },
+     {
+      "t": "Časa",
+      "taille": "grand"
+     }
+    ],
+    "image_apres": 2
+   },
+   "hr": {
+    "lignes": [
+     {
+      "t": "Trik kako",
+      "taille": "petit"
+     },
+     {
+      "t": "Naučiti",
+      "taille": "grand"
+     },
+     {
+      "t": "u manje",
+      "taille": "petit"
+     },
+     {
+      "t": "Vremena",
+      "taille": "grand"
+     }
+    ],
+    "image_apres": 2
+   },
+   "de": {
+    "lignes": [
+     {
+      "t": "Der Trick,",
+      "taille": "petit"
+     },
+     {
+      "t": "in weniger Zeit",
+      "taille": "grand"
+     },
+     {
+      "t": "zu Lernen",
+      "taille": "grand"
+     }
+    ],
+    "image_apres": 2
+   },
+   "hu": {
+    "lignes": [
+     {
+      "t": "A trükk, hogy kevesebb",
+      "taille": "petit"
+     },
+     {
+      "t": "Idő alatt",
+      "taille": "grand"
+     },
+     {
+      "t": "Tanulj",
+      "taille": "grand"
+     }
+    ],
+    "image_apres": 2
+   }
+  },
+  {
+   "type": "contenu",
+   "en": {
+    "titre": "Get Feedback Fast",
+    "blocs": [
+     {
+      "p": "Practising without knowing what you got wrong wastes hours. A large review of research on schooling found feedback to be one of the most powerful influences on learning, with an average effect far above most other teaching methods."
+     },
+     {
+      "image": "images/neurones-reseau.jpg"
+     },
+     {
+      "p": "Check your answers right after each exercise, ask someone to correct you, or compare your work with a model answer. Don't let mistakes settle in."
+     }
+    ]
+   },
+   "fr": {
+    "titre": "Aie un retour rapide",
+    "blocs": [
+     {
+      "p": "S'entraîner sans savoir ce qu'on rate fait perdre des heures. Une grande revue des recherches sur l'école a montré que le retour sur son travail est l'une des influences les plus fortes sur l'apprentissage, avec un effet moyen bien au-dessus de la plupart des méthodes d'enseignement."
+     },
+     {
+      "image": "images/neurones-reseau.jpg"
+     },
+     {
+      "p": "Vérifie tes réponses juste après chaque exercice, demande à quelqu'un de te corriger, ou compare ton travail avec une réponse modèle. Ne laisse pas les erreurs s'installer."
+     }
+    ]
+   },
+   "es": {
+    "titre": "Busca correcciones rápidas",
+    "blocs": [
+     {
+      "p": "Practicar sin saber en qué fallas hace perder horas. Una gran revisión de la investigación sobre la escuela halló que la corrección de tu trabajo es una de las influencias más fuertes en el aprendizaje, con un efecto medio muy por encima de la mayoría de métodos de enseñanza."
+     },
+     {
+      "image": "images/neurones-reseau.jpg"
+     },
+     {
+      "p": "Comprueba tus respuestas justo después de cada ejercicio, pide a alguien que te corrija o compara tu trabajo con una respuesta modelo. No dejes que los errores se asienten."
+     }
+    ]
+   },
+   "es-419": {
+    "titre": "Busca retroalimentación rápida",
+    "blocs": [
+     {
+      "p": "Practicar sin saber en qué fallas hace perder horas. Una gran revisión de la investigación sobre la escuela encontró que la retroalimentación es una de las influencias más fuertes en el aprendizaje, con un efecto promedio muy por encima de la mayoría de los métodos de enseñanza."
+     },
+     {
+      "image": "images/neurones-reseau.jpg"
+     },
+     {
+      "p": "Revisa tus respuestas justo después de cada ejercicio, pídele a alguien que te corrija o compara tu trabajo con una respuesta modelo. No dejes que los errores se queden."
+     }
+    ]
+   },
+   "it": {
+    "titre": "Cerca un riscontro veloce",
+    "blocs": [
+     {
+      "p": "Esercitarsi senza sapere dove sbagli fa perdere ore. Un'ampia rassegna delle ricerche sulla scuola ha trovato che il riscontro sul proprio lavoro è una delle influenze più forti sull'apprendimento, con un effetto medio ben sopra la maggior parte dei metodi didattici."
+     },
+     {
+      "image": "images/neurones-reseau.jpg"
+     },
+     {
+      "p": "Controlla le risposte subito dopo ogni esercizio, chiedi a qualcuno di correggerti o confronta il tuo lavoro con una risposta modello. Non lasciare che gli errori si fissino."
+     }
+    ]
+   },
+   "tr": {
+    "titre": "Hızlı geri bildirim al",
+    "blocs": [
+     {
+      "p": "Neyi yanlış yaptığını bilmeden çalışmak saatler kaybettirir. Okul üzerine yapılan araştırmaların büyük bir derlemesi, geri bildirimin öğrenme üzerindeki en güçlü etkilerden biri olduğunu ve ortalama etkisinin çoğu öğretim yönteminin çok üstünde olduğunu buldu."
+     },
+     {
+      "image": "images/neurones-reseau.jpg"
+     },
+     {
+      "p": "Her alıştırmadan hemen sonra cevaplarını kontrol et, birinden seni düzeltmesini iste ya da çalışmanı örnek bir cevapla karşılaştır. Hataların yerleşmesine izin verme."
+     }
+    ]
+   },
+   "pt-BR": {
+    "titre": "Tenha feedback rápido",
+    "blocs": [
+     {
+      "p": "Praticar sem saber onde você erra faz perder horas. Uma grande revisão das pesquisas sobre a escola mostrou que o feedback é uma das influências mais fortes no aprendizado, com efeito médio bem acima da maioria dos métodos de ensino."
+     },
+     {
+      "image": "images/neurones-reseau.jpg"
+     },
+     {
+      "p": "Confira as respostas logo depois de cada exercício, peça para alguém corrigir você ou compare seu trabalho com uma resposta modelo. Não deixe os erros se fixarem."
+     }
+    ]
+   },
+   "sl": {
+    "titre": "Hitro dobi povratno informacijo",
+    "blocs": [
+     {
+      "p": "Vaja, pri kateri ne veš, kaj delaš narobe, požre ure. Obsežen pregled raziskav o šoli je pokazal, da je povratna informacija eden najmočnejših vplivov na učenje, s povprečnim učinkom precej nad večino učnih metod."
+     },
+     {
+      "image": "images/neurones-reseau.jpg"
+     },
+     {
+      "p": "Odgovore preveri takoj po vsaki vaji, prosi nekoga, naj te popravi, ali primerjaj svoje delo z vzorčnim odgovorom. Ne pusti, da se napake zasidrajo."
+     }
+    ]
+   },
+   "hr": {
+    "titre": "Brzo dobij povratnu informaciju",
+    "blocs": [
+     {
+      "p": "Vježbanje bez znanja što radiš krivo troši sate. Velik pregled istraživanja o školi pokazao je da je povratna informacija jedan od najjačih utjecaja na učenje, s prosječnim učinkom daleko iznad većine nastavnih metoda."
+     },
+     {
+      "image": "images/neurones-reseau.jpg"
+     },
+     {
+      "p": "Provjeri odgovore odmah nakon svake vježbe, zamoli nekoga da te ispravi ili usporedi svoj rad s modelom odgovora. Ne daj greškama da se ustale."
+     }
+    ]
+   },
+   "de": {
+    "titre": "Hol dir schnell Feedback",
+    "blocs": [
+     {
+      "p": "Üben, ohne zu wissen, was falsch ist, kostet Stunden. Eine große Übersicht über Schulforschung fand, dass Feedback zu den stärksten Einflüssen auf das Lernen gehört, mit einem durchschnittlichen Effekt weit über den meisten Unterrichtsmethoden."
+     },
+     {
+      "image": "images/neurones-reseau.jpg"
+     },
+     {
+      "p": "Prüf deine Antworten direkt nach jeder Übung, lass dich korrigieren oder vergleich deine Arbeit mit einer Musterlösung. Lass Fehler sich nicht festsetzen."
+     }
+    ]
+   },
+   "hu": {
+    "titre": "Kérj gyors visszajelzést",
+    "blocs": [
+     {
+      "p": "Ha úgy gyakorolsz, hogy nem tudod, mit rontasz el, órákat veszítesz. Az iskolai kutatások egy nagy áttekintése szerint a visszajelzés a tanulás egyik legerősebb befolyásolója, átlagos hatása messze a legtöbb tanítási módszer fölött van."
+     },
+     {
+      "image": "images/neurones-reseau.jpg"
+     },
+     {
+      "p": "Minden feladat után rögtön ellenőrizd a válaszaidat, kérj meg valakit, hogy javítson ki, vagy vesd össze a munkádat egy mintamegoldással. Ne hagyd, hogy a hibák rögzüljenek."
+     }
+    ]
+   }
+  },
+  {
+   "type": "contenu",
+   "sophia": true,
+   "en": {
+    "titre": "One Hour A Day Beats Marathons",
+    "blocs": [
+     {
+      "p": "When postal workers learned to type, those who trained for one hour a day reached the target speed in fewer total hours than those who did two sessions of two hours a day, even though they preferred the long sessions."
+     },
+     {
+      "p": "Short and daily is faster in the end. Make it an evening habit, like a training session: one short lesson before bed."
+     },
+     {
+      "image": "sophia"
+     },
+     {
+      "p": "My nightly rep is one lesson on Sophia before I sleep."
+     }
+    ]
+   },
+   "fr": {
+    "titre": "Une heure par jour bat les marathons",
+    "blocs": [
+     {
+      "p": "Quand des postiers apprenaient à taper au clavier, ceux qui s'entraînaient une heure par jour atteignaient la vitesse visée en moins d'heures au total que ceux qui faisaient deux séances de deux heures par jour, alors même qu'ils préféraient les longues séances."
+     },
+     {
+      "p": "Court et quotidien, c'est plus rapide au final. Fais-en une habitude du soir, comme une séance d'entraînement : une courte leçon avant de dormir."
+     },
+     {
+      "image": "sophia"
+     },
+     {
+      "p": "Ma répétition du soir, c'est une leçon sur Sophia avant de dormir."
+     }
+    ]
+   },
+   "es": {
+    "titre": "Una hora al día gana a los maratones",
+    "blocs": [
+     {
+      "p": "Cuando unos carteros aprendían a escribir a máquina, quienes entrenaban una hora al día alcanzaron la velocidad objetivo en menos horas totales que quienes hacían dos sesiones de dos horas al día, aunque preferían las sesiones largas."
+     },
+     {
+      "p": "Corto y diario es más rápido al final. Conviértelo en un hábito nocturno, como una sesión de entrenamiento: una lección corta antes de dormir."
+     },
+     {
+      "image": "sophia"
+     },
+     {
+      "p": "Mi repetición de cada noche es una lección en Sophia antes de dormir."
+     }
+    ]
+   },
+   "es-419": {
+    "titre": "Una hora al día le gana a los maratones",
+    "blocs": [
+     {
+      "p": "Cuando unos carteros aprendían a escribir en teclado, quienes entrenaban una hora al día alcanzaron la velocidad meta en menos horas totales que quienes hacían dos sesiones de dos horas al día, aunque preferían las sesiones largas."
+     },
+     {
+      "p": "Corto y diario es más rápido al final. Hazlo un hábito de cada noche, como una sesión de entrenamiento: una lección corta antes de dormir."
+     },
+     {
+      "image": "sophia"
+     },
+     {
+      "p": "Mi repetición de cada noche es una lección en Sophia antes de dormir."
+     }
+    ]
+   },
+   "it": {
+    "titre": "Un'ora al giorno batte le maratone",
+    "blocs": [
+     {
+      "p": "Quando alcuni postini imparavano a scrivere a macchina, chi si allenava un'ora al giorno raggiungeva la velocità prevista con meno ore totali di chi faceva due sessioni da due ore al giorno, anche se preferivano le sessioni lunghe."
+     },
+     {
+      "p": "Breve e quotidiano alla fine è più veloce. Rendilo un'abitudine serale, come un allenamento: una breve lezione prima di dormire."
+     },
+     {
+      "image": "sophia"
+     },
+     {
+      "p": "La mia ripetizione serale è una lezione su Sophia prima di dormire."
+     }
+    ]
+   },
+   "tr": {
+    "titre": "Günde bir saat maratonları yener",
+    "blocs": [
+     {
+      "p": "Postane çalışanları klavyede yazmayı öğrenirken, günde bir saat çalışanlar hedef hıza, günde iki saatlik iki oturum yapanlardan daha az toplam saatte ulaştı; üstelik uzun oturumları daha çok seviyorlardı."
+     },
+     {
+      "p": "Kısa ve her gün, sonunda daha hızlıdır. Bunu bir antrenman gibi akşam alışkanlığına çevir: yatmadan önce kısa bir ders."
+     },
+     {
+      "image": "sophia"
+     },
+     {
+      "p": "Benim akşam tekrarım, uyumadan önce Sophia'da bir ders."
+     }
+    ]
+   },
+   "pt-BR": {
+    "titre": "Uma hora por dia vence maratonas",
+    "blocs": [
+     {
+      "p": "Quando carteiros aprendiam a digitar, quem treinava uma hora por dia chegou à velocidade-alvo com menos horas no total do que quem fazia duas sessões de duas horas por dia, mesmo preferindo as sessões longas."
+     },
+     {
+      "p": "Curto e diário é mais rápido no fim. Transforme isso num hábito da noite, como um treino: uma lição curta antes de dormir."
+     },
+     {
+      "image": "sophia"
+     },
+     {
+      "p": "Minha repetição da noite é uma lição na Sophia antes de dormir."
+     }
+    ]
+   },
+   "sl": {
+    "titre": "Ura na dan premaga maratone",
+    "blocs": [
+     {
+      "p": "Ko so se poštni uslužbenci učili tipkati, so tisti, ki so vadili eno uro na dan, ciljno hitrost dosegli z manj urami skupaj kot tisti, ki so imeli dvakrat po dve uri na dan, čeprav so jim bila dolga srečanja bolj všeč."
+     },
+     {
+      "p": "Kratko in vsak dan je na koncu hitreje. Naj bo to večerna navada, kot trening: kratka lekcija pred spanjem."
+     },
+     {
+      "image": "sophia"
+     },
+     {
+      "p": "Moja večerna ponovitev je ena lekcija na Sophii pred spanjem."
+     }
+    ]
+   },
+   "hr": {
+    "titre": "Sat dnevno pobjeđuje maratone",
+    "blocs": [
+     {
+      "p": "Kad su poštanski službenici učili tipkati, oni koji su vježbali sat vremena dnevno dosegli su ciljnu brzinu s manje ukupnih sati od onih koji su imali dva puta po dva sata dnevno, iako su im duga vježbanja bila draža."
+     },
+     {
+      "p": "Kratko i svakodnevno na kraju je brže. Neka to bude večernja navika, kao trening: kratka lekcija prije spavanja."
+     },
+     {
+      "image": "sophia"
+     },
+     {
+      "p": "Moje večernje ponavljanje je jedna lekcija na Sophiji prije spavanja."
+     }
+    ]
+   },
+   "de": {
+    "titre": "Eine Stunde am Tag schlägt Marathons",
+    "blocs": [
+     {
+      "p": "Als Postangestellte das Tippen lernten, erreichten jene, die eine Stunde pro Tag übten, die Zielgeschwindigkeit mit weniger Gesamtstunden als jene mit zwei Einheiten zu je zwei Stunden täglich, obwohl ihnen die langen Einheiten lieber waren."
+     },
+     {
+      "p": "Kurz und täglich ist am Ende schneller. Mach es zur Abendgewohnheit, wie eine Trainingseinheit: eine kurze Lektion vor dem Schlafen."
+     },
+     {
+      "image": "sophia"
+     },
+     {
+      "p": "Meine Abendwiederholung ist eine Lektion auf Sophia vor dem Schlafen."
+     }
+    ]
+   },
+   "hu": {
+    "titre": "A napi egy óra legyőzi a maratonokat",
+    "blocs": [
+     {
+      "p": "Amikor postai dolgozók gépelni tanultak, akik naponta egy órát gyakoroltak, kevesebb összes óra alatt érték el a célsebességet, mint akik naponta két kétórás alkalmat tartottak, pedig ők a hosszú alkalmakat szerették jobban."
+     },
+     {
+      "p": "A rövid és napi a végén gyorsabb. Legyen ebből esti szokás, mint egy edzés: egy rövid lecke lefekvés előtt."
+     },
+     {
+      "image": "sophia"
+     },
+     {
+      "p": "Az én esti ismétlésem egy lecke a Sophián lefekvés előtt."
+     }
+    ]
+   }
+  },
+  {
+   "type": "contenu",
+   "en": {
+    "titre": "Add Pictures To Words",
+    "blocs": [
+     {
+      "p": "Words and images together are easier to learn than words alone. Students who heard how a bicycle pump works while watching an animation of it solved new problems much better than students who only heard the explanation."
+     },
+     {
+      "image": "images/tep.jpg"
+     },
+     {
+      "p": "When you study, sketch a diagram next to your notes, or look for a picture of what the text describes."
+     }
+    ]
+   },
+   "fr": {
+    "titre": "Ajoute des images aux mots",
+    "blocs": [
+     {
+      "p": "Des mots et des images ensemble s'apprennent plus facilement que des mots seuls. Des étudiants qui écoutaient comment marche une pompe à vélo en regardant une animation résolvaient bien mieux de nouveaux problèmes que ceux qui n'entendaient que l'explication."
+     },
+     {
+      "image": "images/tep.jpg"
+     },
+     {
+      "p": "Quand tu étudies, dessine un schéma à côté de tes notes, ou cherche une image de ce que décrit le texte."
+     }
+    ]
+   },
+   "es": {
+    "titre": "Añade imágenes a las palabras",
+    "blocs": [
+     {
+      "p": "Palabras e imágenes juntas se aprenden mejor que solo palabras. Los estudiantes que escuchaban cómo funciona un inflador de bicicleta mientras veían una animación resolvían problemas nuevos mucho mejor que quienes solo oían la explicación."
+     },
+     {
+      "image": "images/tep.jpg"
+     },
+     {
+      "p": "Cuando estudies, dibuja un esquema junto a tus apuntes o busca una imagen de lo que describe el texto."
+     }
+    ]
+   },
+   "es-419": {
+    "titre": "Agrega imágenes a las palabras",
+    "blocs": [
+     {
+      "p": "Palabras e imágenes juntas se aprenden mejor que solo palabras. Los estudiantes que escuchaban cómo funciona una bomba de bicicleta mientras veían una animación resolvían problemas nuevos mucho mejor que quienes solo oían la explicación."
+     },
+     {
+      "image": "images/tep.jpg"
+     },
+     {
+      "p": "Cuando estudies, dibuja un esquema junto a tus apuntes o busca una imagen de lo que describe el texto."
+     }
+    ]
+   },
+   "it": {
+    "titre": "Aggiungi immagini alle parole",
+    "blocs": [
+     {
+      "p": "Parole e immagini insieme si imparano meglio delle sole parole. Gli studenti che ascoltavano come funziona una pompa da bicicletta guardando un'animazione risolvevano nuovi problemi molto meglio di chi sentiva solo la spiegazione."
+     },
+     {
+      "image": "images/tep.jpg"
+     },
+     {
+      "p": "Quando studi, disegna uno schema accanto agli appunti, o cerca un'immagine di ciò che descrive il testo."
+     }
+    ]
+   },
+   "tr": {
+    "titre": "Kelimelere resim ekle",
+    "blocs": [
+     {
+      "p": "Kelimeler ve görseller birlikte, tek başına kelimelerden daha kolay öğrenilir. Bir bisiklet pompasının nasıl çalıştığını bir animasyon izlerken dinleyen öğrenciler, yalnızca açıklamayı duyanlardan yeni problemleri çok daha iyi çözdü."
+     },
+     {
+      "image": "images/tep.jpg"
+     },
+     {
+      "p": "Çalışırken notlarının yanına bir şema çiz ya da metnin anlattığı şeyin bir resmini ara."
+     }
+    ]
+   },
+   "pt-BR": {
+    "titre": "Junte imagens às palavras",
+    "blocs": [
+     {
+      "p": "Palavras e imagens juntas se aprendem melhor do que só palavras. Alunos que ouviam como funciona uma bomba de bicicleta enquanto viam uma animação resolviam problemas novos muito melhor do que quem só ouvia a explicação."
+     },
+     {
+      "image": "images/tep.jpg"
+     },
+     {
+      "p": "Quando estudar, desenhe um esquema ao lado das anotações ou procure uma imagem do que o texto descreve."
+     }
+    ]
+   },
+   "sl": {
+    "titre": "Besedam dodaj slike",
+    "blocs": [
+     {
+      "p": "Besede in slike skupaj se naučimo lažje kot same besede. Študenti, ki so poslušali, kako deluje tlačilka za kolo, in hkrati gledali animacijo, so nove naloge reševali veliko bolje od tistih, ki so slišali samo razlago."
+     },
+     {
+      "image": "images/tep.jpg"
+     },
+     {
+      "p": "Ko se učiš, ob zapiske nariši skico ali poišči sliko tega, kar opisuje besedilo."
+     }
+    ]
+   },
+   "hr": {
+    "titre": "Riječima dodaj slike",
+    "blocs": [
+     {
+      "p": "Riječi i slike zajedno uče se lakše od samih riječi. Studenti koji su slušali kako radi pumpa za bicikl dok su gledali animaciju rješavali su nove zadatke mnogo bolje od onih koji su čuli samo objašnjenje."
+     },
+     {
+      "image": "images/tep.jpg"
+     },
+     {
+      "p": "Kad učiš, nacrtaj skicu uz bilješke ili potraži sliku onoga što tekst opisuje."
+     }
+    ]
+   },
+   "de": {
+    "titre": "Ergänze Wörter um Bilder",
+    "blocs": [
+     {
+      "p": "Wörter und Bilder zusammen lernt man leichter als Wörter allein. Studierende, die hörten, wie eine Fahrradpumpe funktioniert, und dabei eine Animation sahen, lösten neue Aufgaben viel besser als jene, die nur die Erklärung hörten."
+     },
+     {
+      "image": "images/tep.jpg"
+     },
+     {
+      "p": "Zeichne beim Lernen eine Skizze neben deine Notizen, oder such ein Bild von dem, was der Text beschreibt."
+     }
+    ]
+   },
+   "hu": {
+    "titre": "Adj képeket a szavakhoz",
+    "blocs": [
+     {
+      "p": "A szavakat és képeket együtt könnyebb megtanulni, mint a szavakat egyedül. Azok a diákok, akik egy animációt nézve hallgatták meg, hogyan működik egy biciklipumpa, sokkal jobban oldották meg az új feladatokat, mint akik csak a magyarázatot hallották."
+     },
+     {
+      "image": "images/tep.jpg"
+     },
+     {
+      "p": "Tanulás közben rajzolj ábrát a jegyzeteid mellé, vagy keress képet arról, amit a szöveg leír."
+     }
+    ]
+   }
+  }
+ ]
+}

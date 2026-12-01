@@ -29,6 +29,8 @@ GlobalFonts.registerFromPath(join(DOSSIER, "RedHatMono-SemiBold.ttf"), POLICE.le
 GlobalFonts.registerFromPath(join(DOSSIER, "NotoSerifDisplay-Regular.ttf"), "AT Titre Grec");
 GlobalFonts.registerFromPath(join(DOSSIER, "NotoSerifDisplay-ExtraBoldItalic.ttf"), "AT Appui Grec");
 GlobalFonts.registerFromPath(join(DOSSIER, "FiraMono-Medium.ttf"), "AT Legende Grec");
+// Les libellés de la carte Calyra (calories et macros) : TikTok Sans Regular, comme chez maya (SIL OFL).
+GlobalFonts.registerFromPath(join(DOSSIER, "TikTokSans-Regular.ttf"), "AT Carte");
 
 /** Les familles à donner à `ctx.font` : la police du gabarit, puis sa police de secours grecque. */
 export const FAMILLE = {
@@ -37,4 +39,6 @@ export const FAMILLE = {
   legende: `"${POLICE.legende}", "AT Legende Grec"`,
   /** Une légende grecque, tout entière en Fira Mono Medium. */
   legendeGrec: `"AT Legende Grec"`,
+  /** Les libellés de la carte Calyra (le grec en Fira Mono). */
+  carte: `"AT Carte", "AT Legende Grec"`,
 } as const;

@@ -1,0 +1,463 @@
+{
+ "id": "th-008",
+ "type_bleo": "full_test",
+ "source": {
+  "url": "https://www.tiktok.com/@thinkuke/photo/7697139700313754894",
+  "vues": 50500,
+  "publie_le": "2026-10-16",
+  "accroche": "5 niche habits of superintelligent people (variante : highly intelligent people)"
+ },
+ "titre": {
+  "en": "5 niche habits of highly intelligent people",
+  "sr": "5 neobičnih navika veoma inteligentnih ljudi",
+  "hu": "a nagyon intelligens emberek 5 különös szokása",
+  "it": "5 abitudini di nicchia delle persone molto intelligenti",
+  "ro": "5 obiceiuri de nișă ale oamenilor foarte inteligenți",
+  "de": "5 ungewöhnliche Gewohnheiten hochintelligenter Menschen",
+  "tr": "çok zeki insanların 5 niş alışkanlığı",
+  "lv": "5 nišas ieradumi ļoti gudriem cilvēkiem",
+  "pt-BR": "5 hábitos de nicho de pessoas muito inteligentes",
+  "sk": "5 netypických zvykov veľmi inteligentných ľudí",
+  "cs": "5 netypických zvyků velmi inteligentních lidí",
+  "hr": "5 neobičnih navika vrlo inteligentnih ljudi",
+  "lt": "5 neįprasti labai protingų žmonių įpročiai",
+  "pl": "5 niszowych nawyków bardzo inteligentnych ludzi"
+ },
+ "legendes": {
+  "en": "#personaldevelopment #habits #selfimprovement #brainreset #learning",
+  "de": "#persönlichkeitsentwicklung #gewohnheiten #selbstverbesserung #lernen #hobbies",
+  "it": "#crescitapersonale #abitudini #miglioramentopersonale #imparare #hobby",
+  "pt-BR": "#desenvolvimentopessoal #habitos #autoconhecimento #aprendizado #hobbies",
+  "ro": "#dezvoltarepersonala #obiceiuri #autodezvoltare #invatare #hobby",
+  "hu": "#önfejlesztés #szokások #személyiségfejlesztés #tanulás #hobbi",
+  "tr": "#kişiselgelişim #alışkanlıklar #kendinigeliştir #öğrenme #hobi",
+  "lv": "#pašattīstība #ieradumi #personībasizaugsme #mācīšanās #hobiji",
+  "sk": "#osobnyrozvoj #zvyky #sebazdokonalovanie #ucenie #hobby",
+  "cs": "#osobnirozvoj #zvyky #seberozvoj #uceni #konicky",
+  "pl": "#rozwojosobisty #nawyki #samorozwoj #nauka #hobby",
+  "hr": "#osobnirazvoj #navike #samorazvoj #ucenje #hobi",
+  "sr": "#licnirazvoj #navike #samorazvoj #ucenje #hobi",
+  "lt": "#asmeninistobulejimas #iprociai #saviugda #mokymasis #hobis"
+ },
+ "musique": {
+  "titre": "WISTED - Slowed",
+  "url": "https://www.tiktok.com/music/WISTED-Slowed-7498688645760944129"
+ },
+ "notes": "Full test (boîte vide, 1/12) dans sa famille prouvée « 5 niche habits of superintelligent people » (50,5 k le 16/10), variante « highly intelligent people » ; habitudes à nous, sans chiffre ni étude cités. Artura en dernière habitude (« one room, not the whole museum »). 14 langues traduites à la main (1/12).",
+ "oeuvres": {
+  "images/oeuvres/arbres-jas-de-bouffan.jpg": {
+   "musee": "The Met",
+   "id": "459092",
+   "titre": "Trees and Houses Near the Jas de Bouffan",
+   "artiste": "Paul Cézanne",
+   "date": "1885–86",
+   "url": "https://www.metmuseum.org/art/collection/search/459092"
+  },
+  "images/oeuvres/emmaus-velazquez.jpg": {
+   "musee": "The Met",
+   "id": "437871",
+   "titre": "The Supper at Emmaus",
+   "artiste": "Velázquez (Diego Rodríguez de Silva y Velázquez)",
+   "date": "1622–23",
+   "url": "https://www.metmuseum.org/art/collection/search/437871"
+  },
+  "images/oeuvres/tuileries-hiver.jpg": {
+   "musee": "The Met",
+   "id": "437312",
+   "titre": "The Garden of the Tuileries on a Winter Afternoon",
+   "artiste": "Camille Pissarro",
+   "date": "1899",
+   "url": "https://www.metmuseum.org/art/collection/search/437312"
+  },
+  "images/oeuvres/oeufs-casses.jpg": {
+   "musee": "The Met",
+   "id": "436579",
+   "titre": "Broken Eggs",
+   "artiste": "Jean-Baptiste Greuze",
+   "date": "1756",
+   "url": "https://www.metmuseum.org/art/collection/search/436579"
+  },
+  "images/oeuvres/deux-paysannes.jpg": {
+   "musee": "The Met",
+   "id": "437304",
+   "titre": "Two Young Peasant Women",
+   "artiste": "Camille Pissarro",
+   "date": "1891–92",
+   "url": "https://www.metmuseum.org/art/collection/search/437304"
+  },
+  "images/oeuvres/peupliers-eragny.jpg": {
+   "musee": "The Met",
+   "id": "437307",
+   "titre": "Poplars, Eragny",
+   "artiste": "Camille Pissarro",
+   "date": "1895",
+   "url": "https://www.metmuseum.org/art/collection/search/437307"
+  }
+ },
+ "slides": [
+  {
+   "type": "couverture",
+   "image": "images/oeuvres/arbres-jas-de-bouffan.jpg",
+   "en": {
+    "titre": "5 niche habits of\nhighly intelligent people",
+    "legende": "(try them)"
+   },
+   "sr": {
+    "titre": "5 neobičnih navika\nveoma inteligentnih ljudi",
+    "legende": "(isprobaj ih)"
+   },
+   "hu": {
+    "titre": "a nagyon intelligens emberek\n5 különös szokása",
+    "legende": "(próbáld ki őket)"
+   },
+   "it": {
+    "titre": "5 abitudini di nicchia\ndelle persone molto intelligenti",
+    "legende": "(provale)"
+   },
+   "ro": {
+    "titre": "5 obiceiuri de nișă\nale oamenilor foarte inteligenți",
+    "legende": "(încearcă-le)"
+   },
+   "de": {
+    "titre": "5 ungewöhnliche Gewohnheiten\nhochintelligenter Menschen",
+    "legende": "(probier sie aus)"
+   },
+   "tr": {
+    "titre": "çok zeki insanların\n5 niş alışkanlığı",
+    "legende": "(dene)"
+   },
+   "lv": {
+    "titre": "5 nišas ieradumi\nļoti gudriem cilvēkiem",
+    "legende": "(izmēģini tos)"
+   },
+   "pt-BR": {
+    "titre": "5 hábitos de nicho\nde pessoas muito inteligentes",
+    "legende": "(teste)"
+   },
+   "sk": {
+    "titre": "5 netypických zvykov\nveľmi inteligentných ľudí",
+    "legende": "(vyskúšaj ich)"
+   },
+   "cs": {
+    "titre": "5 netypických zvyků\nvelmi inteligentních lidí",
+    "legende": "(vyzkoušej je)"
+   },
+   "hr": {
+    "titre": "5 neobičnih navika\nvrlo inteligentnih ljudi",
+    "legende": "(isprobaj ih)"
+   },
+   "lt": {
+    "titre": "5 neįprasti labai protingų\nžmonių įpročiai",
+    "legende": "(išbandyk)"
+   },
+   "pl": {
+    "titre": "5 niszowych nawyków\nbardzo inteligentnych ludzi",
+    "legende": "(wypróbuj je)"
+   }
+  },
+  {
+   "type": "habitude",
+   "image": "images/oeuvres/emmaus-velazquez.jpg",
+   "mise": "large",
+   "en": {
+    "titre": "saying \"i don't know\"",
+    "texte": "they say \"i don't know\" fast and without shame. it ends the bluffing, opens the real question, and makes everything else they say easier to trust."
+   },
+   "sr": {
+    "titre": "reći „ne znam“",
+    "texte": "kažu „ne znam“ brzo i bez stida. to prekida blefiranje, otvara pravo pitanje i čini da im se lakše veruje u sve ostalo što kažu."
+   },
+   "hu": {
+    "titre": "kimondani: „nem tudom“",
+    "texte": "gyorsan és szégyenkezés nélkül mondják ki: „nem tudom“. ez véget vet a blöffölésnek, megnyitja az igazi kérdést, és minden mást, amit mondanak, hihetőbbé tesz."
+   },
+   "it": {
+    "titre": "dire \"non lo so\"",
+    "texte": "dicono \"non lo so\" subito e senza vergogna. chiude il bluff, apre la vera domanda e rende più credibile tutto il resto che dicono."
+   },
+   "ro": {
+    "titre": "să spui „nu știu“",
+    "texte": "spun „nu știu“ repede și fără rușine. asta oprește bluful, deschide adevărata întrebare și face ca tot restul ce spun să fie mai ușor de crezut."
+   },
+   "de": {
+    "titre": "„ich weiß es nicht“ sagen",
+    "texte": "sie sagen schnell und ohne Scham „ich weiß es nicht“. das beendet das Bluffen, öffnet die echte Frage und macht alles andere, was sie sagen, glaubwürdiger."
+   },
+   "tr": {
+    "titre": "„bilmiyorum“ demek",
+    "texte": "„bilmiyorum“ demeyi hızlı ve utanmadan yaparlar. bu blöfü bitirir, asıl soruyu açar ve söyledikleri her şeye güvenmeyi kolaylaştırır."
+   },
+   "lv": {
+    "titre": "pateikt „es nezinu“",
+    "texte": "viņi ātri un bez kauna saka: „es nezinu“. tas izbeidz blefošanu, atver īsto jautājumu un liek vieglāk ticēt visam pārējam, ko viņi saka."
+   },
+   "pt-BR": {
+    "titre": "dizer \"não sei\"",
+    "texte": "eles dizem \"não sei\" rápido e sem vergonha. isso acaba com o blefe, abre a pergunta de verdade e deixa tudo o que eles dizem mais fácil de confiar."
+   },
+   "sk": {
+    "titre": "povedať „neviem“",
+    "texte": "„neviem“ povedia rýchlo a bez hanby. ukončí to blafovanie, otvorí skutočnú otázku a všetkému ostatnému, čo povedia, sa ľahšie verí."
+   },
+   "cs": {
+    "titre": "říct „nevím“",
+    "texte": "„nevím“ řeknou rychle a bez studu. ukončí to blafování, otevře skutečnou otázku a všemu ostatnímu, co řeknou, se snáz věří."
+   },
+   "hr": {
+    "titre": "reći „ne znam“",
+    "texte": "kažu „ne znam“ brzo i bez srama. to prekida blefiranje, otvara pravo pitanje i čini da im se lakše vjeruje u sve ostalo što kažu."
+   },
+   "lt": {
+    "titre": "pasakyti „nežinau“",
+    "texte": "jie greitai ir be gėdos pasako „nežinau“. tai baigia blefą, atveria tikrąjį klausimą ir padaro viską, ką jie sako, patikimesniu."
+   },
+   "pl": {
+    "titre": "mówienie „nie wiem“",
+    "texte": "mówią „nie wiem“ szybko i bez wstydu. to kończy blefowanie, otwiera prawdziwe pytanie i sprawia, że łatwiej uwierzyć we wszystko inne, co mówią."
+   }
+  },
+  {
+   "type": "habitude",
+   "image": "images/oeuvres/tuileries-hiver.jpg",
+   "mise": "large",
+   "en": {
+    "titre": "the hardest thing before noon",
+    "texte": "they do the hardest task of the day first, before messages and meetings eat their focus. the rest of the day feels light because the heavy part is already done."
+   },
+   "sr": {
+    "titre": "najteže pre podneva",
+    "texte": "najteži zadatak dana rade prvi, pre nego što im poruke i sastanci pojedu fokus. ostatak dana deluje lako jer je teški deo već gotov."
+   },
+   "hu": {
+    "titre": "a legnehezebb dél előtt",
+    "texte": "a nap legnehezebb feladatát csinálják meg először, mielőtt az üzenetek és a megbeszélések felfalnák a figyelmüket. a nap többi része könnyű, mert a nehezén már túl vannak."
+   },
+   "it": {
+    "titre": "la cosa più difficile prima di mezzogiorno",
+    "texte": "fanno per primo il compito più difficile della giornata, prima che messaggi e riunioni si mangino la concentrazione. il resto del giorno è leggero, perché la parte pesante è già fatta."
+   },
+   "ro": {
+    "titre": "cel mai greu lucru înainte de prânz",
+    "texte": "fac întâi cea mai grea sarcină a zilei, înainte ca mesajele și ședințele să le mănânce concentrarea. restul zilei pare ușor, pentru că partea grea e deja gata."
+   },
+   "de": {
+    "titre": "das Schwerste vor Mittag",
+    "texte": "sie erledigen die schwerste Aufgabe des Tages zuerst, bevor Nachrichten und Meetings ihren Fokus auffressen. der Rest des Tages fühlt sich leicht an, weil das Schwere schon geschafft ist."
+   },
+   "tr": {
+    "titre": "en zor iş öğleden önce",
+    "texte": "günün en zor işini, mesajlar ve toplantılar odaklarını yemeden önce ilk iş yaparlar. ağır kısım bittiği için günün geri kalanı hafif geçer."
+   },
+   "lv": {
+    "titre": "grūtākais pirms pusdienlaika",
+    "texte": "dienas grūtāko uzdevumu viņi izdara pirmo, pirms ziņas un sapulces apēd viņu fokusu. pārējā diena šķiet viegla, jo smagā daļa jau ir padarīta."
+   },
+   "pt-BR": {
+    "titre": "a coisa mais difícil antes do meio-dia",
+    "texte": "eles fazem a tarefa mais difícil do dia primeiro, antes que mensagens e reuniões comam o foco. o resto do dia fica leve, porque a parte pesada já foi."
+   },
+   "sk": {
+    "titre": "najťažšie pred obedom",
+    "texte": "najťažšiu úlohu dňa urobia ako prvú, skôr než im správy a porady zjedia sústredenie. zvyšok dňa je ľahký, lebo to ťažké už majú za sebou."
+   },
+   "cs": {
+    "titre": "nejtěžší věc před polednem",
+    "texte": "nejtěžší úkol dne udělají jako první, než jim zprávy a porady sežerou soustředění. zbytek dne je lehký, protože to těžké už mají za sebou."
+   },
+   "hr": {
+    "titre": "najteže prije podneva",
+    "texte": "najteži zadatak dana rade prvi, prije nego što im poruke i sastanci pojedu fokus. ostatak dana čini se lakim jer je teški dio već gotov."
+   },
+   "lt": {
+    "titre": "sunkiausia iki vidurdienio",
+    "texte": "sunkiausią dienos užduotį jie atlieka pirmą, kol žinutės ir susitikimai nesuėdė jų dėmesio. likusi diena atrodo lengva, nes sunkiausia dalis jau padaryta."
+   },
+   "pl": {
+    "titre": "najtrudniejsze przed południem",
+    "texte": "najtrudniejsze zadanie dnia robią najpierw, zanim wiadomości i spotkania zjedzą im skupienie. reszta dnia jest lekka, bo najcięższe mają już za sobą."
+   }
+  },
+  {
+   "type": "habitude",
+   "image": "images/oeuvres/oeufs-casses.jpg",
+   "mise": "large",
+   "en": {
+    "titre": "watching experts work",
+    "texte": "they watch people who are very good at something: a chef, a carpenter, a pianist. ten minutes of expert hands teach more than an hour of tips."
+   },
+   "sr": {
+    "titre": "gledanje stručnjaka na delu",
+    "texte": "gledaju ljude koji su vrhunski u nečemu: kuvara, stolara, pijanistu. deset minuta majstorskih ruku nauči te više nego sat vremena saveta."
+   },
+   "hu": {
+    "titre": "szakértők munkáját nézni",
+    "texte": "olyan embereket figyelnek, akik nagyon jók valamiben: egy szakácsot, egy asztalost, egy zongoristát. tíz perc mesteri kézmunka többet tanít, mint egy óra tanács."
+   },
+   "it": {
+    "titre": "guardare gli esperti al lavoro",
+    "texte": "guardano persone bravissime in qualcosa: un cuoco, un falegname, un pianista. dieci minuti di mani esperte insegnano più di un'ora di consigli."
+   },
+   "ro": {
+    "titre": "să privească experții lucrând",
+    "texte": "se uită la oameni foarte buni la ceva: un bucătar, un tâmplar, un pianist. zece minute de mâini de expert te învață mai mult decât o oră de sfaturi."
+   },
+   "de": {
+    "titre": "Profis bei der Arbeit zusehen",
+    "texte": "sie schauen Menschen zu, die etwas richtig gut können: einem Koch, einem Schreiner, einer Pianistin. zehn Minuten Profi-Hände lehren mehr als eine Stunde Tipps."
+   },
+   "tr": {
+    "titre": "ustaları çalışırken izlemek",
+    "texte": "bir işte çok iyi olan insanları izlerler: bir aşçı, bir marangoz, bir piyanist. on dakika usta elleri izlemek, bir saatlik tavsiyeden fazlasını öğretir."
+   },
+   "lv": {
+    "titre": "vērot meistarus darbā",
+    "texte": "viņi vēro cilvēkus, kas kaut ko prot ļoti labi: pavāru, galdnieku, pianistu. desmit minūtes meistara roku iemāca vairāk nekā stunda padomu."
+   },
+   "pt-BR": {
+    "titre": "ver especialistas trabalhando",
+    "texte": "eles observam pessoas muito boas em algo: um chef, um marceneiro, uma pianista. dez minutos de mãos de especialista ensinam mais que uma hora de dicas."
+   },
+   "sk": {
+    "titre": "pozerať sa na majstrov pri práci",
+    "texte": "pozerajú sa na ľudí, ktorí sú v niečom vynikajúci: kuchára, stolára, klaviristku. desať minút majstrovských rúk naučí viac než hodina rád."
+   },
+   "cs": {
+    "titre": "dívat se na mistry při práci",
+    "texte": "dívají se na lidi, kteří jsou v něčem vynikající: kuchaře, truhláře, klavíristku. deset minut mistrovských rukou naučí víc než hodina rad."
+   },
+   "hr": {
+    "titre": "gledanje stručnjaka na djelu",
+    "texte": "gledaju ljude koji su vrhunski u nečemu: kuhara, stolara, pijanisticu. deset minuta majstorskih ruku nauči te više nego sat vremena savjeta."
+   },
+   "lt": {
+    "titre": "stebėti meistrus darbe",
+    "texte": "jie stebi žmones, kurie kažką daro labai gerai: virėją, stalių, pianistę. dešimt minučių meistro rankų išmoko daugiau nei valanda patarimų."
+   },
+   "pl": {
+    "titre": "patrzenie, jak pracują mistrzowie",
+    "texte": "obserwują ludzi, którzy są w czymś świetni: kucharza, stolarza, pianistkę. dziesięć minut mistrzowskich rąk uczy więcej niż godzina porad."
+   }
+  },
+  {
+   "type": "habitude",
+   "image": "images/oeuvres/deux-paysannes.jpg",
+   "mise": "large",
+   "en": {
+    "titre": "getting lost in a library",
+    "texte": "they wander the shelves with no plan and leave with a book they would never have searched for. algorithms show you more of yourself. shelves don't."
+   },
+   "sr": {
+    "titre": "lutanje po biblioteci",
+    "texte": "lutaju između polica bez plana i izađu sa knjigom koju nikad ne bi potražili. algoritmi ti pokazuju još više tebe. police ne."
+   },
+   "hu": {
+    "titre": "elveszni egy könyvtárban",
+    "texte": "terv nélkül bolyonganak a polcok között, és olyan könyvvel jönnek ki, amit sosem kerestek volna. az algoritmusok még több önmagadat mutatják. a polcok nem."
+   },
+   "it": {
+    "titre": "perdersi in biblioteca",
+    "texte": "girano tra gli scaffali senza un piano ed escono con un libro che non avrebbero mai cercato. gli algoritmi ti mostrano altro di te. gli scaffali no."
+   },
+   "ro": {
+    "titre": "să te pierzi într-o bibliotecă",
+    "texte": "se plimbă printre rafturi fără plan și pleacă cu o carte pe care n-ar fi căutat-o niciodată. algoritmii îți arată și mai mult din tine. rafturile nu."
+   },
+   "de": {
+    "titre": "sich in einer Bibliothek verlieren",
+    "texte": "sie streifen ohne Plan durch die Regale und gehen mit einem Buch raus, nach dem sie nie gesucht hätten. Algorithmen zeigen dir mehr von dir selbst. Regale nicht."
+   },
+   "tr": {
+    "titre": "kütüphanede kaybolmak",
+    "texte": "raflar arasında plansızca dolaşır, asla aramayacakları bir kitapla çıkarlar. algoritmalar sana daha çok kendini gösterir. raflar göstermez."
+   },
+   "lv": {
+    "titre": "apmaldīties bibliotēkā",
+    "texte": "viņi bez plāna klīst starp plauktiem un iziet ar grāmatu, ko nekad nebūtu meklējuši. algoritmi rāda tev vēl vairāk tevis paša. plaukti ne."
+   },
+   "pt-BR": {
+    "titre": "se perder numa biblioteca",
+    "texte": "eles andam pelas estantes sem plano e saem com um livro que nunca teriam procurado. algoritmos te mostram mais de você mesmo. estantes não."
+   },
+   "sk": {
+    "titre": "stratiť sa v knižnici",
+    "texte": "bez plánu blúdia medzi regálmi a odchádzajú s knihou, ktorú by nikdy nehľadali. algoritmy ti ukazujú ešte viac teba. regály nie."
+   },
+   "cs": {
+    "titre": "ztratit se v knihovně",
+    "texte": "bez plánu bloudí mezi regály a odcházejí s knihou, kterou by nikdy nehledali. algoritmy ti ukazují ještě víc tebe. regály ne."
+   },
+   "hr": {
+    "titre": "lutanje po knjižnici",
+    "texte": "lutaju među policama bez plana i izađu s knjigom koju nikad ne bi potražili. algoritmi ti pokazuju još više tebe. police ne."
+   },
+   "lt": {
+    "titre": "pasiklysti bibliotekoje",
+    "texte": "jie be plano klaidžioja tarp lentynų ir išeina su knyga, kurios niekada nebūtų ieškoję. algoritmai rodo tau dar daugiau tavęs. lentynos ne."
+   },
+   "pl": {
+    "titre": "gubienie się w bibliotece",
+    "texte": "krążą między półkami bez planu i wychodzą z książką, której nigdy by nie szukali. algorytmy pokazują ci więcej ciebie. półki nie."
+   }
+  },
+  {
+   "type": "artura",
+   "image": "images/oeuvres/peupliers-eragny.jpg",
+   "en": {
+    "titre": "one room, not the whole museum",
+    "texte": "in a museum they skip most rooms and stay with a few paintings. at home it's one masterpiece a day and the story behind it. depth beats speed."
+   },
+   "sr": {
+    "titre": "jedna sala, ne ceo muzej",
+    "texte": "u muzeju preskoče većinu sala i ostanu uz nekoliko slika. kod kuće je to jedno remek-delo dnevno i priča iza njega. dubina pobeđuje brzinu."
+   },
+   "hu": {
+    "titre": "egy terem, nem az egész múzeum",
+    "texte": "a múzeumban kihagyják a termek nagy részét, és néhány festménynél maradnak. otthon napi egy mestermű és a mögötte rejlő történet. a mélység legyőzi a sebességet."
+   },
+   "it": {
+    "titre": "una sala, non tutto il museo",
+    "texte": "in un museo saltano quasi tutte le sale e restano davanti a pochi quadri. a casa è un capolavoro al giorno e la sua storia. la profondità batte la velocità."
+   },
+   "ro": {
+    "titre": "o sală, nu tot muzeul",
+    "texte": "într-un muzeu sar peste majoritatea sălilor și rămân lângă câteva tablouri. acasă e o capodoperă pe zi și povestea din spatele ei. profunzimea bate viteza."
+   },
+   "de": {
+    "titre": "ein Raum, nicht das ganze Museum",
+    "texte": "im Museum lassen sie die meisten Räume aus und bleiben bei ein paar Gemälden. zu Hause ist es ein Meisterwerk am Tag und die Geschichte dahinter. Tiefe schlägt Tempo."
+   },
+   "tr": {
+    "titre": "tüm müze değil, tek bir oda",
+    "texte": "müzede odaların çoğunu atlar, birkaç tablonun önünde kalırlar. evde ise günde bir şaheser ve arkasındaki hikâye. derinlik hızı yener."
+   },
+   "lv": {
+    "titre": "viena zāle, nevis viss muzejs",
+    "texte": "muzejā viņi izlaiž lielāko daļu zāļu un paliek pie dažām gleznām. mājās tas ir viens šedevrs dienā un stāsts aiz tā. dziļums uzvar ātrumu."
+   },
+   "pt-BR": {
+    "titre": "uma sala, não o museu inteiro",
+    "texte": "num museu eles pulam a maioria das salas e ficam com poucos quadros. em casa é uma obra-prima por dia e a história por trás dela. profundidade vence velocidade."
+   },
+   "sk": {
+    "titre": "jedna sála, nie celé múzeum",
+    "texte": "v múzeu vynechajú väčšinu sál a zostanú pri niekoľkých obrazoch. doma je to jedno majstrovské dielo denne a príbeh za ním. hĺbka poráža rýchlosť."
+   },
+   "cs": {
+    "titre": "jeden sál, ne celé muzeum",
+    "texte": "v muzeu vynechají většinu sálů a zůstanou u několika obrazů. doma je to jedno mistrovské dílo denně a příběh za ním. hloubka poráží rychlost."
+   },
+   "hr": {
+    "titre": "jedna dvorana, ne cijeli muzej",
+    "texte": "u muzeju preskoče većinu dvorana i ostanu uz nekoliko slika. kod kuće je to jedno remek-djelo dnevno i priča iza njega. dubina pobjeđuje brzinu."
+   },
+   "lt": {
+    "titre": "viena salė, ne visas muziejus",
+    "texte": "muziejuje jie praleidžia daugumą salių ir lieka prie kelių paveikslų. namie tai vienas šedevras per dieną ir istorija už jo. gylis nugali greitį."
+   },
+   "pl": {
+    "titre": "jedna sala, nie całe muzeum",
+    "texte": "w muzeum pomijają większość sal i zostają przy kilku obrazach. w domu to jedno arcydzieło dziennie i historia, która za nim stoi. głębia wygrywa z szybkością."
+   }
+  }
+ ]
+}

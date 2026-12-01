@@ -113,11 +113,10 @@ import { drapeauPays, estCodePays, nomPaysIso, paysTries } from "@/features/mote
 import { WarmupBadge } from "@/features/moteur/WarmupBadge";
 import { EtapeBadge, QualiteBadge } from "@/features/moteur/EtapeBadge";
 import { compterEtapes, ETAPES, etapeCompte, qualiteAffichee, type Etape, type EtatEtape } from "@/features/moteur/etapes";
-import { lireEtapesComptes } from "@/features/moteur/etapesApi";
+import { lireEtapesComptes, lirePosteursAyantPublie } from "@/features/moteur/etapesApi";
 import { compteActif, repartirArchive } from "@/features/archive/archive";
 import { SectionArchive, type LigneArchive } from "@/features/archive/SectionArchive";
 import { lireInactifs } from "@/features/inactifs/api";
-import { lirePosteursAyantPoste } from "@/features/onboarding/api";
 import { phaseCreateur, type PhaseCreateur } from "@/features/moteur/warmup";
 import type {
   Classement,
@@ -159,6 +158,9 @@ function sansAccents(v: string): string {
 function nomAffiche(p: PosterProfil): string {
   return [p.prenom, p.nom].filter(Boolean).join(" ") || p.email || "—";
 }
+
+/** 1/12 : les étapes d'un compte TikTok créé (tout sauf « Account not created » et l'Archive). */
+const ETAPES_COMPTE_CREE: readonly Etape[] = ["not_warming_up", "warming_up", "ready", "posting", "inactive"];
 
 /** Valeur du filtre « pays à renseigner » : un `comptes.pays` encore NULL. */
 const CLE_SANS_PAYS = "__sans_pays__";
@@ -786,7 +788,7 @@ export function AdminPostersPage() {
   const inactifs = useQuery({ queryKey: ["posters", "inactifs"], queryFn: lireInactifs, enabled: filtreInactifs });
   // Prompt 25 v4 : Posters ne montre que les posteurs qui ont publié (1er post avec lien) ;
   // les recrues sont sur Recruitment Automation → Onboarding posters.
-  const ayantPoste = useQuery({ queryKey: ["posters", "ayant-poste"], queryFn: lirePosteursAyantPoste });
+  const ayantPoste = useQuery({ queryKey: ["posters", "ayant-publie"], queryFn: lirePosteursAyantPublie });
   const idsInactifs = React.useMemo(() => new Set((inactifs.data ?? []).map((i) => i.poster_id)), [inactifs.data]);
   // Zone de recrutement (clé `cleZone`, ou CLE_SANS_ZONE) ; "" = toutes.
   const [filtreZone, setFiltreZone] = React.useState("");
@@ -1488,6 +1490,20 @@ export function AdminPostersPage() {
     Boolean(rechercheNormalisee) &&
     [nomAffiche(r), r.email].some((v) => v && sansAccents(v).includes(rechercheNormalisee));
 
+  // 1/12 (Max) : les compteurs des filtres (pays, cohorte, RUUL) comptent les posteurs que la liste montre :
+  // actifs, hors Archive. Avant, « Mon 30 Nov (702) » comptait aussi 473 posteurs désactivés.
+  const posteursEnPlace = repartirArchive((posters.data ?? []).filter((p) => p.role === "poster"), comptes.data).actifs;
+  const nbParPays = new Map<string, number>();
+  let nbSansPays = 0;
+  for (const p of posteursEnPlace) {
+    const siens = comptesParPoster.get(p.id) ?? [];
+    for (const code of new Set(siens.map((c) => c.pays).filter((x): x is string => Boolean(x)))) {
+      nbParPays.set(code, (nbParPays.get(code) ?? 0) + 1);
+    }
+    if (siens.some((c) => !c.pays)) nbSansPays += 1;
+  }
+  const nbRuulEnPlace = zonesCohorteRuul ? posteursEnPlace.filter((p) => zonesCohorteRuul.has(p.id)).length : 0;
+
   const barreFiltres = (
     <div className="grid gap-3 rounded-lg border bg-muted/20 p-3 sm:grid-cols-2 lg:grid-cols-6">
       <div className="space-y-1 sm:col-span-2 lg:col-span-6">
@@ -1554,6 +1570,14 @@ export function AdminPostersPage() {
               </label>
             );
           })}
+          {/* 1/12 (Max) : « ceux qui ont créé leur compte » en un clic : toutes les étapes après « Account not created ». */}
+          <button
+            type="button"
+            className="rounded-full border border-dashed px-2.5 py-1 text-xs text-muted-foreground hover:bg-muted"
+            onClick={() => setFiltreEtapes(new Set(ETAPES_COMPTE_CREE))}
+          >
+            {t("posters.filtreCompteCree")}
+          </button>
           {filtreEtapes.size > 0 && (
             <button
               type="button"
@@ -1593,12 +1617,12 @@ export function AdminPostersPage() {
           {paysOptions.map((p) => (
             <option key={p.code} value={p.code}>
               {drapeauPays(p.code)} {p.nom}
-              {p.n > 0 ? ` (${p.n})` : ""}
+              {(nbParPays.get(p.code) ?? 0) > 0 ? ` (${nbParPays.get(p.code)})` : ""}
             </option>
           ))}
-          {comptesSansPays > 0 && (
+          {(comptesSansPays > 0 || nbSansPays > 0) && (
             <option value={CLE_SANS_PAYS}>
-              {t("posters.paysARenseigner")} ({comptesSansPays})
+              {t("posters.paysARenseigner")} ({nbSansPays})
             </option>
           )}
         </select>
@@ -1638,7 +1662,7 @@ export function AdminPostersPage() {
           onChange={(e) => majParam("cohorte", e.target.value)}
         >
           <option value="">{t("posters.cohorteToutes")}</option>
-          {optionsCohortes((posters.data ?? []).filter((p) => p.role === "poster").map((p) => cohorteDe(p.id))).map(
+          {optionsCohortes(posteursEnPlace.map((p) => cohorteDe(p.id))).map(
             (o) => (
               <option key={o.cle} value={o.cle}>
                 {o.cle === COHORTE_PAS_DEMARRE
@@ -1673,7 +1697,7 @@ export function AdminPostersPage() {
           checked={filtreRuul}
           onChange={(e) => setFiltreRuul(e.target.checked)}
         />
-        {t("posters.filtreRuul", { n: zonesCohorteRuul?.size ?? 0 })}
+        {t("posters.filtreRuul", { n: nbRuulEnPlace })}
       </label>
       <label className="flex items-center gap-2 text-sm sm:col-span-2 lg:col-span-6">
         <input

@@ -1,0 +1,538 @@
+{
+ "id": "aw-021",
+ "type_bleo": "full_test",
+ "source": {
+  "url": "https://www.tiktok.com/@healthy_with_emma6/video/7688019097686248726",
+  "vues": 3029,
+  "accroche": "quelques habitudes wellness simples peuvent changer ta vie..."
+ },
+ "titre": {
+  "en": "6 wellness habits that make your days feel lighter",
+  "fr": "6 habitudes wellness pour des journées plus légères",
+  "de": "6 wellness-gewohnheiten für leichtere tage",
+  "it": "6 abitudini wellness per giornate più leggere",
+  "hu": "6 wellness szokás, amitől könnyebbek a napjaid",
+  "ro": "6 obiceiuri wellness care îți fac zilele mai ușoare",
+  "el": "6 wellness συνήθειες για πιο ελαφριές μέρες"
+ },
+ "legendes": {
+  "en": "lighter days start small 🤍 #wellness #healthyhabits #thatgirl #selfcare #slowliving",
+  "fr": "les jours légers commencent petit 🤍 #wellness #healthyhabits #thatgirl #selfcare #slowliving",
+  "de": "leichtere tage fangen klein an 🤍 #wellness #healthyhabits #thatgirl #selfcare #slowliving",
+  "it": "giornate leggere partono dal poco 🤍 #wellness #healthyhabits #thatgirl #selfcare #slowliving",
+  "hu": "a könnyebb napok kicsiben kezdődnek 🤍 #wellness #healthyhabits #thatgirl #selfcare #slowliving",
+  "ro": "zilele ușoare încep cu pași mici 🤍 #wellness #healthyhabits #thatgirl #selfcare #slowliving",
+  "el": "οι ελαφριές μέρες ξεκινούν μικρά 🤍 #wellness #healthyhabits #thatgirl #selfcare #slowliving"
+ },
+ "musique": {
+  "titre": "save a prayer",
+  "url": "https://www.tiktok.com/music/save-a-prayer-7676605388539693838"
+ },
+ "notes": "Full test (boîte vide ; rythme 1, jauge à 0 full test mais boîte vide et aucun post neuf chez elle : ROUTINE §5.2, « ni l'un ni l'autre : des full tests »). Pas d'angle de placement pour le label (node ../angle.mjs, 01/12). Famille « quelques habitudes wellness simples peuvent changer ta vie » / « N habitudes wellness » de @healthy_with_emma6, sujet : la légèreté du quotidien. 7 slides, Atala en 5e, texte selon placement_atala (un seul argument : ton niveau, même de zéro ; « a running coach app like Atala » ; sans « AI »). Aucun chiffre ni étude : des habitudes, sans promesse. Photos : banque de l'OS (sans célébrité, de dos ou de profil) ; Atala : 4fd7afcb (allée bordée d'arbres, de dos, ensemble jaune). 01/12 : Atala en pause (29/11), le podz sert Calyra (ordre d'Adrien, pods/CALYRA.md) : la slide d'appli devient la slide Calyra (variante V7, photo de repas repas-21.jpg, la vraie carte calories et macros de l'appli posée dessus).",
+ "banque": {
+  "images/banque/lg-couv-a.jpg": "b29f4af3-8875-491e-8b4b-d33d29c28f0f",
+  "images/banque/lg-couv-b.jpg": "17d63c3a-013c-4261-8bc6-166fba0eeed9",
+  "images/banque/lg-soleil.jpg": "316b2074-0dd5-419e-89a6-fd3444e626b5",
+  "images/banque/lg-fenetre.jpg": "5b53e327-93cf-46e1-83c4-5cc9601edd00",
+  "images/banque/lg-manteau.jpg": "7e5fdadd-6019-4b6c-ac6b-9e4c5e67a6b2",
+  "images/banque/lg-album.jpg": "ec7d4421-529e-400c-be43-9fbe37754437",
+  "images/banque/lg-the.jpg": "0ead4f75-a655-4ff3-8251-415782852e55",
+  "images/banque/repas-21.jpg": "0ad8cf7b-a220-45d6-80cf-b80ddf886f4c"
+ },
+ "slides": [
+  {
+   "type": "couverture",
+   "photos": [
+    "images/banque/lg-couv-a.jpg",
+    "images/banque/lg-couv-b.jpg"
+   ],
+   "en": {
+    "titre": "6 wellness habits that make your days feel lighter",
+    "note": "(that actually work)"
+   },
+   "fr": {
+    "titre": "6 habitudes wellness pour des journées plus légères",
+    "note": "(qui marchent vraiment)"
+   },
+   "de": {
+    "titre": "6 wellness-gewohnheiten für leichtere tage",
+    "note": "(die echt wirken)"
+   },
+   "it": {
+    "titre": "6 abitudini wellness per giornate più leggere",
+    "note": "(funzionano davvero)"
+   },
+   "hu": {
+    "titre": "6 wellness szokás, amitől könnyebbek a napjaid",
+    "note": "(tényleg működnek)"
+   },
+   "ro": {
+    "titre": "6 obiceiuri wellness care îți fac zilele mai ușoare",
+    "note": "(chiar funcționează)"
+   },
+   "el": {
+    "titre": "6 wellness συνήθειες για πιο ελαφριές μέρες",
+    "note": "(που όντως πιάνουν)"
+   }
+  },
+  {
+   "type": "habitude",
+   "photo": "images/banque/lg-soleil.jpg",
+   "en": {
+    "titre": "a walk _in the morning sun_",
+    "intro": "before the day gets loud, _10 minutes outside_",
+    "paragraphes": [
+     "sun on your face and fresh air make the whole morning _feel lighter_",
+     "no podcast, _just walk_"
+    ],
+    "chute": "sunlight first, _stress later_"
+   },
+   "fr": {
+    "titre": "marcher _au soleil du matin_",
+    "intro": "avant que la journée s'emballe, _10 minutes dehors_",
+    "paragraphes": [
+     "le soleil sur le visage et l'air frais rendent la matinée _plus légère_",
+     "zéro podcast, _tu marches_"
+    ],
+    "chute": "soleil d'abord, _stress après_"
+   },
+   "de": {
+    "titre": "raus _in die morgensonne_",
+    "intro": "bevor der tag laut wird, _10 minuten raus_",
+    "paragraphes": [
+     "sonne im gesicht und frische luft machen den ganzen morgen _leichter_",
+     "kein podcast, _nur gehen_"
+    ],
+    "chute": "erst sonne, _dann stress_"
+   },
+   "it": {
+    "titre": "camminare _al sole del mattino_",
+    "intro": "prima che il giorno si accenda, _10 minuti fuori_",
+    "paragraphes": [
+     "sole in faccia e aria fresca rendono tutta la mattina _più leggera_",
+     "zero podcast, _cammina_"
+    ],
+    "chute": "prima il sole, _poi lo stress_"
+   },
+   "hu": {
+    "titre": "séta _a reggeli napon_",
+    "intro": "mielőtt hangos lesz a nap, _10 perc kint_",
+    "paragraphes": [
+     "nap az arcodon, friss levegő, és az egész reggel _könnyebbnek tűnik_",
+     "semmi podcast, _csak séta_"
+    ],
+    "chute": "előbb napfény, _stressz később_"
+   },
+   "ro": {
+    "titre": "plimbare _în soarele dimineții_",
+    "intro": "până nu se agită ziua, _10 minute afară_",
+    "paragraphes": [
+     "soarele pe față și aerul curat fac toată dimineața _mai ușoară_",
+     "fără podcast, _doar mergi_"
+    ],
+    "chute": "întâi soare, _stres mai târziu_"
+   },
+   "el": {
+    "titre": "βόλτα _στον πρωινό ήλιο_",
+    "intro": "πριν η μέρα γίνει φασαρία, _10 λεπτά έξω_",
+    "paragraphes": [
+     "ήλιος στο πρόσωπο και καθαρός αέρας κάνουν όλο το πρωί _πιο ελαφρύ_",
+     "χωρίς podcast, _περπάτα_"
+    ],
+    "chute": "πρώτα ήλιος, _μετά άγχος_"
+   }
+  },
+  {
+   "type": "habitude",
+   "photo": "images/banque/lg-fenetre.jpg",
+   "en": {
+    "titre": "coffee _by the window_",
+    "intro": "never at the desk, _never on the go_",
+    "paragraphes": [
+     "watch the street wake up while you _actually taste your coffee_",
+     "a croissant if it's _that kind of day_"
+    ],
+    "chute": "slow sips, _calm head_"
+   },
+   "fr": {
+    "titre": "un café _à la fenêtre_",
+    "intro": "jamais au bureau, _jamais en courant_",
+    "paragraphes": [
+     "regarde la rue se réveiller et _goûte vraiment ton café_",
+     "un croissant si c'est _ce genre de jour_"
+    ],
+    "chute": "on sirote, _tête calme_"
+   },
+   "de": {
+    "titre": "kaffee _am fenster_",
+    "intro": "nie am schreibtisch, _nie im gehen_",
+    "paragraphes": [
+     "schau der straße beim aufwachen zu und _schmeck deinen kaffee echt_",
+     "ein croissant, wenn _so ein tag ist_"
+    ],
+    "chute": "sanft nippen, _kopf frei_"
+   },
+   "it": {
+    "titre": "caffè _alla finestra_",
+    "intro": "mai alla scrivania, _mai di corsa_",
+    "paragraphes": [
+     "guarda la strada svegliarsi mentre _gusti davvero il caffè_",
+     "un cornetto se è _una di quelle giornate_"
+    ],
+    "chute": "a sorsi, _testa calma_"
+   },
+   "hu": {
+    "titre": "kávé _az ablaknál_",
+    "intro": "nem az asztalnál, _nem rohanva_",
+    "paragraphes": [
+     "nézd, ahogy ébred az utca, és _tényleg ízleld a kávét_",
+     "egy croissant, ha _olyan napod van_"
+    ],
+    "chute": "lassan, _nyugodt fejjel_"
+   },
+   "ro": {
+    "titre": "cafea _la fereastră_",
+    "intro": "niciodată la birou, _niciodată pe fugă_",
+    "paragraphes": [
+     "privește strada cum se trezește și _chiar gustă-ți cafeaua_",
+     "un croissant, dacă e _genul ăla de zi_"
+    ],
+    "chute": "încet, _minte calmă_"
+   },
+   "el": {
+    "titre": "καφές _στο παράθυρο_",
+    "intro": "ποτέ στο γραφείο, _ποτέ στο πόδι_",
+    "paragraphes": [
+     "δες τον δρόμο να ξυπνά και _γεύσου αληθινά τον καφέ σου_",
+     "ένα κρουασάν αν είναι _τέτοια μέρα_"
+    ],
+    "chute": "σιγά σιγά, _ήρεμο μυαλό_"
+   }
+  },
+  {
+   "type": "habitude",
+   "photo": "images/banque/lg-manteau.jpg",
+   "en": {
+    "titre": "walk home _the long way_",
+    "intro": "10 more minutes, _a lot less stress_",
+    "paragraphes": [
+     "leave work at work and let the walk _clear your head_",
+     "cozy coat, _big bag_, no rush"
+    ],
+    "chute": "the long way is _the good way_"
+   },
+   "fr": {
+    "titre": "rentre _par le long chemin_",
+    "intro": "10 min de plus, _bien moins de stress_",
+    "paragraphes": [
+     "laisse le taf au taf, la marche _te vide la tête_",
+     "manteau cosy, _gros sac_, zen"
+    ],
+    "chute": "le long chemin, _c'est le bon_"
+   },
+   "de": {
+    "titre": "der _lange heimweg_",
+    "intro": "10 minuten mehr, _viel weniger stress_",
+    "paragraphes": [
+     "lass die arbeit im büro, der weg _macht den kopf frei_",
+     "mantel an, _große tasche_, ruhe"
+    ],
+    "chute": "der lange weg ist _der gute weg_"
+   },
+   "it": {
+    "titre": "torna _dalla via lunga_",
+    "intro": "10 minuti in più, _molto meno stress_",
+    "paragraphes": [
+     "lascia il lavoro in ufficio e _svuota la testa_ camminando",
+     "cappotto, _borsone_, zero fretta"
+    ],
+    "chute": "la via lunga è _quella giusta_"
+   },
+   "hu": {
+    "titre": "haza _a hosszabb úton_",
+    "intro": "+10 perc, _sokkal kevesebb stressz_",
+    "paragraphes": [
+     "a munka maradjon bent, a séta _kitisztítja a fejed_",
+     "meleg kabát, _nagy táska_, nyugi"
+    ],
+    "chute": "a hosszú út _a jó út_"
+   },
+   "ro": {
+    "titre": "acasă _pe drumul lung_",
+    "intro": "10 minute în plus, _mult mai puțin stres_",
+    "paragraphes": [
+     "lasă jobul la birou, plimbarea _îți limpezește mintea_",
+     "palton, _geantă mare_, zero grabă"
+    ],
+    "chute": "drumul lung e _drumul bun_"
+   },
+   "el": {
+    "titre": "σπίτι _από τον μακρύ δρόμο_",
+    "intro": "10 λεπτά παραπάνω, _πολύ λιγότερο άγχος_",
+    "paragraphes": [
+     "άσε τη δουλειά στο γραφείο, η βόλτα _καθαρίζει το μυαλό_",
+     "παλτό, _μεγάλη τσάντα_, χαλαρά"
+    ],
+    "chute": "ο μακρύς δρόμος είναι _ο καλός_"
+   }
+  },
+  {
+   "type": "calyra",
+   "photo": "images/banque/repas-21.jpg",
+   "en": {
+    "titre": "_smarter snacks_",
+    "intro": "the 4pm snack is where _half my day_ went",
+    "paragraphes": [
+     "fruit, yogurt, nuts: snacks that _actually fill you up_",
+     "my tip: i snap my snack with the Calyra app and see _its calories_ in seconds"
+    ],
+    "appli": "Calyra",
+    "sous": "Calorie tracker by photo",
+    "legende": "the app:",
+    "carte": {
+     "calories": "Calories",
+     "proteines": "Protein",
+     "lipides": "Fat",
+     "glucides": "Carbs"
+    }
+   },
+   "fr": {
+    "titre": "_snacks malins_",
+    "intro": "mon goûter de 16h valait _la moitié du jour_",
+    "paragraphes": [
+     "fruit, yaourt, noix : des snacks qui _calent vraiment_",
+     "mon tip : je photographie mon snack avec l'appli Calyra et je vois _ses calories_ direct"
+    ],
+    "appli": "Calyra",
+    "sous": "Calorie tracker by photo",
+    "legende": "l'appli :",
+    "carte": {
+     "calories": "Calories",
+     "proteines": "Protéines",
+     "lipides": "Lipides",
+     "glucides": "Glucides"
+    }
+   },
+   "de": {
+    "titre": "_klügere snacks_",
+    "intro": "im 16-uhr-snack steckte _mein halber tag_",
+    "paragraphes": [
+     "obst, joghurt, nüsse: snacks, die _wirklich satt machen_",
+     "mein tipp: ich knipse meinen snack mit der Calyra-App und sehe sofort _seine kalorien_"
+    ],
+    "appli": "Calyra",
+    "sous": "Calorie tracker by photo",
+    "legende": "die app:",
+    "carte": {
+     "calories": "Kalorien",
+     "proteines": "Protein",
+     "lipides": "Fett",
+     "glucides": "Kohlenhydrate"
+    }
+   },
+   "it": {
+    "titre": "_snack più furbi_",
+    "intro": "alle 16 lo snack si prendeva _mezza giornata_",
+    "paragraphes": [
+     "frutta, yogurt, frutta secca: snack che _saziano davvero_",
+     "il mio consiglio: scatto lo snack con l'app Calyra e vedo _le calorie_ in un attimo"
+    ],
+    "appli": "Calyra",
+    "sous": "Calorie tracker by photo",
+    "legende": "l'app:",
+    "carte": {
+     "calories": "Calorie",
+     "proteines": "Proteine",
+     "lipides": "Grassi",
+     "glucides": "Carboidrati"
+    }
+   },
+   "hu": {
+    "titre": "_okosabb nasik_",
+    "intro": "a délutáni nasi vitte el _a napom felét_",
+    "paragraphes": [
+     "gyümölcs, joghurt, dió: nasik, amik _tényleg eltelítenek_",
+     "a tippem: lefotózom a nasim a Calyra alkalmazással, és rögtön látom _a kalóriáit_"
+    ],
+    "appli": "Calyra",
+    "sous": "Calorie tracker by photo",
+    "legende": "az app:",
+    "carte": {
+     "calories": "Kalória",
+     "proteines": "Fehérje",
+     "lipides": "Zsír",
+     "glucides": "Szénhidrát"
+    }
+   },
+   "ro": {
+    "titre": "_gustări smart_",
+    "intro": "gustarea de la 4 îmi mânca _jumătate din zi_",
+    "paragraphes": [
+     "fructe, iaurt, nuci: gustări care _chiar te satură_",
+     "sfatul meu: pozez gustarea cu aplicația Calyra și văd _caloriile_ în câteva secunde"
+    ],
+    "appli": "Calyra",
+    "sous": "Calorie tracker by photo",
+    "legende": "aplicația:",
+    "carte": {
+     "calories": "Calorii",
+     "proteines": "Proteine",
+     "lipides": "Grăsimi",
+     "glucides": "Carbohidrați"
+    }
+   },
+   "el": {
+    "titre": "_πιο έξυπνα σνακ_",
+    "intro": "στο σνακ των 4 πήγαινε _η μισή μου μέρα_",
+    "paragraphes": [
+     "φρούτα, γιαούρτι, καρποί: σνακ που _χορταίνουν αληθινά_",
+     "το tip μου: φωτό στο σνακ με την εφαρμογή Calyra και βλέπω _τις θερμίδες του_ αμέσως"
+    ],
+    "appli": "Calyra",
+    "sous": "Calorie tracker by photo",
+    "legende": "η εφαρμογή:",
+    "carte": {
+     "calories": "Θερμίδες",
+     "proteines": "Πρωτεΐνες",
+     "lipides": "Λιπαρά",
+     "glucides": "Υδατάνθρακες"
+    }
+   }
+  },
+  {
+   "type": "habitude",
+   "photo": "images/banque/lg-album.jpg",
+   "en": {
+    "titre": "one album, _no skipping_",
+    "intro": "headphones in, _start to finish_",
+    "paragraphes": [
+     "no scrolling for a new song every 30 seconds. _just listen_",
+     "on a walk, _on the bus_, in bed"
+    ],
+    "chute": "let one thing _be enough_"
+   },
+   "fr": {
+    "titre": "un album, _sans zapper_",
+    "intro": "écouteurs mis, _du début à la fin_",
+    "paragraphes": [
+     "pas de scroll pour un nouveau son toutes les 30 secondes. _écoute_",
+     "en balade, _dans le bus_, au lit"
+    ],
+    "chute": "qu'une seule chose _suffise_"
+   },
+   "de": {
+    "titre": "ein album, _ohne skippen_",
+    "intro": "kopfhörer rein, _ganz durch_",
+    "paragraphes": [
+     "nicht alle 30 sekunden nach neuem song scrollen. _nur hören_",
+     "beim gehen, _im bus_, im bett"
+    ],
+    "chute": "lass eins _genug sein_"
+   },
+   "it": {
+    "titre": "un album, _senza skip_",
+    "intro": "cuffie su, _dall'inizio alla fine_",
+    "paragraphes": [
+     "niente scroll per un brano nuovo ogni 30 secondi. _ascolta_",
+     "a piedi, _in autobus_, a letto"
+    ],
+    "chute": "lascia che una cosa _basti_"
+   },
+   "hu": {
+    "titre": "egy album, _ugrálás nélkül_",
+    "intro": "fülhallgató be, _elejétől végéig_",
+    "paragraphes": [
+     "nem görgetsz új dalért 30 másodpercenként. _csak hallgasd_",
+     "sétán, _buszon_, ágyban"
+    ],
+    "chute": "legyen elég _egyetlen dolog_"
+   },
+   "ro": {
+    "titre": "un album, _fără skip_",
+    "intro": "căști puse, _de la cap la coadă_",
+    "paragraphes": [
+     "fără scroll după altă piesă la fiecare 30 de secunde. _ascultă_",
+     "la plimbare, _în autobuz_, în pat"
+    ],
+    "chute": "un singur lucru _ajunge_"
+   },
+   "el": {
+    "titre": "ένα άλμπουμ, _χωρίς skip_",
+    "intro": "ακουστικά, _αρχή ως τέλος_",
+    "paragraphes": [
+     "όχι scroll για νέο τραγούδι κάθε 30 δευτερόλεπτα. _απλώς άκου_",
+     "βόλτα, _λεωφορείο_, κρεβάτι"
+    ],
+    "chute": "άσε ένα πράγμα _να φτάνει_"
+   }
+  },
+  {
+   "type": "habitude",
+   "photo": "images/banque/lg-the.jpg",
+   "en": {
+    "titre": "tea _in the afternoon light_",
+    "intro": "the 4pm break _you actually deserve_",
+    "paragraphes": [
+     "5 minutes by the window, a warm cup, _nothing to do_",
+     "no phone, _no guilt_"
+    ],
+    "chute": "small pause, _lighter evening_"
+   },
+   "fr": {
+    "titre": "un thé _au soleil de l'aprèm_",
+    "intro": "la pause de 16h _que tu mérites vraiment_",
+    "paragraphes": [
+     "5 minutes à la fenêtre, une tasse chaude, _rien à faire_",
+     "zéro tel, _zéro culpa_"
+    ],
+    "chute": "petite pause, _soirée plus légère_"
+   },
+   "de": {
+    "titre": "tee _im nachmittagslicht_",
+    "intro": "die 16-uhr-pause, _die du echt verdienst_",
+    "paragraphes": [
+     "5 minuten am fenster, eine warme tasse, _nichts zu tun_",
+     "ohne handy, _ohne reue_"
+    ],
+    "chute": "kurze pause, _leichterer abend_"
+   },
+   "it": {
+    "titre": "tè _nella luce del pomeriggio_",
+    "intro": "la pausa delle 16 _che ti meriti davvero_",
+    "paragraphes": [
+     "5 minuti alla finestra, una tazza calda, _niente da fare_",
+     "no telefono, _no colpe_"
+    ],
+    "chute": "piccola pausa, _sera più leggera_"
+   },
+   "hu": {
+    "titre": "tea _a délutáni fényben_",
+    "intro": "délután 4-kor szünet, _ami jár neked_",
+    "paragraphes": [
+     "5 perc az ablaknál, egy meleg bögre, _semmi dolgod_",
+     "se mobil, _se bűntudat_"
+    ],
+    "chute": "kis szünet, _könnyebb este_"
+   },
+   "ro": {
+    "titre": "ceai _în lumina după-amiezii_",
+    "intro": "pauza de la 16 _pe care chiar o meriți_",
+    "paragraphes": [
+     "5 minute la fereastră, o cană caldă, _nimic de făcut_",
+     "fără tel, _fără vină_"
+    ],
+    "chute": "pauză mică, _seară mai ușoară_"
+   },
+   "el": {
+    "titre": "τσάι _στο απογευματινό φως_",
+    "intro": "το διάλειμμα των 4 _που όντως σου αξίζει_",
+    "paragraphes": [
+     "5 λεπτά στο παράθυρο, μια ζεστή κούπα, _τίποτα να κάνεις_",
+     "όχι οθόνη, _όχι τύψεις_"
+    ],
+    "chute": "μικρή παύση, _πιο ελαφρύ βράδυ_"
+   }
+  }
+ ],
+ "calyra": "V7"
+}

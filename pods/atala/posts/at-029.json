@@ -33,7 +33,7 @@
   "titre": "Housewife",
   "url": "https://www.tiktok.com/music/housewife-7697010651306838068"
  },
- "notes": "Preuve : « quoi manger / avant de courir » de @hannah.run5 (141 k vues, 14/11), leur grille, mise au format do & don'ts de leur tube (objets). Conseils simples, rien de régime ni de poids. Aucun objet neuf ; couverture : coureuse-longue. Logo d'Atala au milieu des « Do » de la slide 3 (le matin) : l'allure, jamais la nutrition (Atala n'en fait pas, cf. placement_atala). Légende du logo selon placement_atala (vignettes très courtes : voix NEUTRE, Atala toujours avec le mot pour « appli », jamais « AI »). Aucune page d'appli. Livré dans les 9 langues du label.",
+ "notes": "Preuve : « quoi manger / avant de courir » de @hannah.run5 (141 k vues, 14/11), leur grille, mise au format do & don'ts de leur tube (objets). Conseils simples, rien de régime ni de poids. Aucun objet neuf ; couverture : coureuse-longue. Logo d'Atala au milieu des « Do » de la slide 3 (le matin) : l'allure, jamais la nutrition (Atala n'en fait pas, cf. placement_atala). Légende du logo selon placement_atala (vignettes très courtes : voix NEUTRE, Atala toujours avec le mot pour « appli », jamais « AI »). Aucune page d'appli. Livré dans les 9 langues du label. — 01/12 : le podz sert Calyra (demande d'Adrien via le chef des podz) : le logo d'Atala et sa légende sont remplacés par le logo de Calyra et « l'appli Calyra » ; rien d'autre ne change.",
  "slides": [
   {
    "type": "couverture",
@@ -190,7 +190,7 @@
    "type": "dodont",
    "do": [
     "images/objets/banane.png",
-    "atala",
+    "calyra",
     "images/objets/gourde.png"
    ],
    "dont": [
@@ -201,7 +201,7 @@
     "titre": "the morning",
     "do": [
      "a banana,\n1h before",
-     "pacing from an\napp like atala",
+     "your macros in\nthe calyra app",
      "small sips"
     ],
     "dont": [
@@ -213,7 +213,7 @@
     "titre": "le matin",
     "do": [
      "une banane,\n1h avant",
-     "appli coach\ncomme atala",
+     "tes macros via\nl’appli calyra",
      "boire\npar gorgées"
     ],
     "dont": [
@@ -225,7 +225,7 @@
     "titre": "am morgen",
     "do": [
      "banane,\n1 std. vorher",
-     "coach-app\nwie atala",
+     "makros in der\ncalyra-app",
      "schluckweise"
     ],
     "dont": [
@@ -237,7 +237,7 @@
     "titre": "la mattina",
     "do": [
      "banana,\n1 ora prima",
-     "app coach\ncome atala",
+     "i tuoi macro\nnell’app calyra",
      "acqua\na sorsi"
     ],
     "dont": [
@@ -249,7 +249,7 @@
     "titre": "en la mañana",
     "do": [
      "plátano,\n1 h antes",
-     "app con coach\ncomo atala",
+     "tus macros en\nla app calyra",
      "agua\na sorbos"
     ],
     "dont": [
@@ -261,7 +261,7 @@
     "titre": "reggel",
     "do": [
      "banán\n1 órával előbb",
-     "edzős app,\nmint az atala",
+     "makrók a\ncalyra\nalkalmazásban",
      "pár korty víz"
     ],
     "dont": [
@@ -273,7 +273,7 @@
     "titre": "dimineața",
     "do": [
      "o banană,\n1 oră înainte",
-     "aplicație de\ncoach ca atala",
+     "macro-urile în\naplicația\ncalyra",
      "apă\nîn înghițituri"
     ],
     "dont": [
@@ -285,7 +285,7 @@
     "titre": "sabah",
     "do": [
      "muz,\n1 saat önce",
-     "atala gibi\nkoç uygulaması",
+     "makrolar\ncalyra\nuygulamasında",
      "yudum yudum su"
     ],
     "dont": [
@@ -297,7 +297,7 @@
     "titre": "το πρωί",
     "do": [
      "μπανάνα,\n1 ώρα πριν",
-     "εφαρμογή coach\nσαν το atala",
+     "τα macros σου\nστην εφαρμογή\ncalyra",
      "νερό\nσε γουλιές"
     ],
     "dont": [

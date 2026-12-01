@@ -1742,7 +1742,7 @@ export const en = {
       aucunPost: "No slideshow found for @{{handle}}.",
       ouvrirMobile: "Open full screen (phone)",
       videosTitre: "Guide videos",
-      videosDesc: "One full video (≈ 1 min) and 7 muted clips (5-10 s), per language. Subtitles as .vtt.",
+      videosDesc: "One full video (≈ 1 min) and 7 muted clips (5-10 s), per language. Subtitles as .vtt. Without a full video: the onboarding Loom is shown.",
       repliAnglais: "No video in a language: English is shown.",
       video: "Video",
       pasDeVideo: "no video",

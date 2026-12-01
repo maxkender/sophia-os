@@ -1743,7 +1743,7 @@ export const fr = {
       aucunPost: "Aucun slideshow trouvé pour @{{handle}}.",
       ouvrirMobile: "Ouvrir en plein écran (téléphone)",
       videosTitre: "Vidéos du guide",
-      videosDesc: "Une vidéo complète (≈ 1 min) et 7 clips muets (5-10 s), par langue. Sous-titres en .vtt.",
+      videosDesc: "Une vidéo complète (≈ 1 min) et 7 clips muets (5-10 s), par langue. Sous-titres en .vtt. Sans vidéo complète : le Loom de l’accueil est montré.",
       repliAnglais: "Sans vidéo dans une langue : l'anglais est montré.",
       video: "Vidéo",
       pasDeVideo: "pas de vidéo",

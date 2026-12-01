@@ -35,10 +35,7 @@
   "titre": "FUNDO DE VIDEO",
   "url": "https://www.tiktok.com/music/fundo-de-video-7517337106206656513"
  },
- "notes": "Full test (boîte vide). Famille « GLOW UP HACKS FOR MEN. » de @built.not.born61 (494.6 k vues, 2026-11-14), même gabarit. Slide Atala (conseil 3) : un homme qui court détouré (banque male_run : 1df6a59e, aucune marque lisible, pas celui de la veille) et le logo d'Atala. placement_atala : voix NEUTRE (hook de 8 mots), argument « s'essouffle : le coach dit quand ralentir » ; photovieillissement : le soleil est la première cause du vieillissement cutané précoce (AAD, OMS). En 10 langues, traduites à la main. Images : Seedream détourées par BiRefNet, en noir et blanc.",
- "banque": {
-  "images/detoures/coureur-montagne.png": "1df6a59e-98f6-41b6-bf7b-f3cbb23fdf7c"
- },
+ "notes": "Full test (boîte vide). Famille « GLOW UP HACKS FOR MEN. » de @built.not.born61 (494.6 k vues, 2026-11-14), même gabarit. En 10 langues, traduites à la main. Images : Seedream détourées par BiRefNet, en noir et blanc. Refait avec Calyra le 01/12 (0899, ordre d'Adrien relayé par le chef des podz) : le conseil « courir » d'Atala devient un conseil nutrition Calyra (V2, objet boite-repas, logo de Calyra), le reste ne change pas ; déposé sous bn-018-c.",
  "slides": [
   {
    "type": "couverture",
@@ -168,49 +165,49 @@
   },
   {
    "type": "conseil",
-   "atala": true,
-   "image": "images/detoures/coureur-montagne.png",
+   "calyra": true,
+   "image": "images/detoures/boite-repas.png",
    "mode": "objet",
-   "taille": 560,
+   "taille": 480,
    "en": {
-    "titre": "3. Run at an easy pace",
-    "texte": "Easy runs build the base, fast days come later. Running coach apps like Atala tell you when to slow down."
+    "titre": "3. Meal prep your lunches",
+    "texte": "Cook chicken, rice and veggies for three days. Snap one box on the Calyra app to see its calories and macros."
    },
    "de": {
-    "titre": "3. Lauf locker",
-    "texte": "Lockere Läufe bauen die Basis, schnelle Tage kommen später. Lauf-Apps mit Coach wie Atala sagen dir, wann du langsamer machen sollst."
+    "titre": "3. Bereite dein Mittagessen vor",
+    "texte": "Koch Hähnchen, Reis und Gemüse für drei Tage. Ein Foto einer Box in der Calyra-App zeigt Kalorien und Makros."
    },
    "es-419": {
-    "titre": "3. Corre a ritmo suave",
-    "texte": "Los trotes suaves construyen la base, los días rápidos vienen después. Las apps de running con entrenador como Atala te dicen cuándo bajar el ritmo."
+    "titre": "3. Prepara tus comidas",
+    "texte": "Cocina pollo, arroz y verduras para tres días. Toma una foto de un táper en la app Calyra y ve sus calorías y macros."
    },
    "it": {
-    "titre": "3. Corri a ritmo facile",
-    "texte": "Le corse facili costruiscono la base, i giorni veloci vengono dopo. Le app con coach per la corsa come Atala ti dicono quando rallentare."
+    "titre": "3. Prepara i pranzi in anticipo",
+    "texte": "Cucina pollo, riso e verdure per tre giorni. Fotografa una vaschetta con l'app Calyra e vedi calorie e macro."
    },
    "pl": {
-    "titre": "3. Biegaj spokojnie",
-    "texte": "Spokojne biegi budują bazę, szybkie dni przychodzą później. Aplikacje z trenerem biegania, takie jak Atala, mówią ci, kiedy zwolnić."
+    "titre": "3. Przygotuj obiady z góry",
+    "texte": "Ugotuj kurczaka, ryż i warzywa na trzy dni. Zdjęcie jednego pudełka w aplikacji Calyra pokaże kalorie i makro."
    },
    "tr": {
-    "titre": "3. Rahat tempoda koş",
-    "texte": "Hafif koşular temeli kurar, hızlı günler sonra gelir. Atala gibi koşu koçu uygulamaları sana ne zaman yavaşlaman gerektiğini söyler."
+    "titre": "3. Öğle yemeklerini hazırla",
+    "texte": "Üç günlük tavuk, pirinç ve sebze pişir. Bir kutunun fotoğrafını Calyra uygulamasında çek, kalorisini ve makrolarını gör."
    },
    "hu": {
-    "titre": "3. Fuss könnyű tempóban",
-    "texte": "A könnyű futások építik az alapot, a gyors napok később jönnek. Az olyan futóedzős appok, mint az Atala, szólnak, mikor lassíts."
+    "titre": "3. Készítsd elő az ebédeid",
+    "texte": "Főzz csirkét, rizst és zöldséget három napra. Egy doboz fotója a Calyra alkalmazásban megmutatja a kalóriát és a makrókat."
    },
    "el": {
-    "titre": "3. Τρέχα σε χαλαρό ρυθμό",
-    "texte": "Τα χαλαρά τρεξίματα χτίζουν τη βάση, οι γρήγορες μέρες έρχονται μετά. Οι εφαρμογές προπονητή τρεξίματος όπως το Atala σου λένε πότε να κόψεις ταχύτητα."
+    "titre": "3. Ετοίμασε τα γεύματά σου",
+    "texte": "Μαγείρεψε κοτόπουλο, ρύζι και λαχανικά για τρεις μέρες. Μια φωτογραφία ενός δοχείου στην εφαρμογή Calyra δείχνει θερμίδες και μακρο."
    },
    "ro": {
-    "titre": "3. Aleargă în ritm ușor",
-    "texte": "Alergările ușoare construiesc baza, zilele rapide vin mai târziu. Aplicațiile cu antrenor de alergare, ca Atala, îți spun când să încetinești."
+    "titre": "3. Pregătește-ți prânzurile",
+    "texte": "Gătește pui, orez și legume pentru trei zile. O poză cu o caserolă în aplicația Calyra îți arată caloriile și macro."
    },
    "sr": {
-    "titre": "3. Trči laganim tempom",
-    "texte": "Laka trčanja grade osnovu, brzi dani dolaze kasnije. Aplikacije sa trenerom za trčanje, kao što je Atala, kažu ti kada da usporiš."
+    "titre": "3. Pripremi ručkove unapred",
+    "texte": "Skuvaj piletinu, pirinač i povrće za tri dana. Fotografija jedne kutije u aplikaciji Calyra pokazuje kalorije i makroe."
    }
   },
   {

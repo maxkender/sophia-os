@@ -205,6 +205,12 @@ Deno.test("verifierOriginal : positions, images, une slide Sophia, inspiration, 
   assertEquals(verifierOriginal(avec(3, { texte_sophia: "the Sophia app" })).length, 1);
   assertEquals(verifierOriginal(avec(4, { texte_sophia: "a micro-learning app" })).length, 1);
   assertEquals(verifierOriginal(avec(2, { reference_url: "https://p16.tiktokcdn.com/x.jpg" })).length, 1);
+  // Slides d'origine envoyées par le podz lui-même (podz 42 et 52, mode texte).
+  const refPod = "https://abc.supabase.co/storage/v1/object/public/medias/pods/remakes_saxum/references/sx-002/3.jpg";
+  assertEquals(verifierOriginal(avec(2, { reference_url: refPod })), []);
+  assertEquals(verifierOriginal(avec(2, { reference_url: refPod.replace("/references/", "/personas/") })).length, 1);
+  assertEquals(verifierOriginal(avec(2, { reference_url: refPod.replace("3.jpg", "../x.jpg") })).length, 1);
+  assertEquals(verifierOriginal(avec(2, { reference_url: refPod.replace(".jpg", ".png") })).length, 1);
 });
 
 Deno.test("verifierOriginal : un label sans Sophia (pod 12) n'a aucune slide d'appli, le reste ne change pas", () => {
@@ -349,6 +355,11 @@ Deno.test("CHEMIN_POD : personas, réactions et sources seulement", () => {
   assertEquals(CHEMIN_POD.test(`sources/hook-01/${id}.jpg`), true);
   assertEquals(CHEMIN_POD.test(`sources/hook-01/autre.mp4`), false);
   assertEquals(CHEMIN_POD.test(`sources/../x/reaction.mp4`), false);
+  assertEquals(CHEMIN_POD.test(`references/sx-002/3.jpg`), true);
+  assertEquals(CHEMIN_POD.test(`references/sx-002/12.jpg`), true);
+  assertEquals(CHEMIN_POD.test(`references/sx-002/3.png`), false);
+  assertEquals(CHEMIN_POD.test(`references/../x/3.jpg`), false);
+  assertEquals(CHEMIN_POD.test(`references/sx-002/autre.jpg`), false);
 });
 
 // ---------------------------------------------------------------------------

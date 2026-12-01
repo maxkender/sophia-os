@@ -12,7 +12,8 @@
 // enregistrements, musique, et une PLANCHE de toutes leurs slides
 // (sortie/veille/<date>/…) à LIRE avec Read : c'est là qu'est l'accroche.
 // Podz 42 : @louaannee_healthy a 65 posts (01/12) ; ses tubes (358,3 k le 4/03, 274,8 k le 13/03,
-// 70,6 k le 18/11) sont dans les 60 posts sur 400 jours par défaut. Chaque slide est gardée en taille
+// 70,6 k le 18/11) sont dans les 60 posts sur 400 jours par défaut. @thatgirlvaultco (ajoutée le 01/12) :
+// ses tubes (3,9 M le 14/08, 1,4 M, 884 k) aussi. Chaque slide est gardée en taille
 // réelle dans donnees/cache/tt_<id du post>_<n>.jpg : c'est là qu'on la mesure.
 // Liste enfin les posts qui valent PREUVE (≥ 30 k vues, publiés il y a
 // 30 jours au plus), prêts à coller dans playbook.json.

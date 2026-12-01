@@ -29,7 +29,7 @@
   "titre": "original sound",
   "url": "https://www.tiktok.com/music/original-sound-7695559841083427592"
  },
- "notes": "Full test (pas de post source) : « 10/10 hobbies that feel like a game if you have adhd », une accroche jamais faite chez nous, au format « 10/10 … if you have adhd » de @traceygreen589 (sa famille à 705 k, 532 k, 169 k). Couverture : une IRM neuve, propre à ce post (irm-023). Slide Atala sur une photo de course de la banque (7b1467d6), slide Artura sur un tableau ou un musée de la banque (236f4d0f), cta A pour les deux. Les autres loisirs en Seedream. · 01/12 : la slide Atala devient une slide Calyra (#3, « guessing your plate », photo de repas de la banque 104d42f7, cta Calyra A).",
+ "notes": "Full test (pas de post source) : « 10/10 hobbies that feel like a game if you have adhd », une accroche jamais faite chez nous, au format « 10/10 … if you have adhd » de @traceygreen589 (sa famille à 705 k, 532 k, 169 k). Couverture : une IRM neuve, propre à ce post (irm-023). Slide Atala sur une photo de course de la banque (7b1467d6), slide Artura sur un tableau ou un musée de la banque (236f4d0f), cta A pour les deux. Les autres loisirs en Seedream. · 01/12 : la slide Atala devient une slide Calyra (« guessing your plate », angle « manger plus sain, comprendre son assiette » d'Adrien, photo de repas de la banque, sans logo ni « pro tip »).",
  "banque": {
   "images/banque/a-quatre.jpg": "236f4d0f-1cde-423b-b985-ed39db95d915",
   "images/banque/repas-023.jpg": "104d42f7-9db0-4992-87b1-025c8ef5d87a"
@@ -176,127 +176,10 @@
     "nom": "guessing your plate",
     "accroche": "a game you play _three times a day_",
     "colonne": [
-     "guess the protein before you check: instant feedback is exactly what a bored brain loves",
-     "_pro tip_: i snap my plate with the calyra app and it estimates the calories and macros"
+     "guess the protein before you check: instant feedback is just what a bored brain loves",
+     "i write my guess, then check with the calyra app, and i'm getting closer"
     ],
     "chute": "write your guess, then compare after"
-   },
-   "de": {
-    "nom": "den teller schätzen",
-    "accroche": "ein spiel _dreimal am tag_",
-    "colonne": [
-     "schätz das protein, bevor du nachschaust: sofortiges feedback ist genau das, was ein gelangweiltes gehirn liebt",
-     "_pro tipp_: ich fotografiere meinen teller mit der calyra-app, sie schätzt kalorien und makros"
-    ],
-    "chute": "schreib deine schätzung auf und vergleich danach"
-   },
-   "bg": {
-    "nom": "познай чинията си",
-    "accroche": "игра _три пъти на ден_",
-    "colonne": [
-     "познай протеина, преди да провериш: мигновената обратна връзка е точно каквото обича отегченият мозък",
-     "_съвет_: снимам чинията си с приложението calyra и то оценява калориите и макросите"
-    ],
-    "chute": "запиши предположението си и после сравни"
-   },
-   "ro": {
-    "nom": "să-ți ghicești farfuria",
-    "accroche": "un joc de _trei ori pe zi_",
-    "colonne": [
-     "ghicește proteina înainte să verifici: feedbackul imediat e chiar ce iubește un creier plictisit",
-     "_sfat_: îmi fotografiez farfuria cu aplicația calyra și ea estimează caloriile și macro-urile"
-    ],
-    "chute": "scrie ce ai ghicit, apoi compară"
-   },
-   "hu": {
-    "nom": "tippeld meg a tányérod",
-    "accroche": "egy játék _naponta háromszor_",
-    "colonne": [
-     "tippeld meg a fehérjét, mielőtt megnézed: az azonnali visszajelzést imádja az unatkozó agy",
-     "_pro tip_: lefotózom a tányérom a calyra alkalmazással, és megbecsüli a kalóriákat és a makrókat"
-    ],
-    "chute": "írd le a tipped, aztán hasonlítsd össze"
-   },
-   "sr": {
-    "nom": "pogađanje tanjira",
-    "accroche": "igra koju igraš _tri puta dnevno_",
-    "colonne": [
-     "pogodi protein pre nego što proveriš: trenutnu povratnu informaciju mozak koji se dosađuje obožava",
-     "_pro tip_: slikam tanjir aplikacijom calyra i ona proceni kalorije i makroe"
-    ],
-    "chute": "zapiši procenu, pa uporedi posle"
-   },
-   "pt-BR": {
-    "nom": "adivinhar o prato",
-    "accroche": "um jogo que você joga _três vezes por dia_",
-    "colonne": [
-     "chute a proteína antes de conferir: retorno imediato é tudo que um cérebro entediado ama",
-     "_dica_: eu fotografo meu prato com o app calyra e ele estima as calorias e os macros"
-    ],
-    "chute": "anote o chute e compare depois"
-   },
-   "fr": {
-    "nom": "deviner son assiette",
-    "accroche": "un jeu _trois fois par jour_",
-    "colonne": [
-     "devine les protéines avant de vérifier : un retour immédiat, pile ce qu'aime un cerveau qui s'ennuie",
-     "_petite astuce_: je photographie mon assiette avec l'appli calyra, elle estime calories et macros"
-    ],
-    "chute": "note ta réponse, puis compare après"
-   },
-   "it": {
-    "nom": "indovinare il piatto",
-    "accroche": "un gioco _tre volte al giorno_",
-    "colonne": [
-     "indovina le proteine prima di controllare: un riscontro immediato, proprio ciò che ama un cervello annoiato",
-     "_piccolo consiglio_: fotografo il piatto con l'app calyra e lei stima calorie e macro"
-    ],
-    "chute": "scrivi la tua ipotesi, poi confronta"
-   },
-   "es-419": {
-    "nom": "adivinar tu plato",
-    "accroche": "un juego _tres veces al día_",
-    "colonne": [
-     "adivina la proteína antes de revisar: respuesta inmediata, justo lo que ama un cerebro aburrido",
-     "_tip extra_: le tomo foto a mi plato con la app calyra y estima las calorías y los macros"
-    ],
-    "chute": "anota tu apuesta y compara después"
-   },
-   "el": {
-    "nom": "μάντεψε το πιάτο",
-    "accroche": "ένα παιχνίδι _τρεις φορές τη μέρα_",
-    "colonne": [
-     "μάντεψε την πρωτεΐνη πριν ελέγξεις: άμεση απάντηση, αυτό που λατρεύει ένας βαριεστημένος εγκέφαλος",
-     "_μικρό tip_: φωτογραφίζω το πιάτο μου με την εφαρμογή calyra και εκτιμά θερμίδες και μακρο"
-    ],
-    "chute": "γράψε τη μαντεψιά, μετά σύγκρινε"
-   },
-   "tr": {
-    "nom": "tabağını tahmin etmek",
-    "accroche": "_günde_ _üç_ _kez_ oynadığın oyun",
-    "colonne": [
-     "kontrol etmeden önce proteini tahmin et: anında geri bildirim sıkılan beynin tam sevdiği şey",
-     "_ipucu_: tabağımı calyra uygulamasıyla çekiyorum, kalori ve makroları tahmin ediyor"
-    ],
-    "chute": "tahminini yaz, sonra karşılaştır"
-   },
-   "lv": {
-    "nom": "minēt savu šķīvi",
-    "accroche": "spēle _trīs_ _reizes_ _dienā_",
-    "colonne": [
-     "uzmini olbaltumvielas pirms pārbaudes: tūlītēja atbilde ir tieši tas, ko garlaikots prāts mīl",
-     "_padoms_: es nofotografēju šķīvi lietotnē calyra, un tā novērtē kalorijas un makro"
-    ],
-    "chute": "pieraksti minējumu, tad salīdzini"
-   },
-   "cs": {
-    "nom": "hádání talíře",
-    "accroche": "hra _třikrát_ _denně_",
-    "colonne": [
-     "odhadni bílkoviny, než to zkontroluješ: okamžitá odezva je přesně to, co znuděný mozek miluje",
-     "_tip_: fotím si talíř v aplikaci calyra a ona odhadne kalorie a makra"
-    ],
-    "chute": "napiš si tip, pak porovnej"
    }
   },
   {

@@ -29,7 +29,7 @@
   "titre": "original sound",
   "url": "https://www.tiktok.com/music/original-sound-7695559841083427592"
  },
- "notes": "Full test (pas de post source) : « 10/10 hobbies for adhd brains that love learning », une accroche jamais faite chez nous, au format « 10/10 … if you have adhd » de @traceygreen589 (sa famille à 705 k, 532 k, 169 k). Couverture : une IRM neuve, propre à ce post (irm-028). Slide Atala sur une photo de course de la banque (4c79cc50), slide Artura sur un tableau ou un musée de la banque (5f54b7a9), cta B pour les deux. Les autres loisirs en Seedream. · 01/12 : la slide Atala devient une slide Calyra (#5, « learning nutrition », photo de repas de la banque 0aada4d9, cta Calyra B).",
+ "notes": "Full test (pas de post source) : « 10/10 hobbies for adhd brains that love learning », une accroche jamais faite chez nous, au format « 10/10 … if you have adhd » de @traceygreen589 (sa famille à 705 k, 532 k, 169 k). Couverture : une IRM neuve, propre à ce post (irm-028). Slide Atala sur une photo de course de la banque (4c79cc50), slide Artura sur un tableau ou un musée de la banque (5f54b7a9), cta B pour les deux. Les autres loisirs en Seedream. · 01/12 : la slide Atala devient une slide Calyra (« learning nutrition », angle « manger plus sain, comprendre son assiette » d'Adrien, photo de repas de la banque, sans logo ni « pro tip »).",
  "banque": {
   "images/banque/a-chevalet.jpg": "5f54b7a9-13ac-4449-8dce-41e9c8ad602d",
   "images/banque/repas-028.jpg": "0aada4d9-9632-4e03-be20-6419b14f5509"
@@ -361,126 +361,9 @@
     "accroche": "what's _actually_ in your food",
     "colonne": [
      "every meal becomes a fact you didn't know, and a learning brain loves a daily fact",
-     "_pro tip_: the calyra app estimates the calories and protein from one photo of my plate"
+     "i learn the most from the calyra app: one photo shows the calories and macros"
     ],
     "chute": "start with protein, it's the easiest to notice"
-   },
-   "de": {
-    "nom": "ernährung lernen",
-    "accroche": "was _wirklich_ in deinem essen steckt",
-    "colonne": [
-     "jede mahlzeit wird zu einem fakt, den du nicht kanntest, und ein lernendes gehirn liebt tägliche fakten",
-     "_pro tipp_: die calyra-app schätzt kalorien und protein aus einem foto meines tellers"
-    ],
-    "chute": "fang mit protein an, das merkt man am leichtesten"
-   },
-   "bg": {
-    "nom": "да учиш за храненето",
-    "accroche": "какво _всъщност_ има в храната ти",
-    "colonne": [
-     "всяко хранене става факт, който не си знаел, а мозъкът, който учи, обича ежедневни факти",
-     "_съвет_: приложението calyra оценява калориите и протеина от една снимка на чинията ми"
-    ],
-    "chute": "започни с протеина, него най-лесно забелязваш"
-   },
-   "ro": {
-    "nom": "să înveți despre nutriție",
-    "accroche": "ce e _de fapt_ în mâncarea ta",
-    "colonne": [
-     "fiecare masă devine un fapt pe care nu-l știai, iar un creier care învață iubește un fapt pe zi",
-     "_sfat_: aplicația calyra estimează caloriile și proteinele dintr-o poză a farfuriei mele"
-    ],
-    "chute": "începe cu proteina, e cel mai ușor de observat"
-   },
-   "hu": {
-    "nom": "táplálkozást tanulni",
-    "accroche": "mi van _valójában_ az ételedben",
-    "colonne": [
-     "minden étkezés egy új tény, és a tanulni vágyó agy imádja a napi tényt",
-     "_pro tip_: a calyra alkalmazás egy fotóból megbecsüli a tányérom kalóriáit és fehérjéjét"
-    ],
-    "chute": "kezdd a fehérjével, azt a legkönnyebb észrevenni"
-   },
-   "sr": {
-    "nom": "učiti o ishrani",
-    "accroche": "šta je _zapravo_ u tvojoj hrani",
-    "colonne": [
-     "svaki obrok postane činjenica koju nisi znao, a mozak koji voli da uči obožava dnevnu činjenicu",
-     "_pro tip_: aplikacija calyra proceni kalorije i proteine iz jedne slike mog tanjira"
-    ],
-    "chute": "počni od proteina, njih je najlakše primetiti"
-   },
-   "pt-BR": {
-    "nom": "aprender nutrição",
-    "accroche": "o que tem _de verdade_ na sua comida",
-    "colonne": [
-     "cada refeição vira um fato que você não sabia, e um cérebro que ama aprender adora um fato por dia",
-     "_dica_: o app calyra estima as calorias e a proteína a partir de uma foto do meu prato"
-    ],
-    "chute": "comece pela proteína, é a mais fácil de notar"
-   },
-   "fr": {
-    "nom": "apprendre la nutrition",
-    "accroche": "ce qu'il y a _vraiment_ dans ton assiette",
-    "colonne": [
-     "chaque repas devient un fait que tu ignorais, et un cerveau qui aime apprendre adore ça",
-     "_petite astuce_: l'appli calyra estime calories et protéines avec une photo de mon assiette"
-    ],
-    "chute": "commence par les protéines, c'est le plus simple"
-   },
-   "it": {
-    "nom": "imparare la nutrizione",
-    "accroche": "cosa c'è _davvero_ nel tuo cibo",
-    "colonne": [
-     "ogni pasto diventa un fatto che non sapevi, e un cervello che ama imparare lo adora",
-     "_piccolo consiglio_: l'app calyra stima calorie e proteine da una foto del mio piatto"
-    ],
-    "chute": "inizia dalle proteine, sono le più facili da notare"
-   },
-   "es-419": {
-    "nom": "aprender nutrición",
-    "accroche": "lo que _de verdad_ hay en tu comida",
-    "colonne": [
-     "cada comida se vuelve un dato que no sabías, y a un cerebro que ama aprender le encanta",
-     "_tip extra_: la app calyra estima las calorías y la proteína con una foto de mi plato"
-    ],
-    "chute": "empieza por la proteína, es la más fácil de notar"
-   },
-   "el": {
-    "nom": "μαθαίνω διατροφή",
-    "accroche": "τι έχει _στ' αλήθεια_ το φαγητό σου",
-    "colonne": [
-     "κάθε γεύμα γίνεται κάτι που δεν ήξερες, και ένας εγκέφαλος που αγαπά να μαθαίνει το λατρεύει",
-     "_μικρό tip_: η εφαρμογή calyra εκτιμά θερμίδες και πρωτεΐνη από μία φωτό του πιάτου μου"
-    ],
-    "chute": "ξεκίνα από την πρωτεΐνη, είναι το πιο εύκολο"
-   },
-   "tr": {
-    "nom": "beslenmeyi öğrenmek",
-    "accroche": "yemeğinde _gerçekte_ ne var",
-    "colonne": [
-     "her öğün bilmediğin bir bilgiye dönüşür ve öğrenmeyi seven beyin günlük bilgiye bayılır",
-     "_ipucu_: calyra uygulaması tabağımın tek fotoğrafından kalori ve proteini tahmin ediyor"
-    ],
-    "chute": "proteinle başla, fark etmesi en kolayı o"
-   },
-   "lv": {
-    "nom": "uztura apgūšana",
-    "accroche": "kas _patiesībā_ ir tavā ēdienā",
-    "colonne": [
-     "katra maltīte kļūst par faktu, ko nezināji, un zinātkārs prāts mīl ikdienas faktu",
-     "_padoms_: lietotne calyra novērtē kalorijas un olbaltumvielas no viena šķīvja foto"
-    ],
-    "chute": "sāc ar olbaltumvielām, tās pamanīt ir visvieglāk"
-   },
-   "cs": {
-    "nom": "učit se o výživě",
-    "accroche": "co je ve tvém jídle _doopravdy_",
-    "colonne": [
-     "z každého jídla je nový fakt a zvídavý mozek miluje denní fakt",
-     "_tip_: aplikace calyra odhadne kalorie a bílkoviny z jedné fotky mého talíře"
-    ],
-    "chute": "začni bílkovinami, ty se poznají nejsnáz"
    }
   },
   {

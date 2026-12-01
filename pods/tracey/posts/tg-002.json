@@ -34,7 +34,7 @@
   "titre": "original sound",
   "url": "https://www.tiktok.com/music/original-sound-7695559841083427592"
  },
- "notes": "Preuve : « 10/10 hobbies that actually work if you have adhd » de @traceygreen589 (704,7 k vues, 11/11), même gabarit que tg-001, loisirs différents (chantier de l'AGENT.md : sa famille 705 k sur d'autres loisirs). Slide 3 « going to a museum alone » : le logo d'Artura sur une salle de musée de la banque (smart_girl, b4cfdb1a), cta B « artura gives me one painting a day and the story behind it, in a few minutes ». Slide 5 « trail running » : le logo d'Atala sur une coureuse de la banque vue de loin (clean_girl_run, 2000d9a6), cta B « atala builds my runs around my goal and adjusts them every week ». Couverture : l'IRM de tg-001. Escalade, poterie et batterie en Seedream (images/photos, 5 images dont 2 refaites : 0,15 $). · 01/12 : la slide Atala devient une slide Calyra (#5, « cooking fish at home », photo de repas de la banque 47d174b7, cta Calyra B).",
+ "notes": "Preuve : « 10/10 hobbies that actually work if you have adhd » de @traceygreen589 (704,7 k vues, 11/11), même gabarit que tg-001, loisirs différents (chantier de l'AGENT.md : sa famille 705 k sur d'autres loisirs). Slide 3 « going to a museum alone » : le logo d'Artura sur une salle de musée de la banque (smart_girl, b4cfdb1a), cta B « artura gives me one painting a day and the story behind it, in a few minutes ». Slide 5 « trail running » : le logo d'Atala sur une coureuse de la banque vue de loin (clean_girl_run, 2000d9a6), cta B « atala builds my runs around my goal and adjusts them every week ». Couverture : l'IRM de tg-001. Escalade, poterie et batterie en Seedream (images/photos, 5 images dont 2 refaites : 0,15 $). · 01/12 : la slide Atala devient une slide Calyra (« eating more fish », angle « manger plus sain, comprendre son assiette » d'Adrien, photo de repas de la banque, sans logo ni « pro tip »).",
  "banque": {
   "images/banque/musee.jpg": "b4cfdb1a-9bd1-4715-801b-91c19cf5e603",
   "images/banque/repas-002.jpg": "47d174b7-2bf3-4f94-af43-627c28e68e1b"
@@ -359,130 +359,13 @@
     "y": 0.5
    },
    "en": {
-    "nom": "cooking fish at home",
-    "accroche": "four minutes a side, _no scrolling_",
+    "nom": "eating more fish",
+    "accroche": "the easiest _healthy dinner_",
     "colonne": [
-     "a hot pan asks for your full attention, so your brain can't drift off to ten other tabs",
-     "_pro tip_: the calyra app estimates the calories and protein from one photo of my plate"
+     "fish is quick, full of protein and good fats, and a fast recipe is one a busy brain actually finishes",
+     "i snapped my fish dinners with the calyra app and saw how much protein one fillet gives"
     ],
-    "chute": "salmon, rice and one vegetable is enough to start"
-   },
-   "de": {
-    "nom": "fisch zu hause braten",
-    "accroche": "vier minuten pro seite, _kein scrollen_",
-    "colonne": [
-     "eine heiße pfanne will deine volle aufmerksamkeit, dein kopf kann nicht zu zehn anderen tabs abdriften",
-     "_pro tipp_: die calyra-app schätzt kalorien und protein aus einem foto meines tellers"
-    ],
-    "chute": "lachs, reis und ein gemüse reichen für den anfang"
-   },
-   "bg": {
-    "nom": "риба вкъщи",
-    "accroche": "четири минути на страна, _без скролване_",
-    "colonne": [
-     "горещият тиган иска цялото ти внимание и мозъкът ти не може да избяга в десет други таба",
-     "_съвет_: приложението calyra оценява калориите и протеина от една снимка на чинията ми"
-    ],
-    "chute": "сьомга, ориз и един зеленчук стигат за начало"
-   },
-   "ro": {
-    "nom": "pește gătit acasă",
-    "accroche": "patru minute pe parte, _fără scroll_",
-    "colonne": [
-     "o tigaie încinsă îți cere toată atenția, așa că mintea nu fuge la alte zece taburi",
-     "_sfat_: aplicația calyra estimează caloriile și proteinele dintr-o poză a farfuriei mele"
-    ],
-    "chute": "somon, orez și o legumă sunt de ajuns ca să începi"
-   },
-   "hu": {
-    "nom": "halsütés otthon",
-    "accroche": "oldalanként négy perc, _semmi görgetés_",
-    "colonne": [
-     "a forró serpenyő teljes figyelmet kér, így az agyad nem kalandozik el tíz másik fülre",
-     "_pro tip_: a calyra alkalmazás egy fotóból megbecsüli a tányérom kalóriáit és fehérjéjét"
-    ],
-    "chute": "lazac, rizs és egy zöldség elég a kezdéshez"
-   },
-   "sr": {
-    "nom": "riba kod kuće",
-    "accroche": "četiri minuta po strani, _bez skrolovanja_",
-    "colonne": [
-     "vrel tiganj traži svu tvoju pažnju, pa mozak ne odluta na deset drugih tabova",
-     "_pro tip_: aplikacija calyra proceni kalorije i proteine iz jedne slike mog tanjira"
-    ],
-    "chute": "losos, pirinač i jedno povrće su dovoljni za početak"
-   },
-   "pt-BR": {
-    "nom": "peixe em casa",
-    "accroche": "quatro minutos de cada lado, _sem rolar_",
-    "colonne": [
-     "uma frigideira quente pede toda a sua atenção, então o cérebro não foge para dez abas",
-     "_dica_: o app calyra estima as calorias e a proteína a partir de uma foto do meu prato"
-    ],
-    "chute": "salmão, arroz e um legume bastam para começar"
-   },
-   "fr": {
-    "nom": "cuisiner du poisson",
-    "accroche": "quatre minutes par face, _sans scroller_",
-    "colonne": [
-     "une poêle chaude demande toute ton attention, ton cerveau ne file pas vers dix autres onglets",
-     "_petite astuce_: l'appli calyra estime calories et protéines avec une photo de mon assiette"
-    ],
-    "chute": "saumon, riz et un légume, ça suffit pour commencer"
-   },
-   "it": {
-    "nom": "cucinare il pesce a casa",
-    "accroche": "quattro minuti per lato, _niente scroll_",
-    "colonne": [
-     "una padella calda chiede tutta la tua attenzione, il cervello non scappa su dieci altre schede",
-     "_piccolo consiglio_: l'app calyra stima calorie e proteine da una foto del mio piatto"
-    ],
-    "chute": "salmone, riso e una verdura bastano per iniziare"
-   },
-   "es-419": {
-    "nom": "cocinar pescado en casa",
-    "accroche": "cuatro minutos por lado, _sin scrollear_",
-    "colonne": [
-     "una sartén caliente pide toda tu atención, así tu cerebro no se va a otras diez pestañas",
-     "_tip extra_: la app calyra estima las calorías y la proteína con una foto de mi plato"
-    ],
-    "chute": "salmón, arroz y una verdura bastan para empezar"
-   },
-   "el": {
-    "nom": "ψάρι στο σπίτι",
-    "accroche": "τέσσερα λεπτά ανά πλευρά, _χωρίς scroll_",
-    "colonne": [
-     "ένα καυτό τηγάνι θέλει όλη σου την προσοχή, ο εγκέφαλος δεν φεύγει σε άλλες δέκα καρτέλες",
-     "_μικρό tip_: η εφαρμογή calyra εκτιμά θερμίδες και πρωτεΐνη από μία φωτό του πιάτου μου"
-    ],
-    "chute": "σολομός, ρύζι και ένα λαχανικό αρκούν"
-   },
-   "tr": {
-    "nom": "evde balık pişirmek",
-    "accroche": "her tarafı dört dakika, _kaydırmak_ _yok_",
-    "colonne": [
-     "sıcak tava tüm dikkatini ister, beynin on başka sekmeye kaçamaz",
-     "_ipucu_: calyra uygulaması tabağımın tek fotoğrafından kalori ve proteini tahmin ediyor"
-    ],
-    "chute": "somon, pilav ve bir sebze başlamak için yeter"
-   },
-   "lv": {
-    "nom": "zivs gatavošana mājās",
-    "accroche": "četras minūtes katrai pusei, _bez_ _skrollēšanas_",
-    "colonne": [
-     "karsta panna prasa visu uzmanību, tāpēc prāts neaizklīst uz desmit citām cilnēm",
-     "_padoms_: lietotne calyra novērtē kalorijas un olbaltumvielas no viena šķīvja foto"
-    ],
-    "chute": "lasis, rīsi un viens dārzenis, lai sāktu"
-   },
-   "cs": {
-    "nom": "ryba doma",
-    "accroche": "čtyři minuty z každé strany, _žádné_ _scrollování_",
-    "colonne": [
-     "rozpálená pánev chce celou tvou pozornost, mozek neuteče do deseti dalších záložek",
-     "_tip_: aplikace calyra odhadne kalorie a bílkoviny z jedné fotky mého talíře"
-    ],
-    "chute": "losos, rýže a jedna zelenina na začátek stačí"
+    "chute": "salmon, rice and one vegetable is enough"
    }
   },
   {

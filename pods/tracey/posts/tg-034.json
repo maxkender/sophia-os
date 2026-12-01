@@ -37,7 +37,7 @@
   "titre": "original sound",
   "url": "https://www.tiktok.com/music/original-sound-7695559841083427592"
  },
- "notes": "Full test (pas de post source) : « 10/10 hobbies that make adhd life easier », une accroche jamais faite chez nous, au format « 10/10 … if you have adhd » de @traceygreen589 (sa famille à 705 k, 532 k, 169 k). Couverture : une IRM neuve, propre à ce post (irm-034). Slide Atala sur une photo de course de la banque (7a7931d2), slide Artura sur un tableau ou un musée de la banque (3fbb1c94), cta B pour les deux. Les autres loisirs en Seedream. · 01/12 : la slide Atala devient une slide Calyra (#3, « meal prep », photo de repas de la banque 0ee58d17, cta Calyra B).",
+ "notes": "Full test (pas de post source) : « 10/10 hobbies that make adhd life easier », une accroche jamais faite chez nous, au format « 10/10 … if you have adhd » de @traceygreen589 (sa famille à 705 k, 532 k, 169 k). Couverture : une IRM neuve, propre à ce post (irm-034). Slide Atala sur une photo de course de la banque (7a7931d2), slide Artura sur un tableau ou un musée de la banque (3fbb1c94), cta B pour les deux. Les autres loisirs en Seedream. · 01/12 : la slide Atala devient une slide Calyra (« healthy meal prep », angle « manger plus sain, comprendre son assiette » d'Adrien, photo de repas de la banque, sans logo ni « pro tip »).",
  "banque": {
   "images/banque/a-galerie-silhouette.jpg": "3fbb1c94-726e-4318-9bea-1881cfea26e3",
   "images/banque/repas-034.jpg": "0ee58d17-4091-4e48-8243-d09d9c58a53a"
@@ -229,130 +229,13 @@
     "y": 0.5
    },
    "en": {
-    "nom": "meal prep",
+    "nom": "healthy meal prep",
     "accroche": "future you _says thank you_",
     "colonne": [
-     "food that's already cooked is one less thing between you and a decent day",
-     "_pro tip_: the calyra app estimates the calories and protein from one photo of my plate"
+     "food that's already cooked and balanced is one less thing between you and a decent day",
+     "i snap each box with the calyra app on sunday, then i don't think about it"
     ],
     "chute": "cook on sunday, portion into four boxes"
-   },
-   "de": {
-    "nom": "meal prep",
-    "accroche": "dein zukünftiges ich _sagt danke_",
-    "colonne": [
-     "essen, das schon gekocht ist, ist eine sache weniger zwischen dir und einem guten tag",
-     "_pro tipp_: die calyra-app schätzt kalorien und protein aus einem foto meines tellers"
-    ],
-    "chute": "sonntags kochen, auf vier boxen verteilen"
-   },
-   "bg": {
-    "nom": "meal prep",
-    "accroche": "бъдещото ти аз _ти благодари_",
-    "colonne": [
-     "храната, която вече е сготвена, е едно нещо по-малко между теб и един нормален ден",
-     "_съвет_: приложението calyra оценява калориите и протеина от една снимка на чинията ми"
-    ],
-    "chute": "сготви в неделя и раздели в четири кутии"
-   },
-   "ro": {
-    "nom": "meal prep",
-    "accroche": "tu cel din viitor _îți mulțumește_",
-    "colonne": [
-     "mâncarea deja gătită e un lucru mai puțin între tine și o zi decentă",
-     "_sfat_: aplicația calyra estimează caloriile și proteinele dintr-o poză a farfuriei mele"
-    ],
-    "chute": "gătește duminica, împarte în patru cutii"
-   },
-   "hu": {
-    "nom": "meal prep",
-    "accroche": "a jövőbeli éned _megköszöni_",
-    "colonne": [
-     "a már megfőzött étel eggyel kevesebb akadály egy rendes nap előtt",
-     "_pro tip_: a calyra alkalmazás egy fotóból megbecsüli a tányérom kalóriáit és fehérjéjét"
-    ],
-    "chute": "vasárnap főzz, oszd el négy dobozba"
-   },
-   "sr": {
-    "nom": "meal prep",
-    "accroche": "budući ti _kaže hvala_",
-    "colonne": [
-     "hrana koja je već skuvana je jedna prepreka manje do pristojnog dana",
-     "_pro tip_: aplikacija calyra proceni kalorije i proteine iz jedne slike mog tanjira"
-    ],
-    "chute": "kuvaj u nedelju, podeli u četiri kutije"
-   },
-   "pt-BR": {
-    "nom": "meal prep",
-    "accroche": "o você do futuro _agradece_",
-    "colonne": [
-     "comida já pronta é uma coisa a menos entre você e um dia decente",
-     "_dica_: o app calyra estima as calorias e a proteína a partir de uma foto do meu prato"
-    ],
-    "chute": "cozinhe no domingo, divida em quatro potes"
-   },
-   "fr": {
-    "nom": "le meal prep",
-    "accroche": "le toi du futur _dit merci_",
-    "colonne": [
-     "un repas déjà cuisiné, c'est un obstacle de moins entre toi et une journée correcte",
-     "_petite astuce_: l'appli calyra estime calories et protéines avec une photo de mon assiette"
-    ],
-    "chute": "cuisine le dimanche, répartis en quatre boîtes"
-   },
-   "it": {
-    "nom": "il meal prep",
-    "accroche": "la te del futuro _ringrazia_",
-    "colonne": [
-     "cibo già cucinato è un ostacolo in meno tra te e una giornata decente",
-     "_piccolo consiglio_: l'app calyra stima calorie e proteine da una foto del mio piatto"
-    ],
-    "chute": "cucina la domenica, dividi in quattro contenitori"
-   },
-   "es-419": {
-    "nom": "meal prep",
-    "accroche": "tu yo del futuro _te lo agradece_",
-    "colonne": [
-     "comida ya hecha es un obstáculo menos entre tú y un día decente",
-     "_tip extra_: la app calyra estima las calorías y la proteína con una foto de mi plato"
-    ],
-    "chute": "cocina el domingo y divide en cuatro tuppers"
-   },
-   "el": {
-    "nom": "meal prep",
-    "accroche": "ο μελλοντικός εαυτός σου _λέει ευχαριστώ_",
-    "colonne": [
-     "φαγητό ήδη μαγειρεμένο είναι ένα εμπόδιο λιγότερο ανάμεσα σε σένα και μια καλή μέρα",
-     "_μικρό tip_: η εφαρμογή calyra εκτιμά θερμίδες και πρωτεΐνη από μία φωτό του πιάτου μου"
-    ],
-    "chute": "μαγείρεψε την κυριακή, μοίρασε σε τέσσερα δοχεία"
-   },
-   "tr": {
-    "nom": "meal prep",
-    "accroche": "gelecekteki sen _teşekkür_ _eder_",
-    "colonne": [
-     "zaten pişmiş yemek, seninle düzgün bir gün arasındaki bir engel daha az",
-     "_ipucu_: calyra uygulaması tabağımın tek fotoğrafından kalori ve proteini tahmin ediyor"
-    ],
-    "chute": "pazar pişir, dört kaba böl"
-   },
-   "lv": {
-    "nom": "maltīšu sagatavošana",
-    "accroche": "nākotnes tu _saka_ _paldies_",
-    "colonne": [
-     "jau pagatavots ēdiens ir par vienu šķērsli mazāk starp tevi un labu dienu",
-     "_padoms_: lietotne calyra novērtē kalorijas un olbaltumvielas no viena šķīvja foto"
-    ],
-    "chute": "gatavo svētdien, sadali četrās kastītēs"
-   },
-   "cs": {
-    "nom": "meal prep",
-    "accroche": "budoucí ty _řekne_ _díky_",
-    "colonne": [
-     "už uvařené jídlo je o jednu překážku méně mezi tebou a slušným dnem",
-     "_tip_: aplikace calyra odhadne kalorie a bílkoviny z jedné fotky mého talíře"
-    ],
-    "chute": "uvař v neděli, rozděl do čtyř krabiček"
    }
   },
   {

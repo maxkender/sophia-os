@@ -37,7 +37,7 @@
   "titre": "original sound",
   "url": "https://www.tiktok.com/music/original-sound-7695559841083427592"
  },
- "notes": "Full test (pas de post source) : « 5 ways to rest your brain that aren't your phone », une accroche jamais faite chez nous, au ton de @traceygreen589 (ses listes de 5). Couverture : une IRM neuve (irm-040). Slide Atala sur une photo de course de la banque (973ddf93), slide Artura sur un tableau ou un musée de la banque (b06d0765), cta A pour les deux. Les autres en Seedream. · 01/12 : la slide Atala devient une slide Calyra (#3, « eating without a screen », photo de repas de la banque 1816d600, cta Calyra B).",
+ "notes": "Full test (pas de post source) : « 5 ways to rest your brain that aren't your phone », une accroche jamais faite chez nous, au ton de @traceygreen589 (ses listes de 5). Couverture : une IRM neuve (irm-040). Slide Atala sur une photo de course de la banque (973ddf93), slide Artura sur un tableau ou un musée de la banque (b06d0765), cta A pour les deux. Les autres en Seedream. · 01/12 : la slide Atala devient une slide Calyra (« eating without a screen », angle « manger plus sain, comprendre son assiette » d'Adrien, photo de repas de la banque, sans logo ni « pro tip »).",
  "banque": {
   "images/banque/a-trone-or.jpg": "b06d0765-fc1a-45ac-88e7-8048b7206895",
   "images/banque/repas-040.jpg": "1816d600-c0d9-4736-a365-92c16eb94953"
@@ -232,127 +232,10 @@
     "nom": "eating without a screen",
     "accroche": "just you and _your bowl_",
     "colonne": [
-     "a meal with no input is ten minutes of rest your brain almost never gets",
-     "_pro tip_: the calyra app estimates the calories and protein from one photo of my plate"
+     "a meal with no input is ten minutes of rest, and you notice when you're actually full",
+     "i snap my bowl with the calyra app, then the phone goes in another room"
     ],
-    "chute": "phone in another room, eat slowly, notice the taste"
-   },
-   "de": {
-    "nom": "essen ohne bildschirm",
-    "accroche": "nur du und _deine schüssel_",
-    "colonne": [
-     "eine mahlzeit ohne input sind zehn minuten ruhe, die dein gehirn fast nie bekommt",
-     "_pro tipp_: die calyra-app schätzt kalorien und protein aus einem foto meines tellers"
-    ],
-    "chute": "handy in ein anderes zimmer, langsam essen, schmecken"
-   },
-   "bg": {
-    "nom": "храна без екран",
-    "accroche": "само ти и _купата ти_",
-    "colonne": [
-     "хранене без входящи сигнали е десет минути почивка, които мозъкът ти почти никога не получава",
-     "_съвет_: приложението calyra оценява калориите и протеина от една снимка на чинията ми"
-    ],
-    "chute": "телефонът в друга стая, яж бавно, усети вкуса"
-   },
-   "ro": {
-    "nom": "să mănânci fără ecran",
-    "accroche": "doar tu și _bolul tău_",
-    "colonne": [
-     "o masă fără niciun input e zece minute de odihnă pe care creierul aproape nu le primește",
-     "_sfat_: aplicația calyra estimează caloriile și proteinele dintr-o poză a farfuriei mele"
-    ],
-    "chute": "telefonul în altă cameră, mănâncă încet, simte gustul"
-   },
-   "hu": {
-    "nom": "evés képernyő nélkül",
-    "accroche": "csak te és _a tálad_",
-    "colonne": [
-     "egy étkezés inger nélkül tíz perc pihenés, amit az agyad szinte sosem kap meg",
-     "_pro tip_: a calyra alkalmazás egy fotóból megbecsüli a tányérom kalóriáit és fehérjéjét"
-    ],
-    "chute": "telefon a másik szobában, egyél lassan, figyeld az ízeket"
-   },
-   "sr": {
-    "nom": "jelo bez ekrana",
-    "accroche": "samo ti i _tvoja činija_",
-    "colonne": [
-     "obrok bez sadržaja je deset minuta odmora koje mozak skoro nikad ne dobije",
-     "_pro tip_: aplikacija calyra proceni kalorije i proteine iz jedne slike mog tanjira"
-    ],
-    "chute": "telefon u drugoj sobi, jedi polako, primeti ukus"
-   },
-   "pt-BR": {
-    "nom": "comer sem tela",
-    "accroche": "só você e _sua tigela_",
-    "colonne": [
-     "uma refeição sem estímulos são dez minutos de descanso que o cérebro quase nunca tem",
-     "_dica_: o app calyra estima as calorias e a proteína a partir de uma foto do meu prato"
-    ],
-    "chute": "celular em outro cômodo, coma devagar, sinta o sabor"
-   },
-   "fr": {
-    "nom": "manger sans écran",
-    "accroche": "juste toi et _ton bol_",
-    "colonne": [
-     "un repas sans rien d'autre, c'est dix minutes de repos que ton cerveau n'a presque jamais",
-     "_petite astuce_: l'appli calyra estime calories et protéines avec une photo de mon assiette"
-    ],
-    "chute": "téléphone dans une autre pièce, mange lentement"
-   },
-   "it": {
-    "nom": "mangiare senza schermo",
-    "accroche": "solo tu e _la tua ciotola_",
-    "colonne": [
-     "un pasto senza input sono dieci minuti di riposo che il cervello non ha quasi mai",
-     "_piccolo consiglio_: l'app calyra stima calorie e proteine da una foto del mio piatto"
-    ],
-    "chute": "telefono in un'altra stanza, mangia piano"
-   },
-   "es-419": {
-    "nom": "comer sin pantalla",
-    "accroche": "solo tú y _tu tazón_",
-    "colonne": [
-     "una comida sin estímulos son diez minutos de descanso que tu cerebro casi nunca tiene",
-     "_tip extra_: la app calyra estima las calorías y la proteína con una foto de mi plato"
-    ],
-    "chute": "el celular en otro cuarto, come despacio"
-   },
-   "el": {
-    "nom": "φαγητό χωρίς οθόνη",
-    "accroche": "μόνο εσύ και _το μπολ σου_",
-    "colonne": [
-     "ένα γεύμα χωρίς ερεθίσματα είναι δέκα λεπτά ξεκούρασης που ο εγκέφαλος σχεδόν ποτέ δεν έχει",
-     "_μικρό tip_: η εφαρμογή calyra εκτιμά θερμίδες και πρωτεΐνη από μία φωτό του πιάτου μου"
-    ],
-    "chute": "το κινητό σε άλλο δωμάτιο, φάε αργά"
-   },
-   "tr": {
-    "nom": "ekransız yemek",
-    "accroche": "sadece sen ve _kasen_",
-    "colonne": [
-     "girdisi olmayan bir öğün, beyninin neredeyse hiç almadığı on dakikalık bir dinlenme",
-     "_ipucu_: calyra uygulaması tabağımın tek fotoğrafından kalori ve proteini tahmin ediyor"
-    ],
-    "chute": "telefon başka odada, yavaş ye, tadını fark et"
-   },
-   "lv": {
-    "nom": "ēšana bez ekrāna",
-    "accroche": "tikai tu un _tava_ _bļoda_",
-    "colonne": [
-     "maltīte bez ievades ir desmit minūtes atpūtas, ko prāts gandrīz nekad nesaņem",
-     "_padoms_: lietotne calyra novērtē kalorijas un olbaltumvielas no viena šķīvja foto"
-    ],
-    "chute": "telefons citā istabā, ēd lēni, pamani garšu"
-   },
-   "cs": {
-    "nom": "jídlo bez obrazovky",
-    "accroche": "jen ty a _tvoje_ _miska_",
-    "colonne": [
-     "jídlo bez vstupů je deset minut odpočinku, které mozek skoro nikdy nedostane",
-     "_tip_: aplikace calyra odhadne kalorie a bílkoviny z jedné fotky mého talíře"
-    ],
-    "chute": "telefon v jiné místnosti, jez pomalu, vnímej chuť"
+    "chute": "eat slowly, notice the taste"
    }
   },
   {

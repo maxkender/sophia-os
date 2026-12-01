@@ -29,7 +29,7 @@
   "titre": "original sound",
   "url": "https://www.tiktok.com/music/original-sound-7695559841083427592"
  },
- "notes": "Full test (pas de post source) : « 10/10 hobbies that give adhd brains a dopamine hit », une accroche jamais faite chez nous, au format « 10/10 … if you have adhd » de @traceygreen589 (sa famille à 705 k, 532 k, 169 k). Couverture : une IRM neuve, propre à ce post (irm-027). Slide Atala sur une photo de course de la banque (96aaa6f8), slide Artura sur un tableau ou un musée de la banque (ebb0314a), cta A pour les deux. Les autres loisirs en Seedream. · 01/12 : la slide Atala devient une slide Calyra (#3, « a colorful plate », photo de repas de la banque 0e0f9316, cta Calyra A).",
+ "notes": "Full test (pas de post source) : « 10/10 hobbies that give adhd brains a dopamine hit », une accroche jamais faite chez nous, au format « 10/10 … if you have adhd » de @traceygreen589 (sa famille à 705 k, 532 k, 169 k). Couverture : une IRM neuve, propre à ce post (irm-027). Slide Atala sur une photo de course de la banque (96aaa6f8), slide Artura sur un tableau ou un musée de la banque (ebb0314a), cta A pour les deux. Les autres loisirs en Seedream. · 01/12 : la slide Atala devient une slide Calyra (« eating more fruit », angle « manger plus sain, comprendre son assiette » d'Adrien, photo de repas de la banque, sans logo ni « pro tip »).",
  "banque": {
   "images/banque/a-atelier.jpg": "ebb0314a-7e95-4a44-8211-42fcd12c2d47",
   "images/banque/repas-027.jpg": "0e0f9316-b201-489b-b093-4d9ab576f49c"
@@ -173,130 +173,13 @@
     "y": 0.5
    },
    "en": {
-    "nom": "a colorful plate",
+    "nom": "eating more fruit",
     "accroche": "dopamine you can _eat_",
     "colonne": [
-     "bright colors are a tiny reward before the first bite, and fruit is the easiest win",
-     "_pro tip_: i snap my plate with the calyra app and it estimates the calories and macros"
+     "bright colors are a tiny reward before the first bite, and fruit adds fiber and vitamins",
+     "the calyra app shows me how a handful of berries changes my breakfast"
     ],
     "chute": "a handful of berries makes any breakfast better"
-   },
-   "de": {
-    "nom": "ein bunter teller",
-    "accroche": "dopamin zum _essen_",
-    "colonne": [
-     "kräftige farben sind eine kleine belohnung vor dem ersten bissen, und obst ist der leichteste gewinn",
-     "_pro tipp_: ich fotografiere meinen teller mit der calyra-app, sie schätzt kalorien und makros"
-    ],
-    "chute": "eine handvoll beeren macht jedes frühstück besser"
-   },
-   "bg": {
-    "nom": "цветна чиния",
-    "accroche": "допамин, който _се яде_",
-    "colonne": [
-     "ярките цветове са малка награда преди първата хапка, а плодовете са най-лесната победа",
-     "_съвет_: снимам чинията си с приложението calyra и то оценява калориите и макросите"
-    ],
-    "chute": "шепа горски плодове прави всяка закуска по-добра"
-   },
-   "ro": {
-    "nom": "o farfurie colorată",
-    "accroche": "dopamină pe care o _mănânci_",
-    "colonne": [
-     "culorile vii sunt o mică recompensă înainte de prima îmbucătură, iar fructele sunt cel mai ușor câștig",
-     "_sfat_: îmi fotografiez farfuria cu aplicația calyra și ea estimează caloriile și macro-urile"
-    ],
-    "chute": "o mână de fructe de pădure face orice mic dejun mai bun"
-   },
-   "hu": {
-    "nom": "színes tányér",
-    "accroche": "dopamin, amit _megehetsz_",
-    "colonne": [
-     "az élénk színek kis jutalom az első falat előtt, és a gyümölcs a legkönnyebb győzelem",
-     "_pro tip_: lefotózom a tányérom a calyra alkalmazással, és megbecsüli a kalóriákat és a makrókat"
-    ],
-    "chute": "egy marék bogyó minden reggelit jobbá tesz"
-   },
-   "sr": {
-    "nom": "šaren tanjir",
-    "accroche": "dopamin koji možeš _da pojedeš_",
-    "colonne": [
-     "jarke boje su mala nagrada pre prvog zalogaja, a voće je najlakša pobeda",
-     "_pro tip_: slikam tanjir aplikacijom calyra i ona proceni kalorije i makroe"
-    ],
-    "chute": "šaka bobica popravi svaki doručak"
-   },
-   "pt-BR": {
-    "nom": "um prato colorido",
-    "accroche": "dopamina que dá para _comer_",
-    "colonne": [
-     "cores vivas são uma pequena recompensa antes da primeira garfada, e fruta é a vitória mais fácil",
-     "_dica_: eu fotografo meu prato com o app calyra e ele estima as calorias e os macros"
-    ],
-    "chute": "um punhado de frutas vermelhas melhora qualquer café"
-   },
-   "fr": {
-    "nom": "une assiette colorée",
-    "accroche": "de la dopamine _qui se mange_",
-    "colonne": [
-     "les couleurs vives sont une petite récompense avant la première bouchée, et les fruits, c'est facile",
-     "_petite astuce_: je photographie mon assiette avec l'appli calyra, elle estime calories et macros"
-    ],
-    "chute": "une poignée de fruits rouges améliore tout petit-déj"
-   },
-   "it": {
-    "nom": "un piatto colorato",
-    "accroche": "dopamina _da mangiare_",
-    "colonne": [
-     "i colori vivi sono un piccolo premio prima del primo boccone, e la frutta è la vittoria più facile",
-     "_piccolo consiglio_: fotografo il piatto con l'app calyra e lei stima calorie e macro"
-    ],
-    "chute": "una manciata di frutti rossi migliora ogni colazione"
-   },
-   "es-419": {
-    "nom": "un plato colorido",
-    "accroche": "dopamina _que se come_",
-    "colonne": [
-     "los colores vivos son un premio antes del primer bocado, y la fruta es lo más fácil",
-     "_tip extra_: le tomo foto a mi plato con la app calyra y estima las calorías y los macros"
-    ],
-    "chute": "un puñado de frutos rojos mejora cualquier desayuno"
-   },
-   "el": {
-    "nom": "ένα πολύχρωμο πιάτο",
-    "accroche": "ντοπαμίνη _που τρώγεται_",
-    "colonne": [
-     "τα ζωηρά χρώματα είναι μικρή ανταμοιβή πριν την πρώτη μπουκιά, και τα φρούτα είναι η πιο εύκολη νίκη",
-     "_μικρό tip_: φωτογραφίζω το πιάτο μου με την εφαρμογή calyra και εκτιμά θερμίδες και μακρο"
-    ],
-    "chute": "μια χούφτα μούρα κάνει κάθε πρωινό καλύτερο"
-   },
-   "tr": {
-    "nom": "renkli bir tabak",
-    "accroche": "_yiyebildiğin_ dopamin",
-    "colonne": [
-     "parlak renkler ilk lokmadan önce küçük bir ödül, meyve de en kolay kazanç",
-     "_ipucu_: tabağımı calyra uygulamasıyla çekiyorum, kalori ve makroları tahmin ediyor"
-    ],
-    "chute": "bir avuç orman meyvesi her kahvaltıyı güzelleştirir"
-   },
-   "lv": {
-    "nom": "krāsains šķīvis",
-    "accroche": "dopamīns, ko var _apēst_",
-    "colonne": [
-     "spilgtas krāsas ir maza balva pirms pirmā kumosa, un augļi ir vieglākā uzvara",
-     "_padoms_: es nofotografēju šķīvi lietotnē calyra, un tā novērtē kalorijas un makro"
-    ],
-    "chute": "sauja ogu padara labākas jebkuras brokastis"
-   },
-   "cs": {
-    "nom": "barevný talíř",
-    "accroche": "dopamin, který _sníš_",
-    "colonne": [
-     "jasné barvy jsou malá odměna před prvním soustem a ovoce je nejsnazší výhra",
-     "_tip_: fotím si talíř v aplikaci calyra a ona odhadne kalorie a makra"
-    ],
-    "chute": "hrst bobulí vylepší každou snídani"
    }
   },
   {

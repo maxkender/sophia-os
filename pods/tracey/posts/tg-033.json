@@ -37,7 +37,7 @@
   "titre": "original sound",
   "url": "https://www.tiktok.com/music/original-sound-7695559841083427592"
  },
- "notes": "Full test (pas de post source) : « 10/10 hobbies for adhd brains that love nature », une accroche jamais faite chez nous, au format « 10/10 … if you have adhd » de @traceygreen589 (sa famille à 705 k, 532 k, 169 k). Couverture : une IRM neuve, propre à ce post (irm-033). Slide Atala sur une photo de course de la banque (83273675), slide Artura sur un tableau ou un musée de la banque (284f4005), cta A pour les deux. Les autres loisirs en Seedream. · 01/12 : la slide Atala devient une slide Calyra (#3, « eating more fruit », photo de repas de la banque 12b68e58, cta Calyra A).",
+ "notes": "Full test (pas de post source) : « 10/10 hobbies for adhd brains that love nature », une accroche jamais faite chez nous, au format « 10/10 … if you have adhd » de @traceygreen589 (sa famille à 705 k, 532 k, 169 k). Couverture : une IRM neuve, propre à ce post (irm-033). Slide Atala sur une photo de course de la banque (83273675), slide Artura sur un tableau ou un musée de la banque (284f4005), cta A pour les deux. Les autres loisirs en Seedream. · 01/12 : la slide Atala devient une slide Calyra (« eating more fruit », angle « manger plus sain, comprendre son assiette » d'Adrien, photo de repas de la banque, sans logo ni « pro tip »).",
  "banque": {
   "images/banque/a-marbres.jpg": "284f4005-7f5d-49a7-aaec-8ffaaf30ee30",
   "images/banque/repas-033.jpg": "12b68e58-4519-461f-a78d-1a8777f54330"
@@ -232,127 +232,10 @@
     "nom": "eating more fruit",
     "accroche": "nature's _fast food_",
     "colonne": [
-     "fruit is colorful, quick and fresh, and it's the easiest habit to add, not remove",
-     "_pro tip_: i snap my plate with the calyra app and it estimates the calories and macros"
+     "fruit is colorful, quick and full of fiber, and it's the easiest habit to add, not remove",
+     "the calyra app showed me how much fiber my fruit bowl actually brings"
     ],
     "chute": "keep a bowl washed and ready on the counter"
-   },
-   "de": {
-    "nom": "mehr obst essen",
-    "accroche": "das _fast food_ der natur",
-    "colonne": [
-     "obst ist bunt, schnell und frisch, und es ist die leichteste gewohnheit zum hinzufügen statt weglassen",
-     "_pro tipp_: ich fotografiere meinen teller mit der calyra-app, sie schätzt kalorien und makros"
-    ],
-    "chute": "stell eine schale gewaschen auf die arbeitsplatte"
-   },
-   "bg": {
-    "nom": "повече плодове",
-    "accroche": "_бързата храна_ на природата",
-    "colonne": [
-     "плодовете са цветни, бързи и свежи, и са най-лесният навик за добавяне, не за махане",
-     "_съвет_: снимам чинията си с приложението calyra и то оценява калориите и макросите"
-    ],
-    "chute": "дръж купа измити плодове на плота"
-   },
-   "ro": {
-    "nom": "să mănânci mai multe fructe",
-    "accroche": "_fast food-ul_ naturii",
-    "colonne": [
-     "fructele sunt colorate, rapide și proaspete, cel mai ușor obicei de adăugat, nu de scos",
-     "_sfat_: îmi fotografiez farfuria cu aplicația calyra și ea estimează caloriile și macro-urile"
-    ],
-    "chute": "ține un bol spălat și gata pe blat"
-   },
-   "hu": {
-    "nom": "több gyümölcs",
-    "accroche": "a természet _gyorsétterme_",
-    "colonne": [
-     "a gyümölcs színes, gyors és friss, a legkönnyebb szokás, amit hozzáadni kell, nem elvenni",
-     "_pro tip_: lefotózom a tányérom a calyra alkalmazással, és megbecsüli a kalóriákat és a makrókat"
-    ],
-    "chute": "tarts egy tál megmosott gyümölcsöt a pulton"
-   },
-   "sr": {
-    "nom": "više voća",
-    "accroche": "_brza hrana_ iz prirode",
-    "colonne": [
-     "voće je šareno, brzo i sveže, i to je navika koju je najlakše dodati, ne oduzeti",
-     "_pro tip_: slikam tanjir aplikacijom calyra i ona proceni kalorije i makroe"
-    ],
-    "chute": "drži činiju opranog voća na pultu"
-   },
-   "pt-BR": {
-    "nom": "comer mais fruta",
-    "accroche": "o _fast food_ da natureza",
-    "colonne": [
-     "fruta é colorida, rápida e fresca, o hábito mais fácil de acrescentar, não de tirar",
-     "_dica_: eu fotografo meu prato com o app calyra e ele estima as calorias e os macros"
-    ],
-    "chute": "deixe uma tigela lavada e pronta no balcão"
-   },
-   "fr": {
-    "nom": "manger plus de fruits",
-    "accroche": "le _fast food_ de la nature",
-    "colonne": [
-     "les fruits sont colorés, rapides et frais, l'habitude la plus facile à ajouter",
-     "_petite astuce_: je photographie mon assiette avec l'appli calyra, elle estime calories et macros"
-    ],
-    "chute": "garde un bol lavé et prêt sur le plan de travail"
-   },
-   "it": {
-    "nom": "mangiare più frutta",
-    "accroche": "il _fast food_ della natura",
-    "colonne": [
-     "la frutta è colorata, veloce e fresca, l'abitudine più facile da aggiungere",
-     "_piccolo consiglio_: fotografo il piatto con l'app calyra e lei stima calorie e macro"
-    ],
-    "chute": "tieni una ciotola lavata e pronta sul piano"
-   },
-   "es-419": {
-    "nom": "comer más fruta",
-    "accroche": "la _comida rápida_ de la naturaleza",
-    "colonne": [
-     "la fruta es colorida, rápida y fresca, el hábito más fácil de sumar",
-     "_tip extra_: le tomo foto a mi plato con la app calyra y estima las calorías y los macros"
-    ],
-    "chute": "ten un tazón lavado y listo en la barra"
-   },
-   "el": {
-    "nom": "περισσότερα φρούτα",
-    "accroche": "το _fast food_ της φύσης",
-    "colonne": [
-     "τα φρούτα είναι πολύχρωμα, γρήγορα και φρέσκα, η πιο εύκολη συνήθεια να προσθέσεις",
-     "_μικρό tip_: φωτογραφίζω το πιάτο μου με την εφαρμογή calyra και εκτιμά θερμίδες και μακρο"
-    ],
-    "chute": "κράτα ένα μπολ πλυμένο και έτοιμο στον πάγκο"
-   },
-   "tr": {
-    "nom": "daha çok meyve yemek",
-    "accroche": "doğanın _fast_ _food'u_",
-    "colonne": [
-     "meyve renkli, hızlı ve taze; çıkarmak değil eklemek en kolay alışkanlık",
-     "_ipucu_: tabağımı calyra uygulamasıyla çekiyorum, kalori ve makroları tahmin ediyor"
-    ],
-    "chute": "tezgahta yıkanmış, hazır bir kase tut"
-   },
-   "lv": {
-    "nom": "vairāk augļu",
-    "accroche": "dabas _ātrā_ _uzkoda_",
-    "colonne": [
-     "augļi ir krāsaini, ātri un svaigi, un tas ir vieglākais ieradums, ko pievienot, nevis atņemt",
-     "_padoms_: es nofotografēju šķīvi lietotnē calyra, un tā novērtē kalorijas un makro"
-    ],
-    "chute": "turi mazgātu bļodu gatavu uz galda"
-   },
-   "cs": {
-    "nom": "víc ovoce",
-    "accroche": "_rychlé_ _občerstvení_ přírody",
-    "colonne": [
-     "ovoce je barevné, rychlé a čerstvé a je to nejsnazší návyk na přidání, ne odebrání",
-     "_tip_: fotím si talíř v aplikaci calyra a ona odhadne kalorie a makra"
-    ],
-    "chute": "měj na lince umytou misku připravenou"
    }
   },
   {

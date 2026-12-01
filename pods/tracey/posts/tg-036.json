@@ -42,7 +42,7 @@
   "titre": "original sound",
   "url": "https://www.tiktok.com/music/original-sound-7695559841083427592"
  },
- "notes": "Remake du post de @traceygreen589 « 5 signs your brain is finally unrotting » (152,7 k vues, 17/11, pas encore fait chez nous) : même accroche, même format (cinq signes), nos textes ; ses phrases et sa pub (Brainmaxx) jamais reprises. Couverture : une IRM neuve (irm-036). Slide Atala sur une photo de course de la banque (3d423f1c), slide Artura sur un tableau ou un musée de la banque (07a113ad), cta A pour les deux. Les autres en Seedream. · 01/12 : la slide Atala devient une slide Calyra (#3, « you cook more than you order », photo de repas de la banque 156558d8, cta Calyra B).",
+ "notes": "Remake du post de @traceygreen589 « 5 signs your brain is finally unrotting » (152,7 k vues, 17/11, pas encore fait chez nous) : même accroche, même format (cinq signes), nos textes ; ses phrases et sa pub (Brainmaxx) jamais reprises. Couverture : une IRM neuve (irm-036). Slide Atala sur une photo de course de la banque (3d423f1c), slide Artura sur un tableau ou un musée de la banque (07a113ad), cta A pour les deux. Les autres en Seedream. · 01/12 : la slide Atala devient une slide Calyra (« you know what you eat », angle « manger plus sain, comprendre son assiette » d'Adrien, photo de repas de la banque, sans logo ni « pro tip »).",
  "banque": {
   "images/banque/a-encre.jpg": "07a113ad-e48e-4907-9d4b-9453be476f40",
   "images/banque/repas-036.jpg": "156558d8-21e9-46ce-90de-75a4f89369dd"
@@ -234,130 +234,13 @@
     "y": 0.5
    },
    "en": {
-    "nom": "you cook more than you order",
-    "accroche": "your kitchen _feels like yours_",
+    "nom": "you know what you eat",
+    "accroche": "your plate _makes sense_ now",
     "colonne": [
-     "you finally have the focus to follow a recipe, and you know what you're eating",
-     "_pro tip_: the calyra app estimates the calories and protein from one photo of my plate"
+     "you finally notice what keeps you full and what leaves you hungry an hour later",
+     "the calyra app is how i learned what was on my plate"
     ],
     "chute": "even avocado toast with eggs counts"
-   },
-   "de": {
-    "nom": "du kochst mehr, als du bestellst",
-    "accroche": "deine küche _fühlt sich an wie deine_",
-    "colonne": [
-     "du hast endlich den fokus für ein rezept, und du weißt, was du isst",
-     "_pro tipp_: die calyra-app schätzt kalorien und protein aus einem foto meines tellers"
-    ],
-    "chute": "auch avocado-toast mit ei zählt"
-   },
-   "bg": {
-    "nom": "готвиш повече, отколкото поръчваш",
-    "accroche": "кухнята ти _най-сетне е твоя_",
-    "colonne": [
-     "най-накрая имаш фокус да следваш рецепта и знаеш какво ядеш",
-     "_съвет_: приложението calyra оценява калориите и протеина от една снимка на чинията ми"
-    ],
-    "chute": "дори тост с авокадо и яйца се брои"
-   },
-   "ro": {
-    "nom": "gătești mai mult decât comanzi",
-    "accroche": "bucătăria _e în sfârșit a ta_",
-    "colonne": [
-     "în sfârșit ai focusul să urmezi o rețetă și știi ce mănânci",
-     "_sfat_: aplicația calyra estimează caloriile și proteinele dintr-o poză a farfuriei mele"
-    ],
-    "chute": "chiar și pâinea prăjită cu avocado și ouă se pune"
-   },
-   "hu": {
-    "nom": "többet főzöl, mint rendelsz",
-    "accroche": "a konyhád _a tiéd lett_",
-    "colonne": [
-     "végre van fókuszod követni egy receptet, és tudod, mit eszel",
-     "_pro tip_: a calyra alkalmazás egy fotóból megbecsüli a tányérom kalóriáit és fehérjéjét"
-    ],
-    "chute": "az avokádós pirítós tojással is számít"
-   },
-   "sr": {
-    "nom": "kuvaš više nego što naručuješ",
-    "accroche": "kuhinja ti _deluje kao tvoja_",
-    "colonne": [
-     "konačno imaš fokus da pratiš recept, i znaš šta jedeš",
-     "_pro tip_: aplikacija calyra proceni kalorije i proteine iz jedne slike mog tanjira"
-    ],
-    "chute": "i tost sa avokadom i jajima se računa"
-   },
-   "pt-BR": {
-    "nom": "você cozinha mais do que pede",
-    "accroche": "sua cozinha _parece sua_",
-    "colonne": [
-     "você finalmente tem foco para seguir uma receita, e sabe o que está comendo",
-     "_dica_: o app calyra estima as calorias e a proteína a partir de uma foto do meu prato"
-    ],
-    "chute": "até torrada com abacate e ovos conta"
-   },
-   "fr": {
-    "nom": "tu cuisines plus que tu commandes",
-    "accroche": "ta cuisine _est enfin à toi_",
-    "colonne": [
-     "tu as enfin la concentration pour suivre une recette, et tu sais ce que tu manges",
-     "_petite astuce_: l'appli calyra estime calories et protéines avec une photo de mon assiette"
-    ],
-    "chute": "même un avocado toast aux œufs compte"
-   },
-   "it": {
-    "nom": "cucini più di quanto ordini",
-    "accroche": "la cucina _è finalmente tua_",
-    "colonne": [
-     "finalmente hai la concentrazione per seguire una ricetta, e sai cosa stai mangiando",
-     "_piccolo consiglio_: l'app calyra stima calorie e proteine da una foto del mio piatto"
-    ],
-    "chute": "conta anche un avocado toast con le uova"
-   },
-   "es-419": {
-    "nom": "cocinas más de lo que pides",
-    "accroche": "tu cocina _se siente tuya_",
-    "colonne": [
-     "por fin tienes la concentración para seguir una receta, y sabes lo que estás comiendo",
-     "_tip extra_: la app calyra estima las calorías y la proteína con una foto de mi plato"
-    ],
-    "chute": "hasta un pan con aguacate y huevo cuenta"
-   },
-   "el": {
-    "nom": "μαγειρεύεις πιο πολύ απ' όσο παραγγέλνεις",
-    "accroche": "η κουζίνα _νιώθει δική σου_",
-    "colonne": [
-     "επιτέλους έχεις τη συγκέντρωση να ακολουθήσεις συνταγή, και ξέρεις τι τρως",
-     "_μικρό tip_: η εφαρμογή calyra εκτιμά θερμίδες και πρωτεΐνη από μία φωτό του πιάτου μου"
-    ],
-    "chute": "μετράει ακόμα και ένα avocado toast με αυγά"
-   },
-   "tr": {
-    "nom": "sipariş yerine yemek yapıyorsun",
-    "accroche": "mutfağın _artık_ _senin_",
-    "colonne": [
-     "sonunda bir tarifi takip edecek odağın var ve ne yediğini biliyorsun",
-     "_ipucu_: calyra uygulaması tabağımın tek fotoğrafından kalori ve proteini tahmin ediyor"
-    ],
-    "chute": "yumurtalı avokado tost bile sayılır"
-   },
-   "lv": {
-    "nom": "gatavo biežāk, nekā pasūti",
-    "accroche": "virtuve _jūtas_ _tava_",
-    "colonne": [
-     "beidzot tev ir fokuss sekot receptei, un tu zini, ko ēd",
-     "_padoms_: lietotne calyra novērtē kalorijas un olbaltumvielas no viena šķīvja foto"
-    ],
-    "chute": "pat avokado grauzdiņš ar olām skaitās"
-   },
-   "cs": {
-    "nom": "vaříš víc, než objednáváš",
-    "accroche": "tvoje kuchyň _je_ _tvoje_",
-    "colonne": [
-     "konečně máš soustředění na recept a víš, co jíš",
-     "_tip_: aplikace calyra odhadne kalorie a bílkoviny z jedné fotky mého talíře"
-    ],
-    "chute": "i avokádový toast s vajíčky se počítá"
    }
   },
   {

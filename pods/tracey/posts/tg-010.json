@@ -29,7 +29,7 @@
   "titre": "original sound",
   "url": "https://www.tiktok.com/music/original-sound-7695559841083427592"
  },
- "notes": "Full test (pas de post source) : « 10/10 solo hobbies that actually work if you have adhd », une accroche jamais faite chez nous, au format « 10/10 … if you have adhd » de @traceygreen589 (sa famille à 705 k, 532 k, 169 k). Slide Atala sur une photo de course de la banque (09863ee8), slide Artura sur un tableau ou un musée de la banque (0c839a5a), cta B pour les deux. Les autres loisirs en Seedream. · 01/12 : la slide Atala devient une slide Calyra (#3, « cooking for one », photo de repas de la banque 09434366, cta Calyra B).",
+ "notes": "Full test (pas de post source) : « 10/10 solo hobbies that actually work if you have adhd », une accroche jamais faite chez nous, au format « 10/10 … if you have adhd » de @traceygreen589 (sa famille à 705 k, 532 k, 169 k). Slide Atala sur une photo de course de la banque (09863ee8), slide Artura sur un tableau ou un musée de la banque (0c839a5a), cta B pour les deux. Les autres loisirs en Seedream. · 01/12 : la slide Atala devient une slide Calyra (« eating well alone », angle « manger plus sain, comprendre son assiette » d'Adrien, photo de repas de la banque, sans logo ni « pro tip »).",
  "banque": {
   "images/banque/a-galerie2.jpg": "0c839a5a-827d-4442-82c1-6e774a3fd4bd",
   "images/banque/repas-010.jpg": "09434366-cf2c-401b-b1df-fea14d476ec8"
@@ -173,130 +173,13 @@
     "y": 0.5
    },
    "en": {
-    "nom": "cooking for one",
-    "accroche": "a dinner date _with yourself_",
+    "nom": "eating well alone",
+    "accroche": "a healthy dinner _for one_",
     "colonne": [
-     "cooking alone is quiet focus time, no one talking, just one task with a clear end",
-     "_pro tip_: the calyra app estimates the calories and protein from one photo of my plate"
+     "cooking for yourself is the easiest time to choose what goes on the plate, no one else to please",
+     "the calyra app helped me see if my solo dinners had enough protein"
     ],
-    "chute": "one pan, one plate, one podcast if you want"
-   },
-   "de": {
-    "nom": "für sich selbst kochen",
-    "accroche": "ein date _mit dir selbst_",
-    "colonne": [
-     "allein kochen ist ruhige fokuszeit, niemand redet, nur eine aufgabe mit klarem ende",
-     "_pro tipp_: die calyra-app schätzt kalorien und protein aus einem foto meines tellers"
-    ],
-    "chute": "eine pfanne, ein teller, ein podcast, wenn du willst"
-   },
-   "bg": {
-    "nom": "готвене за един",
-    "accroche": "среща _със себе си_",
-    "colonne": [
-     "да готвиш сам е тихо време за фокус, никой не говори, само една задача с ясен край",
-     "_съвет_: приложението calyra оценява калориите и протеина от една снимка на чинията ми"
-    ],
-    "chute": "един тиган, една чиния, един подкаст, ако искаш"
-   },
-   "ro": {
-    "nom": "să gătești pentru unul",
-    "accroche": "o întâlnire _cu tine_",
-    "colonne": [
-     "să gătești singur e timp liniștit de focus, nimeni nu vorbește, doar o sarcină cu final clar",
-     "_sfat_: aplicația calyra estimează caloriile și proteinele dintr-o poză a farfuriei mele"
-    ],
-    "chute": "o tigaie, o farfurie, un podcast dacă vrei"
-   },
-   "hu": {
-    "nom": "főzés egy főre",
-    "accroche": "randi _önmagaddal_",
-    "colonne": [
-     "egyedül főzni csendes fókuszidő, senki nem beszél, csak egy feladat világos véggel",
-     "_pro tip_: a calyra alkalmazás egy fotóból megbecsüli a tányérom kalóriáit és fehérjéjét"
-    ],
-    "chute": "egy serpenyő, egy tányér, ha kell, egy podcast"
-   },
-   "sr": {
-    "nom": "kuvanje za jednog",
-    "accroche": "večera _sa samim sobom_",
-    "colonne": [
-     "kuvanje u samoći je tiho vreme fokusa, niko ne priča, samo jedan zadatak sa jasnim krajem",
-     "_pro tip_: aplikacija calyra proceni kalorije i proteine iz jedne slike mog tanjira"
-    ],
-    "chute": "jedan tiganj, jedan tanjir, podkast ako želiš"
-   },
-   "pt-BR": {
-    "nom": "cozinhar para um",
-    "accroche": "um encontro _com você mesmo_",
-    "colonne": [
-     "cozinhar sozinho é tempo de foco tranquilo, ninguém falando, só uma tarefa com fim claro",
-     "_dica_: o app calyra estima as calorias e a proteína a partir de uma foto do meu prato"
-    ],
-    "chute": "uma panela, um prato, um podcast se quiser"
-   },
-   "fr": {
-    "nom": "cuisiner pour soi",
-    "accroche": "un rendez-vous _avec toi-même_",
-    "colonne": [
-     "cuisiner seul, c'est du calme : personne ne parle, une seule tâche avec une vraie fin",
-     "_petite astuce_: l'appli calyra estime calories et protéines avec une photo de mon assiette"
-    ],
-    "chute": "une poêle, une assiette, un podcast si tu veux"
-   },
-   "it": {
-    "nom": "cucinare per te",
-    "accroche": "un appuntamento _con te stessa_",
-    "colonne": [
-     "cucinare da soli è concentrazione tranquilla, nessuno parla, un solo compito con una fine",
-     "_piccolo consiglio_: l'app calyra stima calorie e proteine da una foto del mio piatto"
-    ],
-    "chute": "una padella, un piatto, un podcast se vuoi"
-   },
-   "es-419": {
-    "nom": "cocinar para ti",
-    "accroche": "una cita _contigo misma_",
-    "colonne": [
-     "cocinar sola es concentración tranquila: nadie habla, una sola tarea con un final claro",
-     "_tip extra_: la app calyra estima las calorías y la proteína con una foto de mi plato"
-    ],
-    "chute": "una sartén, un plato, un podcast si quieres"
-   },
-   "el": {
-    "nom": "μαγείρεμα για έναν",
-    "accroche": "ένα ραντεβού _με τον εαυτό σου_",
-    "colonne": [
-     "μαγειρεύοντας μόνος έχεις ήσυχη συγκέντρωση, κανείς δεν μιλά, μία δουλειά με τέλος",
-     "_μικρό tip_: η εφαρμογή calyra εκτιμά θερμίδες και πρωτεΐνη από μία φωτό του πιάτου μου"
-    ],
-    "chute": "ένα τηγάνι, ένα πιάτο, ένα podcast αν θες"
-   },
-   "tr": {
-    "nom": "kendine yemek yapmak",
-    "accroche": "_kendinle_ bir akşam yemeği",
-    "colonne": [
-     "tek başına yemek yapmak sessiz bir odak zamanı: kimse konuşmaz, net sonu olan tek bir iş",
-     "_ipucu_: calyra uygulaması tabağımın tek fotoğrafından kalori ve proteini tahmin ediyor"
-    ],
-    "chute": "bir tava, bir tabak, istersen bir podcast"
-   },
-   "lv": {
-    "nom": "gatavot tikai sev",
-    "accroche": "vakariņu randiņš _ar_ _sevi_",
-    "colonne": [
-     "gatavot vienatnē ir kluss fokusa laiks: neviens nerunā, viens uzdevums ar skaidrām beigām",
-     "_padoms_: lietotne calyra novērtē kalorijas un olbaltumvielas no viena šķīvja foto"
-    ],
-    "chute": "viena panna, viens šķīvis, ja gribi, podkāsts"
-   },
-   "cs": {
-    "nom": "vařit jen pro sebe",
-    "accroche": "večeře jen _pro_ _tebe_",
-    "colonne": [
-     "vaření o samotě je tichý čas soustředění: nikdo nemluví, jeden úkol s jasným koncem",
-     "_tip_: aplikace calyra odhadne kalorie a bílkoviny z jedné fotky mého talíře"
-    ],
-    "chute": "jedna pánev, jeden talíř, klidně podcast"
+    "chute": "one pan, one plate, one vegetable"
    }
   },
   {

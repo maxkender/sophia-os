@@ -29,7 +29,7 @@
   "titre": "original sound",
   "url": "https://www.tiktok.com/music/original-sound-7695559841083427592"
  },
- "notes": "Full test (pas de post source) : « 10/10 social hobbies that actually work if you have adhd », une accroche jamais faite chez nous, au format « 10/10 … if you have adhd » de @traceygreen589 (sa famille à 705 k, 532 k, 169 k). Couverture : une IRM neuve, propre à ce post (irm-025). Slide Atala sur une photo de course de la banque (0957e148), slide Artura sur un tableau ou un musée de la banque (501b051b), cta A pour les deux. Les autres loisirs en Seedream. · 01/12 : la slide Atala devient une slide Calyra (#3, « cooking for friends », photo de repas de la banque 18a38b66, cta Calyra A).",
+ "notes": "Full test (pas de post source) : « 10/10 social hobbies that actually work if you have adhd », une accroche jamais faite chez nous, au format « 10/10 … if you have adhd » de @traceygreen589 (sa famille à 705 k, 532 k, 169 k). Couverture : une IRM neuve, propre à ce post (irm-025). Slide Atala sur une photo de course de la banque (0957e148), slide Artura sur un tableau ou un musée de la banque (501b051b), cta A pour les deux. Les autres loisirs en Seedream. · 01/12 : la slide Atala devient une slide Calyra (« cooking healthy for friends », angle « manger plus sain, comprendre son assiette » d'Adrien, photo de repas de la banque, sans logo ni « pro tip »).",
  "banque": {
   "images/banque/a-hall.jpg": "501b051b-7275-42b4-9034-1ddd440b0908",
   "images/banque/repas-025.jpg": "18a38b66-b5a7-43d7-b1ee-0db1ada2bf96"
@@ -173,130 +173,13 @@
     "y": 0.5
    },
    "en": {
-    "nom": "cooking for friends",
+    "nom": "cooking healthy for friends",
     "accroche": "the dinner party is _the hobby_",
     "colonne": [
-     "people plus a task is the easiest kind of socializing, nobody has to fill the silence",
-     "_pro tip_: i snap my plate with the calyra app and it estimates the calories and macros"
+     "people plus a task is the easiest kind of socializing, and a healthy dish is a nice surprise",
+     "my friends now snap their plates with the calyra app too, it's a game"
     ],
-    "chute": "make one big dish and let everyone bring a side"
-   },
-   "de": {
-    "nom": "für freunde kochen",
-    "accroche": "die dinnerparty ist _das hobby_",
-    "colonne": [
-     "menschen plus eine aufgabe ist die leichteste art, gesellig zu sein, niemand muss die stille füllen",
-     "_pro tipp_: ich fotografiere meinen teller mit der calyra-app, sie schätzt kalorien und makros"
-    ],
-    "chute": "mach ein großes gericht, jeder bringt eine beilage"
-   },
-   "bg": {
-    "nom": "готвене за приятели",
-    "accroche": "вечерята с гости е _хобито_",
-    "colonne": [
-     "хора плюс задача е най-лесният начин да общуваш, никой не трябва да пълни тишината",
-     "_съвет_: снимам чинията си с приложението calyra и то оценява калориите и макросите"
-    ],
-    "chute": "сготви едно голямо ястие, а всеки да донесе гарнитура"
-   },
-   "ro": {
-    "nom": "să gătești pentru prieteni",
-    "accroche": "cina cu prietenii e _hobby-ul_",
-    "colonne": [
-     "oameni plus o sarcină e cel mai ușor fel de a socializa, nimeni nu trebuie să umple liniștea",
-     "_sfat_: îmi fotografiez farfuria cu aplicația calyra și ea estimează caloriile și macro-urile"
-    ],
-    "chute": "fă un fel mare și lasă-i pe toți să aducă o garnitură"
-   },
-   "hu": {
-    "nom": "főzés barátoknak",
-    "accroche": "a vacsoraparti _maga a hobbi_",
-    "colonne": [
-     "emberek plusz egy feladat a legkönnyebb társasági forma, senkinek nem kell kitölteni a csendet",
-     "_pro tip_: lefotózom a tányérom a calyra alkalmazással, és megbecsüli a kalóriákat és a makrókat"
-    ],
-    "chute": "egy nagy fogás, és mindenki hoz egy köretet"
-   },
-   "sr": {
-    "nom": "kuvanje za prijatelje",
-    "accroche": "večera je _sam hobi_",
-    "colonne": [
-     "ljudi plus zadatak je najlakši oblik druženja, niko ne mora da popunjava tišinu",
-     "_pro tip_: slikam tanjir aplikacijom calyra i ona proceni kalorije i makroe"
-    ],
-    "chute": "napravi jedno veliko jelo, a svako neka donese prilog"
-   },
-   "pt-BR": {
-    "nom": "cozinhar para amigos",
-    "accroche": "o jantar é _o hobby_",
-    "colonne": [
-     "pessoas mais uma tarefa é o jeito mais fácil de socializar, ninguém precisa preencher o silêncio",
-     "_dica_: eu fotografo meu prato com o app calyra e ele estima as calorias e os macros"
-    ],
-    "chute": "faça um prato grande e cada um traz um acompanhamento"
-   },
-   "fr": {
-    "nom": "cuisiner pour ses amis",
-    "accroche": "le dîner, _c'est le loisir_",
-    "colonne": [
-     "du monde plus une tâche, c'est la façon la plus simple d'être social, personne ne doit combler le silence",
-     "_petite astuce_: je photographie mon assiette avec l'appli calyra, elle estime calories et macros"
-    ],
-    "chute": "un grand plat, et chacun apporte un accompagnement"
-   },
-   "it": {
-    "nom": "cucinare per gli amici",
-    "accroche": "la cena _è l'hobby_",
-    "colonne": [
-     "persone più un compito è il modo più facile di socializzare, nessuno deve riempire il silenzio",
-     "_piccolo consiglio_: fotografo il piatto con l'app calyra e lei stima calorie e macro"
-    ],
-    "chute": "un piatto grande e ognuno porta un contorno"
-   },
-   "es-419": {
-    "nom": "cocinar para tus amigos",
-    "accroche": "la cena _es el hobby_",
-    "colonne": [
-     "gente más una tarea es la forma más fácil de socializar, nadie tiene que llenar el silencio",
-     "_tip extra_: le tomo foto a mi plato con la app calyra y estima las calorías y los macros"
-    ],
-    "chute": "haz un platillo grande y que cada quien traiga algo"
-   },
-   "el": {
-    "nom": "μαγείρεμα για φίλους",
-    "accroche": "το τραπέζι _είναι το χόμπι_",
-    "colonne": [
-     "άνθρωποι και μια δουλειά είναι ο πιο εύκολος τρόπος να είσαι κοινωνικός, κανείς δεν γεμίζει σιωπές",
-     "_μικρό tip_: φωτογραφίζω το πιάτο μου με την εφαρμογή calyra και εκτιμά θερμίδες και μακρο"
-    ],
-    "chute": "ένα μεγάλο φαγητό, και ο καθένας φέρνει κάτι"
-   },
-   "tr": {
-    "nom": "arkadaşlara yemek yapmak",
-    "accroche": "yemek daveti _hobinin_ _kendisi_",
-    "colonne": [
-     "insanlar artı bir iş, sosyalleşmenin en kolay hali: kimse sessizliği doldurmak zorunda değil",
-     "_ipucu_: tabağımı calyra uygulamasıyla çekiyorum, kalori ve makroları tahmin ediyor"
-    ],
-    "chute": "büyük bir yemek yap, herkes bir yan yemek getirsin"
-   },
-   "lv": {
-    "nom": "gatavot draugiem",
-    "accroche": "vakariņas _ir_ _hobijs_",
-    "colonne": [
-     "cilvēki plus uzdevums ir vieglākā socializēšanās, nevienam nav jāaizpilda klusums",
-     "_padoms_: es nofotografēju šķīvi lietotnē calyra, un tā novērtē kalorijas un makro"
-    ],
-    "chute": "uztaisi vienu lielu ēdienu, lai katrs atnes piedevu"
-   },
-   "cs": {
-    "nom": "vaření pro přátele",
-    "accroche": "večírek _je_ _ten_ _koníček_",
-    "colonne": [
-     "lidi plus úkol je nejsnazší socializace, nikdo nemusí vyplňovat ticho",
-     "_tip_: fotím si talíř v aplikaci calyra a ona odhadne kalorie a makra"
-    ],
-    "chute": "uvař jedno velké jídlo a ať každý přinese přílohu"
+    "chute": "one big dish, everyone brings a side"
    }
   },
   {

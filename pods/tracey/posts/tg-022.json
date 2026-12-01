@@ -29,7 +29,7 @@
   "titre": "original sound",
   "url": "https://www.tiktok.com/music/original-sound-7695559841083427592"
  },
- "notes": "Full test (pas de post source) : « 10/10 calm hobbies that actually work if you have adhd », une accroche jamais faite chez nous, au format « 10/10 … if you have adhd » de @traceygreen589 (sa famille à 705 k, 532 k, 169 k). Slide Atala sur une photo de course de la banque (5087dd73), slide Artura sur un tableau ou un musée de la banque (77488f24), cta B pour les deux. Les autres loisirs en Seedream. · 01/12 : la slide Atala devient une slide Calyra (#5, « cooking slowly », photo de repas de la banque a0d090e0, cta Calyra B).",
+ "notes": "Full test (pas de post source) : « 10/10 calm hobbies that actually work if you have adhd », une accroche jamais faite chez nous, au format « 10/10 … if you have adhd » de @traceygreen589 (sa famille à 705 k, 532 k, 169 k). Slide Atala sur une photo de course de la banque (5087dd73), slide Artura sur un tableau ou un musée de la banque (77488f24), cta B pour les deux. Les autres loisirs en Seedream. · 01/12 : la slide Atala devient une slide Calyra (« eating slowly », angle « manger plus sain, comprendre son assiette » d'Adrien, photo de repas de la banque, sans logo ni « pro tip »).",
  "banque": {
   "images/banque/a-sculptures2.jpg": "77488f24-8b01-4677-86e7-65b6aaa627f7",
   "images/banque/repas-022.jpg": "a0d090e0-cc97-4ac7-975f-228dd17a85ee"
@@ -357,130 +357,13 @@
     "y": 0.5
    },
    "en": {
-    "nom": "cooking slowly",
-    "accroche": "a pan, a fillet, _nothing else_",
+    "nom": "eating slowly",
+    "accroche": "one plate, _nothing else_",
     "colonne": [
-     "one simple thing in the pan is a quiet task with an end, like meditating but you eat it",
-     "_pro tip_: the calyra app estimates the calories and protein from one photo of my plate"
+     "eating slowly lets you notice when you're full, which a rushed brain almost never does",
+     "i snap my plate with the calyra app first, then i put the phone away"
     ],
-    "chute": "salmon skin side down, don't touch it for 4 minutes"
-   },
-   "de": {
-    "nom": "langsam kochen",
-    "accroche": "eine pfanne, ein filet, _sonst nichts_",
-    "colonne": [
-     "eine einfache sache in der pfanne ist eine ruhige aufgabe mit ende, wie meditation zum essen",
-     "_pro tipp_: die calyra-app schätzt kalorien und protein aus einem foto meines tellers"
-    ],
-    "chute": "lachs auf die hautseite, vier minuten nicht anfassen"
-   },
-   "bg": {
-    "nom": "бавно готвене",
-    "accroche": "тиган, филе и _нищо друго_",
-    "colonne": [
-     "едно просто нещо в тигана е тиха задача с край, като медитация, която после изяждаш",
-     "_съвет_: приложението calyra оценява калориите и протеина от една снимка на чинията ми"
-    ],
-    "chute": "сьомга с кожата надолу, не я пипай 4 минути"
-   },
-   "ro": {
-    "nom": "să gătești încet",
-    "accroche": "o tigaie, un file, _nimic altceva_",
-    "colonne": [
-     "un singur lucru simplu în tigaie e o sarcină liniștită cu final, ca o meditație pe care o mănânci",
-     "_sfat_: aplicația calyra estimează caloriile și proteinele dintr-o poză a farfuriei mele"
-    ],
-    "chute": "somon cu pielea în jos, nu-l atinge 4 minute"
-   },
-   "hu": {
-    "nom": "lassú főzés",
-    "accroche": "egy serpenyő, egy filé, _semmi más_",
-    "colonne": [
-     "egy egyszerű dolog a serpenyőben csendes feladat véggel, mint a meditáció, csak megeszed",
-     "_pro tip_: a calyra alkalmazás egy fotóból megbecsüli a tányérom kalóriáit és fehérjéjét"
-    ],
-    "chute": "lazac bőrével lefelé, 4 percig ne nyúlj hozzá"
-   },
-   "sr": {
-    "nom": "sporo kuvanje",
-    "accroche": "tiganj, file, _ništa više_",
-    "colonne": [
-     "jedna jednostavna stvar u tiganju je tih zadatak sa krajem, kao meditacija, ali je pojedeš",
-     "_pro tip_: aplikacija calyra proceni kalorije i proteine iz jedne slike mog tanjira"
-    ],
-    "chute": "losos kožom nadole, ne diraj ga 4 minuta"
-   },
-   "pt-BR": {
-    "nom": "cozinhar devagar",
-    "accroche": "uma frigideira, um filé, _nada mais_",
-    "colonne": [
-     "uma coisa simples na frigideira é uma tarefa calma com fim, como meditar, só que você come",
-     "_dica_: o app calyra estima as calorias e a proteína a partir de uma foto do meu prato"
-    ],
-    "chute": "salmão com a pele para baixo, não mexa por 4 minutos"
-   },
-   "fr": {
-    "nom": "cuisiner lentement",
-    "accroche": "une poêle, un filet, _rien d'autre_",
-    "colonne": [
-     "une seule chose dans la poêle, c'est une tâche calme avec une fin, comme méditer mais ça se mange",
-     "_petite astuce_: l'appli calyra estime calories et protéines avec une photo de mon assiette"
-    ],
-    "chute": "saumon côté peau, n'y touche pas pendant 4 minutes"
-   },
-   "it": {
-    "nom": "cucinare lentamente",
-    "accroche": "una padella, un filetto, _nient'altro_",
-    "colonne": [
-     "una sola cosa in padella è un compito calmo con una fine, come meditare ma si mangia",
-     "_piccolo consiglio_: l'app calyra stima calorie e proteine da una foto del mio piatto"
-    ],
-    "chute": "salmone lato pelle, non toccarlo per 4 minuti"
-   },
-   "es-419": {
-    "nom": "cocinar despacio",
-    "accroche": "una sartén, un filete, _nada más_",
-    "colonne": [
-     "una sola cosa en la sartén es una tarea tranquila con final, como meditar pero te lo comes",
-     "_tip extra_: la app calyra estima las calorías y la proteína con una foto de mi plato"
-    ],
-    "chute": "salmón con la piel abajo, no lo toques 4 minutos"
-   },
-   "el": {
-    "nom": "αργό μαγείρεμα",
-    "accroche": "ένα τηγάνι, ένα φιλέτο, _τίποτα άλλο_",
-    "colonne": [
-     "ένα πράγμα στο τηγάνι είναι ήρεμη δουλειά με τέλος, σαν διαλογισμός που τρώγεται",
-     "_μικρό tip_: η εφαρμογή calyra εκτιμά θερμίδες και πρωτεΐνη από μία φωτό του πιάτου μου"
-    ],
-    "chute": "σολομός με την πέτσα κάτω, μην τον αγγίξεις 4 λεπτά"
-   },
-   "tr": {
-    "nom": "yavaş pişirmek",
-    "accroche": "bir tava, bir fileto, _başka_ _bir_ _şey_ _yok_",
-    "colonne": [
-     "tavada tek basit bir şey, sonu olan sessiz bir iş: meditasyon gibi ama sonunda yiyorsun",
-     "_ipucu_: calyra uygulaması tabağımın tek fotoğrafından kalori ve proteini tahmin ediyor"
-    ],
-    "chute": "somonu derisi altta koy, 4 dakika dokunma"
-   },
-   "lv": {
-    "nom": "lēna gatavošana",
-    "accroche": "panna, fileja, _nekas_ _cits_",
-    "colonne": [
-     "viena vienkārša lieta pannā ir kluss uzdevums ar beigām, kā meditācija, tikai to apēd",
-     "_padoms_: lietotne calyra novērtē kalorijas un olbaltumvielas no viena šķīvja foto"
-    ],
-    "chute": "lasi ar ādu uz leju, neaiztiec 4 minūtes"
-   },
-   "cs": {
-    "nom": "pomalé vaření",
-    "accroche": "pánev, filet, _nic_ _víc_",
-    "colonne": [
-     "jedna jednoduchá věc na pánvi je tichý úkol s koncem, jako meditace, jen ji sníš",
-     "_tip_: aplikace calyra odhadne kalorie a bílkoviny z jedné fotky mého talíře"
-    ],
-    "chute": "losos kůží dolů, 4 minuty na něj nesahej"
+    "chute": "salmon, greens, and twenty minutes at the table"
    }
   },
   {

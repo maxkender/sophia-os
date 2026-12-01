@@ -29,7 +29,7 @@
   "titre": "original sound",
   "url": "https://www.tiktok.com/music/original-sound-7695559841083427592"
  },
- "notes": "Full test (pas de post source) : « 10/10 hobbies to replace scrolling if you have adhd », une accroche jamais faite chez nous, au format « 10/10 … if you have adhd » de @traceygreen589 (sa famille à 705 k, 532 k, 169 k). Slide Atala sur une photo de course de la banque (1566b9ba), slide Artura sur un tableau ou un musée de la banque (603c3a70), cta A pour les deux. Les autres loisirs en Seedream. · 01/12 : la slide Atala devient une slide Calyra (#5, « photographing your meals », photo de repas de la banque 0e528bec, cta Calyra A).",
+ "notes": "Full test (pas de post source) : « 10/10 hobbies to replace scrolling if you have adhd », une accroche jamais faite chez nous, au format « 10/10 … if you have adhd » de @traceygreen589 (sa famille à 705 k, 532 k, 169 k). Slide Atala sur une photo de course de la banque (1566b9ba), slide Artura sur un tableau ou un musée de la banque (603c3a70), cta A pour les deux. Les autres loisirs en Seedream. · 01/12 : la slide Atala devient une slide Calyra (« looking at your plate », angle « manger plus sain, comprendre son assiette » d'Adrien, photo de repas de la banque, sans logo ni « pro tip »).",
  "banque": {
   "images/banque/a-bal.jpg": "603c3a70-3146-449e-83a1-56f728f5cffb",
   "images/banque/repas-001.jpg": "15a117f4-4f24-4032-8cff-6c908129465a"
@@ -357,130 +357,13 @@
     "y": 0.5
    },
    "en": {
-    "nom": "photographing your meals",
-    "accroche": "your camera roll, but _useful_",
+    "nom": "looking at your plate",
+    "accroche": "scroll your _meals_ instead",
     "colonne": [
-     "you get the same quick hit as scrolling, except now you learn something about your day",
-     "_pro tip_: i snap my plate with the calyra app and it estimates the calories and macros"
+     "you get the same quick hit as scrolling, except now you learn something about what you eat",
+     "i snap my plate with the calyra app and look at the protein, carbs and fat instead of reels"
     ],
-    "chute": "snap every plate for one week, then look back"
-   },
-   "de": {
-    "nom": "das essen fotografieren",
-    "accroche": "deine galerie, aber _nützlich_",
-    "colonne": [
-     "du bekommst denselben schnellen kick wie beim scrollen, nur lernst du dabei etwas über deinen tag",
-     "_pro tipp_: ich fotografiere meinen teller mit der calyra-app, sie schätzt kalorien und makros"
-    ],
-    "chute": "fotografiere eine woche lang jeden teller und schau zurück"
-   },
-   "bg": {
-    "nom": "да снимаш храната си",
-    "accroche": "галерията ти, но _полезна_",
-    "colonne": [
-     "получаваш същия бърз удар като при скролване, само че научаваш нещо за деня си",
-     "_съвет_: снимам чинията си с приложението calyra и то оценява калориите и макросите"
-    ],
-    "chute": "снимай всяка чиния една седмица, после погледни назад"
-   },
-   "ro": {
-    "nom": "să-ți fotografiezi mesele",
-    "accroche": "galeria ta, dar _utilă_",
-    "colonne": [
-     "primești același mic impuls ca la scroll, doar că acum afli ceva despre ziua ta",
-     "_sfat_: îmi fotografiez farfuria cu aplicația calyra și ea estimează caloriile și macro-urile"
-    ],
-    "chute": "fotografiază fiecare farfurie o săptămână, apoi uită-te înapoi"
-   },
-   "hu": {
-    "nom": "ételeid fotózása",
-    "accroche": "a galériád, de _hasznosan_",
-    "colonne": [
-     "ugyanazt a gyors löketet kapod, mint görgetéskor, csak most tanulsz valamit a napodról",
-     "_pro tip_: lefotózom a tányérom a calyra alkalmazással, és megbecsüli a kalóriákat és a makrókat"
-    ],
-    "chute": "egy hétig fotózz le minden tányért, aztán nézd vissza"
-   },
-   "sr": {
-    "nom": "slikanje obroka",
-    "accroche": "tvoja galerija, ali _korisna_",
-    "colonne": [
-     "dobiješ isti brzi podsticaj kao od skrolovanja, samo sad naučiš nešto o svom danu",
-     "_pro tip_: slikam tanjir aplikacijom calyra i ona proceni kalorije i makroe"
-    ],
-    "chute": "slikaj svaki tanjir nedelju dana, pa pogledaj unazad"
-   },
-   "pt-BR": {
-    "nom": "fotografar suas refeições",
-    "accroche": "sua galeria, mas _útil_",
-    "colonne": [
-     "você ganha o mesmo estímulo rápido de rolar a tela, só que aprende algo sobre o seu dia",
-     "_dica_: eu fotografo meu prato com o app calyra e ele estima as calorias e os macros"
-    ],
-    "chute": "fotografe todo prato por uma semana e depois reveja"
-   },
-   "fr": {
-    "nom": "photographier ses repas",
-    "accroche": "ta galerie, mais _utile_",
-    "colonne": [
-     "le même petit shoot que le scroll, sauf que là tu apprends un truc sur ta journée",
-     "_petite astuce_: je photographie mon assiette avec l'appli calyra, elle estime calories et macros"
-    ],
-    "chute": "photographie chaque assiette une semaine, puis regarde"
-   },
-   "it": {
-    "nom": "fotografare i pasti",
-    "accroche": "il rullino, ma _utile_",
-    "colonne": [
-     "la stessa piccola scarica dello scroll, solo che impari qualcosa sulla tua giornata",
-     "_piccolo consiglio_: fotografo il piatto con l'app calyra e lei stima calorie e macro"
-    ],
-    "chute": "fotografa ogni piatto per una settimana, poi riguarda"
-   },
-   "es-419": {
-    "nom": "fotografiar tus comidas",
-    "accroche": "tu galería, pero _útil_",
-    "colonne": [
-     "es el mismo golpe rápido del scroll, pero ahora aprendes algo de tu día",
-     "_tip extra_: le tomo foto a mi plato con la app calyra y estima las calorías y los macros"
-    ],
-    "chute": "fotografía cada plato una semana y luego revisa"
-   },
-   "el": {
-    "nom": "φωτογραφίζω τα γεύματα",
-    "accroche": "η γκαλερί σου, αλλά _χρήσιμη_",
-    "colonne": [
-     "το ίδιο γρήγορο χτύπημα με το scroll, μόνο που μαθαίνεις κάτι για τη μέρα σου",
-     "_μικρό tip_: φωτογραφίζω το πιάτο μου με την εφαρμογή calyra και εκτιμά θερμίδες και μακρο"
-    ],
-    "chute": "φωτογράφιζε κάθε πιάτο μια εβδομάδα, μετά δες"
-   },
-   "tr": {
-    "nom": "yemeklerinin fotoğrafını çekmek",
-    "accroche": "galerin, ama _işe_ _yarar_",
-    "colonne": [
-     "kaydırmaktaki o hızlı keyfi alırsın, ama bu sefer günün hakkında bir şey öğrenirsin",
-     "_ipucu_: tabağımı calyra uygulamasıyla çekiyorum, kalori ve makroları tahmin ediyor"
-    ],
-    "chute": "bir hafta her tabağı çek, sonra geriye bak"
-   },
-   "lv": {
-    "nom": "maltīšu fotografēšana",
-    "accroche": "tava galerija, bet _noderīga_",
-    "colonne": [
-     "tu saņem to pašu ātro prieku kā skrollējot, tikai tagad uzzini ko par savu dienu",
-     "_padoms_: es nofotografēju šķīvi lietotnē calyra, un tā novērtē kalorijas un makro"
-    ],
-    "chute": "nedēļu fotografē katru šķīvi, tad paskaties atpakaļ"
-   },
-   "cs": {
-    "nom": "fotit svoje jídla",
-    "accroche": "tvoje galerie, ale _užitečná_",
-    "colonne": [
-     "dostaneš stejný rychlý zásah jako při scrollování, jen se teď dozvíš něco o svém dni",
-     "_tip_: fotím si talíř v aplikaci calyra a ona odhadne kalorie a makra"
-    ],
-    "chute": "týden foť každý talíř, pak se podívej zpět"
+    "chute": "one week of plates teaches you a lot"
    }
   },
   {

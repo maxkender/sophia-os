@@ -29,7 +29,7 @@
   "titre": "original sound",
   "url": "https://www.tiktok.com/music/original-sound-7695559841083427592"
  },
- "notes": "Full test (pas de post source) : « 10/10 hobbies to start in your 20s if you have adhd », une accroche jamais faite chez nous, au format « 10/10 … if you have adhd » de @traceygreen589 (sa famille à 705 k, 532 k, 169 k). Slide Atala sur une photo de course de la banque (705e766c), slide Artura sur un tableau ou un musée de la banque (040ef31e), cta A pour les deux. Les autres loisirs en Seedream. · 01/12 : la slide Atala devient une slide Calyra (#3, « learning five meals », photo de repas de la banque 2a3d6c52, cta Calyra A).",
+ "notes": "Full test (pas de post source) : « 10/10 hobbies to start in your 20s if you have adhd », une accroche jamais faite chez nous, au format « 10/10 … if you have adhd » de @traceygreen589 (sa famille à 705 k, 532 k, 169 k). Slide Atala sur une photo de course de la banque (705e766c), slide Artura sur un tableau ou un musée de la banque (040ef31e), cta A pour les deux. Les autres loisirs en Seedream. · 01/12 : la slide Atala devient une slide Calyra (« learning to eat well », angle « manger plus sain, comprendre son assiette » d'Adrien, photo de repas de la banque, sans logo ni « pro tip »).",
  "banque": {
   "images/banque/a-trois.jpg": "040ef31e-2a48-4544-801c-c9dd135108b4",
   "images/banque/repas-017.jpg": "2a3d6c52-69a9-43ac-ac7b-6df5a9504104"
@@ -173,130 +173,13 @@
     "y": 0.5
    },
    "en": {
-    "nom": "learning five meals",
+    "nom": "learning to eat well",
     "accroche": "the skill you'll _use forever_",
     "colonne": [
-     "five recipes you know by heart remove the 'what do i eat' spiral every single night",
-     "_pro tip_: i snap my plate with the calyra app and it estimates the calories and macros"
+     "knowing what's in your food is something you learn once and use every single day after",
+     "the calyra app taught me more about protein in a month than years of guessing"
     ],
-    "chute": "learn one a week, then you're done in a month"
-   },
-   "de": {
-    "nom": "fünf gerichte lernen",
-    "accroche": "die fähigkeit, die du _für immer brauchst_",
-    "colonne": [
-     "fünf rezepte, die du auswendig kannst, beenden jeden abend das „was esse ich“-karussell",
-     "_pro tipp_: ich fotografiere meinen teller mit der calyra-app, sie schätzt kalorien und makros"
-    ],
-    "chute": "lern eins pro woche, in einem monat bist du fertig"
-   },
-   "bg": {
-    "nom": "да научиш пет ястия",
-    "accroche": "умението, което ще _ползваш винаги_",
-    "colonne": [
-     "пет рецепти наизуст спират въртележката „какво да ям“ всяка вечер",
-     "_съвет_: снимам чинията си с приложението calyra и то оценява калориите и макросите"
-    ],
-    "chute": "по една на седмица и за месец си готов"
-   },
-   "ro": {
-    "nom": "să înveți cinci feluri",
-    "accroche": "abilitatea pe care o _folosești mereu_",
-    "colonne": [
-     "cinci rețete știute pe de rost opresc spirala „ce mănânc” în fiecare seară",
-     "_sfat_: îmi fotografiez farfuria cu aplicația calyra și ea estimează caloriile și macro-urile"
-    ],
-    "chute": "învață una pe săptămână și într-o lună ai terminat"
-   },
-   "hu": {
-    "nom": "öt étel megtanulása",
-    "accroche": "a tudás, amit _örökké használsz_",
-    "colonne": [
-     "öt fejből tudott recept megszünteti a „mit egyek” spirált minden egyes este",
-     "_pro tip_: lefotózom a tányérom a calyra alkalmazással, és megbecsüli a kalóriákat és a makrókat"
-    ],
-    "chute": "hetente egyet, és egy hónap alatt kész vagy"
-   },
-   "sr": {
-    "nom": "naučiti pet obroka",
-    "accroche": "veština koju ćeš _koristiti zauvek_",
-    "colonne": [
-     "pet recepata napamet uklanja spiralu „šta da jedem” svako veče",
-     "_pro tip_: slikam tanjir aplikacijom calyra i ona proceni kalorije i makroe"
-    ],
-    "chute": "nauči jedan nedeljno, i za mesec dana si gotov"
-   },
-   "pt-BR": {
-    "nom": "aprender cinco refeições",
-    "accroche": "a habilidade que você vai _usar sempre_",
-    "colonne": [
-     "cinco receitas de cor acabam com a espiral do 'o que eu como' toda noite",
-     "_dica_: eu fotografo meu prato com o app calyra e ele estima as calorias e os macros"
-    ],
-    "chute": "aprenda uma por semana e em um mês está pronto"
-   },
-   "fr": {
-    "nom": "apprendre cinq plats",
-    "accroche": "le savoir-faire _pour toujours_",
-    "colonne": [
-     "cinq recettes par cœur, c'est fini la spirale du « je mange quoi » tous les soirs",
-     "_petite astuce_: je photographie mon assiette avec l'appli calyra, elle estime calories et macros"
-    ],
-    "chute": "une par semaine, et en un mois c'est fait"
-   },
-   "it": {
-    "nom": "imparare cinque piatti",
-    "accroche": "l'abilità che _userai sempre_",
-    "colonne": [
-     "cinque ricette a memoria tolgono la spirale del «cosa mangio» ogni singola sera",
-     "_piccolo consiglio_: fotografo il piatto con l'app calyra e lei stima calorie e macro"
-    ],
-    "chute": "una a settimana, e in un mese hai finito"
-   },
-   "es-419": {
-    "nom": "aprender cinco comidas",
-    "accroche": "la habilidad que _usarás siempre_",
-    "colonne": [
-     "cinco recetas de memoria eliminan la espiral del «qué como» todas las noches",
-     "_tip extra_: le tomo foto a mi plato con la app calyra y estima las calorías y los macros"
-    ],
-    "chute": "aprende una por semana y en un mes ya está"
-   },
-   "el": {
-    "nom": "μαθαίνω πέντε φαγητά",
-    "accroche": "η δεξιότητα που _θα έχεις για πάντα_",
-    "colonne": [
-     "πέντε συνταγές απ' έξω σβήνουν το «τι να φάω» κάθε βράδυ",
-     "_μικρό tip_: φωτογραφίζω το πιάτο μου με την εφαρμογή calyra και εκτιμά θερμίδες και μακρο"
-    ],
-    "chute": "μία την εβδομάδα, σε έναν μήνα τελείωσες"
-   },
-   "tr": {
-    "nom": "beş yemek öğrenmek",
-    "accroche": "_ömür_ _boyu_ kullanacağın beceri",
-    "colonne": [
-     "ezbere bildiğin beş tarif her akşamki 'ne yesem' sarmalını bitirir",
-     "_ipucu_: tabağımı calyra uygulamasıyla çekiyorum, kalori ve makroları tahmin ediyor"
-    ],
-    "chute": "haftada bir tane öğren, bir ayda bitti"
-   },
-   "lv": {
-    "nom": "piecu maltīšu apgūšana",
-    "accroche": "prasme _uz_ _visu_ _mūžu_",
-    "colonne": [
-     "piecas receptes, ko zini no galvas, izbeidz 'ko lai ēd' spirāli katru vakaru",
-     "_padoms_: es nofotografēju šķīvi lietotnē calyra, un tā novērtē kalorijas un makro"
-    ],
-    "chute": "viena nedēļā, un mēneša laikā viss apgūts"
-   },
-   "cs": {
-    "nom": "naučit se pět jídel",
-    "accroche": "dovednost _na_ _celý_ _život_",
-    "colonne": [
-     "pět receptů nazpaměť ukončí každovečerní spirálu 'co budu jíst'",
-     "_tip_: fotím si talíř v aplikaci calyra a ona odhadne kalorie a makra"
-    ],
-    "chute": "jeden týdně a za měsíc je hotovo"
+    "chute": "learn five balanced meals, then you're set"
    }
   },
   {

@@ -29,7 +29,7 @@
   "titre": "original sound",
   "url": "https://www.tiktok.com/music/original-sound-7695559841083427592"
  },
- "notes": "Full test (pas de post source) : « 10/10 morning habits that actually work if you have adhd », une accroche jamais faite chez nous, au format « 10/10 … if you have adhd » de @traceygreen589 (sa famille à 705 k, 532 k, 169 k). Slide Atala sur une photo de course de la banque (5ecc8d18), slide Artura sur un tableau ou un musée de la banque (0a900463), cta B pour les deux. Les autres loisirs en Seedream. · 01/12 : la slide Atala devient une slide Calyra (#3, « a protein breakfast », photo de repas de la banque 0ad8cf7b, cta Calyra B).",
+ "notes": "Full test (pas de post source) : « 10/10 morning habits that actually work if you have adhd », une accroche jamais faite chez nous, au format « 10/10 … if you have adhd » de @traceygreen589 (sa famille à 705 k, 532 k, 169 k). Slide Atala sur une photo de course de la banque (5ecc8d18), slide Artura sur un tableau ou un musée de la banque (0a900463), cta B pour les deux. Les autres loisirs en Seedream. · 01/12 : la slide Atala devient une slide Calyra (« a protein breakfast », angle « manger plus sain, comprendre son assiette » d'Adrien, photo de repas de la banque, sans logo ni « pro tip »).",
  "banque": {
   "images/banque/a-aquarelle.jpg": "0a900463-f764-4091-98bb-6f21685eb8d5",
   "images/banque/repas-018.jpg": "0ad8cf7b-a220-45d6-80cf-b80ddf886f4c"
@@ -177,126 +177,9 @@
     "accroche": "a morning that _doesn't crash_",
     "colonne": [
      "protein early keeps you full longer, so you're not running on coffee and willpower by noon",
-     "_pro tip_: the calyra app estimates the calories and protein from one photo of my plate"
+     "i snapped my breakfasts with the calyra app and saw how little protein they had"
     ],
     "chute": "greek yogurt, berries, chia, done in two minutes"
-   },
-   "de": {
-    "nom": "ein protein-frühstück",
-    "accroche": "ein morgen _ohne absturz_",
-    "colonne": [
-     "protein am morgen hält länger satt, so läufst du mittags nicht nur auf kaffee und willenskraft",
-     "_pro tipp_: die calyra-app schätzt kalorien und protein aus einem foto meines tellers"
-    ],
-    "chute": "griechischer joghurt, beeren, chia, in zwei minuten fertig"
-   },
-   "bg": {
-    "nom": "протеинова закуска",
-    "accroche": "сутрин, която _не се срива_",
-    "colonne": [
-     "протеинът рано те държи сит по-дълго, така че до обед не караш само на кафе и воля",
-     "_съвет_: приложението calyra оценява калориите и протеина от една снимка на чинията ми"
-    ],
-    "chute": "гръцко кисело мляко, горски плодове, чиа, за две минути"
-   },
-   "ro": {
-    "nom": "un mic dejun proteic",
-    "accroche": "o dimineață care _nu se prăbușește_",
-    "colonne": [
-     "proteina de dimineață te ține sătul mai mult, așa că la prânz nu mergi doar pe cafea și voință",
-     "_sfat_: aplicația calyra estimează caloriile și proteinele dintr-o poză a farfuriei mele"
-    ],
-    "chute": "iaurt grecesc, fructe de pădure, chia, gata în două minute"
-   },
-   "hu": {
-    "nom": "fehérjés reggeli",
-    "accroche": "egy reggel, ami _nem omlik össze_",
-    "colonne": [
-     "a korai fehérje tovább tart jóllakottan, így délre nem csak kávén és akaraterőn mész",
-     "_pro tip_: a calyra alkalmazás egy fotóból megbecsüli a tányérom kalóriáit és fehérjéjét"
-    ],
-    "chute": "görög joghurt, bogyók, chia, két perc alatt"
-   },
-   "sr": {
-    "nom": "proteinski doručak",
-    "accroche": "jutro koje _ne pada_",
-    "colonne": [
-     "protein rano te drži sitim duže, pa do podneva ne guraš samo na kafi i volji",
-     "_pro tip_: aplikacija calyra proceni kalorije i proteine iz jedne slike mog tanjira"
-    ],
-    "chute": "grčki jogurt, bobice, čia, gotovo za dva minuta"
-   },
-   "pt-BR": {
-    "nom": "café da manhã com proteína",
-    "accroche": "uma manhã que _não despenca_",
-    "colonne": [
-     "proteína cedo te deixa saciado por mais tempo, sem viver de café e força de vontade até o meio-dia",
-     "_dica_: o app calyra estima as calorias e a proteína a partir de uma foto do meu prato"
-    ],
-    "chute": "iogurte grego, frutas vermelhas, chia, em dois minutos"
-   },
-   "fr": {
-    "nom": "un petit-déj protéiné",
-    "accroche": "un matin _sans coup de barre_",
-    "colonne": [
-     "des protéines tôt te calent plus longtemps, tu ne tiens pas au café et à la volonté jusqu'à midi",
-     "_petite astuce_: l'appli calyra estime calories et protéines avec une photo de mon assiette"
-    ],
-    "chute": "yaourt grec, fruits rouges, chia, prêt en deux minutes"
-   },
-   "it": {
-    "nom": "una colazione proteica",
-    "accroche": "una mattina _senza crollo_",
-    "colonne": [
-     "le proteine presto ti saziano più a lungo, non vai avanti a caffè e forza di volontà fino a pranzo",
-     "_piccolo consiglio_: l'app calyra stima calorie e proteine da una foto del mio piatto"
-    ],
-    "chute": "yogurt greco, frutti rossi, chia, pronto in due minuti"
-   },
-   "es-419": {
-    "nom": "un desayuno con proteína",
-    "accroche": "una mañana _sin bajón_",
-    "colonne": [
-     "la proteína temprano te llena más tiempo, así no llegas al mediodía a puro café y fuerza de voluntad",
-     "_tip extra_: la app calyra estima las calorías y la proteína con una foto de mi plato"
-    ],
-    "chute": "yogur griego, frutos rojos y chía en dos minutos"
-   },
-   "el": {
-    "nom": "πρωινό με πρωτεΐνη",
-    "accroche": "ένα πρωί _χωρίς πτώση_",
-    "colonne": [
-     "η πρωτεΐνη νωρίς σε χορταίνει πιο πολύ, δεν βγάζεις το μεσημέρι με καφέ και θέληση",
-     "_μικρό tip_: η εφαρμογή calyra εκτιμά θερμίδες και πρωτεΐνη από μία φωτό του πιάτου μου"
-    ],
-    "chute": "γιαούρτι, μούρα, chia, έτοιμο σε δύο λεπτά"
-   },
-   "tr": {
-    "nom": "proteinli kahvaltı",
-    "accroche": "_çökmeyen_ bir sabah",
-    "colonne": [
-     "erken protein seni daha uzun tok tutar, öğlene kadar kahve ve iradeyle yaşamazsın",
-     "_ipucu_: calyra uygulaması tabağımın tek fotoğrafından kalori ve proteini tahmin ediyor"
-    ],
-    "chute": "süzme yoğurt, meyve, chia, iki dakikada hazır"
-   },
-   "lv": {
-    "nom": "olbaltumvielu brokastis",
-    "accroche": "rīts, kas _nesabrūk_",
-    "colonne": [
-     "agra olbaltumviela ilgāk uztur sātu, tāpēc pusdienlaikā nedzīvo uz kafijas un gribasspēka",
-     "_padoms_: lietotne calyra novērtē kalorijas un olbaltumvielas no viena šķīvja foto"
-    ],
-    "chute": "grieķu jogurts, ogas, čia, gatavs divās minūtēs"
-   },
-   "cs": {
-    "nom": "bílkovinová snídaně",
-    "accroche": "ráno, které _nespadne_",
-    "colonne": [
-     "bílkoviny brzy ráno zasytí na déle, takže v poledne nejedeš na kafe a vůli",
-     "_tip_: aplikace calyra odhadne kalorie a bílkoviny z jedné fotky mého talíře"
-    ],
-    "chute": "řecký jogurt, ovoce, chia, hotovo za dvě minuty"
    }
   },
   {

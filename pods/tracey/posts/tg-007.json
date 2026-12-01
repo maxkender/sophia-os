@@ -29,7 +29,7 @@
   "titre": "original sound",
   "url": "https://www.tiktok.com/music/original-sound-7695559841083427592"
  },
- "notes": "Full test (pas de post source) : « 10/10 hobbies that cost nothing if you have adhd », une accroche jamais faite chez nous, au format « 10/10 … if you have adhd » de @traceygreen589 (sa famille à 705 k, 532 k, 169 k). Slide Atala sur une photo de course de la banque (09fe9c5b), slide Artura sur un tableau ou un musée de la banque (316730b2), cta A pour les deux. Les autres loisirs en Seedream. · 01/12 : la slide Atala devient une slide Calyra (#3, « cooking at home », photo de repas de la banque 0deeee71, cta Calyra A).",
+ "notes": "Full test (pas de post source) : « 10/10 hobbies that cost nothing if you have adhd », une accroche jamais faite chez nous, au format « 10/10 … if you have adhd » de @traceygreen589 (sa famille à 705 k, 532 k, 169 k). Slide Atala sur une photo de course de la banque (09fe9c5b), slide Artura sur un tableau ou un musée de la banque (316730b2), cta A pour les deux. Les autres loisirs en Seedream. · 01/12 : la slide Atala devient une slide Calyra (« eating healthier for less », angle « manger plus sain, comprendre son assiette » d'Adrien, photo de repas de la banque, sans logo ni « pro tip »).",
  "banque": {
   "images/banque/a-lune.jpg": "316730b2-c3b9-4e4d-b047-b02a2e6a024f",
   "images/banque/repas-007.jpg": "0deeee71-aab6-4539-aae6-70bd9b190b41"
@@ -173,130 +173,13 @@
     "y": 0.5
    },
    "en": {
-    "nom": "cooking at home",
-    "accroche": "the cheapest hobby that _feeds you_",
+    "nom": "eating healthier for less",
+    "accroche": "healthy food _doesn't cost_ more",
     "colonne": [
-     "you already have a kitchen, and following a recipe gives your brain a clear start and finish",
-     "_pro tip_: i snap my plate with the calyra app and it estimates the calories and macros"
+     "rice, beans and eggs are cheap and balanced, and knowing what's in them makes the habit stick",
+     "the calyra app showed me my cheapest dinner had more protein than my takeout"
     ],
     "chute": "rice, beans and eggs cost almost nothing"
-   },
-   "de": {
-    "nom": "zu hause kochen",
-    "accroche": "das billigste hobby, das _satt macht_",
-    "colonne": [
-     "eine küche hast du schon, und ein rezept gibt deinem kopf einen klaren anfang und ein ende",
-     "_pro tipp_: ich fotografiere meinen teller mit der calyra-app, sie schätzt kalorien und makros"
-    ],
-    "chute": "reis, bohnen und eier kosten fast nichts"
-   },
-   "bg": {
-    "nom": "готвене вкъщи",
-    "accroche": "най-евтиното хоби, което _те храни_",
-    "colonne": [
-     "кухня вече имаш, а рецептата дава на мозъка ясно начало и край",
-     "_съвет_: снимам чинията си с приложението calyra и то оценява калориите и макросите"
-    ],
-    "chute": "ориз, боб и яйца не струват почти нищо"
-   },
-   "ro": {
-    "nom": "gătitul acasă",
-    "accroche": "cel mai ieftin hobby care _te hrănește_",
-    "colonne": [
-     "bucătărie ai deja, iar o rețetă îi dă creierului un început și un final clar",
-     "_sfat_: îmi fotografiez farfuria cu aplicația calyra și ea estimează caloriile și macro-urile"
-    ],
-    "chute": "orezul, fasolea și ouăle nu costă aproape nimic"
-   },
-   "hu": {
-    "nom": "otthoni főzés",
-    "accroche": "a legolcsóbb hobbi, ami _jóllakat_",
-    "colonne": [
-     "konyhád már van, és a recept világos kezdetet és véget ad az agyadnak",
-     "_pro tip_: lefotózom a tányérom a calyra alkalmazással, és megbecsüli a kalóriákat és a makrókat"
-    ],
-    "chute": "rizs, bab és tojás szinte semmibe sem kerül"
-   },
-   "sr": {
-    "nom": "kuvanje kod kuće",
-    "accroche": "najjeftiniji hobi koji te _nahrani_",
-    "colonne": [
-     "kuhinju već imaš, a recept mozgu daje jasan početak i kraj",
-     "_pro tip_: slikam tanjir aplikacijom calyra i ona proceni kalorije i makroe"
-    ],
-    "chute": "pirinač, pasulj i jaja koštaju skoro ništa"
-   },
-   "pt-BR": {
-    "nom": "cozinhar em casa",
-    "accroche": "o hobby mais barato que _te alimenta_",
-    "colonne": [
-     "você já tem uma cozinha, e seguir uma receita dá ao cérebro um começo e um fim claros",
-     "_dica_: eu fotografo meu prato com o app calyra e ele estima as calorias e os macros"
-    ],
-    "chute": "arroz, feijão e ovos custam quase nada"
-   },
-   "fr": {
-    "nom": "cuisiner chez soi",
-    "accroche": "le loisir le moins cher qui _te nourrit_",
-    "colonne": [
-     "tu as déjà une cuisine, et une recette donne à ton cerveau un début et une fin clairs",
-     "_petite astuce_: je photographie mon assiette avec l'appli calyra, elle estime calories et macros"
-    ],
-    "chute": "riz, haricots et œufs ne coûtent presque rien"
-   },
-   "it": {
-    "nom": "cucinare a casa",
-    "accroche": "l'hobby più economico che _ti nutre_",
-    "colonne": [
-     "hai già una cucina, e una ricetta dà al cervello un inizio e una fine chiari",
-     "_piccolo consiglio_: fotografo il piatto con l'app calyra e lei stima calorie e macro"
-    ],
-    "chute": "riso, fagioli e uova non costano quasi nulla"
-   },
-   "es-419": {
-    "nom": "cocinar en casa",
-    "accroche": "el hobby más barato que _te alimenta_",
-    "colonne": [
-     "ya tienes cocina, y seguir una receta le da a tu cerebro un inicio y un final claros",
-     "_tip extra_: le tomo foto a mi plato con la app calyra y estima las calorías y los macros"
-    ],
-    "chute": "arroz, frijoles y huevos casi no cuestan nada"
-   },
-   "el": {
-    "nom": "μαγείρεμα στο σπίτι",
-    "accroche": "το πιο φθηνό χόμπι που _σε ταΐζει_",
-    "colonne": [
-     "έχεις ήδη κουζίνα, και μια συνταγή δίνει στον εγκέφαλο καθαρή αρχή και τέλος",
-     "_μικρό tip_: φωτογραφίζω το πιάτο μου με την εφαρμογή calyra και εκτιμά θερμίδες και μακρο"
-    ],
-    "chute": "ρύζι, φασόλια και αυγά δεν κοστίζουν σχεδόν τίποτα"
-   },
-   "tr": {
-    "nom": "evde yemek yapmak",
-    "accroche": "seni _doyuran_ en ucuz hobi",
-    "colonne": [
-     "zaten bir mutfağın var ve tarif takip etmek beynine net bir başlangıç ve bitiş verir",
-     "_ipucu_: tabağımı calyra uygulamasıyla çekiyorum, kalori ve makroları tahmin ediyor"
-    ],
-    "chute": "pirinç, fasulye ve yumurta neredeyse bedava"
-   },
-   "lv": {
-    "nom": "ēst gatavošana mājās",
-    "accroche": "lētākais hobijs, kas tevi _paēdina_",
-    "colonne": [
-     "virtuve tev jau ir, un recepte dod prātam skaidru sākumu un beigas",
-     "_padoms_: es nofotografēju šķīvi lietotnē calyra, un tā novērtē kalorijas un makro"
-    ],
-    "chute": "rīsi, pupiņas un olas maksā gandrīz neko"
-   },
-   "cs": {
-    "nom": "vaření doma",
-    "accroche": "nejlevnější koníček, který tě _nasytí_",
-    "colonne": [
-     "kuchyň už máš a recept dává mozku jasný začátek a konec",
-     "_tip_: fotím si talíř v aplikaci calyra a ona odhadne kalorie a makra"
-    ],
-    "chute": "rýže, fazole a vajíčka nestojí skoro nic"
    }
   },
   {

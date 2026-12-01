@@ -37,7 +37,7 @@
   "titre": "original sound",
   "url": "https://www.tiktok.com/music/original-sound-7695559841083427592"
  },
- "notes": "Full test (pas de post source) : « 5 tiny things that quietly help an adhd brain focus », une accroche jamais faite chez nous, au ton de @traceygreen589 (ses listes « 5 signs… », « 10/10 habits… »). Photo « lecture » reprise de tg-016. Couverture : une IRM neuve (irm-037). Slide Atala sur une photo de course de la banque (5cfbcf1b), slide Artura sur un tableau ou un musée de la banque (6dd6a585), cta B pour les deux. Les autres en Seedream. · 01/12 : la slide Atala devient une slide Calyra (#3, « a real lunch », photo de repas de la banque 11078157, cta Calyra A).",
+ "notes": "Full test (pas de post source) : « 5 tiny things that quietly help an adhd brain focus », une accroche jamais faite chez nous, au ton de @traceygreen589 (ses listes « 5 signs… », « 10/10 habits… »). Photo « lecture » reprise de tg-016. Couverture : une IRM neuve (irm-037). Slide Atala sur une photo de course de la banque (5cfbcf1b), slide Artura sur un tableau ou un musée de la banque (6dd6a585), cta B pour les deux. Les autres en Seedream. · 01/12 : la slide Atala devient une slide Calyra (« a balanced lunch », angle « manger plus sain, comprendre son assiette » d'Adrien, photo de repas de la banque, sans logo ni « pro tip »).",
  "banque": {
   "images/banque/a-zeus.jpg": "6dd6a585-f141-488e-994e-1191e6be87f6",
   "images/banque/repas-037.jpg": "11078157-9f04-4d68-967a-8a2a827a00d8"
@@ -229,130 +229,13 @@
     "y": 0.5
    },
    "en": {
-    "nom": "a real lunch",
+    "nom": "a balanced lunch",
     "accroche": "not chips at _your desk_",
     "colonne": [
      "a meal with protein keeps your energy flat instead of spiking and crashing mid-afternoon",
-     "_pro tip_: i snap my plate with the calyra app and it estimates the calories and macros"
+     "i snap my lunch with the calyra app and check it has enough protein"
     ],
     "chute": "a bowl you can eat in ten minutes away from the screen"
-   },
-   "de": {
-    "nom": "ein echtes mittagessen",
-    "accroche": "keine chips _am schreibtisch_",
-    "colonne": [
-     "eine mahlzeit mit protein hält deine energie gleichmäßig, statt am nachmittag zu steigen und abzustürzen",
-     "_pro tipp_: ich fotografiere meinen teller mit der calyra-app, sie schätzt kalorien und makros"
-    ],
-    "chute": "eine bowl, in zehn minuten gegessen, weg vom bildschirm"
-   },
-   "bg": {
-    "nom": "истински обяд",
-    "accroche": "не чипс _на бюрото_",
-    "colonne": [
-     "храна с протеин държи енергията ти равна, вместо да скача и да се срива следобед",
-     "_съвет_: снимам чинията си с приложението calyra и то оценява калориите и макросите"
-    ],
-    "chute": "купа, която изяждаш за десет минути далеч от екрана"
-   },
-   "ro": {
-    "nom": "un prânz adevărat",
-    "accroche": "nu chipsuri _la birou_",
-    "colonne": [
-     "o masă cu proteină îți ține energia constantă în loc să urce și să cadă după-amiaza",
-     "_sfat_: îmi fotografiez farfuria cu aplicația calyra și ea estimează caloriile și macro-urile"
-    ],
-    "chute": "un bol pe care îl mănânci în zece minute, departe de ecran"
-   },
-   "hu": {
-    "nom": "egy igazi ebéd",
-    "accroche": "nem chips _az asztalodnál_",
-    "colonne": [
-     "egy fehérjés étel egyenletesen tartja az energiád, nem ugrik meg és zuhan délután",
-     "_pro tip_: lefotózom a tányérom a calyra alkalmazással, és megbecsüli a kalóriákat és a makrókat"
-    ],
-    "chute": "egy tál, amit tíz perc alatt megeszel a képernyőtől távol"
-   },
-   "sr": {
-    "nom": "pravi ručak",
-    "accroche": "ne čips _za stolom_",
-    "colonne": [
-     "obrok sa proteinom drži energiju ravnom umesto da skače i pada popodne",
-     "_pro tip_: slikam tanjir aplikacijom calyra i ona proceni kalorije i makroe"
-    ],
-    "chute": "činija koju pojedeš za deset minuta, daleko od ekrana"
-   },
-   "pt-BR": {
-    "nom": "um almoço real",
-    "accroche": "não salgadinho _na sua mesa_",
-    "colonne": [
-     "uma refeição com proteína mantém a energia estável em vez de subir e cair à tarde",
-     "_dica_: eu fotografo meu prato com o app calyra e ele estima as calorias e os macros"
-    ],
-    "chute": "uma tigela para comer em dez minutos longe da tela"
-   },
-   "fr": {
-    "nom": "un vrai déjeuner",
-    "accroche": "pas des chips _au bureau_",
-    "colonne": [
-     "un repas avec des protéines garde ton énergie stable au lieu du pic et du crash de l'après-midi",
-     "_petite astuce_: je photographie mon assiette avec l'appli calyra, elle estime calories et macros"
-    ],
-    "chute": "un bol qui se mange en dix minutes, loin de l'écran"
-   },
-   "it": {
-    "nom": "un vero pranzo",
-    "accroche": "non patatine _alla scrivania_",
-    "colonne": [
-     "un pasto con proteine tiene l'energia stabile invece di picchi e crolli nel pomeriggio",
-     "_piccolo consiglio_: fotografo il piatto con l'app calyra e lei stima calorie e macro"
-    ],
-    "chute": "una bowl da mangiare in dieci minuti, lontano dallo schermo"
-   },
-   "es-419": {
-    "nom": "un almuerzo de verdad",
-    "accroche": "no papitas _en tu escritorio_",
-    "colonne": [
-     "una comida con proteína mantiene tu energía estable en vez de subir y caer en la tarde",
-     "_tip extra_: le tomo foto a mi plato con la app calyra y estima las calorías y los macros"
-    ],
-    "chute": "un bowl para comer en diez minutos lejos de la pantalla"
-   },
-   "el": {
-    "nom": "ένα κανονικό μεσημεριανό",
-    "accroche": "όχι πατατάκια _στο γραφείο_",
-    "colonne": [
-     "ένα γεύμα με πρωτεΐνη κρατά την ενέργεια σταθερή αντί για άνοδο και πτώση το απόγευμα",
-     "_μικρό tip_: φωτογραφίζω το πιάτο μου με την εφαρμογή calyra και εκτιμά θερμίδες και μακρο"
-    ],
-    "chute": "ένα μπολ σε δέκα λεπτά, μακριά από την οθόνη"
-   },
-   "tr": {
-    "nom": "gerçek bir öğle yemeği",
-    "accroche": "_masanda_ cips değil",
-    "colonne": [
-     "proteinli bir öğün enerjini öğleden sonra fırlayıp çökmek yerine dengede tutar",
-     "_ipucu_: tabağımı calyra uygulamasıyla çekiyorum, kalori ve makroları tahmin ediyor"
-    ],
-    "chute": "ekrandan uzakta on dakikada yiyebileceğin bir kase"
-   },
-   "lv": {
-    "nom": "īstas pusdienas",
-    "accroche": "nevis čipsi _pie_ _galda_",
-    "colonne": [
-     "maltīte ar olbaltumvielām notur enerģiju vienmērīgu, nevis lēcienos un kritienos pēcpusdienā",
-     "_padoms_: es nofotografēju šķīvi lietotnē calyra, un tā novērtē kalorijas un makro"
-    ],
-    "chute": "bļoda, ko apēd desmit minūtēs prom no ekrāna"
-   },
-   "cs": {
-    "nom": "pořádný oběd",
-    "accroche": "ne chipsy _u_ _stolu_",
-    "colonne": [
-     "jídlo s bílkovinami drží energii v klidu místo výkyvů a pádu odpoledne",
-     "_tip_: fotím si talíř v aplikaci calyra a ona odhadne kalorie a makra"
-    ],
-    "chute": "miska, kterou sníš za deset minut mimo obrazovku"
    }
   },
   {

@@ -29,7 +29,7 @@
   "titre": "original sound",
   "url": "https://www.tiktok.com/music/original-sound-7695559841083427592"
  },
- "notes": "Full test (pas de post source) : « 10/10 outdoor hobbies that actually work if you have adhd », une accroche jamais faite chez nous, au format « 10/10 … if you have adhd » de @traceygreen589 (sa famille à 705 k, 532 k, 169 k). Slide Atala sur une photo de course de la banque (2344439a), slide Artura sur un tableau ou un musée de la banque (7f72d967), cta A pour les deux. Les autres loisirs en Seedream. · 01/12 : la slide Atala devient une slide Calyra (#3, « packing a lunch outside », photo de repas de la banque 118fd63a, cta Calyra A).",
+ "notes": "Full test (pas de post source) : « 10/10 outdoor hobbies that actually work if you have adhd », une accroche jamais faite chez nous, au format « 10/10 … if you have adhd » de @traceygreen589 (sa famille à 705 k, 532 k, 169 k). Slide Atala sur une photo de course de la banque (2344439a), slide Artura sur un tableau ou un musée de la banque (7f72d967), cta A pour les deux. Les autres loisirs en Seedream. · 01/12 : la slide Atala devient une slide Calyra (« a healthy lunch outside », angle « manger plus sain, comprendre son assiette » d'Adrien, photo de repas de la banque, sans logo ni « pro tip »).",
  "banque": {
   "images/banque/a-lampadaire.jpg": "7f72d967-1ecd-4525-8cbd-90fb0c5cc1f0",
   "images/banque/repas-013.jpg": "118fd63a-ebed-4575-9bd2-ab8285fbd8f6"
@@ -173,130 +173,13 @@
     "y": 0.5
    },
    "en": {
-    "nom": "packing a lunch outside",
+    "nom": "a healthy lunch outside",
     "accroche": "the picnic is _the hobby_",
     "colonne": [
-     "eating outside away from a desk gives your brain a real break instead of a half one",
-     "_pro tip_: i snap my plate with the calyra app and it estimates the calories and macros"
+     "eating outside away from a desk gives your brain a real break and your body a real meal",
+     "i snap my lunch with the calyra app before i eat, it takes two seconds"
     ],
     "chute": "a bowl, a fork, and the nearest bench"
-   },
-   "de": {
-    "nom": "mittagessen draußen",
-    "accroche": "das picknick ist _das hobby_",
-    "colonne": [
-     "draußen essen, weg vom schreibtisch, gibt deinem gehirn eine echte pause statt einer halben",
-     "_pro tipp_: ich fotografiere meinen teller mit der calyra-app, sie schätzt kalorien und makros"
-    ],
-    "chute": "eine schüssel, eine gabel und die nächste bank"
-   },
-   "bg": {
-    "nom": "обяд навън",
-    "accroche": "пикникът е _хобито_",
-    "colonne": [
-     "да ядеш навън, далеч от бюрото, дава на мозъка истинска почивка, а не половин",
-     "_съвет_: снимам чинията си с приложението calyra и то оценява калориите и макросите"
-    ],
-    "chute": "купа, вилица и най-близката пейка"
-   },
-   "ro": {
-    "nom": "prânzul afară",
-    "accroche": "picnicul e _hobby-ul_",
-    "colonne": [
-     "să mănânci afară, departe de birou, îi dă creierului o pauză reală, nu pe jumătate",
-     "_sfat_: îmi fotografiez farfuria cu aplicația calyra și ea estimează caloriile și macro-urile"
-    ],
-    "chute": "un bol, o furculiță și cea mai apropiată bancă"
-   },
-   "hu": {
-    "nom": "ebéd a szabadban",
-    "accroche": "a piknik _maga a hobbi_",
-    "colonne": [
-     "ha az asztaltól távol, kint eszel, az agyad igazi szünetet kap, nem csak félig",
-     "_pro tip_: lefotózom a tányérom a calyra alkalmazással, és megbecsüli a kalóriákat és a makrókat"
-    ],
-    "chute": "egy tál, egy villa és a legközelebbi pad"
-   },
-   "sr": {
-    "nom": "ručak napolju",
-    "accroche": "piknik je _sam hobi_",
-    "colonne": [
-     "kad jedeš napolju, daleko od stola, mozak dobije pravu pauzu umesto pola pauze",
-     "_pro tip_: slikam tanjir aplikacijom calyra i ona proceni kalorije i makroe"
-    ],
-    "chute": "činija, viljuška i najbliža klupa"
-   },
-   "pt-BR": {
-    "nom": "almoçar ao ar livre",
-    "accroche": "o piquenique é _o hobby_",
-    "colonne": [
-     "comer fora, longe da mesa de trabalho, dá ao cérebro uma pausa inteira, não meia",
-     "_dica_: eu fotografo meu prato com o app calyra e ele estima as calorias e os macros"
-    ],
-    "chute": "uma tigela, um garfo e o banco mais próximo"
-   },
-   "fr": {
-    "nom": "un déj dehors",
-    "accroche": "le pique-nique, _c'est le loisir_",
-    "colonne": [
-     "manger dehors, loin du bureau, offre à ton cerveau une vraie pause au lieu d'une demi",
-     "_petite astuce_: je photographie mon assiette avec l'appli calyra, elle estime calories et macros"
-    ],
-    "chute": "un bol, une fourchette et le banc le plus proche"
-   },
-   "it": {
-    "nom": "un pranzo all'aperto",
-    "accroche": "il picnic _è l'hobby_",
-    "colonne": [
-     "mangiare fuori, lontano dalla scrivania, dà al cervello una pausa vera e non a metà",
-     "_piccolo consiglio_: fotografo il piatto con l'app calyra e lei stima calorie e macro"
-    ],
-    "chute": "una ciotola, una forchetta e la panchina più vicina"
-   },
-   "es-419": {
-    "nom": "almorzar afuera",
-    "accroche": "el picnic _es el hobby_",
-    "colonne": [
-     "comer afuera, lejos del escritorio, le da a tu cerebro un descanso real y no a medias",
-     "_tip extra_: le tomo foto a mi plato con la app calyra y estima las calorías y los macros"
-    ],
-    "chute": "un tazón, un tenedor y la banca más cercana"
-   },
-   "el": {
-    "nom": "μεσημεριανό έξω",
-    "accroche": "το πικνίκ _είναι το χόμπι_",
-    "colonne": [
-     "το φαγητό έξω, μακριά από το γραφείο, δίνει στον εγκέφαλο αληθινό διάλειμμα",
-     "_μικρό tip_: φωτογραφίζω το πιάτο μου με την εφαρμογή calyra και εκτιμά θερμίδες και μακρο"
-    ],
-    "chute": "ένα μπολ, ένα πιρούνι και το πιο κοντινό παγκάκι"
-   },
-   "tr": {
-    "nom": "dışarıda öğle yemeği",
-    "accroche": "_piknik_ hobinin _kendisi_",
-    "colonne": [
-     "masadan uzakta, dışarıda yemek beynine yarım değil gerçek bir mola verir",
-     "_ipucu_: tabağımı calyra uygulamasıyla çekiyorum, kalori ve makroları tahmin ediyor"
-    ],
-    "chute": "bir kase, bir çatal ve en yakın bank"
-   },
-   "lv": {
-    "nom": "pusdienas ārā",
-    "accroche": "pikniks _ir_ _hobijs_",
-    "colonne": [
-     "ēšana ārā, prom no galda, dod prātam īstu pauzi, nevis pusi",
-     "_padoms_: es nofotografēju šķīvi lietotnē calyra, un tā novērtē kalorijas un makro"
-    ],
-    "chute": "bļoda, dakša un tuvākais soliņš"
-   },
-   "cs": {
-    "nom": "oběd venku",
-    "accroche": "piknik _je_ _ten_ _koníček_",
-    "colonne": [
-     "jídlo venku, daleko od stolu, dá mozku opravdovou pauzu místo poloviční",
-     "_tip_: fotím si talíř v aplikaci calyra a ona odhadne kalorie a makra"
-    ],
-    "chute": "miska, vidlička a nejbližší lavička"
    }
   },
   {

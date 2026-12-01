@@ -37,7 +37,7 @@
   "titre": "original sound",
   "url": "https://www.tiktok.com/music/original-sound-7695559841083427592"
  },
- "notes": "Full test (pas de post source) : « 5 sunday resets for a scattered brain », une accroche jamais faite chez nous, au ton de @traceygreen589 (ses listes de 5). Couverture : une IRM neuve (irm-038). Slide Atala sur une photo de course de la banque (499b4f60), slide Artura sur un tableau ou un musée de la banque (96ee3a56), cta A pour les deux. Les autres en Seedream. · 01/12 : la slide Atala devient une slide Calyra (#3, « planning the week's meals », photo de repas de la banque 0966c717, cta Calyra B).",
+ "notes": "Full test (pas de post source) : « 5 sunday resets for a scattered brain », une accroche jamais faite chez nous, au ton de @traceygreen589 (ses listes de 5). Couverture : une IRM neuve (irm-038). Slide Atala sur une photo de course de la banque (499b4f60), slide Artura sur un tableau ou un musée de la banque (96ee3a56), cta A pour les deux. Les autres en Seedream. · 01/12 : la slide Atala devient une slide Calyra (« planning healthy meals », angle « manger plus sain, comprendre son assiette » d'Adrien, photo de repas de la banque, sans logo ni « pro tip »).",
  "banque": {
   "images/banque/a-cherubin.jpg": "96ee3a56-2fc0-482a-9df0-737e47e70841",
   "images/banque/repas-038.jpg": "0966c717-c2f9-4d45-8ae5-7223a8ec76d9"
@@ -229,130 +229,13 @@
     "y": 0.5
    },
    "en": {
-    "nom": "planning the week's meals",
+    "nom": "planning healthy meals",
     "accroche": "sunday is _menu day_",
     "colonne": [
-     "deciding your meals once takes a whole category of choices off the busy days",
-     "_pro tip_: the calyra app estimates the calories and protein from one photo of my plate"
+     "deciding balanced meals once takes a whole category of choices off the busy days",
+     "i plan around what the calyra app showed me: more protein, more vegetables"
     ],
     "chute": "write five dinners, shop once, done"
-   },
-   "de": {
-    "nom": "die mahlzeiten der woche planen",
-    "accroche": "sonntag ist _menütag_",
-    "colonne": [
-     "einmal über die mahlzeiten entscheiden nimmt den vollen tagen eine ganze kategorie an entscheidungen ab",
-     "_pro tipp_: die calyra-app schätzt kalorien und protein aus einem foto meines tellers"
-    ],
-    "chute": "fünf abendessen aufschreiben, einmal einkaufen, fertig"
-   },
-   "bg": {
-    "nom": "план за храната за седмицата",
-    "accroche": "неделята е _ден за меню_",
-    "colonne": [
-     "да решиш храната веднъж маха цяла категория избори от натоварените дни",
-     "_съвет_: приложението calyra оценява калориите и протеина от една снимка на чинията ми"
-    ],
-    "chute": "напиши пет вечери, пазарувай веднъж, готово"
-   },
-   "ro": {
-    "nom": "să-ți planifici mesele săptămânii",
-    "accroche": "duminica e _ziua meniului_",
-    "colonne": [
-     "să decizi mesele o dată scoate o categorie întreagă de alegeri din zilele aglomerate",
-     "_sfat_: aplicația calyra estimează caloriile și proteinele dintr-o poză a farfuriei mele"
-    ],
-    "chute": "scrie cinci cine, cumpărături o dată, gata"
-   },
-   "hu": {
-    "nom": "a heti menü megtervezése",
-    "accroche": "a vasárnap _menünap_",
-    "colonne": [
-     "ha egyszer döntesz az ételekről, a sűrű napokon egy egész választáskör eltűnik",
-     "_pro tip_: a calyra alkalmazás egy fotóból megbecsüli a tányérom kalóriáit és fehérjéjét"
-    ],
-    "chute": "írj fel öt vacsorát, vásárolj egyszer, kész"
-   },
-   "sr": {
-    "nom": "planiranje obroka za nedelju",
-    "accroche": "nedelja je _dan za meni_",
-    "colonne": [
-     "kad jednom odlučiš o obrocima, nestaje cela grupa izbora u zauzetim danima",
-     "_pro tip_: aplikacija calyra proceni kalorije i proteine iz jedne slike mog tanjira"
-    ],
-    "chute": "zapiši pet večera, kupi jednom, gotovo"
-   },
-   "pt-BR": {
-    "nom": "planejar as refeições da semana",
-    "accroche": "domingo é _dia de cardápio_",
-    "colonne": [
-     "decidir as refeições uma vez tira uma categoria inteira de escolhas dos dias corridos",
-     "_dica_: o app calyra estima as calorias e a proteína a partir de uma foto do meu prato"
-    ],
-    "chute": "escreva cinco jantares, compre uma vez, pronto"
-   },
-   "fr": {
-    "nom": "prévoir les repas",
-    "accroche": "le dimanche, _jour du menu_",
-    "colonne": [
-     "choisir tes repas une fois retire toute une catégorie de choix des jours chargés",
-     "_petite astuce_: l'appli calyra estime calories et protéines avec une photo de mon assiette"
-    ],
-    "chute": "écris cinq dîners, une seule course, terminé"
-   },
-   "it": {
-    "nom": "pianificare i pasti",
-    "accroche": "la domenica è _il giorno del menu_",
-    "colonne": [
-     "decidere i pasti una volta toglie un'intera categoria di scelte dai giorni pieni",
-     "_piccolo consiglio_: l'app calyra stima calorie e proteine da una foto del mio piatto"
-    ],
-    "chute": "scrivi cinque cene, una spesa sola, fatto"
-   },
-   "es-419": {
-    "nom": "planear las comidas",
-    "accroche": "el domingo es _día de menú_",
-    "colonne": [
-     "decidir tus comidas una vez quita una categoría entera de decisiones en los días llenos",
-     "_tip extra_: la app calyra estima las calorías y la proteína con una foto de mi plato"
-    ],
-    "chute": "escribe cinco cenas, compra una vez, listo"
-   },
-   "el": {
-    "nom": "σχεδιάζω τα γεύματα",
-    "accroche": "η κυριακή είναι _μέρα μενού_",
-    "colonne": [
-     "να αποφασίσεις τα γεύματα μία φορά βγάζει μια ολόκληρη κατηγορία επιλογών από τις γεμάτες μέρες",
-     "_μικρό tip_: η εφαρμογή calyra εκτιμά θερμίδες και πρωτεΐνη από μία φωτό του πιάτου μου"
-    ],
-    "chute": "γράψε πέντε δείπνα, ψώνισε μία φορά, τέλος"
-   },
-   "tr": {
-    "nom": "haftanın yemeklerini planlamak",
-    "accroche": "pazar _menü_ _günü_",
-    "colonne": [
-     "yemeklerine bir kez karar vermek yoğun günlerden koca bir seçim kategorisini kaldırır",
-     "_ipucu_: calyra uygulaması tabağımın tek fotoğrafından kalori ve proteini tahmin ediyor"
-    ],
-    "chute": "beş akşam yemeği yaz, bir kez alışveriş yap, bitti"
-   },
-   "lv": {
-    "nom": "nedēļas maltīšu plānošana",
-    "accroche": "svētdiena ir _ēdienkartes_ _diena_",
-    "colonne": [
-     "izlemjot maltītes vienreiz, noņem veselu izvēļu kategoriju no aizņemtajām dienām",
-     "_padoms_: lietotne calyra novērtē kalorijas un olbaltumvielas no viena šķīvja foto"
-    ],
-    "chute": "piecas vakariņas uz papīra, viens iepirkums, gatavs"
-   },
-   "cs": {
-    "nom": "plánování jídel na týden",
-    "accroche": "neděle je _den_ _menu_",
-    "colonne": [
-     "rozhodnout o jídlech jednou ubere rušným dnům celou kategorii voleb",
-     "_tip_: aplikace calyra odhadne kalorie a bílkoviny z jedné fotky mého talíře"
-    ],
-    "chute": "napiš pět večeří, nakup jednou, hotovo"
    }
   },
   {

@@ -37,7 +37,7 @@
   "titre": "original sound",
   "url": "https://www.tiktok.com/music/original-sound-7695559841083427592"
  },
- "notes": "Full test (pas de post source) : « 5 things to do when your brain feels foggy », une accroche jamais faite chez nous, au ton de @traceygreen589 (ses listes de 5). Couverture : une IRM neuve (irm-041). Slide Atala sur une photo de course de la banque (801fd57b), slide Artura sur un tableau ou un musée de la banque (3e48bc91), cta B pour les deux. Les autres en Seedream. · 01/12 : la slide Atala devient une slide Calyra (#3, « a proper meal », photo de repas de la banque 1bd70561, cta Calyra A).",
+ "notes": "Full test (pas de post source) : « 5 things to do when your brain feels foggy », une accroche jamais faite chez nous, au ton de @traceygreen589 (ses listes de 5). Couverture : une IRM neuve (irm-041). Slide Atala sur une photo de course de la banque (801fd57b), slide Artura sur un tableau ou un musée de la banque (3e48bc91), cta B pour les deux. Les autres en Seedream. · 01/12 : la slide Atala devient une slide Calyra (« a balanced meal », angle « manger plus sain, comprendre son assiette » d'Adrien, photo de repas de la banque, sans logo ni « pro tip »).",
  "banque": {
   "images/banque/a-temple.jpg": "3e48bc91-f140-494f-8cb7-3e5e6f3d53c5",
   "images/banque/repas-041.jpg": "1bd70561-8ac8-48bd-8721-661600e3ea8b"
@@ -229,130 +229,13 @@
     "y": 0.5
    },
    "en": {
-    "nom": "a proper meal",
+    "nom": "a balanced meal",
     "accroche": "fog lifts _after you eat_",
     "colonne": [
-     "brain fog is often just an empty stomach, and food with protein brings the energy back",
-     "_pro tip_: i snap my plate with the calyra app and it estimates the calories and macros"
+     "brain fog is often just an empty stomach, and food with protein and carbs brings the energy back",
+     "the calyra app showed me i was eating almost no protein before noon"
     ],
-    "chute": "something with protein, carbs and fruit, before coffee number two"
-   },
-   "de": {
-    "nom": "eine richtige mahlzeit",
-    "accroche": "der nebel geht, _wenn du isst_",
-    "colonne": [
-     "gehirnnebel ist oft nur ein leerer magen, und essen mit protein bringt die energie zurück",
-     "_pro tipp_: ich fotografiere meinen teller mit der calyra-app, sie schätzt kalorien und makros"
-    ],
-    "chute": "etwas mit protein, kohlenhydraten und obst, vor dem zweiten kaffee"
-   },
-   "bg": {
-    "nom": "истинско ядене",
-    "accroche": "мъглата се вдига, _като хапнеш_",
-    "colonne": [
-     "мъглата в главата често е просто празен стомах, а храна с протеин връща енергията",
-     "_съвет_: снимам чинията си с приложението calyra и то оценява калориите и макросите"
-    ],
-    "chute": "нещо с протеин, въглехидрати и плод, преди второто кафе"
-   },
-   "ro": {
-    "nom": "o masă adevărată",
-    "accroche": "ceața se ridică _după ce mănânci_",
-    "colonne": [
-     "ceața din cap e des doar un stomac gol, iar mâncarea cu proteină aduce energia înapoi",
-     "_sfat_: îmi fotografiez farfuria cu aplicația calyra și ea estimează caloriile și macro-urile"
-    ],
-    "chute": "ceva cu proteină, carbohidrați și fructe, înainte de a doua cafea"
-   },
-   "hu": {
-    "nom": "egy rendes étel",
-    "accroche": "a köd _evés után_ oszlik",
-    "colonne": [
-     "az agyköd sokszor csak üres gyomor, és a fehérjés étel visszahozza az energiát",
-     "_pro tip_: lefotózom a tányérom a calyra alkalmazással, és megbecsüli a kalóriákat és a makrókat"
-    ],
-    "chute": "valami fehérjével, szénhidráttal és gyümölccsel, a második kávé előtt"
-   },
-   "sr": {
-    "nom": "pravi obrok",
-    "accroche": "magla se diže _kad jedeš_",
-    "colonne": [
-     "moždana magla je često samo prazan stomak, a hrana sa proteinom vraća energiju",
-     "_pro tip_: slikam tanjir aplikacijom calyra i ona proceni kalorije i makroe"
-    ],
-    "chute": "nešto sa proteinom, ugljenim hidratima i voćem, pre druge kafe"
-   },
-   "pt-BR": {
-    "nom": "comer direito",
-    "accroche": "a névoa passa _depois de comer_",
-    "colonne": [
-     "a névoa mental muitas vezes é só estômago vazio, e comida com proteína traz a energia de volta",
-     "_dica_: eu fotografo meu prato com o app calyra e ele estima as calorias e os macros"
-    ],
-    "chute": "algo com proteína, carboidrato e fruta, antes do segundo café"
-   },
-   "fr": {
-    "nom": "un vrai repas",
-    "accroche": "le brouillard part _après manger_",
-    "colonne": [
-     "le brouillard, c'est souvent juste un ventre vide, et un repas avec des protéines rend l'énergie",
-     "_petite astuce_: je photographie mon assiette avec l'appli calyra, elle estime calories et macros"
-    ],
-    "chute": "protéines, féculents et un fruit, avant le deuxième café"
-   },
-   "it": {
-    "nom": "un pasto vero",
-    "accroche": "la nebbia sparisce _dopo mangiato_",
-    "colonne": [
-     "la nebbia mentale spesso è solo stomaco vuoto, e un pasto con proteine riporta l'energia",
-     "_piccolo consiglio_: fotografo il piatto con l'app calyra e lei stima calorie e macro"
-    ],
-    "chute": "proteine, carboidrati e frutta, prima del secondo caffè"
-   },
-   "es-419": {
-    "nom": "una comida de verdad",
-    "accroche": "la niebla se va _después de comer_",
-    "colonne": [
-     "la niebla mental a veces es solo el estómago vacío, y una comida con proteína te devuelve energía",
-     "_tip extra_: le tomo foto a mi plato con la app calyra y estima las calorías y los macros"
-    ],
-    "chute": "proteína, carbos y fruta, antes del segundo café"
-   },
-   "el": {
-    "nom": "ένα κανονικό γεύμα",
-    "accroche": "η ομίχλη φεύγει _μετά το φαγητό_",
-    "colonne": [
-     "η θολούρα συχνά είναι απλώς άδειο στομάχι, και ένα γεύμα με πρωτεΐνη φέρνει πίσω την ενέργεια",
-     "_μικρό tip_: φωτογραφίζω το πιάτο μου με την εφαρμογή calyra και εκτιμά θερμίδες και μακρο"
-    ],
-    "chute": "πρωτεΐνη, υδατάνθρακες και φρούτο, πριν τον δεύτερο καφέ"
-   },
-   "tr": {
-    "nom": "düzgün bir öğün",
-    "accroche": "yedikten _sonra_ sis _dağılır_",
-    "colonne": [
-     "beyin sisi çoğu zaman sadece boş bir mide, proteinli yemek enerjiyi geri getirir",
-     "_ipucu_: tabağımı calyra uygulamasıyla çekiyorum, kalori ve makroları tahmin ediyor"
-    ],
-    "chute": "ikinci kahveden önce protein, karbonhidrat ve meyve"
-   },
-   "lv": {
-    "nom": "kārtīga maltīte",
-    "accroche": "migla izklīst _pēc_ _ēšanas_",
-    "colonne": [
-     "smadzeņu migla bieži ir vienkārši tukšs vēders, un ēdiens ar olbaltumvielām atgriež enerģiju",
-     "_padoms_: es nofotografēju šķīvi lietotnē calyra, un tā novērtē kalorijas un makro"
-    ],
-    "chute": "olbaltumvielas, ogļhidrāti un augļi pirms otrās kafijas"
-   },
-   "cs": {
-    "nom": "pořádné jídlo",
-    "accroche": "mlha zmizí _po_ _jídle_",
-    "colonne": [
-     "mozková mlha je často jen prázdný žaludek a jídlo s bílkovinami vrátí energii",
-     "_tip_: fotím si talíř v aplikaci calyra a ona odhadne kalorie a makra"
-    ],
-    "chute": "něco s bílkovinami, přílohou a ovocem před druhou kávou"
+    "chute": "something with protein, carbs and fruit before coffee number two"
    }
   },
   {

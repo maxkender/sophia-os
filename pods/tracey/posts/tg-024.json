@@ -29,7 +29,7 @@
   "titre": "original sound",
   "url": "https://www.tiktok.com/music/original-sound-7695559841083427592"
  },
- "notes": "Full test (pas de post source) : « 10/10 hobbies to do after work if you have adhd », une accroche jamais faite chez nous, au format « 10/10 … if you have adhd » de @traceygreen589 (sa famille à 705 k, 532 k, 169 k). Couverture : une IRM neuve, propre à ce post (irm-024). Slide Atala sur une photo de course de la banque (86004eae), slide Artura sur un tableau ou un musée de la banque (05053822), cta B pour les deux. Les autres loisirs en Seedream. · 01/12 : la slide Atala devient une slide Calyra (#5, « a 15 minute dinner », photo de repas de la banque 151b006e, cta Calyra B).",
+ "notes": "Full test (pas de post source) : « 10/10 hobbies to do after work if you have adhd », une accroche jamais faite chez nous, au format « 10/10 … if you have adhd » de @traceygreen589 (sa famille à 705 k, 532 k, 169 k). Couverture : une IRM neuve, propre à ce post (irm-024). Slide Atala sur une photo de course de la banque (86004eae), slide Artura sur un tableau ou un musée de la banque (05053822), cta B pour les deux. Les autres loisirs en Seedream. · 01/12 : la slide Atala devient une slide Calyra (« a healthy 15 minute dinner », angle « manger plus sain, comprendre son assiette » d'Adrien, photo de repas de la banque, sans logo ni « pro tip »).",
  "banque": {
   "images/banque/a-salon.jpg": "05053822-02ab-473a-a17e-72474206fce6",
   "images/banque/repas-024.jpg": "151b006e-e755-4f6f-8c5b-9141bd77e543"
@@ -357,130 +357,13 @@
     "y": 0.5
    },
    "en": {
-    "nom": "a 15 minute dinner",
+    "nom": "a healthy 15 minute dinner",
     "accroche": "faster than _waiting for delivery_",
     "colonne": [
-     "after work your brain is done deciding, so one go-to meal removes the last decision",
-     "_pro tip_: the calyra app estimates the calories and protein from one photo of my plate"
+     "after work your brain is done deciding, so one balanced go-to meal removes the last decision",
+     "the calyra app showed me my 15 minute bowl beats my usual takeout"
     ],
-    "chute": "rice in the microwave, chicken in the pan, done"
-   },
-   "de": {
-    "nom": "ein abendessen in 15 minuten",
-    "accroche": "schneller als _auf die lieferung warten_",
-    "colonne": [
-     "nach der arbeit ist dein kopf mit entscheiden fertig, ein standardgericht nimmt die letzte entscheidung ab",
-     "_pro tipp_: die calyra-app schätzt kalorien und protein aus einem foto meines tellers"
-    ],
-    "chute": "reis in die mikrowelle, hähnchen in die pfanne, fertig"
-   },
-   "bg": {
-    "nom": "вечеря за 15 минути",
-    "accroche": "по-бързо от _чакането на доставка_",
-    "colonne": [
-     "след работа мозъкът ти е приключил с решенията, а едно любимо ястие маха последното",
-     "_съвет_: приложението calyra оценява калориите и протеина от една снимка на чинията ми"
-    ],
-    "chute": "ориз в микровълновата, пиле в тигана, готово"
-   },
-   "ro": {
-    "nom": "o cină în 15 minute",
-    "accroche": "mai rapid decât _să aștepți livrarea_",
-    "colonne": [
-     "după muncă creierul a terminat cu deciziile, iar o masă de bază îți ia ultima decizie",
-     "_sfat_: aplicația calyra estimează caloriile și proteinele dintr-o poză a farfuriei mele"
-    ],
-    "chute": "orez la microunde, pui în tigaie, gata"
-   },
-   "hu": {
-    "nom": "15 perces vacsora",
-    "accroche": "gyorsabb, mint _a kiszállításra várni_",
-    "colonne": [
-     "munka után az agyad már nem akar dönteni, egy bevált étel elveszi az utolsó döntést",
-     "_pro tip_: a calyra alkalmazás egy fotóból megbecsüli a tányérom kalóriáit és fehérjéjét"
-    ],
-    "chute": "rizs a mikróban, csirke a serpenyőben, kész"
-   },
-   "sr": {
-    "nom": "večera za 15 minuta",
-    "accroche": "brže od _čekanja dostave_",
-    "colonne": [
-     "posle posla mozak je završio sa odlukama, a jedan siguran obrok uklanja poslednju",
-     "_pro tip_: aplikacija calyra proceni kalorije i proteine iz jedne slike mog tanjira"
-    ],
-    "chute": "pirinač u mikrotalasnoj, piletina u tiganju, gotovo"
-   },
-   "pt-BR": {
-    "nom": "um jantar de 15 minutos",
-    "accroche": "mais rápido que _esperar o delivery_",
-    "colonne": [
-     "depois do trabalho o cérebro cansou de decidir, e uma refeição certa tira a última decisão",
-     "_dica_: o app calyra estima as calorias e a proteína a partir de uma foto do meu prato"
-    ],
-    "chute": "arroz no micro-ondas, frango na frigideira, pronto"
-   },
-   "fr": {
-    "nom": "un dîner en 15 minutes",
-    "accroche": "plus rapide que _la livraison_",
-    "colonne": [
-     "après le travail ton cerveau n'en peut plus de décider, un plat fétiche enlève la dernière décision",
-     "_petite astuce_: l'appli calyra estime calories et protéines avec une photo de mon assiette"
-    ],
-    "chute": "riz au micro-ondes, poulet à la poêle, c'est prêt"
-   },
-   "it": {
-    "nom": "una cena in 15 minuti",
-    "accroche": "più veloce _della consegna_",
-    "colonne": [
-     "dopo il lavoro il cervello è stanco di decidere, un piatto fisso toglie l'ultima scelta",
-     "_piccolo consiglio_: l'app calyra stima calorie e proteine da una foto del mio piatto"
-    ],
-    "chute": "riso nel microonde, pollo in padella, fatto"
-   },
-   "es-419": {
-    "nom": "una cena de 15 minutos",
-    "accroche": "más rápida _que el delivery_",
-    "colonne": [
-     "después del trabajo tu cerebro ya no quiere decidir, y una comida fija quita la última decisión",
-     "_tip extra_: la app calyra estima las calorías y la proteína con una foto de mi plato"
-    ],
-    "chute": "arroz al micro, pollo a la sartén, listo"
-   },
-   "el": {
-    "nom": "δείπνο σε 15 λεπτά",
-    "accroche": "πιο γρήγορο _από το delivery_",
-    "colonne": [
-     "μετά τη δουλειά ο εγκέφαλος βαρέθηκε τις αποφάσεις, ένα σταθερό φαγητό σβήνει την τελευταία",
-     "_μικρό tip_: η εφαρμογή calyra εκτιμά θερμίδες και πρωτεΐνη από μία φωτό του πιάτου μου"
-    ],
-    "chute": "ρύζι στα μικροκύματα, κοτόπουλο στο τηγάνι, έτοιμο"
-   },
-   "tr": {
-    "nom": "15 dakikalık akşam yemeği",
-    "accroche": "_kuryeyi_ _beklemekten_ hızlı",
-    "colonne": [
-     "işten sonra beynin karar vermeyi bırakmıştır, tek bir hazır yemek son kararı da kaldırır",
-     "_ipucu_: calyra uygulaması tabağımın tek fotoğrafından kalori ve proteini tahmin ediyor"
-    ],
-    "chute": "pirinç mikrodalgada, tavuk tavada, bitti"
-   },
-   "lv": {
-    "nom": "15 minūšu vakariņas",
-    "accroche": "ātrāk nekā _gaidīt_ _piegādi_",
-    "colonne": [
-     "pēc darba prāts ir beidzis lemt, un viena ierasta maltīte noņem pēdējo lēmumu",
-     "_padoms_: lietotne calyra novērtē kalorijas un olbaltumvielas no viena šķīvja foto"
-    ],
-    "chute": "rīsi mikroviļņu krāsnī, vista pannā, gatavs"
-   },
-   "cs": {
-    "nom": "večeře za 15 minut",
-    "accroche": "rychlejší než _čekat_ _na_ _rozvoz_",
-    "colonne": [
-     "po práci už mozek nechce rozhodovat a jedno osvědčené jídlo odstraní poslední rozhodnutí",
-     "_tip_: aplikace calyra odhadne kalorie a bílkoviny z jedné fotky mého talíře"
-    ],
-    "chute": "rýže v mikrovlnce, kuře na pánvi, hotovo"
+    "chute": "rice, chicken and vegetables, done"
    }
   },
   {

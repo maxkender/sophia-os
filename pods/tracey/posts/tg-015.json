@@ -29,7 +29,7 @@
   "titre": "original sound",
   "url": "https://www.tiktok.com/music/original-sound-7695559841083427592"
  },
- "notes": "Full test (pas de post source) : « 10/10 hobbies for adhd brains that get bored fast », une accroche jamais faite chez nous, au format « 10/10 … if you have adhd » de @traceygreen589 (sa famille à 705 k, 532 k, 169 k). Slide Atala sur une photo de course de la banque (3037bd2e), slide Artura sur un tableau ou un musée de la banque (081464e0), cta A pour les deux. Les autres loisirs en Seedream. · 01/12 : la slide Atala devient une slide Calyra (#3, « building a new bowl », photo de repas de la banque 1af85a53, cta Calyra A).",
+ "notes": "Full test (pas de post source) : « 10/10 hobbies for adhd brains that get bored fast », une accroche jamais faite chez nous, au format « 10/10 … if you have adhd » de @traceygreen589 (sa famille à 705 k, 532 k, 169 k). Slide Atala sur une photo de course de la banque (3037bd2e), slide Artura sur un tableau ou un musée de la banque (081464e0), cta A pour les deux. Les autres loisirs en Seedream. · 01/12 : la slide Atala devient une slide Calyra (« building a balanced bowl », angle « manger plus sain, comprendre son assiette » d'Adrien, photo de repas de la banque, sans logo ni « pro tip »).",
  "banque": {
   "images/banque/a-pompei.jpg": "081464e0-826e-4ea9-b9e4-dd0a2e366d6d",
   "images/banque/repas-015.jpg": "1af85a53-3be1-4a3d-bed6-c416885daa67"
@@ -173,130 +173,13 @@
     "y": 0.5
    },
    "en": {
-    "nom": "building a new bowl",
+    "nom": "building a balanced bowl",
     "accroche": "a different bowl _every day_",
     "colonne": [
-     "same base, new toppings: enough change to stay interesting, enough routine to stay easy",
-     "_pro tip_: i snap my plate with the calyra app and it estimates the calories and macros"
+     "same base, new toppings: enough change to stay interesting, enough balance to keep you full",
+     "i snap my bowls with the calyra app to see the protein, carbs and fat"
     ],
     "chute": "a grain, a protein, two colors, one sauce"
-   },
-   "de": {
-    "nom": "jeden tag eine neue bowl",
-    "accroche": "eine andere bowl _jeden tag_",
-    "colonne": [
-     "gleiche basis, neue toppings: genug abwechslung für spannung, genug routine für leichtigkeit",
-     "_pro tipp_: ich fotografiere meinen teller mit der calyra-app, sie schätzt kalorien und makros"
-    ],
-    "chute": "ein getreide, ein protein, zwei farben, eine soße"
-   },
-   "bg": {
-    "nom": "нова купа всеки ден",
-    "accroche": "различна купа _всеки ден_",
-    "colonne": [
-     "същата основа, нови добавки: достатъчно промяна, за да е интересно, достатъчно рутина, за да е лесно",
-     "_съвет_: снимам чинията си с приложението calyra и то оценява калориите и макросите"
-    ],
-    "chute": "зърно, протеин, два цвята и един сос"
-   },
-   "ro": {
-    "nom": "un bol nou",
-    "accroche": "alt bol _în fiecare zi_",
-    "colonne": [
-     "aceeași bază, toppinguri noi: destulă schimbare ca să fie interesant, destulă rutină ca să fie ușor",
-     "_sfat_: îmi fotografiez farfuria cu aplicația calyra și ea estimează caloriile și macro-urile"
-    ],
-    "chute": "o cereală, o proteină, două culori, un sos"
-   },
-   "hu": {
-    "nom": "egy új tál összerakása",
-    "accroche": "_minden nap_ más tál",
-    "colonne": [
-     "ugyanaz az alap, új feltét: elég változás, hogy érdekes maradjon, elég rutin, hogy könnyű",
-     "_pro tip_: lefotózom a tányérom a calyra alkalmazással, és megbecsüli a kalóriákat és a makrókat"
-    ],
-    "chute": "egy gabona, egy fehérje, két szín, egy szósz"
-   },
-   "sr": {
-    "nom": "slaganje nove činije",
-    "accroche": "druga činija _svaki dan_",
-    "colonne": [
-     "ista osnova, novi dodaci: dovoljno promene da bude zanimljivo, dovoljno rutine da bude lako",
-     "_pro tip_: slikam tanjir aplikacijom calyra i ona proceni kalorije i makroe"
-    ],
-    "chute": "žitarica, protein, dve boje, jedan sos"
-   },
-   "pt-BR": {
-    "nom": "montar uma tigela nova",
-    "accroche": "uma tigela diferente _todo dia_",
-    "colonne": [
-     "mesma base, coberturas novas: mudança para ficar interessante, rotina para ficar fácil",
-     "_dica_: eu fotografo meu prato com o app calyra e ele estima as calorias e os macros"
-    ],
-    "chute": "um grão, uma proteína, duas cores, um molho"
-   },
-   "fr": {
-    "nom": "composer un bol",
-    "accroche": "un bol différent _chaque jour_",
-    "colonne": [
-     "même base, nouveaux toppings : assez de changement pour rester drôle, assez de routine pour rester simple",
-     "_petite astuce_: je photographie mon assiette avec l'appli calyra, elle estime calories et macros"
-    ],
-    "chute": "une céréale, une protéine, deux couleurs, une sauce"
-   },
-   "it": {
-    "nom": "creare una bowl",
-    "accroche": "una bowl diversa _ogni giorno_",
-    "colonne": [
-     "stessa base, nuovi topping: abbastanza novità per divertirti, abbastanza routine per restare facile",
-     "_piccolo consiglio_: fotografo il piatto con l'app calyra e lei stima calorie e macro"
-    ],
-    "chute": "un cereale, una proteina, due colori, una salsa"
-   },
-   "es-419": {
-    "nom": "armar un bowl",
-    "accroche": "un bowl distinto _cada día_",
-    "colonne": [
-     "misma base, toppings nuevos: suficiente cambio para no aburrirte, suficiente rutina para que sea fácil",
-     "_tip extra_: le tomo foto a mi plato con la app calyra y estima las calorías y los macros"
-    ],
-    "chute": "un cereal, una proteína, dos colores y una salsa"
-   },
-   "el": {
-    "nom": "φτιάχνω ένα bowl",
-    "accroche": "διαφορετικό bowl _κάθε μέρα_",
-    "colonne": [
-     "ίδια βάση, νέα toppings: αρκετή αλλαγή για να μη βαριέσαι, αρκετή ρουτίνα για να είναι εύκολο",
-     "_μικρό tip_: φωτογραφίζω το πιάτο μου με την εφαρμογή calyra και εκτιμά θερμίδες και μακρο"
-    ],
-    "chute": "ένα δημητριακό, μια πρωτεΐνη, δύο χρώματα, μια σάλτσα"
-   },
-   "tr": {
-    "nom": "yeni bir kase hazırlamak",
-    "accroche": "_her_ _gün_ farklı bir kase",
-    "colonne": [
-     "aynı taban, yeni malzemeler: ilginç kalacak kadar değişim, kolay kalacak kadar rutin",
-     "_ipucu_: tabağımı calyra uygulamasıyla çekiyorum, kalori ve makroları tahmin ediyor"
-    ],
-    "chute": "bir tahıl, bir protein, iki renk, bir sos"
-   },
-   "lv": {
-    "nom": "jauna bļoda",
-    "accroche": "cita bļoda _katru_ _dienu_",
-    "colonne": [
-     "tā pati bāze, jaunas piedevas: pietiek pārmaiņu, lai būtu interesanti, un rutīnas, lai būtu viegli",
-     "_padoms_: es nofotografēju šķīvi lietotnē calyra, un tā novērtē kalorijas un makro"
-    ],
-    "chute": "graudi, olbaltumviela, divas krāsas, viena mērce"
-   },
-   "cs": {
-    "nom": "skládání nové misky",
-    "accroche": "jiná miska _každý_ _den_",
-    "colonne": [
-     "stejný základ, nové přísady: dost změny, aby to bavilo, dost rutiny, aby to bylo snadné",
-     "_tip_: fotím si talíř v aplikaci calyra a ona odhadne kalorie a makra"
-    ],
-    "chute": "obilovina, bílkovina, dvě barvy, jedna omáčka"
    }
   },
   {

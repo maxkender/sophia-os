@@ -37,7 +37,7 @@
   "titre": "original sound",
   "url": "https://www.tiktok.com/music/original-sound-7695559841083427592"
  },
- "notes": "Full test (pas de post source) : « 10/10 hobbies for adhd brains on a sunday », une accroche jamais faite chez nous, au format « 10/10 … if you have adhd » de @traceygreen589 (sa famille à 705 k, 532 k, 169 k). Couverture : une IRM neuve, propre à ce post (irm-030). Slide Atala sur une photo de course de la banque (1ee6c671), slide Artura sur un tableau ou un musée de la banque (b132d051), cta B pour les deux. Les autres loisirs en Seedream. · 01/12 : la slide Atala devient une slide Calyra (#5, « sunday meal prep », photo de repas de la banque 79c88fdd, cta Calyra B).",
+ "notes": "Full test (pas de post source) : « 10/10 hobbies for adhd brains on a sunday », une accroche jamais faite chez nous, au format « 10/10 … if you have adhd » de @traceygreen589 (sa famille à 705 k, 532 k, 169 k). Couverture : une IRM neuve, propre à ce post (irm-030). Slide Atala sur une photo de course de la banque (1ee6c671), slide Artura sur un tableau ou un musée de la banque (b132d051), cta B pour les deux. Les autres loisirs en Seedream. · 01/12 : la slide Atala devient une slide Calyra (« healthy sunday meal prep », angle « manger plus sain, comprendre son assiette » d'Adrien, photo de repas de la banque, sans logo ni « pro tip »).",
  "banque": {
   "images/banque/a-statue-salle.jpg": "b132d051-8233-4044-b670-10b3a5c91170",
   "images/banque/repas-030.jpg": "79c88fdd-5e7b-48e3-a42e-ac25976ec79b"
@@ -481,130 +481,13 @@
     "y": 0.5
    },
    "en": {
-    "nom": "sunday meal prep",
-    "accroche": "cook once, _eat all week_",
+    "nom": "healthy sunday meal prep",
+    "accroche": "cook once, _eat well_ all week",
     "colonne": [
      "a sunday batch means five fewer decisions on the days your brain is already tired",
-     "_pro tip_: the calyra app estimates the calories and protein from one photo of my plate"
+     "i check my prep boxes with the calyra app so each one has enough protein"
     ],
     "chute": "one tray of meat, one of vegetables, one pot of grains"
-   },
-   "de": {
-    "nom": "meal prep am sonntag",
-    "accroche": "einmal kochen, _die ganze woche_ essen",
-    "colonne": [
-     "ein sonntags-vorrat heißt fünf entscheidungen weniger an tagen, an denen dein kopf schon müde ist",
-     "_pro tipp_: die calyra-app schätzt kalorien und protein aus einem foto meines tellers"
-    ],
-    "chute": "ein blech fleisch, eins gemüse, ein topf getreide"
-   },
-   "bg": {
-    "nom": "неделен meal prep",
-    "accroche": "готвиш веднъж, _ядеш цяла седмица_",
-    "colonne": [
-     "неделната партида значи пет решения по-малко в дните, когато мозъкът ти вече е уморен",
-     "_съвет_: приложението calyra оценява калориите и протеина от една снимка на чинията ми"
-    ],
-    "chute": "тава месо, тава зеленчуци и тенджера зърнени"
-   },
-   "ro": {
-    "nom": "meal prep duminica",
-    "accroche": "gătești o dată, _mănânci toată săptămâna_",
-    "colonne": [
-     "o tură de duminică înseamnă cinci decizii mai puțin în zilele în care creierul e deja obosit",
-     "_sfat_: aplicația calyra estimează caloriile și proteinele dintr-o poză a farfuriei mele"
-    ],
-    "chute": "o tavă de carne, una de legume, o oală de cereale"
-   },
-   "hu": {
-    "nom": "vasárnapi meal prep",
-    "accroche": "főzz egyszer, _egyél egész héten_",
-    "colonne": [
-     "egy vasárnapi adag öt döntéssel kevesebb azokon a napokon, amikor az agyad már fáradt",
-     "_pro tip_: a calyra alkalmazás egy fotóból megbecsüli a tányérom kalóriáit és fehérjéjét"
-    ],
-    "chute": "egy tepsi hús, egy tepsi zöldség, egy fazék gabona"
-   },
-   "sr": {
-    "nom": "nedeljni meal prep",
-    "accroche": "skuvaj jednom, _jedi celu nedelju_",
-    "colonne": [
-     "nedeljna tura znači pet odluka manje u danima kad je mozak već umoran",
-     "_pro tip_: aplikacija calyra proceni kalorije i proteine iz jedne slike mog tanjira"
-    ],
-    "chute": "pleh mesa, pleh povrća, lonac žitarica"
-   },
-   "pt-BR": {
-    "nom": "meal prep de domingo",
-    "accroche": "cozinhe uma vez, _coma a semana_",
-    "colonne": [
-     "um lote no domingo são cinco decisões a menos nos dias em que o cérebro já está cansado",
-     "_dica_: o app calyra estima as calorias e a proteína a partir de uma foto do meu prato"
-    ],
-    "chute": "uma assadeira de carne, uma de legumes, uma panela de grãos"
-   },
-   "fr": {
-    "nom": "le meal prep du dimanche",
-    "accroche": "cuisine une fois, _mange toute la semaine_",
-    "colonne": [
-     "une fournée le dimanche, c'est cinq décisions en moins les jours où ton cerveau est déjà fatigué",
-     "_petite astuce_: l'appli calyra estime calories et protéines avec une photo de mon assiette"
-    ],
-    "chute": "une plaque de viande, une de légumes, une casserole de riz"
-   },
-   "it": {
-    "nom": "meal prep della domenica",
-    "accroche": "cucina una volta, _mangia tutta la settimana_",
-    "colonne": [
-     "una domenica ai fornelli vuol dire cinque scelte in meno nei giorni in cui sei già stanca",
-     "_piccolo consiglio_: l'app calyra stima calorie e proteine da una foto del mio piatto"
-    ],
-    "chute": "una teglia di carne, una di verdure, una pentola di riso"
-   },
-   "es-419": {
-    "nom": "meal prep del domingo",
-    "accroche": "cocina una vez, _come toda la semana_",
-    "colonne": [
-     "una tanda el domingo son cinco decisiones menos en los días en que tu cerebro ya está cansado",
-     "_tip extra_: la app calyra estima las calorías y la proteína con una foto de mi plato"
-    ],
-    "chute": "una charola de carne, una de verduras, una olla de arroz"
-   },
-   "el": {
-    "nom": "meal prep της κυριακής",
-    "accroche": "μαγείρεψε μία φορά, _φάε όλη την εβδομάδα_",
-    "colonne": [
-     "μια κυριακάτικη παρτίδα είναι πέντε αποφάσεις λιγότερες τις μέρες που είσαι ήδη κουρασμένη",
-     "_μικρό tip_: η εφαρμογή calyra εκτιμά θερμίδες και πρωτεΐνη από μία φωτό του πιάτου μου"
-    ],
-    "chute": "ένα ταψί κρέας, ένα λαχανικά, μια κατσαρόλα ρύζι"
-   },
-   "tr": {
-    "nom": "pazar meal prep'i",
-    "accroche": "bir kez pişir, _bütün_ _hafta_ ye",
-    "colonne": [
-     "pazar günü toplu pişirmek, beynin zaten yorgunken beş karar daha az demek",
-     "_ipucu_: calyra uygulaması tabağımın tek fotoğrafından kalori ve proteini tahmin ediyor"
-    ],
-    "chute": "bir tepsi et, bir tepsi sebze, bir tencere tahıl"
-   },
-   "lv": {
-    "nom": "svētdienas maltīšu sagatavošana",
-    "accroche": "gatavo vienreiz, _ēd_ _visu_ _nedēļu_",
-    "colonne": [
-     "svētdienas porcija nozīmē par pieciem lēmumiem mazāk dienās, kad prāts jau ir noguris",
-     "_padoms_: lietotne calyra novērtē kalorijas un olbaltumvielas no viena šķīvja foto"
-    ],
-    "chute": "panna gaļas, panna dārzeņu, katls graudu"
-   },
-   "cs": {
-    "nom": "nedělní meal prep",
-    "accroche": "uvař jednou, _jez_ _celý_ _týden_",
-    "colonne": [
-     "nedělní várka znamená o pět rozhodnutí méně ve dnech, kdy je mozek už unavený",
-     "_tip_: aplikace calyra odhadne kalorie a bílkoviny z jedné fotky mého talíře"
-    ],
-    "chute": "plech masa, plech zeleniny, hrnec obilovin"
    }
   },
   {

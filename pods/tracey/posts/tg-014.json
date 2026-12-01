@@ -29,7 +29,7 @@
   "titre": "original sound",
   "url": "https://www.tiktok.com/music/original-sound-7695559841083427592"
  },
- "notes": "Full test (pas de post source) : « 10/10 creative hobbies that actually work if you have adhd », une accroche jamais faite chez nous, au format « 10/10 … if you have adhd » de @traceygreen589 (sa famille à 705 k, 532 k, 169 k). Slide Atala sur une photo de course de la banque (1e3b506a), slide Artura sur un tableau ou un musée de la banque (26052f73), cta B pour les deux. Les autres loisirs en Seedream. · 01/12 : la slide Atala devient une slide Calyra (#5, « plating your food », photo de repas de la banque 0f6480b4, cta Calyra B).",
+ "notes": "Full test (pas de post source) : « 10/10 creative hobbies that actually work if you have adhd », une accroche jamais faite chez nous, au format « 10/10 … if you have adhd » de @traceygreen589 (sa famille à 705 k, 532 k, 169 k). Slide Atala sur une photo de course de la banque (1e3b506a), slide Artura sur un tableau ou un musée de la banque (26052f73), cta B pour les deux. Les autres loisirs en Seedream. · 01/12 : la slide Atala devient une slide Calyra (« building a colorful plate », angle « manger plus sain, comprendre son assiette » d'Adrien, photo de repas de la banque, sans logo ni « pro tip »).",
  "banque": {
   "images/banque/a-visiteurs.jpg": "26052f73-9031-4e18-b96a-aafb200650c6",
   "images/banque/repas-014.jpg": "0f6480b4-0a1a-4018-b4e7-d47f73083ac1"
@@ -357,130 +357,13 @@
     "y": 0.5
    },
    "en": {
-    "nom": "plating your food",
-    "accroche": "make dinner look _like art_",
+    "nom": "building a colorful plate",
+    "accroche": "eat _every color_",
     "colonne": [
-     "arranging colors on a plate is a small creative project you finish in five minutes",
-     "_pro tip_: the calyra app estimates the calories and protein from one photo of my plate"
+     "each color on a plate brings different nutrients, and arranging them is a tiny creative project",
+     "the calyra app shows me what my colorful plates actually bring in nutrients"
     ],
     "chute": "use a big white plate, it makes everything look good"
-   },
-   "de": {
-    "nom": "essen anrichten",
-    "accroche": "mach dein essen _zu kunst_",
-    "colonne": [
-     "farben auf einem teller anzuordnen ist ein kleines kreatives projekt, fertig in fünf minuten",
-     "_pro tipp_: die calyra-app schätzt kalorien und protein aus einem foto meines tellers"
-    ],
-    "chute": "nimm einen großen weißen teller, da sieht alles gut aus"
-   },
-   "bg": {
-    "nom": "подреждане на храната",
-    "accroche": "направи вечерята _като изкуство_",
-    "colonne": [
-     "да подреждаш цветове в чинията е малък творчески проект, готов за пет минути",
-     "_съвет_: приложението calyra оценява калориите и протеина от една снимка на чинията ми"
-    ],
-    "chute": "вземи голяма бяла чиния, на нея всичко изглежда добре"
-   },
-   "ro": {
-    "nom": "să-ți aranjezi mâncarea",
-    "accroche": "fă cina să arate _ca arta_",
-    "colonne": [
-     "să aranjezi culori pe o farfurie e un mic proiect creativ gata în cinci minute",
-     "_sfat_: aplicația calyra estimează caloriile și proteinele dintr-o poză a farfuriei mele"
-    ],
-    "chute": "folosește o farfurie mare și albă, totul arată bine pe ea"
-   },
-   "hu": {
-    "nom": "a tányér díszítése",
-    "accroche": "a vacsora _mint egy műalkotás_",
-    "colonne": [
-     "a színek elrendezése a tányéron kis kreatív projekt, amit öt perc alatt befejezel",
-     "_pro tip_: a calyra alkalmazás egy fotóból megbecsüli a tányérom kalóriáit és fehérjéjét"
-    ],
-    "chute": "nagy fehér tányér, azon minden jól mutat"
-   },
-   "sr": {
-    "nom": "aranžiranje hrane",
-    "accroche": "neka večera izgleda _kao umetnost_",
-    "colonne": [
-     "slaganje boja na tanjiru je mali kreativni projekat koji završiš za pet minuta",
-     "_pro tip_: aplikacija calyra proceni kalorije i proteine iz jedne slike mog tanjira"
-    ],
-    "chute": "koristi veliki beli tanjir, na njemu sve lepo izgleda"
-   },
-   "pt-BR": {
-    "nom": "montar o prato",
-    "accroche": "deixe o jantar _como arte_",
-    "colonne": [
-     "arrumar cores no prato é um projeto criativo pequeno que você termina em cinco minutos",
-     "_dica_: o app calyra estima as calorias e a proteína a partir de uma foto do meu prato"
-    ],
-    "chute": "use um prato branco grande, tudo fica bonito nele"
-   },
-   "fr": {
-    "nom": "dresser son assiette",
-    "accroche": "fais du dîner _une œuvre_",
-    "colonne": [
-     "placer des couleurs sur une assiette, c'est un petit projet créatif fini en cinq minutes",
-     "_petite astuce_: l'appli calyra estime calories et protéines avec une photo de mon assiette"
-    ],
-    "chute": "prends une grande assiette blanche, tout y est beau"
-   },
-   "it": {
-    "nom": "impiattare il cibo",
-    "accroche": "rendi la cena _un'opera_",
-    "colonne": [
-     "disporre i colori nel piatto è un piccolo progetto creativo che finisci in cinque minuti",
-     "_piccolo consiglio_: l'app calyra stima calorie e proteine da una foto del mio piatto"
-    ],
-    "chute": "usa un piatto bianco grande, tutto sembra bello"
-   },
-   "es-419": {
-    "nom": "emplatar tu comida",
-    "accroche": "haz que la cena _parezca arte_",
-    "colonne": [
-     "acomodar colores en un plato es un pequeño proyecto creativo que terminas en cinco minutos",
-     "_tip extra_: la app calyra estima las calorías y la proteína con una foto de mi plato"
-    ],
-    "chute": "usa un plato blanco grande, todo se ve bien"
-   },
-   "el": {
-    "nom": "στήσιμο του πιάτου",
-    "accroche": "κάνε το δείπνο _έργο τέχνης_",
-    "colonne": [
-     "να βάζεις χρώματα σε ένα πιάτο είναι μικρό δημιουργικό project σε πέντε λεπτά",
-     "_μικρό tip_: η εφαρμογή calyra εκτιμά θερμίδες και πρωτεΐνη από μία φωτό του πιάτου μου"
-    ],
-    "chute": "πάρε ένα μεγάλο λευκό πιάτο, όλα δείχνουν ωραία"
-   },
-   "tr": {
-    "nom": "yemeğini tabağa dizmek",
-    "accroche": "akşam yemeğini _sanat_ _gibi_ yap",
-    "colonne": [
-     "renkleri tabağa dizmek beş dakikada bitirdiğin küçük, yaratıcı bir proje",
-     "_ipucu_: calyra uygulaması tabağımın tek fotoğrafından kalori ve proteini tahmin ediyor"
-    ],
-    "chute": "büyük beyaz bir tabak kullan, her şeyi güzel gösterir"
-   },
-   "lv": {
-    "nom": "ēdiena izkārtošana",
-    "accroche": "vakariņas _kā_ _māksla_",
-    "colonne": [
-     "krāsu kārtošana uz šķīvja ir mazs radošs projekts, ko pabeidz piecās minūtēs",
-     "_padoms_: lietotne calyra novērtē kalorijas un olbaltumvielas no viena šķīvja foto"
-    ],
-    "chute": "ņem lielu baltu šķīvi, uz tā viss izskatās labi"
-   },
-   "cs": {
-    "nom": "servírování jídla",
-    "accroche": "udělej z večeře _umění_",
-    "colonne": [
-     "skládání barev na talíř je malý tvůrčí projekt, který dokončíš za pět minut",
-     "_tip_: aplikace calyra odhadne kalorie a bílkoviny z jedné fotky mého talíře"
-    ],
-    "chute": "vezmi velký bílý talíř, všechno na něm vypadá dobře"
    }
   },
   {

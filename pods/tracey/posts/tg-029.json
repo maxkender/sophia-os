@@ -37,7 +37,7 @@
   "titre": "original sound",
   "url": "https://www.tiktok.com/music/original-sound-7695559841083427592"
  },
- "notes": "Full test (pas de post source) : « 10/10 hobbies that keep adhd hands busy », une accroche jamais faite chez nous, au format « 10/10 … if you have adhd » de @traceygreen589 (sa famille à 705 k, 532 k, 169 k). Couverture : une IRM neuve, propre à ce post (irm-029). Slide Atala sur une photo de course de la banque (09f1c9b6), slide Artura sur un tableau ou un musée de la banque (20411463), cta A pour les deux. Les autres loisirs en Seedream. · 01/12 : la slide Atala devient une slide Calyra (#3, « making a bowl from scratch », photo de repas de la banque 0027a345, cta Calyra A).",
+ "notes": "Full test (pas de post source) : « 10/10 hobbies that keep adhd hands busy », une accroche jamais faite chez nous, au format « 10/10 … if you have adhd » de @traceygreen589 (sa famille à 705 k, 532 k, 169 k). Couverture : une IRM neuve, propre à ce post (irm-029). Slide Atala sur une photo de course de la banque (09f1c9b6), slide Artura sur un tableau ou un musée de la banque (20411463), cta A pour les deux. Les autres loisirs en Seedream. · 01/12 : la slide Atala devient une slide Calyra (« making a healthy bowl », angle « manger plus sain, comprendre son assiette » d'Adrien, photo de repas de la banque, sans logo ni « pro tip »).",
  "banque": {
   "images/banque/a-detail-rouge.jpg": "20411463-016b-425f-8990-e136cc157955",
   "images/banque/repas-029.jpg": "0027a345-6282-4727-af48-9632fc45cb9d"
@@ -229,130 +229,13 @@
     "y": 0.5
    },
    "en": {
-    "nom": "making a bowl from scratch",
+    "nom": "making a healthy bowl",
     "accroche": "slicing, cracking, _arranging_",
     "colonne": [
-     "a bowl keeps your hands busy for ten minutes and gives you something to show for it",
-     "_pro tip_: i snap my plate with the calyra app and it estimates the calories and macros"
+     "a bowl keeps your hands busy for ten minutes and ends with a balanced meal",
+     "i snap the finished bowl with the calyra app to see what it brings"
     ],
     "chute": "avocado, eggs, greens and one crunchy topping"
-   },
-   "de": {
-    "nom": "eine bowl selbst machen",
-    "accroche": "schneiden, aufschlagen, _anrichten_",
-    "colonne": [
-     "eine bowl hält deine hände zehn minuten beschäftigt, und am ende hast du etwas vorzuzeigen",
-     "_pro tipp_: ich fotografiere meinen teller mit der calyra-app, sie schätzt kalorien und makros"
-    ],
-    "chute": "avocado, eier, grünzeug und ein knuspriges topping"
-   },
-   "bg": {
-    "nom": "купа от нулата",
-    "accroche": "режеш, чупиш, _подреждаш_",
-    "colonne": [
-     "купата държи ръцете ти заети десет минути и накрая имаш какво да покажеш",
-     "_съвет_: снимам чинията си с приложението calyra и то оценява калориите и макросите"
-    ],
-    "chute": "авокадо, яйца, зеленчуци и нещо хрупкаво отгоре"
-   },
-   "ro": {
-    "nom": "un bol de la zero",
-    "accroche": "tai, spargi, _aranjezi_",
-    "colonne": [
-     "un bol îți ține mâinile ocupate zece minute și la final ai ceva de arătat",
-     "_sfat_: îmi fotografiez farfuria cu aplicația calyra și ea estimează caloriile și macro-urile"
-    ],
-    "chute": "avocado, ouă, verdețuri și un topping crocant"
-   },
-   "hu": {
-    "nom": "tál összerakása a semmiből",
-    "accroche": "szeletelés, tojástörés, _elrendezés_",
-    "colonne": [
-     "egy tál tíz percig leköti a kezed, és a végén van mit felmutatnod",
-     "_pro tip_: lefotózom a tányérom a calyra alkalmazással, és megbecsüli a kalóriákat és a makrókat"
-    ],
-    "chute": "avokádó, tojás, zöldek és egy ropogós feltét"
-   },
-   "sr": {
-    "nom": "činija od nule",
-    "accroche": "seckanje, razbijanje, _slaganje_",
-    "colonne": [
-     "činija ti drži ruke zauzetim deset minuta i na kraju imaš šta da pokažeš",
-     "_pro tip_: slikam tanjir aplikacijom calyra i ona proceni kalorije i makroe"
-    ],
-    "chute": "avokado, jaja, zelenje i jedan hrskav dodatak"
-   },
-   "pt-BR": {
-    "nom": "montar uma tigela do zero",
-    "accroche": "cortar, quebrar, _arrumar_",
-    "colonne": [
-     "uma tigela ocupa as mãos por dez minutos e te dá algo para mostrar no fim",
-     "_dica_: eu fotografo meu prato com o app calyra e ele estima as calorias e os macros"
-    ],
-    "chute": "abacate, ovos, folhas e uma cobertura crocante"
-   },
-   "fr": {
-    "nom": "faire un bol maison",
-    "accroche": "couper, casser, _disposer_",
-    "colonne": [
-     "un bol occupe tes mains dix minutes et te laisse quelque chose à montrer",
-     "_petite astuce_: je photographie mon assiette avec l'appli calyra, elle estime calories et macros"
-    ],
-    "chute": "avocat, œufs, verdure et un topping croquant"
-   },
-   "it": {
-    "nom": "una bowl da zero",
-    "accroche": "tagliare, rompere, _comporre_",
-    "colonne": [
-     "una bowl tiene le mani occupate per dieci minuti e ti lascia qualcosa da mostrare",
-     "_piccolo consiglio_: fotografo il piatto con l'app calyra e lei stima calorie e macro"
-    ],
-    "chute": "avocado, uova, verdure e un topping croccante"
-   },
-   "es-419": {
-    "nom": "un bowl desde cero",
-    "accroche": "cortar, romper, _acomodar_",
-    "colonne": [
-     "un bowl te ocupa las manos diez minutos y te deja algo que enseñar",
-     "_tip extra_: le tomo foto a mi plato con la app calyra y estima las calorías y los macros"
-    ],
-    "chute": "aguacate, huevos, verdes y un topping crujiente"
-   },
-   "el": {
-    "nom": "ένα bowl από το μηδέν",
-    "accroche": "κόβω, σπάω, _στήνω_",
-    "colonne": [
-     "ένα bowl κρατά τα χέρια απασχολημένα δέκα λεπτά και σου αφήνει κάτι να δείξεις",
-     "_μικρό tip_: φωτογραφίζω το πιάτο μου με την εφαρμογή calyra και εκτιμά θερμίδες και μακρο"
-    ],
-    "chute": "αβοκάντο, αυγά, πράσινα και κάτι τραγανό"
-   },
-   "tr": {
-    "nom": "sıfırdan bir kase hazırlamak",
-    "accroche": "dilimle, kır, _diz_",
-    "colonne": [
-     "bir kase ellerini on dakika meşgul eder ve sonunda gösterecek bir şeyin olur",
-     "_ipucu_: tabağımı calyra uygulamasıyla çekiyorum, kalori ve makroları tahmin ediyor"
-    ],
-    "chute": "avokado, yumurta, yeşillik ve bir çıtır malzeme"
-   },
-   "lv": {
-    "nom": "bļoda no nulles",
-    "accroche": "griez, sit, _kārto_",
-    "colonne": [
-     "bļoda desmit minūtes notur rokas aizņemtas, un beigās ir ko parādīt",
-     "_padoms_: es nofotografēju šķīvi lietotnē calyra, un tā novērtē kalorijas un makro"
-    ],
-    "chute": "avokado, olas, zaļumi un viena kraukšķīga piedeva"
-   },
-   "cs": {
-    "nom": "miska od nuly",
-    "accroche": "krájet, rozklepnout, _skládat_",
-    "colonne": [
-     "miska ti zaměstná ruce na deset minut a na konci máš co ukázat",
-     "_tip_: fotím si talíř v aplikaci calyra a ona odhadne kalorie a makra"
-    ],
-    "chute": "avokádo, vajíčka, zelenina a jedna křupavá přísada"
    }
   },
   {

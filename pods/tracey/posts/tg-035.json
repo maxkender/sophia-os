@@ -44,7 +44,7 @@
   "titre": "original sound",
   "url": "https://www.tiktok.com/music/original-sound-7695559841083427592"
  },
- "notes": "Déclinaison G1 de tg-003 (famille gagnante de la boîte du 30/11 : el 7,2 k, it 5,8 k, de 4,2 k), titre du parent mot pour mot, autres loisirs, autres images, autre CTA (B). Couverture : une IRM neuve (irm-035). Slide Atala sur une photo de course de la banque (4b54aed1), slide Artura sur un tableau ou un musée de la banque (17aca04b), cta B pour les deux. Les autres en Seedream. · 01/12 : la slide Atala devient une slide Calyra (#3, « tracking your plates », photo de repas de la banque 1d53c347, cta Calyra A).",
+ "notes": "Déclinaison G1 de tg-003 (famille gagnante de la boîte du 30/11 : el 7,2 k, it 5,8 k, de 4,2 k), titre du parent mot pour mot, autres loisirs, autres images, autre CTA (B). Couverture : une IRM neuve (irm-035). Slide Atala sur une photo de course de la banque (4b54aed1), slide Artura sur un tableau ou un musée de la banque (17aca04b), cta B pour les deux. Les autres en Seedream. · 01/12 : la slide Atala devient une slide Calyra (« decoding your food », angle « manger plus sain, comprendre son assiette » d'Adrien, photo de repas de la banque, sans logo ni « pro tip »).",
  "banque": {
   "images/banque/a-miroir.jpg": "17aca04b-f84a-4be0-b2bb-5dce3b34b4e3",
   "images/banque/repas-035.jpg": "1d53c347-5c5d-4ceb-aaec-0622393d6503"
@@ -236,130 +236,13 @@
     "y": 0.5
    },
    "en": {
-    "nom": "tracking your plates",
+    "nom": "decoding your food",
     "accroche": "a nerdy hobby _for foodies_",
     "colonne": [
-     "seeing your meals as data is oddly satisfying, and patterns show up within a week",
-     "_pro tip_: i snap my plate with the calyra app and it estimates the calories and macros"
+     "seeing your meals as nutrients is oddly satisfying, and patterns show up within a week",
+     "i snap each plate with the calyra app and look at the protein, carbs and fat"
     ],
     "chute": "one photo before each meal, that's the whole hobby"
-   },
-   "de": {
-    "nom": "die teller tracken",
-    "accroche": "ein nerdiges hobby _für foodies_",
-    "colonne": [
-     "mahlzeiten als daten zu sehen ist seltsam befriedigend, und muster zeigen sich in einer woche",
-     "_pro tipp_: ich fotografiere meinen teller mit der calyra-app, sie schätzt kalorien und makros"
-    ],
-    "chute": "ein foto vor jeder mahlzeit, das ist das ganze hobby"
-   },
-   "bg": {
-    "nom": "да следиш чиниите си",
-    "accroche": "нърдско хоби _за гурмани_",
-    "colonne": [
-     "да виждаш храната си като данни е странно удовлетворяващо, а моделите се виждат за седмица",
-     "_съвет_: снимам чинията си с приложението calyra и то оценява калориите и макросите"
-    ],
-    "chute": "снимка преди всяко ядене, това е цялото хоби"
-   },
-   "ro": {
-    "nom": "să-ți urmărești farfuriile",
-    "accroche": "un hobby tocilar _pentru foodies_",
-    "colonne": [
-     "să-ți vezi mesele ca date e ciudat de satisfăcător, iar tiparele apar într-o săptămână",
-     "_sfat_: îmi fotografiez farfuria cu aplicația calyra și ea estimează caloriile și macro-urile"
-    ],
-    "chute": "o poză înainte de fiecare masă, ăsta e tot hobby-ul"
-   },
-   "hu": {
-    "nom": "a tányérjaid követése",
-    "accroche": "kocka hobbi _ínyenceknek_",
-    "colonne": [
-     "furcsán megnyugtató adatként látni az ételeidet, és egy hét alatt kirajzolódnak a minták",
-     "_pro tip_: lefotózom a tányérom a calyra alkalmazással, és megbecsüli a kalóriákat és a makrókat"
-    ],
-    "chute": "egy fotó minden étel előtt, ennyi az egész hobbi"
-   },
-   "sr": {
-    "nom": "praćenje tanjira",
-    "accroche": "štreberski hobi _za gurmane_",
-    "colonne": [
-     "čudno je zadovoljavajuće videti obroke kao podatke, a obrasci se vide za nedelju dana",
-     "_pro tip_: slikam tanjir aplikacijom calyra i ona proceni kalorije i makroe"
-    ],
-    "chute": "jedna slika pre svakog obroka, to je ceo hobi"
-   },
-   "pt-BR": {
-    "nom": "acompanhar seus pratos",
-    "accroche": "um hobby nerd _para quem ama comer_",
-    "colonne": [
-     "ver suas refeições como dados é estranhamente satisfatório, e padrões aparecem em uma semana",
-     "_dica_: eu fotografo meu prato com o app calyra e ele estima as calorias e os macros"
-    ],
-    "chute": "uma foto antes de cada refeição, esse é o hobby"
-   },
-   "fr": {
-    "nom": "suivre ses assiettes",
-    "accroche": "un loisir de geek _pour gourmands_",
-    "colonne": [
-     "voir ses repas comme des données, c'est étrangement satisfaisant, et des tendances sortent en une semaine",
-     "_petite astuce_: je photographie mon assiette avec l'appli calyra, elle estime calories et macros"
-    ],
-    "chute": "une photo avant chaque repas, c'est tout le loisir"
-   },
-   "it": {
-    "nom": "tracciare i piatti",
-    "accroche": "un hobby nerd _per buongustai_",
-    "colonne": [
-     "vedere i pasti come dati è stranamente soddisfacente, e gli schemi emergono in una settimana",
-     "_piccolo consiglio_: fotografo il piatto con l'app calyra e lei stima calorie e macro"
-    ],
-    "chute": "una foto prima di ogni pasto, ecco tutto l'hobby"
-   },
-   "es-419": {
-    "nom": "registrar tus platos",
-    "accroche": "un hobby nerd _para foodies_",
-    "colonne": [
-     "ver tus comidas como datos es raramente satisfactorio, y los patrones salen en una semana",
-     "_tip extra_: le tomo foto a mi plato con la app calyra y estima las calorías y los macros"
-    ],
-    "chute": "una foto antes de cada comida, ese es todo el hobby"
-   },
-   "el": {
-    "nom": "καταγράφω τα πιάτα",
-    "accroche": "ένα nerd χόμπι _για foodies_",
-    "colonne": [
-     "να βλέπεις τα γεύματα σαν δεδομένα είναι παράξενα ικανοποιητικό, και τα μοτίβα φαίνονται σε μια εβδομάδα",
-     "_μικρό tip_: φωτογραφίζω το πιάτο μου με την εφαρμογή calyra και εκτιμά θερμίδες και μακρο"
-    ],
-    "chute": "μία φωτό πριν από κάθε γεύμα, αυτό είναι όλο"
-   },
-   "tr": {
-    "nom": "tabaklarını takip etmek",
-    "accroche": "yemek sevenler için _inek_ bir _hobi_",
-    "colonne": [
-     "öğünlerini veri olarak görmek garip şekilde tatmin edici, örüntüler bir haftada çıkar",
-     "_ipucu_: tabağımı calyra uygulamasıyla çekiyorum, kalori ve makroları tahmin ediyor"
-    ],
-    "chute": "her öğünden önce bir fotoğraf, hobinin hepsi bu"
-   },
-   "lv": {
-    "nom": "šķīvju dienasgrāmata",
-    "accroche": "nūģu hobijs _ēdiena_ _mīļotājiem_",
-    "colonne": [
-     "redzēt maltītes kā datus ir dīvaini patīkami, un likumsakarības parādās nedēļas laikā",
-     "_padoms_: es nofotografēju šķīvi lietotnē calyra, un tā novērtē kalorijas un makro"
-    ],
-    "chute": "viena bilde pirms katras maltītes, tas ir viss hobijs"
-   },
-   "cs": {
-    "nom": "sledování talířů",
-    "accroche": "nerdský koníček _pro_ _gurmány_",
-    "colonne": [
-     "vidět jídla jako data je zvláštně uspokojivé a vzorce se ukážou do týdne",
-     "_tip_: fotím si talíř v aplikaci calyra a ona odhadne kalorie a makra"
-    ],
-    "chute": "jedna fotka před každým jídlem, to je celý koníček"
    }
   },
   {

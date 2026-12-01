@@ -29,7 +29,7 @@
   "titre": "original sound",
   "url": "https://www.tiktok.com/music/original-sound-7695559841083427592"
  },
- "notes": "Full test (pas de post source) : « 10/10 hobbies for adhd brains that need to move », une accroche jamais faite chez nous, au format « 10/10 … if you have adhd » de @traceygreen589 (sa famille à 705 k, 532 k, 169 k). Slide Atala sur une photo de course de la banque (4d557f58), slide Artura sur un tableau ou un musée de la banque (b4661cab), cta A pour les deux. Les autres loisirs en Seedream. · 01/12 : la slide Atala devient une slide Calyra (#3, « eating after you move », photo de repas de la banque 11e36364, cta Calyra A).",
+ "notes": "Full test (pas de post source) : « 10/10 hobbies for adhd brains that need to move », une accroche jamais faite chez nous, au format « 10/10 … if you have adhd » de @traceygreen589 (sa famille à 705 k, 532 k, 169 k). Slide Atala sur une photo de course de la banque (4d557f58), slide Artura sur un tableau ou un musée de la banque (b4661cab), cta A pour les deux. Les autres loisirs en Seedream. · 01/12 : la slide Atala devient une slide Calyra (« eating after you move », angle « manger plus sain, comprendre son assiette » d'Adrien, photo de repas de la banque, sans logo ni « pro tip »).",
  "banque": {
   "images/banque/a-abstrait-expo.jpg": "b4661cab-f28b-41d9-950e-222d19cd37c7",
   "images/banque/repas-021.jpg": "11e36364-5e29-4de9-8f2a-34f6f6a6a61e"
@@ -176,127 +176,10 @@
     "nom": "eating after you move",
     "accroche": "refuel _like you mean it_",
     "colonne": [
-     "your body needs fuel after moving, and a real meal stops the late night snack hunt",
-     "_pro tip_: i snap my plate with the calyra app and it estimates the calories and macros"
+     "your body needs protein and carbs after moving, and a real meal stops the late night snack hunt",
+     "i snap my post-workout bowl with the calyra app to check the protein"
     ],
     "chute": "rice, chicken and broccoli within two hours"
-   },
-   "de": {
-    "nom": "essen nach der bewegung",
-    "accroche": "tank auf, _aber richtig_",
-    "colonne": [
-     "nach bewegung braucht dein körper energie, und eine echte mahlzeit stoppt die snack-jagd am abend",
-     "_pro tipp_: ich fotografiere meinen teller mit der calyra-app, sie schätzt kalorien und makros"
-    ],
-    "chute": "reis, hähnchen und brokkoli innerhalb von zwei stunden"
-   },
-   "bg": {
-    "nom": "храна след движение",
-    "accroche": "зареди се _както трябва_",
-    "colonne": [
-     "тялото ти иска гориво след движение, а истинското ядене спира нощния лов на закуски",
-     "_съвет_: снимам чинията си с приложението calyra и то оценява калориите и макросите"
-    ],
-    "chute": "ориз, пиле и броколи до два часа след това"
-   },
-   "ro": {
-    "nom": "să mănânci după mișcare",
-    "accroche": "alimentează-te _cum trebuie_",
-    "colonne": [
-     "corpul are nevoie de combustibil după mișcare, iar o masă reală oprește vânătoarea de gustări noaptea",
-     "_sfat_: îmi fotografiez farfuria cu aplicația calyra și ea estimează caloriile și macro-urile"
-    ],
-    "chute": "orez, pui și broccoli în două ore"
-   },
-   "hu": {
-    "nom": "evés mozgás után",
-    "accroche": "töltődj fel _rendesen_",
-    "colonne": [
-     "mozgás után a testednek üzemanyag kell, és egy igazi étel megállítja az éjszakai nassolást",
-     "_pro tip_: lefotózom a tányérom a calyra alkalmazással, és megbecsüli a kalóriákat és a makrókat"
-    ],
-    "chute": "rizs, csirke és brokkoli két órán belül"
-   },
-   "sr": {
-    "nom": "jelo posle kretanja",
-    "accroche": "napuni se _kako treba_",
-    "colonne": [
-     "telu posle kretanja treba gorivo, a pravi obrok zaustavlja noćni lov na grickalice",
-     "_pro tip_: slikam tanjir aplikacijom calyra i ona proceni kalorije i makroe"
-    ],
-    "chute": "pirinač, piletina i brokoli u roku od dva sata"
-   },
-   "pt-BR": {
-    "nom": "comer depois de se mexer",
-    "accroche": "reabasteça _de verdade_",
-    "colonne": [
-     "o corpo pede combustível depois do exercício, e uma refeição de verdade evita beliscar à noite",
-     "_dica_: eu fotografo meu prato com o app calyra e ele estima as calorias e os macros"
-    ],
-    "chute": "arroz, frango e brócolis em até duas horas"
-   },
-   "fr": {
-    "nom": "manger après avoir bougé",
-    "accroche": "recharge-toi _pour de vrai_",
-    "colonne": [
-     "ton corps a besoin de carburant après l'effort, et un vrai repas stoppe la chasse au grignotage du soir",
-     "_petite astuce_: je photographie mon assiette avec l'appli calyra, elle estime calories et macros"
-    ],
-    "chute": "riz, poulet et brocoli dans les deux heures"
-   },
-   "it": {
-    "nom": "mangiare dopo il movimento",
-    "accroche": "ricarica _sul serio_",
-    "colonne": [
-     "dopo il movimento il corpo vuole carburante, e un pasto vero ferma la caccia agli snack di notte",
-     "_piccolo consiglio_: fotografo il piatto con l'app calyra e lei stima calorie e macro"
-    ],
-    "chute": "riso, pollo e broccoli entro due ore"
-   },
-   "es-419": {
-    "nom": "comer después de moverte",
-    "accroche": "recarga _en serio_",
-    "colonne": [
-     "tu cuerpo necesita combustible después de moverse, y una comida real frena la cacería de snacks de noche",
-     "_tip extra_: le tomo foto a mi plato con la app calyra y estima las calorías y los macros"
-    ],
-    "chute": "arroz, pollo y brócoli en menos de dos horas"
-   },
-   "el": {
-    "nom": "φαγητό μετά την κίνηση",
-    "accroche": "γέμισε _μπαταρίες_ σωστά",
-    "colonne": [
-     "μετά την κίνηση το σώμα θέλει καύσιμο, και ένα κανονικό γεύμα σταματά το βραδινό τσιμπολόγημα",
-     "_μικρό tip_: φωτογραφίζω το πιάτο μου με την εφαρμογή calyra και εκτιμά θερμίδες και μακρο"
-    ],
-    "chute": "ρύζι, κοτόπουλο και μπρόκολο μέσα σε δύο ώρες"
-   },
-   "tr": {
-    "nom": "hareketten sonra yemek",
-    "accroche": "_gerçekten_ yakıt al",
-    "colonne": [
-     "hareketten sonra vücudun yakıta ihtiyaç duyar ve gerçek bir öğün gece atıştırma avını durdurur",
-     "_ipucu_: tabağımı calyra uygulamasıyla çekiyorum, kalori ve makroları tahmin ediyor"
-    ],
-    "chute": "iki saat içinde pirinç, tavuk ve brokoli"
-   },
-   "lv": {
-    "nom": "ēšana pēc kustības",
-    "accroche": "uzpildies _pa_ _īstam_",
-    "colonne": [
-     "pēc kustībām ķermenim vajag degvielu, un īsta maltīte aptur vēlu vakara našķu meklēšanu",
-     "_padoms_: es nofotografēju šķīvi lietotnē calyra, un tā novērtē kalorijas un makro"
-    ],
-    "chute": "rīsi, vista un brokoļi divu stundu laikā"
-   },
-   "cs": {
-    "nom": "jídlo po pohybu",
-    "accroche": "doplň palivo _pořádně_",
-    "colonne": [
-     "po pohybu tělo potřebuje palivo a pořádné jídlo zastaví noční lov na svačinu",
-     "_tip_: fotím si talíř v aplikaci calyra a ona odhadne kalorie a makra"
-    ],
-    "chute": "rýže, kuře a brokolice do dvou hodin"
    }
   },
   {

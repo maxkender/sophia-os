@@ -29,7 +29,7 @@
   "titre": "original sound",
   "url": "https://www.tiktok.com/music/original-sound-7695559841083427592"
  },
- "notes": "Full test (pas de post source) : « 10/10 winter hobbies that actually work if you have adhd », une accroche jamais faite chez nous, au format « 10/10 … if you have adhd » de @traceygreen589 (sa famille à 705 k, 532 k, 169 k). Slide Atala sur une photo de course de la banque (231396d9), slide Artura sur un tableau ou un musée de la banque (a159f9ee), cta B pour les deux. Les autres loisirs en Seedream. · 01/12 : la slide Atala devient une slide Calyra (#2, « a warm bowl of curry », photo de repas de la banque 07f69968, cta Calyra B).",
+ "notes": "Full test (pas de post source) : « 10/10 winter hobbies that actually work if you have adhd », une accroche jamais faite chez nous, au format « 10/10 … if you have adhd » de @traceygreen589 (sa famille à 705 k, 532 k, 169 k). Slide Atala sur une photo de course de la banque (231396d9), slide Artura sur un tableau ou un musée de la banque (a159f9ee), cta B pour les deux. Les autres loisirs en Seedream. · 01/12 : la slide Atala devient une slide Calyra (« a balanced winter bowl », angle « manger plus sain, comprendre son assiette » d'Adrien, photo de repas de la banque, sans logo ni « pro tip »).",
  "banque": {
   "images/banque/a-salle-chaude.jpg": "a159f9ee-e822-4a3c-8021-f0c21c8d211d",
   "images/banque/repas-008.jpg": "07f69968-ba63-4a14-a157-93a5f6d51d7c"
@@ -86,130 +86,13 @@
     "y": 0.5
    },
    "en": {
-    "nom": "a warm bowl of curry",
-    "accroche": "the coziest thing to _make in winter_",
+    "nom": "a balanced winter bowl",
+    "accroche": "comfort food that _still works_",
     "colonne": [
-     "a slow recipe with steps and smells keeps you present when it's dark at 4pm",
-     "_pro tip_: the calyra app estimates the calories and protein from one photo of my plate"
+     "a warm bowl with protein, carbs and vegetables keeps you full on the dark days when cravings hit",
+     "one photo with the calyra app and i can see what my curry really brings"
     ],
     "chute": "make a big pot and eat it three days in a row"
-   },
-   "de": {
-    "nom": "eine warme schüssel curry",
-    "accroche": "das gemütlichste, was man _im winter kocht_",
-    "colonne": [
-     "ein langsames rezept mit schritten und düften hält dich im moment, wenn es um 16 uhr dunkel ist",
-     "_pro tipp_: die calyra-app schätzt kalorien und protein aus einem foto meines tellers"
-    ],
-    "chute": "koch einen großen topf und iss drei tage davon"
-   },
-   "bg": {
-    "nom": "топла купа къри",
-    "accroche": "най-уютното нещо за _готвене през зимата_",
-    "colonne": [
-     "бавна рецепта със стъпки и аромати те държи тук, когато се стъмва в 16 ч.",
-     "_съвет_: приложението calyra оценява калориите и протеина от една снимка на чинията ми"
-    ],
-    "chute": "сготви голяма тенджера и яж от нея три дни"
-   },
-   "ro": {
-    "nom": "un bol cald de curry",
-    "accroche": "cel mai cozy lucru de _gătit iarna_",
-    "colonne": [
-     "o rețetă lentă, cu pași și mirosuri, te ține prezent când e întuneric la 4",
-     "_sfat_: aplicația calyra estimează caloriile și proteinele dintr-o poză a farfuriei mele"
-    ],
-    "chute": "fă o oală mare și mănâncă din ea trei zile"
-   },
-   "hu": {
-    "nom": "egy meleg tál curry",
-    "accroche": "a legmeghittebb _téli főzés_",
-    "colonne": [
-     "egy lassú recept lépésekkel és illatokkal jelen tart, amikor délután 4-kor sötét van",
-     "_pro tip_: a calyra alkalmazás egy fotóból megbecsüli a tányérom kalóriáit és fehérjéjét"
-    ],
-    "chute": "főzz egy nagy fazékkal, és egyél belőle három napig"
-   },
-   "sr": {
-    "nom": "topla činija karija",
-    "accroche": "najprijatnije što možeš _skuvati zimi_",
-    "colonne": [
-     "spor recept sa koracima i mirisima drži te prisutnim kad je mrak u 4 popodne",
-     "_pro tip_: aplikacija calyra proceni kalorije i proteine iz jedne slike mog tanjira"
-    ],
-    "chute": "skuvaj veliki lonac i jedi ga tri dana zaredom"
-   },
-   "pt-BR": {
-    "nom": "uma tigela quente de curry",
-    "accroche": "a coisa mais aconchegante de _fazer no inverno_",
-    "colonne": [
-     "uma receita lenta com passos e cheiros te mantém presente quando escurece às 16h",
-     "_dica_: o app calyra estima as calorias e a proteína a partir de uma foto do meu prato"
-    ],
-    "chute": "faça uma panela grande e coma três dias seguidos"
-   },
-   "fr": {
-    "nom": "un bol de curry chaud",
-    "accroche": "le truc le plus cosy _à faire en hiver_",
-    "colonne": [
-     "une recette lente, avec des étapes et des odeurs, te garde présent quand il fait nuit à 16 h",
-     "_petite astuce_: l'appli calyra estime calories et protéines avec une photo de mon assiette"
-    ],
-    "chute": "fais une grosse marmite, mange-la trois jours de suite"
-   },
-   "it": {
-    "nom": "una ciotola di curry",
-    "accroche": "la cosa più cozy _da fare d'inverno_",
-    "colonne": [
-     "una ricetta lenta, con passaggi e profumi, ti tiene presente quando è buio alle 16",
-     "_piccolo consiglio_: l'app calyra stima calorie e proteine da una foto del mio piatto"
-    ],
-    "chute": "fanne una pentola grande e mangiala per tre giorni"
-   },
-   "es-419": {
-    "nom": "un tazón de curry",
-    "accroche": "lo más acogedor _para hacer en invierno_",
-    "colonne": [
-     "una receta lenta con pasos y aromas te mantiene presente cuando oscurece a las 4",
-     "_tip extra_: la app calyra estima las calorías y la proteína con una foto de mi plato"
-    ],
-    "chute": "haz una olla grande y cómela tres días seguidos"
-   },
-   "el": {
-    "nom": "ένα ζεστό κάρι",
-    "accroche": "το πιο cozy _για τον χειμώνα_",
-    "colonne": [
-     "μια αργή συνταγή με βήματα και μυρωδιές σε κρατά παρόντα όταν νυχτώνει στις 4",
-     "_μικρό tip_: η εφαρμογή calyra εκτιμά θερμίδες και πρωτεΐνη από μία φωτό του πιάτου μου"
-    ],
-    "chute": "φτιάξε μεγάλη κατσαρόλα και φάε τρεις μέρες"
-   },
-   "tr": {
-    "nom": "sıcak bir kase köri",
-    "accroche": "_kışın_ _yapılacak_ en sıcak şey",
-    "colonne": [
-     "adımları ve kokusu olan yavaş bir tarif, saat 4'te hava kararınca seni anda tutar",
-     "_ipucu_: calyra uygulaması tabağımın tek fotoğrafından kalori ve proteini tahmin ediyor"
-    ],
-    "chute": "büyük bir tencere yap, üç gün üst üste ye"
-   },
-   "lv": {
-    "nom": "silta karija bļoda",
-    "accroche": "mājīgākais, ko _gatavot_ _ziemā_",
-    "colonne": [
-     "lēna recepte ar soļiem un smaržām notur tevi šeit, kad četros jau ir tumšs",
-     "_padoms_: lietotne calyra novērtē kalorijas un olbaltumvielas no viena šķīvja foto"
-    ],
-    "chute": "uztaisi lielu katlu un ēd trīs dienas pēc kārtas"
-   },
-   "cs": {
-    "nom": "teplá miska kari",
-    "accroche": "nejútulnější věc _na_ _zimu_",
-    "colonne": [
-     "pomalý recept s kroky a vůněmi tě drží v přítomnosti, když je ve čtyři tma",
-     "_tip_: aplikace calyra odhadne kalorie a bílkoviny z jedné fotky mého talíře"
-    ],
-    "chute": "uvař velký hrnec a jez ho tři dny po sobě"
    }
   },
   {

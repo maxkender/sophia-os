@@ -13,7 +13,7 @@
   "musique_titre": "original sound",
   "musique_url": "https://www.tiktok.com/music/original-sound-7639994017161186079",
   "inspirations": [],
-  "notes": "Premier original en MODE TEXTE du podz (Adrien, 01/12 : « je veux pas de texte burnt in. juste du texte écrit en anglais et après écrivable sur les slides de manière normale, distribuée et traduite pas au niveau des podz. juste avoir les images créées par les podz »). Il remplace lo-002 (le même post en texte gravé, rejeté). Son tube « healthy alternatives for your cravings » (3,9 M vues, 14/08, 8 slides) : sur chaque slide, une envie en haut et son alternative saine en bas. Images PROPRES sans IA : ses photos au pixel près, ses textes effacés par la forme de leurs lettres, refaits par retouche par exemples (`inpainter` : Criminisi puis vote PatchMatch, sans IA), ses marques effacées ou floutées (couverture : le « NADINECOOKS » du gobelet, le « CHRISTIAN DIOR » des lunettes, le « HYN » du sac ; slide 5 : l'étiquette du sachet de thé ; slide 8 : le relief de marque d'un carré de chocolat) ; couverture : sa photo du milieu (une femme qui boit dans sa voiture, son texte sur son bras, ses cheveux et son haut blanc) ne se rend pas propre sans IA : sur l'image propre seulement, elle est remplacée par une photo de la banque de l'OS (un bol de fruits, 12b68e58) ; sa référence la garde, avec son texte. Aucune célébrité. Le texte de chaque slide, en anglais, en minuscules comme elle : un seul texte par slide, l'envie et l'alternative sur deux lignes (Adrien : on garde le collage, un texte par slide) ; sa slide d'origine (référence) montre au créateur où poser chaque ligne. Aucune slide Calyra : l'OS place Calyra lui-même (Adrien, 01/12). Full test : premier original du label.",
+  "notes": "Premier original en MODE TEXTE du podz (Adrien, 01/12 : « je veux pas de texte burnt in. juste du texte écrit en anglais et après écrivable sur les slides de manière normale, distribuée et traduite pas au niveau des podz. juste avoir les images créées par les podz »). Il remplace lo-002 (le même post en texte gravé, rejeté). Son tube « healthy alternatives for your cravings » (3,9 M vues, 14/08, 8 slides) : sur chaque slide, une envie en haut et son alternative saine en bas. Images PROPRES sans IA : ses photos au pixel près, ses textes effacés par la forme de leurs lettres, refaits par retouche par exemples (`inpainter` : Criminisi puis vote PatchMatch, sans IA), ses marques effacées ou floutées (couverture : le « NADINECOOKS » du gobelet, le « CHRISTIAN DIOR » des lunettes, le « HYN » du sac ; slide 5 : l'étiquette du sachet de thé ; slide 8 : le relief de marque d'un carré de chocolat) ; couverture : sa photo du milieu (une femme qui boit dans sa voiture, son texte sur son bras, ses cheveux et son haut blanc) ne se rend pas propre sans IA : sur l'image propre seulement, elle est remplacée par une photo de la banque de l'OS (un bol de fruits, 12b68e58) ; sa référence la garde, avec son texte. Aucune célébrité. Le texte de chaque slide, en anglais, en minuscules comme elle : un seul texte par slide, l'envie et l'alternative sur deux lignes (Adrien : on garde le collage, un texte par slide) ; sa slide d'origine (référence) montre au créateur où poser chaque ligne. Slide 9, la DERNIÈRE : la slide Calyra (Adrien, 01/12 : « il faut rajouter la slide sur calyra du coup, genre la dernière slide, avec texte promo calyra »), marquée slide_app : la page Calyra de lo-002 sans son texte (le bol saumon de la banque, 118fd63a, et la vraie capture de Calyra, libellés anglais) ; son texte pont « bonus: track what you eat too » est réécrit par l'OS avec la pub Calyra dans chaque langue ; sa référence est sa propre image. Full test : premier original du label.",
   "images": {
     "images/source/7674004340935544082/1.jpg": {
       "source": "sa slide",
@@ -58,6 +58,10 @@
     "images/banque/bol-baies-peche.jpg": {
       "source": "banque",
       "banque": "12b68e58-4519-461f-a78d-1a8777f54330"
+    },
+    "images/banque/bol-saumon.jpg": {
+      "source": "banque",
+      "banque": "118fd63a-ebed-4575-9bd2-ab8285fbd8f6"
     }
   },
   "slides": [
@@ -432,6 +436,48 @@
       "legende_banque": "a plate of chocolate chip cookies above a plate of banana oatmeal cookies with chocolate chips",
       "media_id": "c18eef0e-aabd-4e0f-9b0a-fc05f5d76001",
       "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/pods/remakes_louaannee/references/lo-003/8.jpg"
+    },
+    {
+      "position": 9,
+      "image": "images/banque/bol-saumon.jpg",
+      "zones": [
+        {
+          "id": "app",
+          "type": "calyra",
+          "box": [
+            262,
+            352,
+            556,
+            1150
+          ],
+          "rotation": 4,
+          "efface": "aucun"
+        }
+      ],
+      "slide_app": true,
+      "carte": {
+        "mois": "February 2026",
+        "jours": [
+          "MON",
+          "TUE",
+          "WED",
+          "THU",
+          "FRI",
+          "SAT",
+          "SUN"
+        ],
+        "calories": "Calories",
+        "proteines": "Protein",
+        "lipides": "Fat",
+        "glucides": "Carbs",
+        "micronutriments": "Micronutrients",
+        "voir_tout": "See all",
+        "calcium": "Calcium"
+      },
+      "texte_overlay": "bonus: track what you eat too",
+      "legende_banque": "a bowl of salmon, rice, avocado and cucumber on a wooden table with a tilted phone showing a calorie and macros tracking screen",
+      "media_id": "9bc91de2-ac82-4ad7-9794-e01a9c39f347",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/pods/remakes_louaannee/references/lo-003/9.jpg"
     }
   ]
 }

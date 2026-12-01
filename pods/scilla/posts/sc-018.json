@@ -7,10 +7,36 @@
   "accroche": "(la solitude, 4 slides ; légende #loneliness #isolation)"
  },
  "titre": {
-  "en": "What a painting tells you based on how many people are in it"
+  "en": "What a painting tells you based on how many people are in it",
+  "de": "Was dir ein Gemälde verrät, je nachdem wie viele Menschen darauf sind",
+  "fr": "Ce qu'un tableau te dit selon le nombre de personnes dedans",
+  "it": "Cosa ti dice un quadro in base a quante persone ci sono",
+  "es": "Lo que te dice un cuadro según cuántas personas aparecen",
+  "pt-BR": "O que uma pintura te diz dependendo de quantas pessoas tem nela",
+  "hu": "Mit árul el egy festmény aszerint, hány ember van rajta",
+  "ro": "Ce îți spune un tablou după câți oameni sunt în el",
+  "lv": "Ko glezna tev pasaka atkarībā no tā, cik cilvēku tajā ir",
+  "cs": "Co ti obraz prozradí podle toho, kolik lidí na něm je",
+  "nl": "Wat een schilderij je vertelt aan de hand van hoeveel mensen erop staan",
+  "pl": "Co mówi ci obraz w zależności od tego, ile jest na nim osób",
+  "tr": "Bir tablonun sana anlattıkları, içinde kaç kişi olduğuna göre",
+  "sr": "Šta ti slika govori na osnovu toga koliko ljudi ima na njoj"
  },
  "legendes": {
-  "en": "one, two, a crowd or no one? 👇\n#art #paintings #arthistory #slowliving #solitude"
+  "en": "one, two, a crowd or no one? 👇\n#art #paintings #arthistory #slowliving #solitude",
+  "de": "eins, zwei, Gedränge oder niemand? 👇\n#kunst #gemälde #kunstgeschichte #slowliving #alleinsein",
+  "fr": "un, deux, la foule ou personne ? 👇\n#art #peinture #histoiredelart #slowliving #solitude",
+  "it": "uno, due, la folla o nessuno? 👇\n#arte #pittura #storiadellarte #slowliving #solitudine",
+  "es": "¿uno, dos, multitud o nadie? 👇\n#arte #pintura #historiadelarte #slowliving #soledad",
+  "pt-BR": "um, dois, multidão ou ninguém? 👇\n#arte #pintura #historiadaarte #slowliving #solidão",
+  "hu": "egy, kettő, tömeg vagy senki? 👇\n#művészet #festmények #művészettörténet #slowliving #egyedüllét",
+  "ro": "unu, doi, o mulțime sau nimeni? 👇\n#artă #picturi #istoriaartei #slowliving #singurătate",
+  "lv": "viens, divi, pūlis vai neviens? 👇\n#māksla #gleznas #mākslasvēsture #slowliving #vientulība",
+  "cs": "jeden, dva, dav, nebo nikdo? 👇\n#umění #obrazy #dějinyumění #slowliving #samota",
+  "nl": "één, twee, een menigte of niemand? 👇\n#kunst #schilderijen #kunstgeschiedenis #slowliving #rust",
+  "pl": "jeden, dwoje, tłum czy nikt? 👇\n#sztuka #obrazy #historiasztuki #slowliving #samotność",
+  "tr": "bir, iki, kalabalık mı yoksa hiç kimse mi? 👇\n#sanat #tablo #sanattarihi #slowliving #yalnızlık",
+  "sr": "jedan, dvoje, gomila ili niko? 👇\n#umetnost #slike #istorijaumetnosti #slowliving #samoća"
  },
  "musique": {
   "titre": "original sound (ben.cathedral)",
@@ -68,6 +94,45 @@
    },
    "en": {
     "titre": "What a painting tells you based on {how many people are in it}"
+   },
+   "de": {
+    "titre": "Was dir ein Gemälde verrät, je nachdem {wie viele Menschen darauf sind}"
+   },
+   "fr": {
+    "titre": "Ce qu'un tableau te dit selon {le nombre de personnes dedans}"
+   },
+   "it": {
+    "titre": "Cosa ti dice un quadro in base a {quante persone ci sono}"
+   },
+   "es": {
+    "titre": "Lo que te dice un cuadro según {cuántas personas aparecen}"
+   },
+   "pt-BR": {
+    "titre": "O que uma pintura te diz dependendo de {quantas pessoas tem nela}"
+   },
+   "hu": {
+    "titre": "Mit árul el egy festmény aszerint, {hány ember van rajta}"
+   },
+   "ro": {
+    "titre": "Ce îți spune un tablou după {câți oameni sunt în el}"
+   },
+   "lv": {
+    "titre": "Ko glezna tev pasaka atkarībā no tā, {cik cilvēku tajā ir}"
+   },
+   "cs": {
+    "titre": "Co ti obraz prozradí podle toho, {kolik lidí na něm je}"
+   },
+   "nl": {
+    "titre": "Wat een schilderij je vertelt aan de hand van {hoeveel mensen erop staan}"
+   },
+   "pl": {
+    "titre": "Co mówi ci obraz w zależności od tego, {ile jest na nim osób}"
+   },
+   "tr": {
+    "titre": "Bir tablonun sana anlattıkları, {içinde kaç kişi olduğuna} göre"
+   },
+   "sr": {
+    "titre": "Šta ti slika govori na osnovu toga {koliko ljudi ima na njoj}"
    }
   },
   {
@@ -76,6 +141,58 @@
    "en": {
     "titre": "One",
     "texte": "A conversation with yourself. Manet painted his wife Suzanne, a pianist, alone with her thoughts, looking at something we never see."
+   },
+   "de": {
+    "titre": "Eins",
+    "texte": "Ein Gespräch mit dir selbst. Manet malte seine Frau Suzanne, eine Pianistin, allein mit ihren Gedanken, den Blick auf etwas, das wir nie sehen."
+   },
+   "fr": {
+    "titre": "Un",
+    "texte": "Une conversation avec toi-même. Manet a peint sa femme Suzanne, pianiste, seule avec ses pensées, le regard posé sur quelque chose qu'on ne voit jamais."
+   },
+   "it": {
+    "titre": "Uno",
+    "texte": "Un dialogo interiore. Manet dipinse sua moglie Suzanne, pianista, sola con i suoi pensieri, mentre guarda qualcosa che non vediamo mai."
+   },
+   "es": {
+    "titre": "Uno",
+    "texte": "Un diálogo interior. Manet pintó a su mujer Suzanne, pianista, a solas con sus pensamientos, mirando algo que nunca llegamos a ver."
+   },
+   "pt-BR": {
+    "titre": "Um",
+    "texte": "Um diálogo interior. Manet pintou a esposa, Suzanne, pianista, sozinha com seus pensamentos, olhando para algo que a gente nunca vê."
+   },
+   "hu": {
+    "titre": "Egy",
+    "texte": "Beszélgetés önmagaddal. Manet a feleségét, a zongorista Suzanne-t festette meg, egyedül a gondolataival, ahogy valamit néz, amit mi sosem látunk."
+   },
+   "ro": {
+    "titre": "Unu",
+    "texte": "Un dialog cu tine. Manet și-a pictat soția, pe Suzanne, pianistă, singură cu gândurile ei, privind ceva ce noi nu vedem niciodată."
+   },
+   "lv": {
+    "titre": "Viens",
+    "texte": "Saruna ar sevi. Manē uzgleznoja savu sievu, pianisti Sizannu, vienatnē ar savām domām, skatoties uz kaut ko, ko mēs nekad neredzam."
+   },
+   "cs": {
+    "titre": "Jeden",
+    "texte": "Rozhovor se sebou. Manet namaloval svou ženu Suzanne, klavíristku, o samotě s jejími myšlenkami, jak se dívá na něco, co nikdy neuvidíme."
+   },
+   "nl": {
+    "titre": "Eén",
+    "texte": "Een gesprek met jezelf. Manet schilderde zijn vrouw Suzanne, een pianiste, alleen met haar gedachten, kijkend naar iets wat wij nooit zien."
+   },
+   "pl": {
+    "titre": "Jeden",
+    "texte": "Rozmowa z samym sobą. Manet namalował swoją żonę Suzanne, pianistkę, samą ze swoimi myślami, patrzącą na coś, czego nigdy nie zobaczymy."
+   },
+   "tr": {
+    "titre": "Bir",
+    "texte": "Kendinle bir sohbet. Manet, piyanist olan eşi Suzanne'ı düşünceleriyle baş başa, bizim hiç göremediğimiz bir şeye bakarken resmetti."
+   },
+   "sr": {
+    "titre": "Jedan",
+    "texte": "Razgovor sa samim sobom. Manet je naslikao svoju ženu Suzanne, pijanistkinju, samu sa svojim mislima, kako gleda nešto što mi nikad ne vidimo."
    }
   },
   {
@@ -84,6 +201,58 @@
    "en": {
     "titre": "Two",
     "texte": "A secret between two people. One girl plays, the other leans in to follow the music. Renoir puts you just outside, close enough to listen."
+   },
+   "de": {
+    "titre": "Zwei",
+    "texte": "Ein Geheimnis zwischen zweien. Ein Mädchen spielt, das andere beugt sich vor, um der Musik zu folgen. Renoir stellt dich knapp daneben, nah genug zum Zuhören."
+   },
+   "fr": {
+    "titre": "Deux",
+    "texte": "Un secret à deux. Une fille joue, l'autre se penche pour suivre la musique. Renoir te place juste à côté, assez près pour écouter."
+   },
+   "it": {
+    "titre": "Due",
+    "texte": "Un segreto a due. Una ragazza suona, l'altra si sporge per seguire la musica. Renoir ti lascia appena fuori, a portata d'orecchio."
+   },
+   "es": {
+    "titre": "Dos",
+    "texte": "Un secreto entre dos. Una chica toca, la otra se inclina para seguir la música. Renoir te deja justo fuera, lo bastante cerca para escuchar."
+   },
+   "pt-BR": {
+    "titre": "Dois",
+    "texte": "Um segredo entre duas pessoas. Uma menina toca, a outra se inclina para acompanhar a música. Renoir te deixa logo ali fora, perto o bastante para ouvir."
+   },
+   "hu": {
+    "titre": "Kettő",
+    "texte": "Titok két ember között. Az egyik lány játszik, a másik közelebb hajol, hogy kövesse a zenét. Renoir épp kívülre állít, elég közel ahhoz, hogy hallgasd."
+   },
+   "ro": {
+    "titre": "Doi",
+    "texte": "Un secret între doi oameni. O fată cântă, cealaltă se apleacă să urmărească muzica. Renoir te pune chiar în afara scenei, destul de aproape cât să asculți."
+   },
+   "lv": {
+    "titre": "Divi",
+    "texte": "Noslēpums starp diviem. Viena meitene spēlē, otra pieliecas, lai sekotu mūzikai. Renuārs noliek tevi tieši ārpusē, pietiekami tuvu, lai klausītos."
+   },
+   "cs": {
+    "titre": "Dva",
+    "texte": "Tajemství mezi dvěma lidmi. Jedna dívka hraje, druhá se naklání, aby sledovala hudbu. Renoir tě staví těsně mimo, dost blízko, aby šlo poslouchat."
+   },
+   "nl": {
+    "titre": "Twee",
+    "texte": "Een geheim tussen twee mensen. Het ene meisje speelt, het andere buigt zich naar de muziek. Renoir zet je er net buiten, dichtbij genoeg om mee te luisteren."
+   },
+   "pl": {
+    "titre": "Dwoje",
+    "texte": "Sekret między dwiema osobami. Jedna dziewczyna gra, druga nachyla się, żeby nadążać za muzyką. Renoir stawia cię tuż obok, na tyle blisko, żeby słuchać."
+   },
+   "tr": {
+    "titre": "İki",
+    "texte": "İki kişi arasında bir sır. Kızlardan biri çalıyor, diğeri müziği takip etmek için eğiliyor. Renoir seni hemen dışarıda, dinleyecek kadar yakında tutuyor."
+   },
+   "sr": {
+    "titre": "Dvoje",
+    "texte": "Tajna između dvoje ljudi. Jedna devojka svira, druga se naginje da prati muziku. Renoir te stavlja tik pored njih, dovoljno blizu da slušaš."
    }
   },
   {
@@ -92,6 +261,58 @@
    "en": {
     "titre": "A crowd",
     "texte": "A party you can walk into. Hals packed a whole carnival into one canvas, and every face is doing something different. I learned to look again one painting at a time, on Artura."
+   },
+   "de": {
+    "titre": "Gedränge",
+    "texte": "Ein Fest zum Reinspazieren. Hals hat einen ganzen Karneval auf eine Leinwand gepackt, und jedes Gesicht macht etwas anderes. Auf Artura habe ich neu sehen gelernt, Bild für Bild."
+   },
+   "fr": {
+    "titre": "La foule",
+    "texte": "Une fête où tu peux entrer. Hals a fait tenir tout un carnaval dans une seule toile, et chaque visage fait quelque chose de différent. J'ai réappris à regarder, un tableau à la fois, sur Artura."
+   },
+   "it": {
+    "titre": "La folla",
+    "texte": "Una festa in cui puoi entrare. Hals ha stipato un intero carnevale in una sola tela, e ogni volto fa qualcosa di diverso. Ho reimparato a guardare un quadro alla volta, su Artura."
+   },
+   "es": {
+    "titre": "Multitud",
+    "texte": "Una fiesta en la que puedes colarte. Hals metió un carnaval entero en un solo lienzo, y cada cara está haciendo algo distinto. Volví a aprender a mirar, cuadro a cuadro, en Artura."
+   },
+   "pt-BR": {
+    "titre": "Multidão",
+    "texte": "Uma festa onde você pode entrar. Hals enfiou um carnaval inteiro numa única tela, e cada rosto está fazendo algo diferente. Reaprendi a olhar, uma pintura de cada vez, no Artura."
+   },
+   "hu": {
+    "titre": "Tömeg",
+    "texte": "Egy buli, ahová besétálhatsz. Hals egy egész karnevált zsúfolt egyetlen vászonra, és minden arc mást csinál. Az Artura alkalmazásban újra megtanultam nézni, festményről festményre."
+   },
+   "ro": {
+    "titre": "O mulțime",
+    "texte": "O petrecere în care poți intra. Hals a înghesuit un carnaval întreg pe o singură pânză și fiecare chip face altceva. Am reînvățat să privesc, câte un tablou pe rând, pe Artura."
+   },
+   "lv": {
+    "titre": "Pūlis",
+    "texte": "Ballīte, kurā vari ieiet. Halss sablīvēja veselu karnevālu vienā audeklā, un katra seja dara ko citu. Es no jauna iemācījos skatīties, pa vienai gleznai, lietotnē Artura."
+   },
+   "cs": {
+    "titre": "Dav",
+    "texte": "Večírek, do kterého můžeš vejít. Hals nacpal celý karneval na jedno plátno a každá tvář dělá něco jiného. Znovu se učím dívat, obraz po obrazu, v aplikaci Artura."
+   },
+   "nl": {
+    "titre": "Een menigte",
+    "texte": "Een feest waar je zo in kunt lopen. Hals propte een heel carnaval op één doek, en elk gezicht doet iets anders. Ik leer weer kijken, schilderij voor schilderij, in Artura."
+   },
+   "pl": {
+    "titre": "Tłum",
+    "texte": "Impreza, na którą możesz po prostu wejść. Hals upchnął cały karnawał na jednym płótnie, a każda twarz robi coś innego. Na nowo uczę się patrzeć, obraz po obrazie, w aplikacji Artura."
+   },
+   "tr": {
+    "titre": "Kalabalık",
+    "texte": "İçine girebileceğin bir parti. Hals koca bir karnavalı tek bir tuvale sığdırdı ve her yüz başka bir şey yapıyor. Artura'da tablo tablo yeniden bakmayı öğreniyorum."
+   },
+   "sr": {
+    "titre": "Gomila",
+    "texte": "Žurka u koju možeš samo da uđeš. Hals je strpao ceo karneval na jedno platno, i svako lice radi nešto drugo. Ponovo učim da gledam, sliku po sliku, u aplikaciji Artura."
    }
   },
   {
@@ -100,6 +321,58 @@
    "en": {
     "titre": "No one",
     "texte": "Room for you. Courbet painted cliffs, a river and not a single person. The empty space is where your eyes get to rest."
+   },
+   "de": {
+    "titre": "Niemand",
+    "texte": "Platz für dich. Courbet malte Felsen, einen Fluss und keinen einzigen Menschen. In der Leere dürfen deine Augen ausruhen."
+   },
+   "fr": {
+    "titre": "Personne",
+    "texte": "De la place pour toi. Courbet a peint des falaises, une rivière et pas une seule personne. C'est dans ce vide que tes yeux se reposent."
+   },
+   "it": {
+    "titre": "Nessuno",
+    "texte": "Spazio per te. Courbet dipinse scogliere, un fiume e nemmeno una persona. Il vuoto è dove i tuoi occhi possono riposare."
+   },
+   "es": {
+    "titre": "Nadie",
+    "texte": "Espacio para ti. Courbet pintó acantilados, un río y ni una sola persona. El vacío es donde tus ojos pueden descansar."
+   },
+   "pt-BR": {
+    "titre": "Ninguém",
+    "texte": "Espaço para você. Courbet pintou falésias, um rio e nenhuma pessoa sequer. O vazio é onde seus olhos podem descansar."
+   },
+   "hu": {
+    "titre": "Senki",
+    "texte": "Hely neked. Courbet sziklákat és egy folyót festett, de egyetlen embert sem. Az üres térben pihenhet meg a szemed."
+   },
+   "ro": {
+    "titre": "Nimeni",
+    "texte": "Loc pentru tine. Courbet a pictat stânci, un râu și niciun om. În spațiul gol ochii tăi se pot odihni."
+   },
+   "lv": {
+    "titre": "Neviens",
+    "texte": "Vieta tev. Kurbē uzgleznoja klintis, upi un nevienu cilvēku. Tukšajā telpā tavas acis var atpūsties."
+   },
+   "cs": {
+    "titre": "Nikdo",
+    "texte": "Místo pro tebe. Courbet namaloval útesy, řeku a ani jednoho člověka. V prázdném prostoru si tvoje oči můžou odpočinout."
+   },
+   "nl": {
+    "titre": "Niemand",
+    "texte": "Ruimte voor jou. Courbet schilderde kliffen, een rivier en geen enkele mens. In die lege ruimte mogen je ogen rusten."
+   },
+   "pl": {
+    "titre": "Nikt",
+    "texte": "Miejsce dla ciebie. Courbet namalował klify, rzekę i ani jednego człowieka. W tej pustej przestrzeni twoje oczy mogą odpocząć."
+   },
+   "tr": {
+    "titre": "Hiç kimse",
+    "texte": "Sana yer var. Courbet kayalıkları ve bir nehri resmetti, tek bir insan bile yok. O boş alan, gözlerinin dinlendiği yer."
+   },
+   "sr": {
+    "titre": "Niko",
+    "texte": "Mesto za tebe. Courbet je naslikao litice, reku i nijednu osobu. Taj prazan prostor je mesto gde ti se oči odmaraju."
    }
   }
  ]

@@ -572,14 +572,19 @@ async function rejouerBloques(supabase: Supabase, body: any): Promise<Response> 
     .filter((l) => reservationPerimee(l.reserve_at) && estUuid(l.hub_id) && (!filtre || filtre.has(l.hub_id.toLowerCase())));
   if (perimes.length === 0) return json({ ok: true, simuler, total: 0, bilan: [] });
 
-  const { data: cands, error: errCands } = await supabase
-    .from("ruul_candidatures")
-    .select("site_id, nom, email, pays, pays_brut, ref, ruul_email, start_monday")
-    .in("site_id", perimes.map((l) => l.hub_id))
-    .not("signe_at", "is", null)
-    .is("os_profile_id", null);
-  if (errCands) throw errCands;
-  const parId = new Map(((cands ?? []) as CandidatureBloquee[]).map((c) => [String(c.site_id).toLowerCase(), c]));
+  // 1/12 : la liste des réservations périmées n'est pas bornée : lue par lots, comme « identites ».
+  const cands = await lireParLots<CandidatureBloquee>(
+    perimes.map((l) => l.hub_id),
+    "hub rejeu : candidatures",
+    (lot) =>
+      supabase
+        .from("ruul_candidatures")
+        .select("site_id, nom, email, pays, pays_brut, ref, ruul_email, start_monday")
+        .in("site_id", lot)
+        .not("signe_at", "is", null)
+        .is("os_profile_id", null),
+  );
+  const parId = new Map(cands.map((c) => [String(c.site_id).toLowerCase(), c]));
 
   const ouverts = await lirePaysOuverts(supabase);
   const tarifs = await lireTarifsZones(supabase);
@@ -821,11 +826,16 @@ async function identites(supabase: Supabase, body: any): Promise<Response> {
   if (ids.length > PROFILS_MAX) return json({ ok: false, error: `au plus ${PROFILS_MAX} hub_ids par appel` }, 400);
   if (ids.length === 0) return json({ ok: true, rows: [] });
 
-  const { data, error } = await supabase
-    .from("hub_posteurs")
-    .select("hub_id, prenom_legal, nom_legal, identite_le")
-    .in("hub_id", ids)
-    .not("identite_le", "is", null);
-  if (error) throw error;
-  return json({ ok: true, rows: data ?? [] });
+  // 1/12 : jusqu'à PROFILS_MAX (500) hub_ids : lus par lots (le garde-fou refuse plus de 400 valeurs dans un in(...)).
+  const rows = await lireParLots<{ hub_id: string; prenom_legal: string | null; nom_legal: string | null; identite_le: string | null }>(
+    ids,
+    "hub identites",
+    (lot) =>
+      supabase
+        .from("hub_posteurs")
+        .select("hub_id, prenom_legal, nom_legal, identite_le")
+        .in("hub_id", lot)
+        .not("identite_le", "is", null),
+  );
+  return json({ ok: true, rows });
 }

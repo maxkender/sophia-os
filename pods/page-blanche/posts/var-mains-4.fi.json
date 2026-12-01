@@ -1,0 +1,362 @@
+{
+ "post_id": "var-mains-4",
+ "slides": {
+  "1": {
+   "textes": {
+    "T1": {
+     "en": [
+      "10/10 habits to make you",
+      "extremely disciplined"
+     ],
+     "fr": "",
+     "texte": "kädet aina puhelimessa? [[anna niille muuta tekemistä]]"
+    },
+    "T2": {
+     "en": [
+      "(neuroscience edition)"
+     ],
+     "fr": "",
+     "texte": "(peukalot ansaitsevat lomaa)",
+     "alignement": "droite"
+    },
+    "T3": {
+     "en": [
+      ""
+     ],
+     "fr": "",
+     "garder": true
+    }
+   },
+   "images": {
+    "I1": {
+     "remplacer": {
+      "source": "sources/os_1c89ca95.jpg",
+      "boite": [
+       0,
+       0,
+       2368,
+       1760
+      ]
+     }
+    }
+   }
+  },
+  "2": {
+   "textes": {
+    "T1": {
+     "en": [
+      "let yourself be bored"
+     ],
+     "fr": "",
+     "texte": "opettele [[neulomaan]]"
+    },
+    "T2": {
+     "en": [
+      "every queue, walk and",
+      "bathroom break gets filled",
+      "with input now"
+     ],
+     "fr": "",
+     "texte": "kaksi puikkoa, yksi lankakerä ja ekana päivänä pelkkiä oikeita silmukoita. [[siinä kaikki]]"
+    },
+    "T3": {
+     "en": [
+      "that sounds harmless, but",
+      "you're removing every",
+      "chance your attention has",
+      "to sit still"
+     ],
+     "fr": "",
+     "texte": "molemmat kädet pitelevät puikkoja, joten [[puhelimelle ei jää kättä]]. ja rytmi rauhoittaa päätä"
+    },
+    "T4": {
+     "en": [
+      "spend 20–30 minutes a day with no podcast,",
+      "music, scrolling or second screen"
+     ],
+     "fr": "",
+     "texte": "voit neuloa vaikka sarjaa katsoessa. eka kaulahuivi tulee vinoon, mutta [[se on sun oma]]"
+    },
+    "T5": {
+     "en": [
+      "listen to your thoughts"
+     ],
+     "fr": "",
+     "texte": "[[ja talveksi on huivi]]"
+    }
+   },
+   "images": {
+    "I1": {
+     "remplacer": {
+      "source": "sources/os_63ea7c6d.jpg",
+      "boite": [
+       300,
+       0,
+       1400,
+       1760
+      ]
+     }
+    }
+   }
+  },
+  "3": {
+   "textes": {
+    "T1": {
+     "en": [
+      "stop procrastinating and",
+      "make a first draft"
+     ],
+     "fr": "",
+     "texte": "kokoa pöydälle [[1000 palan]] palapeli"
+    },
+    "T2": {
+     "en": [
+      "an idiot in motion goes",
+      "further than a genius at",
+      "rest"
+     ],
+     "fr": "",
+     "texte": "ensin reunat, sitten palat [[värien mukaan]] kasoihin"
+    },
+    "T3": {
+     "en": [
+      "get the first draft out",
+      "first, even if it feels",
+      "embarrassing"
+     ],
+     "fr": "",
+     "texte": "kun etsit sitä yhtä puuttuvaa palaa, [[aika kuluu ilman ruutua]]"
+    },
+    "T4": {
+     "en": [
+      "once something exists, you can fix it. staring at a blank",
+      "page gives you nothing to improve"
+     ],
+     "fr": "",
+     "texte": "jätä se pöydälle auki, ja aina kun käsi hakee puhelinta, laita paikalleen [[kolme palaa]]"
+    }
+   },
+   "images": {
+    "I1": {
+     "remplacer": {
+      "source": "sources/os_27c54892.jpg",
+      "boite": [
+       0,
+       600,
+       1760,
+       1260
+      ]
+     }
+    }
+   }
+  },
+  "4": {
+   "textes": {
+    "T1": {
+     "en": [
+      "write in a journal every day"
+     ],
+     "fr": "",
+     "texte": "istuta kasvi [[uuteen ruukkuun]]"
+    },
+    "T2": {
+     "en": [
+      "your thoughts feel messy and unclear until you try to",
+      "write them down"
+     ],
+     "fr": "",
+     "texte": "säkki multaa, vähän isompi ruukku ja sanomalehteä pöydän suojaksi"
+    },
+    "T3": {
+     "en": [
+      "writing forces you to",
+      "slow down and actually",
+      "figure out what you",
+      "think"
+     ],
+     "fr": "",
+     "texte": "avaat juuret sormin ja painelet mullan: [[kädet ovat mullassa]]"
+    },
+    "T4": {
+     "en": [
+      "even 5 minutes before",
+      "bed is proven to be",
+      "enough to start",
+      "thinking more clearly"
+     ],
+     "fr": "",
+     "texte": "sitten kastelet sitä aamuisin, ja [[jokainen uusi lehti]] tuntuu pieneltä voitolta"
+    }
+   },
+   "images": {
+    "I1": {
+     "remplacer": {
+      "source": "sources/os_c8b6f398.jpg",
+      "boite": [
+       400,
+       0,
+       1500,
+       1760
+      ]
+     }
+    }
+   }
+  },
+  "5": {
+   "textes": {
+    "T1": {
+     "en": [
+      "go on long walks without music"
+     ],
+     "fr": "",
+     "texte": "taittele [[origameja]]"
+    },
+    "T2": {
+     "en": [
+      "most people fill every walk with podcasts or music",
+      "and think they're being productive"
+     ],
+     "fr": "",
+     "texte": "neliön muotoinen paperi riittää. aloita klassikosta, [[paperikurjesta]]"
+    },
+    "T3": {
+     "en": [
+      "but your brain only",
+      "starts thinking for",
+      "itself when nothing is",
+      "feeding it input"
+     ],
+     "fr": "",
+     "texte": "jokaisen taitteen pitää olla tarkka, muuten kaikki hajoaa, joten [[huomio on sormissa]]"
+    },
+    "T4": {
+     "en": [
+      "walk in silence, let your mind wander, and your best",
+      "ideas will come from walks"
+     ],
+     "fr": "",
+     "texte": "jokainen taiteltu kurki jää pöydälle, [[skrollatut videot eivät jää]]"
+    }
+   },
+   "images": {
+    "I1": {
+     "remplacer": {
+      "source": "sources/os_eef60cec.jpg",
+      "boite": [
+       0,
+       0,
+       2368,
+       1760
+      ]
+     }
+    }
+   }
+  },
+  "6": {
+   "textes": {
+    "T1": {
+     "en": [
+      "learn things with no obvious",
+      "payoff"
+     ],
+     "fr": "",
+     "texte": "lyhennä vihdoin niiden farkkujen [[lahkeet]]"
+    },
+    "T2": {
+     "en": [
+      "history, philosophy,",
+      "physics, economics,",
+      "languages, whatever",
+      "genuinely interests you"
+     ],
+     "fr": "",
+     "texte": "ompelukone, lankarulla ja farkut, jotka ovat odottaneet tuolilla viikkokausia"
+    },
+    "T3": {
+     "en": [
+      "not every hour needs to",
+      "make money"
+     ],
+     "fr": "",
+     "texte": "[[poljin, ei ruutua]]"
+    },
+    "T4": {
+     "en": [
+      "broad knowledge gives your brain more ideas",
+      "to connect when you actually need to solve",
+      "something"
+     ],
+     "fr": "",
+     "texte": "käännä helma kahdesti, kiinnitä nuppineuloilla, ompele suoraan ohjaten kangasta molemmin käsin ja silitä"
+    },
+    "T5": {
+     "en": [
+      "also, it is just fun to be knowledgable!!"
+     ],
+     "fr": "",
+     "texte": "ja bonuksena [[farkut istuvat täydellisesti!!]]"
+    }
+   },
+   "images": {
+    "I1": {
+     "remplacer": {
+      "source": "sources/os_1554cc4c.jpg",
+      "boite": [
+       700,
+       0,
+       1500,
+       1760
+      ]
+     }
+    }
+   }
+  },
+  "7": {
+   "textes": {
+    "T1": {
+     "en": [
+      "read books instead of scrolling"
+     ],
+     "fr": "",
+     "texte": "ja jos [[tartut puhelimeen]] silti"
+    },
+    "T2": {
+     "en": [
+      "every hour you spend scrolling is an hour you could"
+     ],
+     "fr": "",
+     "texte": "käy sitä, kukaan ei neulo koko päivää"
+    },
+    "T3": {
+     "en": [
+      "read 10 pages a day, even",
+      "when you don't feel like it"
+     ],
+     "fr": "",
+     "texte": "tiedä sitten edes, [[miksi avaat sen]]"
+    },
+    "T4": {
+     "en": [
+      "you say you want to read",
+      "more, but get caught in the",
+      "algorithm every time"
+     ],
+     "fr": "",
+     "texte": "lyhyt oppitunti, opit jotain ja lukitset. [[ei skrollausta]]"
+    },
+    "T5": {
+     "en": [
+      "i used to doomscroll all day",
+      "but now use this thing that",
+      "blocks my apps until i read"
+     ],
+     "fr": "",
+     "texte": "päivän 5 minuuttini [[Sophia-sovelluksessa]]: miksi renessanssi syntyi italiassa. sitten takaisin neulomaan"
+    }
+   },
+   "images": {
+    "I1": "sophia_capture"
+   }
+  }
+ }
+}

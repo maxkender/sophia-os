@@ -136,7 +136,7 @@ export function themeMotsDuLabel(nomOuSlug: string | null | undefined): ThemeMot
   // garde son identité psycho. `art_girl` garde le genre et la photo de
   // profil de smart_girl, mais son @ et sa bio parlent d'art.
   if (estLabelArt(nomOuSlug)) return "art";
-  // La nutrition en dernier (29/11), comme l'art : `blond_male_fit` garde le
+  // La nutrition en dernier (29/11), comme l'art : `male_fit` garde le
   // genre et la photo de profil d'un label « male », mais son @ et sa bio
   // parlent de salle et de bien manger, plus de discipline.
   if (estLabelNutrition(nomOuSlug)) return "nutrition";

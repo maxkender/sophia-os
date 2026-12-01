@@ -1,0 +1,709 @@
+{
+ "id": "pt-039",
+ "titre": {
+  "en": "things to learn before you turn 25",
+  "fr": "ce qu'il faut apprendre avant 25 ans",
+  "es": "cosas que aprender antes de los 25",
+  "es-419": "cosas que aprender antes de los 25",
+  "it": "cose da imparare prima dei 25 anni",
+  "tr": "25 yaşından önce öğrenmen gerekenler",
+  "pt-BR": "coisas pra aprender antes dos 25",
+  "sl": "stvari, ki se jih je dobro naučiti pred 25. letom",
+  "de": "was du vor 25 lernen solltest",
+  "sk": "veci, ktoré sa oplatí naučiť pred 25",
+  "sv": "saker att lära sig innan du fyller 25",
+  "hu": "dolgok, amiket tanulj meg 25 éves korod előtt",
+  "sr": "stvari koje treba da naučiš pre 25. godine"
+ },
+ "legendes": {
+  "en": "small skills, big difference. save it for your twenties <3 #girlblogger #selfimprovement #learning #20s #thatgirl",
+  "fr": "des petites compétences, une grande différence. garde-le pour tes vingt ans <3 #girlblogger #developpementpersonnel #apprendre #20ans #thatgirl",
+  "es": "habilidades pequeñas, gran diferencia. guárdalo para tus veinte <3 #girlblogger #desarrollopersonal #aprender #20s #thatgirl",
+  "es-419": "habilidades pequeñas, gran diferencia. guárdalo para tus veintes <3 #girlblogger #desarrollopersonal #aprender #20s #thatgirl",
+  "it": "piccole abilità, grande differenza. salvalo per i tuoi vent'anni <3 #girlblogger #crescitapersonale #imparare #20anni #thatgirl",
+  "tr": "küçük beceriler, büyük fark. yirmili yaşların için kaydet <3 #girlblogger #kişiselgelişim #öğrenmek #20ler #thatgirl",
+  "pt-BR": "pequenas habilidades, grande diferença. salva pros seus vinte e poucos <3 #girlblogger #autodesenvolvimento #aprender #20s #thatgirl",
+  "sl": "majhne veščine, velika razlika. shrani si za svoja dvajseta <3 #girlblogger #osebnirazvoj #učenje #20s #thatgirl",
+  "de": "kleine fähigkeiten, großer unterschied. speicher es für deine zwanziger <3 #girlblogger #selbstverbesserung #lernen #20er #thatgirl",
+  "sk": "malé zručnosti, veľký rozdiel. ulož si to na svoje dvadsiatky <3 #girlblogger #osobnyrozvoj #ucenie #20s #thatgirl",
+  "sv": "små färdigheter, stor skillnad. spara till dina tjugoår <3 #girlblogger #självutveckling #lärande #20s #thatgirl",
+  "hu": "kis készségek, nagy különbség. mentsd el a húszas éveidre <3 #girlblogger #önfejlesztés #tanulás #20s #thatgirl",
+  "sr": "male veštine, velika razlika. sačuvaj za svoje dvadesete <3 #girlblogger #samorazvoj #učenje #20s #thatgirl"
+ },
+ "musique": {
+  "titre": "life is moving",
+  "url": "https://www.tiktok.com/music/life-is-moving-7537780321103005713"
+ },
+ "notes": "Déclinaison G1 (BLEO, 01/12) de pt-018 « things to learn before you turn 25 » (famille : fr 4 k r 3,77 ; es 1,7 k r 1,47 ; it 1,2 k), titre du parent mot pour mot. Tout le reste change : autres éléments (trouver l'étoile polaire à partir de la grande ourse : prolonger les deux étoiles du bout de la casserole, vrai ; préparer un voyage seule ; Sophia ; finir un livre qu'on n'aime pas encore ; un gâteau sans recette), autres photos (neuves), cta C (pt-018 avait cta B).",
+ "banque": {
+  "images/banque/amandier-van-gogh.jpg": "21d3e3b3-0af8-4baa-a9d8-345eecef38c4",
+  "images/banque/rue-balcon-nuit.jpg": "0201ee23-9864-4050-bb43-27a73b41517b",
+  "images/banque/montagne-peinture.jpg": "2413117d-c91a-4553-acc7-3e1d02addcaf",
+  "images/banque/galerie-trompette.jpg": "0d74c8bd-c779-4499-bf21-0e86fab62f80",
+  "images/banque/livre-lumiere-chaude.jpg": "114ca47c-19fd-4958-a0ce-eeee21c38d3d",
+  "images/banque/etoiles-filantes.jpg": "04ae0952-6a5c-4b4f-bc12-35317148e579",
+  "images/banque/couv-sac-livres.jpg": "13f7e543-e942-4fcd-8a91-54f839dd404e",
+  "images/banque/plaque-four.jpg": "5439e6d6-484f-4f7d-abfc-c0919500c24a",
+  "images/banque/brioche-cannelle.jpg": "c2c70be3-c719-4b47-980a-e1474dd72b8a",
+  "images/banque/voie-lactee.jpg": "01e5edfe-cc34-44ee-b80f-a1d78dbd0638",
+  "images/banque/pique-nique-livre.jpg": "47dc6811-1c90-4999-a00e-49ef59fbd25c"
+ },
+ "slides": [
+  {
+   "type": "couverture",
+   "photos": [
+    {
+     "image": "images/banque/couv-sac-livres.jpg",
+     "x": 560,
+     "y": 94,
+     "l": 520,
+     "h": 800
+    },
+    {
+     "image": "images/banque/galerie-trompette.jpg",
+     "x": 0,
+     "y": 850,
+     "l": 660,
+     "h": 560
+    }
+   ],
+   "titre": {
+    "cx": 282,
+    "base": 560
+   },
+   "en": {
+    "titre": "things to learn\nbefore you\nturn 25"
+   },
+   "fr": {
+    "titre": "ce qu'il faut\napprendre avant\n25 ans"
+   },
+   "es": {
+    "titre": "cosas que aprender\nantes de los 25"
+   },
+   "es-419": {
+    "titre": "cosas que aprender\nantes de los 25"
+   },
+   "it": {
+    "titre": "cose da imparare\nprima dei 25 anni"
+   },
+   "tr": {
+    "titre": "25 yaşından önce\nöğrenmen\ngerekenler"
+   },
+   "pt-BR": {
+    "titre": "coisas pra aprender\nantes dos 25"
+   },
+   "sl": {
+    "titre": "stvari, ki se jih je\ndobro naučiti\npred 25. letom"
+   },
+   "de": {
+    "titre": "was du vor 25\nlernen solltest"
+   },
+   "sk": {
+    "titre": "veci, ktoré sa\noplatí naučiť\npred 25"
+   },
+   "sv": {
+    "titre": "saker att lära sig\ninnan du fyller 25"
+   },
+   "hu": {
+    "titre": "dolgok, amiket\ntanulj meg 25 éves\nkorod előtt"
+   },
+   "sr": {
+    "titre": "stvari koje treba\nda naučiš pre\n25. godine"
+   }
+  },
+  {
+   "type": "element",
+   "photos": [
+    {
+     "image": "images/banque/etoiles-filantes.jpg",
+     "format": "paysage"
+    },
+    {
+     "image": "images/banque/voie-lactee.jpg",
+     "format": "portrait"
+    }
+   ],
+   "en": {
+    "titre": "1. how to find the north star",
+    "paragraphes": [
+     "Find the big dipper, then follow the two stars at the end of its bowl. they point straight to the north star.",
+     "You'll never feel completely lost under a clear sky again"
+    ]
+   },
+   "fr": {
+    "titre": "1. trouver l'étoile polaire",
+    "paragraphes": [
+     "Trouve la grande ourse, puis suis les deux étoiles au bout de la casserole. elles pointent droit vers l'étoile polaire.",
+     "Tu ne te sentiras plus jamais complètement perdue sous un ciel clair"
+    ]
+   },
+   "es": {
+    "titre": "1. encontrar la estrella polar",
+    "paragraphes": [
+     "Busca la osa mayor y sigue las dos estrellas del extremo del cazo. apuntan directo a la estrella polar.",
+     "Nunca volverás a sentirte del todo perdida bajo un cielo despejado"
+    ]
+   },
+   "es-419": {
+    "titre": "1. encontrar la estrella polar",
+    "paragraphes": [
+     "Busca la osa mayor y sigue las dos estrellas del extremo del cucharón. apuntan directo a la estrella polar.",
+     "Nunca vas a volver a sentirte totalmente perdida bajo un cielo despejado"
+    ]
+   },
+   "it": {
+    "titre": "1. trovare la stella polare",
+    "paragraphes": [
+     "Trova l'orsa maggiore e segui le due stelle in fondo al carro. puntano dritte alla stella polare.",
+     "Non ti sentirai mai più del tutto persa sotto un cielo sereno"
+    ]
+   },
+   "tr": {
+    "titre": "1. kutup yıldızını bulmak",
+    "paragraphes": [
+     "Büyük ayıyı bul, sonra kepçenin ucundaki iki yıldızı takip et. doğrudan kutup yıldızını gösterirler.",
+     "Açık bir gökyüzünün altında bir daha asla tamamen kaybolmuş hissetmezsin"
+    ]
+   },
+   "pt-BR": {
+    "titre": "1. achar a estrela polar",
+    "paragraphes": [
+     "Acha a ursa maior e segue as duas estrelas da ponta da panela. elas apontam direto pra estrela polar.",
+     "Você nunca mais vai se sentir totalmente perdida debaixo de um céu limpo"
+    ]
+   },
+   "sl": {
+    "titre": "1. najti severnico",
+    "paragraphes": [
+     "Poišči veliki voz in sledi zvezdama na koncu njegove ponve. kažeta naravnost na severnico.",
+     "Pod jasnim nebom se ne boš nikoli več počutila popolnoma izgubljeno"
+    ]
+   },
+   "de": {
+    "titre": "1. den polarstern finden",
+    "paragraphes": [
+     "Such den großen wagen und folge den beiden sternen am ende seines kastens. sie zeigen direkt auf den polarstern.",
+     "Unter einem klaren himmel fühlst du dich nie wieder ganz verloren"
+    ]
+   },
+   "sk": {
+    "titre": "1. nájsť polárku",
+    "paragraphes": [
+     "Nájdi veľký voz a pokračuj po dvoch hviezdach na konci jeho vozíka. ukazujú priamo na polárku.",
+     "Pod jasnou oblohou sa už nikdy nebudeš cítiť úplne stratená"
+    ]
+   },
+   "sv": {
+    "titre": "1. hitta polstjärnan",
+    "paragraphes": [
+     "Hitta karlavagnen och följ de två stjärnorna i slutet av vagnen. de pekar rakt mot polstjärnan.",
+     "Du känner dig aldrig helt vilse under en klar himmel igen"
+    ]
+   },
+   "hu": {
+    "titre": "1. a sarkcsillag megtalálása",
+    "paragraphes": [
+     "Keresd meg a göncölszekeret, és kövesd a kocsi végén lévő két csillagot. egyenesen a sarkcsillagra mutatnak.",
+     "Tiszta ég alatt soha többé nem érzed magad teljesen elveszettnek"
+    ]
+   },
+   "sr": {
+    "titre": "1. kako da pronađeš severnjaču",
+    "paragraphes": [
+     "Pronađi veliki medved i prati dve zvezde na kraju njegovih kola. pokazuju pravo na severnjaču.",
+     "Pod vedrim nebom se više nikad nećeš osećati potpuno izgubljeno"
+    ]
+   }
+  },
+  {
+   "type": "element",
+   "photos": [
+    {
+     "image": "images/banque/rue-balcon-nuit.jpg",
+     "format": "paysage"
+    },
+    {
+     "image": "images/banque/montagne-peinture.jpg",
+     "format": "portrait"
+    }
+   ],
+   "en": {
+    "titre": "2. how to plan a trip alone",
+    "paragraphes": [
+     "Plan one short trip on your own: the train, a room, one museum, one walk. then actually go.",
+     "You learn you can handle a whole city by yourself, and that changes everything"
+    ]
+   },
+   "fr": {
+    "titre": "2. préparer un voyage seule",
+    "paragraphes": [
+     "Prépare un petit voyage toute seule : le train, une chambre, un musée, une balade. puis pars vraiment.",
+     "Tu découvres que tu peux gérer une ville entière seule, et ça change tout"
+    ]
+   },
+   "es": {
+    "titre": "2. planear un viaje sola",
+    "paragraphes": [
+     "Planea un viaje corto tú sola: el tren, una habitación, un museo, un paseo. y luego ve de verdad.",
+     "Descubres que puedes con una ciudad entera tú sola, y eso lo cambia todo"
+    ]
+   },
+   "es-419": {
+    "titre": "2. planear un viaje sola",
+    "paragraphes": [
+     "Planea un viaje corto tú sola: el tren, un cuarto, un museo, una caminata. y luego ve de verdad.",
+     "Descubres que puedes con una ciudad entera tú sola, y eso lo cambia todo"
+    ]
+   },
+   "it": {
+    "titre": "2. organizzare un viaggio da sola",
+    "paragraphes": [
+     "Organizza un breve viaggio da sola: il treno, una stanza, un museo, una passeggiata. poi parti davvero.",
+     "Scopri che sai gestire un'intera città da sola, e questo cambia tutto"
+    ]
+   },
+   "tr": {
+    "titre": "2. tek başına bir gezi planlamak",
+    "paragraphes": [
+     "Kendi başına kısa bir gezi planla: tren, bir oda, bir müze, bir yürüyüş. sonra gerçekten git.",
+     "Koca bir şehirle tek başına baş edebildiğini görürsün, ve bu her şeyi değiştirir"
+    ]
+   },
+   "pt-BR": {
+    "titre": "2. planejar uma viagem sozinha",
+    "paragraphes": [
+     "Planeja uma viagem curta sozinha: o trem, um quarto, um museu, uma caminhada. aí vai de verdade.",
+     "Você descobre que dá conta de uma cidade inteira sozinha, e isso muda tudo"
+    ]
+   },
+   "sl": {
+    "titre": "2. načrtovati izlet sama",
+    "paragraphes": [
+     "Sama načrtuj kratek izlet: vlak, sobo, en muzej, en sprehod. nato res pojdi.",
+     "Ugotoviš, da zmoreš celo mesto sama, in to spremeni vse"
+    ]
+   },
+   "de": {
+    "titre": "2. eine reise allein planen",
+    "paragraphes": [
+     "Plan eine kurze reise ganz allein: den zug, ein zimmer, ein museum, einen spaziergang. und dann fahr wirklich.",
+     "Du merkst, dass du eine ganze stadt allein schaffst, und das ändert alles"
+    ]
+   },
+   "sk": {
+    "titre": "2. naplánovať výlet sama",
+    "paragraphes": [
+     "Naplánuj si krátky výlet sama: vlak, izbu, jedno múzeum, jednu prechádzku. a potom naozaj choď.",
+     "Zistíš, že zvládneš celé mesto sama, a to zmení všetko"
+    ]
+   },
+   "sv": {
+    "titre": "2. planera en resa ensam",
+    "paragraphes": [
+     "Planera en kort resa helt själv: tåget, ett rum, ett museum, en promenad. och åk sedan på riktigt.",
+     "Du märker att du klarar en hel stad på egen hand, och det förändrar allt"
+    ]
+   },
+   "hu": {
+    "titre": "2. egy utazás egyedül",
+    "paragraphes": [
+     "Tervezz meg egyedül egy rövid utat: a vonatot, egy szobát, egy múzeumot, egy sétát. aztán tényleg indulj el.",
+     "Rájössz, hogy egy egész várost elboldogítasz egyedül, és ez mindent megváltoztat"
+    ]
+   },
+   "sr": {
+    "titre": "2. kako da isplaniraš put sama",
+    "paragraphes": [
+     "Isplaniraj kratak put sama: voz, sobu, jedan muzej, jednu šetnju. a onda zaista idi.",
+     "Shvatiš da možeš sama sa celim gradom, i to menja sve"
+    ]
+   }
+  },
+  {
+   "type": "sophia",
+   "photos": [
+    {
+     "image": "images/banque/amandier-van-gogh.jpg",
+     "format": "paysage"
+    }
+   ],
+   "en": {
+    "titre": "3. a little of everything",
+    "paragraphes": [
+     "One lesson a day on Sophia, like why we dream, with a little quiz after. history, art, science, a bit of everything.",
+     "Ten minutes a day, and you can join almost any conversation"
+    ]
+   },
+   "fr": {
+    "titre": "3. un peu de tout",
+    "paragraphes": [
+     "Une leçon par jour sur Sophia, genre pourquoi on rêve, avec un petit quiz après. histoire, art, sciences, un peu de tout.",
+     "Dix minutes par jour, et tu peux suivre presque n'importe quelle conversation"
+    ]
+   },
+   "es": {
+    "titre": "3. un poco de todo",
+    "paragraphes": [
+     "Una lección al día en Sophia, como por qué soñamos, con un pequeño quiz al final. historia, arte, ciencia, un poco de todo.",
+     "Diez minutos al día, y puedes unirte a casi cualquier conversación"
+    ]
+   },
+   "es-419": {
+    "titre": "3. un poco de todo",
+    "paragraphes": [
+     "Una lección al día en Sophia, como por qué soñamos, con un pequeño quiz al final. historia, arte, ciencia, un poco de todo.",
+     "Diez minutos al día, y puedes entrar a casi cualquier plática"
+    ]
+   },
+   "it": {
+    "titre": "3. un po' di tutto",
+    "paragraphes": [
+     "Una lezione al giorno su Sophia, tipo perché sogniamo, con un piccolo quiz alla fine. storia, arte, scienza, un po' di tutto.",
+     "Dieci minuti al giorno, e puoi entrare in quasi ogni conversazione"
+    ]
+   },
+   "tr": {
+    "titre": "3. her şeyden biraz",
+    "paragraphes": [
+     "Her gün Sophia'da bir ders, mesela neden rüya görürüz, sonunda da küçük bir test. tarih, sanat, bilim, her şeyden biraz.",
+     "Günde on dakika, ve neredeyse her sohbete katılabilirsin"
+    ]
+   },
+   "pt-BR": {
+    "titre": "3. um pouco de tudo",
+    "paragraphes": [
+     "Uma aula por dia no Sophia, tipo por que a gente sonha, com um quiz no final. história, arte, ciência, um pouco de tudo.",
+     "Dez minutos por dia, e você entra em quase qualquer conversa"
+    ]
+   },
+   "sl": {
+    "titre": "3. malo vsega",
+    "paragraphes": [
+     "Ena lekcija na dan v aplikaciji Sophia, recimo zakaj sanjamo, na koncu pa kratek kviz. zgodovina, umetnost, znanost, malo vsega.",
+     "Deset minut na dan, in lahko se vključiš v skoraj vsak pogovor"
+    ]
+   },
+   "de": {
+    "titre": "3. ein bisschen von allem",
+    "paragraphes": [
+     "Eine lektion am tag auf Sophia, zum beispiel warum wir träumen, mit einem kleinen quiz danach. geschichte, kunst, wissenschaft, ein bisschen von allem.",
+     "Zehn minuten am tag, und du kannst bei fast jedem gespräch mitreden"
+    ]
+   },
+   "sk": {
+    "titre": "3. trochu zo všetkého",
+    "paragraphes": [
+     "Jedna lekcia denne v aplikácii Sophia, napríklad prečo snívame, a na konci malý kvíz. história, umenie, veda, trochu zo všetkého.",
+     "Desať minút denne a zapojíš sa takmer do každého rozhovoru"
+    ]
+   },
+   "sv": {
+    "titre": "3. lite av allt",
+    "paragraphes": [
+     "En lektion om dagen på Sophia, som varför vi drömmer, med ett litet quiz efteråt. historia, konst, vetenskap, lite av allt.",
+     "Tio minuter om dagen, och du kan hänga med i nästan alla samtal"
+    ]
+   },
+   "hu": {
+    "titre": "3. egy kicsit mindenből",
+    "paragraphes": [
+     "Minden nap egy lecke a Sophia appban, például hogy miért álmodunk, a végén egy kis kvízzel. történelem, művészet, tudomány, egy kicsit mindenből.",
+     "Napi tíz perc, és szinte bármilyen beszélgetésbe be tudsz kapcsolódni"
+    ]
+   },
+   "sr": {
+    "titre": "3. pomalo od svega",
+    "paragraphes": [
+     "Jedna lekcija dnevno u aplikaciji Sophia, na primer zašto sanjamo, sa malim kvizom na kraju. istorija, umetnost, nauka, pomalo od svega.",
+     "Deset minuta dnevno, i možeš da se uključiš u skoro svaki razgovor"
+    ]
+   }
+  },
+  {
+   "type": "element",
+   "photos": [
+    {
+     "image": "images/banque/livre-lumiere-chaude.jpg",
+     "format": "paysage"
+    },
+    {
+     "image": "images/banque/pique-nique-livre.jpg",
+     "format": "portrait"
+    }
+   ],
+   "en": {
+    "titre": "4. how to finish a hard book",
+    "paragraphes": [
+     "Read twenty pages a day, even when it's slow, and write one line about what happened.",
+     "The day you finish your first hard book, you know you can finish anything"
+    ]
+   },
+   "fr": {
+    "titre": "4. finir un livre difficile",
+    "paragraphes": [
+     "Lis vingt pages par jour, même quand c'est lent, et écris une ligne sur ce qui s'est passé.",
+     "Le jour où tu finis ton premier livre difficile, tu sais que tu peux tout finir"
+    ]
+   },
+   "es": {
+    "titre": "4. terminar un libro difícil",
+    "paragraphes": [
+     "Lee veinte páginas al día, aunque vaya lento, y escribe una línea sobre lo que pasó.",
+     "El día que terminas tu primer libro difícil, sabes que puedes terminar cualquier cosa"
+    ]
+   },
+   "es-419": {
+    "titre": "4. terminar un libro difícil",
+    "paragraphes": [
+     "Lee veinte páginas al día, aunque vaya lento, y escribe una línea sobre lo que pasó.",
+     "El día que terminas tu primer libro difícil, sabes que puedes terminar lo que sea"
+    ]
+   },
+   "it": {
+    "titre": "4. finire un libro difficile",
+    "paragraphes": [
+     "Leggi venti pagine al giorno, anche quando è lento, e scrivi una riga su cosa è successo.",
+     "Il giorno in cui finisci il tuo primo libro difficile, sai che puoi finire tutto"
+    ]
+   },
+   "tr": {
+    "titre": "4. zor bir kitabı bitirmek",
+    "paragraphes": [
+     "Yavaş gitse bile günde yirmi sayfa oku ve ne olduğuna dair bir satır yaz.",
+     "İlk zor kitabını bitirdiğin gün, her şeyi bitirebileceğini bilirsin"
+    ]
+   },
+   "pt-BR": {
+    "titre": "4. terminar um livro difícil",
+    "paragraphes": [
+     "Lê vinte páginas por dia, mesmo quando está lento, e escreve uma linha sobre o que aconteceu.",
+     "No dia em que você termina seu primeiro livro difícil, sabe que consegue terminar qualquer coisa"
+    ]
+   },
+   "sl": {
+    "titre": "4. prebrati težko knjigo",
+    "paragraphes": [
+     "Beri dvajset strani na dan, tudi ko gre počasi, in zapiši eno vrstico o tem, kaj se je zgodilo.",
+     "Ko prebereš prvo težko knjigo, veš, da zmoreš dokončati karkoli"
+    ]
+   },
+   "de": {
+    "titre": "4. ein schweres buch beenden",
+    "paragraphes": [
+     "Lies zwanzig seiten am tag, auch wenn es langsam geht, und schreib eine zeile darüber, was passiert ist.",
+     "Am tag, an dem du dein erstes schweres buch beendest, weißt du, dass du alles schaffen kannst"
+    ]
+   },
+   "sk": {
+    "titre": "4. dočítať ťažkú knihu",
+    "paragraphes": [
+     "Čítaj dvadsať strán denne, aj keď to ide pomaly, a zapíš si jeden riadok o tom, čo sa stalo.",
+     "V deň, keď dočítaš prvú ťažkú knihu, vieš, že dokážeš dokončiť čokoľvek"
+    ]
+   },
+   "sv": {
+    "titre": "4. läsa ut en svår bok",
+    "paragraphes": [
+     "Läs tjugo sidor om dagen, även när det går långsamt, och skriv en rad om vad som hände.",
+     "Dagen du läser ut din första svåra bok vet du att du kan klara vad som helst"
+    ]
+   },
+   "hu": {
+    "titre": "4. egy nehéz könyv befejezése",
+    "paragraphes": [
+     "Olvass napi húsz oldalt, akkor is, ha lassan halad, és írj egy sort arról, mi történt.",
+     "Azon a napon, amikor befejezed az első nehéz könyvedet, tudod, hogy bármit be tudsz fejezni"
+    ]
+   },
+   "sr": {
+    "titre": "4. kako da završiš tešku knjigu",
+    "paragraphes": [
+     "Čitaj dvadeset strana dnevno, čak i kad ide sporo, i napiši jedan red o tome šta se desilo.",
+     "Dana kad završiš svoju prvu tešku knjigu, znaš da možeš da završiš bilo šta"
+    ]
+   }
+  },
+  {
+   "type": "element",
+   "photos": [
+    {
+     "image": "images/banque/brioche-cannelle.jpg",
+     "format": "paysage"
+    },
+    {
+     "image": "images/banque/plaque-four.jpg",
+     "format": "portrait"
+    }
+   ],
+   "en": {
+    "titre": "5. one bake from memory",
+    "paragraphes": [
+     "Learn one cake or one bread so well that you can make it without the recipe.",
+     "You'll always have something to bring, and a story about where it comes from"
+    ]
+   },
+   "fr": {
+    "titre": "5. une recette par cœur",
+    "paragraphes": [
+     "Apprends un gâteau ou un pain si bien que tu peux le faire sans recette.",
+     "Tu auras toujours quelque chose à apporter, et une histoire sur son origine"
+    ]
+   },
+   "es": {
+    "titre": "5. una receta de memoria",
+    "paragraphes": [
+     "Aprende un bizcocho o un pan tan bien que puedas hacerlo sin la receta.",
+     "Siempre tendrás algo que llevar, y una historia sobre de dónde viene"
+    ]
+   },
+   "es-419": {
+    "titre": "5. una receta de memoria",
+    "paragraphes": [
+     "Aprende un pastel o un pan tan bien que puedas hacerlo sin la receta.",
+     "Siempre vas a tener algo que llevar, y una historia sobre de dónde viene"
+    ]
+   },
+   "it": {
+    "titre": "5. una ricetta a memoria",
+    "paragraphes": [
+     "Impara una torta o un pane così bene da farlo senza ricetta.",
+     "Avrai sempre qualcosa da portare, e una storia su da dove viene"
+    ]
+   },
+   "tr": {
+    "titre": "5. ezbere bir tarif",
+    "paragraphes": [
+     "Bir keki ya da ekmeği o kadar iyi öğren ki tarifsiz yapabilesin.",
+     "Götürecek hep bir şeyin olur, ve nereden geldiğine dair bir hikâyen"
+    ]
+   },
+   "pt-BR": {
+    "titre": "5. uma receita de cor",
+    "paragraphes": [
+     "Aprende um bolo ou um pão tão bem que consegue fazer sem a receita.",
+     "Você sempre vai ter algo pra levar, e uma história sobre de onde ele vem"
+    ]
+   },
+   "sl": {
+    "titre": "5. en recept na pamet",
+    "paragraphes": [
+     "Nauči se en kolač ali kruh tako dobro, da ga znaš speči brez recepta.",
+     "Vedno boš imela kaj prinesti, in zgodbo o tem, od kod prihaja"
+    ]
+   },
+   "de": {
+    "titre": "5. ein rezept auswendig",
+    "paragraphes": [
+     "Lern einen kuchen oder ein brot so gut, dass du es ohne rezept backen kannst.",
+     "Du hast immer etwas zum mitbringen, und eine geschichte, woher es kommt"
+    ]
+   },
+   "sk": {
+    "titre": "5. jeden recept naspamäť",
+    "paragraphes": [
+     "Nauč sa jeden koláč alebo chlieb tak dobre, že ho upečieš bez receptu.",
+     "Vždy budeš mať čo priniesť, a príbeh o tom, odkiaľ pochádza"
+    ]
+   },
+   "sv": {
+    "titre": "5. ett recept utantill",
+    "paragraphes": [
+     "Lär dig en kaka eller ett bröd så bra att du kan baka det utan recept.",
+     "Du har alltid något att ta med, och en historia om var det kommer ifrån"
+    ]
+   },
+   "hu": {
+    "titre": "5. egy recept fejből",
+    "paragraphes": [
+     "Tanulj meg egy sütit vagy kenyeret olyan jól, hogy recept nélkül is meg tudd sütni.",
+     "Mindig lesz mit vinned, és egy történeted arról, honnan származik"
+    ]
+   },
+   "sr": {
+    "titre": "5. jedan recept napamet",
+    "paragraphes": [
+     "Nauči jedan kolač ili hleb toliko dobro da ga možeš napraviti bez recepta.",
+     "Uvek ćeš imati nešto da poneseš, i priču o tome odakle potiče"
+    ]
+   }
+  },
+  {
+   "type": "fin",
+   "en": {},
+   "fr": {
+    "lignes": [
+     "merci d'avoir regardé",
+     "enregistre & abonne-toi"
+    ]
+   },
+   "es": {
+    "lignes": [
+     "gracias por ver",
+     "guarda y sígueme"
+    ]
+   },
+   "es-419": {
+    "lignes": [
+     "gracias por ver",
+     "guárdalo y sígueme"
+    ]
+   },
+   "it": {
+    "lignes": [
+     "grazie per aver guardato",
+     "salva e seguimi"
+    ]
+   },
+   "tr": {
+    "lignes": [
+     "izlediğin için teşekkürler",
+     "kaydet & takip et"
+    ]
+   },
+   "pt-BR": {
+    "lignes": [
+     "obrigada por assistir",
+     "salva e me segue"
+    ]
+   },
+   "sl": {
+    "lignes": [
+     "hvala za ogled",
+     "shrani in sledi"
+    ]
+   },
+   "de": {
+    "lignes": [
+     "danke fürs anschauen",
+     "speichern & folgen"
+    ]
+   },
+   "sk": {
+    "lignes": [
+     "ďakujem za pozretie",
+     "ulož si & sleduj"
+    ]
+   },
+   "sv": {
+    "lignes": [
+     "tack för att du tittade",
+     "spara & följ"
+    ]
+   },
+   "hu": {
+    "lignes": [
+     "köszönöm, hogy megnézted",
+     "mentsd el & kövess"
+    ]
+   },
+   "sr": {
+    "lignes": [
+     "hvala što si pogledala",
+     "sačuvaj i zaprati"
+    ]
+   }
+  }
+ ],
+ "type_bleo": "declinaison",
+ "parent_contenu_id": "7a126e85-e1f6-413a-b2e7-52aad9e64ef2"
+}

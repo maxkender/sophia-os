@@ -137,7 +137,13 @@ export async function envoyerWhatsApp(db: Db, envoi: EnvoiWhatsApp): Promise<{ o
     return { ok: false, id, statut: "echec", erreur: "WHATSAPP_PHONE_NUMBER_ID absent" };
   }
   const corps = o.modele ? corpsModele(numero, o.modele.nom, o.modele.langue, o.modele.variables) : corpsTexte(numero, String(o.texte ?? ""));
-  const r = await graph(`${phoneId}/messages`, { method: "POST", body: corps });
+  let r = await graph(`${phoneId}/messages`, { method: "POST", body: corps });
+  // 30/11 : Meta refuse la version traduite quand le texte rempli dépasse sa limite (132005) : le même modèle part
+  // en anglais, sur la même ligne (même clé, compté une seule fois), et la langue notée devient l'anglais.
+  if (o.modele && repliAnglais(o.modele.langue, r.ok, r.erreur)) {
+    r = await graph(`${phoneId}/messages`, { method: "POST", body: corpsModele(numero, o.modele.nom, "en", o.modele.variables) });
+    await db.from("whatsapp_envois").update({ langue: "en" }).eq("id", id);
+  }
   const wamid = ((r.data?.messages as { id?: string }[] | undefined)?.[0]?.id) ?? null;
   const maintenant = new Date().toISOString();
   if (!r.ok || !wamid) {
@@ -189,4 +195,12 @@ export async function contactWhatsApp(db: Db, posterId: string): Promise<{ e164:
 export async function avecPiedWhatsAppSiActif(db: Db, texte: string): Promise<string> {
   const { data } = await db.from("reglages").select("valeur").eq("cle", "whatsapp_banniere").maybeSingle();
   return avecPiedWhatsApp(texte, banniereActive(data?.valeur));
+}
+
+/** 30/11 : l'erreur de Meta « Translated text too long » (132005), d'un envoi dans une langue autre que l'anglais. */
+export function repliAnglais(langue: string | null | undefined, ok: boolean, erreur: string | null | undefined): boolean {
+  if (ok) return false;
+  const l = String(langue ?? "").toLowerCase();
+  if (!l || l === "en" || l.startsWith("en_") || l.startsWith("en-")) return false;
+  return /^132005\b/.test(String(erreur ?? "").trim());
 }

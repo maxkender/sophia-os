@@ -1,5 +1,6 @@
 import { fireEvent, render, screen, waitFor, within } from "@testing-library/react";
 import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
+import type * as React from "react";
 import { beforeEach, describe, expect, it, vi } from "vitest";
 
 const api = vi.hoisted(() => ({
@@ -22,11 +23,12 @@ const api = vi.hoisted(() => ({
 vi.mock("./api", () => api);
 
 import { descriptionLigneRuul, lignesCsvLot, lignesCsvRuul, lireExportRuul } from "./logique";
+import { AjouterSurRuul } from "./AjouterSurRuul";
 import { PaieRuul } from "./PaieRuul";
 
-function rendu() {
+function rendu(el: React.ReactElement = <PaieRuul />) {
   const qc = new QueryClient({ defaultOptions: { queries: { retry: false } } });
-  return render(<QueryClientProvider client={qc}><PaieRuul /></QueryClientProvider>);
+  return render(<QueryClientProvider client={qc}>{el}</QueryClientProvider>);
 }
 
 const posteur = (o: Record<string, unknown>) => ({
@@ -48,16 +50,22 @@ beforeEach(() => {
 });
 
 describe("Paie Ruul", () => {
-  it("à ajouter : email modifiable, « Ajouté sur Ruul » ; invités : « Marquer prêt »", async () => {
-    api.lireLotRuul.mockResolvedValue({ semaine: "2026-11-02", lot: null, rapprochement: null, lignes: [], reportes: [] });
-    rendu();
+  it("à ajouter (page Ruul) : email modifiable, « Ajouté sur Ruul » ; invités : « Marquer prêt »", async () => {
+    rendu(<AjouterSurRuul />);
     const carte = await screen.findByTestId("ajouter-ruul");
     fireEvent.change(within(carte).getByLabelText("Email Ruul de Ana Test"), { target: { value: "ana.ruul@test.zz" } });
     fireEvent.click(within(carte).getByRole("button", { name: "Ajouté sur Ruul" }));
     await waitFor(() => expect(api.changerStatutRuul).toHaveBeenCalledWith("p1", "invite", "ana.ruul@test.zz"));
     fireEvent.click(within(screen.getByTestId("invites-ruul")).getByRole("button", { name: "Marquer prêt" }));
     await waitFor(() => expect(api.changerStatutRuul).toHaveBeenCalledWith("p2", "pret", undefined));
-    expect(screen.getByTestId("tableau-ruul")).toHaveTextContent("14.00 $");
+  });
+
+  it("30/11 (étape 2) : le bloc Ruul de Paie garde le tableau et le lot, sans la liste à ajouter (elle est sur la page Ruul)", async () => {
+    api.lireLotRuul.mockResolvedValue({ semaine: "2026-11-02", lot: null, rapprochement: null, lignes: [], reportes: [] });
+    rendu();
+    expect(await screen.findByTestId("tableau-ruul")).toHaveTextContent("14.00 $");
+    expect(screen.queryByTestId("ajouter-ruul")).toBeNull();
+    expect(api.lirePosteursRuul).not.toHaveBeenCalled();
   });
 
   it("le lot : alertes, saisie de la facture, reportés", async () => {

@@ -13,7 +13,12 @@
   "cs": "Dovednosti 10/10, které tě žádný učitel nikdy nenaučí",
   "hu": "10/10-es készségek, amikre egyetlen tanár sem tanít meg",
   "el": "Δεξιότητες 10/10 που κανένας καθηγητής δεν θα σου μάθει",
-  "sr": "Veštine 10/10 koje te nijedan profesor neće naučiti"
+  "sr": "Veštine 10/10 koje te nijedan profesor neće naučiti",
+  "es-419": "Habilidades 10/10 que ningún profe te va a enseñar",
+  "hr": "Vještine 10/10 koje te nijedan profesor neće naučiti",
+  "lv": "10/10 prasmes, ko neviens skolotājs tev neiemācīs",
+  "pl": "Umiejętności 10/10, których żaden nauczyciel cię nie nauczy",
+  "sk": "Zručnosti 10/10, ktoré ťa žiadny učiteľ nikdy nenaučí"
  },
  "legendes": {
   "fr": "Compétences 10/10 qu'aucun prof ne t'enseignera jamais #apprendresurtiktok #learnontiktok #developpementpersonnel",
@@ -26,7 +31,12 @@
   "cs": "Dovednosti 10/10, které tě žádný učitel nikdy nenaučí #učímesenatiktoku #osobnírozvoj #dovednosti",
   "hu": "10/10-es készségek, amikre egyetlen tanár sem tanít meg #tanuljtiktokon #önfejlesztés #készségek",
   "el": "Δεξιότητες 10/10 που κανένας καθηγητής δεν θα σου μάθει #μάθεστοtiktok #αυτοβελτίωση #δεξιότητες",
-  "sr": "Veštine 10/10 koje te nijedan profesor neće naučiti #učinatiktoku #samorazvoj #veštine"
+  "sr": "Veštine 10/10 koje te nijedan profesor neće naučiti #učinatiktoku #samorazvoj #veštine",
+  "es-419": "Habilidades 10/10 que ningún profe te va a enseñar #aprendeentiktok #desarrollopersonal #habilidades",
+  "hr": "Vještine 10/10 koje te nijedan profesor neće naučiti #učinatiktoku #osobnirazvoj #vještine",
+  "lv": "10/10 prasmes, ko neviens skolotājs tev neiemācīs #mācītiestiktokā #pašattīstība #prasmes",
+  "pl": "Umiejętności 10/10, których żaden nauczyciel cię nie nauczy #uczsięnatiktoku #rozwójosobisty #umiejętności",
+  "sk": "Zručnosti 10/10, ktoré ťa žiadny učiteľ nikdy nenaučí #učímesanatiktoku #osobnýrozvoj #zručnosti"
  },
  "musique": {
   "titre": "original sound - クリスティーナ",
@@ -274,6 +284,116 @@
      {
       "t": "NAUČITI",
       "cap": 283,
+      "couleur": "brun"
+     }
+    ]
+   },
+   "es-419": {
+    "lignes": [
+     {
+      "t": "HABILIDADES",
+      "cap": 111
+     },
+     {
+      "t": "QUE NINGÚN PROFE",
+      "cap": 150,
+      "couleur": "brun"
+     },
+     {
+      "t": "TE VA A",
+      "cap": 120
+     },
+     {
+      "t": "ENSEÑAR",
+      "cap": 240,
+      "couleur": "brun"
+     }
+    ]
+   },
+   "hr": {
+    "lignes": [
+     {
+      "t": "VJEŠTINE KOJE TE",
+      "cap": 111
+     },
+     {
+      "t": "NIJEDAN PROFESOR",
+      "cap": 150,
+      "couleur": "brun"
+     },
+     {
+      "t": "NEĆE",
+      "cap": 120
+     },
+     {
+      "t": "NAUČITI",
+      "cap": 283,
+      "couleur": "brun"
+     }
+    ]
+   },
+   "lv": {
+    "lignes": [
+     {
+      "t": "PRASMES, KO",
+      "cap": 111
+     },
+     {
+      "t": "NEVIENS SKOLOTĀJS",
+      "cap": 150,
+      "couleur": "brun"
+     },
+     {
+      "t": "TEV",
+      "cap": 120
+     },
+     {
+      "t": "NEIEMĀCĪS",
+      "cap": 250,
+      "couleur": "brun"
+     }
+    ]
+   },
+   "pl": {
+    "lignes": [
+     {
+      "t": "UMIEJĘTNOŚCI,",
+      "cap": 111
+     },
+     {
+      "t": "KTÓRYCH ŻADEN",
+      "cap": 150,
+      "couleur": "brun"
+     },
+     {
+      "t": "NAUCZYCIEL CIĘ",
+      "cap": 120
+     },
+     {
+      "t": "NIE NAUCZY",
+      "cap": 230,
+      "couleur": "brun"
+     }
+    ]
+   },
+   "sk": {
+    "lignes": [
+     {
+      "t": "ZRUČNOSTI, KTORÉ ŤA",
+      "cap": 80
+     },
+     {
+      "t": "ŽIADNY UČITEĽ",
+      "cap": 160,
+      "couleur": "brun"
+     },
+     {
+      "t": "NIKDY",
+      "cap": 120
+     },
+     {
+      "t": "NENAUČÍ",
+      "cap": 260,
       "couleur": "brun"
      }
     ]
@@ -533,6 +653,121 @@
     "sous": [
      "1 sat za učenje"
     ]
+   },
+   "es-419": {
+    "titre": [
+     "ENTENDER",
+     [
+      {
+       "t": "EL CRÉDITO",
+       "couleur": "#3f8f3a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "MCtNHlD67TM",
+     "titre": "COMO FUNCIONA EL CREDITO | Como subir tu credito | Aprende a cuidar y aprovechar tu credito",
+     "chaine": "Antonio Almazan",
+     "vues": "165 k vistas",
+     "date": "hace 6 años",
+     "duree": "26:43",
+     "avatar": "https://yt3.ggpht.com/UkSDZJmsGTpv4OK__8S2zC_oqiKUrBTxUQYGJju2YG3XGNauQyTjscFn23rGx838PlHYHSPmIQ=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 hora para aprender"
+    ]
+   },
+   "hr": {
+    "titre": [
+     "RAZUMJETI",
+     [
+      {
+       "t": "KREDIT",
+       "couleur": "#3f8f3a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "grIjsE9LIV4",
+     "titre": "Stambeni kredit: većina radi ovu GREŠKU!",
+     "chaine": "O novcu",
+     "vues": "199 tis. pregleda",
+     "date": "prije 6 mjeseci",
+     "duree": "9:46",
+     "avatar": "https://yt3.ggpht.com/6gxTkCoxK843BB7ATSeosCuWt0T5PRcRhNOjdbMqcavhgDuiuBx4lP-P7BOI9Jy3iXDoyHLK_A=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 sat za učenje"
+    ]
+   },
+   "lv": {
+    "titre": [
+     "SAPRAST",
+     [
+      {
+       "t": "KREDĪTU",
+       "couleur": "#3f8f3a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "6AGLa5NSbE0",
+     "titre": "HIPOTEKĀRAIS KREDĪTS - KĀ TAS STRĀDĀ?",
+     "chaine": "Tribus Nekustamie Īpašumi",
+     "vues": "8 tūkst. skatījumu",
+     "date": "pirms 3 gadiem",
+     "duree": "21:07",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_kxAoGUVRbrAtN16TtjlKm0r9ThU4bywtJ2ha2EADIisQ=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 stunda, lai iemācītos"
+    ]
+   },
+   "pl": {
+    "titre": [
+     "ZROZUMIEĆ",
+     [
+      {
+       "t": "KREDYT",
+       "couleur": "#3f8f3a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "vS551yQVzBY",
+     "titre": "Zrozum Jak Działa Kredyt.",
+     "chaine": "PATOMATMA",
+     "vues": "38 tys. wyświetleń",
+     "date": "4 miesiące temu",
+     "duree": "30:12",
+     "avatar": "https://yt3.ggpht.com/sZ5C4B6THSCiP-kqsIXv9zTvhT9oIGtM3S3yZgxqxFtuCZ15-f4VQCcZGxgGFGkeHAKJtgpnMA=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 godzina nauki"
+    ]
+   },
+   "sk": {
+    "titre": [
+     "POCHOPIŤ",
+     [
+      {
+       "t": "ÚVERY",
+       "couleur": "#3f8f3a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "eg6nWx1Ok_o",
+     "titre": "Úroková sadzba nie je všetko. Porovnávajte nielen úrok, ale aj RPMN",
+     "chaine": "Tatra banka",
+     "vues": "1,4 tis. zhliadnutí",
+     "date": "pred 9 rokmi",
+     "duree": "1:32",
+     "avatar": "https://yt3.ggpht.com/f5twWONQFlf8HO61D4KF8fFQhsKbDGnqxEtmuxj8z89vpMc0gtuc4ct-whozZXu_PVHssBqQYg=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 hodina na naučenie"
+    ]
    }
   },
   {
@@ -789,6 +1024,121 @@
     "sous": [
      "vežba nekoliko nedelja"
     ]
+   },
+   "es-419": {
+    "titre": [
+     "CONTROLAR",
+     [
+      {
+       "t": "EL ENOJO",
+       "couleur": "#2a4b8d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "UFaAfDcLg7I",
+     "titre": "Como manejar la IRA con una Técnica de 3 pasos",
+     "chaine": "Chris Núñez Psicólogo",
+     "vues": "753 k vistas",
+     "date": "hace 7 años",
+     "duree": "14:29",
+     "avatar": "https://yt3.ggpht.com/r8p3nwMuXZ7CP6g9cAdKOF-BIhEwhUtoK_2nkJEnsiRN2ObVXFJo-5SLWr49PxHEyQ3V7ow15w=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "Práctica de varias semanas"
+    ]
+   },
+   "hr": {
+    "titre": [
+     "KONTROLIRATI",
+     [
+      {
+       "t": "LJUTNJU",
+       "couleur": "#2a4b8d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "jke7Twr7H2M",
+     "titre": "Kako Kontrolirati Ljutnju",
+     "chaine": "SkolaMeditacije",
+     "vues": "3,4 tis. pregleda",
+     "date": "prije 15 godina",
+     "duree": "4:26",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_liGkCuBhCldbOsyS0uDz4qOCxoVvDDyycf1YEG0xNthg=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "Vježba kroz nekoliko tjedana"
+    ]
+   },
+   "lv": {
+    "titre": [
+     "SAPRAST",
+     [
+      {
+       "t": "SAVAS DUSMAS",
+       "couleur": "#2a4b8d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "Hd0GcBDDsaU",
+     "titre": "#16 Saprast savas dusmas",
+     "chaine": "Vita Kalniņa – ģimenes psihoterapijas speciāliste",
+     "vues": "3,1 tūkst. skatījumu",
+     "date": "pirms 1 gada",
+     "duree": "24:45",
+     "avatar": "https://yt3.ggpht.com/U_lnjX61HluCxo2ODbBKgK1lAzir_-P6WHvQToUZdoivimLwwqNVSlPo07tJhmA6Spz2eetGtrk=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "Vairāku nedēļu prakse"
+    ]
+   },
+   "pl": {
+    "titre": [
+     "OPANOWAĆ",
+     [
+      {
+       "t": "ZŁOŚĆ",
+       "couleur": "#2a4b8d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "6O7IfGWuIKQ",
+     "titre": "Jak radzić sobie ze złością i gniewem? Złość - co się pod nią kryje? | Tandem Psycholog",
+     "chaine": "Tandem Psycholog",
+     "vues": "22 tys. wyświetleń",
+     "date": "2 lata temu",
+     "duree": "13:14",
+     "avatar": "https://yt3.ggpht.com/d58zucEqrmNekmuZgJjHJV_fHUtMs3o3imY6_RHXyao0Xm_nLztaRZhiVJ6pFOHOmWOC8WArEg=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "Kilka tygodni ćwiczeń"
+    ]
+   },
+   "sk": {
+    "titre": [
+     "ZVLÁDAŤ",
+     [
+      {
+       "t": "HNEV",
+       "couleur": "#2a4b8d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "1_f78gNYNuM",
+     "titre": "Ako zvládnuť svoj hnev",
+     "chaine": "Martin Prodaj",
+     "vues": "2,7 tis. zhliadnutí",
+     "date": "pred 8 rokmi",
+     "duree": "10:41",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_ldtq93adKoETncy1Hm4_c_94tXlkfHwbsqoOdd-U1wiJmc=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "Tréning na niekoľko týždňov"
+    ]
    }
   },
   {
@@ -1023,6 +1373,111 @@
     },
     "sous": [
      "5 min dnevno"
+    ]
+   },
+   "es-419": {
+    "titre": [
+     "APRENDER",
+     [
+      {
+       "t": "LO QUE IMPORTA",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "aprende algo nuevo",
+      "todos los días."
+     ]
+    },
+    "sous": [
+     "5 min al día"
+    ]
+   },
+   "hr": {
+    "titre": [
+     "NAUČITI",
+     [
+      {
+       "t": "ŠTO JE VAŽNO",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "nauči nešto novo",
+      "svaki dan."
+     ]
+    },
+    "sous": [
+     "5 min dnevno"
+    ]
+   },
+   "lv": {
+    "titre": [
+     "IEMĀCĪTIES",
+     [
+      {
+       "t": "SVARĪGO",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "uzzini ko jaunu",
+      "katru dienu."
+     ]
+    },
+    "sous": [
+     "5 min dienā"
+    ]
+   },
+   "pl": {
+    "titre": [
+     "UCZYĆ SIĘ",
+     [
+      {
+       "t": "TEGO, CO WAŻNE",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "naucz się czegoś",
+      "nowego każdego dnia."
+     ]
+    },
+    "sous": [
+     "5 min dziennie"
+    ]
+   },
+   "sk": {
+    "titre": [
+     "NAUČIŤ SA,",
+     [
+      {
+       "t": "ČO JE DÔLEŽITÉ",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "nauč sa každý deň",
+      "niečo nové."
+     ]
+    },
+    "sous": [
+     "5 min denne"
     ]
    }
   },
@@ -1280,6 +1735,121 @@
     "sous": [
      "30 min za učenje"
     ]
+   },
+   "es-419": {
+    "titre": [
+     "CAUSAR",
+     [
+      {
+       "t": "BUENA IMPRESIÓN",
+       "couleur": "#d9822b"
+      }
+     ]
+    ],
+    "video": {
+     "id": "a-LS47BSok8",
+     "titre": "¿Por qué la primera impresión es la que cuenta? ¿Qué es el EFECTO HALO?",
+     "chaine": "Roxana Kreimer",
+     "vues": "149 k vistas",
+     "date": "hace 4 años",
+     "duree": "15:16",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_m7TmhIRK-2oALY6S3Q4Yv6-ek6J_e_-Cq4Qf0NpYVg5Dg=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min para aprender"
+    ]
+   },
+   "hr": {
+    "titre": [
+     "OSTAVITI",
+     [
+      {
+       "t": "DOBAR DOJAM",
+       "couleur": "#d9822b"
+      }
+     ]
+    ],
+    "video": {
+     "id": "hZB-O1v5_jM",
+     "titre": "vodi ugodan razgovor i ostavi odličan prvi dojam  :) #smalltalk",
+     "chaine": "Iva Kraljevic",
+     "vues": "2,8 tis. pregleda",
+     "date": "prije 3 godine",
+     "duree": "15:13",
+     "avatar": "https://yt3.ggpht.com/p_v9nGAIPSmELNwLCOqPuC695M7vkQqf3k700rEydMJB85k509-QN-1fg7mj3ztWZl5jnxCjc0Y=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min za učenje"
+    ]
+   },
+   "lv": {
+    "titre": [
+     "ATSTĀT",
+     [
+      {
+       "t": "LABU IESPAIDU",
+       "couleur": "#d9822b"
+      }
+     ]
+    ],
+    "video": {
+     "id": "ONAGMWvfL4c",
+     "titre": "Ko vēsta Tava ķermeņa valoda darba intervijā?",
+     "chaine": "cvonline_latvia",
+     "vues": "3,3 tūkst. skatījumu",
+     "date": "pirms 7 gadiem",
+     "duree": "1:37",
+     "avatar": "https://yt3.ggpht.com/euZDHOh3Dv6iBCT9UkVLf6ZRn4CXZcOt_Ilf1y1tejNtvghWBrmgrDrK8ZhtxQtHiieIMpkU=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min, lai iemācītos"
+    ]
+   },
+   "pl": {
+    "titre": [
+     "ZROBIĆ",
+     [
+      {
+       "t": "DOBRE WRAŻENIE",
+       "couleur": "#d9822b"
+      }
+     ]
+    ],
+    "video": {
+     "id": "c-K9cDM6MG4",
+     "titre": "JAK ZROBIĆ DOBRE PIERWSZE WRAŻENIE? 6 METOD, KTÓRE CIĘ ODMIENIĄ",
+     "chaine": "Przeciętny Człowiek",
+     "vues": "94 tys. wyświetleń",
+     "date": "9 lat temu",
+     "duree": "11:37",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_lwZtzflFpP0qhUiZtsM11LR01co0oSv34IMczHFgDw_A=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min nauki"
+    ]
+   },
+   "sk": {
+    "titre": [
+     "UROBIŤ",
+     [
+      {
+       "t": "DOBRÝ DOJEM",
+       "couleur": "#d9822b"
+      }
+     ]
+    ],
+    "video": {
+     "id": "GRYS7WqPGOc",
+     "titre": "Ako (ne)urobiť prvý dojem",
+     "chaine": "DANKA",
+     "vues": "7,9 tis. zhliadnutí",
+     "date": "pred 9 rokmi",
+     "duree": "6:47",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_kv3anPPWrKfc1cs8Iip6AugVaFnytdEepRGQDPakaHL1g=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min na naučenie"
+    ]
    }
   },
   {
@@ -1536,6 +2106,121 @@
     "sous": [
      "1 sat za učenje"
     ]
+   },
+   "es-419": {
+    "titre": [
+     "TOMAR",
+     [
+      {
+       "t": "UNA DECISIÓN",
+       "couleur": "#c0303a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "vqXga-xTDb4",
+     "titre": "\"Me cuesta tomar decisiones”: 2 técnicas para decidir y disfrutar - Bernardo Stamateas",
+     "chaine": "Bernardo Stamateas",
+     "vues": "112 k vistas",
+     "date": "hace 6 años",
+     "duree": "2:23",
+     "avatar": "https://yt3.ggpht.com/KqdudrUAMMWBBAn33wwHtSTpX8jSAFToz0RsPWqFCpHuP-sofDJVWqGKWtctj3zd-pN3ddOSqA=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 hora para aprender"
+    ]
+   },
+   "hr": {
+    "titre": [
+     "DONIJETI",
+     [
+      {
+       "t": "ODLUKU",
+       "couleur": "#c0303a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "0XwCjErb3C4",
+     "titre": "Kako ići naprijed usprkos neizvjesnosti i kako mirnije donositi odluke | Instagram LIVE 24.9.2024",
+     "chaine": "Ivona Boca",
+     "vues": "747 pregleda",
+     "date": "prije 2 godine",
+     "duree": "28:10",
+     "avatar": "https://yt3.ggpht.com/JkcUGLBL05SErL4Uho77C9MebqRWL3mMhkk1vKLX8x-qAV_gQFD-j35jEkfNjaEFE95VUhS9=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 sat za učenje"
+    ]
+   },
+   "lv": {
+    "titre": [
+     "PIEŅEMT",
+     [
+      {
+       "t": "LĒMUMUS",
+       "couleur": "#c0303a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "x8XLY9sxcbk",
+     "titre": "SĀLS. \"Kā pieņemt pareizus lēmumus?\"",
+     "chaine": "Solis TV",
+     "vues": "2 tūkst. skatījumu",
+     "date": "pirms 3 mēnešiem",
+     "duree": "1:09:07",
+     "avatar": "https://yt3.ggpht.com/_U1vikiBGPpxU79nf-78CprhE3tD4QedWcnG42JBTIpMel4tvmVLcW6pWjGQbPNOOivQgM3w4g=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 stunda, lai iemācītos"
+    ]
+   },
+   "pl": {
+    "titre": [
+     "PODEJMOWAĆ",
+     [
+      {
+       "t": "DECYZJE",
+       "couleur": "#c0303a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "1nh8itIllY8",
+     "titre": "[NV#272] Podejmowanie decyzji. Zasada pięciu P",
+     "chaine": "Langusta na palmie",
+     "vues": "322 tys. wyświetleń",
+     "date": "8 lat temu",
+     "duree": "13:02",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_nlnKedylST9hQ6fHFhpGzkgXWKsIYqwEqJgt4_Ivt_Yq0=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 godzina nauki"
+    ]
+   },
+   "sk": {
+    "titre": [
+     "SPRÁVNE SA",
+     [
+      {
+       "t": "ROZHODOVAŤ",
+       "couleur": "#c0303a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "c0iPonUd3RA",
+     "titre": "Ako sa rýchlo a správne rozhodovať 💪",
+     "chaine": "Andy Winson",
+     "vues": "3,3 tis. zhliadnutí",
+     "date": "pred 4 rokmi",
+     "duree": "8:00",
+     "avatar": "https://yt3.ggpht.com/ybqKD59eb1gnUSVFRldWRPAFW2bf7PJZ4BSF2DCbNFFNPvC4P2M-zyQMY9b2NJutUmKZ2ens=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 hodina na naučenie"
+    ]
    }
   },
   {
@@ -1791,6 +2476,121 @@
     },
     "sous": [
      "2 sata za učenje"
+    ]
+   },
+   "es-419": {
+    "titre": [
+     "RENTAR",
+     [
+      {
+       "t": "UN DEPA",
+       "couleur": "#d4a017"
+      }
+     ]
+    ],
+    "video": {
+     "id": "VVUzGZla6hk",
+     "titre": "Cosas que debes saber antes de rentar 👀🏡",
+     "chaine": "Lorena Goca",
+     "vues": "8 k vistas",
+     "date": "hace 2 años",
+     "duree": "8:06",
+     "avatar": "https://yt3.ggpht.com/xaJGIh2oDlk-nYu1bLBI90gVoyoRyTZUUNH4GAYn-iHg-tiJ12bL88IHoqq5oBvkRWJ7cop0=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "2 horas para aprender"
+    ]
+   },
+   "hr": {
+    "titre": [
+     "UNAJMITI",
+     [
+      {
+       "t": "STAN",
+       "couleur": "#d4a017"
+      }
+     ]
+    ],
+    "video": {
+     "id": "e4Uj7el0uVE",
+     "titre": "Izazovi podstanarstva - kako se zaštititi?",
+     "chaine": "Dom na kvadrat",
+     "vues": "486 pregleda",
+     "date": "prije 5 godina",
+     "duree": "3:18",
+     "avatar": "https://yt3.ggpht.com/5vw43TpfOqZX6pipeFMfLC6ZuHDipSRhOsx_N9zv9rXn7FFXWznkZJD_uh7AKxGxFyEt67KXOQ=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "2 sata za učenje"
+    ]
+   },
+   "lv": {
+    "titre": [
+     "ĪRĒT",
+     [
+      {
+       "t": "DZĪVOKLI",
+       "couleur": "#d4a017"
+      }
+     ]
+    ],
+    "video": {
+     "id": "7xIA93BstKg",
+     "titre": "Kā neiekrist krāpnieku slazdā, īrējot dzīvokli?",
+     "chaine": "Jauns․TV",
+     "vues": "293 skatījumi",
+     "date": "pirms 2 mēnešiem",
+     "duree": "17:34",
+     "avatar": "https://yt3.ggpht.com/xJEUuoGzO9b7VPS9apRxe9TpJAT1iwGMd7QxuVn60ZrrasjsBafKOHBKOCNMtjdjAwgth1ECqQ=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "2 stundas, lai iemācītos"
+    ]
+   },
+   "pl": {
+    "titre": [
+     "WYNAJĄĆ",
+     [
+      {
+       "t": "MIESZKANIE",
+       "couleur": "#d4a017"
+      }
+     ]
+    ],
+    "video": {
+     "id": "J6VfBRTs0gY",
+     "titre": "Jak Bezpiecznie Wynająć Mieszkanie? 5 Ważnych Porad!",
+     "chaine": "Anna Kucharska",
+     "vues": "9 tys. wyświetleń",
+     "date": "2 lata temu",
+     "duree": "12:01",
+     "avatar": "https://yt3.ggpht.com/FTKb5kec1So5sgpKVjeZcgxAFVbDThsU2_d1DT04xp1_os8yOGlpdkg7XepXudKazbgFa_6tLA=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "2 godziny nauki"
+    ]
+   },
+   "sk": {
+    "titre": [
+     "PRENAJAŤ SI",
+     [
+      {
+       "t": "BYT",
+       "couleur": "#d4a017"
+      }
+     ]
+    ],
+    "video": {
+     "id": "aAd1VRaN3lc",
+     "titre": "MARTIN ČAPO PODCAST: Ako čo najlepšie prenajať byt?",
+     "chaine": "Realitná kancelária RIEŠIME BÝVANIE",
+     "vues": "2,5 tis. zhliadnutí",
+     "date": "pred 2 rokmi",
+     "duree": "22:37",
+     "avatar": "https://yt3.ggpht.com/AZKLSS1izs3jY96Kn3Fbiwgxqj8Agt1nYdpxjQrctdgLk01vyHwze4-upNpwfqq8NPwBjtZ22g=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "2 hodiny na naučenie"
     ]
    }
   }

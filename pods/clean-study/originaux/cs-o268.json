@@ -1,0 +1,57 @@
+{
+  "source_id": "cs-o268",
+  "type_bleo": "declinaison",
+  "parent_contenu_id": "94c54111-399b-4fb2-ae43-9b2070389a96",
+  "titre": "quiet habits of the top student that nobody notices #studytok #studytips #school",
+  "musique_titre": "Vibin",
+  "musique_url": "https://www.tiktok.com/music/Vibin-7668271352941742081",
+  "inspirations": [
+    "94c54111-399b-4fb2-ae43-9b2070389a96"
+  ],
+  "notes": "Déclinaison G2 de 94c54111 (génération 1, issu de notre cs-o189), ligne 1 de la boîte, 1re déclinaison de la famille. Accroche reformulée (même promesse, autres mots). Habitudes neuves, aucune du parent, de cs-o189, cs-o205 ni cs-o218. Angle par défaut : l'élève qui comprend les références. Le label sert Sophia (20/11) : texte de base sans appli, une seule slide avec texte_sophia (« a micro-learning app like the Sophia app », culture générale, jamais de révision), sur un item de pause ou d'habitude, sur une photo sans personne. Angle de placement du label (ROUTINE §1.4, 30/11) appliqué à la slide Sophia. Images de toute la banque, son alterné.",
+  "slides": [
+    {
+      "position": 1,
+      "media_id": "24735016",
+      "texte_overlay": "quiet habits of the top student\nthat nobody notices",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/1.jpg"
+    },
+    {
+      "position": 2,
+      "media_id": "83725a26",
+      "texte_overlay": "she reviews the day's notes on the bus home.\n10 minutes, no one sees it.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/2.jpg"
+    },
+    {
+      "position": 3,
+      "media_id": "aa2aa8ed",
+      "texte_overlay": "she keeps a list of words she didn't know.\nand looks them up that evening.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/3.jpg"
+    },
+    {
+      "position": 4,
+      "media_id": "44df5774",
+      "texte_overlay": "she does the optional exercises.\nquietly, every time.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/4.jpg"
+    },
+    {
+      "position": 5,
+      "media_id": "200b3170",
+      "texte_overlay": "she asks for feedback, not just a grade.\n\"what would make this better?\"",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/5.jpg"
+    },
+    {
+      "position": 6,
+      "media_id": "5ee222cd",
+      "texte_overlay": "she's the one who gets the references.\nhistory, art, science, a little every day.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/6.jpg",
+      "texte_sophia": "she's the one who gets the references.\na little history, art and science every day\non a micro-learning app like the Sophia app."
+    },
+    {
+      "position": 7,
+      "media_id": "13d9cfed",
+      "texte_overlay": "she's in bed at the same time every night.\nher memory does the rest.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/7.jpg"
+    }
+  ]
+}

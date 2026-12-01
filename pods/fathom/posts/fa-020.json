@@ -12,7 +12,14 @@
   "fr": "10/10 compétences à apprendre en une journée !",
   "es": "¡10/10 habilidades que puedes aprender en un día!",
   "es-419": "¡10/10 habilidades que puedes aprender en un día!",
-  "it": "10/10 abilità che puoi imparare in un giorno!"
+  "it": "10/10 abilità che puoi imparare in un giorno!",
+  "cs": "10/10 dovedností, které se naučíš za jeden den!",
+  "hu": "10/10 készség, amit egy nap alatt megtanulhatsz!",
+  "nl": "10/10 skills die je in één dag kunt leren!",
+  "pl": "10/10 umiejętności do nauczenia w jeden dzień!",
+  "ro": "10/10 abilități pe care le înveți într-o zi!",
+  "sv": "10/10 färdigheter du kan lära dig på en dag!",
+  "tr": "Bir günde öğrenebileceğin 10/10 beceri!"
  },
  "legendes": {
   "en": "10/10 Skills You Can Learn In A Day! #skills #learnontiktok #selfimprovement",
@@ -21,13 +28,20 @@
   "fr": "10/10 compétences à apprendre en une journée ! #apprendresurtiktok #développementpersonnel #compétences",
   "es": "¡10/10 habilidades que puedes aprender en un día! #aprendeentiktok #desarrollopersonal #habilidades",
   "es-419": "¡10/10 habilidades que puedes aprender en un día! #aprendeentiktok #desarrollopersonal #habilidades",
-  "it": "10/10 abilità che puoi imparare in un giorno! #imparacontiktok #crescitapersonale #abilità"
+  "it": "10/10 abilità che puoi imparare in un giorno! #imparacontiktok #crescitapersonale #abilità",
+  "cs": "10/10 dovedností, které se naučíš za jeden den! #dovednosti #seberozvoj #vzdělávání",
+  "hu": "10/10 készség, amit egy nap alatt megtanulhatsz! #készségek #önfejlesztés #tanulás",
+  "nl": "10/10 skills die je in één dag kunt leren! #skills #zelfontwikkeling #leren",
+  "pl": "10/10 umiejętności do nauczenia w jeden dzień! #umiejętności #rozwójosobisty #nauka",
+  "ro": "10/10 abilități pe care le înveți într-o zi! #abilități #dezvoltarepersonală #învățare",
+  "sv": "10/10 färdigheter du kan lära dig på en dag! #färdigheter #självutveckling #lärande",
+  "tr": "Bir günde öğrenebileceğin 10/10 beceri! #beceriler #kişiselgelişim #öğrenme"
  },
  "musique": {
   "titre": "sonido original",
   "url": "https://www.tiktok.com/music/sonido-original-7301405245357132549"
  },
- "notes": "Variante de fa-002 (3,6 M). cta B. Sophia à l'étape 3 « KNOW A BIT ABOUT EVERYTHING ». Pas d'UnSwipe. Étapes en affiche comme les siennes, autres compétences (cravate, bouton, pneu, nœud de chaise), autres vidéos. en, de et pt (Portugal).",
+ "notes": "Variante de fa-002 (3,6 M). cta B. Sophia à l'étape 3 « KNOW A BIT ABOUT EVERYTHING ». Pas d'UnSwipe. Étapes en affiche comme les siennes, autres compétences (cravate, bouton, pneu, nœud de chaise), autres vidéos. en, de et pt (Portugal). 01/12 : ajouté en cs, hu, nl, pl, ro, sv et tr ; faute de vidéo native, le nœud de chaise devient 5 nœuds utiles en hu et le nœud en huit en ro.",
  "slides": [
   {
    "type": "couverture",
@@ -138,6 +152,90 @@
        "bronze": true
       }
      ]
+    ]
+   },
+   "cs": {
+    "lignes": [
+     [
+      {
+       "t": "10/10",
+       "bronze": true
+      }
+     ],
+     "DOVEDNOSTÍ, KTERÉ SE",
+     "NAUČÍŠ ZA JEDEN DEN"
+    ]
+   },
+   "hu": {
+    "lignes": [
+     [
+      {
+       "t": "10/10",
+       "bronze": true
+      }
+     ],
+     "KÉSZSÉG, AMIT EGY NAP",
+     "ALATT MEGTANULHATSZ"
+    ]
+   },
+   "nl": {
+    "lignes": [
+     [
+      {
+       "t": "10/10",
+       "bronze": true
+      }
+     ],
+     "SKILLS DIE JE IN",
+     "ÉÉN DAG KUNT LEREN"
+    ]
+   },
+   "pl": {
+    "lignes": [
+     [
+      {
+       "t": "10/10",
+       "bronze": true
+      }
+     ],
+     "UMIEJĘTNOŚCI DO",
+     "NAUCZENIA W JEDEN DZIEŃ"
+    ]
+   },
+   "ro": {
+    "lignes": [
+     [
+      {
+       "t": "10/10",
+       "bronze": true
+      }
+     ],
+     "ABILITĂȚI PE CARE",
+     "LE ÎNVEȚI ÎNTR-O ZI"
+    ]
+   },
+   "sv": {
+    "lignes": [
+     [
+      {
+       "t": "10/10",
+       "bronze": true
+      }
+     ],
+     "FÄRDIGHETER DU KAN",
+     "LÄRA DIG PÅ EN DAG"
+    ]
+   },
+   "tr": {
+    "lignes": [
+     [
+      {
+       "t": "10/10",
+       "bronze": true
+      }
+     ],
+     "BİR GÜNDE",
+     "ÖĞRENEBİLECEĞİN BECERİ"
     ]
    }
   },
@@ -333,6 +431,209 @@
      "duree": "1:59",
      "avatar": "https://yt3.ggpht.com/ytc/AIdro_mtCiiR3zvUrZjzlHYmCTsp9fYiuArqZ_NC94yWpyDeEa4=s176-c-k-c0x00ffffff-no-rj"
     }
+   },
+   "cs": {
+    "titre": [
+     "UVAŽ",
+     [
+      {
+       "t": "KRAVATU",
+       "couleur": "#0231c5"
+      }
+     ],
+     "ZA MÉNĚ NEŽ MINUTU"
+    ],
+    "tailles": [
+     104,
+     170,
+     84
+    ],
+    "sous": [
+     "30 minut na naučení."
+    ],
+    "video": {
+     "id": "DIUtlBsoJpw",
+     "titre": "Jak Uvázat Kravatu | Uzel Windsor",
+     "chaine": "Bubibubi cz",
+     "vues": "492 tis. zhlédnutí",
+     "date": "před 4 lety",
+     "duree": "2:12",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_ksJaYHqX0oux6c-WnEnYcJYxLnkSSgQjbdU2UxGkcWsH0=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "hu": {
+    "titre": [
+     "KÖSS",
+     [
+      {
+       "t": "NYAKKENDŐT",
+       "couleur": "#0231c5"
+      }
+     ],
+     "EGY PERC ALATT"
+    ],
+    "tailles": [
+     104,
+     170,
+     84
+    ],
+    "sous": [
+     "30 perc megtanulni."
+    ],
+    "video": {
+     "id": "d5XoSOCL_9Q",
+     "titre": "Nyakkendő kötés -  windsor csomó",
+     "chaine": "sityak2000",
+     "vues": "1,7 M megtekintés",
+     "date": "13 évvel ezelőtt",
+     "duree": "1:43",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_mhmwHCeXqYElKbz1BP2R68FB75U1TDukBT5LeuL2P8Ig=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "nl": {
+    "titre": [
+     "STRIK EEN",
+     [
+      {
+       "t": "STROPDAS",
+       "couleur": "#0231c5"
+      }
+     ],
+     "IN MINDER DAN EEN MINUUT"
+    ],
+    "tailles": [
+     104,
+     170,
+     84
+    ],
+    "sous": [
+     "30 minuten om te leren."
+    ],
+    "video": {
+     "id": "cgEMcN-Mbgs",
+     "titre": "Stropdas Strikken Tutorial | Hoe strik je een stropdas?",
+     "chaine": "TRENDHIM",
+     "vues": "398K weergaven",
+     "date": "9 jaar geleden",
+     "duree": "1:23",
+     "avatar": "https://yt3.ggpht.com/U2eSFureWof8U8ErgFvOLRvWyZPZ_JEn7zfIbiEdESUokWX2bOb38qhBV7qes6nAbnBhXkZj7g=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "pl": {
+    "titre": [
+     "ZAWIĄŻ",
+     [
+      {
+       "t": "KRAWAT",
+       "couleur": "#0231c5"
+      }
+     ],
+     "W MNIEJ NIŻ MINUTĘ"
+    ],
+    "tailles": [
+     104,
+     170,
+     84
+    ],
+    "sous": [
+     "30 minut nauki."
+    ],
+    "video": {
+     "id": "IJ1tkiLrQ4o",
+     "titre": "Jak zawiązać elegancki węzeł krawata (windsorski) | Łatwo i szybko",
+     "chaine": "To łatwe TV",
+     "vues": "1,4 mln wyświetleń",
+     "date": "8 lat temu",
+     "duree": "3:12",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_lR3mdDPjWiKak89fvbDoTqUpIXVM6sx2qi7J11P3WWTOo=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "ro": {
+    "titre": [
+     "FĂ NOD LA",
+     [
+      {
+       "t": "CRAVATĂ",
+       "couleur": "#0231c5"
+      }
+     ],
+     "ÎN MAI PUȚIN DE UN MINUT"
+    ],
+    "tailles": [
+     104,
+     170,
+     84
+    ],
+    "sous": [
+     "30 de minute de învățat."
+    ],
+    "video": {
+     "id": "Ewtibu3DPQQ",
+     "titre": "Cum se face nodul simplu la cravata",
+     "chaine": "Bman",
+     "vues": "839 K de vizionări",
+     "date": "acum 7 ani",
+     "duree": "1:20",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_n4OOazBu0ALd40yP1gYr58JF_sywFO2OB9Mxyxy9zt4Bs=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "sv": {
+    "titre": [
+     "KNYT EN",
+     [
+      {
+       "t": "SLIPS",
+       "couleur": "#0231c5"
+      }
+     ],
+     "PÅ UNDER EN MINUT"
+    ],
+    "tailles": [
+     104,
+     170,
+     84
+    ],
+    "sous": [
+     "30 minuter att lära sig."
+    ],
+    "video": {
+     "id": "kglwf1gJK-4",
+     "titre": "Hur man knyter en slips - Snabbt & Enkelt",
+     "chaine": "Menofties official",
+     "vues": "778 838 visningar",
+     "date": "för 10 år sen",
+     "duree": "1:05",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_n1HfljeK0BPHtLGTI8Gj0Dmkw-PFJC5_XQemdVOLTYtg=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "tr": {
+    "titre": [
+     "BİR DAKİKADAN KISA SÜREDE",
+     [
+      {
+       "t": "KRAVAT",
+       "couleur": "#0231c5"
+      }
+     ],
+     "BAĞLA"
+    ],
+    "tailles": [
+     104,
+     170,
+     84
+    ],
+    "sous": [
+     "Öğrenmesi 30 dakika."
+    ],
+    "video": {
+     "id": "xZ5MqBK06b4",
+     "titre": "Kravat Bağlama (15 saniyede)-Sende Yapsana",
+     "chaine": "Sende Yapsana",
+     "vues": "1 Mn görüntüleme",
+     "date": "9 yıl önce",
+     "duree": "1:22",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_lVVA7KnzD4R-BDpQ4ddhofRXuCSQR8tnxsgZc-wiVYhw=s176-c-k-c0x00ffffff-no-rj"
+    }
    }
   },
   {
@@ -527,6 +828,209 @@
      "duree": "3:07",
      "avatar": "https://yt3.ggpht.com/ytc/AIdro_l5TPXhDU7L5sX5QRIpRNUI0gVkOji-QxANUDizIY-AWg=s176-c-k-c0x00ffffff-no-rj"
     }
+   },
+   "cs": {
+    "titre": [
+     "PŘIŠIJ",
+     [
+      {
+       "t": "KNOFLÍK",
+       "couleur": "#e3161d"
+      }
+     ],
+     "KTERÝ NIKDY NEUPADNE"
+    ],
+    "tailles": [
+     104,
+     170,
+     84
+    ],
+    "sous": [
+     "20 minut na naučení."
+    ],
+    "video": {
+     "id": "NhizuBU68qo",
+     "titre": "Jak přišít knoflík se 4 dírkami",
+     "chaine": "Černá kočka",
+     "vues": "20 tis. zhlédnutí",
+     "date": "před 6 lety",
+     "duree": "12:42",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_mUbKbY2FsHqBNlFKT0qDPs90Xuivx0B77ZQ-M4sxH0HFU=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "hu": {
+    "titre": [
+     "VARRJ FEL",
+     [
+      {
+       "t": "EGY GOMBOT",
+       "couleur": "#e3161d"
+      }
+     ],
+     "AMI SOSEM ESIK LE"
+    ],
+    "tailles": [
+     104,
+     170,
+     84
+    ],
+    "sous": [
+     "20 perc megtanulni."
+    ],
+    "video": {
+     "id": "U0NfbZzQvAM",
+     "titre": "Gomb felvarrása",
+     "chaine": "Varrasreceptek",
+     "vues": "43 E megtekintés",
+     "date": "14 évvel ezelőtt",
+     "duree": "1:36",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_kJmtrdyEGoSljqaoJUxyDT6dk7Tj2pQJDGhZ2K3XM=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "nl": {
+    "titre": [
+     "NAAI EEN",
+     [
+      {
+       "t": "KNOOP",
+       "couleur": "#e3161d"
+      }
+     ],
+     "AAN DIE NOOIT LOSLAAT"
+    ],
+    "tailles": [
+     104,
+     170,
+     84
+    ],
+    "sous": [
+     "20 minuten om te leren."
+    ],
+    "video": {
+     "id": "4z2DpvG5zbc",
+     "titre": "Knoop aannaaien met de hand: video tutorial",
+     "chaine": "La Maison Victor",
+     "vues": "55K weergaven",
+     "date": "6 jaar geleden",
+     "duree": "1:18",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_nZWSXSe-OVNvMugXus3yxYaq8JGTv264O8aZ9AuftUG0I=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "pl": {
+    "titre": [
+     "PRZYSZYJ",
+     [
+      {
+       "t": "GUZIK",
+       "couleur": "#e3161d"
+      }
+     ],
+     "KTÓRY NIGDY NIE ODPADNIE"
+    ],
+    "tailles": [
+     104,
+     170,
+     84
+    ],
+    "sous": [
+     "20 minut nauki."
+    ],
+    "video": {
+     "id": "4Mr8VEO65Mk",
+     "titre": "Jak przyszyć guzik ręcznie (2 i 4 dziurki) – Prosty sposób | Nr 97",
+     "chaine": "Babcia Bożenka – Robótki Ręczne, Wzory i Porady",
+     "vues": "68 tys. wyświetleń",
+     "date": "5 lat temu",
+     "duree": "7:09",
+     "avatar": "https://yt3.ggpht.com/qq_cAI5_JIEje6tuljBtG1nmtm8hXanQlK5W9rZNEmji5zyuijr0s61KAIczv-eLWVqaL_iJjrc=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "ro": {
+    "titre": [
+     "COASE UN",
+     [
+      {
+       "t": "NASTURE",
+       "couleur": "#e3161d"
+      }
+     ],
+     "CARE NU CADE NICIODATĂ"
+    ],
+    "tailles": [
+     104,
+     170,
+     84
+    ],
+    "sous": [
+     "20 de minute de învățat."
+    ],
+    "video": {
+     "id": "Q8Sz6k9f0W0",
+     "titre": "Cum coasem un năsturel",
+     "chaine": "Diana C",
+     "vues": "17 K de vizionări",
+     "date": "acum 6 ani",
+     "duree": "2:40",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_kpsV2-DKgGHwUvGuFaC6Q1ArICqUtyeii7q7uQfxljjiIB=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "sv": {
+    "titre": [
+     "SY I EN",
+     [
+      {
+       "t": "KNAPP",
+       "couleur": "#e3161d"
+      }
+     ],
+     "SOM ALDRIG LOSSNAR"
+    ],
+    "tailles": [
+     104,
+     170,
+     84
+    ],
+    "sous": [
+     "20 minuter att lära sig."
+    ],
+    "video": {
+     "id": "5Tkxccii9Xc",
+     "titre": "Hur du syr i en knapp",
+     "chaine": "textilläraren",
+     "vues": "110 646 visningar",
+     "date": "för 10 år sen",
+     "duree": "3:20",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_mcRbl9j0IZhEPYm9Ibz7MI8QDlbqw9zjb60tRtQEToB1uJ=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "tr": {
+    "titre": [
+     "HİÇ KOPMAYAN BİR",
+     [
+      {
+       "t": "DÜĞME",
+       "couleur": "#e3161d"
+      }
+     ],
+     "DİK"
+    ],
+    "tailles": [
+     104,
+     170,
+     84
+    ],
+    "sous": [
+     "Öğrenmesi 20 dakika."
+    ],
+    "video": {
+     "id": "N_zfaDzoyd8",
+     "titre": "Dügme Nasıl Dikilir",
+     "chaine": "Çeyizhanem",
+     "vues": "149 B görüntüleme",
+     "date": "8 yıl önce",
+     "duree": "2:25",
+     "avatar": "https://yt3.ggpht.com/d96ix7zdoloFaeL-RuSbKR7WJC8QtrP7PfC05f_5lMs_4s9oNp2-BfXsrBYt06DXbgN6eHp5LpY=s176-c-k-c0x00ffffff-no-rj"
+    }
    }
   },
   {
@@ -692,6 +1196,174 @@
      "texte": [
       "5 minuti al giorno",
       "per sapere un po' di tutto."
+     ]
+    },
+    "tailles": [
+     180,
+     206,
+     160
+    ]
+   },
+   "cs": {
+    "titre": [
+     "VĚZ",
+     [
+      {
+       "t": "TROCHU",
+       "couleur": "#1f4f14"
+      }
+     ],
+     "O VŠEM"
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "5 minut denně",
+      "a víš trochu o všem."
+     ]
+    },
+    "tailles": [
+     180,
+     206,
+     160
+    ]
+   },
+   "hu": {
+    "titre": [
+     "TUDJ",
+     [
+      {
+       "t": "EGY KICSIT",
+       "couleur": "#1f4f14"
+      }
+     ],
+     "MINDENRŐL"
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "napi 5 perc,",
+      "hogy mindenről tudj egy kicsit."
+     ]
+    },
+    "tailles": [
+     180,
+     206,
+     160
+    ]
+   },
+   "nl": {
+    "titre": [
+     "WEET VAN",
+     [
+      {
+       "t": "ALLES",
+       "couleur": "#1f4f14"
+      }
+     ],
+     "EEN BEETJE"
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "5 minuten per dag",
+      "om van alles iets te weten."
+     ]
+    },
+    "tailles": [
+     180,
+     206,
+     160
+    ]
+   },
+   "pl": {
+    "titre": [
+     "WIEDZ",
+     [
+      {
+       "t": "TROCHĘ",
+       "couleur": "#1f4f14"
+      }
+     ],
+     "O WSZYSTKIM"
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "5 minut dziennie,",
+      "by wiedzieć trochę o wszystkim."
+     ]
+    },
+    "tailles": [
+     180,
+     206,
+     160
+    ]
+   },
+   "ro": {
+    "titre": [
+     "ȘTII",
+     [
+      {
+       "t": "CÂTE PUȚIN",
+       "couleur": "#1f4f14"
+      }
+     ],
+     "DIN TOATE"
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "5 minute pe zi",
+      "ca să știi câte puțin din toate."
+     ]
+    },
+    "tailles": [
+     180,
+     206,
+     160
+    ]
+   },
+   "sv": {
+    "titre": [
+     "KUNNA",
+     [
+      {
+       "t": "LITE",
+       "couleur": "#1f4f14"
+      }
+     ],
+     "OM ALLT"
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "5 minuter om dagen",
+      "för att kunna lite om allt."
+     ]
+    },
+    "tailles": [
+     180,
+     206,
+     160
+    ]
+   },
+   "tr": {
+    "titre": [
+     "HER ŞEYDEN",
+     [
+      {
+       "t": "BİRAZ",
+       "couleur": "#1f4f14"
+      }
+     ],
+     "BİL"
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "günde 5 dakika,",
+      "her şeyden biraz bilmek için."
      ]
     },
     "tailles": [
@@ -893,6 +1565,209 @@
      "duree": "10:12",
      "avatar": "https://yt3.ggpht.com/Kz_NGDxEsmCsKXgaDKwY6VB6vBUu52OU6z4DVI5dqZSun0kikR6Whp_ZuGKI1s9pguTE7RvD=s176-c-k-c0x00ffffff-no-rj"
     }
+   },
+   "cs": {
+    "titre": [
+     "VYMĚŇ",
+     [
+      {
+       "t": "KOLO",
+       "couleur": "#4913cd"
+      }
+     ],
+     "BEZ VOLÁNÍ O POMOC"
+    ],
+    "tailles": [
+     104,
+     170,
+     84
+    ],
+    "sous": [
+     "1 hodina na naučení."
+    ],
+    "video": {
+     "id": "fddCHV0YBy4",
+     "titre": "Výměna kola | Hyundai",
+     "chaine": "Hyundai CZ",
+     "vues": "26 tis. zhlédnutí",
+     "date": "před 10 lety",
+     "duree": "2:06",
+     "avatar": "https://yt3.ggpht.com/c5peLBoadPXZpoJb7vWPLCZQg1ypy-2_NYYX-Layt4PiElnT6iWOaFndl7qeRJsVWh3_vVRZ=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "hu": {
+    "titre": [
+     "CSERÉLJ",
+     [
+      {
+       "t": "KEREKET",
+       "couleur": "#4913cd"
+      }
+     ],
+     "SEGÍTSÉG NÉLKÜL"
+    ],
+    "tailles": [
+     104,
+     170,
+     84
+    ],
+    "sous": [
+     "1 óra megtanulni."
+    ],
+    "video": {
+     "id": "DBeKbNlID0w",
+     "titre": "Hogyan cserélj kereket az autódon? - Alapjárat Bütykölde",
+     "chaine": "Alapjárat",
+     "vues": "29 E megtekintés",
+     "date": "6 évvel ezelőtt",
+     "duree": "5:56",
+     "avatar": "https://yt3.ggpht.com/FvGUjxhv8-2nq7HQ9QWaRNG2shHjBuQqp-MzW0Mk2Aeb-pOaXD03Zj65F5xcHjxKzAoZcOGEGic=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "nl": {
+    "titre": [
+     "VERWISSEL EEN",
+     [
+      {
+       "t": "LEKKE BAND",
+       "couleur": "#4913cd"
+      }
+     ],
+     "ZONDER IEMAND TE BELLEN"
+    ],
+    "tailles": [
+     104,
+     170,
+     84
+    ],
+    "sous": [
+     "1 uur om te leren."
+    ],
+    "video": {
+     "id": "CTP07aNGne4",
+     "titre": "Autoband verwisselen, hoe dan? - Univé",
+     "chaine": "Univé",
+     "vues": "84K weergaven",
+     "date": "8 jaar geleden",
+     "duree": "1:40",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_llJpEmR9PZjALE0a8XhFYivg2T86C7T_CgK3AEH8ejvA=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "pl": {
+    "titre": [
+     "ZMIEŃ",
+     [
+      {
+       "t": "KOŁO",
+       "couleur": "#4913cd"
+      }
+     ],
+     "BEZ DZWONIENIA PO POMOC"
+    ],
+    "tailles": [
+     104,
+     170,
+     84
+    ],
+    "sous": [
+     "1 godzina nauki."
+    ],
+    "video": {
+     "id": "XWRnjoPuuB8",
+     "titre": "Jak wymienić koło w samochodzie? Poradnik dla kierowcy, który nigdy wcześniej nie wymieniał koła!",
+     "chaine": "ForumWiedzy",
+     "vues": "341 tys. wyświetleń",
+     "date": "13 lat temu",
+     "duree": "7:55",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_nCE-YRnr9qadgHV34HxC_Prrq5MCU_rApLg8R0xTE6img=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "ro": {
+    "titre": [
+     "SCHIMBĂ",
+     [
+      {
+       "t": "ROATA",
+       "couleur": "#4913cd"
+      }
+     ],
+     "FĂRĂ SĂ SUNI PE CINEVA"
+    ],
+    "tailles": [
+     104,
+     170,
+     84
+    ],
+    "sous": [
+     "1 oră de învățat."
+    ],
+    "video": {
+     "id": "M3xJlNNvHT8",
+     "titre": "Cum se Schimba o Roata in 5 Pasi Simpli",
+     "chaine": "Tutoriale AUTO",
+     "vues": "76 K de vizionări",
+     "date": "acum 9 ani",
+     "duree": "7:56",
+     "avatar": "https://yt3.ggpht.com/hID1hrVNuuVgCcIDRzNRVl7klsbRnphasRo-G6tAEudVK2DvbSeDyYOfq6a9A5SW46j8oGkOUA=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "sv": {
+    "titre": [
+     "BYT ETT",
+     [
+      {
+       "t": "DÄCK",
+       "couleur": "#4913cd"
+      }
+     ],
+     "UTAN ATT RINGA NÅGON"
+    ],
+    "tailles": [
+     104,
+     170,
+     84
+    ],
+    "sous": [
+     "1 timme att lära sig."
+    ],
+    "video": {
+     "id": "Kakyh2W4HyY",
+     "titre": "Byta däck – så gör du",
+     "chaine": "Mekonomen Sverige",
+     "vues": "135 055 visningar",
+     "date": "för 11 år sen",
+     "duree": "3:05",
+     "avatar": "https://yt3.ggpht.com/_P2qptVBB3YkxtFYcn3ndvBwcocAjCNU7NPrPJvTn8mgvmtjpCRwmdMx1tpK00O5xFxsIaQBAQ=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "tr": {
+    "titre": [
+     "KİMSEYİ ARAMADAN",
+     [
+      {
+       "t": "LASTİK",
+       "couleur": "#4913cd"
+      }
+     ],
+     "DEĞİŞTİR"
+    ],
+    "tailles": [
+     104,
+     170,
+     84
+    ],
+    "sous": [
+     "Öğrenmesi 1 saat."
+    ],
+    "video": {
+     "id": "rFkNi_3yUzA",
+     "titre": "Lastik nasıl kolay değiştirilir?",
+     "chaine": "KolayOto",
+     "vues": "59 B görüntüleme",
+     "date": "9 yıl önce",
+     "duree": "2:03",
+     "avatar": "https://yt3.ggpht.com/7nDosc68H83OesMZMYliKjLRP-J8lVxq21FSrgVJTNsEXxoUAAufgCxRxFPJakaDzdp0eqcq=s176-c-k-c0x00ffffff-no-rj"
+    }
    }
   },
   {
@@ -1086,6 +1961,209 @@
      "date": "8 anni fa",
      "duree": "1:05",
      "avatar": "https://yt3.ggpht.com/RH7T6s-LeMF61tYqb8bpDbvRlDETtjWZkDBsqybxcgJF-VnfSxSmDhD2tUoIc2PiwuGkRW9_nQ=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "cs": {
+    "titre": [
+     "UVAŽ",
+     [
+      {
+       "t": "LODNÍ UZEL",
+       "couleur": "#3256a0"
+      }
+     ],
+     "KRÁLE UZLŮ"
+    ],
+    "tailles": [
+     104,
+     170,
+     84
+    ],
+    "sous": [
+     "15 minut na naučení."
+    ],
+    "video": {
+     "id": "g8qxDYu8zV8",
+     "titre": "Uzly: lodní uzel, loďák",
+     "chaine": "10. PTO Severka Brno",
+     "vues": "52 tis. zhlédnutí",
+     "date": "před 6 lety",
+     "duree": "0:48",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_kAgjIuXl8Us4s_7o0uZyN05HW8UYf7Z4ksK1n4rB2gxwU=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "hu": {
+    "titre": [
+     "KÖSS",
+     [
+      {
+       "t": "5 HASZNOS",
+       "couleur": "#3256a0"
+      }
+     ],
+     "CSOMÓT"
+    ],
+    "tailles": [
+     104,
+     170,
+     84
+    ],
+    "sous": [
+     "15 perc megtanulni."
+    ],
+    "video": {
+     "id": "TAvmQIzE63Y",
+     "titre": "5 EGYSZERŰ CSOMÓ AMI MŰKÖDIK",
+     "chaine": "Praktiker Magyarország",
+     "vues": "176 E megtekintés",
+     "date": "8 évvel ezelőtt",
+     "duree": "2:38",
+     "avatar": "https://yt3.ggpht.com/lfdHIMpWHkWdNcLrC-h8qRvBgQnV4gOjrxCOLjjHBSOf0k1sCsKGaxeb_yyaDeCyNadZj3CJTjg=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "nl": {
+    "titre": [
+     "LEG DE",
+     [
+      {
+       "t": "PAALSTEEK",
+       "couleur": "#3256a0"
+      }
+     ],
+     "DE KONING DER KNOPEN"
+    ],
+    "tailles": [
+     104,
+     170,
+     84
+    ],
+    "sous": [
+     "15 minuten om te leren."
+    ],
+    "video": {
+     "id": "c9yrE6jMqI0",
+     "titre": "Knopen - De paalsteek",
+     "chaine": "Zeilschool Windemanneke",
+     "vues": "219K weergaven",
+     "date": "7 jaar geleden",
+     "duree": "1:38",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_n26Hvx5upeRe0L1FWVy3qnBwKY74FUaCp4nr6UjJdQISY=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "pl": {
+    "titre": [
+     "ZAWIĄŻ",
+     [
+      {
+       "t": "WĘZEŁ RATOWNICZY",
+       "couleur": "#3256a0"
+      }
+     ],
+     "KRÓLA WĘZŁÓW"
+    ],
+    "tailles": [
+     104,
+     170,
+     84
+    ],
+    "sous": [
+     "15 minut nauki."
+    ],
+    "video": {
+     "id": "BjSglFHgrX8",
+     "titre": "Akademia Węzłów SŻT - odc. 5 Węzeł ratowniczy",
+     "chaine": "Szkoła Żeglarstwa Tradycyjnego",
+     "vues": "69 tys. wyświetleń",
+     "date": "6 lat temu",
+     "duree": "2:37",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_mE9UN6hBMKcCqtrU5vnRU4tSbJ6hXtWkjXlfUZq5igyA=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "ro": {
+    "titre": [
+     "FĂ UN",
+     [
+      {
+       "t": "NOD MARINĂRESC",
+       "couleur": "#3256a0"
+      }
+     ],
+     "ÎN FORMĂ DE 8"
+    ],
+    "tailles": [
+     104,
+     170,
+     84
+    ],
+    "sous": [
+     "15 minute de învățat."
+    ],
+    "video": {
+     "id": "02GRDoXpeY0",
+     "titre": "Noduri marinaresti - Nod opritor in forma cifrei 8 (Figure 8 knot)",
+     "chaine": "Mojo Yachting Club",
+     "vues": "45 K de vizionări",
+     "date": "acum 5 ani",
+     "duree": "3:24",
+     "avatar": "https://yt3.ggpht.com/lOd-JOc9so3mnBJtqPeS8Owwi73EWBaBklQy-65J0YbPvpXzmtJa5rp3Eo5wSG1MnM7rgtHXBQ=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "sv": {
+    "titre": [
+     "SLÅ EN",
+     [
+      {
+       "t": "PÅLSTEK",
+       "couleur": "#3256a0"
+      }
+     ],
+     "KNOPARNAS KUNG"
+    ],
+    "tailles": [
+     104,
+     170,
+     84
+    ],
+    "sous": [
+     "15 minuter att lära sig."
+    ],
+    "video": {
+     "id": "r28rLPjiW8s",
+     "titre": "Pålstek - lär dig göra knopen Pålstek enkelt",
+     "chaine": "Navigationsskolan",
+     "vues": "227 093 visningar",
+     "date": "för 5 år sen",
+     "duree": "1:24",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_lguueViMnFSK-BRxCfOqgZPbjwo_j6-gqqofM3x-r6rA=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "tr": {
+    "titre": [
+     "DÜĞÜMLERİN KRALI",
+     [
+      {
+       "t": "İZBARÇO",
+       "couleur": "#3256a0"
+      }
+     ],
+     "BAĞINI AT"
+    ],
+    "tailles": [
+     104,
+     170,
+     84
+    ],
+    "sous": [
+     "Öğrenmesi 15 dakika."
+    ],
+    "video": {
+     "id": "5MJUvh6A2B8",
+     "titre": "İZBARÇO BAĞI NEDİR, NASIL YAPILIR? (Denizci Bağları)",
+     "chaine": "Osinaryus",
+     "vues": "122 B görüntüleme",
+     "date": "9 yıl önce",
+     "duree": "1:47",
+     "avatar": "https://yt3.ggpht.com/ZG8wXcrkB6uHlmC3lMaCfcQvGYqC_LWl8PRFcVrvTSaYP6gjl4AwFgLCbYqB7C9RgiA4NJm_=s176-c-k-c0x00ffffff-no-rj"
     }
    }
   }

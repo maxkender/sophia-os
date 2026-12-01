@@ -1,0 +1,357 @@
+{
+ "id": "iv-003",
+ "theme": "cuaderno",
+ "source": {
+  "url": "https://www.tiktok.com/@ivy...quel/photo/7698188487110987024",
+  "vues": 3530,
+  "publie_le": "2026-10-19",
+  "accroche": "¿Olvidas todo lo que estudias?"
+ },
+ "titre": {
+  "es": "¿Olvidas todo lo que estudias?",
+  "en": "Do you forget everything you study?",
+  "sr": "Zaboravljaš sve što učiš?",
+  "hu": "Mindent elfelejtesz, amit tanulsz?",
+  "it": "Dimentichi tutto quello che studi?",
+  "ro": "Uiți tot ce înveți?",
+  "de": "Vergisst du alles, was du lernst?"
+ },
+ "legendes": {
+  "es": "Guarda esto para tu próxima sesión de estudio 📚✨ #estudiar #tecnicasdeestudio #memoria #estudiante #fyp",
+  "en": "Save this for your next study session 📚✨ #study #studytips #memory #student #fyp",
+  "sr": "Sačuvaj za sledeće učenje 📚✨ #učenje #savetizaučenje #pamćenje #student #fyp",
+  "hu": "Mentsd el a következő tanuláshoz 📚✨ #tanulás #tanulásitippek #memória #diák #fyp",
+  "it": "Salvalo per la prossima sessione di studio 📚✨ #studio #metodidistudio #memoria #studente #fyp",
+  "ro": "Salvează pentru următoarea sesiune de învățat 📚✨ #invatare #sfaturidestudiu #memorie #student #fyp",
+  "de": "Speicher dir das für deine nächste Lernsession 📚✨ #lernen #lerntipps #gedächtnis #studium #fyp"
+ },
+ "musique": {
+  "titre": "original sound",
+  "url": "https://www.tiktok.com/music/original-sound-7411014043072301855"
+ },
+ "notes": "Preuve : son dernier post « ¿Olvidas todo lo que estudias? » (3,5 k vues, 19/10 ; sa famille « técnicas de estudio » a fait 33 k le 16/8), thème « cuaderno ». Faits : le palais de la mémoire (méthode des lieux) était enseigné aux orateurs grecs et romains (Simonide de Céos, Cicéron, De oratore) ; l’effet de supériorité de l’image (on retient mieux les images que les mots) ; la technique Pomodoro (Francesco Cirillo, 25 min + 5 min, pause longue après quatre). Artura au point 2 (« Aprende con imágenes »), logo au rendu. 7 langues traduites à la main (30/11).",
+ "oeuvres": {
+  "images/objets/oiseau-paradis.png": {
+   "musee": "The Met",
+   "id": "206504",
+   "titre": "Bird of paradise (quetzal) (one of a pair)",
+   "artiste": "Meissen Manufactory",
+   "date": "1733",
+   "url": "https://www.metmuseum.org/art/collection/search/206504"
+  },
+  "images/objets/tasse.png": {
+   "musee": "The Met",
+   "id": "211487",
+   "titre": "Teacup and saucer",
+   "artiste": "Barr, Flight and Barr",
+   "date": "ca. 1807–10",
+   "url": "https://www.metmuseum.org/art/collection/search/211487"
+  },
+  "images/objets/chat-egyptien.png": {
+   "musee": "The Met",
+   "id": "552880",
+   "titre": "Statuette of a cat",
+   "artiste": "",
+   "date": "664–332 BCE",
+   "url": "https://www.metmuseum.org/art/collection/search/552880"
+  },
+  "images/objets/cle.png": {
+   "musee": "The Met",
+   "id": "206349",
+   "titre": "Key",
+   "artiste": "",
+   "date": "16th–17th century",
+   "url": "https://www.metmuseum.org/art/collection/search/206349"
+  },
+  "images/oeuvres/femme-luth.jpg": {
+   "musee": "The Met",
+   "id": "437880",
+   "titre": "Young Woman with a Lute",
+   "artiste": "Johannes Vermeer",
+   "date": "ca. 1662–63",
+   "url": "https://www.metmuseum.org/art/collection/search/437880"
+  },
+  "images/objets/horloge-astronomique.png": {
+   "musee": "The Met",
+   "id": "209211",
+   "titre": "Astronomical table clock",
+   "artiste": "Jeremias Metzger",
+   "date": "1568",
+   "url": "https://www.metmuseum.org/art/collection/search/209211"
+  },
+  "images/objets/cage-oiseau.png": {
+   "musee": "The Met",
+   "id": "41997",
+   "titre": "Bird cage with hook",
+   "artiste": "",
+   "date": "",
+   "url": "https://www.metmuseum.org/art/collection/search/41997"
+  }
+ },
+ "slides": [
+  {
+   "type": "couverture",
+   "images": [
+    {
+     "image": "images/objets/oiseau-paradis.png",
+     "x": 800,
+     "y": 80,
+     "l": 220,
+     "rot": 8
+    },
+    {
+     "image": "images/objets/tasse.png",
+     "x": 640,
+     "y": 990,
+     "l": 380,
+     "rot": -5
+    },
+    {
+     "image": "images/objets/chat-egyptien.png",
+     "x": 120,
+     "y": 820,
+     "l": 120
+    }
+   ],
+   "es": {
+    "lignes": [
+     "¿Olvidas todo lo",
+     "que estudias?"
+    ]
+   },
+   "en": {
+    "lignes": [
+     "Do you forget",
+     "everything",
+     "you study?"
+    ]
+   },
+   "sr": {
+    "lignes": [
+     "Zaboravljaš sve",
+     "što učiš?"
+    ]
+   },
+   "hu": {
+    "lignes": [
+     "Mindent",
+     "elfelejtesz,",
+     "amit tanulsz?"
+    ]
+   },
+   "it": {
+    "lignes": [
+     "Dimentichi tutto",
+     "quello che studi?"
+    ]
+   },
+   "ro": {
+    "lignes": [
+     "Uiți tot",
+     "ce înveți?"
+    ]
+   },
+   "de": {
+    "lignes": [
+     "Vergisst du alles,",
+     "was du lernst?"
+    ]
+   }
+  },
+  {
+   "type": "idee",
+   "images": [
+    {
+     "image": "images/objets/cle.png",
+     "x": 30,
+     "y": 930,
+     "l": 400,
+     "rot": -25
+    }
+   ],
+   "es": {
+    "titre": "El palacio de la memoria",
+    "texte": "Imagina un lugar que conoces bien y coloca cada dato en una habitación",
+    "encadre": "Al recorrerlo en tu mente, los datos vuelven en orden. Ya lo usaban los oradores de la antigua Grecia"
+   },
+   "en": {
+    "titre": "The memory palace",
+    "texte": "Picture a place you know well and put each fact in a different room",
+    "encadre": "Walk through it in your mind and the facts come back in order. Speakers in ancient Greece already used it"
+   },
+   "sr": {
+    "titre": "Palata sećanja",
+    "texte": "Zamisli mesto koje dobro poznaješ i u svaku sobu stavi po jedan podatak",
+    "encadre": "Kad ga u mislima obiđeš, podaci se vraćaju redom. Koristili su ga još govornici u staroj Grčkoj"
+   },
+   "hu": {
+    "titre": "Az emlékpalota",
+    "texte": "Képzelj el egy jól ismert helyet, és minden adatot tegyél egy másik szobába",
+    "encadre": "Ha gondolatban végigjárod, az adatok sorban visszajönnek. Már az ókori görög szónokok is használták"
+   },
+   "it": {
+    "titre": "Il palazzo della memoria",
+    "texte": "Immagina un luogo che conosci bene e metti ogni dato in una stanza",
+    "encadre": "Quando lo percorri con la mente, i dati tornano in ordine. Lo usavano già gli oratori dell'antica Grecia"
+   },
+   "ro": {
+    "titre": "Palatul memoriei",
+    "texte": "Imaginează-ți un loc pe care îl știi bine și pune fiecare informație într-o cameră",
+    "encadre": "Când îl parcurgi în minte, informațiile revin în ordine. Îl foloseau deja oratorii din Grecia antică"
+   },
+   "de": {
+    "titre": "Gedächtnispalast",
+    "texte": "Stell dir einen Ort vor, den du gut kennst, und leg jede Info in ein anderes Zimmer",
+    "encadre": "Gehst du ihn im Kopf ab, kommen die Infos geordnet zurück. Schon antike Redner nutzten das"
+   }
+  },
+  {
+   "type": "artura",
+   "images": [
+    {
+     "image": "images/oeuvres/femme-luth.jpg",
+     "x": 40,
+     "y": 860,
+     "l": 370,
+     "rot": -4
+    },
+    {
+     "image": "assets/artura/icone.png",
+     "logo": true,
+     "x": 300,
+     "y": 1150,
+     "l": 150
+    }
+   ],
+   "es": {
+    "titre": "Aprende con imágenes",
+    "texte": "Asocia cada idea a una imagen: tu memoria guarda mejor lo que puede ver",
+    "encadre": "Con **Artura** miras una obra al día y aprendes su historia: imagen y relato se quedan contigo"
+   },
+   "en": {
+    "titre": "Learn with images",
+    "texte": "Link each idea to an image: your memory keeps what it can see",
+    "encadre": "With **Artura** you look at one artwork a day and learn its story: image and story stay with you"
+   },
+   "sr": {
+    "titre": "Uči uz slike",
+    "texte": "Poveži svaku ideju sa slikom: pamćenje bolje čuva ono što može da vidi",
+    "encadre": "Uz aplikaciju **Artura** svakog dana gledaš jedno delo i saznaješ njegovu priču: slika i priča ostaju s tobom"
+   },
+   "hu": {
+    "titre": "Tanulj képekkel",
+    "texte": "Kapcsolj minden gondolatot egy képhez: az emlékezet jobban megőrzi, amit lát",
+    "encadre": "Az **Artura** appal naponta megnézel egy műalkotást és megismered a történetét: a kép és a történet veled marad"
+   },
+   "it": {
+    "titre": "Impara con le immagini",
+    "texte": "Associa ogni idea a un'immagine: la memoria conserva meglio ciò che può vedere",
+    "encadre": "Con **Artura** guardi un'opera al giorno e scopri la sua storia: immagine e racconto restano con te"
+   },
+   "ro": {
+    "titre": "Învață cu imagini",
+    "texte": "Asociază fiecare idee cu o imagine: memoria păstrează mai bine ce poate vedea",
+    "encadre": "Cu **Artura** privești o operă pe zi și îi afli povestea: imaginea și povestea rămân cu tine"
+   },
+   "de": {
+    "titre": "Lerne mit Bildern",
+    "texte": "Verknüpfe jede Idee mit einem Bild: Dein Gedächtnis behält besser, was es sehen kann",
+    "encadre": "Mit **Artura** siehst du jeden Tag ein Kunstwerk und lernst seine Geschichte: Bild und Geschichte bleiben bei dir"
+   }
+  },
+  {
+   "type": "idee",
+   "images": [
+    {
+     "image": "images/objets/horloge-astronomique.png",
+     "x": 90,
+     "y": 860,
+     "l": 280,
+     "rot": -5
+    }
+   ],
+   "es": {
+    "titre": "Bloques de 25 minutos",
+    "texte": "Estudia 25 minutos sin el móvil y descansa 5. Tras cuatro bloques, una pausa larga",
+    "encadre": "Es el **método Pomodoro**: las pausas cortas te ayudan a mantener la concentración más tiempo"
+   },
+   "en": {
+    "titre": "25-minute blocks",
+    "texte": "Study for 25 minutes without your phone, then rest for 5. After four blocks, take a long break",
+    "encadre": "It's the **Pomodoro technique**: short breaks help you stay focused for longer"
+   },
+   "sr": {
+    "titre": "Blokovi od 25 minuta",
+    "texte": "Uči 25 minuta bez telefona, pa se odmori 5. Posle četiri bloka napravi dužu pauzu",
+    "encadre": "To je **Pomodoro tehnika**: kratke pauze ti pomažu da duže zadržiš koncentraciju"
+   },
+   "hu": {
+    "titre": "25 perces blokkok",
+    "texte": "Tanulj 25 percig telefon nélkül, aztán pihenj 5-öt. Négy blokk után tarts hosszabb szünetet",
+    "encadre": "Ez a **Pomodoro-technika**: a rövid szünetek segítenek tovább koncentrálni"
+   },
+   "it": {
+    "titre": "Blocchi da 25 minuti",
+    "texte": "Studia 25 minuti senza telefono e riposa 5. Dopo quattro blocchi, una pausa lunga",
+    "encadre": "È il **metodo Pomodoro**: le pause brevi ti aiutano a mantenere la concentrazione più a lungo"
+   },
+   "ro": {
+    "titre": "Blocuri de 25 de minute",
+    "texte": "Învață 25 de minute fără telefon și odihnește-te 5. După patru blocuri, ia o pauză lungă",
+    "encadre": "E **metoda Pomodoro**: pauzele scurte te ajută să-ți păstrezi concentrarea mai mult timp"
+   },
+   "de": {
+    "titre": "25-Minuten-Blöcke",
+    "texte": "Lerne 25 Minuten ohne Handy und mach dann 5 Minuten Pause. Nach vier Blöcken eine lange Pause",
+    "encadre": "Das ist die **Pomodoro-Technik**: Kurze Pausen helfen dir, länger konzentriert zu bleiben"
+   }
+  },
+  {
+   "type": "fin",
+   "images": [
+    {
+     "image": "images/objets/cage-oiseau.png",
+     "x": 660,
+     "y": 720,
+     "l": 340,
+     "rot": 4
+    }
+   ],
+   "es": {
+    "lignes": [
+     "Lo que aprendes con curiosidad se queda contigo"
+    ]
+   },
+   "en": {
+    "lignes": [
+     "What you learn with curiosity stays with you"
+    ]
+   },
+   "sr": {
+    "lignes": [
+     "Ono što učiš sa radoznalošću ostaje s tobom"
+    ]
+   },
+   "hu": {
+    "lignes": [
+     "Amit kíváncsian tanulsz, az veled marad"
+    ]
+   },
+   "it": {
+    "lignes": [
+     "Quello che impari con curiosità resta con te"
+    ]
+   },
+   "ro": {
+    "lignes": [
+     "Ce înveți cu curiozitate rămâne cu tine"
+    ]
+   },
+   "de": {
+    "lignes": [
+     "Was du mit Neugier lernst, bleibt bei dir"
+    ]
+   }
+  }
+ ]
+}

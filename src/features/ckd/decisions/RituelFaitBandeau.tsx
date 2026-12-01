@@ -6,6 +6,8 @@ import { aujourdhuiParis } from "@/features/moteur/cohortes";
 import { localeDate } from "@/locales/localeDate";
 
 import { cycleRituel, faitDansCycle, lireRituelsFaits, type RituelSemaine } from "./rituelsFaits";
+import { CircleCheck } from "lucide-react";
+import { Alert, AlertTitle } from "@/components/ui/alert";
 
 const P = "autoOnglets.decisions.fait";
 
@@ -31,9 +33,10 @@ export function RituelFait({ rituel, children, maintenant = new Date() }: { ritu
     .format(new Date(`${cycleRituel(rituel, aujourdhui).prochain}T12:00:00Z`));
   return (
     <div className="space-y-3" data-testid={`rituel-fait-${rituel}`}>
-      <p className="rounded-md border border-success/40 bg-success/10 p-3 text-sm font-medium">
-        ✅ {t(`${P}.titre`, { rituel: t(`${P}.rituels.${rituel}`), quand })} · {t(`${P}.prochain`, { date: prochain })}
-      </p>
+      <Alert variant="success">
+        <CircleCheck />
+        <AlertTitle>{t(`${P}.titre`, { rituel: t(`${P}.rituels.${rituel}`), quand })} · {t(`${P}.prochain`, { date: prochain })}</AlertTitle>
+      </Alert>
       <details className="rounded-md border p-3">
         <summary className="cursor-pointer text-sm">{t(`${P}.revoir`)}</summary>
         <div className="mt-3 space-y-4">{children}</div>

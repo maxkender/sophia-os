@@ -11,7 +11,12 @@
   "ro": "Abilități 10/10 care te fac mai deștept",
   "cs": "Dovednosti 10/10, které tě udělají chytřejším",
   "sr": "Veštine 10/10 koje te čine pametnijim",
-  "hu": "10/10 készségek, amelyektől okosabb leszel"
+  "hu": "10/10 készségek, amelyektől okosabb leszel",
+  "es-419": "Habilidades 10/10 que te hacen más inteligente",
+  "pl": "Umiejętności 10/10, które czynią cię mądrzejszym",
+  "sk": "Zručnosti 10/10, vďaka ktorým budeš múdrejší",
+  "hr": "Vještine 10/10 koje te čine pametnijim",
+  "lv": "10/10 prasmes, kas padara tevi gudrāku"
  },
  "legendes": {
   "fr": "Compétences 10/10 qui te rendent plus intelligent #apprendresurtiktok #learnontiktok #developpementpersonnel",
@@ -23,13 +28,18 @@
   "ro": "Abilități 10/10 care te fac mai deștept #invatapetiktok #dezvoltarepersonala #abilitati",
   "cs": "Dovednosti 10/10, které tě udělají chytřejším #učímesenatiktoku #osobnírozvoj #dovednosti",
   "sr": "Veštine 10/10 koje te čine pametnijim #učinatiktoku #samorazvoj #veštine",
-  "hu": "10/10 készségek, amelyektől okosabb leszel #tanuljtiktokon #önfejlesztés #készségek"
+  "hu": "10/10 készségek, amelyektől okosabb leszel #tanuljtiktokon #önfejlesztés #készségek",
+  "es-419": "Habilidades 10/10 que te hacen más inteligente #aprendeentiktok #desarrollopersonal #habilidades",
+  "pl": "Umiejętności 10/10, które czynią cię mądrzejszym #uczsięnatiktoku #rozwójosobisty #umiejętności",
+  "sk": "Zručnosti 10/10, vďaka ktorým budeš múdrejší #učímesanatiktoku #osobnýrozvoj #zručnosti",
+  "hr": "Vještine 10/10 koje te čine pametnijim #učinatiktoku #osobnirazvoj #vještine",
+  "lv": "10/10 prasmes, kas padara tevi gudrāku #mācītiestiktokā #pašattīstība #prasmes"
  },
  "musique": {
   "titre": "original sound - rithu",
   "url": "https://www.tiktok.com/music/original-sound-7514851905760512799"
  },
- "notes": "Full test du 16/11 (accroche neuve au format de @sagace.fr) : 5 compétences « cerveau » (mémoriser, esprit critique, prendre de bonnes notes, résoudre un sudoku, rester concentré), une vraie vidéo native par langue (miniatures avec célébrités écartées : Sherlock, Bill Gates, Anya Taylor-Joy). Sophia en étape 4 sur 7 (cta C : « DEVENIR / CULTIVÉ », ce que j'ouvre au lieu de scroller). Serbe (rattrapage du 23/11) : en latin, chaînes serbes (Ivan Kosogor, Novosadska novinarska škola, Gorana Belić, Srdjan Paunovic, Boris Teodosijević).",
+ "notes": "Full test du 16/11 (accroche neuve au format de @sagace.fr) : 5 compétences « cerveau » (mémoriser, esprit critique, prendre de bonnes notes, résoudre un sudoku, rester concentré), une vraie vidéo native par langue (miniatures avec célébrités écartées : Sherlock, Bill Gates, Anya Taylor-Joy). Sophia en étape 4 sur 7 (cta C : « DEVENIR / CULTIVÉ », ce que j'ouvre au lieu de scroller). Serbe (rattrapage du 23/11) : en latin, chaînes serbes (Ivan Kosogor, Novosadska novinarska škola, Gorana Belić, Srdjan Paunovic, Boris Teodosijević). Rattrapage 01/12 (es-419, hr, lv, pl, sk), cta C : en hr l'esprit critique devient « reconnaître les fausses infos » et en lv aussi (« ATPAZĪT VILTUS ZIŅAS ») ; en lv les notes deviennent « apprendre efficacement » et le sudoku « entraîner son cerveau », faute de vidéos lettones ; en sk le sudoku vient d'une chaîne tchèque (Nicolas), rien de sérieux en slovaque.",
  "slides": [
   {
    "type": "couverture",
@@ -237,6 +247,104 @@
      },
      {
       "t": "LESZEL",
+      "cap": 150
+     }
+    ]
+   },
+   "es-419": {
+    "lignes": [
+     {
+      "t": "HABILIDADES",
+      "couleur": "brun",
+      "cap": 130
+     },
+     {
+      "t": "QUE TE HACEN",
+      "cap": 93
+     },
+     {
+      "t": "MÁS",
+      "couleur": "brun",
+      "cap": 283
+     },
+     {
+      "t": "INTELIGENTE",
+      "cap": 150
+     }
+    ]
+   },
+   "pl": {
+    "lignes": [
+     {
+      "t": "UMIEJĘTNOŚCI",
+      "couleur": "brun",
+      "cap": 112
+     },
+     {
+      "t": "KTÓRE CZYNIĄ CIĘ",
+      "cap": 85
+     },
+     {
+      "t": "MĄDRZEJSZYM",
+      "couleur": "brun",
+      "cap": 150
+     }
+    ]
+   },
+   "sk": {
+    "lignes": [
+     {
+      "t": "ZRUČNOSTI",
+      "couleur": "brun",
+      "cap": 130
+     },
+     {
+      "t": "VĎAKA KTORÝM BUDEŠ",
+      "cap": 80
+     },
+     {
+      "t": "MÚDREJŠÍ",
+      "couleur": "brun",
+      "cap": 180
+     }
+    ]
+   },
+   "hr": {
+    "lignes": [
+     {
+      "t": "VJEŠTINE",
+      "couleur": "brun",
+      "cap": 144
+     },
+     {
+      "t": "KOJE TE ČINE",
+      "cap": 93
+     },
+     {
+      "t": "PAMETNIJIM",
+      "couleur": "brun",
+      "cap": 170
+     }
+    ]
+   },
+   "lv": {
+    "lignes": [
+     {
+      "t": "PRASMES,",
+      "couleur": "brun",
+      "cap": 144
+     },
+     {
+      "t": "KAS PADARA",
+      "cap": 93
+     },
+     {
+      "t": "TEVI",
+      "couleur": "brun",
+      "cap": 230
+     },
+     {
+      "t": "GUDRĀKU",
       "cap": 150
      }
     ]
@@ -473,6 +581,121 @@
     "sous": [
      "2 óra a tanuláshoz"
     ]
+   },
+   "es-419": {
+    "titre": [
+     [
+      {
+       "t": "MEMORIZAR",
+       "couleur": "#3d6fb6"
+      }
+     ],
+     "LO QUE SEA"
+    ],
+    "video": {
+     "id": "XeuEo_By8Rc",
+     "titre": "Te Muestro Paso a Paso ▶ Cómo Hacer un PALACIO de la MEMORIA para Memorizar RÁPIDO",
+     "chaine": "Escuela de la Memoria",
+     "vues": "156 k vistas",
+     "date": "hace 5 años",
+     "duree": "14:12",
+     "avatar": "https://yt3.ggpht.com/tCFQ5z4J9jln5Y0N-soYv5xZH_qL7ZFhVyNtEtg2kVvFoEvHSHfcmDu9jNaypOUcUpoMl7mf=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "2 horas para aprender"
+    ]
+   },
+   "pl": {
+    "titre": [
+     [
+      {
+       "t": "ZAPAMIĘTAĆ",
+       "couleur": "#3d6fb6"
+      }
+     ],
+     "WSZYSTKO"
+    ],
+    "video": {
+     "id": "tRLggo0jsdI",
+     "titre": "Pałac pamięci: Jak zapamiętywać więcej poprzez techniki pamięciowe? (Podcast)",
+     "chaine": "Dobra Pamięć",
+     "vues": "4,6 tys. wyświetleń",
+     "date": "7 lat temu",
+     "duree": "30:50",
+     "avatar": "https://yt3.ggpht.com/waZCUMT-xesTPzH3yCxE-Xqd9kn0dn_CqfrlM7mx0eHy9J5np8mO5QcyRD1uF5o6zVCiNp0h=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "2 godziny nauki"
+    ]
+   },
+   "sk": {
+    "titre": [
+     [
+      {
+       "t": "ZAPAMÄTAŤ SI",
+       "couleur": "#3d6fb6"
+      }
+     ],
+     "ČOKOĽVEK"
+    ],
+    "video": {
+     "id": "ZRutpnQB92o",
+     "titre": "Ako Si Zlepšiť Pamäť | ZÍSKAJ SUPER PAMÄŤ",
+     "chaine": "Growth",
+     "vues": "24 tis. zhliadnutí",
+     "date": "pred 8 rokmi",
+     "duree": "5:50",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_mtbW3GwN17iM7J5UZLsX7mKMof-7zoGk9D0T5055xlSHI=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "2 hodiny na naučenie"
+    ]
+   },
+   "hr": {
+    "titre": [
+     [
+      {
+       "t": "ZAPAMTITI",
+       "couleur": "#3d6fb6"
+      }
+     ],
+     "BILO ŠTO"
+    ],
+    "video": {
+     "id": "Awdk0kbJCyc",
+     "titre": "Zašto djeca zaboravljaju gradivo (i kako bolje pamtiti)",
+     "chaine": "Mr. Memorable | SUPER STUDENT",
+     "vues": "149 pregleda",
+     "date": "prije 1 mjeseca",
+     "duree": "29:02",
+     "avatar": "https://yt3.ggpht.com/6dkXew1DSJGkR-sZY85zWBN6nXO_cW4R95IYhgy8FXtQt4HcifQZEI1Zr9AFdEHzU1e8vwyr=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "2 sata za učenje"
+    ]
+   },
+   "lv": {
+    "titre": [
+     [
+      {
+       "t": "IEGAUMĒT",
+       "couleur": "#3d6fb6"
+      }
+     ],
+     "JEBKO"
+    ],
+    "video": {
+     "id": "1EqIf9y6V7I",
+     "titre": "PhD Irina Lando video lekcija. Kā ātri iegaumēt lai viegli atcērēties.",
+     "chaine": "Ирина Ландо (Irina Lando)",
+     "vues": "176 skatījumi",
+     "date": "pirms 11 gadiem",
+     "duree": "2:31",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_nwbhzBZtix67H_jt22E0Q7KBh4XnBVdcE5LW2oXFfSZg=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "2 stundas mācību"
+    ]
    }
   },
   {
@@ -706,6 +929,121 @@
     "sous": [
      "több napos gyakorlás"
     ]
+   },
+   "es-419": {
+    "titre": [
+     "TENER",
+     [
+      {
+       "t": "PENSAMIENTO CRÍTICO",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "i-htv81L04g",
+     "titre": "¿Cómo desarrollar el pensamiento crítico?",
+     "chaine": "CuriosaMente",
+     "vues": "771 k vistas",
+     "date": "hace 2 años",
+     "duree": "8:11",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_nRKSFKLP4EVb_FVwl2NB-g8hTpJW3DQTtiMrXbi-RTBdQ=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "Práctica de varios días"
+    ]
+   },
+   "pl": {
+    "titre": [
+     "MYŚLEĆ",
+     [
+      {
+       "t": "KRYTYCZNIE",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "KWIzFT8l_UA",
+     "titre": "Jak Rozwijać Umiejętność Krytycznego Myślenia",
+     "chaine": "Selfmastery.pl",
+     "vues": "56 tys. wyświetleń",
+     "date": "7 lat temu",
+     "duree": "22:44",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_nl2hNUIy4TXrg4RV78UMdAc3PNEGP3Pn6UOtIFzImODfA=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "Trening przez kilka dni"
+    ]
+   },
+   "sk": {
+    "titre": [
+     [
+      {
+       "t": "KRITICKY",
+       "couleur": "#c2393d"
+      }
+     ],
+     "MYSLIEŤ"
+    ],
+    "video": {
+     "id": "3ugwS7nWc24",
+     "titre": "Ako argumentovať správne & kritické myslenie | Zmudri.sk",
+     "chaine": "Zmudri G",
+     "vues": "26 tis. zhliadnutí",
+     "date": "pred 7 rokmi",
+     "duree": "9:12",
+     "avatar": "https://yt3.ggpht.com/p_CIV9QJWk3BYDivKbVfPd49CclbB9Z30XmJDq_PLh-1VI3Y9Y2J4Htld_2oE2Y1yB5cjMjlNFQ=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "Tréning niekoľko dní"
+    ]
+   },
+   "hr": {
+    "titre": [
+     "PREPOZNATI",
+     [
+      {
+       "t": "LAŽNE VIJESTI",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "E2OJAblGrAU",
+     "titre": "Kako prepoznati lažne vijesti",
+     "chaine": "skoo pula",
+     "vues": "1,1 tis. pregleda",
+     "date": "prije 6 godina",
+     "duree": "3:02",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_kCff9m3njpeLx6swkHbCQYjY6Tw6D8zrk5I8fkmA8-wMM=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "Vježba kroz nekoliko dana"
+    ]
+   },
+   "lv": {
+    "titre": [
+     "ATPAZĪT",
+     [
+      {
+       "t": "VILTUS ZIŅAS",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "Js_zIm4yqXM",
+     "titre": "Kā atpazīt viltus ziņas?",
+     "chaine": "Valdības māja",
+     "vues": "7,7 tūkst. skatījumu",
+     "date": "pirms 8 gadiem",
+     "duree": "0:56",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_ny_vpza9Caib9FerwGPW5KQY7UBJk0_NWytocRCzJjlQ=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "Treniņš vairākas dienas"
+    ]
    }
   },
   {
@@ -919,6 +1257,111 @@
     },
     "sous": [
      "napi 5 perc"
+    ]
+   },
+   "es-419": {
+    "titre": [
+     "SER",
+     [
+      {
+       "t": "MÁS CULTO",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "lo que abro",
+      "en lugar de hacer scroll."
+     ]
+    },
+    "sous": [
+     "5 min al día"
+    ]
+   },
+   "pl": {
+    "titre": [
+     "BYĆ",
+     [
+      {
+       "t": "OCZYTANYM",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "to otwieram",
+      "zamiast scrollować."
+     ]
+    },
+    "sous": [
+     "5 min dziennie"
+    ]
+   },
+   "sk": {
+    "titre": [
+     "BYŤ",
+     [
+      {
+       "t": "SČÍTANÝ",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "toto otváram",
+      "namiesto scrollovania."
+     ]
+    },
+    "sous": [
+     "5 min denne"
+    ]
+   },
+   "hr": {
+    "titre": [
+     "BITI",
+     [
+      {
+       "t": "NAČITAN",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "ovo otvaram",
+      "umjesto skrolanja."
+     ]
+    },
+    "sous": [
+     "5 min dnevno"
+    ]
+   },
+   "lv": {
+    "titre": [
+     "KĻŪT",
+     [
+      {
+       "t": "ERUDĪTAM",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "to es atveru",
+      "ritināšanas vietā."
+     ]
+    },
+    "sous": [
+     "5 min dienā"
     ]
    }
   },
@@ -1153,6 +1596,121 @@
     "sous": [
      "1 óra a tanuláshoz"
     ]
+   },
+   "es-419": {
+    "titre": [
+     "TOMAR",
+     [
+      {
+       "t": "BUENOS APUNTES",
+       "couleur": "#3f8f4e"
+      }
+     ]
+    ],
+    "video": {
+     "id": "Hnezutoszpc",
+     "titre": "✏️ Cómo Tomar Apuntes con el MÉTODO CORNELL (Muy fácil en 5 Pasos) | Métodos de Estudio",
+     "chaine": "Pablo Lomeli",
+     "vues": "214 k vistas",
+     "date": "hace 2 años",
+     "duree": "15:31",
+     "avatar": "https://yt3.ggpht.com/TNrzGZw9eayfdIOn3hNMPKS2hmpPTF69bQewxOgaxylAbPt9GNZ1FtutSCiQQhI_7WUli7Hbrg=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 hora para aprender"
+    ]
+   },
+   "pl": {
+    "titre": [
+     "ROBIĆ",
+     [
+      {
+       "t": "DOBRE NOTATKI",
+       "couleur": "#3f8f4e"
+      }
+     ]
+    ],
+    "video": {
+     "id": "i40mpSkOoQQ",
+     "titre": "Metoda notowania Cornella",
+     "chaine": "MYŚLOGRAFIA",
+     "vues": "8 tys. wyświetleń",
+     "date": "5 lat temu",
+     "duree": "2:13",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_kvnEhYvyj0hdTjlafpAjOgc83kqmDttNFa1yzgtlFNCWU=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 godzina nauki"
+    ]
+   },
+   "sk": {
+    "titre": [
+     "ROBIŤ SI",
+     [
+      {
+       "t": "DOBRÉ POZNÁMKY",
+       "couleur": "#3f8f4e"
+      }
+     ]
+    ],
+    "video": {
+     "id": "EWpLIMVH3S8",
+     "titre": "Ako robiť poznámky? | back to school",
+     "chaine": "Dejepis Inak",
+     "vues": "53 tis. zhliadnutí",
+     "date": "pred 9 rokmi",
+     "duree": "10:52",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_mBhPYPYBuXMMfPWSRC6JZOBAV6bf_dcjVoY-LR2lUzLFw=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 hodina na naučenie"
+    ]
+   },
+   "hr": {
+    "titre": [
+     "PISATI",
+     [
+      {
+       "t": "DOBRE BILJEŠKE",
+       "couleur": "#3f8f4e"
+      }
+     ]
+    ],
+    "video": {
+     "id": "8COGBAy3dX4",
+     "titre": "KAKO NAPRAVITI NAJBOLJE BILJEŠKE S PREDAVANJA✏ | Marija Vlahović",
+     "chaine": "Marija Vlahović",
+     "vues": "7 tis. pregleda",
+     "date": "prije 7 godina",
+     "duree": "22:10",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_k38vQ-I1xRvCXBt3SCyYl_T5GOQOL_36r-gK56eTdgB5I=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 sat za učenje"
+    ]
+   },
+   "lv": {
+    "titre": [
+     "MĀCĪTIES",
+     [
+      {
+       "t": "EFEKTĪVI",
+       "couleur": "#3f8f4e"
+      }
+     ]
+    ],
+    "video": {
+     "id": "3TO3VFcAV3Q",
+     "titre": "Kā efektīvi mācīties Faktus",
+     "chaine": "Latviešu valodas aģentūra",
+     "vues": "284 skatījumi",
+     "date": "pirms 6 gadiem",
+     "duree": "3:55",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_kxi6jrQ7BNRfTaUjpobV4duVoszwGtjcs6keFffdPTqA=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 stunda mācību"
+    ]
    }
   },
   {
@@ -1386,6 +1944,121 @@
     "sous": [
      "30 perc a tanuláshoz"
     ]
+   },
+   "es-419": {
+    "titre": [
+     "RESOLVER",
+     [
+      {
+       "t": "UN SUDOKU",
+       "couleur": "#8e5cb5"
+      }
+     ]
+    ],
+    "video": {
+     "id": "LET73Mnm0wY",
+     "titre": "Cómo resolver un SUDOKU en menos de 8 minutos! 😱 NIVEL FÁCIL | TUTORIAL | ¡LA POSICIÓN ÚNICA! | #1",
+     "chaine": "Dave T",
+     "vues": "1.7 M de vistas",
+     "date": "hace 7 años",
+     "duree": "8:06",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_mL4hPpzK_QlCGUZvh7R1mSqVbOq2feKiAsPExCIO0vVlg=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min para aprender"
+    ]
+   },
+   "pl": {
+    "titre": [
+     "ROZWIĄZAĆ",
+     [
+      {
+       "t": "SUDOKU",
+       "couleur": "#8e5cb5"
+      }
+     ]
+    ],
+    "video": {
+     "id": "Am67-ySAEpQ",
+     "titre": "Sudoku - jak rozwiązywać",
+     "chaine": "matspot",
+     "vues": "176 tys. wyświetleń",
+     "date": "7 lat temu",
+     "duree": "12:01",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_mG5Xz46-zwtk_hbvWbckKcQHbkLV8Cr6V7pPho_rOg7g=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min nauki"
+    ]
+   },
+   "sk": {
+    "titre": [
+     "LÚŠTIŤ",
+     [
+      {
+       "t": "SUDOKU",
+       "couleur": "#8e5cb5"
+      }
+     ]
+    ],
+    "video": {
+     "id": "uzE57cz2Yj8",
+     "titre": "Jak luštit sudoku - střední a těžká úroveň.",
+     "chaine": "Nicolas",
+     "vues": "31 tis. zhliadnutí",
+     "date": "pred 6 rokmi",
+     "duree": "12:52",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_k6yIZwvrBjtJg_WbUG_LZpIFK_KH_gdFZiX0LLkku9Yw=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min na naučenie"
+    ]
+   },
+   "hr": {
+    "titre": [
+     "RIJEŠITI",
+     [
+      {
+       "t": "SUDOKU",
+       "couleur": "#8e5cb5"
+      }
+     ]
+    ],
+    "video": {
+     "id": "OF4Pq-_vQsg",
+     "titre": "Naučite kako riješiti Sudoku kao profesionalac. Nisam ni ja znao dok nisam naučio",
+     "chaine": "Učionicahr",
+     "vues": "3,9 tis. pregleda",
+     "date": "prije 2 godine",
+     "duree": "3:42",
+     "avatar": "https://yt3.ggpht.com/stbksLfrfUFsC1iY-pW6u2AOC9sC6qBHBvtg7hLeb4CT5cNfo84kT_j-W1AqqvbEoOrX-YpHkw=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min za učenje"
+    ]
+   },
+   "lv": {
+    "titre": [
+     "TRENĒT",
+     [
+      {
+       "t": "SMADZENES",
+       "couleur": "#8e5cb5"
+      }
+     ]
+    ],
+    "video": {
+     "id": "HNxQophBbzY",
+     "titre": "TRENIŅŠ SMADZENĒM. Vingrojumi koordinācijai- rokas un pirksti.",
+     "chaine": "Marta Katrīna Anže",
+     "vues": "2,6 tūkst. skatījumu",
+     "date": "pirms 5 gadiem",
+     "duree": "2:32",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_nSBEtRb7f0yLPoWrBqzKVwBkoSMibQfT5QWKZzziFgr1xn=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min mācību"
+    ]
    }
   },
   {
@@ -1618,6 +2291,121 @@
     },
     "sous": [
      "1 hét a tanuláshoz"
+    ]
+   },
+   "es-419": {
+    "titre": [
+     "MANTENER LA",
+     [
+      {
+       "t": "CONCENTRACIÓN",
+       "couleur": "#d9a51c"
+      }
+     ]
+    ],
+    "video": {
+     "id": "TpfjkBxAECs",
+     "titre": "Cómo concentrarse mejor para estudiar | 5 tips para concentración máxima",
+     "chaine": "Carlos Reyes - Estudio y Productividad",
+     "vues": "454 k vistas",
+     "date": "hace 6 años",
+     "duree": "6:16",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_kGdGlaUC-KRK9Qr33wRnZ3EevkHTrcBDCT3tDKtSvnQw=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 semana para aprender"
+    ]
+   },
+   "pl": {
+    "titre": [
+     "UTRZYMAĆ",
+     [
+      {
+       "t": "SKUPIENIE",
+       "couleur": "#d9a51c"
+      }
+     ]
+    ],
+    "video": {
+     "id": "oMKlguy_30o",
+     "titre": "Nie możesz się skupić? - Wypróbuj ten sposób! | Trening koncentracji",
+     "chaine": "Prosto z tablicy",
+     "vues": "34 tys. wyświetleń",
+     "date": "5 lat temu",
+     "duree": "10:18",
+     "avatar": "https://yt3.ggpht.com/1JIaad-bk_iyhPRvH_Q-gvcsmgGvCqM5VHv5dIyzMR4LFvZiBKTvXFOefq8CgBAwigbbJiEv2g=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 tydzień nauki"
+    ]
+   },
+   "sk": {
+    "titre": [
+     "UDRŽAŤ SI",
+     [
+      {
+       "t": "SÚSTREDENIE",
+       "couleur": "#d9a51c"
+      }
+     ]
+    ],
+    "video": {
+     "id": "P9rcnbQDcuo",
+     "titre": "Ako sa sústrediť - 3 NAJLEPŠIE tipy pre lepšiu koncentráciu",
+     "chaine": "Growth",
+     "vues": "8 tis. zhliadnutí",
+     "date": "pred 9 rokmi",
+     "duree": "4:26",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_mtbW3GwN17iM7J5UZLsX7mKMof-7zoGk9D0T5055xlSHI=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 týždeň na naučenie"
+    ]
+   },
+   "hr": {
+    "titre": [
+     "OSTATI",
+     [
+      {
+       "t": "KONCENTRIRAN",
+       "couleur": "#d9a51c"
+      }
+     ]
+    ],
+    "video": {
+     "id": "Xsixo-Jn0sE",
+     "titre": "Brže učenje i bolja koncentracija: Metode koje stvarno djeluju",
+     "chaine": "Dom na kvadrat",
+     "vues": "437 pregleda",
+     "date": "prije 2 godine",
+     "duree": "4:59",
+     "avatar": "https://yt3.ggpht.com/5vw43TpfOqZX6pipeFMfLC6ZuHDipSRhOsx_N9zv9rXn7FFXWznkZJD_uh7AKxGxFyEt67KXOQ=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 tjedan za učenje"
+    ]
+   },
+   "lv": {
+    "titre": [
+     "NOTURĒT",
+     [
+      {
+       "t": "UZMANĪBU",
+       "couleur": "#d9a51c"
+      }
+     ]
+    ],
+    "video": {
+     "id": "IzG6ZPkIS8I",
+     "titre": "Par uzmanības noturību un koncentrēšanos",
+     "chaine": "RigaBrain Treniņu centrs",
+     "vues": "100 skatījumu",
+     "date": "Straumēts pirms 6 gadiem",
+     "duree": "2:31",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_m_IoL5RpO0xiArMmiKKxwQfw6AifrVFXkN18SF0ZDLZtUp=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 nedēļa mācību"
     ]
    }
   }

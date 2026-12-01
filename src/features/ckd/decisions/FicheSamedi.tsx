@@ -3,6 +3,7 @@ import { Link } from "react-router-dom";
 import { useQuery } from "@tanstack/react-query";
 
 import { Badge } from "@/components/ui/badge";
+import { Chargement, ErreurChargement } from "@/components/ui/etats";
 
 import { IconeCanal } from "./ColonnesContexte";
 import { lireFil } from "./contexte";
@@ -39,8 +40,8 @@ export function FicheSamedi({ posterId, lundi, jour = null }: { posterId: string
   const { t } = useTranslation();
   const lu = useFicheSamedi(posterId, lundi, true);
   const fil = useQuery({ queryKey: ["posteur-fil", posterId], queryFn: () => lireFil(posterId) });
-  if (lu.isPending) return <p className="text-xs text-muted-foreground">{t("common.loading")}</p>;
-  if (lu.error) return <p className="text-xs text-destructive">{(lu.error as Error).message}</p>;
+  if (lu.isPending) return <Chargement className="text-xs" />;
+  if (lu.error) return <ErreurChargement erreur={lu.error} />;
   const f: TFiche = lu.data!;
   const p = "autoOnglets.decisions.liste.samedi.fiche";
   const posts = jour ? f.posts.filter((x) => x.jour === jour) : f.posts;
@@ -121,7 +122,7 @@ export function FicheSamedi({ posterId, lundi, jour = null }: { posterId: string
         </ul>
         {/* Prompt 27 : les 10 derniers messages des deux côtés, Slack et Upwork mélangés, avec leur canal. */}
         <p className="pt-1 font-medium">{t(`${p}.fil`, { n: fil.data?.length ?? 0 })}</p>
-        {fil.error && <p className="text-destructive">{(fil.error as Error).message}</p>}
+        <ErreurChargement erreur={fil.error} />
         <ul className="max-h-60 space-y-1 overflow-y-auto" data-testid="fiche-fil">
           {(fil.data ?? []).map((m, i) => (
             <li key={i} className={m.sens === "recu" ? "" : "text-muted-foreground"}>
@@ -148,9 +149,9 @@ export function FicheSamedi({ posterId, lundi, jour = null }: { posterId: string
         <p>{t(`${p}.killsAnnules`, { n: f.historique.kills_annules })}</p>
         <p className="pt-1 font-medium">{t(`${p}.autres`)}</p>
         <ul className="space-y-0.5" data-testid="fiche-autres">
-          {(f.needs_you ?? []).map((n, i) => <li key={`ny${i}`}>Needs you · {t(`needsYou.types.${n.type}`, { defaultValue: n.type })} : {n.pense}</li>)}
+          {(f.needs_you ?? []).map((n, i) => <li key={`ny${i}`}>{t("auto.pages.needs.titre")} · {t(`needsYou.types.${n.type}`, { defaultValue: n.type })} : {n.pense}</li>)}
           {(f.disputes ?? []).map((d, i) => <li key={`d${i}`}>Disputes · {d.type} : {d.texte}</li>)}
-          {(f.to_read ?? []).map((r, i) => <li key={`r${i}`}>To read · {r.liste} : {r.texte}</li>)}
+          {(f.to_read ?? []).map((r, i) => <li key={`r${i}`}>{t("autoOnglets.decisions.liste.statut.badges.aLire")} · {r.liste} : {r.texte}</li>)}
           {(f.needs_you?.length ?? 0) + (f.disputes?.length ?? 0) + (f.to_read?.length ?? 0) === 0 && (
             <li className="text-muted-foreground">{t(`${p}.rienDautre`)}</li>
           )}

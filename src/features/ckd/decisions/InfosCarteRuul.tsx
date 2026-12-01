@@ -5,6 +5,9 @@
  */
 import { absenceLongue, type CarteRuul, jjmm, texteAway } from "./ruulDecisions";
 
+// 30/11 (nettoyage /admin/auto, étape 3) : tableau dense ; les petites lignes sous un compte
+// restent en text-[11px] (text-xs les ferait passer à la ligne). Ailleurs, text-xs.
+
 export function InfosCarteRuul({ c, lundi }: { c: CarteRuul | undefined; lundi: string }) {
   if (!c) return null;
   const longue = absenceLongue(c, lundi);
@@ -12,7 +15,7 @@ export function InfosCarteRuul({ c, lundi }: { c: CarteRuul | undefined; lundi: 
   return (
     <div className="mt-1 max-w-64 space-y-0.5 text-[11px]" data-testid="infos-carte-ruul">
       {c.absences.map((a) => (
-        <p key={`${a.source}-${a.debut}`} className="font-medium text-sky-700 dark:text-sky-300">{texteAway(a)}</p>
+        <p key={`${a.source}-${a.debut}`} className="font-medium text-info-foreground">{texteAway(a)}</p>
       ))}
       {longue && <p className="font-medium text-warning-foreground">Keep : absent jusqu'au {jjmm(longue.fin)}</p>}
       {c.attend_reponse && <p className="font-medium text-warning-foreground">Attend une réponse de notre part : pas de Kill</p>}

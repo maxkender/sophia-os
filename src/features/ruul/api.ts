@@ -242,21 +242,9 @@ export interface CandidatureRuul {
   reponses: Record<string, string>;
 }
 
-export interface LigneCohorteRuul {
-  site_id: string;
-  nom: string | null;
-  pays: string | null;
-  referral: boolean;
-  cohorte: string | null;
-  poster_id: string | null;
-  stop: boolean;
-  etapes: Record<string, string | null>;
-}
-
 export const lireCandidaturesRuul = () => rpc<CandidatureRuul[]>("ruul_candidatures_liste");
 export const deciderCandidatureRuul = (siteId: string, decision: "acceptee" | "refusee", raison?: string) =>
   rpc<Retour>("ruul_candidature_decider", { p_site_id: siteId, p_decision: decision, p_raison: raison ?? null });
-export const lireCohortesRuul = () => rpc<LigneCohorteRuul[]>("ruul_cohortes");
 
 /** 10/11 : l'email Ruul du posteur connecté (bandeau de l'espace posteur). */
 export interface MonEmailRuul {

@@ -21,7 +21,9 @@ marques effacées. Chaque image **propre** entre dans la banque du label
 `louaannee_calyra` (Calyra seule, 0901) ; le texte de chaque slide est écrit
 en **anglais**, à part ; leur slide d'origine part comme **référence** (le
 modèle du créateur). L'OS traduit le texte pour chaque compte, le créateur le
-pose sur l'image, et l'OS place **Calyra** lui-même. lo-001 et lo-002
+pose sur l'image. La **dernière slide** est la slide Calyra (`slide_app`) :
+son image (un plat et la vraie capture de Calyra) est faite par le podz, et
+l'OS y écrit la pub Calyra dans chaque langue. lo-001 et lo-002
 (`posts/`) sont les anciens remakes en texte gravé ; lo-003 (`originaux/`)
 est le premier original.
 

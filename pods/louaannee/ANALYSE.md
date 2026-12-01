@@ -38,9 +38,11 @@ abonnés. Deux périodes :
 
 ## L'angle de Calyra
 
-Depuis le 01/12 au soir (mode texte, demande d'Adrien), **c'est l'OS qui
-place Calyra** dans chaque langue, comme pour les labels d'import : le podz
-ne fait plus de slide d'appli et son texte ne cite aucune appli. Ses idées de
+Depuis le 01/12 au soir (mode texte, demande d'Adrien), la **dernière slide
+de chaque original est la slide Calyra** (`slide_app`) : le podz en fait
+l'image (un plat de la banque et la vraie capture de Calyra, libellés
+anglais, sans texte), son texte reste une phrase pont sans appli, et **l'OS
+y écrit la pub Calyra** dans chaque langue. Ses idées de
 snacks sains, avec leurs aliments nommés, amènent naturellement « savoir ce
 qu'il y a dans son assiette ». (Avant, lo-001 refaisait sa slide Ora en slide
 Calyra, texte gravé.)
@@ -76,5 +78,7 @@ abonnés, en anglais ; « tips • inspo • lifestyle ».
 
 ### L'angle de Calyra
 
-Ses alternatives saines disent déjà « mange mieux sans te priver ». L'OS y
-place Calyra lui-même (mode texte, 01/12) ; le podz n'ajoute plus de page.
+Ses alternatives saines disent déjà « mange mieux sans te priver » : la
+slide Calyra en dernier (le bol saumon et la capture, comme l'ancienne page de
+lo-002, sans texte) continue la liste, « bonus: track what you eat too », que
+l'OS réécrit avec la pub Calyra.

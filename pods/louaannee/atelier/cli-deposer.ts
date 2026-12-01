@@ -4,8 +4,11 @@
 // la file de validation de l'OS (`type: "original"`). Ses images propres sont
 // déjà dans la banque du label et ses références envoyées (`npm run banque --
 // <id> --envoyer`). L'OS traduit le texte anglais pour chaque compte, le
-// créateur le pose sur l'image comme sur la référence, et l'OS place Calyra
-// lui-même (Adrien, 01/12) : AUCUNE appli dans le texte, aucune slide d'appli.
+// créateur le pose sur l'image comme sur la référence. La DERNIÈRE slide est
+// la slide Calyra (Adrien, 01/12), marquée `slide_app` : son image (un plat et
+// la vraie capture de l'appli) est faite par le podz, son texte reste SANS
+// appli (une phrase pont) et l'OS le réécrit avec la pub Calyra dans chaque
+// langue. AUCUNE appli dans aucun texte.
 // Contrôles locaux : 4 à 10 slides, positions 1, 2, 3…, une image différente
 // de la banque du label par slide, l'accroche en 120 caractères au plus et
 // les autres slides en 320, une référence par slide, aucune appli (ni
@@ -37,16 +40,26 @@ const erreurs: string[] = [];
 const deck = [...o.slides].sort((a, b) => a.position - b.position);
 if (deck.length < 4 || deck.length > 10) erreurs.push(`${deck.length} slides (4 à 10)`);
 if (deck.some((s, i) => s.position !== i + 1)) erreurs.push("positions 1, 2, 3… sans trou ni doublon");
+// La slide Calyra : une seule, la dernière (jamais la couverture), avec la capture de l'appli dans son image.
+const apps = deck.filter((s) => s.slide_app === true);
+if (apps.length !== 1) erreurs.push(`${apps.length} slide(s) Calyra marquée(s) slide_app (une, la dernière)`);
+else if (apps[0].position !== deck.length || deck.length < 2) erreurs.push(`#${apps[0].position} : la slide Calyra (slide_app) doit être la dernière`);
+for (const s of apps) if (!s.zones.some((z) => z.type === "calyra")) erreurs.push(`#${s.position} : la slide Calyra sans la capture de l'appli (zone calyra)`);
 for (const t of [o.titre, ...deck.map((s) => s.texte_overlay)]) {
   if (APPLI.test(t ?? "") || LUI.test(t ?? "") || PUB.test(t ?? "")) erreurs.push(`appli, compte modèle, @ ou pub : « ${(t ?? "").replace(/\n/g, " / ").slice(0, 60)} »`);
 }
 if (!o.titre?.trim() || o.titre.length > 2200) erreurs.push("titre (la légende du post) vide ou trop long");
 // Le compte : avec un jeton, les images de la banque du label ; sans, seulement les contrôles du texte.
+// L'OS cache les images que le pod a utilisées récemment (`exclues_recentes`) : celles d'un original déjà en
+// attente (qu'on redépose) n'y sont plus. Une image absente n'est alors qu'un avertissement : l'OS revérifie.
 let banque: { id: string }[] | null = null;
+let exclues = 0;
+const avertissements: string[] = [];
 if (process.env.POD_JETON) {
-  const r = await appelPod<{ images: { id: string }[] }>({ action: "images" });
+  const r = await appelPod<{ images: { id: string }[]; exclues_recentes?: number }>({ action: "images" });
   if (!r.ok) throw new Error(`images : ${r.error}`);
   banque = r.images;
+  exclues = r.exclues_recentes ?? 0;
 } else console.log("(sans POD_JETON : la banque du label n'est pas vérifiée)");
 const slides = deck.map((s) => {
   const t = (s.texte_overlay ?? "").trim();
@@ -55,18 +68,22 @@ const slides = deck.map((s) => {
   else if (t.length > max) erreurs.push(`#${s.position} : ${t.length} caractères (${max} au plus)`);
   if (MEDICAL.test(t)) erreurs.push(`#${s.position} : médicament : jamais de conseil médical`);
   if (!s.media_id) erreurs.push(`#${s.position} : image propre pas encore dans la banque (npm run banque -- ${id} --envoyer)`);
-  else if (banque && !banque.some((i) => i.id === s.media_id)) erreurs.push(`#${s.position} : image ${s.media_id.slice(0, 8)} hors banque du label`);
+  else if (banque && !banque.some((i) => i.id === s.media_id)) {
+    if (exclues) avertissements.push(`#${s.position} : image ${s.media_id.slice(0, 8)} pas dans la liste (sans doute utilisée récemment ; l'OS revérifie)`);
+    else erreurs.push(`#${s.position} : image ${s.media_id.slice(0, 8)} hors banque du label`);
+  }
   if (!REFERENCE.test(s.reference_url ?? "")) erreurs.push(`#${s.position} : référence manquante (npm run banque -- ${id} --envoyer)`);
-  return { position: s.position, media_id: s.media_id ?? "", texte_overlay: t, reference_url: s.reference_url ?? "" };
+  return { position: s.position, media_id: s.media_id ?? "", texte_overlay: t, reference_url: s.reference_url ?? "", ...(s.slide_app ? { slide_app: true } : {}) };
 });
 if (new Set(slides.map((s) => s.media_id)).size !== slides.length) erreurs.push("même image deux fois");
+for (const a of avertissements) console.log(`  (avertissement) ${a}`);
 if (erreurs.length) {
   console.log(`${id} : REFUSÉ ${erreurs.join(" · ")}`);
   process.exit(1);
 }
 if (essai) {
   console.log(`${id} : ${slides.length} slides, ${bleo.resume}, prêt`);
-  for (const s of slides) console.log(`  #${s.position} ${s.media_id.slice(0, 8)} « ${s.texte_overlay.replace(/\n/g, " / ")} »`);
+  for (const s of slides) console.log(`  #${s.position} ${s.media_id.slice(0, 8)}${"slide_app" in s ? " [Calyra]" : ""} « ${s.texte_overlay.replace(/\n/g, " / ")} »`);
   process.exit(0);
 }
 const d = await appelPod<{ id: string }>({

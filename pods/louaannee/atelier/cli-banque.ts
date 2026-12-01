@@ -7,7 +7,9 @@
 //     métadonnées. C'est elle qui part dans la banque du label ;
 //   - sa slide d'ORIGINE, son texte dessus (seules ses marques et ses photos
 //     remplacées traitées) : sortie/<id>/reference/<n>.jpg. C'est le modèle
-//     montré au créateur pour poser le texte ;
+//     montré au créateur pour poser le texte. La slide Calyra (`slide_app`, la
+//     dernière : une photo de plat et la vraie capture de l'appli, sans
+//     texte) n'a pas de slide d'origine : sa référence est sa propre image ;
 //   - la planche de contrôle sortie/apercus/<id>.texte.jpg : chaque image
 //     propre, le texte anglais de la slide dessous, puis sa référence. À
 //     REGARDER (et chaque image propre en taille réelle) avant d'envoyer.
@@ -44,7 +46,8 @@ for (const [i, s] of post.slides.entries()) {
   const jp = await rendreSlide(post, s, "en", "propre");
   if (jp.length > 4_000_000) throw new Error(`${id} #${n} : image propre de ${(jp.length / 1e6).toFixed(1)} Mo (4 Mo au plus dans la banque)`);
   writeFileSync(p, jp);
-  writeFileSync(r, await rendreSlide(post, s, "en", "reference"));
+  // La slide Calyra n'a pas de slide d'origine : sa référence est sa propre image.
+  writeFileSync(r, o.slides[i].slide_app ? jp : await rendreSlide(post, s, "en", "reference"));
   propres.push(p);
   references.push(r);
 }

@@ -5,6 +5,7 @@ import { Check, ChevronDown, ChevronUp, Copy, Download, ExternalLink, Film, Load
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { recupererFichier, telechargerChacun } from "@/features/moteur/telechargement";
+import { LOOM_EMBED } from "@/features/onboarding/contenu";
 import { cn } from "@/lib/utils";
 
 import { lireMediasGuide, lireTextesGuide, noterGuide, validerLienServeur, type VerdictLien } from "./api";
@@ -119,7 +120,15 @@ export function GuidePremierPost({
             {video.sous_titres_url ? <track kind="subtitles" src={video.sous_titres_url} srcLang={langue} default /> : null}
           </video>
         ) : (
-          <EmplacementVideo libelle={T.video_complete} grand />
+          // Tant qu'aucune vidéo n'est envoyée : le Loom « How to Post TikTok Slide Shows » de l'accueil des posteurs.
+          <iframe
+            src={LOOM_EMBED}
+            title={T.video_complete}
+            className="aspect-video w-full border-0"
+            allow="fullscreen; picture-in-picture"
+            allowFullScreen
+            data-testid="guide-pp-loom"
+          />
         )}
         <figcaption className="px-3 py-2 text-xs font-medium">{T.video_complete}</figcaption>
       </figure>

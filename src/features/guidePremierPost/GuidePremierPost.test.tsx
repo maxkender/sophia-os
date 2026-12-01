@@ -31,6 +31,7 @@ function monter(mode: "complet" | "compact" = "complet") {
 describe("1/12 : le guide premier post (test)", () => {
   it("montre les 7 étapes, note l'ouverture puis les cases cochées", async () => {
     monter();
+    expect(screen.getByTestId("guide-pp-loom")).toBeTruthy();
     for (let e = 1; e <= 7; e++) expect(screen.getByTestId(`guide-pp-etape-${e}`)).toBeTruthy();
     await waitFor(() => expect(rpc).toHaveBeenCalledWith("guide_pp_noter", { p_test: true, p_etapes: null }));
     fireEvent.click(screen.getAllByRole("checkbox")[1]);

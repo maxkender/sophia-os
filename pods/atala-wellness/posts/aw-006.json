@@ -29,16 +29,16 @@
   "titre": "save a prayer",
   "url": "https://www.tiktok.com/music/save-a-prayer-7676605388539693838"
  },
- "notes": "Full test (boîte vide). Famille « ces secrets des parisiennes toujours parfaites » de @healthy_with_emma6 (49,3 k, et 6,5 k, 5,1 k, 3 k pour ses reprises), transposée en « french girls ». 7 slides, Atala en 5e, texte selon placement_atala (un seul argument : un plan à son niveau, même de zéro ; « a running coach app like Atala » ; sans « AI »). Fait vérifié : des fleurs offertes et une humeur plus positive, des « vrais » sourires (Haviland-Jones et al., Evolutionary Psychology 2005). Les autres slides n'avancent aucun chiffre. Photos : banque de l'OS ; Atala : 3d423f1c (front de mer au coucher du soleil, de dos).",
+ "notes": "Full test (boîte vide). Famille « ces secrets des parisiennes toujours parfaites » de @healthy_with_emma6 (49,3 k, et 6,5 k, 5,1 k, 3 k pour ses reprises), transposée en « french girls ». 7 slides, Atala en 5e, texte selon placement_atala (un seul argument : un plan à son niveau, même de zéro ; « a running coach app like Atala » ; sans « AI »). Fait vérifié : des fleurs offertes et une humeur plus positive, des « vrais » sourires (Haviland-Jones et al., Evolutionary Psychology 2005). Les autres slides n'avancent aucun chiffre. Photos : banque de l'OS ; Atala : 3d423f1c (front de mer au coucher du soleil, de dos). 01/12 : Atala en pause (29/11), le podz sert Calyra (ordre d'Adrien, pods/CALYRA.md) : la slide d'appli devient la slide Calyra (variante V6, photo de repas repas-06.jpg, la vraie carte calories et macros de l'appli posée dessus).",
  "banque": {
   "images/banque/fr-couv-a.jpg": "838c1f6b-0a9e-442e-a2e3-a9bb567bf1b0",
   "images/banque/fr-couv-b.jpg": "fcb92183-ea0d-4c3b-a6c2-9321bd1662fc",
   "images/banque/fr-marche.jpg": "1ff6149a-e8c9-48d4-a9f8-e6a19482f9c9",
   "images/banque/fr-fleurs.jpg": "038e8184-c824-49a5-8ca7-fe116478f61b",
   "images/banque/fr-cheveux.jpg": "22012ea9-2307-4f09-88dd-5be36673415a",
-  "images/banque/fr-course.jpg": "3d423f1c-dbd3-4fb7-a58f-e31876e442a2",
   "images/banque/fr-dejeuner.jpg": "0c4d8fcc-c19a-41fe-83de-d32b596ce631",
-  "images/banque/fr-livre.jpg": "088ad524-dad1-402b-98e6-ddea75a4f37d"
+  "images/banque/fr-livre.jpg": "088ad524-dad1-402b-98e6-ddea75a4f37d",
+  "images/banque/repas-06.jpg": "118fd63a-ebed-4575-9bd2-ab8285fbd8f6"
  },
  "slides": [
   {
@@ -278,84 +278,24 @@
    }
   },
   {
-   "type": "atala",
-   "photo": "images/banque/fr-course.jpg",
+   "type": "calyra",
+   "photo": "images/banque/repas-06.jpg",
    "en": {
-    "titre": "_a little run_ before the day",
-    "intro": "not for a time, just to _feel good_",
+    "titre": "a _balanced plate_, every meal",
+    "intro": "protein, veggies, _good carbs_",
     "paragraphes": [
-     "i thought running was only for _sporty girls_, so i never even tried",
-     "my tip: a running coach app like Atala starts you _at your level_, even if you've never run"
+     "a balanced plate keeps your energy _steady all afternoon_",
+     "my tip: the Calyra app shows me _the macros_ of my plate from a photo, so i see what's missing"
     ],
-    "appli": "Atala : AI Running Coach",
-    "sous": "Reach your running goals",
-    "legende": "the app:"
-   },
-   "fr": {
-    "titre": "_un petit footing_ avant tout",
-    "intro": "pas de chrono, juste _se sentir bien_",
-    "paragraphes": [
-     "je pensais que courir, c'était pour _les sportives_, alors j'ai jamais essayé",
-     "mon tip : une appli de coaching running comme Atala part _de ton niveau_, même si t'as jamais couru"
-    ],
-    "appli": "Atala : AI Running Coach",
-    "sous": "Reach your running goals",
-    "legende": "l'appli :"
-   },
-   "de": {
-    "titre": "_ein kleiner lauf_ vor dem tag",
-    "intro": "nicht für die uhr, nur _zum wohlfühlen_",
-    "paragraphes": [
-     "ich dachte, laufen sei nur für _sportliche mädels_, also nie versucht",
-     "mein tipp: eine lauf-coach-app wie Atala holt dich _bei deinem level_ ab, auch wenn du nie gelaufen bist"
-    ],
-    "appli": "Atala : AI Running Coach",
-    "sous": "Reach your running goals",
-    "legende": "die app:"
-   },
-   "it": {
-    "titre": "_una corsetta_ al mattino",
-    "intro": "non per il tempo, solo per _stare bene_",
-    "paragraphes": [
-     "credevo che correre fosse per _le sportive_, e non ci ho mai provato",
-     "il mio consiglio: un'app coach per la corsa come Atala parte _dal tuo livello_, pure se non hai mai corso"
-    ],
-    "appli": "Atala : AI Running Coach",
-    "sous": "Reach your running goals",
-    "legende": "l'app:"
-   },
-   "hu": {
-    "titre": "_egy kis futás_ a nap előtt",
-    "intro": "nem időre, csak _a jó érzésért_",
-    "paragraphes": [
-     "azt hittem, a futás csak _sportos lányoknak_ való, így meg sem próbáltam",
-     "a tippem: egy futóedző app, mint az Atala, _a szintedről_ indít, akkor is, ha sosem futottál"
-    ],
-    "appli": "Atala : AI Running Coach",
-    "sous": "Reach your running goals",
-    "legende": "az app:"
-   },
-   "ro": {
-    "titre": "_o alergare scurtă_ dimineața",
-    "intro": "nu pentru timp, ci _ca să-mi fie bine_",
-    "paragraphes": [
-     "credeam că alergatul e doar pentru _sportive_, deci nici n-am încercat",
-     "sfatul meu: o aplicație de running coach ca Atala pornește _de la nivelul tău_, chiar de la zero"
-    ],
-    "appli": "Atala : AI Running Coach",
-    "sous": "Reach your running goals",
-    "legende": "aplicația:"
-   },
-   "el": {
-    "titre": "_λίγο τρέξιμο_ πριν τη μέρα",
-    "intro": "όχι για χρόνο, μόνο για _να νιώσω ωραία_",
-    "paragraphes": [
-     "νόμιζα ότι το τρέξιμο είναι μόνο για _αθλητικά κορίτσια_, οπότε ούτε δοκίμασα",
-     "το tip μου: μια εφαρμογή προπονητή όπως η Atala ξεκινά _από το επίπεδό σου_, κι αν δεν έχεις τρέξει ποτέ"
-    ],
-    "appli": "Atala : AI Running Coach",
-    "sous": "Reach your running goals",
-    "legende": "η εφαρμογή:"
+    "appli": "Calyra",
+    "sous": "Calorie tracker by photo",
+    "legende": "the app:",
+    "carte": {
+     "calories": "Calories",
+     "proteines": "Protein",
+     "lipides": "Fat",
+     "glucides": "Carbs"
+    }
    }
   },
   {
@@ -492,5 +432,6 @@
     "chute": "αυτή είναι _όλη η αισθητική_"
    }
   }
- ]
+ ],
+ "calyra": "V6"
 }

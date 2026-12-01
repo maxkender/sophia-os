@@ -28,16 +28,16 @@
   "titre": "save a prayer",
   "url": "https://www.tiktok.com/music/save-a-prayer-7676605388539693838"
  },
- "notes": "Full test (boîte vide). Famille « mes petites habitudes bizarres que je fais en cachette (et qui marchent vraiment) » de @healthy_with_emma6 (5,1 k), sujet : le soir et le sommeil (aw-004 a fait la famille sans sujet). 7 slides, Atala en 5e, texte selon placement_atala (un seul argument : la semaine complète ; « a running coach app like Atala » ; sans « AI »). Faits vérifiés : pieds chauds et endormissement plus rapide (Kräuchi et al., Nature 1999) ; écrire sur ses émotions et mieux-être (Pennebaker, Psychological Science 1997). Les autres slides n'avancent aucun chiffre. Photos : banque de l'OS ; Atala : 30c0c456 (allée de parc, de dos).",
+ "notes": "Full test (boîte vide). Famille « mes petites habitudes bizarres que je fais en cachette (et qui marchent vraiment) » de @healthy_with_emma6 (5,1 k), sujet : le soir et le sommeil (aw-004 a fait la famille sans sujet). 7 slides, Atala en 5e, texte selon placement_atala (un seul argument : la semaine complète ; « a running coach app like Atala » ; sans « AI »). Faits vérifiés : pieds chauds et endormissement plus rapide (Kräuchi et al., Nature 1999) ; écrire sur ses émotions et mieux-être (Pennebaker, Psychological Science 1997). Les autres slides n'avancent aucun chiffre. Photos : banque de l'OS ; Atala : 30c0c456 (allée de parc, de dos). 01/12 : Atala en pause (29/11), le podz sert Calyra (ordre d'Adrien, pods/CALYRA.md) : la slide d'appli devient la slide Calyra (variante V3, photo de repas repas-10.jpg, la vraie carte calories et macros de l'appli posée dessus).",
  "banque": {
   "images/banque/wd-couv-a.jpg": "12c5d705-6d55-4f18-8c7a-0a3f1c7b3aa4",
   "images/banque/wd-couv-b.jpg": "349b9b00-6eb7-490b-af2b-51008e41babb",
   "images/banque/wd-chaussettes.jpg": "85751175-5a44-4c51-8201-0e6774b0d319",
   "images/banque/wd-journal.jpg": "97c7ca54-7284-47c0-b32f-dd9feddfe9d6",
   "images/banque/wd-the.jpg": "5162c159-4516-442e-bda4-8fc6932b584c",
-  "images/banque/wd-course.jpg": "30c0c456-2915-4b95-bcc2-e64b1195d540",
   "images/banque/wd-lit.jpg": "8fc457c2-26d1-4542-ab67-8e760082fdaf",
-  "images/banque/wd-bougie.jpg": "23b38f8b-a995-4787-8ea1-2a5c46e8e07f"
+  "images/banque/wd-bougie.jpg": "23b38f8b-a995-4787-8ea1-2a5c46e8e07f",
+  "images/banque/repas-10.jpg": "55e23e16-2aa4-45cb-92ef-92595c277de9"
  },
  "slides": [
   {
@@ -277,84 +277,24 @@
    }
   },
   {
-   "type": "atala",
-   "photo": "images/banque/wd-course.jpg",
+   "type": "calyra",
+   "photo": "images/banque/repas-10.jpg",
    "en": {
-    "titre": "i run _even when i'm tired_",
-    "intro": "weirdly, it's what makes me _sleep the best_",
+    "titre": "eat out _without guessing_",
+    "intro": "a dinner out doesn't have to _ruin your week_",
     "paragraphes": [
-     "i never knew how far or how often to go, so i'd skip _for weeks_",
-     "my tip: a running coach app like Atala sets up _my whole week_, so i just follow it"
+     "i used to guess, then _feel lost_ about what i'd actually eaten",
+     "my tip: i take a photo of my plate with the Calyra app and _see the macros_, no scale needed"
     ],
-    "appli": "Atala : AI Running Coach",
-    "sous": "Reach your running goals",
-    "legende": "the app:"
-   },
-   "fr": {
-    "titre": "je cours _même fatiguée_",
-    "intro": "bizarrement, c'est là que _je dors le mieux_",
-    "paragraphes": [
-     "jamais su combien ni à quel rythme, alors je lâchais _des semaines_",
-     "mon tip : une appli de coaching running comme Atala prépare _toute ma semaine_, et je suis"
-    ],
-    "appli": "Atala : AI Running Coach",
-    "sous": "Reach your running goals",
-    "legende": "l'appli :"
-   },
-   "de": {
-    "titre": "ich laufe _auch müde_",
-    "intro": "komischerweise _schlafe ich dann am besten_",
-    "paragraphes": [
-     "ich wusste nie, wie weit oder wie oft, also ließ ich's _wochenlang_ sein",
-     "mein tipp: eine lauf-coach-app wie Atala plant _meine ganze woche_, ich folge nur"
-    ],
-    "appli": "Atala : AI Running Coach",
-    "sous": "Reach your running goals",
-    "legende": "die app:"
-   },
-   "it": {
-    "titre": "corro _anche stanca_",
-    "intro": "stranamente, è quello che mi fa _dormire meglio_",
-    "paragraphes": [
-     "non sapevo mai quanto né quanto spesso, così saltavo _per settimane_",
-     "il mio consiglio: un'app coach per la corsa come Atala prepara _tutta la settimana_, io seguo"
-    ],
-    "appli": "Atala : AI Running Coach",
-    "sous": "Reach your running goals",
-    "legende": "l'app:"
-   },
-   "hu": {
-    "titre": "futok, _fáradtan is_",
-    "intro": "furcsa módon _ettől alszom a legjobban_",
-    "paragraphes": [
-     "sosem tudtam, mennyit és milyen gyakran, így _hetekig_ kihagytam",
-     "a tippem: egy futóedző app, mint az Atala, összerakja _az egész hetem_, én csak követem"
-    ],
-    "appli": "Atala : AI Running Coach",
-    "sous": "Reach your running goals",
-    "legende": "az app:"
-   },
-   "ro": {
-    "titre": "alerg _chiar și obosită_",
-    "intro": "ciudat, e ce mă face _să dorm cel mai bine_",
-    "paragraphes": [
-     "nu știam cât sau cât de des, așa că săream _săptămâni la rând_",
-     "sfatul meu: o aplicație de running coach ca Atala îmi face _toată săptămâna_, eu doar o urmez"
-    ],
-    "appli": "Atala : AI Running Coach",
-    "sous": "Reach your running goals",
-    "legende": "aplicația:"
-   },
-   "el": {
-    "titre": "τρέχω _και κουρασμένη_",
-    "intro": "παραδόξως, αυτό με κάνει _να κοιμάμαι καλύτερα_",
-    "paragraphes": [
-     "δεν ήξερα ποτέ πόσο μακριά ή πόσο συχνά, οπότε το άφηνα _για εβδομάδες_",
-     "το tip μου: μια εφαρμογή προπονητή όπως η Atala στήνει _όλη μου τη βδομάδα_, εγώ απλώς ακολουθώ"
-    ],
-    "appli": "Atala : AI Running Coach",
-    "sous": "Reach your running goals",
-    "legende": "η εφαρμογή:"
+    "appli": "Calyra",
+    "sous": "Calorie tracker by photo",
+    "legende": "the app:",
+    "carte": {
+     "calories": "Calories",
+     "proteines": "Protein",
+     "lipides": "Fat",
+     "glucides": "Carbs"
+    }
    }
   },
   {
@@ -491,5 +431,6 @@
     "chute": "απαλό φως, _απαλός ύπνος_"
    }
   }
- ]
+ ],
+ "calyra": "V3"
 }

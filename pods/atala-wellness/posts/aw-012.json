@@ -28,16 +28,16 @@
   "titre": "save a prayer",
   "url": "https://www.tiktok.com/music/save-a-prayer-7676605388539693838"
  },
- "notes": "Full test (boîte vide). Famille « ces habitudes wellness niches qui te rendent 10x plus confiante » de @healthy_with_emma6 (4,1 k) et « ces habitudes niches qui te rendent 10x plus attirante » (4,2 k). 7 slides, Atala en 5e, texte selon placement_atala (un seul argument : la semaine complète ; « a running coach app like Atala » ; sans « AI »). Aucun chiffre ni étude citée : des habitudes, sans promesse. Photos : banque de l'OS ; Atala : 783d0288 (bord de lac au coucher du soleil, de dos).",
+ "notes": "Full test (boîte vide). Famille « ces habitudes wellness niches qui te rendent 10x plus confiante » de @healthy_with_emma6 (4,1 k) et « ces habitudes niches qui te rendent 10x plus attirante » (4,2 k). 7 slides, Atala en 5e, texte selon placement_atala (un seul argument : la semaine complète ; « a running coach app like Atala » ; sans « AI »). Aucun chiffre ni étude citée : des habitudes, sans promesse. Photos : banque de l'OS ; Atala : 783d0288 (bord de lac au coucher du soleil, de dos). 01/12 : Atala en pause (29/11), le podz sert Calyra (ordre d'Adrien, pods/CALYRA.md) : la slide d'appli devient la slide Calyra (variante V5, photo de repas repas-12.jpg, la vraie carte calories et macros de l'appli posée dessus).",
  "banque": {
   "images/banque/cf-couv-a.jpg": "5644cb3c-c4bc-48b0-9037-51e723e004e5",
   "images/banque/cf-couv-b.jpg": "7509711e-ae48-4462-af71-e71ae1645c20",
   "images/banque/cf-tenue.jpg": "9cd9ff73-a05d-48ea-8cff-ed2ff91db0a4",
   "images/banque/cf-jardin.jpg": "59cd67d9-15f9-4601-b8d5-cda68a6bb93c",
   "images/banque/cf-soin.jpg": "15c92420-390d-4996-9c5c-83c5e02b7313",
-  "images/banque/cf-course.jpg": "783d0288-5821-46f5-ba6f-11867b98bfd2",
   "images/banque/cf-fenetre.jpg": "2848454e-29fc-4c71-81e8-45014983b784",
-  "images/banque/cf-musique.jpg": "7f584099-34a2-45bc-af19-61c14bfe5940"
+  "images/banque/cf-musique.jpg": "7f584099-34a2-45bc-af19-61c14bfe5940",
+  "images/banque/repas-12.jpg": "4cfa99bd-0ea9-4557-9cf4-c12022f1de16"
  },
  "slides": [
   {
@@ -277,84 +277,24 @@
    }
   },
   {
-   "type": "atala",
-   "photo": "images/banque/cf-course.jpg",
+   "type": "calyra",
+   "photo": "images/banque/repas-12.jpg",
    "en": {
-    "titre": "_run_ for yourself",
-    "intro": "finishing a run i planned makes me feel _unstoppable_",
+    "titre": "meal prep _on sunday_",
+    "intro": "a ready lunch is _the best gift_ for a busy week",
     "paragraphes": [
-     "i'd plan to run, then not know what to do, and _skip it_ every time",
-     "my tip: a running coach app like Atala lays out _your whole week_, so you just show up"
+     "a few boxes in the fridge and you never end up _ordering junk_",
+     "my tip: i snap one box with the Calyra app, so i know _the macros_ of my whole week"
     ],
-    "appli": "Atala : AI Running Coach",
-    "sous": "Reach your running goals",
-    "legende": "the app:"
-   },
-   "fr": {
-    "titre": "_cours_ pour toi",
-    "intro": "finir un run que j'ai prévu me rend _inarrêtable_",
-    "paragraphes": [
-     "je prévoyais un run, sans savoir quoi faire, donc _je zappais_ toujours",
-     "mon tip : une appli de coaching running comme Atala organise _toute ta semaine_, t'as qu'à y aller"
-    ],
-    "appli": "Atala : AI Running Coach",
-    "sous": "Reach your running goals",
-    "legende": "l'appli :"
-   },
-   "de": {
-    "titre": "_lauf_ für dich",
-    "intro": "einen geplanten lauf zu schaffen macht mich _unaufhaltsam_",
-    "paragraphes": [
-     "ich plante zu laufen, wusste dann nicht, was tun, und _ließ es_ jedes mal",
-     "mein tipp: eine lauf-coach-app wie Atala plant _deine ganze woche_, du schnürst nur die schuhe"
-    ],
-    "appli": "Atala : AI Running Coach",
-    "sous": "Reach your running goals",
-    "legende": "die app:"
-   },
-   "it": {
-    "titre": "_corri_ per te",
-    "intro": "finire una corsa programmata mi fa sentire _inarrestabile_",
-    "paragraphes": [
-     "pianificavo di correre, poi non sapevo cosa fare, e _saltavo_ ogni volta",
-     "il mio consiglio: un'app coach per la corsa come Atala organizza _l'intera settimana_, allacci e via"
-    ],
-    "appli": "Atala : AI Running Coach",
-    "sous": "Reach your running goals",
-    "legende": "l'app:"
-   },
-   "hu": {
-    "titre": "_fuss_ magadért",
-    "intro": "ha lefutom, amit terveztem, _megállíthatatlan_ vagyok",
-    "paragraphes": [
-     "terveztem futni, aztán nem tudtam, mit csináljak, és _kihagytam_ mindig",
-     "a tippem: egy futóedző app, mint az Atala, kirakja _az egész heted_, te csak befűzöd a cipőd"
-    ],
-    "appli": "Atala : AI Running Coach",
-    "sous": "Reach your running goals",
-    "legende": "az app:"
-   },
-   "ro": {
-    "titre": "_aleargă_ pentru tine",
-    "intro": "să termin o alergare plănuită mă face să mă simt _de neoprit_",
-    "paragraphes": [
-     "plănuiam să alerg, apoi nu știam ce să fac și _săream peste_ de fiecare dată",
-     "sfatul meu: o aplicație de running coach ca Atala îți face _toată săptămâna_, tu doar te încalți"
-    ],
-    "appli": "Atala : AI Running Coach",
-    "sous": "Reach your running goals",
-    "legende": "aplicația:"
-   },
-   "el": {
-    "titre": "_τρέξε_ για σένα",
-    "intro": "όταν τελειώνω ένα τρέξιμο που σχεδίασα, νιώθω _ασταμάτητη_",
-    "paragraphes": [
-     "σχεδίαζα να τρέξω, μετά δεν ήξερα τι να κάνω, και _το παρατούσα_ κάθε φορά",
-     "το tip μου: μια εφαρμογή προπονητή όπως η Atala στήνει _όλη σου τη βδομάδα_, εσύ δένεις κορδόνια"
-    ],
-    "appli": "Atala : AI Running Coach",
-    "sous": "Reach your running goals",
-    "legende": "η εφαρμογή:"
+    "appli": "Calyra",
+    "sous": "Calorie tracker by photo",
+    "legende": "the app:",
+    "carte": {
+     "calories": "Calories",
+     "proteines": "Protein",
+     "lipides": "Fat",
+     "glucides": "Carbs"
+    }
    }
   },
   {
@@ -491,5 +431,6 @@
     "chute": "είσαι η main character, _φέρσου ανάλογα_"
    }
   }
- ]
+ ],
+ "calyra": "V5"
 }

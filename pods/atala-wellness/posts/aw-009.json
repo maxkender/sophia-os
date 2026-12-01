@@ -29,16 +29,16 @@
   "titre": "save a prayer",
   "url": "https://www.tiktok.com/music/save-a-prayer-7676605388539693838"
  },
- "notes": "Full test (boîte vide). Famille « les habitudes que j'ai volées aux filles toujours parfaites » de @healthy_with_emma6 (155,5 k à la veille du 23/11, 5,7 k et 4,6 k pour ses reprises), sujet : l'hiver (aw-003 a déjà fait la famille, sur le quotidien). 7 slides, Atala en 5e, texte selon placement_atala (un seul argument : quand ralentir ; « a running coach app like Atala » ; sans « AI »). Faits vérifiés : lumière du jour et horloge interne (fait établi, sans chiffre). Les autres slides n'avancent aucun chiffre ni promesse. Photos : banque de l'OS ; Atala : 45449141 (forêt enneigée, de dos).",
+ "notes": "Full test (boîte vide). Famille « les habitudes que j'ai volées aux filles toujours parfaites » de @healthy_with_emma6 (155,5 k à la veille du 23/11, 5,7 k et 4,6 k pour ses reprises), sujet : l'hiver (aw-003 a déjà fait la famille, sur le quotidien). 7 slides, Atala en 5e, texte selon placement_atala (un seul argument : quand ralentir ; « a running coach app like Atala » ; sans « AI »). Faits vérifiés : lumière du jour et horloge interne (fait établi, sans chiffre). Les autres slides n'avancent aucun chiffre ni promesse. Photos : banque de l'OS ; Atala : 45449141 (forêt enneigée, de dos). 01/12 : Atala en pause (29/11), le podz sert Calyra (ordre d'Adrien, pods/CALYRA.md) : la slide d'appli devient la slide Calyra (variante V2, photo de repas repas-09.jpg, la vraie carte calories et macros de l'appli posée dessus).",
  "banque": {
   "images/banque/hv-couv-a.jpg": "0d4b5e0e-cd59-4931-8c1b-95a93fd0bad3",
   "images/banque/hv-couv-b.jpg": "40ac5f68-eeb9-41d6-a1ec-c0eba9f39698",
   "images/banque/hv-the.jpg": "26d975bf-b74e-4dbc-89b5-65bbac420dfd",
   "images/banque/hv-neige.jpg": "15482c30-2177-46dd-9f14-50fb972119d5",
   "images/banque/hv-plaid.jpg": "1d887420-4b95-42a8-ae97-d6c6ff02f743",
-  "images/banque/hv-course.jpg": "45449141-d6ce-4dea-b27e-3a37812434f3",
   "images/banque/hv-fruits.jpg": "23298434-99aa-461a-bdf7-be5742597790",
-  "images/banque/hv-dimanche.jpg": "06926941-68e5-4cc0-beef-f3b5248cfa5f"
+  "images/banque/hv-dimanche.jpg": "06926941-68e5-4cc0-beef-f3b5248cfa5f",
+  "images/banque/repas-09.jpg": "9a40336e-28aa-4a20-93ab-89e0722831e6"
  },
  "slides": [
   {
@@ -278,84 +278,24 @@
    }
   },
   {
-   "type": "atala",
-   "photo": "images/banque/hv-course.jpg",
+   "type": "calyra",
+   "photo": "images/banque/repas-09.jpg",
    "en": {
-    "titre": "keep running _in winter_",
-    "intro": "the snowy runs are _my favourite_ ones",
+    "titre": "_protein_ at breakfast",
+    "intro": "a sweet breakfast leaves you _hungry by 10am_",
     "paragraphes": [
-     "in the cold i always went too fast, and i'd come back _completely drained_",
-     "my tip: a running coach app like Atala tells you _when to slow down_, so winter runs feel good"
+     "protein keeps you full for longer, so you _snack less_ all morning",
+     "my tip: i snap my bowl with the Calyra app and see _my protein_ in seconds"
     ],
-    "appli": "Atala : AI Running Coach",
-    "sous": "Reach your running goals",
-    "legende": "the app:"
-   },
-   "fr": {
-    "titre": "cours _même en hiver_",
-    "intro": "les runs sous la neige sont _mes préférés_",
-    "paragraphes": [
-     "dans le froid je partais toujours trop vite, et je rentrais _complètement vidée_",
-     "mon tip : une appli de coaching running comme Atala te dit _quand ralentir_, et courir en hiver fait du bien"
-    ],
-    "appli": "Atala : AI Running Coach",
-    "sous": "Reach your running goals",
-    "legende": "l'appli :"
-   },
-   "de": {
-    "titre": "_im winter_ weiterlaufen",
-    "intro": "die läufe im schnee sind _meine liebsten_",
-    "paragraphes": [
-     "in der kälte bin ich immer zu schnell gelaufen und kam _völlig platt_ zurück",
-     "mein tipp: eine lauf-coach-app wie Atala sagt dir, _wann du bremsen sollst_, so tun winterläufe gut"
-    ],
-    "appli": "Atala : AI Running Coach",
-    "sous": "Reach your running goals",
-    "legende": "die app:"
-   },
-   "it": {
-    "titre": "corri _anche d'inverno_",
-    "intro": "le corse sulla neve sono _le mie preferite_",
-    "paragraphes": [
-     "al freddo partivo sempre troppo veloce e tornavo _distrutta_",
-     "il mio consiglio: un'app coach per la corsa come Atala ti dice _quando frenare_, così d'inverno corri bene"
-    ],
-    "appli": "Atala : AI Running Coach",
-    "sous": "Reach your running goals",
-    "legende": "l'app:"
-   },
-   "hu": {
-    "titre": "fuss _télen is_",
-    "intro": "a havas futások _a kedvenceim_",
-    "paragraphes": [
-     "hidegben mindig túl gyorsan mentem, és _teljesen kimerülve_ jöttem haza",
-     "a tippem: egy futóedző app, mint az Atala, megmondja, _mikor lassíts_, így a téli futás is jólesik"
-    ],
-    "appli": "Atala : AI Running Coach",
-    "sous": "Reach your running goals",
-    "legende": "az app:"
-   },
-   "ro": {
-    "titre": "aleargă _și iarna_",
-    "intro": "alergările prin zăpadă, _preferatele mele_",
-    "paragraphes": [
-     "pe frig plecam mereu prea repede și mă întorceam _complet stoarsă_",
-     "sfatul meu: o aplicație de running coach ca Atala îți spune _când să încetinești_, iar iarna e plăcută"
-    ],
-    "appli": "Atala : AI Running Coach",
-    "sous": "Reach your running goals",
-    "legende": "aplicația:"
-   },
-   "el": {
-    "titre": "τρέξε _και τον χειμώνα_",
-    "intro": "τα χιονισμένα τρεξίματα: _τα αγαπημένα μου_",
-    "paragraphes": [
-     "στο κρύο έτρεχα πάντα πολύ γρήγορα και γύριζα _εντελώς εξαντλημένη_",
-     "το tip μου: μια εφαρμογή προπονητή όπως η Atala σου λέει _πότε να επιβραδύνεις_, για ωραίο τρέξιμο τον χειμώνα"
-    ],
-    "appli": "Atala : AI Running Coach",
-    "sous": "Reach your running goals",
-    "legende": "η εφαρμογή:"
+    "appli": "Calyra",
+    "sous": "Calorie tracker by photo",
+    "legende": "the app:",
+    "carte": {
+     "calories": "Calories",
+     "proteines": "Protein",
+     "lipides": "Fat",
+     "glucides": "Carbs"
+    }
    }
   },
   {
@@ -492,5 +432,6 @@
     "chute": "κυριακή = _για σένα_"
    }
   }
- ]
+ ],
+ "calyra": "V2"
 }

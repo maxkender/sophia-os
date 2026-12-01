@@ -6,10 +6,11 @@
 // - une slide par habitude, sur son blanc cassé : le titre avec ses mots
 //   soulignés, une phrase d'intro, une colonne de texte à gauche et une photo
 //   à droite, puis la phrase de chute ;
-// - la slide Atala, à la place de sa slide pub (« mange healthy même au
-//   resto » et sa carte CleanMenu) : même mise en page, une photo de fille qui
-//   court tirée de la banque de l'OS, la carte d'Atala (icône, nom, sous-titre)
-//   sous la photo et « the app: ».
+// - la slide Calyra (depuis le 01/12 ; Atala avant, en pause), à la place de
+//   sa slide pub (« mange healthy même au resto » et sa carte CleanMenu) : même
+//   mise en page, une photo de repas sain tirée de la banque de l'OS avec la
+//   vraie carte « calories et macros » de Calyra posée dessus (libellés dans la
+//   langue), la carte d'appli (logo, nom, sous-titre) sous la photo et « the app: ».
 // Un mot ou un groupe entre _soulignés_ est souligné, comme chez elle.
 // Toutes les mesures sont prises sur ses slides de 1080 px de large (la
 // couverture, de 1170 px, est réduite à 1080).
@@ -35,15 +36,20 @@ export const COULEUR = {
 } as const;
 
 const ICONE_ATALA = "assets/atala/icone.png";
+/** Calyra (01/12) : son logo et la vraie capture de l'appli (copiés de pods/maya). */
+export const LOGO_CALYRA = "assets/calyra/logo.png";
+export const CAPTURE_CALYRA = "assets/calyra/capture-accueil.png";
 
-export type TypeSlide = "couverture" | "habitude" | "atala";
+export type TypeSlide = "couverture" | "habitude" | "atala" | "calyra";
 /**
  * Une slide. Les photos sont au niveau de la slide (les mêmes dans toutes les
  * langues), les textes sous la clé de chaque langue :
  * - couverture : `photos` (1 ou 2) ; texte `{ "titre": "6 wellness habits…", "note": "(backed by science)" }` ;
  * - habitude : `photo` ; texte `{ "titre", "intro", "paragraphes": [2], "chute" }` ;
  * - atala : `photo` (une fille qui court) ; texte `{ "titre", "intro", "paragraphes": [2],
- *   "appli": "Atala : AI Running Coach", "sous": "…", "legende": "the app:" }`.
+ *   "appli": "Atala : AI Running Coach", "sous": "…", "legende": "the app:" }` (Atala, en pause depuis le 29/11) ;
+ * - calyra (01/12) : `photo` (un repas sain) ; texte `{ "titre", "intro", "paragraphes": [2],
+ *   "appli": "Calyra", "sous": "…", "legende": "the app:", "carte": { "calories", "proteines", "lipides", "glucides" } }`.
  */
 /**
  * `cadrage` (facultatif) : où recadrer la photo quand elle n'a pas les
@@ -58,6 +64,7 @@ const cadrageDe = (s: Slide, i = 0): Cadrage => (Array.isArray(s.cadrage) ? (s.c
 export type TexteCouverture = { titre: string; note: string };
 export type TexteHabitude = { titre: string; intro: string; paragraphes: string[]; chute: string };
 export type TexteAtala = { titre: string; intro: string; paragraphes: string[]; appli: string; sous: string; legende: string };
+export type TexteCalyra = TexteAtala & { carte: { calories: string; proteines: string; lipides: string; glucides: string } };
 
 export type Post = {
   id: string;
@@ -83,8 +90,8 @@ export function contenu<T>(s: Slide, langue: string): T {
 export function languesCompletes(post: Post): string[] {
   return Object.keys(post.titre).filter((l) => post.legendes[l] && post.slides.every((s) => s[l]));
 }
-/** La slide de l'appli, que l'OS marque `position_app`. */
-export const estSlideAtala = (s: Slide) => s.type === "atala";
+/** La slide de l'appli, que l'OS marque `position_app` : Calyra depuis le 01/12. */
+export const estSlideApp = (s: Slide) => s.type === "calyra";
 export const photosSlide = (s: Slide): string[] => [...(s.photos ?? []), ...(s.photo ? [s.photo] : [])];
 
 const sansMarques = (t: string) => t.replace(/_/g, "");
@@ -259,7 +266,9 @@ async function habitude(ctx: Ctx, s: Slide, c: TexteHabitude) {
 }
 
 async function atala(ctx: Ctx, s: Slide, c: TexteAtala) {
-  if (!s.photo) throw new Error("slide Atala : pas de photo (une fille qui court, de la banque)");
+  if (!s.photo) throw new Error(`slide ${s.type} : pas de photo (de la banque)`);
+  const calyra = s.type === "calyra";
+  if (calyra && !(c as TexteCalyra).carte) throw new Error("slide calyra : les libellés de la carte (`carte`)");
   const m = M.atala;
   const nIntro = nbLignes(ctx, c.intro, M.intro.largeur, M.intro.taille);
   const nCol = c.paragraphes.reduce((n, p) => n + nbLignes(ctx, p, m.col.l, M.texte.taille), 0);
@@ -273,6 +282,8 @@ async function atala(ctx: Ctx, s: Slide, c: TexteAtala) {
   remplir(ctx, await image(s.photo), m.photo.x, hautPhoto, m.photo.l, m.photo.h, cadrageDe(s));
   let base = hautPhoto + m.col.premiere;
   for (const p of c.paragraphes) base = bloc(ctx, p, m.col.x, base, m.col.l, M.texte.taille, M.texte.pas) + M.texte.pas + m.col.para;
+  // Calyra : la vraie carte « calories et macros » posée sur le bas de la photo du repas.
+  if (calyra) await carteCalyra(ctx, (c as TexteCalyra).carte, m.photo.x + 22, hautPhoto + m.photo.h - 0.86 * 314 - 26, 0.86, -3);
 
   // La carte d'appli, comme sa capture de l'App Store : filet, icône, nom, sous-titre, filet.
   const k = m.carte;
@@ -283,7 +294,7 @@ async function atala(ctx: Ctx, s: Slide, c: TexteAtala) {
   ctx.save();
   rectArrondi(ctx, k.x, yIcone, k.icone, k.icone, k.icone * 0.2237);
   ctx.clip();
-  ctx.drawImage(await image(ICONE_ATALA), k.x, yIcone, k.icone, k.icone);
+  ctx.drawImage(await image(calyra ? LOGO_CALYRA : ICONE_ATALA), k.x, yIcone, k.icone, k.icone);
   ctx.restore();
   ctx.fillStyle = COULEUR.texte;
   ctx.textAlign = "left";
@@ -298,6 +309,55 @@ async function atala(ctx: Ctx, s: Slide, c: TexteAtala) {
   ctx.textAlign = "center";
   ctx.font = `${m.legende.taille}px "${POLICE.gras}"`;
   ctx.fillText(c.legende, m.legende.cx, yIcone + k.icone + m.legende.ecart);
+}
+
+/**
+ * La carte Calyra : la vraie carte « calories et macros » de l'appli (sa
+ * capture, 648 × 1400 : la carte flottante x 86-546, y 652-966), ses libellés
+ * effacés et réécrits dans la langue ; reprise de pods/maya.
+ */
+async function carteCalyra(ctx: Ctx, t: TexteCalyra["carte"], x: number, y: number, k: number, rot: number) {
+  const cap = await image(CAPTURE_CALYRA);
+  const cx = 86, cy = 652, cl = 460, ch = 314;
+  const l = cl * k, h = ch * k;
+  ctx.save();
+  ctx.translate(x + l / 2, y + h / 2);
+  ctx.rotate((rot * Math.PI) / 180);
+  ctx.translate(-l / 2, -h / 2);
+  ctx.shadowColor = "rgba(0,0,0,0.22)";
+  ctx.shadowBlur = 34;
+  ctx.shadowOffsetY = 12;
+  rectArrondi(ctx, 0, 0, l, h, 22 * k);
+  ctx.fillStyle = "#FFFFFF";
+  ctx.fill();
+  ctx.shadowColor = "transparent";
+  ctx.save();
+  rectArrondi(ctx, 0, 0, l, h, 22 * k);
+  ctx.clip();
+  ctx.drawImage(cap, cx, cy, cl, ch, 0, 0, l, h);
+  ctx.restore();
+  const efface = (ax: number, ay: number, al: number, ah: number) => {
+    ctx.fillStyle = "#FFFFFF";
+    ctx.fillRect(ax * k, ay * k, al * k, ah * k);
+  };
+  const ecrit = (txt: string, ax: number, ay: number, max: number, taille: number, centre = false) => {
+    let tt = taille;
+    ctx.font = `${tt * k}px "${POLICE.texte}"`;
+    while (ctx.measureText(txt).width > max * k && tt > 9) ctx.font = `${(tt -= 0.5) * k}px "${POLICE.texte}"`;
+    ctx.fillStyle = "#5B5B5B";
+    ctx.textAlign = "left";
+    const w = ctx.measureText(txt).width;
+    ctx.fillText(txt, centre ? ax * k - w / 2 : ax * k, ay * k);
+  };
+  efface(182, 86, 104, 30);
+  ecrit(t.calories, 232, 107, 100, 18, true);
+  efface(85, 220, 108, 26);
+  efface(216, 220, 96, 26);
+  efface(335, 220, 122, 26);
+  ecrit(t.proteines, 88, 239, 104, 16.5);
+  ecrit(t.lipides, 219, 239, 92, 16.5);
+  ecrit(t.glucides, 338, 239, 118, 16.5);
+  ctx.restore();
 }
 
 // --- La couverture (sa slide de 1170 px, réduite à 1080) ----------------------------
@@ -355,7 +415,7 @@ export async function rendreSlide(post: Post, s: Slide, langue: string): Promise
   if (!c) throw new Error(`${post.id} : slide ${s.type} sans texte en ${langue}`);
   if (s.type === "couverture") await couverture(ctx, s, c as TexteCouverture);
   else if (s.type === "habitude") await habitude(ctx, s, c as TexteHabitude);
-  else if (s.type === "atala") await atala(ctx, s, c as TexteAtala);
+  else if (s.type === "atala" || s.type === "calyra") await atala(ctx, s, c as TexteAtala);
   else throw new Error(`type de slide inconnu : ${s.type}`);
   return retirerMetadonnees(canvas.toBuffer("image/jpeg", 92));
 }

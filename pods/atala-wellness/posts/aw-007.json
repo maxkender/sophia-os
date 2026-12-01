@@ -28,16 +28,16 @@
   "titre": "save a prayer",
   "url": "https://www.tiktok.com/music/save-a-prayer-7676605388539693838"
  },
- "notes": "Full test (boîte vide). Famille « comment vraiment reprogrammer ton corps, une habitude à la fois » de @healthy_with_emma6 (6,1 k). 7 slides, Atala en 5e, texte selon placement_atala (un seul argument : augmenter petit à petit, prévention par la méthode ; « a running coach app like Atala » ; sans « AI »). Faits vérifiés : 7 heures de sommeil ou plus pour un adulte (Watson et al., Sleep 2015, consensus AASM/SRS) ; respiration lente et détente, moins d'anxiété (Zaccaro et al., Frontiers in Human Neuroscience 2018, revue) ; finir la douche par 30 à 90 s d'eau froide et moins de jours d'arrêt maladie (Buijze et al., PLoS ONE 2016) ; écouter de la musique et moins de stress (de Witte et al., Health Psychology Review 2020, méta-analyse) ; 90 minutes de marche dans la nature et moins de rumination qu'en ville (Bratman et al., PNAS 2015). Photos : banque de l'OS ; Atala : 4b54aed1 (bord de mer au lever du soleil).",
+ "notes": "Full test (boîte vide). Famille « comment vraiment reprogrammer ton corps, une habitude à la fois » de @healthy_with_emma6 (6,1 k). 7 slides, Atala en 5e, texte selon placement_atala (un seul argument : augmenter petit à petit, prévention par la méthode ; « a running coach app like Atala » ; sans « AI »). Faits vérifiés : 7 heures de sommeil ou plus pour un adulte (Watson et al., Sleep 2015, consensus AASM/SRS) ; respiration lente et détente, moins d'anxiété (Zaccaro et al., Frontiers in Human Neuroscience 2018, revue) ; finir la douche par 30 à 90 s d'eau froide et moins de jours d'arrêt maladie (Buijze et al., PLoS ONE 2016) ; écouter de la musique et moins de stress (de Witte et al., Health Psychology Review 2020, méta-analyse) ; 90 minutes de marche dans la nature et moins de rumination qu'en ville (Bratman et al., PNAS 2015). Photos : banque de l'OS ; Atala : 4b54aed1 (bord de mer au lever du soleil). 01/12 : Atala en pause (29/11), le podz sert Calyra (ordre d'Adrien, pods/CALYRA.md) : la slide d'appli devient la slide Calyra (variante V7, photo de repas repas-07.jpg, la vraie carte calories et macros de l'appli posée dessus).",
  "banque": {
   "images/banque/rs-couv-a.jpg": "07321e82-afcd-4dca-bdf1-2163885fcde5",
   "images/banque/rs-couv-b.jpg": "12aa2ce1-0ae2-46d2-85a3-8ba640a30879",
   "images/banque/rs-sommeil.jpg": "1e4ad037-5e9e-4e46-b289-5f21d73dd8a7",
   "images/banque/rs-souffle.jpg": "0de73a0f-b6ac-48cf-874c-b65f3d2834ca",
   "images/banque/rs-douche.jpg": "a52f3d12-69ac-4ee6-af3e-0e1b9a83e578",
-  "images/banque/rs-course.jpg": "4b54aed1-64dc-4ca1-bd6a-7d03906bd7eb",
   "images/banque/rs-musique.jpg": "6747bf28-ad8e-4954-8143-b16b1d756c8a",
-  "images/banque/rs-nature.jpg": "39b28c5b-4bed-407e-b7f4-0eaa22e86b13"
+  "images/banque/rs-nature.jpg": "39b28c5b-4bed-407e-b7f4-0eaa22e86b13",
+  "images/banque/repas-07.jpg": "04a84ffc-b66b-4c70-a99b-5349d3734c2b"
  },
  "slides": [
   {
@@ -277,87 +277,24 @@
    }
   },
   {
-   "type": "atala",
-   "photo": "images/banque/rs-course.jpg",
+   "type": "calyra",
+   "photo": "images/banque/repas-07.jpg",
    "en": {
-    "titre": "build up _slowly_",
-    "intro": "running reset _my energy_ more than anything",
+    "titre": "_smarter snacks_",
+    "intro": "the 4pm snack is where _half my day_ went",
     "paragraphes": [
-     "i used to add too much too fast, and every time i _had to stop_ for weeks",
-     "my tip: a running coach app like Atala builds your weeks up _little by little_, so you keep going"
+     "fruit, yogurt, nuts: snacks that _actually fill you up_",
+     "my tip: i snap my snack with the Calyra app and see _its calories_ in seconds"
     ],
-    "appli": "Atala : AI Running Coach",
-    "sous": "Reach your running goals",
-    "legende": "the app:"
-   },
-   "cadrage": {
-    "y": 0.92
-   },
-   "fr": {
-    "titre": "monte _en douceur_",
-    "intro": "courir a reset _mon énergie_ plus que tout",
-    "paragraphes": [
-     "j'en rajoutais trop, trop vite, et à chaque fois _je devais arrêter_ des semaines",
-     "mon tip : une appli de coaching running comme Atala augmente tes semaines _petit à petit_, et tu continues"
-    ],
-    "appli": "Atala : AI Running Coach",
-    "sous": "Reach your running goals",
-    "legende": "l'appli :"
-   },
-   "de": {
-    "titre": "_langsam_ steigern",
-    "intro": "laufen resettete _meine energie_ wie nichts sonst",
-    "paragraphes": [
-     "zu viel, zu schnell, und jedes mal _musste ich wochen pausieren_",
-     "mein tipp: eine lauf-coach-app wie Atala baut deine wochen _stück für stück_ auf, so bleibst du dran"
-    ],
-    "appli": "Atala : AI Running Coach",
-    "sous": "Reach your running goals",
-    "legende": "die app:"
-   },
-   "it": {
-    "titre": "aumenta _piano_",
-    "intro": "correre ha resettato _la mia energia_ più di tutto",
-    "paragraphes": [
-     "aggiungevo troppo e troppo in fretta, e ogni volta _dovevo fermarmi_ per settimane",
-     "il mio consiglio: un'app coach per la corsa come Atala aumenta le tue settimane _poco a poco_, così continui"
-    ],
-    "appli": "Atala : AI Running Coach",
-    "sous": "Reach your running goals",
-    "legende": "l'app:"
-   },
-   "hu": {
-    "titre": "építkezz _lassan_",
-    "intro": "a futás mindennél jobban resetelte _az energiámat_",
-    "paragraphes": [
-     "túl sokat túl gyorsan raktam rá, és mindig _hetekre le kellett állnom_",
-     "a tippem: egy futóedző app, mint az Atala, _apránként_ építi fel a heteidet, így kitartasz"
-    ],
-    "appli": "Atala : AI Running Coach",
-    "sous": "Reach your running goals",
-    "legende": "az app:"
-   },
-   "ro": {
-    "titre": "crește _încet_",
-    "intro": "alergatul mi-a resetat _energia_ mai mult ca orice",
-    "paragraphes": [
-     "adăugam prea mult, prea repede, și mereu _trebuia să mă opresc_ săptămâni",
-     "sfatul meu: o aplicație de running coach ca Atala îți crește săptămânile _puțin câte puțin_, așa continui"
-    ],
-    "appli": "Atala : AI Running Coach",
-    "sous": "Reach your running goals",
-    "legende": "aplicația:"
-   },
-   "el": {
-    "titre": "ανέβαινε _σιγά σιγά_",
-    "intro": "το τρέξιμο, το μεγαλύτερο reset _της ενέργειάς μου_",
-    "paragraphes": [
-     "πρόσθετα πολλά πολύ γρήγορα, και κάθε φορά _έπρεπε να σταματήσω_ για εβδομάδες",
-     "το tip μου: μια εφαρμογή προπονητή όπως η Atala χτίζει τις εβδομάδες σου _σιγά σιγά_, για να συνεχίζεις"
-    ],
-    "appli": "Atala : AI Running Coach",
-    "sous": "Reach your running goals",
-    "legende": "η εφαρμογή:"
+    "appli": "Calyra",
+    "sous": "Calorie tracker by photo",
+    "legende": "the app:",
+    "carte": {
+     "calories": "Calories",
+     "proteines": "Protein",
+     "lipides": "Fat",
+     "glucides": "Carbs"
+    }
    }
   },
   {
@@ -494,5 +431,6 @@
     "chute": "το reset είναι _έξω_"
    }
   }
- ]
+ ],
+ "calyra": "V7"
 }

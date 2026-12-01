@@ -28,16 +28,16 @@
   "titre": "save a prayer",
   "url": "https://www.tiktok.com/music/save-a-prayer-7676605388539693838"
  },
- "notes": "Full test (boîte vide). Famille « comment réparer ta santé pour de bon (et voir la différence sur ton visage) » de @healthy_with_emma6 (8,6 k), adoucie en « take care of yourself » (rien de médical). 7 slides, Atala en 5e, texte selon placement_atala (un seul argument : un plan à ton niveau, même de zéro ; « a running coach app like Atala » ; sans « AI »). Fait vérifié : la peau a besoin de vitamine C pour fabriquer son collagène (Pullar, Carr et Vissers, Nutrients 2017, revue). Les autres slides n'avancent aucun chiffre ni promesse. Photos : banque de l'OS ; Atala : 4804e77c (chemin en bord de mer, de dos).",
+ "notes": "Full test (boîte vide). Famille « comment réparer ta santé pour de bon (et voir la différence sur ton visage) » de @healthy_with_emma6 (8,6 k), adoucie en « take care of yourself » (rien de médical). 7 slides, Atala en 5e, texte selon placement_atala (un seul argument : un plan à ton niveau, même de zéro ; « a running coach app like Atala » ; sans « AI »). Fait vérifié : la peau a besoin de vitamine C pour fabriquer son collagène (Pullar, Carr et Vissers, Nutrients 2017, revue). Les autres slides n'avancent aucun chiffre ni promesse. Photos : banque de l'OS ; Atala : 4804e77c (chemin en bord de mer, de dos). 01/12 : Atala en pause (29/11), le podz sert Calyra (ordre d'Adrien, pods/CALYRA.md) : la slide d'appli devient la slide Calyra (variante V1, photo de repas repas-15.jpg, la vraie carte calories et macros de l'appli posée dessus).",
  "banque": {
   "images/banque/sc-couv-a.jpg": "8d3b59be-2134-4d16-ba98-807e17b2a2b0",
   "images/banque/sc-couv-b.jpg": "7f6f3600-0557-4963-9e11-66e7a740292c",
   "images/banque/sc-eau.jpg": "304fabc9-4806-4b11-91f0-e6806577a87e",
   "images/banque/sc-taie.jpg": "0ede51d6-87a6-49b8-be93-08c44dc99dba",
   "images/banque/sc-oranges.jpg": "1f750f34-39af-42f6-a308-5d7f1add28bf",
-  "images/banque/sc-course.jpg": "4804e77c-8381-4a71-a181-87c495c7ce29",
   "images/banque/sc-pinceaux.jpg": "c4b6dd89-561d-4c20-b654-5ddcf9f012c5",
-  "images/banque/sc-bougie.jpg": "2b83faac-4139-4b2f-951e-df43d1e5a3e2"
+  "images/banque/sc-bougie.jpg": "2b83faac-4139-4b2f-951e-df43d1e5a3e2",
+  "images/banque/repas-15.jpg": "78ed8ecc-5dc0-45c9-b121-59cefbc89ebe"
  },
  "slides": [
   {
@@ -277,84 +277,24 @@
    }
   },
   {
-   "type": "atala",
-   "photo": "images/banque/sc-course.jpg",
+   "type": "calyra",
+   "photo": "images/banque/repas-15.jpg",
    "en": {
-    "titre": "_run_, even a little",
-    "intro": "nothing makes me glow _like a run_",
+    "titre": "know what's _on your plate_",
+    "intro": "eating well is easier when you _actually know_ what you eat",
     "paragraphes": [
-     "i thought running wasn't for me because _i'd never done it_",
-     "my tip: a running coach app like Atala starts you _at your level_, even from zero"
+     "i thought i ate healthy, but i had _no idea_ how much protein i was getting",
+     "my tip: the Calyra app gives me the _calories and macros_ of my plate from one photo"
     ],
-    "appli": "Atala : AI Running Coach",
-    "sous": "Reach your running goals",
-    "legende": "the app:"
-   },
-   "fr": {
-    "titre": "_cours_, même un peu",
-    "intro": "rien ne me fait briller _comme un run_",
-    "paragraphes": [
-     "courir, c'était pas pour moi, car _je n'avais jamais couru_",
-     "mon tip : une appli de coaching running comme Atala part _de ton niveau_, même de zéro"
-    ],
-    "appli": "Atala : AI Running Coach",
-    "sous": "Reach your running goals",
-    "legende": "l'appli :"
-   },
-   "de": {
-    "titre": "_lauf_, auch kurz",
-    "intro": "kein glow _wie nach einem lauf_",
-    "paragraphes": [
-     "ich dachte, laufen ist nichts für mich, _weil ich's nie tat_",
-     "mein tipp: eine lauf-coach-app wie Atala holt dich _bei deinem level_ ab, sogar bei null"
-    ],
-    "appli": "Atala : AI Running Coach",
-    "sous": "Reach your running goals",
-    "legende": "die app:"
-   },
-   "it": {
-    "titre": "_corri_, anche poco",
-    "intro": "niente mi fa brillare _come una corsa_",
-    "paragraphes": [
-     "pensavo che correre non fosse per me perché _non l'avevo mai fatto_",
-     "il mio consiglio: un'app coach per la corsa come Atala parte _dal tuo livello_, pure da zero"
-    ],
-    "appli": "Atala : AI Running Coach",
-    "sous": "Reach your running goals",
-    "legende": "l'app:"
-   },
-   "hu": {
-    "titre": "_fuss_, ha keveset is",
-    "intro": "semmi se ragyogtat _jobban a futásnál_",
-    "paragraphes": [
-     "azt hittem, a futás nem nekem való, mert _sosem csináltam_",
-     "a tippem: egy futóedző app, mint az Atala, _a szintedről_ indít, akár nulláról is"
-    ],
-    "appli": "Atala : AI Running Coach",
-    "sous": "Reach your running goals",
-    "legende": "az app:"
-   },
-   "ro": {
-    "titre": "_aleargă_, măcar puțin",
-    "intro": "nimic nu-mi dă glow _ca o alergare_",
-    "paragraphes": [
-     "credeam că nu e pentru mine, fiindcă _n-alergasem niciodată_",
-     "sfatul meu: o aplicație de running coach ca Atala pornește _de la nivelul tău_, și de la zero"
-    ],
-    "appli": "Atala : AI Running Coach",
-    "sous": "Reach your running goals",
-    "legende": "aplicația:"
-   },
-   "el": {
-    "titre": "_τρέξε_, έστω λίγο",
-    "intro": "τίποτα δεν με φωτίζει _όσο ένα τρέξιμο_",
-    "paragraphes": [
-     "νόμιζα ότι δεν ήταν για μένα γιατί _δεν είχα τρέξει ποτέ_",
-     "το tip μου: μια εφαρμογή προπονητή όπως η Atala ξεκινά _από το επίπεδό σου_, κι από το μηδέν"
-    ],
-    "appli": "Atala : AI Running Coach",
-    "sous": "Reach your running goals",
-    "legende": "η εφαρμογή:"
+    "appli": "Calyra",
+    "sous": "Calorie tracker by photo",
+    "legende": "the app:",
+    "carte": {
+     "calories": "Calories",
+     "proteines": "Protein",
+     "lipides": "Fat",
+     "glucides": "Carbs"
+    }
    }
   },
   {
@@ -491,5 +431,6 @@
     "chute": "φρόντισε τον εαυτό σου _γιατί μετράει_"
    }
   }
- ]
+ ],
+ "calyra": "V1"
 }

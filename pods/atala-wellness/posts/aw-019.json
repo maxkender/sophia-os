@@ -29,16 +29,16 @@
   "titre": "save a prayer",
   "url": "https://www.tiktok.com/music/save-a-prayer-7676605388539693838"
  },
- "notes": "Full test (jauge : 1, boîte vide). Famille « N habitudes wellness en une semaine » de @healthy_with_emma6 (12,3 k ; 167,9 k pour son post le plus vu), sujet : l'humeur. 7 slides, Atala en 5e, texte selon placement_atala (un seul argument : ton niveau, même de zéro ; « a running coach app like Atala » ; sans « AI »). Faits vérifiés : 10 minutes à caresser chats et chiens et cortisol plus bas chez des étudiants (Pendry et Vandagriff, AERA Open 2019) ; activité physique régulière et meilleure humeur (lien établi par de nombreuses études, sans chiffre). Photos : banque de l'OS (les photos de séries et de célébrités écartées) ; Atala : f4e2cafc (allée de parc, de dos).",
+ "notes": "Full test (jauge : 1, boîte vide). Famille « N habitudes wellness en une semaine » de @healthy_with_emma6 (12,3 k ; 167,9 k pour son post le plus vu), sujet : l'humeur. 7 slides, Atala en 5e, texte selon placement_atala (un seul argument : ton niveau, même de zéro ; « a running coach app like Atala » ; sans « AI »). Faits vérifiés : 10 minutes à caresser chats et chiens et cortisol plus bas chez des étudiants (Pendry et Vandagriff, AERA Open 2019) ; activité physique régulière et meilleure humeur (lien établi par de nombreuses études, sans chiffre). Photos : banque de l'OS (les photos de séries et de célébrités écartées) ; Atala : f4e2cafc (allée de parc, de dos). 01/12 : Atala en pause (29/11), le podz sert Calyra (ordre d'Adrien, pods/CALYRA.md) : la slide d'appli devient la slide Calyra (variante V5, photo de repas repas-19.jpg, la vraie carte calories et macros de l'appli posée dessus).",
  "banque": {
   "images/banque/hu-couv-a.jpg": "4a4c6ecb-e8b7-4256-9b93-a2065b0bc6ba",
   "images/banque/hu-couv-b.jpg": "02d539e6-aea8-4097-a5ba-91e9a900dd07",
   "images/banque/hu-balade.jpg": "081c7bb9-16dc-4d4d-93e4-10f3e4015d9d",
   "images/banque/hu-chat.jpg": "59c99f68-8e13-4905-b7e5-01bc257623ab",
   "images/banque/hu-lys.jpg": "20298198-f19c-4491-971d-efd175e053f9",
-  "images/banque/hu-course.jpg": "f4e2cafc-72f2-4d5f-9105-1a483431a01c",
   "images/banque/hu-lune.jpg": "1d3ea3ca-ae1c-45fd-9437-4f6ab7b2b78f",
-  "images/banque/hu-coin.jpg": "08adffa7-cbf3-4941-8e15-344a99c89df4"
+  "images/banque/hu-coin.jpg": "08adffa7-cbf3-4941-8e15-344a99c89df4",
+  "images/banque/repas-19.jpg": "ce6e4dd3-5396-45ec-89ea-b138668b8122"
  },
  "slides": [
   {
@@ -278,84 +278,24 @@
    }
   },
   {
-   "type": "atala",
-   "photo": "images/banque/hu-course.jpg",
+   "type": "calyra",
+   "photo": "images/banque/repas-19.jpg",
    "en": {
-    "titre": "_run_ for your mood",
-    "intro": "studies link regular exercise to _a better mood_",
+    "titre": "meal prep _on sunday_",
+    "intro": "a ready lunch is _the best gift_ for a busy week",
     "paragraphes": [
-     "i wanted to run for my head, but i had no idea _how to start_",
-     "my tip: a running coach app like Atala starts you _at your level_, even from zero"
+     "a few boxes in the fridge and you never end up _ordering junk_",
+     "my tip: i snap one box with the Calyra app, so i know _the macros_ of my whole week"
     ],
-    "appli": "Atala : AI Running Coach",
-    "sous": "Reach your running goals",
-    "legende": "the app:"
-   },
-   "fr": {
-    "titre": "_cours_ pour le moral",
-    "intro": "des études lient sport régulier et _meilleur moral_",
-    "paragraphes": [
-     "je voulais courir pour ma tête, mais _je savais pas par où commencer_",
-     "mon tip : une appli de coaching running comme Atala part _de ton niveau_, même de zéro"
-    ],
-    "appli": "Atala : AI Running Coach",
-    "sous": "Reach your running goals",
-    "legende": "l'appli :"
-   },
-   "de": {
-    "titre": "_lauf_ für die laune",
-    "intro": "studien verbinden regelmäßigen sport mit _guter laune_",
-    "paragraphes": [
-     "ich wollte für den kopf laufen, wusste aber nicht, _wie anfangen_",
-     "mein tipp: eine lauf-coach-app wie Atala holt dich _bei deinem level_ ab, sogar bei null"
-    ],
-    "appli": "Atala : AI Running Coach",
-    "sous": "Reach your running goals",
-    "legende": "die app:"
-   },
-   "it": {
-    "titre": "_corri_ per l'umore",
-    "intro": "studi collegano lo sport regolare a _un umore migliore_",
-    "paragraphes": [
-     "volevo correre per la testa, ma non avevo idea _di come iniziare_",
-     "il mio consiglio: un'app coach per la corsa come Atala parte _dal tuo livello_, pure da zero"
-    ],
-    "appli": "Atala : AI Running Coach",
-    "sous": "Reach your running goals",
-    "legende": "l'app:"
-   },
-   "hu": {
-    "titre": "_fuss_ a jókedvért",
-    "intro": "kutatások a rendszeres mozgást _jobb hangulathoz kötik_",
-    "paragraphes": [
-     "a fejemért akartam futni, de fogalmam sem volt, _hogyan kezdjem_",
-     "a tippem: egy futóedző app, mint az Atala, _a szintedről_ indít, akár nulláról is"
-    ],
-    "appli": "Atala : AI Running Coach",
-    "sous": "Reach your running goals",
-    "legende": "az app:"
-   },
-   "ro": {
-    "titre": "_aleargă_ pentru mood",
-    "intro": "studiile leagă sportul regulat de _o stare mai bună_",
-    "paragraphes": [
-     "voiam să alerg pentru minte, dar habar n-aveam _cum să încep_",
-     "sfatul meu: o aplicație de running coach ca Atala pornește _de la nivelul tău_, și de la zero"
-    ],
-    "appli": "Atala : AI Running Coach",
-    "sous": "Reach your running goals",
-    "legende": "aplicația:"
-   },
-   "el": {
-    "titre": "_τρέξε_ για το κέφι",
-    "intro": "έρευνες συνδέουν τακτική άσκηση και _καλύτερη διάθεση_",
-    "paragraphes": [
-     "ήθελα να τρέξω για το μυαλό μου, αλλά δεν ήξερα _πώς να ξεκινήσω_",
-     "το tip μου: μια εφαρμογή προπονητή όπως η Atala ξεκινά _από το επίπεδό σου_, κι από το μηδέν"
-    ],
-    "appli": "Atala : AI Running Coach",
-    "sous": "Reach your running goals",
-    "legende": "η εφαρμογή:"
+    "appli": "Calyra",
+    "sous": "Calorie tracker by photo",
+    "legende": "the app:",
+    "carte": {
+     "calories": "Calories",
+     "proteines": "Protein",
+     "lipides": "Fat",
+     "glucides": "Carbs"
+    }
    }
   },
   {
@@ -492,5 +432,6 @@
     "chute": "μικρή γωνιά, _μεγάλο mood_"
    }
   }
- ]
+ ],
+ "calyra": "V5"
 }

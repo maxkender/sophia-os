@@ -29,16 +29,16 @@
   "titre": "save a prayer",
   "url": "https://www.tiktok.com/music/save-a-prayer-7676605388539693838"
  },
- "notes": "Full test (boîte vide). Famille « N habitudes wellness en une semaine » de @healthy_with_emma6 (son post le plus vu, 167,9 k ; sa slide 2 est « 10 min de marche après chaque repas »), sujet : l'énergie. 7 slides, Atala en 5e, texte selon placement_atala (un seul argument : un plan à ton niveau, même de zéro ; « a running coach app like Atala » ; sans « AI »). Faits vérifiés : courte marche après un repas et pic de glycémie plus bas qu'en restant assis (Buffey et al., Sports Medicine 2022, méta-analyse) ; sieste courte d'environ 10 minutes et vigilance améliorée sans somnolence au réveil (Brooks et Lack, Sleep 2006). Les autres slides n'avancent aucun chiffre. Photos : banque de l'OS ; Atala : 4b88f93a (allée dorée à contre-jour, de dos).",
+ "notes": "Full test (boîte vide). Famille « N habitudes wellness en une semaine » de @healthy_with_emma6 (son post le plus vu, 167,9 k ; sa slide 2 est « 10 min de marche après chaque repas »), sujet : l'énergie. 7 slides, Atala en 5e, texte selon placement_atala (un seul argument : un plan à ton niveau, même de zéro ; « a running coach app like Atala » ; sans « AI »). Faits vérifiés : courte marche après un repas et pic de glycémie plus bas qu'en restant assis (Buffey et al., Sports Medicine 2022, méta-analyse) ; sieste courte d'environ 10 minutes et vigilance améliorée sans somnolence au réveil (Brooks et Lack, Sleep 2006). Les autres slides n'avancent aucun chiffre. Photos : banque de l'OS ; Atala : 4b88f93a (allée dorée à contre-jour, de dos). 01/12 : Atala en pause (29/11), le podz sert Calyra (ordre d'Adrien, pods/CALYRA.md) : la slide d'appli devient la slide Calyra (variante V4, photo de repas repas-11.jpg, la vraie carte calories et macros de l'appli posée dessus).",
  "banque": {
   "images/banque/en-couv-a.jpg": "3f314c86-f15d-4333-882d-53d37dab00f7",
   "images/banque/en-couv-b.jpg": "3a3522b3-eb46-422b-a38c-8699da3fad48",
   "images/banque/en-marche.jpg": "2799ba48-d10f-4bf6-ae21-62c476812ca6",
   "images/banque/en-salade.jpg": "45da8c3e-9f25-4f6b-84a9-8fe065dce6e1",
   "images/banque/en-sieste.jpg": "8ff46f2e-63f4-4eac-a16b-9d3cfbf89222",
-  "images/banque/en-course.jpg": "4b88f93a-47ba-4eed-a9c2-4ece5c47eb9b",
   "images/banque/en-etirement.jpg": "44a0ef79-1fd7-49aa-95b4-974c559cafd3",
-  "images/banque/en-matcha.jpg": "a347c4a9-9d5f-436c-a4bb-271071477f57"
+  "images/banque/en-matcha.jpg": "a347c4a9-9d5f-436c-a4bb-271071477f57",
+  "images/banque/repas-11.jpg": "c3e90429-6297-438e-8791-6767aea425e5"
  },
  "slides": [
   {
@@ -278,84 +278,24 @@
    }
   },
   {
-   "type": "atala",
-   "photo": "images/banque/en-course.jpg",
+   "type": "calyra",
+   "photo": "images/banque/repas-11.jpg",
    "en": {
-    "titre": "start _running_, even slowly",
-    "intro": "nothing gives me energy _like a run_",
+    "titre": "lose weight _without starving_",
+    "intro": "a deficit is just knowing _what's on your plate_",
     "paragraphes": [
-     "i thought i needed to be fit _to start running_, so i kept putting it off",
-     "my tip: a running coach app like Atala starts you _at your level_, even from zero"
+     "i lost weight when i finally _knew what i was eating_, not by eating less and less",
+     "my tip: the Calyra app estimates _my calories_ from a photo, so i keep eating real meals"
     ],
-    "appli": "Atala : AI Running Coach",
-    "sous": "Reach your running goals",
-    "legende": "the app:"
-   },
-   "fr": {
-    "titre": "commence _à courir_, doucement",
-    "intro": "rien ne me booste _comme un run_",
-    "paragraphes": [
-     "je pensais devoir être en forme _pour commencer à courir_, alors je repoussais",
-     "mon tip : une appli de coaching running comme Atala part _de ton niveau_, même de zéro"
-    ],
-    "appli": "Atala : AI Running Coach",
-    "sous": "Reach your running goals",
-    "legende": "l'appli :"
-   },
-   "de": {
-    "titre": "_lauf los_, auch langsam",
-    "intro": "nichts gibt mir energie _wie ein lauf_",
-    "paragraphes": [
-     "ich dachte, ich muss fit sein, _um loszulaufen_, also schob ich's ewig auf",
-     "mein tipp: eine lauf-coach-app wie Atala holt dich _bei deinem level_ ab, sogar bei null"
-    ],
-    "appli": "Atala : AI Running Coach",
-    "sous": "Reach your running goals",
-    "legende": "die app:"
-   },
-   "it": {
-    "titre": "inizia _a correre_, anche piano",
-    "intro": "niente mi dà energia _come una corsa_",
-    "paragraphes": [
-     "pensavo di dover essere in forma _per iniziare a correre_, così rimandavo sempre",
-     "il mio consiglio: un'app coach per la corsa come Atala parte _dal tuo livello_, pure da zero"
-    ],
-    "appli": "Atala : AI Running Coach",
-    "sous": "Reach your running goals",
-    "legende": "l'app:"
-   },
-   "hu": {
-    "titre": "kezdj el _futni_, akár lassan",
-    "intro": "semmi sem tölt fel _jobban egy futásnál_",
-    "paragraphes": [
-     "azt hittem, fittnek kell lennem, _hogy elkezdjek futni_, így mindig halogattam",
-     "a tippem: egy futóedző app, mint az Atala, _a szintedről_ indít, akár nulláról is"
-    ],
-    "appli": "Atala : AI Running Coach",
-    "sous": "Reach your running goals",
-    "legende": "az app:"
-   },
-   "ro": {
-    "titre": "_aleargă_, chiar și încet",
-    "intro": "nimic nu-mi dă energie _ca o alergare_",
-    "paragraphes": [
-     "credeam că trebuie să fiu în formă _ca să încep să alerg_, așa că tot amânam",
-     "sfatul meu: o aplicație de running coach ca Atala pornește _de la nivelul tău_, și de la zero"
-    ],
-    "appli": "Atala : AI Running Coach",
-    "sous": "Reach your running goals",
-    "legende": "aplicația:"
-   },
-   "el": {
-    "titre": "ξεκίνα _να τρέχεις_, έστω αργά",
-    "intro": "τίποτα δεν με γεμίζει _όσο ένα τρέξιμο_",
-    "paragraphes": [
-     "νόμιζα ότι έπρεπε να είμαι fit _για να ξεκινήσω τρέξιμο_, οπότε το ανέβαλλα",
-     "το tip μου: μια εφαρμογή προπονητή όπως η Atala ξεκινά _από το επίπεδό σου_, κι από το μηδέν"
-    ],
-    "appli": "Atala : AI Running Coach",
-    "sous": "Reach your running goals",
-    "legende": "η εφαρμογή:"
+    "appli": "Calyra",
+    "sous": "Calorie tracker by photo",
+    "legende": "the app:",
+    "carte": {
+     "calories": "Calories",
+     "proteines": "Protein",
+     "lipides": "Fat",
+     "glucides": "Carbs"
+    }
    }
   },
   {
@@ -492,5 +432,6 @@
     "chute": "η vibe _είναι το θέμα_"
    }
   }
- ]
+ ],
+ "calyra": "V4"
 }

@@ -29,16 +29,16 @@
   "titre": "save a prayer",
   "url": "https://www.tiktok.com/music/save-a-prayer-7676605388539693838"
  },
- "notes": "Full test (boîte vide, pas de post neuf chez elle : son dernier diaporama date du 23/10). Famille « N habitudes en une semaine » de @healthy_with_emma6 : la veille du 23/11 la place à 167,9 k vues (« 6 habitudes wellness qui font leur effet au bout d'une semaine », 22/09, son post le plus vu), sujet : le sommeil. 7 slides, Atala en 5e, texte selon placement_atala (un seul argument : écrire à son coach ; « a running coach app like Atala » ; sans « AI »). Faits vérifiés : horaires de sommeil irréguliers et horloge interne retardée chez des étudiants (Phillips et al., Scientific Reports 2017) ; 400 mg de caféine 6 h avant le coucher et plus d'une heure de sommeil en moins (Drake et al., Journal of Clinical Sleep Medicine 2013) ; chambre fraîche, autour de 18 °C (recommandation courante des spécialistes du sommeil, Sleep Foundation) ; activité physique régulière et meilleure qualité de sommeil (Kredlow et al., Journal of Behavioral Medicine 2015, méta-analyse) ; lumière de la pièce le soir et mélatonine retardée et diminuée (Gooley et al., Journal of Clinical Endocrinology & Metabolism 2011) ; se lever après environ 20 minutes sans dormir (contrôle du stimulus, recommandation de l'American Academy of Sleep Medicine). Photos : banque de l'OS ; Atala : 8844ed39 (allée dans la brume, de dos).",
+ "notes": "Full test (boîte vide, pas de post neuf chez elle : son dernier diaporama date du 23/10). Famille « N habitudes en une semaine » de @healthy_with_emma6 : la veille du 23/11 la place à 167,9 k vues (« 6 habitudes wellness qui font leur effet au bout d'une semaine », 22/09, son post le plus vu), sujet : le sommeil. 7 slides, Atala en 5e, texte selon placement_atala (un seul argument : écrire à son coach ; « a running coach app like Atala » ; sans « AI »). Faits vérifiés : horaires de sommeil irréguliers et horloge interne retardée chez des étudiants (Phillips et al., Scientific Reports 2017) ; 400 mg de caféine 6 h avant le coucher et plus d'une heure de sommeil en moins (Drake et al., Journal of Clinical Sleep Medicine 2013) ; chambre fraîche, autour de 18 °C (recommandation courante des spécialistes du sommeil, Sleep Foundation) ; activité physique régulière et meilleure qualité de sommeil (Kredlow et al., Journal of Behavioral Medicine 2015, méta-analyse) ; lumière de la pièce le soir et mélatonine retardée et diminuée (Gooley et al., Journal of Clinical Endocrinology & Metabolism 2011) ; se lever après environ 20 minutes sans dormir (contrôle du stimulus, recommandation de l'American Academy of Sleep Medicine). Photos : banque de l'OS ; Atala : 8844ed39 (allée dans la brume, de dos). 01/12 : Atala en pause (29/11), le podz sert Calyra (ordre d'Adrien, pods/CALYRA.md) : la slide d'appli devient la slide Calyra (variante V5, photo de repas repas-05.jpg, la vraie carte calories et macros de l'appli posée dessus).",
  "banque": {
   "images/banque/couverture-i.jpg": "08340823-3148-4758-8db7-b569aeb0455d",
   "images/banque/reveil.jpg": "1c15a9ed-4c59-4c94-9efe-f1c4997cf23f",
   "images/banque/mug.jpg": "0a6bccee-2f97-4d75-964a-28b4c3d0ef6a",
   "images/banque/fenetre.jpg": "0c938189-2b8c-4064-8ae1-177a778460f8",
-  "images/banque/course-brume.jpg": "8844ed39-0371-4951-8df6-ae3045857c2b",
   "images/banque/bougies.jpg": "1c3464cc-edcc-4271-988e-f99ffea6fce2",
   "images/banque/livre-nuit.jpg": "2363e66e-3e22-40bf-a1cc-1ecb83fef2c1",
-  "images/banque/couverture-k.jpg": "6b621671-62f3-4336-9a14-bd4ed93d7aa6"
+  "images/banque/couverture-k.jpg": "6b621671-62f3-4336-9a14-bd4ed93d7aa6",
+  "images/banque/repas-05.jpg": "11e36364-5e29-4de9-8f2a-34f6f6a6a61e"
  },
  "slides": [
   {
@@ -278,84 +278,24 @@
    }
   },
   {
-   "type": "atala",
-   "photo": "images/banque/course-brume.jpg",
+   "type": "calyra",
+   "photo": "images/banque/repas-05.jpg",
    "en": {
-    "titre": "run _in the morning_",
-    "intro": "studies link regular exercise to _better sleep quality_",
+    "titre": "meal prep _on sunday_",
+    "intro": "a ready lunch is _the best gift_ for a busy week",
     "paragraphes": [
-     "i'd start strong, then skip a week and _feel lost_ coming back",
-     "my tip: with a running coach app like Atala, i can _message my coach_ when a week gets too much"
+     "a few boxes in the fridge and you never end up _ordering junk_",
+     "my tip: i snap one box with the Calyra app, so i know _the macros_ of my whole week"
     ],
-    "appli": "Atala : AI Running Coach",
-    "sous": "Reach your running goals",
-    "legende": "the app:"
-   },
-   "fr": {
-    "titre": "cours _le matin_",
-    "intro": "les études lient le sport régulier à _un meilleur sommeil_",
-    "paragraphes": [
-     "départ en force, une semaine sautée, et _j'étais perdue_ au retour",
-     "mon tip : avec une appli de coaching running comme Atala, je peux _écrire au coach_ si la semaine déborde"
-    ],
-    "appli": "Atala : AI Running Coach",
-    "sous": "Reach your running goals",
-    "legende": "l'appli :"
-   },
-   "de": {
-    "titre": "_morgens_ laufen",
-    "intro": "studien verknüpfen regelmäßigen sport mit _besserem schlaf_",
-    "paragraphes": [
-     "stark gestartet, eine woche verpasst, und _beim comeback verloren_",
-     "mein tipp: mit einer lauf-coach-app wie Atala kann ich _meinem coach schreiben_, wenn eine woche zu viel wird"
-    ],
-    "appli": "Atala : AI Running Coach",
-    "sous": "Reach your running goals",
-    "legende": "die app:"
-   },
-   "it": {
-    "titre": "corri _la mattina_",
-    "intro": "gli studi collegano lo sport regolare a _un sonno migliore_",
-    "paragraphes": [
-     "partivo forte, saltavo una settimana e al rientro _ero persa_",
-     "il mio consiglio: con un'app coach per la corsa come Atala posso _scrivere al coach_ se la settimana pesa"
-    ],
-    "appli": "Atala : AI Running Coach",
-    "sous": "Reach your running goals",
-    "legende": "l'app:"
-   },
-   "hu": {
-    "titre": "fuss _reggel_",
-    "intro": "a kutatások szerint a rendszeres mozgás _jobb alvással_ jár",
-    "paragraphes": [
-     "erős kezdés, egy kihagyott hét, és visszatérve _elveszett voltam_",
-     "a tippem: egy futóedző appban, mint az Atala, _írhatok az edzőmnek_, ha túl sok egy hét"
-    ],
-    "appli": "Atala : AI Running Coach",
-    "sous": "Reach your running goals",
-    "legende": "az app:"
-   },
-   "ro": {
-    "titre": "aleargă _dimineața_",
-    "intro": "studiile leagă sportul regulat de _un somn mai bun_",
-    "paragraphes": [
-     "start în forță, o săptămână sărită și la revenire _eram pierdută_",
-     "sfatul meu: cu o aplicație de running coach ca Atala, pot _să-i scriu coach-ului_ dacă săptămâna e prea grea"
-    ],
-    "appli": "Atala : AI Running Coach",
-    "sous": "Reach your running goals",
-    "legende": "aplicația:"
-   },
-   "el": {
-    "titre": "τρέξε _το πρωί_",
-    "intro": "έρευνες συνδέουν την τακτική άσκηση με _καλύτερο ύπνο_",
-    "paragraphes": [
-     "ξεκινούσα δυνατά, έχανα μια εβδομάδα και _ένιωθα χαμένη_ στην επιστροφή",
-     "το tip μου: με μια εφαρμογή τρεξίματος όπως η Atala, _γράφω στον προπονητή μου_ όταν η εβδομάδα με ζορίζει"
-    ],
-    "appli": "Atala : AI Running Coach",
-    "sous": "Reach your running goals",
-    "legende": "η εφαρμογή:"
+    "appli": "Calyra",
+    "sous": "Calorie tracker by photo",
+    "legende": "the app:",
+    "carte": {
+     "calories": "Calories",
+     "proteines": "Protein",
+     "lipides": "Fat",
+     "glucides": "Carbs"
+    }
    }
   },
   {
@@ -492,5 +432,6 @@
     "chute": "το κρεβάτι είναι _για ύπνο_"
    }
   }
- ]
+ ],
+ "calyra": "V5"
 }

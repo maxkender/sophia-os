@@ -29,16 +29,16 @@
   "titre": "save a prayer",
   "url": "https://www.tiktok.com/music/save-a-prayer-7676605388539693838"
  },
- "notes": "Full test (boîte vide). Famille « N habitudes wellness en une semaine » de @healthy_with_emma6 (12,3 k ; 167,9 k pour son post le plus vu), sujet : la concentration. 7 slides, Atala en 5e, texte selon placement_atala (un seul argument : la semaine complète ; « a running coach app like Atala » ; sans « AI »). Faits vérifiés : passer d'une tâche à l'autre coûte du temps à chaque changement (Rubinstein, Meyer et Evans, Journal of Experimental Psychology: Human Perception and Performance 2001) ; une marche dans la nature améliore l'attention par rapport à une marche en ville (Berman, Jonides et Kaplan, Psychological Science 2008). Photos : banque de l'OS ; Atala : 11df0084 (champ au coucher du soleil).",
+ "notes": "Full test (boîte vide). Famille « N habitudes wellness en une semaine » de @healthy_with_emma6 (12,3 k ; 167,9 k pour son post le plus vu), sujet : la concentration. 7 slides, Atala en 5e, texte selon placement_atala (un seul argument : la semaine complète ; « a running coach app like Atala » ; sans « AI »). Faits vérifiés : passer d'une tâche à l'autre coûte du temps à chaque changement (Rubinstein, Meyer et Evans, Journal of Experimental Psychology: Human Perception and Performance 2001) ; une marche dans la nature améliore l'attention par rapport à une marche en ville (Berman, Jonides et Kaplan, Psychological Science 2008). Photos : banque de l'OS ; Atala : 11df0084 (champ au coucher du soleil). 01/12 : Atala en pause (29/11), le podz sert Calyra (ordre d'Adrien, pods/CALYRA.md) : la slide d'appli devient la slide Calyra (variante V4, photo de repas repas-18.jpg, la vraie carte calories et macros de l'appli posée dessus).",
  "banque": {
   "images/banque/fo-couv-a.jpg": "0584e674-a08d-4455-bed9-1659eb00e93b",
   "images/banque/fo-couv-b.jpg": "02b9abc1-af8d-466b-bd49-6e150c7844de",
   "images/banque/fo-tache.jpg": "05a7020e-cfcd-4824-b57b-bd31d3869ce5",
   "images/banque/fo-marche.jpg": "32278754-ae7b-4bba-a5ca-119c8227828f",
   "images/banque/fo-main.jpg": "043c0a64-75cd-48f2-bb30-e1c22ff4678e",
-  "images/banque/fo-course.jpg": "11df0084-f299-405b-8ae6-d3aaac7f581c",
   "images/banque/fo-calme.jpg": "04ae1908-9514-4726-a479-c32df5e2af90",
-  "images/banque/fo-fin.jpg": "0d90650e-08f4-4c83-9a8e-0f392d46d7af"
+  "images/banque/fo-fin.jpg": "0d90650e-08f4-4c83-9a8e-0f392d46d7af",
+  "images/banque/repas-18.jpg": "5d1a994e-c581-4f46-bc48-a866315a1a9e"
  },
  "slides": [
   {
@@ -278,84 +278,24 @@
    }
   },
   {
-   "type": "atala",
-   "photo": "images/banque/fo-course.jpg",
+   "type": "calyra",
+   "photo": "images/banque/repas-18.jpg",
    "en": {
-    "titre": "run _on busy weeks_",
-    "intro": "running is my reset _between deadlines_",
+    "titre": "lose weight _without starving_",
+    "intro": "a deficit is just knowing _what's on your plate_",
     "paragraphes": [
-     "in busy weeks i never knew when to fit my runs, so _i skipped them all_",
-     "my tip: a running coach app like Atala plans _your whole week_, so the runs just fit in"
+     "i lost weight when i finally _knew what i was eating_, not by eating less and less",
+     "my tip: the Calyra app estimates _my calories_ from a photo, so i keep eating real meals"
     ],
-    "appli": "Atala : AI Running Coach",
-    "sous": "Reach your running goals",
-    "legende": "the app:"
-   },
-   "fr": {
-    "titre": "cours _même débordée_",
-    "intro": "courir, mon reset _entre deux deadlines_",
-    "paragraphes": [
-     "en semaine chargée je savais jamais où caser mes runs, donc _je zappais tout_",
-     "mon tip : une appli de coaching running comme Atala cale _toute ta semaine_, tes runs y rentrent"
-    ],
-    "appli": "Atala : AI Running Coach",
-    "sous": "Reach your running goals",
-    "legende": "l'appli :"
-   },
-   "de": {
-    "titre": "lauf _trotz stress_",
-    "intro": "laufen ist mein reset _zwischen deadlines_",
-    "paragraphes": [
-     "in vollen wochen wusste ich nie, wann ich laufen soll, also _ließ ich alles aus_",
-     "mein tipp: eine lauf-coach-app wie Atala plant _deine ganze woche_, so passen läufe einfach rein"
-    ],
-    "appli": "Atala : AI Running Coach",
-    "sous": "Reach your running goals",
-    "legende": "die app:"
-   },
-   "it": {
-    "titre": "corri _sotto stress_",
-    "intro": "correre è il mio reset _tra le scadenze_",
-    "paragraphes": [
-     "nelle settimane piene non sapevo mai quando correre, così _saltavo tutto_",
-     "il mio consiglio: un'app coach per la corsa come Atala organizza _l'intera settimana_, corse incluse"
-    ],
-    "appli": "Atala : AI Running Coach",
-    "sous": "Reach your running goals",
-    "legende": "l'app:"
-   },
-   "hu": {
-    "titre": "fuss _sűrű heteken_",
-    "intro": "a futás a resetem _két határidő között_",
-    "paragraphes": [
-     "sűrű heteken sosem tudtam, mikor fussak, így _mindet kihagytam_",
-     "a tippem: egy futóedző app, mint az Atala, kirakja _az egész heted_, így a futások csak beférnek"
-    ],
-    "appli": "Atala : AI Running Coach",
-    "sous": "Reach your running goals",
-    "legende": "az app:"
-   },
-   "ro": {
-    "titre": "aleargă _și-n stres_",
-    "intro": "alergarea e resetul meu _între deadline-uri_",
-    "paragraphes": [
-     "în săptămânile pline nu știam când să alerg, așa că _le săream pe toate_",
-     "sfatul meu: o aplicație de running coach ca Atala îți face _toată săptămâna_, alergările intră"
-    ],
-    "appli": "Atala : AI Running Coach",
-    "sous": "Reach your running goals",
-    "legende": "aplicația:"
-   },
-   "el": {
-    "titre": "τρέξε _και με άγχος_",
-    "intro": "τρέχω για reset _ανάμεσα σε deadlines_",
-    "paragraphes": [
-     "τις φορτωμένες βδομάδες δεν ήξερα πότε να τρέξω, κι _έχανα όλα τα τρεξίματα_",
-     "το tip μου: μια εφαρμογή προπονητή όπως η Atala στήνει _όλη σου τη βδομάδα_, όλα χωράνε"
-    ],
-    "appli": "Atala : AI Running Coach",
-    "sous": "Reach your running goals",
-    "legende": "η εφαρμογή:"
+    "appli": "Calyra",
+    "sous": "Calorie tracker by photo",
+    "legende": "the app:",
+    "carte": {
+     "calories": "Calories",
+     "proteines": "Protein",
+     "lipides": "Fat",
+     "glucides": "Carbs"
+    }
    }
   },
   {
@@ -492,5 +432,6 @@
     "chute": "η ξεκούραση _είναι δουλειά_"
    }
   }
- ]
+ ],
+ "calyra": "V4"
 }

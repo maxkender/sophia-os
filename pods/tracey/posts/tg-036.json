@@ -331,6 +331,33 @@
      "_μικρό tip_: η εφαρμογή calyra εκτιμά θερμίδες και πρωτεΐνη από μία φωτό του πιάτου μου"
     ],
     "chute": "μετράει ακόμα και ένα avocado toast με αυγά"
+   },
+   "tr": {
+    "nom": "sipariş yerine yemek yapıyorsun",
+    "accroche": "mutfağın _artık_ _senin_",
+    "colonne": [
+     "sonunda bir tarifi takip edecek odağın var ve ne yediğini biliyorsun",
+     "_ipucu_: calyra uygulaması tabağımın tek fotoğrafından kalori ve proteini tahmin ediyor"
+    ],
+    "chute": "yumurtalı avokado tost bile sayılır"
+   },
+   "lv": {
+    "nom": "gatavo biežāk, nekā pasūti",
+    "accroche": "virtuve _jūtas_ _tava_",
+    "colonne": [
+     "beidzot tev ir fokuss sekot receptei, un tu zini, ko ēd",
+     "_padoms_: lietotne calyra novērtē kalorijas un olbaltumvielas no viena šķīvja foto"
+    ],
+    "chute": "pat avokado grauzdiņš ar olām skaitās"
+   },
+   "cs": {
+    "nom": "vaříš víc, než objednáváš",
+    "accroche": "tvoje kuchyň _je_ _tvoje_",
+    "colonne": [
+     "konečně máš soustředění na recept a víš, co jíš",
+     "_tip_: aplikace calyra odhadne kalorie a bílkoviny z jedné fotky mého talíře"
+    ],
+    "chute": "i avokádový toast s vajíčky se počítá"
    }
   },
   {

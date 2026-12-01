@@ -326,6 +326,33 @@
      "_μικρό tip_: η εφαρμογή calyra εκτιμά θερμίδες και πρωτεΐνη από μία φωτό του πιάτου μου"
     ],
     "chute": "το κινητό σε άλλο δωμάτιο, φάε αργά"
+   },
+   "tr": {
+    "nom": "ekransız yemek",
+    "accroche": "sadece sen ve _kasen_",
+    "colonne": [
+     "girdisi olmayan bir öğün, beyninin neredeyse hiç almadığı on dakikalık bir dinlenme",
+     "_ipucu_: calyra uygulaması tabağımın tek fotoğrafından kalori ve proteini tahmin ediyor"
+    ],
+    "chute": "telefon başka odada, yavaş ye, tadını fark et"
+   },
+   "lv": {
+    "nom": "ēšana bez ekrāna",
+    "accroche": "tikai tu un _tava_ _bļoda_",
+    "colonne": [
+     "maltīte bez ievades ir desmit minūtes atpūtas, ko prāts gandrīz nekad nesaņem",
+     "_padoms_: lietotne calyra novērtē kalorijas un olbaltumvielas no viena šķīvja foto"
+    ],
+    "chute": "telefons citā istabā, ēd lēni, pamani garšu"
+   },
+   "cs": {
+    "nom": "jídlo bez obrazovky",
+    "accroche": "jen ty a _tvoje_ _miska_",
+    "colonne": [
+     "jídlo bez vstupů je deset minut odpočinku, které mozek skoro nikdy nedostane",
+     "_tip_: aplikace calyra odhadne kalorie a bílkoviny z jedné fotky mého talíře"
+    ],
+    "chute": "telefon v jiné místnosti, jez pomalu, vnímej chuť"
    }
   },
   {

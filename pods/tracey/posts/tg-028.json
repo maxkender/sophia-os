@@ -454,6 +454,33 @@
      "_μικρό tip_: η εφαρμογή calyra εκτιμά θερμίδες και πρωτεΐνη από μία φωτό του πιάτου μου"
     ],
     "chute": "ξεκίνα από την πρωτεΐνη, είναι το πιο εύκολο"
+   },
+   "tr": {
+    "nom": "beslenmeyi öğrenmek",
+    "accroche": "yemeğinde _gerçekte_ ne var",
+    "colonne": [
+     "her öğün bilmediğin bir bilgiye dönüşür ve öğrenmeyi seven beyin günlük bilgiye bayılır",
+     "_ipucu_: calyra uygulaması tabağımın tek fotoğrafından kalori ve proteini tahmin ediyor"
+    ],
+    "chute": "proteinle başla, fark etmesi en kolayı o"
+   },
+   "lv": {
+    "nom": "uztura apgūšana",
+    "accroche": "kas _patiesībā_ ir tavā ēdienā",
+    "colonne": [
+     "katra maltīte kļūst par faktu, ko nezināji, un zinātkārs prāts mīl ikdienas faktu",
+     "_padoms_: lietotne calyra novērtē kalorijas un olbaltumvielas no viena šķīvja foto"
+    ],
+    "chute": "sāc ar olbaltumvielām, tās pamanīt ir visvieglāk"
+   },
+   "cs": {
+    "nom": "učit se o výživě",
+    "accroche": "co je ve tvém jídle _doopravdy_",
+    "colonne": [
+     "z každého jídla je nový fakt a zvídavý mozek miluje denní fakt",
+     "_tip_: aplikace calyra odhadne kalorie a bílkoviny z jedné fotky mého talíře"
+    ],
+    "chute": "začni bílkovinami, ty se poznají nejsnáz"
    }
   },
   {

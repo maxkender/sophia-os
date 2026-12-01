@@ -270,6 +270,33 @@
      "_μικρό tip_: φωτογραφίζω το πιάτο μου με την εφαρμογή calyra και εκτιμά θερμίδες και μακρο"
     ],
     "chute": "ένα μεγάλο φαγητό, και ο καθένας φέρνει κάτι"
+   },
+   "tr": {
+    "nom": "arkadaşlara yemek yapmak",
+    "accroche": "yemek daveti _hobinin_ _kendisi_",
+    "colonne": [
+     "insanlar artı bir iş, sosyalleşmenin en kolay hali: kimse sessizliği doldurmak zorunda değil",
+     "_ipucu_: tabağımı calyra uygulamasıyla çekiyorum, kalori ve makroları tahmin ediyor"
+    ],
+    "chute": "büyük bir yemek yap, herkes bir yan yemek getirsin"
+   },
+   "lv": {
+    "nom": "gatavot draugiem",
+    "accroche": "vakariņas _ir_ _hobijs_",
+    "colonne": [
+     "cilvēki plus uzdevums ir vieglākā socializēšanās, nevienam nav jāaizpilda klusums",
+     "_padoms_: es nofotografēju šķīvi lietotnē calyra, un tā novērtē kalorijas un makro"
+    ],
+    "chute": "uztaisi vienu lielu ēdienu, lai katrs atnes piedevu"
+   },
+   "cs": {
+    "nom": "vaření pro přátele",
+    "accroche": "večírek _je_ _ten_ _koníček_",
+    "colonne": [
+     "lidi plus úkol je nejsnazší socializace, nikdo nemusí vyplňovat ticho",
+     "_tip_: fotím si talíř v aplikaci calyra a ona odhadne kalorie a makra"
+    ],
+    "chute": "uvař jedno velké jídlo a ať každý přinese přílohu"
    }
   },
   {

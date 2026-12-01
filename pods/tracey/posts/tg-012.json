@@ -270,6 +270,33 @@
      "_μικρό tip_: η εφαρμογή calyra εκτιμά θερμίδες και πρωτεΐνη από μία φωτό του πιάτου μου"
     ],
     "chute": "διάλεξέ τη την κυριακή, αγόρασε μόνο ό,τι θέλει"
+   },
+   "tr": {
+    "nom": "her hafta yeni bir tarif",
+    "accroche": "menün asla _aynı_ _değil_",
+    "colonne": [
+     "hiç yapmadığın bir tarif, beyninin bir akşamda bitirebileceği bir yenilik",
+     "_ipucu_: calyra uygulaması tabağımın tek fotoğrafından kalori ve proteini tahmin ediyor"
+    ],
+    "chute": "pazar günü seç, sadece gerekenleri al"
+   },
+   "lv": {
+    "nom": "jauna recepte katru nedēļu",
+    "accroche": "tava ēdienkarte nekad nav _vienāda_",
+    "colonne": [
+     "vēl negatavota recepte ir jaunums, ko prāts var pabeigt vienā vakarā",
+     "_padoms_: lietotne calyra novērtē kalorijas un olbaltumvielas no viena šķīvja foto"
+    ],
+    "chute": "izvēlies svētdien, pērc tikai to, kas vajadzīgs"
+   },
+   "cs": {
+    "nom": "nový recept každý týden",
+    "accroche": "tvoje menu nikdy není _stejné_",
+    "colonne": [
+     "nikdy nevařený recept je novinka, kterou mozek zvládne dokončit za jeden večer",
+     "_tip_: aplikace calyra odhadne kalorie a bílkoviny z jedné fotky mého talíře"
+    ],
+    "chute": "vyber v neděli, kup jen to, co potřebuje"
    }
   },
   {

@@ -326,6 +326,33 @@
      "_μικρό tip_: η εφαρμογή calyra εκτιμά θερμίδες και πρωτεΐνη από μία φωτό του πιάτου μου"
     ],
     "chute": "γιαούρτι, ξηροί καρποί και λίγο μέλι"
+   },
+   "tr": {
+    "nom": "sıfırlama kahvaltısı",
+    "accroche": "sıfırlama _bir_ _kaşıkla_ başlar",
+    "colonne": [
+     "dağınık birkaç günden sonra basit, gerçek bir kahvaltı yeniden başlamak için en küçük kazanç",
+     "_ipucu_: calyra uygulaması tabağımın tek fotoğrafından kalori ve proteini tahmin ediyor"
+    ],
+    "chute": "yoğurt, kuruyemiş, biraz bal"
+   },
+   "lv": {
+    "nom": "restarta brokastis",
+    "accroche": "restarts sākas _ar_ _karoti_",
+    "colonne": [
+     "vienkāršas, īstas brokastis pēc haotiskām dienām ir mazākā uzvara, no kuras sākt no jauna",
+     "_padoms_: lietotne calyra novērtē kalorijas un olbaltumvielas no viena šķīvja foto"
+    ],
+    "chute": "jogurts, rieksti, nedaudz medus"
+   },
+   "cs": {
+    "nom": "restartovací snídaně",
+    "accroche": "restart začíná _lžící_",
+    "colonne": [
+     "jednoduchá, pořádná snídaně po chaotických dnech je ta nejmenší výhra, od které začít znovu",
+     "_tip_: aplikace calyra odhadne kalorie a bílkoviny z jedné fotky mého talíře"
+    ],
+    "chute": "jogurt, ořechy, trochu medu"
    }
   },
   {

@@ -270,6 +270,33 @@
      "_μικρό tip_: η εφαρμογή calyra εκτιμά θερμίδες και πρωτεΐνη από μία φωτό του πιάτου μου"
     ],
     "chute": "πατάτες, χόρτα και κοτόπουλο σε ένα πιάτο"
+   },
+   "tr": {
+    "nom": "sakin bir geç akşam yemeği",
+    "accroche": "günü _masada_ bitir",
+    "colonne": [
+     "ekransız, yavaş yemek beynine günün gerçekten bittiğini söyler",
+     "_ipucu_: calyra uygulaması tabağımın tek fotoğrafından kalori ve proteini tahmin ediyor"
+    ],
+    "chute": "tek tabakta patates, yeşillik ve tavuk"
+   },
+   "lv": {
+    "nom": "mierīgas vēlās vakariņas",
+    "accroche": "beidz dienu _pie_ _galda_",
+    "colonne": [
+     "lēna ēšana bez ekrāna pasaka prātam, ka diena tiešām ir galā",
+     "_padoms_: lietotne calyra novērtē kalorijas un olbaltumvielas no viena šķīvja foto"
+    ],
+    "chute": "kartupeļi, zaļumi un vista vienā šķīvī"
+   },
+   "cs": {
+    "nom": "klidná pozdní večeře",
+    "accroche": "zakonči den _u_ _stolu_",
+    "colonne": [
+     "pomalé jídlo bez obrazovky řekne mozku, že den opravdu skončil",
+     "_tip_: aplikace calyra odhadne kalorie a bílkoviny z jedné fotky mého talíře"
+    ],
+    "chute": "brambory, zelenina a kuře na jednom talíři"
    }
   },
   {

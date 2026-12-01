@@ -326,6 +326,33 @@
      "_μικρό tip_: η εφαρμογή calyra εκτιμά θερμίδες και πρωτεΐνη από μία φωτό του πιάτου μου"
     ],
     "chute": "γράψε πέντε δείπνα, ψώνισε μία φορά, τέλος"
+   },
+   "tr": {
+    "nom": "haftanın yemeklerini planlamak",
+    "accroche": "pazar _menü_ _günü_",
+    "colonne": [
+     "yemeklerine bir kez karar vermek yoğun günlerden koca bir seçim kategorisini kaldırır",
+     "_ipucu_: calyra uygulaması tabağımın tek fotoğrafından kalori ve proteini tahmin ediyor"
+    ],
+    "chute": "beş akşam yemeği yaz, bir kez alışveriş yap, bitti"
+   },
+   "lv": {
+    "nom": "nedēļas maltīšu plānošana",
+    "accroche": "svētdiena ir _ēdienkartes_ _diena_",
+    "colonne": [
+     "izlemjot maltītes vienreiz, noņem veselu izvēļu kategoriju no aizņemtajām dienām",
+     "_padoms_: lietotne calyra novērtē kalorijas un olbaltumvielas no viena šķīvja foto"
+    ],
+    "chute": "piecas vakariņas uz papīra, viens iepirkums, gatavs"
+   },
+   "cs": {
+    "nom": "plánování jídel na týden",
+    "accroche": "neděle je _den_ _menu_",
+    "colonne": [
+     "rozhodnout o jídlech jednou ubere rušným dnům celou kategorii voleb",
+     "_tip_: aplikace calyra odhadne kalorie a bílkoviny z jedné fotky mého talíře"
+    ],
+    "chute": "napiš pět večeří, nakup jednou, hotovo"
    }
   },
   {

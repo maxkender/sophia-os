@@ -578,6 +578,33 @@
      "_μικρό tip_: η εφαρμογή calyra εκτιμά θερμίδες και πρωτεΐνη από μία φωτό του πιάτου μου"
     ],
     "chute": "ένα ταψί κρέας, ένα λαχανικά, μια κατσαρόλα ρύζι"
+   },
+   "tr": {
+    "nom": "pazar meal prep'i",
+    "accroche": "bir kez pişir, _bütün_ _hafta_ ye",
+    "colonne": [
+     "pazar günü toplu pişirmek, beynin zaten yorgunken beş karar daha az demek",
+     "_ipucu_: calyra uygulaması tabağımın tek fotoğrafından kalori ve proteini tahmin ediyor"
+    ],
+    "chute": "bir tepsi et, bir tepsi sebze, bir tencere tahıl"
+   },
+   "lv": {
+    "nom": "svētdienas maltīšu sagatavošana",
+    "accroche": "gatavo vienreiz, _ēd_ _visu_ _nedēļu_",
+    "colonne": [
+     "svētdienas porcija nozīmē par pieciem lēmumiem mazāk dienās, kad prāts jau ir noguris",
+     "_padoms_: lietotne calyra novērtē kalorijas un olbaltumvielas no viena šķīvja foto"
+    ],
+    "chute": "panna gaļas, panna dārzeņu, katls graudu"
+   },
+   "cs": {
+    "nom": "nedělní meal prep",
+    "accroche": "uvař jednou, _jez_ _celý_ _týden_",
+    "colonne": [
+     "nedělní várka znamená o pět rozhodnutí méně ve dnech, kdy je mozek už unavený",
+     "_tip_: aplikace calyra odhadne kalorie a bílkoviny z jedné fotky mého talíře"
+    ],
+    "chute": "plech masa, plech zeleniny, hrnec obilovin"
    }
   },
   {

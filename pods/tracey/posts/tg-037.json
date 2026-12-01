@@ -326,6 +326,33 @@
      "_μικρό tip_: φωτογραφίζω το πιάτο μου με την εφαρμογή calyra και εκτιμά θερμίδες και μακρο"
     ],
     "chute": "ένα μπολ σε δέκα λεπτά, μακριά από την οθόνη"
+   },
+   "tr": {
+    "nom": "gerçek bir öğle yemeği",
+    "accroche": "_masanda_ cips değil",
+    "colonne": [
+     "proteinli bir öğün enerjini öğleden sonra fırlayıp çökmek yerine dengede tutar",
+     "_ipucu_: tabağımı calyra uygulamasıyla çekiyorum, kalori ve makroları tahmin ediyor"
+    ],
+    "chute": "ekrandan uzakta on dakikada yiyebileceğin bir kase"
+   },
+   "lv": {
+    "nom": "īstas pusdienas",
+    "accroche": "nevis čipsi _pie_ _galda_",
+    "colonne": [
+     "maltīte ar olbaltumvielām notur enerģiju vienmērīgu, nevis lēcienos un kritienos pēcpusdienā",
+     "_padoms_: es nofotografēju šķīvi lietotnē calyra, un tā novērtē kalorijas un makro"
+    ],
+    "chute": "bļoda, ko apēd desmit minūtēs prom no ekrāna"
+   },
+   "cs": {
+    "nom": "pořádný oběd",
+    "accroche": "ne chipsy _u_ _stolu_",
+    "colonne": [
+     "jídlo s bílkovinami drží energii v klidu místo výkyvů a pádu odpoledne",
+     "_tip_: fotím si talíř v aplikaci calyra a ona odhadne kalorie a makra"
+    ],
+    "chute": "miska, kterou sníš za deset minut mimo obrazovku"
    }
   },
   {

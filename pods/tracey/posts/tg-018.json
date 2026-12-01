@@ -270,6 +270,33 @@
      "_μικρό tip_: η εφαρμογή calyra εκτιμά θερμίδες και πρωτεΐνη από μία φωτό του πιάτου μου"
     ],
     "chute": "γιαούρτι, μούρα, chia, έτοιμο σε δύο λεπτά"
+   },
+   "tr": {
+    "nom": "proteinli kahvaltı",
+    "accroche": "_çökmeyen_ bir sabah",
+    "colonne": [
+     "erken protein seni daha uzun tok tutar, öğlene kadar kahve ve iradeyle yaşamazsın",
+     "_ipucu_: calyra uygulaması tabağımın tek fotoğrafından kalori ve proteini tahmin ediyor"
+    ],
+    "chute": "süzme yoğurt, meyve, chia, iki dakikada hazır"
+   },
+   "lv": {
+    "nom": "olbaltumvielu brokastis",
+    "accroche": "rīts, kas _nesabrūk_",
+    "colonne": [
+     "agra olbaltumviela ilgāk uztur sātu, tāpēc pusdienlaikā nedzīvo uz kafijas un gribasspēka",
+     "_padoms_: lietotne calyra novērtē kalorijas un olbaltumvielas no viena šķīvja foto"
+    ],
+    "chute": "grieķu jogurts, ogas, čia, gatavs divās minūtēs"
+   },
+   "cs": {
+    "nom": "bílkovinová snídaně",
+    "accroche": "ráno, které _nespadne_",
+    "colonne": [
+     "bílkoviny brzy ráno zasytí na déle, takže v poledne nejedeš na kafe a vůli",
+     "_tip_: aplikace calyra odhadne kalorie a bílkoviny z jedné fotky mého talíře"
+    ],
+    "chute": "řecký jogurt, ovoce, chia, hotovo za dvě minuty"
    }
   },
   {

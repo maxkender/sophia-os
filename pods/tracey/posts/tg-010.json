@@ -270,6 +270,33 @@
      "_μικρό tip_: η εφαρμογή calyra εκτιμά θερμίδες και πρωτεΐνη από μία φωτό του πιάτου μου"
     ],
     "chute": "ένα τηγάνι, ένα πιάτο, ένα podcast αν θες"
+   },
+   "tr": {
+    "nom": "kendine yemek yapmak",
+    "accroche": "_kendinle_ bir akşam yemeği",
+    "colonne": [
+     "tek başına yemek yapmak sessiz bir odak zamanı: kimse konuşmaz, net sonu olan tek bir iş",
+     "_ipucu_: calyra uygulaması tabağımın tek fotoğrafından kalori ve proteini tahmin ediyor"
+    ],
+    "chute": "bir tava, bir tabak, istersen bir podcast"
+   },
+   "lv": {
+    "nom": "gatavot tikai sev",
+    "accroche": "vakariņu randiņš _ar_ _sevi_",
+    "colonne": [
+     "gatavot vienatnē ir kluss fokusa laiks: neviens nerunā, viens uzdevums ar skaidrām beigām",
+     "_padoms_: lietotne calyra novērtē kalorijas un olbaltumvielas no viena šķīvja foto"
+    ],
+    "chute": "viena panna, viens šķīvis, ja gribi, podkāsts"
+   },
+   "cs": {
+    "nom": "vařit jen pro sebe",
+    "accroche": "večeře jen _pro_ _tebe_",
+    "colonne": [
+     "vaření o samotě je tichý čas soustředění: nikdo nemluví, jeden úkol s jasným koncem",
+     "_tip_: aplikace calyra odhadne kalorie a bílkoviny z jedné fotky mého talíře"
+    ],
+    "chute": "jedna pánev, jeden talíř, klidně podcast"
    }
   },
   {

@@ -270,6 +270,33 @@
      "_μικρό tip_: φωτογραφίζω το πιάτο μου με την εφαρμογή calyra και εκτιμά θερμίδες και μακρο"
     ],
     "chute": "γράψε τη μαντεψιά, μετά σύγκρινε"
+   },
+   "tr": {
+    "nom": "tabağını tahmin etmek",
+    "accroche": "_günde_ _üç_ _kez_ oynadığın oyun",
+    "colonne": [
+     "kontrol etmeden önce proteini tahmin et: anında geri bildirim sıkılan beynin tam sevdiği şey",
+     "_ipucu_: tabağımı calyra uygulamasıyla çekiyorum, kalori ve makroları tahmin ediyor"
+    ],
+    "chute": "tahminini yaz, sonra karşılaştır"
+   },
+   "lv": {
+    "nom": "minēt savu šķīvi",
+    "accroche": "spēle _trīs_ _reizes_ _dienā_",
+    "colonne": [
+     "uzmini olbaltumvielas pirms pārbaudes: tūlītēja atbilde ir tieši tas, ko garlaikots prāts mīl",
+     "_padoms_: es nofotografēju šķīvi lietotnē calyra, un tā novērtē kalorijas un makro"
+    ],
+    "chute": "pieraksti minējumu, tad salīdzini"
+   },
+   "cs": {
+    "nom": "hádání talíře",
+    "accroche": "hra _třikrát_ _denně_",
+    "colonne": [
+     "odhadni bílkoviny, než to zkontroluješ: okamžitá odezva je přesně to, co znuděný mozek miluje",
+     "_tip_: fotím si talíř v aplikaci calyra a ona odhadne kalorie a makra"
+    ],
+    "chute": "napiš si tip, pak porovnej"
    }
   },
   {

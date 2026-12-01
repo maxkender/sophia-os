@@ -326,6 +326,33 @@
      "_μικρό tip_: η εφαρμογή calyra εκτιμά θερμίδες και πρωτεΐνη από μία φωτό του πιάτου μου"
     ],
     "chute": "μαγείρεψε την κυριακή, μοίρασε σε τέσσερα δοχεία"
+   },
+   "tr": {
+    "nom": "meal prep",
+    "accroche": "gelecekteki sen _teşekkür_ _eder_",
+    "colonne": [
+     "zaten pişmiş yemek, seninle düzgün bir gün arasındaki bir engel daha az",
+     "_ipucu_: calyra uygulaması tabağımın tek fotoğrafından kalori ve proteini tahmin ediyor"
+    ],
+    "chute": "pazar pişir, dört kaba böl"
+   },
+   "lv": {
+    "nom": "maltīšu sagatavošana",
+    "accroche": "nākotnes tu _saka_ _paldies_",
+    "colonne": [
+     "jau pagatavots ēdiens ir par vienu šķērsli mazāk starp tevi un labu dienu",
+     "_padoms_: lietotne calyra novērtē kalorijas un olbaltumvielas no viena šķīvja foto"
+    ],
+    "chute": "gatavo svētdien, sadali četrās kastītēs"
+   },
+   "cs": {
+    "nom": "meal prep",
+    "accroche": "budoucí ty _řekne_ _díky_",
+    "colonne": [
+     "už uvařené jídlo je o jednu překážku méně mezi tebou a slušným dnem",
+     "_tip_: aplikace calyra odhadne kalorie a bílkoviny z jedné fotky mého talíře"
+    ],
+    "chute": "uvař v neděli, rozděl do čtyř krabiček"
    }
   },
   {

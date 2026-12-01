@@ -4557,6 +4557,7 @@ export const en = {
       filtrePhase: "Phase",
       filtreLangue: "Language",
       filtreLabel: "Label",
+      filtreCompteCree: "Account created",
       filtreTous: "All",
       filtreWarmup: "Warmup account",
       createursFiltres: "Filtered creators",

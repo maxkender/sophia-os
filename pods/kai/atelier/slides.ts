@@ -59,6 +59,13 @@ export type Zone = {
   ecart?: number;
   /** `pastille` : « bebas » pour ses pastilles en capitales condensées (« HIGH-SALT FOODS ») ; Barlow sinon. */
   police?: "bebas";
+  /** `entete` : ligne de base imposée (repère 1440), sur une ligne. */
+  base?: number;
+  /** `entete` : épaisseur du soulignement (10 par défaut) ; `souligne: false` pour aucun. */
+  epais?: number;
+  souligne?: boolean;
+  /** `entete` : son trait de séparation gris qui passe sous l'en-tête (y, épaisseur, gris), redessiné autour du texte. */
+  trait?: { y: number; h: number; gris: number };
 };
 export type TexteCalyra = { calories: string; proteines: string; lipides: string; glucides: string };
 export type Slide = { image: string; zones: Zone[]; [langue: string]: unknown };
@@ -407,20 +414,34 @@ export async function rendreSlide(post: Post, s: Slide, langue: string): Promise
       r.lignes.forEach((ln, i) => ecrireLigne(ctx, ln, cx, y0 + i * pasL, NOIR, "centre", x));
       ctx.restore();
     } else if (z.type === "entete") {
-      const r = ajuste(ctx, POLICE.entete, texte.toUpperCase(), z.taille ?? 138, l - 40, h - 30, 0.95, 2, `${ou} ${z.id}`);
+      // `base` : la ligne de base imposée (une ligne) ; sinon 30 px au-dessus du bas de la boîte.
+      const r = z.base
+        ? ajuste(ctx, POLICE.entete, texte.toUpperCase(), z.taille ?? 138, l - 40, 10_000, 0.95, 1, `${ou} ${z.id}`)
+        : ajuste(ctx, POLICE.entete, texte.toUpperCase(), z.taille ?? 138, l - 40, h - 30, 0.95, 2, `${ou} ${z.id}`);
       police(ctx, POLICE.entete, r.taille);
       const pasL = r.taille * 0.95;
-      const base = y + h - 30 - (r.lignes.length - 1) * pasL;
+      const base = z.base ?? y + h - 30 - (r.lignes.length - 1) * pasL;
       r.lignes.forEach((ln, i) => ecrireLigne(ctx, ln, cx, base + i * pasL, NOIR, "centre", x));
-      // Le soulignement de la dernière ligne : rouge sous ses mots en rouge, noir sous les autres.
       const der = morceaux(r.lignes.at(-1)!);
-      let ux = cx - largeurLigne(ctx, der) / 2;
-      const uy = base + (r.lignes.length - 1) * pasL + (z.ecart ?? 10);
-      for (const p of der) {
-        const w = ctx.measureText(p.t).width;
-        ctx.fillStyle = p.rouge ? ROUGE : NOIR;
-        ctx.fillRect(ux, uy, w, 10);
-        ux += w;
+      const lw = largeurLigne(ctx, der);
+      if (z.souligne !== false) {
+        // Le soulignement de la dernière ligne : rouge sous ses mots en rouge, noir sous les autres.
+        let ux = cx - lw / 2;
+        const uy = base + (r.lignes.length - 1) * pasL + (z.ecart ?? 10);
+        for (const p of der) {
+          const w = ctx.measureText(p.t).width;
+          ctx.fillStyle = p.rouge ? ROUGE : NOIR;
+          ctx.fillRect(ux, uy, w, z.epais ?? 10);
+          ux += w;
+        }
+      }
+      // Son trait de séparation gris, que l'en-tête interrompt : redessiné de part et d'autre.
+      if (z.trait) {
+        const v = z.trait.gris;
+        ctx.fillStyle = `rgb(${v},${v},${v})`;
+        const g0 = cx - lw / 2 - 6, d0 = cx + lw / 2 + 6;
+        if (g0 > x) ctx.fillRect(x, z.trait.y, g0 - x, z.trait.h);
+        if (d0 < x + l) ctx.fillRect(d0, z.trait.y, x + l - d0, z.trait.h);
       }
     } else if (z.type === "pastille") {
       const ph = Math.min(76, h - 6);

@@ -14,6 +14,10 @@
 // - `pastille` : la pastille rouge (#A52934) et son texte blanc en Barlow 600 ;
 // - `legende` : la légende noire centrée en Poppins 500 ;
 // - `texte` : un texte libre (Poppins), aligné à gauche ou centré ;
+// - `titre` : le titre d'une astuce numérotée (« 2 . Vaseline for Eyes »), en
+//   Roboto, ombré, sur une ligne (son gabarit « astuces numérotées ✗ / ✓ ») ;
+// - `conseil` : son explication (« Helps lock in moisture… ») ou son texte à
+//   côté de la case d'appli, en Open Sans 600 espacé, centré ;
 // - `calyra` : SA case d'appli (LooksLab, Skinmaxx…), effacée, devient la case
 //   Calyra : la vraie carte calories et macros de l'appli (libellés dans la
 //   langue) et son logo, avec son nom dessous, comme il pose le leur ;
@@ -41,7 +45,7 @@ export const LOGO_CALYRA = "assets/calyra/logo.png";
 
 export type Zone = {
   id: string;
-  type: "couverture" | "entete" | "pastille" | "legende" | "texte" | "calyra" | "efface" | "flou";
+  type: "couverture" | "entete" | "pastille" | "legende" | "texte" | "titre" | "conseil" | "calyra" | "efface" | "flou";
   /** x, y, largeur, hauteur, dans sa slide (1440 × 1800). */
   box: [number, number, number, number];
   /** Taille de police de départ (repère 1440) ; sinon celle du type. */
@@ -49,6 +53,8 @@ export type Zone = {
   align?: "centre" | "gauche";
   /** Largeur mini de la pastille (la sienne fait 460). */
   largeur?: number;
+  /** `conseil` : nombre de lignes maximal (2 par défaut). */
+  lignes?: number;
 };
 export type TexteCalyra = { calories: string; proteines: string; lipides: string; glucides: string };
 export type Slide = { image: string; zones: Zone[]; [langue: string]: unknown };
@@ -71,7 +77,7 @@ export type Post = {
 export function lirePost(id: string): Post {
   return JSON.parse(readFileSync(join(RACINE, "posts", `${id}.json`), "utf8")) as Post;
 }
-const AVEC_TEXTE = new Set(["couverture", "entete", "pastille", "legende", "texte"]);
+const AVEC_TEXTE = new Set(["couverture", "entete", "pastille", "legende", "texte", "titre", "conseil"]);
 type Textes = Record<string, string> & { carte?: TexteCalyra };
 export const textes = (s: Slide, langue: string) => s[langue] as Textes | undefined;
 /** Une langue est complète quand chaque zone a son texte (et la carte Calyra ses 4 libellés). */
@@ -382,9 +388,12 @@ export async function rendreSlide(post: Post, s: Slide, langue: string): Promise
     if (typeof texte !== "string" || !texte.trim()) throw new Error(`${ou} : texte manquant pour la zone ${z.id}`);
     const cx = x + l / 2;
     if (z.type === "couverture") {
-      const r = ajuste(ctx, POLICE.couverture, texte.toUpperCase(), z.taille ?? 200, l, h, 0.97, 4, `${ou} ${z.id}`);
+      // Son interligne serré (0,97) ; plus large quand une capitale porte un accent
+      // (Ă, Š, İ, Ç…), sinon l'accent touche la ligne d'au-dessus.
+      const pas = /[^\x00-\x7F]/.test(texte.replace(/[{}]/g, "")) ? 1.2 : 0.97;
+      const r = ajuste(ctx, POLICE.couverture, texte.toUpperCase(), z.taille ?? 200, l, h, pas, 4, `${ou} ${z.id}`);
       police(ctx, POLICE.couverture, r.taille);
-      const pasL = r.taille * 0.97;
+      const pasL = r.taille * pas;
       const y0 = y + (h - r.lignes.length * pasL) / 2 + r.taille * 0.83;
       ctx.save();
       ctx.shadowColor = "rgba(0,0,0,0.28)";
@@ -421,6 +430,35 @@ export async function rendreSlide(post: Post, s: Slide, langue: string): Promise
       ctx.fill();
       ctx.fillStyle = "#FFFFFF";
       ctx.fillText(r.lignes[0], cx - tw / 2, py + ph / 2 + r.taille * 0.35);
+    } else if (z.type === "titre") {
+      // Une ligne, le haut des capitales à 12 px du haut de la boîte, comme les siennes.
+      const r = ajuste(ctx, POLICE.titre, texte, z.taille ?? 130, l, h, 1, 1, `${ou} ${z.id}`);
+      police(ctx, POLICE.titre, r.taille);
+      ctx.save();
+      ctx.shadowColor = "rgba(0,0,0,0.30)";
+      ctx.shadowBlur = 5;
+      ctx.shadowOffsetX = 3;
+      ctx.shadowOffsetY = 4;
+      ecrireLigne(ctx, r.lignes[0], cx, y + 12 + r.taille * 0.711, NOIR, "centre", x);
+      ctx.restore();
+    } else if (z.type === "conseil") {
+      const esp = (t: number) => `${(t * 0.06).toFixed(1)}px`;
+      const max = z.lignes ?? 2;
+      const depart = z.taille ?? 55;
+      let r: { taille: number; lignes: string[] } | undefined;
+      for (let t = depart; t >= depart * 0.75 && !r; t -= 1) {
+        police(ctx, POLICE.conseil, t);
+        ctx.letterSpacing = esp(t);
+        const ls = coupe(ctx, texte, l);
+        if (ls.length <= max && ls.every((x) => ctx.measureText(x.replace(/[{}]/g, "")).width <= l) && ls.length * t * 1.36 <= h + t * 0.36) r = { taille: t, lignes: ls };
+      }
+      if (!r) throw new Error(`${ou} ${z.id} : « ${texte} » ne tient pas dans sa zone (${l} × ${h}) en ${max} lignes`);
+      police(ctx, POLICE.conseil, r.taille);
+      ctx.letterSpacing = esp(r.taille);
+      const pasL = r.taille * 1.36;
+      const y0 = y + (h - r.lignes.length * pasL) / 2 + r.taille * 1.0;
+      r.lignes.forEach((ln, i) => ecrireLigne(ctx, ln, cx, y0 + i * pasL, NOIR, "centre", x));
+      ctx.letterSpacing = "0px";
     } else {
       // legende, texte
       const align = z.align ?? "centre";

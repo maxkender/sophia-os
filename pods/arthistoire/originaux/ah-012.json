@@ -1,0 +1,61 @@
+{
+  "source_id": "ah-012",
+  "type_bleo": "full_test",
+  "titre": "Un portrait d'enfant plein de couleurs. Mais regardez bien les chats. 🐈‍⬛ #art #histoire #peinture #goya",
+  "musique_titre": "Van Gogh",
+  "musique_url": "https://www.tiktok.com/music/van-gogh-6925913364229163009",
+  "inspirations": [
+    "1caf3295-4d52-449c-9d0f-174e5c75a123"
+  ],
+  "notes": "Full test, format « un tableau, une histoire » (modèle : 1caf3295). Tableau : Manuel Osorio Manrique de Zúñiga, Goya, 1787-88, The Met 49.7.41, objet 436545, domaine public. Faits (Wikipédia en « Manuel Osorio Manrique de Zúñiga ») : commandé par son père, le comte d'Altamira ; Manuel, son plus jeune fils, né en avril 1784, mort à huit ans le 12 juin 1792 ; peint vers trois ou quatre ans ; une pie apprivoisée tenue par une ficelle, la carte de visite de Goya dans le bec ; une cage d'oiseaux ; trois chats fixent la pie ; analyses : les oiseaux en cage symboliseraient l'âme innocente, les chats une force mauvaise (« may », présenté comme une lecture). Accroches écartées : « IL N'A QUE 4 ANS ET POURTANT ... », « REGARDEZ LES CHATS ».",
+  "slides": [
+    {
+      "position": 1,
+      "media_id": "66f8a026",
+      "texte_overlay": "CE N'EST PAS\nUN SIMPLE PORTRAIT D'ENFANT",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7611667019158539552/1.jpg"
+    },
+    {
+      "position": 2,
+      "media_id": "b19b67f2",
+      "texte_overlay": "Madrid, vers 1788.\nManuel, le plus jeune fils\ndu comte d'Altamira.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7611667019158539552/2.jpg"
+    },
+    {
+      "position": 3,
+      "media_id": "4999e0b6",
+      "texte_overlay": "Au bout de sa ficelle,\nune pie apprivoisée.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7611667019158539552/3.jpg"
+    },
+    {
+      "position": 4,
+      "media_id": "b66ea029",
+      "texte_overlay": "Dans son bec :\nla carte de visite de Goya.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7611667019158539552/4.jpg"
+    },
+    {
+      "position": 5,
+      "media_id": "76f0f3d7",
+      "texte_overlay": "Derrière, trois chats\nfixent l'oiseau sans bouger.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7611667019158539552/5.jpg"
+    },
+    {
+      "position": 6,
+      "media_id": "e3e88958",
+      "texte_overlay": "À côté, des oiseaux en cage.\nCertains y voient l'innocence,\nguettée par le danger.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7611667019158539552/6.jpg"
+    },
+    {
+      "position": 7,
+      "media_id": "06ac674f",
+      "texte_overlay": "Manuel est mort en 1792.\nIl avait 8 ans.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7611667019158539552/7.jpg"
+    },
+    {
+      "position": 8,
+      "media_id": "574302e7",
+      "texte_overlay": "Manuel Osorio Manrique de Zúñiga\nFrancisco de Goya\nvers 1788",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7611667019158539552/12.jpg"
+    }
+  ]
+}

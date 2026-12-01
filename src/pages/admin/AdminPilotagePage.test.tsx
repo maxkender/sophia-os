@@ -1,4 +1,4 @@
-import { fireEvent, render, screen, within } from "@testing-library/react";
+import { fireEvent, render, screen, waitFor, within } from "@testing-library/react";
 import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
 import { MemoryRouter } from "react-router-dom";
 import { describe, expect, it, vi } from "vitest";
@@ -47,6 +47,12 @@ const DASH: PilotageDashboard = {
 
 vi.mock("@/features/moteur/api", () => ({
   chargerPilotageDashboard: async () => DASH,
+  chargerTopPostsVeilleApplication: async (id: string) =>
+    id === "app-sophia"
+      ? [{ id: "p2", titre: "Stoic rules", handle: "lea", vues: 12_300, publie_url: null, compte_id: "c4", application_id: "app-sophia" }]
+      : [],
+  chargerVuesParJourApplication: async (id: string) =>
+    id === "app-sophia" ? [{ jour: "2026-10-22", vues: 40, posts: 2, comptes: 1, provisoire: false }] : [],
   compterContestationsAVerifier: async () => 1,
   listerLabels: async () => [{ id: "l1", nom: "RH" }, { id: "l2", nom: "white_bg" }],
 }));
@@ -123,5 +129,32 @@ describe("AdminPilotagePage", () => {
     // Chaque post d'hier montre le logo de l'application qu'il promeut.
     const posts = screen.getByText("Top posts d’hier").closest("[data-slot=card]") as HTMLElement;
     expect(within(posts).getByRole("img", { name: "Unswipe" })).toBeInTheDocument();
+  });
+
+  it("0887 : « Top posts d'hier » et « Vues par jour » se lisent application par application", async () => {
+    await i18n.changeLanguage("fr");
+    renderPage();
+
+    // Top posts : « Toutes » par défaut, puis les posts de la seule application choisie.
+    const posts = (await screen.findByText("Top posts d’hier")).closest("[data-slot=card]") as HTMLElement;
+    expect(within(posts).getByRole("button", { name: "Toutes" })).toHaveAttribute("aria-pressed", "true");
+    expect(within(posts).getByText("Study hacks")).toBeInTheDocument();
+    fireEvent.click(within(posts).getByRole("button", { name: "Sophia" }));
+    expect(await within(posts).findByText("Stoic rules")).toBeInTheDocument();
+    expect(within(posts).queryByText("Study hacks")).toBeNull();
+    // Une application sans post mesuré hier : le message de vide, pas les posts des autres.
+    fireEvent.click(within(posts).getByRole("button", { name: "UnSwipe" }));
+    expect(await within(posts).findByText("Aucun post d’hier mesuré pour l’instant.")).toBeInTheDocument();
+    fireEvent.click(within(posts).getByRole("button", { name: "Toutes" }));
+    expect(within(posts).getByText("Study hacks")).toBeInTheDocument();
+
+    // Vues par jour : le même choix, sur sa carte ; les deux cartes ne sont pas liées.
+    const vues = screen.getByText("Vues par jour", { selector: "[data-slot=card-title]" }).closest("[data-slot=card]") as HTMLElement;
+    expect(within(vues).getByRole("button", { name: "Toutes" })).toHaveAttribute("aria-pressed", "true");
+    fireEvent.click(within(vues).getByRole("button", { name: "UnSwipe" }));
+    expect(await within(vues).findByText("Pas encore de vues relevées sur les posts publiés.")).toBeInTheDocument();
+    fireEvent.click(within(vues).getByRole("button", { name: "Sophia" }));
+    expect(await within(vues).findByRole("button", { name: "Sophia", pressed: true })).toBeInTheDocument();
+    await waitFor(() => expect(within(vues).queryByText("Pas encore de vues relevées sur les posts publiés.")).toBeNull());
   });
 });

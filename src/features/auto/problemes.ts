@@ -32,7 +32,7 @@ export function detecterProblemes(
 ): Probleme[] {
   const p: Probleme[] = [];
   if (e.pause?.actif) {
-    p.push({ cle: "pause", gravite: "grave", type: "pause", params: { par: e.pause.par_nom ?? "?" }, lien: "/admin/auto", depuis: e.pause.depuis });
+    p.push({ cle: "pause", gravite: "grave", type: "pause", params: { par: e.pause.par_nom ?? "?" }, lien: "/admin/auto/reglages", depuis: e.pause.depuis });
   }
   const comptes = e.sante?.upwork_comptes ?? [];
   const max = e.sante?.upwork_max ?? 0;
@@ -58,23 +58,23 @@ export function detecterProblemes(
   const derniers429 = (e.frequences?.taches ?? []).map((t) => t.dernier_429_at).filter((x): x is string => Boolean(x) && jourParis(new Date(x as string)) === aujourdhui).sort();
   if (derniers429.length) {
     const dernier = derniers429[derniers429.length - 1]!;
-    p.push({ cle: "upwork_429", gravite: "grave", type: "upwork_429", params: { heure: heure(dernier) }, lien: "/admin/auto", depuis: dernier });
+    p.push({ cle: "upwork_429", gravite: "grave", type: "upwork_429", params: { heure: heure(dernier) }, lien: "/admin/auto/reglages", depuis: dernier });
   }
   const f = e.frequences;
   if (f && f.alerte > 0 && f.appels_jour >= f.alerte) {
-    p.push({ cle: "appels_api", gravite: f.appels_jour >= f.limite ? "grave" : "attention", type: "appels_api", params: { n: f.appels_jour, limite: f.limite }, lien: "/admin/auto/logs", depuis: null });
+    p.push({ cle: "appels_api", gravite: f.appels_jour >= f.limite ? "grave" : "attention", type: "appels_api", params: { n: f.appels_jour, limite: f.limite }, lien: "/admin/auto/sent?onglet=automatisation", depuis: null });
   }
   for (const t of e.sante?.taches ?? []) {
     if (!t.existe || !t.actif) {
-      p.push({ cle: `tache_off:${t.job}`, gravite: "grave", type: "tache_off", params: { tache: t.tache, job: t.job }, lien: "/admin/auto/logs", depuis: t.dernier_at });
+      p.push({ cle: `tache_off:${t.job}`, gravite: "grave", type: "tache_off", params: { tache: t.tache, job: t.job }, lien: "/admin/auto/sent?onglet=automatisation", depuis: t.dernier_at });
     } else if (t.en_erreur) {
-      p.push({ cle: `tache_erreur:${t.job}`, gravite: "grave", type: "tache_erreur", params: { tache: t.tache, job: t.job, message: (t.message ?? "").slice(0, 160) || "?" }, lien: "/admin/auto/logs", depuis: t.dernier_at });
+      p.push({ cle: `tache_erreur:${t.job}`, gravite: "grave", type: "tache_erreur", params: { tache: t.tache, job: t.job, message: (t.message ?? "").slice(0, 160) || "?" }, lien: "/admin/auto/sent?onglet=automatisation", depuis: t.dernier_at });
     } else if (t.en_retard) {
-      p.push({ cle: `tache_retard:${t.job}`, gravite: "attention", type: "tache_retard", params: { tache: t.tache, job: t.job }, lien: "/admin/auto/logs", depuis: t.dernier_at });
+      p.push({ cle: `tache_retard:${t.job}`, gravite: "attention", type: "tache_retard", params: { tache: t.tache, job: t.job }, lien: "/admin/auto/sent?onglet=automatisation", depuis: t.dernier_at });
     }
   }
   for (const fr of e.freins ?? []) {
-    p.push({ cle: `frein:${fr.id}`, gravite: "grave", type: `frein_${fr.motif}`, params: { type: fr.type, detail: fr.detail ?? "" }, lien: "/admin/auto", depuis: fr.cree_at });
+    p.push({ cle: `frein:${fr.id}`, gravite: "grave", type: `frein_${fr.motif}`, params: { type: fr.type, detail: fr.detail ?? "" }, lien: "/admin/auto/reglages", depuis: fr.cree_at });
   }
   return p.sort((a, b) => (a.gravite === b.gravite ? 0 : a.gravite === "grave" ? -1 : 1));
 }

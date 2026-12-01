@@ -1,0 +1,478 @@
+{
+  "id": "ch-021",
+  "source": {
+    "url": "https://www.tiktok.com/@charl.focus/photo/7712508671313317159",
+    "vues": 22900,
+    "publie_le": "2026-11-26",
+    "accroche": "cómo pensar como un GENIO"
+  },
+  "titre": {
+    "es": "cómo pensar como un genio (según la ciencia)",
+    "fr": "comment penser comme un génie (selon la science)",
+    "it": "come pensare come un genio (secondo la scienza)",
+    "pt-BR": "como pensar como um gênio (segundo a ciência)",
+    "de": "so denkst du wie ein genie (laut wissenschaft)",
+    "ro": "cum să gândești ca un geniu (după știință)",
+    "hu": "gondolkodj úgy, mint egy zseni (a tudomány szerint)",
+    "es-419": "cómo pensar como un genio (según la ciencia)"
+  },
+  "legendes": {
+    "es": "#genio #aprender #creatividad #habitos #exito",
+    "fr": "#genie #apprendre #creativite #habitudes #reussite",
+    "it": "#genio #imparare #creativita #abitudini #successo",
+    "pt-BR": "#genio #aprender #criatividade #habitos #sucesso",
+    "de": "#genie #lernen #kreativitaet #gewohnheiten #erfolg",
+    "ro": "#geniu #invatare #creativitate #obiceiuri #succes",
+    "hu": "#zseni #tanulas #kreativitas #szokasok #siker",
+    "es-419": "#genio #aprender #creatividad #habitos #exito"
+  },
+  "musique": {
+    "titre": "sonido original",
+    "url": "https://www.tiktok.com/music/sonido-original-7634280557904661255"
+  },
+  "notes": "Post neuf du compte modèle (veille du lundi 30/11) : « cómo pensar como un GENIO » de @charl.focus (22,9 k vues, 26/11), sa musique, deux de ses images ; le texte et les faits sont à nous (pas son newton ni le silence, pas Oppezzo, Wagner ni Root-Bernstein, déjà en ch-015). Faits vérifiés : Simonton (1997, Psychological Review, UC Davis) : règle des chances égales, la part de réussites par œuvre est à peu près constante, les plus grands créateurs produisent simplement bien plus ; Edison : 1 093 brevets américains ; Darwin, Autobiographie : en octobre 1838 il lit « pour s'amuser » l'Essai sur le principe de population de Malthus et y trouve l'idée de la sélection naturelle ; Nestojko, Bui, Kornell et Bjork (2014, Memory & Cognition, Washington University in St. Louis) : des étudiants qui s'attendent à enseigner un texte s'en souviennent mieux et organisent mieux leur rappel que ceux qui s'attendent à un examen. Rien de médical. Slide Sophia (4) : LOGO, cta C. Images : 12 Seedream (IRM, objets, silhouettes de dos) et 2 de @charl.focus ; la slide Sophia sans visage (de dos, à un bureau).",
+  "slides": [
+    {
+      "type": "couverture",
+      "photos": [
+        {
+          "image": "images/photos/s21-irm.jpg"
+        },
+        {
+          "image": "images/photos/c-7712508671313317159-1-couv1.jpg"
+        },
+        {
+          "image": "images/photos/s21-pizarra.jpg"
+        },
+        {
+          "image": "images/photos/s21-coupes.jpg"
+        },
+        {
+          "image": "images/photos/c-7712508671313317159-1-couv4.jpg"
+        },
+        {
+          "image": "images/photos/s21-taller.jpg"
+        }
+      ],
+      "es": {
+        "haut": "cómo pensar como un",
+        "mot": "GENIO",
+        "note": "(según la ciencia)"
+      },
+      "fr": {
+        "haut": "comment penser comme un",
+        "mot": "GÉNIE",
+        "note": "(selon la science)"
+      },
+      "it": {
+        "haut": "come pensare come un",
+        "mot": "GENIO",
+        "note": "(secondo la scienza)"
+      },
+      "pt-BR": {
+        "haut": "como pensar como um",
+        "mot": "GÊNIO",
+        "note": "(segundo a ciência)"
+      },
+      "de": {
+        "haut": "so denkst du wie ein",
+        "mot": "GENIE",
+        "note": "(laut wissenschaft)"
+      },
+      "ro": {
+        "haut": "cum să gândești ca un",
+        "mot": "GENIU",
+        "note": "(după știință)"
+      },
+      "hu": {
+        "haut": "gondolkodj úgy, mint egy",
+        "mot": "ZSENI",
+        "note": "(a tudomány szerint)"
+      },
+      "es-419": {
+        "haut": "cómo pensar como un",
+        "mot": "GENIO",
+        "note": "(según la ciencia)"
+      }
+    },
+    {
+      "type": "point",
+      "mise": "bas",
+      "photos": [
+        {
+          "image": "images/photos/s21-lienzos.jpg"
+        },
+        {
+          "image": "images/photos/s21-cuaderno.jpg"
+        }
+      ],
+      "es": {
+        "titre": "haz muchas cosas.",
+        "paragraphes": [
+          "crees que los genios **aciertan a la primera**. no es así.",
+          "**edison** registró más de **1.000 patentes** en estados unidos. el psicólogo **dean simonton** vio que los grandes creadores no aciertan más por intento: **lo intentan muchas más veces**.",
+          "cuantas más ideas tienes, **más buenas te salen**."
+        ]
+      },
+      "fr": {
+        "titre": "produis beaucoup.",
+        "paragraphes": [
+          "tu crois que les génies **réussissent du premier coup**. c'est faux.",
+          "**edison** a déposé plus de **1 000 brevets** aux états-unis. le psychologue **dean simonton** a montré que les grands créateurs ne réussissent pas plus à chaque essai: **ils essaient beaucoup plus**.",
+          "plus tu as d'idées, **plus tu en as de bonnes**."
+        ]
+      },
+      "it": {
+        "titre": "fai tantissime cose.",
+        "paragraphes": [
+          "pensi che i geni **ci azzecchino al primo colpo**. non è così.",
+          "**edison** registrò più di **1.000 brevetti** negli stati uniti. lo psicologo **dean simonton** ha visto che i grandi creativi non riescono di più a ogni tentativo: **ci provano molte più volte**.",
+          "più idee hai, **più ne vengono di buone**."
+        ]
+      },
+      "pt-BR": {
+        "titre": "faz muita coisa.",
+        "paragraphes": [
+          "você acha que os gênios **acertam de primeira**. não é assim.",
+          "**edison** registrou mais de **1.000 patentes** nos estados unidos. o psicólogo **dean simonton** viu que os grandes criadores não acertam mais por tentativa: **eles tentam muito mais vezes**.",
+          "quanto mais ideias você tem, **mais ideias boas aparecem**."
+        ]
+      },
+      "de": {
+        "titre": "mach viel.",
+        "paragraphes": [
+          "du glaubst, genies **treffen beim ersten mal**. stimmt nicht.",
+          "**edison** meldete in den usa über **1.000 patente** an. der psychologe **dean simonton** zeigte: große kreative treffen pro versuch nicht öfter, **sie versuchen es viel öfter**.",
+          "je mehr ideen du hast, **desto mehr gute sind dabei**."
+        ]
+      },
+      "ro": {
+        "titre": "fă multe lucruri.",
+        "paragraphes": [
+          "crezi că geniile **nimeresc din prima**. nu e așa.",
+          "**edison** a înregistrat peste **1.000 de brevete** în statele unite. psihologul **dean simonton** a arătat că marii creatori nu reușesc mai des la fiecare încercare: **încearcă de mult mai multe ori**.",
+          "cu cât ai mai multe idei, **cu atât ies mai multe bune**."
+        ]
+      },
+      "hu": {
+        "titre": "csinálj sokat.",
+        "paragraphes": [
+          "azt hiszed, a zsenik **elsőre eltalálják**. nem így van.",
+          "**edison** több mint **1000 szabadalmat** jegyeztetett be az egyesült államokban. **dean simonton** pszichológus kimutatta: a nagy alkotók nem találnak többször próbálkozásonként, **csak sokkal többször próbálkoznak**.",
+          "minél több ötleted van, **annál több jó lesz köztük**."
+        ]
+      },
+      "es-419": {
+        "titre": "haz muchas cosas.",
+        "paragraphes": [
+          "crees que los genios **aciertan a la primera**. no es así.",
+          "**edison** registró más de **1.000 patentes** en estados unidos. el psicólogo **dean simonton** vio que los grandes creadores no aciertan más por intento: **lo intentan muchas más veces**.",
+          "cuantas más ideas tienes, **más buenas te salen**."
+        ]
+      }
+    },
+    {
+      "type": "point",
+      "photos": [
+        {
+          "image": "images/photos/s21-cerveau.jpg"
+        },
+        {
+          "image": "images/photos/s21-piano.jpg"
+        }
+      ],
+      "es": {
+        "titre": "lee fuera de lo tuyo",
+        "paragraphes": [
+          "en 1838, **darwin** leía por gusto un ensayo de **economía** sobre la población, de thomas malthus.",
+          "ahí se le ocurrió la idea de **la selección natural**.",
+          "las grandes ideas vienen de **juntar dos mundos**."
+        ]
+      },
+      "fr": {
+        "titre": "sors de ton domaine",
+        "paragraphes": [
+          "en 1838, **darwin** lisait pour le plaisir un essai d'**économie** sur la population, de thomas malthus.",
+          "c'est là qu'il a eu l'idée de **la sélection naturelle**.",
+          "les grandes idées viennent de **deux mondes qui se rencontrent**."
+        ]
+      },
+      "it": {
+        "titre": "esci dal tuo campo",
+        "paragraphes": [
+          "nel 1838, **darwin** leggeva per piacere un saggio di **economia** sulla popolazione, di thomas malthus.",
+          "proprio lì gli venne l'idea della **selezione naturale**.",
+          "le grandi idee nascono **unendo due mondi**."
+        ]
+      },
+      "pt-BR": {
+        "titre": "lê fora da sua área",
+        "paragraphes": [
+          "em 1838, **darwin** lia por prazer um ensaio de **economia** sobre a população, de thomas malthus.",
+          "foi ali que ele teve a ideia da **seleção natural**.",
+          "as grandes ideias vêm de **juntar dois mundos**."
+        ]
+      },
+      "de": {
+        "titre": "lies fachfremd",
+        "paragraphes": [
+          "1838 las **darwin** zum vergnügen einen **wirtschaftsessay** über die bevölkerung, von thomas malthus.",
+          "genau da kam ihm die idee der **natürlichen selektion**.",
+          "große ideen entstehen, **wenn zwei welten sich treffen**."
+        ]
+      },
+      "ro": {
+        "titre": "citește și altceva",
+        "paragraphes": [
+          "în 1838, **darwin** citea de plăcere un eseu de **economie** despre populație, scris de thomas malthus.",
+          "acolo i-a venit ideea **selecției naturale**.",
+          "ideile mari apar când **se întâlnesc două lumi**."
+        ]
+      },
+      "hu": {
+        "titre": "olvass más témákat",
+        "paragraphes": [
+          "1838-ban **darwin** kedvtelésből egy **közgazdasági** esszét olvasott a népességről, thomas malthustól.",
+          "ott jutott eszébe a **természetes kiválasztódás** ötlete.",
+          "a nagy ötletek **két világ találkozásából** születnek."
+        ]
+      },
+      "es-419": {
+        "titre": "lee fuera de lo tuyo",
+        "paragraphes": [
+          "en 1838, **darwin** leía por gusto un ensayo de **economía** sobre la población, de thomas malthus.",
+          "ahí se le ocurrió la idea de **la selección natural**.",
+          "las grandes ideas vienen de **juntar dos mundos**."
+        ]
+      }
+    },
+    {
+      "type": "sophia",
+      "photos": [
+        {
+          "image": "images/photos/s21-estudio.jpg"
+        }
+      ],
+      "es": {
+        "titre": "un tema distinto cada día",
+        "paragraphes": [
+          "para conectar ideas, necesitas **muchas ideas distintas** en la cabeza.",
+          "en el metro hago **una lección de 10 minutos en Sophia**, con un quiz al final: historia, filosofía, ciencia o economía.",
+          "hoy un tema, mañana otro: **y un día se juntan**."
+        ]
+      },
+      "fr": {
+        "titre": "un sujet par jour",
+        "paragraphes": [
+          "pour relier des idées, il te faut **plein d'idées différentes** en tête.",
+          "dans le métro, je fais **une leçon de 10 minutes sur Sophia**, avec un quiz à la fin: histoire, philosophie, sciences ou économie.",
+          "un sujet aujourd'hui, un autre demain: **et un jour, ils se rejoignent**."
+        ]
+      },
+      "it": {
+        "titre": "un tema al giorno",
+        "paragraphes": [
+          "per collegare idee ti servono **tante idee diverse** in testa.",
+          "in metro faccio **una lezione di 10 minuti su Sophia**, con un quiz alla fine: storia, filosofia, scienza o economia.",
+          "oggi un tema, domani un altro: **e un giorno si incontrano**."
+        ]
+      },
+      "pt-BR": {
+        "titre": "um tema diferente por dia",
+        "paragraphes": [
+          "pra conectar ideias, você precisa de **muitas ideias diferentes** na cabeça.",
+          "no metrô faço **uma lição de 10 minutos no Sophia**, com um quiz no final: história, filosofia, ciência ou economia.",
+          "hoje um tema, amanhã outro: **e um dia eles se juntam**."
+        ]
+      },
+      "de": {
+        "titre": "jeden tag was neues",
+        "paragraphes": [
+          "um ideen zu verbinden, brauchst du **viele verschiedene ideen** im kopf.",
+          "in der u-bahn mache ich **eine 10-minuten-lektion in Sophia**, mit einem quiz am ende: geschichte, philosophie, wissenschaft oder wirtschaft.",
+          "heute ein thema, morgen ein anderes: **und irgendwann verbinden sie sich**."
+        ]
+      },
+      "ro": {
+        "titre": "o temă nouă în fiecare zi",
+        "paragraphes": [
+          "ca să legi idei, ai nevoie de **multe idei diferite** în minte.",
+          "în metrou fac **o lecție de 10 minute în Sophia**, cu un quiz la final: istorie, filozofie, știință sau economie.",
+          "azi o temă, mâine alta: **și într-o zi se leagă**."
+        ]
+      },
+      "hu": {
+        "titre": "minden nap egy új téma",
+        "paragraphes": [
+          "ahhoz, hogy összekösd az ötleteket, **sok különböző ötlet** kell a fejedben.",
+          "a metrón **csinálok egy 10 perces leckét a Sophia appban**, a végén egy kvízzel: történelem, filozófia, tudomány vagy közgazdaságtan.",
+          "ma egy téma, holnap egy másik: **és egy nap összeérnek**."
+        ]
+      },
+      "es-419": {
+        "titre": "un tema distinto cada día",
+        "paragraphes": [
+          "para conectar ideas, necesitas **muchas ideas distintas** en la cabeza.",
+          "en el metro hago **una lección de 10 minutos en Sophia**, con un quiz al final: historia, filosofía, ciencia o economía.",
+          "hoy un tema, mañana otro: **y un día se juntan**."
+        ]
+      }
+    },
+    {
+      "type": "point",
+      "mise": "bas",
+      "photos": [
+        {
+          "image": "images/photos/s21-tinta.jpg"
+        },
+        {
+          "image": "images/photos/s21-libros.jpg"
+        }
+      ],
+      "es": {
+        "titre": "explícalo.",
+        "paragraphes": [
+          "en san luis, a unos estudiantes les dijeron que después **tendrían que enseñar** un texto. a otros, solo que tendrían un examen.",
+          "los que esperaban enseñar **recordaron más** y **ordenaron mejor** lo que habían leído.",
+          "si no lo puedes explicar, **aún no lo entiendes**."
+        ]
+      },
+      "fr": {
+        "titre": "explique-le.",
+        "paragraphes": [
+          "à saint-louis, on a dit à des étudiants qu'ils **devraient ensuite enseigner** un texte. à d'autres, seulement qu'ils auraient un examen.",
+          "ceux qui s'attendaient à enseigner **ont retenu plus** et **mieux organisé** ce qu'ils avaient lu.",
+          "si tu ne peux pas l'expliquer, **tu ne l'as pas encore compris**."
+        ]
+      },
+      "it": {
+        "titre": "spiegalo.",
+        "paragraphes": [
+          "a saint louis, ad alcuni studenti dissero che poi **avrebbero dovuto insegnare** un testo. ad altri, solo che avrebbero avuto un esame.",
+          "chi si aspettava di insegnare **ricordò di più** e **organizzò meglio** ciò che aveva letto.",
+          "se non sai spiegarlo, **non l'hai ancora capito**."
+        ]
+      },
+      "pt-BR": {
+        "titre": "explica.",
+        "paragraphes": [
+          "em saint louis, disseram a alguns estudantes que depois **eles teriam que ensinar** um texto. a outros, só que teriam uma prova.",
+          "quem esperava ensinar **lembrou mais** e **organizou melhor** o que tinha lido.",
+          "se você não consegue explicar, **ainda não entendeu**."
+        ]
+      },
+      "de": {
+        "titre": "erklär es.",
+        "paragraphes": [
+          "in st. louis sagte man studierenden, sie **müssten einen text danach unterrichten**. anderen nur, dass ein test kommt.",
+          "wer mit dem unterrichten rechnete, **behielt mehr** und **ordnete es besser**.",
+          "wenn du es nicht erklären kannst, **hast du es noch nicht verstanden**."
+        ]
+      },
+      "ro": {
+        "titre": "explică-l.",
+        "paragraphes": [
+          "la saint louis, unor studenți li s-a spus că apoi **vor trebui să predea** un text. altora, doar că vor avea un examen.",
+          "cei care se așteptau să predea **au reținut mai mult** și **au organizat mai bine** ce citiseră.",
+          "dacă nu poți explica, **încă n-ai înțeles**."
+        ]
+      },
+      "hu": {
+        "titre": "magyarázd el.",
+        "paragraphes": [
+          "st. louisban néhány diáknak azt mondták, hogy utána **tanítaniuk kell majd** egy szöveget. másoknak csak azt, hogy vizsga lesz.",
+          "akik tanításra számítottak, **többre emlékeztek**, és **jobban rendezték** az olvasottakat.",
+          "ha nem tudod elmagyarázni, **még nem érted**."
+        ]
+      },
+      "es-419": {
+        "titre": "explícalo.",
+        "paragraphes": [
+          "en san luis, a unos estudiantes les dijeron que después **tendrían que enseñar** un texto. a otros, solo que tendrían un examen.",
+          "los que esperaban enseñar **recordaron más** y **ordenaron mejor** lo que habían leído.",
+          "si no lo puedes explicar, **aún no lo entiendes**."
+        ]
+      }
+    },
+    {
+      "type": "fin",
+      "photos": [
+        {
+          "image": "images/photos/s21-violin.jpg"
+        }
+      ],
+      "es": {
+        "titre": "un genio se entrena.",
+        "paragraphes": [
+          "no es un don: **es un hábito**.",
+          "produce mucho, **lee fuera de lo tuyo** y explica lo que aprendes.",
+          "¿cuál vas a probar primero? comenta el número.",
+          "guárdalo y **explícale a alguien lo que aprendas hoy**."
+        ]
+      },
+      "fr": {
+        "titre": "le génie s'entraîne.",
+        "paragraphes": [
+          "ce n'est pas un don: **c'est une habitude**.",
+          "produis beaucoup, **lis hors de ton domaine** et explique ce que tu apprends.",
+          "laquelle tu vas tester en premier? commente le numéro.",
+          "enregistre-le et **explique à quelqu'un ce que tu apprends aujourd'hui**."
+        ]
+      },
+      "it": {
+        "titre": "un genio si allena.",
+        "paragraphes": [
+          "non è un dono: **è un'abitudine**.",
+          "produci tanto, **leggi fuori dal tuo campo** e spiega quello che impari.",
+          "quale provi per primo? scrivi il numero nei commenti.",
+          "salvalo e **spiega a qualcuno quello che impari oggi**."
+        ]
+      },
+      "pt-BR": {
+        "titre": "gênio se treina.",
+        "paragraphes": [
+          "não é dom: **é hábito**.",
+          "produz muito, **lê fora da sua área** e explica o que você aprende.",
+          "qual você vai testar primeiro? comenta o número.",
+          "salva e **explica pra alguém o que você aprender hoje**."
+        ]
+      },
+      "de": {
+        "titre": "genie ist training.",
+        "paragraphes": [
+          "es ist keine gabe: **es ist eine gewohnheit**.",
+          "mach viel, **lies außerhalb deines fachs** und erklär, was du lernst.",
+          "welchen probierst du zuerst? kommentier die nummer.",
+          "speicher es und **erklär heute jemandem, was du gelernt hast**."
+        ]
+      },
+      "ro": {
+        "titre": "geniul se antrenează.",
+        "paragraphes": [
+          "nu e un dar: **e un obicei**.",
+          "produ mult, **citește în afara domeniului** și explică ce înveți.",
+          "pe care îl încerci primul? scrie numărul în comentarii.",
+          "salvează-l și **explică-i cuiva ce înveți azi**."
+        ]
+      },
+      "hu": {
+        "titre": "a zsenialitás edzhető.",
+        "paragraphes": [
+          "nem adottság: **szokás**.",
+          "alkoss sokat, **olvass a szakmádon kívül**, és magyarázd el, amit tanulsz.",
+          "melyiket próbálod ki először? írd meg kommentben a számot.",
+          "mentsd el, és **magyarázd el ma valakinek, amit tanultál**."
+        ]
+      },
+      "es-419": {
+        "titre": "un genio se entrena.",
+        "paragraphes": [
+          "no es un don: **es un hábito**.",
+          "produce mucho, **lee fuera de lo tuyo** y explica lo que aprendes.",
+          "¿cuál vas a probar primero? comenta el número.",
+          "guárdalo y **explícale a alguien lo que aprendas hoy**."
+        ]
+      }
+    }
+  ]
+}

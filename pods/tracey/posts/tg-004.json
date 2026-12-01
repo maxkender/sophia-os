@@ -16,7 +16,8 @@
   "el": "10/10 αθλήματα που πραγματικά δουλεύουν αν έχεις ΔΕΠΥ",
   "bg": "10/10 спорта, които наистина работят, ако имаш адхд",
   "de": "10/10 sportarten, die wirklich funktionieren, wenn du adhs hast",
-  "pt-BR": "10/10 esportes que realmente funcionam se você tem tdah"
+  "pt-BR": "10/10 esportes que realmente funcionam se você tem tdah",
+  "tr": "10/10 dehb'de gerçekten işe yarayan sporlar"
  },
  "legendes": {
   "en": "#adhd #sports #focus #brain #selfimprovement",
@@ -28,7 +29,8 @@
   "el": "#δεπυ #αθλητισμός #συγκέντρωση #εγκέφαλος #αυτοβελτίωση",
   "bg": "#адхд #спорт #фокус #мозък #самоусъвършенстване",
   "de": "#adhs #sport #fokus #gehirn #selbstverbesserung",
-  "pt-BR": "#tdah #esportes #foco #cerebro #autodesenvolvimento"
+  "pt-BR": "#tdah #esportes #foco #cerebro #autodesenvolvimento",
+  "tr": "#dehb #spor #odak #beyin #kişiselgelişim"
  },
  "musique": {
   "titre": "original sound",
@@ -82,6 +84,10 @@
    "pt-BR": {
     "titre": "10/10 esportes que realmente\nfuncionam se você tem tdah",
     "note": "(baseado em neurociência)"
+   },
+   "tr": {
+    "titre": "10/10 dehb'de gerçekten\nişe yarayan sporlar",
+    "note": "(nörobilim destekli)"
    }
   },
   {
@@ -169,6 +175,14 @@
      "as combinações são curtas e barulhentas, e bater no saco queima a energia inquieta que um cérebro agitado _acumula_"
     ],
     "chute": "a maioria das academias tem aula de iniciante com luvas emprestadas"
+   },
+   "tr": {
+    "nom": "boks",
+    "accroche": "yumruk atarken _düşünemezsin_",
+    "colonne": [
+     "kombinasyonlar kısa ve gürültülü; torbaya vurmak, meşgul bir beynin _biriktirdiği_ huzursuz enerjiyi atar"
+    ],
+    "chute": "çoğu salon ödünç eldivenle başlangıç dersi verir"
    }
   },
   {
@@ -266,6 +280,15 @@
      "_dica_: o atala monta minhas corridas em torno do meu objetivo e ajusta toda semana"
     ],
     "chute": "comece com 1 minuto correndo, 1 minuto andando"
+   },
+   "tr": {
+    "nom": "koşu",
+    "accroche": "her hafta _net bir hedef_ ve _yeni bir rota_",
+    "colonne": [
+     "düzenli kardiyo huzursuz bir bedeni sakinleştirir, bir tarihe hazırlanmak da dağınık bir zihne _bitiş çizgisi_ verir",
+     "_ipucu_: atala uygulaması koşularımı hedefime göre kuruyor ve her hafta ayarlıyor"
+    ],
+    "chute": "1 dakika koş, 1 dakika yürü diye başla"
    }
   },
   {
@@ -353,6 +376,14 @@
      "cada rali exige reação em um segundo, e jogar em equipe torna difícil _se desligar_"
     ],
     "chute": "procure um jogo aberto pra iniciantes numa praia ou parque"
+   },
+   "tr": {
+    "nom": "plaj voleybolu",
+    "accroche": "top _hep_ _sana doğru_ geliyor",
+    "colonne": [
+     "her ralli bir saniyede tepki ister, takımla oynamak da _dalıp gitmeyi_ zorlaştırır"
+    ],
+    "chute": "yakındaki bir plajda ya da parkta başlangıç grubu ara"
    }
   },
   {
@@ -450,6 +481,15 @@
      "_dica_: o artura me dá uma pintura por dia e a história por trás dela, em poucos minutos"
     ],
     "chute": "escolha uma ala e pare em cada estátua"
+   },
+   "tr": {
+    "nom": "müzede yavaş bir yürüyüş",
+    "accroche": "dinlenme günün, _ekransız_ _bir_ gün",
+    "colonne": [
+     "bir galeriyi gezmek bacaklarını hareket ettirir, gözlerin de birkaç adımda bir yeni bir şey görür",
+     "_ipucu_: artura uygulaması bana her gün bir tablo ve arkasındaki hikayeyi birkaç dakikada veriyor"
+    ],
+    "chute": "bir salon seç ve her heykelin önünde dur"
    }
   },
   {
@@ -537,6 +577,14 @@
      "cada manobra leva cem tentativas, e cada pequena vitória faz um cérebro que enjoa rápido _voltar sempre_"
     ],
     "chute": "um estacionamento vazio e um skate barato pra começar"
+   },
+   "tr": {
+    "nom": "kaykay",
+    "accroche": "düşersin, kalkarsın, _sonunda yaparsın_",
+    "colonne": [
+     "her numara yüz deneme ister, her küçük başarı da çabuk sıkılan bir beyni _geri getirir_"
+    ],
+    "chute": "boş bir otopark ve ucuz bir kaykay yeter"
    }
   }
  ]

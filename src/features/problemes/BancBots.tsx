@@ -3,6 +3,7 @@ import * as React from "react";
 
 import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
+import { ErreurChargement } from "@/components/ui/etats";
 
 import { lancerBanc, lireBanc, pourcent, SOURCES_EXEMPLES } from "./banc";
 
@@ -16,7 +17,7 @@ export function BancBots() {
   const q = useQuery({ queryKey: ["bots", "banc"], queryFn: lireBanc, refetchInterval: 30_000 });
   const [message, setMessage] = React.useState<string | null>(null);
   const [occupe, setOccupe] = React.useState(false);
-  if (q.error) return <p className="text-sm text-destructive">{(q.error as Error).message}</p>;
+  if (q.error) return <ErreurChargement erreur={q.error} />;
   if (!q.data) return null;
   const [dernier, ...avant] = q.data.passages;
   const ratés = (dernier?.details ?? []).filter((d) => !d.ok);

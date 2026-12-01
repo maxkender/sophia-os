@@ -8,6 +8,10 @@ import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardDescription, CardHeader, CardTitle, EmptyState } from "@/components/ui/card";
 import { MICRO_LABEL } from "@/components/ui/micro-label";
 import { StatGroup, StatTile } from "@/components/ui/stat";
+import { Chargement } from "@/components/ui/etats";
+import { Table, TBody, TCell, TH, THead, TRow } from "@/components/ui/tableau";
+import { Badge } from "@/components/ui/badge";
+import { Alert, AlertDescription, AlertTitle } from "@/components/ui/alert";
 import type { PersonneCkd } from "@/features/ckd/api";
 import { aujourdhuiParis } from "@/features/moteur/cohortes";
 import { EtapeBadge } from "@/features/moteur/EtapeBadge";
@@ -37,8 +41,6 @@ import {
 } from "./logique";
 import { Puce } from "./OngletPoste";
 
-const TH = "pb-2 pr-3 text-left text-[11px] font-medium uppercase tracking-wide text-muted-foreground last:pr-0";
-const TD = "py-2.5 pr-3 align-middle last:pr-0";
 
 const PILULE_STATUT: Record<StatutWarmup, string> = {
   pret: "border-success/35 bg-success/10 text-success-foreground",
@@ -108,7 +110,7 @@ export function OngletWarmup({
     <div className="space-y-5" data-testid="onglet-warmup">
       <div className="flex flex-wrap items-end justify-between gap-3">
         <div className="min-w-0">
-          <h2 className="text-lg font-semibold">{t("ckd.cohorte.warmup.titre", { s })}</h2>
+          <h2 className="text-base font-semibold">{t("ckd.cohorte.warmup.titre", { s })}</h2>
           <p className="max-w-3xl text-sm text-muted-foreground">
             {t("ckd.cohorte.warmup.aide", {
               du: date(joursDeWarmup(lundi)[0], { weekday: "long", day: "numeric" }),
@@ -164,19 +166,17 @@ export function OngletWarmup({
       </div>
 
       {chargement ? (
-        <p className="text-sm text-muted-foreground">{t("common.loading")}</p>
+        <Chargement />
       ) : n === 0 ? (
         <EmptyState title={t("ckd.cohorte.warmup.aucunDetail", { s })} />
       ) : (
         <>
           {reste && n - starts > 0 && (
-            <div role="note" className="flex items-start gap-3 rounded-xl border border-warning/40 bg-warning/8 px-4 py-3">
-              <AlertTriangle className="mt-0.5 size-5 shrink-0 text-warning-foreground" aria-hidden />
-              <div>
-                <p className="font-semibold">{t("ckd.cohorte.warmup.alerteStart", { count: n - starts })}</p>
-                <p className="text-sm text-muted-foreground">{t("ckd.cohorte.warmup.alerteStartDetail", { s: sSuivante })}</p>
-              </div>
-            </div>
+            <Alert variant="warning" role="note">
+              <AlertTriangle aria-hidden />
+              <AlertTitle className="font-semibold">{t("ckd.cohorte.warmup.alerteStart", { count: n - starts })}</AlertTitle>
+              <AlertDescription>{t("ckd.cohorte.warmup.alerteStartDetail", { s: sSuivante })}</AlertDescription>
+            </Alert>
           )}
 
           <StatGroup>
@@ -222,7 +222,7 @@ export function OngletWarmup({
           <div className="grid grid-cols-1 gap-4 lg:grid-cols-[minmax(0,1.4fr)_minmax(0,1fr)]">
             <Card>
               <CardHeader>
-                <CardTitle className="text-base">{t("ckd.cohorte.warmup.cumul")}</CardTitle>
+                <CardTitle>{t("ckd.cohorte.warmup.cumul")}</CardTitle>
                 <CardDescription>{t("ckd.cohorte.warmup.cumulAide")}</CardDescription>
               </CardHeader>
               <CardContent className="space-y-3">
@@ -257,7 +257,7 @@ export function OngletWarmup({
 
             <Card>
               <CardHeader>
-                <CardTitle className="text-base">{t("ckd.cohorte.warmup.etapes")}</CardTitle>
+                <CardTitle>{t("ckd.cohorte.warmup.etapes")}</CardTitle>
                 <CardDescription>{t("ckd.cohorte.warmup.etapesAide", { count: n })}</CardDescription>
               </CardHeader>
               <CardContent className="space-y-3.5">
@@ -294,7 +294,7 @@ export function OngletWarmup({
 
           <Card>
             <CardHeader>
-              <CardTitle className="text-base">{t("ckd.cohorte.warmup.tableau")}</CardTitle>
+              <CardTitle>{t("ckd.cohorte.warmup.tableau")}</CardTitle>
               <CardDescription>{t("ckd.cohorte.warmup.tableauAide")}</CardDescription>
             </CardHeader>
             <CardContent className="space-y-3">
@@ -311,33 +311,33 @@ export function OngletWarmup({
                 ))}
               </div>
               <div className="overflow-x-auto">
-                <table className="w-full min-w-[980px] border-collapse text-sm">
-                  <thead>
-                    <tr className="border-b">
-                      <th className={TH}>{t("ckd.cohorte.colonnes.compte")}</th>
-                      <th className={TH}>{t("ckd.cohorte.colonnes.creeOs")}</th>
-                      <th className={TH}>{t("ckd.cohorte.colonnes.tiktok")}</th>
-                      <th className={TH}>{t("ckd.cohorte.colonnes.warmup")}</th>
-                      <th className={TH}>{t("ckd.exigences.colonne")}</th>
-                      <th className={TH}>{t("ckd.cohorte.colonnes.start")}</th>
-                      <th className={cn(TH, "text-right")}>{t("ckd.cohorte.colonnes.statut")}</th>
-                    </tr>
-                  </thead>
+                <Table className="min-w-[980px]">
+                  <THead>
+                    <TRow>
+                      <TH>{t("ckd.cohorte.colonnes.compte")}</TH>
+                      <TH>{t("ckd.cohorte.colonnes.creeOs")}</TH>
+                      <TH>{t("ckd.cohorte.colonnes.tiktok")}</TH>
+                      <TH>{t("ckd.cohorte.colonnes.warmup")}</TH>
+                      <TH>{t("ckd.exigences.colonne")}</TH>
+                      <TH>{t("ckd.cohorte.colonnes.start")}</TH>
+                      <TH className={cn("text-right")}>{t("ckd.cohorte.colonnes.statut")}</TH>
+                    </TRow>
+                  </THead>
                   {groupes.map((g) => {
                     const hm = g.hmId ? personnes.get(g.hmId) : undefined;
                     const pretsGroupe = g.lignes.filter((l) => l.etat.statut === "pret").length;
                     return (
-                      <tbody key={g.hmId ?? "sans-hm"} data-testid={`groupe-warmup-${g.hmId ?? "aucun"}`}>
-                        <tr>
-                          <th colSpan={7} scope="colgroup" className="pt-4 pb-1.5 text-left font-normal">
+                      <TBody key={g.hmId ?? "sans-hm"} data-testid={`groupe-warmup-${g.hmId ?? "aucun"}`}>
+                        <TRow>
+                          <TH colSpan={7} scope="colgroup">
                             <span className="font-semibold">{hm ? nomPersonne(hm) : t("ckd.sansHm")}</span>
                             <span className="ml-2 text-xs text-muted-foreground">
                               {[hm?.zone_recrutement, t("ckd.cohorte.warmup.resumeHm", { count: g.lignes.length, prets: pretsGroupe })]
                                 .filter(Boolean)
                                 .join(" · ")}
                             </span>
-                          </th>
-                        </tr>
+                          </TH>
+                        </TRow>
                         {g.lignes.map(({ compte: c, etat: e }) => (
                           <LigneWarmup
                             key={c.compte_id}
@@ -346,10 +346,10 @@ export function OngletWarmup({
                             poster={personnes.get(c.poster_id)}
                           />
                         ))}
-                      </tbody>
+                      </TBody>
                     );
                   })}
-                </table>
+                </Table>
                 {groupes.length === 0 && <p className="py-4 text-sm text-muted-foreground">{t("ckd.cohorte.videFiltre")}</p>}
               </div>
               <ul className="flex flex-wrap gap-x-4 gap-y-1.5 pt-1 text-xs text-muted-foreground">
@@ -381,8 +381,8 @@ function LigneWarmup({
   const { t } = useTranslation();
   const { date, nombre } = useFormats();
   return (
-    <tr className="border-t border-border/40" data-testid={`ligne-warmup-${c.handle}`}>
-      <td className={TD}>
+    <TRow data-testid={`ligne-warmup-${c.handle}`}>
+      <TCell>
         <div className="flex min-w-0 flex-col gap-0.5">
           <span className="inline-flex items-center gap-1.5">
             <HandleTiktok handle={c.handle} pays={c.pays} />
@@ -392,19 +392,20 @@ function LigneWarmup({
           <span className="inline-flex items-center gap-1.5 text-xs text-muted-foreground">
             <LienPosteur compteId={c.compte_id} nom={nomPersonne(poster)} />
             {c.glisse_de && (
-              <span className="inline-flex items-center gap-0.5 rounded-full border border-violet-200 bg-violet-50 px-1.5 text-[10.5px] font-medium text-violet-700 dark:border-violet-500/30 dark:bg-violet-500/10 dark:text-violet-300">
-                <CornerDownRight className="size-3" aria-hidden />
+              <Badge size="sm" variant="info">
+                <CornerDownRight aria-hidden />
                 {t("ckd.cohorte.glisse", { s: libelleCohorte(c.glisse_de) })}
-              </span>
+              </Badge>
+
             )}
           </span>
         </div>
-      </td>
-      <td className={cn(TD, "whitespace-nowrap")}>
+      </TCell>
+      <TCell className={cn("whitespace-nowrap")}>
         {e.ageJours === 0 ? t("ckd.cohorte.aujourdhui") : date(c.cree_le, { weekday: "short", day: "numeric" })}{" "}
         <span className="text-muted-foreground">· J+{e.ageJours}</span>
-      </td>
-      <td className={TD}>
+      </TCell>
+      <TCell>
         <Indicateur
           ok={e.tiktok === "cree"}
           ton={e.statut === "a_relancer" ? "rouge" : "gris"}
@@ -420,8 +421,8 @@ function LigneWarmup({
                 : t("ckd.cohorte.cellules.inconnu")
           }
         />
-      </td>
-      <td className={TD}>
+      </TCell>
+      <TCell>
         <div className="flex items-center gap-2">
           <Indicateur
             ok={e.warmup}
@@ -443,11 +444,11 @@ function LigneWarmup({
             </div>
           )}
         </div>
-      </td>
-      <td className={TD}>
+      </TCell>
+      <TCell>
         <CelluleExigences etat={e} />
-      </td>
-      <td className={TD}>
+      </TCell>
+      <TCell>
         <Indicateur
           ok={e.start}
           ton="orange"
@@ -457,11 +458,11 @@ function LigneWarmup({
               : t("ckd.cohorte.cellules.startNon")
           }
         />
-      </td>
-      <td className={cn(TD, "text-right")}>
+      </TCell>
+      <TCell className={cn("text-right")}>
         <PiluleStatut statut={e.statut} />
-      </td>
-    </tr>
+      </TCell>
+    </TRow>
   );
 }
 

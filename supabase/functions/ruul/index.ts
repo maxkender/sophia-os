@@ -33,7 +33,7 @@
  * l'invitation et l'identité seront lus chez Ruul.
  */
 import { TEXTES_RUUL } from "../_shared/ruul_bot.ts";
-import { bloquer, PAUSE } from "../_shared/pause.ts";
+import { automationEnPause, bloquer, PAUSE } from "../_shared/pause.ts";
 import { codePays, hmDuPays, type Recruteur } from "../_shared/hub_posteurs.ts";
 import {
   type CandidatureRuul,
@@ -60,7 +60,7 @@ import { estManque, OBJET_KYC, texteKyc } from "../_shared/ruul_kyc.ts";
 import { CAS_REPORTES, casReporte, texteRappelReporte } from "../_shared/ruul_rappel_reportes.ts";
 import { ecrireAuPosteur } from "../_shared/slack_posteur.ts";
 import { ADRESSE_CONNEXION, adresseDeConnexion, slackEnPause } from "../_shared/ruul_adresses.ts";
-import { connecter, lienRuul, lireReglageConnect } from "../_shared/ruul_connect.ts";
+import { connecter, lienFrais, lienRuul, lireReglageConnect } from "../_shared/ruul_connect.ts";
 import { dansFenetre, type Decision, emailParcours, etatRuul, type EtatParcours, PARIS, prochainEnvoi, ruulPret, type TypeParcours } from "../_shared/parcours_ruul.ts";
 import { partiesLocales as partiesParis } from "../_shared/relances.ts";
 import { motDePasseRecrue } from "../_shared/mot_de_passe.ts";
@@ -80,6 +80,23 @@ import {
   texteDepuisHtml,
 } from "../_shared/emails.ts";
 import { urlEmailSite } from "../_shared/site.ts";
+import { avecLienMotDePasse, LIEN_APERCU, VAR_LIEN_MOT_DE_PASSE } from "../_shared/lien_mot_de_passe.ts";
+import { lireParLots } from "../_shared/lots.ts";
+import { envoyerWhatsApp, lireModeWhatsApp, modelesApprouves } from "../_shared/whatsapp_envoi.ts";
+import { type FaitsRelance, modeleRelance, paysRelance } from "../_shared/whatsapp_relances.ts";
+import { fenetreOuverte, heureOk as heureOkWhatsApp, modeLive, numeroAutorise, refusRelance } from "../_shared/whatsapp.ts";
+import {
+  casRelance,
+  compter,
+  exclusionRelance,
+  MODELES_ECARTES_RELANCE,
+  type RecrueCohorte,
+  type SectionRelance,
+  sectionsRelance,
+  texteRelanceCohorte,
+  texteWhatsAppRelance,
+  typeWhatsAppRelance,
+} from "../_shared/relance_cohorte.ts";
 import { assertAuthorised, json, messageErreur, serviceClient } from "../_shared/supabase.ts";
 
 const URL_FONCTION = "https://mbikecieskoobeizixig.supabase.co/functions/v1/ruul";
@@ -203,6 +220,9 @@ Deno.serve(async (request) => {
     if (body?.action === "perdus") return json(await perdus(supabase, body));
     // 13/11 (Max) : une relance Ruul ponctuelle à une cohorte (« Invited » pas prêts) : la liste, puis l'envoi avec confirmer: true.
     if (body?.action === "relance_ruul") return json(await relanceRuul(supabase, body));
+    // 30/11 (Max) : la relance groupée d'une cohorte (jamais connecté, warm-up pas lancé, Ruul pas READY) : un seul
+    // message par personne (email + WhatsApp si accord). Simulation sans confirmer: true ; envoi avec confirmer: true.
+    if (body?.action === "relance_cohorte") return json(await relanceCohorte(supabase, body));
     // 0592 : « dimanche » (ancien nom de la tâche) et « soir » : la liste de tous les soirs.
     // 18/11 (Max) : relance « finir son installation Ruul » (KYC, banque, inscription) : email + dashboard + Slack,
     // dans la langue du posteur ; jeudi et samedi (cron), ou maintenant avec forcer: true ; simuler: true n'envoie rien.
@@ -295,15 +315,17 @@ async function langueDuPosteur(supabase: Supabase, posterId: string | null | und
  * langue et par texte, puis réutilisé) avec le pied (phrase Help, signature, lien d'arrêt) ; le nom, le mot de
  * passe, les liens, les emails, les @ et les montants restent exacts. Traduction impossible : l'anglais, comme avant.
  */
-async function emailTraduit(supabase: Supabase, posterId: string | null | undefined, e: EmailRuul, secrets: (string | null | undefined)[] = []): Promise<{ objet: string; html: string; texte: string }> {
+// 30/11 : `trad` (le cache des traductions) : un client en lecture seule pour une simulation (rien n'est écrit).
+async function emailTraduit(supabase: Supabase, posterId: string | null | undefined, e: EmailRuul, secrets: (string | null | undefined)[] = [],
+  trad: Supabase = supabase): Promise<{ objet: string; html: string; texte: string }> {
   const langue = await langueDuPosteur(supabase, posterId);
   if (!langueTraduite(langue)) return { objet: e.objet, ...rendreEmailRuul(e) };
   const s = secrets.filter((x): x is string => typeof x === "string");
   // Un bouton dont le nom est cité dans le texte garde son nom anglais (le texte le cite tel quel).
   const boutonCite = !!e.bouton && e.corps.includes(e.bouton.texte);
   const [{ champs: t }, { champs: pied }] = await Promise.all([
-    traduireChamps(supabase, langue, { objet: e.objet, corps: e.corps, bouton: e.bouton && !boutonCite ? e.bouton.texte : null }, s),
-    traduireChamps(supabase, langue, { ...PIED_EN }),
+    traduireChamps(trad, langue, { objet: e.objet, corps: e.corps, bouton: e.bouton && !boutonCite ? e.bouton.texte : null }, s),
+    traduireChamps(trad, langue, { ...PIED_EN }),
   ]);
   const r = rendreEmailRuul({
     ...e, objet: t.objet, corps: t.corps, bouton: e.bouton ? { texte: t.bouton ?? e.bouton.texte, lien: e.bouton.lien } : e.bouton,
@@ -1802,4 +1824,361 @@ async function confirmerArret(supabase: Supabase, posterId: string) {
   const env = await envoyerEmail(to, r.objet, r.html, r.texte, URL_DASHBOARD_OS, ["ruul", "parcours", "arret"]);
   await supabase.from("ruul_parcours_envois").upsert({ poster_id: posterId, cle: "arret", type: "arret", ok: env.ok, canaux: env.ok ? ["email"] : [], erreur: env.erreur, envoye_at: new Date().toISOString() },
     { onConflict: "poster_id,cle" });
+}
+
+// ---------------------------------------------------------------------------
+// 30/11 (Max) : la relance groupée d'une cohorte, une seule fois par personne et par jour.
+//   a) jamais connecté : son login et son lien personnel « Set my password » (mot_de_passe_lien_creer, comme la
+//      relance « log in » de recrues-check et l'action du support : aucun mot de passe n'est créé ici) ;
+//   b) pas de warm-up lancé (comptes perso) : les étapes du warm-up ;
+//   c) posteur Ruul pas READY : son lien Ruul (lienRuul) et l'étape qui bloque (resteRuul, selon son statut).
+// Email à sa vraie adresse (ruul_adresse_joignable), traduit dans sa langue (emailTraduit), avec le lien d'arrêt ;
+// WhatsApp seulement avec son accord (posteur_contacts), garde-fous des relances WhatsApp compris.
+// Sans confirmer: true : la simulation (rien n'est envoyé ni écrit). Journal : ruul_parcours_envois (cle
+// relance_cohorte:<cohorte>:<jour>), posé AVANT l'envoi : jamais deux fois la même personne le même jour.
+// ---------------------------------------------------------------------------
+
+const EN_COURS = "en cours";
+const LIEN_RUUL_APERCU = "(personal Ruul link, created when the message is sent)";
+
+/** Le cache des traductions lu sans jamais être écrit (simulation). */
+function lectureSeule(supabase: Supabase): Supabase {
+  return {
+    from: (t: string) => {
+      const q = supabase.from(t);
+      return { select: q.select.bind(q), upsert: () => Promise.resolve({ data: null, error: null }) };
+    },
+  } as unknown as Supabase;
+}
+
+interface ProfilCohorte {
+  id: string;
+  prenom: string | null;
+  email: string | null;
+  canal_paie: string | null;
+  ruul_onboarding: string | null;
+  ruul_email: string | null;
+  ruul_jeton: string | null;
+  ruul_ne_pas_inviter: string | null;
+  ruul_retire_at: string | null;
+  relances_stop_at: string | null;
+  premiere_connexion_at: string | null;
+}
+
+interface LigneCohorte {
+  p: ProfilCohorte;
+  r: RecrueCohorte;
+  sections: SectionRelance[];
+  cas: string | null;
+  exclusion: string | null;
+  handle: string | null;
+  adresse: string | null;
+  /** Le WhatsApp prévu (null : pas d'accord) ; `refus` : pourquoi il ne part pas. */
+  wa: { e164: string; modele: { nom: string; langue: string; variables: string[] } | null; libre: boolean; refus: string | null } | null;
+}
+
+// deno-lint-ignore no-explicit-any
+async function relanceCohorte(supabase: Supabase, body: any) {
+  const cohorte = String(body?.cohorte ?? "");
+  if (!/^\d{4}-\d{2}-\d{2}$/.test(cohorte)) return { ok: false, error: "cohorte (lundi AAAA-MM-JJ) obligatoire" };
+  const confirmer = body?.confirmer === true;
+  const filtre = ids(body?.poster_ids);
+  const exclureVoixJoin = body?.exclure_voix_join === true;
+  // 30/11 (Max) : WhatsApp allumé après l'envoi des emails du jour. Ce mode n'envoie QUE le WhatsApp (modèle approuvé),
+  // à ceux déjà relancés aujourd'hui sans WhatsApp ; jamais un 2e email, jamais un nouveau lien de mot de passe.
+  const waSeul = body?.whatsapp_seul === true;
+  const max = Math.min(150, Math.max(1, Number(body?.max ?? 60)));
+  const maintenant = new Date();
+  const jour = jourParis(maintenant);
+  const cle = `relance_cohorte:${cohorte}:${jour}`;
+
+  if (confirmer) {
+    if (await bloquer(supabase, { fonction: "ruul", action: "relance_cohorte" })) return { ok: false, error: PAUSE };
+    if (!dansFenetre(maintenant, "ruul")) return { ok: false, error: "hors de la fenêtre 9 h–20 h (Paris) : rien n'est parti" };
+  }
+
+  // 1. La cohorte (actifs), filtrée par poster_ids si donnés.
+  let q = supabase.from("profiles")
+    .select("id, prenom, email, canal_paie, ruul_onboarding, ruul_email, ruul_jeton, ruul_ne_pas_inviter, ruul_retire_at, relances_stop_at, premiere_connexion_at")
+    .eq("cohorte_lundi", cohorte).eq("is_active", true);
+  if (filtre.size) q = q.in("id", [...filtre]);
+  const { data: profils, error } = await q;
+  if (error) throw error;
+  const liste = (profils ?? []) as ProfilCohorte[];
+  const tous = liste.map((p) => p.id);
+
+  // 2. Ce qui manque et ce qui écarte (lectures par lots de 100).
+  const [comptes, npc, arrets, pauses, demandes, deja, faitsWa] = await Promise.all([
+    lireParLots(tous, "comptes", (l) => supabase.from("comptes").select("poster_id, handle_tiktok, warmup_started_at, is_active, created_at")
+      .in("poster_id", l).eq("type_compte", "perso").order("created_at", { ascending: true })),
+    lireParLots(tous, "ne_plus_contacter", (l) => supabase.from("ne_plus_contacter").select("poster_id").in("poster_id", l).is("leve_at", null)),
+    lireParLots(tous, "arrets", (l) => supabase.from("arrets").select("poster_id").in("poster_id", l).is("annule_at", null)),
+    lireParLots(tous, "posteur_pauses", (l) => supabase.from("posteur_pauses").select("poster_id").in("poster_id", l).gt("jusqu_au", maintenant.toISOString())),
+    lireParLots(tous, "demandes_arret", (l) => supabase.from("demandes_arret").select("poster_id").in("poster_id", l).is("decision", null)),
+    lireParLots(tous, "ruul_parcours_envois", (l) => supabase.from("ruul_parcours_envois").select("poster_id, ok, canaux, erreur").in("poster_id", l).eq("cle", cle)),
+    supabase.rpc("whatsapp_relances_faits").then(({ data, error: e }) => {
+      if (e) throw new Error(`whatsapp_relances_faits : ${e.message}`);
+      return (data ?? []) as FaitsRelance[];
+    }),
+  ]);
+  const warmup = new Set<string>();
+  const handles = new Map<string, string>();
+  for (const c of comptes as { poster_id: string; handle_tiktok: string | null; warmup_started_at: string | null; is_active: boolean | null }[]) {
+    if (c.warmup_started_at) warmup.add(c.poster_id);
+    if (c.handle_tiktok && c.is_active !== false && !handles.has(c.poster_id)) handles.set(c.poster_id, c.handle_tiktok.replace(/^@/, ""));
+  }
+  const setDe = (x: unknown[]) => new Set((x as { poster_id: string }[]).map((y) => y.poster_id));
+  const [nePlus, arretes, enPause] = [setDe(npc), setDe(arrets), setDe([...pauses, ...demandes])];
+  const lignesDuJour = deja as { poster_id: string; ok: boolean; canaux: string[] | null; erreur: string | null }[];
+  const dejaFait = waSeul
+    ? new Set(lignesDuJour.filter((d) => (d.canaux ?? []).includes("whatsapp")).map((d) => d.poster_id))
+    : new Set(lignesDuJour.filter((d) => d.ok || (d.canaux ?? []).length > 0 || d.erreur === EN_COURS).map((d) => d.poster_id));
+  const relancesDuJour = new Set(lignesDuJour.filter((d) => (d.canaux ?? []).length > 0).map((d) => d.poster_id));
+  const voix = await voixJoin(supabase);
+  // Connecté : premiere_connexion_at, sinon la dernière connexion lue dans auth.users (last_sign_in_at).
+  const connectes = new Set(liste.filter((p) => p.premiere_connexion_at).map((p) => p.id));
+  await enParallele(liste.filter((p) => !p.premiere_connexion_at), 8, async (p) => {
+    const { data } = await supabase.auth.admin.getUserById(p.id);
+    if (data?.user?.last_sign_in_at) connectes.add(p.id);
+  });
+  // L'adresse email joignable (Ruul, candidature, email perso ; jamais le login @sophia.com ni une adresse revenue).
+  const adresses = new Map<string, string>();
+  await enParallele(liste, 8, async (p) => {
+    const { data } = await supabase.rpc("ruul_adresse_joignable", { p_poster: p.id });
+    if (typeof data === "string" && data && !adresseDeConnexion(data)) adresses.set(p.id, data);
+  });
+
+  // 3. WhatsApp : accord, garde-fous des relances (arrêt, absence, panne, 1/jour, 4/semaine, 9 h – 21 h), mode test,
+  // second verrou whatsapp_relances.live, modèle APPROVED ; texte libre seulement dans la fenêtre de 24 h.
+  const modeWa = await lireModeWhatsApp(supabase);
+  const reglageWa = await reglageTexte(supabase, "whatsapp_relances") as { live?: unknown } | null;
+  const verrouWa = modeLive(modeWa) && reglageWa?.live !== true ? "WhatsApp verrouillé (réglage whatsapp_relances.live éteint)" : null;
+  const approuves = new Set([...await modelesApprouves(supabase)].filter((n) => !MODELES_ECARTES_RELANCE.includes(n)));
+  const dansCohorte = new Set(tous);
+  const faitsParPosteur = new Map<string, FaitsRelance>();
+  for (const f of faitsWa) {
+    if (!f.poster_id || !dansCohorte.has(f.poster_id)) continue;
+    const avant = faitsParPosteur.get(f.poster_id);
+    if (!avant || (!avant.optin_at && f.optin_at)) faitsParPosteur.set(f.poster_id, f);
+  }
+  const numeros = [...faitsParPosteur.values()].map((f) => f.e164);
+  const derniers = new Map<string, string>();
+  if (numeros.length) {
+    const recus = await lireParLots(numeros, "whatsapp_recus", (l) => supabase.from("whatsapp_recus").select("de, recu_at").in("de", l));
+    for (const x of recus as { de: string; recu_at: string }[]) if (!derniers.has(x.de) || derniers.get(x.de)! < x.recu_at) derniers.set(x.de, x.recu_at);
+  }
+
+  const lignes: LigneCohorte[] = liste.map((p) => {
+    const f = faitsParPosteur.get(p.id);
+    const r: RecrueCohorte = {
+      poster_id: p.id, connecte: connectes.has(p.id), warmup_lance: warmup.has(p.id), canal_paie: p.canal_paie, ruul_onboarding: p.ruul_onboarding,
+      ruul_ecarte: !!String(p.ruul_ne_pas_inviter ?? "").trim() || !!p.ruul_retire_at, relances_stop_at: p.relances_stop_at,
+      ne_plus_contacter: nePlus.has(p.id), arrete: arretes.has(p.id), en_pause: enPause.has(p.id), deja_aujourdhui: dejaFait.has(p.id),
+      email: adresses.has(p.id), whatsapp: !!f?.optin_at && !f?.optout_at, voix_join: voix.has(p.id),
+    };
+    const sections = sectionsRelance(r);
+    let wa: LigneCohorte["wa"] = null;
+    if (r.whatsapp && f) {
+      const type = typeWhatsAppRelance(sections);
+      const libre = fenetreOuverte(derniers.get(f.e164), maintenant);
+      const modele = type ? modeleRelance(type, { ...f, handle: handles.get(p.id) ?? null }, approuves) : null;
+      const refus = verrouWa ?? refusRelance({
+        modeAutorise: numeroAutorise(modeWa, f.e164), optin: true, optout: false, arrete: !!f.arrete, absent: !!f.absent, panne: !!f.panne,
+        envoisJour: f.envois_jour ?? 0, envoisSemaine: f.envois_semaine ?? 0, heureOk: heureOkWhatsApp(paysRelance(f), maintenant),
+      }) ?? (libre || modele ? null : "modèle pas approuvé chez Meta");
+      wa = { e164: f.e164, modele: libre ? null : modele, libre, refus };
+    }
+    let exclusion = exclusionRelance(r, sections, { exclureVoixJoin });
+    if (!exclusion && !r.email && wa?.refus) exclusion = `pas d'email, WhatsApp impossible (${wa.refus})`;
+    return { p, r, sections, cas: casRelance(sections), exclusion, handle: handles.get(p.id) ?? null, adresse: adresses.get(p.id) ?? null, wa };
+  });
+  const waPart = (l: LigneCohorte) => !!l.wa && !l.wa.refus;
+  // whatsapp_seul : ceux déjà relancés aujourd'hui (email parti), avec un WhatsApp possible par modèle.
+  const cibles = lignes.filter((l) => !l.exclusion && (!waSeul || (relancesDuJour.has(l.p.id) && waPart(l) && !!l.wa!.modele)));
+  const bilan = {
+    ok: true, cohorte, jour, simulation: !confirmer,
+    pause: await automationEnPause(supabase), fenetre_9h_20h_paris: dansFenetre(maintenant, "ruul"),
+    total_actifs: liste.length,
+    // Les cas de la demande sur toute la cohorte (avant exclusions) : a jamais connecté, b connecté sans warm-up, c Ruul pas READY.
+    cohorte_cas: {
+      a_jamais_connecte: lignes.filter((l) => l.sections.includes("connexion")).length,
+      b_connecte_sans_warmup: lignes.filter((l) => !l.sections.includes("connexion") && l.sections.includes("warmup")).length,
+      c_ruul_pas_ready: lignes.filter((l) => l.sections.includes("ruul")).length,
+      stop: lignes.filter((l) => l.r.relances_stop_at).length,
+    },
+    a_relancer: cibles.length,
+    par_cas: compter(cibles, (l) => l.cas),
+    par_section: compter(cibles.flatMap((l) => l.sections), (s) => s),
+    ruul_par_statut: compter(cibles.filter((l) => l.sections.includes("ruul")), (l) => l.p.ruul_onboarding ?? "inconnu"),
+    exclus: compter(lignes, (l) => l.exclusion),
+    voix_join_dans_les_cibles: cibles.filter((l) => l.r.voix_join).length,
+    email: { partiraient: cibles.filter((l) => l.adresse).length, sans_adresse: cibles.filter((l) => !l.adresse).length },
+    whatsapp: {
+      avec_accord: cibles.filter((l) => l.wa).length,
+      partiraient: cibles.filter(waPart).length,
+      texte_libre_24h: cibles.filter((l) => waPart(l) && l.wa!.libre).length,
+      modeles: compter(cibles.filter(waPart), (l) => l.wa!.libre ? "texte_libre" : l.wa!.modele?.nom ?? null),
+      refus: compter(cibles.filter((l) => l.wa?.refus), (l) => l.wa!.refus),
+      verrou: verrouWa,
+    },
+  };
+
+  const reglageConnect = await lireReglageConnect(supabase);
+  /** Le message d'une personne : anglais (source), puis rendu traduit. `envoi` : les vrais liens personnels. */
+  const preparer = async (l: LigneCohorte, envoi: boolean) => {
+    const { p } = l;
+    let ruulLien: string | null = null;
+    if (l.sections.includes("ruul")) {
+      if (envoi) ruulLien = await lienRuul(supabase, p.id, reglageConnect).catch(() => null);
+      else if (reglageConnect.connect_actif) {
+        // Simulation : le lien gardé s'il est encore frais, jamais d'appel à Ruul (il créerait un lien).
+        const { data: lien } = await supabase.from("ruul_liens").select("url, cree_at, env").eq("poster_id", p.id).maybeSingle();
+        ruulLien = lienFrais(lien as { url: string; cree_at: string; env: string } | null, reglageConnect.env) ? (lien as { url: string }).url : LIEN_RUUL_APERCU;
+      }
+    }
+    const t = texteRelanceCohorte(l.sections, {
+      prenom: p.prenom, dashboard: URL_DASHBOARD_OS, login: p.email, lienMotDePasse: envoi ? VAR_LIEN_MOT_DE_PASSE : LIEN_APERCU,
+      handle: l.handle, ruul_onboarding: p.ruul_onboarding, ruul_email: p.ruul_email, ruul_lien: ruulLien,
+    });
+    let corps = t.corps;
+    if (envoi && l.sections.includes("connexion")) {
+      // Le lien personnel « Set my password » (14 jours, usage unique), créé maintenant.
+      const lien = await avecLienMotDePasse(supabase, p.id, corps, URL_DASHBOARD_OS, "ruul:relance_cohorte");
+      if (lien.erreur) return { erreur: lien.erreur };
+      corps = lien.texte;
+    }
+    const lienStop = p.ruul_jeton ? `${URL_FONCTION}?stop=${envoi ? p.ruul_jeton : "<jeton>"}` : URL_DASHBOARD_OS;
+    const trad = envoi ? supabase : lectureSeule(supabase);
+    const secrets = [p.prenom, p.email, p.ruul_email];
+    const langue = await langueDuPosteur(supabase, p.id);
+    const email = await emailTraduit(supabase, p.id, { objet: t.objet, corps, bouton: t.bouton, lienStop }, secrets, trad);
+    let waTexte: string | null = null;
+    if (l.wa?.libre) {
+      const { champs } = await traduireChamps(trad, langue, { corps }, secrets.filter((x): x is string => !!x));
+      waTexte = texteWhatsAppRelance(champs.corps);
+    }
+    // account_ready sans email : le lien « Set my password » à la place du lien du dashboard.
+    const lienMdp = corps.match(/https?:\/\/\S+\/set-password\?t=\S+/)?.[0] ?? null;
+    const modele = l.wa?.modele && l.wa.modele.nom === "account_ready" && !l.adresse && lienMdp
+      ? { ...l.wa.modele, variables: [l.wa.modele.variables[0], lienMdp] } : l.wa?.modele ?? null;
+    return { erreur: null, email, lienStop, waTexte, modele, langue };
+  };
+
+  if (!confirmer) {
+    // 3 aperçus complets (un par cas, dans une autre langue que l'anglais si possible) ; rien n'est envoyé ni écrit.
+    const apercus: Record<string, unknown>[] = [];
+    const choix: [string, (l: LigneCohorte) => boolean][] = [
+      ["a", (l) => l.sections.includes("connexion")],
+      ["b", (l) => !l.sections.includes("connexion") && l.sections.includes("warmup")],
+      ["c", (l) => l.cas === "c"],
+    ];
+    for (const [nom, ok] of choix) {
+      const candidats = cibles.filter(ok).slice(0, 15);
+      let choisi = candidats[0];
+      for (const l of candidats) {
+        if ((await langueDuPosteur(supabase, l.p.id)) !== "en") {
+          choisi = l;
+          break;
+        }
+      }
+      if (!choisi) continue;
+      const m = await preparer(choisi, false);
+      if (!("email" in m) || !m.email) continue;
+      apercus.push({
+        cas: nom, cas_complet: choisi.cas, poster_id: choisi.p.id, prenom: choisi.p.prenom, langue: m.langue, a: choisi.adresse,
+        objet: m.email.objet, texte: m.email.texte,
+        whatsapp: choisi.wa ? { refus: choisi.wa.refus, texte_libre: m.waTexte, modele: m.modele } : null,
+      });
+    }
+    return { ...bilan, apercus, consigne: "simulation : rien n'est parti ni écrit. confirmer: true pour envoyer." };
+  }
+
+  // 4. L'envoi : la ligne du journal d'abord (jamais deux fois le même jour), puis l'email et le WhatsApp.
+  const debut = Date.now();
+  const resultats: { poster_id: string; cas: string | null; canaux: string[]; erreur: string | null; ignore?: string }[] = [];
+  if (waSeul) {
+    // Le WhatsApp seul, par modèle approuvé, ajouté à la ligne du journal d'aujourd'hui (canaux + « whatsapp »).
+    await enParallele(cibles.slice(0, max), 4, async (l) => {
+      if (Date.now() - debut > 100_000) return;
+      const base = { poster_id: l.p.id, cas: l.cas, canaux: [] as string[], erreur: null as string | null };
+      const { data: ligne } = await supabase.from("ruul_parcours_envois").select("canaux").eq("poster_id", l.p.id).eq("cle", cle).maybeSingle();
+      const avant = ((ligne as { canaux: string[] | null } | null)?.canaux ?? []);
+      if (avant.includes("whatsapp")) return void resultats.push({ ...base, ignore: "WhatsApp déjà parti aujourd'hui" });
+      try {
+        const langue = await langueDuPosteur(supabase, l.p.id);
+        const w = await envoyerWhatsApp(supabase, {
+          e164: l.wa!.e164, posterId: l.p.id, motif: "relance_cohorte", cle: `relance_cohorte:${l.p.id}:${jour}`, modele: l.wa!.modele, langueCible: langue,
+        });
+        if (w.ok) base.canaux.push("whatsapp");
+        else base.erreur = `whatsapp : ${w.erreur ?? w.statut}`;
+      } catch (e) {
+        base.erreur = messageErreur(e);
+      }
+      if (base.canaux.length) {
+        await supabase.from("ruul_parcours_envois").update({ ok: true, canaux: [...avant, "whatsapp"] }).eq("poster_id", l.p.id).eq("cle", cle);
+      }
+      resultats.push(base);
+    });
+    return {
+      ...bilan, whatsapp_seul: true,
+      whatsapps: resultats.filter((x) => x.canaux.includes("whatsapp")).length,
+      echecs: resultats.filter((x) => !x.canaux.length && !x.ignore).length,
+      deja: resultats.filter((x) => x.ignore).length,
+      restants: Math.max(0, cibles.length - resultats.length),
+      erreurs: resultats.filter((x) => x.erreur).slice(0, 30),
+    };
+  }
+  await enParallele(cibles.slice(0, max), 4, async (l) => {
+    if (Date.now() - debut > 100_000) return;
+    const base = { poster_id: l.p.id, cas: l.cas, canaux: [] as string[], erreur: null as string | null };
+    const at = new Date().toISOString();
+    const { error: eIns } = await supabase.from("ruul_parcours_envois")
+      .insert({ poster_id: l.p.id, cle, type: "relance_cohorte", ok: false, canaux: [], erreur: EN_COURS, envoye_at: at });
+    if (eIns) {
+      if (eIns.code !== "23505") return void resultats.push({ ...base, erreur: `journal : ${eIns.message}` });
+      // Une ligne d'aujourd'hui sans aucun canal parti (échec) : reprise ; sinon déjà relancé.
+      const { data: repris } = await supabase.from("ruul_parcours_envois").update({ erreur: EN_COURS, envoye_at: at })
+        .eq("poster_id", l.p.id).eq("cle", cle).eq("ok", false).eq("canaux", "{}").neq("erreur", EN_COURS).select("id");
+      if (!repris?.length) return void resultats.push({ ...base, ignore: "déjà relancé aujourd'hui" });
+    }
+    const erreurs: string[] = [];
+    try {
+      const m = await preparer(l, true);
+      if (!("email" in m) || !m.email) erreurs.push(m.erreur ?? "message non préparé");
+      else {
+        if (l.adresse) {
+          const r = await envoyerEmail(l.adresse, m.email.objet, m.email.html, m.email.texte, m.lienStop, ["relance_cohorte", cohorte, ...l.sections]);
+          if (r.ok) base.canaux.push(r.en_file ? "email_en_file" : "email");
+          else erreurs.push(`email : ${r.erreur}`);
+        }
+        if (l.wa && !l.wa.refus && (m.waTexte || m.modele)) {
+          const w = await envoyerWhatsApp(supabase, {
+            e164: l.wa.e164, posterId: l.p.id, motif: "relance_cohorte", cle: `relance_cohorte:${l.p.id}:${jour}`,
+            ...(m.waTexte ? { texte: m.waTexte } : { modele: m.modele, langueCible: m.langue }),
+          });
+          if (w.ok) base.canaux.push("whatsapp");
+          else erreurs.push(`whatsapp : ${w.erreur ?? w.statut}`);
+        }
+      }
+    } catch (e) {
+      erreurs.push(messageErreur(e));
+    }
+    base.erreur = erreurs.length ? erreurs.join(" ; ") : null;
+    await supabase.from("ruul_parcours_envois")
+      .update({ ok: base.canaux.length > 0, canaux: base.canaux, erreur: base.erreur ?? (base.canaux.length ? null : "aucun canal") })
+      .eq("poster_id", l.p.id).eq("cle", cle);
+    resultats.push(base);
+  });
+  const partis = resultats.filter((x) => x.canaux.length);
+  return {
+    ...bilan,
+    envoyes: partis.length,
+    emails: partis.filter((x) => x.canaux.some((c) => c.startsWith("email"))).length,
+    whatsapps: partis.filter((x) => x.canaux.includes("whatsapp")).length,
+    echecs: resultats.filter((x) => !x.canaux.length && !x.ignore).length,
+    deja_relances: resultats.filter((x) => x.ignore).length,
+    restants: Math.max(0, cibles.length - resultats.length),
+    erreurs: resultats.filter((x) => x.erreur).slice(0, 30),
+    consigne: "restants > 0 : rappeler la même action (les personnes déjà relancées aujourd'hui sont sautées).",
+  };
 }

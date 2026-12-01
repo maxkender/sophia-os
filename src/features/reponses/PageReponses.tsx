@@ -6,6 +6,7 @@ import { PageHeader } from "@/components/layout/PageHeader";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
+import { ErreurChargement } from "@/components/ui/etats";
 import { OngletsAuto, PanneauOnglet } from "@/features/auto/OngletsAuto";
 import { lireMessagesEnvoyes, messageRepondu, type MessageEnvoye } from "@/features/auto/sent/api";
 import { useLibelleType } from "@/features/auto/sent/journal";
@@ -166,7 +167,7 @@ function Ligne({ r, ctx }: { r: ReponsePosteur; ctx: Contexte }) {
             </Button>
           ))}
       </div>
-      {maj.error && <p className="text-xs text-destructive">{(maj.error as Error).message}</p>}
+      <ErreurChargement erreur={maj.error} />
     </li>
   );
 }
@@ -235,7 +236,7 @@ export function PageReponses() {
         <Badge variant={mode === "on" ? "success" : mode === "test" ? "warning" : "secondary"}>{t(`interrupteurs.modes.${mode}`)}</Badge>
         <span className="text-muted-foreground">{t(`reponses.aide.${mode}`)}</span>
       </p>
-      {lu.error && <p className="text-sm text-destructive">{(lu.error as Error).message}</p>}
+      <ErreurChargement erreur={lu.error} />
       <OngletsAuto
         id="received"
         libelle={t("autoOnglets.received.ongletsAria")}

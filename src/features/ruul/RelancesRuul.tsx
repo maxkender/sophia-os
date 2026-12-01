@@ -1,6 +1,7 @@
 import { useQuery } from "@tanstack/react-query";
 
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
+import { Chargement, ErreurChargement } from "@/components/ui/etats";
 import { supabase } from "@/lib/supabase/client";
 
 /**
@@ -47,8 +48,8 @@ export function RelancesRuul() {
         </CardDescription>
       </CardHeader>
       <CardContent className="space-y-2">
-        {q.error && <p className="text-sm text-destructive">{(q.error as Error).message}</p>}
-        {!q.data && !q.error && <p className="text-sm text-muted-foreground">Chargement…</p>}
+        <ErreurChargement erreur={q.error} />
+        {!q.data && !q.error && <Chargement />}
         {q.data?.map((e) => (
           <details key={e.type} className="rounded-lg border p-3" data-testid="relance-ruul">
             <summary className="cursor-pointer text-sm">

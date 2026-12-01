@@ -111,6 +111,27 @@ export interface LotRuul {
   /** 0737 : le devis Ruul (POST /payouts/calculate) : le total à virer, frais compris. */
   devis?: DevisRuul | null;
   devis_at?: string | null;
+  /** 0884 (30/11) : le lot part en paquets, un paiement Ruul et un virement par paquet. */
+  envois?: EnvoiRuul[];
+}
+
+/** 0884 : un paiement Ruul du lot (un paquet de lignes). */
+export interface EnvoiRuul {
+  id: string;
+  numero: number;
+  env: string;
+  lignes: number;
+  net_usd: number;
+  /** inconnu : pas encore de réponse claire (reclic = même envoi) ; cree : créé chez Ruul ; refuse : refus net. */
+  resultat: "inconnu" | "cree" | "refuse";
+  essais: number;
+  http?: number | null;
+  erreur?: string | null;
+  batch_id?: number | null;
+  statut_ruul?: string | null;
+  funding?: FundingRuul | null;
+  resume?: { rows?: number; byStatus?: Record<string, number> } | null;
+  lu_at?: string | null;
 }
 
 export interface FundingRuul {
@@ -127,6 +148,8 @@ export interface DevisRuul {
   lignes: number;
   net_usd: number;
   payment: { total?: number | null; subtotal?: number | null; ruulCommissionFee?: number | null; gatewayFee?: number | null; vatTotal?: number | null };
+  /** 0884 : le détail par paquet (un paiement Ruul chacun). */
+  paquets?: { numero: number; lignes: number; net_usd: number; total: number | null }[];
 }
 
 export interface TableauRuul {
@@ -167,7 +190,7 @@ export interface MaPaieRuul {
 }
 export const lireMesPaiementsRuul = () => rpc<MaPaieRuul[]>("ruul_mes_paiements");
 export const creerPaiementRuul = (semaine: string) =>
-  invoke<{ ok: boolean; error?: string; deja?: boolean; batch?: number; env?: string }>("ruul-api", { action: "payer", semaine });
+  invoke<{ ok: boolean; error?: string; deja?: boolean; batch?: number; env?: string; paquets?: number; crees?: number[] }>("ruul-api", { action: "payer", semaine });
 export const relirePaiementRuul = (semaine: string) =>
   invoke<{ ok: boolean; error?: string; statut?: string }>("ruul-api", { action: "relire", semaine });
 /** 0740 : ce qui reste dû face à ce que Ruul a déjà payé, et la décision de Max sur une semaine à vérifier. */
@@ -219,21 +242,9 @@ export interface CandidatureRuul {
   reponses: Record<string, string>;
 }
 
-export interface LigneCohorteRuul {
-  site_id: string;
-  nom: string | null;
-  pays: string | null;
-  referral: boolean;
-  cohorte: string | null;
-  poster_id: string | null;
-  stop: boolean;
-  etapes: Record<string, string | null>;
-}
-
 export const lireCandidaturesRuul = () => rpc<CandidatureRuul[]>("ruul_candidatures_liste");
 export const deciderCandidatureRuul = (siteId: string, decision: "acceptee" | "refusee", raison?: string) =>
   rpc<Retour>("ruul_candidature_decider", { p_site_id: siteId, p_decision: decision, p_raison: raison ?? null });
-export const lireCohortesRuul = () => rpc<LigneCohorteRuul[]>("ruul_cohortes");
 
 /** 10/11 : l'email Ruul du posteur connecté (bandeau de l'espace posteur). */
 export interface MonEmailRuul {

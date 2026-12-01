@@ -1,0 +1,54 @@
+{
+  "source_id": "bsg-o391",
+  "type_bleo": "full_test",
+  "titre": "ce que la lecture m'a apporté dans mes études de droit #droit #etudes #pourtoi",
+  "musique_titre": "son original - martin",
+  "musique_url": "https://www.tiktok.com/music/son-original-martin-7513636940659559170",
+  "inspirations": [],
+  "notes": "full test. Accroche jamais faite chez nous, sans thème gagnant connu du label. cta A. Récit « je », aucun fait daté. Angle : la culture comme avantage dans les parcours ambitieux. Routine du 1/12 sur BLEO (par_jour 18 ; angle de placement du label lu avec node ../angle.mjs et appliqué à la slide Sophia ; toute la banque d'images, slide Sophia jamais sur une personne reconnaissable ni sur une appli concurrente ; son en rotation ; validation automatique à 1 h, donc aperçus relus avant dépôt). Jauge : 5 full tests et 13 déclinaisons ; seules les lignes 1 et 2 de la boîte se déclinent (une par thème et par jour), donc 2 déclinaisons et 16 full tests. Lignes sautées : 3, 11, 14 à 16 (« backed by science »), 4 et 6 (accroches de plus de 120 caractères), 5 (accroche exigée bancale), 7 (« tinas ai »), 8 (« neurosciences »), 9 (« je notes »), 10 (« ge things »), 12 (« enterimarnt »), 13 (« other then »).",
+  "slides": [
+    {
+      "position": 1,
+      "media_id": "c21d0050",
+      "texte_overlay": "ce que la lecture m'a apporté\ndans mes études de droit",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    },
+    {
+      "position": 2,
+      "media_id": "c71ab351",
+      "texte_overlay": "1. je lis plus vite\n\nles arrêts, les manuels,\nles textes de loi.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    },
+    {
+      "position": 3,
+      "media_id": "a58936c1",
+      "texte_overlay": "2. j'écris mieux\n\nmes copies sont plus claires,\nmes arguments plus solides.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    },
+    {
+      "position": 4,
+      "media_id": "3d56746d",
+      "texte_overlay": "3. je comprends le contexte\n\nchaque loi a une histoire,\nune époque, une raison.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    },
+    {
+      "position": 5,
+      "media_id": "b7374efa",
+      "texte_overlay": "4. j'ai des exemples\n\nun roman, un procès célèbre.\nles profs adorent.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    },
+    {
+      "position": 6,
+      "media_id": "99d397f3",
+      "texte_overlay": "5. j'ai un temps d'avance\n\navant, je ne connaissais que mes cours.\nmaintenant, j'apprends un truc sur le monde chaque matin. et ma culture fait la différence à l'oral.",
+      "texte_sophia": "5. j'ai un temps d'avance\n\navant, je ne connaissais que mes cours.\nmaintenant, j'ouvre l'appli Sophia chaque matin. et ma culture fait la différence à l'oral.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    },
+    {
+      "position": 7,
+      "media_id": "9ce1684a",
+      "texte_overlay": "tu fais quelles études ?",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    }
+  ]
+}

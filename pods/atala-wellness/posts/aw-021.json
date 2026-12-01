@@ -1,0 +1,123 @@
+{
+ "id": "aw-021",
+ "type_bleo": "full_test",
+ "source": {
+  "url": "https://www.tiktok.com/@healthy_with_emma6/video/7688019097686248726",
+  "vues": 3029,
+  "accroche": "quelques habitudes wellness simples peuvent changer ta vie..."
+ },
+ "titre": {
+  "en": "6 wellness habits that make your days feel lighter"
+ },
+ "legendes": {
+  "en": "lighter days start small 🤍 #wellness #healthyhabits #thatgirl #selfcare #slowliving"
+ },
+ "musique": {
+  "titre": "save a prayer",
+  "url": "https://www.tiktok.com/music/save-a-prayer-7676605388539693838"
+ },
+ "notes": "Full test (boîte vide ; rythme 1, jauge à 0 full test mais boîte vide et aucun post neuf chez elle : ROUTINE §5.2, « ni l'un ni l'autre : des full tests »). Pas d'angle de placement pour le label (node ../angle.mjs, 01/12). Famille « quelques habitudes wellness simples peuvent changer ta vie » / « N habitudes wellness » de @healthy_with_emma6, sujet : la légèreté du quotidien. 7 slides, Atala en 5e, texte selon placement_atala (un seul argument : ton niveau, même de zéro ; « a running coach app like Atala » ; sans « AI »). Aucun chiffre ni étude : des habitudes, sans promesse. Photos : banque de l'OS (sans célébrité, de dos ou de profil) ; Atala : 4fd7afcb (allée bordée d'arbres, de dos, ensemble jaune).",
+ "banque": {
+  "images/banque/lg-couv-a.jpg": "b29f4af3-8875-491e-8b4b-d33d29c28f0f",
+  "images/banque/lg-couv-b.jpg": "17d63c3a-013c-4261-8bc6-166fba0eeed9",
+  "images/banque/lg-soleil.jpg": "316b2074-0dd5-419e-89a6-fd3444e626b5",
+  "images/banque/lg-fenetre.jpg": "5b53e327-93cf-46e1-83c4-5cc9601edd00",
+  "images/banque/lg-manteau.jpg": "7e5fdadd-6019-4b6c-ac6b-9e4c5e67a6b2",
+  "images/banque/lg-course.jpg": "4fd7afcb-dbba-4bb1-bde2-1f01853c3a22",
+  "images/banque/lg-album.jpg": "ec7d4421-529e-400c-be43-9fbe37754437",
+  "images/banque/lg-the.jpg": "0ead4f75-a655-4ff3-8251-415782852e55"
+ },
+ "slides": [
+  {
+   "type": "couverture",
+   "photos": [
+    "images/banque/lg-couv-a.jpg",
+    "images/banque/lg-couv-b.jpg"
+   ],
+   "en": {
+    "titre": "6 wellness habits that make your days feel lighter",
+    "note": "(that actually work)"
+   }
+  },
+  {
+   "type": "habitude",
+   "photo": "images/banque/lg-soleil.jpg",
+   "en": {
+    "titre": "a walk _in the morning sun_",
+    "intro": "before the day gets loud, _10 minutes outside_",
+    "paragraphes": [
+     "sun on your face and fresh air make the whole morning _feel lighter_",
+     "no podcast, _just walk_"
+    ],
+    "chute": "sunlight first, _stress later_"
+   }
+  },
+  {
+   "type": "habitude",
+   "photo": "images/banque/lg-fenetre.jpg",
+   "en": {
+    "titre": "coffee _by the window_",
+    "intro": "never at the desk, _never on the go_",
+    "paragraphes": [
+     "watch the street wake up while you _actually taste your coffee_",
+     "a croissant if it's _that kind of day_"
+    ],
+    "chute": "slow sips, _calm head_"
+   }
+  },
+  {
+   "type": "habitude",
+   "photo": "images/banque/lg-manteau.jpg",
+   "en": {
+    "titre": "walk home _the long way_",
+    "intro": "10 more minutes, _a lot less stress_",
+    "paragraphes": [
+     "leave work at work and let the walk _clear your head_",
+     "cozy coat, _big bag_, no rush"
+    ],
+    "chute": "the long way is _the good way_"
+   }
+  },
+  {
+   "type": "atala",
+   "photo": "images/banque/lg-course.jpg",
+   "en": {
+    "titre": "run, _even if you've never run_",
+    "intro": "running is what makes my week _feel lighter_",
+    "paragraphes": [
+     "i always thought i wasn't _a running girl_, so i never even tried",
+     "my tip: a running coach app like Atala starts you _at your level_, even from zero"
+    ],
+    "appli": "Atala : AI Running Coach",
+    "sous": "Reach your running goals",
+    "legende": "the app:"
+   }
+  },
+  {
+   "type": "habitude",
+   "photo": "images/banque/lg-album.jpg",
+   "en": {
+    "titre": "one album, _no skipping_",
+    "intro": "headphones in, _start to finish_",
+    "paragraphes": [
+     "no scrolling for a new song every 30 seconds. _just listen_",
+     "on a walk, _on the bus_, in bed"
+    ],
+    "chute": "let one thing _be enough_"
+   }
+  },
+  {
+   "type": "habitude",
+   "photo": "images/banque/lg-the.jpg",
+   "en": {
+    "titre": "tea _in the afternoon light_",
+    "intro": "the 4pm break _you actually deserve_",
+    "paragraphes": [
+     "5 minutes by the window, a warm cup, _nothing to do_",
+     "no phone, _no guilt_"
+    ],
+    "chute": "small pause, _lighter evening_"
+   }
+  }
+ ]
+}

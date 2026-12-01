@@ -1,0 +1,459 @@
+{
+ "compte": "fitgirlglowup",
+ "releve_le": "2026-12-01",
+ "abonnes": 25100,
+ "posts_releves": 60,
+ "note": "Ses 30 posts les plus vus parmi les 60 derniers (Apify, 01/12), des diaporamas en anglais (sa légende : seulement des hashtags) : des infographies de musculation pour filles, illustrées (planches d'anatomie des fessiers, listes d'exercices, plannings à la semaine), avec vers la fin une slide d'appli de suivi d'entraînement : chez nous, Calyra à sa place. Son tube : « How to grow your glutes properly » (1,1 M, 22/11, fg-001). Ses slides sont reprises au pixel près (npm run reprendre), ses textes réécrits dans chaque langue.",
+ "posts": [
+  {
+   "rang": 1,
+   "url": "https://www.tiktok.com/@fitgirlglowup/photo/7711044847448149278",
+   "publie_le": "2026-11-22",
+   "vues": 1100000,
+   "likes": 78400,
+   "enregistrements": 79034,
+   "partages": 8301,
+   "slides": 7,
+   "legende": "#fitneslifestyle #womenwholift #gymtok #fitnesstips #glutes ",
+   "musique": {
+    "titre": "original sound - stevelacyoffline",
+    "id": "7667284290392083221"
+   }
+  },
+  {
+   "rang": 2,
+   "url": "https://www.tiktok.com/@fitgirlglowup/photo/7703267930292702494",
+   "publie_le": "2026-11-01",
+   "vues": 250300,
+   "likes": 9818,
+   "enregistrements": 13354,
+   "partages": 3497,
+   "slides": 7,
+   "legende": "#fitgirl #gymmotivation #fitnessjourney #gymvibes #fitness ",
+   "musique": {
+    "titre": "Training Season",
+    "id": "7327973260285544449"
+   }
+  },
+  {
+   "rang": 3,
+   "url": "https://www.tiktok.com/@fitgirlglowup/photo/7700664665277304095",
+   "publie_le": "2026-10-25",
+   "vues": 187400,
+   "likes": 5274,
+   "enregistrements": 7042,
+   "partages": 567,
+   "slides": 6,
+   "legende": "#glutes #fitnessjourney #gymmotivation #firgirl #gymtok ",
+   "musique": {
+    "titre": "TOP FLOOR CALLIN'",
+    "id": "7605179137151076358"
+   }
+  },
+  {
+   "rang": 4,
+   "url": "https://www.tiktok.com/@fitgirlglowup/photo/7699290860466310431",
+   "publie_le": "2026-10-22",
+   "vues": 142600,
+   "likes": 4444,
+   "enregistrements": 4749,
+   "partages": 1321,
+   "slides": 8,
+   "legende": "#fitnessmotivation #gymmotivation #workout #fitgirl #gymtok ",
+   "musique": {
+    "titre": "âm thanh gốc - Trần Long",
+    "id": "7657374829707922192"
+   }
+  },
+  {
+   "rang": 5,
+   "url": "https://www.tiktok.com/@fitgirlglowup/photo/7711797940137757983",
+   "publie_le": "2026-11-24",
+   "vues": 72800,
+   "likes": 3272,
+   "enregistrements": 4331,
+   "partages": 554,
+   "slides": 11,
+   "legende": "#gymmotivation #fitgirl #gymtok #fitnesstips #womenwholift",
+   "musique": {
+    "titre": "Hollow Glass Tides",
+    "id": "7672609891026176050"
+   }
+  },
+  {
+   "rang": 6,
+   "url": "https://www.tiktok.com/@fitgirlglowup/photo/7705493577878539551",
+   "publie_le": "2026-11-07",
+   "vues": 41000,
+   "likes": 1366,
+   "enregistrements": 1309,
+   "partages": 317,
+   "slides": 7,
+   "legende": "#gymmotivation #fitnessjourney #fitgirl #glutes ##fitnesstips ",
+   "musique": {
+    "titre": "Remix my humps",
+    "id": "7294652112231189254"
+   }
+  },
+  {
+   "rang": 7,
+   "url": "https://www.tiktok.com/@fitgirlglowup/photo/7704863006647176479",
+   "publie_le": "2026-11-06",
+   "vues": 22700,
+   "likes": 886,
+   "enregistrements": 538,
+   "partages": 35,
+   "slides": 4,
+   "legende": "#abs #fitgirl #gymmotivation #fitnesstips #womenwholift",
+   "musique": {
+    "titre": "fragment - slowed",
+    "id": "7459875618131413009"
+   }
+  },
+  {
+   "rang": 8,
+   "url": "https://www.tiktok.com/@fitgirlglowup/photo/7704147321847647519",
+   "publie_le": "2026-11-04",
+   "vues": 13700,
+   "likes": 727,
+   "enregistrements": 380,
+   "partages": 27,
+   "slides": 4,
+   "legende": "#fitgirl #gymmotivation #womenwholift #slimwaist #gymtok ",
+   "musique": {
+    "titre": "original sound",
+    "id": "7637438662204672776"
+   }
+  },
+  {
+   "rang": 9,
+   "url": "https://www.tiktok.com/@fitgirlglowup/photo/7703601638405066014",
+   "publie_le": "2026-11-02",
+   "vues": 12300,
+   "likes": 421,
+   "enregistrements": 407,
+   "partages": 45,
+   "slides": 10,
+   "legende": "#fitgirl #womenwholift #gymtok #fitnessjourney #slimwaist ",
+   "musique": {
+    "titre": "audio originale",
+    "id": "7658266120079592224"
+   }
+  },
+  {
+   "rang": 10,
+   "url": "https://www.tiktok.com/@fitgirlglowup/photo/7701157303159983390",
+   "publie_le": "2026-10-27",
+   "vues": 9146,
+   "likes": 196,
+   "enregistrements": 85,
+   "partages": 5,
+   "slides": 4,
+   "legende": "#fitgirl #motivationforthegym #gymvibes #gymmotivation #quads",
+   "musique": {
+    "titre": "оригинальный звук",
+    "id": "7660841093667293985"
+   }
+  },
+  {
+   "rang": 11,
+   "url": "https://www.tiktok.com/@fitgirlglowup/photo/7702963293438086430",
+   "publie_le": "2026-10-31",
+   "vues": 6933,
+   "likes": 253,
+   "enregistrements": 293,
+   "partages": 21,
+   "slides": 6,
+   "legende": "#fitgirl #workout #slimwaist #homeworkout #gymmotivation ",
+   "musique": {
+    "titre": "Gym Fitness",
+    "id": "7293006349269190658"
+   }
+  },
+  {
+   "rang": 12,
+   "url": "https://www.tiktok.com/@fitgirlglowup/photo/7711431488163679519",
+   "publie_le": "2026-11-23",
+   "vues": 6650,
+   "likes": 229,
+   "enregistrements": 202,
+   "partages": 13,
+   "slides": 6,
+   "legende": "#fitgirl #gymmotivation #fitnessjourney #gymtok #womenwholift ",
+   "musique": {
+    "titre": "original sound",
+    "id": "7540842956922145591"
+   }
+  },
+  {
+   "rang": 13,
+   "url": "https://www.tiktok.com/@fitgirlglowup/photo/7709303348935085343",
+   "publie_le": "2026-11-18",
+   "vues": 5752,
+   "likes": 190,
+   "enregistrements": 138,
+   "partages": 14,
+   "slides": 5,
+   "legende": "#gymmotivation #fitnessjourney #slimwaist #glutes #fitnesstips ",
+   "musique": {
+    "titre": "Why are hot people using dis sound",
+    "id": "7118977109430782763"
+   }
+  },
+  {
+   "rang": 14,
+   "url": "https://www.tiktok.com/@fitgirlglowup/photo/7705043291917618462",
+   "publie_le": "2026-11-06",
+   "vues": 4898,
+   "likes": 119,
+   "enregistrements": 160,
+   "partages": 12,
+   "slides": 7,
+   "legende": "#fitnesstips #fitgirl #glutes #gymtok #womenwholift",
+   "musique": {
+    "titre": "Obsessed",
+    "id": "222501275937034240"
+   }
+  },
+  {
+   "rang": 15,
+   "url": "https://www.tiktok.com/@fitgirlglowup/photo/7710449449033600286",
+   "publie_le": "2026-11-21",
+   "vues": 4884,
+   "likes": 129,
+   "enregistrements": 121,
+   "partages": 25,
+   "slides": 9,
+   "legende": "#fitgirl #fitnessjourney #gymmotivation #gymvibes #womenwholift ",
+   "musique": {
+    "titre": "original sound",
+    "id": "7378132656419441441"
+   }
+  },
+  {
+   "rang": 16,
+   "url": "https://www.tiktok.com/@fitgirlglowup/photo/7700391890151165214",
+   "publie_le": "2026-10-25",
+   "vues": 4859,
+   "likes": 100,
+   "enregistrements": 96,
+   "partages": 11,
+   "slides": 6,
+   "legende": "#fitnesmotivation #fitgirl #fitnesstips #fitnessjourney #gymprogress ",
+   "musique": {
+    "titre": "NOW OR NEVER",
+    "id": "7550444803676866577"
+   }
+  },
+  {
+   "rang": 17,
+   "url": "https://www.tiktok.com/@fitgirlglowup/photo/7700274184118668574",
+   "publie_le": "2026-10-24",
+   "vues": 4841,
+   "likes": 86,
+   "enregistrements": 78,
+   "partages": 6,
+   "slides": 7,
+   "legende": "#fitgirl #fitnessjourney #gymmotivation #glutes #gymvibes ",
+   "musique": {
+    "titre": "Body On Body",
+    "id": "7649183156838811694"
+   }
+  },
+  {
+   "rang": 18,
+   "url": "https://www.tiktok.com/@fitgirlglowup/photo/7700799015956401439",
+   "publie_le": "2026-10-26",
+   "vues": 4535,
+   "likes": 93,
+   "enregistrements": 30,
+   "partages": 2,
+   "slides": 6,
+   "legende": "#fitgirl #fitnessjourney #gymmotivation #fitnesstips #motivationforthegym ",
+   "musique": {
+    "titre": "original sound",
+    "id": "7599888155161185054"
+   }
+  },
+  {
+   "rang": 19,
+   "url": "https://www.tiktok.com/@fitgirlglowup/photo/7701014470427954462",
+   "publie_le": "2026-10-26",
+   "vues": 4423,
+   "likes": 76,
+   "enregistrements": 84,
+   "partages": 11,
+   "slides": 7,
+   "legende": "#gymmotivation #fitnessjourney #legs #fitnesstips #gymtok",
+   "musique": {
+    "titre": "son original",
+    "id": "7328448160005655328"
+   }
+  },
+  {
+   "rang": 20,
+   "url": "https://www.tiktok.com/@fitgirlglowup/photo/7699165100334173471",
+   "publie_le": "2026-10-21",
+   "vues": 4259,
+   "likes": 59,
+   "enregistrements": 28,
+   "partages": 2,
+   "slides": 6,
+   "legende": "#fitgirl #gymmotivation #slimwaist #gym #fitnesstips ",
+   "musique": {
+    "titre": "Dixie(PHONK)",
+    "id": "7538260675753199657"
+   }
+  },
+  {
+   "rang": 21,
+   "url": "https://www.tiktok.com/@fitgirlglowup/photo/7704764675887697182",
+   "publie_le": "2026-11-05",
+   "vues": 4251,
+   "likes": 94,
+   "enregistrements": 96,
+   "partages": 9,
+   "slides": 7,
+   "legende": "#selfdiscipline #fitnesstips #slimwaist #womenwholift #gymtok",
+   "musique": {
+    "titre": "sonido original",
+    "id": "7660328127243012872"
+   }
+  },
+  {
+   "rang": 22,
+   "url": "https://www.tiktok.com/@fitgirlglowup/photo/7698983254673771807",
+   "publie_le": "2026-10-21",
+   "vues": 4171,
+   "likes": 63,
+   "enregistrements": 18,
+   "partages": 1,
+   "slides": 5,
+   "legende": "#fitgirl #slimwaist #gymmotivation #gymprogress #gymtok ",
+   "musique": {
+    "titre": "Your Next Opponent Is You",
+    "id": "7657862130805016593"
+   }
+  },
+  {
+   "rang": 23,
+   "url": "https://www.tiktok.com/@fitgirlglowup/photo/7714141126218894605",
+   "publie_le": "2026-12-01",
+   "vues": 4006,
+   "likes": 100,
+   "enregistrements": 87,
+   "partages": 14,
+   "slides": 7,
+   "legende": "#fitgirl #gymmotivation #gymtok #fitnessjourney #slimwaist ",
+   "musique": {
+    "titre": "Unstoppable (I put my armor on, show you how strong I am)",
+    "id": "6990441958090999809"
+   }
+  },
+  {
+   "rang": 24,
+   "url": "https://www.tiktok.com/@fitgirlglowup/photo/7701921797578509598",
+   "publie_le": "2026-10-29",
+   "vues": 3838,
+   "likes": 100,
+   "enregistrements": 51,
+   "partages": 1,
+   "slides": 5,
+   "legende": "#gymmotivation #workout #fitnessjourney #gymvibes #slimwaist ",
+   "musique": {
+    "titre": "original sound",
+    "id": "7272870275426224928"
+   }
+  },
+  {
+   "rang": 25,
+   "url": "https://www.tiktok.com/@fitgirlglowup/photo/7699653286202330399",
+   "publie_le": "2026-10-23",
+   "vues": 3830,
+   "likes": 108,
+   "enregistrements": 98,
+   "partages": 10,
+   "slides": 9,
+   "legende": "#fitgirl #motivationforthegym #slimwaist #calories #fitnessjourney ",
+   "musique": {
+    "titre": "esdeekid x beach house",
+    "id": "7572581289430911766"
+   }
+  },
+  {
+   "rang": 26,
+   "url": "https://www.tiktok.com/@fitgirlglowup/photo/7703402915028946206",
+   "publie_le": "2026-11-02",
+   "vues": 3726,
+   "likes": 47,
+   "enregistrements": 12,
+   "partages": 1,
+   "slides": 6,
+   "legende": "#gymmotivation #fitnessjourney #fitgirl #gymvibes #gymtok ",
+   "musique": {
+    "titre": "original sound",
+    "id": "7599888155161185054"
+   }
+  },
+  {
+   "rang": 27,
+   "url": "https://www.tiktok.com/@fitgirlglowup/photo/7703005022027631902",
+   "publie_le": "2026-11-01",
+   "vues": 3384,
+   "likes": 67,
+   "enregistrements": 19,
+   "partages": 2,
+   "slides": 10,
+   "legende": "#figirl #gymmotivation #slimwaist #fitnessjourney #gymvibes ",
+   "musique": {
+    "titre": "som original",
+    "id": "7635723426100841237"
+   }
+  },
+  {
+   "rang": 28,
+   "url": "https://www.tiktok.com/@fitgirlglowup/photo/7701561280930352414",
+   "publie_le": "2026-10-28",
+   "vues": 3297,
+   "likes": 57,
+   "enregistrements": 53,
+   "partages": 7,
+   "slides": 9,
+   "legende": "#fitgirl #gymvibes #fitnessjourney #glutes #legs ",
+   "musique": {
+    "titre": "original sound - SWAE",
+    "id": "7662092076468701970"
+   }
+  },
+  {
+   "rang": 29,
+   "url": "https://www.tiktok.com/@fitgirlglowup/photo/7701828033438567711",
+   "publie_le": "2026-10-28",
+   "vues": 3287,
+   "likes": 43,
+   "enregistrements": 20,
+   "partages": 2,
+   "slides": 6,
+   "legende": "#gymvibes #fitgirl #fitnessjourney #gymtok #workout ",
+   "musique": {
+    "titre": "Dixie(PHONK)",
+    "id": "7538260675753199657"
+   }
+  },
+  {
+   "rang": 30,
+   "url": "https://www.tiktok.com/@fitgirlglowup/photo/7712663303427788046",
+   "publie_le": "2026-11-27",
+   "vues": 3065,
+   "likes": 109,
+   "enregistrements": 62,
+   "partages": 8,
+   "slides": 8,
+   "legende": "#fitgirl #gymmotivation #fitnesstips #gymtok #gymvibes ",
+   "musique": {
+    "titre": "som original",
+    "id": "7282113856058821382"
+   }
+  }
+ ]
+}

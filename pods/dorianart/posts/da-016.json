@@ -1,0 +1,1097 @@
+{
+ "id": "da-016",
+ "type_bleo": "full_test",
+ "source": {
+  "url": "https://www.tiktok.com/@dorian.frog/photo/7698126851037875477",
+  "vues": 2100000,
+  "publie_le": "2026-10-18",
+  "accroche": "Iceberg of Autistic hobbies"
+ },
+ "titre": {
+  "en": "Iceberg of Autistic hobbies (part 4)",
+  "es-419": "Iceberg de hobbies autistas (parte 4)",
+  "tr": "Otistik hobiler buzdağı (4. bölüm)",
+  "hu": "Autista hobbik jéghegye (4. rész)",
+  "ro": "Icebergul hobby-urilor autiste (partea a 4-a)",
+  "cs": "Ledovec autistických koníčků (4. část)",
+  "sr": "Santa leda autističnih hobija (4. deo)",
+  "el": "Το παγόβουνο των αυτιστικών χόμπι (μέρος 4)",
+  "it": "Iceberg degli hobby autistici (parte 4)",
+  "de": "Eisberg der autistischen Hobbys (Teil 4)",
+  "lv": "Aisbergs: autistu hobiji (4. daļa)",
+  "pt-BR": "Iceberg de hobbies autistas (parte 4)",
+  "sk": "Ľadovec autistických koníčkov (4. časť)",
+  "hr": "Santa leda autističnih hobija (4. dio)"
+ },
+ "legendes": {
+  "en": "#autismtok #iceberg #hobbies #lockedin #selfimprovement",
+  "es-419": "#autismo #hobbies #iceberg #superacionpersonal #lockedin",
+  "tr": "#otizm #hobiler #buzdağı #kişiselgelişim #lockedin",
+  "hu": "#autizmus #hobbik #jéghegy #önfejlesztés #lockedin",
+  "ro": "#autism #hobby #iceberg #dezvoltarepersonala #lockedin",
+  "cs": "#autismus #konicky #ledovec #seberozvoj #lockedin",
+  "sr": "#autizam #hobi #santaleda #samorazvoj #lockedin",
+  "el": "#αυτισμός #χόμπι #παγόβουνο #αυτοβελτίωση #lockedin",
+  "it": "#autismo #hobby #iceberg #crescitapersonale #lockedin",
+  "de": "#autismus #hobbys #eisberg #selbstverbesserung #lockedin",
+  "lv": "#autisms #hobiji #aisbergs #pašattīstība #lockedin",
+  "pt-BR": "#autismo #hobbies #iceberg #desenvolvimentopessoal #lockedin",
+  "sk": "#autizmus #konicky #ladovec #sebarozvoj #lockedin",
+  "hr": "#autizam #hobiji #santaleda #samorazvoj #lockedin"
+ },
+ "musique": {
+  "titre": "оригинальный звук",
+  "url": "https://www.tiktok.com/music/original-sound-7695439871377722133"
+ },
+ "oeuvres": {
+  "images/objets/violoncelle.png": {
+   "musee": "The Met",
+   "id": "627897",
+   "titre": "\"Royal George\" Cello",
+   "artiste": "William Forster",
+   "date": "1782",
+   "url": "https://www.metmuseum.org/art/collection/search/627897"
+  },
+  "images/objets/clarinette.png": {
+   "musee": "The Met",
+   "id": "505208",
+   "titre": "Clarinet",
+   "artiste": "Valentine Metzler",
+   "date": "ca. 1830",
+   "url": "https://www.metmuseum.org/art/collection/search/505208"
+  },
+  "images/objets/panier.png": {
+   "musee": "The Met",
+   "id": "319012",
+   "titre": "Basket",
+   "artiste": "",
+   "date": "ca. 1850",
+   "url": "https://www.metmuseum.org/art/collection/search/319012"
+  },
+  "images/objets/tambourin.png": {
+   "musee": "The Met",
+   "id": "501170",
+   "titre": "Tambourine",
+   "artiste": "",
+   "date": "mid 19th century",
+   "url": "https://www.metmuseum.org/art/collection/search/501170"
+  },
+  "images/objets/thermometre.png": {
+   "musee": "The Met",
+   "id": "238980",
+   "titre": "Wall thermometer",
+   "artiste": "",
+   "date": "ca. 1760–70",
+   "url": "https://www.metmuseum.org/art/collection/search/238980"
+  },
+  "images/objets/stereoscope.png": {
+   "musee": "The Met",
+   "id": "7901",
+   "titre": "Stereoscope",
+   "artiste": "Alex Beckers",
+   "date": "1859",
+   "url": "https://www.metmuseum.org/art/collection/search/7901"
+  },
+  "images/objets/masque-noh.png": {
+   "musee": "The Met",
+   "id": "60222",
+   "titre": "Noh mask",
+   "artiste": "",
+   "date": "18th century",
+   "url": "https://www.metmuseum.org/art/collection/search/60222"
+  },
+  "images/objets/tabatiere-or.png": {
+   "musee": "The Met",
+   "id": "205213",
+   "titre": "Snuffbox",
+   "artiste": "",
+   "date": "1710–20",
+   "url": "https://www.metmuseum.org/art/collection/search/205213"
+  },
+  "images/objets/metronome.png": {
+   "musee": "The Met",
+   "id": "503169",
+   "titre": "Metronome",
+   "artiste": "Johann Nepomuk Maelzel",
+   "date": "ca. 1821",
+   "url": "https://www.metmuseum.org/art/collection/search/503169"
+  },
+  "images/objets/scarabee-boite.png": {
+   "musee": "The Met",
+   "id": "545202",
+   "titre": "Rhinoceros beetle box",
+   "artiste": "",
+   "date": "332–30 BCE",
+   "url": "https://www.metmuseum.org/art/collection/search/545202"
+  },
+  "images/objets/tigre-netsuke.png": {
+   "musee": "The Met",
+   "id": "59139",
+   "titre": "Netsuke of Tiger",
+   "artiste": "",
+   "date": "19th century",
+   "url": "https://www.metmuseum.org/art/collection/search/59139"
+  }
+ },
+ "notes": "Full test : « Iceberg of Autistic hobbies (part 4) », avec les objets les moins utilisés (tabatière en or, boîte au scarabée rhinocéros, métronome). Artura au 3e étage : « art history on artura », cta A. Sans IA, en 14 langues.",
+ "slides": [
+  {
+   "type": "iceberg_couverture",
+   "en": {
+    "haut": "Iceberg of",
+    "bas": "Autistic hobbies",
+    "note": "*part 4"
+   },
+   "es-419": {
+    "haut": "Iceberg de",
+    "bas": "hobbies autistas",
+    "note": "*parte 4"
+   },
+   "tr": {
+    "haut": "Buzdağı:",
+    "bas": "Otistik hobiler",
+    "note": "*4. bölüm"
+   },
+   "hu": {
+    "haut": "Jéghegy:",
+    "bas": "Autista hobbik",
+    "note": "*4. rész"
+   },
+   "ro": {
+    "haut": "Icebergul",
+    "bas": "hobby-urilor autiste",
+    "note": "*partea a 4-a"
+   },
+   "cs": {
+    "haut": "Ledovec",
+    "bas": "autistických koníčků",
+    "note": "*4. část"
+   },
+   "sr": {
+    "haut": "Santa leda",
+    "bas": "autističnih hobija",
+    "note": "*4. deo"
+   },
+   "el": {
+    "haut": "Παγόβουνο:",
+    "bas": "αυτιστικά χόμπι",
+    "note": "*μέρος 4"
+   },
+   "it": {
+    "haut": "Iceberg degli",
+    "bas": "hobby autistici",
+    "note": "*parte 4"
+   },
+   "de": {
+    "haut": "Eisberg der",
+    "bas": "autistischen Hobbys",
+    "note": "*Teil 4"
+   },
+   "lv": {
+    "haut": "Aisbergs:",
+    "bas": "autistu hobiji",
+    "note": "*4. daļa"
+   },
+   "pt-BR": {
+    "haut": "Iceberg de",
+    "bas": "hobbies autistas",
+    "note": "*parte 4"
+   },
+   "sk": {
+    "haut": "Ľadovec",
+    "bas": "autistických koníčkov",
+    "note": "*4. časť"
+   },
+   "hr": {
+    "haut": "Santa leda",
+    "bas": "autističnih hobija",
+    "note": "*4. dio"
+   }
+  },
+  {
+   "type": "iceberg",
+   "en": {
+    "etages": [
+     [
+      {
+       "t": "cello",
+       "image": "images/objets/violoncelle.png"
+      },
+      {
+       "t": "clarinet",
+       "image": "images/objets/clarinette.png"
+      },
+      {
+       "t": "basket weaving",
+       "image": "images/objets/panier.png"
+      },
+      {
+       "t": "tambourine",
+       "image": "images/objets/tambourin.png"
+      }
+     ],
+     [
+      {
+       "t": "weather logging",
+       "image": "images/objets/thermometre.png"
+      },
+      {
+       "t": "3d photography",
+       "image": "images/objets/stereoscope.png"
+      },
+      {
+       "t": "noh masks",
+       "image": "images/objets/masque-noh.png"
+      },
+      {
+       "t": "antique gold boxes",
+       "image": "images/objets/tabatiere-or.png"
+      }
+     ],
+     [
+      {
+       "t": "art history on artura",
+       "image": "artura"
+      },
+      {
+       "t": "music theory",
+       "image": "images/objets/metronome.png"
+      }
+     ],
+     [
+      {
+       "t": "beetle facts",
+       "image": "images/objets/scarabee-boite.png"
+      }
+     ],
+     [
+      {
+       "t": "netsuke collecting",
+       "image": "images/objets/tigre-netsuke.png"
+      }
+     ]
+    ],
+    "question": "disagreed?"
+   },
+   "es-419": {
+    "etages": [
+     [
+      {
+       "t": "violonchelo",
+       "image": "images/objets/violoncelle.png"
+      },
+      {
+       "t": "clarinete",
+       "image": "images/objets/clarinette.png"
+      },
+      {
+       "t": "cestería",
+       "image": "images/objets/panier.png"
+      },
+      {
+       "t": "pandereta",
+       "image": "images/objets/tambourin.png"
+      }
+     ],
+     [
+      {
+       "t": "registrar el clima",
+       "image": "images/objets/thermometre.png"
+      },
+      {
+       "t": "fotos 3d antiguas",
+       "image": "images/objets/stereoscope.png"
+      },
+      {
+       "t": "máscaras noh",
+       "image": "images/objets/masque-noh.png"
+      },
+      {
+       "t": "cajitas de oro",
+       "image": "images/objets/tabatiere-or.png"
+      }
+     ],
+     [
+      {
+       "t": "historia del arte (artura)",
+       "image": "artura"
+      },
+      {
+       "t": "teoría musical",
+       "image": "images/objets/metronome.png"
+      }
+     ],
+     [
+      {
+       "t": "escarabajos",
+       "image": "images/objets/scarabee-boite.png"
+      }
+     ],
+     [
+      {
+       "t": "coleccionar netsuke",
+       "image": "images/objets/tigre-netsuke.png"
+      }
+     ]
+    ],
+    "question": "¿en desacuerdo?"
+   },
+   "tr": {
+    "etages": [
+     [
+      {
+       "t": "çello",
+       "image": "images/objets/violoncelle.png"
+      },
+      {
+       "t": "klarnet",
+       "image": "images/objets/clarinette.png"
+      },
+      {
+       "t": "sepet örme",
+       "image": "images/objets/panier.png"
+      },
+      {
+       "t": "tef",
+       "image": "images/objets/tambourin.png"
+      }
+     ],
+     [
+      {
+       "t": "hava günlüğü",
+       "image": "images/objets/thermometre.png"
+      },
+      {
+       "t": "3d fotoğraf",
+       "image": "images/objets/stereoscope.png"
+      },
+      {
+       "t": "noh maskeleri",
+       "image": "images/objets/masque-noh.png"
+      },
+      {
+       "t": "altın kutular",
+       "image": "images/objets/tabatiere-or.png"
+      }
+     ],
+     [
+      {
+       "t": "artura'da sanat tarihi",
+       "image": "artura"
+      },
+      {
+       "t": "müzik teorisi",
+       "image": "images/objets/metronome.png"
+      }
+     ],
+     [
+      {
+       "t": "böcekler",
+       "image": "images/objets/scarabee-boite.png"
+      }
+     ],
+     [
+      {
+       "t": "netsuke koleksiyonu",
+       "image": "images/objets/tigre-netsuke.png"
+      }
+     ]
+    ],
+    "question": "katılmıyor musun?"
+   },
+   "hu": {
+    "etages": [
+     [
+      {
+       "t": "cselló",
+       "image": "images/objets/violoncelle.png"
+      },
+      {
+       "t": "klarinét",
+       "image": "images/objets/clarinette.png"
+      },
+      {
+       "t": "kosárfonás",
+       "image": "images/objets/panier.png"
+      },
+      {
+       "t": "csörgődob",
+       "image": "images/objets/tambourin.png"
+      }
+     ],
+     [
+      {
+       "t": "időjárás napló",
+       "image": "images/objets/thermometre.png"
+      },
+      {
+       "t": "3d fotók",
+       "image": "images/objets/stereoscope.png"
+      },
+      {
+       "t": "nó maszkok",
+       "image": "images/objets/masque-noh.png"
+      },
+      {
+       "t": "arany szelencék",
+       "image": "images/objets/tabatiere-or.png"
+      }
+     ],
+     [
+      {
+       "t": "művészet (artura)",
+       "image": "artura"
+      },
+      {
+       "t": "zeneelmélet",
+       "image": "images/objets/metronome.png"
+      }
+     ],
+     [
+      {
+       "t": "bogarak",
+       "image": "images/objets/scarabee-boite.png"
+      }
+     ],
+     [
+      {
+       "t": "netsuke gyűjtés",
+       "image": "images/objets/tigre-netsuke.png"
+      }
+     ]
+    ],
+    "question": "nem értesz egyet?"
+   },
+   "ro": {
+    "etages": [
+     [
+      {
+       "t": "violoncel",
+       "image": "images/objets/violoncelle.png"
+      },
+      {
+       "t": "clarinet",
+       "image": "images/objets/clarinette.png"
+      },
+      {
+       "t": "împletit coșuri",
+       "image": "images/objets/panier.png"
+      },
+      {
+       "t": "tamburină",
+       "image": "images/objets/tambourin.png"
+      }
+     ],
+     [
+      {
+       "t": "jurnal meteo",
+       "image": "images/objets/thermometre.png"
+      },
+      {
+       "t": "fotografie 3d",
+       "image": "images/objets/stereoscope.png"
+      },
+      {
+       "t": "măști noh",
+       "image": "images/objets/masque-noh.png"
+      },
+      {
+       "t": "cutiuțe de aur",
+       "image": "images/objets/tabatiere-or.png"
+      }
+     ],
+     [
+      {
+       "t": "istoria artei pe artura",
+       "image": "artura"
+      },
+      {
+       "t": "teorie muzicală",
+       "image": "images/objets/metronome.png"
+      }
+     ],
+     [
+      {
+       "t": "gândaci",
+       "image": "images/objets/scarabee-boite.png"
+      }
+     ],
+     [
+      {
+       "t": "colecționat netsuke",
+       "image": "images/objets/tigre-netsuke.png"
+      }
+     ]
+    ],
+    "question": "nu ești de acord?"
+   },
+   "cs": {
+    "etages": [
+     [
+      {
+       "t": "violoncello",
+       "image": "images/objets/violoncelle.png"
+      },
+      {
+       "t": "klarinet",
+       "image": "images/objets/clarinette.png"
+      },
+      {
+       "t": "pletení košíků",
+       "image": "images/objets/panier.png"
+      },
+      {
+       "t": "tamburína",
+       "image": "images/objets/tambourin.png"
+      }
+     ],
+     [
+      {
+       "t": "deník počasí",
+       "image": "images/objets/thermometre.png"
+      },
+      {
+       "t": "3d fotografie",
+       "image": "images/objets/stereoscope.png"
+      },
+      {
+       "t": "masky nó",
+       "image": "images/objets/masque-noh.png"
+      },
+      {
+       "t": "zlaté krabičky",
+       "image": "images/objets/tabatiere-or.png"
+      }
+     ],
+     [
+      {
+       "t": "dějiny umění (artura)",
+       "image": "artura"
+      },
+      {
+       "t": "hudební teorie",
+       "image": "images/objets/metronome.png"
+      }
+     ],
+     [
+      {
+       "t": "brouci",
+       "image": "images/objets/scarabee-boite.png"
+      }
+     ],
+     [
+      {
+       "t": "sbírání netsuke",
+       "image": "images/objets/tigre-netsuke.png"
+      }
+     ]
+    ],
+    "question": "nesouhlasíš?"
+   },
+   "sr": {
+    "etages": [
+     [
+      {
+       "t": "violončelo",
+       "image": "images/objets/violoncelle.png"
+      },
+      {
+       "t": "klarinet",
+       "image": "images/objets/clarinette.png"
+      },
+      {
+       "t": "pletenje korpi",
+       "image": "images/objets/panier.png"
+      },
+      {
+       "t": "tamburin",
+       "image": "images/objets/tambourin.png"
+      }
+     ],
+     [
+      {
+       "t": "dnevnik vremena",
+       "image": "images/objets/thermometre.png"
+      },
+      {
+       "t": "3d fotografija",
+       "image": "images/objets/stereoscope.png"
+      },
+      {
+       "t": "noh maske",
+       "image": "images/objets/masque-noh.png"
+      },
+      {
+       "t": "zlatne kutijice",
+       "image": "images/objets/tabatiere-or.png"
+      }
+     ],
+     [
+      {
+       "t": "umetnost (artura)",
+       "image": "artura"
+      },
+      {
+       "t": "teorija muzike",
+       "image": "images/objets/metronome.png"
+      }
+     ],
+     [
+      {
+       "t": "bube",
+       "image": "images/objets/scarabee-boite.png"
+      }
+     ],
+     [
+      {
+       "t": "skupljanje netsukea",
+       "image": "images/objets/tigre-netsuke.png"
+      }
+     ]
+    ],
+    "question": "ne slažeš se?"
+   },
+   "el": {
+    "etages": [
+     [
+      {
+       "t": "τσέλο",
+       "image": "images/objets/violoncelle.png"
+      },
+      {
+       "t": "κλαρίνο",
+       "image": "images/objets/clarinette.png"
+      },
+      {
+       "t": "πλέξιμο καλαθιών",
+       "image": "images/objets/panier.png"
+      },
+      {
+       "t": "ντέφι",
+       "image": "images/objets/tambourin.png"
+      }
+     ],
+     [
+      {
+       "t": "ημερολόγιο καιρού",
+       "image": "images/objets/thermometre.png"
+      },
+      {
+       "t": "3d φωτογραφία",
+       "image": "images/objets/stereoscope.png"
+      },
+      {
+       "t": "μάσκες νο",
+       "image": "images/objets/masque-noh.png"
+      },
+      {
+       "t": "χρυσά κουτάκια",
+       "image": "images/objets/tabatiere-or.png"
+      }
+     ],
+     [
+      {
+       "t": "τέχνη στο artura",
+       "image": "artura"
+      },
+      {
+       "t": "θεωρία μουσικής",
+       "image": "images/objets/metronome.png"
+      }
+     ],
+     [
+      {
+       "t": "σκαθάρια",
+       "image": "images/objets/scarabee-boite.png"
+      }
+     ],
+     [
+      {
+       "t": "συλλογή netsuke",
+       "image": "images/objets/tigre-netsuke.png"
+      }
+     ]
+    ],
+    "question": "διαφωνείς;"
+   },
+   "it": {
+    "etages": [
+     [
+      {
+       "t": "violoncello",
+       "image": "images/objets/violoncelle.png"
+      },
+      {
+       "t": "clarinetto",
+       "image": "images/objets/clarinette.png"
+      },
+      {
+       "t": "intrecciare cesti",
+       "image": "images/objets/panier.png"
+      },
+      {
+       "t": "tamburello",
+       "image": "images/objets/tambourin.png"
+      }
+     ],
+     [
+      {
+       "t": "diario meteo",
+       "image": "images/objets/thermometre.png"
+      },
+      {
+       "t": "foto 3d",
+       "image": "images/objets/stereoscope.png"
+      },
+      {
+       "t": "maschere nō",
+       "image": "images/objets/masque-noh.png"
+      },
+      {
+       "t": "scatoline d'oro",
+       "image": "images/objets/tabatiere-or.png"
+      }
+     ],
+     [
+      {
+       "t": "arte su artura",
+       "image": "artura"
+      },
+      {
+       "t": "teoria musicale",
+       "image": "images/objets/metronome.png"
+      }
+     ],
+     [
+      {
+       "t": "coleotteri",
+       "image": "images/objets/scarabee-boite.png"
+      }
+     ],
+     [
+      {
+       "t": "collezionare netsuke",
+       "image": "images/objets/tigre-netsuke.png"
+      }
+     ]
+    ],
+    "question": "non sei d'accordo?"
+   },
+   "de": {
+    "etages": [
+     [
+      {
+       "t": "Cello",
+       "image": "images/objets/violoncelle.png"
+      },
+      {
+       "t": "Klarinette",
+       "image": "images/objets/clarinette.png"
+      },
+      {
+       "t": "Korbflechten",
+       "image": "images/objets/panier.png"
+      },
+      {
+       "t": "Tamburin",
+       "image": "images/objets/tambourin.png"
+      }
+     ],
+     [
+      {
+       "t": "Wetter notieren",
+       "image": "images/objets/thermometre.png"
+      },
+      {
+       "t": "3D-Fotos",
+       "image": "images/objets/stereoscope.png"
+      },
+      {
+       "t": "Nō-Masken",
+       "image": "images/objets/masque-noh.png"
+      },
+      {
+       "t": "Golddosen",
+       "image": "images/objets/tabatiere-or.png"
+      }
+     ],
+     [
+      {
+       "t": "Kunst (artura)",
+       "image": "artura"
+      },
+      {
+       "t": "Musiktheorie",
+       "image": "images/objets/metronome.png"
+      }
+     ],
+     [
+      {
+       "t": "Käfer",
+       "image": "images/objets/scarabee-boite.png"
+      }
+     ],
+     [
+      {
+       "t": "Netsuke sammeln",
+       "image": "images/objets/tigre-netsuke.png"
+      }
+     ]
+    ],
+    "question": "Einspruch?"
+   },
+   "lv": {
+    "etages": [
+     [
+      {
+       "t": "čells",
+       "image": "images/objets/violoncelle.png"
+      },
+      {
+       "t": "klarnete",
+       "image": "images/objets/clarinette.png"
+      },
+      {
+       "t": "grozu pīšana",
+       "image": "images/objets/panier.png"
+      },
+      {
+       "t": "tamburīns",
+       "image": "images/objets/tambourin.png"
+      }
+     ],
+     [
+      {
+       "t": "laika piezīmes",
+       "image": "images/objets/thermometre.png"
+      },
+      {
+       "t": "3d foto",
+       "image": "images/objets/stereoscope.png"
+      },
+      {
+       "t": "nō maskas",
+       "image": "images/objets/masque-noh.png"
+      },
+      {
+       "t": "zelta kārbiņas",
+       "image": "images/objets/tabatiere-or.png"
+      }
+     ],
+     [
+      {
+       "t": "māksla (artura)",
+       "image": "artura"
+      },
+      {
+       "t": "mūzikas teorija",
+       "image": "images/objets/metronome.png"
+      }
+     ],
+     [
+      {
+       "t": "vaboles",
+       "image": "images/objets/scarabee-boite.png"
+      }
+     ],
+     [
+      {
+       "t": "netsuke vākšana",
+       "image": "images/objets/tigre-netsuke.png"
+      }
+     ]
+    ],
+    "question": "nepiekrīti?"
+   },
+   "pt-BR": {
+    "etages": [
+     [
+      {
+       "t": "violoncelo",
+       "image": "images/objets/violoncelle.png"
+      },
+      {
+       "t": "clarinete",
+       "image": "images/objets/clarinette.png"
+      },
+      {
+       "t": "cestaria",
+       "image": "images/objets/panier.png"
+      },
+      {
+       "t": "pandeiro",
+       "image": "images/objets/tambourin.png"
+      }
+     ],
+     [
+      {
+       "t": "diário do clima",
+       "image": "images/objets/thermometre.png"
+      },
+      {
+       "t": "fotos 3d",
+       "image": "images/objets/stereoscope.png"
+      },
+      {
+       "t": "máscaras nô",
+       "image": "images/objets/masque-noh.png"
+      },
+      {
+       "t": "caixinhas de ouro",
+       "image": "images/objets/tabatiere-or.png"
+      }
+     ],
+     [
+      {
+       "t": "história da arte (artura)",
+       "image": "artura"
+      },
+      {
+       "t": "teoria musical",
+       "image": "images/objets/metronome.png"
+      }
+     ],
+     [
+      {
+       "t": "besouros",
+       "image": "images/objets/scarabee-boite.png"
+      }
+     ],
+     [
+      {
+       "t": "colecionar netsuke",
+       "image": "images/objets/tigre-netsuke.png"
+      }
+     ]
+    ],
+    "question": "discorda?"
+   },
+   "sk": {
+    "etages": [
+     [
+      {
+       "t": "violončelo",
+       "image": "images/objets/violoncelle.png"
+      },
+      {
+       "t": "klarinet",
+       "image": "images/objets/clarinette.png"
+      },
+      {
+       "t": "pletenie košíkov",
+       "image": "images/objets/panier.png"
+      },
+      {
+       "t": "tamburína",
+       "image": "images/objets/tambourin.png"
+      }
+     ],
+     [
+      {
+       "t": "denník počasia",
+       "image": "images/objets/thermometre.png"
+      },
+      {
+       "t": "3d fotografie",
+       "image": "images/objets/stereoscope.png"
+      },
+      {
+       "t": "masky nó",
+       "image": "images/objets/masque-noh.png"
+      },
+      {
+       "t": "zlaté škatuľky",
+       "image": "images/objets/tabatiere-or.png"
+      }
+     ],
+     [
+      {
+       "t": "umenie (artura)",
+       "image": "artura"
+      },
+      {
+       "t": "hudobná teória",
+       "image": "images/objets/metronome.png"
+      }
+     ],
+     [
+      {
+       "t": "chrobáky",
+       "image": "images/objets/scarabee-boite.png"
+      }
+     ],
+     [
+      {
+       "t": "zbieranie netsuke",
+       "image": "images/objets/tigre-netsuke.png"
+      }
+     ]
+    ],
+    "question": "nesúhlasíš?"
+   },
+   "hr": {
+    "etages": [
+     [
+      {
+       "t": "violončelo",
+       "image": "images/objets/violoncelle.png"
+      },
+      {
+       "t": "klarinet",
+       "image": "images/objets/clarinette.png"
+      },
+      {
+       "t": "pletenje košara",
+       "image": "images/objets/panier.png"
+      },
+      {
+       "t": "tamburin",
+       "image": "images/objets/tambourin.png"
+      }
+     ],
+     [
+      {
+       "t": "dnevnik vremena",
+       "image": "images/objets/thermometre.png"
+      },
+      {
+       "t": "3d fotografija",
+       "image": "images/objets/stereoscope.png"
+      },
+      {
+       "t": "noh maske",
+       "image": "images/objets/masque-noh.png"
+      },
+      {
+       "t": "zlatne kutijice",
+       "image": "images/objets/tabatiere-or.png"
+      }
+     ],
+     [
+      {
+       "t": "umjetnost (artura)",
+       "image": "artura"
+      },
+      {
+       "t": "glazbena teorija",
+       "image": "images/objets/metronome.png"
+      }
+     ],
+     [
+      {
+       "t": "kornjaši",
+       "image": "images/objets/scarabee-boite.png"
+      }
+     ],
+     [
+      {
+       "t": "skupljanje netsukea",
+       "image": "images/objets/tigre-netsuke.png"
+      }
+     ]
+    ],
+    "question": "ne slažeš se?"
+   }
+  }
+ ]
+}

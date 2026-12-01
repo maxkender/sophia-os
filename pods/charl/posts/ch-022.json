@@ -1,0 +1,479 @@
+{
+  "id": "ch-022",
+  "type_bleo": "full_test",
+  "source": {
+    "url": "https://www.tiktok.com/@charl.focus/photo/7711426956939627798",
+    "vues": 62000,
+    "publie_le": "2026-11-23",
+    "accroche": "cómo dejar de ser DÉBIL MENTALMENTE (según la ciencia)"
+  },
+  "titre": {
+    "es": "cómo controlar tu ira (según la ciencia)",
+    "fr": "comment contrôler ta colère (selon la science)",
+    "it": "come controllare la tua rabbia (secondo la scienza)",
+    "pt-BR": "como controlar sua raiva (segundo a ciência)",
+    "de": "so kontrollierst du deine wut (laut wissenschaft)",
+    "ro": "cum să-ți controlezi furia (după știință)",
+    "hu": "hogyan kezeld a dühöd (a tudomány szerint)",
+    "es-419": "cómo controlar tu ira (según la ciencia)"
+  },
+  "legendes": {
+    "es": "#ira #autocontrol #calma #habitos #disciplina",
+    "fr": "#colere #maitrisedesoi #calme #habitudes #discipline",
+    "it": "#rabbia #autocontrollo #calma #abitudini #disciplina",
+    "pt-BR": "#raiva #autocontrole #calma #habitos #disciplina",
+    "de": "#wut #selbstkontrolle #ruhe #gewohnheiten #disziplin",
+    "ro": "#furie #autocontrol #calm #obiceiuri #disciplina",
+    "hu": "#duh #onuralom #nyugalom #szokasok #fegyelem",
+    "es-419": "#ira #autocontrol #calma #habitos #disciplina"
+  },
+  "musique": {
+    "titre": "original sound",
+    "url": "https://www.tiktok.com/music/original-sound-7010138448015280901"
+  },
+  "notes": "Full test (jauge du 01/12 : 1 full test sur 3) : accroche jamais faite chez nous, sa famille « cómo … tu / MOT CLÉ ». Faits vérifiés : Bushman (2002, Personality and Social Psychology Bulletin, Iowa State University) : après une provocation, ceux qui se « défoulent » sur un sac de frappe sont ensuite plus en colère et plus agressifs que ceux qui ne font rien ; Ray, Wilhelm et Gross (2008, Journal of Personality and Social Psychology, Stanford) : ruminer un souvenir de colère l'augmente, le réévaluer en observateur la diminue ; Denson, Capper, Oaten, Friese et Schofield (2011, Journal of Research in Personality, UNSW Sydney) : deux semaines à utiliser la main non dominante pour des gestes du quotidien réduisent l'agressivité après provocation chez les personnes les plus enclines à la colère. Rien de médical (« ira », jamais un trouble). Slide Sophia (4) : LOGO, cta A. Images : 11 Seedream (IRM, objets, silhouettes de dos) et 3 de @charl.focus ; la slide Sophia sans visage (une tasse, une silhouette dans l'ombre).",
+  "slides": [
+    {
+      "type": "couverture",
+      "photos": [
+        {
+          "image": "images/photos/s22-irm.jpg"
+        },
+        {
+          "image": "images/photos/s22-tormenta.jpg"
+        },
+        {
+          "image": "images/photos/s22-coupes.jpg"
+        },
+        {
+          "image": "images/photos/s22-saco.jpg"
+        },
+        {
+          "image": "images/photos/c-7711426956939627798-1-couv1.jpg"
+        },
+        {
+          "image": "images/photos/s22-puerta.jpg"
+        }
+      ],
+      "es": {
+        "haut": "cómo controlar tu",
+        "mot": "IRA",
+        "note": "(según la ciencia)"
+      },
+      "fr": {
+        "haut": "comment contrôler ta",
+        "mot": "COLÈRE",
+        "note": "(selon la science)"
+      },
+      "it": {
+        "haut": "come controllare la tua",
+        "mot": "RABBIA",
+        "note": "(secondo la scienza)"
+      },
+      "pt-BR": {
+        "haut": "como controlar sua",
+        "mot": "RAIVA",
+        "note": "(segundo a ciência)"
+      },
+      "de": {
+        "haut": "so kontrollierst du deine",
+        "mot": "WUT",
+        "note": "(laut wissenschaft)"
+      },
+      "ro": {
+        "haut": "cum să-ți controlezi",
+        "mot": "FURIA",
+        "note": "(după știință)"
+      },
+      "hu": {
+        "haut": "hogyan kezeld a",
+        "mot": "DÜHÖD",
+        "note": "(a tudomány szerint)"
+      },
+      "es-419": {
+        "haut": "cómo controlar tu",
+        "mot": "IRA",
+        "note": "(según la ciencia)"
+      }
+    },
+    {
+      "type": "point",
+      "mise": "bas",
+      "photos": [
+        {
+          "image": "images/photos/s22-guantes.jpg"
+        },
+        {
+          "image": "images/photos/c-7712508671313317159-3-p1.jpg"
+        }
+      ],
+      "es": {
+        "titre": "no te desahogues.",
+        "paragraphes": [
+          "te dicen que **sueltes la rabia**: grita, golpea un cojín.",
+          "en iowa, **brad bushman** hizo enfadar a unos voluntarios y dejó a algunos **golpear un saco de boxeo**. después, esos estaban **más agresivos**, no menos, que los que no hicieron nada.",
+          "desahogarte así **alimenta el fuego**."
+        ]
+      },
+      "fr": {
+        "titre": "ne te défoule pas.",
+        "paragraphes": [
+          "on te dit de **lâcher ta colère**: crie, frappe un coussin.",
+          "dans l'iowa, **brad bushman** a énervé des volontaires, puis en a laissé certains **frapper un sac de boxe**. ensuite, ils étaient **plus agressifs**, pas moins, que ceux qui n'avaient rien fait.",
+          "te défouler comme ça **nourrit le feu**."
+        ]
+      },
+      "it": {
+        "titre": "non sfogarti.",
+        "paragraphes": [
+          "ti dicono di **sfogare la rabbia**: urla, prendi a pugni un cuscino.",
+          "in iowa, **brad bushman** fece arrabbiare alcuni volontari e ne lasciò alcuni **colpire un sacco da boxe**. dopo erano **più aggressivi**, non meno, di chi non aveva fatto niente.",
+          "sfogarti così **alimenta il fuoco**."
+        ]
+      },
+      "pt-BR": {
+        "titre": "não desabafa batendo.",
+        "paragraphes": [
+          "te dizem pra **botar a raiva pra fora**: grita, soca uma almofada.",
+          "em iowa, **brad bushman** deixou uns voluntários com raiva e deixou alguns **socarem um saco de pancada**. depois, eles estavam **mais agressivos**, não menos, do que quem não fez nada.",
+          "desabafar assim **alimenta o fogo**."
+        ]
+      },
+      "de": {
+        "titre": "lass sie nicht raus.",
+        "paragraphes": [
+          "man sagt dir, du sollst **die wut rauslassen**: schrei, schlag auf ein kissen.",
+          "in iowa machte **brad bushman** freiwillige wütend und ließ einige danach **auf einen boxsack einschlagen**. die waren danach **aggressiver**, nicht weniger, als die, die nichts taten.",
+          "so rauslassen **nährt das feuer**."
+        ]
+      },
+      "ro": {
+        "titre": "nu te descărca.",
+        "paragraphes": [
+          "ți se spune să **scoți furia afară**: țipă, lovește o pernă.",
+          "în iowa, **brad bushman** a enervat niște voluntari și i-a lăsat pe unii **să lovească un sac de box**. după aceea erau **mai agresivi**, nu mai puțin, decât cei care n-au făcut nimic.",
+          "descărcarea asta **hrănește focul**."
+        ]
+      },
+      "hu": {
+        "titre": "ne vezesd le ütéssel.",
+        "paragraphes": [
+          "azt mondják, **engedd ki a dühöt**: kiabálj, üss egy párnát.",
+          "iowában **brad bushman** feldühített önkénteseket, majd néhányukat **hagyta egy bokszzsákot ütni**. utána ők **agresszívabbak** voltak, nem kevésbé, mint akik nem csináltak semmit.",
+          "az ilyen levezetés **táplálja a tüzet**."
+        ]
+      },
+      "es-419": {
+        "titre": "no te desahogues.",
+        "paragraphes": [
+          "te dicen que **sueltes la rabia**: grita, golpea un cojín.",
+          "en iowa, **brad bushman** hizo enfadar a unos voluntarios y dejó a algunos **golpear un saco de boxeo**. después, esos estaban **más agresivos**, no menos, que los que no hicieron nada.",
+          "desahogarte así **alimenta el fuego**."
+        ]
+      }
+    },
+    {
+      "type": "point",
+      "photos": [
+        {
+          "image": "images/photos/s22-cerveau.jpg"
+        },
+        {
+          "image": "images/photos/s22-balcon.jpg"
+        }
+      ],
+      "es": {
+        "titre": "deja de darle vueltas",
+        "paragraphes": [
+          "en stanford, unas personas recordaron algo que **les había enfadado**.",
+          "las que **le daban vueltas** acababan **más enfadadas**. las que lo miraban **como un observador**, desde fuera, se calmaban.",
+          "pregúntate: **¿cómo lo vería alguien de fuera?**"
+        ]
+      },
+      "fr": {
+        "titre": "arrête de ressasser",
+        "paragraphes": [
+          "à stanford, des gens se sont rappelé quelque chose qui **les avait mis en colère**.",
+          "ceux qui **ressassaient** finissaient **plus en colère**. ceux qui regardaient la scène **comme un observateur**, de l'extérieur, se calmaient.",
+          "demande-toi: **comment quelqu'un d'extérieur verrait ça?**"
+        ]
+      },
+      "it": {
+        "titre": "smetti di rimuginare",
+        "paragraphes": [
+          "a stanford, alcune persone ricordarono qualcosa che **le aveva fatte arrabbiare**.",
+          "chi **ci rimuginava** finiva **più arrabbiato**. chi guardava la scena **da osservatore**, da fuori, si calmava.",
+          "chiediti: **come la vedrebbe qualcuno da fuori?**"
+        ]
+      },
+      "pt-BR": {
+        "titre": "para de remoer",
+        "paragraphes": [
+          "em stanford, algumas pessoas lembraram de algo que **tinha deixado elas com raiva**.",
+          "quem **ficava remoendo** terminava **com mais raiva**. quem olhava a cena **como um observador**, de fora, se acalmava.",
+          "pergunta pra você: **como alguém de fora veria isso?**"
+        ]
+      },
+      "de": {
+        "titre": "hör auf zu grübeln",
+        "paragraphes": [
+          "in stanford erinnerten sich menschen an etwas, das **sie wütend gemacht hatte**.",
+          "wer **weiter grübelte**, wurde **wütender**. wer die szene **wie ein beobachter** von außen ansah, wurde ruhiger.",
+          "frag dich: **wie würde das jemand von außen sehen?**"
+        ]
+      },
+      "ro": {
+        "titre": "nu te mai frământa",
+        "paragraphes": [
+          "la stanford, niște oameni și-au amintit ceva care **i-a înfuriat**.",
+          "cei care **se tot frământau** ajungeau **mai furioși**. cei care priveau scena **ca un observator**, din afară, se calmau.",
+          "întreabă-te: **cum ar vedea asta cineva din afară?**"
+        ]
+      },
+      "hu": {
+        "titre": "ne rágódj rajta",
+        "paragraphes": [
+          "a stanfordon emberek felidéztek valamit, ami **feldühítette őket**.",
+          "akik **rágódtak rajta**, **dühösebbek** lettek. akik **megfigyelőként**, kívülről nézték a jelenetet, megnyugodtak.",
+          "kérdezd meg magadtól: **hogyan látná ezt valaki kívülről?**"
+        ]
+      },
+      "es-419": {
+        "titre": "deja de darle vueltas",
+        "paragraphes": [
+          "en stanford, unas personas recordaron algo que **les había enfadado**.",
+          "las que **le daban vueltas** acababan **más enfadadas**. las que lo miraban **como un observador**, desde fuera, se calmaban.",
+          "pregúntate: **¿cómo lo vería alguien de fuera?**"
+        ]
+      }
+    },
+    {
+      "type": "sophia",
+      "photos": [
+        {
+          "image": "images/photos/s22-te.jpg"
+        }
+      ],
+      "es": {
+        "titre": "piensa en otra cosa",
+        "paragraphes": [
+          "la rabia crece cuando **no tienes nada más en la cabeza**.",
+          "yo cambié el primer scroll del día por **una lección corta en Sophia**: 10 minutos y un quiz al final.",
+          "así empiezo el día **pensando en algo que me interesa**, no en lo que me molesta."
+        ]
+      },
+      "fr": {
+        "titre": "pense à autre chose",
+        "paragraphes": [
+          "la colère grandit quand **tu n'as rien d'autre en tête**.",
+          "j'ai remplacé le premier scroll de la journée par **une courte leçon sur Sophia**: 10 minutes et un quiz à la fin.",
+          "comme ça, je commence la journée **en pensant à un truc qui m'intéresse**, pas à ce qui m'énerve."
+        ]
+      },
+      "it": {
+        "titre": "riempi la testa d'altro",
+        "paragraphes": [
+          "la rabbia cresce quando **non hai nient'altro in testa**.",
+          "ho cambiato il primo scroll della giornata con **una lezione breve su Sophia**: 10 minuti e un quiz alla fine.",
+          "così inizio la giornata **pensando a qualcosa che mi interessa**, non a ciò che mi dà fastidio."
+        ]
+      },
+      "pt-BR": {
+        "titre": "pensa em outra coisa",
+        "paragraphes": [
+          "a raiva cresce quando **você não tem mais nada na cabeça**.",
+          "troquei o primeiro scroll do dia por **uma lição curta no Sophia**: 10 minutos e um quiz no final.",
+          "assim começo o dia **pensando em algo que me interessa**, não no que me irrita."
+        ]
+      },
+      "de": {
+        "titre": "denk an was anderes",
+        "paragraphes": [
+          "wut wächst, wenn **du nichts anderes im kopf hast**.",
+          "ich habe das erste scrollen am tag durch **eine kurze lektion in Sophia** ersetzt: 10 minuten und ein quiz am ende.",
+          "so starte ich den tag **mit etwas, das mich interessiert**, nicht mit dem, was mich nervt."
+        ]
+      },
+      "ro": {
+        "titre": "gândește-te la altceva",
+        "paragraphes": [
+          "furia crește când **nu ai nimic altceva în minte**.",
+          "am înlocuit primul scroll al zilei cu **o lecție scurtă în Sophia**: 10 minute și un quiz la final.",
+          "așa încep ziua **gândindu-mă la ceva ce mă interesează**, nu la ce mă enervează."
+        ]
+      },
+      "hu": {
+        "titre": "gondolj másra",
+        "paragraphes": [
+          "a düh akkor nő, amikor **semmi más nincs a fejedben**.",
+          "a nap első görgetését **egy rövid leckére cseréltem a Sophia appban**: 10 perc és egy kvíz a végén.",
+          "így **valami érdekessel** kezdem a napot, nem azzal, ami idegesít."
+        ]
+      },
+      "es-419": {
+        "titre": "piensa en otra cosa",
+        "paragraphes": [
+          "la rabia crece cuando **no tienes nada más en la cabeza**.",
+          "yo cambié el primer scroll del día por **una lección corta en Sophia**: 10 minutos y un quiz al final.",
+          "así empiezo el día **pensando en algo que me interesa**, no en lo que me molesta."
+        ]
+      }
+    },
+    {
+      "type": "point",
+      "mise": "bas",
+      "photos": [
+        {
+          "image": "images/photos/s22-ventana.jpg"
+        },
+        {
+          "image": "images/photos/c-7712508671313317159-4-p2.jpg"
+        }
+      ],
+      "es": {
+        "titre": "entrena tu control.",
+        "paragraphes": [
+          "en sídney, unos voluntarios usaron **la otra mano** durante dos semanas: para lavarse los dientes, abrir puertas, usar el ratón.",
+          "después, cuando alguien los provocaba, los que tenían **más tendencia a enfadarse** reaccionaron **con menos agresividad**.",
+          "el autocontrol se entrena **en cosas pequeñas**."
+        ]
+      },
+      "fr": {
+        "titre": "maîtrise-toi.",
+        "paragraphes": [
+          "à sydney, des volontaires ont utilisé **leur autre main** pendant deux semaines: pour se brosser les dents, ouvrir les portes, tenir la souris.",
+          "ensuite, quand on les provoquait, ceux qui **s'énervaient le plus facilement** ont réagi **avec moins d'agressivité**.",
+          "la maîtrise de soi s'entraîne **dans les petites choses**."
+        ]
+      },
+      "it": {
+        "titre": "allena il controllo.",
+        "paragraphes": [
+          "a sydney, alcuni volontari usarono **l'altra mano** per due settimane: per lavarsi i denti, aprire le porte, usare il mouse.",
+          "dopo, quando qualcuno li provocava, chi **si arrabbiava più facilmente** reagì **con meno aggressività**.",
+          "l'autocontrollo si allena **nelle piccole cose**."
+        ]
+      },
+      "pt-BR": {
+        "titre": "treina o controle.",
+        "paragraphes": [
+          "em sydney, alguns voluntários usaram **a outra mão** durante duas semanas: pra escovar os dentes, abrir portas, usar o mouse.",
+          "depois, quando alguém provocava, quem **se irritava mais fácil** reagiu **com menos agressividade**.",
+          "o autocontrole se treina **nas coisas pequenas**."
+        ]
+      },
+      "de": {
+        "titre": "üb selbstkontrolle.",
+        "paragraphes": [
+          "in sydney benutzten freiwillige zwei wochen lang **die andere hand**: zum zähneputzen, türen öffnen, für die maus.",
+          "danach reagierten die, die **schnell wütend werden**, auf provokation **weniger aggressiv**.",
+          "selbstkontrolle trainierst du **im kleinen**."
+        ]
+      },
+      "ro": {
+        "titre": "antrenează controlul.",
+        "paragraphes": [
+          "la sydney, niște voluntari au folosit **cealaltă mână** timp de două săptămâni: la spălat pe dinți, deschis uși, ținut mouse-ul.",
+          "apoi, când erau provocați, cei care **se enervau cel mai ușor** au reacționat **cu mai puțină agresivitate**.",
+          "autocontrolul se antrenează **în lucrurile mici**."
+        ]
+      },
+      "hu": {
+        "titre": "eddzd az önuralmad.",
+        "paragraphes": [
+          "sydneyben önkéntesek két hétig **a másik kezüket** használták: fogmosáshoz, ajtónyitáshoz, az egérhez.",
+          "utána, amikor provokálták őket, akik **könnyen dühbe gurulnak**, **kevésbé agresszívan** reagáltak.",
+          "az önuralom **apróságokban** edződik."
+        ]
+      },
+      "es-419": {
+        "titre": "entrena tu control.",
+        "paragraphes": [
+          "en sídney, unos voluntarios usaron **la otra mano** durante dos semanas: para lavarse los dientes, abrir puertas, usar el ratón.",
+          "después, cuando alguien los provocaba, los que tenían **más tendencia a enfadarse** reaccionaron **con menos agresividad**.",
+          "el autocontrol se entrena **en cosas pequeñas**."
+        ]
+      }
+    },
+    {
+      "type": "fin",
+      "photos": [
+        {
+          "image": "images/photos/s22-amanecer.jpg"
+        }
+      ],
+      "es": {
+        "titre": "la calma se entrena.",
+        "paragraphes": [
+          "no es aguantarte: **es saber qué hacer** cuando llega.",
+          "no la sueltes a golpes, **no le des vueltas** y entrena tu autocontrol.",
+          "¿cuál vas a probar primero? comenta el número.",
+          "guárdalo para **la próxima vez que te enfades**."
+        ]
+      },
+      "fr": {
+        "titre": "le calme s'entraîne.",
+        "paragraphes": [
+          "ce n'est pas te retenir: **c'est savoir quoi faire** quand elle arrive.",
+          "ne la lâche pas en frappant, **ne ressasse pas** et entraîne ta maîtrise de soi.",
+          "laquelle tu vas tester en premier? commente le numéro.",
+          "enregistre-le pour **la prochaine fois que tu t'énerves**."
+        ]
+      },
+      "it": {
+        "titre": "la calma si allena.",
+        "paragraphes": [
+          "non è trattenerti: **è sapere cosa fare** quando arriva.",
+          "non sfogarla a pugni, **non rimuginare** e allena l'autocontrollo.",
+          "quale provi per primo? scrivi il numero nei commenti.",
+          "salvalo per **la prossima volta che ti arrabbi**."
+        ]
+      },
+      "pt-BR": {
+        "titre": "calma se treina.",
+        "paragraphes": [
+          "não é se segurar: **é saber o que fazer** quando ela chega.",
+          "não bota pra fora socando, **não remói** e treina seu autocontrole.",
+          "qual você vai testar primeiro? comenta o número.",
+          "salva pra **próxima vez que você ficar com raiva**."
+        ]
+      },
+      "de": {
+        "titre": "ruhe ist training.",
+        "paragraphes": [
+          "es geht nicht ums runterschlucken: **sondern darum, zu wissen, was du tust**, wenn sie kommt.",
+          "lass sie nicht mit fäusten raus, **grübel nicht** und trainier deine selbstkontrolle.",
+          "welchen probierst du zuerst? kommentier die nummer.",
+          "speicher es für **das nächste mal, wenn du wütend wirst**."
+        ]
+      },
+      "ro": {
+        "titre": "calmul se antrenează.",
+        "paragraphes": [
+          "nu înseamnă să te abții: **înseamnă să știi ce faci** când vine.",
+          "nu o scoate cu pumnii, **nu te frământa** și antrenează-ți autocontrolul.",
+          "pe care îl încerci primul? scrie numărul în comentarii.",
+          "salvează-l pentru **data viitoare când te enervezi**."
+        ]
+      },
+      "hu": {
+        "titre": "a nyugalom edzhető.",
+        "paragraphes": [
+          "nem visszafojtás: **tudni, mit csinálj**, amikor jön.",
+          "ne ököllel engedd ki, **ne rágódj**, és eddzd az önuralmad.",
+          "melyiket próbálod ki először? írd meg kommentben a számot.",
+          "mentsd el **arra az esetre, amikor legközelebb dühös leszel**."
+        ]
+      },
+      "es-419": {
+        "titre": "la calma se entrena.",
+        "paragraphes": [
+          "no es aguantarte: **es saber qué hacer** cuando llega.",
+          "no la sueltes a golpes, **no le des vueltas** y entrena tu autocontrol.",
+          "¿cuál vas a probar primero? comenta el número.",
+          "guárdalo para **la próxima vez que te enfades**."
+        ]
+      }
+    }
+  ]
+}

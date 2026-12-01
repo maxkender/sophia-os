@@ -39,7 +39,12 @@
 //   lettres (sa police recalée sur sa slide), élargie de son ombre, refaite
 //   à partir de la photo décalée de `decalage` (la texture d'à côté : des
 //   frites, une salade), ou de ses voisins sans `decalage` (un fond lisse) ;
+// - "motif" : toute la zone refaite par retouche par exemples (`inpainter`) :
+//   des emojis, un sticker posés sur la photo ;
 // - "aucun" : rien n'est effacé (un texte posé sur une page ajoutée).
+// L'image PROPRE d'un original (mode texte) n'a plus de texte par-dessus pour
+// cacher une couture : ses lettres (« police ») y sont refaites par
+// `inpainter`, la retouche par exemples, au lieu de la photo décalée.
 // Coordonnées en 1080 × 1920, la sortie aussi. Un texte qui ne tient pas
 // dans sa zone (même réduit) arrête le rendu.
 
@@ -65,7 +70,7 @@ const STYLE: Record<"legende" | "titre" | "texte" | "tiktok", Style> = {
   tiktok: { police: POLICE.gras, taille: 67, espace: -0.035, pas: 1.13, min: 0.62, lignes: 3 },
 };
 
-export type Effacement = "masque" | "rangs" | "police" | "aucun" | [number, number];
+export type Effacement = "masque" | "rangs" | "police" | "motif" | "aucun" | [number, number];
 export type Zone = {
   id: string;
   type: "legende" | "titre" | "texte" | "tiktok" | "calyra" | "image" | "masque" | "efface" | "flou";
@@ -91,6 +96,13 @@ export type Zone = {
   largeur?: number;
   /** `flou` : un flou doux en ellipse de ce rayon (px) au lieu de la pixellisation (le relief d'une marque). */
   doux?: number;
+  /**
+   * Mode texte : les rendus où la zone s'applique (toujours sinon). Ex. une de
+   * ses photos qu'on ne sait pas rendre propre sans IA, remplacée par la
+   * banque sur l'image propre seulement (`["propre"]`), et ses marques sur
+   * cette photo effacées sur la référence seulement (`["reference"]`).
+   */
+  seulement?: ModeRendu[];
 };
 /** Les libellés de la capture de Calyra, dans la langue du compte. */
 export type TexteCalyra = {
@@ -174,8 +186,9 @@ function police(ctx: Ctx, nom: string, taille: number, espace = 0) {
 // --- Effacer un texte, sans IA ------------------------------------------------
 
 /** Retouche par diffusion : les pixels du texte (plus clairs que le fond de la zone), élargis, refaits de leurs voisins. */
-function retoucher(ctx: Ctx, [x, y, l, h]: Zone["box"]) {
-  const m = 8;
+function retoucher(ctx: Ctx, [x, y, l, h]: Zone["box"], exemplaire = false) {
+  // L'image propre (mode texte) : ses pixels refaits par retouche par exemples, avec de la photo autour pour modèle.
+  const m = exemplaire ? 40 : 8;
   const X = Math.max(0, x - m), Y = Math.max(0, y - m);
   const W = Math.min(L, x + l + m) - X, Hh = Math.min(H, y + h + m) - Y;
   const img = ctx.getImageData(X, Y, W, Hh);
@@ -210,6 +223,11 @@ function retoucher(ctx: Ctx, [x, y, l, h]: Zone["box"]) {
   }
   for (let j = 0; j < Hh; j++)
     for (let i = 0; i < W; i++) if (proche[j * W + i] && !masque[j * W + i] && Math.abs(lum((j * W + i) * 4) - med) > 12) masque[j * W + i] = 1;
+  if (exemplaire) {
+    inpainter(d, masque, W, Hh);
+    ctx.putImageData(img, X, Y);
+    return;
+  }
   const rempli = masque.slice();
   // Pelure d'oignon : chaque pixel du masque prend la moyenne de ses voisins connus.
   let reste = masque.reduce((a, v) => a + v, 0);
@@ -290,6 +308,261 @@ function rapiecer(ctx: Ctx, src: Image, [x, y, l, h]: Zone["box"], [dx, dy]: [nu
   p.fillStyle = gy;
   p.fillRect(0, 0, l + 2 * f, h + 2 * f);
   ctx.drawImage(piece, x - f, y - f);
+}
+
+/**
+ * Retouche par exemples, sans IA, en deux temps :
+ * 1. `combler` (Criminisi, Pérez et Toyama, 2004) : le trou est comblé du bord
+ *    vers l'intérieur, les contours d'abord ; à chaque pas, le carré au bord
+ *    du trou prend le carré de photo intacte le plus ressemblant dans un rayon
+ *    de `rayon` px, qui recopie ses pixels dans le trou ;
+ * 2. `voter` (Wexler, Shechtman et Irani, 2007, recherche PatchMatch de Barnes
+ *    et al., 2009) : chaque petit carré qui touche le trou cherche son plus
+ *    proche carré intact, et chaque pixel du trou prend la moyenne pondérée de
+ *    ce que ses carrés y mettent : les coutures entre carrés recopiés se
+ *    fondent, la texture reste nette.
+ * Les sources sont toujours des carrés entièrement hors du trou d'origine.
+ */
+export function inpainter(d: Uint8ClampedArray, masque: Uint8Array, W: number, Hh: number) {
+  // Réglages essayés sur lo-003 (01/12) : des carrés de 9 px pour combler, de 11 px pour voter (les plus petits laissent des pointes).
+  combler(d, masque, W, Hh, 4, 64);
+  voter(d, masque, W, Hh, 5, 96, 4);
+}
+/** Table cumulée d'un masque : `vide(x, y, demi)` dit si le carré centré en (x, y) est dans l'image et entièrement hors du masque. */
+function carresIntacts(masque: Uint8Array, W: number, Hh: number) {
+  const S = new Int32Array((W + 1) * (Hh + 1));
+  for (let j = 0; j < Hh; j++) {
+    let ligne = 0;
+    for (let i = 0; i < W; i++) {
+      ligne += masque[j * W + i];
+      S[(j + 1) * (W + 1) + i + 1] = S[j * (W + 1) + i + 1] + ligne;
+    }
+  }
+  return (x: number, y: number, demi: number) => {
+    const x0 = x - demi, y0 = y - demi, x1 = x + demi + 1, y1 = y + demi + 1;
+    if (x0 < 0 || y0 < 0 || x1 > W || y1 > Hh) return false;
+    return S[y1 * (W + 1) + x1] - S[y0 * (W + 1) + x1] - S[y1 * (W + 1) + x0] + S[y0 * (W + 1) + x0] === 0;
+  };
+}
+function combler(d: Uint8ClampedArray, masque: Uint8Array, W: number, Hh: number, demi: number, rayon: number) {
+  const N = W * Hh;
+  const trou = masque.slice();
+  const conf = new Float32Array(N);
+  for (let p = 0; p < N; p++) conf[p] = trou[p] ? 0 : 1;
+  const vide = carresIntacts(masque, W, Hh);
+  const lum = (q: number) => 0.299 * d[q * 4] + 0.587 * d[q * 4 + 1] + 0.114 * d[q * 4 + 2];
+  const cout = (cx: number, cy: number, sx: number, sy: number, plafond: number) => {
+    let e = 0, n = 0;
+    for (let dj = -demi; dj <= demi; dj++) {
+      const ty = cy + dj;
+      if (ty < 0 || ty >= Hh) continue;
+      for (let di = -demi; di <= demi; di++) {
+        const tx = cx + di;
+        if (tx < 0 || tx >= W) continue;
+        const t = ty * W + tx;
+        if (trou[t]) continue;
+        const a = t * 4, b = ((sy + dj) * W + sx + di) * 4;
+        const r = d[a] - d[b], g = d[a + 1] - d[b + 1], bl = d[a + 2] - d[b + 2];
+        e += r * r + g * g + bl * bl;
+        n++;
+      }
+      if (n > 8 && e / n > plafond) return Infinity;
+    }
+    return n ? e / n : Infinity;
+  };
+  const priorite = (p: number) => {
+    const i = p % W, j = (p / W) | 0;
+    let c = 0, n = 0, gmax = 0, gx0 = 0, gy0 = 0;
+    for (let dj = -demi; dj <= demi; dj++)
+      for (let di = -demi; di <= demi; di++) {
+        const x = i + di, y = j + dj;
+        if (x < 0 || y < 0 || x >= W || y >= Hh) continue;
+        const q = y * W + x;
+        c += conf[q];
+        n++;
+        if (trou[q] || x < 1 || y < 1 || x >= W - 1 || y >= Hh - 1) continue;
+        if (trou[q - 1] || trou[q + 1] || trou[q - W] || trou[q + W]) continue;
+        const gx = (lum(q + 1) - lum(q - 1)) / 2, gy = (lum(q + W) - lum(q - W)) / 2;
+        const m = gx * gx + gy * gy;
+        if (m > gmax) { gmax = m; gx0 = gx; gy0 = gy; }
+      }
+    const nx = (i < W - 1 ? trou[p + 1] : 1) - (i > 0 ? trou[p - 1] : 1);
+    const ny = (j < Hh - 1 ? trou[p + W] : 1) - (j > 0 ? trou[p - W] : 1);
+    const nn = Math.hypot(nx, ny) || 1;
+    // L'isophote (le contour) est perpendiculaire au gradient : (-gy, gx).
+    const dterm = Math.abs(-gy0 * (nx / nn) + gx0 * (ny / nn)) / 255;
+    return (c / n) * (dterm + 0.02);
+  };
+  const auBord = (p: number) => {
+    const i = p % W, j = (p / W) | 0;
+    return (i > 0 && !trou[p - 1]) || (i < W - 1 && !trou[p + 1]) || (j > 0 && !trou[p - W]) || (j < Hh - 1 && !trou[p + W]);
+  };
+  const prio = new Float32Array(N).fill(-1);
+  for (let p = 0; p < N; p++) if (trou[p] && auBord(p)) prio[p] = priorite(p);
+  let reste = 0;
+  for (let p = 0; p < N; p++) reste += trou[p];
+  let x0 = 0, x1 = W - 1, y0 = 0, y1 = Hh - 1;
+  for (let pas = 0; reste > 0 && pas < 200_000; pas++) {
+    let p = -1, pm = -1, nx0 = W, nx1 = 0, ny0 = Hh, ny1 = 0;
+    for (let y = y0; y <= y1; y++)
+      for (let x = x0; x <= x1; x++) {
+        const q = y * W + x;
+        if (!trou[q]) continue;
+        if (x < nx0) nx0 = x;
+        if (x > nx1) nx1 = x;
+        if (y < ny0) ny0 = y;
+        if (y > ny1) ny1 = y;
+        if (prio[q] > pm) { pm = prio[q]; p = q; }
+      }
+    x0 = nx0; x1 = nx1; y0 = ny0; y1 = ny1;
+    if (p < 0) break;
+    const cx = p % W, cy = (p / W) | 0;
+    let bx = -1, by = -1, best = Infinity;
+    for (let r = rayon; bx < 0 && r <= rayon * 4; r *= 2)
+      for (let sy = Math.max(demi, cy - r); sy <= Math.min(Hh - 1 - demi, cy + r); sy += 2)
+        for (let sx = Math.max(demi, cx - r); sx <= Math.min(W - 1 - demi, cx + r); sx += 2) {
+          // Jamais le carré voisin qui chevauche la cible : il étirerait la photo en traînées.
+          if (Math.abs(sx - cx) <= demi && Math.abs(sy - cy) <= demi) continue;
+          if (!vide(sx, sy, demi)) continue;
+          const c = cout(cx, cy, sx, sy, best);
+          if (c < best) { best = c; bx = sx; by = sy; }
+        }
+    if (bx < 0) { prio[p] = -1; trou[p] = 0; reste--; continue; }
+    const gx = bx, gy = by;
+    for (let sy = gy - 1; sy <= gy + 1; sy++)
+      for (let sx = gx - 1; sx <= gx + 1; sx++) {
+        if ((Math.abs(sx - cx) <= demi && Math.abs(sy - cy) <= demi) || !vide(sx, sy, demi)) continue;
+        const c = cout(cx, cy, sx, sy, best);
+        if (c < best) { best = c; bx = sx; by = sy; }
+      }
+    let cConf = 0, nConf = 0;
+    for (let dj = -demi; dj <= demi; dj++)
+      for (let di = -demi; di <= demi; di++) {
+        const tx = cx + di, ty = cy + dj;
+        if (tx < 0 || ty < 0 || tx >= W || ty >= Hh) continue;
+        cConf += conf[ty * W + tx];
+        nConf++;
+      }
+    const confPatch = cConf / nConf;
+    for (let dj = -demi; dj <= demi; dj++)
+      for (let di = -demi; di <= demi; di++) {
+        const tx = cx + di, ty = cy + dj;
+        if (tx < 0 || ty < 0 || tx >= W || ty >= Hh) continue;
+        const t = ty * W + tx;
+        if (!trou[t]) continue;
+        const a = t * 4, b = ((by + dj) * W + bx + di) * 4;
+        d[a] = d[b]; d[a + 1] = d[b + 1]; d[a + 2] = d[b + 2];
+        trou[t] = 0;
+        conf[t] = confPatch;
+        prio[t] = -1;
+        reste--;
+      }
+    for (let ty = Math.max(0, cy - 2 * demi - 1); ty <= Math.min(Hh - 1, cy + 2 * demi + 1); ty++)
+      for (let tx = Math.max(0, cx - 2 * demi - 1); tx <= Math.min(W - 1, cx + 2 * demi + 1); tx++) {
+        const q = ty * W + tx;
+        prio[q] = trou[q] && auBord(q) ? priorite(q) : -1;
+      }
+  }
+}
+function voter(d: Uint8ClampedArray, masque: Uint8Array, W: number, Hh: number, demi: number, rayon: number, iterations: number) {
+  const N = W * Hh;
+  const c = new Float32Array(N * 3);
+  for (let p = 0; p < N; p++) for (let k = 0; k < 3; k++) c[p * 3 + k] = d[p * 4 + k];
+  const vide = carresIntacts(masque, W, Hh);
+  const valide = (x: number, y: number) => vide(x, y, demi);
+  const touche = new Uint8Array(N);
+  for (let p = 0; p < N; p++) {
+    if (!masque[p]) continue;
+    const i = p % W, j = (p / W) | 0;
+    for (let dj = -demi; dj <= demi; dj++)
+      for (let di = -demi; di <= demi; di++) {
+        const x = i + di, y = j + dj;
+        if (x >= demi && y >= demi && x < W - demi && y < Hh - demi) touche[y * W + x] = 1;
+      }
+  }
+  const cibles: number[] = [];
+  for (let p = 0; p < N; p++) if (touche[p]) cibles.push(p);
+  if (!cibles.length) return;
+  const dist = (t: number, s: number, plafond: number) => {
+    const ti = t % W, tj = (t / W) | 0, si = s % W, sj = (s / W) | 0;
+    let e = 0;
+    for (let dj = -demi; dj <= demi; dj++) {
+      const a0 = ((tj + dj) * W + ti - demi) * 3, b0 = ((sj + dj) * W + si - demi) * 3;
+      for (let k = 0; k < (2 * demi + 1) * 3; k++) {
+        const v = c[a0 + k] - c[b0 + k];
+        e += v * v;
+      }
+      if (e > plafond) return Infinity;
+    }
+    return e;
+  };
+  let alea = 12345;
+  const hasard = () => (alea = (alea * 1103515245 + 12345) & 0x7fffffff) / 0x7fffffff;
+  const f = new Int32Array(N).fill(-1);
+  const fd = new Float64Array(N).fill(Infinity);
+  const essayer = (t: number, x: number, y: number) => {
+    if (!valide(x, y)) return;
+    const s = y * W + x;
+    if (s === f[t]) return;
+    const e = dist(t, s, fd[t]);
+    if (e < fd[t]) { fd[t] = e; f[t] = s; }
+  };
+  for (let it = 0; it < iterations; it++) {
+    const sens = it % 2 === 0 ? 1 : -1;
+    // Plusieurs passes PatchMatch avant chaque vote.
+    for (let passe = 0; passe < 3; passe++)
+      for (let k = 0; k < cibles.length; k++) {
+        const t = cibles[(passe + it) % 2 === 0 ? k : cibles.length - 1 - k];
+        const sn = (passe + it) % 2 === 0 ? sens : -sens;
+        const ti = t % W, tj = (t / W) | 0;
+        fd[t] = f[t] >= 0 ? dist(t, f[t], Infinity) : Infinity;
+        if (f[t] < 0) for (let k2 = 0; k2 < 40 && f[t] < 0; k2++) essayer(t, ti + Math.round((hasard() * 2 - 1) * rayon), tj + Math.round((hasard() * 2 - 1) * rayon));
+        for (const v of [t - sn, t - sn * W]) {
+          if (v < 0 || v >= N || f[v] < 0) continue;
+          const s = f[v] + (t - v);
+          essayer(t, s % W, (s / W) | 0);
+        }
+        for (let r = rayon; r >= 1; r = Math.floor(r / 2)) {
+          const base = f[t] >= 0 ? f[t] : t;
+          let x = (base % W) + Math.round((hasard() * 2 - 1) * r), y = ((base / W) | 0) + Math.round((hasard() * 2 - 1) * r);
+          if (Math.abs(x - ti) > rayon) x = ti + Math.sign(x - ti) * rayon;
+          if (Math.abs(y - tj) > rayon) y = tj + Math.sign(y - tj) * rayon;
+          essayer(t, x, y);
+        }
+      }
+    const ds = cibles.map((t) => fd[t]).filter((e) => Number.isFinite(e)).sort((a, b) => a - b);
+    // Des poids serrés : les carrés qui collent bien l'emportent (la texture reste nette).
+    const sigma2 = Math.max(1, ds[Math.floor(ds.length * 0.25)] ?? 1);
+    const acc = new Float64Array(N * 3), poids = new Float64Array(N);
+    for (const t of cibles) {
+      if (f[t] < 0) continue;
+      const wgt = Math.exp(-fd[t] / (2 * sigma2));
+      const ti = t % W, tj = (t / W) | 0, si = f[t] % W, sj = (f[t] / W) | 0;
+      for (let dj = -demi; dj <= demi; dj++)
+        for (let di = -demi; di <= demi; di++) {
+          const q = (tj + dj) * W + ti + di;
+          if (!masque[q]) continue;
+          const sq = ((sj + dj) * W + si + di) * 3;
+          acc[q * 3] += wgt * c[sq];
+          acc[q * 3 + 1] += wgt * c[sq + 1];
+          acc[q * 3 + 2] += wgt * c[sq + 2];
+          poids[q] += wgt;
+        }
+    }
+    for (let q = 0; q < N; q++) if (masque[q] && poids[q] > 1e-12) for (let k = 0; k < 3; k++) c[q * 3 + k] = acc[q * 3 + k] / poids[q];
+  }
+  for (let p = 0; p < N; p++) if (masque[p]) for (let k = 0; k < 3; k++) d[p * 4 + k] = Math.round(c[p * 3 + k]);
+}
+/** Toute la zone refaite par retouche par exemples, depuis la photo autour (des emojis, un sticker). */
+function motif(ctx: Ctx, [x, y, l, h]: Zone["box"]) {
+  const m = 70;
+  const X = Math.max(0, x - m), Y = Math.max(0, y - m);
+  const W = Math.min(L, x + l + m) - X, Hh = Math.min(H, y + h + m) - Y;
+  const img = ctx.getImageData(X, Y, W, Hh);
+  const masque = new Uint8Array(W * Hh);
+  for (let j = y - Y; j < y - Y + h; j++) for (let i = x - X; i < x - X + l; i++) masque[j * W + i] = 1;
+  inpainter(img.data, masque, W, Hh);
+  ctx.putImageData(img, X, Y);
 }
 
 // --- Le texte ---------------------------------------------------------------
@@ -456,7 +729,7 @@ export function caler(base: Pixels, z: Zone, ou: string): Calage[] {
 }
 
 /** Efface ses lettres : leur forme recalée, élargie de son ombre, refaite de la photo décalée (`decalage`) ou de ses voisins. */
-function effacerPolice(ctx: Ctx, base: Pixels, z: Zone, cal: Calage[], lignes: string[]) {
+function effacerPolice(ctx: Ctx, base: Pixels, z: Zone, cal: Calage[], lignes: string[], exemplaire = false) {
   const m = 14;
   const X = Math.max(0, Math.floor(Math.min(...cal.map((c) => c.cx - 560))));
   const Xd = Math.min(L, Math.ceil(Math.max(...cal.map((c) => c.cx + 560))));
@@ -503,7 +776,8 @@ function effacerPolice(ctx: Ctx, base: Pixels, z: Zone, cal: Calage[], lignes: s
         masque[p] = 0;
       }
   }
-  if (z.decalage) {
+  if (exemplaire) inpainter(d, masque, W, Hh);
+  else if (z.decalage) {
     const [dx, dy] = z.decalage;
     // Le masque adouci d'un pixel vers l'extérieur : la texture recopiée se fond dans la photo.
     const large = masque.slice();
@@ -729,9 +1003,19 @@ async function remplacer(ctx: Ctx, [x, y, l, h]: Zone["box"], src: string) {
 /** Ses textes recalés, gardés d'une langue à l'autre (le recalage ne dépend que de sa slide). */
 const CALAGES = new Map<string, Calage[]>();
 
-export async function rendreSlide(post: Post, s: Slide, langue: string): Promise<Buffer> {
+/**
+ * Ce que rend `rendreSlide` :
+ * - "langue" : la slide finie dans une langue (les remakes lo-001 et lo-002, texte gravé) ;
+ * - "propre" : l'image PROPRE d'un original (mode texte, depuis le 01/12) : ses
+ *   textes effacés, rien de réécrit, ses marques effacées : elle va dans la banque du label ;
+ * - "reference" : sa slide d'origine AVEC son texte, seules ses marques et ses
+ *   photos remplacées traitées : le modèle de mise en page montré au créateur.
+ */
+export type ModeRendu = "langue" | "propre" | "reference";
+
+export async function rendreSlide(post: Pick<Post, "id" | "slides">, s: Slide, langue: string, mode: ModeRendu = "langue"): Promise<Buffer> {
   const n = post.slides.indexOf(s) + 1;
-  const ou = `${post.id} ${langue} #${n}`;
+  const ou = mode === "langue" ? `${post.id} ${langue} #${n}` : `${post.id} ${mode} #${n}`;
   const src = await image(s.image);
   const c = createCanvas(L, H);
   const ctx = c.getContext("2d");
@@ -743,13 +1027,30 @@ export async function rendreSlide(post: Post, s: Slide, langue: string): Promise
   } else throw new Error(`${ou} : ${s.image} fait ${src.width} × ${src.height}, attendu ${L} × ${H} (npm run source les y ramène)`);
   // Sa slide telle quelle : on y recale ses textes et on y prend la texture qui refait ses lettres.
   const base = ctx.getImageData(0, 0, L, H);
-  const t = textes(s, langue) ?? {};
+  const t = mode === "langue" ? (textes(s, langue) ?? {}) : {};
   for (const z of s.zones) {
     const [x, y, l, h] = z.box;
     if (x < 0 || y < 0 || x + l > L || y + h > H) throw new Error(`${ou} : la zone ${z.id} sort de la slide`);
+    if (z.seulement && !z.seulement.includes(mode)) continue;
     if (z.type === "flou") {
       if (z.doux) flouDoux(c, ctx, z.box, z.doux);
       else flouter(ctx, z.box);
+      continue;
+    }
+    if (z.type === "tiktok" && mode !== "langue") {
+      // Mode texte : son texte reste sur la référence ; sur l'image propre, il est effacé et rien n'est réécrit.
+      if (mode === "reference") continue;
+      const methode: Effacement = z.efface ?? (z.ancien ? "police" : "aucun");
+      if (methode === "aucun") continue;
+      if (methode === "police") {
+        if (!z.ancien) throw new Error(`${ou} : la zone ${z.id} efface « police » sans son texte (\`ancien\`)`);
+        const cle = `${s.image}|${z.id}|${z.box.join(",")}|${z.ancien}`;
+        if (!CALAGES.has(cle)) CALAGES.set(cle, caler(base, z, `${post.id} #${n}`));
+        effacerPolice(ctx, base, z, CALAGES.get(cle)!, z.ancien.split("\n"), true);
+      } else if (methode === "motif") motif(ctx, z.box);
+      else if (methode === "masque") retoucher(ctx, z.box, true);
+      else if (methode === "rangs") rangs(ctx, z.box);
+      else rapiecer(ctx, src, z.box, methode);
       continue;
     }
     if (z.type === "tiktok") {
@@ -766,6 +1067,7 @@ export async function rendreSlide(post: Post, s: Slide, langue: string): Promise
         effacerPolice(ctx, base, z, cal, z.ancien!.split("\n"));
       } else if (methode === "masque") retoucher(ctx, z.box);
       else if (methode === "rangs") rangs(ctx, z.box);
+      else if (methode === "motif") motif(ctx, z.box);
       else if (Array.isArray(methode)) rapiecer(ctx, src, z.box, methode);
       ecrireTiktok(ctx, texte, z, cal, `${ou} ${z.id}`);
       continue;
@@ -775,12 +1077,18 @@ export async function rendreSlide(post: Post, s: Slide, langue: string): Promise
       await remplacer(ctx, z.box, z.src);
       continue;
     }
+    if (mode !== "langue" && z.type === "calyra") throw new Error(`${ou} : pas de slide Calyra dans un original (l'OS place Calyra lui-même)`);
+    // La référence garde ses textes (legende, titre, texte) : le créateur y voit où les poser.
+    if (mode === "reference" && AVEC_TEXTE.has(z.type)) continue;
     const methode: Effacement = z.efface ?? (z.type === "texte" || z.type === "efface" || z.type === "calyra" ? "rangs" : "masque");
-    if (methode === "masque") retoucher(ctx, z.box);
+    if (methode === "masque") retoucher(ctx, z.box, mode === "propre");
     else if (methode === "rangs") rangs(ctx, z.box);
+    else if (methode === "motif") motif(ctx, z.box);
     else if (Array.isArray(methode)) rapiecer(ctx, src, z.box, methode);
     else if (methode === "police") throw new Error(`${ou} : l'effacement « police » ne sert qu'aux zones \`tiktok\``);
     if (z.type === "masque" || z.type === "efface") continue;
+    // L'image propre : son texte effacé, rien de réécrit (l'OS traduit et le créateur pose le texte).
+    if (mode === "propre") continue;
     if (z.type === "calyra") {
       if (!carteComplete(t.carte)) throw new Error(`${ou} : la capture de Calyra sans ses libellés (carte)`);
       await caseCalyra(ctx, z.box, t.carte!, z.rotation ?? 0);
@@ -822,6 +1130,6 @@ export async function rendreSlide(post: Post, s: Slide, langue: string): Promise
     ctx.letterSpacing = "0px";
   }
   // Qualité 82 : 7 langues × 7 photos plein format doivent tenir dans un dépôt (la fonction `pods`
-  // refuse un corps de 30 Mo : HTTP 546).
-  return retirerMetadonnees(c.toBuffer("image/jpeg", 82));
+  // refuse un corps de 30 Mo : HTTP 546). Une image d'original part seule (4 Mo au plus) : 90.
+  return retirerMetadonnees(c.toBuffer("image/jpeg", mode === "langue" ? 82 : 90));
 }

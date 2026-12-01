@@ -1,0 +1,3386 @@
+{
+ "id": "sg-060",
+ "type_bleo": "declinaison",
+ "parent_contenu_id": "d334ed81-1143-4cf4-ad8f-c86798115419",
+ "musique": {
+  "titre": "sonido original - Lexn🧛🏽",
+  "url": "https://www.tiktok.com/music/sonido-original-7301405245357132549"
+ },
+ "notes": "Déclinaison G2 de sg-039 (01/12) : même promesse, autres mots (« Compétences 10/10 à maîtriser avant ce soir »), couverture neuve dans son style, musique de sg-039 ; 5 compétences d'une journée jamais faites chez nous, hors cuisine sauf la pizza (nettoyer ses baskets blanches, coudre un bouton, aiguiser un couteau, pâte à pizza, repasser une chemise ; pain et crêpes retirés car pris le même jour par sg-058), vraies vidéos natives dans les 21 langues ; Sophia en étape 4 (slide 4), cta A, « S'OUVRIR / L'ESPRIT ». fr repassage : miniature Pratiks écartée (modèle en tenue légère), Dgboost à la place. lt baskets : titre lituanien natif remis (YouTube rendait l'anglais). ro couteau : SIKANA écartée (chaîne doublée), La Sebi Acasa. sk repassage : aucune vidéo slovaque libre, Gentleman Store (chaîne tchèque, titre natif tchèque). sk baskets : Dremel Slovensko (103 vues) ; lv baskets : Sia Ritter (31 vues, soin de baskets blanches en cuir et tissu). hr repassage : « Peglanje muske košulje » (Moje Tajne Šivenja). es et es-419 sans vidéo commune.",
+ "titre": {
+  "fr": "Compétences 10/10 à maîtriser avant ce soir",
+  "en": "10/10 skills to master before tonight",
+  "de": "10/10-Skills, die du bis heute Abend beherrschst",
+  "it": "Competenze 10/10 da imparare entro stasera",
+  "pt-BR": "Habilidades 10/10 pra dominar até hoje à noite",
+  "tr": "Bu akşama kadar öğrenebileceğin 10/10 beceriler",
+  "ro": "Abilități 10/10 de învățat până diseară",
+  "cs": "Dovednosti 10/10, které zvládneš do večera",
+  "hu": "10/10-es készségek, amiket ma estig megtanulsz",
+  "el": "Δεξιότητες 10/10 να τις μάθεις μέχρι το βράδυ",
+  "sr": "Veštine 10/10 koje savladaš do večeras",
+  "es": "Habilidades 10/10 para dominar antes de esta noche",
+  "es-419": "Habilidades 10/10 que aprendes antes de la noche",
+  "pl": "Umiejętności 10/10, które opanujesz do wieczora",
+  "sk": "Zručnosti 10/10, ktoré zvládneš do večera",
+  "hr": "Vještine 10/10 koje svladaš do večeras",
+  "sv": "10/10-färdigheter att kunna före ikväll",
+  "lv": "10/10 prasmes, ko apgūsi līdz vakaram",
+  "bg": "Умения 10/10, които усвояваш до вечерта",
+  "fi": "10/10 taidot, jotka opit ennen iltaa",
+  "lt": "10/10 įgūdžiai, kuriuos išmoksi iki vakaro"
+ },
+ "legendes": {
+  "fr": "Compétences 10/10 à maîtriser avant ce soir #apprendresurtiktok #learnontiktok #developpementpersonnel",
+  "en": "10/10 skills to master before tonight #learnontiktok #selfimprovement #skills",
+  "de": "10/10-Skills, die du bis heute Abend beherrschst #lernenmittiktok #persönlichkeitsentwicklung #skills",
+  "it": "Competenze 10/10 da imparare entro stasera #imparacontiktok #crescitapersonale #skills",
+  "pt-BR": "Habilidades 10/10 pra dominar até hoje à noite #aprendanotiktok #desenvolvimentopessoal #habilidades",
+  "tr": "Bu akşama kadar öğrenebileceğin 10/10 beceriler #tiktoktaöğren #kişiselgelişim #beceriler",
+  "ro": "Abilități 10/10 de învățat până diseară #invatapetiktok #dezvoltarepersonala #abilitati",
+  "cs": "Dovednosti 10/10, které zvládneš do večera #učímesenatiktoku #osobnírozvoj #dovednosti",
+  "hu": "10/10-es készségek, amiket ma estig megtanulsz #tanuljtiktokon #önfejlesztés #készségek",
+  "el": "Δεξιότητες 10/10 να τις μάθεις μέχρι το βράδυ #μάθεστοtiktok #αυτοβελτίωση #δεξιότητες",
+  "sr": "Veštine 10/10 koje savladaš do večeras #učinatiktoku #samorazvoj #veštine",
+  "es": "Habilidades 10/10 para dominar antes de esta noche #aprendeentiktok #desarrollopersonal #habilidades",
+  "es-419": "Habilidades 10/10 que aprendes antes de la noche #aprendeentiktok #desarrollopersonal #habilidades",
+  "pl": "Umiejętności 10/10, które opanujesz do wieczora #uczsięnatiktoku #rozwójosobisty #umiejętności",
+  "sk": "Zručnosti 10/10, ktoré zvládneš do večera #učímesanatiktoku #osobnýrozvoj #zručnosti",
+  "hr": "Vještine 10/10 koje svladaš do večeras #učinatiktoku #osobnirazvoj #vještine",
+  "sv": "10/10-färdigheter att kunna före ikväll #lärdigpåtiktok #självutveckling #färdigheter",
+  "lv": "10/10 prasmes, ko apgūsi līdz vakaram #mācītiestiktokā #pašattīstība #prasmes",
+  "bg": "Умения 10/10, които усвояваш до вечерта #учисвтикток #саморазвитие #умения",
+  "fi": "10/10 taidot, jotka opit ennen iltaa #opitiktokissa #itsensäkehittäminen #taidot",
+  "lt": "10/10 įgūdžiai, kuriuos išmoksi iki vakaro #mokykistiktoke #saviugda #įgūdžiai"
+ },
+ "slides": [
+  {
+   "type": "couverture",
+   "fr": {
+    "lignes": [
+     {
+      "t": "COMPÉTENCES",
+      "cap": 122
+     },
+     {
+      "t": "À MAÎTRISER",
+      "cap": 200,
+      "couleur": "brun"
+     },
+     {
+      "t": "AVANT",
+      "cap": 150
+     },
+     {
+      "t": "CE SOIR",
+      "cap": 198,
+      "couleur": "brun"
+     }
+    ]
+   },
+   "en": {
+    "lignes": [
+     {
+      "t": "SKILLS",
+      "cap": 122
+     },
+     {
+      "t": "TO MASTER",
+      "cap": 200,
+      "couleur": "brun"
+     },
+     {
+      "t": "BEFORE",
+      "cap": 150
+     },
+     {
+      "t": "TONIGHT",
+      "cap": 198,
+      "couleur": "brun"
+     }
+    ]
+   },
+   "de": {
+    "lignes": [
+     {
+      "t": "SKILLS,",
+      "cap": 122
+     },
+     {
+      "t": "DIE DU BIS",
+      "cap": 200,
+      "couleur": "brun"
+     },
+     {
+      "t": "HEUTE ABEND",
+      "cap": 150
+     },
+     {
+      "t": "BEHERRSCHST",
+      "cap": 198,
+      "couleur": "brun"
+     }
+    ]
+   },
+   "it": {
+    "lignes": [
+     {
+      "t": "COMPETENZE",
+      "cap": 122
+     },
+     {
+      "t": "DA IMPARARE",
+      "cap": 200,
+      "couleur": "brun"
+     },
+     {
+      "t": "ENTRO",
+      "cap": 150
+     },
+     {
+      "t": "STASERA",
+      "cap": 198,
+      "couleur": "brun"
+     }
+    ]
+   },
+   "pt-BR": {
+    "lignes": [
+     {
+      "t": "HABILIDADES",
+      "cap": 122
+     },
+     {
+      "t": "PRA DOMINAR",
+      "cap": 200,
+      "couleur": "brun"
+     },
+     {
+      "t": "ATÉ HOJE",
+      "cap": 150
+     },
+     {
+      "t": "À NOITE",
+      "cap": 198,
+      "couleur": "brun"
+     }
+    ]
+   },
+   "tr": {
+    "lignes": [
+     {
+      "t": "BU AKŞAMA KADAR",
+      "cap": 150,
+      "couleur": "brun"
+     },
+     {
+      "t": "ÖĞRENEBİLECEĞİN",
+      "cap": 160
+     },
+     {
+      "t": "BECERİLER",
+      "cap": 198,
+      "couleur": "brun"
+     }
+    ]
+   },
+   "ro": {
+    "lignes": [
+     {
+      "t": "ABILITĂȚI",
+      "cap": 122
+     },
+     {
+      "t": "DE ÎNVĂȚAT",
+      "cap": 200,
+      "couleur": "brun"
+     },
+     {
+      "t": "PÂNĂ",
+      "cap": 150
+     },
+     {
+      "t": "DISEARĂ",
+      "cap": 198,
+      "couleur": "brun"
+     }
+    ]
+   },
+   "cs": {
+    "lignes": [
+     {
+      "t": "DOVEDNOSTI,",
+      "cap": 122
+     },
+     {
+      "t": "KTERÉ ZVLÁDNEŠ",
+      "cap": 200,
+      "couleur": "brun"
+     },
+     {
+      "t": "DO",
+      "cap": 150
+     },
+     {
+      "t": "VEČERA",
+      "cap": 198,
+      "couleur": "brun"
+     }
+    ]
+   },
+   "hu": {
+    "lignes": [
+     {
+      "t": "KÉSZSÉGEK,",
+      "cap": 122
+     },
+     {
+      "t": "AMIKET",
+      "cap": 200,
+      "couleur": "brun"
+     },
+     {
+      "t": "MA ESTIG",
+      "cap": 150
+     },
+     {
+      "t": "MEGTANULSZ",
+      "cap": 198,
+      "couleur": "brun"
+     }
+    ]
+   },
+   "el": {
+    "lignes": [
+     {
+      "t": "ΔΕΞΙΟΤΗΤΕΣ",
+      "cap": 122
+     },
+     {
+      "t": "ΝΑ ΤΙΣ ΜΑΘΕΙΣ",
+      "cap": 200,
+      "couleur": "brun"
+     },
+     {
+      "t": "ΜΕΧΡΙ",
+      "cap": 150
+     },
+     {
+      "t": "ΤΟ ΒΡΑΔΥ",
+      "cap": 198,
+      "couleur": "brun"
+     }
+    ]
+   },
+   "sr": {
+    "lignes": [
+     {
+      "t": "VEŠTINE",
+      "cap": 122
+     },
+     {
+      "t": "KOJE SAVLADAŠ",
+      "cap": 200,
+      "couleur": "brun"
+     },
+     {
+      "t": "DO",
+      "cap": 150
+     },
+     {
+      "t": "VEČERAS",
+      "cap": 198,
+      "couleur": "brun"
+     }
+    ]
+   },
+   "es": {
+    "lignes": [
+     {
+      "t": "HABILIDADES",
+      "cap": 122
+     },
+     {
+      "t": "PARA DOMINAR",
+      "cap": 200,
+      "couleur": "brun"
+     },
+     {
+      "t": "ANTES DE",
+      "cap": 150
+     },
+     {
+      "t": "ESTA NOCHE",
+      "cap": 198,
+      "couleur": "brun"
+     }
+    ]
+   },
+   "es-419": {
+    "lignes": [
+     {
+      "t": "HABILIDADES",
+      "cap": 122
+     },
+     {
+      "t": "QUE APRENDES",
+      "cap": 200,
+      "couleur": "brun"
+     },
+     {
+      "t": "ANTES DE",
+      "cap": 150
+     },
+     {
+      "t": "LA NOCHE",
+      "cap": 198,
+      "couleur": "brun"
+     }
+    ]
+   },
+   "pl": {
+    "lignes": [
+     {
+      "t": "UMIEJĘTNOŚCI,",
+      "cap": 122
+     },
+     {
+      "t": "KTÓRE OPANUJESZ",
+      "cap": 200,
+      "couleur": "brun"
+     },
+     {
+      "t": "DO",
+      "cap": 150
+     },
+     {
+      "t": "WIECZORA",
+      "cap": 198,
+      "couleur": "brun"
+     }
+    ]
+   },
+   "sk": {
+    "lignes": [
+     {
+      "t": "ZRUČNOSTI,",
+      "cap": 122
+     },
+     {
+      "t": "KTORÉ ZVLÁDNEŠ",
+      "cap": 200,
+      "couleur": "brun"
+     },
+     {
+      "t": "DO",
+      "cap": 150
+     },
+     {
+      "t": "VEČERA",
+      "cap": 198,
+      "couleur": "brun"
+     }
+    ]
+   },
+   "hr": {
+    "lignes": [
+     {
+      "t": "VJEŠTINE",
+      "cap": 122
+     },
+     {
+      "t": "KOJE SVLADAŠ",
+      "cap": 200,
+      "couleur": "brun"
+     },
+     {
+      "t": "DO",
+      "cap": 150
+     },
+     {
+      "t": "VEČERAS",
+      "cap": 198,
+      "couleur": "brun"
+     }
+    ]
+   },
+   "sv": {
+    "lignes": [
+     {
+      "t": "FÄRDIGHETER",
+      "cap": 122
+     },
+     {
+      "t": "ATT KUNNA",
+      "cap": 200,
+      "couleur": "brun"
+     },
+     {
+      "t": "FÖRE",
+      "cap": 150
+     },
+     {
+      "t": "IKVÄLL",
+      "cap": 198,
+      "couleur": "brun"
+     }
+    ]
+   },
+   "lv": {
+    "lignes": [
+     {
+      "t": "PRASMES,",
+      "cap": 150,
+      "couleur": "brun"
+     },
+     {
+      "t": "KO APGŪSI",
+      "cap": 160
+     },
+     {
+      "t": "LĪDZ VAKARAM",
+      "cap": 198,
+      "couleur": "brun"
+     }
+    ]
+   },
+   "bg": {
+    "lignes": [
+     {
+      "t": "УМЕНИЯ,",
+      "cap": 122
+     },
+     {
+      "t": "КОИТО УСВОЯВАШ",
+      "cap": 200,
+      "couleur": "brun"
+     },
+     {
+      "t": "ДО",
+      "cap": 150
+     },
+     {
+      "t": "ВЕЧЕРТА",
+      "cap": 198,
+      "couleur": "brun"
+     }
+    ]
+   },
+   "fi": {
+    "lignes": [
+     {
+      "t": "TAIDOT,",
+      "cap": 150,
+      "couleur": "brun"
+     },
+     {
+      "t": "JOTKA OPIT",
+      "cap": 160
+     },
+     {
+      "t": "ENNEN ILTAA",
+      "cap": 198,
+      "couleur": "brun"
+     }
+    ]
+   },
+   "lt": {
+    "lignes": [
+     {
+      "t": "ĮGŪDŽIAI,",
+      "cap": 122
+     },
+     {
+      "t": "KURIUOS IŠMOKSI",
+      "cap": 200,
+      "couleur": "brun"
+     },
+     {
+      "t": "IKI",
+      "cap": 150
+     },
+     {
+      "t": "VAKARO",
+      "cap": 198,
+      "couleur": "brun"
+     }
+    ]
+   }
+  },
+  {
+   "type": "etape",
+   "fr": {
+    "titre": [
+     "NETTOYER",
+     [
+      {
+       "t": "SES BASKETS",
+       "couleur": "#d0a239"
+      }
+     ]
+    ],
+    "video": {
+     "id": "WDkIfYej6BY",
+     "titre": "Tuto : nettoyer ses baskets blanches en tissu",
+     "chaine": "Murfy",
+     "vues": "98 k vues",
+     "date": "il y a 5 ans",
+     "duree": "1:43",
+     "avatar": "https://yt3.ggpht.com/VEtKTOFyYNzWVm6BKVkAD0TAhSHpTaxxIMLJ-qQKW0EzcKjQRQl_8mZOtFATZYp9yBk5Qlo5Hw=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min pour apprendre"
+    ]
+   },
+   "en": {
+    "titre": [
+     "CLEAN",
+     [
+      {
+       "t": "WHITE SNEAKERS",
+       "couleur": "#d0a239"
+      }
+     ]
+    ],
+    "video": {
+     "id": "NitlKmzP-gw",
+     "titre": "How To Clean Your White Shoes (LIKE NEW!)",
+     "chaine": "Ken Long",
+     "vues": "378K views",
+     "date": "1 year ago",
+     "duree": "3:15",
+     "avatar": "https://yt3.ggpht.com/7vphMFJTeO6OCTx_Q4h86hgsjX9yVAN_Kqel3-GrZUSWCTiZ6bWrYoouFwR_Ak04KYjggyjE5w=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min to learn"
+    ]
+   },
+   "de": {
+    "titre": [
+     "WEISSE SNEAKER",
+     [
+      {
+       "t": "REINIGEN",
+       "couleur": "#d0a239"
+      }
+     ]
+    ],
+    "video": {
+     "id": "qSUnVGEnetk",
+     "titre": "Weiße Sneakers einfach reinigen | Marktcheck SWR",
+     "chaine": "ARD Marktcheck",
+     "vues": "284.604 Aufrufe",
+     "date": "vor 7 Jahren",
+     "duree": "2:51",
+     "avatar": "https://yt3.ggpht.com/B2EjK-Jd427zi997kMO3KJDMgWSQE9e7kAR2oDsNSjUO5zBheXvcsuPXsHP7yMTfLs53EyfIYQ=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 Min. zum Lernen"
+    ]
+   },
+   "it": {
+    "titre": [
+     "PULIRE",
+     [
+      {
+       "t": "LE SNEAKERS",
+       "couleur": "#d0a239"
+      }
+     ]
+    ],
+    "video": {
+     "id": "Jout0JbC9dM",
+     "titre": "Come pulire e sbiancare le tue Converse / Vans | TIPS Scarpe Pulite",
+     "chaine": "DevaNatura",
+     "vues": "205K visualizzazioni",
+     "date": "6 anni fa",
+     "duree": "6:17",
+     "avatar": "https://yt3.ggpht.com/3WrGt8WULg_vwAzuPAK_ZTkvONaaV5XyFn48rWrjzdkZaePIDCXjJgMB0fTyy5CHIuQmLdG5l64=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min per imparare"
+    ]
+   },
+   "pt-BR": {
+    "titre": [
+     "LIMPAR",
+     [
+      {
+       "t": "TÊNIS BRANCO",
+       "couleur": "#d0a239"
+      }
+     ]
+    ],
+    "video": {
+     "id": "CRyUEyLDR2E",
+     "titre": "Como limpar tênis BRANCO de tecido? Fica BRANQUINHO",
+     "chaine": "Dani Viana - Gosto Feminino",
+     "vues": "2,5 mi visualizações",
+     "date": "há 9 anos",
+     "duree": "3:07",
+     "avatar": "https://yt3.ggpht.com/5geG7taE-y7eTZC_de6I4LzCYvLbSdE7klFhXvUv926F98Up-KY5R0LIU0CM_n4NnJ43ID5lJA=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min para aprender"
+    ]
+   },
+   "tr": {
+    "titre": [
+     "BEYAZ AYAKKABI",
+     [
+      {
+       "t": "TEMİZLEMEK",
+       "couleur": "#d0a239"
+      }
+     ]
+    ],
+    "video": {
+     "id": "7sDHsiPooXw",
+     "titre": "Beyaz Spor Ayakkabı Nasıl Temizlenir? How to Clean White Sneakers",
+     "chaine": "Duygu'nun DIY Günlüğü",
+     "vues": "1,9 Mn görüntüleme",
+     "date": "9 yıl önce",
+     "duree": "4:28",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_nG737sdLI3HLCWt_i5vLv27R-rYqVXWBLJAL8cgLTnVg=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 dakikada öğrenilir"
+    ]
+   },
+   "ro": {
+    "titre": [
+     "SĂ CUREȚI",
+     [
+      {
+       "t": "TENIȘII ALBI",
+       "couleur": "#d0a239"
+      }
+     ]
+    ],
+    "video": {
+     "id": "ad5bp6ceqUY",
+     "titre": "Cum să cureți tenișii albi? Cea mai bună metodă",
+     "chaine": "Stefania Braileanu",
+     "vues": "5,1 K vizionări",
+     "date": "acum 3 ani",
+     "duree": "2:23",
+     "avatar": "https://yt3.ggpht.com/s-lGOG01FPGUt_CU0HcPGQ-p4hngbiksMMS8Gg-5A0Q2jnUnfwxfdvbKlt2256EWbyD91aUUpQ=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min de învățat"
+    ]
+   },
+   "cs": {
+    "titre": [
+     "VYČISTIT",
+     [
+      {
+       "t": "BÍLÉ TENISKY",
+       "couleur": "#d0a239"
+      }
+     ]
+    ],
+    "video": {
+     "id": "W70yINJ8ak8",
+     "titre": "Styling tip: Jak vyčistit bílé tenisky do 3 minut",
+     "chaine": "Zuzana Procházková (Efektivní šatník)",
+     "vues": "79 tis. zhlédnutí",
+     "date": "před 9 lety",
+     "duree": "4:36",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_n5TmVjOlBaGdm061_aSo8fiTTNRnUVjQKRPHzt8lr52CQ=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min na naučení"
+    ]
+   },
+   "hu": {
+    "titre": [
+     "FEHÉR CIPŐT",
+     [
+      {
+       "t": "TISZTÍTANI",
+       "couleur": "#d0a239"
+      }
+     ]
+    ],
+    "video": {
+     "id": "dyfqPQPBuHA",
+     "titre": "Cipőtisztítás - Hófehérre - Házilag - Természetes módszerekkel - tRENDrakó #cipő #takarítás #tiktok",
+     "chaine": "tRENDrakó",
+     "vues": "31 E megtekintés",
+     "date": "4 évvel ezelőtt",
+     "duree": "19:02",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_njh7dRM5ggQKqQZA3vEfomudxufpZiMX7JCGvPhZuUhQ=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 perc a tanuláshoz"
+    ]
+   },
+   "el": {
+    "titre": [
+     "ΝΑ ΚΑΘΑΡΙΣΕΙΣ",
+     [
+      {
+       "t": "ΛΕΥΚΑ ΠΑΠΟΥΤΣΙΑ",
+       "couleur": "#d0a239"
+      }
+     ]
+    ],
+    "video": {
+     "id": "9NWIskg9D0Y",
+     "titre": "Δες πως μπορείς και εσύ να κάνεις λευκά τα παπούτσια σου! #clean",
+     "chaine": "Homie",
+     "vues": "5 χιλ. προβολές",
+     "date": "πριν από 2 έτη",
+     "duree": "1:24",
+     "avatar": "https://yt3.ggpht.com/VeVd0HlPbjjj9plmHrxKACIgTY6hkbbBiI3j3sjmP9H03M5nNJlyFWbeMmNFG0rG_ch8VlTr=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 λεπτά για να μάθεις"
+    ]
+   },
+   "sr": {
+    "titre": [
+     "OČISTITI",
+     [
+      {
+       "t": "BELE PATIKE",
+       "couleur": "#d0a239"
+      }
+     ]
+    ],
+    "video": {
+     "id": "fDrkWQ4rw4Q",
+     "titre": "Bele patike su kao nove za 1 minut-evo i kako!",
+     "chaine": "JECA SVAŠTARICA",
+     "vues": "328 hilj. pregleda",
+     "date": "pre 3 godine",
+     "duree": "3:19",
+     "avatar": "https://yt3.ggpht.com/yJXcpjA-eY47IBiHGvE3ByEUNPHvIMCPLdgRzNltHs16zlXS7wsCxqyVEiRtrah190OBCXa6qg=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min za učenje"
+    ]
+   },
+   "es": {
+    "titre": [
+     "LIMPIAR",
+     [
+      {
+       "t": "ZAPATILLAS BLANCAS",
+       "couleur": "#d0a239"
+      }
+     ]
+    ],
+    "video": {
+     "id": "YsjrTXkl0M0",
+     "titre": "¿CÓMO LIMPIAR TUS ZAPATILLAS BLANCAS? De cuero o de lona.",
+     "chaine": "VIVA LA MODA",
+     "vues": "801 K visualizaciones",
+     "date": "hace 6 años",
+     "duree": "3:28",
+     "avatar": "https://yt3.ggpht.com/trFsbhkOj3gxlX_h5B60lqzDw0HDu886AftnYuGtAE1X7KTmHBh121kBLfpWdNMGP3O_mIMz=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min para aprender"
+    ]
+   },
+   "es-419": {
+    "titre": [
+     "LAVAR",
+     [
+      {
+       "t": "TENIS BLANCOS",
+       "couleur": "#d0a239"
+      }
+     ]
+    ],
+    "video": {
+     "id": "MCeDncxj4m0",
+     "titre": "Como LAVAR los TENIS BLANCOS de tela para que no QUEDEN AMARILLOS / Como BLANQUEAR los tenis BLANCOS",
+     "chaine": "Como hacer en casa",
+     "vues": "1.2 M de vistas",
+     "date": "hace 3 años",
+     "duree": "2:24",
+     "avatar": "https://yt3.ggpht.com/mGxdeA8QQPRrJg8-nXFyIADtBO0a0bEV6CKQIiORtonc8GApBNT8mVMvL9QSH8XkZGKJuIFMig=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min para aprender"
+    ]
+   },
+   "pl": {
+    "titre": [
+     "WYCZYŚCIĆ",
+     [
+      {
+       "t": "BIAŁE BUTY",
+       "couleur": "#d0a239"
+      }
+     ]
+    ],
+    "video": {
+     "id": "NFU4hNj2abs",
+     "titre": "Jak wyczyścić białe buty?",
+     "chaine": "Sprytne Triki",
+     "vues": "3,9 tys. wyświetleń",
+     "date": "1 rok temu",
+     "duree": "1:20",
+     "avatar": "https://yt3.ggpht.com/sr2tuDmZKOR7NSruM4geF91MqtNiw_qLib9vPKqW1xG-M5WNO3KS2-TTJxhGAf3BijwV4qJz=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min nauki"
+    ]
+   },
+   "sk": {
+    "titre": [
+     "VYČISTIŤ",
+     [
+      {
+       "t": "BIELE TENISKY",
+       "couleur": "#d0a239"
+      }
+     ]
+    ],
+    "video": {
+     "id": "EgQYESteTwo",
+     "titre": "Ako opatrne vyčistiť plátené tenisky",
+     "chaine": "Dremel Slovensko",
+     "vues": "103 zhliadnutí",
+     "date": "pred 6 rokmi",
+     "duree": "1:30",
+     "avatar": "https://yt3.ggpht.com/wKYpCagp9pIT6VoO1xQqWbdc8JN71rbEDApFVXzEFT46v4SznE1rK6xy5T7jcHIxi_wzRobq=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min na naučenie"
+    ]
+   },
+   "hr": {
+    "titre": [
+     "OČISTITI",
+     [
+      {
+       "t": "BIJELE TENISICE",
+       "couleur": "#d0a239"
+      }
+     ]
+    ],
+    "video": {
+     "id": "RalilE_DD5Y",
+     "titre": "TOP 5 Tutoriala Kako Očistiti Bijele Tenisice - DOKAZANO ❗❗",
+     "chaine": "Naj TOP 10",
+     "vues": "10 tis. pregleda",
+     "date": "prije 5 godina",
+     "duree": "5:03",
+     "avatar": "https://yt3.ggpht.com/FUVoQJsGBu3UBEVTuJ5SUYyueCd0Xqx6hQ0gxby5Mh2XkS87kdwHidFC8RAhhUP7qOyKS56cqg=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min za učenje"
+    ]
+   },
+   "sv": {
+    "titre": [
+     "TVÄTTA",
+     [
+      {
+       "t": "VITA SNEAKERS",
+       "couleur": "#d0a239"
+      }
+     ]
+    ],
+    "video": {
+     "id": "N-3cqoABODg",
+     "titre": "Daniel Paris visar hur du rengör dina sneakers med bikarbonatpasta",
+     "chaine": "i-HUSET",
+     "vues": "3,5 tn visningar",
+     "date": "för 6 år sedan",
+     "duree": "2:11",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_nz4zoqMRkt4eaassOcOWv40ATfQHdXM6ri8kuBvPHV2Q=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min att lära sig"
+    ]
+   },
+   "lv": {
+    "titre": [
+     "TĪRĪT",
+     [
+      {
+       "t": "BALTUS APAVUS",
+       "couleur": "#d0a239"
+      }
+     ]
+    ],
+    "video": {
+     "id": "EAD6KuYZH1I",
+     "titre": "Balto gludās ādas, tekstila sportiskā stila apavu kopšana.",
+     "chaine": "Sia Ritter",
+     "vues": "31 skatījums",
+     "date": "pirms 5 gadiem",
+     "duree": "1:29",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_lOE4IFp-OIXs_Oj5WVyAQAb1z-IoqkTPgf0L6MvEoFWAQ=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min mācību"
+    ]
+   },
+   "bg": {
+    "titre": [
+     "ДА ПОЧИСТИШ",
+     [
+      {
+       "t": "БЕЛИ МАРАТОНКИ",
+       "couleur": "#d0a239"
+      }
+     ]
+    ],
+    "video": {
+     "id": "RP1gTshPqVw",
+     "titre": "Почистване на маратонки и обувки - Белина еко Бургас",
+     "chaine": "Белина еко",
+     "vues": "2,2 хил. показвания",
+     "date": "преди 6 години",
+     "duree": "2:25",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_mXswF9y2eJ6IrysaxFGUji0FNYrVaBn_plwAMawucT1w=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 мин за учене"
+    ]
+   },
+   "fi": {
+    "titre": [
+     "PUHDISTAA",
+     [
+      {
+       "t": "VALKOISET TENNARIT",
+       "couleur": "#d0a239"
+      }
+     ]
+    ],
+    "video": {
+     "id": "h2gONbGns-o",
+     "titre": "Valkoisten tennareiden hoito",
+     "chaine": "Suutari Vuota",
+     "vues": "385 katselukertaa",
+     "date": "1 vuosi sitten",
+     "duree": "1:19",
+     "avatar": "https://yt3.ggpht.com/EwsGyV8MuCyERWtrin_d8pfdl8UgHQ5gImCjDXloR7akZisqDYMqZRuWKKgq2jKJYhgSveIi=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min oppimiseen"
+    ]
+   },
+   "lt": {
+    "titre": [
+     "IŠVALYTI",
+     [
+      {
+       "t": "BALTUS SPORTBAČIUS",
+       "couleur": "#d0a239"
+      }
+     ]
+    ],
+    "video": {
+     "id": "eZyWqviXyIo",
+     "titre": "☝️Kaip plauti baltus sportbačius. Geriausias būdas!",
+     "chaine": "Easy Tips",
+     "vues": "533 peržiūros",
+     "date": "prieš 1 metus",
+     "duree": "4:01",
+     "avatar": "https://yt3.ggpht.com/DwvNemR5gH-FEJd6u4mMuqlo0GLEmnHfnIpTazNG4jkJ7Z6ZUWq33NCP9HmCyN2Pej62_kmd874=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min mokymosi"
+    ]
+   }
+  },
+  {
+   "type": "etape",
+   "fr": {
+    "titre": [
+     "COUDRE",
+     [
+      {
+       "t": "UN BOUTON",
+       "couleur": "#3a929a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "Zw3sKaFLjtY",
+     "titre": "Apprendre à recoudre un bouton",
+     "chaine": "Minute Facile",
+     "vues": "724 k vues",
+     "date": "il y a 13 ans",
+     "duree": "4:13",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_lkXlV44SGe8MiiimoT5mKvZRj4ucbjBMXYxc30JFkmDYM=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min pour apprendre"
+    ]
+   },
+   "en": {
+    "titre": [
+     "SEW",
+     [
+      {
+       "t": "A BUTTON",
+       "couleur": "#3a929a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "MmcEF2GR584",
+     "titre": "How to Sew a Button by Hand",
+     "chaine": "Howcast",
+     "vues": "2.7M views",
+     "date": "16 years ago",
+     "duree": "2:03",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_lNH2pDkz9-fE3Xkix_Vcz_ijlYXBIy-y03Ei1yaHhTujA=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min to learn"
+    ]
+   },
+   "de": {
+    "titre": [
+     "EINEN KNOPF",
+     [
+      {
+       "t": "ANNÄHEN",
+       "couleur": "#3a929a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "EWgghxizSgc",
+     "titre": "Wie geht eigentlich? Einen Knopf annähen | VHS Grenzach-Wyhlen",
+     "chaine": "VHS Grenzach-Wyhlen",
+     "vues": "119.679 Aufrufe",
+     "date": "vor 5 Jahren",
+     "duree": "2:41",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_my4E84UKYtilFRruKtoX3GwQ_j0yIipnHpXAHl7i7NYA=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 Min. zum Lernen"
+    ]
+   },
+   "it": {
+    "titre": [
+     "ATTACCARE",
+     [
+      {
+       "t": "UN BOTTONE",
+       "couleur": "#3a929a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "hz6kCC__OEs",
+     "titre": "Come attaccare un bottone a 4 fori",
+     "chaine": "Burda Style Italia",
+     "vues": "59K visualizzazioni",
+     "date": "6 anni fa",
+     "duree": "1:00",
+     "avatar": "https://yt3.ggpht.com/XRAvuI474LuEbmepUbGzruxQJ_lYT0KRRp9s-RU32b-VV-eTOTLHE8eNAAhBIJRqiCoaqiXD=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min per imparare"
+    ]
+   },
+   "pt-BR": {
+    "titre": [
+     "PREGAR",
+     [
+      {
+       "t": "UM BOTÃO",
+       "couleur": "#3a929a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "qIKum3_lGsM",
+     "titre": "Como pregar botão à mão | INICIANTE NA COSTURA",
+     "chaine": "Patria da Costura",
+     "vues": "43 mil visualizações",
+     "date": "há 5 anos",
+     "duree": "10:36",
+     "avatar": "https://yt3.ggpht.com/zGOuyTr3892EWgCK1fmmGSp9-Z_f6GptoNVKfsrHu_ga1QrSopqKw7VkeB0iyblweSfowFod=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min para aprender"
+    ]
+   },
+   "tr": {
+    "titre": [
+     "DÜĞME",
+     [
+      {
+       "t": "DİKMEK",
+       "couleur": "#3a929a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "N_zfaDzoyd8",
+     "titre": "Dügme Nasıl Dikilir",
+     "chaine": "Çeyizhanem",
+     "vues": "149 B görüntüleme",
+     "date": "8 yıl önce",
+     "duree": "2:25",
+     "avatar": "https://yt3.ggpht.com/d96ix7zdoloFaeL-RuSbKR7WJC8QtrP7PfC05f_5lMs_4s9oNp2-BfXsrBYt06DXbgN6eHp5LpY=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 dakikada öğrenilir"
+    ]
+   },
+   "ro": {
+    "titre": [
+     "SĂ COȘI",
+     [
+      {
+       "t": "UN NASTURE",
+       "couleur": "#3a929a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "1bmTD6NjcDE",
+     "titre": "Cum coasem un nasture?",
+     "chaine": "Croitoria fără formule",
+     "vues": "3,3 K vizionări",
+     "date": "acum 1 an",
+     "duree": "25:06",
+     "avatar": "https://yt3.ggpht.com/ARDf5tuxmhMDJgaEoXwPLNRg4AMfB9deCZ6azcQG41Tx3kGuFtRm7xWZvy3Y0gl10I5sMK4C3cI=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min de învățat"
+    ]
+   },
+   "cs": {
+    "titre": [
+     "PŘIŠÍT",
+     [
+      {
+       "t": "KNOFLÍK",
+       "couleur": "#3a929a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "BqylsJD5YYI",
+     "titre": "BUUK videonávod - Jak přišít knoflík | tutorial",
+     "chaine": "BUUK",
+     "vues": "552 zhlédnutí",
+     "date": "před 1 rokem",
+     "duree": "1:07",
+     "avatar": "https://yt3.ggpht.com/b67OuLJWWc343OIg4kwJ_te2FK2s12CvzgS1g6cKwNpl5cO_sb0RBnLospu_t5EJqNIPHOZr=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min na naučení"
+    ]
+   },
+   "hu": {
+    "titre": [
+     "GOMBOT",
+     [
+      {
+       "t": "FELVARRNI",
+       "couleur": "#3a929a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "U0NfbZzQvAM",
+     "titre": "Gomb felvarrása",
+     "chaine": "Varrasreceptek",
+     "vues": "43 E megtekintés",
+     "date": "14 évvel ezelőtt",
+     "duree": "1:36",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_kJmtrdyEGoSljqaoJUxyDT6dk7Tj2pQJDGhZ2K3XM=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 perc a tanuláshoz"
+    ]
+   },
+   "el": {
+    "titre": [
+     "ΝΑ ΡΑΨΕΙΣ",
+     [
+      {
+       "t": "ΕΝΑ ΚΟΥΜΠΙ",
+       "couleur": "#3a929a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "jH3tZaWob7s",
+     "titre": "Πώς να ράψω ένα κουμπί-Μάθημα ραπτικής για αρχάριους",
+     "chaine": "Merry Mary Stories Πλέξιμο",
+     "vues": "13 χιλ. προβολές",
+     "date": "πριν από 5 έτη",
+     "duree": "6:47",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_ltyxDCQSNzCNB8wAKX6vSlGl4FpHqZw8KkyVApwI8XmPM=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 λεπτά για να μάθεις"
+    ]
+   },
+   "sr": {
+    "titre": [
+     "PRIŠITI",
+     [
+      {
+       "t": "DUGME",
+       "couleur": "#3a929a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "akFyaqZdnDs",
+     "titre": "Kako prišiti dugme",
+     "chaine": "Liupka Srbija",
+     "vues": "36 hilj. pregleda",
+     "date": "pre 8 godina",
+     "duree": "1:15",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_nGIXJIAlWn4MFpZmyPiMHkUdX_hxUbO8f7Chws3XJyBQ=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min za učenje"
+    ]
+   },
+   "es": {
+    "titre": [
+     "COSER",
+     [
+      {
+       "t": "UN BOTÓN",
+       "couleur": "#3a929a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "InKkjFRaE74",
+     "titre": "Cómo coser un boton - aprender a coser - costurea",
+     "chaine": "costurea",
+     "vues": "293 K visualizaciones",
+     "date": "hace 12 años",
+     "duree": "2:17",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_nYXh3nOAHCnbsILF0AchXNcaPS8nMXSngKY-vvStxLpQ0=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min para aprender"
+    ]
+   },
+   "es-419": {
+    "titre": [
+     "PEGAR",
+     [
+      {
+       "t": "UN BOTÓN",
+       "couleur": "#3a929a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "EErvXGGAOt0",
+     "titre": "► 📍 Cómo COSER UN BOTÓN de 4 AGUJEROS a mano 📍",
+     "chaine": "Macrostura",
+     "vues": "600 k vistas",
+     "date": "hace 6 años",
+     "duree": "2:41",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_ns92rG38S7dzYeUFgqB0L4skYPQ4b8ZfpXvmQrAgNn_XA=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min para aprender"
+    ]
+   },
+   "pl": {
+    "titre": [
+     "PRZYSZYĆ",
+     [
+      {
+       "t": "GUZIK",
+       "couleur": "#3a929a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "4Mr8VEO65Mk",
+     "titre": "Jak przyszyć guzik ręcznie (2 i 4 dziurki) – Prosty sposób | Nr 97",
+     "chaine": "Babcia Bożenka – Robótki Ręczne, Wzory i Porady",
+     "vues": "68 tys. wyświetleń",
+     "date": "5 lat temu",
+     "duree": "7:09",
+     "avatar": "https://yt3.ggpht.com/qq_cAI5_JIEje6tuljBtG1nmtm8hXanQlK5W9rZNEmji5zyuijr0s61KAIczv-eLWVqaL_iJjrc=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min nauki"
+    ]
+   },
+   "sk": {
+    "titre": [
+     "PRIŠIŤ",
+     [
+      {
+       "t": "GOMBÍK",
+       "couleur": "#3a929a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "8x-yGY1q4oo",
+     "titre": "Ako ručne prišiť gombík | dvojdierkový | štvordierkový | spodný",
+     "chaine": "NaKonciDuhy",
+     "vues": "4,5 tis. zhliadnutí",
+     "date": "pred 5 rokmi",
+     "duree": "12:34",
+     "avatar": "https://yt3.ggpht.com/xKk6K3TVP4_IHod8iGGHWeeLKkwNEdvw01Uj3sMxu8YxNNuahS7zvyVIQkbyjHKeGlHnS-8BRA=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min na naučenie"
+    ]
+   },
+   "hr": {
+    "titre": [
+     "PRIŠITI",
+     [
+      {
+       "t": "GUMB",
+       "couleur": "#3a929a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "Zuu4CFP-7rA",
+     "titre": "Kako zašiti gumb",
+     "chaine": "Liupka",
+     "vues": "23 tis. pregleda",
+     "date": "prije 8 godina",
+     "duree": "1:15",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_lFeqleljMFLZ8wCoSjyEGx5eLslVYcT5F8pIVK37SrT4g=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min za učenje"
+    ]
+   },
+   "sv": {
+    "titre": [
+     "SY I",
+     [
+      {
+       "t": "EN KNAPP",
+       "couleur": "#3a929a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "5Tkxccii9Xc",
+     "titre": "Hur du syr i en knapp",
+     "chaine": "textilläraren",
+     "vues": "110 tn visningar",
+     "date": "för 10 år sedan",
+     "duree": "3:20",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_mcRbl9j0IZhEPYm9Ibz7MI8QDlbqw9zjb60tRtQEToB1uJ=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min att lära sig"
+    ]
+   },
+   "lv": {
+    "titre": [
+     "PIEŠŪT",
+     [
+      {
+       "t": "POGU",
+       "couleur": "#3a929a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "-2sdYfM7_ig",
+     "titre": "Kā piešūt pogu",
+     "chaine": "Agnija Briede",
+     "vues": "8,8 tūkst. skatījumu",
+     "date": "pirms 6 gadiem",
+     "duree": "5:26",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_kmQe_mrI_FVB_HrX4zl6tE6S40IycLc0S2WMxsYH08fHxy=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min mācību"
+    ]
+   },
+   "bg": {
+    "titre": [
+     "ДА ЗАШИЕШ",
+     [
+      {
+       "t": "КОПЧЕ",
+       "couleur": "#3a929a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "yflJTRzkAzQ",
+     "titre": "Как се шие копче на сако I риза I панталон @azshia",
+     "chaine": "Аз шия",
+     "vues": "5,2 хил. показвания",
+     "date": "преди 2 години",
+     "duree": "10:42",
+     "avatar": "https://yt3.ggpht.com/EEVLGCv2mZy5qgom3Gp7-YNXQPLq2Y_t-H_x8zGS0E_8-PpWH-ywrDYgJBoQ4tPS-EXdwxebcOg=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 мин за учене"
+    ]
+   },
+   "fi": {
+    "titre": [
+     "OMMELLA",
+     [
+      {
+       "t": "NAPPI",
+       "couleur": "#3a929a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "4hrp1eznZmo",
+     "titre": "Näin ompelet napin",
+     "chaine": "MartatTV",
+     "vues": "16 t. katselukertaa",
+     "date": "11 vuotta sitten",
+     "duree": "2:36",
+     "avatar": "https://yt3.ggpht.com/o8OJKY6UXOeGLRZk0YT_pmwmLHMBJ1H8Fb3niu6q7CsGlEqDxc4uO0Mpug2zjLRq4TB-X8EfnA=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min oppimiseen"
+    ]
+   },
+   "lt": {
+    "titre": [
+     "PRISIŪTI",
+     [
+      {
+       "t": "SAGĄ",
+       "couleur": "#3a929a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "o-Et7we9pfE",
+     "titre": "Sagos su keturiomis skylutėmis prisiuvimas",
+     "chaine": "Konstravimas ir siuvimas su Ramune Saveliene",
+     "vues": "3,8 tūkst. peržiūrų",
+     "date": "prieš 3 metus",
+     "duree": "6:19",
+     "avatar": "https://yt3.ggpht.com/8vyX46HQb29T1gwBWve9M1_JJ0JvVIVuaFK2evwLyDy3Y2J8jBvoQgUzoYM3seqqj9NO0eccr68=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min mokymosi"
+    ]
+   }
+  },
+  {
+   "type": "etape",
+   "app": "sophia",
+   "fr": {
+    "titre": [
+     "S'OUVRIR",
+     [
+      {
+       "t": "L'ESPRIT",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "des cours courts écrits",
+      "par de vrais profs."
+     ]
+    },
+    "sous": [
+     "5 min par jour"
+    ]
+   },
+   "en": {
+    "titre": [
+     "OPEN",
+     [
+      {
+       "t": "YOUR MIND",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "short lessons written",
+      "by real teachers."
+     ]
+    },
+    "sous": [
+     "5 min a day"
+    ]
+   },
+   "de": {
+    "titre": [
+     "DEN HORIZONT",
+     [
+      {
+       "t": "ERWEITERN",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "kurze Kurse, geschrieben",
+      "von echten Lehrern."
+     ]
+    },
+    "sous": [
+     "5 Min. am Tag"
+    ]
+   },
+   "it": {
+    "titre": [
+     "APRIRE",
+     [
+      {
+       "t": "LA MENTE",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "corsi brevi scritti",
+      "da veri professori."
+     ]
+    },
+    "sous": [
+     "5 min al giorno"
+    ]
+   },
+   "pt-BR": {
+    "titre": [
+     "ABRIR",
+     [
+      {
+       "t": "A MENTE",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "aulas curtas escritas",
+      "por professores de verdade."
+     ]
+    },
+    "sous": [
+     "5 min por dia"
+    ]
+   },
+   "tr": {
+    "titre": [
+     "ZİHNİNİ",
+     [
+      {
+       "t": "AÇMAK",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "gerçek öğretmenlerin",
+      "yazdığı kısa dersler."
+     ]
+    },
+    "sous": [
+     "günde 5 dk"
+    ]
+   },
+   "ro": {
+    "titre": [
+     "SĂ-ȚI DESCHIZI",
+     [
+      {
+       "t": "MINTEA",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "lecții scurte scrise",
+      "de profesori adevărați."
+     ]
+    },
+    "sous": [
+     "5 min pe zi"
+    ]
+   },
+   "cs": {
+    "titre": [
+     "ROZŠIŘOVAT",
+     [
+      {
+       "t": "OBZORY",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "krátké lekce od",
+      "skutečných učitelů."
+     ]
+    },
+    "sous": [
+     "5 min denně"
+    ]
+   },
+   "hu": {
+    "titre": [
+     "BŐVÍTENI",
+     [
+      {
+       "t": "A LÁTÓKÖRÖD",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "rövid leckék, valódi",
+      "tanárok tollából."
+     ]
+    },
+    "sous": [
+     "napi 5 perc"
+    ]
+   },
+   "el": {
+    "titre": [
+     "ΑΝΟΙΞΕ",
+     [
+      {
+       "t": "ΤΟ ΜΥΑΛΟ ΣΟΥ",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "σύντομα μαθήματα",
+      "από αληθινούς καθηγητές."
+     ]
+    },
+    "sous": [
+     "5 λεπτά τη μέρα"
+    ]
+   },
+   "sr": {
+    "titre": [
+     "ŠIRITI",
+     [
+      {
+       "t": "VIDIKE",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "kratke lekcije koje pišu",
+      "pravi profesori."
+     ]
+    },
+    "sous": [
+     "5 min dnevno"
+    ]
+   },
+   "es": {
+    "titre": [
+     "ABRIR",
+     [
+      {
+       "t": "LA MENTE",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "cursos cortos escritos",
+      "por profesores de verdad."
+     ]
+    },
+    "sous": [
+     "5 min al día"
+    ]
+   },
+   "es-419": {
+    "titre": [
+     "ABRIR",
+     [
+      {
+       "t": "TU MENTE",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "clases cortas escritas",
+      "por profesores de verdad."
+     ]
+    },
+    "sous": [
+     "5 min al día"
+    ]
+   },
+   "pl": {
+    "titre": [
+     "POSZERZAĆ",
+     [
+      {
+       "t": "HORYZONTY",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "krótkie lekcje od",
+      "prawdziwych nauczycieli."
+     ]
+    },
+    "sous": [
+     "5 min dziennie"
+    ]
+   },
+   "sk": {
+    "titre": [
+     "ROZŠIROVAŤ",
+     [
+      {
+       "t": "OBZORY",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "krátke lekcie od",
+      "skutočných učiteľov."
+     ]
+    },
+    "sous": [
+     "5 min denne"
+    ]
+   },
+   "hr": {
+    "titre": [
+     "ŠIRITI",
+     [
+      {
+       "t": "VIDIKE",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "kratke lekcije koje pišu",
+      "pravi profesori."
+     ]
+    },
+    "sous": [
+     "5 min dnevno"
+    ]
+   },
+   "sv": {
+    "titre": [
+     "VIDGA",
+     [
+      {
+       "t": "VYERNA",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "korta lektioner skrivna",
+      "av riktiga lärare."
+     ]
+    },
+    "sous": [
+     "5 min om dagen"
+    ]
+   },
+   "lv": {
+    "titre": [
+     "PAPLAŠINĀT",
+     [
+      {
+       "t": "APVĀRSNI",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "īsas nodarbības, ko raksta",
+      "īsti skolotāji."
+     ]
+    },
+    "sous": [
+     "5 min dienā"
+    ]
+   },
+   "bg": {
+    "titre": [
+     "ДА РАЗШИРИШ",
+     [
+      {
+       "t": "КРЪГОЗОРА СИ",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "кратки уроци, написани",
+      "от истински учители."
+     ]
+    },
+    "sous": [
+     "5 мин на ден"
+    ]
+   },
+   "fi": {
+    "titre": [
+     "AVARTAA",
+     [
+      {
+       "t": "AJATTELUA",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "lyhyitä oppitunteja",
+      "oikeilta opettajilta."
+     ]
+    },
+    "sous": [
+     "5 min päivässä"
+    ]
+   },
+   "lt": {
+    "titre": [
+     "PLĖSTI",
+     [
+      {
+       "t": "AKIRATĮ",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "trumpos pamokos, kurias",
+      "rašo tikri mokytojai."
+     ]
+    },
+    "sous": [
+     "5 min per dieną"
+    ]
+   }
+  },
+  {
+   "type": "etape",
+   "fr": {
+    "titre": [
+     "AIGUISER",
+     [
+      {
+       "t": "UN COUTEAU",
+       "couleur": "#66696f"
+      }
+     ]
+    ],
+    "video": {
+     "id": "myWL1Wq6F8M",
+     "titre": "Aiguisage d'un couteau à la pierre",
+     "chaine": "Chef Simon",
+     "vues": "897 k vues",
+     "date": "il y a 10 ans",
+     "duree": "2:44",
+     "avatar": "https://yt3.ggpht.com/mPHi_SZqX2r22tK0I_n9wXw1drlSfu5dBkkMj-H2xpgsHo2dlFnbumI1dDzfjtjvYHh07FBUWA=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min pour apprendre"
+    ]
+   },
+   "en": {
+    "titre": [
+     "SHARPEN",
+     [
+      {
+       "t": "A KNIFE",
+       "couleur": "#66696f"
+      }
+     ]
+    ],
+    "video": {
+     "id": "Wk3scs5FqCY",
+     "titre": "How To Sharpen Dull Knives",
+     "chaine": "Tasty",
+     "vues": "10M views",
+     "date": "9 years ago",
+     "duree": "5:58",
+     "avatar": "https://yt3.ggpht.com/CfYIjL1dN06jrOxVxw4ElFs_0ShkZw9WpFmfkgoEx_-tdmG5Iv6CtlFmi3L-jkTmvTKfBXtMoMw=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min to learn"
+    ]
+   },
+   "de": {
+    "titre": [
+     "EIN MESSER",
+     [
+      {
+       "t": "SCHÄRFEN",
+       "couleur": "#66696f"
+      }
+     ]
+    ],
+    "video": {
+     "id": "zw1T9sVPtFY",
+     "titre": "Messer Schärfen lernen in 10 Minuten im Schärfkurs Online",
+     "chaine": "Schmiedeglut -Messer leidenschaftlich weiterdenken",
+     "vues": "2,1 Mio. Aufrufe",
+     "date": "vor 8 Jahren",
+     "duree": "8:54",
+     "avatar": "https://yt3.ggpht.com/7j_SuPonDDchv37GK2qnlW5fJsCa0H6BAcGMYoVmY0x8H4XlUvv9JOjzd_fKFvrHPtBakKj2fQ=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 Min. zum Lernen"
+    ]
+   },
+   "it": {
+    "titre": [
+     "AFFILARE",
+     [
+      {
+       "t": "UN COLTELLO",
+       "couleur": "#66696f"
+      }
+     ]
+    ],
+    "video": {
+     "id": "8bLepi34Iy8",
+     "titre": "Tutorial - Come Affilare i coltelli / Come si usa l'acciaino",
+     "chaine": "ProKitchen - Chef Luca Di Martino",
+     "vues": "219K visualizzazioni",
+     "date": "10 anni fa",
+     "duree": "1:52",
+     "avatar": "https://yt3.ggpht.com/99BqQ44JMxzAMT9befUzU1blWu_pZ59fRDY_T3UUKCmosRDZiLgaXq-sZdcc5VXW7EBGkf68zA=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min per imparare"
+    ]
+   },
+   "pt-BR": {
+    "titre": [
+     "AFIAR",
+     [
+      {
+       "t": "UMA FACA",
+       "couleur": "#66696f"
+      }
+     ]
+    ],
+    "video": {
+     "id": "iWBJxme1d8A",
+     "titre": "Como afiar uma faca (dica doméstica)",
+     "chaine": "Manual do Mundo",
+     "vues": "463 mil visualizações",
+     "date": "há 16 anos",
+     "duree": "0:59",
+     "avatar": "https://yt3.ggpht.com/eeXFm7_mIItuMYmrE9HRFjtwjXEG6Qvs7yJTZBdHmNyFwbi1v28gDd3tQ9JjzsjE1lSTOtb_=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min para aprender"
+    ]
+   },
+   "tr": {
+    "titre": [
+     "BIÇAK",
+     [
+      {
+       "t": "BİLEMEK",
+       "couleur": "#66696f"
+      }
+     ]
+    ],
+    "video": {
+     "id": "SPbxH0ZdbPc",
+     "titre": "bıçak nasıl bilenir bıçak bileme",
+     "chaine": "Bıçak Bileme Knife Sharpening",
+     "vues": "42 B görüntüleme",
+     "date": "5 yıl önce",
+     "duree": "1:38",
+     "avatar": "https://yt3.ggpht.com/kLvs7NYpHUxzGvI5BBFr1tnyCL3RETweaetaoGKvF-hLVPNb1-l7pBR8aU7WGLkattZ9-duGEw=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 dakikada öğrenilir"
+    ]
+   },
+   "ro": {
+    "titre": [
+     "SĂ ASCUȚI",
+     [
+      {
+       "t": "UN CUȚIT",
+       "couleur": "#66696f"
+      }
+     ]
+    ],
+    "video": {
+     "id": "NUFGQMcOqWE",
+     "titre": "Cum să ascuți corect un cuțit, cu o Piatra de ascuțit 1000/6000",
+     "chaine": "La Sebi Acasa",
+     "vues": "10 K vizionări",
+     "date": "acum 1 an",
+     "duree": "4:19",
+     "avatar": "https://yt3.ggpht.com/ps7hKEFjTQevRSQg2Ne02byakxBQrOaGka7TxHX-8VgJnNVoW05PizOP87ww-aQrtI0kqTsCeIg=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min de învățat"
+    ]
+   },
+   "cs": {
+    "titre": [
+     "NABROUSIT",
+     [
+      {
+       "t": "NŮŽ",
+       "couleur": "#66696f"
+      }
+     ]
+    ],
+    "video": {
+     "id": "PUfcN49bLN0",
+     "titre": "Šéfkuchař radí: Jak správně nabrousit kuchyňské nože",
+     "chaine": "HOME IN CUBE",
+     "vues": "68 tis. zhlédnutí",
+     "date": "před 6 lety",
+     "duree": "4:46",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_n0fuw5fH63xQn9WwwXGlFuPyLW4eeYUObEY4MZtHwLNw=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min na naučení"
+    ]
+   },
+   "hu": {
+    "titre": [
+     "KÉST",
+     [
+      {
+       "t": "ÉLEZNI",
+       "couleur": "#66696f"
+      }
+     ]
+    ],
+    "video": {
+     "id": "xNNNwwQ2YK0",
+     "titre": "Késélezés kezdőknek fenőkő segítségével - konyhavilág",
+     "chaine": "konyhavilág",
+     "vues": "137 E megtekintés",
+     "date": "5 évvel ezelőtt",
+     "duree": "11:41",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_nNKCRTqB8weAYfTHTJNY9PkLpM_Xre8telXQLqop91VA=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 perc a tanuláshoz"
+    ]
+   },
+   "el": {
+    "titre": [
+     "ΝΑ ΑΚΟΝΙΣΕΙΣ",
+     [
+      {
+       "t": "ΜΑΧΑΙΡΙ",
+       "couleur": "#66696f"
+      }
+     ]
+    ],
+    "video": {
+     "id": "nTfh1sPec1g",
+     "titre": "Ακόνισμα μαχαιριών",
+     "chaine": "Prosenghisi",
+     "vues": "84 χιλ. προβολές",
+     "date": "πριν από 14 έτη",
+     "duree": "0:54",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_k3f0-vJrtM5yhcktxx1W7zfI1LBZTQmb4Pc9U1LrfqpA=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 λεπτά για να μάθεις"
+    ]
+   },
+   "sr": {
+    "titre": [
+     "NAOŠTRITI",
+     [
+      {
+       "t": "NOŽ",
+       "couleur": "#66696f"
+      }
+     ]
+    ],
+    "video": {
+     "id": "lyPKev887DM",
+     "titre": "Kako naoštriti nož _Grubi kamen/ How to sharpen a knife _ Coarse stone - BE SHARP",
+     "chaine": "Japanski noževi - Be Sharp",
+     "vues": "95 hilj. pregleda",
+     "date": "pre 6 godina",
+     "duree": "19:56",
+     "avatar": "https://yt3.ggpht.com/b62MlXJEbzPGKxMbfIz_CxOBKsDzLQM60fHtAaf6ZQwijSWdj5NNyGn9epbgscNi1LW_1a54=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min za učenje"
+    ]
+   },
+   "es": {
+    "titre": [
+     "AFILAR",
+     [
+      {
+       "t": "UN CUCHILLO",
+       "couleur": "#66696f"
+      }
+     ]
+    ],
+    "video": {
+     "id": "_n2VgmBZUvY",
+     "titre": "Como afilar un cuchillo con chaira, Videotutorial.",
+     "chaine": "cocinadeprueba",
+     "vues": "1,3 M de visualizaciones",
+     "date": "hace 15 años",
+     "duree": "1:02",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_kK03Yjyk7xIz-BP5hBhN4Q7P_AME2XE1ZkUr-ADG7EQA=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min para aprender"
+    ]
+   },
+   "es-419": {
+    "titre": [
+     "AFILAR",
+     [
+      {
+       "t": "UN CUCHILLO",
+       "couleur": "#66696f"
+      }
+     ]
+    ],
+    "video": {
+     "id": "ZHblwMSnnJw",
+     "titre": "¿Cómo afilar Cuchillos? - Ciencia y Cocina",
+     "chaine": "Heinz Wuth - Ciencia y Cocina",
+     "vues": "978 k vistas",
+     "date": "hace 3 años",
+     "duree": "1:30",
+     "avatar": "https://yt3.ggpht.com/9-IsEtFk6rZ4f1nSlHlnUvjPazk-v-KIPnPrMJGjbywrLDRcQ9lM99GtGW7SAtepmzniBRpP96w=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min para aprender"
+    ]
+   },
+   "pl": {
+    "titre": [
+     "NAOSTRZYĆ",
+     [
+      {
+       "t": "NÓŻ",
+       "couleur": "#66696f"
+      }
+     ]
+    ],
+    "video": {
+     "id": "kQHIyvbz84k",
+     "titre": "Jak naostrzyć nóż w domu | Instrukcja krok po kroku do uzyskania ostrej i trwałej krawędzi tnącej",
+     "chaine": "To łatwe TV",
+     "vues": "512 tys. wyświetleń",
+     "date": "6 lat temu",
+     "duree": "13:44",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_lR3mdDPjWiKak89fvbDoTqUpIXVM6sx2qi7J11P3WWTOo=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min nauki"
+    ]
+   },
+   "sk": {
+    "titre": [
+     "NABRÚSIŤ",
+     [
+      {
+       "t": "NÔŽ",
+       "couleur": "#66696f"
+      }
+     ]
+    ],
+    "video": {
+     "id": "zHQ5hLU3jOE",
+     "titre": "Ako Brúsiť Nože na mechanickej brúske pre začiatočníkov.",
+     "chaine": "Košický Brúsič",
+     "vues": "14 tis. zhliadnutí",
+     "date": "pred 1 rokom",
+     "duree": "12:08",
+     "avatar": "https://yt3.ggpht.com/S9_NBsNwftIhft7f5UCdn-ocFqou60OVEri5c08O-a1DygzHYvOMWVyhNB5fDUbxiK_gItEjUA=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min na naučenie"
+    ]
+   },
+   "hr": {
+    "titre": [
+     "NAOŠTRITI",
+     [
+      {
+       "t": "NOŽ",
+       "couleur": "#66696f"
+      }
+     ]
+    ],
+    "video": {
+     "id": "ZYPY1LCBn5s",
+     "titre": "🌸 Kako naoštriti TUPE Noževe  brusilicom - How To Sharpen Dull Knives with grinder. !?  2019.",
+     "chaine": "Tonchy Shultz",
+     "vues": "94 tis. pregleda",
+     "date": "prije 6 godina",
+     "duree": "16:16",
+     "avatar": "https://yt3.ggpht.com/dM_yck5zAUMHhxce5t1ulfuxbrsIKDxFRYcsV92KxEpL9dxMIr6WsHWSkhyG8KNcWeE3tK9o=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min za učenje"
+    ]
+   },
+   "sv": {
+    "titre": [
+     "SLIPA",
+     [
+      {
+       "t": "EN KNIV",
+       "couleur": "#66696f"
+      }
+     ]
+    ],
+    "video": {
+     "id": "U_Oj1Os6aTg",
+     "titre": "Lär dig slipa knivar på bästa sätt",
+     "chaine": "Vikingsun - Knivakademien",
+     "vues": "210 tn visningar",
+     "date": "för 8 år sedan",
+     "duree": "3:23",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_lmRCd0GcP_TP37FXaAQQoO2hssJNlcmwnIsi5TDaPmEg=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min att lära sig"
+    ]
+   },
+   "lv": {
+    "titre": [
+     "UZASINĀT",
+     [
+      {
+       "t": "NAZI",
+       "couleur": "#66696f"
+      }
+     ]
+    ],
+    "video": {
+     "id": "ua3rqVaVRrY",
+     "titre": "Kā uzasināt nazi",
+     "chaine": "Kā Darīt Ko",
+     "vues": "1 tūkst. skatījumu",
+     "date": "pirms 6 gadiem",
+     "duree": "3:02",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_mSTg73m2A-OzDA5cTUfgq0rn0VUU8b7bZaVmqcvX-bCw=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min mācību"
+    ]
+   },
+   "bg": {
+    "titre": [
+     "ДА НАТОЧИШ",
+     [
+      {
+       "t": "НОЖ",
+       "couleur": "#66696f"
+      }
+     ]
+    ],
+    "video": {
+     "id": "aYu1tp_mz5o",
+     "titre": "Как да си заточим нож!",
+     "chaine": "Бати Сашо",
+     "vues": "12 хил. показвания",
+     "date": "преди 5 години",
+     "duree": "5:34",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_latw4cZSPg6fYRP2f7wi7nf6uULUy_Ef4keM56G9fjxg=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 мин за учене"
+    ]
+   },
+   "fi": {
+    "titre": [
+     "TEROITTAA",
+     [
+      {
+       "t": "VEITSI",
+       "couleur": "#66696f"
+      }
+     ]
+    ],
+    "video": {
+     "id": "LNQ3TC3GiAw",
+     "titre": "Kari Aihinen opastaa, miten keittiöveitsi teroitetaan oikeaoppisesti",
+     "chaine": "Marttiini",
+     "vues": "138 t. katselukertaa",
+     "date": "9 vuotta sitten",
+     "duree": "1:48",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_nBNaDBiRefqWckI_NSvPaYziFlHwzVeXkrS9d3Ewx1xQ=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min oppimiseen"
+    ]
+   },
+   "lt": {
+    "titre": [
+     "PAGALĄSTI",
+     [
+      {
+       "t": "PEILĮ",
+       "couleur": "#66696f"
+      }
+     ]
+    ],
+    "video": {
+     "id": "1aifW02xR30",
+     "titre": "Kaip greitai pagaląsti virtuvės peilį",
+     "chaine": "knifeyoulike",
+     "vues": "6,8 tūkst. peržiūrų",
+     "date": "prieš 5 metus",
+     "duree": "4:38",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_nqAsYqZYOZpBl8DeMtf9PAk5z4gS_X89jis38nS2V3xk8=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min mokymosi"
+    ]
+   }
+  },
+  {
+   "type": "etape",
+   "fr": {
+    "titre": [
+     "FAIRE UNE",
+     [
+      {
+       "t": "PIZZA MAISON",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "SF2F1xKTrdE",
+     "titre": "La vraie pâte à pizza : recette italienne",
+     "chaine": "Aux Fourneaux",
+     "vues": "4,6 M de vues",
+     "date": "il y a 11 ans",
+     "duree": "2:54",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_lrP7sq3CK1uRtBVIJd2DCxODmRvWXeaCeY4HjwKOg2Nms=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "2 heures pour apprendre"
+    ]
+   },
+   "en": {
+    "titre": [
+     "MAKE",
+     [
+      {
+       "t": "PIZZA DOUGH",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "-AuK92Jq4yQ",
+     "titre": "Easy Pizza Dough Recipe",
+     "chaine": "Preppy Kitchen",
+     "vues": "4.6M views",
+     "date": "2 years ago",
+     "duree": "9:29",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_n6vpBxo5qnhD6WDG5Y8x4X_fHRP9vLfSKJ7u414X7rb9I=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "2 hours to learn"
+    ]
+   },
+   "de": {
+    "titre": [
+     "PIZZATEIG",
+     [
+      {
+       "t": "SELBST MACHEN",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "w-1G3YFuSO4",
+     "titre": "Pizza | Pizzateig Grundrezept mit frischer Hefe | Kikis Kitchen | Hefeteig",
+     "chaine": "Kikis Kitchen",
+     "vues": "1,5 Mio. Aufrufe",
+     "date": "vor 9 Jahren",
+     "duree": "4:32",
+     "avatar": "https://yt3.ggpht.com/WiVDyrOtEtdotYXJ4FF0LjY23i1eQZQQ9hUawxqvU483HppOIS7uICDxhygt391K1YsarXx26xo=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "2 Stunden zum Lernen"
+    ]
+   },
+   "it": {
+    "titre": [
+     "FARE",
+     [
+      {
+       "t": "L'IMPASTO PIZZA",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "JjmQKRQrMjE",
+     "titre": "PIZZA - IMPASTO SEMPLICE E VELOCE",
+     "chaine": "CookAroundTv",
+     "vues": "696K visualizzazioni",
+     "date": "4 anni fa",
+     "duree": "3:44",
+     "avatar": "https://yt3.ggpht.com/FLPIiNVWEGvXZRFjYep0Ti-fIRuNENAMez0Swva0lO-08i87zVUNw_OZYnd2pl7oOIJAw8_9gU4=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "2 ore per imparare"
+    ]
+   },
+   "pt-BR": {
+    "titre": [
+     "FAZER",
+     [
+      {
+       "t": "PIZZA CASEIRA",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "vmnADSGHml0",
+     "titre": "COMO FAZER PIZZA CASEIRA PERFEITA  BEM FÁCIL | MASSA DE PIZZA | Nandu Andrade",
+     "chaine": "Nandu Andrade",
+     "vues": "9,4 mi visualizações",
+     "date": "há 8 anos",
+     "duree": "4:03",
+     "avatar": "https://yt3.ggpht.com/2FbWNovIrRhMblf6jjCYG6FUk5jswx1TXrZ12tMAOS9UhgO2O-4a3MHzlbbkN0TwHsmqM1-k5lY=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "2 horas para aprender"
+    ]
+   },
+   "tr": {
+    "titre": [
+     "PİZZA HAMURU",
+     [
+      {
+       "t": "YAPMAK",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "iYfHTQzouoI",
+     "titre": "Evde Pizza Hamuru Yapılışı | Pizza Hamuru Malzemeleri ve Açma Püf Noktaları",
+     "chaine": "Kolay Yemek Tarifleri [Yemek.com]",
+     "vues": "771 B görüntüleme",
+     "date": "3 yıl önce",
+     "duree": "1:11",
+     "avatar": "https://yt3.ggpht.com/Ym1cuhm0N7h0y6KcidCPxP0DPoiybDFBUcHsfnbLNGpxAxD4cYClVOKkgj44g9--WBqEYy7oMA=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "2 saatte öğrenilir"
+    ]
+   },
+   "ro": {
+    "titre": [
+     "SĂ FACI",
+     [
+      {
+       "t": "ALUAT DE PIZZA",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "wUF3u1qxFBs",
+     "titre": "Cel mai bun ALUAT pentru PIZZA | SIMPLU și RAPID",
+     "chaine": "Retete traditionale romanesti",
+     "vues": "138 K vizionări",
+     "date": "acum 5 ani",
+     "duree": "3:34",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_n49Z7oZMkoPhubP6dGWb_YirNmtNIeprejN6B6Qv5SHdU=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "2 ore de învățat"
+    ]
+   },
+   "cs": {
+    "titre": [
+     "UDĚLAT",
+     [
+      {
+       "t": "DOMÁCÍ PIZZU",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "MllTh2QlJLU",
+     "titre": "Recept na domácí pizzu | Těhotnej kuchař",
+     "chaine": "Těhotnej kuchař",
+     "vues": "285 tis. zhlédnutí",
+     "date": "před 3 lety",
+     "duree": "4:46",
+     "avatar": "https://yt3.ggpht.com/QLOVgWKTOteXiN-R5kWh5VD68bfD1-EDPnHHxAqvcoMC5UczA2qbxdEK3bh5fv8DyyD0YQA=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "2 hodiny na naučení"
+    ]
+   },
+   "hu": {
+    "titre": [
+     "PIZZATÉSZTÁT",
+     [
+      {
+       "t": "KÉSZÍTENI",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "5iblGL2zv9c",
+     "titre": "Egy tuti pizzatészta recept - Nálunk 5-ösre vizsgázott 😍",
+     "chaine": "Egészségtál",
+     "vues": "193 E megtekintés",
+     "date": "5 évvel ezelőtt",
+     "duree": "2:37",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_nuQMdkziGU2teF_4-gYj0OsAsR5EqE-NlzFER_SUAxcg=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "2 óra a tanuláshoz"
+    ]
+   },
+   "el": {
+    "titre": [
+     "ΝΑ ΦΤΙΑΞΕΙΣ",
+     [
+      {
+       "t": "ΖΥΜΗ ΓΙΑ ΠΙΤΣΑ",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "oms-6QXzv1c",
+     "titre": "Βασική Ζύμη για Πίτσα | Άκης Πετρετζίκης",
+     "chaine": "Άκης Πετρετζίκης",
+     "vues": "389 χιλ. προβολές",
+     "date": "πριν από 3 έτη",
+     "duree": "16:48",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_lLV72YCxwdZEQtRYjPH6t7qAVkutpH67S_o4FtjH2YOsk=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "2 ώρες για να μάθεις"
+    ]
+   },
+   "sr": {
+    "titre": [
+     "NAPRAVITI",
+     [
+      {
+       "t": "TESTO ZA PICU",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "3nG68NkTtA8",
+     "titre": "Testo za picu - pizza dough",
+     "chaine": "Domaći Recepti",
+     "vues": "2,7 mil. pregleda",
+     "date": "pre 12 godina",
+     "duree": "4:18",
+     "avatar": "https://yt3.ggpht.com/d0PH2Bg0npQivdj73EaqMo_89ViYL6C720IR3qIFoLPCs2bQpDzPaOfVBLJgKMr6-nmWQ_vM=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "2 sata za učenje"
+    ]
+   },
+   "es": {
+    "titre": [
+     "HACER",
+     [
+      {
+       "t": "MASA DE PIZZA",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "1BYHdXjjufU",
+     "titre": "Masa de Pizza Casera FÁCIL y Rápida: La Receta Definitiva",
+     "chaine": "Platos Fáciles con Tamara",
+     "vues": "20 M de visualizaciones",
+     "date": "hace 11 años",
+     "duree": "3:44",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_nBG6eDuUXJUWafAipLQWmpVj7Iq8eQ6FijJn3rSnSKluM=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "2 horas para aprender"
+    ]
+   },
+   "es-419": {
+    "titre": [
+     "HACER",
+     [
+      {
+       "t": "MASA PARA PIZZA",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "TsDNMnly-Cc",
+     "titre": "CÓMO HACER MASA DE PIZZA 🍕  | TRUCOS Y CONSEJOS | Muve Flavors",
+     "chaine": "Muve Flavors",
+     "vues": "5 M de vistas",
+     "date": "hace 3 años",
+     "duree": "4:02",
+     "avatar": "https://yt3.ggpht.com/eDGkil-C9d04LrVjp4wtO2TZTI659h2vQKzEnsq18GtrK8LY9YkXU8i8Y-nU1tKacuInUIBrEFA=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "2 horas para aprender"
+    ]
+   },
+   "pl": {
+    "titre": [
+     "ZROBIĆ",
+     [
+      {
+       "t": "CIASTO NA PIZZĘ",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "-g-o2WZ8AzM",
+     "titre": "Domowe ciasto na pizzę 🍕 szybki, prosty, sprawdzony przepis",
+     "chaine": "Tomek Lach",
+     "vues": "1,6 mln wyświetleń",
+     "date": "8 lat temu",
+     "duree": "4:55",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_mHL2RmymJp-I0UeUOlcgS55pn9pygP02Ijm1HTCQ7nIQ=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "2 godziny nauki"
+    ]
+   },
+   "sk": {
+    "titre": [
+     "UPIECŤ",
+     [
+      {
+       "t": "DOMÁCU PIZZU",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "XwCAJVyS5RM",
+     "titre": "Už si viac pizzu neobjednáte ! Domáca pizza, jednoduchý recept pre každého.",
+     "chaine": "Taká obyčajná žienka domáca",
+     "vues": "106 tis. zhliadnutí",
+     "date": "pred 5 rokmi",
+     "duree": "4:01",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_m1teaKzv1ugESVsLX-4AKk8g--9MI_pzu_CnuJrbDVFlQ=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "2 hodiny na naučenie"
+    ]
+   },
+   "hr": {
+    "titre": [
+     "NAPRAVITI",
+     [
+      {
+       "t": "TIJESTO ZA PIZZU",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "ninaK87gqHM",
+     "titre": "Domaća pizza recept - najbolje tijesto za pizzu",
+     "chaine": "Recepttura",
+     "vues": "281 tis. pregleda",
+     "date": "prije 3 godine",
+     "duree": "5:04",
+     "avatar": "https://yt3.ggpht.com/RcTHqarZlfPGsrjn9alFMRtmYAiZSPpsOI-2nJJnxaBsBqZj4EENwqcXY8MBFmzVXSPXusSpjvE=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "2 sata za učenje"
+    ]
+   },
+   "sv": {
+    "titre": [
+     "GÖRA",
+     [
+      {
+       "t": "PIZZADEG",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "jV0vByrKXEM",
+     "titre": "Enkel pizzadeg",
+     "chaine": "Receptfavoriter",
+     "vues": "27 tn visningar",
+     "date": "för 3 år sedan",
+     "duree": "1:36",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_lgMT_nomRlGlbOe6I5ubENdD6PNor9pmKwIYDhYNrKWIU=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "2 timmar att lära sig"
+    ]
+   },
+   "lv": {
+    "titre": [
+     "PAGATAVOT",
+     [
+      {
+       "t": "PICAS MĪKLU",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "U7CcEgAtz2I",
+     "titre": "Picas mīklas recepte",
+     "chaine": "FamilyFeastTV",
+     "vues": "6,5 tūkst. skatījumu",
+     "date": "pirms 6 gadiem",
+     "duree": "6:59",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_mDXI0aNk9USVqHAO8gRQfMDBdO-kQawAXaajOFtfexMw=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "2 stundas mācību"
+    ]
+   },
+   "bg": {
+    "titre": [
+     "ДА ЗАМЕСИШ",
+     [
+      {
+       "t": "ТЕСТО ЗА ПИЦА",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "Qw8E7UQNl_Y",
+     "titre": "Тесто за пица - за 10-15 минути, най- лесното и най-бързото",
+     "chaine": "Вкусно у Вали - готвим с акцент / Vkusno u Vali",
+     "vues": "275 хил. показвания",
+     "date": "преди 7 години",
+     "duree": "3:26",
+     "avatar": "https://yt3.ggpht.com/ndX3C5BJJUiJ8Ol_KkVoRR39_8ZVHRHRFohrRGeBs7pg9GfgPyy8QATKCZnGjWjEhfpUhhBZdQ=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "2 часа за учене"
+    ]
+   },
+   "fi": {
+    "titre": [
+     "TEHDÄ",
+     [
+      {
+       "t": "PIZZATAIKINA",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "twBUdab8vEA",
+     "titre": "Kuinka Tehdä ERINOMAINEN PIZZATAIKINA Käsin! (H70%) | Pizzakoulu ep.11",
+     "chaine": "Resepti",
+     "vues": "58 t. katselukertaa",
+     "date": "5 vuotta sitten",
+     "duree": "14:22",
+     "avatar": "https://yt3.ggpht.com/bE18TInjNf2DT2UFsLS1t3NwvJZq75D-LkaWv4M-kQbOAQSLCbfvaRu90sv95-sg-U21fW3kDHg=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "2 tuntia oppimiseen"
+    ]
+   },
+   "lt": {
+    "titre": [
+     "PAGAMINTI",
+     [
+      {
+       "t": "PICOS TEŠLĄ",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "bZ066jwKO7Q",
+     "titre": "Lengvas picos tešlos receptas",
+     "chaine": "Super Skanėstai",
+     "vues": "73 tūkst. peržiūrų",
+     "date": "prieš 9 metus",
+     "duree": "1:19",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_nSw7Nyb5-dkMHBZUyMTe4KnJ8_Kov2fWT6TzrN3VVXQ8Y=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "2 val. mokymosi"
+    ]
+   }
+  },
+  {
+   "type": "etape",
+   "fr": {
+    "titre": [
+     "REPASSER",
+     [
+      {
+       "t": "UNE CHEMISE",
+       "couleur": "#2f6db5"
+      }
+     ]
+    ],
+    "video": {
+     "id": "9idHVa1F6ig",
+     "titre": "Comment repasser une chemise ?  Formation ADVF",
+     "chaine": "Dgboost",
+     "vues": "179 k vues",
+     "date": "il y a 8 ans",
+     "duree": "4:19",
+     "avatar": "https://yt3.ggpht.com/Xj_fpNBWnhnQ6faQz8MOEkXVQJjQ04_KnYIYyv8Xciai_-fK0o3-Zz1c--zeIG7yB3PbHErRD4M=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min pour apprendre"
+    ]
+   },
+   "en": {
+    "titre": [
+     "IRON",
+     [
+      {
+       "t": "A SHIRT",
+       "couleur": "#2f6db5"
+      }
+     ]
+    ],
+    "video": {
+     "id": "GsD_ry5ebZw",
+     "titre": "HOW TO IRON A SHIRT | BACK-TO-BASICS SKILLS",
+     "chaine": "The Chap's Guide",
+     "vues": "709K views",
+     "date": "3 years ago",
+     "duree": "12:41",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_m3w5lZepbX6o9V0VtpCAZxmCWQcxVRxY4uojR6MmDzT4I=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min to learn"
+    ]
+   },
+   "de": {
+    "titre": [
+     "EIN HEMD",
+     [
+      {
+       "t": "BÜGELN",
+       "couleur": "#2f6db5"
+      }
+     ]
+    ],
+    "video": {
+     "id": "TLwKSAOXQ7s",
+     "titre": "Hemd bügeln ANLEITUNG: So geht’s richtig [schnell & einfach]",
+     "chaine": "Breuninger",
+     "vues": "114.787 Aufrufe",
+     "date": "vor 1 Jahr",
+     "duree": "2:05",
+     "avatar": "https://yt3.ggpht.com/9hnEIs2gcN3AOnmWOdyiiqQefG-kOKtLg1JccbvJyTfJiqx9nm6tJr1wnrNNXYEeeJDK6ptuSQ=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 Min. zum Lernen"
+    ]
+   },
+   "it": {
+    "titre": [
+     "STIRARE",
+     [
+      {
+       "t": "UNA CAMICIA",
+       "couleur": "#2f6db5"
+      }
+     ]
+    ],
+    "video": {
+     "id": "YuuBewPIXsU",
+     "titre": "Come si stira una camicia da uomo",
+     "chaine": "Genitori Channel",
+     "vues": "325K visualizzazioni",
+     "date": "9 anni fa",
+     "duree": "5:31",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_kh7TtantBOGnxhuccsaDZ6i_BIeL5ju1qVb6ibqc1vB8A=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min per imparare"
+    ]
+   },
+   "pt-BR": {
+    "titre": [
+     "PASSAR",
+     [
+      {
+       "t": "CAMISA SOCIAL",
+       "couleur": "#2f6db5"
+      }
+     ]
+    ],
+    "video": {
+     "id": "dbtXW6h1Grc",
+     "titre": "Como passar camisa social",
+     "chaine": "Companhia do Lar (Companhia do Lar)",
+     "vues": "1,2 mi visualizações",
+     "date": "há 12 anos",
+     "duree": "8:33",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_nSCW5TLGXzYduPDtRQ6keQ0dnAXxLJns6ymDXyOMjvec8=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min para aprender"
+    ]
+   },
+   "tr": {
+    "titre": [
+     "GÖMLEK",
+     [
+      {
+       "t": "ÜTÜLEMEK",
+       "couleur": "#2f6db5"
+      }
+     ]
+    ],
+    "video": {
+     "id": "nVh_df3lxoE",
+     "titre": "Gömlek nasıl ütülenir?",
+     "chaine": "Mynet",
+     "vues": "466 B görüntüleme",
+     "date": "11 yıl önce",
+     "duree": "2:07",
+     "avatar": "https://yt3.ggpht.com/IdixDFIZLwUdq0ehR6KxdYTm0yY6jG-yk0MKdVZsv9UsWYmgZ-r18q4CPILZVf0biab6oNo=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 dakikada öğrenilir"
+    ]
+   },
+   "ro": {
+    "titre": [
+     "SĂ CALCI",
+     [
+      {
+       "t": "O CĂMAȘĂ",
+       "couleur": "#2f6db5"
+      }
+     ]
+    ],
+    "video": {
+     "id": "DQnw_QC525M",
+     "titre": "Cum să îți calci hainele | Cămașa/Tricou/Pantaloni",
+     "chaine": "Matei Benescu",
+     "vues": "54 K vizionări",
+     "date": "acum 6 ani",
+     "duree": "4:20",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_nNdyHbCUByPY4lwn44lyrSF7xKnVutlIjNqZqc8ceZXNJ1=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min de învățat"
+    ]
+   },
+   "cs": {
+    "titre": [
+     "VYŽEHLIT",
+     [
+      {
+       "t": "KOŠILI",
+       "couleur": "#2f6db5"
+      }
+     ]
+    ],
+    "video": {
+     "id": "_ZNKF18xVJg",
+     "titre": "Jak správně vyžehlit košili | BJ Návody",
+     "chaine": "BeJager",
+     "vues": "15 tis. zhlédnutí",
+     "date": "před 10 lety",
+     "duree": "1:51",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_nOsfrLQzk3zPck70jiMp3O9jqkhoh69EtnnYZdzmpt6w=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min na naučení"
+    ]
+   },
+   "hu": {
+    "titre": [
+     "INGET",
+     [
+      {
+       "t": "VASALNI",
+       "couleur": "#2f6db5"
+      }
+     ]
+    ],
+    "video": {
+     "id": "Bzcpq6nObs4",
+     "titre": "Hogyan vasaljunk férfi inget",
+     "chaine": "Varrós Barátnő",
+     "vues": "4,8 E megtekintés",
+     "date": "2 évvel ezelőtt",
+     "duree": "11:30",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_mMCSW-XMAASAaAPbMEqqUlYSwNamtviOVij-UaBly42g=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 perc a tanuláshoz"
+    ]
+   },
+   "el": {
+    "titre": [
+     "ΝΑ ΣΙΔΕΡΩΣΕΙΣ",
+     [
+      {
+       "t": "ΠΟΥΚΑΜΙΣΟ",
+       "couleur": "#2f6db5"
+      }
+     ]
+    ],
+    "video": {
+     "id": "cQYVUcKiYxw",
+     "titre": "Σιδέρωμα Ανδρικό Πουκάμισο - Sideroma Andriko Poukamiso - StoPikaiFi.gr",
+     "chaine": "stopikaifigr",
+     "vues": "116 χιλ. προβολές",
+     "date": "πριν από 14 έτη",
+     "duree": "4:31",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_lpRlQbZSzlI9NTLP4FxFTHIU4TB6ECjO5DjQZRi2tZHw=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 λεπτά για να μάθεις"
+    ]
+   },
+   "sr": {
+    "titre": [
+     "ISPEGLATI",
+     [
+      {
+       "t": "KOŠULJU",
+       "couleur": "#2f6db5"
+      }
+     ]
+    ],
+    "video": {
+     "id": "YfAYgK7d4F4",
+     "titre": "Kako ispeglati i složiti košulju - Uradi sam.flv",
+     "chaine": "Uradimo",
+     "vues": "79 hilj. pregleda",
+     "date": "pre 15 godina",
+     "duree": "3:07",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_nHiLBTMZ_eB9Q8WsoVabklYjFXdEk_tHwShqQA3BQ=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min za učenje"
+    ]
+   },
+   "es": {
+    "titre": [
+     "PLANCHAR",
+     [
+      {
+       "t": "UNA CAMISA",
+       "couleur": "#2f6db5"
+      }
+     ]
+    ],
+    "video": {
+     "id": "XRlU1TXKoCM",
+     "titre": "Cómo planchar una camisa",
+     "chaine": "Interdomicilio Servicios Domésticos",
+     "vues": "1,6 M de visualizaciones",
+     "date": "hace 13 años",
+     "duree": "2:46",
+     "avatar": "https://yt3.ggpht.com/XmRqWwPDFK7MqgdVQKzoBDv_ivR63JiHX4eUQ1ZYsV5cGJgdTO8stKlCl5jnli2oF0kWnngy=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min para aprender"
+    ]
+   },
+   "es-419": {
+    "titre": [
+     "PLANCHAR",
+     [
+      {
+       "t": "UNA CAMISA",
+       "couleur": "#2f6db5"
+      }
+     ]
+    ],
+    "video": {
+     "id": "Ub3cByf6V1s",
+     "titre": "Curso de Planchado para Hombre Elegante  - Aprende a planchar tus CAMISAS",
+     "chaine": "Superlatio",
+     "vues": "1 M de vistas",
+     "date": "hace 1 año",
+     "duree": "10:23",
+     "avatar": "https://yt3.ggpht.com/FdpBxBtVDONsEdzWIgm2o-LcPTzZoZDLqhnmAI5vp1-I62W-UrPSRfXALm8aUjB2ge54pDihFQ=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min para aprender"
+    ]
+   },
+   "pl": {
+    "titre": [
+     "WYPRASOWAĆ",
+     [
+      {
+       "t": "KOSZULĘ",
+       "couleur": "#2f6db5"
+      }
+     ]
+    ],
+    "video": {
+     "id": "dmY2CNdNlpg",
+     "titre": "Jak prasować koszulę. Kolejność prasowania koszuli by Checinskihandcrafted",
+     "chaine": "Akademia Szycia Checinski HandcrafteD",
+     "vues": "142 tys. wyświetleń",
+     "date": "9 lat temu",
+     "duree": "4:42",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_mV18fu8dH1ffM5Ysl9-Ms5YMQ1o7Fgj4QJPWVPGalj1A=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min nauki"
+    ]
+   },
+   "sk": {
+    "titre": [
+     "VYŽEHLIŤ",
+     [
+      {
+       "t": "KOŠEĽU",
+       "couleur": "#2f6db5"
+      }
+     ]
+    ],
+    "video": {
+     "id": "fnp8AL9X6CA",
+     "titre": "Jak jednoduše vyžehlit košili za 5 minut | Gentleman Store 💛",
+     "chaine": "Gentleman Store",
+     "vues": "91 tis. zhliadnutí",
+     "date": "pred 7 rokmi",
+     "duree": "6:59",
+     "avatar": "https://yt3.ggpht.com/mVVd67U0aZ0HqnVihPuZEOwOmw97NKNYSgHPmBNpQ3IZAmOio3yW1QdKl9AOz30iPHEtWEjsYRI=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min na naučenie"
+    ]
+   },
+   "hr": {
+    "titre": [
+     "IZGLAČATI",
+     [
+      {
+       "t": "KOŠULJU",
+       "couleur": "#2f6db5"
+      }
+     ]
+    ],
+    "video": {
+     "id": "tq3NfXsBlcg",
+     "titre": "Peglanje muske košulje",
+     "chaine": "Moje Tajne Sivenja",
+     "vues": "48 tis. pregleda",
+     "date": "prije 5 godina",
+     "duree": "4:14",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_nB5KX6EY0T66iGhfFfqw5zHWmW4mWxSl6BQ63co7b9UuRi=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min za učenje"
+    ]
+   },
+   "sv": {
+    "titre": [
+     "STRYKA",
+     [
+      {
+       "t": "EN SKJORTA",
+       "couleur": "#2f6db5"
+      }
+     ]
+    ],
+    "video": {
+     "id": "Igew-4OVpoM",
+     "titre": "Stryka skjorta",
+     "chaine": "Lundborgs Herrekipering",
+     "vues": "10 tn visningar",
+     "date": "för 10 år sedan",
+     "duree": "4:22",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_m-umOq8YSERlsuUkP_VGot7w2TH4z6Jm1mCduApkl_tQ=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min att lära sig"
+    ]
+   },
+   "lv": {
+    "titre": [
+     "IZGLUDINĀT",
+     [
+      {
+       "t": "KREKLU",
+       "couleur": "#2f6db5"
+      }
+     ]
+    ],
+    "video": {
+     "id": "qHvWlyWDWjc",
+     "titre": "Kā gludināt kreklus? I Tvaika ģenerators Braun CareStyle Compact",
+     "chaine": "Braun Household",
+     "vues": "481 skatījums",
+     "date": "pirms 4 gadiem",
+     "duree": "1:10",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_nlaDy90O9fZAKyp_TesZmAEENo9UCdhUvh078sKmLCLJY=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min mācību"
+    ]
+   },
+   "bg": {
+    "titre": [
+     "ДА ИЗГЛАДИШ",
+     [
+      {
+       "t": "РИЗА",
+       "couleur": "#2f6db5"
+      }
+     ]
+    ],
+    "video": {
+     "id": "zsD-STQVPbc",
+     "titre": "Как правилно да изгладим риза, без да я увредим ?",
+     "chaine": "LAZARINI",
+     "vues": "19 хил. показвания",
+     "date": "преди 6 години",
+     "duree": "6:26",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_nkmjRuHDeTbE9FPzDC96612kGfXLRwh54-I7eSHSbahA=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 мин за учене"
+    ]
+   },
+   "fi": {
+    "titre": [
+     "SILITTÄÄ",
+     [
+      {
+       "t": "KAULUSPAITA",
+       "couleur": "#2f6db5"
+      }
+     ]
+    ],
+    "video": {
+     "id": "SF62h-ALW8M",
+     "titre": "Näin silität kauluspaidan",
+     "chaine": "SINI",
+     "vues": "47 t. katselukertaa",
+     "date": "9 vuotta sitten",
+     "duree": "2:27",
+     "avatar": "https://yt3.ggpht.com/y3WLYZsk2keDnI3okZevS2Ks3cTZ0PqjkJhgA27NEYgR6DpuCWCZ7A63KadlK3HNt49VSZfOqQ=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min oppimiseen"
+    ]
+   },
+   "lt": {
+    "titre": [
+     "IŠLYGINTI",
+     [
+      {
+       "t": "MARŠKINIUS",
+       "couleur": "#2f6db5"
+      }
+     ]
+    ],
+    "video": {
+     "id": "O_Ya1Rgz3K0",
+     "titre": "Kaip teisingai išsilyginti marškinius?",
+     "chaine": "Karaliaus Mindaugo profesinio mokymo centras",
+     "vues": "7,4 tūkst. peržiūrų",
+     "date": "prieš 11 metų",
+     "duree": "4:55",
+     "avatar": "https://yt3.ggpht.com/8UJtB46b9rAhb8Zq5a7OdRbNlfghCbvStdX7fByuS3-uIopH6bWMDPV_aPwGLISbHqkrA5PSiJE=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min mokymosi"
+    ]
+   }
+  }
+ ]
+}

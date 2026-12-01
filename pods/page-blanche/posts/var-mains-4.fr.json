@@ -1,0 +1,362 @@
+{
+ "post_id": "var-mains-4",
+ "slides": {
+  "1": {
+   "textes": {
+    "T1": {
+     "en": [
+      "10/10 habits to make you",
+      "extremely disciplined"
+     ],
+     "fr": "",
+     "texte": "tes mains tiennent ton tel H24, [[donne-leur un autre job]]"
+    },
+    "T2": {
+     "en": [
+      "(neuroscience edition)"
+     ],
+     "fr": "",
+     "texte": "(et laisse souffler tes pouces)",
+     "alignement": "droite"
+    },
+    "T3": {
+     "en": [
+      ""
+     ],
+     "fr": "",
+     "garder": true
+    }
+   },
+   "images": {
+    "I1": {
+     "remplacer": {
+      "source": "sources/os_39b44bbe.jpg",
+      "boite": [
+       0,
+       0,
+       2368,
+       1760
+      ]
+     }
+    }
+   }
+  },
+  "2": {
+   "textes": {
+    "T1": {
+     "en": [
+      "let yourself be bored"
+     ],
+     "fr": "",
+     "texte": "apprends à [[tricoter]]"
+    },
+    "T2": {
+     "en": [
+      "every queue, walk and",
+      "bathroom break gets filled",
+      "with input now"
+     ],
+     "fr": "",
+     "texte": "deux aiguilles, une pelote, et le premier jour juste des mailles endroit. [[c'est tout]]"
+    },
+    "T3": {
+     "en": [
+      "that sounds harmless, but",
+      "you're removing every",
+      "chance your attention has",
+      "to sit still"
+     ],
+     "fr": "",
+     "texte": "tes deux mains tiennent les aiguilles, donc [[aucune pour ton tel]]. et le rythme te pose la tête"
+    },
+    "T4": {
+     "en": [
+      "spend 20–30 minutes a day with no podcast,",
+      "music, scrolling or second screen"
+     ],
+     "fr": "",
+     "texte": "tu peux même tricoter devant une série. ta première écharpe sera bancale, mais [[elle sera à toi]]"
+    },
+    "T5": {
+     "en": [
+      "listen to your thoughts"
+     ],
+     "fr": "",
+     "texte": "[[et l'hiver, t'as une écharpe]]"
+    }
+   },
+   "images": {
+    "I1": {
+     "remplacer": {
+      "source": "sources/os_63ea7c6d.jpg",
+      "boite": [
+       300,
+       0,
+       1400,
+       1760
+      ]
+     }
+    }
+   }
+  },
+  "3": {
+   "textes": {
+    "T1": {
+     "en": [
+      "stop procrastinating and",
+      "make a first draft"
+     ],
+     "fr": "",
+     "texte": "lance un puzzle de [[1000 pièces]] sur la table"
+    },
+    "T2": {
+     "en": [
+      "an idiot in motion goes",
+      "further than a genius at",
+      "rest"
+     ],
+     "fr": "",
+     "texte": "fais d'abord les bords, puis trie les pièces [[par couleur]]"
+    },
+    "T3": {
+     "en": [
+      "get the first draft out",
+      "first, even if it feels",
+      "embarrassing"
+     ],
+     "fr": "",
+     "texte": "à chercher LA pièce qui manque, [[le temps file sans écran]]"
+    },
+    "T4": {
+     "en": [
+      "once something exists, you can fix it. staring at a blank",
+      "page gives you nothing to improve"
+     ],
+     "fr": "",
+     "texte": "laisse-le ouvert sur la table, et dès que ta main cherche ton tel, pose [[trois pièces]]"
+    }
+   },
+   "images": {
+    "I1": {
+     "remplacer": {
+      "source": "sources/os_27c54892.jpg",
+      "boite": [
+       0,
+       600,
+       1760,
+       1260
+      ]
+     }
+    }
+   }
+  },
+  "4": {
+   "textes": {
+    "T1": {
+     "en": [
+      "write in a journal every day"
+     ],
+     "fr": "",
+     "texte": "[[rempote]] une plante"
+    },
+    "T2": {
+     "en": [
+      "your thoughts feel messy and unclear until you try to",
+      "write them down"
+     ],
+     "fr": "",
+     "texte": "un sac de terreau, un pot un peu plus grand, et du journal étalé sur la table"
+    },
+    "T3": {
+     "en": [
+      "writing forces you to",
+      "slow down and actually",
+      "figure out what you",
+      "think"
+     ],
+     "fr": "",
+     "texte": "tu démêles les racines avec les doigts, tu tasses la terre : [[les mains en plein dedans]]"
+    },
+    "T4": {
+     "en": [
+      "even 5 minutes before",
+      "bed is proven to be",
+      "enough to start",
+      "thinking more clearly"
+     ],
+     "fr": "",
+     "texte": "puis tu l'arroses le matin, et [[chaque nouvelle feuille]] fait un petit plaisir"
+    }
+   },
+   "images": {
+    "I1": {
+     "remplacer": {
+      "source": "sources/os_c8b6f398.jpg",
+      "boite": [
+       400,
+       0,
+       1500,
+       1760
+      ]
+     }
+    }
+   }
+  },
+  "5": {
+   "textes": {
+    "T1": {
+     "en": [
+      "go on long walks without music"
+     ],
+     "fr": "",
+     "texte": "plie du papier en [[origami]]"
+    },
+    "T2": {
+     "en": [
+      "most people fill every walk with podcasts or music",
+      "and think they're being productive"
+     ],
+     "fr": "",
+     "texte": "une feuille carrée suffit. pour commencer, la [[grue en papier]], le grand classique"
+    },
+    "T3": {
+     "en": [
+      "but your brain only",
+      "starts thinking for",
+      "itself when nothing is",
+      "feeding it input"
+     ],
+     "fr": "",
+     "texte": "chaque pli doit être net, sinon tout s'effondre, donc [[ton attention est dans tes doigts]]"
+    },
+    "T4": {
+     "en": [
+      "walk in silence, let your mind wander, and your best",
+      "ideas will come from walks"
+     ],
+     "fr": "",
+     "texte": "chaque grue pliée reste sur ton bureau, [[les vidéos scrollées, elles, s'oublient]]"
+    }
+   },
+   "images": {
+    "I1": {
+     "remplacer": {
+      "source": "sources/os_eef60cec.jpg",
+      "boite": [
+       0,
+       0,
+       2368,
+       1760
+      ]
+     }
+    }
+   }
+  },
+  "6": {
+   "textes": {
+    "T1": {
+     "en": [
+      "learn things with no obvious",
+      "payoff"
+     ],
+     "fr": "",
+     "texte": "fais enfin [[l'ourlet]] de ce jean"
+    },
+    "T2": {
+     "en": [
+      "history, philosophy,",
+      "physics, economics,",
+      "languages, whatever",
+      "genuinely interests you"
+     ],
+     "fr": "",
+     "texte": "une machine à coudre, une bobine de fil, et le jean qui attend sur la chaise depuis des semaines"
+    },
+    "T3": {
+     "en": [
+      "not every hour needs to",
+      "make money"
+     ],
+     "fr": "",
+     "texte": "[[une pédale, pas un écran]]"
+    },
+    "T4": {
+     "en": [
+      "broad knowledge gives your brain more ideas",
+      "to connect when you actually need to solve",
+      "something"
+     ],
+     "fr": "",
+     "texte": "replie le bas deux fois, épingle, pique bien droit en guidant le tissu des deux mains, puis repasse"
+    },
+    "T5": {
+     "en": [
+      "also, it is just fun to be knowledgable!!"
+     ],
+     "fr": "",
+     "texte": "et en plus, [[ton jean tombe pile !!]]"
+    }
+   },
+   "images": {
+    "I1": {
+     "remplacer": {
+      "source": "sources/os_1554cc4c.jpg",
+      "boite": [
+       700,
+       0,
+       1500,
+       1760
+      ]
+     }
+    }
+   }
+  },
+  "7": {
+   "textes": {
+    "T1": {
+     "en": [
+      "read books instead of scrolling"
+     ],
+     "fr": "",
+     "texte": "mais si tu [[reprends ton tel]]"
+    },
+    "T2": {
+     "en": [
+      "every hour you spend scrolling is an hour you could"
+     ],
+     "fr": "",
+     "texte": "ça arrive, personne tricote toute la journée"
+    },
+    "T3": {
+     "en": [
+      "read 10 pages a day, even",
+      "when you don't feel like it"
+     ],
+     "fr": "",
+     "texte": "alors sache au moins [[pourquoi tu l'ouvres]]"
+    },
+    "T4": {
+     "en": [
+      "you say you want to read",
+      "more, but get caught in the",
+      "algorithm every time"
+     ],
+     "fr": "",
+     "texte": "une courte leçon, un truc appris, et tu verrouilles. [[zéro scroll]]"
+    },
+    "T5": {
+     "en": [
+      "i used to doomscroll all day",
+      "but now use this thing that",
+      "blocks my apps until i read"
+     ],
+     "fr": "",
+     "texte": "mes 5 min du jour sur [[l'appli Sophia]] : Sisyphe et son rocher selon Camus. puis retour au tricot"
+    }
+   },
+   "images": {
+    "I1": "sophia_capture"
+   }
+  }
+ }
+}

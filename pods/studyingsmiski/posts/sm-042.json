@@ -1,0 +1,432 @@
+{
+ "id": "sm-042",
+ "type_bleo": "full_test",
+ "musique": {
+  "titre": "New Jeans",
+  "url": "https://www.tiktok.com/music/new-jeans-7251860325203593218"
+ },
+ "notes": "Full test du 01/12 (pods/ROUTINE.md §5.4) : accroche jamais faite chez nous, au format de ses listes d'applis (cartes en timbre, son ciel, stickers, bulle) : « apps for a cozy library day ». Sophia en 3e carte (cta C), ni première ni dernière. Angle de placement du label (journée de révision) appliqué à la bulle : la pause où elle lit un truc qui la rend curieuse, juste pour elle ; la phrase de la carte reste celle de l'AGENT.md. Autres applis douces, lues sur leur fiche App Store : Study Time With Rain (pomodoro avec un petit fantôme, iOS seul), Flow Free (jeu de logique), Headspace (méditation). Toutes sur l'App Store des 10 pays (lookup iTunes du 20 et du 21/11). Musique : la sienne de sa liste du 04/11 (70 k).",
+ "titre": {
+  "en": "apps for a cozy library day",
+  "fr": "les applis de mes journées cosy à la bibliothèque",
+  "es": "apps para un día cozy en la biblioteca",
+  "es-419": "apps para un día cozy en la biblioteca",
+  "it": "app per una giornata cozy in biblioteca",
+  "tr": "kütüphanede cozy bir gün için uygulamalar",
+  "pt-BR": "apps pra um dia cozy na biblioteca",
+  "de": "apps für einen cozy bibliothekstag",
+  "sl": "aplikacije za prijeten dan v knjižnici",
+  "hu": "appok egy cozy könyvtári naphoz"
+ },
+ "legendes": {
+  "en": "big scarf, quiet floor, long study day 🧣📚 #studytok #studytips #academicweapon #studentlife #college",
+  "fr": "grosse écharpe, étage calme, longue journée de révisions 🧣📚 #studytok #etudiante #conseilsetudes #fac #academicweapon",
+  "es": "bufanda enorme, planta silenciosa, día largo de estudio 🧣📚 #studytok #estudiar #universidad #consejosdeestudio #academicweapon",
+  "es-419": "bufanda enorme, piso silencioso, día largo de estudio 🧣📚 #studytok #estudiar #universidad #tipsdeestudio #academicweapon",
+  "it": "sciarpa enorme, piano silenzioso, lunga giornata di studio 🧣📚 #studytok #studiare #università #consiglistudio #academicweapon",
+  "tr": "kocaman atkı, sessiz kat, uzun ders günü 🧣📚 #studytok #derscalis #üniversite #öğrenci #academicweapon",
+  "pt-BR": "cachecol enorme, andar silencioso, dia longo de estudo 🧣📚 #studytok #estudos #faculdade #dicasdeestudo #academicweapon",
+  "de": "riesiger schal, ruhige etage, langer lerntag 🧣📚 #studytok #lernen #studium #lerntipps #academicweapon",
+  "sl": "ogromen šal, tiho nadstropje, dolg dan učenja 🧣📚 #studytok #učenje #študij #faks #academicweapon",
+  "hu": "hatalmas sál, csendes emelet, hosszú tanulós nap 🧣📚 #studytok #tanulás #egyetem #tanulásitippek #academicweapon"
+ },
+ "slides": [
+  {
+   "type": "couverture",
+   "fond": "images/fonds/ciel.jpg",
+   "titre_largeur": 480,
+   "elements": [
+    {
+     "type": "sticker",
+     "image": "images/stickers/fiches.png",
+     "x": 30,
+     "y": 140,
+     "l": 240,
+     "rotation": -8
+    },
+    {
+     "type": "sticker",
+     "image": "images/stickers/tasse.png",
+     "x": 830,
+     "y": 130,
+     "l": 190,
+     "rotation": 10
+    },
+    {
+     "type": "sticker",
+     "image": "images/stickers/grenouille-1.png",
+     "x": 30,
+     "y": 730,
+     "l": 270,
+     "rotation": -6
+    },
+    {
+     "type": "sticker",
+     "image": "images/stickers/plante.png",
+     "x": 830,
+     "y": 740,
+     "l": 190,
+     "rotation": 6
+    }
+   ],
+   "en": {
+    "titre": "apps for a\ncozy library\nday",
+    "sous": "quiet floor\nedition"
+   },
+   "fr": {
+    "titre": "les applis de\nmes journées\nà la biblio",
+    "sous": "spécial\nétage calme"
+   },
+   "es": {
+    "titre": "apps para un\ndía cozy en la\nbiblioteca",
+    "sous": "edición\nsilencio"
+   },
+   "es-419": {
+    "titre": "apps para un\ndía cozy en la\nbiblioteca",
+    "sous": "edición\nsilencio"
+   },
+   "it": {
+    "titre": "app per una\ngiornata cozy\nin biblioteca",
+    "sous": "edizione\nsilenzio"
+   },
+   "tr": {
+    "titre": "kütüphanede\ncozy bir gün",
+    "sous": "sessiz kat\nversiyonu"
+   },
+   "pt-BR": {
+    "titre": "apps pra um\ndia cozy na\nbiblioteca",
+    "sous": "edição\nsilêncio"
+   },
+   "de": {
+    "titre": "apps für einen\ncozy tag in\nder bibliothek",
+    "sous": "ruhige\netage"
+   },
+   "sl": {
+    "titre": "aplikacije za\nprijeten dan\nv knjižnici",
+    "sous": "tiho\nnadstropje"
+   },
+   "hu": {
+    "titre": "appok egy\ncozy könyvtári\nnaphoz",
+    "sous": "csendes\nemelet"
+   }
+  },
+  {
+   "type": "appli",
+   "fond": "images/fonds/ciel.jpg",
+   "icone": "images/applis/study-time-rain/icone.jpg",
+   "max_lignes": 6,
+   "elements": [
+    {
+     "type": "sticker",
+     "image": "images/stickers/nuage-son.png",
+     "x": 40,
+     "y": 730,
+     "l": 300,
+     "rotation": -4
+    },
+    {
+     "type": "sticker",
+     "image": "images/stickers/grenouille-2.png",
+     "x": 790,
+     "y": 710,
+     "l": 250,
+     "rotation": 6
+    }
+   ],
+   "en": {
+    "nom": "Study Time With Rain",
+    "plateformes": "iOS",
+    "texte": "a little ghost studies next to me while it rains, one pomodoro after another. the quiet floor feels even cozier."
+   },
+   "fr": {
+    "nom": "Study Time With Rain",
+    "plateformes": "iOS",
+    "texte": "un petit fantôme révise à côté de moi pendant qu'il pleut, un pomodoro après l'autre. l'étage calme devient encore plus cosy."
+   },
+   "es": {
+    "nom": "Study Time With Rain",
+    "plateformes": "iOS",
+    "texte": "un fantasmita estudia a mi lado mientras llueve, un pomodoro tras otro. la planta silenciosa se vuelve aún más cozy."
+   },
+   "es-419": {
+    "nom": "Study Time With Rain",
+    "plateformes": "iOS",
+    "texte": "un fantasmita estudia a mi lado mientras llueve, un pomodoro tras otro. el piso silencioso se vuelve aún más cozy."
+   },
+   "it": {
+    "nom": "Study Time With Rain",
+    "plateformes": "iOS",
+    "texte": "un piccolo fantasma studia accanto a me mentre piove, un pomodoro dopo l'altro. il piano silenzioso diventa ancora più cozy."
+   },
+   "tr": {
+    "nom": "Study Time With Rain",
+    "plateformes": "iOS",
+    "texte": "yağmur yağarken minik bir hayalet yanımda ders çalışıyor, pomodoro üstüne pomodoro. sessiz kat daha da cozy oluyor."
+   },
+   "pt-BR": {
+    "nom": "Study Time With Rain",
+    "plateformes": "iOS",
+    "texte": "um fantasminha estuda do meu lado enquanto chove, um pomodoro atrás do outro. o andar silencioso fica ainda mais cozy."
+   },
+   "de": {
+    "nom": "Study Time With Rain",
+    "plateformes": "iOS",
+    "texte": "ein kleiner geist lernt neben mir, während es regnet, ein pomodoro nach dem anderen. die ruhige etage wird noch gemütlicher."
+   },
+   "sl": {
+    "nom": "Study Time With Rain",
+    "plateformes": "iOS",
+    "texte": "mali duhec se uči ob meni, medtem ko dežuje, en pomodoro za drugim. tiho nadstropje postane še bolj prijetno."
+   },
+   "hu": {
+    "nom": "Study Time With Rain",
+    "plateformes": "iOS",
+    "texte": "egy kis szellem tanul mellettem, miközben esik, egyik pomodoro a másik után. a csendes emelet még cozybb lesz."
+   }
+  },
+  {
+   "type": "appli",
+   "fond": "images/fonds/ciel.jpg",
+   "icone": "images/applis/flow-free/icone.jpg",
+   "max_lignes": 5,
+   "elements": [
+    {
+     "type": "sticker",
+     "image": "images/stickers/puzzle.png",
+     "x": 70,
+     "y": 730,
+     "l": 220,
+     "rotation": -12
+    },
+    {
+     "type": "sticker",
+     "image": "images/stickers/chat.png",
+     "x": 800,
+     "y": 720,
+     "l": 220,
+     "rotation": 5
+    }
+   ],
+   "en": {
+    "nom": "Flow Free",
+    "plateformes": "iOS, Android",
+    "texte": "connect the colors without crossing the pipes. my favorite 5-minute break between two chapters."
+   },
+   "fr": {
+    "nom": "Flow Free",
+    "plateformes": "iOS, Android",
+    "texte": "relier les couleurs sans croiser les tuyaux. ma pause de 5 minutes préférée entre deux chapitres."
+   },
+   "es": {
+    "nom": "Flow Free",
+    "plateformes": "iOS, Android",
+    "texte": "unir los colores sin cruzar las tuberías. mi pausa favorita de 5 minutos entre dos temas."
+   },
+   "es-419": {
+    "nom": "Flow Free",
+    "plateformes": "iOS, Android",
+    "texte": "unir los colores sin cruzar las tuberías. mi pausa favorita de 5 minutos entre dos temas."
+   },
+   "it": {
+    "nom": "Flow Free",
+    "plateformes": "iOS, Android",
+    "texte": "collegare i colori senza incrociare i tubi. la mia pausa preferita di 5 minuti tra due capitoli."
+   },
+   "tr": {
+    "nom": "Flow Free",
+    "plateformes": "iOS, Android",
+    "texte": "boruları kesiştirmeden renkleri birleştir. iki bölüm arasındaki en sevdiğim 5 dakikalık mola."
+   },
+   "pt-BR": {
+    "nom": "Flow Free",
+    "plateformes": "iOS, Android",
+    "texte": "ligar as cores sem cruzar os canos. minha pausa favorita de 5 minutos entre dois capítulos."
+   },
+   "de": {
+    "nom": "Flow Free",
+    "plateformes": "iOS, Android",
+    "texte": "farben verbinden, ohne dass sich die rohre kreuzen. meine liebste 5-minuten-pause zwischen zwei kapiteln."
+   },
+   "sl": {
+    "nom": "Flow Free",
+    "plateformes": "iOS, Android",
+    "texte": "poveži barve, ne da bi se cevi križale. moj najljubši 5-minutni odmor med dvema poglavjema."
+   },
+   "hu": {
+    "nom": "Flow Free",
+    "plateformes": "iOS, Android",
+    "texte": "színeket kötök össze keresztezés nélkül. a kedvenc 5 perces szünetem két fejezet között."
+   }
+  },
+  {
+   "type": "appli",
+   "sophia": true,
+   "fond": "images/fonds/ciel.jpg",
+   "max_lignes": 5,
+   "elements": [
+    {
+     "type": "polaroid",
+     "image": "images/photos/bureau.jpg",
+     "x": 35,
+     "y": 695,
+     "l": 400,
+     "h": 315,
+     "rotation": -4
+    },
+    {
+     "type": "sticker",
+     "image": "images/stickers/dango.png",
+     "x": 850,
+     "y": 100,
+     "l": 170,
+     "rotation": 14
+    },
+    {
+     "type": "bulle",
+     "x": 465,
+     "y": 700,
+     "l": 440,
+     "h": 250,
+     "queue": {
+      "x": 415,
+      "y": 850
+     }
+    }
+   ],
+   "en": {
+    "nom": "Sophia",
+    "plateformes": "iOS",
+    "texte": "you learn one new thing a day, like why we dream, with a little quiz after so it sticks!",
+    "bulle": "my break: reading something just for me!"
+   },
+   "fr": {
+    "nom": "Sophia",
+    "plateformes": "iOS",
+    "texte": "tu apprends un truc nouveau par jour, comme pourquoi on rêve, avec un petit quiz après pour le retenir !",
+    "bulle": "ma pause : lire un truc juste pour moi !"
+   },
+   "es": {
+    "nom": "Sophia",
+    "plateformes": "iOS",
+    "texte": "aprendes una cosa nueva al día, como por qué soñamos, ¡con un quiz cortito después para que se te quede!",
+    "bulle": "mi pausa: leer algo solo para mí!"
+   },
+   "es-419": {
+    "nom": "Sophia",
+    "plateformes": "iOS",
+    "texte": "aprendes una cosa nueva al día, como por qué soñamos, ¡con un quiz cortito después para que se te quede!",
+    "bulle": "mi pausa: leer algo solo para mí!"
+   },
+   "it": {
+    "nom": "Sophia",
+    "plateformes": "iOS",
+    "texte": "impari una cosa nuova al giorno, tipo perché sogniamo, con un piccolo quiz dopo così ti resta!",
+    "bulle": "la mia pausa: leggere qualcosa solo per me!"
+   },
+   "tr": {
+    "nom": "Sophia",
+    "plateformes": "iOS",
+    "texte": "her gün yeni bir şey öğrenirsin, mesela neden rüya gördüğümüzü, sonra aklında kalsın diye küçük bir test!",
+    "bulle": "molam: sadece kendim için bir şey okumak!"
+   },
+   "pt-BR": {
+    "nom": "Sophia",
+    "plateformes": "iOS",
+    "texte": "você aprende uma coisa nova por dia, tipo por que a gente sonha, com um quiz rapidinho depois pra fixar!",
+    "bulle": "minha pausa: ler algo só pra mim!"
+   },
+   "de": {
+    "nom": "Sophia",
+    "plateformes": "iOS",
+    "texte": "du lernst jeden tag etwas neues, zum beispiel warum wir träumen, mit einem kleinen quiz danach, damit es hängen bleibt!",
+    "bulle": "meine pause: etwas nur für mich lesen!"
+   },
+   "sl": {
+    "nom": "Sophia",
+    "plateformes": "iOS",
+    "texte": "vsak dan se naučiš nekaj novega, na primer zakaj sanjamo, potem pa kratek kviz, da ti ostane v glavi!",
+    "bulle": "moj odmor: branje nečesa samo zase!"
+   },
+   "hu": {
+    "nom": "Sophia",
+    "plateformes": "iOS",
+    "texte": "minden nap tanulsz valami újat, például hogy miért álmodunk, utána egy kis kvíz, hogy megmaradjon!",
+    "bulle": "a szünetem: olvasni valamit csak magamnak!"
+   }
+  },
+  {
+   "type": "appli",
+   "fond": "images/fonds/ciel.jpg",
+   "icone": "images/applis/headspace/icone.jpg",
+   "max_lignes": 6,
+   "elements": [
+    {
+     "type": "sticker",
+     "image": "images/stickers/bougie.png",
+     "x": 70,
+     "y": 740,
+     "l": 200,
+     "rotation": -6
+    },
+    {
+     "type": "sticker",
+     "image": "images/stickers/grenouille-casque.png",
+     "x": 800,
+     "y": 730,
+     "l": 220,
+     "rotation": 4
+    }
+   ],
+   "en": {
+    "nom": "Headspace",
+    "plateformes": "iOS, Android",
+    "texte": "a short meditation on the way home, so the long day ends calm and not tired."
+   },
+   "fr": {
+    "nom": "Headspace",
+    "plateformes": "iOS, Android",
+    "texte": "une courte méditation sur le chemin du retour, pour finir la longue journée calme et pas épuisée."
+   },
+   "es": {
+    "nom": "Headspace",
+    "plateformes": "iOS, Android",
+    "texte": "una meditación corta de vuelta a casa, para terminar el día largo tranquila y no agotada."
+   },
+   "es-419": {
+    "nom": "Headspace",
+    "plateformes": "iOS, Android",
+    "texte": "una meditación corta de regreso a casa, para terminar el día largo tranquila y no agotada."
+   },
+   "it": {
+    "nom": "Headspace",
+    "plateformes": "iOS, Android",
+    "texte": "una breve meditazione tornando a casa, per chiudere la lunga giornata tranquilla e non sfinita."
+   },
+   "tr": {
+    "nom": "Headspace",
+    "plateformes": "iOS, Android",
+    "texte": "eve dönerken kısa bir meditasyon, uzun gün yorgun değil sakin bitsin diye."
+   },
+   "pt-BR": {
+    "nom": "Headspace",
+    "plateformes": "iOS, Android",
+    "texte": "uma meditação curtinha na volta pra casa, pra fechar o dia longo tranquila e não exausta."
+   },
+   "de": {
+    "nom": "Headspace",
+    "plateformes": "iOS, Android",
+    "texte": "eine kurze meditation auf dem heimweg, damit der lange tag ruhig endet und nicht erschöpft."
+   },
+   "sl": {
+    "nom": "Headspace",
+    "plateformes": "iOS, Android",
+    "texte": "kratka meditacija na poti domov, da se dolg dan konča mirno in ne izčrpano."
+   },
+   "hu": {
+    "nom": "Headspace",
+    "plateformes": "iOS, Android",
+    "texte": "egy rövid meditáció hazafelé, hogy a hosszú nap nyugodtan érjen véget, ne kimerülten."
+   }
+  }
+ ]
+}

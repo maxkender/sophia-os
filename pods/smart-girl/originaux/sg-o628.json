@@ -1,0 +1,56 @@
+{
+  "source_id": "sg-o628",
+  "type_bleo": "full_test",
+  "titre": "the strangest islands in the world #travel #islands #geography #smartgirl #didyouknow",
+  "musique_titre": "original sound - ᯓsky✮",
+  "musique_url": "https://www.tiktok.com/music/original-sound-sky-7557769430395013904",
+  "inspirations": [
+    "577cae13-0359-486e-ac83-6c2d0d347df6"
+  ],
+  "notes": "cta C. Full test 12/15 (la jauge en demande 15 sur 37) : accroche jamais faite chez nous (« islands » absent des accroches du label et de nos originaux). Angle de placement appliqué. Accroches écrites : « the strangest islands in the world » (retenue : curiosité + voyage), « islands to visit » (écartée : guide), « remote places » (écartée : vague). Faits vérifiés : Okunoshima (Japon, l'île aux lapins), Pitcairn (descendants des mutins du Bounty, 1790), Tristan da Cunha (l'île habitée la plus isolée), Hashima (l'« île cuirassé », abandonnée), Ilha da Queimada Grande (l'île aux serpents, accès interdit), Socotra (arbres « sang-dragon »). Sophia à la fin comme rituel (cta C). CTA : cta A = dernier item, à la première personne ; cta B = au milieu du deck, sur un fait ou une histoire ; cta C = l'appli comme rituel à la place du scroll (« an app like Sophia »). Le texte de base ne cite jamais Sophia ; la version Sophia est dans texte_sophia.",
+  "slides": [
+    {
+      "position": 1,
+      "media_id": "f9d9e184",
+      "texte_overlay": "the strangest islands in the world",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7669401402870877460/1.jpg"
+    },
+    {
+      "position": 2,
+      "media_id": "a5882a44",
+      "texte_overlay": "okunoshima, japan\n\nan island of rabbits.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7669401402870877460/2.jpg"
+    },
+    {
+      "position": 3,
+      "media_id": "0a2f8e82",
+      "texte_overlay": "pitcairn\n\nhome to the descendants of\nthe bounty mutineers.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7669401402870877460/3.jpg"
+    },
+    {
+      "position": 4,
+      "media_id": "cfe538dc",
+      "texte_overlay": "tristan da cunha\n\nthe most remote inhabited island.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7669401402870877460/4.jpg"
+    },
+    {
+      "position": 5,
+      "media_id": "99fe1b29",
+      "texte_overlay": "hashima, japan\n\nan abandoned \"battleship island\".",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7669401402870877460/5.jpg"
+    },
+    {
+      "position": 6,
+      "media_id": "2677e87f",
+      "texte_overlay": "socotra, yemen\n\ndragon's blood trees.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7669401402870877460/6.jpg"
+    },
+    {
+      "position": 7,
+      "media_id": "07dc9327",
+      "texte_overlay": "one place a day, learned instead\nof scrolled past.",
+      "texte_sophia": "one place a day, learned on an app like\nSophia instead of scrolled past.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7669401402870877460/7.jpg"
+    }
+  ]
+}

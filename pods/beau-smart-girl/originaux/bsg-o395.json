@@ -1,0 +1,54 @@
+{
+  "source_id": "bsg-o395",
+  "type_bleo": "full_test",
+  "titre": "comment je parle d'un film sans avoir l'air de réciter une critique #cinema #conversation #pourtoi",
+  "musique_titre": "Touch daft punk",
+  "musique_url": "https://www.tiktok.com/music/touch-daft-punk-6933882638743063297",
+  "inspirations": [],
+  "notes": "full test. Accroche jamais faite chez nous, sans thème gagnant connu du label. cta A. Aucun fait daté. Routine du 1/12 sur BLEO (par_jour 18 ; angle de placement du label lu avec node ../angle.mjs et appliqué à la slide Sophia ; toute la banque d'images, slide Sophia jamais sur une personne reconnaissable ni sur une appli concurrente ; son en rotation ; validation automatique à 1 h, donc aperçus relus avant dépôt). Jauge : 5 full tests et 13 déclinaisons ; seules les lignes 1 et 2 de la boîte se déclinent (une par thème et par jour), donc 2 déclinaisons et 16 full tests. Lignes sautées : 3, 11, 14 à 16 (« backed by science »), 4 et 6 (accroches de plus de 120 caractères), 5 (accroche exigée bancale), 7 (« tinas ai »), 8 (« neurosciences »), 9 (« je notes »), 10 (« ge things »), 12 (« enterimarnt »), 13 (« other then »).",
+  "slides": [
+    {
+      "position": 1,
+      "media_id": "2973b429",
+      "texte_overlay": "comment je parle d'un film\nsans avoir l'air de réciter une critique",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    },
+    {
+      "position": 2,
+      "media_id": "cc4e1322",
+      "texte_overlay": "1. je dis ce que j'ai ressenti\n\npas « c'était bien ».\n« j'ai pleuré à la fin ».",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    },
+    {
+      "position": 3,
+      "media_id": "9df1ff32",
+      "texte_overlay": "2. je garde une scène\n\nune seule.\nje la raconte en détail.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    },
+    {
+      "position": 4,
+      "media_id": "c06d0a7c",
+      "texte_overlay": "3. je demande ce que l'autre a vu\n\nchacun voit un film différent.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    },
+    {
+      "position": 5,
+      "media_id": "a9622f35",
+      "texte_overlay": "4. je relie à autre chose\n\nun livre, une époque,\nun autre film.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    },
+    {
+      "position": 6,
+      "media_id": "44675a51",
+      "texte_overlay": "5. je connais un peu le contexte\n\navant, je n'avais rien à dire après un film.\nmaintenant, j'apprends un truc sur le monde chaque matin. et j'ai toujours une anecdote sur le tournage.",
+      "texte_sophia": "5. je connais un peu le contexte\n\navant, je n'avais rien à dire après un film.\nmaintenant, j'ouvre l'appli Sophia chaque matin. et j'ai toujours une anecdote sur le tournage.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    },
+    {
+      "position": 7,
+      "media_id": "cb9d9bf9",
+      "texte_overlay": "c'est quoi ton dernier coup de cœur ?",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    }
+  ]
+}

@@ -34,7 +34,7 @@
   "titre": "original sound",
   "url": "https://www.tiktok.com/music/original-sound-7695559841083427592"
  },
- "notes": "Preuve : « 10/10 hobbies that actually work if you have adhd » de @traceygreen589 (704,7 k vues, 11/11), même gabarit (couverture à l'IRM et « (neuroscience backed) », un loisir par slide : nom, accroche aux mots soulignés, photo à gauche, colonne, chute). Loisirs à nous (les siens : escrime, natation, surf, instrument, cuisine). Deux slides d'appli (demande d'Adrien du 24/11, podz multi-applis) : 3 « running », le logo d'Atala sur une coureuse de la banque (clean_girl_run, 1bf65860), cta A « i use atala, an ai running coach that plans my week around my goal » ; 5 « learning to look at art », le logo d'Artura sur un tableau de la banque (smart_girl, 41d463bd), cta A « i use artura, one artwork a day with its story, zooming into the details you'd miss » (fiche App Store d'Artura, migration 0846). Sa pub (Brainmaxx) et ses phrases sur les médicaments ne viennent jamais chez nous. Images : IRM, tennis de table, pain et chorale en Seedream (images/photos). · 01/12 : la slide Atala devient une slide Calyra (« eating healthier », angle « manger plus sain, comprendre son assiette et ses nutriments » demandé par Adrien, photo de repas de la banque, cta Calyra A).",
+ "notes": "Preuve : « 10/10 hobbies that actually work if you have adhd » de @traceygreen589 (704,7 k vues, 11/11), même gabarit (couverture à l'IRM et « (neuroscience backed) », un loisir par slide : nom, accroche aux mots soulignés, photo à gauche, colonne, chute). Loisirs à nous (les siens : escrime, natation, surf, instrument, cuisine). Deux slides d'appli (demande d'Adrien du 24/11, podz multi-applis) : 3 « running », le logo d'Atala sur une coureuse de la banque (clean_girl_run, 1bf65860), cta A « i use atala, an ai running coach that plans my week around my goal » ; 5 « learning to look at art », le logo d'Artura sur un tableau de la banque (smart_girl, 41d463bd), cta A « i use artura, one artwork a day with its story, zooming into the details you'd miss » (fiche App Store d'Artura, migration 0846). Sa pub (Brainmaxx) et ses phrases sur les médicaments ne viennent jamais chez nous. Images : IRM, tennis de table, pain et chorale en Seedream (images/photos). · 01/12 : la slide Atala devient une slide Calyra (« eating healthier », angle « manger plus sain, comprendre son assiette et ses nutriments » demandé par Adrien, photo de repas de la banque, sans « pro tip » (Adrien : intégré dans le texte)).",
  "banque": {
   "images/banque/tableau.jpg": "41d463bd-b6a4-4327-94a8-4141922850f5",
   "images/banque/repas-009.jpg": "0e528bec-c7d6-461d-97dc-2fc6b85b911b"
@@ -179,7 +179,7 @@
     "accroche": "understand _what's on_ your plate",
     "colonne": [
      "a brain that hates vague goals does better with clear ones: more protein, more color, fewer empty calories",
-     "_pro tip_: i snap my plate with the calyra app and it breaks down the calories, protein, carbs and fat"
+     "what made it click for me was snapping my plates with the calyra app and seeing the nutrients"
     ],
     "chute": "start by adding one vegetable to every dinner"
    }

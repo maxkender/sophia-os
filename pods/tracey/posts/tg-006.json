@@ -34,7 +34,7 @@
   "titre": "original sound",
   "url": "https://www.tiktok.com/music/original-sound-7695559841083427592"
  },
- "notes": "Preuve : « 10/10 habits to start if you have adhd » de @traceygreen589 (166,2 k vues, 13/11), même gabarit (une habitude par slide). Slide 3 « a run before your phone » : logo d'Atala sur une coureuse au loin dans un parc (banque, 1a7d7c63), cta B. Slide 5 « one painting before bed » : logo d'Artura sur une salle de musée claire (banque, 626fedeb), cta B. Téléphone, rangement et liste en Seedream. · 01/12 : la slide Atala devient une slide Calyra (« understanding your plate », angle « manger plus sain, comprendre son assiette et ses nutriments » demandé par Adrien, photo de repas de la banque, cta Calyra A).",
+ "notes": "Preuve : « 10/10 habits to start if you have adhd » de @traceygreen589 (166,2 k vues, 13/11), même gabarit (une habitude par slide). Slide 3 « a run before your phone » : logo d'Atala sur une coureuse au loin dans un parc (banque, 1a7d7c63), cta B. Slide 5 « one painting before bed » : logo d'Artura sur une salle de musée claire (banque, 626fedeb), cta B. Téléphone, rangement et liste en Seedream. · 01/12 : la slide Atala devient une slide Calyra (« understanding your plate », angle « manger plus sain, comprendre son assiette et ses nutriments » demandé par Adrien, photo de repas de la banque, sans « pro tip » (Adrien : intégré dans le texte)).",
  "banque": {
   "images/banque/salle-claire.jpg": "626fedeb-1e3c-44b2-8f79-d0aa8a6a5652",
   "images/banque/repas-006.jpg": "0583a995-6532-4734-93d3-29a54a3a9859"
@@ -182,7 +182,7 @@
     "accroche": "know _what you_ eat",
     "colonne": [
      "a breakfast with protein and fiber keeps your energy steady, so your focus doesn't crash by mid-morning",
-     "_pro tip_: i snap my plate with the calyra app and it breaks down the calories, protein, carbs and fat"
+     "i snapped my breakfasts with the calyra app for a week, and seeing the protein made me change them"
     ],
     "chute": "eggs, whole grain toast and fruit take ten minutes"
    }

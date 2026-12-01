@@ -34,7 +34,7 @@
   "titre": "original sound",
   "url": "https://www.tiktok.com/music/original-sound-7695559841083427592"
  },
- "notes": "Preuve : « 10/10 hobbies for adhd brains that aren't the gym » de @traceygreen589 (142,1 k vues, 21/11), même gabarit. Slide 3 « learning to look at art » : logo d'Artura sur une galerie sombre avec trois tableaux (banque, 03059ce2), cta A. Slide 5 « running on the beach » : logo d'Atala sur une coureuse de dos au coucher du soleil (banque, 3845bb15), cta A. Salsa, kayak et jardinage en Seedream. · 01/12 : la slide Atala devient une slide Calyra (« learning nutrition », angle « manger plus sain, comprendre son assiette et ses nutriments » demandé par Adrien, photo de repas de la banque, cta Calyra B).",
+ "notes": "Preuve : « 10/10 hobbies for adhd brains that aren't the gym » de @traceygreen589 (142,1 k vues, 21/11), même gabarit. Slide 3 « learning to look at art » : logo d'Artura sur une galerie sombre avec trois tableaux (banque, 03059ce2), cta A. Slide 5 « running on the beach » : logo d'Atala sur une coureuse de dos au coucher du soleil (banque, 3845bb15), cta A. Salsa, kayak et jardinage en Seedream. · 01/12 : la slide Atala devient une slide Calyra (« learning nutrition », angle « manger plus sain, comprendre son assiette et ses nutriments » demandé par Adrien, photo de repas de la banque, sans « pro tip » (Adrien : intégré dans le texte)).",
  "banque": {
   "images/banque/galerie.jpg": "03059ce2-fdd8-4e1f-b9ff-981d791c2523",
   "images/banque/repas-005.jpg": "4eb536a4-6993-4c36-8dba-d741112a99b1"
@@ -366,7 +366,7 @@
     "accroche": "the healthy habit that _isn't the gym_",
     "colonne": [
      "knowing which nutrients are on your plate changes how you feel more than one extra workout",
-     "_pro tip_: the calyra app shows me the nutrients on my plate from one photo"
+     "i learned the most from the calyra app: one photo of my plate shows the calories, protein, carbs and fat"
     ],
     "chute": "notice which meals keep you full until the next one"
    }

@@ -36,7 +36,7 @@
   "titre": "original sound",
   "url": "https://www.tiktok.com/music/original-sound-7695559841083427592"
  },
- "notes": "Preuve : « 10/10 niche hobbies that actually work if you have adhd » de @traceygreen589 (532,1 k vues, 21/11), même gabarit. Slide 3 « one painting a week » : logo d'Artura sur un grand tableau de musée vu par des silhouettes (banque, 1053aed0), cta A. Slide 5 « running at sunrise » : logo d'Atala sur une coureuse de dos (banque, 1ce9dee9), cta A. Reliure, ornithologie et tir à l'arc en Seedream. · 01/12 : la slide Atala devient une slide Calyra (« decoding your plate », angle « manger plus sain, comprendre son assiette et ses nutriments » demandé par Adrien, photo de repas de la banque, cta Calyra B).",
+ "notes": "Preuve : « 10/10 niche hobbies that actually work if you have adhd » de @traceygreen589 (532,1 k vues, 21/11), même gabarit. Slide 3 « one painting a week » : logo d'Artura sur un grand tableau de musée vu par des silhouettes (banque, 1053aed0), cta A. Slide 5 « running at sunrise » : logo d'Atala sur une coureuse de dos (banque, 1ce9dee9), cta A. Reliure, ornithologie et tir à l'arc en Seedream. · 01/12 : la slide Atala devient une slide Calyra (« decoding your plate », angle « manger plus sain, comprendre son assiette et ses nutriments » demandé par Adrien, photo de repas de la banque, sans « pro tip » (Adrien : intégré dans le texte)).",
  "banque": {
   "images/banque/grand-tableau.jpg": "1053aed0-74d2-4875-91e3-062942b21709",
   "images/banque/repas-003.jpg": "01cc209e-9d97-45c1-918c-7f9ca3c30c27"
@@ -397,7 +397,7 @@
     "accroche": "every meal is a _tiny puzzle_",
     "colonne": [
      "guessing the protein, carbs and fat in a meal is a weirdly fun game that teaches you what you actually eat",
-     "_pro tip_: the calyra app shows me the nutrients on my plate from one photo"
+     "now i check my guesses with the calyra app: one photo and it shows the protein, carbs and fat"
     ],
     "chute": "guess first, then check, every meal for a week"
    }

@@ -147,6 +147,42 @@
      "_dica_: o app calyra estima as calorias e a proteína a partir de uma foto do meu prato"
     ],
     "chute": "faça uma panela grande e coma três dias seguidos"
+   },
+   "fr": {
+    "nom": "un bol de curry chaud",
+    "accroche": "le truc le plus cosy _à faire en hiver_",
+    "colonne": [
+     "une recette lente, avec des étapes et des odeurs, te garde présent quand il fait nuit à 16 h",
+     "_petite astuce_: l'appli calyra estime calories et protéines avec une photo de mon assiette"
+    ],
+    "chute": "fais une grosse marmite, mange-la trois jours de suite"
+   },
+   "it": {
+    "nom": "una ciotola di curry",
+    "accroche": "la cosa più cozy _da fare d'inverno_",
+    "colonne": [
+     "una ricetta lenta, con passaggi e profumi, ti tiene presente quando è buio alle 16",
+     "_piccolo consiglio_: l'app calyra stima calorie e proteine da una foto del mio piatto"
+    ],
+    "chute": "fanne una pentola grande e mangiala per tre giorni"
+   },
+   "es-419": {
+    "nom": "un tazón de curry",
+    "accroche": "lo más acogedor _para hacer en invierno_",
+    "colonne": [
+     "una receta lenta con pasos y aromas te mantiene presente cuando oscurece a las 4",
+     "_tip extra_: la app calyra estima las calorías y la proteína con una foto de mi plato"
+    ],
+    "chute": "haz una olla grande y cómela tres días seguidos"
+   },
+   "el": {
+    "nom": "ένα ζεστό κάρι",
+    "accroche": "το πιο cozy _για τον χειμώνα_",
+    "colonne": [
+     "μια αργή συνταγή με βήματα και μυρωδιές σε κρατά παρόντα όταν νυχτώνει στις 4",
+     "_μικρό tip_: η εφαρμογή calyra εκτιμά θερμίδες και πρωτεΐνη από μία φωτό του πιάτου μου"
+    ],
+    "chute": "φτιάξε μεγάλη κατσαρόλα και φάε τρεις μέρες"
    }
   },
   {

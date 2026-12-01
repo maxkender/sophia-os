@@ -234,6 +234,42 @@
      "_dica_: o app calyra estima as calorias e a proteína a partir de uma foto do meu prato"
     ],
     "chute": "escolha no domingo e compre só o que ela pede"
+   },
+   "fr": {
+    "nom": "une recette par semaine",
+    "accroche": "ton menu n'est _jamais pareil_",
+    "colonne": [
+     "une recette jamais faite, c'est de la nouveauté que ton cerveau peut finir en une soirée",
+     "_petite astuce_: l'appli calyra estime calories et protéines avec une photo de mon assiette"
+    ],
+    "chute": "choisis-la le dimanche, achète juste ce qu'il faut"
+   },
+   "it": {
+    "nom": "una ricetta a settimana",
+    "accroche": "il tuo menu non è _mai uguale_",
+    "colonne": [
+     "una ricetta mai fatta è novità che il cervello può finire in una sera",
+     "_piccolo consiglio_: l'app calyra stima calorie e proteine da una foto del mio piatto"
+    ],
+    "chute": "sceglila la domenica, compra solo quello che serve"
+   },
+   "es-419": {
+    "nom": "una receta nueva cada semana",
+    "accroche": "tu menú _nunca se repite_",
+    "colonne": [
+     "una receta que nunca hiciste es novedad que tu cerebro sí termina en una noche",
+     "_tip extra_: la app calyra estima las calorías y la proteína con una foto de mi plato"
+    ],
+    "chute": "elígela el domingo y compra solo lo que pide"
+   },
+   "el": {
+    "nom": "μια νέα συνταγή κάθε εβδομάδα",
+    "accroche": "το μενού σου _δεν είναι ποτέ ίδιο_",
+    "colonne": [
+     "μια συνταγή που δεν έχεις φτιάξει είναι καινούργιο που ο εγκέφαλος τελειώνει σε ένα βράδυ",
+     "_μικρό tip_: η εφαρμογή calyra εκτιμά θερμίδες και πρωτεΐνη από μία φωτό του πιάτου μου"
+    ],
+    "chute": "διάλεξέ τη την κυριακή, αγόρασε μόνο ό,τι θέλει"
    }
   },
   {

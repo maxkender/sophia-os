@@ -290,6 +290,42 @@
      "_dica_: eu fotografo meu prato com o app calyra e ele estima as calorias e os macros"
     ],
     "chute": "uma semana de fotos diz mais que qualquer dieta"
+   },
+   "fr": {
+    "nom": "photographier chaque repas",
+    "accroche": "un journal _sans écrire_",
+    "colonne": [
+     "ça a l'air bizarre, mais une photo prend deux secondes et montre des schémas invisibles",
+     "_petite astuce_: je photographie mon assiette avec l'appli calyra, elle estime calories et macros"
+    ],
+    "chute": "une semaine de photos en dit plus que n'importe quel régime"
+   },
+   "it": {
+    "nom": "fotografare ogni pasto",
+    "accroche": "un diario _senza scrivere_",
+    "colonne": [
+     "sembra strano, ma una foto richiede due secondi e mostra schemi che non noteresti mai",
+     "_piccolo consiglio_: fotografo il piatto con l'app calyra e lei stima calorie e macro"
+    ],
+    "chute": "una settimana di foto dice più di qualsiasi dieta"
+   },
+   "es-419": {
+    "nom": "fotografiar cada comida",
+    "accroche": "un diario _sin escribir_",
+    "colonne": [
+     "suena raro, pero una foto toma dos segundos y muestra patrones que nunca verías",
+     "_tip extra_: le tomo foto a mi plato con la app calyra y estima las calorías y los macros"
+    ],
+    "chute": "una semana de fotos dice más que cualquier dieta"
+   },
+   "el": {
+    "nom": "φωτογραφίζω κάθε γεύμα",
+    "accroche": "ημερολόγιο _χωρίς γράψιμο_",
+    "colonne": [
+     "ακούγεται περίεργο, αλλά μια φωτό θέλει δύο δευτερόλεπτα και δείχνει μοτίβα που δεν θα έβλεπες",
+     "_μικρό tip_: φωτογραφίζω το πιάτο μου με την εφαρμογή calyra και εκτιμά θερμίδες και μακρο"
+    ],
+    "chute": "μια εβδομάδα φωτό λέει πιο πολλά από κάθε δίαιτα"
    }
   },
   {

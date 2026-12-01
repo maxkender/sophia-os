@@ -290,6 +290,42 @@
      "_dica_: o app calyra estima as calorias e a proteína a partir de uma foto do meu prato"
     ],
     "chute": "iogurte, castanhas, um fio de mel"
+   },
+   "fr": {
+    "nom": "un petit-déj reset",
+    "accroche": "le reset commence _par une cuillère_",
+    "colonne": [
+     "un petit-déj simple et vrai après des jours en vrac, c'est la plus petite victoire pour repartir",
+     "_petite astuce_: l'appli calyra estime calories et protéines avec une photo de mon assiette"
+    ],
+    "chute": "yaourt, noix et un filet de miel"
+   },
+   "it": {
+    "nom": "una colazione reset",
+    "accroche": "il reset inizia _con un cucchiaio_",
+    "colonne": [
+     "una colazione semplice e vera dopo giorni caotici è la vittoria più piccola da cui ripartire",
+     "_piccolo consiglio_: l'app calyra stima calorie e proteine da una foto del mio piatto"
+    ],
+    "chute": "yogurt, noci e un filo di miele"
+   },
+   "es-419": {
+    "nom": "un desayuno reset",
+    "accroche": "el reset empieza _con una cuchara_",
+    "colonne": [
+     "un desayuno simple y real después de días caóticos es la victoria más pequeña para volver a empezar",
+     "_tip extra_: la app calyra estima las calorías y la proteína con una foto de mi plato"
+    ],
+    "chute": "yogur, nueces y un chorrito de miel"
+   },
+   "el": {
+    "nom": "πρωινό για reset",
+    "accroche": "το reset ξεκινά _με ένα κουτάλι_",
+    "colonne": [
+     "ένα απλό, αληθινό πρωινό μετά από χαοτικές μέρες είναι η πιο μικρή νίκη για να ξαναρχίσεις",
+     "_μικρό tip_: η εφαρμογή calyra εκτιμά θερμίδες και πρωτεΐνη από μία φωτό του πιάτου μου"
+    ],
+    "chute": "γιαούρτι, ξηροί καρποί και λίγο μέλι"
    }
   },
   {

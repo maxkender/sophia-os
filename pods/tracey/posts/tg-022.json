@@ -418,6 +418,42 @@
      "_dica_: o app calyra estima as calorias e a proteína a partir de uma foto do meu prato"
     ],
     "chute": "salmão com a pele para baixo, não mexa por 4 minutos"
+   },
+   "fr": {
+    "nom": "cuisiner lentement",
+    "accroche": "une poêle, un filet, _rien d'autre_",
+    "colonne": [
+     "une seule chose dans la poêle, c'est une tâche calme avec une fin, comme méditer mais ça se mange",
+     "_petite astuce_: l'appli calyra estime calories et protéines avec une photo de mon assiette"
+    ],
+    "chute": "saumon côté peau, n'y touche pas pendant 4 minutes"
+   },
+   "it": {
+    "nom": "cucinare lentamente",
+    "accroche": "una padella, un filetto, _nient'altro_",
+    "colonne": [
+     "una sola cosa in padella è un compito calmo con una fine, come meditare ma si mangia",
+     "_piccolo consiglio_: l'app calyra stima calorie e proteine da una foto del mio piatto"
+    ],
+    "chute": "salmone lato pelle, non toccarlo per 4 minuti"
+   },
+   "es-419": {
+    "nom": "cocinar despacio",
+    "accroche": "una sartén, un filete, _nada más_",
+    "colonne": [
+     "una sola cosa en la sartén es una tarea tranquila con final, como meditar pero te lo comes",
+     "_tip extra_: la app calyra estima las calorías y la proteína con una foto de mi plato"
+    ],
+    "chute": "salmón con la piel abajo, no lo toques 4 minutos"
+   },
+   "el": {
+    "nom": "αργό μαγείρεμα",
+    "accroche": "ένα τηγάνι, ένα φιλέτο, _τίποτα άλλο_",
+    "colonne": [
+     "ένα πράγμα στο τηγάνι είναι ήρεμη δουλειά με τέλος, σαν διαλογισμός που τρώγεται",
+     "_μικρό tip_: η εφαρμογή calyra εκτιμά θερμίδες και πρωτεΐνη από μία φωτό του πιάτου μου"
+    ],
+    "chute": "σολομός με την πέτσα κάτω, μην τον αγγίξεις 4 λεπτά"
    }
   },
   {

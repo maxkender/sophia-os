@@ -147,6 +147,42 @@
      "_dica_: o app calyra estima as calorias e a proteína a partir de uma foto do meu prato"
     ],
     "chute": "aveia, leite, uma banana, cinco minutos no fogão"
+   },
+   "fr": {
+    "nom": "le porridge du matin",
+    "accroche": "un petit-déj qui _fait un câlin_",
+    "colonne": [
+     "un rituel chaud et simple, à la même heure chaque matin, aide un cerveau éparpillé à atterrir",
+     "_petite astuce_: l'appli calyra estime calories et protéines avec une photo de mon assiette"
+    ],
+    "chute": "flocons, lait, une banane, cinq minutes sur le feu"
+   },
+   "it": {
+    "nom": "il porridge del mattino",
+    "accroche": "la colazione che _ti abbraccia_",
+    "colonne": [
+     "un rito caldo e semplice alla stessa ora ogni mattina aiuta un cervello sparso ad atterrare",
+     "_piccolo consiglio_: l'app calyra stima calorie e proteine da una foto del mio piatto"
+    ],
+    "chute": "avena, latte, una banana, cinque minuti sul fuoco"
+   },
+   "es-419": {
+    "nom": "avena en las mañanas",
+    "accroche": "un desayuno que _te abraza_",
+    "colonne": [
+     "un ritual cálido y simple a la misma hora cada mañana ayuda a aterrizar a un cerebro disperso",
+     "_tip extra_: la app calyra estima las calorías y la proteína con una foto de mi plato"
+    ],
+    "chute": "avena, leche, un plátano, cinco minutos al fuego"
+   },
+   "el": {
+    "nom": "χυλός βρώμης το πρωί",
+    "accroche": "ένα πρωινό που _σε αγκαλιάζει_",
+    "colonne": [
+     "ένα ζεστό, απλό τελετουργικό την ίδια ώρα κάθε πρωί βοηθά έναν σκόρπιο εγκέφαλο να προσγειωθεί",
+     "_μικρό tip_: η εφαρμογή calyra εκτιμά θερμίδες και πρωτεΐνη από μία φωτό του πιάτου μου"
+    ],
+    "chute": "βρώμη, γάλα, μια μπανάνα, πέντε λεπτά στη φωτιά"
    }
   },
   {

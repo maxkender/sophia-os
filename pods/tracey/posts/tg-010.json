@@ -234,6 +234,42 @@
      "_dica_: o app calyra estima as calorias e a proteína a partir de uma foto do meu prato"
     ],
     "chute": "uma panela, um prato, um podcast se quiser"
+   },
+   "fr": {
+    "nom": "cuisiner pour soi",
+    "accroche": "un rendez-vous _avec toi-même_",
+    "colonne": [
+     "cuisiner seul, c'est du calme : personne ne parle, une seule tâche avec une vraie fin",
+     "_petite astuce_: l'appli calyra estime calories et protéines avec une photo de mon assiette"
+    ],
+    "chute": "une poêle, une assiette, un podcast si tu veux"
+   },
+   "it": {
+    "nom": "cucinare per te",
+    "accroche": "un appuntamento _con te stessa_",
+    "colonne": [
+     "cucinare da soli è concentrazione tranquilla, nessuno parla, un solo compito con una fine",
+     "_piccolo consiglio_: l'app calyra stima calorie e proteine da una foto del mio piatto"
+    ],
+    "chute": "una padella, un piatto, un podcast se vuoi"
+   },
+   "es-419": {
+    "nom": "cocinar para ti",
+    "accroche": "una cita _contigo misma_",
+    "colonne": [
+     "cocinar sola es concentración tranquila: nadie habla, una sola tarea con un final claro",
+     "_tip extra_: la app calyra estima las calorías y la proteína con una foto de mi plato"
+    ],
+    "chute": "una sartén, un plato, un podcast si quieres"
+   },
+   "el": {
+    "nom": "μαγείρεμα για έναν",
+    "accroche": "ένα ραντεβού _με τον εαυτό σου_",
+    "colonne": [
+     "μαγειρεύοντας μόνος έχεις ήσυχη συγκέντρωση, κανείς δεν μιλά, μία δουλειά με τέλος",
+     "_μικρό tip_: η εφαρμογή calyra εκτιμά θερμίδες και πρωτεΐνη από μία φωτό του πιάτου μου"
+    ],
+    "chute": "ένα τηγάνι, ένα πιάτο, ένα podcast αν θες"
    }
   },
   {

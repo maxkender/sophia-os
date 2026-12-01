@@ -34,10 +34,10 @@
   "titre": "original sound",
   "url": "https://www.tiktok.com/music/original-sound-7695559841083427592"
  },
- "notes": "Preuve : « 10/10 hobbies that actually work if you have adhd » de @traceygreen589 (704,7 k vues, 11/11), même gabarit (couverture à l'IRM et « (neuroscience backed) », un loisir par slide : nom, accroche aux mots soulignés, photo à gauche, colonne, chute). Loisirs à nous (les siens : escrime, natation, surf, instrument, cuisine). Deux slides d'appli (demande d'Adrien du 24/11, podz multi-applis) : 3 « running », le logo d'Atala sur une coureuse de la banque (clean_girl_run, 1bf65860), cta A « i use atala, an ai running coach that plans my week around my goal » ; 5 « learning to look at art », le logo d'Artura sur un tableau de la banque (smart_girl, 41d463bd), cta A « i use artura, one artwork a day with its story, zooming into the details you'd miss » (fiche App Store d'Artura, migration 0846). Sa pub (Brainmaxx) et ses phrases sur les médicaments ne viennent jamais chez nous. Images : IRM, tennis de table, pain et chorale en Seedream (images/photos). · 01/12 : la slide Atala devient une slide Calyra (#3, « cooking your own meals », photo de repas de la banque 15a117f4, cta Calyra A).",
+ "notes": "Preuve : « 10/10 hobbies that actually work if you have adhd » de @traceygreen589 (704,7 k vues, 11/11), même gabarit (couverture à l'IRM et « (neuroscience backed) », un loisir par slide : nom, accroche aux mots soulignés, photo à gauche, colonne, chute). Loisirs à nous (les siens : escrime, natation, surf, instrument, cuisine). Deux slides d'appli (demande d'Adrien du 24/11, podz multi-applis) : 3 « running », le logo d'Atala sur une coureuse de la banque (clean_girl_run, 1bf65860), cta A « i use atala, an ai running coach that plans my week around my goal » ; 5 « learning to look at art », le logo d'Artura sur un tableau de la banque (smart_girl, 41d463bd), cta A « i use artura, one artwork a day with its story, zooming into the details you'd miss » (fiche App Store d'Artura, migration 0846). Sa pub (Brainmaxx) et ses phrases sur les médicaments ne viennent jamais chez nous. Images : IRM, tennis de table, pain et chorale en Seedream (images/photos). · 01/12 : la slide Atala devient une slide Calyra (« eating healthier », angle « manger plus sain, comprendre son assiette et ses nutriments » demandé par Adrien, photo de repas de la banque, cta Calyra A).",
  "banque": {
   "images/banque/tableau.jpg": "41d463bd-b6a4-4327-94a8-4141922850f5",
-  "images/banque/repas-001.jpg": "15a117f4-4f24-4032-8cff-6c908129465a"
+  "images/banque/repas-009.jpg": "0e528bec-c7d6-461d-97dc-2fc6b85b911b"
  },
  "slides": [
   {
@@ -170,72 +170,18 @@
   },
   {
    "type": "calyra",
-   "photo": "images/banque/repas-001.jpg",
+   "photo": "images/banque/repas-009.jpg",
    "cadrage": {
     "y": 0.5
    },
    "en": {
-    "nom": "cooking your own meals",
-    "accroche": "a hobby you can _eat_ at the end",
+    "nom": "eating healthier",
+    "accroche": "understand _what's on_ your plate",
     "colonne": [
-     "a recipe is a list of tiny steps with a reward at the end, and your hands stay busy the whole time",
-     "_pro tip_: i snap my plate with the calyra app and it estimates the calories and macros"
+     "a brain that hates vague goals does better with clear ones: more protein, more color, fewer empty calories",
+     "_pro tip_: i snap my plate with the calyra app and it breaks down the calories, protein, carbs and fat"
     ],
-    "chute": "start with one dinner a week you'd normally order"
-   },
-   "de": {
-    "nom": "selbst kochen",
-    "accroche": "ein hobby, das man am ende _essen_ kann",
-    "colonne": [
-     "ein rezept ist eine liste kleiner schritte mit belohnung am ende, und die hände sind die ganze zeit beschäftigt",
-     "_pro tipp_: ich fotografiere meinen teller mit der calyra-app, sie schätzt kalorien und makros"
-    ],
-    "chute": "starte mit einem abendessen pro woche, das du sonst bestellst"
-   },
-   "bg": {
-    "nom": "да си готвиш сам",
-    "accroche": "хоби, което накрая _изяждаш_",
-    "colonne": [
-     "рецептата е списък от малки стъпки с награда накрая, а ръцете ти са заети през цялото време",
-     "_съвет_: снимам чинията си с приложението calyra и то оценява калориите и макросите"
-    ],
-    "chute": "започни с една вечеря седмично, която иначе би поръчал"
-   },
-   "ro": {
-    "nom": "să-ți gătești singur mesele",
-    "accroche": "un hobby pe care îl _mănânci_ la final",
-    "colonne": [
-     "o rețetă e o listă de pași mici cu o recompensă la final, iar mâinile îți stau ocupate tot timpul",
-     "_sfat_: îmi fotografiez farfuria cu aplicația calyra și ea estimează caloriile și macro-urile"
-    ],
-    "chute": "începe cu o cină pe săptămână pe care altfel ai comanda-o"
-   },
-   "hu": {
-    "nom": "saját főzés",
-    "accroche": "egy hobbi, amit a végén _megeszel_",
-    "colonne": [
-     "a recept apró lépések listája, a végén jutalommal, és a kezed végig el van foglalva",
-     "_pro tip_: lefotózom a tányérom a calyra alkalmazással, és megbecsüli a kalóriákat és a makrókat"
-    ],
-    "chute": "kezdd heti egy vacsorával, amit amúgy rendelnél"
-   },
-   "sr": {
-    "nom": "kuvanje svojih obroka",
-    "accroche": "hobi koji na kraju _pojedeš_",
-    "colonne": [
-     "recept je spisak malih koraka sa nagradom na kraju, a ruke su ti zauzete sve vreme",
-     "_pro tip_: slikam tanjir aplikacijom calyra i ona proceni kalorije i makroe"
-    ],
-    "chute": "počni sa jednom večerom nedeljno koju bi inače naručio"
-   },
-   "pt-BR": {
-    "nom": "cozinhar suas refeições",
-    "accroche": "um hobby que você _come_ no final",
-    "colonne": [
-     "uma receita é uma lista de passos pequenos com recompensa no final, e suas mãos ficam ocupadas o tempo todo",
-     "_dica_: eu fotografo meu prato com o app calyra e ele estima as calorias e os macros"
-    ],
-    "chute": "comece com um jantar por semana que você pediria"
+    "chute": "start by adding one vegetable to every dinner"
    }
   },
   {

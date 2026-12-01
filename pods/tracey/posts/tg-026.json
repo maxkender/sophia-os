@@ -234,6 +234,42 @@
      "_dica_: o app calyra estima as calorias e a proteína a partir de uma foto do meu prato"
     ],
     "chute": "batata, verdes e frango num prato só"
+   },
+   "fr": {
+    "nom": "un dîner calme et tard",
+    "accroche": "finis la journée _à table_",
+    "colonne": [
+     "manger lentement sans écran dit à ton cerveau que la journée est vraiment finie",
+     "_petite astuce_: l'appli calyra estime calories et protéines avec une photo de mon assiette"
+    ],
+    "chute": "pommes de terre, légumes verts et poulet, une assiette"
+   },
+   "it": {
+    "nom": "una cena tarda e calma",
+    "accroche": "chiudi la giornata _a tavola_",
+    "colonne": [
+     "mangiare piano senza schermo dice al cervello che la giornata è davvero finita",
+     "_piccolo consiglio_: l'app calyra stima calorie e proteine da una foto del mio piatto"
+    ],
+    "chute": "patate, verdure e pollo in un solo piatto"
+   },
+   "es-419": {
+    "nom": "una cena tranquila tarde",
+    "accroche": "cierra el día _en la mesa_",
+    "colonne": [
+     "comer despacio sin pantalla le dice a tu cerebro que el día de verdad terminó",
+     "_tip extra_: la app calyra estima las calorías y la proteína con una foto de mi plato"
+    ],
+    "chute": "papas, verduras y pollo en un solo plato"
+   },
+   "el": {
+    "nom": "ήρεμο αργό δείπνο",
+    "accroche": "κλείσε τη μέρα _στο τραπέζι_",
+    "colonne": [
+     "αργό φαγητό χωρίς οθόνη λέει στον εγκέφαλο ότι η μέρα τελείωσε στ' αλήθεια",
+     "_μικρό tip_: η εφαρμογή calyra εκτιμά θερμίδες και πρωτεΐνη από μία φωτό του πιάτου μου"
+    ],
+    "chute": "πατάτες, χόρτα και κοτόπουλο σε ένα πιάτο"
    }
   },
   {

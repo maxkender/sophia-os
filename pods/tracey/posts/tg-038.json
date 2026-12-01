@@ -290,6 +290,42 @@
      "_dica_: o app calyra estima as calorias e a proteína a partir de uma foto do meu prato"
     ],
     "chute": "escreva cinco jantares, compre uma vez, pronto"
+   },
+   "fr": {
+    "nom": "prévoir les repas",
+    "accroche": "le dimanche, _jour du menu_",
+    "colonne": [
+     "choisir tes repas une fois retire toute une catégorie de choix des jours chargés",
+     "_petite astuce_: l'appli calyra estime calories et protéines avec une photo de mon assiette"
+    ],
+    "chute": "écris cinq dîners, une seule course, terminé"
+   },
+   "it": {
+    "nom": "pianificare i pasti",
+    "accroche": "la domenica è _il giorno del menu_",
+    "colonne": [
+     "decidere i pasti una volta toglie un'intera categoria di scelte dai giorni pieni",
+     "_piccolo consiglio_: l'app calyra stima calorie e proteine da una foto del mio piatto"
+    ],
+    "chute": "scrivi cinque cene, una spesa sola, fatto"
+   },
+   "es-419": {
+    "nom": "planear las comidas",
+    "accroche": "el domingo es _día de menú_",
+    "colonne": [
+     "decidir tus comidas una vez quita una categoría entera de decisiones en los días llenos",
+     "_tip extra_: la app calyra estima las calorías y la proteína con una foto de mi plato"
+    ],
+    "chute": "escribe cinco cenas, compra una vez, listo"
+   },
+   "el": {
+    "nom": "σχεδιάζω τα γεύματα",
+    "accroche": "η κυριακή είναι _μέρα μενού_",
+    "colonne": [
+     "να αποφασίσεις τα γεύματα μία φορά βγάζει μια ολόκληρη κατηγορία επιλογών από τις γεμάτες μέρες",
+     "_μικρό tip_: η εφαρμογή calyra εκτιμά θερμίδες και πρωτεΐνη από μία φωτό του πιάτου μου"
+    ],
+    "chute": "γράψε πέντε δείπνα, ψώνισε μία φορά, τέλος"
    }
   },
   {

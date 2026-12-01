@@ -36,7 +36,7 @@
   "titre": "original sound",
   "url": "https://www.tiktok.com/music/original-sound-7695559841083427592"
  },
- "notes": "Preuve : « 10/10 sports that actually work if you have adhd » de @traceygreen589 (169,2 k vues, 18/11), même gabarit. Slide 3 « running » : logo d'Atala sur une coureuse de dos en ville (banque, 9e587647), cta B. Slide 5 « a slow museum walk » (le jour de repos) : logo d'Artura sur une galerie de sculptures (banque, 9e64a088), cta B. Boxe, beach-volley et skate en Seedream. · 01/12 : la slide Atala devient une slide Calyra (#3, « eating like an athlete », photo de repas de la banque 05b85733, cta Calyra B).",
+ "notes": "Preuve : « 10/10 sports that actually work if you have adhd » de @traceygreen589 (169,2 k vues, 18/11), même gabarit. Slide 3 « running » : logo d'Atala sur une coureuse de dos en ville (banque, 9e587647), cta B. Slide 5 « a slow museum walk » (le jour de repos) : logo d'Artura sur une galerie de sculptures (banque, 9e64a088), cta B. Boxe, beach-volley et skate en Seedream. · 01/12 : la slide Atala devient une slide Calyra (« fueling your body right », angle « manger plus sain, comprendre son assiette et ses nutriments » demandé par Adrien, photo de repas de la banque, cta Calyra A).",
  "banque": {
   "images/banque/sculptures.jpg": "9e64a088-5b72-4ea3-9318-30f7ce4b1c9b",
   "images/banque/repas-004.jpg": "05b85733-f7a7-4670-8205-cc4bb4a1dc77"
@@ -192,67 +192,13 @@
     "y": 0.5
    },
    "en": {
-    "nom": "eating like an athlete",
-    "accroche": "the sport that happens _in the kitchen_",
+    "nom": "fueling your body right",
+    "accroche": "the sport _starts on_ your plate",
     "colonne": [
-     "training feels easier when your body actually got fuel, and protein is the part most of us forget",
-     "_pro tip_: the calyra app estimates the calories and protein from one photo of my plate"
+     "training feels easier with enough protein and carbs, and most of us have no idea how much we really eat",
+     "_pro tip_: i snap my plate with the calyra app and it breaks down the calories, protein, carbs and fat"
     ],
     "chute": "aim for a palm of protein at every meal"
-   },
-   "de": {
-    "nom": "essen wie ein athlet",
-    "accroche": "der sport, der _in der küche_ passiert",
-    "colonne": [
-     "training fällt leichter, wenn dein körper wirklich energie bekommt, und protein vergessen die meisten",
-     "_pro tipp_: die calyra-app schätzt kalorien und protein aus einem foto meines tellers"
-    ],
-    "chute": "eine handfläche protein zu jeder mahlzeit"
-   },
-   "bg": {
-    "nom": "да ядеш като атлет",
-    "accroche": "спортът, който се случва _в кухнята_",
-    "colonne": [
-     "тренировката е по-лесна, когато тялото ти има гориво, а протеинът е това, което повечето забравяме",
-     "_съвет_: приложението calyra оценява калориите и протеина от една снимка на чинията ми"
-    ],
-    "chute": "стреми се към една длан протеин на всяко хранене"
-   },
-   "ro": {
-    "nom": "să mănânci ca un sportiv",
-    "accroche": "sportul care se face _în bucătărie_",
-    "colonne": [
-     "antrenamentul e mai ușor când corpul are combustibil, iar proteina e partea pe care o uităm",
-     "_sfat_: aplicația calyra estimează caloriile și proteinele dintr-o poză a farfuriei mele"
-    ],
-    "chute": "țintește o palmă de proteină la fiecare masă"
-   },
-   "hu": {
-    "nom": "sportolóként enni",
-    "accroche": "a sport, ami _a konyhában_ zajlik",
-    "colonne": [
-     "az edzés könnyebb, ha a tested tényleg kap üzemanyagot, és a fehérjét felejtjük el a legtöbbször",
-     "_pro tip_: a calyra alkalmazás egy fotóból megbecsüli a tányérom kalóriáit és fehérjéjét"
-    ],
-    "chute": "minden étkezéshez egy tenyérnyi fehérje"
-   },
-   "sr": {
-    "nom": "jesti kao sportista",
-    "accroche": "sport koji se dešava _u kuhinji_",
-    "colonne": [
-     "trening je lakši kad telo zaista dobije gorivo, a proteine najčešće zaboravimo",
-     "_pro tip_: aplikacija calyra proceni kalorije i proteine iz jedne slike mog tanjira"
-    ],
-    "chute": "dlan proteina uz svaki obrok"
-   },
-   "pt-BR": {
-    "nom": "comer como atleta",
-    "accroche": "o esporte que acontece _na cozinha_",
-    "colonne": [
-     "treinar fica mais fácil quando o corpo recebe combustível, e a proteína é o que mais esquecemos",
-     "_dica_: o app calyra estima as calorias e a proteína a partir de uma foto do meu prato"
-    ],
-    "chute": "uma palma de proteína em cada refeição"
    }
   },
   {

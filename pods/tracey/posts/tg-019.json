@@ -418,6 +418,42 @@
      "_dica_: eu fotografo meu prato com o app calyra e ele estima as calorias e os macros"
     ],
     "chute": "batata e vagem no forno, 40 minutos"
+   },
+   "fr": {
+    "nom": "un dîner maison lent",
+    "accroche": "le meilleur plan _jour de pluie_",
+    "colonne": [
+     "rôtir un plat prend une heure mais presque aucun effort, et l'odeur rend la maison calme",
+     "_petite astuce_: je photographie mon assiette avec l'appli calyra, elle estime calories et macros"
+    ],
+    "chute": "pommes de terre et haricots verts au four, 40 minutes"
+   },
+   "it": {
+    "nom": "una cena lenta fatta in casa",
+    "accroche": "il piano perfetto _quando piove_",
+    "colonne": [
+     "arrostire richiede un'ora ma quasi nessuno sforzo, e il profumo rende la casa calma",
+     "_piccolo consiglio_: fotografo il piatto con l'app calyra e lei stima calorie e macro"
+    ],
+    "chute": "patate e fagiolini in forno, 40 minuti"
+   },
+   "es-419": {
+    "nom": "una cena casera lenta",
+    "accroche": "el mejor plan _para un día lluvioso_",
+    "colonne": [
+     "hornear algo toma una hora pero casi nada de esfuerzo, y el olor calma la casa",
+     "_tip extra_: le tomo foto a mi plato con la app calyra y estima las calorías y los macros"
+    ],
+    "chute": "papas y ejotes al horno, 40 minutos"
+   },
+   "el": {
+    "nom": "αργό σπιτικό δείπνο",
+    "accroche": "το καλύτερο πλάνο _για βροχερή μέρα_",
+    "colonne": [
+     "το ψήσιμο θέλει μια ώρα αλλά σχεδόν καμία προσπάθεια, και η μυρωδιά ηρεμεί το σπίτι",
+     "_μικρό tip_: φωτογραφίζω το πιάτο μου με την εφαρμογή calyra και εκτιμά θερμίδες και μακρο"
+    ],
+    "chute": "πατάτες και φασολάκια στον φούρνο, 40 λεπτά"
    }
   },
   {

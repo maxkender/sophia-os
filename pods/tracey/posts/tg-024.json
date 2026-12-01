@@ -418,6 +418,42 @@
      "_dica_: o app calyra estima as calorias e a proteína a partir de uma foto do meu prato"
     ],
     "chute": "arroz no micro-ondas, frango na frigideira, pronto"
+   },
+   "fr": {
+    "nom": "un dîner en 15 minutes",
+    "accroche": "plus rapide que _la livraison_",
+    "colonne": [
+     "après le travail ton cerveau n'en peut plus de décider, un plat fétiche enlève la dernière décision",
+     "_petite astuce_: l'appli calyra estime calories et protéines avec une photo de mon assiette"
+    ],
+    "chute": "riz au micro-ondes, poulet à la poêle, c'est prêt"
+   },
+   "it": {
+    "nom": "una cena in 15 minuti",
+    "accroche": "più veloce _della consegna_",
+    "colonne": [
+     "dopo il lavoro il cervello è stanco di decidere, un piatto fisso toglie l'ultima scelta",
+     "_piccolo consiglio_: l'app calyra stima calorie e proteine da una foto del mio piatto"
+    ],
+    "chute": "riso nel microonde, pollo in padella, fatto"
+   },
+   "es-419": {
+    "nom": "una cena de 15 minutos",
+    "accroche": "más rápida _que el delivery_",
+    "colonne": [
+     "después del trabajo tu cerebro ya no quiere decidir, y una comida fija quita la última decisión",
+     "_tip extra_: la app calyra estima las calorías y la proteína con una foto de mi plato"
+    ],
+    "chute": "arroz al micro, pollo a la sartén, listo"
+   },
+   "el": {
+    "nom": "δείπνο σε 15 λεπτά",
+    "accroche": "πιο γρήγορο _από το delivery_",
+    "colonne": [
+     "μετά τη δουλειά ο εγκέφαλος βαρέθηκε τις αποφάσεις, ένα σταθερό φαγητό σβήνει την τελευταία",
+     "_μικρό tip_: η εφαρμογή calyra εκτιμά θερμίδες και πρωτεΐνη από μία φωτό του πιάτου μου"
+    ],
+    "chute": "ρύζι στα μικροκύματα, κοτόπουλο στο τηγάνι, έτοιμο"
    }
   },
   {

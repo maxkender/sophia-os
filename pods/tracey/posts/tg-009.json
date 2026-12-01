@@ -32,7 +32,7 @@
  "notes": "Full test (pas de post source) : « 10/10 hobbies to replace scrolling if you have adhd », une accroche jamais faite chez nous, au format « 10/10 … if you have adhd » de @traceygreen589 (sa famille à 705 k, 532 k, 169 k). Slide Atala sur une photo de course de la banque (1566b9ba), slide Artura sur un tableau ou un musée de la banque (603c3a70), cta A pour les deux. Les autres loisirs en Seedream. · 01/12 : la slide Atala devient une slide Calyra (#5, « photographing your meals », photo de repas de la banque 0e528bec, cta Calyra A).",
  "banque": {
   "images/banque/a-bal.jpg": "603c3a70-3146-449e-83a1-56f728f5cffb",
-  "images/banque/repas-009.jpg": "0e528bec-c7d6-461d-97dc-2fc6b85b911b"
+  "images/banque/repas-001.jpg": "15a117f4-4f24-4032-8cff-6c908129465a"
  },
  "slides": [
   {
@@ -352,7 +352,7 @@
   },
   {
    "type": "calyra",
-   "photo": "images/banque/repas-009.jpg",
+   "photo": "images/banque/repas-001.jpg",
    "cadrage": {
     "y": 0.5
    },
@@ -418,6 +418,42 @@
      "_dica_: eu fotografo meu prato com o app calyra e ele estima as calorias e os macros"
     ],
     "chute": "fotografe todo prato por uma semana e depois reveja"
+   },
+   "fr": {
+    "nom": "photographier ses repas",
+    "accroche": "ta galerie, mais _utile_",
+    "colonne": [
+     "le même petit shoot que le scroll, sauf que là tu apprends un truc sur ta journée",
+     "_petite astuce_: je photographie mon assiette avec l'appli calyra, elle estime calories et macros"
+    ],
+    "chute": "photographie chaque assiette une semaine, puis regarde"
+   },
+   "it": {
+    "nom": "fotografare i pasti",
+    "accroche": "il rullino, ma _utile_",
+    "colonne": [
+     "la stessa piccola scarica dello scroll, solo che impari qualcosa sulla tua giornata",
+     "_piccolo consiglio_: fotografo il piatto con l'app calyra e lei stima calorie e macro"
+    ],
+    "chute": "fotografa ogni piatto per una settimana, poi riguarda"
+   },
+   "es-419": {
+    "nom": "fotografiar tus comidas",
+    "accroche": "tu galería, pero _útil_",
+    "colonne": [
+     "es el mismo golpe rápido del scroll, pero ahora aprendes algo de tu día",
+     "_tip extra_: le tomo foto a mi plato con la app calyra y estima las calorías y los macros"
+    ],
+    "chute": "fotografía cada plato una semana y luego revisa"
+   },
+   "el": {
+    "nom": "φωτογραφίζω τα γεύματα",
+    "accroche": "η γκαλερί σου, αλλά _χρήσιμη_",
+    "colonne": [
+     "το ίδιο γρήγορο χτύπημα με το scroll, μόνο που μαθαίνεις κάτι για τη μέρα σου",
+     "_μικρό tip_: φωτογραφίζω το πιάτο μου με την εφαρμογή calyra και εκτιμά θερμίδες και μακρο"
+    ],
+    "chute": "φωτογράφιζε κάθε πιάτο μια εβδομάδα, μετά δες"
    }
   },
   {

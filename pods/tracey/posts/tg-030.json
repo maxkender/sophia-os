@@ -542,6 +542,42 @@
      "_dica_: o app calyra estima as calorias e a proteína a partir de uma foto do meu prato"
     ],
     "chute": "uma assadeira de carne, uma de legumes, uma panela de grãos"
+   },
+   "fr": {
+    "nom": "le meal prep du dimanche",
+    "accroche": "cuisine une fois, _mange toute la semaine_",
+    "colonne": [
+     "une fournée le dimanche, c'est cinq décisions en moins les jours où ton cerveau est déjà fatigué",
+     "_petite astuce_: l'appli calyra estime calories et protéines avec une photo de mon assiette"
+    ],
+    "chute": "une plaque de viande, une de légumes, une casserole de riz"
+   },
+   "it": {
+    "nom": "meal prep della domenica",
+    "accroche": "cucina una volta, _mangia tutta la settimana_",
+    "colonne": [
+     "una domenica ai fornelli vuol dire cinque scelte in meno nei giorni in cui sei già stanca",
+     "_piccolo consiglio_: l'app calyra stima calorie e proteine da una foto del mio piatto"
+    ],
+    "chute": "una teglia di carne, una di verdure, una pentola di riso"
+   },
+   "es-419": {
+    "nom": "meal prep del domingo",
+    "accroche": "cocina una vez, _come toda la semana_",
+    "colonne": [
+     "una tanda el domingo son cinco decisiones menos en los días en que tu cerebro ya está cansado",
+     "_tip extra_: la app calyra estima las calorías y la proteína con una foto de mi plato"
+    ],
+    "chute": "una charola de carne, una de verduras, una olla de arroz"
+   },
+   "el": {
+    "nom": "meal prep της κυριακής",
+    "accroche": "μαγείρεψε μία φορά, _φάε όλη την εβδομάδα_",
+    "colonne": [
+     "μια κυριακάτικη παρτίδα είναι πέντε αποφάσεις λιγότερες τις μέρες που είσαι ήδη κουρασμένη",
+     "_μικρό tip_: η εφαρμογή calyra εκτιμά θερμίδες και πρωτεΐνη από μία φωτό του πιάτου μου"
+    ],
+    "chute": "ένα ταψί κρέας, ένα λαχανικά, μια κατσαρόλα ρύζι"
    }
   },
   {

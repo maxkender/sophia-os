@@ -36,7 +36,7 @@
   "titre": "original sound",
   "url": "https://www.tiktok.com/music/original-sound-7695559841083427592"
  },
- "notes": "Preuve : « 10/10 niche hobbies that actually work if you have adhd » de @traceygreen589 (532,1 k vues, 21/11), même gabarit. Slide 3 « one painting a week » : logo d'Artura sur un grand tableau de musée vu par des silhouettes (banque, 1053aed0), cta A. Slide 5 « running at sunrise » : logo d'Atala sur une coureuse de dos (banque, 1ce9dee9), cta A. Reliure, ornithologie et tir à l'arc en Seedream. · 01/12 : la slide Atala devient une slide Calyra (#5, « rating your own plates », photo de repas de la banque 01cc209e, cta Calyra A).",
+ "notes": "Preuve : « 10/10 niche hobbies that actually work if you have adhd » de @traceygreen589 (532,1 k vues, 21/11), même gabarit. Slide 3 « one painting a week » : logo d'Artura sur un grand tableau de musée vu par des silhouettes (banque, 1053aed0), cta A. Slide 5 « running at sunrise » : logo d'Atala sur une coureuse de dos (banque, 1ce9dee9), cta A. Reliure, ornithologie et tir à l'arc en Seedream. · 01/12 : la slide Atala devient une slide Calyra (« decoding your plate », angle « manger plus sain, comprendre son assiette et ses nutriments » demandé par Adrien, photo de repas de la banque, cta Calyra B).",
  "banque": {
   "images/banque/grand-tableau.jpg": "1053aed0-74d2-4875-91e3-062942b21709",
   "images/banque/repas-003.jpg": "01cc209e-9d97-45c1-918c-7f9ca3c30c27"
@@ -393,67 +393,13 @@
     "y": 0.5
    },
    "en": {
-    "nom": "rating your own plates",
-    "accroche": "every meal gets a _score_",
+    "nom": "decoding your plate",
+    "accroche": "every meal is a _tiny puzzle_",
     "colonne": [
-     "turning dinner into a little experiment gives a bored brain something new to check every day",
-     "_pro tip_: i snap my plate with the calyra app and it estimates the calories and macros"
+     "guessing the protein, carbs and fat in a meal is a weirdly fun game that teaches you what you actually eat",
+     "_pro tip_: the calyra app shows me the nutrients on my plate from one photo"
     ],
-    "chute": "one photo per meal, no rules, just look at it at night"
-   },
-   "de": {
-    "nom": "die eigenen teller bewerten",
-    "accroche": "jede mahlzeit bekommt _eine note_",
-    "colonne": [
-     "aus dem abendessen ein kleines experiment zu machen gibt einem gelangweilten gehirn jeden tag etwas neues",
-     "_pro tipp_: ich fotografiere meinen teller mit der calyra-app, sie schätzt kalorien und makros"
-    ],
-    "chute": "ein foto pro mahlzeit, keine regeln, abends anschauen"
-   },
-   "bg": {
-    "nom": "да оценяваш чиниите си",
-    "accroche": "всяко ядене получава _оценка_",
-    "colonne": [
-     "когато вечерята стане малък експеримент, отегченият мозък има нещо ново за проверка всеки ден",
-     "_съвет_: снимам чинията си с приложението calyra и то оценява калориите и макросите"
-    ],
-    "chute": "по една снимка на ядене, без правила, разгледай ги вечер"
-   },
-   "ro": {
-    "nom": "să-ți notezi farfuriile",
-    "accroche": "fiecare masă primește _o notă_",
-    "colonne": [
-     "când cina devine un mic experiment, un creier plictisit are ceva nou de verificat în fiecare zi",
-     "_sfat_: îmi fotografiez farfuria cu aplicația calyra și ea estimează caloriile și macro-urile"
-    ],
-    "chute": "o poză la fiecare masă, fără reguli, te uiți seara"
-   },
-   "hu": {
-    "nom": "a saját tányérjaid értékelése",
-    "accroche": "minden étel kap egy _pontszámot_",
-    "colonne": [
-     "ha a vacsora kis kísérlet lesz, az unatkozó agy minden nap talál valami újat",
-     "_pro tip_: lefotózom a tányérom a calyra alkalmazással, és megbecsüli a kalóriákat és a makrókat"
-    ],
-    "chute": "étkezésenként egy fotó, szabályok nélkül, este nézd meg"
-   },
-   "sr": {
-    "nom": "ocenjivanje svojih tanjira",
-    "accroche": "svaki obrok dobija _ocenu_",
-    "colonne": [
-     "kad večera postane mali eksperiment, mozak koji se brzo dosađuje svaki dan ima nešto novo",
-     "_pro tip_: slikam tanjir aplikacijom calyra i ona proceni kalorije i makroe"
-    ],
-    "chute": "jedna slika po obroku, bez pravila, pogledaj ih uveče"
-   },
-   "pt-BR": {
-    "nom": "dar nota aos seus pratos",
-    "accroche": "toda refeição ganha uma _nota_",
-    "colonne": [
-     "transformar o jantar num experimento dá ao cérebro entediado algo novo todo dia",
-     "_dica_: eu fotografo meu prato com o app calyra e ele estima as calorias e os macros"
-    ],
-    "chute": "uma foto por refeição, sem regras, olhe à noite"
+    "chute": "guess first, then check, every meal for a week"
    }
   },
   {

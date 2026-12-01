@@ -234,6 +234,42 @@
      "_dica_: o app calyra estima as calorias e a proteína a partir de uma foto do meu prato"
     ],
     "chute": "iogurte grego, frutas vermelhas, chia, em dois minutos"
+   },
+   "fr": {
+    "nom": "un petit-déj protéiné",
+    "accroche": "un matin _sans coup de barre_",
+    "colonne": [
+     "des protéines tôt te calent plus longtemps, tu ne tiens pas au café et à la volonté jusqu'à midi",
+     "_petite astuce_: l'appli calyra estime calories et protéines avec une photo de mon assiette"
+    ],
+    "chute": "yaourt grec, fruits rouges, chia, prêt en deux minutes"
+   },
+   "it": {
+    "nom": "una colazione proteica",
+    "accroche": "una mattina _senza crollo_",
+    "colonne": [
+     "le proteine presto ti saziano più a lungo, non vai avanti a caffè e forza di volontà fino a pranzo",
+     "_piccolo consiglio_: l'app calyra stima calorie e proteine da una foto del mio piatto"
+    ],
+    "chute": "yogurt greco, frutti rossi, chia, pronto in due minuti"
+   },
+   "es-419": {
+    "nom": "un desayuno con proteína",
+    "accroche": "una mañana _sin bajón_",
+    "colonne": [
+     "la proteína temprano te llena más tiempo, así no llegas al mediodía a puro café y fuerza de voluntad",
+     "_tip extra_: la app calyra estima las calorías y la proteína con una foto de mi plato"
+    ],
+    "chute": "yogur griego, frutos rojos y chía en dos minutos"
+   },
+   "el": {
+    "nom": "πρωινό με πρωτεΐνη",
+    "accroche": "ένα πρωί _χωρίς πτώση_",
+    "colonne": [
+     "η πρωτεΐνη νωρίς σε χορταίνει πιο πολύ, δεν βγάζεις το μεσημέρι με καφέ και θέληση",
+     "_μικρό tip_: η εφαρμογή calyra εκτιμά θερμίδες και πρωτεΐνη από μία φωτό του πιάτου μου"
+    ],
+    "chute": "γιαούρτι, μούρα, chia, έτοιμο σε δύο λεπτά"
    }
   },
   {

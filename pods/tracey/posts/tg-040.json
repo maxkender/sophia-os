@@ -290,6 +290,42 @@
      "_dica_: o app calyra estima as calorias e a proteína a partir de uma foto do meu prato"
     ],
     "chute": "celular em outro cômodo, coma devagar, sinta o sabor"
+   },
+   "fr": {
+    "nom": "manger sans écran",
+    "accroche": "juste toi et _ton bol_",
+    "colonne": [
+     "un repas sans rien d'autre, c'est dix minutes de repos que ton cerveau n'a presque jamais",
+     "_petite astuce_: l'appli calyra estime calories et protéines avec une photo de mon assiette"
+    ],
+    "chute": "téléphone dans une autre pièce, mange lentement"
+   },
+   "it": {
+    "nom": "mangiare senza schermo",
+    "accroche": "solo tu e _la tua ciotola_",
+    "colonne": [
+     "un pasto senza input sono dieci minuti di riposo che il cervello non ha quasi mai",
+     "_piccolo consiglio_: l'app calyra stima calorie e proteine da una foto del mio piatto"
+    ],
+    "chute": "telefono in un'altra stanza, mangia piano"
+   },
+   "es-419": {
+    "nom": "comer sin pantalla",
+    "accroche": "solo tú y _tu tazón_",
+    "colonne": [
+     "una comida sin estímulos son diez minutos de descanso que tu cerebro casi nunca tiene",
+     "_tip extra_: la app calyra estima las calorías y la proteína con una foto de mi plato"
+    ],
+    "chute": "el celular en otro cuarto, come despacio"
+   },
+   "el": {
+    "nom": "φαγητό χωρίς οθόνη",
+    "accroche": "μόνο εσύ και _το μπολ σου_",
+    "colonne": [
+     "ένα γεύμα χωρίς ερεθίσματα είναι δέκα λεπτά ξεκούρασης που ο εγκέφαλος σχεδόν ποτέ δεν έχει",
+     "_μικρό tip_: η εφαρμογή calyra εκτιμά θερμίδες και πρωτεΐνη από μία φωτό του πιάτου μου"
+    ],
+    "chute": "το κινητό σε άλλο δωμάτιο, φάε αργά"
    }
   },
   {

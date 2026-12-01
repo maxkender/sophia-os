@@ -34,7 +34,7 @@
   "titre": "original sound",
   "url": "https://www.tiktok.com/music/original-sound-7695559841083427592"
  },
- "notes": "Preuve : « 10/10 hobbies for adhd brains that aren't the gym » de @traceygreen589 (142,1 k vues, 21/11), même gabarit. Slide 3 « learning to look at art » : logo d'Artura sur une galerie sombre avec trois tableaux (banque, 03059ce2), cta A. Slide 5 « running on the beach » : logo d'Atala sur une coureuse de dos au coucher du soleil (banque, 3845bb15), cta A. Salsa, kayak et jardinage en Seedream. · 01/12 : la slide Atala devient une slide Calyra (#5, « meal prep », photo de repas de la banque 4eb536a4, cta Calyra A).",
+ "notes": "Preuve : « 10/10 hobbies for adhd brains that aren't the gym » de @traceygreen589 (142,1 k vues, 21/11), même gabarit. Slide 3 « learning to look at art » : logo d'Artura sur une galerie sombre avec trois tableaux (banque, 03059ce2), cta A. Slide 5 « running on the beach » : logo d'Atala sur une coureuse de dos au coucher du soleil (banque, 3845bb15), cta A. Salsa, kayak et jardinage en Seedream. · 01/12 : la slide Atala devient une slide Calyra (« learning nutrition », angle « manger plus sain, comprendre son assiette et ses nutriments » demandé par Adrien, photo de repas de la banque, cta Calyra B).",
  "banque": {
   "images/banque/galerie.jpg": "03059ce2-fdd8-4e1f-b9ff-981d791c2523",
   "images/banque/repas-005.jpg": "4eb536a4-6993-4c36-8dba-d741112a99b1"
@@ -362,67 +362,13 @@
     "y": 0.5
    },
    "en": {
-    "nom": "meal prep",
-    "accroche": "the gym for your _sunday afternoon_",
+    "nom": "learning nutrition",
+    "accroche": "the healthy habit that _isn't the gym_",
     "colonne": [
-     "cooking three meals at once kills the daily decision, and fewer decisions means less overwhelm",
-     "_pro tip_: i snap my plate with the calyra app and it estimates the calories and macros"
+     "knowing which nutrients are on your plate changes how you feel more than one extra workout",
+     "_pro tip_: the calyra app shows me the nutrients on my plate from one photo"
     ],
-    "chute": "two proteins, two carbs, a tray of vegetables"
-   },
-   "de": {
-    "nom": "meal prep",
-    "accroche": "das gym für deinen _sonntag nachmittag_",
-    "colonne": [
-     "drei mahlzeiten auf einmal kochen spart die tägliche entscheidung, und weniger entscheidungen heißt weniger stress",
-     "_pro tipp_: ich fotografiere meinen teller mit der calyra-app, sie schätzt kalorien und makros"
-    ],
-    "chute": "zwei proteine, zwei beilagen, ein blech gemüse"
-   },
-   "bg": {
-    "nom": "meal prep",
-    "accroche": "фитнесът за _неделния следобед_",
-    "colonne": [
-     "три ястия наведнъж махат ежедневното решение, а по-малко решения значи по-малко претоварване",
-     "_съвет_: снимам чинията си с приложението calyra и то оценява калориите и макросите"
-    ],
-    "chute": "два протеина, две гарнитури и тава със зеленчуци"
-   },
-   "ro": {
-    "nom": "meal prep",
-    "accroche": "sala ta de _duminică după-amiaza_",
-    "colonne": [
-     "trei mese gătite deodată elimină decizia zilnică, iar mai puține decizii înseamnă mai puțin stres",
-     "_sfat_: îmi fotografiez farfuria cu aplicația calyra și ea estimează caloriile și macro-urile"
-    ],
-    "chute": "două proteine, doi carbohidrați, o tavă de legume"
-   },
-   "hu": {
-    "nom": "meal prep",
-    "accroche": "edzőterem a _vasárnap délutánodnak_",
-    "colonne": [
-     "ha egyszerre három ételt főzöl, eltűnik a napi döntés, és kevesebb döntés kevesebb stressz",
-     "_pro tip_: lefotózom a tányérom a calyra alkalmazással, és megbecsüli a kalóriákat és a makrókat"
-    ],
-    "chute": "két fehérje, két szénhidrát, egy tepsi zöldség"
-   },
-   "sr": {
-    "nom": "meal prep",
-    "accroche": "teretana za tvoje _nedeljno popodne_",
-    "colonne": [
-     "kad skuvaš tri obroka odjednom, nestaje svakodnevna odluka, a manje odluka znači manje stresa",
-     "_pro tip_: slikam tanjir aplikacijom calyra i ona proceni kalorije i makroe"
-    ],
-    "chute": "dva proteina, dva ugljena hidrata, pleh povrća"
-   },
-   "pt-BR": {
-    "nom": "meal prep",
-    "accroche": "a academia do seu _domingo à tarde_",
-    "colonne": [
-     "cozinhar três refeições de uma vez acaba com a decisão diária, e menos decisões é menos sobrecarga",
-     "_dica_: eu fotografo meu prato com o app calyra e ele estima as calorias e os macros"
-    ],
-    "chute": "duas proteínas, dois carboidratos, uma assadeira de legumes"
+    "chute": "notice which meals keep you full until the next one"
    }
   },
   {

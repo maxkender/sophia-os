@@ -295,6 +295,42 @@
      "_dica_: o app calyra estima as calorias e a proteína a partir de uma foto do meu prato"
     ],
     "chute": "até torrada com abacate e ovos conta"
+   },
+   "fr": {
+    "nom": "tu cuisines plus que tu commandes",
+    "accroche": "ta cuisine _est enfin à toi_",
+    "colonne": [
+     "tu as enfin la concentration pour suivre une recette, et tu sais ce que tu manges",
+     "_petite astuce_: l'appli calyra estime calories et protéines avec une photo de mon assiette"
+    ],
+    "chute": "même un avocado toast aux œufs compte"
+   },
+   "it": {
+    "nom": "cucini più di quanto ordini",
+    "accroche": "la cucina _è finalmente tua_",
+    "colonne": [
+     "finalmente hai la concentrazione per seguire una ricetta, e sai cosa stai mangiando",
+     "_piccolo consiglio_: l'app calyra stima calorie e proteine da una foto del mio piatto"
+    ],
+    "chute": "conta anche un avocado toast con le uova"
+   },
+   "es-419": {
+    "nom": "cocinas más de lo que pides",
+    "accroche": "tu cocina _se siente tuya_",
+    "colonne": [
+     "por fin tienes la concentración para seguir una receta, y sabes lo que estás comiendo",
+     "_tip extra_: la app calyra estima las calorías y la proteína con una foto de mi plato"
+    ],
+    "chute": "hasta un pan con aguacate y huevo cuenta"
+   },
+   "el": {
+    "nom": "μαγειρεύεις πιο πολύ απ' όσο παραγγέλνεις",
+    "accroche": "η κουζίνα _νιώθει δική σου_",
+    "colonne": [
+     "επιτέλους έχεις τη συγκέντρωση να ακολουθήσεις συνταγή, και ξέρεις τι τρως",
+     "_μικρό tip_: η εφαρμογή calyra εκτιμά θερμίδες και πρωτεΐνη από μία φωτό του πιάτου μου"
+    ],
+    "chute": "μετράει ακόμα και ένα avocado toast με αυγά"
    }
   },
   {

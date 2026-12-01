@@ -34,7 +34,7 @@
   "titre": "original sound",
   "url": "https://www.tiktok.com/music/original-sound-7695559841083427592"
  },
- "notes": "Preuve : « 10/10 habits to start if you have adhd » de @traceygreen589 (166,2 k vues, 13/11), même gabarit (une habitude par slide). Slide 3 « a run before your phone » : logo d'Atala sur une coureuse au loin dans un parc (banque, 1a7d7c63), cta B. Slide 5 « one painting before bed » : logo d'Artura sur une salle de musée claire (banque, 626fedeb), cta B. Téléphone, rangement et liste en Seedream. · 01/12 : la slide Atala devient une slide Calyra (#3, « a real breakfast », photo de repas de la banque 0583a995, cta Calyra B).",
+ "notes": "Preuve : « 10/10 habits to start if you have adhd » de @traceygreen589 (166,2 k vues, 13/11), même gabarit (une habitude par slide). Slide 3 « a run before your phone » : logo d'Atala sur une coureuse au loin dans un parc (banque, 1a7d7c63), cta B. Slide 5 « one painting before bed » : logo d'Artura sur une salle de musée claire (banque, 626fedeb), cta B. Téléphone, rangement et liste en Seedream. · 01/12 : la slide Atala devient une slide Calyra (« understanding your plate », angle « manger plus sain, comprendre son assiette et ses nutriments » demandé par Adrien, photo de repas de la banque, cta Calyra A).",
  "banque": {
   "images/banque/salle-claire.jpg": "626fedeb-1e3c-44b2-8f79-d0aa8a6a5652",
   "images/banque/repas-006.jpg": "0583a995-6532-4734-93d3-29a54a3a9859"
@@ -178,67 +178,13 @@
     "y": 0.5
    },
    "en": {
-    "nom": "a real breakfast",
-    "accroche": "eat _before_ you open your phone",
+    "nom": "understanding your plate",
+    "accroche": "know _what you_ eat",
     "colonne": [
-     "a steady breakfast keeps your energy from crashing at 11, which is when focus usually goes",
-     "_pro tip_: the calyra app estimates the calories and protein from one photo of my plate"
+     "a breakfast with protein and fiber keeps your energy steady, so your focus doesn't crash by mid-morning",
+     "_pro tip_: i snap my plate with the calyra app and it breaks down the calories, protein, carbs and fat"
     ],
-    "chute": "eggs, toast and fruit take under ten minutes"
-   },
-   "de": {
-    "nom": "ein echtes frühstück",
-    "accroche": "iss, _bevor_ du aufs handy schaust",
-    "colonne": [
-     "ein festes frühstück verhindert das energietief um 11, genau dann, wenn der fokus geht",
-     "_pro tipp_: die calyra-app schätzt kalorien und protein aus einem foto meines tellers"
-    ],
-    "chute": "eier, toast und obst dauern keine zehn minuten"
-   },
-   "bg": {
-    "nom": "истинска закуска",
-    "accroche": "яж, _преди_ да отвориш телефона",
-    "colonne": [
-     "стабилната закуска пази енергията ти от срив в 11, точно когато фокусът изчезва",
-     "_съвет_: приложението calyra оценява калориите и протеина от една снимка на чинията ми"
-    ],
-    "chute": "яйца, препечен хляб и плод са под десет минути"
-   },
-   "ro": {
-    "nom": "un mic dejun adevărat",
-    "accroche": "mănâncă _înainte_ să deschizi telefonul",
-    "colonne": [
-     "un mic dejun solid îți ține energia să nu cadă la 11, chiar când pleacă și concentrarea",
-     "_sfat_: aplicația calyra estimează caloriile și proteinele dintr-o poză a farfuriei mele"
-    ],
-    "chute": "ouă, pâine prăjită și fructe, sub zece minute"
-   },
-   "hu": {
-    "nom": "egy igazi reggeli",
-    "accroche": "egyél, _mielőtt_ megnyitod a telefont",
-    "colonne": [
-     "egy kiadós reggeli nem hagyja, hogy 11-kor leessen az energiád, amikor a fókusz is elmegy",
-     "_pro tip_: a calyra alkalmazás egy fotóból megbecsüli a tányérom kalóriáit és fehérjéjét"
-    ],
-    "chute": "tojás, pirítós és gyümölcs, tíz perc alatt"
-   },
-   "sr": {
-    "nom": "pravi doručak",
-    "accroche": "jedi _pre nego_ što otvoriš telefon",
-    "colonne": [
-     "stabilan doručak ne da energiji da padne u 11, kad obično ode i fokus",
-     "_pro tip_: aplikacija calyra proceni kalorije i proteine iz jedne slike mog tanjira"
-    ],
-    "chute": "jaja, tost i voće za manje od deset minuta"
-   },
-   "pt-BR": {
-    "nom": "um café de verdade",
-    "accroche": "coma _antes_ de abrir o celular",
-    "colonne": [
-     "um café da manhã firme evita a queda de energia às 11, quando o foco costuma ir embora",
-     "_dica_: o app calyra estima as calorias e a proteína a partir de uma foto do meu prato"
-    ],
-    "chute": "ovos, torrada e fruta em menos de dez minutos"
+    "chute": "eggs, whole grain toast and fruit take ten minutes"
    }
   },
   {

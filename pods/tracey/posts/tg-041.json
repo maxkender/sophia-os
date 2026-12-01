@@ -290,6 +290,42 @@
      "_dica_: eu fotografo meu prato com o app calyra e ele estima as calorias e os macros"
     ],
     "chute": "algo com proteína, carboidrato e fruta, antes do segundo café"
+   },
+   "fr": {
+    "nom": "un vrai repas",
+    "accroche": "le brouillard part _après manger_",
+    "colonne": [
+     "le brouillard, c'est souvent juste un ventre vide, et un repas avec des protéines rend l'énergie",
+     "_petite astuce_: je photographie mon assiette avec l'appli calyra, elle estime calories et macros"
+    ],
+    "chute": "protéines, féculents et un fruit, avant le deuxième café"
+   },
+   "it": {
+    "nom": "un pasto vero",
+    "accroche": "la nebbia sparisce _dopo mangiato_",
+    "colonne": [
+     "la nebbia mentale spesso è solo stomaco vuoto, e un pasto con proteine riporta l'energia",
+     "_piccolo consiglio_: fotografo il piatto con l'app calyra e lei stima calorie e macro"
+    ],
+    "chute": "proteine, carboidrati e frutta, prima del secondo caffè"
+   },
+   "es-419": {
+    "nom": "una comida de verdad",
+    "accroche": "la niebla se va _después de comer_",
+    "colonne": [
+     "la niebla mental a veces es solo el estómago vacío, y una comida con proteína te devuelve energía",
+     "_tip extra_: le tomo foto a mi plato con la app calyra y estima las calorías y los macros"
+    ],
+    "chute": "proteína, carbos y fruta, antes del segundo café"
+   },
+   "el": {
+    "nom": "ένα κανονικό γεύμα",
+    "accroche": "η ομίχλη φεύγει _μετά το φαγητό_",
+    "colonne": [
+     "η θολούρα συχνά είναι απλώς άδειο στομάχι, και ένα γεύμα με πρωτεΐνη φέρνει πίσω την ενέργεια",
+     "_μικρό tip_: φωτογραφίζω το πιάτο μου με την εφαρμογή calyra και εκτιμά θερμίδες και μακρο"
+    ],
+    "chute": "πρωτεΐνη, υδατάνθρακες και φρούτο, πριν τον δεύτερο καφέ"
    }
   },
   {

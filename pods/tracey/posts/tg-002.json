@@ -420,6 +420,42 @@
      "_dica_: o app calyra estima as calorias e a proteína a partir de uma foto do meu prato"
     ],
     "chute": "salmão, arroz e um legume bastam para começar"
+   },
+   "fr": {
+    "nom": "cuisiner du poisson",
+    "accroche": "quatre minutes par face, _sans scroller_",
+    "colonne": [
+     "une poêle chaude demande toute ton attention, ton cerveau ne file pas vers dix autres onglets",
+     "_petite astuce_: l'appli calyra estime calories et protéines avec une photo de mon assiette"
+    ],
+    "chute": "saumon, riz et un légume, ça suffit pour commencer"
+   },
+   "it": {
+    "nom": "cucinare il pesce a casa",
+    "accroche": "quattro minuti per lato, _niente scroll_",
+    "colonne": [
+     "una padella calda chiede tutta la tua attenzione, il cervello non scappa su dieci altre schede",
+     "_piccolo consiglio_: l'app calyra stima calorie e proteine da una foto del mio piatto"
+    ],
+    "chute": "salmone, riso e una verdura bastano per iniziare"
+   },
+   "es-419": {
+    "nom": "cocinar pescado en casa",
+    "accroche": "cuatro minutos por lado, _sin scrollear_",
+    "colonne": [
+     "una sartén caliente pide toda tu atención, así tu cerebro no se va a otras diez pestañas",
+     "_tip extra_: la app calyra estima las calorías y la proteína con una foto de mi plato"
+    ],
+    "chute": "salmón, arroz y una verdura bastan para empezar"
+   },
+   "el": {
+    "nom": "ψάρι στο σπίτι",
+    "accroche": "τέσσερα λεπτά ανά πλευρά, _χωρίς scroll_",
+    "colonne": [
+     "ένα καυτό τηγάνι θέλει όλη σου την προσοχή, ο εγκέφαλος δεν φεύγει σε άλλες δέκα καρτέλες",
+     "_μικρό tip_: η εφαρμογή calyra εκτιμά θερμίδες και πρωτεΐνη από μία φωτό του πιάτου μου"
+    ],
+    "chute": "σολομός, ρύζι και ένα λαχανικό αρκούν"
    }
   },
   {

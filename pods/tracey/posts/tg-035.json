@@ -297,6 +297,42 @@
      "_dica_: eu fotografo meu prato com o app calyra e ele estima as calorias e os macros"
     ],
     "chute": "uma foto antes de cada refeição, esse é o hobby"
+   },
+   "fr": {
+    "nom": "suivre ses assiettes",
+    "accroche": "un loisir de geek _pour gourmands_",
+    "colonne": [
+     "voir ses repas comme des données, c'est étrangement satisfaisant, et des tendances sortent en une semaine",
+     "_petite astuce_: je photographie mon assiette avec l'appli calyra, elle estime calories et macros"
+    ],
+    "chute": "une photo avant chaque repas, c'est tout le loisir"
+   },
+   "it": {
+    "nom": "tracciare i piatti",
+    "accroche": "un hobby nerd _per buongustai_",
+    "colonne": [
+     "vedere i pasti come dati è stranamente soddisfacente, e gli schemi emergono in una settimana",
+     "_piccolo consiglio_: fotografo il piatto con l'app calyra e lei stima calorie e macro"
+    ],
+    "chute": "una foto prima di ogni pasto, ecco tutto l'hobby"
+   },
+   "es-419": {
+    "nom": "registrar tus platos",
+    "accroche": "un hobby nerd _para foodies_",
+    "colonne": [
+     "ver tus comidas como datos es raramente satisfactorio, y los patrones salen en una semana",
+     "_tip extra_: le tomo foto a mi plato con la app calyra y estima las calorías y los macros"
+    ],
+    "chute": "una foto antes de cada comida, ese es todo el hobby"
+   },
+   "el": {
+    "nom": "καταγράφω τα πιάτα",
+    "accroche": "ένα nerd χόμπι _για foodies_",
+    "colonne": [
+     "να βλέπεις τα γεύματα σαν δεδομένα είναι παράξενα ικανοποιητικό, και τα μοτίβα φαίνονται σε μια εβδομάδα",
+     "_μικρό tip_: φωτογραφίζω το πιάτο μου με την εφαρμογή calyra και εκτιμά θερμίδες και μακρο"
+    ],
+    "chute": "μία φωτό πριν από κάθε γεύμα, αυτό είναι όλο"
    }
   },
   {

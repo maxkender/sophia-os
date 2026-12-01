@@ -290,6 +290,42 @@
      "_dica_: o app calyra estima as calorias e a proteína a partir de uma foto do meu prato"
     ],
     "chute": "cozinhe no domingo, divida em quatro potes"
+   },
+   "fr": {
+    "nom": "le meal prep",
+    "accroche": "le toi du futur _dit merci_",
+    "colonne": [
+     "un repas déjà cuisiné, c'est un obstacle de moins entre toi et une journée correcte",
+     "_petite astuce_: l'appli calyra estime calories et protéines avec une photo de mon assiette"
+    ],
+    "chute": "cuisine le dimanche, répartis en quatre boîtes"
+   },
+   "it": {
+    "nom": "il meal prep",
+    "accroche": "la te del futuro _ringrazia_",
+    "colonne": [
+     "cibo già cucinato è un ostacolo in meno tra te e una giornata decente",
+     "_piccolo consiglio_: l'app calyra stima calorie e proteine da una foto del mio piatto"
+    ],
+    "chute": "cucina la domenica, dividi in quattro contenitori"
+   },
+   "es-419": {
+    "nom": "meal prep",
+    "accroche": "tu yo del futuro _te lo agradece_",
+    "colonne": [
+     "comida ya hecha es un obstáculo menos entre tú y un día decente",
+     "_tip extra_: la app calyra estima las calorías y la proteína con una foto de mi plato"
+    ],
+    "chute": "cocina el domingo y divide en cuatro tuppers"
+   },
+   "el": {
+    "nom": "meal prep",
+    "accroche": "ο μελλοντικός εαυτός σου _λέει ευχαριστώ_",
+    "colonne": [
+     "φαγητό ήδη μαγειρεμένο είναι ένα εμπόδιο λιγότερο ανάμεσα σε σένα και μια καλή μέρα",
+     "_μικρό tip_: η εφαρμογή calyra εκτιμά θερμίδες και πρωτεΐνη από μία φωτό του πιάτου μου"
+    ],
+    "chute": "μαγείρεψε την κυριακή, μοίρασε σε τέσσερα δοχεία"
    }
   },
   {

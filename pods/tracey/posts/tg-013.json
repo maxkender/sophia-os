@@ -234,6 +234,42 @@
      "_dica_: eu fotografo meu prato com o app calyra e ele estima as calorias e os macros"
     ],
     "chute": "uma tigela, um garfo e o banco mais próximo"
+   },
+   "fr": {
+    "nom": "un déj dehors",
+    "accroche": "le pique-nique, _c'est le loisir_",
+    "colonne": [
+     "manger dehors, loin du bureau, offre à ton cerveau une vraie pause au lieu d'une demi",
+     "_petite astuce_: je photographie mon assiette avec l'appli calyra, elle estime calories et macros"
+    ],
+    "chute": "un bol, une fourchette et le banc le plus proche"
+   },
+   "it": {
+    "nom": "un pranzo all'aperto",
+    "accroche": "il picnic _è l'hobby_",
+    "colonne": [
+     "mangiare fuori, lontano dalla scrivania, dà al cervello una pausa vera e non a metà",
+     "_piccolo consiglio_: fotografo il piatto con l'app calyra e lei stima calorie e macro"
+    ],
+    "chute": "una ciotola, una forchetta e la panchina più vicina"
+   },
+   "es-419": {
+    "nom": "almorzar afuera",
+    "accroche": "el picnic _es el hobby_",
+    "colonne": [
+     "comer afuera, lejos del escritorio, le da a tu cerebro un descanso real y no a medias",
+     "_tip extra_: le tomo foto a mi plato con la app calyra y estima las calorías y los macros"
+    ],
+    "chute": "un tazón, un tenedor y la banca más cercana"
+   },
+   "el": {
+    "nom": "μεσημεριανό έξω",
+    "accroche": "το πικνίκ _είναι το χόμπι_",
+    "colonne": [
+     "το φαγητό έξω, μακριά από το γραφείο, δίνει στον εγκέφαλο αληθινό διάλειμμα",
+     "_μικρό tip_: φωτογραφίζω το πιάτο μου με την εφαρμογή calyra και εκτιμά θερμίδες και μακρο"
+    ],
+    "chute": "ένα μπολ, ένα πιρούνι και το πιο κοντινό παγκάκι"
    }
   },
   {

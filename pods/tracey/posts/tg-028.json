@@ -418,6 +418,42 @@
      "_dica_: o app calyra estima as calorias e a proteína a partir de uma foto do meu prato"
     ],
     "chute": "comece pela proteína, é a mais fácil de notar"
+   },
+   "fr": {
+    "nom": "apprendre la nutrition",
+    "accroche": "ce qu'il y a _vraiment_ dans ton assiette",
+    "colonne": [
+     "chaque repas devient un fait que tu ignorais, et un cerveau qui aime apprendre adore ça",
+     "_petite astuce_: l'appli calyra estime calories et protéines avec une photo de mon assiette"
+    ],
+    "chute": "commence par les protéines, c'est le plus simple"
+   },
+   "it": {
+    "nom": "imparare la nutrizione",
+    "accroche": "cosa c'è _davvero_ nel tuo cibo",
+    "colonne": [
+     "ogni pasto diventa un fatto che non sapevi, e un cervello che ama imparare lo adora",
+     "_piccolo consiglio_: l'app calyra stima calorie e proteine da una foto del mio piatto"
+    ],
+    "chute": "inizia dalle proteine, sono le più facili da notare"
+   },
+   "es-419": {
+    "nom": "aprender nutrición",
+    "accroche": "lo que _de verdad_ hay en tu comida",
+    "colonne": [
+     "cada comida se vuelve un dato que no sabías, y a un cerebro que ama aprender le encanta",
+     "_tip extra_: la app calyra estima las calorías y la proteína con una foto de mi plato"
+    ],
+    "chute": "empieza por la proteína, es la más fácil de notar"
+   },
+   "el": {
+    "nom": "μαθαίνω διατροφή",
+    "accroche": "τι έχει _στ' αλήθεια_ το φαγητό σου",
+    "colonne": [
+     "κάθε γεύμα γίνεται κάτι που δεν ήξερες, και ένας εγκέφαλος που αγαπά να μαθαίνει το λατρεύει",
+     "_μικρό tip_: η εφαρμογή calyra εκτιμά θερμίδες και πρωτεΐνη από μία φωτό του πιάτου μου"
+    ],
+    "chute": "ξεκίνα από την πρωτεΐνη, είναι το πιο εύκολο"
    }
   },
   {

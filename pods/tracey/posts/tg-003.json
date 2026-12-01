@@ -400,6 +400,123 @@
      "now i check my guesses with the calyra app: one photo and it shows the protein, carbs and fat"
     ],
     "chute": "guess first, then check, every meal for a week"
+   },
+   "de": {
+    "nom": "deinen teller entschlüsseln",
+    "accroche": "jede mahlzeit ist ein _kleines rätsel_",
+    "colonne": [
+     "protein, kohlenhydrate und fett zu schätzen ist ein komisch lustiges spiel, das dir zeigt, was du isst",
+     "jetzt prüfe ich meine schätzung mit der calyra-app: ein foto zeigt protein, kohlenhydrate und fett"
+    ],
+    "chute": "erst schätzen, dann prüfen, eine woche lang"
+   },
+   "bg": {
+    "nom": "да разгадаеш чинията си",
+    "accroche": "всяко хранене е _малък пъзел_",
+    "colonne": [
+     "да познаваш протеина, въглехидратите и мазнините е странно забавна игра, която те учи какво ядеш",
+     "сега проверявам догадките си с приложението calyra: една снимка показва протеин, въглехидрати и мазнини"
+    ],
+    "chute": "първо познай, после провери, цяла седмица"
+   },
+   "ro": {
+    "nom": "să-ți decodezi farfuria",
+    "accroche": "fiecare masă e un _mic puzzle_",
+    "colonne": [
+     "să ghicești proteinele, carbohidrații și grăsimile e un joc ciudat de distractiv care te învață ce mănânci",
+     "acum îmi verific ghicirile cu aplicația calyra: o poză arată proteinele, carbohidrații și grăsimile"
+    ],
+    "chute": "întâi ghicește, apoi verifică, o săptămână"
+   },
+   "hu": {
+    "nom": "a tányér megfejtése",
+    "accroche": "minden étkezés egy _kis rejtvény_",
+    "colonne": [
+     "kitalálni egy étel fehérjéjét, szénhidrátját és zsírját fura, de jó játék, és megtanít, mit eszel",
+     "most a calyra alkalmazással ellenőrzöm a tippjeimet: egy fotó, és mutatja a makrókat"
+    ],
+    "chute": "előbb tippelj, aztán ellenőrizz, egy hétig"
+   },
+   "sr": {
+    "nom": "dešifrovanje tanjira",
+    "accroche": "svaki obrok je _mala zagonetka_",
+    "colonne": [
+     "pogađanje proteina, ugljenih hidrata i masti u obroku je čudno zabavna igra koja te uči šta jedeš",
+     "sada proveravam svoja nagađanja aplikacijom calyra: jedna slika i vidim makroe"
+    ],
+    "chute": "prvo pogodi, pa proveri, svaki obrok nedelju dana"
+   },
+   "pt-BR": {
+    "nom": "decifrando o prato",
+    "accroche": "cada refeição é um _quebra-cabeça_",
+    "colonne": [
+     "adivinhar a proteína, o carboidrato e a gordura de um prato é um jogo estranho e divertido que ensina o que você come",
+     "agora confiro meus palpites com o app calyra: uma foto e ele mostra os macros"
+    ],
+    "chute": "primeiro chute, depois confira, por uma semana"
+   },
+   "fr": {
+    "nom": "décoder ton assiette",
+    "accroche": "chaque repas est un _petit puzzle_",
+    "colonne": [
+     "deviner les protéines, glucides et lipides d'un repas, c'est un jeu bizarrement fun qui t'apprend ce que tu manges",
+     "maintenant je vérifie avec l'appli calyra : une photo et elle montre les protéines, glucides et lipides"
+    ],
+    "chute": "devine d'abord, vérifie ensuite, pendant une semaine"
+   },
+   "it": {
+    "nom": "decifrare il tuo piatto",
+    "accroche": "ogni pasto è un _piccolo puzzle_",
+    "colonne": [
+     "indovinare proteine, carboidrati e grassi di un pasto è un gioco stranamente divertente che ti insegna cosa mangi",
+     "ora controllo con l'app calyra: una foto e mi mostra proteine, carboidrati e grassi"
+    ],
+    "chute": "prima indovina, poi controlla, per una settimana"
+   },
+   "es-419": {
+    "nom": "descifrar tu plato",
+    "accroche": "cada comida es un _pequeño rompecabezas_",
+    "colonne": [
+     "adivinar la proteína, los carbohidratos y la grasa de una comida es un juego raramente divertido que te enseña qué comes",
+     "ahora reviso con la app calyra: una foto y me muestra proteína, carbohidratos y grasa"
+    ],
+    "chute": "adivina primero, revisa después, una semana"
+   },
+   "el": {
+    "nom": "αποκωδικοποίησε το πιάτο",
+    "accroche": "κάθε γεύμα είναι _ένα μικρό_ παζλ",
+    "colonne": [
+     "να μαντεύεις πρωτεΐνη, υδατάνθρακες και λιπαρά είναι ένα παράξενα διασκεδαστικό παιχνίδι που σου μαθαίνει τι τρως",
+     "τώρα ελέγχω με την εφαρμογή calyra: μια φωτό και δείχνει πρωτεΐνη, υδατάνθρακες και λιπαρά"
+    ],
+    "chute": "μάντεψε πρώτα, έλεγξε μετά, για μια εβδομάδα"
+   },
+   "tr": {
+    "nom": "tabağını çözmek",
+    "accroche": "her öğün _küçük bir_ bulmaca",
+    "colonne": [
+     "bir öğünün protein, karbonhidrat ve yağını tahmin etmek, ne yediğini öğreten tuhaf derecede eğlenceli bir oyun",
+     "artık tahminlerimi calyra uygulamasıyla kontrol ediyorum: tek fotoğraf, protein, karbonhidrat ve yağ"
+    ],
+    "chute": "önce tahmin et, sonra kontrol et, bir hafta boyunca"
+   },
+   "lv": {
+    "nom": "atšifrēt savu šķīvi",
+    "accroche": "katra maltīte ir _maza mīkla_",
+    "colonne": [
+     "minēt maltītes olbaltumvielas, ogļhidrātus un taukus ir dīvaini jautra spēle, kas iemāca, ko tu ēd",
+     "tagad pārbaudu minējumus ar lietotni calyra: viena bilde, un redzu olbaltumvielas, ogļhidrātus, taukus"
+    ],
+    "chute": "vispirms min, tad pārbaudi, nedēļu katrā maltītē"
+   },
+   "cs": {
+    "nom": "luštit svůj talíř",
+    "accroche": "každé jídlo je _malý hlavolam_",
+    "colonne": [
+     "hádat bílkoviny, sacharidy a tuky v jídle je zvláštně zábavná hra, která tě naučí, co jíš",
+     "teď si odhady ověřuju v aplikaci calyra: jedna fotka a vidím bílkoviny, sacharidy a tuky"
+    ],
+    "chute": "nejdřív hádej, pak ověř, týden u každého jídla"
    }
   },
   {

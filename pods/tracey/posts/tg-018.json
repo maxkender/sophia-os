@@ -180,6 +180,123 @@
      "i snapped my breakfasts with the calyra app and saw how little protein they had"
     ],
     "chute": "greek yogurt, berries, chia, done in two minutes"
+   },
+   "de": {
+    "nom": "ein protein-frühstück",
+    "accroche": "ein morgen _ohne absturz_",
+    "colonne": [
+     "protein am morgen macht länger satt, also läufst du mittags nicht nur auf kaffee und willenskraft",
+     "ich habe mein frühstück mit der calyra-app fotografiert und gesehen, wie wenig protein es hatte"
+    ],
+    "chute": "griechischer joghurt, beeren, chia, zwei minuten"
+   },
+   "bg": {
+    "nom": "протеинова закуска",
+    "accroche": "сутрин _без срив_",
+    "colonne": [
+     "протеинът сутрин те засища за по-дълго, за да не караш на кафе и воля до обяд",
+     "снимах закуските си с приложението calyra и видях колко малко протеин имаха"
+    ],
+    "chute": "гръцки йогурт, горски плодове, чия, две минути"
+   },
+   "ro": {
+    "nom": "un mic dejun cu proteine",
+    "accroche": "o dimineață _fără prăbușire_",
+    "colonne": [
+     "proteinele de dimineață te țin sătul mai mult, ca să nu mergi pe cafea și voință până la prânz",
+     "mi-am fotografiat micul dejun cu aplicația calyra și am văzut cât de puține proteine avea"
+    ],
+    "chute": "iaurt grecesc, fructe de pădure, chia, două minute"
+   },
+   "hu": {
+    "nom": "fehérjés reggeli",
+    "accroche": "egy reggel, ami _nem omlik_ össze",
+    "colonne": [
+     "a korai fehérje tovább tart jól, így délben nem csak kávén és akaraterőn mész",
+     "a calyra alkalmazással fotóztam a reggelimet, és láttam, milyen kevés benne a fehérje"
+    ],
+    "chute": "görög joghurt, bogyók, chia, két perc"
+   },
+   "sr": {
+    "nom": "proteinski doručak",
+    "accroche": "jutro koje _ne pada_",
+    "colonne": [
+     "protein rano te drži sitom duže, pa do podne ne živiš na kafi i volji",
+     "slikala sam doručke aplikacijom calyra i videla koliko malo proteina imaju"
+    ],
+    "chute": "grčki jogurt, bobice, čija, dva minuta"
+   },
+   "pt-BR": {
+    "nom": "um café da manhã com proteína",
+    "accroche": "uma manhã que _não despenca_",
+    "colonne": [
+     "proteína cedo te mantém satisfeito por mais tempo, e você não chega ao meio-dia só no café",
+     "fotografei meus cafés da manhã com o app calyra e vi como tinham pouca proteína"
+    ],
+    "chute": "iogurte grego, frutas vermelhas, chia, dois minutos"
+   },
+   "fr": {
+    "nom": "un petit-déj protéiné",
+    "accroche": "une matinée _sans coup_ de barre",
+    "colonne": [
+     "les protéines tôt te calent plus longtemps, pour ne pas tenir au café et à la volonté jusqu'à midi",
+     "j'ai pris mes petits-déj en photo avec l'appli calyra : presque pas de protéines"
+    ],
+    "chute": "yaourt grec, fruits rouges, chia, deux minutes"
+   },
+   "it": {
+    "nom": "una colazione proteica",
+    "accroche": "una mattina _senza crolli_",
+    "colonne": [
+     "le proteine presto ti saziano più a lungo, così non vai avanti a caffè e forza di volontà fino a mezzogiorno",
+     "ho fotografato le colazioni con l'app calyra: quasi niente proteine"
+    ],
+    "chute": "yogurt greco, frutti di bosco, chia, due minuti"
+   },
+   "es-419": {
+    "nom": "un desayuno con proteína",
+    "accroche": "una mañana _sin bajones_",
+    "colonne": [
+     "la proteína temprano te llena más tiempo, para no vivir de café y fuerza de voluntad hasta el mediodía",
+     "fotografié mis desayunos con la app calyra: casi nada de proteína"
+    ],
+    "chute": "yogur griego, frutos rojos, chía, dos minutos"
+   },
+   "el": {
+    "nom": "ένα πρωινό με πρωτεΐνη",
+    "accroche": "ένα πρωί _χωρίς πτώση_",
+    "colonne": [
+     "η πρωτεΐνη νωρίς σε χορταίνει πιο πολύ, για να μη ζεις με καφέ και θέληση ως το μεσημέρι",
+     "φωτογράφισα τα πρωινά μου με την εφαρμογή calyra: σχεδόν καθόλου πρωτεΐνη"
+    ],
+    "chute": "στραγγιστό γιαούρτι, μούρα, chia, δύο λεπτά"
+   },
+   "tr": {
+    "nom": "proteinli bir kahvaltı",
+    "accroche": "_çökmeyen_ bir sabah",
+    "colonne": [
+     "erken protein seni daha uzun tok tutar, öğlene kadar kahve ve iradeyle idare etmezsin",
+     "kahvaltılarımı calyra uygulamasıyla çektim ve ne kadar az protein içerdiklerini gördüm"
+    ],
+    "chute": "yoğurt, meyve, chia, iki dakikada hazır"
+   },
+   "lv": {
+    "nom": "olbaltumvielu brokastis",
+    "accroche": "rīts, kas _nesabrūk_",
+    "colonne": [
+     "agras olbaltumvielas notur sātu ilgāk, un līdz pusdienlaikam nedzīvo tikai uz kafijas un gribasspēka",
+     "fotografēju brokastis ar lietotni calyra un redzēju, cik maz olbaltumvielu tajās bija"
+    ],
+    "chute": "jogurts, ogas, čia, gatavs divās minūtēs"
+   },
+   "cs": {
+    "nom": "bílkovinová snídaně",
+    "accroche": "ráno, které _nespadne_",
+    "colonne": [
+     "bílkoviny brzy ráno zasytí na déle, takže do poledne nejedeš jen na kávu a vůli",
+     "fotila jsem snídaně v aplikaci calyra a viděla, jak málo bílkovin měly"
+    ],
+    "chute": "řecký jogurt, ovoce, chia, za dvě minuty"
    }
   },
   {

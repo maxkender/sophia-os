@@ -236,6 +236,123 @@
      "i snap my lunch with the calyra app and check it has enough protein"
     ],
     "chute": "a bowl you can eat in ten minutes away from the screen"
+   },
+   "de": {
+    "nom": "ein ausgewogenes mittagessen",
+    "accroche": "keine chips _am schreibtisch_",
+    "colonne": [
+     "eine mahlzeit mit protein hält deine energie stabil statt hoch und dann tief am nachmittag",
+     "ich fotografiere mein mittagessen mit der calyra-app und prüfe, ob genug protein drin ist"
+    ],
+    "chute": "eine bowl in zehn minuten, weg vom bildschirm"
+   },
+   "bg": {
+    "nom": "балансиран обяд",
+    "accroche": "не чипс _на бюрото_",
+    "colonne": [
+     "храна с протеин държи енергията равна, вместо да скача и да пада следобед",
+     "снимам обяда си с приложението calyra и проверявам дали има достатъчно протеин"
+    ],
+    "chute": "купа за десет минути, далеч от екрана"
+   },
+   "ro": {
+    "nom": "un prânz echilibrat",
+    "accroche": "nu chipsuri _la birou_",
+    "colonne": [
+     "o masă cu proteine îți ține energia constantă, în loc să urce și să cadă după-amiaza",
+     "îmi fotografiez prânzul cu aplicația calyra și verific dacă are destule proteine"
+    ],
+    "chute": "un bol în zece minute, departe de ecran"
+   },
+   "hu": {
+    "nom": "kiegyensúlyozott ebéd",
+    "accroche": "nem chips _az asztalnál_",
+    "colonne": [
+     "egy fehérjés étel egyenletesen tartja az energiát, nincs délutáni zuhanás",
+     "a calyra alkalmazással lefotózom az ebédem, és nézem, elég-e a fehérje"
+    ],
+    "chute": "egy tál, amit tíz perc alatt megeszel a képernyőtől távol"
+   },
+   "sr": {
+    "nom": "izbalansiran ručak",
+    "accroche": "ne čips _za stolom_",
+    "colonne": [
+     "obrok s proteinima drži energiju ravnom umesto skoka i pada popodne",
+     "slikam ručak aplikacijom calyra i proverim da ima dovoljno proteina"
+    ],
+    "chute": "činija koju pojedeš za deset minuta daleko od ekrana"
+   },
+   "pt-BR": {
+    "nom": "um almoço equilibrado",
+    "accroche": "não é salgadinho _na mesa_",
+    "colonne": [
+     "uma refeição com proteína mantém a energia estável em vez de subir e despencar à tarde",
+     "fotografo o almoço com o app calyra e confiro se tem proteína suficiente"
+    ],
+    "chute": "uma tigela que você come em dez minutos longe da tela"
+   },
+   "fr": {
+    "nom": "un déjeuner équilibré",
+    "accroche": "pas des chips _à ton bureau_",
+    "colonne": [
+     "un repas avec des protéines garde ton énergie stable au lieu du pic puis de la chute de l'après-midi",
+     "je prends mon déjeuner avec l'appli calyra et je vérifie qu'il y a assez de protéines"
+    ],
+    "chute": "un bol en dix minutes, loin de l'écran"
+   },
+   "it": {
+    "nom": "un pranzo equilibrato",
+    "accroche": "non patatine _alla scrivania_",
+    "colonne": [
+     "un pasto con proteine tiene l'energia stabile invece di picchi e crolli nel pomeriggio",
+     "fotografo il pranzo con l'app calyra e controllo che abbia abbastanza proteine"
+    ],
+    "chute": "una ciotola in dieci minuti, lontano dallo schermo"
+   },
+   "es-419": {
+    "nom": "un almuerzo balanceado",
+    "accroche": "no papitas _en tu_ escritorio",
+    "colonne": [
+     "una comida con proteína mantiene tu energía estable en vez de subir y caer a media tarde",
+     "fotografío mi almuerzo con la app calyra y reviso que tenga suficiente proteína"
+    ],
+    "chute": "un bowl en diez minutos, lejos de la pantalla"
+   },
+   "el": {
+    "nom": "ένα ισορροπημένο μεσημεριανό",
+    "accroche": "όχι πατατάκια _στο γραφείο_",
+    "colonne": [
+     "ένα γεύμα με πρωτεΐνη κρατά την ενέργεια σταθερή αντί για ανεβοκατεβάσματα το απόγευμα",
+     "φωτογραφίζω το μεσημεριανό με την εφαρμογή calyra και ελέγχω την πρωτεΐνη"
+    ],
+    "chute": "ένα μπολ σε δέκα λεπτά, μακριά από την οθόνη"
+   },
+   "tr": {
+    "nom": "dengeli bir öğle yemeği",
+    "accroche": "_masanda_ cips değil",
+    "colonne": [
+     "proteinli bir öğün enerjini öğleden sonra fırlayıp çökmek yerine dengede tutar",
+     "öğle yemeğimi calyra uygulamasıyla çekip yeterli protein var mı bakıyorum"
+    ],
+    "chute": "ekrandan uzakta on dakikada yenen bir kase"
+   },
+   "lv": {
+    "nom": "sabalansētas pusdienas",
+    "accroche": "nevis čipsi _pie galda_",
+    "colonne": [
+     "maltīte ar olbaltumvielām notur enerģiju līdzenu, nevis lēcienos un kritienos pēcpusdienā",
+     "fotografēju pusdienas ar lietotni calyra un pārbaudu, vai pietiek olbaltumvielu"
+    ],
+    "chute": "bļoda, ko apēst desmit minūtēs prom no ekrāna"
+   },
+   "cs": {
+    "nom": "vyvážený oběd",
+    "accroche": "ne chipsy _u stolu_",
+    "colonne": [
+     "jídlo s bílkovinami drží energii rovnou, místo aby odpoledne vyletěla a spadla",
+     "oběd fotím v aplikaci calyra a kontroluju, jestli má dost bílkovin"
+    ],
+    "chute": "miska, kterou sníš za deset minut mimo obrazovku"
    }
   },
   {

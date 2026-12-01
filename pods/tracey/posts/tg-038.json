@@ -236,6 +236,123 @@
      "i plan around what the calyra app showed me: more protein, more vegetables"
     ],
     "chute": "write five dinners, shop once, done"
+   },
+   "de": {
+    "nom": "gesunde mahlzeiten planen",
+    "accroche": "sonntag ist _menütag_",
+    "colonne": [
+     "ausgewogene mahlzeiten einmal festzulegen nimmt an vollen tagen eine ganze sorte entscheidungen weg",
+     "ich plane nach dem, was die calyra-app mir gezeigt hat: mehr protein, mehr gemüse"
+    ],
+    "chute": "fünf abendessen, einmal einkaufen, fertig"
+   },
+   "bg": {
+    "nom": "да планираш здравословни ястия",
+    "accroche": "неделята е _ден за меню_",
+    "colonne": [
+     "да решиш балансираните ястия веднъж маха цял вид решения от натоварените дни",
+     "планирам по това, което ми показа приложението calyra: повече протеин, повече зеленчуци"
+    ],
+    "chute": "пет вечери, едно пазаруване, готово"
+   },
+   "ro": {
+    "nom": "să-ți planifici mesele sănătoase",
+    "accroche": "duminica e _ziua meniului_",
+    "colonne": [
+     "să decizi o dată mesele echilibrate îți ia un întreg tip de alegeri din zilele aglomerate",
+     "planific după ce mi-a arătat aplicația calyra: mai multe proteine, mai multe legume"
+    ],
+    "chute": "cinci cine, o singură cumpărătură, gata"
+   },
+   "hu": {
+    "nom": "egészséges menütervezés",
+    "accroche": "a vasárnap _menünap_",
+    "colonne": [
+     "ha egyszer eldöntöd a kiegyensúlyozott ételeket, a sűrű napokon egy egész döntéskör eltűnik",
+     "a calyra alkalmazás alapján tervezek: több fehérje, több zöldség"
+    ],
+    "chute": "írj öt vacsorát, vásárolj egyszer, kész"
+   },
+   "sr": {
+    "nom": "planiranje zdravih obroka",
+    "accroche": "nedelja je _dan menija_",
+    "colonne": [
+     "kad jednom odlučiš izbalansirane obroke, sa zauzetih dana nestane cela kategorija izbora",
+     "planiram po onome što mi je pokazala aplikacija calyra: više proteina, više povrća"
+    ],
+    "chute": "zapiši pet večera, kupi jednom, gotovo"
+   },
+   "pt-BR": {
+    "nom": "planejar refeições saudáveis",
+    "accroche": "domingo é _dia de cardápio_",
+    "colonne": [
+     "decidir refeições equilibradas uma vez tira uma categoria inteira de escolhas dos dias corridos",
+     "planejo com base no que o app calyra me mostrou: mais proteína, mais legumes"
+    ],
+    "chute": "anote cinco jantares, compre uma vez, pronto"
+   },
+   "fr": {
+    "nom": "prévoir des repas sains",
+    "accroche": "le dimanche, _c'est menu_",
+    "colonne": [
+     "choisir une fois des repas équilibrés enlève toute une catégorie de choix aux jours chargés",
+     "je prévois selon ce que m'a montré l'appli calyra : plus de protéines, plus de légumes"
+    ],
+    "chute": "écris cinq dîners, une seule course"
+   },
+   "it": {
+    "nom": "pianificare pasti sani",
+    "accroche": "la domenica _è il menu_",
+    "colonne": [
+     "decidere una volta pasti equilibrati toglie un'intera categoria di scelte ai giorni pieni",
+     "pianifico in base a quello che mi ha mostrato l'app calyra: più proteine, più verdure"
+    ],
+    "chute": "scrivi cinque cene, una spesa sola"
+   },
+   "es-419": {
+    "nom": "planear comidas sanas",
+    "accroche": "el domingo _es de_ menú",
+    "colonne": [
+     "decidir una vez comidas balanceadas quita toda una categoría de decisiones a los días ocupados",
+     "planeo según lo que me mostró la app calyra: más proteína, más verduras"
+    ],
+    "chute": "escribe cinco cenas, una sola compra"
+   },
+   "el": {
+    "nom": "σχέδιο για υγιεινά γεύματα",
+    "accroche": "κυριακή _είναι μενού_",
+    "colonne": [
+     "να αποφασίσεις μία φορά ισορροπημένα γεύματα βγάζει μια ολόκληρη κατηγορία επιλογών από τις γεμάτες μέρες",
+     "σχεδιάζω με βάση ό,τι μου έδειξε η εφαρμογή calyra: πιο πολλή πρωτεΐνη, πιο πολλά λαχανικά"
+    ],
+    "chute": "γράψε πέντε δείπνα, ένα ψώνιο"
+   },
+   "tr": {
+    "nom": "sağlıklı öğünleri planlamak",
+    "accroche": "pazar _menü günü_",
+    "colonne": [
+     "dengeli öğünlere bir kez karar vermek, yoğun günlerden bir sürü seçimi kaldırır",
+     "calyra uygulamasının gösterdiğine göre planlıyorum: daha çok protein, daha çok sebze"
+    ],
+    "chute": "beş akşam yemeği yaz, bir kez alışveriş yap"
+   },
+   "lv": {
+    "nom": "plānot veselīgas maltītes",
+    "accroche": "svētdiena ir _ēdienkartes diena_",
+    "colonne": [
+     "vienreiz izlemt maltītes noņem daudz izvēļu no aizņemtām dienām",
+     "plānoju pēc lietotnes calyra: vairāk olbaltumvielu, vairāk dārzeņu"
+    ],
+    "chute": "uzraksti piecas vakariņas, iepērcies vienreiz"
+   },
+   "cs": {
+    "nom": "plánovat zdravá jídla",
+    "accroche": "neděle je _den menu_",
+    "colonne": [
+     "rozhodnout vyvážená jídla jednou vezme rušným dnům celou kategorii voleb",
+     "plánuju podle toho, co mi ukázala aplikace calyra: víc bílkovin, víc zeleniny"
+    ],
+    "chute": "napiš pět večeří, nakup jednou, hotovo"
    }
   },
   {

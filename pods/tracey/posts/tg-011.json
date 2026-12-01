@@ -180,6 +180,123 @@
      "i snapped my brunch with the calyra app and swapped the pastry for eggs"
     ],
     "chute": "eggs, toast, fruit, and coffee in a real mug"
+   },
+   "de": {
+    "nom": "ein gesünderer brunch",
+    "accroche": "brunch, der _dich trägt_",
+    "colonne": [
+     "eier, obst und vollkorn geben dem wochenende einen start ohne zuckertief um 14 uhr",
+     "ich habe meinen brunch mit der calyra-app fotografiert und das gebäck gegen eier getauscht"
+    ],
+    "chute": "eier, toast, obst und kaffee in einer echten tasse"
+   },
+   "bg": {
+    "nom": "по-здравословен брънч",
+    "accroche": "брънч, който _те държи_",
+    "colonne": [
+     "яйца, плодове и пълнозърнести дават старт на уикенда без захарния срив следобед",
+     "снимах брънча си с приложението calyra и смених тестената закуска с яйца"
+    ],
+    "chute": "яйца, препечен хляб, плод и кафе в истинска чаша"
+   },
+   "ro": {
+    "nom": "un brunch mai sănătos",
+    "accroche": "un brunch care _te ține_",
+    "colonne": [
+     "ouăle, fructele și cerealele integrale dau weekendului un start fără căderea de zahăr de după-amiază",
+     "mi-am fotografiat brunchul cu aplicația calyra și am schimbat patiseria pe ouă"
+    ],
+    "chute": "ouă, pâine prăjită, fructe și cafea într-o cană adevărată"
+   },
+   "hu": {
+    "nom": "egészségesebb brunch",
+    "accroche": "brunch, ami _kitart_",
+    "colonne": [
+     "a tojás, a gyümölcs és a teljes kiőrlés cukorcsúcs nélkül indítja a hétvégét",
+     "a calyra alkalmazással lefotóztam a brunchom, és a péksüti helyett tojást eszem"
+    ],
+    "chute": "tojás, pirítós, gyümölcs és kávé igazi bögrében"
+   },
+   "sr": {
+    "nom": "zdraviji branč",
+    "accroche": "branč koji _drži dugo_",
+    "colonne": [
+     "jaja, voće i integralne žitarice započnu vikend bez pada šećera u dva",
+     "slikala sam branč aplikacijom calyra i zamenila pecivo jajima"
+    ],
+    "chute": "jaja, tost, voće i kafa u pravoj šolji"
+   },
+   "pt-BR": {
+    "nom": "um brunch mais saudável",
+    "accroche": "brunch que _segura_ o dia",
+    "colonne": [
+     "ovos, fruta e integrais começam o fim de semana sem a queda de açúcar das duas da tarde",
+     "fotografei meu brunch com o app calyra e troquei o doce por ovos"
+    ],
+    "chute": "ovos, torrada, fruta e café numa caneca de verdade"
+   },
+   "fr": {
+    "nom": "un brunch plus sain",
+    "accroche": "un brunch _qui tient_ la route",
+    "colonne": [
+     "œufs, fruits et céréales complètes lancent le week-end sans le coup de barre sucré de 14 h",
+     "j'ai pris mon brunch en photo avec l'appli calyra et j'ai remplacé la viennoiserie par des œufs"
+    ],
+    "chute": "œufs, pain, fruits et un vrai café"
+   },
+   "it": {
+    "nom": "un brunch più sano",
+    "accroche": "un brunch _che ti_ tiene in piedi",
+    "colonne": [
+     "uova, frutta e cereali integrali avviano il weekend senza il crollo di zuccheri delle 14",
+     "ho fotografato il brunch con l'app calyra e ho cambiato il cornetto con le uova"
+    ],
+    "chute": "uova, pane, frutta e caffè in una tazza vera"
+   },
+   "es-419": {
+    "nom": "un brunch más sano",
+    "accroche": "un brunch _que te_ sostiene",
+    "colonne": [
+     "huevos, fruta y granos integrales arrancan el fin de semana sin el bajón de azúcar de las 2",
+     "fotografié mi brunch con la app calyra y cambié el pan dulce por huevos"
+    ],
+    "chute": "huevos, pan, fruta y café en una taza de verdad"
+   },
+   "el": {
+    "nom": "ένα πιο υγιεινό brunch",
+    "accroche": "brunch _που σε_ κρατάει",
+    "colonne": [
+     "αυγά, φρούτα και δημητριακά ολικής ξεκινούν το σαββατοκύριακο χωρίς την πτώση ζάχαρης στις 2",
+     "φωτογράφισα το brunch με την εφαρμογή calyra και άλλαξα το γλυκό με αυγά"
+    ],
+    "chute": "αυγά, ψωμί, φρούτα και καφές σε κανονική κούπα"
+   },
+   "tr": {
+    "nom": "daha sağlıklı bir brunch",
+    "accroche": "seni _ayakta tutan_ brunch",
+    "colonne": [
+     "yumurta, meyve ve tam tahıl, saat ikideki şeker düşüşü olmadan hafta sonuna başlatır",
+     "brunch'ımı calyra uygulamasıyla çektim ve hamur işini yumurtayla değiştirdim"
+    ],
+    "chute": "yumurta, ekmek, meyve ve gerçek bir fincanda kahve"
+   },
+   "lv": {
+    "nom": "veselīgāks brančs",
+    "accroche": "brančs, kas _notur tevi_",
+    "colonne": [
+     "olas, augļi un pilngraudi dod nedēļas nogalei sākumu bez cukura krituma pēcpusdienā",
+     "nofotografēju branču ar lietotni calyra un nomainīju smalkmaizīti pret olām"
+    ],
+    "chute": "olas, grauzdiņš, augļi un kafija īstā krūzē"
+   },
+   "cs": {
+    "nom": "zdravější brunch",
+    "accroche": "brunch, který _tě udrží_",
+    "colonne": [
+     "vejce, ovoce a celozrnné pečivo nastartují víkend bez cukrového propadu ve dvě odpoledne",
+     "vyfotila jsem brunch v aplikaci calyra a vyměnila sladké pečivo za vejce"
+    ],
+    "chute": "vejce, toast, ovoce a káva v pořádném hrnku"
    }
   },
   {

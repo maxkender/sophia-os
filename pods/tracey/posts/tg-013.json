@@ -180,6 +180,123 @@
      "i snap my lunch with the calyra app before i eat, it takes two seconds"
     ],
     "chute": "a bowl, a fork, and the nearest bench"
+   },
+   "de": {
+    "nom": "gesund mittagessen draußen",
+    "accroche": "das picknick _ist das hobby_",
+    "colonne": [
+     "draußen weg vom schreibtisch essen gibt deinem gehirn eine echte pause und deinem körper ein echtes essen",
+     "ich fotografiere mein mittagessen mit der calyra-app vor dem essen, zwei sekunden"
+    ],
+    "chute": "eine schüssel, eine gabel, die nächste bank"
+   },
+   "bg": {
+    "nom": "здравословен обяд навън",
+    "accroche": "пикникът _е хобито_",
+    "colonne": [
+     "да ядеш навън, далеч от бюрото, дава на мозъка истинска почивка, а на тялото истинско хранене",
+     "снимам обяда си с приложението calyra, преди да ям, отнема две секунди"
+    ],
+    "chute": "купа, вилица и най-близката пейка"
+   },
+   "ro": {
+    "nom": "un prânz sănătos afară",
+    "accroche": "picnicul _e hobby-ul_",
+    "colonne": [
+     "să mănânci afară, departe de birou, îi dă creierului o pauză reală și corpului o masă reală",
+     "îmi fotografiez prânzul cu aplicația calyra înainte să mănânc, durează două secunde"
+    ],
+    "chute": "un bol, o furculiță și cea mai apropiată bancă"
+   },
+   "hu": {
+    "nom": "egészséges ebéd a szabadban",
+    "accroche": "a piknik _maga a hobbi_",
+    "colonne": [
+     "az íróasztaltól távol evés igazi szünetet ad az agynak és igazi ételt a testnek",
+     "evés előtt a calyra alkalmazással lefotózom az ebédem, két másodperc"
+    ],
+    "chute": "egy tál, egy villa és a legközelebbi pad"
+   },
+   "sr": {
+    "nom": "zdrav ručak napolju",
+    "accroche": "piknik je _sam hobi_",
+    "colonne": [
+     "jelo napolju, daleko od stola, daje mozgu pravu pauzu a telu pravi obrok",
+     "pre jela slikam ručak aplikacijom calyra, traje dve sekunde"
+    ],
+    "chute": "činija, viljuška i najbliža klupa"
+   },
+   "pt-BR": {
+    "nom": "almoço saudável ao ar livre",
+    "accroche": "o piquenique _é o hobby_",
+    "colonne": [
+     "comer ao ar livre, longe da mesa, dá ao cérebro uma pausa de verdade e ao corpo uma refeição de verdade",
+     "fotografo o almoço com o app calyra antes de comer, leva dois segundos"
+    ],
+    "chute": "uma tigela, um garfo e o banco mais perto"
+   },
+   "fr": {
+    "nom": "un déjeuner sain dehors",
+    "accroche": "le pique-nique _est le_ loisir",
+    "colonne": [
+     "manger dehors loin du bureau offre une vraie pause à ton cerveau et un vrai repas à ton corps",
+     "je prends mon déjeuner en photo avec l'appli calyra avant de manger, deux secondes"
+    ],
+    "chute": "un bol, une fourchette et le banc le plus proche"
+   },
+   "it": {
+    "nom": "un pranzo sano all'aperto",
+    "accroche": "il picnic _è l'hobby_",
+    "colonne": [
+     "mangiare fuori lontano dalla scrivania dà al cervello una pausa vera e al corpo un pasto vero",
+     "fotografo il pranzo con l'app calyra prima di mangiare, ci vogliono due secondi"
+    ],
+    "chute": "una ciotola, una forchetta e la panchina più vicina"
+   },
+   "es-419": {
+    "nom": "un almuerzo sano afuera",
+    "accroche": "el picnic _es el_ hobby",
+    "colonne": [
+     "comer afuera lejos del escritorio le da a tu cerebro una pausa real y a tu cuerpo una comida real",
+     "fotografío mi almuerzo con la app calyra antes de comer, son dos segundos"
+    ],
+    "chute": "un bowl, un tenedor y la banca más cercana"
+   },
+   "el": {
+    "nom": "υγιεινό μεσημεριανό έξω",
+    "accroche": "το πικνίκ _είναι το_ χόμπι",
+    "colonne": [
+     "να τρως έξω, μακριά από το γραφείο, δίνει στον εγκέφαλο αληθινό διάλειμμα και στο σώμα αληθινό φαγητό",
+     "φωτογραφίζω το φαγητό με την εφαρμογή calyra πριν φάω, δύο δευτερόλεπτα"
+    ],
+    "chute": "ένα μπολ, ένα πιρούνι και το πιο κοντινό παγκάκι"
+   },
+   "tr": {
+    "nom": "dışarıda sağlıklı öğle yemeği",
+    "accroche": "piknik _hobinin kendisi_",
+    "colonne": [
+     "masadan uzakta dışarıda yemek beynine gerçek bir mola, vücuduna da gerçek bir öğün verir",
+     "yemeden önce öğle yemeğimi calyra uygulamasıyla çekiyorum, iki saniye sürüyor"
+    ],
+    "chute": "bir kase, bir çatal ve en yakın bank"
+   },
+   "lv": {
+    "nom": "veselīgas pusdienas ārā",
+    "accroche": "pikniks _ir hobijs_",
+    "colonne": [
+     "ēst ārā prom no galda dod smadzenēm īstu pauzi un ķermenim īstu maltīti",
+     "pirms ēšanas nofotografēju pusdienas ar lietotni calyra, tas aizņem divas sekundes"
+    ],
+    "chute": "bļoda, dakša un tuvākais soliņš"
+   },
+   "cs": {
+    "nom": "zdravý oběd venku",
+    "accroche": "piknik _je koníček_",
+    "colonne": [
+     "jíst venku daleko od stolu dá mozku skutečnou pauzu a tělu skutečné jídlo",
+     "oběd si před jídlem vyfotím v aplikaci calyra, trvá to dvě vteřiny"
+    ],
+    "chute": "miska, vidlička a nejbližší lavička"
    }
   },
   {

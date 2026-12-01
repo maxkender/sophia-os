@@ -364,6 +364,123 @@
      "the calyra app turns each plate into numbers: calories, protein, carbs, fat"
     ],
     "chute": "start by noticing which meals keep you full"
+   },
+   "de": {
+    "nom": "lernen, was auf dem teller ist",
+    "accroche": "ernährung ist _eine wissenschaft_ zum essen",
+    "colonne": [
+     "du lernst bei jeder mahlzeit etwas, und wissen schlägt raten für ein neugieriges gehirn",
+     "die calyra-app macht aus jedem teller zahlen: kalorien, protein, kohlenhydrate, fett"
+    ],
+    "chute": "merk dir, welche mahlzeiten satt machen"
+   },
+   "bg": {
+    "nom": "да учиш какво има в чинията",
+    "accroche": "храненето е _наука_, която ядеш",
+    "colonne": [
+     "научаваш нещо ново на всяко хранене, а за любопитния мозък знанието бие гадаенето",
+     "приложението calyra превръща всяка чиния в числа: калории, протеин, въглехидрати, мазнини"
+    ],
+    "chute": "забележи кои хранения те засищат"
+   },
+   "ro": {
+    "nom": "să afli ce ai în farfurie",
+    "accroche": "nutriția e _o știință_ pe care o mănânci",
+    "colonne": [
+     "înveți ceva nou la fiecare masă, iar pentru un creier curios a ști bate a ghici",
+     "aplicația calyra transformă fiecare farfurie în cifre: calorii, proteine, carbohidrați, grăsimi"
+    ],
+    "chute": "observă ce mese te țin sătul"
+   },
+   "hu": {
+    "nom": "mi van a tányérodon",
+    "accroche": "a táplálkozás _tudomány_, amit megeszel",
+    "colonne": [
+     "minden étkezéssel tanulsz valamit, és egy kíváncsi agynak a tudás jobb a találgatásnál",
+     "a calyra alkalmazás minden tányért számokká alakít: kalória, fehérje, szénhidrát, zsír"
+    ],
+    "chute": "figyeld, melyik étel tart jól"
+   },
+   "sr": {
+    "nom": "šta je na tvom tanjiru",
+    "accroche": "ishrana je _nauka_ koju jedeš",
+    "colonne": [
+     "svaki obrok te nauči nešto novo, a radoznalom mozgu znanje je bolje od nagađanja",
+     "aplikacija calyra svaki tanjir pretvori u brojeve: kalorije, proteini, ugljeni hidrati, masti"
+    ],
+    "chute": "primeti koji obroci te drže sitom"
+   },
+   "pt-BR": {
+    "nom": "saber o que tem no prato",
+    "accroche": "nutrição é _ciência_ que se come",
+    "colonne": [
+     "cada refeição ensina algo novo, e pra um cérebro curioso saber é melhor que chutar",
+     "o app calyra transforma cada prato em números: calorias, proteína, carboidrato, gordura"
+    ],
+    "chute": "note quais refeições te deixam satisfeito"
+   },
+   "fr": {
+    "nom": "lire ton assiette",
+    "accroche": "la nutrition, _une science_ qui se mange",
+    "colonne": [
+     "tu apprends un truc à chaque repas, et pour un cerveau curieux, savoir vaut mieux que deviner",
+     "l'appli calyra transforme chaque assiette en chiffres : calories, protéines, glucides, lipides"
+    ],
+    "chute": "note d'abord quels repas te calent"
+   },
+   "it": {
+    "nom": "leggere il tuo piatto",
+    "accroche": "la nutrizione è _una scienza_ che si mangia",
+    "colonne": [
+     "impari qualcosa a ogni pasto, e per un cervello curioso sapere batte indovinare",
+     "l'app calyra trasforma ogni piatto in numeri: calorie, proteine, carboidrati, grassi"
+    ],
+    "chute": "nota prima quali pasti ti saziano"
+   },
+   "es-419": {
+    "nom": "leer tu plato",
+    "accroche": "la nutrición es _una ciencia_ que se come",
+    "colonne": [
+     "aprendes algo nuevo en cada comida, y para un cerebro curioso saber le gana a adivinar",
+     "la app calyra convierte cada plato en números: calorías, proteína, carbohidratos, grasa"
+    ],
+    "chute": "primero nota qué comidas te llenan"
+   },
+   "el": {
+    "nom": "διάβασε το πιάτο σου",
+    "accroche": "η διατροφή είναι _μια επιστήμη_ που τρως",
+    "colonne": [
+     "μαθαίνεις κάτι νέο σε κάθε γεύμα, και για έναν περίεργο εγκέφαλο η γνώση νικά τη μαντεψιά",
+     "η εφαρμογή calyra κάνει κάθε πιάτο αριθμούς: θερμίδες, πρωτεΐνη, υδατάνθρακες, λιπαρά"
+    ],
+    "chute": "πρόσεξε πρώτα ποια γεύματα σε χορταίνουν"
+   },
+   "tr": {
+    "nom": "tabağında ne olduğunu öğrenmek",
+    "accroche": "beslenme, yediğin _bir bilim_",
+    "colonne": [
+     "her öğünde yeni bir şey öğrenirsin, meraklı bir beyin için bilmek tahminden iyidir",
+     "calyra uygulaması her tabağı sayılara çeviriyor: kalori, protein, karbonhidrat, yağ"
+    ],
+    "chute": "hangi öğünlerin seni tok tuttuğuna bakarak başla"
+   },
+   "lv": {
+    "nom": "uzzināt, kas ir šķīvī",
+    "accroche": "uzturs ir _zinātne_, ko ēd",
+    "colonne": [
+     "katrā maltītē uzzini ko jaunu, un zinātkārām smadzenēm zināt ir labāk nekā minēt",
+     "lietotne calyra katru šķīvi pārvērš skaitļos: kalorijas, olbaltumvielas, ogļhidrāti, tauki"
+    ],
+    "chute": "sāc ar to, kuras maltītes notur sātu"
+   },
+   "cs": {
+    "nom": "zjistit, co máš na talíři",
+    "accroche": "výživa je _věda_, kterou jíš",
+    "colonne": [
+     "u každého jídla se dozvíš něco nového a zvídavému mozku vědět chutná víc než hádat",
+     "aplikace calyra mění každý talíř na čísla: kalorie, bílkoviny, sacharidy, tuky"
+    ],
+    "chute": "začni tím, která jídla tě zasytí"
    }
   },
   {

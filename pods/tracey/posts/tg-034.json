@@ -236,6 +236,123 @@
      "i snap each box with the calyra app on sunday, then i don't think about it"
     ],
     "chute": "cook on sunday, portion into four boxes"
+   },
+   "de": {
+    "nom": "gesundes meal prep",
+    "accroche": "dein zukunfts-ich _sagt danke_",
+    "colonne": [
+     "schon gekochtes, ausgewogenes essen ist eine hürde weniger zwischen dir und einem guten tag",
+     "ich fotografiere jede box sonntags mit der calyra-app, dann denke ich nicht mehr dran"
+    ],
+    "chute": "sonntags kochen, in vier boxen teilen"
+   },
+   "bg": {
+    "nom": "здравословно meal prep",
+    "accroche": "бъдещото ти аз _ти благодари_",
+    "colonne": [
+     "вече сготвената балансирана храна е едно нещо по-малко между теб и един нормален ден",
+     "снимам всяка кутия с приложението calyra в неделя и после не мисля за нея"
+    ],
+    "chute": "готви в неделя, раздели в четири кутии"
+   },
+   "ro": {
+    "nom": "meal prep sănătos",
+    "accroche": "tu din viitor _îți mulțumești_",
+    "colonne": [
+     "mâncarea deja gătită și echilibrată e un lucru în minus între tine și o zi bună",
+     "fotografiez fiecare caserolă cu aplicația calyra duminica, apoi nu mă mai gândesc"
+    ],
+    "chute": "gătește duminică, împarte în patru caserole"
+   },
+   "hu": {
+    "nom": "egészséges meal prep",
+    "accroche": "a jövőbeli éned _megköszöni_",
+    "colonne": [
+     "a már megfőzött, kiegyensúlyozott étel eggyel kevesebb akadály egy jó nap előtt",
+     "vasárnap a calyra alkalmazással fotózok le minden dobozt, aztán nem gondolok rá"
+    ],
+    "chute": "főzz vasárnap, oszd négy dobozba"
+   },
+   "sr": {
+    "nom": "zdrava priprema obroka",
+    "accroche": "budući ti _kaže hvala_",
+    "colonne": [
+     "hrana koja je već skuvana i izbalansirana je jedna prepreka manje do dobrog dana",
+     "u nedelju slikam svaku kutiju aplikacijom calyra i onda ne mislim o tome"
+    ],
+    "chute": "kuvaj u nedelju, podeli u četiri kutije"
+   },
+   "pt-BR": {
+    "nom": "marmitas saudáveis",
+    "accroche": "o você do futuro _agradece_",
+    "colonne": [
+     "comida já pronta e equilibrada é um obstáculo a menos entre você e um dia bom",
+     "no domingo fotografo cada marmita com o app calyra e depois nem penso nisso"
+    ],
+    "chute": "cozinhe no domingo, divida em quatro potes"
+   },
+   "fr": {
+    "nom": "un meal prep sain",
+    "accroche": "le toi du futur _te remercie_",
+    "colonne": [
+     "un repas déjà cuisiné et équilibré, c'est un obstacle de moins entre toi et une bonne journée",
+     "je prends chaque boîte avec l'appli calyra le dimanche, puis je n'y pense plus"
+    ],
+    "chute": "cuisine le dimanche, répartis en quatre boîtes"
+   },
+   "it": {
+    "nom": "meal prep sano",
+    "accroche": "il te del futuro _ti ringrazia_",
+    "colonne": [
+     "cibo già cotto ed equilibrato è un ostacolo in meno tra te e una buona giornata",
+     "fotografo ogni contenitore con l'app calyra la domenica, poi non ci penso più"
+    ],
+    "chute": "cucina la domenica, dividi in quattro contenitori"
+   },
+   "es-419": {
+    "nom": "meal prep sano",
+    "accroche": "tu yo del futuro _te agradece_",
+    "colonne": [
+     "comida ya cocinada y balanceada es un obstáculo menos entre tú y un buen día",
+     "fotografío cada tupper con la app calyra el domingo y ya no lo pienso"
+    ],
+    "chute": "cocina el domingo, reparte en cuatro tuppers"
+   },
+   "el": {
+    "nom": "υγιεινό meal prep",
+    "accroche": "ο μελλοντικός εαυτός _σε ευχαριστεί_",
+    "colonne": [
+     "φαγητό ήδη μαγειρεμένο κι ισορροπημένο είναι ένα εμπόδιο λιγότερο ανάμεσα σε σένα και μια καλή μέρα",
+     "φωτογραφίζω κάθε ταπεράκι με την εφαρμογή calyra την κυριακή και δεν το σκέφτομαι"
+    ],
+    "chute": "μαγείρεψε κυριακή, μοίρασε σε τέσσερα ταπεράκια"
+   },
+   "tr": {
+    "nom": "sağlıklı yemek hazırlığı",
+    "accroche": "gelecekteki sen _teşekkür eder_",
+    "colonne": [
+     "önceden pişmiş dengeli yemek, seninle iyi bir gün arasındaki engellerden biri eksik demek",
+     "pazar günü her kutuyu calyra uygulamasıyla çekiyorum, sonra hiç düşünmüyorum"
+    ],
+    "chute": "pazar pişir, dört kutuya böl"
+   },
+   "lv": {
+    "nom": "veselīga ēdiena gatavošana",
+    "accroche": "nākotnes tu _saka paldies_",
+    "colonne": [
+     "jau gatavs un sabalansēts ēdiens ir viens šķērslis mazāk starp tevi un labu dienu",
+     "svētdien nofotografēju katru kastīti ar lietotni calyra un vairs par to nedomāju"
+    ],
+    "chute": "gatavo svētdien, sadali četrās kastītēs"
+   },
+   "cs": {
+    "nom": "zdravé předvaření",
+    "accroche": "budoucí ty _ti poděkuje_",
+    "colonne": [
+     "už uvařené a vyvážené jídlo je o jednu překážku míň mezi tebou a slušným dnem",
+     "v neděli vyfotím každou krabičku v aplikaci calyra a pak to neřeším"
+    ],
+    "chute": "uvař v neděli, rozděl do čtyř krabiček"
    }
   },
   {

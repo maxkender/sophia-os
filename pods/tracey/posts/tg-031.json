@@ -236,6 +236,123 @@
      "the calyra app turns those photos into calories and nutrients for me"
     ],
     "chute": "one week of photos tells you more than any diet"
+   },
+   "de": {
+    "nom": "jede mahlzeit fotografieren",
+    "accroche": "ein essenstagebuch _ohne schreiben_",
+    "colonne": [
+     "klingt komisch, aber ein foto dauert zwei sekunden und zeigt muster, die du sonst nie siehst",
+     "die calyra-app macht aus diesen fotos kalorien und nährstoffe"
+    ],
+    "chute": "eine woche fotos sagt mehr als jede diät"
+   },
+   "bg": {
+    "nom": "да снимаш всяко хранене",
+    "accroche": "хранителен дневник _без писане_",
+    "colonne": [
+     "звучи странно, но снимката отнема две секунди и показва модели, които иначе не би видял",
+     "приложението calyra превръща тези снимки в калории и вещества"
+    ],
+    "chute": "седмица снимки казва повече от всяка диета"
+   },
+   "ro": {
+    "nom": "să fotografiezi fiecare masă",
+    "accroche": "un jurnal de mâncare _fără scris_",
+    "colonne": [
+     "sună ciudat, dar o poză durează două secunde și arată tipare pe care altfel nu le-ai vedea",
+     "aplicația calyra transformă pozele astea în calorii și nutrienți"
+    ],
+    "chute": "o săptămână de poze spune mai mult decât orice dietă"
+   },
+   "hu": {
+    "nom": "minden étel lefotózása",
+    "accroche": "étkezési napló _írás nélkül_",
+    "colonne": [
+     "furán hangzik, de egy fotó két másodperc, és olyan mintákat mutat, amiket sosem vennél észre",
+     "a calyra alkalmazás ezekből a fotókból kalóriát és tápanyagokat csinál nekem"
+    ],
+    "chute": "egy hét fotó többet mond bármilyen diétánál"
+   },
+   "sr": {
+    "nom": "slikanje svakog obroka",
+    "accroche": "dnevnik ishrane _bez pisanja_",
+    "colonne": [
+     "zvuči čudno, ali slika traje dve sekunde i pokaže obrasce koje nikad ne bi primetio",
+     "aplikacija calyra mi te slike pretvori u kalorije i nutrijente"
+    ],
+    "chute": "nedelja slika kaže više od bilo koje dijete"
+   },
+   "pt-BR": {
+    "nom": "fotografar toda refeição",
+    "accroche": "um diário alimentar _sem escrever_",
+    "colonne": [
+     "parece estranho, mas uma foto leva dois segundos e mostra padrões que você nunca notaria",
+     "o app calyra transforma essas fotos em calorias e nutrientes pra mim"
+    ],
+    "chute": "uma semana de fotos diz mais que qualquer dieta"
+   },
+   "fr": {
+    "nom": "photographier chaque repas",
+    "accroche": "un journal _sans rien_ écrire",
+    "colonne": [
+     "ça paraît bizarre, mais une photo prend deux secondes et montre des habitudes que tu ne verrais jamais",
+     "l'appli calyra transforme ces photos en calories et en nutriments pour moi"
+    ],
+    "chute": "une semaine de photos en dit plus qu'un régime"
+   },
+   "it": {
+    "nom": "fotografare ogni pasto",
+    "accroche": "un diario _senza scrivere_",
+    "colonne": [
+     "sembra strano, ma una foto richiede due secondi e mostra abitudini che non noteresti mai",
+     "l'app calyra trasforma quelle foto in calorie e nutrienti per me"
+    ],
+    "chute": "una settimana di foto dice più di una dieta"
+   },
+   "es-419": {
+    "nom": "fotografiar cada comida",
+    "accroche": "un diario _sin escribir_",
+    "colonne": [
+     "suena raro, pero una foto toma dos segundos y muestra patrones que nunca notarías",
+     "la app calyra convierte esas fotos en calorías y nutrientes"
+    ],
+    "chute": "una semana de fotos dice más que una dieta"
+   },
+   "el": {
+    "nom": "φωτογράφισε κάθε γεύμα",
+    "accroche": "ημερολόγιο _χωρίς γράψιμο_",
+    "colonne": [
+     "ακούγεται περίεργο, αλλά μια φωτό θέλει δύο δευτερόλεπτα και δείχνει μοτίβα που δεν θα πρόσεχες ποτέ",
+     "η εφαρμογή calyra κάνει αυτές τις φωτό θερμίδες και θρεπτικά για μένα"
+    ],
+    "chute": "μια εβδομάδα φωτό λέει πιο πολλά από κάθε δίαιτα"
+   },
+   "tr": {
+    "nom": "her öğünü fotoğraflamak",
+    "accroche": "_yazısız_ bir yemek günlüğü",
+    "colonne": [
+     "tuhaf geliyor ama bir fotoğraf iki saniye sürer ve asla fark etmeyeceğin kalıpları gösterir",
+     "calyra uygulaması bu fotoğrafları benim için kalori ve besinlere çeviriyor"
+    ],
+    "chute": "bir haftalık fotoğraf her diyetten çok şey anlatır"
+   },
+   "lv": {
+    "nom": "fotografēt katru maltīti",
+    "accroche": "ēdiena dienasgrāmata _bez rakstīšanas_",
+    "colonne": [
+     "izklausās dīvaini, bet bilde aizņem divas sekundes un rāda likumsakarības, ko nekad nepamanītu",
+     "lietotne calyra šīs bildes man pārvērš kalorijās un uzturvielās"
+    ],
+    "chute": "nedēļa bilžu pastāsta vairāk nekā jebkura diēta"
+   },
+   "cs": {
+    "nom": "fotit každé jídlo",
+    "accroche": "deník jídla _bez psaní_",
+    "colonne": [
+     "zní to divně, ale fotka trvá dvě vteřiny a ukáže vzorce, kterých by sis nikdy nevšimla",
+     "aplikace calyra mi z těch fotek dělá kalorie a živiny"
+    ],
+    "chute": "týden fotek řekne víc než jakákoli dieta"
    }
   },
   {

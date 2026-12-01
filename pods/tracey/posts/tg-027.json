@@ -180,6 +180,123 @@
      "the calyra app shows me how a handful of berries changes my breakfast"
     ],
     "chute": "a handful of berries makes any breakfast better"
+   },
+   "de": {
+    "nom": "mehr obst essen",
+    "accroche": "dopamin _zum essen_",
+    "colonne": [
+     "bunte farben sind eine kleine belohnung vor dem ersten bissen, und obst bringt ballaststoffe und vitamine",
+     "die calyra-app zeigt mir, wie eine handvoll beeren mein frühstück verändert"
+    ],
+    "chute": "eine handvoll beeren macht jedes frühstück besser"
+   },
+   "bg": {
+    "nom": "да ядеш повече плодове",
+    "accroche": "допамин, който _се яде_",
+    "colonne": [
+     "ярките цветове са малка награда преди първата хапка, а плодовете дават фибри и витамини",
+     "приложението calyra ми показва как шепа горски плодове променя закуската ми"
+    ],
+    "chute": "шепа горски плодове подобрява всяка закуска"
+   },
+   "ro": {
+    "nom": "să mănânci mai multe fructe",
+    "accroche": "dopamină _care se mănâncă_",
+    "colonne": [
+     "culorile vii sunt o mică recompensă înainte de prima înghițitură, iar fructele aduc fibre și vitamine",
+     "aplicația calyra îmi arată cum o mână de fructe de pădure îmi schimbă micul dejun"
+    ],
+    "chute": "o mână de fructe de pădure face orice mic dejun mai bun"
+   },
+   "hu": {
+    "nom": "több gyümölcs",
+    "accroche": "dopamin, amit _megehetsz_",
+    "colonne": [
+     "az élénk színek kis jutalom az első falat előtt, a gyümölcs pedig rostot és vitamint ad",
+     "a calyra alkalmazás megmutatja, mennyit változtat a reggelimen egy marék bogyó"
+    ],
+    "chute": "egy marék bogyó minden reggelit jobbá tesz"
+   },
+   "sr": {
+    "nom": "više voća",
+    "accroche": "dopamin koji _možeš da pojedeš_",
+    "colonne": [
+     "jarke boje su mala nagrada pre prvog zalogaja, a voće daje vlakna i vitamine",
+     "aplikacija calyra mi pokaže koliko šaka bobica menja moj doručak"
+    ],
+    "chute": "šaka bobica svaki doručak čini boljim"
+   },
+   "pt-BR": {
+    "nom": "comer mais fruta",
+    "accroche": "dopamina que _dá pra comer_",
+    "colonne": [
+     "cores vivas são uma pequena recompensa antes da primeira mordida, e fruta traz fibra e vitaminas",
+     "o app calyra me mostra quanto um punhado de frutas vermelhas muda meu café da manhã"
+    ],
+    "chute": "um punhado de frutas vermelhas melhora qualquer café"
+   },
+   "fr": {
+    "nom": "manger plus de fruits",
+    "accroche": "de la dopamine _qui se_ mange",
+    "colonne": [
+     "les couleurs vives sont une petite récompense avant la première bouchée, et les fruits apportent fibres et vitamines",
+     "l'appli calyra me montre ce qu'une poignée de fruits rouges change à mon petit-déj"
+    ],
+    "chute": "une poignée de fruits rouges, et c'est mieux"
+   },
+   "it": {
+    "nom": "mangiare più frutta",
+    "accroche": "dopamina _da mangiare_",
+    "colonne": [
+     "i colori vivaci sono un piccolo premio prima del primo morso, e la frutta porta fibre e vitamine",
+     "l'app calyra mi mostra cosa cambia una manciata di frutti di bosco nella colazione"
+    ],
+    "chute": "una manciata di frutti di bosco migliora la colazione"
+   },
+   "es-419": {
+    "nom": "comer más fruta",
+    "accroche": "dopamina que _se come_",
+    "colonne": [
+     "los colores vivos son una pequeña recompensa antes del primer bocado, y la fruta suma fibra y vitaminas",
+     "la app calyra me muestra cómo un puñado de frutos rojos cambia mi desayuno"
+    ],
+    "chute": "un puñado de frutos rojos mejora cualquier desayuno"
+   },
+   "el": {
+    "nom": "να τρως πιο πολλά φρούτα",
+    "accroche": "ντοπαμίνη _που τρώγεται_",
+    "colonne": [
+     "τα ζωηρά χρώματα είναι μια μικρή ανταμοιβή πριν την πρώτη μπουκιά, και τα φρούτα δίνουν ίνες και βιταμίνες",
+     "η εφαρμογή calyra μου δείχνει πώς μια χούφτα μούρα αλλάζει το πρωινό μου"
+    ],
+    "chute": "μια χούφτα μούρα κάνει κάθε πρωινό καλύτερο"
+   },
+   "tr": {
+    "nom": "daha çok meyve yemek",
+    "accroche": "_yiyebileceğin_ dopamin",
+    "colonne": [
+     "parlak renkler ilk lokmadan önce küçük bir ödül, meyve de lif ve vitamin katar",
+     "calyra uygulaması bir avuç meyvenin kahvaltımı nasıl değiştirdiğini gösteriyor"
+    ],
+    "chute": "bir avuç meyve her kahvaltıyı güzelleştirir"
+   },
+   "lv": {
+    "nom": "ēst vairāk augļu",
+    "accroche": "dopamīns, ko _var apēst_",
+    "colonne": [
+     "spilgtas krāsas ir maza balva pirms pirmā kumosa, un augļi dod šķiedrvielas un vitamīnus",
+     "lietotne calyra rāda, kā sauja ogu maina manas brokastis"
+    ],
+    "chute": "sauja ogu uzlabo jebkuras brokastis"
+   },
+   "cs": {
+    "nom": "jíst víc ovoce",
+    "accroche": "dopamin, který _sníš_",
+    "colonne": [
+     "zářivé barvy jsou malá odměna před prvním soustem a ovoce přidá vlákninu a vitamíny",
+     "aplikace calyra mi ukazuje, jak hrst ovoce změní moji snídani"
+    ],
+    "chute": "hrst bobulí vylepší každou snídani"
    }
   },
   {

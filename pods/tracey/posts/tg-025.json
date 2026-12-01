@@ -180,6 +180,123 @@
      "my friends now snap their plates with the calyra app too, it's a game"
     ],
     "chute": "one big dish, everyone brings a side"
+   },
+   "de": {
+    "nom": "gesund kochen für freunde",
+    "accroche": "die dinnerparty _ist das hobby_",
+    "colonne": [
+     "leute plus eine aufgabe ist die einfachste art, gesellig zu sein, und ein gesundes gericht überrascht",
+     "meine freunde fotografieren ihre teller jetzt auch mit der calyra-app, es ist ein spiel"
+    ],
+    "chute": "ein großes gericht, jeder bringt eine beilage"
+   },
+   "bg": {
+    "nom": "здравословно готвене за приятели",
+    "accroche": "вечерята _е хобито_",
+    "colonne": [
+     "хора плюс задача е най-лесният начин да общуваш, а здравословното ястие е приятна изненада",
+     "приятелите ми вече също снимат чиниите си с приложението calyra, стана игра"
+    ],
+    "chute": "едно голямо ястие, всеки носи гарнитура"
+   },
+   "ro": {
+    "nom": "să gătești sănătos pentru prieteni",
+    "accroche": "cina cu prieteni _e hobby-ul_",
+    "colonne": [
+     "oameni plus o sarcină e cel mai ușor mod de a socializa, iar un fel sănătos e o surpriză plăcută",
+     "acum și prietenii mei își fotografiază farfuriile cu aplicația calyra, e un joc"
+    ],
+    "chute": "un fel mare, fiecare aduce o garnitură"
+   },
+   "hu": {
+    "nom": "egészséges főzés barátoknak",
+    "accroche": "a vacsoraparti _maga a hobbi_",
+    "colonne": [
+     "emberek plusz egy feladat a legkönnyebb társasági forma, és egy egészséges étel jó meglepetés",
+     "a barátaim is a calyra alkalmazással fotózzák a tányérjukat, ez egy játék"
+    ],
+    "chute": "egy nagy étel, mindenki hoz egy köretet"
+   },
+   "sr": {
+    "nom": "zdravo kuvanje za prijatelje",
+    "accroche": "večera s društvom je _sam hobi_",
+    "colonne": [
+     "ljudi plus zadatak je najlakše druženje, a zdravo jelo je lepo iznenađenje",
+     "i moji prijatelji sad slikaju tanjire aplikacijom calyra, to je igra"
+    ],
+    "chute": "jedno veliko jelo, svako donese prilog"
+   },
+   "pt-BR": {
+    "nom": "cozinhar saudável pros amigos",
+    "accroche": "o jantar com amigos _é o hobby_",
+    "colonne": [
+     "pessoas mais uma tarefa é o jeito mais fácil de socializar, e um prato saudável é uma boa surpresa",
+     "meus amigos agora também fotografam o prato com o app calyra, virou um jogo"
+    ],
+    "chute": "um prato grande, cada um traz um acompanhamento"
+   },
+   "fr": {
+    "nom": "cuisiner sain pour des amis",
+    "accroche": "le dîner _est le_ loisir",
+    "colonne": [
+     "des gens plus une tâche, c'est la façon la plus simple de voir du monde, et un plat sain surprend",
+     "mes amis prennent aussi leurs assiettes avec l'appli calyra maintenant, c'est devenu un jeu"
+    ],
+    "chute": "un grand plat, chacun apporte un accompagnement"
+   },
+   "it": {
+    "nom": "cucinare sano per gli amici",
+    "accroche": "la cena _è l'hobby_",
+    "colonne": [
+     "persone più un compito è il modo più facile di socializzare, e un piatto sano è una bella sorpresa",
+     "ora anche i miei amici fotografano i piatti con l'app calyra, è diventato un gioco"
+    ],
+    "chute": "un piatto grande, ognuno porta un contorno"
+   },
+   "es-419": {
+    "nom": "cocinar sano para amigos",
+    "accroche": "la cena _es el_ hobby",
+    "colonne": [
+     "gente más una tarea es la forma más fácil de socializar, y un plato sano es una linda sorpresa",
+     "mis amigos ahora también fotografían sus platos con la app calyra, es un juego"
+    ],
+    "chute": "un plato grande, cada quien trae un acompañamiento"
+   },
+   "el": {
+    "nom": "υγιεινό μαγείρεμα για φίλους",
+    "accroche": "το τραπέζι _είναι το_ χόμπι",
+    "colonne": [
+     "άνθρωποι συν μια δουλειά είναι ο πιο εύκολος τρόπος να βγεις, κι ένα υγιεινό πιάτο είναι ωραία έκπληξη",
+     "οι φίλοι μου τώρα φωτογραφίζουν κι αυτοί τα πιάτα με την εφαρμογή calyra, έγινε παιχνίδι"
+    ],
+    "chute": "ένα μεγάλο φαγητό, ο καθένας φέρνει συνοδευτικό"
+   },
+   "tr": {
+    "nom": "arkadaşlara sağlıklı yemek",
+    "accroche": "yemek daveti _hobinin kendisi_",
+    "colonne": [
+     "insanlar artı bir görev, sosyalleşmenin en kolay hali, sağlıklı bir yemek de güzel bir sürpriz",
+     "arkadaşlarım da artık tabaklarını calyra uygulamasıyla çekiyor, bir oyun oldu"
+    ],
+    "chute": "büyük bir yemek, herkes bir yan yemek getirir"
+   },
+   "lv": {
+    "nom": "veselīgi gatavot draugiem",
+    "accroche": "vakariņas _ir hobijs_",
+    "colonne": [
+     "cilvēki plus uzdevums ir vieglākā socializēšanās, un veselīgs ēdiens ir patīkams pārsteigums",
+     "draugi tagad arī fotografē šķīvjus ar lietotni calyra, tā ir spēle"
+    ],
+    "chute": "viens liels ēdiens, katrs atnes piedevu"
+   },
+   "cs": {
+    "nom": "vařit zdravě pro přátele",
+    "accroche": "večeře s přáteli _je koníček_",
+    "colonne": [
+     "lidi plus úkol je nejsnazší způsob, jak se stýkat, a zdravé jídlo je milé překvapení",
+     "přátelé si teď taky fotí talíře v aplikaci calyra, je to hra"
+    ],
+    "chute": "jedno velké jídlo, každý přinese přílohu"
    }
   },
   {

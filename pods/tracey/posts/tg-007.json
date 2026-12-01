@@ -180,6 +180,123 @@
      "the calyra app showed me my cheapest dinner had more protein than my takeout"
     ],
     "chute": "rice, beans and eggs cost almost nothing"
+   },
+   "de": {
+    "nom": "günstig gesund essen",
+    "accroche": "gesund _muss nicht_ teuer sein",
+    "colonne": [
+     "reis, bohnen und eier sind billig und ausgewogen, und wenn du weißt, was drin ist, bleibt es",
+     "die calyra-app hat mir gezeigt: mein billigstes essen hat mehr protein als mein takeaway"
+    ],
+    "chute": "reis, bohnen und eier kosten fast nichts"
+   },
+   "bg": {
+    "nom": "здравословно и евтино",
+    "accroche": "здравословното _не струва_ повече",
+    "colonne": [
+     "ориз, боб и яйца са евтини и балансирани, а когато знаеш какво има в тях, навикът остава",
+     "приложението calyra ми показа, че най-евтината ми вечеря има повече протеин от храната за вкъщи"
+    ],
+    "chute": "ориз, боб и яйца почти нищо не струват"
+   },
+   "ro": {
+    "nom": "să mănânci sănătos ieftin",
+    "accroche": "sănătos _nu costă_ mai mult",
+    "colonne": [
+     "orezul, fasolea și ouăle sunt ieftine și echilibrate, iar când știi ce e în ele, obiceiul rămâne",
+     "aplicația calyra mi-a arătat că cea mai ieftină cină a mea avea mai multe proteine decât mâncarea comandată"
+    ],
+    "chute": "orez, fasole și ouă costă aproape nimic"
+   },
+   "hu": {
+    "nom": "olcsón egészségesen",
+    "accroche": "az egészséges étel _nem drágább_",
+    "colonne": [
+     "a rizs, a bab és a tojás olcsó és kiegyensúlyozott, és ha tudod, mi van bennük, megmarad a szokás",
+     "a calyra alkalmazás megmutatta, hogy a legolcsóbb vacsorámban több a fehérje, mint a rendelésben"
+    ],
+    "chute": "rizs, bab és tojás szinte semmibe sem kerül"
+   },
+   "sr": {
+    "nom": "zdravo za malo para",
+    "accroche": "zdrava hrana _ne košta_ više",
+    "colonne": [
+     "pirinač, pasulj i jaja su jeftini i izbalansirani, a kad znaš šta je u njima, navika ostaje",
+     "aplikacija calyra mi je pokazala da najjeftinija večera ima više proteina od dostave"
+    ],
+    "chute": "pirinač, pasulj i jaja skoro ništa ne koštaju"
+   },
+   "pt-BR": {
+    "nom": "comer bem gastando pouco",
+    "accroche": "comida saudável _não custa_ mais",
+    "colonne": [
+     "arroz, feijão e ovo são baratos e equilibrados, e saber o que tem neles ajuda o hábito a ficar",
+     "o app calyra me mostrou que meu jantar mais barato tinha mais proteína que o delivery"
+    ],
+    "chute": "arroz, feijão e ovo custam quase nada"
+   },
+   "fr": {
+    "nom": "manger sain pour pas cher",
+    "accroche": "manger sain _ne coûte pas_ plus",
+    "colonne": [
+     "riz, haricots et œufs, c'est pas cher et équilibré, et savoir ce qu'il y a dedans fait tenir l'habitude",
+     "l'appli calyra m'a montré que mon dîner le moins cher avait plus de protéines que mes plats livrés"
+    ],
+    "chute": "riz, haricots et œufs, presque rien"
+   },
+   "it": {
+    "nom": "mangiare sano spendendo poco",
+    "accroche": "mangiare sano _non costa_ di più",
+    "colonne": [
+     "riso, fagioli e uova costano poco e sono equilibrati, e sapere cosa contengono fa durare l'abitudine",
+     "l'app calyra mi ha mostrato che la mia cena più economica aveva più proteine del delivery"
+    ],
+    "chute": "riso, fagioli e uova costano quasi niente"
+   },
+   "es-419": {
+    "nom": "comer sano por menos",
+    "accroche": "comer sano _no cuesta_ más",
+    "colonne": [
+     "arroz, frijoles y huevos son baratos y balanceados, y saber qué tienen hace que el hábito dure",
+     "la app calyra me mostró que mi cena más barata tenía más proteína que mi delivery"
+    ],
+    "chute": "arroz, frijoles y huevos cuestan casi nada"
+   },
+   "el": {
+    "nom": "υγιεινά με λιγότερα",
+    "accroche": "το υγιεινό _δεν κοστίζει_ πιο πολύ",
+    "colonne": [
+     "ρύζι, φασόλια και αυγά είναι φθηνά και ισορροπημένα, και αν ξέρεις τι έχουν η συνήθεια μένει",
+     "η εφαρμογή calyra μου έδειξε ότι το πιο φθηνό μου δείπνο είχε πιο πολλή πρωτεΐνη από το delivery"
+    ],
+    "chute": "ρύζι, φασόλια και αυγά κοστίζουν ελάχιστα"
+   },
+   "tr": {
+    "nom": "daha ucuza sağlıklı beslenmek",
+    "accroche": "sağlıklı yemek _daha pahalı_ değil",
+    "colonne": [
+     "pirinç, fasulye ve yumurta ucuz ve dengeli, içeriğini bilmek alışkanlığı kalıcı yapar",
+     "calyra uygulaması en ucuz akşam yemeğimin paket yemekten daha çok protein içerdiğini gösterdi"
+    ],
+    "chute": "pirinç, fasulye ve yumurta neredeyse bedava"
+   },
+   "lv": {
+    "nom": "ēst veselīgāk lētāk",
+    "accroche": "veselīgs ēdiens _nav dārgāks_",
+    "colonne": [
+     "rīsi, pupiņas un olas ir lēti un sabalansēti, un zināt, kas tajos ir, palīdz ieradumam noturēties",
+     "lietotne calyra parādīja, ka manās lētākajās vakariņās ir vairāk olbaltumvielu nekā līdzņemamajā"
+    ],
+    "chute": "rīsi, pupiņas un olas maksā gandrīz neko"
+   },
+   "cs": {
+    "nom": "jíst zdravěji levněji",
+    "accroche": "zdravé jídlo _není dražší_",
+    "colonne": [
+     "rýže, fazole a vejce jsou levné a vyvážené, a když víš, co v nich je, zvyk vydrží",
+     "aplikace calyra mi ukázala, že moje nejlevnější večeře má víc bílkovin než rozvoz"
+    ],
+    "chute": "rýže, fazole a vejce stojí skoro nic"
    }
   },
   {

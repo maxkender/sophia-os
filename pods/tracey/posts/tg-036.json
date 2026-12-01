@@ -241,6 +241,123 @@
      "the calyra app is how i learned what was on my plate"
     ],
     "chute": "even avocado toast with eggs counts"
+   },
+   "de": {
+    "nom": "du weißt, was du isst",
+    "accroche": "dein teller _ergibt sinn_",
+    "colonne": [
+     "du merkst endlich, was dich satt hält und was dich eine stunde später hungrig lässt",
+     "mit der calyra-app habe ich gelernt, was auf meinem teller ist"
+    ],
+    "chute": "auch avocado-toast mit eiern zählt"
+   },
+   "bg": {
+    "nom": "знаеш какво ядеш",
+    "accroche": "чинията ти _има смисъл_ вече",
+    "colonne": [
+     "най-накрая забелязваш какво те засища и какво те оставя гладен след час",
+     "с приложението calyra научих какво има в чинията ми"
+    ],
+    "chute": "дори тост с авокадо и яйца се брои"
+   },
+   "ro": {
+    "nom": "știi ce mănânci",
+    "accroche": "farfuria ta _are sens_ acum",
+    "colonne": [
+     "în sfârșit observi ce te ține sătul și ce te lasă flămând după o oră",
+     "cu aplicația calyra am învățat ce aveam în farfurie"
+    ],
+    "chute": "contează și pâinea cu avocado și ouă"
+   },
+   "hu": {
+    "nom": "tudod, mit eszel",
+    "accroche": "a tányérodnak _van értelme_",
+    "colonne": [
+     "végre észreveszed, mi tart jóllakottan, és mitől leszel egy óra múlva éhes",
+     "a calyra alkalmazással tanultam meg, mi van a tányéromon"
+    ],
+    "chute": "az avokádós pirítós tojással is számít"
+   },
+   "sr": {
+    "nom": "znaš šta jedeš",
+    "accroche": "tvoj tanjir _ima smisla_",
+    "colonne": [
+     "konačno primećuješ šta te drži sitim, a posle čega si gladan već za sat",
+     "aplikacijom calyra sam naučila šta je na mom tanjiru"
+    ],
+    "chute": "i tost s avokadom i jajima se računa"
+   },
+   "pt-BR": {
+    "nom": "você sabe o que come",
+    "accroche": "seu prato _faz sentido_ agora",
+    "colonne": [
+     "você finalmente percebe o que te deixa satisfeito e o que te deixa com fome uma hora depois",
+     "foi com o app calyra que aprendi o que tinha no meu prato"
+    ],
+    "chute": "até torrada com abacate e ovos conta"
+   },
+   "fr": {
+    "nom": "tu sais ce que tu manges",
+    "accroche": "ton assiette _a du sens_ maintenant",
+    "colonne": [
+     "tu remarques enfin ce qui te cale et ce qui te laisse sur ta faim une heure après",
+     "c'est avec l'appli calyra que j'ai compris ce qu'il y avait dans mon assiette"
+    ],
+    "chute": "même un avocado toast aux œufs compte"
+   },
+   "it": {
+    "nom": "sai cosa mangi",
+    "accroche": "il tuo piatto _ha senso_ ora",
+    "colonne": [
+     "finalmente noti cosa ti sazia e cosa ti lascia fame un'ora dopo",
+     "è con l'app calyra che ho capito cosa c'era nel mio piatto"
+    ],
+    "chute": "anche un avocado toast con le uova conta"
+   },
+   "es-419": {
+    "nom": "sabes lo que comes",
+    "accroche": "tu plato _tiene sentido_ ahora",
+    "colonne": [
+     "por fin notas qué te llena y qué te deja con hambre una hora después",
+     "con la app calyra aprendí qué había en mi plato"
+    ],
+    "chute": "hasta un pan con aguacate y huevo cuenta"
+   },
+   "el": {
+    "nom": "ξέρεις τι τρως",
+    "accroche": "το πιάτο σου _βγάζει νόημα_",
+    "colonne": [
+     "επιτέλους προσέχεις τι σε χορταίνει και τι σε αφήνει πεινασμένο μια ώρα μετά",
+     "με την εφαρμογή calyra έμαθα τι είχε το πιάτο μου"
+    ],
+    "chute": "ακόμα κι ένα avocado toast με αυγά μετράει"
+   },
+   "tr": {
+    "nom": "ne yediğini biliyorsun",
+    "accroche": "tabağın artık _anlam taşıyor_",
+    "colonne": [
+     "sonunda seni neyin tok tuttuğunu, neyin bir saat sonra acıktırdığını fark ediyorsun",
+     "tabağımda ne olduğunu calyra uygulamasıyla öğrendim"
+    ],
+    "chute": "yumurtalı avokado tost bile sayılır"
+   },
+   "lv": {
+    "nom": "tu zini, ko ēd",
+    "accroche": "tavs šķīvis _beidzot saprotams_",
+    "colonne": [
+     "tu beidzot pamani, kas notur sātu un pēc kā esi izsalcis jau pēc stundas",
+     "ar lietotni calyra es uzzināju, kas ir manā šķīvī"
+    ],
+    "chute": "pat avokado grauzdiņš ar olām skaitās"
+   },
+   "cs": {
+    "nom": "víš, co jíš",
+    "accroche": "tvůj talíř _dává smysl_",
+    "colonne": [
+     "konečně si všímáš, co tě zasytí a po čem máš za hodinu zase hlad",
+     "díky aplikaci calyra jsem zjistila, co mám na talíři"
+    ],
+    "chute": "i avokádový toast s vejci se počítá"
    }
   },
   {

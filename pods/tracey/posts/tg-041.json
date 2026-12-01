@@ -236,6 +236,123 @@
      "the calyra app showed me i was eating almost no protein before noon"
     ],
     "chute": "something with protein, carbs and fruit before coffee number two"
+   },
+   "de": {
+    "nom": "eine ausgewogene mahlzeit",
+    "accroche": "der nebel geht _nach dem_ essen",
+    "colonne": [
+     "brain fog ist oft nur ein leerer magen, und essen mit protein und kohlenhydraten bringt die energie zurück",
+     "die calyra-app hat mir gezeigt, dass ich vor mittag fast kein protein gegessen habe"
+    ],
+    "chute": "protein, kohlenhydrate und obst vor dem zweiten kaffee"
+   },
+   "bg": {
+    "nom": "балансирано хранене",
+    "accroche": "мъглата се вдига _след като_ ядеш",
+    "colonne": [
+     "мозъчната мъгла често е просто празен стомах, а храна с протеин и въглехидрати връща енергията",
+     "приложението calyra ми показа, че преди обяд почти не ядях протеин"
+    ],
+    "chute": "протеин, въглехидрати и плод преди второто кафе"
+   },
+   "ro": {
+    "nom": "o masă echilibrată",
+    "accroche": "ceața se ridică _după ce_ mănânci",
+    "colonne": [
+     "ceața mentală e des doar un stomac gol, iar mâncarea cu proteine și carbohidrați aduce energia înapoi",
+     "aplicația calyra mi-a arătat că aproape nu mâncam proteine înainte de prânz"
+    ],
+    "chute": "proteine, carbohidrați și fructe înainte de a doua cafea"
+   },
+   "hu": {
+    "nom": "kiegyensúlyozott étel",
+    "accroche": "a köd _evés után_ oszlik",
+    "colonne": [
+     "az agyköd gyakran csak üres gyomor, és a fehérjés, szénhidrátos étel visszahozza az energiát",
+     "a calyra alkalmazás megmutatta, hogy dél előtt szinte semmi fehérjét nem eszem"
+    ],
+    "chute": "valami fehérjével, szénhidráttal és gyümölccsel a második kávé előtt"
+   },
+   "sr": {
+    "nom": "izbalansiran obrok",
+    "accroche": "magla se diže _posle jela_",
+    "colonne": [
+     "moždana magla je često samo prazan stomak, a hrana s proteinima i ugljenim hidratima vrati energiju",
+     "aplikacija calyra mi je pokazala da pre podne skoro ne jedem proteine"
+    ],
+    "chute": "nešto s proteinima, ugljenim hidratima i voćem pre druge kafe"
+   },
+   "pt-BR": {
+    "nom": "uma refeição equilibrada",
+    "accroche": "a névoa some _depois de comer_",
+    "colonne": [
+     "a névoa mental muitas vezes é só estômago vazio, e comida com proteína e carboidrato traz a energia de volta",
+     "o app calyra me mostrou que eu quase não comia proteína antes do meio-dia"
+    ],
+    "chute": "algo com proteína, carboidrato e fruta antes do segundo café"
+   },
+   "fr": {
+    "nom": "un repas équilibré",
+    "accroche": "le brouillard part _après le_ repas",
+    "colonne": [
+     "le cerveau dans le brouillard, c'est souvent juste un ventre vide, et protéines et glucides redonnent de l'énergie",
+     "l'appli calyra m'a montré que je ne mangeais presque pas de protéines avant midi"
+    ],
+    "chute": "protéines, glucides et un fruit avant le deuxième café"
+   },
+   "it": {
+    "nom": "un pasto equilibrato",
+    "accroche": "la nebbia sparisce _dopo mangiato_",
+    "colonne": [
+     "la nebbia mentale spesso è solo stomaco vuoto, e proteine e carboidrati riportano l'energia",
+     "l'app calyra mi ha mostrato che prima di mezzogiorno non mangiavo quasi proteine"
+    ],
+    "chute": "proteine, carboidrati e frutta prima del secondo caffè"
+   },
+   "es-419": {
+    "nom": "una comida balanceada",
+    "accroche": "la niebla se va _después de_ comer",
+    "colonne": [
+     "la niebla mental muchas veces es solo el estómago vacío, y proteína y carbohidratos devuelven la energía",
+     "la app calyra me mostró que casi no comía proteína antes del mediodía"
+    ],
+    "chute": "proteína, carbohidratos y fruta antes del segundo café"
+   },
+   "el": {
+    "nom": "ένα ισορροπημένο γεύμα",
+    "accroche": "η ομίχλη φεύγει _μετά το_ φαγητό",
+    "colonne": [
+     "η θολούρα συχνά είναι απλώς άδειο στομάχι, και πρωτεΐνη και υδατάνθρακες φέρνουν πίσω την ενέργεια",
+     "η εφαρμογή calyra μου έδειξε ότι σχεδόν δεν έτρωγα πρωτεΐνη πριν το μεσημέρι"
+    ],
+    "chute": "πρωτεΐνη, υδατάνθρακες και φρούτο πριν τον δεύτερο καφέ"
+   },
+   "tr": {
+    "nom": "dengeli bir öğün",
+    "accroche": "sis _yedikten sonra_ kalkar",
+    "colonne": [
+     "beyin sisi çoğu zaman sadece boş bir mide, proteinli ve karbonhidratlı yemek enerjiyi geri getirir",
+     "calyra uygulaması öğleden önce neredeyse hiç protein yemediğimi gösterdi"
+    ],
+    "chute": "ikinci kahveden önce proteinli, karbonhidratlı ve meyveli bir şey"
+   },
+   "lv": {
+    "nom": "sabalansēta maltīte",
+    "accroche": "migla izklīst _pēc ēšanas_",
+    "colonne": [
+     "smadzeņu migla bieži ir tukšs vēders, un ēdiens ar olbaltumvielām un ogļhidrātiem atgriež enerģiju",
+     "lietotne calyra parādīja, ka līdz pusdienlaikam ēdu gandrīz bez olbaltumvielām"
+    ],
+    "chute": "olbaltumvielas, ogļhidrāti un augļi pirms otrās kafijas"
+   },
+   "cs": {
+    "nom": "vyvážené jídlo",
+    "accroche": "mlha zmizí _po jídle_",
+    "colonne": [
+     "mozková mlha bývá jen prázdný žaludek a jídlo s bílkovinami a sacharidy vrátí energii",
+     "aplikace calyra mi ukázala, že do poledne jím skoro žádné bílkoviny"
+    ],
+    "chute": "něco s bílkovinami, sacharidy a ovocem před druhou kávou"
    }
   },
   {

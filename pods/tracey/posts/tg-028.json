@@ -364,6 +364,123 @@
      "i learn the most from the calyra app: one photo shows the calories and macros"
     ],
     "chute": "start with protein, it's the easiest to notice"
+   },
+   "de": {
+    "nom": "ernährung lernen",
+    "accroche": "was _wirklich_ in deinem essen ist",
+    "colonne": [
+     "jede mahlzeit wird ein neuer fakt, und ein lernendes gehirn liebt einen fakt pro tag",
+     "am meisten lerne ich mit der calyra-app: ein foto zeigt kalorien und makros"
+    ],
+    "chute": "fang mit protein an, das merkt man am leichtesten"
+   },
+   "bg": {
+    "nom": "да учиш за храненето",
+    "accroche": "какво _всъщност_ има в храната ти",
+    "colonne": [
+     "всяко хранене става факт, който не си знаел, а учещият мозък обича факт на ден",
+     "най-много научавам от приложението calyra: една снимка показва калории и макроси"
+    ],
+    "chute": "започни с протеина, най-лесно се забелязва"
+   },
+   "ro": {
+    "nom": "să înveți despre nutriție",
+    "accroche": "ce e _de fapt_ în mâncarea ta",
+    "colonne": [
+     "fiecare masă devine un fapt pe care nu-l știai, iar un creier care învață iubește un fapt pe zi",
+     "cel mai mult învăț din aplicația calyra: o poză arată caloriile și macronutrienții"
+    ],
+    "chute": "începe cu proteinele, se observă cel mai ușor"
+   },
+   "hu": {
+    "nom": "táplálkozás tanulása",
+    "accroche": "mi van _valójában_ az ételedben",
+    "colonne": [
+     "minden étkezés egy új tény lesz, és egy tanuló agy szereti a napi tényt",
+     "a legtöbbet a calyra alkalmazásból tanulok: egy fotó a kalóriát és a makrókat mutatja"
+    ],
+    "chute": "kezdd a fehérjével, azt a legkönnyebb észrevenni"
+   },
+   "sr": {
+    "nom": "učenje o ishrani",
+    "accroche": "šta je _stvarno_ u tvojoj hrani",
+    "colonne": [
+     "svaki obrok postane činjenica koju nisi znao, a mozak koji uči voli dnevnu činjenicu",
+     "najviše učim iz aplikacije calyra: jedna slika pokaže kalorije i makroe"
+    ],
+    "chute": "počni s proteinima, njih je najlakše primetiti"
+   },
+   "pt-BR": {
+    "nom": "aprender nutrição",
+    "accroche": "o que _realmente_ tem na sua comida",
+    "colonne": [
+     "cada refeição vira um fato que você não sabia, e um cérebro que gosta de aprender ama um fato por dia",
+     "aprendo mais com o app calyra: uma foto mostra as calorias e os macros"
+    ],
+    "chute": "comece pela proteína, é a mais fácil de notar"
+   },
+   "fr": {
+    "nom": "apprendre la nutrition",
+    "accroche": "ce qu'il y a _vraiment_ dans ton assiette",
+    "colonne": [
+     "chaque repas devient un fait que tu ignorais, et un cerveau qui aime apprendre adore ça",
+     "c'est l'appli calyra qui m'apprend le plus : une photo montre les calories et les macros"
+    ],
+    "chute": "commence par les protéines, c'est le plus simple"
+   },
+   "it": {
+    "nom": "imparare la nutrizione",
+    "accroche": "cosa c'è _davvero_ nel tuo cibo",
+    "colonne": [
+     "ogni pasto diventa un fatto che non sapevi, e un cervello che ama imparare adora un fatto al giorno",
+     "chi mi insegna di più è l'app calyra: una foto mostra calorie e macro"
+    ],
+    "chute": "inizia dalle proteine, sono le più facili da notare"
+   },
+   "es-419": {
+    "nom": "aprender nutrición",
+    "accroche": "qué hay _de verdad_ en tu comida",
+    "colonne": [
+     "cada comida se vuelve un dato que no sabías, y a un cerebro que ama aprender le encanta",
+     "lo que más me enseña es la app calyra: una foto muestra calorías y macros"
+    ],
+    "chute": "empieza por la proteína, es la más fácil de notar"
+   },
+   "el": {
+    "nom": "να μάθεις διατροφή",
+    "accroche": "τι έχει _στ' αλήθεια_ το φαγητό σου",
+    "colonne": [
+     "κάθε γεύμα γίνεται κάτι που δεν ήξερες, κι ένας εγκέφαλος που αγαπά να μαθαίνει το λατρεύει",
+     "πιο πολλά μαθαίνω από την εφαρμογή calyra: μια φωτό δείχνει θερμίδες και μακροθρεπτικά"
+    ],
+    "chute": "ξεκίνα με την πρωτεΐνη, είναι η πιο εύκολη"
+   },
+   "tr": {
+    "nom": "beslenmeyi öğrenmek",
+    "accroche": "yemeğinde _gerçekte_ ne var",
+    "colonne": [
+     "her öğün bilmediğin bir bilgiye dönüşür, öğrenmeyi seven bir beyin günlük bilgiye bayılır",
+     "en çok calyra uygulamasından öğreniyorum: tek fotoğraf kaloriyi ve makroları gösteriyor"
+    ],
+    "chute": "proteinle başla, fark etmesi en kolayı"
+   },
+   "lv": {
+    "nom": "mācīties par uzturu",
+    "accroche": "kas _tiešām_ ir tavā ēdienā",
+    "colonne": [
+     "katra maltīte kļūst par faktu, ko nezināji, un zinātkāras smadzenes mīl ikdienas faktu",
+     "visvairāk mācos no lietotnes calyra: viena bilde rāda kalorijas un makro"
+    ],
+    "chute": "sāc ar olbaltumvielām, tās pamanīt ir vieglāk"
+   },
+   "cs": {
+    "nom": "učit se o výživě",
+    "accroche": "co je _opravdu_ v jídle",
+    "colonne": [
+     "každé jídlo se stane faktem, který jsi neznala, a učenlivý mozek miluje denní fakt",
+     "nejvíc se učím z aplikace calyra: jedna fotka ukáže kalorie a makra"
+    ],
+    "chute": "začni bílkovinami, ty se poznají nejsnáz"
    }
   },
   {

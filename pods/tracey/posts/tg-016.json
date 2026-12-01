@@ -93,6 +93,123 @@
      "i checked my oatmeal with the calyra app and added yogurt for more protein"
     ],
     "chute": "oats, milk, a banana, five minutes on the stove"
+   },
+   "de": {
+    "nom": "ein gesünderes frühstück",
+    "accroche": "frühstück, das _dich umarmt_",
+    "colonne": [
+     "warmer haferbrei mit obst und etwas protein hält ein zerstreutes gehirn bis mittag satt",
+     "ich habe meinen haferbrei mit der calyra-app geprüft und joghurt für mehr protein dazugegeben"
+    ],
+    "chute": "hafer, milch, eine banane, fünf minuten"
+   },
+   "bg": {
+    "nom": "по-здравословна закуска",
+    "accroche": "закуска, която _те прегръща_",
+    "colonne": [
+     "топла овесена каша с плод и малко протеин държи разпиления мозък сит до обяд",
+     "проверих овесената си каша с приложението calyra и добавих йогурт за повече протеин"
+    ],
+    "chute": "овес, мляко, банан, пет минути на котлона"
+   },
+   "ro": {
+    "nom": "un mic dejun mai sănătos",
+    "accroche": "un mic dejun care _te îmbrățișează_",
+    "colonne": [
+     "ovăzul cald cu fructe și puține proteine ține un creier împrăștiat sătul până la prânz",
+     "mi-am verificat terciul cu aplicația calyra și am adăugat iaurt pentru mai multe proteine"
+    ],
+    "chute": "ovăz, lapte, o banană, cinci minute pe aragaz"
+   },
+   "hu": {
+    "nom": "egészségesebb reggeli",
+    "accroche": "reggeli, ami _visszaölel_",
+    "colonne": [
+     "a meleg zab gyümölccsel és egy kis fehérjével ebédig ellátja a szétszórt agyat",
+     "a calyra alkalmazással megnéztem a zabkásám, és joghurtot tettem bele több fehérjéért"
+    ],
+    "chute": "zab, tej, egy banán, öt perc a tűzhelyen"
+   },
+   "sr": {
+    "nom": "zdraviji doručak",
+    "accroche": "doručak koji _te grli_",
+    "colonne": [
+     "topla ovsena kaša s voćem i malo proteina hrani rasejan mozak do ručka",
+     "proverila sam ovsenu kašu aplikacijom calyra i dodala jogurt za više proteina"
+    ],
+    "chute": "ovas, mleko, banana, pet minuta na šporetu"
+   },
+   "pt-BR": {
+    "nom": "um café da manhã mais saudável",
+    "accroche": "café da manhã que _abraça_",
+    "colonne": [
+     "aveia quente com fruta e um pouco de proteína alimenta um cérebro disperso até o almoço",
+     "conferi minha aveia com o app calyra e pus iogurte pra ter mais proteína"
+    ],
+    "chute": "aveia, leite, banana, cinco minutos no fogão"
+   },
+   "fr": {
+    "nom": "un petit-déj plus sain",
+    "accroche": "un petit-déj _qui fait_ du bien",
+    "colonne": [
+     "des flocons d'avoine chauds avec un fruit et un peu de protéines nourrissent un cerveau dispersé jusqu'à midi",
+     "j'ai vérifié mon porridge avec l'appli calyra et j'ai ajouté du yaourt pour plus de protéines"
+    ],
+    "chute": "avoine, lait, banane, cinq minutes"
+   },
+   "it": {
+    "nom": "una colazione più sana",
+    "accroche": "una colazione _che ti_ coccola",
+    "colonne": [
+     "fiocchi d'avena caldi con frutta e un po' di proteine nutrono un cervello sparso fino a pranzo",
+     "ho controllato il porridge con l'app calyra e ho aggiunto yogurt per più proteine"
+    ],
+    "chute": "avena, latte, una banana, cinque minuti"
+   },
+   "es-419": {
+    "nom": "un desayuno más sano",
+    "accroche": "un desayuno _que te_ abraza",
+    "colonne": [
+     "avena caliente con fruta y algo de proteína alimenta a un cerebro disperso hasta el almuerzo",
+     "revisé mi avena con la app calyra y le agregué yogur para más proteína"
+    ],
+    "chute": "avena, leche, un plátano, cinco minutos"
+   },
+   "el": {
+    "nom": "ένα πιο υγιεινό πρωινό",
+    "accroche": "πρωινό _που σε_ αγκαλιάζει",
+    "colonne": [
+     "ζεστή βρώμη με φρούτο και λίγη πρωτεΐνη ταΐζει έναν σκόρπιο εγκέφαλο ως το μεσημέρι",
+     "έλεγξα τη βρώμη μου με την εφαρμογή calyra και πρόσθεσα γιαούρτι για πρωτεΐνη"
+    ],
+    "chute": "βρώμη, γάλα, μπανάνα, πέντε λεπτά"
+   },
+   "tr": {
+    "nom": "daha sağlıklı bir kahvaltı",
+    "accroche": "sana _sarılan_ kahvaltı",
+    "colonne": [
+     "meyveli ve biraz proteinli sıcak yulaf, dağınık bir beyni öğlene kadar tok tutar",
+     "yulafımı calyra uygulamasıyla kontrol ettim ve daha çok protein için yoğurt ekledim"
+    ],
+    "chute": "yulaf, süt, bir muz, ocakta beş dakika"
+   },
+   "lv": {
+    "nom": "veselīgākas brokastis",
+    "accroche": "brokastis, kas _apskauj_",
+    "colonne": [
+     "silta auzu putra ar augļiem un olbaltumvielām notur izklaidīgu prātu paēdušu līdz pusdienām",
+     "pārbaudīju putru ar lietotni calyra un pievienoju jogurtu, lai būtu vairāk olbaltumvielu"
+    ],
+    "chute": "auzas, piens, banāns, piecas minūtes uz plīts"
+   },
+   "cs": {
+    "nom": "zdravější snídaně",
+    "accroche": "snídaně, která _tě obejme_",
+    "colonne": [
+     "teplá ovesná kaše s ovocem a trochou bílkovin udrží roztěkaný mozek sytý do oběda",
+     "kaši jsem si ověřila v aplikaci calyra a přidala jogurt kvůli bílkovinám"
+    ],
+    "chute": "vločky, mléko, banán, pět minut na plotně"
    }
   },
   {

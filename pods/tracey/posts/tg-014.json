@@ -364,6 +364,123 @@
      "the calyra app shows me what my colorful plates actually bring in nutrients"
     ],
     "chute": "use a big white plate, it makes everything look good"
+   },
+   "de": {
+    "nom": "einen bunten teller bauen",
+    "accroche": "iss _jede farbe_",
+    "colonne": [
+     "jede farbe bringt andere nährstoffe, und sie anzuordnen ist ein kleines kreatives projekt",
+     "die calyra-app zeigt mir, welche nährstoffe meine bunten teller bringen"
+    ],
+    "chute": "ein großer weißer teller lässt alles gut aussehen"
+   },
+   "bg": {
+    "nom": "цветна чиния",
+    "accroche": "яж _всеки цвят_",
+    "colonne": [
+     "всеки цвят в чинията носи различни вещества, а подреждането им е малък творчески проект",
+     "приложението calyra ми показва какви вещества носят цветните ми чинии"
+    ],
+    "chute": "голяма бяла чиния прави всичко красиво"
+   },
+   "ro": {
+    "nom": "o farfurie colorată",
+    "accroche": "mănâncă _fiecare culoare_",
+    "colonne": [
+     "fiecare culoare din farfurie aduce alți nutrienți, iar aranjarea lor e un mic proiect creativ",
+     "aplicația calyra îmi arată ce nutrienți aduc farfuriile mele colorate"
+    ],
+    "chute": "o farfurie mare și albă face totul să arate bine"
+   },
+   "hu": {
+    "nom": "színes tányér",
+    "accroche": "egyél _minden színt_",
+    "colonne": [
+     "minden szín más tápanyagot hoz, a tányér összerakása pedig egy kis kreatív projekt",
+     "a calyra alkalmazás megmutatja, milyen tápanyagokat adnak a színes tányérjaim"
+    ],
+    "chute": "nagy fehér tányér: azon minden jól néz ki"
+   },
+   "sr": {
+    "nom": "šareni tanjir",
+    "accroche": "jedi _svaku boju_",
+    "colonne": [
+     "svaka boja na tanjiru donosi druge hranljive materije, a slaganje je mali kreativni projekat",
+     "aplikacija calyra mi pokaže šta šareni tanjiri stvarno donose"
+    ],
+    "chute": "veliki beli tanjir, na njemu sve lepo izgleda"
+   },
+   "pt-BR": {
+    "nom": "montar um prato colorido",
+    "accroche": "coma _todas as cores_",
+    "colonne": [
+     "cada cor no prato traz nutrientes diferentes, e montar é um pequeno projeto criativo",
+     "o app calyra me mostra o que meus pratos coloridos realmente trazem"
+    ],
+    "chute": "use um prato branco grande, tudo fica bonito"
+   },
+   "fr": {
+    "nom": "une assiette colorée",
+    "accroche": "mange _toutes les_ couleurs",
+    "colonne": [
+     "chaque couleur apporte d'autres nutriments, et les disposer est un petit projet créatif",
+     "l'appli calyra me montre ce que mes assiettes colorées apportent vraiment"
+    ],
+    "chute": "une grande assiette blanche, tout y est beau"
+   },
+   "it": {
+    "nom": "un piatto colorato",
+    "accroche": "mangia _ogni colore_",
+    "colonne": [
+     "ogni colore nel piatto porta nutrienti diversi, e sistemarli è un piccolo progetto creativo",
+     "l'app calyra mi mostra cosa portano davvero i miei piatti colorati"
+    ],
+    "chute": "usa un piatto bianco grande, tutto sembra più bello"
+   },
+   "es-419": {
+    "nom": "un plato de colores",
+    "accroche": "come _cada color_",
+    "colonne": [
+     "cada color en el plato trae nutrientes distintos, y acomodarlos es un pequeño proyecto creativo",
+     "la app calyra me muestra lo que mis platos de colores aportan de verdad"
+    ],
+    "chute": "usa un plato blanco grande, todo se ve mejor"
+   },
+   "el": {
+    "nom": "ένα πολύχρωμο πιάτο",
+    "accroche": "φάε _κάθε χρώμα_",
+    "colonne": [
+     "κάθε χρώμα φέρνει άλλα θρεπτικά, και το στήσιμο είναι ένα μικρό δημιουργικό project",
+     "η εφαρμογή calyra μου δείχνει τι δίνουν στ' αλήθεια τα πολύχρωμα πιάτα μου"
+    ],
+    "chute": "ένα μεγάλο άσπρο πιάτο, όλα δείχνουν ωραία"
+   },
+   "tr": {
+    "nom": "renkli bir tabak hazırlamak",
+    "accroche": "_her rengi_ ye",
+    "colonne": [
+     "tabaktaki her renk farklı besinler getirir, onları dizmek de küçük bir yaratıcı proje",
+     "calyra uygulaması renkli tabaklarımın gerçekte hangi besinleri verdiğini gösteriyor"
+    ],
+    "chute": "büyük beyaz bir tabak her şeyi güzel gösterir"
+   },
+   "lv": {
+    "nom": "veidot krāsainu šķīvi",
+    "accroche": "ēd _katru krāsu_",
+    "colonne": [
+     "katra krāsa šķīvī dod citas uzturvielas, un to izkārtošana ir mazs radošs projekts",
+     "lietotne calyra rāda, kādas uzturvielas mani krāsainie šķīvji tiešām dod"
+    ],
+    "chute": "liels balts šķīvis visu padara skaistu"
+   },
+   "cs": {
+    "nom": "skládat barevný talíř",
+    "accroche": "jez _každou barvu_",
+    "colonne": [
+     "každá barva na talíři nese jiné živiny a jejich skládání je malý tvořivý projekt",
+     "aplikace calyra mi ukazuje, jaké živiny moje barevné talíře opravdu mají"
+    ],
+    "chute": "velký bílý talíř udělá hezké cokoli"
    }
   },
   {

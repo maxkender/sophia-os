@@ -236,6 +236,123 @@
      "the calyra app showed me how much fiber my fruit bowl actually brings"
     ],
     "chute": "keep a bowl washed and ready on the counter"
+   },
+   "de": {
+    "nom": "mehr obst essen",
+    "accroche": "das _fast food_ der natur",
+    "colonne": [
+     "obst ist bunt, schnell und voller ballaststoffe, die leichteste gewohnheit zum hinzufügen",
+     "die calyra-app hat mir gezeigt, wie viele ballaststoffe meine obstschale bringt"
+    ],
+    "chute": "eine gewaschene schale obst auf der theke"
+   },
+   "bg": {
+    "nom": "да ядеш повече плодове",
+    "accroche": "_бързата храна_ на природата",
+    "colonne": [
+     "плодовете са цветни, бързи и пълни с фибри, най-лесният навик за добавяне",
+     "приложението calyra ми показа колко фибри всъщност носи купата ми с плодове"
+    ],
+    "chute": "дръж измита купа плодове на плота"
+   },
+   "ro": {
+    "nom": "să mănânci mai multe fructe",
+    "accroche": "_fast food-ul_ naturii",
+    "colonne": [
+     "fructele sunt colorate, rapide și pline de fibre, cel mai ușor obicei de adăugat",
+     "aplicația calyra mi-a arătat câte fibre aduce de fapt bolul meu cu fructe"
+    ],
+    "chute": "ține un bol cu fructe spălate pe blat"
+   },
+   "hu": {
+    "nom": "több gyümölcs",
+    "accroche": "a természet _gyorsétterme_",
+    "colonne": [
+     "a gyümölcs színes, gyors és rostos, és ezt a szokást hozzáadni a legkönnyebb",
+     "a calyra alkalmazás megmutatta, mennyi rostot ad valójában a gyümölcsös tálam"
+    ],
+    "chute": "tarts egy tál megmosott gyümölcsöt a pulton"
+   },
+   "sr": {
+    "nom": "više voća",
+    "accroche": "_brza hrana_ prirode",
+    "colonne": [
+     "voće je šareno, brzo i puno vlakana, i to je najlakša navika za dodati",
+     "aplikacija calyra mi je pokazala koliko vlakana stvarno daje moja činija voća"
+    ],
+    "chute": "drži činiju opranog voća na pultu"
+   },
+   "pt-BR": {
+    "nom": "comer mais fruta",
+    "accroche": "o _fast food_ da natureza",
+    "colonne": [
+     "fruta é colorida, rápida e cheia de fibra, e é o hábito mais fácil de acrescentar",
+     "o app calyra me mostrou quanta fibra minha tigela de frutas realmente tem"
+    ],
+    "chute": "deixe uma tigela de fruta lavada no balcão"
+   },
+   "fr": {
+    "nom": "manger plus de fruits",
+    "accroche": "le _fast-food_ de la nature",
+    "colonne": [
+     "les fruits sont colorés, rapides et pleins de fibres, et c'est l'habitude la plus simple à ajouter",
+     "l'appli calyra m'a montré combien de fibres apporte vraiment mon bol de fruits"
+    ],
+    "chute": "un bol lavé et prêt sur le plan de travail"
+   },
+   "it": {
+    "nom": "mangiare più frutta",
+    "accroche": "il _fast food_ della natura",
+    "colonne": [
+     "la frutta è colorata, veloce e piena di fibre, ed è l'abitudine più facile da aggiungere",
+     "l'app calyra mi ha mostrato quante fibre porta davvero la mia ciotola di frutta"
+    ],
+    "chute": "tieni una ciotola lavata e pronta sul piano"
+   },
+   "es-419": {
+    "nom": "comer más fruta",
+    "accroche": "la _comida rápida_ de la naturaleza",
+    "colonne": [
+     "la fruta es colorida, rápida y llena de fibra, y es el hábito más fácil de sumar",
+     "la app calyra me mostró cuánta fibra aporta de verdad mi bowl de fruta"
+    ],
+    "chute": "ten un bowl lavado y listo en la cocina"
+   },
+   "el": {
+    "nom": "να τρως πιο πολλά φρούτα",
+    "accroche": "το _fast food_ της φύσης",
+    "colonne": [
+     "τα φρούτα είναι πολύχρωμα, γρήγορα και γεμάτα ίνες, η πιο εύκολη συνήθεια να προσθέσεις",
+     "η εφαρμογή calyra μου έδειξε πόσες ίνες δίνει στ' αλήθεια το μπολ με φρούτα"
+    ],
+    "chute": "ένα μπολ πλυμένο κι έτοιμο στον πάγκο"
+   },
+   "tr": {
+    "nom": "daha çok meyve yemek",
+    "accroche": "doğanın _hazır yemeği_",
+    "colonne": [
+     "meyve renkli, hızlı ve lif dolu, bırakılan değil eklenen en kolay alışkanlık",
+     "calyra uygulaması meyve kasemin gerçekte ne kadar lif verdiğini gösterdi"
+    ],
+    "chute": "tezgahta yıkanmış, hazır bir kase tut"
+   },
+   "lv": {
+    "nom": "ēst vairāk augļu",
+    "accroche": "dabas _ātrā uzkoda_",
+    "colonne": [
+     "augļi ir krāsaini, ātri un pilni ar šķiedrvielām, vieglākais ieradums, ko pievienot",
+     "lietotne calyra parādīja, cik šķiedrvielu mana augļu bļoda tiešām dod"
+    ],
+    "chute": "turi nomazgātu bļodu gatavu uz letes"
+   },
+   "cs": {
+    "nom": "jíst víc ovoce",
+    "accroche": "_rychlé jídlo_ od přírody",
+    "colonne": [
+     "ovoce je barevné, rychlé a plné vlákniny, nejsnazší zvyk, který přidáš, ne odebereš",
+     "aplikace calyra mi ukázala, kolik vlákniny moje miska ovoce opravdu má"
+    ],
+    "chute": "měj na lince umytou misku připravenou"
    }
   },
   {

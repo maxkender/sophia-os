@@ -236,6 +236,123 @@
      "i snap the finished bowl with the calyra app to see what it brings"
     ],
     "chute": "avocado, eggs, greens and one crunchy topping"
+   },
+   "de": {
+    "nom": "eine gesunde bowl machen",
+    "accroche": "schneiden, aufschlagen, _anrichten_",
+    "colonne": [
+     "eine bowl hält deine hände zehn minuten beschäftigt und endet als ausgewogene mahlzeit",
+     "ich fotografiere die fertige bowl mit der calyra-app, um zu sehen, was sie bringt"
+    ],
+    "chute": "avocado, eier, grünes und etwas knuspriges"
+   },
+   "bg": {
+    "nom": "здравословна купа",
+    "accroche": "режеш, чупиш, _подреждаш_",
+    "colonne": [
+     "купата държи ръцете ти заети десет минути и завършва с балансирано хранене",
+     "снимам готовата купа с приложението calyra, за да видя какво дава"
+    ],
+    "chute": "авокадо, яйца, зеленчуци и нещо хрупкаво"
+   },
+   "ro": {
+    "nom": "un bol sănătos",
+    "accroche": "tai, spargi, _aranjezi_",
+    "colonne": [
+     "un bol îți ține mâinile ocupate zece minute și se termină cu o masă echilibrată",
+     "fotografiez bolul gata cu aplicația calyra ca să văd ce aduce"
+    ],
+    "chute": "avocado, ouă, verdețuri și ceva crocant"
+   },
+   "hu": {
+    "nom": "egészséges tál készítése",
+    "accroche": "szeletelés, törés, _rendezés_",
+    "colonne": [
+     "egy tál tíz percig leköti a kezed, és kiegyensúlyozott étellel ér véget",
+     "a kész tálat a calyra alkalmazással fotózom le, hogy lássam, mit ad"
+    ],
+    "chute": "avokádó, tojás, zöldség és valami ropogós"
+   },
+   "sr": {
+    "nom": "pravljenje zdrave činije",
+    "accroche": "seckanje, razbijanje, _slaganje_",
+    "colonne": [
+     "činija ti zaokupi ruke deset minuta i završi se izbalansiranim obrokom",
+     "gotovu činiju slikam aplikacijom calyra da vidim šta daje"
+    ],
+    "chute": "avokado, jaja, zelenje i nešto hrskavo"
+   },
+   "pt-BR": {
+    "nom": "montar uma tigela saudável",
+    "accroche": "cortar, quebrar, _arrumar_",
+    "colonne": [
+     "uma tigela ocupa suas mãos por dez minutos e termina numa refeição equilibrada",
+     "fotografo a tigela pronta com o app calyra pra ver o que ela traz"
+    ],
+    "chute": "abacate, ovos, folhas e algo crocante"
+   },
+   "fr": {
+    "nom": "faire un bol sain",
+    "accroche": "couper, casser, _disposer_",
+    "colonne": [
+     "un bol occupe tes mains dix minutes et se termine par un repas équilibré",
+     "je prends le bol fini en photo avec l'appli calyra pour voir ce qu'il apporte"
+    ],
+    "chute": "avocat, œufs, verdure et un truc croquant"
+   },
+   "it": {
+    "nom": "preparare una ciotola sana",
+    "accroche": "tagliare, rompere, _comporre_",
+    "colonne": [
+     "una ciotola tiene le mani occupate per dieci minuti e finisce con un pasto equilibrato",
+     "fotografo la ciotola finita con l'app calyra per vedere cosa porta"
+    ],
+    "chute": "avocado, uova, verdure e qualcosa di croccante"
+   },
+   "es-419": {
+    "nom": "armar un bowl sano",
+    "accroche": "cortar, romper, _acomodar_",
+    "colonne": [
+     "un bowl mantiene tus manos ocupadas diez minutos y termina en una comida balanceada",
+     "fotografío el bowl terminado con la app calyra para ver lo que aporta"
+    ],
+    "chute": "aguacate, huevos, verdes y algo crujiente"
+   },
+   "el": {
+    "nom": "φτιάξε ένα υγιεινό μπολ",
+    "accroche": "κόψε, σπάσε, _στήσε_",
+    "colonne": [
+     "ένα μπολ κρατά τα χέρια απασχολημένα δέκα λεπτά και τελειώνει σε ισορροπημένο γεύμα",
+     "φωτογραφίζω το έτοιμο μπολ με την εφαρμογή calyra για να δω τι δίνει"
+    ],
+    "chute": "αβοκάντο, αυγά, χόρτα κι ένα τραγανό topping"
+   },
+   "tr": {
+    "nom": "sağlıklı bir kase yapmak",
+    "accroche": "doğramak, kırmak, _dizmek_",
+    "colonne": [
+     "bir kase ellerini on dakika meşgul eder ve dengeli bir öğünle biter",
+     "bitmiş kaseyi calyra uygulamasıyla çekip ne verdiğine bakıyorum"
+    ],
+    "chute": "avokado, yumurta, yeşillik ve çıtır bir şey"
+   },
+   "lv": {
+    "nom": "veidot veselīgu bļodu",
+    "accroche": "griezt, sist, _kārtot_",
+    "colonne": [
+     "bļoda desmit minūtes nodarbina rokas un beidzas ar sabalansētu maltīti",
+     "gatavo bļodu nofotografēju ar lietotni calyra, lai redzētu, ko tā dod"
+    ],
+    "chute": "avokado, olas, zaļumi un kaut kas kraukšķīgs"
+   },
+   "cs": {
+    "nom": "dělat zdravou misku",
+    "accroche": "krájet, rozbíjet, _skládat_",
+    "colonne": [
+     "miska zaměstná ruce na deset minut a skončí vyváženým jídlem",
+     "hotovou misku vyfotím v aplikaci calyra a vidím, co mi dá"
+    ],
+    "chute": "avokádo, vejce, zelenina a něco křupavého"
    }
   },
   {

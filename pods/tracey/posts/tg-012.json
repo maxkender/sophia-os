@@ -180,6 +180,123 @@
      "i check each new recipe with the calyra app to see what it brings in protein"
     ],
     "chute": "pick it on sunday, buy only what it needs"
+   },
+   "de": {
+    "nom": "jede woche ein gesundes rezept",
+    "accroche": "dein teller ist _nie gleich_",
+    "colonne": [
+     "ein neues rezept ist neues, das dein gehirn an einem abend schafft, und mehr farbe auf dem teller",
+     "ich prüfe jedes neue rezept mit der calyra-app, um das protein zu sehen"
+    ],
+    "chute": "sonntag aussuchen, nur das nötige kaufen"
+   },
+   "bg": {
+    "nom": "нова здравословна рецепта",
+    "accroche": "чинията ти никога _не е същата_",
+    "colonne": [
+     "новата рецепта е новост, която мозъкът ти завършва за една вечер, и шанс за повече цвят",
+     "проверявам всяка нова рецепта с приложението calyra, за да видя колко протеин дава"
+    ],
+    "chute": "избери я в неделя, купи само нужното"
+   },
+   "ro": {
+    "nom": "o rețetă sănătoasă nouă",
+    "accroche": "farfuria ta nu e _niciodată la fel_",
+    "colonne": [
+     "o rețetă nouă e noutate pe care creierul o termină într-o seară și o șansă de mai multă culoare",
+     "verific fiecare rețetă nouă cu aplicația calyra ca să văd câte proteine aduce"
+    ],
+    "chute": "alege-o duminică, cumpără doar ce trebuie"
+   },
+   "hu": {
+    "nom": "heti egy új egészséges recept",
+    "accroche": "a tányérod _sosem ugyanaz_",
+    "colonne": [
+     "az új recept olyan újdonság, amit egy este alatt befejezel, és több színt hozhat",
+     "minden új receptet a calyra alkalmazással nézek meg, mennyi fehérjét ad"
+    ],
+    "chute": "vasárnap válaszd ki, csak azt vedd meg, ami kell"
+   },
+   "sr": {
+    "nom": "novi zdrav recept nedeljno",
+    "accroche": "tanjir _nikad isti_",
+    "colonne": [
+     "novi recept je novina koju mozak završi za jedno veče, i prilika za više boja",
+     "svaki novi recept proverim aplikacijom calyra da vidim koliko proteina daje"
+    ],
+    "chute": "izaberi ga u nedelju, kupi samo što treba"
+   },
+   "pt-BR": {
+    "nom": "uma receita saudável por semana",
+    "accroche": "seu prato _nunca é igual_",
+    "colonne": [
+     "uma receita nova é novidade que o cérebro termina numa noite, e uma chance de pôr mais cor",
+     "confiro cada receita nova com o app calyra pra ver quanta proteína ela tem"
+    ],
+    "chute": "escolha no domingo, compre só o necessário"
+   },
+   "fr": {
+    "nom": "une recette saine par semaine",
+    "accroche": "ton assiette n'est _jamais pareille_",
+    "colonne": [
+     "une nouvelle recette, c'est de la nouveauté que ton cerveau finit en une soirée, et plus de couleurs",
+     "je vérifie chaque nouvelle recette avec l'appli calyra pour voir ses protéines"
+    ],
+    "chute": "choisis-la dimanche, achète juste ce qu'il faut"
+   },
+   "it": {
+    "nom": "una ricetta sana a settimana",
+    "accroche": "il tuo piatto _non è mai_ uguale",
+    "colonne": [
+     "una ricetta nuova è novità che il cervello finisce in una sera, e un modo per aggiungere colore",
+     "controllo ogni ricetta nuova con l'app calyra per vedere quante proteine porta"
+    ],
+    "chute": "sceglila la domenica, compra solo il necessario"
+   },
+   "es-419": {
+    "nom": "una receta sana por semana",
+    "accroche": "tu plato _nunca es_ igual",
+    "colonne": [
+     "una receta nueva es novedad que tu cerebro termina en una noche, y una forma de sumar color",
+     "reviso cada receta nueva con la app calyra para ver cuánta proteína aporta"
+    ],
+    "chute": "elígela el domingo, compra solo lo necesario"
+   },
+   "el": {
+    "nom": "μια υγιεινή συνταγή τη βδομάδα",
+    "accroche": "το πιάτο σου _ποτέ ίδιο_",
+    "colonne": [
+     "μια νέα συνταγή είναι καινούργιο που ο εγκέφαλος τελειώνει σε ένα βράδυ, κι ευκαιρία για πιο πολύ χρώμα",
+     "ελέγχω κάθε νέα συνταγή με την εφαρμογή calyra για να δω την πρωτεΐνη της"
+    ],
+    "chute": "διάλεξέ τη την κυριακή, πάρε μόνο ό,τι χρειάζεται"
+   },
+   "tr": {
+    "nom": "haftada bir yeni sağlıklı tarif",
+    "accroche": "tabağın asla _aynı değil_",
+    "colonne": [
+     "yeni bir tarif, beyninin tek akşamda bitirebileceği bir yenilik ve tabağa renk katma fırsatı",
+     "her yeni tarifi calyra uygulamasıyla kontrol edip ne kadar protein verdiğine bakıyorum"
+    ],
+    "chute": "pazar günü seç, sadece gerekeni al"
+   },
+   "lv": {
+    "nom": "jauna veselīga recepte nedēļā",
+    "accroche": "šķīvis nekad _nav vienāds_",
+    "colonne": [
+     "jauna recepte ir jaunums, ko smadzenes pabeidz vienā vakarā, un iespēja pievienot krāsu",
+     "katru jauno recepti pārbaudu ar lietotni calyra, lai redzētu, cik olbaltumvielu tā dod"
+    ],
+    "chute": "izvēlies svētdien, pērc tikai vajadzīgo"
+   },
+   "cs": {
+    "nom": "nový zdravý recept týdně",
+    "accroche": "talíř nikdy _není stejný_",
+    "colonne": [
+     "nový recept je novinka, kterou mozek dokončí za jeden večer, a šance přidat víc barev",
+     "každý nový recept si ověřím v aplikaci calyra, abych viděla, kolik dá bílkovin"
+    ],
+    "chute": "vyber ho v neděli, kup jen to, co potřebuje"
    }
   },
   {

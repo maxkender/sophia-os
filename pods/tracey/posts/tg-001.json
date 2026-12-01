@@ -182,6 +182,123 @@
      "what made it click for me was snapping my plates with the calyra app and seeing the nutrients"
     ],
     "chute": "start by adding one vegetable to every dinner"
+   },
+   "de": {
+    "nom": "gesünder essen",
+    "accroche": "versteh, _was auf_ deinem teller ist",
+    "colonne": [
+     "ein gehirn, das vage ziele hasst, mag klare: mehr protein, mehr farbe, weniger leere kalorien",
+     "klick gemacht hat es, als ich meine teller mit der calyra-app fotografiert und die nährstoffe gesehen habe"
+    ],
+    "chute": "pack zu jedem abendessen ein gemüse dazu"
+   },
+   "bg": {
+    "nom": "да ядеш по-здравословно",
+    "accroche": "разбери _какво има_ в чинията ти",
+    "colonne": [
+     "мозък, който мрази неясни цели, се справя по-добре с ясни: повече протеин, повече цвят, по-малко празни калории",
+     "за мен всичко щракна, когато снимах чиниите си с приложението calyra и видях хранителните вещества"
+    ],
+    "chute": "добавяй по един зеленчук към всяка вечеря"
+   },
+   "ro": {
+    "nom": "să mănânci mai sănătos",
+    "accroche": "înțelege _ce ai_ în farfurie",
+    "colonne": [
+     "un creier care urăște obiectivele vagi se descurcă mai bine cu unele clare: mai multe proteine, mai multă culoare, mai puține calorii goale",
+     "pentru mine a făcut clic când mi-am fotografiat farfuriile cu aplicația calyra și am văzut nutrienții"
+    ],
+    "chute": "adaugă o legumă la fiecare cină"
+   },
+   "hu": {
+    "nom": "egészségesebb evés",
+    "accroche": "értsd, _mi van_ a tányérodon",
+    "colonne": [
+     "egy agy, ami utálja a homályos célokat, jobban megy tiszta célokkal: több fehérje, több szín",
+     "nekem az segített, hogy a calyra alkalmazással lefotóztam a tányéromat és láttam a tápanyagokat"
+    ],
+    "chute": "kezdd egy zöldséggel minden vacsoránál"
+   },
+   "sr": {
+    "nom": "zdravija ishrana",
+    "accroche": "shvati _šta je_ na tvom tanjiru",
+    "colonne": [
+     "mozak koji mrzi nejasne ciljeve bolje radi s jasnim: više proteina, više boja, manje praznih kalorija",
+     "meni je kliknulo kad sam slikala tanjir aplikacijom calyra i videla nutrijente"
+    ],
+    "chute": "počni s jednim povrćem uz svaku večeru"
+   },
+   "pt-BR": {
+    "nom": "comer mais saudável",
+    "accroche": "entenda _o que tem_ no seu prato",
+    "colonne": [
+     "um cérebro que odeia metas vagas vai melhor com metas claras: mais proteína, mais cor, menos calorias vazias",
+     "o que fez sentido pra mim foi fotografar o prato com o app calyra e ver os nutrientes"
+    ],
+    "chute": "comece com um legume em todo jantar"
+   },
+   "fr": {
+    "nom": "manger plus sain",
+    "accroche": "comprendre _ce qu'il y a_ dans ton assiette",
+    "colonne": [
+     "un cerveau qui déteste les objectifs flous s'en sort mieux avec des clairs : plus de protéines, plus de couleurs, moins de calories vides",
+     "le déclic, c'est quand j'ai pris mes assiettes en photo avec l'appli calyra et vu les nutriments"
+    ],
+    "chute": "commence par un légume à chaque dîner"
+   },
+   "it": {
+    "nom": "mangiare più sano",
+    "accroche": "capire _cosa c'è_ nel tuo piatto",
+    "colonne": [
+     "un cervello che odia gli obiettivi vaghi va meglio con quelli chiari: più proteine, più colori, meno calorie vuote",
+     "la svolta è stata fotografare i miei piatti con l'app calyra e vedere i nutrienti"
+    ],
+    "chute": "inizia con una verdura a ogni cena"
+   },
+   "es-419": {
+    "nom": "comer más sano",
+    "accroche": "entiende _qué hay_ en tu plato",
+    "colonne": [
+     "un cerebro que odia las metas vagas funciona mejor con metas claras: más proteína, más color, menos calorías vacías",
+     "lo que me hizo clic fue fotografiar mis platos con la app calyra y ver los nutrientes"
+    ],
+    "chute": "empieza con una verdura en cada cena"
+   },
+   "el": {
+    "nom": "να τρως πιο υγιεινά",
+    "accroche": "κατάλαβε _τι έχει_ το πιάτο σου",
+    "colonne": [
+     "ένας εγκέφαλος που μισεί τους θολούς στόχους τα πάει καλύτερα με σαφείς: πιο πολλή πρωτεΐνη, πιο πολύ χρώμα, λιγότερες άδειες θερμίδες",
+     "το κλικ έγινε όταν φωτογράφισα τα πιάτα μου με την εφαρμογή calyra και είδα τα θρεπτικά"
+    ],
+    "chute": "ξεκίνα με ένα λαχανικό σε κάθε δείπνο"
+   },
+   "tr": {
+    "nom": "daha sağlıklı beslenmek",
+    "accroche": "tabağında _ne olduğunu_ anla",
+    "colonne": [
+     "belirsiz hedeflerden sıkılan bir beyin net hedeflerle daha iyi çalışır: daha çok protein, daha çok renk, daha az boş kalori",
+     "her şey, tabaklarımın fotoğrafını calyra uygulamasıyla çekip besinleri görünce oturdu"
+    ],
+    "chute": "her akşam yemeğine bir sebze ekleyerek başla"
+   },
+   "lv": {
+    "nom": "ēst veselīgāk",
+    "accroche": "saproti, _kas ir_ tavā šķīvī",
+    "colonne": [
+     "smadzenes, kas ienīst neskaidrus mērķus, labāk strādā ar skaidriem: vairāk olbaltumvielu, vairāk krāsu, mazāk tukšu kaloriju",
+     "man viss saslēdzās, kad fotografēju šķīvjus ar lietotni calyra un redzēju uzturvielas"
+    ],
+    "chute": "sāc ar vienu dārzeni katrās vakariņās"
+   },
+   "cs": {
+    "nom": "jíst zdravěji",
+    "accroche": "pochop, _co máš_ na talíři",
+    "colonne": [
+     "mozek, který nesnáší vágní cíle, funguje líp s jasnými: víc bílkovin, víc barev, míň prázdných kalorií",
+     "zlom přišel, když jsem fotila talíře v aplikaci calyra a viděla živiny"
+    ],
+    "chute": "začni jednou zeleninou ke každé večeři"
    }
   },
   {

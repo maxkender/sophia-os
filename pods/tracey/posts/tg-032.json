@@ -236,6 +236,123 @@
      "i check it with the calyra app and make sure there's protein in it"
     ],
     "chute": "yogurt, nuts, a drizzle of honey"
+   },
+   "de": {
+    "nom": "ein reset-frühstück",
+    "accroche": "der reset beginnt _mit einem löffel_",
+    "colonne": [
+     "ein einfaches, echtes frühstück nach chaotischen tagen ist der kleinste sieg zum neustart",
+     "ich prüfe es mit der calyra-app und achte darauf, dass protein drin ist"
+    ],
+    "chute": "joghurt, nüsse, etwas honig"
+   },
+   "bg": {
+    "nom": "закуска за рестарт",
+    "accroche": "рестартът започва _с лъжица_",
+    "colonne": [
+     "простата истинска закуска след хаотични дни е най-малката победа, от която да тръгнеш",
+     "проверявам я с приложението calyra и гледам да има протеин"
+    ],
+    "chute": "йогурт, ядки и малко мед"
+   },
+   "ro": {
+    "nom": "un mic dejun de reset",
+    "accroche": "resetul începe _cu o lingură_",
+    "colonne": [
+     "un mic dejun simplu și real după câteva zile haotice e cea mai mică victorie de la care repornești",
+     "îl verific cu aplicația calyra și mă asigur că are proteine"
+    ],
+    "chute": "iaurt, nuci și puțină miere"
+   },
+   "hu": {
+    "nom": "újrakezdő reggeli",
+    "accroche": "az újrakezdés _egy kanállal_ indul",
+    "colonne": [
+     "egy egyszerű, igazi reggeli néhány kaotikus nap után a legkisebb győzelem",
+     "a calyra alkalmazással ellenőrzöm, és figyelek, hogy legyen benne fehérje"
+    ],
+    "chute": "joghurt, dió, egy kis méz"
+   },
+   "sr": {
+    "nom": "doručak za restart",
+    "accroche": "restart počinje _kašikom_",
+    "colonne": [
+     "jednostavan, pravi doručak posle par haotičnih dana je najmanja pobeda za novi početak",
+     "proverim ga aplikacijom calyra i pazim da ima proteina"
+    ],
+    "chute": "jogurt, orašasti plodovi, malo meda"
+   },
+   "pt-BR": {
+    "nom": "um café da manhã de recomeço",
+    "accroche": "o recomeço vem _com uma colher_",
+    "colonne": [
+     "um café da manhã simples e de verdade depois de dias bagunçados é a menor vitória pra recomeçar",
+     "confiro com o app calyra e garanto que tem proteína"
+    ],
+    "chute": "iogurte, castanhas, um fio de mel"
+   },
+   "fr": {
+    "nom": "un petit-déj pour repartir",
+    "accroche": "tout repart _avec une_ cuillère",
+    "colonne": [
+     "un petit-déj simple et vrai après quelques jours en vrac, c'est la plus petite victoire pour repartir",
+     "je le vérifie avec l'appli calyra pour qu'il y ait des protéines"
+    ],
+    "chute": "yaourt, noix, un filet de miel"
+   },
+   "it": {
+    "nom": "una colazione per ripartire",
+    "accroche": "si riparte _con un_ cucchiaio",
+    "colonne": [
+     "una colazione semplice e vera dopo giorni caotici è la vittoria più piccola da cui ripartire",
+     "la controllo con l'app calyra e mi assicuro che ci siano proteine"
+    ],
+    "chute": "yogurt, frutta secca, un filo di miele"
+   },
+   "es-419": {
+    "nom": "un desayuno para reiniciar",
+    "accroche": "el reinicio empieza _con una_ cuchara",
+    "colonne": [
+     "un desayuno simple y real después de unos días caóticos es la victoria más pequeña para volver a empezar",
+     "lo reviso con la app calyra y me aseguro de que tenga proteína"
+    ],
+    "chute": "yogur, nueces, un chorrito de miel"
+   },
+   "el": {
+    "nom": "ένα πρωινό για restart",
+    "accroche": "το restart ξεκινά _με ένα_ κουτάλι",
+    "colonne": [
+     "ένα απλό, αληθινό πρωινό μετά από χαοτικές μέρες είναι η πιο μικρή νίκη για να ξαναρχίσεις",
+     "το ελέγχω με την εφαρμογή calyra και φροντίζω να έχει πρωτεΐνη"
+    ],
+    "chute": "γιαούρτι, ξηροί καρποί, λίγο μέλι"
+   },
+   "tr": {
+    "nom": "sıfırlama kahvaltısı",
+    "accroche": "sıfırlama _bir kaşıkla_ başlar",
+    "colonne": [
+     "dağınık birkaç günden sonra basit, gerçek bir kahvaltı yeniden başlamak için en küçük zafer",
+     "calyra uygulamasıyla kontrol edip içinde protein olduğundan emin oluyorum"
+    ],
+    "chute": "yoğurt, kuruyemiş, biraz bal"
+   },
+   "lv": {
+    "nom": "restarta brokastis",
+    "accroche": "restarts sākas _ar karoti_",
+    "colonne": [
+     "vienkāršas, īstas brokastis pēc haotiskām dienām ir mazākā uzvara, no kuras sākt no jauna",
+     "pārbaudu tās ar lietotni calyra un pārliecinos, ka tajās ir olbaltumvielas"
+    ],
+    "chute": "jogurts, rieksti, mazliet medus"
+   },
+   "cs": {
+    "nom": "snídaně na restart",
+    "accroche": "restart začíná _lžící_",
+    "colonne": [
+     "jednoduchá, pořádná snídaně po pár chaotických dnech je nejmenší výhra, od které začít znovu",
+     "ověřím ji v aplikaci calyra a hlídám, aby v ní byly bílkoviny"
+    ],
+    "chute": "jogurt, ořechy, trocha medu"
    }
   },
   {

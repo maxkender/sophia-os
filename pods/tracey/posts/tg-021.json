@@ -180,6 +180,123 @@
      "i snap my post-workout bowl with the calyra app to check the protein"
     ],
     "chute": "rice, chicken and broccoli within two hours"
+   },
+   "de": {
+    "nom": "essen nach der bewegung",
+    "accroche": "tank _richtig auf_",
+    "colonne": [
+     "nach der bewegung braucht dein körper protein und kohlenhydrate, und ein echtes essen stoppt den snack am abend",
+     "ich fotografiere meine bowl nach dem sport mit der calyra-app, um das protein zu prüfen"
+    ],
+    "chute": "reis, hähnchen und brokkoli in zwei stunden"
+   },
+   "bg": {
+    "nom": "да ядеш след движение",
+    "accroche": "зареди се _както трябва_",
+    "colonne": [
+     "след движение тялото иска протеин и въглехидрати, а истинското хранене спира нощното търсене на снакс",
+     "снимам купата си след тренировка с приложението calyra, за да проверя протеина"
+    ],
+    "chute": "ориз, пиле и броколи до два часа"
+   },
+   "ro": {
+    "nom": "să mănânci după mișcare",
+    "accroche": "alimentează-te _ca lumea_",
+    "colonne": [
+     "după mișcare corpul are nevoie de proteine și carbohidrați, iar o masă reală oprește gustările de noapte",
+     "îmi fotografiez bolul de după sport cu aplicația calyra ca să verific proteinele"
+    ],
+    "chute": "orez, pui și broccoli în două ore"
+   },
+   "hu": {
+    "nom": "evés mozgás után",
+    "accroche": "tölts fel _rendesen_",
+    "colonne": [
+     "mozgás után a testnek fehérje és szénhidrát kell, és egy igazi étel megállítja az esti nassolást",
+     "edzés után a calyra alkalmazással fotózom a tálam, hogy lássam a fehérjét"
+    ],
+    "chute": "rizs, csirke és brokkoli két órán belül"
+   },
+   "sr": {
+    "nom": "jelo posle kretanja",
+    "accroche": "napuni se _kako treba_",
+    "colonne": [
+     "telu posle kretanja trebaju proteini i ugljeni hidrati, a pravi obrok zaustavi noćno grickanje",
+     "posle treninga slikam činiju aplikacijom calyra da proverim proteine"
+    ],
+    "chute": "pirinač, piletina i brokoli u roku od dva sata"
+   },
+   "pt-BR": {
+    "nom": "comer depois de se mexer",
+    "accroche": "reabasteça _de verdade_",
+    "colonne": [
+     "o corpo precisa de proteína e carboidrato depois de se mexer, e uma refeição de verdade acaba com o beliscar da noite",
+     "fotografo minha tigela pós-treino com o app calyra pra conferir a proteína"
+    ],
+    "chute": "arroz, frango e brócolis em até duas horas"
+   },
+   "fr": {
+    "nom": "manger après avoir bougé",
+    "accroche": "recharge _pour de_ vrai",
+    "colonne": [
+     "ton corps a besoin de protéines et de glucides après l'effort, et un vrai repas évite le grignotage du soir",
+     "je prends mon bol d'après sport avec l'appli calyra pour vérifier les protéines"
+    ],
+    "chute": "riz, poulet et brocoli dans les deux heures"
+   },
+   "it": {
+    "nom": "mangiare dopo il movimento",
+    "accroche": "ricarica _sul serio_",
+    "colonne": [
+     "il corpo ha bisogno di proteine e carboidrati dopo lo sforzo, e un pasto vero ferma la caccia agli snack serali",
+     "fotografo la ciotola dopo l'allenamento con l'app calyra per controllare le proteine"
+    ],
+    "chute": "riso, pollo e broccoli entro due ore"
+   },
+   "es-419": {
+    "nom": "comer después de moverte",
+    "accroche": "recarga _en serio_",
+    "colonne": [
+     "tu cuerpo necesita proteína y carbohidratos después de moverte, y una comida real frena el antojo nocturno",
+     "fotografío mi bowl después de entrenar con la app calyra para revisar la proteína"
+    ],
+    "chute": "arroz, pollo y brócoli en menos de dos horas"
+   },
+   "el": {
+    "nom": "να τρως μετά την κίνηση",
+    "accroche": "γέμισε _μπαταρία σωστά_",
+    "colonne": [
+     "το σώμα θέλει πρωτεΐνη και υδατάνθρακες μετά την κίνηση, κι ένα αληθινό γεύμα κόβει το βραδινό τσιμπολόγημα",
+     "φωτογραφίζω το μπολ μετά την προπόνηση με την εφαρμογή calyra για την πρωτεΐνη"
+    ],
+    "chute": "ρύζι, κοτόπουλο και μπρόκολο μέσα σε δύο ώρες"
+   },
+   "tr": {
+    "nom": "hareketten sonra yemek",
+    "accroche": "_gerçekten_ yakıt al",
+    "colonne": [
+     "hareketten sonra vücudun protein ve karbonhidrat ister, gerçek bir öğün gece atıştırma avını bitirir",
+     "antrenman sonrası kasemi calyra uygulamasıyla çekip proteine bakıyorum"
+    ],
+    "chute": "iki saat içinde pirinç, tavuk ve brokoli"
+   },
+   "lv": {
+    "nom": "ēst pēc kustības",
+    "accroche": "atjauno spēkus _no sirds_",
+    "colonne": [
+     "pēc kustības ķermenim vajag olbaltumvielas un ogļhidrātus, un īsta maltīte aptur vēlās naksnīgās uzkodas",
+     "fotografēju bļodu pēc treniņa ar lietotni calyra, lai pārbaudītu olbaltumvielas"
+    ],
+    "chute": "rīsi, vista un brokoļi divu stundu laikā"
+   },
+   "cs": {
+    "nom": "jíst po pohybu",
+    "accroche": "doplň energii _pořádně_",
+    "colonne": [
+     "po pohybu tělo potřebuje bílkoviny a sacharidy a pořádné jídlo zastaví noční lov na svačinky",
+     "misku po tréninku fotím v aplikaci calyra a kontroluju bílkoviny"
+    ],
+    "chute": "rýže, kuře a brokolice do dvou hodin"
    }
   },
   {

@@ -364,6 +364,123 @@
      "i snap my plate with the calyra app and see the nutrients of a simple dinner"
     ],
     "chute": "potatoes and green beans in the oven, 40 minutes"
+   },
+   "de": {
+    "nom": "ein gesundes selbstgekochtes essen",
+    "accroche": "der beste plan _für regentage_",
+    "colonne": [
+     "gemüse im ofen braucht eine stunde, aber kaum mühe, und du weißt, was drin ist",
+     "ich fotografiere meinen teller mit der calyra-app und sehe die nährstoffe eines einfachen essens"
+    ],
+    "chute": "kartoffeln und bohnen in den ofen, 40 minuten"
+   },
+   "bg": {
+    "nom": "здравословна домашна вечеря",
+    "accroche": "най-добрият план _за дъждовен_ ден",
+    "colonne": [
+     "печените зеленчуци отнемат час, но почти никакво усилие, и знаеш какво има в тях",
+     "снимам чинията си с приложението calyra и виждам веществата в една проста вечеря"
+    ],
+    "chute": "картофи и зелен боб във фурната, 40 минути"
+   },
+   "ro": {
+    "nom": "o cină sănătoasă făcută acasă",
+    "accroche": "cel mai bun plan _de zi ploioasă_",
+    "colonne": [
+     "legumele la cuptor durează o oră, dar aproape fără efort, și știi ce e în ele",
+     "îmi fotografiez farfuria cu aplicația calyra și văd nutrienții unei cine simple"
+    ],
+    "chute": "cartofi și fasole verde la cuptor, 40 de minute"
+   },
+   "hu": {
+    "nom": "egészséges házi vacsora",
+    "accroche": "a legjobb _esős napi_ terv",
+    "colonne": [
+     "a sült zöldség egy óra, de szinte semmi munka, és tudod, mi van benne",
+     "a calyra alkalmazással lefotózom a tányérom, és látom egy egyszerű vacsora tápanyagait"
+    ],
+    "chute": "krumpli és zöldbab a sütőben, 40 perc"
+   },
+   "sr": {
+    "nom": "zdrava domaća večera",
+    "accroche": "najbolji plan za _kišni dan_",
+    "colonne": [
+     "pečeno povrće traje sat ali skoro bez truda, i znaš šta je u njemu",
+     "slikam tanjir aplikacijom calyra i vidim nutrijente jednostavne večere"
+    ],
+    "chute": "krompir i boranija u rerni, 40 minuta"
+   },
+   "pt-BR": {
+    "nom": "um jantar caseiro saudável",
+    "accroche": "o melhor plano pra _dia de chuva_",
+    "colonne": [
+     "assar legumes leva uma hora mas quase nenhum esforço, e você sabe o que tem nele",
+     "fotografo o prato com o app calyra e vejo os nutrientes de um jantar simples"
+    ],
+    "chute": "batata e vagem no forno, 40 minutos"
+   },
+   "fr": {
+    "nom": "un dîner maison sain",
+    "accroche": "le meilleur plan _jour de_ pluie",
+    "colonne": [
+     "rôtir des légumes prend une heure mais presque aucun effort, et tu sais ce qu'il y a dedans",
+     "je prends mon assiette avec l'appli calyra et je vois les nutriments d'un dîner simple"
+    ],
+    "chute": "pommes de terre et haricots au four, 40 minutes"
+   },
+   "it": {
+    "nom": "una cena sana fatta in casa",
+    "accroche": "il piano _per la_ pioggia",
+    "colonne": [
+     "arrostire le verdure richiede un'ora ma quasi nessuno sforzo, e sai cosa c'è dentro",
+     "fotografo il piatto con l'app calyra e vedo i nutrienti di una cena semplice"
+    ],
+    "chute": "patate e fagiolini in forno, 40 minuti"
+   },
+   "es-419": {
+    "nom": "una cena casera sana",
+    "accroche": "el mejor plan _de lluvia_",
+    "colonne": [
+     "rostizar verduras toma una hora pero casi nada de esfuerzo, y sabes lo que tiene",
+     "fotografío mi plato con la app calyra y veo los nutrientes de una cena simple"
+    ],
+    "chute": "papas y ejotes al horno, 40 minutos"
+   },
+   "el": {
+    "nom": "ένα υγιεινό σπιτικό δείπνο",
+    "accroche": "το καλύτερο _πλάνο για_ βροχή",
+    "colonne": [
+     "τα ψητά λαχανικά θέλουν μια ώρα αλλά σχεδόν καμία προσπάθεια, και ξέρεις τι έχουν",
+     "φωτογραφίζω το πιάτο με την εφαρμογή calyra και βλέπω τα θρεπτικά ενός απλού δείπνου"
+    ],
+    "chute": "πατάτες και φασολάκια στον φούρνο, 40 λεπτά"
+   },
+   "tr": {
+    "nom": "sağlıklı ev yapımı akşam yemeği",
+    "accroche": "en iyi _yağmurlu gün_ planı",
+    "colonne": [
+     "sebze közlemek bir saat sürer ama neredeyse hiç emek istemez, içinde ne olduğunu da bilirsin",
+     "tabağımı calyra uygulamasıyla çekip basit bir akşam yemeğinin besinlerini görüyorum"
+    ],
+    "chute": "fırında patates ve yeşil fasulye, 40 dakika"
+   },
+   "lv": {
+    "nom": "veselīgas mājas vakariņas",
+    "accroche": "labākais _lietainas dienas_ plāns",
+    "colonne": [
+     "dārzeņu cepšana prasa stundu, bet gandrīz nekādu piepūli, un tu zini, kas tajā ir",
+     "fotografēju šķīvi ar lietotni calyra un redzu vienkāršu vakariņu uzturvielas"
+    ],
+    "chute": "kartupeļi un pupiņas cepeškrāsnī, 40 minūtes"
+   },
+   "cs": {
+    "nom": "zdravá domácí večeře",
+    "accroche": "nejlepší plán na _deštivý den_",
+    "colonne": [
+     "pečená zelenina trvá hodinu, ale skoro žádnou práci, a víš, co v ní je",
+     "fotím talíř v aplikaci calyra a vidím živiny obyčejné večeře"
+    ],
+    "chute": "brambory a fazolky v troubě, 40 minut"
    }
   },
   {

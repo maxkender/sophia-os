@@ -185,6 +185,123 @@
      "i snapped my breakfasts with the calyra app for a week, and seeing the protein made me change them"
     ],
     "chute": "eggs, whole grain toast and fruit take ten minutes"
+   },
+   "de": {
+    "nom": "deinen teller verstehen",
+    "accroche": "wisse, _was du_ isst",
+    "colonne": [
+     "ein frühstück mit protein und ballaststoffen hält deine energie stabil, damit der fokus nicht einbricht",
+     "ich habe eine woche mein frühstück mit der calyra-app fotografiert, das protein hat mich umdenken lassen"
+    ],
+    "chute": "eier, vollkornbrot und obst in zehn minuten"
+   },
+   "bg": {
+    "nom": "да разбираш чинията си",
+    "accroche": "знай _какво ядеш_",
+    "colonne": [
+     "закуска с протеин и фибри държи енергията стабилна, за да не се срине фокусът до обяд",
+     "снимах закуските си с приложението calyra цяла седмица и протеинът ме накара да ги сменя"
+    ],
+    "chute": "яйца, пълнозърнест хляб и плод за десет минути"
+   },
+   "ro": {
+    "nom": "să-ți înțelegi farfuria",
+    "accroche": "știi _ce mănânci_",
+    "colonne": [
+     "un mic dejun cu proteine și fibre îți ține energia stabilă, ca focusul să nu cadă până la prânz",
+     "mi-am fotografiat micul dejun cu aplicația calyra o săptămână, iar proteinele m-au făcut să-l schimb"
+    ],
+    "chute": "ouă, pâine integrală și fructe în zece minute"
+   },
+   "hu": {
+    "nom": "értsd a tányérod",
+    "accroche": "tudd, _mit eszel_",
+    "colonne": [
+     "a fehérjés, rostos reggeli egyenletes energiát ad, így a fókuszod nem omlik össze délelőtt",
+     "egy hétig a calyra alkalmazással fotóztam a reggelimet, és a fehérje láttán változtattam"
+    ],
+    "chute": "tojás, teljes kiőrlésű pirítós és gyümölcs tíz perc"
+   },
+   "sr": {
+    "nom": "razumi svoj tanjir",
+    "accroche": "znaj _šta jedeš_",
+    "colonne": [
+     "doručak s proteinima i vlaknima drži energiju stabilnom, pa fokus ne pada pre podne",
+     "nedelju dana sam slikala doručke aplikacijom calyra i zbog proteina sam ih promenila"
+    ],
+    "chute": "jaja, integralni tost i voće za deset minuta"
+   },
+   "pt-BR": {
+    "nom": "entender seu prato",
+    "accroche": "saiba _o que você_ come",
+    "colonne": [
+     "um café da manhã com proteína e fibra mantém a energia estável, e o foco não despenca de manhã",
+     "fotografei meus cafés da manhã com o app calyra por uma semana e mudei por causa da proteína"
+    ],
+    "chute": "ovos, torrada integral e fruta em dez minutos"
+   },
+   "fr": {
+    "nom": "comprendre ton assiette",
+    "accroche": "savoir _ce que tu_ manges",
+    "colonne": [
+     "un petit-déj avec des protéines et des fibres garde ton énergie stable, et ta concentration ne lâche pas à 10 h",
+     "j'ai pris mes petits-déj en photo avec l'appli calyra pendant une semaine, et j'ai tout changé"
+    ],
+    "chute": "œufs, pain complet et fruit en dix minutes"
+   },
+   "it": {
+    "nom": "capire il tuo piatto",
+    "accroche": "sapere _cosa mangi_",
+    "colonne": [
+     "una colazione con proteine e fibre tiene l'energia stabile, e la concentrazione non crolla a metà mattina",
+     "ho fotografato le mie colazioni con l'app calyra per una settimana, e le ho cambiate"
+    ],
+    "chute": "uova, pane integrale e frutta in dieci minuti"
+   },
+   "es-419": {
+    "nom": "entender tu plato",
+    "accroche": "saber _qué comes_",
+    "colonne": [
+     "un desayuno con proteína y fibra mantiene tu energía estable, y tu foco no se cae a media mañana",
+     "fotografié mis desayunos con la app calyra una semana, y ver la proteína me hizo cambiarlos"
+    ],
+    "chute": "huevos, pan integral y fruta en diez minutos"
+   },
+   "el": {
+    "nom": "κατάλαβε το πιάτο σου",
+    "accroche": "μάθε _τι τρως_",
+    "colonne": [
+     "ένα πρωινό με πρωτεΐνη και φυτικές ίνες κρατά την ενέργεια σταθερή, και η συγκέντρωση δεν πέφτει το πρωί",
+     "φωτογράφιζα τα πρωινά μου με την εφαρμογή calyra μια εβδομάδα και τα άλλαξα"
+    ],
+    "chute": "αυγά, ψωμί ολικής και φρούτο σε δέκα λεπτά"
+   },
+   "tr": {
+    "nom": "tabağını anlamak",
+    "accroche": "_ne yediğini_ bil",
+    "colonne": [
+     "proteinli ve lifli bir kahvaltı enerjini dengede tutar, odağın öğleden önce çökmez",
+     "bir hafta kahvaltılarımı calyra uygulamasıyla çektim, proteini görünce kahvaltımı değiştirdim"
+    ],
+    "chute": "yumurta, tam buğday ekmeği ve meyve on dakika"
+   },
+   "lv": {
+    "nom": "saprast savu šķīvi",
+    "accroche": "zini, _ko tu_ ēd",
+    "colonne": [
+     "brokastis ar olbaltumvielām un šķiedrvielām notur enerģiju, tāpēc fokuss nesabrūk līdz pusdienlaikam",
+     "nedēļu fotografēju brokastis ar lietotni calyra, un olbaltumvielu skaitlis lika tās mainīt"
+    ],
+    "chute": "olas, pilngraudu grauzdiņš un augļi desmit minūtēs"
+   },
+   "cs": {
+    "nom": "rozumět svému talíři",
+    "accroche": "věz, _co jíš_",
+    "colonne": [
+     "snídaně s bílkovinami a vlákninou drží energii stabilní, takže soustředění dopoledne nespadne",
+     "týden jsem fotila snídaně v aplikaci calyra a podle bílkovin jsem je změnila"
+    ],
+    "chute": "vejce, celozrnný toast a ovoce za deset minut"
    }
   },
   {

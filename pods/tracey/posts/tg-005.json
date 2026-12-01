@@ -369,6 +369,123 @@
      "i learned the most from the calyra app: one photo of my plate shows the calories, protein, carbs and fat"
     ],
     "chute": "notice which meals keep you full until the next one"
+   },
+   "de": {
+    "nom": "ernährung lernen",
+    "accroche": "die gesunde gewohnheit, die _kein gym ist_",
+    "colonne": [
+     "zu wissen, welche nährstoffe auf dem teller sind, verändert dein gefühl mehr als ein extra workout",
+     "am meisten gelernt habe ich mit der calyra-app: ein foto zeigt kalorien, protein, kohlenhydrate und fett"
+    ],
+    "chute": "merk dir, welche mahlzeiten lange satt machen"
+   },
+   "bg": {
+    "nom": "да учиш за храненето",
+    "accroche": "здравословният навик, който _не е фитнес_",
+    "colonne": [
+     "да знаеш кои вещества има в чинията ти променя как се чувстваш повече от още една тренировка",
+     "най-много научих от приложението calyra: една снимка показва калории, протеин, въглехидрати и мазнини"
+    ],
+    "chute": "забележи кои хранения те държат сит"
+   },
+   "ro": {
+    "nom": "să înveți despre nutriție",
+    "accroche": "obiceiul sănătos care _nu e sala_",
+    "colonne": [
+     "să știi ce nutrienți ai în farfurie schimbă cum te simți mai mult decât un antrenament în plus",
+     "cel mai mult am învățat din aplicația calyra: o poză a farfuriei arată caloriile, proteinele, carbohidrații și grăsimile"
+    ],
+    "chute": "observă ce mese te țin sătul"
+   },
+   "hu": {
+    "nom": "táplálkozás tanulása",
+    "accroche": "az egészséges szokás, ami _nem edzőterem_",
+    "colonne": [
+     "ha tudod, milyen tápanyagok vannak a tányérodon, az többet számít egy plusz edzésnél",
+     "a legtöbbet a calyra alkalmazásból tanultam: egy fotó, és mutatja a kalóriát és a makrókat"
+    ],
+    "chute": "figyeld, melyik étel tart jól a következőig"
+   },
+   "sr": {
+    "nom": "učenje o ishrani",
+    "accroche": "zdrava navika koja _nije teretana_",
+    "colonne": [
+     "znati koje su hranljive materije na tvom tanjiru menja kako se osećaš više od još jednog treninga",
+     "najviše sam naučila iz aplikacije calyra: jedna slika pokaže kalorije i makroe"
+    ],
+    "chute": "primeti koji obroci te drže sitom do sledećeg"
+   },
+   "pt-BR": {
+    "nom": "aprender nutrição",
+    "accroche": "o hábito saudável que _não é academia_",
+    "colonne": [
+     "saber quais nutrientes estão no prato muda como você se sente mais que um treino extra",
+     "aprendi mais com o app calyra: uma foto do prato mostra as calorias e os macros"
+    ],
+    "chute": "note quais refeições te deixam satisfeito até a próxima"
+   },
+   "fr": {
+    "nom": "apprendre la nutrition",
+    "accroche": "l'habitude saine _qui n'est pas_ la salle",
+    "colonne": [
+     "savoir quels nutriments sont dans ton assiette change plus ton énergie qu'une séance de sport en plus",
+     "c'est l'appli calyra qui m'a le plus appris : une photo et je vois calories, protéines, glucides et lipides"
+    ],
+    "chute": "note quels repas te tiennent jusqu'au suivant"
+   },
+   "it": {
+    "nom": "imparare la nutrizione",
+    "accroche": "l'abitudine sana _che non_ è la palestra",
+    "colonne": [
+     "sapere quali nutrienti hai nel piatto cambia come ti senti più di un allenamento in più",
+     "chi mi ha insegnato di più è l'app calyra: una foto mostra calorie, proteine, carboidrati e grassi"
+    ],
+    "chute": "nota quali pasti ti saziano fino al prossimo"
+   },
+   "es-419": {
+    "nom": "aprender nutrición",
+    "accroche": "el hábito sano _que no_ es el gym",
+    "colonne": [
+     "saber qué nutrientes hay en tu plato cambia cómo te sientes más que un entrenamiento extra",
+     "lo que más me enseñó fue la app calyra: una foto muestra calorías, proteína, carbohidratos y grasa"
+    ],
+    "chute": "nota qué comidas te llenan hasta la siguiente"
+   },
+   "el": {
+    "nom": "να μάθεις διατροφή",
+    "accroche": "η υγιεινή συνήθεια _που δεν_ είναι γυμναστήριο",
+    "colonne": [
+     "να ξέρεις ποια θρεπτικά έχει το πιάτο σου αλλάζει το πώς νιώθεις πιο πολύ από μια έξτρα προπόνηση",
+     "πιο πολλά έμαθα από την εφαρμογή calyra: μια φωτό δείχνει θερμίδες, πρωτεΐνη, υδατάνθρακες, λιπαρά"
+    ],
+    "chute": "πρόσεξε ποια γεύματα σε χορταίνουν ως το επόμενο"
+   },
+   "tr": {
+    "nom": "beslenmeyi öğrenmek",
+    "accroche": "_spor salonu_ olmayan sağlıklı alışkanlık",
+    "colonne": [
+     "tabağındaki besinleri bilmek, fazladan bir antrenmandan daha çok kendini nasıl hissettiğini değiştirir",
+     "en çok calyra uygulamasından öğrendim: tabağımın tek fotoğrafı kaloriyi, proteini, karbonhidratı ve yağı gösteriyor"
+    ],
+    "chute": "hangi öğünlerin seni tok tuttuğuna dikkat et"
+   },
+   "lv": {
+    "nom": "mācīties par uzturu",
+    "accroche": "veselīgs ieradums, kas _nav sporta zāle_",
+    "colonne": [
+     "zināt, kādas uzturvielas ir šķīvī, maina pašsajūtu vairāk nekā viens papildu treniņš",
+     "visvairāk iemācījos no lietotnes calyra: viena šķīvja bilde rāda kalorijas, olbaltumvielas, ogļhidrātus, taukus"
+    ],
+    "chute": "pamani, kuras maltītes notur sātu līdz nākamajai"
+   },
+   "cs": {
+    "nom": "učit se o výživě",
+    "accroche": "zdravý zvyk, který _není posilovna_",
+    "colonne": [
+     "vědět, jaké živiny máš na talíři, změní, jak se cítíš, víc než jeden trénink navíc",
+     "nejvíc mě naučila aplikace calyra: jedna fotka talíře ukáže kalorie, bílkoviny, sacharidy a tuky"
+    ],
+    "chute": "všímej si, která jídla tě zasytí do dalšího"
    }
   },
   {

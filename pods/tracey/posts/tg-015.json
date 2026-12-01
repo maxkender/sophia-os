@@ -180,6 +180,123 @@
      "i snap my bowls with the calyra app to see the protein, carbs and fat"
     ],
     "chute": "a grain, a protein, two colors, one sauce"
+   },
+   "de": {
+    "nom": "eine ausgewogene bowl",
+    "accroche": "jeden tag _eine andere_ bowl",
+    "colonne": [
+     "gleiche basis, neue toppings: genug abwechslung und genug balance, um satt zu bleiben",
+     "ich fotografiere meine bowls mit der calyra-app und sehe protein, kohlenhydrate und fett"
+    ],
+    "chute": "ein getreide, ein protein, zwei farben, eine sauce"
+   },
+   "bg": {
+    "nom": "балансирана купа",
+    "accroche": "различна купа _всеки ден_",
+    "colonne": [
+     "същата основа, нови добавки: достатъчно промяна да е интересно и достатъчно баланс да те засити",
+     "снимам купите си с приложението calyra и виждам протеина, въглехидратите и мазнините"
+    ],
+    "chute": "зърно, протеин, два цвята, един сос"
+   },
+   "ro": {
+    "nom": "un bol echilibrat",
+    "accroche": "un bol diferit _în fiecare_ zi",
+    "colonne": [
+     "aceeași bază, toppinguri noi: destulă schimbare ca să fie interesant, destul echilibru ca să te sature",
+     "îmi fotografiez bolurile cu aplicația calyra ca să văd proteinele, carbohidrații și grăsimile"
+    ],
+    "chute": "o cereală, o proteină, două culori, un sos"
+   },
+   "hu": {
+    "nom": "kiegyensúlyozott tál",
+    "accroche": "minden nap _más tál_",
+    "colonne": [
+     "ugyanaz az alap, új feltét: elég változás az érdeklődéshez, elég egyensúly a jóllakáshoz",
+     "a calyra alkalmazással lefotózom a táljaimat, és látom a fehérjét, szénhidrátot, zsírt"
+    ],
+    "chute": "egy gabona, egy fehérje, két szín, egy szósz"
+   },
+   "sr": {
+    "nom": "izbalansirana činija",
+    "accroche": "svaki dan _druga činija_",
+    "colonne": [
+     "ista osnova, novi dodaci: dovoljno promene da bude zanimljivo, dovoljno balansa da budeš sit",
+     "slikam činije aplikacijom calyra da vidim proteine, ugljene hidrate i masti"
+    ],
+    "chute": "žitarica, protein, dve boje, jedan sos"
+   },
+   "pt-BR": {
+    "nom": "montar uma tigela equilibrada",
+    "accroche": "uma tigela _diferente_ por dia",
+    "colonne": [
+     "mesma base, coberturas novas: mudança pra ficar interessante, equilíbrio pra te saciar",
+     "fotografo minhas tigelas com o app calyra pra ver proteína, carboidrato e gordura"
+    ],
+    "chute": "um grão, uma proteína, duas cores, um molho"
+   },
+   "fr": {
+    "nom": "un bol équilibré",
+    "accroche": "un bol différent _chaque jour_",
+    "colonne": [
+     "même base, nouvelles garnitures : assez de changement pour rester fun, assez d'équilibre pour caler",
+     "je prends mes bols en photo avec l'appli calyra pour voir protéines, glucides et lipides"
+    ],
+    "chute": "une céréale, une protéine, deux couleurs, une sauce"
+   },
+   "it": {
+    "nom": "una ciotola equilibrata",
+    "accroche": "una ciotola diversa _ogni giorno_",
+    "colonne": [
+     "stessa base, condimenti nuovi: abbastanza cambiamento per divertirti, abbastanza equilibrio per saziarti",
+     "fotografo le mie ciotole con l'app calyra per vedere proteine, carboidrati e grassi"
+    ],
+    "chute": "un cereale, una proteina, due colori, una salsa"
+   },
+   "es-419": {
+    "nom": "un bowl balanceado",
+    "accroche": "un bowl distinto _cada día_",
+    "colonne": [
+     "misma base, toppings nuevos: suficiente cambio para no aburrirte, suficiente balance para llenarte",
+     "fotografío mis bowls con la app calyra para ver proteína, carbohidratos y grasa"
+    ],
+    "chute": "un grano, una proteína, dos colores, una salsa"
+   },
+   "el": {
+    "nom": "ένα ισορροπημένο μπολ",
+    "accroche": "άλλο μπολ _κάθε μέρα_",
+    "colonne": [
+     "ίδια βάση, νέα υλικά: αρκετή αλλαγή για να μη βαριέσαι, αρκετή ισορροπία για να χορταίνεις",
+     "φωτογραφίζω τα μπολ μου με την εφαρμογή calyra για πρωτεΐνη, υδατάνθρακες και λιπαρά"
+    ],
+    "chute": "ένα δημητριακό, μια πρωτεΐνη, δύο χρώματα, μια σάλτσα"
+   },
+   "tr": {
+    "nom": "dengeli bir kase hazırlamak",
+    "accroche": "_her gün_ farklı bir kase",
+    "colonne": [
+     "aynı taban, yeni malzemeler: ilgini tutacak kadar değişim, tok tutacak kadar denge",
+     "kaselerimi calyra uygulamasıyla çekip protein, karbonhidrat ve yağa bakıyorum"
+    ],
+    "chute": "bir tahıl, bir protein, iki renk, bir sos"
+   },
+   "lv": {
+    "nom": "veidot sabalansētu bļodu",
+    "accroche": "_katru dienu_ cita bļoda",
+    "colonne": [
+     "tā pati bāze, jaunas piedevas: pietiekami pārmaiņu interesei, pietiekami līdzsvara sātam",
+     "fotografēju bļodas ar lietotni calyra, lai redzētu olbaltumvielas, ogļhidrātus un taukus"
+    ],
+    "chute": "graudi, olbaltumvielas, divas krāsas, mērce"
+   },
+   "cs": {
+    "nom": "skládat vyváženou misku",
+    "accroche": "_každý den_ jiná miska",
+    "colonne": [
+     "stejný základ, nové přísady: dost změny, aby to bavilo, dost rovnováhy, aby to zasytilo",
+     "misky fotím v aplikaci calyra a vidím bílkoviny, sacharidy a tuky"
+    ],
+    "chute": "obilí, bílkovina, dvě barvy, jedna omáčka"
    }
   },
   {

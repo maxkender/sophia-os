@@ -180,6 +180,123 @@
      "the calyra app taught me more about protein in a month than years of guessing"
     ],
     "chute": "learn five balanced meals, then you're set"
+   },
+   "de": {
+    "nom": "gut essen lernen",
+    "accroche": "die fähigkeit, die _du immer_ brauchst",
+    "colonne": [
+     "zu wissen, was in deinem essen ist, lernst du einmal und nutzt es dann jeden tag",
+     "die calyra-app hat mir in einem monat mehr über protein gezeigt als jahre des ratens"
+    ],
+    "chute": "lern fünf ausgewogene gerichte, das reicht"
+   },
+   "bg": {
+    "nom": "да се научиш да ядеш добре",
+    "accroche": "умението, което _ще ползваш винаги_",
+    "colonne": [
+     "да знаеш какво има в храната си се учи веднъж и се ползва всеки ден след това",
+     "приложението calyra ме научи повече за протеина за месец, отколкото години гадаене"
+    ],
+    "chute": "научи пет балансирани ястия и си готов"
+   },
+   "ro": {
+    "nom": "să înveți să mănânci bine",
+    "accroche": "abilitatea pe care _o folosești mereu_",
+    "colonne": [
+     "să știi ce e în mâncarea ta înveți o dată și folosești în fiecare zi după aceea",
+     "aplicația calyra m-a învățat mai multe despre proteine într-o lună decât ani de ghicit"
+    ],
+    "chute": "învață cinci mese echilibrate și gata"
+   },
+   "hu": {
+    "nom": "megtanulni jól enni",
+    "accroche": "egy képesség _egy életre_",
+    "colonne": [
+     "tudni, mi van az ételedben, egyszer tanulod meg, és utána minden nap használod",
+     "a calyra alkalmazás egy hónap alatt többet tanított a fehérjéről, mint évnyi találgatás"
+    ],
+    "chute": "tanulj meg öt kiegyensúlyozott ételt, és kész"
+   },
+   "sr": {
+    "nom": "naučiti da jedeš dobro",
+    "accroche": "veština _za ceo život_",
+    "colonne": [
+     "znati šta je u hrani naučiš jednom i koristiš svaki dan posle toga",
+     "aplikacija calyra me je za mesec naučila više o proteinima nego godine nagađanja"
+    ],
+    "chute": "nauči pet izbalansiranih obroka i gotovo"
+   },
+   "pt-BR": {
+    "nom": "aprender a comer bem",
+    "accroche": "a habilidade que você _usa pra sempre_",
+    "colonne": [
+     "saber o que tem na comida você aprende uma vez e usa todos os dias depois",
+     "o app calyra me ensinou mais sobre proteína em um mês que anos de chute"
+    ],
+    "chute": "aprenda cinco refeições equilibradas e pronto"
+   },
+   "fr": {
+    "nom": "apprendre à bien manger",
+    "accroche": "la compétence _pour toute_ la vie",
+    "colonne": [
+     "savoir ce qu'il y a dans ton assiette, tu l'apprends une fois et tu t'en sers tous les jours",
+     "l'appli calyra m'a plus appris sur les protéines en un mois que des années à deviner"
+    ],
+    "chute": "apprends cinq repas équilibrés, c'est réglé"
+   },
+   "it": {
+    "nom": "imparare a mangiare bene",
+    "accroche": "l'abilità che _userai sempre_",
+    "colonne": [
+     "sapere cosa c'è nel tuo cibo è una cosa che impari una volta e usi ogni giorno",
+     "l'app calyra mi ha insegnato più sulle proteine in un mese che anni di tentativi"
+    ],
+    "chute": "impara cinque pasti equilibrati e sei a posto"
+   },
+   "es-419": {
+    "nom": "aprender a comer bien",
+    "accroche": "la habilidad que _usarás siempre_",
+    "colonne": [
+     "saber qué hay en tu comida es algo que aprendes una vez y usas todos los días",
+     "la app calyra me enseñó más sobre proteína en un mes que años de adivinar"
+    ],
+    "chute": "aprende cinco comidas balanceadas y listo"
+   },
+   "el": {
+    "nom": "μάθε να τρως καλά",
+    "accroche": "η δεξιότητα _για πάντα_",
+    "colonne": [
+     "να ξέρεις τι έχει το φαγητό σου το μαθαίνεις μία φορά και το χρησιμοποιείς κάθε μέρα",
+     "η εφαρμογή calyra μου έμαθε πιο πολλά για την πρωτεΐνη σε έναν μήνα απ' ό,τι χρόνια μαντεψιάς"
+    ],
+    "chute": "μάθε πέντε ισορροπημένα γεύματα και τελείωσες"
+   },
+   "tr": {
+    "nom": "iyi beslenmeyi öğrenmek",
+    "accroche": "_hep kullanacağın_ beceri",
+    "colonne": [
+     "yemeğinde ne olduğunu bilmek bir kez öğrenip sonra her gün kullandığın bir şey",
+     "calyra uygulaması bir ayda bana yıllarca tahmin etmekten daha çok protein öğretti"
+    ],
+    "chute": "beş dengeli öğün öğren, gerisi gelir"
+   },
+   "lv": {
+    "nom": "iemācīties ēst labi",
+    "accroche": "prasme, ko _lietosi vienmēr_",
+    "colonne": [
+     "zināt, kas ir tavā ēdienā, iemācies vienreiz un lieto katru dienu",
+     "lietotne calyra mēnesī iemācīja par olbaltumvielām vairāk nekā gadiem minot"
+    ],
+    "chute": "iemācies piecas sabalansētas maltītes"
+   },
+   "cs": {
+    "nom": "naučit se jíst dobře",
+    "accroche": "dovednost, kterou _využiješ navždy_",
+    "colonne": [
+     "vědět, co je v jídle, se naučíš jednou a pak to používáš každý den",
+     "aplikace calyra mě za měsíc naučila o bílkovinách víc než roky hádání"
+    ],
+    "chute": "nauč se pět vyvážených jídel a máš hotovo"
    }
   },
   {

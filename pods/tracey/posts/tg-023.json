@@ -180,6 +180,123 @@
      "i write my guess, then check with the calyra app, and i'm getting closer"
     ],
     "chute": "write your guess, then compare after"
+   },
+   "de": {
+    "nom": "deinen teller schätzen",
+    "accroche": "ein spiel _dreimal am_ tag",
+    "colonne": [
+     "schätz das protein, bevor du prüfst: sofortiges feedback ist genau das, was ein gelangweiltes gehirn liebt",
+     "ich schreibe meine schätzung auf, prüfe mit der calyra-app und liege immer näher dran"
+    ],
+    "chute": "schätzen, dann vergleichen"
+   },
+   "bg": {
+    "nom": "да познаеш чинията си",
+    "accroche": "игра _три пъти_ на ден",
+    "colonne": [
+     "познай протеина, преди да провериш: мигновената обратна връзка е именно това, което обича отегченият мозък",
+     "записвам догадката си, проверявам с приложението calyra и все повече се доближавам"
+    ],
+    "chute": "запиши догадката, после сравни"
+   },
+   "ro": {
+    "nom": "să-ți ghicești farfuria",
+    "accroche": "un joc de _trei ori_ pe zi",
+    "colonne": [
+     "ghicește proteinele înainte să verifici: feedbackul instant e chiar ce iubește un creier plictisit",
+     "îmi notez ghicirea, verific cu aplicația calyra și sunt tot mai aproape"
+    ],
+    "chute": "notează ghicirea, apoi compară"
+   },
+   "hu": {
+    "nom": "tippeld meg a tányérod",
+    "accroche": "játék, amit _naponta háromszor_ játszol",
+    "colonne": [
+     "tippeld meg a fehérjét, mielőtt megnézed: az azonnali visszajelzés pont az, amit egy unatkozó agy szeret",
+     "leírom a tippem, aztán a calyra alkalmazással ellenőrzöm, és egyre közelebb vagyok"
+    ],
+    "chute": "írd le a tipped, aztán hasonlítsd össze"
+   },
+   "sr": {
+    "nom": "pogodi svoj tanjir",
+    "accroche": "igra koju igraš _tri puta dnevno_",
+    "colonne": [
+     "pogodi proteine pre provere: trenutna povratna informacija je baš ono što dosađen mozak voli",
+     "zapišem pogodak, pa proverim aplikacijom calyra, i sve sam bliže"
+    ],
+    "chute": "zapiši pogodak, pa uporedi"
+   },
+   "pt-BR": {
+    "nom": "adivinhar seu prato",
+    "accroche": "um jogo que você joga _três vezes_ por dia",
+    "colonne": [
+     "chute a proteína antes de conferir: retorno imediato é bem o que um cérebro entediado ama",
+     "anoto meu chute, confiro com o app calyra, e estou chegando mais perto"
+    ],
+    "chute": "anote o chute, depois compare"
+   },
+   "fr": {
+    "nom": "deviner ton assiette",
+    "accroche": "un jeu _trois fois_ par jour",
+    "colonne": [
+     "devine les protéines avant de vérifier : un retour immédiat, c'est ce qu'adore un cerveau qui s'ennuie",
+     "je note mon estimation, puis je vérifie avec l'appli calyra, et je m'améliore"
+    ],
+    "chute": "note ton estimation, puis compare"
+   },
+   "it": {
+    "nom": "indovinare il tuo piatto",
+    "accroche": "un gioco _tre volte_ al giorno",
+    "colonne": [
+     "indovina le proteine prima di controllare: un riscontro immediato è quello che ama un cervello annoiato",
+     "scrivo la mia stima, poi controllo con l'app calyra, e ci vado sempre più vicino"
+    ],
+    "chute": "scrivi la stima, poi confronta"
+   },
+   "es-419": {
+    "nom": "adivinar tu plato",
+    "accroche": "un juego _tres veces_ al día",
+    "colonne": [
+     "adivina la proteína antes de revisar: la respuesta inmediata es justo lo que ama un cerebro aburrido",
+     "escribo mi cálculo, luego reviso con la app calyra, y cada vez me acerco más"
+    ],
+    "chute": "escribe tu cálculo, luego compara"
+   },
+   "el": {
+    "nom": "μάντεψε το πιάτο σου",
+    "accroche": "ένα παιχνίδι _τρεις φορές_ τη μέρα",
+    "colonne": [
+     "μάντεψε την πρωτεΐνη πριν ελέγξεις: η άμεση απάντηση είναι ό,τι αγαπά ένας βαριεστημένος εγκέφαλος",
+     "γράφω την εκτίμησή μου, ελέγχω με την εφαρμογή calyra και πλησιάζω όλο και πιο πολύ"
+    ],
+    "chute": "γράψε την εκτίμηση, μετά σύγκρινε"
+   },
+   "tr": {
+    "nom": "tabağını tahmin etmek",
+    "accroche": "_günde üç kez_ oynadığın oyun",
+    "colonne": [
+     "kontrol etmeden önce proteini tahmin et: anında geri bildirim, sıkılan bir beynin tam sevdiği şey",
+     "tahminimi yazıp calyra uygulamasıyla kontrol ediyorum, gittikçe yaklaşıyorum"
+    ],
+    "chute": "tahminini yaz, sonra karşılaştır"
+   },
+   "lv": {
+    "nom": "minēt savu šķīvi",
+    "accroche": "spēle _trīs reizes_ dienā",
+    "colonne": [
+     "min olbaltumvielas pirms pārbaudes: tūlītēja atgriezeniskā saite ir tieši tas, ko garlaikotas smadzenes mīl",
+     "uzrakstu minējumu, pārbaudu ar lietotni calyra, un esmu arvien tuvāk"
+    ],
+    "chute": "uzraksti minējumu, tad salīdzini"
+   },
+   "cs": {
+    "nom": "hádat svůj talíř",
+    "accroche": "hra, kterou hraješ _třikrát denně_",
+    "colonne": [
+     "hádej bílkoviny, než to ověříš: okamžitá zpětná vazba je přesně to, co znuděný mozek miluje",
+     "napíšu si odhad, pak ho ověřím v aplikaci calyra a jsem čím dál blíž"
+    ],
+    "chute": "napiš odhad, pak porovnej"
    }
   },
   {

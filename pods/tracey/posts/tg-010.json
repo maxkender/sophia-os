@@ -180,6 +180,123 @@
      "the calyra app helped me see if my solo dinners had enough protein"
     ],
     "chute": "one pan, one plate, one vegetable"
+   },
+   "de": {
+    "nom": "allein gut essen",
+    "accroche": "ein gesundes abendessen _für dich_",
+    "colonne": [
+     "für dich allein zu kochen heißt: du entscheidest, was auf den teller kommt, ohne jemandem zu gefallen",
+     "die calyra-app zeigt mir, ob meine solo-abendessen genug protein haben"
+    ],
+    "chute": "eine pfanne, ein teller, ein gemüse"
+   },
+   "bg": {
+    "nom": "да се храниш добре сам",
+    "accroche": "здравословна вечеря _за един_",
+    "colonne": [
+     "когато готвиш за себе си, най-лесно избираш какво да има в чинията, без да угаждаш на никого",
+     "приложението calyra ми помогна да видя дали соловите ми вечери имат достатъчно протеин"
+    ],
+    "chute": "един тиган, една чиния, един зеленчук"
+   },
+   "ro": {
+    "nom": "să mănânci bine singur",
+    "accroche": "o cină sănătoasă _pentru unul_",
+    "colonne": [
+     "când gătești pentru tine alegi cel mai ușor ce pui în farfurie, fără să mulțumești pe nimeni",
+     "aplicația calyra m-a ajutat să văd dacă cinele mele solo au destule proteine"
+    ],
+    "chute": "o tigaie, o farfurie, o legumă"
+   },
+   "hu": {
+    "nom": "jól enni egyedül",
+    "accroche": "egészséges vacsora _egy főre_",
+    "colonne": [
+     "ha magadnak főzöl, te döntöd el, mi kerül a tányérra, senkinek nem kell megfelelni",
+     "a calyra alkalmazás segített látni, van-e elég fehérje a vacsoráimban"
+    ],
+    "chute": "egy serpenyő, egy tányér, egy zöldség"
+   },
+   "sr": {
+    "nom": "dobro jesti sam",
+    "accroche": "zdrava večera _za jednog_",
+    "colonne": [
+     "kad kuvaš za sebe, ti biraš šta ide na tanjir, nikome ne moraš da ugodiš",
+     "aplikacija calyra mi je pomogla da vidim da li večere imaju dovoljno proteina"
+    ],
+    "chute": "jedan tiganj, jedan tanjir, jedno povrće"
+   },
+   "pt-BR": {
+    "nom": "comer bem sozinho",
+    "accroche": "um jantar saudável _pra um_",
+    "colonne": [
+     "cozinhar pra você mesmo é quando você escolhe o que vai no prato, sem agradar ninguém",
+     "o app calyra me ajudou a ver se meus jantares tinham proteína suficiente"
+    ],
+    "chute": "uma panela, um prato, um legume"
+   },
+   "fr": {
+    "nom": "bien manger seul",
+    "accroche": "un dîner sain _pour un_",
+    "colonne": [
+     "cuisiner pour soi, c'est le moment le plus simple pour choisir ce qu'il y a dans l'assiette",
+     "l'appli calyra m'a montré si mes dîners en solo avaient assez de protéines"
+    ],
+    "chute": "une poêle, une assiette, un légume"
+   },
+   "it": {
+    "nom": "mangiare bene da soli",
+    "accroche": "una cena sana _per uno_",
+    "colonne": [
+     "cucinare per te è il momento più facile per scegliere cosa mettere nel piatto, senza accontentare nessuno",
+     "l'app calyra mi ha mostrato se le mie cene da sola avevano abbastanza proteine"
+    ],
+    "chute": "una padella, un piatto, una verdura"
+   },
+   "es-419": {
+    "nom": "comer bien a solas",
+    "accroche": "una cena sana _para uno_",
+    "colonne": [
+     "cocinar para ti es el momento más fácil para elegir qué va en el plato, sin complacer a nadie",
+     "la app calyra me ayudó a ver si mis cenas a solas tenían suficiente proteína"
+    ],
+    "chute": "un sartén, un plato, una verdura"
+   },
+   "el": {
+    "nom": "να τρως καλά μόνος",
+    "accroche": "ένα υγιεινό δείπνο _για έναν_",
+    "colonne": [
+     "όταν μαγειρεύεις για σένα διαλέγεις πιο εύκολα τι μπαίνει στο πιάτο, χωρίς να ευχαριστήσεις κανέναν",
+     "η εφαρμογή calyra μου έδειξε αν τα δείπνα μου είχαν αρκετή πρωτεΐνη"
+    ],
+    "chute": "ένα τηγάνι, ένα πιάτο, ένα λαχανικό"
+   },
+   "tr": {
+    "nom": "tek başına iyi beslenmek",
+    "accroche": "_kendine_ sağlıklı bir akşam yemeği",
+    "colonne": [
+     "kendine yemek yapmak tabağı seçmenin en kolay anı, memnun edilecek kimse yok",
+     "calyra uygulaması tek başıma yediğim akşamlarda yeterli protein alıp almadığımı gösterdi"
+    ],
+    "chute": "bir tava, bir tabak, bir sebze"
+   },
+   "lv": {
+    "nom": "ēst labi vienatnē",
+    "accroche": "veselīgas vakariņas _sev vienai_",
+    "colonne": [
+     "gatavot sev ir vieglākais brīdis izvēlēties, kas būs šķīvī, nevienam citam nav jāpatīk",
+     "lietotne calyra palīdzēja redzēt, vai manās vakariņās vienatnē pietiek olbaltumvielu"
+    ],
+    "chute": "viena panna, viens šķīvis, viens dārzenis"
+   },
+   "cs": {
+    "nom": "jíst dobře o samotě",
+    "accroche": "zdravá večeře _jen pro tebe_",
+    "colonne": [
+     "vařit sama sobě je nejsnazší chvíle vybrat, co bude na talíři, nikoho jiného nemusíš uspokojit",
+     "aplikace calyra mi ukázala, jestli mají moje večeře o samotě dost bílkovin"
+    ],
+    "chute": "jedna pánev, jeden talíř, jedna zelenina"
    }
   },
   {

@@ -236,6 +236,123 @@
      "i snap my bowl with the calyra app, then the phone goes in another room"
     ],
     "chute": "eat slowly, notice the taste"
+   },
+   "de": {
+    "nom": "essen ohne bildschirm",
+    "accroche": "nur du und _deine schüssel_",
+    "colonne": [
+     "eine mahlzeit ohne input sind zehn minuten ruhe, und du merkst, wann du satt bist",
+     "ich fotografiere meine schüssel mit der calyra-app, dann kommt das handy ins andere zimmer"
+    ],
+    "chute": "langsam essen, den geschmack merken"
+   },
+   "bg": {
+    "nom": "да ядеш без екран",
+    "accroche": "само ти и _купата ти_",
+    "colonne": [
+     "храненето без входящ шум е десет минути почивка и усещаш кога наистина си сит",
+     "снимам купата си с приложението calyra, после телефонът отива в другата стая"
+    ],
+    "chute": "яж бавно, усети вкуса"
+   },
+   "ro": {
+    "nom": "să mănânci fără ecran",
+    "accroche": "doar tu și _bolul tău_",
+    "colonne": [
+     "o masă fără input înseamnă zece minute de odihnă și simți când ești cu adevărat sătul",
+     "îmi fotografiez bolul cu aplicația calyra, apoi telefonul merge în altă cameră"
+    ],
+    "chute": "mănâncă încet, simte gustul"
+   },
+   "hu": {
+    "nom": "evés képernyő nélkül",
+    "accroche": "csak te és _a tálad_",
+    "colonne": [
+     "egy étkezés inger nélkül tíz perc pihenés, és észreveszed, mikor laktál jól",
+     "a calyra alkalmazással lefotózom a tálam, aztán a telefon megy a másik szobába"
+    ],
+    "chute": "egyél lassan, figyeld az ízeket"
+   },
+   "sr": {
+    "nom": "jelo bez ekrana",
+    "accroche": "samo ti i _tvoja činija_",
+    "colonne": [
+     "obrok bez sadržaja je deset minuta odmora, i primetiš kad si stvarno sit",
+     "slikam činiju aplikacijom calyra, pa telefon ide u drugu sobu"
+    ],
+    "chute": "jedi polako, primeti ukus"
+   },
+   "pt-BR": {
+    "nom": "comer sem tela",
+    "accroche": "só você e _sua tigela_",
+    "colonne": [
+     "uma refeição sem estímulo são dez minutos de descanso, e você percebe quando está satisfeito",
+     "fotografo a tigela com o app calyra e o celular vai pra outro cômodo"
+    ],
+    "chute": "coma devagar, sinta o sabor"
+   },
+   "fr": {
+    "nom": "manger sans écran",
+    "accroche": "juste toi et _ton bol_",
+    "colonne": [
+     "un repas sans rien à côté, c'est dix minutes de repos, et tu sens quand tu n'as plus faim",
+     "je prends mon bol avec l'appli calyra, puis le téléphone part dans l'autre pièce"
+    ],
+    "chute": "mange lentement, sens le goût"
+   },
+   "it": {
+    "nom": "mangiare senza schermi",
+    "accroche": "solo tu e _la tua_ ciotola",
+    "colonne": [
+     "un pasto senza stimoli sono dieci minuti di riposo, e senti quando sei davvero sazia",
+     "fotografo la ciotola con l'app calyra, poi il telefono va in un'altra stanza"
+    ],
+    "chute": "mangia piano, senti il gusto"
+   },
+   "es-419": {
+    "nom": "comer sin pantalla",
+    "accroche": "solo tú y _tu bowl_",
+    "colonne": [
+     "una comida sin estímulos son diez minutos de descanso, y notas cuando de verdad estás llena",
+     "fotografío mi bowl con la app calyra y el celular se va a otro cuarto"
+    ],
+    "chute": "come despacio, siente el sabor"
+   },
+   "el": {
+    "nom": "φαγητό χωρίς οθόνη",
+    "accroche": "μόνο εσύ και _το μπολ_ σου",
+    "colonne": [
+     "ένα γεύμα χωρίς ερεθίσματα είναι δέκα λεπτά ξεκούρασης, και νιώθεις πότε χόρτασες",
+     "φωτογραφίζω το μπολ με την εφαρμογή calyra και το κινητό πάει σε άλλο δωμάτιο"
+    ],
+    "chute": "φάε αργά, νιώσε τη γεύση"
+   },
+   "tr": {
+    "nom": "ekransız yemek",
+    "accroche": "sadece sen ve _kasen_",
+    "colonne": [
+     "girdisiz bir öğün on dakikalık dinlenmedir, gerçekten doyduğunu da fark edersin",
+     "kasemi calyra uygulamasıyla çekiyorum, sonra telefon başka odaya gidiyor"
+    ],
+    "chute": "yavaş ye, tadını fark et"
+   },
+   "lv": {
+    "nom": "ēst bez ekrāna",
+    "accroche": "tikai tu un _tava bļoda_",
+    "colonne": [
+     "maltīte bez ievades ir desmit minūtes atpūtas, un tu pamani, kad tiešām esi paēdis",
+     "nofotografēju bļodu ar lietotni calyra, tad telefons aiziet uz citu istabu"
+    ],
+    "chute": "ēd lēnām, pamani garšu"
+   },
+   "cs": {
+    "nom": "jíst bez obrazovky",
+    "accroche": "jen ty a _tvoje miska_",
+    "colonne": [
+     "jídlo bez vjemů je deset minut odpočinku a poznáš, kdy máš opravdu dost",
+     "misku vyfotím v aplikaci calyra a telefon jde do jiného pokoje"
+    ],
+    "chute": "jez pomalu, vnímej chuť"
    }
   },
   {

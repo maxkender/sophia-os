@@ -364,6 +364,123 @@
      "the calyra app showed me my 15 minute bowl beats my usual takeout"
     ],
     "chute": "rice, chicken and vegetables, done"
+   },
+   "de": {
+    "nom": "ein gesundes 15-minuten-essen",
+    "accroche": "schneller als _der lieferdienst_",
+    "colonne": [
+     "nach der arbeit will dein gehirn nichts mehr entscheiden, ein ausgewogenes standardessen nimmt dir das ab",
+     "die calyra-app hat mir gezeigt: meine 15-minuten-bowl schlägt mein übliches takeaway"
+    ],
+    "chute": "reis, hähnchen und gemüse, fertig"
+   },
+   "bg": {
+    "nom": "здравословна вечеря за 15 минути",
+    "accroche": "по-бързо от _доставката_",
+    "colonne": [
+     "след работа мозъкът ти е спрял да решава, а едно балансирано ястие маха последното решение",
+     "приложението calyra ми показа, че купата ми за 15 минути бие обичайната храна за вкъщи"
+    ],
+    "chute": "ориз, пиле и зеленчуци, готово"
+   },
+   "ro": {
+    "nom": "o cină sănătoasă în 15 minute",
+    "accroche": "mai rapid decât _livrarea_",
+    "colonne": [
+     "după muncă creierul nu mai vrea să decidă, iar o masă echilibrată de bază îți ia ultima decizie",
+     "aplicația calyra mi-a arătat că bolul meu de 15 minute e mai bun decât mâncarea comandată"
+    ],
+    "chute": "orez, pui și legume, gata"
+   },
+   "hu": {
+    "nom": "egészséges vacsora 15 perc alatt",
+    "accroche": "gyorsabb, mint _a futár_",
+    "colonne": [
+     "munka után az agyad már nem akar dönteni, egy bevált kiegyensúlyozott étel elveszi az utolsó döntést",
+     "a calyra alkalmazás megmutatta, hogy a 15 perces tálam jobb, mint a szokásos rendelésem"
+    ],
+    "chute": "rizs, csirke és zöldség, kész"
+   },
+   "sr": {
+    "nom": "zdrava večera za 15 minuta",
+    "accroche": "brže od _čekanja dostave_",
+    "colonne": [
+     "posle posla mozak ne želi da odlučuje, pa jedan izbalansiran obrok skida poslednju odluku",
+     "aplikacija calyra mi je pokazala da je moja činija od 15 minuta bolja od dostave"
+    ],
+    "chute": "pirinač, piletina i povrće, gotovo"
+   },
+   "pt-BR": {
+    "nom": "um jantar saudável em 15 minutos",
+    "accroche": "mais rápido que _esperar o delivery_",
+    "colonne": [
+     "depois do trabalho o cérebro cansou de decidir, e uma refeição equilibrada fixa tira a última decisão",
+     "o app calyra me mostrou que minha tigela de 15 minutos ganha do delivery de sempre"
+    ],
+    "chute": "arroz, frango e legumes, pronto"
+   },
+   "fr": {
+    "nom": "un dîner sain en 15 minutes",
+    "accroche": "plus rapide _qu'une livraison_",
+    "colonne": [
+     "après le travail, ton cerveau a fini de décider : un repas équilibré habituel enlève la dernière décision",
+     "l'appli calyra m'a montré que mon bol de 15 minutes bat mes plats livrés"
+    ],
+    "chute": "riz, poulet et légumes, c'est prêt"
+   },
+   "it": {
+    "nom": "una cena sana in 15 minuti",
+    "accroche": "più veloce _del delivery_",
+    "colonne": [
+     "dopo il lavoro il cervello ha finito di decidere: un pasto equilibrato fisso toglie l'ultima scelta",
+     "l'app calyra mi ha mostrato che la mia ciotola da 15 minuti batte il solito delivery"
+    ],
+    "chute": "riso, pollo e verdure, fatto"
+   },
+   "es-419": {
+    "nom": "una cena sana en 15 minutos",
+    "accroche": "más rápido _que el_ delivery",
+    "colonne": [
+     "después del trabajo tu cerebro ya no quiere decidir: una comida balanceada fija quita la última decisión",
+     "la app calyra me mostró que mi bowl de 15 minutos le gana a mi delivery"
+    ],
+    "chute": "arroz, pollo y verduras, listo"
+   },
+   "el": {
+    "nom": "υγιεινό δείπνο σε 15 λεπτά",
+    "accroche": "πιο γρήγορο _από delivery_",
+    "colonne": [
+     "μετά τη δουλειά ο εγκέφαλος βαρέθηκε να αποφασίζει: ένα σταθερό ισορροπημένο γεύμα βγάζει την τελευταία απόφαση",
+     "η εφαρμογή calyra μου έδειξε ότι το μπολ των 15 λεπτών νικά το συνηθισμένο delivery"
+    ],
+    "chute": "ρύζι, κοτόπουλο και λαχανικά, έτοιμο"
+   },
+   "tr": {
+    "nom": "15 dakikalık sağlıklı akşam yemeği",
+    "accroche": "_siparişi beklemekten_ hızlı",
+    "colonne": [
+     "işten sonra beynin karar vermekten yorulmuştur, dengeli tek bir öğün son kararı da kaldırır",
+     "calyra uygulaması 15 dakikalık kasemin her zamanki paket yemeğimden iyi olduğunu gösterdi"
+    ],
+    "chute": "pirinç, tavuk ve sebze, bitti"
+   },
+   "lv": {
+    "nom": "veselīgas vakariņas 15 minūtēs",
+    "accroche": "ātrāk nekā _gaidīt piegādi_",
+    "colonne": [
+     "pēc darba smadzenes ir nogurušas lemt, tāpēc viena sabalansēta ierastā maltīte noņem pēdējo lēmumu",
+     "lietotne calyra parādīja, ka mana 15 minūšu bļoda ir labāka par ierasto līdzņemamo"
+    ],
+    "chute": "rīsi, vista un dārzeņi, gatavs"
+   },
+   "cs": {
+    "nom": "zdravá večeře za 15 minut",
+    "accroche": "rychleji než _čekat na rozvoz_",
+    "colonne": [
+     "po práci už mozek nechce rozhodovat, takže jedno vyvážené osvědčené jídlo vezme poslední volbu",
+     "aplikace calyra mi ukázala, že moje miska za 15 minut je lepší než obvyklý rozvoz"
+    ],
+    "chute": "rýže, kuře a zelenina, hotovo"
    }
   },
   {

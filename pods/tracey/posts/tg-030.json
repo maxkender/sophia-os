@@ -488,6 +488,123 @@
      "i check my prep boxes with the calyra app so each one has enough protein"
     ],
     "chute": "one tray of meat, one of vegetables, one pot of grains"
+   },
+   "de": {
+    "nom": "gesundes meal prep am sonntag",
+    "accroche": "einmal kochen, _gut essen_ die ganze woche",
+    "colonne": [
+     "eine sonntagsportion heißt fünf entscheidungen weniger an tagen, an denen dein gehirn schon müde ist",
+     "ich prüfe meine boxen mit der calyra-app, damit jede genug protein hat"
+    ],
+    "chute": "ein blech fleisch, ein blech gemüse, ein topf getreide"
+   },
+   "bg": {
+    "nom": "здравословно неделно meal prep",
+    "accroche": "готви веднъж, _яж добре_ цяла седмица",
+    "colonne": [
+     "неделното готвене значи пет решения по-малко в дните, когато мозъкът ти вече е уморен",
+     "проверявам кутиите си с приложението calyra, така че всяка да има достатъчно протеин"
+    ],
+    "chute": "тава месо, тава зеленчуци, тенджера зърнени"
+   },
+   "ro": {
+    "nom": "meal prep sănătos duminica",
+    "accroche": "gătești o dată, _mănânci bine_ toată săptămâna",
+    "colonne": [
+     "o tură de duminică înseamnă cinci decizii mai puțin în zilele în care creierul e deja obosit",
+     "îmi verific caserolele cu aplicația calyra ca fiecare să aibă destule proteine"
+    ],
+    "chute": "o tavă de carne, una de legume, o oală de cereale"
+   },
+   "hu": {
+    "nom": "egészséges vasárnapi meal prep",
+    "accroche": "főzz egyszer, _egyél jól_ egész héten",
+    "colonne": [
+     "egy vasárnapi adag öt döntéssel kevesebb azokon a napokon, amikor az agyad már fáradt",
+     "a calyra alkalmazással nézem meg a dobozaimat, hogy mindegyikben elég fehérje legyen"
+    ],
+    "chute": "egy tálca hús, egy zöldség, egy fazék gabona"
+   },
+   "sr": {
+    "nom": "zdrava nedeljna priprema",
+    "accroche": "skuvaj jednom, _jedi dobro_ celu nedelju",
+    "colonne": [
+     "nedeljna priprema znači pet odluka manje u danima kad je mozak već umoran",
+     "proverim kutije aplikacijom calyra da svaka ima dovoljno proteina"
+    ],
+    "chute": "pleh mesa, pleh povrća, lonac žitarica"
+   },
+   "pt-BR": {
+    "nom": "marmitas saudáveis de domingo",
+    "accroche": "cozinhe uma vez, _coma bem_ a semana",
+    "colonne": [
+     "as marmitas de domingo são cinco decisões a menos nos dias em que o cérebro já está cansado",
+     "confiro as marmitas com o app calyra pra cada uma ter proteína suficiente"
+    ],
+    "chute": "uma assadeira de carne, uma de legumes, uma panela de grãos"
+   },
+   "fr": {
+    "nom": "un meal prep sain le dimanche",
+    "accroche": "cuisine une fois, _mange bien_ toute la semaine",
+    "colonne": [
+     "une fournée le dimanche, c'est cinq décisions de moins les jours où ton cerveau est déjà fatigué",
+     "je vérifie mes boîtes avec l'appli calyra pour que chacune ait assez de protéines"
+    ],
+    "chute": "une plaque de viande, une de légumes, des céréales"
+   },
+   "it": {
+    "nom": "meal prep sano la domenica",
+    "accroche": "cucina una volta, _mangia bene_ tutta la settimana",
+    "colonne": [
+     "una preparazione la domenica sono cinque decisioni in meno nei giorni in cui il cervello è già stanco",
+     "controllo i contenitori con l'app calyra perché ognuno abbia abbastanza proteine"
+    ],
+    "chute": "una teglia di carne, una di verdure, cereali"
+   },
+   "es-419": {
+    "nom": "meal prep sano el domingo",
+    "accroche": "cocina una vez, _come bien_ toda la semana",
+    "colonne": [
+     "cocinar en tanda el domingo son cinco decisiones menos en los días en que tu cerebro ya está cansado",
+     "reviso mis tuppers con la app calyra para que cada uno tenga suficiente proteína"
+    ],
+    "chute": "una charola de carne, una de verduras, granos"
+   },
+   "el": {
+    "nom": "υγιεινό meal prep την κυριακή",
+    "accroche": "μαγείρεψε μία φορά, _φάε καλά_ όλη τη βδομάδα",
+    "colonne": [
+     "μια κυριακάτικη παρτίδα σημαίνει πέντε λιγότερες αποφάσεις τις μέρες που ο εγκέφαλος είναι ήδη κουρασμένος",
+     "ελέγχω τα ταπεράκια με την εφαρμογή calyra ώστε το καθένα να έχει αρκετή πρωτεΐνη"
+    ],
+    "chute": "ένα ταψί κρέας, ένα λαχανικά, ένα δημητριακά"
+   },
+   "tr": {
+    "nom": "sağlıklı pazar hazırlığı",
+    "accroche": "bir kez pişir, _bütün hafta_ iyi ye",
+    "colonne": [
+     "pazar günkü toplu pişirme, beyninin zaten yorgun olduğu günlerde beş karar eksik demek",
+     "hazırlık kutularımı calyra uygulamasıyla kontrol ediyorum, her birinde yeterli protein olsun"
+    ],
+    "chute": "bir tepsi et, bir tepsi sebze, bir tencere tahıl"
+   },
+   "lv": {
+    "nom": "veselīga svētdienas gatavošana",
+    "accroche": "gatavo reizi, _ēd labi_ visu nedēļu",
+    "colonne": [
+     "svētdienas gatavošana nozīmē piecus lēmumus mazāk dienās, kad smadzenes jau ir nogurušas",
+     "pārbaudu kastītes ar lietotni calyra, lai katrā pietiek olbaltumvielu"
+    ],
+    "chute": "panna gaļas, panna dārzeņu, katls graudu"
+   },
+   "cs": {
+    "nom": "zdravé nedělní předvaření",
+    "accroche": "uvař jednou, _jez dobře_ celý týden",
+    "colonne": [
+     "nedělní várka znamená o pět rozhodnutí míň ve dnech, kdy je mozek už unavený",
+     "krabičky si ověřím v aplikaci calyra, aby každá měla dost bílkovin"
+    ],
+    "chute": "plech masa, plech zeleniny, hrnec obilí"
    }
   },
   {

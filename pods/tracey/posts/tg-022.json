@@ -364,6 +364,123 @@
      "i snap my plate with the calyra app first, then i put the phone away"
     ],
     "chute": "salmon, greens, and twenty minutes at the table"
+   },
+   "de": {
+    "nom": "langsam essen",
+    "accroche": "ein teller, _sonst nichts_",
+    "colonne": [
+     "langsam essen lässt dich merken, wann du satt bist, was ein gehetztes gehirn fast nie tut",
+     "ich fotografiere meinen teller zuerst mit der calyra-app, dann lege ich das handy weg"
+    ],
+    "chute": "lachs, grünes und zwanzig minuten am tisch"
+   },
+   "bg": {
+    "nom": "да ядеш бавно",
+    "accroche": "една чиния, _нищо друго_",
+    "colonne": [
+     "бавното хранене ти дава да усетиш кога си сит, нещо, което забързаният мозък почти не прави",
+     "първо снимам чинията с приложението calyra, после оставям телефона"
+    ],
+    "chute": "сьомга, зеленчуци и двайсет минути на масата"
+   },
+   "ro": {
+    "nom": "să mănânci încet",
+    "accroche": "o farfurie, _nimic altceva_",
+    "colonne": [
+     "mâncatul încet te lasă să simți când ești sătul, ceva ce un creier grăbit aproape niciodată nu face",
+     "întâi îmi fotografiez farfuria cu aplicația calyra, apoi las telefonul"
+    ],
+    "chute": "somon, verdețuri și douăzeci de minute la masă"
+   },
+   "hu": {
+    "nom": "lassan enni",
+    "accroche": "egy tányér, _semmi más_",
+    "colonne": [
+     "ha lassan eszel, észreveszed, mikor laktál jól, amit egy siető agy szinte sosem vesz észre",
+     "előbb a calyra alkalmazással lefotózom a tányérom, aztán elteszem a telefont"
+    ],
+    "chute": "lazac, zöldség és húsz perc az asztalnál"
+   },
+   "sr": {
+    "nom": "jesti polako",
+    "accroche": "jedan tanjir, _ništa više_",
+    "colonne": [
+     "kad jedeš polako, primetiš kad si sit, što užurbani mozak skoro nikad ne primeti",
+     "prvo slikam tanjir aplikacijom calyra, pa sklonim telefon"
+    ],
+    "chute": "losos, zelenje i dvadeset minuta za stolom"
+   },
+   "pt-BR": {
+    "nom": "comer devagar",
+    "accroche": "um prato, _mais nada_",
+    "colonne": [
+     "comer devagar te deixa perceber quando está satisfeito, coisa que um cérebro apressado quase nunca nota",
+     "primeiro fotografo o prato com o app calyra, depois guardo o celular"
+    ],
+    "chute": "salmão, folhas e vinte minutos à mesa"
+   },
+   "fr": {
+    "nom": "manger lentement",
+    "accroche": "une assiette, _rien d'autre_",
+    "colonne": [
+     "manger lentement te fait sentir quand tu n'as plus faim, ce qu'un cerveau pressé ne remarque presque jamais",
+     "je prends d'abord mon assiette avec l'appli calyra, puis je range le téléphone"
+    ],
+    "chute": "saumon, verdure et vingt minutes à table"
+   },
+   "it": {
+    "nom": "mangiare lentamente",
+    "accroche": "un piatto, _nient'altro_",
+    "colonne": [
+     "mangiare piano ti fa sentire quando sei sazia, cosa che un cervello di fretta quasi mai nota",
+     "prima fotografo il piatto con l'app calyra, poi metto via il telefono"
+    ],
+    "chute": "salmone, verdure e venti minuti a tavola"
+   },
+   "es-419": {
+    "nom": "comer despacio",
+    "accroche": "un plato, _nada más_",
+    "colonne": [
+     "comer despacio te deja notar cuando estás llena, algo que un cerebro apurado casi nunca nota",
+     "primero fotografío el plato con la app calyra, luego guardo el celular"
+    ],
+    "chute": "salmón, verdes y veinte minutos en la mesa"
+   },
+   "el": {
+    "nom": "να τρως αργά",
+    "accroche": "ένα πιάτο, _τίποτα άλλο_",
+    "colonne": [
+     "όταν τρως αργά νιώθεις πότε χόρτασες, κάτι που ένας βιαστικός εγκέφαλος σχεδόν ποτέ δεν προσέχει",
+     "πρώτα φωτογραφίζω το πιάτο με την εφαρμογή calyra, μετά αφήνω το κινητό"
+    ],
+    "chute": "σολομός, χόρτα και είκοσι λεπτά στο τραπέζι"
+   },
+   "tr": {
+    "nom": "yavaş yemek",
+    "accroche": "bir tabak, _başka hiçbir_ şey",
+    "colonne": [
+     "yavaş yemek doyduğunu fark etmeni sağlar, aceleci bir beyin bunu neredeyse hiç yapmaz",
+     "önce tabağımı calyra uygulamasıyla çekiyorum, sonra telefonu bırakıyorum"
+    ],
+    "chute": "somon, yeşillik ve masada yirmi dakika"
+   },
+   "lv": {
+    "nom": "ēst lēnām",
+    "accroche": "viens šķīvis, _nekā cita_",
+    "colonne": [
+     "ēdot lēnām, pamani, kad esi paēdis, ko steidzīgas smadzenes gandrīz nekad nedara",
+     "vispirms nofotografēju šķīvi ar lietotni calyra, tad nolieku telefonu"
+    ],
+    "chute": "lasis, zaļumi un divdesmit minūtes pie galda"
+   },
+   "cs": {
+    "nom": "jíst pomalu",
+    "accroche": "jeden talíř, _nic dalšího_",
+    "colonne": [
+     "když jíš pomalu, poznáš, kdy už máš dost, což uspěchaný mozek skoro nikdy nedělá",
+     "nejdřív vyfotím talíř v aplikaci calyra, pak telefon odložím"
+    ],
+    "chute": "losos, zelenina a dvacet minut u stolu"
    }
   },
   {

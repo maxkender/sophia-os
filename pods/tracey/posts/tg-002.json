@@ -366,6 +366,123 @@
      "i snapped my fish dinners with the calyra app and saw how much protein one fillet gives"
     ],
     "chute": "salmon, rice and one vegetable is enough"
+   },
+   "de": {
+    "nom": "mehr fisch essen",
+    "accroche": "das einfachste _gesunde abendessen_",
+    "colonne": [
+     "fisch geht schnell, hat protein und gute fette, und ein kurzes rezept zieht ein volles gehirn durch",
+     "ich habe meinen fisch mit der calyra-app fotografiert und gesehen, wie viel protein ein filet hat"
+    ],
+    "chute": "lachs, reis und ein gemüse reichen"
+   },
+   "bg": {
+    "nom": "да ядеш повече риба",
+    "accroche": "най-лесната _здравословна вечеря_",
+    "colonne": [
+     "рибата е бърза, с протеин и добри мазнини, а кратката рецепта е една, която зает мозък довършва",
+     "снимах рибните си вечери с приложението calyra и видях колко протеин дава едно филе"
+    ],
+    "chute": "сьомга, ориз и един зеленчук стигат"
+   },
+   "ro": {
+    "nom": "să mănânci mai mult pește",
+    "accroche": "cea mai simplă _cină sănătoasă_",
+    "colonne": [
+     "peștele e rapid, plin de proteine și grăsimi bune, iar o rețetă scurtă e una pe care un creier ocupat o termină",
+     "mi-am fotografiat cinele cu pește cu aplicația calyra și am văzut câte proteine dă un file"
+    ],
+    "chute": "somon, orez și o legumă ajung"
+   },
+   "hu": {
+    "nom": "több hal",
+    "accroche": "a _legkönnyebb_ egészséges vacsora",
+    "colonne": [
+     "a hal gyors, sok benne a fehérje és a jó zsír, egy gyors receptet pedig a nyüzsgő agy is befejez",
+     "a calyra alkalmazással lefotóztam a halas vacsoráimat, és láttam, mennyi fehérje van egy filében"
+    ],
+    "chute": "lazac, rizs és egy zöldség elég"
+   },
+   "sr": {
+    "nom": "više ribe",
+    "accroche": "najlakša _zdrava večera_",
+    "colonne": [
+     "riba je brza, puna proteina i dobrih masti, a brz recept je onaj koji zauzet mozak stvarno završi",
+     "slikala sam večere s ribom aplikacijom calyra i videla koliko proteina daje jedan file"
+    ],
+    "chute": "losos, pirinač i jedno povrće su dovoljni"
+   },
+   "pt-BR": {
+    "nom": "comer mais peixe",
+    "accroche": "o _jantar saudável_ mais fácil",
+    "colonne": [
+     "peixe é rápido, cheio de proteína e gorduras boas, e receita rápida é a que um cérebro ocupado termina",
+     "fotografei meus jantares de peixe com o app calyra e vi quanta proteína um filé tem"
+    ],
+    "chute": "salmão, arroz e um legume já bastam"
+   },
+   "fr": {
+    "nom": "manger plus de poisson",
+    "accroche": "le _dîner sain_ le plus simple",
+    "colonne": [
+     "le poisson est rapide, plein de protéines et de bons gras, et une recette rapide, un cerveau pressé la finit",
+     "j'ai pris mes dîners de poisson en photo avec l'appli calyra : un filet, c'est beaucoup de protéines"
+    ],
+    "chute": "saumon, riz et un légume, ça suffit"
+   },
+   "it": {
+    "nom": "mangiare più pesce",
+    "accroche": "la _cena sana_ più facile",
+    "colonne": [
+     "il pesce è veloce, pieno di proteine e grassi buoni, e una ricetta veloce un cervello di corsa la finisce",
+     "ho fotografato le mie cene di pesce con l'app calyra: un filetto dà tante proteine"
+    ],
+    "chute": "salmone, riso e una verdura bastano"
+   },
+   "es-419": {
+    "nom": "comer más pescado",
+    "accroche": "la _cena sana_ más fácil",
+    "colonne": [
+     "el pescado es rápido, lleno de proteína y grasas buenas, y una receta rápida es una que un cerebro apurado sí termina",
+     "fotografié mis cenas de pescado con la app calyra: un filete da mucha proteína"
+    ],
+    "chute": "salmón, arroz y una verdura alcanzan"
+   },
+   "el": {
+    "nom": "να τρως πιο πολύ ψάρι",
+    "accroche": "το πιο εύκολο _υγιεινό δείπνο_",
+    "colonne": [
+     "το ψάρι είναι γρήγορο, γεμάτο πρωτεΐνη και καλά λιπαρά, και μια γρήγορη συνταγή την τελειώνει κι ένας βιαστικός εγκέφαλος",
+     "φωτογράφισα τα ψάρια μου με την εφαρμογή calyra: ένα φιλέτο δίνει πολλή πρωτεΐνη"
+    ],
+    "chute": "σολομός, ρύζι κι ένα λαχανικό αρκούν"
+   },
+   "tr": {
+    "nom": "daha çok balık yemek",
+    "accroche": "en kolay _sağlıklı akşam_ yemeği",
+    "colonne": [
+     "balık hızlı pişer, protein ve iyi yağlarla dolu, hızlı bir tarif de dağınık bir beynin bitirdiği tariftir",
+     "balık akşamlarımı calyra uygulamasıyla çektim, tek bir filetonun ne kadar protein verdiğini gördüm"
+    ],
+    "chute": "somon, pirinç ve bir sebze yeterli"
+   },
+   "lv": {
+    "nom": "ēst vairāk zivju",
+    "accroche": "vieglākās _veselīgās vakariņas_",
+    "colonne": [
+     "zivs gatavojas ātri, tajā ir olbaltumvielas un labie tauki, un ātru recepti izklaidīgas smadzenes pabeidz",
+     "fotografēju zivju vakariņas ar lietotni calyra un redzēju, cik olbaltumvielu dod viena fileja"
+    ],
+    "chute": "lasis, rīsi un viens dārzenis ir gana"
+   },
+   "cs": {
+    "nom": "jíst víc ryb",
+    "accroche": "nejsnazší _zdravá večeře_",
+    "colonne": [
+     "ryba je rychlá, plná bílkovin a dobrých tuků, a rychlý recept roztěkaný mozek opravdu dokončí",
+     "fotila jsem rybí večeře v aplikaci calyra a viděla, kolik bílkovin dá jeden filet"
+    ],
+    "chute": "losos, rýže a jedna zelenina stačí"
    }
   },
   {

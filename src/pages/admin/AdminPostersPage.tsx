@@ -113,11 +113,10 @@ import { drapeauPays, estCodePays, nomPaysIso, paysTries } from "@/features/mote
 import { WarmupBadge } from "@/features/moteur/WarmupBadge";
 import { EtapeBadge, QualiteBadge } from "@/features/moteur/EtapeBadge";
 import { compterEtapes, ETAPES, etapeCompte, qualiteAffichee, type Etape, type EtatEtape } from "@/features/moteur/etapes";
-import { lireEtapesComptes } from "@/features/moteur/etapesApi";
+import { lireEtapesComptes, lirePosteursAyantPublie } from "@/features/moteur/etapesApi";
 import { compteActif, repartirArchive } from "@/features/archive/archive";
 import { SectionArchive, type LigneArchive } from "@/features/archive/SectionArchive";
 import { lireInactifs } from "@/features/inactifs/api";
-import { lirePosteursAyantPoste } from "@/features/onboarding/api";
 import { phaseCreateur, type PhaseCreateur } from "@/features/moteur/warmup";
 import type {
   Classement,
@@ -159,6 +158,9 @@ function sansAccents(v: string): string {
 function nomAffiche(p: PosterProfil): string {
   return [p.prenom, p.nom].filter(Boolean).join(" ") || p.email || "—";
 }
+
+/** 1/12 : les étapes d'un compte TikTok créé (tout sauf « Account not created » et l'Archive). */
+const ETAPES_COMPTE_CREE: readonly Etape[] = ["not_warming_up", "warming_up", "ready", "posting", "inactive"];
 
 /** Valeur du filtre « pays à renseigner » : un `comptes.pays` encore NULL. */
 const CLE_SANS_PAYS = "__sans_pays__";
@@ -786,7 +788,7 @@ export function AdminPostersPage() {
   const inactifs = useQuery({ queryKey: ["posters", "inactifs"], queryFn: lireInactifs, enabled: filtreInactifs });
   // Prompt 25 v4 : Posters ne montre que les posteurs qui ont publié (1er post avec lien) ;
   // les recrues sont sur Recruitment Automation → Onboarding posters.
-  const ayantPoste = useQuery({ queryKey: ["posters", "ayant-poste"], queryFn: lirePosteursAyantPoste });
+  const ayantPoste = useQuery({ queryKey: ["posters", "ayant-publie"], queryFn: lirePosteursAyantPublie });
   const idsInactifs = React.useMemo(() => new Set((inactifs.data ?? []).map((i) => i.poster_id)), [inactifs.data]);
   // Zone de recrutement (clé `cleZone`, ou CLE_SANS_ZONE) ; "" = toutes.
   const [filtreZone, setFiltreZone] = React.useState("");
@@ -1554,6 +1556,14 @@ export function AdminPostersPage() {
               </label>
             );
           })}
+          {/* 1/12 (Max) : « ceux qui ont créé leur compte » en un clic : toutes les étapes après « Account not created ». */}
+          <button
+            type="button"
+            className="rounded-full border border-dashed px-2.5 py-1 text-xs text-muted-foreground hover:bg-muted"
+            onClick={() => setFiltreEtapes(new Set(ETAPES_COMPTE_CREE))}
+          >
+            {t("posters.filtreCompteCree")}
+          </button>
           {filtreEtapes.size > 0 && (
             <button
               type="button"

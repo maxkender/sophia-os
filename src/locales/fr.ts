@@ -4566,6 +4566,7 @@ export const fr = {
       filtrePhase: "Phase",
       filtreLangue: "Langue",
       filtreLabel: "Label",
+      filtreCompteCree: "Compte créé",
       filtreTous: "Tous",
       filtreWarmup: "Compte warmup",
       createursFiltres: "Créateurs filtrés",

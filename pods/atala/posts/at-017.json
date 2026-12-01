@@ -34,7 +34,7 @@
   "titre": "Housewife",
   "url": "https://www.tiktok.com/music/housewife-7697010651306838068"
  },
- "notes": "Full test (accroche jamais faite chez nous), au format de leur tube (@hannah.run5, 279 k), style `objets`. Aucun objet neuf ; couverture : coureuse-hiver. Logo d'Atala au milieu des « Do » de la slide 2. Légende du logo selon placement_atala (vignettes très courtes : voix NEUTRE, Atala toujours avec le mot pour « appli », jamais « AI »). Aucune page d'appli. Livré dans les 9 langues du label.",
+ "notes": "Full test (accroche jamais faite chez nous), au format de leur tube (@hannah.run5, 279 k), style `objets`. Aucun objet neuf ; couverture : coureuse-hiver. Logo d'Atala au milieu des « Do » de la slide 2. Légende du logo selon placement_atala (vignettes très courtes : voix NEUTRE, Atala toujours avec le mot pour « appli », jamais « AI »). Aucune page d'appli. Livré dans les 9 langues du label. — 01/12 : le podz sert Calyra (demande d'Adrien via le chef des podz) : le logo d'Atala et sa légende sont remplacés par le logo de Calyra et « l'appli Calyra » ; rien d'autre ne change.",
  "slides": [
   {
    "type": "couverture",
@@ -71,7 +71,7 @@
    "type": "dodont",
    "do": [
     "images/objets/frontale.png",
-    "atala",
+    "calyra",
     "images/objets/gilet.png"
    ],
    "dont": [
@@ -82,7 +82,7 @@
     "titre": "before you go",
     "do": [
      "a headlamp",
-     "a coach app\nlike atala",
+     "log meals in\nthe calyra app",
      "a hi-vis vest"
     ],
     "dont": [
@@ -94,7 +94,7 @@
     "titre": "avant de sortir",
     "do": [
      "une frontale",
-     "appli coach\ncomme atala",
+     "tes repas dans\nl’appli calyra",
      "du fluo"
     ],
     "dont": [
@@ -106,7 +106,7 @@
     "titre": "vor dem lauf",
     "do": [
      "stirnlampe",
-     "coach-app\nwie atala",
+     "essen in der\ncalyra-app",
      "warnweste"
     ],
     "dont": [
@@ -118,7 +118,7 @@
     "titre": "prima di uscire",
     "do": [
      "una frontale",
-     "app coach\ncome atala",
+     "i pasti\nnell’app calyra",
      "il gilet fluo"
     ],
     "dont": [
@@ -130,7 +130,7 @@
     "titre": "antes de salir",
     "do": [
      "luz frontal",
-     "app con coach\ncomo atala",
+     "tus comidas en\nla app calyra",
      "chaleco flúor"
     ],
     "dont": [
@@ -142,7 +142,7 @@
     "titre": "indulás előtt",
     "do": [
      "fejlámpa",
-     "edzős app,\nmint az atala",
+     "a calyra\nalkalmazásban",
      "neon mellény"
     ],
     "dont": [
@@ -154,7 +154,7 @@
     "titre": "înainte să ieși",
     "do": [
      "o frontală",
-     "aplicație de\ncoach ca atala",
+     "aplicația\ncalyra",
      "vestă fluo"
     ],
     "dont": [
@@ -166,7 +166,7 @@
     "titre": "çıkmadan önce",
     "do": [
      "kafa lambası",
-     "atala gibi\nkoç uygulaması",
+     "calyra\nuygulaması",
      "fosforlu yelek"
     ],
     "dont": [
@@ -178,7 +178,7 @@
     "titre": "πριν βγεις",
     "do": [
      "φακός κεφαλής",
-     "εφαρμογή coach\nσαν το atala",
+     "η εφαρμογή\ncalyra",
      "γιλέκο φλούο"
     ],
     "dont": [

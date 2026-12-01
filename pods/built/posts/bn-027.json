@@ -35,10 +35,7 @@
   "titre": "FUNDO DE VIDEO",
   "url": "https://www.tiktok.com/music/fundo-de-video-7517337106206656513"
  },
- "notes": "Full test (boîte vide). Famille « GLOW UP HACKS FOR MEN. » de @built.not.born61 (559.9 k vues à la veille du 30/11, 2026-11-14), même gabarit. Slide Atala (conseil 3) : un homme qui court détouré (banque male_run : 1df6a59e, aucune marque lisible, pas ceux de la veille) et le logo d'Atala. placement_atala : voix TOUCHE PERSO (hook de 6 mots), argument « l'allure : la vitesse de chaque sortie ». En 10 langues, traduites à la main. Images : Seedream détourées par BiRefNet, en noir et blanc.",
- "banque": {
-  "images/detoures/coureur-montagne.png": "1df6a59e-98f6-41b6-bf7b-f3cbb23fdf7c"
- },
+ "notes": "Full test (boîte vide). Famille « GLOW UP HACKS FOR MEN. » de @built.not.born61 (559.9 k vues à la veille du 30/11, 2026-11-14), même gabarit. En 10 langues, traduites à la main. Images : Seedream détourées par BiRefNet, en noir et blanc. Refait avec Calyra le 01/12 (0899, ordre d'Adrien relayé par le chef des podz) : le conseil « courir » d'Atala devient un conseil nutrition Calyra (V3, objet shaker, logo de Calyra), le reste ne change pas ; déposé sous bn-027-c.",
  "slides": [
   {
    "type": "couverture",
@@ -168,49 +165,49 @@
   },
   {
    "type": "conseil",
-   "atala": true,
-   "image": "images/detoures/coureur-montagne.png",
+   "calyra": true,
+   "image": "images/detoures/shaker.png",
    "mode": "objet",
-   "taille": 560,
+   "taille": 420,
    "en": {
-    "titre": "3. Run outside",
-    "texte": "Fresh air and a steady pace do more for your mood than the couch. Personally, a running coach app like Atala sets the pace I run at."
+    "titre": "3. Hit your protein daily",
+    "texte": "If you train, aim for about 1.6 g of protein per kg of body weight. The Calyra app adds up what you eat so you see where you stand."
    },
    "de": {
-    "titre": "3. Lauf draußen",
-    "texte": "Frische Luft und ein ruhiges Tempo tun deiner Laune mehr gut als das Sofa. Bei mir legt eine Lauf-App mit Coach wie Atala das Tempo fest."
+    "titre": "3. Erreich dein Eiweiß täglich",
+    "texte": "Wenn du trainierst, peil etwa 1,6 g Eiweiß pro kg Körpergewicht an. Die Calyra-App zählt zusammen, was du isst."
    },
    "es-419": {
-    "titre": "3. Corre al aire libre",
-    "texte": "El aire fresco y un ritmo constante le hacen más bien a tu ánimo que el sillón. En lo personal, una app de running con entrenador como Atala me marca el ritmo."
+    "titre": "3. Llega a tu proteína diaria",
+    "texte": "Si entrenas, apunta a unos 1,6 g de proteína por kg de peso. La app Calyra suma lo que comes para que veas dónde vas."
    },
    "it": {
-    "titre": "3. Corri all'aperto",
-    "texte": "Aria fresca e un ritmo costante fanno all'umore più bene del divano. Io personalmente ho il ritmo dettato da un'app con coach per la corsa come Atala."
+    "titre": "3. Raggiungi le proteine ogni giorno",
+    "texte": "Se ti alleni, punta a circa 1,6 g di proteine per kg di peso. L'app Calyra somma quello che mangi, così vedi a che punto sei."
    },
    "pl": {
-    "titre": "3. Biegaj na dworze",
-    "texte": "Świeże powietrze i równe tempo robią dla nastroju więcej niż kanapa. Mnie osobiście tempo ustala aplikacja z trenerem biegania, taka jak Atala."
+    "titre": "3. Dobijaj do białka codziennie",
+    "texte": "Jeśli trenujesz, celuj w około 1,6 g białka na kg masy ciała. Aplikacja Calyra sumuje, co jesz, więc widzisz, gdzie jesteś."
    },
    "tr": {
-    "titre": "3. Dışarıda koş",
-    "texte": "Temiz hava ve sabit bir tempo moraline kanepeden daha iyi gelir. Kişisel olarak koşu tempomu Atala gibi bir koşu koçu uygulaması belirliyor."
+    "titre": "3. Her gün proteinine ulaş",
+    "texte": "Antrenman yapıyorsan kilo başına yaklaşık 1,6 g protein hedefle. Calyra uygulaması yediklerini toplar, nerede olduğunu görürsün."
    },
    "hu": {
-    "titre": "3. Fuss a szabadban",
-    "texte": "A friss levegő és egy egyenletes tempó többet tesz a hangulatodért, mint a kanapé. Nekem személy szerint egy futóedzős app, mint az Atala, adja meg a tempót."
+    "titre": "3. Érd el a napi fehérjét",
+    "texte": "Ha edzel, testsúlykilónként kb. 1,6 g fehérje a cél. A Calyra alkalmazás összeadja, amit eszel, így látod, hol tartasz."
    },
    "el": {
-    "titre": "3. Τρέχα έξω",
-    "texte": "Ο καθαρός αέρας και ένας σταθερός ρυθμός κάνουν πιο καλό στη διάθεση από τον καναπέ. Προσωπικά, μια εφαρμογή προπονητή τρεξίματος όπως το Atala μου δίνει τον ρυθμό."
+    "titre": "3. Πιάσε την πρωτεΐνη σου",
+    "texte": "Αν γυμνάζεσαι, στόχευσε σε περίπου 1,6 g πρωτεΐνης ανά κιλό. Η εφαρμογή Calyra αθροίζει ό,τι τρως, για να βλέπεις πού είσαι."
    },
    "ro": {
-    "titre": "3. Aleargă afară",
-    "texte": "Aerul curat și un ritm constant îți fac mai bine la moral decât canapeaua. Mie personal o aplicație cu antrenor de alergare, ca Atala, îmi dă ritmul."
+    "titre": "3. Atinge-ți proteina zilnic",
+    "texte": "Dacă te antrenezi, țintește cam 1,6 g de proteină pe kg de corp. Aplicația Calyra adună ce mănânci, ca să vezi unde ești."
    },
    "sr": {
-    "titre": "3. Trči napolju",
-    "texte": "Svež vazduh i ujednačen tempo čine više za raspoloženje nego kauč. Meni lično aplikacija sa trenerom za trčanje, kao što je Atala, zadaje tempo."
+    "titre": "3. Unesi proteine svaki dan",
+    "texte": "Ako treniraš, ciljaj oko 1,6 g proteina po kg telesne mase. Aplikacija Calyra sabira šta jedeš, pa vidiš gde si."
    }
   },
   {

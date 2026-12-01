@@ -17,7 +17,7 @@
  },
  "legendes": {
   "en": "no gym membership needed 🤍 #wellness #healthyhabits #thatgirl #selfcare #movement",
-  "fr": "pas besoin d'abonnement à la salle 🤍 #wellness #healthyhabits #thatgirl #selfcare #movement",
+  "fr": "pas besoin de salle de sport 🤍 #wellness #healthyhabits #thatgirl #selfcare #movement",
   "de": "kein gym-abo nötig 🤍 #wellness #healthyhabits #thatgirl #selfcare #movement",
   "it": "nessun abbonamento in palestra 🤍 #wellness #healthyhabits #thatgirl #selfcare #movement",
   "hu": "nem kell konditerem-bérlet 🤍 #wellness #healthyhabits #thatgirl #selfcare #movement",
@@ -28,16 +28,16 @@
   "titre": "save a prayer",
   "url": "https://www.tiktok.com/music/save-a-prayer-7676605388539693838"
  },
- "notes": "Full test (boîte vide). Famille « les petites habitudes plus efficaces qu'une séance de sport (wellness edition) » de @healthy_with_emma6 (3,5 k). 7 slides, Atala en 5e, texte selon placement_atala (un seul argument : augmenter petit à petit, prévention par la méthode ; « a running coach app like Atala » ; sans « AI »). Faits vérifiés : de courtes séances de montée d'escaliers et meilleure condition cardio chez de jeunes adultes inactifs (Jenkins et al., Applied Physiology, Nutrition, and Metabolism 2019) ; plus de pas par jour liés à une meilleure santé à long terme (Paluch et al., The Lancet Public Health 2022, méta-analyse). Le titre reprend son accroche ; aucune slide ne prétend remplacer le sport. Photos : banque de l'OS ; Atala : 3037bd2e (plage au coucher du soleil, de dos).",
+ "notes": "Full test (boîte vide). Famille « les petites habitudes plus efficaces qu'une séance de sport (wellness edition) » de @healthy_with_emma6 (3,5 k). 7 slides, Atala en 5e, texte selon placement_atala (un seul argument : augmenter petit à petit, prévention par la méthode ; « a running coach app like Atala » ; sans « AI »). Faits vérifiés : de courtes séances de montée d'escaliers et meilleure condition cardio chez de jeunes adultes inactifs (Jenkins et al., Applied Physiology, Nutrition, and Metabolism 2019) ; plus de pas par jour liés à une meilleure santé à long terme (Paluch et al., The Lancet Public Health 2022, méta-analyse). Le titre reprend son accroche ; aucune slide ne prétend remplacer le sport. Photos : banque de l'OS ; Atala : 3037bd2e (plage au coucher du soleil, de dos). 01/12 : Atala en pause (29/11), le podz sert Calyra (ordre d'Adrien, pods/CALYRA.md) : la slide d'appli devient la slide Calyra (variante V7, photo de repas repas-14.jpg, la vraie carte calories et macros de l'appli posée dessus).",
  "banque": {
   "images/banque/sg-couv-a.jpg": "61eda726-84c0-41e7-a62d-bb2c12a7f446",
   "images/banque/sg-couv-b.jpg": "4554efd5-894b-4327-98bb-394a6d3eccb3",
   "images/banque/sg-escalier.jpg": "0664f7fa-aaa7-43fd-b570-6e33f1457fde",
   "images/banque/sg-pas.jpg": "3e11837b-cc7e-4a05-8283-d6d0b8d8451a",
   "images/banque/sg-danse.jpg": "398cd6f9-3c73-4619-9364-04f18a274759",
-  "images/banque/sg-course.jpg": "3037bd2e-f6f8-4176-ad78-dac8a6af1932",
   "images/banque/sg-baskets.jpg": "1e40f356-3e62-44b4-9c47-55c7345c3b18",
-  "images/banque/sg-appel.jpg": "5d952348-6d55-4a35-a247-a8ed53837b13"
+  "images/banque/sg-appel.jpg": "5d952348-6d55-4a35-a247-a8ed53837b13",
+  "images/banque/repas-14.jpg": "8860736c-f7c1-4e60-8ccf-77f8a62581e3"
  },
  "slides": [
   {
@@ -285,84 +285,126 @@
    }
   },
   {
-   "type": "atala",
-   "photo": "images/banque/sg-course.jpg",
+   "type": "calyra",
+   "photo": "images/banque/repas-14.jpg",
    "en": {
-    "titre": "run _a little_ every week",
-    "intro": "running gave me more than _any gym membership_",
+    "titre": "_smarter snacks_",
+    "intro": "the 4pm snack is where _half my day_ went",
     "paragraphes": [
-     "i used to run too much too soon and _always had to stop_",
-     "my tip: a running coach app like Atala builds your weeks up _little by little_, so you keep going"
+     "fruit, yogurt, nuts: snacks that _actually fill you up_",
+     "my tip: i snap my snack with the Calyra app and see _its calories_ in seconds"
     ],
-    "appli": "Atala : AI Running Coach",
-    "sous": "Reach your running goals",
-    "legende": "the app:"
+    "appli": "Calyra",
+    "sous": "Calorie tracker by photo",
+    "legende": "the app:",
+    "carte": {
+     "calories": "Calories",
+     "proteines": "Protein",
+     "lipides": "Fat",
+     "glucides": "Carbs"
+    }
    },
    "fr": {
-    "titre": "cours _un peu_ par semaine",
-    "intro": "courir m'a donné plus que _n'importe quelle salle_",
+    "titre": "_snacks malins_",
+    "intro": "mon goûter de 16h valait _la moitié du jour_",
     "paragraphes": [
-     "je courais trop, trop vite, et _je devais toujours arrêter_",
-     "mon tip : une appli de coaching running comme Atala augmente tes semaines _petit à petit_, et tu continues"
+     "fruit, yaourt, noix : des snacks qui _calent vraiment_",
+     "mon tip : je photographie mon snack avec l'appli Calyra et je vois _ses calories_ direct"
     ],
-    "appli": "Atala : AI Running Coach",
-    "sous": "Reach your running goals",
-    "legende": "l'appli :"
+    "appli": "Calyra",
+    "sous": "Calorie tracker by photo",
+    "legende": "l'appli :",
+    "carte": {
+     "calories": "Calories",
+     "proteines": "Protéines",
+     "lipides": "Lipides",
+     "glucides": "Glucides"
+    }
    },
    "de": {
-    "titre": "lauf _etwas_ jede woche",
-    "intro": "laufen gab mir mehr als _jedes gym-abo_",
+    "titre": "_klügere snacks_",
+    "intro": "im 16-uhr-snack steckte _mein halber tag_",
     "paragraphes": [
-     "ich lief zu viel, zu früh, und _musste immer aufhören_",
-     "mein tipp: eine lauf-coach-app wie Atala baut deine wochen _stück für stück_ auf, so bleibst du dran"
+     "obst, joghurt, nüsse: snacks, die _wirklich satt machen_",
+     "mein tipp: ich knipse meinen snack mit der Calyra-App und sehe sofort _seine kalorien_"
     ],
-    "appli": "Atala : AI Running Coach",
-    "sous": "Reach your running goals",
-    "legende": "die app:"
+    "appli": "Calyra",
+    "sous": "Calorie tracker by photo",
+    "legende": "die app:",
+    "carte": {
+     "calories": "Kalorien",
+     "proteines": "Protein",
+     "lipides": "Fett",
+     "glucides": "Kohlenhydrate"
+    }
    },
    "it": {
-    "titre": "corri _un po'_ a settimana",
-    "intro": "correre mi ha dato più di _qualsiasi palestra_",
+    "titre": "_snack più furbi_",
+    "intro": "alle 16 lo snack si prendeva _mezza giornata_",
     "paragraphes": [
-     "correvo troppo e troppo presto, e _dovevo sempre fermarmi_",
-     "il mio consiglio: un'app coach per la corsa come Atala aumenta le tue settimane _poco a poco_, così continui"
+     "frutta, yogurt, frutta secca: snack che _saziano davvero_",
+     "il mio consiglio: scatto lo snack con l'app Calyra e vedo _le calorie_ in un attimo"
     ],
-    "appli": "Atala : AI Running Coach",
-    "sous": "Reach your running goals",
-    "legende": "l'app:"
+    "appli": "Calyra",
+    "sous": "Calorie tracker by photo",
+    "legende": "l'app:",
+    "carte": {
+     "calories": "Calorie",
+     "proteines": "Proteine",
+     "lipides": "Grassi",
+     "glucides": "Carboidrati"
+    }
    },
    "hu": {
-    "titre": "fuss _egy kicsit_ hetente",
-    "intro": "a futás többet adott _bármelyik bérletnél_",
+    "titre": "_okosabb nasik_",
+    "intro": "a délutáni nasi vitte el _a napom felét_",
     "paragraphes": [
-     "túl sokat futottam túl korán, és _mindig le kellett állnom_",
-     "a tippem: egy futóedző app, mint az Atala, _apránként_ építi fel a heteidet, így kitartasz"
+     "gyümölcs, joghurt, dió: nasik, amik _tényleg eltelítenek_",
+     "a tippem: lefotózom a nasim a Calyra alkalmazással, és rögtön látom _a kalóriáit_"
     ],
-    "appli": "Atala : AI Running Coach",
-    "sous": "Reach your running goals",
-    "legende": "az app:"
+    "appli": "Calyra",
+    "sous": "Calorie tracker by photo",
+    "legende": "az app:",
+    "carte": {
+     "calories": "Kalória",
+     "proteines": "Fehérje",
+     "lipides": "Zsír",
+     "glucides": "Szénhidrát"
+    }
    },
    "ro": {
-    "titre": "aleargă _puțin_ săptămânal",
-    "intro": "alergatul mi-a dat mai mult ca _orice sală_",
+    "titre": "_gustări smart_",
+    "intro": "gustarea de la 4 îmi mânca _jumătate din zi_",
     "paragraphes": [
-     "alergam prea mult prea repede și _mereu trebuia să mă opresc_",
-     "sfatul meu: o aplicație de running coach ca Atala îți crește săptămânile _puțin câte puțin_, așa continui"
+     "fructe, iaurt, nuci: gustări care _chiar te satură_",
+     "sfatul meu: pozez gustarea cu aplicația Calyra și văd _caloriile_ în câteva secunde"
     ],
-    "appli": "Atala : AI Running Coach",
-    "sous": "Reach your running goals",
-    "legende": "aplicația:"
+    "appli": "Calyra",
+    "sous": "Calorie tracker by photo",
+    "legende": "aplicația:",
+    "carte": {
+     "calories": "Calorii",
+     "proteines": "Proteine",
+     "lipides": "Grăsimi",
+     "glucides": "Carbohidrați"
+    }
    },
    "el": {
-    "titre": "τρέξε _λίγο_ κάθε εβδομάδα",
-    "intro": "το τρέξιμο μου έδωσε πιο πολλά από _κάθε gym_",
+    "titre": "_πιο έξυπνα σνακ_",
+    "intro": "στο σνακ των 4 πήγαινε _η μισή μου μέρα_",
     "paragraphes": [
-     "έτρεχα πολύ και πολύ νωρίς, και _πάντα έπρεπε να σταματήσω_",
-     "το tip μου: μια εφαρμογή προπονητή όπως η Atala χτίζει τις εβδομάδες σου _σιγά σιγά_, για να συνεχίζεις"
+     "φρούτα, γιαούρτι, καρποί: σνακ που _χορταίνουν αληθινά_",
+     "το tip μου: φωτό στο σνακ με την εφαρμογή Calyra και βλέπω _τις θερμίδες του_ αμέσως"
     ],
-    "appli": "Atala : AI Running Coach",
-    "sous": "Reach your running goals",
-    "legende": "η εφαρμογή:"
+    "appli": "Calyra",
+    "sous": "Calorie tracker by photo",
+    "legende": "η εφαρμογή:",
+    "carte": {
+     "calories": "Θερμίδες",
+     "proteines": "Πρωτεΐνες",
+     "lipides": "Λιπαρά",
+     "glucides": "Υδατάνθρακες"
+    }
    }
   },
   {
@@ -499,5 +541,6 @@
     "chute": "κινήσου _χωρίς προσπάθεια_"
    }
   }
- ]
+ ],
+ "calyra": "V7"
 }

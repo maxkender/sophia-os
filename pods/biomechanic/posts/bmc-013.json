@@ -1,0 +1,732 @@
+{
+ "id": "bmc-013",
+ "type_bleo": "full_test",
+ "source": {
+  "url": "https://www.tiktok.com/@thebiomechanic/photo/7695054241534168342",
+  "vues": 397500,
+  "publie_le": "2026-10-10",
+  "accroche": "Sports Tierlist For Optimal Health (Science based)"
+ },
+ "titre": {
+  "en": "new runner habits ranked for optimal health",
+  "it": "tierlist del nuovo runner per una salute ottimale",
+  "hu": "kezdő futó tierlist az optimális egészségért",
+  "sr": "tierlista početnika u trčanju za optimalno zdravlje",
+  "ro": "obiceiuri de alergător începător clasate pentru o sănătate optimă",
+  "de": "gewohnheiten für laufanfänger im ranking für optimale gesundheit",
+  "tr": "optimal sağlık için yeni koşucu alışkanlıkları sıralaması"
+ },
+ "legendes": {
+  "en": "what i wish i knew in my first month 🏃 #running #beginnerrunner #health #biohacking #fitness",
+  "it": "quello che avrei voluto sapere il primo mese 🏃 #corsa #principianti #salute #benessere #fitness",
+  "hu": "amit bárcsak tudtam volna az első hónapban 🏃 #futás #kezdőfutó #egészség #biohacking #fitness",
+  "sr": "šta bih voleo da sam znao prvog meseca 🏃 #trčanje #početnici #zdravlje #biohacking #fitnes",
+  "ro": "ce aș fi vrut să știu în prima lună 🏃 #alergare #alergatorincepator #sănătate #biohacking #fitness",
+  "de": "was ich in meinem ersten monat gern gewusst hätte 🏃 #laufen #laufanfänger #gesundheit #biohacking #fitness",
+  "tr": "ilk ayımda keşke bilseydim dediklerim 🏃 #koşu #yenikoşucu #sağlık #biohacking #fitness"
+ },
+ "musique": {
+  "titre": "Becha (Sped Up)",
+  "url": "https://www.tiktok.com/music/Becha-Sped-Up-7680166793501575185"
+ },
+ "banque": {
+  "images/banque/db-maxi.jpg": "3649bc05-5bdd-463f-9346-fe7d1a933bd9",
+  "images/banque/db-douleur.jpg": "6318c5e5-4b91-4fe6-80d2-10f3f27f447f",
+  "images/banque/db-motivation.jpg": "4aba2b3f-7898-4323-ba06-00ac0014c5c2",
+  "images/banque/db-meme.jpg": "cf423203-aea2-418d-a7ce-c6b4a2349cc1",
+  "images/banque/db-tapis.jpg": "6197019c-b078-491b-b473-a4664b589b28",
+  "images/banque/db-marche.jpg": "1a353d73-96a5-4ae9-baab-fcf9497f5948",
+  "images/banque/db-amis.jpg": "0f7d97ec-d9e0-4e83-9e49-b106b3191749",
+  "images/banque/db-trois.jpg": "688dd1a8-29fe-455c-81a1-d82779a0a62b",
+  "images/banque/db-patience.jpg": "8fca54d8-3b36-4bef-8882-94b5e8b7f00d",
+  "images/banque/cy-013.jpg": "0aada4d9-9632-4e03-be20-6419b14f5509"
+ },
+ "notes": "Full test du 27/11 : « New Runner Tierlist For Optimal Health (Science based) », famille « Sports Tierlist » de @thebiomechanic (398 k), sujet course débutant. Source gardée pour mémoire. En, it, hu, sr (traduits à la main). Croquis neuf (debutant.jpg, Seedream). Slide Atala (10) : le premier S tier « A Plan At Your Level », une coureuse de la banque et le logo d'Atala. Texte selon placement_atala : hook de 6 mots → TOUCHE PERSO (« I started from zero with a running coach app like Atala… »), ligne « il débute », un seul argument : un plan qui part de son niveau, même de zéro, et monte petit à petit ; prévention par la méthode seulement ; version « cta M' ». Faits : les structures conjonctives (tendons, os) s'adaptent plus lentement que le système cardiorespiratoire (Magnusson et al., 2010) ; la majorité de l'entraînement des coureurs d'endurance à allure facile (Seiler) ; méthode course-marche pour débutants ; 2 à 3 séances hebdomadaires suffisent à progresser au début ; douleur aiguë qui s'aggrave pendant l'effort : s'arrêter (conseil de prudence générale, aucun diagnostic). Rien de médical. | 01/12 : Atala remplacée par Calyra ; redéposé comme post neuf bmc-013 (le bm-013 validé servait Atala, qui est en pause), sans logo à la demande d'Adrien (ordre d'Adrien, migration 0899, pods/CALYRA.md) : la slide 10 devient l'élément Calyra « Eating Enough To Train » au même tier, une photo de repas de la banque et le logo de Calyra ; le reste du post est inchangé. Chiffres de repas donnés comme estimations, jamais garantis. Titre anglais changé de « new runner tierlist for optimal health » en « new runner habits ranked for optimal health » : BLEO refuse une accroche déjà dans le label.",
+ "slides": [
+  {
+   "type": "couverture",
+   "icone": "images/dessins/tete.png",
+   "dessin": "images/dessins/debutant.jpg",
+   "en": {
+    "lignes": [
+     "New Runner Tierlist",
+     "For *Optimal* Health"
+    ],
+    "note": "(Science based)"
+   },
+   "it": {
+    "lignes": [
+     "Tierlist Principianti",
+     "Salute *Ottimale*"
+    ],
+    "note": "(Basata sulla scienza)"
+   },
+   "hu": {
+    "lignes": [
+     "Kezdő Futó Tierlist",
+     "*Optimális* Egészség"
+    ],
+    "note": "(Tudományosan megalapozva)"
+   },
+   "sr": {
+    "lignes": [
+     "Tierlista Početnika",
+     "*Optimalno* Zdravlje"
+    ],
+    "note": "(Naučno zasnovano)"
+   },
+   "ro": {
+    "lignes": [
+     "Tierlist Începători",
+     "Sănătate *Optimă*"
+    ],
+    "note": "(Bazat pe știință)"
+   },
+   "de": {
+    "lignes": [
+     "Anfänger Tierlist",
+     "*Optimal* Gesund"
+    ],
+    "note": "(Wissenschaftlich belegt)"
+   },
+   "tr": {
+    "lignes": [
+     "Yeni Koşucu Tierlist",
+     "*Optimal* Sağlık"
+    ],
+    "note": "(Bilime dayalı)"
+   }
+  },
+  {
+   "type": "tier",
+   "photo": "images/banque/db-maxi.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "tier": "F",
+    "nom": "Going All Out On Day One",
+    "paragraphes": [
+     "Your heart and lungs adapt in weeks, but your tendons and bones need months. Sprinting from the first run asks too much of them.",
+     "Start slower than feels necessary. That's how you last."
+    ]
+   },
+   "it": {
+    "tier": "F",
+    "nom": "A Tutta dal Primo Giorno",
+    "paragraphes": [
+     "Cuore e polmoni si adattano in poche settimane, ma tendini e ossa hanno bisogno di mesi. Sprintare dalla prima uscita chiede loro troppo.",
+     "Parti più piano di quanto ti sembra necessario. È così che continui."
+    ]
+   },
+   "hu": {
+    "tier": "F",
+    "nom": "Első Nap Maxon",
+    "paragraphes": [
+     "A szív és a tüdő hetek alatt alkalmazkodik, az inak és a csontok hónapok alatt. Az első futástól sprintelni túl sokat kér tőlük.",
+     "Kezdj lassabban, mint amennyire szükségesnek tűnik. Így maradsz benne."
+    ]
+   },
+   "sr": {
+    "tier": "F",
+    "nom": "Maksimum od Prvog Dana",
+    "paragraphes": [
+     "Srce i pluća se prilagode za nekoliko nedelja, ali tetivama i kostima trebaju meseci. Sprint od prvog trčanja traži previše od njih.",
+     "Kreni sporije nego što ti se čini potrebnim. Tako nastavljaš."
+    ]
+   },
+   "ro": {
+    "tier": "F",
+    "nom": "Totul la Maxim din Prima Zi",
+    "paragraphes": [
+     "Inima și plămânii se adaptează în săptămâni, dar tendoanele și oasele au nevoie de luni. Sprintul de la prima ieșire le cere prea mult.",
+     "Pornește mai încet decât pare necesar. Așa reziști."
+    ]
+   },
+   "de": {
+    "tier": "F",
+    "nom": "Am Ersten Tag Vollgas",
+    "paragraphes": [
+     "Herz und Lunge passen sich in Wochen an, aber Sehnen und Knochen brauchen Monate. Sprinten ab dem ersten Lauf verlangt ihnen zu viel ab.",
+     "Fang langsamer an, als nötig scheint. So hältst du durch."
+    ]
+   },
+   "tr": {
+    "tier": "F",
+    "nom": "İlk Gün Son Gaz",
+    "paragraphes": [
+     "Kalbin ve ciğerlerin haftalar içinde uyum sağlar ama tendonların ve kemiklerin aylara ihtiyaç duyar. İlk koşudan sprint onlardan çok fazlasını ister.",
+     "Gerekli gibi gelenden daha yavaş başla. Böyle dayanırsın."
+    ]
+   }
+  },
+  {
+   "type": "tier",
+   "photo": "images/banque/db-douleur.jpg",
+   "cadrage": {
+    "y": 0.6
+   },
+   "en": {
+    "tier": "F",
+    "nom": "Running Through Sharp Pain",
+    "paragraphes": [
+     "Soreness the next day is normal. A sharp pain that changes your stride is not.",
+     "If it gets worse as you run, stop and rest."
+    ]
+   },
+   "it": {
+    "tier": "F",
+    "nom": "Correre col Dolore Acuto",
+    "paragraphes": [
+     "L'indolenzimento il giorno dopo è normale. Un dolore acuto che cambia la tua falcata no.",
+     "Se peggiora mentre corri, fermati e riposa."
+    ]
+   },
+   "hu": {
+    "tier": "F",
+    "nom": "Futás Éles Fájdalommal",
+    "paragraphes": [
+     "A másnapi izomláz normális. Az éles fájdalom, ami megváltoztatja a lépésed, nem az.",
+     "Ha futás közben rosszabb lesz, állj meg és pihenj."
+    ]
+   },
+   "sr": {
+    "tier": "F",
+    "nom": "Trčanje Kroz Oštar Bol",
+    "paragraphes": [
+     "Upala mišića sutradan je normalna. Oštar bol koji menja tvoj korak nije.",
+     "Ako se pojačava dok trčiš, stani i odmori."
+    ]
+   },
+   "ro": {
+    "tier": "F",
+    "nom": "Alergat cu Durere Ascuțită",
+    "paragraphes": [
+     "Febra a doua zi e normală. O durere ascuțită care îți schimbă pasul nu e.",
+     "Dacă se agravează când alergi, oprește-te."
+    ]
+   },
+   "de": {
+    "tier": "F",
+    "nom": "Trotz Stechendem Schmerz",
+    "paragraphes": [
+     "Muskelkater am nächsten Tag ist normal. Ein stechender Schmerz, der deinen Schritt verändert, nicht.",
+     "Wird es beim Laufen schlimmer, hör auf und ruh dich aus."
+    ]
+   },
+   "tr": {
+    "tier": "F",
+    "nom": "Keskin Ağrıya Rağmen Koşmak",
+    "paragraphes": [
+     "Ertesi gün kas ağrısı normaldir. Adımını değiştiren keskin bir ağrı değil.",
+     "Koştukça kötüleşiyorsa dur ve dinlen."
+    ]
+   }
+  },
+  {
+   "type": "tier",
+   "photo": "images/banque/db-motivation.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "tier": "D",
+    "nom": "Only When You Feel Like It",
+    "paragraphes": [
+     "Motivation comes and goes. Running only on good days means weeks off, and starting from zero again.",
+     "Fixed days beat good moods."
+    ]
+   },
+   "it": {
+    "tier": "D",
+    "nom": "Solo Quando Ne Hai Voglia",
+    "paragraphes": [
+     "La motivazione va e viene. Correre solo nei giorni buoni vuol dire settimane di stop e ripartire da zero.",
+     "I giorni fissi battono il buonumore."
+    ]
+   },
+   "hu": {
+    "tier": "D",
+    "nom": "Csak Ha Kedved Van",
+    "paragraphes": [
+     "A motiváció jön és megy. Ha csak a jó napokon futsz, hetek maradnak ki, és újra nulláról kezdesz.",
+     "A fix napok legyőzik a jó hangulatot."
+    ]
+   },
+   "sr": {
+    "tier": "D",
+    "nom": "Samo Kad Ti se Trči",
+    "paragraphes": [
+     "Motivacija dolazi i odlazi. Trčanje samo u dobre dane znači nedelje pauze i kretanje od nule.",
+     "Stalni dani pobeđuju dobro raspoloženje."
+    ]
+   },
+   "ro": {
+    "tier": "D",
+    "nom": "Doar Când Ai Chef",
+    "paragraphes": [
+     "Motivația vine și pleacă. Alergatul doar în zilele bune înseamnă săptămâni de pauză și luat-o iar de la zero.",
+     "Zilele fixe bat starea bună."
+    ]
+   },
+   "de": {
+    "tier": "D",
+    "nom": "Nur Wenn Du Lust Hast",
+    "paragraphes": [
+     "Motivation kommt und geht. Nur an guten Tagen laufen heißt wochenlange Pausen und wieder bei null anfangen.",
+     "Feste Tage schlagen gute Laune."
+    ]
+   },
+   "tr": {
+    "tier": "D",
+    "nom": "Sadece Canın İstediğinde",
+    "paragraphes": [
+     "Motivasyon gelir gider. Sadece iyi günlerde koşmak haftalarca ara ve yeniden sıfırdan başlamak demek.",
+     "Sabit günler iyi ruh halini yener."
+    ]
+   }
+  },
+  {
+   "type": "tier",
+   "photo": "images/banque/db-meme.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "tier": "D",
+    "nom": "The Same Pace Every Time",
+    "paragraphes": [
+     "Every run at the same speed, usually a bit too fast. It feels productive, but it slows your progress.",
+     "Most runs should feel easy enough to talk."
+    ]
+   },
+   "it": {
+    "tier": "D",
+    "nom": "Sempre lo Stesso Ritmo",
+    "paragraphes": [
+     "Ogni uscita alla stessa velocità, di solito un po' troppo veloce. Sembra produttivo, ma rallenta i progressi.",
+     "Quasi tutte le corse dovrebbero permetterti di parlare."
+    ]
+   },
+   "hu": {
+    "tier": "D",
+    "nom": "Mindig Ugyanaz a Tempó",
+    "paragraphes": [
+     "Minden futás ugyanazzal a sebességgel, általában kicsit túl gyorsan. Hasznosnak tűnik, de lassítja a fejlődést.",
+     "A legtöbb futás legyen olyan könnyű, hogy beszélni tudj közben."
+    ]
+   },
+   "sr": {
+    "tier": "D",
+    "nom": "Uvek Isti Tempo",
+    "paragraphes": [
+     "Svako trčanje istom brzinom, obično malo prebrzo. Deluje korisno, ali usporava napredak.",
+     "Većina trčanja treba da bude dovoljno laka da možeš da pričaš."
+    ]
+   },
+   "ro": {
+    "tier": "D",
+    "nom": "Același Ritm Mereu",
+    "paragraphes": [
+     "Fiecare alergare la aceeași viteză, de obicei prea rapid. Pare productiv, dar te încetinește.",
+     "Majoritatea alergărilor ar trebui să-ți permită să vorbești."
+    ]
+   },
+   "de": {
+    "tier": "D",
+    "nom": "Immer Das Gleiche Tempo",
+    "paragraphes": [
+     "Jeder Lauf im gleichen Tempo, meist etwas zu schnell. Es fühlt sich produktiv an, bremst aber deinen Fortschritt.",
+     "Die meisten Läufe sollten locker genug zum Reden sein."
+    ]
+   },
+   "tr": {
+    "tier": "D",
+    "nom": "Her Seferinde Aynı Tempo",
+    "paragraphes": [
+     "Her koşu aynı hızda, genellikle biraz fazla hızlı. Verimli gibi gelir ama gelişimini yavaşlatır.",
+     "Çoğu koşu konuşabileceğin kadar kolay hissettirmeli."
+    ]
+   }
+  },
+  {
+   "type": "tier",
+   "photo": "images/banque/db-tapis.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "tier": "C",
+    "nom": "Treadmill Only",
+    "paragraphes": [
+     "A treadmill is a great way to start: soft, flat and out of the rain.",
+     "It stays in C: outdoor runs teach your feet and ankles real ground."
+    ]
+   },
+   "it": {
+    "tier": "C",
+    "nom": "Solo Tapis Roulant",
+    "paragraphes": [
+     "Il tapis è un ottimo modo per iniziare: morbido, piatto e al riparo dalla pioggia.",
+     "Resta in C perché fuori piedi e caviglie imparano a gestire il terreno vero."
+    ]
+   },
+   "hu": {
+    "tier": "C",
+    "nom": "Csak Futópad",
+    "paragraphes": [
+     "A futópad remek kezdés: puha, sík és nem ázol meg.",
+     "Azért C, mert kint a lábfejed és a bokád megtanulja a valódi talajt."
+    ]
+   },
+   "sr": {
+    "tier": "C",
+    "nom": "Samo Traka",
+    "paragraphes": [
+     "Traka je odličan početak: mekana, ravna i zaklonjena od kiše.",
+     "U C je jer napolju stopala i članci uče da prate pravi teren."
+    ]
+   },
+   "ro": {
+    "tier": "C",
+    "nom": "Doar pe Bandă",
+    "paragraphes": [
+     "Banda e un mod excelent de a începe: moale, plată și ferită de ploaie.",
+     "Rămâne în C: alergările afară îți învață picioarele și gleznele terenul real."
+    ]
+   },
+   "de": {
+    "tier": "C",
+    "nom": "Nur Laufband",
+    "paragraphes": [
+     "Ein Laufband ist ein toller Start: weich, flach und ohne Regen.",
+     "Es bleibt in C: Läufe draußen bringen Füßen und Knöcheln echten Boden bei."
+    ]
+   },
+   "tr": {
+    "tier": "C",
+    "nom": "Sadece Koşu Bandı",
+    "paragraphes": [
+     "Koşu bandı başlamak için harika bir yol: yumuşak, düz ve yağmurdan uzak.",
+     "C'de kalıyor: dış koşular ayaklarına ve bileklerine gerçek zemini öğretir."
+    ]
+   }
+  },
+  {
+   "type": "tier",
+   "photo": "images/banque/db-marche.jpg",
+   "cadrage": {
+    "y": 0.55
+   },
+   "en": {
+    "tier": "B",
+    "nom": "Run-Walk Intervals",
+    "paragraphes": [
+     "Alternating a few minutes of running with a minute of walking lets you go further, with far less strain.",
+     "It's not cheating. It's how most beginners build up."
+    ]
+   },
+   "it": {
+    "tier": "B",
+    "nom": "Alternare Corsa e Camminata",
+    "paragraphes": [
+     "Alternare qualche minuto di corsa con un minuto di camminata ti fa andare più lontano, con molta meno fatica.",
+     "Non è barare. È così che quasi tutti i principianti crescono in sicurezza."
+    ]
+   },
+   "hu": {
+    "tier": "B",
+    "nom": "Futás és Séta Váltva",
+    "paragraphes": [
+     "Ha pár perc futást egy perc sétával váltasz, messzebbre jutsz, sokkal kisebb terheléssel.",
+     "Ez nem csalás. A legtöbb kezdő így épít biztonságosan."
+    ]
+   },
+   "sr": {
+    "tier": "B",
+    "nom": "Trčanje i Hodanje",
+    "paragraphes": [
+     "Kad smenjuješ par minuta trčanja sa minutom hoda, stigneš dalje, uz mnogo manje opterećenja.",
+     "To nije varanje. Tako većina početnika napreduje bezbedno."
+    ]
+   },
+   "ro": {
+    "tier": "B",
+    "nom": "Alergat-Mers Alternat",
+    "paragraphes": [
+     "Câteva minute de alergat cu un minut de mers te lasă să mergi mai departe, cu mult mai puțin efort.",
+     "Nu e trișat. Așa progresează majoritatea începătorilor."
+    ]
+   },
+   "de": {
+    "tier": "B",
+    "nom": "Laufen Und Gehen Im Wechsel",
+    "paragraphes": [
+     "Ein paar Minuten laufen, eine Minute gehen: So kommst du weiter, mit viel weniger Belastung.",
+     "Das ist kein Schummeln. So bauen die meisten Anfänger auf."
+    ]
+   },
+   "tr": {
+    "tier": "B",
+    "nom": "Koş-Yürü İntervalleri",
+    "paragraphes": [
+     "Birkaç dakika koşuyu bir dakika yürüyüşle değiştirmek, çok daha az zorlanmayla daha uzağa gitmeni sağlar.",
+     "Hile değil. Çoğu yeni başlayan böyle ilerler."
+    ]
+   }
+  },
+  {
+   "type": "tier",
+   "photo": "images/banque/db-amis.jpg",
+   "cadrage": {
+    "y": 0.55
+   },
+   "en": {
+    "tier": "B",
+    "nom": "Running With Friends",
+    "paragraphes": [
+     "Someone waiting for you makes it much harder to skip, and the time goes by faster.",
+     "Keep the pace easy enough that everyone can talk."
+    ]
+   },
+   "it": {
+    "tier": "B",
+    "nom": "Correre con gli Amici",
+    "paragraphes": [
+     "Qualcuno che ti aspetta rende molto più difficile saltare, e il tempo passa più in fretta.",
+     "Tieni un ritmo che permetta a tutti di parlare."
+    ]
+   },
+   "hu": {
+    "tier": "B",
+    "nom": "Futás Barátokkal",
+    "paragraphes": [
+     "Ha valaki vár rád, sokkal nehezebb kihagyni, és gyorsabban telik az idő.",
+     "A tempó legyen olyan könnyű, hogy mindenki tudjon beszélni."
+    ]
+   },
+   "sr": {
+    "tier": "B",
+    "nom": "Trčanje sa Prijateljima",
+    "paragraphes": [
+     "Kad te neko čeka, mnogo je teže da preskočiš, a vreme brže prolazi.",
+     "Neka tempo bude dovoljno lak da svi mogu da pričaju."
+    ]
+   },
+   "ro": {
+    "tier": "B",
+    "nom": "Alergat cu Prietenii",
+    "paragraphes": [
+     "Cineva care te așteaptă face mult mai greu să sari peste, iar timpul trece mai repede.",
+     "Ține ritmul destul de ușor cât să poată vorbi toată lumea."
+    ]
+   },
+   "de": {
+    "tier": "B",
+    "nom": "Laufen Mit Freunden",
+    "paragraphes": [
+     "Wenn jemand auf dich wartet, schwänzt du viel schwerer, und die Zeit vergeht schneller.",
+     "Halte das Tempo so locker, dass alle reden können."
+    ]
+   },
+   "tr": {
+    "tier": "B",
+    "nom": "Arkadaşlarla Koşmak",
+    "paragraphes": [
+     "Seni bekleyen biri atlamayı çok zorlaştırır ve zaman daha hızlı geçer.",
+     "Tempoyu herkesin konuşabileceği kadar kolay tut."
+    ]
+   }
+  },
+  {
+   "type": "tier",
+   "photo": "images/banque/db-trois.jpg",
+   "cadrage": {
+    "y": 0.55
+   },
+   "en": {
+    "tier": "A",
+    "nom": "Three Easy Runs A Week",
+    "paragraphes": [
+     "Two or three short, easy runs a week are enough to build your base without wearing you out.",
+     "It misses S tier because it works best with a plan."
+    ]
+   },
+   "it": {
+    "tier": "A",
+    "nom": "Tre Corse Facili a Settimana",
+    "paragraphes": [
+     "Due o tre corse brevi e facili a settimana bastano per costruire la base senza sfinirti.",
+     "Manca la S solo perché funziona meglio con un piano dietro."
+    ]
+   },
+   "hu": {
+    "tier": "A",
+    "nom": "Heti Három Könnyű Futás",
+    "paragraphes": [
+     "Heti két-három rövid, könnyű futás elég az alap építéséhez, kimerítés nélkül.",
+     "Csak azért nem S, mert egy tervvel működik a legjobban."
+    ]
+   },
+   "sr": {
+    "tier": "A",
+    "nom": "Tri Laka Trčanja Nedeljno",
+    "paragraphes": [
+     "Dva ili tri kratka, laka trčanja nedeljno su dovoljna da izgradiš bazu bez iscrpljivanja.",
+     "Nije S samo zato što najbolje radi uz plan."
+    ]
+   },
+   "ro": {
+    "tier": "A",
+    "nom": "Trei Alergări Ușoare",
+    "paragraphes": [
+     "Două-trei alergări scurte și ușoare pe săptămână sunt destul ca să-ți faci baza fără să te epuizezi.",
+     "Ratează nivelul S pentru că merge cel mai bine cu un plan."
+    ]
+   },
+   "de": {
+    "tier": "A",
+    "nom": "Drei Lockere Läufe Pro Woche",
+    "paragraphes": [
+     "Zwei oder drei kurze, lockere Läufe pro Woche reichen, um deine Basis aufzubauen, ohne dich zu zermürben.",
+     "Kein S, weil es mit einem Plan am besten wirkt."
+    ]
+   },
+   "tr": {
+    "tier": "A",
+    "nom": "Haftada Üç Kolay Koşu",
+    "paragraphes": [
+     "Haftada iki üç kısa, kolay koşu, seni yıpratmadan temelini kurmaya yeter.",
+     "S tier'ı kaçırıyor çünkü bir planla en iyi işliyor."
+    ]
+   }
+  },
+  {
+   "type": "calyra",
+   "photo": "images/banque/cy-013.jpg",
+   "format": "carre",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "tier": "S",
+    "nom": "Eating Enough To Train",
+    "paragraphes": [
+     "New runners often eat less to see faster results, then feel empty on every run.",
+     "Snapping my plates with the Calyra app showed me I was short on carbs and protein. Runs got easier."
+    ]
+   },
+   "it": {
+    "tier": "S",
+    "nom": "Mangiare per Allenarsi",
+    "paragraphes": [
+     "Chi inizia a correre spesso mangia meno per vedere risultati prima, poi si sente vuoto a ogni uscita.",
+     "Fotografare i piatti con l'app Calyra mi ha mostrato che mi mancavano carboidrati e proteine. Le corse sono diventate più facili."
+    ]
+   },
+   "hu": {
+    "tier": "S",
+    "nom": "Elég Étel az Edzéshez",
+    "paragraphes": [
+     "A kezdő futók gyakran kevesebbet esznek a gyorsabb eredményért, aztán minden futáson üresnek érzik magukat.",
+     "A tányérjaim fotózása a Calyra alkalmazással megmutatta, hogy kevés volt a szénhidrát és a fehérje. A futás könnyebb lett."
+    ]
+   },
+   "sr": {
+    "tier": "S",
+    "nom": "Jesti Dovoljno za Trening",
+    "paragraphes": [
+     "Početnici često jedu manje da bi brže videli rezultate, pa se na svakom trčanju osećaju prazno.",
+     "Slikanje tanjira aplikacijom Calyra mi je pokazalo da mi fale ugljeni hidrati i proteini. Trčanje je postalo lakše."
+    ]
+   },
+   "ro": {
+    "tier": "S",
+    "nom": "Mănâncă Destul ca Să Alergi",
+    "paragraphes": [
+     "Începătorii mănâncă des mai puțin ca să vadă rezultate rapid, apoi se simt goi la fiecare ieșire.",
+     "Cu aplicația Calyra am văzut din poze că îmi lipseau carbohidrați și proteine. Alergatul e mai ușor."
+    ]
+   },
+   "de": {
+    "tier": "S",
+    "nom": "Genug Essen Fürs Training",
+    "paragraphes": [
+     "Laufanfänger essen oft weniger, um schneller Ergebnisse zu sehen, und fühlen sich dann bei jedem Lauf leer.",
+     "Meine Teller mit der Calyra-App zu fotografieren zeigte mir: zu wenig Kohlenhydrate und Eiweiß. Die Läufe wurden leichter."
+    ]
+   },
+   "tr": {
+    "tier": "S",
+    "nom": "Antrenman İçin Yeterince Yemek",
+    "paragraphes": [
+     "Yeni koşucular hızlı sonuç için çoğu zaman az yer, sonra her koşuda boş hisseder.",
+     "Tabaklarımı Calyra uygulamasıyla fotoğraflayınca karbonhidrat ve proteinim eksik çıktı. Koşular kolaylaştı."
+    ]
+   }
+  },
+  {
+   "type": "tier",
+   "photo": "images/banque/db-patience.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "tier": "S",
+    "nom": "Patience",
+    "paragraphes": [
+     "Your fitness grows slowly, then all at once. Most of the change comes after the first few months.",
+     "The runners who improve the most are simply the ones who don't stop."
+    ]
+   },
+   "it": {
+    "tier": "S",
+    "nom": "Pazienza",
+    "paragraphes": [
+     "La forma cresce piano, poi tutta insieme. Quasi tutto il cambiamento arriva dopo i primi mesi.",
+     "Chi migliora di più è semplicemente chi non smette."
+    ]
+   },
+   "hu": {
+    "tier": "S",
+    "nom": "Türelem",
+    "paragraphes": [
+     "A forma lassan nő, aztán egyszerre. A változás nagy része az első hónapok után jön.",
+     "Azok fejlődnek a legtöbbet, akik egyszerűen nem hagyják abba."
+    ]
+   },
+   "sr": {
+    "tier": "S",
+    "nom": "Strpljenje",
+    "paragraphes": [
+     "Forma raste polako, pa odjednom. Najveći deo promene dolazi posle prvih meseci.",
+     "Najviše napreduju oni koji jednostavno ne odustanu."
+    ]
+   },
+   "ro": {
+    "tier": "S",
+    "nom": "Răbdare",
+    "paragraphes": [
+     "Forma crește încet, apoi dintr-odată. Mare parte din schimbare vine după primele luni.",
+     "Alergătorii care progresează cel mai mult sunt pur și simplu cei care nu se opresc."
+    ]
+   },
+   "de": {
+    "tier": "S",
+    "nom": "Geduld",
+    "paragraphes": [
+     "Deine Fitness wächst langsam, dann auf einmal. Die meiste Veränderung kommt nach den ersten Monaten.",
+     "Wer sich am meisten verbessert, hört einfach nicht auf."
+    ]
+   },
+   "tr": {
+    "tier": "S",
+    "nom": "Sabır",
+    "paragraphes": [
+     "Kondisyonun yavaş yavaş, sonra bir anda artar. Değişimin çoğu ilk birkaç aydan sonra gelir.",
+     "En çok gelişen koşucular basitçe bırakmayanlardır."
+    ]
+   }
+  }
+ ]
+}

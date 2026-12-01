@@ -34,10 +34,7 @@
   "titre": "Originalton",
   "url": "https://www.tiktok.com/music/originalton-7204936507338001158"
  },
- "notes": "Original du compte modèle (famille « How To Become Extremely Attractive. », 96,5 k vues, 10/11), même gabarit. Angle : l'attitude (regard, voix, forme, chaussures, lecture). Slide Atala (4, conseil 3) : un homme qui court détouré (banque de l'OS, male_run : 5aadac81, tenue noire, aucune marque lisible) et le logo d'Atala. placement_atala du 20/11 : voix NEUTRE (hook de 8 mots), forme « a running coach app like Atala », argument « il sait quoi courir chaque jour ». Aucun chiffre. Images : Seedream détourées par BiRefNet, en noir et blanc.",
- "banque": {
-  "images/detoures/coureur-piste.png": "5aadac81-9008-4fe7-9e87-cb8e6d6f901e"
- },
+ "notes": "Original du compte modèle (famille « How To Become Extremely Attractive. », 96,5 k vues, 10/11), même gabarit. Angle : l'attitude (regard, voix, forme, chaussures, lecture). Refait avec Calyra le 01/12 (0899, ordre d'Adrien relayé par le chef des podz) : le conseil « courir » d'Atala devient un conseil nutrition Calyra (V3, objet shaker, logo de Calyra), le reste ne change pas ; déposé sous bn-003-c.",
  "slides": [
   {
    "type": "couverture",
@@ -167,49 +164,49 @@
   },
   {
    "type": "conseil",
-   "atala": true,
-   "image": "images/detoures/coureur-piste.png",
+   "calyra": true,
+   "image": "images/detoures/shaker.png",
    "mode": "objet",
-   "taille": 560,
+   "taille": 420,
    "en": {
-    "titre": "3. Get fit by running",
-    "texte": "A fit body shows in how you stand and move. A running coach app like Atala tells you what to run each day."
+    "titre": "3. Hit your protein daily",
+    "texte": "If you train, aim for about 1.6 g of protein per kg of body weight. The Calyra app adds up what you eat so you see where you stand."
    },
    "de": {
-    "titre": "3. Werd fit durchs Laufen",
-    "texte": "Ein fitter Körper zeigt sich, wie du stehst und dich bewegst. Eine Lauf-App mit Coach wie Atala sagt dir, was du jeden Tag läufst."
+    "titre": "3. Erreich dein Eiweiß täglich",
+    "texte": "Wenn du trainierst, peil etwa 1,6 g Eiweiß pro kg Körpergewicht an. Die Calyra-App zählt zusammen, was du isst."
    },
    "es-419": {
-    "titre": "3. Ponte en forma corriendo",
-    "texte": "Un cuerpo en forma se nota en cómo te paras y te mueves. Una app de running con entrenador como Atala te dice qué correr cada día."
+    "titre": "3. Llega a tu proteína diaria",
+    "texte": "Si entrenas, apunta a unos 1,6 g de proteína por kg de peso. La app Calyra suma lo que comes para que veas dónde vas."
    },
    "it": {
-    "titre": "3. Rimettiti in forma correndo",
-    "texte": "Un corpo in forma si vede da come stai in piedi e ti muovi. Un'app con coach per la corsa come Atala ti dice cosa correre ogni giorno."
+    "titre": "3. Raggiungi le proteine ogni giorno",
+    "texte": "Se ti alleni, punta a circa 1,6 g di proteine per kg di peso. L'app Calyra somma quello che mangi, così vedi a che punto sei."
    },
    "pl": {
-    "titre": "3. Złap formę biegając",
-    "texte": "Wysportowane ciało widać po tym, jak stoisz i się ruszasz. Aplikacja z trenerem biegania, taka jak Atala, mówi ci, co biegać każdego dnia."
+    "titre": "3. Dobijaj do białka codziennie",
+    "texte": "Jeśli trenujesz, celuj w około 1,6 g białka na kg masy ciała. Aplikacja Calyra sumuje, co jesz, więc widzisz, gdzie jesteś."
    },
    "tr": {
-    "titre": "3. Koşarak forma gir",
-    "texte": "Formda bir vücut duruşundan ve hareketinden belli olur. Atala gibi bir koşu koçu uygulaması sana her gün ne koşacağını söyler."
+    "titre": "3. Her gün proteinine ulaş",
+    "texte": "Antrenman yapıyorsan kilo başına yaklaşık 1,6 g protein hedefle. Calyra uygulaması yediklerini toplar, nerede olduğunu görürsün."
    },
    "hu": {
-    "titre": "3. Legyél fitt futással",
-    "texte": "A fitt test látszik azon, ahogy állsz és mozogsz. Egy futóedzős app, mint az Atala, megmondja, mit fuss minden nap."
+    "titre": "3. Érd el a napi fehérjét",
+    "texte": "Ha edzel, testsúlykilónként kb. 1,6 g fehérje a cél. A Calyra alkalmazás összeadja, amit eszel, így látod, hol tartasz."
    },
    "el": {
-    "titre": "3. Γίνε fit με τρέξιμο",
-    "texte": "Ένα fit σώμα φαίνεται στο πώς στέκεσαι και κινείσαι. Μια εφαρμογή προπονητή τρεξίματος όπως το Atala σου λέει τι να τρέξεις κάθε μέρα."
+    "titre": "3. Πιάσε την πρωτεΐνη σου",
+    "texte": "Αν γυμνάζεσαι, στόχευσε σε περίπου 1,6 g πρωτεΐνης ανά κιλό. Η εφαρμογή Calyra αθροίζει ό,τι τρως, για να βλέπεις πού είσαι."
    },
    "ro": {
-    "titre": "3. Pune-te în formă alergând",
-    "texte": "Un corp în formă se vede în felul în care stai și te miști. O aplicație cu antrenor de alergare, ca Atala, îți spune ce să alergi în fiecare zi."
+    "titre": "3. Atinge-ți proteina zilnic",
+    "texte": "Dacă te antrenezi, țintește cam 1,6 g de proteină pe kg de corp. Aplicația Calyra adună ce mănânci, ca să vezi unde ești."
    },
    "sr": {
-    "titre": "3. Uđi u formu trčanjem",
-    "texte": "Telo u formi se vidi po tome kako stojiš i kako se krećeš. Aplikacija sa trenerom za trčanje, kao što je Atala, kaže ti šta da trčiš svaki dan."
+    "titre": "3. Unesi proteine svaki dan",
+    "texte": "Ako treniraš, ciljaj oko 1,6 g proteina po kg telesne mase. Aplikacija Calyra sabira šta jedeš, pa vidiš gde si."
    }
   },
   {

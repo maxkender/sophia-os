@@ -1,0 +1,106 @@
+{
+ "id": "tg-039",
+ "type_bleo": "full_test",
+ "titre": {
+  "en": "5 small things that make boring tasks bearable with adhd"
+ },
+ "legendes": {
+  "en": "#adhd #productivity #focus #brain #selfimprovement"
+ },
+ "musique": {
+  "titre": "original sound",
+  "url": "https://www.tiktok.com/music/original-sound-7695559841083427592"
+ },
+ "notes": "Full test (pas de post source) : « 5 small things that make boring tasks bearable with adhd », une accroche jamais faite chez nous, au ton de @traceygreen589 (ses listes de 5). Couverture : une IRM neuve (irm-039). Slide Atala sur une photo de course de la banque (146a3c8b), slide Artura sur un tableau ou un musée de la banque (338985cb), cta B pour les deux. Les autres en Seedream.",
+ "banque": {
+  "images/banque/c-allee-verte.jpg": "146a3c8b-9052-4611-a4a8-55fefe78a7f0",
+  "images/banque/a-cosmos.jpg": "338985cb-4828-4bbf-8d45-e64a5527552d"
+ },
+ "slides": [
+  {
+   "type": "couverture",
+   "photo": "images/photos/irm-039.jpg",
+   "en": {
+    "titre": "5 small things that make boring\ntasks bearable with adhd",
+    "note": "(neuroscience backed)"
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/vaisselle.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "make it physical",
+    "accroche": "warm water, _bubbles_ and _your hands busy_",
+    "colonne": [
+     "a boring task feels shorter when your hands have something real to do and your mind can wander a bit"
+    ],
+    "chute": "start with the dishes, five minutes only"
+   }
+  },
+  {
+   "type": "atala",
+   "photo": "images/banque/c-allee-verte.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "run first, then the task",
+    "accroche": "move first, _sit down_ _after_",
+    "colonne": [
+     "a short run burns off the restless energy that makes boring tasks feel impossible",
+     "_pro tip_: atala builds my runs around my goal and adjusts them every week"
+    ],
+    "chute": "15 minutes, then straight to the task"
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/cafe-duo.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "work next to someone",
+    "accroche": "another person _working_ keeps _you working_",
+    "colonne": [
+     "sitting next to a friend who's also working makes it easier to stay on one thing"
+    ],
+    "chute": "invite a friend to a quiet cafe for an hour"
+   }
+  },
+  {
+   "type": "artura",
+   "photo": "images/banque/a-cosmos.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "a painting as a mini reward",
+    "accroche": "finish the task, _then look_ at _something beautiful_",
+    "colonne": [
+     "a short look at one painting is a reward that doesn't pull you into an hour of scrolling",
+     "_pro tip_: artura gives me one painting a day and the story behind it, in a few minutes"
+    ],
+    "chute": "save one painting for after the task"
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/recompense.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "plan the reward first",
+    "accroche": "a _pastry_ waiting at the _finish line_",
+    "colonne": [
+     "knowing exactly what you get at the end gives a bored brain a reason to keep going"
+    ],
+    "chute": "pick the reward before you start"
+   }
+  }
+ ]
+}

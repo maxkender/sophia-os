@@ -1,0 +1,106 @@
+{
+ "id": "tg-040",
+ "type_bleo": "full_test",
+ "titre": {
+  "en": "5 ways to rest your brain that aren't your phone"
+ },
+ "legendes": {
+  "en": "#adhd #rest #brain #screentime #focus"
+ },
+ "musique": {
+  "titre": "original sound",
+  "url": "https://www.tiktok.com/music/original-sound-7695559841083427592"
+ },
+ "notes": "Full test (pas de post source) : « 5 ways to rest your brain that aren't your phone », une accroche jamais faite chez nous, au ton de @traceygreen589 (ses listes de 5). Couverture : une IRM neuve (irm-040). Slide Atala sur une photo de course de la banque (973ddf93), slide Artura sur un tableau ou un musée de la banque (b06d0765), cta A pour les deux. Les autres en Seedream.",
+ "banque": {
+  "images/banque/c-quai.jpg": "973ddf93-77bf-4c34-a02e-cc99ce750bb2",
+  "images/banque/a-trone-or.jpg": "b06d0765-fc1a-45ac-88e7-8048b7206895"
+ },
+ "slides": [
+  {
+   "type": "couverture",
+   "photo": "images/photos/irm-040.jpg",
+   "en": {
+    "titre": "5 ways to rest your brain that\naren't your phone",
+    "note": "(neuroscience backed)"
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/nuages.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "lie down and watch the clouds",
+    "accroche": "nothing to _read_, nothing to _answer_",
+    "colonne": [
+     "looking at the sky gives your eyes something slow to follow, a real rest for a busy brain"
+    ],
+    "chute": "ten minutes on the grass, phone in your bag"
+   }
+  },
+  {
+   "type": "atala",
+   "photo": "images/banque/c-quai.jpg",
+   "cadrage": {
+    "y": 0.6
+   },
+   "en": {
+    "nom": "an easy run by the water",
+    "accroche": "slow legs, _quiet head_",
+    "colonne": [
+     "an easy run lets your thoughts settle without any input, and a plan keeps it easy",
+     "_pro tip_: i use atala, an ai running coach that plans my week around my goal"
+    ],
+    "chute": "run slow enough to breathe through your nose"
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/vinyle.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "listen to one full album",
+    "accroche": "no skipping, _no scrolling_, _just listening_",
+    "colonne": [
+     "one album start to finish gives your brain one simple thing to do for forty minutes"
+    ],
+    "chute": "lie on the floor and press play"
+   }
+  },
+  {
+   "type": "artura",
+   "photo": "images/banque/a-trone-or.jpg",
+   "cadrage": {
+    "y": 0.4
+   },
+   "en": {
+    "nom": "one painting, slowly",
+    "accroche": "look until you see _something new_",
+    "colonne": [
+     "a painting is calm and still, so your eyes can rest while your mind stays curious",
+     "_pro tip_: i use artura, one artwork a day with its story, zooming into the details you'd miss"
+    ],
+    "chute": "pick one painting and look for five minutes"
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/bain.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "a warm bath",
+    "accroche": "warm water and _no screen_ _allowed_",
+    "colonne": [
+     "a bath is one of the few places your phone can't follow you, and your body slows down"
+    ],
+    "chute": "leave the phone outside the door"
+   }
+  }
+ ]
+}

@@ -1,0 +1,106 @@
+{
+ "id": "tg-041",
+ "type_bleo": "full_test",
+ "titre": {
+  "en": "5 things to do when your brain feels foggy"
+ },
+ "legendes": {
+  "en": "#adhd #brainfog #focus #brain #selfimprovement"
+ },
+ "musique": {
+  "titre": "original sound",
+  "url": "https://www.tiktok.com/music/original-sound-7695559841083427592"
+ },
+ "notes": "Full test (pas de post source) : « 5 things to do when your brain feels foggy », une accroche jamais faite chez nous, au ton de @traceygreen589 (ses listes de 5). Couverture : une IRM neuve (irm-041). Slide Atala sur une photo de course de la banque (801fd57b), slide Artura sur un tableau ou un musée de la banque (3e48bc91), cta B pour les deux. Les autres en Seedream.",
+ "banque": {
+  "images/banque/c-duo-route.jpg": "801fd57b-54a3-44c5-8e78-6465d65636f4",
+  "images/banque/a-temple.jpg": "3e48bc91-f140-494f-8cb7-3e5e6f3d53c5"
+ },
+ "slides": [
+  {
+   "type": "couverture",
+   "photo": "images/photos/irm-041.jpg",
+   "en": {
+    "titre": "5 things to do when your\nbrain feels foggy",
+    "note": "(neuroscience backed)"
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/verre-eau.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "drink a glass of water",
+    "accroche": "the _easiest_ first step there _is_",
+    "colonne": [
+     "it takes ten seconds and gets you out of your chair, which is often all a stuck brain needs"
+    ],
+    "chute": "keep a glass on your desk"
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/etirement.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "stretch for two minutes",
+    "accroche": "arms up, _deep breath_, _reset_",
+    "colonne": [
+     "moving your body for a moment wakes you up faster than another coffee"
+    ],
+    "chute": "stand up every hour and stretch"
+   }
+  },
+  {
+   "type": "atala",
+   "photo": "images/banque/c-duo-route.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "a short run outside",
+    "accroche": "fresh air _clears_ the _fog_",
+    "colonne": [
+     "a short run outside gets your blood moving and your head clearer, and a plan keeps it short",
+     "_pro tip_: atala builds my runs around my goal and adjusts them every week"
+    ],
+    "chute": "15 minutes is enough"
+   }
+  },
+  {
+   "type": "artura",
+   "photo": "images/banque/a-temple.jpg",
+   "cadrage": {
+    "y": 0.3
+   },
+   "en": {
+    "nom": "one picture to wake up your eyes",
+    "accroche": "something _new_ for a _tired brain_",
+    "colonne": [
+     "looking closely at one painting is a small, calm task that gets your attention working again",
+     "_pro tip_: artura gives me one painting a day and the story behind it, in a few minutes"
+    ],
+    "chute": "look for one detail you'd never notice"
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/tiroir.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "tidy one small drawer",
+    "accroche": "one tiny _finished_ thing",
+    "colonne": [
+     "a small task with a clear end gives a foggy brain a quick win and a reason to keep going"
+    ],
+    "chute": "one drawer, five minutes, then stop"
+   }
+  }
+ ]
+}

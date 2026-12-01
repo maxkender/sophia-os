@@ -34,7 +34,7 @@
   "titre": "Run Boy Run - Instrumental",
   "url": "https://www.tiktok.com/music/run-boy-run-instrumental-6929219807355078657"
  },
- "notes": "Full test (accroche jamais faite chez nous), au format de leur tube (@hannah.run5, 279 k), style `objets`. Aucun objet neuf ; couverture : coureuse-longue. Logo d'Atala au milieu des « Do » de la slide 2. Légende du logo selon placement_atala (vignettes très courtes : voix NEUTRE, Atala toujours avec le mot pour « appli », jamais « AI »). Aucune page d'appli. Livré dans les 9 langues du label.",
+ "notes": "Full test (accroche jamais faite chez nous), au format de leur tube (@hannah.run5, 279 k), style `objets`. Aucun objet neuf ; couverture : coureuse-longue. Logo d'Atala au milieu des « Do » de la slide 2. Légende du logo selon placement_atala (vignettes très courtes : voix NEUTRE, Atala toujours avec le mot pour « appli », jamais « AI »). Aucune page d'appli. Livré dans les 9 langues du label. — 01/12 : le podz sert Calyra (demande d'Adrien via le chef des podz) : le logo d'Atala et sa légende sont remplacés par le logo de Calyra et « l'appli Calyra » ; rien d'autre ne change.",
  "slides": [
   {
    "type": "couverture",
@@ -71,7 +71,7 @@
    "type": "dodont",
    "do": [
     "images/objets/chaussures.png",
-    "atala",
+    "calyra",
     "images/objets/gourde.png"
    ],
    "dont": [
@@ -82,7 +82,7 @@
     "titre": "before",
     "do": [
      "15 min of\neasy warm-up",
-     "a plan from an\napp like atala",
+     "log meals in\nthe calyra app",
      "sips of water"
     ],
     "dont": [
@@ -94,7 +94,7 @@
     "titre": "avant",
     "do": [
      "échauffe-toi\n15 min",
-     "appli de coach\ncomme atala",
+     "tes repas dans\nl’appli calyra",
      "de l’eau\npar gorgées"
     ],
     "dont": [
@@ -106,7 +106,7 @@
     "titre": "vor dem lauf",
     "do": [
      "einlaufen,\n15 minuten",
-     "coach-app\nwie atala",
+     "essen in der\ncalyra-app",
      "etwas wasser"
     ],
     "dont": [
@@ -118,7 +118,7 @@
     "titre": "prima",
     "do": [
      "scalda\n15 minuti",
-     "app coach\ncome atala",
+     "i pasti\nnell’app calyra",
      "un po’ d’acqua"
     ],
     "dont": [
@@ -130,7 +130,7 @@
     "titre": "antes",
     "do": [
      "calienta\n15 minutos",
-     "app con coach\ncomo atala",
+     "tus comidas en\nla app calyra",
      "agua a sorbos"
     ],
     "dont": [
@@ -142,7 +142,7 @@
     "titre": "előtte",
     "do": [
      "bemelegítés\n15 percig",
-     "edzős app,\nmint az atala",
+     "a calyra\nalkalmazásban",
      "pár korty víz"
     ],
     "dont": [
@@ -154,7 +154,7 @@
     "titre": "înainte",
     "do": [
      "15 min\nde încălzire",
-     "aplicație de\ncoach ca atala",
+     "aplicația\ncalyra",
      "apă\nîn înghițituri"
     ],
     "dont": [
@@ -166,7 +166,7 @@
     "titre": "önce",
     "do": [
      "15 dakika\nhafif ısınma",
-     "atala gibi\nkoç uygulaması",
+     "calyra\nuygulaması",
      "yudum yudum su"
     ],
     "dont": [
@@ -178,7 +178,7 @@
     "titre": "πριν",
     "do": [
      "ζέσταμα\n15 λεπτών",
-     "εφαρμογή coach\nσαν το atala",
+     "η εφαρμογή\ncalyra",
      "νερό\nσε γουλιές"
     ],
     "dont": [

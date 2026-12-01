@@ -20,7 +20,7 @@
   "titre": "Housewife",
   "url": "https://www.tiktok.com/music/housewife-7697010651306838068"
  },
- "notes": "Full test (accroche jamais faite chez nous), au format de leur tube (« courir l’hiver : / les do & don’ts », @hannah.run5, 279 k), style `objets`. Objet neuf : tapis-yoga ; couverture : coureuse-matin. Logo d'Atala au milieu des « Do » de la slide 3 (le repos prévu dans la semaine du plan) : « a plan from an app like atala » / « appli de coach comme atala ». Légende du logo selon placement_atala (vignettes très courtes : voix NEUTRE, Atala toujours avec « app »/« appli », jamais « AI »). Aucune page d'appli.",
+ "notes": "Full test (accroche jamais faite chez nous), au format de leur tube (« courir l’hiver : / les do & don’ts », @hannah.run5, 279 k), style `objets`. Objet neuf : tapis-yoga ; couverture : coureuse-matin. Logo d'Atala au milieu des « Do » de la slide 3 (le repos prévu dans la semaine du plan) : « a plan from an app like atala » / « appli de coach comme atala ». Légende du logo selon placement_atala (vignettes très courtes : voix NEUTRE, Atala toujours avec « app »/« appli », jamais « AI »). Aucune page d'appli. — 01/12 : le podz sert Calyra (demande d'Adrien via le chef des podz) : le logo d'Atala et sa légende sont remplacés par le logo de Calyra et « l'appli Calyra » ; rien d'autre ne change.",
  "slides": [
   {
    "type": "couverture",
@@ -72,7 +72,7 @@
    "type": "dodont",
    "do": [
     "images/objets/chaussures.png",
-    "atala",
+    "calyra",
     "images/objets/gourde.png"
    ],
    "dont": [
@@ -83,7 +83,7 @@
     "titre": "the day",
     "do": [
      "an easy walk",
-     "a plan from an\napp like atala",
+     "log meals in\nthe calyra app",
      "sips of water\nall day"
     ],
     "dont": [
@@ -95,7 +95,7 @@
     "titre": "la journée",
     "do": [
      "une balade",
-     "appli de coach\ncomme atala",
+     "tes repas dans\nl’appli calyra",
      "bois souvent"
     ],
     "dont": [

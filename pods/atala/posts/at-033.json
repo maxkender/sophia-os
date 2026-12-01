@@ -33,7 +33,7 @@
   "titre": "Run Boy Run - Instrumental",
   "url": "https://www.tiktok.com/music/run-boy-run-instrumental-6929219807355078657"
  },
- "notes": "Preuve : « winter running / excuses » de @katrina.run (28 k vues, 07/11) : leur sujet (tenir l'hiver) au format do & don'ts de leur tube, style `objets`. Aucun objet neuf ; couverture : coureuse-hiver. Logo d'Atala au milieu des « Do » de la slide 2 (il sait déjà quoi courir le lendemain). Légende du logo selon placement_atala (vignettes très courtes : voix NEUTRE, Atala toujours avec le mot pour « appli », jamais « AI »). Aucune page d'appli. Livré dans les 9 langues du label.",
+ "notes": "Preuve : « winter running / excuses » de @katrina.run (28 k vues, 07/11) : leur sujet (tenir l'hiver) au format do & don'ts de leur tube, style `objets`. Aucun objet neuf ; couverture : coureuse-hiver. Logo d'Atala au milieu des « Do » de la slide 2 (il sait déjà quoi courir le lendemain). Légende du logo selon placement_atala (vignettes très courtes : voix NEUTRE, Atala toujours avec le mot pour « appli », jamais « AI »). Aucune page d'appli. Livré dans les 9 langues du label. — 01/12 : le podz sert Calyra (demande d'Adrien via le chef des podz) : le logo d'Atala et sa légende sont remplacés par le logo de Calyra et « l'appli Calyra » ; rien d'autre ne change.",
  "slides": [
   {
    "type": "couverture",
@@ -70,7 +70,7 @@
    "type": "dodont",
    "do": [
     "images/objets/tenue.png",
-    "atala",
+    "calyra",
     "images/objets/reveil.png"
    ],
    "dont": [
@@ -81,7 +81,7 @@
     "titre": "the night before",
     "do": [
      "kit by\nthe bed",
-     "a plan on an\napp like atala",
+     "log meals in\nthe calyra app",
      "alarm across\nthe room"
     ],
     "dont": [
@@ -93,7 +93,7 @@
     "titre": "la veille",
     "do": [
      "ta tenue\nprès du lit",
-     "appli de coach\ncomme atala",
+     "tes repas dans\nl’appli calyra",
      "le réveil loin\ndu lit"
     ],
     "dont": [
@@ -105,7 +105,7 @@
     "titre": "am vorabend",
     "do": [
      "sachen\nneben dem bett",
-     "coach-app\nwie atala",
+     "essen in der\ncalyra-app",
      "wecker weit\nweg vom bett"
     ],
     "dont": [
@@ -117,7 +117,7 @@
     "titre": "la sera prima",
     "do": [
      "vestiti\nsul comodino",
-     "app coach\ncome atala",
+     "i pasti\nnell’app calyra",
      "sveglia\nfuori portata"
     ],
     "dont": [
@@ -129,7 +129,7 @@
     "titre": "la noche antes",
     "do": [
      "ropa junto\na la cama",
-     "app con coach\ncomo atala",
+     "tus comidas en\nla app calyra",
      "alarma lejos\nde la cama"
     ],
     "dont": [
@@ -141,7 +141,7 @@
     "titre": "előző este",
     "do": [
      "ruha\naz ágy mellett",
-     "edzős app,\nmint az atala",
+     "a calyra\nalkalmazásban",
      "ébresztő\na szoba végén"
     ],
     "dont": [
@@ -153,7 +153,7 @@
     "titre": "seara dinainte",
     "do": [
      "hainele\nlângă pat",
-     "aplicație de\ncoach ca atala",
+     "aplicația\ncalyra",
      "alarma\ndeparte de pat"
     ],
     "dont": [
@@ -165,7 +165,7 @@
     "titre": "önceki akşam",
     "do": [
      "kıyafet\nyatak başında",
-     "atala gibi\nkoç uygulaması",
+     "calyra\nuygulaması",
      "uzakta\nbir alarm"
     ],
     "dont": [
@@ -177,7 +177,7 @@
     "titre": "το βράδυ πριν",
     "do": [
      "ρούχα\nστο κομοδίνο",
-     "εφαρμογή coach\nσαν το atala",
+     "η εφαρμογή\ncalyra",
      "ξυπνητήρι\nστην άλλη άκρη"
     ],
     "dont": [

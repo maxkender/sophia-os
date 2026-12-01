@@ -4,7 +4,7 @@
 
 import { readFileSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
-import type { Zone } from "./slides.ts";
+import type { TexteCalyra, Zone } from "./slides.ts";
 
 export const POD = "remakes_louaannee";
 /**
@@ -73,6 +73,16 @@ export type SlideOriginale = {
   texte_overlay: string;
   /** La description anglaise de l'image propre pour la banque (3 mots au moins, 300 caractères au plus). */
   legende_banque: string;
+  /**
+   * La slide Calyra (Adrien, 01/12 : « il faut rajouter la slide sur calyra du coup, genre la dernière slide ») :
+   * TOUJOURS la dernière, une seule. Son image est faite par le podz : une photo de plat propre et la VRAIE
+   * capture de Calyra (zone `calyra`, libellés anglais dans `carte`), sans aucun texte. Son `texte_overlay`
+   * reste SANS appli (une phrase pont : « bonus: track what you eat too ») : l'OS la réécrit en entier avec
+   * la pub Calyra, dans chaque langue. Sa référence est sa propre image.
+   */
+  slide_app?: boolean;
+  /** Les libellés anglais de la capture de Calyra (slide_app). */
+  carte?: TexteCalyra;
   /** L'image propre dans la banque du label (`npm run banque -- <id> --envoyer` l'écrit). */
   media_id?: string | null;
   /** Sa slide d'origine, son texte dessus (medias/pods/<pod>/references/<id>/<n>.jpg) : le modèle du créateur. */

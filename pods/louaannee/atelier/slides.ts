@@ -1077,7 +1077,10 @@ export async function rendreSlide(post: Pick<Post, "id" | "slides">, s: Slide, l
       await remplacer(ctx, z.box, z.src);
       continue;
     }
-    if (mode !== "langue" && z.type === "calyra") throw new Error(`${ou} : pas de slide Calyra dans un original (l'OS place Calyra lui-même)`);
+    // La slide d'appli d'un original (`slide_app`) : la vraie capture de Calyra, libellés anglais (`carte` de la slide), sans aucun texte.
+    if (mode !== "langue" && z.type === "calyra" && !carteComplete(s.carte as TexteCalyra | undefined)) {
+      throw new Error(`${ou} : la capture de Calyra d'un original demande ses libellés anglais (\`carte\` de la slide)`);
+    }
     // La référence garde ses textes (legende, titre, texte) : le créateur y voit où les poser.
     if (mode === "reference" && AVEC_TEXTE.has(z.type)) continue;
     const methode: Effacement = z.efface ?? (z.type === "texte" || z.type === "efface" || z.type === "calyra" ? "rangs" : "masque");
@@ -1087,11 +1090,12 @@ export async function rendreSlide(post: Pick<Post, "id" | "slides">, s: Slide, l
     else if (Array.isArray(methode)) rapiecer(ctx, src, z.box, methode);
     else if (methode === "police") throw new Error(`${ou} : l'effacement « police » ne sert qu'aux zones \`tiktok\``);
     if (z.type === "masque" || z.type === "efface") continue;
-    // L'image propre : son texte effacé, rien de réécrit (l'OS traduit et le créateur pose le texte).
-    if (mode === "propre") continue;
+    // L'image propre : son texte effacé, rien de réécrit (l'OS traduit et le créateur pose le texte) ; la capture de Calyra se pose.
+    if (mode === "propre" && z.type !== "calyra") continue;
     if (z.type === "calyra") {
-      if (!carteComplete(t.carte)) throw new Error(`${ou} : la capture de Calyra sans ses libellés (carte)`);
-      await caseCalyra(ctx, z.box, t.carte!, z.rotation ?? 0);
+      const carte = mode === "langue" ? t.carte : (s.carte as TexteCalyra);
+      if (!carteComplete(carte)) throw new Error(`${ou} : la capture de Calyra sans ses libellés (carte)`);
+      await caseCalyra(ctx, z.box, carte!, z.rotation ?? 0);
       continue;
     }
     let texte = t[z.id];

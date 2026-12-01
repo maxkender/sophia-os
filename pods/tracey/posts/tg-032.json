@@ -1,730 +1,613 @@
 {
- "id": "tg-032",
- "type_bleo": "full_test",
- "titre": {
-  "en": "10/10 hobbies for adhd brains that need a reset",
-  "bg": "10/10 хобита за адхд мозъци, които имат нужда от рестарт",
-  "cs": "10/10 koníčků pro adhd mozek, který potřebuje restart",
-  "de": "10/10 hobbys für adhs-köpfe, die einen reset brauchen",
-  "el": "10/10 χόμπι για μυαλά με ΔΕΠΥ που χρειάζονται reset",
-  "es-419": "10/10 hobbies para cerebros con tdah que necesitan un reset",
-  "fr": "10/10 loisirs pour les tdah qui ont besoin de souffler",
-  "hu": "10/10 hobbi adhd-s agyaknak, amik újraindítást kérnek",
-  "it": "10/10 hobby per cervelli adhd che hanno bisogno di un reset",
-  "lv": "10/10 hobiji adhd smadzenēm, kam vajag restartu",
-  "pt-BR": "10/10 hobbies pra cérebros com tdah que precisam de um reset",
-  "ro": "10/10 hobby-uri pentru creiere cu adhd care au nevoie de reset",
-  "sr": "10/10 hobija za adhd mozak kome treba reset",
-  "tr": "10/10 sıfırlanmaya ihtiyacı olan dehb'li beyinlere hobiler"
- },
- "legendes": {
-  "en": "#adhd #hobbies #reset #focus #brain",
-  "bg": "#адхд #хобита #рестарт #фокус #мозък",
-  "cs": "#adhd #konicky #restart #fokus #mozek",
-  "de": "#adhs #hobbys #reset #fokus #gehirn",
-  "el": "#δεπυ #χόμπι #reset #συγκέντρωση #εγκέφαλος",
-  "es-419": "#tdah #hobbies #reset #enfoque #cerebro",
-  "fr": "#tdah #loisirs #reset #concentration #cerveau",
-  "hu": "#adhd #hobbi #reset #fókusz #agy",
-  "it": "#adhd #hobby #reset #concentrazione #cervello",
-  "lv": "#adhd #hobiji #restarts #fokuss #smadzenes",
-  "pt-BR": "#tdah #hobbies #reset #foco #cerebro",
-  "ro": "#adhd #hobbyuri #reset #focus #creier",
-  "sr": "#adhd #hobi #reset #fokus #mozak",
-  "tr": "#dehb #hobi #reset #odak #beyin"
- },
- "musique": {
-  "titre": "original sound",
-  "url": "https://www.tiktok.com/music/original-sound-7695559841083427592"
- },
- "notes": "Full test (pas de post source) : « 10/10 hobbies for adhd brains that need a reset », une accroche jamais faite chez nous, au format « 10/10 … if you have adhd » de @traceygreen589 (sa famille à 705 k, 532 k, 169 k). Couverture : une IRM neuve, propre à ce post (irm-032). Slide Atala sur une photo de course de la banque (4b88f93a), slide Artura sur un tableau ou un musée de la banque (bd2a0116), cta B pour les deux. Les autres loisirs en Seedream.",
- "banque": {
-  "images/banque/c-chemin-dore.jpg": "4b88f93a-47ba-4eed-a9c2-4ece5c47eb9b",
-  "images/banque/a-sculpture-sombre.jpg": "bd2a0116-92fb-494d-bb6c-2e9834ada782"
- },
- "slides": [
-  {
-   "type": "couverture",
-   "photo": "images/photos/irm-032.jpg",
-   "en": {
-    "titre": "10/10 hobbies for adhd brains\nthat need a reset",
-    "note": "(neuroscience backed)"
-   },
-   "bg": {
-    "titre": "10/10 хобита за адхд мозъци,\nкоито искат рестарт",
-    "note": "(подкрепено от невронауката)"
-   },
-   "cs": {
-    "titre": "10/10 koníčků pro adhd mozek,\nkterý potřebuje restart",
-    "note": "(podloženo neurovědou)"
-   },
-   "de": {
-    "titre": "10/10 hobbys für adhs-köpfe,\ndie einen reset brauchen",
-    "note": "(neurowissenschaftlich belegt)"
-   },
-   "el": {
-    "titre": "10/10 χόμπι για μυαλά με\nΔΕΠΥ που θέλουν reset",
-    "note": "(με βάση τη νευροεπιστήμη)"
-   },
-   "es-419": {
-    "titre": "10/10 hobbies para cerebros\ncon tdah que necesitan reset",
-    "note": "(respaldado por la neurociencia)"
-   },
-   "fr": {
-    "titre": "10/10 loisirs pour les tdah\nqui ont besoin de souffler",
-    "note": "(selon les neurosciences)"
-   },
-   "hu": {
-    "titre": "10/10 hobbi adhd-s agyaknak,\namik újraindítást kérnek",
-    "note": "(idegtudományi alapon)"
-   },
-   "it": {
-    "titre": "10/10 hobby per cervelli adhd\nche hanno bisogno di un reset",
-    "note": "(basato sulle neuroscienze)"
-   },
-   "lv": {
-    "titre": "10/10 hobiji adhd smadzenēm,\nkam vajag restartu",
-    "note": "(balstīts neirozinātnē)"
-   },
-   "pt-BR": {
-    "titre": "10/10 hobbies pra cérebros com\ntdah que precisam de reset",
-    "note": "(baseado em neurociência)"
-   },
-   "ro": {
-    "titre": "10/10 hobby-uri pentru creiere\ncu adhd care au nevoie de reset",
-    "note": "(susținut de neuroștiință)"
-   },
-   "sr": {
-    "titre": "10/10 hobija za adhd mozak\nkome treba reset",
-    "note": "(potvrđeno neuronaukom)"
-   },
-   "tr": {
-    "titre": "10/10 sıfırlanmaya ihtiyacı\nolan dehb'li beyinlere hobiler",
-    "note": "(nörobilim destekli)"
-   }
+  "id": "tg-032",
+  "type_bleo": "full_test",
+  "titre": {
+    "en": "10/10 hobbies for adhd brains that need a reset",
+    "bg": "10/10 хобита за адхд мозъци, които имат нужда от рестарт",
+    "cs": "10/10 koníčků pro adhd mozek, který potřebuje restart",
+    "de": "10/10 hobbys für adhs-köpfe, die einen reset brauchen",
+    "el": "10/10 χόμπι για μυαλά με ΔΕΠΥ που χρειάζονται reset",
+    "es-419": "10/10 hobbies para cerebros con tdah que necesitan un reset",
+    "fr": "10/10 loisirs pour les tdah qui ont besoin de souffler",
+    "hu": "10/10 hobbi adhd-s agyaknak, amik újraindítást kérnek",
+    "it": "10/10 hobby per cervelli adhd che hanno bisogno di un reset",
+    "lv": "10/10 hobiji adhd smadzenēm, kam vajag restartu",
+    "pt-BR": "10/10 hobbies pra cérebros com tdah que precisam de um reset",
+    "ro": "10/10 hobby-uri pentru creiere cu adhd care au nevoie de reset",
+    "sr": "10/10 hobija za adhd mozak kome treba reset",
+    "tr": "10/10 sıfırlanmaya ihtiyacı olan dehb'li beyinlere hobiler"
   },
-  {
-   "type": "loisir",
-   "photo": "images/photos/muffins.jpg",
-   "cadrage": {
-    "y": 0.5
-   },
-   "en": {
-    "nom": "baking muffins",
-    "accroche": "mix, _pour_, wait, _eat_",
-    "colonne": [
-     "the steps are short and clear, and 20 minutes later you have proof you did something"
-    ],
-    "chute": "one easy recipe you can do from memory"
-   },
-   "bg": {
-    "nom": "печене на мъфини",
-    "accroche": "бъркаш, _сипваш_, чакаш, _ядеш_",
-    "colonne": [
-     "стъпките са кратки и ясни, а след 20 минути имаш доказателство, че си свършил нещо"
-    ],
-    "chute": "една лесна рецепта, която знаеш наизуст"
-   },
-   "cs": {
-    "nom": "pečení muffinů",
-    "accroche": "zamíchej, _nalij_, počkej, _sněz_",
-    "colonne": [
-     "kroky jsou krátké a jasné a za 20 minut máš důkaz, že jsi něco udělal"
-    ],
-    "chute": "jeden snadný recept, který umíš zpaměti"
-   },
-   "de": {
-    "nom": "muffins backen",
-    "accroche": "mischen, _füllen_, warten, _essen_",
-    "colonne": [
-     "die schritte sind kurz und klar, und 20 minuten später hast du den beweis, dass du etwas geschafft hast"
-    ],
-    "chute": "ein einfaches rezept, das du auswendig kannst"
-   },
-   "el": {
-    "nom": "μάφινς",
-    "accroche": "ανακάτεμα, _σερβίρισμα_, αναμονή, _φαγητό_",
-    "colonne": [
-     "τα βήματα είναι σύντομα και καθαρά, και σε 20 λεπτά έχεις την απόδειξη ότι έκανες κάτι"
-    ],
-    "chute": "μια εύκολη συνταγή που ξέρεις απέξω"
-   },
-   "es-419": {
-    "nom": "hacer muffins",
-    "accroche": "mezclar, _servir_, esperar, _comer_",
-    "colonne": [
-     "los pasos son cortos y claros, y 20 minutos después tienes la prueba de que hiciste algo"
-    ],
-    "chute": "una receta fácil que sepas de memoria"
-   },
-   "fr": {
-    "nom": "faire des muffins",
-    "accroche": "mélanger, _verser_, attendre, _manger_",
-    "colonne": [
-     "les étapes sont courtes et claires, et 20 minutes plus tard tu as la preuve que tu as fait quelque chose"
-    ],
-    "chute": "une recette facile que tu connais par cœur"
-   },
-   "hu": {
-    "nom": "muffinsütés",
-    "accroche": "keverd, _öntsd_, várj, _edd_",
-    "colonne": [
-     "a lépések rövidek és világosak, 20 perc múlva pedig bizonyítékod van, hogy csináltál valamit"
-    ],
-    "chute": "egy egyszerű recept, amit fejből tudsz"
-   },
-   "it": {
-    "nom": "fare i muffin",
-    "accroche": "mescola, _versa_, aspetta, _mangia_",
-    "colonne": [
-     "i passaggi sono brevi e chiari, e 20 minuti dopo hai la prova di aver fatto qualcosa"
-    ],
-    "chute": "una ricetta facile che sai a memoria"
-   },
-   "lv": {
-    "nom": "kēksiņu cepšana",
-    "accroche": "samaisi, _ielej_, gaidi, _ēd_",
-    "colonne": [
-     "soļi ir īsi un skaidri, un pēc 20 minūtēm tev ir pierādījums, ka kaut ko izdarīji"
-    ],
-    "chute": "viena viegla recepte, ko zini no galvas"
-   },
-   "pt-BR": {
-    "nom": "fazer muffins",
-    "accroche": "mistura, _despeja_, espera, _come_",
-    "colonne": [
-     "os passos são curtos e claros, e em 20 minutos você tem a prova de que fez algo"
-    ],
-    "chute": "uma receita fácil que você sabe de cor"
-   },
-   "ro": {
-    "nom": "brioșe la cuptor",
-    "accroche": "amesteci, _torni_, aștepți, _mănânci_",
-    "colonne": [
-     "pașii sunt scurți și clari, iar după 20 de minute ai dovada că ai făcut ceva"
-    ],
-    "chute": "o rețetă simplă pe care o știi pe de rost"
-   },
-   "sr": {
-    "nom": "pečenje mafina",
-    "accroche": "umuti, _sipaj_, sačekaj, _jedi_",
-    "colonne": [
-     "koraci su kratki i jasni, a za 20 minuta imaš dokaz da si nešto uradio"
-    ],
-    "chute": "jedan lak recept koji znaš napamet"
-   },
-   "tr": {
-    "nom": "muffin pişirmek",
-    "accroche": "karıştır, _dök_, bekle, _ye_",
-    "colonne": [
-     "adımlar kısa ve net, 20 dakika sonra bir şey yaptığının kanıtı elinde"
-    ],
-    "chute": "ezbere yapabileceğin kolay bir tarif"
-   }
+  "legendes": {
+    "en": "#adhd #hobbies #reset #focus #brain",
+    "bg": "#адхд #хобита #рестарт #фокус #мозък",
+    "cs": "#adhd #konicky #restart #fokus #mozek",
+    "de": "#adhs #hobbys #reset #fokus #gehirn",
+    "el": "#δεπυ #χόμπι #reset #συγκέντρωση #εγκέφαλος",
+    "es-419": "#tdah #hobbies #reset #enfoque #cerebro",
+    "fr": "#tdah #loisirs #reset #concentration #cerveau",
+    "hu": "#adhd #hobbi #reset #fókusz #agy",
+    "it": "#adhd #hobby #reset #concentrazione #cervello",
+    "lv": "#adhd #hobiji #restarts #fokuss #smadzenes",
+    "pt-BR": "#tdah #hobbies #reset #foco #cerebro",
+    "ro": "#adhd #hobbyuri #reset #focus #creier",
+    "sr": "#adhd #hobi #reset #fokus #mozak",
+    "tr": "#dehb #hobi #reset #odak #beyin"
   },
-  {
-   "type": "atala",
-   "photo": "images/banque/c-chemin-dore.jpg",
-   "cadrage": {
-    "y": 0.6
-   },
-   "en": {
-    "nom": "a golden hour run",
-    "accroche": "the light does _half the work_",
-    "colonne": [
-     "a run at sunset resets a busy day, and a weekly plan keeps the habit going",
-     "_pro tip_: atala builds my runs around my goal and adjusts them every week"
-    ],
-    "chute": "go 30 minutes before sunset"
-   },
-   "bg": {
-    "nom": "бягане в златния час",
-    "accroche": "светлината върши _половината работа_",
-    "colonne": [
-     "бягане по залез рестартира натоварения ден, а седмичният план поддържа навика",
-     "_съвет_: atala нагласява бяганията ми около целта ми и ги променя всяка седмица"
-    ],
-    "chute": "тръгни 30 минути преди залеза"
-   },
-   "cs": {
-    "nom": "běh za zlaté hodinky",
-    "accroche": "světlo udělá _půlku práce_",
-    "colonne": [
-     "běh při západu slunce restartuje rušný den a týdenní plán udrží zvyk",
-     "_tip_: aplikace atala staví moje běhy podle mého cíle a každý týden je upravuje"
-    ],
-    "chute": "vyraž 30 minut před západem slunce"
-   },
-   "de": {
-    "nom": "ein lauf zur goldenen stunde",
-    "accroche": "das licht macht _die halbe arbeit_",
-    "colonne": [
-     "ein lauf bei sonnenuntergang setzt einen vollen tag zurück, und ein wochenplan hält die gewohnheit am laufen",
-     "_pro tipp_: atala baut meine läufe um mein ziel herum und passt sie jede woche an"
-    ],
-    "chute": "geh 30 minuten vor sonnenuntergang los"
-   },
-   "el": {
-    "nom": "τρέξιμο στη χρυσή ώρα",
-    "accroche": "το φως κάνει _τη μισή δουλειά_",
-    "colonne": [
-     "ένα τρέξιμο στο ηλιοβασίλεμα κάνει reset σε μια βαριά μέρα, και ένα πλάνο κρατά τη συνήθεια",
-     "_μικρό tip_: το atala χτίζει τα τρεξίματά μου γύρω από τον στόχο μου και τα προσαρμόζει κάθε εβδομάδα"
-    ],
-    "chute": "βγες 30 λεπτά πριν τη δύση"
-   },
-   "es-419": {
-    "nom": "correr en la hora dorada",
-    "accroche": "la luz hace _la mitad del trabajo_",
-    "colonne": [
-     "correr al atardecer resetea un día pesado, y un plan semanal mantiene el hábito",
-     "_tip extra_: atala arma mis carreras según mi meta y las ajusta cada semana"
-    ],
-    "chute": "sal 30 minutos antes del atardecer"
-   },
-   "fr": {
-    "nom": "courir à l'heure dorée",
-    "accroche": "la lumière fait _la moitié du travail_",
-    "colonne": [
-     "une sortie au coucher du soleil remet une journée chargée à zéro, et un plan garde l'habitude",
-     "_petite astuce_: atala construit mes sorties autour de mon objectif et les ajuste chaque semaine"
-    ],
-    "chute": "va courir 30 minutes avant le coucher du soleil"
-   },
-   "hu": {
-    "nom": "futás aranyórában",
-    "accroche": "a fény _elvégzi a munka felét_",
-    "colonne": [
-     "egy naplementei futás újraindítja a pörgős napot, a heti terv pedig életben tartja a szokást",
-     "_pro tip_: az atala a célomhoz igazítja a futásaimat, és minden héten finomít rajtuk"
-    ],
-    "chute": "menj 30 perccel napnyugta előtt"
-   },
-   "it": {
-    "nom": "correre all'ora d'oro",
-    "accroche": "la luce fa _metà del lavoro_",
-    "colonne": [
-     "una corsa al tramonto resetta una giornata pesante, e un piano settimanale tiene viva l'abitudine",
-     "_piccolo consiglio_: atala costruisce le mie corse intorno al mio obiettivo e le adatta ogni settimana"
-    ],
-    "chute": "esci 30 minuti prima del tramonto"
-   },
-   "lv": {
-    "nom": "skrējiens zelta stundā",
-    "accroche": "gaisma izdara _pusi darba_",
-    "colonne": [
-     "skrējiens saulrietā restartē aizņemtu dienu, un nedēļas plāns notur ieradumu",
-     "_padoms_: lietotne atala veido manus skrējienus pēc mana mērķa un katru nedēļu tos pielāgo"
-    ],
-    "chute": "ej 30 minūtes pirms saulrieta"
-   },
-   "pt-BR": {
-    "nom": "correr na hora dourada",
-    "accroche": "a luz faz _metade do trabalho_",
-    "colonne": [
-     "uma corrida no pôr do sol reseta um dia corrido, e um plano semanal mantém o hábito",
-     "_dica_: o atala monta minhas corridas em torno do meu objetivo e ajusta toda semana"
-    ],
-    "chute": "saia 30 minutos antes do pôr do sol"
-   },
-   "ro": {
-    "nom": "alergat la apus",
-    "accroche": "lumina face _jumătate din treabă_",
-    "colonne": [
-     "o alergare la apus resetează o zi plină, iar un plan săptămânal ține obiceiul în viață",
-     "_sfat_: aplicația atala îmi construiește alergările după obiectivul meu și le ajustează în fiecare săptămână"
-    ],
-    "chute": "pornește cu 30 de minute înainte de apus"
-   },
-   "sr": {
-    "nom": "trčanje u zlatni sat",
-    "accroche": "svetlo uradi _pola posla_",
-    "colonne": [
-     "trčanje u sumrak resetuje naporan dan, a nedeljni plan održava naviku",
-     "_pro tip_: atala pravi moja trčanja prema mom cilju i prilagođava ih svake nedelje"
-    ],
-    "chute": "izađi 30 minuta pre zalaska"
-   },
-   "tr": {
-    "nom": "altın saatte koşu",
-    "accroche": "işin _yarısını_ _ışık_ yapar",
-    "colonne": [
-     "gün batımında bir koşu yoğun bir günü sıfırlar, haftalık bir plan da alışkanlığı sürdürür",
-     "_ipucu_: atala uygulaması koşularımı hedefime göre kuruyor ve her hafta ayarlıyor"
-    ],
-    "chute": "gün batımından 30 dakika önce çık"
-   }
+  "musique": {
+    "titre": "original sound",
+    "url": "https://www.tiktok.com/music/original-sound-7695559841083427592"
   },
-  {
-   "type": "loisir",
-   "photo": "images/photos/roller.jpg",
-   "cadrage": {
-    "y": 0.5
-   },
-   "en": {
-    "nom": "rollerblading",
-    "accroche": "you _can't_ think about _anything else_",
-    "colonne": [
-     "balancing and gliding take all your focus, and the wind does the rest"
-    ],
-    "chute": "rent skates on a flat promenade"
-   },
-   "bg": {
-    "nom": "каране на ролери",
-    "accroche": "_не можеш_ да мислиш за _нищо друго_",
-    "colonne": [
-     "балансът и плъзгането искат целия ти фокус, а вятърът прави останалото"
-    ],
-    "chute": "наеми ролери на равна алея"
-   },
-   "cs": {
-    "nom": "inline bruslení",
-    "accroche": "_nemůžeš_ myslet na _nic jiného_",
-    "colonne": [
-     "rovnováha a klouzání si vezmou všechno tvé soustředění a zbytek udělá vítr"
-    ],
-    "chute": "půjč si brusle na rovné promenádě"
-   },
-   "de": {
-    "nom": "inlineskaten",
-    "accroche": "du _kannst_ an _nichts anderes_ denken",
-    "colonne": [
-     "balance halten und gleiten brauchen deinen ganzen fokus, und der wind macht den rest"
-    ],
-    "chute": "leih dir skates auf einer flachen promenade"
-   },
-   "el": {
-    "nom": "πατίνια",
-    "accroche": "δεν μπορείς να σκεφτείς _τίποτα άλλο_",
-    "colonne": [
-     "η ισορροπία και το γλίστρημα παίρνουν όλη σου την προσοχή, ο αέρας κάνει τα υπόλοιπα"
-    ],
-    "chute": "νοίκιασε πατίνια σε έναν επίπεδο πεζόδρομο"
-   },
-   "es-419": {
-    "nom": "patinar en línea",
-    "accroche": "no puedes pensar _en nada más_",
-    "colonne": [
-     "mantener el equilibrio y deslizarte se lleva todo tu enfoque, y el viento hace el resto"
-    ],
-    "chute": "renta patines en un malecón plano"
-   },
-   "fr": {
-    "nom": "le roller",
-    "accroche": "impossible de penser _à autre chose_",
-    "colonne": [
-     "garder l'équilibre et glisser prend toute ta concentration, le vent fait le reste"
-    ],
-    "chute": "loue des rollers sur une promenade plate"
-   },
-   "hu": {
-    "nom": "görkorcsolya",
-    "accroche": "_nem tudsz_ másra _gondolni_",
-    "colonne": [
-     "az egyensúly és a siklás minden figyelmet elvisz, a többit elvégzi a szél"
-    ],
-    "chute": "bérelj korit egy sík sétányon"
-   },
-   "it": {
-    "nom": "pattini in linea",
-    "accroche": "non riesci a pensare _a nient'altro_",
-    "colonne": [
-     "stare in equilibrio e scivolare prende tutta la tua attenzione, il vento fa il resto"
-    ],
-    "chute": "noleggia i pattini su un lungomare piatto"
-   },
-   "lv": {
-    "nom": "skrituļslidošana",
-    "accroche": "tu _nevari_ domāt par _neko citu_",
-    "colonne": [
-     "līdzsvars un slīdēšana prasa visu tavu fokusu, un pārējo izdara vējš"
-    ],
-    "chute": "noīrē slidas uz līdzenas promenādes"
-   },
-   "pt-BR": {
-    "nom": "patins",
-    "accroche": "você _não consegue_ pensar em _mais nada_",
-    "colonne": [
-     "equilíbrio e deslize levam todo o foco, e o vento faz o resto"
-    ],
-    "chute": "alugue patins num calçadão plano"
-   },
-   "ro": {
-    "nom": "role",
-    "accroche": "_nu poți_ să te gândești la _altceva_",
-    "colonne": [
-     "echilibrul și alunecarea îți cer tot focusul, iar vântul face restul"
-    ],
-    "chute": "închiriază role pe o faleză dreaptă"
-   },
-   "sr": {
-    "nom": "rolerisanje",
-    "accroche": "_ne možeš_ da misliš ni o _čemu drugom_",
-    "colonne": [
-     "balans i klizanje traže sav fokus, a vetar uradi ostalo"
-    ],
-    "chute": "iznajmi rolere na ravnom šetalištu"
-   },
-   "tr": {
-    "nom": "paten",
-    "accroche": "_başka hiçbir şey_ _düşünemezsin_",
-    "colonne": [
-     "denge ve kayma tüm odağını alır, gerisini rüzgar yapar"
-    ],
-    "chute": "düz bir sahil yolunda paten kirala"
-   }
+  "notes": "Full test (pas de post source) : « 10/10 hobbies for adhd brains that need a reset », une accroche jamais faite chez nous, au format « 10/10 … if you have adhd » de @traceygreen589 (sa famille à 705 k, 532 k, 169 k). Couverture : une IRM neuve, propre à ce post (irm-032). Slide Atala sur une photo de course de la banque (4b88f93a), slide Artura sur un tableau ou un musée de la banque (bd2a0116), cta B pour les deux. Les autres loisirs en Seedream. · 01/12 : la slide Atala devient une slide Calyra (#3, « a reset breakfast », photo de repas de la banque 04316bf9, cta Calyra B).",
+  "banque": {
+    "images/banque/a-sculpture-sombre.jpg": "bd2a0116-92fb-494d-bb6c-2e9834ada782",
+    "images/banque/repas-032.jpg": "04316bf9-723f-489a-96dd-959bb20a0b18"
   },
-  {
-   "type": "artura",
-   "photo": "images/banque/a-sculpture-sombre.jpg",
-   "cadrage": {
-    "y": 0.5
-   },
-   "en": {
-    "nom": "one statue in the dark",
-    "accroche": "a _quiet room_ and _one shape_",
-    "colonne": [
-     "a calm gallery slows a racing mind down to the speed of your eyes",
-     "_pro tip_: artura gives me one painting a day and the story behind it, in a few minutes"
-    ],
-    "chute": "find the quietest room in the museum"
-   },
-   "bg": {
-    "nom": "една статуя в тъмното",
-    "accroche": "_тиха зала_ и _една форма_",
-    "colonne": [
-     "спокойната галерия забавя препускащия ум до скоростта на очите ти",
-     "_съвет_: artura ми дава по една картина на ден и историята зад нея, за няколко минути"
-    ],
-    "chute": "намери най-тихата зала в музея"
-   },
-   "cs": {
-    "nom": "jedna socha ve tmě",
-    "accroche": "_tichý sál_ a _jeden tvar_",
-    "colonne": [
-     "klidná galerie zpomalí rozběhnutou hlavu na rychlost tvých očí",
-     "_tip_: aplikace artura mi každý den dá jeden obraz a příběh za ním, za pár minut"
-    ],
-    "chute": "najdi nejtišší sál v muzeu"
-   },
-   "de": {
-    "nom": "eine statue im dunkeln",
-    "accroche": "ein _stiller raum_ und _eine form_",
-    "colonne": [
-     "eine ruhige galerie bremst einen rasenden kopf auf das tempo deiner augen",
-     "_pro tipp_: artura zeigt mir jeden tag ein gemälde und die geschichte dahinter, in ein paar minuten"
-    ],
-    "chute": "such den ruhigsten raum im museum"
-   },
-   "el": {
-    "nom": "ένα άγαλμα στο μισοσκόταδο",
-    "accroche": "μια _ήσυχη αίθουσα_ και _ένα σχήμα_",
-    "colonne": [
-     "μια ήρεμη γκαλερί κατεβάζει την ταχύτητα ενός μυαλού στον ρυθμό των ματιών σου",
-     "_μικρό tip_: το artura μου δίνει έναν πίνακα τη μέρα και την ιστορία του, σε λίγα λεπτά"
-    ],
-    "chute": "βρες την πιο ήσυχη αίθουσα του μουσείου"
-   },
-   "es-419": {
-    "nom": "una estatua en la penumbra",
-    "accroche": "una _sala tranquila_ y _una forma_",
-    "colonne": [
-     "una galería tranquila baja la velocidad de una mente acelerada al ritmo de tus ojos",
-     "_tip extra_: artura me da una pintura al día y la historia detrás, en pocos minutos"
-    ],
-    "chute": "busca la sala más tranquila del museo"
-   },
-   "fr": {
-    "nom": "une statue dans le noir",
-    "accroche": "une _salle calme_ et _une forme_",
-    "colonne": [
-     "une galerie calme ralentit un esprit qui s'emballe à la vitesse de tes yeux",
-     "_petite astuce_: artura me donne un tableau par jour et son histoire, en quelques minutes"
-    ],
-    "chute": "trouve la salle la plus calme du musée"
-   },
-   "hu": {
-    "nom": "egy szobor a sötétben",
-    "accroche": "egy _csendes terem_ és _egy forma_",
-    "colonne": [
-     "egy nyugodt galéria lelassítja a pörgő elmét a szemed tempójára",
-     "_pro tip_: az artura minden nap ad egy festményt és a mögötte lévő történetet, pár perc alatt"
-    ],
-    "chute": "keresd meg a múzeum legcsendesebb termét"
-   },
-   "it": {
-    "nom": "una statua nella penombra",
-    "accroche": "una _sala tranquilla_ e _una forma_",
-    "colonne": [
-     "una galleria tranquilla rallenta una mente in corsa alla velocità dei tuoi occhi",
-     "_piccolo consiglio_: artura mi dà un dipinto al giorno e la sua storia, in pochi minuti"
-    ],
-    "chute": "trova la sala più tranquilla del museo"
-   },
-   "lv": {
-    "nom": "viena statuja tumsā",
-    "accroche": "_klusa zāle_ un _viena forma_",
-    "colonne": [
-     "mierīga galerija palēnina skrejošu prātu līdz tavu acu ātrumam",
-     "_padoms_: lietotne artura man katru dienu dod vienu gleznu un tās stāstu, dažās minūtēs"
-    ],
-    "chute": "atrodi klusāko zāli muzejā"
-   },
-   "pt-BR": {
-    "nom": "uma estátua no escuro",
-    "accroche": "uma _sala quieta_ e _uma forma_",
-    "colonne": [
-     "uma galeria calma desacelera a mente até a velocidade dos seus olhos",
-     "_dica_: o artura me dá uma pintura por dia e a história por trás dela, em poucos minutos"
-    ],
-    "chute": "ache a sala mais silenciosa do museu"
-   },
-   "ro": {
-    "nom": "o statuie în întuneric",
-    "accroche": "o _sală liniștită_ și _o formă_",
-    "colonne": [
-     "o galerie calmă încetinește o minte agitată până la viteza ochilor tăi",
-     "_sfat_: aplicația artura îmi dă un tablou pe zi și povestea din spatele lui, în câteva minute"
-    ],
-    "chute": "caută cea mai liniștită sală din muzeu"
-   },
-   "sr": {
-    "nom": "jedna statua u mraku",
-    "accroche": "_mirna sala_ i _jedan oblik_",
-    "colonne": [
-     "mirna galerija uspori uzburkan um do brzine tvojih očiju",
-     "_pro tip_: artura mi daje jednu sliku dnevno i priču iza nje, za par minuta"
-    ],
-    "chute": "nađi najtišu salu u muzeju"
-   },
-   "tr": {
-    "nom": "karanlıkta tek bir heykel",
-    "accroche": "_sessiz bir oda_ ve _tek bir şekil_",
-    "colonne": [
-     "sakin bir galeri, koşan bir zihni gözlerinin hızına yavaşlatır",
-     "_ipucu_: artura uygulaması bana her gün bir tablo ve arkasındaki hikayeyi birkaç dakikada veriyor"
-    ],
-    "chute": "müzedeki en sessiz odayı bul"
-   }
-  },
-  {
-   "type": "loisir",
-   "photo": "images/photos/galets.jpg",
-   "cadrage": {
-    "y": 0.5
-   },
-   "en": {
-    "nom": "painting pebbles",
-    "accroche": "small, _colorful_ and _done in ten minutes_",
-    "colonne": [
-     "a tiny canvas means a quick finish, which is exactly what a tired brain needs"
-    ],
-    "chute": "collect a few flat stones on a walk"
-   },
-   "bg": {
-    "nom": "рисуване върху камъчета",
-    "accroche": "малко, _цветно_ и _готово за десет минути_",
-    "colonne": [
-     "мъничкото платно значи бърз край, точно каквото иска уморен мозък"
-    ],
-    "chute": "събери няколко плоски камъчета на разходка"
-   },
-   "cs": {
-    "nom": "malování oblázků",
-    "accroche": "malé, _barevné_ a _hotové za deset minut_",
-    "colonne": [
-     "malinké plátno znamená rychlý konec, přesně to, co unavený mozek potřebuje"
-    ],
-    "chute": "na procházce posbírej pár plochých kamínků"
-   },
-   "de": {
-    "nom": "steine bemalen",
-    "accroche": "klein, _bunt_ und _in zehn minuten fertig_",
-    "colonne": [
-     "eine winzige leinwand heißt schnell fertig, genau das, was ein müder kopf braucht"
-    ],
-    "chute": "sammel ein paar flache steine beim spaziergang"
-   },
-   "el": {
-    "nom": "ζωγραφική σε βότσαλα",
-    "accroche": "μικρό, _πολύχρωμο_ και _έτοιμο σε δέκα λεπτά_",
-    "colonne": [
-     "ένας μικρός καμβάς σημαίνει γρήγορο τέλος, ακριβώς ό,τι θέλει ένα κουρασμένο μυαλό"
-    ],
-    "chute": "μάζεψε μερικά πλακέ βότσαλα σε μια βόλτα"
-   },
-   "es-419": {
-    "nom": "pintar piedras",
-    "accroche": "pequeño, _colorido_ y _listo en diez minutos_",
-    "colonne": [
-     "un lienzo diminuto significa un final rápido, justo lo que necesita un cerebro cansado"
-    ],
-    "chute": "junta unas piedras planas en una caminata"
-   },
-   "fr": {
-    "nom": "peindre des galets",
-    "accroche": "petit, _coloré_ et _fini en dix minutes_",
-    "colonne": [
-     "une toute petite surface, c'est une fin rapide, exactement ce qu'il faut à un cerveau fatigué"
-    ],
-    "chute": "ramasse quelques galets plats en balade"
-   },
-   "hu": {
-    "nom": "kavicsfestés",
-    "accroche": "kicsi, _színes_ és _tíz perc alatt kész_",
-    "colonne": [
-     "egy apró vászon gyors befejezést jelent, és pont erre van szüksége a fáradt agynak"
-    ],
-    "chute": "gyűjts pár lapos követ egy séta alatt"
-   },
-   "it": {
-    "nom": "dipingere sassi",
-    "accroche": "piccolo, _colorato_ e _finito in dieci minuti_",
-    "colonne": [
-     "una tela minuscola vuol dire una fine veloce, proprio quello che serve a un cervello stanco"
-    ],
-    "chute": "raccogli qualche sasso piatto in passeggiata"
-   },
-   "lv": {
-    "nom": "oļu apgleznošana",
-    "accroche": "mazi, _krāsaini_ un _gatavi desmit minūtēs_",
-    "colonne": [
-     "sīks audekls nozīmē ātras beigas, tieši to, kas vajag nogurušam prātam"
-    ],
-    "chute": "pastaigā salasi dažus plakanus akmentiņus"
-   },
-   "pt-BR": {
-    "nom": "pintar pedrinhas",
-    "accroche": "pequeno, _colorido_ e _pronto em dez minutos_",
-    "colonne": [
-     "uma tela minúscula significa terminar rápido, exatamente o que um cérebro cansado precisa"
-    ],
-    "chute": "pegue umas pedras lisas numa caminhada"
-   },
-   "ro": {
-    "nom": "pictat pe pietre",
-    "accroche": "mic, _colorat_ și _gata în zece minute_",
-    "colonne": [
-     "o pânză mică înseamnă un final rapid, exact ce îi trebuie unui creier obosit"
-    ],
-    "chute": "strânge câteva pietre plate la o plimbare"
-   },
-   "sr": {
-    "nom": "oslikavanje kamenčića",
-    "accroche": "malo, _šareno_ i _gotovo za deset minuta_",
-    "colonne": [
-     "sićušno platno znači brz kraj, a umornom mozgu baš to treba"
-    ],
-    "chute": "skupi par ravnih kamenčića u šetnji"
-   },
-   "tr": {
-    "nom": "çakıl taşı boyamak",
-    "accroche": "küçük, _renkli_ ve _on dakikada biter_",
-    "colonne": [
-     "minicik bir tuval hızlı bir bitiş demek, yorgun bir beynin tam ihtiyacı"
-    ],
-    "chute": "bir yürüyüşte birkaç yassı taş topla"
-   }
-  }
- ]
+  "slides": [
+    {
+      "type": "couverture",
+      "photo": "images/photos/irm-032.jpg",
+      "en": {
+        "titre": "10/10 hobbies for adhd brains\nthat need a reset",
+        "note": "(neuroscience backed)"
+      },
+      "bg": {
+        "titre": "10/10 хобита за адхд мозъци,\nкоито искат рестарт",
+        "note": "(подкрепено от невронауката)"
+      },
+      "cs": {
+        "titre": "10/10 koníčků pro adhd mozek,\nkterý potřebuje restart",
+        "note": "(podloženo neurovědou)"
+      },
+      "de": {
+        "titre": "10/10 hobbys für adhs-köpfe,\ndie einen reset brauchen",
+        "note": "(neurowissenschaftlich belegt)"
+      },
+      "el": {
+        "titre": "10/10 χόμπι για μυαλά με\nΔΕΠΥ που θέλουν reset",
+        "note": "(με βάση τη νευροεπιστήμη)"
+      },
+      "es-419": {
+        "titre": "10/10 hobbies para cerebros\ncon tdah que necesitan reset",
+        "note": "(respaldado por la neurociencia)"
+      },
+      "fr": {
+        "titre": "10/10 loisirs pour les tdah\nqui ont besoin de souffler",
+        "note": "(selon les neurosciences)"
+      },
+      "hu": {
+        "titre": "10/10 hobbi adhd-s agyaknak,\namik újraindítást kérnek",
+        "note": "(idegtudományi alapon)"
+      },
+      "it": {
+        "titre": "10/10 hobby per cervelli adhd\nche hanno bisogno di un reset",
+        "note": "(basato sulle neuroscienze)"
+      },
+      "lv": {
+        "titre": "10/10 hobiji adhd smadzenēm,\nkam vajag restartu",
+        "note": "(balstīts neirozinātnē)"
+      },
+      "pt-BR": {
+        "titre": "10/10 hobbies pra cérebros com\ntdah que precisam de reset",
+        "note": "(baseado em neurociência)"
+      },
+      "ro": {
+        "titre": "10/10 hobby-uri pentru creiere\ncu adhd care au nevoie de reset",
+        "note": "(susținut de neuroștiință)"
+      },
+      "sr": {
+        "titre": "10/10 hobija za adhd mozak\nkome treba reset",
+        "note": "(potvrđeno neuronaukom)"
+      },
+      "tr": {
+        "titre": "10/10 sıfırlanmaya ihtiyacı\nolan dehb'li beyinlere hobiler",
+        "note": "(nörobilim destekli)"
+      }
+    },
+    {
+      "type": "loisir",
+      "photo": "images/photos/muffins.jpg",
+      "cadrage": {
+        "y": 0.5
+      },
+      "en": {
+        "nom": "baking muffins",
+        "accroche": "mix, _pour_, wait, _eat_",
+        "colonne": [
+          "the steps are short and clear, and 20 minutes later you have proof you did something"
+        ],
+        "chute": "one easy recipe you can do from memory"
+      },
+      "bg": {
+        "nom": "печене на мъфини",
+        "accroche": "бъркаш, _сипваш_, чакаш, _ядеш_",
+        "colonne": [
+          "стъпките са кратки и ясни, а след 20 минути имаш доказателство, че си свършил нещо"
+        ],
+        "chute": "една лесна рецепта, която знаеш наизуст"
+      },
+      "cs": {
+        "nom": "pečení muffinů",
+        "accroche": "zamíchej, _nalij_, počkej, _sněz_",
+        "colonne": [
+          "kroky jsou krátké a jasné a za 20 minut máš důkaz, že jsi něco udělal"
+        ],
+        "chute": "jeden snadný recept, který umíš zpaměti"
+      },
+      "de": {
+        "nom": "muffins backen",
+        "accroche": "mischen, _füllen_, warten, _essen_",
+        "colonne": [
+          "die schritte sind kurz und klar, und 20 minuten später hast du den beweis, dass du etwas geschafft hast"
+        ],
+        "chute": "ein einfaches rezept, das du auswendig kannst"
+      },
+      "el": {
+        "nom": "μάφινς",
+        "accroche": "ανακάτεμα, _σερβίρισμα_, αναμονή, _φαγητό_",
+        "colonne": [
+          "τα βήματα είναι σύντομα και καθαρά, και σε 20 λεπτά έχεις την απόδειξη ότι έκανες κάτι"
+        ],
+        "chute": "μια εύκολη συνταγή που ξέρεις απέξω"
+      },
+      "es-419": {
+        "nom": "hacer muffins",
+        "accroche": "mezclar, _servir_, esperar, _comer_",
+        "colonne": [
+          "los pasos son cortos y claros, y 20 minutos después tienes la prueba de que hiciste algo"
+        ],
+        "chute": "una receta fácil que sepas de memoria"
+      },
+      "fr": {
+        "nom": "faire des muffins",
+        "accroche": "mélanger, _verser_, attendre, _manger_",
+        "colonne": [
+          "les étapes sont courtes et claires, et 20 minutes plus tard tu as la preuve que tu as fait quelque chose"
+        ],
+        "chute": "une recette facile que tu connais par cœur"
+      },
+      "hu": {
+        "nom": "muffinsütés",
+        "accroche": "keverd, _öntsd_, várj, _edd_",
+        "colonne": [
+          "a lépések rövidek és világosak, 20 perc múlva pedig bizonyítékod van, hogy csináltál valamit"
+        ],
+        "chute": "egy egyszerű recept, amit fejből tudsz"
+      },
+      "it": {
+        "nom": "fare i muffin",
+        "accroche": "mescola, _versa_, aspetta, _mangia_",
+        "colonne": [
+          "i passaggi sono brevi e chiari, e 20 minuti dopo hai la prova di aver fatto qualcosa"
+        ],
+        "chute": "una ricetta facile che sai a memoria"
+      },
+      "lv": {
+        "nom": "kēksiņu cepšana",
+        "accroche": "samaisi, _ielej_, gaidi, _ēd_",
+        "colonne": [
+          "soļi ir īsi un skaidri, un pēc 20 minūtēm tev ir pierādījums, ka kaut ko izdarīji"
+        ],
+        "chute": "viena viegla recepte, ko zini no galvas"
+      },
+      "pt-BR": {
+        "nom": "fazer muffins",
+        "accroche": "mistura, _despeja_, espera, _come_",
+        "colonne": [
+          "os passos são curtos e claros, e em 20 minutos você tem a prova de que fez algo"
+        ],
+        "chute": "uma receita fácil que você sabe de cor"
+      },
+      "ro": {
+        "nom": "brioșe la cuptor",
+        "accroche": "amesteci, _torni_, aștepți, _mănânci_",
+        "colonne": [
+          "pașii sunt scurți și clari, iar după 20 de minute ai dovada că ai făcut ceva"
+        ],
+        "chute": "o rețetă simplă pe care o știi pe de rost"
+      },
+      "sr": {
+        "nom": "pečenje mafina",
+        "accroche": "umuti, _sipaj_, sačekaj, _jedi_",
+        "colonne": [
+          "koraci su kratki i jasni, a za 20 minuta imaš dokaz da si nešto uradio"
+        ],
+        "chute": "jedan lak recept koji znaš napamet"
+      },
+      "tr": {
+        "nom": "muffin pişirmek",
+        "accroche": "karıştır, _dök_, bekle, _ye_",
+        "colonne": [
+          "adımlar kısa ve net, 20 dakika sonra bir şey yaptığının kanıtı elinde"
+        ],
+        "chute": "ezbere yapabileceğin kolay bir tarif"
+      }
+    },
+    {
+      "type": "calyra",
+      "photo": "images/banque/repas-032.jpg",
+      "cadrage": {
+        "y": 0.5
+      },
+      "en": {
+        "nom": "a reset breakfast",
+        "accroche": "the reset starts _with a spoon_",
+        "colonne": [
+          "a simple, real breakfast after a messy few days is the smallest win to restart from",
+          "_pro tip_: the calyra app estimates the calories and protein from one photo of my plate"
+        ],
+        "chute": "yogurt, nuts, a drizzle of honey"
+      }
+    },
+    {
+      "type": "loisir",
+      "photo": "images/photos/roller.jpg",
+      "cadrage": {
+        "y": 0.5
+      },
+      "en": {
+        "nom": "rollerblading",
+        "accroche": "you _can't_ think about _anything else_",
+        "colonne": [
+          "balancing and gliding take all your focus, and the wind does the rest"
+        ],
+        "chute": "rent skates on a flat promenade"
+      },
+      "bg": {
+        "nom": "каране на ролери",
+        "accroche": "_не можеш_ да мислиш за _нищо друго_",
+        "colonne": [
+          "балансът и плъзгането искат целия ти фокус, а вятърът прави останалото"
+        ],
+        "chute": "наеми ролери на равна алея"
+      },
+      "cs": {
+        "nom": "inline bruslení",
+        "accroche": "_nemůžeš_ myslet na _nic jiného_",
+        "colonne": [
+          "rovnováha a klouzání si vezmou všechno tvé soustředění a zbytek udělá vítr"
+        ],
+        "chute": "půjč si brusle na rovné promenádě"
+      },
+      "de": {
+        "nom": "inlineskaten",
+        "accroche": "du _kannst_ an _nichts anderes_ denken",
+        "colonne": [
+          "balance halten und gleiten brauchen deinen ganzen fokus, und der wind macht den rest"
+        ],
+        "chute": "leih dir skates auf einer flachen promenade"
+      },
+      "el": {
+        "nom": "πατίνια",
+        "accroche": "δεν μπορείς να σκεφτείς _τίποτα άλλο_",
+        "colonne": [
+          "η ισορροπία και το γλίστρημα παίρνουν όλη σου την προσοχή, ο αέρας κάνει τα υπόλοιπα"
+        ],
+        "chute": "νοίκιασε πατίνια σε έναν επίπεδο πεζόδρομο"
+      },
+      "es-419": {
+        "nom": "patinar en línea",
+        "accroche": "no puedes pensar _en nada más_",
+        "colonne": [
+          "mantener el equilibrio y deslizarte se lleva todo tu enfoque, y el viento hace el resto"
+        ],
+        "chute": "renta patines en un malecón plano"
+      },
+      "fr": {
+        "nom": "le roller",
+        "accroche": "impossible de penser _à autre chose_",
+        "colonne": [
+          "garder l'équilibre et glisser prend toute ta concentration, le vent fait le reste"
+        ],
+        "chute": "loue des rollers sur une promenade plate"
+      },
+      "hu": {
+        "nom": "görkorcsolya",
+        "accroche": "_nem tudsz_ másra _gondolni_",
+        "colonne": [
+          "az egyensúly és a siklás minden figyelmet elvisz, a többit elvégzi a szél"
+        ],
+        "chute": "bérelj korit egy sík sétányon"
+      },
+      "it": {
+        "nom": "pattini in linea",
+        "accroche": "non riesci a pensare _a nient'altro_",
+        "colonne": [
+          "stare in equilibrio e scivolare prende tutta la tua attenzione, il vento fa il resto"
+        ],
+        "chute": "noleggia i pattini su un lungomare piatto"
+      },
+      "lv": {
+        "nom": "skrituļslidošana",
+        "accroche": "tu _nevari_ domāt par _neko citu_",
+        "colonne": [
+          "līdzsvars un slīdēšana prasa visu tavu fokusu, un pārējo izdara vējš"
+        ],
+        "chute": "noīrē slidas uz līdzenas promenādes"
+      },
+      "pt-BR": {
+        "nom": "patins",
+        "accroche": "você _não consegue_ pensar em _mais nada_",
+        "colonne": [
+          "equilíbrio e deslize levam todo o foco, e o vento faz o resto"
+        ],
+        "chute": "alugue patins num calçadão plano"
+      },
+      "ro": {
+        "nom": "role",
+        "accroche": "_nu poți_ să te gândești la _altceva_",
+        "colonne": [
+          "echilibrul și alunecarea îți cer tot focusul, iar vântul face restul"
+        ],
+        "chute": "închiriază role pe o faleză dreaptă"
+      },
+      "sr": {
+        "nom": "rolerisanje",
+        "accroche": "_ne možeš_ da misliš ni o _čemu drugom_",
+        "colonne": [
+          "balans i klizanje traže sav fokus, a vetar uradi ostalo"
+        ],
+        "chute": "iznajmi rolere na ravnom šetalištu"
+      },
+      "tr": {
+        "nom": "paten",
+        "accroche": "_başka hiçbir şey_ _düşünemezsin_",
+        "colonne": [
+          "denge ve kayma tüm odağını alır, gerisini rüzgar yapar"
+        ],
+        "chute": "düz bir sahil yolunda paten kirala"
+      }
+    },
+    {
+      "type": "artura",
+      "photo": "images/banque/a-sculpture-sombre.jpg",
+      "cadrage": {
+        "y": 0.5
+      },
+      "en": {
+        "nom": "one statue in the dark",
+        "accroche": "a _quiet room_ and _one shape_",
+        "colonne": [
+          "a calm gallery slows a racing mind down to the speed of your eyes",
+          "_pro tip_: artura gives me one painting a day and the story behind it, in a few minutes"
+        ],
+        "chute": "find the quietest room in the museum"
+      },
+      "bg": {
+        "nom": "една статуя в тъмното",
+        "accroche": "_тиха зала_ и _една форма_",
+        "colonne": [
+          "спокойната галерия забавя препускащия ум до скоростта на очите ти",
+          "_съвет_: artura ми дава по една картина на ден и историята зад нея, за няколко минути"
+        ],
+        "chute": "намери най-тихата зала в музея"
+      },
+      "cs": {
+        "nom": "jedna socha ve tmě",
+        "accroche": "_tichý sál_ a _jeden tvar_",
+        "colonne": [
+          "klidná galerie zpomalí rozběhnutou hlavu na rychlost tvých očí",
+          "_tip_: aplikace artura mi každý den dá jeden obraz a příběh za ním, za pár minut"
+        ],
+        "chute": "najdi nejtišší sál v muzeu"
+      },
+      "de": {
+        "nom": "eine statue im dunkeln",
+        "accroche": "ein _stiller raum_ und _eine form_",
+        "colonne": [
+          "eine ruhige galerie bremst einen rasenden kopf auf das tempo deiner augen",
+          "_pro tipp_: artura zeigt mir jeden tag ein gemälde und die geschichte dahinter, in ein paar minuten"
+        ],
+        "chute": "such den ruhigsten raum im museum"
+      },
+      "el": {
+        "nom": "ένα άγαλμα στο μισοσκόταδο",
+        "accroche": "μια _ήσυχη αίθουσα_ και _ένα σχήμα_",
+        "colonne": [
+          "μια ήρεμη γκαλερί κατεβάζει την ταχύτητα ενός μυαλού στον ρυθμό των ματιών σου",
+          "_μικρό tip_: το artura μου δίνει έναν πίνακα τη μέρα και την ιστορία του, σε λίγα λεπτά"
+        ],
+        "chute": "βρες την πιο ήσυχη αίθουσα του μουσείου"
+      },
+      "es-419": {
+        "nom": "una estatua en la penumbra",
+        "accroche": "una _sala tranquila_ y _una forma_",
+        "colonne": [
+          "una galería tranquila baja la velocidad de una mente acelerada al ritmo de tus ojos",
+          "_tip extra_: artura me da una pintura al día y la historia detrás, en pocos minutos"
+        ],
+        "chute": "busca la sala más tranquila del museo"
+      },
+      "fr": {
+        "nom": "une statue dans le noir",
+        "accroche": "une _salle calme_ et _une forme_",
+        "colonne": [
+          "une galerie calme ralentit un esprit qui s'emballe à la vitesse de tes yeux",
+          "_petite astuce_: artura me donne un tableau par jour et son histoire, en quelques minutes"
+        ],
+        "chute": "trouve la salle la plus calme du musée"
+      },
+      "hu": {
+        "nom": "egy szobor a sötétben",
+        "accroche": "egy _csendes terem_ és _egy forma_",
+        "colonne": [
+          "egy nyugodt galéria lelassítja a pörgő elmét a szemed tempójára",
+          "_pro tip_: az artura minden nap ad egy festményt és a mögötte lévő történetet, pár perc alatt"
+        ],
+        "chute": "keresd meg a múzeum legcsendesebb termét"
+      },
+      "it": {
+        "nom": "una statua nella penombra",
+        "accroche": "una _sala tranquilla_ e _una forma_",
+        "colonne": [
+          "una galleria tranquilla rallenta una mente in corsa alla velocità dei tuoi occhi",
+          "_piccolo consiglio_: artura mi dà un dipinto al giorno e la sua storia, in pochi minuti"
+        ],
+        "chute": "trova la sala più tranquilla del museo"
+      },
+      "lv": {
+        "nom": "viena statuja tumsā",
+        "accroche": "_klusa zāle_ un _viena forma_",
+        "colonne": [
+          "mierīga galerija palēnina skrejošu prātu līdz tavu acu ātrumam",
+          "_padoms_: lietotne artura man katru dienu dod vienu gleznu un tās stāstu, dažās minūtēs"
+        ],
+        "chute": "atrodi klusāko zāli muzejā"
+      },
+      "pt-BR": {
+        "nom": "uma estátua no escuro",
+        "accroche": "uma _sala quieta_ e _uma forma_",
+        "colonne": [
+          "uma galeria calma desacelera a mente até a velocidade dos seus olhos",
+          "_dica_: o artura me dá uma pintura por dia e a história por trás dela, em poucos minutos"
+        ],
+        "chute": "ache a sala mais silenciosa do museu"
+      },
+      "ro": {
+        "nom": "o statuie în întuneric",
+        "accroche": "o _sală liniștită_ și _o formă_",
+        "colonne": [
+          "o galerie calmă încetinește o minte agitată până la viteza ochilor tăi",
+          "_sfat_: aplicația artura îmi dă un tablou pe zi și povestea din spatele lui, în câteva minute"
+        ],
+        "chute": "caută cea mai liniștită sală din muzeu"
+      },
+      "sr": {
+        "nom": "jedna statua u mraku",
+        "accroche": "_mirna sala_ i _jedan oblik_",
+        "colonne": [
+          "mirna galerija uspori uzburkan um do brzine tvojih očiju",
+          "_pro tip_: artura mi daje jednu sliku dnevno i priču iza nje, za par minuta"
+        ],
+        "chute": "nađi najtišu salu u muzeju"
+      },
+      "tr": {
+        "nom": "karanlıkta tek bir heykel",
+        "accroche": "_sessiz bir oda_ ve _tek bir şekil_",
+        "colonne": [
+          "sakin bir galeri, koşan bir zihni gözlerinin hızına yavaşlatır",
+          "_ipucu_: artura uygulaması bana her gün bir tablo ve arkasındaki hikayeyi birkaç dakikada veriyor"
+        ],
+        "chute": "müzedeki en sessiz odayı bul"
+      }
+    },
+    {
+      "type": "loisir",
+      "photo": "images/photos/galets.jpg",
+      "cadrage": {
+        "y": 0.5
+      },
+      "en": {
+        "nom": "painting pebbles",
+        "accroche": "small, _colorful_ and _done in ten minutes_",
+        "colonne": [
+          "a tiny canvas means a quick finish, which is exactly what a tired brain needs"
+        ],
+        "chute": "collect a few flat stones on a walk"
+      },
+      "bg": {
+        "nom": "рисуване върху камъчета",
+        "accroche": "малко, _цветно_ и _готово за десет минути_",
+        "colonne": [
+          "мъничкото платно значи бърз край, точно каквото иска уморен мозък"
+        ],
+        "chute": "събери няколко плоски камъчета на разходка"
+      },
+      "cs": {
+        "nom": "malování oblázků",
+        "accroche": "malé, _barevné_ a _hotové za deset minut_",
+        "colonne": [
+          "malinké plátno znamená rychlý konec, přesně to, co unavený mozek potřebuje"
+        ],
+        "chute": "na procházce posbírej pár plochých kamínků"
+      },
+      "de": {
+        "nom": "steine bemalen",
+        "accroche": "klein, _bunt_ und _in zehn minuten fertig_",
+        "colonne": [
+          "eine winzige leinwand heißt schnell fertig, genau das, was ein müder kopf braucht"
+        ],
+        "chute": "sammel ein paar flache steine beim spaziergang"
+      },
+      "el": {
+        "nom": "ζωγραφική σε βότσαλα",
+        "accroche": "μικρό, _πολύχρωμο_ και _έτοιμο σε δέκα λεπτά_",
+        "colonne": [
+          "ένας μικρός καμβάς σημαίνει γρήγορο τέλος, ακριβώς ό,τι θέλει ένα κουρασμένο μυαλό"
+        ],
+        "chute": "μάζεψε μερικά πλακέ βότσαλα σε μια βόλτα"
+      },
+      "es-419": {
+        "nom": "pintar piedras",
+        "accroche": "pequeño, _colorido_ y _listo en diez minutos_",
+        "colonne": [
+          "un lienzo diminuto significa un final rápido, justo lo que necesita un cerebro cansado"
+        ],
+        "chute": "junta unas piedras planas en una caminata"
+      },
+      "fr": {
+        "nom": "peindre des galets",
+        "accroche": "petit, _coloré_ et _fini en dix minutes_",
+        "colonne": [
+          "une toute petite surface, c'est une fin rapide, exactement ce qu'il faut à un cerveau fatigué"
+        ],
+        "chute": "ramasse quelques galets plats en balade"
+      },
+      "hu": {
+        "nom": "kavicsfestés",
+        "accroche": "kicsi, _színes_ és _tíz perc alatt kész_",
+        "colonne": [
+          "egy apró vászon gyors befejezést jelent, és pont erre van szüksége a fáradt agynak"
+        ],
+        "chute": "gyűjts pár lapos követ egy séta alatt"
+      },
+      "it": {
+        "nom": "dipingere sassi",
+        "accroche": "piccolo, _colorato_ e _finito in dieci minuti_",
+        "colonne": [
+          "una tela minuscola vuol dire una fine veloce, proprio quello che serve a un cervello stanco"
+        ],
+        "chute": "raccogli qualche sasso piatto in passeggiata"
+      },
+      "lv": {
+        "nom": "oļu apgleznošana",
+        "accroche": "mazi, _krāsaini_ un _gatavi desmit minūtēs_",
+        "colonne": [
+          "sīks audekls nozīmē ātras beigas, tieši to, kas vajag nogurušam prātam"
+        ],
+        "chute": "pastaigā salasi dažus plakanus akmentiņus"
+      },
+      "pt-BR": {
+        "nom": "pintar pedrinhas",
+        "accroche": "pequeno, _colorido_ e _pronto em dez minutos_",
+        "colonne": [
+          "uma tela minúscula significa terminar rápido, exatamente o que um cérebro cansado precisa"
+        ],
+        "chute": "pegue umas pedras lisas numa caminhada"
+      },
+      "ro": {
+        "nom": "pictat pe pietre",
+        "accroche": "mic, _colorat_ și _gata în zece minute_",
+        "colonne": [
+          "o pânză mică înseamnă un final rapid, exact ce îi trebuie unui creier obosit"
+        ],
+        "chute": "strânge câteva pietre plate la o plimbare"
+      },
+      "sr": {
+        "nom": "oslikavanje kamenčića",
+        "accroche": "malo, _šareno_ i _gotovo za deset minuta_",
+        "colonne": [
+          "sićušno platno znači brz kraj, a umornom mozgu baš to treba"
+        ],
+        "chute": "skupi par ravnih kamenčića u šetnji"
+      },
+      "tr": {
+        "nom": "çakıl taşı boyamak",
+        "accroche": "küçük, _renkli_ ve _on dakikada biter_",
+        "colonne": [
+          "minicik bir tuval hızlı bir bitiş demek, yorgun bir beynin tam ihtiyacı"
+        ],
+        "chute": "bir yürüyüşte birkaç yassı taş topla"
+      }
+    }
+  ]
 }

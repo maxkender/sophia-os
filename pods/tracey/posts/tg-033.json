@@ -1,730 +1,613 @@
 {
- "id": "tg-033",
- "type_bleo": "full_test",
- "titre": {
-  "en": "10/10 hobbies for adhd brains that love nature",
-  "bg": "10/10 хобита за адхд мозъци, които обичат природата",
-  "cs": "10/10 koníčků pro adhd mozek, který miluje přírodu",
-  "de": "10/10 hobbys für adhs-köpfe, die die natur lieben",
-  "el": "10/10 χόμπι για μυαλά με ΔΕΠΥ που αγαπούν τη φύση",
-  "es-419": "10/10 hobbies para cerebros con tdah que aman la naturaleza",
-  "fr": "10/10 loisirs pour les tdah qui aiment la nature",
-  "hu": "10/10 hobbi adhd-s agyaknak, amik szeretik a természetet",
-  "it": "10/10 hobby per cervelli adhd che amano la natura",
-  "lv": "10/10 hobiji adhd smadzenēm, kas mīl dabu",
-  "pt-BR": "10/10 hobbies pra cérebros com tdah que amam a natureza",
-  "ro": "10/10 hobby-uri pentru creiere cu adhd care iubesc natura",
-  "sr": "10/10 hobija za adhd mozak koji voli prirodu",
-  "tr": "10/10 doğayı seven dehb'li beyinler için hobiler"
- },
- "legendes": {
-  "en": "#adhd #hobbies #nature #focus #brain",
-  "bg": "#адхд #хобита #природа #фокус #мозък",
-  "cs": "#adhd #konicky #priroda #fokus #mozek",
-  "de": "#adhs #hobbys #natur #fokus #gehirn",
-  "el": "#δεπυ #χόμπι #φύση #συγκέντρωση #εγκέφαλος",
-  "es-419": "#tdah #hobbies #naturaleza #enfoque #cerebro",
-  "fr": "#tdah #loisirs #nature #concentration #cerveau",
-  "hu": "#adhd #hobbi #természet #fókusz #agy",
-  "it": "#adhd #hobby #natura #concentrazione #cervello",
-  "lv": "#adhd #hobiji #daba #fokuss #smadzenes",
-  "pt-BR": "#tdah #hobbies #natureza #foco #cerebro",
-  "ro": "#adhd #hobbyuri #natura #focus #creier",
-  "sr": "#adhd #hobi #priroda #fokus #mozak",
-  "tr": "#dehb #hobi #doğa #odak #beyin"
- },
- "musique": {
-  "titre": "original sound",
-  "url": "https://www.tiktok.com/music/original-sound-7695559841083427592"
- },
- "notes": "Full test (pas de post source) : « 10/10 hobbies for adhd brains that love nature », une accroche jamais faite chez nous, au format « 10/10 … if you have adhd » de @traceygreen589 (sa famille à 705 k, 532 k, 169 k). Couverture : une IRM neuve, propre à ce post (irm-033). Slide Atala sur une photo de course de la banque (83273675), slide Artura sur un tableau ou un musée de la banque (284f4005), cta A pour les deux. Les autres loisirs en Seedream.",
- "banque": {
-  "images/banque/c-pont.jpg": "83273675-36e9-4161-b5f3-3b59b4faafde",
-  "images/banque/a-marbres.jpg": "284f4005-7f5d-49a7-aaec-8ffaaf30ee30"
- },
- "slides": [
-  {
-   "type": "couverture",
-   "photo": "images/photos/irm-033.jpg",
-   "en": {
-    "titre": "10/10 hobbies for adhd brains\nthat love nature",
-    "note": "(neuroscience backed)"
-   },
-   "bg": {
-    "titre": "10/10 хобита за адхд мозъци,\nкоито обичат природата",
-    "note": "(подкрепено от невронауката)"
-   },
-   "cs": {
-    "titre": "10/10 koníčků pro adhd mozek,\nkterý miluje přírodu",
-    "note": "(podloženo neurovědou)"
-   },
-   "de": {
-    "titre": "10/10 hobbys für adhs-köpfe,\ndie die natur lieben",
-    "note": "(neurowissenschaftlich belegt)"
-   },
-   "el": {
-    "titre": "10/10 χόμπι για μυαλά με\nΔΕΠΥ που αγαπούν τη φύση",
-    "note": "(με βάση τη νευροεπιστήμη)"
-   },
-   "es-419": {
-    "titre": "10/10 hobbies para cerebros\ncon tdah que aman lo natural",
-    "note": "(respaldado por la neurociencia)"
-   },
-   "fr": {
-    "titre": "10/10 loisirs pour les tdah\nqui aiment la nature",
-    "note": "(selon les neurosciences)"
-   },
-   "hu": {
-    "titre": "10/10 hobbi adhd-s agyaknak,\namik szeretik a természetet",
-    "note": "(idegtudományi alapon)"
-   },
-   "it": {
-    "titre": "10/10 hobby per cervelli\nadhd che amano la natura",
-    "note": "(basato sulle neuroscienze)"
-   },
-   "lv": {
-    "titre": "10/10 hobiji adhd smadzenēm,\nkas mīl dabu",
-    "note": "(balstīts neirozinātnē)"
-   },
-   "pt-BR": {
-    "titre": "10/10 hobbies pra cérebros com\ntdah que amam a natureza",
-    "note": "(baseado em neurociência)"
-   },
-   "ro": {
-    "titre": "10/10 hobby-uri pentru creiere\ncu adhd care iubesc natura",
-    "note": "(susținut de neuroștiință)"
-   },
-   "sr": {
-    "titre": "10/10 hobija za adhd mozak\nkoji voli prirodu",
-    "note": "(potvrđeno neuronaukom)"
-   },
-   "tr": {
-    "titre": "10/10 doğayı seven dehb'li\nbeyinler için hobiler",
-    "note": "(nörobilim destekli)"
-   }
+  "id": "tg-033",
+  "type_bleo": "full_test",
+  "titre": {
+    "en": "10/10 hobbies for adhd brains that love nature",
+    "bg": "10/10 хобита за адхд мозъци, които обичат природата",
+    "cs": "10/10 koníčků pro adhd mozek, který miluje přírodu",
+    "de": "10/10 hobbys für adhs-köpfe, die die natur lieben",
+    "el": "10/10 χόμπι για μυαλά με ΔΕΠΥ που αγαπούν τη φύση",
+    "es-419": "10/10 hobbies para cerebros con tdah que aman la naturaleza",
+    "fr": "10/10 loisirs pour les tdah qui aiment la nature",
+    "hu": "10/10 hobbi adhd-s agyaknak, amik szeretik a természetet",
+    "it": "10/10 hobby per cervelli adhd che amano la natura",
+    "lv": "10/10 hobiji adhd smadzenēm, kas mīl dabu",
+    "pt-BR": "10/10 hobbies pra cérebros com tdah que amam a natureza",
+    "ro": "10/10 hobby-uri pentru creiere cu adhd care iubesc natura",
+    "sr": "10/10 hobija za adhd mozak koji voli prirodu",
+    "tr": "10/10 doğayı seven dehb'li beyinler için hobiler"
   },
-  {
-   "type": "loisir",
-   "photo": "images/photos/terrarium.jpg",
-   "cadrage": {
-    "y": 0.5
-   },
-   "en": {
-    "nom": "building a terrarium",
-    "accroche": "a _tiny forest_ in a _glass jar_",
-    "colonne": [
-     "arranging moss, stones and plants is slow, hands-on and calm, and it lives on your desk"
-    ],
-    "chute": "one jar, moss and a few small plants"
-   },
-   "bg": {
-    "nom": "да си направиш терариум",
-    "accroche": "_мъничка гора_ в _стъклен буркан_",
-    "colonne": [
-     "подреждането на мъх, камъни и растения е бавно, ръчно и спокойно, а после живее на бюрото ти"
-    ],
-    "chute": "един буркан, мъх и няколко малки растения"
-   },
-   "cs": {
-    "nom": "stavění terária",
-    "accroche": "_malý les_ ve _skleněné nádobě_",
-    "colonne": [
-     "skládat mech, kamínky a rostliny je pomalé, ruční a klidné a pak to žije na tvém stole"
-    ],
-    "chute": "jedna sklenice, mech a pár malých rostlin"
-   },
-   "de": {
-    "nom": "ein terrarium bauen",
-    "accroche": "ein _winziger wald_ in einem _glas_",
-    "colonne": [
-     "moos, steine und pflanzen anzuordnen ist langsam, praktisch und ruhig, und es lebt auf deinem schreibtisch"
-    ],
-    "chute": "ein glas, moos und ein paar kleine pflanzen"
-   },
-   "el": {
-    "nom": "τεράριουμ",
-    "accroche": "ένα _μικρό δάσος_ σε ένα _βάζο_",
-    "colonne": [
-     "το στήσιμο με βρύα, πέτρες και φυτά είναι αργό, χειροποίητο και ήρεμο, και ζει στο γραφείο σου"
-    ],
-    "chute": "ένα βάζο, βρύα και λίγα μικρά φυτά"
-   },
-   "es-419": {
-    "nom": "armar un terrario",
-    "accroche": "un _bosque diminuto_ en un _frasco_",
-    "colonne": [
-     "acomodar musgo, piedras y plantas es lento, manual y tranquilo, y vive en tu escritorio"
-    ],
-    "chute": "un frasco, musgo y unas plantitas"
-   },
-   "fr": {
-    "nom": "faire un terrarium",
-    "accroche": "une _petite forêt_ dans un _bocal_",
-    "colonne": [
-     "disposer la mousse, les pierres et les plantes est lent, manuel et calme, et ça vit sur ton bureau"
-    ],
-    "chute": "un bocal, de la mousse et quelques petites plantes"
-   },
-   "hu": {
-    "nom": "terrárium építése",
-    "accroche": "egy _apró erdő_ egy _üvegben_",
-    "colonne": [
-     "a moha, kövek és növények elrendezése lassú, kézzel fogható és nyugodt, és az asztalodon él"
-    ],
-    "chute": "egy üveg, moha és pár kis növény"
-   },
-   "it": {
-    "nom": "costruire un terrario",
-    "accroche": "una _piccola foresta_ in un _barattolo_",
-    "colonne": [
-     "sistemare muschio, sassi e piante è lento, manuale e calmo, e vive sulla tua scrivania"
-    ],
-    "chute": "un barattolo, muschio e qualche piantina"
-   },
-   "lv": {
-    "nom": "terārija veidošana",
-    "accroche": "_sīks mežs_ _stikla burkā_",
-    "colonne": [
-     "sūnu, akmeņu un augu kārtošana ir lēna, praktiska un mierīga, un tas dzīvo uz tava galda"
-    ],
-    "chute": "viena burka, sūnas un daži mazi augi"
-   },
-   "pt-BR": {
-    "nom": "montar um terrário",
-    "accroche": "uma _floresta mini_ num _pote de vidro_",
-    "colonne": [
-     "arrumar musgo, pedras e plantas é lento, manual e calmo, e fica vivo na sua mesa"
-    ],
-    "chute": "um pote, musgo e umas plantinhas"
-   },
-   "ro": {
-    "nom": "un terariu făcut de tine",
-    "accroche": "o _pădure mică_ într-un _borcan de sticlă_",
-    "colonne": [
-     "să aranjezi mușchi, pietre și plante e lent, practic și calm, iar apoi trăiește pe biroul tău"
-    ],
-    "chute": "un borcan, mușchi și câteva plante mici"
-   },
-   "sr": {
-    "nom": "pravljenje terarijuma",
-    "accroche": "_mala šuma_ u _staklenoj tegli_",
-    "colonne": [
-     "slaganje mahovine, kamenčića i biljaka je sporo, ručno i mirno, a živi na tvom stolu"
-    ],
-    "chute": "jedna tegla, mahovina i par malih biljaka"
-   },
-   "tr": {
-    "nom": "teraryum yapmak",
-    "accroche": "_cam bir kavanozda_ _minik bir orman_",
-    "colonne": [
-     "yosun, taş ve bitki yerleştirmek yavaş, elle yapılan ve sakin bir iş, sonra masanda yaşar"
-    ],
-    "chute": "bir kavanoz, yosun ve birkaç küçük bitki"
-   }
+  "legendes": {
+    "en": "#adhd #hobbies #nature #focus #brain",
+    "bg": "#адхд #хобита #природа #фокус #мозък",
+    "cs": "#adhd #konicky #priroda #fokus #mozek",
+    "de": "#adhs #hobbys #natur #fokus #gehirn",
+    "el": "#δεπυ #χόμπι #φύση #συγκέντρωση #εγκέφαλος",
+    "es-419": "#tdah #hobbies #naturaleza #enfoque #cerebro",
+    "fr": "#tdah #loisirs #nature #concentration #cerveau",
+    "hu": "#adhd #hobbi #természet #fókusz #agy",
+    "it": "#adhd #hobby #natura #concentrazione #cervello",
+    "lv": "#adhd #hobiji #daba #fokuss #smadzenes",
+    "pt-BR": "#tdah #hobbies #natureza #foco #cerebro",
+    "ro": "#adhd #hobbyuri #natura #focus #creier",
+    "sr": "#adhd #hobi #priroda #fokus #mozak",
+    "tr": "#dehb #hobi #doğa #odak #beyin"
   },
-  {
-   "type": "atala",
-   "photo": "images/banque/c-pont.jpg",
-   "cadrage": {
-    "y": 0.75
-   },
-   "en": {
-    "nom": "running by the water",
-    "accroche": "new views _every step_",
-    "colonne": [
-     "running near a lake or river gives your eyes something new to follow the whole way",
-     "_pro tip_: i use atala, an ai running coach that plans my week around my goal"
-    ],
-    "chute": "look for a loop around the nearest water"
-   },
-   "bg": {
-    "nom": "бягане край водата",
-    "accroche": "нова гледка на _всяка крачка_",
-    "colonne": [
-     "бягането край езеро или река дава на очите ти нещо ново по целия път",
-     "_съвет_: ползвам atala, ai треньор по бягане, който планира седмицата ми около целта ми"
-    ],
-    "chute": "потърси обиколка около най-близката вода"
-   },
-   "cs": {
-    "nom": "běh u vody",
-    "accroche": "nové výhledy _s každým krokem_",
-    "colonne": [
-     "běh u jezera nebo řeky dává očím po celou cestu něco nového ke sledování",
-     "_tip_: používám aplikaci atala, ai trenéra běhu, který mi plánuje týden podle mého cíle"
-    ],
-    "chute": "najdi okruh kolem nejbližší vody"
-   },
-   "de": {
-    "nom": "laufen am wasser",
-    "accroche": "neue aussicht bei _jedem schritt_",
-    "colonne": [
-     "laufen an einem see oder fluss gibt deinen augen den ganzen weg über etwas neues",
-     "_pro tipp_: ich nutze atala, einen ki-laufcoach, der meine woche um mein ziel herum plant"
-    ],
-    "chute": "such eine runde ums nächste gewässer"
-   },
-   "el": {
-    "nom": "τρέξιμο δίπλα στο νερό",
-    "accroche": "_νέα θέα_ σε _κάθε βήμα_",
-    "colonne": [
-     "το τρέξιμο δίπλα σε λίμνη ή ποτάμι δίνει στα μάτια κάτι νέο να ακολουθούν σε όλη τη διαδρομή",
-     "_μικρό tip_: χρησιμοποιώ το atala, έναν ai προπονητή τρεξίματος που οργανώνει την εβδομάδα μου γύρω από τον στόχο μου"
-    ],
-    "chute": "βρες μια διαδρομή γύρω από το πιο κοντινό νερό"
-   },
-   "es-419": {
-    "nom": "correr junto al agua",
-    "accroche": "_vistas nuevas_ en _cada paso_",
-    "colonne": [
-     "correr cerca de un lago o un río le da a tus ojos algo nuevo que seguir todo el camino",
-     "_tip extra_: uso atala, un coach de running con ia que planea mi semana según mi meta"
-    ],
-    "chute": "busca una vuelta alrededor del agua más cercana"
-   },
-   "fr": {
-    "nom": "courir au bord de l'eau",
-    "accroche": "une _nouvelle vue_ à _chaque pas_",
-    "colonne": [
-     "courir près d'un lac ou d'une rivière donne à tes yeux du nouveau à suivre tout du long",
-     "_petite astuce_: j'utilise atala, un coach de course par ia qui planifie ma semaine selon mon objectif"
-    ],
-    "chute": "cherche une boucle autour de l'eau la plus proche"
-   },
-   "hu": {
-    "nom": "futás a víz mellett",
-    "accroche": "új kilátás _minden lépésnél_",
-    "colonne": [
-     "egy tó vagy folyó melletti futás végig ad valami újat a szemednek",
-     "_pro tip_: az atala appot használom, egy ai futóedzőt, ami a célomhoz igazítja a hetemet"
-    ],
-    "chute": "keress egy kört a legközelebbi víz körül"
-   },
-   "it": {
-    "nom": "correre vicino all'acqua",
-    "accroche": "_viste nuove_ a _ogni passo_",
-    "colonne": [
-     "correre vicino a un lago o un fiume dà agli occhi qualcosa di nuovo da seguire per tutto il giro",
-     "_piccolo consiglio_: uso atala, un coach di corsa con l'ia che organizza la mia settimana intorno al mio obiettivo"
-    ],
-    "chute": "cerca un giro intorno all'acqua più vicina"
-   },
-   "lv": {
-    "nom": "skriešana gar ūdeni",
-    "accroche": "jauni skati _ar katru soli_",
-    "colonne": [
-     "skriešana pie ezera vai upes dod acīm kaut ko jaunu, kam sekot visu ceļu",
-     "_padoms_: es izmantoju lietotni atala, mākslīgā intelekta skriešanas treneri, kas plāno manu nedēļu pēc mana mērķa"
-    ],
-    "chute": "atrodi apli ap tuvāko ūdeni"
-   },
-   "pt-BR": {
-    "nom": "correr perto da água",
-    "accroche": "vista nova _a cada passo_",
-    "colonne": [
-     "correr perto de um lago ou rio dá aos olhos algo novo o caminho todo",
-     "_dica_: eu uso o atala, um coach de corrida com ia que planeja minha semana em torno do meu objetivo"
-    ],
-    "chute": "ache uma volta em torno da água mais perto"
-   },
-   "ro": {
-    "nom": "alergat pe lângă apă",
-    "accroche": "priveliști noi la _fiecare pas_",
-    "colonne": [
-     "alergarea pe lângă un lac sau un râu îi dă ochilor ceva nou de urmărit tot drumul",
-     "_sfat_: folosesc aplicația atala, un antrenor de alergare cu ai care îmi planifică săptămâna după obiectivul meu"
-    ],
-    "chute": "caută o tură în jurul celei mai apropiate ape"
-   },
-   "sr": {
-    "nom": "trčanje pored vode",
-    "accroche": "novi pogled _na svakom koraku_",
-    "colonne": [
-     "trčanje pored jezera ili reke daje očima nešto novo celim putem",
-     "_pro tip_: koristim aplikaciju atala, ai trenera za trčanje koji mi planira nedelju prema cilju"
-    ],
-    "chute": "nađi krug oko najbliže vode"
-   },
-   "tr": {
-    "nom": "su kenarında koşu",
-    "accroche": "_her adımda_ yeni manzaralar",
-    "colonne": [
-     "göl ya da nehir kenarında koşmak gözlerine yol boyunca takip edecek yeni bir şey verir",
-     "_ipucu_: atala uygulamasını kullanıyorum, haftamı hedefime göre planlayan bir yapay zeka koşu koçu"
-    ],
-    "chute": "en yakın suyun etrafında bir tur bul"
-   }
+  "musique": {
+    "titre": "original sound",
+    "url": "https://www.tiktok.com/music/original-sound-7695559841083427592"
   },
-  {
-   "type": "loisir",
-   "photo": "images/photos/salsa.jpg",
-   "cadrage": {
-    "y": 0.3
-   },
-   "en": {
-    "nom": "salsa nights",
-    "accroche": "music, _people_ and a _new step_",
-    "colonne": [
-     "a weekly dance night mixes movement, music and new people, and every class adds one more step"
-    ],
-    "chute": "most studios have a free first class"
-   },
-   "bg": {
-    "nom": "вечери на салса",
-    "accroche": "музика, _хора_ и _нова стъпка_",
-    "colonne": [
-     "една танцова вечер седмично смесва движение, музика и нови хора, а всеки урок добавя още една стъпка"
-    ],
-    "chute": "повечето студиа имат безплатен първи урок"
-   },
-   "cs": {
-    "nom": "salsa večery",
-    "accroche": "hudba, _lidi_ a _nový krok_",
-    "colonne": [
-     "týdenní taneční večer spojí pohyb, hudbu a nové lidi a každá lekce přidá další krok"
-    ],
-    "chute": "většina studií má první lekci zdarma"
-   },
-   "de": {
-    "nom": "salsa-abende",
-    "accroche": "musik, _leute_ und ein _neuer schritt_",
-    "colonne": [
-     "ein tanzabend pro woche mischt bewegung, musik und neue leute, und jede stunde bringt einen neuen schritt"
-    ],
-    "chute": "viele studios bieten eine gratis-probestunde"
-   },
-   "el": {
-    "nom": "βραδιές σάλσα",
-    "accroche": "μουσική, _κόσμος_ και _ένα νέο βήμα_",
-    "colonne": [
-     "μια βραδιά χορού την εβδομάδα ενώνει κίνηση, μουσική και νέους ανθρώπους, και κάθε μάθημα προσθέτει ένα βήμα"
-    ],
-    "chute": "τα περισσότερα στούντιο δίνουν δωρεάν πρώτο μάθημα"
-   },
-   "es-419": {
-    "nom": "noches de salsa",
-    "accroche": "música, _gente_ y _un paso nuevo_",
-    "colonne": [
-     "una noche de baile por semana mezcla movimiento, música y gente nueva, y cada clase suma un paso"
-    ],
-    "chute": "casi todas las academias regalan la primera clase"
-   },
-   "fr": {
-    "nom": "les soirées salsa",
-    "accroche": "la musique, _des gens_ et _un nouveau pas_",
-    "colonne": [
-     "une soirée de danse par semaine mêle mouvement, musique et nouvelles têtes, et chaque cours ajoute un pas"
-    ],
-    "chute": "la plupart des studios offrent le premier cours"
-   },
-   "hu": {
-    "nom": "salsaestek",
-    "accroche": "zene, _emberek_ és egy _új lépés_",
-    "colonne": [
-     "egy heti táncest mozgást, zenét és új embereket hoz, és minden óra hozzáad egy lépést"
-    ],
-    "chute": "a legtöbb stúdióban ingyenes az első óra"
-   },
-   "it": {
-    "nom": "serate di salsa",
-    "accroche": "musica, _gente_ e _un passo nuovo_",
-    "colonne": [
-     "una serata di ballo a settimana unisce movimento, musica e persone nuove, e ogni lezione aggiunge un passo"
-    ],
-    "chute": "quasi tutte le scuole offrono la prima lezione"
-   },
-   "lv": {
-    "nom": "salsas vakari",
-    "accroche": "mūzika, _cilvēki_ un _jauns solis_",
-    "colonne": [
-     "iknedēļas deju vakars apvieno kustību, mūziku un jaunus cilvēkus, un katra nodarbība pieliek vēl vienu soli"
-    ],
-    "chute": "daudzās studijās pirmā nodarbība ir bez maksas"
-   },
-   "pt-BR": {
-    "nom": "noites de salsa",
-    "accroche": "música, _gente_ e _um passo novo_",
-    "colonne": [
-     "uma noite de dança por semana junta movimento, música e gente nova, e cada aula traz mais um passo"
-    ],
-    "chute": "a maioria das escolas tem a primeira aula grátis"
-   },
-   "ro": {
-    "nom": "seri de salsa",
-    "accroche": "muzică, _oameni_ și un _pas nou_",
-    "colonne": [
-     "o seară de dans pe săptămână amestecă mișcarea, muzica și oameni noi, iar fiecare curs adaugă un pas"
-    ],
-    "chute": "multe studiouri au primul curs gratuit"
-   },
-   "sr": {
-    "nom": "salsa večeri",
-    "accroche": "muzika, _ljudi_ i _novi korak_",
-    "colonne": [
-     "nedeljno veče plesa spaja pokret, muziku i nove ljude, a svaki čas doda još jedan korak"
-    ],
-    "chute": "većina studija ima besplatan prvi čas"
-   },
-   "tr": {
-    "nom": "salsa geceleri",
-    "accroche": "müzik, _insanlar_ ve _yeni bir adım_",
-    "colonne": [
-     "haftalık bir dans gecesi hareketi, müziği ve yeni insanları birleştirir, her ders bir adım daha ekler"
-    ],
-    "chute": "çoğu stüdyoda ilk ders ücretsiz"
-   }
+  "notes": "Full test (pas de post source) : « 10/10 hobbies for adhd brains that love nature », une accroche jamais faite chez nous, au format « 10/10 … if you have adhd » de @traceygreen589 (sa famille à 705 k, 532 k, 169 k). Couverture : une IRM neuve, propre à ce post (irm-033). Slide Atala sur une photo de course de la banque (83273675), slide Artura sur un tableau ou un musée de la banque (284f4005), cta A pour les deux. Les autres loisirs en Seedream. · 01/12 : la slide Atala devient une slide Calyra (#3, « eating more fruit », photo de repas de la banque 12b68e58, cta Calyra A).",
+  "banque": {
+    "images/banque/a-marbres.jpg": "284f4005-7f5d-49a7-aaec-8ffaaf30ee30",
+    "images/banque/repas-033.jpg": "12b68e58-4519-461f-a78d-1a8777f54330"
   },
-  {
-   "type": "artura",
-   "photo": "images/banque/a-marbres.jpg",
-   "cadrage": {
-    "y": 0.5
-   },
-   "en": {
-    "nom": "statues in a quiet hall",
-    "accroche": "stone faces that have _waited for centuries_",
-    "colonne": [
-     "standing in front of old statues slows your mind down like a walk in the woods",
-     "_pro tip_: i use artura, one artwork a day with its story, zooming into the details you'd miss"
-    ],
-    "chute": "go to the sculpture hall, it's always the quietest"
-   },
-   "bg": {
-    "nom": "статуи в тиха зала",
-    "accroche": "каменни лица, които _чакат от векове_",
-    "colonne": [
-     "да стоиш пред стари статуи забавя ума ти като разходка в гората",
-     "_съвет_: ползвам artura, по едно произведение на ден с историята му и зуум върху детайлите, които иначе пропускаш"
-    ],
-    "chute": "иди в залата със скулптури, там винаги е най-тихо"
-   },
-   "cs": {
-    "nom": "sochy v tichém sále",
-    "accroche": "kamenné tváře, které _čekají staletí_",
-    "colonne": [
-     "stát před starými sochami zpomalí hlavu jako procházka lesem",
-     "_tip_: používám aplikaci artura, každý den jedno dílo s jeho příběhem a přiblížením detailů, které bys přehlédl"
-    ],
-    "chute": "jdi do sálu soch, vždycky je nejtišší"
-   },
-   "de": {
-    "nom": "statuen in einer stillen halle",
-    "accroche": "steingesichter, die _seit jahrhunderten warten_",
-    "colonne": [
-     "vor alten statuen zu stehen beruhigt deinen kopf wie ein spaziergang im wald",
-     "_pro tipp_: ich nutze artura, jeden tag ein kunstwerk mit seiner geschichte, mit zoom auf details, die man sonst übersieht"
-    ],
-    "chute": "geh in die skulpturenhalle, dort ist es immer am ruhigsten"
-   },
-   "el": {
-    "nom": "αγάλματα σε μια ήσυχη αίθουσα",
-    "accroche": "πέτρινα πρόσωπα που _περιμένουν αιώνες_",
-    "colonne": [
-     "το να στέκεσαι μπροστά σε αρχαία αγάλματα ηρεμεί το μυαλό σαν βόλτα στο δάσος",
-     "_μικρό tip_: χρησιμοποιώ το artura, ένα έργο τέχνης τη μέρα με την ιστορία του, με ζουμ στις λεπτομέρειες που θα έχανες"
-    ],
-    "chute": "πήγαινε στην αίθουσα γλυπτών, είναι πάντα η πιο ήσυχη"
-   },
-   "es-419": {
-    "nom": "estatuas en una sala tranquila",
-    "accroche": "caras de piedra que _esperan hace siglos_",
-    "colonne": [
-     "pararte frente a estatuas antiguas calma la mente como caminar en el bosque",
-     "_tip extra_: uso artura, una obra al día con su historia, con zoom a los detalles que se te pasarían"
-    ],
-    "chute": "ve a la sala de esculturas, siempre es la más tranquila"
-   },
-   "fr": {
-    "nom": "des statues dans une salle calme",
-    "accroche": "des visages de pierre _vieux_ de _plusieurs siècles_",
-    "colonne": [
-     "se tenir devant de vieilles statues ralentit l'esprit comme une balade en forêt",
-     "_petite astuce_: j'utilise artura, une œuvre par jour avec son histoire, en zoomant sur les détails qu'on raterait"
-    ],
-    "chute": "va dans la salle des sculptures, c'est la plus calme"
-   },
-   "hu": {
-    "nom": "szobrok egy csendes teremben",
-    "accroche": "kőarcok, amik _évszázadok óta várnak_",
-    "colonne": [
-     "régi szobrok előtt állni úgy lelassít, mint egy erdei séta",
-     "_pro tip_: az artura appot használom: napi egy műalkotás a történetével, ráközelítve a részletekre, amiket elsiklanál"
-    ],
-    "chute": "menj a szoborterembe, mindig az a legcsendesebb"
-   },
-   "it": {
-    "nom": "statue in una sala tranquilla",
-    "accroche": "volti di pietra che _aspettano da secoli_",
-    "colonne": [
-     "stare davanti a statue antiche rallenta la mente come una passeggiata nel bosco",
-     "_piccolo consiglio_: uso artura, un'opera al giorno con la sua storia, zoomando sui dettagli che ti sfuggirebbero"
-    ],
-    "chute": "vai nella sala delle sculture, la più tranquilla"
-   },
-   "lv": {
-    "nom": "statujas klusā zālē",
-    "accroche": "akmens sejas, kas _gaida gadsimtiem_",
-    "colonne": [
-     "stāvēšana pie senām statujām palēnina prātu kā pastaiga mežā",
-     "_padoms_: es izmantoju lietotni artura, katru dienu viens mākslas darbs ar stāstu un tuvplāniem detaļām, ko tu palaistu garām"
-    ],
-    "chute": "ej uz skulptūru zāli, tā vienmēr ir klusākā"
-   },
-   "pt-BR": {
-    "nom": "estátuas numa sala quieta",
-    "accroche": "rostos de pedra que _esperam há séculos_",
-    "colonne": [
-     "ficar diante de estátuas antigas desacelera a mente como uma caminhada no mato",
-     "_dica_: eu uso o artura, uma obra por dia com a sua história, com zoom nos detalhes que você perderia"
-    ],
-    "chute": "vá na sala de esculturas, é sempre a mais quieta"
-   },
-   "ro": {
-    "nom": "statui într-o sală liniștită",
-    "accroche": "chipuri de piatră care _așteaptă de secole_",
-    "colonne": [
-     "să stai în fața unor statui vechi îți încetinește mintea ca o plimbare prin pădure",
-     "_sfat_: folosesc aplicația artura, o operă de artă pe zi cu povestea ei, cu zoom pe detaliile pe care le-ai rata"
-    ],
-    "chute": "mergi în sala de sculpturi, e mereu cea mai liniștită"
-   },
-   "sr": {
-    "nom": "statue u tihoj sali",
-    "accroche": "kamena lica koja _čekaju vekovima_",
-    "colonne": [
-     "stajanje ispred starih statua usporava um kao šetnja šumom",
-     "_pro tip_: koristim aplikaciju artura, jedno umetničko delo dnevno sa pričom, uz zumiranje detalja koje bi propustio"
-    ],
-    "chute": "idi u salu sa skulpturama, uvek je najtiša"
-   },
-   "tr": {
-    "nom": "sessiz bir salonda heykeller",
-    "accroche": "_yüzyıllardır bekleyen_ taş yüzler",
-    "colonne": [
-     "eski heykellerin önünde durmak, ormanda bir yürüyüş gibi zihnini yavaşlatır",
-     "_ipucu_: artura uygulamasını kullanıyorum, her gün hikayesiyle bir eser ve kaçıracağın detaylara yakın çekim"
-    ],
-    "chute": "heykel salonuna git, hep en sessizi orası"
-   }
-  },
-  {
-   "type": "loisir",
-   "photo": "images/photos/velorepar.jpg",
-   "cadrage": {
-    "y": 0.5
-   },
-   "en": {
-    "nom": "fixing your own bike",
-    "accroche": "a _real problem_ with a _clear fix_",
-    "colonne": [
-     "finding what's wrong and fixing it gives your brain a puzzle and a reward in one afternoon"
-    ],
-    "chute": "start with a flat tire"
-   },
-   "bg": {
-    "nom": "да поправиш колелото си",
-    "accroche": "_истински проблем_ с _ясно решение_",
-    "colonne": [
-     "да откриеш какво не е наред и да го поправиш дава на мозъка ти загадка и награда за един следобед"
-    ],
-    "chute": "започни със спукана гума"
-   },
-   "cs": {
-    "nom": "oprava vlastního kola",
-    "accroche": "_skutečný problém_ s _jasným řešením_",
-    "colonne": [
-     "najít, co je rozbité, a opravit to dá mozku hádanku i odměnu za jedno odpoledne"
-    ],
-    "chute": "začni s píchlou duší"
-   },
-   "de": {
-    "nom": "das eigene rad reparieren",
-    "accroche": "ein _echtes problem_ mit einer _klaren lösung_",
-    "colonne": [
-     "herauszufinden, was kaputt ist, und es zu reparieren, gibt deinem kopf ein rätsel und eine belohnung an einem nachmittag"
-    ],
-    "chute": "fang mit einem platten reifen an"
-   },
-   "el": {
-    "nom": "επισκευή ποδηλάτου",
-    "accroche": "ένα _αληθινό πρόβλημα_ με _καθαρή λύση_",
-    "colonne": [
-     "να βρεις τι φταίει και να το φτιάξεις δίνει στο μυαλό γρίφο και ανταμοιβή σε ένα απόγευμα"
-    ],
-    "chute": "ξεκίνα με ένα σκασμένο λάστιχο"
-   },
-   "es-419": {
-    "nom": "arreglar tu bici",
-    "accroche": "un _problema real_ con una _solución clara_",
-    "colonne": [
-     "encontrar qué falla y arreglarlo le da a tu cerebro un reto y una recompensa en una tarde"
-    ],
-    "chute": "empieza con una llanta ponchada"
-   },
-   "fr": {
-    "nom": "réparer son vélo",
-    "accroche": "un _vrai problème_ avec une _vraie solution_",
-    "colonne": [
-     "trouver ce qui cloche et le réparer donne à ton cerveau une énigme et une récompense en un après-midi"
-    ],
-    "chute": "commence par un pneu crevé"
-   },
-   "hu": {
-    "nom": "a saját bringád megjavítása",
-    "accroche": "egy _valódi probléma_ _világos javítással_",
-    "colonne": [
-     "megtalálni a hibát és kijavítani egy délután alatt ad rejtvényt és jutalmat"
-    ],
-    "chute": "kezdd egy defekttel"
-   },
-   "it": {
-    "nom": "riparare la bici",
-    "accroche": "un _problema vero_ con una _soluzione chiara_",
-    "colonne": [
-     "capire cosa non va e sistemarlo dà al cervello un enigma e una ricompensa in un pomeriggio"
-    ],
-    "chute": "inizia da una gomma bucata"
-   },
-   "lv": {
-    "nom": "sava velosipēda labošana",
-    "accroche": "_īsta problēma_ ar _skaidru risinājumu_",
-    "colonne": [
-     "atrast, kas ir salūzis, un to salabot dod prātam mīklu un balvu vienā pēcpusdienā"
-    ],
-    "chute": "sāc ar caurdurtu riepu"
-   },
-   "pt-BR": {
-    "nom": "consertar sua bike",
-    "accroche": "um _problema real_ com _solução clara_",
-    "colonne": [
-     "achar o defeito e consertar dá ao cérebro um quebra-cabeça e uma recompensa numa tarde"
-    ],
-    "chute": "comece com um pneu furado"
-   },
-   "ro": {
-    "nom": "să-ți repari singur bicicleta",
-    "accroche": "o _problemă reală_ cu o _soluție clară_",
-    "colonne": [
-     "să afli ce nu merge și să repari îi dă creierului un puzzle și o recompensă într-o după-amiază"
-    ],
-    "chute": "începe cu o pană de cauciuc"
-   },
-   "sr": {
-    "nom": "popravka svog bicikla",
-    "accroche": "_pravi problem_ sa _jasnim rešenjem_",
-    "colonne": [
-     "pronaći kvar i popraviti ga daje mozgu zagonetku i nagradu za jedno popodne"
-    ],
-    "chute": "počni sa probušenom gumom"
-   },
-   "tr": {
-    "nom": "kendi bisikletini tamir etmek",
-    "accroche": "_net bir çözümü_ olan _gerçek bir sorun_",
-    "colonne": [
-     "neyin bozuk olduğunu bulup tamir etmek beynine tek öğleden sonrada bulmaca ve ödül verir"
-    ],
-    "chute": "patlak bir lastikle başla"
-   }
-  }
- ]
+  "slides": [
+    {
+      "type": "couverture",
+      "photo": "images/photos/irm-033.jpg",
+      "en": {
+        "titre": "10/10 hobbies for adhd brains\nthat love nature",
+        "note": "(neuroscience backed)"
+      },
+      "bg": {
+        "titre": "10/10 хобита за адхд мозъци,\nкоито обичат природата",
+        "note": "(подкрепено от невронауката)"
+      },
+      "cs": {
+        "titre": "10/10 koníčků pro adhd mozek,\nkterý miluje přírodu",
+        "note": "(podloženo neurovědou)"
+      },
+      "de": {
+        "titre": "10/10 hobbys für adhs-köpfe,\ndie die natur lieben",
+        "note": "(neurowissenschaftlich belegt)"
+      },
+      "el": {
+        "titre": "10/10 χόμπι για μυαλά με\nΔΕΠΥ που αγαπούν τη φύση",
+        "note": "(με βάση τη νευροεπιστήμη)"
+      },
+      "es-419": {
+        "titre": "10/10 hobbies para cerebros\ncon tdah que aman lo natural",
+        "note": "(respaldado por la neurociencia)"
+      },
+      "fr": {
+        "titre": "10/10 loisirs pour les tdah\nqui aiment la nature",
+        "note": "(selon les neurosciences)"
+      },
+      "hu": {
+        "titre": "10/10 hobbi adhd-s agyaknak,\namik szeretik a természetet",
+        "note": "(idegtudományi alapon)"
+      },
+      "it": {
+        "titre": "10/10 hobby per cervelli\nadhd che amano la natura",
+        "note": "(basato sulle neuroscienze)"
+      },
+      "lv": {
+        "titre": "10/10 hobiji adhd smadzenēm,\nkas mīl dabu",
+        "note": "(balstīts neirozinātnē)"
+      },
+      "pt-BR": {
+        "titre": "10/10 hobbies pra cérebros com\ntdah que amam a natureza",
+        "note": "(baseado em neurociência)"
+      },
+      "ro": {
+        "titre": "10/10 hobby-uri pentru creiere\ncu adhd care iubesc natura",
+        "note": "(susținut de neuroștiință)"
+      },
+      "sr": {
+        "titre": "10/10 hobija za adhd mozak\nkoji voli prirodu",
+        "note": "(potvrđeno neuronaukom)"
+      },
+      "tr": {
+        "titre": "10/10 doğayı seven dehb'li\nbeyinler için hobiler",
+        "note": "(nörobilim destekli)"
+      }
+    },
+    {
+      "type": "loisir",
+      "photo": "images/photos/terrarium.jpg",
+      "cadrage": {
+        "y": 0.5
+      },
+      "en": {
+        "nom": "building a terrarium",
+        "accroche": "a _tiny forest_ in a _glass jar_",
+        "colonne": [
+          "arranging moss, stones and plants is slow, hands-on and calm, and it lives on your desk"
+        ],
+        "chute": "one jar, moss and a few small plants"
+      },
+      "bg": {
+        "nom": "да си направиш терариум",
+        "accroche": "_мъничка гора_ в _стъклен буркан_",
+        "colonne": [
+          "подреждането на мъх, камъни и растения е бавно, ръчно и спокойно, а после живее на бюрото ти"
+        ],
+        "chute": "един буркан, мъх и няколко малки растения"
+      },
+      "cs": {
+        "nom": "stavění terária",
+        "accroche": "_malý les_ ve _skleněné nádobě_",
+        "colonne": [
+          "skládat mech, kamínky a rostliny je pomalé, ruční a klidné a pak to žije na tvém stole"
+        ],
+        "chute": "jedna sklenice, mech a pár malých rostlin"
+      },
+      "de": {
+        "nom": "ein terrarium bauen",
+        "accroche": "ein _winziger wald_ in einem _glas_",
+        "colonne": [
+          "moos, steine und pflanzen anzuordnen ist langsam, praktisch und ruhig, und es lebt auf deinem schreibtisch"
+        ],
+        "chute": "ein glas, moos und ein paar kleine pflanzen"
+      },
+      "el": {
+        "nom": "τεράριουμ",
+        "accroche": "ένα _μικρό δάσος_ σε ένα _βάζο_",
+        "colonne": [
+          "το στήσιμο με βρύα, πέτρες και φυτά είναι αργό, χειροποίητο και ήρεμο, και ζει στο γραφείο σου"
+        ],
+        "chute": "ένα βάζο, βρύα και λίγα μικρά φυτά"
+      },
+      "es-419": {
+        "nom": "armar un terrario",
+        "accroche": "un _bosque diminuto_ en un _frasco_",
+        "colonne": [
+          "acomodar musgo, piedras y plantas es lento, manual y tranquilo, y vive en tu escritorio"
+        ],
+        "chute": "un frasco, musgo y unas plantitas"
+      },
+      "fr": {
+        "nom": "faire un terrarium",
+        "accroche": "une _petite forêt_ dans un _bocal_",
+        "colonne": [
+          "disposer la mousse, les pierres et les plantes est lent, manuel et calme, et ça vit sur ton bureau"
+        ],
+        "chute": "un bocal, de la mousse et quelques petites plantes"
+      },
+      "hu": {
+        "nom": "terrárium építése",
+        "accroche": "egy _apró erdő_ egy _üvegben_",
+        "colonne": [
+          "a moha, kövek és növények elrendezése lassú, kézzel fogható és nyugodt, és az asztalodon él"
+        ],
+        "chute": "egy üveg, moha és pár kis növény"
+      },
+      "it": {
+        "nom": "costruire un terrario",
+        "accroche": "una _piccola foresta_ in un _barattolo_",
+        "colonne": [
+          "sistemare muschio, sassi e piante è lento, manuale e calmo, e vive sulla tua scrivania"
+        ],
+        "chute": "un barattolo, muschio e qualche piantina"
+      },
+      "lv": {
+        "nom": "terārija veidošana",
+        "accroche": "_sīks mežs_ _stikla burkā_",
+        "colonne": [
+          "sūnu, akmeņu un augu kārtošana ir lēna, praktiska un mierīga, un tas dzīvo uz tava galda"
+        ],
+        "chute": "viena burka, sūnas un daži mazi augi"
+      },
+      "pt-BR": {
+        "nom": "montar um terrário",
+        "accroche": "uma _floresta mini_ num _pote de vidro_",
+        "colonne": [
+          "arrumar musgo, pedras e plantas é lento, manual e calmo, e fica vivo na sua mesa"
+        ],
+        "chute": "um pote, musgo e umas plantinhas"
+      },
+      "ro": {
+        "nom": "un terariu făcut de tine",
+        "accroche": "o _pădure mică_ într-un _borcan de sticlă_",
+        "colonne": [
+          "să aranjezi mușchi, pietre și plante e lent, practic și calm, iar apoi trăiește pe biroul tău"
+        ],
+        "chute": "un borcan, mușchi și câteva plante mici"
+      },
+      "sr": {
+        "nom": "pravljenje terarijuma",
+        "accroche": "_mala šuma_ u _staklenoj tegli_",
+        "colonne": [
+          "slaganje mahovine, kamenčića i biljaka je sporo, ručno i mirno, a živi na tvom stolu"
+        ],
+        "chute": "jedna tegla, mahovina i par malih biljaka"
+      },
+      "tr": {
+        "nom": "teraryum yapmak",
+        "accroche": "_cam bir kavanozda_ _minik bir orman_",
+        "colonne": [
+          "yosun, taş ve bitki yerleştirmek yavaş, elle yapılan ve sakin bir iş, sonra masanda yaşar"
+        ],
+        "chute": "bir kavanoz, yosun ve birkaç küçük bitki"
+      }
+    },
+    {
+      "type": "calyra",
+      "photo": "images/banque/repas-033.jpg",
+      "cadrage": {
+        "y": 0.5
+      },
+      "en": {
+        "nom": "eating more fruit",
+        "accroche": "nature's _fast food_",
+        "colonne": [
+          "fruit is colorful, quick and fresh, and it's the easiest habit to add, not remove",
+          "_pro tip_: i snap my plate with the calyra app and it estimates the calories and macros"
+        ],
+        "chute": "keep a bowl washed and ready on the counter"
+      }
+    },
+    {
+      "type": "loisir",
+      "photo": "images/photos/salsa.jpg",
+      "cadrage": {
+        "y": 0.3
+      },
+      "en": {
+        "nom": "salsa nights",
+        "accroche": "music, _people_ and a _new step_",
+        "colonne": [
+          "a weekly dance night mixes movement, music and new people, and every class adds one more step"
+        ],
+        "chute": "most studios have a free first class"
+      },
+      "bg": {
+        "nom": "вечери на салса",
+        "accroche": "музика, _хора_ и _нова стъпка_",
+        "colonne": [
+          "една танцова вечер седмично смесва движение, музика и нови хора, а всеки урок добавя още една стъпка"
+        ],
+        "chute": "повечето студиа имат безплатен първи урок"
+      },
+      "cs": {
+        "nom": "salsa večery",
+        "accroche": "hudba, _lidi_ a _nový krok_",
+        "colonne": [
+          "týdenní taneční večer spojí pohyb, hudbu a nové lidi a každá lekce přidá další krok"
+        ],
+        "chute": "většina studií má první lekci zdarma"
+      },
+      "de": {
+        "nom": "salsa-abende",
+        "accroche": "musik, _leute_ und ein _neuer schritt_",
+        "colonne": [
+          "ein tanzabend pro woche mischt bewegung, musik und neue leute, und jede stunde bringt einen neuen schritt"
+        ],
+        "chute": "viele studios bieten eine gratis-probestunde"
+      },
+      "el": {
+        "nom": "βραδιές σάλσα",
+        "accroche": "μουσική, _κόσμος_ και _ένα νέο βήμα_",
+        "colonne": [
+          "μια βραδιά χορού την εβδομάδα ενώνει κίνηση, μουσική και νέους ανθρώπους, και κάθε μάθημα προσθέτει ένα βήμα"
+        ],
+        "chute": "τα περισσότερα στούντιο δίνουν δωρεάν πρώτο μάθημα"
+      },
+      "es-419": {
+        "nom": "noches de salsa",
+        "accroche": "música, _gente_ y _un paso nuevo_",
+        "colonne": [
+          "una noche de baile por semana mezcla movimiento, música y gente nueva, y cada clase suma un paso"
+        ],
+        "chute": "casi todas las academias regalan la primera clase"
+      },
+      "fr": {
+        "nom": "les soirées salsa",
+        "accroche": "la musique, _des gens_ et _un nouveau pas_",
+        "colonne": [
+          "une soirée de danse par semaine mêle mouvement, musique et nouvelles têtes, et chaque cours ajoute un pas"
+        ],
+        "chute": "la plupart des studios offrent le premier cours"
+      },
+      "hu": {
+        "nom": "salsaestek",
+        "accroche": "zene, _emberek_ és egy _új lépés_",
+        "colonne": [
+          "egy heti táncest mozgást, zenét és új embereket hoz, és minden óra hozzáad egy lépést"
+        ],
+        "chute": "a legtöbb stúdióban ingyenes az első óra"
+      },
+      "it": {
+        "nom": "serate di salsa",
+        "accroche": "musica, _gente_ e _un passo nuovo_",
+        "colonne": [
+          "una serata di ballo a settimana unisce movimento, musica e persone nuove, e ogni lezione aggiunge un passo"
+        ],
+        "chute": "quasi tutte le scuole offrono la prima lezione"
+      },
+      "lv": {
+        "nom": "salsas vakari",
+        "accroche": "mūzika, _cilvēki_ un _jauns solis_",
+        "colonne": [
+          "iknedēļas deju vakars apvieno kustību, mūziku un jaunus cilvēkus, un katra nodarbība pieliek vēl vienu soli"
+        ],
+        "chute": "daudzās studijās pirmā nodarbība ir bez maksas"
+      },
+      "pt-BR": {
+        "nom": "noites de salsa",
+        "accroche": "música, _gente_ e _um passo novo_",
+        "colonne": [
+          "uma noite de dança por semana junta movimento, música e gente nova, e cada aula traz mais um passo"
+        ],
+        "chute": "a maioria das escolas tem a primeira aula grátis"
+      },
+      "ro": {
+        "nom": "seri de salsa",
+        "accroche": "muzică, _oameni_ și un _pas nou_",
+        "colonne": [
+          "o seară de dans pe săptămână amestecă mișcarea, muzica și oameni noi, iar fiecare curs adaugă un pas"
+        ],
+        "chute": "multe studiouri au primul curs gratuit"
+      },
+      "sr": {
+        "nom": "salsa večeri",
+        "accroche": "muzika, _ljudi_ i _novi korak_",
+        "colonne": [
+          "nedeljno veče plesa spaja pokret, muziku i nove ljude, a svaki čas doda još jedan korak"
+        ],
+        "chute": "većina studija ima besplatan prvi čas"
+      },
+      "tr": {
+        "nom": "salsa geceleri",
+        "accroche": "müzik, _insanlar_ ve _yeni bir adım_",
+        "colonne": [
+          "haftalık bir dans gecesi hareketi, müziği ve yeni insanları birleştirir, her ders bir adım daha ekler"
+        ],
+        "chute": "çoğu stüdyoda ilk ders ücretsiz"
+      }
+    },
+    {
+      "type": "artura",
+      "photo": "images/banque/a-marbres.jpg",
+      "cadrage": {
+        "y": 0.5
+      },
+      "en": {
+        "nom": "statues in a quiet hall",
+        "accroche": "stone faces that have _waited for centuries_",
+        "colonne": [
+          "standing in front of old statues slows your mind down like a walk in the woods",
+          "_pro tip_: i use artura, one artwork a day with its story, zooming into the details you'd miss"
+        ],
+        "chute": "go to the sculpture hall, it's always the quietest"
+      },
+      "bg": {
+        "nom": "статуи в тиха зала",
+        "accroche": "каменни лица, които _чакат от векове_",
+        "colonne": [
+          "да стоиш пред стари статуи забавя ума ти като разходка в гората",
+          "_съвет_: ползвам artura, по едно произведение на ден с историята му и зуум върху детайлите, които иначе пропускаш"
+        ],
+        "chute": "иди в залата със скулптури, там винаги е най-тихо"
+      },
+      "cs": {
+        "nom": "sochy v tichém sále",
+        "accroche": "kamenné tváře, které _čekají staletí_",
+        "colonne": [
+          "stát před starými sochami zpomalí hlavu jako procházka lesem",
+          "_tip_: používám aplikaci artura, každý den jedno dílo s jeho příběhem a přiblížením detailů, které bys přehlédl"
+        ],
+        "chute": "jdi do sálu soch, vždycky je nejtišší"
+      },
+      "de": {
+        "nom": "statuen in einer stillen halle",
+        "accroche": "steingesichter, die _seit jahrhunderten warten_",
+        "colonne": [
+          "vor alten statuen zu stehen beruhigt deinen kopf wie ein spaziergang im wald",
+          "_pro tipp_: ich nutze artura, jeden tag ein kunstwerk mit seiner geschichte, mit zoom auf details, die man sonst übersieht"
+        ],
+        "chute": "geh in die skulpturenhalle, dort ist es immer am ruhigsten"
+      },
+      "el": {
+        "nom": "αγάλματα σε μια ήσυχη αίθουσα",
+        "accroche": "πέτρινα πρόσωπα που _περιμένουν αιώνες_",
+        "colonne": [
+          "το να στέκεσαι μπροστά σε αρχαία αγάλματα ηρεμεί το μυαλό σαν βόλτα στο δάσος",
+          "_μικρό tip_: χρησιμοποιώ το artura, ένα έργο τέχνης τη μέρα με την ιστορία του, με ζουμ στις λεπτομέρειες που θα έχανες"
+        ],
+        "chute": "πήγαινε στην αίθουσα γλυπτών, είναι πάντα η πιο ήσυχη"
+      },
+      "es-419": {
+        "nom": "estatuas en una sala tranquila",
+        "accroche": "caras de piedra que _esperan hace siglos_",
+        "colonne": [
+          "pararte frente a estatuas antiguas calma la mente como caminar en el bosque",
+          "_tip extra_: uso artura, una obra al día con su historia, con zoom a los detalles que se te pasarían"
+        ],
+        "chute": "ve a la sala de esculturas, siempre es la más tranquila"
+      },
+      "fr": {
+        "nom": "des statues dans une salle calme",
+        "accroche": "des visages de pierre _vieux_ de _plusieurs siècles_",
+        "colonne": [
+          "se tenir devant de vieilles statues ralentit l'esprit comme une balade en forêt",
+          "_petite astuce_: j'utilise artura, une œuvre par jour avec son histoire, en zoomant sur les détails qu'on raterait"
+        ],
+        "chute": "va dans la salle des sculptures, c'est la plus calme"
+      },
+      "hu": {
+        "nom": "szobrok egy csendes teremben",
+        "accroche": "kőarcok, amik _évszázadok óta várnak_",
+        "colonne": [
+          "régi szobrok előtt állni úgy lelassít, mint egy erdei séta",
+          "_pro tip_: az artura appot használom: napi egy műalkotás a történetével, ráközelítve a részletekre, amiket elsiklanál"
+        ],
+        "chute": "menj a szoborterembe, mindig az a legcsendesebb"
+      },
+      "it": {
+        "nom": "statue in una sala tranquilla",
+        "accroche": "volti di pietra che _aspettano da secoli_",
+        "colonne": [
+          "stare davanti a statue antiche rallenta la mente come una passeggiata nel bosco",
+          "_piccolo consiglio_: uso artura, un'opera al giorno con la sua storia, zoomando sui dettagli che ti sfuggirebbero"
+        ],
+        "chute": "vai nella sala delle sculture, la più tranquilla"
+      },
+      "lv": {
+        "nom": "statujas klusā zālē",
+        "accroche": "akmens sejas, kas _gaida gadsimtiem_",
+        "colonne": [
+          "stāvēšana pie senām statujām palēnina prātu kā pastaiga mežā",
+          "_padoms_: es izmantoju lietotni artura, katru dienu viens mākslas darbs ar stāstu un tuvplāniem detaļām, ko tu palaistu garām"
+        ],
+        "chute": "ej uz skulptūru zāli, tā vienmēr ir klusākā"
+      },
+      "pt-BR": {
+        "nom": "estátuas numa sala quieta",
+        "accroche": "rostos de pedra que _esperam há séculos_",
+        "colonne": [
+          "ficar diante de estátuas antigas desacelera a mente como uma caminhada no mato",
+          "_dica_: eu uso o artura, uma obra por dia com a sua história, com zoom nos detalhes que você perderia"
+        ],
+        "chute": "vá na sala de esculturas, é sempre a mais quieta"
+      },
+      "ro": {
+        "nom": "statui într-o sală liniștită",
+        "accroche": "chipuri de piatră care _așteaptă de secole_",
+        "colonne": [
+          "să stai în fața unor statui vechi îți încetinește mintea ca o plimbare prin pădure",
+          "_sfat_: folosesc aplicația artura, o operă de artă pe zi cu povestea ei, cu zoom pe detaliile pe care le-ai rata"
+        ],
+        "chute": "mergi în sala de sculpturi, e mereu cea mai liniștită"
+      },
+      "sr": {
+        "nom": "statue u tihoj sali",
+        "accroche": "kamena lica koja _čekaju vekovima_",
+        "colonne": [
+          "stajanje ispred starih statua usporava um kao šetnja šumom",
+          "_pro tip_: koristim aplikaciju artura, jedno umetničko delo dnevno sa pričom, uz zumiranje detalja koje bi propustio"
+        ],
+        "chute": "idi u salu sa skulpturama, uvek je najtiša"
+      },
+      "tr": {
+        "nom": "sessiz bir salonda heykeller",
+        "accroche": "_yüzyıllardır bekleyen_ taş yüzler",
+        "colonne": [
+          "eski heykellerin önünde durmak, ormanda bir yürüyüş gibi zihnini yavaşlatır",
+          "_ipucu_: artura uygulamasını kullanıyorum, her gün hikayesiyle bir eser ve kaçıracağın detaylara yakın çekim"
+        ],
+        "chute": "heykel salonuna git, hep en sessizi orası"
+      }
+    },
+    {
+      "type": "loisir",
+      "photo": "images/photos/velorepar.jpg",
+      "cadrage": {
+        "y": 0.5
+      },
+      "en": {
+        "nom": "fixing your own bike",
+        "accroche": "a _real problem_ with a _clear fix_",
+        "colonne": [
+          "finding what's wrong and fixing it gives your brain a puzzle and a reward in one afternoon"
+        ],
+        "chute": "start with a flat tire"
+      },
+      "bg": {
+        "nom": "да поправиш колелото си",
+        "accroche": "_истински проблем_ с _ясно решение_",
+        "colonne": [
+          "да откриеш какво не е наред и да го поправиш дава на мозъка ти загадка и награда за един следобед"
+        ],
+        "chute": "започни със спукана гума"
+      },
+      "cs": {
+        "nom": "oprava vlastního kola",
+        "accroche": "_skutečný problém_ s _jasným řešením_",
+        "colonne": [
+          "najít, co je rozbité, a opravit to dá mozku hádanku i odměnu za jedno odpoledne"
+        ],
+        "chute": "začni s píchlou duší"
+      },
+      "de": {
+        "nom": "das eigene rad reparieren",
+        "accroche": "ein _echtes problem_ mit einer _klaren lösung_",
+        "colonne": [
+          "herauszufinden, was kaputt ist, und es zu reparieren, gibt deinem kopf ein rätsel und eine belohnung an einem nachmittag"
+        ],
+        "chute": "fang mit einem platten reifen an"
+      },
+      "el": {
+        "nom": "επισκευή ποδηλάτου",
+        "accroche": "ένα _αληθινό πρόβλημα_ με _καθαρή λύση_",
+        "colonne": [
+          "να βρεις τι φταίει και να το φτιάξεις δίνει στο μυαλό γρίφο και ανταμοιβή σε ένα απόγευμα"
+        ],
+        "chute": "ξεκίνα με ένα σκασμένο λάστιχο"
+      },
+      "es-419": {
+        "nom": "arreglar tu bici",
+        "accroche": "un _problema real_ con una _solución clara_",
+        "colonne": [
+          "encontrar qué falla y arreglarlo le da a tu cerebro un reto y una recompensa en una tarde"
+        ],
+        "chute": "empieza con una llanta ponchada"
+      },
+      "fr": {
+        "nom": "réparer son vélo",
+        "accroche": "un _vrai problème_ avec une _vraie solution_",
+        "colonne": [
+          "trouver ce qui cloche et le réparer donne à ton cerveau une énigme et une récompense en un après-midi"
+        ],
+        "chute": "commence par un pneu crevé"
+      },
+      "hu": {
+        "nom": "a saját bringád megjavítása",
+        "accroche": "egy _valódi probléma_ _világos javítással_",
+        "colonne": [
+          "megtalálni a hibát és kijavítani egy délután alatt ad rejtvényt és jutalmat"
+        ],
+        "chute": "kezdd egy defekttel"
+      },
+      "it": {
+        "nom": "riparare la bici",
+        "accroche": "un _problema vero_ con una _soluzione chiara_",
+        "colonne": [
+          "capire cosa non va e sistemarlo dà al cervello un enigma e una ricompensa in un pomeriggio"
+        ],
+        "chute": "inizia da una gomma bucata"
+      },
+      "lv": {
+        "nom": "sava velosipēda labošana",
+        "accroche": "_īsta problēma_ ar _skaidru risinājumu_",
+        "colonne": [
+          "atrast, kas ir salūzis, un to salabot dod prātam mīklu un balvu vienā pēcpusdienā"
+        ],
+        "chute": "sāc ar caurdurtu riepu"
+      },
+      "pt-BR": {
+        "nom": "consertar sua bike",
+        "accroche": "um _problema real_ com _solução clara_",
+        "colonne": [
+          "achar o defeito e consertar dá ao cérebro um quebra-cabeça e uma recompensa numa tarde"
+        ],
+        "chute": "comece com um pneu furado"
+      },
+      "ro": {
+        "nom": "să-ți repari singur bicicleta",
+        "accroche": "o _problemă reală_ cu o _soluție clară_",
+        "colonne": [
+          "să afli ce nu merge și să repari îi dă creierului un puzzle și o recompensă într-o după-amiază"
+        ],
+        "chute": "începe cu o pană de cauciuc"
+      },
+      "sr": {
+        "nom": "popravka svog bicikla",
+        "accroche": "_pravi problem_ sa _jasnim rešenjem_",
+        "colonne": [
+          "pronaći kvar i popraviti ga daje mozgu zagonetku i nagradu za jedno popodne"
+        ],
+        "chute": "počni sa probušenom gumom"
+      },
+      "tr": {
+        "nom": "kendi bisikletini tamir etmek",
+        "accroche": "_net bir çözümü_ olan _gerçek bir sorun_",
+        "colonne": [
+          "neyin bozuk olduğunu bulup tamir etmek beynine tek öğleden sonrada bulmaca ve ödül verir"
+        ],
+        "chute": "patlak bir lastikle başla"
+      }
+    }
+  ]
 }

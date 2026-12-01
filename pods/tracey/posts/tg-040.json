@@ -1,730 +1,613 @@
 {
- "id": "tg-040",
- "type_bleo": "full_test",
- "titre": {
-  "en": "5 ways to rest your brain that aren't your phone",
-  "bg": "5 начина да почине мозъкът ти, които не са телефонът",
-  "cs": "5 způsobů, jak si odpočinout bez telefonu",
-  "de": "5 wege, dein gehirn auszuruhen, die nicht dein handy sind",
-  "el": "5 τρόποι να ξεκουράσεις τον εγκέφαλο χωρίς το κινητό",
-  "es-419": "5 formas de descansar tu cerebro que no son tu celular",
-  "fr": "5 façons de reposer ton cerveau qui ne sont pas ton téléphone",
-  "hu": "5 módja annak, hogy pihentesd az agyad, és egyik sem a telefon",
-  "it": "5 modi per far riposare il cervello che non sono il telefono",
-  "lv": "5 veidi, kā atpūtināt smadzenes bez telefona",
-  "pt-BR": "5 jeitos de descansar o cérebro que não são o celular",
-  "ro": "5 moduri de a-ți odihni creierul care nu sunt telefonul",
-  "sr": "5 načina da odmoriš mozak koji nisu telefon",
-  "tr": "beynini telefon olmadan dinlendirmenin 5 yolu"
- },
- "legendes": {
-  "en": "#adhd #rest #brain #screentime #focus",
-  "bg": "#адхд #почивка #мозък #екранновреме #фокус",
-  "cs": "#adhd #odpocinek #mozek #screentime #fokus",
-  "de": "#adhs #pause #gehirn #bildschirmzeit #fokus",
-  "el": "#δεπυ #ξεκουραση #εγκεφαλος #οθονη #συγκεντρωση",
-  "es-419": "#tdah #descanso #cerebro #tiempodepantalla #enfoque",
-  "fr": "#tdah #repos #cerveau #tempsdécran #concentration",
-  "hu": "#adhd #pihenés #agy #képernyőidő #fókusz",
-  "it": "#adhd #riposo #cervello #tempodischermo #concentrazione",
-  "lv": "#adhd #atpūta #smadzenes #ekrānalaiks #fokuss",
-  "pt-BR": "#tdah #descanso #cerebro #tempodetela #foco",
-  "ro": "#adhd #odihnă #creier #timpecran #focus",
-  "sr": "#adhd #odmor #mozak #vremeekrana #fokus",
-  "tr": "#dehb #dinlenme #beyin #ekransüresi #odak"
- },
- "musique": {
-  "titre": "original sound",
-  "url": "https://www.tiktok.com/music/original-sound-7695559841083427592"
- },
- "notes": "Full test (pas de post source) : « 5 ways to rest your brain that aren't your phone », une accroche jamais faite chez nous, au ton de @traceygreen589 (ses listes de 5). Couverture : une IRM neuve (irm-040). Slide Atala sur une photo de course de la banque (973ddf93), slide Artura sur un tableau ou un musée de la banque (b06d0765), cta A pour les deux. Les autres en Seedream.",
- "banque": {
-  "images/banque/c-quai.jpg": "973ddf93-77bf-4c34-a02e-cc99ce750bb2",
-  "images/banque/a-trone-or.jpg": "b06d0765-fc1a-45ac-88e7-8048b7206895"
- },
- "slides": [
-  {
-   "type": "couverture",
-   "photo": "images/photos/irm-040.jpg",
-   "en": {
-    "titre": "5 ways to rest your brain that\naren't your phone",
-    "note": "(neuroscience backed)"
-   },
-   "bg": {
-    "titre": "5 начина да почине\nмозъкът ти без телефон",
-    "note": "(подкрепено от невронауката)"
-   },
-   "cs": {
-    "titre": "5 způsobů, jak nechat mozek\nodpočinout bez telefonu",
-    "note": "(podloženo neurovědou)"
-   },
-   "de": {
-    "titre": "5 pausen für dein gehirn,\ndie nicht dein handy sind",
-    "note": "(neurowissenschaftlich belegt)"
-   },
-   "el": {
-    "titre": "5 τρόποι να ξεκουράσεις\nτο μυαλό χωρίς κινητό",
-    "note": "(με βάση τη νευροεπιστήμη)"
-   },
-   "es-419": {
-    "titre": "5 formas de descansar tu\ncerebro sin el celular",
-    "note": "(respaldado por la neurociencia)"
-   },
-   "fr": {
-    "titre": "5 façons de reposer ton\ncerveau sans ton téléphone",
-    "note": "(selon les neurosciences)"
-   },
-   "hu": {
-    "titre": "5 módja az agy pihentetésének,\nés egyik sem a telefon",
-    "note": "(idegtudományi alapon)"
-   },
-   "it": {
-    "titre": "5 modi per far riposare il\ncervello senza telefono",
-    "note": "(basato sulle neuroscienze)"
-   },
-   "lv": {
-    "titre": "5 veidi, kā atpūtināt\nsmadzenes bez telefona",
-    "note": "(balstīts neirozinātnē)"
-   },
-   "pt-BR": {
-    "titre": "5 jeitos de descansar o\ncérebro que não são o celular",
-    "note": "(baseado em neurociência)"
-   },
-   "ro": {
-    "titre": "5 moduri de odihnă pentru\ncreier, fără telefon",
-    "note": "(susținut de neuroștiință)"
-   },
-   "sr": {
-    "titre": "5 načina da odmoriš mozak\nkoji nisu telefon",
-    "note": "(potvrđeno neuronaukom)"
-   },
-   "tr": {
-    "titre": "beynini telefonsuz\ndinlendirmenin 5 yolu",
-    "note": "(nörobilim destekli)"
-   }
+  "id": "tg-040",
+  "type_bleo": "full_test",
+  "titre": {
+    "en": "5 ways to rest your brain that aren't your phone",
+    "bg": "5 начина да почине мозъкът ти, които не са телефонът",
+    "cs": "5 způsobů, jak si odpočinout bez telefonu",
+    "de": "5 wege, dein gehirn auszuruhen, die nicht dein handy sind",
+    "el": "5 τρόποι να ξεκουράσεις τον εγκέφαλο χωρίς το κινητό",
+    "es-419": "5 formas de descansar tu cerebro que no son tu celular",
+    "fr": "5 façons de reposer ton cerveau qui ne sont pas ton téléphone",
+    "hu": "5 módja annak, hogy pihentesd az agyad, és egyik sem a telefon",
+    "it": "5 modi per far riposare il cervello che non sono il telefono",
+    "lv": "5 veidi, kā atpūtināt smadzenes bez telefona",
+    "pt-BR": "5 jeitos de descansar o cérebro que não são o celular",
+    "ro": "5 moduri de a-ți odihni creierul care nu sunt telefonul",
+    "sr": "5 načina da odmoriš mozak koji nisu telefon",
+    "tr": "beynini telefon olmadan dinlendirmenin 5 yolu"
   },
-  {
-   "type": "loisir",
-   "photo": "images/photos/nuages.jpg",
-   "cadrage": {
-    "y": 0.5
-   },
-   "en": {
-    "nom": "lie down and watch the clouds",
-    "accroche": "nothing to _read_, nothing to _answer_",
-    "colonne": [
-     "looking at the sky gives your eyes something slow to follow, a real rest for a busy brain"
-    ],
-    "chute": "ten minutes on the grass, phone in your bag"
-   },
-   "bg": {
-    "nom": "легни и гледай облаците",
-    "accroche": "нищо за _четене_, нищо за _отговаряне_",
-    "colonne": [
-     "небето дава на очите нещо бавно за следене, истинска почивка за зает мозък"
-    ],
-    "chute": "десет минути на тревата, телефонът в чантата"
-   },
-   "cs": {
-    "nom": "lehni si a sleduj mraky",
-    "accroche": "nic ke _čtení_, nic k _odpovídání_",
-    "colonne": [
-     "pohled na oblohu dá očím něco pomalého ke sledování, opravdový odpočinek pro zaneprázdněný mozek"
-    ],
-    "chute": "deset minut v trávě, telefon v tašce"
-   },
-   "de": {
-    "nom": "liegen und wolken schauen",
-    "accroche": "nichts zu _lesen_, nichts zu _beantworten_",
-    "colonne": [
-     "in den himmel zu schauen gibt deinen augen etwas langsames zum folgen, echte ruhe für einen vollen kopf"
-    ],
-    "chute": "zehn minuten ins gras, handy in die tasche"
-   },
-   "el": {
-    "nom": "ξάπλωσε και δες τα σύννεφα",
-    "accroche": "τίποτα να _διαβάσεις_, τίποτα να _απαντήσεις_",
-    "colonne": [
-     "ο ουρανός δίνει στα μάτια κάτι αργό να ακολουθήσουν, αληθινή ξεκούραση για ένα γεμάτο μυαλό"
-    ],
-    "chute": "δέκα λεπτά στο γρασίδι, κινητό στην τσάντα"
-   },
-   "es-419": {
-    "nom": "acostarte a ver las nubes",
-    "accroche": "nada que _leer_, nada que _contestar_",
-    "colonne": [
-     "mirar el cielo le da a tus ojos algo lento que seguir, un descanso real para un cerebro ocupado"
-    ],
-    "chute": "diez minutos en el pasto, celular en la mochila"
-   },
-   "fr": {
-    "nom": "regarder les nuages",
-    "accroche": "rien à _lire_, rien à _répondre_",
-    "colonne": [
-     "regarder le ciel donne à tes yeux quelque chose de lent à suivre, un vrai repos pour un cerveau occupé"
-    ],
-    "chute": "dix minutes dans l'herbe, téléphone dans le sac"
-   },
-   "hu": {
-    "nom": "feküdj le és nézd a felhőket",
-    "accroche": "nincs mit _olvasni_, nincs mire _válaszolni_",
-    "colonne": [
-     "az ég nézése valami lassút ad a szemednek, igazi pihenés egy pörgő agynak"
-    ],
-    "chute": "tíz perc a fűben, a telefon a táskában"
-   },
-   "it": {
-    "nom": "guardare le nuvole",
-    "accroche": "niente da _leggere_, niente a cui _rispondere_",
-    "colonne": [
-     "guardare il cielo dà agli occhi qualcosa di lento da seguire, un vero riposo per un cervello pieno"
-    ],
-    "chute": "dieci minuti sull'erba, telefono nella borsa"
-   },
-   "lv": {
-    "nom": "apgulies un vēro mākoņus",
-    "accroche": "nav ko _lasīt_, nav uz ko _atbildēt_",
-    "colonne": [
-     "skatoties debesīs, acīm ir kaut kas lēns, ko sekot, īsta atpūta aizņemtām smadzenēm"
-    ],
-    "chute": "desmit minūtes zālē, telefons somā"
-   },
-   "pt-BR": {
-    "nom": "deite e olhe as nuvens",
-    "accroche": "nada pra _ler_, nada pra _responder_",
-    "colonne": [
-     "olhar o céu dá aos olhos algo lento pra seguir, um descanso de verdade pra um cérebro agitado"
-    ],
-    "chute": "dez minutos na grama, celular na bolsa"
-   },
-   "ro": {
-    "nom": "întinde-te și privește norii",
-    "accroche": "nimic de _citit_, nimic de _răspuns_",
-    "colonne": [
-     "cerul le dă ochilor ceva lent de urmărit, o odihnă reală pentru un creier aglomerat"
-    ],
-    "chute": "zece minute pe iarbă, telefonul în geantă"
-   },
-   "sr": {
-    "nom": "lezi i gledaj oblake",
-    "accroche": "ništa za _čitanje_, ništa za _odgovaranje_",
-    "colonne": [
-     "gledanje neba daje očima nešto sporo da prate, pravi odmor za zauzet mozak"
-    ],
-    "chute": "deset minuta na travi, telefon u torbi"
-   },
-   "tr": {
-    "nom": "uzan ve bulutları izle",
-    "accroche": "_okunacak_ bir şey yok, _cevaplanacak_ bir şey yok",
-    "colonne": [
-     "gökyüzüne bakmak gözlerine yavaş bir şey verir, yoğun bir beyin için gerçek bir dinlenme"
-    ],
-    "chute": "çimde on dakika, telefon çantada"
-   }
+  "legendes": {
+    "en": "#adhd #rest #brain #screentime #focus",
+    "bg": "#адхд #почивка #мозък #екранновреме #фокус",
+    "cs": "#adhd #odpocinek #mozek #screentime #fokus",
+    "de": "#adhs #pause #gehirn #bildschirmzeit #fokus",
+    "el": "#δεπυ #ξεκουραση #εγκεφαλος #οθονη #συγκεντρωση",
+    "es-419": "#tdah #descanso #cerebro #tiempodepantalla #enfoque",
+    "fr": "#tdah #repos #cerveau #tempsdécran #concentration",
+    "hu": "#adhd #pihenés #agy #képernyőidő #fókusz",
+    "it": "#adhd #riposo #cervello #tempodischermo #concentrazione",
+    "lv": "#adhd #atpūta #smadzenes #ekrānalaiks #fokuss",
+    "pt-BR": "#tdah #descanso #cerebro #tempodetela #foco",
+    "ro": "#adhd #odihnă #creier #timpecran #focus",
+    "sr": "#adhd #odmor #mozak #vremeekrana #fokus",
+    "tr": "#dehb #dinlenme #beyin #ekransüresi #odak"
   },
-  {
-   "type": "atala",
-   "photo": "images/banque/c-quai.jpg",
-   "cadrage": {
-    "y": 0.6
-   },
-   "en": {
-    "nom": "an easy run by the water",
-    "accroche": "slow legs, _quiet head_",
-    "colonne": [
-     "an easy run lets your thoughts settle without any input, and a plan keeps it easy",
-     "_pro tip_: i use atala, an ai running coach that plans my week around my goal"
-    ],
-    "chute": "run slow enough to breathe through your nose"
-   },
-   "bg": {
-    "nom": "леко бягане край водата",
-    "accroche": "леки крака, _тиха глава_",
-    "colonne": [
-     "лекото бягане оставя мислите да се успокоят без никакъв шум, а планът го държи леко",
-     "_съвет_: ползвам atala, ai треньор по бягане, който планира седмицата ми около целта ми"
-    ],
-    "chute": "бягай толкова бавно, че да дишаш през носа"
-   },
-   "cs": {
-    "nom": "lehký běh u vody",
-    "accroche": "pomalé nohy, _klidná hlava_",
-    "colonne": [
-     "lehký běh nechá myšlenky usadit bez jakýchkoli podnětů a plán ho udrží lehký",
-     "_tip_: používám aplikaci atala, ai trenéra běhu, který plánuje můj týden podle mého cíle"
-    ],
-    "chute": "běž tak pomalu, abys dýchal nosem"
-   },
-   "de": {
-    "nom": "ein lockerer lauf am wasser",
-    "accroche": "lockere beine, _ruhiger kopf_",
-    "colonne": [
-     "ein lockerer lauf lässt die gedanken ohne input zur ruhe kommen, und ein plan hält ihn locker",
-     "_pro tipp_: ich nutze atala, einen ki-laufcoach, der meine woche um mein ziel herum plant"
-    ],
-    "chute": "lauf so langsam, dass du durch die nase atmest"
-   },
-   "el": {
-    "nom": "χαλαρό τρέξιμο δίπλα στο νερό",
-    "accroche": "αργά πόδια, _ήσυχο μυαλό_",
-    "colonne": [
-     "ένα χαλαρό τρέξιμο αφήνει τις σκέψεις να ηρεμήσουν, και ένα πλάνο το κρατά χαλαρό",
-     "_μικρό tip_: χρησιμοποιώ το atala, έναν ai προπονητή τρεξίματος που οργανώνει την εβδομάδα μου γύρω από τον στόχο μου"
-    ],
-    "chute": "τρέξε τόσο αργά που να αναπνέεις από τη μύτη"
-   },
-   "es-419": {
-    "nom": "un trote suave junto al agua",
-    "accroche": "piernas lentas, _cabeza tranquila_",
-    "colonne": [
-     "una carrera suave deja que tus pensamientos se acomoden sin nada de input, y un plan la mantiene suave",
-     "_tip extra_: uso atala, un coach de running con ia que planea mi semana según mi meta"
-    ],
-    "chute": "corre tan lento que respires por la nariz"
-   },
-   "fr": {
-    "nom": "un footing au bord de l'eau",
-    "accroche": "jambes lentes, _tête calme_",
-    "colonne": [
-     "une course facile laisse tes pensées se poser sans rien recevoir, et un plan la garde facile",
-     "_petite astuce_: j'utilise atala, un coach de course par ia qui planifie ma semaine selon mon objectif"
-    ],
-    "chute": "cours assez lentement pour respirer par le nez"
-   },
-   "hu": {
-    "nom": "könnyű futás a víz mellett",
-    "accroche": "lassú láb, _csendes fej_",
-    "colonne": [
-     "egy könnyű futás alatt a gondolataid lecsillapodnak minden inger nélkül, és egy terv könnyen tartja",
-     "_pro tip_: az atala appot használom, egy ai futóedzőt, ami a célomhoz igazítja a hetemet"
-    ],
-    "chute": "fuss olyan lassan, hogy orron át tudj lélegezni"
-   },
-   "it": {
-    "nom": "una corsa facile sull'acqua",
-    "accroche": "gambe lente, _testa tranquilla_",
-    "colonne": [
-     "una corsa facile lascia sistemare i pensieri senza nessun input, e un piano la tiene facile",
-     "_piccolo consiglio_: uso atala, un coach di corsa con l'ia che organizza la mia settimana intorno al mio obiettivo"
-    ],
-    "chute": "corri piano da respirare col naso"
-   },
-   "lv": {
-    "nom": "viegls skrējiens gar ūdeni",
-    "accroche": "lēnas kājas, _klusa galva_",
-    "colonne": [
-     "viegls skrējiens ļauj domām nostāties bez jebkādas plūsmas, un plāns to notur vieglu",
-     "_padoms_: es izmantoju lietotni atala, mākslīgā intelekta skriešanas treneri, kas plāno manu nedēļu pēc mana mērķa"
-    ],
-    "chute": "skrien tik lēni, lai elpotu caur degunu"
-   },
-   "pt-BR": {
-    "nom": "uma corrida leve perto da água",
-    "accroche": "pernas lentas, _cabeça quieta_",
-    "colonne": [
-     "uma corrida leve deixa os pensamentos assentarem sem nenhum estímulo, e um plano mantém tudo leve",
-     "_dica_: eu uso o atala, um treinador de corrida com ia que planeja minha semana em torno do meu objetivo"
-    ],
-    "chute": "corra devagar o bastante pra respirar pelo nariz"
-   },
-   "ro": {
-    "nom": "o alergare ușoară lângă apă",
-    "accroche": "picioare ușoare, _minte liniștită_",
-    "colonne": [
-     "o alergare ușoară lasă gândurile să se așeze fără niciun input, iar un plan o ține ușoară",
-     "_sfat_: folosesc aplicația atala, un antrenor de alergare cu ai care îmi planifică săptămâna după obiectivul meu"
-    ],
-    "chute": "aleargă destul de încet cât să respiri pe nas"
-   },
-   "sr": {
-    "nom": "lagano trčanje pored vode",
-    "accroche": "spore noge, _mirna glava_",
-    "colonne": [
-     "lagano trčanje pušta misli da se slegnu bez ikakvog unosa, a plan ga drži laganim",
-     "_pro tip_: koristim aplikaciju atala, ai trenera za trčanje koji mi planira nedelju prema cilju"
-    ],
-    "chute": "trči dovoljno sporo da dišeš na nos"
-   },
-   "tr": {
-    "nom": "su kenarında rahat bir koşu",
-    "accroche": "yavaş bacaklar, _sakin kafa_",
-    "colonne": [
-     "rahat bir koşu düşüncelerin hiçbir girdi olmadan yatışmasını sağlar, bir plan da onu rahat tutar",
-     "_ipucu_: atala uygulamasını kullanıyorum, haftamı hedefime göre planlayan bir yapay zeka koşu koçu"
-    ],
-    "chute": "burnundan nefes alabileceğin kadar yavaş koş"
-   }
+  "musique": {
+    "titre": "original sound",
+    "url": "https://www.tiktok.com/music/original-sound-7695559841083427592"
   },
-  {
-   "type": "loisir",
-   "photo": "images/photos/vinyle.jpg",
-   "cadrage": {
-    "y": 0.5
-   },
-   "en": {
-    "nom": "listen to one full album",
-    "accroche": "no skipping, _no scrolling_, _just listening_",
-    "colonne": [
-     "one album start to finish gives your brain one simple thing to do for forty minutes"
-    ],
-    "chute": "lie on the floor and press play"
-   },
-   "bg": {
-    "nom": "чуй цял албум",
-    "accroche": "без прескачане, _без скролване_, _само слушане_",
-    "colonne": [
-     "един албум от начало до край дава на мозъка една проста задача за четиридесет минути"
-    ],
-    "chute": "легни на пода и пусни"
-   },
-   "cs": {
-    "nom": "poslechni si celé album",
-    "accroche": "bez přeskakování, _bez scrollování_, _jen poslech_",
-    "colonne": [
-     "jedno album od začátku do konce dá mozku na čtyřicet minut jeden jednoduchý úkol"
-    ],
-    "chute": "lehni si na zem a pusť ho"
-   },
-   "de": {
-    "nom": "ein ganzes album hören",
-    "accroche": "kein skippen, _kein scrollen_, _nur hören_",
-    "colonne": [
-     "ein album von anfang bis ende gibt deinem kopf vierzig minuten lang eine einfache aufgabe"
-    ],
-    "chute": "leg dich auf den boden und drück play"
-   },
-   "el": {
-    "nom": "άκου ένα ολόκληρο άλμπουμ",
-    "accroche": "χωρίς _skip_, χωρίς _σκρολ_, μόνο άκου",
-    "colonne": [
-     "ένα άλμπουμ από την αρχή ως το τέλος δίνει στο μυαλό ένα απλό πράγμα για σαράντα λεπτά"
-    ],
-    "chute": "ξάπλωσε στο πάτωμα και πάτα play"
-   },
-   "es-419": {
-    "nom": "escuchar un álbum completo",
-    "accroche": "sin _saltar_, sin _scroll_, solo escuchar",
-    "colonne": [
-     "un álbum de principio a fin le da a tu cerebro una sola cosa simple durante cuarenta minutos"
-    ],
-    "chute": "acuéstate en el piso y dale play"
-   },
-   "fr": {
-    "nom": "écouter un album entier",
-    "accroche": "pas de _zapping_, pas de _scroll_, juste écouter",
-    "colonne": [
-     "un album du début à la fin donne à ton cerveau une seule chose simple à faire pendant quarante minutes"
-    ],
-    "chute": "allonge-toi par terre et lance-le"
-   },
-   "hu": {
-    "nom": "hallgass végig egy albumot",
-    "accroche": "se _léptetés_, se _görgetés_, _csak zene_",
-    "colonne": [
-     "egy album elejétől a végéig negyven percre egyetlen egyszerű feladatot ad az agyadnak"
-    ],
-    "chute": "feküdj le a földre és nyomd meg a lejátszást"
-   },
-   "it": {
-    "nom": "ascoltare un album intero",
-    "accroche": "niente _salti_, niente _scroll_, solo ascolto",
-    "colonne": [
-     "un album dall'inizio alla fine dà al cervello una sola cosa semplice da fare per quaranta minuti"
-    ],
-    "chute": "sdraiati sul pavimento e premi play"
-   },
-   "lv": {
-    "nom": "noklausies visu albumu",
-    "accroche": "bez izlaišanas, _bez ritināšanas_, _tikai klausies_",
-    "colonne": [
-     "viens albums no sākuma līdz beigām dod smadzenēm vienu vienkāršu darbu četrdesmit minūtes"
-    ],
-    "chute": "apgulies uz grīdas un spied play"
-   },
-   "pt-BR": {
-    "nom": "ouça um álbum inteiro",
-    "accroche": "sem _pular_, sem _rolar_, _só ouvir_",
-    "colonne": [
-     "um álbum do começo ao fim dá ao cérebro uma única coisa simples pra fazer por quarenta minutos"
-    ],
-    "chute": "deite no chão e aperte o play"
-   },
-   "ro": {
-    "nom": "ascultă un album întreg",
-    "accroche": "fără sărituri, _fără scroll_, _doar ascultat_",
-    "colonne": [
-     "un album de la cap la coadă îi dă creierului un singur lucru simplu timp de patruzeci de minute"
-    ],
-    "chute": "întinde-te pe podea și apasă play"
-   },
-   "sr": {
-    "nom": "preslušaj ceo album",
-    "accroche": "bez _preskakanja_, bez _skrolovanja_",
-    "colonne": [
-     "jedan album od početka do kraja daje mozgu jednu jednostavnu stvar na četrdeset minuta"
-    ],
-    "chute": "lezi na pod i pusti ploču"
-   },
-   "tr": {
-    "nom": "bir albümü baştan sona dinle",
-    "accroche": "atlamak yok, _kaydırmak yok_, _sadece dinlemek_",
-    "colonne": [
-     "baştan sona bir albüm, beynine kırk dakika boyunca tek ve basit bir iş verir"
-    ],
-    "chute": "yere uzan ve oynat'a bas"
-   }
+  "notes": "Full test (pas de post source) : « 5 ways to rest your brain that aren't your phone », une accroche jamais faite chez nous, au ton de @traceygreen589 (ses listes de 5). Couverture : une IRM neuve (irm-040). Slide Atala sur une photo de course de la banque (973ddf93), slide Artura sur un tableau ou un musée de la banque (b06d0765), cta A pour les deux. Les autres en Seedream. · 01/12 : la slide Atala devient une slide Calyra (#3, « eating without a screen », photo de repas de la banque 1816d600, cta Calyra B).",
+  "banque": {
+    "images/banque/a-trone-or.jpg": "b06d0765-fc1a-45ac-88e7-8048b7206895",
+    "images/banque/repas-040.jpg": "1816d600-c0d9-4736-a365-92c16eb94953"
   },
-  {
-   "type": "artura",
-   "photo": "images/banque/a-trone-or.jpg",
-   "cadrage": {
-    "y": 0.4
-   },
-   "en": {
-    "nom": "one painting, slowly",
-    "accroche": "look until you see _something new_",
-    "colonne": [
-     "a painting is calm and still, so your eyes can rest while your mind stays curious",
-     "_pro tip_: i use artura, one artwork a day with its story, zooming into the details you'd miss"
-    ],
-    "chute": "pick one painting and look for five minutes"
-   },
-   "bg": {
-    "nom": "една картина, бавно",
-    "accroche": "гледай, докато видиш _нещо ново_",
-    "colonne": [
-     "картината е спокойна и неподвижна, очите почиват, а умът остава любопитен",
-     "_съвет_: ползвам artura, по едно произведение на ден с историята му и зуум върху детайлите, които иначе пропускаш"
-    ],
-    "chute": "избери една картина и гледай пет минути"
-   },
-   "cs": {
-    "nom": "jeden obraz, pomalu",
-    "accroche": "dívej se, dokud neuvidíš _něco nového_",
-    "colonne": [
-     "obraz je klidný a nehybný, oči odpočívají a mysl zůstává zvědavá",
-     "_tip_: používám aplikaci artura, jedno umělecké dílo denně s příběhem a detaily, které bys přehlédl"
-    ],
-    "chute": "vyber si jeden obraz a dívej se pět minut"
-   },
-   "de": {
-    "nom": "ein gemälde, ganz langsam",
-    "accroche": "schau, bis du _etwas neues_ siehst",
-    "colonne": [
-     "ein gemälde ist ruhig und still, deine augen ruhen sich aus und der kopf bleibt neugierig",
-     "_pro tipp_: ich nutze artura, jeden tag ein kunstwerk mit seiner geschichte, mit zoom auf details, die man sonst übersieht"
-    ],
-    "chute": "nimm ein gemälde und schau fünf minuten"
-   },
-   "el": {
-    "nom": "ένας πίνακας, αργά",
-    "accroche": "κοίτα μέχρι να δεις _κάτι καινούργιο_",
-    "colonne": [
-     "ένας πίνακας είναι ήρεμος και ακίνητος, τα μάτια ξεκουράζονται ενώ το μυαλό μένει περίεργο",
-     "_μικρό tip_: χρησιμοποιώ το artura, ένα έργο τέχνης τη μέρα με την ιστορία του, με ζουμ στις λεπτομέρειες που θα έχανες"
-    ],
-    "chute": "διάλεξε έναν πίνακα και κοίτα τον πέντε λεπτά"
-   },
-   "es-419": {
-    "nom": "una pintura, despacio",
-    "accroche": "mira hasta ver _algo nuevo_",
-    "colonne": [
-     "una pintura es tranquila y quieta, así tus ojos descansan mientras tu mente sigue curiosa",
-     "_tip extra_: uso artura, una obra al día con su historia, con zoom a los detalles que se te pasarían"
-    ],
-    "chute": "elige una pintura y mírala cinco minutos"
-   },
-   "fr": {
-    "nom": "un tableau, lentement",
-    "accroche": "regarde jusqu'à voir _quelque chose de neuf_",
-    "colonne": [
-     "un tableau est calme et immobile, tes yeux se reposent pendant que ton esprit reste curieux",
-     "_petite astuce_: j'utilise artura, une œuvre par jour avec son histoire, en zoomant sur les détails qu'on raterait"
-    ],
-    "chute": "choisis un tableau et regarde-le cinq minutes"
-   },
-   "hu": {
-    "nom": "egy festmény, lassan",
-    "accroche": "nézd, amíg _valami újat_ nem látsz",
-    "colonne": [
-     "egy festmény nyugodt és mozdulatlan, így a szemed pihen, a fejed mégis kíváncsi marad",
-     "_pro tip_: az artura appot használom: napi egy műalkotás a történetével, ráközelítve a részletekre, amiket elsiklanál"
-    ],
-    "chute": "válassz egy festményt és nézd öt percig"
-   },
-   "it": {
-    "nom": "un dipinto, lentamente",
-    "accroche": "guarda finché vedi _qualcosa di nuovo_",
-    "colonne": [
-     "un dipinto è calmo e fermo, così gli occhi riposano mentre la mente resta curiosa",
-     "_piccolo consiglio_: uso artura, un'opera al giorno con la sua storia, zoomando sui dettagli che ti sfuggirebbero"
-    ],
-    "chute": "scegli un dipinto e guardalo cinque minuti"
-   },
-   "lv": {
-    "nom": "viena glezna, lēnām",
-    "accroche": "skaties, līdz ieraugi _ko jaunu_",
-    "colonne": [
-     "glezna ir mierīga un nekustīga, tāpēc acis atpūšas, kamēr prāts paliek ziņkārīgs",
-     "_padoms_: es izmantoju lietotni artura, katru dienu viens mākslas darbs ar stāstu un tuvplāniem detaļām, ko tu palaistu garām"
-    ],
-    "chute": "izvēlies vienu gleznu un skaties piecas minūtes"
-   },
-   "pt-BR": {
-    "nom": "uma pintura, devagar",
-    "accroche": "olhe até ver _algo novo_",
-    "colonne": [
-     "uma pintura é calma e parada, então os olhos descansam enquanto a mente fica curiosa",
-     "_dica_: eu uso o artura, uma obra de arte por dia com sua história, com zoom nos detalhes que você perderia"
-    ],
-    "chute": "escolha uma pintura e olhe por cinco minutos"
-   },
-   "ro": {
-    "nom": "un tablou, încet",
-    "accroche": "privește până vezi _ceva nou_",
-    "colonne": [
-     "un tablou e calm și nemișcat, ochii se odihnesc, iar mintea rămâne curioasă",
-     "_sfat_: folosesc aplicația artura, o operă de artă pe zi cu povestea ei, cu zoom pe detaliile pe care le-ai rata"
-    ],
-    "chute": "alege un tablou și privește-l cinci minute"
-   },
-   "sr": {
-    "nom": "jedna slika, polako",
-    "accroche": "gledaj dok ne vidiš _nešto novo_",
-    "colonne": [
-     "slika je mirna i nepomična, pa oči odmaraju dok um ostaje radoznao",
-     "_pro tip_: koristim aplikaciju artura, jedno umetničko delo dnevno sa pričom, uz zumiranje detalja koje bi propustio"
-    ],
-    "chute": "izaberi jednu sliku i gledaj je pet minuta"
-   },
-   "tr": {
-    "nom": "tek bir tablo, yavaşça",
-    "accroche": "_yeni bir şey_ görene kadar bak",
-    "colonne": [
-     "bir tablo sakin ve durgundur, gözlerin dinlenirken zihnin meraklı kalır",
-     "_ipucu_: artura uygulamasını kullanıyorum, her gün hikayesiyle bir eser ve kaçıracağın detaylara yakın çekim"
-    ],
-    "chute": "bir tablo seç ve beş dakika bak"
-   }
-  },
-  {
-   "type": "loisir",
-   "photo": "images/photos/bain.jpg",
-   "cadrage": {
-    "y": 0.5
-   },
-   "en": {
-    "nom": "a warm bath",
-    "accroche": "warm water and _no screen_ _allowed_",
-    "colonne": [
-     "a bath is one of the few places your phone can't follow you, and your body slows down"
-    ],
-    "chute": "leave the phone outside the door"
-   },
-   "bg": {
-    "nom": "топла вана",
-    "accroche": "топла вода и _никакъв екран_",
-    "colonne": [
-     "ваната е едно от малкото места, където телефонът не може да те последва, и тялото се отпуска"
-    ],
-    "chute": "остави телефона пред вратата"
-   },
-   "cs": {
-    "nom": "teplá vana",
-    "accroche": "teplá voda a _obrazovky_ _zakázané_",
-    "colonne": [
-     "vana je jedno z mála míst, kam tě telefon nenásleduje, a tělo se zpomalí"
-    ],
-    "chute": "nech telefon za dveřmi"
-   },
-   "de": {
-    "nom": "ein warmes bad",
-    "accroche": "warmes wasser und _kein bildschirm_ _erlaubt_",
-    "colonne": [
-     "die badewanne ist einer der wenigen orte, wohin dir dein handy nicht folgt, und der körper fährt runter"
-    ],
-    "chute": "lass das handy vor der tür"
-   },
-   "el": {
-    "nom": "ένα ζεστό μπάνιο",
-    "accroche": "ζεστό νερό και _καμία_ _οθόνη_",
-    "colonne": [
-     "το μπάνιο είναι από τα λίγα μέρη όπου το κινητό δεν σε ακολουθεί, και το σώμα χαλαρώνει"
-    ],
-    "chute": "άφησε το κινητό έξω από την πόρτα"
-   },
-   "es-419": {
-    "nom": "un baño caliente",
-    "accroche": "agua caliente y _pantalla_ _prohibida_",
-    "colonne": [
-     "el baño es de los pocos lugares adonde tu celular no te sigue, y tu cuerpo baja el ritmo"
-    ],
-    "chute": "deja el celular afuera de la puerta"
-   },
-   "fr": {
-    "nom": "un bain chaud",
-    "accroche": "eau chaude et _écran_ _interdit_",
-    "colonne": [
-     "le bain est l'un des rares endroits où ton téléphone ne te suit pas, et ton corps ralentit"
-    ],
-    "chute": "laisse le téléphone derrière la porte"
-   },
-   "hu": {
-    "nom": "egy meleg fürdő",
-    "accroche": "meleg víz és _tilos a képernyő_",
-    "colonne": [
-     "a fürdő azon kevés hely egyike, ahová a telefonod nem követ, és a tested is lelassul"
-    ],
-    "chute": "hagyd a telefont az ajtón kívül"
-   },
-   "it": {
-    "nom": "un bagno caldo",
-    "accroche": "acqua calda e _schermi_ _vietati_",
-    "colonne": [
-     "il bagno è uno dei pochi posti dove il telefono non ti segue, e il corpo rallenta"
-    ],
-    "chute": "lascia il telefono fuori dalla porta"
-   },
-   "lv": {
-    "nom": "silta vanna",
-    "accroche": "silts ūdens un _ekrāni_ _aizliegti_",
-    "colonne": [
-     "vanna ir viena no retajām vietām, kur telefons tev neseko, un ķermenis nomierinās"
-    ],
-    "chute": "atstāj telefonu aiz durvīm"
-   },
-   "pt-BR": {
-    "nom": "um banho quente",
-    "accroche": "água quente e _tela proibida_",
-    "colonne": [
-     "a banheira é um dos poucos lugares onde o celular não te segue, e o corpo desacelera"
-    ],
-    "chute": "deixe o celular do lado de fora da porta"
-   },
-   "ro": {
-    "nom": "o baie caldă",
-    "accroche": "apă caldă și _niciun ecran_",
-    "colonne": [
-     "cada e unul dintre puținele locuri unde telefonul nu te poate urma, iar corpul se liniștește"
-    ],
-    "chute": "lasă telefonul în afara ușii"
-   },
-   "sr": {
-    "nom": "topla kupka",
-    "accroche": "topla voda i _ekran zabranjen_",
-    "colonne": [
-     "kada je jedno od retkih mesta gde telefon ne može za tobom, a telo se usporava"
-    ],
-    "chute": "ostavi telefon ispred vrata"
-   },
-   "tr": {
-    "nom": "ılık bir banyo",
-    "accroche": "ılık su ve _ekran_ _yasak_",
-    "colonne": [
-     "banyo, telefonunun seni takip edemediği nadir yerlerden biri, vücudun da yavaşlar"
-    ],
-    "chute": "telefonu kapının dışında bırak"
-   }
-  }
- ]
+  "slides": [
+    {
+      "type": "couverture",
+      "photo": "images/photos/irm-040.jpg",
+      "en": {
+        "titre": "5 ways to rest your brain that\naren't your phone",
+        "note": "(neuroscience backed)"
+      },
+      "bg": {
+        "titre": "5 начина да почине\nмозъкът ти без телефон",
+        "note": "(подкрепено от невронауката)"
+      },
+      "cs": {
+        "titre": "5 způsobů, jak nechat mozek\nodpočinout bez telefonu",
+        "note": "(podloženo neurovědou)"
+      },
+      "de": {
+        "titre": "5 pausen für dein gehirn,\ndie nicht dein handy sind",
+        "note": "(neurowissenschaftlich belegt)"
+      },
+      "el": {
+        "titre": "5 τρόποι να ξεκουράσεις\nτο μυαλό χωρίς κινητό",
+        "note": "(με βάση τη νευροεπιστήμη)"
+      },
+      "es-419": {
+        "titre": "5 formas de descansar tu\ncerebro sin el celular",
+        "note": "(respaldado por la neurociencia)"
+      },
+      "fr": {
+        "titre": "5 façons de reposer ton\ncerveau sans ton téléphone",
+        "note": "(selon les neurosciences)"
+      },
+      "hu": {
+        "titre": "5 módja az agy pihentetésének,\nés egyik sem a telefon",
+        "note": "(idegtudományi alapon)"
+      },
+      "it": {
+        "titre": "5 modi per far riposare il\ncervello senza telefono",
+        "note": "(basato sulle neuroscienze)"
+      },
+      "lv": {
+        "titre": "5 veidi, kā atpūtināt\nsmadzenes bez telefona",
+        "note": "(balstīts neirozinātnē)"
+      },
+      "pt-BR": {
+        "titre": "5 jeitos de descansar o\ncérebro que não são o celular",
+        "note": "(baseado em neurociência)"
+      },
+      "ro": {
+        "titre": "5 moduri de odihnă pentru\ncreier, fără telefon",
+        "note": "(susținut de neuroștiință)"
+      },
+      "sr": {
+        "titre": "5 načina da odmoriš mozak\nkoji nisu telefon",
+        "note": "(potvrđeno neuronaukom)"
+      },
+      "tr": {
+        "titre": "beynini telefonsuz\ndinlendirmenin 5 yolu",
+        "note": "(nörobilim destekli)"
+      }
+    },
+    {
+      "type": "loisir",
+      "photo": "images/photos/nuages.jpg",
+      "cadrage": {
+        "y": 0.5
+      },
+      "en": {
+        "nom": "lie down and watch the clouds",
+        "accroche": "nothing to _read_, nothing to _answer_",
+        "colonne": [
+          "looking at the sky gives your eyes something slow to follow, a real rest for a busy brain"
+        ],
+        "chute": "ten minutes on the grass, phone in your bag"
+      },
+      "bg": {
+        "nom": "легни и гледай облаците",
+        "accroche": "нищо за _четене_, нищо за _отговаряне_",
+        "colonne": [
+          "небето дава на очите нещо бавно за следене, истинска почивка за зает мозък"
+        ],
+        "chute": "десет минути на тревата, телефонът в чантата"
+      },
+      "cs": {
+        "nom": "lehni si a sleduj mraky",
+        "accroche": "nic ke _čtení_, nic k _odpovídání_",
+        "colonne": [
+          "pohled na oblohu dá očím něco pomalého ke sledování, opravdový odpočinek pro zaneprázdněný mozek"
+        ],
+        "chute": "deset minut v trávě, telefon v tašce"
+      },
+      "de": {
+        "nom": "liegen und wolken schauen",
+        "accroche": "nichts zu _lesen_, nichts zu _beantworten_",
+        "colonne": [
+          "in den himmel zu schauen gibt deinen augen etwas langsames zum folgen, echte ruhe für einen vollen kopf"
+        ],
+        "chute": "zehn minuten ins gras, handy in die tasche"
+      },
+      "el": {
+        "nom": "ξάπλωσε και δες τα σύννεφα",
+        "accroche": "τίποτα να _διαβάσεις_, τίποτα να _απαντήσεις_",
+        "colonne": [
+          "ο ουρανός δίνει στα μάτια κάτι αργό να ακολουθήσουν, αληθινή ξεκούραση για ένα γεμάτο μυαλό"
+        ],
+        "chute": "δέκα λεπτά στο γρασίδι, κινητό στην τσάντα"
+      },
+      "es-419": {
+        "nom": "acostarte a ver las nubes",
+        "accroche": "nada que _leer_, nada que _contestar_",
+        "colonne": [
+          "mirar el cielo le da a tus ojos algo lento que seguir, un descanso real para un cerebro ocupado"
+        ],
+        "chute": "diez minutos en el pasto, celular en la mochila"
+      },
+      "fr": {
+        "nom": "regarder les nuages",
+        "accroche": "rien à _lire_, rien à _répondre_",
+        "colonne": [
+          "regarder le ciel donne à tes yeux quelque chose de lent à suivre, un vrai repos pour un cerveau occupé"
+        ],
+        "chute": "dix minutes dans l'herbe, téléphone dans le sac"
+      },
+      "hu": {
+        "nom": "feküdj le és nézd a felhőket",
+        "accroche": "nincs mit _olvasni_, nincs mire _válaszolni_",
+        "colonne": [
+          "az ég nézése valami lassút ad a szemednek, igazi pihenés egy pörgő agynak"
+        ],
+        "chute": "tíz perc a fűben, a telefon a táskában"
+      },
+      "it": {
+        "nom": "guardare le nuvole",
+        "accroche": "niente da _leggere_, niente a cui _rispondere_",
+        "colonne": [
+          "guardare il cielo dà agli occhi qualcosa di lento da seguire, un vero riposo per un cervello pieno"
+        ],
+        "chute": "dieci minuti sull'erba, telefono nella borsa"
+      },
+      "lv": {
+        "nom": "apgulies un vēro mākoņus",
+        "accroche": "nav ko _lasīt_, nav uz ko _atbildēt_",
+        "colonne": [
+          "skatoties debesīs, acīm ir kaut kas lēns, ko sekot, īsta atpūta aizņemtām smadzenēm"
+        ],
+        "chute": "desmit minūtes zālē, telefons somā"
+      },
+      "pt-BR": {
+        "nom": "deite e olhe as nuvens",
+        "accroche": "nada pra _ler_, nada pra _responder_",
+        "colonne": [
+          "olhar o céu dá aos olhos algo lento pra seguir, um descanso de verdade pra um cérebro agitado"
+        ],
+        "chute": "dez minutos na grama, celular na bolsa"
+      },
+      "ro": {
+        "nom": "întinde-te și privește norii",
+        "accroche": "nimic de _citit_, nimic de _răspuns_",
+        "colonne": [
+          "cerul le dă ochilor ceva lent de urmărit, o odihnă reală pentru un creier aglomerat"
+        ],
+        "chute": "zece minute pe iarbă, telefonul în geantă"
+      },
+      "sr": {
+        "nom": "lezi i gledaj oblake",
+        "accroche": "ništa za _čitanje_, ništa za _odgovaranje_",
+        "colonne": [
+          "gledanje neba daje očima nešto sporo da prate, pravi odmor za zauzet mozak"
+        ],
+        "chute": "deset minuta na travi, telefon u torbi"
+      },
+      "tr": {
+        "nom": "uzan ve bulutları izle",
+        "accroche": "_okunacak_ bir şey yok, _cevaplanacak_ bir şey yok",
+        "colonne": [
+          "gökyüzüne bakmak gözlerine yavaş bir şey verir, yoğun bir beyin için gerçek bir dinlenme"
+        ],
+        "chute": "çimde on dakika, telefon çantada"
+      }
+    },
+    {
+      "type": "calyra",
+      "photo": "images/banque/repas-040.jpg",
+      "cadrage": {
+        "y": 0.5
+      },
+      "en": {
+        "nom": "eating without a screen",
+        "accroche": "just you and _your bowl_",
+        "colonne": [
+          "a meal with no input is ten minutes of rest your brain almost never gets",
+          "_pro tip_: the calyra app estimates the calories and protein from one photo of my plate"
+        ],
+        "chute": "phone in another room, eat slowly, notice the taste"
+      }
+    },
+    {
+      "type": "loisir",
+      "photo": "images/photos/vinyle.jpg",
+      "cadrage": {
+        "y": 0.5
+      },
+      "en": {
+        "nom": "listen to one full album",
+        "accroche": "no skipping, _no scrolling_, _just listening_",
+        "colonne": [
+          "one album start to finish gives your brain one simple thing to do for forty minutes"
+        ],
+        "chute": "lie on the floor and press play"
+      },
+      "bg": {
+        "nom": "чуй цял албум",
+        "accroche": "без прескачане, _без скролване_, _само слушане_",
+        "colonne": [
+          "един албум от начало до край дава на мозъка една проста задача за четиридесет минути"
+        ],
+        "chute": "легни на пода и пусни"
+      },
+      "cs": {
+        "nom": "poslechni si celé album",
+        "accroche": "bez přeskakování, _bez scrollování_, _jen poslech_",
+        "colonne": [
+          "jedno album od začátku do konce dá mozku na čtyřicet minut jeden jednoduchý úkol"
+        ],
+        "chute": "lehni si na zem a pusť ho"
+      },
+      "de": {
+        "nom": "ein ganzes album hören",
+        "accroche": "kein skippen, _kein scrollen_, _nur hören_",
+        "colonne": [
+          "ein album von anfang bis ende gibt deinem kopf vierzig minuten lang eine einfache aufgabe"
+        ],
+        "chute": "leg dich auf den boden und drück play"
+      },
+      "el": {
+        "nom": "άκου ένα ολόκληρο άλμπουμ",
+        "accroche": "χωρίς _skip_, χωρίς _σκρολ_, μόνο άκου",
+        "colonne": [
+          "ένα άλμπουμ από την αρχή ως το τέλος δίνει στο μυαλό ένα απλό πράγμα για σαράντα λεπτά"
+        ],
+        "chute": "ξάπλωσε στο πάτωμα και πάτα play"
+      },
+      "es-419": {
+        "nom": "escuchar un álbum completo",
+        "accroche": "sin _saltar_, sin _scroll_, solo escuchar",
+        "colonne": [
+          "un álbum de principio a fin le da a tu cerebro una sola cosa simple durante cuarenta minutos"
+        ],
+        "chute": "acuéstate en el piso y dale play"
+      },
+      "fr": {
+        "nom": "écouter un album entier",
+        "accroche": "pas de _zapping_, pas de _scroll_, juste écouter",
+        "colonne": [
+          "un album du début à la fin donne à ton cerveau une seule chose simple à faire pendant quarante minutes"
+        ],
+        "chute": "allonge-toi par terre et lance-le"
+      },
+      "hu": {
+        "nom": "hallgass végig egy albumot",
+        "accroche": "se _léptetés_, se _görgetés_, _csak zene_",
+        "colonne": [
+          "egy album elejétől a végéig negyven percre egyetlen egyszerű feladatot ad az agyadnak"
+        ],
+        "chute": "feküdj le a földre és nyomd meg a lejátszást"
+      },
+      "it": {
+        "nom": "ascoltare un album intero",
+        "accroche": "niente _salti_, niente _scroll_, solo ascolto",
+        "colonne": [
+          "un album dall'inizio alla fine dà al cervello una sola cosa semplice da fare per quaranta minuti"
+        ],
+        "chute": "sdraiati sul pavimento e premi play"
+      },
+      "lv": {
+        "nom": "noklausies visu albumu",
+        "accroche": "bez izlaišanas, _bez ritināšanas_, _tikai klausies_",
+        "colonne": [
+          "viens albums no sākuma līdz beigām dod smadzenēm vienu vienkāršu darbu četrdesmit minūtes"
+        ],
+        "chute": "apgulies uz grīdas un spied play"
+      },
+      "pt-BR": {
+        "nom": "ouça um álbum inteiro",
+        "accroche": "sem _pular_, sem _rolar_, _só ouvir_",
+        "colonne": [
+          "um álbum do começo ao fim dá ao cérebro uma única coisa simples pra fazer por quarenta minutos"
+        ],
+        "chute": "deite no chão e aperte o play"
+      },
+      "ro": {
+        "nom": "ascultă un album întreg",
+        "accroche": "fără sărituri, _fără scroll_, _doar ascultat_",
+        "colonne": [
+          "un album de la cap la coadă îi dă creierului un singur lucru simplu timp de patruzeci de minute"
+        ],
+        "chute": "întinde-te pe podea și apasă play"
+      },
+      "sr": {
+        "nom": "preslušaj ceo album",
+        "accroche": "bez _preskakanja_, bez _skrolovanja_",
+        "colonne": [
+          "jedan album od početka do kraja daje mozgu jednu jednostavnu stvar na četrdeset minuta"
+        ],
+        "chute": "lezi na pod i pusti ploču"
+      },
+      "tr": {
+        "nom": "bir albümü baştan sona dinle",
+        "accroche": "atlamak yok, _kaydırmak yok_, _sadece dinlemek_",
+        "colonne": [
+          "baştan sona bir albüm, beynine kırk dakika boyunca tek ve basit bir iş verir"
+        ],
+        "chute": "yere uzan ve oynat'a bas"
+      }
+    },
+    {
+      "type": "artura",
+      "photo": "images/banque/a-trone-or.jpg",
+      "cadrage": {
+        "y": 0.4
+      },
+      "en": {
+        "nom": "one painting, slowly",
+        "accroche": "look until you see _something new_",
+        "colonne": [
+          "a painting is calm and still, so your eyes can rest while your mind stays curious",
+          "_pro tip_: i use artura, one artwork a day with its story, zooming into the details you'd miss"
+        ],
+        "chute": "pick one painting and look for five minutes"
+      },
+      "bg": {
+        "nom": "една картина, бавно",
+        "accroche": "гледай, докато видиш _нещо ново_",
+        "colonne": [
+          "картината е спокойна и неподвижна, очите почиват, а умът остава любопитен",
+          "_съвет_: ползвам artura, по едно произведение на ден с историята му и зуум върху детайлите, които иначе пропускаш"
+        ],
+        "chute": "избери една картина и гледай пет минути"
+      },
+      "cs": {
+        "nom": "jeden obraz, pomalu",
+        "accroche": "dívej se, dokud neuvidíš _něco nového_",
+        "colonne": [
+          "obraz je klidný a nehybný, oči odpočívají a mysl zůstává zvědavá",
+          "_tip_: používám aplikaci artura, jedno umělecké dílo denně s příběhem a detaily, které bys přehlédl"
+        ],
+        "chute": "vyber si jeden obraz a dívej se pět minut"
+      },
+      "de": {
+        "nom": "ein gemälde, ganz langsam",
+        "accroche": "schau, bis du _etwas neues_ siehst",
+        "colonne": [
+          "ein gemälde ist ruhig und still, deine augen ruhen sich aus und der kopf bleibt neugierig",
+          "_pro tipp_: ich nutze artura, jeden tag ein kunstwerk mit seiner geschichte, mit zoom auf details, die man sonst übersieht"
+        ],
+        "chute": "nimm ein gemälde und schau fünf minuten"
+      },
+      "el": {
+        "nom": "ένας πίνακας, αργά",
+        "accroche": "κοίτα μέχρι να δεις _κάτι καινούργιο_",
+        "colonne": [
+          "ένας πίνακας είναι ήρεμος και ακίνητος, τα μάτια ξεκουράζονται ενώ το μυαλό μένει περίεργο",
+          "_μικρό tip_: χρησιμοποιώ το artura, ένα έργο τέχνης τη μέρα με την ιστορία του, με ζουμ στις λεπτομέρειες που θα έχανες"
+        ],
+        "chute": "διάλεξε έναν πίνακα και κοίτα τον πέντε λεπτά"
+      },
+      "es-419": {
+        "nom": "una pintura, despacio",
+        "accroche": "mira hasta ver _algo nuevo_",
+        "colonne": [
+          "una pintura es tranquila y quieta, así tus ojos descansan mientras tu mente sigue curiosa",
+          "_tip extra_: uso artura, una obra al día con su historia, con zoom a los detalles que se te pasarían"
+        ],
+        "chute": "elige una pintura y mírala cinco minutos"
+      },
+      "fr": {
+        "nom": "un tableau, lentement",
+        "accroche": "regarde jusqu'à voir _quelque chose de neuf_",
+        "colonne": [
+          "un tableau est calme et immobile, tes yeux se reposent pendant que ton esprit reste curieux",
+          "_petite astuce_: j'utilise artura, une œuvre par jour avec son histoire, en zoomant sur les détails qu'on raterait"
+        ],
+        "chute": "choisis un tableau et regarde-le cinq minutes"
+      },
+      "hu": {
+        "nom": "egy festmény, lassan",
+        "accroche": "nézd, amíg _valami újat_ nem látsz",
+        "colonne": [
+          "egy festmény nyugodt és mozdulatlan, így a szemed pihen, a fejed mégis kíváncsi marad",
+          "_pro tip_: az artura appot használom: napi egy műalkotás a történetével, ráközelítve a részletekre, amiket elsiklanál"
+        ],
+        "chute": "válassz egy festményt és nézd öt percig"
+      },
+      "it": {
+        "nom": "un dipinto, lentamente",
+        "accroche": "guarda finché vedi _qualcosa di nuovo_",
+        "colonne": [
+          "un dipinto è calmo e fermo, così gli occhi riposano mentre la mente resta curiosa",
+          "_piccolo consiglio_: uso artura, un'opera al giorno con la sua storia, zoomando sui dettagli che ti sfuggirebbero"
+        ],
+        "chute": "scegli un dipinto e guardalo cinque minuti"
+      },
+      "lv": {
+        "nom": "viena glezna, lēnām",
+        "accroche": "skaties, līdz ieraugi _ko jaunu_",
+        "colonne": [
+          "glezna ir mierīga un nekustīga, tāpēc acis atpūšas, kamēr prāts paliek ziņkārīgs",
+          "_padoms_: es izmantoju lietotni artura, katru dienu viens mākslas darbs ar stāstu un tuvplāniem detaļām, ko tu palaistu garām"
+        ],
+        "chute": "izvēlies vienu gleznu un skaties piecas minūtes"
+      },
+      "pt-BR": {
+        "nom": "uma pintura, devagar",
+        "accroche": "olhe até ver _algo novo_",
+        "colonne": [
+          "uma pintura é calma e parada, então os olhos descansam enquanto a mente fica curiosa",
+          "_dica_: eu uso o artura, uma obra de arte por dia com sua história, com zoom nos detalhes que você perderia"
+        ],
+        "chute": "escolha uma pintura e olhe por cinco minutos"
+      },
+      "ro": {
+        "nom": "un tablou, încet",
+        "accroche": "privește până vezi _ceva nou_",
+        "colonne": [
+          "un tablou e calm și nemișcat, ochii se odihnesc, iar mintea rămâne curioasă",
+          "_sfat_: folosesc aplicația artura, o operă de artă pe zi cu povestea ei, cu zoom pe detaliile pe care le-ai rata"
+        ],
+        "chute": "alege un tablou și privește-l cinci minute"
+      },
+      "sr": {
+        "nom": "jedna slika, polako",
+        "accroche": "gledaj dok ne vidiš _nešto novo_",
+        "colonne": [
+          "slika je mirna i nepomična, pa oči odmaraju dok um ostaje radoznao",
+          "_pro tip_: koristim aplikaciju artura, jedno umetničko delo dnevno sa pričom, uz zumiranje detalja koje bi propustio"
+        ],
+        "chute": "izaberi jednu sliku i gledaj je pet minuta"
+      },
+      "tr": {
+        "nom": "tek bir tablo, yavaşça",
+        "accroche": "_yeni bir şey_ görene kadar bak",
+        "colonne": [
+          "bir tablo sakin ve durgundur, gözlerin dinlenirken zihnin meraklı kalır",
+          "_ipucu_: artura uygulamasını kullanıyorum, her gün hikayesiyle bir eser ve kaçıracağın detaylara yakın çekim"
+        ],
+        "chute": "bir tablo seç ve beş dakika bak"
+      }
+    },
+    {
+      "type": "loisir",
+      "photo": "images/photos/bain.jpg",
+      "cadrage": {
+        "y": 0.5
+      },
+      "en": {
+        "nom": "a warm bath",
+        "accroche": "warm water and _no screen_ _allowed_",
+        "colonne": [
+          "a bath is one of the few places your phone can't follow you, and your body slows down"
+        ],
+        "chute": "leave the phone outside the door"
+      },
+      "bg": {
+        "nom": "топла вана",
+        "accroche": "топла вода и _никакъв екран_",
+        "colonne": [
+          "ваната е едно от малкото места, където телефонът не може да те последва, и тялото се отпуска"
+        ],
+        "chute": "остави телефона пред вратата"
+      },
+      "cs": {
+        "nom": "teplá vana",
+        "accroche": "teplá voda a _obrazovky_ _zakázané_",
+        "colonne": [
+          "vana je jedno z mála míst, kam tě telefon nenásleduje, a tělo se zpomalí"
+        ],
+        "chute": "nech telefon za dveřmi"
+      },
+      "de": {
+        "nom": "ein warmes bad",
+        "accroche": "warmes wasser und _kein bildschirm_ _erlaubt_",
+        "colonne": [
+          "die badewanne ist einer der wenigen orte, wohin dir dein handy nicht folgt, und der körper fährt runter"
+        ],
+        "chute": "lass das handy vor der tür"
+      },
+      "el": {
+        "nom": "ένα ζεστό μπάνιο",
+        "accroche": "ζεστό νερό και _καμία_ _οθόνη_",
+        "colonne": [
+          "το μπάνιο είναι από τα λίγα μέρη όπου το κινητό δεν σε ακολουθεί, και το σώμα χαλαρώνει"
+        ],
+        "chute": "άφησε το κινητό έξω από την πόρτα"
+      },
+      "es-419": {
+        "nom": "un baño caliente",
+        "accroche": "agua caliente y _pantalla_ _prohibida_",
+        "colonne": [
+          "el baño es de los pocos lugares adonde tu celular no te sigue, y tu cuerpo baja el ritmo"
+        ],
+        "chute": "deja el celular afuera de la puerta"
+      },
+      "fr": {
+        "nom": "un bain chaud",
+        "accroche": "eau chaude et _écran_ _interdit_",
+        "colonne": [
+          "le bain est l'un des rares endroits où ton téléphone ne te suit pas, et ton corps ralentit"
+        ],
+        "chute": "laisse le téléphone derrière la porte"
+      },
+      "hu": {
+        "nom": "egy meleg fürdő",
+        "accroche": "meleg víz és _tilos a képernyő_",
+        "colonne": [
+          "a fürdő azon kevés hely egyike, ahová a telefonod nem követ, és a tested is lelassul"
+        ],
+        "chute": "hagyd a telefont az ajtón kívül"
+      },
+      "it": {
+        "nom": "un bagno caldo",
+        "accroche": "acqua calda e _schermi_ _vietati_",
+        "colonne": [
+          "il bagno è uno dei pochi posti dove il telefono non ti segue, e il corpo rallenta"
+        ],
+        "chute": "lascia il telefono fuori dalla porta"
+      },
+      "lv": {
+        "nom": "silta vanna",
+        "accroche": "silts ūdens un _ekrāni_ _aizliegti_",
+        "colonne": [
+          "vanna ir viena no retajām vietām, kur telefons tev neseko, un ķermenis nomierinās"
+        ],
+        "chute": "atstāj telefonu aiz durvīm"
+      },
+      "pt-BR": {
+        "nom": "um banho quente",
+        "accroche": "água quente e _tela proibida_",
+        "colonne": [
+          "a banheira é um dos poucos lugares onde o celular não te segue, e o corpo desacelera"
+        ],
+        "chute": "deixe o celular do lado de fora da porta"
+      },
+      "ro": {
+        "nom": "o baie caldă",
+        "accroche": "apă caldă și _niciun ecran_",
+        "colonne": [
+          "cada e unul dintre puținele locuri unde telefonul nu te poate urma, iar corpul se liniștește"
+        ],
+        "chute": "lasă telefonul în afara ușii"
+      },
+      "sr": {
+        "nom": "topla kupka",
+        "accroche": "topla voda i _ekran zabranjen_",
+        "colonne": [
+          "kada je jedno od retkih mesta gde telefon ne može za tobom, a telo se usporava"
+        ],
+        "chute": "ostavi telefon ispred vrata"
+      },
+      "tr": {
+        "nom": "ılık bir banyo",
+        "accroche": "ılık su ve _ekran_ _yasak_",
+        "colonne": [
+          "banyo, telefonunun seni takip edemediği nadir yerlerden biri, vücudun da yavaşlar"
+        ],
+        "chute": "telefonu kapının dışında bırak"
+      }
+    }
+  ]
 }

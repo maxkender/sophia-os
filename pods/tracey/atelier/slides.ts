@@ -6,9 +6,10 @@
 // - un loisir : son nom (56 px), une accroche (41 px) aux mots soulignés, une
 //   photo de 465 px à gauche, une colonne de texte à droite, une chute
 //   sous la photo ;
-// - les slides d'appli (une Atala, une Artura dans chaque post) : un loisir
-//   comme les autres dont la photo porte le LOGO de l'appli dans son coin, et
-//   le « pro tip: … » de la colonne cite l'appli (chez elle : Brainmaxx).
+// - les slides d'appli (une Calyra, une Artura dans chaque post ; Calyra a pris
+//   la place d'Atala le 01/12) : un loisir comme les autres dont la photo porte
+//   le LOGO de l'appli dans son coin, et le « pro tip: … » de la colonne cite
+//   l'appli (chez elle : Brainmaxx).
 // Mots soulignés : entre `_` (« your _phone can't come_ ») ; chaque mot est
 // souligné à part, comme chez elle.
 
@@ -24,9 +25,12 @@ export const H = 1440;
 const ENCRE = "#000000";
 
 /** Les applis du podz : leur slide et leur logo (icône de l'App Store, 1024 px). */
+// Calyra (01/12, migration 0899, à la place d'Atala) : son logo (copié de maya)
+// a un bord noir hors de son carré arrondi, rogné au rendu (`rogne`, la part
+// coupée de chaque côté).
 export const APPLIS = {
-  atala: { logo: "assets/atala/icone.png" },
-  artura: { logo: "assets/artura/icone.png" },
+  calyra: { logo: "assets/calyra/logo.png", rogne: 0.03 },
+  artura: { logo: "assets/artura/icone.png", rogne: 0 },
 } as const;
 export type SlugAppli = keyof typeof APPLIS;
 
@@ -218,7 +222,9 @@ async function loisir(ctx: Ctx, s: Slide, c: TexteLoisir) {
     ctx.save();
     rectArrondi(ctx, xl, yl, cote, cote, cote * 0.2237);
     ctx.clip();
-    ctx.drawImage(await image(APPLIS[appli].logo), xl, yl, cote, cote);
+    const logo = await image(APPLIS[appli].logo);
+    const r = APPLIS[appli].rogne * logo.width;
+    ctx.drawImage(logo, r, r, logo.width - 2 * r, logo.height - 2 * r, xl, yl, cote, cote);
     ctx.restore();
     ctx.fillStyle = ENCRE;
   }

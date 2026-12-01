@@ -1,0 +1,158 @@
+{
+  "id": "rt-027",
+  "type_bleo": "full_test",
+  "titre": {
+    "en": "music topics that will change how u listen"
+  },
+  "legendes": {
+    "en": "u listen to music every day. almost nobody knows why it makes them feel things.\n\nmusic theory, instruments from everywhere, genres, how sound actually works and famous pieces u already know.\n\npick one and put ur headphones on.\n\nsave this for ur next long walk.\n\n#music #musictheory #learning #curiosity #studytok"
+  },
+  "musique": {
+    "titre": "original sound - starxedittt",
+    "url": "https://www.tiktok.com/music/original-sound-7661656522539223815"
+  },
+  "banque": {
+    "images/banque/guitares.jpg": "096f6be5-e51c-4a2f-b1e2-007ecb7a4cd1",
+    "images/banque/mains-piano.jpg": "7055ddbf-6c42-41c5-9b85-364f3375beb1"
+  },
+  "notes": "Full test, sans post source : format et famille de @raretheory_ (« topic to research when u're bored », 652,5 k et 151,1 k), même gabarit, même musique. Accroche neuve. Notions réelles de musique, œuvres du domaine public, aucune marque. Slide Sophia (4, « 03 — where i learn it ») : son LOGO, jamais une capture ; cta C. Photos : guitares sur un support (096f6be5), mains au piano avec partition (7055ddbf), sans visage ni marque.",
+  "slides": [
+    {
+      "type": "couverture",
+      "photos": [
+        {
+          "image": "images/banque/guitares.jpg",
+          "cadrage": {
+            "x": 0.6,
+            "y": 0.5
+          }
+        },
+        {
+          "image": "images/banque/mains-piano.jpg",
+          "cadrage": {
+            "x": 0.6,
+            "y": 0.5
+          }
+        }
+      ],
+      "en": {
+        "titre": "music topics that will\nchange how u listen",
+        "sous_titre": "songs won't sound the same"
+      }
+    },
+    {
+      "type": "categorie",
+      "en": {
+        "titre": "Music Theory",
+        "sujets": [
+          "Scales",
+          "Chords",
+          "Major vs Minor",
+          "The Circle of Fifths",
+          "Rhythm and Meter",
+          "Syncopation",
+          "Harmony",
+          "Counterpoint",
+          "Key Changes",
+          "Dissonance",
+          "Intervals",
+          "The Blues Scale"
+        ]
+      }
+    },
+    {
+      "type": "categorie",
+      "en": {
+        "titre": "Instruments",
+        "sujets": [
+          "The Violin",
+          "The Pipe Organ",
+          "The Harpsichord",
+          "The Sitar",
+          "The Theremin",
+          "The Didgeridoo",
+          "The Bagpipes",
+          "The Kora",
+          "The Koto",
+          "The Steelpan",
+          "The Accordion",
+          "The Harp"
+        ]
+      }
+    },
+    {
+      "type": "categorie",
+      "en": {
+        "titre": "Genres",
+        "sujets": [
+          "Baroque",
+          "Jazz",
+          "Blues",
+          "Bossa Nova",
+          "Flamenco",
+          "Gospel",
+          "Reggae",
+          "Afrobeat",
+          "Opera",
+          "Funk",
+          "Indian Classical Music",
+          "Fado"
+        ]
+      }
+    },
+    {
+      "type": "sophia",
+      "en": {
+        "titre": "where i learn it",
+        "paragraphes": [
+          "Sophia gives me one lesson a day, written by actual professors, with a little quiz after. history, philosophy, science, geopolitics, literature, economics.",
+          "10 minutes a day, and now i notice things in songs i've heard a hundred times."
+        ]
+      }
+    },
+    {
+      "type": "categorie",
+      "en": {
+        "titre": "How Music Works",
+        "sujets": [
+          "Pitch and Frequency",
+          "Overtones",
+          "Perfect Pitch",
+          "Earworms",
+          "Why Songs Give Us Chills",
+          "The Mozart Effect",
+          "Equal Temperament",
+          "Sampling",
+          "Concert Hall Acoustics",
+          "Why Minor Keys Sound Sad",
+          "The Loudness War"
+        ]
+      }
+    },
+    {
+      "type": "categorie",
+      "en": {
+        "titre": "Famous Pieces",
+        "sujets": [
+          "The Four Seasons",
+          "Für Elise",
+          "Clair de Lune",
+          "The Rite of Spring",
+          "Boléro",
+          "Canon in D",
+          "Moonlight Sonata",
+          "Gymnopédies",
+          "Rhapsody in Blue",
+          "The Blue Danube"
+        ]
+      }
+    },
+    {
+      "type": "fin",
+      "en": {
+        "texte": "save this and pick one topic. then listen to ur favorite song again and hear what u missed.",
+        "gras": "OR.. keep listening without really hearing."
+      }
+    }
+  ]
+}

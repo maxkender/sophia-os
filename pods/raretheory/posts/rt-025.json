@@ -1,0 +1,163 @@
+{
+  "id": "rt-025",
+  "source": {
+    "url": "https://www.tiktok.com/@raretheory_/photo/7712836467067866388",
+    "vues": 2746,
+    "publie_le": "2026-11-27",
+    "accroche": "New skill ideas that you might want to try"
+  },
+  "titre": {
+    "en": "new skill ideas u might want to try"
+  },
+  "legendes": {
+    "en": "skills are the only thing u collect that nobody can take from u.\n\npractical ones, digital ones, skills that make u think better, creative ones and people skills.\n\nu don't need to master them. 30 days is enough to change how u see urself.\n\nsave this and pick one for this month.\n\n#skills #selfimprovement #learning #personaldevelopment #studytok"
+  },
+  "musique": {
+    "titre": "Early Under New Beginnings",
+    "url": "https://www.tiktok.com/music/Early-Under-New-Beginnings-7710264210790385715"
+  },
+  "banque": {
+    "images/banque/poterie-tour.jpg": "7ec38bc5-5670-4205-924a-1af92a52ea95",
+    "images/banque/tricot-rouge.jpg": "846a3885-e567-49e4-90e6-df0ebadc9df5"
+  },
+  "notes": "Preuve : « New skill ideas that you might want to try » de @raretheory_ (27/11, 2,7 k vues, 11,9 % d'enregistrements, relevé de veille du 30/11) : même famille (une catégorie de compétences par slide). Gabarit de rt-001 (catégories sans photo ni puces : l'atelier ne sait pas encore poser une photo par catégorie). Catégories et compétences à nous. Slide Sophia (3, « 02 — one lesson a night ») : son LOGO, jamais une capture ; cta A. Photos : mains au tour de potier (7ec38bc5), tricot bordeaux (846a3885), sans visage ni marque (3 autres écartées : Nike/Adidas, Pfaff, Feurich).",
+  "slides": [
+    {
+      "type": "couverture",
+      "photos": [
+        {
+          "image": "images/banque/poterie-tour.jpg",
+          "cadrage": {
+            "y": 0.45
+          }
+        },
+        {
+          "image": "images/banque/tricot-rouge.jpg",
+          "cadrage": {
+            "x": 0.5,
+            "y": 0.5
+          }
+        }
+      ],
+      "en": {
+        "titre": "new skill ideas that\nu might want to try",
+        "sous_titre": "pick one and give it 30 days"
+      }
+    },
+    {
+      "type": "categorie",
+      "en": {
+        "titre": "Practical Skills",
+        "sujets": [
+          "Cooking Without a Recipe",
+          "Basic First Aid",
+          "Changing a Tire",
+          "Budgeting",
+          "Basic Home Repairs",
+          "Knife Skills",
+          "Reading a Map",
+          "Ironing a Shirt",
+          "Tying Knots",
+          "Gardening",
+          "Fixing a Bike",
+          "Sewing a Button"
+        ]
+      }
+    },
+    {
+      "type": "categorie",
+      "en": {
+        "titre": "Digital Skills",
+        "sujets": [
+          "Touch Typing",
+          "Spreadsheets",
+          "Photo Editing",
+          "Video Editing",
+          "Basic Coding",
+          "Keyboard Shortcuts",
+          "Building a Website",
+          "Password Safety",
+          "Graphic Design",
+          "Making Good Slides",
+          "Spotting Fake News"
+        ]
+      }
+    },
+    {
+      "type": "sophia",
+      "en": {
+        "titre": "one lesson a night",
+        "paragraphes": [
+          "the skill i actually kept: every night i do one short lesson on Sophia. history, philosophy, science, geopolitics, literature, economics.",
+          "they're written by actual professors, with a little quiz after. it's the easiest one on this list to start tonight."
+        ]
+      }
+    },
+    {
+      "type": "categorie",
+      "en": {
+        "titre": "Thinking Skills",
+        "sujets": [
+          "Critical Thinking",
+          "Speed Reading",
+          "Note-Taking",
+          "Mental Math",
+          "Memory Techniques",
+          "Logic Puzzles",
+          "Decision Making",
+          "Problem Solving",
+          "Spotting Logical Fallacies",
+          "Asking Better Questions",
+          "Learning How to Learn"
+        ]
+      }
+    },
+    {
+      "type": "categorie",
+      "en": {
+        "titre": "Creative Skills",
+        "sujets": [
+          "Drawing",
+          "Calligraphy",
+          "Photography",
+          "Pottery",
+          "Knitting",
+          "Crochet",
+          "Playing the Piano",
+          "Songwriting",
+          "Creative Writing",
+          "Embroidery",
+          "Watercolor Painting",
+          "Singing"
+        ]
+      }
+    },
+    {
+      "type": "categorie",
+      "en": {
+        "titre": "People Skills",
+        "sujets": [
+          "Public Speaking",
+          "Active Listening",
+          "Negotiation",
+          "Small Talk",
+          "Storytelling",
+          "Giving Feedback",
+          "Remembering Names",
+          "Body Language",
+          "Conflict Resolution",
+          "Eye Contact",
+          "Saying No",
+          "Networking"
+        ]
+      }
+    },
+    {
+      "type": "fin",
+      "en": {
+        "texte": "save this and pick one skill for the next 30 days. u don't have to be good at it, u just have to start.",
+        "gras": "OR.. stay exactly the same person next year."
+      }
+    }
+  ]
+}

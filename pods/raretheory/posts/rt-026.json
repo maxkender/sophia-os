@@ -1,0 +1,159 @@
+{
+  "id": "rt-026",
+  "type_bleo": "full_test",
+  "titre": {
+    "en": "city topics that will make u see ur town differently"
+  },
+  "legendes": {
+    "en": "every city is a history book u walk through without reading.\n\nhow cities grew, how we move around them, the buildings, the hidden parts and the cities that were planned on paper.\n\npick one and look around next time u're outside.\n\nsave this for ur next city trip.\n\n#cities #history #architecture #curiosity #studytok"
+  },
+  "musique": {
+    "titre": "original sound - starxedittt",
+    "url": "https://www.tiktok.com/music/original-sound-7661656522539223815"
+  },
+  "banque": {
+    "images/banque/rue-pagode.jpg": "0d6edf09-aa3e-42de-9353-3851ba32fc12",
+    "images/banque/rue-nuit.jpg": "0201ee23-9864-4050-bb43-27a73b41517b"
+  },
+  "notes": "Full test, sans post source : format et famille de @raretheory_ (« topic to research when u're bored », 652,5 k et 151,1 k), même gabarit, même musique. Accroche neuve. Sujets réels d'urbanisme et d'histoire des villes, vérifiés. Slide Sophia (3, « 02 — what i read first ») : son LOGO, jamais une capture ; cta B. Photos : rue de Kyoto et pagode le soir (0d6edf09), rue la nuit vue d'un balcon (0201ee23), sans visage ni marque.",
+  "slides": [
+    {
+      "type": "couverture",
+      "photos": [
+        {
+          "image": "images/banque/rue-pagode.jpg",
+          "cadrage": {
+            "y": 0.5
+          }
+        },
+        {
+          "image": "images/banque/rue-nuit.jpg",
+          "cadrage": {
+            "x": 0.4,
+            "y": 0.5
+          }
+        }
+      ],
+      "en": {
+        "titre": "city topics that will\nmake u see ur town\ndifferently"
+      }
+    },
+    {
+      "type": "categorie",
+      "en": {
+        "titre": "How Cities Grew",
+        "sujets": [
+          "Ancient Rome",
+          "Çatalhöyük",
+          "Mohenjo-daro",
+          "Uruk",
+          "Medieval Walled Towns",
+          "Market Squares",
+          "The Industrial Revolution",
+          "Suburbs",
+          "Boomtowns",
+          "Ghost Towns",
+          "Megacities",
+          "Urban Sprawl"
+        ]
+      }
+    },
+    {
+      "type": "categorie",
+      "en": {
+        "titre": "Transport",
+        "sujets": [
+          "The London Underground",
+          "The Paris Métro",
+          "Trams",
+          "Cable Cars",
+          "The Canals of Venice",
+          "Funiculars",
+          "Roundabouts",
+          "Bike Lanes",
+          "High-Speed Rail",
+          "Traffic Lights",
+          "Pedestrian Streets",
+          "Ring Roads"
+        ]
+      }
+    },
+    {
+      "type": "sophia",
+      "en": {
+        "titre": "what i read first",
+        "paragraphes": [
+          "before i go down a rabbit hole, i do the 10-minute lesson on Sophia. one short lesson a day: history, philosophy, science, geopolitics, literature, economics.",
+          "each one is written by actual professors and ends with a little quiz. now i can't walk anywhere without noticing things."
+        ]
+      }
+    },
+    {
+      "type": "categorie",
+      "en": {
+        "titre": "Buildings",
+        "sujets": [
+          "Gothic Cathedrals",
+          "Skyscrapers",
+          "Brutalism",
+          "Art Nouveau",
+          "Art Deco",
+          "Bauhaus",
+          "Half-Timbered Houses",
+          "Pagodas",
+          "Minarets",
+          "Townhouses",
+          "Covered Markets",
+          "Shopping Arcades"
+        ]
+      }
+    },
+    {
+      "type": "categorie",
+      "en": {
+        "titre": "Hidden City",
+        "sujets": [
+          "Sewers",
+          "Lost Rivers of London",
+          "Abandoned Metro Stations",
+          "Ruins Under Cities",
+          "Old City Walls",
+          "The Traboules of Lyon",
+          "Street Names",
+          "Manhole Covers",
+          "Ghost Signs",
+          "Desire Paths",
+          "Hidden Courtyards",
+          "Rooftop Gardens"
+        ]
+      }
+    },
+    {
+      "type": "categorie",
+      "en": {
+        "titre": "Famous Plans",
+        "sujets": [
+          "Brasília",
+          "Canberra",
+          "Chandigarh",
+          "The Eixample of Barcelona",
+          "The Manhattan Grid",
+          "Washington, D.C.",
+          "Haussmann's Paris",
+          "St. Petersburg",
+          "New Delhi",
+          "Garden Cities",
+          "Masdar City",
+          "Songdo"
+        ]
+      }
+    },
+    {
+      "type": "fin",
+      "en": {
+        "texte": "save this and pick one topic. next time u're out, look up and look down.",
+        "gras": "OR.. keep walking past history every day."
+      }
+    }
+  ]
+}

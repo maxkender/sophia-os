@@ -11,7 +11,7 @@ import { Label } from "@/components/ui/label";
 
 import { lireMediasGuide, lirePostDeTest, lireSuiviGuide, televerserMediaGuide } from "./api";
 import { GuidePremierPost } from "./GuidePremierPost";
-import { ETAPES_GUIDE, LANGUES_GUIDE, modeGuide, POSTS_AVANT_REPLI, TEXTES_GUIDE } from "./logique";
+import { LANGUES_GUIDE, modeGuide, POSTS_AVANT_REPLI } from "./logique";
 
 const selectClass = "h-9 rounded-md border border-input bg-background px-2 text-sm";
 
@@ -91,38 +91,25 @@ function ApercuGuide() {
   return <GuidePremierPost key={`${langue}-${mode}-${post.data.postId}`} donnees={post.data} langue={langue} mode={mode} test />;
 }
 
-/** Admin : les vidéos de Max, par langue et par étape (0 = la vidéo complète), et leurs sous-titres. */
+/** Admin : la vidéo du guide par langue (à défaut : le Loom de l'accueil), et ses sous-titres. */
 function VideosGuide() {
   const { t } = useTranslation();
   const qc = useQueryClient();
-  const [langue, setLangue] = React.useState("en");
   const medias = useQuery({ queryKey: ["guide-pp-medias"], queryFn: lireMediasGuide });
   const envoyer = useMutation({
     mutationFn: televerserMediaGuide,
     onSuccess: () => qc.invalidateQueries({ queryKey: ["guide-pp-medias"] }),
   });
-  const etapes = [0, ...ETAPES_GUIDE];
   return (
     <div className="space-y-3">
-      <div className="flex items-center gap-2">
-        <Label htmlFor="guide-pp-langue-videos">{t("guidePP.langue")}</Label>
-        <select id="guide-pp-langue-videos" className={selectClass} value={langue} onChange={(e) => setLangue(e.target.value)}>
-          {LANGUES_GUIDE.map((l) => (
-            <option key={l} value={l}>
-              {l}
-            </option>
-          ))}
-        </select>
-        <span className="text-xs text-muted-foreground">{t("guidePP.repliAnglais")}</span>
-      </div>
-      <ul className="divide-y rounded-md border">
-        {etapes.map((e) => {
-          const m = (medias.data ?? []).find((x) => x.langue === langue && x.etape === e);
-          const titre = e === 0 ? TEXTES_GUIDE.video_complete : `${e}. ${TEXTES_GUIDE[`etape${e}_titre` as keyof typeof TEXTES_GUIDE]}`;
+      <p className="text-xs text-muted-foreground">{t("guidePP.repliAnglais")}</p>
+      <ul className="max-h-96 divide-y overflow-y-auto rounded-md border">
+        {LANGUES_GUIDE.map((langue) => {
+          const m = (medias.data ?? []).find((x) => x.langue === langue && x.etape === 0);
           return (
-            <li key={e} className="flex flex-wrap items-center gap-2 p-2 text-sm">
-              <span className="min-w-0 flex-1 truncate">{titre}</span>
-              <span className={m?.video_url ? "text-xs text-success" : "text-xs text-muted-foreground"}>
+            <li key={langue} className="flex flex-wrap items-center gap-2 p-2 text-sm">
+              <span className="w-14 font-medium">{langue}</span>
+              <span className={m?.video_url ? "flex-1 text-xs text-success" : "flex-1 text-xs text-muted-foreground"}>
                 {m?.video_url ? t("guidePP.video") : t("guidePP.pasDeVideo")}
                 {m?.sous_titres_url ? ` · ${t("guidePP.sousTitres")}` : ""}
               </span>
@@ -130,13 +117,13 @@ function VideosGuide() {
                 libelle={t("guidePP.video")}
                 accept="video/*"
                 disabled={envoyer.isPending}
-                onFichier={(fichier) => envoyer.mutate({ langue, etape: e, fichier })}
+                onFichier={(fichier) => envoyer.mutate({ langue, etape: 0, fichier })}
               />
               <FichierBouton
                 libelle={t("guidePP.sousTitres")}
                 accept=".vtt,text/vtt"
                 disabled={envoyer.isPending}
-                onFichier={(fichier) => envoyer.mutate({ langue, etape: e, fichier, sousTitres: true })}
+                onFichier={(fichier) => envoyer.mutate({ langue, etape: 0, fichier, sousTitres: true })}
               />
             </li>
           );
@@ -184,7 +171,6 @@ function SuiviGuide() {
           <tr>
             <th className="p-1">{t("guidePP.colPosteur")}</th>
             <th className="p-1">{t("guidePP.colOuvert")}</th>
-            <th className="p-1">{t("guidePP.colEtapes")}</th>
             <th className="p-1">{t("guidePP.colLiens")}</th>
             <th className="p-1">{t("guidePP.colTaux")}</th>
             <th className="p-1">{t("guidePP.colDernierRefus")}</th>
@@ -198,7 +184,6 @@ function SuiviGuide() {
                 {s.test ? <span className="ml-1 rounded bg-muted px-1">{t("guidePP.test")}</span> : null}
               </td>
               <td className="p-1 whitespace-nowrap">{new Date(s.ouvert_at).toLocaleString()}</td>
-              <td className="p-1">{s.etapes.length ? `${s.etapes.join(", ")} (${s.etapes.length}/7)` : "0/7"}</td>
               <td className="p-1">
                 {s.liens_refuses}/{s.liens_proposes}
               </td>

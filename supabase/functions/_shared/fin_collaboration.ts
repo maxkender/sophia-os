@@ -40,6 +40,8 @@ export function lignePaiement(e: EtatReel): string {
   if (s.a_payer.length) {
     const total = s.a_payer.reduce((t, p) => t + p.montant, 0);
     const semaines = s.a_payer.map((p) => `the week of ${dateCourte(p.semaine)}`).join(" and ");
+    // 02/12 (Max) : Ruul n'est plus payé chaque lundi (minimum de 50 € par paiement) : avec son prochain paiement.
+    if (e.canal_paie === "ruul") return `${total} $ for ${semaines}, paid via Ruul with your next payment.`;
     const lundi = lundiDePaie(s.a_payer[s.a_payer.length - 1]!.semaine);
     return `${total} $ for ${semaines}, paid on Monday ${dateCourte(lundi)} via ${par}.`;
   }
@@ -65,7 +67,7 @@ export function texteCompteArrete(p: { handle: string | null; le: string; raison
   const raison = (p.raison ?? "posts were missing").replace(/[.\s]+$/, "");
   const autre = p.autre ? `You keep posting on @${p.autre.replace(/^@/, "")} as usual.` : "You keep posting on your other account as usual.";
   const paie = p.montant && p.montant > 0
-    ? `From next week, your weekly payment goes back to the 1-account rate: ${p.montant} $ per week.`
+    ? `From next week, you are paid the 1-account rate again: ${p.montant} $ per week.`
     : "From next week, you are paid for 1 account.";
   return `One of your accounts (${compte}) was deactivated on ${dateCourte(p.le)} because ${raison}. ${autre} ${paie}`;
 }

@@ -1575,8 +1575,8 @@ async function appliquerRegles(
     fixe(TEXTES.lien_post, "lien_post");
     plan.incident = { cle: "lien_post", titre: "Liens de posts impossibles à ajouter", groupe_seul: true };
   } else if (cas === "upwork_demande") {
-    // 21/11 (Max) : pays refusé par Ruul → Upwork sans discuter ; 1re demande → une réponse (pas de frais, payé chaque
-    // lundi, 5 minutes, sa prochaine étape) ; 2e demande → exception Upwork, sans discuter.
+    // 21/11 (Max) : pays refusé par Ruul → Upwork sans discuter ; 1re demande → une réponse (pas de frais, même tarif
+    // par semaine, 5 minutes, sa prochaine étape) ; 2e demande → exception Upwork, sans discuter.
     const avant = o.poster ? await tentativesRuul(db, o.poster, "upwork_demande") : 0;
     const refuse = o.poster ? await paysRuulRefuse(db, o.poster) : false;
     if (decisionUpwork({ paysRefuse: refuse, demandesAvant: avant }) === "exception") {
@@ -1706,7 +1706,10 @@ async function appliquerRegles(
         // 21/11 (Max) : demande claire = fin immédiate : le message de fin (avec la dernière semaine si elle est due),
         // puis l'arrêt (arrets) : posteur et comptes désactivés, Slack, relances coupées, contrat fermé après la paie.
         const due = s.a_payer.length > 0 || (o.etat.posts_semaine?.publies ?? 0) > 0;
-        const en = TEXTE_FIN_IMMEDIAT + (due ? ` Your last week will of course be paid on ${lundiEnClair(lundiQuiSuit(new Date()))}.` : "");
+        // 02/12 (Max) : Ruul n'est plus payé chaque lundi (minimum de 50 € par paiement) : « with your next payment ».
+        const en = TEXTE_FIN_IMMEDIAT + (!due ? "" : o.etat.canal_paie === "ruul"
+          ? " Your last validated weeks will of course be paid via Ruul with your next payment."
+          : ` Your last week will of course be paid on ${lundiEnClair(lundiQuiSuit(new Date()))}.`);
         fixe(en, "arret");
         plan.cas = "arret";
         plan.arret_immediat = { en };

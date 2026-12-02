@@ -75,7 +75,7 @@ Deno.test("prenomAmi : le prénom propre, sans possessif", () => {
 });
 
 Deno.test("texteAmiActif : jamais « Your friend your friend », jamais « X's is now active »", () => {
-  assertEquals(texteAmiActif("Antonio's", 10), "Your friend Antonio is now active: +$10 bonus this Monday 🎉");
-  assertEquals(texteAmiActif(null, 10), "Your friend is now active: +$10 bonus this Monday 🎉");
-  assertEquals(texteAmiActif("Sam", 15), "Your friend Sam is now active: +$15 bonus this Monday 🎉");
+  assertEquals(texteAmiActif("Antonio's", 10), "Your friend Antonio is now active: +$10 bonus with your next payment 🎉");
+  assertEquals(texteAmiActif(null, 10), "Your friend is now active: +$10 bonus with your next payment 🎉");
+  assertEquals(texteAmiActif("Sam", 15), "Your friend Sam is now active: +$15 bonus with your next payment 🎉");
 });

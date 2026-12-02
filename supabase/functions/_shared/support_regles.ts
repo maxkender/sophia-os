@@ -172,7 +172,11 @@ function jourLong(jour: string): string {
 export function texteArret(canal: "ruul" | "upwork", maintenant: Date): string {
   const samedi = samediDeTraitement(maintenant);
   const lundi = plusJours(samedi, 2);
-  return `Your stop request is registered. It will be processed on ${jourLong(samedi)}. Your last week will be paid on ${jourLong(lundi)} via ${canal === "ruul" ? "Ruul" : "Upwork"}. You can stop posting from ${jourLong(samedi)}.`;
+  // 02/12 (Max) : un posteur Ruul n'est plus payé chaque lundi (minimum de 50 € par paiement chez Ruul).
+  const paie = canal === "ruul"
+    ? "Your last validated weeks will be paid via Ruul with your next payment."
+    : `Your last week will be paid on ${jourLong(lundi)} via Upwork.`;
+  return `Your stop request is registered. It will be processed on ${jourLong(samedi)}. ${paie} You can stop posting from ${jourLong(samedi)}.`;
 }
 
 /** 19/11 (Max) : le code à 6 chiffres vient de Ruul ; on ne peut pas l'envoyer. */
@@ -187,9 +191,15 @@ const MANQUE_RUUL: Record<string, string> = {
   PENDING_COLLECTION_ACCOUNT: "add your bank account",
 };
 
-/** 21/11 (Max) : la règle de paie Ruul, avec le délai de la validation bancaire. */
-export const REGLE_PAIE_RUUL = "You are paid every Monday for the previous week (Monday to Sunday), via Ruul. " +
-  "Because of bank validation, the money usually reaches your account 1 to 2 business days later (Tuesday or Wednesday).";
+/**
+ * 21/11 (Max) : la règle de paie Ruul, avec le délai de la validation bancaire.
+ * 02/12 (Max) : plus chaque lundi : Ruul impose 50 € au moins par paiement, le posteur est payé dès que ses semaines
+ * validées atteignent le minimum (toutes les N semaines). Le tarif par semaine ne change pas.
+ */
+export const REGLE_PAIE_RUUL = "Your weekly rate doesn't change. Because our payment provider requires a minimum of 50 € per payment, " +
+  "you are paid via Ruul every few weeks: as soon as your validated weeks add up to the minimum. Your dashboard shows your next " +
+  "payment date and amount. With a 2nd account, you are paid more often. " +
+  "Because of bank validation, the money usually reaches your account 1 to 2 business days after a payment is sent.";
 
 const ECHECS_RUUL = new Set(["FAILED", "REJECTED", "CANCELLED", "CANCELED", "RETURNED", "ERROR", "DECLINED"]);
 
@@ -223,16 +233,14 @@ export function paieRuulEnRoute(e: EtatReel, maintenant: Date): { texte: string;
 
 /**
  * 19/11 (Max) : « quand serai-je payé ? » pour un posteur Ruul, d'après son vrai statut de paiement :
- * payé le [date] / envoyé, en attente de son action sur Ruul / pas encore payable (ce qui manque) / payé chaque lundi.
+ * payé le [date] / envoyé, en attente de son action sur Ruul / pas encore payable (ce qui manque) / la règle (02/12 :
+ * payé dès que les semaines validées atteignent 50 €, la date sur le dashboard).
  */
 export function textePaieRuul(e: EtatReel, maintenant: Date, emailRuul: string | null = null): string {
   const lignes = [...e.paie].sort((a, b) => b.semaine.localeCompare(a.semaine));
   const payee = lignes.find((p) => p.paye_at || p.ruul_statut === "PAID");
   const envoyee = lignes.find((p) => !p.paye_at && p.ruul_statut && p.ruul_statut !== "PAID" && !["annule"].includes(p.statut ?? ""));
   const onboarding = e.ruul?.onboarding ?? "NOT_REGISTERED";
-  const jour = jourParis(maintenant);
-  const dow = new Date(`${jour}T12:00:00Z`).getUTCDay();
-  const prochainLundi = plusJours(jour, ((1 - dow + 7) % 7) || 7);
   const montant = (p: EtatReel["paie"][number]) => Number(p.total ?? p.montant ?? 0);
   const regle = REGLE_PAIE_RUUL;
   // 21/11 (Max) : lot parti, compte prêt : la validation bancaire de Ruul (1 à 2 jours ouvrés).
@@ -247,9 +255,9 @@ export function textePaieRuul(e: EtatReel, maintenant: Date, emailRuul: string |
   }
   if (payee) {
     const le = payee.paye_at ? dateCourte(payee.paye_at) : null;
-    return `Your payment of ${montant(payee)} $ for the week of ${dateCourte(payee.semaine)} was paid${le ? ` on ${le}` : ""} via Ruul. ${regle} Your next payment is on ${jourLong(prochainLundi)}.`;
+    return `Your payment of ${montant(payee)} $ for the week of ${dateCourte(payee.semaine)} was paid${le ? ` on ${le}` : ""} via Ruul. ${regle}`;
   }
-  return `${regle} Your Ruul account is ready, so your next payment is on ${jourLong(prochainLundi)}.`;
+  return `Your Ruul account is ready. ${regle}`;
 }
 
 // ---------------------------------------------------------------------------------------------------------------

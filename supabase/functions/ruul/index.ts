@@ -136,7 +136,8 @@ Deno.serve(async (request) => {
       const { data, error } = await supabase.rpc("ruul_pret_jeton", { p_jeton: pret });
       if (error) return PAGE("Something went wrong", "Please try again later.");
       if (data === null) return PAGE("Link not valid", "This link is not valid.");
-      return PAGE("Thank you!", "Your Ruul account is ready. You'll be paid there every week.");
+      // 02/12 (Max) : plus « every week » : Ruul impose 50 € au moins par paiement.
+      return PAGE("Thank you!", "Your Ruul account is ready. You'll be paid there as soon as your validated weeks add up to our payment provider's 50 € minimum. Your dashboard shows your next payment date and amount.");
     }
     // 0688 (Max, 12/11) : « I do not wish to continue » → « Are you sure? » → compte désactivé.
     const arreter = url.searchParams.get("arreter");
@@ -282,7 +283,7 @@ async function textesAB(supabase: Supabase): Promise<{ a_objet: string; a_texte:
   const { data } = await supabase.from("reglages").select("valeur").eq("cle", "ruul_textes_ab").maybeSingle();
   const v = (data?.valeur ?? {}) as Record<string, string>;
   return {
-    a_objet: v.a_objet ?? "Action needed: set up Ruul so we can pay you every Monday",
+    a_objet: v.a_objet ?? "Action needed: set up Ruul so we can pay you",
     a_texte: v.a_texte ?? "",
     b_objet: v.b_objet ?? "You're connected on Ruul: one last check to get paid",
     b_texte: v.b_texte ?? "",
@@ -1050,8 +1051,8 @@ const SYNC_ESSAIS = 5;
 const URL_DASHBOARD = "https://sophia-marketing-orga.vercel.app";
 const EMAIL_RUUL_OBJET = "Add your Ruul email so we can pay you";
 // 26/11 (Max) : Ruul n'envoie plus d'invitation : le lien personnel d'inscription (API Ruul) est sur le dashboard.
-const EMAIL_RUUL_TEXTE = "Hi {prenom},\n\nWe still need your Ruul email to pay you every Monday. Log in to your dashboard (Sophia OS) and add it at the top of the page.\n\nNo Ruul account yet? You don't need to wait for an email from Ruul: once your Ruul email is saved, your personal Ruul link is on your dashboard (« Open my Ruul setup »). Create your account with the address shown on your dashboard.";
-const EMAIL_RUUL_SLACK = "Hi {prenom}! We still need your Ruul email to pay you every Monday. Please add it at the top of your Sophia dashboard: https://sophia-marketing-orga.vercel.app 🙏";
+const EMAIL_RUUL_TEXTE = "Hi {prenom},\n\nWe still need your Ruul email to pay you. Log in to your dashboard (Sophia OS) and add it at the top of the page.\n\nNo Ruul account yet? You don't need to wait for an email from Ruul: once your Ruul email is saved, your personal Ruul link is on your dashboard (« Open my Ruul setup »). Create your account with the address shown on your dashboard.";
+const EMAIL_RUUL_SLACK = "Hi {prenom}! We still need your Ruul email to pay you. Please add it at the top of your Sophia dashboard: https://sophia-marketing-orga.vercel.app 🙏";
 
 interface RelanceEmailRuul {
   poster_id: string;

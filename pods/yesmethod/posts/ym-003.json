@@ -1,0 +1,537 @@
+{
+ "id": "ym-003",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@theyesmethod/photo/7699486335656004886",
+  "vues": 43800,
+  "publie_le": "2026-10-23",
+  "accroche": "5 low-calorie breakfasts that will make you realise you've been dieting wrong"
+ },
+ "titre": {
+  "en": "5 low-calorie breakfasts that will make you realise you've been dieting wrong",
+  "hu": "5 alacsony kalóriás reggeli, amitől rájössz, hogy eddig rosszul diétáztál",
+  "sr": "5 niskokaloričnih doručaka zbog kojih ćeš shvatiti da si dosad pogrešno držala dijetu",
+  "it": "5 colazioni ipocaloriche che ti faranno capire che finora hai sbagliato dieta",
+  "ro": "5 mic-dejunuri cu puține calorii care te vor face să realizezi că ai ținut dieta greșit",
+  "pt-BR": "5 cafés da manhã com poucas calorias que vão te fazer perceber que você estava fazendo dieta errado",
+  "tr": "Diyeti yanlış yaptığını fark ettirecek 5 düşük kalorili kahvaltı"
+ },
+ "legendes": {
+  "en": "breakfasts that keep you full, 300 kcal each 🍓\n\n#lowcaloriebreakfast #caloriedeficit #healthybreakfast #weightloss #breakfastideas",
+  "hu": "reggelik, amik jóllakatnak, mindegyik 300 kcal 🍓\n\n#reggeli #kaloriadeficit #egeszseges #fogyas #receptek",
+  "sr": "doručci koji te drže sitom, svaki po 300 kcal 🍓\n\n#dorucak #kalorijskideficit #zdravahrana #mrsavljenje #recepti",
+  "it": "colazioni che saziano, 300 kcal l'una 🍓\n\n#colazionesana #deficitcalorico #colazione #dimagrire #ricette",
+  "ro": "mic-dejunuri care te țin sătulă, 300 kcal fiecare 🍓\n\n#micdejun #deficitcaloric #mancaresanatoasa #slabire #retete",
+  "pt-BR": "cafés da manhã que matam a fome, 300 kcal cada 🍓\n\n#cafedamanhasaudavel #deficitcalorico #cafedamanha #emagrecimento #receitas",
+  "tr": "doyuran kahvaltılar, her biri 300 kcal 🍓\n\n#kahvaltı #kaloriaçığı #sağlıklıkahvaltı #zayıflama #tarifler"
+ },
+ "musique": {
+  "titre": "original sound",
+  "url": "https://www.tiktok.com/music/original-sound-7697052378553486112"
+ },
+ "notes": "Preuve : « 5 low-calorie breakfasts that will make you realise you've been dieting wrong » (43,8 k vues, 23/10), sa liste de repas la plus vue (famille de ym-002). Remake SANS IA : ses 7 slides au pixel près (images/source/7699486335656004886), ses pastilles roses réécrites en League Spartan dans les 7 langues du palier 1, ses calories gardées (300 kcal par plat). Couverture : « The Yes Method » devient « 300 kcal each ». Ses étiquettes de méthode « Power Plate / Pleasure Plate » sous les calories : un seul bloc « 300 kcal / Breakfast » les recouvre. Sa slide de méthode (la 7e, « Eat 15 Power Plates + 6 Pleasure Plates every week ») devient la slide Calyra et passe en 4e : « How I know it's 300 kcal », la carte calories et macros de l'appli (libellés traduits) et son logo, « I snap my plate in the Calyra app… ». En turc, le bacon devient du bacon de bœuf (dana bacon). Rien de sa méthode, aucune enseigne.",
+ "images": {
+  "images/source/7699486335656004886/1.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@theyesmethod/photo/7699486335656004886",
+   "slide": 1
+  },
+  "images/source/7699486335656004886/2.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@theyesmethod/photo/7699486335656004886",
+   "slide": 2
+  },
+  "images/source/7699486335656004886/3.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@theyesmethod/photo/7699486335656004886",
+   "slide": 3
+  },
+  "images/source/7699486335656004886/4.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@theyesmethod/photo/7699486335656004886",
+   "slide": 4
+  },
+  "images/source/7699486335656004886/5.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@theyesmethod/photo/7699486335656004886",
+   "slide": 5
+  },
+  "images/source/7699486335656004886/6.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@theyesmethod/photo/7699486335656004886",
+   "slide": 6
+  },
+  "images/source/7699486335656004886/7.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@theyesmethod/photo/7699486335656004886",
+   "slide": 7
+  }
+ },
+ "slides": [
+  {
+   "image": "images/source/7699486335656004886/1.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "pastille",
+     "box": [
+      44,
+      206,
+      992,
+      440
+     ],
+     "taille": 92,
+     "pas": 1.098,
+     "largeur": 1100
+    },
+    {
+     "id": "m",
+     "type": "pastille",
+     "box": [
+      160,
+      1104,
+      640,
+      120
+     ],
+     "taille": 56,
+     "pas": 1.4,
+     "largeur": 800
+    }
+   ],
+   "en": {
+    "t": "5 low-calorie breakfasts\nthat will make you\nrealise you've been\ndieting wrong",
+    "m": "300 kcal each"
+   },
+   "hu": {
+    "t": "5 alacsony kalóriás\nreggeli, amitől rájössz,\nhogy eddig rosszul\ndiétáztál",
+    "m": "mindegyik 300 kcal"
+   },
+   "sr": {
+    "t": "5 niskokaloričnih\ndoručaka zbog kojih\nćeš shvatiti da si dosad\npogrešno držala dijetu",
+    "m": "svaki po 300 kcal"
+   },
+   "it": {
+    "t": "5 colazioni ipocaloriche\nche ti faranno capire\nche finora hai\nsbagliato dieta",
+    "m": "300 kcal l'una"
+   },
+   "ro": {
+    "t": "5 mic-dejunuri cu\npuține calorii care te\nvor face să realizezi\ncă ai ținut dieta greșit",
+    "m": "300 kcal fiecare"
+   },
+   "pt-BR": {
+    "t": "5 cafés da manhã com\npoucas calorias que\nvão te fazer perceber\nque você estava\nfazendo dieta errado",
+    "m": "300 kcal cada"
+   },
+   "tr": {
+    "t": "Diyeti yanlış yaptığını\nfark ettirecek 5 düşük\nkalorili kahvaltı",
+    "m": "her biri 300 kcal"
+   }
+  },
+  {
+   "image": "images/source/7699486335656004886/2.jpg",
+   "zones": [
+    {
+     "id": "n",
+     "type": "pastille",
+     "box": [
+      32,
+      86,
+      632,
+      206
+     ],
+     "taille": 80,
+     "pas": 1.18,
+     "largeur": 720
+    },
+    {
+     "id": "k",
+     "type": "pastille",
+     "box": [
+      116,
+      1052,
+      464,
+      248
+     ],
+     "taille": 78,
+     "pas": 1.5,
+     "largeur": 700
+    }
+   ],
+   "en": {
+    "n": "Halloumi + chilli\njam hash browns",
+    "k": "300 kcal\nBreakfast"
+   },
+   "hu": {
+    "n": "Halloumis röszti chilidzsemmel",
+    "k": "300 kcal\nReggeli"
+   },
+   "sr": {
+    "n": "Halumi + čili džem\ni rešti krompir",
+    "k": "300 kcal\nDoručak"
+   },
+   "it": {
+    "n": "Rösti con halloumi e confettura di peperoncino",
+    "k": "300 kcal\nColazione"
+   },
+   "ro": {
+    "n": "Halloumi + gem de chili cu rösti de cartofi",
+    "k": "300 kcal\nMic-dejun"
+   },
+   "pt-BR": {
+    "n": "Halloumi, rösti +\ngeleia de pimenta",
+    "k": "300 kcal\nCafé da manhã"
+   },
+   "tr": {
+    "n": "Hellim + acı biber reçelli rösti",
+    "k": "300 kcal\nKahvaltı"
+   }
+  },
+  {
+   "image": "images/source/7699486335656004886/3.jpg",
+   "zones": [
+    {
+     "id": "n",
+     "type": "pastille",
+     "box": [
+      98,
+      86,
+      506,
+      206
+     ],
+     "taille": 80,
+     "pas": 1.18,
+     "largeur": 720
+    },
+    {
+     "id": "k",
+     "type": "pastille",
+     "box": [
+      80,
+      1052,
+      536,
+      248
+     ],
+     "taille": 78,
+     "pas": 1.5,
+     "largeur": 700
+    }
+   ],
+   "en": {
+    "n": "Classic bacon\nsandwich",
+    "k": "300 kcal\nBreakfast"
+   },
+   "hu": {
+    "n": "Klasszikus baconös szendvics",
+    "k": "300 kcal\nReggeli"
+   },
+   "sr": {
+    "n": "Klasični sendvič sa slaninom",
+    "k": "300 kcal\nDoručak"
+   },
+   "it": {
+    "n": "Classico panino con bacon",
+    "k": "300 kcal\nColazione"
+   },
+   "ro": {
+    "n": "Sandviș clasic cu bacon",
+    "k": "300 kcal\nMic-dejun"
+   },
+   "pt-BR": {
+    "n": "Sanduíche clássico de bacon",
+    "k": "300 kcal\nCafé da manhã"
+   },
+   "tr": {
+    "n": "Klasik dana bacon'lı sandviç",
+    "k": "300 kcal\nKahvaltı"
+   }
+  },
+  {
+   "image": "images/source/7699486335656004886/7.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "pastille",
+     "box": [
+      38,
+      128,
+      992,
+      254
+     ],
+     "taille": 84,
+     "pas": 1.3,
+     "largeur": 1040
+    },
+    {
+     "id": "b",
+     "type": "pastille",
+     "box": [
+      56,
+      842,
+      986,
+      314
+     ],
+     "taille": 60,
+     "pas": 1.35,
+     "largeur": 1000
+    },
+    {
+     "id": "app",
+     "type": "calyra",
+     "box": [
+      44,
+      430,
+      992,
+      350
+     ]
+    }
+   ],
+   "en": {
+    "t": "How I know it's 300 kcal",
+    "b": "I snap my plate in the Calyra app: it estimates the calories, protein, carbs and fat for me.",
+    "carte": {
+     "calories": "Calories",
+     "proteines": "Protein",
+     "lipides": "Fat",
+     "glucides": "Carbs"
+    }
+   },
+   "hu": {
+    "t": "Honnan tudom, hogy 300 kcal?",
+    "b": "Lefotózom a tányérom a Calyra alkalmazásban: megbecsüli a kalóriát, a fehérjét, a szénhidrátot és a zsírt.",
+    "carte": {
+     "calories": "Kalória",
+     "proteines": "Fehérje",
+     "lipides": "Zsír",
+     "glucides": "Szénhidrát"
+    }
+   },
+   "sr": {
+    "t": "Kako znam da je 300 kcal",
+    "b": "Slikam tanjir u aplikaciji Calyra: ona mi proceni kalorije, proteine, ugljene hidrate i masti.",
+    "carte": {
+     "calories": "Kalorije",
+     "proteines": "Proteini",
+     "lipides": "Masti",
+     "glucides": "Ugljeni hidrati"
+    }
+   },
+   "it": {
+    "t": "Come so che sono 300 kcal",
+    "b": "Fotografo il piatto con l'app Calyra: stima per me calorie, proteine, carboidrati e grassi.",
+    "carte": {
+     "calories": "Calorie",
+     "proteines": "Proteine",
+     "lipides": "Grassi",
+     "glucides": "Carboidrati"
+    }
+   },
+   "ro": {
+    "t": "De unde știu că are 300 kcal",
+    "b": "Îmi fotografiez farfuria în aplicația Calyra: îmi estimează caloriile, proteinele, carbohidrații și grăsimile.",
+    "carte": {
+     "calories": "Calorii",
+     "proteines": "Proteine",
+     "lipides": "Grăsimi",
+     "glucides": "Carbohidrați"
+    }
+   },
+   "pt-BR": {
+    "t": "Como eu sei que são 300 kcal",
+    "b": "Tiro foto do prato no app Calyra: ele estima as calorias, proteínas, carboidratos e gorduras pra mim.",
+    "carte": {
+     "calories": "Calorias",
+     "proteines": "Proteínas",
+     "lipides": "Gorduras",
+     "glucides": "Carboidratos"
+    }
+   },
+   "tr": {
+    "t": "300 kcal olduğunu nasıl biliyorum",
+    "b": "Tabağımın fotoğrafını Calyra uygulamasında çekiyorum: kaloriyi, proteini, karbonhidratı ve yağı benim için tahmin ediyor.",
+    "carte": {
+     "calories": "Kalori",
+     "proteines": "Protein",
+     "lipides": "Yağ",
+     "glucides": "Karbonhidrat"
+    }
+   }
+  },
+  {
+   "image": "images/source/7699486335656004886/4.jpg",
+   "zones": [
+    {
+     "id": "n",
+     "type": "pastille",
+     "box": [
+      44,
+      86,
+      674,
+      218
+     ],
+     "taille": 80,
+     "pas": 1.18,
+     "largeur": 770
+    },
+    {
+     "id": "k",
+     "type": "pastille",
+     "box": [
+      116,
+      1052,
+      464,
+      248
+     ],
+     "taille": 78,
+     "pas": 1.5,
+     "largeur": 700
+    }
+   ],
+   "en": {
+    "n": "Raspberry + white\nchocolate yoghurt",
+    "k": "300 kcal\nBreakfast"
+   },
+   "hu": {
+    "n": "Málnás + fehér csokis joghurt",
+    "k": "300 kcal\nReggeli"
+   },
+   "sr": {
+    "n": "Jogurt sa malinama\n+ belom čokoladom",
+    "k": "300 kcal\nDoručak"
+   },
+   "it": {
+    "n": "Yogurt con lamponi + cioccolato bianco",
+    "k": "300 kcal\nColazione"
+   },
+   "ro": {
+    "n": "Iaurt cu zmeură + ciocolată albă",
+    "k": "300 kcal\nMic-dejun"
+   },
+   "pt-BR": {
+    "n": "Iogurte de framboesa + chocolate branco",
+    "k": "300 kcal\nCafé da manhã"
+   },
+   "tr": {
+    "n": "Ahududulu + beyaz çikolatalı yoğurt",
+    "k": "300 kcal\nKahvaltı"
+   }
+  },
+  {
+   "image": "images/source/7699486335656004886/5.jpg",
+   "zones": [
+    {
+     "id": "n",
+     "type": "pastille",
+     "box": [
+      38,
+      86,
+      584,
+      206
+     ],
+     "taille": 80,
+     "pas": 1.18,
+     "largeur": 720
+    },
+    {
+     "id": "k",
+     "type": "pastille",
+     "box": [
+      116,
+      1052,
+      464,
+      248
+     ],
+     "taille": 78,
+     "pas": 1.5,
+     "largeur": 700
+    }
+   ],
+   "en": {
+    "n": "Strawberry\nloaded waffles",
+    "k": "300 kcal\nBreakfast"
+   },
+   "hu": {
+    "n": "Gofri sok eperrel",
+    "k": "300 kcal\nReggeli"
+   },
+   "sr": {
+    "n": "Vafli sa puno jagoda",
+    "k": "300 kcal\nDoručak"
+   },
+   "it": {
+    "n": "Waffle con tante fragole",
+    "k": "300 kcal\nColazione"
+   },
+   "ro": {
+    "n": "Vafe cu multe căpșuni",
+    "k": "300 kcal\nMic-dejun"
+   },
+   "pt-BR": {
+    "n": "Waffles com muito morango",
+    "k": "300 kcal\nCafé da manhã"
+   },
+   "tr": {
+    "n": "Bol çilekli waffle",
+    "k": "300 kcal\nKahvaltı"
+   }
+  },
+  {
+   "image": "images/source/7699486335656004886/6.jpg",
+   "zones": [
+    {
+     "id": "n",
+     "type": "pastille",
+     "box": [
+      110,
+      86,
+      482,
+      206
+     ],
+     "taille": 80,
+     "pas": 1.18,
+     "largeur": 720
+    },
+    {
+     "id": "k",
+     "type": "pastille",
+     "box": [
+      116,
+      1052,
+      464,
+      248
+     ],
+     "taille": 78,
+     "pas": 1.5,
+     "largeur": 700
+    }
+   ],
+   "en": {
+    "n": "Lemon berry\nCrepes",
+    "k": "300 kcal\nBreakfast"
+   },
+   "hu": {
+    "n": "Citromos palacsinta bogyós gyümölccsel",
+    "k": "300 kcal\nReggeli"
+   },
+   "sr": {
+    "n": "Palačinke\nsa limunom\ni bobicama",
+    "k": "300 kcal\nDoručak"
+   },
+   "it": {
+    "n": "Crêpes al limone e frutti di bosco",
+    "k": "300 kcal\nColazione"
+   },
+   "ro": {
+    "n": "Clătite cu lămâie și fructe de pădure",
+    "k": "300 kcal\nMic-dejun"
+   },
+   "pt-BR": {
+    "n": "Crepes de limão com frutas vermelhas",
+    "k": "300 kcal\nCafé da manhã"
+   },
+   "tr": {
+    "n": "Limonlu böğürtlenli krep",
+    "k": "300 kcal\nKahvaltı"
+   }
+  }
+ ]
+}

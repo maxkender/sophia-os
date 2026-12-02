@@ -6,7 +6,15 @@
   "fr": "Ce que l'eau te dit dans un tableau selon son humeur",
   "it": "Cosa ti dice l'acqua in un quadro in base al suo umore",
   "es": "Lo que te dice el agua en un cuadro según su estado de ánimo",
-  "pt-BR": "O que a água te diz num quadro de acordo com o humor dela"
+  "pt-BR": "O que a água te diz num quadro de acordo com o humor dela",
+  "nl": "Wat water je in een schilderij vertelt, afhankelijk van de sfeer",
+  "pl": "Co mówi ci woda na obrazie w zależności od jej nastroju",
+  "tr": "Bir tablodaki su, ruh hâline göre sana ne anlatır",
+  "sr": "Šta ti voda na slici govori u zavisnosti od njenog raspoloženja",
+  "hu": "Mit mond a víz egy festményen a hangulata szerint",
+  "ro": "Ce îți spune apa dintr-un tablou după starea ei",
+  "lv": "Ko ūdens gleznā tev stāsta atkarībā no tā noskaņas",
+  "cs": "Co ti voda na obraze říká podle své nálady"
  },
  "legendes": {
   "en": "which water are you today? 🌊\n#art #paintings #water #arthistory #slowliving",
@@ -14,7 +22,15 @@
   "fr": "tu es quelle eau aujourd'hui ? 🌊\n#art #peinture #eau #histoiredelart #slowliving",
   "it": "che acqua sei oggi? 🌊\n#arte #quadri #acqua #storiadellarte #slowliving",
   "es": "¿qué agua eres hoy? 🌊\n#arte #pintura #agua #historiadelarte #slowliving",
-  "pt-BR": "que água você é hoje? 🌊\n#arte #pintura #agua #historiadaarte #slowliving"
+  "pt-BR": "que água você é hoje? 🌊\n#arte #pintura #agua #historiadaarte #slowliving",
+  "nl": "welk water ben jij vandaag? 🌊\n#kunst #schilderijen #water #kunstgeschiedenis #slowliving",
+  "pl": "jaką wodą jesteś dzisiaj? 🌊\n#sztuka #obrazy #woda #historiasztuki #slowliving",
+  "tr": "bugün hangi susun? 🌊\n#sanat #tablolar #su #sanattarihi #slowliving",
+  "sr": "koja si voda danas? 🌊\n#umetnost #slike #voda #istorijaumetnosti #slowliving",
+  "hu": "ma melyik víz vagy? 🌊\n#művészet #festmények #víz #művészettörténet #slowliving",
+  "ro": "ce fel de apă ești azi? 🌊\n#artă #picturi #apă #istoriaartei #slowliving",
+  "lv": "kurš ūdens tu šodien esi? 🌊\n#māksla #gleznas #ūdens #mākslasvēsture #slowliving",
+  "cs": "jaká voda jsi dnes ty? 🌊\n#umění #obrazy #voda #dějinyumění #slowliving"
  },
  "musique": {
   "titre": "Deep in a Wave",
@@ -87,6 +103,30 @@
    },
    "pt-BR": {
     "titre": "O que a água te diz num quadro de acordo com {o humor dela}"
+   },
+   "nl": {
+    "titre": "Wat water je in een schilderij vertelt, afhankelijk van {de sfeer}"
+   },
+   "pl": {
+    "titre": "Co mówi ci woda na obrazie w zależności od {jej nastroju}"
+   },
+   "tr": {
+    "titre": "Bir tablodaki su, {ruh hâline} göre sana ne anlatır"
+   },
+   "sr": {
+    "titre": "Šta ti voda na slici govori u zavisnosti od {njenog raspoloženja}"
+   },
+   "hu": {
+    "titre": "Mit mond a víz egy festményen {a hangulata szerint}"
+   },
+   "ro": {
+    "titre": "Ce îți spune apa dintr-un tablou după {starea ei}"
+   },
+   "lv": {
+    "titre": "Ko ūdens gleznā tev stāsta atkarībā no {tā noskaņas}"
+   },
+   "cs": {
+    "titre": "Co ti voda na obraze říká podle {své nálady}"
    }
   },
   {
@@ -115,6 +155,38 @@
    "pt-BR": {
     "titre": "Calma",
     "texte": "Olha os reflexos. Sisley quebrou o rio em pinceladas pequenas de azul e branco, e a ponte parece flutuar."
+   },
+   "nl": {
+    "titre": "Kalm",
+    "texte": "Kijk naar de weerspiegelingen. Sisley brak de rivier op in kleine streekjes blauw en wit, zodat de brug lijkt te zweven."
+   },
+   "pl": {
+    "titre": "Spokojna",
+    "texte": "Spójrz na odbicia. Sisley rozbił rzekę na drobne pociągnięcia błękitu i bieli, więc most zdaje się unosić."
+   },
+   "tr": {
+    "titre": "Sakin",
+    "texte": "Yansımalara bak. Sisley nehri küçük mavi ve beyaz fırça darbelerine bölmüş, böylece köprü süzülüyor gibi."
+   },
+   "sr": {
+    "titre": "Mirna",
+    "texte": "Pogledaj odraze u vodi. Sisley je razbio reku na sitne poteze plave i bele boje, pa most kao da lebdi."
+   },
+   "hu": {
+    "titre": "Nyugodt",
+    "texte": "Nézd a tükröződéseket. Sisley apró kék és fehér ecsetvonásokra bontotta a folyót, így a híd szinte lebegni látszik."
+   },
+   "ro": {
+    "titre": "Calmă",
+    "texte": "Uită-te la reflexii. Sisley a spart râul în mici tușe de albastru și alb, așa că podul pare să plutească."
+   },
+   "lv": {
+    "titre": "Mierīgs",
+    "texte": "Paskaties uz atspulgiem. Sislejs sadalīja upi sīkos zilos un baltos triepienos, tāpēc šķiet, ka tilts peld."
+   },
+   "cs": {
+    "titre": "Klidná",
+    "texte": "Podívej se na odrazy. Sisley rozložil řeku do drobných modrých a bílých tahů štětcem, takže most jako by se vznášel."
    }
   },
   {
@@ -143,6 +215,38 @@
    "pt-BR": {
     "titre": "Luminosa",
     "texte": "Tira os olhos do rio: Manet colocou um arco-íris suave no céu, acima dos pescadores e do casal na margem."
+   },
+   "nl": {
+    "titre": "Helder",
+    "texte": "Kijk op van de rivier: Manet zette een vage regenboog in de lucht, boven de vissers en het stel op de oever."
+   },
+   "pl": {
+    "titre": "Jasna",
+    "texte": "Oderwij wzrok od rzeki: Manet umieścił na niebie bladą tęczę, tuż nad rybakami i parą siedzącą na brzegu."
+   },
+   "tr": {
+    "titre": "Parlak",
+    "texte": "Nehirden başını kaldır: Manet gökyüzüne, balıkçıların ve kıyıdaki çiftin üstüne soluk bir gökkuşağı koymuş."
+   },
+   "sr": {
+    "titre": "Svetla",
+    "texte": "Podigni pogled sa reke: Manet je na nebo stavio bledu dugu, iznad ribara i para koji sedi na obali."
+   },
+   "hu": {
+    "titre": "Ragyogó",
+    "texte": "Nézz fel a folyóról: Manet halvány szivárványt tett az égre, a horgászok és a parton álló pár fölé."
+   },
+   "ro": {
+    "titre": "Luminoasă",
+    "texte": "Ridică privirea de pe râu: Manet a pus un curcubeu palid pe cer, deasupra pescarilor și a cuplului de pe mal."
+   },
+   "lv": {
+    "titre": "Gaišs",
+    "texte": "Paskaties augšup no upes: Manē debesīs ielika blāvu varavīksni, virs zvejniekiem un pāra krastā."
+   },
+   "cs": {
+    "titre": "Jasná",
+    "texte": "Zvedni oči od řeky: Manet dal na oblohu slabou duhu, vysoko nad rybáře a nad dvojici na břehu."
    }
   },
   {
@@ -171,6 +275,38 @@
    "pt-BR": {
     "titre": "Agitada",
     "texte": "Olha dentro da água: cada palácio e cada barco foi pintado duas vezes. Aprendi a olhar de novo, um quadro de cada vez, no Artura."
+   },
+   "nl": {
+    "titre": "Druk",
+    "texte": "Kijk in het water: elk paleis en elke boot is twee keer geschilderd. Ik leerde opnieuw kijken, schilderij voor schilderij, op Artura."
+   },
+   "pl": {
+    "titre": "Ruchliwa",
+    "texte": "Zajrzyj w wodę: każdy pałac i każda łódź są namalowane dwa razy. Na nowo uczę się patrzeć, obraz po obrazie, w aplikacji Artura."
+   },
+   "tr": {
+    "titre": "Hareketli",
+    "texte": "Suyun içine bak: her saray ve her tekne iki kez resmedilmiş. Artura'da her seferinde bir tabloyla yeniden bakmayı öğrendim."
+   },
+   "sr": {
+    "titre": "Užurbana",
+    "texte": "Zagledaj se u vodu: svaka palata i svaki čamac naslikani su dvaput. Ponovo učim da gledam, sliku po sliku, u aplikaciji Artura."
+   },
+   "hu": {
+    "titre": "Nyüzsgő",
+    "texte": "Nézz bele a vízbe: minden palota és minden csónak kétszer van megfestve. Az Artura alkalmazásban újra tanulok nézni, festményről festményre."
+   },
+   "ro": {
+    "titre": "Agitată",
+    "texte": "Privește în apă: fiecare palat și fiecare barcă sunt pictate de două ori. Pe Artura învăț din nou să privesc, un tablou după altul."
+   },
+   "lv": {
+    "titre": "Rosīgs",
+    "texte": "Ieskaties ūdenī: katra pils un katra laiva ir uzgleznota divreiz. Lietotnē Artura mācos skatīties no jauna, gleznu pēc gleznas."
+   },
+   "cs": {
+    "titre": "Rušná",
+    "texte": "Podívej se do vody: každý palác a každá loďka jsou namalované dvakrát. V aplikaci Artura se znovu učím dívat, obraz po obrazu."
    }
   },
   {
@@ -199,6 +335,38 @@
    "pt-BR": {
     "titre": "Selvagem",
     "texte": "Olha o cinza. Courbet pintou uma tromba-d'água entre o mar e as nuvens, e dá quase pra sentir o vento."
+   },
+   "nl": {
+    "titre": "Wild",
+    "texte": "Kijk naar het grijs. Courbet schilderde een waterhoos tussen de zee en de wolken, en je voelt de wind bijna."
+   },
+   "pl": {
+    "titre": "Dzika",
+    "texte": "Spójrz na szarość. Courbet namalował trąbę wodną między morzem a chmurami i niemal czujesz ten wiatr."
+   },
+   "tr": {
+    "titre": "Vahşi",
+    "texte": "Griye bak. Courbet deniz ile bulutlar arasında bir su hortumu resmetmiş, rüzgârı neredeyse hissediyorsun."
+   },
+   "sr": {
+    "titre": "Divlja",
+    "texte": "Pogledaj sivilo. Courbet je naslikao morsku pijavicu između mora i oblaka, i skoro da osećaš vetar."
+   },
+   "hu": {
+    "titre": "Vad",
+    "texte": "Nézd a szürkét. Courbet víztölcsért festett a tenger és a felhők közé, és szinte érzed a szelet."
+   },
+   "ro": {
+    "titre": "Sălbatică",
+    "texte": "Uită-te la gri. Courbet a pictat o trombă marină între mare și nori și aproape că simți vântul."
+   },
+   "lv": {
+    "titre": "Mežonīgs",
+    "texte": "Paskaties uz pelēko. Kurbē uzgleznoja ūdens virpuli starp jūru un mākoņiem, un vēju gandrīz var sajust."
+   },
+   "cs": {
+    "titre": "Divoká",
+    "texte": "Podívej se na tu šeď. Courbet namaloval vodní smršť mezi mořem a mraky a skoro cítíš vítr."
    }
   }
  ],

@@ -6,7 +6,15 @@
   "fr": "5 tableaux qui t'aident à aimer attendre",
   "it": "5 quadri che ti aiutano a goderti l'attesa",
   "es": "5 cuadros que te ayudan a disfrutar de la espera",
-  "pt-BR": "5 quadros que vão te ajudar a curtir a espera"
+  "pt-BR": "5 quadros que vão te ajudar a curtir a espera",
+  "nl": "5 schilderijen die je helpen van wachten te genieten",
+  "pl": "5 obrazów, które pomogą ci cieszyć się czekaniem",
+  "tr": "Beklemenin tadını çıkarmana yardım edecek 5 tablo",
+  "sr": "5 slika koje će ti pomoći da uživaš u čekanju",
+  "hu": "5 festmény, ami segít élvezni a várakozást",
+  "ro": "5 tablouri care te ajută să te bucuri de așteptare",
+  "lv": "5 gleznas, kas palīdzēs izbaudīt gaidīšanu",
+  "cs": "5 obrazů, které ti pomůžou užít si čekání"
  },
  "legendes": {
   "en": "for every queue you'll stand in this week ⏳\n#art #paintings #patience #arthistory #slowliving",
@@ -14,7 +22,15 @@
   "fr": "pour toutes les files d'attente de ta semaine ⏳\n#art #peinture #patience #histoiredelart #slowliving",
   "it": "per ogni fila che farai questa settimana ⏳\n#arte #quadri #pazienza #storiadellarte #slowliving",
   "es": "para cada cola que vas a hacer esta semana ⏳\n#arte #pintura #paciencia #historiadelarte #slowliving",
-  "pt-BR": "pra cada fila que você vai enfrentar essa semana ⏳\n#arte #pintura #paciencia #historiadaarte #slowliving"
+  "pt-BR": "pra cada fila que você vai enfrentar essa semana ⏳\n#arte #pintura #paciencia #historiadaarte #slowliving",
+  "nl": "voor elke rij waar je deze week in staat ⏳\n#kunst #schilderijen #geduld #kunstgeschiedenis #slowliving",
+  "pl": "na każdą kolejkę w tym tygodniu ⏳\n#sztuka #obrazy #cierpliwość #historiasztuki #slowliving",
+  "tr": "bu hafta bekleyeceğin her sıra için ⏳\n#sanat #tablolar #sabır #sanattarihi #slowliving",
+  "sr": "za svaki red u kom ćeš stajati ove nedelje ⏳\n#umetnost #slike #strpljenje #istorijaumetnosti #slowliving",
+  "hu": "minden sorhoz, amiben a héten állni fogsz ⏳\n#művészet #festmények #türelem #művészettörténet #slowliving",
+  "ro": "pentru fiecare coadă la care vei sta săptămâna asta ⏳\n#artă #picturi #răbdare #istoriaartei #slowliving",
+  "lv": "katrai rindai, kurā šonedēļ stāvēsi ⏳\n#māksla #gleznas #pacietība #mākslasvēsture #slowliving",
+  "cs": "pro každou frontu, ve které budeš tento týden stát ⏳\n#umění #obrazy #trpělivost #dějinyumění #slowliving"
  },
  "musique": {
   "titre": "We're Finally Landing",
@@ -95,6 +111,30 @@
    },
    "pt-BR": {
     "titre": "5 quadros que vão te ajudar a {curtir a espera}"
+   },
+   "nl": {
+    "titre": "5 schilderijen die je helpen {van wachten te genieten}"
+   },
+   "pl": {
+    "titre": "5 obrazów, które pomogą ci {cieszyć się czekaniem}"
+   },
+   "tr": {
+    "titre": "{Beklemenin tadını çıkarmana} yardım edecek 5 tablo"
+   },
+   "sr": {
+    "titre": "5 slika koje će ti pomoći da {uživaš u čekanju}"
+   },
+   "hu": {
+    "titre": "5 festmény, ami segít {élvezni a várakozást}"
+   },
+   "ro": {
+    "titre": "5 tablouri care te ajută {să te bucuri de așteptare}"
+   },
+   "lv": {
+    "titre": "5 gleznas, kas palīdzēs {izbaudīt gaidīšanu}"
+   },
+   "cs": {
+    "titre": "5 obrazů, které ti pomůžou {užít si čekání}"
    }
   },
   {
@@ -123,6 +163,38 @@
    "pt-BR": {
     "titre": "Pagando a estalajadeira",
     "texte": "Um viajante acerta a conta, um cachorro fareja por ali, a porta está aberta. De Hooch transforma o momento antes de partir na história inteira."
+   },
+   "nl": {
+    "titre": "De waardin betalen",
+    "texte": "Een reiziger rekent af, een hond snuffelt rond, de deur staat open. De Hooch maakt van het moment vlak voor vertrek het hele verhaal."
+   },
+   "pl": {
+    "titre": "Płacenie gospodyni",
+    "texte": "Podróżny reguluje rachunek, pies węszy dookoła, drzwi stoją otworem. De Hooch zamienia chwilę przed wyjściem w całą opowieść."
+   },
+   "tr": {
+    "titre": "Hancı Kadına Ödeme",
+    "texte": "Bir yolcu hesabı ödüyor, bir köpek etrafı kokluyor, kapı açık duruyor. De Hooch ayrılmadan önceki anı bütün bir hikâyeye çeviriyor."
+   },
+   "sr": {
+    "titre": "Plaćanje krčmarici",
+    "texte": "Putnik plaća račun, pas njuška okolo, vrata stoje otvorena. De Hooch od trenutka pred sam polazak pravi celu priču."
+   },
+   "hu": {
+    "titre": "Fizetés a fogadósnénak",
+    "texte": "Egy utazó rendezi a számlát, egy kutya szaglászik, az ajtó nyitva áll. De Hooch az indulás előtti pillanatból csinál egész történetet."
+   },
+   "ro": {
+    "titre": "Plata hangiței",
+    "texte": "Un călător achită nota, un câine adulmecă prin jur, ușa stă deschisă. De Hooch face din clipa dinaintea plecării întreaga poveste."
+   },
+   "lv": {
+    "titre": "Norēķins ar saimnieci",
+    "texte": "Ceļotājs nokārto rēķinu, suns ošņājas apkārt, durvis stāv vaļā. De Hohs brīdi pirms aiziešanas pārvērš par visu stāstu."
+   },
+   "cs": {
+    "titre": "Placení hostinské",
+    "texte": "Cestovatel platí účet, pes očichává okolí, dveře jsou dokořán. De Hooch dělá z chvíle před odchodem celý příběh."
    }
   },
   {
@@ -151,6 +223,38 @@
    "pt-BR": {
     "titre": "Uma mulher e dois homens num caramanchão",
     "texte": "Uma mesa na sombra, um copo, uma conversa que não leva a lugar nenhum. Aqui ninguém está olhando a hora."
+   },
+   "nl": {
+    "titre": "Een vrouw en twee mannen in een prieel",
+    "texte": "Een tafel in de schaduw, een glas, een gesprek dat nergens heen hoeft. Niemand kijkt hier op de klok."
+   },
+   "pl": {
+    "titre": "Kobieta i dwóch mężczyzn w altanie",
+    "texte": "Stół w cieniu, kieliszek, rozmowa, która nigdzie się nie spieszy. Nikt tu nie patrzy na zegarek."
+   },
+   "tr": {
+    "titre": "Çardakta Bir Kadın ve İki Adam",
+    "texte": "Gölgede bir masa, bir kadeh, hiçbir yere varmayan bir sohbet. Burada kimse saatine bakmıyor."
+   },
+   "sr": {
+    "titre": "Žena i dva muškarca u senici",
+    "texte": "Sto u hladu, čaša, razgovor koji ne vodi nikuda i nikud ne žuri. Ovde niko ne gleda koliko je sati."
+   },
+   "hu": {
+    "titre": "Egy nő és két férfi a lugasban",
+    "texte": "Egy asztal az árnyékban, egy pohár, egy beszélgetés, ami nem tart sehová. Itt senki sem nézi az órát."
+   },
+   "ro": {
+    "titre": "O femeie și doi bărbați într-un umbrar",
+    "texte": "O masă la umbră, un pahar, o conversație care nu duce nicăieri. Aici nimeni nu se uită la ceas."
+   },
+   "lv": {
+    "titre": "Sieviete un divi vīrieši lapenē",
+    "texte": "Galds ēnā, glāze, saruna, kas nekur nesteidzas un nekur neved. Te neviens neskatās pulkstenī."
+   },
+   "cs": {
+    "titre": "Žena a dva muži v altánu",
+    "texte": "Stůl ve stínu, sklenka, rozhovor, který nikam zvlášť nevede. Nikdo tady nekouká na hodinky."
    }
   },
   {
@@ -179,6 +283,38 @@
    "pt-BR": {
     "titre": "Robert le Diable",
     "texte": "Degas te coloca na plateia: antes do balé, você vê a orquestra e as cabeças à sua frente. Vejo um quadro por dia no Artura, e agora noto detalhes em todo lugar."
+   },
+   "nl": {
+    "titre": "Robert le Diable",
+    "texte": "Degas zet je in het publiek: je ziet het orkest en de hoofden voor je nog vóór het ballet. Ik bekijk elke dag één schilderij op Artura, en nu zie ik overal details."
+   },
+   "pl": {
+    "titre": "Robert le Diable",
+    "texte": "Degas sadza cię na widowni: przed baletem widzisz orkiestrę i głowy przed sobą. Codziennie oglądam jeden obraz w aplikacji Artura i teraz wszędzie wyłapuję szczegóły."
+   },
+   "tr": {
+    "titre": "Robert le Diable",
+    "texte": "Degas seni seyircilerin arasına oturtuyor: baleden önce orkestrayı ve önündeki başları görüyorsun. Artura'da her gün bir tablo inceliyorum, artık her yerde detay yakalıyorum."
+   },
+   "sr": {
+    "titre": "Robert le Diable",
+    "texte": "Degas te smešta u publiku: pre baleta vidiš orkestar i glave ispred sebe. Svaki dan gledam po jednu sliku u aplikaciji Artura i sad svuda primećujem detalje."
+   },
+   "hu": {
+    "titre": "Ördög Róbert",
+    "texte": "Degas a nézőtérre ültet: a balett előtt a zenekart és az előtted ülők fejét látod. Az Artura alkalmazásban naponta megnézek egy festményt, és most már mindenhol észreveszem a részleteket."
+   },
+   "ro": {
+    "titre": "Robert diavolul",
+    "texte": "Degas te pune în public: vezi orchestra și capetele din fața ta înaintea baletului. Mă uit la un tablou pe zi pe Artura și acum observ detalii peste tot."
+   },
+   "lv": {
+    "titre": "Roberts Velns",
+    "texte": "Degā tevi nosēdina skatītāju zālē: pirms baleta tu redzi orķestri un galvas sev priekšā. Katru dienu lietotnē Artura aplūkoju vienu gleznu, un tagad pamanu detaļas visur."
+   },
+   "cs": {
+    "titre": "Robert ďábel",
+    "texte": "Degas tě posadí do hlediště: před baletem vidíš orchestr a hlavy lidí před sebou. Každý den se v aplikaci Artura podívám na jeden obraz a teď si všímám detailů všude."
    }
   },
   {
@@ -207,6 +343,38 @@
    "pt-BR": {
     "titre": "Chamando as vacas",
     "texte": "O sol está se pondo e um homem chama as vacas de volta. Millet pintou o fim lento de um dia, a parte que a gente costuma atropelar."
+   },
+   "nl": {
+    "titre": "De koeien naar huis roepen",
+    "texte": "De zon gaat onder en een man roept de koeien terug. Millet schilderde het trage eind van de dag, het stuk dat we meestal afraffelen."
+   },
+   "pl": {
+    "titre": "Przywoływanie krów do domu",
+    "texte": "Słońce zachodzi, a mężczyzna przywołuje krowy. Millet namalował powolny koniec dnia, ten, przez który zwykle pędzimy."
+   },
+   "tr": {
+    "titre": "İnekleri Eve Çağırmak",
+    "texte": "Güneş batıyor ve bir adam inekleri geri çağırıyor. Millet bir günün yavaş sonunu resmetmiş, genelde aceleyle geçtiğimiz kısmı."
+   },
+   "sr": {
+    "titre": "Dozivanje krava kući",
+    "texte": "Sunce zalazi, a jedan čovek doziva krave nazad. Millet je naslikao spori kraj dana, onaj deo koji obično preletimo."
+   },
+   "hu": {
+    "titre": "A tehenek hazahívása",
+    "texte": "Lemegy a nap, egy férfi hazahívja a teheneket. Millet a nap lassú végét festette meg, azt a részt, amin általában átrohanunk."
+   },
+   "ro": {
+    "titre": "Chemând vacile acasă",
+    "texte": "Soarele apune și un bărbat cheamă vacile înapoi. Millet a pictat sfârșitul lent al unei zile, partea pe care de obicei o grăbim."
+   },
+   "lv": {
+    "titre": "Govju saukšana mājās",
+    "texte": "Saule riet, un kāds vīrs sauc govis atpakaļ. Millē uzgleznoja dienas lēno noslēgumu – to daļu, kurā mēs parasti steidzamies."
+   },
+   "cs": {
+    "titre": "Volání krav domů",
+    "texte": "Slunce zapadá a muž svolává krávy zpátky. Millet namaloval pomalý konec dne, tu část, kterou obvykle uspěcháme."
    }
   },
   {
@@ -235,6 +403,38 @@
    "pt-BR": {
     "titre": "Madame Bernier",
     "texte": "Mãos cruzadas, olhar firme. Renoir pintou alguém que sabe ficar imóvel, e isso parece um talento."
+   },
+   "nl": {
+    "titre": "Madame Bernier",
+    "texte": "Handen gevouwen, blik rustig. Renoir schilderde iemand die stil kan zitten, en het lijkt wel een vaardigheid."
+   },
+   "pl": {
+    "titre": "Madame Bernier",
+    "texte": "Złożone dłonie, spokojne spojrzenie. Renoir namalował kogoś, kto umie siedzieć bez ruchu, i wygląda to na umiejętność."
+   },
+   "tr": {
+    "titre": "Madame Bernier",
+    "texte": "Kavuşturulmuş eller, sabit bakışlar. Renoir kıpırdamadan oturmayı bilen birini resmetmiş; bu bir beceri gibi duruyor."
+   },
+   "sr": {
+    "titre": "Madame Bernier",
+    "texte": "Sklopljene ruke, miran pogled. Renoir je naslikao nekoga ko ume da sedi mirno, i to izgleda kao veština."
+   },
+   "hu": {
+    "titre": "Madame Bernier",
+    "texte": "Összekulcsolt kéz, nyugodt tekintet. Renoir valakit festett meg, aki tud nyugodtan ülni, és ez képességnek tűnik."
+   },
+   "ro": {
+    "titre": "Madame Bernier",
+    "texte": "Mâini împreunate, privire liniștită. Renoir a pictat pe cineva care știe să stea nemișcat, și asta arată ca un talent."
+   },
+   "lv": {
+    "titre": "Madame Bernier",
+    "texte": "Saliktas rokas, mierīgs skatiens. Renuārs uzgleznoja kādu, kas prot sēdēt mierā, un tas izskatās pēc prasmes."
+   },
+   "cs": {
+    "titre": "Madame Bernier",
+    "texte": "Sepjaté ruce, klidný pohled. Renoir namaloval někoho, kdo umí sedět v klidu, a vypadá to jako dovednost."
    }
   }
  ],

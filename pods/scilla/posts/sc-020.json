@@ -12,7 +12,15 @@
   "fr": "5 tableaux qui t'aident à faire une chose à la fois",
   "it": "5 quadri che ti aiutano a fare una cosa alla volta",
   "es": "5 cuadros que te ayudan a hacer una cosa cada vez",
-  "pt-BR": "5 quadros que vão te ajudar a fazer uma coisa de cada vez"
+  "pt-BR": "5 quadros que vão te ajudar a fazer uma coisa de cada vez",
+  "nl": "5 schilderijen die je helpen één ding tegelijk te doen",
+  "pl": "5 obrazów, które pomogą ci robić jedną rzecz naraz",
+  "tr": "Aynı anda tek bir şey yapmana yardım edecek 5 tablo",
+  "sr": "5 slika koje će ti pomoći da radiš jednu po jednu stvar",
+  "hu": "5 festmény, ami segít, hogy egyszerre csak egy dologra figyelj",
+  "ro": "5 tablouri care te ajută să faci un singur lucru odată",
+  "lv": "5 gleznas, kas palīdzēs darīt vienu lietu vienlaikus",
+  "cs": "5 obrazů, které ti pomůžou dělat jednu věc po druhé"
  },
  "legendes": {
   "en": "save this for when your mind has 47 tabs open\n#art #paintings #focus #arthistory #slowliving",
@@ -20,7 +28,15 @@
   "fr": "garde ça pour les jours où ton cerveau a 47 onglets ouverts\n#art #peinture #concentration #histoiredelart #slowliving",
   "it": "salvalo per quando la tua mente ha 47 schede aperte\n#arte #quadri #concentrazione #storiadellarte #slowliving",
   "es": "guárdalo para cuando tu cabeza tenga 47 pestañas abiertas\n#arte #pintura #concentracion #historiadelarte #slowliving",
-  "pt-BR": "salva pra quando sua cabeça estiver com 47 abas abertas\n#arte #pintura #foco #historiadaarte #slowliving"
+  "pt-BR": "salva pra quando sua cabeça estiver com 47 abas abertas\n#arte #pintura #foco #historiadaarte #slowliving",
+  "nl": "bewaar dit voor als je hoofd 47 tabs open heeft\n#kunst #schilderijen #focus #kunstgeschiedenis #slowliving",
+  "pl": "zapisz na chwilę, gdy w głowie masz 47 otwartych kart\n#sztuka #obrazy #skupienie #historiasztuki #slowliving",
+  "tr": "kafanda 47 sekme açıkken bakmak için kaydet\n#sanat #tablolar #odaklanma #sanattarihi #slowliving",
+  "sr": "sačuvaj za trenutke kad ti je u glavi otvoreno 47 tabova\n#umetnost #slike #fokus #istorijaumetnosti #slowliving",
+  "hu": "mentsd el arra, amikor 47 fül van nyitva a fejedben\n#művészet #festmények #fókusz #művészettörténet #slowliving",
+  "ro": "salvează asta pentru când ai 47 de taburi deschise în minte\n#artă #picturi #concentrare #istoriaartei #slowliving",
+  "lv": "saglabā šo brīdim, kad tavā galvā ir atvērtas 47 cilnes\n#māksla #gleznas #fokuss #mākslasvēsture #slowliving",
+  "cs": "ulož si to na chvíle, kdy máš v hlavě otevřených 47 záložek\n#umění #obrazy #soustředění #dějinyumění #slowliving"
  },
  "musique": {
   "titre": "Intro (J. Cole)",
@@ -101,6 +117,30 @@
    },
    "pt-BR": {
     "titre": "5 quadros que vão te ajudar a {fazer uma coisa de cada vez}"
+   },
+   "nl": {
+    "titre": "5 schilderijen die je helpen {één ding tegelijk te doen}"
+   },
+   "pl": {
+    "titre": "5 obrazów, które pomogą ci {robić jedną rzecz naraz}"
+   },
+   "tr": {
+    "titre": "{Aynı anda tek bir şey yapmana} yardım edecek 5 tablo"
+   },
+   "sr": {
+    "titre": "5 slika koje će ti pomoći da {radiš jednu po jednu stvar}"
+   },
+   "hu": {
+    "titre": "5 festmény, ami segít, hogy {egyszerre csak egy dologra figyelj}"
+   },
+   "ro": {
+    "titre": "5 tablouri care te ajută {să faci un singur lucru odată}"
+   },
+   "lv": {
+    "titre": "5 gleznas, kas palīdzēs {darīt vienu lietu vienlaikus}"
+   },
+   "cs": {
+    "titre": "5 obrazů, které ti pomůžou {dělat jednu věc po druhé}"
    }
   },
   {
@@ -129,6 +169,38 @@
    "pt-BR": {
     "titre": "Mulher com ancinho",
     "texte": "Uma mulher, um ancinho, um campo. Millet a pintou curvada sobre o trabalho, e o quadro inteiro anda no ritmo dela."
+   },
+   "nl": {
+    "titre": "Vrouw met een hark",
+    "texte": "Eén vrouw, één hark, één veld. Millet schilderde haar diep gebogen over het werk, en het hele schilderij beweegt op haar tempo."
+   },
+   "pl": {
+    "titre": "Kobieta z grabiami",
+    "texte": "Jedna kobieta, jedne grabie, jedno pole. Millet namalował ją pochyloną nad pracą, a cały obraz porusza się w jej tempie."
+   },
+   "tr": {
+    "titre": "Tırmıklı Kadın",
+    "texte": "Bir kadın, bir tırmık, bir tarla. Millet onu işine eğilmiş hâlde resmetmiş ve bütün tablo onun temposunda ilerliyor."
+   },
+   "sr": {
+    "titre": "Žena sa grabljama",
+    "texte": "Jedna žena, jedne grablje, jedna njiva. Millet ju je naslikao pognutu nad poslom, i cela slika ide njenim tempom."
+   },
+   "hu": {
+    "titre": "Nő gereblyével",
+    "texte": "Egy nő, egy gereblye, egy mező. Millet munkába hajolva festette meg, és az egész kép az ő tempójában mozog."
+   },
+   "ro": {
+    "titre": "Femeie cu greblă",
+    "texte": "O femeie, o greblă, un câmp. Millet a pictat-o aplecată peste muncă, iar tot tabloul se mișcă în ritmul ei."
+   },
+   "lv": {
+    "titre": "Sieviete ar grābekli",
+    "texte": "Viena sieviete, viens grābeklis, viens lauks. Millē viņu uzgleznoja darbā noliekušos, un visa glezna kustas viņas tempā."
+   },
+   "cs": {
+    "titre": "Žena s hráběmi",
+    "texte": "Jedna žena, jedny hrábě, jedno pole. Millet ji namaloval sehnutou nad prací a celý obraz plyne jejím tempem."
    }
   },
   {
@@ -157,6 +229,38 @@
    "pt-BR": {
     "titre": "O cantor espanhol",
     "texte": "Ele está todo na música. Olha de perto: ele toca como canhoto um violão de destro, e nem parece ligar."
+   },
+   "nl": {
+    "titre": "De Spaanse zanger",
+    "texte": "Hij gaat op in het lied. Kijk goed: hij speelt linkshandig op een rechtshandige gitaar, en het boeit hem niet."
+   },
+   "pl": {
+    "titre": "Hiszpański śpiewak",
+    "texte": "Cały jest w piosence. Przyjrzyj się: gra lewą ręką na gitarze dla praworęcznych i chyba wcale się tym nie przejmuje."
+   },
+   "tr": {
+    "titre": "İspanyol Şarkıcı",
+    "texte": "Kendini tamamen şarkıya vermiş. Yakından bak: sağlak gitarını solak gibi çalıyor ve hiç umursamıyor gibi."
+   },
+   "sr": {
+    "titre": "Španski pevač",
+    "texte": "Sav je u pesmi. Pogledaj bolje: gitaru za dešnjake svira kao levak, i kao da ga uopšte nije briga."
+   },
+   "hu": {
+    "titre": "A spanyol énekes",
+    "texte": "Teljesen benne van a dalban. Nézd meg közelebbről: jobbkezes gitáron játszik balkezesként, és láthatóan nem zavarja."
+   },
+   "ro": {
+    "titre": "Cântărețul spaniol",
+    "texte": "E cu totul în cântec. Uită-te mai atent: cântă ca un stângaci la o chitară de dreptaci și pare să nu-i pese."
+   },
+   "lv": {
+    "titre": "Spāņu dziedātājs",
+    "texte": "Viņš ir pilnībā dziesmā. Ieskaties: viņš spēlē labrocim domātu ģitāru kā kreilis, un šķiet, ka viņam tas nerūp."
+   },
+   "cs": {
+    "titre": "Španělský zpěvák",
+    "texte": "Je celý v písni. Podívej se pozorně: na kytaru pro praváky hraje jako levák a vůbec mu to nevadí."
    }
   },
   {
@@ -185,6 +289,38 @@
    "pt-BR": {
     "titre": "Bailarinas, rosa e verde",
     "texte": "Antes do palco, os pequenos gestos: uma alça, uma manga, uma fita. O Artura me mostra um quadro por dia e a história por trás. Dez minutos de calma."
+   },
+   "nl": {
+    "titre": "Danseressen, roze en groen",
+    "texte": "Vóór het podium de kleine gebaren: een bandje, een mouw, een lint. Artura geeft me elke dag één schilderij en het verhaal erachter. Tien rustige minuten."
+   },
+   "pl": {
+    "titre": "Tancerki w różu i zieleni",
+    "texte": "Przed wyjściem na scenę drobne gesty: ramiączko, rękaw, wstążka. W aplikacji Artura codziennie dostaję jeden obraz i jego historię. Dziesięć spokojnych minut."
+   },
+   "tr": {
+    "titre": "Dansçılar, Pembe ve Yeşil",
+    "texte": "Sahneden önce küçük hareketler: bir askı, bir kol, bir kurdele. Artura'da her gün bir tablo ve ardındaki hikâye beni bekliyor. On sakin dakika."
+   },
+   "sr": {
+    "titre": "Balerine, ružičasto i zeleno",
+    "texte": "Pre scene, sitni pokreti: bretela, rukav, traka. U aplikaciji Artura svaki dan dobijam jednu sliku i priču iza nje. Deset mirnih minuta."
+   },
+   "hu": {
+    "titre": "Táncosnők rózsaszínben és zöldben",
+    "texte": "A színpad előtt az apró mozdulatok: egy pánt, egy ruhaujj, egy szalag. Az Artura alkalmazásban naponta kapok egy festményt és a történetét. Tíz csendes perc."
+   },
+   "ro": {
+    "titre": "Dansatoare, roz și verde",
+    "texte": "Înainte de scenă, gesturile mici: o bretea, o mânecă, o panglică. Pe Artura primesc câte un tablou pe zi și povestea din spatele lui. Zece minute liniștite."
+   },
+   "lv": {
+    "titre": "Dejotājas, rozā un zaļā",
+    "texte": "Pirms skatuves – mazie žesti: lence, piedurkne, lente. Lietotnē Artura katru dienu saņemu vienu gleznu un stāstu, kas slēpjas aiz tās. Desmit klusas minūtes."
+   },
+   "cs": {
+    "titre": "Tanečnice, růžová a zelená",
+    "texte": "Před vystoupením přicházejí drobná gesta: ramínko, rukáv, stuha. V aplikaci Artura dostávám každý den jeden obraz i příběh, který se za ním skrývá. Deset klidných minut."
    }
   },
   {
@@ -213,6 +349,38 @@
    "pt-BR": {
     "titre": "Cena de jardim",
     "texte": "Um jardim, uma pá, alguém curvado sobre a terra. Millet fez uma tarde tranquila de trabalho parecer suficiente."
+   },
+   "nl": {
+    "titre": "Tuinscène",
+    "texte": "Een tuin, een spade, iemand gebogen over de aarde. Millet liet een rustige middag werken eruitzien als genoeg."
+   },
+   "pl": {
+    "titre": "Scena w ogrodzie",
+    "texte": "Ogród, szpadel, ktoś pochylony nad ziemią. Millet sprawił, że spokojne popołudnie pracy wygląda na coś, co wystarcza."
+   },
+   "tr": {
+    "titre": "Bahçe Sahnesi",
+    "texte": "Bir bahçe, bir bel, toprağa eğilmiş biri. Millet sakin bir öğleden sonra çalışmayı yetecek kadar güzel göstermiş."
+   },
+   "sr": {
+    "titre": "Prizor u vrtu",
+    "texte": "Vrt, ašov, neko pognut nad zemljom. Millet je pokazao da je jedno mirno popodne rada sasvim dovoljno."
+   },
+   "hu": {
+    "titre": "Kerti jelenet",
+    "texte": "Egy kert, egy ásó, valaki a föld fölé hajol. Millet szerint egy csendes, munkás délután épp elég."
+   },
+   "ro": {
+    "titre": "Scenă de grădină",
+    "texte": "O grădină, un hârleț, cineva aplecat peste pământ. Millet a făcut ca o după-amiază liniștită de muncă să pară de ajuns."
+   },
+   "lv": {
+    "titre": "Dārza aina",
+    "texte": "Dārzs, lāpsta, kāds noliecies pār zemi. Millē klusu darba pēcpusdienu parādīja kā kaut ko, ar ko pilnīgi pietiek."
+   },
+   "cs": {
+    "titre": "Zahradní scéna",
+    "texte": "Zahrada, rýč, někdo sehnutý nad hlínou. Millet ukázal, že klidné pracovní odpoledne prostě stačí."
    }
   },
   {
@@ -241,6 +409,38 @@
    "pt-BR": {
     "titre": "As filhas de Catulle Mendès",
     "texte": "Três irmãs, um piano e um violino. Renoir as pegou no meio do ensaio, cada uma concentrada na sua parte."
+   },
+   "nl": {
+    "titre": "De dochters van Catulle Mendès",
+    "texte": "Drie zussen, een piano en een viool. Renoir betrapte ze midden in het oefenen, elk geconcentreerd op haar eigen partij."
+   },
+   "pl": {
+    "titre": "Córki Catulle'a Mendèsa",
+    "texte": "Trzy siostry, fortepian i skrzypce. Renoir uchwycił je w trakcie ćwiczeń, każdą skupioną na swojej partii."
+   },
+   "tr": {
+    "titre": "Catulle Mendès'in Kızları",
+    "texte": "Üç kız kardeş, bir piyano ve bir keman. Renoir onları çalışmanın ortasında yakalamış, her biri kendi partisine odaklanmış."
+   },
+   "sr": {
+    "titre": "Ćerke Catullea Mendèsa",
+    "texte": "Tri sestre, klavir i violina. Renoir ih je uhvatio usred vežbanja, svaku usredsređenu na svoju deonicu."
+   },
+   "hu": {
+    "titre": "Catulle Mendès lányai",
+    "texte": "Három nővér, egy zongora és egy hegedű. Renoir gyakorlás közben kapta el őket, mindegyik a saját szólamára figyel."
+   },
+   "ro": {
+    "titre": "Fiicele lui Catulle Mendès",
+    "texte": "Trei surori, un pian și o vioară. Renoir le-a prins în mijlocul repetiției, fiecare concentrată pe partea ei."
+   },
+   "lv": {
+    "titre": "Katila Mendesa meitas",
+    "texte": "Trīs māsas, klavieres un vijole. Renuārs viņas notvēra mēģinājuma vidū, katru pievērsušos savai partijai."
+   },
+   "cs": {
+    "titre": "Dcery Catulla Mendèse",
+    "texte": "Tři sestry, klavír a housle. Renoir je zachytil uprostřed cvičení, každou soustředěnou na svůj part."
    }
   }
  ]

@@ -159,7 +159,8 @@ import { planCompleterOffre, semainesDepuis } from "../_shared/offres.ts";
 type Supabase = ReturnType<typeof serviceClient>;
 
 /** 0684 : les raisons acceptées pour un message Upwork malgré un STOP. */
-const MOTIFS_MALGRE_STOP: unknown[] = ["confirmation_arret", "paie", "reponse", "manuel"];
+// 2/12 : « message_fin » (le message de fin ou l'explication d'une fermeture) passe aussi la liste « ne plus contacter ».
+const MOTIFS_MALGRE_STOP: unknown[] = ["confirmation_arret", "paie", "reponse", "manuel", "message_fin"];
 
 /** L'OS, où l'admin revient après avoir autorisé Upwork (src/features/recrutements/constantes.ts). */
 const OS_URL = "https://sophia-marketing-orga.vercel.app";

@@ -155,7 +155,11 @@ function LigneLabel({
     slidesFinies: podzFini,
     angles: angles.data ?? [],
   });
-  const angleABlanc = podzFini && (angles.data ?? []).some((a) => a.label_id === label.id && a.application_id === applicationId);
+  // 02/12 (Adrien) : les podz lisent l'angle ACTIF de leur label avant d'écrire (pods/angles.json, recopié chaque nuit).
+  // Un angle seulement « test » n'est lu par personne.
+  const anglesDuLabel = (angles.data ?? []).filter((a) => a.label_id === label.id && a.application_id === applicationId);
+  const angleLuParPodz = podzFini && anglesDuLabel.some((a) => a.statut === "actif");
+  const angleABlanc = podzFini && !angleLuParPodz && anglesDuLabel.length > 0;
 
   return (
     <>
@@ -172,7 +176,8 @@ function LigneLabel({
             {ligne100Podz && <Badge variant="info" size="sm" title={t("labelsPage.centPodzAide")}>{t("labelsPage.centPodz")}</Badge>}
             {sesPodz.length > 0 && <Badge variant="outline" size="sm" title={aidePodz}>{t("labelsPage.aussiPodz")}</Badge>}
             {sansAngle && <Badge variant="error" size="sm" title={t(podzFini ? "labelsPage.anglesManquantsPodzAide" : "labelsPage.anglesManquantsAide")}>{t("labelsPage.anglesManquants")}</Badge>}
-            {angleABlanc && <Badge variant="neutral" size="sm" title={t("angles.aBlancAide")}>{t("labelsPage.angleABlanc")}</Badge>}
+            {angleLuParPodz && <Badge variant="info" size="sm" title={t("labelsPage.angleLuParPodzAide")}>{t("labelsPage.angleLuParPodz")}</Badge>}
+            {angleABlanc && <Badge variant="neutral" size="sm" title={t("labelsPage.angleABlancAide")}>{t("labelsPage.angleABlanc")}</Badge>}
           </span>
         </td>
         <td className={TD} onClick={arreter}>
@@ -254,7 +259,7 @@ function LigneLabel({
                   label={label}
                   applicationId={applicationId}
                   sert={sertChoisie}
-                  aBlanc={podzFini}
+                  aBlanc={false}
                   nomApp={nomApplication(applications.find((a) => a.id === applicationId) ?? { slug: "" })}
                 />
               </div>

@@ -42,10 +42,10 @@
   "titre": "original sound",
   "url": "https://www.tiktok.com/music/original-sound-7695559841083427592"
  },
- "notes": "Remake du post de @traceygreen589 « 5 signs your brain is finally unrotting » (152,7 k vues, 17/11, pas encore fait chez nous) : même accroche, même format (cinq signes), nos textes ; ses phrases et sa pub (Brainmaxx) jamais reprises. Couverture : une IRM neuve (irm-036). Slide Atala sur une photo de course de la banque (3d423f1c), slide Artura sur un tableau ou un musée de la banque (07a113ad), cta A pour les deux. Les autres en Seedream.",
+ "notes": "Remake du post de @traceygreen589 « 5 signs your brain is finally unrotting » (152,7 k vues, 17/11, pas encore fait chez nous) : même accroche, même format (cinq signes), nos textes ; ses phrases et sa pub (Brainmaxx) jamais reprises. Couverture : une IRM neuve (irm-036). Slide Atala sur une photo de course de la banque (3d423f1c), slide Artura sur un tableau ou un musée de la banque (07a113ad), cta A pour les deux. Les autres en Seedream. · 01/12 : la slide Atala devient une slide Calyra (« you know what you eat », angle « manger plus sain, comprendre son assiette » d'Adrien, photo de repas de la banque, sans logo ni « pro tip »).",
  "banque": {
-  "images/banque/c-front-mer.jpg": "3d423f1c-dbd3-4fb7-a58f-e31876e442a2",
-  "images/banque/a-encre.jpg": "07a113ad-e48e-4907-9d4b-9453be476f40"
+  "images/banque/a-encre.jpg": "07a113ad-e48e-4907-9d4b-9453be476f40",
+  "images/banque/repas-036.jpg": "156558d8-21e9-46ce-90de-75a4f89369dd"
  },
  "slides": [
   {
@@ -228,136 +228,136 @@
    }
   },
   {
-   "type": "atala",
-   "photo": "images/banque/c-front-mer.jpg",
+   "type": "calyra",
+   "photo": "images/banque/repas-036.jpg",
    "cadrage": {
     "y": 0.5
    },
    "en": {
-    "nom": "you'd rather run than scroll",
-    "accroche": "your legs want to _move_, not your _thumb_",
+    "nom": "you know what you eat",
+    "accroche": "your plate _makes sense_ now",
     "colonne": [
-     "when a run sounds better than an hour on your phone, your brain is finding real rewards again",
-     "_pro tip_: i use atala, an ai running coach that plans my week around my goal"
+     "you finally notice what keeps you full and what leaves you hungry an hour later",
+     "the calyra app is how i learned what was on my plate"
     ],
-    "chute": "pick a 5k and give yourself 8 weeks"
-   },
-   "bg": {
-    "nom": "предпочиташ да бягаш",
-    "accroche": "краката ти искат да се _движат_, не _палецът_",
-    "colonne": [
-     "когато бягането звучи по-добре от час в телефона, мозъкът ти отново намира истински награди",
-     "_съвет_: ползвам atala, ai треньор по бягане, който планира седмицата ми около целта ми"
-    ],
-    "chute": "избери 5 км и си дай 8 седмици"
-   },
-   "cs": {
-    "nom": "radši běžíš, než scrolluješ",
-    "accroche": "tvoje nohy se chtějí _hýbat_, ne _palec_",
-    "colonne": [
-     "když běh zní líp než hodina na telefonu, tvůj mozek zase nachází skutečné odměny",
-     "_tip_: používám aplikaci atala, ai běžeckého trenéra, který plánuje můj týden podle mého cíle"
-    ],
-    "chute": "vyber si 5 km a dej si 8 týdnů"
+    "chute": "even avocado toast with eggs counts"
    },
    "de": {
-    "nom": "du läufst lieber, als zu scrollen",
-    "accroche": "deine beine wollen sich _bewegen_, nicht dein _daumen_",
+    "nom": "du weißt, was du isst",
+    "accroche": "dein teller _ergibt sinn_",
     "colonne": [
-     "wenn ein lauf besser klingt als eine stunde am handy, findet dein gehirn wieder echte belohnungen",
-     "_pro tipp_: ich nutze atala, einen ki-laufcoach, der meine woche um mein ziel herum plant"
+     "du merkst endlich, was dich satt hält und was dich eine stunde später hungrig lässt",
+     "mit der calyra-app habe ich gelernt, was auf meinem teller ist"
     ],
-    "chute": "such dir einen 5k und gib dir 8 wochen"
+    "chute": "auch avocado-toast mit eiern zählt"
    },
-   "el": {
-    "nom": "προτιμάς να τρέξεις από το σκρολ",
-    "accroche": "τα πόδια θέλουν _κίνηση_, όχι ο _αντίχειρας_",
+   "bg": {
+    "nom": "знаеш какво ядеш",
+    "accroche": "чинията ти _има смисъл_ вече",
     "colonne": [
-     "όταν ένα τρέξιμο σου ακούγεται καλύτερο από μια ώρα στο κινητό, ο εγκέφαλος βρίσκει ξανά αληθινές ανταμοιβές",
-     "_μικρό tip_: χρησιμοποιώ το atala, έναν ai προπονητή τρεξίματος που οργανώνει την εβδομάδα μου γύρω από τον στόχο μου"
+     "най-накрая забелязваш какво те засища и какво те оставя гладен след час",
+     "с приложението calyra научих какво има в чинията ми"
     ],
-    "chute": "διάλεξε ένα 5άρι και δώσε στον εαυτό σου 8 εβδομάδες"
-   },
-   "es-419": {
-    "nom": "prefieres correr que scrollear",
-    "accroche": "tus piernas quieren _moverse_, no tu _pulgar_",
-    "colonne": [
-     "cuando correr suena mejor que una hora en el celular, tu cerebro está encontrando recompensas reales",
-     "_tip extra_: uso atala, un coach de running con ia que planea mi semana según mi meta"
-    ],
-    "chute": "elige una 5k y date 8 semanas"
-   },
-   "fr": {
-    "nom": "tu préfères courir que scroller",
-    "accroche": "tes jambes veulent _bouger_, pas ton _pouce_",
-    "colonne": [
-     "quand une course te tente plus qu'une heure sur ton téléphone, ton cerveau retrouve de vraies récompenses",
-     "_petite astuce_: j'utilise atala, un coach de course par ia qui planifie ma semaine selon mon objectif"
-    ],
-    "chute": "choisis un 5 km et donne-toi 8 semaines"
-   },
-   "hu": {
-    "nom": "inkább futnál, mint görgetnél",
-    "accroche": "a lábad akar _mozogni_, nem a _hüvelykujjad_",
-    "colonne": [
-     "ha egy futás jobban hangzik, mint egy óra a telefonon, az agyad újra valódi jutalmakat talál",
-     "_pro tip_: az atala appot használom, egy ai futóedzőt, ami a célomhoz igazítja a hetemet"
-    ],
-    "chute": "válassz egy 5 km-es futást, adj magadnak 8 hetet"
-   },
-   "it": {
-    "nom": "preferisci correre che scrollare",
-    "accroche": "le gambe vogliono _muoversi_, non il _pollice_",
-    "colonne": [
-     "quando una corsa ti attira più di un'ora sul telefono, il cervello sta trovando ricompense vere",
-     "_piccolo consiglio_: uso atala, un coach di corsa con l'ia che organizza la mia settimana intorno al mio obiettivo"
-    ],
-    "chute": "scegli una 5 km e datti 8 settimane"
-   },
-   "lv": {
-    "nom": "tu labāk skrien nekā ritini",
-    "accroche": "tavas kājas grib _kustēties_, ne _īkšķis_",
-    "colonne": [
-     "ja skrējiens šķiet labāks par stundu telefonā, tavas smadzenes atkal atrod īstas balvas",
-     "_padoms_: es izmantoju lietotni atala, mākslīgā intelekta skriešanas treneri, kas plāno manu nedēļu pēc mana mērķa"
-    ],
-    "chute": "izvēlies 5 km un dod sev 8 nedēļas"
-   },
-   "pt-BR": {
-    "nom": "você prefere correr a rolar o feed",
-    "accroche": "suas pernas querem _se mexer_, não o _polegar_",
-    "colonne": [
-     "quando uma corrida parece melhor que uma hora no celular, seu cérebro está achando recompensas reais de novo",
-     "_dica_: eu uso o atala, um treinador de corrida com ia que planeja minha semana em torno do meu objetivo"
-    ],
-    "chute": "escolha uma corrida de 5 km e se dê 8 semanas"
+    "chute": "дори тост с авокадо и яйца се брои"
    },
    "ro": {
-    "nom": "preferi să alergi decât să derulezi",
-    "accroche": "picioarele vor să se _miște_, nu _degetul_",
+    "nom": "știi ce mănânci",
+    "accroche": "farfuria ta _are sens_ acum",
     "colonne": [
-     "când o alergare sună mai bine decât o oră pe telefon, creierul tău găsește din nou recompense reale",
-     "_sfat_: folosesc aplicația atala, un antrenor de alergare cu ai care îmi planifică săptămâna după obiectivul meu"
+     "în sfârșit observi ce te ține sătul și ce te lasă flămând după o oră",
+     "cu aplicația calyra am învățat ce aveam în farfurie"
     ],
-    "chute": "alege un 5 km și dă-ți 8 săptămâni"
+    "chute": "contează și pâinea cu avocado și ouă"
+   },
+   "hu": {
+    "nom": "tudod, mit eszel",
+    "accroche": "a tányérodnak _van értelme_",
+    "colonne": [
+     "végre észreveszed, mi tart jóllakottan, és mitől leszel egy óra múlva éhes",
+     "a calyra alkalmazással tanultam meg, mi van a tányéromon"
+    ],
+    "chute": "az avokádós pirítós tojással is számít"
    },
    "sr": {
-    "nom": "radije bi trčao nego skrolovao",
-    "accroche": "noge hoće da se _kreću_, ne _palac_",
+    "nom": "znaš šta jedeš",
+    "accroche": "tvoj tanjir _ima smisla_",
     "colonne": [
-     "kad ti trčanje zvuči bolje od sata na telefonu, mozak ponovo nalazi prave nagrade",
-     "_pro tip_: koristim aplikaciju atala, ai trenera za trčanje koji mi planira nedelju prema cilju"
+     "konačno primećuješ šta te drži sitim, a posle čega si gladan već za sat",
+     "aplikacijom calyra sam naučila šta je na mom tanjiru"
     ],
-    "chute": "izaberi trku na 5 km i daj sebi 8 nedelja"
+    "chute": "i tost s avokadom i jajima se računa"
+   },
+   "pt-BR": {
+    "nom": "você sabe o que come",
+    "accroche": "seu prato _faz sentido_ agora",
+    "colonne": [
+     "você finalmente percebe o que te deixa satisfeito e o que te deixa com fome uma hora depois",
+     "foi com o app calyra que aprendi o que tinha no meu prato"
+    ],
+    "chute": "até torrada com abacate e ovos conta"
+   },
+   "fr": {
+    "nom": "tu sais ce que tu manges",
+    "accroche": "ton assiette _a du sens_ maintenant",
+    "colonne": [
+     "tu remarques enfin ce qui te cale et ce qui te laisse sur ta faim une heure après",
+     "c'est avec l'appli calyra que j'ai compris ce qu'il y avait dans mon assiette"
+    ],
+    "chute": "même un avocado toast aux œufs compte"
+   },
+   "it": {
+    "nom": "sai cosa mangi",
+    "accroche": "il tuo piatto _ha senso_ ora",
+    "colonne": [
+     "finalmente noti cosa ti sazia e cosa ti lascia fame un'ora dopo",
+     "è con l'app calyra che ho capito cosa c'era nel mio piatto"
+    ],
+    "chute": "anche un avocado toast con le uova conta"
+   },
+   "es-419": {
+    "nom": "sabes lo que comes",
+    "accroche": "tu plato _tiene sentido_ ahora",
+    "colonne": [
+     "por fin notas qué te llena y qué te deja con hambre una hora después",
+     "con la app calyra aprendí qué había en mi plato"
+    ],
+    "chute": "hasta un pan con aguacate y huevo cuenta"
+   },
+   "el": {
+    "nom": "ξέρεις τι τρως",
+    "accroche": "το πιάτο σου _βγάζει νόημα_",
+    "colonne": [
+     "επιτέλους προσέχεις τι σε χορταίνει και τι σε αφήνει πεινασμένο μια ώρα μετά",
+     "με την εφαρμογή calyra έμαθα τι είχε το πιάτο μου"
+    ],
+    "chute": "ακόμα κι ένα avocado toast με αυγά μετράει"
    },
    "tr": {
-    "nom": "kaydırmak yerine koşmak istiyorsun",
-    "accroche": "bacakların _hareket_ istiyor, _başparmağın_ değil",
+    "nom": "ne yediğini biliyorsun",
+    "accroche": "tabağın artık _anlam taşıyor_",
     "colonne": [
-     "bir koşu telefonda bir saatten daha cazip geliyorsa, beynin yeniden gerçek ödüller buluyor",
-     "_ipucu_: atala uygulamasını kullanıyorum, haftamı hedefime göre planlayan bir yapay zeka koşu koçu"
+     "sonunda seni neyin tok tuttuğunu, neyin bir saat sonra acıktırdığını fark ediyorsun",
+     "tabağımda ne olduğunu calyra uygulamasıyla öğrendim"
     ],
-    "chute": "bir 5k seç ve kendine 8 hafta ver"
+    "chute": "yumurtalı avokado tost bile sayılır"
+   },
+   "lv": {
+    "nom": "tu zini, ko ēd",
+    "accroche": "tavs šķīvis _beidzot saprotams_",
+    "colonne": [
+     "tu beidzot pamani, kas notur sātu un pēc kā esi izsalcis jau pēc stundas",
+     "ar lietotni calyra es uzzināju, kas ir manā šķīvī"
+    ],
+    "chute": "pat avokado grauzdiņš ar olām skaitās"
+   },
+   "cs": {
+    "nom": "víš, co jíš",
+    "accroche": "tvůj talíř _dává smysl_",
+    "colonne": [
+     "konečně si všímáš, co tě zasytí a po čem máš za hodinu zase hlad",
+     "díky aplikaci calyra jsem zjistila, co mám na talíři"
+    ],
+    "chute": "i avokádový toast s vejci se počítá"
    }
   },
   {

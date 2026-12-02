@@ -1,0 +1,817 @@
+{
+ "id": "sx-001",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@project.saxum/photo/7712186060532354343",
+  "vues": 213500,
+  "publie_le": "2026-11-25",
+  "accroche": "Glow up tips for white guys (best tips of all time)"
+ },
+ "titre": {
+  "en": "Glow up tips for white guys",
+  "hu": "Glow up tippek fehér srácoknak",
+  "sr": "Glow up saveti za bele momke",
+  "it": "Consigli glow up per ragazzi bianchi",
+  "ro": "Sfaturi de glow up pentru băieții albi",
+  "pt-BR": "Dicas de glow up para caras brancos",
+  "tr": "Beyaz erkekler için glow up tüyoları"
+ },
+ "legendes": {
+  "en": "Glow up tips for white guys, those are the best 🌟 #selfimprovement #glowup #routine #fyp #glowuptips",
+  "hu": "Glow up tippek fehér srácoknak, ezek a legjobbak 🌟 #önfejlesztés #glowup #rutin #fyp #glowuptippek",
+  "sr": "Glow up saveti za bele momke, ovo su najbolji 🌟 #samorazvoj #glowup #rutina #fyp #glowupsaveti",
+  "it": "Consigli glow up per ragazzi bianchi, sono i migliori 🌟 #migliorarsi #glowup #routine #fyp #perte",
+  "ro": "Sfaturi de glow up pentru băieții albi, sunt cele mai bune 🌟 #dezvoltarepersonala #glowup #rutina #fyp #pentrutine",
+  "pt-BR": "Dicas de glow up para caras brancos, são as melhores 🌟 #autocuidado #glowup #rotina #fyp #dicasmasculinas",
+  "tr": "Beyaz erkekler için glow up tüyoları, en iyileri bunlar 🌟 #kişiselgelişim #glowup #rutin #fyp #keşfet"
+ },
+ "musique": {
+  "titre": "Originalton",
+  "url": "https://www.tiktok.com/music/Originalton-7710353262696991520"
+ },
+ "notes": "Son tube « Glow up tips for white guys » (213,5 k vues, 25/11), ses 6 slides au pixel près : chaque grille a ses deux photos en double en diagonale ; ses légendes effacées en recopiant la case propre (zones copie ; sa couverture : son texte redessiné en masque et retouché), réécrites en TikTok Sans Medium blanc cerclé de noir. Sans marque : « Vaseline to moisturize lips » devient « Lip balm to moisturize lips », ses logos (Vaseline, betterbody foods, Earth's Finest, Beauty of Joseon) effacés lettre à lettre (efface « lettres » ou « sombres »), le petit badge du pot flouté ; son « join our free community link in bio » et le filigrane d'une photo effacés. La page Calyra est AJOUTÉE en 5e (demande d'Adrien, 01/12 : « eat healthy and track carbs », Calyra citée sans logo ni capture) : sa grille de repas de son post « 24H debloating guide » (slide 5, « High protein, low carb meal »), sa légende réécrite et une petite ligne entre parenthèses qui cite l'appli.",
+ "images": {
+  "images/source/7712186060532354343/1.jpg": {
+   "source": "saxum",
+   "url": "https://www.tiktok.com/@project.saxum/photo/7712186060532354343",
+   "slide": 1
+  },
+  "images/source/7712186060532354343/2.jpg": {
+   "source": "saxum",
+   "url": "https://www.tiktok.com/@project.saxum/photo/7712186060532354343",
+   "slide": 2
+  },
+  "images/source/7712186060532354343/3.jpg": {
+   "source": "saxum",
+   "url": "https://www.tiktok.com/@project.saxum/photo/7712186060532354343",
+   "slide": 3
+  },
+  "images/source/7712186060532354343/4.jpg": {
+   "source": "saxum",
+   "url": "https://www.tiktok.com/@project.saxum/photo/7712186060532354343",
+   "slide": 4
+  },
+  "images/source/7712186060532354343/5.jpg": {
+   "source": "saxum",
+   "url": "https://www.tiktok.com/@project.saxum/photo/7712186060532354343",
+   "slide": 5
+  },
+  "images/source/7712186060532354343/6.jpg": {
+   "source": "saxum",
+   "url": "https://www.tiktok.com/@project.saxum/photo/7712186060532354343",
+   "slide": 6
+  },
+  "images/source/7691742207736368416/5.jpg": {
+   "source": "saxum",
+   "url": "https://www.tiktok.com/@project.saxum/photo/7691742207736368416",
+   "slide": 5
+  }
+ },
+ "slides": [
+  {
+   "image": "images/source/7712186060532354343/1.jpg",
+   "zones": [
+    {
+     "id": "titre",
+     "type": "legende",
+     "box": [
+      30,
+      615,
+      1020,
+      90
+     ],
+     "taille": 70.75,
+     "ancien": {
+      "texte": "Glow up tips for white guys",
+      "taille": 70.75,
+      "x": 541,
+      "base": 686,
+      "espace": -0.01
+     }
+    },
+    {
+     "id": "sous",
+     "type": "petit",
+     "box": [
+      70,
+      724,
+      940,
+      50
+     ],
+     "ancien": {
+      "texte": "(best tips of all time)",
+      "taille": 45,
+      "x": 538,
+      "base": 766,
+      "espace": -0.03
+     }
+    }
+   ],
+   "en": {
+    "titre": "Glow up tips for white guys",
+    "sous": "(best tips of all time)"
+   },
+   "hu": {
+    "titre": "Glow up tippek fehér srácoknak",
+    "sous": "(minden idők legjobb tippjei)"
+   },
+   "sr": {
+    "titre": "Glow up saveti za bele momke",
+    "sous": "(najbolji saveti svih vremena)"
+   },
+   "it": {
+    "titre": "Consigli glow up per ragazzi bianchi",
+    "sous": "(i migliori di sempre)"
+   },
+   "ro": {
+    "titre": "Sfaturi de glow up pentru băieții albi",
+    "sous": "(cele mai bune sfaturi din toate timpurile)"
+   },
+   "pt-BR": {
+    "titre": "Dicas de glow up para caras brancos",
+    "sous": "(as melhores dicas de todos os tempos)"
+   },
+   "tr": {
+    "titre": "Beyaz erkekler için glow up tüyoları",
+    "sous": "(tüm zamanların en iyi tüyoları)"
+   }
+  },
+  {
+   "image": "images/source/7712186060532354343/2.jpg",
+   "zones": [
+    {
+     "id": "tl",
+     "type": "copie",
+     "box": [
+      0,
+      0,
+      540,
+      720
+     ],
+     "de": [
+      540,
+      720
+     ]
+    },
+    {
+     "id": "tr",
+     "type": "copie",
+     "box": [
+      540,
+      0,
+      540,
+      720
+     ],
+     "de": [
+      0,
+      720
+     ]
+    },
+    {
+     "id": "marque-baume-v",
+     "type": "efface",
+     "masque": "lettres",
+     "box": [
+      126,
+      345,
+      62,
+      64
+     ]
+    },
+    {
+     "id": "marque-baume",
+     "type": "efface",
+     "masque": "lettres",
+     "box": [
+      158,
+      314,
+      250,
+      92
+     ]
+    },
+    {
+     "id": "gamme-baume",
+     "type": "efface",
+     "masque": "lettres",
+     "box": [
+      188,
+      376,
+      176,
+      66
+     ]
+    },
+    {
+     "id": "marque-pot",
+     "type": "flou",
+     "box": [
+      746,
+      376,
+      72,
+      40
+     ],
+     "fondu": 6,
+     "rayon": 12
+    },
+    {
+     "id": "br",
+     "type": "copie",
+     "box": [
+      540,
+      720,
+      540,
+      720
+     ],
+     "de": [
+      0,
+      0
+     ],
+     "depuis": "rendu"
+    },
+    {
+     "id": "bl",
+     "type": "copie",
+     "box": [
+      0,
+      720,
+      540,
+      720
+     ],
+     "de": [
+      540,
+      0
+     ],
+     "depuis": "rendu"
+    },
+    {
+     "id": "texte",
+     "type": "legende",
+     "box": [
+      30,
+      600,
+      1020,
+      160
+     ]
+    }
+   ],
+   "en": {
+    "texte": "Lip balm to moisturize lips"
+   },
+   "hu": {
+    "texte": "Ajakbalzsam a puha ajkakért"
+   },
+   "sr": {
+    "texte": "Balzam za usne protiv suvih usana"
+   },
+   "it": {
+    "texte": "Burrocacao per idratare le labbra"
+   },
+   "ro": {
+    "texte": "Balsam de buze pentru buze hidratate"
+   },
+   "pt-BR": {
+    "texte": "Protetor labial para hidratar os lábios"
+   },
+   "tr": {
+    "texte": "Dudakları nemlendirmek için dudak balmı"
+   }
+  },
+  {
+   "image": "images/source/7712186060532354343/3.jpg",
+   "zones": [
+    {
+     "id": "tr-legende",
+     "type": "copie",
+     "box": [
+      540,
+      640,
+      260,
+      80
+     ],
+     "de": [
+      0,
+      1360
+     ]
+    },
+    {
+     "id": "tl-legende",
+     "type": "copie",
+     "box": [
+      285,
+      640,
+      243,
+      80
+     ],
+     "de": [
+      861.5,
+      1308
+     ],
+     "echelle": 0.9
+    },
+    {
+     "id": "tl-bord",
+     "type": "copie",
+     "box": [
+      528,
+      640,
+      12,
+      80
+     ],
+     "de": [
+      508,
+      640
+     ],
+     "depuis": "rendu"
+    },
+    {
+     "id": "bl-pub",
+     "type": "copie",
+     "box": [
+      40,
+      1190,
+      450,
+      115
+     ],
+     "de": [
+      580,
+      470
+     ]
+    },
+    {
+     "id": "filigrane-tr",
+     "type": "efface",
+     "masque": "tout",
+     "box": [
+      828,
+      489,
+      112,
+      22
+     ]
+    },
+    {
+     "id": "filigrane-bl",
+     "type": "efface",
+     "masque": "tout",
+     "box": [
+      288,
+      1209,
+      112,
+      22
+     ]
+    },
+    {
+     "id": "texte",
+     "type": "legende",
+     "box": [
+      30,
+      600,
+      1020,
+      160
+     ]
+    }
+   ],
+   "en": {
+    "texte": "Stop getting fades"
+   },
+   "hu": {
+    "texte": "Ne vágasd fade-re a hajad"
+   },
+   "sr": {
+    "texte": "Prestani da se šišaš na fade"
+   },
+   "it": {
+    "texte": "Smettila con la sfumatura"
+   },
+   "ro": {
+    "texte": "Nu te mai tunde fade"
+   },
+   "pt-BR": {
+    "texte": "Pare de fazer degradê"
+   },
+   "tr": {
+    "texte": "Fade kestirmeyi bırak"
+   }
+  },
+  {
+   "image": "images/source/7712186060532354343/4.jpg",
+   "zones": [
+    {
+     "id": "tl",
+     "type": "copie",
+     "box": [
+      0,
+      0,
+      540,
+      720
+     ],
+     "de": [
+      540,
+      720
+     ]
+    },
+    {
+     "id": "tr",
+     "type": "copie",
+     "box": [
+      540,
+      0,
+      540,
+      720
+     ],
+     "de": [
+      0,
+      720
+     ]
+    },
+    {
+     "id": "texte",
+     "type": "legende",
+     "box": [
+      30,
+      600,
+      1020,
+      160
+     ]
+    }
+   ],
+   "en": {
+    "texte": "Debloat with lemon balm"
+   },
+   "hu": {
+    "texte": "Puffadás ellen citromfű"
+   },
+   "sr": {
+    "texte": "Matičnjak protiv nadutosti"
+   },
+   "it": {
+    "texte": "Melissa contro il gonfiore"
+   },
+   "ro": {
+    "texte": "Roiniță împotriva balonării"
+   },
+   "pt-BR": {
+    "texte": "Erva-cidreira contra o inchaço"
+   },
+   "tr": {
+    "texte": "Şişkinliğe karşı melisa"
+   }
+  },
+  {
+   "image": "images/source/7691742207736368416/5.jpg",
+   "page": "calyra",
+   "zones": [
+    {
+     "id": "tl",
+     "type": "copie",
+     "box": [
+      0,
+      0,
+      540,
+      720
+     ],
+     "de": [
+      540,
+      720
+     ]
+    },
+    {
+     "id": "tr",
+     "type": "copie",
+     "box": [
+      540,
+      0,
+      540,
+      720
+     ],
+     "de": [
+      0,
+      720
+     ]
+    },
+    {
+     "id": "titre",
+     "type": "legende",
+     "box": [
+      30,
+      640,
+      1020,
+      80
+     ]
+    },
+    {
+     "id": "sous",
+     "type": "petit",
+     "box": [
+      80,
+      724,
+      920,
+      130
+     ]
+    }
+   ],
+   "en": {
+    "titre": "Eat healthy and track your carbs",
+    "sous": "(I snap my plate in the Calyra app: it estimates the carbs, protein and fat for me)"
+   },
+   "hu": {
+    "titre": "Egyél egészségesen, és kövesd a szénhidrátot",
+    "sous": "(Lefotózom a tányérom a Calyra alkalmazásban: megbecsüli a szénhidrátot, a fehérjét és a zsírt)"
+   },
+   "sr": {
+    "titre": "Jedi zdravo i prati ugljene hidrate",
+    "sous": "(Slikam tanjir u aplikaciji Calyra: ona mi proceni ugljene hidrate, proteine i masti)"
+   },
+   "it": {
+    "titre": "Mangia sano e tieni d'occhio i carboidrati",
+    "sous": "(Fotografo il piatto con l'app Calyra: stima carboidrati, proteine e grassi)"
+   },
+   "ro": {
+    "titre": "Mănâncă sănătos și ține evidența carbohidraților",
+    "sous": "(Îmi fotografiez farfuria în aplicația Calyra: estimează carbohidrații, proteinele și grăsimile)"
+   },
+   "pt-BR": {
+    "titre": "Coma saudável e acompanhe seus carboidratos",
+    "sous": "(Tiro foto do meu prato no app Calyra: ele estima os carboidratos, as proteínas e as gorduras)"
+   },
+   "tr": {
+    "titre": "Sağlıklı beslen ve karbonhidratını takip et",
+    "sous": "(Tabağımın fotoğrafını Calyra uygulamasında çekiyorum: karbonhidratı, proteini ve yağı tahmin ediyor)"
+   }
+  },
+  {
+   "image": "images/source/7712186060532354343/5.jpg",
+   "zones": [
+    {
+     "id": "tl",
+     "type": "copie",
+     "box": [
+      0,
+      0,
+      540,
+      720
+     ],
+     "de": [
+      540,
+      720
+     ]
+    },
+    {
+     "id": "tr",
+     "type": "copie",
+     "box": [
+      540,
+      0,
+      540,
+      720
+     ],
+     "de": [
+      0,
+      720
+     ]
+    },
+    {
+     "id": "marque-tl",
+     "type": "efface",
+     "masque": "lettres",
+     "box": [
+      195,
+      348,
+      152,
+      62
+     ]
+    },
+    {
+     "id": "marque-tr",
+     "type": "efface",
+     "masque": "sombres",
+     "box": [
+      738,
+      220,
+      158,
+      94
+     ]
+    },
+    {
+     "id": "br",
+     "type": "copie",
+     "box": [
+      540,
+      720,
+      540,
+      720
+     ],
+     "de": [
+      0,
+      0
+     ],
+     "depuis": "rendu"
+    },
+    {
+     "id": "bl",
+     "type": "copie",
+     "box": [
+      0,
+      720,
+      540,
+      720
+     ],
+     "de": [
+      540,
+      0
+     ],
+     "depuis": "rendu"
+    },
+    {
+     "id": "texte",
+     "type": "legende",
+     "box": [
+      30,
+      600,
+      1020,
+      160
+     ]
+    }
+   ],
+   "en": {
+    "texte": "White teeth with coconut oil"
+   },
+   "hu": {
+    "texte": "Fehér fogak kókuszolajjal"
+   },
+   "sr": {
+    "texte": "Beli zubi uz kokosovo ulje"
+   },
+   "it": {
+    "texte": "Denti bianchi con l'olio di cocco"
+   },
+   "ro": {
+    "texte": "Dinți albi cu ulei de cocos"
+   },
+   "pt-BR": {
+    "texte": "Dentes brancos com óleo de coco"
+   },
+   "tr": {
+    "texte": "Hindistan cevizi yağıyla beyaz dişler"
+   }
+  },
+  {
+   "image": "images/source/7712186060532354343/6.jpg",
+   "zones": [
+    {
+     "id": "tl",
+     "type": "copie",
+     "box": [
+      0,
+      0,
+      540,
+      720
+     ],
+     "de": [
+      540,
+      720
+     ]
+    },
+    {
+     "id": "tr",
+     "type": "copie",
+     "box": [
+      540,
+      0,
+      540,
+      720
+     ],
+     "de": [
+      0,
+      720
+     ]
+    },
+    {
+     "id": "marque-boite-tl",
+     "type": "efface",
+     "masque": "sombres",
+     "box": [
+      140,
+      266,
+      84,
+      76
+     ]
+    },
+    {
+     "id": "texte-boite-tl",
+     "type": "efface",
+     "masque": "sombres",
+     "box": [
+      194,
+      186,
+      154,
+      134
+     ]
+    },
+    {
+     "id": "marque-tube-tl",
+     "type": "efface",
+     "masque": "sombres",
+     "box": [
+      298,
+      418,
+      94,
+      96
+     ]
+    },
+    {
+     "id": "texte-tube-tl",
+     "type": "efface",
+     "masque": "sombres",
+     "box": [
+      326,
+      318,
+      106,
+      124
+     ]
+    },
+    {
+     "id": "marque-boite-tr",
+     "type": "efface",
+     "masque": "sombres",
+     "box": [
+      684,
+      276,
+      76,
+      190
+     ]
+    },
+    {
+     "id": "marque-tube-tr",
+     "type": "efface",
+     "masque": "sombres",
+     "box": [
+      848,
+      250,
+      70,
+      172
+     ]
+    },
+    {
+     "id": "br",
+     "type": "copie",
+     "box": [
+      540,
+      720,
+      540,
+      720
+     ],
+     "de": [
+      0,
+      0
+     ],
+     "depuis": "rendu"
+    },
+    {
+     "id": "bl",
+     "type": "copie",
+     "box": [
+      0,
+      720,
+      540,
+      720
+     ],
+     "de": [
+      540,
+      0
+     ],
+     "depuis": "rendu"
+    },
+    {
+     "id": "texte",
+     "type": "legende",
+     "box": [
+      30,
+      600,
+      1020,
+      160
+     ]
+    }
+   ],
+   "en": {
+    "texte": "Protect skin with SPF"
+   },
+   "hu": {
+    "texte": "Védd a bőröd fényvédővel"
+   },
+   "sr": {
+    "texte": "Zaštiti kožu kremom sa SPF-om"
+   },
+   "it": {
+    "texte": "Proteggi la pelle con l'SPF"
+   },
+   "ro": {
+    "texte": "Protejează-ți pielea cu SPF"
+   },
+   "pt-BR": {
+    "texte": "Proteja a pele com protetor solar"
+   },
+   "tr": {
+    "texte": "Cildini SPF ile koru"
+   }
+  }
+ ]
+}

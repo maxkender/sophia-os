@@ -29,10 +29,10 @@
   "titre": "original sound",
   "url": "https://www.tiktok.com/music/original-sound-7695559841083427592"
  },
- "notes": "Full test (pas de post source) : « 10/10 calm hobbies that actually work if you have adhd », une accroche jamais faite chez nous, au format « 10/10 … if you have adhd » de @traceygreen589 (sa famille à 705 k, 532 k, 169 k). Slide Atala sur une photo de course de la banque (5087dd73), slide Artura sur un tableau ou un musée de la banque (77488f24), cta B pour les deux. Les autres loisirs en Seedream.",
+ "notes": "Full test (pas de post source) : « 10/10 calm hobbies that actually work if you have adhd », une accroche jamais faite chez nous, au format « 10/10 … if you have adhd » de @traceygreen589 (sa famille à 705 k, 532 k, 169 k). Slide Atala sur une photo de course de la banque (5087dd73), slide Artura sur un tableau ou un musée de la banque (77488f24), cta B pour les deux. Les autres loisirs en Seedream. · 01/12 : la slide Atala devient une slide Calyra (« eating slowly », angle « manger plus sain, comprendre son assiette » d'Adrien, photo de repas de la banque, sans logo ni « pro tip »).",
  "banque": {
   "images/banque/a-sculptures2.jpg": "77488f24-8b01-4677-86e7-65b6aaa627f7",
-  "images/banque/c-pov-soir.jpg": "5087dd73-6256-4fd2-8264-f3068ac7f01e"
+  "images/banque/repas-022.jpg": "a0d090e0-cc97-4ac7-975f-228dd17a85ee"
  },
  "slides": [
   {
@@ -351,100 +351,136 @@
    }
   },
   {
-   "type": "atala",
-   "photo": "images/banque/c-pov-soir.jpg",
+   "type": "calyra",
+   "photo": "images/banque/repas-022.jpg",
    "cadrage": {
     "y": 0.5
    },
    "en": {
-    "nom": "an easy evening run",
-    "accroche": "slow pace, _sunset_ and _your own thoughts_",
+    "nom": "eating slowly",
+    "accroche": "one plate, _nothing else_",
     "colonne": [
-     "an easy run lets a racing mind slow down to the rhythm of your feet",
-     "_pro tip_: atala builds my runs around my goal and adjusts them every week"
+     "eating slowly lets you notice when you're full, which a rushed brain almost never does",
+     "i snap my plate with the calyra app first, then i put the phone away"
     ],
-    "chute": "run slow enough to breathe through your nose"
-   },
-   "bg": {
-    "nom": "леко вечерно бягане",
-    "accroche": "бавно темпо, _залез_ и _твоите мисли_",
-    "colonne": [
-     "лекото бягане позволява на препускащия ум да забави до ритъма на краката ти",
-     "_съвет_: atala нагласява бяганията ми около целта ми и ги променя всяка седмица"
-    ],
-    "chute": "тичай толкова бавно, че да дишаш през носа"
+    "chute": "salmon, greens, and twenty minutes at the table"
    },
    "de": {
-    "nom": "ein lockerer abendlauf",
-    "accroche": "langsames tempo, _sonnenuntergang_ und _deine gedanken_",
+    "nom": "langsam essen",
+    "accroche": "ein teller, _sonst nichts_",
     "colonne": [
-     "ein lockerer lauf lässt einen rasenden kopf auf das tempo deiner füße runterfahren",
-     "_pro tipp_: atala baut meine läufe um mein ziel herum und passt sie jede woche an"
+     "langsam essen lässt dich merken, wann du satt bist, was ein gehetztes gehirn fast nie tut",
+     "ich fotografiere meinen teller zuerst mit der calyra-app, dann lege ich das handy weg"
     ],
-    "chute": "lauf so langsam, dass du durch die nase atmest"
+    "chute": "lachs, grünes und zwanzig minuten am tisch"
    },
-   "el": {
-    "nom": "ήπιο βραδινό τρέξιμο",
-    "accroche": "αργός ρυθμός, _ηλιοβασίλεμα_ και _οι σκέψεις σου_",
+   "bg": {
+    "nom": "да ядеш бавно",
+    "accroche": "една чиния, _нищо друго_",
     "colonne": [
-     "ένα εύκολο τρέξιμο φέρνει το βιαστικό μυαλό στον ρυθμό των βημάτων σου",
-     "_μικρό tip_: το atala χτίζει τα τρεξίματά μου γύρω από τον στόχο μου και τα προσαρμόζει κάθε εβδομάδα"
+     "бавното хранене ти дава да усетиш кога си сит, нещо, което забързаният мозък почти не прави",
+     "първо снимам чинията с приложението calyra, после оставям телефона"
     ],
-    "chute": "τρέξε τόσο αργά που να αναπνέεις από τη μύτη"
+    "chute": "сьомга, зеленчуци и двайсет минути на масата"
    },
-   "es-419": {
-    "nom": "una carrera tranquila al atardecer",
-    "accroche": "paso lento, _atardecer_ y _tus pensamientos_",
+   "ro": {
+    "nom": "să mănânci încet",
+    "accroche": "o farfurie, _nimic altceva_",
     "colonne": [
-     "una carrera fácil baja una mente acelerada al ritmo de tus pies",
-     "_tip extra_: atala arma mis carreras según mi meta y las ajusta cada semana"
+     "mâncatul încet te lasă să simți când ești sătul, ceva ce un creier grăbit aproape niciodată nu face",
+     "întâi îmi fotografiez farfuria cu aplicația calyra, apoi las telefonul"
     ],
-    "chute": "corre tan lento que respires por la nariz"
-   },
-   "fr": {
-    "nom": "une course tranquille le soir",
-    "accroche": "rythme lent, _coucher de soleil_ et _tes pensées_",
-    "colonne": [
-     "une course facile ralentit un esprit qui s'emballe au rythme de tes pas",
-     "_petite astuce_: atala construit mes sorties autour de mon objectif et les ajuste chaque semaine"
-    ],
-    "chute": "cours assez lentement pour respirer par le nez"
+    "chute": "somon, verdețuri și douăzeci de minute la masă"
    },
    "hu": {
-    "nom": "könnyű esti futás",
-    "accroche": "lassú tempó, _naplemente_ és _a saját gondolataid_",
+    "nom": "lassan enni",
+    "accroche": "egy tányér, _semmi más_",
     "colonne": [
-     "egy könnyű futás a lépteid ritmusára lassítja a pörgő elmét",
-     "_pro tip_: az atala a célomhoz igazítja a futásaimat, és minden héten finomít rajtuk"
+     "ha lassan eszel, észreveszed, mikor laktál jól, amit egy siető agy szinte sosem vesz észre",
+     "előbb a calyra alkalmazással lefotózom a tányérom, aztán elteszem a telefont"
     ],
-    "chute": "fuss olyan lassan, hogy orron át lélegezz"
-   },
-   "it": {
-    "nom": "una corsa tranquilla la sera",
-    "accroche": "passo lento, _tramonto_ e _i tuoi pensieri_",
-    "colonne": [
-     "una corsa facile rallenta una mente che corre al ritmo dei tuoi passi",
-     "_piccolo consiglio_: atala costruisce le mie corse intorno al mio obiettivo e le adatta ogni settimana"
-    ],
-    "chute": "corri abbastanza piano da respirare col naso"
-   },
-   "pt-BR": {
-    "nom": "uma corrida leve no fim do dia",
-    "accroche": "ritmo lento, _pôr do sol_ e _seus pensamentos_",
-    "colonne": [
-     "uma corrida leve deixa a mente acelerada desacelerar no ritmo dos seus pés",
-     "_dica_: o atala monta minhas corridas em torno do meu objetivo e ajusta toda semana"
-    ],
-    "chute": "corra devagar o bastante pra respirar pelo nariz"
+    "chute": "lazac, zöldség és húsz perc az asztalnál"
    },
    "sr": {
-    "nom": "lagano večernje trčanje",
-    "accroche": "spor tempo, _zalazak sunca_ i _tvoje misli_",
+    "nom": "jesti polako",
+    "accroche": "jedan tanjir, _ništa više_",
     "colonne": [
-     "lagano trčanje usporava užurban um do ritma tvojih koraka",
-     "_pro tip_: atala pravi moja trčanja prema mom cilju i prilagođava ih svake nedelje"
+     "kad jedeš polako, primetiš kad si sit, što užurbani mozak skoro nikad ne primeti",
+     "prvo slikam tanjir aplikacijom calyra, pa sklonim telefon"
     ],
-    "chute": "trči dovoljno sporo da dišeš na nos"
+    "chute": "losos, zelenje i dvadeset minuta za stolom"
+   },
+   "pt-BR": {
+    "nom": "comer devagar",
+    "accroche": "um prato, _mais nada_",
+    "colonne": [
+     "comer devagar te deixa perceber quando está satisfeito, coisa que um cérebro apressado quase nunca nota",
+     "primeiro fotografo o prato com o app calyra, depois guardo o celular"
+    ],
+    "chute": "salmão, folhas e vinte minutos à mesa"
+   },
+   "fr": {
+    "nom": "manger lentement",
+    "accroche": "une assiette, _rien d'autre_",
+    "colonne": [
+     "manger lentement te fait sentir quand tu n'as plus faim, ce qu'un cerveau pressé ne remarque presque jamais",
+     "je prends d'abord mon assiette avec l'appli calyra, puis je range le téléphone"
+    ],
+    "chute": "saumon, verdure et vingt minutes à table"
+   },
+   "it": {
+    "nom": "mangiare lentamente",
+    "accroche": "un piatto, _nient'altro_",
+    "colonne": [
+     "mangiare piano ti fa sentire quando sei sazia, cosa che un cervello di fretta quasi mai nota",
+     "prima fotografo il piatto con l'app calyra, poi metto via il telefono"
+    ],
+    "chute": "salmone, verdure e venti minuti a tavola"
+   },
+   "es-419": {
+    "nom": "comer despacio",
+    "accroche": "un plato, _nada más_",
+    "colonne": [
+     "comer despacio te deja notar cuando estás llena, algo que un cerebro apurado casi nunca nota",
+     "primero fotografío el plato con la app calyra, luego guardo el celular"
+    ],
+    "chute": "salmón, verdes y veinte minutos en la mesa"
+   },
+   "el": {
+    "nom": "να τρως αργά",
+    "accroche": "ένα πιάτο, _τίποτα άλλο_",
+    "colonne": [
+     "όταν τρως αργά νιώθεις πότε χόρτασες, κάτι που ένας βιαστικός εγκέφαλος σχεδόν ποτέ δεν προσέχει",
+     "πρώτα φωτογραφίζω το πιάτο με την εφαρμογή calyra, μετά αφήνω το κινητό"
+    ],
+    "chute": "σολομός, χόρτα και είκοσι λεπτά στο τραπέζι"
+   },
+   "tr": {
+    "nom": "yavaş yemek",
+    "accroche": "bir tabak, _başka hiçbir_ şey",
+    "colonne": [
+     "yavaş yemek doyduğunu fark etmeni sağlar, aceleci bir beyin bunu neredeyse hiç yapmaz",
+     "önce tabağımı calyra uygulamasıyla çekiyorum, sonra telefonu bırakıyorum"
+    ],
+    "chute": "somon, yeşillik ve masada yirmi dakika"
+   },
+   "lv": {
+    "nom": "ēst lēnām",
+    "accroche": "viens šķīvis, _nekā cita_",
+    "colonne": [
+     "ēdot lēnām, pamani, kad esi paēdis, ko steidzīgas smadzenes gandrīz nekad nedara",
+     "vispirms nofotografēju šķīvi ar lietotni calyra, tad nolieku telefonu"
+    ],
+    "chute": "lasis, zaļumi un divdesmit minūtes pie galda"
+   },
+   "cs": {
+    "nom": "jíst pomalu",
+    "accroche": "jeden talíř, _nic dalšího_",
+    "colonne": [
+     "když jíš pomalu, poznáš, kdy už máš dost, což uspěchaný mozek skoro nikdy nedělá",
+     "nejdřív vyfotím talíř v aplikaci calyra, pak telefon odložím"
+    ],
+    "chute": "losos, zelenina a dvacet minut u stolu"
    }
   },
   {

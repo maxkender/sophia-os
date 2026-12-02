@@ -1,0 +1,812 @@
+{
+  "id": "hl-027",
+  "type_bleo": "declinaison",
+  "parent_contenu_id": "30e27451-a20a-442e-abe6-355537acba2a",
+  "source": {
+    "url": "https://www.tiktok.com/@highlevelgame_/photo/7686199268775939350",
+    "vues": 1400000,
+    "publie_le": "2026-09-16",
+    "accroche": "HOW TO GIVE A GIRL BUTTERFLIES."
+  },
+  "musique": {
+    "titre": "M83 Solitude",
+    "url": "https://www.tiktok.com/music/M83-Solitude-7116098620134394625"
+  },
+  "notes": "Déclinaison G1 de hl-001 (« How to give her butterflies on a first date. », titre mot pour mot ; meilleur passage el 4,5 k vues, r 3,82). Même gabarit de conseils titrés, autres conseils, autre tableau, autre cta. Carte Artura (4) : « Show her a playful painting. », Goya, Manuel Osorio Manrique de Zuñiga (The Met 436545), LOGO d'Artura ; cta C. Fait vérifié (fiche du Met) : l'enfant en rouge tient une pie au bout d'un fil, trois chats la fixent. Routine du 01/12. En 14 langues (livrées dans les 8 où le label a un compte). Tableau repris d'un autre podz avec sa fiche du Met : l'API du Met renvoie 403 depuis cette machine.",
+  "oeuvres": {
+    "images/oeuvres/goya-osorio.jpg": {
+      "musee": "The Met",
+      "id": "436545",
+      "titre": "Manuel Osorio Manrique de Zuñiga (1784–1792)",
+      "artiste": "Goya (Francisco de Goya y Lucientes)",
+      "date": "1787–88",
+      "url": "https://www.metmuseum.org/art/collection/search/436545"
+    }
+  },
+  "titre": {
+    "en": "How to give her butterflies on a first date.",
+    "el": "Πώς να νιώσει πεταλουδίτσες στο πρώτο ραντεβού.",
+    "es-419": "Cómo darle mariposas en la primera cita.",
+    "it": "Come farle sentire le farfalle al primo appuntamento.",
+    "hu": "Hogyan legyenek pillangók a hasában az első randin.",
+    "sr": "Kako da oseti leptiriće na prvom sastanku.",
+    "pt-BR": "Como dar frio na barriga no primeiro encontro.",
+    "ro": "Cum să-i dai fluturi în stomac la prima întâlnire.",
+    "de": "Wie du ihr Schmetterlinge beim ersten Date machst.",
+    "tr": "İlk buluşmada ona kelebekler nasıl yaşatırsın.",
+    "lv": "Kā likt viņai sajust tauriņus pirmajā randiņā.",
+    "cs": "Jak v ní probudit motýlky na prvním rande.",
+    "sk": "Ako v nej prebudiť motýle na prvom rande.",
+    "es": "Cómo darle mariposas en la primera cita."
+  },
+  "legendes": {
+    "en": "#datingadvice #tipsformen #firstdate #attraction ",
+    "el": "#συμβουλές #σχέσεις #ραντεβού #άντρες ",
+    "es-419": "#consejosdecitas #consejosparahombres #atraccion ",
+    "it": "#consiglidiappuntamento #consigliperuomini #attrazione ",
+    "hu": "#randitippek #tanácsokférfiaknak #vonzalom ",
+    "sr": "#savetizamuškarce #veze #zavođenje ",
+    "pt-BR": "#dicasdeencontro #dicasparahomens #conquista ",
+    "ro": "#sfaturipentrubarbati #relatii #intalniri ",
+    "de": "#datingtipps #tippsfürmänner #beziehung ",
+    "tr": "#ilişkitavsiyeleri #erkeklereöneriler #flört ",
+    "lv": "#attiecības #padomivīriešiem #randiņi ",
+    "cs": "#vztahy #radyprochlapy #randění ",
+    "sk": "#vztahy #radyprechlapov #randenie ",
+    "es": "#consejosdecitas #consejosparahombres #ligar "
+  },
+  "slides": [
+    {
+      "type": "couverture",
+      "en": {
+        "titre": "HOW TO GIVE HER\nBUTTERFLIES ON\nA FIRST DATE."
+      },
+      "el": {
+        "titre": "ΠΩΣ ΝΑ ΝΙΩΣΕΙ\nΠΕΤΑΛΟΥΔΙΤΣΕΣ\nΣΤΟ ΠΡΩΤΟ\nΡΑΝΤΕΒΟΥ."
+      },
+      "es-419": {
+        "titre": "CÓMO DARLE\nMARIPOSAS EN\nLA PRIMERA CITA."
+      },
+      "it": {
+        "titre": "COME FARLE\nSENTIRE LE FARFALLE\nAL PRIMO\nAPPUNTAMENTO."
+      },
+      "hu": {
+        "titre": "HOGYAN LEGYENEK\nPILLANGÓK A HASÁBAN\nAZ ELSŐ RANDIN."
+      },
+      "sr": {
+        "titre": "KAKO DA OSETI\nLEPTIRIĆE\nNA PRVOM SASTANKU."
+      },
+      "pt-BR": {
+        "titre": "COMO DAR\nFRIO NA BARRIGA\nNO PRIMEIRO\nENCONTRO."
+      },
+      "ro": {
+        "titre": "CUM SĂ-I DAI\nFLUTURI ÎN STOMAC\nLA PRIMA\nÎNTÂLNIRE."
+      },
+      "de": {
+        "titre": "WIE DU IHR\nSCHMETTERLINGE\nBEIM ERSTEN\nDATE MACHST."
+      },
+      "tr": {
+        "titre": "İLK BULUŞMADA\nONA KELEBEKLER\nNASIL\nYAŞATIRSIN."
+      },
+      "lv": {
+        "titre": "KĀ LIKT VIŅAI\nSAJUST TAURIŅUS\nPIRMAJĀ\nRANDIŅĀ."
+      },
+      "cs": {
+        "titre": "JAK V NÍ\nPROBUDIT MOTÝLKY\nNA PRVNÍM\nRANDE."
+      },
+      "sk": {
+        "titre": "AKO V NEJ\nPREBUDIŤ MOTÝLE\nNA PRVOM\nRANDE."
+      },
+      "es": {
+        "titre": "CÓMO DARLE\nMARIPOSAS EN\nLA PRIMERA CITA."
+      }
+    },
+    {
+      "type": "conseil",
+      "en": {
+        "titre": "Be a little early.",
+        "paragraphes": [
+          "Arrive first. Pick the seat\nwith the best view for her.",
+          "She'll notice you thought about it."
+        ]
+      },
+      "el": {
+        "titre": "Έλα λίγο νωρίτερα.",
+        "paragraphes": [
+          "Φτάσε πρώτος. Διάλεξε για εκείνη τη θέση με την καλύτερη θέα.",
+          "Θα προσέξει ότι το σκέφτηκες."
+        ]
+      },
+      "es-419": {
+        "titre": "Llega un poco antes.",
+        "paragraphes": [
+          "Llega primero. Elige para ella el asiento con la mejor vista.",
+          "Va a notar que lo pensaste."
+        ]
+      },
+      "it": {
+        "titre": "Arriva un po' prima.",
+        "paragraphes": [
+          "Arriva per primo. Scegli per lei il posto con la vista migliore.",
+          "Noterà che ci hai pensato."
+        ]
+      },
+      "hu": {
+        "titre": "Érkezz kicsit korábban.",
+        "paragraphes": [
+          "Érj oda elsőként. Válaszd ki neki a legszebb kilátású helyet.",
+          "Észre fogja venni, hogy gondoltál rá."
+        ]
+      },
+      "sr": {
+        "titre": "Dođi malo ranije.",
+        "paragraphes": [
+          "Stigni prvi. Izaberi za nju mesto sa najlepšim pogledom.",
+          "Primetiće da si mislio na to."
+        ]
+      },
+      "pt-BR": {
+        "titre": "Chegue um pouco antes.",
+        "paragraphes": [
+          "Chegue primeiro. Escolha para ela o lugar com a melhor vista.",
+          "Ela vai notar que você pensou nisso."
+        ]
+      },
+      "ro": {
+        "titre": "Ajunge puțin mai devreme.",
+        "paragraphes": [
+          "Ajunge primul. Alege pentru ea locul cu cea mai frumoasă priveliște.",
+          "O să observe că te-ai gândit la asta."
+        ]
+      },
+      "de": {
+        "titre": "Sei etwas früher da.",
+        "paragraphes": [
+          "Komm zuerst. Such ihr den Platz mit der schönsten Aussicht aus.",
+          "Sie wird merken, dass du daran gedacht hast."
+        ]
+      },
+      "tr": {
+        "titre": "Biraz erken gel.",
+        "paragraphes": [
+          "İlk sen var. Ona en güzel manzaralı yeri seç.",
+          "Bunu düşündüğünü fark edecek."
+        ]
+      },
+      "lv": {
+        "titre": "Ierodies mazliet agrāk.",
+        "paragraphes": [
+          "Ierodies pirmais. Izvēlies viņai vietu ar skaistāko skatu.",
+          "Viņa pamanīs, ka tu par to padomāji."
+        ]
+      },
+      "cs": {
+        "titre": "Přijď o chvilku dřív.",
+        "paragraphes": [
+          "Buď tam první. Vyber pro ni místo s nejhezčím výhledem.",
+          "Všimne si, že jsi na to myslel."
+        ]
+      },
+      "sk": {
+        "titre": "Príď o chvíľu skôr.",
+        "paragraphes": [
+          "Buď tam prvý. Vyber pre ňu miesto s najkrajším výhľadom.",
+          "Všimne si, že si na to myslel."
+        ]
+      },
+      "es": {
+        "titre": "Llega un poco antes.",
+        "paragraphes": [
+          "Llega primero. Elige para ella el asiento con la mejor vista.",
+          "Va a notar que lo pensaste."
+        ]
+      }
+    },
+    {
+      "type": "conseil",
+      "en": {
+        "titre": "Ask about her favorite things.",
+        "paragraphes": [
+          "Not her job. Her favorite song,\nher favorite place, her favorite food.",
+          "Then remember them."
+        ]
+      },
+      "el": {
+        "titre": "Ρώτα για τα αγαπημένα της.",
+        "paragraphes": [
+          "Όχι τη δουλειά της. Το αγαπημένο της τραγούδι, μέρος, φαγητό.",
+          "Και μετά θυμήσου τα."
+        ]
+      },
+      "es-419": {
+        "titre": "Pregunta por sus cosas favoritas.",
+        "paragraphes": [
+          "No su trabajo. Su canción, su lugar, su comida favorita.",
+          "Y después recuérdalas."
+        ]
+      },
+      "it": {
+        "titre": "Chiedile delle sue cose preferite.",
+        "paragraphes": [
+          "Non il lavoro. La sua canzone, il suo posto, il suo piatto preferito.",
+          "Poi ricordali."
+        ]
+      },
+      "hu": {
+        "titre": "Kérdezz a kedvenceiről.",
+        "paragraphes": [
+          "Ne a munkájáról. A kedvenc daláról, helyéről, ételéről.",
+          "Aztán jegyezd meg őket."
+        ]
+      },
+      "sr": {
+        "titre": "Pitaj je za omiljene stvari.",
+        "paragraphes": [
+          "Ne za posao. Omiljenu pesmu, mesto, hranu.",
+          "Onda ih zapamti."
+        ]
+      },
+      "pt-BR": {
+        "titre": "Pergunte das coisas favoritas dela.",
+        "paragraphes": [
+          "Não do trabalho. A música, o lugar, a comida favorita.",
+          "Depois, lembre delas."
+        ]
+      },
+      "ro": {
+        "titre": "Întreab-o de lucrurile ei preferate.",
+        "paragraphes": [
+          "Nu de job. Melodia, locul, mâncarea preferată.",
+          "Apoi ține-le minte."
+        ]
+      },
+      "de": {
+        "titre": "Frag nach ihren Lieblingsdingen.",
+        "paragraphes": [
+          "Nicht nach dem Job. Lieblingslied, Lieblingsort, Lieblingsessen.",
+          "Und dann merk sie dir."
+        ]
+      },
+      "tr": {
+        "titre": "En sevdiklerini sor.",
+        "paragraphes": [
+          "İşini değil. En sevdiği şarkıyı, yeri, yemeği.",
+          "Sonra da unutma."
+        ]
+      },
+      "lv": {
+        "titre": "Pajautā par mīļākajām lietām.",
+        "paragraphes": [
+          "Ne par darbu. Mīļāko dziesmu, vietu, ēdienu.",
+          "Un tad atceries tās."
+        ]
+      },
+      "cs": {
+        "titre": "Ptej se na její oblíbené věci.",
+        "paragraphes": [
+          "Ne na práci. Na oblíbenou písničku, místo, jídlo.",
+          "A pak si je pamatuj."
+        ]
+      },
+      "sk": {
+        "titre": "Pýtaj sa na jej obľúbené veci.",
+        "paragraphes": [
+          "Nie na prácu. Na obľúbenú pesničku, miesto, jedlo.",
+          "A potom si ich pamätaj."
+        ]
+      },
+      "es": {
+        "titre": "Pregunta por sus cosas favoritas.",
+        "paragraphes": [
+          "No su trabajo. Su canción, su lugar, su comida favorita.",
+          "Y después recuérdalas."
+        ]
+      }
+    },
+    {
+      "type": "artura",
+      "image": "images/oeuvres/goya-osorio.jpg",
+      "en": {
+        "titre": "Show her a playful painting.",
+        "avant": [
+          "Goya painted a little boy in red. Three cats stare at his pet bird. Ask her what happens next."
+        ],
+        "apres": [
+          "I didn't know anything about art.\nArtura fixed that, one painting a day."
+        ]
+      },
+      "el": {
+        "titre": "Δείξε της έναν παιχνιδιάρικο πίνακα.",
+        "avant": [
+          "Ο Γκόγια ζωγράφισε ένα αγοράκι στα κόκκινα. Τρεις γάτες κοιτάζουν το πουλί του. Ρώτα τη τι θα γίνει μετά."
+        ],
+        "apres": [
+          "Δεν ήξερα τίποτα για την τέχνη. Το Artura το έφτιαξε αυτό, έναν πίνακα τη μέρα."
+        ]
+      },
+      "es-419": {
+        "titre": "Muéstrale un cuadro juguetón.",
+        "avant": [
+          "Goya pintó a un niño vestido de rojo. Tres gatos miran fijamente a su pájaro. Pregúntale qué pasa después."
+        ],
+        "apres": [
+          "No sabía nada de arte. Artura lo arregló, un cuadro al día."
+        ]
+      },
+      "it": {
+        "titre": "Mostrale un quadro giocoso.",
+        "avant": [
+          "Goya dipinse un bambino vestito di rosso. Tre gatti fissano il suo uccellino. Chiedile cosa succede dopo."
+        ],
+        "apres": [
+          "Non sapevo niente di arte. Artura ha sistemato tutto, un quadro al giorno."
+        ]
+      },
+      "hu": {
+        "titre": "Mutass neki egy játékos festményt.",
+        "avant": [
+          "Goya egy piros ruhás kisfiút festett. Három macska bámulja a madarát. Kérdezd meg, mi történik ezután."
+        ],
+        "apres": [
+          "Semmit sem tudtam a művészetről. Az Artura ezt megoldotta, napi egy festménnyel."
+        ]
+      },
+      "sr": {
+        "titre": "Pokaži joj razigranu sliku.",
+        "avant": [
+          "Goja je naslikao dečaka u crvenom. Tri mačke netremice gledaju njegovu pticu. Pitaj je šta se dešava posle."
+        ],
+        "apres": [
+          "Nisam znao ništa o umetnosti. Artura je to rešila, jedna slika dnevno."
+        ]
+      },
+      "pt-BR": {
+        "titre": "Mostre um quadro divertido.",
+        "avant": [
+          "Goya pintou um menino de vermelho. Três gatos encaram o passarinho dele. Pergunte o que acontece depois."
+        ],
+        "apres": [
+          "Eu não sabia nada de arte. O Artura resolveu isso, um quadro por dia."
+        ]
+      },
+      "ro": {
+        "titre": "Arată-i un tablou jucăuș.",
+        "avant": [
+          "Goya a pictat un băiețel în roșu. Trei pisici se uită fix la pasărea lui. Întreab-o ce se întâmplă apoi."
+        ],
+        "apres": [
+          "Nu știam nimic despre artă. Artura a rezolvat asta, câte un tablou pe zi."
+        ]
+      },
+      "de": {
+        "titre": "Zeig ihr ein verspieltes Bild.",
+        "avant": [
+          "Goya malte einen kleinen Jungen in Rot. Drei Katzen starren auf seinen Vogel. Frag sie, was als Nächstes passiert."
+        ],
+        "apres": [
+          "Ich wusste nichts über Kunst. Artura hat das geändert, ein Gemälde pro Tag."
+        ]
+      },
+      "tr": {
+        "titre": "Ona oyunbaz bir tablo göster.",
+        "avant": [
+          "Goya kırmızılar içinde küçük bir çocuk resmetti. Üç kedi onun kuşuna bakıyor. Sonra ne olacağını sor."
+        ],
+        "apres": [
+          "Sanat hakkında hiçbir şey bilmiyordum. Artura bunu her gün bir tabloyla çözdü."
+        ]
+      },
+      "lv": {
+        "titre": "Parādi viņai rotaļīgu gleznu.",
+        "avant": [
+          "Goja uzgleznoja mazu zēnu sarkanā. Trīs kaķi blenž uz viņa putnu. Pajautā, kas notiks tālāk."
+        ],
+        "apres": [
+          "Es neko nezināju par mākslu. Artura to izlaboja, pa vienai gleznai dienā."
+        ]
+      },
+      "cs": {
+        "titre": "Ukaž jí hravý obraz.",
+        "avant": [
+          "Goya namaloval chlapečka v červeném. Tři kočky zírají na jeho ptáčka. Zeptej se, co bude dál."
+        ],
+        "apres": [
+          "O umění jsem nevěděl nic. Artura to změnila, jeden obraz denně."
+        ]
+      },
+      "sk": {
+        "titre": "Ukáž jej hravý obraz.",
+        "avant": [
+          "Goya namaľoval chlapčeka v červenom. Tri mačky zízajú na jeho vtáčika. Opýtaj sa, čo bude ďalej."
+        ],
+        "apres": [
+          "O umení som nevedel nič. Artura to zmenila, jeden obraz denne."
+        ]
+      },
+      "es": {
+        "titre": "Muéstrale un cuadro juguetón.",
+        "avant": [
+          "Goya pintó a un niño vestido de rojo. Tres gatos miran fijamente a su pájaro. Pregúntale qué pasa después."
+        ],
+        "apres": [
+          "No sabía nada de arte. Artura lo arregló, un cuadro al día."
+        ]
+      }
+    },
+    {
+      "type": "conseil",
+      "en": {
+        "titre": "Walk her somewhere after.",
+        "paragraphes": [
+          "Don't end it at the table.",
+          "A short walk turns it into a memory."
+        ]
+      },
+      "el": {
+        "titre": "Περπατήστε λίγο μετά.",
+        "paragraphes": [
+          "Μην το τελειώσεις στο τραπέζι.",
+          "Μια μικρή βόλτα το κάνει ανάμνηση."
+        ]
+      },
+      "es-419": {
+        "titre": "Caminen un poco después.",
+        "paragraphes": [
+          "No termines la cita en la mesa.",
+          "Un paseo corto la vuelve un recuerdo."
+        ]
+      },
+      "it": {
+        "titre": "Fate due passi dopo.",
+        "paragraphes": [
+          "Non finire tutto al tavolo.",
+          "Una breve passeggiata lo trasforma in un ricordo."
+        ]
+      },
+      "hu": {
+        "titre": "Sétáljatok utána egy kicsit.",
+        "paragraphes": [
+          "Ne az asztalnál érjen véget.",
+          "Egy rövid séta emlékké teszi."
+        ]
+      },
+      "sr": {
+        "titre": "Prošetajte posle.",
+        "paragraphes": [
+          "Ne završavaj za stolom.",
+          "Kratka šetnja pretvara veče u uspomenu."
+        ]
+      },
+      "pt-BR": {
+        "titre": "Caminhem um pouco depois.",
+        "paragraphes": [
+          "Não termine na mesa.",
+          "Uma caminhada curta vira lembrança."
+        ]
+      },
+      "ro": {
+        "titre": "Plimbați-vă puțin după.",
+        "paragraphes": [
+          "Nu încheia la masă.",
+          "O plimbare scurtă o transformă în amintire."
+        ]
+      },
+      "de": {
+        "titre": "Geht danach noch spazieren.",
+        "paragraphes": [
+          "Beende es nicht am Tisch.",
+          "Ein kurzer Spaziergang macht es zur Erinnerung."
+        ]
+      },
+      "tr": {
+        "titre": "Sonra biraz yürüyün.",
+        "paragraphes": [
+          "Masada bitirme.",
+          "Kısa bir yürüyüş onu anıya çevirir."
+        ]
+      },
+      "lv": {
+        "titre": "Pēc tam pastaigājieties.",
+        "paragraphes": [
+          "Nebeidz pie galda.",
+          "Īsa pastaiga to pārvērš atmiņā."
+        ]
+      },
+      "cs": {
+        "titre": "Projděte se potom.",
+        "paragraphes": [
+          "Neukončuj to u stolu.",
+          "Krátká procházka z toho udělá vzpomínku."
+        ]
+      },
+      "sk": {
+        "titre": "Poprechádzajte sa potom.",
+        "paragraphes": [
+          "Nekonči to pri stole.",
+          "Krátka prechádzka z toho urobí spomienku."
+        ]
+      },
+      "es": {
+        "titre": "Pasead un poco después.",
+        "paragraphes": [
+          "No termines la cita en la mesa.",
+          "Un paseo corto la vuelve un recuerdo."
+        ]
+      }
+    },
+    {
+      "type": "conseil",
+      "en": {
+        "titre": "Make her laugh at least once.",
+        "paragraphes": [
+          "Not jokes from the internet.",
+          "Tease the moment, not her."
+        ]
+      },
+      "el": {
+        "titre": "Κάνε τη να γελάσει έστω μία φορά.",
+        "paragraphes": [
+          "Όχι αστεία από το ίντερνετ.",
+          "Πείραξε τη στιγμή, όχι εκείνη."
+        ]
+      },
+      "es-419": {
+        "titre": "Hazla reír al menos una vez.",
+        "paragraphes": [
+          "No con chistes de internet.",
+          "Bromea con el momento, no con ella."
+        ]
+      },
+      "it": {
+        "titre": "Falla ridere almeno una volta.",
+        "paragraphes": [
+          "Non battute da internet.",
+          "Scherza sul momento, non su di lei."
+        ]
+      },
+      "hu": {
+        "titre": "Nevettesd meg legalább egyszer.",
+        "paragraphes": [
+          "Ne internetes viccekkel.",
+          "A pillanatot ugrasd, ne őt."
+        ]
+      },
+      "sr": {
+        "titre": "Nasmej je bar jednom.",
+        "paragraphes": [
+          "Ne šalama sa interneta.",
+          "Šali se na račun trenutka, ne na njen."
+        ]
+      },
+      "pt-BR": {
+        "titre": "Faça ela rir pelo menos uma vez.",
+        "paragraphes": [
+          "Nada de piada da internet.",
+          "Brinque com o momento, não com ela."
+        ]
+      },
+      "ro": {
+        "titre": "Fă-o să râdă măcar o dată.",
+        "paragraphes": [
+          "Nu cu glume de pe internet.",
+          "Glumește pe seama momentului, nu a ei."
+        ]
+      },
+      "de": {
+        "titre": "Bring sie einmal zum Lachen.",
+        "paragraphes": [
+          "Keine Witze aus dem Internet.",
+          "Zieh den Moment auf, nicht sie."
+        ]
+      },
+      "tr": {
+        "titre": "Onu en az bir kez güldür.",
+        "paragraphes": [
+          "İnternetten esprilerle değil.",
+          "Anla dalga geç, onunla değil."
+        ]
+      },
+      "lv": {
+        "titre": "Liec viņai pasmieties.",
+        "paragraphes": [
+          "Ne ar jokiem no interneta.",
+          "Joko par brīdi, ne par viņu."
+        ]
+      },
+      "cs": {
+        "titre": "Rozesměj ji aspoň jednou.",
+        "paragraphes": [
+          "Žádné vtipy z internetu.",
+          "Dělej si legraci z chvíle, ne z ní."
+        ]
+      },
+      "sk": {
+        "titre": "Rozosmej ju aspoň raz.",
+        "paragraphes": [
+          "Žiadne vtipy z internetu.",
+          "Rob si srandu z chvíle, nie z nej."
+        ]
+      },
+      "es": {
+        "titre": "Hazla reír al menos una vez.",
+        "paragraphes": [
+          "No con chistes de internet.",
+          "Bromea con el momento, no con ella."
+        ]
+      }
+    },
+    {
+      "type": "conseil",
+      "en": {
+        "titre": "The rule underneath all of it",
+        "paragraphes": [
+          "Butterflies come from attention,\nnot from tricks.",
+          "**A boy tries to look perfect.**\n**A man makes her feel special.**"
+        ]
+      },
+      "el": {
+        "titre": "Ο κανόνας πίσω από όλα",
+        "paragraphes": [
+          "Οι πεταλουδίτσες έρχονται από την προσοχή, όχι από κόλπα.",
+          "**Το αγόρι θέλει να φανεί τέλειο.**\n**Ο άντρας την κάνει να νιώθει ξεχωριστή.**"
+        ]
+      },
+      "es-419": {
+        "titre": "La regla detrás de todo",
+        "paragraphes": [
+          "Las mariposas vienen de la atención, no de los trucos.",
+          "**Un niño quiere parecer perfecto.**\n**Un hombre la hace sentir especial.**"
+        ]
+      },
+      "it": {
+        "titre": "La regola dietro a tutto",
+        "paragraphes": [
+          "Le farfalle nascono dall'attenzione, non dai trucchi.",
+          "**Un ragazzino vuole sembrare perfetto.**\n**Un uomo la fa sentire speciale.**"
+        ]
+      },
+      "hu": {
+        "titre": "A szabály mindezek mögött",
+        "paragraphes": [
+          "A pillangók a figyelemből jönnek, nem trükkökből.",
+          "**A kisfiú tökéletesnek akar tűnni.**\n**A férfi különlegesnek érezteti.**"
+        ]
+      },
+      "sr": {
+        "titre": "Pravilo iza svega",
+        "paragraphes": [
+          "Leptirići dolaze od pažnje, ne od trikova.",
+          "**Dečak hoće da izgleda savršeno.**\n**Muškarac je čini posebnom.**"
+        ]
+      },
+      "pt-BR": {
+        "titre": "A regra por trás de tudo",
+        "paragraphes": [
+          "O frio na barriga vem da atenção, não de truques.",
+          "**O garoto quer parecer perfeito.**\n**O homem faz ela se sentir especial.**"
+        ]
+      },
+      "ro": {
+        "titre": "Regula din spatele tuturor",
+        "paragraphes": [
+          "Fluturii vin din atenție, nu din trucuri.",
+          "**Băiatul vrea să pară perfect.**\n**Bărbatul o face să se simtă specială.**"
+        ]
+      },
+      "de": {
+        "titre": "Die Regel hinter allem",
+        "paragraphes": [
+          "Schmetterlinge kommen von Aufmerksamkeit, nicht von Tricks.",
+          "**Ein Junge will perfekt wirken.**\n**Ein Mann gibt ihr das Gefühl, besonders zu sein.**"
+        ]
+      },
+      "tr": {
+        "titre": "Hepsinin altındaki kural",
+        "paragraphes": [
+          "Kelebekler dikkatten gelir, numaralardan değil.",
+          "**Çocuk kusursuz görünmek ister.**\n**Adam onu özel hissettirir.**"
+        ]
+      },
+      "lv": {
+        "titre": "Noteikums aiz visa",
+        "paragraphes": [
+          "Tauriņi rodas no uzmanības, nevis trikiem.",
+          "**Puika grib izskatīties perfekts.**\n**Vīrietis liek viņai justies īpašai.**"
+        ]
+      },
+      "cs": {
+        "titre": "Pravidlo za tím vším",
+        "paragraphes": [
+          "Motýlci přicházejí z pozornosti, ne z triků.",
+          "**Kluk chce vypadat dokonale.**\n**Chlap jí dá pocit výjimečnosti.**"
+        ]
+      },
+      "sk": {
+        "titre": "Pravidlo za tým všetkým",
+        "paragraphes": [
+          "Motýle prichádzajú z pozornosti, nie z trikov.",
+          "**Chlapec chce vyzerať dokonale.**\n**Muž jej dá pocit výnimočnosti.**"
+        ]
+      },
+      "es": {
+        "titre": "La regla detrás de todo",
+        "paragraphes": [
+          "Las mariposas vienen de la atención, no de los trucos.",
+          "**Un niño quiere parecer perfecto.**\n**Un hombre la hace sentir especial.**"
+        ]
+      }
+    },
+    {
+      "type": "suivre",
+      "en": {
+        "gras": "Follow",
+        "suite": "what's next."
+      },
+      "el": {
+        "gras": "Ακολούθησε",
+        "milieu": " για να μη χάσεις",
+        "suite": "τι έρχεται μετά."
+      },
+      "es-419": {
+        "gras": "Sígueme",
+        "milieu": " para no perderte",
+        "suite": "lo que viene."
+      },
+      "it": {
+        "gras": "Seguimi",
+        "milieu": " per non perderti",
+        "suite": "il prossimo."
+      },
+      "hu": {
+        "gras": "Kövess,",
+        "milieu": " hogy ne maradj le",
+        "suite": "a következőről."
+      },
+      "sr": {
+        "gras": "Zaprati",
+        "milieu": " da ne propustiš",
+        "suite": "šta sledi."
+      },
+      "pt-BR": {
+        "gras": "Me siga",
+        "milieu": " para não perder",
+        "suite": "o que vem por aí."
+      },
+      "ro": {
+        "gras": "Urmărește-mă",
+        "milieu": " ca să nu ratezi",
+        "suite": "ce urmează."
+      },
+      "de": {
+        "gras": "Folge mir",
+        "milieu": ", damit du nichts",
+        "suite": "verpasst."
+      },
+      "tr": {
+        "gras": "Takip et,",
+        "milieu": " sıradakini",
+        "suite": "kaçırma."
+      },
+      "lv": {
+        "gras": "Seko,",
+        "milieu": " lai nepalaistu garām",
+        "suite": "nākamo."
+      },
+      "cs": {
+        "gras": "Sleduj mě,",
+        "milieu": " ať ti neuteče",
+        "suite": "další díl."
+      },
+      "sk": {
+        "gras": "Sleduj ma,",
+        "milieu": " nech ti neujde",
+        "suite": "ďalšia časť."
+      },
+      "es": {
+        "gras": "Sígueme",
+        "milieu": " para no perderte",
+        "suite": "lo que viene."
+      }
+    }
+  ]
+}

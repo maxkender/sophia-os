@@ -29,10 +29,10 @@
   "titre": "original sound",
   "url": "https://www.tiktok.com/music/original-sound-7695559841083427592"
  },
- "notes": "Full test (pas de post source) : « 10/10 creative hobbies that actually work if you have adhd », une accroche jamais faite chez nous, au format « 10/10 … if you have adhd » de @traceygreen589 (sa famille à 705 k, 532 k, 169 k). Slide Atala sur une photo de course de la banque (1e3b506a), slide Artura sur un tableau ou un musée de la banque (26052f73), cta B pour les deux. Les autres loisirs en Seedream.",
+ "notes": "Full test (pas de post source) : « 10/10 creative hobbies that actually work if you have adhd », une accroche jamais faite chez nous, au format « 10/10 … if you have adhd » de @traceygreen589 (sa famille à 705 k, 532 k, 169 k). Slide Atala sur une photo de course de la banque (1e3b506a), slide Artura sur un tableau ou un musée de la banque (26052f73), cta B pour les deux. Les autres loisirs en Seedream. · 01/12 : la slide Atala devient une slide Calyra (« building a colorful plate », angle « manger plus sain, comprendre son assiette » d'Adrien, photo de repas de la banque, sans logo ni « pro tip »).",
  "banque": {
-  "images/banque/c-allee2.jpg": "1e3b506a-5255-4084-8359-0548d95753fc",
-  "images/banque/a-visiteurs.jpg": "26052f73-9031-4e18-b96a-aafb200650c6"
+  "images/banque/a-visiteurs.jpg": "26052f73-9031-4e18-b96a-aafb200650c6",
+  "images/banque/repas-014.jpg": "0f6480b4-0a1a-4018-b4e7-d47f73083ac1"
  },
  "slides": [
   {
@@ -351,100 +351,136 @@
    }
   },
   {
-   "type": "atala",
-   "photo": "images/banque/c-allee2.jpg",
+   "type": "calyra",
+   "photo": "images/banque/repas-014.jpg",
    "cadrage": {
-    "y": 0.55
+    "y": 0.5
    },
    "en": {
-    "nom": "running",
-    "accroche": "your best ideas show up _halfway_ through a _run_",
+    "nom": "building a colorful plate",
+    "accroche": "eat _every color_",
     "colonne": [
-     "a steady run lets your mind wander in a good way, and a weekly plan keeps the habit _going_",
-     "_pro tip_: atala builds my runs around my goal and adjusts them every week"
+     "each color on a plate brings different nutrients, and arranging them is a tiny creative project",
+     "the calyra app shows me what my colorful plates actually bring in nutrients"
     ],
-    "chute": "leave the music off once a week"
-   },
-   "bg": {
-    "nom": "бягане",
-    "accroche": "най-добрите идеи идват _по средата_ на _бягането_",
-    "colonne": [
-     "спокойното бягане оставя ума да се рее по добрия начин, а седмичният план държи _навика_",
-     "_съвет_: atala нагласява бяганията ми около целта ми и ги променя всяка седмица"
-    ],
-    "chute": "веднъж седмично тичай без музика"
+    "chute": "use a big white plate, it makes everything look good"
    },
    "de": {
-    "nom": "laufen",
-    "accroche": "die besten ideen kommen _mitten_ im _lauf_",
+    "nom": "einen bunten teller bauen",
+    "accroche": "iss _jede farbe_",
     "colonne": [
-     "ein ruhiger lauf lässt den kopf auf gute art wandern, und ein plan hält die _gewohnheit_",
-     "_pro tipp_: atala baut meine läufe um mein ziel herum und passt sie jede woche an"
+     "jede farbe bringt andere nährstoffe, und sie anzuordnen ist ein kleines kreatives projekt",
+     "die calyra-app zeigt mir, welche nährstoffe meine bunten teller bringen"
     ],
-    "chute": "lauf einmal pro woche ohne musik"
+    "chute": "ein großer weißer teller lässt alles gut aussehen"
    },
-   "el": {
-    "nom": "τρέξιμο",
-    "accroche": "οι καλύτερες ιδέες έρχονται _στη μέση_ του _τρεξίματος_",
+   "bg": {
+    "nom": "цветна чиния",
+    "accroche": "яж _всеки цвят_",
     "colonne": [
-     "το σταθερό τρέξιμο αφήνει το μυαλό να ταξιδέψει, και το πλάνο κρατά τη _συνήθεια_",
-     "_μικρό tip_: το atala χτίζει τα τρεξίματά μου γύρω από τον στόχο μου και τα προσαρμόζει κάθε εβδομάδα"
+     "всеки цвят в чинията носи различни вещества, а подреждането им е малък творчески проект",
+     "приложението calyra ми показва какви вещества носят цветните ми чинии"
     ],
-    "chute": "κλείσε τη μουσική μία φορά τη βδομάδα"
+    "chute": "голяма бяла чиния прави всичко красиво"
    },
-   "es-419": {
-    "nom": "correr",
-    "accroche": "tus mejores ideas llegan a la _mitad_ de una _carrera_",
+   "ro": {
+    "nom": "o farfurie colorată",
+    "accroche": "mănâncă _fiecare culoare_",
     "colonne": [
-     "una carrera constante deja que tu mente divague bien, y un plan semanal mantiene el hábito _en marcha_",
-     "_tip extra_: atala arma mis carreras según mi meta y las ajusta cada semana"
+     "fiecare culoare din farfurie aduce alți nutrienți, iar aranjarea lor e un mic proiect creativ",
+     "aplicația calyra îmi arată ce nutrienți aduc farfuriile mele colorate"
     ],
-    "chute": "apaga la música una vez por semana"
-   },
-   "fr": {
-    "nom": "courir",
-    "accroche": "tes meilleures idées arrivent _au milieu_ d'une _course_",
-    "colonne": [
-     "une course régulière laisse ton esprit vagabonder dans le bon sens, et un plan garde l'habitude _en route_",
-     "_petite astuce_: atala construit mes sorties autour de mon objectif et les ajuste chaque semaine"
-    ],
-    "chute": "coupe la musique une fois par semaine"
+    "chute": "o farfurie mare și albă face totul să arate bine"
    },
    "hu": {
-    "nom": "futás",
-    "accroche": "a legjobb ötleteid a futás _felénél_ _jönnek_",
+    "nom": "színes tányér",
+    "accroche": "egyél _minden színt_",
     "colonne": [
-     "egy kitartó futás alatt jó értelemben elkalandozik a fejed, a heti terv pedig _fenntartja_ a szokást",
-     "_pro tip_: az atala a célomhoz igazítja a futásaimat, és minden héten finomít rajtuk"
+     "minden szín más tápanyagot hoz, a tányér összerakása pedig egy kis kreatív projekt",
+     "a calyra alkalmazás megmutatja, milyen tápanyagokat adnak a színes tányérjaim"
     ],
-    "chute": "hetente egyszer hagyd ki a zenét"
-   },
-   "it": {
-    "nom": "correre",
-    "accroche": "le idee migliori arrivano _a metà_ di una _corsa_",
-    "colonne": [
-     "una corsa regolare lascia vagare la mente nel modo giusto, e un piano tiene viva l'_abitudine_",
-     "_piccolo consiglio_: atala costruisce le mie corse intorno al mio obiettivo e le adatta ogni settimana"
-    ],
-    "chute": "spegni la musica una volta a settimana"
-   },
-   "pt-BR": {
-    "nom": "correr",
-    "accroche": "as melhores ideias aparecem _no meio_ da _corrida_",
-    "colonne": [
-     "uma corrida tranquila deixa a mente vagar do jeito bom, e um plano semanal mantém o _hábito_",
-     "_dica_: o atala monta minhas corridas em torno do meu objetivo e ajusta toda semana"
-    ],
-    "chute": "uma vez por semana, corra sem música"
+    "chute": "nagy fehér tányér: azon minden jól néz ki"
    },
    "sr": {
-    "nom": "trčanje",
-    "accroche": "najbolje ideje dođu _na pola_ _trčanja_",
+    "nom": "šareni tanjir",
+    "accroche": "jedi _svaku boju_",
     "colonne": [
-     "ujednačeno trčanje pusti um da luta na dobar način, a nedeljni plan _održava_ naviku",
-     "_pro tip_: atala pravi moja trčanja prema mom cilju i prilagođava ih svake nedelje"
+     "svaka boja na tanjiru donosi druge hranljive materije, a slaganje je mali kreativni projekat",
+     "aplikacija calyra mi pokaže šta šareni tanjiri stvarno donose"
     ],
-    "chute": "jednom nedeljno trči bez muzike"
+    "chute": "veliki beli tanjir, na njemu sve lepo izgleda"
+   },
+   "pt-BR": {
+    "nom": "montar um prato colorido",
+    "accroche": "coma _todas as cores_",
+    "colonne": [
+     "cada cor no prato traz nutrientes diferentes, e montar é um pequeno projeto criativo",
+     "o app calyra me mostra o que meus pratos coloridos realmente trazem"
+    ],
+    "chute": "use um prato branco grande, tudo fica bonito"
+   },
+   "fr": {
+    "nom": "une assiette colorée",
+    "accroche": "mange _toutes les_ couleurs",
+    "colonne": [
+     "chaque couleur apporte d'autres nutriments, et les disposer est un petit projet créatif",
+     "l'appli calyra me montre ce que mes assiettes colorées apportent vraiment"
+    ],
+    "chute": "une grande assiette blanche, tout y est beau"
+   },
+   "it": {
+    "nom": "un piatto colorato",
+    "accroche": "mangia _ogni colore_",
+    "colonne": [
+     "ogni colore nel piatto porta nutrienti diversi, e sistemarli è un piccolo progetto creativo",
+     "l'app calyra mi mostra cosa portano davvero i miei piatti colorati"
+    ],
+    "chute": "usa un piatto bianco grande, tutto sembra più bello"
+   },
+   "es-419": {
+    "nom": "un plato de colores",
+    "accroche": "come _cada color_",
+    "colonne": [
+     "cada color en el plato trae nutrientes distintos, y acomodarlos es un pequeño proyecto creativo",
+     "la app calyra me muestra lo que mis platos de colores aportan de verdad"
+    ],
+    "chute": "usa un plato blanco grande, todo se ve mejor"
+   },
+   "el": {
+    "nom": "ένα πολύχρωμο πιάτο",
+    "accroche": "φάε _κάθε χρώμα_",
+    "colonne": [
+     "κάθε χρώμα φέρνει άλλα θρεπτικά, και το στήσιμο είναι ένα μικρό δημιουργικό project",
+     "η εφαρμογή calyra μου δείχνει τι δίνουν στ' αλήθεια τα πολύχρωμα πιάτα μου"
+    ],
+    "chute": "ένα μεγάλο άσπρο πιάτο, όλα δείχνουν ωραία"
+   },
+   "tr": {
+    "nom": "renkli bir tabak hazırlamak",
+    "accroche": "_her rengi_ ye",
+    "colonne": [
+     "tabaktaki her renk farklı besinler getirir, onları dizmek de küçük bir yaratıcı proje",
+     "calyra uygulaması renkli tabaklarımın gerçekte hangi besinleri verdiğini gösteriyor"
+    ],
+    "chute": "büyük beyaz bir tabak her şeyi güzel gösterir"
+   },
+   "lv": {
+    "nom": "veidot krāsainu šķīvi",
+    "accroche": "ēd _katru krāsu_",
+    "colonne": [
+     "katra krāsa šķīvī dod citas uzturvielas, un to izkārtošana ir mazs radošs projekts",
+     "lietotne calyra rāda, kādas uzturvielas mani krāsainie šķīvji tiešām dod"
+    ],
+    "chute": "liels balts šķīvis visu padara skaistu"
+   },
+   "cs": {
+    "nom": "skládat barevný talíř",
+    "accroche": "jez _každou barvu_",
+    "colonne": [
+     "každá barva na talíři nese jiné živiny a jejich skládání je malý tvořivý projekt",
+     "aplikace calyra mi ukazuje, jaké živiny moje barevné talíře opravdu mají"
+    ],
+    "chute": "velký bílý talíř udělá hezké cokoli"
    }
   },
   {

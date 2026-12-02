@@ -37,10 +37,10 @@
   "titre": "original sound",
   "url": "https://www.tiktok.com/music/original-sound-7695559841083427592"
  },
- "notes": "Full test (pas de post source) : « 5 small things that make boring tasks bearable with adhd », une accroche jamais faite chez nous, au ton de @traceygreen589 (ses listes de 5). Couverture : une IRM neuve (irm-039). Slide Atala sur une photo de course de la banque (146a3c8b), slide Artura sur un tableau ou un musée de la banque (338985cb), cta B pour les deux. Les autres en Seedream.",
+ "notes": "Full test (pas de post source) : « 5 small things that make boring tasks bearable with adhd », une accroche jamais faite chez nous, au ton de @traceygreen589 (ses listes de 5). Couverture : une IRM neuve (irm-039). Slide Atala sur une photo de course de la banque (146a3c8b), slide Artura sur un tableau ou un musée de la banque (338985cb), cta B pour les deux. Les autres en Seedream. · 01/12 : la slide Atala devient une slide Calyra (« a healthy snack first », angle « manger plus sain, comprendre son assiette » d'Adrien, photo de repas de la banque, sans logo ni « pro tip »).",
  "banque": {
-  "images/banque/c-allee-verte.jpg": "146a3c8b-9052-4611-a4a8-55fefe78a7f0",
-  "images/banque/a-cosmos.jpg": "338985cb-4828-4bbf-8d45-e64a5527552d"
+  "images/banque/a-cosmos.jpg": "338985cb-4828-4bbf-8d45-e64a5527552d",
+  "images/banque/repas-039.jpg": "1cc91ad2-44e7-4cfd-9cf8-e01868682af5"
  },
  "slides": [
   {
@@ -223,136 +223,136 @@
    }
   },
   {
-   "type": "atala",
-   "photo": "images/banque/c-allee-verte.jpg",
+   "type": "calyra",
+   "photo": "images/banque/repas-039.jpg",
    "cadrage": {
     "y": 0.5
    },
    "en": {
-    "nom": "run first, then the task",
-    "accroche": "move first, _sit down_ _after_",
+    "nom": "a healthy snack first",
+    "accroche": "a _small reward_ before the boring part",
     "colonne": [
-     "a short run burns off the restless energy that makes boring tasks feel impossible",
-     "_pro tip_: atala builds my runs around my goal and adjusts them every week"
+     "a hungry brain can't start anything, and a light snack turns 'later' into 'now'",
+     "the calyra app showed me berries and yogurt beat a candy bar for focus"
     ],
-    "chute": "15 minutes, then straight to the task"
-   },
-   "bg": {
-    "nom": "първо бягане, после задачата",
-    "accroche": "първо _движение_, _после_ сядаш",
-    "colonne": [
-     "кратко бягане изгаря неспокойната енергия, заради която скучните задачи изглеждат невъзможни",
-     "_съвет_: atala нагласява бяганията ми около целта ми и ги променя всяка седмица"
-    ],
-    "chute": "15 минути, после право към задачата"
-   },
-   "cs": {
-    "nom": "nejdřív běh, pak úkol",
-    "accroche": "nejdřív se hýbej, _pak_ _si sedni_",
-    "colonne": [
-     "krátký běh spálí neklidnou energii, kvůli které nudné úkoly působí nemožně",
-     "_tip_: aplikace atala staví moje běhy podle mého cíle a každý týden je upravuje"
-    ],
-    "chute": "15 minut, pak rovnou k úkolu"
+    "chute": "a bowl of berries, then a 20 minute timer"
    },
    "de": {
-    "nom": "erst laufen, dann die aufgabe",
-    "accroche": "erst _bewegen_, _dann_ hinsetzen",
+    "nom": "erst ein gesunder snack",
+    "accroche": "eine _kleine belohnung_ vor dem langweiligen teil",
     "colonne": [
-     "ein kurzer lauf baut die unruhige energie ab, die öde aufgaben unmöglich wirken lässt",
-     "_pro tipp_: atala baut meine läufe um mein ziel herum und passt sie jede woche an"
+     "ein hungriges gehirn fängt nichts an, und ein leichter snack macht aus „später“ ein „jetzt“",
+     "die calyra-app hat mir gezeigt: beeren und joghurt schlagen den schokoriegel"
     ],
-    "chute": "15 minuten, dann direkt an die aufgabe"
+    "chute": "eine schale beeren, dann ein 20-minuten-timer"
    },
-   "el": {
-    "nom": "πρώτα τρέξιμο, μετά δουλειά",
-    "accroche": "κινήσου πρώτα, _κάτσε_ _μετά_",
+   "bg": {
+    "nom": "първо здравословна закуска",
+    "accroche": "_малка награда_ преди скучната част",
     "colonne": [
-     "ένα σύντομο τρέξιμο καίει την ανήσυχη ενέργεια που κάνει τις βαρετές δουλειές αδύνατες",
-     "_μικρό tip_: το atala χτίζει τα τρεξίματά μου γύρω από τον στόχο μου και τα προσαρμόζει κάθε εβδομάδα"
+     "гладен мозък не може да започне нищо, а лека закуска превръща „после“ в „сега“",
+     "приложението calyra ми показа, че горски плодове с йогурт бият шоколадовото блокче"
     ],
-    "chute": "15 λεπτά και κατευθείαν στη δουλειά"
-   },
-   "es-419": {
-    "nom": "primero corre, luego la tarea",
-    "accroche": "muévete primero, _siéntate_ _después_",
-    "colonne": [
-     "una carrera corta quema la energía inquieta que hace imposibles las tareas aburridas",
-     "_tip extra_: atala arma mis carreras según mi meta y las ajusta cada semana"
-    ],
-    "chute": "15 minutos y directo a la tarea"
-   },
-   "fr": {
-    "nom": "cours d'abord, puis la tâche",
-    "accroche": "bouge d'abord, _assieds-toi_ _après_",
-    "colonne": [
-     "une petite course brûle l'énergie agitée qui rend les tâches ennuyeuses impossibles",
-     "_petite astuce_: atala construit mes sorties autour de mon objectif et les ajuste chaque semaine"
-    ],
-    "chute": "15 minutes, puis direct à la tâche"
-   },
-   "hu": {
-    "nom": "előbb futás, aztán a feladat",
-    "accroche": "előbb mozogj, _aztán_ _ülj le_",
-    "colonne": [
-     "egy rövid futás elégeti azt a nyugtalan energiát, amitől az unalmas feladat lehetetlennek tűnik",
-     "_pro tip_: az atala a célomhoz igazítja a futásaimat, és minden héten finomít rajtuk"
-    ],
-    "chute": "15 perc, aztán egyenesen a feladathoz"
-   },
-   "it": {
-    "nom": "prima corri, poi il compito",
-    "accroche": "muoviti prima, _siediti_ _dopo_",
-    "colonne": [
-     "una corsa breve brucia l'energia irrequieta che rende impossibili i compiti noiosi",
-     "_piccolo consiglio_: atala costruisce le mie corse intorno al mio obiettivo e le adatta ogni settimana"
-    ],
-    "chute": "15 minuti, poi dritto al compito"
-   },
-   "lv": {
-    "nom": "vispirms skrien, tad darbs",
-    "accroche": "vispirms kusties, _tad_ _apsēdies_",
-    "colonne": [
-     "īss skrējiens izlādē nemierīgo enerģiju, kas garlaicīgus darbus padara neiespējamus",
-     "_padoms_: lietotne atala veido manus skrējienus pēc mana mērķa un katru nedēļu tos pielāgo"
-    ],
-    "chute": "15 minūtes, tad uzreiz pie darba"
-   },
-   "pt-BR": {
-    "nom": "primeiro a corrida, depois a tarefa",
-    "accroche": "primeiro _se mexa_, depois _sente_",
-    "colonne": [
-     "uma corrida curta queima a energia inquieta que faz tarefas chatas parecerem impossíveis",
-     "_dica_: o atala monta minhas corridas em torno do meu objetivo e ajusta toda semana"
-    ],
-    "chute": "15 minutos, depois direto pra tarefa"
+    "chute": "купа плодове, после таймер за 20 минути"
    },
    "ro": {
-    "nom": "întâi alergi, apoi sarcina",
-    "accroche": "întâi te _miști_, _apoi_ te așezi",
+    "nom": "întâi o gustare sănătoasă",
+    "accroche": "o _mică recompensă_ înainte de partea plictisitoare",
     "colonne": [
-     "o alergare scurtă arde energia agitată care face sarcinile plictisitoare să pară imposibile",
-     "_sfat_: aplicația atala îmi construiește alergările după obiectivul meu și le ajustează în fiecare săptămână"
+     "un creier flămând nu poate începe nimic, iar o gustare ușoară transformă „mai târziu” în „acum”",
+     "aplicația calyra mi-a arătat că fructele de pădure cu iaurt bat un baton de ciocolată"
     ],
-    "chute": "15 minute, apoi direct la sarcină"
+    "chute": "un bol de fructe, apoi un timer de 20 de minute"
+   },
+   "hu": {
+    "nom": "előbb egy egészséges nasi",
+    "accroche": "egy _kis jutalom_ az unalmas rész előtt",
+    "colonne": [
+     "egy éhes agy semmibe nem tud belekezdeni, egy könnyű nasi a „később”-ből „most”-ot csinál",
+     "a calyra alkalmazás megmutatta, hogy a bogyó joghurttal jobb a fókusznak, mint egy csoki"
+    ],
+    "chute": "egy tál bogyó, aztán egy 20 perces időzítő"
    },
    "sr": {
-    "nom": "prvo trčanje, pa zadatak",
-    "accroche": "prvo se _pokreni_, pa _sedni_",
+    "nom": "prvo zdrava užina",
+    "accroche": "_mala nagrada_ pre dosadnog dela",
     "colonne": [
-     "kratko trčanje sagori nemirnu energiju zbog koje dosadni zadaci deluju nemoguće",
-     "_pro tip_: atala pravi moja trčanja prema mom cilju i prilagođava ih svake nedelje"
+     "gladan mozak ne može ništa da započne, a laka užina pretvori „kasnije” u „sad”",
+     "aplikacija calyra mi je pokazala da bobice s jogurtom bolje drže fokus od čokoladice"
     ],
-    "chute": "15 minuta, pa pravo na zadatak"
+    "chute": "činija bobica, pa tajmer od 20 minuta"
+   },
+   "pt-BR": {
+    "nom": "um lanche saudável antes",
+    "accroche": "uma _pequena recompensa_ antes da parte chata",
+    "colonne": [
+     "um cérebro com fome não começa nada, e um lanche leve transforma o “depois” em “agora”",
+     "o app calyra me mostrou que frutas com iogurte seguram o foco melhor que um chocolate"
+    ],
+    "chute": "uma tigela de frutas, depois um timer de 20 minutos"
+   },
+   "fr": {
+    "nom": "un en-cas sain d'abord",
+    "accroche": "une _petite récompense_ avant l'ennui",
+    "colonne": [
+     "un cerveau qui a faim ne démarre rien, et un en-cas léger transforme « plus tard » en « maintenant »",
+     "l'appli calyra m'a montré que fruits rouges et yaourt battent une barre chocolatée"
+    ],
+    "chute": "un bol de fruits rouges, puis un minuteur de 20 minutes"
+   },
+   "it": {
+    "nom": "prima uno spuntino sano",
+    "accroche": "un _piccolo premio_ prima della noia",
+    "colonne": [
+     "un cervello affamato non inizia niente, e uno spuntino leggero trasforma 'dopo' in 'adesso'",
+     "l'app calyra mi ha mostrato che frutti di bosco e yogurt battono una barretta"
+    ],
+    "chute": "una ciotola di frutti di bosco, poi un timer di 20 minuti"
+   },
+   "es-419": {
+    "nom": "primero un snack sano",
+    "accroche": "una _pequeña recompensa_ antes de lo aburrido",
+    "colonne": [
+     "un cerebro con hambre no empieza nada, y un snack ligero convierte 'luego' en 'ahora'",
+     "la app calyra me mostró que frutos rojos y yogur le ganan a una barra de chocolate"
+    ],
+    "chute": "un bowl de frutos rojos, luego un timer de 20 minutos"
+   },
+   "el": {
+    "nom": "πρώτα ένα υγιεινό σνακ",
+    "accroche": "μια _μικρή ανταμοιβή_ πριν το βαρετό",
+    "colonne": [
+     "ένας πεινασμένος εγκέφαλος δεν ξεκινά τίποτα, κι ένα ελαφρύ σνακ κάνει το 'μετά' 'τώρα'",
+     "η εφαρμογή calyra μου έδειξε ότι μούρα και γιαούρτι νικούν μια σοκολάτα"
+    ],
+    "chute": "ένα μπολ μούρα, μετά χρονόμετρο 20 λεπτών"
    },
    "tr": {
-    "nom": "önce koş, sonra iş",
-    "accroche": "önce hareket et, _sonra_ _otur_",
+    "nom": "önce sağlıklı bir atıştırmalık",
+    "accroche": "sıkıcı kısımdan önce _küçük bir_ ödül",
     "colonne": [
-     "kısa bir koşu, sıkıcı işleri imkansız gösteren huzursuz enerjiyi atar",
-     "_ipucu_: atala uygulaması koşularımı hedefime göre kuruyor ve her hafta ayarlıyor"
+     "aç beyin hiçbir şeye başlayamaz, hafif bir atıştırmalık 'sonra'yı 'şimdi' yapar",
+     "calyra uygulaması odak için meyve ve yoğurdun çikolatadan iyi olduğunu gösterdi"
     ],
-    "chute": "15 dakika, sonra doğrudan işe"
+    "chute": "bir kase meyve, sonra 20 dakikalık zamanlayıcı"
+   },
+   "lv": {
+    "nom": "vispirms veselīga uzkoda",
+    "accroche": "_maza balva_ pirms garlaicīgā",
+    "colonne": [
+     "izsalkušas smadzenes neko nespēj sākt, un viegla uzkoda pārvērš 'vēlāk' par 'tagad'",
+     "lietotne calyra parādīja, ka ogas un jogurts fokusam ir labāki par konfekti"
+    ],
+    "chute": "bļoda ogu, tad 20 minūšu taimeris"
+   },
+   "cs": {
+    "nom": "nejdřív zdravá svačina",
+    "accroche": "_malá odměna_ před nudnou částí",
+    "colonne": [
+     "hladový mozek nic nezačne a lehká svačina změní 'později' na 'teď'",
+     "aplikace calyra mi ukázala, že bobule s jogurtem jsou na soustředění lepší než tyčinka"
+    ],
+    "chute": "miska bobulí, pak 20minutový časovač"
    }
   },
   {

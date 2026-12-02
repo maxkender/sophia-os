@@ -1,0 +1,340 @@
+{
+ "id": "bn-030",
+ "type_bleo": "full_test",
+ "source": {
+  "url": "https://www.tiktok.com/@built.not.born61/photo/7708629737287044359",
+  "vues": 75300,
+  "publie_le": "2026-11-16",
+  "accroche": "6 RULES FOR MEN."
+ },
+ "titre": {
+  "en": "5 fat loss rules for men",
+  "de": "5 fettabbau-regeln für männer",
+  "es-419": "5 reglas para perder grasa para hombres",
+  "it": "5 regole per perdere grasso per uomini",
+  "pl": "5 zasad spalania tłuszczu dla facetów",
+  "tr": "erkekler için 5 yağ yakma kuralı",
+  "hu": "5 zsírégető szabály férfiaknak",
+  "el": "5 κανόνες για απώλεια λίπους για άντρες",
+  "ro": "5 reguli de slăbit pentru bărbați",
+  "sr": "5 pravila za skidanje masti za muškarce"
+ },
+ "legendes": {
+  "en": "lean is a lifestyle #fatloss #rulesformen #tipsformen #glowupformen #fitness",
+  "de": "schlank ist ein lebensstil #fatloss #rulesformen #tipsformen #glowupformen #fitness",
+  "es-419": "estar marcado es un estilo de vida #fatloss #rulesformen #tipsformen #glowupformen #fitness",
+  "it": "essere asciutti è uno stile di vita #fatloss #rulesformen #tipsformen #glowupformen #fitness",
+  "pl": "forma to styl życia #fatloss #rulesformen #tipsformen #glowupformen #fitness",
+  "tr": "fit olmak bir yaşam tarzı #fatloss #rulesformen #tipsformen #glowupformen #fitness",
+  "hu": "a szálkásság életmód #fatloss #rulesformen #tipsformen #glowupformen #fitness",
+  "el": "το να είσαι γραμμωμένος είναι τρόπος ζωής #fatloss #rulesformen #tipsformen #glowupformen #fitness",
+  "ro": "să fii definit e un stil de viață #fatloss #rulesformen #tipsformen #glowupformen #fitness",
+  "sr": "biti definisan je stil života #fatloss #rulesformen #tipsformen #glowupformen #fitness"
+ },
+ "musique": {
+  "titre": "Keep On Winning",
+  "url": "https://www.tiktok.com/music/keep-on-winning-7686584884982269978"
+ },
+ "notes": "Full test (boîte vide). Famille « 6 RULES FOR MEN. » de @built.not.born61 (75.3 k vues à la veille du 30/11, 2026-11-16), même gabarit. Pas d'angle de placement (02/12). Slide Calyra (conseil 3, pods/CALYRA.md) : assiette détourée et logo de Calyra ; argument : on sous-estime ce qu'on mange (bien documenté). En 10 langues, traduites à la main.",
+ "slides": [
+  {
+   "type": "couverture",
+   "image": "images/detoures/couverture-30.png",
+   "en": {
+    "titre": "5 FAT LOSS\nRULES FOR MEN."
+   },
+   "de": {
+    "titre": "5 FETTABBAU-\nREGELN FÜR\nMÄNNER."
+   },
+   "es-419": {
+    "titre": "5 REGLAS PARA\nPERDER GRASA\nPARA HOMBRES."
+   },
+   "it": {
+    "titre": "5 REGOLE\nPER PERDERE GRASSO\nPER UOMINI."
+   },
+   "pl": {
+    "titre": "5 ZASAD\nSPALANIA TŁUSZCZU\nDLA FACETÓW."
+   },
+   "tr": {
+    "titre": "ERKEKLER İÇİN\n5 YAĞ YAKMA\nKURALI."
+   },
+   "hu": {
+    "titre": "5 ZSÍRÉGETŐ\nSZABÁLY\nFÉRFIAKNAK."
+   },
+   "el": {
+    "titre": "5 ΚΑΝΟΝΕΣ\nΓΙΑ ΑΠΩΛΕΙΑ ΛΙΠΟΥΣ\nΓΙΑ ΑΝΤΡΕΣ."
+   },
+   "ro": {
+    "titre": "5 REGULI\nDE SLĂBIT\nPENTRU BĂRBAȚI."
+   },
+   "sr": {
+    "titre": "5 PRAVILA\nZA SKIDANJE MASTI\nZA MUŠKARCE."
+   }
+  },
+  {
+   "type": "conseil",
+   "image": "images/detoures/shaker.png",
+   "mode": "objet",
+   "taille": 420,
+   "en": {
+    "titre": "1. Protein at every meal",
+    "texte": "Protein keeps you full longer and helps you keep muscle while you lose fat."
+   },
+   "de": {
+    "titre": "1. Eiweiß zu jeder Mahlzeit",
+    "texte": "Eiweiß hält länger satt und hilft, Muskeln zu halten, während du Fett verlierst."
+   },
+   "es-419": {
+    "titre": "1. Proteína en cada comida",
+    "texte": "La proteína te llena más tiempo y te ayuda a mantener músculo mientras pierdes grasa."
+   },
+   "it": {
+    "titre": "1. Proteine a ogni pasto",
+    "texte": "Le proteine saziano più a lungo e aiutano a mantenere i muscoli mentre perdi grasso."
+   },
+   "pl": {
+    "titre": "1. Białko w każdym posiłku",
+    "texte": "Białko dłużej syci i pomaga zachować mięśnie, gdy tracisz tłuszcz."
+   },
+   "tr": {
+    "titre": "1. Her öğünde protein",
+    "texte": "Protein seni daha uzun tok tutar ve yağ kaybederken kasını korumana yardım eder."
+   },
+   "hu": {
+    "titre": "1. Fehérje minden étkezéshez",
+    "texte": "A fehérje tovább laktat, és segít megtartani az izmot, miközben zsírt vesztesz."
+   },
+   "el": {
+    "titre": "1. Πρωτεΐνη σε κάθε γεύμα",
+    "texte": "Η πρωτεΐνη σε χορταίνει περισσότερο και σε βοηθά να κρατάς μυ όσο χάνεις λίπος."
+   },
+   "ro": {
+    "titre": "1. Proteine la fiecare masă",
+    "texte": "Proteinele te țin sătul mai mult și te ajută să-ți păstrezi mușchii când pierzi grăsime."
+   },
+   "sr": {
+    "titre": "1. Proteini u svakom obroku",
+    "texte": "Proteini te drže sitim duže i pomažu da sačuvaš mišiće dok gubiš mast."
+   }
+  },
+  {
+   "type": "conseil",
+   "image": "images/detoures/baskets.png",
+   "mode": "objet",
+   "taille": 520,
+   "en": {
+    "titre": "2. Walk 8,000 steps a day",
+    "texte": "Daily walking burns more calories than most people think, and it's easy to keep up."
+   },
+   "de": {
+    "titre": "2. 8.000 Schritte am Tag",
+    "texte": "Tägliches Gehen verbrennt mehr Kalorien, als die meisten denken, und ist leicht durchzuhalten."
+   },
+   "es-419": {
+    "titre": "2. Camina 8,000 pasos al día",
+    "texte": "Caminar a diario quema más calorías de lo que crees y es fácil de mantener."
+   },
+   "it": {
+    "titre": "2. 8.000 passi al giorno",
+    "texte": "Camminare ogni giorno brucia più calorie di quanto pensi ed è facile da mantenere."
+   },
+   "pl": {
+    "titre": "2. 8000 kroków dziennie",
+    "texte": "Codzienne chodzenie spala więcej kalorii, niż myślisz, i łatwo je utrzymać."
+   },
+   "tr": {
+    "titre": "2. Günde 8.000 adım",
+    "texte": "Günlük yürüyüş sandığından fazla kalori yakar ve sürdürmesi kolaydır."
+   },
+   "hu": {
+    "titre": "2. Napi 8000 lépés",
+    "texte": "A napi séta több kalóriát éget, mint gondolnád, és könnyű kitartani mellette."
+   },
+   "el": {
+    "titre": "2. 8.000 βήματα τη μέρα",
+    "texte": "Το καθημερινό περπάτημα καίει περισσότερες θερμίδες απ' όσο νομίζεις."
+   },
+   "ro": {
+    "titre": "2. 8.000 de pași pe zi",
+    "texte": "Mersul zilnic arde mai multe calorii decât crezi și e ușor de păstrat."
+   },
+   "sr": {
+    "titre": "2. 8.000 koraka dnevno",
+    "texte": "Svakodnevno hodanje troši više kalorija nego što misliš i lako ga je održati."
+   }
+  },
+  {
+   "type": "conseil",
+   "calyra": true,
+   "image": "images/detoures/assiette.png",
+   "mode": "objet",
+   "taille": 460,
+   "en": {
+    "titre": "3. Know your calories",
+    "texte": "Most people underestimate what they eat. Snap your meals on the Calyra app and see where your calories really go."
+   },
+   "de": {
+    "titre": "3. Kenn deine Kalorien",
+    "texte": "Die meisten unterschätzen, was sie essen. Fotografier deine Mahlzeiten in der Calyra-App und sieh, wohin deine Kalorien gehen."
+   },
+   "es-419": {
+    "titre": "3. Conoce tus calorías",
+    "texte": "Casi todos subestimamos lo que comemos. Toma foto de tus comidas en la app Calyra y ve a dónde se van tus calorías."
+   },
+   "it": {
+    "titre": "3. Conosci le tue calorie",
+    "texte": "Quasi tutti sottovalutano quello che mangiano. Fotografa i pasti con l'app Calyra e vedi dove vanno le tue calorie."
+   },
+   "pl": {
+    "titre": "3. Znaj swoje kalorie",
+    "texte": "Większość ludzi nie docenia tego, co je. Rób zdjęcia posiłków w aplikacji Calyra i zobacz, gdzie idą twoje kalorie."
+   },
+   "tr": {
+    "titre": "3. Kalorini bil",
+    "texte": "Çoğu insan yediğini olduğundan az sanır. Öğünlerini Calyra uygulamasında çek, kalorilerinin nereye gittiğini gör."
+   },
+   "hu": {
+    "titre": "3. Ismerd a kalóriáidat",
+    "texte": "A legtöbben alábecsülik, mennyit esznek. Fotózd az étkezéseid a Calyra alkalmazásban, és lásd, hová mennek a kalóriáid."
+   },
+   "el": {
+    "titre": "3. Μάθε τις θερμίδες σου",
+    "texte": "Οι περισσότεροι υποτιμούν τι τρώνε. Φωτογράφισε τα γεύματά σου στην εφαρμογή Calyra και δες πού πάνε οι θερμίδες σου."
+   },
+   "ro": {
+    "titre": "3. Știi-ți caloriile",
+    "texte": "Majoritatea oamenilor subestimează ce mănâncă. Fă poze meselor în aplicația Calyra și vezi unde se duc caloriile tale."
+   },
+   "sr": {
+    "titre": "3. Znaj svoje kalorije",
+    "texte": "Većina ljudi potcenjuje koliko jede. Slikaj obroke u aplikaciji Calyra i vidi gde ti odlaze kalorije."
+   }
+  },
+  {
+   "type": "conseil",
+   "image": "images/detoures/haltere.png",
+   "mode": "objet",
+   "taille": 440,
+   "en": {
+    "titre": "4. Lift three times a week",
+    "texte": "Strength training keeps your muscle while the fat comes off."
+   },
+   "de": {
+    "titre": "4. Dreimal pro Woche Gewichte",
+    "texte": "Krafttraining erhält deine Muskeln, während das Fett schmilzt."
+   },
+   "es-419": {
+    "titre": "4. Pesas tres veces por semana",
+    "texte": "Entrenar fuerza mantiene tu músculo mientras se va la grasa."
+   },
+   "it": {
+    "titre": "4. Pesi tre volte a settimana",
+    "texte": "L'allenamento di forza mantiene i muscoli mentre il grasso se ne va."
+   },
+   "pl": {
+    "titre": "4. Ciężary trzy razy w tygodniu",
+    "texte": "Trening siłowy chroni mięśnie, gdy znika tłuszcz."
+   },
+   "tr": {
+    "titre": "4. Haftada üç kez ağırlık",
+    "texte": "Kuvvet antrenmanı yağ giderken kasını korur."
+   },
+   "hu": {
+    "titre": "4. Súlyzó hetente háromszor",
+    "texte": "Az erőedzés megtartja az izmod, miközben a zsír fogy."
+   },
+   "el": {
+    "titre": "4. Βάρη τρεις φορές τη βδομάδα",
+    "texte": "Η προπόνηση δύναμης κρατά τους μύες σου όσο φεύγει το λίπος."
+   },
+   "ro": {
+    "titre": "4. Greutăți de trei ori pe săptămână",
+    "texte": "Antrenamentul de forță îți păstrează mușchii în timp ce grăsimea pleacă."
+   },
+   "sr": {
+    "titre": "4. Tegovi tri puta nedeljno",
+    "texte": "Trening snage čuva mišiće dok mast odlazi."
+   }
+  },
+  {
+   "type": "conseil",
+   "image": "images/detoures/canette.png",
+   "mode": "objet",
+   "taille": 420,
+   "en": {
+    "titre": "5. Don't drink your calories",
+    "texte": "Soda and juice add calories without filling you up. Water first."
+   },
+   "de": {
+    "titre": "5. Trink keine Kalorien",
+    "texte": "Limo und Saft liefern Kalorien, ohne satt zu machen. Erst Wasser."
+   },
+   "es-419": {
+    "titre": "5. No te bebas las calorías",
+    "texte": "El refresco y el jugo suman calorías sin llenarte. Primero agua."
+   },
+   "it": {
+    "titre": "5. Non bere le calorie",
+    "texte": "Bibite e succhi aggiungono calorie senza saziare. Prima l'acqua."
+   },
+   "pl": {
+    "titre": "5. Nie pij kalorii",
+    "texte": "Napoje gazowane i soki dodają kalorii, nie sycąc. Najpierw woda."
+   },
+   "tr": {
+    "titre": "5. Kalorini içme",
+    "texte": "Gazlı içecek ve meyve suyu doyurmadan kalori ekler. Önce su."
+   },
+   "hu": {
+    "titre": "5. Ne idd meg a kalóriáidat",
+    "texte": "Az üdítő és a gyümölcslé kalóriát ad, de nem laktat. Előbb víz."
+   },
+   "el": {
+    "titre": "5. Μην πίνεις τις θερμίδες σου",
+    "texte": "Αναψυκτικά και χυμοί δίνουν θερμίδες χωρίς να χορταίνουν. Πρώτα νερό."
+   },
+   "ro": {
+    "titre": "5. Nu-ți bea caloriile",
+    "texte": "Sucurile adaugă calorii fără să te sature. Întâi apă."
+   },
+   "sr": {
+    "titre": "5. Ne pij kalorije",
+    "texte": "Gazirani sokovi i voćni sokovi dodaju kalorije, a ne zasite. Prvo voda."
+   }
+  },
+  {
+   "type": "fin",
+   "image": "images/detoures/fin-5.png",
+   "en": {
+    "texte": "Follow for more"
+   },
+   "de": {
+    "texte": "Folge für mehr"
+   },
+   "es-419": {
+    "texte": "Sígueme para más"
+   },
+   "it": {
+    "texte": "Seguimi per altri consigli"
+   },
+   "pl": {
+    "texte": "Obserwuj po więcej"
+   },
+   "tr": {
+    "texte": "Daha fazlası için takip et"
+   },
+   "hu": {
+    "texte": "Kövess a többiért"
+   },
+   "el": {
+    "texte": "Ακολούθησε για άλλα"
+   },
+   "ro": {
+    "texte": "Urmărește pentru mai mult"
+   },
+   "sr": {
+    "texte": "Zaprati za još"
+   }
+  }
+ ]
+}

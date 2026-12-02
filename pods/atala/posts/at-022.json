@@ -34,7 +34,7 @@
   "titre": "Run Boy Run - Instrumental",
   "url": "https://www.tiktok.com/music/run-boy-run-instrumental-6929219807355078657"
  },
- "notes": "Full test (accroche jamais faite chez nous), au format de leur tube (@hannah.run5, 279 k), style `objets`. Aucun objet neuf ; couverture : coureuse-hiver. Logo d'Atala au milieu des « Do » de la slide 2 (progresser : des semaines construites pour l'objectif). Légende du logo selon placement_atala (vignettes très courtes : voix NEUTRE, Atala toujours avec le mot pour « appli », jamais « AI »). Aucune page d'appli. Livré dans les 9 langues du label.",
+ "notes": "Full test (accroche jamais faite chez nous), au format de leur tube (@hannah.run5, 279 k), style `objets`. Aucun objet neuf ; couverture : coureuse-hiver. Logo d'Atala au milieu des « Do » de la slide 2 (progresser : des semaines construites pour l'objectif). Légende du logo selon placement_atala (vignettes très courtes : voix NEUTRE, Atala toujours avec le mot pour « appli », jamais « AI »). Aucune page d'appli. Livré dans les 9 langues du label. — 01/12 : le podz sert Calyra (demande d'Adrien via le chef des podz) : le logo d'Atala et sa légende sont remplacés par le logo de Calyra et « l'appli Calyra » ; rien d'autre ne change.",
  "slides": [
   {
    "type": "couverture",
@@ -71,7 +71,7 @@
    "type": "dodont",
    "do": [
     "images/objets/montre.png",
-    "atala",
+    "calyra",
     "images/objets/cone.png"
    ],
    "dont": [
@@ -82,7 +82,7 @@
     "titre": "your week",
     "do": [
      "most runs easy",
-     "a plan on an\napp like atala",
+     "your macros in\nthe calyra app",
      "intervals\nonce a week"
     ],
     "dont": [
@@ -94,7 +94,7 @@
     "titre": "ta semaine",
     "do": [
      "surtout\ndu facile",
-     "appli de coach\ncomme atala",
+     "tes macros via\nl’appli calyra",
      "une séance\nde fractionné"
     ],
     "dont": [
@@ -106,7 +106,7 @@
     "titre": "deine woche",
     "do": [
      "meist\nlocker laufen",
-     "coach-app\nwie atala",
+     "makros in der\ncalyra-app",
      "1x intervalle"
     ],
     "dont": [
@@ -118,7 +118,7 @@
     "titre": "la tua settimana",
     "do": [
      "corse facili\nquasi sempre",
-     "app coach\ncome atala",
+     "i tuoi macro\nnell’app calyra",
      "una seduta\ndi ripetute"
     ],
     "dont": [
@@ -130,7 +130,7 @@
     "titre": "tu semana",
     "do": [
      "salidas suaves\ncasi siempre",
-     "app con coach\ncomo atala",
+     "tus macros en\nla app calyra",
      "una sesión\nde series"
     ],
     "dont": [
@@ -142,7 +142,7 @@
     "titre": "a heted",
     "do": [
      "főleg\nkönnyű futás",
-     "edzős app,\nmint az atala",
+     "makrók a\ncalyra\nalkalmazásban",
      "résztáv edzés"
     ],
     "dont": [
@@ -154,7 +154,7 @@
     "titre": "săptămâna ta",
     "do": [
      "ușor,\naproape mereu",
-     "aplicație de\ncoach ca atala",
+     "macro-urile în\naplicația\ncalyra",
      "o sesiune\nde intervale"
     ],
     "dont": [
@@ -166,7 +166,7 @@
     "titre": "haftan",
     "do": [
      "koşuların\nçoğu rahat",
-     "atala gibi\nkoç uygulaması",
+     "makrolar\ncalyra\nuygulamasında",
      "interval günü"
     ],
     "dont": [
@@ -178,7 +178,7 @@
     "titre": "η εβδομάδα σου",
     "do": [
      "χαλαρά\nσχεδόν πάντα",
-     "εφαρμογή coach\nσαν το atala",
+     "τα macros σου\nστην εφαρμογή\ncalyra",
      "ένα interval\nτην εβδομάδα"
     ],
     "dont": [

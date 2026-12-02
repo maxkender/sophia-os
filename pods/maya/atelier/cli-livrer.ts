@@ -94,27 +94,26 @@ if (enLegende.length) throw new Error(`${id} : pas de Calyra dans le titre ni la
 // Jamais un @ ni son nom.
 const arobase = post.slides.flatMap((s, i) => (langues.some((l) => /@|maya\.?muscu/i.test(textesSlide(s, l))) ? [i + 1] : []));
 if (arobase.length) throw new Error(`${id} : pas de @ ni de nom de compte sur les slides (${arobase.join(", ")})`);
-// Les garde-fous de Calyra (0879), dans toutes les langues, slides, titre et légende :
-// jamais un résultat promis (kilos, durée, ventre plat, avant/après), jamais un chiffre
-// de calories à suivre, jamais la restriction ni la culpabilité, jamais le médical.
+// Les garde-fous de Calyra (pods/CALYRA.md, assouplis le 01/12), dans toutes les langues,
+// slides, titre et légende. Permis : la perte de poids, le déficit, les chiffres de calories
+// et de macros d'un repas, un objectif personnel en témoignage, « tracker ». Interdits : une
+// promesse chiffrée garantie, l'extrême, le médical, « exact » / « au gramme près ».
 const tout = (l: string) => [post.titre[l] ?? "", post.legendes[l] ?? "", ...post.slides.map((s) => textesSlide(s, l))].join(" — ");
+const DUREE = "(jours?|semaines?|mois|days?|weeks?|months?|tage?n?|wochen?|monate?n?|giorni|settimane|mesi|zile|s[ăa]pt[ăa]m[âa]ni|luni|nap(ig|alatt)?|h[ée]t(ig|alatt)?|h[óo]nap(ig|alatt)?|dana|nedelj[ae]|meseci)";
 const GARDE_FOUS: [string, RegExp][] = [
-  ["un résultat promis", /\d+\s?(kg|kilos?|lbs?|pounds?|livres)\b|\bventre plat|flat (belly|stomach|tummy)|flacher? bauch|pancia piatta|burt[ăa] plat[ăa]|lapos has|ravan stomak|tu vas maigrir|sans effort|effortless|ohne anstrengung|senza sforzo|f[ăa]r[ăa] efort|er[őo]fesz[íi]t[ée]s n[ée]lk[üu]l|bez napora|avant\s*\/\s*apr[èe]s|before\s*\/\s*after|vorher\s*\/\s*nachher|\b\d+\s?(jours|days|tage|giorni|zile|nap|dana)\b/i],
-  ["un chiffre de calories", /\d[\d\s.,]*\s?(k?cal\b|calories|calorie|kalorien|calorii|kal[óo]ri|kalorij)/i],
-  ["la restriction ou la culpabilité", /br[ûu]ler ce que|te rattraper|m[ée]riter (ton|tes) repas|aliments? interdits?|sauter (un|le|des) repas|skip(ping)? (a |your )?meals?|burn (it )?off|earn your (meal|food)|cheat meal|mahlzeit(en)? (auslassen|überspringen)|saltare i pasti|s[ăa]ri (peste )?mese|kihagy(ni|od) (az )?[ée]tkez|preskakanje obroka|preskoči(ti)? obrok/i],
-  ["le médical", /gu[ée]ri[rs]?|\bsoigne[rz]?\b|diagnosti|\bheal(s|ing)?\b|\bcure[sd]?\b|heilen|guarire|vindec|gy[óo]gy[íi]t|izle[čc]i|m[ée]decin|doctor|arzt|medico|medic\b|orvos|lekar/i],
+  ["une promesse chiffrée garantie", new RegExp(`-\\s?\\d+\\s?(kg|kilos?|lbs?)\\b|\\d+\\s?(kg|kilos?|lbs?)\\b[^.—]{0,25}?\\b(en|in|în|în|za|alatt|u)\\s?\\d+\\s?${DUREE}|\\bventre plat|flat (belly|stomach|tummy)|flacher? bauch|pancia piatta|burt[ăa] plat[ăa]|lapos has|ravan stomak|sans effort|effortless|ohne anstrengung|senza sforzo|f[ăa]r[ăa] efort|er[őo]fesz[íi]t[ée]s n[ée]lk[üu]l|bez napora|avant\\s*\\/\\s*apr[èe]s|before\\s*\\/\\s*after|vorher\\s*\\/\\s*nachher`, "i")],
+  ["l'extrême", /br[ûu]ler ce que|te rattraper|m[ée]riter (ton|tes) repas|sauter (un|le|des) repas|skip(ping)? (a |your )?meals?|burn (it )?off|earn your (meal|food)|mahlzeit(en)? (auslassen|überspringen)|saltare i pasti|s[ăa]ri (peste )?mese|kihagy(ni|od) (az )?[ée]tkez|preskakanje obroka|preskoči(ti)? obrok|je[ûu]ne|fasting|fasten|digiuno|post negru|b[őo]jt|gladovanj|vomi|throw(ing)? up|erbrechen|vomitare|v[ăa]rs|h[áa]ny|povra[ćc]/i],
+  ["le médical", /gu[ée]ri[rs]?|\bsoigne[rz]?\b|diagnosti|\bheal(s|ing)?\b|\bcure[sd]?\b|heilen|guarire|vindec|gy[óo]gy[íi]t|izle[čc]i|m[ée]decin|doctor|arzt|medico|medic\b|orvos|lekar|diab[eè]t|cukorbeteg|m[ée]dicament|medication|medikament|farmac|gy[óo]gyszer|lekov|troubles? alimentaires?|eating disorder|essst[öo]rung|disturbi alimentari|tulbur[ăa]ri alimentare|evész?zavar|poreme[ćc]aj ishrane/i],
+  ["« exact », « au gramme près »", /\bexacte?s?\b|au gramme pr[èe]s|100\s?%\s?pr[ée]cis|\bexact(ly)?\b|to the gram|100\s?% accurate|grammgenau|\bgenau(e|en)?\b|esatt[oaie]|al grammo|exact[ăe]?\b|la gram|pontos(an)?\b|grammra pontos|ta[čc]n[oa]\b|do grama/i],
 ];
 for (const [quoi, re] of GARDE_FOUS) {
   const ou = langues.filter((l) => re.test(tout(l)));
-  if (ou.length) throw new Error(`${id} : ${quoi} (garde-fous de Calyra, 0879) : ${ou.join(", ")} (« ${tout(ou[0]).match(re)?.[0]} »)`);
+  if (ou.length) throw new Error(`${id} : ${quoi} (pods/CALYRA.md) : ${ou.join(", ")} (« ${tout(ou[0]).match(re)?.[0]} »)`);
 }
-// « tracker » hors de l'anglais : le mot simple de la langue.
-const tracker = langues.filter((l) => l !== "en" && /\btrack(er|en|ing)?\b/i.test(tout(l)));
-if (tracker.length) throw new Error(`${id} : « tracker » hors de l'anglais (${tracker.join(", ")}) : le mot simple de la langue`);
 // Jamais une formule de pub.
-const PUB = /t[ée]l[ée]charge|lien en bio|gratuit|essai gratuit|la meilleure appli|r[ée]volutionnaire|\bdownload|link in (my |der )?bio|\bfree\b|free trial|the best app|herunterladen|kostenlos|scarica|gratis|la migliore app|descarc[ăa]|gratuit[ăa]?|cea mai bun[ăa] aplica|let[öo]lt|ingyenes|preuzmi|besplatn|najbolja aplikacija|\b@/i;
+const PUB = /t[ée]l[ée]charge|lien en bio|gratuit|essai gratuit|la meilleure appli|r[ée]volutionnaire|\bdownload|link in (my |der )?bio|\bfree\b|free trial|the best app|herunterladen|kostenlos|scarica|gratis|la migliore app|descarc[ăa]|gratuit[ăa]?|cea mai bun[ăa] aplica|let[öo]lt|ingyenes|preuzmi|besplatn|najbolja aplikacija|abonnement|subscription|\babo\b|abbonamento|abonament|el[őo]fizet[ée]s|pretplat|essaie (l[’']appli|calyra)|try (the )?calyra|probier (die )?calyra|prova (l[’']app|calyra)|[îi]ncearc[ăa] (aplica|calyra)|pr[óo]bald ki|isprobaj|\b@/i;
 const pub = langues.filter((l) => PUB.test(textesSlide(post.slides[app[0]], l)) || PUB.test(post.legendes[l] ?? ""));
-if (pub.length) throw new Error(`${id} : formule de pub (télécharger, lien en bio, gratuit, la meilleure appli, @) : ${pub.join(", ")}`);
+if (pub.length) throw new Error(`${id} : formule de pub (télécharger, essayer, lien en bio, gratuit, abonnement, la meilleure appli, @) : ${pub.join(", ")}`);
 
 const decks: Record<string, { hashtags: string; slides: { position: number; jpeg_base64: string; position_app?: "calyra" }[] }> = {};
 for (const langue of langues) {

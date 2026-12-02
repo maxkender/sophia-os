@@ -9865,6 +9865,28 @@ export const en = {
       questions: "Ask Help on your dashboard first (it goes to our team if needed). If there is really a problem, DM Maximilien Kender on Slack, only if truly needed.",
       rejoindreSlack: "Join Slack",
     },
+    // 2/12 (Max) : posteur Ruul payé toutes les N semaines (Ruul demande au moins 50 € par paiement).
+    rythmeRuul: {
+      titre: "Your pay period",
+      periode: "{{debut}} → {{fin}}",
+      etat: {
+        validee: "Validated",
+        en_cours: "In progress",
+        non_validee: "Not validated",
+        a_venir: "Upcoming",
+      },
+      posts: "{{faits}}/{{objectif}} posts",
+      postsCompte: "@{{handle}} {{faits}}/{{objectif}}",
+      cumul: "Validated so far:",
+      bonus: "Includes {{montant}} bonus",
+      prochain: "Next payment: {{date}} – {{montant}}",
+      explication_one: "Your rate doesn't change. You're paid every week.",
+      explication_other: "Your rate doesn't change. You're paid every {{count}} weeks, because our payment provider requires a minimum of {{minimum}} € per payment.",
+      deuxiemeCompte: "With a 2nd account, you're paid more often.",
+      encadre_one: "Paid through Ruul: every week with 1 account (minimum {{minimum}} € per payment).",
+      encadre_other: "Paid through Ruul: every {{count}} weeks with 1 account (minimum {{minimum}} € per payment).",
+      premierEstime: "Estimated first payment: {{date}}.",
+    },
     calendrier: {
       title: "My calendar",
       warmupRappel:

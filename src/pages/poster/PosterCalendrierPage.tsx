@@ -1,5 +1,6 @@
 import * as React from "react";
 import { BlocGetPaid } from "@/features/ruul/BlocGetPaid";
+import { FriseRuul } from "@/features/ruulRythme/FriseRuul";
 import { OffreDouble } from "@/features/ckd/doublesJeudi/OffreDouble";
 import { keepPreviousData, useMutation, useQuery, useQueryClient } from "@tanstack/react-query";
 import { Link } from "react-router-dom";
@@ -436,6 +437,9 @@ export function PosterCalendrierPage() {
 
   return (
     <div className="space-y-8">
+      {/* 2/12 (Max) : posteur payé par Ruul toutes les N semaines : sa période de paie, tout en haut (rien sinon). */}
+      <FriseRuul />
+
       {/* Compte recréé (0368) : quoi faire, en haut de son espace. */}
       <BandeauRecreation actif={Boolean(user?.id)} />
 

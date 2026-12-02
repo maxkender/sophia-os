@@ -1,0 +1,26 @@
+{
+  "name": "pod-recetas",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Podz 46 — remakes de @recetassaludables_3 (repas sains en photo, en espagnol) et @diyetteyz (collages de repas de régime, en turc) pour Calyra, au palier 1 (7 langues) : LEURS photos au pixel près, leurs textes effacés sans IA et réécrits dans chaque langue, et une slide Calyra ajoutée à la fin.",
+  "dependencies": {
+    "@napi-rs/canvas": "^0.1.65"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.4",
+    "typescript": "^7.0.2"
+  },
+  "scripts": {
+    "typecheck": "tsc -p .",
+    "veille": "NODE_USE_ENV_PROXY=1 node atelier/cli-veille.ts",
+    "rendu": "NODE_USE_ENV_PROXY=1 node atelier/cli-rendu.ts",
+    "apercu": "NODE_USE_ENV_PROXY=1 node atelier/cli-rendu.ts",
+    "livrer": "NODE_USE_ENV_PROXY=1 node atelier/cli-livrer.ts",
+    "etat": "NODE_USE_ENV_PROXY=1 node atelier/cli-etat.ts",
+    "boite": "NODE_USE_ENV_PROXY=1 node atelier/cli-boite.ts",
+    "zones": "node atelier/cli-zones.ts",
+    "photos": "NODE_USE_ENV_PROXY=1 node atelier/cli-photos.ts",
+    "source": "node atelier/cli-source.ts"
+  }
+}

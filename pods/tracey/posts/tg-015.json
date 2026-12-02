@@ -29,10 +29,10 @@
   "titre": "original sound",
   "url": "https://www.tiktok.com/music/original-sound-7695559841083427592"
  },
- "notes": "Full test (pas de post source) : « 10/10 hobbies for adhd brains that get bored fast », une accroche jamais faite chez nous, au format « 10/10 … if you have adhd » de @traceygreen589 (sa famille à 705 k, 532 k, 169 k). Slide Atala sur une photo de course de la banque (3037bd2e), slide Artura sur un tableau ou un musée de la banque (081464e0), cta A pour les deux. Les autres loisirs en Seedream.",
+ "notes": "Full test (pas de post source) : « 10/10 hobbies for adhd brains that get bored fast », une accroche jamais faite chez nous, au format « 10/10 … if you have adhd » de @traceygreen589 (sa famille à 705 k, 532 k, 169 k). Slide Atala sur une photo de course de la banque (3037bd2e), slide Artura sur un tableau ou un musée de la banque (081464e0), cta A pour les deux. Les autres loisirs en Seedream. · 01/12 : la slide Atala devient une slide Calyra (« building a balanced bowl », angle « manger plus sain, comprendre son assiette » d'Adrien, photo de repas de la banque, sans logo ni « pro tip »).",
  "banque": {
-  "images/banque/c-plage-saut.jpg": "3037bd2e-f6f8-4176-ad78-dac8a6af1932",
-  "images/banque/a-pompei.jpg": "081464e0-826e-4ea9-b9e4-dd0a2e366d6d"
+  "images/banque/a-pompei.jpg": "081464e0-826e-4ea9-b9e4-dd0a2e366d6d",
+  "images/banque/repas-015.jpg": "1af85a53-3be1-4a3d-bed6-c416885daa67"
  },
  "slides": [
   {
@@ -167,100 +167,136 @@
    }
   },
   {
-   "type": "atala",
-   "photo": "images/banque/c-plage-saut.jpg",
+   "type": "calyra",
+   "photo": "images/banque/repas-015.jpg",
    "cadrage": {
-    "y": 0.45
+    "y": 0.5
    },
    "en": {
-    "nom": "running",
-    "accroche": "every run can be a _new place_",
+    "nom": "building a balanced bowl",
+    "accroche": "a different bowl _every day_",
     "colonne": [
-     "changing where you run keeps it new, and a goal like a first 10k gives your brain a reason to _keep going_",
-     "_pro tip_: i use atala, an ai running coach that plans my week around my goal"
+     "same base, new toppings: enough change to stay interesting, enough balance to keep you full",
+     "i snap my bowls with the calyra app to see the protein, carbs and fat"
     ],
-    "chute": "try a beach, a park, a bridge, a hill"
-   },
-   "bg": {
-    "nom": "бягане",
-    "accroche": "всяко бягане може да е _ново място_",
-    "colonne": [
-     "смяната на маршрута го прави ново, а цел като първите 10 км дава на мозъка причина да _продължи_",
-     "_съвет_: ползвам atala, ai треньор по бягане, който планира седмицата ми около целта ми"
-    ],
-    "chute": "пробвай плаж, парк, мост, хълм"
+    "chute": "a grain, a protein, two colors, one sauce"
    },
    "de": {
-    "nom": "laufen",
-    "accroche": "jeder lauf kann ein _neuer ort_ sein",
+    "nom": "eine ausgewogene bowl",
+    "accroche": "jeden tag _eine andere_ bowl",
     "colonne": [
-     "wer die strecke wechselt, bleibt neugierig, und ein ziel wie die ersten 10 km gibt dem kopf einen grund _weiterzumachen_",
-     "_pro tipp_: ich nutze atala, einen ki-laufcoach, der meine woche um mein ziel herum plant"
+     "gleiche basis, neue toppings: genug abwechslung und genug balance, um satt zu bleiben",
+     "ich fotografiere meine bowls mit der calyra-app und sehe protein, kohlenhydrate und fett"
     ],
-    "chute": "probier strand, park, brücke, hügel"
+    "chute": "ein getreide, ein protein, zwei farben, eine sauce"
    },
-   "el": {
-    "nom": "τρέξιμο",
-    "accroche": "κάθε τρέξιμο μπορεί να είναι _νέο μέρος_",
+   "bg": {
+    "nom": "балансирана купа",
+    "accroche": "различна купа _всеки ден_",
     "colonne": [
-     "η αλλαγή διαδρομής το κρατά καινούργιο, και τα πρώτα 10 χλμ δίνουν λόγο να _συνεχίσεις_",
-     "_μικρό tip_: χρησιμοποιώ το atala, έναν ai προπονητή τρεξίματος που οργανώνει την εβδομάδα μου γύρω από τον στόχο μου"
+     "същата основа, нови добавки: достатъчно промяна да е интересно и достатъчно баланс да те засити",
+     "снимам купите си с приложението calyra и виждам протеина, въглехидратите и мазнините"
     ],
-    "chute": "δοκίμασε παραλία, πάρκο, γέφυρα, λόφο"
+    "chute": "зърно, протеин, два цвята, един сос"
    },
-   "es-419": {
-    "nom": "correr",
-    "accroche": "cada carrera puede ser un _lugar nuevo_",
+   "ro": {
+    "nom": "un bol echilibrat",
+    "accroche": "un bol diferit _în fiecare_ zi",
     "colonne": [
-     "cambiar de lugar mantiene la carrera nueva, y una meta como tus primeros 10 km te da un motivo para _seguir_",
-     "_tip extra_: uso atala, un coach de running con ia que planea mi semana según mi meta"
+     "aceeași bază, toppinguri noi: destulă schimbare ca să fie interesant, destul echilibru ca să te sature",
+     "îmi fotografiez bolurile cu aplicația calyra ca să văd proteinele, carbohidrații și grăsimile"
     ],
-    "chute": "prueba una playa, un parque, un puente, un cerro"
-   },
-   "fr": {
-    "nom": "la course",
-    "accroche": "chaque sortie peut être un _nouveau lieu_",
-    "colonne": [
-     "changer d'endroit garde la course nouvelle, et un objectif comme un premier 10 km donne une raison de _continuer_",
-     "_petite astuce_: j'utilise atala, un coach de course par ia qui planifie ma semaine selon mon objectif"
-    ],
-    "chute": "essaie une plage, un parc, un pont, une colline"
+    "chute": "o cereală, o proteină, două culori, un sos"
    },
    "hu": {
-    "nom": "futás",
-    "accroche": "minden futás lehet egy _új helyen_",
+    "nom": "kiegyensúlyozott tál",
+    "accroche": "minden nap _más tál_",
     "colonne": [
-     "ha máshol futsz, új marad, és egy cél, mint az első 10 km, okot ad az agyadnak, hogy _folytasd_",
-     "_pro tip_: az atala appot használom, egy ai futóedzőt, ami a célomhoz igazítja a hetemet"
+     "ugyanaz az alap, új feltét: elég változás az érdeklődéshez, elég egyensúly a jóllakáshoz",
+     "a calyra alkalmazással lefotózom a táljaimat, és látom a fehérjét, szénhidrátot, zsírt"
     ],
-    "chute": "próbálj ki egy strandot, parkot, hidat, dombot"
-   },
-   "it": {
-    "nom": "correre",
-    "accroche": "ogni corsa può essere un _posto nuovo_",
-    "colonne": [
-     "cambiare posto tiene la corsa nuova, e un obiettivo come i primi 10 km dà un motivo per _continuare_",
-     "_piccolo consiglio_: uso atala, un coach di corsa con l'ia che organizza la mia settimana intorno al mio obiettivo"
-    ],
-    "chute": "prova una spiaggia, un parco, un ponte, una collina"
-   },
-   "pt-BR": {
-    "nom": "correr",
-    "accroche": "cada corrida pode ser um _lugar novo_",
-    "colonne": [
-     "mudar o lugar da corrida mantém tudo novo, e uma meta como os primeiros 10 km dá ao cérebro um motivo pra _continuar_",
-     "_dica_: eu uso o atala, um coach de corrida com ia que planeja minha semana em torno do meu objetivo"
-    ],
-    "chute": "teste uma praia, um parque, uma ponte, um morro"
+    "chute": "egy gabona, egy fehérje, két szín, egy szósz"
    },
    "sr": {
-    "nom": "trčanje",
-    "accroche": "svako trčanje može biti na _novom mestu_",
+    "nom": "izbalansirana činija",
+    "accroche": "svaki dan _druga činija_",
     "colonne": [
-     "kad menjaš gde trčiš, ostaje novo, a cilj kao prvih 10 km daje mozgu razlog da _nastavi_",
-     "_pro tip_: koristim aplikaciju atala, ai trenera za trčanje koji mi planira nedelju prema cilju"
+     "ista osnova, novi dodaci: dovoljno promene da bude zanimljivo, dovoljno balansa da budeš sit",
+     "slikam činije aplikacijom calyra da vidim proteine, ugljene hidrate i masti"
     ],
-    "chute": "probaj plažu, park, most, brdo"
+    "chute": "žitarica, protein, dve boje, jedan sos"
+   },
+   "pt-BR": {
+    "nom": "montar uma tigela equilibrada",
+    "accroche": "uma tigela _diferente_ por dia",
+    "colonne": [
+     "mesma base, coberturas novas: mudança pra ficar interessante, equilíbrio pra te saciar",
+     "fotografo minhas tigelas com o app calyra pra ver proteína, carboidrato e gordura"
+    ],
+    "chute": "um grão, uma proteína, duas cores, um molho"
+   },
+   "fr": {
+    "nom": "un bol équilibré",
+    "accroche": "un bol différent _chaque jour_",
+    "colonne": [
+     "même base, nouvelles garnitures : assez de changement pour rester fun, assez d'équilibre pour caler",
+     "je prends mes bols en photo avec l'appli calyra pour voir protéines, glucides et lipides"
+    ],
+    "chute": "une céréale, une protéine, deux couleurs, une sauce"
+   },
+   "it": {
+    "nom": "una ciotola equilibrata",
+    "accroche": "una ciotola diversa _ogni giorno_",
+    "colonne": [
+     "stessa base, condimenti nuovi: abbastanza cambiamento per divertirti, abbastanza equilibrio per saziarti",
+     "fotografo le mie ciotole con l'app calyra per vedere proteine, carboidrati e grassi"
+    ],
+    "chute": "un cereale, una proteina, due colori, una salsa"
+   },
+   "es-419": {
+    "nom": "un bowl balanceado",
+    "accroche": "un bowl distinto _cada día_",
+    "colonne": [
+     "misma base, toppings nuevos: suficiente cambio para no aburrirte, suficiente balance para llenarte",
+     "fotografío mis bowls con la app calyra para ver proteína, carbohidratos y grasa"
+    ],
+    "chute": "un grano, una proteína, dos colores, una salsa"
+   },
+   "el": {
+    "nom": "ένα ισορροπημένο μπολ",
+    "accroche": "άλλο μπολ _κάθε μέρα_",
+    "colonne": [
+     "ίδια βάση, νέα υλικά: αρκετή αλλαγή για να μη βαριέσαι, αρκετή ισορροπία για να χορταίνεις",
+     "φωτογραφίζω τα μπολ μου με την εφαρμογή calyra για πρωτεΐνη, υδατάνθρακες και λιπαρά"
+    ],
+    "chute": "ένα δημητριακό, μια πρωτεΐνη, δύο χρώματα, μια σάλτσα"
+   },
+   "tr": {
+    "nom": "dengeli bir kase hazırlamak",
+    "accroche": "_her gün_ farklı bir kase",
+    "colonne": [
+     "aynı taban, yeni malzemeler: ilgini tutacak kadar değişim, tok tutacak kadar denge",
+     "kaselerimi calyra uygulamasıyla çekip protein, karbonhidrat ve yağa bakıyorum"
+    ],
+    "chute": "bir tahıl, bir protein, iki renk, bir sos"
+   },
+   "lv": {
+    "nom": "veidot sabalansētu bļodu",
+    "accroche": "_katru dienu_ cita bļoda",
+    "colonne": [
+     "tā pati bāze, jaunas piedevas: pietiekami pārmaiņu interesei, pietiekami līdzsvara sātam",
+     "fotografēju bļodas ar lietotni calyra, lai redzētu olbaltumvielas, ogļhidrātus un taukus"
+    ],
+    "chute": "graudi, olbaltumvielas, divas krāsas, mērce"
+   },
+   "cs": {
+    "nom": "skládat vyváženou misku",
+    "accroche": "_každý den_ jiná miska",
+    "colonne": [
+     "stejný základ, nové přísady: dost změny, aby to bavilo, dost rovnováhy, aby to zasytilo",
+     "misky fotím v aplikaci calyra a vidím bílkoviny, sacharidy a tuky"
+    ],
+    "chute": "obilí, bílkovina, dvě barvy, jedna omáčka"
    }
   },
   {

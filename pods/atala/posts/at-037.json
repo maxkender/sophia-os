@@ -1,0 +1,431 @@
+{
+ "id": "at-037",
+ "style": "objets",
+ "type_bleo": "full_test",
+ "source": {
+  "url": "https://www.tiktok.com/@hannah.run5/photo/7702850679013952800",
+  "vues": 296100,
+  "publie_le": "2026-10-31",
+  "accroche": "courir l’hiver : / les do & don’ts"
+ },
+ "titre": {
+  "en": "running goals do and don’ts",
+  "fr": "objectifs running : les do & don’ts",
+  "de": "laufziele: die do & don’ts",
+  "it": "obiettivi di corsa: i do & don’ts",
+  "es-419": "metas de running: los do & don’ts",
+  "hu": "futócélok: a do & don’ts",
+  "ro": "obiective de alergare: do & don’ts",
+  "tr": "koşu hedefleri: do & don’ts",
+  "el": "στόχοι τρεξίματος: τα do & don’ts"
+ },
+ "legendes": {
+  "en": "#running #runninggoals #newyear #girlswhorun #runningtips",
+  "fr": "#courseapied #objectifs #running #conseil #girlswhorun",
+  "de": "#laufen #running #lauftipps #girlswhorun #läuferin",
+  "it": "#corsa #running #consiglirunning #girlswhorun #correre",
+  "es-419": "#correr #running #tipsderunning #girlswhorun #runner",
+  "hu": "#futás #running #futótippek #girlswhorun #futóedzés",
+  "ro": "#alergare #running #sfaturi #girlswhorun #alergat",
+  "tr": "#koşu #running #koşuipuçları #girlswhorun #koşucu",
+  "el": "#τρέξιμο #running #runningtips #girlswhorun #τρέχω"
+ },
+ "musique": {
+  "titre": "Housewife",
+  "url": "https://www.tiktok.com/music/housewife-7697010651306838068"
+ },
+ "notes": "Full test (accroche jamais faite chez nous : les objectifs de l'année), au format de leur tube (@hannah.run5, 296 k), style `objets`. Objets neufs : yaourt, assiette-vide, carnet ; couverture : coureuse-profil-2. Carte Calyra au milieu des « Do » de la slide 3 (la cuisine). Vignette Calyra : la carte calories et macros (libellés traduits) et le logo en pastille, légende sur les macros (AGENT.md, 01/12). Pas d'angle de placement (relevé du 02/12). Livré dans les 9 langues.",
+ "slides": [
+  {
+   "type": "couverture",
+   "image": "images/objets/coureuse-profil-2.png",
+   "en": {
+    "titre": "running goals\ndo and don’ts"
+   },
+   "fr": {
+    "titre": "objectifs running :\nles do & don’ts"
+   },
+   "de": {
+    "titre": "laufziele:\ndie do & don’ts"
+   },
+   "it": {
+    "titre": "obiettivi di corsa:\ni do & don’ts"
+   },
+   "es-419": {
+    "titre": "metas de running:\nlos do & don’ts"
+   },
+   "hu": {
+    "titre": "futócélok:\na do & don’ts"
+   },
+   "ro": {
+    "titre": "obiective de alergare:\ndo & don’ts"
+   },
+   "tr": {
+    "titre": "koşu hedefleri:\ndo & don’ts"
+   },
+   "el": {
+    "titre": "στόχοι τρεξίματος:\nτα do & don’ts"
+   }
+  },
+  {
+   "type": "dodont",
+   "do": [
+    "images/objets/medaille.png",
+    "images/objets/reveil.png",
+    "images/objets/carnet.png"
+   ],
+   "dont": [
+    "images/objets/chrono.png",
+    "images/objets/sac-sport.png"
+   ],
+   "en": {
+    "titre": "the goal",
+    "do": [
+     "one race\nto aim for",
+     "3 runs a week",
+     "a training log"
+    ],
+    "dont": [
+     "a pr every\nmonth",
+     "ten goals\nat once"
+    ]
+   },
+   "fr": {
+    "titre": "l’objectif",
+    "do": [
+     "une course\nà viser",
+     "3 sorties\npar semaine",
+     "un carnet\nde course"
+    ],
+    "dont": [
+     "un record\nchaque mois",
+     "dix objectifs\nd’un coup"
+    ]
+   },
+   "de": {
+    "titre": "das ziel",
+    "do": [
+     "ein rennen\nals ziel",
+     "3 läufe\npro woche",
+     "notizen zu\njedem lauf"
+    ],
+    "dont": [
+     "jeden monat\neine bestzeit",
+     "zehn ziele\nauf einmal"
+    ]
+   },
+   "it": {
+    "titre": "l’obiettivo",
+    "do": [
+     "una gara\nda puntare",
+     "3 corse\na settimana",
+     "un diario\ndi corsa"
+    ],
+    "dont": [
+     "un record\nogni mese",
+     "10 obiettivi\ninsieme"
+    ]
+   },
+   "es-419": {
+    "titre": "la meta",
+    "do": [
+     "una carrera\ncomo meta",
+     "3 salidas\npor semana",
+     "un diario\nde carreras"
+    ],
+    "dont": [
+     "un récord\ncada mes",
+     "diez metas\na la vez"
+    ]
+   },
+   "hu": {
+    "titre": "a cél",
+    "do": [
+     "egy verseny\ncélként",
+     "heti 3 futás",
+     "edzésnapló"
+    ],
+    "dont": [
+     "minden hónap\negy rekord",
+     "tíz cél\negyszerre"
+    ]
+   },
+   "ro": {
+    "titre": "obiectivul",
+    "do": [
+     "o cursă\nca țintă",
+     "3 alergări\npe săptămână",
+     "un jurnal\nde alergare"
+    ],
+    "dont": [
+     "un record\npe lună",
+     "zece obiective\ndeodată"
+    ]
+   },
+   "tr": {
+    "titre": "hedef",
+    "do": [
+     "hedef olarak\nbir yarış",
+     "haftada\n3 koşu",
+     "koşu günlüğü"
+    ],
+    "dont": [
+     "her ay\nyeni rekor",
+     "aynı anda\non hedef"
+    ]
+   },
+   "el": {
+    "titre": "ο στόχος",
+    "do": [
+     "ένας αγώνας\nγια στόχο",
+     "3 έξοδοι\nτη βδομάδα",
+     "ημερολόγιο\nπροπόνησης"
+    ],
+    "dont": [
+     "ρεκόρ\nκάθε μήνα",
+     "δέκα στόχοι\nμαζί"
+    ]
+   }
+  },
+  {
+   "type": "dodont",
+   "do": [
+    "images/objets/yaourt.png",
+    "calyra",
+    "images/objets/pates.png"
+   ],
+   "dont": [
+    "images/objets/assiette-vide.png",
+    "images/objets/canette.png"
+   ],
+   "en": {
+    "titre": "the kitchen",
+    "do": [
+     "protein at\nevery meal",
+     "your macros in\nthe calyra app",
+     "carbs on\nlong-run days"
+    ],
+    "dont": [
+     "eating less,\nrunning more",
+     "sugary sodas"
+    ]
+   },
+   "fr": {
+    "titre": "la cuisine",
+    "do": [
+     "des protéines\nà chaque repas",
+     "tes macros via\nl’appli calyra",
+     "des glucides\npour le long"
+    ],
+    "dont": [
+     "manger moins,\ncourir plus",
+     "les sodas"
+    ]
+   },
+   "de": {
+    "titre": "die küche",
+    "do": [
+     "eiweiß zu\njeder mahlzeit",
+     "makros in der\ncalyra-app",
+     "carbs vor\nlangen läufen"
+    ],
+    "dont": [
+     "weniger essen,\nmehr laufen",
+     "süße limo"
+    ]
+   },
+   "it": {
+    "titre": "la cucina",
+    "do": [
+     "proteine\na ogni pasto",
+     "i tuoi macro\nnell’app calyra",
+     "carbo prima\ndel lungo"
+    ],
+    "dont": [
+     "mangiare meno,\ncorrere di più",
+     "bibite dolci"
+    ]
+   },
+   "es-419": {
+    "titre": "la cocina",
+    "do": [
+     "proteína en\ncada comida",
+     "tus macros en\nla app calyra",
+     "carbohidratos\nen días largos"
+    ],
+    "dont": [
+     "comer menos,\ncorrer más",
+     "refrescos"
+    ]
+   },
+   "hu": {
+    "titre": "a konyha",
+    "do": [
+     "fehérje minden\nétkezésben",
+     "makrók a\ncalyra\nalkalmazásban",
+     "hosszú futás:\nszénhidrát"
+    ],
+    "dont": [
+     "kevesebb evés,\ntöbb futás",
+     "cukros üdítő"
+    ]
+   },
+   "ro": {
+    "titre": "bucătăria",
+    "do": [
+     "proteine\nla orice masă",
+     "macro-urile în\naplicația\ncalyra",
+     "carbohidrați\nîn zile lungi"
+    ],
+    "dont": [
+     "mănânci puțin,\nalergi mult",
+     "sucuri dulci"
+    ]
+   },
+   "tr": {
+    "titre": "mutfak",
+    "do": [
+     "her öğünde\nprotein",
+     "makrolar\ncalyra\nuygulamasında",
+     "uzun günlerde\nkarbonhidrat"
+    ],
+    "dont": [
+     "az ye,\nçok koş",
+     "şekerli içecek"
+    ]
+   },
+   "el": {
+    "titre": "η κουζίνα",
+    "do": [
+     "πρωτεΐνη\nσε κάθε γεύμα",
+     "τα macros σου\nστην εφαρμογή\ncalyra",
+     "υδατάνθρακες\nστις μεγάλες\nεξόδους"
+    ],
+    "dont": [
+     "τρως λίγο,\nτρέχεις πολύ",
+     "αναψυκτικά"
+    ]
+   }
+  },
+  {
+   "type": "dodont",
+   "do": [
+    "images/objets/chaussures.png",
+    "images/objets/montre.png",
+    "images/objets/tapis-yoga.png"
+   ],
+   "dont": [
+    "images/objets/bouillotte.png",
+    "images/objets/cone.png"
+   ],
+   "en": {
+    "titre": "the runs",
+    "do": [
+     "mostly\neasy runs",
+     "one faster day",
+     "a rest day"
+    ],
+    "dont": [
+     "running\nthrough pain",
+     "skipping\nthe warm-up"
+    ]
+   },
+   "fr": {
+    "titre": "les sorties",
+    "do": [
+     "surtout\ndu footing",
+     "une séance\nrapide",
+     "un jour\nde repos"
+    ],
+    "dont": [
+     "courir\nen ayant mal",
+     "zapper\nl’échauffement"
+    ]
+   },
+   "de": {
+    "titre": "die läufe",
+    "do": [
+     "meist\nlockere läufe",
+     "ein tempotag",
+     "ein ruhetag"
+    ],
+    "dont": [
+     "laufen\nmit schmerzen",
+     "kein aufwärmen"
+    ]
+   },
+   "it": {
+    "titre": "le corse",
+    "do": [
+     "quasi sempre\ncorse facili",
+     "ripetute\nuna volta",
+     "un giorno\ndi riposo"
+    ],
+    "dont": [
+     "correre\ncon dolore",
+     "niente\nriscaldamento"
+    ]
+   },
+   "es-419": {
+    "titre": "las salidas",
+    "do": [
+     "casi siempre\ntrote suave",
+     "un día\nmás rápido",
+     "un día\nde descanso"
+    ],
+    "dont": [
+     "correr\ncon dolor",
+     "no calentar"
+    ]
+   },
+   "hu": {
+    "titre": "a futások",
+    "do": [
+     "főleg\nkönnyű futás",
+     "heti egy\ngyorsabb nap",
+     "egy pihenőnap"
+    ],
+    "dont": [
+     "futni úgy,\nhogy fáj",
+     "nincs\nbemelegítés"
+    ]
+   },
+   "ro": {
+    "titre": "alergările",
+    "do": [
+     "mai ales\nritm ușor",
+     "o zi\nmai rapidă",
+     "o zi de pauză"
+    ],
+    "dont": [
+     "alergi\ncu dureri",
+     "fără încălzire"
+    ]
+   },
+   "tr": {
+    "titre": "koşular",
+    "do": [
+     "çoğunlukla\nkolay koşu",
+     "haftada bir\nhızlı gün",
+     "dinlenme günü"
+    ],
+    "dont": [
+     "ağrıyla koşmak",
+     "ısınma yok"
+    ]
+   },
+   "el": {
+    "titre": "οι έξοδοι",
+    "do": [
+     "κυρίως\nήρεμο τρέξιμο",
+     "μία πιο\nγρήγορη μέρα",
+     "μία μέρα\nξεκούραση"
+    ],
+    "dont": [
+     "τρέξιμο\nμε πόνο",
+     "χωρίς ζέσταμα"
+    ]
+   }
+  }
+ ]
+}

@@ -37,10 +37,10 @@
   "titre": "original sound",
   "url": "https://www.tiktok.com/music/original-sound-7695559841083427592"
  },
- "notes": "Full test (pas de post source) : « 10/10 hobbies for adhd brains that love nature », une accroche jamais faite chez nous, au format « 10/10 … if you have adhd » de @traceygreen589 (sa famille à 705 k, 532 k, 169 k). Couverture : une IRM neuve, propre à ce post (irm-033). Slide Atala sur une photo de course de la banque (83273675), slide Artura sur un tableau ou un musée de la banque (284f4005), cta A pour les deux. Les autres loisirs en Seedream.",
+ "notes": "Full test (pas de post source) : « 10/10 hobbies for adhd brains that love nature », une accroche jamais faite chez nous, au format « 10/10 … if you have adhd » de @traceygreen589 (sa famille à 705 k, 532 k, 169 k). Couverture : une IRM neuve, propre à ce post (irm-033). Slide Atala sur une photo de course de la banque (83273675), slide Artura sur un tableau ou un musée de la banque (284f4005), cta A pour les deux. Les autres loisirs en Seedream. · 01/12 : la slide Atala devient une slide Calyra (« eating more fruit », angle « manger plus sain, comprendre son assiette » d'Adrien, photo de repas de la banque, sans logo ni « pro tip »).",
  "banque": {
-  "images/banque/c-pont.jpg": "83273675-36e9-4161-b5f3-3b59b4faafde",
-  "images/banque/a-marbres.jpg": "284f4005-7f5d-49a7-aaec-8ffaaf30ee30"
+  "images/banque/a-marbres.jpg": "284f4005-7f5d-49a7-aaec-8ffaaf30ee30",
+  "images/banque/repas-033.jpg": "12b68e58-4519-461f-a78d-1a8777f54330"
  },
  "slides": [
   {
@@ -223,136 +223,136 @@
    }
   },
   {
-   "type": "atala",
-   "photo": "images/banque/c-pont.jpg",
+   "type": "calyra",
+   "photo": "images/banque/repas-033.jpg",
    "cadrage": {
-    "y": 0.75
+    "y": 0.5
    },
    "en": {
-    "nom": "running by the water",
-    "accroche": "new views _every step_",
+    "nom": "eating more fruit",
+    "accroche": "nature's _fast food_",
     "colonne": [
-     "running near a lake or river gives your eyes something new to follow the whole way",
-     "_pro tip_: i use atala, an ai running coach that plans my week around my goal"
+     "fruit is colorful, quick and full of fiber, and it's the easiest habit to add, not remove",
+     "the calyra app showed me how much fiber my fruit bowl actually brings"
     ],
-    "chute": "look for a loop around the nearest water"
-   },
-   "bg": {
-    "nom": "бягане край водата",
-    "accroche": "нова гледка на _всяка крачка_",
-    "colonne": [
-     "бягането край езеро или река дава на очите ти нещо ново по целия път",
-     "_съвет_: ползвам atala, ai треньор по бягане, който планира седмицата ми около целта ми"
-    ],
-    "chute": "потърси обиколка около най-близката вода"
-   },
-   "cs": {
-    "nom": "běh u vody",
-    "accroche": "nové výhledy _s každým krokem_",
-    "colonne": [
-     "běh u jezera nebo řeky dává očím po celou cestu něco nového ke sledování",
-     "_tip_: používám aplikaci atala, ai trenéra běhu, který mi plánuje týden podle mého cíle"
-    ],
-    "chute": "najdi okruh kolem nejbližší vody"
+    "chute": "keep a bowl washed and ready on the counter"
    },
    "de": {
-    "nom": "laufen am wasser",
-    "accroche": "neue aussicht bei _jedem schritt_",
+    "nom": "mehr obst essen",
+    "accroche": "das _fast food_ der natur",
     "colonne": [
-     "laufen an einem see oder fluss gibt deinen augen den ganzen weg über etwas neues",
-     "_pro tipp_: ich nutze atala, einen ki-laufcoach, der meine woche um mein ziel herum plant"
+     "obst ist bunt, schnell und voller ballaststoffe, die leichteste gewohnheit zum hinzufügen",
+     "die calyra-app hat mir gezeigt, wie viele ballaststoffe meine obstschale bringt"
     ],
-    "chute": "such eine runde ums nächste gewässer"
+    "chute": "eine gewaschene schale obst auf der theke"
    },
-   "el": {
-    "nom": "τρέξιμο δίπλα στο νερό",
-    "accroche": "_νέα θέα_ σε _κάθε βήμα_",
+   "bg": {
+    "nom": "да ядеш повече плодове",
+    "accroche": "_бързата храна_ на природата",
     "colonne": [
-     "το τρέξιμο δίπλα σε λίμνη ή ποτάμι δίνει στα μάτια κάτι νέο να ακολουθούν σε όλη τη διαδρομή",
-     "_μικρό tip_: χρησιμοποιώ το atala, έναν ai προπονητή τρεξίματος που οργανώνει την εβδομάδα μου γύρω από τον στόχο μου"
+     "плодовете са цветни, бързи и пълни с фибри, най-лесният навик за добавяне",
+     "приложението calyra ми показа колко фибри всъщност носи купата ми с плодове"
     ],
-    "chute": "βρες μια διαδρομή γύρω από το πιο κοντινό νερό"
-   },
-   "es-419": {
-    "nom": "correr junto al agua",
-    "accroche": "_vistas nuevas_ en _cada paso_",
-    "colonne": [
-     "correr cerca de un lago o un río le da a tus ojos algo nuevo que seguir todo el camino",
-     "_tip extra_: uso atala, un coach de running con ia que planea mi semana según mi meta"
-    ],
-    "chute": "busca una vuelta alrededor del agua más cercana"
-   },
-   "fr": {
-    "nom": "courir au bord de l'eau",
-    "accroche": "une _nouvelle vue_ à _chaque pas_",
-    "colonne": [
-     "courir près d'un lac ou d'une rivière donne à tes yeux du nouveau à suivre tout du long",
-     "_petite astuce_: j'utilise atala, un coach de course par ia qui planifie ma semaine selon mon objectif"
-    ],
-    "chute": "cherche une boucle autour de l'eau la plus proche"
-   },
-   "hu": {
-    "nom": "futás a víz mellett",
-    "accroche": "új kilátás _minden lépésnél_",
-    "colonne": [
-     "egy tó vagy folyó melletti futás végig ad valami újat a szemednek",
-     "_pro tip_: az atala appot használom, egy ai futóedzőt, ami a célomhoz igazítja a hetemet"
-    ],
-    "chute": "keress egy kört a legközelebbi víz körül"
-   },
-   "it": {
-    "nom": "correre vicino all'acqua",
-    "accroche": "_viste nuove_ a _ogni passo_",
-    "colonne": [
-     "correre vicino a un lago o un fiume dà agli occhi qualcosa di nuovo da seguire per tutto il giro",
-     "_piccolo consiglio_: uso atala, un coach di corsa con l'ia che organizza la mia settimana intorno al mio obiettivo"
-    ],
-    "chute": "cerca un giro intorno all'acqua più vicina"
-   },
-   "lv": {
-    "nom": "skriešana gar ūdeni",
-    "accroche": "jauni skati _ar katru soli_",
-    "colonne": [
-     "skriešana pie ezera vai upes dod acīm kaut ko jaunu, kam sekot visu ceļu",
-     "_padoms_: es izmantoju lietotni atala, mākslīgā intelekta skriešanas treneri, kas plāno manu nedēļu pēc mana mērķa"
-    ],
-    "chute": "atrodi apli ap tuvāko ūdeni"
-   },
-   "pt-BR": {
-    "nom": "correr perto da água",
-    "accroche": "vista nova _a cada passo_",
-    "colonne": [
-     "correr perto de um lago ou rio dá aos olhos algo novo o caminho todo",
-     "_dica_: eu uso o atala, um coach de corrida com ia que planeja minha semana em torno do meu objetivo"
-    ],
-    "chute": "ache uma volta em torno da água mais perto"
+    "chute": "дръж измита купа плодове на плота"
    },
    "ro": {
-    "nom": "alergat pe lângă apă",
-    "accroche": "priveliști noi la _fiecare pas_",
+    "nom": "să mănânci mai multe fructe",
+    "accroche": "_fast food-ul_ naturii",
     "colonne": [
-     "alergarea pe lângă un lac sau un râu îi dă ochilor ceva nou de urmărit tot drumul",
-     "_sfat_: folosesc aplicația atala, un antrenor de alergare cu ai care îmi planifică săptămâna după obiectivul meu"
+     "fructele sunt colorate, rapide și pline de fibre, cel mai ușor obicei de adăugat",
+     "aplicația calyra mi-a arătat câte fibre aduce de fapt bolul meu cu fructe"
     ],
-    "chute": "caută o tură în jurul celei mai apropiate ape"
+    "chute": "ține un bol cu fructe spălate pe blat"
+   },
+   "hu": {
+    "nom": "több gyümölcs",
+    "accroche": "a természet _gyorsétterme_",
+    "colonne": [
+     "a gyümölcs színes, gyors és rostos, és ezt a szokást hozzáadni a legkönnyebb",
+     "a calyra alkalmazás megmutatta, mennyi rostot ad valójában a gyümölcsös tálam"
+    ],
+    "chute": "tarts egy tál megmosott gyümölcsöt a pulton"
    },
    "sr": {
-    "nom": "trčanje pored vode",
-    "accroche": "novi pogled _na svakom koraku_",
+    "nom": "više voća",
+    "accroche": "_brza hrana_ prirode",
     "colonne": [
-     "trčanje pored jezera ili reke daje očima nešto novo celim putem",
-     "_pro tip_: koristim aplikaciju atala, ai trenera za trčanje koji mi planira nedelju prema cilju"
+     "voće je šareno, brzo i puno vlakana, i to je najlakša navika za dodati",
+     "aplikacija calyra mi je pokazala koliko vlakana stvarno daje moja činija voća"
     ],
-    "chute": "nađi krug oko najbliže vode"
+    "chute": "drži činiju opranog voća na pultu"
+   },
+   "pt-BR": {
+    "nom": "comer mais fruta",
+    "accroche": "o _fast food_ da natureza",
+    "colonne": [
+     "fruta é colorida, rápida e cheia de fibra, e é o hábito mais fácil de acrescentar",
+     "o app calyra me mostrou quanta fibra minha tigela de frutas realmente tem"
+    ],
+    "chute": "deixe uma tigela de fruta lavada no balcão"
+   },
+   "fr": {
+    "nom": "manger plus de fruits",
+    "accroche": "le _fast-food_ de la nature",
+    "colonne": [
+     "les fruits sont colorés, rapides et pleins de fibres, et c'est l'habitude la plus simple à ajouter",
+     "l'appli calyra m'a montré combien de fibres apporte vraiment mon bol de fruits"
+    ],
+    "chute": "un bol lavé et prêt sur le plan de travail"
+   },
+   "it": {
+    "nom": "mangiare più frutta",
+    "accroche": "il _fast food_ della natura",
+    "colonne": [
+     "la frutta è colorata, veloce e piena di fibre, ed è l'abitudine più facile da aggiungere",
+     "l'app calyra mi ha mostrato quante fibre porta davvero la mia ciotola di frutta"
+    ],
+    "chute": "tieni una ciotola lavata e pronta sul piano"
+   },
+   "es-419": {
+    "nom": "comer más fruta",
+    "accroche": "la _comida rápida_ de la naturaleza",
+    "colonne": [
+     "la fruta es colorida, rápida y llena de fibra, y es el hábito más fácil de sumar",
+     "la app calyra me mostró cuánta fibra aporta de verdad mi bowl de fruta"
+    ],
+    "chute": "ten un bowl lavado y listo en la cocina"
+   },
+   "el": {
+    "nom": "να τρως πιο πολλά φρούτα",
+    "accroche": "το _fast food_ της φύσης",
+    "colonne": [
+     "τα φρούτα είναι πολύχρωμα, γρήγορα και γεμάτα ίνες, η πιο εύκολη συνήθεια να προσθέσεις",
+     "η εφαρμογή calyra μου έδειξε πόσες ίνες δίνει στ' αλήθεια το μπολ με φρούτα"
+    ],
+    "chute": "ένα μπολ πλυμένο κι έτοιμο στον πάγκο"
    },
    "tr": {
-    "nom": "su kenarında koşu",
-    "accroche": "_her adımda_ yeni manzaralar",
+    "nom": "daha çok meyve yemek",
+    "accroche": "doğanın _hazır yemeği_",
     "colonne": [
-     "göl ya da nehir kenarında koşmak gözlerine yol boyunca takip edecek yeni bir şey verir",
-     "_ipucu_: atala uygulamasını kullanıyorum, haftamı hedefime göre planlayan bir yapay zeka koşu koçu"
+     "meyve renkli, hızlı ve lif dolu, bırakılan değil eklenen en kolay alışkanlık",
+     "calyra uygulaması meyve kasemin gerçekte ne kadar lif verdiğini gösterdi"
     ],
-    "chute": "en yakın suyun etrafında bir tur bul"
+    "chute": "tezgahta yıkanmış, hazır bir kase tut"
+   },
+   "lv": {
+    "nom": "ēst vairāk augļu",
+    "accroche": "dabas _ātrā uzkoda_",
+    "colonne": [
+     "augļi ir krāsaini, ātri un pilni ar šķiedrvielām, vieglākais ieradums, ko pievienot",
+     "lietotne calyra parādīja, cik šķiedrvielu mana augļu bļoda tiešām dod"
+    ],
+    "chute": "turi nomazgātu bļodu gatavu uz letes"
+   },
+   "cs": {
+    "nom": "jíst víc ovoce",
+    "accroche": "_rychlé jídlo_ od přírody",
+    "colonne": [
+     "ovoce je barevné, rychlé a plné vlákniny, nejsnazší zvyk, který přidáš, ne odebereš",
+     "aplikace calyra mi ukázala, kolik vlákniny moje miska ovoce opravdu má"
+    ],
+    "chute": "měj na lince umytou misku připravenou"
    }
   },
   {

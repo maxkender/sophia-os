@@ -6,6 +6,8 @@
 import { assert, assertEquals } from "jsr:@std/assert@1";
 
 import {
+  clePromptAppli,
+  modelePourAppli,
   AGE_ABANDON_MIN,
   blocsSlack,
   canalInutilisable,
@@ -258,4 +260,12 @@ Deno.test("canalInutilisable : un droit manquant n'éteint pas une région qui p
   assert(!canalInutilisable("missing_scope:groups:read"));
   assert(!canalInutilisable("ratelimited"));
   assert(!canalInutilisable("invalid_auth"));
+});
+
+Deno.test("1/12 : une appli avec son propre prompt le prend, les autres gardent le commun", () => {
+  const parCle = new Map([["comment_master_artura", "ARTURA {{appli}}"], ["comment_master_vide", "  "]]);
+  assertEquals(clePromptAppli("Artura"), "comment_master_artura");
+  assertEquals(modelePourAppli("Artura", "COMMUN", parCle), "ARTURA {{appli}}");
+  assertEquals(modelePourAppli("Sophia", "COMMUN", parCle), "COMMUN");
+  assertEquals(modelePourAppli("vide", "COMMUN", parCle), "COMMUN");
 });

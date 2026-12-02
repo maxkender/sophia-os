@@ -37,10 +37,10 @@
   "titre": "original sound",
   "url": "https://www.tiktok.com/music/original-sound-7695559841083427592"
  },
- "notes": "Full test (pas de post source) : « 5 ways to rest your brain that aren't your phone », une accroche jamais faite chez nous, au ton de @traceygreen589 (ses listes de 5). Couverture : une IRM neuve (irm-040). Slide Atala sur une photo de course de la banque (973ddf93), slide Artura sur un tableau ou un musée de la banque (b06d0765), cta A pour les deux. Les autres en Seedream.",
+ "notes": "Full test (pas de post source) : « 5 ways to rest your brain that aren't your phone », une accroche jamais faite chez nous, au ton de @traceygreen589 (ses listes de 5). Couverture : une IRM neuve (irm-040). Slide Atala sur une photo de course de la banque (973ddf93), slide Artura sur un tableau ou un musée de la banque (b06d0765), cta A pour les deux. Les autres en Seedream. · 01/12 : la slide Atala devient une slide Calyra (« eating without a screen », angle « manger plus sain, comprendre son assiette » d'Adrien, photo de repas de la banque, sans logo ni « pro tip »).",
  "banque": {
-  "images/banque/c-quai.jpg": "973ddf93-77bf-4c34-a02e-cc99ce750bb2",
-  "images/banque/a-trone-or.jpg": "b06d0765-fc1a-45ac-88e7-8048b7206895"
+  "images/banque/a-trone-or.jpg": "b06d0765-fc1a-45ac-88e7-8048b7206895",
+  "images/banque/repas-040.jpg": "1816d600-c0d9-4736-a365-92c16eb94953"
  },
  "slides": [
   {
@@ -223,136 +223,136 @@
    }
   },
   {
-   "type": "atala",
-   "photo": "images/banque/c-quai.jpg",
+   "type": "calyra",
+   "photo": "images/banque/repas-040.jpg",
    "cadrage": {
-    "y": 0.6
+    "y": 0.5
    },
    "en": {
-    "nom": "an easy run by the water",
-    "accroche": "slow legs, _quiet head_",
+    "nom": "eating without a screen",
+    "accroche": "just you and _your bowl_",
     "colonne": [
-     "an easy run lets your thoughts settle without any input, and a plan keeps it easy",
-     "_pro tip_: i use atala, an ai running coach that plans my week around my goal"
+     "a meal with no input is ten minutes of rest, and you notice when you're actually full",
+     "i snap my bowl with the calyra app, then the phone goes in another room"
     ],
-    "chute": "run slow enough to breathe through your nose"
-   },
-   "bg": {
-    "nom": "леко бягане край водата",
-    "accroche": "леки крака, _тиха глава_",
-    "colonne": [
-     "лекото бягане оставя мислите да се успокоят без никакъв шум, а планът го държи леко",
-     "_съвет_: ползвам atala, ai треньор по бягане, който планира седмицата ми около целта ми"
-    ],
-    "chute": "бягай толкова бавно, че да дишаш през носа"
-   },
-   "cs": {
-    "nom": "lehký běh u vody",
-    "accroche": "pomalé nohy, _klidná hlava_",
-    "colonne": [
-     "lehký běh nechá myšlenky usadit bez jakýchkoli podnětů a plán ho udrží lehký",
-     "_tip_: používám aplikaci atala, ai trenéra běhu, který plánuje můj týden podle mého cíle"
-    ],
-    "chute": "běž tak pomalu, abys dýchal nosem"
+    "chute": "eat slowly, notice the taste"
    },
    "de": {
-    "nom": "ein lockerer lauf am wasser",
-    "accroche": "lockere beine, _ruhiger kopf_",
+    "nom": "essen ohne bildschirm",
+    "accroche": "nur du und _deine schüssel_",
     "colonne": [
-     "ein lockerer lauf lässt die gedanken ohne input zur ruhe kommen, und ein plan hält ihn locker",
-     "_pro tipp_: ich nutze atala, einen ki-laufcoach, der meine woche um mein ziel herum plant"
+     "eine mahlzeit ohne input sind zehn minuten ruhe, und du merkst, wann du satt bist",
+     "ich fotografiere meine schüssel mit der calyra-app, dann kommt das handy ins andere zimmer"
     ],
-    "chute": "lauf so langsam, dass du durch die nase atmest"
+    "chute": "langsam essen, den geschmack merken"
    },
-   "el": {
-    "nom": "χαλαρό τρέξιμο δίπλα στο νερό",
-    "accroche": "αργά πόδια, _ήσυχο μυαλό_",
+   "bg": {
+    "nom": "да ядеш без екран",
+    "accroche": "само ти и _купата ти_",
     "colonne": [
-     "ένα χαλαρό τρέξιμο αφήνει τις σκέψεις να ηρεμήσουν, και ένα πλάνο το κρατά χαλαρό",
-     "_μικρό tip_: χρησιμοποιώ το atala, έναν ai προπονητή τρεξίματος που οργανώνει την εβδομάδα μου γύρω από τον στόχο μου"
+     "храненето без входящ шум е десет минути почивка и усещаш кога наистина си сит",
+     "снимам купата си с приложението calyra, после телефонът отива в другата стая"
     ],
-    "chute": "τρέξε τόσο αργά που να αναπνέεις από τη μύτη"
-   },
-   "es-419": {
-    "nom": "un trote suave junto al agua",
-    "accroche": "piernas lentas, _cabeza tranquila_",
-    "colonne": [
-     "una carrera suave deja que tus pensamientos se acomoden sin nada de input, y un plan la mantiene suave",
-     "_tip extra_: uso atala, un coach de running con ia que planea mi semana según mi meta"
-    ],
-    "chute": "corre tan lento que respires por la nariz"
-   },
-   "fr": {
-    "nom": "un footing au bord de l'eau",
-    "accroche": "jambes lentes, _tête calme_",
-    "colonne": [
-     "une course facile laisse tes pensées se poser sans rien recevoir, et un plan la garde facile",
-     "_petite astuce_: j'utilise atala, un coach de course par ia qui planifie ma semaine selon mon objectif"
-    ],
-    "chute": "cours assez lentement pour respirer par le nez"
-   },
-   "hu": {
-    "nom": "könnyű futás a víz mellett",
-    "accroche": "lassú láb, _csendes fej_",
-    "colonne": [
-     "egy könnyű futás alatt a gondolataid lecsillapodnak minden inger nélkül, és egy terv könnyen tartja",
-     "_pro tip_: az atala appot használom, egy ai futóedzőt, ami a célomhoz igazítja a hetemet"
-    ],
-    "chute": "fuss olyan lassan, hogy orron át tudj lélegezni"
-   },
-   "it": {
-    "nom": "una corsa facile sull'acqua",
-    "accroche": "gambe lente, _testa tranquilla_",
-    "colonne": [
-     "una corsa facile lascia sistemare i pensieri senza nessun input, e un piano la tiene facile",
-     "_piccolo consiglio_: uso atala, un coach di corsa con l'ia che organizza la mia settimana intorno al mio obiettivo"
-    ],
-    "chute": "corri piano da respirare col naso"
-   },
-   "lv": {
-    "nom": "viegls skrējiens gar ūdeni",
-    "accroche": "lēnas kājas, _klusa galva_",
-    "colonne": [
-     "viegls skrējiens ļauj domām nostāties bez jebkādas plūsmas, un plāns to notur vieglu",
-     "_padoms_: es izmantoju lietotni atala, mākslīgā intelekta skriešanas treneri, kas plāno manu nedēļu pēc mana mērķa"
-    ],
-    "chute": "skrien tik lēni, lai elpotu caur degunu"
-   },
-   "pt-BR": {
-    "nom": "uma corrida leve perto da água",
-    "accroche": "pernas lentas, _cabeça quieta_",
-    "colonne": [
-     "uma corrida leve deixa os pensamentos assentarem sem nenhum estímulo, e um plano mantém tudo leve",
-     "_dica_: eu uso o atala, um treinador de corrida com ia que planeja minha semana em torno do meu objetivo"
-    ],
-    "chute": "corra devagar o bastante pra respirar pelo nariz"
+    "chute": "яж бавно, усети вкуса"
    },
    "ro": {
-    "nom": "o alergare ușoară lângă apă",
-    "accroche": "picioare ușoare, _minte liniștită_",
+    "nom": "să mănânci fără ecran",
+    "accroche": "doar tu și _bolul tău_",
     "colonne": [
-     "o alergare ușoară lasă gândurile să se așeze fără niciun input, iar un plan o ține ușoară",
-     "_sfat_: folosesc aplicația atala, un antrenor de alergare cu ai care îmi planifică săptămâna după obiectivul meu"
+     "o masă fără input înseamnă zece minute de odihnă și simți când ești cu adevărat sătul",
+     "îmi fotografiez bolul cu aplicația calyra, apoi telefonul merge în altă cameră"
     ],
-    "chute": "aleargă destul de încet cât să respiri pe nas"
+    "chute": "mănâncă încet, simte gustul"
+   },
+   "hu": {
+    "nom": "evés képernyő nélkül",
+    "accroche": "csak te és _a tálad_",
+    "colonne": [
+     "egy étkezés inger nélkül tíz perc pihenés, és észreveszed, mikor laktál jól",
+     "a calyra alkalmazással lefotózom a tálam, aztán a telefon megy a másik szobába"
+    ],
+    "chute": "egyél lassan, figyeld az ízeket"
    },
    "sr": {
-    "nom": "lagano trčanje pored vode",
-    "accroche": "spore noge, _mirna glava_",
+    "nom": "jelo bez ekrana",
+    "accroche": "samo ti i _tvoja činija_",
     "colonne": [
-     "lagano trčanje pušta misli da se slegnu bez ikakvog unosa, a plan ga drži laganim",
-     "_pro tip_: koristim aplikaciju atala, ai trenera za trčanje koji mi planira nedelju prema cilju"
+     "obrok bez sadržaja je deset minuta odmora, i primetiš kad si stvarno sit",
+     "slikam činiju aplikacijom calyra, pa telefon ide u drugu sobu"
     ],
-    "chute": "trči dovoljno sporo da dišeš na nos"
+    "chute": "jedi polako, primeti ukus"
+   },
+   "pt-BR": {
+    "nom": "comer sem tela",
+    "accroche": "só você e _sua tigela_",
+    "colonne": [
+     "uma refeição sem estímulo são dez minutos de descanso, e você percebe quando está satisfeito",
+     "fotografo a tigela com o app calyra e o celular vai pra outro cômodo"
+    ],
+    "chute": "coma devagar, sinta o sabor"
+   },
+   "fr": {
+    "nom": "manger sans écran",
+    "accroche": "juste toi et _ton bol_",
+    "colonne": [
+     "un repas sans rien à côté, c'est dix minutes de repos, et tu sens quand tu n'as plus faim",
+     "je prends mon bol avec l'appli calyra, puis le téléphone part dans l'autre pièce"
+    ],
+    "chute": "mange lentement, sens le goût"
+   },
+   "it": {
+    "nom": "mangiare senza schermi",
+    "accroche": "solo tu e _la tua_ ciotola",
+    "colonne": [
+     "un pasto senza stimoli sono dieci minuti di riposo, e senti quando sei davvero sazia",
+     "fotografo la ciotola con l'app calyra, poi il telefono va in un'altra stanza"
+    ],
+    "chute": "mangia piano, senti il gusto"
+   },
+   "es-419": {
+    "nom": "comer sin pantalla",
+    "accroche": "solo tú y _tu bowl_",
+    "colonne": [
+     "una comida sin estímulos son diez minutos de descanso, y notas cuando de verdad estás llena",
+     "fotografío mi bowl con la app calyra y el celular se va a otro cuarto"
+    ],
+    "chute": "come despacio, siente el sabor"
+   },
+   "el": {
+    "nom": "φαγητό χωρίς οθόνη",
+    "accroche": "μόνο εσύ και _το μπολ_ σου",
+    "colonne": [
+     "ένα γεύμα χωρίς ερεθίσματα είναι δέκα λεπτά ξεκούρασης, και νιώθεις πότε χόρτασες",
+     "φωτογραφίζω το μπολ με την εφαρμογή calyra και το κινητό πάει σε άλλο δωμάτιο"
+    ],
+    "chute": "φάε αργά, νιώσε τη γεύση"
    },
    "tr": {
-    "nom": "su kenarında rahat bir koşu",
-    "accroche": "yavaş bacaklar, _sakin kafa_",
+    "nom": "ekransız yemek",
+    "accroche": "sadece sen ve _kasen_",
     "colonne": [
-     "rahat bir koşu düşüncelerin hiçbir girdi olmadan yatışmasını sağlar, bir plan da onu rahat tutar",
-     "_ipucu_: atala uygulamasını kullanıyorum, haftamı hedefime göre planlayan bir yapay zeka koşu koçu"
+     "girdisiz bir öğün on dakikalık dinlenmedir, gerçekten doyduğunu da fark edersin",
+     "kasemi calyra uygulamasıyla çekiyorum, sonra telefon başka odaya gidiyor"
     ],
-    "chute": "burnundan nefes alabileceğin kadar yavaş koş"
+    "chute": "yavaş ye, tadını fark et"
+   },
+   "lv": {
+    "nom": "ēst bez ekrāna",
+    "accroche": "tikai tu un _tava bļoda_",
+    "colonne": [
+     "maltīte bez ievades ir desmit minūtes atpūtas, un tu pamani, kad tiešām esi paēdis",
+     "nofotografēju bļodu ar lietotni calyra, tad telefons aiziet uz citu istabu"
+    ],
+    "chute": "ēd lēnām, pamani garšu"
+   },
+   "cs": {
+    "nom": "jíst bez obrazovky",
+    "accroche": "jen ty a _tvoje miska_",
+    "colonne": [
+     "jídlo bez vjemů je deset minut odpočinku a poznáš, kdy máš opravdu dost",
+     "misku vyfotím v aplikaci calyra a telefon jde do jiného pokoje"
+    ],
+    "chute": "jez pomalu, vnímej chuť"
    }
   },
   {

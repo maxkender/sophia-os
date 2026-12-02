@@ -679,7 +679,9 @@ export async function rendreSlide(post: Post, s: Slide, langue: string): Promise
     if (typeof texte !== "string" || !texte.trim()) throw new Error(`${ou} : texte manquant pour la zone ${z.id}`);
     const st = STYLE[z.type];
     if (st.casse === "majuscules") texte = texte.toLocaleUpperCase(langue);
-    const r = ajuste(ctx, st, texte, z.taille ?? st.taille, l, h, `${ou} ${z.id}`);
+    // (Dans une pastille, le texte garde une marge de 5 % de chaque côté : il ne touche jamais le pinceau.)
+    const marge = z.type === "pilule" ? l * 0.05 : 0;
+    const r = ajuste(ctx, st, texte, z.taille ?? st.taille, l - 2 * marge, h, `${ou} ${z.id}`);
     police(ctx, st.police, r.taille, st.espace);
     const pasL = r.taille * st.pas;
     const bloc = (r.lignes.length - 1) * pasL + r.taille * 0.95;

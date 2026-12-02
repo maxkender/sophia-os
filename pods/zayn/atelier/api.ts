@@ -10,12 +10,12 @@ export const APPLICATION = { slug: "calyra", id: "00000000-0000-4000-8000-000000
 /**
  * Les langues livrées : les 7 du palier 1 (`pods/LANCEMENT.md`), ouvertes par
  * l'OS à la création du podz (02/12) : l'anglais (sa langue), puis les plus
- * recrutées sur 28 jours. Traduites à la main ; zy-001 prêt dans les sept.
+ * recrutées sur 28 jours. Traduites à la main ; zn-001 prêt dans les sept.
  * Déclarée à l'OS à chaque `npm run boite` (0654) : une langue ajoutée ici
  * s'OUVRE pour le label (0781) ; ne l'ajoute qu'une fois prête (pods/ROUTINE.md §5.6).
  * Au palier 2 (14 langues), l'OS en ouvre 7 de plus : `npm run boite` les montre « à PRÉPARER ».
  */
-export const LANGUES = ["en", "hu", "sr", "it", "ro", "pt-BR", "tr"] as const;
+export const LANGUES = ["en", "hu", "sr", "it", "pt-BR", "ro", "tr"] as const;
 /** La langue du deck de base déposé (l'OS l'exige dans `decks`). */
 export const LANGUE_SOURCE = "en";
 

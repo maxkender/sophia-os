@@ -1,0 +1,732 @@
+{
+ "id": "bmc-008",
+ "type_bleo": "full_test",
+ "source": {
+  "url": "https://www.tiktok.com/@thebiomechanic/photo/7695757365949287702",
+  "vues": 83700,
+  "publie_le": "2026-10-12",
+  "accroche": "Hobbies Tierlist For Optimal Health (Science based)"
+ },
+ "titre": {
+  "en": "hobbies ranked for optimal health",
+  "it": "tierlist degli hobby per una salute ottimale",
+  "hu": "hobbi tierlist az optimális egészségért",
+  "sr": "tierlista hobija za optimalno zdravlje",
+  "ro": "hobby-uri clasate pentru o sănătate optimă",
+  "de": "hobbys im ranking für optimale gesundheit",
+  "tr": "optimal sağlık için hobiler sıralaması"
+ },
+ "legendes": {
+  "en": "your hobby says a lot about your health 🎨 #hobbies #health #biohacking #running #wellness",
+  "it": "il tuo hobby dice molto della tua salute 🎨 #hobby #salute #benessere #corsa #biohacking",
+  "hu": "a hobbid sokat elárul az egészségedről 🎨 #hobbi #egészség #biohacking #futás #wellness",
+  "sr": "tvoj hobi govori mnogo o tvom zdravlju 🎨 #hobi #zdravlje #biohacking #trčanje #wellness",
+  "ro": "hobby-ul tău spune multe despre sănătatea ta 🎨 #hobbyuri #sănătate #biohacking #alergare #wellness",
+  "de": "dein hobby sagt viel über deine gesundheit 🎨 #hobbys #gesundheit #biohacking #laufen #wellness",
+  "tr": "hobin sağlığın hakkında çok şey söyler 🎨 #hobiler #sağlık #biohacking #koşu #wellness"
+ },
+ "musique": {
+  "titre": "Becha (Sped Up)",
+  "url": "https://www.tiktok.com/music/Becha-Sped-Up-7680166793501575185"
+ },
+ "banque": {
+  "images/banque/hb-series.jpg": "4246183e-0a6a-4371-b049-179102fce14f",
+  "images/banque/hb-jeux.jpg": "04eb6e88-a9ba-4e53-924b-a6e195724a2d",
+  "images/banque/hb-echecs.jpg": "348fc5cc-d0a4-4f23-9340-e3bb5f146305",
+  "images/banque/hb-cuisine.jpg": "c623247f-4f19-4061-ae80-72fe187258cc",
+  "images/banque/hb-piano.jpg": "145c5ea0-e577-4b8c-b79e-9a1c1e93a4bb",
+  "images/banque/hb-danse.jpg": "560fdf0e-0b91-4c39-9938-d535e849a963",
+  "images/banque/hb-yoga.jpg": "3045b2c7-6abc-4647-9f2e-0d66379fa079",
+  "images/banque/hb-escalade.jpg": "56e57c32-1b4b-4474-86b0-2c278b7c53fe",
+  "images/banque/hb-rando.jpg": "ba46a9b6-5965-48ee-9d98-687813547ab8",
+  "images/banque/cy-008.jpg": "55e23e16-2aa4-45cb-92ef-92595c277de9"
+ },
+ "notes": "Full test du 24/11 : « Hobbies Tierlist For Optimal Health (Science based) », sa famille à 84 k (12/10) ; éléments à nous. Croquis de couverture neuf (loisirs.jpg, Seedream). 11 slides (lui en fait 13 : un tier de moins ici). Slide Atala (10) : le premier S tier « Running » (la course en S, comme le veut l'AGENT.md pour les loisirs), une coureuse de la banque et le logo d'Atala. Texte selon placement_atala : voix TOUCHE PERSO (hook de 6 mots), un seul argument : l'allure affichée à côté de celle prévue ; version « cta H' ». Faits : sédentarité devant les écrans ; écrans et jeux tard le soir et sommeil (Hale & Guan, Sleep Med Rev 2015) ; échecs et fonctions exécutives ; cuisiner chez soi et qualité de l'alimentation (Wolfson & Bleich 2015) ; apprentissage musical et fonctions cognitives ; course à pied et santé cardiovasculaire (Lee et al. 2017) ; nature et santé (White et al. 2019). Rien de médical. | 01/12 : Atala remplacée par Calyra ; redéposé comme post neuf bmc-008 (le bm-008 validé servait Atala, qui est en pause), sans logo à la demande d'Adrien (ordre d'Adrien, migration 0899, pods/CALYRA.md) : la slide 10 devient l'élément Calyra « Meal Prepping » au même tier, une photo de repas de la banque et le logo de Calyra ; le reste du post est inchangé. Chiffres de repas donnés comme estimations, jamais garantis. Titre anglais changé de « hobbies tierlist for optimal health » en « hobbies ranked for optimal health » : BLEO refuse une accroche déjà dans le label.",
+ "slides": [
+  {
+   "type": "couverture",
+   "icone": "images/dessins/tete.png",
+   "dessin": "images/dessins/loisirs.jpg",
+   "en": {
+    "lignes": [
+     "Hobbies Tierlist",
+     "For *Optimal* Health"
+    ],
+    "note": "(Science based)"
+   },
+   "it": {
+    "lignes": [
+     "Tierlist degli Hobby",
+     "Salute *Ottimale*"
+    ],
+    "note": "(Basata sulla scienza)"
+   },
+   "hu": {
+    "lignes": [
+     "Hobbi Tierlist",
+     "*Optimális* Egészség"
+    ],
+    "note": "(Tudományosan megalapozva)"
+   },
+   "sr": {
+    "lignes": [
+     "Tierlista Hobija",
+     "*Optimalno* Zdravlje"
+    ],
+    "note": "(Naučno zasnovano)"
+   },
+   "ro": {
+    "lignes": [
+     "Tierlist Hobby-uri",
+     "Sănătate *Optimă*"
+    ],
+    "note": "(Bazat pe știință)"
+   },
+   "de": {
+    "lignes": [
+     "Hobby Tierlist",
+     "*Optimal* Gesund"
+    ],
+    "note": "(Wissenschaftlich belegt)"
+   },
+   "tr": {
+    "lignes": [
+     "Hobi Tier Listesi",
+     "*Optimal* Sağlık"
+    ],
+    "note": "(Bilime dayalı)"
+   }
+  },
+  {
+   "type": "tier",
+   "photo": "images/banque/hb-series.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "tier": "F",
+    "nom": "Binge-Watching Series",
+    "paragraphes": [
+     "Hours on the sofa, autoplay on, and the next episode always starts before you decide to stop.",
+     "Fun to relax. As a main hobby, it's sitting all evening."
+    ]
+   },
+   "it": {
+    "tier": "F",
+    "nom": "Maratone di Serie TV",
+    "paragraphes": [
+     "Ore sul divano, autoplay acceso, e l'episodio dopo parte sempre prima che tu decida di smettere.",
+     "Bello per rilassarsi. Come hobby principale, vuol dire stare seduto tutte le sere."
+    ]
+   },
+   "hu": {
+    "tier": "F",
+    "nom": "Sorozatdarálás",
+    "paragraphes": [
+     "Órák a kanapén, bekapcsolt automatikus lejátszással, és a következő rész mindig elindul, mielőtt abbahagynád.",
+     "Lazításnak jó. Fő hobbiként minden este ülést jelent."
+    ]
+   },
+   "sr": {
+    "tier": "F",
+    "nom": "Gledanje Serija u Komadu",
+    "paragraphes": [
+     "Sati na kauču, automatsko puštanje uključeno, i sledeća epizoda uvek krene pre nego što odlučiš da staneš.",
+     "Lepo za opuštanje. Kao glavni hobi, to je sedenje svako veče."
+    ]
+   },
+   "ro": {
+    "tier": "F",
+    "nom": "Maraton de Seriale",
+    "paragraphes": [
+     "Ore pe canapea, autoplay pornit, iar episodul următor începe mereu înainte să decizi să te oprești.",
+     "Distractiv ca relaxare. Ca hobby principal, e stat jos toată seara."
+    ]
+   },
+   "de": {
+    "tier": "F",
+    "nom": "Serien-Marathon",
+    "paragraphes": [
+     "Stunden auf dem Sofa, Autoplay an, und die nächste Folge startet immer, bevor du aufhören willst.",
+     "Schön zum Entspannen. Als Haupthobby ist es den ganzen Abend sitzen."
+    ]
+   },
+   "tr": {
+    "tier": "F",
+    "nom": "Dizi Maratonu",
+    "paragraphes": [
+     "Kanepede saatler, otomatik oynatma açık ve sen durmaya karar vermeden sonraki bölüm hep başlıyor.",
+     "Rahatlamak için eğlenceli. Ana hobi olarak, bütün akşam oturmak demek."
+    ]
+   }
+  },
+  {
+   "type": "tier",
+   "photo": "images/banque/hb-jeux.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "tier": "F",
+    "nom": "Gaming Until 3 AM",
+    "paragraphes": [
+     "Bright screens and adrenaline late at night keep your brain wired long after you put the controller down.",
+     "The game isn't the problem. The lost sleep is."
+    ]
+   },
+   "it": {
+    "tier": "F",
+    "nom": "Videogiochi Fino alle 3",
+    "paragraphes": [
+     "Schermi luminosi e adrenalina a tarda notte tengono il cervello acceso molto dopo aver posato il controller.",
+     "Il gioco non è il problema. Il sonno perso sì."
+    ]
+   },
+   "hu": {
+    "tier": "F",
+    "nom": "Játék Hajnali 3-ig",
+    "paragraphes": [
+     "A világos képernyő és az adrenalin késő este ébren tartja az agyad, jóval azután is, hogy letetted a kontrollert.",
+     "Nem a játék a gond. Hanem az elvesztett alvás."
+    ]
+   },
+   "sr": {
+    "tier": "F",
+    "nom": "Igrice do 3 Ujutru",
+    "paragraphes": [
+     "Svetli ekrani i adrenalin kasno noću drže mozak napetim dugo posle nego što spustiš džojstik.",
+     "Igra nije problem. Izgubljeni san jeste."
+    ]
+   },
+   "ro": {
+    "tier": "F",
+    "nom": "Jocuri Până la 3",
+    "paragraphes": [
+     "Ecranele luminoase și adrenalina noaptea târziu îți țin creierul turat mult după ce lași controllerul jos.",
+     "Jocul nu e problema. Somnul pierdut este."
+    ]
+   },
+   "de": {
+    "tier": "F",
+    "nom": "Zocken Bis 3 Uhr",
+    "paragraphes": [
+     "Helle Bildschirme und Adrenalin spät nachts halten dein Gehirn aufgedreht, lange nachdem du den Controller weggelegt hast.",
+     "Nicht das Spiel ist das Problem. Der verlorene Schlaf schon."
+    ]
+   },
+   "tr": {
+    "tier": "F",
+    "nom": "Gece 3'e Kadar Oyun",
+    "paragraphes": [
+     "Gece geç saatte parlak ekranlar ve adrenalin, kolu bıraktıktan çok sonra bile beynini gergin tutar.",
+     "Sorun oyun değil. Kaybedilen uyku."
+    ]
+   }
+  },
+  {
+   "type": "tier",
+   "photo": "images/banque/hb-echecs.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "tier": "D",
+    "nom": "Chess",
+    "paragraphes": [
+     "Great for focus, planning and memory. Your brain gets a real workout every game.",
+     "Your body doesn't. It's in D because you never move."
+    ]
+   },
+   "it": {
+    "tier": "D",
+    "nom": "Scacchi",
+    "paragraphes": [
+     "Ottimi per concentrazione, pianificazione e memoria. Il cervello si allena davvero a ogni partita.",
+     "Il corpo no. È in D perché non ti muovi mai."
+    ]
+   },
+   "hu": {
+    "tier": "D",
+    "nom": "Sakk",
+    "paragraphes": [
+     "Remek a figyelemnek, a tervezésnek és a memóriának. Az agyad minden partiban igazi edzést kap.",
+     "A tested nem. Azért D, mert sosem mozdulsz."
+    ]
+   },
+   "sr": {
+    "tier": "D",
+    "nom": "Šah",
+    "paragraphes": [
+     "Odličan za fokus, planiranje i pamćenje. Mozak dobija pravi trening u svakoj partiji.",
+     "Telo ne. U D je jer se nikad ne pomeraš."
+    ]
+   },
+   "ro": {
+    "tier": "D",
+    "nom": "Șah",
+    "paragraphes": [
+     "Excelent pentru concentrare, planificare și memorie. Creierul lucrează din greu la fiecare partidă.",
+     "Corpul nu. E în D: nu te miști deloc."
+    ]
+   },
+   "de": {
+    "tier": "D",
+    "nom": "Schach",
+    "paragraphes": [
+     "Super für Konzentration, Planung und Gedächtnis. Dein Gehirn trainiert bei jeder Partie richtig.",
+     "Dein Körper nicht. In D, weil du dich nie bewegst."
+    ]
+   },
+   "tr": {
+    "tier": "D",
+    "nom": "Satranç",
+    "paragraphes": [
+     "Odak, planlama ve hafıza için harika. Beynin her oyunda gerçek bir antrenman yapar.",
+     "Vücudun yapmaz. D'de çünkü hiç hareket etmiyorsun."
+    ]
+   }
+  },
+  {
+   "type": "tier",
+   "photo": "images/banque/hb-cuisine.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "tier": "C",
+    "nom": "Cooking",
+    "paragraphes": [
+     "Cooking at home means you know what goes into your food, and you eat better almost without trying.",
+     "Good for your diet, but it barely moves your body."
+    ]
+   },
+   "it": {
+    "tier": "C",
+    "nom": "Cucinare",
+    "paragraphes": [
+     "Cucinare a casa vuol dire sapere cosa mangi, e mangi meglio quasi senza sforzo.",
+     "Buono per l'alimentazione, ma muove poco il corpo."
+    ]
+   },
+   "hu": {
+    "tier": "C",
+    "nom": "Főzés",
+    "paragraphes": [
+     "Ha otthon főzöl, tudod, mi kerül az ételedbe, és szinte erőfeszítés nélkül eszel jobban.",
+     "Jó az étrendnek, de alig mozgat meg."
+    ]
+   },
+   "sr": {
+    "tier": "C",
+    "nom": "Kuvanje",
+    "paragraphes": [
+     "Kad kuvaš kod kuće znaš šta ide u hranu, i jedeš bolje gotovo bez truda.",
+     "Dobro za ishranu, ali jedva pokreće telo."
+    ]
+   },
+   "ro": {
+    "tier": "C",
+    "nom": "Gătit",
+    "paragraphes": [
+     "Gătitul acasă înseamnă că știi ce pui în mâncare și mănânci mai bine aproape fără efort.",
+     "Bun pentru alimentație, dar abia îți mișcă corpul."
+    ]
+   },
+   "de": {
+    "tier": "C",
+    "nom": "Kochen",
+    "paragraphes": [
+     "Zu Hause kochen heißt, du weißt, was in deinem Essen steckt, und isst fast ohne Mühe besser.",
+     "Gut für die Ernährung, aber es bewegt deinen Körper kaum."
+    ]
+   },
+   "tr": {
+    "tier": "C",
+    "nom": "Yemek Yapmak",
+    "paragraphes": [
+     "Evde yemek yapmak yemeğine ne girdiğini bildiğin anlamına gelir ve neredeyse çabasız daha iyi beslenirsin.",
+     "Beslenmen için iyi ama vücudunu pek hareket ettirmez."
+    ]
+   }
+  },
+  {
+   "type": "tier",
+   "photo": "images/banque/hb-piano.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "tier": "C",
+    "nom": "Playing Piano",
+    "paragraphes": [
+     "Learning an instrument trains memory, coordination and focus, and it helps you switch off.",
+     "Brilliant for your brain. For your heart, not so much."
+    ]
+   },
+   "it": {
+    "tier": "C",
+    "nom": "Suonare il Piano",
+    "paragraphes": [
+     "Imparare uno strumento allena memoria, coordinazione e concentrazione, e ti aiuta a staccare.",
+     "Ottimo per il cervello. Per il cuore, non tanto."
+    ]
+   },
+   "hu": {
+    "tier": "C",
+    "nom": "Zongorázás",
+    "paragraphes": [
+     "Egy hangszer tanulása edzi a memóriát, a koordinációt és a figyelmet, és segít kikapcsolni.",
+     "Zseniális az agynak. A szívnek nem annyira."
+    ]
+   },
+   "sr": {
+    "tier": "C",
+    "nom": "Sviranje Klavira",
+    "paragraphes": [
+     "Učenje instrumenta trenira pamćenje, koordinaciju i fokus, i pomaže ti da isključiš glavu.",
+     "Sjajno za mozak. Za srce, ne baš."
+    ]
+   },
+   "ro": {
+    "tier": "C",
+    "nom": "Cântat la Pian",
+    "paragraphes": [
+     "Un instrument îți antrenează memoria, coordonarea și concentrarea și te ajută să te deconectezi.",
+     "Genial pentru creier. Pentru inimă, nu prea."
+    ]
+   },
+   "de": {
+    "tier": "C",
+    "nom": "Klavier Spielen",
+    "paragraphes": [
+     "Ein Instrument zu lernen trainiert Gedächtnis, Koordination und Konzentration und hilft beim Abschalten.",
+     "Genial fürs Gehirn. Fürs Herz eher nicht."
+    ]
+   },
+   "tr": {
+    "tier": "C",
+    "nom": "Piyano Çalmak",
+    "paragraphes": [
+     "Bir enstrüman öğrenmek hafızayı, koordinasyonu ve odağı çalıştırır ve kafanı boşaltmana yardım eder.",
+     "Beynin için harika. Kalbin için o kadar değil."
+    ]
+   }
+  },
+  {
+   "type": "tier",
+   "photo": "images/banque/hb-danse.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "tier": "B",
+    "nom": "Dancing",
+    "paragraphes": [
+     "You move, you sweat and you learn steps, often with other people around you.",
+     "It misses A tier: most people only dance once a week."
+    ]
+   },
+   "it": {
+    "tier": "B",
+    "nom": "Ballare",
+    "paragraphes": [
+     "Ti muovi, sudi e impari i passi, spesso con altre persone intorno.",
+     "Manca la A: quasi tutti ballano una volta a settimana."
+    ]
+   },
+   "hu": {
+    "tier": "B",
+    "nom": "Tánc",
+    "paragraphes": [
+     "Mozogsz, izzadsz és lépéseket tanulsz, gyakran mások társaságában.",
+     "Azért nem A: a legtöbben csak hetente egyszer táncolnak."
+    ]
+   },
+   "sr": {
+    "tier": "B",
+    "nom": "Ples",
+    "paragraphes": [
+     "Krećeš se, znojiš se i učiš korake, često sa drugim ljudima oko sebe.",
+     "Nije A: većina pleše samo jednom nedeljno."
+    ]
+   },
+   "ro": {
+    "tier": "B",
+    "nom": "Dans",
+    "paragraphes": [
+     "Te miști, transpiri și înveți pași, des cu alți oameni în jur.",
+     "Ratează nivelul A: majoritatea dansează doar o dată pe săptămână."
+    ]
+   },
+   "de": {
+    "tier": "B",
+    "nom": "Tanzen",
+    "paragraphes": [
+     "Du bewegst dich, schwitzt und lernst Schritte, oft mit anderen Menschen um dich.",
+     "Kein A: Die meisten tanzen nur einmal pro Woche."
+    ]
+   },
+   "tr": {
+    "tier": "B",
+    "nom": "Dans",
+    "paragraphes": [
+     "Hareket edersin, terlersin ve adımlar öğrenirsin, çoğu zaman etrafında başka insanlarla.",
+     "A tier'ı kaçırıyor: çoğu insan sadece haftada bir dans eder."
+    ]
+   }
+  },
+  {
+   "type": "tier",
+   "photo": "images/banque/hb-yoga.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "tier": "B",
+    "nom": "Yoga",
+    "paragraphes": [
+     "Mobility, balance and calm in one session, and it fits in a small corner of your room.",
+     "Good for body and mind, but easy on your heart."
+    ]
+   },
+   "it": {
+    "tier": "B",
+    "nom": "Yoga",
+    "paragraphes": [
+     "Mobilità, equilibrio e calma in una sola seduta, e ti basta un angolo della stanza.",
+     "Buono per corpo e mente, ma leggero per il cuore."
+    ]
+   },
+   "hu": {
+    "tier": "B",
+    "nom": "Jóga",
+    "paragraphes": [
+     "Mobilitás, egyensúly és nyugalom egy alkalom alatt, és elfér a szobád egy sarkában.",
+     "Jó testnek és léleknek, de kíméli a szívet."
+    ]
+   },
+   "sr": {
+    "tier": "B",
+    "nom": "Joga",
+    "paragraphes": [
+     "Pokretljivost, ravnoteža i mir u jednom treningu, a staje u ugao sobe.",
+     "Dobro za telo i um, ali blago za srce."
+    ]
+   },
+   "ro": {
+    "tier": "B",
+    "nom": "Yoga",
+    "paragraphes": [
+     "Mobilitate, echilibru și calm într-o singură sesiune, și încape într-un colț al camerei.",
+     "Bună pentru corp și minte, dar ușoară pentru inimă."
+    ]
+   },
+   "de": {
+    "tier": "B",
+    "nom": "Yoga",
+    "paragraphes": [
+     "Beweglichkeit, Balance und Ruhe in einer Einheit, und es passt in eine kleine Ecke deines Zimmers.",
+     "Gut für Körper und Kopf, aber sanft fürs Herz."
+    ]
+   },
+   "tr": {
+    "tier": "B",
+    "nom": "Yoga",
+    "paragraphes": [
+     "Tek seansta hareketlilik, denge ve sakinlik ve odanın küçük bir köşesine sığar.",
+     "Vücut ve zihin için iyi ama kalbine karşı yumuşak."
+    ]
+   }
+  },
+  {
+   "type": "tier",
+   "photo": "images/banque/hb-escalade.jpg",
+   "cadrage": {
+    "y": 0.68
+   },
+   "en": {
+    "tier": "A",
+    "nom": "Rock Climbing",
+    "paragraphes": [
+     "Your whole body works, your grip gets strong and your brain solves a puzzle on every route.",
+     "It only misses S tier: you need a gym or a cliff."
+    ]
+   },
+   "it": {
+    "tier": "A",
+    "nom": "Arrampicata",
+    "paragraphes": [
+     "Lavora tutto il corpo, la presa diventa forte e il cervello risolve un enigma a ogni via.",
+     "Manca la S solo perché serve una palestra o una parete."
+    ]
+   },
+   "hu": {
+    "tier": "A",
+    "nom": "Sziklamászás",
+    "paragraphes": [
+     "Az egész tested dolgozik, a fogásod erős lesz, és az agyad minden útvonalon fejtörőt old meg.",
+     "Csak azért nem S: terem vagy sziklafal kell hozzá."
+    ]
+   },
+   "sr": {
+    "tier": "A",
+    "nom": "Penjanje",
+    "paragraphes": [
+     "Radi celo telo, stisak postaje jak, a mozak rešava zagonetku na svakoj ruti.",
+     "Nije S samo zato što ti treba teretana ili stena."
+    ]
+   },
+   "ro": {
+    "tier": "A",
+    "nom": "Escaladă",
+    "paragraphes": [
+     "Tot corpul lucrează, priza devine puternică, iar creierul rezolvă un puzzle pe fiecare traseu.",
+     "Ratează nivelul S doar pentru că îți trebuie o sală sau o stâncă."
+    ]
+   },
+   "de": {
+    "tier": "A",
+    "nom": "Klettern",
+    "paragraphes": [
+     "Dein ganzer Körper arbeitet, dein Griff wird stark und dein Gehirn löst auf jeder Route ein Rätsel.",
+     "Nur kein S: Du brauchst eine Halle oder einen Fels."
+    ]
+   },
+   "tr": {
+    "tier": "A",
+    "nom": "Kaya Tırmanışı",
+    "paragraphes": [
+     "Tüm vücudun çalışır, kavrayışın güçlenir ve beynin her rotada bir bulmaca çözer.",
+     "S tier'ı sadece bir salona ya da bir kayalığa ihtiyacın olduğu için kaçırıyor."
+    ]
+   }
+  },
+  {
+   "type": "calyra",
+   "photo": "images/banque/cy-008.jpg",
+   "format": "carre",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "tier": "S",
+    "nom": "Meal Prepping",
+    "paragraphes": [
+     "An hour on Sunday, five lunches ready. You eat better all week without thinking about it.",
+     "I snap each box with the Calyra app once, and I know the calories and protein of my whole week."
+    ]
+   },
+   "it": {
+    "tier": "S",
+    "nom": "Preparare i Pasti",
+    "paragraphes": [
+     "Un'ora la domenica, cinque pranzi pronti. Mangi meglio tutta la settimana senza pensarci.",
+     "Fotografo ogni contenitore una volta con l'app Calyra e conosco calorie e proteine di tutta la settimana."
+    ]
+   },
+   "hu": {
+    "tier": "S",
+    "nom": "Előre Főzés",
+    "paragraphes": [
+     "Egy óra vasárnap, öt ebéd kész. Egész héten jobban eszel, gondolkodás nélkül.",
+     "Minden dobozt egyszer lefotózok a Calyra alkalmazással, és tudom az egész hetem kalóriáját és fehérjéjét."
+    ]
+   },
+   "sr": {
+    "tier": "S",
+    "nom": "Spremanje Obroka Unapred",
+    "paragraphes": [
+     "Sat vremena nedeljom, pet ručkova spremno. Celu nedelju jedeš bolje bez razmišljanja.",
+     "Svaku kutiju jednom slikam aplikacijom Calyra i znam kalorije i proteine za celu nedelju."
+    ]
+   },
+   "ro": {
+    "tier": "S",
+    "nom": "Mese Pregătite",
+    "paragraphes": [
+     "O oră duminica, cinci prânzuri gata. Mănânci mai bine toată săptămâna fără să te gândești.",
+     "Fotografiez fiecare caserolă o dată cu aplicația Calyra și știu caloriile și proteinele pe toată săptămâna."
+    ]
+   },
+   "de": {
+    "tier": "S",
+    "nom": "Essen Vorkochen",
+    "paragraphes": [
+     "Eine Stunde am Sonntag, fünf Mittagessen fertig. Du isst die ganze Woche besser, ohne darüber nachzudenken.",
+     "Ich fotografiere jede Box einmal mit der Calyra-App und kenne Kalorien und Eiweiß meiner ganzen Woche."
+    ]
+   },
+   "tr": {
+    "tier": "S",
+    "nom": "Haftalık Yemek Hazırlığı",
+    "paragraphes": [
+     "Pazar günü bir saat, beş öğle yemeği hazır. Bütün hafta düşünmeden daha iyi beslenirsin.",
+     "Her kutuyu bir kez Calyra uygulamasıyla fotoğraflarım ve tüm haftamın kalori ve proteinini bilirim."
+    ]
+   }
+  },
+  {
+   "type": "tier",
+   "photo": "images/banque/hb-rando.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "tier": "S",
+    "nom": "Hiking",
+    "paragraphes": [
+     "Hours outside on uneven ground, in daylight, with time to think and nothing on a screen.",
+     "The best hobby for your body and your mind at once."
+    ]
+   },
+   "it": {
+    "tier": "S",
+    "nom": "Escursionismo",
+    "paragraphes": [
+     "Ore all'aperto su terreno irregolare, alla luce del giorno, con tempo per pensare e niente schermi.",
+     "L'hobby migliore per il corpo e la mente insieme."
+    ]
+   },
+   "hu": {
+    "tier": "S",
+    "nom": "Túrázás",
+    "paragraphes": [
+     "Órák a szabadban egyenetlen talajon, nappali fényben, idővel a gondolkodásra és képernyő nélkül.",
+     "A legjobb hobbi a testnek és a léleknek egyszerre."
+    ]
+   },
+   "sr": {
+    "tier": "S",
+    "nom": "Planinarenje",
+    "paragraphes": [
+     "Sati napolju na neravnom terenu, na dnevnom svetlu, sa vremenom za razmišljanje i bez ekrana.",
+     "Najbolji hobi za telo i um u isto vreme."
+    ]
+   },
+   "ro": {
+    "tier": "S",
+    "nom": "Drumeții",
+    "paragraphes": [
+     "Ore afară pe teren denivelat, la lumina zilei, cu timp de gândit și nimic pe ecran.",
+     "Cel mai bun hobby pentru corp și minte în același timp."
+    ]
+   },
+   "de": {
+    "tier": "S",
+    "nom": "Wandern",
+    "paragraphes": [
+     "Stunden draußen auf unebenem Boden, im Tageslicht, mit Zeit zum Nachdenken und nichts auf einem Bildschirm.",
+     "Das beste Hobby für Körper und Kopf zugleich."
+    ]
+   },
+   "tr": {
+    "tier": "S",
+    "nom": "Doğa Yürüyüşü",
+    "paragraphes": [
+     "Engebeli zeminde, gün ışığında dışarıda saatler, düşünmek için zaman ve hiçbir ekran yok.",
+     "Hem vücudun hem zihnin için aynı anda en iyi hobi."
+    ]
+   }
+  }
+ ]
+}

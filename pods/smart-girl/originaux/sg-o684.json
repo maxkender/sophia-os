@@ -1,0 +1,57 @@
+{
+  "source_id": "sg-o684",
+  "type_bleo": "declinaison",
+  "parent_contenu_id": "4fd8ac88-4197-4584-8a6e-ac22e9bd8898",
+  "titre": "women scientists who changed the world #womeninscience #science #history #smartgirl #inspiration",
+  "musique_titre": "i love this song",
+  "musique_url": "https://www.tiktok.com/music/i-love-this-song-7305905594472024865",
+  "inspirations": [
+    "905ac33d-906a-4223-9d93-29df2e258b6f"
+  ],
+  "notes": "cta B. Déclinaison G1 de la ligne 34 de la boîte (parent 4fd8ac88, langue source en) : accroche du parent mot pour mot ; scientifiques neuves face à sg-o602 (Barbara McClintock, gènes sauteurs, Nobel 1983 ; Chien-Shiung Wu, l'expérience de 1956 ; Dorothy Hodgkin, structure de la pénicilline et de l'insuline ; Rachel Carson, « Silent Spring », 1962 ; Tu Youyou, l'artémisinine, Nobel 2015). Sophia au milieu (cta B). Angle de placement appliqué. CTA : cta A = dernier item, à la première personne ; cta B = au milieu du deck, sur un fait ou une histoire ; cta C = l'appli comme rituel à la place du scroll (« an app like Sophia »). Le texte de base ne cite jamais Sophia ; la version Sophia est dans texte_sophia.",
+  "slides": [
+    {
+      "position": 1,
+      "media_id": "0695540d",
+      "texte_overlay": "women scientists who changed\nthe world",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7671621634410777877/1.jpg"
+    },
+    {
+      "position": 2,
+      "media_id": "a91d7de9",
+      "texte_overlay": "barbara mcclintock\n\n\"jumping genes\". nobel prize, 1983.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7671621634410777877/2.jpg"
+    },
+    {
+      "position": 3,
+      "media_id": "ff4ac11a",
+      "texte_overlay": "chien-shiung wu\n\nher 1956 experiment rewrote a law\nof physics.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7671621634410777877/3.jpg"
+    },
+    {
+      "position": 4,
+      "media_id": "21223b0e",
+      "texte_overlay": "dorothy hodgkin\n\nthe structure of penicillin\nand insulin.",
+      "texte_sophia": "dorothy hodgkin mapped penicillin and insulin. i\nread about her on an app like Sophia.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7671621634410777877/4.jpg"
+    },
+    {
+      "position": 5,
+      "media_id": "f73a3f83",
+      "texte_overlay": "rachel carson\n\n\"silent spring\", 1962.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7671621634410777877/5.jpg"
+    },
+    {
+      "position": 6,
+      "media_id": "9a641536",
+      "texte_overlay": "tu youyou\n\na malaria cure. nobel prize, 2015.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7671621634410777877/6.jpg"
+    },
+    {
+      "position": 7,
+      "media_id": "a2351e3a",
+      "texte_overlay": "which one inspires you?",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7671621634410777877/7.jpg"
+    }
+  ]
+}

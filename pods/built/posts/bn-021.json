@@ -35,10 +35,7 @@
   "titre": "Keep On Winning",
   "url": "https://www.tiktok.com/music/keep-on-winning-7686584884982269978"
  },
- "notes": "Full test (boîte vide). Famille « 6 RULES FOR MEN. » de @built.not.born61 (67.5 k vues, 2026-11-16), même gabarit. Slide Atala (conseil 3) : un homme qui court détouré (banque male_run : a80b4cad, aucune marque lisible, pas ceux de la veille) et le logo d'Atala. placement_atala : voix TU (hook de 7 mots), argument « régularité : la séance du jour déjà décidée ». En 10 langues, traduites à la main. Images : Seedream détourées par BiRefNet, en noir et blanc.",
- "banque": {
-  "images/detoures/coureur-sweat.png": "a80b4cad-6639-487e-a8b7-454c028b4bf9"
- },
+ "notes": "Full test (boîte vide). Famille « 6 RULES FOR MEN. » de @built.not.born61 (67.5 k vues, 2026-11-16), même gabarit. En 10 langues, traduites à la main. Images : Seedream détourées par BiRefNet, en noir et blanc. Refait avec Calyra le 01/12 (0899, ordre d'Adrien relayé par le chef des podz) : le conseil « courir » d'Atala devient un conseil nutrition Calyra (V1, objet assiette, logo de Calyra), le reste ne change pas ; déposé sous bn-021-c.",
  "slides": [
   {
    "type": "couverture",
@@ -168,49 +165,49 @@
   },
   {
    "type": "conseil",
-   "atala": true,
-   "image": "images/detoures/coureur-sweat.png",
+   "calyra": true,
+   "image": "images/detoures/assiette.png",
    "mode": "objet",
-   "taille": 560,
+   "taille": 460,
    "en": {
-    "titre": "3. Run on lazy days",
-    "texte": "Running when you don't feel like it builds discipline. A running coach app like Atala gives you today's run, so there's nothing to decide."
+    "titre": "3. Know your protein",
+    "texte": "Most guys eat less protein than they think. A photo of your plate on the Calyra app shows the protein in each meal."
    },
    "de": {
-    "titre": "3. Lauf an faulen Tagen",
-    "texte": "Laufen, wenn du keine Lust hast, baut Disziplin auf. Eine Lauf-App mit Coach wie Atala gibt dir den Lauf des Tages vor, du musst nichts entscheiden."
+    "titre": "3. Kenn dein Eiweiß",
+    "texte": "Die meisten Männer essen weniger Eiweiß, als sie denken. Ein Foto deines Tellers in der Calyra-App zeigt das Eiweiß jeder Mahlzeit."
    },
    "es-419": {
-    "titre": "3. Corre en días flojos",
-    "texte": "Correr cuando no tienes ganas construye disciplina. Una app de running con entrenador como Atala te da la carrera del día, así no hay nada que decidir."
+    "titre": "3. Conoce tu proteína",
+    "texte": "Casi todos comemos menos proteína de la que creemos. Una foto de tu plato en la app Calyra muestra la proteína de cada comida."
    },
    "it": {
-    "titre": "3. Corri nei giorni pigri",
-    "texte": "Correre quando non ne hai voglia costruisce disciplina. Un'app con coach per la corsa come Atala ti dà la corsa del giorno, così non devi decidere niente."
+    "titre": "3. Conosci le tue proteine",
+    "texte": "Quasi tutti mangiano meno proteine di quanto pensano. Una foto del piatto con l'app Calyra mostra le proteine di ogni pasto."
    },
    "pl": {
-    "titre": "3. Biegaj w leniwe dni",
-    "texte": "Bieganie, kiedy ci się nie chce, buduje dyscyplinę. Aplikacja z trenerem biegania, taka jak Atala, daje ci bieg na dziś, więc nie musisz nic decydować."
+    "titre": "3. Znaj swoje białko",
+    "texte": "Większość facetów je mniej białka, niż myśli. Zdjęcie talerza w aplikacji Calyra pokazuje białko w każdym posiłku."
    },
    "tr": {
-    "titre": "3. Tembel günlerde de koş",
-    "texte": "İçinden gelmediğinde koşmak disiplin kazandırır. Atala gibi bir koşu koçu uygulaması günün koşusunu verir, karar verecek bir şey kalmaz."
+    "titre": "3. Proteinini bil",
+    "texte": "Çoğu erkek sandığından az protein yer. Tabağının fotoğrafını Calyra uygulamasında çekince her öğünün proteinini görürsün."
    },
    "hu": {
-    "titre": "3. Fuss a lusta napokon is",
-    "texte": "Ha akkor is futsz, amikor nincs kedved, fegyelmet építesz. Egy futóedzős app, mint az Atala, megadja a napi futást, nincs mit eldönteni."
+    "titre": "3. Ismerd a fehérjédet",
+    "texte": "A legtöbb férfi kevesebb fehérjét eszik, mint hiszi. Egy fotó a tányérodról a Calyra alkalmazásban megmutatja minden étkezés fehérjéjét."
    },
    "el": {
-    "titre": "3. Τρέχα και στις τεμπέλικες",
-    "texte": "Το τρέξιμο όταν δεν έχεις όρεξη χτίζει πειθαρχία. Μια εφαρμογή προπονητή τρεξίματος όπως το Atala σου δίνει το τρέξιμο της μέρας."
+    "titre": "3. Μάθε την πρωτεΐνη σου",
+    "texte": "Οι περισσότεροι τρώνε λιγότερη πρωτεΐνη απ' όσο νομίζουν. Μια φωτογραφία του πιάτου στην εφαρμογή Calyra δείχνει την πρωτεΐνη κάθε γεύματος."
    },
    "ro": {
-    "titre": "3. Aleargă și în zilele leneșe",
-    "texte": "Să alergi când n-ai chef construiește disciplină. O aplicație cu antrenor de alergare, ca Atala, îți dă alergarea zilei, n-ai nimic de decis."
+    "titre": "3. Știi câtă proteină mănânci",
+    "texte": "Majoritatea bărbaților mănâncă mai puțină proteină decât cred. O poză cu farfuria în aplicația Calyra îți arată proteina din fiecare masă."
    },
    "sr": {
-    "titre": "3. Trči i u lenje dane",
-    "texte": "Trčanje kad ti se ne da gradi disciplinu. Aplikacija sa trenerom za trčanje, kao što je Atala, daje ti trčanje za danas, pa nemaš šta da odlučuješ."
+    "titre": "3. Znaj svoje proteine",
+    "texte": "Većina muškaraca jede manje proteina nego što misli. Fotografija tanjira u aplikaciji Calyra pokazuje proteine u svakom obroku."
    }
   },
   {

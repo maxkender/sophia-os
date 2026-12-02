@@ -29,10 +29,10 @@
   "titre": "original sound",
   "url": "https://www.tiktok.com/music/original-sound-7695559841083427592"
  },
- "notes": "Full test (pas de post source) : « 10/10 winter hobbies that actually work if you have adhd », une accroche jamais faite chez nous, au format « 10/10 … if you have adhd » de @traceygreen589 (sa famille à 705 k, 532 k, 169 k). Slide Atala sur une photo de course de la banque (231396d9), slide Artura sur un tableau ou un musée de la banque (a159f9ee), cta B pour les deux. Les autres loisirs en Seedream.",
+ "notes": "Full test (pas de post source) : « 10/10 winter hobbies that actually work if you have adhd », une accroche jamais faite chez nous, au format « 10/10 … if you have adhd » de @traceygreen589 (sa famille à 705 k, 532 k, 169 k). Slide Atala sur une photo de course de la banque (231396d9), slide Artura sur un tableau ou un musée de la banque (a159f9ee), cta B pour les deux. Les autres loisirs en Seedream. · 01/12 : la slide Atala devient une slide Calyra (« a balanced winter bowl », angle « manger plus sain, comprendre son assiette » d'Adrien, photo de repas de la banque, sans logo ni « pro tip »).",
  "banque": {
   "images/banque/a-salle-chaude.jpg": "a159f9ee-e822-4a3c-8021-f0c21c8d211d",
-  "images/banque/c-couchant.jpg": "231396d9-2ed5-458a-89e8-1480ab6be172"
+  "images/banque/repas-008.jpg": "07f69968-ba63-4a14-a157-93a5f6d51d7c"
  },
  "slides": [
   {
@@ -80,90 +80,136 @@
    }
   },
   {
-   "type": "loisir",
-   "photo": "images/photos/patinage.jpg",
+   "type": "calyra",
+   "photo": "images/banque/repas-008.jpg",
    "cadrage": {
-    "y": 0.45
+    "y": 0.5
    },
    "en": {
-    "nom": "ice skating",
-    "accroche": "you _can't_ check your phone _on ice_",
+    "nom": "a balanced winter bowl",
+    "accroche": "comfort food that _still works_",
     "colonne": [
-     "balance needs all of your attention, and every lap you stay up is a small _win_ for your brain"
+     "a warm bowl with protein, carbs and vegetables keeps you full on the dark days when cravings hit",
+     "one photo with the calyra app and i can see what my curry really brings"
     ],
-    "chute": "most rinks rent skates by the hour"
-   },
-   "bg": {
-    "nom": "кънки на лед",
-    "accroche": "на леда _не можеш_ да гледаш _телефона_",
-    "colonne": [
-     "равновесието иска цялото ти внимание, а всяка обиколка без падане е малка _победа_"
-    ],
-    "chute": "повечето пързалки дават кънки под наем"
+    "chute": "make a big pot and eat it three days in a row"
    },
    "de": {
-    "nom": "eislaufen",
-    "accroche": "auf dem eis _kein blick_ aufs _handy_",
+    "nom": "eine ausgewogene winterschüssel",
+    "accroche": "soulfood, das _trotzdem passt_",
     "colonne": [
-     "gleichgewicht braucht deine ganze aufmerksamkeit, und jede runde ohne sturz ist ein kleiner _sieg_"
+     "eine warme schüssel mit protein, kohlenhydraten und gemüse macht satt, wenn es früh dunkel wird",
+     "ein foto mit der calyra-app und ich sehe, was mein curry wirklich bringt"
     ],
-    "chute": "die meisten eisbahnen verleihen schlittschuhe"
+    "chute": "koch einen großen topf für drei tage"
    },
-   "el": {
-    "nom": "πατινάζ στον πάγο",
-    "accroche": "δεν κοιτάς το κινητό _πάνω στον πάγο_",
+   "bg": {
+    "nom": "балансирана зимна купа",
+    "accroche": "уютна храна, която _пак работи_",
     "colonne": [
-     "η ισορροπία θέλει όλη σου την προσοχή, και κάθε γύρος όρθια είναι μια μικρή _νίκη_"
+     "топла купа с протеин, въглехидрати и зеленчуци те засища в тъмните дни, когато идват желанията",
+     "една снимка с приложението calyra и виждам какво всъщност ми дава кърито"
     ],
-    "chute": "τα περισσότερα παγοδρόμια νοικιάζουν πατίνια"
+    "chute": "сготви голяма тенджера за три дни"
    },
-   "es-419": {
-    "nom": "patinar sobre hielo",
-    "accroche": "no puedes ver el celular _en el hielo_",
+   "ro": {
+    "nom": "un bol echilibrat de iarnă",
+    "accroche": "mâncare reconfortantă care _tot merge_",
     "colonne": [
-     "el equilibrio pide toda tu atención, y cada vuelta sin caerte es una pequeña _victoria_"
+     "un bol cald cu proteine, carbohidrați și legume te ține sătul în zilele întunecate, când apar poftele",
+     "o poză cu aplicația calyra și văd ce îmi aduce de fapt curry-ul"
     ],
-    "chute": "casi todas las pistas rentan patines por hora"
-   },
-   "fr": {
-    "nom": "le patin à glace",
-    "accroche": "impossible de regarder ton téléphone _sur la glace_",
-    "colonne": [
-     "l'équilibre demande toute ton attention, et chaque tour sans tomber est une petite _victoire_"
-    ],
-    "chute": "la plupart des patinoires louent des patins à l'heure"
+    "chute": "fă o oală mare pentru trei zile"
    },
    "hu": {
-    "nom": "korcsolyázás",
-    "accroche": "a _jégen_ nem tudod _nyomkodni_ a telefont",
+    "nom": "kiegyensúlyozott téli tál",
+    "accroche": "komfortétel, ami _működik is_",
     "colonne": [
-     "az egyensúly minden figyelmedet leköti, és minden kör, amit állva teszel meg, egy kis _győzelem_"
+     "egy meleg tál fehérjével, szénhidráttal és zöldséggel jóllakat a sötét napokon",
+     "egy fotó a calyra alkalmazással, és látom, mit ad valójában a curry"
     ],
-    "chute": "a legtöbb pályán óradíjért bérelhetsz korit"
-   },
-   "it": {
-    "nom": "pattinare sul ghiaccio",
-    "accroche": "non puoi guardare il telefono _sul ghiaccio_",
-    "colonne": [
-     "l'equilibrio chiede tutta la tua attenzione, e ogni giro in piedi è una piccola _vittoria_"
-    ],
-    "chute": "quasi tutte le piste noleggiano i pattini a ore"
-   },
-   "pt-BR": {
-    "nom": "patinação no gelo",
-    "accroche": "no gelo você _não consegue_ olhar o _celular_",
-    "colonne": [
-     "o equilíbrio exige toda a sua atenção, e cada volta sem cair é uma pequena _vitória_ pro cérebro"
-    ],
-    "chute": "a maioria das pistas aluga patins por hora"
+    "chute": "főzz egy nagy fazékkal, és egyél belőle három napig"
    },
    "sr": {
-    "nom": "klizanje",
-    "accroche": "na _ledu_ ne možeš da _gledaš telefon_",
+    "nom": "izbalansirana zimska činija",
+    "accroche": "utešna hrana koja _i radi_",
     "colonne": [
-     "ravnoteža traži svu tvoju pažnju, a svaki krug na nogama je mala _pobeda_ za mozak"
+     "topla činija s proteinima, ugljenim hidratima i povrćem drži te sitom u mračnim danima",
+     "jedna slika aplikacijom calyra i vidim šta moj kari stvarno daje"
     ],
-    "chute": "većina klizališta iznajmljuje klizaljke na sat"
+    "chute": "skuvaj veliki lonac i jedi tri dana zaredom"
+   },
+   "pt-BR": {
+    "nom": "uma tigela equilibrada de inverno",
+    "accroche": "comida afetiva que _funciona_",
+    "colonne": [
+     "uma tigela quente com proteína, carboidrato e legumes te deixa satisfeito nos dias escuros",
+     "uma foto com o app calyra e vejo o que meu curry realmente tem"
+    ],
+    "chute": "faça uma panela grande e coma três dias seguidos"
+   },
+   "fr": {
+    "nom": "un bol d'hiver équilibré",
+    "accroche": "du réconfort _qui tient_ au corps",
+    "colonne": [
+     "un bol chaud avec protéines, glucides et légumes te cale les jours sombres où les envies arrivent",
+     "une photo avec l'appli calyra et je vois ce que mon curry apporte vraiment"
+    ],
+    "chute": "une grosse marmite, trois jours de suite"
+   },
+   "it": {
+    "nom": "una ciotola d'inverno",
+    "accroche": "comfort food _che funziona_",
+    "colonne": [
+     "una ciotola calda con proteine, carboidrati e verdure ti sazia nei giorni bui quando arrivano le voglie",
+     "una foto con l'app calyra e vedo cosa porta davvero il mio curry"
+    ],
+    "chute": "una pentola grande per tre giorni"
+   },
+   "es-419": {
+    "nom": "un bowl de invierno",
+    "accroche": "comida reconfortante _que funciona_",
+    "colonne": [
+     "un bowl caliente con proteína, carbohidratos y verduras te llena en los días oscuros cuando llegan los antojos",
+     "una foto con la app calyra y veo lo que mi curry aporta de verdad"
+    ],
+    "chute": "una olla grande, tres días seguidos"
+   },
+   "el": {
+    "nom": "ένα χειμωνιάτικο μπολ",
+    "accroche": "comfort food _που δουλεύει_",
+    "colonne": [
+     "ένα ζεστό μπολ με πρωτεΐνη, υδατάνθρακες και λαχανικά σε χορταίνει τις σκοτεινές μέρες με λιγούρες",
+     "μια φωτό με την εφαρμογή calyra και βλέπω τι δίνει στ' αλήθεια το κάρι μου"
+    ],
+    "chute": "μια μεγάλη κατσαρόλα, τρεις μέρες"
+   },
+   "tr": {
+    "nom": "dengeli bir kış kasesi",
+    "accroche": "_hâlâ işe yarayan_ teselli yemeği",
+    "colonne": [
+     "protein, karbonhidrat ve sebzeli sıcak bir kase, canın bir şey çektiği karanlık günlerde seni tok tutar",
+     "calyra uygulamasıyla tek fotoğraf, körimin gerçekte ne verdiğini görüyorum"
+    ],
+    "chute": "büyük bir tencere yap, üç gün üst üste ye"
+   },
+   "lv": {
+    "nom": "sabalansēta ziemas bļoda",
+    "accroche": "mierinošs ēdiens, kas _joprojām der_",
+    "colonne": [
+     "silta bļoda ar olbaltumvielām, ogļhidrātiem un dārzeņiem notur sātu tumšajās dienās",
+     "viena bilde ar lietotni calyra, un es redzu, ko mans karijs tiešām dod"
+    ],
+    "chute": "uztaisi lielu katlu un ēd trīs dienas pēc kārtas"
+   },
+   "cs": {
+    "nom": "vyvážená zimní miska",
+    "accroche": "jídlo pro radost, _co funguje_",
+    "colonne": [
+     "teplá miska s bílkovinami, sacharidy a zeleninou tě zasytí v tmavých dnech, kdy přijdou chutě",
+     "jedna fotka v aplikaci calyra a vidím, co mi moje kari opravdu dá"
+    ],
+    "chute": "uvař velký hrnec a jez ho tři dny"
    }
   },
   {
@@ -438,100 +484,90 @@
    }
   },
   {
-   "type": "atala",
-   "photo": "images/banque/c-couchant.jpg",
+   "type": "loisir",
+   "photo": "images/photos/patinage.jpg",
    "cadrage": {
-    "y": 0.5
+    "y": 0.45
    },
    "en": {
-    "nom": "running in the cold",
-    "accroche": "the cold air _wakes up_ your _whole brain_",
+    "nom": "ice skating",
+    "accroche": "you _can't_ check your phone _on ice_",
     "colonne": [
-     "a short run on a grey day burns off restless energy and gives your week a _goal_ to chase",
-     "_pro tip_: atala builds my runs around my goal and adjusts them every week"
+     "balance needs all of your attention, and every lap you stay up is a small _win_ for your brain"
     ],
-    "chute": "wear layers and go at lunch when it's light"
+    "chute": "most rinks rent skates by the hour"
    },
    "bg": {
-    "nom": "бягане в студа",
-    "accroche": "студеният въздух _събужда_ _целия мозък_",
+    "nom": "кънки на лед",
+    "accroche": "на леда _не можеш_ да гледаш _телефона_",
     "colonne": [
-     "кратко бягане в сив ден изгаря неспокойната енергия и дава на седмицата _цел_",
-     "_съвет_: atala нагласява бяганията ми около целта ми и ги променя всяка седмица"
+     "равновесието иска цялото ти внимание, а всяка обиколка без падане е малка _победа_"
     ],
-    "chute": "облечи се на слоеве и тичай по обяд"
+    "chute": "повечето пързалки дават кънки под наем"
    },
    "de": {
-    "nom": "laufen in der kälte",
-    "accroche": "kalte luft macht dein _ganzes gehirn_ _wach_",
+    "nom": "eislaufen",
+    "accroche": "auf dem eis _kein blick_ aufs _handy_",
     "colonne": [
-     "ein kurzer lauf an grauen tagen baut unruhe ab und gibt deiner woche ein _ziel_",
-     "_pro tipp_: atala baut meine läufe um mein ziel herum und passt sie jede woche an"
+     "gleichgewicht braucht deine ganze aufmerksamkeit, und jede runde ohne sturz ist ein kleiner _sieg_"
     ],
-    "chute": "zieh schichten an und lauf mittags, wenn's hell ist"
+    "chute": "die meisten eisbahnen verleihen schlittschuhe"
    },
    "el": {
-    "nom": "τρέξιμο στο κρύο",
-    "accroche": "ο κρύος αέρας _ξυπνάει_ όλο τον _εγκέφαλο_",
+    "nom": "πατινάζ στον πάγο",
+    "accroche": "δεν κοιτάς το κινητό _πάνω στον πάγο_",
     "colonne": [
-     "ένα σύντομο τρέξιμο σε γκρίζα μέρα καίει την ανησυχία και δίνει στη βδομάδα _στόχο_",
-     "_μικρό tip_: το atala χτίζει τα τρεξίματά μου γύρω από τον στόχο μου και τα προσαρμόζει κάθε εβδομάδα"
+     "η ισορροπία θέλει όλη σου την προσοχή, και κάθε γύρος όρθια είναι μια μικρή _νίκη_"
     ],
-    "chute": "φόρα στρώσεις και βγες το μεσημέρι"
+    "chute": "τα περισσότερα παγοδρόμια νοικιάζουν πατίνια"
    },
    "es-419": {
-    "nom": "correr con frío",
-    "accroche": "el aire frío _despierta_ todo tu _cerebro_",
+    "nom": "patinar sobre hielo",
+    "accroche": "no puedes ver el celular _en el hielo_",
     "colonne": [
-     "una carrera corta en un día gris quema la energía de más y le da a tu semana una _meta_",
-     "_tip extra_: atala arma mis carreras según mi meta y las ajusta cada semana"
+     "el equilibrio pide toda tu atención, y cada vuelta sin caerte es una pequeña _victoria_"
     ],
-    "chute": "ponte capas y sal al mediodía, cuando hay luz"
+    "chute": "casi todas las pistas rentan patines por hora"
    },
    "fr": {
-    "nom": "courir dans le froid",
-    "accroche": "l'air froid _réveille_ tout ton _cerveau_",
+    "nom": "le patin à glace",
+    "accroche": "impossible de regarder ton téléphone _sur la glace_",
     "colonne": [
-     "une petite course par temps gris brûle l'énergie en trop et donne un _objectif_ à ta semaine",
-     "_petite astuce_: atala construit mes sorties autour de mon objectif et les ajuste chaque semaine"
+     "l'équilibre demande toute ton attention, et chaque tour sans tomber est une petite _victoire_"
     ],
-    "chute": "mets des couches et sors à midi quand il fait jour"
+    "chute": "la plupart des patinoires louent des patins à l'heure"
    },
    "hu": {
-    "nom": "futás a hidegben",
-    "accroche": "a hideg levegő _felébreszti_ az _egész agyad_",
+    "nom": "korcsolyázás",
+    "accroche": "a _jégen_ nem tudod _nyomkodni_ a telefont",
     "colonne": [
-     "egy rövid futás egy szürke napon levezeti a nyugtalan energiát, és _célt_ ad a hetednek",
-     "_pro tip_: az atala a célomhoz igazítja a futásaimat, és minden héten finomít rajtuk"
+     "az egyensúly minden figyelmedet leköti, és minden kör, amit állva teszel meg, egy kis _győzelem_"
     ],
-    "chute": "öltözz rétegesen, és menj ebédidőben, amíg világos van"
+    "chute": "a legtöbb pályán óradíjért bérelhetsz korit"
    },
    "it": {
-    "nom": "correre al freddo",
-    "accroche": "l'aria fredda _sveglia_ tutto il _cervello_",
+    "nom": "pattinare sul ghiaccio",
+    "accroche": "non puoi guardare il telefono _sul ghiaccio_",
     "colonne": [
-     "una corsetta in una giornata grigia brucia l'energia in eccesso e dà alla settimana un _obiettivo_",
-     "_piccolo consiglio_: atala costruisce le mie corse intorno al mio obiettivo e le adatta ogni settimana"
+     "l'equilibrio chiede tutta la tua attenzione, e ogni giro in piedi è una piccola _vittoria_"
     ],
-    "chute": "vestiti a strati ed esci a pranzo, quando c'è luce"
+    "chute": "quasi tutte le piste noleggiano i pattini a ore"
    },
    "pt-BR": {
-    "nom": "correr no frio",
-    "accroche": "o ar frio _acorda_ o _cérebro inteiro_",
+    "nom": "patinação no gelo",
+    "accroche": "no gelo você _não consegue_ olhar o _celular_",
     "colonne": [
-     "uma corrida curta num dia cinza queima a energia inquieta e dá à semana um _objetivo_",
-     "_dica_: o atala monta minhas corridas em torno do meu objetivo e ajusta toda semana"
+     "o equilíbrio exige toda a sua atenção, e cada volta sem cair é uma pequena _vitória_ pro cérebro"
     ],
-    "chute": "use camadas e vá no almoço, com luz"
+    "chute": "a maioria das pistas aluga patins por hora"
    },
    "sr": {
-    "nom": "trčanje po hladnoći",
-    "accroche": "hladan vazduh _budi_ _ceo mozak_",
+    "nom": "klizanje",
+    "accroche": "na _ledu_ ne možeš da _gledaš telefon_",
     "colonne": [
-     "kratko trčanje po sivom danu troši nemirnu energiju i daje nedelji _cilj_",
-     "_pro tip_: atala pravi moja trčanja prema mom cilju i prilagođava ih svake nedelje"
+     "ravnoteža traži svu tvoju pažnju, a svaki krug na nogama je mala _pobeda_ za mozak"
     ],
-    "chute": "obuci se slojevito i trči za ručak dok je svetlo"
+    "chute": "većina klizališta iznajmljuje klizaljke na sat"
    }
   }
  ]

@@ -1,0 +1,624 @@
+{
+ "id": "lo-001",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@louaannee_healthy/photo/7712423902181461287",
+  "vues": 1190,
+  "publie_le": "2026-11-26",
+  "accroche": "INSPI SNACKS HEALTHY"
+ },
+ "titre": {
+  "fr": "inspi snacks healthy",
+  "en": "healthy snack ideas",
+  "hu": "egészséges nasi ötletek",
+  "sr": "ideje za zdrave grickalice",
+  "it": "idee snack sani",
+  "ro": "idei de gustări sănătoase",
+  "pt-BR": "ideias de lanches saudáveis"
+ },
+ "legendes": {
+  "fr": "des idées de snacks healthy pour la semaine 🍓\n\n#nutrition #healthy #alimentation #bienetre #snacks",
+  "en": "healthy snack ideas for the week 🍓\n\n#nutrition #healthy #healthysnacks #wellness #snackideas",
+  "hu": "egészséges nasi ötletek a hétre 🍓\n\n#táplálkozás #egészséges #egészségesnasi #életmód #receptek",
+  "sr": "ideje za zdrave grickalice za ovu nedelju 🍓\n\n#ishrana #zdravo #zdravahrana #zdravlje #recepti",
+  "it": "idee per snack sani per la settimana 🍓\n\n#nutrizione #healthy #snacksani #benessere #ricette",
+  "ro": "idei de gustări sănătoase pentru săptămâna asta 🍓\n\n#nutritie #sanatos #gustarisanatoase #wellness #retete",
+  "pt-BR": "ideias de lanches saudáveis pra semana 🍓\n\n#nutricao #saudavel #lanchessaudaveis #bemestar #receitas"
+ },
+ "musique": {
+  "titre": "original sound",
+  "url": "https://www.tiktok.com/music/original-sound-7606122388232735518"
+ },
+ "notes": "Post donné par Adrien le 01/12 (« INSPI SNACKS HEALTHY », 7 slides, 26/11) : « seul changement c'est la dernière slide, parler de Calyra à la place d'Ora ». Remake SANS IA : ses photos de snacks au pixel près (images/source/7712423902181461287), ses légendes effacées par retouche des seuls pixels du texte et réécrites en EB Garamond dans les 7 langues du palier 1. Slide 7 : sa slide Ora (deux téléphones avec l'interface d'Ora) refaite sur son fond gris : son texte (« n'oublie pas de tracker tes macros ! », sa faute « n'oublies » corrigée), la vraie capture de Calyra (libellés traduits, ceux illisibles de la barre du bas effacés), « j'utilise l'appli Calyra : une photo de mon plat suffit ! ». Couverture : sa photo du haut (une célébrité, Hailey Bieber) et celle du bas (des gobelets de marque « common supply » et un « by @dailyeasyrecipess ») remplacées par deux photos de la banque de l'OS (un mug de matcha rose tenu à la main, un bol de yaourt aux fraises) : nos règles (aucune célébrité, aucune marque lisible, aucun @). Sa photo du milieu (galettes de riz aux myrtilles) et ses émojis restent.",
+ "images": {
+  "images/source/7712423902181461287/1.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@louaannee_healthy/photo/7712423902181461287",
+   "slide": 1
+  },
+  "images/source/7712423902181461287/2.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@louaannee_healthy/photo/7712423902181461287",
+   "slide": 2
+  },
+  "images/source/7712423902181461287/3.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@louaannee_healthy/photo/7712423902181461287",
+   "slide": 3
+  },
+  "images/source/7712423902181461287/4.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@louaannee_healthy/photo/7712423902181461287",
+   "slide": 4
+  },
+  "images/source/7712423902181461287/5.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@louaannee_healthy/photo/7712423902181461287",
+   "slide": 5
+  },
+  "images/source/7712423902181461287/6.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@louaannee_healthy/photo/7712423902181461287",
+   "slide": 6
+  },
+  "images/source/7712423902181461287/7.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@louaannee_healthy/photo/7712423902181461287",
+   "slide": 7
+  },
+  "images/banque/matcha-rose.jpg": {
+   "source": "banque",
+   "banque": "737d961a-09e0-42c8-bbd5-faa56cb076fb"
+  },
+  "images/banque/yaourt-fraises.jpg": {
+   "source": "banque",
+   "banque": "0ad8cf7b-a220-45d6-80cf-b80ddf886f4c"
+  }
+ },
+ "slides": [
+  {
+   "image": "images/source/7712423902181461287/1.jpg",
+   "zones": [
+    {
+     "id": "haut",
+     "type": "image",
+     "box": [
+      0,
+      0,
+      1080,
+      630
+     ],
+     "src": "images/banque/matcha-rose.jpg"
+    },
+    {
+     "id": "bas",
+     "type": "image",
+     "box": [
+      0,
+      1290,
+      1080,
+      630
+     ],
+     "src": "images/banque/yaourt-fraises.jpg"
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      60,
+      1106,
+      394,
+      118
+     ],
+     "taille": 36
+    }
+   ],
+   "fr": {
+    "t": "INSPI SNACKS\nHEALTHY"
+   },
+   "en": {
+    "t": "HEALTHY SNACK\nIDEAS"
+   },
+   "hu": {
+    "t": "EGÉSZSÉGES\nNASI ÖTLETEK"
+   },
+   "sr": {
+    "t": "IDEJE ZA ZDRAVE\nGRICKALICE"
+   },
+   "it": {
+    "t": "IDEE SNACK\nSANI"
+   },
+   "ro": {
+    "t": "IDEI DE GUSTĂRI\nSĂNĂTOASE"
+   },
+   "pt-BR": {
+    "t": "IDEIAS DE LANCHES\nSAUDÁVEIS"
+   }
+  },
+  {
+   "image": "images/source/7712423902181461287/2.jpg",
+   "zones": [
+    {
+     "id": "a",
+     "type": "legende",
+     "box": [
+      452,
+      698,
+      392,
+      76
+     ],
+     "taille": 37
+    },
+    {
+     "id": "b",
+     "type": "legende",
+     "box": [
+      42,
+      1310,
+      296,
+      108
+     ],
+     "taille": 25
+    }
+   ],
+   "fr": {
+    "a": "carottes & houmous",
+    "b": "pomme, beurre de\ncacahuète & cannelle"
+   },
+   "en": {
+    "a": "carrots & hummus",
+    "b": "apple, peanut butter\n& cinnamon"
+   },
+   "hu": {
+    "a": "répa & humusz",
+    "b": "alma, mogyoróvaj\n& fahéj"
+   },
+   "sr": {
+    "a": "šargarepa & humus",
+    "b": "jabuka, puter od kikirikija\n& cimet"
+   },
+   "it": {
+    "a": "carote & hummus",
+    "b": "mela, burro di arachidi\n& cannella"
+   },
+   "ro": {
+    "a": "morcovi & humus",
+    "b": "măr, unt de arahide\n& scorțișoară"
+   },
+   "pt-BR": {
+    "a": "cenoura & homus",
+    "b": "maçã, pasta de amendoim\n& canela"
+   }
+  },
+  {
+   "image": "images/source/7712423902181461287/3.jpg",
+   "zones": [
+    {
+     "id": "a",
+     "type": "legende",
+     "box": [
+      434,
+      722,
+      276,
+      116
+     ],
+     "taille": 32
+    },
+    {
+     "id": "b",
+     "type": "legende",
+     "box": [
+      36,
+      1536,
+      330,
+      62
+     ],
+     "taille": 37
+    }
+   ],
+   "fr": {
+    "a": "wraps de laitue\npoulet teriyaki",
+    "b": "salade de carottes"
+   },
+   "en": {
+    "a": "lettuce wraps\nteriyaki chicken",
+    "b": "carrot salad"
+   },
+   "hu": {
+    "a": "salátatekercs\nteriyaki csirkével",
+    "b": "répasaláta"
+   },
+   "sr": {
+    "a": "rolnice od zelene salate\nteriyaki piletina",
+    "b": "salata od šargarepe"
+   },
+   "it": {
+    "a": "wrap di lattuga\npollo teriyaki",
+    "b": "insalata di carote"
+   },
+   "ro": {
+    "a": "rulouri de salată\npui teriyaki",
+    "b": "salată de morcovi"
+   },
+   "pt-BR": {
+    "a": "wraps de alface\nfrango teriyaki",
+    "b": "salada de cenoura"
+   }
+  },
+  {
+   "image": "images/source/7712423902181461287/4.jpg",
+   "zones": [
+    {
+     "id": "a",
+     "type": "legende",
+     "box": [
+      252,
+      850,
+      322,
+      122
+     ],
+     "taille": 33
+    },
+    {
+     "id": "b",
+     "type": "legende",
+     "box": [
+      550,
+      1178,
+      300,
+      182
+     ],
+     "taille": 41
+    }
+   ],
+   "fr": {
+    "a": "wraps de laitue\nthon & concombre",
+    "b": "galettes de riz\nyaourt grec\nmyrtilles"
+   },
+   "en": {
+    "a": "lettuce wraps\ntuna & cucumber",
+    "b": "rice cakes\ngreek yogurt\nblueberries"
+   },
+   "hu": {
+    "a": "salátatekercs\ntonhal & uborka",
+    "b": "puffasztott rizsszelet\ngörög joghurt\náfonya"
+   },
+   "sr": {
+    "a": "rolnice od zelene salate\ntuna & krastavac",
+    "b": "pirinčani krekeri\ngrčki jogurt\nborovnice"
+   },
+   "it": {
+    "a": "wrap di lattuga\ntonno & cetriolo",
+    "b": "gallette di riso\nyogurt greco\nmirtilli"
+   },
+   "ro": {
+    "a": "rulouri de salată\nton & castravete",
+    "b": "rondele de orez\niaurt grecesc\nafine"
+   },
+   "pt-BR": {
+    "a": "wraps de alface\natum & pepino",
+    "b": "biscoitos de arroz\niogurte grego\nmirtilos"
+   }
+  },
+  {
+   "image": "images/source/7712423902181461287/5.jpg",
+   "zones": [
+    {
+     "id": "a",
+     "type": "legende",
+     "box": [
+      732,
+      122,
+      298,
+      112
+     ],
+     "taille": 34
+    },
+    {
+     "id": "b",
+     "type": "legende",
+     "box": [
+      34,
+      1066,
+      398,
+      152
+     ],
+     "taille": 25
+    }
+   ],
+   "fr": {
+    "a": "rouleaux\nthon-concombre",
+    "b": "galettes de riz\nbanane & cottage\nbeurre de cacahuète & grenade\ncottage & avocat"
+   },
+   "en": {
+    "a": "tuna-cucumber\nrolls",
+    "b": "rice cakes\nbanana & cottage cheese\npeanut butter & pomegranate\ncottage cheese & avocado"
+   },
+   "hu": {
+    "a": "tonhalas-uborkás\ntekercs",
+    "b": "puffasztott rizsszelet\nbanán & cottage cheese\nmogyoróvaj & gránátalma\ncottage cheese & avokádó"
+   },
+   "sr": {
+    "a": "rolnice\ntuna-krastavac",
+    "b": "pirinčani krekeri\nbanana & cottage sir\nputer od kikirikija & nar\ncottage sir & avokado"
+   },
+   "it": {
+    "a": "involtini\ntonno-cetriolo",
+    "b": "gallette di riso\nbanana & fiocchi di latte\nburro di arachidi & melograno\nfiocchi di latte & avocado"
+   },
+   "ro": {
+    "a": "rulouri\nton-castravete",
+    "b": "rondele de orez\nbanană & brânză cottage\nunt de arahide & rodie\nbrânză cottage & avocado"
+   },
+   "pt-BR": {
+    "a": "rolinhos\natum-pepino",
+    "b": "biscoitos de arroz\nbanana & cottage\npasta de amendoim & romã\ncottage & abacate"
+   }
+  },
+  {
+   "image": "images/source/7712423902181461287/6.jpg",
+   "zones": [
+    {
+     "id": "a",
+     "type": "legende",
+     "box": [
+      290,
+      560,
+      252,
+      152
+     ],
+     "taille": 31
+    },
+    {
+     "id": "b",
+     "type": "legende",
+     "box": [
+      60,
+      1312,
+      234,
+      112
+     ],
+     "taille": 31
+    }
+   ],
+   "fr": {
+    "a": "laitue\ncottage cheese\navocat",
+    "b": "fromage frais\npoivrons"
+   },
+   "en": {
+    "a": "lettuce\ncottage cheese\navocado",
+    "b": "cream cheese\nmini peppers"
+   },
+   "hu": {
+    "a": "saláta\ncottage cheese\navokádó",
+    "b": "krémsajt\nmini paprika"
+   },
+   "sr": {
+    "a": "zelena salata\ncottage sir\navokado",
+    "b": "krem sir\nmini paprike"
+   },
+   "it": {
+    "a": "lattuga\nfiocchi di latte\navocado",
+    "b": "formaggio fresco\npeperoncini dolci"
+   },
+   "ro": {
+    "a": "salată\nbrânză cottage\navocado",
+    "b": "cremă de brânză\nardei mini"
+   },
+   "pt-BR": {
+    "a": "alface\ncottage\nabacate",
+    "b": "cream cheese\nminipimentões"
+   }
+  },
+  {
+   "image": "images/source/7712423902181461287/7.jpg",
+   "zones": [
+    {
+     "id": "fond",
+     "type": "efface",
+     "box": [
+      0,
+      240,
+      1080,
+      1440
+     ],
+     "efface": "rangs"
+    },
+    {
+     "id": "t1",
+     "type": "texte",
+     "box": [
+      60,
+      262,
+      960,
+      180
+     ],
+     "taille": 61
+    },
+    {
+     "id": "app",
+     "type": "calyra",
+     "box": [
+      250,
+      470,
+      580,
+      950
+     ],
+     "rotation": 4
+    },
+    {
+     "id": "t2",
+     "type": "texte",
+     "box": [
+      40,
+      1436,
+      1000,
+      200
+     ],
+     "taille": 57
+    }
+   ],
+   "fr": {
+    "t1": "n’oublie pas de\ntracker tes macros !",
+    "t2": "j’utilise l’appli Calyra :\nune photo de mon plat suffit !",
+    "carte": {
+     "mois": "février 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MER",
+      "JEU",
+      "VEN",
+      "SAM",
+      "DIM"
+     ],
+     "calories": "Calories",
+     "proteines": "Protéines",
+     "lipides": "Lipides",
+     "glucides": "Glucides",
+     "micronutriments": "Micronutriments",
+     "voir_tout": "Voir tout",
+     "calcium": "Calcium"
+    }
+   },
+   "en": {
+    "t1": "don’t forget to\ntrack your macros!",
+    "t2": "i use the Calyra app:\none photo of my plate is enough!",
+    "carte": {
+     "mois": "February 2026",
+     "jours": [
+      "MON",
+      "TUE",
+      "WED",
+      "THU",
+      "FRI",
+      "SAT",
+      "SUN"
+     ],
+     "calories": "Calories",
+     "proteines": "Protein",
+     "lipides": "Fat",
+     "glucides": "Carbs",
+     "micronutriments": "Micronutrients",
+     "voir_tout": "See all",
+     "calcium": "Calcium"
+    }
+   },
+   "hu": {
+    "t1": "ne felejtsd el\nkövetni a makróidat!",
+    "t2": "a Calyra alkalmazást használom:\negy fotó a tányéromról elég!",
+    "carte": {
+     "mois": "2026. február",
+     "jours": [
+      "H",
+      "K",
+      "SZE",
+      "CS",
+      "P",
+      "SZO",
+      "V"
+     ],
+     "calories": "Kalória",
+     "proteines": "Fehérje",
+     "lipides": "Zsír",
+     "glucides": "Szénhidrát",
+     "micronutriments": "Mikrotápanyagok",
+     "voir_tout": "Mind",
+     "calcium": "Kalcium"
+    }
+   },
+   "sr": {
+    "t1": "ne zaboravi da\npratiš svoje makroe!",
+    "t2": "koristim aplikaciju Calyra:\njedna fotografija tanjira je dovoljna!",
+    "carte": {
+     "mois": "februar 2026.",
+     "jours": [
+      "PON",
+      "UTO",
+      "SRE",
+      "ČET",
+      "PET",
+      "SUB",
+      "NED"
+     ],
+     "calories": "Kalorije",
+     "proteines": "Proteini",
+     "lipides": "Masti",
+     "glucides": "Ugljeni hidrati",
+     "micronutriments": "Mikronutrijenti",
+     "voir_tout": "Sve",
+     "calcium": "Kalcijum"
+    }
+   },
+   "it": {
+    "t1": "non dimenticare di\ntracciare i tuoi macro!",
+    "t2": "uso l’app Calyra:\nbasta una foto del mio piatto!",
+    "carte": {
+     "mois": "febbraio 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MER",
+      "GIO",
+      "VEN",
+      "SAB",
+      "DOM"
+     ],
+     "calories": "Calorie",
+     "proteines": "Proteine",
+     "lipides": "Grassi",
+     "glucides": "Carboidrati",
+     "micronutriments": "Micronutrienti",
+     "voir_tout": "Vedi tutto",
+     "calcium": "Calcio"
+    }
+   },
+   "ro": {
+    "t1": "nu uita să-ți\nurmărești macro-urile!",
+    "t2": "folosesc aplicația Calyra:\no poză cu farfuria mea e de ajuns!",
+    "carte": {
+     "mois": "februarie 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MIE",
+      "JOI",
+      "VIN",
+      "SÂM",
+      "DUM"
+     ],
+     "calories": "Calorii",
+     "proteines": "Proteine",
+     "lipides": "Grăsimi",
+     "glucides": "Carbohidrați",
+     "micronutriments": "Micronutrienți",
+     "voir_tout": "Vezi tot",
+     "calcium": "Calciu"
+    }
+   },
+   "pt-BR": {
+    "t1": "não esquece de\ncontar seus macros!",
+    "t2": "eu uso o app Calyra:\numa foto do meu prato é suficiente!",
+    "carte": {
+     "mois": "fevereiro de 2026",
+     "jours": [
+      "SEG",
+      "TER",
+      "QUA",
+      "QUI",
+      "SEX",
+      "SÁB",
+      "DOM"
+     ],
+     "calories": "Calorias",
+     "proteines": "Proteínas",
+     "lipides": "Gorduras",
+     "glucides": "Carboidratos",
+     "micronutriments": "Micronutrientes",
+     "voir_tout": "Ver tudo",
+     "calcium": "Cálcio"
+    }
+   }
+  }
+ ]
+}

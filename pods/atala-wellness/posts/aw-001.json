@@ -28,16 +28,16 @@
   "titre": "save a prayer",
   "url": "https://www.tiktok.com/music/save-a-prayer-7676605388539693838"
  },
- "notes": "Preuve : « 6 habitudes wellness qui font leurs effets au bout d'une semaine » de @healthy_with_emma6 (12,3 k vues, 20/10), même gabarit (7 slides, l'appli en 5e). Sa slide pub (« mange healthy même au resto », carte CleanMenu) devient la slide Atala : une fille qui court au coucher du soleil (banque, dcb001c3, choisie le 19/11 par Adrien comme « plus aesthetic » que la première) et la carte d'Atala. cta A. Faits vérifiés : déshydratation légère et humeur (Armstrong et al., J. Nutr. 2012) ; lumière du jour le matin, horloge interne et sommeil ; lecture sur écran émissif le soir et endormissement plus lent qu'avec un livre papier (Chang et al., PNAS 2015) ; 120 minutes par semaine dans la nature et bien-être (White et al., Scientific Reports 2019) ; 10 pages par jour ≈ 300 pages par mois. Photos : banque de l'OS (images/banque, ids dans `banque`). Slide Atala réécrite le 20/11 selon le prompt placement_atala (un seul argument, « app like Atala », sans « AI ») : placement A (20/11) : « a running coach app like Atala gives you a plan at your level, even from zero ».",
+ "notes": "Preuve : « 6 habitudes wellness qui font leurs effets au bout d'une semaine » de @healthy_with_emma6 (12,3 k vues, 20/10), même gabarit (7 slides, l'appli en 5e). Sa slide pub (« mange healthy même au resto », carte CleanMenu) devient la slide Atala : une fille qui court au coucher du soleil (banque, dcb001c3, choisie le 19/11 par Adrien comme « plus aesthetic » que la première) et la carte d'Atala. cta A. Faits vérifiés : déshydratation légère et humeur (Armstrong et al., J. Nutr. 2012) ; lumière du jour le matin, horloge interne et sommeil ; lecture sur écran émissif le soir et endormissement plus lent qu'avec un livre papier (Chang et al., PNAS 2015) ; 120 minutes par semaine dans la nature et bien-être (White et al., Scientific Reports 2019) ; 10 pages par jour ≈ 300 pages par mois. Photos : banque de l'OS (images/banque, ids dans `banque`). Slide Atala réécrite le 20/11 selon le prompt placement_atala (un seul argument, « app like Atala », sans « AI ») : placement A (20/11) : « a running coach app like Atala gives you a plan at your level, even from zero ». 01/12 : Atala en pause (29/11), le podz sert Calyra (ordre d'Adrien, pods/CALYRA.md) : la slide d'appli devient la slide Calyra (variante V1, photo de repas repas-01.jpg, la vraie carte calories et macros de l'appli posée dessus).",
  "banque": {
   "images/banque/couverture-a.jpg": "09f1c9b6-c287-48c4-b267-6d8d522fe6ce",
   "images/banque/couverture-b.jpg": "031b1d05-4c68-4fa8-ad65-848a4067177c",
   "images/banque/eau.jpg": "028ba6dc-a764-4ce5-abf9-3f2cdce0c774",
   "images/banque/lumiere.jpg": "0dbcb4b7-cf17-4517-9ed3-4cf523dcb4fd",
   "images/banque/etirement.jpg": "009b4015-94e5-4d07-a7e0-2c4c9df1937a",
-  "images/banque/course.jpg": "dcb001c3-c255-4077-b0ed-a1190b3c40de",
   "images/banque/lecture.jpg": "03299b03-4f96-4930-bff6-fd0f62a7bf1d",
-  "images/banque/dehors.jpg": "037e3034-9866-45f6-a4ec-193f18b36ad4"
+  "images/banque/dehors.jpg": "037e3034-9866-45f6-a4ec-193f18b36ad4",
+  "images/banque/repas-01.jpg": "0f6480b4-0a1a-4018-b4e7-d47f73083ac1"
  },
  "slides": [
   {
@@ -277,87 +277,126 @@
    }
   },
   {
-   "type": "atala",
-   "photo": "images/banque/course.jpg",
-   "cadrage": {
-    "y": 0.78
-   },
+   "type": "calyra",
+   "photo": "images/banque/repas-01.jpg",
    "en": {
-    "titre": "_actually_ start running",
-    "intro": "running is the habit that changed _my energy_ the most",
+    "titre": "know what's _on your plate_",
+    "intro": "eating well is easier when you _actually know_ what you eat",
     "paragraphes": [
-     "i always wanted to run but i _never knew where to start_, so i went too fast and quit after a week",
-     "my tip: a running coach app like Atala gives you _a plan at your level_, even from zero"
+     "i thought i ate healthy, but i had _no idea_ how much protein i was getting",
+     "my tip: the Calyra app gives me the _calories and macros_ of my plate from one photo"
     ],
-    "appli": "Atala : AI Running Coach",
-    "sous": "Reach your running goals",
-    "legende": "the app:"
+    "appli": "Calyra",
+    "sous": "Calorie tracker by photo",
+    "legende": "the app:",
+    "carte": {
+     "calories": "Calories",
+     "proteines": "Protein",
+     "lipides": "Fat",
+     "glucides": "Carbs"
+    }
    },
    "fr": {
-    "titre": "courir, _pour de vrai_",
-    "intro": "courir, c'est l'habitude qui a le plus changé _mon énergie_",
+    "titre": "connais _ton assiette_",
+    "intro": "bien manger, c'est simple quand tu _sais vraiment_ ce que tu manges",
     "paragraphes": [
-     "j'ai toujours voulu courir mais _je savais pas par où commencer_. partie trop vite, j'ai lâché en une semaine",
-     "mon tip : une appli de coaching running comme Atala te donne _un plan à ton niveau_, même de zéro"
+     "je pensais manger sain, mais j'avais _aucune idée_ de mes protéines",
+     "mon tip : l'appli Calyra me donne _les calories et macros_ de mon assiette en une photo"
     ],
-    "appli": "Atala : AI Running Coach",
-    "sous": "Reach your running goals",
-    "legende": "l'appli :"
+    "appli": "Calyra",
+    "sous": "Calorie tracker by photo",
+    "legende": "l'appli :",
+    "carte": {
+     "calories": "Calories",
+     "proteines": "Protéines",
+     "lipides": "Lipides",
+     "glucides": "Glucides"
+    }
    },
    "de": {
-    "titre": "_wirklich_ loslaufen",
-    "intro": "laufen hat _meine energie_ am meisten verändert",
+    "titre": "kenn _deinen teller_",
+    "intro": "gesund essen ist leichter, wenn du _wirklich weißt_, was du isst",
     "paragraphes": [
-     "ich wollte immer laufen, wusste aber _nie wo anfangen_, also lief ich zu schnell und gab nach einer woche auf",
-     "mein tipp: eine lauf-coach-app wie Atala gibt dir _einen plan für dein level_, sogar bei null"
+     "ich dachte, ich esse gesund, aber ich hatte _keine ahnung_ von meinem protein",
+     "mein tipp: die Calyra-App zeigt mir _kalorien und makros_ meines tellers mit einem foto"
     ],
-    "appli": "Atala : AI Running Coach",
-    "sous": "Reach your running goals",
-    "legende": "die app:"
+    "appli": "Calyra",
+    "sous": "Calorie tracker by photo",
+    "legende": "die app:",
+    "carte": {
+     "calories": "Kalorien",
+     "proteines": "Protein",
+     "lipides": "Fett",
+     "glucides": "Kohlenhydrate"
+    }
    },
    "it": {
-    "titre": "inizia _davvero_ a correre",
-    "intro": "correre è l'abitudine che ha cambiato di più _la mia energia_",
+    "titre": "sappi _cosa hai nel piatto_",
+    "intro": "mangiare bene è più facile se _sai davvero_ cosa mangi",
     "paragraphes": [
-     "volevo correre da sempre ma _non sapevo da dove iniziare_: troppo veloce, e dopo una settimana ho mollato",
-     "il mio consiglio: un'app coach per la corsa come Atala ti dà _un piano al tuo livello_, pure da zero"
+     "credevo di mangiare sano, ma _non avevo idea_ di quante proteine prendessi",
+     "il mio consiglio: l'app Calyra mi dà _calorie e macro_ del mio piatto da una foto"
     ],
-    "appli": "Atala : AI Running Coach",
-    "sous": "Reach your running goals",
-    "legende": "l'app:"
+    "appli": "Calyra",
+    "sous": "Calorie tracker by photo",
+    "legende": "l'app:",
+    "carte": {
+     "calories": "Calorie",
+     "proteines": "Proteine",
+     "lipides": "Grassi",
+     "glucides": "Carboidrati"
+    }
    },
    "hu": {
-    "titre": "kezdj el _tényleg_ futni",
-    "intro": "a futás változtatta meg leginkább _az energiámat_",
+    "titre": "tudd, _mi van a tányérodon_",
+    "intro": "egészségesen enni könnyebb, ha _tényleg tudod_, mit eszel",
     "paragraphes": [
-     "mindig futni akartam, de _sosem tudtam, hol kezdjem_, ezért túl gyorsan mentem, és egy hét után feladtam",
-     "a tippem: egy futóedző app, mint az Atala, _a szintedhez illő tervet_ ad, akár nulláról is"
+     "azt hittem, egészségesen eszem, de _fogalmam sem volt_, mennyi fehérjét viszek be",
+     "a tippem: a Calyra alkalmazás egy fotóból megadja a tányérom _kalóriáit és makróit_"
     ],
-    "appli": "Atala : AI Running Coach",
-    "sous": "Reach your running goals",
-    "legende": "az app:"
+    "appli": "Calyra",
+    "sous": "Calorie tracker by photo",
+    "legende": "az app:",
+    "carte": {
+     "calories": "Kalória",
+     "proteines": "Fehérje",
+     "lipides": "Zsír",
+     "glucides": "Szénhidrát"
+    }
    },
    "ro": {
-    "titre": "_chiar_ începe să alergi",
-    "intro": "alergatul, obiceiul care mi-a schimbat cel mai mult _energia_",
+    "titre": "știi _ce ai în farfurie_",
+    "intro": "e mai ușor să mănânci bine când _chiar știi_ ce mănânci",
     "paragraphes": [
-     "voiam mereu să alerg, dar _nu știam de unde să încep_: am pornit prea repede și m-am lăsat după o săptămână",
-     "sfatul meu: o aplicație de running coach ca Atala îți dă _un plan pe nivelul tău_, chiar de la zero"
+     "credeam că mănânc sănătos, dar _nu aveam idee_ câte proteine luam",
+     "sfatul meu: aplicația Calyra îmi dă _caloriile și macronutrienții_ farfuriei dintr-o poză"
     ],
-    "appli": "Atala : AI Running Coach",
-    "sous": "Reach your running goals",
-    "legende": "aplicația:"
+    "appli": "Calyra",
+    "sous": "Calorie tracker by photo",
+    "legende": "aplicația:",
+    "carte": {
+     "calories": "Calorii",
+     "proteines": "Proteine",
+     "lipides": "Grăsimi",
+     "glucides": "Carbohidrați"
+    }
    },
    "el": {
-    "titre": "ξεκίνα _στ' αλήθεια_ τρέξιμο",
-    "intro": "το τρέξιμο άλλαξε πιο πολύ από όλα _την ενέργειά μου_",
+    "titre": "μάθε _τι έχει το πιάτο σου_",
+    "intro": "το καλό φαγητό είναι πιο εύκολο όταν _ξέρεις πραγματικά_ τι τρως",
     "paragraphes": [
-     "ήθελα πάντα να τρέξω αλλά _δεν ήξερα από πού να ξεκινήσω_: πολύ γρήγορα, και τα παράτησα σε μια βδομάδα",
-     "το tip μου: μια εφαρμογή προπονητή όπως η Atala σου δίνει _πλάνο στο επίπεδό σου_, κι από το μηδέν"
+     "νόμιζα ότι έτρωγα υγιεινά, αλλά _δεν είχα ιδέα_ πόση πρωτεΐνη έπαιρνα",
+     "το tip μου: η εφαρμογή Calyra μου δίνει _θερμίδες και macros_ του πιάτου μου από μία φωτό"
     ],
-    "appli": "Atala : AI Running Coach",
-    "sous": "Reach your running goals",
-    "legende": "η εφαρμογή:"
+    "appli": "Calyra",
+    "sous": "Calorie tracker by photo",
+    "legende": "η εφαρμογή:",
+    "carte": {
+     "calories": "Θερμίδες",
+     "proteines": "Πρωτεΐνες",
+     "lipides": "Λιπαρά",
+     "glucides": "Υδατάνθρακες"
+    }
    }
   },
   {
@@ -494,5 +533,6 @@
     "chute": "touch grass: _κυριολεκτικά_ η συμβουλή"
    }
   }
- ]
+ ],
+ "calyra": "V1"
 }

@@ -1,0 +1,493 @@
+{
+ "source_id": "lo-004",
+ "compte": "visionboards4u",
+ "source": {
+  "url": "https://www.tiktok.com/@visionboards4u/photo/7669909708622286111",
+  "vues": 1400000,
+  "publie_le": "2026-08-03",
+  "accroche": "best foods for weight loss"
+ },
+ "type_bleo": "full_test",
+ "titre": "best foods for weight loss 🍓\n\n#healthyfood #healthyeating #weightloss #nutrition #wellness",
+ "langue_source": "en",
+ "musique_titre": "Bancroft by Lemtom",
+ "musique_url": "https://www.tiktok.com/music/Bancroft-7220987005978168069",
+ "inspirations": [],
+ "notes": "Premier original d'après @visionboards4u (3e compte modèle, 02/12) : « best foods for weight loss » (1,4 M vues, 03/08, 5 slides). Sur chaque slide, trois plats l'un sur l'autre, chacun avec son nom en capitales et une phrase blanche ; aucune marque, aucune célébrité. Images PROPRES sans IA : ses lettres recalées dans leur police (une zone par ligne, son texte est aligné à gauche) et refaites par retouche par exemples ; le titre noir de sa couverture (sur le tapis gris) refait par retouche par exemples. Le texte de chaque slide en anglais, minuscules, trois lignes (une par plat ; sa référence montre où poser chacune) ; « fulllonger », sa coquille, corrigée en « full longer ». Slide 6, la DERNIÈRE : la slide Calyra (slide_app), un bol saumon-quinoa de la banque de l'OS (5b5c288b) et la vraie capture de Calyra, libellés anglais ; son texte pont sans appli, réécrit par l'OS avec la pub Calyra. Sa dernière slide à elle (une pub d'une autre appli) n'existe pas dans ce post. Full test. ÉTAT 02/12 : PAS DÉPOSÉ. Rendu propre parfait sur la couverture (titre refait par motif), les baies et le poulet ; ailleurs, des restes de ses lettres et de leur ombre (pommes, pastèque, orange, œufs, concombre, patate douce, avoine, avocat, épinards, thon) : sa police est plus fine que le Classique SemiBold recalé, le masque ne couvre pas tout. À reprendre : élargir l'effacement de l'ombre ou une zone motif serrée par ligne, sans chevauchement (essai motif sur les boîtes entières : pire).",
+ "images": {
+  "images/source/7669909708622286111/1.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@visionboards4u/photo/7669909708622286111",
+   "slide": 1
+  },
+  "images/source/7669909708622286111/2.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@visionboards4u/photo/7669909708622286111",
+   "slide": 2
+  },
+  "images/source/7669909708622286111/3.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@visionboards4u/photo/7669909708622286111",
+   "slide": 3
+  },
+  "images/source/7669909708622286111/4.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@visionboards4u/photo/7669909708622286111",
+   "slide": 4
+  },
+  "images/source/7669909708622286111/5.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@visionboards4u/photo/7669909708622286111",
+   "slide": 5
+  },
+  "images/banque/bol-saumon-quinoa.jpg": {
+   "source": "banque",
+   "banque": "5b5c288b-0e70-4c79-9001-6bbc99b7b461"
+  }
+ },
+ "slides": [
+  {
+   "position": 1,
+   "image": "images/source/7669909708622286111/1.jpg",
+   "zones": [
+    {
+     "id": "titre",
+     "type": "tiktok",
+     "box": [
+      540,
+      1000,
+      300,
+      200
+     ],
+     "efface": "motif"
+    }
+   ],
+   "texte_overlay": "best foods for weight loss",
+   "legende_banque": "two light blue dumbbells on a grey yoga mat on a wooden deck beside a swimming pool in the sun"
+  },
+  {
+   "position": 2,
+   "image": "images/source/7669909708622286111/2.jpg",
+   "zones": [
+    {
+     "id": "a1",
+     "type": "tiktok",
+     "box": [
+      284,
+      244,
+      206,
+      60
+     ],
+     "ancien": "APPLES"
+    },
+    {
+     "id": "a2",
+     "type": "tiktok",
+     "box": [
+      288,
+      304,
+      496,
+      58
+     ],
+     "ancien": "natural sweet snack &"
+    },
+    {
+     "id": "a3",
+     "type": "tiktok",
+     "box": [
+      280,
+      362,
+      288,
+      60
+     ],
+     "ancien": "fiber source"
+    },
+    {
+     "id": "b1",
+     "type": "tiktok",
+     "box": [
+      488,
+      898,
+      336,
+      62
+     ],
+     "ancien": "WATERMELON"
+    },
+    {
+     "id": "b2",
+     "type": "tiktok",
+     "box": [
+      488,
+      960,
+      496,
+      64
+     ],
+     "ancien": "hydrating & low calorie"
+    },
+    {
+     "id": "c1",
+     "type": "tiktok",
+     "box": [
+      256,
+      1528,
+      240,
+      56
+     ],
+     "ancien": "ORANGES"
+    },
+    {
+     "id": "c2",
+     "type": "tiktok",
+     "box": [
+      256,
+      1584,
+      408,
+      60
+     ],
+     "ancien": "refreshing & high in"
+    },
+    {
+     "id": "c3",
+     "type": "tiktok",
+     "box": [
+      256,
+      1644,
+      216,
+      52
+     ],
+     "ancien": "vitamin C"
+    }
+   ],
+   "texte_overlay": "apples: natural sweet snack & fiber source\nwatermelon: hydrating & low calorie\noranges: refreshing & high in vitamin c",
+   "legende_banque": "three bowls stacked top to bottom: green apple slices in a grey bowl, watermelon chunks in a dark bowl, orange wedges in a glass bowl"
+  },
+  {
+   "position": 3,
+   "image": "images/source/7669909708622286111/3.jpg",
+   "zones": [
+    {
+     "id": "a1",
+     "type": "tiktok",
+     "box": [
+      248,
+      216,
+      140,
+      59
+     ],
+     "ancien": "EGGS"
+    },
+    {
+     "id": "a2",
+     "type": "tiktok",
+     "box": [
+      248,
+      275,
+      584,
+      65
+     ],
+     "ancien": "high in protein, keeps you"
+    },
+    {
+     "id": "a3",
+     "type": "tiktok",
+     "box": [
+      234,
+      340,
+      246,
+      66
+     ],
+     "ancien": "fulllonger"
+    },
+    {
+     "id": "b1",
+     "type": "tiktok",
+     "box": [
+      482,
+      898,
+      284,
+      62
+     ],
+     "ancien": "CUCUMBER"
+    },
+    {
+     "id": "b2",
+     "type": "tiktok",
+     "box": [
+      482,
+      960,
+      470,
+      70
+     ],
+     "ancien": "hydrating & low calorie"
+    },
+    {
+     "id": "c1",
+     "type": "tiktok",
+     "box": [
+      186,
+      1482,
+      436,
+      61
+     ],
+     "ancien": "SWEET POTATOES"
+    },
+    {
+     "id": "c2",
+     "type": "tiktok",
+     "box": [
+      178,
+      1543,
+      444,
+      71
+     ],
+     "ancien": "filling & rich in fiber"
+    }
+   ],
+   "texte_overlay": "eggs: high in protein, keeps you full longer\ncucumber: hydrating & low calorie\nsweet potatoes: filling & rich in fiber",
+   "legende_banque": "three photos stacked: halved boiled eggs with black pepper on a white plate, cucumber slices in a glass bowl, two roasted sweet potatoes in a white dish"
+  },
+  {
+   "position": 4,
+   "image": "images/source/7669909708622286111/4.jpg",
+   "zones": [
+    {
+     "id": "a1",
+     "type": "tiktok",
+     "box": [
+      248,
+      218,
+      230,
+      65
+     ],
+     "ancien": "BERRIES"
+    },
+    {
+     "id": "a2",
+     "type": "tiktok",
+     "box": [
+      242,
+      283,
+      590,
+      73
+     ],
+     "ancien": "low in calories & high in"
+    },
+    {
+     "id": "a3",
+     "type": "tiktok",
+     "box": [
+      242,
+      356,
+      142,
+      58
+     ],
+     "ancien": "fiber"
+    },
+    {
+     "id": "b1",
+     "type": "tiktok",
+     "box": [
+      450,
+      850,
+      180,
+      72
+     ],
+     "ancien": "OATS"
+    },
+    {
+     "id": "b2",
+     "type": "tiktok",
+     "box": [
+      450,
+      926,
+      476,
+      72
+     ],
+     "ancien": "filling & gives long"
+    },
+    {
+     "id": "b3",
+     "type": "tiktok",
+     "box": [
+      450,
+      998,
+      380,
+      72
+     ],
+     "ancien": "lasting energy"
+    },
+    {
+     "id": "c1",
+     "type": "tiktok",
+     "box": [
+      210,
+      1482,
+      300,
+      68
+     ],
+     "ancien": "AVOCADO"
+    },
+    {
+     "id": "c2",
+     "type": "tiktok",
+     "box": [
+      210,
+      1550,
+      548,
+      69
+     ],
+     "ancien": "healthy fats that keep"
+    },
+    {
+     "id": "c3",
+     "type": "tiktok",
+     "box": [
+      210,
+      1619,
+      332,
+      75
+     ],
+     "ancien": "you satisfied"
+    }
+   ],
+   "texte_overlay": "berries: low in calories & high in fiber\noats: filling & gives long lasting energy\navocado: healthy fats that keep you satisfied",
+   "legende_banque": "three photos stacked: a white bowl of strawberries, blackberries, blueberries and raspberries, a bowl of rolled oats in milk, halved avocados in a bowl"
+  },
+  {
+   "position": 5,
+   "image": "images/source/7669909708622286111/5.jpg",
+   "zones": [
+    {
+     "id": "a1",
+     "type": "tiktok",
+     "box": [
+      138,
+      394,
+      446,
+      61
+     ],
+     "ancien": "CHICKEN BREAST"
+    },
+    {
+     "id": "a2",
+     "type": "tiktok",
+     "box": [
+      146,
+      455,
+      508,
+      65
+     ],
+     "ancien": "lean protein, supports"
+    },
+    {
+     "id": "a3",
+     "type": "tiktok",
+     "box": [
+      154,
+      520,
+      172,
+      62
+     ],
+     "ancien": "muscle"
+    },
+    {
+     "id": "b1",
+     "type": "tiktok",
+     "box": [
+      450,
+      866,
+      236,
+      62
+     ],
+     "ancien": "SPINACH"
+    },
+    {
+     "id": "b2",
+     "type": "tiktok",
+     "box": [
+      450,
+      928,
+      484,
+      57
+     ],
+     "ancien": "low calorie & nutrient"
+    },
+    {
+     "id": "b3",
+     "type": "tiktok",
+     "box": [
+      450,
+      985,
+      164,
+      61
+     ],
+     "ancien": "dense"
+    },
+    {
+     "id": "c1",
+     "type": "tiktok",
+     "box": [
+      202,
+      1514,
+      164,
+      69
+     ],
+     "ancien": "TUNA"
+    },
+    {
+     "id": "c2",
+     "type": "tiktok",
+     "box": [
+      202,
+      1583,
+      492,
+      79
+     ],
+     "ancien": "high protein & filling"
+    }
+   ],
+   "texte_overlay": "chicken breast: lean protein, supports muscle\nspinach: low calorie & nutrient dense\ntuna: high protein & filling",
+   "legende_banque": "three photos stacked: grilled chicken breasts with roasted broccoli, fresh baby spinach leaves in a clear container, flaked tuna in a dark bowl"
+  },
+  {
+   "position": 6,
+   "image": "images/banque/bol-saumon-quinoa.jpg",
+   "zones": [
+    {
+     "id": "app",
+     "type": "calyra",
+     "box": [
+      262,
+      352,
+      556,
+      1150
+     ],
+     "rotation": 4,
+     "efface": "aucun"
+    }
+   ],
+   "slide_app": true,
+   "carte": {
+    "mois": "February 2026",
+    "jours": [
+     "MON",
+     "TUE",
+     "WED",
+     "THU",
+     "FRI",
+     "SAT",
+     "SUN"
+    ],
+    "calories": "Calories",
+    "proteines": "Protein",
+    "lipides": "Fat",
+    "glucides": "Carbs",
+    "micronutriments": "Micronutrients",
+    "voir_tout": "See all",
+    "calcium": "Calcium"
+   },
+   "texte_overlay": "bonus: know what's on your plate",
+   "legende_banque": "a black bowl of salmon, quinoa, edamame, avocado, cottage cheese and salad with a tilted phone showing a calorie and macros tracking screen"
+  }
+ ]
+}

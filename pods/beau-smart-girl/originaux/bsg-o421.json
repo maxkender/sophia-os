@@ -1,0 +1,60 @@
+{
+  "source_id": "bsg-o421",
+  "type_bleo": "full_test",
+  "titre": "les musées qui m'ont le plus surprise cette année #musee #pourtoi",
+  "musique_titre": "son original - martin",
+  "musique_url": "https://www.tiktok.com/music/son-original-martin-7513636940659559170",
+  "inspirations": [],
+  "notes": "Accroche réécrite après refus du guichet (theme_gagnant). full test. Accroche jamais faite chez nous, sans thème gagnant connu du label. cta C. Récit « je », aucun fait daté. Angle : musées. Routine du 2/12 sur BLEO (par_jour 18 ; angle de placement du label lu avec node ../angle.mjs et appliqué à la slide Sophia ; toute la banque d'images, slide Sophia jamais sur une personne reconnaissable ni sur une appli concurrente ; son en rotation ; validation automatique à 1 h, donc aperçus relus avant dépôt). Jauge : 6 full tests et 12 déclinaisons ; seules les lignes 1 à 6 de la boîte se déclinent, donc 6 déclinaisons et 12 full tests. Lignes sautées : 7, 15 (« backed by science »), 8 et 10 (accroches de plus de 120 caractères), 9 (accroche exigée bancale), 11 (« tinas ai »), 12 (« neurosciences »), 13 (« je notes »), 14 (« ge things »).",
+  "slides": [
+    {
+      "position": 1,
+      "media_id": "ea459b4c",
+      "texte_overlay": "les musées qui m'ont le plus surprise\ncette année",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    },
+    {
+      "position": 2,
+      "media_id": "ca07b70f",
+      "texte_overlay": "si tu ne testes qu'un truc de cette liste :\napprendre un truc sur le monde chaque matin, pendant 7 jours.\ntu me diras.",
+      "texte_sophia": "si tu ne testes qu'un truc de cette liste :\nl'appli Sophia chaque matin, pendant 7 jours.\ntu me diras.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    },
+    {
+      "position": 3,
+      "media_id": "a8c36f15",
+      "texte_overlay": "1. les petits musées sont les meilleurs\n\nmoins de monde,\ndes trésors inattendus.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    },
+    {
+      "position": 4,
+      "media_id": "6127c4b3",
+      "texte_overlay": "2. on n'a pas besoin de tout voir\n\ntrois salles bien vues\nvalent mieux qu'un marathon.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    },
+    {
+      "position": 5,
+      "media_id": "d464c42c",
+      "texte_overlay": "3. mes goûts ont changé\n\nj'aimais les impressionnistes.\nj'adore maintenant le moyen âge.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    },
+    {
+      "position": 6,
+      "media_id": "c511fa3d",
+      "texte_overlay": "4. les gardiens savent tout\n\nposez-leur une question,\nils adorent répondre.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    },
+    {
+      "position": 7,
+      "media_id": "d3b88684",
+      "texte_overlay": "5. j'ai une liste de musées à voir\n\net elle ne fait que s'allonger.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    },
+    {
+      "position": 8,
+      "media_id": "fb352c60",
+      "texte_overlay": "c'est quoi ton musée préféré ?",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    }
+  ]
+}

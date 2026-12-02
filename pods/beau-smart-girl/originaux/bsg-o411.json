@@ -1,0 +1,63 @@
+{
+  "source_id": "bsg-o411",
+  "type_bleo": "declinaison",
+  "parent_contenu_id": "ae45ea41-c9f9-497b-9078-967364c908bb",
+  "titre": "les mots étrangers qui n'existent pas en français #mots #langues #pourtoi",
+  "musique_titre": "the path less travelled",
+  "musique_url": "https://www.tiktok.com/music/the-path-less-travelled-7323527063020619777",
+  "inspirations": [
+    "ae45ea41-c9f9-497b-9078-967364c908bb"
+  ],
+  "notes": "G1, déclinaison de ae45ea41 (« les mots étrangers qui n'existent pas en français », génération 0 ; meilleur passage cs 5,4 k vues, r 6,5), en français. Famille de mon full test bsg-o330, gagnante. 1re déclinaison. cta C. Mots neufs (rien de bsg-o330), définitions usuelles. Routine du 2/12 sur BLEO (par_jour 18 ; angle de placement du label lu avec node ../angle.mjs et appliqué à la slide Sophia ; toute la banque d'images, slide Sophia jamais sur une personne reconnaissable ni sur une appli concurrente ; son en rotation ; validation automatique à 1 h, donc aperçus relus avant dépôt). Jauge : 6 full tests et 12 déclinaisons ; seules les lignes 1 à 6 de la boîte se déclinent, donc 6 déclinaisons et 12 full tests. Lignes sautées : 7, 15 (« backed by science »), 8 et 10 (accroches de plus de 120 caractères), 9 (accroche exigée bancale), 11 (« tinas ai »), 12 (« neurosciences »), 13 (« je notes »), 14 (« ge things »).",
+  "slides": [
+    {
+      "position": 1,
+      "media_id": "c8fc6737",
+      "texte_overlay": "les mots étrangers\nqui n'existent pas en français",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    },
+    {
+      "position": 2,
+      "media_id": "3c1e4392",
+      "texte_overlay": "si tu ne testes qu'un truc de cette liste :\napprendre un truc sur le monde chaque matin, pendant 7 jours.\ntu me diras.",
+      "texte_sophia": "si tu ne testes qu'un truc de cette liste :\nl'appli Sophia chaque matin, pendant 7 jours.\ntu me diras.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    },
+    {
+      "position": 3,
+      "media_id": "a79053e0",
+      "texte_overlay": "1. tsundoku (japonais)\n\nacheter des livres\net les laisser s'empiler sans les lire.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    },
+    {
+      "position": 4,
+      "media_id": "b716ecd9",
+      "texte_overlay": "2. komorebi (japonais)\n\nla lumière du soleil\nqui passe à travers les feuilles.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    },
+    {
+      "position": 5,
+      "media_id": "c42bd6b1",
+      "texte_overlay": "3. lagom (suédois)\n\nni trop, ni trop peu.\njuste ce qu'il faut.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    },
+    {
+      "position": 6,
+      "media_id": "b01b686b",
+      "texte_overlay": "4. gezellig (néerlandais)\n\nla chaleur d'un moment\npartagé entre amis.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    },
+    {
+      "position": 7,
+      "media_id": "e3b8de42",
+      "texte_overlay": "5. cafuné (portugais du brésil)\n\npasser tendrement les doigts\ndans les cheveux de quelqu'un.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    },
+    {
+      "position": 8,
+      "media_id": "a5f8d7f5",
+      "texte_overlay": "tu en connais d'autres ?",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    }
+  ]
+}

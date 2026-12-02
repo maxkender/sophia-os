@@ -1,0 +1,48 @@
+{
+  "source_id": "cs-o275",
+  "type_bleo": "full_test",
+  "titre": "how i keep the group chat from eating my study time #studytok #studytips #focus",
+  "musique_titre": "ghostin ariana grande",
+  "musique_url": "https://www.tiktok.com/music/ghostin-ariana-grande-7194159823079246597",
+  "inspirations": [],
+  "notes": "Full test (BLEO, jauge du 2/12 : 6 full tests sur 13, plus 3 car la boîte n'a que 4 lignes utilisables sans accroche voisine). Accroche jamais faite chez nous ; trois accroches écrites, celle-ci retenue pour son moment précis et sa promesse modeste et vraie. Angle par défaut : l'élève qui comprend les références. Gestes vrais : couper les notifications pendant les séances, regarder à heures fixes, prévenir ses amis, une pause qui nourrit la conversation (slide Sophia, 5), répondre après. Le label sert Sophia (20/11) : texte de base sans appli, une seule slide avec texte_sophia (« a micro-learning app like the Sophia app », culture générale, jamais de révision), sur un item de pause ou d'habitude, sur une photo sans personne. Angle de placement du label (ROUTINE §1.4, 30/11) appliqué à la slide Sophia. Images de toute la banque, son alterné.",
+  "slides": [
+    {
+      "position": 1,
+      "media_id": "54fd3cc6",
+      "texte_overlay": "how i keep the group chat\nfrom eating my study time",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/1.jpg"
+    },
+    {
+      "position": 2,
+      "media_id": "bf624fd4",
+      "texte_overlay": "notifications off while i study.\nthe chat will still be there.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/2.jpg"
+    },
+    {
+      "position": 3,
+      "media_id": "d7d6a967",
+      "texte_overlay": "i check it at set times.\nafter each block, 5 minutes.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/3.jpg"
+    },
+    {
+      "position": 4,
+      "media_id": "d4c26d1f",
+      "texte_overlay": "i tell my friends.\n\"studying till 7, talk after!\"",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/4.jpg"
+    },
+    {
+      "position": 5,
+      "media_id": "3edd964f",
+      "texte_overlay": "my breaks give me things to talk about.\none fun fact and i'm the one who gets the references.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/5.jpg",
+      "texte_sophia": "my breaks give me things to talk about.\none fun fact on a micro-learning app like the Sophia app,\nand i'm the one who gets the references."
+    },
+    {
+      "position": 6,
+      "media_id": "d9ed58ce",
+      "texte_overlay": "i answer everything at once, after.\nit takes 5 minutes, not 2 hours.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/6.jpg"
+    }
+  ]
+}

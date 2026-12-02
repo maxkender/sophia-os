@@ -29,10 +29,10 @@
   "titre": "original sound",
   "url": "https://www.tiktok.com/music/original-sound-7695559841083427592"
  },
- "notes": "Full test (pas de post source) : « 10/10 solo hobbies that actually work if you have adhd », une accroche jamais faite chez nous, au format « 10/10 … if you have adhd » de @traceygreen589 (sa famille à 705 k, 532 k, 169 k). Slide Atala sur une photo de course de la banque (09863ee8), slide Artura sur un tableau ou un musée de la banque (0c839a5a), cta B pour les deux. Les autres loisirs en Seedream.",
+ "notes": "Full test (pas de post source) : « 10/10 solo hobbies that actually work if you have adhd », une accroche jamais faite chez nous, au format « 10/10 … if you have adhd » de @traceygreen589 (sa famille à 705 k, 532 k, 169 k). Slide Atala sur une photo de course de la banque (09863ee8), slide Artura sur un tableau ou un musée de la banque (0c839a5a), cta B pour les deux. Les autres loisirs en Seedream. · 01/12 : la slide Atala devient une slide Calyra (« eating well alone », angle « manger plus sain, comprendre son assiette » d'Adrien, photo de repas de la banque, sans logo ni « pro tip »).",
  "banque": {
-  "images/banque/c-colline.jpg": "09863ee8-3a96-4232-8d2c-eb8528ef2e27",
-  "images/banque/a-galerie2.jpg": "0c839a5a-827d-4442-82c1-6e774a3fd4bd"
+  "images/banque/a-galerie2.jpg": "0c839a5a-827d-4442-82c1-6e774a3fd4bd",
+  "images/banque/repas-010.jpg": "09434366-cf2c-401b-b1df-fea14d476ec8"
  },
  "slides": [
   {
@@ -167,100 +167,136 @@
    }
   },
   {
-   "type": "atala",
-   "photo": "images/banque/c-colline.jpg",
+   "type": "calyra",
+   "photo": "images/banque/repas-010.jpg",
    "cadrage": {
-    "y": 0.6
+    "y": 0.5
    },
    "en": {
-    "nom": "running alone",
-    "accroche": "just you, a _playlist_ and a _plan_",
+    "nom": "eating well alone",
+    "accroche": "a healthy dinner _for one_",
     "colonne": [
-     "a solo run lets a busy brain sort its thoughts, and a weekly plan gives it a _clear next step_",
-     "_pro tip_: atala builds my runs around my goal and adjusts them every week"
+     "cooking for yourself is the easiest time to choose what goes on the plate, no one else to please",
+     "the calyra app helped me see if my solo dinners had enough protein"
     ],
-    "chute": "same time, three days a week"
-   },
-   "bg": {
-    "nom": "бягане сама",
-    "accroche": "само ти, _плейлист_ и _план_",
-    "colonne": [
-     "самостоятелното бягане подрежда пълната глава, а планът дава _следваща стъпка_",
-     "_съвет_: atala нагласява бяганията ми около целта ми и ги променя всяка седмица"
-    ],
-    "chute": "същия час, три пъти седмично"
+    "chute": "one pan, one plate, one vegetable"
    },
    "de": {
-    "nom": "allein laufen",
-    "accroche": "nur du, eine _playlist_ und ein _plan_",
+    "nom": "allein gut essen",
+    "accroche": "ein gesundes abendessen _für dich_",
     "colonne": [
-     "allein zu laufen sortiert einen vollen kopf, und ein plan gibt den _nächsten schritt_",
-     "_pro tipp_: atala baut meine läufe um mein ziel herum und passt sie jede woche an"
+     "für dich allein zu kochen heißt: du entscheidest, was auf den teller kommt, ohne jemandem zu gefallen",
+     "die calyra-app zeigt mir, ob meine solo-abendessen genug protein haben"
     ],
-    "chute": "gleiche uhrzeit, dreimal pro woche"
+    "chute": "eine pfanne, ein teller, ein gemüse"
    },
-   "el": {
-    "nom": "τρέξιμο μόνος",
-    "accroche": "μόνο εσύ, μια _playlist_ και ένα _πλάνο_",
+   "bg": {
+    "nom": "да се храниш добре сам",
+    "accroche": "здравословна вечеря _за един_",
     "colonne": [
-     "το τρέξιμο βάζει σε τάξη ένα γεμάτο μυαλό, και το πλάνο δίνει το _επόμενο βήμα_",
-     "_μικρό tip_: το atala χτίζει τα τρεξίματά μου γύρω από τον στόχο μου και τα προσαρμόζει κάθε εβδομάδα"
+     "когато готвиш за себе си, най-лесно избираш какво да има в чинията, без да угаждаш на никого",
+     "приложението calyra ми помогна да видя дали соловите ми вечери имат достатъчно протеин"
     ],
-    "chute": "ίδια ώρα, τρεις μέρες τη βδομάδα"
+    "chute": "един тиган, една чиния, един зеленчук"
    },
-   "es-419": {
-    "nom": "correr a solas",
-    "accroche": "solo tú, una _playlist_ y un _plan_",
+   "ro": {
+    "nom": "să mănânci bine singur",
+    "accroche": "o cină sănătoasă _pentru unul_",
     "colonne": [
-     "correr a solas ayuda a un cerebro lleno a ordenar sus ideas, y un plan semanal le da el _siguiente paso_",
-     "_tip extra_: atala arma mis carreras según mi meta y las ajusta cada semana"
+     "când gătești pentru tine alegi cel mai ușor ce pui în farfurie, fără să mulțumești pe nimeni",
+     "aplicația calyra m-a ajutat să văd dacă cinele mele solo au destule proteine"
     ],
-    "chute": "misma hora, tres días por semana"
-   },
-   "fr": {
-    "nom": "courir seul",
-    "accroche": "juste toi, une _playlist_ et un _plan_",
-    "colonne": [
-     "courir seul aide un cerveau chargé à trier ses pensées, et un plan lui donne une _prochaine étape_",
-     "_petite astuce_: atala construit mes sorties autour de mon objectif et les ajuste chaque semaine"
-    ],
-    "chute": "même heure, trois jours par semaine"
+    "chute": "o tigaie, o farfurie, o legumă"
    },
    "hu": {
-    "nom": "egyedül futni",
-    "accroche": "csak te, egy _lejátszási lista_ és egy _terv_",
+    "nom": "jól enni egyedül",
+    "accroche": "egészséges vacsora _egy főre_",
     "colonne": [
-     "egy egyéni futás alatt a zsúfolt agy rendezi a gondolatait, a heti terv pedig _világos következő lépést_ ad",
-     "_pro tip_: az atala a célomhoz igazítja a futásaimat, és minden héten finomít rajtuk"
+     "ha magadnak főzöl, te döntöd el, mi kerül a tányérra, senkinek nem kell megfelelni",
+     "a calyra alkalmazás segített látni, van-e elég fehérje a vacsoráimban"
     ],
-    "chute": "ugyanakkor, heti három nap"
-   },
-   "it": {
-    "nom": "correre da soli",
-    "accroche": "solo tu, una _playlist_ e un _piano_",
-    "colonne": [
-     "correre da soli aiuta un cervello pieno a mettere ordine, e un piano settimanale gli dà il _prossimo passo_",
-     "_piccolo consiglio_: atala costruisce le mie corse intorno al mio obiettivo e le adatta ogni settimana"
-    ],
-    "chute": "stessa ora, tre giorni a settimana"
-   },
-   "pt-BR": {
-    "nom": "correr sozinha",
-    "accroche": "só você, uma _playlist_ e um _plano_",
-    "colonne": [
-     "correr sozinha deixa a cabeça cheia se organizar, e um plano dá o _próximo passo_",
-     "_dica_: o atala monta minhas corridas em torno do meu objetivo e ajusta toda semana"
-    ],
-    "chute": "mesmo horário, três vezes por semana"
+    "chute": "egy serpenyő, egy tányér, egy zöldség"
    },
    "sr": {
-    "nom": "trčanje solo",
-    "accroche": "samo ti, _plejlista_ i _plan_",
+    "nom": "dobro jesti sam",
+    "accroche": "zdrava večera _za jednog_",
     "colonne": [
-     "solo trčanje pomaže prenatrpanom mozgu da složi misli, a nedeljni plan mu daje _jasan sledeći korak_",
-     "_pro tip_: atala pravi moja trčanja prema mom cilju i prilagođava ih svake nedelje"
+     "kad kuvaš za sebe, ti biraš šta ide na tanjir, nikome ne moraš da ugodiš",
+     "aplikacija calyra mi je pomogla da vidim da li večere imaju dovoljno proteina"
     ],
-    "chute": "isto vreme, tri dana nedeljno"
+    "chute": "jedan tiganj, jedan tanjir, jedno povrće"
+   },
+   "pt-BR": {
+    "nom": "comer bem sozinho",
+    "accroche": "um jantar saudável _pra um_",
+    "colonne": [
+     "cozinhar pra você mesmo é quando você escolhe o que vai no prato, sem agradar ninguém",
+     "o app calyra me ajudou a ver se meus jantares tinham proteína suficiente"
+    ],
+    "chute": "uma panela, um prato, um legume"
+   },
+   "fr": {
+    "nom": "bien manger seul",
+    "accroche": "un dîner sain _pour un_",
+    "colonne": [
+     "cuisiner pour soi, c'est le moment le plus simple pour choisir ce qu'il y a dans l'assiette",
+     "l'appli calyra m'a montré si mes dîners en solo avaient assez de protéines"
+    ],
+    "chute": "une poêle, une assiette, un légume"
+   },
+   "it": {
+    "nom": "mangiare bene da soli",
+    "accroche": "una cena sana _per uno_",
+    "colonne": [
+     "cucinare per te è il momento più facile per scegliere cosa mettere nel piatto, senza accontentare nessuno",
+     "l'app calyra mi ha mostrato se le mie cene da sola avevano abbastanza proteine"
+    ],
+    "chute": "una padella, un piatto, una verdura"
+   },
+   "es-419": {
+    "nom": "comer bien a solas",
+    "accroche": "una cena sana _para uno_",
+    "colonne": [
+     "cocinar para ti es el momento más fácil para elegir qué va en el plato, sin complacer a nadie",
+     "la app calyra me ayudó a ver si mis cenas a solas tenían suficiente proteína"
+    ],
+    "chute": "un sartén, un plato, una verdura"
+   },
+   "el": {
+    "nom": "να τρως καλά μόνος",
+    "accroche": "ένα υγιεινό δείπνο _για έναν_",
+    "colonne": [
+     "όταν μαγειρεύεις για σένα διαλέγεις πιο εύκολα τι μπαίνει στο πιάτο, χωρίς να ευχαριστήσεις κανέναν",
+     "η εφαρμογή calyra μου έδειξε αν τα δείπνα μου είχαν αρκετή πρωτεΐνη"
+    ],
+    "chute": "ένα τηγάνι, ένα πιάτο, ένα λαχανικό"
+   },
+   "tr": {
+    "nom": "tek başına iyi beslenmek",
+    "accroche": "_kendine_ sağlıklı bir akşam yemeği",
+    "colonne": [
+     "kendine yemek yapmak tabağı seçmenin en kolay anı, memnun edilecek kimse yok",
+     "calyra uygulaması tek başıma yediğim akşamlarda yeterli protein alıp almadığımı gösterdi"
+    ],
+    "chute": "bir tava, bir tabak, bir sebze"
+   },
+   "lv": {
+    "nom": "ēst labi vienatnē",
+    "accroche": "veselīgas vakariņas _sev vienai_",
+    "colonne": [
+     "gatavot sev ir vieglākais brīdis izvēlēties, kas būs šķīvī, nevienam citam nav jāpatīk",
+     "lietotne calyra palīdzēja redzēt, vai manās vakariņās vienatnē pietiek olbaltumvielu"
+    ],
+    "chute": "viena panna, viens šķīvis, viens dārzenis"
+   },
+   "cs": {
+    "nom": "jíst dobře o samotě",
+    "accroche": "zdravá večeře _jen pro tebe_",
+    "colonne": [
+     "vařit sama sobě je nejsnazší chvíle vybrat, co bude na talíři, nikoho jiného nemusíš uspokojit",
+     "aplikace calyra mi ukázala, jestli mají moje večeře o samotě dost bílkovin"
+    ],
+    "chute": "jedna pánev, jeden talíř, jedna zelenina"
    }
   },
   {

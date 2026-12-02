@@ -11,7 +11,8 @@
   "sl": "hobiji za to zimo, zaradi katerih boš bolj zanimiva",
   "de": "hobbys für diesen winter, die dich interessanter machen",
   "sk": "koníčky na túto zimu, vďaka ktorým budeš zaujímavejšia",
-  "sv": "hobbys att börja med i vinter som gör dig mer intressant"
+  "sv": "hobbys att börja med i vinter som gör dig mer intressant",
+  "hu": "hobbik erre a télre, amik érdekesebbé tesznek"
  },
  "legendes": {
   "en": "winter is long, make it the season you learned something. pick one <3 #girlblogger #winterhobbies #learning #selfimprovement #booktok",
@@ -24,7 +25,8 @@
   "sl": "zima je dolga, naj bo letni čas, ko si se nečesa naučila. izberi enega <3 #girlblogger #zimskihobiji #učenje #osebnirazvoj #booktok",
   "de": "der winter ist lang, mach ihn zu der jahreszeit, in der du etwas gelernt hast. such dir eins aus <3 #girlblogger #winterhobbys #lernen #selbstverbesserung #booktokdeutschland",
   "sk": "zima je dlhá, nech je to obdobie, keď si sa niečo naučila. vyber si jeden <3 #girlblogger #zimnekonicky #ucenie #osobnyrozvoj #booktok",
-  "sv": "vintern är lång, gör den till årstiden då du lärde dig något. välj en <3 #girlblogger #vinterhobbys #lärande #självutveckling #booktoksverige"
+  "sv": "vintern är lång, gör den till årstiden då du lärde dig något. välj en <3 #girlblogger #vinterhobbys #lärande #självutveckling #booktoksverige",
+  "hu": "hosszú a tél, legyen ez az évszak, amikor tanultál valamit. válassz egyet <3 #girlblogger #télihobbik #tanulás #önfejlesztés #booktok"
  },
  "musique": {
   "titre": "life is moving",
@@ -99,6 +101,9 @@
    },
    "sv": {
     "titre": "hobbys att börja\nmed i vinter som\ngör dig mer\nintressant"
+   },
+   "hu": {
+    "titre": "hobbik erre a\ntélre, amik\nérdekesebbé\ntesznek"
    }
   },
   {
@@ -188,6 +193,13 @@
     "paragraphes": [
      "En penna, ett block och tio minuter varje kväll. skriv av en kort dikt med din finaste handstil och ta reda på vem som skrev den.",
      "Handstilen blir vacker, och du avslutar vintern med en bok full av dikter"
+    ]
+   },
+   "hu": {
+    "titre": "1. kalligráfia",
+    "paragraphes": [
+     "Egy toll, egy füzet és esténként tíz perc. írj le a legszebb kézírásoddal egy rövid verset, és nézz utána, ki írta.",
+     "A kézírásod gyönyörű lesz, és a tél végére egy füzetnyi versed lesz"
     ]
    }
   },
@@ -279,6 +291,13 @@
      "Lär dig namnen på fåglarna du ser varje dag. börja med tre, och lägg märke till vilka som stannar hela vintern.",
      "Varje promenad blir en liten lek, och plötsligt hör du dem överallt"
     ]
+   },
+   "hu": {
+    "titre": "2. madarak az ablakod előtt",
+    "paragraphes": [
+     "Tanuld meg azoknak a madaraknak a nevét, amiket minden nap látsz. kezdd hárommal, és figyeld meg, melyik marad itt egész télen.",
+     "Minden séta egy kis kereső játék lesz, és mindenhol hallani kezded őket"
+    ]
    }
   },
   {
@@ -364,6 +383,13 @@
     "paragraphes": [
      "En lektion om dagen på Sophia, som varför vi drömmer, med ett litet quiz efteråt. min lilla vinterritual under filten.",
      "Tio minuter, och de långa mörka kvällarna känns plötsligt meningsfulla"
+    ]
+   },
+   "hu": {
+    "titre": "3. minden este egy lecke",
+    "paragraphes": [
+     "Minden nap egy lecke a Sophia appban, például hogy miért álmodunk, a végén egy kis kvízzel. ez az én kis téli rituálém a takaró alatt.",
+     "Tíz perc, és a hosszú, sötét esték hirtelen hasznosnak tűnnek"
     ]
    }
   },
@@ -455,6 +481,13 @@
      "Lär dig go, ett brädspel som föddes i kina för tusentals år sedan. svarta och vita stenar, enkla regler, oändlig strategi.",
      "Det lär dig tålamod, och det är det vackraste bräde du kommer att spela på"
     ]
+   },
+   "hu": {
+    "titre": "4. a go játék",
+    "paragraphes": [
+     "Tanulj meg gozni, ez egy több ezer éve kínában született táblajáték. fekete és fehér kövek, nagyon egyszerű szabályok, végtelen stratégia.",
+     "Türelemre tanít, és ez a legszebb tábla, amin valaha játszani fogsz"
+    ]
    }
   },
   {
@@ -545,6 +578,13 @@
      "Gå till en botanisk trädgård en gång i månaden och lär dig namnen på fem växter. kom tillbaka på våren och se dem förändras.",
      "Du kommer aldrig att se på en park på samma sätt igen"
     ]
+   },
+   "hu": {
+    "titre": "5. havonta egy botanikus kert",
+    "paragraphes": [
+     "Menj el havonta egy botanikus kertbe, és tanuld meg öt növény nevét. tavasszal gyere vissza, és nézd meg, hogyan változtak.",
+     "Soha többé nem nézel ugyanúgy egy parkra"
+    ]
    }
   },
   {
@@ -608,6 +648,12 @@
     "lignes": [
      "tack för att du tittade",
      "spara & följ"
+    ]
+   },
+   "hu": {
+    "lignes": [
+     "köszönöm, hogy megnézted",
+     "mentsd el & kövess"
     ]
    }
   }

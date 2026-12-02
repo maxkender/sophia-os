@@ -37,10 +37,10 @@
   "titre": "original sound",
   "url": "https://www.tiktok.com/music/original-sound-7695559841083427592"
  },
- "notes": "Full test (pas de post source) : « 10/10 hobbies for adhd brains that need a reset », une accroche jamais faite chez nous, au format « 10/10 … if you have adhd » de @traceygreen589 (sa famille à 705 k, 532 k, 169 k). Couverture : une IRM neuve, propre à ce post (irm-032). Slide Atala sur une photo de course de la banque (4b88f93a), slide Artura sur un tableau ou un musée de la banque (bd2a0116), cta B pour les deux. Les autres loisirs en Seedream.",
+ "notes": "Full test (pas de post source) : « 10/10 hobbies for adhd brains that need a reset », une accroche jamais faite chez nous, au format « 10/10 … if you have adhd » de @traceygreen589 (sa famille à 705 k, 532 k, 169 k). Couverture : une IRM neuve, propre à ce post (irm-032). Slide Atala sur une photo de course de la banque (4b88f93a), slide Artura sur un tableau ou un musée de la banque (bd2a0116), cta B pour les deux. Les autres loisirs en Seedream. · 01/12 : la slide Atala devient une slide Calyra (« a reset breakfast », angle « manger plus sain, comprendre son assiette » d'Adrien, photo de repas de la banque, sans logo ni « pro tip »).",
  "banque": {
-  "images/banque/c-chemin-dore.jpg": "4b88f93a-47ba-4eed-a9c2-4ece5c47eb9b",
-  "images/banque/a-sculpture-sombre.jpg": "bd2a0116-92fb-494d-bb6c-2e9834ada782"
+  "images/banque/a-sculpture-sombre.jpg": "bd2a0116-92fb-494d-bb6c-2e9834ada782",
+  "images/banque/repas-032.jpg": "04316bf9-723f-489a-96dd-959bb20a0b18"
  },
  "slides": [
   {
@@ -223,136 +223,136 @@
    }
   },
   {
-   "type": "atala",
-   "photo": "images/banque/c-chemin-dore.jpg",
+   "type": "calyra",
+   "photo": "images/banque/repas-032.jpg",
    "cadrage": {
-    "y": 0.6
+    "y": 0.5
    },
    "en": {
-    "nom": "a golden hour run",
-    "accroche": "the light does _half the work_",
+    "nom": "a reset breakfast",
+    "accroche": "the reset starts _with a spoon_",
     "colonne": [
-     "a run at sunset resets a busy day, and a weekly plan keeps the habit going",
-     "_pro tip_: atala builds my runs around my goal and adjusts them every week"
+     "a simple, real breakfast after a messy few days is the smallest win to restart from",
+     "i check it with the calyra app and make sure there's protein in it"
     ],
-    "chute": "go 30 minutes before sunset"
-   },
-   "bg": {
-    "nom": "бягане в златния час",
-    "accroche": "светлината върши _половината работа_",
-    "colonne": [
-     "бягане по залез рестартира натоварения ден, а седмичният план поддържа навика",
-     "_съвет_: atala нагласява бяганията ми около целта ми и ги променя всяка седмица"
-    ],
-    "chute": "тръгни 30 минути преди залеза"
-   },
-   "cs": {
-    "nom": "běh za zlaté hodinky",
-    "accroche": "světlo udělá _půlku práce_",
-    "colonne": [
-     "běh při západu slunce restartuje rušný den a týdenní plán udrží zvyk",
-     "_tip_: aplikace atala staví moje běhy podle mého cíle a každý týden je upravuje"
-    ],
-    "chute": "vyraž 30 minut před západem slunce"
+    "chute": "yogurt, nuts, a drizzle of honey"
    },
    "de": {
-    "nom": "ein lauf zur goldenen stunde",
-    "accroche": "das licht macht _die halbe arbeit_",
+    "nom": "ein reset-frühstück",
+    "accroche": "der reset beginnt _mit einem löffel_",
     "colonne": [
-     "ein lauf bei sonnenuntergang setzt einen vollen tag zurück, und ein wochenplan hält die gewohnheit am laufen",
-     "_pro tipp_: atala baut meine läufe um mein ziel herum und passt sie jede woche an"
+     "ein einfaches, echtes frühstück nach chaotischen tagen ist der kleinste sieg zum neustart",
+     "ich prüfe es mit der calyra-app und achte darauf, dass protein drin ist"
     ],
-    "chute": "geh 30 minuten vor sonnenuntergang los"
+    "chute": "joghurt, nüsse, etwas honig"
    },
-   "el": {
-    "nom": "τρέξιμο στη χρυσή ώρα",
-    "accroche": "το φως κάνει _τη μισή δουλειά_",
+   "bg": {
+    "nom": "закуска за рестарт",
+    "accroche": "рестартът започва _с лъжица_",
     "colonne": [
-     "ένα τρέξιμο στο ηλιοβασίλεμα κάνει reset σε μια βαριά μέρα, και ένα πλάνο κρατά τη συνήθεια",
-     "_μικρό tip_: το atala χτίζει τα τρεξίματά μου γύρω από τον στόχο μου και τα προσαρμόζει κάθε εβδομάδα"
+     "простата истинска закуска след хаотични дни е най-малката победа, от която да тръгнеш",
+     "проверявам я с приложението calyra и гледам да има протеин"
     ],
-    "chute": "βγες 30 λεπτά πριν τη δύση"
-   },
-   "es-419": {
-    "nom": "correr en la hora dorada",
-    "accroche": "la luz hace _la mitad del trabajo_",
-    "colonne": [
-     "correr al atardecer resetea un día pesado, y un plan semanal mantiene el hábito",
-     "_tip extra_: atala arma mis carreras según mi meta y las ajusta cada semana"
-    ],
-    "chute": "sal 30 minutos antes del atardecer"
-   },
-   "fr": {
-    "nom": "courir à l'heure dorée",
-    "accroche": "la lumière fait _la moitié du travail_",
-    "colonne": [
-     "une sortie au coucher du soleil remet une journée chargée à zéro, et un plan garde l'habitude",
-     "_petite astuce_: atala construit mes sorties autour de mon objectif et les ajuste chaque semaine"
-    ],
-    "chute": "va courir 30 minutes avant le coucher du soleil"
-   },
-   "hu": {
-    "nom": "futás aranyórában",
-    "accroche": "a fény _elvégzi a munka felét_",
-    "colonne": [
-     "egy naplementei futás újraindítja a pörgős napot, a heti terv pedig életben tartja a szokást",
-     "_pro tip_: az atala a célomhoz igazítja a futásaimat, és minden héten finomít rajtuk"
-    ],
-    "chute": "menj 30 perccel napnyugta előtt"
-   },
-   "it": {
-    "nom": "correre all'ora d'oro",
-    "accroche": "la luce fa _metà del lavoro_",
-    "colonne": [
-     "una corsa al tramonto resetta una giornata pesante, e un piano settimanale tiene viva l'abitudine",
-     "_piccolo consiglio_: atala costruisce le mie corse intorno al mio obiettivo e le adatta ogni settimana"
-    ],
-    "chute": "esci 30 minuti prima del tramonto"
-   },
-   "lv": {
-    "nom": "skrējiens zelta stundā",
-    "accroche": "gaisma izdara _pusi darba_",
-    "colonne": [
-     "skrējiens saulrietā restartē aizņemtu dienu, un nedēļas plāns notur ieradumu",
-     "_padoms_: lietotne atala veido manus skrējienus pēc mana mērķa un katru nedēļu tos pielāgo"
-    ],
-    "chute": "ej 30 minūtes pirms saulrieta"
-   },
-   "pt-BR": {
-    "nom": "correr na hora dourada",
-    "accroche": "a luz faz _metade do trabalho_",
-    "colonne": [
-     "uma corrida no pôr do sol reseta um dia corrido, e um plano semanal mantém o hábito",
-     "_dica_: o atala monta minhas corridas em torno do meu objetivo e ajusta toda semana"
-    ],
-    "chute": "saia 30 minutos antes do pôr do sol"
+    "chute": "йогурт, ядки и малко мед"
    },
    "ro": {
-    "nom": "alergat la apus",
-    "accroche": "lumina face _jumătate din treabă_",
+    "nom": "un mic dejun de reset",
+    "accroche": "resetul începe _cu o lingură_",
     "colonne": [
-     "o alergare la apus resetează o zi plină, iar un plan săptămânal ține obiceiul în viață",
-     "_sfat_: aplicația atala îmi construiește alergările după obiectivul meu și le ajustează în fiecare săptămână"
+     "un mic dejun simplu și real după câteva zile haotice e cea mai mică victorie de la care repornești",
+     "îl verific cu aplicația calyra și mă asigur că are proteine"
     ],
-    "chute": "pornește cu 30 de minute înainte de apus"
+    "chute": "iaurt, nuci și puțină miere"
+   },
+   "hu": {
+    "nom": "újrakezdő reggeli",
+    "accroche": "az újrakezdés _egy kanállal_ indul",
+    "colonne": [
+     "egy egyszerű, igazi reggeli néhány kaotikus nap után a legkisebb győzelem",
+     "a calyra alkalmazással ellenőrzöm, és figyelek, hogy legyen benne fehérje"
+    ],
+    "chute": "joghurt, dió, egy kis méz"
    },
    "sr": {
-    "nom": "trčanje u zlatni sat",
-    "accroche": "svetlo uradi _pola posla_",
+    "nom": "doručak za restart",
+    "accroche": "restart počinje _kašikom_",
     "colonne": [
-     "trčanje u sumrak resetuje naporan dan, a nedeljni plan održava naviku",
-     "_pro tip_: atala pravi moja trčanja prema mom cilju i prilagođava ih svake nedelje"
+     "jednostavan, pravi doručak posle par haotičnih dana je najmanja pobeda za novi početak",
+     "proverim ga aplikacijom calyra i pazim da ima proteina"
     ],
-    "chute": "izađi 30 minuta pre zalaska"
+    "chute": "jogurt, orašasti plodovi, malo meda"
+   },
+   "pt-BR": {
+    "nom": "um café da manhã de recomeço",
+    "accroche": "o recomeço vem _com uma colher_",
+    "colonne": [
+     "um café da manhã simples e de verdade depois de dias bagunçados é a menor vitória pra recomeçar",
+     "confiro com o app calyra e garanto que tem proteína"
+    ],
+    "chute": "iogurte, castanhas, um fio de mel"
+   },
+   "fr": {
+    "nom": "un petit-déj pour repartir",
+    "accroche": "tout repart _avec une_ cuillère",
+    "colonne": [
+     "un petit-déj simple et vrai après quelques jours en vrac, c'est la plus petite victoire pour repartir",
+     "je le vérifie avec l'appli calyra pour qu'il y ait des protéines"
+    ],
+    "chute": "yaourt, noix, un filet de miel"
+   },
+   "it": {
+    "nom": "una colazione per ripartire",
+    "accroche": "si riparte _con un_ cucchiaio",
+    "colonne": [
+     "una colazione semplice e vera dopo giorni caotici è la vittoria più piccola da cui ripartire",
+     "la controllo con l'app calyra e mi assicuro che ci siano proteine"
+    ],
+    "chute": "yogurt, frutta secca, un filo di miele"
+   },
+   "es-419": {
+    "nom": "un desayuno para reiniciar",
+    "accroche": "el reinicio empieza _con una_ cuchara",
+    "colonne": [
+     "un desayuno simple y real después de unos días caóticos es la victoria más pequeña para volver a empezar",
+     "lo reviso con la app calyra y me aseguro de que tenga proteína"
+    ],
+    "chute": "yogur, nueces, un chorrito de miel"
+   },
+   "el": {
+    "nom": "ένα πρωινό για restart",
+    "accroche": "το restart ξεκινά _με ένα_ κουτάλι",
+    "colonne": [
+     "ένα απλό, αληθινό πρωινό μετά από χαοτικές μέρες είναι η πιο μικρή νίκη για να ξαναρχίσεις",
+     "το ελέγχω με την εφαρμογή calyra και φροντίζω να έχει πρωτεΐνη"
+    ],
+    "chute": "γιαούρτι, ξηροί καρποί, λίγο μέλι"
    },
    "tr": {
-    "nom": "altın saatte koşu",
-    "accroche": "işin _yarısını_ _ışık_ yapar",
+    "nom": "sıfırlama kahvaltısı",
+    "accroche": "sıfırlama _bir kaşıkla_ başlar",
     "colonne": [
-     "gün batımında bir koşu yoğun bir günü sıfırlar, haftalık bir plan da alışkanlığı sürdürür",
-     "_ipucu_: atala uygulaması koşularımı hedefime göre kuruyor ve her hafta ayarlıyor"
+     "dağınık birkaç günden sonra basit, gerçek bir kahvaltı yeniden başlamak için en küçük zafer",
+     "calyra uygulamasıyla kontrol edip içinde protein olduğundan emin oluyorum"
     ],
-    "chute": "gün batımından 30 dakika önce çık"
+    "chute": "yoğurt, kuruyemiş, biraz bal"
+   },
+   "lv": {
+    "nom": "restarta brokastis",
+    "accroche": "restarts sākas _ar karoti_",
+    "colonne": [
+     "vienkāršas, īstas brokastis pēc haotiskām dienām ir mazākā uzvara, no kuras sākt no jauna",
+     "pārbaudu tās ar lietotni calyra un pārliecinos, ka tajās ir olbaltumvielas"
+    ],
+    "chute": "jogurts, rieksti, mazliet medus"
+   },
+   "cs": {
+    "nom": "snídaně na restart",
+    "accroche": "restart začíná _lžící_",
+    "colonne": [
+     "jednoduchá, pořádná snídaně po pár chaotických dnech je nejmenší výhra, od které začít znovu",
+     "ověřím ji v aplikaci calyra a hlídám, aby v ní byly bílkoviny"
+    ],
+    "chute": "jogurt, ořechy, trocha medu"
    }
   },
   {

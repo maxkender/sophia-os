@@ -1,0 +1,1182 @@
+{
+ "id": "rc-001",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@recetassaludables_3/photo/7695430524797570322",
+  "vues": 17800,
+  "publie_le": "2026-10-11",
+  "accroche": "ALMUERZOS ALTOS EN PROTEÍNA PARA LA SEMANA"
+ },
+ "titre": {
+  "es": "almuerzos altos en proteína para la semana",
+  "en": "high-protein lunches for the week",
+  "hu": "fehérjedús ebédek a hétre",
+  "sr": "ručkovi bogati proteinima za celu nedelju",
+  "it": "pranzi proteici per la settimana",
+  "ro": "prânzuri bogate în proteine pentru toată săptămâna",
+  "pt-BR": "almoços ricos em proteína para a semana"
+ },
+ "legendes": {
+  "es": "ideas de almuerzos altos en proteína para toda la semana 🥗\n\n#recetassanas #almuerzosaludable #altoenproteina #comersano #mealprep",
+  "en": "high-protein lunch ideas for the whole week 🥗\n\n#healthyrecipes #highprotein #healthylunch #mealprep #eatclean",
+  "hu": "fehérjedús ebédötletek az egész hétre 🥗\n\n#egeszseges #feherje #ebed #mealprep #receptek",
+  "sr": "ideje za ručkove bogate proteinima za celu nedelju 🥗\n\n#zdravahrana #proteini #rucak #mealprep #recepti",
+  "it": "idee di pranzi proteici per tutta la settimana 🥗\n\n#ricettesane #proteine #pranzosano #mealprep #mangiaresano",
+  "ro": "idei de prânzuri bogate în proteine pentru toată săptămâna 🥗\n\n#retetesanatoase #proteine #pranz #mealprep #mancaresanatoasa",
+  "pt-BR": "ideias de almoços ricos em proteína pra semana toda 🥗\n\n#receitassaudaveis #proteina #almocosaudavel #marmitas #comidasaudavel"
+ },
+ "musique": {
+  "titre": "sonido original",
+  "url": "https://www.tiktok.com/music/sonido-original-7673034501618567944"
+ },
+ "notes": "Post donné par Adrien le 01/12 (@recetassaludables_3, « ALMUERZOS ALTOS EN PROTEÍNA PARA LA SEMANA », 7 slides, 11/10). Remake SANS IA : ses 7 photos au pixel près (images/source/7695430524797570322), ses textes (le titre, le jour, les aliments) effacés par retouche des seuls pixels du texte et réécrits dans les 7 langues du palier 1 ; « Papa deshidratada » (des frites de patate douce) devenu « Camote al horno ». Le logo gravé de la planche (slide 4) flouté, le mot « Morning » de l'assiette (couverture) effacé. Slide 8 AJOUTÉE (demande d'Adrien : « à la fin une slide sur Calyra ») : « Domingo », une photo de la banque de l'OS (saumon, riz, brocoli) et la vraie capture de Calyra, libellés traduits.",
+ "images": {
+  "images/source/7695430524797570322/1.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@recetassaludables_3/photo/7695430524797570322",
+   "slide": 1
+  },
+  "images/source/7695430524797570322/2.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@recetassaludables_3/photo/7695430524797570322",
+   "slide": 2
+  },
+  "images/source/7695430524797570322/3.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@recetassaludables_3/photo/7695430524797570322",
+   "slide": 3
+  },
+  "images/source/7695430524797570322/4.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@recetassaludables_3/photo/7695430524797570322",
+   "slide": 4
+  },
+  "images/source/7695430524797570322/5.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@recetassaludables_3/photo/7695430524797570322",
+   "slide": 5
+  },
+  "images/source/7695430524797570322/6.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@recetassaludables_3/photo/7695430524797570322",
+   "slide": 6
+  },
+  "images/source/7695430524797570322/7.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@recetassaludables_3/photo/7695430524797570322",
+   "slide": 7
+  },
+  "images/banque/saumon-riz-brocoli.jpg": {
+   "source": "banque",
+   "banque": "4cfa99bd-0ea9-4557-9cf4-c12022f1de16"
+  }
+ },
+ "slides": [
+  {
+   "image": "images/source/7695430524797570322/1.jpg",
+   "zones": [
+    {
+     "id": "e2",
+     "type": "efface",
+     "box": [
+      92,
+      212,
+      896,
+      92
+     ],
+     "efface": [
+      0,
+      -196
+     ],
+     "contour": [
+      78,
+      196,
+      1002,
+      196,
+      1002,
+      318,
+      990,
+      318,
+      978,
+      318,
+      966,
+      318,
+      954,
+      318,
+      942,
+      318,
+      930,
+      318,
+      918,
+      318,
+      906,
+      318,
+      894,
+      318,
+      882,
+      318,
+      870,
+      318,
+      858,
+      318,
+      846,
+      318,
+      834,
+      318,
+      822,
+      318,
+      810,
+      318,
+      798,
+      318,
+      786,
+      318,
+      774,
+      318,
+      762,
+      315.4,
+      750,
+      311.0,
+      738,
+      306.8,
+      726,
+      302.8,
+      714,
+      299.1,
+      702,
+      295.7,
+      690,
+      292.5,
+      678,
+      289.6,
+      666,
+      286.9,
+      654,
+      284.5,
+      642,
+      282.3,
+      630,
+      280.4,
+      618,
+      278.7,
+      606,
+      277.3,
+      594,
+      276.1,
+      582,
+      275.2,
+      570,
+      274.6,
+      558,
+      274.1,
+      546,
+      274.0,
+      534,
+      274.1,
+      522,
+      274.5,
+      510,
+      275.1,
+      498,
+      275.9,
+      486,
+      277.1,
+      474,
+      278.4,
+      462,
+      280.1,
+      450,
+      281.9,
+      438,
+      284.1,
+      426,
+      286.5,
+      414,
+      289.1,
+      402,
+      292.0,
+      390,
+      295.1,
+      378,
+      298.5,
+      366,
+      302.2,
+      354,
+      306.1,
+      342,
+      310.3,
+      330,
+      314.7,
+      318,
+      318,
+      306,
+      318,
+      294,
+      318,
+      282,
+      318,
+      270,
+      318,
+      258,
+      318,
+      246,
+      318,
+      234,
+      318,
+      222,
+      318,
+      210,
+      318,
+      198,
+      318,
+      186,
+      318,
+      174,
+      318,
+      162,
+      318,
+      150,
+      318,
+      138,
+      318,
+      126,
+      318,
+      114,
+      318,
+      102,
+      318,
+      90,
+      318,
+      78,
+      318
+     ]
+    },
+    {
+     "id": "e3",
+     "type": "efface",
+     "box": [
+      396,
+      266,
+      300,
+      40
+     ],
+     "efface": [
+      0,
+      34
+     ],
+     "contour": [
+      382,
+      297.9,
+      394,
+      294.6,
+      406,
+      291.5,
+      418,
+      288.7,
+      430,
+      286.1,
+      442,
+      283.8,
+      454,
+      281.8,
+      466,
+      280.0,
+      478,
+      278.5,
+      490,
+      277.2,
+      502,
+      276.1,
+      514,
+      275.3,
+      526,
+      274.8,
+      538,
+      274.5,
+      550,
+      274.5,
+      562,
+      274.8,
+      574,
+      275.2,
+      586,
+      276.0,
+      598,
+      277.0,
+      610,
+      278.2,
+      622,
+      279.7,
+      634,
+      281.5,
+      646,
+      283.5,
+      658,
+      285.7,
+      670,
+      288.2,
+      682,
+      291.0,
+      694,
+      294.0,
+      706,
+      297.3,
+      710,
+      322,
+      382,
+      322
+     ]
+    },
+    {
+     "id": "e1",
+     "type": "efface",
+     "box": [
+      92,
+      126,
+      896,
+      86
+     ],
+     "efface": [
+      0,
+      -112
+     ]
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      90,
+      130,
+      900,
+      195
+     ],
+     "taille": 72,
+     "efface": "aucun"
+    },
+    {
+     "id": "m",
+     "type": "masque",
+     "box": [
+      776,
+      1266,
+      150,
+      116
+     ],
+     "couleur": "clair"
+    }
+   ],
+   "es": {
+    "t": "ALMUERZOS ALTOS EN PROTEÍNA PARA LA SEMANA"
+   },
+   "en": {
+    "t": "HIGH-PROTEIN LUNCHES FOR THE WEEK"
+   },
+   "hu": {
+    "t": "FEHÉRJEDÚS EBÉDEK A HÉTRE"
+   },
+   "sr": {
+    "t": "RUČKOVI BOGATI PROTEINIMA ZA CELU NEDELJU"
+   },
+   "it": {
+    "t": "PRANZI PROTEICI PER LA SETTIMANA"
+   },
+   "ro": {
+    "t": "PRÂNZURI BOGATE ÎN PROTEINE PENTRU TOATĂ SĂPTĂMÂNA"
+   },
+   "pt-BR": {
+    "t": "ALMOÇOS RICOS EM PROTEÍNA PARA A SEMANA"
+   }
+  },
+  {
+   "image": "images/source/7695430524797570322/2.jpg",
+   "zones": [
+    {
+     "id": "j",
+     "type": "serif",
+     "box": [
+      400,
+      66,
+      265,
+      82
+     ],
+     "taille": 70
+    },
+    {
+     "id": "a",
+     "type": "serif",
+     "box": [
+      20,
+      280,
+      200,
+      64
+     ],
+     "taille": 44
+    },
+    {
+     "id": "b",
+     "type": "serif",
+     "box": [
+      820,
+      272,
+      230,
+      68
+     ],
+     "taille": 46
+    },
+    {
+     "id": "c",
+     "type": "serif",
+     "box": [
+      230,
+      1350,
+      620,
+      72
+     ],
+     "taille": 41
+    }
+   ],
+   "es": {
+    "j": "Lunes",
+    "a": "Brócoli",
+    "b": "Salmón",
+    "c": "Camote al horno"
+   },
+   "en": {
+    "j": "Monday",
+    "a": "Broccoli",
+    "b": "Salmon",
+    "c": "Baked sweet potato"
+   },
+   "hu": {
+    "j": "Hétfő",
+    "a": "Brokkoli",
+    "b": "Lazac",
+    "c": "Sült édesburgonya"
+   },
+   "sr": {
+    "j": "Ponedeljak",
+    "a": "Brokoli",
+    "b": "Losos",
+    "c": "Pečeni batat"
+   },
+   "it": {
+    "j": "Lunedì",
+    "a": "Broccoli",
+    "b": "Salmone",
+    "c": "Patate dolci al forno"
+   },
+   "ro": {
+    "j": "Luni",
+    "a": "Broccoli",
+    "b": "Somon",
+    "c": "Cartof dulce la cuptor"
+   },
+   "pt-BR": {
+    "j": "Segunda",
+    "a": "Brócolis",
+    "b": "Salmão",
+    "c": "Batata-doce assada"
+   }
+  },
+  {
+   "image": "images/source/7695430524797570322/3.jpg",
+   "zones": [
+    {
+     "id": "j",
+     "type": "serif",
+     "box": [
+      400,
+      46,
+      270,
+      82
+     ],
+     "taille": 70
+    },
+    {
+     "id": "a",
+     "type": "serif",
+     "box": [
+      30,
+      163,
+      210,
+      68
+     ],
+     "taille": 47
+    },
+    {
+     "id": "b",
+     "type": "serif",
+     "box": [
+      755,
+      150,
+      290,
+      68
+     ],
+     "taille": 44
+    },
+    {
+     "id": "c",
+     "type": "serif",
+     "box": [
+      352,
+      610,
+      182,
+      66
+     ],
+     "taille": 48
+    },
+    {
+     "id": "d",
+     "type": "serif",
+     "box": [
+      405,
+      1074,
+      270,
+      72
+     ],
+     "taille": 48
+    }
+   ],
+   "es": {
+    "j": "Martes",
+    "a": "Pepino",
+    "b": "Camarones",
+    "c": "Arroz",
+    "d": "Tomate"
+   },
+   "en": {
+    "j": "Tuesday",
+    "a": "Cucumber",
+    "b": "Shrimp",
+    "c": "Rice",
+    "d": "Tomato"
+   },
+   "hu": {
+    "j": "Kedd",
+    "a": "Uborka",
+    "b": "Garnélarák",
+    "c": "Rizs",
+    "d": "Paradicsom"
+   },
+   "sr": {
+    "j": "Utorak",
+    "a": "Krastavac",
+    "b": "Škampi",
+    "c": "Pirinač",
+    "d": "Paradajz"
+   },
+   "it": {
+    "j": "Martedì",
+    "a": "Cetriolo",
+    "b": "Gamberi",
+    "c": "Riso",
+    "d": "Pomodorini"
+   },
+   "ro": {
+    "j": "Marți",
+    "a": "Castravete",
+    "b": "Creveți",
+    "c": "Orez",
+    "d": "Roșii"
+   },
+   "pt-BR": {
+    "j": "Terça",
+    "a": "Pepino",
+    "b": "Camarão",
+    "c": "Arroz",
+    "d": "Tomate"
+   }
+  },
+  {
+   "image": "images/source/7695430524797570322/4.jpg",
+   "zones": [
+    {
+     "id": "logo",
+     "type": "flou",
+     "box": [
+      450,
+      0,
+      195,
+      64
+     ]
+    },
+    {
+     "id": "j",
+     "type": "serif",
+     "box": [
+      375,
+      70,
+      315,
+      78
+     ],
+     "taille": 67
+    },
+    {
+     "id": "a",
+     "type": "serif",
+     "box": [
+      685,
+      220,
+      265,
+      74
+     ],
+     "taille": 55
+    },
+    {
+     "id": "b",
+     "type": "serif",
+     "box": [
+      155,
+      648,
+      185,
+      66
+     ],
+     "taille": 50
+    },
+    {
+     "id": "c",
+     "type": "serif",
+     "box": [
+      330,
+      1184,
+      410,
+      74
+     ],
+     "taille": 50
+    }
+   ],
+   "es": {
+    "j": "Miércoles",
+    "a": "Aguacate",
+    "b": "Arroz",
+    "c": "Muslo de pollo"
+   },
+   "en": {
+    "j": "Wednesday",
+    "a": "Avocado",
+    "b": "Rice",
+    "c": "Chicken drumsticks"
+   },
+   "hu": {
+    "j": "Szerda",
+    "a": "Avokádó",
+    "b": "Rizs",
+    "c": "Csirkecomb"
+   },
+   "sr": {
+    "j": "Sreda",
+    "a": "Avokado",
+    "b": "Pirinač",
+    "c": "Pileći batak"
+   },
+   "it": {
+    "j": "Mercoledì",
+    "a": "Avocado",
+    "b": "Riso",
+    "c": "Cosce di pollo"
+   },
+   "ro": {
+    "j": "Miercuri",
+    "a": "Avocado",
+    "b": "Orez",
+    "c": "Pulpe de pui"
+   },
+   "pt-BR": {
+    "j": "Quarta",
+    "a": "Abacate",
+    "b": "Arroz",
+    "c": "Coxa de frango"
+   }
+  },
+  {
+   "image": "images/source/7695430524797570322/5.jpg",
+   "zones": [
+    {
+     "id": "j",
+     "type": "serif",
+     "box": [
+      410,
+      72,
+      245,
+      80
+     ],
+     "taille": 70
+    },
+    {
+     "id": "a",
+     "type": "serif",
+     "box": [
+      145,
+      212,
+      210,
+      70
+     ],
+     "taille": 50
+    },
+    {
+     "id": "b",
+     "type": "serif",
+     "box": [
+      850,
+      278,
+      190,
+      74
+     ],
+     "taille": 56
+    },
+    {
+     "id": "c",
+     "type": "serif",
+     "box": [
+      330,
+      1148,
+      420,
+      76
+     ],
+     "taille": 54
+    }
+   ],
+   "es": {
+    "j": "Jueves",
+    "a": "Brócoli",
+    "b": "Pasta",
+    "c": "Pechuga"
+   },
+   "en": {
+    "j": "Thursday",
+    "a": "Broccoli",
+    "b": "Pasta",
+    "c": "Chicken breast"
+   },
+   "hu": {
+    "j": "Csütörtök",
+    "a": "Brokkoli",
+    "b": "Tészta",
+    "c": "Csirkemell"
+   },
+   "sr": {
+    "j": "Četvrtak",
+    "a": "Brokoli",
+    "b": "Pasta",
+    "c": "Piletina"
+   },
+   "it": {
+    "j": "Giovedì",
+    "a": "Broccoli",
+    "b": "Pasta",
+    "c": "Petto di pollo"
+   },
+   "ro": {
+    "j": "Joi",
+    "a": "Broccoli",
+    "b": "Paste",
+    "c": "Piept de pui"
+   },
+   "pt-BR": {
+    "j": "Quinta",
+    "a": "Brócolis",
+    "b": "Macarrão",
+    "c": "Peito de frango"
+   }
+  },
+  {
+   "image": "images/source/7695430524797570322/6.jpg",
+   "zones": [
+    {
+     "id": "j",
+     "type": "serif",
+     "box": [
+      400,
+      116,
+      265,
+      78
+     ],
+     "taille": 68
+    },
+    {
+     "id": "a",
+     "type": "serif",
+     "box": [
+      95,
+      466,
+      215,
+      92
+     ],
+     "taille": 78
+    },
+    {
+     "id": "b",
+     "type": "serif",
+     "box": [
+      730,
+      426,
+      200,
+      74
+     ],
+     "taille": 56
+    },
+    {
+     "id": "c",
+     "type": "serif",
+     "box": [
+      500,
+      1106,
+      300,
+      76
+     ],
+     "taille": 56
+    }
+   ],
+   "es": {
+    "j": "Viernes",
+    "a": "Atún",
+    "b": "Arroz",
+    "c": "Aguacate"
+   },
+   "en": {
+    "j": "Friday",
+    "a": "Tuna",
+    "b": "Rice",
+    "c": "Avocado"
+   },
+   "hu": {
+    "j": "Péntek",
+    "a": "Tonhal",
+    "b": "Rizs",
+    "c": "Avokádó"
+   },
+   "sr": {
+    "j": "Petak",
+    "a": "Tuna",
+    "b": "Pirinač",
+    "c": "Avokado"
+   },
+   "it": {
+    "j": "Venerdì",
+    "a": "Tonno",
+    "b": "Riso",
+    "c": "Avocado"
+   },
+   "ro": {
+    "j": "Vineri",
+    "a": "Ton",
+    "b": "Orez",
+    "c": "Avocado"
+   },
+   "pt-BR": {
+    "j": "Sexta",
+    "a": "Atum",
+    "b": "Arroz",
+    "c": "Abacate"
+   }
+  },
+  {
+   "image": "images/source/7695430524797570322/7.jpg",
+   "zones": [
+    {
+     "id": "j",
+     "type": "serif",
+     "box": [
+      412,
+      74,
+      242,
+      78
+     ],
+     "taille": 68
+    },
+    {
+     "id": "a",
+     "type": "serif",
+     "box": [
+      425,
+      194,
+      210,
+      78
+     ],
+     "taille": 63,
+     "couleur": "clair"
+    },
+    {
+     "id": "b",
+     "type": "serif",
+     "box": [
+      770,
+      1120,
+      225,
+      76
+     ],
+     "taille": 60,
+     "couleur": "clair"
+    },
+    {
+     "id": "c",
+     "type": "serif",
+     "box": [
+      140,
+      1213,
+      282,
+      90
+     ],
+     "taille": 64,
+     "couleur": "clair"
+    }
+   ],
+   "es": {
+    "j": "Sábado",
+    "a": "Carne",
+    "b": "Huevos",
+    "c": "Aguacate"
+   },
+   "en": {
+    "j": "Saturday",
+    "a": "Steak",
+    "b": "Eggs",
+    "c": "Avocado"
+   },
+   "hu": {
+    "j": "Szombat",
+    "a": "Steak",
+    "b": "Tojás",
+    "c": "Avokádó"
+   },
+   "sr": {
+    "j": "Subota",
+    "a": "Stek",
+    "b": "Jaja",
+    "c": "Avokado"
+   },
+   "it": {
+    "j": "Sabato",
+    "a": "Bistecca",
+    "b": "Uova",
+    "c": "Avocado"
+   },
+   "ro": {
+    "j": "Sâmbătă",
+    "a": "Friptură",
+    "b": "Ouă",
+    "c": "Avocado"
+   },
+   "pt-BR": {
+    "j": "Sábado",
+    "a": "Carne",
+    "b": "Ovos",
+    "c": "Abacate"
+   }
+  },
+  {
+   "ajoutee": true,
+   "taille": [
+    1080,
+    1440
+   ],
+   "zones": [
+    {
+     "id": "fond",
+     "type": "image",
+     "box": [
+      0,
+      0,
+      1080,
+      1440
+     ],
+     "src": "images/banque/saumon-riz-brocoli.jpg"
+    },
+    {
+     "id": "j",
+     "type": "serif",
+     "box": [
+      370,
+      56,
+      340,
+      86
+     ],
+     "taille": 70
+    },
+    {
+     "id": "app",
+     "type": "calyra",
+     "box": [
+      600,
+      250,
+      440,
+      900
+     ],
+     "rotation": 5
+    },
+    {
+     "id": "s",
+     "type": "serif",
+     "box": [
+      40,
+      1210,
+      1000,
+      190
+     ],
+     "taille": 46
+    }
+   ],
+   "es": {
+    "j": "Domingo",
+    "s": "le saco una foto al plato y la app Calyra me estima las calorías y los macros",
+    "carte": {
+     "mois": "febrero de 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MIÉ",
+      "JUE",
+      "VIE",
+      "SÁB",
+      "DOM"
+     ],
+     "calories": "Calorías",
+     "proteines": "Proteínas",
+     "lipides": "Grasas",
+     "glucides": "Carbohidratos",
+     "micronutriments": "Micronutrientes",
+     "voir_tout": "Ver todo",
+     "calcium": "Calcio"
+    }
+   },
+   "en": {
+    "j": "Sunday",
+    "s": "i snap my plate and the Calyra app estimates the calories and macros",
+    "carte": {
+     "mois": "February 2026",
+     "jours": [
+      "MON",
+      "TUE",
+      "WED",
+      "THU",
+      "FRI",
+      "SAT",
+      "SUN"
+     ],
+     "calories": "Calories",
+     "proteines": "Protein",
+     "lipides": "Fat",
+     "glucides": "Carbs",
+     "micronutriments": "Micronutrients",
+     "voir_tout": "See all",
+     "calcium": "Calcium"
+    }
+   },
+   "hu": {
+    "j": "Vasárnap",
+    "s": "lefotózom a tányérom, és a Calyra alkalmazás megbecsüli a kalóriát és a makrókat",
+    "carte": {
+     "mois": "2026. február",
+     "jours": [
+      "H",
+      "K",
+      "SZE",
+      "CS",
+      "P",
+      "SZO",
+      "V"
+     ],
+     "calories": "Kalória",
+     "proteines": "Fehérje",
+     "lipides": "Zsír",
+     "glucides": "Szénhidrát",
+     "micronutriments": "Mikrotápanyagok",
+     "voir_tout": "Mind",
+     "calcium": "Kalcium"
+    }
+   },
+   "sr": {
+    "j": "Nedelja",
+    "s": "slikam tanjir, a aplikacija Calyra proceni kalorije i makroe",
+    "carte": {
+     "mois": "februar 2026.",
+     "jours": [
+      "PON",
+      "UTO",
+      "SRE",
+      "ČET",
+      "PET",
+      "SUB",
+      "NED"
+     ],
+     "calories": "Kalorije",
+     "proteines": "Proteini",
+     "lipides": "Masti",
+     "glucides": "Ugljeni hidrati",
+     "micronutriments": "Mikronutrijenti",
+     "voir_tout": "Sve",
+     "calcium": "Kalcijum"
+    }
+   },
+   "it": {
+    "j": "Domenica",
+    "s": "fotografo il piatto e l’app Calyra stima calorie e macro",
+    "carte": {
+     "mois": "febbraio 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MER",
+      "GIO",
+      "VEN",
+      "SAB",
+      "DOM"
+     ],
+     "calories": "Calorie",
+     "proteines": "Proteine",
+     "lipides": "Grassi",
+     "glucides": "Carboidrati",
+     "micronutriments": "Micronutrienti",
+     "voir_tout": "Vedi tutto",
+     "calcium": "Calcio"
+    }
+   },
+   "ro": {
+    "j": "Duminică",
+    "s": "fotografiez farfuria și aplicația Calyra estimează caloriile și macro-urile",
+    "carte": {
+     "mois": "februarie 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MIE",
+      "JOI",
+      "VIN",
+      "SÂM",
+      "DUM"
+     ],
+     "calories": "Calorii",
+     "proteines": "Proteine",
+     "lipides": "Grăsimi",
+     "glucides": "Carbohidrați",
+     "micronutriments": "Micronutrienți",
+     "voir_tout": "Vezi tot",
+     "calcium": "Calciu"
+    }
+   },
+   "pt-BR": {
+    "j": "Domingo",
+    "s": "tiro uma foto do prato e o app Calyra estima as calorias e os macros",
+    "carte": {
+     "mois": "fevereiro de 2026",
+     "jours": [
+      "SEG",
+      "TER",
+      "QUA",
+      "QUI",
+      "SEX",
+      "SÁB",
+      "DOM"
+     ],
+     "calories": "Calorias",
+     "proteines": "Proteínas",
+     "lipides": "Gorduras",
+     "glucides": "Carboidratos",
+     "micronutriments": "Micronutrientes",
+     "voir_tout": "Ver tudo",
+     "calcium": "Cálcio"
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,780 @@
+{
+ "id": "mi-046",
+ "source": {
+  "url": "https://www.tiktok.com/@bdnf.milly/photo/7684514161577053471",
+  "vues": 310800,
+  "publie_le": "2026-09-24",
+  "accroche": "How to / Study / for 10+ / Hours"
+ },
+ "fond": "bordeaux",
+ "type_bleo": "full_test",
+ "musique": {
+  "titre": "825 hp",
+  "url": "https://www.tiktok.com/music/825-hp-6891746453606123521"
+ },
+ "notes": "Full test (jauge du 02/12 : 2 full tests sur 3). Famille « How to [verbe] … » de @bdnf.milly, format de « How to Study for 10+ Hours » (310,8 k vues), fond bordeaux. Slide Sophia (3) : une leçon chaque soir comme un entraînement, logo seul ; cta A. Faits vérifiés : dans la tâche 2-4-6, seuls 6 participants sur 29 ont trouvé la règle du premier coup, la plupart ne testant que des exemples qui la confirmaient (Wason, Quarterly Journal of Experimental Psychology 1960) ; une leçon explicite sur la façon de changer une seule chose à la fois a nettement amélioré les expériences conçues par des enfants de 7 à 10 ans (Chen et Klahr, Child Development 1999) ; demander d'expliquer pas à pas comment marche une mesure politique a fait baisser le sentiment de la comprendre et rendu les avis moins extrêmes (Fernbach, Rogers, Fox et Sloman, Psychological Science 2013). 11 langues. Images : banque (neurones-reseau, irmf-axiale, tep), sans texte.",
+ "titre": {
+  "en": "How to Think like a Scientist",
+  "fr": "Comment penser comme un scientifique",
+  "es": "Cómo pensar como un científico",
+  "es-419": "Cómo pensar como un científico",
+  "it": "Come pensare come uno scienziato",
+  "tr": "Bir bilim insanı gibi nasıl düşünürsün",
+  "pt-BR": "Como pensar como um cientista",
+  "sl": "Kako razmišljati kot znanstvenik",
+  "hr": "Kako razmišljati kao znanstvenik",
+  "de": "Wie du denkst wie ein Wissenschaftler",
+  "hu": "Hogyan gondolkodj, mint egy tudós"
+ },
+ "legendes": {
+  "en": "try to prove yourself wrong #criticalthinking #science #brain #psychology #learning",
+  "fr": "essaie de prouver que tu as tort #espritcritique #science #cerveau #psychologie #apprendre",
+  "es": "intenta demostrar que te equivocas #pensamientocrítico #ciencia #cerebro #psicología #aprender",
+  "es-419": "intenta demostrar que te equivocas #pensamientocrítico #ciencia #cerebro #psicología #aprender",
+  "it": "prova a dimostrare di sbagliare #pensierocritico #scienza #cervello #psicologia #imparare",
+  "tr": "yanıldığını kanıtlamaya çalış #eleştireldüşünme #bilim #beyin #psikoloji #öğrenme",
+  "pt-BR": "tente provar que você está errado #pensamentocritico #ciencia #cerebro #psicologia #aprender",
+  "sl": "poskusi dokazati, da se motiš #kritičnomišljenje #znanost #možgani #psihologija #učenje",
+  "hr": "pokušaj dokazati da nisi u pravu #kritičkomišljenje #znanost #mozak #psihologija #učenje",
+  "de": "versuch, dich selbst zu widerlegen #kritischesdenken #wissenschaft #gehirn #psychologie #lernen",
+  "hu": "próbáld bebizonyítani, hogy tévedsz #kritikusgondolkodás #tudomány #agy #pszichológia #tanulás"
+ },
+ "slides": [
+  {
+   "type": "couverture",
+   "image": "images/neurones-reseau.jpg",
+   "en": {
+    "lignes": [
+     {
+      "t": "How to",
+      "taille": "petit"
+     },
+     {
+      "t": "Think",
+      "taille": "grand"
+     },
+     {
+      "t": "like a",
+      "taille": "petit"
+     },
+     {
+      "t": "Scientist",
+      "taille": "grand"
+     }
+    ],
+    "image_apres": 2
+   },
+   "fr": {
+    "lignes": [
+     {
+      "t": "Comment",
+      "taille": "petit"
+     },
+     {
+      "t": "Penser",
+      "taille": "grand"
+     },
+     {
+      "t": "comme un",
+      "taille": "petit"
+     },
+     {
+      "t": "Scientifique",
+      "taille": "grand"
+     }
+    ],
+    "image_apres": 2
+   },
+   "es": {
+    "lignes": [
+     {
+      "t": "Cómo",
+      "taille": "petit"
+     },
+     {
+      "t": "Pensar",
+      "taille": "grand"
+     },
+     {
+      "t": "como un",
+      "taille": "petit"
+     },
+     {
+      "t": "Científico",
+      "taille": "grand"
+     }
+    ],
+    "image_apres": 2
+   },
+   "es-419": {
+    "lignes": [
+     {
+      "t": "Cómo",
+      "taille": "petit"
+     },
+     {
+      "t": "Pensar",
+      "taille": "grand"
+     },
+     {
+      "t": "como un",
+      "taille": "petit"
+     },
+     {
+      "t": "Científico",
+      "taille": "grand"
+     }
+    ],
+    "image_apres": 2
+   },
+   "it": {
+    "lignes": [
+     {
+      "t": "Come",
+      "taille": "petit"
+     },
+     {
+      "t": "Pensare",
+      "taille": "grand"
+     },
+     {
+      "t": "come uno",
+      "taille": "petit"
+     },
+     {
+      "t": "Scienziato",
+      "taille": "grand"
+     }
+    ],
+    "image_apres": 2
+   },
+   "tr": {
+    "lignes": [
+     {
+      "t": "Bir Bilim İnsanı",
+      "taille": "grand"
+     },
+     {
+      "t": "gibi nasıl",
+      "taille": "petit"
+     },
+     {
+      "t": "Düşünürsün",
+      "taille": "grand"
+     }
+    ],
+    "image_apres": 2
+   },
+   "pt-BR": {
+    "lignes": [
+     {
+      "t": "Como",
+      "taille": "petit"
+     },
+     {
+      "t": "Pensar",
+      "taille": "grand"
+     },
+     {
+      "t": "como um",
+      "taille": "petit"
+     },
+     {
+      "t": "Cientista",
+      "taille": "grand"
+     }
+    ],
+    "image_apres": 2
+   },
+   "sl": {
+    "lignes": [
+     {
+      "t": "Kako",
+      "taille": "petit"
+     },
+     {
+      "t": "Razmišljati",
+      "taille": "grand"
+     },
+     {
+      "t": "kot",
+      "taille": "petit"
+     },
+     {
+      "t": "Znanstvenik",
+      "taille": "grand"
+     }
+    ],
+    "image_apres": 2
+   },
+   "hr": {
+    "lignes": [
+     {
+      "t": "Kako",
+      "taille": "petit"
+     },
+     {
+      "t": "Razmišljati",
+      "taille": "grand"
+     },
+     {
+      "t": "kao",
+      "taille": "petit"
+     },
+     {
+      "t": "Znanstvenik",
+      "taille": "grand"
+     }
+    ],
+    "image_apres": 2
+   },
+   "de": {
+    "lignes": [
+     {
+      "t": "Wie du",
+      "taille": "petit"
+     },
+     {
+      "t": "Denkst",
+      "taille": "grand"
+     },
+     {
+      "t": "wie ein",
+      "taille": "petit"
+     },
+     {
+      "t": "Wissenschaftler",
+      "taille": "grand"
+     }
+    ],
+    "image_apres": 2
+   },
+   "hu": {
+    "lignes": [
+     {
+      "t": "Hogyan",
+      "taille": "petit"
+     },
+     {
+      "t": "Gondolkodj,",
+      "taille": "grand"
+     },
+     {
+      "t": "mint egy",
+      "taille": "petit"
+     },
+     {
+      "t": "Tudós",
+      "taille": "grand"
+     }
+    ],
+    "image_apres": 2
+   }
+  },
+  {
+   "type": "contenu",
+   "en": {
+    "titre": "Try To Prove Yourself Wrong",
+    "blocs": [
+     {
+      "p": "In a classic puzzle, people had to find the rule behind the numbers 2, 4, 6. Only 6 out of 29 found it on their first try: most only tested examples that fitted their first guess, never ones that could prove it wrong."
+     },
+     {
+      "image": "images/irmf-axiale.jpg"
+     },
+     {
+      "p": "A scientist looks for the test that could break the idea. Before you believe something, ask: what result would show I'm wrong?"
+     }
+    ]
+   },
+   "fr": {
+    "titre": "Essaie de prouver que tu as tort",
+    "blocs": [
+     {
+      "p": "Dans une énigme classique, les participants devaient trouver la règle derrière les nombres 2, 4, 6. Seuls 6 sur 29 l'ont trouvée du premier coup : la plupart ne testaient que des exemples qui collaient à leur première idée, jamais ceux qui pouvaient la contredire."
+     },
+     {
+      "image": "images/irmf-axiale.jpg"
+     },
+     {
+      "p": "Un scientifique cherche le test qui pourrait casser son idée. Avant de croire quelque chose, demande-toi : quel résultat montrerait que j'ai tort ?"
+     }
+    ]
+   },
+   "es": {
+    "titre": "Intenta demostrar que te equivocas",
+    "blocs": [
+     {
+      "p": "En un acertijo clásico, la gente tenía que descubrir la regla detrás de los números 2, 4, 6. Solo 6 de 29 la encontraron a la primera: la mayoría solo probaba ejemplos que encajaban con su primera idea, nunca los que podían desmentirla."
+     },
+     {
+      "image": "images/irmf-axiale.jpg"
+     },
+     {
+      "p": "Un científico busca la prueba que podría romper su idea. Antes de creerte algo, pregúntate: ¿qué resultado demostraría que me equivoco?"
+     }
+    ]
+   },
+   "es-419": {
+    "titre": "Intenta demostrar que te equivocas",
+    "blocs": [
+     {
+      "p": "En un acertijo clásico, las personas tenían que encontrar la regla detrás de los números 2, 4, 6. Solo 6 de 29 la encontraron al primer intento: la mayoría solo probaba ejemplos que encajaban con su primera idea, nunca los que podían desmentirla."
+     },
+     {
+      "image": "images/irmf-axiale.jpg"
+     },
+     {
+      "p": "Un científico busca la prueba que podría romper su idea. Antes de creer algo, pregúntate: ¿qué resultado demostraría que me equivoco?"
+     }
+    ]
+   },
+   "it": {
+    "titre": "Prova a dimostrare di sbagliare",
+    "blocs": [
+     {
+      "p": "In un rompicapo classico, le persone dovevano trovare la regola dietro i numeri 2, 4, 6. Solo 6 su 29 l'hanno trovata al primo tentativo: la maggior parte provava solo esempi che confermavano la prima idea, mai quelli che potevano smentirla."
+     },
+     {
+      "image": "images/irmf-axiale.jpg"
+     },
+     {
+      "p": "Uno scienziato cerca la prova che potrebbe far crollare la sua idea. Prima di credere a qualcosa, chiediti: quale risultato dimostrerebbe che sbaglio?"
+     }
+    ]
+   },
+   "tr": {
+    "titre": "Yanıldığını kanıtlamaya çalış",
+    "blocs": [
+     {
+      "p": "Klasik bir bulmacada insanlar 2, 4, 6 sayılarının ardındaki kuralı bulmak zorundaydı. 29 kişiden yalnızca 6'sı ilk denemede buldu: çoğu sadece ilk tahminine uyan örnekleri denedi, onu çürütebilecekleri hiç denemedi."
+     },
+     {
+      "image": "images/irmf-axiale.jpg"
+     },
+     {
+      "p": "Bir bilim insanı fikrini çürütebilecek testi arar. Bir şeye inanmadan önce kendine sor: hangi sonuç yanıldığımı gösterirdi?"
+     }
+    ]
+   },
+   "pt-BR": {
+    "titre": "Tente provar que você está errado",
+    "blocs": [
+     {
+      "p": "Num enigma clássico, as pessoas tinham que descobrir a regra por trás dos números 2, 4, 6. Só 6 de 29 acharam de primeira: a maioria só testava exemplos que combinavam com o primeiro palpite, nunca os que podiam derrubá-lo."
+     },
+     {
+      "image": "images/irmf-axiale.jpg"
+     },
+     {
+      "p": "Um cientista procura o teste que pode derrubar a ideia. Antes de acreditar em algo, pergunte: que resultado mostraria que estou errado?"
+     }
+    ]
+   },
+   "sl": {
+    "titre": "Poskusi dokazati, da se motiš",
+    "blocs": [
+     {
+      "p": "V klasični nalogi so morali ljudje najti pravilo za števili 2, 4, 6. Le 6 od 29 ga je našlo v prvem poskusu: večina je preizkušala le primere, ki so se ujemali z njihovo prvo domnevo, nikoli tistih, ki bi jo lahko ovrgli."
+     },
+     {
+      "image": "images/irmf-axiale.jpg"
+     },
+     {
+      "p": "Znanstvenik išče preizkus, ki bi lahko podrl njegovo zamisel. Preden v nekaj verjameš, se vprašaj: kateri rezultat bi pokazal, da se motim?"
+     }
+    ]
+   },
+   "hr": {
+    "titre": "Pokušaj dokazati da nisi u pravu",
+    "blocs": [
+     {
+      "p": "U klasičnoj zagonetki ljudi su morali pronaći pravilo iza brojeva 2, 4, 6. Samo 6 od 29 našlo ga je iz prvog pokušaja: većina je provjeravala samo primjere koji su se slagali s prvom pretpostavkom, nikad one koji bi je mogli opovrgnuti."
+     },
+     {
+      "image": "images/irmf-axiale.jpg"
+     },
+     {
+      "p": "Znanstvenik traži test koji bi mogao srušiti njegovu ideju. Prije nego što u nešto povjeruješ, pitaj se: koji bi rezultat pokazao da griješim?"
+     }
+    ]
+   },
+   "de": {
+    "titre": "Versuch, dich selbst zu widerlegen",
+    "blocs": [
+     {
+      "p": "In einem klassischen Rätsel sollten Menschen die Regel hinter den Zahlen 2, 4, 6 finden. Nur 6 von 29 fanden sie im ersten Anlauf: Die meisten testeten nur Beispiele, die zu ihrer ersten Vermutung passten, nie solche, die sie hätten widerlegen können."
+     },
+     {
+      "image": "images/irmf-axiale.jpg"
+     },
+     {
+      "p": "Ein Wissenschaftler sucht den Test, der seine Idee kippen könnte. Bevor du etwas glaubst, frag dich: Welches Ergebnis würde zeigen, dass ich falschliege?"
+     }
+    ]
+   },
+   "hu": {
+    "titre": "Próbáld bebizonyítani, hogy tévedsz",
+    "blocs": [
+     {
+      "p": "Egy klasszikus fejtörőben az embereknek a 2, 4, 6 számok mögötti szabályt kellett megtalálniuk. 29-ből csak 6-an találták meg elsőre: a legtöbben csak az első tippjükhöz illő példákat próbálták ki, soha nem azokat, amelyek megcáfolhatták volna."
+     },
+     {
+      "image": "images/irmf-axiale.jpg"
+     },
+     {
+      "p": "Egy tudós azt a próbát keresi, amely megdöntheti az ötletét. Mielőtt elhiszel valamit, kérdezd meg: milyen eredmény mutatná meg, hogy tévedek?"
+     }
+    ]
+   }
+  },
+  {
+   "type": "contenu",
+   "sophia": true,
+   "en": {
+    "titre": "Change One Thing At A Time",
+    "blocs": [
+     {
+      "p": "Good reasoning can be taught. After a short, explicit lesson on changing only one thing at a time in an experiment, children aged 7 to 10 designed much better experiments of their own."
+     },
+     {
+      "p": "Scientific thinking grows with practice and knowledge. Train it every evening, like a training session: one short lesson before bed."
+     },
+     {
+      "image": "sophia"
+     },
+     {
+      "p": "I use Sophia for this: one short lesson before bed, every night, like a training session for the mind."
+     }
+    ]
+   },
+   "fr": {
+    "titre": "Change une seule chose à la fois",
+    "blocs": [
+     {
+      "p": "Bien raisonner, ça s'apprend. Après une courte leçon explicite sur le fait de ne changer qu'une seule chose à la fois dans une expérience, des enfants de 7 à 10 ans ont conçu de bien meilleures expériences eux-mêmes."
+     },
+     {
+      "p": "La pensée scientifique grandit avec la pratique et le savoir. Entraîne-la chaque soir, comme une séance d'entraînement : une courte leçon avant de dormir."
+     },
+     {
+      "image": "sophia"
+     },
+     {
+      "p": "J'utilise Sophia pour ça : une courte leçon avant de dormir, chaque soir, comme une séance d'entraînement pour l'esprit."
+     }
+    ]
+   },
+   "es": {
+    "titre": "Cambia una sola cosa a la vez",
+    "blocs": [
+     {
+      "p": "Razonar bien se puede enseñar. Tras una breve lección explícita sobre cambiar solo una cosa a la vez en un experimento, niños de 7 a 10 años diseñaron experimentos propios mucho mejores."
+     },
+     {
+      "p": "El pensamiento científico crece con práctica y conocimiento. Entrénalo cada noche, como una sesión de entrenamiento: una lección corta antes de dormir."
+     },
+     {
+      "image": "sophia"
+     },
+     {
+      "p": "Uso Sophia para esto: una lección corta antes de dormir, cada noche, como una sesión de entrenamiento para la mente."
+     }
+    ]
+   },
+   "es-419": {
+    "titre": "Cambia una sola cosa a la vez",
+    "blocs": [
+     {
+      "p": "Razonar bien se puede enseñar. Después de una breve lección explícita sobre cambiar solo una cosa a la vez en un experimento, niños de 7 a 10 años diseñaron experimentos propios mucho mejores."
+     },
+     {
+      "p": "El pensamiento científico crece con práctica y conocimiento. Entrénalo cada noche, como una sesión de entrenamiento: una lección corta antes de dormir."
+     },
+     {
+      "image": "sophia"
+     },
+     {
+      "p": "Yo uso Sophia para esto: una lección corta antes de dormir, todas las noches, como una sesión de entrenamiento para la mente."
+     }
+    ]
+   },
+   "it": {
+    "titre": "Cambia una cosa alla volta",
+    "blocs": [
+     {
+      "p": "Ragionare bene si può imparare. Dopo una breve lezione esplicita sul cambiare una sola cosa alla volta in un esperimento, bambini dai 7 ai 10 anni hanno progettato esperimenti propri molto migliori."
+     },
+     {
+      "p": "Il pensiero scientifico cresce con la pratica e la conoscenza. Allenalo ogni sera, come un allenamento: una breve lezione prima di dormire."
+     },
+     {
+      "image": "sophia"
+     },
+     {
+      "p": "Io uso Sophia per questo: una breve lezione prima di dormire, ogni sera, come un allenamento per la mente."
+     }
+    ]
+   },
+   "tr": {
+    "titre": "Aynı anda tek bir şeyi değiştir",
+    "blocs": [
+     {
+      "p": "İyi akıl yürütme öğretilebilir. Bir deneyde aynı anda yalnızca tek bir şeyi değiştirmeye dair kısa ve açık bir dersten sonra 7-10 yaşındaki çocuklar çok daha iyi deneyler tasarladı."
+     },
+     {
+      "p": "Bilimsel düşünme pratik ve bilgiyle büyür. Onu her akşam bir antrenman gibi çalıştır: yatmadan önce kısa bir ders."
+     },
+     {
+      "image": "sophia"
+     },
+     {
+      "p": "Bunun için Sophia kullanıyorum: her gece yatmadan önce kısa bir ders, zihin için bir antrenman gibi."
+     }
+    ]
+   },
+   "pt-BR": {
+    "titre": "Mude uma coisa de cada vez",
+    "blocs": [
+     {
+      "p": "Raciocinar bem pode ser ensinado. Depois de uma aula curta e explícita sobre mudar só uma coisa de cada vez num experimento, crianças de 7 a 10 anos criaram experimentos próprios muito melhores."
+     },
+     {
+      "p": "O pensamento científico cresce com prática e conhecimento. Treine toda noite, como um treino: uma lição curta antes de dormir."
+     },
+     {
+      "image": "sophia"
+     },
+     {
+      "p": "Eu uso a Sophia para isso: uma lição curta antes de dormir, toda noite, como um treino para a mente."
+     }
+    ]
+   },
+   "sl": {
+    "titre": "Spreminjaj eno stvar naenkrat",
+    "blocs": [
+     {
+      "p": "Dobro sklepanje se da naučiti. Po kratki, jasni lekciji o tem, da v poskusu spreminjaš le eno stvar naenkrat, so otroci med 7. in 10. letom zasnovali veliko boljše lastne poskuse."
+     },
+     {
+      "p": "Znanstveno razmišljanje raste z vajo in znanjem. Treniraj ga vsak večer, kot trening: kratka lekcija pred spanjem."
+     },
+     {
+      "image": "sophia"
+     },
+     {
+      "p": "Za to uporabljam Sophio: kratka lekcija pred spanjem, vsak večer, kot trening za um."
+     }
+    ]
+   },
+   "hr": {
+    "titre": "Mijenjaj jednu stvar odjednom",
+    "blocs": [
+     {
+      "p": "Dobro zaključivanje može se naučiti. Nakon kratke, jasne lekcije o tome da se u pokusu mijenja samo jedna stvar odjednom, djeca od 7 do 10 godina osmislila su mnogo bolje vlastite pokuse."
+     },
+     {
+      "p": "Znanstveno razmišljanje raste vježbom i znanjem. Treniraj ga svake večeri, kao trening: kratka lekcija prije spavanja."
+     },
+     {
+      "image": "sophia"
+     },
+     {
+      "p": "Za to koristim Sophiju: kratka lekcija prije spavanja, svake večeri, kao trening za um."
+     }
+    ]
+   },
+   "de": {
+    "titre": "Ändere immer nur eine Sache",
+    "blocs": [
+     {
+      "p": "Gutes Denken lässt sich lernen. Nach einer kurzen, klaren Lektion darüber, in einem Experiment immer nur eine Sache zu ändern, entwarfen Kinder zwischen 7 und 10 Jahren deutlich bessere eigene Experimente."
+     },
+     {
+      "p": "Wissenschaftliches Denken wächst mit Übung und Wissen. Trainier es jeden Abend, wie eine Trainingseinheit: eine kurze Lektion vor dem Schlafen."
+     },
+     {
+      "image": "sophia"
+     },
+     {
+      "p": "Ich nutze Sophia dafür: eine kurze Lektion vor dem Schlafen, jeden Abend, wie ein Training für den Kopf."
+     }
+    ]
+   },
+   "hu": {
+    "titre": "Egyszerre csak egy dolgot változtass",
+    "blocs": [
+     {
+      "p": "A jó érvelés tanulható. Egy rövid, egyértelmű lecke után arról, hogy egy kísérletben egyszerre csak egy dolgot változtassanak, a 7–10 éves gyerekek sokkal jobb saját kísérleteket terveztek."
+     },
+     {
+      "p": "A tudományos gondolkodás gyakorlással és tudással nő. Edzd minden este, mint egy edzést: egy rövid lecke lefekvés előtt."
+     },
+     {
+      "image": "sophia"
+     },
+     {
+      "p": "Én erre a Sophiát használom: egy rövid lecke lefekvés előtt, minden este, mint egy edzés az elmének."
+     }
+    ]
+   }
+  },
+  {
+   "type": "contenu",
+   "en": {
+    "titre": "Explain How It Works",
+    "blocs": [
+     {
+      "p": "People often feel they understand an issue far better than they do. When asked to explain step by step how a policy would actually work, they rated their understanding lower and their opinions became less extreme."
+     },
+     {
+      "image": "images/tep.jpg"
+     },
+     {
+      "p": "When you hold a strong opinion, try explaining the mechanism behind it in detail. Where you get stuck is where you need to learn more."
+     }
+    ]
+   },
+   "fr": {
+    "titre": "Explique comment ça marche",
+    "blocs": [
+     {
+      "p": "On croit souvent comprendre un sujet bien mieux qu'en réalité. Quand on demandait aux gens d'expliquer pas à pas comment une mesure politique fonctionnerait vraiment, ils jugeaient leur compréhension plus faible et leurs avis devenaient moins extrêmes."
+     },
+     {
+      "image": "images/tep.jpg"
+     },
+     {
+      "p": "Quand tu as un avis tranché, essaie d'en expliquer le mécanisme en détail. Là où tu bloques, c'est là qu'il te reste à apprendre."
+     }
+    ]
+   },
+   "es": {
+    "titre": "Explica cómo funciona",
+    "blocs": [
+     {
+      "p": "A menudo creemos entender un tema mucho mejor de lo que lo entendemos. Cuando se pidió a la gente que explicara paso a paso cómo funcionaría de verdad una medida política, puntuaron más bajo su comprensión y sus opiniones se volvieron menos extremas."
+     },
+     {
+      "image": "images/tep.jpg"
+     },
+     {
+      "p": "Cuando tengas una opinión muy firme, intenta explicar su mecanismo en detalle. Donde te atasques es donde te falta aprender."
+     }
+    ]
+   },
+   "es-419": {
+    "titre": "Explica cómo funciona",
+    "blocs": [
+     {
+      "p": "Muchas veces creemos entender un tema mucho mejor de lo que en realidad lo entendemos. Cuando se les pidió a las personas explicar paso a paso cómo funcionaría de verdad una medida política, calificaron más bajo su comprensión y sus opiniones se volvieron menos extremas."
+     },
+     {
+      "image": "images/tep.jpg"
+     },
+     {
+      "p": "Cuando tengas una opinión muy firme, intenta explicar su mecanismo a detalle. Donde te atores es donde te falta aprender."
+     }
+    ]
+   },
+   "it": {
+    "titre": "Spiega come funziona",
+    "blocs": [
+     {
+      "p": "Spesso crediamo di capire un tema molto meglio di quanto lo capiamo davvero. Quando alle persone veniva chiesto di spiegare passo per passo come funzionerebbe davvero una misura politica, valutavano più bassa la loro comprensione e le loro opinioni diventavano meno estreme."
+     },
+     {
+      "image": "images/tep.jpg"
+     },
+     {
+      "p": "Quando hai un'opinione netta, prova a spiegarne il meccanismo nei dettagli. Dove ti blocchi, è lì che devi ancora imparare."
+     }
+    ]
+   },
+   "tr": {
+    "titre": "Nasıl işlediğini açıkla",
+    "blocs": [
+     {
+      "p": "İnsanlar çoğu zaman bir konuyu gerçekte olduğundan çok daha iyi anladıklarını sanır. Bir politikanın gerçekte nasıl işleyeceğini adım adım açıklamaları istendiğinde, anlayışlarını daha düşük puanladılar ve görüşleri daha az aşırı hâle geldi."
+     },
+     {
+      "image": "images/tep.jpg"
+     },
+     {
+      "p": "Güçlü bir görüşün olduğunda, arkasındaki mekanizmayı ayrıntılı açıklamayı dene. Takıldığın yer, daha öğrenmen gereken yerdir."
+     }
+    ]
+   },
+   "pt-BR": {
+    "titre": "Explique como funciona",
+    "blocs": [
+     {
+      "p": "Muitas vezes achamos que entendemos um assunto bem melhor do que entendemos. Quando pediram às pessoas para explicar passo a passo como uma política funcionaria de verdade, elas deram nota menor à própria compreensão e as opiniões ficaram menos extremas."
+     },
+     {
+      "image": "images/tep.jpg"
+     },
+     {
+      "p": "Quando tiver uma opinião forte, tente explicar o mecanismo por trás dela em detalhe. Onde você travar é onde ainda falta aprender."
+     }
+    ]
+   },
+   "sl": {
+    "titre": "Razloži, kako deluje",
+    "blocs": [
+     {
+      "p": "Pogosto mislimo, da neko temo razumemo veliko bolje, kot jo v resnici. Ko so ljudje morali korak za korakom razložiti, kako bi neki politični ukrep v resnici deloval, so svoje razumevanje ocenili niže, njihova mnenja pa so postala manj skrajna."
+     },
+     {
+      "image": "images/tep.jpg"
+     },
+     {
+      "p": "Ko imaš močno mnenje, poskusi podrobno razložiti mehanizem v ozadju. Kjer se zatakneš, tam se moraš še učiti."
+     }
+    ]
+   },
+   "hr": {
+    "titre": "Objasni kako radi",
+    "blocs": [
+     {
+      "p": "Često mislimo da neku temu razumijemo mnogo bolje nego što je zaista razumijemo. Kad su ljudi morali korak po korak objasniti kako bi neka politička mjera zaista funkcionirala, svoje su razumijevanje ocijenili nižim, a mišljenja su im postala manje krajnja."
+     },
+     {
+      "image": "images/tep.jpg"
+     },
+     {
+      "p": "Kad imaš čvrsto mišljenje, pokušaj detaljno objasniti mehanizam iza njega. Gdje zapneš, tu još trebaš učiti."
+     }
+    ]
+   },
+   "de": {
+    "titre": "Erklär, wie es funktioniert",
+    "blocs": [
+     {
+      "p": "Oft glauben wir, ein Thema viel besser zu verstehen, als wir es tun. Als Menschen Schritt für Schritt erklären sollten, wie eine politische Maßnahme tatsächlich funktionieren würde, schätzten sie ihr Verständnis niedriger ein, und ihre Meinungen wurden weniger extrem."
+     },
+     {
+      "image": "images/tep.jpg"
+     },
+     {
+      "p": "Wenn du eine feste Meinung hast, versuch den Mechanismus dahinter im Detail zu erklären. Wo du hängen bleibst, gibt es noch etwas zu lernen."
+     }
+    ]
+   },
+   "hu": {
+    "titre": "Magyarázd el, hogyan működik",
+    "blocs": [
+     {
+      "p": "Gyakran azt hisszük, sokkal jobban értünk egy témát, mint valójában. Amikor az embereknek lépésről lépésre el kellett magyarázniuk, hogyan működne valójában egy politikai intézkedés, alacsonyabbra értékelték a megértésüket, és a véleményük kevésbé lett szélsőséges."
+     },
+     {
+      "image": "images/tep.jpg"
+     },
+     {
+      "p": "Ha erős véleményed van, próbáld részletesen elmagyarázni a mögötte lévő mechanizmust. Ahol elakadsz, ott van még mit tanulnod."
+     }
+    ]
+   }
+  }
+ ]
+}

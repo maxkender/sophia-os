@@ -1,0 +1,56 @@
+-- 0901 : podz 42 « Remakes @louaannee_healthy (Calyra) » et son label
+--   `louaannee_calyra`, lancé par Adrien le 01/12 (« fais podz 100% podz
+--   calyra en tier 1 de ce compte : https://www.tiktok.com/@louaannee_healthy/
+--   photo/7712423902181461287 ; seul changement c'est la dernière slide,
+--   parler de calyra à la place de ora »).
+--   Modèle : @louaannee_healthy (en français, 553 abonnés), des diaporamas
+--   d'idées de snacks et de repas sains (photos de plats avec une petite
+--   légende), « INSPI SNACKS HEALTHY » ; sa dernière slide place un compteur
+--   de calories en photo (Ora) : chez nous, Calyra à sa place.
+--   Le podz refait SES posts, sans IA : ses photos au pixel près, ses
+--   légendes effacées (retouche des seuls pixels du texte) et réécrites dans
+--   la langue du compte, sa dernière slide refaite avec la vraie capture de
+--   Calyra (libellés traduits).
+-- Label dédié, 100 % podz, qui sert Calyra SEULE (label_applications et
+-- labels.application_id). Genre femme.
+-- PALIER 1 dès la création (0875) : le déclencheur `pods_palier_entree` le met
+-- au palier 1 et ouvre 7 langues : le français (sa langue), puis les plus
+-- recrutées sur 28 jours.
+-- BLEO : même écart « même famille » que les autres labels 100 % podz (6 jours).
+-- Validation automatique 1 h après le dépôt (0881).
+-- Le jeton de l'agent est posé à part (empreinte seulement, jamais en clair).
+-- ✅ Appliquée le 2026-12-01 (MCP). Additive, idempotente.
+
+set lock_timeout = '5s';
+
+insert into public.labels (slug, nom, couleur, genre, application_id)
+select 'louaannee_calyra', 'louaannee_calyra', '#7FA37A', 'femme', a.id
+from public.applications a
+where a.slug = 'calyra'
+on conflict (slug) do nothing;
+
+insert into public.label_applications (label_id, application_id)
+select l.id, a.id
+from public.labels l
+join public.applications a on a.slug = 'calyra'
+where l.slug = 'louaannee_calyra'
+on conflict (label_id, application_id) do nothing;
+
+insert into public.pods (slug, nom, label_id, auto_validation, auto_validation_heures, langues, langues_pretes)
+select 'remakes_louaannee', 'Remakes @louaannee_healthy (Calyra)', l.id, true, 1, array['fr'], array['fr']
+from public.labels l
+where l.slug = 'louaannee_calyra'
+on conflict (slug) do nothing;
+
+-- Les 7 langues ouvertes par le déclencheur (fr, en, hu, sr, it, ro, pt-BR le
+-- 01/12), prêtes (lo-001 traduit dans les sept).
+update public.pods
+   set langues_pretes = array['fr', 'en', 'hu', 'sr', 'it', 'ro', 'pt-BR']
+ where slug = 'remakes_louaannee'
+   and langues_pretes = array['fr'];
+
+update public.reglages
+   set valeur = jsonb_set(valeur, '{garde_fous,meme_famille_jours_labels,louaannee_calyra}', '6'::jsonb)
+ where cle = 'bleo'
+   and valeur->'garde_fous' ? 'meme_famille_jours_labels'
+   and not (valeur->'garde_fous'->'meme_famille_jours_labels' ? 'louaannee_calyra');

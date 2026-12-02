@@ -1,0 +1,744 @@
+{
+ "id": "mi-045",
+ "source": {
+  "url": "https://www.tiktok.com/@bdnf.milly/photo/7681333188714646814",
+  "vues": 367000,
+  "publie_le": "2026-09-03",
+  "accroche": "The secret / to / Memorizing / Anything"
+ },
+ "fond": "sarcelle",
+ "type_bleo": "full_test",
+ "musique": {
+  "titre": "original sound",
+  "url": "https://www.tiktok.com/music/original-sound-7358342888574470945"
+ },
+ "notes": "Full test (jauge du 02/12 : 2 full tests sur 3). Famille « The secret to … » de @bdnf.milly (« The secret to Memorizing Anything », 367 k vues), fond sarcelle. Slide Sophia (3) : une leçon chaque soir comme un entraînement, logo seul ; cta C. Faits vérifiés : en classe de sciences au collège, les élèves réussissaient mieux aux contrôles les notions travaillées en petits quiz que celles seulement relues (McDaniel, Agarwal, Huelser, McDermott et Roediger, Journal of Educational Psychology 2011) ; se tester jusqu'à trouver la bonne réponse, puis recommencer lors de plusieurs séances espacées (« réapprentissage successif ») fait retenir bien plus longtemps (Rawson et Dunlosky, Journal of Experimental Psychology: General 2011) ; des étudiants à qui l'on avait expliqué que le trac peut aider à réussir ont eu de meilleurs scores en maths au GRE, à l'entraînement comme au vrai examen (Jamieson, Mendes, Blackstock et Schmader, Journal of Experimental Social Psychology 2010). 11 langues. Images : banque (irm-coronale, irm-axiale, golgi), sans texte.",
+ "titre": {
+  "en": "The secret to Acing your Exams",
+  "fr": "Le secret pour réussir tes examens",
+  "es": "El secreto para bordar tus exámenes",
+  "es-419": "El secreto para arrasar en tus exámenes",
+  "it": "Il segreto per spaccare agli esami",
+  "tr": "Sınavlarda başarılı olmanın sırrı",
+  "pt-BR": "O segredo para arrasar nas provas",
+  "sl": "Skrivnost odličnih izpitov",
+  "hr": "Tajna odličnih ispita",
+  "de": "Das Geheimnis, Prüfungen zu rocken",
+  "hu": "A titok, hogy kitűnően vizsgázz"
+ },
+ "legendes": {
+  "en": "practise the exam before the exam #exams #studytips #studymotivation #brain #learning",
+  "fr": "entraîne-toi à l'examen avant l'examen #examens #méthodedetravail #révisions #cerveau #apprendre",
+  "es": "practica el examen antes del examen #exámenes #técnicasdeestudio #estudiar #cerebro #aprender",
+  "es-419": "practica el examen antes del examen #exámenes #tipsdeestudio #estudiar #cerebro #aprender",
+  "it": "allenati all'esame prima dell'esame #esami #metododistudio #studiare #cervello #imparare",
+  "tr": "sınavı sınavdan önce çalış #sınav #dersçalışma #motivasyon #beyin #öğrenme",
+  "pt-BR": "treine a prova antes da prova #provas #dicasdeestudo #estudos #cerebro #aprender",
+  "sl": "vadi izpit pred izpitom #izpiti #učnenavade #učenje #možgani #znanje",
+  "hr": "vježbaj ispit prije ispita #ispiti #tehnikeučenja #učenje #mozak #znanje",
+  "de": "üb die prüfung vor der prüfung #prüfungen #lerntipps #lernen #gehirn #motivation",
+  "hu": "gyakorold a vizsgát a vizsga előtt #vizsga #tanulásimódszerek #tanulás #agy #motiváció"
+ },
+ "slides": [
+  {
+   "type": "couverture",
+   "image": "images/irm-coronale.jpg",
+   "en": {
+    "lignes": [
+     {
+      "t": "The secret to",
+      "taille": "petit"
+     },
+     {
+      "t": "Acing",
+      "taille": "grand"
+     },
+     {
+      "t": "your",
+      "taille": "petit"
+     },
+     {
+      "t": "Exams",
+      "taille": "grand"
+     }
+    ],
+    "image_apres": 2
+   },
+   "fr": {
+    "lignes": [
+     {
+      "t": "Le secret pour",
+      "taille": "petit"
+     },
+     {
+      "t": "Réussir",
+      "taille": "grand"
+     },
+     {
+      "t": "tes Examens",
+      "taille": "grand"
+     }
+    ],
+    "image_apres": 2
+   },
+   "es": {
+    "lignes": [
+     {
+      "t": "El secreto para",
+      "taille": "petit"
+     },
+     {
+      "t": "Bordar",
+      "taille": "grand"
+     },
+     {
+      "t": "tus Exámenes",
+      "taille": "grand"
+     }
+    ],
+    "image_apres": 2
+   },
+   "es-419": {
+    "lignes": [
+     {
+      "t": "El secreto para",
+      "taille": "petit"
+     },
+     {
+      "t": "Arrasar",
+      "taille": "grand"
+     },
+     {
+      "t": "en tus Exámenes",
+      "taille": "grand"
+     }
+    ],
+    "image_apres": 2
+   },
+   "it": {
+    "lignes": [
+     {
+      "t": "Il segreto per",
+      "taille": "petit"
+     },
+     {
+      "t": "Spaccare",
+      "taille": "grand"
+     },
+     {
+      "t": "agli Esami",
+      "taille": "grand"
+     }
+    ],
+    "image_apres": 2
+   },
+   "tr": {
+    "lignes": [
+     {
+      "t": "Sınavlarda",
+      "taille": "grand"
+     },
+     {
+      "t": "başarılı olmanın",
+      "taille": "petit"
+     },
+     {
+      "t": "Sırrı",
+      "taille": "grand"
+     }
+    ],
+    "image_apres": 2
+   },
+   "pt-BR": {
+    "lignes": [
+     {
+      "t": "O segredo para",
+      "taille": "petit"
+     },
+     {
+      "t": "Arrasar",
+      "taille": "grand"
+     },
+     {
+      "t": "nas Provas",
+      "taille": "grand"
+     }
+    ],
+    "image_apres": 2
+   },
+   "sl": {
+    "lignes": [
+     {
+      "t": "Skrivnost",
+      "taille": "petit"
+     },
+     {
+      "t": "Odličnih",
+      "taille": "grand"
+     },
+     {
+      "t": "Izpitov",
+      "taille": "grand"
+     }
+    ],
+    "image_apres": 2
+   },
+   "hr": {
+    "lignes": [
+     {
+      "t": "Tajna",
+      "taille": "petit"
+     },
+     {
+      "t": "Odličnih",
+      "taille": "grand"
+     },
+     {
+      "t": "Ispita",
+      "taille": "grand"
+     }
+    ],
+    "image_apres": 2
+   },
+   "de": {
+    "lignes": [
+     {
+      "t": "Das Geheimnis,",
+      "taille": "petit"
+     },
+     {
+      "t": "Prüfungen",
+      "taille": "grand"
+     },
+     {
+      "t": "zu Rocken",
+      "taille": "grand"
+     }
+    ],
+    "image_apres": 2
+   },
+   "hu": {
+    "lignes": [
+     {
+      "t": "A titok, hogy",
+      "taille": "petit"
+     },
+     {
+      "t": "Kitűnően",
+      "taille": "grand"
+     },
+     {
+      "t": "Vizsgázz",
+      "taille": "grand"
+     }
+    ],
+    "image_apres": 2
+   }
+  },
+  {
+   "type": "contenu",
+   "en": {
+    "titre": "Quiz Yourself, Don't Just Review",
+    "blocs": [
+     {
+      "p": "In real middle-school science classes, students did better on their unit exams for material they had practised with short quizzes than for material they had simply reviewed."
+     },
+     {
+      "image": "images/irm-axiale.jpg"
+     },
+     {
+      "p": "Turn your notes into questions and answer them without looking. The exam then feels like something you have already done."
+     }
+    ]
+   },
+   "fr": {
+    "titre": "Interroge-toi, ne relis pas seulement",
+    "blocs": [
+     {
+      "p": "Dans de vraies classes de sciences au collège, les élèves réussissaient mieux leurs contrôles sur les notions travaillées avec de petits quiz que sur celles qu'ils avaient seulement relues."
+     },
+     {
+      "image": "images/irm-axiale.jpg"
+     },
+     {
+      "p": "Transforme tes notes en questions et réponds-y sans regarder. L'examen te paraîtra alors comme quelque chose que tu as déjà fait."
+     }
+    ]
+   },
+   "es": {
+    "titre": "Ponte a prueba, no solo repases",
+    "blocs": [
+     {
+      "p": "En clases reales de ciencias de secundaria, los alumnos sacaban mejores notas en los exámenes en la materia que habían practicado con pequeños cuestionarios que en la que solo habían repasado."
+     },
+     {
+      "image": "images/irm-axiale.jpg"
+     },
+     {
+      "p": "Convierte tus apuntes en preguntas y respóndelas sin mirar. Así el examen te parecerá algo que ya has hecho."
+     }
+    ]
+   },
+   "es-419": {
+    "titre": "Ponte a prueba, no solo repases",
+    "blocs": [
+     {
+      "p": "En clases reales de ciencias de secundaria, los alumnos sacaban mejores calificaciones en los exámenes en los temas que habían practicado con pequeños cuestionarios que en los que solo habían repasado."
+     },
+     {
+      "image": "images/irm-axiale.jpg"
+     },
+     {
+      "p": "Convierte tus apuntes en preguntas y respóndelas sin ver. Así el examen se sentirá como algo que ya hiciste."
+     }
+    ]
+   },
+   "it": {
+    "titre": "Interrogati, non limitarti a ripassare",
+    "blocs": [
+     {
+      "p": "In vere classi di scienze delle medie, gli studenti andavano meglio nelle verifiche sugli argomenti esercitati con piccoli quiz che su quelli solo ripassati."
+     },
+     {
+      "image": "images/irm-axiale.jpg"
+     },
+     {
+      "p": "Trasforma gli appunti in domande e rispondi senza guardare. L'esame ti sembrerà qualcosa che hai già fatto."
+     }
+    ]
+   },
+   "tr": {
+    "titre": "Sadece tekrar etme, kendini sına",
+    "blocs": [
+     {
+      "p": "Gerçek ortaokul fen sınıflarında öğrenciler, kısa testlerle çalıştıkları konularda, yalnızca tekrar ettikleri konulara göre sınavlarda daha başarılı oldu."
+     },
+     {
+      "image": "images/irm-axiale.jpg"
+     },
+     {
+      "p": "Notlarını sorulara çevir ve bakmadan cevapla. Böylece sınav sana zaten yaptığın bir şey gibi gelir."
+     }
+    ]
+   },
+   "pt-BR": {
+    "titre": "Se teste, não só revise",
+    "blocs": [
+     {
+      "p": "Em turmas reais de ciências do fundamental, os alunos foram melhor nas provas nos conteúdos que tinham praticado com pequenos quizzes do que nos que só tinham revisado."
+     },
+     {
+      "image": "images/irm-axiale.jpg"
+     },
+     {
+      "p": "Transforme suas anotações em perguntas e responda sem olhar. Aí a prova parece algo que você já fez."
+     }
+    ]
+   },
+   "sl": {
+    "titre": "Preverjaj se, ne le ponavljaj",
+    "blocs": [
+     {
+      "p": "V pravih razredih naravoslovja na osnovni šoli so učenci pri preizkusih bolje odgovarjali na snov, ki so jo vadili s kratkimi kvizi, kot na snov, ki so jo le ponovili."
+     },
+     {
+      "image": "images/irm-axiale.jpg"
+     },
+     {
+      "p": "Zapiske spremeni v vprašanja in nanje odgovori, ne da bi gledal. Izpit se ti bo zdel kot nekaj, kar si že naredil."
+     }
+    ]
+   },
+   "hr": {
+    "titre": "Ispituj se, ne samo ponavljaj",
+    "blocs": [
+     {
+      "p": "U pravim razredima prirodoslovlja u osnovnoj školi učenici su na ispitima bolje prolazili gradivo koje su vježbali kratkim kvizovima nego gradivo koje su samo ponovili."
+     },
+     {
+      "image": "images/irm-axiale.jpg"
+     },
+     {
+      "p": "Pretvori bilješke u pitanja i odgovori bez gledanja. Ispit će ti se tada činiti kao nešto što si već radio."
+     }
+    ]
+   },
+   "de": {
+    "titre": "Frag dich ab, statt nur zu wiederholen",
+    "blocs": [
+     {
+      "p": "In echten Naturwissenschaftsklassen der Mittelstufe schnitten Schüler in Klassenarbeiten bei Stoff besser ab, den sie mit kurzen Quizzen geübt hatten, als bei Stoff, den sie nur wiederholt hatten."
+     },
+     {
+      "image": "images/irm-axiale.jpg"
+     },
+     {
+      "p": "Mach aus deinen Notizen Fragen und beantworte sie, ohne hinzuschauen. Dann fühlt sich die Prüfung an wie etwas, das du schon gemacht hast."
+     }
+    ]
+   },
+   "hu": {
+    "titre": "Kérdezd ki magad, ne csak ismételj",
+    "blocs": [
+     {
+      "p": "Valódi felső tagozatos természettudomány-órákon a diákok jobban teljesítettek a dolgozatokban abból az anyagból, amelyet rövid kvízekkel gyakoroltak, mint abból, amelyet csak átismételtek."
+     },
+     {
+      "image": "images/irm-axiale.jpg"
+     },
+     {
+      "p": "Alakítsd kérdésekké a jegyzeteidet, és válaszolj rájuk anélkül, hogy odanéznél. Így a vizsga olyan lesz, mint valami, amit már megcsináltál."
+     }
+    ]
+   }
+  },
+  {
+   "type": "contenu",
+   "sophia": true,
+   "en": {
+    "titre": "Relearn It Over Several Days",
+    "blocs": [
+     {
+      "p": "Getting it right once is not enough. In one study, students who tested themselves until they got each answer right, then did it again in later sessions, remembered far more weeks later than those who stopped after one round."
+     },
+     {
+      "p": "Revise a little every evening, like a training session, and come back to the same notions on different days."
+     },
+     {
+      "image": "sophia"
+     },
+     {
+      "p": "My nightly rep is one lesson on Sophia before I sleep."
+     }
+    ]
+   },
+   "fr": {
+    "titre": "Réapprends sur plusieurs jours",
+    "blocs": [
+     {
+      "p": "Trouver la bonne réponse une fois ne suffit pas. Dans une étude, les étudiants qui se testaient jusqu'à trouver chaque réponse, puis recommençaient lors de séances suivantes, retenaient bien plus des semaines après que ceux qui s'arrêtaient après un tour."
+     },
+     {
+      "p": "Révise un peu chaque soir, comme une séance d'entraînement, et reviens sur les mêmes notions à des jours différents."
+     },
+     {
+      "image": "sophia"
+     },
+     {
+      "p": "Ma répétition du soir, c'est une leçon sur Sophia avant de dormir."
+     }
+    ]
+   },
+   "es": {
+    "titre": "Vuelve a aprenderlo varios días",
+    "blocs": [
+     {
+      "p": "Acertar una vez no basta. En un estudio, los estudiantes que se ponían a prueba hasta acertar cada respuesta, y lo repetían en sesiones posteriores, recordaban mucho más semanas después que quienes paraban tras una ronda."
+     },
+     {
+      "p": "Repasa un poco cada noche, como una sesión de entrenamiento, y vuelve a los mismos temas en días distintos."
+     },
+     {
+      "image": "sophia"
+     },
+     {
+      "p": "Mi repetición de cada noche es una lección en Sophia antes de dormir."
+     }
+    ]
+   },
+   "es-419": {
+    "titre": "Vuelve a aprenderlo varios días",
+    "blocs": [
+     {
+      "p": "Contestar bien una vez no basta. En un estudio, los estudiantes que se ponían a prueba hasta contestar bien cada pregunta, y lo repetían en sesiones posteriores, recordaban mucho más semanas después que quienes paraban tras una ronda."
+     },
+     {
+      "p": "Repasa un poco cada noche, como una sesión de entrenamiento, y regresa a los mismos temas en días diferentes."
+     },
+     {
+      "image": "sophia"
+     },
+     {
+      "p": "Mi repetición de cada noche es una lección en Sophia antes de dormir."
+     }
+    ]
+   },
+   "it": {
+    "titre": "Reimparalo in più giorni",
+    "blocs": [
+     {
+      "p": "Rispondere giusto una volta non basta. In uno studio, gli studenti che si interrogavano fino a dare ogni risposta giusta, e lo rifacevano in sessioni successive, ricordavano molto di più settimane dopo rispetto a chi si fermava dopo un giro."
+     },
+     {
+      "p": "Ripassa un po' ogni sera, come un allenamento, e torna sugli stessi argomenti in giorni diversi."
+     },
+     {
+      "image": "sophia"
+     },
+     {
+      "p": "La mia ripetizione serale è una lezione su Sophia prima di dormire."
+     }
+    ]
+   },
+   "tr": {
+    "titre": "Birkaç günde yeniden öğren",
+    "blocs": [
+     {
+      "p": "Bir kez doğru bilmek yetmez. Bir çalışmada her cevabı doğru verene kadar kendini test eden ve bunu sonraki oturumlarda tekrarlayan öğrenciler, tek turdan sonra bırakanlara göre haftalar sonra çok daha fazlasını hatırladı."
+     },
+     {
+      "p": "Her akşam bir antrenman gibi biraz tekrar et ve aynı konulara farklı günlerde geri dön."
+     },
+     {
+      "image": "sophia"
+     },
+     {
+      "p": "Benim akşam tekrarım, uyumadan önce Sophia'da bir ders."
+     }
+    ]
+   },
+   "pt-BR": {
+    "titre": "Reaprenda em vários dias",
+    "blocs": [
+     {
+      "p": "Acertar uma vez não basta. Num estudo, alunos que se testavam até acertar cada resposta, e repetiam isso em sessões seguintes, lembravam muito mais semanas depois do que quem parava depois de uma rodada."
+     },
+     {
+      "p": "Revise um pouco toda noite, como um treino, e volte aos mesmos assuntos em dias diferentes."
+     },
+     {
+      "image": "sophia"
+     },
+     {
+      "p": "Minha repetição da noite é uma lição na Sophia antes de dormir."
+     }
+    ]
+   },
+   "sl": {
+    "titre": "Nauči se znova v več dneh",
+    "blocs": [
+     {
+      "p": "Enkrat pravilno ni dovolj. V eni raziskavi so se študenti, ki so se preverjali, dokler niso pravilno odgovorili na vsako vprašanje, in to ponovili v poznejših srečanjih, tedne pozneje spomnili veliko več kot tisti, ki so nehali po enem krogu."
+     },
+     {
+      "p": "Vsak večer malo ponovi, kot trening, in se k istim snovem vrni v različnih dneh."
+     },
+     {
+      "image": "sophia"
+     },
+     {
+      "p": "Moja večerna ponovitev je ena lekcija na Sophii pred spanjem."
+     }
+    ]
+   },
+   "hr": {
+    "titre": "Ponovno ga nauči kroz više dana",
+    "blocs": [
+     {
+      "p": "Jednom točno nije dovoljno. U jednom istraživanju studenti koji su se ispitivali dok nisu točno odgovorili na svako pitanje, i to ponavljali u kasnijim učenjima, tjednima kasnije pamtili su mnogo više od onih koji su stali nakon jednog kruga."
+     },
+     {
+      "p": "Ponovi malo svake večeri, kao trening, i vrati se istim temama u različite dane."
+     },
+     {
+      "image": "sophia"
+     },
+     {
+      "p": "Moje večernje ponavljanje je jedna lekcija na Sophiji prije spavanja."
+     }
+    ]
+   },
+   "de": {
+    "titre": "Lern es an mehreren Tagen neu",
+    "blocs": [
+     {
+      "p": "Einmal richtig reicht nicht. In einer Studie behielten Studierende, die sich abfragten, bis jede Antwort saß, und das in späteren Einheiten wiederholten, Wochen später viel mehr als jene, die nach einer Runde aufhörten."
+     },
+     {
+      "p": "Wiederhol jeden Abend ein bisschen, wie eine Trainingseinheit, und komm an verschiedenen Tagen auf dieselben Themen zurück."
+     },
+     {
+      "image": "sophia"
+     },
+     {
+      "p": "Meine Abendwiederholung ist eine Lektion auf Sophia vor dem Schlafen."
+     }
+    ]
+   },
+   "hu": {
+    "titre": "Tanuld újra több napon át",
+    "blocs": [
+     {
+      "p": "Egyszer eltalálni nem elég. Egy vizsgálatban azok a diákok, akik addig kérdezték ki magukat, amíg minden választ el nem találtak, majd ezt későbbi alkalmakkor megismételték, hetekkel később sokkal többre emlékeztek, mint akik egy kör után abbahagyták."
+     },
+     {
+      "p": "Ismételj egy kicsit minden este, mint egy edzés, és ugyanazokhoz a témákhoz térj vissza különböző napokon."
+     },
+     {
+      "image": "sophia"
+     },
+     {
+      "p": "Az én esti ismétlésem egy lecke a Sophián lefekvés előtt."
+     }
+    ]
+   }
+  },
+  {
+   "type": "contenu",
+   "en": {
+    "titre": "Use Your Nerves",
+    "blocs": [
+     {
+      "p": "A racing heart before an exam is not a bad sign. Students preparing for the GRE who were told that this kind of stress can help performance scored higher on the maths section, both in practice and on the real exam."
+     },
+     {
+      "image": "images/golgi.jpg"
+     },
+     {
+      "p": "Next time your heart pounds before a test, remind yourself: my body is getting ready to perform."
+     }
+    ]
+   },
+   "fr": {
+    "titre": "Sers-toi de ton trac",
+    "blocs": [
+     {
+      "p": "Un cœur qui bat fort avant un examen n'est pas mauvais signe. Des étudiants qui préparaient le GRE et à qui l'on avait expliqué que ce stress peut aider à réussir ont obtenu de meilleurs scores en maths, à l'entraînement comme au vrai examen."
+     },
+     {
+      "image": "images/golgi.jpg"
+     },
+     {
+      "p": "La prochaine fois que ton cœur s'emballe avant une épreuve, dis-toi : mon corps se prépare à performer."
+     }
+    ]
+   },
+   "es": {
+    "titre": "Usa tus nervios",
+    "blocs": [
+     {
+      "p": "Un corazón acelerado antes de un examen no es mala señal. Estudiantes que preparaban el GRE y a los que se les explicó que ese estrés puede ayudar sacaron mejor nota en matemáticas, tanto en el simulacro como en el examen real."
+     },
+     {
+      "image": "images/golgi.jpg"
+     },
+     {
+      "p": "La próxima vez que el corazón te vaya a mil antes de un examen, dite: mi cuerpo se está preparando para rendir."
+     }
+    ]
+   },
+   "es-419": {
+    "titre": "Usa tus nervios",
+    "blocs": [
+     {
+      "p": "Un corazón acelerado antes de un examen no es mala señal. Estudiantes que se preparaban para el GRE y a quienes se les explicó que ese estrés puede ayudar sacaron mejor calificación en matemáticas, tanto en la práctica como en el examen real."
+     },
+     {
+      "image": "images/golgi.jpg"
+     },
+     {
+      "p": "La próxima vez que el corazón se te acelere antes de un examen, dite: mi cuerpo se está preparando para rendir."
+     }
+    ]
+   },
+   "it": {
+    "titre": "Usa la tua agitazione",
+    "blocs": [
+     {
+      "p": "Il cuore che batte forte prima di un esame non è un cattivo segno. Studenti che preparavano il GRE, a cui era stato spiegato che questo stress può aiutare, hanno ottenuto punteggi più alti in matematica, sia nella prova di allenamento sia all'esame vero."
+     },
+     {
+      "image": "images/golgi.jpg"
+     },
+     {
+      "p": "La prossima volta che il cuore ti batte forte prima di una prova, dì a te stesso: il mio corpo si prepara a dare il massimo."
+     }
+    ]
+   },
+   "tr": {
+    "titre": "Heyecanını kullan",
+    "blocs": [
+     {
+      "p": "Sınavdan önce hızlı atan bir kalp kötü bir işaret değildir. GRE'ye hazırlanan ve bu tür stresin başarıya yardım edebileceği anlatılan öğrenciler, hem deneme sınavında hem gerçek sınavda matematikten daha yüksek puan aldı."
+     },
+     {
+      "image": "images/golgi.jpg"
+     },
+     {
+      "p": "Bir dahaki sefere sınavdan önce kalbin hızlanınca kendine şunu söyle: vücudum performansa hazırlanıyor."
+     }
+    ]
+   },
+   "pt-BR": {
+    "titre": "Use seu nervosismo",
+    "blocs": [
+     {
+      "p": "Coração acelerado antes da prova não é mau sinal. Estudantes que se preparavam para o GRE e ouviram que esse estresse pode ajudar tiraram notas maiores em matemática, tanto no simulado quanto na prova real."
+     },
+     {
+      "image": "images/golgi.jpg"
+     },
+     {
+      "p": "Da próxima vez que o coração disparar antes de uma prova, diga a si mesmo: meu corpo está se preparando para render."
+     }
+    ]
+   },
+   "sl": {
+    "titre": "Izkoristi tremo",
+    "blocs": [
+     {
+      "p": "Hitro bitje srca pred izpitom ni slab znak. Študenti, ki so se pripravljali na GRE in so izvedeli, da tak stres lahko pomaga, so dosegli več točk pri matematiki, tako na vajah kot na pravem izpitu."
+     },
+     {
+      "image": "images/golgi.jpg"
+     },
+     {
+      "p": "Ko ti bo naslednjič pred preizkusom srce razbijalo, si reci: moje telo se pripravlja, da bo dalo vse od sebe."
+     }
+    ]
+   },
+   "hr": {
+    "titre": "Iskoristi tremu",
+    "blocs": [
+     {
+      "p": "Srce koje lupa prije ispita nije loš znak. Studenti koji su se pripremali za GRE, a kojima je objašnjeno da takav stres može pomoći, postigli su bolje rezultate iz matematike, i na probnom i na pravom ispitu."
+     },
+     {
+      "image": "images/golgi.jpg"
+     },
+     {
+      "p": "Sljedeći put kad ti srce zalupa prije ispita, reci si: moje se tijelo sprema dati sve od sebe."
+     }
+    ]
+   },
+   "de": {
+    "titre": "Nutz deine Nervosität",
+    "blocs": [
+     {
+      "p": "Herzklopfen vor einer Prüfung ist kein schlechtes Zeichen. Studierende, die sich auf den GRE vorbereiteten und erfuhren, dass dieser Stress helfen kann, erzielten in Mathe bessere Ergebnisse, im Übungstest wie in der echten Prüfung."
+     },
+     {
+      "image": "images/golgi.jpg"
+     },
+     {
+      "p": "Wenn dein Herz das nächste Mal vor einer Prüfung rast, sag dir: Mein Körper macht sich bereit, Leistung zu bringen."
+     }
+    ]
+   },
+   "hu": {
+    "titre": "Használd ki az izgalmadat",
+    "blocs": [
+     {
+      "p": "A vizsga előtti szapora szívverés nem rossz jel. Azok a GRE-re készülő diákok, akiknek elmagyarázták, hogy ez a fajta stressz segíthet, jobb matekpontszámot értek el, a próbateszten és a valódi vizsgán is."
+     },
+     {
+      "image": "images/golgi.jpg"
+     },
+     {
+      "p": "Ha legközelebb hevesen ver a szíved egy dolgozat előtt, mondd magadnak: a testem készül, hogy teljesítsen."
+     }
+    ]
+   }
+  }
+ ]
+}

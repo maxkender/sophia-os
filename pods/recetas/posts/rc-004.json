@@ -1,0 +1,751 @@
+{
+ "id": "rc-004",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@diyetteyz/photo/7626005465129831701",
+  "vues": 1300000,
+  "publie_le": "2026-04-07",
+  "accroche": "Diyette ne yesem diyenlere kurtarıcı öneriler"
+ },
+ "titre": {
+  "es": "«¿y qué como si estoy a dieta?» ideas que te salvan",
+  "en": "“what do i even eat on a diet?” ideas that save the day",
+  "hu": "„mit egyek, ha diétázom?” mentőötletek",
+  "sr": "„šta da jedem na dijeti?” ideje koje spasavaju",
+  "it": "«cosa mangio se sono a dieta?» idee salvavita",
+  "ro": "„ce să mănânc la dietă?” idei care te salvează",
+  "pt-BR": "“o que eu como na dieta?” ideias que salvam"
+ },
+ "legendes": {
+  "es": "ideas para cuando no sabes qué comer 🤍\n\n#dieta #comidasaludable #ideasdecomida #recetassanas #habitossaludables",
+  "en": "ideas for when you don't know what to eat 🤍\n\n#healthyeating #mealideas #whatieatinaday #healthyrecipes #healthyhabits",
+  "hu": "ötletek, ha nem tudod, mit egyél 🤍\n\n#dieta #egeszseges #etelotletek #receptek #egeszsegeseletmod",
+  "sr": "ideje za kad ne znaš šta da jedeš 🤍\n\n#dijeta #zdravahrana #idejezaobrok #recepti #zdravenavike",
+  "it": "idee per quando non sai cosa mangiare 🤍\n\n#dieta #mangiaresano #ideepasti #ricettesane #abitudinisane",
+  "ro": "idei pentru când nu știi ce să mănânci 🤍\n\n#dieta #mancaresanatoasa #ideidemancare #retete #obiceiurisanatoase",
+  "pt-BR": "ideias pra quando você não sabe o que comer 🤍\n\n#dieta #comidasaudavel #ideiasderefeicao #receitas #habitossaudaveis"
+ },
+ "musique": {
+  "titre": "Küçük bir yol Motive Hadise",
+  "url": "https://www.tiktok.com/music/Küçük-bir-yol-7617433783540763410"
+ },
+ "notes": "Son post le plus vu (@diyetteyz, 1,3 M vues, 7/04, 7 slides). Remake SANS IA : ses slides au pixel près, sa phrase de couverture et ses 4 légendes (« Sabah kahvaltı önerisi »…) effacées par retouche et réécrites dans les 7 langues. Marques : la moitié basse de sa couverture (shaker BlenderBottle en gros) remplacée par une photo de la banque (10a001f6), sans floutage ; sa slide 6 (pot Activia et paquet Karabuğday en gros) laissée de côté. Slide Calyra AJOUTÉE à la fin : un collage de 4 repas de la banque (autres photos que rc-003), la vraie capture, libellés traduits. ÉTAT 02/12 : PAS LIVRÉ. Couverture prête (sa phrase effacée sur le papier et la photo de la banque en bas). Slides 2 à 5 : sa petite légende chevauche la jointure des photos à y 960 ; la diffusion laisse des taches sur les fonds clairs, et la recopie verticale (r_haut, r_bas, 56 px) ramène des morceaux d'objets (bol slide 3, bord d'assiette slide 4, miettes slide 5). À régler slide par slide (décalages horizontaux, ou contours) avant de livrer.",
+ "images": {
+  "images/source/7626005465129831701/1.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@diyetteyz/photo/7626005465129831701",
+   "slide": 1
+  },
+  "images/source/7626005465129831701/2.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@diyetteyz/photo/7626005465129831701",
+   "slide": 2
+  },
+  "images/source/7626005465129831701/3.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@diyetteyz/photo/7626005465129831701",
+   "slide": 3
+  },
+  "images/source/7626005465129831701/4.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@diyetteyz/photo/7626005465129831701",
+   "slide": 4
+  },
+  "images/source/7626005465129831701/5.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@diyetteyz/photo/7626005465129831701",
+   "slide": 5
+  },
+  "images/source/7626005465129831701/7.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@diyetteyz/photo/7626005465129831701",
+   "slide": 7
+  },
+  "images/banque/salade-avocat.jpg": {
+   "source": "banque",
+   "banque": "0f6480b4-0a1a-4018-b4e7-d47f73083ac1"
+  },
+  "images/banque/fruits-rouges.jpg": {
+   "source": "banque",
+   "banque": "1cc91ad2-44e7-4cfd-9cf8-e01868682af5"
+  },
+  "images/banque/poulet-riz.jpg": {
+   "source": "banque",
+   "banque": "151b006e-e755-4f6f-8c5b-9141bd77e543"
+  },
+  "images/banque/riz-brocoli.jpg": {
+   "source": "banque",
+   "banque": "11e36364-5e29-4de9-8f2a-34f6f6a6a61e"
+  },
+  "images/banque/bol-parquet.jpg": {
+   "source": "banque",
+   "banque": "10a001f6-49e3-4711-9f29-77cd7936118b"
+  }
+ },
+ "slides": [
+  {
+   "image": "images/source/7626005465129831701/1.jpg",
+   "zones": [
+    {
+     "id": "bas",
+     "type": "image",
+     "box": [
+      0,
+      960,
+      1080,
+      960
+     ],
+     "src": "images/banque/bol-parquet.jpg"
+    },
+    {
+     "id": "t",
+     "type": "tiktok",
+     "box": [
+      150,
+      885,
+      780,
+      145
+     ],
+     "taille": 46,
+     "coupes": [
+      1080,
+      960
+     ],
+     "efface": "masque"
+    }
+   ],
+   "es": {
+    "t": "«¿y qué como si estoy a dieta?»\nideas que te salvan"
+   },
+   "en": {
+    "t": "“what do i even eat on a diet?”\nideas that save the day"
+   },
+   "hu": {
+    "t": "„mit egyek, ha diétázom?”\nmentőötletek"
+   },
+   "sr": {
+    "t": "„šta da jedem na dijeti?”\nideje koje spasavaju"
+   },
+   "it": {
+    "t": "«cosa mangio se sono a dieta?»\nidee salvavita"
+   },
+   "ro": {
+    "t": "„ce să mănânc la dietă?”\nidei care te salvează"
+   },
+   "pt-BR": {
+    "t": "“o que eu como na dieta?”\nideias que salvam"
+   }
+  },
+  {
+   "image": "images/source/7626005465129831701/2.jpg",
+   "zones": [
+    {
+     "id": "r_haut",
+     "type": "masque",
+     "box": [
+      190,
+      914,
+      700,
+      46
+     ],
+     "efface": [
+      0,
+      -56
+     ],
+     "contour": [
+      0,
+      0,
+      1080,
+      0,
+      1080,
+      960,
+      0,
+      960
+     ]
+    },
+    {
+     "id": "r_bas",
+     "type": "masque",
+     "box": [
+      190,
+      960,
+      700,
+      46
+     ],
+     "efface": [
+      0,
+      56
+     ],
+     "contour": [
+      0,
+      960,
+      1080,
+      960,
+      1080,
+      1920,
+      0,
+      1920
+     ]
+    },
+    {
+     "id": "c",
+     "type": "tiktok",
+     "box": [
+      150,
+      918,
+      780,
+      84
+     ],
+     "taille": 36,
+     "coupes": [
+      540,
+      960
+     ],
+     "efface": "aucun"
+    }
+   ],
+   "es": {
+    "c": "«idea de desayuno»"
+   },
+   "en": {
+    "c": "“breakfast idea”"
+   },
+   "hu": {
+    "c": "„reggeli ötlet”"
+   },
+   "sr": {
+    "c": "„ideja za doručak”"
+   },
+   "it": {
+    "c": "«idea per la colazione»"
+   },
+   "ro": {
+    "c": "„idee de mic dejun”"
+   },
+   "pt-BR": {
+    "c": "“ideia de café da manhã”"
+   }
+  },
+  {
+   "image": "images/source/7626005465129831701/3.jpg",
+   "zones": [
+    {
+     "id": "r_haut",
+     "type": "masque",
+     "box": [
+      190,
+      914,
+      700,
+      46
+     ],
+     "efface": [
+      0,
+      -56
+     ],
+     "contour": [
+      0,
+      0,
+      1080,
+      0,
+      1080,
+      960,
+      0,
+      960
+     ]
+    },
+    {
+     "id": "r_bas",
+     "type": "masque",
+     "box": [
+      190,
+      960,
+      700,
+      46
+     ],
+     "efface": [
+      0,
+      56
+     ],
+     "contour": [
+      0,
+      960,
+      1080,
+      960,
+      1080,
+      1920,
+      0,
+      1920
+     ]
+    },
+    {
+     "id": "c",
+     "type": "tiktok",
+     "box": [
+      150,
+      918,
+      780,
+      84
+     ],
+     "taille": 36,
+     "coupes": [
+      540,
+      960
+     ],
+     "efface": "aucun"
+    }
+   ],
+   "es": {
+    "c": "«bowl para el antojo de dulce»"
+   },
+   "en": {
+    "c": "“sweet craving bowl”"
+   },
+   "hu": {
+    "c": "„tál, ha édességre vágysz”"
+   },
+   "sr": {
+    "c": "„činija kad ti se jede slatko”"
+   },
+   "it": {
+    "c": "«bowl per la voglia di dolce»"
+   },
+   "ro": {
+    "c": "„bol pentru pofta de dulce”"
+   },
+   "pt-BR": {
+    "c": "“bowl pra vontade de doce”"
+   }
+  },
+  {
+   "image": "images/source/7626005465129831701/4.jpg",
+   "zones": [
+    {
+     "id": "r_haut",
+     "type": "masque",
+     "box": [
+      190,
+      914,
+      700,
+      46
+     ],
+     "efface": [
+      0,
+      -56
+     ],
+     "contour": [
+      0,
+      0,
+      1080,
+      0,
+      1080,
+      960,
+      0,
+      960
+     ]
+    },
+    {
+     "id": "r_bas",
+     "type": "masque",
+     "box": [
+      190,
+      960,
+      700,
+      46
+     ],
+     "efface": [
+      0,
+      56
+     ],
+     "contour": [
+      0,
+      960,
+      1080,
+      960,
+      1080,
+      1920,
+      0,
+      1920
+     ]
+    },
+    {
+     "id": "c",
+     "type": "tiktok",
+     "box": [
+      150,
+      918,
+      780,
+      84
+     ],
+     "taille": 36,
+     "coupes": [
+      540,
+      960
+     ],
+     "efface": "aucun"
+    }
+   ],
+   "es": {
+    "c": "«idea de cena equilibrada»"
+   },
+   "en": {
+    "c": "“balanced dinner idea”"
+   },
+   "hu": {
+    "c": "„kiegyensúlyozott vacsoraötlet”"
+   },
+   "sr": {
+    "c": "„ideja za uravnoteženu večeru”"
+   },
+   "it": {
+    "c": "«idea per una cena equilibrata»"
+   },
+   "ro": {
+    "c": "„idee de cină echilibrată”"
+   },
+   "pt-BR": {
+    "c": "“ideia de jantar equilibrado”"
+   }
+  },
+  {
+   "image": "images/source/7626005465129831701/5.jpg",
+   "zones": [
+    {
+     "id": "r_haut",
+     "type": "masque",
+     "box": [
+      190,
+      914,
+      700,
+      46
+     ],
+     "efface": [
+      0,
+      -56
+     ],
+     "contour": [
+      0,
+      0,
+      1080,
+      0,
+      1080,
+      960,
+      0,
+      960
+     ]
+    },
+    {
+     "id": "r_bas",
+     "type": "masque",
+     "box": [
+      190,
+      960,
+      700,
+      46
+     ],
+     "efface": [
+      0,
+      56
+     ],
+     "contour": [
+      0,
+      960,
+      1080,
+      960,
+      1080,
+      1920,
+      0,
+      1920
+     ]
+    },
+    {
+     "id": "c",
+     "type": "tiktok",
+     "box": [
+      150,
+      918,
+      780,
+      84
+     ],
+     "taille": 36,
+     "coupes": [
+      540,
+      960
+     ],
+     "efface": "aucun"
+    }
+   ],
+   "es": {
+    "c": "«cena en un solo plato»"
+   },
+   "en": {
+    "c": "“one-plate dinner idea”"
+   },
+   "hu": {
+    "c": "„egytányéros vacsoraötlet”"
+   },
+   "sr": {
+    "c": "„večera u jednom tanjiru”"
+   },
+   "it": {
+    "c": "«cena in un piatto solo»"
+   },
+   "ro": {
+    "c": "„cină într-o singură farfurie”"
+   },
+   "pt-BR": {
+    "c": "“jantar num prato só”"
+   }
+  },
+  {
+   "image": "images/source/7626005465129831701/7.jpg",
+   "zones": []
+  },
+  {
+   "ajoutee": true,
+   "taille": [
+    1080,
+    1920
+   ],
+   "zones": [
+    {
+     "id": "p1",
+     "type": "image",
+     "box": [
+      0,
+      0,
+      540,
+      960
+     ],
+     "src": "images/banque/salade-avocat.jpg"
+    },
+    {
+     "id": "p2",
+     "type": "image",
+     "box": [
+      540,
+      0,
+      540,
+      960
+     ],
+     "src": "images/banque/fruits-rouges.jpg"
+    },
+    {
+     "id": "p3",
+     "type": "image",
+     "box": [
+      0,
+      960,
+      540,
+      960
+     ],
+     "src": "images/banque/poulet-riz.jpg"
+    },
+    {
+     "id": "p4",
+     "type": "image",
+     "box": [
+      540,
+      960,
+      540,
+      960
+     ],
+     "src": "images/banque/riz-brocoli.jpg"
+    },
+    {
+     "id": "h",
+     "type": "tiktok",
+     "box": [
+      80,
+      240,
+      920,
+      220
+     ],
+     "taille": 52
+    },
+    {
+     "id": "app",
+     "type": "calyra",
+     "box": [
+      300,
+      520,
+      480,
+      960
+     ],
+     "rotation": -4
+    },
+    {
+     "id": "b",
+     "type": "tiktok",
+     "box": [
+      60,
+      1530,
+      960,
+      270
+     ],
+     "taille": 50
+    }
+   ],
+   "es": {
+    "h": "lo que de verdad me ayudó: saber qué como",
+    "b": "le saco una foto al plato y la app Calyra me estima las calorías y los macros",
+    "carte": {
+     "mois": "febrero de 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MIÉ",
+      "JUE",
+      "VIE",
+      "SÁB",
+      "DOM"
+     ],
+     "calories": "Calorías",
+     "proteines": "Proteínas",
+     "lipides": "Grasas",
+     "glucides": "Carbohidratos",
+     "micronutriments": "Micronutrientes",
+     "voir_tout": "Ver todo",
+     "calcium": "Calcio"
+    }
+   },
+   "en": {
+    "h": "what actually helped me: knowing what i eat",
+    "b": "i snap my plate and the Calyra app estimates the calories and macros for me",
+    "carte": {
+     "mois": "February 2026",
+     "jours": [
+      "MON",
+      "TUE",
+      "WED",
+      "THU",
+      "FRI",
+      "SAT",
+      "SUN"
+     ],
+     "calories": "Calories",
+     "proteines": "Protein",
+     "lipides": "Fat",
+     "glucides": "Carbs",
+     "micronutriments": "Micronutrients",
+     "voir_tout": "See all",
+     "calcium": "Calcium"
+    }
+   },
+   "hu": {
+    "h": "ami igazán segített: tudni, mit eszem",
+    "b": "lefotózom a tányért, és a Calyra alkalmazás megbecsüli a kalóriát és a makrókat",
+    "carte": {
+     "mois": "2026. február",
+     "jours": [
+      "H",
+      "K",
+      "SZE",
+      "CS",
+      "P",
+      "SZO",
+      "V"
+     ],
+     "calories": "Kalória",
+     "proteines": "Fehérje",
+     "lipides": "Zsír",
+     "glucides": "Szénhidrát",
+     "micronutriments": "Mikrotápanyagok",
+     "voir_tout": "Mind",
+     "calcium": "Kalcium"
+    }
+   },
+   "sr": {
+    "h": "ono što mi je stvarno pomoglo: da znam šta jedem",
+    "b": "slikam tanjir i aplikacija Calyra mi proceni kalorije i makroe",
+    "carte": {
+     "mois": "februar 2026.",
+     "jours": [
+      "PON",
+      "UTO",
+      "SRE",
+      "ČET",
+      "PET",
+      "SUB",
+      "NED"
+     ],
+     "calories": "Kalorije",
+     "proteines": "Proteini",
+     "lipides": "Masti",
+     "glucides": "Ugljeni hidrati",
+     "micronutriments": "Mikronutrijenti",
+     "voir_tout": "Sve",
+     "calcium": "Kalcijum"
+    }
+   },
+   "it": {
+    "h": "quello che mi ha aiutata davvero: sapere cosa mangio",
+    "b": "fotografo il piatto e l’app Calyra mi stima calorie e macro",
+    "carte": {
+     "mois": "febbraio 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MER",
+      "GIO",
+      "VEN",
+      "SAB",
+      "DOM"
+     ],
+     "calories": "Calorie",
+     "proteines": "Proteine",
+     "lipides": "Grassi",
+     "glucides": "Carboidrati",
+     "micronutriments": "Micronutrienti",
+     "voir_tout": "Vedi tutto",
+     "calcium": "Calcio"
+    }
+   },
+   "ro": {
+    "h": "ce m-a ajutat cu adevărat: să știu ce mănânc",
+    "b": "fac o poză farfuriei și aplicația Calyra îmi estimează caloriile și macro-urile",
+    "carte": {
+     "mois": "februarie 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MIE",
+      "JOI",
+      "VIN",
+      "SÂM",
+      "DUM"
+     ],
+     "calories": "Calorii",
+     "proteines": "Proteine",
+     "lipides": "Grăsimi",
+     "glucides": "Carbohidrați",
+     "micronutriments": "Micronutrienți",
+     "voir_tout": "Vezi tot",
+     "calcium": "Calciu"
+    }
+   },
+   "pt-BR": {
+    "h": "o que me ajudou de verdade: saber o que eu como",
+    "b": "tiro uma foto do prato e o app Calyra estima as calorias e os macros pra mim",
+    "carte": {
+     "mois": "fevereiro de 2026",
+     "jours": [
+      "SEG",
+      "TER",
+      "QUA",
+      "QUI",
+      "SEX",
+      "SÁB",
+      "DOM"
+     ],
+     "calories": "Calorias",
+     "proteines": "Proteínas",
+     "lipides": "Gorduras",
+     "glucides": "Carboidratos",
+     "micronutriments": "Micronutrientes",
+     "voir_tout": "Ver tudo",
+     "calcium": "Cálcio"
+    }
+   }
+  }
+ ]
+}

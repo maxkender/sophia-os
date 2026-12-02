@@ -44,10 +44,10 @@
   "titre": "original sound",
   "url": "https://www.tiktok.com/music/original-sound-7695559841083427592"
  },
- "notes": "Déclinaison G1 de tg-003 (famille gagnante de la boîte du 30/11 : el 7,2 k, it 5,8 k, de 4,2 k), titre du parent mot pour mot, autres loisirs, autres images, autre CTA (B). Couverture : une IRM neuve (irm-035). Slide Atala sur une photo de course de la banque (4b54aed1), slide Artura sur un tableau ou un musée de la banque (17aca04b), cta B pour les deux. Les autres en Seedream.",
+ "notes": "Déclinaison G1 de tg-003 (famille gagnante de la boîte du 30/11 : el 7,2 k, it 5,8 k, de 4,2 k), titre du parent mot pour mot, autres loisirs, autres images, autre CTA (B). Couverture : une IRM neuve (irm-035). Slide Atala sur une photo de course de la banque (4b54aed1), slide Artura sur un tableau ou un musée de la banque (17aca04b), cta B pour les deux. Les autres en Seedream. · 01/12 : la slide Atala devient une slide Calyra (« decoding your food », angle « manger plus sain, comprendre son assiette » d'Adrien, photo de repas de la banque, sans logo ni « pro tip »).",
  "banque": {
-  "images/banque/c-mer-aube.jpg": "4b54aed1-64dc-4ca1-bd6a-7d03906bd7eb",
-  "images/banque/a-miroir.jpg": "17aca04b-f84a-4be0-b2bb-5dce3b34b4e3"
+  "images/banque/a-miroir.jpg": "17aca04b-f84a-4be0-b2bb-5dce3b34b4e3",
+  "images/banque/repas-035.jpg": "1d53c347-5c5d-4ceb-aaec-0622393d6503"
  },
  "slides": [
   {
@@ -230,136 +230,136 @@
    }
   },
   {
-   "type": "atala",
-   "photo": "images/banque/c-mer-aube.jpg",
+   "type": "calyra",
+   "photo": "images/banque/repas-035.jpg",
    "cadrage": {
-    "y": 0.75
+    "y": 0.5
    },
    "en": {
-    "nom": "running at dawn",
-    "accroche": "the sea, _the sky_ and _nobody else_",
+    "nom": "decoding your food",
+    "accroche": "a nerdy hobby _for foodies_",
     "colonne": [
-     "an early run burns off restless energy before the day starts pulling you in ten directions",
-     "_pro tip_: atala builds my runs around my goal and adjusts them every week"
+     "seeing your meals as nutrients is oddly satisfying, and patterns show up within a week",
+     "i snap each plate with the calyra app and look at the protein, carbs and fat"
     ],
-    "chute": "go out before you check anything"
-   },
-   "bg": {
-    "nom": "бягане на зазоряване",
-    "accroche": "морето, _небето_ и _никой друг_",
-    "colonne": [
-     "ранното бягане изгаря неспокойната енергия, преди денят да те дърпа в десет посоки",
-     "_съвет_: atala нагласява бяганията ми около целта ми и ги променя всяка седмица"
-    ],
-    "chute": "излез, преди да провериш каквото и да е"
-   },
-   "cs": {
-    "nom": "běh za úsvitu",
-    "accroche": "moře, _nebe_ a _nikdo jiný_",
-    "colonne": [
-     "ranní běh spálí neklidnou energii dřív, než tě den začne tahat deseti směry",
-     "_tip_: aplikace atala staví moje běhy podle mého cíle a každý týden je upravuje"
-    ],
-    "chute": "vyraž dřív, než cokoli zkontroluješ"
+    "chute": "one photo before each meal, that's the whole hobby"
    },
    "de": {
-    "nom": "laufen im morgengrauen",
-    "accroche": "das meer, _der himmel_ und _sonst niemand_",
+    "nom": "dein essen entschlüsseln",
+    "accroche": "ein nerd-hobby _für foodies_",
     "colonne": [
-     "ein früher lauf verbrennt unruhige energie, bevor der tag dich in zehn richtungen zieht",
-     "_pro tipp_: atala baut meine läufe um mein ziel herum und passt sie jede woche an"
+     "deine mahlzeiten als nährstoffe zu sehen ist seltsam befriedigend, und muster zeigen sich in einer woche",
+     "ich fotografiere jeden teller mit der calyra-app und schaue protein, kohlenhydrate und fett an"
     ],
-    "chute": "geh raus, bevor du irgendwas checkst"
+    "chute": "ein foto vor jeder mahlzeit, das ist das hobby"
    },
-   "el": {
-    "nom": "τρέξιμο την αυγή",
-    "accroche": "η θάλασσα, _ο ουρανός_ και _κανείς άλλος_",
+   "bg": {
+    "nom": "да разгадаеш храната си",
+    "accroche": "нърд хоби _за гурмани_",
     "colonne": [
-     "ένα πρωινό τρέξιμο καίει την έξτρα ενέργεια πριν σε τραβήξει η μέρα προς δέκα κατευθύνσεις",
-     "_μικρό tip_: το atala χτίζει τα τρεξίματά μου γύρω από τον στόχο μου και τα προσαρμόζει κάθε εβδομάδα"
+     "да виждаш храненията си като вещества е странно приятно, а моделите се появяват за седмица",
+     "снимам всяка чиния с приложението calyra и гледам протеин, въглехидрати и мазнини"
     ],
-    "chute": "βγες πριν κοιτάξεις οτιδήποτε"
-   },
-   "es-419": {
-    "nom": "correr al amanecer",
-    "accroche": "el mar, _el cielo_ y _nadie más_",
-    "colonne": [
-     "una carrera temprano quema la energía de sobra antes de que el día te jale en diez direcciones",
-     "_tip extra_: atala arma mis carreras según mi meta y las ajusta cada semana"
-    ],
-    "chute": "sal antes de revisar cualquier cosa"
-   },
-   "fr": {
-    "nom": "courir à l'aube",
-    "accroche": "la mer, _le ciel_ et _personne d'autre_",
-    "colonne": [
-     "une course tôt le matin brûle l'énergie en trop avant que la journée te tire dans tous les sens",
-     "_petite astuce_: atala construit mes sorties autour de mon objectif et les ajuste chaque semaine"
-    ],
-    "chute": "sors avant de regarder quoi que ce soit"
-   },
-   "hu": {
-    "nom": "futás hajnalban",
-    "accroche": "a tenger, _az ég_ és _senki más_",
-    "colonne": [
-     "egy korai futás levezeti a nyugtalan energiát, mielőtt a nap tíz irányba húzna",
-     "_pro tip_: az atala a célomhoz igazítja a futásaimat, és minden héten finomít rajtuk"
-    ],
-    "chute": "menj ki, mielőtt bármit megnéznél"
-   },
-   "it": {
-    "nom": "correre all'alba",
-    "accroche": "il mare, _il cielo_ e _nessun altro_",
-    "colonne": [
-     "una corsa presto brucia l'energia in eccesso prima che la giornata ti tiri in dieci direzioni",
-     "_piccolo consiglio_: atala costruisce le mie corse intorno al mio obiettivo e le adatta ogni settimana"
-    ],
-    "chute": "esci prima di controllare qualsiasi cosa"
-   },
-   "lv": {
-    "nom": "skriešana rītausmā",
-    "accroche": "jūra, _debesis_ un _neviena cita_",
-    "colonne": [
-     "agrs skrējiens izlādē nemierīgo enerģiju, pirms diena sāk tevi raut uz desmit pusēm",
-     "_padoms_: lietotne atala veido manus skrējienus pēc mana mērķa un katru nedēļu tos pielāgo"
-    ],
-    "chute": "izej ārā, pirms kaut ko pārbaudi"
-   },
-   "pt-BR": {
-    "nom": "correr ao amanhecer",
-    "accroche": "o mar, _o céu_ e _mais ninguém_",
-    "colonne": [
-     "uma corrida cedo gasta a energia inquieta antes que o dia te puxe para dez lados",
-     "_dica_: o atala monta minhas corridas em torno do meu objetivo e ajusta toda semana"
-    ],
-    "chute": "saia antes de checar qualquer coisa"
+    "chute": "една снимка преди всяко хранене, това е хобито"
    },
    "ro": {
-    "nom": "alergat în zori",
-    "accroche": "marea, _cerul_ și _nimeni altcineva_",
+    "nom": "să-ți decodezi mâncarea",
+    "accroche": "un hobby de tocilar _pentru gurmanzi_",
     "colonne": [
-     "o alergare devreme arde energia agitată înainte ca ziua să te tragă în zece direcții",
-     "_sfat_: aplicația atala îmi construiește alergările după obiectivul meu și le ajustează în fiecare săptămână"
+     "să-ți vezi mesele ca nutrienți e ciudat de satisfăcător, iar tiparele apar într-o săptămână",
+     "fotografiez fiecare farfurie cu aplicația calyra și mă uit la proteine, carbohidrați și grăsimi"
     ],
-    "chute": "ieși înainte să verifici ceva"
+    "chute": "o poză înainte de fiecare masă, ăsta e hobby-ul"
+   },
+   "hu": {
+    "nom": "az ételed megfejtése",
+    "accroche": "kocka hobbi _ínyenceknek_",
+    "colonne": [
+     "furcsán jó tápanyagként látni az ételeidet, és egy hét alatt kijönnek a minták",
+     "minden tányért a calyra alkalmazással fotózok le, és a makrókat nézem"
+    ],
+    "chute": "egy fotó minden étkezés előtt, ennyi a hobbi"
    },
    "sr": {
-    "nom": "trčanje u zoru",
-    "accroche": "more, _nebo_ i _niko drugi_",
+    "nom": "dešifrovanje hrane",
+    "accroche": "štreberski hobi _za gurmane_",
     "colonne": [
-     "rano trčanje istroši nemirnu energiju pre nego što te dan povuče na deset strana",
-     "_pro tip_: atala pravi moja trčanja prema mom cilju i prilagođava ih svake nedelje"
+     "čudno je zadovoljavajuće videti obroke kao nutrijente, a obrasci se pojave za nedelju",
+     "svaki tanjir slikam aplikacijom calyra i gledam proteine, ugljene hidrate i masti"
     ],
-    "chute": "izađi pre nego što bilo šta proveriš"
+    "chute": "jedna slika pre svakog obroka, to je ceo hobi"
+   },
+   "pt-BR": {
+    "nom": "decifrar sua comida",
+    "accroche": "um hobby nerd _pra quem ama comer_",
+    "colonne": [
+     "ver suas refeições como nutrientes é estranhamente satisfatório, e os padrões aparecem em uma semana",
+     "fotografo cada prato com o app calyra e olho proteína, carboidrato e gordura"
+    ],
+    "chute": "uma foto antes de cada refeição, esse é o hobby"
+   },
+   "fr": {
+    "nom": "décoder ce que tu manges",
+    "accroche": "un loisir de geek _pour gourmands_",
+    "colonne": [
+     "voir tes repas en nutriments, c'est étrangement satisfaisant, et les habitudes apparaissent en une semaine",
+     "je prends chaque assiette avec l'appli calyra et je regarde protéines, glucides et lipides"
+    ],
+    "chute": "une photo avant chaque repas, c'est tout"
+   },
+   "it": {
+    "nom": "decifrare il tuo cibo",
+    "accroche": "un hobby nerd _per buongustai_",
+    "colonne": [
+     "vedere i pasti come nutrienti è stranamente soddisfacente, e le abitudini emergono in una settimana",
+     "fotografo ogni piatto con l'app calyra e guardo proteine, carboidrati e grassi"
+    ],
+    "chute": "una foto prima di ogni pasto, tutto qui"
+   },
+   "es-419": {
+    "nom": "descifrar tu comida",
+    "accroche": "un hobby nerd _para foodies_",
+    "colonne": [
+     "ver tus comidas como nutrientes es raramente satisfactorio, y los patrones aparecen en una semana",
+     "fotografío cada plato con la app calyra y veo proteína, carbohidratos y grasa"
+    ],
+    "chute": "una foto antes de cada comida, eso es todo"
+   },
+   "el": {
+    "nom": "αποκωδικοποίησε το φαγητό",
+    "accroche": "ένα nerdy χόμπι _για foodies_",
+    "colonne": [
+     "να βλέπεις τα γεύματα ως θρεπτικά είναι παράξενα ικανοποιητικό, και τα μοτίβα φαίνονται σε μια εβδομάδα",
+     "φωτογραφίζω κάθε πιάτο με την εφαρμογή calyra και βλέπω πρωτεΐνη, υδατάνθρακες, λιπαρά"
+    ],
+    "chute": "μια φωτό πριν από κάθε γεύμα, αυτό είναι όλο"
    },
    "tr": {
-    "nom": "şafakta koşu",
-    "accroche": "deniz, _gökyüzü_ ve _başka kimse_",
+    "nom": "yemeğini çözmek",
+    "accroche": "_yemek meraklıları_ için inek hobisi",
     "colonne": [
-     "sabah erken koşu, gün seni on yöne çekmeden huzursuz enerjiyi atar",
-     "_ipucu_: atala uygulaması koşularımı hedefime göre kuruyor ve her hafta ayarlıyor"
+     "öğünlerini besin olarak görmek garip derecede tatmin edici, kalıplar bir haftada ortaya çıkar",
+     "her tabağı calyra uygulamasıyla çekip protein, karbonhidrat ve yağa bakıyorum"
     ],
-    "chute": "hiçbir şeye bakmadan önce dışarı çık"
+    "chute": "her öğünden önce bir fotoğraf, hobi bu kadar"
+   },
+   "lv": {
+    "nom": "atšifrēt savu ēdienu",
+    "accroche": "nerdu hobijs _gardēžiem_",
+    "colonne": [
+     "redzēt maltītes kā uzturvielas ir dīvaini apmierinoši, un likumsakarības parādās nedēļas laikā",
+     "katru šķīvi nofotografēju ar lietotni calyra un skatos olbaltumvielas, ogļhidrātus un taukus"
+    ],
+    "chute": "viena bilde pirms katras maltītes, tas ir viss"
+   },
+   "cs": {
+    "nom": "luštit své jídlo",
+    "accroche": "nerdský koníček _pro gurmány_",
+    "colonne": [
+     "vidět jídla jako živiny je zvláštně uspokojivé a vzorce se ukážou do týdne",
+     "každý talíř fotím v aplikaci calyra a koukám na bílkoviny, sacharidy a tuky"
+    ],
+    "chute": "jedna fotka před každým jídlem, to je celé"
    }
   },
   {

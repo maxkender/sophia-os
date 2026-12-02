@@ -6,10 +6,10 @@
 // - une slide par conseil : « 2. Have a bright smile » en gras, le texte centré
 //   dessous, puis une image détourée (un buste coupé par le bas, ou un objet
 //   posé au milieu de l'espace libre) ;
-// - la slide Atala (demande d'Adrien du 19/11) : un conseil comme les autres
-//   (« courir »), avec un HOMME QUI COURT détouré (photo de la banque de l'OS,
-//   label male_run) et le LOGO d'Atala à côté, comme ses petites icônes autour
-//   d'un personnage (« 5. HAVE A LIFE ») ;
+// - la slide Calyra (depuis le 01/12 ; slide Atala avant) : un conseil comme
+//   les autres (nutrition : protéines, assiette, meal prep), avec un objet
+//   détouré (assiette, shaker, boîte repas) et le LOGO de Calyra à côté, comme
+//   ses petites icônes autour d'un personnage (« 5. HAVE A LIFE ») ;
 // - la fin : « Follow for more » et un homme détouré.
 // Toutes les mesures sont prises sur ses slides (1080 de large).
 
@@ -27,7 +27,7 @@ const FOND = "#fefefe";
 const ENCRE = "#000000";
 /** Son texte courant : un noir un peu adouci. */
 const TEXTE = "#1a1a1a";
-const ICONE_ATALA = "assets/atala/icone.png";
+const LOGO_CALYRA = "assets/calyra/logo.png";
 
 export type TypeSlide = "couverture" | "conseil" | "fin";
 /**
@@ -37,8 +37,8 @@ export type TypeSlide = "couverture" | "conseil" | "fin";
  * - conseil : `image`, `mode` (`bas` : un buste à la largeur `taille` (600 par
  *   défaut), posé en bas et coupé par le bas s'il dépasse ; `objet` : posé au
  *   milieu de l'espace libre, `taille` px au plus de côté) ; texte
- *   `{ "titre": "2. Have a bright smile", "texte": "…" }` ; `"atala": true` sur
- *   LA slide Atala (un homme qui court, `mode` `objet`) : son logo est ajouté à côté ;
+ *   `{ "titre": "2. Have a bright smile", "texte": "…" }` ; `"calyra": true` sur
+ *   LA slide Calyra (un objet de nutrition, `mode` `objet`) : son logo est ajouté à côté ;
  * - fin : `image` ; texte `{ "texte": "Follow for more" }`.
  */
 export type Slide = {
@@ -46,7 +46,7 @@ export type Slide = {
   image: string;
   mode?: "bas" | "objet";
   taille?: number;
-  atala?: boolean;
+  calyra?: boolean;
   [langue: string]: unknown;
 };
 export type TexteCouverture = { titre: string };
@@ -78,7 +78,7 @@ export function languesCompletes(post: Post): string[] {
   return Object.keys(post.titre).filter((l) => post.legendes[l] && post.slides.every((s) => s[l]));
 }
 /** La slide de l'appli, que l'OS marque `position_app`. */
-export const estSlideAtala = (s: Slide) => s.atala === true;
+export const estSlideApp = (s: Slide) => s.calyra === true;
 export function textesSlide(s: Slide, langue: string): string {
   const c = contenu<Record<string, string>>(s, langue);
   if (!c) return "";
@@ -225,7 +225,7 @@ async function conseil(ctx: Ctx, s: Slide, c: TexteConseil) {
   const haut = finTexte + CONS.image.ecart;
   const hDispo = CONS.image.bas - haut;
   if (hDispo < CONS.image.min) throw new Error(`« ${c.titre} » : texte trop long, l'image n'a plus la place (raccourcis)`);
-  const mode = s.mode ?? (s.atala ? "objet" : "bas");
+  const mode = s.mode ?? (s.calyra ? "objet" : "bas");
   if (mode === "bas") {
     // Un buste comme les siens : à la largeur `taille` (600 par défaut), posé en bas, coupé par le bas s'il dépasse.
     const img = await image(s.image);
@@ -241,15 +241,15 @@ async function conseil(ctx: Ctx, s: Slide, c: TexteConseil) {
   } else {
     const t = Math.min(s.taille ?? CONS.image.objet, hDispo);
     const pose = await poser(ctx, s.image, (L - t) / 2, haut + (hDispo - t) / 2, t, t, "centre");
-    if (s.atala) {
-      // Le logo d'Atala à droite du coureur, à hauteur de ses épaules (ses icônes autour d'un personnage).
+    if (s.calyra) {
+      // Le logo de Calyra à droite de l'objet, en haut (ses icônes autour d'un personnage).
       const k = CONS.logo;
       const x = Math.min(L - k.marge - k.cote, pose.x + pose.l + 10);
       const y = pose.y + Math.max(0, pose.h * 0.08);
       ctx.save();
       rectArrondi(ctx, x, y, k.cote, k.cote, k.cote * 0.2237);
       ctx.clip();
-      ctx.drawImage(await image(ICONE_ATALA), x, y, k.cote, k.cote);
+      ctx.drawImage(await image(LOGO_CALYRA), x, y, k.cote, k.cote);
       ctx.restore();
       // Un filet gris très fin autour, comme une icône posée sur du blanc.
       ctx.strokeStyle = "#e4e4e4";

@@ -29,10 +29,10 @@
   "titre": "original sound",
   "url": "https://www.tiktok.com/music/original-sound-7695559841083427592"
  },
- "notes": "Full test (pas de post source) : « 10/10 hobbies for adhd brains that need to move », une accroche jamais faite chez nous, au format « 10/10 … if you have adhd » de @traceygreen589 (sa famille à 705 k, 532 k, 169 k). Slide Atala sur une photo de course de la banque (4d557f58), slide Artura sur un tableau ou un musée de la banque (b4661cab), cta A pour les deux. Les autres loisirs en Seedream.",
+ "notes": "Full test (pas de post source) : « 10/10 hobbies for adhd brains that need to move », une accroche jamais faite chez nous, au format « 10/10 … if you have adhd » de @traceygreen589 (sa famille à 705 k, 532 k, 169 k). Slide Atala sur une photo de course de la banque (4d557f58), slide Artura sur un tableau ou un musée de la banque (b4661cab), cta A pour les deux. Les autres loisirs en Seedream. · 01/12 : la slide Atala devient une slide Calyra (« eating after you move », angle « manger plus sain, comprendre son assiette » d'Adrien, photo de repas de la banque, sans logo ni « pro tip »).",
  "banque": {
-  "images/banque/c-piste.jpg": "4d557f58-f62c-4a62-ac4a-f5f247c8dd23",
-  "images/banque/a-abstrait-expo.jpg": "b4661cab-f28b-41d9-950e-222d19cd37c7"
+  "images/banque/a-abstrait-expo.jpg": "b4661cab-f28b-41d9-950e-222d19cd37c7",
+  "images/banque/repas-021.jpg": "11e36364-5e29-4de9-8f2a-34f6f6a6a61e"
  },
  "slides": [
   {
@@ -167,100 +167,136 @@
    }
   },
   {
-   "type": "atala",
-   "photo": "images/banque/c-piste.jpg",
+   "type": "calyra",
+   "photo": "images/banque/repas-021.jpg",
    "cadrage": {
     "y": 0.5
    },
    "en": {
-    "nom": "sprints on a track",
-    "accroche": "short, _fast_ and _over quickly_",
+    "nom": "eating after you move",
+    "accroche": "refuel _like you mean it_",
     "colonne": [
-     "a few hard sprints give a restless body exactly what it wants, and a plan keeps you from overdoing it",
-     "_pro tip_: i use atala, an ai running coach that plans my week around my goal"
+     "your body needs protein and carbs after moving, and a real meal stops the late night snack hunt",
+     "i snap my post-workout bowl with the calyra app to check the protein"
     ],
-    "chute": "most school tracks are open in the evening"
-   },
-   "bg": {
-    "nom": "спринтове на писта",
-    "accroche": "кратко, _бързо_ и _свършва бързо_",
-    "colonne": [
-     "няколко силни спринта дават на неспокойното тяло точно каквото иска, а планът те пази да не прекалиш",
-     "_съвет_: ползвам atala, ai треньор по бягане, който планира седмицата ми около целта ми"
-    ],
-    "chute": "повечето училищни писти са отворени вечер"
+    "chute": "rice, chicken and broccoli within two hours"
    },
    "de": {
-    "nom": "sprints auf der bahn",
-    "accroche": "kurz, _schnell_ und _schnell vorbei_",
+    "nom": "essen nach der bewegung",
+    "accroche": "tank _richtig auf_",
     "colonne": [
-     "ein paar harte sprints geben einem unruhigen körper genau, was er will, und ein plan bremst dich, bevor du übertreibst",
-     "_pro tipp_: ich nutze atala, einen ki-laufcoach, der meine woche um mein ziel herum plant"
+     "nach der bewegung braucht dein körper protein und kohlenhydrate, und ein echtes essen stoppt den snack am abend",
+     "ich fotografiere meine bowl nach dem sport mit der calyra-app, um das protein zu prüfen"
     ],
-    "chute": "viele schulbahnen sind abends offen"
+    "chute": "reis, hähnchen und brokkoli in zwei stunden"
    },
-   "el": {
-    "nom": "σπριντ σε στίβο",
-    "accroche": "σύντομα, _γρήγορα_ και _τελειώνουν γρήγορα_",
+   "bg": {
+    "nom": "да ядеш след движение",
+    "accroche": "зареди се _както трябва_",
     "colonne": [
-     "λίγα σπριντ δίνουν στο ανήσυχο σώμα αυτό που θέλει, και ένα πλάνο σε προστατεύει από τις υπερβολές",
-     "_μικρό tip_: χρησιμοποιώ το atala, έναν ai προπονητή τρεξίματος που οργανώνει την εβδομάδα μου γύρω από τον στόχο μου"
+     "след движение тялото иска протеин и въглехидрати, а истинското хранене спира нощното търсене на снакс",
+     "снимам купата си след тренировка с приложението calyra, за да проверя протеина"
     ],
-    "chute": "πολλοί σχολικοί στίβοι είναι ανοιχτοί το βράδυ"
+    "chute": "ориз, пиле и броколи до два часа"
    },
-   "es-419": {
-    "nom": "sprints en la pista",
-    "accroche": "cortos, _rápidos_ y _se acaban pronto_",
+   "ro": {
+    "nom": "să mănânci după mișcare",
+    "accroche": "alimentează-te _ca lumea_",
     "colonne": [
-     "unos sprints le dan al cuerpo inquieto lo que busca, y un plan evita que te pases",
-     "_tip extra_: uso atala, un coach de running con ia que planea mi semana según mi meta"
+     "după mișcare corpul are nevoie de proteine și carbohidrați, iar o masă reală oprește gustările de noapte",
+     "îmi fotografiez bolul de după sport cu aplicația calyra ca să verific proteinele"
     ],
-    "chute": "muchas pistas escolares abren en la tarde"
-   },
-   "fr": {
-    "nom": "des sprints sur piste",
-    "accroche": "court, _rapide_ et _vite fini_",
-    "colonne": [
-     "quelques sprints donnent au corps agité ce qu'il veut, et un plan t'évite d'en faire trop",
-     "_petite astuce_: j'utilise atala, un coach de course par ia qui planifie ma semaine selon mon objectif"
-    ],
-    "chute": "les pistes des écoles sont souvent ouvertes le soir"
+    "chute": "orez, pui și broccoli în două ore"
    },
    "hu": {
-    "nom": "sprintek a pályán",
-    "accroche": "rövid, _gyors_ és _hamar vége_",
+    "nom": "evés mozgás után",
+    "accroche": "tölts fel _rendesen_",
     "colonne": [
-     "pár kemény sprint pont azt adja a nyugtalan testnek, amit akar, a terv pedig megóv a túlzástól",
-     "_pro tip_: az atala appot használom, egy ai futóedzőt, ami a célomhoz igazítja a hetemet"
+     "mozgás után a testnek fehérje és szénhidrát kell, és egy igazi étel megállítja az esti nassolást",
+     "edzés után a calyra alkalmazással fotózom a tálam, hogy lássam a fehérjét"
     ],
-    "chute": "a legtöbb iskolai pálya este nyitva van"
-   },
-   "it": {
-    "nom": "scatti in pista",
-    "accroche": "brevi, _veloci_ e _finiti presto_",
-    "colonne": [
-     "qualche scatto dà al corpo inquieto quello che vuole, e un piano ti evita di esagerare",
-     "_piccolo consiglio_: uso atala, un coach di corsa con l'ia che organizza la mia settimana intorno al mio obiettivo"
-    ],
-    "chute": "molte piste scolastiche sono aperte la sera"
-   },
-   "pt-BR": {
-    "nom": "tiros na pista",
-    "accroche": "curto, _rápido_ e _acaba logo_",
-    "colonne": [
-     "alguns tiros fortes dão ao corpo inquieto exatamente o que ele quer, e um plano evita exagerar",
-     "_dica_: eu uso o atala, um coach de corrida com ia que planeja minha semana em torno do meu objetivo"
-    ],
-    "chute": "a maioria das pistas de escola abre à noite"
+    "chute": "rizs, csirke és brokkoli két órán belül"
    },
    "sr": {
-    "nom": "sprintevi na stazi",
-    "accroche": "kratko, _brzo_ i _brzo gotovo_",
+    "nom": "jelo posle kretanja",
+    "accroche": "napuni se _kako treba_",
     "colonne": [
-     "par jakih sprinteva daje nemirnom telu tačno ono što želi, a plan te čuva od preterivanja",
-     "_pro tip_: koristim aplikaciju atala, ai trenera za trčanje koji mi planira nedelju prema cilju"
+     "telu posle kretanja trebaju proteini i ugljeni hidrati, a pravi obrok zaustavi noćno grickanje",
+     "posle treninga slikam činiju aplikacijom calyra da proverim proteine"
     ],
-    "chute": "većina školskih staza radi uveče"
+    "chute": "pirinač, piletina i brokoli u roku od dva sata"
+   },
+   "pt-BR": {
+    "nom": "comer depois de se mexer",
+    "accroche": "reabasteça _de verdade_",
+    "colonne": [
+     "o corpo precisa de proteína e carboidrato depois de se mexer, e uma refeição de verdade acaba com o beliscar da noite",
+     "fotografo minha tigela pós-treino com o app calyra pra conferir a proteína"
+    ],
+    "chute": "arroz, frango e brócolis em até duas horas"
+   },
+   "fr": {
+    "nom": "manger après avoir bougé",
+    "accroche": "recharge _pour de_ vrai",
+    "colonne": [
+     "ton corps a besoin de protéines et de glucides après l'effort, et un vrai repas évite le grignotage du soir",
+     "je prends mon bol d'après sport avec l'appli calyra pour vérifier les protéines"
+    ],
+    "chute": "riz, poulet et brocoli dans les deux heures"
+   },
+   "it": {
+    "nom": "mangiare dopo il movimento",
+    "accroche": "ricarica _sul serio_",
+    "colonne": [
+     "il corpo ha bisogno di proteine e carboidrati dopo lo sforzo, e un pasto vero ferma la caccia agli snack serali",
+     "fotografo la ciotola dopo l'allenamento con l'app calyra per controllare le proteine"
+    ],
+    "chute": "riso, pollo e broccoli entro due ore"
+   },
+   "es-419": {
+    "nom": "comer después de moverte",
+    "accroche": "recarga _en serio_",
+    "colonne": [
+     "tu cuerpo necesita proteína y carbohidratos después de moverte, y una comida real frena el antojo nocturno",
+     "fotografío mi bowl después de entrenar con la app calyra para revisar la proteína"
+    ],
+    "chute": "arroz, pollo y brócoli en menos de dos horas"
+   },
+   "el": {
+    "nom": "να τρως μετά την κίνηση",
+    "accroche": "γέμισε _μπαταρία σωστά_",
+    "colonne": [
+     "το σώμα θέλει πρωτεΐνη και υδατάνθρακες μετά την κίνηση, κι ένα αληθινό γεύμα κόβει το βραδινό τσιμπολόγημα",
+     "φωτογραφίζω το μπολ μετά την προπόνηση με την εφαρμογή calyra για την πρωτεΐνη"
+    ],
+    "chute": "ρύζι, κοτόπουλο και μπρόκολο μέσα σε δύο ώρες"
+   },
+   "tr": {
+    "nom": "hareketten sonra yemek",
+    "accroche": "_gerçekten_ yakıt al",
+    "colonne": [
+     "hareketten sonra vücudun protein ve karbonhidrat ister, gerçek bir öğün gece atıştırma avını bitirir",
+     "antrenman sonrası kasemi calyra uygulamasıyla çekip proteine bakıyorum"
+    ],
+    "chute": "iki saat içinde pirinç, tavuk ve brokoli"
+   },
+   "lv": {
+    "nom": "ēst pēc kustības",
+    "accroche": "atjauno spēkus _no sirds_",
+    "colonne": [
+     "pēc kustības ķermenim vajag olbaltumvielas un ogļhidrātus, un īsta maltīte aptur vēlās naksnīgās uzkodas",
+     "fotografēju bļodu pēc treniņa ar lietotni calyra, lai pārbaudītu olbaltumvielas"
+    ],
+    "chute": "rīsi, vista un brokoļi divu stundu laikā"
+   },
+   "cs": {
+    "nom": "jíst po pohybu",
+    "accroche": "doplň energii _pořádně_",
+    "colonne": [
+     "po pohybu tělo potřebuje bílkoviny a sacharidy a pořádné jídlo zastaví noční lov na svačinky",
+     "misku po tréninku fotím v aplikaci calyra a kontroluju bílkoviny"
+    ],
+    "chute": "rýže, kuře a brokolice do dvou hodin"
    }
   },
   {

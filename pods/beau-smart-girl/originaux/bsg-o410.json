@@ -1,0 +1,57 @@
+{
+  "source_id": "bsg-o410",
+  "type_bleo": "declinaison",
+  "parent_contenu_id": "6caca0de-26c8-4aad-b071-f98a168e0610",
+  "titre": "les sujets d'histoire qu'on n'apprend pas à l'école #histoire #pourtoi",
+  "musique_titre": "une barque sur l'océan",
+  "musique_url": "https://www.tiktok.com/music/une-barque-sur-locean-7221810714707495722",
+  "inspirations": [
+    "6caca0de-26c8-4aad-b071-f98a168e0610"
+  ],
+  "notes": "G1, déclinaison de 6caca0de (« les sujets d'histoire qu'on n'apprend pas à l'école », génération 0 ; meilleur passage de 4,5 k vues, r 4,49), en français. Famille de mon full test bsg-o328, gagnante. 1re déclinaison. cta B. Sujets neufs (rien de bsg-o328). Fait vérifié le 10/11 sur https://en.wikipedia.org/wiki/University_of_Oxford : on y enseignait dès 1096. Routine du 2/12 sur BLEO (par_jour 18 ; angle de placement du label lu avec node ../angle.mjs et appliqué à la slide Sophia ; toute la banque d'images, slide Sophia jamais sur une personne reconnaissable ni sur une appli concurrente ; son en rotation ; validation automatique à 1 h, donc aperçus relus avant dépôt). Jauge : 6 full tests et 12 déclinaisons ; seules les lignes 1 à 6 de la boîte se déclinent, donc 6 déclinaisons et 12 full tests. Lignes sautées : 7, 15 (« backed by science »), 8 et 10 (accroches de plus de 120 caractères), 9 (accroche exigée bancale), 11 (« tinas ai »), 12 (« neurosciences »), 13 (« je notes »), 14 (« ge things »).",
+  "slides": [
+    {
+      "position": 1,
+      "media_id": "38c000c2",
+      "texte_overlay": "les sujets d'histoire\nqu'on n'apprend pas à l'école",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    },
+    {
+      "position": 2,
+      "media_id": "285ed5d6",
+      "texte_overlay": "1. la médecine d'autrefois\n\nsaignées, potions, barbiers-chirurgiens.\nfascinant et un peu terrifiant.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    },
+    {
+      "position": 3,
+      "media_id": "156e1a77",
+      "texte_overlay": "2. les pirates\n\ndes règles, des votes,\net même des femmes capitaines.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    },
+    {
+      "position": 4,
+      "media_id": "a9e023e9",
+      "texte_overlay": "3. les bibliothèques perdues\n\nalexandrie et ses rouleaux.\ntout un savoir disparu.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    },
+    {
+      "position": 5,
+      "media_id": "9b565eba",
+      "texte_overlay": "4. les plus vieilles universités\n\nce matin, j'ai appris qu'on enseignait déjà à oxford en 1096.\nj'ai voulu tout savoir sur les étudiants de l'époque.",
+      "texte_sophia": "4. les plus vieilles universités\n\nce matin, l'appli Sophia m'a appris qu'on enseignait déjà à oxford en 1096.\nj'ai voulu tout savoir sur les étudiants de l'époque.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    },
+    {
+      "position": 6,
+      "media_id": "1645a3de",
+      "texte_overlay": "5. la mode à travers les siècles\n\nles corsets, les perruques, les fraises.\nchaque époque a sa folie.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    },
+    {
+      "position": 7,
+      "media_id": "39c9f30e",
+      "texte_overlay": "tu commences par lequel ?",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    }
+  ]
+}

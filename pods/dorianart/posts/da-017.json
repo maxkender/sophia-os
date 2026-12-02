@@ -1,0 +1,1097 @@
+{
+ "id": "da-017",
+ "type_bleo": "full_test",
+ "source": {
+  "url": "https://www.tiktok.com/@dorian.frog/photo/7696990065343532309",
+  "vues": 1100000,
+  "publie_le": "2026-10-15",
+  "accroche": "Iceberg of ADHD hobbies"
+ },
+ "titre": {
+  "en": "Iceberg of ADHD hobbies (part 4)",
+  "es-419": "Iceberg de hobbies TDAH (parte 4)",
+  "tr": "DEHB hobileri buzdağı (4. bölüm)",
+  "hu": "ADHD-s hobbik jéghegye (4. rész)",
+  "ro": "Icebergul hobby-urilor ADHD (partea a 4-a)",
+  "cs": "Ledovec ADHD koníčků (4. část)",
+  "sr": "Santa leda ADHD hobija (4. deo)",
+  "el": "Το παγόβουνο των χόμπι ΔΕΠΥ (μέρος 4)",
+  "it": "Iceberg degli hobby ADHD (parte 4)",
+  "de": "Eisberg der ADHS-Hobbys (Teil 4)",
+  "lv": "Aisbergs: ADHD hobiji (4. daļa)",
+  "pt-BR": "Iceberg de hobbies TDAH (parte 4)",
+  "sk": "Ľadovec ADHD koníčkov (4. časť)",
+  "hr": "Santa leda ADHD hobija (4. dio)"
+ },
+ "legendes": {
+  "en": "#lockedin #adhdtiktok #hobbies #selfimprovement #iceberg",
+  "es-419": "#tdah #hobbies #iceberg #superacionpersonal #lockedin",
+  "tr": "#dehb #hobiler #buzdağı #kişiselgelişim #lockedin",
+  "hu": "#adhd #hobbik #jéghegy #önfejlesztés #lockedin",
+  "ro": "#adhd #hobby #iceberg #dezvoltarepersonala #lockedin",
+  "cs": "#adhd #konicky #ledovec #seberozvoj #lockedin",
+  "sr": "#adhd #hobi #santaleda #samorazvoj #lockedin",
+  "el": "#δεπυ #χόμπι #παγόβουνο #αυτοβελτίωση #lockedin",
+  "it": "#adhd #hobby #iceberg #crescitapersonale #lockedin",
+  "de": "#adhs #hobbys #eisberg #selbstverbesserung #lockedin",
+  "lv": "#adhd #hobiji #aisbergs #pašattīstība #lockedin",
+  "pt-BR": "#tdah #hobbies #iceberg #desenvolvimentopessoal #lockedin",
+  "sk": "#adhd #konicky #ladovec #sebarozvoj #lockedin",
+  "hr": "#adhd #hobiji #santaleda #samorazvoj #lockedin"
+ },
+ "musique": {
+  "titre": "original sound",
+  "url": "https://www.tiktok.com/music/original-sound-7603872322981874462"
+ },
+ "oeuvres": {
+  "images/objets/guitare.png": {
+   "musee": "The Met",
+   "id": "506864",
+   "titre": "L-4 Archtop Guitar (serial no.",
+   "artiste": "Gibson Mandolin-Guitar Manufacturing Co., Ltd.",
+   "date": "ca. 1918",
+   "url": "https://www.metmuseum.org/art/collection/search/506864"
+  },
+  "images/objets/jarre.png": {
+   "musee": "The Met",
+   "id": "449559",
+   "titre": "Jar",
+   "artiste": "",
+   "date": "8th–10th century",
+   "url": "https://www.metmuseum.org/art/collection/search/449559"
+  },
+  "images/objets/de-a-coudre.png": {
+   "musee": "The Met",
+   "id": "210085",
+   "titre": "Thimble",
+   "artiste": "",
+   "date": "1577",
+   "url": "https://www.metmuseum.org/art/collection/search/210085"
+  },
+  "images/objets/lapin-netsuke.png": {
+   "musee": "The Met",
+   "id": "59689",
+   "titre": "Rabbit",
+   "artiste": "Ōhara Mitsuhiro",
+   "date": "mid-19th century",
+   "url": "https://www.metmuseum.org/art/collection/search/59689"
+  },
+  "images/objets/theiere.png": {
+   "musee": "The Met",
+   "id": "687439",
+   "titre": "Teapot",
+   "artiste": "Saint-Cloud factory",
+   "date": "ca. 1720–30",
+   "url": "https://www.metmuseum.org/art/collection/search/687439"
+  },
+  "images/objets/eventail.png": {
+   "musee": "The Met",
+   "id": "209504",
+   "titre": "Folding fan",
+   "artiste": "",
+   "date": "ca. 1774–93",
+   "url": "https://www.metmuseum.org/art/collection/search/209504"
+  },
+  "images/objets/flacon-parfum.png": {
+   "musee": "The Met",
+   "id": "204953",
+   "titre": "Perfume bottle",
+   "artiste": "Jasper Fysher",
+   "date": "foot 1577/78, body ca. 1585",
+   "url": "https://www.metmuseum.org/art/collection/search/204953"
+  },
+  "images/objets/cage-oiseau.png": {
+   "musee": "The Met",
+   "id": "41997",
+   "titre": "Bird cage with hook",
+   "artiste": "",
+   "date": "",
+   "url": "https://www.metmuseum.org/art/collection/search/41997"
+  },
+  "images/objets/bateau-terre.png": {
+   "musee": "The Met",
+   "id": "241307",
+   "titre": "Terracotta model of a ship",
+   "artiste": "",
+   "date": "ca. 600–480 BCE",
+   "url": "https://www.metmuseum.org/art/collection/search/241307"
+  },
+  "images/objets/casque-armet.png": {
+   "musee": "The Met",
+   "id": "22901",
+   "titre": "Armet",
+   "artiste": "",
+   "date": "ca. 1500–1510",
+   "url": "https://www.metmuseum.org/art/collection/search/22901"
+  },
+  "images/objets/faucon.png": {
+   "musee": "The Met",
+   "id": "570747",
+   "titre": "Falcon",
+   "artiste": "",
+   "date": "664–30 BCE",
+   "url": "https://www.metmuseum.org/art/collection/search/570747"
+  }
+ },
+ "notes": "Full test : « Iceberg of ADHD hobbies (part 4) ». Artura au 3e étage : « one artura painting a day », cta B. Sans IA, en 14 langues.",
+ "slides": [
+  {
+   "type": "iceberg_couverture",
+   "en": {
+    "haut": "Iceberg of",
+    "bas": "ADHD hobbies",
+    "note": "*part 4"
+   },
+   "es-419": {
+    "haut": "Iceberg de",
+    "bas": "hobbies TDAH",
+    "note": "*parte 4"
+   },
+   "tr": {
+    "haut": "Buzdağı:",
+    "bas": "DEHB hobileri",
+    "note": "*4. bölüm"
+   },
+   "hu": {
+    "haut": "Jéghegy:",
+    "bas": "ADHD-s hobbik",
+    "note": "*4. rész"
+   },
+   "ro": {
+    "haut": "Icebergul",
+    "bas": "hobby-urilor ADHD",
+    "note": "*partea a 4-a"
+   },
+   "cs": {
+    "haut": "Ledovec",
+    "bas": "ADHD koníčků",
+    "note": "*4. část"
+   },
+   "sr": {
+    "haut": "Santa leda",
+    "bas": "ADHD hobija",
+    "note": "*4. deo"
+   },
+   "el": {
+    "haut": "Παγόβουνο:",
+    "bas": "χόμπι ΔΕΠΥ",
+    "note": "*μέρος 4"
+   },
+   "it": {
+    "haut": "Iceberg degli",
+    "bas": "hobby ADHD",
+    "note": "*parte 4"
+   },
+   "de": {
+    "haut": "Eisberg der",
+    "bas": "ADHS-Hobbys",
+    "note": "*Teil 4"
+   },
+   "lv": {
+    "haut": "Aisbergs:",
+    "bas": "ADHD hobiji",
+    "note": "*4. daļa"
+   },
+   "pt-BR": {
+    "haut": "Iceberg de",
+    "bas": "hobbies TDAH",
+    "note": "*parte 4"
+   },
+   "sk": {
+    "haut": "Ľadovec",
+    "bas": "ADHD koníčkov",
+    "note": "*4. časť"
+   },
+   "hr": {
+    "haut": "Santa leda",
+    "bas": "ADHD hobija",
+    "note": "*4. dio"
+   }
+  },
+  {
+   "type": "iceberg",
+   "en": {
+    "etages": [
+     [
+      {
+       "t": "guitar",
+       "image": "images/objets/guitare.png"
+      },
+      {
+       "t": "pottery",
+       "image": "images/objets/jarre.png"
+      },
+      {
+       "t": "sewing",
+       "image": "images/objets/de-a-coudre.png"
+      },
+      {
+       "t": "pet rabbits",
+       "image": "images/objets/lapin-netsuke.png"
+      }
+     ],
+     [
+      {
+       "t": "tea rituals",
+       "image": "images/objets/theiere.png"
+      },
+      {
+       "t": "fan painting",
+       "image": "images/objets/eventail.png"
+      },
+      {
+       "t": "perfume making",
+       "image": "images/objets/flacon-parfum.png"
+      },
+      {
+       "t": "keeping canaries",
+       "image": "images/objets/cage-oiseau.png"
+      }
+     ],
+     [
+      {
+       "t": "one artura painting a day",
+       "image": "artura"
+      },
+      {
+       "t": "ship models",
+       "image": "images/objets/bateau-terre.png"
+      }
+     ],
+     [
+      {
+       "t": "medieval history",
+       "image": "images/objets/casque-armet.png"
+      }
+     ],
+     [
+      {
+       "t": "egyptology",
+       "image": "images/objets/faucon.png"
+      }
+     ]
+    ],
+    "question": "disagreed?"
+   },
+   "es-419": {
+    "etages": [
+     [
+      {
+       "t": "guitarra",
+       "image": "images/objets/guitare.png"
+      },
+      {
+       "t": "cerámica",
+       "image": "images/objets/jarre.png"
+      },
+      {
+       "t": "costura",
+       "image": "images/objets/de-a-coudre.png"
+      },
+      {
+       "t": "conejos",
+       "image": "images/objets/lapin-netsuke.png"
+      }
+     ],
+     [
+      {
+       "t": "rituales de té",
+       "image": "images/objets/theiere.png"
+      },
+      {
+       "t": "pintar abanicos",
+       "image": "images/objets/eventail.png"
+      },
+      {
+       "t": "hacer perfumes",
+       "image": "images/objets/flacon-parfum.png"
+      },
+      {
+       "t": "criar canarios",
+       "image": "images/objets/cage-oiseau.png"
+      }
+     ],
+     [
+      {
+       "t": "un cuadro de artura al día",
+       "image": "artura"
+      },
+      {
+       "t": "barcos a escala",
+       "image": "images/objets/bateau-terre.png"
+      }
+     ],
+     [
+      {
+       "t": "historia medieval",
+       "image": "images/objets/casque-armet.png"
+      }
+     ],
+     [
+      {
+       "t": "egiptología",
+       "image": "images/objets/faucon.png"
+      }
+     ]
+    ],
+    "question": "¿en desacuerdo?"
+   },
+   "tr": {
+    "etages": [
+     [
+      {
+       "t": "gitar",
+       "image": "images/objets/guitare.png"
+      },
+      {
+       "t": "çömlekçilik",
+       "image": "images/objets/jarre.png"
+      },
+      {
+       "t": "dikiş",
+       "image": "images/objets/de-a-coudre.png"
+      },
+      {
+       "t": "tavşan bakımı",
+       "image": "images/objets/lapin-netsuke.png"
+      }
+     ],
+     [
+      {
+       "t": "çay ritüelleri",
+       "image": "images/objets/theiere.png"
+      },
+      {
+       "t": "yelpaze boyama",
+       "image": "images/objets/eventail.png"
+      },
+      {
+       "t": "parfüm yapmak",
+       "image": "images/objets/flacon-parfum.png"
+      },
+      {
+       "t": "kanarya beslemek",
+       "image": "images/objets/cage-oiseau.png"
+      }
+     ],
+     [
+      {
+       "t": "günlük tablo (artura)",
+       "image": "artura"
+      },
+      {
+       "t": "gemi maketleri",
+       "image": "images/objets/bateau-terre.png"
+      }
+     ],
+     [
+      {
+       "t": "orta çağ tarihi",
+       "image": "images/objets/casque-armet.png"
+      }
+     ],
+     [
+      {
+       "t": "mısırbilim",
+       "image": "images/objets/faucon.png"
+      }
+     ]
+    ],
+    "question": "katılmıyor musun?"
+   },
+   "hu": {
+    "etages": [
+     [
+      {
+       "t": "gitár",
+       "image": "images/objets/guitare.png"
+      },
+      {
+       "t": "fazekasság",
+       "image": "images/objets/jarre.png"
+      },
+      {
+       "t": "varrás",
+       "image": "images/objets/de-a-coudre.png"
+      },
+      {
+       "t": "nyuszik",
+       "image": "images/objets/lapin-netsuke.png"
+      }
+     ],
+     [
+      {
+       "t": "teaszertartás",
+       "image": "images/objets/theiere.png"
+      },
+      {
+       "t": "legyezőfestés",
+       "image": "images/objets/eventail.png"
+      },
+      {
+       "t": "parfümök",
+       "image": "images/objets/flacon-parfum.png"
+      },
+      {
+       "t": "kanárinevelés",
+       "image": "images/objets/cage-oiseau.png"
+      }
+     ],
+     [
+      {
+       "t": "napi festmény (artura)",
+       "image": "artura"
+      },
+      {
+       "t": "hajómakettek",
+       "image": "images/objets/bateau-terre.png"
+      }
+     ],
+     [
+      {
+       "t": "középkori történelem",
+       "image": "images/objets/casque-armet.png"
+      }
+     ],
+     [
+      {
+       "t": "egyiptológia",
+       "image": "images/objets/faucon.png"
+      }
+     ]
+    ],
+    "question": "nem értesz egyet?"
+   },
+   "ro": {
+    "etages": [
+     [
+      {
+       "t": "chitară",
+       "image": "images/objets/guitare.png"
+      },
+      {
+       "t": "olărit",
+       "image": "images/objets/jarre.png"
+      },
+      {
+       "t": "cusut",
+       "image": "images/objets/de-a-coudre.png"
+      },
+      {
+       "t": "iepuri de casă",
+       "image": "images/objets/lapin-netsuke.png"
+      }
+     ],
+     [
+      {
+       "t": "ritualuri de ceai",
+       "image": "images/objets/theiere.png"
+      },
+      {
+       "t": "pictat evantaie",
+       "image": "images/objets/eventail.png"
+      },
+      {
+       "t": "făcut parfum",
+       "image": "images/objets/flacon-parfum.png"
+      },
+      {
+       "t": "crescut canari",
+       "image": "images/objets/cage-oiseau.png"
+      }
+     ],
+     [
+      {
+       "t": "un tablou pe zi pe artura",
+       "image": "artura"
+      },
+      {
+       "t": "machete de nave",
+       "image": "images/objets/bateau-terre.png"
+      }
+     ],
+     [
+      {
+       "t": "istorie medievală",
+       "image": "images/objets/casque-armet.png"
+      }
+     ],
+     [
+      {
+       "t": "egiptologie",
+       "image": "images/objets/faucon.png"
+      }
+     ]
+    ],
+    "question": "nu ești de acord?"
+   },
+   "cs": {
+    "etages": [
+     [
+      {
+       "t": "kytara",
+       "image": "images/objets/guitare.png"
+      },
+      {
+       "t": "keramika",
+       "image": "images/objets/jarre.png"
+      },
+      {
+       "t": "šití",
+       "image": "images/objets/de-a-coudre.png"
+      },
+      {
+       "t": "králíci",
+       "image": "images/objets/lapin-netsuke.png"
+      }
+     ],
+     [
+      {
+       "t": "čajové rituály",
+       "image": "images/objets/theiere.png"
+      },
+      {
+       "t": "malování vějířů",
+       "image": "images/objets/eventail.png"
+      },
+      {
+       "t": "výroba parfémů",
+       "image": "images/objets/flacon-parfum.png"
+      },
+      {
+       "t": "chov kanárů",
+       "image": "images/objets/cage-oiseau.png"
+      }
+     ],
+     [
+      {
+       "t": "jeden obraz denně (artura)",
+       "image": "artura"
+      },
+      {
+       "t": "modely lodí",
+       "image": "images/objets/bateau-terre.png"
+      }
+     ],
+     [
+      {
+       "t": "středověké dějiny",
+       "image": "images/objets/casque-armet.png"
+      }
+     ],
+     [
+      {
+       "t": "egyptologie",
+       "image": "images/objets/faucon.png"
+      }
+     ]
+    ],
+    "question": "nesouhlasíš?"
+   },
+   "sr": {
+    "etages": [
+     [
+      {
+       "t": "gitara",
+       "image": "images/objets/guitare.png"
+      },
+      {
+       "t": "grnčarstvo",
+       "image": "images/objets/jarre.png"
+      },
+      {
+       "t": "šivenje",
+       "image": "images/objets/de-a-coudre.png"
+      },
+      {
+       "t": "zečevi",
+       "image": "images/objets/lapin-netsuke.png"
+      }
+     ],
+     [
+      {
+       "t": "rituali uz čaj",
+       "image": "images/objets/theiere.png"
+      },
+      {
+       "t": "oslikavanje lepeza",
+       "image": "images/objets/eventail.png"
+      },
+      {
+       "t": "pravljenje parfema",
+       "image": "images/objets/flacon-parfum.png"
+      },
+      {
+       "t": "gajenje kanarinaca",
+       "image": "images/objets/cage-oiseau.png"
+      }
+     ],
+     [
+      {
+       "t": "slika dnevno (artura)",
+       "image": "artura"
+      },
+      {
+       "t": "makete brodova",
+       "image": "images/objets/bateau-terre.png"
+      }
+     ],
+     [
+      {
+       "t": "srednji vek",
+       "image": "images/objets/casque-armet.png"
+      }
+     ],
+     [
+      {
+       "t": "egiptologija",
+       "image": "images/objets/faucon.png"
+      }
+     ]
+    ],
+    "question": "ne slažeš se?"
+   },
+   "el": {
+    "etages": [
+     [
+      {
+       "t": "κιθάρα",
+       "image": "images/objets/guitare.png"
+      },
+      {
+       "t": "κεραμική",
+       "image": "images/objets/jarre.png"
+      },
+      {
+       "t": "ράψιμο",
+       "image": "images/objets/de-a-coudre.png"
+      },
+      {
+       "t": "κουνέλια",
+       "image": "images/objets/lapin-netsuke.png"
+      }
+     ],
+     [
+      {
+       "t": "τελετή τσαγιού",
+       "image": "images/objets/theiere.png"
+      },
+      {
+       "t": "ζωγραφική βεντάλιας",
+       "image": "images/objets/eventail.png"
+      },
+      {
+       "t": "αρώματα",
+       "image": "images/objets/flacon-parfum.png"
+      },
+      {
+       "t": "καναρίνια",
+       "image": "images/objets/cage-oiseau.png"
+      }
+     ],
+     [
+      {
+       "t": "πίνακας τη μέρα (artura)",
+       "image": "artura"
+      },
+      {
+       "t": "μακέτες πλοίων",
+       "image": "images/objets/bateau-terre.png"
+      }
+     ],
+     [
+      {
+       "t": "μεσαιωνική ιστορία",
+       "image": "images/objets/casque-armet.png"
+      }
+     ],
+     [
+      {
+       "t": "αρχαία αίγυπτος",
+       "image": "images/objets/faucon.png"
+      }
+     ]
+    ],
+    "question": "διαφωνείς;"
+   },
+   "it": {
+    "etages": [
+     [
+      {
+       "t": "chitarra",
+       "image": "images/objets/guitare.png"
+      },
+      {
+       "t": "ceramica",
+       "image": "images/objets/jarre.png"
+      },
+      {
+       "t": "cucito",
+       "image": "images/objets/de-a-coudre.png"
+      },
+      {
+       "t": "conigli",
+       "image": "images/objets/lapin-netsuke.png"
+      }
+     ],
+     [
+      {
+       "t": "rituali del tè",
+       "image": "images/objets/theiere.png"
+      },
+      {
+       "t": "dipingere ventagli",
+       "image": "images/objets/eventail.png"
+      },
+      {
+       "t": "creare profumi",
+       "image": "images/objets/flacon-parfum.png"
+      },
+      {
+       "t": "allevare canarini",
+       "image": "images/objets/cage-oiseau.png"
+      }
+     ],
+     [
+      {
+       "t": "quadro del giorno (artura)",
+       "image": "artura"
+      },
+      {
+       "t": "modellini di navi",
+       "image": "images/objets/bateau-terre.png"
+      }
+     ],
+     [
+      {
+       "t": "storia medievale",
+       "image": "images/objets/casque-armet.png"
+      }
+     ],
+     [
+      {
+       "t": "egittologia",
+       "image": "images/objets/faucon.png"
+      }
+     ]
+    ],
+    "question": "non sei d'accordo?"
+   },
+   "de": {
+    "etages": [
+     [
+      {
+       "t": "Gitarre",
+       "image": "images/objets/guitare.png"
+      },
+      {
+       "t": "Töpfern",
+       "image": "images/objets/jarre.png"
+      },
+      {
+       "t": "Nähen",
+       "image": "images/objets/de-a-coudre.png"
+      },
+      {
+       "t": "Kaninchen",
+       "image": "images/objets/lapin-netsuke.png"
+      }
+     ],
+     [
+      {
+       "t": "Tee-Rituale",
+       "image": "images/objets/theiere.png"
+      },
+      {
+       "t": "Fächer bemalen",
+       "image": "images/objets/eventail.png"
+      },
+      {
+       "t": "Parfüm herstellen",
+       "image": "images/objets/flacon-parfum.png"
+      },
+      {
+       "t": "Kanarien halten",
+       "image": "images/objets/cage-oiseau.png"
+      }
+     ],
+     [
+      {
+       "t": "ein Bild am Tag (artura)",
+       "image": "artura"
+      },
+      {
+       "t": "Modellbau",
+       "image": "images/objets/bateau-terre.png"
+      }
+     ],
+     [
+      {
+       "t": "Mittelalter",
+       "image": "images/objets/casque-armet.png"
+      }
+     ],
+     [
+      {
+       "t": "Ägyptologie",
+       "image": "images/objets/faucon.png"
+      }
+     ]
+    ],
+    "question": "Einspruch?"
+   },
+   "lv": {
+    "etages": [
+     [
+      {
+       "t": "ģitāra",
+       "image": "images/objets/guitare.png"
+      },
+      {
+       "t": "podniecība",
+       "image": "images/objets/jarre.png"
+      },
+      {
+       "t": "šūšana",
+       "image": "images/objets/de-a-coudre.png"
+      },
+      {
+       "t": "truši",
+       "image": "images/objets/lapin-netsuke.png"
+      }
+     ],
+     [
+      {
+       "t": "tējas rituāli",
+       "image": "images/objets/theiere.png"
+      },
+      {
+       "t": "vēdekļu gleznas",
+       "image": "images/objets/eventail.png"
+      },
+      {
+       "t": "smaržu darīšana",
+       "image": "images/objets/flacon-parfum.png"
+      },
+      {
+       "t": "kanārijputnu turēšana",
+       "image": "images/objets/cage-oiseau.png"
+      }
+     ],
+     [
+      {
+       "t": "glezna dienā (artura)",
+       "image": "artura"
+      },
+      {
+       "t": "kuģu modeļi",
+       "image": "images/objets/bateau-terre.png"
+      }
+     ],
+     [
+      {
+       "t": "viduslaiku vēsture",
+       "image": "images/objets/casque-armet.png"
+      }
+     ],
+     [
+      {
+       "t": "ēģiptoloģija",
+       "image": "images/objets/faucon.png"
+      }
+     ]
+    ],
+    "question": "nepiekrīti?"
+   },
+   "pt-BR": {
+    "etages": [
+     [
+      {
+       "t": "violão",
+       "image": "images/objets/guitare.png"
+      },
+      {
+       "t": "cerâmica",
+       "image": "images/objets/jarre.png"
+      },
+      {
+       "t": "costura",
+       "image": "images/objets/de-a-coudre.png"
+      },
+      {
+       "t": "coelhos",
+       "image": "images/objets/lapin-netsuke.png"
+      }
+     ],
+     [
+      {
+       "t": "rituais do chá",
+       "image": "images/objets/theiere.png"
+      },
+      {
+       "t": "pintar leques",
+       "image": "images/objets/eventail.png"
+      },
+      {
+       "t": "fazer perfumes",
+       "image": "images/objets/flacon-parfum.png"
+      },
+      {
+       "t": "criar canários",
+       "image": "images/objets/cage-oiseau.png"
+      }
+     ],
+     [
+      {
+       "t": "pintura do dia (artura)",
+       "image": "artura"
+      },
+      {
+       "t": "navios em miniatura",
+       "image": "images/objets/bateau-terre.png"
+      }
+     ],
+     [
+      {
+       "t": "história medieval",
+       "image": "images/objets/casque-armet.png"
+      }
+     ],
+     [
+      {
+       "t": "egiptologia",
+       "image": "images/objets/faucon.png"
+      }
+     ]
+    ],
+    "question": "discorda?"
+   },
+   "sk": {
+    "etages": [
+     [
+      {
+       "t": "gitara",
+       "image": "images/objets/guitare.png"
+      },
+      {
+       "t": "hrnčiarstvo",
+       "image": "images/objets/jarre.png"
+      },
+      {
+       "t": "šitie",
+       "image": "images/objets/de-a-coudre.png"
+      },
+      {
+       "t": "králiky",
+       "image": "images/objets/lapin-netsuke.png"
+      }
+     ],
+     [
+      {
+       "t": "čajové rituály",
+       "image": "images/objets/theiere.png"
+      },
+      {
+       "t": "maľovanie vejárov",
+       "image": "images/objets/eventail.png"
+      },
+      {
+       "t": "výroba parfumov",
+       "image": "images/objets/flacon-parfum.png"
+      },
+      {
+       "t": "chov kanárikov",
+       "image": "images/objets/cage-oiseau.png"
+      }
+     ],
+     [
+      {
+       "t": "obraz denne (artura)",
+       "image": "artura"
+      },
+      {
+       "t": "modely lodí",
+       "image": "images/objets/bateau-terre.png"
+      }
+     ],
+     [
+      {
+       "t": "stredovek",
+       "image": "images/objets/casque-armet.png"
+      }
+     ],
+     [
+      {
+       "t": "egyptológia",
+       "image": "images/objets/faucon.png"
+      }
+     ]
+    ],
+    "question": "nesúhlasíš?"
+   },
+   "hr": {
+    "etages": [
+     [
+      {
+       "t": "gitara",
+       "image": "images/objets/guitare.png"
+      },
+      {
+       "t": "lončarstvo",
+       "image": "images/objets/jarre.png"
+      },
+      {
+       "t": "šivanje",
+       "image": "images/objets/de-a-coudre.png"
+      },
+      {
+       "t": "zečevi",
+       "image": "images/objets/lapin-netsuke.png"
+      }
+     ],
+     [
+      {
+       "t": "rituali uz čaj",
+       "image": "images/objets/theiere.png"
+      },
+      {
+       "t": "oslikavanje lepeza",
+       "image": "images/objets/eventail.png"
+      },
+      {
+       "t": "izrada parfema",
+       "image": "images/objets/flacon-parfum.png"
+      },
+      {
+       "t": "uzgoj kanarinaca",
+       "image": "images/objets/cage-oiseau.png"
+      }
+     ],
+     [
+      {
+       "t": "slika dnevno (artura)",
+       "image": "artura"
+      },
+      {
+       "t": "makete brodova",
+       "image": "images/objets/bateau-terre.png"
+      }
+     ],
+     [
+      {
+       "t": "srednji vijek",
+       "image": "images/objets/casque-armet.png"
+      }
+     ],
+     [
+      {
+       "t": "egiptologija",
+       "image": "images/objets/faucon.png"
+      }
+     ]
+    ],
+    "question": "ne slažeš se?"
+   }
+  }
+ ]
+}

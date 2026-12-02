@@ -6,8 +6,8 @@
 //   l'encre noire, et la jauge « CORTISOL » (dessinée ici) ;
 // - un tier : « S TIER » en grand, le nom de l'élément, deux courts
 //   paragraphes en Playfair gras centrés, une photo de la banque de l'OS ;
-// - la slide Atala : un tier comme les autres (le tier « courir »), sa photo
-//   de course de la banque et le logo d'Atala à côté.
+// - la slide Calyra : un tier comme les autres (A ou S, sur ce qu'on mange),
+//   une photo de repas de la banque et le logo de Calyra à côté.
 // Le bloc (tier, nom, texte, photo) est centré en hauteur ; la photo prend la
 // place qui reste (420 px de haut au plus) : un texte trop long qui ne lui en
 // laisse plus assez est refusé.
@@ -34,13 +34,12 @@ export const COULEUR = {
   jauge: ["#5bb847", "#a9c63d", "#f1d93b", "#f5a03a", "#f2643f", "#e5273d"],
 } as const;
 
-const ICONE_ATALA = "assets/atala/icone.png";
 
-export type TypeSlide = "couverture" | "tier" | "atala";
+export type TypeSlide = "couverture" | "tier" | "calyra";
 export type Cadrage = { x?: number; y?: number };
 export type Slide = {
   type: TypeSlide;
-  /** Une photo de la banque (images/banque/…) : un tier, la slide Atala. */
+  /** Une photo de la banque (images/banque/…) : un tier, la slide Calyra. */
   photo?: string;
   /** Le cadre de la photo, recadrée dedans : `paysage` (3:2, le sien, par défaut), `carre`, `portrait` (4:5). */
   format?: "paysage" | "carre" | "portrait";
@@ -82,7 +81,7 @@ export function languesCompletes(post: Post): string[] {
   return Object.keys(post.titre).filter((l) => post.legendes[l] && post.slides.every((s) => s[l]));
 }
 /** La slide de l'appli, que l'OS marque `position_app`. */
-export const estSlideAtala = (s: Slide) => s.type === "atala";
+export const estSlideApp = (s: Slide) => s.type === "calyra";
 export const photosSlide = (s: Slide): string[] => (s.photo ? [s.photo] : []);
 
 const sansMarques = (t: string) => t.replace(/[*~]/g, "");
@@ -119,16 +118,6 @@ function remplir(ctx: Ctx, img: Image, x: number, y: number, l: number, h: numbe
 
 const RATIOS = { paysage: 3 / 2, carre: 1, portrait: 4 / 5 } as const;
 
-function rectArrondi(ctx: Ctx, x: number, y: number, l: number, h: number, r: number) {
-  ctx.beginPath();
-  ctx.moveTo(x + r, y);
-  ctx.arcTo(x + l, y, x + l, y + h, r);
-  ctx.arcTo(x + l, y + h, x, y + h, r);
-  ctx.arcTo(x, y + h, x, y, r);
-  ctx.arcTo(x, y, x + l, y, r);
-  ctx.closePath();
-}
-
 function couper(ctx: Ctx, t: string, largeur: number): string[] {
   const lignes: string[] = [];
   let cur = "";
@@ -154,10 +143,9 @@ const TIER = {
   texte: { taille: 35, ecart: 84, pas: 52, largeur: 850 },
   photo: { ecart: 34, largeur: 600, hauteur: 420, min: 230 },
   marges: { haut: 70, bas: 64 },
-  atala: { logo: 165, ecart: 34, largeurPhoto: 470 },
 } as const;
 
-async function tier(ctx: Ctx, s: Slide, c: TexteTier, avecAtala: boolean) {
+async function tier(ctx: Ctx, s: Slide, c: TexteTier) {
   if (!/^[SABCDF]$/.test(c.tier)) throw new Error(`tier inconnu : « ${c.tier} » (S, A, B, C, D ou F)`);
   if (!s.photo) throw new Error(`« ${c.nom} » : pas de photo (images/banque/…)`);
   ctx.textAlign = "center";
@@ -176,7 +164,7 @@ async function tier(ctx: Ctx, s: Slide, c: TexteTier, avecAtala: boolean) {
   const ratio = RATIOS[s.format ?? "paysage"];
   if (!ratio) throw new Error(`« ${c.nom} » : format inconnu (paysage, carre, portrait)`);
   const place = H - TIER.marges.haut - TIER.marges.bas - avantPhoto;
-  const largeurMax = avecAtala ? TIER.atala.largeurPhoto : TIER.photo.largeur;
+  const largeurMax = TIER.photo.largeur;
   let ph = Math.min(TIER.photo.hauteur, place, largeurMax / ratio);
   if (ph < TIER.photo.min) throw new Error(`« ${c.nom} » : texte trop long, la photo n'a plus que ${Math.round(ph)} px de haut (raccourcis)`);
   const pl = ph * ratio;
@@ -200,31 +188,8 @@ async function tier(ctx: Ctx, s: Slide, c: TexteTier, avecAtala: boolean) {
   }
   y += TIER.photo.ecart - TIER.texte.pas;
 
-  if (!avecAtala) {
-    remplir(ctx, img, (L - pl) / 2, y, pl, ph, s.cadrage);
-    return;
-  }
-  // La slide Atala : la photo de course, et le logo d'Atala à sa droite, centré sur elle.
-  const a = TIER.atala;
-  const groupe = pl + a.ecart + a.logo;
-  const xp = (L - groupe) / 2;
-  remplir(ctx, img, xp, y, pl, ph, s.cadrage);
-  const xl = xp + pl + a.ecart;
-  const yl = y + (ph - a.logo) / 2;
-  const logo = await image(ICONE_ATALA);
-  ctx.save();
-  ctx.shadowColor = "rgba(0,0,0,0.18)";
-  ctx.shadowBlur = 18;
-  ctx.shadowOffsetY = 6;
-  rectArrondi(ctx, xl, yl, a.logo, a.logo, a.logo * 0.2237);
-  ctx.fillStyle = "#ffffff";
-  ctx.fill();
-  ctx.restore();
-  ctx.save();
-  rectArrondi(ctx, xl, yl, a.logo, a.logo, a.logo * 0.2237);
-  ctx.clip();
-  ctx.drawImage(logo, xl, yl, a.logo, a.logo);
-  ctx.restore();
+  // La slide Calyra est une slide de tier comme les autres (photo de repas), sans logo (Adrien, 01/12).
+  remplir(ctx, img, (L - pl) / 2, y, pl, ph, s.cadrage);
 }
 
 // --- La couverture -----------------------------------------------------------------
@@ -358,8 +323,7 @@ export async function rendreSlide(post: Post, s: Slide, langue: string): Promise
   const c = contenu<Record<string, unknown>>(s, langue);
   if (!c) throw new Error(`${post.id} : slide ${s.type} sans texte en ${langue}`);
   if (s.type === "couverture") await couverture(ctx, s, c as TexteCouverture, langue);
-  else if (s.type === "tier") await tier(ctx, s, c as TexteTier, false);
-  else if (s.type === "atala") await tier(ctx, s, c as TexteTier, true);
+  else if (s.type === "tier" || s.type === "calyra") await tier(ctx, s, c as TexteTier);
   else throw new Error(`type de slide inconnu : ${s.type}`);
   return retirerMetadonnees(canvas.toBuffer("image/jpeg", 92));
 }

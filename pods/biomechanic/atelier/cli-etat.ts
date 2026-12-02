@@ -1,7 +1,7 @@
 // Usage : npm run etat
 //
 // File de validation du pod, et vues / r des remakes en ligne. Le label
-// (biomechanic_run) ne sert qu'Atala : le rang affiché est le rang de l'appli dans la
+// (biomechanic_run) ne sert que Calyra (Atala avant le 01/12) : le rang affiché est le rang de l'appli dans la
 // livraison.
 import { appelPod } from "./api.ts";
 

@@ -9,10 +9,36 @@
  "type_bleo": "declinaison",
  "parent_contenu_id": "81af0e20-c870-4efc-a923-7ee3d3af85a1",
  "titre": {
-  "en": "10/10 sports that actually work if you have adhd"
+  "en": "10/10 sports that actually work if you have adhd",
+  "bg": "10/10 спорта, които наистина работят, ако имаш адхд",
+  "cs": "10/10 sportů, co fakt fungují s adhd",
+  "de": "10/10 sportarten, die wirklich funktionieren, wenn du adhs hast",
+  "el": "10/10 αθλήματα που πραγματικά δουλεύουν αν έχεις ΔΕΠΥ",
+  "es-419": "10/10 deportes que sí funcionan si tienes tdah",
+  "fr": "10/10 sports qui marchent vraiment quand on a un tdah",
+  "hu": "10/10 sport, ami tényleg működik, ha adhd-s vagy",
+  "it": "10/10 sport che funzionano davvero se hai l'adhd",
+  "lv": "10/10 sporta veidi, kas tiešām der, ja tev ir adhd",
+  "pt-BR": "10/10 esportes que realmente funcionam se você tem tdah",
+  "ro": "10/10 sporturi care chiar funcționează dacă ai adhd",
+  "sr": "10/10 sportova koji stvarno pomažu ako imaš adhd",
+  "tr": "10/10 dehb'de gerçekten işe yarayan sporlar"
  },
  "legendes": {
-  "en": "#adhd #sports #focus #brain #selfimprovement"
+  "en": "#adhd #sports #focus #brain #selfimprovement",
+  "bg": "#адхд #спорт #фокус #мозък #самоусъвършенстване",
+  "cs": "#adhd #sport #fokus #mozek #seberozvoj",
+  "de": "#adhs #sport #fokus #gehirn #selbstverbesserung",
+  "el": "#δεπυ #αθλητισμός #συγκέντρωση #εγκέφαλος #αυτοβελτίωση",
+  "es-419": "#tdah #deportes #enfoque #cerebro #crecimientopersonal",
+  "fr": "#tdah #sport #concentration #cerveau #developpementpersonnel",
+  "hu": "#adhd #sport #fókusz #agy #önfejlesztés",
+  "it": "#adhd #sport #concentrazione #cervello #crescitapersonale",
+  "lv": "#adhd #sports #fokuss #smadzenes #pašattīstība",
+  "pt-BR": "#tdah #esportes #foco #cerebro #autodesenvolvimento",
+  "ro": "#adhd #sport #focus #creier #dezvoltarepersonală",
+  "sr": "#adhd #sport #fokus #mozak #samorazvoj",
+  "tr": "#dehb #spor #odak #beyin #kişiselgelişim"
  },
  "musique": {
   "titre": "original sound",
@@ -30,6 +56,58 @@
    "en": {
     "titre": "10/10 sports that actually\nwork if you have adhd",
     "note": "(neuroscience backed)"
+   },
+   "bg": {
+    "titre": "10/10 спорта, които наистина\nработят, ако имаш адхд",
+    "note": "(подкрепено от невронауката)"
+   },
+   "cs": {
+    "titre": "10/10 sportů, co fakt\nfungují s adhd",
+    "note": "(podloženo neurovědou)"
+   },
+   "de": {
+    "titre": "10/10 sportarten, die wirklich\nfunktionieren, wenn du adhs hast",
+    "note": "(neurowissenschaftlich belegt)"
+   },
+   "el": {
+    "titre": "10/10 αθλήματα που πραγματικά\nδουλεύουν αν έχεις ΔΕΠΥ",
+    "note": "(με βάση τη νευροεπιστήμη)"
+   },
+   "es-419": {
+    "titre": "10/10 deportes que sí funcionan\nsi tienes tdah",
+    "note": "(respaldado por la neurociencia)"
+   },
+   "fr": {
+    "titre": "10/10 sports qui marchent\nvraiment quand on a un tdah",
+    "note": "(selon les neurosciences)"
+   },
+   "hu": {
+    "titre": "10/10 sport, ami tényleg\nműködik, ha adhd-s vagy",
+    "note": "(idegtudományi alapon)"
+   },
+   "it": {
+    "titre": "10/10 sport che funzionano\ndavvero se hai l'adhd",
+    "note": "(basato sulle neuroscienze)"
+   },
+   "lv": {
+    "titre": "10/10 sporta veidi, kas\ntiešām der, ja tev ir adhd",
+    "note": "(balstīts neirozinātnē)"
+   },
+   "pt-BR": {
+    "titre": "10/10 esportes que realmente\nfuncionam se você tem tdah",
+    "note": "(baseado em neurociência)"
+   },
+   "ro": {
+    "titre": "10/10 sporturi care chiar\nfuncționează dacă ai adhd",
+    "note": "(susținut de neuroștiință)"
+   },
+   "sr": {
+    "titre": "10/10 sportova koji stvarno\npomažu ako imaš adhd",
+    "note": "(potvrđeno neuronaukom)"
+   },
+   "tr": {
+    "titre": "10/10 dehb'de gerçekten\nişe yarayan sporlar",
+    "note": "(nörobilim destekli)"
    }
   },
   {
@@ -45,6 +123,110 @@
      "it changes speed every shot, so your brain has to read and react the whole rally, no time to drift"
     ],
     "chute": "most sports centers rent a court and two rackets by the hour"
+   },
+   "bg": {
+    "nom": "бадминтон",
+    "accroche": "перцето _никога_ не е където _очакваш_",
+    "colonne": [
+     "сменя скоростта при всеки удар, така че мозъкът ти чете и реагира през цялата разиграване, без време да се разсее"
+    ],
+    "chute": "повечето спортни центрове дават корт и две ракети под наем за час"
+   },
+   "cs": {
+    "nom": "badminton",
+    "accroche": "košík _nikdy_ není tam, kde ho _čekáš_",
+    "colonne": [
+     "mění rychlost s každým úderem, takže mozek musí celou výměnu číst a reagovat, není čas odbloudit"
+    ],
+    "chute": "většina sportovních center pronajme kurt a dvě rakety na hodinu"
+   },
+   "de": {
+    "nom": "badminton",
+    "accroche": "der federball ist _nie_, wo du ihn _erwartest_",
+    "colonne": [
+     "das tempo ändert sich bei jedem schlag, dein gehirn liest und reagiert den ganzen ballwechsel lang"
+    ],
+    "chute": "die meisten sporthallen vermieten feld und zwei schläger pro stunde"
+   },
+   "el": {
+    "nom": "μπάντμιντον",
+    "accroche": "το φτερό δεν είναι _ποτέ_ εκεί που το _περιμένεις_",
+    "colonne": [
+     "αλλάζει ταχύτητα σε κάθε χτύπημα, ο εγκέφαλος διαβάζει και αντιδρά όλο τον πόντο, χωρίς χρόνο να χαθεί"
+    ],
+    "chute": "τα περισσότερα γυμναστήρια νοικιάζουν γήπεδο και ρακέτες με την ώρα"
+   },
+   "es-419": {
+    "nom": "bádminton",
+    "accroche": "el gallito _nunca_ está donde lo _esperas_",
+    "colonne": [
+     "cambia de velocidad en cada golpe, tu cerebro tiene que leer y reaccionar todo el punto, sin tiempo para distraerse"
+    ],
+    "chute": "casi todos los centros deportivos rentan cancha y raquetas por hora"
+   },
+   "fr": {
+    "nom": "le badminton",
+    "accroche": "le volant n'est _jamais_ où tu l'_attends_",
+    "colonne": [
+     "il change de vitesse à chaque coup, ton cerveau doit lire et réagir tout l'échange, sans temps pour décrocher"
+    ],
+    "chute": "la plupart des salles louent un terrain et deux raquettes à l'heure"
+   },
+   "hu": {
+    "nom": "tollaslabda",
+    "accroche": "a labda _sosem_ ott van, ahol _várod_",
+    "colonne": [
+     "minden ütésnél változik a tempó, így az agyad végig olvas és reagál, nincs idő elkalandozni"
+    ],
+    "chute": "a legtöbb sportközpontban órára bérelhetsz pályát és két ütőt"
+   },
+   "it": {
+    "nom": "badminton",
+    "accroche": "il volano non è _mai_ dove te lo _aspetti_",
+    "colonne": [
+     "cambia velocità a ogni colpo, il cervello deve leggere e reagire per tutto lo scambio, senza tempo per distrarsi"
+    ],
+    "chute": "quasi ogni centro sportivo affitta campo e racchette a ore"
+   },
+   "lv": {
+    "nom": "badmintons",
+    "accroche": "volāns _nekad_ nav tur, kur _gaidi_",
+    "colonne": [
+     "tas maina ātrumu ar katru sitienu, tāpēc smadzenēm visu izspēli jālasa un jāreaģē, nav laika aizklīst"
+    ],
+    "chute": "lielākā daļa sporta centru iznomā laukumu un raketes uz stundu"
+   },
+   "pt-BR": {
+    "nom": "badminton",
+    "accroche": "a peteca _nunca_ vem onde você _espera_",
+    "colonne": [
+     "a velocidade muda a cada golpe, então seu cérebro lê e reage o ponto inteiro, sem tempo para viajar"
+    ],
+    "chute": "a maioria dos centros esportivos aluga quadra e duas raquetes por hora"
+   },
+   "ro": {
+    "nom": "badminton",
+    "accroche": "fluturașul nu e _niciodată_ unde te _aștepți_",
+    "colonne": [
+     "își schimbă viteza la fiecare lovitură, deci creierul citește și reacționează tot schimbul, fără timp să plece"
+    ],
+    "chute": "majoritatea bazelor sportive închiriază un teren și două rachete pe oră"
+   },
+   "sr": {
+    "nom": "badminton",
+    "accroche": "loptica _nikad_ nije gde _očekuješ_",
+    "colonne": [
+     "brzina se menja svakim udarcem, pa mozak čita i reaguje ceo poen, nema vremena za lutanje"
+    ],
+    "chute": "većina sportskih centara iznajmljuje teren i dva reketa na sat"
+   },
+   "tr": {
+    "nom": "badminton",
+    "accroche": "top _asla_ beklediğin _yerde_ değil",
+    "colonne": [
+     "her vuruşta hızı değişir, beynin ralli boyunca okuyup tepki verir, dağılmaya vakit kalmaz"
+    ],
+    "chute": "çoğu spor salonu saatlik kort ve iki raket kiralıyor"
    }
   },
   {
@@ -61,6 +243,123 @@
      "i snap my post-game plate with the calyra app to see if i got enough protein"
     ],
     "chute": "chicken, potatoes and greens within two hours"
+   },
+   "bg": {
+    "nom": "храна след мача",
+    "accroche": "_възстановяването_ е част от спорта",
+    "colonne": [
+     "протеинът и въглехидратите след тренировка помагат на тялото да се възстанови",
+     "снимам чинията си с приложението calyra, за да видя дали има достатъчно протеин"
+    ],
+    "chute": "пиле, картофи и зеленчуци до два часа"
+   },
+   "cs": {
+    "nom": "jídlo po zápase",
+    "accroche": "_regenerace_ je součást sportu",
+    "colonne": [
+     "bílkoviny a sacharidy po tréninku pomáhají tělu zregenerovat a pořádný talíř je lepší než svačina z automatu",
+     "talíř po zápase si fotím v aplikaci calyra, abych viděl, jestli mám dost bílkovin"
+    ],
+    "chute": "kuře, brambory a zelenina do dvou hodin"
+   },
+   "de": {
+    "nom": "ein essen nach dem spiel",
+    "accroche": "die _erholung_ gehört zum sport",
+    "colonne": [
+     "protein und kohlenhydrate nach dem training helfen beim erholen, und ein echter teller schlägt den snackautomaten",
+     "ich fotografiere meinen teller nach dem spiel mit der calyra-app, um zu sehen, ob genug protein drin war"
+    ],
+    "chute": "hähnchen, kartoffeln und gemüse innerhalb von zwei stunden"
+   },
+   "el": {
+    "nom": "ένα γεύμα μετά τον αγώνα",
+    "accroche": "η _αποκατάσταση_ είναι μέρος του αθλήματος",
+    "colonne": [
+     "πρωτεΐνη και υδατάνθρακες μετά την προπόνηση βοηθούν το σώμα να ανακάμψει, και ένα πραγματικό πιάτο νικάει το σνακ του αυτόματου",
+     "φωτογραφίζω το πιάτο μου μετά τον αγώνα με την εφαρμογή calyra για να δω αν πήρα αρκετή πρωτεΐνη"
+    ],
+    "chute": "κοτόπουλο, πατάτες και πράσινα μέσα σε δύο ώρες"
+   },
+   "es-419": {
+    "nom": "una comida después del partido",
+    "accroche": "la _recuperación_ es parte del deporte",
+    "colonne": [
+     "proteína y carbohidratos después de entrenar ayudan a tu cuerpo a recuperarse, y un plato de verdad le gana al snack de máquina",
+     "le tomo foto a mi plato después del partido con la app calyra para ver si comí suficiente proteína"
+    ],
+    "chute": "pollo, papas y verduras dentro de las dos horas"
+   },
+   "fr": {
+    "nom": "un repas d'après-match",
+    "accroche": "la _récupération_ fait partie du sport",
+    "colonne": [
+     "des protéines et des glucides après l'effort aident ton corps à récupérer, et une vraie assiette vaut mieux qu'un snack de distributeur",
+     "je prends mon assiette d'après-match en photo avec l'appli calyra pour voir si j'ai assez de protéines"
+    ],
+    "chute": "poulet, pommes de terre et légumes verts dans les deux heures"
+   },
+   "hu": {
+    "nom": "egy meccs utáni étel",
+    "accroche": "a _regeneráció_ is a sport része",
+    "colonne": [
+     "edzés után a fehérje és a szénhidrát segít regenerálódni, és egy rendes tányér jobb egy automatás nasinál",
+     "a meccs utáni tányéromat a calyra alkalmazással fotózom, hogy lássam, elég fehérje volt-e benne"
+    ],
+    "chute": "csirke, krumpli és zöldség két órán belül"
+   },
+   "it": {
+    "nom": "un pasto dopo la partita",
+    "accroche": "il _recupero_ fa parte dello sport",
+    "colonne": [
+     "proteine e carboidrati dopo l'allenamento aiutano il corpo a recuperare, e un piatto vero batte lo snack del distributore",
+     "fotografo il piatto del dopo partita con l'app calyra per vedere se ho mangiato abbastanza proteine"
+    ],
+    "chute": "pollo, patate e verdure entro due ore"
+   },
+   "lv": {
+    "nom": "maltīte pēc spēles",
+    "accroche": "_atjaunošanās_ ir daļa no sporta",
+    "colonne": [
+     "olbaltumvielas un ogļhidrāti pēc treniņa palīdz ķermenim atjaunoties, un īsts šķīvis ir labāks par uzkodu no automāta",
+     "es nofotografēju šķīvi pēc spēles ar lietotni calyra, lai redzētu, vai pietiek olbaltumvielu"
+    ],
+    "chute": "vista, kartupeļi un zaļumi divu stundu laikā"
+   },
+   "pt-BR": {
+    "nom": "uma refeição pós-jogo",
+    "accroche": "a _recuperação_ faz parte do esporte",
+    "colonne": [
+     "proteína e carboidrato depois do treino ajudam o corpo a se recuperar, e um prato de verdade ganha do lanche da máquina",
+     "fotografo meu prato pós-jogo com o app calyra para ver se comi proteína suficiente"
+    ],
+    "chute": "frango, batata e verduras em até duas horas"
+   },
+   "ro": {
+    "nom": "o masă după meci",
+    "accroche": "_recuperarea_ face parte din sport",
+    "colonne": [
+     "proteinele și carbohidrații după antrenament ajută corpul să se refacă, iar o farfurie adevărată bate o gustare de la automat",
+     "îmi fotografiez farfuria de după meci cu aplicația calyra, să văd dacă am mâncat destulă proteină"
+    ],
+    "chute": "pui, cartofi și verdețuri în două ore"
+   },
+   "sr": {
+    "nom": "obrok posle utakmice",
+    "accroche": "_oporavak_ je deo sporta",
+    "colonne": [
+     "proteini i ugljeni hidrati posle treninga pomažu telu da se oporavi, a pravi tanjir je bolji od grickalice iz automata",
+     "slikam tanjir posle utakmice aplikacijom calyra da vidim da li sam uneo dovoljno proteina"
+    ],
+    "chute": "piletina, krompir i povrće u roku od dva sata"
+   },
+   "tr": {
+    "nom": "maç sonrası yemek",
+    "accroche": "_toparlanma_ sporun parçası",
+    "colonne": [
+     "antrenmandan sonra protein ve karbonhidrat vücudun toparlanmasına yardım eder, gerçek bir tabak otomattan atıştırmalığı yener",
+     "maç sonrası tabağımı calyra uygulamasıyla çekip yeterince protein alıp almadığıma bakıyorum"
+    ],
+    "chute": "iki saat içinde tavuk, patates ve yeşillik"
    }
   },
   {
@@ -76,6 +375,110 @@
      "every touch is a quick decision about distance and timing, and that kind of focus makes the hour disappear"
     ],
     "chute": "most clubs lend you the mask and jacket for the first lessons"
+   },
+   "bg": {
+    "nom": "фехтовка",
+    "accroche": "шах, но _с мечове_",
+    "colonne": [
+     "всяко докосване е бързо решение за дистанция и време, и този фокус кара часа да изчезне"
+    ],
+    "chute": "повечето клубове ти дават маска и яке за първите уроци"
+   },
+   "cs": {
+    "nom": "šerm",
+    "accroche": "šachy, ale _s kordy_",
+    "colonne": [
+     "každý zásah je rychlé rozhodnutí o vzdálenosti a načasování a takové soustředění nechá hodinu zmizet"
+    ],
+    "chute": "většina klubů na první lekce půjčí masku a blůzu"
+   },
+   "de": {
+    "nom": "fechten",
+    "accroche": "schach, aber _mit degen_",
+    "colonne": [
+     "jeder treffer ist eine schnelle entscheidung über abstand und timing, und so ein fokus lässt die stunde verfliegen"
+    ],
+    "chute": "die meisten vereine leihen dir maske und jacke für die ersten stunden"
+   },
+   "el": {
+    "nom": "ξιφασκία",
+    "accroche": "σκάκι, αλλά _με σπαθιά_",
+    "colonne": [
+     "κάθε άγγιγμα είναι μια γρήγορη απόφαση για απόσταση και χρόνο, και αυτή η συγκέντρωση κάνει την ώρα να περνάει"
+    ],
+    "chute": "οι περισσότεροι σύλλογοι δανείζουν μάσκα και στολή στα πρώτα μαθήματα"
+   },
+   "es-419": {
+    "nom": "esgrima",
+    "accroche": "ajedrez, pero _con espadas_",
+    "colonne": [
+     "cada toque es una decisión rápida de distancia y tiempo, y esa concentración hace que la hora vuele"
+    ],
+    "chute": "casi todos los clubes prestan careta y chaqueta en las primeras clases"
+   },
+   "fr": {
+    "nom": "l'escrime",
+    "accroche": "les échecs, mais _avec des épées_",
+    "colonne": [
+     "chaque touche est une décision rapide de distance et de timing, et cette concentration fait filer l'heure"
+    ],
+    "chute": "la plupart des clubs prêtent le masque et la veste aux premiers cours"
+   },
+   "hu": {
+    "nom": "vívás",
+    "accroche": "sakk, csak _karddal_",
+    "colonne": [
+     "minden találat gyors döntés távolságról és időzítésről, és ettől a fókusztól elrepül az óra"
+    ],
+    "chute": "a legtöbb klub az első órákra kölcsönadja a maszkot és a dzsekit"
+   },
+   "it": {
+    "nom": "scherma",
+    "accroche": "gli scacchi, ma _con le spade_",
+    "colonne": [
+     "ogni stoccata è una decisione rapida su distanza e tempo, e quella concentrazione fa volare l'ora"
+    ],
+    "chute": "quasi tutti i club prestano maschera e giacca per le prime lezioni"
+   },
+   "lv": {
+    "nom": "paukošana",
+    "accroche": "šahs, tikai _ar zobeniem_",
+    "colonne": [
+     "katrs dūriens ir ātrs lēmums par distanci un laiku, un tāds fokuss liek stundai pazust"
+    ],
+    "chute": "lielākā daļa klubu pirmajās nodarbībās aizdod masku un jaku"
+   },
+   "pt-BR": {
+    "nom": "esgrima",
+    "accroche": "xadrez, mas _com espadas_",
+    "colonne": [
+     "cada toque é uma decisão rápida de distância e tempo, e esse foco faz a hora sumir"
+    ],
+    "chute": "a maioria dos clubes empresta a máscara e o colete nas primeiras aulas"
+   },
+   "ro": {
+    "nom": "scrimă",
+    "accroche": "șah, dar _cu săbii_",
+    "colonne": [
+     "fiecare atingere e o decizie rapidă despre distanță și ritm, iar focusul ăsta face ora să dispară"
+    ],
+    "chute": "majoritatea cluburilor îți împrumută masca și vesta la primele lecții"
+   },
+   "sr": {
+    "nom": "mačevanje",
+    "accroche": "šah, ali _sa mačevima_",
+    "colonne": [
+     "svaki dodir je brza odluka o razmaku i tajmingu, a takav fokus učini da sat proleti"
+    ],
+    "chute": "većina klubova pozajmi masku i jaknu za prve časove"
+   },
+   "tr": {
+    "nom": "eskrim",
+    "accroche": "satranç ama _kılıçla_",
+    "colonne": [
+     "her dokunuş mesafe ve zamanlama üzerine hızlı bir karar, bu odak saati bir anda bitiriyor"
+    ],
+    "chute": "çoğu kulüp ilk dersler için maske ve ceket veriyor"
    }
   },
   {
@@ -92,6 +495,123 @@
      "_pro tip_: artura gives me one painting a day and the story behind it, in a few minutes"
     ],
     "chute": "look at one landscape for five minutes after a game"
+   },
+   "bg": {
+    "nom": "пейзажи, рисувани навън",
+    "accroche": "художниците _вървяха_ за тази _гледка_",
+    "colonne": [
+     "пейзажистите вървели с дни, за да нарисуват една долина, а търсенето на дребните детайли тренира окото като повторение",
+     "_съвет_: artura ми дава по една картина на ден и историята зад нея, за няколко минути"
+    ],
+    "chute": "гледай един пейзаж пет минути след мача"
+   },
+   "cs": {
+    "nom": "krajiny malované venku",
+    "accroche": "malíři kvůli tomu _výhledu_ _chodili_ dny",
+    "colonne": [
+     "krajináři chodili celé dny, aby namalovali jedno údolí, a hledání drobných detailů trénuje oko jako záznam",
+     "_tip_: aplikace artura mi každý den dá jeden obraz a příběh za ním, za pár minut"
+    ],
+    "chute": "po zápase se pět minut dívej na jednu krajinu"
+   },
+   "de": {
+    "nom": "draußen gemalte landschaften",
+    "accroche": "maler sind für diesen _blick_ _gewandert_",
+    "colonne": [
+     "landschaftsmaler liefen tagelang, um ein tal zu malen, und kleine details zu suchen trainiert dein auge wie eine wiederholung",
+     "_pro tipp_: artura zeigt mir jeden tag ein gemälde und die geschichte dahinter, in ein paar minuten"
+    ],
+    "chute": "schau nach dem spiel fünf minuten eine landschaft an"
+   },
+   "el": {
+    "nom": "τοπία ζωγραφισμένα έξω",
+    "accroche": "καλλιτέχνες _περπάτησαν_ γι' αυτή τη _θέα_",
+    "colonne": [
+     "οι ζωγράφοι τοπίων περπατούσαν μέρες για να ζωγραφίσουν μια κοιλάδα, και οι μικρές λεπτομέρειες γυμνάζουν το μάτι σαν επανάληψη",
+     "_μικρό tip_: το artura μου δίνει έναν πίνακα τη μέρα και την ιστορία του, σε λίγα λεπτά"
+    ],
+    "chute": "κοίτα ένα τοπίο πέντε λεπτά μετά τον αγώνα"
+   },
+   "es-419": {
+    "nom": "paisajes pintados al aire libre",
+    "accroche": "artistas que _caminaron_ por esta _vista_",
+    "colonne": [
+     "los pintores de paisajes caminaban días para pintar un valle, y encontrar los detalles entrena tu ojo como una repetición",
+     "_tip extra_: artura me da una pintura al día y la historia detrás, en pocos minutos"
+    ],
+    "chute": "mira un paisaje cinco minutos después de un partido"
+   },
+   "fr": {
+    "nom": "les paysages peints dehors",
+    "accroche": "des artistes ont _marché_ pour cette _vue_",
+    "colonne": [
+     "des peintres de paysage marchaient des jours pour peindre une vallée, et repérer les petits détails entraîne ton œil comme un ralenti",
+     "_petite astuce_: artura me donne un tableau par jour et son histoire, en quelques minutes"
+    ],
+    "chute": "regarde un paysage cinq minutes après un match"
+   },
+   "hu": {
+    "nom": "szabadban festett tájképek",
+    "accroche": "a festők _gyalog_ mentek a _látványért_",
+    "colonne": [
+     "a tájképfestők napokig gyalogoltak egy völgyért, és az apró részletek keresése úgy edzi a szemed, mint egy visszajátszás",
+     "_pro tip_: az artura minden nap ad egy festményt és a mögötte álló történetet, pár perc alatt"
+    ],
+    "chute": "egy meccs után nézz egy tájképet öt percig"
+   },
+   "it": {
+    "nom": "paesaggi dipinti all'aperto",
+    "accroche": "artisti che hanno _camminato_ per questa _vista_",
+    "colonne": [
+     "i pittori di paesaggi camminavano giorni per dipingere una valle, e cogliere i dettagli allena l'occhio come un replay",
+     "_piccolo consiglio_: artura mi dà un dipinto al giorno e la sua storia, in pochi minuti"
+    ],
+    "chute": "guarda un paesaggio per cinque minuti dopo la partita"
+   },
+   "lv": {
+    "nom": "ainavas, gleznotas ārā",
+    "accroche": "mākslinieki _kāpa_ kalnos šī _skata_ dēļ",
+    "colonne": [
+     "ainavu gleznotāji dienām gāja, lai uzgleznotu vienu ieleju, un sīku detaļu meklēšana trenē aci kā atkārtojums",
+     "_padoms_: lietotne artura man katru dienu dod vienu gleznu un tās stāstu, dažās minūtēs"
+    ],
+    "chute": "pēc spēles paskaties uz vienu ainavu piecas minūtes"
+   },
+   "pt-BR": {
+    "nom": "paisagens pintadas ao ar livre",
+    "accroche": "artistas _caminharam_ por essa _vista_",
+    "colonne": [
+     "pintores de paisagem andavam dias para pintar um vale, e achar os detalhes treina o olho como um replay",
+     "_dica_: o artura me dá uma pintura por dia e a história por trás dela, em poucos minutos"
+    ],
+    "chute": "olhe uma paisagem por cinco minutos depois do jogo"
+   },
+   "ro": {
+    "nom": "peisaje pictate afară",
+    "accroche": "pictorii au _urcat_ pentru această _priveliște_",
+    "colonne": [
+     "pictorii de peisaje mergeau zile întregi ca să picteze o vale, iar detaliile mici îți antrenează ochiul ca un reluat",
+     "_sfat_: aplicația artura îmi dă un tablou pe zi și povestea din spatele lui, în câteva minute"
+    ],
+    "chute": "privește un peisaj cinci minute după un meci"
+   },
+   "sr": {
+    "nom": "pejzaži slikani napolju",
+    "accroche": "slikari su _pešačili_ za ovaj _pogled_",
+    "colonne": [
+     "pejzažisti su danima hodali da naslikaju jednu dolinu, a traženje sitnih detalja trenira oko kao snimak usporenog ponavljanja",
+     "_pro tip_: aplikacija artura mi svaki dan da jednu sliku i priču iza nje, za par minuta"
+    ],
+    "chute": "posle utakmice gledaj jedan pejzaž pet minuta"
+   },
+   "tr": {
+    "nom": "dışarıda yapılmış manzaralar",
+    "accroche": "ressamlar bu _manzara_ için _yürüdü_",
+    "colonne": [
+     "manzara ressamları bir vadiyi çizmek için günlerce yürüdü, küçük detayları aramak gözünü tekrar izler gibi çalıştırır",
+     "_ipucu_: artura uygulaması bana her gün bir tablo ve arkasındaki hikayeyi birkaç dakikada veriyor"
+    ],
+    "chute": "maçtan sonra bir manzaraya beş dakika bak"
    }
   },
   {
@@ -107,6 +627,110 @@
      "the ocean keeps changing, so your brain stays switched on, and catching even one wave feels huge"
     ],
     "chute": "book one beginner lesson with a soft board"
+   },
+   "bg": {
+    "nom": "сърф",
+    "accroche": "няма две еднакви _вълни_",
+    "colonne": [
+     "океанът постоянно се променя, така че мозъкът ти остава включен, а дори една хваната вълна е огромна"
+    ],
+    "chute": "запиши един урок за начинаещи с мека дъска"
+   },
+   "cs": {
+    "nom": "surfování",
+    "accroche": "žádné _dvě vlny_ nejsou _stejné_",
+    "colonne": [
+     "oceán se pořád mění, takže mozek zůstává zapnutý, a chytit i jednu vlnu je obrovský pocit"
+    ],
+    "chute": "zarezervuj si jednu lekci pro začátečníky s měkkým prknem"
+   },
+   "de": {
+    "nom": "surfen",
+    "accroche": "keine _welle_ ist _gleich_",
+    "colonne": [
+     "das meer ändert sich ständig, also bleibt dein gehirn wach, und schon eine erwischte welle fühlt sich riesig an"
+    ],
+    "chute": "buch eine anfängerstunde mit einem soft board"
+   },
+   "el": {
+    "nom": "σέρφινγκ",
+    "accroche": "κανένα _κύμα_ δεν είναι _ίδιο_",
+    "colonne": [
+     "ο ωκεανός αλλάζει συνέχεια, ο εγκέφαλος μένει σε εγρήγορση, και ακόμα κι ένα κύμα μοιάζει τεράστιο"
+    ],
+    "chute": "κλείσε ένα μάθημα για αρχάριους με μαλακή σανίδα"
+   },
+   "es-419": {
+    "nom": "surf",
+    "accroche": "ninguna _ola_ es _igual_",
+    "colonne": [
+     "el mar cambia todo el tiempo, tu cerebro se mantiene encendido, y agarrar una sola ola se siente enorme"
+    ],
+    "chute": "reserva una clase para principiantes con tabla blanda"
+   },
+   "fr": {
+    "nom": "le surf",
+    "accroche": "aucune _vague_ n'est _pareille_",
+    "colonne": [
+     "l'océan change sans arrêt, ton cerveau reste allumé, et attraper une seule vague, c'est énorme"
+    ],
+    "chute": "réserve un cours débutant avec une planche en mousse"
+   },
+   "hu": {
+    "nom": "szörf",
+    "accroche": "nincs két _egyforma_ _hullám_",
+    "colonne": [
+     "az óceán folyton változik, így az agyad bekapcsolva marad, és már egy elkapott hullám is hatalmas érzés"
+    ],
+    "chute": "foglalj egy kezdő órát puha deszkával"
+   },
+   "it": {
+    "nom": "surf",
+    "accroche": "nessuna _onda_ è _uguale_",
+    "colonne": [
+     "l'oceano cambia di continuo, il cervello resta acceso, e prendere anche una sola onda è enorme"
+    ],
+    "chute": "prenota una lezione per principianti con una tavola morbida"
+   },
+   "lv": {
+    "nom": "sērfošana",
+    "accroche": "nav _divu_ vienādu _viļņu_",
+    "colonne": [
+     "okeāns visu laiku mainās, tāpēc smadzenes paliek ieslēgtas, un pat viens noķerts vilnis šķiet milzīgs"
+    ],
+    "chute": "piesakies vienai iesācēju nodarbībai ar mīksto dēli"
+   },
+   "pt-BR": {
+    "nom": "surfe",
+    "accroche": "nenhuma _onda_ é _igual_",
+    "colonne": [
+     "o mar muda o tempo todo, então seu cérebro fica ligado, e pegar uma onda já parece enorme"
+    ],
+    "chute": "marque uma aula para iniciantes com prancha macia"
+   },
+   "ro": {
+    "nom": "surf",
+    "accroche": "nu există două _valuri_ la fel",
+    "colonne": [
+     "oceanul se schimbă mereu, deci creierul rămâne pornit, iar prinderea unui singur val pare uriașă"
+    ],
+    "chute": "rezervă o lecție pentru începători cu o placă moale"
+   },
+   "sr": {
+    "nom": "surfovanje",
+    "accroche": "nema dva _ista_ _talasa_",
+    "colonne": [
+     "okean se stalno menja, pa mozak ostaje uključen, a i jedan uhvaćen talas deluje ogromno"
+    ],
+    "chute": "rezerviši jedan početni čas sa mekom daskom"
+   },
+   "tr": {
+    "nom": "sörf",
+    "accroche": "hiçbir _dalga_ aynı _değil_",
+    "colonne": [
+     "okyanus sürekli değişir, beynin açık kalır, tek bir dalga yakalamak bile kocaman hissettirir"
+    ],
+    "chute": "yumuşak sörf tahtasıyla bir başlangıç dersi al"
    }
   }
  ]

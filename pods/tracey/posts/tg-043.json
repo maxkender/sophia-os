@@ -2,10 +2,36 @@
  "id": "tg-043",
  "type_bleo": "full_test",
  "titre": {
-  "en": "5 things to do instead of scrolling in bed"
+  "en": "5 things to do instead of scrolling in bed",
+  "bg": "5 неща вместо скролване в леглото",
+  "cs": "5 věcí, co dělat v posteli místo scrollování",
+  "de": "5 dinge statt im bett zu scrollen",
+  "el": "5 πράγματα να κάνεις αντί για σκρολ στο κρεβάτι",
+  "es-419": "5 cosas para hacer en vez de scrollear en la cama",
+  "fr": "5 choses à faire au lieu de scroller au lit",
+  "hu": "5 dolog görgetés helyett az ágyban",
+  "it": "5 cose da fare invece di scrollare a letto",
+  "lv": "5 lietas, ko darīt gultā skrollēšanas vietā",
+  "pt-BR": "5 coisas para fazer em vez de rolar o feed na cama",
+  "ro": "5 lucruri de făcut în loc să dai scroll în pat",
+  "sr": "5 stvari umesto skrolovanja u krevetu",
+  "tr": "yatakta kaydırmak yerine yapılacak 5 şey"
  },
  "legendes": {
-  "en": "#adhd #screentime #sleep #brain #focus"
+  "en": "#adhd #screentime #sleep #brain #focus",
+  "bg": "#адхд #екранновреме #сън #мозък #фокус",
+  "cs": "#adhd #screentime #spanek #mozek #fokus",
+  "de": "#adhs #bildschirmzeit #schlaf #gehirn #fokus",
+  "el": "#δεπυ #οθονη #υπνος #εγκεφαλος #συγκεντρωση",
+  "es-419": "#tdah #tiempodepantalla #sueño #cerebro #enfoque",
+  "fr": "#tdah #tempsdécran #sommeil #cerveau #concentration",
+  "hu": "#adhd #képernyőidő #alvás #agy #fókusz",
+  "it": "#adhd #tempodischermo #sonno #cervello #concentrazione",
+  "lv": "#adhd #ekrānalaiks #miegs #smadzenes #fokuss",
+  "pt-BR": "#tdah #tempodetela #sono #cerebro #foco",
+  "ro": "#adhd #timpecran #somn #creier #focus",
+  "sr": "#adhd #vremeekrana #san #mozak #fokus",
+  "tr": "#dehb #ekransüresi #uyku #beyin #odak"
  },
  "musique": {
   "titre": "original sound",
@@ -23,6 +49,58 @@
    "en": {
     "titre": "5 things to do instead of\nscrolling in bed",
     "note": "(neuroscience backed)"
+   },
+   "bg": {
+    "titre": "5 неща вместо скролване\nв леглото",
+    "note": "(подкрепено от невронауката)"
+   },
+   "cs": {
+    "titre": "5 věcí, co dělat v posteli\nmísto scrollování",
+    "note": "(podloženo neurovědou)"
+   },
+   "de": {
+    "titre": "5 dinge statt\nim bett zu scrollen",
+    "note": "(neurowissenschaftlich belegt)"
+   },
+   "el": {
+    "titre": "5 πράγματα αντί για\nσκρολ στο κρεβάτι",
+    "note": "(με βάση τη νευροεπιστήμη)"
+   },
+   "es-419": {
+    "titre": "5 cosas para hacer en vez de\nscrollear en la cama",
+    "note": "(respaldado por la neurociencia)"
+   },
+   "fr": {
+    "titre": "5 choses à faire au lieu\nde scroller au lit",
+    "note": "(selon les neurosciences)"
+   },
+   "hu": {
+    "titre": "5 dolog görgetés helyett\naz ágyban",
+    "note": "(idegtudományi alapon)"
+   },
+   "it": {
+    "titre": "5 cose da fare invece di\nscrollare a letto",
+    "note": "(basato sulle neuroscienze)"
+   },
+   "lv": {
+    "titre": "5 lietas, ko darīt gultā\nskrollēšanas vietā",
+    "note": "(balstīts neirozinātnē)"
+   },
+   "pt-BR": {
+    "titre": "5 coisas para fazer em vez\nde rolar o feed na cama",
+    "note": "(baseado em neurociência)"
+   },
+   "ro": {
+    "titre": "5 lucruri de făcut în loc\nsă dai scroll în pat",
+    "note": "(susținut de neuroștiință)"
+   },
+   "sr": {
+    "titre": "5 stvari umesto\nskrolovanja u krevetu",
+    "note": "(potvrđeno neuronaukom)"
+   },
+   "tr": {
+    "titre": "yatakta kaydırmak yerine\nyapılacak 5 şey",
+    "note": "(nörobilim destekli)"
    }
   },
   {
@@ -38,6 +116,110 @@
      "a busy brain keeps replaying what's left to do, and writing it down lets it finally switch off"
     ],
     "chute": "three tasks, no more, then close the notebook"
+   },
+   "bg": {
+    "nom": "запиши трите задачи за утре",
+    "accroche": "изпразни главата си _на хартия_",
+    "colonne": [
+     "зает мозък превърта какво остава за правене, а записването му позволява най-накрая да се изключи"
+    ],
+    "chute": "три задачи, не повече, после затвори тетрадката"
+   },
+   "cs": {
+    "nom": "napiš tři úkoly na zítřek",
+    "accroche": "vysyp si hlavu _na papír_",
+    "colonne": [
+     "zaneprázdněný mozek pořád přehrává, co zbývá udělat, a když to napíšeš, konečně se vypne"
+    ],
+    "chute": "tři úkoly, ne víc, pak zavři blok"
+   },
+   "de": {
+    "nom": "schreib drei aufgaben für morgen",
+    "accroche": "leere deinen kopf _aufs papier_",
+    "colonne": [
+     "ein volles gehirn spielt immer wieder ab, was noch offen ist, aufgeschrieben kann es endlich abschalten"
+    ],
+    "chute": "drei aufgaben, nicht mehr, dann heft zu"
+   },
+   "el": {
+    "nom": "γράψε 3 δουλειές για αύριο",
+    "accroche": "άδειασε το μυαλό _στο χαρτί_",
+    "colonne": [
+     "ένα γεμάτο μυαλό ξαναπαίζει ό,τι μένει να γίνει, και όταν το γράφεις μπορεί επιτέλους να κλείσει"
+    ],
+    "chute": "τρεις δουλειές, όχι παραπάνω, και κλείσε το τετράδιο"
+   },
+   "es-419": {
+    "nom": "escribir 3 tareas de mañana",
+    "accroche": "vacía tu cabeza _en papel_",
+    "colonne": [
+     "un cerebro ocupado repasa lo pendiente una y otra vez, y escribirlo le permite por fin desconectar"
+    ],
+    "chute": "tres tareas, no más, y cierra la libreta"
+   },
+   "fr": {
+    "nom": "écrire les 3 tâches de demain",
+    "accroche": "vide ta tête _sur le papier_",
+    "colonne": [
+     "un cerveau chargé repasse ce qui reste à faire, et l'écrire lui permet enfin de couper"
+    ],
+    "chute": "trois tâches, pas plus, puis ferme le carnet"
+   },
+   "hu": {
+    "nom": "írd le a holnapi három feladatot",
+    "accroche": "ürítsd ki a fejed _papírra_",
+    "colonne": [
+     "a pörgő agy folyton visszajátssza, mi maradt hátra, de leírva végre ki tud kapcsolni"
+    ],
+    "chute": "három feladat, nem több, aztán csukd be a füzetet"
+   },
+   "it": {
+    "nom": "scrivere i 3 compiti di domani",
+    "accroche": "svuota la testa _sulla carta_",
+    "colonne": [
+     "un cervello pieno ripassa quello che resta da fare, e scriverlo gli permette finalmente di staccare"
+    ],
+    "chute": "tre compiti, non di più, poi chiudi il quaderno"
+   },
+   "lv": {
+    "nom": "uzraksti trīs rītdienas darbus",
+    "accroche": "izliec galvu _uz papīra_",
+    "colonne": [
+     "aizņemtas smadzenes atkārto, kas vēl jāizdara, un uzrakstot tās beidzot var izslēgties"
+    ],
+    "chute": "trīs darbi, ne vairāk, tad aizver bloknotu"
+   },
+   "pt-BR": {
+    "nom": "anote as três tarefas de amanhã",
+    "accroche": "esvazie a cabeça _no papel_",
+    "colonne": [
+     "um cérebro agitado fica repassando o que falta, e escrever deixa ele finalmente desligar"
+    ],
+    "chute": "três tarefas, não mais, depois feche o caderno"
+   },
+   "ro": {
+    "nom": "scrie cele trei sarcini de mâine",
+    "accroche": "golește-ți mintea _pe hârtie_",
+    "colonne": [
+     "un creier ocupat tot repetă ce mai e de făcut, iar scrisul îl lasă în sfârșit să se oprească"
+    ],
+    "chute": "trei sarcini, nu mai mult, apoi închide caietul"
+   },
+   "sr": {
+    "nom": "zapiši tri zadatka za sutra",
+    "accroche": "isprazni glavu _na papir_",
+    "colonne": [
+     "zauzet mozak stalno vrti šta je ostalo, a kad to zapišeš, konačno može da se isključi"
+    ],
+    "chute": "tri zadatka, ne više, pa zatvori svesku"
+   },
+   "tr": {
+    "nom": "yarının üç işini yaz",
+    "accroche": "kafanı _kağıda_ _boşalt_",
+    "colonne": [
+     "meşgul bir beyin kalan işleri tekrar tekrar düşünür, yazmak sonunda kapanmasını sağlar"
+    ],
+    "chute": "üç iş, fazlası değil, sonra defteri kapat"
    }
   },
   {
@@ -54,6 +236,123 @@
      "the calyra app showed me how different a bowl of kiwi is from my usual late snack"
     ],
     "chute": "one bowl of fruit, then teeth, then bed"
+   },
+   "bg": {
+    "nom": "по-лека вечерна закуска",
+    "accroche": "плодът бие _чекмеджето_ със _снаксове_",
+    "colonne": [
+     "лека закуска с фибри е по-лесна за тялото вечер от чипс пред екран",
+     "приложението calyra ми показа колко различна е купа киви от обичайната ми късна закуска"
+    ],
+    "chute": "една купа плод, после зъби, после легло"
+   },
+   "cs": {
+    "nom": "lehčí večerní svačina",
+    "accroche": "ovoce vyhrává nad _šuplíkem se sladkostmi_",
+    "colonne": [
+     "lehká svačina s vlákninou je pro tělo v noci šetrnější než chipsy u obrazovky",
+     "aplikace calyra mi ukázala, jak moc se miska kiwi liší od mé obvyklé pozdní svačiny"
+    ],
+    "chute": "jedna miska ovoce, pak zuby, pak postel"
+   },
+   "de": {
+    "nom": "ein leichterer abendsnack",
+    "accroche": "obst _schlägt_ die _snackschublade_",
+    "colonne": [
+     "ein leichter snack mit ballaststoffen ist nachts angenehmer für deinen körper als chips vor dem bildschirm",
+     "die calyra-app hat mir gezeigt, wie anders eine schüssel kiwi ist als mein üblicher später snack"
+    ],
+    "chute": "eine schüssel obst, zähne putzen, ins bett"
+   },
+   "el": {
+    "nom": "ένα ελαφρύ βραδινό σνακ",
+    "accroche": "τα φρούτα νικούν _το συρτάρι με σνακ_",
+    "colonne": [
+     "ένα ελαφρύ σνακ με φυτικές ίνες είναι πιο ήπιο για το σώμα το βράδυ από πατατάκια μπροστά σε οθόνη",
+     "η εφαρμογή calyra μου έδειξε πόσο διαφέρει ένα μπολ ακτινίδιο από το συνηθισμένο βραδινό μου σνακ"
+    ],
+    "chute": "ένα μπολ φρούτα, δόντια και ύπνος"
+   },
+   "es-419": {
+    "nom": "un snack ligero de noche",
+    "accroche": "la fruta le gana _al cajón de snacks_",
+    "colonne": [
+     "un snack ligero con fibra le cae mejor a tu cuerpo de noche que papitas frente a una pantalla",
+     "la app calyra me mostró lo distinto que es un plato de kiwi de mi snack nocturno de siempre"
+    ],
+    "chute": "un plato de fruta, dientes y a la cama"
+   },
+   "fr": {
+    "nom": "un en-cas du soir plus léger",
+    "accroche": "les fruits battent _le tiroir à snacks_",
+    "colonne": [
+     "un en-cas léger avec des fibres est plus doux pour ton corps le soir que des chips devant un écran",
+     "l'appli calyra m'a montré à quel point un bol de kiwi change de mon en-cas habituel"
+    ],
+    "chute": "un bol de fruits, les dents, puis au lit"
+   },
+   "hu": {
+    "nom": "egy könnyebb esti nasi",
+    "accroche": "a gyümölcs _legyőzi_ a _nasifiókot_",
+    "colonne": [
+     "egy rostos, könnyű nasi éjjel kíméletesebb a testednek, mint a chips a képernyő előtt",
+     "a calyra alkalmazás megmutatta, mennyire más egy tál kivi, mint a szokásos esti nasim"
+    ],
+    "chute": "egy tál gyümölcs, fogmosás, aztán ágy"
+   },
+   "it": {
+    "nom": "uno spuntino serale leggero",
+    "accroche": "la frutta batte _il cassetto degli snack_",
+    "colonne": [
+     "uno spuntino leggero con fibre è più gentile col corpo la sera che le patatine davanti a uno schermo",
+     "l'app calyra mi ha mostrato quanto una ciotola di kiwi è diversa dal mio solito spuntino"
+    ],
+    "chute": "una ciotola di frutta, i denti, poi a letto"
+   },
+   "lv": {
+    "nom": "vieglāka vakara uzkoda",
+    "accroche": "augļi uzvar _uzkodu atvilktni_",
+    "colonne": [
+     "viegla uzkoda ar šķiedrvielām naktī ir vieglāka ķermenim nekā čipsi pie ekrāna",
+     "lietotne calyra man parādīja, cik ļoti kivi bļoda atšķiras no manas parastās vēlās uzkodas"
+    ],
+    "chute": "viena augļu bļoda, tad zobi, tad gulta"
+   },
+   "pt-BR": {
+    "nom": "um lanche noturno mais leve",
+    "accroche": "fruta _ganha_ da _gaveta_ de besteiras",
+    "colonne": [
+     "um lanche leve com fibras pesa menos à noite do que salgadinho na frente da tela",
+     "o app calyra me mostrou como uma tigela de kiwi é diferente do meu lanche de sempre"
+    ],
+    "chute": "uma tigela de fruta, escovar os dentes, cama"
+   },
+   "ro": {
+    "nom": "o gustare de seară mai ușoară",
+    "accroche": "fructele bat _sertarul_ cu _snacksuri_",
+    "colonne": [
+     "o gustare ușoară cu fibre e mai blândă cu corpul seara decât chipsurile în fața ecranului",
+     "aplicația calyra mi-a arătat cât de diferit e un bol de kiwi față de gustarea mea de seară"
+    ],
+    "chute": "un bol de fructe, apoi dinții, apoi patul"
+   },
+   "sr": {
+    "nom": "lakša večernja užina",
+    "accroche": "voće _pobeđuje_ fioku sa _grickalicama_",
+    "colonne": [
+     "laka užina sa vlaknima je noću lakša za telo od čipsa ispred ekrana",
+     "aplikacija calyra mi je pokazala koliko se činija kivija razlikuje od moje uobičajene kasne užine"
+    ],
+    "chute": "jedna činija voća, pa zubi, pa krevet"
+   },
+   "tr": {
+    "nom": "daha hafif bir akşam atıştırmalığı",
+    "accroche": "meyve _atıştırmalık_ _çekmecesini_ yener",
+    "colonne": [
+     "lifli hafif bir atıştırmalık gece vücuduna ekran başında cipsten daha iyi gelir",
+     "calyra uygulaması bir kase kivinin her zamanki gece atıştırmalığımdan ne kadar farklı olduğunu gösterdi"
+    ],
+    "chute": "bir kase meyve, sonra diş, sonra yatak"
    }
   },
   {
@@ -69,6 +368,110 @@
      "a paper book has no notifications and no next video, so your brain slows down page by page"
     ],
     "chute": "keep the book on your pillow, not your phone"
+   },
+   "bg": {
+    "nom": "прочети десет страници",
+    "accroche": "история, която _не се опреснява_",
+    "colonne": [
+     "хартиената книга няма известия и следващо видео, така че мозъкът забавя страница по страница"
+    ],
+    "chute": "дръж книгата на възглавницата, не телефона"
+   },
+   "cs": {
+    "nom": "přečti deset stran",
+    "accroche": "příběh, který se _neobnovuje_",
+    "colonne": [
+     "papírová kniha nemá upozornění ani další video, takže mozek zpomaluje stránku po stránce"
+    ],
+    "chute": "nech na polštáři knihu, ne telefon"
+   },
+   "de": {
+    "nom": "lies zehn seiten",
+    "accroche": "eine geschichte, die _nicht lädt_",
+    "colonne": [
+     "ein buch aus papier hat keine benachrichtigungen und kein nächstes video, dein gehirn wird seite für seite ruhiger"
+    ],
+    "chute": "leg das buch aufs kissen, nicht dein handy"
+   },
+   "el": {
+    "nom": "διάβασε δέκα σελίδες",
+    "accroche": "μια ιστορία που _δεν ανανεώνεται_",
+    "colonne": [
+     "ένα χάρτινο βιβλίο δεν έχει ειδοποιήσεις ούτε επόμενο βίντεο, έτσι ο εγκέφαλος χαλαρώνει σελίδα τη σελίδα"
+    ],
+    "chute": "άφησε το βιβλίο στο μαξιλάρι, όχι το κινητό"
+   },
+   "es-419": {
+    "nom": "leer diez páginas",
+    "accroche": "una historia que _no se actualiza_",
+    "colonne": [
+     "un libro de papel no tiene notificaciones ni siguiente video, así que tu cerebro baja el ritmo página a página"
+    ],
+    "chute": "deja el libro en tu almohada, no el celular"
+   },
+   "fr": {
+    "nom": "lire dix pages",
+    "accroche": "une histoire qui _ne se rafraîchit pas_",
+    "colonne": [
+     "un livre papier n'a ni notifications ni vidéo suivante, ton cerveau ralentit page après page"
+    ],
+    "chute": "laisse le livre sur ton oreiller, pas ton téléphone"
+   },
+   "hu": {
+    "nom": "olvass tíz oldalt",
+    "accroche": "egy történet, ami _nem frissül_",
+    "colonne": [
+     "a papírkönyvben nincs értesítés és következő videó, így az agyad oldalról oldalra lelassul"
+    ],
+    "chute": "a könyvet tedd a párnádra, ne a telefont"
+   },
+   "it": {
+    "nom": "leggere dieci pagine",
+    "accroche": "una storia che _non si aggiorna_",
+    "colonne": [
+     "un libro di carta non ha notifiche né video successivo, così il cervello rallenta pagina dopo pagina"
+    ],
+    "chute": "tieni il libro sul cuscino, non il telefono"
+   },
+   "lv": {
+    "nom": "izlasi desmit lappuses",
+    "accroche": "stāsts, kas _neatsvaidzinās_",
+    "colonne": [
+     "papīra grāmatai nav paziņojumu un nav nākamā video, tāpēc smadzenes lēnām nomierinās ar katru lappusi"
+    ],
+    "chute": "turi grāmatu uz spilvena, nevis telefonu"
+   },
+   "pt-BR": {
+    "nom": "leia dez páginas",
+    "accroche": "uma história que _não atualiza_",
+    "colonne": [
+     "um livro de papel não tem notificação nem próximo vídeo, então o cérebro desacelera página por página"
+    ],
+    "chute": "deixe o livro no travesseiro, não o celular"
+   },
+   "ro": {
+    "nom": "citește zece pagini",
+    "accroche": "o poveste care _nu se reîmprospătează_",
+    "colonne": [
+     "o carte de hârtie n-are notificări și nici video următor, așa că creierul încetinește pagină cu pagină"
+    ],
+    "chute": "ține cartea pe pernă, nu telefonul"
+   },
+   "sr": {
+    "nom": "pročitaj deset strana",
+    "accroche": "priča koja se _ne osvežava_",
+    "colonne": [
+     "knjiga od papira nema obaveštenja ni sledeći video, pa mozak usporava stranu po stranu"
+    ],
+    "chute": "drži knjigu na jastuku, ne telefon"
+   },
+   "tr": {
+    "nom": "on sayfa oku",
+    "accroche": "_yenilenmeyen_ bir hikaye",
+    "colonne": [
+     "kağıt kitapta bildirim ve sıradaki video yok, beynin sayfa sayfa yavaşlar"
+    ],
+    "chute": "yastığında telefon değil kitap dursun"
    }
   },
   {
@@ -85,6 +488,123 @@
      "_pro tip_: i use artura, one artwork a day with its story, zooming into the details you'd miss"
     ],
     "chute": "look at one night sky painting, then lights off"
+   },
+   "bg": {
+    "nom": "една картина преди сън",
+    "accroche": "звезди, които _никога_ не _мърдат_",
+    "colonne": [
+     "спокойна картина е бавен последен образ за очите, много по-лек за мозъка от ярка лента",
+     "_съвет_: ползвам artura, по едно произведение на ден с историята му и зуум върху детайлите, които иначе пропускаш"
+    ],
+    "chute": "разгледай една картина с нощно небе, после гаси"
+   },
+   "cs": {
+    "nom": "jeden obraz před spaním",
+    "accroche": "hvězdy, které se _nikdy nehnou_",
+    "colonne": [
+     "klidný obraz je pomalý poslední obrázek pro oči, mnohem šetrnější k mozku než zářivý feed",
+     "_tip_: používám aplikaci artura, jedno umělecké dílo denně s příběhem a detaily, které bys přehlédl"
+    ],
+    "chute": "podívej se na jeden obraz noční oblohy, pak zhasni"
+   },
+   "de": {
+    "nom": "ein gemälde vor dem schlafen",
+    "accroche": "sterne, die sich _nie bewegen_",
+    "colonne": [
+     "ein ruhiges gemälde ist ein langsames letztes bild für deine augen, viel sanfter als ein heller feed",
+     "_pro tipp_: ich nutze artura, jeden tag ein kunstwerk mit seiner geschichte, mit zoom auf details, die man sonst übersieht"
+    ],
+    "chute": "schau ein bild vom nachthimmel an, dann licht aus"
+   },
+   "el": {
+    "nom": "ένας πίνακας πριν τον ύπνο",
+    "accroche": "αστέρια που _δεν κουνιούνται_",
+    "colonne": [
+     "ένας ήρεμος πίνακας είναι μια αργή τελευταία εικόνα για τα μάτια, πολύ πιο ήπια από ένα φωτεινό feed",
+     "_μικρό tip_: χρησιμοποιώ το artura, ένα έργο τέχνης τη μέρα με την ιστορία του, με ζουμ στις λεπτομέρειες που θα έχανες"
+    ],
+    "chute": "κοίτα έναν ζωγραφισμένο νυχτερινό ουρανό και σβήσε το φως"
+   },
+   "es-419": {
+    "nom": "una pintura antes de dormir",
+    "accroche": "estrellas que _no se mueven_",
+    "colonne": [
+     "una pintura tranquila es una última imagen lenta para tus ojos, mucho más suave que un feed brillante",
+     "_tip extra_: uso artura, una obra al día con su historia, con zoom a los detalles que se te pasarían"
+    ],
+    "chute": "mira un cielo nocturno pintado y apaga la luz"
+   },
+   "fr": {
+    "nom": "un tableau avant de dormir",
+    "accroche": "des étoiles qui _ne bougent pas_",
+    "colonne": [
+     "un tableau calme est une dernière image lente pour tes yeux, bien plus douce qu'un fil lumineux",
+     "_petite astuce_: j'utilise artura, une œuvre par jour avec son histoire, en zoomant sur les détails qu'on raterait"
+    ],
+    "chute": "regarde un ciel de nuit peint, puis lumière éteinte"
+   },
+   "hu": {
+    "nom": "egy festmény lefekvés előtt",
+    "accroche": "csillagok, amik _sosem mozognak_",
+    "colonne": [
+     "egy nyugodt festmény lassú utolsó kép a szemednek, sokkal kíméletesebb az agyadnak, mint egy fényes feed",
+     "_pro tip_: az artura appot használom: napi egy műalkotás a történetével, ráközelítve a részletekre, amiket elsiklanál"
+    ],
+    "chute": "nézz meg egy éjszakai égboltot, aztán villanyoltás"
+   },
+   "it": {
+    "nom": "un dipinto prima di dormire",
+    "accroche": "stelle che _non si muovono_",
+    "colonne": [
+     "un dipinto calmo è un'ultima immagine lenta per gli occhi, molto più leggera di un feed luminoso",
+     "_piccolo consiglio_: uso artura, un'opera al giorno con la sua storia, zoomando sui dettagli che ti sfuggirebbero"
+    ],
+    "chute": "guarda un cielo notturno dipinto, poi luce spenta"
+   },
+   "lv": {
+    "nom": "viena glezna pirms miega",
+    "accroche": "zvaigznes, kas _nekad nekustas_",
+    "colonne": [
+     "mierīga glezna ir lēns pēdējais attēls acīm, daudz saudzīgāks smadzenēm nekā spilgta lente",
+     "_padoms_: es izmantoju lietotni artura, katru dienu viens mākslas darbs ar stāstu un tuvplāniem detaļām, ko tu palaistu garām"
+    ],
+    "chute": "paskaties uz vienu nakts debesu gleznu, tad gaismu nost"
+   },
+   "pt-BR": {
+    "nom": "uma pintura antes de dormir",
+    "accroche": "estrelas que _nunca se mexem_",
+    "colonne": [
+     "uma pintura calma é uma última imagem lenta para os olhos, bem mais leve para o cérebro do que um feed brilhante",
+     "_dica_: eu uso o artura, uma obra por dia com a sua história, com zoom nos detalhes que você perderia"
+    ],
+    "chute": "olhe uma pintura de céu noturno, depois apague a luz"
+   },
+   "ro": {
+    "nom": "un tablou înainte de somn",
+    "accroche": "stele care _nu se mișcă_",
+    "colonne": [
+     "un tablou liniștit e o ultimă imagine lentă pentru ochi, mult mai blândă decât un feed luminos",
+     "_sfat_: folosesc aplicația artura, o operă de artă pe zi cu povestea ei, cu zoom pe detaliile pe care le-ai rata"
+    ],
+    "chute": "privește un tablou cu cer de noapte, apoi stinge lumina"
+   },
+   "sr": {
+    "nom": "jedna slika pred spavanje",
+    "accroche": "zvezde koje se _nikad ne pomeraju_",
+    "colonne": [
+     "mirna slika je spora poslednja slika za oči, mnogo lakša za mozak od svetlog fida",
+     "_pro tip_: koristim aplikaciju artura, jedno umetničko delo dnevno sa pričom, uz zumiranje detalja koje bi propustio"
+    ],
+    "chute": "pogledaj jednu sliku noćnog neba, pa gasi svetlo"
+   },
+   "tr": {
+    "nom": "uyumadan önce bir tablo",
+    "accroche": "_hiç_ kıpırdamayan _yıldızlar_",
+    "colonne": [
+     "sakin bir tablo gözlerin için yavaş bir son görüntü, parlak bir akıştan çok daha hafif",
+     "_ipucu_: artura uygulamasını kullanıyorum, her gün hikayesiyle bir eser ve kaçıracağın detaylara yakın çekim"
+    ],
+    "chute": "bir gece gökyüzü tablosuna bak, sonra ışıkları kapat"
    }
   },
   {
@@ -100,6 +620,110 @@
      "slow stretching tells your body the day is over, and it's hard to scroll with both hands on the mat"
     ],
     "chute": "two stretches, ten slow breaths each"
+   },
+   "bg": {
+    "nom": "разтягане на пода",
+    "accroche": "пет минути, _приглушена_ _светлина_",
+    "colonne": [
+     "бавното разтягане казва на тялото, че денят свърши, а е трудно да скролваш с две ръце на постелката"
+    ],
+    "chute": "две разтягания, по десет бавни вдишвания"
+   },
+   "cs": {
+    "nom": "protáhni se na zemi",
+    "accroche": "pět minut, _ztlumená_ _světla_",
+    "colonne": [
+     "pomalé protahování řekne tělu, že den skončil, a s oběma rukama na podložce se špatně scrolluje"
+    ],
+    "chute": "dva cviky, u každého deset pomalých nádechů"
+   },
+   "de": {
+    "nom": "dehn dich auf dem boden",
+    "accroche": "fünf minuten, _licht gedimmt_",
+    "colonne": [
+     "langsames dehnen sagt deinem körper, dass der tag vorbei ist, und mit beiden händen auf der matte scrollt man schlecht"
+    ],
+    "chute": "zwei dehnungen, je zehn langsame atemzüge"
+   },
+   "el": {
+    "nom": "διατάσεις στο πάτωμα",
+    "accroche": "πέντε λεπτά, _χαμηλό φως_",
+    "colonne": [
+     "οι αργές διατάσεις λένε στο σώμα ότι η μέρα τελείωσε, και είναι δύσκολο να σκρολάρεις με τα χέρια στο στρώμα"
+    ],
+    "chute": "δύο διατάσεις, δέκα αργές ανάσες η καθεμία"
+   },
+   "es-419": {
+    "nom": "estirarte en el piso",
+    "accroche": "cinco minutos, _luz baja_",
+    "colonne": [
+     "estirarte despacio le dice a tu cuerpo que el día terminó, y es difícil scrollear con las dos manos en el tapete"
+    ],
+    "chute": "dos estiramientos, diez respiraciones lentas cada uno"
+   },
+   "fr": {
+    "nom": "s'étirer au sol",
+    "accroche": "cinq minutes, _lumière basse_",
+    "colonne": [
+     "s'étirer lentement dit à ton corps que la journée est finie, et difficile de scroller les deux mains sur le tapis"
+    ],
+    "chute": "deux étirements, dix respirations lentes chacun"
+   },
+   "hu": {
+    "nom": "nyújts a padlón",
+    "accroche": "öt perc, _halk_ _fények_",
+    "colonne": [
+     "a lassú nyújtás jelzi a testednek, hogy vége a napnak, és nehéz görgetni, ha két kezed a matracon van"
+    ],
+    "chute": "két nyújtás, mindegyik tíz lassú levegővel"
+   },
+   "it": {
+    "nom": "allungarsi sul pavimento",
+    "accroche": "cinque minuti, _luci basse_",
+    "colonne": [
+     "allungarsi piano dice al corpo che la giornata è finita, ed è difficile scrollare con due mani sul tappetino"
+    ],
+    "chute": "due allungamenti, dieci respiri lenti ciascuno"
+   },
+   "lv": {
+    "nom": "izstaipies uz grīdas",
+    "accroche": "piecas minūtes, _gaisma_ _blāva_",
+    "colonne": [
+     "lēna stiepšanās pasaka ķermenim, ka diena ir galā, un grūti skrollēt ar abām rokām uz paklāja"
+    ],
+    "chute": "divi vingrinājumi, katrā desmit lēnas ieelpas"
+   },
+   "pt-BR": {
+    "nom": "alongue no chão",
+    "accroche": "cinco minutos, _luz baixa_",
+    "colonne": [
+     "alongar devagar diz ao corpo que o dia acabou, e é difícil rolar o feed com as duas mãos no tapete"
+    ],
+    "chute": "dois alongamentos, dez respirações lentas cada"
+   },
+   "ro": {
+    "nom": "întinderi pe podea",
+    "accroche": "cinci minute, _lumină_ _slabă_",
+    "colonne": [
+     "întinderile lente îi spun corpului că ziua s-a terminat, și e greu să dai scroll cu ambele mâini pe saltea"
+    ],
+    "chute": "două întinderi, zece respirații lente fiecare"
+   },
+   "sr": {
+    "nom": "istezanje na podu",
+    "accroche": "pet minuta, _prigušeno_ _svetlo_",
+    "colonne": [
+     "sporo istezanje govori telu da je dan gotov, a teško je skrolovati sa obe ruke na prostirci"
+    ],
+    "chute": "dva istezanja, svako sa deset sporih udisaja"
+   },
+   "tr": {
+    "nom": "yerde esneme",
+    "accroche": "beş dakika, _loş_ _ışık_",
+    "colonne": [
+     "yavaş esneme vücuda günün bittiğini söyler, iki elin mattayken kaydırmak da zor"
+    ],
+    "chute": "iki esneme, her biri on yavaş nefes"
    }
   }
  ]

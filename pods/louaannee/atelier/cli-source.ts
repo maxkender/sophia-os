@@ -1,4 +1,4 @@
-// Usage : npm run source -- <id de son post> (@louaannee_healthy ou @thatgirlvaultco)
+// Usage : npm run source -- <id de son post> (@louaannee_healthy, @thatgirlvaultco ou @visionboards4u)
 //
 // Reprend SES slides d'un post (sans IA, comme le podz 40 : « l'idée est de
 // scrape », Adrien, 30/11) : copie donnees/cache/tt_<post>_<n>.jpg (écrites par
@@ -16,7 +16,7 @@ import { retirerMetadonnees } from "./metadonnees.ts";
 import { H, L, RACINE } from "./slides.ts";
 
 const id = process.argv[2];
-if (!id || !/^\d{15,22}$/.test(id)) throw new Error("usage : npm run source -- <id de son post> (les chiffres de https://www.tiktok.com/@louaannee_healthy/photo/<id> ou de @thatgirlvaultco)");
+if (!id || !/^\d{15,22}$/.test(id)) throw new Error("usage : npm run source -- <id de son post> (les chiffres de https://www.tiktok.com/@louaannee_healthy/photo/<id> ou de @thatgirlvaultco, @visionboards4u)");
 const cache = join(RACINE, "donnees", "cache");
 const fichiers = existsSync(cache) ? readdirSync(cache).filter((f) => f.startsWith(`tt_${id}_`)) : [];
 if (!fichiers.length) throw new Error(`${id} : aucune slide en cache ; lance \`npm run veille -- --top 40\` (le post doit être parmi ses diaporamas relevés)`);

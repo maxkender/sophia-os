@@ -1,0 +1,899 @@
+{
+ "id": "kx-005",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@kai.maxed/photo/7709996685983845640",
+  "vues": 414000,
+  "publie_le": "2026-11-19",
+  "accroche": "HOW TO BECOME GOOD LOOKING AS F**K"
+ },
+ "titre": {
+  "en": "How to become good looking as f**k",
+  "sr": "Kako da izgledaš opasno dobro",
+  "hu": "Hogyan nézz ki istenien",
+  "it": "Come essere bello da urlo",
+  "ro": "Cum să fii chipeș rău de tot",
+  "de": "Wie du richtig gut aussiehst",
+  "tr": "Nasıl bakımlı ve çekici olunur"
+ },
+ "legendes": {
+  "en": "Time to level up your look 🔥 #GlowUp #glowuptips #selfimprovement #groomingtips #attractiveness",
+  "sr": "Vreme je da podigneš svoj izgled na viši nivo 🔥 #glowup #samorazvoj #nega #muškarci #izgled",
+  "hu": "Ideje szintet lépni a kinézeteddel 🔥 #glowup #onfejlesztes #apolas #ferfiak #kinezet",
+  "it": "È ora di migliorare il tuo look 🔥 #glowup #crescitapersonale #curapersonale #uomo #consigli",
+  "ro": "E momentul să-ți schimbi look-ul 🔥 #glowup #dezvoltarepersonala #ingrijire #barbati #aspect",
+  "de": "Zeit, deinen Look aufs nächste Level zu bringen 🔥 #glowup #selbstverbesserung #pflege #männer #tipps",
+  "tr": "Görünümünü bir üst seviyeye taşıma zamanı 🔥 #glowup #kişiselgelişim #bakım #erkek #ipuçları"
+ },
+ "musique": {
+  "titre": "som original - pitthy.mp4",
+  "url": "https://www.tiktok.com/music/som-original-7407487024760998661"
+ },
+ "notes": "Remake de son post « HOW TO BECOME GOOD LOOKING AS F**K » (19/11, 414 k vues), même musique. SES slides 1, 2, 4, 5 et 6 (exportées en 2160 × 2700, réduites aux 2/3 par `npm run source`, aucune retouche), son personnage compris ; son gabarit de grilles 2 × 2 à pastilles (comme kx-001), en-têtes en Bebas soulignés. Retirée : sa slide 3 (« SHARP JAWLINE » : mewing, exercice à la serviette, conseils douteux). Légendes rendues sûres : « Flushes Excess Sodium » → « Helps You Hydrate », « Eat 3 Every Day » → « Rich In Potassium », « Thicken Your Hair » → « Gently, Keep It Clean », « Detox Water » → « Infused Water », « Prevents Skin Irritation » → « Gentle On Your Skin », « Boosts Natural Glow » → « Full Of Beta-Carotene », « Vaseline » → « Lip Balm » (marque floutée), « Brightens Dark Lips » → « Fresh & Full Of Vitamin C ». Sa case LooksLab (« Hair Analysis », « LINK IN MY BIO ») devient la case Calyra : « Eat Enough Protein », le cheveu est fait de kératine, la carte calories et macros de l'appli, libellés traduits, et son logo. Textes traduits à la main dans les 7 langues (2/12).",
+ "images": {
+  "images/source/7709996685983845640/1.jpg": {
+   "source": "sa slide 1 (@kai.maxed), textes effacés et réécrits au rendu",
+   "url": "https://www.tiktok.com/@kai.maxed/photo/7709996685983845640",
+   "slide": 1
+  },
+  "images/source/7709996685983845640/2.jpg": {
+   "source": "sa slide 2 (@kai.maxed), textes effacés et réécrits au rendu",
+   "url": "https://www.tiktok.com/@kai.maxed/photo/7709996685983845640",
+   "slide": 2
+  },
+  "images/source/7709996685983845640/4.jpg": {
+   "source": "sa slide 4 (@kai.maxed), textes effacés et réécrits au rendu",
+   "url": "https://www.tiktok.com/@kai.maxed/photo/7709996685983845640",
+   "slide": 4
+  },
+  "images/source/7709996685983845640/5.jpg": {
+   "source": "sa slide 5 (@kai.maxed), textes effacés et réécrits au rendu",
+   "url": "https://www.tiktok.com/@kai.maxed/photo/7709996685983845640",
+   "slide": 5
+  },
+  "images/source/7709996685983845640/6.jpg": {
+   "source": "sa slide 6 (@kai.maxed), textes effacés et réécrits au rendu",
+   "url": "https://www.tiktok.com/@kai.maxed/photo/7709996685983845640",
+   "slide": 6
+  }
+ },
+ "slides": [
+  {
+   "image": "images/source/7709996685983845640/1.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "couverture",
+     "box": [
+      60,
+      180,
+      1320,
+      580
+     ],
+     "taille": 200
+    }
+   ],
+   "en": {
+    "t": "HOW TO BECOME\n{GOOD LOOKING}\nAS F**K"
+   },
+   "sr": {
+    "t": "KAKO DA IZGLEDAŠ\n{OPASNO DOBRO}"
+   },
+   "hu": {
+    "t": "HOGYAN NÉZZ KI\n{ISTENIEN}"
+   },
+   "it": {
+    "t": "COME ESSERE\n{BELLO}\nDA URLO"
+   },
+   "ro": {
+    "t": "CUM SĂ FII\n{CHIPEȘ}\nRĂU DE TOT"
+   },
+   "de": {
+    "t": "WIE DU\n{RICHTIG GUT}\nAUSSIEHST"
+   },
+   "tr": {
+    "t": "NASIL\n{BAKIMLI VE ÇEKİCİ}\nOLUNUR"
+   }
+  },
+  {
+   "image": "images/source/7709996685983845640/2.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "entete",
+     "box": [
+      0,
+      130,
+      1440,
+      165
+     ],
+     "taille": 164,
+     "base": 263,
+     "ecart": 7,
+     "epais": 15
+    },
+    {
+     "id": "p1",
+     "type": "pastille",
+     "box": [
+      33,
+      832,
+      630,
+      100
+     ]
+    },
+    {
+     "id": "l1",
+     "type": "legende",
+     "box": [
+      10,
+      922,
+      676,
+      92
+     ],
+     "taille": 42
+    },
+    {
+     "id": "p2",
+     "type": "pastille",
+     "box": [
+      769,
+      832,
+      630,
+      100
+     ]
+    },
+    {
+     "id": "l2",
+     "type": "legende",
+     "box": [
+      752,
+      922,
+      670,
+      92
+     ],
+     "taille": 42
+    },
+    {
+     "id": "p3",
+     "type": "pastille",
+     "box": [
+      38,
+      1585,
+      630,
+      100
+     ]
+    },
+    {
+     "id": "l3",
+     "type": "legende",
+     "box": [
+      10,
+      1676,
+      676,
+      90
+     ],
+     "taille": 42
+    },
+    {
+     "id": "p4",
+     "type": "pastille",
+     "box": [
+      771,
+      1587,
+      630,
+      100
+     ]
+    },
+    {
+     "id": "l4",
+     "type": "legende",
+     "box": [
+      752,
+      1676,
+      670,
+      90
+     ],
+     "taille": 42
+    }
+   ],
+   "en": {
+    "t": "DEBLOAT",
+    "p1": "Coconut Water",
+    "l1": "(Helps You Hydrate)",
+    "p2": "Bananas",
+    "l2": "(Rich In Potassium)",
+    "p3": "Less Junk Food",
+    "l3": "(Less Bloating)",
+    "p4": "Hit The Gym",
+    "l4": "(Get Your Cardio In)"
+   },
+   "sr": {
+    "t": "BEZ NADUTOSTI",
+    "p1": "Kokosova voda",
+    "l1": "(Pomaže hidrataciji)",
+    "p2": "Banane",
+    "l2": "(Bogate kalijumom)",
+    "p3": "Manje brze hrane",
+    "l3": "(Manje nadutosti)",
+    "p4": "Idi u teretanu",
+    "l4": "(Ubaci i kardio)"
+   },
+   "hu": {
+    "t": "PUFFADÁS ELLEN",
+    "p1": "Kókuszvíz",
+    "l1": "(Segít hidratálni)",
+    "p2": "Banán",
+    "l2": "(Sok benne a kálium)",
+    "p3": "Kevesebb gyorskaja",
+    "l3": "(Kevesebb puffadás)",
+    "p4": "Irány az edzőterem",
+    "l4": "(Kardió is legyen)"
+   },
+   "it": {
+    "t": "SGONFIATI",
+    "p1": "Acqua di cocco",
+    "l1": "(Ti aiuta a idratarti)",
+    "p2": "Banane",
+    "l2": "(Ricche di potassio)",
+    "p3": "Meno cibo spazzatura",
+    "l3": "(Meno gonfiore)",
+    "p4": "Vai in palestra",
+    "l4": "(Fai anche cardio)"
+   },
+   "ro": {
+    "t": "FĂRĂ BALONARE",
+    "p1": "Apă de cocos",
+    "l1": "(Te ajută să te hidratezi)",
+    "p2": "Banane",
+    "l2": "(Bogate în potasiu)",
+    "p3": "Mai puțin fast-food",
+    "l3": "(Mai puțină balonare)",
+    "p4": "Mergi la sală",
+    "l4": "(Fă și cardio)"
+   },
+   "de": {
+    "t": "ABSCHWELLEN",
+    "p1": "Kokoswasser",
+    "l1": "(Hält dich hydriert)",
+    "p2": "Bananen",
+    "l2": "(Reich an Kalium)",
+    "p3": "Weniger Junkfood",
+    "l3": "(Weniger Blähbauch)",
+    "p4": "Ab ins Gym",
+    "l4": "(Mach auch Cardio)"
+   },
+   "tr": {
+    "t": "ŞİŞKİNLİĞİ AT",
+    "p1": "Hindistan Cevizi Suyu",
+    "l1": "(Sıvı dengene destek)",
+    "p2": "Muz",
+    "l2": "(Bol potasyumlu)",
+    "p3": "Daha Az Abur Cubur",
+    "l3": "(Daha az şişkinlik)",
+    "p4": "Spor Salonuna Git",
+    "l4": "(Kardiyoyu da ekle)"
+   }
+  },
+  {
+   "image": "images/source/7709996685983845640/4.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "entete",
+     "box": [
+      0,
+      130,
+      1440,
+      165
+     ],
+     "taille": 164,
+     "base": 263,
+     "ecart": 7,
+     "epais": 15
+    },
+    {
+     "id": "app",
+     "type": "calyra",
+     "box": [
+      8,
+      296,
+      706,
+      506
+     ]
+    },
+    {
+     "id": "p1",
+     "type": "pastille",
+     "box": [
+      33,
+      832,
+      630,
+      100
+     ]
+    },
+    {
+     "id": "l1",
+     "type": "legende",
+     "box": [
+      10,
+      922,
+      676,
+      92
+     ],
+     "taille": 42
+    },
+    {
+     "id": "p2",
+     "type": "pastille",
+     "box": [
+      769,
+      832,
+      630,
+      100
+     ]
+    },
+    {
+     "id": "l2",
+     "type": "legende",
+     "box": [
+      752,
+      922,
+      670,
+      92
+     ],
+     "taille": 42
+    },
+    {
+     "id": "p3",
+     "type": "pastille",
+     "box": [
+      38,
+      1585,
+      630,
+      100
+     ]
+    },
+    {
+     "id": "l3",
+     "type": "legende",
+     "box": [
+      10,
+      1676,
+      676,
+      90
+     ],
+     "taille": 42
+    },
+    {
+     "id": "p4",
+     "type": "pastille",
+     "box": [
+      771,
+      1587,
+      630,
+      100
+     ]
+    },
+    {
+     "id": "l4",
+     "type": "legende",
+     "box": [
+      752,
+      1676,
+      670,
+      90
+     ],
+     "taille": 42
+    },
+    {
+     "id": "x",
+     "type": "texte",
+     "box": [
+      8,
+      800,
+      700,
+      42
+     ],
+     "taille": 34
+    }
+   ],
+   "en": {
+    "t": "HEALTHY HAIR",
+    "x": "Hair is made of keratin, a protein.",
+    "p1": "Eat Enough Protein",
+    "l1": "(Track it with the Calyra app)",
+    "p2": "Derma Roller",
+    "l2": "(Gently, Keep It Clean)",
+    "p3": "Less Shampoo",
+    "l3": "(Use It 3× A Week)",
+    "p4": "Rosemary Oil",
+    "l4": "(Massage Into Your Scalp)",
+    "carte": {
+     "calories": "Calories",
+     "proteines": "Protein",
+     "lipides": "Fat",
+     "glucides": "Carbs"
+    }
+   },
+   "sr": {
+    "t": "ZDRAVA KOSA",
+    "x": "Kosa je građena od keratina, proteina.",
+    "p1": "Jedi dovoljno proteina",
+    "l1": "(Prati ih u aplikaciji Calyra)",
+    "p2": "Derma roler",
+    "l2": "(Nežno i uvek čist)",
+    "p3": "Manje šampona",
+    "l3": "(Koristi ga 3× nedeljno)",
+    "p4": "Ulje ruzmarina",
+    "l4": "(Umasiraj u kožu glave)",
+    "carte": {
+     "calories": "Kalorije",
+     "proteines": "Proteini",
+     "lipides": "Masti",
+     "glucides": "Ugljeni hidrati"
+    }
+   },
+   "hu": {
+    "t": "EGÉSZSÉGES HAJ",
+    "x": "A haj keratinból, egy fehérjéből áll.",
+    "p1": "Egyél elég fehérjét",
+    "l1": "(A Calyra alkalmazással)",
+    "p2": "Dermaroller",
+    "l2": "(Óvatosan, mindig tisztán)",
+    "p3": "Kevesebb sampon",
+    "l3": "(Hetente 3×)",
+    "p4": "Rozmaringolaj",
+    "l4": "(Masszírozd a fejbőrödbe)",
+    "carte": {
+     "calories": "Kalória",
+     "proteines": "Fehérje",
+     "lipides": "Zsír",
+     "glucides": "Szénhidrát"
+    }
+   },
+   "it": {
+    "t": "CAPELLI SANI",
+    "x": "I capelli sono cheratina, una proteina.",
+    "p1": "Mangia abbastanza proteine",
+    "l1": "(Segui con l'app Calyra)",
+    "p2": "Derma roller",
+    "l2": "(Delicato e sempre pulito)",
+    "p3": "Meno shampoo",
+    "l3": "(Usalo 3 volte a settimana)",
+    "p4": "Olio di rosmarino",
+    "l4": "(Massaggialo sulla cute)",
+    "carte": {
+     "calories": "Calorie",
+     "proteines": "Proteine",
+     "lipides": "Grassi",
+     "glucides": "Carboidrati"
+    }
+   },
+   "ro": {
+    "t": "PĂR SĂNĂTOS",
+    "x": "Părul e făcut din keratină, o proteină.",
+    "p1": "Mănâncă destule proteine",
+    "l1": "(Vezi-le în aplicația Calyra)",
+    "p2": "Derma roller",
+    "l2": "(Cu grijă, mereu curat)",
+    "p3": "Mai puțin șampon",
+    "l3": "(De 3× pe săptămână)",
+    "p4": "Ulei de rozmarin",
+    "l4": "(Masează-l în scalp)",
+    "carte": {
+     "calories": "Calorii",
+     "proteines": "Proteine",
+     "lipides": "Grăsimi",
+     "glucides": "Carbohidrați"
+    }
+   },
+   "de": {
+    "t": "GESUNDE HAARE",
+    "x": "Haare sind aus Keratin, einem Protein.",
+    "p1": "Iss genug Protein",
+    "l1": "(Mit der Calyra-App im Blick)",
+    "p2": "Dermaroller",
+    "l2": "(Sanft und immer sauber)",
+    "p3": "Weniger Shampoo",
+    "l3": "(3× pro Woche)",
+    "p4": "Rosmarinöl",
+    "l4": "(Sanft einmassieren)",
+    "carte": {
+     "calories": "Kalorien",
+     "proteines": "Protein",
+     "lipides": "Fett",
+     "glucides": "Kohlenhydrate"
+    }
+   },
+   "tr": {
+    "t": "SAĞLIKLI SAÇ",
+    "x": "Saç, bir protein olan keratinden oluşur.",
+    "p1": "Yeterli Protein Ye",
+    "l1": "(Calyra uygulamasıyla izle)",
+    "p2": "Derma Roller",
+    "l2": "(Nazikçe, hep temiz tut)",
+    "p3": "Daha Az Şampuan",
+    "l3": "(Haftada 3 kez kullan)",
+    "p4": "Biberiye Yağı",
+    "l4": "(Saç derine masaj yap)",
+    "carte": {
+     "calories": "Kalori",
+     "proteines": "Protein",
+     "lipides": "Yağ",
+     "glucides": "Karbonhidrat"
+    }
+   }
+  },
+  {
+   "image": "images/source/7709996685983845640/5.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "entete",
+     "box": [
+      0,
+      130,
+      1440,
+      165
+     ],
+     "taille": 164,
+     "base": 263,
+     "ecart": 7,
+     "epais": 15
+    },
+    {
+     "id": "p1",
+     "type": "pastille",
+     "box": [
+      33,
+      832,
+      630,
+      100
+     ]
+    },
+    {
+     "id": "l1",
+     "type": "legende",
+     "box": [
+      10,
+      922,
+      676,
+      92
+     ],
+     "taille": 42
+    },
+    {
+     "id": "p2",
+     "type": "pastille",
+     "box": [
+      769,
+      832,
+      630,
+      100
+     ]
+    },
+    {
+     "id": "l2",
+     "type": "legende",
+     "box": [
+      752,
+      922,
+      670,
+      92
+     ],
+     "taille": 42
+    },
+    {
+     "id": "p3",
+     "type": "pastille",
+     "box": [
+      38,
+      1585,
+      630,
+      100
+     ]
+    },
+    {
+     "id": "l3",
+     "type": "legende",
+     "box": [
+      10,
+      1676,
+      676,
+      90
+     ],
+     "taille": 42
+    },
+    {
+     "id": "p4",
+     "type": "pastille",
+     "box": [
+      771,
+      1587,
+      630,
+      100
+     ]
+    },
+    {
+     "id": "l4",
+     "type": "legende",
+     "box": [
+      752,
+      1676,
+      670,
+      90
+     ],
+     "taille": 42
+    }
+   ],
+   "en": {
+    "t": "SMOOTH SKIN",
+    "p1": "Infused Water",
+    "l1": "(Helps You Drink More)",
+    "p2": "Silk Pillowcase",
+    "l2": "(Gentle On Your Skin)",
+    "p3": "Carrots",
+    "l3": "(Full Of Beta-Carotene)",
+    "p4": "Aloe Vera",
+    "l4": "(Natural Moisturizer)"
+   },
+   "sr": {
+    "t": "GLATKA KOŽA",
+    "p1": "Voda s voćem",
+    "l1": "(Lakše piješ više vode)",
+    "p2": "Svilena jastučnica",
+    "l2": "(Nežna prema koži)",
+    "p3": "Šargarepa",
+    "l3": "(Puna beta-karotena)",
+    "p4": "Aloe vera",
+    "l4": "(Prirodna hidratacija)"
+   },
+   "hu": {
+    "t": "SIMA BŐR",
+    "p1": "Gyümölcsös víz",
+    "l1": "(Így többet iszol)",
+    "p2": "Selyem párnahuzat",
+    "l2": "(Kíméli a bőröd)",
+    "p3": "Sárgarépa",
+    "l3": "(Sok béta-karotin)",
+    "p4": "Aloe vera",
+    "l4": "(Természetes hidratáló)"
+   },
+   "it": {
+    "t": "PELLE LISCIA",
+    "p1": "Acqua aromatizzata",
+    "l1": "(Ti aiuta a bere di più)",
+    "p2": "Federa di seta",
+    "l2": "(Delicata sulla pelle)",
+    "p3": "Carote",
+    "l3": "(Ricche di betacarotene)",
+    "p4": "Aloe vera",
+    "l4": "(Idratante naturale)"
+   },
+   "ro": {
+    "t": "PIELE NETEDĂ",
+    "p1": "Apă cu fructe",
+    "l1": "(Te ajută să bei mai mult)",
+    "p2": "Față de pernă de mătase",
+    "l2": "(Blândă cu pielea)",
+    "p3": "Morcovi",
+    "l3": "(Pline de beta-caroten)",
+    "p4": "Aloe vera",
+    "l4": "(Hidratant natural)"
+   },
+   "de": {
+    "t": "GLATTE HAUT",
+    "p1": "Wasser mit Frucht",
+    "l1": "(So trinkst du mehr)",
+    "p2": "Seidenkissenbezug",
+    "l2": "(Sanft zur Haut)",
+    "p3": "Karotten",
+    "l3": "(Voller Beta-Carotin)",
+    "p4": "Aloe vera",
+    "l4": "(Natürliche Feuchtigkeit)"
+   },
+   "tr": {
+    "t": "PÜRÜZSÜZ CİLT",
+    "p1": "Meyveli Su",
+    "l1": "(Daha çok su içersin)",
+    "p2": "İpek Yastık Kılıfı",
+    "l2": "(Cildine nazik)",
+    "p3": "Havuç",
+    "l3": "(Beta karoten dolu)",
+    "p4": "Aloe Vera",
+    "l4": "(Doğal nemlendirici)"
+   }
+  },
+  {
+   "image": "images/source/7709996685983845640/6.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "entete",
+     "box": [
+      0,
+      130,
+      1440,
+      165
+     ],
+     "taille": 164,
+     "base": 263,
+     "ecart": 7,
+     "epais": 15
+    },
+    {
+     "id": "p1",
+     "type": "pastille",
+     "box": [
+      33,
+      832,
+      630,
+      100
+     ]
+    },
+    {
+     "id": "l1",
+     "type": "legende",
+     "box": [
+      10,
+      922,
+      676,
+      92
+     ],
+     "taille": 42
+    },
+    {
+     "id": "p2",
+     "type": "pastille",
+     "box": [
+      769,
+      832,
+      630,
+      100
+     ]
+    },
+    {
+     "id": "l2",
+     "type": "legende",
+     "box": [
+      752,
+      922,
+      670,
+      92
+     ],
+     "taille": 42
+    },
+    {
+     "id": "p3",
+     "type": "pastille",
+     "box": [
+      38,
+      1585,
+      630,
+      100
+     ]
+    },
+    {
+     "id": "l3",
+     "type": "legende",
+     "box": [
+      10,
+      1676,
+      676,
+      90
+     ],
+     "taille": 42
+    },
+    {
+     "id": "p4",
+     "type": "pastille",
+     "box": [
+      771,
+      1587,
+      630,
+      100
+     ]
+    },
+    {
+     "id": "l4",
+     "type": "legende",
+     "box": [
+      752,
+      1676,
+      670,
+      90
+     ],
+     "taille": 42
+    },
+    {
+     "id": "m",
+     "type": "flou",
+     "box": [
+      1042,
+      462,
+      100,
+      44
+     ]
+    }
+   ],
+   "en": {
+    "t": "LIPS",
+    "p1": "Drink Water",
+    "l1": "(Helps Prevent Dry Lips)",
+    "p2": "Lip Balm",
+    "l2": "(Keeps Lips Soft)",
+    "p3": "Lip Scrub",
+    "l3": "(Gently, Once A Week)",
+    "p4": "Pomegranate",
+    "l4": "(Fresh & Full Of Vitamin C)"
+   },
+   "sr": {
+    "t": "USNE",
+    "p1": "Pij vodu",
+    "l1": "(Manje suve usne)",
+    "p2": "Balzam za usne",
+    "l2": "(Usne ostaju meke)",
+    "p3": "Piling usana",
+    "l3": "(Nežno, jednom nedeljno)",
+    "p4": "Nar",
+    "l4": "(Svež i pun vitamina C)"
+   },
+   "hu": {
+    "t": "AJKAK",
+    "p1": "Igyál vizet",
+    "l1": "(Kevésbé száraz ajkak)",
+    "p2": "Ajakbalzsam",
+    "l2": "(Puhán tartja az ajkad)",
+    "p3": "Ajakradír",
+    "l3": "(Óvatosan, hetente egyszer)",
+    "p4": "Gránátalma",
+    "l4": "(Friss, sok C-vitaminnal)"
+   },
+   "it": {
+    "t": "LABBRA",
+    "p1": "Bevi acqua",
+    "l1": "(Labbra meno secche)",
+    "p2": "Burrocacao",
+    "l2": "(Labbra morbide)",
+    "p3": "Scrub labbra",
+    "l3": "(Una volta a settimana)",
+    "p4": "Melograno",
+    "l4": "(Ricco di vitamina C)"
+   },
+   "ro": {
+    "t": "BUZE",
+    "p1": "Bea apă",
+    "l1": "(Buze mai puțin uscate)",
+    "p2": "Balsam de buze",
+    "l2": "(Buze moi)",
+    "p3": "Exfoliere buze",
+    "l3": "(O dată pe săptămână)",
+    "p4": "Rodie",
+    "l4": "(Plină de vitamina C)"
+   },
+   "de": {
+    "t": "LIPPEN",
+    "p1": "Trink Wasser",
+    "l1": "(Weniger trockene Lippen)",
+    "p2": "Lippenbalsam",
+    "l2": "(Hält die Lippen weich)",
+    "p3": "Lippenpeeling",
+    "l3": "(Sanft, einmal pro Woche)",
+    "p4": "Granatapfel",
+    "l4": "(Frisch, voller Vitamin C)"
+   },
+   "tr": {
+    "t": "DUDAKLAR",
+    "p1": "Su İç",
+    "l1": "(Dudaklar daha az kurur)",
+    "p2": "Dudak Balmı",
+    "l2": "(Dudakları yumuşak tutar)",
+    "p3": "Dudak Peelingi",
+    "l3": "(Nazikçe, haftada bir)",
+    "p4": "Nar",
+    "l4": "(Taze ve C vitamini dolu)"
+   }
+  }
+ ]
+}

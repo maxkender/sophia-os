@@ -1,0 +1,601 @@
+{
+ "id": "th-010",
+ "type_bleo": "full_test",
+ "source": {
+  "url": "https://www.tiktok.com/@thinkuke/photo/7698401560526589197",
+  "vues": 292700,
+  "publie_le": "2026-10-19",
+  "accroche": "7 niche habits of superintelligent people (variante : deep thinkers)"
+ },
+ "titre": {
+  "en": "7 niche habits of deep thinkers",
+  "sr": "7 neobičnih navika ljudi koji duboko razmišljaju",
+  "hu": "a mélyen gondolkodó emberek 7 különös szokása",
+  "it": "7 abitudini di nicchia dei pensatori profondi",
+  "ro": "7 obiceiuri de nișă ale celor care gândesc profund",
+  "de": "7 ungewöhnliche Gewohnheiten tiefer Denker",
+  "tr": "derin düşünen insanların 7 niş alışkanlığı",
+  "lv": "7 nišas ieradumi cilvēkiem, kas domā dziļi",
+  "pt-BR": "7 hábitos de nicho de quem pensa fundo",
+  "sk": "7 netypických zvykov ľudí, ktorí myslia do hĺbky",
+  "cs": "7 netypických zvyků lidí, kteří myslí do hloubky",
+  "hr": "7 neobičnih navika ljudi koji duboko razmišljaju",
+  "lt": "7 neįprasti giliai mąstančių žmonių įpročiai",
+  "pl": "7 niszowych nawyków ludzi, którzy myślą głęboko"
+ },
+ "legendes": {
+  "en": "#personaldevelopment #brainreset #superintelligence #habits #selfimprovement",
+  "sr": "#licnirazvoj #navike #samorazvoj #ucenje #hobi",
+  "hu": "#önfejlesztés #szokások #személyiségfejlesztés #tanulás #hobbi",
+  "it": "#crescitapersonale #abitudini #miglioramentopersonale #imparare #hobby",
+  "ro": "#dezvoltarepersonala #obiceiuri #autodezvoltare #invatare #hobby",
+  "de": "#persönlichkeitsentwicklung #gewohnheiten #selbstverbesserung #lernen #hobbies",
+  "tr": "#kişiselgelişim #alışkanlıklar #kendinigeliştir #öğrenme #hobi",
+  "lv": "#pašattīstība #ieradumi #personībasizaugsme #mācīšanās #hobiji",
+  "pt-BR": "#desenvolvimentopessoal #habitos #autoconhecimento #aprendizado #hobbies",
+  "sk": "#osobnyrozvoj #zvyky #sebazdokonalovanie #ucenie #hobby",
+  "cs": "#osobnirozvoj #zvyky #seberozvoj #uceni #konicky",
+  "hr": "#osobnirazvoj #navike #samorazvoj #ucenje #hobi",
+  "lt": "#asmeninistobulejimas #iprociai #saviugda #mokymasis #hobis",
+  "pl": "#rozwojosobisty #nawyki #samorozwoj #nauka #hobby"
+ },
+ "musique": {
+  "titre": "original sound",
+  "url": "https://www.tiktok.com/music/original-sound-7338361942392048385"
+ },
+ "notes": "Full test (boîte vide, 2/12) dans sa famille prouvée « N niche habits of … » (292,7 k le 19/10), variante neuve « deep thinkers » : les variantes à 5, 6 et 7 habitudes de « superintelligent », « highly intelligent » et « people who learn fast » sont toutes déjà faites chez nous, et 8 habitudes font 9 slides (refusé par l'OS). Habitudes à nous, sans chiffre ni étude cités. Artura en dernière habitude (« living with one painting »). 14 langues traduites à la main (2/12).",
+ "oeuvres": {
+  "images/oeuvres/femme-ibis.jpg": {
+   "musee": "The Met",
+   "id": "438156",
+   "titre": "Young Woman with Ibis",
+   "artiste": "Edgar Degas",
+   "date": "1857–58; reworked 1860–62",
+   "url": "https://www.metmuseum.org/art/collection/search/438156"
+  },
+  "images/oeuvres/meules-automne.jpg": {
+   "musee": "The Met",
+   "id": "437097",
+   "titre": "Haystacks: Autumn",
+   "artiste": "Jean-François Millet",
+   "date": "ca. 1874",
+   "url": "https://www.metmuseum.org/art/collection/search/437097"
+  },
+  "images/oeuvres/femme-rateau.jpg": {
+   "musee": "The Met",
+   "id": "437099",
+   "titre": "Woman with a Rake",
+   "artiste": "Jean-François Millet",
+   "date": "probably 1856–57",
+   "url": "https://www.metmuseum.org/art/collection/search/437099"
+  },
+  "images/oeuvres/scene-jardin.jpg": {
+   "musee": "The Met",
+   "id": "437096",
+   "titre": "Garden Scene",
+   "artiste": "Jean-François Millet",
+   "date": "1854",
+   "url": "https://www.metmuseum.org/art/collection/search/437096"
+  },
+  "images/oeuvres/scriverius.jpg": {
+   "musee": "The Met",
+   "id": "436619",
+   "titre": "Petrus Scriverius (1576–1660)",
+   "artiste": "Frans Hals",
+   "date": "1626",
+   "url": "https://www.metmuseum.org/art/collection/search/436619"
+  },
+  "images/oeuvres/peches-raisins.jpg": {
+   "musee": "The Met",
+   "id": "437428",
+   "titre": "Still Life with Peaches and Grapes",
+   "artiste": "Auguste Renoir",
+   "date": "1881",
+   "url": "https://www.metmuseum.org/art/collection/search/437428"
+  },
+  "images/oeuvres/deux-hommes-degas.jpg": {
+   "musee": "The Met",
+   "id": "436168",
+   "titre": "Two Men",
+   "artiste": "Edgar Degas",
+   "date": "ca. 1865–69",
+   "url": "https://www.metmuseum.org/art/collection/search/436168"
+  },
+  "images/oeuvres/bergere-rocher.jpg": {
+   "musee": "The Met",
+   "id": "437098",
+   "titre": "Shepherdess Seated on a Rock",
+   "artiste": "Jean-François Millet",
+   "date": "1856",
+   "url": "https://www.metmuseum.org/art/collection/search/437098"
+  }
+ },
+ "slides": [
+  {
+   "type": "couverture",
+   "image": "images/oeuvres/femme-ibis.jpg",
+   "en": {
+    "titre": "7 niche habits of\ndeep thinkers",
+    "legende": "(copy them)"
+   },
+   "sr": {
+    "titre": "7 neobičnih navika\nljudi koji duboko razmišljaju",
+    "legende": "(kopiraj ih)"
+   },
+   "hu": {
+    "titre": "a mélyen gondolkodó emberek\n7 különös szokása",
+    "legende": "(másold le őket)"
+   },
+   "it": {
+    "titre": "7 abitudini di nicchia\ndei pensatori profondi",
+    "legende": "(copiale)"
+   },
+   "ro": {
+    "titre": "7 obiceiuri de nișă\nale celor care gândesc profund",
+    "legende": "(copiază-le)"
+   },
+   "de": {
+    "titre": "7 ungewöhnliche Gewohnheiten\ntiefer Denker",
+    "legende": "(kopier sie)"
+   },
+   "tr": {
+    "titre": "derin düşünen insanların\n7 niş alışkanlığı",
+    "legende": "(kopyala)"
+   },
+   "lv": {
+    "titre": "7 nišas ieradumi\ncilvēkiem, kas domā dziļi",
+    "legende": "(nokopē tos)"
+   },
+   "pt-BR": {
+    "titre": "7 hábitos de nicho\nde quem pensa fundo",
+    "legende": "(copie)"
+   },
+   "sk": {
+    "titre": "7 netypických zvykov\nľudí, ktorí myslia do hĺbky",
+    "legende": "(skopíruj ich)"
+   },
+   "cs": {
+    "titre": "7 netypických zvyků\nlidí, kteří myslí do hloubky",
+    "legende": "(zkopíruj je)"
+   },
+   "hr": {
+    "titre": "7 neobičnih navika\nljudi koji duboko razmišljaju",
+    "legende": "(kopiraj ih)"
+   },
+   "lt": {
+    "titre": "7 neįprasti giliai\nmąstančių žmonių įpročiai",
+    "legende": "(nusikopijuok)"
+   },
+   "pl": {
+    "titre": "7 niszowych nawyków\nludzi, którzy myślą głęboko",
+    "legende": "(skopiuj je)"
+   }
+  },
+  {
+   "type": "habitude",
+   "image": "images/oeuvres/meules-automne.jpg",
+   "mise": "large",
+   "en": {
+    "titre": "one question at the top",
+    "texte": "before they start working, they write the one question they're trying to answer at the top of the page. everything that doesn't help answer it waits."
+   },
+   "sr": {
+    "titre": "jedno pitanje na vrhu",
+    "texte": "pre nego što počnu da rade, na vrh strane napišu jedno pitanje na koje pokušavaju da odgovore. sve što ne pomaže da se na njega odgovori čeka."
+   },
+   "hu": {
+    "titre": "egy kérdés a lap tetején",
+    "texte": "mielőtt nekiállnak, a lap tetejére felírják azt az egy kérdést, amire választ keresnek. minden, ami nem segít megválaszolni, várhat."
+   },
+   "it": {
+    "titre": "una domanda in cima",
+    "texte": "prima di iniziare a lavorare, scrivono in cima alla pagina l'unica domanda a cui stanno cercando di rispondere. tutto quello che non aiuta a rispondere aspetta."
+   },
+   "ro": {
+    "titre": "o singură întrebare sus",
+    "texte": "înainte să înceapă lucrul, scriu sus pe pagină singura întrebare la care încearcă să răspundă. tot ce nu ajută la răspuns așteaptă."
+   },
+   "de": {
+    "titre": "eine Frage ganz oben",
+    "texte": "bevor sie anfangen, schreiben sie die eine Frage, die sie beantworten wollen, ganz oben auf die Seite. alles, was nicht hilft, sie zu beantworten, wartet."
+   },
+   "tr": {
+    "titre": "en üstte tek bir soru",
+    "texte": "çalışmaya başlamadan önce sayfanın en üstüne cevaplamaya çalıştıkları tek soruyu yazarlar. ona cevap vermeye yardım etmeyen her şey bekler."
+   },
+   "lv": {
+    "titre": "viens jautājums augšā",
+    "texte": "pirms sākt darbu, viņi lapas augšā uzraksta to vienu jautājumu, uz kuru mēģina atbildēt. viss, kas nepalīdz uz to atbildēt, gaida."
+   },
+   "pt-BR": {
+    "titre": "uma pergunta no topo",
+    "texte": "antes de começar, eles escrevem no topo da página a única pergunta que estão tentando responder. tudo o que não ajuda a responder fica para depois."
+   },
+   "sk": {
+    "titre": "jedna otázka hore",
+    "texte": "skôr než začnú pracovať, napíšu navrch strany jedinú otázku, na ktorú hľadajú odpoveď. všetko, čo nepomáha na ňu odpovedať, počká."
+   },
+   "cs": {
+    "titre": "jedna otázka nahoře",
+    "texte": "než začnou pracovat, napíšou nahoru na stránku jedinou otázku, na kterou hledají odpověď. všechno, co nepomáhá na ni odpovědět, počká."
+   },
+   "hr": {
+    "titre": "jedno pitanje na vrhu",
+    "texte": "prije nego što počnu raditi, na vrh stranice napišu jedno pitanje na koje pokušavaju odgovoriti. sve što ne pomaže odgovoru čeka."
+   },
+   "lt": {
+    "titre": "vienas klausimas viršuje",
+    "texte": "prieš pradėdami dirbti, jie lapo viršuje užrašo vienintelį klausimą, į kurį bando atsakyti. viskas, kas nepadeda į jį atsakyti, palaukia."
+   },
+   "pl": {
+    "titre": "jedno pytanie na górze",
+    "texte": "zanim zaczną pracować, piszą na górze strony jedno pytanie, na które próbują odpowiedzieć. wszystko, co nie pomaga na nie odpowiedzieć, czeka."
+   }
+  },
+  {
+   "type": "habitude",
+   "image": "images/oeuvres/femme-rateau.jpg",
+   "mise": "colonne",
+   "en": {
+    "titre": "twenty more minutes",
+    "texte": "when a problem gets hard, they give it twenty more minutes before giving up. that's usually exactly where everyone else stopped, and where the answer was."
+   },
+   "sr": {
+    "titre": "još dvadeset minuta",
+    "texte": "kad problem postane težak, daju mu još dvadeset minuta pre nego što odustanu. obično su baš tu svi ostali stali, a tu je bio i odgovor."
+   },
+   "hu": {
+    "titre": "még húsz perc",
+    "texte": "ha egy probléma nehézzé válik, még húsz percet adnak neki, mielőtt feladnák. általában pont ott állt meg mindenki más, és pont ott volt a válasz."
+   },
+   "it": {
+    "titre": "venti minuti in più",
+    "texte": "quando un problema si fa difficile, gli danno altri venti minuti prima di arrendersi. di solito è proprio lì che tutti gli altri si sono fermati, ed è lì che c'era la risposta."
+   },
+   "ro": {
+    "titre": "încă douăzeci de minute",
+    "texte": "când o problemă devine grea, îi mai dau douăzeci de minute înainte să renunțe. de obicei exact acolo s-au oprit toți ceilalți, și exact acolo era răspunsul."
+   },
+   "de": {
+    "titre": "zwanzig Minuten mehr",
+    "texte": "wenn ein Problem schwer wird, geben sie ihm noch zwanzig Minuten, bevor sie aufgeben. genau dort haben meistens alle anderen aufgehört, und genau dort lag die Antwort."
+   },
+   "tr": {
+    "titre": "yirmi dakika daha",
+    "texte": "bir problem zorlaştığında pes etmeden önce ona yirmi dakika daha verirler. genellikle herkesin durduğu yer tam orasıdır, cevap da oradadır."
+   },
+   "lv": {
+    "titre": "vēl divdesmit minūtes",
+    "texte": "kad problēma kļūst grūta, viņi pirms padošanās dod tai vēl divdesmit minūtes. parasti tieši tur visi pārējie apstājās, un tieši tur bija atbilde."
+   },
+   "pt-BR": {
+    "titre": "mais vinte minutos",
+    "texte": "quando um problema fica difícil, eles dão mais vinte minutos antes de desistir. normalmente é exatamente ali que todo mundo parou, e é ali que estava a resposta."
+   },
+   "sk": {
+    "titre": "ešte dvadsať minút",
+    "texte": "keď je problém ťažký, dajú mu ešte dvadsať minút, než to vzdajú. zvyčajne práve tam všetci ostatní skončili a práve tam bola odpoveď."
+   },
+   "cs": {
+    "titre": "ještě dvacet minut",
+    "texte": "když je problém těžký, dají mu ještě dvacet minut, než to vzdají. obvykle přesně tam všichni ostatní skončili a přesně tam byla odpověď."
+   },
+   "hr": {
+    "titre": "još dvadeset minuta",
+    "texte": "kad problem postane težak, daju mu još dvadeset minuta prije nego što odustanu. obično su baš tu svi ostali stali, a tu je bio i odgovor."
+   },
+   "lt": {
+    "titre": "dar dvidešimt minučių",
+    "texte": "kai problema tampa sunki, prieš pasiduodami jie jai skiria dar dvidešimt minučių. paprastai būtent ten visi kiti sustojo, ir būtent ten buvo atsakymas."
+   },
+   "pl": {
+    "titre": "jeszcze dwadzieścia minut",
+    "texte": "kiedy problem robi się trudny, dają mu jeszcze dwadzieścia minut, zanim się poddadzą. zwykle właśnie tam wszyscy inni się zatrzymali i właśnie tam była odpowiedź."
+   }
+  },
+  {
+   "type": "habitude",
+   "image": "images/oeuvres/scene-jardin.jpg",
+   "mise": "large",
+   "en": {
+    "titre": "thinking in decades",
+    "texte": "before stressing about something, they ask: \"will this matter in ten years?\" most things won't. the few that will get all their attention."
+   },
+   "sr": {
+    "titre": "razmišljanje u decenijama",
+    "texte": "pre nego što se zbog nečega sekiraju, pitaju se: „hoće li ovo biti važno za deset godina?“ većina stvari neće. onih nekoliko koje hoće dobiju svu njihovu pažnju."
+   },
+   "hu": {
+    "titre": "évtizedekben gondolkodni",
+    "texte": "mielőtt stresszelnének valamin, megkérdezik: „számítani fog ez tíz év múlva?“ a legtöbb dolog nem. az a néhány, ami igen, megkapja minden figyelmüket."
+   },
+   "it": {
+    "titre": "pensare in decenni",
+    "texte": "prima di stressarsi per qualcosa, si chiedono: \"conterà tra dieci anni?\" quasi niente conta. le poche cose che contano si prendono tutta la loro attenzione."
+   },
+   "ro": {
+    "titre": "gândind în decenii",
+    "texte": "înainte să se streseze pentru ceva, se întreabă: „o să conteze asta peste zece ani?“ majoritatea lucrurilor nu. puținele care contează primesc toată atenția lor."
+   },
+   "de": {
+    "titre": "in Jahrzehnten denken",
+    "texte": "bevor sie sich über etwas stressen, fragen sie: „wird das in zehn Jahren noch wichtig sein?“ das meiste nicht. die wenigen Dinge, die zählen, bekommen ihre ganze Aufmerksamkeit."
+   },
+   "tr": {
+    "titre": "on yıllarla düşünmek",
+    "texte": "bir şey için strese girmeden önce sorarlar: „bu on yıl sonra önemli olacak mı?“ çoğu şey olmayacak. olacak birkaç şey de bütün dikkatlerini alır."
+   },
+   "lv": {
+    "titre": "domāt desmitgadēs",
+    "texte": "pirms kaut kā dēļ uztraukties, viņi jautā: „vai tam būs nozīme pēc desmit gadiem?“ lielākajai daļai lietu nebūs. tās dažas, kurām būs, saņem visu viņu uzmanību."
+   },
+   "pt-BR": {
+    "titre": "pensar em décadas",
+    "texte": "antes de se estressar com algo, eles perguntam: \"isso vai importar daqui a dez anos?\" quase nada vai. as poucas coisas que vão ganham toda a atenção deles."
+   },
+   "sk": {
+    "titre": "myslieť v desaťročiach",
+    "texte": "skôr než sa kvôli niečomu stresujú, opýtajú sa: „bude na tom záležať o desať rokov?“ na väčšine vecí nie. tých pár, na ktorých áno, dostane všetku ich pozornosť."
+   },
+   "cs": {
+    "titre": "myslet v desetiletích",
+    "texte": "než se kvůli něčemu stresují, zeptají se: „bude na tom záležet za deset let?“ na většině věcí ne. těch pár, na kterých ano, dostane všechnu jejich pozornost."
+   },
+   "hr": {
+    "titre": "razmišljanje u desetljećima",
+    "texte": "prije nego što se zbog nečega nerviraju, pitaju se: „hoće li ovo biti važno za deset godina?“ većina stvari neće. onih nekoliko koje hoće dobiju svu njihovu pažnju."
+   },
+   "lt": {
+    "titre": "mąstyti dešimtmečiais",
+    "texte": "prieš dėl ko nors nerimaudami, jie klausia: „ar tai bus svarbu po dešimties metų?“ dauguma dalykų nebus. tie keli, kurie bus, gauna visą jų dėmesį."
+   },
+   "pl": {
+    "titre": "myślenie w dekadach",
+    "texte": "zanim zaczną się czymś stresować, pytają: „czy to będzie ważne za dziesięć lat?“ większość rzeczy nie będzie. te nieliczne, które będą, dostają całą ich uwagę."
+   }
+  },
+  {
+   "type": "habitude",
+   "image": "images/oeuvres/scriverius.jpg",
+   "mise": "colonne",
+   "en": {
+    "titre": "one great page, twice",
+    "texte": "when a page is really good, they read it again straight away. the second time you stop following the story and start seeing how it was built."
+   },
+   "sr": {
+    "titre": "jedna sjajna strana, dvaput",
+    "texte": "kad je strana zaista dobra, odmah je pročitaju ponovo. drugi put prestaneš da pratiš priču i počneš da vidiš kako je napravljena."
+   },
+   "hu": {
+    "titre": "egy remek oldal, kétszer",
+    "texte": "ha egy oldal igazán jó, azonnal újraolvassák. másodszorra már nem a történetet követed, hanem azt látod, hogyan épül fel."
+   },
+   "it": {
+    "titre": "una grande pagina, due volte",
+    "texte": "quando una pagina è davvero bella, la rileggono subito. la seconda volta smetti di seguire la storia e inizi a vedere come è costruita."
+   },
+   "ro": {
+    "titre": "o pagină grozavă, de două ori",
+    "texte": "când o pagină e cu adevărat bună, o citesc din nou imediat. a doua oară nu mai urmărești povestea, ci începi să vezi cum e construită."
+   },
+   "de": {
+    "titre": "eine großartige Seite, zweimal",
+    "texte": "wenn eine Seite richtig gut ist, lesen sie sie sofort noch einmal. beim zweiten Mal folgst du nicht mehr der Geschichte, sondern siehst, wie sie gebaut ist."
+   },
+   "tr": {
+    "titre": "harika bir sayfa, iki kez",
+    "texte": "bir sayfa gerçekten iyiyse hemen tekrar okurlar. ikinci okuyuşta hikâyeyi takip etmeyi bırakır, nasıl kurulduğunu görmeye başlarsın."
+   },
+   "lv": {
+    "titre": "viena lieliska lappuse, divreiz",
+    "texte": "kad lappuse ir patiešām laba, viņi to uzreiz izlasa vēlreiz. otrajā reizē tu vairs neseko stāstam, bet sāc redzēt, kā tas ir uzbūvēts."
+   },
+   "pt-BR": {
+    "titre": "uma página ótima, duas vezes",
+    "texte": "quando uma página é muito boa, eles leem de novo na hora. na segunda vez você para de seguir a história e começa a ver como ela foi construída."
+   },
+   "sk": {
+    "titre": "jedna skvelá strana, dvakrát",
+    "texte": "keď je strana naozaj dobrá, hneď si ju prečítajú znova. druhýkrát už nesleduješ príbeh, ale začneš vidieť, ako je postavený."
+   },
+   "cs": {
+    "titre": "jedna skvělá stránka, dvakrát",
+    "texte": "když je stránka opravdu dobrá, hned si ji přečtou znovu. podruhé už nesleduješ příběh, ale začneš vidět, jak je postavený."
+   },
+   "hr": {
+    "titre": "jedna sjajna stranica, dvaput",
+    "texte": "kad je stranica zaista dobra, odmah je pročitaju ponovno. drugi put prestaneš pratiti priču i počneš vidjeti kako je složena."
+   },
+   "lt": {
+    "titre": "vienas puikus puslapis, du kartus",
+    "texte": "kai puslapis tikrai geras, jie iškart perskaito jį dar kartą. antrą kartą nebeseki istorijos, o pradedi matyti, kaip ji sukurta."
+   },
+   "pl": {
+    "titre": "jedna świetna strona, dwa razy",
+    "texte": "kiedy strona jest naprawdę dobra, od razu czytają ją jeszcze raz. za drugim razem przestajesz śledzić historię i zaczynasz widzieć, jak jest zbudowana."
+   }
+  },
+  {
+   "type": "habitude",
+   "image": "images/oeuvres/peches-raisins.jpg",
+   "mise": "large",
+   "en": {
+    "titre": "asking who benefits",
+    "texte": "when a headline or a trend makes them feel something strong, they ask one quiet question first: who gains if I believe this?"
+   },
+   "sr": {
+    "titre": "pitanje ko ima koristi",
+    "texte": "kad ih neki naslov ili trend snažno pogodi, prvo postave jedno tiho pitanje: ko dobija ako ja u ovo poverujem?"
+   },
+   "hu": {
+    "titre": "ki jár jól vele?",
+    "texte": "ha egy cím vagy egy trend erős érzést vált ki belőlük, előbb feltesznek egy csendes kérdést: ki nyer azon, ha ezt elhiszem?"
+   },
+   "it": {
+    "titre": "chiedersi chi ci guadagna",
+    "texte": "quando un titolo o una moda li colpisce forte, prima si fanno una domanda tranquilla: chi ci guadagna se ci credo?"
+   },
+   "ro": {
+    "titre": "cine are de câștigat",
+    "texte": "când un titlu sau un trend îi face să simtă ceva puternic, își pun întâi o întrebare liniștită: cine câștigă dacă eu cred asta?"
+   },
+   "de": {
+    "titre": "fragen, wem es nützt",
+    "texte": "wenn eine Schlagzeile oder ein Trend starke Gefühle auslöst, stellen sie zuerst eine leise Frage: wer profitiert, wenn ich das glaube?"
+   },
+   "tr": {
+    "titre": "kim kazanıyor diye sormak",
+    "texte": "bir başlık ya da trend onlarda güçlü bir his uyandırdığında önce sessiz bir soru sorarlar: buna inanırsam kim kazanır?"
+   },
+   "lv": {
+    "titre": "jautāt, kam no tā labums",
+    "texte": "kad virsraksts vai tendence izraisa spēcīgas jūtas, viņi vispirms uzdod vienu klusu jautājumu: kurš iegūst, ja es tam noticu?"
+   },
+   "pt-BR": {
+    "titre": "perguntar quem ganha",
+    "texte": "quando uma manchete ou uma tendência mexe forte com eles, primeiro fazem uma pergunta em silêncio: quem ganha se eu acreditar nisso?"
+   },
+   "sk": {
+    "titre": "pýtať sa, kto z toho má",
+    "texte": "keď v nich titulok alebo trend vyvolá silný pocit, najprv si položia jednu tichú otázku: kto získa, ak tomu uverím?"
+   },
+   "cs": {
+    "titre": "ptát se, kdo z toho má",
+    "texte": "když v nich titulek nebo trend vyvolá silný pocit, nejdřív si položí jednu tichou otázku: kdo získá, když tomu uvěřím?"
+   },
+   "hr": {
+    "titre": "pitanje tko ima koristi",
+    "texte": "kad ih neki naslov ili trend snažno pogodi, prvo postave jedno tiho pitanje: tko dobiva ako ja u ovo povjerujem?"
+   },
+   "lt": {
+    "titre": "klausti, kam tai naudinga",
+    "texte": "kai antraštė ar mada sukelia stiprų jausmą, jie pirmiausia užduoda vieną tylų klausimą: kas laimi, jei aš tuo patikėsiu?"
+   },
+   "pl": {
+    "titre": "pytanie, kto na tym zyskuje",
+    "texte": "kiedy nagłówek albo trend wywołuje w nich silne emocje, najpierw zadają sobie jedno ciche pytanie: kto zyskuje, jeśli w to uwierzę?"
+   }
+  },
+  {
+   "type": "habitude",
+   "image": "images/oeuvres/deux-hommes-degas.jpg",
+   "mise": "colonne",
+   "en": {
+    "titre": "starting from what's certain",
+    "texte": "when a problem feels huge, they list only what they know for sure. then they build up from there, one solid step at a time, instead of guessing."
+   },
+   "sr": {
+    "titre": "početi od onoga što je sigurno",
+    "texte": "kad problem deluje ogromno, zapišu samo ono što sigurno znaju. onda grade od toga, korak po korak, umesto da nagađaju."
+   },
+   "hu": {
+    "titre": "ami biztos, abból indulni",
+    "texte": "ha egy probléma hatalmasnak tűnik, csak azt írják le, amit biztosan tudnak. onnan építkeznek tovább, lépésről lépésre, találgatás helyett."
+   },
+   "it": {
+    "titre": "partire da ciò che è certo",
+    "texte": "quando un problema sembra enorme, elencano solo quello che sanno con certezza. poi costruiscono da lì, un passo solido alla volta, invece di tirare a indovinare."
+   },
+   "ro": {
+    "titre": "pornind de la ce e sigur",
+    "texte": "când o problemă pare uriașă, notează doar ce știu sigur. apoi construiesc de acolo, pas cu pas, în loc să ghicească."
+   },
+   "de": {
+    "titre": "beim Sicheren anfangen",
+    "texte": "wenn ein Problem riesig wirkt, schreiben sie nur auf, was sie sicher wissen. dann bauen sie darauf auf, Schritt für Schritt, statt zu raten."
+   },
+   "tr": {
+    "titre": "kesin olandan başlamak",
+    "texte": "bir problem devasa göründüğünde sadece kesin bildiklerini yazarlar. sonra tahmin etmek yerine oradan, sağlam adımlarla ilerlerler."
+   },
+   "lv": {
+    "titre": "sākt no tā, kas ir droši",
+    "texte": "kad problēma šķiet milzīga, viņi pieraksta tikai to, ko zina droši. tad viņi būvē no turienes, solis pa solim, nevis min."
+   },
+   "pt-BR": {
+    "titre": "começar pelo que é certo",
+    "texte": "quando um problema parece enorme, eles anotam só o que sabem com certeza. depois constroem a partir dali, um passo firme de cada vez, em vez de chutar."
+   },
+   "sk": {
+    "titre": "začať od toho, čo je isté",
+    "texte": "keď sa problém zdá obrovský, zapíšu si len to, čo vedia naisto. potom stavajú odtiaľ, krok za krokom, namiesto hádania."
+   },
+   "cs": {
+    "titre": "začít od toho, co je jisté",
+    "texte": "když se problém zdá obrovský, zapíšou si jen to, co vědí jistě. pak staví odtud, krok za krokem, místo hádání."
+   },
+   "hr": {
+    "titre": "krenuti od onoga što je sigurno",
+    "texte": "kad problem djeluje ogromno, zapišu samo ono što sigurno znaju. onda grade od toga, korak po korak, umjesto da nagađaju."
+   },
+   "lt": {
+    "titre": "pradėti nuo to, kas tikra",
+    "texte": "kai problema atrodo milžiniška, jie užsirašo tik tai, ką žino tikrai. tada stato nuo ten, žingsnis po žingsnio, užuot spėlioję."
+   },
+   "pl": {
+    "titre": "zaczynanie od tego, co pewne",
+    "texte": "kiedy problem wydaje się ogromny, zapisują tylko to, co wiedzą na pewno. potem budują od tego miejsca, krok po kroku, zamiast zgadywać."
+   }
+  },
+  {
+   "type": "artura",
+   "image": "images/oeuvres/bergere-rocher.jpg",
+   "en": {
+    "titre": "living with one painting",
+    "texte": "each morning they spend a few minutes with one painting and the story behind it. by the end of the week they notice details they would have walked past for years."
+   },
+   "sr": {
+    "titre": "živeti sa jednom slikom",
+    "texte": "svakog jutra provedu nekoliko minuta sa jednom slikom i pričom iza nje. do kraja nedelje primećuju detalje pored kojih bi godinama prolazili."
+   },
+   "hu": {
+    "titre": "együtt élni egy festménnyel",
+    "texte": "minden reggel eltöltenek néhány percet egy festménnyel és a mögötte álló történettel. a hét végére olyan részleteket vesznek észre, amelyek mellett évekig elmentek volna."
+   },
+   "it": {
+    "titre": "vivere con un quadro",
+    "texte": "ogni mattina passano qualche minuto con un quadro e la sua storia. a fine settimana notano dettagli davanti a cui sarebbero passati per anni."
+   },
+   "ro": {
+    "titre": "să trăiești cu un tablou",
+    "texte": "în fiecare dimineață petrec câteva minute cu un tablou și povestea lui. până la sfârșitul săptămânii observă detalii pe lângă care ar fi trecut ani la rând."
+   },
+   "de": {
+    "titre": "mit einem Gemälde leben",
+    "texte": "jeden Morgen verbringen sie ein paar Minuten mit einem Gemälde und seiner Geschichte. am Ende der Woche sehen sie Details, an denen sie jahrelang vorbeigegangen wären."
+   },
+   "tr": {
+    "titre": "bir tabloyla yaşamak",
+    "texte": "her sabah birkaç dakikayı bir tablo ve arkasındaki hikâyeyle geçirirler. hafta sonunda, yıllarca yanından geçip gidecekleri ayrıntıları fark ederler."
+   },
+   "lv": {
+    "titre": "dzīvot ar vienu gleznu",
+    "texte": "katru rītu viņi pavada dažas minūtes ar vienu gleznu un stāstu aiz tās. nedēļas beigās viņi pamana detaļas, kurām būtu gadiem gājuši garām."
+   },
+   "pt-BR": {
+    "titre": "viver com uma pintura",
+    "texte": "toda manhã eles passam alguns minutos com uma pintura e a história por trás dela. no fim da semana percebem detalhes pelos quais teriam passado batido por anos."
+   },
+   "sk": {
+    "titre": "žiť s jedným obrazom",
+    "texte": "každé ráno strávia pár minút s jedným obrazom a príbehom za ním. do konca týždňa si všímajú detaily, okolo ktorých by roky prechádzali."
+   },
+   "cs": {
+    "titre": "žít s jedním obrazem",
+    "texte": "každé ráno stráví pár minut s jedním obrazem a příběhem za ním. do konce týdne si všímají detailů, kolem kterých by roky procházeli."
+   },
+   "hr": {
+    "titre": "živjeti s jednom slikom",
+    "texte": "svako jutro provedu nekoliko minuta s jednom slikom i pričom iza nje. do kraja tjedna primjećuju detalje pokraj kojih bi godinama prolazili."
+   },
+   "lt": {
+    "titre": "gyventi su vienu paveikslu",
+    "texte": "kiekvieną rytą jie praleidžia kelias minutes su vienu paveikslu ir jo istorija. savaitės pabaigoje jie pastebi detales, pro kurias būtų praėję metų metus."
+   },
+   "pl": {
+    "titre": "życie z jednym obrazem",
+    "texte": "każdego ranka spędzają kilka minut z jednym obrazem i historią, która za nim stoi. pod koniec tygodnia zauważają szczegóły, obok których przechodziliby latami."
+   }
+  }
+ ]
+}

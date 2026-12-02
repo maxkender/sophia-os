@@ -1,0 +1,703 @@
+{
+ "id": "cp-001",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@corpseprize/photo/7706139216165604630",
+  "vues": 209700,
+  "publie_le": "2026-11-09",
+  "accroche": "fun journaling prompts to enhance your creativity"
+ },
+ "titre": {
+  "en": "fun journaling prompts to enhance your creativity",
+  "hu": "játékos naplóírási ötletek a kreativitásod fejlesztéséhez",
+  "sr": "zabavne ideje za dnevnik da probudiš svoju kreativnost",
+  "it": "spunti divertenti per il diario per stimolare la tua creatività",
+  "pt-BR": "ideias divertidas para o diário pra turbinar sua criatividade",
+  "ro": "idei amuzante pentru jurnal ca să-ți stimulezi creativitatea",
+  "tr": "yaratıcılığını geliştirmek için eğlenceli günlük fikirleri"
+ },
+ "legendes": {
+  "en": "save these for your next journaling session.\n\n#journaling #journal #creativity #journalprompts #journalingprompts",
+  "hu": "mentsd el a következő naplóírásodhoz.\n\n#naplóírás #napló #kreativitás #naplóötletek #journaling",
+  "sr": "sačuvaj za sledeće pisanje dnevnika.\n\n#dnevnik #pisanje #kreativnost #journaling #idejezadnevnik",
+  "it": "salvali per la prossima volta che scrivi nel diario.\n\n#diario #journaling #creatività #scrittura #spuntidiario",
+  "pt-BR": "salva pra próxima vez que for escrever no diário.\n\n#diario #journaling #criatividade #escrita #ideiasparadiario",
+  "ro": "salvează-le pentru următoarea sesiune de jurnal.\n\n#jurnal #journaling #creativitate #scris #ideipentrujurnal",
+  "tr": "bir sonraki günlük yazışın için kaydet.\n\n#günlük #journaling #yaratıcılık #yazmak #günlükfikirleri"
+ },
+ "musique": {
+  "titre": "original sound - rhythmandbluzz",
+  "url": "https://www.tiktok.com/music/original-sound-7483917283731966766"
+ },
+ "notes": "Preuve : « fun journaling prompts to enhance your creativity » (209,7 k vues, 24,2 k enregistrements, 09/11), son format le plus propre (collages sur fond blanc cassé, sans visage ni filigrane « made by »). Remake SANS IA : ses 6 slides au pixel près (images/source/7706139216165604630), ses textes effacés et réécrits en Arimo dans les 7 langues du palier 1, à ses tailles (mesurées et superposées à ses slides : npm run rendu -- cp-001 --superposer). Retouches : couverture, la bande « Boarding Pass » et le logo de compagnie aérienne de son billet floutés, l’image de film collée dans son carnet floutée (visages possibles d’acteurs) ; slide 2, la marque de la tasse et sa ligne manuscrite « Recipe - Tesco real food » effacées à la couleur du papier ; slide 3, le nom « DIDION » de la page imprimée effacé ; slide 4 (sa 4), l’en-tête « HandOut Ande Cook » et le bandeau « from SchoolArts May/June 1996 » effacés ; slide 7 (sa 6), l’étiquette du carnet floutée. Slide d’appli en 4 (entre sa 3 et sa 4, ni couverture ni dernière) : son fond, son carnet ouvert repris de son post « vocabulary » (7706149649102408982, slide 2), un titre-prompt à elle et le LOGO de l’appli de la variante : deck Sophia « journal one thing you learned today » (des leçons courtes écrites par des profs, un quiz après chaque, dix minutes par jour) ; variante Artura « study a painting and sketch it » (un chef-d’œuvre par jour et son histoire, en quelques minutes). Sa musique (original sound - rhythmandbluzz).",
+ "images": {
+  "images/source/7706139216165604630/1.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@corpseprize/photo/7706139216165604630",
+   "slide": 1
+  },
+  "images/source/7706139216165604630/2.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@corpseprize/photo/7706139216165604630",
+   "slide": 2
+  },
+  "images/source/7706139216165604630/3.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@corpseprize/photo/7706139216165604630",
+   "slide": 3
+  },
+  "images/source/7706139216165604630/4.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@corpseprize/photo/7706139216165604630",
+   "slide": 4
+  },
+  "images/source/7706139216165604630/5.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@corpseprize/photo/7706139216165604630",
+   "slide": 5
+  },
+  "images/source/7706139216165604630/6.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@corpseprize/photo/7706139216165604630",
+   "slide": 6
+  },
+  "images/source/7706149649102408982/2.jpg": {
+   "source": "son carnet ouvert (slide « vocabulary »), repris sur la slide d'appli",
+   "url": "https://www.tiktok.com/@corpseprize/photo/7706149649102408982",
+   "slide": 2
+  }
+ },
+ "slides": [
+  {
+   "image": "images/source/7706139216165604630/1.jpg",
+   "efface": [
+    [
+     20,
+     555,
+     770,
+     310
+    ]
+   ],
+   "retouches": [
+    {
+     "type": "flou",
+     "box": [
+      586,
+      938,
+      20,
+      186
+     ],
+     "rayon": 5
+    },
+    {
+     "type": "flou",
+     "box": [
+      797,
+      1020,
+      152,
+      112
+     ],
+     "rayon": 7
+    }
+   ],
+   "decor": {
+    "de": [
+     462,
+     742,
+     126,
+     44
+    ],
+    "ecart": 20,
+    "dy": -21
+   },
+   "obstacles": [
+    [
+     288,
+     78,
+     744,
+     414
+    ],
+    [
+     564,
+     894,
+     498,
+     456
+    ]
+   ],
+   "bloc": {
+    "x": 33,
+    "base": 648,
+    "titre": 117,
+    "pas": 115,
+    "sous": 61.5,
+    "pasSous": 62,
+    "xSous": 39,
+    "ecart": 80,
+    "bas": 884
+   },
+   "en": {
+    "titre": "fun journaling\nprompts",
+    "sous": "to enhance your creativity"
+   },
+   "hu": {
+    "titre": "játékos naplóírási\nötletek",
+    "sous": "a kreativitásod fejlesztéséhez"
+   },
+   "sr": {
+    "titre": "zabavne ideje\nza dnevnik",
+    "sous": "da probudiš svoju kreativnost"
+   },
+   "it": {
+    "titre": "spunti divertenti\nper il diario",
+    "sous": "per stimolare la tua creatività"
+   },
+   "pt-BR": {
+    "titre": "ideias divertidas\npara o diário",
+    "sous": "pra turbinar sua criatividade"
+   },
+   "ro": {
+    "titre": "idei amuzante\npentru jurnal",
+    "sous": "ca să-ți stimulezi creativitatea"
+   },
+   "tr": {
+    "titre": "eğlenceli günlük\nfikirleri",
+    "sous": "yaratıcılığını geliştirmek için"
+   }
+  },
+  {
+   "image": "images/source/7706139216165604630/2.jpg",
+   "efface": [
+    [
+     25,
+     560,
+     780,
+     206
+    ],
+    [
+     40,
+     770,
+     660,
+     64
+    ]
+   ],
+   "retouches": [
+    {
+     "type": "efface",
+     "box": [
+      806,
+      1178,
+      190,
+      23
+     ],
+     "couleur": "auto"
+    },
+    {
+     "type": "efface",
+     "box": [
+      576,
+      196,
+      23,
+      10
+     ],
+     "couleur": "auto"
+    }
+   ],
+   "obstacles": [
+    [
+     414,
+     54,
+     612,
+     456
+    ],
+    [
+     505,
+     860,
+     521,
+     400
+    ],
+    [
+     752,
+     790,
+     30,
+     72
+    ]
+   ],
+   "bloc": {
+    "x": 43,
+    "base": 652,
+    "titre": 108,
+    "pas": 110,
+    "sous": 52.5,
+    "pasSous": 53,
+    "xSous": 49,
+    "ecart": 54,
+    "bas": 905,
+    "jambage": 22,
+    "droiteSous": 700
+   },
+   "en": {
+    "titre": "write recipes for\nnon-food items",
+    "sous": "love, yourself, a book, etc"
+   },
+   "hu": {
+    "titre": "írj receptet\nnem ehető dolgokra",
+    "sous": "szerelem, önmagad, egy könyv stb."
+   },
+   "sr": {
+    "titre": "napiši recepte za\nstvari koje se ne jedu",
+    "sous": "ljubav, sebe, neku knjigu itd."
+   },
+   "it": {
+    "titre": "scrivi ricette di\ncose non commestibili",
+    "sous": "l'amore, te stessa, un libro, ecc."
+   },
+   "pt-BR": {
+    "titre": "escreva receitas de\ncoisas não comestíveis",
+    "sous": "o amor, você mesma, um livro etc."
+   },
+   "ro": {
+    "titre": "scrie rețete pentru\nlucruri necomestibile",
+    "sous": "iubirea, tu însăți, o carte etc."
+   },
+   "tr": {
+    "titre": "yenmeyen şeyler\niçin tarif yaz",
+    "sous": "aşk, kendin, bir kitap vb."
+   }
+  },
+  {
+   "image": "images/source/7706139216165604630/3.jpg",
+   "efface": [
+    [
+     25,
+     575,
+     830,
+     275
+    ]
+   ],
+   "retouches": [
+    {
+     "type": "efface",
+     "box": [
+      828,
+      112,
+      66,
+      15
+     ],
+     "couleur": "auto"
+    }
+   ],
+   "obstacles": [
+    [
+     360,
+     40,
+     640,
+     530
+    ],
+    [
+     504,
+     888,
+     528,
+     396
+    ]
+   ],
+   "bloc": {
+    "x": 35,
+    "base": 647,
+    "titre": 89,
+    "pas": 87.5,
+    "bas": 878
+   },
+   "en": {
+    "titre": "write an interview\nbetween your future\nself and younger self"
+   },
+   "hu": {
+    "titre": "írj interjút a jövőbeli\nés a fiatalabb\nönmagad között"
+   },
+   "sr": {
+    "titre": "napiši intervju između\nbuduće sebe i\nmlađe sebe"
+   },
+   "it": {
+    "titre": "scrivi un'intervista tra\nla te del futuro\ne la te più giovane"
+   },
+   "pt-BR": {
+    "titre": "escreva uma entrevista\nentre o seu eu do futuro\ne o seu eu mais novo"
+   },
+   "ro": {
+    "titre": "scrie un interviu între\ntine cea din viitor\nși tine cea mai tânără"
+   },
+   "tr": {
+    "titre": "gelecekteki sen ile\ngenç sen arasında\nbir röportaj yaz"
+   }
+  },
+  {
+   "image": "fond",
+   "colle": [
+    {
+     "de": "images/source/7706149649102408982/2.jpg",
+     "box": [
+      440,
+      18,
+      600,
+      462
+     ],
+     "a": [
+      440,
+      46
+     ]
+    },
+    {
+     "de": "images/source/7706149649102408982/2.jpg",
+     "box": [
+      812,
+      480,
+      30,
+      70
+     ],
+     "a": [
+      812,
+      508
+     ]
+    }
+   ],
+   "appli": {
+    "box": [
+     668,
+     980,
+     330,
+     360
+    ]
+   },
+   "obstacles": [
+    [
+     440,
+     46,
+     600,
+     462
+    ],
+    [
+     800,
+     508,
+     50,
+     70
+    ],
+    [
+     648,
+     970,
+     380,
+     380
+    ]
+   ],
+   "bloc": {
+    "x": 38,
+    "base": 665,
+    "titre": 104,
+    "pas": 103,
+    "sous": 53,
+    "pasSous": 53,
+    "xSous": 48,
+    "ecart": 76,
+    "bas": 1300,
+    "droiteSous": 800
+   },
+   "en": {
+    "sophia": {
+     "titre": "journal one thing\nyou learned today",
+     "sous": "i use the Sophia app for it: short lessons written by teachers, a quiz after each one, ten minutes a day"
+    },
+    "artura": {
+     "titre": "study a painting\nand sketch it",
+     "sous": "i use the Artura app: one masterpiece a day and the story behind it, in a few minutes"
+    }
+   },
+   "hu": {
+    "sophia": {
+     "titre": "írd le egy dolgot,\namit ma tanultál",
+     "sous": "én a Sophia appot használom hozzá: tanárok által írt rövid leckék, mindegyik után egy kvíz, napi tíz perc"
+    },
+    "artura": {
+     "titre": "tanulmányozz egy\nfestményt, rajzold le",
+     "sous": "én az Artura appot használom: napi egy remekmű és a története, pár perc alatt"
+    }
+   },
+   "sr": {
+    "sophia": {
+     "titre": "zapiši jednu stvar\nkoju si danas naučila",
+     "sous": "ja za to koristim aplikaciju Sophia: kratke lekcije koje pišu nastavnici, kviz posle svake, deset minuta dnevno"
+    },
+    "artura": {
+     "titre": "prouči jednu sliku\ni nacrtaj je",
+     "sous": "ja koristim aplikaciju Artura: jedno remek-delo dnevno i priča iza njega, za nekoliko minuta"
+    }
+   },
+   "it": {
+    "sophia": {
+     "titre": "scrivi una cosa\nche hai imparato oggi",
+     "sous": "io uso l'app Sophia: brevi lezioni scritte da insegnanti, un quiz dopo ognuna, dieci minuti al giorno"
+    },
+    "artura": {
+     "titre": "studia un dipinto\ne disegnalo",
+     "sous": "io uso l'app Artura: un capolavoro al giorno e la storia che c'è dietro, in pochi minuti"
+    }
+   },
+   "pt-BR": {
+    "sophia": {
+     "titre": "anote algo que\nvocê aprendeu hoje",
+     "sous": "eu uso o app Sophia pra isso: aulas curtas escritas por professores, um quiz depois de cada uma, dez minutos por dia"
+    },
+    "artura": {
+     "titre": "estude uma pintura\ne faça um esboço",
+     "sous": "eu uso o app Artura: uma obra-prima por dia e a história por trás dela, em poucos minutos"
+    }
+   },
+   "ro": {
+    "sophia": {
+     "titre": "notează un lucru\npe care l-ai învățat azi",
+     "sous": "eu folosesc aplicația Sophia: lecții scurte scrise de profesori, un quiz după fiecare, zece minute pe zi"
+    },
+    "artura": {
+     "titre": "studiază un tablou\nși schițează-l",
+     "sous": "eu folosesc aplicația Artura: o capodoperă pe zi și povestea din spatele ei, în câteva minute"
+    }
+   },
+   "tr": {
+    "sophia": {
+     "titre": "bugün öğrendiğin\nbir şeyi yaz",
+     "sous": "ben Sophia uygulamasını kullanıyorum: öğretmenlerin yazdığı kısa dersler, her dersten sonra bir test, günde on dakika"
+    },
+    "artura": {
+     "titre": "bir tabloyu incele\nve çizimini yap",
+     "sous": "ben Artura uygulamasını kullanıyorum: her gün bir başyapıt ve arkasındaki hikâye, birkaç dakikada"
+    }
+   }
+  },
+  {
+   "image": "images/source/7706139216165604630/4.jpg",
+   "efface": [
+    [
+     35,
+     572,
+     900,
+     212
+    ]
+   ],
+   "retouches": [
+    {
+     "type": "efface",
+     "box": [
+      656,
+      794,
+      124,
+      17
+     ],
+     "couleur": "auto"
+    },
+    {
+     "type": "efface",
+     "box": [
+      664,
+      1283,
+      172,
+      14
+     ],
+     "couleur": "auto"
+    }
+   ],
+   "obstacles": [
+    [
+     384,
+     42,
+     654,
+     492
+    ],
+    [
+     276,
+     786,
+     768,
+     522
+    ]
+   ],
+   "bloc": {
+    "x": 40,
+    "base": 652,
+    "titre": 100,
+    "pas": 101,
+    "bas": 782
+   },
+   "en": {
+    "titre": "map out your dream\nneighbourhood"
+   },
+   "hu": {
+    "titre": "rajzold meg álmaid\nkörnyékének térképét"
+   },
+   "sr": {
+    "titre": "nacrtaj mapu svog\nkraja iz snova"
+   },
+   "it": {
+    "titre": "disegna la mappa del\nquartiere dei tuoi sogni"
+   },
+   "pt-BR": {
+    "titre": "desenhe o mapa do\nbairro dos seus sonhos"
+   },
+   "ro": {
+    "titre": "desenează harta\ncartierului tău de vis"
+   },
+   "tr": {
+    "titre": "hayalindeki mahallenin\nharitasını çiz"
+   }
+  },
+  {
+   "image": "images/source/7706139216165604630/5.jpg",
+   "efface": [
+    [
+     30,
+     590,
+     620,
+     210
+    ],
+    [
+     40,
+     803,
+     630,
+     175
+    ]
+   ],
+   "obstacles": [
+    [
+     612,
+     42,
+     414,
+     542
+    ],
+    [
+     678,
+     786,
+     390,
+     528
+    ]
+   ],
+   "bloc": {
+    "x": 38,
+    "base": 669,
+    "titre": 104,
+    "pas": 103,
+    "sous": 53,
+    "pasSous": 53,
+    "xSous": 50,
+    "ecart": 76,
+    "bas": 1150,
+    "jambage": 6
+   },
+   "en": {
+    "titre": "design a cafe\nyou’d run",
+    "sous": "the room layout, menu,\nyour workers, the vibes,\nplaylist, name, logo, etc"
+   },
+   "hu": {
+    "titre": "tervezd meg a saját\nkávézódat",
+    "sous": "az elrendezés, a menü, a dolgozók, a hangulat, a playlist, a név, a logó stb."
+   },
+   "sr": {
+    "titre": "osmisli kafić\nkoji bi vodila",
+    "sous": "raspored, meni, zaposlene, atmosferu, plejlistu, ime, logo itd."
+   },
+   "it": {
+    "titre": "progetta il bar\nche gestiresti",
+    "sous": "la disposizione, il menù, lo staff, l'atmosfera, la playlist, il nome, il logo, ecc."
+   },
+   "pt-BR": {
+    "titre": "monte seu\npróprio café",
+    "sous": "o layout, o cardápio, a equipe, a vibe, a playlist, o nome, o logo etc."
+   },
+   "ro": {
+    "titre": "proiectează-ți\ncafeneaua",
+    "sous": "amenajarea, meniul, angajații, atmosfera, playlistul, numele, logoul etc."
+   },
+   "tr": {
+    "titre": "işleteceğin\nkafeyi tasarla",
+    "sous": "oturma düzeni, menü, çalışanlar, ortam, çalma listesi, isim, logo vb."
+   }
+  },
+  {
+   "image": "images/source/7706139216165604630/6.jpg",
+   "efface": [
+    [
+     40,
+     590,
+     760,
+     200
+    ],
+    [
+     45,
+     797,
+     740,
+     135
+    ]
+   ],
+   "retouches": [
+    {
+     "type": "flou",
+     "box": [
+      764,
+      330,
+      52,
+      66
+     ],
+     "rayon": 5
+    }
+   ],
+   "obstacles": [
+    [
+     606,
+     48,
+     390,
+     528
+    ],
+    [
+     534,
+     948,
+     522,
+     360
+    ]
+   ],
+   "bloc": {
+    "x": 51,
+    "base": 678,
+    "titre": 111,
+    "pas": 109,
+    "sous": 60.5,
+    "pasSous": 60,
+    "xSous": 55,
+    "ecart": 61,
+    "bas": 1200,
+    "jambage": 14
+   },
+   "en": {
+    "titre": "write about the\nideal world",
+    "sous": "politics, people, the school\nsystem, jobs, economy, etc"
+   },
+   "hu": {
+    "titre": "írj az ideális\nvilágról",
+    "sous": "politika, emberek, iskolarendszer, munka, gazdaság stb."
+   },
+   "sr": {
+    "titre": "piši o idealnom\nsvetu",
+    "sous": "politika, ljudi, školski sistem, poslovi, ekonomija itd."
+   },
+   "it": {
+    "titre": "scrivi del mondo\nideale",
+    "sous": "politica, persone, sistema scolastico, lavoro, economia, ecc."
+   },
+   "pt-BR": {
+    "titre": "escreva sobre o\nmundo ideal",
+    "sous": "política, pessoas, o sistema escolar, empregos, economia etc."
+   },
+   "ro": {
+    "titre": "scrie despre\nlumea ideală",
+    "sous": "politică, oameni, sistemul școlar, locuri de muncă, economie etc."
+   },
+   "tr": {
+    "titre": "ideal dünya\nhakkında yaz",
+    "sous": "siyaset, insanlar, eğitim sistemi, meslekler, ekonomi vb."
+   }
+  }
+ ]
+}

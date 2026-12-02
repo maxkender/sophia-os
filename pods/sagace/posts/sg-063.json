@@ -1,0 +1,3370 @@
+{
+ "id": "sg-063",
+ "type_bleo": "declinaison",
+ "parent_contenu_id": "5445c0b0-35d2-45ed-b8ae-24d4c4dc68ee",
+ "titre": {
+  "fr": "Compétences 10/10 pour une vraie culture générale",
+  "en": "10/10 skills for real general knowledge",
+  "de": "10/10 Skills für echte Allgemeinbildung",
+  "it": "Competenze 10/10 per una vera cultura generale",
+  "pt-BR": "Habilidades 10/10 para ter cultura geral de verdade",
+  "tr": "Gerçek bir genel kültür için 10/10 beceriler",
+  "ro": "Abilități 10/10 pentru o cultură generală adevărată",
+  "cs": "Dovednosti 10/10 pro opravdový všeobecný přehled",
+  "hu": "10/10 készségek a valódi műveltséghez",
+  "el": "Δεξιότητες 10/10 για πραγματική γενική μόρφωση",
+  "sr": "Veštine 10/10 za pravu opštu kulturu",
+  "es": "Habilidades 10/10 para tener una cultura general de verdad",
+  "es-419": "Habilidades 10/10 para tener cultura general de verdad",
+  "pl": "Umiejętności 10/10 dla prawdziwej wiedzy ogólnej",
+  "sk": "Zručnosti 10/10 pre skutočný všeobecný prehľad",
+  "hr": "Vještine 10/10 za pravu opću kulturu",
+  "sv": "10/10 färdigheter för riktig allmänbildning",
+  "lv": "10/10 prasmes īstai erudīcijai",
+  "bg": "Умения 10/10 за истинска обща култура",
+  "fi": "10/10 taidot todelliseen yleissivistykseen",
+  "lt": "10/10 įgūdžiai tikrai erudicijai"
+ },
+ "legendes": {
+  "fr": "Compétences 10/10 pour une vraie culture générale #apprendresurtiktok #learnontiktok #developpementpersonnel",
+  "en": "10/10 skills for real general knowledge #learnontiktok #selfimprovement #skills",
+  "de": "10/10 Skills für echte Allgemeinbildung #lernenmittiktok #persönlichkeitsentwicklung #skills",
+  "it": "Competenze 10/10 per una vera cultura generale #imparacontiktok #crescitapersonale #skills",
+  "pt-BR": "Habilidades 10/10 para ter cultura geral de verdade #aprendanotiktok #desenvolvimentopessoal #habilidades",
+  "tr": "Gerçek bir genel kültür için 10/10 beceriler #tiktoktaöğren #kişiselgelişim #beceriler",
+  "ro": "Abilități 10/10 pentru o cultură generală adevărată #invatapetiktok #dezvoltarepersonala #abilitati",
+  "cs": "Dovednosti 10/10 pro opravdový všeobecný přehled #učímesenatiktoku #osobnírozvoj #dovednosti",
+  "hu": "10/10 készségek a valódi műveltséghez #tanuljtiktokon #önfejlesztés #készségek",
+  "el": "Δεξιότητες 10/10 για πραγματική γενική μόρφωση #μάθεστοtiktok #αυτοβελτίωση #δεξιότητες",
+  "sr": "Veštine 10/10 za pravu opštu kulturu #učinatiktoku #samorazvoj #veštine",
+  "es": "Habilidades 10/10 para tener una cultura general de verdad #aprendeentiktok #desarrollopersonal #habilidades",
+  "es-419": "Habilidades 10/10 para tener cultura general de verdad #aprendeentiktok #desarrollopersonal #habilidades",
+  "pl": "Umiejętności 10/10 dla prawdziwej wiedzy ogólnej #uczsięnatiktoku #rozwójosobisty #umiejętności",
+  "sk": "Zručnosti 10/10 pre skutočný všeobecný prehľad #učímesanatiktoku #osobnýrozvoj #zručnosti",
+  "hr": "Vještine 10/10 za pravu opću kulturu #učinatiktoku #osobnirazvoj #vještine",
+  "sv": "10/10 färdigheter för riktig allmänbildning #lärdigpåtiktok #självutveckling #färdigheter",
+  "lv": "10/10 prasmes īstai erudīcijai #mācītiestiktokā #pašattīstība #prasmes",
+  "bg": "Умения 10/10 за истинска обща култура #учисвтикток #саморазвитие #умения",
+  "fi": "10/10 taidot todelliseen yleissivistykseen #opitiktokissa #itsensäkehittäminen #taidot",
+  "lt": "10/10 įgūdžiai tikrai erudicijai #mokykistiktoke #saviugda #įgūdžiai"
+ },
+ "musique": {
+  "titre": "original sound - クリスティーナ",
+  "url": "https://www.tiktok.com/music/original-sound-6863714000329657093"
+ },
+ "notes": "Déclinaison G2 de sg-043 (02/12) : même promesse que « Compétences 10/10 que les gens cultivés maîtrisent », autres mots (« … pour une vraie culture générale »), couverture neuve dans son style, musique de sg-043. Cinq grands repères d'histoire jamais pris chez nous : la Révolution française, la révolution industrielle, la Première Guerre mondiale, les grandes découvertes, l'époque des Vikings ; vraies vidéos natives dans les 21 langues. Sophia en étape 4 (slide 5), cta C, « VOIR / PLUS LOIN ».",
+ "slides": [
+  {
+   "type": "couverture",
+   "fr": {
+    "lignes": [
+     {
+      "t": "COMPÉTENCES",
+      "cap": 122
+     },
+     {
+      "t": "POUR UNE VRAIE",
+      "couleur": "brun",
+      "cap": 200
+     },
+     {
+      "t": "CULTURE",
+      "cap": 150
+     },
+     {
+      "t": "GÉNÉRALE",
+      "couleur": "brun",
+      "cap": 198
+     }
+    ]
+   },
+   "en": {
+    "lignes": [
+     {
+      "t": "SKILLS",
+      "cap": 122
+     },
+     {
+      "t": "FOR REAL",
+      "couleur": "brun",
+      "cap": 200
+     },
+     {
+      "t": "GENERAL",
+      "cap": 150
+     },
+     {
+      "t": "KNOWLEDGE",
+      "couleur": "brun",
+      "cap": 198
+     }
+    ]
+   },
+   "de": {
+    "lignes": [
+     {
+      "t": "SKILLS",
+      "couleur": "brun",
+      "cap": 150
+     },
+     {
+      "t": "FÜR ECHTE",
+      "cap": 160
+     },
+     {
+      "t": "ALLGEMEINBILDUNG",
+      "couleur": "brun",
+      "cap": 198
+     }
+    ]
+   },
+   "it": {
+    "lignes": [
+     {
+      "t": "COMPETENZE",
+      "cap": 122
+     },
+     {
+      "t": "PER UNA VERA",
+      "couleur": "brun",
+      "cap": 200
+     },
+     {
+      "t": "CULTURA",
+      "cap": 150
+     },
+     {
+      "t": "GENERALE",
+      "couleur": "brun",
+      "cap": 198
+     }
+    ]
+   },
+   "pt-BR": {
+    "lignes": [
+     {
+      "t": "HABILIDADES",
+      "cap": 122
+     },
+     {
+      "t": "PARA TER",
+      "couleur": "brun",
+      "cap": 200
+     },
+     {
+      "t": "CULTURA GERAL",
+      "cap": 150
+     },
+     {
+      "t": "DE VERDADE",
+      "couleur": "brun",
+      "cap": 198
+     }
+    ]
+   },
+   "tr": {
+    "lignes": [
+     {
+      "t": "GERÇEK BİR",
+      "couleur": "brun",
+      "cap": 150
+     },
+     {
+      "t": "GENEL KÜLTÜR",
+      "cap": 160
+     },
+     {
+      "t": "İÇİN BECERİLER",
+      "couleur": "brun",
+      "cap": 198
+     }
+    ]
+   },
+   "ro": {
+    "lignes": [
+     {
+      "t": "ABILITĂȚI",
+      "cap": 122
+     },
+     {
+      "t": "PENTRU O",
+      "couleur": "brun",
+      "cap": 200
+     },
+     {
+      "t": "CULTURĂ GENERALĂ",
+      "cap": 150
+     },
+     {
+      "t": "ADEVĂRATĂ",
+      "couleur": "brun",
+      "cap": 198
+     }
+    ]
+   },
+   "cs": {
+    "lignes": [
+     {
+      "t": "DOVEDNOSTI",
+      "cap": 122
+     },
+     {
+      "t": "PRO OPRAVDOVÝ",
+      "couleur": "brun",
+      "cap": 200
+     },
+     {
+      "t": "VŠEOBECNÝ",
+      "cap": 150
+     },
+     {
+      "t": "PŘEHLED",
+      "couleur": "brun",
+      "cap": 198
+     }
+    ]
+   },
+   "hu": {
+    "lignes": [
+     {
+      "t": "KÉSZSÉGEK",
+      "couleur": "brun",
+      "cap": 150
+     },
+     {
+      "t": "A VALÓDI",
+      "cap": 160
+     },
+     {
+      "t": "MŰVELTSÉGHEZ",
+      "couleur": "brun",
+      "cap": 198
+     }
+    ]
+   },
+   "el": {
+    "lignes": [
+     {
+      "t": "ΔΕΞΙΟΤΗΤΕΣ",
+      "cap": 122
+     },
+     {
+      "t": "ΓΙΑ ΠΡΑΓΜΑΤΙΚΗ",
+      "couleur": "brun",
+      "cap": 200
+     },
+     {
+      "t": "ΓΕΝΙΚΗ",
+      "cap": 150
+     },
+     {
+      "t": "ΜΟΡΦΩΣΗ",
+      "couleur": "brun",
+      "cap": 198
+     }
+    ]
+   },
+   "sr": {
+    "lignes": [
+     {
+      "t": "VEŠTINE",
+      "cap": 122
+     },
+     {
+      "t": "ZA PRAVU",
+      "couleur": "brun",
+      "cap": 200
+     },
+     {
+      "t": "OPŠTU",
+      "cap": 150
+     },
+     {
+      "t": "KULTURU",
+      "couleur": "brun",
+      "cap": 198
+     }
+    ]
+   },
+   "es": {
+    "lignes": [
+     {
+      "t": "HABILIDADES",
+      "cap": 122
+     },
+     {
+      "t": "PARA TENER UNA",
+      "couleur": "brun",
+      "cap": 200
+     },
+     {
+      "t": "CULTURA GENERAL",
+      "cap": 150
+     },
+     {
+      "t": "DE VERDAD",
+      "couleur": "brun",
+      "cap": 198
+     }
+    ]
+   },
+   "es-419": {
+    "lignes": [
+     {
+      "t": "HABILIDADES",
+      "cap": 122
+     },
+     {
+      "t": "PARA TENER",
+      "couleur": "brun",
+      "cap": 200
+     },
+     {
+      "t": "CULTURA GENERAL",
+      "cap": 150
+     },
+     {
+      "t": "DE VERDAD",
+      "couleur": "brun",
+      "cap": 198
+     }
+    ]
+   },
+   "pl": {
+    "lignes": [
+     {
+      "t": "UMIEJĘTNOŚCI",
+      "cap": 122
+     },
+     {
+      "t": "DLA PRAWDZIWEJ",
+      "couleur": "brun",
+      "cap": 200
+     },
+     {
+      "t": "WIEDZY",
+      "cap": 150
+     },
+     {
+      "t": "OGÓLNEJ",
+      "couleur": "brun",
+      "cap": 198
+     }
+    ]
+   },
+   "sk": {
+    "lignes": [
+     {
+      "t": "ZRUČNOSTI",
+      "cap": 122
+     },
+     {
+      "t": "PRE SKUTOČNÝ",
+      "couleur": "brun",
+      "cap": 200
+     },
+     {
+      "t": "VŠEOBECNÝ",
+      "cap": 150
+     },
+     {
+      "t": "PREHĽAD",
+      "couleur": "brun",
+      "cap": 198
+     }
+    ]
+   },
+   "hr": {
+    "lignes": [
+     {
+      "t": "VJEŠTINE",
+      "cap": 122
+     },
+     {
+      "t": "ZA PRAVU",
+      "couleur": "brun",
+      "cap": 200
+     },
+     {
+      "t": "OPĆU",
+      "cap": 150
+     },
+     {
+      "t": "KULTURU",
+      "couleur": "brun",
+      "cap": 198
+     }
+    ]
+   },
+   "sv": {
+    "lignes": [
+     {
+      "t": "FÄRDIGHETER",
+      "couleur": "brun",
+      "cap": 150
+     },
+     {
+      "t": "FÖR RIKTIG",
+      "cap": 160
+     },
+     {
+      "t": "ALLMÄNBILDNING",
+      "couleur": "brun",
+      "cap": 198
+     }
+    ]
+   },
+   "lv": {
+    "lignes": [
+     {
+      "t": "PRASMES",
+      "couleur": "brun",
+      "cap": 150
+     },
+     {
+      "t": "ĪSTAI",
+      "cap": 160
+     },
+     {
+      "t": "ERUDĪCIJAI",
+      "couleur": "brun",
+      "cap": 198
+     }
+    ]
+   },
+   "bg": {
+    "lignes": [
+     {
+      "t": "УМЕНИЯ",
+      "cap": 122
+     },
+     {
+      "t": "ЗА ИСТИНСКА",
+      "couleur": "brun",
+      "cap": 200
+     },
+     {
+      "t": "ОБЩА",
+      "cap": 150
+     },
+     {
+      "t": "КУЛТУРА",
+      "couleur": "brun",
+      "cap": 198
+     }
+    ]
+   },
+   "fi": {
+    "lignes": [
+     {
+      "t": "TAIDOT",
+      "couleur": "brun",
+      "cap": 150
+     },
+     {
+      "t": "TODELLISEEN",
+      "cap": 160
+     },
+     {
+      "t": "YLEISSIVISTYKSEEN",
+      "couleur": "brun",
+      "cap": 198
+     }
+    ]
+   },
+   "lt": {
+    "lignes": [
+     {
+      "t": "ĮGŪDŽIAI",
+      "couleur": "brun",
+      "cap": 150
+     },
+     {
+      "t": "TIKRAI",
+      "cap": 160
+     },
+     {
+      "t": "ERUDICIJAI",
+      "couleur": "brun",
+      "cap": 198
+     }
+    ]
+   }
+  },
+  {
+   "type": "etape",
+   "fr": {
+    "titre": [
+     "LA RÉVOLUTION",
+     [
+      {
+       "t": "FRANÇAISE",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "Au7DPVUpc6A",
+     "titre": "La Révolution Française de 1789 à 1792",
+     "chaine": "Nota Bene",
+     "vues": "1,6 M de vues",
+     "date": "il y a 3 ans",
+     "duree": "18:22",
+     "avatar": "https://yt3.ggpht.com/14yJywmBpZLujps3kbe32_WRi46fZomUBtbnUH4gNh92LMQU0u81K-Y-j433em0AWnBVpP64-Q=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 heure pour apprendre"
+    ]
+   },
+   "en": {
+    "titre": [
+     "THE FRENCH",
+     [
+      {
+       "t": "REVOLUTION",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "PBn7iWzrKoI",
+     "titre": "What caused the French Revolution? - Tom Mullaney",
+     "chaine": "TED-Ed",
+     "vues": "5.3M views",
+     "date": "10 years ago",
+     "duree": "5:39",
+     "avatar": "https://yt3.ggpht.com/PKUi-Lc3VFjUfsIhjK3n-FJDNBf-XQLdg4G4bv4fPFF96D3MVnkbub9ePpLoWdmdFgl5I1Zd=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 hour to learn"
+    ]
+   },
+   "de": {
+    "titre": [
+     "DIE FRANZÖSISCHE",
+     [
+      {
+       "t": "REVOLUTION",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "TYa48wHiHos",
+     "titre": "Französische Revolution",
+     "chaine": "Geschichte - simpleclub",
+     "vues": "176.983 Aufrufe",
+     "date": "vor 4 Jahren",
+     "duree": "5:49",
+     "avatar": "https://yt3.ggpht.com/SfZW1HBIqXywJLV4HY9z4FgcowKw-7sCIc7A166p7mHjgbYID3BVG__nxPXEinxICgSPFtbOmg=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 Stunde zum Lernen"
+    ]
+   },
+   "it": {
+    "titre": [
+     "LA RIVOLUZIONE",
+     [
+      {
+       "t": "FRANCESE",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "ihWArg64l3E",
+     "titre": "Tutta La Rivoluzione francese in 8 minuti flipped classroom",
+     "chaine": "flipped prof",
+     "vues": "324K visualizzazioni",
+     "date": "6 anni fa",
+     "duree": "7:52",
+     "avatar": "https://yt3.ggpht.com/L_udTg4lQNPT_Od66kcKzHgW6cclnYpFCNeBdDx_AqPywwAIOPO1Ipj_jI_MfAXgn5IO4bhd2w=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 ora per imparare"
+    ]
+   },
+   "pt-BR": {
+    "titre": [
+     "A REVOLUÇÃO",
+     [
+      {
+       "t": "FRANCESA",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "_46qYt8cETc",
+     "titre": "REVOLUÇÃO FRANCESA - RESUMO DESENHADO",
+     "chaine": "HISTORIAR-TE",
+     "vues": "1,2 mi visualizações",
+     "date": "há 6 anos",
+     "duree": "13:32",
+     "avatar": "https://yt3.ggpht.com/xwdGYYolkIKf1VI8qnRADZQXSzs6ixCIk63QJyjRe6aN0pHU_Ajt_VjIwtbVcF0dNkUP3Qsr=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 hora para aprender"
+    ]
+   },
+   "tr": {
+    "titre": [
+     "FRANSIZ",
+     [
+      {
+       "t": "İHTİLALİ",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "khK6S1wmd74",
+     "titre": "Fransız Devrimi  - Hızlandırılmış Tarih (Tek Part)",
+     "chaine": "Yusuf Kayaalp",
+     "vues": "1,7 Mn görüntüleme",
+     "date": "6 yıl önce",
+     "duree": "14:05",
+     "avatar": "https://yt3.ggpht.com/rS1640yCJcH3xQO1C4lKKmTpOJOBN0aUgV9KEBH5AjyIqdh1_r717yJpuES2382njWae-8t1HQ=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 saatte öğrenilir"
+    ]
+   },
+   "ro": {
+    "titre": [
+     "REVOLUȚIA",
+     [
+      {
+       "t": "FRANCEZĂ",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "6HNIQ3zjX20",
+     "titre": "Revoluția Franceză. De la supus, la cetățean | Revoluția care a schimbat lumea (1789-1799)",
+     "chaine": "Istorie și pasiune",
+     "vues": "32 K vizionări",
+     "date": "acum 5 ani",
+     "duree": "6:44",
+     "avatar": "https://yt3.ggpht.com/pqE2RXjXBtWCdgJ5jsOaiPTZeaI_OdU4rHU43g_H4oLeWWhLq4rbXm9N_259If7DsYToDR-X=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 oră de învățat"
+    ]
+   },
+   "cs": {
+    "titre": [
+     "FRANCOUZSKÁ",
+     [
+      {
+       "t": "REVOLUCE",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "4VX_cDsVDRU",
+     "titre": "Velká francouzská revoluce",
+     "chaine": "Sarka Teichmannova",
+     "vues": "25 tis. zhlédnutí",
+     "date": "před 10 lety",
+     "duree": "10:56",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_k4C-xioxD8d69gpRmk0MpcJOXWOSKgMKdwDlwlXI8=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 hodina na naučení"
+    ]
+   },
+   "hu": {
+    "titre": [
+     "A FRANCIA",
+     [
+      {
+       "t": "FORRADALOM",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "GRZt7ruuy1g",
+     "titre": "Mi történt valójában a francia forradalom során?",
+     "chaine": "Axioma",
+     "vues": "65 E megtekintés",
+     "date": "5 évvel ezelőtt",
+     "duree": "6:19",
+     "avatar": "https://yt3.ggpht.com/AhxHtwVqP_bK8m7ex8nfCqnPUbBpr6BcUuSxbrctCwunQakRU8u8W4Oyz6PvDvubfoFIeEjvaw=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 óra a tanuláshoz"
+    ]
+   },
+   "el": {
+    "titre": [
+     "Η ΓΑΛΛΙΚΗ",
+     [
+      {
+       "t": "ΕΠΑΝΑΣΤΑΣΗ",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "gW_7zYAjNew",
+     "titre": "Η έκρηξη και η εξέλιξη της Γαλλικής Επανάσταση - κεφ. 3 - Ιστορία Γ΄ Γυμνασίου / SchoolForAll",
+     "chaine": "SchoolForAll",
+     "vues": "22 χιλ. προβολές",
+     "date": "πριν από 2 έτη",
+     "duree": "9:38",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_l2BIU9rkLPYIX0p6322YnY0C_FkpU3XR1_4OThlsLRaQ=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 ώρα για να μάθεις"
+    ]
+   },
+   "sr": {
+    "titre": [
+     "FRANCUSKA",
+     [
+      {
+       "t": "REVOLUCIJA",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "Jnvjp5nE_wQ",
+     "titre": "Francuska Revolucija za 25 Minuta",
+     "chaine": "Ozbiljne Teme",
+     "vues": "847 hilj. pregleda",
+     "date": "pre 5 godina",
+     "duree": "25:04",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_kQ8X77n_xG3Q9G5xKuAsXUZYSpKxcqtrFj_y82rf4zNng=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 sat za učenje"
+    ]
+   },
+   "es": {
+    "titre": [
+     "LA REVOLUCIÓN",
+     [
+      {
+       "t": "FRANCESA",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "3XmZnfDvvu4",
+     "titre": "LA REVOLUCIÓN FRANCESA EN 16 MINUTOS | INFONIMADOS",
+     "chaine": "Infonimados",
+     "vues": "8,4 M de visualizaciones",
+     "date": "hace 5 años",
+     "duree": "16:10",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_nigQ-wd8BcpPQWP9LBKZB4B3zg3Z0amoUHBbSpXzizXZw=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 hora para aprender"
+    ]
+   },
+   "es-419": {
+    "titre": [
+     "LA REVOLUCIÓN",
+     [
+      {
+       "t": "FRANCESA",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "DUqg1ALdY7w",
+     "titre": "La REVOLUCIÓN FRANCESA en 3 minutos 🇫🇷🇫🇷🇫🇷",
+     "chaine": "Daniel Geohistoria",
+     "vues": "886 k vistas",
+     "date": "hace 9 años",
+     "duree": "4:02",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_mqZ3Ebwwv_HOSeIkmw4in3uojCpdylPcj19TzUfhH2Ygo=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 hora para aprender"
+    ]
+   },
+   "pl": {
+    "titre": [
+     "REWOLUCJA",
+     [
+      {
+       "t": "FRANCUSKA",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "J6Sc8Hlgxrg",
+     "titre": "Dlaczego wybuchła rewolucja we Francji w 1789 r.? (Rewolucja francuska 1/5)",
+     "chaine": "Barzanin",
+     "vues": "66 tys. wyświetleń",
+     "date": "4 lata temu",
+     "duree": "38:12",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_laaDfDkuaFUFuWB3ZMjo22PilegrLzU_jjnEJYQkZDCg=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 godzina nauki"
+    ]
+   },
+   "sk": {
+    "titre": [
+     "FRANCÚZSKA",
+     [
+      {
+       "t": "REVOLÚCIA",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "pUxSTvvgoZI",
+     "titre": "Veľká Francúzska Revolúcia v KOCKE",
+     "chaine": "Dejepis Inak",
+     "vues": "249 tis. zhliadnutí",
+     "date": "pred 7 rokmi",
+     "duree": "15:42",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_mBhPYPYBuXMMfPWSRC6JZOBAV6bf_dcjVoY-LR2lUzLFw=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 hodina na naučenie"
+    ]
+   },
+   "hr": {
+    "titre": [
+     "FRANCUSKA",
+     [
+      {
+       "t": "REVOLUCIJA",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "Sf5E6yU7TKU",
+     "titre": "FRANCUSKA REVOLUCIJA: UZROCI, TOK I POSLJEDICE | Louis XVI | Robespierre | Napoleon | Fabula Docet",
+     "chaine": "Fabula Docet",
+     "vues": "22 tis. pregleda",
+     "date": "prije 2 godine",
+     "duree": "20:34",
+     "avatar": "https://yt3.ggpht.com/Zu5ReGD5bjvubiq0V3j0bfFBwaZ-wrzmh6S6W75vzAdz1wnCGshBaFckgNpnepZIJW5qVBY3Gg=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 sat za učenje"
+    ]
+   },
+   "sv": {
+    "titre": [
+     "FRANSKA",
+     [
+      {
+       "t": "REVOLUTIONEN",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "eZW7YzlN0QY",
+     "titre": "Franska revolutionen förklarad | HISTORIA | Gymnasienivå",
+     "chaine": "UR Play",
+     "vues": "165 tn visningar",
+     "date": "för 6 år sedan",
+     "duree": "19:40",
+     "avatar": "https://yt3.ggpht.com/_XLikXNZ2zXkyB2RJthYaCdLaVBhixgZ5SnBACwWbjG1VK4ywQQT0mMkXrVT7cURsD6UXSMv=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 timme att lära sig"
+    ]
+   },
+   "lv": {
+    "titre": [
+     "FRANČU",
+     [
+      {
+       "t": "REVOLŪCIJA",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "Yab7vSNh0Xc",
+     "titre": "Lielā franču revolūcija",
+     "chaine": "Alise Avdejeva",
+     "vues": "697 skatījumi",
+     "date": "pirms 14 gadiem",
+     "duree": "9:01",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_l3KAXl57MTl5afHdF3yNwghIrwKruxEhbV32oJQV1kqXhh=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 stunda, lai iemācītos"
+    ]
+   },
+   "bg": {
+    "titre": [
+     "ФРЕНСКАТА",
+     [
+      {
+       "t": "РЕВОЛЮЦИЯ",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "VMptZhQ-5RA",
+     "titre": "Великата френска революция. Първа френска република",
+     "chaine": "Република 21",
+     "vues": "13 хил. показвания",
+     "date": "преди 4 години",
+     "duree": "21:57",
+     "avatar": "https://yt3.ggpht.com/GcgVl6TLcmsDwK81ffvFJ0njYAJbMwv-jPDaW9pDoMFvqRflZeaBKSpscKkdRDh6JVrsfgyn8A=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 час за учене"
+    ]
+   },
+   "fi": {
+    "titre": [
+     "RANSKAN",
+     [
+      {
+       "t": "VALLANKUMOUS",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "rkuBNx-5h_Y",
+     "titre": "Ranskan vallankumous 1789-1799",
+     "chaine": "Tuomo Parkki",
+     "vues": "32 t. katselukertaa",
+     "date": "10 vuotta sitten",
+     "duree": "5:35",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_lCoTGn074EOkNtHHVFZt6IQTibyiub5jdWO4pgZNMJAg=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 tunti opetteluun"
+    ]
+   },
+   "lt": {
+    "titre": [
+     "PRANCŪZIJOS",
+     [
+      {
+       "t": "REVOLIUCIJA",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "i8ft7-ZTZ3o",
+     "titre": "Didžioji Prancūzijos revoliucija - jos kilimo priežastys. Istorija trumpai 2021",
+     "chaine": "Istorija Trumpai",
+     "vues": "10 tūkst. peržiūrų",
+     "date": "prieš 5 metus",
+     "duree": "10:11",
+     "avatar": "https://yt3.ggpht.com/6ITGRvz_F3NvFZYxvOLkOYy9BROVtaCIP9ipiNgYaoxeIdjsEB4V-OVY_4S9E5ZyqAf12dfQ=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 val. mokymosi"
+    ]
+   }
+  },
+  {
+   "type": "etape",
+   "fr": {
+    "titre": [
+     "LA RÉVOLUTION",
+     [
+      {
+       "t": "INDUSTRIELLE",
+       "couleur": "#2f6fd0"
+      }
+     ]
+    ],
+    "video": {
+     "id": "l0lqBVbk6KY",
+     "titre": "LA RÉVOLUTION INDUSTRIELLE | Je révise avec toi | #08",
+     "chaine": "Je révise avec toi",
+     "vues": "347 k vues",
+     "date": "il y a 5 ans",
+     "duree": "7:17",
+     "avatar": "https://yt3.ggpht.com/XpqYywdk6FGKzFkXPohsmYyZJWVEn_iYZppj2x_PGW_9FTDVLLoQC1GrtbiRfNVeYiYt8ltpEQ=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min pour apprendre"
+    ]
+   },
+   "en": {
+    "titre": [
+     "THE INDUSTRIAL",
+     [
+      {
+       "t": "REVOLUTION",
+       "couleur": "#2f6fd0"
+      }
+     ]
+    ],
+    "video": {
+     "id": "xLhNP0qp38Q",
+     "titre": "The Industrial Revolution (18-19th Century)",
+     "chaine": "Simple History",
+     "vues": "3.6M views",
+     "date": "9 years ago",
+     "duree": "3:59",
+     "avatar": "https://yt3.ggpht.com/5Vk6YkJqs5VOfYnatFMfYsMilcfjeb-Df6Nqn-lE6hwbDb6oWbBHT_hqQ3LaANN936PlRtaeIzg=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min to learn"
+    ]
+   },
+   "de": {
+    "titre": [
+     "DIE INDUSTRIELLE",
+     [
+      {
+       "t": "REVOLUTION",
+       "couleur": "#2f6fd0"
+      }
+     ]
+    ],
+    "video": {
+     "id": "A0zbkT1IhWE",
+     "titre": "Erste Industrielle Revolution in England einfach erklärt - Ursachen, Erfindungen und Folgen erklärt!",
+     "chaine": "EinfachSchule",
+     "vues": "15.804 Aufrufe",
+     "date": "vor 3 Jahren",
+     "duree": "3:59",
+     "avatar": "https://yt3.ggpht.com/myrPRTEZJmJ8OkUQ363rAMkRM_3OBNo7dDlw32EGg5_meblSaEMyT8dVzR96TPDuWd4dMI_d=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 Min. zum Lernen"
+    ]
+   },
+   "it": {
+    "titre": [
+     "LA RIVOLUZIONE",
+     [
+      {
+       "t": "INDUSTRIALE",
+       "couleur": "#2f6fd0"
+      }
+     ]
+    ],
+    "video": {
+     "id": "S7k7Oi4M8zY",
+     "titre": "La Rivoluzione industriale",
+     "chaine": "vittorianis",
+     "vues": "220K visualizzazioni",
+     "date": "4 anni fa",
+     "duree": "5:52",
+     "avatar": "https://yt3.ggpht.com/opOE3Pv-w4VS1nsnTDwEEfRxro83s2G-S1TO9e67yx6suWKu3_qc7-kvLYlIovfcEq1sA-Vs9A=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min per imparare"
+    ]
+   },
+   "pt-BR": {
+    "titre": [
+     "A REVOLUÇÃO",
+     [
+      {
+       "t": "INDUSTRIAL",
+       "couleur": "#2f6fd0"
+      }
+     ]
+    ],
+    "video": {
+     "id": "t6nJNv-pNr8",
+     "titre": "Resumo de História: Revolução Industrial (Débora Aladim)",
+     "chaine": "Débora Aladim",
+     "vues": "3,2 mi visualizações",
+     "date": "há 11 anos",
+     "duree": "13:29",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_lFEtf74hQTl0uQmbVMrdocLyjP89VDf8t7L6UH963fYLMm=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min para aprender"
+    ]
+   },
+   "tr": {
+    "titre": [
+     "SANAYİ",
+     [
+      {
+       "t": "DEVRİMİ",
+       "couleur": "#2f6fd0"
+      }
+     ]
+    ],
+    "video": {
+     "id": "DMNtLguOz78",
+     "titre": "A'dan Z'ye Sanayi Devrimi | Adım Adım Modern Dünya",
+     "chaine": "Videolu Ansiklopedi",
+     "vues": "7,7 B görüntüleme",
+     "date": "2 yıl önce",
+     "duree": "7:26",
+     "avatar": "https://yt3.ggpht.com/WhRMXv5C6YRyPMgRcFp7cr4JmHuQ7r_CjDc_njw8nEDEgK9i4kR4_i4iZiC4JBk1y-6YL5o2=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 dakikada öğrenilir"
+    ]
+   },
+   "ro": {
+    "titre": [
+     "REVOLUȚIA",
+     [
+      {
+       "t": "INDUSTRIALĂ",
+       "couleur": "#2f6fd0"
+      }
+     ]
+    ],
+    "video": {
+     "id": "w9TXChckX3M",
+     "titre": "Istoria, Clasa a XI-a, Revoluția industrială",
+     "chaine": "Educație Online RO",
+     "vues": "17 K vizionări",
+     "date": "acum 6 ani",
+     "duree": "20:50",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_ncaYmy4vxqeuSoeuieJCUYtV0DOFyqDN0PYKvUn-QSdYw=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min de învățat"
+    ]
+   },
+   "cs": {
+    "titre": [
+     "PRŮMYSLOVÁ",
+     [
+      {
+       "t": "REVOLUCE",
+       "couleur": "#2f6fd0"
+      }
+     ]
+    ],
+    "video": {
+     "id": "ZZyXvJ1SkqY",
+     "titre": "Pavel Koutský: 81 Věk páry Dějiny udatného českého národa (2013)",
+     "chaine": "Pavel Koutský",
+     "vues": "271 tis. zhlédnutí",
+     "date": "před 13 lety",
+     "duree": "2:52",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_l6iRhzk_oE2AMtkUAst8GxzZqzIubgicZOV7xaOh-v_g=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min na naučení"
+    ]
+   },
+   "hu": {
+    "titre": [
+     "AZ IPARI",
+     [
+      {
+       "t": "FORRADALOM",
+       "couleur": "#2f6fd0"
+      }
+     ]
+    ],
+    "video": {
+     "id": "bhx7jok-Uco",
+     "titre": "Az ipari forradalom első hulláma (Középszint)",
+     "chaine": "Érthető történelem",
+     "vues": "16 E megtekintés",
+     "date": "3 évvel ezelőtt",
+     "duree": "10:49",
+     "avatar": "https://yt3.ggpht.com/xxY-4-1qn-D04CJ8huxMQ6le4ows1NAnOCJkbiPAnnuUm3NM9iCKGnxa9l_AXcSb6WsowecdRQ=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 perc a tanuláshoz"
+    ]
+   },
+   "el": {
+    "titre": [
+     "Η ΒΙΟΜΗΧΑΝΙΚΗ",
+     [
+      {
+       "t": "ΕΠΑΝΑΣΤΑΣΗ",
+       "couleur": "#2f6fd0"
+      }
+     ]
+    ],
+    "video": {
+     "id": "FnhpqrinuW0",
+     "titre": "Βιομηχανική Επανάσταση",
+     "chaine": "Φίλιππος Δελής",
+     "vues": "30 χιλ. προβολές",
+     "date": "πριν από 10 έτη",
+     "duree": "8:57",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_lcwBFjs7qYJo0L5d_j5WHxPfrQTd_uJDDe2-3IpJnWhmY=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 λεπτά για να μάθεις"
+    ]
+   },
+   "sr": {
+    "titre": [
+     "INDUSTRIJSKA",
+     [
+      {
+       "t": "REVOLUCIJA",
+       "couleur": "#2f6fd0"
+      }
+     ]
+    ],
+    "video": {
+     "id": "F5Z5ls_m6fE",
+     "titre": "Prva industrijska revolucija",
+     "chaine": "Vera Isailovic",
+     "vues": "14 hilj. pregleda",
+     "date": "pre 6 godina",
+     "duree": "9:30",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_nt5HI6Kn9ETCZN2Z3CdjbWepybyHm4GvRDwZLsHHRiZy8=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min za učenje"
+    ]
+   },
+   "es": {
+    "titre": [
+     "LA REVOLUCIÓN",
+     [
+      {
+       "t": "INDUSTRIAL",
+       "couleur": "#2f6fd0"
+      }
+     ]
+    ],
+    "video": {
+     "id": "3LQAnFEADl4",
+     "titre": "La Revolución Industrial en 7 minutos",
+     "chaine": "Academia Play",
+     "vues": "6,3 M de visualizaciones",
+     "date": "hace 7 años",
+     "duree": "8:18",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_k2bPSMlnDgdsm4BALq7trCbWOdnf7bvBLEKjHO1KRwuj4=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min para aprender"
+    ]
+   },
+   "es-419": {
+    "titre": [
+     "LA REVOLUCIÓN",
+     [
+      {
+       "t": "INDUSTRIAL",
+       "couleur": "#2f6fd0"
+      }
+     ]
+    ],
+    "video": {
+     "id": "4bX_IOsUCks",
+     "titre": "✅ La REVOLUCIÓN INDUSTRIAL explicada en 15 minutos | Resumen fácil y divertido",
+     "chaine": "Memorias de Tiburón",
+     "vues": "477 k vistas",
+     "date": "hace 3 años",
+     "duree": "14:40",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_mtS6T3-Z5FFRIGOq7Ttqx91YpBqeseUqpIUz7jRT2AsA=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min para aprender"
+    ]
+   },
+   "pl": {
+    "titre": [
+     "REWOLUCJA",
+     [
+      {
+       "t": "PRZEMYSŁOWA",
+       "couleur": "#2f6fd0"
+      }
+     ]
+    ],
+    "video": {
+     "id": "CIyjgX257O0",
+     "titre": "Klasa 7- Rewolucja przemysłowa. Co dzięki niej się zmieniło? NOTATKA NA KOŃCU!",
+     "chaine": "Marcin Włoch",
+     "vues": "12 tys. wyświetleń",
+     "date": "3 miesiące temu",
+     "duree": "10:50",
+     "avatar": "https://yt3.ggpht.com/I66aqpaVpejiULZPHmpHFBGXZJaH5x6-jJqdo0HUL90xdZiy7Ot5qKSFPXO2Z7vxWPafqwRnhW8=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min nauki"
+    ]
+   },
+   "sk": {
+    "titre": [
+     "PRIEMYSELNÁ",
+     [
+      {
+       "t": "REVOLÚCIA",
+       "couleur": "#2f6fd0"
+      }
+     ]
+    ],
+    "video": {
+     "id": "kQL-bnUMeHU",
+     "titre": "Priemyselná revolúcia (Ľudmila Lenárd Pavluliková)",
+     "chaine": "Nadácia ESK",
+     "vues": "5,5 tis. zhliadnutí",
+     "date": "pred 4 rokmi",
+     "duree": "6:33",
+     "avatar": "https://yt3.ggpht.com/3ZVLI9VGPvzu8iWc4ZwkGylzKzghiNheNJKnVPrFLro8970r8EBP0IOLjijlVb26Oe1w_lKD=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min na naučenie"
+    ]
+   },
+   "hr": {
+    "titre": [
+     "INDUSTRIJSKA",
+     [
+      {
+       "t": "REVOLUCIJA",
+       "couleur": "#2f6fd0"
+      }
+     ]
+    ],
+    "video": {
+     "id": "hijVBjvGJkE",
+     "titre": "Prva industrijska revolucija",
+     "chaine": "fspotnet",
+     "vues": "28 tis. pregleda",
+     "date": "prije 16 godina",
+     "duree": "10:59",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_noWhan45Hy9B3bcCa151d4FSK8_5Z5HpIsQVrTspZMcg=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min za učenje"
+    ]
+   },
+   "sv": {
+    "titre": [
+     "INDUSTRIELLA",
+     [
+      {
+       "t": "REVOLUTIONEN",
+       "couleur": "#2f6fd0"
+      }
+     ]
+    ],
+    "video": {
+     "id": "Tox1k0_CxYE",
+     "titre": "Industriella revolutionen | Plugga historia",
+     "chaine": "Orka plugga",
+     "vues": "18 tn visningar",
+     "date": "för 1 år sedan",
+     "duree": "13:39",
+     "avatar": "https://yt3.ggpht.com/eFeJvCPtTbru08tvAYBziM02blJMxcSn5mjfaNDo-I-iR1B3_xFdm9FOhelCi2-z2g0W4Gq98A=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min att lära sig"
+    ]
+   },
+   "lv": {
+    "titre": [
+     "INDUSTRIĀLĀ",
+     [
+      {
+       "t": "REVOLŪCIJA",
+       "couleur": "#2f6fd0"
+      }
+     ]
+    ],
+    "video": {
+     "id": "8Fvb9K-L5Sc",
+     "titre": "Industriālā revolūcija. 8. klase",
+     "chaine": "Eduards Skesteris",
+     "vues": "249 skatījumi",
+     "date": "pirms 12 gadiem",
+     "duree": "2:33",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_knwGWW5iEnhIASufB_zDq_DhKX4Rsp6U96SYMyZoU=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min, lai iemācītos"
+    ]
+   },
+   "bg": {
+    "titre": [
+     "ИНДУСТРИАЛНАТА",
+     [
+      {
+       "t": "РЕВОЛЮЦИЯ",
+       "couleur": "#2f6fd0"
+      }
+     ]
+    ],
+    "video": {
+     "id": "4B-fo7tDT54",
+     "titre": "Индустриалната революция - Натан Розенберг и Л.Е. Бърдзел - Идеи накратко",
+     "chaine": "Социални Познания",
+     "vues": "431 показвания",
+     "date": "преди 3 години",
+     "duree": "20:29",
+     "avatar": "https://yt3.ggpht.com/VuC1a9nniVtYZlPMKs3V0maUVUvHo9PknnUFEUYhH2XBC8e2NsddLM72qgpWqSz5TXltTeHBQ64=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 мин за учене"
+    ]
+   },
+   "fi": {
+    "titre": [
+     "TEOLLINEN",
+     [
+      {
+       "t": "VALLANKUMOUS",
+       "couleur": "#2f6fd0"
+      }
+     ]
+    ],
+    "video": {
+     "id": "gi2IVsBwbqU",
+     "titre": "TEOLLINEN VALLANKUMOUS",
+     "chaine": "InfoPankki",
+     "vues": "8,1 t. katselukertaa",
+     "date": "2 vuotta sitten",
+     "duree": "11:18",
+     "avatar": "https://yt3.ggpht.com/3vqqwDF7nBeqsfwq7ect8fH6-AjRIAQDpAWq__eKz_R1xa9YZPMs636_K0cWu614WhzYwiYa=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min opetteluun"
+    ]
+   },
+   "lt": {
+    "titre": [
+     "PRAMONĖS",
+     [
+      {
+       "t": "PERVERSMAS",
+       "couleur": "#2f6fd0"
+      }
+     ]
+    ],
+    "video": {
+     "id": "5QNO01tThog",
+     "titre": "Pramonės perversmas",
+     "chaine": "Rutos Istorikai",
+     "vues": "15 tūkst. peržiūrų",
+     "date": "prieš 6 metus",
+     "duree": "5:09",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_k3uhJNpJ5_GC5-GzcONkMAMuIZEsCf_kEx0WDdjImqU0U=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min mokymosi"
+    ]
+   }
+  },
+  {
+   "type": "etape",
+   "fr": {
+    "titre": [
+     "LA PREMIÈRE",
+     [
+      {
+       "t": "GUERRE MONDIALE",
+       "couleur": "#3d8b5a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "NLmIU2qRAoU",
+     "titre": "La Première Guerre mondiale en 5 minutes",
+     "chaine": "L'Histoire en 5 minutes",
+     "vues": "1 M de vues",
+     "date": "il y a 4 ans",
+     "duree": "5:02",
+     "avatar": "https://yt3.ggpht.com/VrpobmcLJ7_znKduyD9nePq_w14dx2nTKeb1IF4I37T2PbMSpuG7C6pN6aeuK-fRIUgB2dBs=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 heure pour apprendre"
+    ]
+   },
+   "en": {
+    "titre": [
+     "WORLD",
+     [
+      {
+       "t": "WAR I",
+       "couleur": "#3d8b5a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "dHSQAEam2yc",
+     "titre": "WW1 - Oversimplified (Part 1)",
+     "chaine": "OverSimplified",
+     "vues": "58M views",
+     "date": "10 years ago",
+     "duree": "6:24",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_nbHJmmJigQKWgdRGLBfVXYqRAsc1QMp3SfVEAwjMp9o-o=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 hour to learn"
+    ]
+   },
+   "de": {
+    "titre": [
+     "DER ERSTE",
+     [
+      {
+       "t": "WELTKRIEG",
+       "couleur": "#3d8b5a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "cZEi3335Qrk",
+     "titre": "Erster Weltkrieg einfach erklärt: Ursachen, Verlauf & Folgen (1914–1918)",
+     "chaine": "explain it simple - Erklärvideos",
+     "vues": "65.238 Aufrufe",
+     "date": "vor 3 Jahren",
+     "duree": "2:13",
+     "avatar": "https://yt3.ggpht.com/kyZWNtKa474w68KvmevwSY8Euxz0E-0SaTjZz0l4B-G_7YI0o0P4Ia2c-SLUeWaYs6mMeuQrgL8=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 Stunde zum Lernen"
+    ]
+   },
+   "it": {
+    "titre": [
+     "LA PRIMA",
+     [
+      {
+       "t": "GUERRA MONDIALE",
+       "couleur": "#3d8b5a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "gshflcXVMHk",
+     "titre": "LA PRIMA GUERRA MONDIALE in meno di 10 MINUTI per la MATURITÀ",
+     "chaine": "maturansia",
+     "vues": "150K visualizzazioni",
+     "date": "1 anno fa",
+     "duree": "7:51",
+     "avatar": "https://yt3.ggpht.com/7m5JVIldqXLS5W-N0kdxSm4jRCCyzlkT1TbAjx7Fvkqm2NpIyTs5u2l8CrHw7aTnehsb4jlTJB4=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 ora per imparare"
+    ]
+   },
+   "pt-BR": {
+    "titre": [
+     "A PRIMEIRA",
+     [
+      {
+       "t": "GUERRA MUNDIAL",
+       "couleur": "#3d8b5a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "6P89N-WrnLk",
+     "titre": "PRIMEIRA GUERRA MUNDIAL: RESUMO | HISTÓRIA | QUER QUE DESENHE?",
+     "chaine": "Descomplica",
+     "vues": "3,9 mi visualizações",
+     "date": "há 9 anos",
+     "duree": "5:52",
+     "avatar": "https://yt3.ggpht.com/ZiSCzk3KAyRy158X7YJ_woIdyPP8LVPf2OT-C67dQeP57T1t6usdNuj8lOKCuscjrS_yPVtiKw=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 hora para aprender"
+    ]
+   },
+   "tr": {
+    "titre": [
+     "BİRİNCİ",
+     [
+      {
+       "t": "DÜNYA SAVAŞI",
+       "couleur": "#3d8b5a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "rqE7llEveW0",
+     "titre": "I. Dünya Savaşı - Haritalı Hızlı Anlatım - Tek Part",
+     "chaine": "Yusuf Kayaalp",
+     "vues": "8,4 Mn görüntüleme",
+     "date": "6 yıl önce",
+     "duree": "12:09",
+     "avatar": "https://yt3.ggpht.com/rS1640yCJcH3xQO1C4lKKmTpOJOBN0aUgV9KEBH5AjyIqdh1_r717yJpuES2382njWae-8t1HQ=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 saatte öğrenilir"
+    ]
+   },
+   "ro": {
+    "titre": [
+     "PRIMUL",
+     [
+      {
+       "t": "RĂZBOI MONDIAL",
+       "couleur": "#3d8b5a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "eQ8I97boRpk",
+     "titre": "Primul Razboi Mondial In Putin Peste 9 Minute",
+     "chaine": "Atentie, Cad Mere!",
+     "vues": "412 K vizionări",
+     "date": "acum 5 ani",
+     "duree": "1:09:21",
+     "avatar": "https://yt3.ggpht.com/zoJ6u47CNZ3h2AoxeNviBtZGxgODDMxkyVr59bLn_GFCGyuCMFKgkQmrpbbPdSCiudWUXmFhnw=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 oră de învățat"
+    ]
+   },
+   "cs": {
+    "titre": [
+     "PRVNÍ",
+     [
+      {
+       "t": "SVĚTOVÁ VÁLKA",
+       "couleur": "#3d8b5a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "yK-AaNX1gmI",
+     "titre": "CELÁ PRVNÍ SVĚTOVÁ VÁLKA VE 12 MINUTÁCH | StAlek",
+     "chaine": "StAlek",
+     "vues": "92 tis. zhlédnutí",
+     "date": "před 2 lety",
+     "duree": "12:20",
+     "avatar": "https://yt3.ggpht.com/HgeRAdOSU8gDjOdvRgdqp4pRUmBNLd8PWRiSM2F85kOXpx6oEXAk1jt0kADpd9Sd719w3Km5=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 hodina na naučení"
+    ]
+   },
+   "hu": {
+    "titre": [
+     "AZ ELSŐ",
+     [
+      {
+       "t": "VILÁGHÁBORÚ",
+       "couleur": "#3d8b5a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "MBP7Glr9I6w",
+     "titre": "Az első világháború \"röviden\"",
+     "chaine": "Történelem Kisokos",
+     "vues": "170 E megtekintés",
+     "date": "4 évvel ezelőtt",
+     "duree": "18:23",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_kkEP7xavajaN4bqvWXuoS-NQCH7o0jqyam9opJbTY_-A=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 óra a tanuláshoz"
+    ]
+   },
+   "el": {
+    "titre": [
+     "Ο ΠΡΩΤΟΣ",
+     [
+      {
+       "t": "ΠΑΓΚΟΣΜΙΟΣ ΠΟΛΕΜΟΣ",
+       "couleur": "#3d8b5a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "5RdcyGa2QTY",
+     "titre": "Ο Α' Παγκόσμιος πόλεμος σε 9 λεπτά",
+     "chaine": "Young HistorianGr",
+     "vues": "830 χιλ. προβολές",
+     "date": "πριν από 3 έτη",
+     "duree": "9:31",
+     "avatar": "https://yt3.ggpht.com/FjcSzjn1xMVmWeyKJiyytAus9c9EKIX9dI7pWMQcB0C3XibasjsE0fIaKBgYJS6hKNfFuseocQ=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 ώρα για να μάθεις"
+    ]
+   },
+   "sr": {
+    "titre": [
+     "PRVI",
+     [
+      {
+       "t": "SVETSKI RAT",
+       "couleur": "#3d8b5a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "mKO7Y_SOhLA",
+     "titre": "Prvi Svetski Rat u 5 minuta",
+     "chaine": "Vremeplov",
+     "vues": "2,6 hilj. pregleda",
+     "date": "pre 1 godine",
+     "duree": "5:07",
+     "avatar": "https://yt3.ggpht.com/1ckVqyS5u92AwHhGFoIbKVycXNK7loDS_Bt3D4nGxJDSfc-lueocoFcdKusng_kLWGi1Aiz18A=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 sat za učenje"
+    ]
+   },
+   "es": {
+    "titre": [
+     "LA PRIMERA",
+     [
+      {
+       "t": "GUERRA MUNDIAL",
+       "couleur": "#3d8b5a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "-neIcpk4ass",
+     "titre": "La Primera Guerra Mundial en 10 minutos! (1914-1918)",
+     "chaine": "HistoriaEn10'",
+     "vues": "2,4 M de visualizaciones",
+     "date": "hace 6 años",
+     "duree": "10:50",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_kHkFFcbe0ig7bYP0hmYevDuUuGxcujXsyo2mhHlOPLkPY=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 hora para aprender"
+    ]
+   },
+   "es-419": {
+    "titre": [
+     "LA PRIMERA",
+     [
+      {
+       "t": "GUERRA MUNDIAL",
+       "couleur": "#3d8b5a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "wc549QxhV3M",
+     "titre": "Toda la Primera Guerra Mundial Explicada",
+     "chaine": "Te lo Pinto",
+     "vues": "409 k vistas",
+     "date": "hace 1 mes",
+     "duree": "42:40",
+     "avatar": "https://yt3.ggpht.com/S8apx4JLuAVUIByyJq2W3BI5fymhU8i4wCeo2NQ_HQ5_0paw82hHNGW1H85gzSghxrv8hWfM=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 hora para aprender"
+    ]
+   },
+   "pl": {
+    "titre": [
+     "I WOJNA",
+     [
+      {
+       "t": "ŚWIATOWA",
+       "couleur": "#3d8b5a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "YYysDvVxyRs",
+     "titre": "I WOJNA ŚWIATOWA | Przyczyny wybuchu wojny [Co za historia odc.30]",
+     "chaine": "CoZaHistoria",
+     "vues": "128 tys. wyświetleń",
+     "date": "4 lata temu",
+     "duree": "11:15",
+     "avatar": "https://yt3.ggpht.com/7rIUny3PdBRVg19U2KDmwcKv63TEG0h-Dz0Uu4alZKksDr6H_tGj4qRFvKdZiR8Jha_R8nshtYE=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 godzina nauki"
+    ]
+   },
+   "sk": {
+    "titre": [
+     "PRVÁ",
+     [
+      {
+       "t": "SVETOVÁ VOJNA",
+       "couleur": "#3d8b5a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "aLGleP4oGrA",
+     "titre": "Prvá svetová vojna – Čo viedlo k vojne? 1. časť",
+     "chaine": "Späť do Dejín",
+     "vues": "13 tis. zhliadnutí",
+     "date": "pred 3 rokmi",
+     "duree": "8:38",
+     "avatar": "https://yt3.ggpht.com/igcMfNsc_RF58rR288s1OWZBuZVebRFEZB0uftV2jjqDFe6Ms4t824tKIFCY23rzPZoGNto9TRw=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 hodina na naučenie"
+    ]
+   },
+   "hr": {
+    "titre": [
+     "PRVI",
+     [
+      {
+       "t": "SVJETSKI RAT",
+       "couleur": "#3d8b5a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "yVu2b6pZBe8",
+     "titre": "Početak Prvog svjetskog rata | KRATKA POVIJEST",
+     "chaine": "Kratka Povijest",
+     "vues": "6 tis. pregleda",
+     "date": "prije 3 godine",
+     "duree": "36:21",
+     "avatar": "https://yt3.ggpht.com/6VYIQ_lFyLyW-NhFU8p5WAT3JwlBlNagYujSX1hK0bksC2OV74rIvNsrGRoyfYzVrqvsiONa=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 sat za učenje"
+    ]
+   },
+   "sv": {
+    "titre": [
+     "FÖRSTA",
+     [
+      {
+       "t": "VÄRLDSKRIGET",
+       "couleur": "#3d8b5a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "O8gHhhMbPWE",
+     "titre": "Vad är grejen med första världskriget?",
+     "chaine": "Mattias Axelsson",
+     "vues": "322 tn visningar",
+     "date": "för 12 år sedan",
+     "duree": "13:58",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_l1DtVpe7LlZoLFwq_mq7E8qT0tfWpwR3w85N3V4auyTA=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 timme att lära sig"
+    ]
+   },
+   "lv": {
+    "titre": [
+     "PIRMAIS",
+     [
+      {
+       "t": "PASAULES KARŠ",
+       "couleur": "#3d8b5a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "kzBJWdusQzU",
+     "titre": "Pirmā pasaules kara sākums: 1914.-1915. gads Eiropā un Latvijā",
+     "chaine": "Vēsturnīca",
+     "vues": "23 tūkst. skatījumu",
+     "date": "pirms 6 gadiem",
+     "duree": "14:02",
+     "avatar": "https://yt3.ggpht.com/rbR0FzNnPLdlGNNqAHHtw5RF38AQh5pgOVv9t7tN5bMEcWDWjpcjTnpU02pzFtoPwklIioK5-g=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 stunda, lai iemācītos"
+    ]
+   },
+   "bg": {
+    "titre": [
+     "ПЪРВАТА",
+     [
+      {
+       "t": "СВЕТОВНА ВОЙНА",
+       "couleur": "#3d8b5a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "6mQmDVqOsm0",
+     "titre": "Първата световна война и България",
+     "chaine": "Музей за история на София Sofia History Museum",
+     "vues": "23 хил. показвания",
+     "date": "преди 7 години",
+     "duree": "13:54",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_m5faL9VCFzWa2lgC7tmE4ytr2CSShRzBfWpSbIW4M9bA=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 час за учене"
+    ]
+   },
+   "fi": {
+    "titre": [
+     "ENSIMMÄINEN",
+     [
+      {
+       "t": "MAAILMANSOTA",
+       "couleur": "#3d8b5a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "flP-HJe_WYg",
+     "titre": "Ensimmäisen maailmansodan sotapahtumat",
+     "chaine": "Jussi Kämäräinen",
+     "vues": "8,4 t. katselukertaa",
+     "date": "7 vuotta sitten",
+     "duree": "9:07",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_m26SVPDdS-eOdB-NrIxEri4eS5ruirHWH6L0OhiMNX7Q=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 tunti opetteluun"
+    ]
+   },
+   "lt": {
+    "titre": [
+     "PIRMASIS",
+     [
+      {
+       "t": "PASAULINIS KARAS",
+       "couleur": "#3d8b5a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "KdiHlIcpeuY",
+     "titre": "Pirmasis pasaulinis karas.",
+     "chaine": "Istorijos pamokos su Laura",
+     "vues": "20 tūkst. peržiūrų",
+     "date": "prieš 3 metus",
+     "duree": "17:40",
+     "avatar": "https://yt3.ggpht.com/siUxSuhhS2zQYRTTBFaq7akxJspiq7llXSpzY3JAp8MzPPeVk4YzzyTZKPgU_rg4v3FPbjVD-xc=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 val. mokymosi"
+    ]
+   }
+  },
+  {
+   "type": "etape",
+   "app": "sophia",
+   "fr": {
+    "titre": [
+     "VOIR",
+     [
+      {
+       "t": "PLUS LOIN",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "ce que j'ouvre",
+      "au lieu de scroller."
+     ]
+    },
+    "sous": [
+     "5 min par jour"
+    ]
+   },
+   "en": {
+    "titre": [
+     "SEE",
+     [
+      {
+       "t": "THE BIG PICTURE",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "what I open",
+      "instead of scrolling."
+     ]
+    },
+    "sous": [
+     "5 min a day"
+    ]
+   },
+   "de": {
+    "titre": [
+     "WEITER",
+     [
+      {
+       "t": "DENKEN",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "was ich öffne,",
+      "statt zu scrollen."
+     ]
+    },
+    "sous": [
+     "5 Min. am Tag"
+    ]
+   },
+   "it": {
+    "titre": [
+     "VEDERE",
+     [
+      {
+       "t": "PIÙ LONTANO",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "quello che apro",
+      "invece di scrollare."
+     ]
+    },
+    "sous": [
+     "5 min al giorno"
+    ]
+   },
+   "pt-BR": {
+    "titre": [
+     "ENXERGAR",
+     [
+      {
+       "t": "MAIS LONGE",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "o que eu abro",
+      "em vez de rolar o feed."
+     ]
+    },
+    "sous": [
+     "5 min por dia"
+    ]
+   },
+   "tr": {
+    "titre": [
+     "DAHA UZAĞI",
+     [
+      {
+       "t": "GÖR",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "kaydırmak yerine",
+      "açtığım şey."
+     ]
+    },
+    "sous": [
+     "günde 5 dk"
+    ]
+   },
+   "ro": {
+    "titre": [
+     "SĂ VEZI",
+     [
+      {
+       "t": "MAI DEPARTE",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "ce deschid",
+      "în loc să dau scroll."
+     ]
+    },
+    "sous": [
+     "5 min pe zi"
+    ]
+   },
+   "cs": {
+    "titre": [
+     "VIDĚT",
+     [
+      {
+       "t": "DÁL",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "co otevírám",
+      "místo scrollování."
+     ]
+    },
+    "sous": [
+     "5 min denně"
+    ]
+   },
+   "hu": {
+    "titre": [
+     "LÁSS",
+     [
+      {
+       "t": "TOVÁBB",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "ezt nyitom meg",
+      "görgetés helyett."
+     ]
+    },
+    "sous": [
+     "napi 5 perc"
+    ]
+   },
+   "el": {
+    "titre": [
+     "ΔΕΣ",
+     [
+      {
+       "t": "ΠΙΟ ΜΑΚΡΙΑ",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "αυτό ανοίγω",
+      "αντί να σκρολάρω."
+     ]
+    },
+    "sous": [
+     "5 λεπτά τη μέρα"
+    ]
+   },
+   "sr": {
+    "titre": [
+     "VIDETI",
+     [
+      {
+       "t": "DALJE",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "ovo otvaram",
+      "umesto skrolovanja."
+     ]
+    },
+    "sous": [
+     "5 min dnevno"
+    ]
+   },
+   "es": {
+    "titre": [
+     "VER",
+     [
+      {
+       "t": "MÁS LEJOS",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "lo que abro",
+      "en vez de hacer scroll."
+     ]
+    },
+    "sous": [
+     "5 min al día"
+    ]
+   },
+   "es-419": {
+    "titre": [
+     "VER",
+     [
+      {
+       "t": "MÁS ALLÁ",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "lo que abro",
+      "en lugar de hacer scroll."
+     ]
+    },
+    "sous": [
+     "5 min al día"
+    ]
+   },
+   "pl": {
+    "titre": [
+     "WIDZIEĆ",
+     [
+      {
+       "t": "DALEJ",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "to otwieram",
+      "zamiast scrollować."
+     ]
+    },
+    "sous": [
+     "5 min dziennie"
+    ]
+   },
+   "sk": {
+    "titre": [
+     "VIDIEŤ",
+     [
+      {
+       "t": "ĎALEJ",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "toto otváram",
+      "namiesto scrollovania."
+     ]
+    },
+    "sous": [
+     "5 min denne"
+    ]
+   },
+   "hr": {
+    "titre": [
+     "VIDJETI",
+     [
+      {
+       "t": "DALJE",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "ovo otvaram",
+      "umjesto skrolanja."
+     ]
+    },
+    "sous": [
+     "5 min dnevno"
+    ]
+   },
+   "sv": {
+    "titre": [
+     "SE",
+     [
+      {
+       "t": "LÄNGRE",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "det jag öppnar",
+      "i stället för att scrolla."
+     ]
+    },
+    "sous": [
+     "5 min om dagen"
+    ]
+   },
+   "lv": {
+    "titre": [
+     "REDZĒT",
+     [
+      {
+       "t": "TĀLĀK",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "to es atveru",
+      "ritināšanas vietā."
+     ]
+    },
+    "sous": [
+     "5 min dienā"
+    ]
+   },
+   "bg": {
+    "titre": [
+     "ВИЖ",
+     [
+      {
+       "t": "ПО-ДАЛЕЧ",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "това отварям",
+      "вместо да скролвам."
+     ]
+    },
+    "sous": [
+     "5 мин на ден"
+    ]
+   },
+   "fi": {
+    "titre": [
+     "NÄE",
+     [
+      {
+       "t": "PIDEMMÄLLE",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "tämän avaan",
+      "selaamisen sijaan."
+     ]
+    },
+    "sous": [
+     "5 min päivässä"
+    ]
+   },
+   "lt": {
+    "titre": [
+     "MATYK",
+     [
+      {
+       "t": "TOLIAU",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "tai atidarau",
+      "vietoj begalinio naršymo."
+     ]
+    },
+    "sous": [
+     "5 min per dieną"
+    ]
+   }
+  },
+  {
+   "type": "etape",
+   "fr": {
+    "titre": [
+     "LES GRANDES",
+     [
+      {
+       "t": "DÉCOUVERTES",
+       "couleur": "#d0a239"
+      }
+     ]
+    ],
+    "video": {
+     "id": "KA73hilfm9k",
+     "titre": "La Renaissance - 10 Les grands explorateurs",
+     "chaine": "Yannick Rub",
+     "vues": "60 k vues",
+     "date": "il y a 5 ans",
+     "duree": "8:19",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_lQNbmBK-ee_97_1T9GLUsUgzKwgCZ2Lbq2Cn580_kRFQ=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min pour apprendre"
+    ]
+   },
+   "en": {
+    "titre": [
+     "THE AGE OF",
+     [
+      {
+       "t": "EXPLORATION",
+       "couleur": "#d0a239"
+      }
+     ]
+    ],
+    "video": {
+     "id": "wOclF9eP5uM",
+     "titre": "The Age of Exploration: Crash Course European History #4",
+     "chaine": "CrashCourse",
+     "vues": "2.8M views",
+     "date": "7 years ago",
+     "duree": "15:40",
+     "avatar": "https://yt3.ggpht.com/E454zI2spNFZsN_wgJPTHjMsqs1fFqb_qp4PYanWuyaXQJp98wKEV1kIQYlR57epaweO5P8v=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min to learn"
+    ]
+   },
+   "de": {
+    "titre": [
+     "DAS ZEITALTER DER",
+     [
+      {
+       "t": "ENTDECKUNGEN",
+       "couleur": "#d0a239"
+      }
+     ]
+    ],
+    "video": {
+     "id": "6GpZkNK_lH0",
+     "titre": "Das Zeitalter der Entdeckungen | EINFACH ERKLÄRT",
+     "chaine": "StudioEinfach - Wissen, das Klick macht!",
+     "vues": "1366 Aufrufe",
+     "date": "vor 1 Jahr",
+     "duree": "6:59",
+     "avatar": "https://yt3.ggpht.com/a3VafmDug7bcq9mX1-_3eubiMwIapHO07p966fMgwrfqpnofjm1no13vNwaoX728QQB3yf8Q=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 Min. zum Lernen"
+    ]
+   },
+   "it": {
+    "titre": [
+     "LE GRANDI",
+     [
+      {
+       "t": "SCOPERTE",
+       "couleur": "#d0a239"
+      }
+     ]
+    ],
+    "video": {
+     "id": "0VTeRTJTbRw",
+     "titre": "Le grandi scoperte geografiche",
+     "chaine": "YouTubo Anche Io",
+     "vues": "143K visualizzazioni",
+     "date": "8 anni fa",
+     "duree": "9:54",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_lcgQNQdAvcEjWBIq29SiI5-AsCwy4Va5om6s1BotNDJ7g=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min per imparare"
+    ]
+   },
+   "pt-BR": {
+    "titre": [
+     "AS GRANDES",
+     [
+      {
+       "t": "NAVEGAÇÕES",
+       "couleur": "#d0a239"
+      }
+     ]
+    ],
+    "video": {
+     "id": "Xay4R-cB7OA",
+     "titre": "EXPANSÃO MARÍTIMA: As Grandes Navegações Que Mudaram o Mundo!",
+     "chaine": "Toda Matéria",
+     "vues": "672 mil visualizações",
+     "date": "há 2 anos",
+     "duree": "6:12",
+     "avatar": "https://yt3.ggpht.com/HzNmGq7dz8hluGyGAmMijcUKc_sp-9cynIvm9U41wDVqDmfREuHWjyuphcyajKWkrTfMTvZBgg=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min para aprender"
+    ]
+   },
+   "tr": {
+    "titre": [
+     "COĞRAFİ",
+     [
+      {
+       "t": "KEŞİFLER",
+       "couleur": "#d0a239"
+      }
+     ]
+    ],
+    "video": {
+     "id": "kIegAFVK12w",
+     "titre": "Coğrafi Keşifler - Öğretici Animasyonlu Anlatım",
+     "chaine": "Sosyal Bilimler",
+     "vues": "2,8 B görüntüleme",
+     "date": "1 yıl önce",
+     "duree": "11:40",
+     "avatar": "https://yt3.ggpht.com/ETpGtZh8eU_vFdz8xvLjfvPnyP-MM2S5EzQnACg622rDmxmsjl-JZAgGGQVmY1yXrXPwY3UH=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 dakikada öğrenilir"
+    ]
+   },
+   "ro": {
+    "titre": [
+     "MARILE",
+     [
+      {
+       "t": "DESCOPERIRI",
+       "couleur": "#d0a239"
+      }
+     ]
+    ],
+    "video": {
+     "id": "lP6Itp-RrPw",
+     "titre": "Marile descoperiri geografice",
+     "chaine": "Prof. Mirela Roşioru",
+     "vues": "46 K vizionări",
+     "date": "acum 6 ani",
+     "duree": "8:24",
+     "avatar": "https://yt3.ggpht.com/z_nhtQGyynkpz5eMECu0Vc0ZZ4ap5Q8AMrwhE7B6l0HQHcwglhmC92Dbz1XCMy8GR4b7WlQxXQg=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min de învățat"
+    ]
+   },
+   "cs": {
+    "titre": [
+     "ZÁMOŘSKÉ",
+     [
+      {
+       "t": "OBJEVY",
+       "couleur": "#d0a239"
+      }
+     ]
+    ],
+    "video": {
+     "id": "vYvcA1f8aWw",
+     "titre": "Dějepis - 7. třída - Zámořské objevy",
+     "chaine": "Základní škola Osmec",
+     "vues": "5,9 tis. zhlédnutí",
+     "date": "před 6 lety",
+     "duree": "1:48",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_lLnKjCTmfqXcLO2cfHNOq-TziSXFC-ETNhuiQSO7Gljvs=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min na naučení"
+    ]
+   },
+   "hu": {
+    "titre": [
+     "A NAGY FÖLDRAJZI",
+     [
+      {
+       "t": "FELFEDEZÉSEK",
+       "couleur": "#d0a239"
+      }
+     ]
+    ],
+    "video": {
+     "id": "1SvJlKAcDng",
+     "titre": "A nagy földrajzi felfedezések - Gyorstalpaló",
+     "chaine": "Időutazó",
+     "vues": "78 E megtekintés",
+     "date": "5 évvel ezelőtt",
+     "duree": "2:59",
+     "avatar": "https://yt3.ggpht.com/lrqp1v65SXxMW2Iu3G_Es-3AUvYw3lNBU54hULf9l12fz_PXOnofbb5qg5_GfjbCl3DFfMOiIDA=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 perc a tanuláshoz"
+    ]
+   },
+   "el": {
+    "titre": [
+     "ΟΙ ΓΕΩΓΡΑΦΙΚΕΣ",
+     [
+      {
+       "t": "ΑΝΑΚΑΛΥΨΕΙΣ",
+       "couleur": "#d0a239"
+      }
+     ]
+    ],
+    "video": {
+     "id": "ql6vB7Zjb18",
+     "titre": "1492: Ο Χριστόφορος Κολόμβος και η \"Ανακάλυψη\" της Αμερικής",
+     "chaine": "Geografikoi",
+     "vues": "36 χιλ. προβολές",
+     "date": "πριν από 6 έτη",
+     "duree": "7:10",
+     "avatar": "https://yt3.ggpht.com/gepy2RRrObKKdWelRIqa_5X3YlOB4FzaxzNH4Li_6tGYZLxhtsg4C3Q_07RJzrfEVNDqfUyJLg=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 λεπτά για να μάθεις"
+    ]
+   },
+   "sr": {
+    "titre": [
+     "VELIKA GEOGRAFSKA",
+     [
+      {
+       "t": "OTKRIĆA",
+       "couleur": "#d0a239"
+      }
+     ]
+    ],
+    "video": {
+     "id": "QEWzZPSp6i4",
+     "titre": "VI razred, 29. čas - Velika geografska otkrića",
+     "chaine": "Petar Pantic",
+     "vues": "4 hilj. pregleda",
+     "date": "pre 6 godina",
+     "duree": "30:25",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_nVjdYakqDF72GmTwW38-RlHOCb9OlIOBOXy6M7ep4vIHQ=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min za učenje"
+    ]
+   },
+   "es": {
+    "titre": [
+     "LOS VIAJES DE",
+     [
+      {
+       "t": "EXPLORACIÓN",
+       "couleur": "#d0a239"
+      }
+     ]
+    ],
+    "video": {
+     "id": "BypHhgowmgs",
+     "titre": "🧭 Los VIAJES de EXPLORACIÓN y los ADELANTOS en la NAVEGACIÓN",
+     "chaine": "Clases Particulares en Ávila",
+     "vues": "255 K visualizaciones",
+     "date": "hace 4 años",
+     "duree": "4:04",
+     "avatar": "https://yt3.ggpht.com/tod__5P0Y2o16UAExLptSMGuXoPr0FPqbBlEjKeIcrHrHcY4Vatcko5nyef9ZX4EXqRR7Eb6=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min para aprender"
+    ]
+   },
+   "es-419": {
+    "titre": [
+     "LA ERA DE LOS",
+     [
+      {
+       "t": "DESCUBRIMIENTOS",
+       "couleur": "#d0a239"
+      }
+     ]
+    ],
+    "video": {
+     "id": "7GC5C40ZJV8",
+     "titre": "La Era de los Descubrimientos ¿Qué es la era de los descubrimientos?",
+     "chaine": "Francisco Shibata",
+     "vues": "12 k vistas",
+     "date": "hace 3 años",
+     "duree": "5:49",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_mTliLvTa-6AQRj6cuuvivqzkq-w6ru6HhrpQXYB5k4oHQ=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min para aprender"
+    ]
+   },
+   "pl": {
+    "titre": [
+     "WIELKIE ODKRYCIA",
+     [
+      {
+       "t": "GEOGRAFICZNE",
+       "couleur": "#d0a239"
+      }
+     ]
+    ],
+    "video": {
+     "id": "M_pwbD6nqu4",
+     "titre": "Wielkie odkrycia geograficzne - Lekcje historii pod ostrym kątem - Klasa 6",
+     "chaine": "Historia pod ostrym kątem",
+     "vues": "371 tys. wyświetleń",
+     "date": "6 lat temu",
+     "duree": "4:08",
+     "avatar": "https://yt3.ggpht.com/xtcjqGgTR3-waOQ8adJILZwMjm7gnlt9pDoPAY8s0JbFT87pM5BikPS8Hyb-RewCZalgxrdj=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min nauki"
+    ]
+   },
+   "sk": {
+    "titre": [
+     "ZÁMORSKÉ",
+     [
+      {
+       "t": "OBJAVY",
+       "couleur": "#d0a239"
+      }
+     ]
+    ],
+    "video": {
+     "id": "aBz0_3TgI74",
+     "titre": "Zámorské objavy",
+     "chaine": "Broken Arrows Studio",
+     "vues": "42 tis. zhliadnutí",
+     "date": "pred 6 rokmi",
+     "duree": "6:49",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_lMmuTpJlc5ncQYiADfbzwWaapm3tcmKzRMtWe16hxccQ=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min na naučenie"
+    ]
+   },
+   "hr": {
+    "titre": [
+     "VELIKA GEOGRAFSKA",
+     [
+      {
+       "t": "OTKRIĆA",
+       "couleur": "#d0a239"
+      }
+     ]
+    ],
+    "video": {
+     "id": "VfkkoDgZQ10",
+     "titre": "VELIKA GEOGRAFSKA OTKRIĆA: Kako su moreplovci promijenili mapu svijeta",
+     "chaine": "Kronike Prošlosti",
+     "vues": "287 pregleda",
+     "date": "prije 6 mjeseci",
+     "duree": "5:58",
+     "avatar": "https://yt3.ggpht.com/lKbcbnAm-oGgx_Tb6nLR2PVkJvOKNgDDq-pNThLWmF6jbxcXNlTgEByInZfaHo4tGs8S3Pv3C1o=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min za učenje"
+    ]
+   },
+   "sv": {
+    "titre": [
+     "UPPTÄCKTEN AV",
+     [
+      {
+       "t": "AMERIKA",
+       "couleur": "#d0a239"
+      }
+     ]
+    ],
+    "video": {
+     "id": "e_MN0B5RULI",
+     "titre": "Upptäckten av Amerika",
+     "chaine": "Historia för gymnasiet",
+     "vues": "1,1 tn visningar",
+     "date": "för 5 år sedan",
+     "duree": "13:30",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_l6EZgBXs6hkKPLg6Si63sUOuKWHz-mpKfM-tOLLAXGVQ=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min att lära sig"
+    ]
+   },
+   "lv": {
+    "titre": [
+     "LIELIE ĢEOGRĀFISKIE",
+     [
+      {
+       "t": "ATKLĀJUMI",
+       "couleur": "#d0a239"
+      }
+     ]
+    ],
+    "video": {
+     "id": "uj3wwh9qI94",
+     "titre": "Vēstures Prezentācija | Lielie ģeogrāfiski atklājumi - Zinātnes Edition",
+     "chaine": "Jurģis Kriķis",
+     "vues": "1,2 tūkst. skatījumu",
+     "date": "pirms 8 gadiem",
+     "duree": "4:42",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_nDXdwTCsBH93DeylvVHeZFzfSYVqAdNyIGGofc9CTlcg=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min, lai iemācītos"
+    ]
+   },
+   "bg": {
+    "titre": [
+     "ВЕЛИКИТЕ ГЕОГРАФСКИ",
+     [
+      {
+       "t": "ОТКРИТИЯ",
+       "couleur": "#d0a239"
+      }
+     ]
+    ],
+    "video": {
+     "id": "5SnOEHxDgac",
+     "titre": "Великите географски открития",
+     "chaine": "Нели Начкова",
+     "vues": "4,2 хил. показвания",
+     "date": "преди 8 години",
+     "duree": "2:53",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_kskKpbTp7oVTNnztsjAoZhVQiJ7-scyTClI7hXJkA=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 мин за учене"
+    ]
+   },
+   "fi": {
+    "titre": [
+     "SUURET",
+     [
+      {
+       "t": "LÖYTÖRETKET",
+       "couleur": "#d0a239"
+      }
+     ]
+    ],
+    "video": {
+     "id": "IVVGmRYMJ5Y",
+     "titre": "Löytöretket",
+     "chaine": "kyrönmaahistoria",
+     "vues": "40 t. katselukertaa",
+     "date": "9 vuotta sitten",
+     "duree": "9:07",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_kinfQz-4J--8xQJ_C2TIIELgRC463D0Lijynd5fd6anzE=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min opetteluun"
+    ]
+   },
+   "lt": {
+    "titre": [
+     "DIDIEJI GEOGRAFINIAI",
+     [
+      {
+       "t": "ATRADIMAI",
+       "couleur": "#d0a239"
+      }
+     ]
+    ],
+    "video": {
+     "id": "5AhZGMq0Snw",
+     "titre": "2.2 Didieji geografiniai atradimai",
+     "chaine": "istorijavbetrumpai",
+     "vues": "42 tūkst. peržiūrų",
+     "date": "prieš 10 metų",
+     "duree": "5:37",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_mV5q55CX2by7jvIhaCmPH2S8f2_lPfG7CZ0OlyBvxfwQ=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min mokymosi"
+    ]
+   }
+  },
+  {
+   "type": "etape",
+   "fr": {
+    "titre": [
+     "L'ÉPOQUE DES",
+     [
+      {
+       "t": "VIKINGS",
+       "couleur": "#7a4fb0"
+      }
+     ]
+    ],
+    "video": {
+     "id": "liABsTKXOB8",
+     "titre": "Les Vikings I Quelle Histoire - TV5 Monde",
+     "chaine": "Quelle Histoire",
+     "vues": "138 k vues",
+     "date": "il y a 5 ans",
+     "duree": "6:26",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_ljYTZq3Wu1f1_zV81hGSIw4I4MsZGipQVFpm5xafs5M7Y=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 heure pour apprendre"
+    ]
+   },
+   "en": {
+    "titre": [
+     "THE VIKING",
+     [
+      {
+       "t": "AGE",
+       "couleur": "#7a4fb0"
+      }
+     ]
+    ],
+    "video": {
+     "id": "6uefVelF9sI",
+     "titre": "The ENTIRE History of the VIKINGS in 50 minutes",
+     "chaine": "Ethos",
+     "vues": "281K views",
+     "date": "3 weeks ago",
+     "duree": "50:15",
+     "avatar": "https://yt3.ggpht.com/Mjkbeif6-dTzyXS6XGJHJsQVwL0BlCP8-UPwIZT5xRA1qcYlxmurE4-5gER-xDhzzePzaKsnjw=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 hour to learn"
+    ]
+   },
+   "de": {
+    "titre": [
+     "DIE ZEIT DER",
+     [
+      {
+       "t": "WIKINGER",
+       "couleur": "#7a4fb0"
+      }
+     ]
+    ],
+    "video": {
+     "id": "KE8j-fOZidQ",
+     "titre": "Die Geschichte der Wikinger",
+     "chaine": "MrWissen2go Geschichte | Terra X",
+     "vues": "1 Mio. Aufrufe",
+     "date": "vor 6 Jahren",
+     "duree": "15:11",
+     "avatar": "https://yt3.ggpht.com/FJ5ZVGDLX7teEkJhha2MsLRD1FyM1PFeh1BZGkluBiQdiyDRdK0I29x8fvwdvee_nmWuko6F=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 Stunde zum Lernen"
+    ]
+   },
+   "it": {
+    "titre": [
+     "CHI ERANO I",
+     [
+      {
+       "t": "VICHINGHI",
+       "couleur": "#7a4fb0"
+      }
+     ]
+    ],
+    "video": {
+     "id": "4hKC58n1LAQ",
+     "titre": "Chi erano davvero i vichinghi e perché sono così diversi da come ce li immaginiamo",
+     "chaine": "Geopop",
+     "vues": "292K visualizzazioni",
+     "date": "1 anno fa",
+     "duree": "8:57",
+     "avatar": "https://yt3.ggpht.com/oE0UEzTJ3tQwypwVB-CLljtel5wErzFm07vlAg4BqUlOdK3sHA7Pt4tRyIBb3Ene0x5NCpmInK4=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 ora per imparare"
+    ]
+   },
+   "pt-BR": {
+    "titre": [
+     "A ERA",
+     [
+      {
+       "t": "VIKING",
+       "couleur": "#7a4fb0"
+      }
+     ]
+    ],
+    "video": {
+     "id": "FlvnoNNing0",
+     "titre": "A História dos Vikings - 20 COISAS QUE VOCÊ NÃO SABIA SOBRE OS VIKINGS",
+     "chaine": "Você Sabia?",
+     "vues": "4,3 mi visualizações",
+     "date": "há 6 anos",
+     "duree": "16:24",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_kdYOUtp16eJsT8yUlmbU2sDUP8ESohkDlSLW9KDUXwJQI=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 hora para aprender"
+    ]
+   },
+   "tr": {
+    "titre": [
+     "VİKİNG",
+     [
+      {
+       "t": "ÇAĞI",
+       "couleur": "#7a4fb0"
+      }
+     ]
+    ],
+    "video": {
+     "id": "yqMqQz5VFk0",
+     "titre": "VİKİNGLER Hakkında Her Şey 14 Dakikada",
+     "chaine": "DFT Tarih",
+     "vues": "235 B görüntüleme",
+     "date": "6 yıl önce",
+     "duree": "14:04",
+     "avatar": "https://yt3.ggpht.com/Gs8lCz7ytm2kOsOmsJq8REh2eVkLdHVjPUY0YhPH4lJVx8MpKpx_IlXc2ZmD7MHJxkfH4H10=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 saatte öğrenilir"
+    ]
+   },
+   "ro": {
+    "titre": [
+     "EPOCA",
+     [
+      {
+       "t": "VIKINGILOR",
+       "couleur": "#7a4fb0"
+      }
+     ]
+    ],
+    "video": {
+     "id": "9P_kbdbiJxU",
+     "titre": "Cum Arăta Viata Unui Viking?",
+     "chaine": "Doza De Istorie",
+     "vues": "79 K vizionări",
+     "date": "acum 6 ani",
+     "duree": "11:12",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_nhcPk0CatDK3kEWXhLZG6gsoAOMQ5CaoYBhNIbJHxmSw=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 oră de învățat"
+    ]
+   },
+   "cs": {
+    "titre": [
+     "DOBA",
+     [
+      {
+       "t": "VIKINGŮ",
+       "couleur": "#7a4fb0"
+      }
+     ]
+    ],
+    "video": {
+     "id": "vME87TAITkM",
+     "titre": "Jak začala éra Vikingů? | Vikingové 1/8",
+     "chaine": "Mytolog",
+     "vues": "3,6 tis. zhlédnutí",
+     "date": "před 2 měsíci",
+     "duree": "21:24",
+     "avatar": "https://yt3.ggpht.com/La9r0cBMe4xydp38WrJmxQghzwvGV_6aUpbASMX0KzygCgXhtT6l3mdPJM0DM7jnJkFLvXyG1g=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 hodina na naučení"
+    ]
+   },
+   "hu": {
+    "titre": [
+     "A VIKINGEK",
+     [
+      {
+       "t": "KORA",
+       "couleur": "#7a4fb0"
+      }
+     ]
+    ],
+    "video": {
+     "id": "FPJn3omgB3c",
+     "titre": "10 érdekesség a vikingekről, amit valószínűleg nem tudtál",
+     "chaine": "Tízes Lista",
+     "vues": "194 E megtekintés",
+     "date": "7 évvel ezelőtt",
+     "duree": "12:13",
+     "avatar": "https://yt3.ggpht.com/12vkFpTCsq3YpT8x_bDGh5-8akQdI-Fe35XSh2SyFr72fK6RrWimsdTAybvkuYcTsuMchnlW=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 óra a tanuláshoz"
+    ]
+   },
+   "el": {
+    "titre": [
+     "Η ΕΠΟΧΗ ΤΩΝ",
+     [
+      {
+       "t": "ΒΙΚΙΝΓΚΣ",
+       "couleur": "#7a4fb0"
+      }
+     ]
+    ],
+    "video": {
+     "id": "ve0cxxvvDcY",
+     "titre": "10 Σοκαριστικά γεγονότα που δεν γνωρίζατε για τους Vikings",
+     "chaine": "BOOKLINKS",
+     "vues": "65 χιλ. προβολές",
+     "date": "πριν από 2 έτη",
+     "duree": "9:37",
+     "avatar": "https://yt3.ggpht.com/5yG78eGT93LeewVw4t_rRobraxh9_xqE8jGVPw0Q24nvMyDsCs5w4v4mddqtl30i2S26vfZi=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 ώρα για να μάθεις"
+    ]
+   },
+   "sr": {
+    "titre": [
+     "DOBA",
+     [
+      {
+       "t": "VIKINGA",
+       "couleur": "#7a4fb0"
+      }
+     ]
+    ],
+    "video": {
+     "id": "Fqdr9EyobpA",
+     "titre": "Top činjenice - VIKINZI",
+     "chaine": "Top Tv",
+     "vues": "189 hilj. pregleda",
+     "date": "pre 10 godina",
+     "duree": "7:27",
+     "avatar": "https://yt3.ggpht.com/cNG6_phpN-Ok6q4S674ZuzzxI-YtWZRygFQp5HWMKfHGF4xXqXh8Hg_InKOvc0cE_D6VAtyY_A=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 sat za učenje"
+    ]
+   },
+   "es": {
+    "titre": [
+     "LA ERA",
+     [
+      {
+       "t": "VIKINGA",
+       "couleur": "#7a4fb0"
+      }
+     ]
+    ],
+    "video": {
+     "id": "3RG1XksMviI",
+     "titre": "✅ Resumen de la HISTORIA de los VIKINGOS en 10 minutos",
+     "chaine": "Memorias de Pez",
+     "vues": "1 M de visualizaciones",
+     "date": "hace 5 años",
+     "duree": "9:50",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_nM6wSYYyXw-uwi_URvB6vZr6rUr1uvtTghcmCnHyBa2kQ=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 hora para aprender"
+    ]
+   },
+   "es-419": {
+    "titre": [
+     "LA ERA",
+     [
+      {
+       "t": "VIKINGA",
+       "couleur": "#7a4fb0"
+      }
+     ]
+    ],
+    "video": {
+     "id": "QeVFoR3Cbqc",
+     "titre": "\"Vikingos: La Verdadera Historia de una Civilización\" I DOCUMENTAL",
+     "chaine": "Henry Historias",
+     "vues": "121 k vistas",
+     "date": "hace 2 años",
+     "duree": "45:28",
+     "avatar": "https://yt3.ggpht.com/rviBpvWlVT5VjXUSGinSA-aP64F6h_ephZg17CoO9kk3qQbNbwThmyVamRRuzsKBTti-T8phD0g=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 hora para aprender"
+    ]
+   },
+   "pl": {
+    "titre": [
+     "EPOKA",
+     [
+      {
+       "t": "WIKINGÓW",
+       "couleur": "#7a4fb0"
+      }
+     ]
+    ],
+    "video": {
+     "id": "rm56FEAGfJo",
+     "titre": "Wikingowie. Historia w Pigułce.",
+     "chaine": "Historia w 5 minut",
+     "vues": "304 tys. wyświetleń",
+     "date": "8 lat temu",
+     "duree": "11:49",
+     "avatar": "https://yt3.ggpht.com/eoUS62z4rQWyjUe6-PT2vSaKihruVHhX5osP-dNkhTIiW5CYRNP_O3wKxDWJ07o0EWLYzsp9fg=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 godzina nauki"
+    ]
+   },
+   "sk": {
+    "titre": [
+     "DOBA",
+     [
+      {
+       "t": "VIKINGOV",
+       "couleur": "#7a4fb0"
+      }
+     ]
+    ],
+    "video": {
+     "id": "602hieVPzVc",
+     "titre": "Vikingové | Videovýpisky z dějepisu",
+     "chaine": "Edisco",
+     "vues": "94 tis. zhliadnutí",
+     "date": "pred 6 rokmi",
+     "duree": "7:22",
+     "avatar": "https://yt3.ggpht.com/eiLtyCPbOJCg_5GMFdsNCa13bOhsH9LENqmLTRrXXuN2Y3RlPFfDkXRicdGc1LR-t4kdez58KA=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 hodina na naučenie"
+    ]
+   },
+   "hr": {
+    "titre": [
+     "DOBA",
+     [
+      {
+       "t": "VIKINGA",
+       "couleur": "#7a4fb0"
+      }
+     ]
+    ],
+    "video": {
+     "id": "xngXQTUS_ho",
+     "titre": "Povijest četvrtkom: Vikinzi u Francuskoj",
+     "chaine": "Odabrao je Pere Kozomara",
+     "vues": "1,5 tis. pregleda",
+     "date": "prije 1 godine",
+     "duree": "1:36:25",
+     "avatar": "https://yt3.ggpht.com/RMar191Z9CBkIT413QCh88dOWOQabHeXScZ5YWq841fi8x232ozNUcIX06snZWpil6YSwEENBw=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 sat za učenje"
+    ]
+   },
+   "sv": {
+    "titre": [
+     "LÄR DIG OM",
+     [
+      {
+       "t": "VIKINGATIDEN",
+       "couleur": "#7a4fb0"
+      }
+     ]
+    ],
+    "video": {
+     "id": "QLO7vvNwNt4",
+     "titre": "Vikingatiden - en sammanfattning",
+     "chaine": "Lärare Annika",
+     "vues": "90 visningar",
+     "date": "för 4 veckor sedan",
+     "duree": "7:48",
+     "avatar": "https://yt3.ggpht.com/PlucmkTs1bmxUZhDyyieIs53x3RnPfjt42e2DnZ-3BM9yiHTY7VPpNbdX89m-9Ut3dVgeIjAGyk=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 timme att lära sig"
+    ]
+   },
+   "lv": {
+    "titre": [
+     "VIKINGU",
+     [
+      {
+       "t": "LAIKMETS",
+       "couleur": "#7a4fb0"
+      }
+     ]
+    ],
+    "video": {
+     "id": "18vE82_nfOM",
+     "titre": "Andris Šnē: „Vikingi: vēsture un mīti\"",
+     "chaine": "Latvijas Universitāte",
+     "vues": "12 tūkst. skatījumu",
+     "date": "pirms 12 gadiem",
+     "duree": "1:29:42",
+     "avatar": "https://yt3.ggpht.com/vAR3cXz3d79Lf9caZ8Fy16ECwZ_RQj3XKl2xL1vgsBfEdvEYfbPGpHkduuYQRGNEIAn-Mzq_7g=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 stunda, lai iemācītos"
+    ]
+   },
+   "bg": {
+    "titre": [
+     "ЕПОХАТА НА",
+     [
+      {
+       "t": "ВИКИНГИТЕ",
+       "couleur": "#7a4fb0"
+      }
+     ]
+    ],
+    "video": {
+     "id": "qsXe-i0dA6A",
+     "titre": "Викингите, които Създадоха Русия: Неразказаната История",
+     "chaine": "История и Митология",
+     "vues": "1,3 хил. показвания",
+     "date": "преди 4 месеца",
+     "duree": "20:57",
+     "avatar": "https://yt3.ggpht.com/Q-gOxwID9LZV3c0yTRwrvesWoj7LlaURORlTdIYg3ggtzuEDUSed8DAlDp2Av8f7hwQcirubsA=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 час за учене"
+    ]
+   },
+   "fi": {
+    "titre": [
+     "KEITÄ OLIVAT",
+     [
+      {
+       "t": "VIIKINGIT",
+       "couleur": "#7a4fb0"
+      }
+     ]
+    ],
+    "video": {
+     "id": "34BtLf0WJ_U",
+     "titre": "KEITÄ VIIKINGIT OLIVAT?",
+     "chaine": "Ville Mäkipelto",
+     "vues": "86 t. katselukertaa",
+     "date": "6 vuotta sitten",
+     "duree": "12:51",
+     "avatar": "https://yt3.ggpht.com/HJacDMz7WggkIvkqJKDpZjKwDsjHKbvxWhTGYSOKG5lzKnfIaZNt7_Lz0WABOj3rZ_JJRYatHg=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 tunti opetteluun"
+    ]
+   },
+   "lt": {
+    "titre": [
+     "VIKINGŲ",
+     [
+      {
+       "t": "EPOCHA",
+       "couleur": "#7a4fb0"
+      }
+     ]
+    ],
+    "video": {
+     "id": "3vynHBTi6fE",
+     "titre": "Kaip atrodė tikri vikingai?",
+     "chaine": "Ar tikrai?",
+     "vues": "1,9 tūkst. peržiūrų",
+     "date": "prieš 1 metus",
+     "duree": "3:17",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_lqn2X88q6u8GaZLMLE8O8ljuwjUg5LNzKcXlusQ5UoIg=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 val. mokymosi"
+    ]
+   }
+  }
+ ]
+}

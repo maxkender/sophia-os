@@ -98,6 +98,18 @@ export const MODELES_V2: ModeleV2[] = [
     exemples: ["Ana", VIDEO_EXEMPLE],
     boutons: [DASH, SLACK],
   },
+  {
+    // 2/12 (Max) : l'annonce du rythme de paiement Ruul (minimum 50 € par paiement), avec la date et le montant du
+    // prochain paiement du posteur. Envoyée seulement à qui a donné son accord WhatsApp.
+    nom: "ruul_payment_schedule",
+    variables: ["prénom", "semaines", "date du prochain paiement", "montant"],
+    corps: "Hi {{1}}, a change to how you are paid.\n\n" +
+      "Our payment provider (Ruul) requires a minimum of 50 € per payment. Your weekly rate does not change, but from now on you are paid every {{2}} weeks, once your validated weeks add up to the minimum.\n\n" +
+      "Your next payment: {{3}}, about ${{4}} (if all your weeks until then are validated).\n\n" +
+      "Weeks that are not validated are not paid, as before. With a 2nd account, you are paid more often. Your dashboard shows each week and your next payment.",
+    exemples: ["Ana", "6", "Monday, January 11", "60"],
+    boutons: [DASH],
+  },
 ];
 
 /**

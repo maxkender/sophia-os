@@ -1,0 +1,106 @@
+{
+ "id": "sc-019",
+ "source": {
+  "url": "https://www.tiktok.com/@scilla2047/photo/7702180901920214285",
+  "vues": 251700,
+  "publie_le": "2026-10-29",
+  "accroche": "(l'ego, 6 slides ; légende #egodeath #ego #spirituality)"
+ },
+ "titre": {
+  "en": "How the painting you'd hang above your bed reveals what you're drawn to"
+ },
+ "legendes": {
+  "en": "be honest, which one is above your bed? 🛏️\n#art #paintings #arthistory #roomdecor #slowliving"
+ },
+ "musique": {
+  "titre": "sonido original (Mac Miller Swimming)",
+  "url": "https://www.tiktok.com/music/sonido-original-7025794996016139013"
+ },
+ "oeuvres": {
+  "images/oeuvres/gerome-palmiers.jpg": {
+   "musee": "The Met",
+   "id": "441364",
+   "titre": "Study of Palm Trees",
+   "artiste": "Jean-Léon Gérôme",
+   "date": "1855/56",
+   "url": "https://www.metmuseum.org/art/collection/search/441364"
+  },
+  "images/oeuvres/renoir-peches.jpg": {
+   "musee": "The Met",
+   "id": "437428",
+   "titre": "Still Life with Peaches and Grapes",
+   "artiste": "Auguste Renoir",
+   "date": "1881",
+   "url": "https://www.metmuseum.org/art/collection/search/437428"
+  },
+  "images/oeuvres/greuze-jeune-femme.jpg": {
+   "musee": "The Met",
+   "id": "436582",
+   "titre": "Head of a Young Woman",
+   "artiste": "Jean-Baptiste Greuze",
+   "date": "possibly 1780s",
+   "url": "https://www.metmuseum.org/art/collection/search/436582"
+  },
+  "images/oeuvres/sisley-louveciennes.jpg": {
+   "musee": "The Met",
+   "id": "437685",
+   "titre": "The Road from Versailles to Louveciennes",
+   "artiste": "Alfred Sisley",
+   "date": "probably 1879",
+   "url": "https://www.metmuseum.org/art/collection/search/437685"
+  },
+  "images/oeuvres/degas-gobillard.jpg": {
+   "musee": "The Met",
+   "id": "436149",
+   "titre": "Madame Théodore Gobillard (Yves Morisot, 1838–1893)",
+   "artiste": "Edgar Degas",
+   "date": "1869",
+   "url": "https://www.metmuseum.org/art/collection/search/436149"
+  }
+ },
+ "notes": "Preuve : son post du 29/10 (252 k vues, 6,6 k enregistrements), sur ce qu'on est : famille « How your … reveal … », des points en « If it's … ». Angle Artura : le tableau qu'on accrocherait, un jeu, jamais un diagnostic. Couverture : Gérôme, Study of Palm Trees (1855/56, Met 441364). Faits (visibles) : Still Life with Peaches and Grapes (Renoir, 1881, Met 437428) : des pêches dans une coupe bleue et blanche, du raisin ; Head of a Young Woman (Greuze, peut-être années 1780, Met 436582) : le regard levé de côté ; The Road from Versailles to Louveciennes (Sisley, probablement 1879, Met 437685) : quelques passants sous un ciel d'orage ; Madame Théodore Gobillard (Yves Morisot), Degas, 1869, Met 436149 : assise dans une pièce, une fenêtre derrière elle. Slide Artura (4) : Sisley avec le logo ; cta A.",
+ "slides": [
+  {
+   "type": "couverture",
+   "image": "images/oeuvres/gerome-palmiers.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "titre": "How the painting you'd hang above your bed reveals {what you're drawn to}"
+   }
+  },
+  {
+   "type": "point",
+   "image": "images/oeuvres/renoir-peches.jpg",
+   "en": {
+    "titre": "If it's a still life",
+    "texte": "You love things that stay. Renoir piled peaches in a blue-and-white bowl and let the grapes spill over the cloth. Nothing moves, and that's the pleasure."
+   }
+  },
+  {
+   "type": "point",
+   "image": "images/oeuvres/greuze-jeune-femme.jpg",
+   "en": {
+    "titre": "If it's a portrait",
+    "texte": "You're drawn to people. Greuze painted a young woman looking up and away, as if someone had just said her name."
+   }
+  },
+  {
+   "type": "artura",
+   "image": "images/oeuvres/sisley-louveciennes.jpg",
+   "en": {
+    "titre": "If it's a landscape",
+    "texte": "You want room to walk. Sisley painted a road under a stormy sky, with a few people on it. I look at one painting a day on Artura, and now I catch details everywhere."
+   }
+  },
+  {
+   "type": "point",
+   "image": "images/oeuvres/degas-gobillard.jpg",
+   "en": {
+    "titre": "If it's a room",
+    "texte": "You like quiet company. Degas painted Yves Gobillard sitting at home, a window open behind her, in no hurry at all."
+   }
+  }
+ ]
+}

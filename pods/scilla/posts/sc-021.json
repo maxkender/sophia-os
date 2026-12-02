@@ -1,0 +1,101 @@
+{
+ "id": "sc-021",
+ "titre": {
+  "en": "What water tells you in a painting based on its mood"
+ },
+ "legendes": {
+  "en": "which water are you today? 🌊\n#art #paintings #water #arthistory #slowliving"
+ },
+ "musique": {
+  "titre": "Deep in a Wave",
+  "url": "https://www.tiktok.com/music/Deep-in-a-Wave-7080777625089690414"
+ },
+ "oeuvres": {
+  "images/oeuvres/sisley-marly.jpg": {
+   "musee": "The Met",
+   "id": "437682",
+   "titre": "View of Marly-le-Roi from Coeur-Volant",
+   "artiste": "Alfred Sisley",
+   "date": "1876",
+   "url": "https://www.metmuseum.org/art/collection/search/437682"
+  },
+  "images/oeuvres/sisley-villeneuve.jpg": {
+   "musee": "The Met",
+   "id": "437680",
+   "titre": "The Bridge at Villeneuve-la-Garenne",
+   "artiste": "Alfred Sisley",
+   "date": "1872",
+   "url": "https://www.metmuseum.org/art/collection/search/437680"
+  },
+  "images/oeuvres/manet-peche.jpg": {
+   "musee": "The Met",
+   "id": "436951",
+   "titre": "Fishing",
+   "artiste": "Edouard Manet",
+   "date": "ca. 1862–63",
+   "url": "https://www.metmuseum.org/art/collection/search/436951"
+  },
+  "images/oeuvres/rico-canal.jpg": {
+   "musee": "The Met",
+   "id": "437460",
+   "titre": "A Canal in Venice",
+   "artiste": "Martín Rico y Ortega",
+   "date": "1879",
+   "url": "https://www.metmuseum.org/art/collection/search/437460"
+  },
+  "images/oeuvres/courbet-trombe.jpg": {
+   "musee": "The Met",
+   "id": "436006",
+   "titre": "Marine: The Waterspout",
+   "artiste": "Gustave Courbet",
+   "date": "1870",
+   "url": "https://www.metmuseum.org/art/collection/search/436006"
+  }
+ },
+ "notes": "Full test (accroche jamais faite chez nous), famille « What … based on … » au format de @scilla2047 : l'eau dans les tableaux, une humeur par slide (titres d'un mot). Couverture : Sisley, View of Marly-le-Roi from Coeur-Volant (1876, Met 437682). Faits : The Bridge at Villeneuve-la-Garenne (Sisley, 1872, Met 437680) : les reflets en touches séparées ; Fishing (Manet, ca. 1862–63, Met 436951) : un arc-en-ciel au-dessus de la rivière ; A Canal in Venice (Rico y Ortega, 1879, Met 437460) : façades et petits bateaux reflétés ; Marine: The Waterspout (Courbet, 1870, Met 436006). Slide Artura (4) : Rico avec le logo ; cta C.",
+ "slides": [
+  {
+   "type": "couverture",
+   "image": "images/oeuvres/sisley-marly.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "titre": "What water tells you in a painting based on {its mood}"
+   }
+  },
+  {
+   "type": "point",
+   "image": "images/oeuvres/sisley-villeneuve.jpg",
+   "en": {
+    "titre": "Calm",
+    "texte": "Look at the reflections. Sisley broke the river into little strokes of blue and white, so the bridge seems to float."
+   }
+  },
+  {
+   "type": "point",
+   "image": "images/oeuvres/manet-peche.jpg",
+   "en": {
+    "titre": "Bright",
+    "texte": "Look up from the river: Manet put a faint rainbow in the sky, above the fishermen and the couple on the bank."
+   }
+  },
+  {
+   "type": "artura",
+   "image": "images/oeuvres/rico-canal.jpg",
+   "en": {
+    "titre": "Busy",
+    "texte": "Look into the water: every palace and every boat is painted twice. I learned to look again one painting at a time, on Artura."
+   }
+  },
+  {
+   "type": "point",
+   "image": "images/oeuvres/courbet-trombe.jpg",
+   "en": {
+    "titre": "Wild",
+    "texte": "Look at the grey. Courbet painted a waterspout between the sea and the clouds, and you can almost feel the wind."
+   }
+  }
+ ],
+ "type_bleo": "full_test"
+}

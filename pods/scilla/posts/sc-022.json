@@ -1,0 +1,117 @@
+{
+ "id": "sc-022",
+ "titre": {
+  "en": "5 paintings that will help you enjoy waiting"
+ },
+ "legendes": {
+  "en": "for every queue you'll stand in this week ⏳\n#art #paintings #patience #arthistory #slowliving"
+ },
+ "musique": {
+  "titre": "We're Finally Landing",
+  "url": "https://www.tiktok.com/music/Were-Finally-Landing-7517636460394498049"
+ },
+ "oeuvres": {
+  "images/oeuvres/bonheur-sevrage.jpg": {
+   "musee": "The Met",
+   "id": "435703",
+   "titre": "Weaning the Calves",
+   "artiste": "Rosa Bonheur",
+   "date": "1879",
+   "url": "https://www.metmuseum.org/art/collection/search/435703"
+  },
+  "images/oeuvres/dehooch-hotesse.jpg": {
+   "musee": "The Met",
+   "id": "436677",
+   "titre": "Paying the Hostess",
+   "artiste": "Pieter de Hooch",
+   "date": "ca. 1670",
+   "url": "https://www.metmuseum.org/art/collection/search/436677"
+  },
+  "images/oeuvres/dehooch-tonnelle.jpg": {
+   "musee": "The Met",
+   "id": "436679",
+   "titre": "A Woman and Two Men in an Arbor",
+   "artiste": "Pieter de Hooch",
+   "date": "ca. 1657–58",
+   "url": "https://www.metmuseum.org/art/collection/search/436679"
+  },
+  "images/oeuvres/degas-robert-diable.jpg": {
+   "musee": "The Met",
+   "id": "436123",
+   "titre": "The Ballet from \"Robert le Diable\"",
+   "artiste": "Edgar Degas",
+   "date": "1871",
+   "url": "https://www.metmuseum.org/art/collection/search/436123"
+  },
+  "images/oeuvres/millet-vaches.jpg": {
+   "musee": "The Met",
+   "id": "437095",
+   "titre": "Calling the Cows Home",
+   "artiste": "Jean-François Millet",
+   "date": "ca. 1872",
+   "url": "https://www.metmuseum.org/art/collection/search/437095"
+  },
+  "images/oeuvres/renoir-bernier.jpg": {
+   "musee": "The Met",
+   "id": "437424",
+   "titre": "Madame Édouard Bernier (Marie-Octavie-Stéphanie Laurens, 1838–1920)",
+   "artiste": "Auguste Renoir",
+   "date": "1871",
+   "url": "https://www.metmuseum.org/art/collection/search/437424"
+  }
+ },
+ "notes": "Full test (accroche jamais faite chez nous), famille « 5 … that will help you … » au format de @scilla2047 : aimer attendre. Couverture : Rosa Bonheur, Weaning the Calves (1879, Met 435703). Faits (visibles) : Paying the Hostess (de Hooch, ca. 1670, Met 436677) ; A Woman and Two Men in an Arbor (de Hooch, ca. 1657–58, Met 436679) ; The Ballet from « Robert le Diable » (Degas, 1871, Met 436123) : l'orchestre et le public au premier plan, le ballet au fond ; Calling the Cows Home (Millet, ca. 1872, Met 437095) ; Madame Édouard Bernier (Renoir, 1871, Met 437424) : assise, les mains croisées. Slide Artura (4) : Degas avec le logo ; cta A.",
+ "slides": [
+  {
+   "type": "couverture",
+   "image": "images/oeuvres/bonheur-sevrage.jpg",
+   "cadrage": {
+    "y": 0.6
+   },
+   "en": {
+    "titre": "5 paintings that will help you {enjoy waiting}"
+   }
+  },
+  {
+   "type": "point",
+   "image": "images/oeuvres/dehooch-hotesse.jpg",
+   "en": {
+    "titre": "Paying the Hostess",
+    "texte": "A traveler settles the bill, a dog sniffs around, the door stands open. De Hooch turns the moment before leaving into the whole story."
+   }
+  },
+  {
+   "type": "point",
+   "image": "images/oeuvres/dehooch-tonnelle.jpg",
+   "en": {
+    "titre": "A Woman and Two Men in an Arbor",
+    "texte": "A table in the shade, a glass, a conversation that isn't going anywhere. Nobody here is checking the time."
+   }
+  },
+  {
+   "type": "artura",
+   "image": "images/oeuvres/degas-robert-diable.jpg",
+   "en": {
+    "titre": "Robert le Diable",
+    "texte": "Degas puts you in the audience: you see the orchestra and the heads in front of you before the ballet. I look at one painting a day on Artura, and now I catch details everywhere."
+   }
+  },
+  {
+   "type": "point",
+   "image": "images/oeuvres/millet-vaches.jpg",
+   "en": {
+    "titre": "Calling the Cows Home",
+    "texte": "The sun is going down and a man calls the cows back. Millet painted the slow end of a day, the part we usually rush."
+   }
+  },
+  {
+   "type": "point",
+   "image": "images/oeuvres/renoir-bernier.jpg",
+   "en": {
+    "titre": "Madame Bernier",
+    "texte": "Hands folded, eyes steady. Renoir painted someone who knows how to sit still, and it looks like a skill."
+   }
+  }
+ ],
+ "type_bleo": "full_test"
+}

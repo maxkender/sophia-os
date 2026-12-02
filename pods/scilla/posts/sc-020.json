@@ -1,0 +1,122 @@
+{
+ "id": "sc-020",
+ "source": {
+  "url": "https://www.tiktok.com/@scilla2047/photo/7467613188071116078",
+  "vues": 259400,
+  "publie_le": "2025-02-04",
+  "accroche": "(spiritualité, 5 slides ; 19 k enregistrements)"
+ },
+ "titre": {
+  "en": "5 paintings that will help you do one thing at a time"
+ },
+ "legendes": {
+  "en": "save this for when your mind has 47 tabs open\n#art #paintings #focus #arthistory #slowliving"
+ },
+ "musique": {
+  "titre": "Intro (J. Cole)",
+  "url": "https://www.tiktok.com/music/Intro-7041703312344745986"
+ },
+ "oeuvres": {
+  "images/oeuvres/millet-dindons.jpg": {
+   "musee": "The Met",
+   "id": "437094",
+   "titre": "Autumn Landscape with a Flock of Turkeys",
+   "artiste": "Jean-François Millet",
+   "date": "1872–73",
+   "url": "https://www.metmuseum.org/art/collection/search/437094"
+  },
+  "images/oeuvres/millet-rateau.jpg": {
+   "musee": "The Met",
+   "id": "437099",
+   "titre": "Woman with a Rake",
+   "artiste": "Jean-François Millet",
+   "date": "probably 1856–57",
+   "url": "https://www.metmuseum.org/art/collection/search/437099"
+  },
+  "images/oeuvres/manet-chanteur.jpg": {
+   "musee": "The Met",
+   "id": "436944",
+   "titre": "The Spanish Singer",
+   "artiste": "Edouard Manet",
+   "date": "1860",
+   "url": "https://www.metmuseum.org/art/collection/search/436944"
+  },
+  "images/oeuvres/degas-rose-vert.jpg": {
+   "musee": "The Met",
+   "id": "436140",
+   "titre": "Dancers, Pink and Green",
+   "artiste": "Edgar Degas",
+   "date": "ca. 1890",
+   "url": "https://www.metmuseum.org/art/collection/search/436140"
+  },
+  "images/oeuvres/millet-jardin.jpg": {
+   "musee": "The Met",
+   "id": "437096",
+   "titre": "Garden Scene",
+   "artiste": "Jean-François Millet",
+   "date": "1854",
+   "url": "https://www.metmuseum.org/art/collection/search/437096"
+  },
+  "images/oeuvres/renoir-mendes.jpg": {
+   "musee": "The Met",
+   "id": "438014",
+   "titre": "The Daughters of Catulle Mendès, Huguette (1871–1964), Claudine (1876–1937), and Helyonne (1879–1955)",
+   "artiste": "Auguste Renoir",
+   "date": "1888",
+   "url": "https://www.metmuseum.org/art/collection/search/438014"
+  }
+ },
+ "notes": "Preuve : son post du 4/02/2025 (259 k vues, 19 k enregistrements soit 7 %), une liste pratique : famille « 5 … that will help you … ». Angle Artura : faire une seule chose à la fois, regardé dans des tableaux ; aucune promesse. Couverture : Millet, Autumn Landscape with a Flock of Turkeys (1872–73, Met 437094). Faits : Woman with a Rake (Millet, probablement 1856–57, Met 437099) ; The Spanish Singer (Manet, 1860, Met 436944) : le chanteur joue en gaucher une guitare montée pour droitier (notice du Met) ; Dancers, Pink and Green (Degas, ca. 1890, Met 436140) : des danseuses qui ajustent leurs costumes en coulisse ; Garden Scene (Millet, 1854, Met 437096) ; The Daughters of Catulle Mendès (Renoir, 1888, Met 438014) : trois sœurs, un piano et un violon. Slide Artura (4) : Degas avec le logo ; cta B.",
+ "slides": [
+  {
+   "type": "couverture",
+   "image": "images/oeuvres/millet-dindons.jpg",
+   "cadrage": {
+    "y": 0.55
+   },
+   "en": {
+    "titre": "5 paintings that will help you {do one thing at a time}"
+   }
+  },
+  {
+   "type": "point",
+   "image": "images/oeuvres/millet-rateau.jpg",
+   "en": {
+    "titre": "Woman with a Rake",
+    "texte": "One woman, one rake, one field. Millet painted her bent into the work, and the whole painting moves at her pace."
+   }
+  },
+  {
+   "type": "point",
+   "image": "images/oeuvres/manet-chanteur.jpg",
+   "en": {
+    "titre": "The Spanish Singer",
+    "texte": "He is all in the song. Look closer: he plays a right-handed guitar left-handed, and doesn't seem to care."
+   }
+  },
+  {
+   "type": "artura",
+   "image": "images/oeuvres/degas-rose-vert.jpg",
+   "en": {
+    "titre": "Dancers, Pink and Green",
+    "texte": "Before the stage, the small gestures: a strap, a sleeve, a ribbon. Artura gives me one painting a day and the story behind it. Ten quiet minutes."
+   }
+  },
+  {
+   "type": "point",
+   "image": "images/oeuvres/millet-jardin.jpg",
+   "en": {
+    "titre": "Garden Scene",
+    "texte": "A garden, a spade, someone bent over the soil. Millet made a quiet afternoon of work look like enough."
+   }
+  },
+  {
+   "type": "point",
+   "image": "images/oeuvres/renoir-mendes.jpg",
+   "en": {
+    "titre": "The Daughters of Catulle Mendès",
+    "texte": "Three sisters, a piano and a violin. Renoir caught them in the middle of practice, each one focused on her part."
+   }
+  }
+ ]
+}

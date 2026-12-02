@@ -1,0 +1,825 @@
+{
+  "id": "hl-031",
+  "type_bleo": "full_test",
+  "source": {
+    "url": "https://www.tiktok.com/@highlevelgame_/photo/7687701353061387522",
+    "vues": 3800000,
+    "publie_le": "2026-09-20",
+    "accroche": "HOW TO TEXT LIKE A MAN NOT A BOY."
+  },
+  "musique": {
+    "titre": "M83 Solitude",
+    "url": "https://www.tiktok.com/music/M83-Solitude-7116098620134394625"
+  },
+  "notes": "Full test (accroche jamais faite chez nous). Preuve de format : « HOW TO TEXT LIKE A MAN NOT A BOY. » (3,8 M), « Instead of: / Say: ». Accroche neuve « HOW TO ASK HER OUT LIKE A MAN. ». Carte Artura (3) : « Invite her somewhere real. », Leutze, Washington Crossing the Delaware (The Met 11417), LOGO d'Artura ; cta A. Fait vérifié (fiche du Met) : Emanuel Leutze l'a peint à Düsseldorf, en Allemagne, en 1851. Routine du 02/12. En 14 langues (livrées dans les 8 où le label a un compte). Tableau téléchargé du Met (npm run oeuvre, l'API répond de nouveau).",
+  "oeuvres": {
+    "images/oeuvres/leutze-washington.jpg": {
+      "musee": "The Met",
+      "id": "11417",
+      "titre": "Washington Crossing the Delaware",
+      "artiste": "Emanuel Leutze",
+      "date": "1851",
+      "url": "https://www.metmuseum.org/art/collection/search/11417"
+    }
+  },
+  "titre": {
+    "en": "How to ask her out like a man.",
+    "el": "Πώς να της ζητήσεις ραντεβού σαν άντρας.",
+    "es-419": "Cómo invitarla a salir como un hombre.",
+    "it": "Come chiederle di uscire da uomo.",
+    "hu": "Hogyan hívd randira férfi módjára.",
+    "sr": "Kako da je pozoveš na sastanak kao muškarac.",
+    "pt-BR": "Como chamar ela pra sair como um homem.",
+    "ro": "Cum s-o inviți în oraș ca un bărbat.",
+    "de": "Wie du sie wie ein Mann um ein Date bittest.",
+    "tr": "Ona bir erkek gibi nasıl çıkma teklif edersin.",
+    "lv": "Kā viņu uzaicināt kā vīrietis.",
+    "cs": "Jak ji pozvat na rande jako chlap.",
+    "sk": "Ako ju pozvať na rande ako chlap.",
+    "es": "Cómo invitarla a salir como un hombre."
+  },
+  "legendes": {
+    "en": "#datingadvice #tipsformen #askherout ",
+    "el": "#συμβουλές #σχέσεις #ραντεβού #άντρες ",
+    "es-419": "#consejosdecitas #consejosparahombres #atraccion ",
+    "it": "#consiglidiappuntamento #consigliperuomini #attrazione ",
+    "hu": "#randitippek #tanácsokférfiaknak #vonzalom ",
+    "sr": "#savetizamuškarce #veze #zavođenje ",
+    "pt-BR": "#dicasdeencontro #dicasparahomens #conquista ",
+    "ro": "#sfaturipentrubarbati #relatii #intalniri ",
+    "de": "#datingtipps #tippsfürmänner #beziehung ",
+    "tr": "#ilişkitavsiyeleri #erkeklereöneriler #flört ",
+    "lv": "#attiecības #padomivīriešiem #randiņi ",
+    "cs": "#vztahy #radyprochlapy #randění ",
+    "sk": "#vztahy #radyprechlapov #randenie ",
+    "es": "#consejosdecitas #consejosparahombres #ligar "
+  },
+  "slides": [
+    {
+      "type": "couverture",
+      "en": {
+        "titre": "HOW TO ASK\nHER OUT\nLIKE A MAN."
+      },
+      "el": {
+        "titre": "ΠΩΣ ΝΑ ΤΗΣ\nΖΗΤΗΣΕΙΣ\nΡΑΝΤΕΒΟΥ\nΣΑΝ ΑΝΤΡΑΣ."
+      },
+      "es-419": {
+        "titre": "CÓMO INVITARLA\nA SALIR\nCOMO UN HOMBRE."
+      },
+      "it": {
+        "titre": "COME CHIEDERLE\nDI USCIRE\nDA UOMO."
+      },
+      "hu": {
+        "titre": "HOGYAN HÍVD\nRANDIRA\nFÉRFI MÓDJÁRA."
+      },
+      "sr": {
+        "titre": "KAKO DA JE\nPOZOVEŠ NA\nSASTANAK\nKAO MUŠKARAC."
+      },
+      "pt-BR": {
+        "titre": "COMO CHAMAR\nELA PRA SAIR\nCOMO UM HOMEM."
+      },
+      "ro": {
+        "titre": "CUM S-O\nINVIȚI ÎN ORAȘ\nCA UN BĂRBAT."
+      },
+      "de": {
+        "titre": "WIE DU SIE\nWIE EIN MANN\nUM EIN DATE\nBITTEST."
+      },
+      "tr": {
+        "titre": "ONA BİR ERKEK\nGİBİ NASIL\nÇIKMA TEKLİF\nEDERSİN."
+      },
+      "lv": {
+        "titre": "KĀ VIŅU\nUZAICINĀT\nKĀ VĪRIETIS."
+      },
+      "cs": {
+        "titre": "JAK JI POZVAT\nNA RANDE\nJAKO CHLAP."
+      },
+      "sk": {
+        "titre": "AKO JU POZVAŤ\nNA RANDE\nAKO CHLAP."
+      },
+      "es": {
+        "titre": "CÓMO INVITARLA\nA SALIR\nCOMO UN HOMBRE."
+      }
+    },
+    {
+      "type": "conseil",
+      "en": {
+        "titre": "Be specific.",
+        "paragraphes": [
+          "**Instead of:**\n“Wanna hang out sometime?”",
+          "**Say:**\n“Coffee on Saturday at 11?\nI know a good place.”"
+        ]
+      },
+      "el": {
+        "titre": "Να είσαι συγκεκριμένος.",
+        "paragraphes": [
+          "**Αντί για:**\n«Θες να βγούμε κάποια στιγμή;»",
+          "**Πες:**\n«Καφέ το Σάββατο στις 11; Ξέρω ένα ωραίο μέρος.»"
+        ]
+      },
+      "es-419": {
+        "titre": "Sé específico.",
+        "paragraphes": [
+          "**En vez de:**\n“¿Salimos algún día?”",
+          "**Dile:**\n“¿Un café el sábado a las 11? Conozco un buen lugar.”"
+        ]
+      },
+      "it": {
+        "titre": "Sii preciso.",
+        "paragraphes": [
+          "**Invece di:**\n“Usciamo qualche volta?”",
+          "**Dille:**\n“Un caffè sabato alle 11? Conosco un bel posto.”"
+        ]
+      },
+      "hu": {
+        "titre": "Legyél konkrét.",
+        "paragraphes": [
+          "**Ne ezt:**\n„Elmegyünk valamikor valahova?”",
+          "**Hanem ezt:**\n„Kávé szombaton 11-kor? Tudok egy jó helyet.”"
+        ]
+      },
+      "sr": {
+        "titre": "Budi konkretan.",
+        "paragraphes": [
+          "**Umesto:**\n„Hoćemo da izađemo nekad?”",
+          "**Reci:**\n„Kafa u subotu u 11? Znam dobro mesto.”"
+        ]
+      },
+      "pt-BR": {
+        "titre": "Seja específico.",
+        "paragraphes": [
+          "**Em vez de:**\n“Bora sair qualquer dia?”",
+          "**Diga:**\n“Um café no sábado às 11? Conheço um lugar bom.”"
+        ]
+      },
+      "ro": {
+        "titre": "Fii concret.",
+        "paragraphes": [
+          "**În loc de:**\n„Ieșim cândva?”",
+          "**Spune-i:**\n„O cafea sâmbătă la 11? Știu un loc bun.”"
+        ]
+      },
+      "de": {
+        "titre": "Sei konkret.",
+        "paragraphes": [
+          "**Statt:**\n„Wollen wir mal was machen?“",
+          "**Sag:**\n„Kaffee am Samstag um 11? Ich kenne ein gutes Café.“"
+        ]
+      },
+      "tr": {
+        "titre": "Net ol.",
+        "paragraphes": [
+          "**Deme:**\n“Bir ara takılalım mı?”",
+          "**De ki:**\n“Cumartesi 11'de kahve? İyi bir yer biliyorum.”"
+        ]
+      },
+      "lv": {
+        "titre": "Esi konkrēts.",
+        "paragraphes": [
+          "**Nevis:**\n„Gribi kādreiz satikties?”",
+          "**Saki:**\n„Kafija sestdien 11:00? Zinu labu vietu.”"
+        ]
+      },
+      "cs": {
+        "titre": "Buď konkrétní.",
+        "paragraphes": [
+          "**Místo:**\n„Nezajdeme někdy někam?“",
+          "**Řekni:**\n„Kafe v sobotu v 11? Vím o dobrém místě.“"
+        ]
+      },
+      "sk": {
+        "titre": "Buď konkrétny.",
+        "paragraphes": [
+          "**Namiesto:**\n„Nezájdeme niekedy niekam?“",
+          "**Povedz:**\n„Káva v sobotu o 11? Viem o dobrom mieste.“"
+        ]
+      },
+      "es": {
+        "titre": "Sé específico.",
+        "paragraphes": [
+          "**En vez de:**\n“¿Salimos algún día?”",
+          "**Dile:**\n“¿Un café el sábado a las 11? Conozco un buen sitio.”"
+        ]
+      }
+    },
+    {
+      "type": "conseil",
+      "en": {
+        "titre": "Don't hide behind jokes.",
+        "paragraphes": [
+          "**Instead of:**\n“lol we should totally\nget married haha”",
+          "**Say:**\n“I like talking to you.\nLet's do this in person.”"
+        ]
+      },
+      "el": {
+        "titre": "Μην κρύβεσαι πίσω από αστεία.",
+        "paragraphes": [
+          "**Αντί για:**\n«χαχα να παντρευτούμε κιόλας»",
+          "**Πες:**\n«Μου αρέσει να μιλάμε. Ας το κάνουμε από κοντά.»"
+        ]
+      },
+      "es-419": {
+        "titre": "No te escondas detrás de chistes.",
+        "paragraphes": [
+          "**En vez de:**\n“jaja deberíamos casarnos”",
+          "**Dile:**\n“Me gusta hablar contigo. Hagámoslo en persona.”"
+        ]
+      },
+      "it": {
+        "titre": "Non nasconderti dietro le battute.",
+        "paragraphes": [
+          "**Invece di:**\n“ahah dovremmo proprio sposarci”",
+          "**Dille:**\n“Mi piace parlare con te. Facciamolo di persona.”"
+        ]
+      },
+      "hu": {
+        "titre": "Ne bújj viccek mögé.",
+        "paragraphes": [
+          "**Ne ezt:**\n„haha simán összeházasodhatnánk”",
+          "**Hanem ezt:**\n„Szeretek veled beszélgetni. Csináljuk ezt élőben.”"
+        ]
+      },
+      "sr": {
+        "titre": "Ne krij se iza šala.",
+        "paragraphes": [
+          "**Umesto:**\n„haha trebalo bi da se venčamo”",
+          "**Reci:**\n„Volim da pričam s tobom. Hajde uživo.”"
+        ]
+      },
+      "pt-BR": {
+        "titre": "Não se esconda atrás de piadas.",
+        "paragraphes": [
+          "**Em vez de:**\n“kkk a gente devia casar”",
+          "**Diga:**\n“Gosto de conversar com você. Vamos fazer isso pessoalmente.”"
+        ]
+      },
+      "ro": {
+        "titre": "Nu te ascunde după glume.",
+        "paragraphes": [
+          "**În loc de:**\n„haha ar trebui să ne căsătorim”",
+          "**Spune-i:**\n„Îmi place să vorbesc cu tine. Hai să facem asta față în față.”"
+        ]
+      },
+      "de": {
+        "titre": "Versteck dich nicht hinter Witzen.",
+        "paragraphes": [
+          "**Statt:**\n„haha wir sollten echt heiraten“",
+          "**Sag:**\n„Ich rede gern mit dir. Lass uns das in echt machen.“"
+        ]
+      },
+      "tr": {
+        "titre": "Şakaların arkasına saklanma.",
+        "paragraphes": [
+          "**Deme:**\n“haha bence evlenelim”",
+          "**De ki:**\n“Seninle konuşmayı seviyorum. Bunu yüz yüze yapalım.”"
+        ]
+      },
+      "lv": {
+        "titre": "Neslēpies aiz jokiem.",
+        "paragraphes": [
+          "**Nevis:**\n„haha mums vajadzētu apprecēties”",
+          "**Saki:**\n„Man patīk ar tevi runāt. Darīsim to klātienē.”"
+        ]
+      },
+      "cs": {
+        "titre": "Neschovávej se za vtipy.",
+        "paragraphes": [
+          "**Místo:**\n„haha měli bychom se vzít“",
+          "**Řekni:**\n„Baví mě s tebou mluvit. Pojďme na to naživo.“"
+        ]
+      },
+      "sk": {
+        "titre": "Neschovávaj sa za vtipy.",
+        "paragraphes": [
+          "**Namiesto:**\n„haha mali by sme sa vziať“",
+          "**Povedz:**\n„Baví ma s tebou hovoriť. Poďme na to naživo.“"
+        ]
+      },
+      "es": {
+        "titre": "No te escondas detrás de chistes.",
+        "paragraphes": [
+          "**En vez de:**\n“jaja deberíamos casarnos”",
+          "**Dile:**\n“Me gusta hablar contigo. Hagámoslo en persona.”"
+        ]
+      }
+    },
+    {
+      "type": "artura",
+      "image": "images/oeuvres/leutze-washington.jpg",
+      "en": {
+        "titre": "Invite her somewhere real.",
+        "avant": [
+          "**Instead of:** “Wanna do something?”",
+          "**Say:** “This American painting\nwas made in Germany.\nCome see it with me?”"
+        ],
+        "apres": [
+          "I learn one painting a day on Artura,\nso I always have a story ready."
+        ]
+      },
+      "el": {
+        "titre": "Κάλεσέ τη κάπου αληθινά.",
+        "avant": [
+          "**Αντί για:** «Θες να κάνουμε κάτι;»",
+          "**Πες:** «Αυτός ο αμερικανικός πίνακας φτιάχτηκε στη Γερμανία. Έρχεσαι να τον δούμε;»"
+        ],
+        "apres": [
+          "Μαθαίνω έναν πίνακα τη μέρα στο Artura, οπότε έχω πάντα μια ιστορία έτοιμη."
+        ]
+      },
+      "es-419": {
+        "titre": "Invítala a algo de verdad.",
+        "avant": [
+          "**En vez de:** “¿Quieres hacer algo?”",
+          "**Dile:** “Este cuadro estadounidense se pintó en Alemania. ¿Vienes a verlo conmigo?”"
+        ],
+        "apres": [
+          "Aprendo un cuadro al día en Artura, así que siempre tengo una historia lista."
+        ]
+      },
+      "it": {
+        "titre": "Invitala in un posto vero.",
+        "avant": [
+          "**Invece di:** “Ti va di fare qualcosa?”",
+          "**Dille:** “Questo quadro americano è stato dipinto in Germania. Vieni a vederlo con me?”"
+        ],
+        "apres": [
+          "Imparo un quadro al giorno su Artura, così ho sempre una storia pronta."
+        ]
+      },
+      "hu": {
+        "titre": "Hívd valami igazi helyre.",
+        "avant": [
+          "**Ne ezt:** „Csináljunk valamit?”",
+          "**Hanem ezt:** „Ezt az amerikai festményt Németországban festették. Megnézed velem?”"
+        ],
+        "apres": [
+          "Naponta egy festményt tanulok az Artura appban, így mindig van egy kész történetem."
+        ]
+      },
+      "sr": {
+        "titre": "Pozovi je negde stvarno.",
+        "avant": [
+          "**Umesto:** „Hoćeš da radimo nešto?”",
+          "**Reci:** „Ova američka slika je naslikana u Nemačkoj. Hoćeš da je vidimo zajedno?”"
+        ],
+        "apres": [
+          "Učim jednu sliku dnevno u aplikaciji Artura, pa uvek imam spremnu priču."
+        ]
+      },
+      "pt-BR": {
+        "titre": "Convide para algo de verdade.",
+        "avant": [
+          "**Em vez de:** “Quer fazer alguma coisa?”",
+          "**Diga:** “Este quadro americano foi pintado na Alemanha. Vem ver comigo?”"
+        ],
+        "apres": [
+          "Aprendo um quadro por dia no Artura, então sempre tenho uma história pronta."
+        ]
+      },
+      "ro": {
+        "titre": "Invit-o undeva cu adevărat.",
+        "avant": [
+          "**În loc de:** „Vrei să facem ceva?”",
+          "**Spune-i:** „Tabloul ăsta american a fost pictat în Germania. Vii să-l vedem?”"
+        ],
+        "apres": [
+          "Învăț un tablou pe zi pe Artura, așa că am mereu o poveste pregătită."
+        ]
+      },
+      "de": {
+        "titre": "Lad sie zu etwas Echtem ein.",
+        "avant": [
+          "**Statt:** „Wollen wir was machen?“",
+          "**Sag:** „Dieses amerikanische Gemälde entstand in Deutschland. Kommst du mit, es anschauen?“"
+        ],
+        "apres": [
+          "Ich lerne jeden Tag ein Gemälde mit Artura, deshalb habe ich immer eine Geschichte parat."
+        ]
+      },
+      "tr": {
+        "titre": "Onu gerçek bir yere davet et.",
+        "avant": [
+          "**Deme:** “Bir şeyler yapalım mı?”",
+          "**De ki:** “Bu Amerikan tablosu Almanya'da yapıldı. Benimle görmeye gelir misin?”"
+        ],
+        "apres": [
+          "Artura'da her gün bir tablo öğreniyorum, böylece hep anlatacak bir hikâyem oluyor."
+        ]
+      },
+      "lv": {
+        "titre": "Uzaicini viņu kaut kur īstā vietā.",
+        "avant": [
+          "**Nevis:** „Gribi kaut ko darīt?”",
+          "**Saki:** „Šī amerikāņu glezna tapa Vācijā. Nāksi to apskatīt ar mani?”"
+        ],
+        "apres": [
+          "Lietotnē Artura es katru dienu iepazīstu vienu gleznu, tāpēc man vienmēr ir gatavs stāsts."
+        ]
+      },
+      "cs": {
+        "titre": "Pozvi ji někam doopravdy.",
+        "avant": [
+          "**Místo:** „Nechceš něco podniknout?“",
+          "**Řekni:** „Tenhle americký obraz vznikl v Německu. Půjdeš se na něj podívat se mnou?“"
+        ],
+        "apres": [
+          "V aplikaci Artura se každý den naučím jeden obraz, takže mám vždycky připravený příběh."
+        ]
+      },
+      "sk": {
+        "titre": "Pozvi ju niekam naozaj.",
+        "avant": [
+          "**Namiesto:** „Nechceš niečo podniknúť?“",
+          "**Povedz:** „Tento americký obraz vznikol v Nemecku. Pôjdeš sa naň pozrieť so mnou?“"
+        ],
+        "apres": [
+          "V aplikácii Artura sa každý deň naučím jeden obraz, takže mám vždy pripravený príbeh."
+        ]
+      },
+      "es": {
+        "titre": "Invítala a algo de verdad.",
+        "avant": [
+          "**En vez de:** “¿Quieres hacer algo?”",
+          "**Dile:** “Este cuadro estadounidense se pintó en Alemania. ¿Vienes a verlo conmigo?”"
+        ],
+        "apres": [
+          "Aprendo un cuadro al día en Artura, así que siempre tengo una historia lista."
+        ]
+      }
+    },
+    {
+      "type": "conseil",
+      "en": {
+        "titre": "Make it easy to say no.",
+        "paragraphes": [
+          "**Instead of:**\n“Why not? Come on.”",
+          "**Say:**\n“No pressure. If not,\nwe're still good.”"
+        ]
+      },
+      "el": {
+        "titre": "Κάνε εύκολο το «όχι».",
+        "paragraphes": [
+          "**Αντί για:**\n«Γιατί όχι; Έλα τώρα.»",
+          "**Πες:**\n«Καμία πίεση. Αν όχι, όλα καλά.»"
+        ]
+      },
+      "es-419": {
+        "titre": "Que sea fácil decir que no.",
+        "paragraphes": [
+          "**En vez de:**\n“¿Por qué no? Anda.”",
+          "**Dile:**\n“Sin presión. Si no, todo bien.”"
+        ]
+      },
+      "it": {
+        "titre": "Rendi facile dire di no.",
+        "paragraphes": [
+          "**Invece di:**\n“Perché no? Dai.”",
+          "**Dille:**\n“Nessuna pressione. Se no, va bene lo stesso.”"
+        ]
+      },
+      "hu": {
+        "titre": "Legyen könnyű nemet mondani.",
+        "paragraphes": [
+          "**Ne ezt:**\n„Miért ne? Na, gyere már.”",
+          "**Hanem ezt:**\n„Semmi nyomás. Ha nem, akkor is minden oké.”"
+        ]
+      },
+      "sr": {
+        "titre": "Neka joj bude lako da kaže ne.",
+        "paragraphes": [
+          "**Umesto:**\n„Zašto ne? Ajde.”",
+          "**Reci:**\n„Bez pritiska. Ako ne, sve je u redu.”"
+        ]
+      },
+      "pt-BR": {
+        "titre": "Deixe fácil dizer não.",
+        "paragraphes": [
+          "**Em vez de:**\n“Por que não? Vai.”",
+          "**Diga:**\n“Sem pressão. Se não der, tudo bem.”"
+        ]
+      },
+      "ro": {
+        "titre": "Fă-i ușor să spună nu.",
+        "paragraphes": [
+          "**În loc de:**\n„De ce nu? Haide.”",
+          "**Spune-i:**\n„Nicio presiune. Dacă nu, e în regulă.”"
+        ]
+      },
+      "de": {
+        "titre": "Mach es leicht, Nein zu sagen.",
+        "paragraphes": [
+          "**Statt:**\n„Warum nicht? Komm schon.“",
+          "**Sag:**\n„Kein Druck. Wenn nicht, ist alles gut.“"
+        ]
+      },
+      "tr": {
+        "titre": "Hayır demesini kolaylaştır.",
+        "paragraphes": [
+          "**Deme:**\n“Neden olmasın? Hadi ama.”",
+          "**De ki:**\n“Baskı yok. Olmazsa da sorun değil.”"
+        ]
+      },
+      "lv": {
+        "titre": "Ļauj viegli atteikt.",
+        "paragraphes": [
+          "**Nevis:**\n„Kāpēc ne? Nu nāc.”",
+          "**Saki:**\n„Bez spiediena. Ja nē, viss kārtībā.”"
+        ]
+      },
+      "cs": {
+        "titre": "Ať je snadné říct ne.",
+        "paragraphes": [
+          "**Místo:**\n„Proč ne? No tak.“",
+          "**Řekni:**\n„Žádný tlak. Když ne, je to v pohodě.“"
+        ]
+      },
+      "sk": {
+        "titre": "Nech je ľahké povedať nie.",
+        "paragraphes": [
+          "**Namiesto:**\n„Prečo nie? No tak.“",
+          "**Povedz:**\n„Žiadny tlak. Ak nie, je to v pohode.“"
+        ]
+      },
+      "es": {
+        "titre": "Que sea fácil decir que no.",
+        "paragraphes": [
+          "**En vez de:**\n“¿Por qué no? Venga.”",
+          "**Dile:**\n“Sin presión. Si no, todo bien.”"
+        ]
+      }
+    },
+    {
+      "type": "conseil",
+      "en": {
+        "titre": "Confirm like a man.",
+        "paragraphes": [
+          "**Instead of:**\n“So... are we still on??”",
+          "**Say:**\n“Looking forward to Saturday.\nSee you at 11.”"
+        ]
+      },
+      "el": {
+        "titre": "Επιβεβαίωσε σαν άντρας.",
+        "paragraphes": [
+          "**Αντί για:**\n«Άρα... ισχύει ακόμα;;»",
+          "**Πες:**\n«Ανυπομονώ για το Σάββατο. Τα λέμε στις 11.»"
+        ]
+      },
+      "es-419": {
+        "titre": "Confirma como un hombre.",
+        "paragraphes": [
+          "**En vez de:**\n“Entonces... ¿¿sigue en pie??”",
+          "**Dile:**\n“Con ganas de que llegue el sábado. Nos vemos a las 11.”"
+        ]
+      },
+      "it": {
+        "titre": "Conferma da uomo.",
+        "paragraphes": [
+          "**Invece di:**\n“Quindi... vale ancora??”",
+          "**Dille:**\n“Non vedo l'ora di sabato. Ci vediamo alle 11.”"
+        ]
+      },
+      "hu": {
+        "titre": "Erősíts meg férfi módjára.",
+        "paragraphes": [
+          "**Ne ezt:**\n„Szóval... még áll a dolog??”",
+          "**Hanem ezt:**\n„Várom a szombatot. Találkozunk 11-kor.”"
+        ]
+      },
+      "sr": {
+        "titre": "Potvrdi kao muškarac.",
+        "paragraphes": [
+          "**Umesto:**\n„Pa... važi li još??”",
+          "**Reci:**\n„Radujem se suboti. Vidimo se u 11.”"
+        ]
+      },
+      "pt-BR": {
+        "titre": "Confirme como um homem.",
+        "paragraphes": [
+          "**Em vez de:**\n“Então... ainda tá de pé??”",
+          "**Diga:**\n“Ansioso pelo sábado. Te vejo às 11.”"
+        ]
+      },
+      "ro": {
+        "titre": "Confirmă ca un bărbat.",
+        "paragraphes": [
+          "**În loc de:**\n„Deci... mai rămâne valabil??”",
+          "**Spune-i:**\n„Abia aștept sâmbăta. Ne vedem la 11.”"
+        ]
+      },
+      "de": {
+        "titre": "Bestätige wie ein Mann.",
+        "paragraphes": [
+          "**Statt:**\n„Also... steht das noch??“",
+          "**Sag:**\n„Ich freu mich auf Samstag. Bis um 11.“"
+        ]
+      },
+      "tr": {
+        "titre": "Bir erkek gibi teyit et.",
+        "paragraphes": [
+          "**Deme:**\n“Yani... hâlâ geçerli mi??”",
+          "**De ki:**\n“Cumartesiyi dört gözle bekliyorum. 11'de görüşürüz.”"
+        ]
+      },
+      "lv": {
+        "titre": "Apstiprini kā vīrietis.",
+        "paragraphes": [
+          "**Nevis:**\n„Tātad... vēl spēkā??”",
+          "**Saki:**\n„Gaidu sestdienu. Tiekamies 11:00.”"
+        ]
+      },
+      "cs": {
+        "titre": "Potvrď to jako chlap.",
+        "paragraphes": [
+          "**Místo:**\n„Takže... platí to ještě??“",
+          "**Řekni:**\n„Těším se na sobotu. Uvidíme se v 11.“"
+        ]
+      },
+      "sk": {
+        "titre": "Potvrď to ako chlap.",
+        "paragraphes": [
+          "**Namiesto:**\n„Takže... platí to ešte??“",
+          "**Povedz:**\n„Teším sa na sobotu. Uvidíme sa o 11.“"
+        ]
+      },
+      "es": {
+        "titre": "Confirma como un hombre.",
+        "paragraphes": [
+          "**En vez de:**\n“Entonces... ¿¿sigue en pie??”",
+          "**Dile:**\n“Tengo ganas de que llegue el sábado. Nos vemos a las 11.”"
+        ]
+      }
+    },
+    {
+      "type": "conseil",
+      "en": {
+        "titre": "The rule underneath all of it",
+        "paragraphes": [
+          "A clear question is a kind one.\nShe always knows where she stands.",
+          "**A boy hints.**\n**A man asks.**"
+        ]
+      },
+      "el": {
+        "titre": "Ο κανόνας πίσω από όλα",
+        "paragraphes": [
+          "Μια καθαρή ερώτηση είναι ευγενική. Ξέρει πάντα πού βρίσκεται.",
+          "**Το αγόρι υπονοεί.**\n**Ο άντρας ρωτάει.**"
+        ]
+      },
+      "es-419": {
+        "titre": "La regla detrás de todo",
+        "paragraphes": [
+          "Una pregunta clara es amable. Ella siempre sabe a qué atenerse.",
+          "**Un niño insinúa.**\n**Un hombre pregunta.**"
+        ]
+      },
+      "it": {
+        "titre": "La regola dietro a tutto",
+        "paragraphes": [
+          "Una domanda chiara è gentile. Lei sa sempre dove si trova.",
+          "**Un ragazzino allude.**\n**Un uomo chiede.**"
+        ]
+      },
+      "hu": {
+        "titre": "A szabály mindezek mögött",
+        "paragraphes": [
+          "A tiszta kérdés kedves kérdés. Mindig tudja, hányadán áll.",
+          "**A kisfiú célozgat.**\n**A férfi kérdez.**"
+        ]
+      },
+      "sr": {
+        "titre": "Pravilo iza svega",
+        "paragraphes": [
+          "Jasno pitanje je ljubazno. Uvek zna na čemu je.",
+          "**Dečak nagoveštava.**\n**Muškarac pita.**"
+        ]
+      },
+      "pt-BR": {
+        "titre": "A regra por trás de tudo",
+        "paragraphes": [
+          "Uma pergunta clara é gentil. Ela sempre sabe onde está pisando.",
+          "**O garoto dá indiretas.**\n**O homem pergunta.**"
+        ]
+      },
+      "ro": {
+        "titre": "Regula din spatele tuturor",
+        "paragraphes": [
+          "O întrebare clară e una blândă. Știe mereu unde se află.",
+          "**Băiatul face aluzii.**\n**Bărbatul întreabă.**"
+        ]
+      },
+      "de": {
+        "titre": "Die Regel hinter allem",
+        "paragraphes": [
+          "Eine klare Frage ist eine freundliche. Sie weiß immer, woran sie ist.",
+          "**Ein Junge deutet an.**\n**Ein Mann fragt.**"
+        ]
+      },
+      "tr": {
+        "titre": "Hepsinin altındaki kural",
+        "paragraphes": [
+          "Net bir soru naziktir. Nerede durduğunu hep bilir.",
+          "**Çocuk ima eder.**\n**Adam sorar.**"
+        ]
+      },
+      "lv": {
+        "titre": "Noteikums aiz visa",
+        "paragraphes": [
+          "Skaidrs jautājums ir laipns. Viņa vienmēr zina, kur stāv.",
+          "**Puika mājina.**\n**Vīrietis jautā.**"
+        ]
+      },
+      "cs": {
+        "titre": "Pravidlo za tím vším",
+        "paragraphes": [
+          "Jasná otázka je laskavá. Vždycky ví, na čem je.",
+          "**Kluk naznačuje.**\n**Chlap se zeptá.**"
+        ]
+      },
+      "sk": {
+        "titre": "Pravidlo za tým všetkým",
+        "paragraphes": [
+          "Jasná otázka je láskavá. Vždy vie, na čom je.",
+          "**Chlapec naznačuje.**\n**Muž sa opýta.**"
+        ]
+      },
+      "es": {
+        "titre": "La regla detrás de todo",
+        "paragraphes": [
+          "Una pregunta clara es amable. Ella siempre sabe a qué atenerse.",
+          "**Un niño insinúa.**\n**Un hombre pregunta.**"
+        ]
+      }
+    },
+    {
+      "type": "suivre",
+      "en": {
+        "gras": "Follow",
+        "suite": "what's next."
+      },
+      "el": {
+        "gras": "Ακολούθησε",
+        "milieu": " για να μη χάσεις",
+        "suite": "τι έρχεται μετά."
+      },
+      "es-419": {
+        "gras": "Sígueme",
+        "milieu": " para no perderte",
+        "suite": "lo que viene."
+      },
+      "it": {
+        "gras": "Seguimi",
+        "milieu": " per non perderti",
+        "suite": "il prossimo."
+      },
+      "hu": {
+        "gras": "Kövess,",
+        "milieu": " hogy ne maradj le",
+        "suite": "a következőről."
+      },
+      "sr": {
+        "gras": "Zaprati",
+        "milieu": " da ne propustiš",
+        "suite": "šta sledi."
+      },
+      "pt-BR": {
+        "gras": "Me siga",
+        "milieu": " para não perder",
+        "suite": "o que vem por aí."
+      },
+      "ro": {
+        "gras": "Urmărește-mă",
+        "milieu": " ca să nu ratezi",
+        "suite": "ce urmează."
+      },
+      "de": {
+        "gras": "Folge mir",
+        "milieu": ", damit du nichts",
+        "suite": "verpasst."
+      },
+      "tr": {
+        "gras": "Takip et,",
+        "milieu": " sıradakini",
+        "suite": "kaçırma."
+      },
+      "lv": {
+        "gras": "Seko,",
+        "milieu": " lai nepalaistu garām",
+        "suite": "nākamo."
+      },
+      "cs": {
+        "gras": "Sleduj mě,",
+        "milieu": " ať ti neuteče",
+        "suite": "další díl."
+      },
+      "sk": {
+        "gras": "Sleduj ma,",
+        "milieu": " nech ti neujde",
+        "suite": "ďalšia časť."
+      },
+      "es": {
+        "gras": "Sígueme",
+        "milieu": " para no perderte",
+        "suite": "lo que viene."
+      }
+    }
+  ]
+}

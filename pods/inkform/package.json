@@ -1,0 +1,25 @@
+{
+  "name": "pod-inkform",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Podz 44 — remakes de @inkform.fit (guides de musculation pour femmes, son personnage dessiné : « IDENTIFY YOUR BODY TYPE ») pour Calyra, au palier 1 (7 langues) : SES slides au pixel près, ses textes effacés sans IA et réécrits dans chaque langue ; sa slide de pub (une autre appli) devient la slide Calyra, juste après sa slide nutrition.",
+  "dependencies": {
+    "@napi-rs/canvas": "^0.1.65"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.4",
+    "typescript": "^7.0.2"
+  },
+  "scripts": {
+    "typecheck": "tsc -p .",
+    "veille": "NODE_USE_ENV_PROXY=1 node atelier/cli-veille.ts",
+    "rendu": "NODE_USE_ENV_PROXY=1 node atelier/cli-rendu.ts",
+    "apercu": "NODE_USE_ENV_PROXY=1 node atelier/cli-rendu.ts",
+    "livrer": "NODE_USE_ENV_PROXY=1 node atelier/cli-livrer.ts",
+    "etat": "NODE_USE_ENV_PROXY=1 node atelier/cli-etat.ts",
+    "boite": "NODE_USE_ENV_PROXY=1 node atelier/cli-boite.ts",
+    "zones": "node atelier/cli-zones.ts",
+    "source": "node atelier/cli-source.ts"
+  }
+}

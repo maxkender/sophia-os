@@ -34,10 +34,10 @@
   "titre": "original sound",
   "url": "https://www.tiktok.com/music/original-sound-7695559841083427592"
  },
- "notes": "Preuve : « 10/10 hobbies that actually work if you have adhd » de @traceygreen589 (704,7 k vues, 11/11), même gabarit que tg-001, loisirs différents (chantier de l'AGENT.md : sa famille 705 k sur d'autres loisirs). Slide 3 « going to a museum alone » : le logo d'Artura sur une salle de musée de la banque (smart_girl, b4cfdb1a), cta B « artura gives me one painting a day and the story behind it, in a few minutes ». Slide 5 « trail running » : le logo d'Atala sur une coureuse de la banque vue de loin (clean_girl_run, 2000d9a6), cta B « atala builds my runs around my goal and adjusts them every week ». Couverture : l'IRM de tg-001. Escalade, poterie et batterie en Seedream (images/photos, 5 images dont 2 refaites : 0,15 $).",
+ "notes": "Preuve : « 10/10 hobbies that actually work if you have adhd » de @traceygreen589 (704,7 k vues, 11/11), même gabarit que tg-001, loisirs différents (chantier de l'AGENT.md : sa famille 705 k sur d'autres loisirs). Slide 3 « going to a museum alone » : le logo d'Artura sur une salle de musée de la banque (smart_girl, b4cfdb1a), cta B « artura gives me one painting a day and the story behind it, in a few minutes ». Slide 5 « trail running » : le logo d'Atala sur une coureuse de la banque vue de loin (clean_girl_run, 2000d9a6), cta B « atala builds my runs around my goal and adjusts them every week ». Couverture : l'IRM de tg-001. Escalade, poterie et batterie en Seedream (images/photos, 5 images dont 2 refaites : 0,15 $). · 01/12 : la slide Atala devient une slide Calyra (« eating more fish », angle « manger plus sain, comprendre son assiette » d'Adrien, photo de repas de la banque, sans logo ni « pro tip »).",
  "banque": {
   "images/banque/musee.jpg": "b4cfdb1a-9bd1-4715-801b-91c19cf5e603",
-  "images/banque/trail.jpg": "2000d9a6-49ae-4a21-affb-4d110119fb51"
+  "images/banque/repas-002.jpg": "47d174b7-2bf3-4f94-af43-627c28e68e1b"
  },
  "slides": [
   {
@@ -353,100 +353,136 @@
    }
   },
   {
-   "type": "atala",
-   "photo": "images/banque/trail.jpg",
+   "type": "calyra",
+   "photo": "images/banque/repas-002.jpg",
    "cadrage": {
-    "y": 0.7
+    "y": 0.5
    },
    "en": {
-    "nom": "trail running",
-    "accroche": "new ground _every step_, so you _can't zone out_",
+    "nom": "eating more fish",
+    "accroche": "the easiest _healthy dinner_",
     "colonne": [
-     "roots, rocks and hills keep giving your brain something new to read, and a race date gives it a _real goal_",
-     "_pro tip_: atala builds my runs around my goal and adjusts them every week"
+     "fish is quick, full of protein and good fats, and a fast recipe is one a busy brain actually finishes",
+     "i snapped my fish dinners with the calyra app and saw how much protein one fillet gives"
     ],
-    "chute": "start with a flat park trail, walk the hills"
-   },
-   "fr": {
-    "nom": "le trail",
-    "accroche": "un nouveau sol _à chaque pas_, impossible de _décrocher_",
-    "colonne": [
-     "racines, cailloux, côtes : ton cerveau a toujours du neuf à lire, et une date de course lui donne un _vrai objectif_",
-     "_petite astuce_: atala construit mes sorties autour de mon objectif et les ajuste chaque semaine"
-    ],
-    "chute": "commence sur un chemin plat dans un parc, marche dans les côtes"
-   },
-   "hu": {
-    "nom": "terepfutás",
-    "accroche": "_minden lépés_ új talaj, nem tudsz _kikapcsolni_",
-    "colonne": [
-     "gyökerek, kövek és dombok adnak mindig valami újat az agynak, egy versenynap pedig _valódi célt_",
-     "_pro tip_: az atala a célomhoz igazítja a futásaimat, és minden héten finomít rajtuk"
-    ],
-    "chute": "kezdd egy sík parki ösvénnyel, a dombokon sétálj"
-   },
-   "it": {
-    "nom": "il trail running",
-    "accroche": "terreno nuovo _a ogni passo_, _impossibile staccare_",
-    "colonne": [
-     "radici, sassi e salite danno sempre qualcosa di nuovo da leggere al cervello, e la data di una gara gli dà un _vero obiettivo_",
-     "_piccolo consiglio_: atala costruisce le mie corse intorno al mio obiettivo e le adatta ogni settimana"
-    ],
-    "chute": "inizia da un sentiero piatto nel parco, cammina in salita"
-   },
-   "sr": {
-    "nom": "trail trčanje",
-    "accroche": "nova podloga _na svakom koraku_, ne možeš da _isključiš_",
-    "colonne": [
-     "korenje, kamenje i brda stalno daju mozgu nešto novo, a datum trke mu daje _pravi cilj_",
-     "_pro tip_: atala pravi moja trčanja prema mom cilju i prilagođava ih svake nedelje"
-    ],
-    "chute": "počni ravnom stazom u parku, uzbrdo hodaj"
-   },
-   "es-419": {
-    "nom": "trail running",
-    "accroche": "terreno nuevo _a cada paso_, _imposible desconectarte_",
-    "colonne": [
-     "raíces, piedras y subidas le dan algo nuevo que leer a tu cerebro, y la fecha de una carrera le da una _meta real_",
-     "_tip extra_: atala arma mis carreras según mi meta y las ajusta cada semana"
-    ],
-    "chute": "empieza en un sendero plano del parque, camina las subidas"
-   },
-   "el": {
-    "nom": "ορεινό τρέξιμο",
-    "accroche": "νέο έδαφος _σε κάθε βήμα_, _δεν αφαιρείσαι_",
-    "colonne": [
-     "ρίζες, πέτρες και ανηφόρες δίνουν συνέχεια κάτι νέο στο μυαλό σου, και η ημερομηνία ενός αγώνα του δίνει _πραγματικό στόχο_",
-     "_μικρό tip_: το atala χτίζει τα τρεξίματά μου γύρω από τον στόχο μου και τα προσαρμόζει κάθε εβδομάδα"
-    ],
-    "chute": "ξεκίνα από ένα επίπεδο μονοπάτι, περπάτα τις ανηφόρες"
-   },
-   "bg": {
-    "nom": "трейл бягане",
-    "accroche": "нов терен _на всяка крачка_, няма _изключване_",
-    "colonne": [
-     "корени, камъни и хълмове постоянно дават на мозъка ти нещо ново за четене, а дата на състезание му дава _истинска цел_",
-     "_съвет_: atala нагласява бяганията ми около целта ми и ги променя всяка седмица"
-    ],
-    "chute": "започни с равна пътека в парка, нагорнищата ги ходи"
+    "chute": "salmon, rice and one vegetable is enough"
    },
    "de": {
-    "nom": "trailrunning",
-    "accroche": "neuer boden _bei jedem schritt_, kein _abschalten_",
+    "nom": "mehr fisch essen",
+    "accroche": "das einfachste _gesunde abendessen_",
     "colonne": [
-     "wurzeln, steine und hügel geben deinem gehirn ständig etwas neues zu lesen, und ein wettkampftermin gibt ihm ein _echtes ziel_",
-     "_pro tipp_: atala baut meine läufe um mein ziel herum und passt sie jede woche an"
+     "fisch geht schnell, hat protein und gute fette, und ein kurzes rezept zieht ein volles gehirn durch",
+     "ich habe meinen fisch mit der calyra-app fotografiert und gesehen, wie viel protein ein filet hat"
     ],
-    "chute": "starte auf einem flachen parkweg, geh die hügel hoch"
+    "chute": "lachs, reis und ein gemüse reichen"
+   },
+   "bg": {
+    "nom": "да ядеш повече риба",
+    "accroche": "най-лесната _здравословна вечеря_",
+    "colonne": [
+     "рибата е бърза, с протеин и добри мазнини, а кратката рецепта е една, която зает мозък довършва",
+     "снимах рибните си вечери с приложението calyra и видях колко протеин дава едно филе"
+    ],
+    "chute": "сьомга, ориз и един зеленчук стигат"
+   },
+   "ro": {
+    "nom": "să mănânci mai mult pește",
+    "accroche": "cea mai simplă _cină sănătoasă_",
+    "colonne": [
+     "peștele e rapid, plin de proteine și grăsimi bune, iar o rețetă scurtă e una pe care un creier ocupat o termină",
+     "mi-am fotografiat cinele cu pește cu aplicația calyra și am văzut câte proteine dă un file"
+    ],
+    "chute": "somon, orez și o legumă ajung"
+   },
+   "hu": {
+    "nom": "több hal",
+    "accroche": "a _legkönnyebb_ egészséges vacsora",
+    "colonne": [
+     "a hal gyors, sok benne a fehérje és a jó zsír, egy gyors receptet pedig a nyüzsgő agy is befejez",
+     "a calyra alkalmazással lefotóztam a halas vacsoráimat, és láttam, mennyi fehérje van egy filében"
+    ],
+    "chute": "lazac, rizs és egy zöldség elég"
+   },
+   "sr": {
+    "nom": "više ribe",
+    "accroche": "najlakša _zdrava večera_",
+    "colonne": [
+     "riba je brza, puna proteina i dobrih masti, a brz recept je onaj koji zauzet mozak stvarno završi",
+     "slikala sam večere s ribom aplikacijom calyra i videla koliko proteina daje jedan file"
+    ],
+    "chute": "losos, pirinač i jedno povrće su dovoljni"
    },
    "pt-BR": {
-    "nom": "trail running",
-    "accroche": "terreno novo _a cada passo_, você _não desliga_",
+    "nom": "comer mais peixe",
+    "accroche": "o _jantar saudável_ mais fácil",
     "colonne": [
-     "raízes, pedras e subidas dão ao seu cérebro sempre algo novo pra ler, e a data de uma prova dá uma _meta real_",
-     "_dica_: o atala monta minhas corridas em torno do meu objetivo e ajusta toda semana"
+     "peixe é rápido, cheio de proteína e gorduras boas, e receita rápida é a que um cérebro ocupado termina",
+     "fotografei meus jantares de peixe com o app calyra e vi quanta proteína um filé tem"
     ],
-    "chute": "comece numa trilha plana de parque, suba caminhando"
+    "chute": "salmão, arroz e um legume já bastam"
+   },
+   "fr": {
+    "nom": "manger plus de poisson",
+    "accroche": "le _dîner sain_ le plus simple",
+    "colonne": [
+     "le poisson est rapide, plein de protéines et de bons gras, et une recette rapide, un cerveau pressé la finit",
+     "j'ai pris mes dîners de poisson en photo avec l'appli calyra : un filet, c'est beaucoup de protéines"
+    ],
+    "chute": "saumon, riz et un légume, ça suffit"
+   },
+   "it": {
+    "nom": "mangiare più pesce",
+    "accroche": "la _cena sana_ più facile",
+    "colonne": [
+     "il pesce è veloce, pieno di proteine e grassi buoni, e una ricetta veloce un cervello di corsa la finisce",
+     "ho fotografato le mie cene di pesce con l'app calyra: un filetto dà tante proteine"
+    ],
+    "chute": "salmone, riso e una verdura bastano"
+   },
+   "es-419": {
+    "nom": "comer más pescado",
+    "accroche": "la _cena sana_ más fácil",
+    "colonne": [
+     "el pescado es rápido, lleno de proteína y grasas buenas, y una receta rápida es una que un cerebro apurado sí termina",
+     "fotografié mis cenas de pescado con la app calyra: un filete da mucha proteína"
+    ],
+    "chute": "salmón, arroz y una verdura alcanzan"
+   },
+   "el": {
+    "nom": "να τρως πιο πολύ ψάρι",
+    "accroche": "το πιο εύκολο _υγιεινό δείπνο_",
+    "colonne": [
+     "το ψάρι είναι γρήγορο, γεμάτο πρωτεΐνη και καλά λιπαρά, και μια γρήγορη συνταγή την τελειώνει κι ένας βιαστικός εγκέφαλος",
+     "φωτογράφισα τα ψάρια μου με την εφαρμογή calyra: ένα φιλέτο δίνει πολλή πρωτεΐνη"
+    ],
+    "chute": "σολομός, ρύζι κι ένα λαχανικό αρκούν"
+   },
+   "tr": {
+    "nom": "daha çok balık yemek",
+    "accroche": "en kolay _sağlıklı akşam_ yemeği",
+    "colonne": [
+     "balık hızlı pişer, protein ve iyi yağlarla dolu, hızlı bir tarif de dağınık bir beynin bitirdiği tariftir",
+     "balık akşamlarımı calyra uygulamasıyla çektim, tek bir filetonun ne kadar protein verdiğini gördüm"
+    ],
+    "chute": "somon, pirinç ve bir sebze yeterli"
+   },
+   "lv": {
+    "nom": "ēst vairāk zivju",
+    "accroche": "vieglākās _veselīgās vakariņas_",
+    "colonne": [
+     "zivs gatavojas ātri, tajā ir olbaltumvielas un labie tauki, un ātru recepti izklaidīgas smadzenes pabeidz",
+     "fotografēju zivju vakariņas ar lietotni calyra un redzēju, cik olbaltumvielu dod viena fileja"
+    ],
+    "chute": "lasis, rīsi un viens dārzenis ir gana"
+   },
+   "cs": {
+    "nom": "jíst víc ryb",
+    "accroche": "nejsnazší _zdravá večeře_",
+    "colonne": [
+     "ryba je rychlá, plná bílkovin a dobrých tuků, a rychlý recept roztěkaný mozek opravdu dokončí",
+     "fotila jsem rybí večeře v aplikaci calyra a viděla, kolik bílkovin dá jeden filet"
+    ],
+    "chute": "losos, rýže a jedna zelenina stačí"
    }
   },
   {

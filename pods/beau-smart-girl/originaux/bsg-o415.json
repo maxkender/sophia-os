@@ -1,0 +1,54 @@
+{
+  "source_id": "bsg-o415",
+  "type_bleo": "full_test",
+  "titre": "les choses que j'ai apprises en écrivant un roman (même pas fini) #ecriture #pourtoi",
+  "musique_titre": "son original - martin",
+  "musique_url": "https://www.tiktok.com/music/son-original-martin-7513636940659559170",
+  "inspirations": [],
+  "notes": "full test. Accroche jamais faite chez nous, sans thème gagnant connu du label. cta A. Récit « je », aucun fait daté. Angle : écriture. Routine du 2/12 sur BLEO (par_jour 18 ; angle de placement du label lu avec node ../angle.mjs et appliqué à la slide Sophia ; toute la banque d'images, slide Sophia jamais sur une personne reconnaissable ni sur une appli concurrente ; son en rotation ; validation automatique à 1 h, donc aperçus relus avant dépôt). Jauge : 6 full tests et 12 déclinaisons ; seules les lignes 1 à 6 de la boîte se déclinent, donc 6 déclinaisons et 12 full tests. Lignes sautées : 7, 15 (« backed by science »), 8 et 10 (accroches de plus de 120 caractères), 9 (accroche exigée bancale), 11 (« tinas ai »), 12 (« neurosciences »), 13 (« je notes »), 14 (« ge things »).",
+  "slides": [
+    {
+      "position": 1,
+      "media_id": "6c223bce",
+      "texte_overlay": "les choses que j'ai apprises\nen écrivant un roman\n(même pas fini)",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    },
+    {
+      "position": 2,
+      "media_id": "f1875408",
+      "texte_overlay": "1. écrire tous les jours, même mal\n\nune page ratée\nvaut mieux qu'une page blanche.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    },
+    {
+      "position": 3,
+      "media_id": "9c01c2dc",
+      "texte_overlay": "2. lire comme une écrivaine\n\nje regarde comment les autres\ncommencent leurs chapitres.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    },
+    {
+      "position": 4,
+      "media_id": "682a264b",
+      "texte_overlay": "3. les personnages décident\n\nils font parfois\ntout autre chose que prévu.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    },
+    {
+      "position": 5,
+      "media_id": "a3c79e6e",
+      "texte_overlay": "4. couper, c'est écrire\n\nles meilleures phrases\nsont souvent les plus courtes.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    },
+    {
+      "position": 6,
+      "media_id": "9388b532",
+      "texte_overlay": "5. il faut avoir des choses à raconter\n\navant, je ne savais pas quoi écrire.\nmaintenant, j'apprends un truc sur le monde chaque matin. et chaque histoire vraie m'inspire un chapitre.",
+      "texte_sophia": "5. il faut avoir des choses à raconter\n\navant, je ne savais pas quoi écrire.\nmaintenant, j'ouvre l'appli Sophia chaque matin. et chaque histoire vraie m'inspire un chapitre.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    },
+    {
+      "position": 7,
+      "media_id": "517e3478",
+      "texte_overlay": "tu as déjà écrit une histoire ?",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    }
+  ]
+}

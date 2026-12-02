@@ -5,9 +5,9 @@
 export const POD = "originaux_tracey";
 /** Le compte modèle : @traceygreen589 (en anglais), ses listes « 10/10 hobbies that actually work if you have adhd » (UGC de Brainmaxx). */
 export const COMPTES_SOURCE = ["traceygreen589"] as const;
-/** Les applis servies, une slide chacune dans chaque post (demande d'Adrien du 24/11) : Atala (coach de course par IA) et Artura (histoire de l'art, une œuvre par jour), ids du catalogue de l'OS. */
+/** Les applis servies, une slide chacune dans chaque post : Calyra (compteur de calories par photo, à la place d'Atala depuis le 01/12, migration 0899) et Artura (histoire de l'art, une œuvre par jour), ids du catalogue de l'OS. */
 export const APPLICATIONS = [
-  { slug: "atala", id: "00000000-0000-4000-8000-000000000004", nom: "Atala" },
+  { slug: "calyra", id: "00000000-0000-4000-8000-000000000006", nom: "Calyra" },
   { slug: "artura", id: "00000000-0000-4000-8000-000000000005", nom: "Artura" },
 ] as const;
 /**

@@ -1,0 +1,60 @@
+{
+ "source_id": "am-o512",
+ "type_bleo": "full_test",
+ "titre": "White elephant gift exchange rules #men #christmas #whiteelephant #gifts #party",
+ "musique_titre": "the sopranos audio",
+ "musique_url": "https://www.tiktok.com/music/the-sopranos-audio-7454354398911744814",
+ "inspirations": [],
+ "notes": "cta B. CTA : A = conseil « use a micro-learning app like the Sophia app », dernier item ; B = 1re personne, dernier item ; C = un item parmi d'autres au milieu, « on the Sophia app ». BLEO, 02/12. Full test du jour (6 sur 10, jauge : 10 sur 32 ; thèmes de saison). Accroche jamais faite chez nous : aucun « white elephant » dans donnees/label.json. reference_url : slides du deck de référence 7691041507138112775, vérifiées en 200. Toute la banque, sans tri de fond (Adrien, 17/11) ; images neuves (aucune déjà livrée par le podz, aucune partagée avec un autre post du jour) ; slide Sophia sans personne.  Angle de placement du label (node ../angle.mjs, 02/12) appliqué à la slide Sophia — sinon : être celui qui est intéressant dans la pièce.",
+ "slides": [
+  {
+   "position": 1,
+   "media_id": "1210dcd2",
+   "texte_overlay": "White elephant gift exchange\nrules",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7691041507138112775/1.jpg"
+  },
+  {
+   "position": 2,
+   "media_id": "261f540b",
+   "texte_overlay": "1. Stick to the price cap",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7691041507138112775/2.jpg"
+  },
+  {
+   "position": 3,
+   "media_id": "134f4210",
+   "texte_overlay": "2. Useful beats funny",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7691041507138112775/3.jpg"
+  },
+  {
+   "position": 4,
+   "media_id": "13c48901",
+   "texte_overlay": "3. Steal without guilt. It's the game.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7691041507138112775/4.jpg"
+  },
+  {
+   "position": 5,
+   "media_id": "30ab8bb3",
+   "texte_overlay": "4. A good bottle always gets stolen",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7691041507138112775/5.jpg"
+  },
+  {
+   "position": 6,
+   "media_id": "294c71fb",
+   "texte_overlay": "5. Bring something with a story\n\nA strange object everyone asks about.",
+   "texte_sophia": "5. Bring something with a story\n\nI find odd facts on the Sophia app.\nEveryone asks about it.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7691041507138112775/6.jpg"
+  },
+  {
+   "position": 7,
+   "media_id": "31141744",
+   "texte_overlay": "6. Laugh when you lose yours",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7691041507138112775/7.jpg"
+  },
+  {
+   "position": 8,
+   "media_id": "8af310ff",
+   "texte_overlay": "7. Never re-gift to the same group",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7691041507138112775/8.jpg"
+  }
+ ]
+}

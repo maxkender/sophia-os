@@ -29,10 +29,10 @@
   "titre": "original sound",
   "url": "https://www.tiktok.com/music/original-sound-7695559841083427592"
  },
- "notes": "Full test (pas de post source) : « 10/10 hobbies to replace scrolling if you have adhd », une accroche jamais faite chez nous, au format « 10/10 … if you have adhd » de @traceygreen589 (sa famille à 705 k, 532 k, 169 k). Slide Atala sur une photo de course de la banque (1566b9ba), slide Artura sur un tableau ou un musée de la banque (603c3a70), cta A pour les deux. Les autres loisirs en Seedream.",
+ "notes": "Full test (pas de post source) : « 10/10 hobbies to replace scrolling if you have adhd », une accroche jamais faite chez nous, au format « 10/10 … if you have adhd » de @traceygreen589 (sa famille à 705 k, 532 k, 169 k). Slide Atala sur une photo de course de la banque (1566b9ba), slide Artura sur un tableau ou un musée de la banque (603c3a70), cta A pour les deux. Les autres loisirs en Seedream. · 01/12 : la slide Atala devient une slide Calyra (« looking at your plate », angle « manger plus sain, comprendre son assiette » d'Adrien, photo de repas de la banque, sans logo ni « pro tip »).",
  "banque": {
-  "images/banque/c-tresse.jpg": "1566b9ba-05dc-4268-8c14-793efac97a33",
-  "images/banque/a-bal.jpg": "603c3a70-3146-449e-83a1-56f728f5cffb"
+  "images/banque/a-bal.jpg": "603c3a70-3146-449e-83a1-56f728f5cffb",
+  "images/banque/repas-001.jpg": "15a117f4-4f24-4032-8cff-6c908129465a"
  },
  "slides": [
   {
@@ -351,100 +351,136 @@
    }
   },
   {
-   "type": "atala",
-   "photo": "images/banque/c-tresse.jpg",
+   "type": "calyra",
+   "photo": "images/banque/repas-001.jpg",
    "cadrage": {
     "y": 0.5
    },
    "en": {
-    "nom": "running",
-    "accroche": "your hands _can't scroll_ when you're _moving_",
+    "nom": "looking at your plate",
+    "accroche": "scroll your _meals_ instead",
     "colonne": [
-     "a run gives a restless brain the movement it was looking for in the feed, and a goal gives it a _reason_ to come back",
-     "_pro tip_: i use atala, an ai running coach that plans my week around my goal"
+     "you get the same quick hit as scrolling, except now you learn something about what you eat",
+     "i snap my plate with the calyra app and look at the protein, carbs and fat instead of reels"
     ],
-    "chute": "put the phone in airplane mode and go"
-   },
-   "bg": {
-    "nom": "бягане",
-    "accroche": "ръцете _не скролват_, когато _се движиш_",
-    "colonne": [
-     "бягането дава на неспокойния мозък движението, което е търсил във фийда, а целта дава _причина_",
-     "_съвет_: ползвам atala, ai треньор по бягане, който планира седмицата ми около целта ми"
-    ],
-    "chute": "телефона на самолетен режим и тръгвай"
+    "chute": "one week of plates teaches you a lot"
    },
    "de": {
-    "nom": "laufen",
-    "accroche": "beim laufen kannst du _nicht scrollen_",
+    "nom": "deinen teller anschauen",
+    "accroche": "scroll lieber _deine mahlzeiten_",
     "colonne": [
-     "laufen gibt dem unruhigen gehirn die bewegung, die es im feed gesucht hat, und ein ziel einen _grund_",
-     "_pro tipp_: ich nutze atala, einen ki-laufcoach, der meine woche um mein ziel herum plant"
+     "derselbe schnelle kick wie beim scrollen, nur lernst du etwas über dein essen",
+     "ich fotografiere meinen teller mit der calyra-app und schaue protein und fett statt reels"
     ],
-    "chute": "handy in den flugmodus und los"
+    "chute": "eine woche teller lehrt dich viel"
    },
-   "el": {
-    "nom": "τρέξιμο",
-    "accroche": "τα χέρια _δεν σκρολάρουν_ όταν _κινείσαι_",
+   "bg": {
+    "nom": "да гледаш чинията си",
+    "accroche": "скролвай _храната си_ вместо това",
     "colonne": [
-     "το τρέξιμο δίνει στο ανήσυχο μυαλό την κίνηση που έψαχνε, και ο στόχος έναν _λόγο_",
-     "_μικρό tip_: χρησιμοποιώ το atala, έναν ai προπονητή τρεξίματος που οργανώνει την εβδομάδα μου γύρω από τον στόχο μου"
+     "получаваш същия бърз кик като при скролване, но научаваш нещо за това какво ядеш",
+     "снимам чинията си с приложението calyra и гледам протеина и мазнините вместо рийлс"
     ],
-    "chute": "βάλε το κινητό σε πτήση και φύγε"
+    "chute": "една седмица чинии те учи много"
    },
-   "es-419": {
-    "nom": "correr",
-    "accroche": "tus manos _no scrollean_ mientras te _mueves_",
+   "ro": {
+    "nom": "să te uiți la farfurie",
+    "accroche": "derulează _mesele tale_ în schimb",
     "colonne": [
-     "correr le da a un cerebro inquieto el movimiento que buscaba en el feed, y una meta le da un _motivo_ para volver",
-     "_tip extra_: uso atala, un coach de running con ia que planea mi semana según mi meta"
+     "primești același impuls rapid ca la scroll, doar că acum înveți ceva despre ce mănânci",
+     "îmi fotografiez farfuria cu aplicația calyra și mă uit la proteine și grăsimi în loc de reels"
     ],
-    "chute": "pon el celular en modo avión y sal"
-   },
-   "fr": {
-    "nom": "courir",
-    "accroche": "tes mains _ne peuvent pas scroller_ quand tu _bouges_",
-    "colonne": [
-     "courir donne à un cerveau agité le mouvement qu'il cherchait dans le feed, et un but lui donne une _raison_ de revenir",
-     "_petite astuce_: j'utilise atala, un coach de course par ia qui planifie ma semaine selon mon objectif"
-    ],
-    "chute": "mets le téléphone en mode avion et pars"
+    "chute": "o săptămână de farfurii te învață mult"
    },
    "hu": {
-    "nom": "futás",
-    "accroche": "_mozgás_ közben nem tudsz _görgetni_",
+    "nom": "nézd a tányérod",
+    "accroche": "görgesd _az ételeidet_",
     "colonne": [
-     "a futás megadja a nyugtalan agynak a mozgást, amit a feedben keresett, egy cél pedig _okot_ ad a visszatérésre",
-     "_pro tip_: az atala appot használom, egy ai futóedzőt, ami a célomhoz igazítja a hetemet"
+     "ugyanaz a gyors löket, mint görgetésnél, csak közben megtudsz valamit arról, mit eszel",
+     "a calyra alkalmazással lefotózom a tányérom, és a makrókat nézem reelek helyett"
     ],
-    "chute": "tedd repülő módba a telefont, és indulj"
-   },
-   "it": {
-    "nom": "correre",
-    "accroche": "le mani _non scrollano_ mentre ti _muovi_",
-    "colonne": [
-     "la corsa dà a un cervello irrequieto il movimento che cercava nel feed, e un obiettivo gli dà un _motivo_ per tornare",
-     "_piccolo consiglio_: uso atala, un coach di corsa con l'ia che organizza la mia settimana intorno al mio obiettivo"
-    ],
-    "chute": "metti il telefono in modalità aereo ed esci"
-   },
-   "pt-BR": {
-    "nom": "correr",
-    "accroche": "as mãos _não rolam a tela_ quando você _se move_",
-    "colonne": [
-     "correr dá ao cérebro inquieto o movimento que ele buscava no feed, e uma meta dá um _motivo_ pra voltar",
-     "_dica_: eu uso o atala, um coach de corrida com ia que planeja minha semana em torno do meu objetivo"
-    ],
-    "chute": "coloque o celular no modo avião e vá"
+    "chute": "egy hét tányér sokat tanít"
    },
    "sr": {
-    "nom": "trčanje",
-    "accroche": "ne možeš da _skroluješ_ dok se _krećeš_",
+    "nom": "gledaj svoj tanjir",
+    "accroche": "skroluj _svoje obroke_",
     "colonne": [
-     "trčanje daje nemirnom mozgu pokret koji je tražio u feedu, a cilj mu daje _razlog_ da se vrati",
-     "_pro tip_: koristim aplikaciju atala, ai trenera za trčanje koji mi planira nedelju prema cilju"
+     "isti brzi osećaj kao skrolovanje, samo što sad učiš nešto o tome šta jedeš",
+     "slikam tanjir aplikacijom calyra i gledam makroe umesto rilsa"
     ],
-    "chute": "stavi telefon na avionski režim i kreni"
+    "chute": "nedelja tanjira te nauči mnogo"
+   },
+   "pt-BR": {
+    "nom": "olhar seu prato",
+    "accroche": "role _suas refeições_",
+    "colonne": [
+     "é o mesmo estímulo rápido de rolar o feed, só que agora você aprende algo sobre o que come",
+     "fotografo o prato com o app calyra e olho os macros em vez de reels"
+    ],
+    "chute": "uma semana de pratos ensina muito"
+   },
+   "fr": {
+    "nom": "regarder ton assiette",
+    "accroche": "fais défiler _tes repas_ à la place",
+    "colonne": [
+     "tu as le même petit shot que le scroll, sauf que tu apprends quelque chose sur ce que tu manges",
+     "je prends mon assiette avec l'appli calyra et je regarde protéines, glucides et lipides au lieu des reels"
+    ],
+    "chute": "une semaine d'assiettes t'apprend beaucoup"
+   },
+   "it": {
+    "nom": "guardare il tuo piatto",
+    "accroche": "scorri _i tuoi_ pasti invece",
+    "colonne": [
+     "hai la stessa scarica veloce dello scroll, ma impari qualcosa su quello che mangi",
+     "fotografo il piatto con l'app calyra e guardo proteine, carboidrati e grassi invece dei reel"
+    ],
+    "chute": "una settimana di piatti ti insegna tanto"
+   },
+   "es-419": {
+    "nom": "mirar tu plato",
+    "accroche": "mejor desliza _tus comidas_",
+    "colonne": [
+     "tienes el mismo golpe rápido que al hacer scroll, pero aprendes algo de lo que comes",
+     "fotografío mi plato con la app calyra y veo proteína, carbohidratos y grasa en vez de reels"
+    ],
+    "chute": "una semana de platos te enseña mucho"
+   },
+   "el": {
+    "nom": "κοίτα το πιάτο σου",
+    "accroche": "κάνε scroll _στα γεύματά_ σου",
+    "colonne": [
+     "παίρνεις το ίδιο γρήγορο χτύπημα με το scroll, αλλά μαθαίνεις κάτι για το τι τρως",
+     "φωτογραφίζω το πιάτο με την εφαρμογή calyra και βλέπω πρωτεΐνη, υδατάνθρακες, λιπαρά αντί για reels"
+    ],
+    "chute": "μια εβδομάδα πιάτα σου μαθαίνει πολλά"
+   },
+   "tr": {
+    "nom": "tabağına bakmak",
+    "accroche": "onun yerine _öğünlerini_ kaydır",
+    "colonne": [
+     "kaydırmanın verdiği o hızlı hissi alırsın, ama bu sefer ne yediğine dair bir şey öğrenirsin",
+     "tabağımı calyra uygulamasıyla çekip reels yerine protein, karbonhidrat ve yağa bakıyorum"
+    ],
+    "chute": "bir haftalık tabaklar çok şey öğretir"
+   },
+   "lv": {
+    "nom": "skatīties savā šķīvī",
+    "accroche": "ritini _maltītes_ nevis video",
+    "colonne": [
+     "tu saņem to pašu ātro prieku kā ritinot, tikai tagad uzzini kaut ko par to, ko ēd",
+     "fotografēju šķīvi ar lietotni calyra un skatos olbaltumvielas, ogļhidrātus un taukus, nevis reels"
+    ],
+    "chute": "nedēļa šķīvju iemāca daudz"
+   },
+   "cs": {
+    "nom": "dívat se na talíř",
+    "accroche": "scrolluj radši _svá jídla_",
+    "colonne": [
+     "dostaneš stejnou rychlou dávku jako ze scrollování, jen se dozvíš něco o tom, co jíš",
+     "fotím talíř v aplikaci calyra a místo reels koukám na bílkoviny, sacharidy a tuky"
+    ],
+    "chute": "týden talířů tě naučí hodně"
    }
   },
   {

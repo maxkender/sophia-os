@@ -19,7 +19,13 @@
   "pl": "10/10 umiejętności do nauczenia w jeden dzień!",
   "ro": "10/10 abilități pe care le înveți într-o zi!",
   "sv": "10/10 färdigheter du kan lära dig på en dag!",
-  "tr": "Bir günde öğrenebileceğin 10/10 beceri!"
+  "tr": "Bir günde öğrenebileceğin 10/10 beceri!",
+  "et": "10/10 oskust, mida saad õppida ühe päevaga!",
+  "fi": "10/10 taitoa, jotka opit yhdessä päivässä!",
+  "hr": "10/10 vještina koje možeš naučiti u jednom danu!",
+  "lt": "10/10 įgūdžių, kuriuos išmoksi per dieną!",
+  "no": "10/10 ferdigheter du kan lære på én dag!",
+  "sr": "10/10 veština koje možeš naučiti za jedan dan!"
  },
  "legendes": {
   "en": "10/10 Skills You Can Learn In A Day! #skills #learnontiktok #selfimprovement",
@@ -35,13 +41,19 @@
   "pl": "10/10 umiejętności do nauczenia w jeden dzień! #umiejętności #rozwójosobisty #nauka",
   "ro": "10/10 abilități pe care le înveți într-o zi! #abilități #dezvoltarepersonală #învățare",
   "sv": "10/10 färdigheter du kan lära dig på en dag! #färdigheter #självutveckling #lärande",
-  "tr": "Bir günde öğrenebileceğin 10/10 beceri! #beceriler #kişiselgelişim #öğrenme"
+  "tr": "Bir günde öğrenebileceğin 10/10 beceri! #beceriler #kişiselgelişim #öğrenme",
+  "et": "10/10 oskust, mida saad õppida ühe päevaga! #oskused #eneseareng #õppimine",
+  "fi": "10/10 taitoa, jotka opit yhdessä päivässä! #taidot #itsensäkehittäminen #oppiminen",
+  "hr": "10/10 vještina koje možeš naučiti u jednom danu! #vještine #osobnirazvoj #učenje",
+  "lt": "10/10 įgūdžių, kuriuos išmoksi per dieną! #įgūdžiai #saviugda #mokymasis",
+  "no": "10/10 ferdigheter du kan lære på én dag! #ferdigheter #selvutvikling #læring",
+  "sr": "10/10 veština koje možeš naučiti za jedan dan! #veštine #ličnirazvoj #učenje"
  },
  "musique": {
   "titre": "sonido original",
   "url": "https://www.tiktok.com/music/sonido-original-7301405245357132549"
  },
- "notes": "Variante de fa-002 (3,6 M). cta B. Sophia à l'étape 3 « KNOW A BIT ABOUT EVERYTHING ». Pas d'UnSwipe. Étapes en affiche comme les siennes, autres compétences (cravate, bouton, pneu, nœud de chaise), autres vidéos. en, de et pt (Portugal). 01/12 : ajouté en cs, hu, nl, pl, ro, sv et tr ; faute de vidéo native, le nœud de chaise devient 5 nœuds utiles en hu et le nœud en huit en ro.",
+ "notes": "Variante de fa-002 (3,6 M). cta B. Sophia à l'étape 3 « KNOW A BIT ABOUT EVERYTHING ». Pas d'UnSwipe. Étapes en affiche comme les siennes, autres compétences (cravate, bouton, pneu, nœud de chaise), autres vidéos. en, de et pt (Portugal). 01/12 : ajouté en cs, hu, nl, pl, ro, sv et tr ; faute de vidéo native, le nœud de chaise devient 5 nœuds utiles en hu et le nœud en huit en ro. 02/12 : ajouté en et, fi, hr, lt, no et sr ; faute de vidéo native du nœud de chaise, il devient le nœud en huit en lt et le nœud de pavillon en sr. Pas de sl (ni cravate ni nœud natifs).",
  "slides": [
   {
    "type": "couverture",
@@ -236,6 +248,78 @@
      ],
      "BİR GÜNDE",
      "ÖĞRENEBİLECEĞİN BECERİ"
+    ]
+   },
+   "et": {
+    "lignes": [
+     [
+      {
+       "t": "10/10",
+       "bronze": true
+      }
+     ],
+     "OSKUST, MIDA SAAD",
+     "ÕPPIDA ÜHE PÄEVAGA"
+    ]
+   },
+   "fi": {
+    "lignes": [
+     [
+      {
+       "t": "10/10",
+       "bronze": true
+      }
+     ],
+     "TAITOA, JOTKA OPIT",
+     "YHDESSÄ PÄIVÄSSÄ"
+    ]
+   },
+   "hr": {
+    "lignes": [
+     [
+      {
+       "t": "10/10",
+       "bronze": true
+      }
+     ],
+     "VJEŠTINA KOJE MOŽEŠ",
+     "NAUČITI U JEDNOM DANU"
+    ]
+   },
+   "lt": {
+    "lignes": [
+     [
+      {
+       "t": "10/10",
+       "bronze": true
+      }
+     ],
+     "ĮGŪDŽIŲ, KURIUOS",
+     "IŠMOKSI PER DIENĄ"
+    ]
+   },
+   "no": {
+    "lignes": [
+     [
+      {
+       "t": "10/10",
+       "bronze": true
+      }
+     ],
+     "FERDIGHETER DU KAN",
+     "LÆRE PÅ ÉN DAG"
+    ]
+   },
+   "sr": {
+    "lignes": [
+     [
+      {
+       "t": "10/10",
+       "bronze": true
+      }
+     ],
+     "VEŠTINA KOJE MOŽEŠ",
+     "NAUČITI ZA JEDAN DAN"
     ]
    }
   },
@@ -634,6 +718,180 @@
      "duree": "1:22",
      "avatar": "https://yt3.ggpht.com/ytc/AIdro_lVVA7KnzD4R-BDpQ4ddhofRXuCSQR8tnxsgZc-wiVYhw=s176-c-k-c0x00ffffff-no-rj"
     }
+   },
+   "et": {
+    "titre": [
+     "SEO",
+     [
+      {
+       "t": "LIPS",
+       "couleur": "#0231c5"
+      }
+     ],
+     "ALLA MINUTIGA"
+    ],
+    "tailles": [
+     104,
+     170,
+     84
+    ],
+    "sous": [
+     "30 minutit õppimist."
+    ],
+    "video": {
+     "id": "_JSp1Ktbg7c",
+     "titre": "kuidas siduda lipsu. lihtne ja kiire ja elegantne. Windsor sõlm.",
+     "chaine": "krawatomania",
+     "vues": "24 tuh vaatamist",
+     "date": "9 aasta eest",
+     "duree": "2:17",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_lftlgO-9SP9ptd0wyjD_o1KqcL3BwDd6ITAAZxSJoLxQ=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "fi": {
+    "titre": [
+     "SOLMI",
+     [
+      {
+       "t": "SOLMIO",
+       "couleur": "#0231c5"
+      }
+     ],
+     "ALLE MINUUTISSA"
+    ],
+    "tailles": [
+     104,
+     170,
+     84
+    ],
+    "sous": [
+     "30 minuuttia oppia."
+    ],
+    "video": {
+     "id": "uj0vF-NK-aY",
+     "titre": "Solmion solmiminen",
+     "chaine": "Matti Mattila",
+     "vues": "406 t. katselukertaa",
+     "date": "19 vuotta sitten",
+     "duree": "3.01",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_lYxQKGJyGmnHOkfv37WCRlVtp0jvL_9RxNopgfKcjvRT8=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "hr": {
+    "titre": [
+     "VEŽI",
+     [
+      {
+       "t": "KRAVATU",
+       "couleur": "#0231c5"
+      }
+     ],
+     "ZA MANJE OD MINUTE"
+    ],
+    "tailles": [
+     104,
+     170,
+     84
+    ],
+    "sous": [
+     "30 minuta za učenje."
+    ],
+    "video": {
+     "id": "b62Gb-deMsQ",
+     "titre": "Kako zavezati kravatu?",
+     "chaine": "e-kako portal",
+     "vues": "1,4 mil. pregleda",
+     "date": "prije 15 godina",
+     "duree": "1:14",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_m3nrvanl1fBQ5e2hBstn7MLCL1-8oDYsAKgEE-SwRqgMA=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "lt": {
+    "titre": [
+     "UŽSIRIŠK",
+     [
+      {
+       "t": "KAKLARAIŠTĮ",
+       "couleur": "#0231c5"
+      }
+     ],
+     "GREIČIAU NEI PER MINUTĘ"
+    ],
+    "tailles": [
+     104,
+     170,
+     84
+    ],
+    "sous": [
+     "30 minučių mokytis."
+    ],
+    "video": {
+     "id": "YQtn7tutj5s",
+     "titre": "Kaip užsirišti kaklaraištį - Windsor'o mazgas",
+     "chaine": "HARMMAN",
+     "vues": "79 tūkst. peržiūrų",
+     "date": "prieš 9 metus",
+     "duree": "01:33",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_lz8h36dEVXoibkOpLDQ7Etr9DVl_rfPgNVTl8aeHOlgQ=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "no": {
+    "titre": [
+     "KNYT EN",
+     [
+      {
+       "t": "SLIPS",
+       "couleur": "#0231c5"
+      }
+     ],
+     "PÅ UNDER ETT MINUTT"
+    ],
+    "tailles": [
+     104,
+     170,
+     84
+    ],
+    "sous": [
+     "30 minutter å lære."
+    ],
+    "video": {
+     "id": "d4neoo5WBoU",
+     "titre": "hvordan a knytte en slips enkel",
+     "chaine": "krawatomania",
+     "vues": "207k avspillinger",
+     "date": "for 10 år siden",
+     "duree": "1:59",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_lftlgO-9SP9ptd0wyjD_o1KqcL3BwDd6ITAAZxSJoLxQ=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "sr": {
+    "titre": [
+     "VEŽI",
+     [
+      {
+       "t": "KRAVATU",
+       "couleur": "#0231c5"
+      }
+     ],
+     "ZA MANJE OD MINUTA"
+    ],
+    "tailles": [
+     104,
+     170,
+     84
+    ],
+    "sous": [
+     "30 minuta za učenje."
+    ],
+    "video": {
+     "id": "mbvDoOfdK0A",
+     "titre": "Učimo vezati kravatu: Korak po korak do savršenog čvora",
+     "chaine": "Imagine Interactive TV",
+     "vues": "94 hilj. pregleda",
+     "date": "pre 8 godina",
+     "duree": "1.00",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_l1rOe0l300xFnF4KtmW0Tl-T51rFJV3JtPZdtmM9PBmw=s176-c-k-c0x00ffffff-no-rj"
+    }
    }
   },
   {
@@ -1031,6 +1289,180 @@
      "duree": "2:25",
      "avatar": "https://yt3.ggpht.com/d96ix7zdoloFaeL-RuSbKR7WJC8QtrP7PfC05f_5lMs_4s9oNp2-BfXsrBYt06DXbgN6eHp5LpY=s176-c-k-c0x00ffffff-no-rj"
     }
+   },
+   "et": {
+    "titre": [
+     "ÕMBLE KÜLGE",
+     [
+      {
+       "t": "NÖÖP",
+       "couleur": "#e3161d"
+      }
+     ],
+     "MIS IIAL EI KUKU ÄRA"
+    ],
+    "tailles": [
+     104,
+     170,
+     84
+    ],
+    "sous": [
+     "20 minutit õppimist."
+    ],
+    "video": {
+     "id": "9rvCxfFDLOU",
+     "titre": "4 auguga nööbi õmblemine",
+     "chaine": "Parandustööd",
+     "vues": "181 vaatamist",
+     "date": "8 kuu eest",
+     "duree": "2:36",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_nOWe4S6b29fbPkg93PDibrKRQTYWczUyLo_mKEpzpASZp98SZsf1etvnv92v_B6OhtLA=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "fi": {
+    "titre": [
+     "OMPELE",
+     [
+      {
+       "t": "NAPPI",
+       "couleur": "#e3161d"
+      }
+     ],
+     "JOKA EI IKINÄ IRTOA"
+    ],
+    "tailles": [
+     104,
+     170,
+     84
+    ],
+    "sous": [
+     "20 minuuttia oppia."
+    ],
+    "video": {
+     "id": "IpZ7DpjAkhQ",
+     "titre": "Napin ompelu",
+     "chaine": "Anu Vartiainen",
+     "vues": "15 t. katselukertaa",
+     "date": "6 vuotta sitten",
+     "duree": "2.50",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_njU8OHD_GmbxbVQh4fc8rBgDFJIPc9D-tPlv-qw1M=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "hr": {
+    "titre": [
+     "PRIŠIJ",
+     [
+      {
+       "t": "GUMB",
+       "couleur": "#e3161d"
+      }
+     ],
+     "KOJI NIKAD NE OTPADNE"
+    ],
+    "tailles": [
+     104,
+     170,
+     84
+    ],
+    "sous": [
+     "20 minuta za učenje."
+    ],
+    "video": {
+     "id": "Zuu4CFP-7rA",
+     "titre": "Kako zašiti gumb",
+     "chaine": "Liupka",
+     "vues": "23 tis. pregleda",
+     "date": "prije 8 godina",
+     "duree": "1:15",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_lFeqleljMFLZ8wCoSjyEGx5eLslVYcT5F8pIVK37SrT4g=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "lt": {
+    "titre": [
+     "PRISIŪK",
+     [
+      {
+       "t": "SAGĄ",
+       "couleur": "#e3161d"
+      }
+     ],
+     "KURI NIEKADA NENUKRIS"
+    ],
+    "tailles": [
+     104,
+     170,
+     84
+    ],
+    "sous": [
+     "20 minučių mokytis."
+    ],
+    "video": {
+     "id": "o-Et7we9pfE",
+     "titre": "Sagos su keturiomis skylutėmis prisiuvimas",
+     "chaine": "Konstravimas ir siuvimas su Ramune Saveliene",
+     "vues": "3,8 tūkst. peržiūrų",
+     "date": "prieš 3 metus",
+     "duree": "06:19",
+     "avatar": "https://yt3.ggpht.com/8vyX46HQb29T1gwBWve9M1_JJ0JvVIVuaFK2evwLyDy3Y2J8jBvoQgUzoYM3seqqj9NO0eccr68=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "no": {
+    "titre": [
+     "SY I EN",
+     [
+      {
+       "t": "KNAPP",
+       "couleur": "#e3161d"
+      }
+     ],
+     "SOM ALDRI FALLER AV"
+    ],
+    "tailles": [
+     104,
+     170,
+     84
+    ],
+    "sous": [
+     "20 minutter å lære."
+    ],
+    "video": {
+     "id": "7bA6l--ik1g",
+     "titre": "Sy i en knapp for hånd",
+     "chaine": "Hanne Kristin Dypedal",
+     "vues": "23k avspillinger",
+     "date": "for 7 år siden",
+     "duree": "3:41",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_mhustoxuGuBff0ftIizrX_13rmZBU9HRVM6q0kJXPkuOA=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "sr": {
+    "titre": [
+     "PRIŠIJ",
+     [
+      {
+       "t": "DUGME",
+       "couleur": "#e3161d"
+      }
+     ],
+     "KOJE NIKAD NE OTPADNE"
+    ],
+    "tailles": [
+     104,
+     170,
+     84
+    ],
+    "sous": [
+     "20 minuta za učenje."
+    ],
+    "video": {
+     "id": "akFyaqZdnDs",
+     "titre": "Kako prišiti dugme",
+     "chaine": "Liupka Srbija",
+     "vues": "36 hilj. pregleda",
+     "date": "pre 8 godina",
+     "duree": "1.15",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_nGIXJIAlWn4MFpZmyPiMHkUdX_hxUbO8f7Chws3XJyBQ=s176-c-k-c0x00ffffff-no-rj"
+    }
    }
   },
   {
@@ -1364,6 +1796,150 @@
      "texte": [
       "günde 5 dakika,",
       "her şeyden biraz bilmek için."
+     ]
+    },
+    "tailles": [
+     180,
+     206,
+     160
+    ]
+   },
+   "et": {
+    "titre": [
+     "TEA NATUKE",
+     [
+      {
+       "t": "KÕIGEST",
+       "couleur": "#1f4f14"
+      }
+     ],
+     "IGAKS JUHUKS"
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "5 minutit päevas,",
+      "et teada natuke kõigest."
+     ]
+    },
+    "tailles": [
+     180,
+     206,
+     160
+    ]
+   },
+   "fi": {
+    "titre": [
+     "TIEDÄ VÄHÄN",
+     [
+      {
+       "t": "KAIKESTA",
+       "couleur": "#1f4f14"
+      }
+     ],
+     "JOKA TILANTEESEEN"
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "5 minuuttia päivässä",
+      "tietääksesi vähän kaikesta."
+     ]
+    },
+    "tailles": [
+     180,
+     206,
+     160
+    ]
+   },
+   "hr": {
+    "titre": [
+     "ZNAJ",
+     [
+      {
+       "t": "PONEŠTO",
+       "couleur": "#1f4f14"
+      }
+     ],
+     "O SVEMU"
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "5 minuta dnevno",
+      "da znaš ponešto o svemu."
+     ]
+    },
+    "tailles": [
+     180,
+     206,
+     160
+    ]
+   },
+   "lt": {
+    "titre": [
+     "ŽINOK PO TRUPUTĮ",
+     [
+      {
+       "t": "APIE VISKĄ",
+       "couleur": "#1f4f14"
+      }
+     ],
+     "BET KURIAI PROGAI"
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "5 minutės per dieną,",
+      "kad žinotum po truputį apie viską."
+     ]
+    },
+    "tailles": [
+     180,
+     206,
+     160
+    ]
+   },
+   "no": {
+    "titre": [
+     "VIT LITT",
+     [
+      {
+       "t": "OM ALT",
+       "couleur": "#1f4f14"
+      }
+     ],
+     "TIL ENHVER TID"
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "5 minutter om dagen",
+      "for å kunne litt om alt."
+     ]
+    },
+    "tailles": [
+     180,
+     206,
+     160
+    ]
+   },
+   "sr": {
+    "titre": [
+     "ZNAJ",
+     [
+      {
+       "t": "PONEŠTO",
+       "couleur": "#1f4f14"
+      }
+     ],
+     "O SVEMU"
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "5 minuta dnevno",
+      "da znaš ponešto o svemu."
      ]
     },
     "tailles": [
@@ -1768,6 +2344,180 @@
      "duree": "2:03",
      "avatar": "https://yt3.ggpht.com/7nDosc68H83OesMZMYliKjLRP-J8lVxq21FSrgVJTNsEXxoUAAufgCxRxFPJakaDzdp0eqcq=s176-c-k-c0x00ffffff-no-rj"
     }
+   },
+   "et": {
+    "titre": [
+     "VAHETA",
+     [
+      {
+       "t": "REHV",
+       "couleur": "#4913cd"
+      }
+     ],
+     "KEDAGI APPI KUTSUMATA"
+    ],
+    "tailles": [
+     104,
+     170,
+     84
+    ],
+    "sous": [
+     "1 tund õppimist."
+    ],
+    "video": {
+     "id": "0dpZqXDvIIE",
+     "titre": "Rehvivahetus (Pikk)",
+     "chaine": "Aurem Auto",
+     "vues": "2,5 tuh vaatamist",
+     "date": "6 aasta eest",
+     "duree": "3:22",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_ncsK7owavfekSQ_BAgXCSNyKbwMUkej_cRsCrp6hUYeQ=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "fi": {
+    "titre": [
+     "VAIHDA",
+     [
+      {
+       "t": "RENGAS",
+       "couleur": "#4913cd"
+      }
+     ],
+     "SOITTAMATTA KENELLEKÄÄN"
+    ],
+    "tailles": [
+     104,
+     170,
+     84
+    ],
+    "sous": [
+     "1 tunti oppia."
+    ],
+    "video": {
+     "id": "CLhwPcy0OzA",
+     "titre": "Auton renkaiden vaihto – näin näppärästi teet sen itse",
+     "chaine": "MartatTV",
+     "vues": "34 t. katselukertaa",
+     "date": "7 vuotta sitten",
+     "duree": "1.56",
+     "avatar": "https://yt3.ggpht.com/o8OJKY6UXOeGLRZk0YT_pmwmLHMBJ1H8Fb3niu6q7CsGlEqDxc4uO0Mpug2zjLRq4TB-X8EfnA=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "hr": {
+    "titre": [
+     "PROMIJENI",
+     [
+      {
+       "t": "KOTAČ",
+       "couleur": "#4913cd"
+      }
+     ],
+     "BEZ ZVANJA POMOĆI"
+    ],
+    "tailles": [
+     104,
+     170,
+     84
+    ],
+    "sous": [
+     "1 sat za učenje."
+    ],
+    "video": {
+     "id": "zxZ0OE0iHAE",
+     "titre": "Kako zamijeniti kotač na autu u nekoliko poteza? - Ispravno je sigurno by CVH",
+     "chaine": "AutoMarket.hr",
+     "vues": "136 tis. pregleda",
+     "date": "prije 5 godina",
+     "duree": "4:03",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_nREY8nVC6PX8YVzDJtS4gD45D9mduzL9etuxfoY8m5CCQ=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "lt": {
+    "titre": [
+     "PAKEISK",
+     [
+      {
+       "t": "RATĄ",
+       "couleur": "#4913cd"
+      }
+     ],
+     "NESKAMBINDAMAS NIEKAM"
+    ],
+    "tailles": [
+     104,
+     170,
+     84
+    ],
+    "sous": [
+     "1 valanda mokytis."
+    ],
+    "video": {
+     "id": "iI9Q_fzdH_Q",
+     "titre": "MOKSLO ŽIRNIAI - Kaip pakeisti lengvojo automobilio ratą?",
+     "chaine": "VTDKtv",
+     "vues": "9,7 tūkst. peržiūrų",
+     "date": "prieš 10 metų",
+     "duree": "02:26",
+     "avatar": "https://yt3.ggpht.com/RrRQ185xG1Soge1n3-Oo30KU7_R_NMty7HYWomcUWWGPcw3YeusvAUnkn7fQFeDzBlPoEe69toA=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "no": {
+    "titre": [
+     "SKIFT",
+     [
+      {
+       "t": "HJUL",
+       "couleur": "#4913cd"
+      }
+     ],
+     "UTEN Å RINGE NOEN"
+    ],
+    "tailles": [
+     104,
+     170,
+     84
+    ],
+    "sous": [
+     "1 time å lære."
+    ],
+    "video": {
+     "id": "ZkGriv34lQo",
+     "titre": "Slik skifter du hjul på bilen din",
+     "chaine": "NAF",
+     "vues": "13k avspillinger",
+     "date": "for 1 år siden",
+     "duree": "2:27",
+     "avatar": "https://yt3.ggpht.com/WQLn3qFMWSHjemCoPyUoy-rDPCc3IGPI_N_q0UVkz1n9H07FH5EQZY6ND4zde480zV6jmv4qtQ=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "sr": {
+    "titre": [
+     "PROMENI",
+     [
+      {
+       "t": "TOČAK",
+       "couleur": "#4913cd"
+      }
+     ],
+     "BEZ ZVANJA POMOĆI"
+    ],
+    "tailles": [
+     104,
+     170,
+     84
+    ],
+    "sous": [
+     "1 sat za učenje."
+    ],
+    "video": {
+     "id": "hDzPTQW-7q0",
+     "titre": "Kako zameniti točak?",
+     "chaine": "InternetProdajaGuma",
+     "vues": "41 hilj. pregleda",
+     "date": "pre 13 godina",
+     "duree": "3.22",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_l2ZZu1R9hkHncNK-Mmi8QzVFZc43zOrlqY-HGgzjiaZg=s176-c-k-c0x00ffffff-no-rj"
+    }
    }
   },
   {
@@ -2164,6 +2914,180 @@
      "date": "9 yıl önce",
      "duree": "1:47",
      "avatar": "https://yt3.ggpht.com/ZG8wXcrkB6uHlmC3lMaCfcQvGYqC_LWl8PRFcVrvTSaYP6gjl4AwFgLCbYqB7C9RgiA4NJm_=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "et": {
+    "titre": [
+     "SEO",
+     [
+      {
+       "t": "PAALISÕLM",
+       "couleur": "#3256a0"
+      }
+     ],
+     "SÕLMEDE KUNINGAS"
+    ],
+    "tailles": [
+     104,
+     170,
+     84
+    ],
+    "sous": [
+     "15 minutit õppimist."
+    ],
+    "video": {
+     "id": "4Os7thK3cw0",
+     "titre": "Elmo Sauli Sõlmetuba - Paalisõlm",
+     "chaine": "Saul Sailing - puri24",
+     "vues": "19 tuh vaatamist",
+     "date": "10 aasta eest",
+     "duree": "1:48",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_lfdJBKp0Vyhbl7Cdy39ErmRQ5RQeuNEStHd5PajXVWjA=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "fi": {
+    "titre": [
+     "SOLMI",
+     [
+      {
+       "t": "PAALUSOLMU",
+       "couleur": "#3256a0"
+      }
+     ],
+     "SOLMUJEN KUNINGAS"
+    ],
+    "tailles": [
+     104,
+     170,
+     84
+    ],
+    "sous": [
+     "15 minuuttia oppia."
+    ],
+    "video": {
+     "id": "uKGTb6_oC0M",
+     "titre": "Paalusolmu",
+     "chaine": "Vesku Murtovaara",
+     "vues": "111 t. katselukertaa",
+     "date": "13 vuotta sitten",
+     "duree": "0.50",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_lod-TIxiPjczFFQt4UWQ7b9Yc_32tpjSmlW8wkhn7MTw=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "hr": {
+    "titre": [
+     "VEŽI",
+     [
+      {
+       "t": "PAŠNJAK",
+       "couleur": "#3256a0"
+      }
+     ],
+     "KRALJA ČVOROVA"
+    ],
+    "tailles": [
+     104,
+     170,
+     84
+    ],
+    "sous": [
+     "15 minuta za učenje."
+    ],
+    "video": {
+     "id": "3gMGrA1nHjk",
+     "titre": "Mornarski čvorovi - Pašnjak",
+     "chaine": "Sea Master Class",
+     "vues": "294 tis. pregleda",
+     "date": "prije 6 godina",
+     "duree": "0:57",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_kjHAeHQIzzgHimpDcCeaZl_Urn2KiqAsXWuzreKj62RA=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "lt": {
+    "titre": [
+     "SURIŠK",
+     [
+      {
+       "t": "AŠTUONIUKĘ",
+       "couleur": "#3256a0"
+      }
+     ],
+     "PATIKIMIAUSIĄ MAZGĄ"
+    ],
+    "tailles": [
+     104,
+     170,
+     84
+    ],
+    "sous": [
+     "15 minučių mokytis."
+    ],
+    "video": {
+     "id": "jY0K1vcmawI",
+     "titre": "Mazgas Aštuoniukė / The figure 8 knot",
+     "chaine": "Dykuma X",
+     "vues": "27 tūkst. peržiūrų",
+     "date": "prieš 14 metų",
+     "duree": "00:34",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_kBgvwZH2rifE4zLwPKQLvVrfS3ULMUnt2xci2bFXw=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "no": {
+    "titre": [
+     "SLÅ ET",
+     [
+      {
+       "t": "PÅLESTIKK",
+       "couleur": "#3256a0"
+      }
+     ],
+     "KNUTENES KONGE"
+    ],
+    "tailles": [
+     104,
+     170,
+     84
+    ],
+    "sous": [
+     "15 minutter å lære."
+    ],
+    "video": {
+     "id": "4aThJMxFAxI",
+     "titre": "Pålestikk/Bowline",
+     "chaine": "Båtførerprøven.no",
+     "vues": "47k avspillinger",
+     "date": "for 7 år siden",
+     "duree": "0:35",
+     "avatar": "https://yt3.ggpht.com/OEIwTiaymu_Cbod14Vea3v-v2dxeKFCswJTvU4Dy-KGzCsSn9WOhPRmzFptsI7cC1Lk7chdzJw=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "sr": {
+    "titre": [
+     "VEŽI",
+     [
+      {
+       "t": "ZASTAVNI ČVOR",
+       "couleur": "#3256a0"
+      }
+     ],
+     "KAO PRAVI MORNAR"
+    ],
+    "tailles": [
+     104,
+     170,
+     84
+    ],
+    "sous": [
+     "15 minuta za učenje."
+    ],
+    "video": {
+     "id": "5-lfaUY7-Ps",
+     "titre": "Mornarski čvorovi - Zastavni čvor",
+     "chaine": "Sea Master Class",
+     "vues": "70 hilj. pregleda",
+     "date": "pre 6 godina",
+     "duree": "0.37",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_kjHAeHQIzzgHimpDcCeaZl_Urn2KiqAsXWuzreKj62RA=s176-c-k-c0x00ffffff-no-rj"
     }
    }
   }

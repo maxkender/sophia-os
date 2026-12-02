@@ -1,0 +1,479 @@
+{
+  "id": "ch-025",
+  "type_bleo": "full_test",
+  "source": {
+    "url": "https://www.tiktok.com/@charl.focus/photo/7706621727106682144",
+    "vues": 403900,
+    "publie_le": "2026-11-10",
+    "accroche": "cómo arreglar tu DOPAMINA"
+  },
+  "titre": {
+    "es": "cómo ser más feliz (según la ciencia)",
+    "fr": "comment être plus heureux (selon la science)",
+    "it": "come essere più felice (secondo la scienza)",
+    "pt-BR": "como ser mais feliz (segundo a ciência)",
+    "de": "so wirst du glücklicher (laut wissenschaft)",
+    "ro": "cum să fii mai fericit (după știință)",
+    "hu": "hogyan légy boldogabb (a tudomány szerint)",
+    "es-419": "cómo ser más feliz (según la ciencia)"
+  },
+  "legendes": {
+    "es": "#felicidad #habitos #mentalidad #bienestar #exito",
+    "fr": "#bonheur #habitudes #mental #bienetre #reussite",
+    "it": "#felicita #abitudini #mentalita #benessere #successo",
+    "pt-BR": "#felicidade #habitos #mentalidade #bemestar #sucesso",
+    "de": "#glueck #gewohnheiten #mindset #wohlbefinden #erfolg",
+    "ro": "#fericire #obiceiuri #mentalitate #bunastare #succes",
+    "hu": "#boldogsag #szokasok #mentalitas #jollet #siker",
+    "es-419": "#felicidad #habitos #mentalidad #bienestar #exito"
+  },
+  "musique": {
+    "titre": "original sound",
+    "url": "https://www.tiktok.com/music/original-sound-7670567724757863171"
+  },
+  "notes": "Full test (jauge du 02/12 : 2 full tests sur 3) : accroche jamais faite chez nous, sa famille « cómo … tu / MOT CLÉ » (son « cómo arreglar tu DOPAMINA », 403,9 k vues). Faits vérifiés : Dunn, Aknin et Norton (2008, Science, université de Colombie-Britannique, Vancouver) : des participants qui dépensent 5 ou 20 dollars pour quelqu'un d'autre sont plus heureux le soir que ceux qui les dépensent pour eux ; Seligman, Steen, Park et Peterson (2005, American Psychologist, université de Pennsylvanie) : noter chaque soir pendant une semaine trois choses qui se sont bien passées et pourquoi augmente le bonheur jusqu'à six mois après ; Harvard Study of Adult Development (depuis 1938, Robert Waldinger) : la qualité des relations est ce qui distingue le mieux ceux qui vieillissent heureux. Rien de médical (le bonheur, jamais la santé). Slide Sophia (4) : LOGO, cta A. Images : 11 Seedream (IRM, objets, silhouettes de dos) et 3 de @charl.focus ; la slide Sophia sans visage (une silhouette à vélo).",
+  "slides": [
+    {
+      "type": "couverture",
+      "photos": [
+        {
+          "image": "images/photos/s25-irm.jpg"
+        },
+        {
+          "image": "images/photos/c-7706621727106682144-1-couv5.jpg"
+        },
+        {
+          "image": "images/photos/s25-amigos.jpg"
+        },
+        {
+          "image": "images/photos/c-7710972158259858720-3-p0.jpg"
+        },
+        {
+          "image": "images/photos/s25-regalo.jpg"
+        },
+        {
+          "image": "images/photos/s25-coupes.jpg"
+        }
+      ],
+      "es": {
+        "haut": "cómo ser más",
+        "mot": "FELIZ",
+        "note": "(según la ciencia)"
+      },
+      "fr": {
+        "haut": "comment être plus",
+        "mot": "HEUREUX",
+        "note": "(selon la science)"
+      },
+      "it": {
+        "haut": "come essere più",
+        "mot": "FELICE",
+        "note": "(secondo la scienza)"
+      },
+      "pt-BR": {
+        "haut": "como ser mais",
+        "mot": "FELIZ",
+        "note": "(segundo a ciência)"
+      },
+      "de": {
+        "haut": "so wirst du",
+        "mot": "GLÜCKLICHER",
+        "note": "(laut wissenschaft)"
+      },
+      "ro": {
+        "haut": "cum să fii mai",
+        "mot": "FERICIT",
+        "note": "(după știință)"
+      },
+      "hu": {
+        "haut": "hogyan légy",
+        "mot": "BOLDOGABB",
+        "note": "(a tudomány szerint)"
+      },
+      "es-419": {
+        "haut": "cómo ser más",
+        "mot": "FELIZ",
+        "note": "(según la ciencia)"
+      }
+    },
+    {
+      "type": "point",
+      "mise": "bas",
+      "photos": [
+        {
+          "image": "images/photos/s25-cafes.jpg"
+        },
+        {
+          "image": "images/photos/s25-cena.jpg"
+        }
+      ],
+      "es": {
+        "titre": "gasta en otros.",
+        "paragraphes": [
+          "crees que serías más feliz **con más cosas para ti**.",
+          "en vancouver, unos investigadores dieron dinero a unas personas: unas **lo gastaron en sí mismas**, otras **en otra persona**.",
+          "por la noche, las que lo gastaron en otros **estaban más felices**."
+        ]
+      },
+      "fr": {
+        "titre": "donne aux autres.",
+        "paragraphes": [
+          "tu crois que tu serais plus heureux **avec plus de choses pour toi**.",
+          "à vancouver, des chercheurs ont donné de l'argent à des gens: certains **l'ont dépensé pour eux**, d'autres **pour quelqu'un d'autre**.",
+          "le soir, ceux qui l'avaient dépensé pour les autres **étaient plus heureux**."
+        ]
+      },
+      "it": {
+        "titre": "spendi per gli altri.",
+        "paragraphes": [
+          "pensi che saresti più felice **con più cose per te**.",
+          "a vancouver, alcuni ricercatori diedero dei soldi a delle persone: alcune **li spesero per sé**, altre **per qualcun altro**.",
+          "la sera, chi li aveva spesi per gli altri **era più felice**."
+        ]
+      },
+      "pt-BR": {
+        "titre": "gasta com os outros.",
+        "paragraphes": [
+          "você acha que seria mais feliz **com mais coisas pra você**.",
+          "em vancouver, pesquisadores deram dinheiro a algumas pessoas: umas **gastaram consigo mesmas**, outras **com outra pessoa**.",
+          "à noite, quem gastou com os outros **estava mais feliz**."
+        ]
+      },
+      "de": {
+        "titre": "gib für andere aus.",
+        "paragraphes": [
+          "du glaubst, du wärst glücklicher **mit mehr sachen für dich**.",
+          "in vancouver gaben forschende menschen geld: manche **gaben es für sich aus**, andere **für jemand anderen**.",
+          "am abend waren die, die es für andere ausgaben, **glücklicher**."
+        ]
+      },
+      "ro": {
+        "titre": "dă altora.",
+        "paragraphes": [
+          "crezi că ai fi mai fericit **cu mai multe lucruri pentru tine**.",
+          "la vancouver, niște cercetători au dat bani unor oameni: unii **i-au cheltuit pe ei înșiși**, alții **pe altcineva**.",
+          "seara, cei care îi cheltuiseră pe alții **erau mai fericiți**."
+        ]
+      },
+      "hu": {
+        "titre": "költs másokra.",
+        "paragraphes": [
+          "azt hiszed, boldogabb lennél, **ha több dolgod lenne**.",
+          "vancouverben kutatók pénzt adtak embereknek: egyesek **magukra költötték**, mások **valaki másra**.",
+          "estére, akik másra költötték, **boldogabbak voltak**."
+        ]
+      },
+      "es-419": {
+        "titre": "gasta en otros.",
+        "paragraphes": [
+          "crees que serías más feliz **con más cosas para ti**.",
+          "en vancouver, unos investigadores dieron dinero a unas personas: unas **lo gastaron en sí mismas**, otras **en otra persona**.",
+          "por la noche, las que lo gastaron en otros **estaban más felices**."
+        ]
+      }
+    },
+    {
+      "type": "point",
+      "photos": [
+        {
+          "image": "images/photos/s25-diario.jpg"
+        },
+        {
+          "image": "images/photos/c-7707724200571604256-7-p0.jpg"
+        }
+      ],
+      "es": {
+        "titre": "apunta lo bueno",
+        "paragraphes": [
+          "en un estudio de 2005, unas personas escribieron cada noche, durante una semana, **tres cosas que les habían ido bien** y por qué.",
+          "**seis meses después**, seguían **más felices** que al empezar.",
+          "tu cabeza ve lo malo sola: **lo bueno hay que buscarlo**."
+        ]
+      },
+      "fr": {
+        "titre": "note le positif",
+        "paragraphes": [
+          "dans une étude de 2005, des gens ont écrit chaque soir, pendant une semaine, **trois choses qui s'étaient bien passées** et pourquoi.",
+          "**six mois plus tard**, ils étaient toujours **plus heureux** qu'au départ.",
+          "ta tête voit le négatif toute seule: **le positif, il faut le chercher**."
+        ]
+      },
+      "it": {
+        "titre": "scrivi il bello",
+        "paragraphes": [
+          "in uno studio del 2005, alcune persone scrissero ogni sera, per una settimana, **tre cose andate bene** e perché.",
+          "**sei mesi dopo** erano ancora **più felici** di quando avevano iniziato.",
+          "la testa vede il brutto da sola: **il bello va cercato**."
+        ]
+      },
+      "pt-BR": {
+        "titre": "anota o que foi bom",
+        "paragraphes": [
+          "num estudo de 2005, pessoas escreveram toda noite, durante uma semana, **três coisas que deram certo** e por quê.",
+          "**seis meses depois**, continuavam **mais felizes** do que no começo.",
+          "sua cabeça vê o ruim sozinha: **o bom precisa ser procurado**."
+        ]
+      },
+      "de": {
+        "titre": "schreib das gute auf",
+        "paragraphes": [
+          "in einer studie von 2005 schrieben menschen eine woche lang jeden abend **drei dinge auf, die gut liefen**, und warum.",
+          "**sechs monate später** waren sie immer noch **glücklicher** als am anfang.",
+          "dein kopf sieht das schlechte von allein: **das gute musst du suchen**."
+        ]
+      },
+      "ro": {
+        "titre": "notează ce e bun",
+        "paragraphes": [
+          "într-un studiu din 2005, niște oameni au scris în fiecare seară, timp de o săptămână, **trei lucruri care le-au mers bine** și de ce.",
+          "**după șase luni**, erau încă **mai fericiți** decât la început.",
+          "mintea vede singură răul: **binele trebuie căutat**."
+        ]
+      },
+      "hu": {
+        "titre": "írd fel a jót",
+        "paragraphes": [
+          "egy 2005-ös kutatásban emberek egy héten át minden este felírtak **három dolgot, ami jól sikerült**, és hogy miért.",
+          "**hat hónappal később** is **boldogabbak** voltak, mint az elején.",
+          "a fejed magától látja a rosszat: **a jót keresni kell**."
+        ]
+      },
+      "es-419": {
+        "titre": "apunta lo bueno",
+        "paragraphes": [
+          "en un estudio de 2005, unas personas escribieron cada noche, durante una semana, **tres cosas que les habían ido bien** y por qué.",
+          "**seis meses después**, seguían **más felices** que al empezar.",
+          "tu cabeza ve lo malo sola: **lo bueno hay que buscarlo**."
+        ]
+      }
+    },
+    {
+      "type": "sophia",
+      "photos": [
+        {
+          "image": "images/photos/s25-bici.jpg"
+        }
+      ],
+      "es": {
+        "titre": "aprende algo cada día",
+        "paragraphes": [
+          "no empieces el día **comparándote** con vidas ajenas.",
+          "yo cambié el primer scroll del día por **una lección corta en Sophia**: 10 minutos y un quiz al final.",
+          "empiezo **aprendiendo algo**, no mirando lo que tienen los demás."
+        ]
+      },
+      "fr": {
+        "titre": "apprends chaque jour",
+        "paragraphes": [
+          "ne commence pas la journée **en te comparant** à la vie des autres.",
+          "j'ai remplacé le premier scroll de la journée par **une courte leçon sur Sophia**: 10 minutes et un quiz à la fin.",
+          "je commence **en apprenant un truc**, pas en regardant ce que les autres ont."
+        ]
+      },
+      "it": {
+        "titre": "impara ogni giorno",
+        "paragraphes": [
+          "non iniziare la giornata **confrontandoti** con le vite degli altri.",
+          "ho cambiato il primo scroll della giornata con **una lezione breve su Sophia**: 10 minuti e un quiz alla fine.",
+          "inizio **imparando qualcosa**, non guardando cosa hanno gli altri."
+        ]
+      },
+      "pt-BR": {
+        "titre": "aprende algo todo dia",
+        "paragraphes": [
+          "não começa o dia **se comparando** com a vida dos outros.",
+          "troquei o primeiro scroll do dia por **uma lição curta no Sophia**: 10 minutos e um quiz no final.",
+          "começo **aprendendo algo**, não olhando o que os outros têm."
+        ]
+      },
+      "de": {
+        "titre": "lern jeden tag etwas",
+        "paragraphes": [
+          "fang den tag nicht damit an, **dich mit anderen zu vergleichen**.",
+          "ich habe das erste scrollen am tag durch **eine kurze lektion in Sophia** ersetzt: 10 minuten und ein quiz am ende.",
+          "ich starte **mit etwas neuem**, nicht mit dem, was andere haben."
+        ]
+      },
+      "ro": {
+        "titre": "învață ceva în fiecare zi",
+        "paragraphes": [
+          "nu începe ziua **comparându-te** cu viețile altora.",
+          "am înlocuit primul scroll al zilei cu **o lecție scurtă în Sophia**: 10 minute și un quiz la final.",
+          "încep **învățând ceva**, nu uitându-mă la ce au alții."
+        ]
+      },
+      "hu": {
+        "titre": "tanulj valamit minden nap",
+        "paragraphes": [
+          "ne azzal kezdd a napot, hogy **másokhoz hasonlítod magad**.",
+          "a nap első görgetését **egy rövid leckére cseréltem a Sophia appban**: 10 perc és egy kvíz a végén.",
+          "**tanulással** kezdek, nem azzal, mi van másoknak."
+        ]
+      },
+      "es-419": {
+        "titre": "aprende algo cada día",
+        "paragraphes": [
+          "no empieces el día **comparándote** con vidas ajenas.",
+          "yo cambié el primer scroll del día por **una lección corta en Sophia**: 10 minutos y un quiz al final.",
+          "empiezo **aprendiendo algo**, no mirando lo que tienen los demás."
+        ]
+      }
+    },
+    {
+      "type": "point",
+      "mise": "bas",
+      "photos": [
+        {
+          "image": "images/photos/s25-banco.jpg"
+        },
+        {
+          "image": "images/photos/s25-paseo.jpg"
+        }
+      ],
+      "es": {
+        "titre": "cuida a tu gente.",
+        "paragraphes": [
+          "harvard sigue a cientos de hombres **desde 1938**, y hoy también a sus hijos.",
+          "lo que mejor distingue a los que llegan felices a viejos: **buenas relaciones**, no dinero ni fama.",
+          "llama hoy a **alguien que te importa**."
+        ]
+      },
+      "fr": {
+        "titre": "garde tes proches.",
+        "paragraphes": [
+          "harvard suit des centaines d'hommes **depuis 1938**, et aujourd'hui aussi leurs enfants.",
+          "ce qui distingue le mieux ceux qui vieillissent heureux: **de bonnes relations**, pas l'argent ni la célébrité.",
+          "appelle aujourd'hui **quelqu'un qui compte pour toi**."
+        ]
+      },
+      "it": {
+        "titre": "cura la tua gente.",
+        "paragraphes": [
+          "harvard segue centinaia di uomini **dal 1938**, e oggi anche i loro figli.",
+          "ciò che distingue di più chi invecchia felice: **buone relazioni**, non soldi né fama.",
+          "chiama oggi **qualcuno a cui tieni**."
+        ]
+      },
+      "pt-BR": {
+        "titre": "cuida da sua gente.",
+        "paragraphes": [
+          "harvard acompanha centenas de homens **desde 1938**, e hoje também os filhos deles.",
+          "o que mais distingue quem chega feliz na velhice: **boas relações**, não dinheiro nem fama.",
+          "liga hoje pra **alguém que importa pra você**."
+        ]
+      },
+      "de": {
+        "titre": "pfleg deine leute.",
+        "paragraphes": [
+          "harvard begleitet hunderte männer **seit 1938**, heute auch ihre kinder.",
+          "was die, die glücklich alt werden, am besten unterscheidet: **gute beziehungen**, nicht geld oder ruhm.",
+          "ruf heute **jemanden an, der dir wichtig ist**."
+        ]
+      },
+      "ro": {
+        "titre": "ai grijă de ai tăi.",
+        "paragraphes": [
+          "harvard urmărește sute de bărbați **din 1938**, iar azi și pe copiii lor.",
+          "ce îi deosebește cel mai bine pe cei care îmbătrânesc fericiți: **relațiile bune**, nu banii sau faima.",
+          "sună azi **pe cineva la care ții**."
+        ]
+      },
+      "hu": {
+        "titre": "törődj a tieiddel.",
+        "paragraphes": [
+          "a harvard **1938 óta** követ több száz férfit, ma már a gyerekeiket is.",
+          "ami a legjobban megkülönbözteti a boldogan öregedőket: **a jó kapcsolatok**, nem a pénz vagy a hírnév.",
+          "hívj fel ma **valakit, aki fontos neked**."
+        ]
+      },
+      "es-419": {
+        "titre": "cuida a tu gente.",
+        "paragraphes": [
+          "harvard sigue a cientos de hombres **desde 1938**, y hoy también a sus hijos.",
+          "lo que mejor distingue a los que llegan felices a viejos: **buenas relaciones**, no dinero ni fama.",
+          "llama hoy a **alguien que te importa**."
+        ]
+      }
+    },
+    {
+      "type": "fin",
+      "photos": [
+        {
+          "image": "images/photos/s25-sol.jpg"
+        }
+      ],
+      "es": {
+        "titre": "la felicidad se practica.",
+        "paragraphes": [
+          "no llega sola: **se entrena**.",
+          "da a otros, **apunta lo bueno** y cuida a tu gente.",
+          "¿cuál vas a probar primero? comenta el número.",
+          "guárdalo y **haz hoy algo por alguien**."
+        ]
+      },
+      "fr": {
+        "titre": "le bonheur se pratique.",
+        "paragraphes": [
+          "il ne vient pas tout seul: **il s'entraîne**.",
+          "donne aux autres, **note le positif** et prends soin des tiens.",
+          "laquelle tu vas tester en premier? commente le numéro.",
+          "enregistre-le et **fais un truc pour quelqu'un aujourd'hui**."
+        ]
+      },
+      "it": {
+        "titre": "la felicità si allena.",
+        "paragraphes": [
+          "non arriva da sola: **si allena**.",
+          "dai agli altri, **scrivi il bello** e cura la tua gente.",
+          "quale provi per primo? scrivi il numero nei commenti.",
+          "salvalo e **fai oggi qualcosa per qualcuno**."
+        ]
+      },
+      "pt-BR": {
+        "titre": "felicidade se pratica.",
+        "paragraphes": [
+          "não chega sozinha: **se treina**.",
+          "dá aos outros, **anota o que foi bom** e cuida da sua gente.",
+          "qual você vai testar primeiro? comenta o número.",
+          "salva e **faz algo por alguém hoje**."
+        ]
+      },
+      "de": {
+        "titre": "glück ist übung.",
+        "paragraphes": [
+          "es kommt nicht von allein: **man trainiert es**.",
+          "gib anderen, **schreib das gute auf** und pfleg deine leute.",
+          "welchen probierst du zuerst? kommentier die nummer.",
+          "speicher es und **tu heute etwas für jemanden**."
+        ]
+      },
+      "ro": {
+        "titre": "fericirea se exersează.",
+        "paragraphes": [
+          "nu vine singură: **se antrenează**.",
+          "dă altora, **notează ce e bun** și ai grijă de oamenii tăi.",
+          "pe care îl încerci primul? scrie numărul în comentarii.",
+          "salvează-l și **fă azi ceva pentru cineva**."
+        ]
+      },
+      "hu": {
+        "titre": "a boldogság gyakorolható.",
+        "paragraphes": [
+          "nem jön magától: **edzeni kell**.",
+          "adj másoknak, **írd fel a jót**, és törődj a tieiddel.",
+          "melyiket próbálod ki először? írd meg kommentben a számot.",
+          "mentsd el, és **tegyél ma valamit valakiért**."
+        ]
+      },
+      "es-419": {
+        "titre": "la felicidad se practica.",
+        "paragraphes": [
+          "no llega sola: **se entrena**.",
+          "da a otros, **apunta lo bueno** y cuida a tu gente.",
+          "¿cuál vas a probar primero? comenta el número.",
+          "guárdalo y **haz hoy algo por alguien**."
+        ]
+      }
+    }
+  ]
+}

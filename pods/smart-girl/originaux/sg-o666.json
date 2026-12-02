@@ -1,0 +1,56 @@
+{
+ "source_id": "sg-o666",
+ "type_bleo": "full_test",
+ "titre": "the secret lives of famous poets #poetry #literature #darkacademia #smartgirl #booktok",
+ "musique_titre": "salvatore",
+ "musique_url": "https://www.tiktok.com/music/salvatore-7287171432126532384",
+ "inspirations": [
+  "905ac33d-906a-4223-9d93-29df2e258b6f"
+ ],
+ "notes": "cta B. Full test 13/15 (la jauge en demande 15 sur 37) : accroche jamais faite chez nous (« poets » absent des accroches du label et de nos originaux). Angle de placement appliqué. Accroches écrites : « the secret lives of famous poets » (retenue : littérature + anecdotes ; angle « getting the references »), « poems everyone should read » (écartée : liste à consommer), « famous poets » (écartée : plate). Faits vérifiés : Emily Dickinson (près de 1 800 poèmes, une dizaine publiés de son vivant), Lord Byron (un ours apprivoisé à Cambridge, les chiens étant interdits), Arthur Rimbaud (arrête la poésie vers 21 ans), John Keats (mort à 25 ans), Sappho (il ne reste presque que des fragments). Sophia au milieu (cta B). CTA : cta A = dernier item, à la première personne ; cta B = au milieu du deck, sur un fait ou une histoire ; cta C = l'appli comme rituel à la place du scroll (« an app like Sophia »). Le texte de base ne cite jamais Sophia ; la version Sophia est dans texte_sophia.",
+ "slides": [
+  {
+   "position": 1,
+   "media_id": "24070535",
+   "texte_overlay": "the secret lives of famous poets",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7671621634410777877/1.jpg"
+  },
+  {
+   "position": 2,
+   "media_id": "5bd4faaa",
+   "texte_overlay": "emily dickinson\n\nnearly 1,800 poems. about ten\npublished in her lifetime.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7671621634410777877/2.jpg"
+  },
+  {
+   "position": 3,
+   "media_id": "47f12bde",
+   "texte_overlay": "lord byron\n\ndogs were banned at cambridge,\nso he kept a bear.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7671621634410777877/3.jpg"
+  },
+  {
+   "position": 4,
+   "media_id": "d1b8bb66",
+   "texte_overlay": "arthur rimbaud\n\nhe stopped writing at around 21.",
+   "texte_sophia": "rimbaud stopped writing at about 21. i read\nit on an app like Sophia.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7671621634410777877/4.jpg"
+  },
+  {
+   "position": 5,
+   "media_id": "fc8ad074",
+   "texte_overlay": "john keats\n\ngone at 25.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7671621634410777877/5.jpg"
+  },
+  {
+   "position": 6,
+   "media_id": "9cbe8e26",
+   "texte_overlay": "sappho\n\nonly fragments survive.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7671621634410777877/6.jpg"
+  },
+  {
+   "position": 7,
+   "media_id": "2bc4a85c",
+   "texte_overlay": "save this, poetry girls",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7671621634410777877/7.jpg"
+  }
+ ]
+}

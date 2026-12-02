@@ -20,6 +20,7 @@
     "etat": "NODE_USE_ENV_PROXY=1 node atelier/cli-etat.ts",
     "boite": "NODE_USE_ENV_PROXY=1 node atelier/cli-boite.ts",
     "zones": "node atelier/cli-zones.ts",
-    "source": "node atelier/cli-source.ts"
+    "source": "node atelier/cli-source.ts",
+    "oeuvre": "NODE_USE_ENV_PROXY=1 node atelier/cli-oeuvre.ts"
   }
 }

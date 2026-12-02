@@ -1,69 +1,45 @@
 {
  "source_id": "am-o525",
  "type_bleo": "declinaison",
- "parent_contenu_id": "95d7d4de-62f2-4255-bc2d-7eae09df10dd",
- "titre": "How to become a cold man #men #stoic #mindset #discipline #calm",
+ "parent_contenu_id": "def0f156-4e9d-4186-8ad7-2dda78244d42",
+ "titre": "Uncomfortable things to brutally build your confidence #men #confidence #comfortzone #growth #mindset",
  "musique_titre": "even the sky doesn't answer",
  "musique_url": "https://www.tiktok.com/music/even-the-sky-doesn-t-answer-7395531748757293072",
  "inspirations": [
-  "95d7d4de-62f2-4255-bc2d-7eae09df10dd"
+  "def0f156-4e9d-4186-8ad7-2dda78244d42"
  ],
- "notes": "cta B. CTA : A = conseil « use a micro-learning app like the Sophia app », dernier item ; B = 1re personne, dernier item ; C = un item parmi d'autres au milieu, « on the Sophia app ». BLEO, 02/12. Déclinaison G1 de la ligne 63 de la boîte (parent 95d7d4de, @millyjhino). Accroche du parent mot pour mot. Même format : une épreuve par slide, phrase longue. Items neufs, aucun du parent. reference_url du parent (1 à 9) vérifiées en 200. Toute la banque, sans tri de fond (Adrien, 17/11) ; images neuves (aucune déjà livrée par le podz, aucune partagée avec un autre post du jour) ; slide Sophia sans personne.  Angle de placement du label (node ../angle.mjs, 02/12) appliqué à la slide Sophia — sinon : être celui qui est intéressant dans la pièce.",
+ "notes": "cta B. CTA : A = conseil « use a micro-learning app like the Sophia app », dernier item ; B = 1re personne, dernier item ; C = un item parmi d'autres au milieu, « on the Sophia app ». BLEO, 02/12. Déclinaison G1 de la ligne 97 de la boîte (parent def0f156, @cjlearnngrow). Accroche du parent mot pour mot. Même format : une action inconfortable par slide + une ligne. Remplace la G1 refusée (accroche_voisine). Items neufs, aucun du parent. reference_url du parent (1 à 5) vérifiées en 200. Toute la banque, sans tri de fond (Adrien, 17/11) ; images neuves (aucune déjà livrée par le podz, aucune partagée avec un autre post du jour) ; slide Sophia sans personne.  Angle de placement du label (node ../angle.mjs, 02/12) appliqué à la slide Sophia — respect/statut : savoir des choses = être pris au sérieux.",
  "slides": [
   {
    "position": 1,
    "media_id": "a1d8a0d0",
-   "texte_overlay": "How to become a cold man",
-   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7618726536199343380/1.jpg"
+   "texte_overlay": "Uncomfortable things to brutally\nbuild your confidence",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7664725912927194382/1.jpg"
   },
   {
    "position": 2,
    "media_id": "b43d5c7f",
-   "texte_overlay": "1. Lose something you thought was yours, and keep going.",
-   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7618726536199343380/2.jpg"
+   "texte_overlay": "Eat alone in a restaurant\n\nNo phone. Order slowly.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7664725912927194382/2.jpg"
   },
   {
    "position": 3,
    "media_id": "bbd7b830",
-   "texte_overlay": "2. Get passed over, and work harder in silence.",
-   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7618726536199343380/3.jpg"
+   "texte_overlay": "Say no without explaining\n\nOne sentence. Then silence.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7664725912927194382/3.jpg"
   },
   {
    "position": 4,
-   "media_id": "68f10895",
-   "texte_overlay": "3. Stop replying to people who only call when they need you.",
-   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7618726536199343380/4.jpg"
+   "media_id": "44c97cd6",
+   "texte_overlay": "Give your opinion on a hard topic\n\nKnow it first. People take a man who knows seriously.",
+   "texte_sophia": "Give your opinion on a hard topic\n\nI read up on the Sophia app first.\nPeople take a man who knows seriously.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7664725912927194382/4.jpg"
   },
   {
    "position": 5,
-   "media_id": "150e8d55",
-   "texte_overlay": "4. Drive home alone after a bad day and fix it yourself.",
-   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7618726536199343380/5.jpg"
-  },
-  {
-   "position": 6,
-   "media_id": "7b1276a0",
-   "texte_overlay": "5. Train on the days you want to quit everything.",
-   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7618726536199343380/6.jpg"
-  },
-  {
-   "position": 7,
-   "media_id": "1540125d",
-   "texte_overlay": "6. Write your plan and tell no one.",
-   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7618726536199343380/7.jpg"
-  },
-  {
-   "position": 8,
-   "media_id": "44c97cd6",
-   "texte_overlay": "7. Build depth instead of noise. The quiet man who knows things owns the room.",
-   "texte_sophia": "7. Build depth instead of noise. I learn daily on the Sophia app. The quiet man who knows owns the room.",
-   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7618726536199343380/8.jpg"
-  },
-  {
-   "position": 9,
-   "media_id": "5e954b17",
-   "texte_overlay": "8. Become calm enough that nothing shakes you.",
-   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7618726536199343380/9.jpg"
+   "media_id": "68f10895",
+   "texte_overlay": "Ask for the thing you want\n\nThe worst answer is the one you already have.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7664725912927194382/5.jpg"
   }
  ]
 }

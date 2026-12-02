@@ -7,7 +7,9 @@
     "it": "argomenti di cibo da cercare stasera",
     "de": "food-themen, die du heute abend googeln willst",
     "ro": "subiecte culinare pe care le cauți diseară",
-    "tr": "bu gece bakacağın yemek konuları"
+    "tr": "bu gece bakacağın yemek konuları",
+    "hu": "ételtémák, amiknek ma este utánanézel",
+    "fr": "sujets sur la bouffe à chercher ce soir"
   },
   "legendes": {
     "en": "u eat three times a day. might as well know what's actually on ur plate.\n\nfood history, kitchen science, fermentation, cuisines from everywhere and the spices that changed the world.\n\npick one and look it up before ur next meal.\n\nsave this for ur next dinner conversation.\n\n#food #history #learning #curiosity #studytok",
@@ -15,7 +17,9 @@
     "it": "mangi tre volte al giorno. tanto vale sapere cosa c'è davvero nel tuo piatto.\n\nstoria del cibo, scienza in cucina, fermentazione, cucine da tutto il mondo e le spezie che hanno cambiato il mondo.\n\nscegline uno e cercalo prima del prossimo pasto.\n\nsalvalo per la tua prossima chiacchierata a cena.\n\n#food #history #learning #curiosity #studytok #cibo #imparaconte #perte",
     "de": "du isst dreimal am tag. dann kannst du auch wissen, was wirklich auf deinem teller liegt.\n\ndie geschichte des essens, wissenschaft in der küche, fermentation, küchen aus aller welt und die gewürze, die die welt verändert haben.\n\nsuch dir eins aus und googel es vor deinem nächsten essen.\n\nspeicher dir das für dein nächstes gespräch beim abendessen.\n\n#studytok #learning #essen #geschichte #allgemeinwissen",
     "ro": "mănânci de trei ori pe zi. măcar să știi ce ai de fapt în farfurie.\n\nistoria mâncării, știința din bucătărie, fermentația, bucătării din toată lumea și condimentele care au schimbat lumea.\n\nalege unul și caută-l înainte de următoarea masă.\n\nsalvează asta pt următoarea conversație la cină.\n\n#studytok #learning #mancare #curiozitati #romania",
-    "tr": "günde üç öğün yemek yiyorsun. bari tabağında gerçekten ne olduğunu bil.\n\nyemeğin tarihi, mutfak bilimi, fermantasyon, dünyanın her yerinden mutfaklar ve dünyayı değiştiren baharatlar.\n\nbirini seç ve bir sonraki yemeğinden önce araştır.\n\nbir sonraki sofra sohbetin için kaydet.\n\n#studytok #learning #yemek #tarih #keşfet"
+    "tr": "günde üç öğün yemek yiyorsun. bari tabağında gerçekten ne olduğunu bil.\n\nyemeğin tarihi, mutfak bilimi, fermantasyon, dünyanın her yerinden mutfaklar ve dünyayı değiştiren baharatlar.\n\nbirini seç ve bir sonraki yemeğinden önce araştır.\n\nbir sonraki sofra sohbetin için kaydet.\n\n#studytok #learning #yemek #tarih #keşfet",
+    "hu": "naponta háromszor eszel. akár azt is tudhatnád, mi van valójában a tányérodon.\n\nételtörténelem, konyhai tudomány, erjesztés, konyhák a világ minden tájáról, és a fűszerek, amik megváltoztatták a világot.\n\nválassz egyet, és nézz utána a következő étkezésed előtt.\n\nmentsd el a következő vacsorabeszélgetéshez.\n\n#gasztro #történelem #magyartiktok #studytok #learning",
+    "fr": "tu manges trois fois par jour. autant savoir ce qu'il y a vraiment dans ton assiette.\n\nl'histoire de la bouffe, la science en cuisine, la fermentation, des cuisines du monde entier et les épices qui ont changé le monde.\n\nchoisis-en un et cherche-le avant ton prochain repas.\n\nenregistre ça pour ta prochaine conversation à table.\n\n#cuisine #histoire #apprendresurtiktok #studytok #learning"
   },
   "musique": {
     "titre": "original sound - starxedittt",
@@ -67,6 +71,14 @@
       "tr": {
         "titre": "bu gece bakacağın\nyemek konuları",
         "sous_titre": "zaten günde 3 kez yiyorsun"
+      },
+      "hu": {
+        "titre": "ételtémák, amiknek\nma este utánanézel",
+        "sous_titre": "úgyis napi háromszor eszel"
+      },
+      "fr": {
+        "titre": "sujets sur la bouffe\nà chercher ce soir",
+        "sous_titre": "tu manges 3 fois par jour"
       }
     },
     {
@@ -171,6 +183,40 @@
           "Antik Çin'de çay",
           "İlk kahvehaneler",
           "Çatalın icadı"
+        ]
+      },
+      "hu": {
+        "titre": "Ételtörténelem",
+        "sujets": [
+          "A fűszerkereskedelem",
+          "A kolumbuszi csere",
+          "Étkezés az ókori Rómában",
+          "A kenyér története",
+          "Honnan jön a csokoládé",
+          "A selyemút",
+          "Középkori lakomák",
+          "A burgonya Európában",
+          "Az első szakácskönyvek",
+          "A tea az ókori Kínában",
+          "Az első kávéházak",
+          "A villa feltalálása"
+        ]
+      },
+      "fr": {
+        "titre": "Histoire de l'alimentation",
+        "sujets": [
+          "Commerce des épices",
+          "Échange colombien",
+          "Les repas dans la Rome antique",
+          "Histoire du pain",
+          "D'où vient le chocolat",
+          "Route de la soie",
+          "Festins médiévaux",
+          "La pomme de terre en Europe",
+          "Premiers livres de cuisine",
+          "Le thé dans la Chine ancienne",
+          "Premiers cafés",
+          "Invention de la fourchette"
         ]
       }
     },
@@ -277,6 +323,40 @@
           "Moleküler gastronomi",
           "Sous vide"
         ]
+      },
+      "hu": {
+        "titre": "Konyhai tudomány",
+        "sujets": [
+          "A Maillard-reakció",
+          "Karamellizáció",
+          "Emulziók",
+          "Miért kel meg a kenyér",
+          "Umami",
+          "Hogyan működik az élesztő",
+          "Miért könnyezünk a hagymától",
+          "Glutén",
+          "Füstpont",
+          "Miért csíp a chili",
+          "Molekuláris gasztronómia",
+          "Sous-vide"
+        ]
+      },
+      "fr": {
+        "titre": "La science en cuisine",
+        "sujets": [
+          "Réaction de Maillard",
+          "Caramélisation",
+          "Émulsions",
+          "Pourquoi le pain gonfle",
+          "Umami",
+          "Comment marche la levure",
+          "Pourquoi l'oignon fait pleurer",
+          "Gluten",
+          "Point de fumée",
+          "Pourquoi le piment brûle",
+          "Gastronomie moléculaire",
+          "Cuisson sous vide"
+        ]
       }
     },
     {
@@ -321,6 +401,20 @@
         "paragraphes": [
           "bunların hepsini yemek programlarından öğrenmedim. her gece Sophia'da kısa bir ders yapıyorum: tarih, felsefe, bilim, jeopolitik, edebiyat, ekonomi.",
           "dersleri gerçek profesörler yazıyor, sonunda da küçük bir quiz var. tost yapmaktan bile kısa sürüyor."
+        ]
+      },
+      "hu": {
+        "titre": "esténként egy lecke",
+        "paragraphes": [
+          "ezt nem főzőműsorokból tanultam. minden este csinálok egy rövid leckét a Sophia appban: történelem, filozófia, tudomány, geopolitika, irodalom, közgazdaságtan.",
+          "igazi professzorok írják, és utána van egy kis kvíz. kevesebb ideig tart, mint megpirítani egy kenyeret."
+        ]
+      },
+      "fr": {
+        "titre": "une leçon par soir",
+        "paragraphes": [
+          "j'ai pas appris tout ça avec des émissions de cuisine. chaque soir je fais une courte leçon sur Sophia: histoire, philosophie, sciences, géopolitique, littérature, économie.",
+          "elles sont écrites par de vrais profs, avec un petit quiz après. ça prend moins de temps que faire un toast."
         ]
       }
     },
@@ -425,6 +519,40 @@
           "Tempeh",
           "Sirke",
           "Soya sosu",
+          "Kombucha"
+        ]
+      },
+      "hu": {
+        "titre": "Erjesztés",
+        "sujets": [
+          "Kovászos kenyér",
+          "Kimcsi",
+          "Miszo",
+          "Savanyú káposzta",
+          "Joghurt",
+          "Sajtkészítés",
+          "Nattó",
+          "Kefir",
+          "Tempeh",
+          "Ecet",
+          "Szójaszósz",
+          "Kombucha"
+        ]
+      },
+      "fr": {
+        "titre": "Fermentation",
+        "sujets": [
+          "Levain",
+          "Kimchi",
+          "Miso",
+          "Choucroute",
+          "Yaourt",
+          "Fabrication du fromage",
+          "Natto",
+          "Kéfir",
+          "Tempeh",
+          "Vinaigre",
+          "Sauce soja",
           "Kombucha"
         ]
       }
@@ -532,6 +660,40 @@
           "Türk kahvaltısı",
           "İtalyan yöresel mutfağı"
         ]
+      },
+      "hu": {
+        "titre": "A világ konyhái",
+        "sujets": [
+          "A japán kaiszeki",
+          "A mexikói mole",
+          "Az indiai thali",
+          "Az etióp indzsera",
+          "A koreai bancsan",
+          "A libanoni meze",
+          "A perui ceviche",
+          "A marokkói tajine",
+          "A grúz hacsapuri",
+          "A francia cukrászat",
+          "A török reggeli",
+          "Az olasz regionális konyha"
+        ]
+      },
+      "fr": {
+        "titre": "Cuisines du monde",
+        "sujets": [
+          "Kaiseki japonais",
+          "Mole mexicain",
+          "Thali indien",
+          "Injera éthiopienne",
+          "Banchan coréens",
+          "Mezzé libanais",
+          "Ceviche péruvien",
+          "Tajine marocain",
+          "Khatchapouri géorgien",
+          "Pâtisserie française",
+          "Petit-déjeuner turc",
+          "Cuisines régionales italiennes"
+        ]
       }
     },
     {
@@ -637,6 +799,40 @@
           "Kırmızı toz biber",
           "Zahter"
         ]
+      },
+      "hu": {
+        "titre": "Fűszerek",
+        "sujets": [
+          "Sáfrány",
+          "Vanília",
+          "Fahéj",
+          "Fekete bors",
+          "Szerecsendió",
+          "Kardamom",
+          "Kurkuma",
+          "Szegfűszeg",
+          "Csillagánizs",
+          "Szömörce",
+          "Paprika",
+          "Za'atar"
+        ]
+      },
+      "fr": {
+        "titre": "Épices",
+        "sujets": [
+          "Safran",
+          "Vanille",
+          "Cannelle",
+          "Poivre noir",
+          "Noix de muscade",
+          "Cardamome",
+          "Curcuma",
+          "Clou de girofle",
+          "Anis étoilé",
+          "Sumac",
+          "Paprika",
+          "Zaatar"
+        ]
       }
     },
     {
@@ -664,6 +860,14 @@
       "tr": {
         "texte": "bunu kaydet ve bir konu seç. bu gece araştır ve yemekte birine anlat.",
         "gras": "YA DA.. hakkında hiçbir şey bilmeden yemeye devam et."
+      },
+      "hu": {
+        "texte": "mentsd el, és válassz egy témát. nézz utána ma este, és vacsora közben mesélj róla valakinek.",
+        "gras": "VAGY.. csak egyél tovább úgy, hogy semmit sem tudsz róla."
+      },
+      "fr": {
+        "texte": "enregistre ça, puis choisis un sujet. cherche-le dès ce soir et parles-en à quelqu'un au dîner.",
+        "gras": "OU.. continue à manger sans rien y connaître."
       }
     }
   ]

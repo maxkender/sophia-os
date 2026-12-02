@@ -5,9 +5,11 @@
     "en": "language topics that will hook u for hours",
     "sv": "saker om språk som fångar dig i timmar",
     "it": "argomenti sulle lingue che ti prendono per ore",
-    "de": "sprach-themen, in die du stundenlang abtauchst",
+    "de": "sprach-themen, die dich stundenlang fesseln",
     "ro": "teme lingvistice care te prind ore întregi",
-    "tr": "seni saatlerce içine çekecek dil konuları"
+    "tr": "seni saatlerce içine çekecek dil konuları",
+    "hu": "nyelvi témák, amik órákra lekötnek",
+    "fr": "sujets de langue qui vont te scotcher des heures"
   },
   "legendes": {
     "en": "every language is a different way of seeing the world.\n\nwriting systems, language families, lost languages, how language works and the weirdest corners of it.\n\npick one and fall into the rabbit hole tonight.\n\nsave this for ur next language phase.\n\n#languages #linguistics #learning #curiosity #studytok",
@@ -15,7 +17,9 @@
     "it": "ogni lingua è un modo diverso di vedere il mondo.\n\nsistemi di scrittura, famiglie linguistiche, lingue scomparse, come funziona il linguaggio e i suoi angoli più strani.\n\nscegline uno e buttati nel rabbit hole stasera.\n\nsalvalo per la tua prossima fissa per le lingue.\n\n#languages #linguistics #learning #curiosity #studytok #lingue #linguistica #perte",
     "de": "jede sprache ist eine andere art, die welt zu sehen.\n\nschriftsysteme, sprachfamilien, tote sprachen, wie sprache funktioniert und ihre seltsamsten ecken.\n\nsuch dir eins aus und fall heute abend ins rabbit hole.\n\nspeicher dir das für deine nächste sprachen-phase.\n\n#studytok #learning #sprachen #linguistik #allgemeinwissen",
     "ro": "fiecare limbă e alt fel de a vedea lumea.\n\nsisteme de scriere, familii de limbi, limbi dispărute, cum funcționează limba și cele mai ciudate colțuri ale ei.\n\nalege unul și intră în rabbit hole diseară.\n\nsalvează asta pt următoarea ta fază cu limbi străine.\n\n#studytok #learning #limbistraine #curiozitati #romania",
-    "tr": "her dil, dünyayı görmenin farklı bir yolu.\n\nyazı sistemleri, dil aileleri, kayıp diller, dilin nasıl çalıştığı ve en tuhaf köşeleri.\n\nbirini seç ve bu gece tavşan deliğine düş.\n\nbir sonraki dil öğrenme dönemin için kaydet.\n\n#studytok #learning #diller #dilbilim #keşfet"
+    "tr": "her dil, dünyayı görmenin farklı bir yolu.\n\nyazı sistemleri, dil aileleri, kayıp diller, dilin nasıl çalıştığı ve en tuhaf köşeleri.\n\nbirini seç ve bu gece tavşan deliğine düş.\n\nbir sonraki dil öğrenme dönemin için kaydet.\n\n#studytok #learning #diller #dilbilim #keşfet",
+    "hu": "minden nyelv egy másik módja annak, ahogy a világot látjuk.\n\nírásrendszerek, nyelvcsaládok, elveszett nyelvek, hogyan működik a nyelv, és a legfurább zugai.\n\nválassz egyet, és ma este essél bele a nyúlüregbe.\n\nmentsd el a következő nyelvtanulós korszakodra.\n\n#nyelvek #nyelvészet #magyartiktok #studytok #learning",
+    "fr": "chaque langue est une façon différente de voir le monde.\n\nles systèmes d'écriture, les familles de langues, les langues disparues, comment marche le langage et ses recoins les plus bizarres.\n\nchoisis-en un et tombe dans le rabbit hole ce soir.\n\nenregistre ça pour ta prochaine phase langues.\n\n#langues #linguistique #apprendresurtiktok #studytok #learning"
   },
   "musique": {
     "titre": "original sound - starxedittt",
@@ -54,13 +58,19 @@
         "titre": "le lingue: cose che ti\nprendono per ore"
       },
       "de": {
-        "titre": "sprach-themen, in\ndie du stundenlang\nabtauchst"
+        "titre": "sprach-themen, die\ndich stunden fesseln"
       },
       "ro": {
         "titre": "teme lingvistice care\nte prind ore întregi"
       },
       "tr": {
         "titre": "seni saatlerce içine\nçekecek dil konuları"
+      },
+      "hu": {
+        "titre": "nyelvi témák, amik\nórákra lekötnek"
+      },
+      "fr": {
+        "titre": "sujets de langue qui\nvont te scotcher des\nheures"
       }
     },
     {
@@ -166,6 +176,40 @@
           "Maya yazısı",
           "Rosetta Taşı"
         ]
+      },
+      "hu": {
+        "titre": "Írásrendszerek",
+        "sujets": [
+          "Az ábécé",
+          "Ékírás",
+          "Egyiptomi hieroglifák",
+          "Kínai írásjegyek",
+          "A hangul",
+          "A cirill írás",
+          "Az arab írás",
+          "A dévanágari",
+          "A rúnaírás",
+          "A lineáris B",
+          "Maja írásjelek",
+          "A rosette-i kő"
+        ]
+      },
+      "fr": {
+        "titre": "Systèmes d'écriture",
+        "sujets": [
+          "Alphabet",
+          "Cunéiforme",
+          "Hiéroglyphes égyptiens",
+          "Sinogrammes",
+          "Hangeul",
+          "Alphabet cyrillique",
+          "Alphabet arabe",
+          "Devanagari",
+          "Runes",
+          "Linéaire B",
+          "Écriture maya",
+          "Pierre de Rosette"
+        ]
       }
     },
     {
@@ -265,6 +309,38 @@
           "Yalıtık diller",
           "Baskça"
         ]
+      },
+      "hu": {
+        "titre": "Nyelvcsaládok",
+        "sujets": [
+          "Az indoeurópai alapnyelv",
+          "Újlatin nyelvek",
+          "Germán nyelvek",
+          "Szláv nyelvek",
+          "Uráli nyelvek",
+          "Török nyelvek",
+          "Sémi nyelvek",
+          "Bantu nyelvek",
+          "Ausztronéz nyelvek",
+          "Izolált nyelvek",
+          "A baszk nyelv"
+        ]
+      },
+      "fr": {
+        "titre": "Familles de langues",
+        "sujets": [
+          "Proto-indo-européen",
+          "Langues romanes",
+          "Langues germaniques",
+          "Langues slaves",
+          "Langues ouraliennes",
+          "Langues turques",
+          "Langues sémitiques",
+          "Langues bantoues",
+          "Langues austronésiennes",
+          "Isolats linguistiques",
+          "Basque"
+        ]
       }
     },
     {
@@ -309,6 +385,20 @@
         "paragraphes": [
           "bir tavşan deliğine dalmadan önce Sophia'da 10 dakikalık dersimi yapıyorum. günde kısa bir ders: tarih, felsefe, bilim, jeopolitik, edebiyat, ekonomi.",
           "her birini gerçek profesörler yazıyor ve sonunda küçük bir quiz var. etimolojiye böyle bağımlı oldum."
+        ]
+      },
+      "hu": {
+        "titre": "amit először olvasok",
+        "paragraphes": [
+          "mielőtt lemegyek egy nyúlüregbe, megcsinálom a 10 perces leckét a Sophia appban. napi egy rövid lecke: történelem, filozófia, tudomány, geopolitika, irodalom, közgazdaságtan.",
+          "mindegyiket igazi professzorok írják, és a végén van egy kis kvíz. így szerettem bele az etimológiába."
+        ]
+      },
+      "fr": {
+        "titre": "ce que je lis d'abord",
+        "paragraphes": [
+          "avant de tomber dans un rabbit hole, je fais la leçon de 10 minutes sur Sophia. une courte leçon par jour: histoire, philosophie, sciences, géopolitique, littérature, économie.",
+          "chacune est écrite par de vrais profs et finit par un petit quiz. c'est comme ça que j'ai attrapé le virus de l'étymologie."
         ]
       }
     },
@@ -415,6 +505,40 @@
           "Gotça",
           "Mankça"
         ]
+      },
+      "hu": {
+        "titre": "Elveszett nyelvek",
+        "sujets": [
+          "Latin",
+          "Ógörög",
+          "Sumer",
+          "Etruszk",
+          "Óészaki",
+          "Szanszkrit",
+          "Óangol",
+          "Kopt",
+          "Akkád",
+          "Hettita",
+          "Gót",
+          "Manx"
+        ]
+      },
+      "fr": {
+        "titre": "Langues disparues",
+        "sujets": [
+          "Latin",
+          "Grec ancien",
+          "Sumérien",
+          "Étrusque",
+          "Vieux norrois",
+          "Sanskrit",
+          "Vieil anglais",
+          "Copte",
+          "Akkadien",
+          "Hittite",
+          "Gotique",
+          "Mannois"
+        ]
       }
     },
     {
@@ -513,6 +637,38 @@
           "İşaret dilleri",
           "Tonlu diller",
           "Bebekler nasıl konuşmayı öğrenir"
+        ]
+      },
+      "hu": {
+        "titre": "Hogyan működik a nyelv",
+        "sujets": [
+          "Fonetika",
+          "Mondattan",
+          "Etimológia",
+          "Nyelvjárások",
+          "Akcentusok",
+          "Szleng",
+          "Jövevényszavak",
+          "Pidzsin és kreol nyelvek",
+          "Jelnyelvek",
+          "Tonális nyelvek",
+          "Hogyan tanulnak meg beszélni a babák"
+        ]
+      },
+      "fr": {
+        "titre": "Comment marche le langage",
+        "sujets": [
+          "Phonétique",
+          "Syntaxe",
+          "Étymologie",
+          "Dialectes",
+          "Accents",
+          "Argot",
+          "Emprunts",
+          "Pidgins et créoles",
+          "Langues des signes",
+          "Langues à tons",
+          "Comment les bébés apprennent à parler"
         ]
       }
     },
@@ -613,6 +769,38 @@
           "Spoonerizmler",
           "Dilsel görelilik"
         ]
+      },
+      "hu": {
+        "titre": "Nyelvi érdekességek",
+        "sujets": [
+          "Füttynyelvek",
+          "Lefordíthatatlan szavak",
+          "Csettintő hangok",
+          "A nagy magánhangzó-eltolódás",
+          "Eszperantó",
+          "Mesterséges nyelvek",
+          "Palindromok",
+          "Pangrammák",
+          "Nyelvtörők",
+          "Spoonerizmusok",
+          "Nyelvi relativitás"
+        ]
+      },
+      "fr": {
+        "titre": "Curiosités linguistiques",
+        "sujets": [
+          "Langues sifflées",
+          "Mots intraduisibles",
+          "Consonnes à clic",
+          "Grand changement vocalique",
+          "Espéranto",
+          "Langues construites",
+          "Palindromes",
+          "Pangrammes",
+          "Virelangues",
+          "Contrepèteries",
+          "Relativité linguistique"
+        ]
       }
     },
     {
@@ -640,6 +828,14 @@
       "tr": {
         "texte": "bunu kaydet ve bir konu seç. sonra her gün kullandığın bir kelimenin nereden geldiğine bak.",
         "gras": "YA DA.. dillerde kötü olduğunu söyleyip dur."
+      },
+      "hu": {
+        "texte": "mentsd el, és válassz egy témát. nézz utána, honnan jön egy szó, amit minden nap használsz.",
+        "gras": "VAGY.. mondd tovább, hogy béna vagy nyelvekből."
+      },
+      "fr": {
+        "texte": "enregistre ça, puis choisis un sujet. cherche d'où vient un mot que t'utilises tous les jours.",
+        "gras": "OU.. continue de dire que les langues, c'est pas ton truc."
       }
     }
   ]

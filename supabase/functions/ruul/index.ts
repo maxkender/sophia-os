@@ -53,7 +53,7 @@ import {
   PIED_EN,
 } from "../_shared/ruul.ts";
 import { langueTraduite, normaliserLangue, traduireChamps } from "../_shared/traduction_email.ts";
-import { ANNONCE_RYTHME_EN, REPERES_RYTHME, remplirRythme, reperesIntacts, sansGras } from "../_shared/ruul_rythme.ts";
+import { ANNONCE_RYTHME_EN, REPERES_RYTHME, remplirRythme, reperesIntacts, sansGras, variablesRythmeWhatsApp } from "../_shared/ruul_rythme.ts";
 import { avecPiedHelp } from "../_shared/relance_jour.ts";
 import { generateTextFast } from "../_shared/gemini.ts";
 import { type AbsenceLue, lireReponseAbsence, parleAbsence, promptAbsence } from "../_shared/absence_message.ts";
@@ -83,7 +83,7 @@ import {
 import { urlEmailSite } from "../_shared/site.ts";
 import { avecLienMotDePasse, LIEN_APERCU, VAR_LIEN_MOT_DE_PASSE } from "../_shared/lien_mot_de_passe.ts";
 import { lireParLots } from "../_shared/lots.ts";
-import { envoyerWhatsApp, lireModeWhatsApp, modelesApprouves } from "../_shared/whatsapp_envoi.ts";
+import { contactWhatsApp, envoyerWhatsApp, lireModeWhatsApp, modelesApprouves, numeroBloque } from "../_shared/whatsapp_envoi.ts";
 import { type FaitsRelance, modeleRelance, paysRelance } from "../_shared/whatsapp_relances.ts";
 import { fenetreOuverte, heureOk as heureOkWhatsApp, modeLive, numeroAutorise, refusRelance } from "../_shared/whatsapp.ts";
 import {
@@ -213,7 +213,11 @@ Deno.serve(async (request) => {
   try {
     if (body?.action === "envoyer") return json(await envoyer(supabase));
     // 2/12 (Max) : l'annonce du rythme Ruul (minimum 50 €) : pop-up + email, dans la langue du posteur, une fois.
-    if (body?.action === "rythme_annonce") return json(await rythmeAnnonce(supabase, body?.confirmer === true, body?.email !== false));
+    if (body?.action === "rythme_annonce") {
+      return json(body?.whatsapp === true
+        ? await rythmeAnnonceWhatsApp(supabase, body?.confirmer === true)
+        : await rythmeAnnonce(supabase, body?.confirmer === true, body?.email !== false));
+    }
     if (body?.action === "candidatures") return json(await candidatures(supabase));
     // 0688 : le parcours Ruul (toutes les heures) ; l'aperçu de ses emails pour un posteur (rien n'est envoyé).
     if (body?.action === "parcours") return json(await parcours(supabase, body?.forcer === true, body?.simuler === true));
@@ -895,6 +899,53 @@ async function rythmeAnnonce(supabase: Supabase, confirmer: boolean, avecEmail: 
     if (e2) bilan.erreurs.push(`${l.poster_id} : suivi ${e2.message}`);
   }
   return { ok: true, posteurs: lignes.length, ...bilan };
+}
+
+/**
+ * 2/12 (Max) : la même annonce par WhatsApp, modèle ruul_payment_schedule (anglais), une fois APPROVED chez Meta,
+ * seulement aux posteurs qui ont donné leur accord WhatsApp (ni STOP, ni « ne plus contacter », ni arrêtés, numéro
+ * joignable), entre 9 h et 21 h chez eux. Une fois par posteur (ruul_rythme_annonces.whatsapp_at, et la clé
+ * anti-doublon de whatsapp_envois). Sans confirmer: true : le nombre de destinataires, rien ne part.
+ */
+async function rythmeAnnonceWhatsApp(supabase: Supabase, confirmer: boolean) {
+  const MODELE = "ruul_payment_schedule";
+  const approuve = (await modelesApprouves(supabase)).has(MODELE);
+  const { data, error } = await supabase.rpc("ruul_rythme_tableau");
+  if (error) throw error;
+  const lignes = (data ?? []) as { poster_id: string; nom: string | null; pays: string | null; rythme: number; prochain_paiement: string; montant_prevu: number }[];
+  // Seulement après le pop-up et l'email (sa ligne de suivi existe), et une seule fois.
+  const { data: faits } = await supabase.from("ruul_rythme_annonces").select("poster_id").not("popup_at", "is", null).is("whatsapp_at", null);
+  const prevenus = new Set(((faits ?? []) as { poster_id: string }[]).map((f) => f.poster_id));
+  const bilan = { envoyes: 0, sans_accord: 0, bloques: 0, hors_heure: 0, erreurs: [] as string[], reste: 0 };
+  const candidats: { l: (typeof lignes)[number]; e164: string }[] = [];
+  for (const l of lignes.filter((x) => prevenus.has(x.poster_id))) {
+    const c = await contactWhatsApp(supabase, l.poster_id);
+    if (!c.e164 || !c.optin || c.optout) { bilan.sans_accord++; continue; }
+    if (await numeroBloque(supabase, c.e164, l.poster_id)) { bilan.bloques++; continue; }
+    if (!heureOkWhatsApp(l.pays)) { bilan.hors_heure++; continue; }
+    candidats.push({ l, e164: c.e164 });
+  }
+  if (!confirmer || !approuve) {
+    return {
+      ok: true, simulation: true, modele_approuve: approuve, a_envoyer: candidats.length, ...bilan,
+      consigne: approuve ? "rien n'est parti : confirmer: true pour envoyer" : `rien ne part tant que ${MODELE} n'est pas APPROVED`,
+    };
+  }
+  const debut = Date.now();
+  for (const [i, { l, e164: numero }] of candidats.entries()) {
+    if (Date.now() - debut > 110_000) { bilan.reste = candidats.length - i; break; }
+    const variables = variablesRythmeWhatsApp({ prenom: l.nom, semaines: l.rythme, date: l.prochain_paiement, montant: Number(l.montant_prevu) });
+    const r = await envoyerWhatsApp(supabase, {
+      e164: numero, posterId: l.poster_id, motif: "rythme_ruul", cle: `ruul_rythme:2026-12:${l.poster_id}`,
+      modele: { nom: MODELE, langue: "en", variables }, sauterSiInjoignable: true,
+    });
+    if (r.ok) {
+      bilan.envoyes++;
+      const { error: e } = await supabase.from("ruul_rythme_annonces").update({ whatsapp_at: new Date().toISOString() }).eq("poster_id", l.poster_id);
+      if (e) bilan.erreurs.push(`${l.poster_id} : suivi ${e.message}`);
+    } else bilan.erreurs.push(`${l.poster_id} : ${r.statut} ${r.erreur ?? ""}`.trim());
+  }
+  return { ok: true, a_envoyer: candidats.length, ...bilan };
 }
 
 /** Le texte du nudge Ruul (point 2), en anglais : pas commencé, ou X posts sur Y. */

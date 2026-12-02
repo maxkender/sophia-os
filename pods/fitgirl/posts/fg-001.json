@@ -1,0 +1,1581 @@
+{
+ "id": "fg-001",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@fitgirlglowup/photo/7711044847448149278",
+  "vues": 1100000,
+  "publie_le": "2026-11-22",
+  "accroche": "How to grow your glutes properly"
+ },
+ "titre": {
+  "en": "how to grow your glutes properly",
+  "hu": "hogyan építsd a farizmod helyesen",
+  "sr": "kako da pravilno izgradiš gluteus",
+  "it": "come far crescere i glutei nel modo giusto",
+  "ro": "cum să-ți crești fesierii corect",
+  "pt-BR": "como crescer o glúteo do jeito certo",
+  "tr": "kalçalarını doğru şekilde nasıl büyütürsün"
+ },
+ "legendes": {
+  "en": "save this for your next leg day 🎀 2 or 3 exercises per muscle and you're set\n\n#glutes #gymtok #womenwholift #fitnesstips #gluteworkout",
+  "hu": "mentsd el a következő lábnapra 🎀 izmonként 2-3 gyakorlat, és kész is vagy\n\n#farizom #edzés #fitness #edzőterem #lábnap",
+  "sr": "sačuvaj za sledeći dan nogu 🎀 2 ili 3 vežbe po mišiću i spremna si\n\n#gluteus #teretana #trening #fitness #vezbe",
+  "it": "salvalo per il prossimo leg day 🎀 2 o 3 esercizi per muscolo e sei a posto\n\n#glutei #palestra #allenamento #fitness #gymgirl",
+  "ro": "salvează pentru următoarea zi de picioare 🎀 2 sau 3 exerciții pe mușchi și ești gata\n\n#fesieri #sala #antrenament #fitness #gymgirl",
+  "pt-BR": "salva pro próximo treino de perna 🎀 2 ou 3 exercícios por músculo e pronto\n\n#gluteo #academia #treino #fitness #treinofeminino",
+  "tr": "bir sonraki bacak günü için kaydet 🎀 kas başına 2 ya da 3 egzersiz yeter\n\n#kalça #spor #antrenman #fitness #gymgirl"
+ },
+ "musique": {
+  "titre": "original sound - stevelacyoffline",
+  "url": "https://www.tiktok.com/music/original-sound-7667284290392083221"
+ },
+ "notes": "Son tube (1,1 M de vues, 79 k enregistrements, 22/11) : « How to grow your glutes properly », 7 slides. Ses planches d'anatomie et ses exercices au pixel près, ses textes réécrits dans les 7 langues. Sa slide 6 (une appli de suivi d'entraînement) devient la slide Calyra : « FEED YOUR GLUTES. », la vraie capture de l'appli à la place de son téléphone, et le témoignage « What actually changed things for me: tracking my plates with the Calyra app. » ; son bouton de téléchargement devient « FOOD IS PART OF THE WORKOUT. ». Les noms d'exercices restent en anglais là où les salles de la langue les disent ainsi (hip thrust, leg press, squat, fire hydrant).",
+ "images": {
+  "images/siennes/7711044847448149278/1.jpg": {
+   "source": "@fitgirlglowup",
+   "url": "https://www.tiktok.com/@fitgirlglowup/photo/7711044847448149278",
+   "slide": 1
+  },
+  "images/siennes/7711044847448149278/2.jpg": {
+   "source": "@fitgirlglowup",
+   "url": "https://www.tiktok.com/@fitgirlglowup/photo/7711044847448149278",
+   "slide": 2
+  },
+  "images/siennes/7711044847448149278/3.jpg": {
+   "source": "@fitgirlglowup",
+   "url": "https://www.tiktok.com/@fitgirlglowup/photo/7711044847448149278",
+   "slide": 3
+  },
+  "images/siennes/7711044847448149278/4.jpg": {
+   "source": "@fitgirlglowup",
+   "url": "https://www.tiktok.com/@fitgirlglowup/photo/7711044847448149278",
+   "slide": 4
+  },
+  "images/siennes/7711044847448149278/5.jpg": {
+   "source": "@fitgirlglowup",
+   "url": "https://www.tiktok.com/@fitgirlglowup/photo/7711044847448149278",
+   "slide": 5
+  },
+  "images/siennes/7711044847448149278/6.jpg": {
+   "source": "@fitgirlglowup",
+   "url": "https://www.tiktok.com/@fitgirlglowup/photo/7711044847448149278",
+   "slide": 6
+  },
+  "images/siennes/7711044847448149278/7.jpg": {
+   "source": "@fitgirlglowup",
+   "url": "https://www.tiktok.com/@fitgirlglowup/photo/7711044847448149278",
+   "slide": 7
+  }
+ },
+ "slides": [
+  {
+   "image": "images/siennes/7711044847448149278/1.jpg",
+   "zones": [
+    {
+     "id": "t1",
+     "type": "titre",
+     "box": [
+      70,
+      118,
+      940,
+      170
+     ],
+     "taille": 196,
+     "lignes": 1
+    },
+    {
+     "id": "t2",
+     "type": "titre",
+     "box": [
+      40,
+      296,
+      1000,
+      158
+     ],
+     "taille": 183,
+     "lignes": 1,
+     "couleur": "violet"
+    },
+    {
+     "id": "t3",
+     "type": "script",
+     "box": [
+      150,
+      452,
+      780,
+      236
+     ],
+     "taille": 260,
+     "efface": [
+      190,
+      452,
+      700,
+      236
+     ]
+    }
+   ],
+   "en": {
+    "t1": "HOW TO",
+    "t2": "GROW YOUR GLUTES",
+    "t3": "properly"
+   },
+   "hu": {
+    "t1": "HOGYAN",
+    "t2": "ÉPÍTSD A FARIZMOD",
+    "t3": "helyesen"
+   },
+   "sr": {
+    "t1": "KAKO DA",
+    "t2": "IZGRADIŠ GLUTEUS",
+    "t3": "pravilno"
+   },
+   "it": {
+    "t1": "COME",
+    "t2": "FAR CRESCERE I GLUTEI",
+    "t3": "nel modo giusto"
+   },
+   "ro": {
+    "t1": "CUM SĂ",
+    "t2": "ÎȚI CREȘTI FESIERII",
+    "t3": "corect"
+   },
+   "pt-BR": {
+    "t1": "COMO",
+    "t2": "CRESCER O GLÚTEO",
+    "t3": "do jeito certo"
+   },
+   "tr": {
+    "t1": "KALÇALARINI",
+    "t2": "NASIL BÜYÜTÜRSÜN",
+    "t3": "doğru şekilde"
+   }
+  },
+  {
+   "image": "images/siennes/7711044847448149278/2.jpg",
+   "zones": [
+    {
+     "id": "t1",
+     "type": "titre",
+     "box": [
+      50,
+      62,
+      980,
+      145
+     ],
+     "taille": 156,
+     "lignes": 1,
+     "couleur": "violet"
+    },
+    {
+     "id": "m1",
+     "type": "titre",
+     "box": [
+      622,
+      468,
+      430,
+      125
+     ],
+     "taille": 74,
+     "lignes": 2,
+     "align": "gauche"
+    },
+    {
+     "id": "m2",
+     "type": "titre",
+     "box": [
+      628,
+      945,
+      424,
+      125
+     ],
+     "taille": 74,
+     "lignes": 2,
+     "align": "gauche"
+    },
+    {
+     "id": "m3",
+     "type": "titre",
+     "box": [
+      622,
+      1455,
+      430,
+      125
+     ],
+     "taille": 74,
+     "lignes": 2,
+     "align": "gauche"
+    }
+   ],
+   "en": {
+    "t1": "KNOW YOUR GLUTES",
+    "m1": "GLUTE MAXIMUS",
+    "m2": "GLUTE MEDIUS",
+    "m3": "GLUTE MINIMUS"
+   },
+   "hu": {
+    "t1": "ISMERD MEG A FARIZMAID",
+    "m1": "NAGY FARIZOM",
+    "m2": "KÖZÉPSŐ FARIZOM",
+    "m3": "KIS FARIZOM"
+   },
+   "sr": {
+    "t1": "UPOZNAJ SVOJ GLUTEUS",
+    "m1": "GLUTEUS MAKSIMUS",
+    "m2": "GLUTEUS MEDIJUS",
+    "m3": "GLUTEUS MINIMUS"
+   },
+   "it": {
+    "t1": "CONOSCI I TUOI GLUTEI",
+    "m1": "GRANDE GLUTEO",
+    "m2": "MEDIO GLUTEO",
+    "m3": "PICCOLO GLUTEO"
+   },
+   "ro": {
+    "t1": "CUNOAȘTE-ȚI FESIERII",
+    "m1": "FESIERUL MARE",
+    "m2": "FESIERUL MIJLOCIU",
+    "m3": "FESIERUL MIC"
+   },
+   "pt-BR": {
+    "t1": "CONHEÇA SEUS GLÚTEOS",
+    "m1": "GLÚTEO MÁXIMO",
+    "m2": "GLÚTEO MÉDIO",
+    "m3": "GLÚTEO MÍNIMO"
+   },
+   "tr": {
+    "t1": "KALÇA KASLARINI TANI",
+    "m1": "BÜYÜK KALÇA KASI",
+    "m2": "ORTA KALÇA KASI",
+    "m3": "KÜÇÜK KALÇA KASI"
+   }
+  },
+  {
+   "image": "images/siennes/7711044847448149278/3.jpg",
+   "zones": [
+    {
+     "id": "t1",
+     "type": "titre",
+     "box": [
+      60,
+      85,
+      960,
+      133
+     ],
+     "taille": 140,
+     "lignes": 1
+    },
+    {
+     "id": "e1",
+     "type": "titre",
+     "box": [
+      113,
+      357,
+      630,
+      40
+     ],
+     "taille": 40,
+     "lignes": 1,
+     "align": "gauche",
+     "vertical": "haut",
+     "efface": [
+      106,
+      348,
+      640,
+      52
+     ]
+    },
+    {
+     "id": "e2",
+     "type": "titre",
+     "box": [
+      852,
+      354,
+      204,
+      36
+     ],
+     "taille": 40,
+     "lignes": 1,
+     "align": "gauche",
+     "vertical": "haut",
+     "efface": [
+      846,
+      346,
+      210,
+      96
+     ]
+    },
+    {
+     "id": "e2b",
+     "type": "titre",
+     "box": [
+      852,
+      398,
+      204,
+      48
+     ],
+     "taille": 31,
+     "lignes": 2,
+     "align": "gauche",
+     "vertical": "haut"
+    },
+    {
+     "id": "e3",
+     "type": "titre",
+     "box": [
+      112,
+      967,
+      213,
+      80
+     ],
+     "taille": 40,
+     "lignes": 2,
+     "align": "gauche",
+     "vertical": "haut",
+     "efface": [
+      106,
+      960,
+      150,
+      45
+     ]
+    },
+    {
+     "id": "e4",
+     "type": "titre",
+     "box": [
+      875,
+      967,
+      180,
+      80
+     ],
+     "taille": 40,
+     "lignes": 2,
+     "align": "gauche",
+     "vertical": "haut",
+     "efface": [
+      868,
+      960,
+      188,
+      46
+     ]
+    },
+    {
+     "id": "e5",
+     "type": "titre",
+     "box": [
+      431,
+      1453,
+      620,
+      36
+     ],
+     "taille": 40,
+     "lignes": 1,
+     "align": "gauche",
+     "vertical": "haut",
+     "efface": [
+      425,
+      1446,
+      290,
+      42
+     ]
+    },
+    {
+     "id": "e5b",
+     "type": "titre",
+     "box": [
+      431,
+      1497,
+      205,
+      32
+     ],
+     "taille": 31,
+     "lignes": 1,
+     "align": "gauche",
+     "vertical": "haut",
+     "efface": [
+      425,
+      1490,
+      200,
+      42
+     ]
+    }
+   ],
+   "en": {
+    "t1": "GLUTE MAXIMUS",
+    "e1": "HIP THRUST",
+    "e2": "RDL",
+    "e2b": "(ROMANIAN DEADLIFT)",
+    "e3": "LEG PRESS",
+    "e4": "SQUAT",
+    "e5": "BACK EXTENSION",
+    "e5b": "(GLUTE FOCUSED)"
+   },
+   "hu": {
+    "t1": "NAGY FARIZOM",
+    "e1": "CSÍPŐEMELÉS RÚDDAL",
+    "e2": "RDL",
+    "e2b": "(ROMÁN FELHÚZÁS)",
+    "e3": "LÁBTOLÓ",
+    "e4": "GUGGOLÁS",
+    "e5": "HIPEREXTENZIÓ",
+    "e5b": "(FARIZOMRA)"
+   },
+   "sr": {
+    "t1": "GLUTEUS MAKSIMUS",
+    "e1": "HIP THRUST",
+    "e2": "RDL",
+    "e2b": "(RUMUNSKO MRTVO DIZANJE)",
+    "e3": "LEG PRES",
+    "e4": "ČUČANJ",
+    "e5": "HIPEREKSTENZIJA",
+    "e5b": "(FOKUS NA GLUTEUS)"
+   },
+   "it": {
+    "t1": "GRANDE GLUTEO",
+    "e1": "HIP THRUST",
+    "e2": "RDL",
+    "e2b": "(STACCO RUMENO)",
+    "e3": "LEG PRESS",
+    "e4": "SQUAT",
+    "e5": "IPERESTENSIONI",
+    "e5b": "(FOCUS GLUTEI)"
+   },
+   "ro": {
+    "t1": "FESIERUL MARE",
+    "e1": "HIP THRUST",
+    "e2": "RDL",
+    "e2b": "(ÎNDREPTĂRI ROMÂNEȘTI)",
+    "e3": "PRESA PENTRU PICIOARE",
+    "e4": "GENUFLEXIUNI",
+    "e5": "HIPEREXTENSII",
+    "e5b": "(ACCENT PE FESIERI)"
+   },
+   "pt-BR": {
+    "t1": "GLÚTEO MÁXIMO",
+    "e1": "ELEVAÇÃO PÉLVICA",
+    "e2": "RDL",
+    "e2b": "(TERRA ROMENO)",
+    "e3": "LEG PRESS",
+    "e4": "AGACHAMENTO",
+    "e5": "HIPEREXTENSÃO",
+    "e5b": "(FOCO NO GLÚTEO)"
+   },
+   "tr": {
+    "t1": "BÜYÜK KALÇA KASI",
+    "e1": "HIP THRUST",
+    "e2": "RDL",
+    "e2b": "(ROMEN DEADLIFT)",
+    "e3": "LEG PRESS",
+    "e4": "SQUAT",
+    "e5": "HİPEREKSTANSİYON",
+    "e5b": "(KALÇA ODAKLI)"
+   }
+  },
+  {
+   "image": "images/siennes/7711044847448149278/4.jpg",
+   "zones": [
+    {
+     "id": "t1",
+     "type": "titre",
+     "box": [
+      60,
+      70,
+      960,
+      135
+     ],
+     "taille": 142,
+     "lignes": 1
+    },
+    {
+     "id": "e1",
+     "type": "titre",
+     "box": [
+      101,
+      277,
+      330,
+      75
+     ],
+     "taille": 40,
+     "lignes": 2,
+     "align": "gauche",
+     "vertical": "haut",
+     "pas": 1.03,
+     "efface": [
+      95,
+      270,
+      290,
+      125
+     ]
+    },
+    {
+     "id": "e1b",
+     "type": "titre",
+     "box": [
+      101,
+      359,
+      330,
+      30
+     ],
+     "taille": 30,
+     "lignes": 1,
+     "align": "gauche",
+     "vertical": "haut"
+    },
+    {
+     "id": "e2",
+     "type": "titre",
+     "box": [
+      847,
+      303,
+      209,
+      85
+     ],
+     "taille": 40,
+     "lignes": 2,
+     "align": "gauche",
+     "vertical": "haut",
+     "pas": 1.03,
+     "efface": [
+      840,
+      296,
+      216,
+      84
+     ]
+    },
+    {
+     "id": "e3",
+     "type": "titre",
+     "box": [
+      100,
+      973,
+      218,
+      80
+     ],
+     "taille": 40,
+     "lignes": 2,
+     "align": "gauche",
+     "vertical": "haut",
+     "pas": 1.03,
+     "efface": [
+      94,
+      966,
+      150,
+      86
+     ]
+    },
+    {
+     "id": "e4",
+     "type": "titre",
+     "box": [
+      855,
+      972,
+      200,
+      118
+     ],
+     "taille": 40,
+     "lignes": 3,
+     "align": "gauche",
+     "vertical": "haut",
+     "pas": 0.97,
+     "efface": [
+      848,
+      965,
+      208,
+      125
+     ]
+    },
+    {
+     "id": "e5",
+     "type": "titre",
+     "box": [
+      419,
+      1500,
+      600,
+      36
+     ],
+     "taille": 40,
+     "lignes": 1,
+     "align": "gauche",
+     "vertical": "haut",
+     "efface": [
+      413,
+      1493,
+      250,
+      44
+     ]
+    }
+   ],
+   "en": {
+    "t1": "GLUTE MEDIUS",
+    "e1": "BULGARIAN\nSPLIT SQUAT",
+    "e1b": "(+ GLUTE MAXIMUS)",
+    "e2": "LATERAL\nSTEP-UP",
+    "e3": "ABDUCTOR\nMACHINE",
+    "e4": "DIAGONAL\nKICKBACK\n(45°)",
+    "e5": "SINGLE-LEG PRESS"
+   },
+   "hu": {
+    "t1": "KÖZÉPSŐ FARIZOM",
+    "e1": "BOLGÁR\nGUGGOLÁS",
+    "e1b": "(+ NAGY FARIZOM)",
+    "e2": "OLDALSÓ\nFELLÉPÉS",
+    "e3": "ABDUKTOR\nGÉP",
+    "e4": "ÁTLÓS\nHÁTRARÚGÁS\n(45°)",
+    "e5": "EGYLÁBAS LÁBTOLÓ"
+   },
+   "sr": {
+    "t1": "GLUTEUS MEDIJUS",
+    "e1": "BUGARSKI\nČUČANJ",
+    "e1b": "(+ GLUTEUS MAKSIMUS)",
+    "e2": "BOČNI\nSTEP-UP",
+    "e3": "MAŠINA ZA\nABDUKTORE",
+    "e4": "DIJAGONALNI\nKICKBACK\n(45°)",
+    "e5": "JEDNONOŽNI LEG PRES"
+   },
+   "it": {
+    "t1": "MEDIO GLUTEO",
+    "e1": "AFFONDI\nBULGARI",
+    "e1b": "(+ GRANDE GLUTEO)",
+    "e2": "STEP-UP\nLATERALE",
+    "e3": "MACCHINA\nABDUCTOR",
+    "e4": "SLANCIO\nDIAGONALE\n(45°)",
+    "e5": "LEG PRESS A UNA GAMBA"
+   },
+   "ro": {
+    "t1": "FESIERUL MIJLOCIU",
+    "e1": "FANDĂRI\nBULGĂREȘTI",
+    "e1b": "(+ FESIERUL MARE)",
+    "e2": "STEP-UP\nLATERAL",
+    "e3": "APARAT DE\nABDUCȚIE",
+    "e4": "KICKBACK\nDIAGONAL\n(45°)",
+    "e5": "PRESA CU UN PICIOR"
+   },
+   "pt-BR": {
+    "t1": "GLÚTEO MÉDIO",
+    "e1": "AGACHAMENTO\nBÚLGARO",
+    "e1b": "(+ GLÚTEO MÁXIMO)",
+    "e2": "STEP-UP\nLATERAL",
+    "e3": "CADEIRA\nABDUTORA",
+    "e4": "COICE\nDIAGONAL\n(45°)",
+    "e5": "LEG PRESS UNILATERAL"
+   },
+   "tr": {
+    "t1": "ORTA KALÇA KASI",
+    "e1": "BULGAR\nSPLIT SQUAT",
+    "e1b": "(+ BÜYÜK KALÇA KASI)",
+    "e2": "YAN\nSTEP-UP",
+    "e3": "ABDUKTÖR\nMAKİNESİ",
+    "e4": "ÇAPRAZ\nKICKBACK\n(45°)",
+    "e5": "TEK BACAK LEG PRESS"
+   }
+  },
+  {
+   "image": "images/siennes/7711044847448149278/5.jpg",
+   "zones": [
+    {
+     "id": "t1",
+     "type": "titre",
+     "box": [
+      60,
+      75,
+      960,
+      135
+     ],
+     "taille": 143,
+     "lignes": 1
+    },
+    {
+     "id": "st",
+     "type": "titre",
+     "box": [
+      40,
+      226,
+      1000,
+      72
+     ],
+     "taille": 41,
+     "lignes": 2,
+     "couleur": "violet",
+     "vertical": "haut",
+     "efface": [
+      130,
+      218,
+      810,
+      46
+     ]
+    },
+    {
+     "id": "e1",
+     "type": "titre",
+     "box": [
+      101,
+      335,
+      600,
+      34
+     ],
+     "taille": 38,
+     "lignes": 1,
+     "align": "gauche",
+     "vertical": "haut",
+     "efface": [
+      95,
+      328,
+      205,
+      42
+     ]
+    },
+    {
+     "id": "e2",
+     "type": "titre",
+     "box": [
+      792,
+      335,
+      264,
+      80
+     ],
+     "taille": 38,
+     "lignes": 2,
+     "align": "gauche",
+     "vertical": "haut",
+     "efface": [
+      786,
+      328,
+      262,
+      42
+     ]
+    },
+    {
+     "id": "e3",
+     "type": "titre",
+     "box": [
+      98,
+      1046,
+      210,
+      60
+     ],
+     "taille": 38,
+     "lignes": 2,
+     "align": "gauche",
+     "efface": [
+      92,
+      1050,
+      222,
+      40
+     ]
+    },
+    {
+     "id": "e4",
+     "type": "titre",
+     "box": [
+      834,
+      1057,
+      222,
+      80
+     ],
+     "taille": 38,
+     "lignes": 2,
+     "align": "gauche",
+     "vertical": "haut",
+     "efface": [
+      828,
+      1050,
+      180,
+      42
+     ]
+    },
+    {
+     "id": "e5",
+     "type": "titre",
+     "box": [
+      422,
+      1532,
+      600,
+      34
+     ],
+     "taille": 38,
+     "lignes": 1,
+     "align": "gauche",
+     "vertical": "haut",
+     "efface": [
+      416,
+      1525,
+      150,
+      42
+     ]
+    }
+   ],
+   "en": {
+    "t1": "GLUTE MINIMUS",
+    "st": "ALL OF THESE EXERCISES ALSO TARGET THE GLUTE MEDIUS.",
+    "e1": "CABLE SIDE KICK",
+    "e2": "SIDE-LYING LEG RAISE",
+    "e3": "LATERAL BAND WALK",
+    "e4": "FIRE HYDRANT",
+    "e5": "CLAMSHELL"
+   },
+   "hu": {
+    "t1": "KIS FARIZOM",
+    "st": "EZEK A GYAKORLATOK A KÖZÉPSŐ FARIZMOT IS DOLGOZTATJÁK.",
+    "e1": "OLDALSÓ LÁBEMELÉS CSIGÁN",
+    "e2": "OLDALFEKVŐ LÁBEMELÉS",
+    "e3": "OLDALLÉPÉS SZALAGGAL",
+    "e4": "NÉGYKÉZLÁB OLDALEMELÉS",
+    "e5": "KAGYLÓ"
+   },
+   "sr": {
+    "t1": "GLUTEUS MINIMUS",
+    "st": "SVE OVE VEŽBE AKTIVIRAJU I GLUTEUS MEDIJUS.",
+    "e1": "ODNOŽENJE NA SAJLI",
+    "e2": "ODNOŽENJE U LEŽEĆEM POLOŽAJU",
+    "e3": "BOČNI HOD SA GUMOM",
+    "e4": "FIRE HYDRANT",
+    "e5": "ŠKOLJKA"
+   },
+   "it": {
+    "t1": "PICCOLO GLUTEO",
+    "st": "TUTTI QUESTI ESERCIZI ALLENANO ANCHE IL MEDIO GLUTEO.",
+    "e1": "SLANCIO LATERALE AL CAVO",
+    "e2": "ABDUZIONI DA SDRAIATA",
+    "e3": "PASSI LATERALI CON ELASTICO",
+    "e4": "FIRE HYDRANT",
+    "e5": "CLAMSHELL"
+   },
+   "ro": {
+    "t1": "FESIERUL MIC",
+    "st": "TOATE ACESTE EXERCIȚII LUCREAZĂ ȘI FESIERUL MIJLOCIU.",
+    "e1": "ABDUCȚIE LA SCRIPETE",
+    "e2": "RIDICĂRI LATERALE DIN CULCAT",
+    "e3": "PAȘI LATERALI CU BANDĂ",
+    "e4": "FIRE HYDRANT",
+    "e5": "SCOICA"
+   },
+   "pt-BR": {
+    "t1": "GLÚTEO MÍNIMO",
+    "st": "TODOS ESSES EXERCÍCIOS TAMBÉM TRABALHAM O GLÚTEO MÉDIO.",
+    "e1": "ABDUÇÃO NO CABO",
+    "e2": "ABDUÇÃO DEITADA",
+    "e3": "PASSO LATERAL COM ELÁSTICO",
+    "e4": "ABDUÇÃO EM 4 APOIOS",
+    "e5": "OSTRA"
+   },
+   "tr": {
+    "t1": "KÜÇÜK KALÇA KASI",
+    "st": "BU EGZERSİZLERİN HEPSİ ORTA KALÇA KASINI DA ÇALIŞTIRIR.",
+    "e1": "KABLODA YANA BACAK AÇMA",
+    "e2": "YAN YATARAK BACAK KALDIRMA",
+    "e3": "BANTLA YAN YÜRÜYÜŞ",
+    "e4": "FIRE HYDRANT",
+    "e5": "İSTİRİDYE"
+   }
+  },
+  {
+   "image": "images/siennes/7711044847448149278/6.jpg",
+   "zones": [
+    {
+     "id": "t1",
+     "type": "titre",
+     "box": [
+      225,
+      72,
+      630,
+      124
+     ],
+     "taille": 135,
+     "lignes": 1,
+     "efface": [
+      238,
+      72,
+      610,
+      122
+     ]
+    },
+    {
+     "id": "t2haut",
+     "type": "efface",
+     "box": [
+      155,
+      202,
+      790,
+      26
+     ]
+    },
+    {
+     "id": "t2",
+     "type": "titre",
+     "box": [
+      150,
+      213,
+      810,
+      159
+     ],
+     "taille": 200,
+     "lignes": 1,
+     "couleur": "violet",
+     "efface": [
+      150,
+      226,
+      816,
+      148
+     ]
+    },
+    {
+     "id": "p1",
+     "type": "texte",
+     "box": [
+      50,
+      392,
+      980,
+      130
+     ],
+     "taille": 34,
+     "lignes": 3,
+     "pas": 1.32,
+     "efface": [
+      55,
+      390,
+      970,
+      135
+     ]
+    },
+    {
+     "id": "pastille",
+     "type": "texte",
+     "box": [
+      80,
+      566,
+      920,
+      104
+     ],
+     "taille": 38,
+     "lignes": 2,
+     "pas": 1.27,
+     "couleur": "blanc"
+    },
+    {
+     "id": "f1t",
+     "type": "titre",
+     "box": [
+      320,
+      890,
+      236,
+      48
+     ],
+     "taille": 47,
+     "lignes": 1,
+     "efface": [
+      322,
+      888,
+      232,
+      50
+     ]
+    },
+    {
+     "id": "f1",
+     "type": "texte",
+     "box": [
+      322,
+      945,
+      232,
+      95
+     ],
+     "taille": 25,
+     "lignes": 3,
+     "pas": 1.17,
+     "couleur": "sombre",
+     "leger": true
+    },
+    {
+     "id": "f2t",
+     "type": "titre",
+     "box": [
+      320,
+      1208,
+      236,
+      52
+     ],
+     "taille": 47,
+     "lignes": 1,
+     "efface": [
+      322,
+      1208,
+      232,
+      52
+     ]
+    },
+    {
+     "id": "f2",
+     "type": "texte",
+     "box": [
+      322,
+      1266,
+      232,
+      95
+     ],
+     "taille": 25,
+     "lignes": 3,
+     "pas": 1.17,
+     "couleur": "sombre",
+     "leger": true
+    },
+    {
+     "id": "f3t",
+     "type": "titre",
+     "box": [
+      320,
+      1516,
+      236,
+      52
+     ],
+     "taille": 47,
+     "lignes": 1,
+     "efface": [
+      322,
+      1516,
+      232,
+      52
+     ]
+    },
+    {
+     "id": "f3",
+     "type": "texte",
+     "box": [
+      322,
+      1576,
+      232,
+      70
+     ],
+     "taille": 25,
+     "lignes": 2,
+     "pas": 1.17,
+     "couleur": "sombre",
+     "leger": true
+    },
+    {
+     "id": "telephone",
+     "type": "efface",
+     "box": [
+      582,
+      712,
+      480,
+      996
+     ]
+    },
+    {
+     "id": "app",
+     "type": "calyra",
+     "box": [
+      598,
+      730,
+      450,
+      960
+     ]
+    },
+    {
+     "id": "bouton",
+     "type": "titre",
+     "box": [
+      110,
+      1766,
+      860,
+      70
+     ],
+     "taille": 68,
+     "lignes": 1,
+     "couleur": "blanc"
+    }
+   ],
+   "en": {
+    "t1": "FEED YOUR",
+    "t2": "GLUTES.",
+    "p1": "Picking the right exercises is step one. Muscle is built from what you eat: without enough protein, your glutes struggle to grow.",
+    "pastille": "What actually changed things for me: tracking my plates with the Calyra app.",
+    "f1t": "MEALS",
+    "f1": "one photo of my plate, no weighing",
+    "f2t": "PROTEIN",
+    "f2": "so I know if I eat enough",
+    "f3t": "HISTORY",
+    "f3": "so I can see what's working",
+    "bouton": "FOOD IS PART OF THE WORKOUT.",
+    "carte": {
+     "mois": "February 2026",
+     "jours": [
+      "MON",
+      "TUE",
+      "WED",
+      "THU",
+      "FRI",
+      "SAT",
+      "SUN"
+     ],
+     "calories": "Calories",
+     "proteines": "Protein",
+     "lipides": "Fat",
+     "glucides": "Carbs",
+     "micronutriments": "Micronutrients",
+     "voir_tout": "See all",
+     "calcium": "Calcium"
+    }
+   },
+   "hu": {
+    "t1": "ETESD A",
+    "t2": "FARIZMOD.",
+    "p1": "A jó gyakorlatok kiválasztása az első lépés. Az izom abból épül, amit megeszel: elég fehérje nélkül a farizmod nehezen nő.",
+    "pastille": "Ami nálam tényleg mindent megváltoztatott: a Calyra alkalmazással követem a tányéromat.",
+    "f1t": "ÉTKEZÉSEK",
+    "f1": "egy fotó a tányéromról, mérlegelés nélkül",
+    "f2t": "FEHÉRJE",
+    "f2": "hogy tudjam, eleget eszem-e",
+    "f3t": "ELŐZMÉNYEK",
+    "f3": "hogy lássam, mi működik",
+    "bouton": "AZ ÉTEL IS AZ EDZÉS RÉSZE.",
+    "carte": {
+     "mois": "2026. február",
+     "jours": [
+      "H",
+      "K",
+      "SZE",
+      "CS",
+      "P",
+      "SZO",
+      "V"
+     ],
+     "calories": "Kalória",
+     "proteines": "Fehérje",
+     "lipides": "Zsír",
+     "glucides": "Szénhidrát",
+     "micronutriments": "Mikrotápanyagok",
+     "voir_tout": "Mind",
+     "calcium": "Kalcium"
+    }
+   },
+   "sr": {
+    "t1": "HRANI SVOJ",
+    "t2": "GLUTEUS.",
+    "p1": "Izbor pravih vežbi je prvi korak. Mišić se gradi od onoga što jedeš: bez dovoljno proteina, gluteus teško raste.",
+    "pastille": "Ono što je meni zaista sve promenilo: pratim svoje obroke u aplikaciji Calyra.",
+    "f1t": "OBROCI",
+    "f1": "jedna slika tanjira, bez merenja",
+    "f2t": "PROTEINI",
+    "f2": "da znam da li jedem dovoljno",
+    "f3t": "ISTORIJA",
+    "f3": "da vidim šta deluje",
+    "bouton": "HRANA JE DEO TRENINGA.",
+    "carte": {
+     "mois": "februar 2026.",
+     "jours": [
+      "PON",
+      "UTO",
+      "SRE",
+      "ČET",
+      "PET",
+      "SUB",
+      "NED"
+     ],
+     "calories": "Kalorije",
+     "proteines": "Proteini",
+     "lipides": "Masti",
+     "glucides": "Ugljeni hidrati",
+     "micronutriments": "Mikronutrijenti",
+     "voir_tout": "Sve",
+     "calcium": "Kalcijum"
+    }
+   },
+   "it": {
+    "t1": "NUTRI I TUOI",
+    "t2": "GLUTEI.",
+    "p1": "Scegliere gli esercizi giusti è il primo passo. Il muscolo si costruisce con quello che mangi: senza abbastanza proteine, i glutei fanno fatica a crescere.",
+    "pastille": "Quello che ha davvero cambiato tutto per me: tracciare i miei piatti con l'app Calyra.",
+    "f1t": "PASTI",
+    "f1": "una foto del piatto, senza pesare",
+    "f2t": "PROTEINE",
+    "f2": "per sapere se ne mangio abbastanza",
+    "f3t": "STORICO",
+    "f3": "per vedere cosa funziona",
+    "bouton": "IL CIBO FA PARTE DELL'ALLENAMENTO.",
+    "carte": {
+     "mois": "febbraio 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MER",
+      "GIO",
+      "VEN",
+      "SAB",
+      "DOM"
+     ],
+     "calories": "Calorie",
+     "proteines": "Proteine",
+     "lipides": "Grassi",
+     "glucides": "Carboidrati",
+     "micronutriments": "Micronutrienti",
+     "voir_tout": "Vedi tutto",
+     "calcium": "Calcio"
+    }
+   },
+   "ro": {
+    "t1": "HRĂNEȘTE-ȚI",
+    "t2": "FESIERII.",
+    "p1": "Să alegi exercițiile potrivite e primul pas. Mușchiul se construiește din ce mănânci: fără destule proteine, fesierii cresc greu.",
+    "pastille": "Ce a schimbat cu adevărat totul pentru mine: îmi urmăresc farfuriile în aplicația Calyra.",
+    "f1t": "MESE",
+    "f1": "o poză cu farfuria, fără cântar",
+    "f2t": "PROTEINE",
+    "f2": "ca să știu dacă mănânc destul",
+    "f3t": "ISTORIC",
+    "f3": "ca să văd ce funcționează",
+    "bouton": "MÂNCAREA FACE PARTE DIN ANTRENAMENT.",
+    "carte": {
+     "mois": "februarie 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MIE",
+      "JOI",
+      "VIN",
+      "SÂM",
+      "DUM"
+     ],
+     "calories": "Calorii",
+     "proteines": "Proteine",
+     "lipides": "Grăsimi",
+     "glucides": "Carbohidrați",
+     "micronutriments": "Micronutrienți",
+     "voir_tout": "Vezi tot",
+     "calcium": "Calciu"
+    }
+   },
+   "pt-BR": {
+    "t1": "ALIMENTE SEU",
+    "t2": "GLÚTEO.",
+    "p1": "Escolher os exercícios certos é o primeiro passo. O músculo é construído com o que você come: sem proteína suficiente, o glúteo tem dificuldade para crescer.",
+    "pastille": "O que realmente mudou tudo pra mim: registrar meus pratos no app Calyra.",
+    "f1t": "REFEIÇÕES",
+    "f1": "uma foto do prato, sem balança",
+    "f2t": "PROTEÍNA",
+    "f2": "pra saber se como o suficiente",
+    "f3t": "HISTÓRICO",
+    "f3": "pra ver o que está funcionando",
+    "bouton": "A COMIDA FAZ PARTE DO TREINO.",
+    "carte": {
+     "mois": "fevereiro de 2026",
+     "jours": [
+      "SEG",
+      "TER",
+      "QUA",
+      "QUI",
+      "SEX",
+      "SÁB",
+      "DOM"
+     ],
+     "calories": "Calorias",
+     "proteines": "Proteínas",
+     "lipides": "Gorduras",
+     "glucides": "Carboidratos",
+     "micronutriments": "Micronutrientes",
+     "voir_tout": "Ver tudo",
+     "calcium": "Cálcio"
+    }
+   },
+   "tr": {
+    "t1": "KALÇALARINI",
+    "t2": "BESLE.",
+    "p1": "Doğru egzersizleri seçmek ilk adım. Kas, yediklerinle inşa edilir: yeterli protein olmadan kalçaların zor büyür.",
+    "pastille": "Benim için her şeyi gerçekten değiştiren şey: tabaklarımı Calyra uygulamasıyla takip etmek.",
+    "f1t": "ÖĞÜNLER",
+    "f1": "tabağımın tek fotoğrafı, tartı yok",
+    "f2t": "PROTEİN",
+    "f2": "yeterince yiyor muyum, bileyim diye",
+    "f3t": "GEÇMİŞ",
+    "f3": "neyin işe yaradığını göreyim diye",
+    "bouton": "YEMEK DE ANTRENMANIN PARÇASI.",
+    "carte": {
+     "mois": "Şubat 2026",
+     "jours": [
+      "PZT",
+      "SAL",
+      "ÇAR",
+      "PER",
+      "CUM",
+      "CMT",
+      "PAZ"
+     ],
+     "calories": "Kalori",
+     "proteines": "Protein",
+     "lipides": "Yağ",
+     "glucides": "Karbonhidrat",
+     "micronutriments": "Mikro besinler",
+     "voir_tout": "Tümü",
+     "calcium": "Kalsiyum"
+    }
+   }
+  },
+  {
+   "image": "images/siennes/7711044847448149278/7.jpg",
+   "zones": [
+    {
+     "id": "l1",
+     "type": "titre",
+     "box": [
+      100,
+      62,
+      880,
+      156
+     ],
+     "taille": 180,
+     "lignes": 1,
+     "couleur": "violet",
+     "efface": [
+      300,
+      66,
+      485,
+      150
+     ]
+    },
+    {
+     "id": "s1",
+     "type": "script",
+     "box": [
+      305,
+      230,
+      470,
+      152
+     ],
+     "taille": 230,
+     "efface": [
+      322,
+      230,
+      420,
+      152
+     ]
+    },
+    {
+     "id": "l2",
+     "type": "titre",
+     "box": [
+      90,
+      392,
+      900,
+      118
+     ],
+     "taille": 135,
+     "lignes": 1,
+     "efface": [
+      205,
+      392,
+      672,
+      118
+     ]
+    },
+    {
+     "id": "l3",
+     "type": "titre",
+     "box": [
+      100,
+      538,
+      880,
+      111
+     ],
+     "taille": 150,
+     "lignes": 1,
+     "couleur": "violet",
+     "souligne": true,
+     "efface": [
+      125,
+      528,
+      830,
+      150
+     ]
+    },
+    {
+     "id": "l4",
+     "type": "titre",
+     "box": [
+      100,
+      806,
+      880,
+      104
+     ],
+     "taille": 123,
+     "lignes": 1,
+     "couleur": "violet",
+     "efface": [
+      440,
+      806,
+      200,
+      104
+     ]
+    },
+    {
+     "id": "s2",
+     "type": "script",
+     "box": [
+      305,
+      910,
+      470,
+      150
+     ],
+     "taille": 230,
+     "efface": [
+      322,
+      910,
+      420,
+      150
+     ]
+    },
+    {
+     "id": "l5",
+     "type": "titre",
+     "box": [
+      90,
+      1072,
+      900,
+      118
+     ],
+     "taille": 135,
+     "lignes": 1,
+     "efface": [
+      205,
+      1072,
+      672,
+      118
+     ]
+    },
+    {
+     "id": "l6",
+     "type": "titre",
+     "box": [
+      100,
+      1212,
+      880,
+      254
+     ],
+     "taille": 146,
+     "lignes": 2,
+     "pas": 0.99,
+     "couleur": "violet",
+     "souligne": true,
+     "efface": [
+      180,
+      1208,
+      720,
+      280
+     ]
+    },
+    {
+     "id": "l7",
+     "type": "titre",
+     "box": [
+      70,
+      1518,
+      940,
+      96
+     ],
+     "taille": 108,
+     "lignes": 1,
+     "efface": [
+      95,
+      1518,
+      900,
+      96
+     ]
+    },
+    {
+     "id": "l8",
+     "type": "titre",
+     "box": [
+      215,
+      1750,
+      650,
+      94
+     ],
+     "taille": 101,
+     "lignes": 1,
+     "couleur": "violet"
+    }
+   ],
+   "en": {
+    "l1": "CHOOSE",
+    "s1": "2 or 3",
+    "l2": "EXERCISES FOR",
+    "l3": "GLUTE MAXIMUS",
+    "l4": "AND",
+    "s2": "2 or 3",
+    "l5": "EXERCISES FOR",
+    "l6": "GLUTE MEDIUS\n+ MINIMUS",
+    "l7": "TO BUILD YOUR WORKOUT.",
+    "l8": "FOLLOW FOR MORE"
+   },
+   "hu": {
+    "l1": "VÁLASSZ",
+    "s1": "2 vagy 3",
+    "l2": "GYAKORLATOT A",
+    "l3": "NAGY FARIZOMRA",
+    "l4": "ÉS",
+    "s2": "2 vagy 3",
+    "l5": "GYAKORLATOT A",
+    "l6": "KÖZÉPSŐ + KIS\nFARIZOMRA",
+    "l7": "AZ EDZÉSEDHEZ.",
+    "l8": "KÖVESS TÖBBÉRT"
+   },
+   "sr": {
+    "l1": "IZABERI",
+    "s1": "2 ili 3",
+    "l2": "VEŽBE ZA",
+    "l3": "GLUTEUS MAKSIMUS",
+    "l4": "I",
+    "s2": "2 ili 3",
+    "l5": "VEŽBE ZA",
+    "l6": "GLUTEUS MEDIJUS\n+ MINIMUS",
+    "l7": "ZA SVOJ TRENING.",
+    "l8": "ZAPRATI ZA JOŠ"
+   },
+   "it": {
+    "l1": "SCEGLI",
+    "s1": "2 o 3",
+    "l2": "ESERCIZI PER IL",
+    "l3": "GRANDE GLUTEO",
+    "l4": "E",
+    "s2": "2 o 3",
+    "l5": "ESERCIZI PER IL",
+    "l6": "MEDIO GLUTEO\n+ PICCOLO",
+    "l7": "PER IL TUO ALLENAMENTO.",
+    "l8": "SEGUIMI PER ALTRO"
+   },
+   "ro": {
+    "l1": "ALEGE",
+    "s1": "2 sau 3",
+    "l2": "EXERCIȚII PENTRU",
+    "l3": "FESIERUL MARE",
+    "l4": "ȘI",
+    "s2": "2 sau 3",
+    "l5": "EXERCIȚII PENTRU",
+    "l6": "FESIERUL MIJLOCIU\n+ MIC",
+    "l7": "PENTRU ANTRENAMENTUL TĂU.",
+    "l8": "URMĂREȘTE-MĂ"
+   },
+   "pt-BR": {
+    "l1": "ESCOLHA",
+    "s1": "2 ou 3",
+    "l2": "EXERCÍCIOS PARA",
+    "l3": "GLÚTEO MÁXIMO",
+    "l4": "E",
+    "s2": "2 ou 3",
+    "l5": "EXERCÍCIOS PARA",
+    "l6": "GLÚTEO MÉDIO\n+ MÍNIMO",
+    "l7": "PARA MONTAR SEU TREINO.",
+    "l8": "ME SEGUE PRA MAIS"
+   },
+   "tr": {
+    "l1": "SEÇ",
+    "s1": "2 ya da 3",
+    "l2": "EGZERSİZ",
+    "l3": "BÜYÜK KALÇA KASINA",
+    "l4": "VE",
+    "s2": "2 ya da 3",
+    "l5": "EGZERSİZ",
+    "l6": "ORTA + KÜÇÜK\nKALÇA KASINA",
+    "l7": "ANTRENMANINI BÖYLE KUR.",
+    "l8": "TAKİPTE KAL"
+   }
+  }
+ ]
+}

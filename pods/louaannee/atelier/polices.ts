@@ -1,9 +1,11 @@
-// Les polices du compte modèle (@louaannee_healthy), reprises de ses slides
-// (relevé du 01/12), toutes en SIL OFL (polices/OFL.txt et OFL-TikTokSans.txt),
-// avec le latin étendu (fr, en, hu, sr latin, it, ro, pt-BR : ő ű ș ț ã ç).
-// Enregistrées sous des noms à nous.
-// - ses légendes sur les photos (« carottes & houmous ») : EB Garamond, espacé ;
-// - le titre de la couverture et le texte de sa slide d'appli : TikTok Sans ;
+// Les polices des comptes modèles (@louaannee_healthy, @thatgirlvaultco),
+// reprises de leurs slides (relevés du 01/12), toutes en SIL OFL (polices/OFL.txt
+// et OFL-TikTokSans.txt), avec le latin étendu (fr, en, hu, sr latin, it, ro,
+// pt-BR : ő ű ș ț ã ç). Enregistrées sous des noms à nous.
+// - les légendes de @louaannee_healthy sur les photos (« carottes & houmous ») : EB Garamond, espacé ;
+// - son titre de couverture et le texte de sa slide d'appli : TikTok Sans ;
+// - le texte « Classique » de TikTok que pose @thatgirlvaultco (« burger »,
+//   « homemade burger bowl ») : TikTok Sans SemiBold, serré (recalé sur ses lettres) ;
 // - les libellés de la capture de Calyra : TikTok Sans, proche de la police de l'appli.
 
 import { GlobalFonts } from "@napi-rs/canvas";

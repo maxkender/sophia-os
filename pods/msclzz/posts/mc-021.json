@@ -1,0 +1,596 @@
+{
+ "id": "mc-021",
+ "type_bleo": "full_test",
+ "titre": {
+  "en": "How To Tell Stories People Actually Listen To",
+  "fr": "Comment raconter des histoires que les gens écoutent vraiment",
+  "pt-BR": "Como contar histórias que as pessoas realmente escutam",
+  "es-419": "Cómo contar historias que la gente de verdad escucha",
+  "pl": "Jak opowiadać historie, których ludzie naprawdę słuchają",
+  "cs": "Jak vyprávět příběhy, které lidi opravdu poslouchají",
+  "de": "So erzählst du Geschichten, denen Menschen wirklich zuhören",
+  "it": "Come raccontare storie che le persone ascoltano davvero"
+ },
+ "legendes": {
+  "en": "Nobody remembers the facts. They remember how you told it.\n\n#psychology #storytelling #socialskills #communication #charisma",
+  "fr": "Personne ne se souvient des faits. On se souvient de la façon dont tu l'as raconté.\n\n#psychologie #storytelling #socialskills #communication #charisme",
+  "pt-BR": "Ninguém lembra dos fatos. Lembram de como você contou.\n\n#psicologia #storytelling #habilidadessociais #comunicacao #carisma",
+  "es-419": "Nadie recuerda los datos. Recuerdan cómo lo contaste.\n\n#psicologia #storytelling #habilidadessociales #comunicacion #carisma",
+  "pl": "Nikt nie pamięta faktów. Pamiętają, jak to opowiedziałeś.\n\n#psychologia #storytelling #umiejetnoscispoleczne #komunikacja #charyzma",
+  "cs": "Nikdo si nepamatuje fakta. Pamatují si, jak jsi to vyprávěl.\n\n#psychologie #storytelling #socialniskills #komunikace #charisma",
+  "de": "Niemand erinnert sich an die Fakten. Sondern daran, wie du es erzählt hast.\n\n#psychologie #storytelling #socialskills #kommunikation #charisma",
+  "it": "Nessuno ricorda i fatti. Ricordano come li hai raccontati.\n\n#psicologia #storytelling #socialskills #comunicazione #carisma"
+ },
+ "musique": {
+  "titre": "Eyes - Slowed - HAIX",
+  "url": "https://www.tiktok.com/music/Eyes-Slowed-7649330848147933200"
+ },
+ "compte": {
+  "images/compte/etoile-vitruve.jpg": {
+   "post": "https://www.tiktok.com/@msclzz/photo/7694645452783799574",
+   "slide": 3
+  },
+  "images/compte/yeux-dessin.jpg": {
+   "post": "https://www.tiktok.com/@msclzz/photo/7701103253655768342",
+   "slide": 4
+  },
+  "images/compte/serpent.jpg": {
+   "post": "https://www.tiktok.com/@msclzz/photo/7701103253655768342",
+   "slide": 5
+  },
+  "images/compte/lions.jpg": {
+   "post": "https://www.tiktok.com/@msclzz/photo/7697369614828801302",
+   "slide": 6
+  },
+  "images/compte/phalene.jpg": {
+   "post": "https://www.tiktok.com/@msclzz/photo/7700360923160104214",
+   "slide": 2
+  },
+  "images/compte/ange.jpg": {
+   "post": "https://www.tiktok.com/@msclzz/photo/7703262649676516611",
+   "slide": 5
+  }
+ },
+ "notes": "Full test (accroche neuve, jamais faite chez nous) à son format exact : raconter une histoire qu'on écoute (commencer au milieu, couper les détails, finir sur un mot). Texte à nous, dans sa voix ; ses images reprises, toutes déjà découpées. Slide Sophia (6) : « HAVE STORIES WORTH TELLING » ; cta A.",
+ "slides": [
+  {
+   "type": "couverture",
+   "en": {
+    "titre": "How To Tell Stories People {Actually Listen To}"
+   },
+   "image": "images/compte/etoile-vitruve.jpg",
+   "fr": {
+    "titre": "Comment raconter des histoires que les gens {écoutent vraiment}"
+   },
+   "pt-BR": {
+    "titre": "Como contar histórias que as pessoas {realmente escutam}"
+   },
+   "es-419": {
+    "titre": "Cómo contar historias que la gente {de verdad escucha}"
+   },
+   "pl": {
+    "titre": "Jak opowiadać historie, których ludzie {naprawdę słuchają}"
+   },
+   "cs": {
+    "titre": "Jak vyprávět příběhy, které lidi {opravdu poslouchají}"
+   },
+   "de": {
+    "titre": "So erzählst du Geschichten, denen Menschen {wirklich zuhören}"
+   },
+   "it": {
+    "titre": "Come raccontare storie che le persone {ascoltano davvero}"
+   }
+  },
+  {
+   "type": "avertissement",
+   "en": {
+    "surtitre": "DISCLAIMER",
+    "titre": "READ THIS BEFORE YOUR NEXT STORY",
+    "avant": [
+     "Most stories die in the first ten seconds.",
+     "Not because they're boring. Because of how they start.",
+     "[People decide to listen or not before you get to the good part.]"
+    ]
+   },
+   "image": "images/compte/yeux-dessin.jpg",
+   "fr": {
+    "surtitre": "ATTENTION",
+    "titre": "LIS ÇA AVANT TA PROCHAINE HISTOIRE",
+    "avant": [
+     "La plupart des histoires meurent dans les dix premières secondes.",
+     "Pas parce qu'elles sont ennuyeuses. À cause de la façon dont elles commencent.",
+     "[Les gens décident d'écouter ou non avant que tu arrives au meilleur.]"
+    ]
+   },
+   "pt-BR": {
+    "surtitre": "AVISO",
+    "titre": "LEIA ISSO ANTES DA SUA PRÓXIMA HISTÓRIA",
+    "avant": [
+     "A maioria das histórias morre nos primeiros dez segundos.",
+     "Não porque são chatas. Por causa de como começam.",
+     "[As pessoas decidem se vão ouvir antes de você chegar na parte boa.]"
+    ]
+   },
+   "es-419": {
+    "surtitre": "AVISO",
+    "titre": "LEE ESTO ANTES DE TU PRÓXIMA HISTORIA",
+    "avant": [
+     "La mayoría de las historias mueren en los primeros diez segundos.",
+     "No porque sean aburridas. Por cómo empiezan.",
+     "[La gente decide si escucha o no antes de que llegues a lo bueno.]"
+    ]
+   },
+   "pl": {
+    "surtitre": "UWAGA",
+    "titre": "PRZECZYTAJ PRZED NASTĘPNĄ HISTORIĄ",
+    "avant": [
+     "Większość historii umiera w pierwszych dziesięciu sekundach.",
+     "Nie dlatego, że są nudne. Przez to, jak się zaczynają.",
+     "[Ludzie decydują, czy słuchać, zanim dojdziesz do najlepszej części.]"
+    ]
+   },
+   "cs": {
+    "surtitre": "UPOZORNĚNÍ",
+    "titre": "PŘEČTI SI TO PŘED DALŠÍM PŘÍBĚHEM",
+    "avant": [
+     "Většina příběhů umře během prvních deseti vteřin.",
+     "Ne proto, že jsou nudné. Kvůli tomu, jak začínají.",
+     "[Lidi se rozhodnou, jestli poslouchat, dřív než se dostaneš k té dobré části.]"
+    ]
+   },
+   "de": {
+    "surtitre": "ACHTUNG",
+    "titre": "LIES DAS VOR DEINER NÄCHSTEN GESCHICHTE",
+    "avant": [
+     "Die meisten Geschichten sterben in den ersten zehn Sekunden.",
+     "Nicht weil sie langweilig sind. Sondern wegen ihres Anfangs.",
+     "[Menschen entscheiden, ob sie zuhören, bevor du beim guten Teil bist.]"
+    ]
+   },
+   "it": {
+    "surtitre": "ATTENZIONE",
+    "titre": "LEGGI PRIMA DELLA TUA PROSSIMA STORIA",
+    "avant": [
+     "La maggior parte delle storie muore nei primi dieci secondi.",
+     "Non perché siano noiose. Per come iniziano.",
+     "[Le persone decidono se ascoltare prima che tu arrivi alla parte bella.]"
+    ]
+   }
+  },
+  {
+   "type": "etape",
+   "en": {
+    "titre": "START IN {THE MIDDLE}",
+    "avant": [
+     "Not “so last Tuesday I woke up and...”",
+     "Start where it gets interesting. “So I'm standing in the rain holding a cake, and my phone dies.”"
+    ],
+    "apres": [
+     "{Start with a question in their head and they'll stay for the answer.}"
+    ]
+   },
+   "image": "images/compte/serpent.jpg",
+   "fr": {
+    "titre": "COMMENCE {AU MILIEU}",
+    "avant": [
+     "Pas « alors mardi dernier je me réveille et... »",
+     "Commence là où ça devient intéressant. « Donc je suis sous la pluie avec un gâteau dans les mains, et mon téléphone s'éteint. »"
+    ],
+    "apres": [
+     "{Mets une question dans leur tête et ils resteront pour la réponse.}"
+    ]
+   },
+   "pt-BR": {
+    "titre": "COMECE {PELO MEIO}",
+    "avant": [
+     "Não “então terça passada eu acordei e...”",
+     "Comece onde fica interessante. “Aí eu tô na chuva segurando um bolo, e meu celular morre.”"
+    ],
+    "apres": [
+     "{Coloque uma pergunta na cabeça delas e elas ficam pela resposta.}"
+    ]
+   },
+   "es-419": {
+    "titre": "EMPIEZA {A LA MITAD}",
+    "avant": [
+     "No “entonces el martes pasado me desperté y...”",
+     "Empieza donde se pone interesante. “Entonces estoy bajo la lluvia con un pastel en las manos, y se me muere el celular.”"
+    ],
+    "apres": [
+     "{Pon una pregunta en su cabeza y se quedarán por la respuesta.}"
+    ]
+   },
+   "pl": {
+    "titre": "ZACZNIJ {OD ŚRODKA}",
+    "avant": [
+     "Nie „więc w zeszły wtorek budzę się i...”",
+     "Zacznij tam, gdzie robi się ciekawie. „Stoję w deszczu z tortem w rękach, a telefon mi pada.”"
+    ],
+    "apres": [
+     "{Wrzuć im pytanie do głowy, a zostaną dla odpowiedzi.}"
+    ]
+   },
+   "cs": {
+    "titre": "ZAČNI {UPROSTŘED}",
+    "avant": [
+     "Ne „takže minulé úterý se vzbudím a...“",
+     "Začni tam, kde to začíná být zajímavé. „Stojím v dešti s dortem v rukou a vybije se mi mobil.“"
+    ],
+    "apres": [
+     "{Dej jim do hlavy otázku a zůstanou kvůli odpovědi.}"
+    ]
+   },
+   "de": {
+    "titre": "FANG {IN DER MITTE} AN",
+    "avant": [
+     "Nicht „also letzten Dienstag wach ich auf und...“",
+     "Fang da an, wo es spannend wird. „Ich steh also im Regen mit einer Torte in der Hand, und mein Handy geht aus.“"
+    ],
+    "apres": [
+     "{Setz ihnen eine Frage in den Kopf, und sie bleiben für die Antwort.}"
+    ]
+   },
+   "it": {
+    "titre": "INIZIA {DAL MEZZO}",
+    "avant": [
+     "Non “allora martedì scorso mi sveglio e...”",
+     "Inizia da dove diventa interessante. “Quindi sono sotto la pioggia con una torta in mano, e mi muore il telefono.”"
+    ],
+    "apres": [
+     "{Mettigli una domanda in testa e resteranno per la risposta.}"
+    ]
+   }
+  },
+  {
+   "type": "etape",
+   "en": {
+    "titre": "{CUT} HALF THE DETAILS",
+    "avant": [
+     "Nobody needs the day, the street name and what your cousin was wearing.",
+     "Keep only what makes them picture it or laugh."
+    ],
+    "apres": [
+     "{Every extra detail is a chance for them to drift away.}"
+    ]
+   },
+   "image": "images/compte/lions.jpg",
+   "fr": {
+    "titre": "{COUPE} LA MOITIÉ DES DÉTAILS",
+    "avant": [
+     "Personne n'a besoin du jour, du nom de la rue et de la tenue de ton cousin.",
+     "Garde seulement ce qui les fait imaginer la scène ou rire."
+    ],
+    "apres": [
+     "{Chaque détail en trop, c'est une chance qu'ils décrochent.}"
+    ]
+   },
+   "pt-BR": {
+    "titre": "{CORTE} METADE DOS DETALHES",
+    "avant": [
+     "Ninguém precisa do dia, do nome da rua e da roupa do seu primo.",
+     "Fique só com o que faz elas imaginarem a cena ou rirem."
+    ],
+    "apres": [
+     "{Cada detalhe a mais é uma chance de elas se distraírem.}"
+    ]
+   },
+   "es-419": {
+    "titre": "{QUITA} LA MITAD DE LOS DETALLES",
+    "avant": [
+     "Nadie necesita el día, el nombre de la calle y lo que llevaba puesto tu primo.",
+     "Quédate solo con lo que los hace imaginarlo o reír."
+    ],
+    "apres": [
+     "{Cada detalle de más es una oportunidad para que se distraigan.}"
+    ]
+   },
+   "pl": {
+    "titre": "{WYTNIJ} POŁOWĘ SZCZEGÓŁÓW",
+    "avant": [
+     "Nikt nie potrzebuje dnia, nazwy ulicy i tego, w co był ubrany twój kuzyn.",
+     "Zostaw tylko to, co pozwala im to zobaczyć albo się zaśmiać."
+    ],
+    "apres": [
+     "{Każdy zbędny szczegół to szansa, że się wyłączą.}"
+    ]
+   },
+   "cs": {
+    "titre": "{VYŠKRTNI} PŮLKU DETAILŮ",
+    "avant": [
+     "Nikdo nepotřebuje den, název ulice a co měl na sobě tvůj bratranec.",
+     "Nech jen to, co jim pomůže si to představit nebo se zasmát."
+    ],
+    "apres": [
+     "{Každý detail navíc je šance, že se odpojí.}"
+    ]
+   },
+   "de": {
+    "titre": "{STREICH} DIE HÄLFTE DER DETAILS",
+    "avant": [
+     "Niemand braucht den Wochentag, den Straßennamen und was dein Cousin anhatte.",
+     "Behalte nur, was sie es sich vorstellen oder lachen lässt."
+    ],
+    "apres": [
+     "{Jedes Detail zu viel ist eine Chance, dass sie abschalten.}"
+    ]
+   },
+   "it": {
+    "titre": "{TAGLIA} METÀ DEI DETTAGLI",
+    "avant": [
+     "Nessuno ha bisogno del giorno, del nome della via e di cosa indossava tuo cugino.",
+     "Tieni solo quello che gli fa immaginare la scena o ridere."
+    ],
+    "apres": [
+     "{Ogni dettaglio in più è un'occasione per distrarsi.}"
+    ]
+   }
+  },
+  {
+   "type": "etape",
+   "en": {
+    "titre": "END ON {ONE LINE}",
+    "avant": [
+     "Most people let their stories fade out. “...yeah so anyway.”",
+     "Know your last sentence before you start, and stop right after it."
+    ],
+    "apres": [
+     "{The ending is what they repeat to someone else.}"
+    ]
+   },
+   "image": "images/compte/phalene.jpg",
+   "fr": {
+    "titre": "FINIS SUR {UNE PHRASE}",
+    "avant": [
+     "La plupart des gens laissent leurs histoires s'éteindre. « ...enfin bref. »",
+     "Connais ta dernière phrase avant de commencer, et arrête-toi juste après."
+    ],
+    "apres": [
+     "{La fin, c'est ce qu'ils répètent à quelqu'un d'autre.}"
+    ]
+   },
+   "pt-BR": {
+    "titre": "TERMINE EM {UMA FRASE}",
+    "avant": [
+     "A maioria deixa a história morrer aos poucos. “...enfim, é isso.”",
+     "Saiba sua última frase antes de começar, e pare logo depois dela."
+    ],
+    "apres": [
+     "{O final é o que elas repetem pra outra pessoa.}"
+    ]
+   },
+   "es-419": {
+    "titre": "TERMINA CON {UNA FRASE}",
+    "avant": [
+     "La mayoría deja que su historia se apague. “...bueno, en fin.”",
+     "Ten clara tu última frase antes de empezar, y detente justo después."
+    ],
+    "apres": [
+     "{El final es lo que le repiten a alguien más.}"
+    ]
+   },
+   "pl": {
+    "titre": "SKOŃCZ NA {JEDNYM ZDANIU}",
+    "avant": [
+     "Większość ludzi pozwala historii wygasnąć. „...no i tyle.”",
+     "Znaj swoje ostatnie zdanie, zanim zaczniesz, i przestań zaraz po nim."
+    ],
+    "apres": [
+     "{Zakończenie to to, co powtórzą komuś innemu.}"
+    ]
+   },
+   "cs": {
+    "titre": "SKONČI {JEDNOU VĚTOU}",
+    "avant": [
+     "Většina lidí nechá příběh vyšumět. „...no a tak.“",
+     "Znej svou poslední větu, než začneš, a hned po ní přestaň."
+    ],
+    "apres": [
+     "{Konec je to, co převyprávějí někomu dalšímu.}"
+    ]
+   },
+   "de": {
+    "titre": "HÖR MIT {EINEM SATZ} AUF",
+    "avant": [
+     "Die meisten lassen ihre Geschichten ausplätschern. „...naja, egal.“",
+     "Kenn deinen letzten Satz, bevor du anfängst, und hör direkt danach auf."
+    ],
+    "apres": [
+     "{Das Ende ist das, was sie jemand anderem weitererzählen.}"
+    ]
+   },
+   "it": {
+    "titre": "FINISCI CON {UNA FRASE}",
+    "avant": [
+     "Quasi tutti lasciano spegnere le loro storie. “...vabbè, comunque.”",
+     "Sappi la tua ultima frase prima di iniziare, e fermati subito dopo."
+    ],
+    "apres": [
+     "{Il finale è quello che ripetono a qualcun altro.}"
+    ]
+   }
+  },
+  {
+   "type": "sophia",
+   "en": {
+    "titre": "{HAVE STORIES} WORTH TELLING",
+    "avant": [
+     "The best storytellers don't have crazier lives. They just notice more.",
+     "Strange facts and small histories turn into stories you can tell anywhere."
+    ],
+    "apres": [
+     "I learn one short lesson a day on {Sophia,} so I always have one ready.",
+     "{Curious people never run out of stories.}"
+    ]
+   },
+   "fr": {
+    "titre": "{AIE DES HISTOIRES} À RACONTER",
+    "avant": [
+     "Les meilleurs conteurs n'ont pas des vies plus folles. Ils remarquent juste plus de choses.",
+     "Les faits étranges et les petites histoires deviennent des récits que tu peux raconter partout."
+    ],
+    "apres": [
+     "J'apprends une courte leçon par jour sur {Sophia,} comme ça j'en ai toujours une sous la main.",
+     "{Les gens curieux ne manquent jamais d'histoires.}"
+    ]
+   },
+   "pt-BR": {
+    "titre": "{TENHA HISTÓRIAS} QUE VALEM A PENA",
+    "avant": [
+     "Os melhores contadores de histórias não têm vidas mais loucas. Eles só reparam mais.",
+     "Fatos estranhos e pequenas histórias viram coisas que você pode contar em qualquer lugar."
+    ],
+    "apres": [
+     "Eu aprendo uma lição curta por dia no {Sophia,} então sempre tenho uma pronta.",
+     "{Gente curiosa nunca fica sem histórias.}"
+    ]
+   },
+   "es-419": {
+    "titre": "{TEN HISTORIAS} QUE VALGAN LA PENA",
+    "avant": [
+     "Los mejores narradores no tienen vidas más locas. Solo notan más.",
+     "Los datos raros y las pequeñas historias se vuelven relatos que puedes contar en cualquier lugar."
+    ],
+    "apres": [
+     "Aprendo una lección corta al día en {Sophia,} así que siempre tengo una lista.",
+     "{La gente curiosa nunca se queda sin historias.}"
+    ]
+   },
+   "pl": {
+    "titre": "{MIEJ HISTORIE} WARTE OPOWIEDZENIA",
+    "avant": [
+     "Najlepsi gawędziarze nie mają bardziej szalonego życia. Po prostu więcej zauważają.",
+     "Dziwne fakty i małe historie stają się opowieściami, które możesz opowiedzieć wszędzie."
+    ],
+    "apres": [
+     "Codziennie przerabiam jedną krótką lekcję w {Sophia,} więc zawsze mam coś w zanadrzu.",
+     "{Ciekawskim ludziom nigdy nie brakuje historii.}"
+    ]
+   },
+   "cs": {
+    "titre": "{MĚJ PŘÍBĚHY,} KTERÉ STOJÍ ZA TO",
+    "avant": [
+     "Nejlepší vypravěči nemají šílenější život. Jen si víc všímají.",
+     "Ze zvláštních faktů a malých příběhů jsou historky, které můžeš vyprávět kdekoli."
+    ],
+    "apres": [
+     "Každý den si projdu jednu krátkou lekci na {Sophia,} takže vždycky nějakou mám po ruce.",
+     "{Zvědavým lidem nikdy nedojdou příběhy.}"
+    ]
+   },
+   "de": {
+    "titre": "{HAB GESCHICHTEN,} DIE SICH LOHNEN",
+    "avant": [
+     "Die besten Erzähler haben kein verrückteres Leben. Sie bemerken nur mehr.",
+     "Seltsame Fakten und kleine Geschichten werden zu Storys, die du überall erzählen kannst."
+    ],
+    "apres": [
+     "Ich lerne jeden Tag eine kurze Lektion auf {Sophia,} also habe ich immer eine parat.",
+     "{Neugierigen Menschen gehen nie die Geschichten aus.}"
+    ]
+   },
+   "it": {
+    "titre": "{ABBI STORIE} DA RACCONTARE",
+    "avant": [
+     "I migliori narratori non hanno vite più folli. Notano solo di più.",
+     "Fatti strani e piccole storie diventano racconti che puoi fare ovunque."
+    ],
+    "apres": [
+     "Imparo una breve lezione al giorno su {Sophia,} così ne ho sempre una pronta.",
+     "{Le persone curiose non restano mai senza storie.}"
+    ]
+   }
+  },
+  {
+   "type": "etape",
+   "en": {
+    "titre": "SAVE THIS {FOR LATER}",
+    "avant": [
+     "Start in the middle.",
+     "Cut half the details.",
+     "End on one line, then stop."
+    ],
+    "apres": [
+     "{Nobody remembers the facts. They remember how you told it.}"
+    ]
+   },
+   "image": "images/compte/ange.jpg",
+   "fr": {
+    "titre": "GARDE ÇA {POUR PLUS TARD}",
+    "avant": [
+     "Commence au milieu.",
+     "Coupe la moitié des détails.",
+     "Finis sur une phrase, puis arrête-toi."
+    ],
+    "apres": [
+     "{Personne ne se souvient des faits. On se souvient de la façon dont tu l'as raconté.}"
+    ]
+   },
+   "pt-BR": {
+    "titre": "SALVA ISSO {PRA DEPOIS}",
+    "avant": [
+     "Comece pelo meio.",
+     "Corte metade dos detalhes.",
+     "Termine em uma frase, e pare."
+    ],
+    "apres": [
+     "{Ninguém lembra dos fatos. Lembram de como você contou.}"
+    ]
+   },
+   "es-419": {
+    "titre": "GUARDA ESTO {PARA DESPUÉS}",
+    "avant": [
+     "Empieza a la mitad.",
+     "Quita la mitad de los detalles.",
+     "Termina con una frase, y detente."
+    ],
+    "apres": [
+     "{Nadie recuerda los datos. Recuerdan cómo lo contaste.}"
+    ]
+   },
+   "pl": {
+    "titre": "ZAPISZ TO {NA PÓŹNIEJ}",
+    "avant": [
+     "Zacznij od środka.",
+     "Wytnij połowę szczegółów.",
+     "Skończ na jednym zdaniu i przestań."
+    ],
+    "apres": [
+     "{Nikt nie pamięta faktów. Pamiętają, jak to opowiedziałeś.}"
+    ]
+   },
+   "cs": {
+    "titre": "ULOŽ SI TO {NA POTOM}",
+    "avant": [
+     "Začni uprostřed.",
+     "Vyškrtni půlku detailů.",
+     "Skonči jednou větou a přestaň."
+    ],
+    "apres": [
+     "{Nikdo si nepamatuje fakta. Pamatují si, jak jsi to vyprávěl.}"
+    ]
+   },
+   "de": {
+    "titre": "SPEICHER DAS {FÜR SPÄTER}",
+    "avant": [
+     "Fang in der Mitte an.",
+     "Streich die Hälfte der Details.",
+     "Hör mit einem Satz auf, dann Schluss."
+    ],
+    "apres": [
+     "{Niemand erinnert sich an die Fakten. Sondern daran, wie du es erzählt hast.}"
+    ]
+   },
+   "it": {
+    "titre": "SALVALO {PER DOPO}",
+    "avant": [
+     "Inizia dal mezzo.",
+     "Taglia metà dei dettagli.",
+     "Finisci con una frase, e fermati."
+    ],
+    "apres": [
+     "{Nessuno ricorda i fatti. Ricordano come li hai raccontati.}"
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,60 @@
+{
+ "source_id": "am-o516",
+ "type_bleo": "full_test",
+ "titre": "Eggnog from scratch: the real recipe #men #eggnog #recipe #holidays #winter",
+ "musique_titre": "realization",
+ "musique_url": "https://www.tiktok.com/music/realization-7489031318131918849",
+ "inspirations": [],
+ "notes": "cta A. CTA : A = conseil « use a micro-learning app like the Sophia app », dernier item ; B = 1re personne, dernier item ; C = un item parmi d'autres au milieu, « on the Sophia app ». BLEO, 02/12. Full test du jour (10 sur 10, jauge : 10 sur 32 ; thèmes de saison). Accroche jamais faite chez nous : aucun « eggnog » dans donnees/label.json. reference_url : slides du deck de référence 7691041507138112775, vérifiées en 200. Toute la banque, sans tri de fond (Adrien, 17/11) ; images neuves (aucune déjà livrée par le podz, aucune partagée avec un autre post du jour) ; slide Sophia sans personne.  Angle de placement du label (node ../angle.mjs, 02/12) appliqué à la slide Sophia — sinon : être celui qui est intéressant dans la pièce.",
+ "slides": [
+  {
+   "position": 1,
+   "media_id": "4c7fb54d",
+   "texte_overlay": "Eggnog from scratch:\nthe real recipe",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7691041507138112775/1.jpg"
+  },
+  {
+   "position": 2,
+   "media_id": "8504fcca",
+   "texte_overlay": "1. Fresh egg yolks",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7691041507138112775/2.jpg"
+  },
+  {
+   "position": 3,
+   "media_id": "4023b1e9",
+   "texte_overlay": "2. Whisk with sugar until pale",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7691041507138112775/3.jpg"
+  },
+  {
+   "position": 4,
+   "media_id": "13518a35",
+   "texte_overlay": "3. Warm milk and cream, slowly",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7691041507138112775/4.jpg"
+  },
+  {
+   "position": 5,
+   "media_id": "1ce8665b",
+   "texte_overlay": "4. Fresh nutmeg. Grate it.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7691041507138112775/5.jpg"
+  },
+  {
+   "position": 6,
+   "media_id": "6b575c5a",
+   "texte_overlay": "5. Chill it overnight",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7691041507138112775/6.jpg"
+  },
+  {
+   "position": 7,
+   "media_id": "2d8be7ad",
+   "texte_overlay": "6. Know its history\n\nGeorge Washington had his own recipe.",
+   "texte_sophia": "6. Know its history\n\nI read it on the Sophia app.\nWashington had his own recipe.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7691041507138112775/7.jpg"
+  },
+  {
+   "position": 8,
+   "media_id": "3a293ecd",
+   "texte_overlay": "7. Serve small. It's rich.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7691041507138112775/8.jpg"
+  }
+ ]
+}

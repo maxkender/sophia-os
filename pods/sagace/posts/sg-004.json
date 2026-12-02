@@ -24,7 +24,8 @@
   "sk": "10 zručností 10/10, ktoré sa môžeš naučiť namiesto scrollovania",
   "hr": "10 vještina 10/10 koje možeš naučiti umjesto skrolanja",
   "sv": "10 färdigheter 10/10 du kan lära dig i stället för att scrolla",
-  "lv": "10 prasmes 10/10, ko vari apgūt ritināšanas vietā"
+  "lv": "10 prasmes 10/10, ko vari apgūt ritināšanas vietā",
+  "fi": "10/10-taidot, jotka voit oppia selaamisen sijaan"
  },
  "legendes": {
   "fr": "10 compétences 10/10 que tu peux apprendre au lieu de scroller #apprendresurtiktok #learnontiktok #developpementpersonnel",
@@ -44,13 +45,14 @@
   "sk": "10 zručností 10/10, ktoré sa môžeš naučiť namiesto scrollovania #učímesanatiktoku #osobnýrozvoj #zručnosti",
   "hr": "10 vještina 10/10 koje možeš naučiti umjesto skrolanja #učinatiktoku #osobnirazvoj #vještine",
   "sv": "10 färdigheter 10/10 du kan lära dig i stället för att scrolla #lärdigpåtiktok #självutveckling #färdigheter",
-  "lv": "10 prasmes 10/10, ko vari apgūt ritināšanas vietā #mācītiestiktokā #pašattīstība #prasmes"
+  "lv": "10 prasmes 10/10, ko vari apgūt ritināšanas vietā #mācītiestiktokā #pašattīstība #prasmes",
+  "fi": "10/10-taidot, jotka voit oppia selaamisen sijaan #opitiktokissa #itsensäkehittäminen #taidot"
  },
  "musique": {
   "titre": "original sound - クリスティーナ",
   "url": "https://www.tiktok.com/music/original-sound-6863714000329657093"
  },
- "notes": "Son post à 153 k (29/08), en 5 langues (fr, en, de, it, pt-BR). Sa couverture : ses 4 lignes noir / jaune (#f7b955, relevé sur sa couverture) et leurs tailles (110, 139, 118, 152) ; « A APPRENDRE » → « À APPRENDRE », « EN 2 MINUTE » → « EN 2 MINUTES », « scrolle » → « scroller ». Ses 5 compétences dans son ordre, d'autres vraies vidéos natives par langue (les siennes : Laetitia Valstar « Arrêtez de parler… », Dr Bastien Intartaglia, Le Monde de Jamy, Cafelista, Laurastar). Sophia en étape 4 sur 7 (cta A : « PARLER DE / TOUT », des cours courts écrits par de vrais profs), sa slide « ABONNE-TOI » retirée. tr/ro/cs (15/11 soir) : vidéos natives Baran Parlakyıldız, Aktifizyo, Asla Durma, Refika'nın Mutfağı, Sevilay ile Pratik Bilgiler (tr) ; Teodora Metiu, TopSucces, Marius Oiaga, CLARO Cafe, Tudor Personal Tailor (ro) ; Pavel Procházka, ZEK, Zvedni se!, Coffee Planet, Gentleman Store (cs).",
+ "notes": "Son post à 153 k (29/08), en 5 langues (fr, en, de, it, pt-BR). Sa couverture : ses 4 lignes noir / jaune (#f7b955, relevé sur sa couverture) et leurs tailles (110, 139, 118, 152) ; « A APPRENDRE » → « À APPRENDRE », « EN 2 MINUTE » → « EN 2 MINUTES », « scrolle » → « scroller ». Ses 5 compétences dans son ordre, d'autres vraies vidéos natives par langue (les siennes : Laetitia Valstar « Arrêtez de parler… », Dr Bastien Intartaglia, Le Monde de Jamy, Cafelista, Laurastar). Sophia en étape 4 sur 7 (cta A : « PARLER DE / TOUT », des cours courts écrits par de vrais profs), sa slide « ABONNE-TOI » retirée. tr/ro/cs (15/11 soir) : vidéos natives Baran Parlakyıldız, Aktifizyo, Asla Durma, Refika'nın Mutfağı, Sevilay ile Pratik Bilgiler (tr) ; Teodora Metiu, TopSucces, Marius Oiaga, CLARO Cafe, Tudor Personal Tailor (ro) ; Pavel Procházka, ZEK, Zvedni se!, Coffee Planet, Gentleman Store (cs). fi (02/12) : « s'endormir en 2 minutes » devient « NUKAHDA NOPEASTI » (relaxation guidée d'Elina Tarpila).",
  "slides": [
   {
    "type": "couverture",
@@ -445,6 +447,28 @@
      },
      {
       "t": "VIETĀ",
+      "cap": 152,
+      "couleur": "#f7b955"
+     }
+    ]
+   },
+   "fi": {
+    "lignes": [
+     {
+      "t": "TAIDOT,",
+      "cap": 110
+     },
+     {
+      "t": "JOTKA VOIT OPPIA",
+      "cap": 139,
+      "couleur": "#f7b955"
+     },
+     {
+      "t": "SELAAMISEN",
+      "cap": 118
+     },
+     {
+      "t": "SIJAAN",
       "cap": 152,
       "couleur": "#f7b955"
      }
@@ -866,6 +890,29 @@
      "duree": "7:02",
      "avatar": "https://yt3.ggpht.com/_iIzRgqD-Imyrgzvn1A1yuy4aXoGJ5dvaWaIXqEr5dEY6nbqLihbDMh-jUgI-HXC-GVOBqjZIA=s176-c-k-c0x00ffffff-no-rj"
     }
+   },
+   "fi": {
+    "titre": [
+     "PUHU",
+     [
+      {
+       "t": "SELKEÄSTI",
+       "couleur": "#74563a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "3Gi1WMSnq04",
+     "titre": "Esiintymisvalmennusvinkkejä - Niina Sainius",
+     "chaine": "Esiintymisvalmentaja Niina Sainius",
+     "vues": "25 t. katselukertaa",
+     "date": "13 vuotta sitten",
+     "duree": "3:32",
+     "avatar": "https://yt3.ggpht.com/Z7kRP_mNovtLiGVKJ24ixC2d1RXc4BQushmbnSpSC4k6AWPvzMLXCZiNam7gteosO-ZjS1yfuQ=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "2-3 tuntia opetteluun"
+    ]
    }
   },
   {
@@ -1283,6 +1330,29 @@
      "duree": "3:43",
      "avatar": "https://yt3.ggpht.com/ytc/AIdro_loWwvgPOdmlQ54bvHgXQDrs-cRvnLzfGoKzv2yawBVXQ=s176-c-k-c0x00ffffff-no-rj"
     }
+   },
+   "fi": {
+    "titre": [
+     "NUKAHDA",
+     [
+      {
+       "t": "NOPEASTI",
+       "couleur": "#cf1b14"
+      }
+     ]
+    ],
+    "video": {
+     "id": "FJ95ZIq6huw",
+     "titre": "Apua nukahtamiseen | Rentoutus uneen 45 min.",
+     "chaine": "Elina Tarpila",
+     "vues": "155 t. katselukertaa",
+     "date": "1 vuosi sitten",
+     "duree": "46:45",
+     "avatar": "https://yt3.ggpht.com/24wSr-0BEvHbD0NGorOTwim8Wd5J4MfEZeXoxx50c-52Sj1DmIR5ora6jgYiSMl_3_ADYmvkmg=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min opetteluun"
+    ]
    }
   },
   {
@@ -1665,6 +1735,27 @@
       "īsti skolotāji."
      ]
     }
+   },
+   "fi": {
+    "titre": [
+     "PUHU",
+     [
+      {
+       "t": "MISTÄ VAIN",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "lyhyitä oppitunteja",
+      "oikeilta opettajilta."
+     ]
+    },
+    "sous": [
+     "5 min päivässä"
+    ]
    }
   },
   {
@@ -2082,6 +2173,29 @@
      "duree": "5:52",
      "avatar": "https://yt3.ggpht.com/xJEUuoGzO9b7VPS9apRxe9TpJAT1iwGMd7QxuVn60ZrrasjsBafKOHBKOCNMtjdjAwgth1ECqQ=s176-c-k-c0x00ffffff-no-rj"
     }
+   },
+   "fi": {
+    "titre": [
+     [
+      {
+       "t": "JUOKSE",
+       "couleur": "#a5877b"
+      }
+     ],
+     "ILMAN VAMMOJA"
+    ],
+    "video": {
+     "id": "zcPo8kTPtvk",
+     "titre": "Alentajan Juoksukoulu | Juoksutekniikka Osa 1",
+     "chaine": "Alentaja",
+     "vues": "3,2 t. katselukertaa",
+     "date": "1 vuosi sitten",
+     "duree": "3:14",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_lYlGHqDe5bUuDPLzQ7TveC2NDfDXtPg-fIG0vlof_Lrw=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 tunti opetteluun"
+    ]
    }
   },
   {
@@ -2499,6 +2613,29 @@
      "duree": "2:06",
      "avatar": "https://yt3.ggpht.com/ytc/AIdro_nwTqjzuYftsIYC7zvSeEP-UDZyZSr5KJz-HDFztBhZUaw=s176-c-k-c0x00ffffff-no-rj"
     }
+   },
+   "fi": {
+    "titre": [
+     "KEITÄ",
+     [
+      {
+       "t": "HYVÄÄ KAHVIA",
+       "couleur": "#f2ce27"
+      }
+     ]
+    ],
+    "video": {
+     "id": "nwUMfPq2UKw",
+     "titre": "Kunnon kahvia kotikeittiössä. Jakso 6: Pressopannu, French Press",
+     "chaine": "Kunnon kahvia kotikeittiössä",
+     "vues": "33 t. katselukertaa",
+     "date": "9 vuotta sitten",
+     "duree": "6:16",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_mAwsILrh_RnjHgmfHB1_3dCgEi7U0KO2hUzNXZGzcQHg=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min opetteluun"
+    ]
    }
   },
   {
@@ -2916,6 +3053,29 @@
      "duree": "1:30",
      "avatar": "https://yt3.ggpht.com/ytc/AIdro_lWoN1q6iRLqAaxKajekdsD_PFn5VTIirlKPBydRbDv5w=s176-c-k-c0x00ffffff-no-rj"
     }
+   },
+   "fi": {
+    "titre": [
+     [
+      {
+       "t": "SILITÄ",
+       "couleur": "#bd6851"
+      }
+     ],
+     "KAULUSPAITA"
+    ],
+    "video": {
+     "id": "tBXfNQ9mSVM",
+     "titre": "Marttaperinteitä – Näin silität paidan",
+     "chaine": "MartatTV",
+     "vues": "84 t. katselukertaa",
+     "date": "14 vuotta sitten",
+     "duree": "3:26",
+     "avatar": "https://yt3.ggpht.com/o8OJKY6UXOeGLRZk0YT_pmwmLHMBJ1H8Fb3niu6q7CsGlEqDxc4uO0Mpug2zjLRq4TB-X8EfnA=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min opetteluun"
+    ]
    }
   }
  ]

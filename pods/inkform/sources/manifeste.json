@@ -1,0 +1,152 @@
+{
+ "compte": "inkform.fit",
+ "releve_le": "2026-12-01",
+ "abonnes": 31300,
+ "posts_releves": 9,
+ "note": "Tous ses posts (9, Apify, 01/12), en anglais, du 19/09 au 08/11 : 7 diaporamas et 2 vidéos. Des guides fitness pour femmes avec son personnage dessiné en tenue rose (types de corps, plans d'exercices par jour, repas), au format 3:4. Le podz refait ses DIAPORAMAS (les vidéos ne sont pas pour lui) : ses slides au pixel près (npm run source), ses textes réécrits dans chaque langue ; sa slide de pub (une autre appli) devient la slide Calyra, après sa slide nutrition.",
+ "posts": [
+  {
+   "rang": 1,
+   "url": "https://www.tiktok.com/@inkform.fit/photo/7688969291424730381",
+   "type": "diaporama",
+   "publie_le": "2026-09-24",
+   "vues": 4400000,
+   "likes": 222100,
+   "enregistrements": 211413,
+   "partages": 32500,
+   "slides": 14,
+   "legende": "Train with intention, fuel your progress, and keep showing up ❤️ #fitness #workout #strengthtraining #gymgirls",
+   "musique": {
+    "titre": "original sound - artchive.",
+    "id": "7674846079052942098"
+   }
+  },
+  {
+   "rang": 2,
+   "url": "https://www.tiktok.com/@inkform.fit/video/7705916092014791949",
+   "type": "video",
+   "publie_le": "2026-11-08",
+   "vues": 2900000,
+   "likes": 158400,
+   "enregistrements": 92092,
+   "partages": 26700,
+   "legende": "squats alone keep your butt flat 🍑 add hip thrusts and RDLs, then a little more weight every week. how many sets are you doing? #glutes #gluteworkout #hipthrust #gymgirl #gymtok",
+   "musique": {
+    "titre": "original sound",
+    "id": "7705916199100091149"
+   }
+  },
+  {
+   "rang": 3,
+   "url": "https://www.tiktok.com/@inkform.fit/photo/7695868480876301581",
+   "type": "diaporama",
+   "publie_le": "2026-10-12",
+   "vues": 2000000,
+   "likes": 58000,
+   "enregistrements": 42558,
+   "partages": 3120,
+   "slides": 9,
+   "legende": "do the wrist test first 💗 fingers just touch? you're likely a mesomorph: your 3 keys, what to eat to stay lean and a 4-day gym plan are all inside. save this for your next workout\n\n#mesomorph #bodytype #bodytypes #gymgirl #gymtok",
+   "musique": {
+    "titre": "kavkaz prod. starly",
+    "id": "7577862800538684178"
+   },
+   "remake": "ik-001 (déposé le 01/12)"
+  },
+  {
+   "rang": 4,
+   "url": "https://www.tiktok.com/@inkform.fit/photo/7687322481413131534",
+   "type": "diaporama",
+   "publie_le": "2026-09-19",
+   "vues": 1400000,
+   "likes": 46500,
+   "enregistrements": 44174,
+   "partages": 6468,
+   "slides": 6,
+   "legende": "#gymtok #gymgirl #fitness",
+   "musique": {
+    "titre": "original sound",
+    "id": "7617263443481086751"
+   }
+  },
+  {
+   "rang": 5,
+   "url": "https://www.tiktok.com/@inkform.fit/photo/7695110183818644749",
+   "type": "diaporama",
+   "publie_le": "2026-10-10",
+   "vues": 579600,
+   "likes": 25300,
+   "enregistrements": 26039,
+   "partages": 2499,
+   "slides": 14,
+   "legende": "#fitness #workout #strengthtraining #gymgirls #homeworkout",
+   "musique": {
+    "titre": "original sound - artchive.",
+    "id": "7674846079052942098"
+   }
+  },
+  {
+   "rang": 6,
+   "url": "https://www.tiktok.com/@inkform.fit/photo/7694003184976547086",
+   "type": "diaporama",
+   "publie_le": "2026-10-07",
+   "vues": 496100,
+   "likes": 21000,
+   "enregistrements": 19772,
+   "partages": 3241,
+   "slides": 14,
+   "legende": "cardio or gym? 💗 \n\n#gymgirl #gymtok #workoutplan #fitness #fyp",
+   "musique": {
+    "titre": "Obsessed",
+    "id": "222501275937034240"
+   }
+  },
+  {
+   "rang": 7,
+   "url": "https://www.tiktok.com/@inkform.fit/photo/7689133098130214174",
+   "type": "diaporama",
+   "publie_le": "2026-09-24",
+   "vues": 291100,
+   "likes": 17200,
+   "enregistrements": 17609,
+   "partages": 2988,
+   "slides": 6,
+   "legende": "#workout #fitness",
+   "musique": {
+    "titre": "Training Day",
+    "id": "7674368741140531981"
+   }
+  },
+  {
+   "rang": 8,
+   "url": "https://www.tiktok.com/@inkform.fit/photo/7698447299130690847",
+   "type": "diaporama",
+   "publie_le": "2026-10-19",
+   "vues": 113800,
+   "likes": 5521,
+   "enregistrements": 5229,
+   "partages": 914,
+   "slides": 12,
+   "legende": "What showing up does to your body 🍑 Monday to Friday, the full gym week plus every meal of the day. Save it so you don't lose it\n\n#gymgirl #fitness #gym #glutes #foryou",
+   "musique": {
+    "titre": "One Kiss",
+    "id": "5000000001364709436"
+   }
+  },
+  {
+   "rang": 9,
+   "url": "https://www.tiktok.com/@inkform.fit/video/7704045084697791757",
+   "type": "video",
+   "publie_le": "2026-11-03",
+   "vues": 81800,
+   "likes": 4565,
+   "enregistrements": 3118,
+   "partages": 635,
+   "legende": "never worked out? start here: 30 days at home, no machines, under 20 min a day 🌸 #beginnerworkout #homeworkout #womensfitness #30daychallenge #fitnessjourney",
+   "musique": {
+    "titre": "original sound",
+    "id": "7704045227501275917"
+   }
+  }
+ ]
+}

@@ -134,11 +134,14 @@ export function prenomAmi(prenom: string | null | undefined): string | null {
   return propre || null;
 }
 
-/** « Your friend Antonio is now active: +$10 bonus this Monday 🎉 » (sans prénom : « Your friend is now active… »). */
+/**
+ * « Your friend Antonio is now active: +$10 bonus with your next payment 🎉 » (sans prénom : « Your friend is now active… »).
+ * 02/12 (Max) : plus « this Monday » : un posteur Ruul n'est plus payé chaque lundi ; le bonus part avec le prochain paiement.
+ */
 export function texteAmiActif(prenom: string | null | undefined, montant: number): string {
   const p = prenomAmi(prenom);
   const m = Number.isFinite(montant) && montant > 0 ? montant : 10;
-  return `Your friend ${p ? `${p} ` : ""}is now active: +$${m} bonus this Monday 🎉`;
+  return `Your friend ${p ? `${p} ` : ""}is now active: +$${m} bonus with your next payment 🎉`;
 }
 
 /** Le prénom pour la note du bonus Upwork (« thank you for bringing Antonio to the team! »). */

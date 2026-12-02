@@ -163,8 +163,8 @@ Deno.test("13/11 : le samedi, « Invited » qui a posté → « Finish your Ruul
   assertEquals(prochainEnvoi(inv, jeudi, { bienvenue: false, v2: true })?.type === "samedi_ruul", false);
   const d = { prenom: "Ana", login: null, motDePasse: "x", dashboard: "https://os", handle: null, slack: "https://slack", cohorte_lundi: null, ruul_email: "a@b.c", abonnements: null };
   const e = emailParcours("samedi_ruul", d, "https://pret");
-  assertEquals(e.objet, "Finish your Ruul account before Monday to be paid this week");
-  assertStringIncludes(e.corps, "Finish your Ruul account before Monday to be paid this week.");
+  assertEquals(e.objet, "Finish your Ruul account so we can pay you");
+  assertStringIncludes(e.corps, "Finish your Ruul account before Monday so your next payment isn't held.");
   assertStringIncludes(e.corps, "Email: use exactly a@b.c (the one in your dashboard).");
   assert(!e.corps.includes("Do it before your first post"));
   assertEquals(e.bouton?.texte, "Open Ruul");
@@ -194,7 +194,7 @@ Deno.test("13/11 : « Active » dans Ruul = payable : plus de relance « Ruul pa
   // Email A il y a moins de 2 jours : pas encore de relance.
   assertEquals(prochainEnvoi(base({ ...co, ruul_compte: "invited", ruul_email_a_at: "2026-11-12T16:41:00Z" }), vendredi, { bienvenue: false, v2: true }), null);
   const d = { prenom: "Ana", login: null, motDePasse: "x", dashboard: "https://os", handle: null, slack: "https://slack", cohorte_lundi: "2026-11-16", ruul_email: "a@b.c", abonnements: null, ruul_compte: "invited" };
-  assertStringIncludes(emailParcours("ruul", d, "https://pret").corps, "You don't need Ruul to start posting — it's only to get paid. You're paid every Monday for the week you posted.");
+  assertStringIncludes(emailParcours("ruul", d, "https://pret").corps, "You don't need Ruul to start posting — it's only to get paid. Your weekly rate doesn't change.");
 });
 
 Deno.test("17/11 API Ruul : avec un lien, bouton « Open my Ruul setup » et la prochaine étape selon le statut", () => {

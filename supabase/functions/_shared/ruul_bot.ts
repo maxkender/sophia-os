@@ -3,8 +3,8 @@
  * Partie sans réseau ni base (testée) : la détection des cas connus (toutes langues : les règles, puis la catégorie
  * donnée par le modèle) et les textes (en anglais, traduits ensuite dans la langue du message).
  *
- *   « Je veux Upwork » : pays refusé par Ruul → Upwork tout de suite ; 1re demande → une réponse (pas de frais, payé
- *   chaque lundi, 5 minutes, la prochaine étape) ; 2e demande → exception Upwork sans discuter.
+ *   « Je veux Upwork » : pays refusé par Ruul → Upwork tout de suite ; 1re demande → une réponse (pas de frais, même
+ *   tarif, 5 minutes, la prochaine étape) ; 2e demande → exception Upwork sans discuter.
  *   Cas connus : code / connexion, compte Ruul avec un autre email, nom différent, identité refusée (2e refus → Upwork),
  *   pays ou banque refusés (→ Upwork), bug ou écran bloqué (capture, puis escalade).
  *   Escalade : cas inconnu, ou le bot a déjà répondu 2 fois au même problème.
@@ -16,7 +16,7 @@ export type EtapeRuul = "inscrit" | "identite" | "banque";
 export const TEXTES_RUUL = {
   /** 21/11 (Max) : un problème Ruul qu'on ne règle pas : le posteur contacte le support Ruul ; sans solution, fin. */
   support_ruul: "We can't fix this from our side: please contact Ruul support directly (on app.ruul.io, \"Help\" or the chat) and show them this problem. If it isn't solved by {date}, we'll have to end our collaboration.",
-  persuasion: "We pay through Ruul: no fees for you, paid every Monday. Setup takes about 5 minutes, here's your next step: {etape}. Need help? Tell us what's blocking you.",
+  persuasion: "We pay through Ruul: no fees for you, and your weekly rate is the same (you're paid as soon as your validated weeks add up to the 50 € minimum per payment). Setup takes about 5 minutes, here's your next step: {etape}. Need help? Tell us what's blocking you.",
   etape_inscrit: "sign up on app.ruul.io with {email}",
   etape_identite: "verify your identity on app.ruul.io",
   etape_banque: "add your bank account on app.ruul.io",

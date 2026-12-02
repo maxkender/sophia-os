@@ -93,3 +93,9 @@ Deno.test("2/12 : un autre influenceur ou un filigrane sur le post : on le fait 
   assertEquals(situationFixe("Do I keep the Artura logo on slide 4?")?.cle === "contenu_filigrane", false);
   assertEquals(situationFixe("Can I post this on another account too?")?.cle === "contenu_filigrane", false);
 });
+
+Deno.test("2/12 : hébreu, texte caché par les icônes : la lisibilité d'abord, plus de retour de placement", () => {
+  const m = "The problem is that you keep forgetting that in Hebrew, we write the other way around—from right to left. And if I put the text in the exact spot you show in the example, it will be covered and hidden by the icons on the left side";
+  assertEquals(situationFixe(m)?.cle, "contenu_rtl");
+  assertEquals(situationFixe("I live in Israel, when do I get paid?")?.cle === "contenu_rtl", false);
+});

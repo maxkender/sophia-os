@@ -30,12 +30,76 @@
   "titre": "som original",
   "url": "https://www.tiktok.com/music/som-original-7243646148347054854"
  },
- "notes": "Full test : son accroche « ¿Cansado de estudiar y no aprender nada? » (techniques d’étude, 33 k vues, 16/8), jamais faite chez nous ; thème « cuaderno ». Techniques à nous, autres qu’iv-003 : la technique Feynman (expliquer simplement ce qu’on apprend, nommée d’après le physicien Richard Feynman) ; la répétition espacée (Hermann Ebbinghaus, Über das Gedächtnis, 1885 : l’effet d’espacement et la courbe de l’oubli). Artura au point 2 (« Aprende con historias »), logo au rendu. 7 langues traduites à la main (2/12).",
- "oeuvres": {},
+ "notes": "Full test : son accroche « ¿Cansado de estudiar y no aprender nada? » (techniques d’étude, 33 k vues, 16/8), jamais faite chez nous ; thème « cuaderno ». Techniques à nous, autres qu’iv-003 : la technique Feynman (expliquer simplement ce qu’on apprend, nommée d’après le physicien Richard Feynman) ; la répétition espacée (Hermann Ebbinghaus, Über das Gedächtnis, 1885 : l’effet d’espacement et la courbe de l’oubli). Artura au point 2 (« Aprende con historias »), logo au rendu. 7 langues traduites à la main (2/12). Images : objets du Met détourés sans IA (chouette en porcelaine, reliure en argent, buste de Diderot par Houdon 1773, calendrier perpétuel, sablier) ; Leutze, Washington Crossing the Delaware (1851, Met 11417), un tableau qui raconte une histoire.",
+ "oeuvres": {
+  "images/objets/chouette-2.png": {
+   "musee": "The Met",
+   "id": "202557",
+   "titre": "Owl",
+   "artiste": "Chelsea Porcelain Manufactory",
+   "date": "1753–58",
+   "url": "https://www.metmuseum.org/art/collection/search/202557"
+  },
+  "images/objets/reliure.png": {
+   "musee": "The Met",
+   "id": "198007",
+   "titre": "Book cover",
+   "artiste": "",
+   "date": "ca. 1610–20",
+   "url": "https://www.metmuseum.org/art/collection/search/198007"
+  },
+  "images/objets/diderot.png": {
+   "musee": "The Met",
+   "id": "205719",
+   "titre": "Denis Diderot (1713–1784)",
+   "artiste": "Jean Antoine Houdon",
+   "date": "1773",
+   "url": "https://www.metmuseum.org/art/collection/search/205719"
+  },
+  "images/oeuvres/washington-delaware.jpg": {
+   "musee": "The Met",
+   "id": "11417",
+   "titre": "Washington Crossing the Delaware",
+   "artiste": "Emanuel Leutze",
+   "date": "1851",
+   "url": "https://www.metmuseum.org/art/collection/search/11417"
+  },
+  "images/objets/calendrier.png": {
+   "musee": "The Met",
+   "id": "188867",
+   "titre": "Perpetual calendar",
+   "artiste": "",
+   "date": "possibly 16th century",
+   "url": "https://www.metmuseum.org/art/collection/search/188867"
+  },
+  "images/objets/sablier-verre.png": {
+   "musee": "The Met",
+   "id": "202374",
+   "titre": "Hourglass",
+   "artiste": "",
+   "date": "18th century",
+   "url": "https://www.metmuseum.org/art/collection/search/202374"
+  }
+ },
  "slides": [
   {
    "type": "couverture",
-   "images": [],
+   "images": [
+    {
+     "image": "images/objets/chouette-2.png",
+     "x": 820,
+     "y": 60,
+     "l": 200,
+     "rot": 6
+    },
+    {
+     "image": "images/objets/reliure.png",
+     "x": 620,
+     "y": 980,
+     "l": 400,
+     "rot": -6
+    }
+   ],
    "es": {
     "lignes": [
      "¿Cansado de",
@@ -88,7 +152,14 @@
   },
   {
    "type": "idee",
-   "images": [],
+   "images": [
+    {
+     "image": "images/objets/diderot.png",
+     "x": 90,
+     "y": 860,
+     "l": 300
+    }
+   ],
    "es": {
     "titre": "Explícalo a un niño",
     "texte": "Cierra el libro y explica el tema como si hablaras con un niño de 10 años",
@@ -129,11 +200,18 @@
    "type": "artura",
    "images": [
     {
+     "image": "images/oeuvres/washington-delaware.jpg",
+     "x": 20,
+     "y": 900,
+     "l": 410,
+     "rot": -4
+    },
+    {
      "image": "assets/artura/icone.png",
      "logo": true,
      "x": 300,
      "y": 1150,
-     "l": 150
+     "l": 140
     }
    ],
    "es": {
@@ -174,7 +252,15 @@
   },
   {
    "type": "idee",
-   "images": [],
+   "images": [
+    {
+     "image": "images/objets/calendrier.png",
+     "x": 60,
+     "y": 860,
+     "l": 340,
+     "rot": -6
+    }
+   ],
    "es": {
     "titre": "Repasa en días separados",
     "texte": "Repasa hoy, dentro de 3 días y dentro de una semana, en vez de todo la noche antes",
@@ -213,7 +299,15 @@
   },
   {
    "type": "fin",
-   "images": [],
+   "images": [
+    {
+     "image": "images/objets/sablier-verre.png",
+     "x": 720,
+     "y": 700,
+     "l": 250,
+     "rot": 6
+    }
+   ],
    "es": {
     "lignes": [
      "No se trata de estudiar más, sino de estudiar mejor"

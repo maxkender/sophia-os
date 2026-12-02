@@ -16,7 +16,10 @@
   "el": "10/10 χόμπι που πραγματικά δουλεύουν αν έχεις ΔΕΠΥ",
   "bg": "10/10 хобита, които наистина работят, ако имаш адхд",
   "de": "10/10 hobbys, die wirklich funktionieren, wenn du adhs hast",
-  "pt-BR": "10/10 hobbies que realmente funcionam se você tem tdah"
+  "pt-BR": "10/10 hobbies que realmente funcionam se você tem tdah",
+  "cs": "10/10 koníčků, co fakt fungují s adhd",
+  "lv": "10/10 hobiji, kas tiešām der, ja tev ir adhd",
+  "tr": "10/10 dehb'de gerçekten işe yarayan hobiler"
  },
  "legendes": {
   "en": "#adhd #hobbies #focus #brain #selfimprovement",
@@ -28,7 +31,10 @@
   "el": "#δεπυ #χόμπι #συγκέντρωση #εγκέφαλος #αυτοβελτίωση",
   "bg": "#адхд #хобита #фокус #мозък #самоусъвършенстване",
   "de": "#adhs #hobbys #fokus #gehirn #selbstverbesserung",
-  "pt-BR": "#tdah #hobbies #foco #cerebro #autodesenvolvimento"
+  "pt-BR": "#tdah #hobbies #foco #cerebro #autodesenvolvimento",
+  "cs": "#adhd #konicky #fokus #mozek #seberozvoj",
+  "lv": "#adhd #hobiji #fokuss #smadzenes #pašattīstība",
+  "tr": "#dehb #hobi #odak #beyin #kişiselgelişim"
  },
  "musique": {
   "titre": "original sound",
@@ -82,6 +88,18 @@
    "pt-BR": {
     "titre": "10/10 hobbies que realmente\nfuncionam se você tem tdah",
     "note": "(baseado em neurociência)"
+   },
+   "cs": {
+    "titre": "10/10 koníčků, co fakt\nfungují s adhd",
+    "note": "(podloženo neurovědou)"
+   },
+   "lv": {
+    "titre": "10/10 hobiji, kas tiešām\nder, ja tev ir adhd",
+    "note": "(balstīts neirozinātnē)"
+   },
+   "tr": {
+    "titre": "10/10 dehb'de gerçekten\nişe yarayan hobiler",
+    "note": "(nörobilim destekli)"
    }
   },
   {
@@ -166,6 +184,30 @@
      "ralis rápidos exigem toda a sua atenção pra seguir a bola, e um cérebro agitado se concentra quando o retorno é _instantâneo_"
     ],
     "chute": "a maioria dos clubes tem noite de iniciantes e empresta a raquete"
+   },
+   "cs": {
+    "nom": "stolní tenis",
+    "accroche": "míček na tebe letí _každou vteřinu_",
+    "colonne": [
+     "rychlé výměny chtějí celou tvou pozornost a zaneprázdněný mozek se chytne, když je odezva _okamžitá_"
+    ],
+    "chute": "většina klubů má večer pro začátečníky a půjčí pálku"
+   },
+   "lv": {
+    "nom": "galda teniss",
+    "accroche": "bumbiņa lido pie tevis _katru sekundi_",
+    "colonne": [
+     "ātras izspēles prasa visu uzmanību, un aizņemtas smadzenes noķer ritmu, kad atgriezeniskā saite ir _tūlītēja_"
+    ],
+    "chute": "lielākā daļa klubu rīko iesācēju vakarus un aizdod raketi"
+   },
+   "tr": {
+    "nom": "masa tenisi",
+    "accroche": "top sana _her saniye_ geliyor",
+    "colonne": [
+     "hızlı ralliler topu takip etmek için tüm dikkatini ister, meşgul bir beyin geri bildirim _anında_ olunca kilitlenir"
+    ],
+    "chute": "çoğu kulüp başlangıç gecesi yapıyor ve raket veriyor"
    }
   },
   {
@@ -383,6 +425,30 @@
      "sovar é lento e físico, e a massa te diz quando está pronta, então uma mente dispersa sempre tem um _próximo passo claro_"
     ],
     "chute": "um pão no domingo, são 4 ingredientes"
+   },
+   "cs": {
+    "nom": "pečení chleba",
+    "accroche": "ruce máš plné, takže _telefon zůstane ležet_",
+    "colonne": [
+     "hnětení je pomalé a fyzické a těsto ti samo řekne, kdy je hotové, takže toulavá mysl má vždy _jasný další krok_"
+    ],
+    "chute": "jeden bochník v neděli, jen 4 suroviny"
+   },
+   "lv": {
+    "nom": "maizes cepšana",
+    "accroche": "rokas aizņemtas, tāpēc _telefons paliek malā_",
+    "colonne": [
+     "mīcīšana ir lēna un fiziska, un mīkla pati pasaka, kad ir gatava, tāpēc klejojošam prātam vienmēr ir _skaidrs nākamais solis_"
+    ],
+    "chute": "viens klaips svētdienā, tikai 4 sastāvdaļas"
+   },
+   "tr": {
+    "nom": "ekmek yapmak",
+    "accroche": "ellerin meşgul, _telefon_ _elinde_ değil",
+    "colonne": [
+     "yoğurmak yavaş ve fiziksel, hamur ne zaman hazır olduğunu söyler, dağınık bir zihnin hep _net bir sonraki adımı_ olur"
+    ],
+    "chute": "pazar günü bir somun, sadece 4 malzeme"
    }
   },
   {
@@ -480,6 +546,33 @@
      "_dica_: eu uso o artura, uma obra por dia com a sua história, com zoom nos detalhes que você perderia"
     ],
     "chute": "depois vá ver uma num museu e conte o que você nota"
+   },
+   "cs": {
+    "nom": "naučit se dívat na umění",
+    "accroche": "jeden obraz, _deset minut_, a začneš _vidět_",
+    "colonne": [
+     "stěna obrazů nudí, ale jeden obraz s příběhem je hádanka: kdo, proč takové světlo, co je schované",
+     "_tip_: používám aplikaci artura, jedno umělecké dílo denně s příběhem a detaily, které bys přehlédl"
+    ],
+    "chute": "pak jdi do muzea a spočítej, čeho si všimneš"
+   },
+   "lv": {
+    "nom": "mācīties skatīties mākslu",
+    "accroche": "viena glezna, _desmit minūtes_, un tu sāc _redzēt_",
+    "colonne": [
+     "gleznu siena ir garlaicīga, bet viena glezna ar stāstu ir mīkla: kas, kāpēc tāda gaisma, kas ir paslēpts",
+     "_padoms_: es izmantoju lietotni artura, katru dienu viens mākslas darbs ar stāstu un tuvplāniem detaļām, ko tu palaistu garām"
+    ],
+    "chute": "tad aizej uz muzeju un saskaiti, ko pamani"
+   },
+   "tr": {
+    "nom": "sanata bakmayı öğrenmek",
+    "accroche": "bir tablo, _on dakika_ ve _görmeye_ başlarsın",
+    "colonne": [
+     "bir duvar dolusu tablo sıkıcıdır ama hikayesi olan tek bir tablo bir bulmacadır: kim, neden o ışık, ne saklı",
+     "_ipucu_: artura uygulamasını kullanıyorum, her gün hikayesiyle bir eser ve kaçıracağın detaylara yakın çekim"
+    ],
+    "chute": "sonra bir müzede gidip birini gör ve fark ettiklerini say"
    }
   },
   {
@@ -564,6 +657,30 @@
      "você escuta todo mundo e canta sua linha ao mesmo tempo, é foco com uma sala inteira _te mantendo atento_"
     ],
     "chute": "a maioria dos corais comunitários não faz teste"
+   },
+   "cs": {
+    "nom": "zpěv ve sboru",
+    "accroche": "tvůj hlas nastupuje _do rytmu_, takže _neodbloudíš_",
+    "colonne": [
+     "posloucháš všechny a zároveň zpíváš svou linku, je to soustředění, kde tě celá místnost _drží_"
+    ],
+    "chute": "většina amatérských sborů nedělá konkurzy"
+   },
+   "lv": {
+    "nom": "dziedāšana korī",
+    "accroche": "tava partija sākas _ritmā_, tāpēc tu _neaizklīsti_",
+    "colonne": [
+     "tu klausies visos un vienlaikus dziedi savu līniju, tas ir fokuss, kur visa zāle _tevi notur_"
+    ],
+    "chute": "lielākā daļa amatieru koru nerīko noklausīšanos"
+   },
+   "tr": {
+    "nom": "koroda şarkı söylemek",
+    "accroche": "partin _ritimde_ giriyor, _dağılamıyorsun_",
+    "colonne": [
+     "herkesi dinlerken kendi satırını söylüyorsun, bütün bir oda seni _dürüst tutarken_ odak"
+    ],
+    "chute": "çoğu mahalle korosu seçme yapmıyor"
    }
   }
  ]

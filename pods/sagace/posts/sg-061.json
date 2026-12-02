@@ -1,0 +1,3397 @@
+{
+ "id": "sg-061",
+ "type_bleo": "full_test",
+ "titre": {
+  "fr": "Compétences 10/10 pour ne plus jamais être fauché",
+  "en": "10/10 skills so you're never broke again",
+  "de": "10/10 Skills, damit du nie wieder pleite bist",
+  "it": "Competenze 10/10 per non essere mai più al verde",
+  "pt-BR": "Habilidades 10/10 pra nunca mais ficar sem grana",
+  "tr": "10/10 beceriler: bir daha asla beş parasız kalma",
+  "ro": "Abilități 10/10 ca să nu mai rămâi fără bani",
+  "cs": "Dovednosti 10/10, abys už nikdy nebyl na mizině",
+  "hu": "10/10-es készségek, hogy soha többé ne légy leégve",
+  "el": "Δεξιότητες 10/10 για να μη μείνεις ποτέ ξανά απένταρος",
+  "sr": "Veštine 10/10 da nikad više ne budeš švorc",
+  "es": "Habilidades 10/10 para no volver a estar sin blanca",
+  "es-419": "Habilidades 10/10 para nunca más quedarte sin dinero",
+  "pl": "Umiejętności 10/10, żeby już nigdy nie być spłukanym",
+  "sk": "Zručnosti 10/10, aby si už nikdy nebol na mizine",
+  "hr": "Vještine 10/10 da nikad više ne budeš švorc",
+  "sv": "10/10-färdigheter så att du aldrig blir pank igen",
+  "lv": "10/10 prasmes, lai tev nekad vairs netrūktu naudas",
+  "bg": "Умения 10/10, за да не останеш никога без пари",
+  "fi": "10/10 taidot, ettei rahat enää koskaan lopu kesken",
+  "lt": "10/10 įgūdžiai, kad niekada nebeliktum be pinigų"
+ },
+ "legendes": {
+  "fr": "Compétences 10/10 pour ne plus jamais être fauché #apprendresurtiktok #learnontiktok #developpementpersonnel",
+  "en": "10/10 skills so you're never broke again #learnontiktok #selfimprovement #skills",
+  "de": "10/10 Skills, damit du nie wieder pleite bist #lernenmittiktok #persönlichkeitsentwicklung #skills",
+  "it": "Competenze 10/10 per non essere mai più al verde #imparacontiktok #crescitapersonale #skills",
+  "pt-BR": "Habilidades 10/10 pra nunca mais ficar sem grana #aprendanotiktok #desenvolvimentopessoal #habilidades",
+  "tr": "10/10 beceriler: bir daha asla beş parasız kalma #tiktoktaöğren #kişiselgelişim #beceriler",
+  "ro": "Abilități 10/10 ca să nu mai rămâi fără bani #invatapetiktok #dezvoltarepersonala #abilitati",
+  "cs": "Dovednosti 10/10, abys už nikdy nebyl na mizině #učímesenatiktoku #osobnírozvoj #dovednosti",
+  "hu": "10/10-es készségek, hogy soha többé ne légy leégve #tanuljtiktokon #önfejlesztés #készségek",
+  "el": "Δεξιότητες 10/10 για να μη μείνεις ποτέ ξανά απένταρος #μάθεστοtiktok #αυτοβελτίωση #δεξιότητες",
+  "sr": "Veštine 10/10 da nikad više ne budeš švorc #učinatiktoku #samorazvoj #veštine",
+  "es": "Habilidades 10/10 para no volver a estar sin blanca #aprendeentiktok #desarrollopersonal #habilidades",
+  "es-419": "Habilidades 10/10 para nunca más quedarte sin dinero #aprendeentiktok #desarrollopersonal #habilidades",
+  "pl": "Umiejętności 10/10, żeby już nigdy nie być spłukanym #uczsięnatiktoku #rozwójosobisty #umiejętności",
+  "sk": "Zručnosti 10/10, aby si už nikdy nebol na mizine #učímesanatiktoku #osobnýrozvoj #zručnosti",
+  "hr": "Vještine 10/10 da nikad više ne budeš švorc #učinatiktoku #osobnirazvoj #vještine",
+  "sv": "10/10-färdigheter så att du aldrig blir pank igen #lärdigpåtiktok #självutveckling #färdigheter",
+  "lv": "10/10 prasmes, lai tev nekad vairs netrūktu naudas #mācītiestiktokā #pašattīstība #prasmes",
+  "bg": "Умения 10/10, за да не останеш никога без пари #учисвтикток #саморазвитие #умения",
+  "fi": "10/10 taidot, ettei rahat enää koskaan lopu kesken #opitiktokissa #itsensäkehittäminen #taidot",
+  "lt": "10/10 įgūdžiai, kad niekada nebeliktum be pinigų #mokykistiktoke #saviugda #įgūdžiai"
+ },
+ "musique": {
+  "titre": "original sound - Notmaster",
+  "url": "https://www.tiktok.com/music/original-sound-7229869367767485227"
+ },
+ "notes": "Full test du 02/12 : promesse neuve « ne plus jamais être fauché » (l'argent au quotidien). Étapes : épargner chaque mois, comprendre l'inflation, Sophia en étape 3 de 6 (slide 4, cta A, « ENRICHIR / SA CULTURE »), payer moins ses courses, investir dans un ETF, réduire sa facture d'électricité. Musique de sg-055. Vraies vidéos natives, titres d'origine, aucune déjà prise dans la même langue. Écarts : courses → « économiser à la maison » (el), « épargner sans se serrer la ceinture » (sr), « dépenser moins » (bg), « planifier ses repas » (lv, SEB), « faire son budget » (lt) ; facture → « économiser l'énergie » (cs, hu : rezsi en cuisine ; bg : éclairage) ; inflation hu par le taux directeur. Vidéos faibles : lv épargne (INDEXO, 34 vues, 0:36), bg énergie (179 vues), sk courses (300 vues), lv courses (218 vues).",
+ "slides": [
+  {
+   "type": "couverture",
+   "fr": {
+    "lignes": [
+     {
+      "t": "COMPÉTENCES",
+      "couleur": "brun",
+      "cap": 144
+     },
+     {
+      "t": "POUR NE PLUS",
+      "cap": 130
+     },
+     {
+      "t": "JAMAIS ÊTRE",
+      "couleur": "brun",
+      "cap": 180
+     },
+     {
+      "t": "FAUCHÉ",
+      "cap": 190
+     }
+    ]
+   },
+   "en": {
+    "lignes": [
+     {
+      "t": "SKILLS",
+      "couleur": "brun",
+      "cap": 144
+     },
+     {
+      "t": "SO YOU'RE",
+      "cap": 130
+     },
+     {
+      "t": "NEVER BROKE",
+      "couleur": "brun",
+      "cap": 180
+     },
+     {
+      "t": "AGAIN",
+      "cap": 190
+     }
+    ]
+   },
+   "de": {
+    "lignes": [
+     {
+      "t": "SKILLS,",
+      "couleur": "brun",
+      "cap": 144
+     },
+     {
+      "t": "DAMIT DU NIE",
+      "cap": 130
+     },
+     {
+      "t": "WIEDER PLEITE",
+      "couleur": "brun",
+      "cap": 180
+     },
+     {
+      "t": "BIST",
+      "cap": 190
+     }
+    ]
+   },
+   "it": {
+    "lignes": [
+     {
+      "t": "COMPETENZE",
+      "couleur": "brun",
+      "cap": 144
+     },
+     {
+      "t": "PER NON ESSERE",
+      "cap": 130
+     },
+     {
+      "t": "MAI PIÙ",
+      "couleur": "brun",
+      "cap": 180
+     },
+     {
+      "t": "AL VERDE",
+      "cap": 190
+     }
+    ]
+   },
+   "pt-BR": {
+    "lignes": [
+     {
+      "t": "HABILIDADES",
+      "couleur": "brun",
+      "cap": 144
+     },
+     {
+      "t": "PRA NUNCA MAIS",
+      "cap": 130
+     },
+     {
+      "t": "FICAR",
+      "couleur": "brun",
+      "cap": 180
+     },
+     {
+      "t": "SEM GRANA",
+      "cap": 190
+     }
+    ]
+   },
+   "tr": {
+    "lignes": [
+     {
+      "t": "BECERİLER",
+      "couleur": "brun",
+      "cap": 144
+     },
+     {
+      "t": "BİR DAHA ASLA",
+      "cap": 130
+     },
+     {
+      "t": "BEŞ PARASIZ",
+      "couleur": "brun",
+      "cap": 180
+     },
+     {
+      "t": "KALMA",
+      "cap": 190
+     }
+    ]
+   },
+   "ro": {
+    "lignes": [
+     {
+      "t": "ABILITĂȚI",
+      "couleur": "brun",
+      "cap": 144
+     },
+     {
+      "t": "CA SĂ NU MAI",
+      "cap": 130
+     },
+     {
+      "t": "RĂMÂI",
+      "couleur": "brun",
+      "cap": 180
+     },
+     {
+      "t": "FĂRĂ BANI",
+      "cap": 190
+     }
+    ]
+   },
+   "cs": {
+    "lignes": [
+     {
+      "t": "DOVEDNOSTI,",
+      "couleur": "brun",
+      "cap": 144
+     },
+     {
+      "t": "ABYS UŽ NIKDY",
+      "cap": 130
+     },
+     {
+      "t": "NEBYL",
+      "couleur": "brun",
+      "cap": 180
+     },
+     {
+      "t": "NA MIZINĚ",
+      "cap": 190
+     }
+    ]
+   },
+   "hu": {
+    "lignes": [
+     {
+      "t": "KÉSZSÉGEK,",
+      "couleur": "brun",
+      "cap": 144
+     },
+     {
+      "t": "HOGY SOHA TÖBBÉ",
+      "cap": 130
+     },
+     {
+      "t": "NE LÉGY",
+      "couleur": "brun",
+      "cap": 180
+     },
+     {
+      "t": "LEÉGVE",
+      "cap": 190
+     }
+    ]
+   },
+   "el": {
+    "lignes": [
+     {
+      "t": "ΔΕΞΙΟΤΗΤΕΣ",
+      "couleur": "brun",
+      "cap": 144
+     },
+     {
+      "t": "ΓΙΑ ΝΑ ΜΗ ΜΕΙΝΕΙΣ",
+      "cap": 130
+     },
+     {
+      "t": "ΠΟΤΕ ΞΑΝΑ",
+      "couleur": "brun",
+      "cap": 180
+     },
+     {
+      "t": "ΑΠΕΝΤΑΡΟΣ",
+      "cap": 190
+     }
+    ]
+   },
+   "sr": {
+    "lignes": [
+     {
+      "t": "VEŠTINE",
+      "couleur": "brun",
+      "cap": 144
+     },
+     {
+      "t": "DA NIKAD VIŠE",
+      "cap": 130
+     },
+     {
+      "t": "NE BUDEŠ",
+      "couleur": "brun",
+      "cap": 180
+     },
+     {
+      "t": "ŠVORC",
+      "cap": 190
+     }
+    ]
+   },
+   "es": {
+    "lignes": [
+     {
+      "t": "HABILIDADES",
+      "couleur": "brun",
+      "cap": 144
+     },
+     {
+      "t": "PARA NO VOLVER",
+      "cap": 130
+     },
+     {
+      "t": "A ESTAR",
+      "couleur": "brun",
+      "cap": 180
+     },
+     {
+      "t": "SIN BLANCA",
+      "cap": 190
+     }
+    ]
+   },
+   "es-419": {
+    "lignes": [
+     {
+      "t": "HABILIDADES",
+      "couleur": "brun",
+      "cap": 144
+     },
+     {
+      "t": "PARA NUNCA MÁS",
+      "cap": 130
+     },
+     {
+      "t": "QUEDARTE",
+      "couleur": "brun",
+      "cap": 180
+     },
+     {
+      "t": "SIN DINERO",
+      "cap": 190
+     }
+    ]
+   },
+   "pl": {
+    "lignes": [
+     {
+      "t": "UMIEJĘTNOŚCI,",
+      "couleur": "brun",
+      "cap": 144
+     },
+     {
+      "t": "ŻEBY JUŻ NIGDY",
+      "cap": 130
+     },
+     {
+      "t": "NIE BYĆ",
+      "couleur": "brun",
+      "cap": 180
+     },
+     {
+      "t": "SPŁUKANYM",
+      "cap": 190
+     }
+    ]
+   },
+   "sk": {
+    "lignes": [
+     {
+      "t": "ZRUČNOSTI,",
+      "couleur": "brun",
+      "cap": 144
+     },
+     {
+      "t": "ABY SI UŽ NIKDY",
+      "cap": 130
+     },
+     {
+      "t": "NEBOL",
+      "couleur": "brun",
+      "cap": 180
+     },
+     {
+      "t": "NA MIZINE",
+      "cap": 190
+     }
+    ]
+   },
+   "hr": {
+    "lignes": [
+     {
+      "t": "VJEŠTINE",
+      "couleur": "brun",
+      "cap": 144
+     },
+     {
+      "t": "DA NIKAD VIŠE",
+      "cap": 130
+     },
+     {
+      "t": "NE BUDEŠ",
+      "couleur": "brun",
+      "cap": 180
+     },
+     {
+      "t": "ŠVORC",
+      "cap": 190
+     }
+    ]
+   },
+   "sv": {
+    "lignes": [
+     {
+      "t": "FÄRDIGHETER",
+      "couleur": "brun",
+      "cap": 144
+     },
+     {
+      "t": "SÅ ATT DU ALDRIG",
+      "cap": 130
+     },
+     {
+      "t": "BLIR PANK",
+      "couleur": "brun",
+      "cap": 180
+     },
+     {
+      "t": "IGEN",
+      "cap": 190
+     }
+    ]
+   },
+   "lv": {
+    "lignes": [
+     {
+      "t": "PRASMES,",
+      "couleur": "brun",
+      "cap": 144
+     },
+     {
+      "t": "LAI TEV NEKAD",
+      "cap": 130
+     },
+     {
+      "t": "VAIRS NETRŪKTU",
+      "couleur": "brun",
+      "cap": 180
+     },
+     {
+      "t": "NAUDAS",
+      "cap": 190
+     }
+    ]
+   },
+   "bg": {
+    "lignes": [
+     {
+      "t": "УМЕНИЯ,",
+      "couleur": "brun",
+      "cap": 144
+     },
+     {
+      "t": "ЗА ДА НЕ ОСТАНЕШ",
+      "cap": 130
+     },
+     {
+      "t": "НИКОГА",
+      "couleur": "brun",
+      "cap": 180
+     },
+     {
+      "t": "БЕЗ ПАРИ",
+      "cap": 190
+     }
+    ]
+   },
+   "fi": {
+    "lignes": [
+     {
+      "t": "TAIDOT,",
+      "couleur": "brun",
+      "cap": 144
+     },
+     {
+      "t": "ETTEI RAHAT",
+      "cap": 130
+     },
+     {
+      "t": "ENÄÄ KOSKAAN",
+      "couleur": "brun",
+      "cap": 180
+     },
+     {
+      "t": "LOPU KESKEN",
+      "cap": 190
+     }
+    ]
+   },
+   "lt": {
+    "lignes": [
+     {
+      "t": "ĮGŪDŽIAI,",
+      "couleur": "brun",
+      "cap": 144
+     },
+     {
+      "t": "KAD NIEKADA",
+      "cap": 130
+     },
+     {
+      "t": "NEBELIKTUM",
+      "couleur": "brun",
+      "cap": 180
+     },
+     {
+      "t": "BE PINIGŲ",
+      "cap": 190
+     }
+    ]
+   }
+  },
+  {
+   "type": "etape",
+   "fr": {
+    "titre": [
+     "ÉPARGNER",
+     [
+      {
+       "t": "CHAQUE MOIS",
+       "couleur": "#d0a239"
+      }
+     ]
+    ],
+    "video": {
+     "id": "4TU9xB5ttYo",
+     "titre": "💰 Comment économiser (EPARGNER) beaucoup d'argent rapidement ?",
+     "chaine": "Sylvain - l'investissement facile",
+     "vues": "311 k vues",
+     "date": "il y a 3 ans",
+     "duree": "10:55",
+     "avatar": "https://yt3.ggpht.com/bjFxQKyIc3ef12U3ECxB9W1g3TiPFeTPYg-8D5ZSx9Pov3MvrznaFzMEYdmf4niTcxlpwQs5ig=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 heure pour apprendre"
+    ]
+   },
+   "en": {
+    "titre": [
+     "SAVE MONEY",
+     [
+      {
+       "t": "EVERY MONTH",
+       "couleur": "#d0a239"
+      }
+     ]
+    ],
+    "video": {
+     "id": "b6SIBy3ZzyU",
+     "titre": "How to Save Money From Salary Every Month",
+     "chaine": "Save Invest Repeat",
+     "vues": "15K views",
+     "date": "10 months ago",
+     "duree": "8:38",
+     "avatar": "https://yt3.ggpht.com/QM8CT_H3NbimcFJk4IKIYSgrRS1buPFBhKNsB7fWDgJ6lbQWQClPifTdp42tDWxAsGSWpbg=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 hour to learn"
+    ]
+   },
+   "de": {
+    "titre": [
+     "JEDEN MONAT",
+     [
+      {
+       "t": "GELD SPAREN",
+       "couleur": "#d0a239"
+      }
+     ]
+    ],
+    "video": {
+     "id": "ZQClivZKwFs",
+     "titre": "Im Alltag Geld sparen: 6 einfache Tipps, die viele übersehen",
+     "chaine": "Finanztip",
+     "vues": "147.004 Aufrufe",
+     "date": "vor 2 Jahren",
+     "duree": "14:55",
+     "avatar": "https://yt3.ggpht.com/s0gDzCwRGYGR_1AgsHa2Xqy7MXeL_Bq74Twa65vIWCpvSf5ViqjwXCryRnXIB9abTRgcBYFTlA=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 Stunde zum Lernen"
+    ]
+   },
+   "it": {
+    "titre": [
+     "RISPARMIARE",
+     [
+      {
+       "t": "OGNI MESE",
+       "couleur": "#d0a239"
+      }
+     ]
+    ],
+    "video": {
+     "id": "kWVIoGTP2oI",
+     "titre": "4 Strategie per Risparmiare 300€ al mese (Con uno Stipendio Normale)",
+     "chaine": "Giuseppe Castagna",
+     "vues": "158K visualizzazioni",
+     "date": "6 mesi fa",
+     "duree": "9:01",
+     "avatar": "https://yt3.ggpht.com/rm_ed4yMgUnupEiKgQJ2ue-pn7jV_RGeeeUKonN2YUgpLCXX_Z8zx9iV_hQmGmq102OE7V0=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 ora per imparare"
+    ]
+   },
+   "pt-BR": {
+    "titre": [
+     "GUARDAR DINHEIRO",
+     [
+      {
+       "t": "TODO MÊS",
+       "couleur": "#d0a239"
+      }
+     ]
+    ],
+    "video": {
+     "id": "5XBtnZZOjmQ",
+     "titre": "Como fazer o dinheiro SOBRAR todo mês | Faxina Financeira (3 passos)",
+     "chaine": "Me Poupe!",
+     "vues": "86 mil visualizações",
+     "date": "há 8 meses",
+     "duree": "11:10",
+     "avatar": "https://yt3.ggpht.com/8KifR8l-I6m25_Pt-hYx7yKkgziI5PAHLzi4eMZoEYkLS0cE0BKmFURwjwbt5dH0RFNQknMv1Q=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 hora para aprender"
+    ]
+   },
+   "tr": {
+    "titre": [
+     "HER AY",
+     [
+      {
+       "t": "PARA BİRİKTİR",
+       "couleur": "#d0a239"
+      }
+     ]
+    ],
+    "video": {
+     "id": "xIPrpa6vPwA",
+     "titre": "Tasarruf ve Birikim: Kolay ve Hızlı Para Biriktirme Tüyoları | Gereksiz Harcamaları Kıs Boşa Harcama",
+     "chaine": "İlayda Bilek",
+     "vues": "209 B görüntüleme",
+     "date": "4 hafta önce",
+     "duree": "12:59",
+     "avatar": "https://yt3.ggpht.com/1pjpMXq_sfEGze_RSZde_SYwBjB6GmnCL3TbTEww8vhYMDhZ_utGmtvU8Zr7utW8WEDFbwu6eQ=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 saatte öğrenilir"
+    ]
+   },
+   "ro": {
+    "titre": [
+     "SĂ ECONOMISEȘTI",
+     [
+      {
+       "t": "LUNAR",
+       "couleur": "#d0a239"
+      }
+     ]
+    ],
+    "video": {
+     "id": "e5Hh09DZ1jk",
+     "titre": "Cum să economisești LUNAR cu un JOB NORMAL",
+     "chaine": "La Povesti Cu Maimuța",
+     "vues": "3,6 K vizionări",
+     "date": "acum 1 lună",
+     "duree": "15:25",
+     "avatar": "https://yt3.ggpht.com/H2pnpNIAm4KjnQBDkbOFp9-53osEfmxepwzBx-eJpoQVn_wewp4uTiU8oZfo5nod1WYkaHkR9nU=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 oră de învățat"
+    ]
+   },
+   "cs": {
+    "titre": [
+     "UŠETŘIT",
+     [
+      {
+       "t": "KAŽDÝ MĚSÍC",
+       "couleur": "#d0a239"
+      }
+     ]
+    ],
+    "video": {
+     "id": "iZ67LX07czw",
+     "titre": "Jak ušetřit peníze z výplaty: 6 tajemství úspěchu",
+     "chaine": "Jarka Popelka | Zatraceně dobré rady",
+     "vues": "15 tis. zhlédnutí",
+     "date": "před 3 lety",
+     "duree": "8:53",
+     "avatar": "https://yt3.ggpht.com/u-KZr9uJI3rOrdbosS1dVWTAPaj6ykeIoQGu7gDY5jgE7BxoQCsKbKaPf7FYXH4ak8qxOZXTFQ=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 hodina na naučení"
+    ]
+   },
+   "hu": {
+    "titre": [
+     "SPÓROLJ",
+     [
+      {
+       "t": "MINDEN HÓNAPBAN",
+       "couleur": "#d0a239"
+      }
+     ]
+    ],
+    "video": {
+     "id": "UgUWQ_g7IKY",
+     "titre": "Így LESZ PÉNZED megtakarítani",
+     "chaine": "Gergő Tikos",
+     "vues": "6 E megtekintés",
+     "date": "2 évvel ezelőtt",
+     "duree": "9:28",
+     "avatar": "https://yt3.ggpht.com/kW-rSYziuGaoS3g21OkEfjR51aWbotYlUz6tjW4YMG0YalmwlXeyDvyQ94tV4za9Ncr0llktbw=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 óra a tanuláshoz"
+    ]
+   },
+   "el": {
+    "titre": [
+     "ΑΠΟΤΑΜΙΕΥΣΕ",
+     [
+      {
+       "t": "ΚΑΘΕ ΜΗΝΑ",
+       "couleur": "#d0a239"
+      }
+     ]
+    ],
+    "video": {
+     "id": "a4YggtzlMsI",
+     "titre": "5 TIPS ΑΠΟΤΑΜΙΕΥΣΗΣ!",
+     "chaine": "Chris Tsounis",
+     "vues": "8,9 χιλ. προβολές",
+     "date": "πριν από 3 έτη",
+     "duree": "8:12",
+     "avatar": "https://yt3.ggpht.com/sWiwZvSCxDTJgyHKtNvJuGrZAD2jyORc2_BvfhaMuJt2ytF1P-XG56SchRX8ZnFVeJCbQogtG3c=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 ώρα για να μάθεις"
+    ]
+   },
+   "sr": {
+    "titre": [
+     "ŠTEDETI",
+     [
+      {
+       "t": "SVAKOG MESECA",
+       "couleur": "#d0a239"
+      }
+     ]
+    ],
+    "video": {
+     "id": "4Ua4SuHK7YM",
+     "titre": "3 saveta kako da uštedite novac, iako imate male prihode?",
+     "chaine": "MILENA SIMIC-Finansijski Savetnik",
+     "vues": "20 hilj. pregleda",
+     "date": "pre 4 godine",
+     "duree": "2:41",
+     "avatar": "https://yt3.ggpht.com/p-SCGXFNTfdpknHCdlu36qr1as5w7BNeyjVSJImZi2keGhBivPOTaYZt4HQpjDBmOkwbf9tioA=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 sat za učenje"
+    ]
+   },
+   "es": {
+    "titre": [
+     "AHORRAR",
+     [
+      {
+       "t": "CADA MES",
+       "couleur": "#d0a239"
+      }
+     ]
+    ],
+    "video": {
+     "id": "AzbDK8uhON0",
+     "titre": "🐷Cómo AHORRAR MÁS DINERO cada mes PASO A PASO",
+     "chaine": "El Club de Inversión",
+     "vues": "37 K visualizaciones",
+     "date": "hace 6 años",
+     "duree": "14:45",
+     "avatar": "https://yt3.ggpht.com/3ZKzOCAYchyw4uFhuMwW9NKhJ3HZvWjeHZytKVG5mMO2Mm3bTPKP2IRHDV0e_dEoABs7ODNhUg=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 hora para aprender"
+    ]
+   },
+   "es-419": {
+    "titre": [
+     "AHORRAR",
+     [
+      {
+       "t": "CADA MES",
+       "couleur": "#d0a239"
+      }
+     ]
+    ],
+    "video": {
+     "id": "ficL7RQN-0Q",
+     "titre": "Cómo Ahorrar Dinero aunque Ganes Poco | 5 Hábitos PRÁCTICOS para Ahorrar Dinero",
+     "chaine": "Aprendiz Financiero",
+     "vues": "538 k vistas",
+     "date": "hace 1 año",
+     "duree": "3:41",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_ny2pn05vLtbz7imN2Y6ywAkLHoTvRRVIL142eDcQtnJao=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 hora para aprender"
+    ]
+   },
+   "pl": {
+    "titre": [
+     "OSZCZĘDZAĆ",
+     [
+      {
+       "t": "CO MIESIĄC",
+       "couleur": "#d0a239"
+      }
+     ]
+    ],
+    "video": {
+     "id": "HRUnQ2nCxyU",
+     "titre": "Jak oszczędzić więcej pieniędzy w miesiącu: 7 praktycznych wskazówek, które naprawdę działają!",
+     "chaine": "Kapitał Życia",
+     "vues": "1,4 tys. wyświetleń",
+     "date": "2 lata temu",
+     "duree": "10:52",
+     "avatar": "https://yt3.ggpht.com/ZRcrj8ZrkDU-UeTbNaOFJ6Bwk2Ax-fw-v2xc2e-1npSNlsigvXKvqVfn3qTmyQweQ21wfuZ8jbU=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 godzina nauki"
+    ]
+   },
+   "sk": {
+    "titre": [
+     "ŠETRIŤ",
+     [
+      {
+       "t": "KAŽDÝ MESIAC",
+       "couleur": "#d0a239"
+      }
+     ]
+    ],
+    "video": {
+     "id": "vfvyCMpmqeI",
+     "titre": "Ako začať šetriť peniaze",
+     "chaine": "Our little Homestead",
+     "vues": "2,6 tis. zhliadnutí",
+     "date": "pred 6 rokmi",
+     "duree": "6:33",
+     "avatar": "https://yt3.ggpht.com/DxBX2PhvoC0oOEj8tYKfy1D3NzWXjVsEgNLFUTuTIHpAIST8HDOxX3QpCWyIrG3sRPBLvKBM=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 hodina na naučenie"
+    ]
+   },
+   "hr": {
+    "titre": [
+     "ŠTEDJETI",
+     [
+      {
+       "t": "SVAKI MJESEC",
+       "couleur": "#d0a239"
+      }
+     ]
+    ],
+    "video": {
+     "id": "Yh90w8D2qss",
+     "titre": "Kako uštedjeti novac? Uštedite sa TOP 10 super načina !",
+     "chaine": "Naj TOP 10",
+     "vues": "1,2 tis. pregleda",
+     "date": "prije 5 godina",
+     "duree": "7:27",
+     "avatar": "https://yt3.ggpht.com/FUVoQJsGBu3UBEVTuJ5SUYyueCd0Xqx6hQ0gxby5Mh2XkS87kdwHidFC8RAhhUP7qOyKS56cqg=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 sat za učenje"
+    ]
+   },
+   "sv": {
+    "titre": [
+     "SPARA PENGAR",
+     [
+      {
+       "t": "VARJE MÅNAD",
+       "couleur": "#d0a239"
+      }
+     ]
+    ],
+    "video": {
+     "id": "iWU17S058FY",
+     "titre": "7 tips för att spara pengar som student!",
+     "chaine": "Lucas Rosvall",
+     "vues": "984 visningar",
+     "date": "för 4 år sedan",
+     "duree": "4:27",
+     "avatar": "https://yt3.ggpht.com/oY00Iz5vZ-hE9RqHSFeMgeGxDI-dnn8k8K2rkaHF_718dERMaBvOdgIrm8d1FgB3dmx-22xZ=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 timme att lära sig"
+    ]
+   },
+   "lv": {
+    "titre": [
+     "KRĀT NAUDU",
+     [
+      {
+       "t": "KATRU MĒNESI",
+       "couleur": "#d0a239"
+      }
+     ]
+    ],
+    "video": {
+     "id": "DP39riwqpkM",
+     "titre": "Kā vienkāršāk sākt krāt?",
+     "chaine": "INDEXO",
+     "vues": "34 skatījumi",
+     "date": "pirms 5 mēnešiem",
+     "duree": "0:36",
+     "avatar": "https://yt3.ggpht.com/7H-_-6WOy3WR5VQ6z9fsY-3hqhEKb7CET5lEBI6kbpO8t0ZBYFYGgVH1KRSJXmU0TIEfwRybqg=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 stunda, lai iemācītos"
+    ]
+   },
+   "bg": {
+    "titre": [
+     "СПЕСТЯВАЙ",
+     [
+      {
+       "t": "ВСЕКИ МЕСЕЦ",
+       "couleur": "#d0a239"
+      }
+     ]
+    ],
+    "video": {
+     "id": "IblYpS_adOM",
+     "titre": "12 НАЧИНА ДА СПЕСТИМ ПОВЕЧЕ ПАРИ",
+     "chaine": "Drumev BG Finance",
+     "vues": "19 хил. показвания",
+     "date": "преди 4 години",
+     "duree": "12:56",
+     "avatar": "https://yt3.ggpht.com/N4FPrfC1zCHsORCg7qgtbVrB1X5WjQlfspgmdQh7W2f2PTGACbh-Tmm59C47eBjZvrGIKdMPbg=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 час за учене"
+    ]
+   },
+   "fi": {
+    "titre": [
+     "SÄÄSTÄ",
+     [
+      {
+       "t": "JOKA KUUKAUSI",
+       "couleur": "#d0a239"
+      }
+     ]
+    ],
+    "video": {
+     "id": "ibY0ZRJbMRk",
+     "titre": "SÄÄSTÄ RAHAA! | 10 HELPPOA vinkkiä kulutuksen vähentämiseen!",
+     "chaine": "Simppelisti Saara",
+     "vues": "6,2 t. katselukertaa",
+     "date": "4 vuotta sitten",
+     "duree": "11:16",
+     "avatar": "https://yt3.ggpht.com/O0l82hp2tOErhAa9QEQFUCmR0tZZ796MVdKV91E0J-PyA11E1jzQ5a4V9BE554-K_2oL0qws=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 tunti opetteluun"
+    ]
+   },
+   "lt": {
+    "titre": [
+     "TAUPYK",
+     [
+      {
+       "t": "KAS MĖNESĮ",
+       "couleur": "#d0a239"
+      }
+     ]
+    ],
+    "video": {
+     "id": "9NDRhzZiCkk",
+     "titre": "Biudžetavimas. Kaip taupyti pinigus?",
+     "chaine": "Apie finansus",
+     "vues": "1,6 tūkst. peržiūrų",
+     "date": "prieš 4 metus",
+     "duree": "12:56",
+     "avatar": "https://yt3.ggpht.com/XccUNgMb7-TptQdTPqe7FP7n3SlCLeYcZ1F3oGlL-pmcw6jraDGnx67I2b1Q8ns2PtzIKZ13cA=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 valanda mokytis"
+    ]
+   }
+  },
+  {
+   "type": "etape",
+   "fr": {
+    "titre": [
+     "COMPRENDRE",
+     [
+      {
+       "t": "L'INFLATION",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "boNhijdjuqI",
+     "titre": "Qu’est-ce que l’inflation ?",
+     "chaine": "Cité de l'Économie (Citéco)",
+     "vues": "18 k vues",
+     "date": "il y a 1 an",
+     "duree": "5:48",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_nx-mmppdM66LFn1Hfk1aLpAz2eetg_PtBQ6Rk_I8vBPj4=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min pour apprendre"
+    ]
+   },
+   "en": {
+    "titre": [
+     "UNDERSTAND",
+     [
+      {
+       "t": "INFLATION",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "HQ-Kg_xgdhE",
+     "titre": "What is inflation? Economics explained",
+     "chaine": "The Guardian",
+     "vues": "567K views",
+     "date": "10 years ago",
+     "duree": "1:52",
+     "avatar": "https://yt3.ggpht.com/nic8lu6MJQg0LQ093PiOfzrCd4e6BefWdO92sbOgTO_dCkZfWfVbH4_shpUDRe-tuPYeeeav6Q=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min to learn"
+    ]
+   },
+   "de": {
+    "titre": [
+     "INFLATION",
+     [
+      {
+       "t": "VERSTEHEN",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "MdBOrEDT5ro",
+     "titre": "Inflation einfach erklärt (explainity® Erklärvideo)",
+     "chaine": "explainity ® Erklärvideos",
+     "vues": "85.524 Aufrufe",
+     "date": "vor 3 Jahren",
+     "duree": "2:45",
+     "avatar": "https://yt3.ggpht.com/yzS4NHuaTy7dp1rNK9986gONvqufx-vGa5fLNjTWbNrm04Ug6V2Nte0xJtcx7EbfJu1AMGs-=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 Min. zum Lernen"
+    ]
+   },
+   "it": {
+    "titre": [
+     "CAPIRE",
+     [
+      {
+       "t": "L'INFLAZIONE",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "fR_K2TAeGj4",
+     "titre": "🍌 L'inflazione spiegata con le banane (ANIMAZIONE)",
+     "chaine": "Mr.cafa",
+     "vues": "39K visualizzazioni",
+     "date": "1 anno fa",
+     "duree": "2:40",
+     "avatar": "https://yt3.ggpht.com/whFiM9gjPnKS1SAZt_4WZi2PrTRfyJqiYDZ-YJdcwAeW0Kf_HHCqzEBM4eXGHKO0zIZjBeSOE68=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min per imparare"
+    ]
+   },
+   "pt-BR": {
+    "titre": [
+     "ENTENDER",
+     [
+      {
+       "t": "A INFLAÇÃO",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "ZZEFReskU0Y",
+     "titre": "O que é inflação",
+     "chaine": "Nexo Jornal",
+     "vues": "468 mil visualizações",
+     "date": "há 11 anos",
+     "duree": "2:11",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_nx_NE8NUVrv60WWnei54c055UZ72eoWeSoZKwGp-gZs8w=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min para aprender"
+    ]
+   },
+   "tr": {
+    "titre": [
+     "ENFLASYONU",
+     [
+      {
+       "t": "ANLA",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "5P7EWVP2yzc",
+     "titre": "Enflasyon Nedir?",
+     "chaine": "Türkiye Cumhuriyet Merkez Bankası",
+     "vues": "56 B görüntüleme",
+     "date": "8 yıl önce",
+     "duree": "2:02",
+     "avatar": "https://yt3.ggpht.com/SufbGRbcnPQ1xUOjZ7YhYyY_8QR0bhUd1QTBfWDV_4SjnqEuKnELT_veL_FrpgtHja2mxRWYlA=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 dakikada öğrenilir"
+    ]
+   },
+   "ro": {
+    "titre": [
+     "SĂ ÎNȚELEGI",
+     [
+      {
+       "t": "INFLAȚIA",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "Bf-p05zz_b0",
+     "titre": "Ce este inflatia?",
+     "chaine": "Raiffeisen Bank Romania",
+     "vues": "59 K vizionări",
+     "date": "acum 7 ani",
+     "duree": "3:30",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_k8cLtyGJNP50KeeTsMGNCvZ5ICCGsHxV2aQPhxSxDZ16s=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min de învățat"
+    ]
+   },
+   "cs": {
+    "titre": [
+     "POCHOPIT",
+     [
+      {
+       "t": "INFLACI",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "TNNIEsgCn7c",
+     "titre": "10 Svět peněz a ekonomiky – Inflace II",
+     "chaine": "Česká národní banka",
+     "vues": "7,6 tis. zhlédnutí",
+     "date": "před 3 lety",
+     "duree": "6:59",
+     "avatar": "https://yt3.ggpht.com/Br2eZuDjoqqToFjdaDXWADjgHOqOoLD45_qaD5Z-5TD26AWyC80YjQVDwkYgNwfjoDleRelG=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min na naučení"
+    ]
+   },
+   "hu": {
+    "titre": [
+     "ÉRTSD MEG",
+     [
+      {
+       "t": "AZ INFLÁCIÓT",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "NjZBkFYmzEc",
+     "titre": "Hogyan működik az alapkamat? | Küzdelem az infláció ellen",
+     "chaine": "Dörner Csenge",
+     "vues": "64 E megtekintés",
+     "date": "4 évvel ezelőtt",
+     "duree": "7:06",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_mD2sk18qYBxaqIPb9-hkDcVfpKDDFX7mKO37t0qZ7kpmE=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 perc a tanuláshoz"
+    ]
+   },
+   "el": {
+    "titre": [
+     "ΚΑΤΑΛΑΒΕ",
+     [
+      {
+       "t": "ΤΟΝ ΠΛΗΘΩΡΙΣΜΟ",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "o2bXbg_Hv0o",
+     "titre": "Τι είναι ο πληθωρισμός? - Απλά Οικονομικά #4",
+     "chaine": "Σύγχρονα Οικονομικά",
+     "vues": "7,8 χιλ. προβολές",
+     "date": "πριν από 5 έτη",
+     "duree": "10:46",
+     "avatar": "https://yt3.ggpht.com/11F3VHNiZnxDRt29ud2FKqgcjPZxTyL8PNvQGc1TuRU95kiWcFPliwaXyhT7YEp50ESBgqEfVcM=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 λεπτά για να μάθεις"
+    ]
+   },
+   "sr": {
+    "titre": [
+     "RAZUMETI",
+     [
+      {
+       "t": "INFLACIJU",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "cY_NXqbgGWs",
+     "titre": "Inflacija - Naš novac PROPADA!? Kratko objašnjenje + PRIMERI",
+     "chaine": "Lične Finansije",
+     "vues": "13 hilj. pregleda",
+     "date": "pre 6 godina",
+     "duree": "13:10",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_kY1aNdZ1f69JR35wXAEAJsJaHCMQRJcB6NIStnXcCHlw=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min za učenje"
+    ]
+   },
+   "es": {
+    "titre": [
+     "ENTENDER",
+     [
+      {
+       "t": "LA INFLACIÓN",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "7o-Fjt1kJ_U",
+     "titre": "¿Qué es la INFLACIÓN? | Explicado FÁCIL 🎓",
+     "chaine": "Economipedia",
+     "vues": "228 K visualizaciones",
+     "date": "hace 5 años",
+     "duree": "2:48",
+     "avatar": "https://yt3.ggpht.com/RvRUK0MqXB-H3X0h4mTGmVEE9vE4uiUHyxQkWg8Lz8T3O0eVdX91opQ4EgehxYzZamnsFi9UMQ=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min para aprender"
+    ]
+   },
+   "es-419": {
+    "titre": [
+     "ENTENDER",
+     [
+      {
+       "t": "LA INFLACIÓN",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "uiasSrGvhTI",
+     "titre": "¿Qué Es La Inflación Y Cómo Funciona? | Basics #3",
+     "chaine": "Andres Garza",
+     "vues": "39 k vistas",
+     "date": "hace 1 año",
+     "duree": "4:43",
+     "avatar": "https://yt3.ggpht.com/cIr0soR9lJgvp54ZznA6CwRpN9Nd09_OiIMjaAI_F_--5qraoZp-W0aOPEKSdu_noRZD4cUgEA=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min para aprender"
+    ]
+   },
+   "pl": {
+    "titre": [
+     "ZROZUMIEĆ",
+     [
+      {
+       "t": "INFLACJĘ",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "Fg0RfQheCT0",
+     "titre": "Inflacja - co to jest i jak się przed nią uchronić",
+     "chaine": "Smartney",
+     "vues": "687 tys. wyświetleń",
+     "date": "3 lata temu",
+     "duree": "3:05",
+     "avatar": "https://yt3.ggpht.com/EunJ15c4Mhp3SHS4s4tlwPbQrlACs8wFj4f9iyDOfkpm0rxsGNWAQUp1JLvxOO6jbtDMqNxZ3A=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min nauki"
+    ]
+   },
+   "sk": {
+    "titre": [
+     "POCHOPIŤ",
+     [
+      {
+       "t": "INFLÁCIU",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "p3yB5rnhxCM",
+     "titre": "Čo je inflácia? | LearnEconomics",
+     "chaine": "LearnEconomics",
+     "vues": "8,6 tis. zhliadnutí",
+     "date": "pred 4 rokmi",
+     "duree": "4:12",
+     "avatar": "https://yt3.ggpht.com/GevM9UQNqQvv0yXo-hKMjgruOWBAFYgay-JPaUFHRKbjehu0pOq2MS2VYr9T83YeuruDdiT-=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min na naučenie"
+    ]
+   },
+   "hr": {
+    "titre": [
+     "RAZUMJETI",
+     [
+      {
+       "t": "INFLACIJU",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "-F5BKjiE2dA",
+     "titre": "Finax | Inflacija",
+     "chaine": "Finax Croatia",
+     "vues": "703 pregleda",
+     "date": "prije 5 godina",
+     "duree": "11:36",
+     "avatar": "https://yt3.ggpht.com/t0jndo8AMi32JD9eYbAwdZd8SYqEJ07TpzOmQ1fIcygEjXvDRpcTCePmfL-Mi4D3Qp9QJ6Wv998=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min za učenje"
+    ]
+   },
+   "sv": {
+    "titre": [
+     "FÖRSTÅ",
+     [
+      {
+       "t": "INFLATIONEN",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "X4axQ8aB45s",
+     "titre": "Vad är inflation?",
+     "chaine": "Sveriges riksbank",
+     "vues": "10 tn visningar",
+     "date": "för 2 år sedan",
+     "duree": "7:08",
+     "avatar": "https://yt3.ggpht.com/i9x8UlwCL7PpHCgxYD1vE87kl1V7nHwnMzitKEu9W54wXizA8ZrdlEikRSOL7iNqlBC2f4sSA68=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min att lära sig"
+    ]
+   },
+   "lv": {
+    "titre": [
+     "SAPRAST",
+     [
+      {
+       "t": "INFLĀCIJU",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "5jmmOiz-FZU",
+     "titre": "Kas ir inflācija? Inflācijas ABC",
+     "chaine": "TVNET",
+     "vues": "1,1 tūkst. skatījumu",
+     "date": "pirms 4 gadiem",
+     "duree": "4:56",
+     "avatar": "https://yt3.ggpht.com/2Xfeb1XHnIvkAJU7XpHqgRDDuviHQtknbvdjYxL6PN2nKP34jyCqdlMbPCDc2wUof96dZFmcrQ=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min, lai iemācītos"
+    ]
+   },
+   "bg": {
+    "titre": [
+     "РАЗБЕРИ",
+     [
+      {
+       "t": "ИНФЛАЦИЯТА",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "8NDhvOhnlI8",
+     "titre": "Инфлацията ПАДА. Защо цените НЕ?",
+     "chaine": "Макс Баклаян",
+     "vues": "43 хил. показвания",
+     "date": "преди 1 месец",
+     "duree": "14:58",
+     "avatar": "https://yt3.ggpht.com/H_rivcRG6nixX4_-Z9CkK-QEFDaKyf_bQUly1QKposkxJzGX9rTaA0-k9brXF_dAdTTEsT2BCw=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 мин за учене"
+    ]
+   },
+   "fi": {
+    "titre": [
+     "YMMÄRRÄ",
+     [
+      {
+       "t": "INFLAATIO",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "nELIqgxvZ-U",
+     "titre": "Mitä inflaatio tarkoittaa?",
+     "chaine": "Suomen Pankki",
+     "vues": "13 t. katselukertaa",
+     "date": "1 vuosi sitten",
+     "duree": "1:54",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_l-8YkRANFX0DRUP2n4-onZTN3B_wloIpdX4x5JSAGhxYc=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min opetteluun"
+    ]
+   },
+   "lt": {
+    "titre": [
+     "SUPRASK",
+     [
+      {
+       "t": "INFLIACIJĄ",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "lhpz5NJqigk",
+     "titre": "Kas yra INFLIACIJA ir kaip ją suvaldyti? | KAIP TAI VEIKIA?",
+     "chaine": "Laisvės TV. Pinigai",
+     "vues": "11 tūkst. peržiūrų",
+     "date": "prieš 4 metus",
+     "duree": "7:02",
+     "avatar": "https://yt3.ggpht.com/1MgjDyyDt7WtvrlMSnC6EnUDx-mED4ZpLXCDJYAMTJBVpInFGMI_4iUr5YmNqUhGBGVMH0PBuXM=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min mokytis"
+    ]
+   }
+  },
+  {
+   "type": "etape",
+   "app": "sophia",
+   "fr": {
+    "titre": [
+     "ENRICHIR",
+     [
+      {
+       "t": "SA CULTURE",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "des cours courts écrits",
+      "par de vrais profs."
+     ]
+    },
+    "sous": [
+     "5 min par jour"
+    ]
+   },
+   "en": {
+    "titre": [
+     "ENRICH",
+     [
+      {
+       "t": "YOUR MIND",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "short lessons written",
+      "by real teachers."
+     ]
+    },
+    "sous": [
+     "5 min a day"
+    ]
+   },
+   "de": {
+    "titre": [
+     "DEIN WISSEN",
+     [
+      {
+       "t": "VERMEHREN",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "kurze Kurse, geschrieben",
+      "von echten Lehrern."
+     ]
+    },
+    "sous": [
+     "5 Min. am Tag"
+    ]
+   },
+   "it": {
+    "titre": [
+     "ARRICCHIRE",
+     [
+      {
+       "t": "LA MENTE",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "corsi brevi scritti",
+      "da veri professori."
+     ]
+    },
+    "sous": [
+     "5 min al giorno"
+    ]
+   },
+   "pt-BR": {
+    "titre": [
+     "ENRIQUECER",
+     [
+      {
+       "t": "A CABEÇA",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "aulas curtas escritas",
+      "por professores de verdade."
+     ]
+    },
+    "sous": [
+     "5 min por dia"
+    ]
+   },
+   "tr": {
+    "titre": [
+     "KAFANI",
+     [
+      {
+       "t": "ZENGİNLEŞTİR",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "gerçek öğretmenlerin",
+      "yazdığı kısa dersler."
+     ]
+    },
+    "sous": [
+     "günde 5 dk"
+    ]
+   },
+   "ro": {
+    "titre": [
+     "ÎMBOGĂȚEȘTE-ȚI",
+     [
+      {
+       "t": "MINTEA",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "lecții scurte scrise",
+      "de profesori adevărați."
+     ]
+    },
+    "sous": [
+     "5 min pe zi"
+    ]
+   },
+   "cs": {
+    "titre": [
+     "OBOHATIT",
+     [
+      {
+       "t": "SVOU HLAVU",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "krátké lekce od",
+      "skutečných učitelů."
+     ]
+    },
+    "sous": [
+     "5 min denně"
+    ]
+   },
+   "hu": {
+    "titre": [
+     "GAZDAGÍTSD",
+     [
+      {
+       "t": "A TUDÁSOD",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "rövid leckék, valódi",
+      "tanárok tollából."
+     ]
+    },
+    "sous": [
+     "napi 5 perc"
+    ]
+   },
+   "el": {
+    "titre": [
+     "ΠΛΟΥΤΙΣΕ",
+     [
+      {
+       "t": "ΤΟ ΜΥΑΛΟ ΣΟΥ",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "σύντομα μαθήματα",
+      "από αληθινούς καθηγητές."
+     ]
+    },
+    "sous": [
+     "5 λεπτά τη μέρα"
+    ]
+   },
+   "sr": {
+    "titre": [
+     "OBOGATI",
+     [
+      {
+       "t": "SVOJ UM",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "kratke lekcije koje pišu",
+      "pravi profesori."
+     ]
+    },
+    "sous": [
+     "5 min dnevno"
+    ]
+   },
+   "es": {
+    "titre": [
+     "ENRIQUECER",
+     [
+      {
+       "t": "TU CULTURA",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "cursos cortos escritos",
+      "por profesores de verdad."
+     ]
+    },
+    "sous": [
+     "5 min al día"
+    ]
+   },
+   "es-419": {
+    "titre": [
+     "ENRIQUECER",
+     [
+      {
+       "t": "TU MENTE",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "clases cortas escritas",
+      "por profesores de verdad."
+     ]
+    },
+    "sous": [
+     "5 min al día"
+    ]
+   },
+   "pl": {
+    "titre": [
+     "WZBOGAĆ",
+     [
+      {
+       "t": "SWOJĄ WIEDZĘ",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "krótkie lekcje od",
+      "prawdziwych nauczycieli."
+     ]
+    },
+    "sous": [
+     "5 min dziennie"
+    ]
+   },
+   "sk": {
+    "titre": [
+     "OBOHATIŤ",
+     [
+      {
+       "t": "SVOJU HLAVU",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "krátke lekcie od",
+      "skutočných učiteľov."
+     ]
+    },
+    "sous": [
+     "5 min denne"
+    ]
+   },
+   "hr": {
+    "titre": [
+     "OBOGATI",
+     [
+      {
+       "t": "SVOJ UM",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "kratke lekcije koje pišu",
+      "pravi profesori."
+     ]
+    },
+    "sous": [
+     "5 min dnevno"
+    ]
+   },
+   "sv": {
+    "titre": [
+     "BERIKA",
+     [
+      {
+       "t": "DIN HJÄRNA",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "korta lektioner skrivna",
+      "av riktiga lärare."
+     ]
+    },
+    "sous": [
+     "5 min om dagen"
+    ]
+   },
+   "lv": {
+    "titre": [
+     "BAGĀTINI",
+     [
+      {
+       "t": "SAVU PRĀTU",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "īsas nodarbības, ko raksta",
+      "īsti skolotāji."
+     ]
+    },
+    "sous": [
+     "5 min dienā"
+    ]
+   },
+   "bg": {
+    "titre": [
+     "ОБОГАТИ",
+     [
+      {
+       "t": "УМА СИ",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "кратки уроци, написани",
+      "от истински учители."
+     ]
+    },
+    "sous": [
+     "5 мин на ден"
+    ]
+   },
+   "fi": {
+    "titre": [
+     "RIKASTUTA",
+     [
+      {
+       "t": "MIELTÄSI",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "lyhyitä oppitunteja",
+      "oikeilta opettajilta."
+     ]
+    },
+    "sous": [
+     "5 min päivässä"
+    ]
+   },
+   "lt": {
+    "titre": [
+     "PRATURTINK",
+     [
+      {
+       "t": "SAVO PROTĄ",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "trumpos pamokos, kurias",
+      "rašo tikri mokytojai."
+     ]
+    },
+    "sous": [
+     "5 min per dieną"
+    ]
+   }
+  },
+  {
+   "type": "etape",
+   "fr": {
+    "titre": [
+     "PAYER MOINS",
+     [
+      {
+       "t": "SES COURSES",
+       "couleur": "#3a929a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "aSUGtRvB3uk",
+     "titre": "12 astuces utiles pour réduire le budget courses et économiser",
+     "chaine": "FRIC",
+     "vues": "51 k vues",
+     "date": "il y a 9 mois",
+     "duree": "10:06",
+     "avatar": "https://yt3.ggpht.com/KIc-V8t5VHX9J3sh_kzZl-JydpNuu0PExMqppdd1LIDKA1aP-dXLuArVhnS-LhybP2TYnvA0uF8=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min pour apprendre"
+    ]
+   },
+   "en": {
+    "titre": [
+     "SPEND LESS",
+     [
+      {
+       "t": "ON GROCERIES",
+       "couleur": "#3a929a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "1VAZmcJ6_50",
+     "titre": "How Can I Save Money on Groceries?",
+     "chaine": "Two Cents",
+     "vues": "1.2M views",
+     "date": "8 years ago",
+     "duree": "6:31",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_lqUP7im9fkdkH11wDUssbdakQO4ymjE8LVDbey-1v-Tg=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min to learn"
+    ]
+   },
+   "de": {
+    "titre": [
+     "BEIM EINKAUFEN",
+     [
+      {
+       "t": "SPAREN",
+       "couleur": "#3a929a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "R9VhMOaXKAc",
+     "titre": "Clever sparen beim Einkaufen: 14 erprobte Tipps, die wirklich funktionieren! (40% Ersparnis!)",
+     "chaine": "Sparfüchsin",
+     "vues": "10.681 Aufrufe",
+     "date": "vor 1 Jahr",
+     "duree": "7:22",
+     "avatar": "https://yt3.ggpht.com/1pj8TuVEf8dkOAR5RMpEp3qSJfgA_oW5bBguJuEDKnUu1wVlJsAScZ2spUYQeBb8Q91s-nYgAkU=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 Min. zum Lernen"
+    ]
+   },
+   "it": {
+    "titre": [
+     "RISPARMIARE",
+     [
+      {
+       "t": "SULLA SPESA",
+       "couleur": "#3a929a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "6vwpXO3vkpE",
+     "titre": "7 modi per risparmiare sulla spesa | Evita questi errori",
+     "chaine": "Spazio Grigio",
+     "vues": "279K visualizzazioni",
+     "date": "4 anni fa",
+     "duree": "11:00",
+     "avatar": "https://yt3.ggpht.com/r4d56vXEVIruVFcL4_JPTob0b1_ti9FKmnE7jJz8vPei48toeIzT_f4aXgy60qyZSYSur-X7MjM=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min per imparare"
+    ]
+   },
+   "pt-BR": {
+    "titre": [
+     "ECONOMIZAR",
+     [
+      {
+       "t": "NO MERCADO",
+       "couleur": "#3a929a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "rr_IsYQwTTc",
+     "titre": "5 SEGREDOS pra ECONOMIZAR NO SUPERMERCADO! Como ECONOMIZAR até 40% no MERCADO com 5 DICAS INFALÍVEIS",
+     "chaine": "Mais Rico Todo Dia",
+     "vues": "215 mil visualizações",
+     "date": "há 3 anos",
+     "duree": "14:48",
+     "avatar": "https://yt3.ggpht.com/fdIoJEugRlRC7Sqph5AiDgHfJb84FdfNX-rXtKix-7ms7AiGglvxusLIhWdF95ewSngkXubu_Q=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min para aprender"
+    ]
+   },
+   "tr": {
+    "titre": [
+     "MARKETTE",
+     [
+      {
+       "t": "TASARRUF ET",
+       "couleur": "#3a929a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "7wuFPBwmB4M",
+     "titre": "Marketler Bu 7 Sırrı ASLA SÖYLEMİYOR! (Bilmeden Her Hafta Hata Yapıyorsun)",
+     "chaine": "Meral Şahin’le Tasarruf",
+     "vues": "15 B görüntüleme",
+     "date": "2 hafta önce",
+     "duree": "14:10",
+     "avatar": "https://yt3.ggpht.com/2UpVtSt96KGpxWsHRu04pSn4BVrqI3CJ2vu0ZwD1l4feiMPi9dQmtEB9zdNF7IVsD163X6q-cA=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 dakikada öğrenilir"
+    ]
+   },
+   "ro": {
+    "titre": [
+     "SĂ ECONOMISEȘTI",
+     [
+      {
+       "t": "LA MÂNCARE",
+       "couleur": "#3a929a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "QmEmt4V8ijk",
+     "titre": "10 metode prin care să ECONOMISESTI BANI pe MÂNCARE",
+     "chaine": "Ovidiu Tarcu",
+     "vues": "15 K vizionări",
+     "date": "acum 6 ani",
+     "duree": "10:20",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_mHmwDimV37VD7QuE-x61E2ThxSlV9HlSoKwu_VlgYjCQ=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min de învățat"
+    ]
+   },
+   "cs": {
+    "titre": [
+     "UŠETŘIT",
+     [
+      {
+       "t": "NA NÁKUPECH",
+       "couleur": "#3a929a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "gdguB_ZnSho",
+     "titre": "Jak ušetřit při nákupu potravin? [porovnávání cen vs. kvalita, tipy na nákup]",
+     "chaine": "Tvuj Trener",
+     "vues": "1,7 tis. zhlédnutí",
+     "date": "před 2 lety",
+     "duree": "19:01",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_k93nnwOCmccjHgshINnMM6qOisgUChcKPLTNwHezbQmA=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min na naučení"
+    ]
+   },
+   "hu": {
+    "titre": [
+     "SPÓROLJ",
+     [
+      {
+       "t": "VÁSÁRLÁSKOR",
+       "couleur": "#3a929a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "LaAlnf-trcg",
+     "titre": "SPÓROLÁS és VÁSÁRLÁS? *Tippek és trükkök! * Andi *",
+     "chaine": "Soulshine by Andi",
+     "vues": "14 E megtekintés",
+     "date": "9 évvel ezelőtt",
+     "duree": "8:00",
+     "avatar": "https://yt3.ggpht.com/GUEn9U9XDVIFKYJ0UtRtZXxaS1WyJYscQ_9WqvAy8IEtSgtsl0tdbPzcO2FbJY7iDzQJo7-zGQ=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 perc a tanuláshoz"
+    ]
+   },
+   "el": {
+    "titre": [
+     "ΚΑΝΕ ΟΙΚΟΝΟΜΙΑ",
+     [
+      {
+       "t": "ΣΤΟ ΣΠΙΤΙ",
+       "couleur": "#3a929a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "rAz4RO-e4Gc",
+     "titre": "4+1 τρόποι για να κάνεις οικονομία στο σπίτι | Mama Stalker",
+     "chaine": "Mama Stalker",
+     "vues": "13 χιλ. προβολές",
+     "date": "πριν από 8 έτη",
+     "duree": "6:22",
+     "avatar": "https://yt3.ggpht.com/e6dgxo1YbHXP4xlVbreM_JOfKSSkY1xeJJPojxrOktVtVWWIVnLJD06WKX1JTAOzuGEbvuBVgw=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 λεπτά για να μάθεις"
+    ]
+   },
+   "sr": {
+    "titre": [
+     "ŠTEDETI",
+     [
+      {
+       "t": "BEZ STISKANJA",
+       "couleur": "#3a929a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "As_Po2b4xcA",
+     "titre": "kako štedimo kao tročlana porodica (bez stiskanja)",
+     "chaine": "Nevena Devic",
+     "vues": "16 hilj. pregleda",
+     "date": "pre 1 godine",
+     "duree": "13:33",
+     "avatar": "https://yt3.ggpht.com/3-jdfZ-0lF4N8G56JKNNKBm_eHCcGMztP-Ebpk4eT2wZqeANx0CTsuSrH6xUfAJMRaF2Ptj8=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min za učenje"
+    ]
+   },
+   "es": {
+    "titre": [
+     "AHORRAR",
+     [
+      {
+       "t": "EN EL SÚPER",
+       "couleur": "#3a929a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "DPewk-7y7VQ",
+     "titre": "Cómo Ahorrar (mucho) Dinero en el Supermercado: Soluciones Prácticas",
+     "chaine": "Júlia Marva",
+     "vues": "16 K visualizaciones",
+     "date": "hace 2 años",
+     "duree": "8:55",
+     "avatar": "https://yt3.ggpht.com/l1Q9gcRTrmBFnOqtfLIE6BexSX-9R1gdMekNIjcnqBMRLLFARndLWmxIV0JJV_K-qAMu_uhbs1s=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min para aprender"
+    ]
+   },
+   "es-419": {
+    "titre": [
+     "AHORRAR",
+     [
+      {
+       "t": "EN EL SÚPER",
+       "couleur": "#3a929a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "LQsRzu9IqSk",
+     "titre": "Seguí ESTOS 10 PASOS si querés AHORRAR en tu Próxima Compra - Manual de Supervivencia S02E03",
+     "chaine": "Paulina Cocina",
+     "vues": "150 k vistas",
+     "date": "hace 4 años",
+     "duree": "3:58",
+     "avatar": "https://yt3.ggpht.com/P0V5-Jm1Fy52BElhuvjpUnhCWa0rUZ7s7021beosWE5WgUQlvkgl7L8Z8durFuthhGh0MxpGsw=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min para aprender"
+    ]
+   },
+   "pl": {
+    "titre": [
+     "TANIEJ",
+     [
+      {
+       "t": "ROBIĆ ZAKUPY",
+       "couleur": "#3a929a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "Rj1gB1ppLPA",
+     "titre": "Jak zrobić tanio zakupy spożywcze? 5 moich sposobów jak zaoszczędzić na zakupach spożywczych",
+     "chaine": "trenerka oszczędzania",
+     "vues": "21 tys. wyświetleń",
+     "date": "4 lata temu",
+     "duree": "19:00",
+     "avatar": "https://yt3.ggpht.com/vQQYvGJbsOqpS3yRqQanqjvCIlCCmQenh_aCCw0i1bzuiKax2XDPZjDZ4iFtKjflDkWvFOv75A=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min nauki"
+    ]
+   },
+   "sk": {
+    "titre": [
+     "UŠETRIŤ",
+     [
+      {
+       "t": "NA NÁKUPOCH",
+       "couleur": "#3a929a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "XA2-xCZez8k",
+     "titre": "DÁ SA UŠETRIŤ STOVKY EUR ZA NÁKUP KAŽDÝ MESIAC? │ FocusSK",
+     "chaine": "FocusSK",
+     "vues": "300 zhliadnutí",
+     "date": "pred 3 rokmi",
+     "duree": "2:50",
+     "avatar": "https://yt3.ggpht.com/aLFy0jWnN7DNfjNpr08x-iQqLxlu9ditnyOVi6OHjksEDGB-pgVpvSdqyZ8qb-IiZAkckljs=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min na naučenie"
+    ]
+   },
+   "hr": {
+    "titre": [
+     "UŠTEDJETI",
+     [
+      {
+       "t": "NA HRANI",
+       "couleur": "#3a929a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "08hH4u6-8Pc",
+     "titre": "KAKO UŠTEDJETI NA HRANI / KUPOVINI NAMIRNICA",
+     "chaine": "Suzana Emes",
+     "vues": "29 tis. pregleda",
+     "date": "prije 4 godine",
+     "duree": "16:40",
+     "avatar": "https://yt3.ggpht.com/LxxXA8xoTu9vk1zvr7lO-zXxP6GcwD2Z99FVrlDz2eqbXjj9pEPIN23_nhONgSGeIrHDDKS9ZQ=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min za učenje"
+    ]
+   },
+   "sv": {
+    "titre": [
+     "SÄNKA",
+     [
+      {
+       "t": "MATKOSTNADERNA",
+       "couleur": "#3a929a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "TMP8nHbuL5A",
+     "titre": "Så Här Sänker Du Dina Matkostnader | 15 Budgettips",
+     "chaine": "Ellie Sandin",
+     "vues": "8,5 tn visningar",
+     "date": "för 3 år sedan",
+     "duree": "24:38",
+     "avatar": "https://yt3.ggpht.com/jWTg0Kg39tFQp7JFDLaFafyErhqPawXBx252-qK3HvT-Ofu9NlXOqXvvoXqe79uRvNUXa8Le=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min att lära sig"
+    ]
+   },
+   "lv": {
+    "titre": [
+     "PLĀNOT",
+     [
+      {
+       "t": "MALTĪTES",
+       "couleur": "#3a929a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "QdCFjYDdyDI",
+     "titre": "Kontrolē budžetu, plānojot maltītes | SEB instagudrs",
+     "chaine": "SEB Latvija",
+     "vues": "218 skatījumu",
+     "date": "pirms 6 gadiem",
+     "duree": "10:43",
+     "avatar": "https://yt3.ggpht.com/aGIhcwP94LppnjwBLP9-96X4AH43D9pA1z_A030hHFb4V93lzzM4j0nwOSt_tsc6_IyuQhx9=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min, lai iemācītos"
+    ]
+   },
+   "bg": {
+    "titre": [
+     "ХАРЧИ",
+     [
+      {
+       "t": "ПО-МАЛКО",
+       "couleur": "#3a929a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "goGrCyrF4oA",
+     "titre": "Как да пестим пари? | Лайфстайл и практични съвети | Минимализъм, хранене и пазаруване",
+     "chaine": "Nellie Bee",
+     "vues": "2,9 хил. показвания",
+     "date": "преди 6 години",
+     "duree": "14:26",
+     "avatar": "https://yt3.ggpht.com/eEK-dDP3TS563hYZ0uZwHs7VvwcpJsjHrkUM4zLOWU2_QmrLdnCTL-lMd7mH1LvEBdWgphqS=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 мин за учене"
+    ]
+   },
+   "fi": {
+    "titre": [
+     "SÄÄSTÄ",
+     [
+      {
+       "t": "RUOKAKULUISSA",
+       "couleur": "#3a929a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "oLA_a_O7i6M",
+     "titre": "KUINKA SÄÄSTÄÄ RAHAA RUOKAKULUISSA? (VINKKEJÄ)",
+     "chaine": "IKILOMALLA",
+     "vues": "37 t. katselukertaa",
+     "date": "2 vuotta sitten",
+     "duree": "40:25",
+     "avatar": "https://yt3.ggpht.com/B1QnG2oJUdOeW6dtvYr591J1UMLphTrfVH3cZ6DauvRh2dxWXjStLlWnFOxO_DDPXtmaZ9u-EA=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min opetteluun"
+    ]
+   },
+   "lt": {
+    "titre": [
+     "SUSIPLANUOK",
+     [
+      {
+       "t": "BIUDŽETĄ",
+       "couleur": "#3a929a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "MGPpf4VmONs",
+     "titre": "KAIP TAUPYTI PINIGUS: efektyviausias biudžetavimo planas",
+     "chaine": "Apie finansus",
+     "vues": "1,5 tūkst. peržiūrų",
+     "date": "prieš 3 metus",
+     "duree": "14:50",
+     "avatar": "https://yt3.ggpht.com/XccUNgMb7-TptQdTPqe7FP7n3SlCLeYcZ1F3oGlL-pmcw6jraDGnx67I2b1Q8ns2PtzIKZ13cA=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min mokytis"
+    ]
+   }
+  },
+  {
+   "type": "etape",
+   "fr": {
+    "titre": [
+     "INVESTIR",
+     [
+      {
+       "t": "DANS UN ETF",
+       "couleur": "#2f6db5"
+      }
+     ]
+    ],
+    "video": {
+     "id": "dXqBuAcHQbU",
+     "titre": "Tout comprendre sur les ETF en 5 minutes",
+     "chaine": "Matthieu Louvet - S'investir",
+     "vues": "229 k vues",
+     "date": "il y a 1 an",
+     "duree": "5:54",
+     "avatar": "https://yt3.ggpht.com/F1hFe5VWFyd-4zegI31SBX-ajrIUTA5w1qvyBVCC6j_HpqFNiAfBhyUCwiuMNxHqR1beLxnSh24=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 heure pour apprendre"
+    ]
+   },
+   "en": {
+    "titre": [
+     "INVEST",
+     [
+      {
+       "t": "IN AN ETF",
+       "couleur": "#2f6db5"
+      }
+     ]
+    ],
+    "video": {
+     "id": "Tv4pkivGvdU",
+     "titre": "Investing Basics: ETFs",
+     "chaine": "Charles Schwab",
+     "vues": "193K views",
+     "date": "3 years ago",
+     "duree": "4:09",
+     "avatar": "https://yt3.ggpht.com/7OpJ1l2L-4eawYOubX9hyNtHD_R2G1DejJqkR4ERdLKOQChy9P6xvxSXRlpRIwUA0lkhvuA=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 hour to learn"
+    ]
+   },
+   "de": {
+    "titre": [
+     "IN ETFS",
+     [
+      {
+       "t": "INVESTIEREN",
+       "couleur": "#2f6db5"
+      }
+     ]
+    ],
+    "video": {
+     "id": "YVB2TV0ziIE",
+     "titre": "ETF einfach erklärt (explainity® Erklärvideo)",
+     "chaine": "explainity ® Erklärvideos",
+     "vues": "323.683 Aufrufe",
+     "date": "vor 4 Jahren",
+     "duree": "3:49",
+     "avatar": "https://yt3.ggpht.com/yzS4NHuaTy7dp1rNK9986gONvqufx-vGa5fLNjTWbNrm04Ug6V2Nte0xJtcx7EbfJu1AMGs-=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 Stunde zum Lernen"
+    ]
+   },
+   "it": {
+    "titre": [
+     "INVESTIRE",
+     [
+      {
+       "t": "IN UN ETF",
+       "couleur": "#2f6db5"
+      }
+     ]
+    ],
+    "video": {
+     "id": "1vCPdh3cAKo",
+     "titre": "Che cos'è un ETF? Spiegato semplice | justETF Italia",
+     "chaine": "justETF Italia",
+     "vues": "21K visualizzazioni",
+     "date": "2 anni fa",
+     "duree": "8:48",
+     "avatar": "https://yt3.ggpht.com/gA2V5wzstxqGPPJ1qGXh7qcQ1UOn-zRZkyuUK9f_rHNA8qNVpqOBHphYNS152LdQwpn-a6u9Qxg=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 ora per imparare"
+    ]
+   },
+   "pt-BR": {
+    "titre": [
+     "INVESTIR",
+     [
+      {
+       "t": "EM ETF",
+       "couleur": "#2f6db5"
+      }
+     ]
+    ],
+    "video": {
+     "id": "lTNqcU9yEE0",
+     "titre": "ETF: O QUE SÃO E COMO INVESTIR? | PARA INICIANTES",
+     "chaine": "Geração Dividendos",
+     "vues": "190 mil visualizações",
+     "date": "há 2 anos",
+     "duree": "21:25",
+     "avatar": "https://yt3.ggpht.com/eNWw85hO81WwVICc_Ic9VV8M_L_0prQKjUDNgCLD_itdUETTr72mhYR22Q-HHoty8gbLhpBwRQ=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 hora para aprender"
+    ]
+   },
+   "tr": {
+    "titre": [
+     "ETF'YE",
+     [
+      {
+       "t": "YATIRIM YAP",
+       "couleur": "#2f6db5"
+      }
+     ]
+    ],
+    "video": {
+     "id": "3mbsJVcjfrU",
+     "titre": "ETF \"Borsa Yatırım Fonu\" Nedir? : Geleneksel Fonlardan Neden Farklı? Avantajları ve İşleyişin Sırrı!",
+     "chaine": "Fulya Çalar | Richfluencer",
+     "vues": "10 B görüntüleme",
+     "date": "1 yıl önce",
+     "duree": "13:48",
+     "avatar": "https://yt3.ggpht.com/7d6p6qJluM70s-_zEf4qI49oAFeZlFtSVGbd-DoXx592TNQ9WyEhbzrEF7n2FJ-hAc4CNNdN36M=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 saatte öğrenilir"
+    ]
+   },
+   "ro": {
+    "titre": [
+     "SĂ INVESTEȘTI",
+     [
+      {
+       "t": "ÎN ETF-URI",
+       "couleur": "#2f6db5"
+      }
+     ]
+    ],
+    "video": {
+     "id": "Q0cQXsYED-M",
+     "titre": "De la incepator la EXPERT în ETF-uri! Tot ce trebuie sa stii!",
+     "chaine": "Florin Rata",
+     "vues": "11 K vizionări",
+     "date": "acum 3 ani",
+     "duree": "5:42",
+     "avatar": "https://yt3.ggpht.com/DtQOxm80o71MbVez5m_7ETxjlexAkr_ffJoFap3ToNIavCjaASSvwoKkVbi8e5z99N7dOnV4FKA=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 oră de învățat"
+    ]
+   },
+   "cs": {
+    "titre": [
+     "INVESTOVAT",
+     [
+      {
+       "t": "DO ETF",
+       "couleur": "#2f6db5"
+      }
+     ]
+    ],
+    "video": {
+     "id": "cvl1xY1TNLs",
+     "titre": "Vše co potřebujete vědět o ETF (v 17 minutách)",
+     "chaine": "Lukáš Investor",
+     "vues": "48 tis. zhlédnutí",
+     "date": "před 2 lety",
+     "duree": "17:04",
+     "avatar": "https://yt3.ggpht.com/xZdovHq2apM_t4REwyEeIrv3ogX4LHOc7ow598nY7CLsipu1AGkeOMLkM6dQkLcYokcyewIJceQ=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 hodina na naučení"
+    ]
+   },
+   "hu": {
+    "titre": [
+     "FEKTESS BE",
+     [
+      {
+       "t": "ETF-BE",
+       "couleur": "#2f6db5"
+      }
+     ]
+    ],
+    "video": {
+     "id": "VvB0hNMx040",
+     "titre": "ETF Befektetés Kezdőknek - Minden Amit Tudnod Kell 15 Percben",
+     "chaine": "Erdős Ármin - Okos Pénzügy",
+     "vues": "61 E megtekintés",
+     "date": "2 évvel ezelőtt",
+     "duree": "15:05",
+     "avatar": "https://yt3.ggpht.com/6Yp73QsRt8vtsEKvEv-cZmtxA6Ih_kNN1WfhHFQEgoVSS_4YY-5Hde7fc8HzFXsEharmJGok=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 óra a tanuláshoz"
+    ]
+   },
+   "el": {
+    "titre": [
+     "ΕΠΕΝΔΥΣΕ",
+     [
+      {
+       "t": "ΣΕ ETF",
+       "couleur": "#2f6db5"
+      }
+     ]
+    ],
+    "video": {
+     "id": "Iv231LRI-Co",
+     "titre": "Επενδύσεις σε ETFs για αρχάριους",
+     "chaine": "ClarifyEconomics",
+     "vues": "5,3 χιλ. προβολές",
+     "date": "πριν από 5 έτη",
+     "duree": "9:39",
+     "avatar": "https://yt3.ggpht.com/KOahwQVGb8mSrizdE5KXFqufCJzFWtMPXXUccZZj3dI81eKri6xvAn6T9VckH1DHvv0BV9Rcvw=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 ώρα για να μάθεις"
+    ]
+   },
+   "sr": {
+    "titre": [
+     "ULAGATI",
+     [
+      {
+       "t": "U ETF",
+       "couleur": "#2f6db5"
+      }
+     ]
+    ],
+    "video": {
+     "id": "-_7egdlbRQk",
+     "titre": "ETF Škola 1. Šta je to ETF?",
+     "chaine": "Ja-Investitor",
+     "vues": "753 pregleda",
+     "date": "pre 9 meseci",
+     "duree": "4:09",
+     "avatar": "https://yt3.ggpht.com/Izg0UUTdPUmSD7qBX071ERDQOeM_XwhHDsScTBQAWsDN5VEjxOpFU5WkQ0ZRjHSqHhBBX7wyWg=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 sat za učenje"
+    ]
+   },
+   "es": {
+    "titre": [
+     "INVERTIR",
+     [
+      {
+       "t": "EN UN ETF",
+       "couleur": "#2f6db5"
+      }
+     ]
+    ],
+    "video": {
+     "id": "jH_4To-d9nw",
+     "titre": "Paso a Paso Para Invertir en un ETF Si No Sabes Por Donde Comenzar (Así Comienzas Hoy)",
+     "chaine": "OLTER",
+     "vues": "210 K visualizaciones",
+     "date": "hace 1 año",
+     "duree": "19:07",
+     "avatar": "https://yt3.ggpht.com/rzjQgrpJyeSKM_AtajSJWlO0Lnbre92NM2iYQLzuPty9t7fAOFEtRR74YHp7W0NbUkMEEF24abk=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 hora para aprender"
+    ]
+   },
+   "es-419": {
+    "titre": [
+     "INVERTIR",
+     [
+      {
+       "t": "EN UN ETF",
+       "couleur": "#2f6db5"
+      }
+     ]
+    ],
+    "video": {
+     "id": "vaBMf7p6HWI",
+     "titre": "¿Qué es un ETF? La mejor forma de Invertir",
+     "chaine": "Juan David V - Aprende a invertir",
+     "vues": "276 k vistas",
+     "date": "hace 3 años",
+     "duree": "5:48",
+     "avatar": "https://yt3.ggpht.com/R7_4aYqWstzA7eIZIKFAj_gVUnw6q18Iigt8L-LMsNoiABe5h3arMqTc1b882h7ygdwLcXgs7g=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 hora para aprender"
+    ]
+   },
+   "pl": {
+    "titre": [
+     "INWESTOWAĆ",
+     [
+      {
+       "t": "W ETF",
+       "couleur": "#2f6db5"
+      }
+     ]
+    ],
+    "video": {
+     "id": "eE50SPySNPI",
+     "titre": "ETF dla Początkujących - Wszystko Co Musisz Wiedzieć! Poradnik ETF.",
+     "chaine": "Kacper Snela",
+     "vues": "31 tys. wyświetleń",
+     "date": "1 rok temu",
+     "duree": "17:36",
+     "avatar": "https://yt3.ggpht.com/2j6eazYpd7SFraeN7VOjaIuknDmfR2wKR066kVpkYtie6Fso8AGHZevavdJyrpYXzmiBsItMGQ=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 godzina nauki"
+    ]
+   },
+   "sk": {
+    "titre": [
+     "INVESTOVAŤ",
+     [
+      {
+       "t": "DO ETF",
+       "couleur": "#2f6db5"
+      }
+     ]
+    ],
+    "video": {
+     "id": "7v4MnBPkrKM",
+     "titre": "Investovanie do ETF pre začiatočníkov – všetko, čo potrebuješ vedieť (2026)",
+     "chaine": "Uspesnynaburze",
+     "vues": "6,1 tis. zhliadnutí",
+     "date": "pred 1 rokom",
+     "duree": "8:08",
+     "avatar": "https://yt3.ggpht.com/y-3iUt_kmJ45UTnKpTralQPwE94vSpaRXsiUJecjhUCN8zaI6sS9o6XiZc2PYhOpcwa4Ykah=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 hodina na naučenie"
+    ]
+   },
+   "hr": {
+    "titre": [
+     "ULAGATI",
+     [
+      {
+       "t": "U ETF",
+       "couleur": "#2f6db5"
+      }
+     ]
+    ],
+    "video": {
+     "id": "cGYFq0w_wss",
+     "titre": "POČNI INVESTIRATI U ETF-ove (nije komplicirano!)",
+     "chaine": "O novcu",
+     "vues": "22 tis. pregleda",
+     "date": "prije 2 godine",
+     "duree": "7:51",
+     "avatar": "https://yt3.ggpht.com/6gxTkCoxK843BB7ATSeosCuWt0T5PRcRhNOjdbMqcavhgDuiuBx4lP-P7BOI9Jy3iXDoyHLK_A=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 sat za učenje"
+    ]
+   },
+   "sv": {
+    "titre": [
+     "INVESTERA",
+     [
+      {
+       "t": "I ETF:ER",
+       "couleur": "#2f6db5"
+      }
+     ]
+    ],
+    "video": {
+     "id": "WFRmMqlo5UE",
+     "titre": "Lär dig investera i ETF:er (börshandlade fonder)",
+     "chaine": "Avanza",
+     "vues": "15 tn visningar",
+     "date": "för 3 år sedan",
+     "duree": "8:18",
+     "avatar": "https://yt3.ggpht.com/O3GZidjOQeNMpXPYCEl_pX8-l_46fEoT4y0Zji4OxL_Bd_yWm62RG0VKySAQ9cOFETYmAYY1mQ=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 timme att lära sig"
+    ]
+   },
+   "lv": {
+    "titre": [
+     "IEGULDĪT",
+     [
+      {
+       "t": "ETF FONDOS",
+       "couleur": "#2f6db5"
+      }
+     ]
+    ],
+    "video": {
+     "id": "8Ea2WBZ3ge8",
+     "titre": "Stratēģija iesācējiem investīcijām ETF fondos.",
+     "chaine": "Kapitāla Kods",
+     "vues": "691 skatījums",
+     "date": "pirms 3 gadiem",
+     "duree": "17:41",
+     "avatar": "https://yt3.ggpht.com/cMX-LIy4Eb-9lup1gXH6n9hqTJvrCSufyHZu5ZSjuQ0wMkkj9wgdcUE5Z7bYpDxeClbusUCP2Q=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 stunda, lai iemācītos"
+    ]
+   },
+   "bg": {
+    "titre": [
+     "ИНВЕСТИРАЙ",
+     [
+      {
+       "t": "В ETF",
+       "couleur": "#2f6db5"
+      }
+     ]
+    ],
+    "video": {
+     "id": "Eywz-T8vkxw",
+     "titre": "Какво е ETF и Как да Инвестираме",
+     "chaine": "Angelov Dimitar",
+     "vues": "25 хил. показвания",
+     "date": "преди 5 години",
+     "duree": "22:49",
+     "avatar": "https://yt3.ggpht.com/EDOQ6zGA4STsNTisa-e-zS33mZUvbA66x8aFnj54Dl4no8Mq-ftDHagvGaGzLbJb7XQ0ag_HSA=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 час за учене"
+    ]
+   },
+   "fi": {
+    "titre": [
+     "SIJOITA",
+     [
+      {
+       "t": "ETF-RAHASTOON",
+       "couleur": "#2f6db5"
+      }
+     ]
+    ],
+    "video": {
+     "id": "zDozHj_Xtoc",
+     "titre": "Mikä On ETF-Rahasto? [Näin sijoitat niihin ILMAISEKSI]",
+     "chaine": "Mihin Sitä Säästäis?",
+     "vues": "16 t. katselukertaa",
+     "date": "3 vuotta sitten",
+     "duree": "12:00",
+     "avatar": "https://yt3.ggpht.com/CLHLmyNXujsUOSRCISy49vGBKlZ7R2M0fMOEbP_jbcuaszw3m6hwwXvysol8aEsKogKqyCHr-eM=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 tunti opetteluun"
+    ]
+   },
+   "lt": {
+    "titre": [
+     "INVESTUOK",
+     [
+      {
+       "t": "Į ETF",
+       "couleur": "#2f6db5"
+      }
+     ]
+    ],
+    "video": {
+     "id": "IdvV-TW45p8",
+     "titre": "Investavimo Pradžiamokslis | Nuo Nulio Iki Pirmo ETF",
+     "chaine": "Auksė Investuoja",
+     "vues": "1,3 tūkst. peržiūrų",
+     "date": "prieš 2 mėnesius",
+     "duree": "12:34",
+     "avatar": "https://yt3.ggpht.com/rqYXn5CWSGIX7DGpLnKH9tt7W8g4X_jZLge1dG_tQe_dX0CRWyhozs_CO11KFkaaLcBsPkjNEg=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 valanda mokytis"
+    ]
+   }
+  },
+  {
+   "type": "etape",
+   "fr": {
+    "titre": [
+     "RÉDUIRE",
+     [
+      {
+       "t": "SA FACTURE",
+       "couleur": "#8a5cc2"
+      }
+     ]
+    ],
+    "video": {
+     "id": "qKOkxEcDoVc",
+     "titre": "Comment réduire ses factures d'électricité ? 🤔💡",
+     "chaine": "Le Monde De Jamy - France Télévisions",
+     "vues": "16 k vues",
+     "date": "il y a 3 ans",
+     "duree": "6:51",
+     "avatar": "https://yt3.ggpht.com/xnS1GlkSxjq4gSCszvOZs2JXukVrLQ_PvJS1D8qD-kGlQWAmRd2FclWf9Os0lBx6U8JsMqWoVg=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min pour apprendre"
+    ]
+   },
+   "en": {
+    "titre": [
+     "CUT YOUR",
+     [
+      {
+       "t": "ELECTRIC BILL",
+       "couleur": "#8a5cc2"
+      }
+     ]
+    ],
+    "video": {
+     "id": "IEB8nj5Wu-Y",
+     "titre": "Cut Your Electricity Bill In HALF! (12 Savings Hacks)",
+     "chaine": "Lunch Money",
+     "vues": "43K views",
+     "date": "1 year ago",
+     "duree": "15:01",
+     "avatar": "https://yt3.ggpht.com/lw5vdcHkL5Sq8GqGBsihpamlv9CuFP-2nhj_RPdbZoi-EKjOFYPegiEGfZ4gYAlyShXY9YgVQw=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min to learn"
+    ]
+   },
+   "de": {
+    "titre": [
+     "STROMKOSTEN",
+     [
+      {
+       "t": "SENKEN",
+       "couleur": "#8a5cc2"
+      }
+     ]
+    ],
+    "video": {
+     "id": "GmeymL6kKeo",
+     "titre": "STROM sparen: EINFACHE TIPPS für dein Zuhause 💡🤓 #AktivFürsKlima",
+     "chaine": "Energie Verbraucherzentrale NRW",
+     "vues": "81.147 Aufrufe",
+     "date": "vor 6 Jahren",
+     "duree": "2:53",
+     "avatar": "https://yt3.ggpht.com/sHRF6MLsWf24QqL3vJ_ec3hfgaqWoVbSpJCrPZaKoxNCkZLfT9zRnasvmfvfOZ6-k5E4dmg46Mg=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 Min. zum Lernen"
+    ]
+   },
+   "it": {
+    "titre": [
+     "TAGLIARE",
+     [
+      {
+       "t": "LA BOLLETTA",
+       "couleur": "#8a5cc2"
+      }
+     ]
+    ],
+    "video": {
+     "id": "v2ZSGMlhXxs",
+     "titre": "Come risparmiare sulla bolletta? Ecco 14 consigli",
+     "chaine": "LifeGate",
+     "vues": "61K visualizzazioni",
+     "date": "4 anni fa",
+     "duree": "2:48",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_kUzdN7B71xxiEoEki3foJZgIGe7GKVS27vTsMq2LljwTc=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min per imparare"
+    ]
+   },
+   "pt-BR": {
+    "titre": [
+     "REDUZIR",
+     [
+      {
+       "t": "A CONTA DE LUZ",
+       "couleur": "#8a5cc2"
+      }
+     ]
+    ],
+    "video": {
+     "id": "-Em9L669hv8",
+     "titre": "CONTA DE LUZ: 7 DICAS PARA ECONOMIZAR!!",
+     "chaine": "Luciana Fiaux | dominesuasfinancas",
+     "vues": "86 mil visualizações",
+     "date": "há 7 anos",
+     "duree": "4:08",
+     "avatar": "https://yt3.ggpht.com/yBj-IbTXeGgHP7SQM2COnp4dou4LhSx5hVEc-JMYe682DKtNGgUkEtHWCXhczd4GBc2T9UMf=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min para aprender"
+    ]
+   },
+   "tr": {
+    "titre": [
+     "ELEKTRİK FATURANI",
+     [
+      {
+       "t": "DÜŞÜR",
+       "couleur": "#8a5cc2"
+      }
+     ]
+    ],
+    "video": {
+     "id": "yNd4Jhsza-g",
+     "titre": "Elektrik Faturası Nasıl Düşürülür? 3 Zamanlı Tarife Nedir?",
+     "chaine": "Elektrik Mühendisinden Notlar",
+     "vues": "42 B görüntüleme",
+     "date": "5 yıl önce",
+     "duree": "8:56",
+     "avatar": "https://yt3.ggpht.com/4BjB15nP75anNgiiy9T7L_RmF6F1brQQou4JjiziHR3lBqfI2ihNdwMU0A1avptjTpxNW-dasw=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 dakikada öğrenilir"
+    ]
+   },
+   "ro": {
+    "titre": [
+     "SĂ REDUCI",
+     [
+      {
+       "t": "FACTURA LA CURENT",
+       "couleur": "#8a5cc2"
+      }
+     ]
+    ],
+    "video": {
+     "id": "zDdnG7CHMLw",
+     "titre": "10 sfaturi pentru a reduce consumul de energie electrica",
+     "chaine": "DIY SPOT",
+     "vues": "1 K vizionări",
+     "date": "acum 3 ani",
+     "duree": "12:43",
+     "avatar": "https://yt3.ggpht.com/1F_AZd59sY7SiarFDAnVoNNfbFVmvUcHzV5Dyt0PsVDLPYxZ7vMVJaKedBRanHl7gQYbAF6WHw=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min de învățat"
+    ]
+   },
+   "cs": {
+    "titre": [
+     "UŠETŘIT",
+     [
+      {
+       "t": "ZA ENERGIE",
+       "couleur": "#8a5cc2"
+      }
+     ]
+    ],
+    "video": {
+     "id": "qtEBDEtrvM4",
+     "titre": "Otázky a odpovědi: Jak ušetřit na účtech za energie?",
+     "chaine": "Časopis dTest",
+     "vues": "6,6 tis. zhlédnutí",
+     "date": "před 7 lety",
+     "duree": "3:06",
+     "avatar": "https://yt3.ggpht.com/jW7_UQwSenDYLu8hQj1PXUyMyZxTXujwEiiOm0kwXvGpzxu6YaQN3VjvfWWl85eYfeMuy4RMuA=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min na naučení"
+    ]
+   },
+   "hu": {
+    "titre": [
+     "CSÖKKENTSD",
+     [
+      {
+       "t": "A REZSIT",
+       "couleur": "#8a5cc2"
+      }
+     ]
+    ],
+    "video": {
+     "id": "5GWUmz3WrNo",
+     "titre": "Így spórolj a konyhában I Rezsicsökkentés tippek",
+     "chaine": "SMARTA",
+     "vues": "6,7 E megtekintés",
+     "date": "6 évvel ezelőtt",
+     "duree": "9:40",
+     "avatar": "https://yt3.ggpht.com/ivrEeov8cJYmDJPAqs3UPnxiH1SuoQ5lSk4BK4SzeShrfT5flGse700NnMzC8_VzT3s5uk3e=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 perc a tanuláshoz"
+    ]
+   },
+   "el": {
+    "titre": [
+     "ΜΕΙΩΣΕ",
+     [
+      {
+       "t": "ΤΟ ΡΕΥΜΑ",
+       "couleur": "#8a5cc2"
+      }
+     ]
+    ],
+    "video": {
+     "id": "udv2L8SZGKw",
+     "titre": "Πώς να μειώσετε τον λογαριασμό του ρεύματος / 10 λύσεις δοκιμάστε το!!!",
+     "chaine": "mamis lab",
+     "vues": "3,3 χιλ. προβολές",
+     "date": "πριν από 7 έτη",
+     "duree": "11:14",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_n-CbR-ZLJUV6aLgPJ_ySHrJ3Omq8OAQCdTmqMV5m2z4ic=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 λεπτά για να μάθεις"
+    ]
+   },
+   "sr": {
+    "titre": [
+     "SMANJITI",
+     [
+      {
+       "t": "RAČUN ZA STRUJU",
+       "couleur": "#8a5cc2"
+      }
+     ]
+    ],
+    "video": {
+     "id": "L5arcesZS7w",
+     "titre": "5 uređaja koji ti TAJNO dižu račun za struju",
+     "chaine": "Madrr Tech",
+     "vues": "598 pregleda",
+     "date": "pre 6 meseci",
+     "duree": "5:43",
+     "avatar": "https://yt3.ggpht.com/nv2hB58C1l_nTzWq8Pr2QqYG17oL4yr8WWAkUdg3s3CyOuAk-MRv_26NUzdaNsdvLrFP-GyEqIw=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min za učenje"
+    ]
+   },
+   "es": {
+    "titre": [
+     "BAJAR",
+     [
+      {
+       "t": "LA FACTURA DE LUZ",
+       "couleur": "#8a5cc2"
+      }
+     ]
+    ],
+    "video": {
+     "id": "WH-VnRDcoYE",
+     "titre": "Como puedo bajar mi factura de la luz",
+     "chaine": "Todos Eléctricos",
+     "vues": "8,4 K visualizaciones",
+     "date": "hace 8 meses",
+     "duree": "8:48",
+     "avatar": "https://yt3.ggpht.com/ofPay0Gz6ECvFs2hRASwZBPo9Sl6cZ3Di4oLaPyGNRvNbcFRw5DwPS1Gl9adTDdIGTk2xfLQeg=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min para aprender"
+    ]
+   },
+   "es-419": {
+    "titre": [
+     "PAGAR MENOS",
+     [
+      {
+       "t": "DE LUZ",
+       "couleur": "#8a5cc2"
+      }
+     ]
+    ],
+    "video": {
+     "id": "sNkJZ9tcm6k",
+     "titre": "¿Cómo ahorrar en el recibo de CFE? Tips fáciles para pagar menos luz",
+     "chaine": "Paso a paso",
+     "vues": "2.8 k vistas",
+     "date": "hace 1 año",
+     "duree": "5:14",
+     "avatar": "https://yt3.ggpht.com/Oc5Dp0G8syo2-72nJ1eCrDpH9CeMBCInToc87SCxR8q_u9UdMR4cS52_reKOaWUrBBKJAhGk79U=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min para aprender"
+    ]
+   },
+   "pl": {
+    "titre": [
+     "OBNIŻYĆ",
+     [
+      {
+       "t": "RACHUNEK ZA PRĄD",
+       "couleur": "#8a5cc2"
+      }
+     ]
+    ],
+    "video": {
+     "id": "n0G8hHSkMr8",
+     "titre": "Jak zmniejszyć rachunki za prąd. Wybór taryfy.",
+     "chaine": "Vteka",
+     "vues": "2,1 tys. wyświetleń",
+     "date": "7 miesięcy temu",
+     "duree": "8:09",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_kvw0zZfa6F852iSQbom8KDswdocKbd9eRmQSFromzFbVw=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min nauki"
+    ]
+   },
+   "sk": {
+    "titre": [
+     "ZNÍŽIŤ",
+     [
+      {
+       "t": "ÚČET ZA ELEKTRINU",
+       "couleur": "#8a5cc2"
+      }
+     ]
+    ],
+    "video": {
+     "id": "gF4si6pZPLQ",
+     "titre": "Ako si každý mesiac znížiť účet za elektrinu bez toho, aby ste porušili zákon",
+     "chaine": "INVENTOR 1978",
+     "vues": "3 tis. zhliadnutí",
+     "date": "pred 3 rokmi",
+     "duree": "5:53",
+     "avatar": "https://yt3.ggpht.com/ClHT9vTpB_wm_ICnflroHGQ-1mZforVd_16758AOFOo9iaBVsjs_s3UYslHhDVZrnLwwgeto=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min na naučenie"
+    ]
+   },
+   "hr": {
+    "titre": [
+     "SMANJITI",
+     [
+      {
+       "t": "RAČUN ZA STRUJU",
+       "couleur": "#8a5cc2"
+      }
+     ]
+    ],
+    "video": {
+     "id": "3yjBJuFyW8A",
+     "titre": "Kako smanjiti račune za struju? (powered by Telemach) | FIRE Podcast za siromašne #76",
+     "chaine": "Tetka & Škrti Otočanin",
+     "vues": "21 tis. pregleda",
+     "date": "prije 4 mjeseca",
+     "duree": "34:56",
+     "avatar": "https://yt3.ggpht.com/9b_hKhUtt44xaWMS-AR4BUXOMH5w9h8cLL-C7yaHz51i6PA_VbsfZnKBLDaTm2hzT8MjZeHwww=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min za učenje"
+    ]
+   },
+   "sv": {
+    "titre": [
+     "SÄNKA",
+     [
+      {
+       "t": "ELRÄKNINGEN",
+       "couleur": "#8a5cc2"
+      }
+     ]
+    ],
+    "video": {
+     "id": "K4V1F5Nfy7E",
+     "titre": "Tips för att minska din elförbrukning",
+     "chaine": "M3 – Sveriges prylsajt",
+     "vues": "717 visningar",
+     "date": "för 4 år sedan",
+     "duree": "6:41",
+     "avatar": "https://yt3.ggpht.com/ghqVn-GSap2FZWylVu7nylFqg80ezaavsM2yK7RlATdeSHwlHLcC2Y2U2KQ5ER8snP6u0gIYrQ=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min att lära sig"
+    ]
+   },
+   "lv": {
+    "titre": [
+     "SAMAZINĀT",
+     [
+      {
+       "t": "ELEKTRĪBAS RĒĶINU",
+       "couleur": "#8a5cc2"
+      }
+     ]
+    ],
+    "video": {
+     "id": "sPxhM232K68",
+     "titre": "Kā samazināt elektrības rēķinu",
+     "chaine": "Tet",
+     "vues": "5,7 tūkst. skatījumu",
+     "date": "pirms 6 mēnešiem",
+     "duree": "1:08",
+     "avatar": "https://yt3.ggpht.com/dJDxtPzEDHLI0v-yk99Z9VwHg0xMEatppP04DPRVteXPQkmhCdWfheYk1-1RQiIp9OB-D6Iy=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min, lai iemācītos"
+    ]
+   },
+   "bg": {
+    "titre": [
+     "ПЕСТИ",
+     [
+      {
+       "t": "ТОК",
+       "couleur": "#8a5cc2"
+      }
+     ]
+    ],
+    "video": {
+     "id": "9J0R_9FbC0U",
+     "titre": "Можем ли да пестим повече енергия от осветление?",
+     "chaine": "Асоциация Активни Потребители",
+     "vues": "179 показвания",
+     "date": "преди 5 години",
+     "duree": "1:08",
+     "avatar": "https://yt3.ggpht.com/oiHAo6d49_CfNv3ZRZiboGyiSneI0juMLRfLctMXpM-CYnupBdU1_VY3kRc8GA_vsD3uSJ6xAA=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 мин за учене"
+    ]
+   },
+   "fi": {
+    "titre": [
+     "PIENENNÄ",
+     [
+      {
+       "t": "SÄHKÖLASKUA",
+       "couleur": "#8a5cc2"
+      }
+     ]
+    ],
+    "video": {
+     "id": "AU4zewepyHY",
+     "titre": "Kuinka voit säästää sähköä ja pienentää sähkölaskua kotona?",
+     "chaine": "Sivutuloja ja sijoituksia",
+     "vues": "1,5 t. katselukertaa",
+     "date": "4 vuotta sitten",
+     "duree": "7:21",
+     "avatar": "https://yt3.ggpht.com/wdV530Sk-AbK3icGfPjnvZMxsP-vT6pYJEu9cAy0O1HmMu2ITMZaA5CiwDQtqwVX2GqxmTPhD64=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min opetteluun"
+    ]
+   },
+   "lt": {
+    "titre": [
+     "MOKĖK MAŽIAU",
+     [
+      {
+       "t": "UŽ ELEKTRĄ",
+       "couleur": "#8a5cc2"
+      }
+     ]
+    ],
+    "video": {
+     "id": "jHJbbY_W3pw",
+     "titre": "⚡ GRĮŽAU Į VISUOMENINĮ TIEKIMĄ ir moku ~30% mažiau už elektrą! taip galite ir jūs?",
+     "chaine": "Zydrunas",
+     "vues": "1,4 tūkst. peržiūrų",
+     "date": "prieš 7 mėnesius",
+     "duree": "6:30",
+     "avatar": "https://yt3.ggpht.com/obLD9Upl4pj5bjely0NXQRSzejQpNGkwSO5qCyd2kNNYYtnl_RbZr7_PVkofwYiLL96LyDlm=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min mokytis"
+    ]
+   }
+  }
+ ]
+}

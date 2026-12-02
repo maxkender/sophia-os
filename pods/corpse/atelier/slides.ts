@@ -19,7 +19,9 @@
 //   autre de ses posts (`colle`), le titre et le sous-titre de l'appli de la
 //   variante, et le LOGO de cette appli avec son nom dessous (jamais une
 //   capture de l'appli). Le deck Sophia porte le logo de Sophia, la variante
-//   Artura celui d'Artura, à la même position.
+//   Artura celui d'Artura, à la même position. La variante Artura remplace son
+//   image par un VRAI tableau du domaine public (`oeuvre.artura`, le Met,
+//   `npm run oeuvre`), posé comme ses photos découpées (Adrien, 02/12).
 // Les coordonnées sont celles de sa slide (1080 × 1350), la sortie aussi.
 // Un texte qui ne tient pas (même réduit) arrête le rendu.
 
@@ -51,6 +53,8 @@ export type Retouche =
   | { type: "flou"; box: Box; rayon?: number; pas?: number };
 /** Une de SES images reprise d'une de ses slides (`de`, provenance dans `images` du post), posée en `a`. */
 export type Colle = { de: string; box: Box; a: [number, number]; echelle?: number };
+/** Un tableau du domaine public (images/oeuvres/<nom>.jpg, fiche dans `oeuvres` du post), recadré pour remplir `a`, penché de `angle` degrés. */
+export type Oeuvre = { de: string; a: Box; angle?: number };
 export type Bloc = {
   /** Bord gauche du titre et ligne de base de son premier titre (px). */
   x: number;
@@ -90,6 +94,8 @@ export type Slide = {
   decor?: Decor;
   /** La slide d'appli : la case du logo. Ses textes : `<langue>: { sophia: Textes, artura: Textes }`. */
   appli?: { box: Box };
+  /** La slide d'appli : l'image d'une variante (Artura : un tableau), à la place de `colle`. */
+  oeuvre?: Partial<Record<App, Oeuvre>>;
   [langue: string]: unknown;
 };
 export type Provenance = { source: string; url: string; slide: number };
@@ -103,6 +109,8 @@ export type Post = {
   notes?: string;
   /** D'où vient chaque image : ses slides (son post, sa slide). */
   images: Record<string, Provenance>;
+  /** Les tableaux de la slide d'appli : leur fiche au musée (`npm run oeuvre` la donne). */
+  oeuvres?: Record<string, { musee: string; id: string; titre: string; artiste: string; date: string; url: string }>;
   slides: Slide[];
   type_bleo?: "full_test" | "declinaison";
   parent_contenu_id?: string;
@@ -322,6 +330,26 @@ async function caseAppli(ctx: Ctx, [x, y, l, h]: Box, app: App) {
   ctx.fillText(a.nom, x + l / 2 - nw / 2, ly + lg + nomT * 1.55);
 }
 
+/** Un tableau posé comme ses photos découpées : recadré au centre pour remplir sa case, un peu penché, ombre douce. */
+async function poserOeuvre(ctx: Ctx, o: Oeuvre) {
+  const im = await image(o.de);
+  const [x, y, l, h] = o.a;
+  const k = Math.max(l / im.width, h / im.height);
+  const sl = l / k;
+  const sh = h / k;
+  ctx.save();
+  ctx.translate(x + l / 2, y + h / 2);
+  ctx.rotate(((o.angle ?? 2) * Math.PI) / 180);
+  ctx.shadowColor = "rgba(0,0,0,0.25)";
+  ctx.shadowBlur = 26;
+  ctx.shadowOffsetY = 10;
+  ctx.fillStyle = "#FFFFFF";
+  ctx.fillRect(-l / 2, -h / 2, l, h);
+  ctx.shadowColor = "transparent";
+  ctx.drawImage(im, (im.width - sl) / 2, (im.height - sh) / 2, sl, sh, -l / 2, -h / 2, l, h);
+  ctx.restore();
+}
+
 // ---------------------------------------------------------------------------
 
 export async function rendreSlide(post: Post, s: Slide, langue: string, app: App = "sophia", qualite = 92): Promise<Buffer> {
@@ -359,7 +387,12 @@ export async function rendreSlide(post: Post, s: Slide, langue: string, app: App
     ctx.fillStyle = FOND;
     ctx.fillRect(...e);
   }
-  for (const k of s.colle ?? []) {
+  const oeuvre = s.oeuvre?.[app];
+  if (oeuvre) {
+    dansLaSlide(oeuvre.a, `${ou} oeuvre`);
+    await poserOeuvre(ctx, oeuvre);
+  }
+  for (const k of oeuvre ? [] : (s.colle ?? [])) {
     dansLaSlide(k.box, `${ou} colle`);
     const im = await image(k.de);
     const e = k.echelle ?? 1;

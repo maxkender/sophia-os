@@ -29,7 +29,7 @@
   "titre": "original sound - rhythmandbluzz",
   "url": "https://www.tiktok.com/music/original-sound-7483917283731966766"
  },
- "notes": "Preuve : « fun journaling prompts to enhance your creativity » (209,7 k vues, 24,2 k enregistrements, 09/11), son format le plus propre (collages sur fond blanc cassé, sans visage ni filigrane « made by »). Remake SANS IA : ses 6 slides au pixel près (images/source/7706139216165604630), ses textes effacés et réécrits en Arimo dans les 7 langues du palier 1, à ses tailles (mesurées et superposées à ses slides : npm run rendu -- cp-001 --superposer). Retouches : couverture, la bande « Boarding Pass » et le logo de compagnie aérienne de son billet floutés, l’image de film collée dans son carnet floutée (visages possibles d’acteurs) ; slide 2, la marque de la tasse et sa ligne manuscrite « Recipe - Tesco real food » effacées à la couleur du papier ; slide 3, le nom « DIDION » de la page imprimée effacé ; slide 4 (sa 4), l’en-tête « HandOut Ande Cook » et le bandeau « from SchoolArts May/June 1996 » effacés ; slide 7 (sa 6), l’étiquette du carnet floutée. Slide d’appli en 4 (entre sa 3 et sa 4, ni couverture ni dernière) : son fond, son carnet ouvert repris de son post « vocabulary » (7706149649102408982, slide 2), un titre-prompt à elle et le LOGO de l’appli de la variante : deck Sophia « journal one thing you learned today » (des leçons courtes écrites par des profs, un quiz après chaque, dix minutes par jour) ; variante Artura « study a painting and sketch it » (un chef-d’œuvre par jour et son histoire, en quelques minutes). Sa musique (original sound - rhythmandbluzz).",
+ "notes": "Preuve : « fun journaling prompts to enhance your creativity » (209,7 k vues, 24,2 k enregistrements, 09/11), son format le plus propre (collages sur fond blanc cassé, sans visage ni filigrane « made by »). Remake SANS IA : ses 6 slides au pixel près (images/source/7706139216165604630), ses textes effacés et réécrits en Arimo dans les 7 langues du palier 1, à ses tailles (mesurées et superposées à ses slides : npm run rendu -- cp-001 --superposer). Retouches : couverture, la bande « Boarding Pass » et le logo de compagnie aérienne de son billet floutés, l’image de film collée dans son carnet floutée (visages possibles d’acteurs) ; slide 2, la marque de la tasse et sa ligne manuscrite « Recipe - Tesco real food » effacées à la couleur du papier ; slide 3, le nom « DIDION » de la page imprimée effacé ; slide 4 (sa 4), l’en-tête « HandOut Ande Cook » et le bandeau « from SchoolArts May/June 1996 » effacés ; slide 7 (sa 6), l’étiquette du carnet floutée. Slide d’appli en 4 (entre sa 3 et sa 4, ni couverture ni dernière) : son fond, son carnet ouvert repris de son post « vocabulary » (7706149649102408982, slide 2), un titre-prompt à elle et le LOGO de l’appli de la variante : deck Sophia « journal one thing you learned today » (des leçons courtes écrites par des profs, un quiz après chaque, dix minutes par jour) ; variante Artura « study a painting and sketch it » (un chef-d’œuvre par jour et son histoire, en quelques minutes). Sa musique (original sound - rhythmandbluzz). Variante Artura (Adrien, 02/12) : son carnet de la slide d'appli remplacé par un vrai tableau du domaine public, « Wheat Field with Cypresses » de Van Gogh (1889, The Met, 436535), posé comme ses photos découpées.",
  "images": {
   "images/source/7706139216165604630/1.jpg": {
    "source": "sa slide",
@@ -468,6 +468,18 @@
      "titre": "bir tabloyu incele\nve çizimini yap",
      "sous": "ben Artura uygulamasını kullanıyorum: her gün bir başyapıt ve arkasındaki hikâye, birkaç dakikada"
     }
+   },
+   "oeuvre": {
+    "artura": {
+     "de": "images/oeuvres/van-gogh-champ-de-ble.jpg",
+     "a": [
+      466,
+      64,
+      560,
+      440
+     ],
+     "angle": 2
+    }
    }
   },
   {
@@ -699,5 +711,15 @@
     "sous": "siyaset, insanlar, eğitim sistemi, meslekler, ekonomi vb."
    }
   }
- ]
+ ],
+ "oeuvres": {
+  "images/oeuvres/van-gogh-champ-de-ble.jpg": {
+   "musee": "The Met",
+   "id": "436535",
+   "titre": "Wheat Field with Cypresses",
+   "artiste": "Vincent van Gogh",
+   "date": "1889",
+   "url": "https://www.metmuseum.org/art/collection/search/436535"
+  }
+ }
 }

@@ -86,6 +86,13 @@ for (const [i, s] of post.slides.entries()) {
     const o = post.images?.[de];
     if (!o?.source || !o.url || !SON_POST.test(o.url) || !o.slide) throw new Error(`${id} slide ${i + 1} : provenance manquante (\`images\` du post : source, url de son post, slide) pour ${de}`);
   }
+  // L'image d'une variante (Artura : un tableau) : seulement sur la slide d'appli, un VRAI tableau du Met (domaine public), avec sa fiche.
+  for (const [a, o] of Object.entries(s.oeuvre ?? {})) {
+    if (i !== pApp) throw new Error(`${id} slide ${i + 1} : \`oeuvre\` est réservé à la slide d'appli`);
+    if (!o || !/^images\/oeuvres\/[a-z0-9-]+\.jpg$/.test(o.de)) throw new Error(`${id} ${a} : le tableau est dans images/oeuvres/<nom>.jpg (npm run oeuvre)`);
+    const f = post.oeuvres?.[o.de];
+    if (!f || f.musee !== "The Met" || !/^https:\/\/www\.metmuseum\.org\//.test(f.url) || !f.titre || !f.artiste) throw new Error(`${id} ${a} : fiche du tableau manquante (\`oeuvres\` du post, copiée de npm run oeuvre) pour ${o.de}`);
+  }
 }
 
 // Les textes : chaque appli n'est nommée que sur SA slide, dans SA variante.

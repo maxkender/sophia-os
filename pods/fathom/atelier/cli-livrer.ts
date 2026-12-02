@@ -50,10 +50,15 @@ const sansVideo = post.slides.flatMap((s, i) => {
   if (s.type !== "etape") return [];
   return langues.filter((l) => {
     const c = contenu<ContenuEtape>(s, l);
-    return !c.video && !(c.carte && s.app);
+    return !c.video && !(c.carte && s.app) && !(c.sansVideo && c.texte?.length && c.sous?.length);
   }).map((l) => `${i + 1} (${l})`);
 });
-if (sansVideo.length) throw new Error(`${id} : étape sans vraie vidéo ni carte d'appli : ${sansVideo.join(", ")}`);
+if (sansVideo.length) throw new Error(`${id} : étape sans vraie vidéo, sans carte d'appli et sans texte (étape sans vidéo : \`sansVideo\`, \`texte\` et \`sous\`) : ${sansVideo.join(", ")}`);
+// Au plus 2 étapes sans vidéo par post et par langue (02/12, décision d'Adrien).
+for (const l of langues) {
+  const n = post.slides.filter((s) => s.type === "etape" && contenu<ContenuEtape>(s, l).sansVideo).length;
+  if (n > 2) throw new Error(`${id} : ${n} étapes sans vidéo en ${l} (au plus 2 par post)`);
+}
 
 const decks: Record<string, { hashtags: string; slides: { position: number; jpeg_base64: string; position_sophia?: true }[] }> = {};
 for (const langue of langues) {
@@ -78,7 +83,7 @@ const textes = post.slides
     }
     const c = contenu<ContenuEtape>(s, LANGUE_SOURCE);
     const titre = c.titre.map(morceaux).join(" ");
-    return c.video ? `${titre} — ${c.video.titre} (${c.video.chaine})` : `${titre} — ${c.carte?.nom ?? ""} : ${c.carte?.texte.join(" ") ?? ""}`;
+    return c.video ? `${titre} — ${c.video.titre} (${c.video.chaine})` : c.sansVideo ? `${titre} — sans vidéo : ${(c.texte ?? []).join(" ")}` : `${titre} — ${c.carte?.nom ?? ""} : ${c.carte?.texte.join(" ") ?? ""}`;
   })
   .filter(Boolean);
 

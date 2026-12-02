@@ -9336,7 +9336,8 @@
     "id": "7704627474592827398",
     "url_tiktok": "https://www.tiktok.com/music/x-7704627474592827398"
    },
-   "statut": "nouveau"
+   "statut": "rendu_fr",
+   "notes": "cta C"
   },
   {
    "post_id": "original-114",
@@ -9443,6 +9444,32 @@
    "notes": "declinaison G2 de var-fatigue-1, cta B",
    "type_bleo": "declinaison",
    "parent_contenu_id": "60f61aa1-9da3-4ddb-96ec-24c78876e07d"
+  },
+  {
+   "post_id": "original-116",
+   "url": "",
+   "publie_le": null,
+   "vues": null,
+   "slides": 6,
+   "legende": "#sorties #date #idees",
+   "musique": {
+    "titre": "som original - strange",
+    "auteur": "strange",
+    "original": true,
+    "id": "7650637490231708437",
+    "url_tiktok": "https://www.tiktok.com/music/x-7650637490231708437"
+   },
+   "statut": "original",
+   "composition": {
+    "1": "7694778035337235744_1",
+    "2": "7712142199261154582_2",
+    "3": "7699939278847085857_4",
+    "4": "7699523873712164128_4",
+    "5": "7712142199261154582_6",
+    "6": "7710658274160430358_6"
+   },
+   "notes": "full test BLEO, cta C",
+   "type_bleo": "full_test"
   }
  ]
 }

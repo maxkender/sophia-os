@@ -1,0 +1,54 @@
+{
+  "source_id": "cs-o278",
+  "type_bleo": "full_test",
+  "titre": "how i stay focused the week before christmas when nobody else is #studytok #studymotivation #school",
+  "musique_titre": "som original",
+  "musique_url": "https://www.tiktok.com/music/som-original-7320546915438430982",
+  "inspirations": [],
+  "notes": "Full test (BLEO, jauge du 2/12 : 6 full tests sur 13, plus 3 car la boîte n'a que 4 lignes utilisables sans accroche voisine). Accroche jamais faite chez nous ; trois accroches écrites, celle-ci retenue pour son moment précis et sa promesse modeste et vraie. Angle motivation : un fait curieux qui donne envie d'ouvrir le manuel. Gestes vrais : une liste de ce qui reste, une récompense de fête, travailler tôt le matin, un fait curieux pour démarrer (slide Sophia, 4), ne pas comparer, s'arrêter à l'heure. Le label sert Sophia (20/11) : texte de base sans appli, une seule slide avec texte_sophia (« a micro-learning app like the Sophia app », culture générale, jamais de révision), sur un item de pause ou d'habitude, sur une photo sans personne. Angle de placement du label (ROUTINE §1.4, 30/11) appliqué à la slide Sophia. Images de toute la banque, son alterné.",
+  "slides": [
+    {
+      "position": 1,
+      "media_id": "f08b91af",
+      "texte_overlay": "how i stay focused the week before christmas\nwhen nobody else is",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/1.jpg"
+    },
+    {
+      "position": 2,
+      "media_id": "0e2f00b0",
+      "texte_overlay": "a short list of what's left.\nthree things, not thirty.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/2.jpg"
+    },
+    {
+      "position": 3,
+      "media_id": "5390eec8",
+      "texte_overlay": "a festive reward for each one.\nhot chocolate, a christmas movie.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/3.jpg"
+    },
+    {
+      "position": 4,
+      "media_id": "017d702b",
+      "texte_overlay": "when i can't start, one curious fact about the topic.\nthen i actually want to open the book.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/4.jpg",
+      "texte_sophia": "when i can't start, one curious fact about the topic\non a micro-learning app like the Sophia app.\nthen i actually want to open the book."
+    },
+    {
+      "position": 5,
+      "media_id": "145c5ea0",
+      "texte_overlay": "i work early, before the house wakes up.\nthe evenings are for the holidays.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/5.jpg"
+    },
+    {
+      "position": 6,
+      "media_id": "254ae31a",
+      "texte_overlay": "i don't look at what everyone else is doing.\ntheir week isn't my week.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/6.jpg"
+    },
+    {
+      "position": 7,
+      "media_id": "5bab4427",
+      "texte_overlay": "and i stop on time.\ni've earned the break.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/7.jpg"
+    }
+  ]
+}

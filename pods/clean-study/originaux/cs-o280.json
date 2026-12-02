@@ -1,0 +1,54 @@
+{
+  "source_id": "cs-o280",
+  "type_bleo": "full_test",
+  "titre": "how i learn from friends who are better than me at a subject #studytok #studytips #school",
+  "musique_titre": "white mustang instrumental lana del rey",
+  "musique_url": "https://www.tiktok.com/music/white-mustang-instrumental-lana-del-rey-7459581558995929889",
+  "inspirations": [],
+  "notes": "Full test (BLEO, jauge du 2/12 : 6 full tests sur 13, plus 3 car la boîte n'a que 4 lignes utilisables sans accroche voisine). Accroche jamais faite chez nous ; trois accroches écrites, celle-ci retenue pour son moment précis et sa promesse modeste et vraie. Rivalité avec soi-même, jamais le mépris des autres. Gestes vrais : demander leur méthode, réviser ensemble en silence, s'expliquer les exercices, leur rendre la pareille, une curiosité à partager (slide Sophia, 5), se comparer à soi. Le label sert Sophia (20/11) : texte de base sans appli, une seule slide avec texte_sophia (« a micro-learning app like the Sophia app », culture générale, jamais de révision), sur un item de pause ou d'habitude, sur une photo sans personne. Angle de placement du label (ROUTINE §1.4, 30/11) appliqué à la slide Sophia. Images de toute la banque, son alterné.",
+  "slides": [
+    {
+      "position": 1,
+      "media_id": "c290f672",
+      "texte_overlay": "how i learn from friends who are better\nthan me at a subject",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/1.jpg"
+    },
+    {
+      "position": 2,
+      "media_id": "6775c91b",
+      "texte_overlay": "i ask about their method.\nnot their answers.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/2.jpg"
+    },
+    {
+      "position": 3,
+      "media_id": "b8f07659",
+      "texte_overlay": "we study together, in silence.\ntheir focus is contagious.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/3.jpg"
+    },
+    {
+      "position": 4,
+      "media_id": "6f9d682b",
+      "texte_overlay": "i ask them to explain one exercise.\nthen i explain it back.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/4.jpg"
+    },
+    {
+      "position": 5,
+      "media_id": "0014a691",
+      "texte_overlay": "i bring something too.\na fun fact they didn't know, from my breaks.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/5.jpg",
+      "texte_sophia": "i bring something too.\na fun fact they didn't know, from my breaks\non a micro-learning app like the Sophia app."
+    },
+    {
+      "position": 6,
+      "media_id": "ad523d44",
+      "texte_overlay": "i help them where i'm stronger.\nit's a trade.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/6.jpg"
+    },
+    {
+      "position": 7,
+      "media_id": "11705e98",
+      "texte_overlay": "and i compare with my old self.\nnot with them.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/7.jpg"
+    }
+  ]
+}

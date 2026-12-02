@@ -1,0 +1,57 @@
+{
+  "source_id": "cs-o284",
+  "type_bleo": "declinaison",
+  "parent_contenu_id": "670a6846-7ed3-42ee-9176-f3621965648c",
+  "titre": "toxic reminders for when everyone's out and you have a test monday #studytok #studymotivation #exams",
+  "musique_titre": "som original",
+  "musique_url": "https://www.tiktok.com/music/som-original-7320546915438430982",
+  "inspirations": [
+    "670a6846-7ed3-42ee-9176-f3621965648c"
+  ],
+  "notes": "Déclinaison G1 de 670a6846 (notre cs-o132), ligne 9 de la boîte, 3e et dernière déclinaison de la famille. Accroche du parent mot pour mot. « Toxic » = rivalité avec soi-même. Rappels neufs, aucun du parent, de cs-o132 ni de cs-o272. Angle examens. Le label sert Sophia (20/11) : texte de base sans appli, une seule slide avec texte_sophia (« a micro-learning app like the Sophia app », culture générale, jamais de révision), sur un item de pause ou d'habitude, sur une photo sans personne. Angle de placement du label (ROUTINE §1.4, 30/11) appliqué à la slide Sophia. Images de toute la banque, son alterné.",
+  "slides": [
+    {
+      "position": 1,
+      "media_id": "a7459f1a",
+      "texte_overlay": "toxic reminders for when everyone's out\nand you have a test monday",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/1.jpg"
+    },
+    {
+      "position": 2,
+      "media_id": "6f3d6b85",
+      "texte_overlay": "fomo lasts one night.\nthe grade lasts the whole term.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/2.jpg"
+    },
+    {
+      "position": 3,
+      "media_id": "5c8ffa42",
+      "texte_overlay": "they're having fun. good for them.\nyou're having a plan. good for you.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/3.jpg"
+    },
+    {
+      "position": 4,
+      "media_id": "7be140a2",
+      "texte_overlay": "two hours tonight means a free sunday.\ndo the maths.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/4.jpg"
+    },
+    {
+      "position": 5,
+      "media_id": "c79404cc",
+      "texte_overlay": "monday you will either be calm or cramming.\ntonight decides which.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/5.jpg"
+    },
+    {
+      "position": 6,
+      "media_id": "c173191b",
+      "texte_overlay": "want an edge? go beyond the syllabus.\nthat's what teachers remember.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/6.jpg",
+      "texte_sophia": "want an edge? go beyond the syllabus\nwith courses by university professors\non a micro-learning app like the Sophia app."
+    },
+    {
+      "position": 7,
+      "media_id": "98b85350",
+      "texte_overlay": "next weekend you go out.\nand you'll enjoy it more.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/7.jpg"
+    }
+  ]
+}

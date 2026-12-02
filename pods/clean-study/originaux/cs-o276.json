@@ -1,0 +1,54 @@
+{
+  "source_id": "cs-o276",
+  "type_bleo": "full_test",
+  "titre": "how i talk to my parents about a bad grade #studytok #studytips #school",
+  "musique_titre": "Lemon Glow",
+  "musique_url": "https://www.tiktok.com/music/lemon-glow-5000000001353635772",
+  "inspirations": [],
+  "notes": "Full test (BLEO, jauge du 2/12 : 6 full tests sur 13, plus 3 car la boîte n'a que 4 lignes utilisables sans accroche voisine). Accroche jamais faite chez nous ; trois accroches écrites, celle-ci retenue pour son moment précis et sa promesse modeste et vraie. Angle examens et notes. Gestes vrais : le dire soi-même et tôt, expliquer ce qui n'a pas marché, montrer un plan, demander de l'aide précise, la culture hors programme pour remonter (slide Sophia, 5), garder la note en perspective. Le label sert Sophia (20/11) : texte de base sans appli, une seule slide avec texte_sophia (« a micro-learning app like the Sophia app », culture générale, jamais de révision), sur un item de pause ou d'habitude, sur une photo sans personne. Angle de placement du label (ROUTINE §1.4, 30/11) appliqué à la slide Sophia. Images de toute la banque, son alterné.",
+  "slides": [
+    {
+      "position": 1,
+      "media_id": "1f9ba059",
+      "texte_overlay": "how i talk to my parents\nabout a bad grade",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/1.jpg"
+    },
+    {
+      "position": 2,
+      "media_id": "c6470801",
+      "texte_overlay": "i tell them myself, the same day.\nbefore they see it online.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/2.jpg"
+    },
+    {
+      "position": 3,
+      "media_id": "f2f5e70c",
+      "texte_overlay": "i explain what went wrong.\nnot excuses. facts.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/3.jpg"
+    },
+    {
+      "position": 4,
+      "media_id": "dd0632e7",
+      "texte_overlay": "i show them my plan for the next test.\nwritten down.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/4.jpg"
+    },
+    {
+      "position": 5,
+      "media_id": "91b1426b",
+      "texte_overlay": "part of my plan: culture beyond the syllabus.\nit's what lifts essays and orals.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/5.jpg",
+      "texte_sophia": "part of my plan: culture beyond the syllabus,\nwith courses by university professors\non a micro-learning app like the Sophia app."
+    },
+    {
+      "position": 6,
+      "media_id": "96b434c1",
+      "texte_overlay": "i ask for one precise kind of help.\n\"can you quiz me on sunday?\"",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/6.jpg"
+    },
+    {
+      "position": 7,
+      "media_id": "5093f75d",
+      "texte_overlay": "one grade is one grade.\nnot who i am.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/7.jpg"
+    }
+  ]
+}

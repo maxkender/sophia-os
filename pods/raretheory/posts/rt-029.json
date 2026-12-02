@@ -2,10 +2,20 @@
   "id": "rt-029",
   "type_bleo": "full_test",
   "titre": {
-    "en": "language topics that will hook u for hours"
+    "en": "language topics that will hook u for hours",
+    "sv": "saker om språk som fångar dig i timmar",
+    "it": "argomenti sulle lingue che ti prendono per ore",
+    "de": "sprach-themen, in die du stundenlang abtauchst",
+    "ro": "teme lingvistice care te prind ore întregi",
+    "tr": "seni saatlerce içine çekecek dil konuları"
   },
   "legendes": {
-    "en": "every language is a different way of seeing the world.\n\nwriting systems, language families, lost languages, how language works and the weirdest corners of it.\n\npick one and fall into the rabbit hole tonight.\n\nsave this for ur next language phase.\n\n#languages #linguistics #learning #curiosity #studytok"
+    "en": "every language is a different way of seeing the world.\n\nwriting systems, language families, lost languages, how language works and the weirdest corners of it.\n\npick one and fall into the rabbit hole tonight.\n\nsave this for ur next language phase.\n\n#languages #linguistics #learning #curiosity #studytok",
+    "sv": "varje språk är ett annat sätt att se på världen.\n\nskriftsystem, språkfamiljer, döda språk, hur språk funkar och de konstigaste hörnen av det.\n\nvälj ett och ramla ner i kaninhålet i kväll.\n\nspara det här till nästa språkperiod.\n\n#språk #lingvistik #learning #studytok #fördig",
+    "it": "ogni lingua è un modo diverso di vedere il mondo.\n\nsistemi di scrittura, famiglie linguistiche, lingue scomparse, come funziona il linguaggio e i suoi angoli più strani.\n\nscegline uno e buttati nel rabbit hole stasera.\n\nsalvalo per la tua prossima fissa per le lingue.\n\n#languages #linguistics #learning #curiosity #studytok #lingue #linguistica #perte",
+    "de": "jede sprache ist eine andere art, die welt zu sehen.\n\nschriftsysteme, sprachfamilien, tote sprachen, wie sprache funktioniert und ihre seltsamsten ecken.\n\nsuch dir eins aus und fall heute abend ins rabbit hole.\n\nspeicher dir das für deine nächste sprachen-phase.\n\n#studytok #learning #sprachen #linguistik #allgemeinwissen",
+    "ro": "fiecare limbă e alt fel de a vedea lumea.\n\nsisteme de scriere, familii de limbi, limbi dispărute, cum funcționează limba și cele mai ciudate colțuri ale ei.\n\nalege unul și intră în rabbit hole diseară.\n\nsalvează asta pt următoarea ta fază cu limbi străine.\n\n#studytok #learning #limbistraine #curiozitati #romania",
+    "tr": "her dil, dünyayı görmenin farklı bir yolu.\n\nyazı sistemleri, dil aileleri, kayıp diller, dilin nasıl çalıştığı ve en tuhaf köşeleri.\n\nbirini seç ve bu gece tavşan deliğine düş.\n\nbir sonraki dil öğrenme dönemin için kaydet.\n\n#studytok #learning #diller #dilbilim #keşfet"
   },
   "musique": {
     "titre": "original sound - starxedittt",
@@ -36,6 +46,21 @@
       ],
       "en": {
         "titre": "language topics that\nwill hook u for hours"
+      },
+      "sv": {
+        "titre": "saker om språk som\nfångar dig i timmar"
+      },
+      "it": {
+        "titre": "le lingue: cose che ti\nprendono per ore"
+      },
+      "de": {
+        "titre": "sprach-themen, in\ndie du stundenlang\nabtauchst"
+      },
+      "ro": {
+        "titre": "teme lingvistice care\nte prind ore întregi"
+      },
+      "tr": {
+        "titre": "seni saatlerce içine\nçekecek dil konuları"
       }
     },
     {
@@ -56,6 +81,91 @@
           "Mayan Glyphs",
           "The Rosetta Stone"
         ]
+      },
+      "sv": {
+        "titre": "Skriftsystem",
+        "sujets": [
+          "Alfabetet",
+          "Kilskrift",
+          "Egyptiska hieroglyfer",
+          "Kinesiska tecken",
+          "Hangul",
+          "Kyrilliska alfabetet",
+          "Arabiska alfabetet",
+          "Devanagari",
+          "Runor",
+          "Linear B",
+          "Mayaskrift",
+          "Rosettestenen"
+        ]
+      },
+      "it": {
+        "titre": "Sistemi di scrittura",
+        "sujets": [
+          "L'alfabeto",
+          "La scrittura cuneiforme",
+          "I geroglifici egizi",
+          "I caratteri cinesi",
+          "L'hangul",
+          "Il cirillico",
+          "La scrittura araba",
+          "Il devanagari",
+          "Le rune",
+          "La lineare B",
+          "I glifi maya",
+          "La stele di Rosetta"
+        ]
+      },
+      "de": {
+        "titre": "Schriftsysteme",
+        "sujets": [
+          "Das Alphabet",
+          "Keilschrift",
+          "Ägyptische Hieroglyphen",
+          "Chinesische Schriftzeichen",
+          "Hangeul",
+          "Kyrillisch",
+          "Arabische Schrift",
+          "Devanagari",
+          "Runen",
+          "Linear B",
+          "Maya-Schrift",
+          "Der Stein von Rosette"
+        ]
+      },
+      "ro": {
+        "titre": "Sisteme de scriere",
+        "sujets": [
+          "Alfabetul",
+          "Scrierea cuneiformă",
+          "Hieroglifele egiptene",
+          "Caracterele chinezești",
+          "Hangul",
+          "Alfabetul chirilic",
+          "Scrierea arabă",
+          "Devanagari",
+          "Runele",
+          "Linear B",
+          "Glifele maya",
+          "Piatra de la Rosetta"
+        ]
+      },
+      "tr": {
+        "titre": "Yazı sistemleri",
+        "sujets": [
+          "Alfabe",
+          "Çivi yazısı",
+          "Mısır hiyeroglifleri",
+          "Çin karakterleri",
+          "Hangıl",
+          "Kiril alfabesi",
+          "Arap alfabesi",
+          "Devanagari",
+          "Runlar",
+          "Lineer B",
+          "Maya yazısı",
+          "Rosetta Taşı"
+        ]
       }
     },
     {
@@ -75,6 +185,86 @@
           "Language Isolates",
           "Basque"
         ]
+      },
+      "sv": {
+        "titre": "Språkfamiljer",
+        "sujets": [
+          "Urindoeuropeiska",
+          "Romanska språk",
+          "Germanska språk",
+          "Slaviska språk",
+          "Uraliska språk",
+          "Turkspråk",
+          "Semitiska språk",
+          "Bantuspråk",
+          "Austronesiska språk",
+          "Isolatspråk",
+          "Baskiska"
+        ]
+      },
+      "it": {
+        "titre": "Famiglie linguistiche",
+        "sujets": [
+          "Il protoindoeuropeo",
+          "Le lingue romanze",
+          "Le lingue germaniche",
+          "Le lingue slave",
+          "Le lingue uraliche",
+          "Le lingue turche",
+          "Le lingue semitiche",
+          "Le lingue bantu",
+          "Le lingue austronesiane",
+          "Le lingue isolate",
+          "Il basco"
+        ]
+      },
+      "de": {
+        "titre": "Sprachfamilien",
+        "sujets": [
+          "Urindogermanisch",
+          "Romanische Sprachen",
+          "Germanische Sprachen",
+          "Slawische Sprachen",
+          "Uralische Sprachen",
+          "Turksprachen",
+          "Semitische Sprachen",
+          "Bantusprachen",
+          "Austronesische Sprachen",
+          "Isolierte Sprachen",
+          "Baskisch"
+        ]
+      },
+      "ro": {
+        "titre": "Familii de limbi",
+        "sujets": [
+          "Limba proto-indo-europeană",
+          "Limbile romanice",
+          "Limbile germanice",
+          "Limbile slave",
+          "Limbile uralice",
+          "Limbile turcice",
+          "Limbile semitice",
+          "Limbile bantu",
+          "Limbile austroneziene",
+          "Limbile izolate",
+          "Limba bască"
+        ]
+      },
+      "tr": {
+        "titre": "Dil aileleri",
+        "sujets": [
+          "Ana Hint-Avrupa dili",
+          "Roman dilleri",
+          "Cermen dilleri",
+          "Slav dilleri",
+          "Ural dilleri",
+          "Türk dilleri",
+          "Sami dilleri",
+          "Bantu dilleri",
+          "Avustronezya dilleri",
+          "Yalıtık diller",
+          "Baskça"
+        ]
       }
     },
     {
@@ -84,6 +274,41 @@
         "paragraphes": [
           "before i go down a rabbit hole, i do the 10-minute lesson on Sophia. one short lesson a day: history, philosophy, science, geopolitics, literature, economics.",
           "each one is written by actual professors and ends with a little quiz. it's how i got hooked on etymology."
+        ]
+      },
+      "sv": {
+        "titre": "det jag läser först",
+        "paragraphes": [
+          "innan jag går ner i ett kaninhål gör jag 10-minuterslektionen på Sophia. en kort lektion om dagen: historia, filosofi, naturvetenskap, geopolitik, litteratur, ekonomi.",
+          "varje lektion är skriven av riktiga professorer och slutar med ett litet quiz. det var så jag fastnade för etymologi."
+        ]
+      },
+      "it": {
+        "titre": "cosa leggo prima",
+        "paragraphes": [
+          "prima di perdermi in un rabbit hole, faccio la lezione da 10 minuti su Sophia. una lezione breve al giorno: storia, filosofia, scienze, geopolitica, letteratura, economia.",
+          "ognuna è scritta da veri professori e finisce con un piccolo quiz. è così che mi sono fissata con l'etimologia."
+        ]
+      },
+      "de": {
+        "titre": "was ich zuerst lese",
+        "paragraphes": [
+          "bevor ich in ein rabbit hole abtauche, mache ich die 10-minuten-lektion bei Sophia. eine kurze lektion am tag: geschichte, philosophie, wissenschaft, geopolitik, literatur, wirtschaft.",
+          "jede ist von echten professoren geschrieben und endet mit einem kleinen quiz. so bin ich bei der etymologie hängen geblieben."
+        ]
+      },
+      "ro": {
+        "titre": "ce citesc mai întâi",
+        "paragraphes": [
+          "înainte să intru într-un rabbit hole, fac lecția de 10 minute pe Sophia. o lecție scurtă pe zi: istorie, filozofie, științe, geopolitică, literatură, economie.",
+          "fiecare e scrisă de profesori adevărați și se termină cu un mic quiz. așa m-am îndrăgostit de etimologie."
+        ]
+      },
+      "tr": {
+        "titre": "önce okuduğum şey",
+        "paragraphes": [
+          "bir tavşan deliğine dalmadan önce Sophia'da 10 dakikalık dersimi yapıyorum. günde kısa bir ders: tarih, felsefe, bilim, jeopolitik, edebiyat, ekonomi.",
+          "her birini gerçek profesörler yazıyor ve sonunda küçük bir quiz var. etimolojiye böyle bağımlı oldum."
         ]
       }
     },
@@ -105,6 +330,91 @@
           "Gothic",
           "Manx"
         ]
+      },
+      "sv": {
+        "titre": "Döda språk",
+        "sujets": [
+          "Latin",
+          "Forngrekiska",
+          "Sumeriska",
+          "Etruskiska",
+          "Fornnordiska",
+          "Sanskrit",
+          "Fornengelska",
+          "Koptiska",
+          "Akkadiska",
+          "Hettitiska",
+          "Gotiska",
+          "Manx"
+        ]
+      },
+      "it": {
+        "titre": "Lingue scomparse",
+        "sujets": [
+          "Il latino",
+          "Il greco antico",
+          "Il sumerico",
+          "L'etrusco",
+          "Il norreno",
+          "Il sanscrito",
+          "L'inglese antico",
+          "Il copto",
+          "L'accadico",
+          "L'ittita",
+          "Il gotico",
+          "Il mannese"
+        ]
+      },
+      "de": {
+        "titre": "Tote Sprachen",
+        "sujets": [
+          "Latein",
+          "Altgriechisch",
+          "Sumerisch",
+          "Etruskisch",
+          "Altnordisch",
+          "Sanskrit",
+          "Altenglisch",
+          "Koptisch",
+          "Akkadisch",
+          "Hethitisch",
+          "Gotisch",
+          "Manx"
+        ]
+      },
+      "ro": {
+        "titre": "Limbi dispărute",
+        "sujets": [
+          "Latina",
+          "Greaca veche",
+          "Sumeriana",
+          "Etrusca",
+          "Norvegiana veche",
+          "Sanscrita",
+          "Engleza veche",
+          "Copta",
+          "Akkadiana",
+          "Hitita",
+          "Gotica",
+          "Limba manx"
+        ]
+      },
+      "tr": {
+        "titre": "Kayıp diller",
+        "sujets": [
+          "Latince",
+          "Antik Yunanca",
+          "Sümerce",
+          "Etrüskçe",
+          "Eski Nordça",
+          "Sanskritçe",
+          "Eski İngilizce",
+          "Kıptice",
+          "Akadca",
+          "Hititçe",
+          "Gotça",
+          "Mankça"
+        ]
       }
     },
     {
@@ -123,6 +433,86 @@
           "Sign Languages",
           "Tonal Languages",
           "How Babies Learn to Talk"
+        ]
+      },
+      "sv": {
+        "titre": "Hur språk fungerar",
+        "sujets": [
+          "Fonetik",
+          "Syntax",
+          "Etymologi",
+          "Dialekter",
+          "Brytning",
+          "Slang",
+          "Lånord",
+          "Pidgin- och kreolspråk",
+          "Teckenspråk",
+          "Tonspråk",
+          "Hur bebisar lär sig prata"
+        ]
+      },
+      "it": {
+        "titre": "Come funziona il linguaggio",
+        "sujets": [
+          "La fonetica",
+          "La sintassi",
+          "L'etimologia",
+          "I dialetti",
+          "Gli accenti",
+          "Lo slang",
+          "I prestiti linguistici",
+          "Pidgin e lingue creole",
+          "Le lingue dei segni",
+          "Le lingue tonali",
+          "Come i bambini imparano a parlare"
+        ]
+      },
+      "de": {
+        "titre": "Wie Sprache funktioniert",
+        "sujets": [
+          "Phonetik",
+          "Syntax",
+          "Etymologie",
+          "Dialekte",
+          "Akzente",
+          "Slang",
+          "Lehnwörter",
+          "Pidgin- und Kreolsprachen",
+          "Gebärdensprachen",
+          "Tonsprachen",
+          "Wie Babys sprechen lernen"
+        ]
+      },
+      "ro": {
+        "titre": "Cum funcționează limba",
+        "sujets": [
+          "Fonetica",
+          "Sintaxa",
+          "Etimologia",
+          "Dialectele",
+          "Accentele",
+          "Argoul",
+          "Împrumuturile",
+          "Pidginurile și creolele",
+          "Limbajele semnelor",
+          "Limbile tonale",
+          "Cum învață bebelușii să vorbească"
+        ]
+      },
+      "tr": {
+        "titre": "Dil nasıl çalışır",
+        "sujets": [
+          "Fonetik",
+          "Söz dizimi",
+          "Etimoloji",
+          "Lehçeler",
+          "Aksanlar",
+          "Argo",
+          "Alıntı kelimeler",
+          "Pidgin ve kreol diller",
+          "İşaret dilleri",
+          "Tonlu diller",
+          "Bebekler nasıl konuşmayı öğrenir"
         ]
       }
     },
@@ -143,6 +533,86 @@
           "Spoonerisms",
           "Linguistic Relativity"
         ]
+      },
+      "sv": {
+        "titre": "Språkliga kuriositeter",
+        "sujets": [
+          "Visselspråk",
+          "Oöversättbara ord",
+          "Klickljud",
+          "Stora vokalskiftet",
+          "Esperanto",
+          "Konstruerade språk",
+          "Palindrom",
+          "Pangram",
+          "Tungvrickare",
+          "Spoonerismer",
+          "Språklig relativitet"
+        ]
+      },
+      "it": {
+        "titre": "Curiosità linguistiche",
+        "sujets": [
+          "Le lingue fischiate",
+          "Le parole intraducibili",
+          "Le consonanti clic",
+          "Il grande spostamento vocalico",
+          "L'esperanto",
+          "Le lingue artificiali",
+          "I palindromi",
+          "I pangrammi",
+          "Gli scioglilingua",
+          "Gli spoonerismi",
+          "La relatività linguistica"
+        ]
+      },
+      "de": {
+        "titre": "Sprachliche Kuriositäten",
+        "sujets": [
+          "Pfeifsprachen",
+          "Unübersetzbare Wörter",
+          "Klicklaute",
+          "Die Große Vokalverschiebung",
+          "Esperanto",
+          "Plansprachen",
+          "Palindrome",
+          "Pangramme",
+          "Zungenbrecher",
+          "Schüttelreime",
+          "Sprachliche Relativität"
+        ]
+      },
+      "ro": {
+        "titre": "Curiozități lingvistice",
+        "sujets": [
+          "Limbile fluierate",
+          "Cuvintele intraductibile",
+          "Consoanele clic",
+          "Marea schimbare a vocalelor",
+          "Esperanto",
+          "Limbile artificiale",
+          "Palindroamele",
+          "Pangramele",
+          "Frământările de limbă",
+          "Spoonerismele",
+          "Relativitatea lingvistică"
+        ]
+      },
+      "tr": {
+        "titre": "Dil tuhaflıkları",
+        "sujets": [
+          "Islıklı diller",
+          "Çevrilemeyen kelimeler",
+          "Tık sesleri",
+          "Büyük Ünlü Kayması",
+          "Esperanto",
+          "Yapay diller",
+          "Palindromlar",
+          "Pangramlar",
+          "Tekerlemeler",
+          "Spoonerizmler",
+          "Dilsel görelilik"
+        ]
       }
     },
     {
@@ -150,6 +620,26 @@
       "en": {
         "texte": "save this and pick one topic. look up where one word u use every day comes from.",
         "gras": "OR.. keep saying u're bad at languages."
+      },
+      "sv": {
+        "texte": "spara det här och välj ett ämne. kolla upp var ett ord du använder varje dag kommer ifrån.",
+        "gras": "ELLER.. fortsätt säga att du är dålig på språk."
+      },
+      "it": {
+        "texte": "salvalo e scegli un argomento. scopri da dove viene una parola che usi ogni giorno.",
+        "gras": "O.. continua a dire che le lingue non fanno per te."
+      },
+      "de": {
+        "texte": "speicher dir das und such dir ein thema aus. schau nach, woher ein wort kommt, das du jeden tag benutzt.",
+        "gras": "ODER.. sag weiter, dass du schlecht in sprachen bist."
+      },
+      "ro": {
+        "texte": "salvează asta și alege un subiect. caută de unde vine un cuvânt pe care îl folosești în fiecare zi.",
+        "gras": "SAU.. zi în continuare că nu te pricepi la limbi străine."
+      },
+      "tr": {
+        "texte": "bunu kaydet ve bir konu seç. sonra her gün kullandığın bir kelimenin nereden geldiğine bak.",
+        "gras": "YA DA.. dillerde kötü olduğunu söyleyip dur."
       }
     }
   ]

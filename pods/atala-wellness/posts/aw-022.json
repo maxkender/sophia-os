@@ -1,0 +1,133 @@
+{
+ "id": "aw-022",
+ "type_bleo": "full_test",
+ "source": {
+  "url": "https://www.tiktok.com/@healthy_with_emma6/photo/7698680855316745505",
+  "vues": 12300,
+  "publie_le": "2026-10-20",
+  "accroche": "6 habitudes wellness qui font leurs effets au bout d'une semaine (validées par la science)"
+ },
+ "titre": {
+  "en": "6 wellness habits that make you eat better in a week"
+ },
+ "legendes": {
+  "en": "small changes, better plates 🤍 #wellness #healthyhabits #thatgirl #healthyeating #selfcare"
+ },
+ "musique": {
+  "titre": "save a prayer",
+  "url": "https://www.tiktok.com/music/save-a-prayer-7676605388539693838"
+ },
+ "notes": "Full test (boîte vide ; rythme 2, jauge à 1 full test, puis boîte vide : ROUTINE §5.2). Pas d'angle de placement (node ../angle.mjs, 02/12). Famille « 6 habitudes wellness qui font leur effet au bout d'une semaine » (167.9k chez @healthy_with_emma6), sujet : mieux manger. 7 slides, Calyra en 5e (variante V8 : le bol, photo repas-22.jpg, la vraie carte calories et macros de l'appli posée dessus, sans logo). Aucune promesse : des habitudes. Photos : banque de l'OS, sans célébrité ni marque.",
+ "banque": {
+  "images/banque/eb-couv-a.jpg": "00909c1a-19e6-4a85-a29d-d5a2e406aec8",
+  "images/banque/eb-couv-b.jpg": "2dd9a6f7-a9cf-4079-a3ed-0b7407d7f424",
+  "images/banque/eb-marche.jpg": "9003e2ae-085d-45c2-b140-97a7423b2ef1",
+  "images/banque/eb-fruits.jpg": "d1b193c5-e4dd-4d10-8f1a-8fe2ebff3680",
+  "images/banque/eb-legumes.jpg": "3bc92408-247e-4c7d-878e-9ca00a66a8e9",
+  "images/banque/repas-22.jpg": "4fb6a825-8366-4c53-8a81-058355696966",
+  "images/banque/eb-noix.jpg": "70a84f59-babb-4e6b-8fdd-f343ab7b0fe2",
+  "images/banque/eb-the.jpg": "352b5e0f-c9a1-4325-b934-492f4cbed188"
+ },
+ "slides": [
+  {
+   "type": "couverture",
+   "photos": [
+    "images/banque/eb-couv-a.jpg",
+    "images/banque/eb-couv-b.jpg"
+   ],
+   "en": {
+    "titre": "6 wellness habits that make you eat better in a week",
+    "note": "(that actually work)"
+   }
+  },
+  {
+   "type": "habitude",
+   "photo": "images/banque/eb-marche.jpg",
+   "en": {
+    "titre": "shop _on sunday morning_",
+    "intro": "one calm trip, _a full fridge_",
+    "paragraphes": [
+     "when the fridge is full of good things, you _stop ordering takeout_",
+     "a list, a tote bag, _no rush_"
+    ],
+    "chute": "plan once, _eat well all week_"
+   }
+  },
+  {
+   "type": "habitude",
+   "photo": "images/banque/eb-fruits.jpg",
+   "en": {
+    "titre": "fruit _where you can see it_",
+    "intro": "on the counter, _not in the drawer_",
+    "paragraphes": [
+     "you eat what you see, so make it _the easy choice_",
+     "a big bowl, _always full_"
+    ],
+    "chute": "out of sight, _out of mind_"
+   }
+  },
+  {
+   "type": "habitude",
+   "photo": "images/banque/eb-legumes.jpg",
+   "en": {
+    "titre": "veggies _cut in advance_",
+    "intro": "10 minutes on sunday, _snacks all week_",
+    "paragraphes": [
+     "carrots, cucumber, celery in a box: _grab and go_",
+     "with hummus if it's _that kind of day_"
+    ],
+    "chute": "easy to grab, _easy to eat_"
+   }
+  },
+  {
+   "type": "calyra",
+   "photo": "images/banque/repas-22.jpg",
+   "en": {
+    "titre": "build your bowl _with a plan_",
+    "intro": "bowls look healthy, but _the toppings add up_",
+    "paragraphes": [
+     "grains, greens, protein, then _the sauce on the side_",
+     "my tip: i snap my bowl with the Calyra app and see _its calories and macros_ in seconds"
+    ],
+    "appli": "Calyra",
+    "sous": "Calorie tracker by photo",
+    "legende": "the app:",
+    "carte": {
+     "calories": "Calories",
+     "proteines": "Protein",
+     "lipides": "Fat",
+     "glucides": "Carbs"
+    }
+   },
+   "cadrage": {
+    "y": 1
+   }
+  },
+  {
+   "type": "habitude",
+   "photo": "images/banque/eb-noix.jpg",
+   "en": {
+    "titre": "a handful of nuts _at 4pm_",
+    "intro": "the slump snack _that holds you_",
+    "paragraphes": [
+     "nuts and dried fruit keep you going _until dinner_",
+     "one handful, _not the whole bag_"
+    ],
+    "chute": "small snack, _steady energy_"
+   }
+  },
+  {
+   "type": "habitude",
+   "photo": "images/banque/eb-the.jpg",
+   "en": {
+    "titre": "the kitchen closes _after tea_",
+    "intro": "dinner done, _kettle on_",
+    "paragraphes": [
+     "a warm tea tells your body _the day is over_",
+     "no more trips to the fridge, _just a cozy cup_"
+    ],
+    "chute": "tea time, _then bedtime_"
+   }
+  }
+ ]
+}

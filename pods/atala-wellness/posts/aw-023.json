@@ -1,0 +1,129 @@
+{
+ "id": "aw-023",
+ "type_bleo": "full_test",
+ "source": {
+  "url": "https://www.tiktok.com/@healthy_with_emma6/video/7687141407273798944",
+  "vues": 5076,
+  "accroche": "Mes petites habitudes bizarres que je fais en cachette (et qui marchent vraiment)"
+ },
+ "titre": {
+  "en": "my weird little kitchen habits that actually work"
+ },
+ "legendes": {
+  "en": "tiny kitchen rituals i swear by 🤍 #wellness #healthyhabits #thatgirl #kitchenhabits #slowliving"
+ },
+ "musique": {
+  "titre": "save a prayer",
+  "url": "https://www.tiktok.com/music/save-a-prayer-7676605388539693838"
+ },
+ "notes": "Full test (boîte vide ; rythme 2 : 2e livraison du jour en full test, ROUTINE §5.2). Pas d'angle de placement (02/12). Famille « mes petites habitudes bizarres (qui marchent vraiment) » de @healthy_with_emma6, sujet : la cuisine. 7 slides, Calyra en 5e (variante V9 : la photo avant la fourchette, photo repas-23.jpg, la vraie carte calories et macros de l'appli, sans logo). Aucune promesse. Photos : banque de l'OS, sans célébrité ni marque.",
+ "banque": {
+  "images/banque/kc-couv-a.jpg": "0dc3829e-5fe3-471f-a021-3f25bca1a6d2",
+  "images/banque/kc-couv-b.jpg": "6c85991e-96ff-4f6c-85e4-10f6ab077e75",
+  "images/banque/kc-fruits.jpg": "3294fb20-c2b7-4ba1-904c-0cf24a02d208",
+  "images/banque/kc-tote.jpg": "878ff7fe-780b-4ec6-97d5-f718b0f606eb",
+  "images/banque/kc-livre.jpg": "4023b1e9-815f-43a5-97d6-ecb923055647",
+  "images/banque/repas-23.jpg": "156558d8-21e9-46ce-90de-75a4f89369dd",
+  "images/banque/kc-saumon.jpg": "47d174b7-2bf3-4f94-af43-627c28e68e1b",
+  "images/banque/kc-matcha.jpg": "d5d165c8-078c-487d-9ae2-c5cc44dcb89f"
+ },
+ "slides": [
+  {
+   "type": "couverture",
+   "photos": [
+    "images/banque/kc-couv-a.jpg",
+    "images/banque/kc-couv-b.jpg"
+   ],
+   "en": {
+    "titre": "my weird little kitchen habits that actually work",
+    "note": "(don't judge)"
+   }
+  },
+  {
+   "type": "habitude",
+   "photo": "images/banque/kc-fruits.jpg",
+   "en": {
+    "titre": "i cut all my fruit _right away_",
+    "intro": "groceries in, _knife out_",
+    "paragraphes": [
+     "cut fruit in a box gets eaten. whole fruit _goes bad on the counter_",
+     "grapefruit, apples, kiwi, _all ready_"
+    ],
+    "chute": "ready means _eaten_"
+   }
+  },
+  {
+   "type": "habitude",
+   "photo": "images/banque/kc-tote.jpg",
+   "en": {
+    "titre": "a tote bag _always in my bag_",
+    "intro": "for the market _i didn't plan_",
+    "paragraphes": [
+     "fresh veggies on the way home beat _whatever's in the freezer_",
+     "folded small, _never forgotten_"
+    ],
+    "chute": "spontaneous, _but healthy_"
+   }
+  },
+  {
+   "type": "habitude",
+   "photo": "images/banque/kc-livre.jpg",
+   "en": {
+    "titre": "breakfast _with a book_",
+    "intro": "no phone _at the table_",
+    "paragraphes": [
+     "yogurt, fruit and two pages: i _actually taste_ my food",
+     "eating slowly makes you _feel full sooner_"
+    ],
+    "chute": "slow mornings, _calm meals_"
+   }
+  },
+  {
+   "type": "calyra",
+   "photo": "images/banque/repas-23.jpg",
+   "en": {
+    "titre": "a _photo before the fork_",
+    "intro": "it looks weird, but _it changed my meals_",
+    "paragraphes": [
+     "seeing your plate makes it easier to _balance it_",
+     "my tip: i snap my plate with the Calyra app and see _its calories and macros_ in seconds"
+    ],
+    "appli": "Calyra",
+    "sous": "Calorie tracker by photo",
+    "legende": "the app:",
+    "carte": {
+     "calories": "Calories",
+     "proteines": "Protein",
+     "lipides": "Fat",
+     "glucides": "Carbs"
+    }
+   }
+  },
+  {
+   "type": "habitude",
+   "photo": "images/banque/kc-saumon.jpg",
+   "en": {
+    "titre": "salmon _on lazy nights_",
+    "intro": "10 minutes, _one pan_",
+    "paragraphes": [
+     "salt, pepper, lemon: dinner is ready _before delivery would be_",
+     "with rice or _whatever's left_"
+    ],
+    "chute": "lazy, _not junk_"
+   }
+  },
+  {
+   "type": "habitude",
+   "photo": "images/banque/kc-matcha.jpg",
+   "en": {
+    "titre": "matcha _instead of the 3rd coffee_",
+    "intro": "the afternoon switch _i never regret_",
+    "paragraphes": [
+     "a calmer kind of energy, _no jitters at 6pm_",
+     "with a little bowl of _yogurt and fruit_"
+    ],
+    "chute": "softer buzz, _better sleep_"
+   }
+  }
+ ]
+}

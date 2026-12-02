@@ -9,10 +9,36 @@
  "type_bleo": "declinaison",
  "parent_contenu_id": "a847d905-8548-4e39-801e-96a1df45806b",
  "titre": {
-  "en": "Paintings That Make Me Feel So Small"
+  "en": "Paintings That Make Me Feel So Small",
+  "fr": "Les tableaux qui me font sentir minuscule",
+  "es-419": "Pinturas que me hacen sentir tan poca cosa",
+  "it": "Quadri che mi fanno sentire così piccola",
+  "el": "Πίνακες που με κάνουν να νιώθω τόσο μικρή",
+  "hu": "Festmények, amelyek előtt eltörpülök",
+  "sr": "Slike pored kojih se osećam tako malom",
+  "hr": "Slike uz koje se osjećam tako malenom",
+  "lv": "Gleznas, kuru priekšā jūtos tik maza",
+  "ro": "Tablouri în fața cărora mă simt atât de mică",
+  "pt-BR": "Pinturas que me fazem sentir tão pequena",
+  "cs": "Obrazy, před kterými si připadám tak malá",
+  "de": "Gemälde, vor denen ich mich so klein fühle",
+  "tr": "Önünde kendimi çok küçük hissettiğim tablolar"
  },
  "legendes": {
-  "en": "#arthistory #painting #ruisdael #hubertrobert #museum"
+  "en": "#arthistory #painting #ruisdael #hubertrobert #museum",
+  "fr": "#histoiredelart #peinture #ruisdael #hubertrobert #musée",
+  "es-419": "#historiadelarte #pintura #ruisdael #hubertrobert #museo",
+  "it": "#storiadellarte #pittura #ruisdael #hubertrobert #museo",
+  "el": "#ιστορίατέχνης #ζωγραφική #ruisdael #hubertrobert #μουσείο",
+  "hu": "#művészettörténet #festészet #ruisdael #hubertrobert #múzeum",
+  "sr": "#istorijaumetnosti #slikarstvo #ruisdael #hubertrobert #muzej",
+  "hr": "#povijestumjetnosti #slikarstvo #ruisdael #hubertrobert #muzej",
+  "lv": "#mākslasvēsture #glezniecība #ruisdael #hubertrobert #muzejs",
+  "ro": "#istoriaartei #pictură #ruisdael #hubertrobert #muzeu",
+  "pt-BR": "#históriadaarte #pintura #ruisdael #hubertrobert #museu",
+  "cs": "#dějinyumění #malířství #ruisdael #hubertrobert #muzeum",
+  "de": "#kunstgeschichte #malerei #ruisdael #hubertrobert #museum",
+  "tr": "#sanattarihi #resim #ruisdael #hubertrobert #müze"
  },
  "musique": {
   "titre": "la petite fille de la mer",
@@ -62,6 +88,45 @@
    "image": "images/pinterest/pin4-14.jpg",
    "en": {
     "titre": "Paintings That Make Me Feel So Small"
+   },
+   "fr": {
+    "titre": "Les tableaux qui me font sentir minuscule"
+   },
+   "es-419": {
+    "titre": "Pinturas que me hacen sentir tan poca cosa"
+   },
+   "it": {
+    "titre": "Quadri che mi fanno sentire così piccola"
+   },
+   "el": {
+    "titre": "Πίνακες που με κάνουν να νιώθω τόσο μικρή"
+   },
+   "hu": {
+    "titre": "Festmények, amelyek előtt eltörpülök"
+   },
+   "sr": {
+    "titre": "Slike pored kojih se osećam tako malom"
+   },
+   "hr": {
+    "titre": "Slike uz koje se osjećam tako malenom"
+   },
+   "lv": {
+    "titre": "Gleznas, kuru priekšā jūtos tik maza"
+   },
+   "ro": {
+    "titre": "Tablouri în fața cărora mă simt atât de mică"
+   },
+   "pt-BR": {
+    "titre": "Pinturas que me fazem sentir tão pequena"
+   },
+   "cs": {
+    "titre": "Obrazy, před kterými si připadám tak malá"
+   },
+   "de": {
+    "titre": "Gemälde, vor denen ich mich so klein fühle"
+   },
+   "tr": {
+    "titre": "Önünde kendimi çok küçük hissettiğim tablolar"
    }
   },
   {
@@ -70,6 +135,71 @@
    "en": {
     "titre": "Mountain Torrent",
     "texte": "was painted by Ruisdael in the 1670s, yet he never went to Scandinavia. He borrowed these northern waterfalls from Allart van Everdingen, who had sailed to Norway and Sweden.",
+    "artiste": "Jacob van Ruisdael"
+   },
+   "fr": {
+    "titre": "Torrent de montagne",
+    "texte": "a été peint par Ruisdael dans les années 1670, et pourtant il n'est jamais allé en Scandinavie. Il a emprunté ces cascades du Nord à Allart van Everdingen, qui avait navigué jusqu'en Norvège et en Suède.",
+    "artiste": "Jacob van Ruisdael"
+   },
+   "es-419": {
+    "titre": "Torrente de montaña",
+    "texte": "fue pintado por Ruisdael en la década de 1670, y sin embargo él nunca fue a Escandinavia. Tomó estas cascadas del norte de Allart van Everdingen, que había navegado hasta Noruega y Suecia.",
+    "artiste": "Jacob van Ruisdael"
+   },
+   "it": {
+    "titre": "Torrente di montagna",
+    "texte": "fu dipinto da Ruisdael negli anni Settanta del Seicento, eppure lui non andò mai in Scandinavia. Prese in prestito queste cascate del Nord da Allart van Everdingen, che aveva navigato fino in Norvegia e in Svezia.",
+    "artiste": "Jacob van Ruisdael"
+   },
+   "el": {
+    "titre": "Ορμητικός χείμαρρος",
+    "texte": "ζωγραφίστηκε από τον Ρόισνταλ τη δεκαετία του 1670, κι όμως εκείνος δεν πήγε ποτέ στη Σκανδιναβία. Δανείστηκε αυτούς τους βόρειους καταρράκτες από τον Άλαρτ φαν Έβερντινγκεν, που είχε ταξιδέψει ως τη Νορβηγία και τη Σουηδία.",
+    "artiste": "Γιάκομπ βαν Ρόισνταλ"
+   },
+   "hu": {
+    "titre": "Hegyi patak",
+    "texte": "Ruisdael festette az 1670-es években, pedig sosem járt Skandináviában. Ezeket az északi vízeséseket Allart van Everdingentől kölcsönözte, aki elhajózott Norvégiáig és Svédországig.",
+    "artiste": "Jacob van Ruisdael"
+   },
+   "sr": {
+    "titre": "Planinski bujični potok",
+    "texte": "naslikao je Rojsdal 1670-ih, a nikada nije bio u Skandinaviji. Ove severne vodopade pozajmio je od Alarta van Everdingena, koji je plovio do Norveške i Švedske.",
+    "artiste": "Jakob van Rojsdal"
+   },
+   "hr": {
+    "titre": "Planinska bujica",
+    "texte": "naslikao je Ruisdael 1670-ih, a nikada nije bio u Skandinaviji. Ove sjeverne slapove posudio je od Allarta van Everdingena, koji je plovio do Norveške i Švedske.",
+    "artiste": "Jacob van Ruisdael"
+   },
+   "lv": {
+    "titre": "Kalnu strauts",
+    "texte": "Reisdāls gleznoja 1670. gados, lai gan Skandināvijā viņš nekad nebija bijis. Šos ziemeļu ūdenskritumus viņš aizguva no Allarta van Everdingena, kurš bija aizbraucis līdz Norvēģijai un Zviedrijai.",
+    "artiste": "Jākobs van Reisdāls"
+   },
+   "ro": {
+    "titre": "Torent de munte",
+    "texte": "a fost pictat de Ruisdael în anii 1670, deși el n-a fost niciodată în Scandinavia. A împrumutat aceste cascade nordice de la Allart van Everdingen, care navigase până în Norvegia și Suedia.",
+    "artiste": "Jacob van Ruisdael"
+   },
+   "pt-BR": {
+    "titre": "Torrente de montanha",
+    "texte": "foi pintado por Ruisdael nos anos 1670, mas ele nunca foi à Escandinávia. Pegou emprestadas essas cachoeiras do Norte de Allart van Everdingen, que tinha navegado até a Noruega e a Suécia.",
+    "artiste": "Jacob van Ruisdael"
+   },
+   "cs": {
+    "titre": "Horská bystřina",
+    "texte": "namaloval Ruisdael v 70. letech 17. století, a přitom ve Skandinávii nikdy nebyl. Tyto severské vodopády si vypůjčil od Allarta van Everdingena, který doplul až do Norska a Švédska.",
+    "artiste": "Jacob van Ruisdael"
+   },
+   "de": {
+    "titre": "Gebirgsbach",
+    "texte": "wurde in den 1670er-Jahren von Ruisdael gemalt, dabei war er nie in Skandinavien. Diese nordischen Wasserfälle übernahm er von Allart van Everdingen, der bis nach Norwegen und Schweden gesegelt war.",
+    "artiste": "Jacob van Ruisdael"
+   },
+   "tr": {
+    "titre": "Dağ Seli",
+    "texte": "Ruisdael tarafından 1670'lerde yapıldı, oysa o hiç İskandinavya'ya gitmedi. Bu kuzey şelalelerini Norveç ve İsveç'e kadar yelken açmış olan Allart van Everdingen'den ödünç aldı.",
     "artiste": "Jacob van Ruisdael"
    }
   },
@@ -80,6 +210,71 @@
     "titre": "Bridge over a Cascade",
     "texte": "makes the people under the arches look tiny. Hubert Robert spent eleven years in Italy drawing ruins. During the Terror he was jailed for ten months and kept painting in his cell.",
     "artiste": "Hubert Robert"
+   },
+   "fr": {
+    "titre": "Pont sur une cascade",
+    "texte": "rend minuscules les gens sous les arches. Hubert Robert a passé onze ans en Italie à dessiner des ruines. Sous la Terreur, il a été emprisonné dix mois et a continué à peindre dans sa cellule.",
+    "artiste": "Hubert Robert"
+   },
+   "es-419": {
+    "titre": "Puente sobre una cascada",
+    "texte": "hace que la gente bajo los arcos parezca diminuta. Hubert Robert pasó once años en Italia dibujando ruinas. Durante el Terror estuvo preso diez meses y siguió pintando en su celda.",
+    "artiste": "Hubert Robert"
+   },
+   "it": {
+    "titre": "Ponte su una cascata",
+    "texte": "fa sembrare minuscole le persone sotto gli archi. Hubert Robert passò undici anni in Italia a disegnare rovine. Durante il Terrore fu imprigionato per dieci mesi e continuò a dipingere nella sua cella.",
+    "artiste": "Hubert Robert"
+   },
+   "el": {
+    "titre": "Γέφυρα πάνω από καταρράκτη",
+    "texte": "κάνει τους ανθρώπους κάτω από τις καμάρες να μοιάζουν μικροσκοπικοί. Ο Ιμπέρ Ρομπέρ πέρασε έντεκα χρόνια στην Ιταλία ζωγραφίζοντας ερείπια. Στην Τρομοκρατία φυλακίστηκε δέκα μήνες και συνέχισε να ζωγραφίζει στο κελί του.",
+    "artiste": "Ιμπέρ Ρομπέρ"
+   },
+   "hu": {
+    "titre": "Híd egy vízesés fölött",
+    "texte": "egészen apróvá teszi az íves boltozatok alatt álló embereket. Hubert Robert tizenegy évet töltött Itáliában romokat rajzolva. A jakobinus terror idején tíz hónapra bebörtönözték, és a cellájában is tovább festett.",
+    "artiste": "Hubert Robert"
+   },
+   "sr": {
+    "titre": "Most nad vodopadom",
+    "texte": "čini da ljudi ispod lukova izgledaju sićušno. Iber Rober je proveo jedanaest godina u Italiji crtajući ruševine. Za vreme terora bio je deset meseci u zatvoru i nastavio da slika u svojoj ćeliji.",
+    "artiste": "Iber Rober"
+   },
+   "hr": {
+    "titre": "Most nad slapom",
+    "texte": "čini da ljudi ispod lukova izgledaju sićušno. Hubert Robert proveo je jedanaest godina u Italiji crtajući ruševine. Za vrijeme terora bio je deset mjeseci u zatvoru i nastavio slikati u svojoj ćeliji.",
+    "artiste": "Hubert Robert"
+   },
+   "lv": {
+    "titre": "Tilts pār kaskādi",
+    "texte": "liek cilvēkiem zem arkām izskatīties sīkiem. Ibērs Robērs vienpadsmit gadus pavadīja Itālijā, zīmējot drupas. Terora laikā viņu uz desmit mēnešiem ieslodzīja, un viņš turpināja gleznot savā kamerā.",
+    "artiste": "Ibērs Robērs"
+   },
+   "ro": {
+    "titre": "Pod peste o cascadă",
+    "texte": "îi face pe oamenii de sub arcade să pară minusculi. Hubert Robert a petrecut unsprezece ani în Italia desenând ruine. În timpul Terorii a fost închis zece luni și a continuat să picteze în celula lui.",
+    "artiste": "Hubert Robert"
+   },
+   "pt-BR": {
+    "titre": "Ponte sobre uma cascata",
+    "texte": "faz as pessoas sob os arcos parecerem minúsculas. Hubert Robert passou onze anos na Itália desenhando ruínas. Durante o Terror, ficou preso por dez meses e continuou pintando na cela.",
+    "artiste": "Hubert Robert"
+   },
+   "cs": {
+    "titre": "Most nad kaskádou",
+    "texte": "dělá z lidí pod oblouky drobné postavičky. Hubert Robert strávil jedenáct let v Itálii kreslením ruin. Za jakobínského teroru byl deset měsíců vězněn a ve své cele dál maloval.",
+    "artiste": "Hubert Robert"
+   },
+   "de": {
+    "titre": "Brücke über einer Kaskade",
+    "texte": "lässt die Menschen unter den Bögen winzig wirken. Hubert Robert verbrachte elf Jahre in Italien und zeichnete Ruinen. Während der Schreckensherrschaft saß er zehn Monate im Gefängnis und malte in seiner Zelle weiter.",
+    "artiste": "Hubert Robert"
+   },
+   "tr": {
+    "titre": "Çağlayan Üzerinde Köprü",
+    "texte": "kemerlerin altındaki insanları minicik gösteriyor. Hubert Robert İtalya'da harabeleri çizerek on bir yıl geçirdi. Terör döneminde on ay hapis yattı ve hücresinde resim yapmayı sürdürdü.",
+    "artiste": "Hubert Robert"
    }
   },
   {
@@ -89,6 +284,71 @@
     "titre": "Winter Landscape, Holland",
     "texte": "was painted in 1833 by Barend Cornelis Koekkoek, who was called the prince of landscape painters. The skaters are tiny under a sky that takes up half the canvas.",
     "artiste": "Barend Cornelis Koekkoek"
+   },
+   "fr": {
+    "titre": "Paysage d'hiver, Hollande",
+    "texte": "a été peint en 1833 par Barend Cornelis Koekkoek, qu'on surnommait le prince des paysagistes. Les patineurs sont minuscules sous un ciel qui occupe la moitié de la toile.",
+    "artiste": "B. C. Koekkoek"
+   },
+   "es-419": {
+    "titre": "Paisaje invernal, Holanda",
+    "texte": "fue pintado en 1833 por Barend Cornelis Koekkoek, a quien llamaban el príncipe de los paisajistas. Los patinadores son diminutos bajo un cielo que ocupa la mitad del lienzo.",
+    "artiste": "B. C. Koekkoek"
+   },
+   "it": {
+    "titre": "Paesaggio invernale, Olanda",
+    "texte": "fu dipinto nel 1833 da Barend Cornelis Koekkoek, chiamato il principe dei paesaggisti. I pattinatori sono minuscoli sotto un cielo che occupa metà della tela.",
+    "artiste": "B. C. Koekkoek"
+   },
+   "el": {
+    "titre": "Χειμωνιάτικο τοπίο, Ολλανδία",
+    "texte": "ζωγραφίστηκε το 1833 από τον Μπάρεντ Κορνέλις Κούκουκ, που τον έλεγαν πρίγκιπα των τοπιογράφων. Οι πατινέρ είναι μικροσκοπικοί κάτω από έναν ουρανό που πιάνει τον μισό καμβά.",
+    "artiste": "Μπ. Κ. Κούκουκ"
+   },
+   "hu": {
+    "titre": "Téli táj, Hollandia",
+    "texte": "Barend Cornelis Koekkoek festette 1833-ban, akit a tájképfestők hercegének neveztek. A korcsolyázók parányiak egy olyan ég alatt, amely a vászon felét elfoglalja.",
+    "artiste": "B. C. Koekkoek"
+   },
+   "sr": {
+    "titre": "Zimski pejzaž, Holandija",
+    "texte": "naslikao je 1833. Barend Kornelis Kukuk, koga su zvali princem pejzažista. Klizači su sićušni pod nebom koje zauzima pola platna.",
+    "artiste": "B. K. Kukuk"
+   },
+   "hr": {
+    "titre": "Zimski krajolik, Nizozemska",
+    "texte": "naslikao je 1833. Barend Cornelis Koekkoek, kojega su zvali princem pejzažista. Klizači su sićušni pod nebom koje zauzima pola platna.",
+    "artiste": "B. C. Koekkoek"
+   },
+   "lv": {
+    "titre": "Ziemas ainava, Holande",
+    "texte": "1833. gadā gleznoja Barends Kornēliss Kukuks, ko dēvēja par ainavistu princi. Slidotāji ir sīciņi zem debesīm, kas aizņem pusi audekla.",
+    "artiste": "B. K. Kukuks"
+   },
+   "ro": {
+    "titre": "Peisaj de iarnă, Olanda",
+    "texte": "a fost pictat în 1833 de Barend Cornelis Koekkoek, numit prințul peisagiștilor. Patinatorii sunt minusculi sub un cer care ocupă jumătate din pânză.",
+    "artiste": "B. C. Koekkoek"
+   },
+   "pt-BR": {
+    "titre": "Paisagem de inverno, Holanda",
+    "texte": "foi pintada em 1833 por Barend Cornelis Koekkoek, chamado de príncipe dos paisagistas. Os patinadores são minúsculos sob um céu que ocupa metade da tela.",
+    "artiste": "B. C. Koekkoek"
+   },
+   "cs": {
+    "titre": "Zimní krajina, Holandsko",
+    "texte": "namaloval v roce 1833 Barend Cornelis Koekkoek, kterému se říkalo princ krajinářů. Bruslaři jsou drobouncí pod nebem, které zabírá polovinu plátna.",
+    "artiste": "B. C. Koekkoek"
+   },
+   "de": {
+    "titre": "Winterlandschaft, Holland",
+    "texte": "wurde 1833 von Barend Cornelis Koekkoek gemalt, den man den Prinzen der Landschaftsmaler nannte. Die Schlittschuhläufer sind winzig unter einem Himmel, der die halbe Leinwand einnimmt.",
+    "artiste": "B. C. Koekkoek"
+   },
+   "tr": {
+    "titre": "Kış Manzarası, Hollanda",
+    "texte": "1833'te, manzara ressamlarının prensi denen Barend Cornelis Koekkoek tarafından yapıldı. Patenciler, tuvalin yarısını kaplayan bir gökyüzünün altında minicik.",
+    "artiste": "B. C. Koekkoek"
    }
   },
   {
@@ -97,6 +357,71 @@
    "en": {
     "titre": "The Ford",
     "texte": "was painted by Claude Lorrain, possibly in 1636. Around then he began a book of drawings of his paintings, because forgers were already copying him. Artura gives me one painting a day and the story behind it; this one stayed with me.",
+    "artiste": "Claude Lorrain"
+   },
+   "fr": {
+    "titre": "Le Gué",
+    "texte": "a été peint par Claude Lorrain, peut-être en 1636. Vers cette époque, il a commencé un livre de dessins de ses tableaux, parce que des faussaires le copiaient déjà. Artura me donne un tableau par jour et l'histoire qui va avec ; celui-ci m'est resté.",
+    "artiste": "Claude Lorrain"
+   },
+   "es-419": {
+    "titre": "El vado",
+    "texte": "fue pintado por Claudio de Lorena, quizá en 1636. Por esa época empezó un libro con dibujos de sus cuadros, porque los falsificadores ya lo copiaban. Artura me da una pintura al día y la historia que hay detrás; esta se me quedó grabada.",
+    "artiste": "Claudio de Lorena"
+   },
+   "it": {
+    "titre": "Il guado",
+    "texte": "fu dipinto da Claude Lorrain, forse nel 1636. In quegli anni iniziò un libro di disegni dei suoi quadri, perché i falsari lo copiavano già. Artura mi dà un quadro al giorno e la storia che c'è dietro; questo mi è rimasto dentro.",
+    "artiste": "Claude Lorrain"
+   },
+   "el": {
+    "titre": "Το πέρασμα του ποταμού",
+    "texte": "ζωγραφίστηκε από τον Κλοντ Λορέν, ίσως το 1636. Τότε περίπου ξεκίνησε ένα βιβλίο με σχέδια των πινάκων του, γιατί οι πλαστογράφοι ήδη τον αντέγραφαν. Η Artura μού δίνει έναν πίνακα τη μέρα και την ιστορία πίσω του· αυτός μου έμεινε.",
+    "artiste": "Κλοντ Λορέν"
+   },
+   "hu": {
+    "titre": "A gázló",
+    "texte": "Claude Lorrain festette, talán 1636-ban. Nagyjából ekkor kezdett egy könyvet a festményeiről készült rajzokkal, mert a hamisítók már akkor másolták. Az Artura app minden nap ad egy festményt és a mögötte álló történetet; ez velem maradt.",
+    "artiste": "Claude Lorrain"
+   },
+   "sr": {
+    "titre": "Gaz",
+    "texte": "naslikao je Klod Loren, možda 1636. Otprilike tada je započeo knjigu crteža svojih slika, jer su ga falsifikatori već kopirali. Aplikacija Artura mi svakog dana daje jednu sliku i priču iza nje; ova mi je ostala u srcu.",
+    "artiste": "Klod Loren"
+   },
+   "hr": {
+    "titre": "Gaz",
+    "texte": "naslikao je Claude Lorrain, možda 1636. Otprilike tada započeo je knjigu crteža svojih slika, jer su ga krivotvoritelji već kopirali. Aplikacija Artura svaki mi dan daje jednu sliku i priču iza nje; ova mi je ostala u srcu.",
+    "artiste": "Claude Lorrain"
+   },
+   "lv": {
+    "titre": "Brasls",
+    "texte": "gleznoja Klods Lorēns, iespējams, 1636. gadā. Ap to laiku viņš sāka grāmatu ar savu gleznu zīmējumiem, jo viltotāji viņu jau kopēja. Lietotne Artura man katru dienu dod vienu gleznu un stāstu aiz tās; šī palika ar mani.",
+    "artiste": "Klods Lorēns"
+   },
+   "ro": {
+    "titre": "Vadul",
+    "texte": "a fost pictat de Claude Lorrain, poate în 1636. Cam atunci a început o carte cu desene după tablourile lui, pentru că falsificatorii îl copiau deja. Aplicația Artura îmi oferă un tablou pe zi și povestea din spatele lui; acesta mi-a rămas în minte.",
+    "artiste": "Claude Lorrain"
+   },
+   "pt-BR": {
+    "titre": "O vau",
+    "texte": "foi pintado por Claude Lorrain, talvez em 1636. Por essa época, ele começou um livro com desenhos dos seus quadros, porque os falsificadores já o copiavam. A Artura me dá uma pintura por dia e a história por trás dela; esta ficou comigo.",
+    "artiste": "Claude Lorrain"
+   },
+   "cs": {
+    "titre": "Brod",
+    "texte": "namaloval Claude Lorrain, možná v roce 1636. Zhruba tehdy začal knihu kreseb svých obrazů, protože ho padělatelé už kopírovali. Aplikace Artura mi každý den dá jeden obraz a příběh za ním; tenhle mi zůstal v hlavě.",
+    "artiste": "Claude Lorrain"
+   },
+   "de": {
+    "titre": "Die Furt",
+    "texte": "wurde von Claude Lorrain gemalt, vielleicht 1636. Etwa damals begann er ein Buch mit Zeichnungen seiner Gemälde, weil Fälscher ihn schon kopierten. Die App Artura schenkt mir jeden Tag ein Gemälde und die Geschichte dahinter; dieses ist mir geblieben.",
+    "artiste": "Claude Lorrain"
+   },
+   "tr": {
+    "titre": "Sığ Geçit",
+    "texte": "Claude Lorrain tarafından, belki 1636'da yapıldı. Aşağı yukarı o sıralarda tablolarının çizimlerinden oluşan bir defter tutmaya başladı, çünkü sahteciler onu şimdiden kopyalıyordu. Artura uygulaması bana her gün bir tablo ve ardındaki hikâyeyi veriyor; bu benimle kaldı.",
     "artiste": "Claude Lorrain"
    }
   }

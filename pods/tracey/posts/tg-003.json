@@ -36,10 +36,10 @@
   "titre": "original sound",
   "url": "https://www.tiktok.com/music/original-sound-7695559841083427592"
  },
- "notes": "Preuve : « 10/10 niche hobbies that actually work if you have adhd » de @traceygreen589 (532,1 k vues, 21/11), même gabarit. Slide 3 « one painting a week » : logo d'Artura sur un grand tableau de musée vu par des silhouettes (banque, 1053aed0), cta A. Slide 5 « running at sunrise » : logo d'Atala sur une coureuse de dos (banque, 1ce9dee9), cta A. Reliure, ornithologie et tir à l'arc en Seedream.",
+ "notes": "Preuve : « 10/10 niche hobbies that actually work if you have adhd » de @traceygreen589 (532,1 k vues, 21/11), même gabarit. Slide 3 « one painting a week » : logo d'Artura sur un grand tableau de musée vu par des silhouettes (banque, 1053aed0), cta A. Slide 5 « running at sunrise » : logo d'Atala sur une coureuse de dos (banque, 1ce9dee9), cta A. Reliure, ornithologie et tir à l'arc en Seedream. · 01/12 : la slide Atala devient une slide Calyra (« decoding your plate », angle « manger plus sain, comprendre son assiette et ses nutriments » demandé par Adrien, photo de repas de la banque, sans « pro tip » (Adrien : intégré dans le texte)).",
  "banque": {
   "images/banque/grand-tableau.jpg": "1053aed0-74d2-4875-91e3-062942b21709",
-  "images/banque/course-soleil.jpg": "1ce9dee9-28dc-4b60-824b-24d0592a7f61"
+  "images/banque/repas-003.jpg": "01cc209e-9d97-45c1-918c-7f9ca3c30c27"
  },
  "slides": [
   {
@@ -387,109 +387,136 @@
    }
   },
   {
-   "type": "atala",
-   "photo": "images/banque/course-soleil.jpg",
+   "type": "calyra",
+   "photo": "images/banque/repas-003.jpg",
    "cadrage": {
-    "y": 0.3
+    "y": 0.5
    },
    "en": {
-    "nom": "running at sunrise",
-    "accroche": "you're done _before_ the day can _distract you_",
+    "nom": "decoding your plate",
+    "accroche": "every meal is a _tiny puzzle_",
     "colonne": [
-     "the streets are empty, the light is soft, and an early run gives a restless body somewhere to put its _energy_",
-     "_pro tip_: i use atala, an ai running coach that plans my week around my goal"
+     "guessing the protein, carbs and fat in a meal is a weirdly fun game that teaches you what you actually eat",
+     "now i check my guesses with the calyra app: one photo and it shows the protein, carbs and fat"
     ],
-    "chute": "lay your shoes out the night before"
-   },
-   "fr": {
-    "nom": "courir au lever du soleil",
-    "accroche": "fini _avant_ que la journée puisse te _distraire_",
-    "colonne": [
-     "les rues sont vides, la lumière est douce, et une course matinale donne à un corps agité un endroit où mettre son _énergie_",
-     "_petite astuce_: j'utilise atala, un coach de course par ia qui planifie ma semaine selon mon objectif"
-    ],
-    "chute": "prépare tes chaussures la veille au soir"
-   },
-   "hu": {
-    "nom": "futás napfelkeltekor",
-    "accroche": "végzel, _mielőtt_ a nap _elterelhetne_",
-    "colonne": [
-     "üresek az utcák, lágy a fény, és a korai futás helyet ad a nyugtalan test _energiájának_",
-     "_pro tip_: az atala appot használom, egy ai futóedzőt, ami a célomhoz igazítja a hetemet"
-    ],
-    "chute": "este készítsd ki a cipődet"
-   },
-   "it": {
-    "nom": "correre all'alba",
-    "accroche": "hai finito _prima_ che la giornata ti _distragga_",
-    "colonne": [
-     "le strade sono vuote, la luce è morbida, e una corsa al mattino dà a un corpo irrequieto un posto dove mettere l'_energia_",
-     "_piccolo consiglio_: uso atala, un coach di corsa con l'ia che organizza la mia settimana intorno al mio obiettivo"
-    ],
-    "chute": "prepara le scarpe la sera prima"
-   },
-   "sr": {
-    "nom": "trčanje u svitanje",
-    "accroche": "završiš _pre_ nego što te dan _omete_",
-    "colonne": [
-     "ulice su prazne, svetlo je meko, a rano trčanje daje nemirnom telu gde da potroši _energiju_",
-     "_pro tip_: koristim aplikaciju atala, ai trenera za trčanje koji mi planira nedelju prema cilju"
-    ],
-    "chute": "ostavi patike spremne veče ranije"
-   },
-   "es-419": {
-    "nom": "correr al amanecer",
-    "accroche": "terminas _antes_ de que el día te _distraiga_",
-    "colonne": [
-     "las calles están vacías, la luz es suave, y correr temprano le da a un cuerpo inquieto dónde poner su _energía_",
-     "_tip extra_: uso atala, un coach de running con ia que planea mi semana según mi meta"
-    ],
-    "chute": "deja tus tenis listos la noche anterior"
-   },
-   "el": {
-    "nom": "τρέξιμο με την ανατολή",
-    "accroche": "τελειώνεις _πριν_ η μέρα σε _αποσπάσει_",
-    "colonne": [
-     "οι δρόμοι είναι άδειοι, το φως απαλό, και ένα πρωινό τρέξιμο δίνει σε ένα ανήσυχο σώμα κάπου να βάλει την _ενέργεια_",
-     "_μικρό tip_: χρησιμοποιώ το atala, έναν ai προπονητή τρεξίματος που οργανώνει την εβδομάδα μου γύρω από τον στόχο μου"
-    ],
-    "chute": "άφησε τα παπούτσια σου έτοιμα από το βράδυ"
-   },
-   "bg": {
-    "nom": "бягане по изгрев",
-    "accroche": "приключваш, _преди_ денят да те _разсее_",
-    "colonne": [
-     "улиците са празни, светлината е мека, а ранното бягане дава на неспокойното тяло къде да вложи _енергията_",
-     "_съвет_: ползвам atala, ai треньор по бягане, който планира седмицата ми около целта ми"
-    ],
-    "chute": "приготви си маратонките от вечерта"
+    "chute": "guess first, then check, every meal for a week"
    },
    "de": {
-    "nom": "laufen bei sonnenaufgang",
-    "accroche": "fertig, _bevor_ der tag dich _ablenken_ kann",
+    "nom": "deinen teller entschlüsseln",
+    "accroche": "jede mahlzeit ist ein _kleines rätsel_",
     "colonne": [
-     "die straßen sind leer, das licht ist weich, und ein früher lauf gibt einem unruhigen körper ein ventil für seine _energie_",
-     "_pro tipp_: ich nutze atala, einen ki-laufcoach, der meine woche um mein ziel herum plant"
+     "protein, kohlenhydrate und fett zu schätzen ist ein komisch lustiges spiel, das dir zeigt, was du isst",
+     "jetzt prüfe ich meine schätzung mit der calyra-app: ein foto zeigt protein, kohlenhydrate und fett"
     ],
-    "chute": "leg dir die schuhe am abend vorher raus"
+    "chute": "erst schätzen, dann prüfen, eine woche lang"
+   },
+   "bg": {
+    "nom": "да разгадаеш чинията си",
+    "accroche": "всяко хранене е _малък пъзел_",
+    "colonne": [
+     "да познаваш протеина, въглехидратите и мазнините е странно забавна игра, която те учи какво ядеш",
+     "сега проверявам догадките си с приложението calyra: една снимка показва протеин, въглехидрати и мазнини"
+    ],
+    "chute": "първо познай, после провери, цяла седмица"
+   },
+   "ro": {
+    "nom": "să-ți decodezi farfuria",
+    "accroche": "fiecare masă e un _mic puzzle_",
+    "colonne": [
+     "să ghicești proteinele, carbohidrații și grăsimile e un joc ciudat de distractiv care te învață ce mănânci",
+     "acum îmi verific ghicirile cu aplicația calyra: o poză arată proteinele, carbohidrații și grăsimile"
+    ],
+    "chute": "întâi ghicește, apoi verifică, o săptămână"
+   },
+   "hu": {
+    "nom": "a tányér megfejtése",
+    "accroche": "minden étkezés egy _kis rejtvény_",
+    "colonne": [
+     "kitalálni egy étel fehérjéjét, szénhidrátját és zsírját fura, de jó játék, és megtanít, mit eszel",
+     "most a calyra alkalmazással ellenőrzöm a tippjeimet: egy fotó, és mutatja a makrókat"
+    ],
+    "chute": "előbb tippelj, aztán ellenőrizz, egy hétig"
+   },
+   "sr": {
+    "nom": "dešifrovanje tanjira",
+    "accroche": "svaki obrok je _mala zagonetka_",
+    "colonne": [
+     "pogađanje proteina, ugljenih hidrata i masti u obroku je čudno zabavna igra koja te uči šta jedeš",
+     "sada proveravam svoja nagađanja aplikacijom calyra: jedna slika i vidim makroe"
+    ],
+    "chute": "prvo pogodi, pa proveri, svaki obrok nedelju dana"
    },
    "pt-BR": {
-    "nom": "correr ao nascer do sol",
-    "accroche": "você termina _antes_ que o dia te _distraia_",
+    "nom": "decifrando o prato",
+    "accroche": "cada refeição é um _quebra-cabeça_",
     "colonne": [
-     "as ruas estão vazias, a luz é suave, e uma corrida cedo dá a um corpo inquieto onde gastar a _energia_",
-     "_dica_: eu uso o atala, um coach de corrida com ia que planeja minha semana em torno do meu objetivo"
+     "adivinhar a proteína, o carboidrato e a gordura de um prato é um jogo estranho e divertido que ensina o que você come",
+     "agora confiro meus palpites com o app calyra: uma foto e ele mostra os macros"
     ],
-    "chute": "deixe o tênis separado na noite anterior"
+    "chute": "primeiro chute, depois confira, por uma semana"
+   },
+   "fr": {
+    "nom": "décoder ton assiette",
+    "accroche": "chaque repas est un _petit puzzle_",
+    "colonne": [
+     "deviner les protéines, glucides et lipides d'un repas, c'est un jeu bizarrement fun qui t'apprend ce que tu manges",
+     "maintenant je vérifie avec l'appli calyra : une photo et elle montre les protéines, glucides et lipides"
+    ],
+    "chute": "devine d'abord, vérifie ensuite, pendant une semaine"
+   },
+   "it": {
+    "nom": "decifrare il tuo piatto",
+    "accroche": "ogni pasto è un _piccolo puzzle_",
+    "colonne": [
+     "indovinare proteine, carboidrati e grassi di un pasto è un gioco stranamente divertente che ti insegna cosa mangi",
+     "ora controllo con l'app calyra: una foto e mi mostra proteine, carboidrati e grassi"
+    ],
+    "chute": "prima indovina, poi controlla, per una settimana"
+   },
+   "es-419": {
+    "nom": "descifrar tu plato",
+    "accroche": "cada comida es un _pequeño rompecabezas_",
+    "colonne": [
+     "adivinar la proteína, los carbohidratos y la grasa de una comida es un juego raramente divertido que te enseña qué comes",
+     "ahora reviso con la app calyra: una foto y me muestra proteína, carbohidratos y grasa"
+    ],
+    "chute": "adivina primero, revisa después, una semana"
+   },
+   "el": {
+    "nom": "αποκωδικοποίησε το πιάτο",
+    "accroche": "κάθε γεύμα είναι _ένα μικρό_ παζλ",
+    "colonne": [
+     "να μαντεύεις πρωτεΐνη, υδατάνθρακες και λιπαρά είναι ένα παράξενα διασκεδαστικό παιχνίδι που σου μαθαίνει τι τρως",
+     "τώρα ελέγχω με την εφαρμογή calyra: μια φωτό και δείχνει πρωτεΐνη, υδατάνθρακες και λιπαρά"
+    ],
+    "chute": "μάντεψε πρώτα, έλεγξε μετά, για μια εβδομάδα"
    },
    "tr": {
-    "nom": "gün doğumunda koşu",
-    "accroche": "gün seni _dağıtmadan_ _önce_ bitirirsin",
+    "nom": "tabağını çözmek",
+    "accroche": "her öğün _küçük bir_ bulmaca",
     "colonne": [
-     "sokaklar boş, ışık yumuşak; sabah koşusu huzursuz bir bedene _enerjisini_ atacak bir yer verir",
-     "_ipucu_: atala uygulamasını kullanıyorum, haftamı hedefime göre planlayan bir yapay zeka koşu koçu"
+     "bir öğünün protein, karbonhidrat ve yağını tahmin etmek, ne yediğini öğreten tuhaf derecede eğlenceli bir oyun",
+     "artık tahminlerimi calyra uygulamasıyla kontrol ediyorum: tek fotoğraf, protein, karbonhidrat ve yağ"
     ],
-    "chute": "ayakkabılarını bir gece önceden hazırla"
+    "chute": "önce tahmin et, sonra kontrol et, bir hafta boyunca"
+   },
+   "lv": {
+    "nom": "atšifrēt savu šķīvi",
+    "accroche": "katra maltīte ir _maza mīkla_",
+    "colonne": [
+     "minēt maltītes olbaltumvielas, ogļhidrātus un taukus ir dīvaini jautra spēle, kas iemāca, ko tu ēd",
+     "tagad pārbaudu minējumus ar lietotni calyra: viena bilde, un redzu olbaltumvielas, ogļhidrātus, taukus"
+    ],
+    "chute": "vispirms min, tad pārbaudi, nedēļu katrā maltītē"
+   },
+   "cs": {
+    "nom": "luštit svůj talíř",
+    "accroche": "každé jídlo je _malý hlavolam_",
+    "colonne": [
+     "hádat bílkoviny, sacharidy a tuky v jídle je zvláštně zábavná hra, která tě naučí, co jíš",
+     "teď si odhady ověřuju v aplikaci calyra: jedna fotka a vidím bílkoviny, sacharidy a tuky"
+    ],
+    "chute": "nejdřív hádej, pak ověř, týden u každého jídla"
    }
   },
   {

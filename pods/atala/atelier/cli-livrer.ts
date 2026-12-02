@@ -6,9 +6,10 @@
 // label poste dans une seule langue, un post sans la sienne le laisserait à sec.
 // Rien n'est diffusé avant validation (à la main, ou toute seule 5 h après).
 //
-// Le label du pod (dos_donts_run) sert Atala : un deck par langue, LA slide où
-// le logo d'Atala est glissé parmi les « Do » marquée `position_app` (une seule,
-// jamais la couverture). Jamais de page d'appli entière (demande d'Adrien du 19/11).
+// Le label du pod (dos_donts_run) sert Calyra depuis le 01/12 (avant : Atala, en pause
+// depuis le 29/11) : un deck par langue, LA slide où le logo de Calyra est glissé
+// parmi les « Do » marquée `position_app` (une seule, jamais la couverture). Jamais
+// de page d'appli entière ; règles communes dans pods/CALYRA.md.
 //
 // Environnement : POD_JETON. --essai écrit le corps de la requête sur disque
 // au lieu de l'envoyer.
@@ -17,7 +18,7 @@ import { mkdirSync, readdirSync, readFileSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 import { appelPod, LANGUE_SOURCE, LANGUES, languesDuLabel, POD } from "./api.ts";
 import { metadonneesRestantes } from "./metadonnees.ts";
-import { ATALA, estSlideAtala, imagesSlide, languesCompletes, lirePost, RACINE, rendreSlide, textesSlide } from "./slides.ts";
+import { APP, estSlideApp, imagesSlide, languesCompletes, lirePost, RACINE, rendreSlide, textesSlide } from "./slides.ts";
 
 const args = process.argv.slice(2);
 const id = args[0];
@@ -47,25 +48,32 @@ if (incompletes.length) {
 if (!completes.includes(LANGUE_SOURCE)) throw new Error(`${id} : le deck ${LANGUE_SOURCE} n'est pas complet (titre, légende et chaque slide)`);
 if (!complement && !langues.includes(LANGUE_SOURCE)) throw new Error(`${id} : le deck ${LANGUE_SOURCE} part toujours avec un post neuf, ajoute-le à --langues`);
 if (!langues.length) throw new Error(`${id} : aucune langue à livrer`);
-// Le logo d'Atala : UNE vignette dans tout le post, parmi les « Do » d'une slide
+// Le logo de Calyra : UNE vignette dans tout le post, parmi les « Do » d'une slide
 // « do & don'ts » ou dans une grille « bonne » (`bon: true`), jamais en couverture.
-const atala = post.slides.flatMap((s, i) => (estSlideAtala(s) ? [i] : []));
-const logos = post.slides.reduce((n, s) => n + imagesSlide(s).filter((x) => x === ATALA).length, 0);
-if (atala.length !== 1 || logos !== 1) throw new Error(`${id} : le logo d'Atala une seule fois dans le post (trouvé ${logos}, slides ${atala.map((i) => i + 1).join(", ") || "aucune"})`);
-const sa = post.slides[atala[0]];
-if (sa.type === "couverture" || (sa.dont ?? []).includes(ATALA) || (sa.type === "grille" && !sa.bon)) {
-  throw new Error(`${id} : le logo d'Atala va parmi les « Do » (ou dans une grille « bonne »), jamais en couverture ni dans les « Don't »`);
+const app = post.slides.flatMap((s, i) => (estSlideApp(s) ? [i] : []));
+const logos = post.slides.reduce((n, s) => n + imagesSlide(s).filter((x) => x === APP).length, 0);
+if (app.length !== 1 || logos !== 1) throw new Error(`${id} : le logo de Calyra une seule fois dans le post (trouvé ${logos}, slides ${app.map((i) => i + 1).join(", ") || "aucune"})`);
+if (post.slides.some((s) => imagesSlide(s).includes("atala"))) throw new Error(`${id} : encore le logo d'Atala (le podz sert Calyra depuis le 01/12)`);
+const sa = post.slides[app[0]];
+if (sa.type === "couverture" || (sa.dont ?? []).includes(APP) || (sa.type === "grille" && !sa.bon)) {
+  throw new Error(`${id} : le logo de Calyra va parmi les « Do » (ou dans une grille « bonne »), jamais en couverture ni dans les « Don't »`);
 }
 if (post.slides[0]?.type !== "couverture") throw new Error(`${id} : la couverture d'abord`);
 if (post.slides.length < 4 || post.slides.length > 7) throw new Error(`${id} : 4 à 7 slides (trouvé ${post.slides.length})`);
-// Atala n'est écrit que dans la légende de son logo ; nulle part ailleurs, ni une concurrente.
-const CONCURRENTES = /pacewell|runna|nike\s*run\s*club|\bnrc\b|couch\s*(to|2)\s*5\s*k|c25k|runkeeper|runtastic|adidas\s+running\s+app|coopah|kiprun\s+pacer|campus\s+coach|runmotion|trainingpeaks|garmin\s+coach|none\s+to\s+run|trenara|runsmart|runcoach|mapmyrun|zombies,?\s+run|run\s+with\s+hal/i;
-const conc = post.slides.flatMap((s, i) => (langues.some((l) => CONCURRENTES.test(textesSlide(s, l))) || langues.some((l) => CONCURRENTES.test(post.legendes[l] ?? "")) ? [i + 1] : []));
-if (conc.length) throw new Error(`${id} : une appli concurrente d'Atala est citée (slides ${conc.join(", ")})`);
-const ailleurs = post.slides.flatMap((s, i) => (i !== atala[0] && langues.some((l) => /atala/i.test(textesSlide(s, l))) ? [i + 1] : []));
-if (ailleurs.length) throw new Error(`${id} : Atala citée hors de la slide de son logo (${ailleurs.join(", ")})`);
-const enLegende = langues.filter((l) => /atala/i.test(post.legendes[l] ?? "") || /atala/i.test(post.titre[l] ?? ""));
-if (enLegende.length) throw new Error(`${id} : pas d'Atala dans le titre ni la légende TikTok (${enLegende.join(", ")})`);
+// Calyra n'est écrite que dans la légende de son logo ; nulle part ailleurs, ni une autre appli (pods/CALYRA.md).
+const AUTRES = /\batala\b|\bsophia\b|\bartura\b|cal\s*ai|myfitnesspal|yazio|lifesum|foodvisor|\bmicron\b|lose\s*it|noom|cronometer|fatsecret|macrofactor|pacewell|runna|nike\s*run\s*club|strava|garmin|coopah|kiprun|campus\s+coach/i;
+const autres = post.slides.flatMap((s, i) => (langues.some((l) => AUTRES.test(textesSlide(s, l))) || langues.some((l) => AUTRES.test(post.legendes[l] ?? "")) ? [i + 1] : []));
+if (autres.length) throw new Error(`${id} : une autre appli que Calyra est citée (slides ${autres.join(", ")})`);
+// Formules interdites sur la slide Calyra (pods/CALYRA.md) : pub, précision promise.
+const PUB = /t[ée]l[ée]charg|download|lien en bio|link in bio|gratuit|\bfree\b|abonnement|exact|au gramme|100\s*%/i;
+const pub = langues.filter((l) => PUB.test(textesSlide(sa, l)));
+if (pub.length) throw new Error(`${id} : formule interdite sur la slide Calyra (${pub.join(", ")})`);
+const ailleurs = post.slides.flatMap((s, i) => (i !== app[0] && langues.some((l) => /calyra/i.test(textesSlide(s, l))) ? [i + 1] : []));
+if (ailleurs.length) throw new Error(`${id} : Calyra citée hors de la slide de son logo (${ailleurs.join(", ")})`);
+const sansNom = langues.filter((l) => !/calyra/i.test(textesSlide(sa, l)));
+if (sansNom.length) throw new Error(`${id} : la légende du logo nomme « l'appli Calyra » (${sansNom.join(", ")})`);
+const enLegende = langues.filter((l) => /calyra|atala/i.test(post.legendes[l] ?? "") || /calyra|atala/i.test(post.titre[l] ?? ""));
+if (enLegende.length) throw new Error(`${id} : pas d'appli dans le titre ni la légende TikTok (${enLegende.join(", ")})`);
 
 const decks: Record<string, { hashtags: string; slides: { position: number; jpeg_base64: string; position_app?: true }[] }> = {};
 for (const langue of langues) {
@@ -74,7 +82,7 @@ for (const langue of langues) {
     const jpeg = await rendreSlide(post, s, langue);
     const restes = metadonneesRestantes(jpeg);
     if (restes.length) throw new Error(`${langue} #${i + 1} : métadonnées ${restes.join(", ")}`);
-    slides.push({ position: i + 1, jpeg_base64: jpeg.toString("base64"), ...(estSlideAtala(s) ? { position_app: true as const } : {}) });
+    slides.push({ position: i + 1, jpeg_base64: jpeg.toString("base64"), ...(estSlideApp(s) ? { position_app: true as const } : {}) });
   }
   decks[langue] = { hashtags: post.legendes[langue], slides };
 }
@@ -109,9 +117,10 @@ const corps = {
 if (essai) {
   mkdirSync(essai, { recursive: true });
   writeFileSync(join(essai, `${id}.depot.json`), JSON.stringify(corps));
-  console.log(`${id} : écrit dans ${essai} (${Object.keys(decks).join(", ")}, logo Atala slide #${atala[0] + 1})`);
+  console.log(`${id} : écrit dans ${essai} (${Object.keys(decks).join(", ")}, logo Calyra slide #${app[0] + 1})`);
 } else {
   const r = await appelPod<{ id?: string; langues?: string[]; applications?: Record<string, string[]> }>(corps);
   if (!r.ok) throw new Error(`${id} : dépôt refusé : ${r.error}`);
+  if (r.applications && !r.applications.calyra) console.warn(`${id} : ATTENTION, l'OS range ce dépôt sous ${Object.keys(r.applications).join(", ")} et pas Calyra (migration 0899 pas appliquée ?)`);
   console.log(`${id} : déposé (livraison ${r.id}) · langues ${r.langues?.join(", ")}${r.applications ? ` · applications ${JSON.stringify(r.applications)}` : ""}`);
 }

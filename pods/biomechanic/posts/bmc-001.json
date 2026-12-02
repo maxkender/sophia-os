@@ -1,0 +1,795 @@
+{
+ "id": "bmc-001",
+ "source": {
+  "url": "https://www.tiktok.com/@thebiomechanic/photo/7695054241534168342",
+  "vues": 397500,
+  "publie_le": "2026-10-10",
+  "accroche": "Sports Tierlist For Optimal Health (Science based)"
+ },
+ "titre": {
+  "en": "running tierlist for optimal health",
+  "it": "tierlist della corsa per una salute ottimale",
+  "hu": "futó tierlist az optimális egészségért",
+  "sr": "tierlista trčanja za optimalno zdravlje",
+  "ro": "tierlist alergare pentru o sănătate optimă",
+  "de": "lauf-tierlist für optimale gesundheit",
+  "tr": "optimal sağlık için koşu tier listesi"
+ },
+ "legendes": {
+  "en": "most runners get this backwards 🏃 #running #health #biohacking #zone2 #fitness",
+  "it": "quasi tutti i runner la fanno al contrario 🏃 #corsa #salute #running #zona2 #fitness",
+  "hu": "a legtöbb futó fordítva csinálja 🏃 #futás #egészség #biohacking #zóna2 #fitness",
+  "sr": "većina trkača ovo radi naopako 🏃 #trčanje #zdravlje #biohacking #zona2 #fitnes",
+  "ro": "majoritatea alergătorilor fac invers 🏃 #alergare #sănătate #biohacking #zona2 #fitness",
+  "de": "die meisten läufer machen es genau falsch herum 🏃 #laufen #gesundheit #biohacking #zone2 #fitness",
+  "tr": "çoğu koşucu bunu tam tersinden yapıyor 🏃 #koşu #sağlık #biohacking #zone2 #fitness"
+ },
+ "musique": {
+  "titre": "Becha (Sped Up)",
+  "url": "https://www.tiktok.com/music/Becha-Sped-Up-7680166793501575185"
+ },
+ "notes": "Preuve : « Sports Tierlist For Optimal Health (Science based) » de @thebiomechanic (397,5 k vues, 10/10), même famille d'accroche que son tube « Morning Tierlist » (717,6 k) ; même gabarit (couverture : tête au cerveau, titre Playfair, croquis, jauge CORTISOL ; un élément par slide de F à S, nom, deux paragraphes, photo). Slide Atala (11) : le S tier « Easy Zone 2 Runs », une coureuse de la banque (label de course) et le logo d'Atala à côté ; texte réécrit le 20/11 selon le prompt placement_atala (voix TU, forme « a running coach app like Atala », un argument : l'allure, quand ralentir), à la place du cta A. Toutes les photos viennent des banques de course de l'OS (male_run, clean_girl_run, classic_girl_run), demande d'Adrien du 20/11 ; aucune marque lisible. Faits : ~80 % d'entraînement à allure facile chez les athlètes d'endurance (Seiler, polarisé) ; un effort intense dans l'heure avant le coucher peut retarder l'endormissement (Stutz et al., Sports Med 2019), un effort modéré non ; les intervalles améliorent la VO2 max (méta-analyses HIIT) ; la lumière du matin cale l'horloge interne. Rien de médical (pas de complément, pas de produit). Images de couverture : Seedream (images/dessins). | 01/12 : Atala remplacée par Calyra ; redéposé comme post neuf bmc-001 (le bm-001 validé servait Atala, qui est en pause), sans logo à la demande d'Adrien (ordre d'Adrien, migration 0899, pods/CALYRA.md) : la slide 11 devient l'élément Calyra « Eating Enough Around Runs » au même tier, une photo de repas de la banque et le logo de Calyra ; le reste du post est inchangé. Chiffres de repas donnés comme estimations, jamais garantis.",
+ "banque": {
+  "images/banque/effort-max.jpg": "22c9b504-90cd-429d-ad86-3cec30b6e3c1",
+  "images/banque/genou.jpg": "aa8cde8e-3d5f-45f4-a305-62dfa711b638",
+  "images/banque/nuit.jpg": "30031fd5-ea01-4d38-817f-d11363ca6a80",
+  "images/banque/depart.jpg": "0ac2960d-04e8-403d-9a63-8acfa558e1cf",
+  "images/banque/tapis.jpg": "0409af69-3962-4498-bdca-e3f5d15af977",
+  "images/banque/boucle.jpg": "010be0ee-6a13-47a2-85d2-b67022149dcf",
+  "images/banque/piste.jpg": "5aadac81-9008-4fe7-9e87-cb8e6d6f901e",
+  "images/banque/groupe.jpg": "3955cda1-90eb-458e-baae-1fc4ff4a1dfa",
+  "images/banque/lever-soleil.jpg": "24c63301-733c-4750-b5f9-cd0f040261ce",
+  "images/banque/repos.jpg": "0f7919eb-6899-49e4-bf31-b2618cf25acf",
+  "images/banque/cy-001.jpg": "09434366-cf2c-401b-b1df-fea14d476ec8"
+ },
+ "slides": [
+  {
+   "type": "couverture",
+   "icone": "images/dessins/tete.png",
+   "dessin": "images/dessins/coureurs.jpg",
+   "en": {
+    "lignes": [
+     "Running Tierlist",
+     "For *Optimal* Health"
+    ],
+    "note": "(Science based)"
+   },
+   "it": {
+    "lignes": [
+     "Tierlist della Corsa",
+     "Salute *Ottimale*"
+    ],
+    "note": "(Basata sulla scienza)"
+   },
+   "hu": {
+    "lignes": [
+     "Futó Tierlist",
+     "*Optimális* Egészség"
+    ],
+    "note": "(Tudományosan megalapozva)"
+   },
+   "sr": {
+    "lignes": [
+     "Tierlista Trčanja",
+     "*Optimalno* Zdravlje"
+    ],
+    "note": "(Naučno zasnovano)"
+   },
+   "ro": {
+    "lignes": [
+     "Tierlist Alergare",
+     "Sănătate *Optimă*"
+    ],
+    "note": "(Bazat pe știință)"
+   },
+   "de": {
+    "lignes": [
+     "Lauf Tierlist",
+     "*Optimal* Gesund"
+    ],
+    "note": "(Wissenschaftlich belegt)"
+   },
+   "tr": {
+    "lignes": [
+     "Koşu Tier Listesi",
+     "*Optimal* Sağlık"
+    ],
+    "note": "(Bilime dayalı)"
+   }
+  },
+  {
+   "type": "tier",
+   "photo": "images/banque/effort-max.jpg",
+   "cadrage": {
+    "y": 0.55
+   },
+   "en": {
+    "tier": "F",
+    "nom": "Max Effort Every Run",
+    "paragraphes": [
+     "Every run turns into a race. Your heart rate sits near its ceiling, stress hormones stay high, and your legs never get the easy days they need to repair.",
+     "Elite endurance athletes do roughly 80% of their training at an easy pace. Going all-out every day is the fastest way to stall, get hurt and quit."
+    ]
+   },
+   "it": {
+    "tier": "F",
+    "nom": "Ogni Corsa a Tutta",
+    "paragraphes": [
+     "Ogni uscita diventa una gara. Il cuore resta vicino al massimo, gli ormoni dello stress restano alti e le gambe non hanno mai giorni facili per ripararsi.",
+     "Gli atleti di resistenza d'élite fanno circa l'80% dell'allenamento a ritmo facile. Andare a tutta ogni giorno è il modo più veloce per bloccarsi e farsi male."
+    ]
+   },
+   "hu": {
+    "tier": "F",
+    "nom": "Minden Futás Maxon",
+    "paragraphes": [
+     "Minden futásból verseny lesz. A pulzus a plafon közelében, a stresszhormonok magasan, a lábad pedig sosem kap könnyű napot a regenerálódáshoz.",
+     "Az élvonalbeli állóképességi sportolók edzésük nagyjából 80%-át könnyű tempóban végzik. A mindennapos maximum a leggyorsabb út a sérülésig."
+    ]
+   },
+   "sr": {
+    "tier": "F",
+    "nom": "Svako Trčanje na Maksimum",
+    "paragraphes": [
+     "Svako trčanje postane trka. Puls je blizu plafona, hormoni stresa ostaju visoki, a noge nikad nemaju lake dane da se oporave.",
+     "Vrhunski sportisti izdržljivosti rade oko 80% treninga laganim tempom. Maksimum svaki dan je najbrži put do stagnacije i povrede."
+    ]
+   },
+   "ro": {
+    "tier": "F",
+    "nom": "Efort Maxim la Fiecare Ieșire",
+    "paragraphes": [
+     "Fiecare alergare devine o cursă. Pulsul stă aproape de maxim, hormonii de stres rămân sus, iar picioarele nu primesc zilele ușoare de care au nevoie.",
+     "Sportivii de anduranță de elită fac cam 80% din antrenament în ritm ușor. Totul la maxim zilnic e calea rapidă spre stagnare, accidentări și abandon."
+    ]
+   },
+   "de": {
+    "tier": "F",
+    "nom": "Jeder Lauf Am Limit",
+    "paragraphes": [
+     "Jeder Lauf wird zum Rennen. Dein Puls bleibt nahe am Maximum, die Stresshormone bleiben hoch, und deine Beine bekommen nie die lockeren Tage zur Erholung.",
+     "Ausdauerprofis machen rund 80 % ihres Trainings in lockerem Tempo. Jeden Tag Vollgas ist der schnellste Weg zu Stillstand, Verletzung und Aufgeben."
+    ]
+   },
+   "tr": {
+    "tier": "F",
+    "nom": "Her Koşuda Maksimum Efor",
+    "paragraphes": [
+     "Her koşu bir yarışa dönüşüyor. Nabzın tavana yakın kalıyor, stres hormonları yüksek ve bacakların toparlanmak için gereken kolay günleri hiç görmüyor.",
+     "Elit dayanıklılık sporcuları antrenmanlarının yaklaşık %80'ini kolay tempoda yapar. Her gün son gaz gitmek tıkanmanın, sakatlanmanın ve bırakmanın en hızlı yolu."
+    ]
+   }
+  },
+  {
+   "type": "tier",
+   "photo": "images/banque/genou.jpg",
+   "cadrage": {
+    "y": 0.55
+   },
+   "en": {
+    "tier": "F",
+    "nom": "Running Through Pain",
+    "paragraphes": [
+     "Ignoring a sharp pain that changes your stride. You start limping without noticing, and the load shifts onto joints and tendons that were never meant to carry it.",
+     "Soreness is normal. Pain that gets worse as you run is a signal to stop, rest and get it checked."
+    ]
+   },
+   "it": {
+    "tier": "F",
+    "nom": "Correre col Dolore",
+    "paragraphes": [
+     "Ignori un dolore acuto che cambia la tua falcata. Inizi a zoppicare senza accorgertene e il carico passa su articolazioni e tendini non fatti per reggerlo.",
+     "L'indolenzimento è normale. Un dolore che peggiora mentre corri è un segnale: fermati, riposa e fatti controllare."
+    ]
+   },
+   "hu": {
+    "tier": "F",
+    "nom": "Futás Fájdalommal",
+    "paragraphes": [
+     "Nem figyelsz egy éles fájdalomra, ami megváltoztatja a lépésed. Észrevétlenül sántítani kezdesz, és a terhelés olyan ízületekre kerül, amik nem erre valók.",
+     "Az izomláz normális. Ha a fájdalom futás közben erősödik, állj meg, pihenj, és nézesd meg."
+    ]
+   },
+   "sr": {
+    "tier": "F",
+    "nom": "Trčanje Kroz Bol",
+    "paragraphes": [
+     "Ignorišeš oštar bol koji menja tvoj korak. Počneš da šepaš a da ne primetiš, i opterećenje prelazi na zglobove i tetive koji nisu za to.",
+     "Upala mišića je normalna. Bol koji se pojačava dok trčiš znači: stani, odmori i proveri."
+    ]
+   },
+   "ro": {
+    "tier": "F",
+    "nom": "Alergat cu Durere",
+    "paragraphes": [
+     "Ignori o durere ascuțită care îți schimbă pasul. Începi să șchiopătezi fără să observi, iar efortul trece pe articulații și tendoane nepregătite.",
+     "Febra musculară e normală. Durerea care crește în timp ce alergi e semnalul să te oprești, să te odihnești și să mergi la control."
+    ]
+   },
+   "de": {
+    "tier": "F",
+    "nom": "Trotz Schmerzen Laufen",
+    "paragraphes": [
+     "Einen stechenden Schmerz ignorieren, der deinen Schritt verändert. Du hinkst, ohne es zu merken, und die Last geht auf Gelenke und Sehnen, die dafür nicht gemacht sind.",
+     "Muskelkater ist normal. Schmerz, der beim Laufen stärker wird, heißt: aufhören, ausruhen und abklären lassen."
+    ]
+   },
+   "tr": {
+    "tier": "F",
+    "nom": "Ağrıya Rağmen Koşmak",
+    "paragraphes": [
+     "Adımını değiştiren keskin bir ağrıyı görmezden gelmek. Fark etmeden topallamaya başlarsın ve yük, bunu taşımak için yapılmamış eklem ve tendonlara biner.",
+     "Kas ağrısı normaldir. Koştukça artan ağrı ise durman, dinlenmen ve kontrol ettirmen gerektiğinin işaretidir."
+    ]
+   }
+  },
+  {
+   "type": "tier",
+   "photo": "images/banque/nuit.jpg",
+   "cadrage": {
+    "y": 0.6
+   },
+   "en": {
+    "tier": "D",
+    "nom": "Hard Sessions Right Before Bed",
+    "paragraphes": [
+     "A brutal interval session at 10 PM keeps your heart rate and core temperature up right when your body is trying to wind down.",
+     "Easy evening runs are fine for most people. It's the hard efforts in the last hour before bed that can push back your sleep."
+    ]
+   },
+   "it": {
+    "tier": "D",
+    "nom": "Lavori Duri Prima di Dormire",
+    "paragraphes": [
+     "Delle ripetute durissime alle 22 tengono alti battito e temperatura proprio quando il corpo prova a rallentare.",
+     "Una corsetta serale va bene per quasi tutti. Sono gli sforzi duri nell'ultima ora prima di dormire a spostare il sonno."
+    ]
+   },
+   "hu": {
+    "tier": "D",
+    "nom": "Kemény Edzés Lefekvés Előtt",
+    "paragraphes": [
+     "Egy brutális intervallum este 10-kor magasan tartja a pulzust és a testhőt, pont amikor a tested lassítani próbál.",
+     "Egy könnyű esti futás a legtöbb embernek rendben van. A lefekvés előtti utolsó óra kemény edzése tolja el az alvást."
+    ]
+   },
+   "sr": {
+    "tier": "D",
+    "nom": "Teški Treninzi Pred Spavanje",
+    "paragraphes": [
+     "Brutalni intervali u 22h drže puls i temperaturu visoko baš kad telo pokušava da uspori.",
+     "Lagano večernje trčanje je u redu za većinu. Teški napori u poslednjem satu pred spavanje pomeraju san."
+    ]
+   },
+   "ro": {
+    "tier": "D",
+    "nom": "Antrenament Greu Seara Târziu",
+    "paragraphes": [
+     "Un antrenament brutal cu intervale la 22:00 îți ține pulsul și temperatura sus exact când corpul încearcă să se liniștească.",
+     "Alergările ușoare de seară sunt în regulă pentru majoritatea. Eforturile grele din ultima oră înainte de culcare îți pot amâna somnul."
+    ]
+   },
+   "de": {
+    "tier": "D",
+    "nom": "Harte Einheiten Vor Dem Schlafen",
+    "paragraphes": [
+     "Ein brutales Intervalltraining um 22 Uhr hält Puls und Körpertemperatur oben, genau wenn dein Körper runterfahren will.",
+     "Lockere Abendläufe sind für die meisten okay. Harte Einheiten in der letzten Stunde vor dem Schlafen können den Schlaf verschieben."
+    ]
+   },
+   "tr": {
+    "tier": "D",
+    "nom": "Yatmadan Hemen Önce Sert Antrenman",
+    "paragraphes": [
+     "Gece 10'da yapılan acımasız bir interval, vücudun yavaşlamaya çalıştığı anda nabzını ve iç ısını yüksek tutar.",
+     "Akşam yapılan kolay koşular çoğu insan için sorun değil. Uykunu geciktirebilen, yatmadan önceki son saatteki sert eforlardır."
+    ]
+   }
+  },
+  {
+   "type": "tier",
+   "photo": "images/banque/depart.jpg",
+   "cadrage": {
+    "y": 0.38
+   },
+   "en": {
+    "tier": "D",
+    "nom": "Skipping the Warm-Up",
+    "paragraphes": [
+     "Going from the sofa straight into fast running. Cold muscles and stiff joints take the full load before blood flow and body temperature have caught up.",
+     "Five to ten minutes of easy jogging and a few drills make the first fast effort feel smoother and safer."
+    ]
+   },
+   "it": {
+    "tier": "D",
+    "nom": "Saltare il Riscaldamento",
+    "paragraphes": [
+     "Dal divano direttamente alla corsa veloce. Muscoli freddi e articolazioni rigide prendono tutto il carico prima che il corpo si scaldi.",
+     "Da cinque a dieci minuti di corsa lenta e qualche esercizio rendono il primo sforzo più fluido e più sicuro."
+    ]
+   },
+   "hu": {
+    "tier": "D",
+    "nom": "Bemelegítés Nélkül",
+    "paragraphes": [
+     "A kanapéról egyenesen gyors futásba. A hideg izmok és merev ízületek kapják az egész terhelést.",
+     "Öt-tíz perc kocogás és néhány gyakorlat simábbá és biztonságosabbá teszi az első gyors szakaszt."
+    ]
+   },
+   "sr": {
+    "tier": "D",
+    "nom": "Bez Zagrevanja",
+    "paragraphes": [
+     "Sa kauča pravo u brzo trčanje. Hladni mišići i ukočeni zglobovi primaju ceo teret pre nego što se telo zagreje.",
+     "Pet do deset minuta laganog trčanja i nekoliko vežbi čine prvi brzi deo lakšim i bezbednijim."
+    ]
+   },
+   "ro": {
+    "tier": "D",
+    "nom": "Fără Încălzire",
+    "paragraphes": [
+     "Direct de pe canapea la alergare rapidă. Mușchii reci și articulațiile rigide preiau tot efortul înainte ca sângele și temperatura să se adapteze.",
+     "Cinci-zece minute de jogging ușor și câteva exerciții fac primul efort rapid mai fluid și mai sigur."
+    ]
+   },
+   "de": {
+    "tier": "D",
+    "nom": "Ohne Aufwärmen",
+    "paragraphes": [
+     "Vom Sofa direkt ins schnelle Laufen. Kalte Muskeln und steife Gelenke tragen die volle Last, bevor Durchblutung und Körperwärme nachkommen.",
+     "Fünf bis zehn Minuten lockeres Joggen und ein paar Übungen machen die erste schnelle Belastung runder und sicherer."
+    ]
+   },
+   "tr": {
+    "tier": "D",
+    "nom": "Isınmayı Atlamak",
+    "paragraphes": [
+     "Kanepeden doğrudan hızlı koşuya geçmek. Kan akışı ve vücut ısısı yetişmeden soğuk kaslar ve sert eklemler tüm yükü alır.",
+     "Beş ila on dakikalık kolay bir jog ve birkaç drill, ilk hızlı eforu daha akıcı ve güvenli hissettirir."
+    ]
+   }
+  },
+  {
+   "type": "tier",
+   "photo": "images/banque/tapis.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "tier": "C",
+    "nom": "Treadmill Only",
+    "paragraphes": [
+     "Great when it's dark, icy or pouring. The pace is controlled and the belt is forgiving on your legs.",
+     "But you miss the daylight, the fresh air and the small balance corrections that uneven ground asks of your feet and ankles."
+    ]
+   },
+   "it": {
+    "tier": "C",
+    "nom": "Solo Tapis Roulant",
+    "paragraphes": [
+     "Perfetto quando è buio, ghiacciato o diluvia. Il ritmo è controllato e il nastro è gentile con le gambe.",
+     "Ma perdi la luce del giorno, l'aria aperta e i piccoli aggiustamenti di equilibrio che il terreno irregolare chiede a piedi e caviglie."
+    ]
+   },
+   "hu": {
+    "tier": "C",
+    "nom": "Csak Futópad",
+    "paragraphes": [
+     "Tökéletes, ha sötét van, jeges az út vagy szakad az eső. A tempó kontrollált, a szalag kíméli a lábad.",
+     "De kimarad a nappali fény, a friss levegő és az egyensúly apró korrekciói, amiket az egyenetlen talaj kér."
+    ]
+   },
+   "sr": {
+    "tier": "C",
+    "nom": "Samo Traka",
+    "paragraphes": [
+     "Savršena kad je mrak, led ili pljusak. Tempo je kontrolisan, a traka štedi noge.",
+     "Ali propuštaš dnevno svetlo, svež vazduh i sitne korekcije ravnoteže koje neravan teren traži od stopala i članaka."
+    ]
+   },
+   "ro": {
+    "tier": "C",
+    "nom": "Doar pe Bandă",
+    "paragraphes": [
+     "Perfectă când e întuneric, polei sau ploaie. Ritmul e controlat, iar banda e blândă cu picioarele.",
+     "Dar pierzi lumina zilei, aerul curat și micile corecții de echilibru pe care terenul denivelat le cere gleznelor."
+    ]
+   },
+   "de": {
+    "tier": "C",
+    "nom": "Nur Laufband",
+    "paragraphes": [
+     "Super, wenn es dunkel, glatt oder verregnet ist. Das Tempo ist kontrolliert und das Band schont deine Beine.",
+     "Aber dir fehlen Tageslicht, frische Luft und die kleinen Balance-Korrekturen, die unebener Boden von Füßen und Knöcheln verlangt."
+    ]
+   },
+   "tr": {
+    "tier": "C",
+    "nom": "Sadece Koşu Bandı",
+    "paragraphes": [
+     "Hava karanlık, buzlu ya da sağanak yağışlıyken harika. Tempo kontrol altında ve bant bacaklarına karşı yumuşak.",
+     "Ama gün ışığını, temiz havayı ve engebeli zeminin ayak ve bileklerinden istediği küçük denge düzeltmelerini kaçırırsın."
+    ]
+   }
+  },
+  {
+   "type": "tier",
+   "photo": "images/banque/boucle.jpg",
+   "cadrage": {
+    "y": 0.6
+   },
+   "en": {
+    "tier": "C",
+    "nom": "Same Loop, Same Pace",
+    "paragraphes": [
+     "Same route, same speed, whenever you feel like it. Better than nothing, but your body adapts to the same stimulus and progress flattens out.",
+     "Without a mix of easy days, faster days and rest, it's hard to tell if you're getting fitter or just getting tired."
+    ]
+   },
+   "it": {
+    "tier": "C",
+    "nom": "Stesso Giro, Stesso Ritmo",
+    "paragraphes": [
+     "Stesso percorso, stessa velocità, quando ti va. Meglio di niente, ma il corpo si abitua e i progressi si fermano.",
+     "Senza giorni facili, giorni veloci e riposo, è difficile capire se stai migliorando o se sei solo stanco."
+    ]
+   },
+   "hu": {
+    "tier": "C",
+    "nom": "Ugyanaz a Kör, Ugyanaz a Tempó",
+    "paragraphes": [
+     "Ugyanaz az útvonal, ugyanaz a sebesség, amikor kedved van. Jobb a semminél, de a tested megszokja, és a fejlődés megáll.",
+     "Könnyű napok, gyors napok és pihenő nélkül nehéz megmondani, hogy fittebb vagy, vagy csak fáradt."
+    ]
+   },
+   "sr": {
+    "tier": "C",
+    "nom": "Isti Krug, Isti Tempo",
+    "paragraphes": [
+     "Ista ruta, ista brzina, kad ti se trči. Bolje nego ništa, ali telo se navikne i napredak stane.",
+     "Bez lakih dana, bržih dana i odmora teško je reći da li si u boljoj formi ili samo umoran."
+    ]
+   },
+   "ro": {
+    "tier": "C",
+    "nom": "Același Traseu, Același Ritm",
+    "paragraphes": [
+     "Același traseu, aceeași viteză, când ai chef. Mai bine decât nimic, dar corpul se obișnuiește cu același stimul și progresul se oprește.",
+     "Fără zile ușoare, zile rapide și pauze, e greu să știi dacă devii mai în formă sau doar mai obosit."
+    ]
+   },
+   "de": {
+    "tier": "C",
+    "nom": "Gleiche Runde, Gleiches Tempo",
+    "paragraphes": [
+     "Gleiche Strecke, gleiches Tempo, wann immer du Lust hast. Besser als nichts, aber dein Körper gewöhnt sich an den Reiz und der Fortschritt stockt.",
+     "Ohne Mix aus lockeren Tagen, schnellen Tagen und Pausen merkst du kaum, ob du fitter oder nur müder wirst."
+    ]
+   },
+   "tr": {
+    "tier": "C",
+    "nom": "Aynı Tur, Aynı Tempo",
+    "paragraphes": [
+     "Aynı rota, aynı hız, canın ne zaman isterse. Hiç yoktan iyidir ama vücudun aynı uyarana alışır ve gelişim durur.",
+     "Kolay günler, hızlı günler ve dinlenme karışımı olmadan, formda mı olduğunu yoksa sadece yorgun mu olduğunu anlamak zordur."
+    ]
+   }
+  },
+  {
+   "type": "tier",
+   "photo": "images/banque/piste.jpg",
+   "cadrage": {
+    "y": 0.45
+   },
+   "en": {
+    "tier": "B",
+    "nom": "Weekly Track Intervals",
+    "paragraphes": [
+     "Short, fast repeats with recovery in between. Interval training is one of the most effective ways to raise your VO2 max, a key marker of fitness.",
+     "It only misses A tier because it's demanding: one session a week is plenty, on top of easy running."
+    ]
+   },
+   "it": {
+    "tier": "B",
+    "nom": "Ripetute in Pista",
+    "paragraphes": [
+     "Tratti brevi e veloci con recupero in mezzo. Le ripetute sono uno dei modi più efficaci per alzare il VO2 max, un indicatore chiave della forma.",
+     "Manca la A solo perché sono impegnative: una seduta a settimana basta, oltre alla corsa facile."
+    ]
+   },
+   "hu": {
+    "tier": "B",
+    "nom": "Heti Pályás Intervallum",
+    "paragraphes": [
+     "Rövid, gyors szakaszok pihenővel. Az intervallum az egyik leghatékonyabb módja a VO2 max, az erőnlét kulcsmutatója emelésének.",
+     "Csak azért nem A, mert megterhelő: heti egy alkalom bőven elég a könnyű futás mellett."
+    ]
+   },
+   "sr": {
+    "tier": "B",
+    "nom": "Nedeljni Intervali na Stazi",
+    "paragraphes": [
+     "Kratke, brze deonice sa odmorom između. Intervali su jedan od najefikasnijih načina da podigneš VO2 max, ključni pokazatelj forme.",
+     "Nije A samo zato što su zahtevni: jedan trening nedeljno je dovoljan, uz lagano trčanje."
+    ]
+   },
+   "ro": {
+    "tier": "B",
+    "nom": "Intervale pe Pistă",
+    "paragraphes": [
+     "Repetări scurte și rapide, cu pauze între ele. Intervalele sunt printre cele mai eficiente moduri de a-ți crește VO2 max, un indicator cheie al formei.",
+     "Ratează nivelul A doar pentru că sunt solicitante: o sesiune pe săptămână e destul, pe lângă alergările ușoare."
+    ]
+   },
+   "de": {
+    "tier": "B",
+    "nom": "Wöchentliche Intervalle",
+    "paragraphes": [
+     "Kurze, schnelle Wiederholungen mit Pausen dazwischen. Intervalle gehören zu den besten Mitteln, um die VO2max zu steigern, ein Schlüsselwert für Fitness.",
+     "Nur kein A, weil es fordernd ist: eine Einheit pro Woche reicht, zusätzlich zu lockeren Läufen."
+    ]
+   },
+   "tr": {
+    "tier": "B",
+    "nom": "Haftalık Pist İntervalleri",
+    "paragraphes": [
+     "Aralarında toparlanma olan kısa, hızlı tekrarlar. İnterval antrenmanı, formun temel göstergesi olan VO2 max'ı yükseltmenin en etkili yollarından biri.",
+     "A tier'ı sadece zorlayıcı olduğu için kaçırıyor: kolay koşulara ek olarak haftada bir seans fazlasıyla yeterli."
+    ]
+   }
+  },
+  {
+   "type": "tier",
+   "photo": "images/banque/groupe.jpg",
+   "cadrage": {
+    "y": 0.55
+   },
+   "en": {
+    "tier": "B",
+    "nom": "Running With Friends",
+    "paragraphes": [
+     "A run club or a friend waiting at 7 AM. Showing up is easier when someone is counting on you, and the miles go by faster when you talk.",
+     "Just keep the easy days easy: group runs have a habit of turning into races."
+    ]
+   },
+   "it": {
+    "tier": "B",
+    "nom": "Correre con gli Amici",
+    "paragraphes": [
+     "Un gruppo di corsa o un amico che ti aspetta alle 7. Presentarsi è più facile quando qualcuno conta su di te.",
+     "Tieni facili i giorni facili: le corse di gruppo tendono a trasformarsi in gare."
+    ]
+   },
+   "hu": {
+    "tier": "B",
+    "nom": "Futás Barátokkal",
+    "paragraphes": [
+     "Egy futóklub vagy egy barát, aki reggel 7-kor vár. Könnyebb megjelenni, ha valaki számít rád.",
+     "Csak a könnyű napok maradjanak könnyűek: a csoportos futás hajlamos versennyé válni."
+    ]
+   },
+   "sr": {
+    "tier": "B",
+    "nom": "Trčanje sa Prijateljima",
+    "paragraphes": [
+     "Trkački klub ili prijatelj koji te čeka u 7 ujutru. Lakše je doći kad neko računa na tebe.",
+     "Samo neka laki dani ostanu laki: grupna trčanja često postanu trka."
+    ]
+   },
+   "ro": {
+    "tier": "B",
+    "nom": "Alergat cu Prietenii",
+    "paragraphes": [
+     "Un club de alergare sau un prieten care te așteaptă la 7. Vii mai ușor când cineva contează pe tine, iar kilometrii trec mai repede vorbind.",
+     "Doar ține zilele ușoare ușoare: alergările în grup au obiceiul să devină curse."
+    ]
+   },
+   "de": {
+    "tier": "B",
+    "nom": "Laufen Mit Freunden",
+    "paragraphes": [
+     "Ein Lauftreff oder ein Freund, der um 7 Uhr wartet. Hingehen fällt leichter, wenn jemand auf dich zählt, und beim Reden vergehen die Kilometer schneller.",
+     "Halte nur die lockeren Tage locker: Gruppenläufe werden gern zum Rennen."
+    ]
+   },
+   "tr": {
+    "tier": "B",
+    "nom": "Arkadaşlarla Koşmak",
+    "paragraphes": [
+     "Bir koşu kulübü ya da sabah 7'de seni bekleyen bir arkadaş. Biri sana güvenirken gitmek daha kolay ve konuşunca kilometreler daha hızlı geçer.",
+     "Sadece kolay günleri kolay tut: grup koşuları yarışa dönme eğilimindedir."
+    ]
+   }
+  },
+  {
+   "type": "tier",
+   "photo": "images/banque/lever-soleil.jpg",
+   "cadrage": {
+    "y": 0.45
+   },
+   "en": {
+    "tier": "A",
+    "nom": "Sunrise Runs",
+    "paragraphes": [
+     "Morning daylight is one of the strongest signals for your internal clock, and a run is the easiest way to get outside for it.",
+     "Done early, it's also done: no meeting, no late night and no excuse can cancel it."
+    ]
+   },
+   "it": {
+    "tier": "A",
+    "nom": "Corse all'Alba",
+    "paragraphes": [
+     "La luce del mattino è uno dei segnali più forti per il tuo orologio interno, e correre è il modo più facile per prenderla.",
+     "Fatta presto, è fatta: nessuna riunione, nessuna serata e nessuna scusa può cancellarla."
+    ]
+   },
+   "hu": {
+    "tier": "A",
+    "nom": "Napfelkeltés Futás",
+    "paragraphes": [
+     "A reggeli fény az egyik legerősebb jel a belső órádnak, és egy futás a legkönnyebb módja, hogy kijuss érte.",
+     "Korán letudva kész is: se meeting, se késő este, se kifogás nem húzhatja át."
+    ]
+   },
+   "sr": {
+    "tier": "A",
+    "nom": "Trčanje u Zoru",
+    "paragraphes": [
+     "Jutarnje svetlo je jedan od najjačih signala za tvoj unutrašnji sat, a trčanje je najlakši način da izađeš po njega.",
+     "Urađeno rano, urađeno je: nijedan sastanak, nijedno veče i nijedan izgovor ga ne mogu otkazati."
+    ]
+   },
+   "ro": {
+    "tier": "A",
+    "nom": "Alergări la Răsărit",
+    "paragraphes": [
+     "Lumina de dimineață e unul dintre cele mai puternice semnale pentru ceasul intern, iar alergarea e cel mai simplu mod de a ieși după ea.",
+     "Făcută devreme, e și bifată: nicio ședință, nicio seară lungă și nicio scuză nu o mai poate anula."
+    ]
+   },
+   "de": {
+    "tier": "A",
+    "nom": "Läufe Bei Sonnenaufgang",
+    "paragraphes": [
+     "Morgenlicht ist eines der stärksten Signale für deine innere Uhr, und ein Lauf ist der einfachste Weg, dafür rauszugehen.",
+     "Früh erledigt ist erledigt: kein Meeting, kein langer Abend und keine Ausrede kann ihn mehr streichen."
+    ]
+   },
+   "tr": {
+    "tier": "A",
+    "nom": "Gün Doğumu Koşuları",
+    "paragraphes": [
+     "Sabah gün ışığı iç saatin için en güçlü sinyallerden biri ve koşu, bunun için dışarı çıkmanın en kolay yolu.",
+     "Erken yapınca da bitmiş olur: ne toplantı, ne geç bir gece, ne de bir bahane onu iptal edebilir."
+    ]
+   }
+  },
+  {
+   "type": "calyra",
+   "photo": "images/banque/cy-001.jpg",
+   "format": "carre",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "tier": "S",
+    "nom": "Eating Enough Around Runs",
+    "paragraphes": [
+     "Running more means burning more. Many runners under-eat without noticing, and their legs feel heavy for days.",
+     "I snap my plates with the Calyra app to see the calories and protein, so I know I ate enough to recover."
+    ]
+   },
+   "it": {
+    "tier": "S",
+    "nom": "Mangiare Abbastanza",
+    "paragraphes": [
+     "Correre di più vuol dire bruciare di più. Molti runner mangiano troppo poco senza accorgersene, e le gambe restano pesanti per giorni.",
+     "Fotografo i miei piatti con l'app Calyra per vedere calorie e proteine, così so di aver mangiato abbastanza per recuperare."
+    ]
+   },
+   "hu": {
+    "tier": "S",
+    "nom": "Elég Étel a Futások Körül",
+    "paragraphes": [
+     "Több futás több égetést jelent. Sok futó észrevétlenül túl keveset eszik, és napokig nehéz a lába.",
+     "Lefotózom a tányéromat a Calyra alkalmazással, és látom a kalóriát meg a fehérjét, így tudom, hogy eleget ettem."
+    ]
+   },
+   "sr": {
+    "tier": "S",
+    "nom": "Dovoljno Hrane Uz Trčanje",
+    "paragraphes": [
+     "Više trčanja znači više potrošnje. Mnogi trkači jedu premalo a da ne primete, pa su im noge danima teške.",
+     "Slikam tanjir aplikacijom Calyra da vidim kalorije i proteine, pa znam da sam pojeo dovoljno za oporavak."
+    ]
+   },
+   "ro": {
+    "tier": "S",
+    "nom": "Mănâncă Destul Când Alergi",
+    "paragraphes": [
+     "Mai mult alergat înseamnă mai mult ars. Mulți alergători mănâncă prea puțin fără să observe, iar picioarele rămân grele zile întregi.",
+     "Îmi fotografiez farfuriile cu aplicația Calyra ca să văd caloriile și proteinele, așa știu că am mâncat destul."
+    ]
+   },
+   "de": {
+    "tier": "S",
+    "nom": "Genug Essen Rund Ums Laufen",
+    "paragraphes": [
+     "Mehr laufen heißt mehr verbrennen. Viele Läufer essen unbemerkt zu wenig, und ihre Beine sind tagelang schwer.",
+     "Ich fotografiere meine Teller mit der Calyra-App und sehe Kalorien und Eiweiß, so weiß ich, dass ich genug zur Erholung gegessen habe."
+    ]
+   },
+   "tr": {
+    "tier": "S",
+    "nom": "Koşular Etrafında Yeterince Yemek",
+    "paragraphes": [
+     "Daha çok koşmak daha çok yakmak demek. Birçok koşucu fark etmeden az yer ve bacakları günlerce ağır hisseder.",
+     "Kalori ve proteini görmek için tabaklarımı Calyra uygulamasıyla fotoğraflarım, böylece toparlanmak için yeterince yediğimi bilirim."
+    ]
+   }
+  },
+  {
+   "type": "tier",
+   "photo": "images/banque/repos.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "tier": "S",
+    "nom": "Planned Rest Days",
+    "paragraphes": [
+     "Training is the stimulus, recovery is where you actually get fitter. Muscles, tendons and bones adapt in the days between the runs.",
+     "One or two easy or full rest days a week keep you running for years, not weeks."
+    ]
+   },
+   "it": {
+    "tier": "S",
+    "nom": "Giorni di Riposo Pianificati",
+    "paragraphes": [
+     "L'allenamento è lo stimolo, il recupero è dove migliori davvero. Muscoli, tendini e ossa si adattano tra un'uscita e l'altra.",
+     "Uno o due giorni facili o di riposo a settimana ti fanno correre per anni, non per settimane."
+    ]
+   },
+   "hu": {
+    "tier": "S",
+    "nom": "Tervezett Pihenőnapok",
+    "paragraphes": [
+     "Az edzés az inger, a regeneráció az, ahol tényleg fejlődsz. Az izmok, inak és csontok a futások közti napokon alkalmazkodnak.",
+     "Heti egy-két könnyű vagy pihenőnap évekig futni hagy, nem csak hetekig."
+    ]
+   },
+   "sr": {
+    "tier": "S",
+    "nom": "Planirani Dani Odmora",
+    "paragraphes": [
+     "Trening je podsticaj, oporavak je mesto gde zaista napreduješ. Mišići, tetive i kosti se prilagođavaju između trčanja.",
+     "Jedan ili dva laka dana ili dana odmora nedeljno te drže u trčanju godinama, ne nedeljama."
+    ]
+   },
+   "ro": {
+    "tier": "S",
+    "nom": "Zile de Pauză Planificate",
+    "paragraphes": [
+     "Antrenamentul e stimulul, recuperarea e momentul în care chiar progresezi. Mușchii, tendoanele și oasele se adaptează între alergări.",
+     "Una sau două zile ușoare sau de pauză pe săptămână te țin alergând ani, nu săptămâni."
+    ]
+   },
+   "de": {
+    "tier": "S",
+    "nom": "Geplante Ruhetage",
+    "paragraphes": [
+     "Training ist der Reiz, Erholung ist, wo du wirklich fitter wirst. Muskeln, Sehnen und Knochen passen sich in den Tagen zwischen den Läufen an.",
+     "Ein oder zwei lockere oder ganz freie Tage pro Woche halten dich jahrelang am Laufen, nicht nur wochenlang."
+    ]
+   },
+   "tr": {
+    "tier": "S",
+    "nom": "Planlı Dinlenme Günleri",
+    "paragraphes": [
+     "Antrenman uyarandır, asıl formda olduğun yer toparlanmadır. Kaslar, tendonlar ve kemikler koşular arasındaki günlerde uyum sağlar.",
+     "Haftada bir veya iki kolay ya da tam dinlenme günü seni haftalarca değil, yıllarca koşturur."
+    ]
+   }
+  }
+ ]
+}

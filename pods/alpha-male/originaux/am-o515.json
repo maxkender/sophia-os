@@ -1,0 +1,48 @@
+{
+ "source_id": "am-o515",
+ "type_bleo": "full_test",
+ "titre": "How to hang lights on your house #men #home #holidays #diy #winter",
+ "musique_titre": "horizons",
+ "musique_url": "https://www.tiktok.com/music/horizons-7321516309459765250",
+ "inspirations": [],
+ "notes": "cta B. CTA : A = conseil « use a micro-learning app like the Sophia app », dernier item ; B = 1re personne, dernier item ; C = un item parmi d'autres au milieu, « on the Sophia app ». BLEO, 02/12. Full test du jour (9 sur 10, jauge : 10 sur 32 ; thèmes de saison). Accroche jamais faite chez nous : aucun « hang lights » dans donnees/label.json. reference_url : slides du deck de référence 7607721847295216898, vérifiées en 200. Toute la banque, sans tri de fond (Adrien, 17/11) ; images neuves (aucune déjà livrée par le podz, aucune partagée avec un autre post du jour) ; slide Sophia sans personne.  Angle de placement du label (node ../angle.mjs, 02/12) appliqué à la slide Sophia — sinon : être celui qui est intéressant dans la pièce.",
+ "slides": [
+  {
+   "position": 1,
+   "media_id": "ea121869",
+   "texte_overlay": "How to hang lights on your house",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7607721847295216898/1.jpg"
+  },
+  {
+   "position": 2,
+   "media_id": "88f65d09",
+   "texte_overlay": "1. Steady ladder, someone holding it",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7607721847295216898/2.jpg"
+  },
+  {
+   "position": 3,
+   "media_id": "ddeeb763",
+   "texte_overlay": "2. Measure the roofline first",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7607721847295216898/3.jpg"
+  },
+  {
+   "position": 4,
+   "media_id": "143e87b2",
+   "texte_overlay": "3. Clips, not nails",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7607721847295216898/4.jpg"
+  },
+  {
+   "position": 5,
+   "media_id": "27de3a23",
+   "texte_overlay": "4. Know how much power they draw\n\nThe guy who knows saves the night.",
+   "texte_sophia": "4. Know how much power they draw\n\nI learned it on the Sophia app.\nThe guy who knows saves the night.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7607721847295216898/5.jpg"
+  },
+  {
+   "position": 6,
+   "media_id": "f790c9b0",
+   "texte_overlay": "5. Put them on a timer",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7607721847295216898/6.jpg"
+  }
+ ]
+}

@@ -37,10 +37,10 @@
   "titre": "original sound",
   "url": "https://www.tiktok.com/music/original-sound-7695559841083427592"
  },
- "notes": "Full test (pas de post source) : « 5 sunday resets for a scattered brain », une accroche jamais faite chez nous, au ton de @traceygreen589 (ses listes de 5). Couverture : une IRM neuve (irm-038). Slide Atala sur une photo de course de la banque (499b4f60), slide Artura sur un tableau ou un musée de la banque (96ee3a56), cta A pour les deux. Les autres en Seedream.",
+ "notes": "Full test (pas de post source) : « 5 sunday resets for a scattered brain », une accroche jamais faite chez nous, au ton de @traceygreen589 (ses listes de 5). Couverture : une IRM neuve (irm-038). Slide Atala sur une photo de course de la banque (499b4f60), slide Artura sur un tableau ou un musée de la banque (96ee3a56), cta A pour les deux. Les autres en Seedream. · 01/12 : la slide Atala devient une slide Calyra (« planning healthy meals », angle « manger plus sain, comprendre son assiette » d'Adrien, photo de repas de la banque, sans logo ni « pro tip »).",
  "banque": {
-  "images/banque/c-grillage.jpg": "499b4f60-9262-4341-925c-8d08e1bbe433",
-  "images/banque/a-cherubin.jpg": "96ee3a56-2fc0-482a-9df0-737e47e70841"
+  "images/banque/a-cherubin.jpg": "96ee3a56-2fc0-482a-9df0-737e47e70841",
+  "images/banque/repas-038.jpg": "0966c717-c2f9-4d45-8ae5-7223a8ec76d9"
  },
  "slides": [
   {
@@ -223,136 +223,136 @@
    }
   },
   {
-   "type": "atala",
-   "photo": "images/banque/c-grillage.jpg",
+   "type": "calyra",
+   "photo": "images/banque/repas-038.jpg",
    "cadrage": {
-    "y": 0.88
+    "y": 0.5
    },
    "en": {
-    "nom": "one easy run",
-    "accroche": "slow, _outside_ and _no pressure_",
+    "nom": "planning healthy meals",
+    "accroche": "sunday is _menu day_",
     "colonne": [
-     "an easy sunday run clears the week out of your head, and a plan tells you how far is enough",
-     "_pro tip_: i use atala, an ai running coach that plans my week around my goal"
+     "deciding balanced meals once takes a whole category of choices off the busy days",
+     "i plan around what the calyra app showed me: more protein, more vegetables"
     ],
-    "chute": "run slow enough to talk"
-   },
-   "bg": {
-    "nom": "едно леко бягане",
-    "accroche": "бавно, _навън_ и _без натиск_",
-    "colonne": [
-     "лекото неделно бягане изчиства седмицата от главата ти, а планът ти казва колко е достатъчно",
-     "_съвет_: ползвам atala, ai треньор по бягане, който планира седмицата ми около целта ми"
-    ],
-    "chute": "бягай толкова бавно, че да можеш да говориш"
-   },
-   "cs": {
-    "nom": "jeden lehký běh",
-    "accroche": "pomalu, _venku_ a _bez tlaku_",
-    "colonne": [
-     "lehký nedělní běh vyčistí týden z hlavy a plán ti řekne, kolik stačí",
-     "_tip_: používám aplikaci atala, ai běžeckého trenéra, který plánuje můj týden podle mého cíle"
-    ],
-    "chute": "běž tak pomalu, abys mohl mluvit"
+    "chute": "write five dinners, shop once, done"
    },
    "de": {
-    "nom": "ein lockerer lauf",
-    "accroche": "langsam, _draußen_ und _ohne druck_",
+    "nom": "gesunde mahlzeiten planen",
+    "accroche": "sonntag ist _menütag_",
     "colonne": [
-     "ein lockerer sonntagslauf räumt die woche aus dem kopf, und ein plan sagt dir, wie weit reicht",
-     "_pro tipp_: ich nutze atala, einen ki-laufcoach, der meine woche um mein ziel herum plant"
+     "ausgewogene mahlzeiten einmal festzulegen nimmt an vollen tagen eine ganze sorte entscheidungen weg",
+     "ich plane nach dem, was die calyra-app mir gezeigt hat: mehr protein, mehr gemüse"
     ],
-    "chute": "lauf so langsam, dass du reden kannst"
+    "chute": "fünf abendessen, einmal einkaufen, fertig"
    },
-   "el": {
-    "nom": "ένα χαλαρό τρέξιμο",
-    "accroche": "αργά, _έξω_ και _χωρίς πίεση_",
+   "bg": {
+    "nom": "да планираш здравословни ястия",
+    "accroche": "неделята е _ден за меню_",
     "colonne": [
-     "ένα εύκολο κυριακάτικο τρέξιμο βγάζει την εβδομάδα από το κεφάλι σου, και ένα πλάνο σου λέει πόσο φτάνει",
-     "_μικρό tip_: χρησιμοποιώ το atala, έναν ai προπονητή τρεξίματος που οργανώνει την εβδομάδα μου γύρω από τον στόχο μου"
+     "да решиш балансираните ястия веднъж маха цял вид решения от натоварените дни",
+     "планирам по това, което ми показа приложението calyra: повече протеин, повече зеленчуци"
     ],
-    "chute": "τρέξε τόσο αργά ώστε να μπορείς να μιλάς"
-   },
-   "es-419": {
-    "nom": "una corrida tranquila",
-    "accroche": "lento, _afuera_ y _sin presión_",
-    "colonne": [
-     "una corrida fácil el domingo te saca la semana de la cabeza, y un plan te dice cuánto es suficiente",
-     "_tip extra_: uso atala, un coach de running con ia que planea mi semana según mi meta"
-    ],
-    "chute": "corre tan lento que puedas hablar"
-   },
-   "fr": {
-    "nom": "une course tranquille",
-    "accroche": "lent, _dehors_ et _sans pression_",
-    "colonne": [
-     "une course facile le dimanche vide la semaine de ta tête, et un plan te dit quand c'est assez",
-     "_petite astuce_: j'utilise atala, un coach de course par ia qui planifie ma semaine selon mon objectif"
-    ],
-    "chute": "cours assez lentement pour parler"
-   },
-   "hu": {
-    "nom": "egy könnyű futás",
-    "accroche": "lassan, _kint_ és _nyomás nélkül_",
-    "colonne": [
-     "egy könnyű vasárnapi futás kiüríti a fejedből a hetet, egy terv pedig megmondja, mennyi elég",
-     "_pro tip_: az atala appot használom, egy ai futóedzőt, ami a célomhoz igazítja a hetemet"
-    ],
-    "chute": "fuss olyan lassan, hogy tudj beszélni"
-   },
-   "it": {
-    "nom": "una corsa tranquilla",
-    "accroche": "lento, _all'aperto_ e _senza pressione_",
-    "colonne": [
-     "una corsa facile la domenica ti toglie la settimana dalla testa, e un piano ti dice quanto basta",
-     "_piccolo consiglio_: uso atala, un coach di corsa con l'ia che organizza la mia settimana intorno al mio obiettivo"
-    ],
-    "chute": "corri abbastanza piano da poter parlare"
-   },
-   "lv": {
-    "nom": "viens viegls skrējiens",
-    "accroche": "lēni, _ārā_ un _bez spiediena_",
-    "colonne": [
-     "viegls svētdienas skrējiens izvēdina nedēļu no galvas, un plāns pasaka, cik ir gana",
-     "_padoms_: es izmantoju lietotni atala, mākslīgā intelekta skriešanas treneri, kas plāno manu nedēļu pēc mana mērķa"
-    ],
-    "chute": "skrien tik lēni, lai vari runāt"
-   },
-   "pt-BR": {
-    "nom": "uma corrida leve",
-    "accroche": "devagar, _ao ar livre_ e _sem pressão_",
-    "colonne": [
-     "uma corrida leve de domingo tira a semana da cabeça, e um plano diz quanto é suficiente",
-     "_dica_: eu uso o atala, um treinador de corrida com ia que planeja minha semana em torno do meu objetivo"
-    ],
-    "chute": "corra devagar o bastante para conversar"
+    "chute": "пет вечери, едно пазаруване, готово"
    },
    "ro": {
-    "nom": "o alergare ușoară",
-    "accroche": "încet, _afară_ și _fără presiune_",
+    "nom": "să-ți planifici mesele sănătoase",
+    "accroche": "duminica e _ziua meniului_",
     "colonne": [
-     "o alergare ușoară de duminică îți scoate săptămâna din cap, iar un plan îți spune cât e destul",
-     "_sfat_: folosesc aplicația atala, un antrenor de alergare cu ai care îmi planifică săptămâna după obiectivul meu"
+     "să decizi o dată mesele echilibrate îți ia un întreg tip de alegeri din zilele aglomerate",
+     "planific după ce mi-a arătat aplicația calyra: mai multe proteine, mai multe legume"
     ],
-    "chute": "aleargă destul de încet cât să poți vorbi"
+    "chute": "cinci cine, o singură cumpărătură, gata"
+   },
+   "hu": {
+    "nom": "egészséges menütervezés",
+    "accroche": "a vasárnap _menünap_",
+    "colonne": [
+     "ha egyszer eldöntöd a kiegyensúlyozott ételeket, a sűrű napokon egy egész döntéskör eltűnik",
+     "a calyra alkalmazás alapján tervezek: több fehérje, több zöldség"
+    ],
+    "chute": "írj öt vacsorát, vásárolj egyszer, kész"
    },
    "sr": {
-    "nom": "jedno lako trčanje",
-    "accroche": "polako, _napolju_ i _bez pritiska_",
+    "nom": "planiranje zdravih obroka",
+    "accroche": "nedelja je _dan menija_",
     "colonne": [
-     "lako nedeljno trčanje izbaci nedelju iz glave, a plan ti kaže koliko je dovoljno",
-     "_pro tip_: koristim aplikaciju atala, ai trenera za trčanje koji mi planira nedelju prema cilju"
+     "kad jednom odlučiš izbalansirane obroke, sa zauzetih dana nestane cela kategorija izbora",
+     "planiram po onome što mi je pokazala aplikacija calyra: više proteina, više povrća"
     ],
-    "chute": "trči dovoljno sporo da možeš da pričaš"
+    "chute": "zapiši pet večera, kupi jednom, gotovo"
+   },
+   "pt-BR": {
+    "nom": "planejar refeições saudáveis",
+    "accroche": "domingo é _dia de cardápio_",
+    "colonne": [
+     "decidir refeições equilibradas uma vez tira uma categoria inteira de escolhas dos dias corridos",
+     "planejo com base no que o app calyra me mostrou: mais proteína, mais legumes"
+    ],
+    "chute": "anote cinco jantares, compre uma vez, pronto"
+   },
+   "fr": {
+    "nom": "prévoir des repas sains",
+    "accroche": "le dimanche, _c'est menu_",
+    "colonne": [
+     "choisir une fois des repas équilibrés enlève toute une catégorie de choix aux jours chargés",
+     "je prévois selon ce que m'a montré l'appli calyra : plus de protéines, plus de légumes"
+    ],
+    "chute": "écris cinq dîners, une seule course"
+   },
+   "it": {
+    "nom": "pianificare pasti sani",
+    "accroche": "la domenica _è il menu_",
+    "colonne": [
+     "decidere una volta pasti equilibrati toglie un'intera categoria di scelte ai giorni pieni",
+     "pianifico in base a quello che mi ha mostrato l'app calyra: più proteine, più verdure"
+    ],
+    "chute": "scrivi cinque cene, una spesa sola"
+   },
+   "es-419": {
+    "nom": "planear comidas sanas",
+    "accroche": "el domingo _es de_ menú",
+    "colonne": [
+     "decidir una vez comidas balanceadas quita toda una categoría de decisiones a los días ocupados",
+     "planeo según lo que me mostró la app calyra: más proteína, más verduras"
+    ],
+    "chute": "escribe cinco cenas, una sola compra"
+   },
+   "el": {
+    "nom": "σχέδιο για υγιεινά γεύματα",
+    "accroche": "κυριακή _είναι μενού_",
+    "colonne": [
+     "να αποφασίσεις μία φορά ισορροπημένα γεύματα βγάζει μια ολόκληρη κατηγορία επιλογών από τις γεμάτες μέρες",
+     "σχεδιάζω με βάση ό,τι μου έδειξε η εφαρμογή calyra: πιο πολλή πρωτεΐνη, πιο πολλά λαχανικά"
+    ],
+    "chute": "γράψε πέντε δείπνα, ένα ψώνιο"
    },
    "tr": {
-    "nom": "bir kolay koşu",
-    "accroche": "yavaş, _dışarıda_ ve _baskısız_",
+    "nom": "sağlıklı öğünleri planlamak",
+    "accroche": "pazar _menü günü_",
     "colonne": [
-     "kolay bir pazar koşusu haftayı kafandan atar, bir plan da ne kadarın yeterli olduğunu söyler",
-     "_ipucu_: atala uygulamasını kullanıyorum, haftamı hedefime göre planlayan bir yapay zeka koşu koçu"
+     "dengeli öğünlere bir kez karar vermek, yoğun günlerden bir sürü seçimi kaldırır",
+     "calyra uygulamasının gösterdiğine göre planlıyorum: daha çok protein, daha çok sebze"
     ],
-    "chute": "konuşabilecek kadar yavaş koş"
+    "chute": "beş akşam yemeği yaz, bir kez alışveriş yap"
+   },
+   "lv": {
+    "nom": "plānot veselīgas maltītes",
+    "accroche": "svētdiena ir _ēdienkartes diena_",
+    "colonne": [
+     "vienreiz izlemt maltītes noņem daudz izvēļu no aizņemtām dienām",
+     "plānoju pēc lietotnes calyra: vairāk olbaltumvielu, vairāk dārzeņu"
+    ],
+    "chute": "uzraksti piecas vakariņas, iepērcies vienreiz"
+   },
+   "cs": {
+    "nom": "plánovat zdravá jídla",
+    "accroche": "neděle je _den menu_",
+    "colonne": [
+     "rozhodnout vyvážená jídla jednou vezme rušným dnům celou kategorii voleb",
+     "plánuju podle toho, co mi ukázala aplikace calyra: víc bílkovin, víc zeleniny"
+    ],
+    "chute": "napiš pět večeří, nakup jednou, hotovo"
    }
   },
   {

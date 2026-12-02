@@ -969,6 +969,15 @@ export interface SlideOriginale {
    */
   texte_sophia?: string | null;
   /**
+   * Label qui ne sert PAS Sophia (podz 42 et 52 en mode texte, Adrien 01/12) :
+   * UNE slide au plus, jamais la couverture, dont l'image est la slide de
+   * l'appli faite par le podz (un plat et la vraie capture de l'appli). Son
+   * texte de base reste SANS appli ; l'OS y écrit la pub de l'application du
+   * compte, dans chaque langue (position imposée du placement). Sans elle,
+   * l'OS choisit lui-même la slide à réécrire.
+   */
+  slide_app?: boolean | null;
+  /**
    * Slide TikTok d'inspiration (texte d'origine posé dessus), stockée dans
    * `medias/brut/` : le poster s'en sert de modèle pour placer le texte.
    */
@@ -989,8 +998,14 @@ const AUTRE_APPLI = new RegExp(
   })\b`,
   "i",
 );
-/** Les slides d'inspiration viennent du stockage de l'OS (`medias/brut/`), jamais d'un CDN qui expire. */
-export const REFERENCE_VALIDE = /^https:\/\/[a-z0-9]+\.supabase\.co\/storage\/v1\/object\/public\/medias\/brut\//;
+/**
+ * Les slides d'inspiration viennent du stockage de l'OS, jamais d'un CDN qui
+ * expire : `medias/brut/` (l'import), ou `medias/pods/<pod>/references/` (les
+ * slides d'origine qu'un podz de remakes en mode texte envoie lui-même par
+ * `upload_url`, podz 42 et 52, Adrien 01/12).
+ */
+export const REFERENCE_VALIDE =
+  /^https:\/\/[a-z0-9]+\.supabase\.co\/storage\/v1\/object\/public\/medias\/(brut\/|pods\/[a-z0-9_-]{3,60}\/references\/[a-z0-9_-]{3,60}\/\d{1,2}\.jpg$)/;
 
 /**
  * Contrôles d'un original AVANT tout accès base. `sophia` : le label du pod
@@ -1014,6 +1029,10 @@ export function verifierOriginal(
   if (!labelSophia && sophia.length) {
     erreurs.push(`${sophia.length} slide(s) Sophia : le label ne sert pas Sophia, l'OS place l'appli de chaque compte (aucune attendue)`);
   }
+  const apps = deck.filter((s) => s.slide_app === true);
+  if (labelSophia && apps.length) erreurs.push(`${apps.length} slide(s) d'appli : un label qui sert Sophia met sa version Sophia dans texte_sophia`);
+  if (!labelSophia && apps.length > 1) erreurs.push(`${apps.length} slides d'appli (une au plus)`);
+  if (apps.some((s) => Number(s.position) === 1)) erreurs.push("#1 : la slide d'appli ne peut pas être la couverture");
   for (const s of deck) {
     const t = String(s.texte_overlay ?? "").trim();
     const max = Number(s.position) === 1 ? LONGUEUR_MAX_ACCROCHE : LONGUEUR_MAX_SLIDE;
@@ -1021,7 +1040,7 @@ export function verifierOriginal(
     else if (t.length > max) erreurs.push(`#${s.position} : ${t.length} caractères (max ${max})`);
     if (MOT_SOPHIA.test(t)) erreurs.push(`#${s.position} : le texte de base cite Sophia (mettre la version Sophia dans texte_sophia)`);
     if (AUTRE_APPLI.test(t)) erreurs.push(`#${s.position} : mention d'appli interdite`);
-    if (!REFERENCE_VALIDE.test(String(s.reference_url ?? ""))) erreurs.push(`#${s.position} : slide d'inspiration manquante (medias/brut/…)`);
+    if (!REFERENCE_VALIDE.test(String(s.reference_url ?? ""))) erreurs.push(`#${s.position} : slide d'inspiration manquante (medias/brut/… ou medias/pods/<pod>/references/…)`);
     const ts = String(s.texte_sophia ?? "").trim();
     if (ts) {
       if (Number(s.position) === 1) erreurs.push("#1 : la slide Sophia ne peut pas être la couverture");
@@ -1138,11 +1157,13 @@ export interface ItemVideo {
 
 /**
  * Fichiers qu'un pod peut envoyer au stockage (chemins relatifs à pods/<pod>/) :
- * le persona d'un compte, la réaction livrée d'un compte, et les entrées de
- * l'animation (la réaction source coupée, l'image de départ de chaque compte).
+ * le persona d'un compte, la réaction livrée d'un compte, les entrées de
+ * l'animation (la réaction source coupée, l'image de départ de chaque compte),
+ * et les slides d'origine d'un original (`references/<post>/<n>.jpg`, montrées
+ * au créateur pour placer le texte).
  */
 export const CHEMIN_POD =
-  /^(personas\/[0-9a-f-]{36}\.(jpg|png)|reactions\/[a-z0-9_-]{3,60}\/[0-9a-f-]{36}\.mp4|sources\/[a-z0-9_-]{3,60}\/(reaction\.mp4|[0-9a-f-]{36}\.(jpg|png)))$/i;
+  /^(personas\/[0-9a-f-]{36}\.(jpg|png)|reactions\/[a-z0-9_-]{3,60}\/[0-9a-f-]{36}\.mp4|sources\/[a-z0-9_-]{3,60}\/(reaction\.mp4|[0-9a-f-]{36}\.(jpg|png))|references\/[a-z0-9_-]{3,60}\/\d{1,2}\.jpg)$/i;
 
 export function verifierVideo(pod: string, items: Partial<ItemVideo>[] | null | undefined): string[] {
   const liste = items ?? [];

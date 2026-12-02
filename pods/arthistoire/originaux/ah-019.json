@@ -1,0 +1,49 @@
+{
+  "source_id": "ah-019",
+  "type_bleo": "full_test",
+  "titre": "La mère du célèbre « enfant en rouge » de Goya, avec sa petite fille. Le Met a réuni toute la famille en 2014. 🌸 #art #histoire #peinture #goya",
+  "musique_titre": "la petite fille de la mera",
+  "musique_url": "https://www.tiktok.com/music/la-petite-fille-de-la-mera-7179941862060051206",
+  "inspirations": [
+    "1caf3295-4d52-449c-9d0f-174e5c75a123"
+  ],
+  "notes": "Full test, format « un tableau, une histoire » (modèle : 1caf3295). Tableau : Condesa de Altamira and Her Daughter, María Agustina, Goya, 1787-88, The Met 1975.1.148 (Robert Lehman Collection), objet 459090, domaine public. Faits (Wikipédia en « Manuel Osorio Manrique de Zúñiga ») : le comte d'Altamira engage Goya pour plusieurs portraits de famille ; Goya peint sa femme María Ignacia Álvarez de Toledo, comtesse d'Altamira (1757-1795), avec leur fille María Agustina, née en 1787 ; leur fils Manuel, peint par Goya en rouge (« Red Boy »), né en avril 1784, mort à huit ans le 12 juin 1792 ; décrit par Claus Virch comme l'un des portraits d'enfants les plus célèbres ; du 22 avril au 3 août 2014, le Met réunit Manuel et ses parents dans l'exposition « Goya and the Altamira Family ». La comtesse meurt en 1795 (dates de la même page), soit trois ans après Manuel. Accroches écartées : « ELLE NE SAIT PAS CE QUI L'ATTEND », « CE TABLEAU A UN FRÈRE ».",
+  "slides": [
+    {
+      "position": 1,
+      "media_id": "995c5a70",
+      "texte_overlay": "SON FILS EST L'ENFANT\nLE PLUS CÉLÈBRE DE GOYA",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7611667019158539552/1.jpg"
+    },
+    {
+      "position": 2,
+      "media_id": "c9f77e5a",
+      "texte_overlay": "Dans ses bras, sa fille\nMaría Agustina, née en 1787.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7611667019158539552/2.jpg"
+    },
+    {
+      "position": 3,
+      "media_id": "acd2191b",
+      "texte_overlay": "Elle, c'est María Ignacia,\ncomtesse d'Altamira.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7611667019158539552/3.jpg"
+    },
+    {
+      "position": 4,
+      "media_id": "bb39d34f",
+      "texte_overlay": "Son mari commande à Goya\nles portraits de toute la famille.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7611667019158539552/4.jpg"
+    },
+    {
+      "position": 5,
+      "media_id": "6bffb809",
+      "texte_overlay": "Son fils Manuel, l'enfant en rouge,\nmeurt en 1792, à 8 ans.\nElle meurt trois ans plus tard.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7611667019158539552/5.jpg"
+    },
+    {
+      "position": 6,
+      "media_id": "49a0e2f1",
+      "texte_overlay": "La Comtesse d'Altamira et sa fille\nFrancisco de Goya\n1787-1788",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7611667019158539552/12.jpg"
+    }
+  ]
+}

@@ -37,8 +37,8 @@ vi.mock("@/features/moteur/apiMultiApp", async (importOriginal) => ({
 }));
 
 // Prompt 25 v4 : qui a posté (vide : personne n'est caché, comme avant).
-const ayantPoste = vi.hoisted(() => ({ lirePosteursAyantPoste: vi.fn<() => Promise<Set<string>>>(async () => new Set()) }));
-vi.mock("@/features/onboarding/api", async (orig) => ({ ...(await orig<typeof import("@/features/onboarding/api")>()), ...ayantPoste }));
+const ayantPoste = vi.hoisted(() => ({ lirePosteursAyantPublie: vi.fn<() => Promise<Set<string>>>(async () => new Set()) }));
+vi.mock("@/features/moteur/etapesApi", async (orig) => ({ ...(await orig<typeof import("@/features/moteur/etapesApi")>()), ...ayantPoste }));
 
 import { AdminPostersPage } from "./AdminPostersPage";
 
@@ -143,7 +143,7 @@ describe("AdminPostersPage — par zone", () => {
   });
 
   it("15/11 : tous les posteurs par défaut ; la case rend « seulement ceux qui ont posté »", async () => {
-    ayantPoste.lirePosteursAyantPoste.mockResolvedValue(new Set(["beyza", "marta", "elodie"]));
+    ayantPoste.lirePosteursAyantPublie.mockResolvedValue(new Set(["beyza", "marta", "elodie"]));
     renderPage();
     await screen.findByRole("heading", { level: 2, name: "Turkey + Israel" });
     expect(screen.getByText("Solo")).toBeTruthy();

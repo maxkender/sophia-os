@@ -1,0 +1,430 @@
+{
+ "id": "at-038",
+ "style": "objets",
+ "source": {
+  "url": "https://www.tiktok.com/@hannah.run5/photo/7705812336375794977",
+  "vues": 67600,
+  "publie_le": "2026-11-08",
+  "accroche": "courir avec le ventre gonflé"
+ },
+ "titre": {
+  "en": "bloated runs do and don’ts",
+  "fr": "ventre gonflé : les do & don’ts",
+  "de": "blähbauch: die do & don’ts",
+  "it": "pancia gonfia: i do & don’ts",
+  "es-419": "panza inflamada: los do & don’ts",
+  "hu": "puffadás: a do & don’ts",
+  "ro": "balonare: do & don’ts",
+  "tr": "şişkinlik: do & don’ts",
+  "el": "φούσκωμα: τα do & don’ts"
+ },
+ "legendes": {
+  "en": "#running #bloating #runningtips #girlswhorun #runnergirl",
+  "fr": "#courseapied #ventregonflé #running #conseil #girlswhorun",
+  "de": "#laufen #running #lauftipps #girlswhorun #läuferin",
+  "it": "#corsa #running #consiglirunning #girlswhorun #correre",
+  "es-419": "#correr #running #tipsderunning #girlswhorun #runner",
+  "hu": "#futás #running #futótippek #girlswhorun #futóedzés",
+  "ro": "#alergare #running #sfaturi #girlswhorun #alergat",
+  "tr": "#koşu #running #koşuipuçları #girlswhorun #koşucu",
+  "el": "#τρέξιμο #running #runningtips #girlswhorun #τρέχω"
+ },
+ "musique": {
+  "titre": "Housewife",
+  "url": "https://www.tiktok.com/music/housewife-7697010651306838068"
+ },
+ "notes": "Original tiré de leur « ventre gonflé » (@hannah.run5, 68 k), au format do & don'ts de leur tube, style `objets`. Objets neufs : salade, burger, chewing-gum ; couverture : coureuse-pluie. Carte Calyra au milieu des « Do » de la slide 2 (le repas d'avant). Conseils : repas léger 2-3 h avant, peu de fibres et de gras juste avant, pas de boissons gazeuses, départ lent, petites gorgées ; après : marche, tisane de menthe, pas de chewing-gum (air avalé), manger sans se presser. Vignette Calyra : la carte calories et macros (libellés traduits) et le logo en pastille, légende sur les macros (AGENT.md, 01/12). Pas d'angle de placement (relevé du 02/12). Livré dans les 9 langues.",
+ "slides": [
+  {
+   "type": "couverture",
+   "image": "images/objets/coureuse-pluie.png",
+   "en": {
+    "titre": "bloated runs\ndo and don’ts"
+   },
+   "fr": {
+    "titre": "ventre gonflé :\nles do & don’ts"
+   },
+   "de": {
+    "titre": "blähbauch:\ndie do & don’ts"
+   },
+   "it": {
+    "titre": "pancia gonfia:\ni do & don’ts"
+   },
+   "es-419": {
+    "titre": "panza inflamada:\nlos do & don’ts"
+   },
+   "hu": {
+    "titre": "puffadás:\na do & don’ts"
+   },
+   "ro": {
+    "titre": "balonare:\ndo & don’ts"
+   },
+   "tr": {
+    "titre": "şişkinlik:\ndo & don’ts"
+   },
+   "el": {
+    "titre": "φούσκωμα:\nτα do & don’ts"
+   }
+  },
+  {
+   "type": "dodont",
+   "do": [
+    "images/objets/banane.png",
+    "calyra",
+    "images/objets/verre-eau.png"
+   ],
+   "dont": [
+    "images/objets/salade.png",
+    "images/objets/burger.png"
+   ],
+   "en": {
+    "titre": "the meal before",
+    "do": [
+     "a light meal\n2-3 h before",
+     "your macros in\nthe calyra app",
+     "plain water"
+    ],
+    "dont": [
+     "a big salad\nright before",
+     "a heavy,\nfatty meal"
+    ]
+   },
+   "fr": {
+    "titre": "le repas avant",
+    "do": [
+     "un repas léger\n2-3 h avant",
+     "tes macros via\nl’appli calyra",
+     "de l’eau plate"
+    ],
+    "dont": [
+     "une grosse\nsalade avant",
+     "un repas gras"
+    ]
+   },
+   "de": {
+    "titre": "die mahlzeit davor",
+    "do": [
+     "leichtes essen\n2-3 h vorher",
+     "makros in der\ncalyra-app",
+     "stilles wasser"
+    ],
+    "dont": [
+     "großer salat\nkurz davor",
+     "fettes essen"
+    ]
+   },
+   "it": {
+    "titre": "il pasto prima",
+    "do": [
+     "pasto leggero\n2-3 ore prima",
+     "i tuoi macro\nnell’app calyra",
+     "acqua naturale"
+    ],
+    "dont": [
+     "insalatona\nsubito prima",
+     "cibo fritto"
+    ]
+   },
+   "es-419": {
+    "titre": "la comida antes",
+    "do": [
+     "comida ligera\n2-3 h antes",
+     "tus macros en\nla app calyra",
+     "agua natural"
+    ],
+    "dont": [
+     "ensaladota\njusto antes",
+     "algo grasoso"
+    ]
+   },
+   "hu": {
+    "titre": "előtte",
+    "do": [
+     "könnyű étel\n2-3 órával",
+     "makrók a\ncalyra\nalkalmazásban",
+     "sima víz"
+    ],
+    "dont": [
+     "nagy saláta\nindulás előtt",
+     "zsíros étel"
+    ]
+   },
+   "ro": {
+    "titre": "masa dinainte",
+    "do": [
+     "masă ușoară\n2-3 h înainte",
+     "macro-urile în\naplicația\ncalyra",
+     "apă plată"
+    ],
+    "dont": [
+     "salată mare\nchiar înainte",
+     "mâncare grasă"
+    ]
+   },
+   "tr": {
+    "titre": "önceki öğün",
+    "do": [
+     "2-3 saat önce\nhafif öğün",
+     "makrolar\ncalyra\nuygulamasında",
+     "sade su"
+    ],
+    "dont": [
+     "hemen önce\nbüyük salata",
+     "yağlı yemek"
+    ]
+   },
+   "el": {
+    "titre": "το γεύμα πριν",
+    "do": [
+     "ελαφρύ γεύμα\n2-3 ώρες πριν",
+     "τα macros σου\nστην εφαρμογή\ncalyra",
+     "σκέτο νερό"
+    ],
+    "dont": [
+     "μεγάλη σαλάτα\nλίγο πριν",
+     "λιπαρό φαγητό"
+    ]
+   }
+  },
+  {
+   "type": "dodont",
+   "do": [
+    "images/objets/cone.png",
+    "images/objets/gourde.png",
+    "images/objets/montre.png"
+   ],
+   "dont": [
+    "images/objets/canette.png",
+    "images/objets/chrono.png"
+   ],
+   "en": {
+    "titre": "the run",
+    "do": [
+     "a slow start",
+     "small sips",
+     "an easy pace"
+    ],
+    "dont": [
+     "fizzy drinks",
+     "sprinting\nright away"
+    ]
+   },
+   "fr": {
+    "titre": "la sortie",
+    "do": [
+     "partir\ndoucement",
+     "de petites\ngorgées",
+     "une allure\nfacile"
+    ],
+    "dont": [
+     "les boissons\ngazeuses",
+     "sprinter\ndès le début"
+    ]
+   },
+   "de": {
+    "titre": "der lauf",
+    "do": [
+     "ruhiger start",
+     "schluckweise",
+     "lockeres tempo"
+    ],
+    "dont": [
+     "sprudel\nund limo",
+     "sprint\nzum start"
+    ]
+   },
+   "it": {
+    "titre": "la corsa",
+    "do": [
+     "partenza lenta",
+     "piccoli sorsi",
+     "ritmo facile"
+    ],
+    "dont": [
+     "bibite gassate",
+     "sprint\nalla partenza"
+    ]
+   },
+   "es-419": {
+    "titre": "la salida",
+    "do": [
+     "salir despacio",
+     "sorbitos",
+     "ritmo suave"
+    ],
+    "dont": [
+     "refrescos\ncon gas",
+     "salir\na todo dar"
+    ]
+   },
+   "hu": {
+    "titre": "a futás",
+    "do": [
+     "lassú kezdés",
+     "kis kortyok",
+     "laza tempó"
+    ],
+    "dont": [
+     "szénsavas ital",
+     "sprint\naz elején"
+    ]
+   },
+   "ro": {
+    "titre": "alergarea",
+    "do": [
+     "pornești încet",
+     "apă puțină\nși des",
+     "ritm ușor"
+    ],
+    "dont": [
+     "băuturi\nacidulate",
+     "sprint\nde la start"
+    ]
+   },
+   "tr": {
+    "titre": "koşu",
+    "do": [
+     "yavaş başla",
+     "küçük yudumlar",
+     "rahat tempo"
+    ],
+    "dont": [
+     "gazlı içecek",
+     "hemen\ndepar atmak"
+    ]
+   },
+   "el": {
+    "titre": "η έξοδος",
+    "do": [
+     "αργό ξεκίνημα",
+     "μικρές γουλιές",
+     "ήρεμος ρυθμός"
+    ],
+    "dont": [
+     "ανθρακούχα",
+     "σπριντ\nαπό την αρχή"
+    ]
+   }
+  },
+  {
+   "type": "dodont",
+   "do": [
+    "images/objets/chaussures.png",
+    "images/objets/the.png",
+    "images/objets/tapis-yoga.png"
+   ],
+   "dont": [
+    "images/objets/chewing-gum.png",
+    "images/objets/reveil.png"
+   ],
+   "en": {
+    "titre": "after",
+    "do": [
+     "a short walk",
+     "peppermint tea",
+     "easy stretches"
+    ],
+    "dont": [
+     "chewing gum\nall day",
+     "eating\nin a rush"
+    ]
+   },
+   "fr": {
+    "titre": "après",
+    "do": [
+     "un peu\nde marche",
+     "une tisane\nà la menthe",
+     "étirements\nen douceur"
+    ],
+    "dont": [
+     "un chewing-gum\nnon-stop",
+     "manger\ntrop vite"
+    ]
+   },
+   "de": {
+    "titre": "danach",
+    "do": [
+     "kurz gehen",
+     "pfefferminztee",
+     "sanftes dehnen"
+    ],
+    "dont": [
+     "ständig\nkaugummi kauen",
+     "hastig essen"
+    ]
+   },
+   "it": {
+    "titre": "dopo",
+    "do": [
+     "due passi",
+     "tisana\nalla menta",
+     "stretching\nleggero"
+    ],
+    "dont": [
+     "chewing gum\ndi continuo",
+     "mangiare\ndi fretta"
+    ]
+   },
+   "es-419": {
+    "titre": "después",
+    "do": [
+     "caminar\nun rato",
+     "té de menta",
+     "estirar suave"
+    ],
+    "dont": [
+     "chicle\ntodo el día",
+     "comer\ncon prisa"
+    ]
+   },
+   "hu": {
+    "titre": "utána",
+    "do": [
+     "egy kis séta",
+     "mentatea",
+     "lágy nyújtás"
+    ],
+    "dont": [
+     "rágógumi\negész nap",
+     "kapkodó evés"
+    ]
+   },
+   "ro": {
+    "titre": "după",
+    "do": [
+     "puțin mers",
+     "ceai de mentă",
+     "stretching\nușor"
+    ],
+    "dont": [
+     "gumă\ntoată ziua",
+     "mănânci\nîn grabă"
+    ]
+   },
+   "tr": {
+    "titre": "sonra",
+    "do": [
+     "kısa yürüyüş",
+     "nane çayı",
+     "hafif esneme"
+    ],
+    "dont": [
+     "sürekli\nsakız çiğnemek",
+     "acele yemek"
+    ]
+   },
+   "el": {
+    "titre": "μετά",
+    "do": [
+     "λίγο περπάτημα",
+     "τσάι μέντας",
+     "διατάσεις"
+    ],
+    "dont": [
+     "τσίχλα\nόλη μέρα",
+     "φαγητό\nστο πόδι"
+    ]
+   }
+  }
+ ]
+}

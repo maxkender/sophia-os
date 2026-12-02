@@ -10,7 +10,7 @@
 //   dos) ; les visages petits ou de dos ;
 // - un cerveau (--scan) : une IRM en coupes sur fond noir avec des zones
 //   orange, comme ses couvertures (« neuroscience backed »).
-// La photo de la slide Atala (une course) et celle de la slide Artura (un
+// La photo de la slide Calyra (un repas) et celle de la slide Artura (un
 // tableau, un musée) viennent de la banque de l'OS (`npm run photos`).
 // À REGARDER avant de s'en servir (outil Read) ; une image ratée (texte, mains
 // ou visages déformés, filigrane) part à la poubelle. Jamais une célébrité,

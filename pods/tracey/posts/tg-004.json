@@ -16,7 +16,8 @@
   "el": "10/10 αθλήματα που πραγματικά δουλεύουν αν έχεις ΔΕΠΥ",
   "bg": "10/10 спорта, които наистина работят, ако имаш адхд",
   "de": "10/10 sportarten, die wirklich funktionieren, wenn du adhs hast",
-  "pt-BR": "10/10 esportes que realmente funcionam se você tem tdah"
+  "pt-BR": "10/10 esportes que realmente funcionam se você tem tdah",
+  "tr": "10/10 dehb'de gerçekten işe yarayan sporlar"
  },
  "legendes": {
   "en": "#adhd #sports #focus #brain #selfimprovement",
@@ -28,16 +29,17 @@
   "el": "#δεπυ #αθλητισμός #συγκέντρωση #εγκέφαλος #αυτοβελτίωση",
   "bg": "#адхд #спорт #фокус #мозък #самоусъвършенстване",
   "de": "#adhs #sport #fokus #gehirn #selbstverbesserung",
-  "pt-BR": "#tdah #esportes #foco #cerebro #autodesenvolvimento"
+  "pt-BR": "#tdah #esportes #foco #cerebro #autodesenvolvimento",
+  "tr": "#dehb #spor #odak #beyin #kişiselgelişim"
  },
  "musique": {
   "titre": "original sound",
   "url": "https://www.tiktok.com/music/original-sound-7695559841083427592"
  },
- "notes": "Preuve : « 10/10 sports that actually work if you have adhd » de @traceygreen589 (169,2 k vues, 18/11), même gabarit. Slide 3 « running » : logo d'Atala sur une coureuse de dos en ville (banque, 9e587647), cta B. Slide 5 « a slow museum walk » (le jour de repos) : logo d'Artura sur une galerie de sculptures (banque, 9e64a088), cta B. Boxe, beach-volley et skate en Seedream.",
+ "notes": "Preuve : « 10/10 sports that actually work if you have adhd » de @traceygreen589 (169,2 k vues, 18/11), même gabarit. Slide 3 « running » : logo d'Atala sur une coureuse de dos en ville (banque, 9e587647), cta B. Slide 5 « a slow museum walk » (le jour de repos) : logo d'Artura sur une galerie de sculptures (banque, 9e64a088), cta B. Boxe, beach-volley et skate en Seedream. · 01/12 : la slide Atala devient une slide Calyra (« fueling your body right », angle « manger plus sain, comprendre son assiette et ses nutriments » demandé par Adrien, photo de repas de la banque, sans « pro tip » (Adrien : intégré dans le texte)).",
  "banque": {
-  "images/banque/course-rue.jpg": "9e587647-8360-46df-a22c-65b9ecce7f19",
-  "images/banque/sculptures.jpg": "9e64a088-5b72-4ea3-9318-30f7ce4b1c9b"
+  "images/banque/sculptures.jpg": "9e64a088-5b72-4ea3-9318-30f7ce4b1c9b",
+  "images/banque/repas-004.jpg": "05b85733-f7a7-4670-8205-cc4bb4a1dc77"
  },
  "slides": [
   {
@@ -82,6 +84,10 @@
    "pt-BR": {
     "titre": "10/10 esportes que realmente\nfuncionam se você tem tdah",
     "note": "(baseado em neurociência)"
+   },
+   "tr": {
+    "titre": "10/10 dehb'de gerçekten\nişe yarayan sporlar",
+    "note": "(nörobilim destekli)"
    }
   },
   {
@@ -169,103 +175,147 @@
      "as combinações são curtas e barulhentas, e bater no saco queima a energia inquieta que um cérebro agitado _acumula_"
     ],
     "chute": "a maioria das academias tem aula de iniciante com luvas emprestadas"
+   },
+   "tr": {
+    "nom": "boks",
+    "accroche": "yumruk atarken _düşünemezsin_",
+    "colonne": [
+     "kombinasyonlar kısa ve gürültülü; torbaya vurmak, meşgul bir beynin _biriktirdiği_ huzursuz enerjiyi atar"
+    ],
+    "chute": "çoğu salon ödünç eldivenle başlangıç dersi verir"
    }
   },
   {
-   "type": "atala",
-   "photo": "images/banque/course-rue.jpg",
+   "type": "calyra",
+   "photo": "images/banque/repas-004.jpg",
    "cadrage": {
-    "y": 0.6
+    "y": 0.5
    },
    "en": {
-    "nom": "running",
-    "accroche": "a _clear goal_ and a _new route_ every week",
+    "nom": "fueling your body right",
+    "accroche": "the sport _starts on_ your plate",
     "colonne": [
-     "steady cardio calms a restless body, and training for a date gives a wandering mind a _finish line_",
-     "_pro tip_: atala builds my runs around my goal and adjusts them every week"
+     "training feels easier with enough protein and carbs, and most of us have no idea how much we really eat",
+     "i snap my post-training meals with the calyra app to see if i got enough protein"
     ],
-    "chute": "start with 1 minute running, 1 minute walking"
-   },
-   "fr": {
-    "nom": "la course à pied",
-    "accroche": "un _objectif clair_ et un _nouveau parcours_ chaque semaine",
-    "colonne": [
-     "le cardio calme un corps agité, et s'entraîner pour une date donne à un esprit qui vagabonde une _ligne d'arrivée_",
-     "_petite astuce_: atala construit mes sorties autour de mon objectif et les ajuste chaque semaine"
-    ],
-    "chute": "commence par 1 minute de course, 1 minute de marche"
-   },
-   "hu": {
-    "nom": "futás",
-    "accroche": "_világos cél_ és minden héten _új útvonal_",
-    "colonne": [
-     "a kitartó kardió megnyugtatja a nyugtalan testet, egy dátumra edzeni pedig _célvonalat_ ad a kalandozó elmének",
-     "_pro tip_: az atala a célomhoz igazítja a futásaimat, és minden héten finomít rajtuk"
-    ],
-    "chute": "kezdd 1 perc futással, 1 perc sétával"
-   },
-   "it": {
-    "nom": "la corsa",
-    "accroche": "un _obiettivo chiaro_ e un _percorso nuovo_ ogni settimana",
-    "colonne": [
-     "il cardio calma un corpo irrequieto, e allenarsi per una data dà a una mente che vaga un _traguardo_",
-     "_piccolo consiglio_: atala costruisce le mie corse intorno al mio obiettivo e le adatta ogni settimana"
-    ],
-    "chute": "inizia con 1 minuto di corsa e 1 minuto di camminata"
-   },
-   "sr": {
-    "nom": "trčanje",
-    "accroche": "_jasan cilj_ i _nova ruta_ svake nedelje",
-    "colonne": [
-     "ujednačen kardio smiruje nemirno telo, a trening za neki datum daje lutajućem umu _ciljnu liniju_",
-     "_pro tip_: atala pravi moja trčanja prema mom cilju i prilagođava ih svake nedelje"
-    ],
-    "chute": "počni sa 1 minutom trčanja, 1 minutom hoda"
-   },
-   "es-419": {
-    "nom": "correr",
-    "accroche": "una _meta clara_ y una _ruta nueva_ cada semana",
-    "colonne": [
-     "el cardio calma un cuerpo inquieto, y entrenar para una fecha le da a una mente que divaga una _meta final_",
-     "_tip extra_: atala arma mis carreras según mi meta y las ajusta cada semana"
-    ],
-    "chute": "empieza con 1 minuto corriendo y 1 minuto caminando"
-   },
-   "el": {
-    "nom": "τρέξιμο",
-    "accroche": "ένας _ξεκάθαρος στόχος_ και μια _νέα διαδρομή_ κάθε εβδομάδα",
-    "colonne": [
-     "το καρδιο ηρεμεί το ανήσυχο σώμα, και μια ημερομηνία αγώνα δίνει στο μυαλό _τερματισμό_",
-     "_μικρό tip_: το atala χτίζει τα τρεξίματά μου γύρω από τον στόχο μου και τα προσαρμόζει κάθε εβδομάδα"
-    ],
-    "chute": "ξεκίνα με 1 λεπτό τρέξιμο, 1 λεπτό περπάτημα"
-   },
-   "bg": {
-    "nom": "бягане",
-    "accroche": "_ясна цел_ и _нов маршрут_ всяка седмица",
-    "colonne": [
-     "редовното кардио успокоява неспокойното тяло, а тренировката за дата дава на разсеяния ум _финална линия_",
-     "_съвет_: atala нагласява бяганията ми около целта ми и ги променя всяка седмица"
-    ],
-    "chute": "започни с 1 минута бягане, 1 минута ходене"
+    "chute": "aim for a palm of protein at every meal"
    },
    "de": {
-    "nom": "laufen",
-    "accroche": "ein _klares ziel_ und jede woche eine _neue route_",
+    "nom": "deinen körper richtig versorgen",
+    "accroche": "der sport _beginnt auf_ dem teller",
     "colonne": [
-     "regelmäßiges cardio beruhigt einen unruhigen körper, und das training für einen termin gibt einem abschweifenden kopf eine _ziellinie_",
-     "_pro tipp_: atala baut meine läufe um mein ziel herum und passt sie jede woche an"
+     "training fällt leichter mit genug protein und kohlenhydraten, und kaum jemand weiß, wie viel er isst",
+     "ich fotografiere mein essen nach dem training mit der calyra-app, um mein protein zu sehen"
     ],
-    "chute": "starte mit 1 minute laufen, 1 minute gehen"
+    "chute": "eine handfläche protein pro mahlzeit"
+   },
+   "bg": {
+    "nom": "да храниш тялото си правилно",
+    "accroche": "спортът _започва в_ чинията",
+    "colonne": [
+     "тренировката е по-лесна с достатъчно протеин и въглехидрати, а повечето не знаем колко всъщност ядем",
+     "снимам храната след тренировка с приложението calyra, за да видя дали имам достатъчно протеин"
+    ],
+    "chute": "по една длан протеин на всяко хранене"
+   },
+   "ro": {
+    "nom": "să-ți hrănești corpul corect",
+    "accroche": "sportul _începe în_ farfurie",
+    "colonne": [
+     "antrenamentul e mai ușor cu destule proteine și carbohidrați, iar cei mai mulți nu știm cât mâncăm de fapt",
+     "îmi fotografiez mesele de după antrenament cu aplicația calyra ca să văd dacă am destule proteine"
+    ],
+    "chute": "o palmă de proteine la fiecare masă"
+   },
+   "hu": {
+    "nom": "jól tankolni",
+    "accroche": "a sport _a tányéron_ kezdődik",
+    "colonne": [
+     "az edzés könnyebb elég fehérjével és szénhidráttal, de a legtöbben nem tudjuk, mennyit eszünk",
+     "edzés után a calyra alkalmazással fotózom le az ételem, hogy lássam, elég-e a fehérje"
+    ],
+    "chute": "minden étkezéshez egy tenyérnyi fehérje"
+   },
+   "sr": {
+    "nom": "pravo gorivo za telo",
+    "accroche": "sport _počinje na_ tanjiru",
+    "colonne": [
+     "trening je lakši uz dovoljno proteina i ugljenih hidrata, a većina nas nema pojma koliko jede",
+     "posle treninga slikam obrok aplikacijom calyra da vidim da li imam dovoljno proteina"
+    ],
+    "chute": "šaka proteina uz svaki obrok"
    },
    "pt-BR": {
-    "nom": "corrida",
-    "accroche": "uma _meta clara_ e uma _rota nova_ toda semana",
+    "nom": "abastecer bem o corpo",
+    "accroche": "o esporte _começa no_ prato",
     "colonne": [
-     "cardio constante acalma um corpo inquieto, e treinar pra uma data dá a uma mente dispersa uma _linha de chegada_",
-     "_dica_: o atala monta minhas corridas em torno do meu objetivo e ajusta toda semana"
+     "treinar fica mais fácil com proteína e carboidrato suficientes, e quase ninguém sabe quanto come",
+     "fotografo a refeição pós-treino com o app calyra pra ver se comi proteína suficiente"
     ],
-    "chute": "comece com 1 minuto correndo, 1 minuto andando"
+    "chute": "uma palma de proteína em cada refeição"
+   },
+   "fr": {
+    "nom": "bien nourrir ton corps",
+    "accroche": "le sport _commence dans_ ton assiette",
+    "colonne": [
+     "l'entraînement est plus facile avec assez de protéines et de glucides, et on ne sait pas ce qu'on mange vraiment",
+     "je prends mes repas d'après sport en photo avec l'appli calyra pour voir si j'ai assez de protéines"
+    ],
+    "chute": "vise une paume de protéines à chaque repas"
+   },
+   "it": {
+    "nom": "nutrire bene il corpo",
+    "accroche": "lo sport _inizia nel_ piatto",
+    "colonne": [
+     "allenarsi è più facile con abbastanza proteine e carboidrati, e quasi nessuno sa quanto mangia davvero",
+     "fotografo i pasti dopo l'allenamento con l'app calyra per vedere se ho abbastanza proteine"
+    ],
+    "chute": "punta a un palmo di proteine a ogni pasto"
+   },
+   "es-419": {
+    "nom": "alimentar bien tu cuerpo",
+    "accroche": "el deporte _empieza en_ tu plato",
+    "colonne": [
+     "entrenar es más fácil con suficiente proteína y carbohidratos, y casi nadie sabe cuánto come de verdad",
+     "fotografío mis comidas después de entrenar con la app calyra para ver si comí suficiente proteína"
+    ],
+    "chute": "apunta a una palma de proteína en cada comida"
+   },
+   "el": {
+    "nom": "σωστό καύσιμο για το σώμα",
+    "accroche": "το σπορ _ξεκινά από_ το πιάτο",
+    "colonne": [
+     "η προπόνηση είναι πιο εύκολη με αρκετή πρωτεΐνη και υδατάνθρακες, και οι περισσότεροι δεν ξέρουμε πόσο τρώμε",
+     "φωτογραφίζω τα γεύματα μετά την προπόνηση με την εφαρμογή calyra για να δω αν πήρα αρκετή πρωτεΐνη"
+    ],
+    "chute": "μια παλάμη πρωτεΐνη σε κάθε γεύμα"
+   },
+   "tr": {
+    "nom": "vücudunu doğru beslemek",
+    "accroche": "spor _tabağında başlar_",
+    "colonne": [
+     "yeterli protein ve karbonhidratla antrenman daha kolay gelir, çoğumuz ne kadar yediğimizi hiç bilmeyiz",
+     "antrenman sonrası öğünlerimi calyra uygulamasıyla çekip yeterli protein alıp almadığıma bakıyorum"
+    ],
+    "chute": "her öğünde avuç içi kadar protein hedefle"
+   },
+   "lv": {
+    "nom": "pareizi barot ķermeni",
+    "accroche": "sports _sākas šķīvī_",
+    "colonne": [
+     "treniņi šķiet vieglāki ar pietiekami daudz olbaltumvielu un ogļhidrātu, bet lielākā daļa nezina, cik ēd",
+     "fotografēju maltītes pēc treniņa ar lietotni calyra, lai redzētu, vai pietiek olbaltumvielu"
+    ],
+    "chute": "katrā maltītē plaukstas lielums olbaltumvielu"
+   },
+   "cs": {
+    "nom": "správně živit tělo",
+    "accroche": "sport _začíná na_ talíři",
+    "colonne": [
+     "trénink jde líp s dostatkem bílkovin a sacharidů, a většina z nás netuší, kolik toho sní",
+     "jídla po tréninku fotím v aplikaci calyra, abych viděla, jestli mám dost bílkovin"
+    ],
+    "chute": "ke každému jídlu dlaň bílkovin"
    }
   },
   {
@@ -353,6 +403,14 @@
      "cada rali exige reação em um segundo, e jogar em equipe torna difícil _se desligar_"
     ],
     "chute": "procure um jogo aberto pra iniciantes numa praia ou parque"
+   },
+   "tr": {
+    "nom": "plaj voleybolu",
+    "accroche": "top _hep_ _sana doğru_ geliyor",
+    "colonne": [
+     "her ralli bir saniyede tepki ister, takımla oynamak da _dalıp gitmeyi_ zorlaştırır"
+    ],
+    "chute": "yakındaki bir plajda ya da parkta başlangıç grubu ara"
    }
   },
   {
@@ -450,6 +508,15 @@
      "_dica_: o artura me dá uma pintura por dia e a história por trás dela, em poucos minutos"
     ],
     "chute": "escolha uma ala e pare em cada estátua"
+   },
+   "tr": {
+    "nom": "müzede yavaş bir yürüyüş",
+    "accroche": "dinlenme günün, _ekransız_ _bir_ gün",
+    "colonne": [
+     "bir galeriyi gezmek bacaklarını hareket ettirir, gözlerin de birkaç adımda bir yeni bir şey görür",
+     "_ipucu_: artura uygulaması bana her gün bir tablo ve arkasındaki hikayeyi birkaç dakikada veriyor"
+    ],
+    "chute": "bir salon seç ve her heykelin önünde dur"
    }
   },
   {
@@ -537,6 +604,14 @@
      "cada manobra leva cem tentativas, e cada pequena vitória faz um cérebro que enjoa rápido _voltar sempre_"
     ],
     "chute": "um estacionamento vazio e um skate barato pra começar"
+   },
+   "tr": {
+    "nom": "kaykay",
+    "accroche": "düşersin, kalkarsın, _sonunda yaparsın_",
+    "colonne": [
+     "her numara yüz deneme ister, her küçük başarı da çabuk sıkılan bir beyni _geri getirir_"
+    ],
+    "chute": "boş bir otopark ve ucuz bir kaykay yeter"
    }
   }
  ]

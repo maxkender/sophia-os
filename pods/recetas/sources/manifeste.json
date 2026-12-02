@@ -1,0 +1,1000 @@
+{
+ "releve_le": "2026-12-01",
+ "note": "Les deux comptes modèles du podz 46 (Apify, 01/12), leurs 30 posts les plus vus chacun : la preuve. Leurs slides sont reprises au pixel près (npm run source), leurs textes réécrits dans chaque langue, et une slide Calyra ajoutée à la fin (demande d'Adrien du 01/12). Remakes faits : rc-001 (@recetassaludables_3, 7695430524797570322), rc-002 (@diyetteyz, 7626721809571794196).",
+ "comptes": [
+  {
+   "compte": "recetassaludables_3",
+   "abonnes": 32200,
+   "posts_releves": 30,
+   "note": "Compte en espagnol (32,2 k abonnés, 30 posts relevés de mai à octobre 2026) : des repas sains photographiés d'en haut, le jour de la semaine et les aliments écrits sur la photo en serif brun foncé (« Lunes / Brócoli / Salmón »), une couverture au titre en capitales (« ALMUERZOS ALTOS EN PROTEÍNA PARA LA SEMANA ») ; la moitié en diaporama, l'autre en vidéo. Sa bio vend un programme payant (« RETO 21 DÍAS ») : on ne le reprend jamais. Ses tubes : 2 M (20/09), 1,3 M (27/08), 847,6 k (17/09).",
+   "posts": [
+    {
+     "rang": 1,
+     "url": "https://www.tiktok.com/@recetassaludables_3/photo/7687732549828791570",
+     "format": "diaporama",
+     "publie_le": "2026-09-20",
+     "vues": 2000000,
+     "likes": 158300,
+     "enregistrements": 109097,
+     "partages": 25300,
+     "slides": 5,
+     "legende": "escríbenos al DM y te ayudamos a armar el plan perfecto para ti! 🥗✨\n#recetassaludables \n#alimentacionsaludable #comersano #bajardepeso #keto ",
+     "musique": {
+      "titre": "original sound",
+      "id": "7684412596436503304"
+     }
+    },
+    {
+     "rang": 2,
+     "url": "https://www.tiktok.com/@recetassaludables_3/photo/7678719572928630023",
+     "format": "diaporama",
+     "publie_le": "2026-08-27",
+     "vues": 1300000,
+     "likes": 83000,
+     "enregistrements": 43173,
+     "partages": 12700,
+     "slides": 7,
+     "legende": "#recetassaludables #alimentacionsaludable #comersano #bajardepeso #keto ",
+     "musique": {
+      "titre": "club.bichota_",
+      "id": "7671215508712360711"
+     }
+    },
+    {
+     "rang": 3,
+     "url": "https://www.tiktok.com/@recetassaludables_3/photo/7686638310105664786",
+     "format": "diaporama",
+     "publie_le": "2026-09-17",
+     "vues": 847600,
+     "likes": 50400,
+     "enregistrements": 33365,
+     "partages": 8422,
+     "slides": 8,
+     "legende": "#recetassaludables #alimentacionsaludable #comersano #bajardepeso #keto ",
+     "musique": {
+      "titre": "sonido original",
+      "id": "7675182936081713927"
+     }
+    },
+    {
+     "rang": 4,
+     "url": "https://www.tiktok.com/@recetassaludables_3/photo/7654824710932352274",
+     "format": "diaporama",
+     "publie_le": "2026-06-24",
+     "vues": 768800,
+     "likes": 18100,
+     "enregistrements": 16285,
+     "partages": 7131,
+     "slides": 6,
+     "legende": "Elegir almuerzos saludables sin arroz es una excelente manera de variar tu alimentación y enfocarte en comidas más equilibradas. Muchas veces el arroz se vuelve la base de todos los almuerzos, y reducirlo puede ayudarte a incorporar más verduras, proteínas y alimentos naturales.\nLa clave está en crear platos completos con proteínas de calidad como pollo, pescado, huevos, atún, carne magra o legumbres. Estas ayudan a mantener la saciedad y aportan nutrientes esenciales para el cuerpo.\nTambién es importante incluir verduras ricas en fibra como brócoli, espinaca, lechuga, pepino, coliflor, zanahoria o calabacín. Aportan volumen al plato, vitaminas y ayudan a mejorar la digestión.\nLas grasas saludables como aguacate, aceite de oliva, semillas o frutos secos en cantidades moderadas complementan las comidas y ayudan a mantener una sensación de saciedad más duradera.\nAl reducir el arroz, muchas personas notan menos pesadez, menos hinchazón y una energía más estable durante el día. Además, este cambio puede ayudarte a descubrir nuevas combinaciones y hacer tus comidas más variadas.\nNo se trata de prohibir alimentos, sino de crear un mejor equilibrio en tu alimentación. Con pequeños cambios, puedes disfrutar almuerzos saludables sin arroz que sean ricos, prácticos y fáciles de preparar. 🥗✨\n\n#recetassaludables #alimentacionsaludable #comersano #bajardepeso #keto ",
+     "musique": {
+      "titre": "Dai Dai",
+      "id": "7637147165290924831"
+     }
+    },
+    {
+     "rang": 5,
+     "url": "https://www.tiktok.com/@recetassaludables_3/photo/7686558078036397330",
+     "format": "diaporama",
+     "publie_le": "2026-09-17",
+     "vues": 442700,
+     "likes": 12800,
+     "enregistrements": 8496,
+     "partages": 2555,
+     "slides": 6,
+     "legende": "#recetassaludables #alimentacionsaludable #comersano #bajardepeso #keto ",
+     "musique": {
+      "titre": "sonido original",
+      "id": "7673034501618567944"
+     }
+    },
+    {
+     "rang": 6,
+     "url": "https://www.tiktok.com/@recetassaludables_3/photo/7686308099908439304",
+     "format": "diaporama",
+     "publie_le": "2026-09-17",
+     "vues": 242700,
+     "likes": 7422,
+     "enregistrements": 6406,
+     "partages": 1253,
+     "slides": 10,
+     "legende": "#recetassaludables #alimentacionsaludable #comersano #bajardepeso #keto ",
+     "musique": {
+      "titre": "original sound",
+      "id": "7684412596436503304"
+     }
+    },
+    {
+     "rang": 7,
+     "url": "https://www.tiktok.com/@recetassaludables_3/photo/7688432533930921223",
+     "format": "diaporama",
+     "publie_le": "2026-09-22",
+     "vues": 117600,
+     "likes": 3677,
+     "enregistrements": 3342,
+     "partages": 1363,
+     "slides": 7,
+     "legende": "#recetassaludables #alimentacionsaludable #comersano #bajardepeso #keto ",
+     "musique": {
+      "titre": "original sound",
+      "id": "7684412596436503304"
+     }
+    },
+    {
+     "rang": 8,
+     "url": "https://www.tiktok.com/@recetassaludables_3/video/7658784099691269384",
+     "format": "vidéo",
+     "publie_le": "2026-07-04",
+     "vues": 44500,
+     "likes": 634,
+     "enregistrements": 369,
+     "partages": 472,
+     "slides": 0,
+     "legende": "7 días sin harinas, sin azúcar y sin barriga… ¿te atreves? \n#recetassaludables #alimentacionsaludable #comersano #bajardepeso #keto ",
+     "musique": {
+      "titre": "sonido original",
+      "id": "7650204438091270932"
+     }
+    },
+    {
+     "rang": 9,
+     "url": "https://www.tiktok.com/@recetassaludables_3/photo/7695430524797570322",
+     "format": "diaporama",
+     "publie_le": "2026-10-11",
+     "vues": 17800,
+     "likes": 751,
+     "enregistrements": 415,
+     "partages": 110,
+     "slides": 7,
+     "legende": "#recetassaludables #alimentacionsaludable #comersano #bajardepeso #keto ",
+     "musique": {
+      "titre": "sonido original",
+      "id": "7673034501618567944"
+     },
+     "remake": "rc-001 (donné par Adrien le 01/12)"
+    },
+    {
+     "rang": 10,
+     "url": "https://www.tiktok.com/@recetassaludables_3/photo/7677339240308460808",
+     "format": "diaporama",
+     "publie_le": "2026-08-23",
+     "vues": 15100,
+     "likes": 625,
+     "enregistrements": 393,
+     "partages": 80,
+     "slides": 6,
+     "legende": "¿Sabías que el 80% de tu fatiga diarios, tus cambios de humor y tu falta de concentración no son culpa del estrés, sino de lo que pones en tu plato? Comer saludable no es un castigo ni una moda de gimnasio: es el hack biológico más potente para tomar el control total de tu energía y de tu mente.\nLo que la buena alimentación genera en tu cuerpo\n Energía constante: Olvídate del cansancio repentino a mitad del día; alimentarte bien le da a tu cerebro un flujo continuo de combustible sin bajones.\n Mente clara y mejor humor: Tu digestión produce la mayor parte de la serotonina de tu cuerpo; cuando comes bien, tu cerebro responde con menos ansiedad y mayor enfoque.\n Escudo protector: Fortalece tus defensas desde adentro, reduciendo la inflamación y evitando el desgaste celular prematuro.\n Salud y longevidad: Mantiene tus órganos funcionando al 100%, previniendo enfermedades crónicas y asegurando una mejor calidad de vida a futuro.\n#recetassaludables #alimentacionsaludable #comersano #bajardepeso #keto ",
+     "musique": {
+      "titre": "sonido original",
+      "id": "7588418143337974550"
+     }
+    },
+    {
+     "rang": 11,
+     "url": "https://www.tiktok.com/@recetassaludables_3/video/7656126609002384658",
+     "format": "vidéo",
+     "publie_le": "2026-06-27",
+     "vues": 13300,
+     "likes": 178,
+     "enregistrements": 125,
+     "partages": 70,
+     "slides": 0,
+     "legende": "Idea de cena saludable 🥦\n#recetassaludables #alimentacionsaludable #comersano #bajardepeso #keto ",
+     "musique": {
+      "titre": "sonido original",
+      "id": "7656148446990895879"
+     }
+    },
+    {
+     "rang": 12,
+     "url": "https://www.tiktok.com/@recetassaludables_3/video/7658380331912924423",
+     "format": "vidéo",
+     "publie_le": "2026-07-03",
+     "vues": 11800,
+     "likes": 292,
+     "enregistrements": 118,
+     "partages": 290,
+     "slides": 0,
+     "legende": "No tomes esto sin saber su función 😱😱\n#recetassaludables #alimentacionsaludable #comersano #bajardepeso #keto ",
+     "musique": {
+      "titre": "Dai Dai",
+      "id": "7637147165290924831"
+     }
+    },
+    {
+     "rang": 13,
+     "url": "https://www.tiktok.com/@recetassaludables_3/photo/7684354285001248018",
+     "format": "diaporama",
+     "publie_le": "2026-09-11",
+     "vues": 9949,
+     "likes": 283,
+     "enregistrements": 188,
+     "partages": 49,
+     "slides": 6,
+     "legende": "#recetassaludables #alimentacionsaludable #comersano #bajardepeso #keto ",
+     "musique": {
+      "titre": "sonido original",
+      "id": "7673034501618567944"
+     }
+    },
+    {
+     "rang": 14,
+     "url": "https://www.tiktok.com/@recetassaludables_3/video/7655371174242684168",
+     "format": "vidéo",
+     "publie_le": "2026-06-25",
+     "vues": 7783,
+     "likes": 238,
+     "enregistrements": 113,
+     "partages": 67,
+     "slides": 0,
+     "legende": "3 ideas de cenas saludables 👀✨#recetassaludables #alimentacionsaludable #comersano #bajardepeso #keto ",
+     "musique": {
+      "titre": "QUE LOUCURA",
+      "id": "7642137247547181832"
+     }
+    },
+    {
+     "rang": 15,
+     "url": "https://www.tiktok.com/@recetassaludables_3/photo/7688885991146310920",
+     "format": "diaporama",
+     "publie_le": "2026-09-24",
+     "vues": 7327,
+     "likes": 241,
+     "enregistrements": 127,
+     "partages": 29,
+     "slides": 11,
+     "legende": "👉🏻escríbenos al link del perfil para obtener más información del recetario… \n#recetassaludables \n#alimentacionsaludable #comersano #bajardepeso #keto ",
+     "musique": {
+      "titre": "sonido original",
+      "id": "7281283066302057222"
+     }
+    },
+    {
+     "rang": 16,
+     "url": "https://www.tiktok.com/@recetassaludables_3/photo/7686914034205084935",
+     "format": "diaporama",
+     "publie_le": "2026-09-18",
+     "vues": 6571,
+     "likes": 127,
+     "enregistrements": 91,
+     "partages": 18,
+     "slides": 6,
+     "legende": "#recetassaludables #alimentacionsaludable #comersano #bajardepeso #keto ",
+     "musique": {
+      "titre": "original sound",
+      "id": "7684412596436503304"
+     }
+    },
+    {
+     "rang": 17,
+     "url": "https://www.tiktok.com/@recetassaludables_3/video/7645013736591330568",
+     "format": "vidéo",
+     "publie_le": "2026-05-28",
+     "vues": 6486,
+     "likes": 143,
+     "enregistrements": 69,
+     "partages": 51,
+     "slides": 0,
+     "legende": "3 comidas para bajar de peso \n#recetassaludables #alimentacionsaludable #comersano #bajardepeso #keto ",
+     "musique": {
+      "titre": "sonido original",
+      "id": "7645014200960109319"
+     }
+    },
+    {
+     "rang": 18,
+     "url": "https://www.tiktok.com/@recetassaludables_3/video/7646899318204402962",
+     "format": "vidéo",
+     "publie_le": "2026-06-02",
+     "vues": 6092,
+     "likes": 90,
+     "enregistrements": 53,
+     "partages": 15,
+     "slides": 0,
+     "legende": "Tutorial para bajar la pancita \n#recetassaludables #alimentacionsaludable #comersano #bajardepeso #keto ",
+     "musique": {
+      "titre": "sonido original",
+      "id": "7647120575130913557"
+     }
+    },
+    {
+     "rang": 19,
+     "url": "https://www.tiktok.com/@recetassaludables_3/photo/7684703441460989192",
+     "format": "diaporama",
+     "publie_le": "2026-09-12",
+     "vues": 5067,
+     "likes": 99,
+     "enregistrements": 52,
+     "partages": 9,
+     "slides": 8,
+     "legende": "#recetassaludables #alimentacionsaludable #comersano #bajardepeso #keto ",
+     "musique": {
+      "titre": "sonido original",
+      "id": "7675182936081713927"
+     }
+    },
+    {
+     "rang": 20,
+     "url": "https://www.tiktok.com/@recetassaludables_3/photo/7695258018845347090",
+     "format": "diaporama",
+     "publie_le": "2026-10-11",
+     "vues": 4540,
+     "likes": 173,
+     "enregistrements": 77,
+     "partages": 11,
+     "slides": 5,
+     "legende": "👀👀👀👀\n#recetassaludables #alimentacionsaludable #comersano #bajardepeso #keto ",
+     "musique": {
+      "titre": "sonido original",
+      "id": "7673034501618567944"
+     }
+    },
+    {
+     "rang": 21,
+     "url": "https://www.tiktok.com/@recetassaludables_3/video/7659559951622229255",
+     "format": "vidéo",
+     "publie_le": "2026-07-06",
+     "vues": 4384,
+     "likes": 118,
+     "enregistrements": 30,
+     "partages": 10,
+     "slides": 0,
+     "legende": "BAJA TU GRASA CORPORAL \n#recetassaludables #alimentacionsaludable #comersano #bajardepeso #keto ",
+     "musique": {
+      "titre": "original sound - Aaron",
+      "id": "7652541489679747860"
+     }
+    },
+    {
+     "rang": 22,
+     "url": "https://www.tiktok.com/@recetassaludables_3/video/7644369323196206343",
+     "format": "vidéo",
+     "publie_le": "2026-05-27",
+     "vues": 3643,
+     "likes": 71,
+     "enregistrements": 22,
+     "partages": 11,
+     "slides": 0,
+     "legende": "Idea de desayuno para perder grasa🥗\n#recetassaludables #alimentacionsaludable #comersano #dieta #bajardepeso ",
+     "musique": {
+      "titre": "original sound",
+      "id": "7634224938173401878"
+     }
+    },
+    {
+     "rang": 23,
+     "url": "https://www.tiktok.com/@recetassaludables_3/video/7659158396641234183",
+     "format": "vidéo",
+     "publie_le": "2026-07-05",
+     "vues": 3395,
+     "likes": 76,
+     "enregistrements": 46,
+     "partages": 19,
+     "slides": 0,
+     "legende": "Pizza saludable para calmar tus antojos a media noche 👀🍕\n¿Y tú ya la probaste? \n👉🏻cuéntanos tu experiencia en los comentarios 👀\n#recetassaludables #alimentacionsaludable #comersano #bajardepeso #keto ",
+     "musique": {
+      "titre": "sonido original",
+      "id": "7650204438091270932"
+     }
+    },
+    {
+     "rang": 24,
+     "url": "https://www.tiktok.com/@recetassaludables_3/video/7644633136067792146",
+     "format": "vidéo",
+     "publie_le": "2026-05-27",
+     "vues": 3300,
+     "likes": 83,
+     "enregistrements": 55,
+     "partages": 16,
+     "slides": 0,
+     "legende": "Semanas de cenas saludables\n#recetassaludables #alimentacionsaludable #comersano #bajardepeso #keto ",
+     "musique": {
+      "titre": "sonido original",
+      "id": "7644643431632931600"
+     }
+    },
+    {
+     "rang": 25,
+     "url": "https://www.tiktok.com/@recetassaludables_3/video/7645077061144562952",
+     "format": "vidéo",
+     "publie_le": "2026-05-28",
+     "vues": 2781,
+     "likes": 84,
+     "enregistrements": 42,
+     "partages": 11,
+     "slides": 0,
+     "legende": "5 snacks saludables \n#recetassaludables #alimentacionsaludable #comersano #bajardepeso #dieta ",
+     "musique": {
+      "titre": "original sound",
+      "id": "7628093017374739231"
+     }
+    },
+    {
+     "rang": 26,
+     "url": "https://www.tiktok.com/@recetassaludables_3/photo/7658123643813170450",
+     "format": "diaporama",
+     "publie_le": "2026-07-03",
+     "vues": 2763,
+     "likes": 69,
+     "enregistrements": 41,
+     "partages": 21,
+     "slides": 6,
+     "legende": "Si siempre llegas al almuerzo sin saber qué comer y terminas comiendo lo primero que ves… este video es para ti.\n\nAquí tienes 7 ideas simples, saludables y fáciles que te ayudan a bajar de peso sin dejar de disfrutar la comida.\n\nGuárdalo y úsalo cuando no tengas ideas 🥗\n#recetassaludables #alimentacionsaludable #comersano #bajardepeso #keto ",
+     "musique": {
+      "titre": "original sound - Aaron",
+      "id": "7652541489679747860"
+     }
+    },
+    {
+     "rang": 27,
+     "url": "https://www.tiktok.com/@recetassaludables_3/video/7657959856581790983",
+     "format": "vidéo",
+     "publie_le": "2026-07-02",
+     "vues": 2667,
+     "likes": 84,
+     "enregistrements": 53,
+     "partages": 20,
+     "slides": 0,
+     "legende": "Come así y en 21 días estarás irreconocible🥦\n#recetassaludables #alimentacionsaludable #comersano #bajardepeso #keto ",
+     "musique": {
+      "titre": "QUE LOUCURA",
+      "id": "7642137247547181832"
+     }
+    },
+    {
+     "rang": 28,
+     "url": "https://www.tiktok.com/@recetassaludables_3/video/7657675421198077192",
+     "format": "vidéo",
+     "publie_le": "2026-07-01",
+     "vues": 2454,
+     "likes": 59,
+     "enregistrements": 26,
+     "partages": 7,
+     "slides": 0,
+     "legende": "Receta saludable para bajar de peso \n#recetassaludables #alimentacionsaludable #comersano #bajardepeso #keto ",
+     "musique": {
+      "titre": "QUE LOUCURA",
+      "id": "7642137247547181832"
+     }
+    },
+    {
+     "rang": 29,
+     "url": "https://www.tiktok.com/@recetassaludables_3/video/7655742502217075986",
+     "format": "vidéo",
+     "publie_le": "2026-06-26",
+     "vues": 2312,
+     "likes": 54,
+     "enregistrements": 31,
+     "partages": 3,
+     "slides": 0,
+     "legende": "4 desayunos antiinflamatorios \n#recetassaludables #alimentacionsaludable #comersano #bajardepeso #keto ",
+     "musique": {
+      "titre": "sonido original",
+      "id": "7655967504858155784"
+     }
+    },
+    {
+     "rang": 30,
+     "url": "https://www.tiktok.com/@recetassaludables_3/video/7646132127980932360",
+     "format": "vidéo",
+     "publie_le": "2026-05-31",
+     "vues": 2092,
+     "likes": 28,
+     "enregistrements": 12,
+     "partages": 4,
+     "slides": 0,
+     "legende": "Come así y en 21 días estarás irreconocible✨\n#recetassaludables #alimentacionsaludable #comersano #bajardepeso #keto ",
+     "musique": {
+      "titre": "suara asli - ekghsp",
+      "id": "7636359123235654418"
+     }
+    }
+   ]
+  },
+  {
+   "compte": "diyetteyz",
+   "abonnes": 17100,
+   "posts_releves": 60,
+   "note": "Compte en turc (17,1 k abonnés, 445 posts ; 60 relevés d'octobre 2025 à octobre 2026), presque tout en diaporama : des collages de quatre photos de repas de régime, une phrase blanche cernée de noir au centre, souvent sur le regard des autres sur le poids. Chez nous, ses phrases sont réécrites sans honte du corps (pods/CALYRA.md). Ses tubes : 1,3 M (7/04), 1,2 M (29/11/2025), 908,5 k (11/04).",
+   "posts": [
+    {
+     "rang": 1,
+     "url": "https://www.tiktok.com/@diyetteyz/photo/7626005465129831701",
+     "format": "diaporama",
+     "publie_le": "2026-04-07",
+     "vues": 1300000,
+     "likes": 49400,
+     "enregistrements": 41843,
+     "partages": 4194,
+     "slides": 7,
+     "legende": "#diyet #kilovermekisteyenler #diyetteyim #diyetteyim #zayıflamakisteyenler ",
+     "musique": {
+      "titre": "Küçük bir yol Motive Hadise",
+      "id": "7617433783540763410"
+     }
+    },
+    {
+     "rang": 2,
+     "url": "https://www.tiktok.com/@diyetteyz/photo/7578248628955909383",
+     "format": "diaporama",
+     "publie_le": "2025-11-29",
+     "vues": 1200000,
+     "likes": 25400,
+     "enregistrements": 9424,
+     "partages": 1626,
+     "slides": 6,
+     "legende": "#zayıflama #fitt #kilovermekisteyenler #diyet #diyetteyim ",
+     "musique": {
+      "titre": "orijinal ses",
+      "id": "7570354135511599880"
+     }
+    },
+    {
+     "rang": 3,
+     "url": "https://www.tiktok.com/@diyetteyz/photo/7627286938638175508",
+     "format": "diaporama",
+     "publie_le": "2026-04-11",
+     "vues": 908500,
+     "likes": 39600,
+     "enregistrements": 22697,
+     "partages": 2285,
+     "slides": 7,
+     "legende": "#diyet #kilovermekisteyenler #diyetteyim #zayıflama #zayıflamakisteyenler ",
+     "musique": {
+      "titre": "orijinal ses",
+      "id": "7608991246333348629"
+     }
+    },
+    {
+     "rang": 4,
+     "url": "https://www.tiktok.com/@diyetteyz/photo/7576209676853923080",
+     "format": "diaporama",
+     "publie_le": "2025-11-24",
+     "vues": 726900,
+     "likes": 24700,
+     "enregistrements": 16865,
+     "partages": 1481,
+     "slides": 6,
+     "legende": "#kilovermekisteyenler #fitt #diyetteyim #zayıflama #diyet ",
+     "musique": {
+      "titre": "orijinal ses",
+      "id": "7568192741899209493"
+     }
+    },
+    {
+     "rang": 5,
+     "url": "https://www.tiktok.com/@diyetteyz/photo/7579303362093419784",
+     "format": "diaporama",
+     "publie_le": "2025-12-02",
+     "vues": 673300,
+     "likes": 34200,
+     "enregistrements": 3182,
+     "partages": 801,
+     "slides": 2,
+     "legende": "",
+     "musique": {
+      "titre": "Bıkmışım Dünyadan",
+      "id": "7574451733548616470"
+     }
+    },
+    {
+     "rang": 6,
+     "url": "https://www.tiktok.com/@diyetteyz/photo/7572624480833522951",
+     "format": "diaporama",
+     "publie_le": "2025-11-14",
+     "vues": 576800,
+     "likes": 19000,
+     "enregistrements": 1892,
+     "partages": 617,
+     "slides": 3,
+     "legende": "#fitt #diyetteyim #zayıflama #zayıflama #diyet ",
+     "musique": {
+      "titre": "orijinal ses",
+      "id": "7567043030642510613"
+     }
+    },
+    {
+     "rang": 7,
+     "url": "https://www.tiktok.com/@diyetteyz/photo/7568807058519215368",
+     "format": "diaporama",
+     "publie_le": "2025-11-04",
+     "vues": 515100,
+     "likes": 19600,
+     "enregistrements": 9169,
+     "partages": 725,
+     "slides": 6,
+     "legende": "#zayıflama #diyetteyim #diyet #tarif #kilover ",
+     "musique": {
+      "titre": "Yaralandım",
+      "id": "6836424885317666818"
+     }
+    },
+    {
+     "rang": 8,
+     "url": "https://www.tiktok.com/@diyetteyz/photo/7631654310367038741",
+     "format": "diaporama",
+     "publie_le": "2026-04-22",
+     "vues": 497200,
+     "likes": 13300,
+     "enregistrements": 6446,
+     "partages": 551,
+     "slides": 6,
+     "legende": "#diyet #diyetteyim #kilovermekisteyenler #zayıflama #zayıflamakisteyenler ",
+     "musique": {
+      "titre": "orijinal ses",
+      "id": "7628285522716134164"
+     }
+    },
+    {
+     "rang": 9,
+     "url": "https://www.tiktok.com/@diyetteyz/photo/7566988539896876306",
+     "format": "diaporama",
+     "publie_le": "2025-10-30",
+     "vues": 448000,
+     "likes": 28800,
+     "enregistrements": 3507,
+     "partages": 661,
+     "slides": 6,
+     "legende": "#tarif #diyetteyim #diyet #zayıfladım #kilover ",
+     "musique": {
+      "titre": "orijinal ses",
+      "id": "7500555755850959633"
+     }
+    },
+    {
+     "rang": 10,
+     "url": "https://www.tiktok.com/@diyetteyz/photo/7577349538231405831",
+     "format": "diaporama",
+     "publie_le": "2025-11-27",
+     "vues": 433500,
+     "likes": 8632,
+     "enregistrements": 1082,
+     "partages": 297,
+     "slides": 3,
+     "legende": "#diyet #kilovermekisteyenler #fitt #zayıflama #diyetteyim ",
+     "musique": {
+      "titre": "orijinal ses",
+      "id": "7573420444280244993"
+     }
+    },
+    {
+     "rang": 11,
+     "url": "https://www.tiktok.com/@diyetteyz/photo/7625212947295390997",
+     "format": "diaporama",
+     "publie_le": "2026-04-05",
+     "vues": 323800,
+     "likes": 29400,
+     "enregistrements": 1562,
+     "partages": 4231,
+     "slides": 2,
+     "legende": "#diyet #kilovermekisteyenler #zayıflama #diyetteyim #zayıflamakisteyenler ",
+     "musique": {
+      "titre": "Hermestir lo",
+      "id": "7528587728179432208"
+     }
+    },
+    {
+     "rang": 12,
+     "url": "https://www.tiktok.com/@diyetteyz/photo/7610869231160151316",
+     "format": "diaporama",
+     "publie_le": "2026-02-25",
+     "vues": 315400,
+     "likes": 5960,
+     "enregistrements": 2555,
+     "partages": 462,
+     "slides": 6,
+     "legende": "#diyet #zayıflama #kilovermekisteyenler #diyettarifler #kilover ",
+     "musique": {
+      "titre": "orijinal ses",
+      "id": "7594180143715830535"
+     }
+    },
+    {
+     "rang": 13,
+     "url": "https://www.tiktok.com/@diyetteyz/photo/7577023783366610183",
+     "format": "diaporama",
+     "publie_le": "2025-11-26",
+     "vues": 287500,
+     "likes": 6561,
+     "enregistrements": 4377,
+     "partages": 423,
+     "slides": 6,
+     "legende": "#diyet #kilovermekisteyenler #fitt #diyetteyim #zayıflama ",
+     "musique": {
+      "titre": "original sound",
+      "id": "7562206322181770004"
+     }
+    },
+    {
+     "rang": 14,
+     "url": "https://www.tiktok.com/@diyetteyz/photo/7577127579107298568",
+     "format": "diaporama",
+     "publie_le": "2025-11-26",
+     "vues": 276300,
+     "likes": 17800,
+     "enregistrements": 1011,
+     "partages": 3298,
+     "slides": 2,
+     "legende": "#zayıflama #diyetteyim #fitt #kilovermekisteyenler #diyet ",
+     "musique": {
+      "titre": "orijinal ses",
+      "id": "6946252654129498882"
+     }
+    },
+    {
+     "rang": 15,
+     "url": "https://www.tiktok.com/@diyetteyz/video/7628710726193925396",
+     "format": "vidéo",
+     "publie_le": "2026-04-14",
+     "vues": 272900,
+     "likes": 1865,
+     "enregistrements": 520,
+     "partages": 149,
+     "slides": 0,
+     "legende": "Seri devamı gelsin mi #diyet #kilovermekisteyenler #diyetteyim #zayıflama #zayıflamakisteyenler ",
+     "musique": {
+      "titre": "orijinal ses",
+      "id": "7621687209607482133"
+     }
+    },
+    {
+     "rang": 16,
+     "url": "https://www.tiktok.com/@diyetteyz/photo/7567046182472535314",
+     "format": "diaporama",
+     "publie_le": "2025-10-30",
+     "vues": 260700,
+     "likes": 7126,
+     "enregistrements": 6607,
+     "partages": 486,
+     "slides": 7,
+     "legende": "#kilover #zayıfladım #diyet #diyetteyim #tarif ",
+     "musique": {
+      "titre": "orijinal ses",
+      "id": "7551482820524002056"
+     }
+    },
+    {
+     "rang": 17,
+     "url": "https://www.tiktok.com/@diyetteyz/photo/7624191194041421077",
+     "format": "diaporama",
+     "publie_le": "2026-04-02",
+     "vues": 244100,
+     "likes": 17000,
+     "enregistrements": 1142,
+     "partages": 3353,
+     "slides": 2,
+     "legende": "#diyet #kilovermekisteyenler #zayıflama #zayıflamakisteyenler #diyetteyim ",
+     "musique": {
+      "titre": "orijinal ses",
+      "id": "7613937935717255944"
+     }
+    },
+    {
+     "rang": 18,
+     "url": "https://www.tiktok.com/@diyetteyz/photo/7568047398392499463",
+     "format": "diaporama",
+     "publie_le": "2025-11-02",
+     "vues": 240100,
+     "likes": 5973,
+     "enregistrements": 4131,
+     "partages": 404,
+     "slides": 6,
+     "legende": "#kilover #zayıfladım #diyet #diyetteyim #zayıflama ",
+     "musique": {
+      "titre": "Evli Mutlu x Ortam",
+      "id": "7555017253880761104"
+     }
+    },
+    {
+     "rang": 19,
+     "url": "https://www.tiktok.com/@diyetteyz/photo/7566207715417066759",
+     "format": "diaporama",
+     "publie_le": "2025-10-28",
+     "vues": 225400,
+     "likes": 10500,
+     "enregistrements": 8847,
+     "partages": 552,
+     "slides": 6,
+     "legende": "arkadaşlar ben ekmeğe başladiğim zaman sonuna kadar yiyorum bana göre ekmeği kesmek benim diyetimi daha sürdürülebilir hale getirdi size ekmeği kesin demiyorum tam buğday ekmeği yiyebilirsiniz s kendi yaptıklarım bu bana göre olanı da bu 🌸💗\n\n#tarif #diyetteyim #diyet #zayıfladım #kilover ",
+     "musique": {
+      "titre": "DRIPY LYRICS - orijinal ses",
+      "id": "7560201693732948752"
+     }
+    },
+    {
+     "rang": 20,
+     "url": "https://www.tiktok.com/@diyetteyz/photo/7582950553383111944",
+     "format": "diaporama",
+     "publie_le": "2025-12-12",
+     "vues": 199500,
+     "likes": 3532,
+     "enregistrements": 3723,
+     "partages": 246,
+     "slides": 7,
+     "legende": "#kilovermekisteyenler #diyet #fitt #zayıflama #diyetteyim ",
+     "musique": {
+      "titre": "Bu Aşk Fazla Sana",
+      "id": "7532200941967558657"
+     }
+    },
+    {
+     "rang": 21,
+     "url": "https://www.tiktok.com/@diyetteyz/video/7671404669880601877",
+     "format": "vidéo",
+     "publie_le": "2026-08-07",
+     "vues": 187000,
+     "likes": 13100,
+     "enregistrements": 413,
+     "partages": 849,
+     "slides": 0,
+     "legende": "Yarın başlıyoruz glow up selam ben Geldim 🙂‍↔️ #blog #günlükrutinim #rutin #rutin #kilovermekisteyenler ",
+     "musique": {
+      "titre": "orijinal ses",
+      "id": "7662868740304522002"
+     }
+    },
+    {
+     "rang": 22,
+     "url": "https://www.tiktok.com/@diyetteyz/photo/7576994573759696146",
+     "format": "diaporama",
+     "publie_le": "2025-11-26",
+     "vues": 170500,
+     "likes": 1685,
+     "enregistrements": 750,
+     "partages": 77,
+     "slides": 6,
+     "legende": "#diyet #zayıflama #diyetteyim #fitt #kilovermekisteyenler ",
+     "musique": {
+      "titre": "Brapap 2.0",
+      "id": "7566380462881508116"
+     }
+    },
+    {
+     "rang": 23,
+     "url": "https://www.tiktok.com/@diyetteyz/photo/7605376468901727509",
+     "format": "diaporama",
+     "publie_le": "2026-02-10",
+     "vues": 154000,
+     "likes": 10900,
+     "enregistrements": 862,
+     "partages": 1317,
+     "slides": 2,
+     "legende": "#diyet #zayıflama #diyetteyim #kilovermekisteyenler #diyettarifler ",
+     "musique": {
+      "titre": "orijinal ses",
+      "id": "7597049542541855508"
+     }
+    },
+    {
+     "rang": 24,
+     "url": "https://www.tiktok.com/@diyetteyz/photo/7594896971710680340",
+     "format": "diaporama",
+     "publie_le": "2026-01-13",
+     "vues": 149300,
+     "likes": 8805,
+     "enregistrements": 645,
+     "partages": 272,
+     "slides": 2,
+     "legende": "#diyet #kilovermekisteyenler #zayıflama #diyetteyim #zayıflamakisteyenler ",
+     "musique": {
+      "titre": "orijinal ses",
+      "id": "7591145676935842561"
+     }
+    },
+    {
+     "rang": 25,
+     "url": "https://www.tiktok.com/@diyetteyz/photo/7630508223522426133",
+     "format": "diaporama",
+     "publie_le": "2026-04-19",
+     "vues": 137000,
+     "likes": 8690,
+     "enregistrements": 1112,
+     "partages": 573,
+     "slides": 2,
+     "legende": "#diyet #kilovermekisteyenler #diyetteyim #zayıflama #zayıflamakisteyenler ",
+     "musique": {
+      "titre": "orijinal ses",
+      "id": "7629057214016211729"
+     }
+    },
+    {
+     "rang": 26,
+     "url": "https://www.tiktok.com/@diyetteyz/photo/7582195114320137490",
+     "format": "diaporama",
+     "publie_le": "2025-12-10",
+     "vues": 125300,
+     "likes": 3842,
+     "enregistrements": 474,
+     "partages": 106,
+     "slides": 3,
+     "legende": "#zayıflama #fitt #kilovermekisteyenler #diyet #diyetteyim ",
+     "musique": {
+      "titre": "orijinal ses",
+      "id": "7576669525430831890"
+     }
+    },
+    {
+     "rang": 27,
+     "url": "https://www.tiktok.com/@diyetteyz/photo/7623883272774520085",
+     "format": "diaporama",
+     "publie_le": "2026-04-01",
+     "vues": 120600,
+     "likes": 4430,
+     "enregistrements": 1503,
+     "partages": 117,
+     "slides": 5,
+     "legende": "#diyet #kilovermekisteyenler #zayıflama #diyetteyim #zayıflamakisteyenler ",
+     "musique": {
+      "titre": "orijinal ses",
+      "id": "7617498850781940500"
+     }
+    },
+    {
+     "rang": 28,
+     "url": "https://www.tiktok.com/@diyetteyz/photo/7625649908703382804",
+     "format": "diaporama",
+     "publie_le": "2026-04-06",
+     "vues": 101300,
+     "likes": 9636,
+     "enregistrements": 402,
+     "partages": 937,
+     "slides": 2,
+     "legende": "#diyet #kilovermekisteyenler #diyetteyim #zayıflamakisteyenler #zayıflama ",
+     "musique": {
+      "titre": "orijinal ses",
+      "id": "7613526064446982932"
+     }
+    },
+    {
+     "rang": 29,
+     "url": "https://www.tiktok.com/@diyetteyz/photo/7574421416750091528",
+     "format": "diaporama",
+     "publie_le": "2025-11-19",
+     "vues": 98600,
+     "likes": 3146,
+     "enregistrements": 136,
+     "partages": 149,
+     "slides": 3,
+     "legende": "#diyet #zayıflama #diyetteyim #fitt #kilovermekisteyenler ",
+     "musique": {
+      "titre": "orijinal ses",
+      "id": "7568861047719299861"
+     }
+    },
+    {
+     "rang": 30,
+     "url": "https://www.tiktok.com/@diyetteyz/photo/7568159588923542791",
+     "format": "diaporama",
+     "publie_le": "2025-11-02",
+     "vues": 95400,
+     "likes": 9410,
+     "enregistrements": 482,
+     "partages": 997,
+     "slides": 2,
+     "legende": "#tarif #kilover #diyet #diyetteyim #zayıflama ",
+     "musique": {
+      "titre": "orijinal ses",
+      "id": "7275409016469048069"
+     }
+    },
+    {
+     "rang": 44,
+     "url": "https://www.tiktok.com/@diyetteyz/photo/7626721809571794196",
+     "format": "diaporama",
+     "publie_le": "2026-04-09",
+     "vues": 44200,
+     "likes": 2779,
+     "enregistrements": 174,
+     "partages": 136,
+     "slides": 2,
+     "legende": "#diyet #kilovermekisteyenler #diyetteyim #zayıflamakisteyenler #zayıflama ",
+     "musique": {
+      "titre": "orijinal ses",
+      "id": "7603821905070951186"
+     },
+     "remake": "rc-002 (donné par Adrien le 01/12)"
+    }
+   ]
+  }
+ ]
+}

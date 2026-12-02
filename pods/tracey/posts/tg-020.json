@@ -29,10 +29,10 @@
   "titre": "original sound",
   "url": "https://www.tiktok.com/music/original-sound-7695559841083427592"
  },
- "notes": "Full test (pas de post source) : « 10/10 hobbies that make you smarter if you have adhd », une accroche jamais faite chez nous, au format « 10/10 … if you have adhd » de @traceygreen589 (sa famille à 705 k, 532 k, 169 k). Slide Atala sur une photo de course de la banque (329fd162), slide Artura sur un tableau ou un musée de la banque (91216c38), cta B pour les deux. Les autres loisirs en Seedream.",
+ "notes": "Full test (pas de post source) : « 10/10 hobbies that make you smarter if you have adhd », une accroche jamais faite chez nous, au format « 10/10 … if you have adhd » de @traceygreen589 (sa famille à 705 k, 532 k, 169 k). Slide Atala sur une photo de course de la banque (329fd162), slide Artura sur un tableau ou un musée de la banque (91216c38), cta B pour les deux. Les autres loisirs en Seedream. · 01/12 : la slide Atala devient une slide Calyra (« learning what's on your plate », angle « manger plus sain, comprendre son assiette » d'Adrien, photo de repas de la banque, sans logo ni « pro tip »).",
  "banque": {
   "images/banque/a-galerie-noire.jpg": "91216c38-6922-4b39-acff-75e89bb9fa01",
-  "images/banque/c-desert.jpg": "329fd162-3613-4d71-8794-73ca83adbcbb"
+  "images/banque/repas-020.jpg": "07a50a29-6e2d-4a38-9d9a-d2b3ba447a8f"
  },
  "slides": [
   {
@@ -351,100 +351,136 @@
    }
   },
   {
-   "type": "atala",
-   "photo": "images/banque/c-desert.jpg",
+   "type": "calyra",
+   "photo": "images/banque/repas-020.jpg",
    "cadrage": {
-    "y": 0.45
+    "y": 0.5
    },
    "en": {
-    "nom": "trail running",
-    "accroche": "your brain reads _every rock_ and _every step_",
+    "nom": "learning what's on your plate",
+    "accroche": "nutrition is _a science_ you eat",
     "colonne": [
-     "rough ground keeps your attention sharp, and a race goal gives the training a _direction_",
-     "_pro tip_: atala builds my runs around my goal and adjusts them every week"
+     "you learn something new every meal, and knowing beats guessing for a curious brain",
+     "the calyra app turns each plate into numbers: calories, protein, carbs, fat"
     ],
-    "chute": "walk the climbs, run the flats"
-   },
-   "bg": {
-    "nom": "трейл бягане",
-    "accroche": "мозъкът ти чете _всеки камък_ и _всяка стъпка_",
-    "colonne": [
-     "неравният терен държи вниманието остро, а цел-състезание дава на тренировките _посока_",
-     "_съвет_: atala нагласява бяганията ми около целта ми и ги променя всяка седмица"
-    ],
-    "chute": "ходи по изкачванията, тичай по равното"
+    "chute": "start by noticing which meals keep you full"
    },
    "de": {
-    "nom": "trailrunning",
-    "accroche": "dein kopf liest _jeden stein_ und _jeden schritt_",
+    "nom": "lernen, was auf dem teller ist",
+    "accroche": "ernährung ist _eine wissenschaft_ zum essen",
     "colonne": [
-     "unebener boden hält die aufmerksamkeit wach, und ein rennziel gibt dem training eine _richtung_",
-     "_pro tipp_: atala baut meine läufe um mein ziel herum und passt sie jede woche an"
+     "du lernst bei jeder mahlzeit etwas, und wissen schlägt raten für ein neugieriges gehirn",
+     "die calyra-app macht aus jedem teller zahlen: kalorien, protein, kohlenhydrate, fett"
     ],
-    "chute": "geh die anstiege, lauf die geraden"
+    "chute": "merk dir, welche mahlzeiten satt machen"
    },
-   "el": {
-    "nom": "τρέξιμο σε μονοπάτι",
-    "accroche": "το μυαλό διαβάζει _κάθε πέτρα_ και _κάθε βήμα_",
+   "bg": {
+    "nom": "да учиш какво има в чинията",
+    "accroche": "храненето е _наука_, която ядеш",
     "colonne": [
-     "το ανώμαλο έδαφος κρατά την προσοχή ξύπνια, και ένας αγώνας δίνει στην προπόνηση _κατεύθυνση_",
-     "_μικρό tip_: το atala χτίζει τα τρεξίματά μου γύρω από τον στόχο μου και τα προσαρμόζει κάθε εβδομάδα"
+     "научаваш нещо ново на всяко хранене, а за любопитния мозък знанието бие гадаенето",
+     "приложението calyra превръща всяка чиния в числа: калории, протеин, въглехидрати, мазнини"
     ],
-    "chute": "περπάτα τις ανηφόρες, τρέξε τα ίσια"
+    "chute": "забележи кои хранения те засищат"
    },
-   "es-419": {
-    "nom": "trail running",
-    "accroche": "tu cerebro lee _cada piedra_ y _cada paso_",
+   "ro": {
+    "nom": "să afli ce ai în farfurie",
+    "accroche": "nutriția e _o știință_ pe care o mănânci",
     "colonne": [
-     "el terreno irregular mantiene tu atención alerta, y una meta de carrera le da al entrenamiento una _dirección_",
-     "_tip extra_: atala arma mis carreras según mi meta y las ajusta cada semana"
+     "înveți ceva nou la fiecare masă, iar pentru un creier curios a ști bate a ghici",
+     "aplicația calyra transformă fiecare farfurie în cifre: calorii, proteine, carbohidrați, grăsimi"
     ],
-    "chute": "camina las subidas, corre lo plano"
-   },
-   "fr": {
-    "nom": "le trail",
-    "accroche": "ton cerveau lit _chaque caillou_ et _chaque pas_",
-    "colonne": [
-     "un terrain accidenté garde ton attention vive, et un objectif de course donne une _direction_ à l'entraînement",
-     "_petite astuce_: atala construit mes sorties autour de mon objectif et les ajuste chaque semaine"
-    ],
-    "chute": "marche les montées, cours le plat"
+    "chute": "observă ce mese te țin sătul"
    },
    "hu": {
-    "nom": "terepfutás",
-    "accroche": "az agyad _minden követ_ és _minden lépést_ olvas",
+    "nom": "mi van a tányérodon",
+    "accroche": "a táplálkozás _tudomány_, amit megeszel",
     "colonne": [
-     "a göröngyös talaj élesen tartja a figyelmet, egy versenycél pedig _irányt_ ad az edzésnek",
-     "_pro tip_: az atala a célomhoz igazítja a futásaimat, és minden héten finomít rajtuk"
+     "minden étkezéssel tanulsz valamit, és egy kíváncsi agynak a tudás jobb a találgatásnál",
+     "a calyra alkalmazás minden tányért számokká alakít: kalória, fehérje, szénhidrát, zsír"
     ],
-    "chute": "az emelkedőkön sétálj, a síkon fuss"
-   },
-   "it": {
-    "nom": "trail running",
-    "accroche": "il cervello legge _ogni sasso_ e _ogni passo_",
-    "colonne": [
-     "il terreno irregolare tiene viva l'attenzione, e un obiettivo di gara dà all'allenamento una _direzione_",
-     "_piccolo consiglio_: atala costruisce le mie corse intorno al mio obiettivo e le adatta ogni settimana"
-    ],
-    "chute": "cammina in salita, corri in piano"
-   },
-   "pt-BR": {
-    "nom": "trail running",
-    "accroche": "seu cérebro lê _cada pedra_ e _cada passo_",
-    "colonne": [
-     "o terreno irregular deixa a atenção afiada, e uma prova como meta dá _direção_ ao treino",
-     "_dica_: o atala monta minhas corridas em torno do meu objetivo e ajusta toda semana"
-    ],
-    "chute": "caminhe nas subidas, corra no plano"
+    "chute": "figyeld, melyik étel tart jól"
    },
    "sr": {
-    "nom": "trail trčanje",
-    "accroche": "mozak čita _svaki kamen_ i _svaki korak_",
+    "nom": "šta je na tvom tanjiru",
+    "accroche": "ishrana je _nauka_ koju jedeš",
     "colonne": [
-     "neravan teren drži pažnju oštrom, a cilj trke daje treningu _pravac_",
-     "_pro tip_: atala pravi moja trčanja prema mom cilju i prilagođava ih svake nedelje"
+     "svaki obrok te nauči nešto novo, a radoznalom mozgu znanje je bolje od nagađanja",
+     "aplikacija calyra svaki tanjir pretvori u brojeve: kalorije, proteini, ugljeni hidrati, masti"
     ],
-    "chute": "uzbrdo hodaj, po ravnom trči"
+    "chute": "primeti koji obroci te drže sitom"
+   },
+   "pt-BR": {
+    "nom": "saber o que tem no prato",
+    "accroche": "nutrição é _ciência_ que se come",
+    "colonne": [
+     "cada refeição ensina algo novo, e pra um cérebro curioso saber é melhor que chutar",
+     "o app calyra transforma cada prato em números: calorias, proteína, carboidrato, gordura"
+    ],
+    "chute": "note quais refeições te deixam satisfeito"
+   },
+   "fr": {
+    "nom": "lire ton assiette",
+    "accroche": "la nutrition, _une science_ qui se mange",
+    "colonne": [
+     "tu apprends un truc à chaque repas, et pour un cerveau curieux, savoir vaut mieux que deviner",
+     "l'appli calyra transforme chaque assiette en chiffres : calories, protéines, glucides, lipides"
+    ],
+    "chute": "note d'abord quels repas te calent"
+   },
+   "it": {
+    "nom": "leggere il tuo piatto",
+    "accroche": "la nutrizione è _una scienza_ che si mangia",
+    "colonne": [
+     "impari qualcosa a ogni pasto, e per un cervello curioso sapere batte indovinare",
+     "l'app calyra trasforma ogni piatto in numeri: calorie, proteine, carboidrati, grassi"
+    ],
+    "chute": "nota prima quali pasti ti saziano"
+   },
+   "es-419": {
+    "nom": "leer tu plato",
+    "accroche": "la nutrición es _una ciencia_ que se come",
+    "colonne": [
+     "aprendes algo nuevo en cada comida, y para un cerebro curioso saber le gana a adivinar",
+     "la app calyra convierte cada plato en números: calorías, proteína, carbohidratos, grasa"
+    ],
+    "chute": "primero nota qué comidas te llenan"
+   },
+   "el": {
+    "nom": "διάβασε το πιάτο σου",
+    "accroche": "η διατροφή είναι _μια επιστήμη_ που τρως",
+    "colonne": [
+     "μαθαίνεις κάτι νέο σε κάθε γεύμα, και για έναν περίεργο εγκέφαλο η γνώση νικά τη μαντεψιά",
+     "η εφαρμογή calyra κάνει κάθε πιάτο αριθμούς: θερμίδες, πρωτεΐνη, υδατάνθρακες, λιπαρά"
+    ],
+    "chute": "πρόσεξε πρώτα ποια γεύματα σε χορταίνουν"
+   },
+   "tr": {
+    "nom": "tabağında ne olduğunu öğrenmek",
+    "accroche": "beslenme, yediğin _bir bilim_",
+    "colonne": [
+     "her öğünde yeni bir şey öğrenirsin, meraklı bir beyin için bilmek tahminden iyidir",
+     "calyra uygulaması her tabağı sayılara çeviriyor: kalori, protein, karbonhidrat, yağ"
+    ],
+    "chute": "hangi öğünlerin seni tok tuttuğuna bakarak başla"
+   },
+   "lv": {
+    "nom": "uzzināt, kas ir šķīvī",
+    "accroche": "uzturs ir _zinātne_, ko ēd",
+    "colonne": [
+     "katrā maltītē uzzini ko jaunu, un zinātkārām smadzenēm zināt ir labāk nekā minēt",
+     "lietotne calyra katru šķīvi pārvērš skaitļos: kalorijas, olbaltumvielas, ogļhidrāti, tauki"
+    ],
+    "chute": "sāc ar to, kuras maltītes notur sātu"
+   },
+   "cs": {
+    "nom": "zjistit, co máš na talíři",
+    "accroche": "výživa je _věda_, kterou jíš",
+    "colonne": [
+     "u každého jídla se dozvíš něco nového a zvídavému mozku vědět chutná víc než hádat",
+     "aplikace calyra mění každý talíř na čísla: kalorie, bílkoviny, sacharidy, tuky"
+    ],
+    "chute": "začni tím, která jídla tě zasytí"
    }
   },
   {

@@ -1,0 +1,51 @@
+{
+ "source_id": "am-o532",
+ "type_bleo": "declinaison",
+ "parent_contenu_id": "df2d9e89-1f86-4065-9bc1-ef3e5211e5e6",
+ "titre": "7 lessons from man to man #men #lessons #advice #life #respect",
+ "musique_titre": "original sound",
+ "musique_url": "https://www.tiktok.com/music/original-sound-7470927858257513246",
+ "inspirations": [
+  "df2d9e89-1f86-4065-9bc1-ef3e5211e5e6"
+ ],
+ "notes": "cta C. CTA : A = conseil « use a micro-learning app like the Sophia app », dernier item ; B = 1re personne, dernier item ; C = un item parmi d'autres au milieu, « on the Sophia app ». BLEO, 02/12. Déclinaison G1 de la ligne 98 de la boîte (parent df2d9e89, @millyjhino). Accroche du parent mot pour mot. Même format : « LESSON N: / Man to man: … ». Items neufs, aucun du parent. reference_url du parent (1 à 4, 6, 8) vérifiées en 200. Toute la banque, sans tri de fond (Adrien, 17/11) ; images neuves (aucune déjà livrée par le podz, aucune partagée avec un autre post du jour) ; slide Sophia sans personne.  Angle de placement du label (node ../angle.mjs, 02/12) appliqué à la slide Sophia — respect/statut : savoir des choses = être pris au sérieux.",
+ "slides": [
+  {
+   "position": 1,
+   "media_id": "b979ed8f",
+   "texte_overlay": "7 Lessons from man\nto man",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7685129925464050962/1.jpg"
+  },
+  {
+   "position": 2,
+   "media_id": "1557d8e7",
+   "texte_overlay": "LESSON 1:\n\nMan to man: Always return what you\nborrow in better shape.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7685129925464050962/2.jpg"
+  },
+  {
+   "position": 3,
+   "media_id": "3356f7a8",
+   "texte_overlay": "LESSON 2:\n\nMan to man: Never arrive at a dinner\nempty-handed.\n\nLESSON 3: Pay when you invited.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7685129925464050962/3.jpg"
+  },
+  {
+   "position": 4,
+   "media_id": "25be7f53",
+   "texte_overlay": "LESSON 4:\n\nMan to man: Return missed calls\nthe same day.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7685129925464050962/4.jpg"
+  },
+  {
+   "position": 5,
+   "media_id": "46973c9e",
+   "texte_overlay": "LESSON 5:\n\nMan to man: Never talk confidently about\nwhat you don't know. Learn it first.",
+   "texte_sophia": "LESSON 5:\n\nMan to man: Learn before you talk.\nI use the Sophia app. People take me seriously.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7685129925464050962/6.jpg"
+  },
+  {
+   "position": 6,
+   "media_id": "ff98a984",
+   "texte_overlay": "LESSON 6:\n\nMan to man: Own one good tool set.\n\nLESSON 7: Shake hands. Firmly.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7685129925464050962/8.jpg"
+  }
+ ]
+}

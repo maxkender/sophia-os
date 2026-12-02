@@ -14,14 +14,14 @@ refaite de son papier : son éclairage et son grain, pris sur la même slide)
 puis réécrit à la main dans les 7 langues du palier 1, en Liberation Serif
 (le Times, OFL), à sa place et à sa taille. Sa slide d'appli (BedOut, au
 milieu de sa liste) devient la **slide Sophia** : une mission à sa façon, la
-phrase vraie sur l'appli et le logo de Sophia à la place de son icône. Les
+phrase vraie sur l'appli, sans logo (Adrien, 02/12), à la place de son icône. Les
 slides finies partent au label `pagine_sophia` (Sophia seule, 0913). Infra
 reprise des podz 41 et 49.
 
 ```
 atelier/
   api.ts            constantes du podz (remakes_pagine, Sophia, les 7 langues), appels à la fonction `pods`
-  slides.ts         le rendu : sa slide, son texte effacé (son papier refait), notre texte, le logo de Sophia
+  slides.ts         le rendu : sa slide, son texte effacé (son papier refait), notre texte (plus de logo de Sophia depuis le 02/12)
   polices.ts        Liberation Serif (OFL)
   cli-source.ts     ses slides d'un post (cache de la veille) dans images/source/<post>/<n>.jpg
   cli-zones.ts      repère ses lignes de texte : le bloc et la zone à effacer

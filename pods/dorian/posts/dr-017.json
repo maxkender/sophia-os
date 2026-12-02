@@ -10,12 +10,20 @@
  "titre": {
   "en": "Iceberg of bookworm hobbies",
   "de": "Der Eisberg der Bücherwurm-Hobbys",
-  "it": "Iceberg degli hobby da topo di biblioteca"
+  "it": "Iceberg degli hobby da topo di biblioteca",
+  "hu": "A könyvmoly-hobbik jéghegye",
+  "nl": "IJsberg van boekenwurm-hobby's",
+  "pt-BR": "Iceberg de hobbies de rato de biblioteca",
+  "tr": "Kitap kurdu hobileri buzdağı"
  },
  "legendes": {
   "en": "#iceberg #hobbies #booktok #lockedin #selfimprovement",
   "de": "#eisberg #hobbys #booktok #bücherwurm",
-  "it": "#iceberg #hobby #booktok #lettura"
+  "it": "#iceberg #hobby #booktok #lettura",
+  "hu": "#jéghegy #hobbi #könyvmoly #olvasás",
+  "nl": "#ijsberg #hobbys #boekenwurm #lezen",
+  "pt-BR": "#iceberg #hobbies #leitura #ratodebiblioteca",
+  "tr": "#buzdağı #hobi #kitapkurdu #okumak"
  },
  "musique": {
   "titre": "Loving machine slowed instrumental - ew, gif",
@@ -39,6 +47,26 @@
     "haut": "Iceberg degli",
     "bas": "hobby da topo di biblioteca",
     "variante": 2
+   },
+   "hu": {
+    "haut": "A könyvmoly",
+    "bas": "hobbik jéghegye",
+    "variante": 3
+   },
+   "nl": {
+    "haut": "IJsberg van",
+    "bas": "boekenwurm-hobby's",
+    "variante": 4
+   },
+   "pt-BR": {
+    "haut": "Iceberg de",
+    "bas": "rato de biblioteca",
+    "variante": 5
+   },
+   "tr": {
+    "haut": "Kitap kurdu",
+    "bas": "hobileri buzdağı",
+    "variante": 6
    }
   },
   {
@@ -280,6 +308,322 @@
      ]
     ],
     "question": "non sei d'accordo?"
+   },
+   "hu": {
+    "etages": [
+     [
+      {
+       "t": "olvasás",
+       "image": "images/objets/pile-livres.png"
+      },
+      {
+       "t": "tea és regény",
+       "image": "images/objets/tasse-the.png"
+      },
+      {
+       "t": "idézetek",
+       "image": "images/objets/carnet.png"
+      },
+      {
+       "t": "polcrendezés",
+       "image": "images/objets/etagere.png"
+      }
+     ],
+     [
+      {
+       "t": "levélírás",
+       "image": "images/objets/lettre-cachet.png"
+      },
+      {
+       "t": "esti sophia",
+       "image": "sophia"
+      },
+      {
+       "t": "régi kiadások",
+       "image": "images/objets/livre-ancien.png"
+      },
+      {
+       "t": "jegyzetelés",
+       "image": "images/objets/crayon-surligneur.png"
+      }
+     ],
+     [
+      {
+       "t": "történetírás",
+       "image": "images/objets/plume.png"
+      },
+      {
+       "t": "olvasás hajnali 3-ig",
+       "image": "images/objets/bougie.png"
+      },
+      {
+       "t": "külföldi regények",
+       "image": "images/objets/globe-ancien.png"
+      },
+      {
+       "t": "hangoskönyv",
+       "image": "images/objets/casque-audio.png"
+      }
+     ],
+     [
+      {
+       "t": "a klasszikusok",
+       "image": "images/objets/parchemin.png"
+      },
+      {
+       "t": "görög tragédia",
+       "image": "images/objets/buste-romain.png"
+      },
+      {
+       "t": "regényírás",
+       "image": "images/objets/machine-ecrire.png"
+      }
+     ],
+     [
+      {
+       "t": "préselt virágok",
+       "image": "images/objets/fleurs-sechees.png"
+      }
+     ]
+    ],
+    "question": "nem értesz egyet?"
+   },
+   "nl": {
+    "etages": [
+     [
+      {
+       "t": "boeken lezen",
+       "image": "images/objets/pile-livres.png"
+      },
+      {
+       "t": "thee en een roman",
+       "image": "images/objets/tasse-the.png"
+      },
+      {
+       "t": "citatendagboek",
+       "image": "images/objets/carnet.png"
+      },
+      {
+       "t": "boekenkast ordenen",
+       "image": "images/objets/etagere.png"
+      }
+     ],
+     [
+      {
+       "t": "brieven schrijven",
+       "image": "images/objets/lettre-cachet.png"
+      },
+      {
+       "t": "sophia voor het slapen",
+       "image": "sophia"
+      },
+      {
+       "t": "oude edities",
+       "image": "images/objets/livre-ancien.png"
+      },
+      {
+       "t": "notities",
+       "image": "images/objets/crayon-surligneur.png"
+      }
+     ],
+     [
+      {
+       "t": "verhalen schrijven",
+       "image": "images/objets/plume.png"
+      },
+      {
+       "t": "lezen tot 3 uur",
+       "image": "images/objets/bougie.png"
+      },
+      {
+       "t": "buitenlandse romans",
+       "image": "images/objets/globe-ancien.png"
+      },
+      {
+       "t": "luisterboeken",
+       "image": "images/objets/casque-audio.png"
+      }
+     ],
+     [
+      {
+       "t": "de klassiekers",
+       "image": "images/objets/parchemin.png"
+      },
+      {
+       "t": "griekse tragedie",
+       "image": "images/objets/buste-romain.png"
+      },
+      {
+       "t": "een roman schrijven",
+       "image": "images/objets/machine-ecrire.png"
+      }
+     ],
+     [
+      {
+       "t": "geperste bloemen",
+       "image": "images/objets/fleurs-sechees.png"
+      }
+     ]
+    ],
+    "question": "oneens?"
+   },
+   "pt-BR": {
+    "etages": [
+     [
+      {
+       "t": "ler livros",
+       "image": "images/objets/pile-livres.png"
+      },
+      {
+       "t": "chá e um romance",
+       "image": "images/objets/tasse-the.png"
+      },
+      {
+       "t": "diário de citações",
+       "image": "images/objets/carnet.png"
+      },
+      {
+       "t": "organizar a estante",
+       "image": "images/objets/etagere.png"
+      }
+     ],
+     [
+      {
+       "t": "escrever cartas",
+       "image": "images/objets/lettre-cachet.png"
+      },
+      {
+       "t": "sophia antes de dormir",
+       "image": "sophia"
+      },
+      {
+       "t": "edições antigas",
+       "image": "images/objets/livre-ancien.png"
+      },
+      {
+       "t": "anotar livros",
+       "image": "images/objets/crayon-surligneur.png"
+      }
+     ],
+     [
+      {
+       "t": "escrever histórias",
+       "image": "images/objets/plume.png"
+      },
+      {
+       "t": "ler até as 3h",
+       "image": "images/objets/bougie.png"
+      },
+      {
+       "t": "romances estrangeiros",
+       "image": "images/objets/globe-ancien.png"
+      },
+      {
+       "t": "audiolivros",
+       "image": "images/objets/casque-audio.png"
+      }
+     ],
+     [
+      {
+       "t": "os clássicos",
+       "image": "images/objets/parchemin.png"
+      },
+      {
+       "t": "tragédia grega",
+       "image": "images/objets/buste-romain.png"
+      },
+      {
+       "t": "escrever um romance",
+       "image": "images/objets/machine-ecrire.png"
+      }
+     ],
+     [
+      {
+       "t": "flores prensadas",
+       "image": "images/objets/fleurs-sechees.png"
+      }
+     ]
+    ],
+    "question": "discorda?"
+   },
+   "tr": {
+    "etages": [
+     [
+      {
+       "t": "kitap okumak",
+       "image": "images/objets/pile-livres.png"
+      },
+      {
+       "t": "çay ve roman",
+       "image": "images/objets/tasse-the.png"
+      },
+      {
+       "t": "alıntı defteri",
+       "image": "images/objets/carnet.png"
+      },
+      {
+       "t": "kitaplık düzenlemek",
+       "image": "images/objets/etagere.png"
+      }
+     ],
+     [
+      {
+       "t": "mektup yazmak",
+       "image": "images/objets/lettre-cachet.png"
+      },
+      {
+       "t": "yatmadan sophia",
+       "image": "sophia"
+      },
+      {
+       "t": "eski baskılar",
+       "image": "images/objets/livre-ancien.png"
+      },
+      {
+       "t": "kitaba not almak",
+       "image": "images/objets/crayon-surligneur.png"
+      }
+     ],
+     [
+      {
+       "t": "hikâye yazmak",
+       "image": "images/objets/plume.png"
+      },
+      {
+       "t": "sabahlara kadar",
+       "image": "images/objets/bougie.png"
+      },
+      {
+       "t": "yabancı romanlar",
+       "image": "images/objets/globe-ancien.png"
+      },
+      {
+       "t": "sesli kitaplar",
+       "image": "images/objets/casque-audio.png"
+      }
+     ],
+     [
+      {
+       "t": "klasikler",
+       "image": "images/objets/parchemin.png"
+      },
+      {
+       "t": "yunan tragedyası",
+       "image": "images/objets/buste-romain.png"
+      },
+      {
+       "t": "roman yazmak",
+       "image": "images/objets/machine-ecrire.png"
+      }
+     ],
+     [
+      {
+       "t": "kurutulmuş çiçekler",
+       "image": "images/objets/fleurs-sechees.png"
+      }
+     ]
+    ],
+    "question": "katılmıyor musun?"
    }
   }
  ]

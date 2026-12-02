@@ -29,10 +29,10 @@
   "titre": "original sound",
   "url": "https://www.tiktok.com/music/original-sound-7695559841083427592"
  },
- "notes": "Full test (pas de post source) : « 10/10 outdoor hobbies that actually work if you have adhd », une accroche jamais faite chez nous, au format « 10/10 … if you have adhd » de @traceygreen589 (sa famille à 705 k, 532 k, 169 k). Slide Atala sur une photo de course de la banque (2344439a), slide Artura sur un tableau ou un musée de la banque (7f72d967), cta A pour les deux. Les autres loisirs en Seedream.",
+ "notes": "Full test (pas de post source) : « 10/10 outdoor hobbies that actually work if you have adhd », une accroche jamais faite chez nous, au format « 10/10 … if you have adhd » de @traceygreen589 (sa famille à 705 k, 532 k, 169 k). Slide Atala sur une photo de course de la banque (2344439a), slide Artura sur un tableau ou un musée de la banque (7f72d967), cta A pour les deux. Les autres loisirs en Seedream. · 01/12 : la slide Atala devient une slide Calyra (« a healthy lunch outside », angle « manger plus sain, comprendre son assiette » d'Adrien, photo de repas de la banque, sans logo ni « pro tip »).",
  "banque": {
-  "images/banque/c-duo.jpg": "2344439a-8b7b-4a63-a130-e10b42c2140d",
-  "images/banque/a-lampadaire.jpg": "7f72d967-1ecd-4525-8cbd-90fb0c5cc1f0"
+  "images/banque/a-lampadaire.jpg": "7f72d967-1ecd-4525-8cbd-90fb0c5cc1f0",
+  "images/banque/repas-013.jpg": "118fd63a-ebed-4575-9bd2-ab8285fbd8f6"
  },
  "slides": [
   {
@@ -167,100 +167,136 @@
    }
   },
   {
-   "type": "atala",
-   "photo": "images/banque/c-duo.jpg",
+   "type": "calyra",
+   "photo": "images/banque/repas-013.jpg",
    "cadrage": {
     "y": 0.5
    },
    "en": {
-    "nom": "running with a friend",
-    "accroche": "a _friend_ and a _goal_ make it _easy_",
+    "nom": "a healthy lunch outside",
+    "accroche": "the picnic is _the hobby_",
     "colonne": [
-     "running side by side keeps you going, and training for the same race gives you both a _finish line_",
-     "_pro tip_: i use atala, an ai running coach that plans my week around my goal"
+     "eating outside away from a desk gives your brain a real break and your body a real meal",
+     "i snap my lunch with the calyra app before i eat, it takes two seconds"
     ],
-    "chute": "pick a 5k and sign up together"
-   },
-   "bg": {
-    "nom": "бягане с приятелка",
-    "accroche": "_приятелка_ и _цел_ го правят _лесно_",
-    "colonne": [
-     "бягането рамо до рамо те държи, а общото състезание дава и на двете _финална линия_",
-     "_съвет_: ползвам atala, ai треньор по бягане, който планира седмицата ми около целта ми"
-    ],
-    "chute": "изберете 5 км и се запишете заедно"
+    "chute": "a bowl, a fork, and the nearest bench"
    },
    "de": {
-    "nom": "laufen mit einer freundin",
-    "accroche": "eine _freundin_ und ein _ziel_ machen es _leicht_",
+    "nom": "gesund mittagessen draußen",
+    "accroche": "das picknick _ist das hobby_",
     "colonne": [
-     "seite an seite laufen hält dich am ball, und dasselbe rennen gibt euch beiden eine _ziellinie_",
-     "_pro tipp_: ich nutze atala, einen ki-laufcoach, der meine woche um mein ziel herum plant"
+     "draußen weg vom schreibtisch essen gibt deinem gehirn eine echte pause und deinem körper ein echtes essen",
+     "ich fotografiere mein mittagessen mit der calyra-app vor dem essen, zwei sekunden"
     ],
-    "chute": "sucht euch einen 5-km-lauf und meldet euch an"
+    "chute": "eine schüssel, eine gabel, die nächste bank"
    },
-   "el": {
-    "nom": "τρέξιμο με φίλη",
-    "accroche": "μια _φίλη_ και ένας _στόχος_ το κάνουν _εύκολο_",
+   "bg": {
+    "nom": "здравословен обяд навън",
+    "accroche": "пикникът _е хобито_",
     "colonne": [
-     "δίπλα δίπλα συνεχίζετε, και ο ίδιος αγώνας σάς δίνει _τερματισμό_",
-     "_μικρό tip_: χρησιμοποιώ το atala, έναν ai προπονητή τρεξίματος που οργανώνει την εβδομάδα μου γύρω από τον στόχο μου"
+     "да ядеш навън, далеч от бюрото, дава на мозъка истинска почивка, а на тялото истинско хранене",
+     "снимам обяда си с приложението calyra, преди да ям, отнема две секунди"
     ],
-    "chute": "διαλέξτε ένα 5άρι και γραφτείτε μαζί"
+    "chute": "купа, вилица и най-близката пейка"
    },
-   "es-419": {
-    "nom": "correr con una amiga",
-    "accroche": "una _amiga_ y una _meta_ lo hacen _fácil_",
+   "ro": {
+    "nom": "un prânz sănătos afară",
+    "accroche": "picnicul _e hobby-ul_",
     "colonne": [
-     "correr lado a lado las mantiene en marcha, y entrenar para la misma carrera les da una _meta final_",
-     "_tip extra_: uso atala, un coach de running con ia que planea mi semana según mi meta"
+     "să mănânci afară, departe de birou, îi dă creierului o pauză reală și corpului o masă reală",
+     "îmi fotografiez prânzul cu aplicația calyra înainte să mănânc, durează două secunde"
     ],
-    "chute": "elijan una carrera de 5 km y inscríbanse juntas"
-   },
-   "fr": {
-    "nom": "courir avec une amie",
-    "accroche": "une _amie_ et un _objectif_ rendent tout _facile_",
-    "colonne": [
-     "courir côte à côte vous fait tenir, et préparer la même course vous donne une _ligne d'arrivée_",
-     "_petite astuce_: j'utilise atala, un coach de course par ia qui planifie ma semaine selon mon objectif"
-    ],
-    "chute": "choisissez un 5 km et inscrivez-vous ensemble"
+    "chute": "un bol, o furculiță și cea mai apropiată bancă"
    },
    "hu": {
-    "nom": "futás egy baráttal",
-    "accroche": "egy _barát_ és egy _cél_, és _könnyű_",
+    "nom": "egészséges ebéd a szabadban",
+    "accroche": "a piknik _maga a hobbi_",
     "colonne": [
-     "egymás mellett futva kitartasz, és ugyanarra a versenyre készülni mindkettőtöknek _célvonalat_ ad",
-     "_pro tip_: az atala appot használom, egy ai futóedzőt, ami a célomhoz igazítja a hetemet"
+     "az íróasztaltól távol evés igazi szünetet ad az agynak és igazi ételt a testnek",
+     "evés előtt a calyra alkalmazással lefotózom az ebédem, két másodperc"
     ],
-    "chute": "válasszatok egy 5 km-t, és nevezzetek együtt"
-   },
-   "it": {
-    "nom": "correre con un'amica",
-    "accroche": "un'_amica_ e un _obiettivo_ rendono tutto _facile_",
-    "colonne": [
-     "correre fianco a fianco vi fa tenere duro, e preparare la stessa gara vi dà un _traguardo_",
-     "_piccolo consiglio_: uso atala, un coach di corsa con l'ia che organizza la mia settimana intorno al mio obiettivo"
-    ],
-    "chute": "scegliete una 5 km e iscrivetevi insieme"
-   },
-   "pt-BR": {
-    "nom": "correr com uma amiga",
-    "accroche": "uma _amiga_ e uma _meta_ deixam tudo _fácil_",
-    "colonne": [
-     "correr lado a lado te mantém firme, e treinar pra mesma prova dá às duas uma _linha de chegada_",
-     "_dica_: eu uso o atala, um coach de corrida com ia que planeja minha semana em torno do meu objetivo"
-    ],
-    "chute": "escolham uma prova de 5 km e se inscrevam juntas"
+    "chute": "egy tál, egy villa és a legközelebbi pad"
    },
    "sr": {
-    "nom": "trčanje sa drugaricom",
-    "accroche": "_drugarica_ i _cilj_ i sve je _lako_",
+    "nom": "zdrav ručak napolju",
+    "accroche": "piknik je _sam hobi_",
     "colonne": [
-     "trčanje rame uz rame te drži, a trening za istu trku vam obema daje _ciljnu liniju_",
-     "_pro tip_: koristim aplikaciju atala, ai trenera za trčanje koji mi planira nedelju prema cilju"
+     "jelo napolju, daleko od stola, daje mozgu pravu pauzu a telu pravi obrok",
+     "pre jela slikam ručak aplikacijom calyra, traje dve sekunde"
     ],
-    "chute": "izaberite trku od 5 km i prijavite se zajedno"
+    "chute": "činija, viljuška i najbliža klupa"
+   },
+   "pt-BR": {
+    "nom": "almoço saudável ao ar livre",
+    "accroche": "o piquenique _é o hobby_",
+    "colonne": [
+     "comer ao ar livre, longe da mesa, dá ao cérebro uma pausa de verdade e ao corpo uma refeição de verdade",
+     "fotografo o almoço com o app calyra antes de comer, leva dois segundos"
+    ],
+    "chute": "uma tigela, um garfo e o banco mais perto"
+   },
+   "fr": {
+    "nom": "un déjeuner sain dehors",
+    "accroche": "le pique-nique _est le_ loisir",
+    "colonne": [
+     "manger dehors loin du bureau offre une vraie pause à ton cerveau et un vrai repas à ton corps",
+     "je prends mon déjeuner en photo avec l'appli calyra avant de manger, deux secondes"
+    ],
+    "chute": "un bol, une fourchette et le banc le plus proche"
+   },
+   "it": {
+    "nom": "un pranzo sano all'aperto",
+    "accroche": "il picnic _è l'hobby_",
+    "colonne": [
+     "mangiare fuori lontano dalla scrivania dà al cervello una pausa vera e al corpo un pasto vero",
+     "fotografo il pranzo con l'app calyra prima di mangiare, ci vogliono due secondi"
+    ],
+    "chute": "una ciotola, una forchetta e la panchina più vicina"
+   },
+   "es-419": {
+    "nom": "un almuerzo sano afuera",
+    "accroche": "el picnic _es el_ hobby",
+    "colonne": [
+     "comer afuera lejos del escritorio le da a tu cerebro una pausa real y a tu cuerpo una comida real",
+     "fotografío mi almuerzo con la app calyra antes de comer, son dos segundos"
+    ],
+    "chute": "un bowl, un tenedor y la banca más cercana"
+   },
+   "el": {
+    "nom": "υγιεινό μεσημεριανό έξω",
+    "accroche": "το πικνίκ _είναι το_ χόμπι",
+    "colonne": [
+     "να τρως έξω, μακριά από το γραφείο, δίνει στον εγκέφαλο αληθινό διάλειμμα και στο σώμα αληθινό φαγητό",
+     "φωτογραφίζω το φαγητό με την εφαρμογή calyra πριν φάω, δύο δευτερόλεπτα"
+    ],
+    "chute": "ένα μπολ, ένα πιρούνι και το πιο κοντινό παγκάκι"
+   },
+   "tr": {
+    "nom": "dışarıda sağlıklı öğle yemeği",
+    "accroche": "piknik _hobinin kendisi_",
+    "colonne": [
+     "masadan uzakta dışarıda yemek beynine gerçek bir mola, vücuduna da gerçek bir öğün verir",
+     "yemeden önce öğle yemeğimi calyra uygulamasıyla çekiyorum, iki saniye sürüyor"
+    ],
+    "chute": "bir kase, bir çatal ve en yakın bank"
+   },
+   "lv": {
+    "nom": "veselīgas pusdienas ārā",
+    "accroche": "pikniks _ir hobijs_",
+    "colonne": [
+     "ēst ārā prom no galda dod smadzenēm īstu pauzi un ķermenim īstu maltīti",
+     "pirms ēšanas nofotografēju pusdienas ar lietotni calyra, tas aizņem divas sekundes"
+    ],
+    "chute": "bļoda, dakša un tuvākais soliņš"
+   },
+   "cs": {
+    "nom": "zdravý oběd venku",
+    "accroche": "piknik _je koníček_",
+    "colonne": [
+     "jíst venku daleko od stolu dá mozku skutečnou pauzu a tělu skutečné jídlo",
+     "oběd si před jídlem vyfotím v aplikaci calyra, trvá to dvě vteřiny"
+    ],
+    "chute": "miska, vidlička a nejbližší lavička"
    }
   },
   {

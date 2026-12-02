@@ -1,0 +1,867 @@
+{
+  "id": "rt-031",
+  "type_bleo": "full_test",
+  "titre": {
+    "en": "myths that are better than any movie",
+    "sv": "myter som är bättre än alla filmer",
+    "it": "miti che sono meglio di qualsiasi film",
+    "de": "mythen, die besser sind als jeder film",
+    "ro": "mituri mai tari decât orice film",
+    "tr": "her filmden daha iyi olan mitler",
+    "hu": "ősi mítoszok, amik jobbak bármi filmnél",
+    "fr": "mythes plus dingues que tous les films"
+  },
+  "legendes": {
+    "en": "these stories are thousands of years old and still better than most things u'll watch this year.\n\ngreek myths, norse myths, egyptian myths, myths from everywhere else and the creatures they left behind.\n\npick one and read the original story tonight.\n\nsave this for ur next late-night rabbit hole.\n\n#mythology #history #learning #curiosity #studytok",
+    "sv": "de här berättelserna är tusentals år gamla och fortfarande bättre än det mesta du kommer se i år.\n\ngrekiska myter, nordiska myter, egyptiska myter, myter från resten av världen och varelserna de lämnade efter sig.\n\nvälj en och läs originalberättelsen i kväll.\n\nspara det här till nästa sena kaninhål.\n\n#mytologi #historia #learning #studytok #fördig",
+    "it": "queste storie hanno migliaia di anni e sono ancora meglio della maggior parte delle cose che guarderai quest'anno.\n\nmiti greci, miti norreni, miti egizi, miti dal resto del mondo e le creature che ci hanno lasciato.\n\nscegline uno e leggi la storia originale stasera.\n\nsalvalo per il tuo prossimo rabbit hole notturno.\n\n#mythology #history #learning #curiosity #studytok #mitologia #storia #perte",
+    "de": "diese geschichten sind tausende jahre alt und immer noch besser als das meiste, was du dieses jahr schauen wirst.\n\ngriechische mythen, nordische mythen, ägyptische mythen, mythen aus aller welt und die fabelwesen, die sie hinterlassen haben.\n\nsuch dir einen aus und lies heute abend die originalgeschichte.\n\nspeicher dir das für dein nächstes rabbit hole spät in der nacht.\n\n#studytok #learning #mythologie #geschichte #allgemeinwissen",
+    "ro": "poveștile astea au mii de ani și tot sunt mai bune decât majoritatea lucrurilor pe care o să le vezi anul ăsta.\n\nmituri grecești, nordice, egiptene, mituri din restul lumii și creaturile pe care ni le-au lăsat.\n\nalege unul și citește diseară povestea originală.\n\nsalvează asta pt următorul tău rabbit hole de noapte.\n\n#studytok #learning #mitologie #curiozitati #romania",
+    "tr": "bu hikâyeler binlerce yıllık ve hâlâ bu yıl izleyeceğin çoğu şeyden daha iyi.\n\nyunan mitleri, iskandinav mitleri, mısır mitleri, dünyanın geri kalanından mitler ve geride bıraktıkları yaratıklar.\n\nbirini seç ve bu gece orijinal hikâyeyi oku.\n\nbir sonraki gece yarısı tavşan deliğin için kaydet.\n\n#studytok #learning #mitoloji #tarih #keşfet",
+    "hu": "ezek a történetek több ezer évesek, és még mindig jobbak a legtöbb dolognál, amit idén megnézel.\n\ngörög, skandináv és egyiptomi mítoszok, mítoszok a világ minden tájáról, és a lények, amiket hátrahagytak.\n\nválassz egyet, és olvasd el ma este az eredeti történetet.\n\nmentsd el a következő késő esti nyúlüregre.\n\n#mitológia #történelem #magyartiktok #studytok #learning",
+    "fr": "ces histoires ont des milliers d'années et elles sont encore meilleures que la plupart des trucs que tu vas regarder cette année.\n\nles mythes grecs, nordiques, égyptiens, ceux du reste du monde et les créatures qu'ils nous ont laissées.\n\nchoisis-en un et lis l'histoire originale ce soir.\n\nenregistre ça pour ton prochain rabbit hole de fin de soirée.\n\n#mythologie #histoire #apprendresurtiktok #studytok #learning"
+  },
+  "musique": {
+    "titre": "original sound - starxedittt",
+    "url": "https://www.tiktok.com/music/original-sound-7661656522539223815"
+  },
+  "banque": {
+    "images/banque/statues-nuit.jpg": "284f4005-7f5d-49a7-aaec-8ffaaf30ee30",
+    "images/banque/caryatides.jpg": "8957ef0a-51b8-450d-aab8-e0747f89e0d7"
+  },
+  "notes": "Full test, sans post source : format et famille de @raretheory_ (« topic to research when u're bored », 652,5 k et 151,1 k), même gabarit, même musique. Accroche neuve. Mythes et créatures réels des grandes traditions, sans scène violente mise en avant. Slide Sophia (3, « 02 — one lesson a night ») : son LOGO, jamais une capture ; cta A. Photos : statues antiques dans une salle sombre (284f4005, sculptures, pas de vraie personne), cariatides de l'Érechthéion (8957ef0a, cadrées sous le filigrane du coin), sans marque.",
+  "slides": [
+    {
+      "type": "couverture",
+      "photos": [
+        {
+          "image": "images/banque/statues-nuit.jpg",
+          "cadrage": {
+            "x": 0.6,
+            "y": 0.4
+          }
+        },
+        {
+          "image": "images/banque/caryatides.jpg",
+          "cadrage": {
+            "x": 0.45,
+            "y": 0.6
+          }
+        }
+      ],
+      "en": {
+        "titre": "myths that are better\nthan any movie",
+        "sous_titre": "older than any story u know"
+      },
+      "sv": {
+        "titre": "myter som är bättre\nän alla filmer",
+        "sous_titre": "äldre än alla historier du kan"
+      },
+      "it": {
+        "titre": "miti che sono meglio\ndi qualsiasi film",
+        "sous_titre": "più antichi di qualsiasi storia"
+      },
+      "de": {
+        "titre": "mythen, die besser\nsind als jeder film",
+        "sous_titre": "älter als jede geschichte"
+      },
+      "ro": {
+        "titre": "mituri mai tari decât\norice film",
+        "sous_titre": "mai vechi decât orice basm"
+      },
+      "tr": {
+        "titre": "her filmden daha iyi\nolan mitler",
+        "sous_titre": "bildiğin her hikâyeden eski"
+      },
+      "hu": {
+        "titre": "ősi mítoszok, amik\njobbak bármi filmnél",
+        "sous_titre": "régebbiek minden sztorinál"
+      },
+      "fr": {
+        "titre": "mythes plus dingues\nque tous les films",
+        "sous_titre": "plus vieux que toute histoire"
+      }
+    },
+    {
+      "type": "categorie",
+      "en": {
+        "titre": "Greek Myths",
+        "sujets": [
+          "Pandora's Box",
+          "The Odyssey",
+          "Persephone and the Seasons",
+          "Icarus",
+          "Orpheus and Eurydice",
+          "Prometheus",
+          "The Labours of Heracles",
+          "Narcissus",
+          "Echo",
+          "The Trojan Horse",
+          "Atlas",
+          "Arachne"
+        ]
+      },
+      "sv": {
+        "titre": "Grekiska myter",
+        "sujets": [
+          "Pandoras ask",
+          "Odysséen",
+          "Persefone och årstiderna",
+          "Ikaros",
+          "Orfeus och Eurydike",
+          "Prometheus",
+          "Herakles tolv stordåd",
+          "Narkissos",
+          "Eko",
+          "Trojanska hästen",
+          "Atlas",
+          "Arachne"
+        ]
+      },
+      "it": {
+        "titre": "Miti greci",
+        "sujets": [
+          "Il vaso di Pandora",
+          "L'Odissea",
+          "Persefone e le stagioni",
+          "Icaro",
+          "Orfeo ed Euridice",
+          "Prometeo",
+          "Le dodici fatiche di Eracle",
+          "Narciso",
+          "Eco",
+          "Il cavallo di Troia",
+          "Atlante",
+          "Aracne"
+        ]
+      },
+      "de": {
+        "titre": "Griechische Mythen",
+        "sujets": [
+          "Die Büchse der Pandora",
+          "Die Odyssee",
+          "Persephone und die Jahreszeiten",
+          "Ikarus",
+          "Orpheus und Eurydike",
+          "Prometheus",
+          "Die Taten des Herakles",
+          "Narziss",
+          "Echo",
+          "Das Trojanische Pferd",
+          "Atlas",
+          "Arachne"
+        ]
+      },
+      "ro": {
+        "titre": "Mituri grecești",
+        "sujets": [
+          "Cutia Pandorei",
+          "Odiseea",
+          "Persefona și anotimpurile",
+          "Icar",
+          "Orfeu și Euridice",
+          "Prometeu",
+          "Muncile lui Heracle",
+          "Narcis",
+          "Nimfa Echo",
+          "Calul troian",
+          "Atlas",
+          "Arahne"
+        ]
+      },
+      "tr": {
+        "titre": "Yunan mitleri",
+        "sujets": [
+          "Pandora'nın kutusu",
+          "Odysseia",
+          "Persephone ve mevsimler",
+          "İkaros",
+          "Orpheus ve Eurydike",
+          "Prometheus",
+          "Herakles'in on iki görevi",
+          "Narkissos",
+          "Ekho",
+          "Truva atı",
+          "Atlas",
+          "Arakhne"
+        ]
+      },
+      "hu": {
+        "titre": "Görög mítoszok",
+        "sujets": [
+          "Pandóra szelencéje",
+          "Az Odüsszeia",
+          "Perszephoné és az évszakok",
+          "Ikarosz",
+          "Orpheusz és Eurüdiké",
+          "Prométheusz",
+          "Héraklész tizenkét munkája",
+          "Nárkisszosz",
+          "Ékhó",
+          "A trójai faló",
+          "Atlasz",
+          "Arakhné"
+        ]
+      },
+      "fr": {
+        "titre": "Mythes grecs",
+        "sujets": [
+          "Boîte de Pandore",
+          "Odyssée",
+          "Perséphone et les saisons",
+          "Icare",
+          "Orphée et Eurydice",
+          "Prométhée",
+          "Les douze travaux d'Héraclès",
+          "Narcisse",
+          "Écho",
+          "Cheval de Troie",
+          "Atlas",
+          "Arachné"
+        ]
+      }
+    },
+    {
+      "type": "categorie",
+      "en": {
+        "titre": "Norse Myths",
+        "sujets": [
+          "Yggdrasil",
+          "Odin's Ravens",
+          "Thor's Hammer",
+          "Loki",
+          "Valhalla",
+          "The Nine Realms",
+          "Ragnarök",
+          "The Valkyries",
+          "Freyja",
+          "The Bifröst",
+          "Sleipnir",
+          "Fenrir"
+        ]
+      },
+      "sv": {
+        "titre": "Nordiska myter",
+        "sujets": [
+          "Yggdrasil",
+          "Odens korpar",
+          "Mjölner",
+          "Loke",
+          "Valhall",
+          "De nio världarna",
+          "Ragnarök",
+          "Valkyriorna",
+          "Freja",
+          "Bifrost",
+          "Sleipner",
+          "Fenrisulven"
+        ]
+      },
+      "it": {
+        "titre": "Miti norreni",
+        "sujets": [
+          "Yggdrasill",
+          "I corvi di Odino",
+          "Il martello di Thor",
+          "Loki",
+          "Il Valhalla",
+          "I nove mondi",
+          "Il Ragnarök",
+          "Le valchirie",
+          "Freyja",
+          "Il Bifröst",
+          "Sleipnir",
+          "Fenrir"
+        ]
+      },
+      "de": {
+        "titre": "Nordische Mythen",
+        "sujets": [
+          "Yggdrasil",
+          "Odins Raben",
+          "Thors Hammer",
+          "Loki",
+          "Walhall",
+          "Die neun Welten",
+          "Ragnarök",
+          "Die Walküren",
+          "Freyja",
+          "Bifröst",
+          "Sleipnir",
+          "Fenrir"
+        ]
+      },
+      "ro": {
+        "titre": "Mituri nordice",
+        "sujets": [
+          "Yggdrasil",
+          "Corbii lui Odin",
+          "Ciocanul lui Thor",
+          "Loki",
+          "Valhalla",
+          "Cele nouă lumi",
+          "Ragnarök",
+          "Valkiriile",
+          "Freyja",
+          "Bifröst",
+          "Sleipnir",
+          "Fenrir"
+        ]
+      },
+      "tr": {
+        "titre": "İskandinav mitleri",
+        "sujets": [
+          "Yggdrasil",
+          "Odin'in kuzgunları",
+          "Thor'un çekici",
+          "Loki",
+          "Valhalla",
+          "Dokuz Diyar",
+          "Ragnarök",
+          "Valkürler",
+          "Freyja",
+          "Bifröst",
+          "Sleipnir",
+          "Fenrir"
+        ]
+      },
+      "hu": {
+        "titre": "Skandináv mítoszok",
+        "sujets": [
+          "Yggdrasil",
+          "Odin hollói",
+          "Thor kalapácsa",
+          "Loki",
+          "Valhalla",
+          "A kilenc világ",
+          "Ragnarök",
+          "A valkűrök",
+          "Freyja",
+          "A Bifröszt",
+          "Sleipnir",
+          "Fenrir"
+        ]
+      },
+      "fr": {
+        "titre": "Mythes nordiques",
+        "sujets": [
+          "Yggdrasil",
+          "Les corbeaux d'Odin",
+          "Le marteau de Thor",
+          "Loki",
+          "Valhalla",
+          "Les neuf mondes",
+          "Ragnarök",
+          "Valkyries",
+          "Freyja",
+          "Bifröst",
+          "Sleipnir",
+          "Fenrir"
+        ]
+      }
+    },
+    {
+      "type": "sophia",
+      "en": {
+        "titre": "one lesson a night",
+        "paragraphes": [
+          "i don't just read myths before bed. every night i do one short lesson on Sophia: history, philosophy, science, geopolitics, literature, economics.",
+          "they're written by actual professors, with a little quiz after. honestly some of the history is wilder than the myths."
+        ]
+      },
+      "sv": {
+        "titre": "en lektion varje kväll",
+        "paragraphes": [
+          "jag läser inte bara myter innan jag somnar. varje kväll gör jag en kort lektion på Sophia: historia, filosofi, naturvetenskap, geopolitik, litteratur, ekonomi.",
+          "de är skrivna av riktiga professorer, med ett litet quiz efteråt. ärligt talat är en del av historien galnare än myterna."
+        ]
+      },
+      "it": {
+        "titre": "una lezione ogni sera",
+        "paragraphes": [
+          "prima di dormire non leggo solo miti. ogni sera faccio una lezione breve su Sophia: storia, filosofia, scienze, geopolitica, letteratura, economia.",
+          "sono scritte da veri professori, con un piccolo quiz alla fine. onestamente certa storia vera è più assurda dei miti."
+        ]
+      },
+      "de": {
+        "titre": "eine lektion pro abend",
+        "paragraphes": [
+          "ich lese vor dem schlafen nicht nur mythen. jeden abend mache ich eine kurze lektion bei Sophia: geschichte, philosophie, wissenschaft, geopolitik, literatur, wirtschaft.",
+          "sie sind von echten professoren geschrieben, mit einem kleinen quiz danach. ehrlich gesagt ist manches aus der geschichte wilder als die mythen."
+        ]
+      },
+      "ro": {
+        "titre": "o lecție pe seară",
+        "paragraphes": [
+          "nu citesc doar mituri înainte de culcare. în fiecare seară fac o lecție scurtă pe Sophia: istorie, filozofie, științe, geopolitică, literatură, economie.",
+          "sunt scrise de profesori adevărați, cu un mic quiz la final. sincer, unele chestii din istorie sunt mai nebune decât miturile."
+        ]
+      },
+      "tr": {
+        "titre": "her gece bir ders",
+        "paragraphes": [
+          "yatmadan önce sadece mit okumuyorum. her gece Sophia'da kısa bir ders yapıyorum: tarih, felsefe, bilim, jeopolitik, edebiyat, ekonomi.",
+          "dersleri gerçek profesörler yazıyor, sonunda da küçük bir quiz var. açıkçası tarihin bazı kısımları mitlerden bile çılgın."
+        ]
+      },
+      "hu": {
+        "titre": "esténként egy lecke",
+        "paragraphes": [
+          "nem csak mítoszokat olvasok lefekvés előtt. minden este megcsinálok egy rövid leckét a Sophia appban: történelem, filozófia, tudomány, geopolitika, irodalom, közgazdaságtan.",
+          "igazi professzorok írják, és utána van egy kis kvíz. őszintén, a történelem egy része vadabb, mint a mítoszok."
+        ]
+      },
+      "fr": {
+        "titre": "une leçon par soir",
+        "paragraphes": [
+          "avant de dormir, je lis pas que des mythes. chaque soir je fais une courte leçon sur Sophia: histoire, philosophie, sciences, géopolitique, littérature, économie.",
+          "elles sont écrites par de vrais profs, avec un petit quiz après. honnêtement, une partie de l'histoire est plus folle que les mythes."
+        ]
+      }
+    },
+    {
+      "type": "categorie",
+      "en": {
+        "titre": "Egyptian Myths",
+        "sujets": [
+          "Ra's Sun Boat",
+          "Osiris and Isis",
+          "Anubis",
+          "The Weighing of the Heart",
+          "Thoth",
+          "Bastet",
+          "Horus",
+          "The Book of the Dead",
+          "The Scarab Beetle",
+          "The Benben Stone",
+          "Ma'at"
+        ]
+      },
+      "sv": {
+        "titre": "Egyptiska myter",
+        "sujets": [
+          "Ras solbåt",
+          "Osiris och Isis",
+          "Anubis",
+          "Vägningen av hjärtat",
+          "Thot",
+          "Bastet",
+          "Horus",
+          "Dödsboken",
+          "Skarabén",
+          "Benbenstenen",
+          "Maat"
+        ]
+      },
+      "it": {
+        "titre": "Miti egizi",
+        "sujets": [
+          "La barca solare di Ra",
+          "Osiride e Iside",
+          "Anubi",
+          "La pesatura del cuore",
+          "Thot",
+          "Bastet",
+          "Horus",
+          "Il Libro dei morti",
+          "Lo scarabeo sacro",
+          "La pietra benben",
+          "Maat"
+        ]
+      },
+      "de": {
+        "titre": "Ägyptische Mythen",
+        "sujets": [
+          "Die Sonnenbarke des Re",
+          "Osiris und Isis",
+          "Anubis",
+          "Das Wiegen des Herzens",
+          "Thot",
+          "Bastet",
+          "Horus",
+          "Das Totenbuch",
+          "Der Skarabäus",
+          "Der Benben-Stein",
+          "Maat"
+        ]
+      },
+      "ro": {
+        "titre": "Mituri egiptene",
+        "sujets": [
+          "Barca solară a lui Ra",
+          "Osiris și Isis",
+          "Anubis",
+          "Cântărirea inimii",
+          "Thot",
+          "Bastet",
+          "Horus",
+          "Cartea morților",
+          "Scarabeul",
+          "Piatra Benben",
+          "Maat"
+        ]
+      },
+      "tr": {
+        "titre": "Mısır mitleri",
+        "sujets": [
+          "Ra'nın güneş kayığı",
+          "Osiris ve İsis",
+          "Anubis",
+          "Kalbin tartılması",
+          "Thoth",
+          "Bastet",
+          "Horus",
+          "Ölüler Kitabı",
+          "Skarabe",
+          "Benben taşı",
+          "Maat"
+        ]
+      },
+      "hu": {
+        "titre": "Egyiptomi mítoszok",
+        "sujets": [
+          "Ré napbárkája",
+          "Ozirisz és Ízisz",
+          "Anubisz",
+          "A szív megmérése",
+          "Thot",
+          "Básztet",
+          "Hórusz",
+          "A halottak könyve",
+          "A szkarabeusz",
+          "A benben-kő",
+          "Maat"
+        ]
+      },
+      "fr": {
+        "titre": "Mythes égyptiens",
+        "sujets": [
+          "La barque solaire de Rê",
+          "Osiris et Isis",
+          "Anubis",
+          "Pesée du cœur",
+          "Thot",
+          "Bastet",
+          "Horus",
+          "Livre des morts",
+          "Le scarabée",
+          "Pierre benben",
+          "Maât"
+        ]
+      }
+    },
+    {
+      "type": "categorie",
+      "en": {
+        "titre": "Myths From Everywhere",
+        "sujets": [
+          "The Epic of Gilgamesh",
+          "The Dreaming",
+          "Amaterasu",
+          "Quetzalcoatl",
+          "The Monkey King",
+          "Anansi the Spider",
+          "Māui",
+          "The Ramayana",
+          "Baba Yaga",
+          "Selkies",
+          "The Rainbow Serpent",
+          "Pele"
+        ]
+      },
+      "sv": {
+        "titre": "Myter från hela världen",
+        "sujets": [
+          "Gilgamesheposet",
+          "Drömtiden",
+          "Amaterasu",
+          "Quetzalcoatl",
+          "Apkungen",
+          "Spindeln Anansi",
+          "Māui",
+          "Ramayana",
+          "Baba Jaga",
+          "Selkies",
+          "Regnbågsormen",
+          "Pele"
+        ]
+      },
+      "it": {
+        "titre": "Miti dal resto del mondo",
+        "sujets": [
+          "L'epopea di Gilgamesh",
+          "Il Tempo del sogno",
+          "Amaterasu",
+          "Quetzalcoatl",
+          "Il Re Scimmia",
+          "Anansi il ragno",
+          "Māui",
+          "Il Ramayana",
+          "Baba Jaga",
+          "Le selkie",
+          "Il Serpente arcobaleno",
+          "Pele"
+        ]
+      },
+      "de": {
+        "titre": "Mythen aus aller Welt",
+        "sujets": [
+          "Das Gilgamesch-Epos",
+          "Die Traumzeit",
+          "Amaterasu",
+          "Quetzalcoatl",
+          "Der Affenkönig",
+          "Anansi die Spinne",
+          "Māui",
+          "Das Ramayana",
+          "Baba Jaga",
+          "Selkies",
+          "Die Regenbogenschlange",
+          "Pele"
+        ]
+      },
+      "ro": {
+        "titre": "Mituri din toată lumea",
+        "sujets": [
+          "Epopeea lui Ghilgameș",
+          "Timpul Visului",
+          "Amaterasu",
+          "Quetzalcoatl",
+          "Regele Maimuță",
+          "Păianjenul Anansi",
+          "Māui",
+          "Ramayana",
+          "Baba Iaga",
+          "Selkie-urile",
+          "Șarpele Curcubeu",
+          "Pele"
+        ]
+      },
+      "tr": {
+        "titre": "Dünyanın her yerinden mitler",
+        "sujets": [
+          "Gılgamış Destanı",
+          "Düş Zamanı",
+          "Amaterasu",
+          "Quetzalcoatl",
+          "Maymun Kral",
+          "Örümcek Anansi",
+          "Māui",
+          "Ramayana",
+          "Baba Yaga",
+          "Selkie'ler",
+          "Gökkuşağı Yılanı",
+          "Pele"
+        ]
+      },
+      "hu": {
+        "titre": "Mítoszok mindenhonnan",
+        "sujets": [
+          "A Gilgames-eposz",
+          "Az álomidő",
+          "Amateraszu",
+          "Quetzalcoatl",
+          "A majomkirály",
+          "Anansi, a pók",
+          "Māui",
+          "A Rámájana",
+          "Baba Jaga",
+          "A szelkik",
+          "A szivárványkígyó",
+          "Pele"
+        ]
+      },
+      "fr": {
+        "titre": "Mythes du monde entier",
+        "sujets": [
+          "Épopée de Gilgamesh",
+          "Le Temps du rêve",
+          "Amaterasu",
+          "Quetzalcóatl",
+          "Le Roi des singes",
+          "Anansi l'araignée",
+          "Māui",
+          "Rāmāyana",
+          "Baba Yaga",
+          "Selkies",
+          "Serpent arc-en-ciel",
+          "Pélé"
+        ]
+      }
+    },
+    {
+      "type": "categorie",
+      "en": {
+        "titre": "Mythical Creatures",
+        "sujets": [
+          "Dragons",
+          "The Phoenix",
+          "Unicorns",
+          "The Kraken",
+          "Mermaids",
+          "Griffins",
+          "The Minotaur",
+          "Pegasus",
+          "The Sphinx",
+          "Kitsune",
+          "The Qilin",
+          "The Thunderbird"
+        ]
+      },
+      "sv": {
+        "titre": "Fabeldjur",
+        "sujets": [
+          "Drakar",
+          "Fenix",
+          "Enhörningar",
+          "Kraken",
+          "Sjöjungfrur",
+          "Gripar",
+          "Minotauros",
+          "Pegasos",
+          "Sfinxen",
+          "Kitsune",
+          "Qilin",
+          "Tordönsfågeln"
+        ]
+      },
+      "it": {
+        "titre": "Creature mitologiche",
+        "sujets": [
+          "I draghi",
+          "La fenice",
+          "Gli unicorni",
+          "Il kraken",
+          "Le sirene",
+          "I grifoni",
+          "Il Minotauro",
+          "Pegaso",
+          "La sfinge",
+          "Le kitsune",
+          "Il qilin",
+          "L'uccello del tuono"
+        ]
+      },
+      "de": {
+        "titre": "Fabelwesen",
+        "sujets": [
+          "Drachen",
+          "Der Phönix",
+          "Einhörner",
+          "Der Krake",
+          "Meerjungfrauen",
+          "Greifen",
+          "Der Minotaurus",
+          "Pegasus",
+          "Die Sphinx",
+          "Kitsune",
+          "Das Qilin",
+          "Der Donnervogel"
+        ]
+      },
+      "ro": {
+        "titre": "Creaturi mitice",
+        "sujets": [
+          "Dragonii",
+          "Pasărea Phoenix",
+          "Unicornii",
+          "Krakenul",
+          "Sirenele",
+          "Grifonii",
+          "Minotaurul",
+          "Pegas",
+          "Sfinxul",
+          "Kitsune",
+          "Qilin",
+          "Pasărea-Tunet"
+        ]
+      },
+      "tr": {
+        "titre": "Mitolojik yaratıklar",
+        "sujets": [
+          "Ejderhalar",
+          "Feniks",
+          "Tek boynuzlu atlar",
+          "Kraken",
+          "Deniz kızları",
+          "Grifonlar",
+          "Minotor",
+          "Pegasus",
+          "Sfenks",
+          "Kitsune",
+          "Qilin",
+          "Gök Gürültüsü Kuşu"
+        ]
+      },
+      "hu": {
+        "titre": "Mitikus lények",
+        "sujets": [
+          "Sárkányok",
+          "A főnix",
+          "Egyszarvúak",
+          "A Kraken",
+          "Sellők",
+          "Griffek",
+          "A Minótaurosz",
+          "Pegazus",
+          "A szfinx",
+          "Kicune",
+          "A csilin",
+          "A mennydörgésmadár"
+        ]
+      },
+      "fr": {
+        "titre": "Créatures mythiques",
+        "sujets": [
+          "Dragons",
+          "Phénix",
+          "Licornes",
+          "Kraken",
+          "Sirènes",
+          "Griffons",
+          "Minotaure",
+          "Pégase",
+          "Sphinx",
+          "Kitsune",
+          "Qilin",
+          "Oiseau-tonnerre"
+        ]
+      }
+    },
+    {
+      "type": "fin",
+      "en": {
+        "texte": "save this and pick one myth. read the oldest version u can find, not the movie one.",
+        "gras": "OR.. keep thinking myths are just for kids."
+      },
+      "sv": {
+        "texte": "spara det här och välj en myt. läs den äldsta versionen du kan hitta, inte filmversionen.",
+        "gras": "ELLER.. fortsätt tro att myter bara är för barn."
+      },
+      "it": {
+        "texte": "salvalo e scegli un mito. leggi la versione più antica che trovi, non quella del film.",
+        "gras": "O.. continua a pensare che i miti siano roba da bambini."
+      },
+      "de": {
+        "texte": "speicher dir das und such dir einen mythos aus. lies die älteste version, die du findest, nicht die aus dem film.",
+        "gras": "ODER.. glaub weiter, mythen sind nur was für kinder."
+      },
+      "ro": {
+        "texte": "salvează asta și alege un mit. citește cea mai veche versiune pe care o găsești, nu pe cea din film.",
+        "gras": "SAU.. crede în continuare că miturile sunt doar pt copii."
+      },
+      "tr": {
+        "texte": "bunu kaydet ve bir mit seç. filmdekini değil, bulabildiğin en eski versiyonunu oku.",
+        "gras": "YA DA.. mitlerin sadece çocuklar için olduğunu sanmaya devam et."
+      },
+      "hu": {
+        "texte": "mentsd el, és válassz egy mítoszt. olvasd el a legrégebbi változatot, amit csak találsz, ne a filmeset.",
+        "gras": "VAGY.. hidd tovább, hogy a mítoszok csak gyerekeknek valók."
+      },
+      "fr": {
+        "texte": "enregistre ça, puis choisis un mythe. lis la version la plus ancienne que tu trouves, pas celle du film.",
+        "gras": "OU.. continue de croire que les mythes, c'est pour les enfants."
+      }
+    }
+  ]
+}

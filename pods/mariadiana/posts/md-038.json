@@ -1,0 +1,104 @@
+{
+ "id": "md-038",
+ "source": {
+  "url": "https://www.tiktok.com/@mariadianatudor/photo/7702212317781560598",
+  "vues": 36900,
+  "publie_le": "2026-10-29",
+  "accroche": "Paintings That Devour My Soul"
+ },
+ "type_bleo": "declinaison",
+ "parent_contenu_id": "57a1c80d-6f70-4ce2-a2ef-6830f00d02cf",
+ "titre": {
+  "en": "Paintings By Women History Tried To Forget"
+ },
+ "legendes": {
+  "en": "#arthistory #painting #womenartists #angelicakauffman #museum"
+ },
+ "musique": {
+  "titre": "la petite fille de la mer",
+  "url": "https://www.tiktok.com/music/la-petite-fille-de-la-mer-7315897876817824558"
+ },
+ "oeuvres": {
+  "images/oeuvres/kauffmann-telemaque.jpg": {
+   "musee": "The Met",
+   "id": "436809",
+   "titre": "The Sorrow of Telemachus",
+   "artiste": "Angelica Kauffmann",
+   "date": "1783",
+   "url": "https://www.metmuseum.org/art/collection/search/436809"
+  },
+  "images/oeuvres/benoist-richemont.jpg": {
+   "musee": "The Met",
+   "id": "435650",
+   "titre": "Madame Philippe Panon Desbassayns de Richemont (Jeanne Eglé Mourgue, 1778–1855) and Her Son, Eugène (1800–1859)",
+   "artiste": "Marie Guillemine Benoist",
+   "date": "1802",
+   "url": "https://www.metmuseum.org/art/collection/search/435650"
+  },
+  "images/oeuvres/villers-balustrade.jpg": {
+   "musee": "The Met",
+   "id": "904366",
+   "titre": "A Woman Seated on a Balustrade",
+   "artiste": "Marie Denise Villers",
+   "date": "ca. 1801",
+   "url": "https://www.metmuseum.org/art/collection/search/904366"
+  },
+  "images/oeuvres/lemoine-atelier.jpg": {
+   "musee": "The Met",
+   "id": "436875",
+   "titre": "The Interior of a Woman Painter's Studio",
+   "artiste": "Marie Victoire Lemoine",
+   "date": "1789",
+   "url": "https://www.metmuseum.org/art/collection/search/436875"
+  }
+ },
+ "pinterest": {
+  "images/pinterest/pin4-09.jpg": "https://www.pinterest.com/pin/591378994864577788/"
+ },
+ "notes": "Déclinaison G1 de md-010 (« Paintings By Women History Tried To Forget », 0/3 dans la boîte du 2/12) : titre du parent mot pour mot, autres œuvres. Œuvres du domaine public au Met (Open Access, CC0), aucune déjà postée ce mois-ci. Faits vérifiés : Angelica Kauffmann, Le Chagrin de Télémaque (1783) : en 1768, l'une des deux seules femmes fondatrices de la Royal Academy (avec Mary Moser) ; la suivante élue membre à part entière fut Laura Knight en 1936. Marie-Guillemine Benoist, Madame Desbassayns de Richemont et son fils (1802) : son Portrait d'une femme noire (1800) est au Louvre ; elle cesse d'exposer en 1814 quand son mari entre au Conseil d'État. Marie-Denise Villers, Femme assise sur une balustrade (vers 1801) : son Portrait de Charlotte du Val d'Ognes fut attribué à David jusqu'en 1996 ; ce tableau est entré au Met en 2026 (don Dick Wolf, fiche du Met). Marie-Victoire Lemoine, Intérieur d'atelier d'une femme peintre (1789) : depuis 1783 l'Académie royale limitait les femmes à quatre. Slide Artura : version `cta B` (l'élève qui dessine à ses pieds), son logo sous le paragraphe, jamais une capture. Couverture : une vraie photo de musée prise sur Pinterest (épingle dans `pinterest`), jamais d'image IA.",
+ "slides": [
+  {
+   "type": "couverture",
+   "image": "images/pinterest/pin4-09.jpg",
+   "en": {
+    "titre": "Paintings By Women History Tried To Forget"
+   }
+  },
+  {
+   "type": "oeuvre",
+   "image": "images/oeuvres/kauffmann-telemaque.jpg",
+   "en": {
+    "titre": "The Sorrow of Telemachus",
+    "texte": "was painted by Angelica Kauffmann in 1783. In 1768 she was one of only two women among the founders of London's Royal Academy. The next woman to become a full member was elected in 1936.",
+    "artiste": "Angelica Kauffmann"
+   }
+  },
+  {
+   "type": "oeuvre",
+   "image": "images/oeuvres/benoist-richemont.jpg",
+   "en": {
+    "titre": "Madame de Richemont and Her Son",
+    "texte": "was painted in 1802 by Marie-Guillemine Benoist, two years after her Portrait of a Black Woman, now in the Louvre. In 1814 she stopped exhibiting for good, because of her husband's career.",
+    "artiste": "Marie-Guillemine Benoist"
+   }
+  },
+  {
+   "type": "oeuvre",
+   "image": "images/oeuvres/villers-balustrade.jpg",
+   "en": {
+    "titre": "A Woman Seated on a Balustrade",
+    "texte": "was painted around 1801 by Marie-Denise Villers, whose best work was long credited to a man. Her name almost vanished from art history. This canvas only joined the Met's collection in 2026.",
+    "artiste": "Marie-Denise Villers"
+   }
+  },
+  {
+   "type": "artura",
+   "image": "images/oeuvres/lemoine-atelier.jpg",
+   "en": {
+    "titre": "The Interior of a Woman Painter's Studio",
+    "texte": "was painted by Marie-Victoire Lemoine in 1789, when the Royal Academy in Paris admitted only four women at a time. I only noticed the pupil drawing at her feet because of Artura, which zooms into the details you'd miss.",
+    "artiste": "Marie-Victoire Lemoine"
+   }
+  }
+ ]
+}

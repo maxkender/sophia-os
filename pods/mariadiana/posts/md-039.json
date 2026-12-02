@@ -1,0 +1,104 @@
+{
+ "id": "md-039",
+ "source": {
+  "url": "https://www.tiktok.com/@mariadianatudor/photo/7702212317781560598",
+  "vues": 36900,
+  "publie_le": "2026-10-29",
+  "accroche": "Paintings That Devour My Soul"
+ },
+ "type_bleo": "declinaison",
+ "parent_contenu_id": "a847d905-8548-4e39-801e-96a1df45806b",
+ "titre": {
+  "en": "Paintings That Make Me Feel So Small"
+ },
+ "legendes": {
+  "en": "#arthistory #painting #ruisdael #hubertrobert #museum"
+ },
+ "musique": {
+  "titre": "la petite fille de la mer",
+  "url": "https://www.tiktok.com/music/la-petite-fille-de-la-mer-7315897876817824558"
+ },
+ "oeuvres": {
+  "images/oeuvres/ruisdael-torrent.jpg": {
+   "musee": "The Met",
+   "id": "437548",
+   "titre": "Mountain Torrent",
+   "artiste": "Jacob van Ruisdael",
+   "date": "1670s",
+   "url": "https://www.metmuseum.org/art/collection/search/437548"
+  },
+  "images/oeuvres/robert-cascade.jpg": {
+   "musee": "The Met",
+   "id": "437474",
+   "titre": "Bridge over a Cascade",
+   "artiste": "Hubert Robert",
+   "date": "",
+   "url": "https://www.metmuseum.org/art/collection/search/437474"
+  },
+  "images/oeuvres/koekkoek-hiver.jpg": {
+   "musee": "The Met",
+   "id": "436826",
+   "titre": "Winter Landscape, Holland",
+   "artiste": "Barend Cornelis Koekkoek",
+   "date": "1833",
+   "url": "https://www.metmuseum.org/art/collection/search/436826"
+  },
+  "images/oeuvres/lorrain-gue.jpg": {
+   "musee": "The Met",
+   "id": "435905",
+   "titre": "The Ford",
+   "artiste": "Claude Lorrain (Claude Gellée)",
+   "date": "possibly 1636",
+   "url": "https://www.metmuseum.org/art/collection/search/435905"
+  }
+ },
+ "pinterest": {
+  "images/pinterest/pin4-14.jpg": "https://www.pinterest.com/pin/909234612292594939/"
+ },
+ "notes": "Déclinaison G1 de md-009 (« Paintings That Make Me Feel So Small », 0/3 dans la boîte du 2/12) : titre du parent mot pour mot, autres œuvres. Œuvres du domaine public au Met (Open Access, CC0), aucune déjà postée ce mois-ci. Faits vérifiés : Ruisdael, Torrent de montagne (années 1670) : n'est jamais allé en Scandinavie, cascades d'après Allart van Everdingen (voyage en Suède et Norvège en 1644). Hubert Robert, Pont au-dessus d'une cascade : en Italie de 1754 à 1765 ; arrêté en octobre 1793, libéré en août 1794, peint en prison (Sainte-Pélagie, Saint-Lazare). Koekkoek, Paysage d'hiver, Hollande (1833) : surnommé « le prince des paysagistes ». Claude, Le Gué (peut-être 1636, fiche du Met) : commence le Liber Veritatis vers 1635-36 contre les faussaires. Slide Artura : version `cta C`, son logo sous le paragraphe, jamais une capture. Couverture : une vraie photo de musée prise sur Pinterest (épingle dans `pinterest`), jamais d'image IA.",
+ "slides": [
+  {
+   "type": "couverture",
+   "image": "images/pinterest/pin4-14.jpg",
+   "en": {
+    "titre": "Paintings That Make Me Feel So Small"
+   }
+  },
+  {
+   "type": "oeuvre",
+   "image": "images/oeuvres/ruisdael-torrent.jpg",
+   "en": {
+    "titre": "Mountain Torrent",
+    "texte": "was painted by Ruisdael in the 1670s, yet he never went to Scandinavia. He borrowed these northern waterfalls from Allart van Everdingen, who had sailed to Norway and Sweden.",
+    "artiste": "Jacob van Ruisdael"
+   }
+  },
+  {
+   "type": "oeuvre",
+   "image": "images/oeuvres/robert-cascade.jpg",
+   "en": {
+    "titre": "Bridge over a Cascade",
+    "texte": "makes the people under the arches look tiny. Hubert Robert spent eleven years in Italy drawing ruins. During the Terror he was jailed for ten months and kept painting in his cell.",
+    "artiste": "Hubert Robert"
+   }
+  },
+  {
+   "type": "oeuvre",
+   "image": "images/oeuvres/koekkoek-hiver.jpg",
+   "en": {
+    "titre": "Winter Landscape, Holland",
+    "texte": "was painted in 1833 by Barend Cornelis Koekkoek, who was called the prince of landscape painters. The skaters are tiny under a sky that takes up half the canvas.",
+    "artiste": "Barend Cornelis Koekkoek"
+   }
+  },
+  {
+   "type": "artura",
+   "image": "images/oeuvres/lorrain-gue.jpg",
+   "en": {
+    "titre": "The Ford",
+    "texte": "was painted by Claude Lorrain, possibly in 1636. Around then he began a book of drawings of his paintings, because forgers were already copying him. Artura gives me one painting a day and the story behind it; this one stayed with me.",
+    "artiste": "Claude Lorrain"
+   }
+  }
+ ]
+}

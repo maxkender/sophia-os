@@ -1,0 +1,709 @@
+{
+ "id": "pt-041",
+ "titre": {
+  "en": "a week of tiny habits so you never run out of things to say",
+  "fr": "une semaine de petites habitudes pour ne jamais être à court de sujets",
+  "es": "una semana de pequeños hábitos para no quedarte nunca sin tema",
+  "es-419": "una semana de pequeños hábitos para que nunca te quedes sin tema",
+  "it": "una settimana di piccole abitudini per non restare mai senza argomenti",
+  "tr": "hiç konusuz kalmaman için bir haftalık küçük alışkanlıklar",
+  "pt-BR": "uma semana de pequenos hábitos pra você nunca ficar sem assunto",
+  "sl": "teden majhnih navad, da ti nikoli ne zmanjka tem",
+  "de": "eine woche kleiner gewohnheiten, damit dir nie die themen ausgehen",
+  "sk": "týždeň malých zvykov, aby ti nikdy nedošli témy",
+  "sv": "en vecka med små vanor så att du aldrig står utan samtalsämne",
+  "hu": "egy hétnyi apró szokás, hogy soha ne fogyj ki a témákból",
+  "sr": "nedelja malih navika da ti nikad ne ponestane tema"
+ },
+ "legendes": {
+  "en": "one small thing a day and you're never stuck for a story. save the week <3 #girlblogger #selfimprovement #learning #studytok #thatgirl",
+  "fr": "une petite chose par jour et tu as toujours une histoire à raconter. enregistre la semaine <3 #girlblogger #developpementpersonnel #apprendre #studytok #thatgirl",
+  "es": "una cosita al día y nunca te falta una historia. guarda la semana <3 #girlblogger #desarrollopersonal #aprender #studytok #thatgirl",
+  "es-419": "una cosita al día y nunca te falta una historia. guarda la semana <3 #girlblogger #desarrollopersonal #aprender #studytok #thatgirl",
+  "it": "una piccola cosa al giorno e hai sempre una storia da raccontare. salva la settimana <3 #girlblogger #crescitapersonale #imparare #studytok #thatgirl",
+  "tr": "günde küçük bir şey ve anlatacak bir hikâyen hep olur. haftayı kaydet <3 #girlblogger #kişiselgelişim #öğrenmek #studytok #thatgirl",
+  "pt-BR": "uma coisinha por dia e você sempre tem uma história pra contar. salva a semana <3 #girlblogger #autodesenvolvimento #aprender #studytok #thatgirl",
+  "sl": "ena majhna stvar na dan in vedno imaš kaj povedati. shrani teden <3 #girlblogger #osebnirazvoj #učenje #studytok #thatgirl",
+  "de": "eine kleine sache am tag und du hast immer eine geschichte. speicher dir die woche <3 #girlblogger #selbstverbesserung #lernen #studytok #thatgirl",
+  "sk": "jedna malá vec denne a vždy máš čo rozprávať. ulož si týždeň <3 #girlblogger #osobnyrozvoj #ucenie #studytok #thatgirl",
+  "sv": "en liten sak om dagen och du har alltid en historia att berätta. spara veckan <3 #girlblogger #självutveckling #lärande #studytok #thatgirl",
+  "hu": "napi egy apróság, és mindig van egy történeted. mentsd el a hetet <3 #girlblogger #önfejlesztés #tanulás #studytok #thatgirl",
+  "sr": "jedna mala stvar dnevno i uvek imaš priču. sačuvaj nedelju <3 #girlblogger #samorazvoj #učenje #studytok #thatgirl"
+ },
+ "musique": {
+  "titre": "original sound",
+  "url": "https://www.tiktok.com/music/original-sound-7409401948849457953"
+ },
+ "notes": "Déclinaison G2 (BLEO, 02/12) de pt-021 « things to put in your week so you always have something new to talk about » (G1 gagnante : es-419 139,7 k r 412,7 ; fr 1,8 k r 1,66) : même promesse, autres mots, toujours un jour par élément. Éléments : lundi la lune (elle s'éloigne de la Terre d'environ 3,8 cm par an, vrai) ; mardi les tulipes (dans les années 1630 en Hollande, un seul bulbe pouvait coûter plus qu'un artisan gagnait en un an, vrai) ; mercredi Sophia ; jeudi une librairie d'occasion ; vendredi la limonade (vendue dans les rues de Paris au XVIIe siècle par des marchands qui portaient une cuve sur le dos, vrai). Autres photos (neuves), cta B (pt-021 avait cta C).",
+ "banque": {
+  "images/banque/couv-lune-nuages-roses.jpg": "1b04dcd2-7102-4f09-8c47-c21acbfedc63",
+  "images/banque/couv-tulipes-vase-noir.jpg": "ca67e60f-2d18-4758-bf12-fcc58c58f0bd",
+  "images/banque/lune-branche.jpg": "1142ef26-6355-4d24-b2c4-116de98b259b",
+  "images/banque/lune-feuilles-nuit.jpg": "0dda41f9-08cd-4f4d-b5c8-b242dfcff834",
+  "images/banque/tulipes-fenetre.jpg": "2bcbf840-8e5c-45c0-8178-b2927382d008",
+  "images/banque/tulipes-blanches-vase.jpg": "900d6905-41c0-441f-b461-6350511354a6",
+  "images/banque/oiseaux-croissant-lune.jpg": "12f9863e-c9f0-4fcd-94d6-7e72fc73595e",
+  "images/banque/main-vieux-livres.jpg": "1024fce5-ce97-4bd6-a89b-4217fe1504dc",
+  "images/banque/piles-livres-blancs.jpg": "10cfafad-5190-4b6d-b915-dfb594883829",
+  "images/banque/citrons-planche.jpg": "2fb5a33c-760a-4a00-b9c2-0497a58d7f5f",
+  "images/banque/eau-citron-verre.jpg": "a13c6d97-2f8d-44fa-bea5-4547594eeb2d"
+ },
+ "slides": [
+  {
+   "type": "couverture",
+   "photos": [
+    {
+     "image": "images/banque/couv-lune-nuages-roses.jpg",
+     "x": 560,
+     "y": 94,
+     "l": 520,
+     "h": 800
+    },
+    {
+     "image": "images/banque/couv-tulipes-vase-noir.jpg",
+     "x": 0,
+     "y": 850,
+     "l": 660,
+     "h": 560
+    }
+   ],
+   "titre": {
+    "cx": 282,
+    "base": 560
+   },
+   "en": {
+    "titre": "a week of tiny\nhabits so you never\nrun out of things\nto say"
+   },
+   "fr": {
+    "titre": "une semaine de\npetites habitudes\npour ne jamais être\nà court de sujets"
+   },
+   "es": {
+    "titre": "una semana de\npequeños hábitos\npara no quedarte\nnunca sin tema"
+   },
+   "es-419": {
+    "titre": "una semana de\npequeños hábitos\npara que nunca te\nquedes sin tema"
+   },
+   "it": {
+    "titre": "una settimana di\npiccole abitudini\nper non restare mai\nsenza argomenti"
+   },
+   "tr": {
+    "titre": "hiç konusuz\nkalmaman için bir\nhaftalık küçük\nalışkanlıklar"
+   },
+   "pt-BR": {
+    "titre": "uma semana de\npequenos hábitos\npra você nunca\nficar sem assunto"
+   },
+   "sl": {
+    "titre": "teden majhnih\nnavad, da ti nikoli\nne zmanjka tem"
+   },
+   "de": {
+    "titre": "eine woche kleiner\ngewohnheiten, damit\ndir nie die\nthemen ausgehen"
+   },
+   "sk": {
+    "titre": "týždeň malých\nzvykov, aby ti\nnikdy nedošli témy"
+   },
+   "sv": {
+    "titre": "en vecka med små\nvanor så att du\naldrig står utan\nsamtalsämne"
+   },
+   "hu": {
+    "titre": "egy hétnyi apró\nszokás, hogy soha\nne fogyj ki\na témákból"
+   },
+   "sr": {
+    "titre": "nedelja malih\nnavika da ti nikad\nne ponestane tema"
+   }
+  },
+  {
+   "type": "element",
+   "photos": [
+    {
+     "image": "images/banque/lune-branche.jpg",
+     "format": "paysage"
+    },
+    {
+     "image": "images/banque/lune-feuilles-nuit.jpg",
+     "format": "portrait"
+    }
+   ],
+   "en": {
+    "titre": "1. monday: the moon",
+    "paragraphes": [
+     "Look up one thing about the moon tonight. it moves about 3.8 centimetres further away from earth every year.",
+     "Everyone looks up after you say it, and the conversation goes on for an hour"
+    ]
+   },
+   "fr": {
+    "titre": "1. lundi : la lune",
+    "paragraphes": [
+     "Cherche une chose sur la lune ce soir. elle s'éloigne de la terre d'environ 3,8 centimètres chaque année.",
+     "Tout le monde lève les yeux quand tu le dis, et la conversation dure une heure"
+    ]
+   },
+   "es": {
+    "titre": "1. lunes: la luna",
+    "paragraphes": [
+     "Busca una cosa sobre la luna esta noche. se aleja de la tierra unos 3,8 centímetros cada año.",
+     "Todos miran arriba cuando lo dices, y la conversación dura una hora"
+    ]
+   },
+   "es-419": {
+    "titre": "1. lunes: la luna",
+    "paragraphes": [
+     "Busca una cosa sobre la luna esta noche. se aleja de la tierra unos 3.8 centímetros cada año.",
+     "Todos miran hacia arriba cuando lo dices, y la plática dura una hora"
+    ]
+   },
+   "it": {
+    "titre": "1. lunedì: la luna",
+    "paragraphes": [
+     "Cerca una cosa sulla luna stasera. si allontana dalla terra di circa 3,8 centimetri ogni anno.",
+     "Tutti alzano gli occhi quando lo dici, e la conversazione dura un'ora"
+    ]
+   },
+   "tr": {
+    "titre": "1. pazartesi: ay",
+    "paragraphes": [
+     "Bu akşam ay hakkında bir şeye bak. ay her yıl dünyadan yaklaşık 3,8 santimetre uzaklaşıyor.",
+     "Bunu söylediğinde herkes yukarı bakar, ve sohbet bir saat sürer"
+    ]
+   },
+   "pt-BR": {
+    "titre": "1. segunda: a lua",
+    "paragraphes": [
+     "Pesquisa uma coisa sobre a lua hoje à noite. ela se afasta da terra cerca de 3,8 centímetros por ano.",
+     "Todo mundo olha pra cima quando você conta, e a conversa dura uma hora"
+    ]
+   },
+   "sl": {
+    "titre": "1. ponedeljek: luna",
+    "paragraphes": [
+     "Nocoj poišči eno stvar o luni. vsako leto se od zemlje oddalji za približno 3,8 centimetra.",
+     "Ko to poveš, vsi pogledajo gor, in pogovor traja eno uro"
+    ]
+   },
+   "de": {
+    "titre": "1. montag: der mond",
+    "paragraphes": [
+     "Schau heute abend eine sache über den mond nach. er entfernt sich jedes jahr etwa 3,8 zentimeter von der erde.",
+     "Alle schauen nach oben, wenn du das sagst, und das gespräch dauert eine stunde"
+    ]
+   },
+   "sk": {
+    "titre": "1. pondelok: mesiac",
+    "paragraphes": [
+     "Dnes večer si zisti jednu vec o mesiaci. každý rok sa od zeme vzďaľuje asi o 3,8 centimetra.",
+     "Keď to povieš, všetci sa pozrú hore, a rozhovor trvá hodinu"
+    ]
+   },
+   "sv": {
+    "titre": "1. måndag: månen",
+    "paragraphes": [
+     "Slå upp en sak om månen ikväll. den rör sig ungefär 3,8 centimeter längre bort från jorden varje år.",
+     "Alla tittar upp när du säger det, och samtalet håller på i en timme"
+    ]
+   },
+   "hu": {
+    "titre": "1. hétfő: a hold",
+    "paragraphes": [
+     "Nézz utána ma este egy dolognak a holdról. minden évben körülbelül 3,8 centiméterrel távolodik a földtől.",
+     "Amikor elmondod, mindenki felnéz, és a beszélgetés egy óráig tart"
+    ]
+   },
+   "sr": {
+    "titre": "1. ponedeljak: mesec",
+    "paragraphes": [
+     "Večeras potraži jednu stvar o mesecu. svake godine se udalji od zemlje za oko 3,8 centimetara.",
+     "Kad to kažeš, svi pogledaju gore, i razgovor traje sat vremena"
+    ]
+   }
+  },
+  {
+   "type": "element",
+   "photos": [
+    {
+     "image": "images/banque/tulipes-fenetre.jpg",
+     "format": "paysage"
+    },
+    {
+     "image": "images/banque/tulipes-blanches-vase.jpg",
+     "format": "portrait"
+    }
+   ],
+   "en": {
+    "titre": "2. tuesday: one flower",
+    "paragraphes": [
+     "Buy a few tulips and read their story. in 1630s holland, a single bulb could cost more than a craftsman earned in a year.",
+     "Flowers on your table, and the best fact at any dinner"
+    ]
+   },
+   "fr": {
+    "titre": "2. mardi : une fleur",
+    "paragraphes": [
+     "Achète quelques tulipes et lis leur histoire. dans la hollande des années 1630, un seul bulbe pouvait coûter plus qu'un artisan gagnait en un an.",
+     "Des fleurs sur ta table, et la meilleure anecdote de n'importe quel dîner"
+    ]
+   },
+   "es": {
+    "titre": "2. martes: una flor",
+    "paragraphes": [
+     "Compra unos tulipanes y lee su historia. en la holanda de 1630, un solo bulbo podía costar más de lo que un artesano ganaba en un año.",
+     "Flores en tu mesa, y el mejor dato de cualquier cena"
+    ]
+   },
+   "es-419": {
+    "titre": "2. martes: una flor",
+    "paragraphes": [
+     "Compra unos tulipanes y lee su historia. en la holanda de 1630, un solo bulbo podía costar más de lo que un artesano ganaba en un año.",
+     "Flores en tu mesa, y el mejor dato de cualquier cena"
+    ]
+   },
+   "it": {
+    "titre": "2. martedì: un fiore",
+    "paragraphes": [
+     "Compra qualche tulipano e leggi la sua storia. nell'olanda del 1630, un solo bulbo poteva costare più di quanto un artigiano guadagnava in un anno.",
+     "Fiori sul tavolo, e l'aneddoto migliore di qualsiasi cena"
+    ]
+   },
+   "tr": {
+    "titre": "2. salı: bir çiçek",
+    "paragraphes": [
+     "Birkaç lale al ve hikâyesini oku. 1630'ların hollanda'sında tek bir soğan, bir zanaatkârın bir yılda kazandığından fazlasına mal olabiliyordu.",
+     "Masanda çiçekler, ve her akşam yemeğinin en iyi bilgisi"
+    ]
+   },
+   "pt-BR": {
+    "titre": "2. terça: uma flor",
+    "paragraphes": [
+     "Compra umas tulipas e lê a história delas. na holanda dos anos 1630, um único bulbo podia custar mais do que um artesão ganhava em um ano.",
+     "Flores na mesa, e a melhor curiosidade de qualquer jantar"
+    ]
+   },
+   "sl": {
+    "titre": "2. torek: ena roža",
+    "paragraphes": [
+     "Kupi nekaj tulipanov in preberi njihovo zgodbo. na nizozemskem v tridesetih letih 17. stoletja je ena čebulica lahko stala več, kot je obrtnik zaslužil v letu dni.",
+     "Rože na mizi, in najboljša zanimivost na vsaki večerji"
+    ]
+   },
+   "de": {
+    "titre": "2. dienstag: eine blume",
+    "paragraphes": [
+     "Kauf ein paar tulpen und lies ihre geschichte. im holland der 1630er jahre konnte eine einzige zwiebel mehr kosten, als ein handwerker im jahr verdiente.",
+     "Blumen auf dem tisch, und der beste fakt bei jedem abendessen"
+    ]
+   },
+   "sk": {
+    "titre": "2. utorok: jeden kvet",
+    "paragraphes": [
+     "Kúp si zopár tulipánov a prečítaj si ich príbeh. v holandsku v 30. rokoch 17. storočia mohla jedna cibuľka stáť viac, než remeselník zarobil za rok.",
+     "Kvety na stole, a najlepšia zaujímavosť na každej večeri"
+    ]
+   },
+   "sv": {
+    "titre": "2. tisdag: en blomma",
+    "paragraphes": [
+     "Köp några tulpaner och läs deras historia. i 1630-talets holland kunde en enda lök kosta mer än en hantverkare tjänade på ett år.",
+     "Blommor på bordet, och den bästa faktan på varje middag"
+    ]
+   },
+   "hu": {
+    "titre": "2. kedd: egy virág",
+    "paragraphes": [
+     "Vegyél néhány tulipánt, és olvasd el a történetüket. az 1630-as évek hollandiájában egyetlen hagyma többe kerülhetett, mint amennyit egy kézműves egy év alatt keresett.",
+     "Virág az asztalon, és a legjobb érdekesség minden vacsoránál"
+    ]
+   },
+   "sr": {
+    "titre": "2. utorak: jedan cvet",
+    "paragraphes": [
+     "Kupi nekoliko lala i pročitaj njihovu priču. u holandiji tridesetih godina 17. veka jedna lukovica je mogla da košta više nego što je zanatlija zarađivao za godinu dana.",
+     "Cveće na stolu, i najbolja zanimljivost na svakoj večeri"
+    ]
+   }
+  },
+  {
+   "type": "sophia",
+   "photos": [
+    {
+     "image": "images/banque/oiseaux-croissant-lune.jpg",
+     "format": "paysage"
+    }
+   ],
+   "en": {
+    "titre": "3. wednesday: one lesson",
+    "paragraphes": [
+     "Sophia gives me one lesson a day, written by actual professors. wednesday's is the one I always end up telling my friends about.",
+     "Ten minutes, and the middle of the week has something to say"
+    ]
+   },
+   "fr": {
+    "titre": "3. mercredi : une leçon",
+    "paragraphes": [
+     "Sophia me donne une leçon par jour, écrite par de vrais profs. celle du mercredi, c'est toujours celle que je finis par raconter à mes amies.",
+     "Dix minutes, et le milieu de la semaine a quelque chose à dire"
+    ]
+   },
+   "es": {
+    "titre": "3. miércoles: una lección",
+    "paragraphes": [
+     "Sophia me da una lección al día, escrita por profesores de verdad. la del miércoles es siempre la que acabo contándoles a mis amigas.",
+     "Diez minutos, y la mitad de la semana tiene algo que contar"
+    ]
+   },
+   "es-419": {
+    "titre": "3. miércoles: una lección",
+    "paragraphes": [
+     "Sophia me da una lección al día, escrita por profesores de verdad. la del miércoles siempre es la que termino contándoles a mis amigas.",
+     "Diez minutos, y la mitad de la semana tiene algo que contar"
+    ]
+   },
+   "it": {
+    "titre": "3. mercoledì: una lezione",
+    "paragraphes": [
+     "Sophia mi dà una lezione al giorno, scritta da veri professori. quella del mercoledì è sempre quella che finisco per raccontare alle amiche.",
+     "Dieci minuti, e metà settimana ha qualcosa da dire"
+    ]
+   },
+   "tr": {
+    "titre": "3. çarşamba: bir ders",
+    "paragraphes": [
+     "Sophia bana her gün gerçek profesörlerin yazdığı bir ders veriyor. çarşambanınki hep arkadaşlarıma anlattığım ders oluyor.",
+     "On dakika, ve haftanın ortasının anlatacak bir şeyi oluyor"
+    ]
+   },
+   "pt-BR": {
+    "titre": "3. quarta: uma aula",
+    "paragraphes": [
+     "O Sophia me dá uma aula por dia, escrita por professores de verdade. a de quarta é sempre a que eu acabo contando pras amigas.",
+     "Dez minutos, e o meio da semana tem algo pra contar"
+    ]
+   },
+   "sl": {
+    "titre": "3. sreda: ena lekcija",
+    "paragraphes": [
+     "Sophia mi da eno lekcijo na dan, ki jo napišejo pravi profesorji. sredino je vedno tista, ki jo na koncu povem prijateljicam.",
+     "Deset minut, in sredina tedna ima kaj povedati"
+    ]
+   },
+   "de": {
+    "titre": "3. mittwoch: eine lektion",
+    "paragraphes": [
+     "Sophia gibt mir eine lektion am tag, geschrieben von echten professoren. die vom mittwoch erzähle ich am ende immer meinen freundinnen.",
+     "Zehn minuten, und die wochenmitte hat etwas zu erzählen"
+    ]
+   },
+   "sk": {
+    "titre": "3. streda: jedna lekcia",
+    "paragraphes": [
+     "Sophia mi dáva jednu lekciu denne od skutočných profesorov. tú stredajšiu nakoniec vždy porozprávam kamarátkam.",
+     "Desať minút a stred týždňa má čo povedať"
+    ]
+   },
+   "sv": {
+    "titre": "3. onsdag: en lektion",
+    "paragraphes": [
+     "Sophia ger mig en lektion om dagen, skriven av riktiga professorer. onsdagens är alltid den jag till slut berättar för mina vänner.",
+     "Tio minuter, och mitten av veckan har något att säga"
+    ]
+   },
+   "hu": {
+    "titre": "3. szerda: egy lecke",
+    "paragraphes": [
+     "A Sophia minden nap ad egy leckét, valódi professzorok írják. a szerdait mindig elmesélem a barátnőimnek.",
+     "Tíz perc, és a hét közepének van mit mondania"
+    ]
+   },
+   "sr": {
+    "titre": "3. sreda: jedna lekcija",
+    "paragraphes": [
+     "Sophia mi daje jednu lekciju dnevno, koju pišu pravi profesori. sredinu na kraju uvek ispričam drugaricama.",
+     "Deset minuta, i sredina nedelje ima šta da kaže"
+    ]
+   }
+  },
+  {
+   "type": "element",
+   "photos": [
+    {
+     "image": "images/banque/main-vieux-livres.jpg",
+     "format": "paysage"
+    },
+    {
+     "image": "images/banque/piles-livres-blancs.jpg",
+     "format": "portrait"
+    }
+   ],
+   "en": {
+    "titre": "4. thursday: one old book",
+    "paragraphes": [
+     "Go to a second-hand bookshop, pick the oldest book you can afford and look up who wrote it.",
+     "Old books come with stories inside and outside the pages"
+    ]
+   },
+   "fr": {
+    "titre": "4. jeudi : un vieux livre",
+    "paragraphes": [
+     "Va chez un bouquiniste, choisis le plus vieux livre que tu peux t'offrir et cherche qui l'a écrit.",
+     "Les vieux livres ont des histoires dedans et autour des pages"
+    ]
+   },
+   "es": {
+    "titre": "4. jueves: un libro antiguo",
+    "paragraphes": [
+     "Ve a una librería de segunda mano, elige el libro más antiguo que puedas pagar y busca quién lo escribió.",
+     "Los libros viejos traen historias dentro y fuera de sus páginas"
+    ]
+   },
+   "es-419": {
+    "titre": "4. jueves: un libro antiguo",
+    "paragraphes": [
+     "Ve a una librería de viejo, elige el libro más antiguo que puedas pagar y busca quién lo escribió.",
+     "Los libros viejos traen historias dentro y fuera de sus páginas"
+    ]
+   },
+   "it": {
+    "titre": "4. giovedì: un libro antico",
+    "paragraphes": [
+     "Vai in una libreria dell'usato, scegli il libro più vecchio che puoi permetterti e cerca chi l'ha scritto.",
+     "I libri vecchi hanno storie dentro e fuori dalle pagine"
+    ]
+   },
+   "tr": {
+    "titre": "4. perşembe: eski bir kitap",
+    "paragraphes": [
+     "Bir sahafa git, alabileceğin en eski kitabı seç ve kimin yazdığına bak.",
+     "Eski kitapların sayfalarının hem içinde hem dışında hikâyeler var"
+    ]
+   },
+   "pt-BR": {
+    "titre": "4. quinta: um livro antigo",
+    "paragraphes": [
+     "Vai num sebo, escolhe o livro mais antigo que você puder pagar e pesquisa quem escreveu.",
+     "Livros velhos têm histórias dentro e fora das páginas"
+    ]
+   },
+   "sl": {
+    "titre": "4. četrtek: stara knjiga",
+    "paragraphes": [
+     "Pojdi v antikvariat, izberi najstarejšo knjigo, ki si jo lahko privoščiš, in poišči, kdo jo je napisal.",
+     "Stare knjige imajo zgodbe na straneh in okoli njih"
+    ]
+   },
+   "de": {
+    "titre": "4. donnerstag: ein altes buch",
+    "paragraphes": [
+     "Geh in ein antiquariat, such dir das älteste buch aus, das du dir leisten kannst, und schau nach, wer es geschrieben hat.",
+     "Alte bücher haben geschichten in und um ihre seiten"
+    ]
+   },
+   "sk": {
+    "titre": "4. štvrtok: stará kniha",
+    "paragraphes": [
+     "Choď do antikvariátu, vyber si najstaršiu knihu, ktorú si môžeš dovoliť, a zisti, kto ju napísal.",
+     "Staré knihy majú príbehy vo svojich stranách aj okolo nich"
+    ]
+   },
+   "sv": {
+    "titre": "4. torsdag: en gammal bok",
+    "paragraphes": [
+     "Gå till ett antikvariat, välj den äldsta bok du har råd med och ta reda på vem som skrev den.",
+     "Gamla böcker har berättelser både i och kring sidorna"
+    ]
+   },
+   "hu": {
+    "titre": "4. csütörtök: egy régi könyv",
+    "paragraphes": [
+     "Menj el egy antikváriumba, válaszd ki a legrégebbi könyvet, amit megengedhetsz magadnak, és nézz utána, ki írta.",
+     "A régi könyvekben a lapokon és körülöttük is történetek vannak"
+    ]
+   },
+   "sr": {
+    "titre": "4. četvrtak: stara knjiga",
+    "paragraphes": [
+     "Idi u antikvarijat, izaberi najstariju knjigu koju možeš da priuštiš i potraži ko ju je napisao.",
+     "Stare knjige imaju priče i u stranicama i oko njih"
+    ]
+   }
+  },
+  {
+   "type": "element",
+   "photos": [
+    {
+     "image": "images/banque/citrons-planche.jpg",
+     "format": "paysage"
+    },
+    {
+     "image": "images/banque/eau-citron-verre.jpg",
+     "format": "portrait"
+    }
+   ],
+   "en": {
+    "titre": "5. friday: one drink's story",
+    "paragraphes": [
+     "Make a lemonade and read where it comes from. in 17th-century paris, sellers walked the streets with tanks of it on their backs.",
+     "A small fact for the weekend, and everyone wants to hear the rest"
+    ]
+   },
+   "fr": {
+    "titre": "5. vendredi : une boisson",
+    "paragraphes": [
+     "Fais une limonade et lis d'où elle vient. au xviie siècle, à paris, des vendeurs parcouraient les rues avec une cuve sur le dos.",
+     "Une petite anecdote pour le week-end, et tout le monde veut la suite"
+    ]
+   },
+   "es": {
+    "titre": "5. viernes: la historia de una bebida",
+    "paragraphes": [
+     "Prepara una limonada y lee de dónde viene. en el parís del siglo xvii, los vendedores recorrían las calles con un depósito a la espalda.",
+     "Un pequeño dato para el finde, y todos quieren oír el resto"
+    ]
+   },
+   "es-419": {
+    "titre": "5. viernes: la historia de una bebida",
+    "paragraphes": [
+     "Prepara una limonada y lee de dónde viene. en el parís del siglo xvii, los vendedores recorrían las calles con un tanque en la espalda.",
+     "Un pequeño dato para el fin de semana, y todos quieren oír el resto"
+    ]
+   },
+   "it": {
+    "titre": "5. venerdì: la storia di una bevanda",
+    "paragraphes": [
+     "Prepara una limonata e leggi da dove viene. nella parigi del seicento, i venditori giravano per le strade con una tanica sulla schiena.",
+     "Un piccolo aneddoto per il weekend, e tutti vogliono sentire il resto"
+    ]
+   },
+   "tr": {
+    "titre": "5. cuma: bir içeceğin hikâyesi",
+    "paragraphes": [
+     "Bir limonata yap ve nereden geldiğini oku. 17. yüzyıl paris'inde satıcılar sırtlarında bir tankla sokak sokak dolaşırdı.",
+     "Hafta sonu için küçük bir bilgi, ve herkes devamını duymak ister"
+    ]
+   },
+   "pt-BR": {
+    "titre": "5. sexta: a história de uma bebida",
+    "paragraphes": [
+     "Faz uma limonada e lê de onde ela vem. na paris do século 17, vendedores andavam pelas ruas com um tanque nas costas.",
+     "Uma curiosidade pro fim de semana, e todo mundo quer ouvir o resto"
+    ]
+   },
+   "sl": {
+    "titre": "5. petek: zgodba pijače",
+    "paragraphes": [
+     "Naredi limonado in preberi, od kod prihaja. v parizu 17. stoletja so prodajalci hodili po ulicah s posodo na hrbtu.",
+     "Majhna zanimivost za vikend, in vsi hočejo slišati še"
+    ]
+   },
+   "de": {
+    "titre": "5. freitag: ein getränk",
+    "paragraphes": [
+     "Mach eine limonade und lies, woher sie kommt. im paris des 17. jahrhunderts zogen verkäufer mit einem tank auf dem rücken durch die straßen.",
+     "Ein kleiner fakt fürs wochenende, und alle wollen den rest hören"
+    ]
+   },
+   "sk": {
+    "titre": "5. piatok: príbeh nápoja",
+    "paragraphes": [
+     "Urob si limonádu a prečítaj si, odkiaľ pochádza. v paríži 17. storočia chodili predavači po uliciach s nádržou na chrbte.",
+     "Malá zaujímavosť na víkend, a všetci chcú počuť zvyšok"
+    ]
+   },
+   "sv": {
+    "titre": "5. fredag: en drinks historia",
+    "paragraphes": [
+     "Gör en lemonad och läs var den kommer ifrån. i 1600-talets paris gick försäljare runt på gatorna med en tank på ryggen.",
+     "En liten fakta inför helgen, och alla vill höra resten"
+    ]
+   },
+   "hu": {
+    "titre": "5. péntek: egy ital története",
+    "paragraphes": [
+     "Készíts limonádét, és olvasd el, honnan ered. a 17. századi párizsban árusok jártak az utcákon tartállyal a hátukon.",
+     "Egy kis érdekesség a hétvégére, és mindenki hallani akarja a folytatást"
+    ]
+   },
+   "sr": {
+    "titre": "5. petak: priča jednog pića",
+    "paragraphes": [
+     "Napravi limunadu i pročitaj odakle potiče. u parizu 17. veka prodavci su išli ulicama sa rezervoarom na leđima.",
+     "Mala zanimljivost za vikend, i svi žele da čuju ostatak"
+    ]
+   }
+  },
+  {
+   "type": "fin",
+   "en": {},
+   "fr": {
+    "lignes": [
+     "merci d'avoir regardé",
+     "enregistre & abonne-toi"
+    ]
+   },
+   "es": {
+    "lignes": [
+     "gracias por ver",
+     "guarda y sígueme"
+    ]
+   },
+   "es-419": {
+    "lignes": [
+     "gracias por ver",
+     "guárdalo y sígueme"
+    ]
+   },
+   "it": {
+    "lignes": [
+     "grazie per aver guardato",
+     "salva e seguimi"
+    ]
+   },
+   "tr": {
+    "lignes": [
+     "izlediğin için teşekkürler",
+     "kaydet & takip et"
+    ]
+   },
+   "pt-BR": {
+    "lignes": [
+     "obrigada por assistir",
+     "salva e me segue"
+    ]
+   },
+   "sl": {
+    "lignes": [
+     "hvala za ogled",
+     "shrani in sledi"
+    ]
+   },
+   "de": {
+    "lignes": [
+     "danke fürs anschauen",
+     "speichern & folgen"
+    ]
+   },
+   "sk": {
+    "lignes": [
+     "ďakujem za pozretie",
+     "ulož si & sleduj"
+    ]
+   },
+   "sv": {
+    "lignes": [
+     "tack för att du tittade",
+     "spara & följ"
+    ]
+   },
+   "hu": {
+    "lignes": [
+     "köszönöm, hogy megnézted",
+     "mentsd el & kövess"
+    ]
+   },
+   "sr": {
+    "lignes": [
+     "hvala što si pogledala",
+     "sačuvaj i zaprati"
+    ]
+   }
+  }
+ ],
+ "type_bleo": "declinaison",
+ "parent_contenu_id": "00df13eb-c18f-4f2f-970a-b243407cfa54"
+}

@@ -56,7 +56,7 @@ Regarde **toujours** la planche de chaque langue, puis ses slides en taille rée
 
 1. **Les langues « à PRÉPARER »** de ta boîte (`npm run boite`) : une langue qui s'ouvre se prépare et se livre le jour même (`pods/ROUTINE.md` §5.6).
 2. **Les full tests et déclinaisons de ta boîte** (`pods/ROUTINE.md` §5) : ils passent ensuite.
-3. **Puis ses repas de la journée, du plus vu au moins vu** (le manifeste) : « healthy meals inspo » (155 k, 16/11), « healthy food inspo » (105,3 k, 24/11), « healthy meals ideas » (84,3 k le 17/11, 79,2 k le 18/11, 68,4 k le 26/11)…, puis ses listes de snacks et de desserts (127,6 k, 73,1 k) ; jamais deux fois le même. Toujours la page Calyra ajoutée à la fin.
+3. **Puis ses repas de la journée, du plus vu au moins vu** (le manifeste) : « healthy meals inspo » (155 k, 16/11), « healthy food inspo » (105,3 k, 24/11), « healthy meals ideas » (84,3 k le 17/11, 79,2 k le 18/11, 68,4 k le 26/11)…, puis ses listes de snacks et de desserts (127,6 k, 73,1 k) ; jamais deux fois le même. Toujours la page Calyra ajoutée à la fin. **Déjà faits** (02/12) : 193,2 k (rn-001), 155 k (rn-002), 105,3 k (rn-003) ; les slides de ses posts à 84,3 k, 79,2 k et 68,4 k ont servi aux full tests rn-004 à rn-006 : la suite, ses listes de snacks et de desserts, puis ses repas suivants du manifeste.
 4. **Le lundi**, la veille : ses nouveaux posts entrent dans le manifeste, par vues.
 
 ## Règles

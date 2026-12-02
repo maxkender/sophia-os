@@ -300,6 +300,9 @@ export function testOk(d: Pick<DecisionBot, "niveau" | "reponse" | "action">, t:
 // 0675 : mise en ligne (messages repris, liste d'Adrien, top 10 du lundi).
 // ---------------------------------------------------------------------------
 
+/** 2/12 (Max) : « j'ai compris » (plusieurs langues) : un accusé de réception, pas une question. */
+const ACCUSE_COMPRIS = /^((now )?i (get|got|understand|see) (it|now)?|(now )?i (understand|get it|got it)( now)?|(it'?s )?(all )?clear( now)?|makes sense( now)?|that makes sense|understood( now)?|i get it now|ich verstehe( jetzt)?|verstanden|alles klar|je comprends|compris|c'?est clair|d'?accord|entiendo|entendido|vale|capito|ho capito|va bene|entendi|anlad[ıi]m|tamam|értem|rozumiem|razumem|razumijem|în[țţt]eleg|am în[țţt]eles|ok(ay)? (now )?(i )?(get|got|understand) (it)?)$/u;
+
 /** Un simple accusé de réception (« ok », « thanks », un emoji) : rien à répondre. */
 export function accuseReception(texte: string): boolean {
   const t = texte.trim().toLowerCase().replace(/[!.\s]+$/gu, "");
@@ -310,7 +313,9 @@ export function accuseReception(texte: string): boolean {
   // 13/11 (Max) : « I'll do it tonight », « will do », « on it », « understood »… : pas de demande, « vu » dans le fil.
   if (t.length > 90 || /\?/.test(t)) return false;
   const u = t.replace(/[,.!;:]+/g, " ").replace(/\s+/g, " ").trim()
-    .replace(/^((thank you( so much| a lot)?|thanks?|ok(ay)?|alright|sure|yes|yep|perfect|great|noted|got it|thx|ty|hi|hello|dear \w+) )+/u, "");
+    .replace(/^((thank you( so much| a lot)?|thanks?|ok(ay)?|alright|sure|yes|yep|perfect|great|noted|got it|thx|ty|hi|hello|dear \w+|oh|ah|aha|ahh|ohh|now|i see|ok now|okay now) )+/u, "");
+  // 2/12 (Max) : « Oh now I understand », « ok I got it », « ich verstehe »… : on ne répond pas.
+  if (ACCUSE_COMPRIS.test(u)) return true;
   if (/^(will do|on it|noted|understood|i understand|no problem|no worries|sounds good|all good|of course|for sure|with pleasure|you're welcome|have a (nice|good) (day|evening|night|weekend)|see you)( (thanks?|thank you|you))*$/u.test(u)) return true;
   return /^(i('ll| will| am going to|'m going to)|i'm|i am|will|gonna) (do(ing)?|finish(ing)?|complet(e|ing)|start(ing)?|check(ing)?|try(ing)?|fix(ing)?|set(ting)?|send(ing)?|join(ing)?|creat(e|ing)|post(ing)?|mak(e|ing)|work(ing)? on)( it| that| this| them| everything| all| up| the rest)?( (now|today|tonight|tomorrow|later|soon|asap|right away|this evening|this weekend|in a (few|couple of) (minutes|hours)|in the evening|in the morning))?( (thanks?|thank you|you))*$/u.test(u);
 }

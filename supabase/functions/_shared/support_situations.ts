@@ -9,7 +9,7 @@ import { PAIE_RUUL_DEUX_COMPTES } from "./doublement.ts";
 export type CleSituation =
   | "contenu_langue" | "contenu_texte_integre" | "contenu_police" | "contenu_texte_faux" | "contenu_hors_sujet" | "son_indisponible" | "petite_liberte"
   | "commentaires" | "frais_ruul" | "ruul_deux_comptes" | "pas_freelance" | "test_app" | "bon_avis" | "nom_compte" | "rien_prevu"
-  | "assistant_boucle" | "reactiver_2e_compte";
+  | "assistant_boucle" | "reactiver_2e_compte" | "contenu_filigrane";
 
 export interface SituationFixe {
   cle: CleSituation;
@@ -46,6 +46,8 @@ export const TEXTES_SITUATIONS = {
   verification: "We're checking the situation.",
   assistant_boucle: "Thanks for telling us. The team is fixing the Help assistant; you'll get a message here once it's done.",
   reactive: "Done, your second account is active again on your dashboard.",
+  /** 2/12 (Max) : le nom, le logo ou le filigrane d'un autre compte (ex. MINDREVA) sur une image ou dans le texte. */
+  filigrane: "Please remove it. Never leave another account's name, logo or watermark on a post: crop it out or cover it, and remove it from the text, then post the rest as usual.",
 } as const;
 
 // 22/11 (Max) : un posteur Ruul à 2 comptes TikTok croit devoir ouvrir un 2e compte Ruul (2e email, 2e vérification).
@@ -74,6 +76,9 @@ const BON_AVIS = /\b(good|positive|nice|5[\s-]?star)\s+(review|feedback|rating)|
 const NOM_COMPTE = /\b(change|rename|modify)\b[^.?!]{0,40}\b(name|gender|persona)\b|\b(feminine|female|masculine|male|girl'?s|boy'?s|woman'?s|man'?s)\s+(name|account|persona)\b/i;
 const RIEN_PREVU = /nothing\s+(is\s+)?(planned|scheduled|to\s+post)|no\s+(posts?|tasks?|slideshows?)\s+(planned|scheduled|today|for\s+today|to\s+post|yet)|(haven'?t|have\s+not|didn'?t)\s+(been\s+)?(assigned|received|got|get)\s+(any\s+)?(tasks?|posts?|slideshows?)|where\s+(are\s+)?(my|today'?s)\s+posts|nothing\s+to\s+post|no\s+postings?\s+available|(first|1st)\s+day[^.?!]{0,80}\b(nothing|no\s+posts?|empty)/i;
 
+// 2/12 (Max) : un autre influenceur, une marque ou un filigrane sur l'image ou dans le texte : on le fait enlever.
+const FILIGRANE = /\bwater\s?-?marks?\b|\blogos?\s+(of|from)\s+(an?\s+|the\s+)?(other|another|different|some)\b|\b(other|another|different)\s+(influencers?|creators?|accounts?|pages?|brands?|tiktokers?)('s?)?\s+(names?|logos?|watermarks?|handles?|usernames?|text)\b|\binfluencers?\b[^.?!]{0,60}\b(mention|name|written|text|image|photo|slide|picture)|(@[a-z0-9_.]{3,})[^.?!]{0,30}\b(on|in)\s+(the\s+)?(images?|photos?|slides?|pictures?)/i;
+
 const ASSISTANT_BOUCLE = /(help|assistant|chat|bot|sophia\s+app)[^.?!]{0,80}\b(repeat(s|ing)?|keeps?\s+(saying|repeating|giving)|same\s+(answer|reply|message)|loop)/i;
 const REACTIVER_2E = /(reactivate|re-?activate|turn\s+back\s+on|enable|activate\s+again)[^.?!]{0,60}\b(second|2nd|other|another)\s+(tiktok\s+)?account|(second|2nd)\s+(tiktok\s+)?account[^.?!]{0,60}\b(reactivat|back|disappear|missing|gone|deactivat|no\s+posts)/i;
 
@@ -92,6 +97,7 @@ export function situationFixe(message: string, o: { plateforme: "ruul" | "upwork
   if (ASSISTANT_BOUCLE.test(t)) {
     return { cle: "assistant_boucle", texte: TEXTES_SITUATIONS.assistant_boucle, categorie: "bug", fermer: false, ticket: "L'assistant Help du dashboard répète la même réponse en boucle." };
   }
+  if (FILIGRANE.test(t)) return { cle: "contenu_filigrane", texte: TEXTES_SITUATIONS.filigrane, categorie: "contenu", fermer: true, qualite: true };
   // 22/11 (Max) : les problèmes de contenu : réponse tout de suite, jamais « we're checking » ni ticket, signalés à Quality
   // Control ; le jour compte comme fait quand le post ne peut pas être publié tel quel.
   if (LANGUE.test(t)) return { cle: "contenu_langue", texte: TEXTES_SITUATIONS.langue, categorie: "contenu", fermer: true, qualite: true, jourCompte: true };

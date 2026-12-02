@@ -1,0 +1,61 @@
+{
+  "source_id": "ah-021",
+  "type_bleo": "full_test",
+  "titre": "Elle était si timide qu'on évitait son regard. Après sa mort, son mari a caché son portrait derrière un rideau. 💙 #art #histoire #peinture #ingres",
+  "musique_titre": "Van Gogh",
+  "musique_url": "https://www.tiktok.com/music/van-gogh-6925913364229163009",
+  "inspirations": [
+    "1caf3295-4d52-449c-9d0f-174e5c75a123"
+  ],
+  "notes": "Full test, format « un tableau, une histoire » (modèle : 1caf3295). Tableau : La Princesse de Broglie, Ingres, 1851-1853, The Met 1975.1.186 (Robert Lehman Collection), objet 459106, domaine public. Faits (Wikipédia en « The Princesse de Broglie ») : Pauline de Galard de Brassac de Béarn (1825-1860), épouse en 1845 d'Albert de Broglie, futur président du Conseil ; célèbre pour sa beauté mais d'une timidité profonde, son entourage évitait de croiser son regard pour ne pas la gêner ; Albert commande le portrait à Ingres vers 1850 ; elle a 28 ans quand il est achevé (signé et daté 1853) ; morte de la tuberculose en 1860, à 35 ans ; Albert ne se remarie pas et garde le portrait couvert, caché derrière un rideau de velours ; la famille a gardé la plupart des bijoux du tableau ; acheté par le Met en 1958 par l'intermédiaire de Robert Lehman. Armoiries : visibles sur le tableau. Accroches écartées : « ELLE N'AVAIT QUE 28 ANS ET POURTANT ... », « LE PORTRAIT CACHÉ ».",
+  "slides": [
+    {
+      "position": 1,
+      "media_id": "ee06a3e6",
+      "texte_overlay": "ON N'OSAIT PAS\nLA REGARDER DANS LES YEUX",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7611667019158539552/1.jpg"
+    },
+    {
+      "position": 2,
+      "media_id": "67f69fbf",
+      "texte_overlay": "Pauline de Broglie, célèbre pour sa beauté.\nEt d'une timidité maladive.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7611667019158539552/2.jpg"
+    },
+    {
+      "position": 3,
+      "media_id": "ff52ae72",
+      "texte_overlay": "Pour ne pas la gêner,\nson entourage évitait son regard.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7611667019158539552/3.jpg"
+    },
+    {
+      "position": 4,
+      "media_id": "24a91518",
+      "texte_overlay": "Son mari, Albert de Broglie,\ncommande son portrait à Ingres.\nElle a 28 ans quand il est fini.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7611667019158539552/4.jpg"
+    },
+    {
+      "position": 5,
+      "media_id": "11ac231f",
+      "texte_overlay": "En haut, les armoiries de la famille.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7611667019158539552/5.jpg"
+    },
+    {
+      "position": 6,
+      "media_id": "35d5db9f",
+      "texte_overlay": "En 1860, la tuberculose l'emporte.\nElle a 35 ans.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7611667019158539552/6.jpg"
+    },
+    {
+      "position": 7,
+      "media_id": "f6f4667d",
+      "texte_overlay": "Son mari ne se remarie jamais.\nIl cache le tableau\nderrière un rideau de velours.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7611667019158539552/7.jpg"
+    },
+    {
+      "position": 8,
+      "media_id": "aba21856",
+      "texte_overlay": "La Princesse de Broglie\nJean-Auguste-Dominique Ingres\n1853",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7611667019158539552/12.jpg"
+    }
+  ]
+}

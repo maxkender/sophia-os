@@ -7,6 +7,7 @@
 // - les légendes sous les images : Poppins 500 ;
 // - ses astuces numérotées (« 2 . Vaseline for Eyes ») : Roboto 400, ombré ;
 // - leurs explications (« Helps lock in moisture… ») : Open Sans 600, espacé ;
+// - les légendes en capitales grasses de ses grilles « GO FROM MID » : Montserrat 800 ;
 // - la carte de l'appli Calyra : TikTok Sans, proche de la police de l'appli.
 
 import { GlobalFonts } from "@napi-rs/canvas";
@@ -22,6 +23,7 @@ export const POLICE = {
   tiktokRegulier: "KX TikTok Sans",
   titre: "KX Roboto",
   conseil: "KX Open Sans SemiBold",
+  gras: "KX Montserrat ExtraBold",
 } as const;
 
 const fichiers: Record<string, string> = {
@@ -32,5 +34,6 @@ const fichiers: Record<string, string> = {
   [POLICE.tiktokRegulier]: "TikTokSans-Regular.ttf",
   [POLICE.titre]: "Roboto-400.ttf",
   [POLICE.conseil]: "OpenSans-600.ttf",
+  [POLICE.gras]: "Montserrat-800.ttf",
 };
 for (const [nom, f] of Object.entries(fichiers)) GlobalFonts.registerFromPath(join(DOSSIER, f), nom);

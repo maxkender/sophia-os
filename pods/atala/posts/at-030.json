@@ -34,7 +34,7 @@
   "titre": "La Mentira",
   "url": "https://www.tiktok.com/music/la-mentira-6705056394258679809"
  },
- "notes": "Full test (accroche jamais faite chez nous), au format de leur tube (@hannah.run5, 279 k), style `objets`. Aucun objet neuf ; couverture : coureuse-hiver. Logo d'Atala au milieu des « Do » de la slide 4 (après une nuit courte : le coach dit quand ralentir). Légende du logo selon placement_atala (vignettes très courtes : voix NEUTRE, Atala toujours avec le mot pour « appli », jamais « AI »). Aucune page d'appli. Livré dans les 9 langues du label.",
+ "notes": "Full test (accroche jamais faite chez nous), au format de leur tube (@hannah.run5, 279 k), style `objets`. Aucun objet neuf ; couverture : coureuse-hiver. Logo d'Atala au milieu des « Do » de la slide 4 (après une nuit courte : le coach dit quand ralentir). Légende du logo selon placement_atala (vignettes très courtes : voix NEUTRE, Atala toujours avec le mot pour « appli », jamais « AI »). Aucune page d'appli. Livré dans les 9 langues du label. — 01/12 : le podz sert Calyra (demande d'Adrien via le chef des podz) : le logo d'Atala et sa légende sont remplacés par le logo de Calyra et « l'appli Calyra » ; rien d'autre ne change.",
  "slides": [
   {
    "type": "couverture",
@@ -311,7 +311,7 @@
    "type": "dodont",
    "do": [
     "images/objets/montre.png",
-    "atala",
+    "calyra",
     "images/objets/the.png"
    ],
    "dont": [
@@ -322,7 +322,7 @@
     "titre": "a short night",
     "do": [
      "an easy run",
-     "a coach app\nlike atala",
+     "your macros in\nthe calyra app",
      "a hot tea"
     ],
     "dont": [
@@ -334,7 +334,7 @@
     "titre": "nuit courte",
     "do": [
      "footing lent",
-     "appli coach\ncomme atala",
+     "tes macros via\nl’appli calyra",
      "un thé chaud"
     ],
     "dont": [
@@ -346,7 +346,7 @@
     "titre": "kurze nacht",
     "do": [
      "lockerer lauf",
-     "coach-app\nwie atala",
+     "makros in der\ncalyra-app",
      "heißer tee"
     ],
     "dont": [
@@ -358,7 +358,7 @@
     "titre": "notte corta",
     "do": [
      "corsa lenta",
-     "app coach\ncome atala",
+     "i tuoi macro\nnell’app calyra",
      "un tè caldo"
     ],
     "dont": [
@@ -370,7 +370,7 @@
     "titre": "noche corta",
     "do": [
      "trote suave",
-     "app con coach\ncomo atala",
+     "tus macros en\nla app calyra",
      "un té caliente"
     ],
     "dont": [
@@ -382,7 +382,7 @@
     "titre": "rövid éjszaka",
     "do": [
      "laza futás",
-     "edzős app,\nmint az atala",
+     "makrók a\ncalyra\nalkalmazásban",
      "forró tea"
     ],
     "dont": [
@@ -394,7 +394,7 @@
     "titre": "noapte scurtă",
     "do": [
      "jogging ușor",
-     "aplicație de\ncoach ca atala",
+     "macro-urile în\naplicația\ncalyra",
      "ceai fierbinte"
     ],
     "dont": [
@@ -406,7 +406,7 @@
     "titre": "kısa gece",
     "do": [
      "rahat koşu",
-     "atala gibi\nkoç uygulaması",
+     "makrolar\ncalyra\nuygulamasında",
      "sıcak çay"
     ],
     "dont": [
@@ -418,7 +418,7 @@
     "titre": "λίγος ύπνος",
     "do": [
      "χαλαρό τρέξιμο",
-     "εφαρμογή coach\nσαν το atala",
+     "τα macros σου\nστην εφαρμογή\ncalyra",
      "ζεστό τσάι"
     ],
     "dont": [

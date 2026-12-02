@@ -205,6 +205,12 @@ Deno.test("verifierOriginal : positions, images, une slide Sophia, inspiration, 
   assertEquals(verifierOriginal(avec(3, { texte_sophia: "the Sophia app" })).length, 1);
   assertEquals(verifierOriginal(avec(4, { texte_sophia: "a micro-learning app" })).length, 1);
   assertEquals(verifierOriginal(avec(2, { reference_url: "https://p16.tiktokcdn.com/x.jpg" })).length, 1);
+  // Slides d'origine envoyées par le podz lui-même (podz 42 et 52, mode texte).
+  const refPod = "https://abc.supabase.co/storage/v1/object/public/medias/pods/remakes_saxum/references/sx-002/3.jpg";
+  assertEquals(verifierOriginal(avec(2, { reference_url: refPod })), []);
+  assertEquals(verifierOriginal(avec(2, { reference_url: refPod.replace("/references/", "/personas/") })).length, 1);
+  assertEquals(verifierOriginal(avec(2, { reference_url: refPod.replace("3.jpg", "../x.jpg") })).length, 1);
+  assertEquals(verifierOriginal(avec(2, { reference_url: refPod.replace(".jpg", ".png") })).length, 1);
 });
 
 Deno.test("verifierOriginal : un label sans Sophia (pod 12) n'a aucune slide d'appli, le reste ne change pas", () => {
@@ -227,6 +233,16 @@ Deno.test("verifierOriginal : un label sans Sophia (pod 12) n'a aucune slide d'a
   assertEquals(verifierOriginal(avec({ texte_overlay: "i make my flashcards on Quizlet" }), sansSophia), ["#4 : mention d'appli interdite"]);
   assertEquals(verifierOriginal(avec({ texte_overlay: "Penman... best app out there" }), sansSophia), ["#4 : mention d'appli interdite"]);
   assertEquals(verifierOriginal(base.slice(0, 3), sansSophia), ["3 slides (4 à 10 attendues)"]);
+  // Mode texte (podz 42 et 52) : UNE slide d'appli marquée, jamais la couverture.
+  const slot = (p: number) => base.map((s) => (s.position === p ? { ...s, slide_app: true } : s));
+  assertEquals(verifierOriginal(slot(6), sansSophia), []);
+  assertEquals(verifierOriginal(slot(1), sansSophia), ["#1 : la slide d'appli ne peut pas être la couverture"]);
+  assertEquals(verifierOriginal(slot(6).map((s) => (s.position === 5 ? { ...s, slide_app: true } : s)), sansSophia), ["2 slides d'appli (une au plus)"]);
+  assertEquals(verifierOriginal(avecSophia.map((s) => (s.position === 3 ? { ...s, slide_app: true } : s))), [
+    "1 slide(s) d'appli : un label qui sert Sophia met sa version Sophia dans texte_sophia",
+  ]);
+  // Son texte de base reste sans appli : l'OS y écrit la pub.
+  assertEquals(verifierOriginal(slot(6).map((s) => (s.position === 6 ? { ...s, texte_overlay: "i use the calyra app" } : s)), sansSophia), ["#6 : mention d'appli interdite"]);
 });
 
 Deno.test("PODS_AVEC_PREUVE : pods 4, 5, 7, 8, 9 et 12 seulement", () => {
@@ -349,6 +365,11 @@ Deno.test("CHEMIN_POD : personas, réactions et sources seulement", () => {
   assertEquals(CHEMIN_POD.test(`sources/hook-01/${id}.jpg`), true);
   assertEquals(CHEMIN_POD.test(`sources/hook-01/autre.mp4`), false);
   assertEquals(CHEMIN_POD.test(`sources/../x/reaction.mp4`), false);
+  assertEquals(CHEMIN_POD.test(`references/sx-002/3.jpg`), true);
+  assertEquals(CHEMIN_POD.test(`references/sx-002/12.jpg`), true);
+  assertEquals(CHEMIN_POD.test(`references/sx-002/3.png`), false);
+  assertEquals(CHEMIN_POD.test(`references/../x/3.jpg`), false);
+  assertEquals(CHEMIN_POD.test(`references/sx-002/autre.jpg`), false);
 });
 
 // ---------------------------------------------------------------------------

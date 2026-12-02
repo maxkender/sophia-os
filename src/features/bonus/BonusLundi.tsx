@@ -59,7 +59,7 @@ export function BonusLundi({ avecDonner = true }: { avecDonner?: boolean }) {
           {t.n} ligne{t.n > 1 ? "s" : ""} à envoyer · {dollars(t.total)} + 10 % de frais Upwork ({dollars(t.frais)}) ={" "}
           <b>{dollars(t.totalFrais)}</b>
           {c.paye > 0 ? ` · déjà payé ${dollars(c.paye)}` : ""}. Rien ne part sans « Tout envoyer ».
-          {t.nRuul > 0 ? <span className="block" data-testid="bonus-ruul-total">+ {t.nRuul} à payer via Ruul : {dollars(t.totalRuul)} (à ajouter au paiement Ruul du lundi)</span> : null}
+          {t.nRuul > 0 ? <span className="block" data-testid="bonus-ruul-total">+ {t.nRuul} à payer via Ruul : {dollars(t.totalRuul)} (ajoutés automatiquement au paiement Ruul de la semaine, sans validation)</span> : null}
         </CardDescription>
       </CardHeader>
       <CardContent className="space-y-4">

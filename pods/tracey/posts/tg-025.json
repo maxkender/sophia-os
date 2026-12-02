@@ -29,10 +29,10 @@
   "titre": "original sound",
   "url": "https://www.tiktok.com/music/original-sound-7695559841083427592"
  },
- "notes": "Full test (pas de post source) : « 10/10 social hobbies that actually work if you have adhd », une accroche jamais faite chez nous, au format « 10/10 … if you have adhd » de @traceygreen589 (sa famille à 705 k, 532 k, 169 k). Couverture : une IRM neuve, propre à ce post (irm-025). Slide Atala sur une photo de course de la banque (0957e148), slide Artura sur un tableau ou un musée de la banque (501b051b), cta A pour les deux. Les autres loisirs en Seedream.",
+ "notes": "Full test (pas de post source) : « 10/10 social hobbies that actually work if you have adhd », une accroche jamais faite chez nous, au format « 10/10 … if you have adhd » de @traceygreen589 (sa famille à 705 k, 532 k, 169 k). Couverture : une IRM neuve, propre à ce post (irm-025). Slide Atala sur une photo de course de la banque (0957e148), slide Artura sur un tableau ou un musée de la banque (501b051b), cta A pour les deux. Les autres loisirs en Seedream. · 01/12 : la slide Atala devient une slide Calyra (« cooking healthy for friends », angle « manger plus sain, comprendre son assiette » d'Adrien, photo de repas de la banque, sans logo ni « pro tip »).",
  "banque": {
-  "images/banque/c-parc-pov.jpg": "0957e148-6465-453b-a38a-71181e659cfc",
-  "images/banque/a-hall.jpg": "501b051b-7275-42b4-9034-1ddd440b0908"
+  "images/banque/a-hall.jpg": "501b051b-7275-42b4-9034-1ddd440b0908",
+  "images/banque/repas-025.jpg": "18a38b66-b5a7-43d7-b1ee-0db1ada2bf96"
  },
  "slides": [
   {
@@ -167,100 +167,136 @@
    }
   },
   {
-   "type": "atala",
-   "photo": "images/banque/c-parc-pov.jpg",
+   "type": "calyra",
+   "photo": "images/banque/repas-025.jpg",
    "cadrage": {
     "y": 0.5
    },
    "en": {
-    "nom": "running with friends",
-    "accroche": "you show up because _they're_ _waiting_",
+    "nom": "cooking healthy for friends",
+    "accroche": "the dinner party is _the hobby_",
     "colonne": [
-     "a weekly run with friends gives your week structure, and a shared goal keeps everyone _going_",
-     "_pro tip_: i use atala, an ai running coach that plans my week around my goal"
+     "people plus a task is the easiest kind of socializing, and a healthy dish is a nice surprise",
+     "my friends now snap their plates with the calyra app too, it's a game"
     ],
-    "chute": "same day, same place, every week"
-   },
-   "bg": {
-    "nom": "бягане с приятели",
-    "accroche": "идваш, защото _те_ _чакат_",
-    "colonne": [
-     "седмично бягане с приятели дава структура на седмицата, а общата цел държи всички _в играта_",
-     "_съвет_: ползвам atala, ai треньор по бягане, който планира седмицата ми около целта ми"
-    ],
-    "chute": "същия ден, същото място, всяка седмица"
+    "chute": "one big dish, everyone brings a side"
    },
    "de": {
-    "nom": "laufen mit freunden",
-    "accroche": "du kommst, weil _sie_ _warten_",
+    "nom": "gesund kochen für freunde",
+    "accroche": "die dinnerparty _ist das hobby_",
     "colonne": [
-     "ein wöchentlicher lauf mit freunden gibt deiner woche struktur, und ein gemeinsames ziel hält alle _dran_",
-     "_pro tipp_: ich nutze atala, einen ki-laufcoach, der meine woche um mein ziel herum plant"
+     "leute plus eine aufgabe ist die einfachste art, gesellig zu sein, und ein gesundes gericht überrascht",
+     "meine freunde fotografieren ihre teller jetzt auch mit der calyra-app, es ist ein spiel"
     ],
-    "chute": "gleicher tag, gleicher ort, jede woche"
+    "chute": "ein großes gericht, jeder bringt eine beilage"
    },
-   "el": {
-    "nom": "τρέξιμο με φίλους",
-    "accroche": "πας γιατί _σε περιμένουν_",
+   "bg": {
+    "nom": "здравословно готвене за приятели",
+    "accroche": "вечерята _е хобито_",
     "colonne": [
-     "ένα εβδομαδιαίο τρέξιμο με φίλους δίνει δομή στην εβδομάδα σου, και ένας κοινός στόχος κρατάει όλους σε _κίνηση_",
-     "_μικρό tip_: χρησιμοποιώ το atala, έναν ai προπονητή τρεξίματος που οργανώνει την εβδομάδα μου γύρω από τον στόχο μου"
+     "хора плюс задача е най-лесният начин да общуваш, а здравословното ястие е приятна изненада",
+     "приятелите ми вече също снимат чиниите си с приложението calyra, стана игра"
     ],
-    "chute": "ίδια μέρα, ίδιο μέρος, κάθε εβδομάδα"
+    "chute": "едно голямо ястие, всеки носи гарнитура"
    },
-   "es-419": {
-    "nom": "correr con amigos",
-    "accroche": "vas porque _te están_ _esperando_",
+   "ro": {
+    "nom": "să gătești sănătos pentru prieteni",
+    "accroche": "cina cu prieteni _e hobby-ul_",
     "colonne": [
-     "una carrera semanal con amigos le da estructura a tu semana, y una meta compartida mantiene a todos en _marcha_",
-     "_tip extra_: uso atala, un coach de running con ia que planea mi semana según mi meta"
+     "oameni plus o sarcină e cel mai ușor mod de a socializa, iar un fel sănătos e o surpriză plăcută",
+     "acum și prietenii mei își fotografiază farfuriile cu aplicația calyra, e un joc"
     ],
-    "chute": "mismo día, mismo lugar, cada semana"
-   },
-   "fr": {
-    "nom": "courir entre amis",
-    "accroche": "tu y vas parce qu'_ils_ _t'attendent_",
-    "colonne": [
-     "une sortie par semaine entre amis structure ta semaine, et un objectif commun fait _avancer_ tout le monde",
-     "_petite astuce_: j'utilise atala, un coach de course par ia qui planifie ma semaine selon mon objectif"
-    ],
-    "chute": "même jour, même endroit, chaque semaine"
+    "chute": "un fel mare, fiecare aduce o garnitură"
    },
    "hu": {
-    "nom": "futás barátokkal",
-    "accroche": "elmész, mert _ők várnak_ _rád_",
+    "nom": "egészséges főzés barátoknak",
+    "accroche": "a vacsoraparti _maga a hobbi_",
     "colonne": [
-     "egy heti közös futás keretet ad a hetednek, a közös cél pedig mindenkit _visz előre_",
-     "_pro tip_: az atala appot használom, egy ai futóedzőt, ami a célomhoz igazítja a hetemet"
+     "emberek plusz egy feladat a legkönnyebb társasági forma, és egy egészséges étel jó meglepetés",
+     "a barátaim is a calyra alkalmazással fotózzák a tányérjukat, ez egy játék"
     ],
-    "chute": "ugyanaz a nap, ugyanaz a hely, minden héten"
-   },
-   "it": {
-    "nom": "correre con gli amici",
-    "accroche": "ci vai perché _ti stanno_ _aspettando_",
-    "colonne": [
-     "una corsa a settimana con gli amici dà struttura alla settimana, e un obiettivo comune fa _andare avanti_ tutti",
-     "_piccolo consiglio_: uso atala, un coach di corsa con l'ia che organizza la mia settimana intorno al mio obiettivo"
-    ],
-    "chute": "stesso giorno, stesso posto, ogni settimana"
-   },
-   "pt-BR": {
-    "nom": "correr com amigos",
-    "accroche": "você vai porque _eles estão_ _esperando_",
-    "colonne": [
-     "uma corrida semanal com amigos dá estrutura à semana, e uma meta em comum mantém todo mundo _firme_",
-     "_dica_: eu uso o atala, um coach de corrida com ia que planeja minha semana em torno do meu objetivo"
-    ],
-    "chute": "mesmo dia, mesmo lugar, toda semana"
+    "chute": "egy nagy étel, mindenki hoz egy köretet"
    },
    "sr": {
-    "nom": "trčanje sa prijateljima",
-    "accroche": "dođeš jer _oni_ _čekaju_",
+    "nom": "zdravo kuvanje za prijatelje",
+    "accroche": "večera s društvom je _sam hobi_",
     "colonne": [
-     "nedeljno trčanje sa prijateljima daje nedelji strukturu, a zajednički cilj drži sve _u pokretu_",
-     "_pro tip_: koristim aplikaciju atala, ai trenera za trčanje koji mi planira nedelju prema cilju"
+     "ljudi plus zadatak je najlakše druženje, a zdravo jelo je lepo iznenađenje",
+     "i moji prijatelji sad slikaju tanjire aplikacijom calyra, to je igra"
     ],
-    "chute": "isti dan, isto mesto, svake nedelje"
+    "chute": "jedno veliko jelo, svako donese prilog"
+   },
+   "pt-BR": {
+    "nom": "cozinhar saudável pros amigos",
+    "accroche": "o jantar com amigos _é o hobby_",
+    "colonne": [
+     "pessoas mais uma tarefa é o jeito mais fácil de socializar, e um prato saudável é uma boa surpresa",
+     "meus amigos agora também fotografam o prato com o app calyra, virou um jogo"
+    ],
+    "chute": "um prato grande, cada um traz um acompanhamento"
+   },
+   "fr": {
+    "nom": "cuisiner sain pour des amis",
+    "accroche": "le dîner _est le_ loisir",
+    "colonne": [
+     "des gens plus une tâche, c'est la façon la plus simple de voir du monde, et un plat sain surprend",
+     "mes amis prennent aussi leurs assiettes avec l'appli calyra maintenant, c'est devenu un jeu"
+    ],
+    "chute": "un grand plat, chacun apporte un accompagnement"
+   },
+   "it": {
+    "nom": "cucinare sano per gli amici",
+    "accroche": "la cena _è l'hobby_",
+    "colonne": [
+     "persone più un compito è il modo più facile di socializzare, e un piatto sano è una bella sorpresa",
+     "ora anche i miei amici fotografano i piatti con l'app calyra, è diventato un gioco"
+    ],
+    "chute": "un piatto grande, ognuno porta un contorno"
+   },
+   "es-419": {
+    "nom": "cocinar sano para amigos",
+    "accroche": "la cena _es el_ hobby",
+    "colonne": [
+     "gente más una tarea es la forma más fácil de socializar, y un plato sano es una linda sorpresa",
+     "mis amigos ahora también fotografían sus platos con la app calyra, es un juego"
+    ],
+    "chute": "un plato grande, cada quien trae un acompañamiento"
+   },
+   "el": {
+    "nom": "υγιεινό μαγείρεμα για φίλους",
+    "accroche": "το τραπέζι _είναι το_ χόμπι",
+    "colonne": [
+     "άνθρωποι συν μια δουλειά είναι ο πιο εύκολος τρόπος να βγεις, κι ένα υγιεινό πιάτο είναι ωραία έκπληξη",
+     "οι φίλοι μου τώρα φωτογραφίζουν κι αυτοί τα πιάτα με την εφαρμογή calyra, έγινε παιχνίδι"
+    ],
+    "chute": "ένα μεγάλο φαγητό, ο καθένας φέρνει συνοδευτικό"
+   },
+   "tr": {
+    "nom": "arkadaşlara sağlıklı yemek",
+    "accroche": "yemek daveti _hobinin kendisi_",
+    "colonne": [
+     "insanlar artı bir görev, sosyalleşmenin en kolay hali, sağlıklı bir yemek de güzel bir sürpriz",
+     "arkadaşlarım da artık tabaklarını calyra uygulamasıyla çekiyor, bir oyun oldu"
+    ],
+    "chute": "büyük bir yemek, herkes bir yan yemek getirir"
+   },
+   "lv": {
+    "nom": "veselīgi gatavot draugiem",
+    "accroche": "vakariņas _ir hobijs_",
+    "colonne": [
+     "cilvēki plus uzdevums ir vieglākā socializēšanās, un veselīgs ēdiens ir patīkams pārsteigums",
+     "draugi tagad arī fotografē šķīvjus ar lietotni calyra, tā ir spēle"
+    ],
+    "chute": "viens liels ēdiens, katrs atnes piedevu"
+   },
+   "cs": {
+    "nom": "vařit zdravě pro přátele",
+    "accroche": "večeře s přáteli _je koníček_",
+    "colonne": [
+     "lidi plus úkol je nejsnazší způsob, jak se stýkat, a zdravé jídlo je milé překvapení",
+     "přátelé si teď taky fotí talíře v aplikaci calyra, je to hra"
+    ],
+    "chute": "jedno velké jídlo, každý přinese přílohu"
    }
   },
   {

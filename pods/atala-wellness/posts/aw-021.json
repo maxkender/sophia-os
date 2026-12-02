@@ -28,16 +28,16 @@
   "titre": "save a prayer",
   "url": "https://www.tiktok.com/music/save-a-prayer-7676605388539693838"
  },
- "notes": "Full test (boîte vide ; rythme 1, jauge à 0 full test mais boîte vide et aucun post neuf chez elle : ROUTINE §5.2, « ni l'un ni l'autre : des full tests »). Pas d'angle de placement pour le label (node ../angle.mjs, 01/12). Famille « quelques habitudes wellness simples peuvent changer ta vie » / « N habitudes wellness » de @healthy_with_emma6, sujet : la légèreté du quotidien. 7 slides, Atala en 5e, texte selon placement_atala (un seul argument : ton niveau, même de zéro ; « a running coach app like Atala » ; sans « AI »). Aucun chiffre ni étude : des habitudes, sans promesse. Photos : banque de l'OS (sans célébrité, de dos ou de profil) ; Atala : 4fd7afcb (allée bordée d'arbres, de dos, ensemble jaune).",
+ "notes": "Full test (boîte vide ; rythme 1, jauge à 0 full test mais boîte vide et aucun post neuf chez elle : ROUTINE §5.2, « ni l'un ni l'autre : des full tests »). Pas d'angle de placement pour le label (node ../angle.mjs, 01/12). Famille « quelques habitudes wellness simples peuvent changer ta vie » / « N habitudes wellness » de @healthy_with_emma6, sujet : la légèreté du quotidien. 7 slides, Atala en 5e, texte selon placement_atala (un seul argument : ton niveau, même de zéro ; « a running coach app like Atala » ; sans « AI »). Aucun chiffre ni étude : des habitudes, sans promesse. Photos : banque de l'OS (sans célébrité, de dos ou de profil) ; Atala : 4fd7afcb (allée bordée d'arbres, de dos, ensemble jaune). 01/12 : Atala en pause (29/11), le podz sert Calyra (ordre d'Adrien, pods/CALYRA.md) : la slide d'appli devient la slide Calyra (variante V7, photo de repas repas-21.jpg, la vraie carte calories et macros de l'appli posée dessus).",
  "banque": {
   "images/banque/lg-couv-a.jpg": "b29f4af3-8875-491e-8b4b-d33d29c28f0f",
   "images/banque/lg-couv-b.jpg": "17d63c3a-013c-4261-8bc6-166fba0eeed9",
   "images/banque/lg-soleil.jpg": "316b2074-0dd5-419e-89a6-fd3444e626b5",
   "images/banque/lg-fenetre.jpg": "5b53e327-93cf-46e1-83c4-5cc9601edd00",
   "images/banque/lg-manteau.jpg": "7e5fdadd-6019-4b6c-ac6b-9e4c5e67a6b2",
-  "images/banque/lg-course.jpg": "4fd7afcb-dbba-4bb1-bde2-1f01853c3a22",
   "images/banque/lg-album.jpg": "ec7d4421-529e-400c-be43-9fbe37754437",
-  "images/banque/lg-the.jpg": "0ead4f75-a655-4ff3-8251-415782852e55"
+  "images/banque/lg-the.jpg": "0ead4f75-a655-4ff3-8251-415782852e55",
+  "images/banque/repas-21.jpg": "0ad8cf7b-a220-45d6-80cf-b80ddf886f4c"
  },
  "slides": [
   {
@@ -277,84 +277,126 @@
    }
   },
   {
-   "type": "atala",
-   "photo": "images/banque/lg-course.jpg",
+   "type": "calyra",
+   "photo": "images/banque/repas-21.jpg",
    "en": {
-    "titre": "run, _even if you've never run_",
-    "intro": "running is what makes my week _feel lighter_",
+    "titre": "_smarter snacks_",
+    "intro": "the 4pm snack is where _half my day_ went",
     "paragraphes": [
-     "i always thought i wasn't _a running girl_, so i never even tried",
-     "my tip: a running coach app like Atala starts you _at your level_, even from zero"
+     "fruit, yogurt, nuts: snacks that _actually fill you up_",
+     "my tip: i snap my snack with the Calyra app and see _its calories_ in seconds"
     ],
-    "appli": "Atala : AI Running Coach",
-    "sous": "Reach your running goals",
-    "legende": "the app:"
+    "appli": "Calyra",
+    "sous": "Calorie tracker by photo",
+    "legende": "the app:",
+    "carte": {
+     "calories": "Calories",
+     "proteines": "Protein",
+     "lipides": "Fat",
+     "glucides": "Carbs"
+    }
    },
    "fr": {
-    "titre": "cours, _même si t'as jamais couru_",
-    "intro": "courir, c'est ce qui _allège ma semaine_",
+    "titre": "_snacks malins_",
+    "intro": "mon goûter de 16h valait _la moitié du jour_",
     "paragraphes": [
-     "je me croyais pas _du genre à courir_, alors j'ai jamais essayé",
-     "mon tip : une appli de coaching running comme Atala part _de ton niveau_, même de zéro"
+     "fruit, yaourt, noix : des snacks qui _calent vraiment_",
+     "mon tip : je photographie mon snack avec l'appli Calyra et je vois _ses calories_ direct"
     ],
-    "appli": "Atala : AI Running Coach",
-    "sous": "Reach your running goals",
-    "legende": "l'appli :"
+    "appli": "Calyra",
+    "sous": "Calorie tracker by photo",
+    "legende": "l'appli :",
+    "carte": {
+     "calories": "Calories",
+     "proteines": "Protéines",
+     "lipides": "Lipides",
+     "glucides": "Glucides"
+    }
    },
    "de": {
-    "titre": "lauf, _auch als totale anfängerin_",
-    "intro": "laufen macht meine woche _leichter_",
+    "titre": "_klügere snacks_",
+    "intro": "im 16-uhr-snack steckte _mein halber tag_",
     "paragraphes": [
-     "ich dachte immer, ich bin _kein lauf-girl_, also hab ich's nie versucht",
-     "mein tipp: eine lauf-coach-app wie Atala holt dich _bei deinem level_ ab, sogar bei null"
+     "obst, joghurt, nüsse: snacks, die _wirklich satt machen_",
+     "mein tipp: ich knipse meinen snack mit der Calyra-App und sehe sofort _seine kalorien_"
     ],
-    "appli": "Atala : AI Running Coach",
-    "sous": "Reach your running goals",
-    "legende": "die app:"
+    "appli": "Calyra",
+    "sous": "Calorie tracker by photo",
+    "legende": "die app:",
+    "carte": {
+     "calories": "Kalorien",
+     "proteines": "Protein",
+     "lipides": "Fett",
+     "glucides": "Kohlenhydrate"
+    }
    },
    "it": {
-    "titre": "corri, _anche se non hai mai corso_",
-    "intro": "correre mi rende la settimana _più leggera_",
+    "titre": "_snack più furbi_",
+    "intro": "alle 16 lo snack si prendeva _mezza giornata_",
     "paragraphes": [
-     "pensavo di non essere _una da corsa_, quindi non ci ho mai provato",
-     "il mio consiglio: un'app coach per la corsa come Atala parte _dal tuo livello_, pure da zero"
+     "frutta, yogurt, frutta secca: snack che _saziano davvero_",
+     "il mio consiglio: scatto lo snack con l'app Calyra e vedo _le calorie_ in un attimo"
     ],
-    "appli": "Atala : AI Running Coach",
-    "sous": "Reach your running goals",
-    "legende": "l'app:"
+    "appli": "Calyra",
+    "sous": "Calorie tracker by photo",
+    "legende": "l'app:",
+    "carte": {
+     "calories": "Calorie",
+     "proteines": "Proteine",
+     "lipides": "Grassi",
+     "glucides": "Carboidrati"
+    }
    },
    "hu": {
-    "titre": "fuss, _ha sosem futottál is_",
-    "intro": "a futás teszi _könnyebbé a hetem_",
+    "titre": "_okosabb nasik_",
+    "intro": "a délutáni nasi vitte el _a napom felét_",
     "paragraphes": [
-     "mindig azt hittem, nem vagyok _futós lány_, így meg se próbáltam",
-     "a tippem: egy futóedző app, mint az Atala, _a szintedről_ indít, akár nulláról is"
+     "gyümölcs, joghurt, dió: nasik, amik _tényleg eltelítenek_",
+     "a tippem: lefotózom a nasim a Calyra alkalmazással, és rögtön látom _a kalóriáit_"
     ],
-    "appli": "Atala : AI Running Coach",
-    "sous": "Reach your running goals",
-    "legende": "az app:"
+    "appli": "Calyra",
+    "sous": "Calorie tracker by photo",
+    "legende": "az app:",
+    "carte": {
+     "calories": "Kalória",
+     "proteines": "Fehérje",
+     "lipides": "Zsír",
+     "glucides": "Szénhidrát"
+    }
    },
    "ro": {
-    "titre": "aleargă, _chiar dacă n-ai alergat_",
-    "intro": "alergatul îmi face săptămâna _mai ușoară_",
+    "titre": "_gustări smart_",
+    "intro": "gustarea de la 4 îmi mânca _jumătate din zi_",
     "paragraphes": [
-     "credeam că nu sunt _genul care aleargă_, așa că n-am încercat",
-     "sfatul meu: o aplicație de running coach ca Atala pornește _de la nivelul tău_, și de la zero"
+     "fructe, iaurt, nuci: gustări care _chiar te satură_",
+     "sfatul meu: pozez gustarea cu aplicația Calyra și văd _caloriile_ în câteva secunde"
     ],
-    "appli": "Atala : AI Running Coach",
-    "sous": "Reach your running goals",
-    "legende": "aplicația:"
+    "appli": "Calyra",
+    "sous": "Calorie tracker by photo",
+    "legende": "aplicația:",
+    "carte": {
+     "calories": "Calorii",
+     "proteines": "Proteine",
+     "lipides": "Grăsimi",
+     "glucides": "Carbohidrați"
+    }
    },
    "el": {
-    "titre": "τρέξε, _κι ας μην έτρεξες ποτέ_",
-    "intro": "το τρέξιμο κάνει τη βδομάδα μου _πιο ελαφριά_",
+    "titre": "_πιο έξυπνα σνακ_",
+    "intro": "στο σνακ των 4 πήγαινε _η μισή μου μέρα_",
     "paragraphes": [
-     "πάντα πίστευα ότι δεν είμαι _τύπος για τρέξιμο_, οπότε ούτε δοκίμασα",
-     "το tip μου: μια εφαρμογή προπονητή όπως η Atala ξεκινά _από το επίπεδό σου_, κι από το μηδέν"
+     "φρούτα, γιαούρτι, καρποί: σνακ που _χορταίνουν αληθινά_",
+     "το tip μου: φωτό στο σνακ με την εφαρμογή Calyra και βλέπω _τις θερμίδες του_ αμέσως"
     ],
-    "appli": "Atala : AI Running Coach",
-    "sous": "Reach your running goals",
-    "legende": "η εφαρμογή:"
+    "appli": "Calyra",
+    "sous": "Calorie tracker by photo",
+    "legende": "η εφαρμογή:",
+    "carte": {
+     "calories": "Θερμίδες",
+     "proteines": "Πρωτεΐνες",
+     "lipides": "Λιπαρά",
+     "glucides": "Υδατάνθρακες"
+    }
    }
   },
   {
@@ -491,5 +533,6 @@
     "chute": "μικρή παύση, _πιο ελαφρύ βράδυ_"
    }
   }
- ]
+ ],
+ "calyra": "V7"
 }

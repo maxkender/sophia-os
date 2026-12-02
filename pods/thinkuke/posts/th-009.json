@@ -1,0 +1,532 @@
+{
+ "id": "th-009",
+ "type_bleo": "full_test",
+ "source": {
+  "url": "https://www.tiktok.com/@thinkuke/photo/7698401560526589197",
+  "vues": 292700,
+  "publie_le": "2026-10-19",
+  "accroche": "7 niche habits of superintelligent people (variante : 6 niche habits of people who learn fast)"
+ },
+ "titre": {
+  "en": "6 niche habits of people who learn fast",
+  "sr": "6 neobičnih navika ljudi koji brzo uče",
+  "hu": "a gyorsan tanuló emberek 6 különös szokása",
+  "it": "6 abitudini di nicchia di chi impara in fretta",
+  "ro": "6 obiceiuri de nișă ale celor care învață repede",
+  "de": "6 ungewöhnliche Gewohnheiten von schnellen Lernern",
+  "tr": "hızlı öğrenen insanların 6 niş alışkanlığı",
+  "lv": "6 nišas ieradumi cilvēkiem, kas mācās ātri",
+  "pt-BR": "6 hábitos de nicho de quem aprende rápido",
+  "sk": "6 netypických zvykov ľudí, ktorí sa učia rýchlo",
+  "cs": "6 netypických zvyků lidí, kteří se učí rychle",
+  "hr": "6 neobičnih navika ljudi koji brzo uče",
+  "lt": "6 neįprasti greitai besimokančių žmonių įpročiai",
+  "pl": "6 niszowych nawyków ludzi, którzy szybko się uczą"
+ },
+ "legendes": {
+  "en": "#learning #studytips #brainreset #habits #selfimprovement",
+  "sr": "#licnirazvoj #navike #samorazvoj #ucenje #hobi",
+  "hu": "#önfejlesztés #szokások #személyiségfejlesztés #tanulás #hobbi",
+  "it": "#crescitapersonale #abitudini #miglioramentopersonale #imparare #hobby",
+  "ro": "#dezvoltarepersonala #obiceiuri #autodezvoltare #invatare #hobby",
+  "de": "#persönlichkeitsentwicklung #gewohnheiten #selbstverbesserung #lernen #hobbies",
+  "tr": "#kişiselgelişim #alışkanlıklar #kendinigeliştir #öğrenme #hobi",
+  "lv": "#pašattīstība #ieradumi #personībasizaugsme #mācīšanās #hobiji",
+  "pt-BR": "#desenvolvimentopessoal #habitos #autoconhecimento #aprendizado #hobbies",
+  "sk": "#osobnyrozvoj #zvyky #sebazdokonalovanie #ucenie #hobby",
+  "cs": "#osobnirozvoj #zvyky #seberozvoj #uceni #konicky",
+  "hr": "#osobnirazvoj #navike #samorazvoj #ucenje #hobi",
+  "lt": "#asmeninistobulejimas #iprociai #saviugda #mokymasis #hobis",
+  "pl": "#rozwojosobisty #nawyki #samorozwoj #nauka #hobby"
+ },
+ "musique": {
+  "titre": "original sound",
+  "url": "https://www.tiktok.com/music/original-sound-7338361942392048385"
+ },
+ "notes": "Full test (boîte vide, 1/12) dans sa famille prouvée « N niche habits of … », variante « people who learn fast » (AGENT.md) ; habitudes à nous. Sources : blocs de 25 minutes et pause de 5 minutes, la technique Pomodoro de Francesco Cirillo (fin des années 1980) ; ne travailler que la partie difficile : la pratique délibérée, Ericsson, Krampe et Tesch-Römer, Psychological Review, 1993. Artura en dernière habitude (« art like a language »). 14 langues traduites à la main (1/12).",
+ "oeuvres": {
+  "images/oeuvres/lisiere-fontainebleau.jpg": {
+   "musee": "The Met",
+   "id": "437514",
+   "titre": "The Edge of the Woods at Monts-Girard, Fontainebleau Forest",
+   "artiste": "Théodore Rousseau",
+   "date": "1852–54",
+   "url": "https://www.metmuseum.org/art/collection/search/437514"
+  },
+  "images/oeuvres/vue-de-tolede.jpg": {
+   "musee": "The Met",
+   "id": "436575",
+   "titre": "View of Toledo",
+   "artiste": "El Greco (Domenikos Theotokopoulos)",
+   "date": "ca. 1599–1600",
+   "url": "https://www.metmuseum.org/art/collection/search/436575"
+  },
+  "images/oeuvres/madame-roulin.jpg": {
+   "musee": "The Met",
+   "id": "459123",
+   "titre": "Madame Roulin and Her Baby",
+   "artiste": "Vincent van Gogh",
+   "date": "1888",
+   "url": "https://www.metmuseum.org/art/collection/search/459123"
+  },
+  "images/oeuvres/pommes-primeveres.jpg": {
+   "musee": "The Met",
+   "id": "435882",
+   "titre": "Still Life with Apples and a Pot of Primroses",
+   "artiste": "Paul Cézanne",
+   "date": "ca. 1890",
+   "url": "https://www.metmuseum.org/art/collection/search/435882"
+  },
+  "images/oeuvres/chanteur-espagnol.jpg": {
+   "musee": "The Met",
+   "id": "436944",
+   "titre": "The Spanish Singer",
+   "artiste": "Edouard Manet",
+   "date": "1860",
+   "url": "https://www.metmuseum.org/art/collection/search/436944"
+  },
+  "images/oeuvres/meules-eragny.jpg": {
+   "musee": "The Met",
+   "id": "438738",
+   "titre": "Haystacks, Morning, Eragny",
+   "artiste": "Camille Pissarro",
+   "date": "1899",
+   "url": "https://www.metmuseum.org/art/collection/search/438738"
+  },
+  "images/oeuvres/le-passeur.jpg": {
+   "musee": "The Met",
+   "id": "435969",
+   "titre": "The Ferryman",
+   "artiste": "Camille Corot",
+   "date": "ca. 1865",
+   "url": "https://www.metmuseum.org/art/collection/search/435969"
+  }
+ },
+ "slides": [
+  {
+   "type": "couverture",
+   "image": "images/oeuvres/lisiere-fontainebleau.jpg",
+   "en": {
+    "titre": "6 niche habits of\npeople who learn fast",
+    "legende": "(steal them)"
+   },
+   "sr": {
+    "titre": "6 neobičnih navika\nljudi koji brzo uče",
+    "legende": "(ukradi ih)"
+   },
+   "hu": {
+    "titre": "a gyorsan tanuló emberek\n6 különös szokása",
+    "legende": "(lopd el őket)"
+   },
+   "it": {
+    "titre": "6 abitudini di nicchia\ndi chi impara in fretta",
+    "legende": "(rubale)"
+   },
+   "ro": {
+    "titre": "6 obiceiuri de nișă\nale celor care învață repede",
+    "legende": "(fură-le)"
+   },
+   "de": {
+    "titre": "6 ungewöhnliche Gewohnheiten\nvon schnellen Lernern",
+    "legende": "(klau sie)"
+   },
+   "tr": {
+    "titre": "hızlı öğrenen insanların\n6 niş alışkanlığı",
+    "legende": "(çal bunları)"
+   },
+   "lv": {
+    "titre": "6 nišas ieradumi\ncilvēkiem, kas mācās ātri",
+    "legende": "(nozodz tos)"
+   },
+   "pt-BR": {
+    "titre": "6 hábitos de nicho\nde quem aprende rápido",
+    "legende": "(roube)"
+   },
+   "sk": {
+    "titre": "6 netypických zvykov\nľudí, ktorí sa učia rýchlo",
+    "legende": "(ukradni ich)"
+   },
+   "cs": {
+    "titre": "6 netypických zvyků\nlidí, kteří se učí rychle",
+    "legende": "(ukradni je)"
+   },
+   "hr": {
+    "titre": "6 neobičnih navika\nljudi koji brzo uče",
+    "legende": "(ukradi ih)"
+   },
+   "lt": {
+    "titre": "6 neįprasti greitai\nbesimokančių žmonių įpročiai",
+    "legende": "(pasivok)"
+   },
+   "pl": {
+    "titre": "6 niszowych nawyków\nludzi, którzy szybko się uczą",
+    "legende": "(ukradnij je)"
+   }
+  },
+  {
+   "type": "habitude",
+   "image": "images/oeuvres/vue-de-tolede.jpg",
+   "mise": "large",
+   "en": {
+    "titre": "the map first",
+    "texte": "before reading a book, they read the table of contents, the headings and the conclusion. with the map in mind, every page has somewhere to go."
+   },
+   "sr": {
+    "titre": "prvo mapa",
+    "texte": "pre nego što pročitaju knjigu, pročitaju sadržaj, naslove i zaključak. sa mapom u glavi, svaka strana ima gde da se smesti."
+   },
+   "hu": {
+    "titre": "először a térkép",
+    "texte": "mielőtt elolvasnának egy könyvet, elolvassák a tartalomjegyzéket, a címeket és a befejezést. a térképpel a fejükben minden oldalnak megvan a helye."
+   },
+   "it": {
+    "titre": "prima la mappa",
+    "texte": "prima di leggere un libro, leggono l'indice, i titoli e la conclusione. con la mappa in testa, ogni pagina sa dove andare."
+   },
+   "ro": {
+    "titre": "întâi harta",
+    "texte": "înainte să citească o carte, citesc cuprinsul, titlurile și concluzia. cu harta în minte, fiecare pagină are unde să ajungă."
+   },
+   "de": {
+    "titre": "erst die Landkarte",
+    "texte": "bevor sie ein Buch lesen, lesen sie das Inhaltsverzeichnis, die Überschriften und den Schluss. mit der Landkarte im Kopf weiß jede Seite, wohin sie gehört."
+   },
+   "tr": {
+    "titre": "önce harita",
+    "texte": "bir kitabı okumadan önce içindekileri, başlıkları ve sonucu okurlar. kafalarında harita olunca her sayfanın gideceği bir yer olur."
+   },
+   "lv": {
+    "titre": "vispirms karte",
+    "texte": "pirms lasīt grāmatu, viņi izlasa saturu, virsrakstus un nobeigumu. ar karti galvā katrai lappusei ir sava vieta."
+   },
+   "pt-BR": {
+    "titre": "o mapa primeiro",
+    "texte": "antes de ler um livro, eles leem o sumário, os títulos e a conclusão. com o mapa na cabeça, cada página tem para onde ir."
+   },
+   "sk": {
+    "titre": "najprv mapa",
+    "texte": "skôr než si prečítajú knihu, prečítajú si obsah, nadpisy a záver. s mapou v hlave má každá strana svoje miesto."
+   },
+   "cs": {
+    "titre": "nejdřív mapa",
+    "texte": "než si přečtou knihu, přečtou si obsah, nadpisy a závěr. s mapou v hlavě má každá stránka své místo."
+   },
+   "hr": {
+    "titre": "prvo karta",
+    "texte": "prije nego što pročitaju knjigu, pročitaju sadržaj, naslove i zaključak. s kartom u glavi svaka stranica ima gdje sjesti."
+   },
+   "lt": {
+    "titre": "pirmiausia žemėlapis",
+    "texte": "prieš skaitydami knygą, jie perskaito turinį, antraštes ir išvadas. su žemėlapiu galvoje kiekvienas puslapis turi kur atsigulti."
+   },
+   "pl": {
+    "titre": "najpierw mapa",
+    "texte": "zanim przeczytają książkę, czytają spis treści, nagłówki i zakończenie. z mapą w głowie każda strona wie, gdzie trafić."
+   }
+  },
+  {
+   "type": "habitude",
+   "image": "images/oeuvres/madame-roulin.jpg",
+   "mise": "colonne",
+   "en": {
+    "titre": "beginner mistakes first",
+    "texte": "before starting something new, they look up the most common beginner mistakes. it's the cheapest shortcut there is: other people already paid for those lessons."
+   },
+   "sr": {
+    "titre": "prvo greške početnika",
+    "texte": "pre nego što počnu nešto novo, potraže najčešće greške početnika. to je najjeftinija prečica: drugi su te lekcije već platili."
+   },
+   "hu": {
+    "titre": "először a kezdők hibái",
+    "texte": "mielőtt belevágnának valami újba, utánanéznek a leggyakoribb kezdő hibáknak. ez a legolcsóbb rövidítés: ezekért a leckékért már mások fizettek."
+   },
+   "it": {
+    "titre": "prima gli errori da principiante",
+    "texte": "prima di iniziare qualcosa di nuovo, cercano gli errori più comuni dei principianti. è la scorciatoia più economica: quelle lezioni le hanno già pagate altri."
+   },
+   "ro": {
+    "titre": "întâi greșelile de începător",
+    "texte": "înainte să înceapă ceva nou, caută cele mai comune greșeli de începător. e cea mai ieftină scurtătură: alții au plătit deja pentru lecțiile astea."
+   },
+   "de": {
+    "titre": "erst die Anfängerfehler",
+    "texte": "bevor sie etwas Neues anfangen, schauen sie nach den häufigsten Anfängerfehlern. die billigste Abkürzung überhaupt: für diese Lektionen haben andere schon bezahlt."
+   },
+   "tr": {
+    "titre": "önce acemi yanlışları",
+    "texte": "yeni bir şeye başlamadan önce en yaygın acemi yanlışlarına bakarlar. en ucuz kestirme budur: bu derslerin bedelini başkaları zaten ödedi."
+   },
+   "lv": {
+    "titre": "vispirms iesācēju kļūdas",
+    "texte": "pirms sākt kaut ko jaunu, viņi noskaidro biežākās iesācēju kļūdas. tas ir lētākais īsceļš: par šīm mācībām citi jau ir samaksājuši."
+   },
+   "pt-BR": {
+    "titre": "primeiro os erros de iniciante",
+    "texte": "antes de começar algo novo, eles pesquisam os erros mais comuns de iniciante. é o atalho mais barato que existe: outras pessoas já pagaram por essas lições."
+   },
+   "sk": {
+    "titre": "najprv chyby začiatočníkov",
+    "texte": "skôr než začnú niečo nové, vyhľadajú si najčastejšie chyby začiatočníkov. je to najlacnejšia skratka: za tieto lekcie už zaplatili iní."
+   },
+   "cs": {
+    "titre": "nejdřív chyby začátečníků",
+    "texte": "než začnou něco nového, vyhledají si nejčastější chyby začátečníků. je to nejlevnější zkratka: za tyhle lekce už zaplatili jiní."
+   },
+   "hr": {
+    "titre": "prvo greške početnika",
+    "texte": "prije nego što počnu nešto novo, potraže najčešće greške početnika. to je najjeftiniji prečac: drugi su te lekcije već platili."
+   },
+   "lt": {
+    "titre": "pirmiausia pradedančiųjų klaidos",
+    "texte": "prieš pradėdami ką nors nauja, jie pasidomi dažniausiomis pradedančiųjų klaidomis. tai pigiausias trumpesnis kelias: už šias pamokas jau sumokėjo kiti."
+   },
+   "pl": {
+    "titre": "najpierw błędy początkujących",
+    "texte": "zanim zaczną coś nowego, sprawdzają najczęstsze błędy początkujących. to najtańszy skrót: za te lekcje zapłacili już inni."
+   }
+  },
+  {
+   "type": "habitude",
+   "image": "images/oeuvres/pommes-primeveres.jpg",
+   "mise": "large",
+   "en": {
+    "titre": "a tiny project",
+    "texte": "they don't sign up for a course and hope. they pick a tiny project, a song, a sketch, a short program, and learn exactly what it needs."
+   },
+   "sr": {
+    "titre": "mali projekat",
+    "texte": "ne upisuju kurs i ne nadaju se. izaberu mali projekat, pesmu, skicu, kratak program, i nauče tačno ono što mu treba."
+   },
+   "hu": {
+    "titre": "egy apró projekt",
+    "texte": "nem iratkoznak be egy tanfolyamra reménykedve. választanak egy apró projektet, egy dalt, egy vázlatot, egy rövid programot, és pontosan azt tanulják meg, ami ahhoz kell."
+   },
+   "it": {
+    "titre": "un piccolo progetto",
+    "texte": "non si iscrivono a un corso sperando. scelgono un piccolo progetto, una canzone, uno schizzo, un breve programma, e imparano esattamente quello che serve."
+   },
+   "ro": {
+    "titre": "un proiect mic",
+    "texte": "nu se înscriu la un curs sperând că merge. aleg un proiect mic, un cântec, o schiță, un program scurt, și învață exact ce le trebuie pentru el."
+   },
+   "de": {
+    "titre": "ein winziges Projekt",
+    "texte": "sie melden sich nicht für einen Kurs an und hoffen. sie suchen sich ein winziges Projekt, ein Lied, eine Skizze, ein kleines Programm, und lernen genau das, was es braucht."
+   },
+   "tr": {
+    "titre": "minicik bir proje",
+    "texte": "bir kursa yazılıp umut etmezler. minicik bir proje seçerler, bir şarkı, bir eskiz, kısa bir program, ve tam olarak onun gerektirdiğini öğrenirler."
+   },
+   "lv": {
+    "titre": "mazs projekts",
+    "texte": "viņi nepiesakās kursam ar cerību. viņi izvēlas mazu projektu, dziesmu, skici, īsu programmu, un iemācās tieši to, kas tam vajadzīgs."
+   },
+   "pt-BR": {
+    "titre": "um projeto minúsculo",
+    "texte": "eles não se inscrevem num curso torcendo. escolhem um projeto minúsculo, uma música, um desenho, um programa curto, e aprendem exatamente o que ele pede."
+   },
+   "sk": {
+    "titre": "malinký projekt",
+    "texte": "neprihlásia sa na kurz s nádejou. vyberú si malinký projekt, pesničku, skicu, krátky program, a naučia sa presne to, čo potrebuje."
+   },
+   "cs": {
+    "titre": "malinký projekt",
+    "texte": "nepřihlásí se na kurz s nadějí. vyberou si malinký projekt, písničku, skicu, krátký program, a naučí se přesně to, co potřebuje."
+   },
+   "hr": {
+    "titre": "mali projekt",
+    "texte": "ne upisuju tečaj i ne nadaju se. izaberu mali projekt, pjesmu, skicu, kratki program, i nauče točno ono što mu treba."
+   },
+   "lt": {
+    "titre": "mažytis projektas",
+    "texte": "jie neužsirašo į kursą su viltimi. jie išsirenka mažytį projektą, dainą, eskizą, trumpą programą, ir išmoksta būtent to, ko jam reikia."
+   },
+   "pl": {
+    "titre": "malutki projekt",
+    "texte": "nie zapisują się na kurs z nadzieją. wybierają malutki projekt, piosenkę, szkic, krótki program, i uczą się dokładnie tego, czego on wymaga."
+   }
+  },
+  {
+   "type": "habitude",
+   "image": "images/oeuvres/chanteur-espagnol.jpg",
+   "mise": "colonne",
+   "en": {
+    "titre": "only the hard part",
+    "texte": "musicians don't replay the whole piece, they loop the four bars they keep missing. fast learners do the same with everything: they practice only what's hard."
+   },
+   "sr": {
+    "titre": "samo teži deo",
+    "texte": "muzičari ne sviraju celu kompoziciju ispočetka, nego ponavljaju četiri takta koja im ne idu. oni koji brzo uče tako rade sa svime: vežbaju samo ono što je teško."
+   },
+   "hu": {
+    "titre": "csak a nehéz rész",
+    "texte": "a zenészek nem játsszák újra az egész darabot, hanem azt a négy ütemet ismétlik, ami nem megy. a gyorsan tanulók mindennel így tesznek: csak azt gyakorolják, ami nehéz."
+   },
+   "it": {
+    "titre": "solo la parte difficile",
+    "texte": "i musicisti non risuonano tutto il brano, ripetono le quattro battute che continuano a sbagliare. chi impara in fretta fa così con tutto: si esercita solo su ciò che è difficile."
+   },
+   "ro": {
+    "titre": "doar partea grea",
+    "texte": "muzicienii nu reiau toată piesa, ci repetă cele patru măsuri care nu le ies. cei care învață repede fac așa cu orice: exersează doar ce e greu."
+   },
+   "de": {
+    "titre": "nur der schwere Teil",
+    "texte": "Musiker spielen nicht das ganze Stück neu, sie wiederholen die vier Takte, die immer danebengehen. schnelle Lerner machen das mit allem: sie üben nur, was schwer ist."
+   },
+   "tr": {
+    "titre": "sadece zor kısım",
+    "texte": "müzisyenler tüm parçayı baştan çalmaz, hep kaçırdıkları dört ölçüyü tekrar ederler. hızlı öğrenenler her şeyde böyle yapar: sadece zor olanı çalışırlar."
+   },
+   "lv": {
+    "titre": "tikai grūtā daļa",
+    "texte": "mūziķi nespēlē visu skaņdarbu no jauna, viņi atkārto tos četrus taktis, kas neiznāk. tie, kas mācās ātri, tā dara ar visu: viņi trenē tikai to, kas ir grūts."
+   },
+   "pt-BR": {
+    "titre": "só a parte difícil",
+    "texte": "músicos não tocam a peça inteira de novo, eles repetem os quatro compassos que sempre erram. quem aprende rápido faz isso com tudo: treina só o que é difícil."
+   },
+   "sk": {
+    "titre": "len ťažká časť",
+    "texte": "hudobníci nehrajú celú skladbu odznova, opakujú tie štyri takty, ktoré im nejdú. tí, čo sa učia rýchlo, to robia so všetkým: cvičia len to, čo je ťažké."
+   },
+   "cs": {
+    "titre": "jen ta těžká část",
+    "texte": "hudebníci nehrají celou skladbu znovu, opakují ty čtyři takty, které jim nejdou. ti, kdo se učí rychle, to dělají se vším: cvičí jen to, co je těžké."
+   },
+   "hr": {
+    "titre": "samo teži dio",
+    "texte": "glazbenici ne sviraju cijelu skladbu ispočetka, nego ponavljaju četiri takta koja im ne idu. oni koji brzo uče tako rade sa svime: vježbaju samo ono što je teško."
+   },
+   "lt": {
+    "titre": "tik sunkioji dalis",
+    "texte": "muzikantai negroja viso kūrinio iš naujo, jie kartoja tuos keturis taktus, kurie nesiseka. greitai besimokantys taip daro su viskuo: treniruoja tik tai, kas sunku."
+   },
+   "pl": {
+    "titre": "tylko trudna część",
+    "texte": "muzycy nie grają całego utworu od nowa, tylko powtarzają cztery takty, które im nie wychodzą. ci, którzy szybko się uczą, robią tak ze wszystkim: ćwiczą tylko to, co trudne."
+   }
+  },
+  {
+   "type": "habitude",
+   "image": "images/oeuvres/meules-eragny.jpg",
+   "mise": "large",
+   "en": {
+    "titre": "25 minutes, then a break",
+    "texte": "they work in short blocks: 25 minutes of focus, then a five-minute break. the timer makes starting easy, and the breaks keep the next block fresh."
+   },
+   "sr": {
+    "titre": "25 minuta, pa pauza",
+    "texte": "rade u kratkim blokovima: 25 minuta fokusa, pa pet minuta pauze. tajmer olakšava početak, a pauze čuvaju sledeći blok svežim."
+   },
+   "hu": {
+    "titre": "25 perc, aztán szünet",
+    "texte": "rövid blokkokban dolgoznak: 25 perc koncentráció, aztán öt perc szünet. az időzítő megkönnyíti a kezdést, a szünetek pedig frissen tartják a következő blokkot."
+   },
+   "it": {
+    "titre": "25 minuti, poi una pausa",
+    "texte": "lavorano a blocchi brevi: 25 minuti di concentrazione, poi cinque minuti di pausa. il timer rende facile iniziare, e le pause tengono fresco il blocco dopo."
+   },
+   "ro": {
+    "titre": "25 de minute, apoi o pauză",
+    "texte": "lucrează în blocuri scurte: 25 de minute de concentrare, apoi cinci minute de pauză. cronometrul face începutul ușor, iar pauzele păstrează proaspăt următorul bloc."
+   },
+   "de": {
+    "titre": "25 Minuten, dann Pause",
+    "texte": "sie arbeiten in kurzen Blöcken: 25 Minuten Fokus, dann fünf Minuten Pause. der Timer macht den Anfang leicht, und die Pausen halten den nächsten Block frisch."
+   },
+   "tr": {
+    "titre": "25 dakika, sonra mola",
+    "texte": "kısa bloklar halinde çalışırlar: 25 dakika odak, sonra beş dakika mola. zamanlayıcı başlamayı kolaylaştırır, molalar da bir sonraki bloğu taze tutar."
+   },
+   "lv": {
+    "titre": "25 minūtes, tad pauze",
+    "texte": "viņi strādā īsos blokos: 25 minūtes fokusa, tad piecu minūšu pauze. taimeris atvieglo sākšanu, un pauzes uztur nākamo bloku svaigu."
+   },
+   "pt-BR": {
+    "titre": "25 minutos, depois uma pausa",
+    "texte": "eles trabalham em blocos curtos: 25 minutos de foco, depois cinco minutos de pausa. o timer facilita começar, e as pausas deixam o próximo bloco descansado."
+   },
+   "sk": {
+    "titre": "25 minút, potom prestávka",
+    "texte": "pracujú v krátkych blokoch: 25 minút sústredenia, potom päť minút prestávka. časovač uľahčí začiatok a prestávky udržia ďalší blok svieži."
+   },
+   "cs": {
+    "titre": "25 minut, pak pauza",
+    "texte": "pracují v krátkých blocích: 25 minut soustředění, pak pět minut pauza. časovač usnadní začátek a pauzy udrží další blok svěží."
+   },
+   "hr": {
+    "titre": "25 minuta, pa pauza",
+    "texte": "rade u kratkim blokovima: 25 minuta fokusa, pa pet minuta pauze. tajmer olakšava početak, a pauze čuvaju sljedeći blok svježim."
+   },
+   "lt": {
+    "titre": "25 minutės, tada pertrauka",
+    "texte": "jie dirba trumpais blokais: 25 minutės susikaupimo, tada penkių minučių pertrauka. laikmatis palengvina pradžią, o pertraukos išlaiko kitą bloką gaivų."
+   },
+   "pl": {
+    "titre": "25 minut, potem przerwa",
+    "texte": "pracują w krótkich blokach: 25 minut skupienia, potem pięć minut przerwy. minutnik ułatwia start, a przerwy sprawiają, że kolejny blok jest świeży."
+   }
+  },
+  {
+   "type": "artura",
+   "image": "images/oeuvres/le-passeur.jpg",
+   "en": {
+    "titre": "art like a language",
+    "texte": "they learn art like a language: a few words a day. one painting and its story every morning, and one day every museum starts to make sense."
+   },
+   "sr": {
+    "titre": "umetnost kao jezik",
+    "texte": "umetnost uče kao jezik: nekoliko reči dnevno. jedna slika i njena priča svakog jutra, i jednog dana svaki muzej počne da ima smisla."
+   },
+   "hu": {
+    "titre": "a művészet mint egy nyelv",
+    "texte": "úgy tanulják a művészetet, mint egy nyelvet: napi pár szó. minden reggel egy festmény és a története, és egy nap minden múzeum értelmet nyer."
+   },
+   "it": {
+    "titre": "l'arte come una lingua",
+    "texte": "imparano l'arte come una lingua: qualche parola al giorno. un quadro e la sua storia ogni mattina, e un giorno ogni museo inizia ad avere senso."
+   },
+   "ro": {
+    "titre": "arta ca o limbă",
+    "texte": "învață arta ca pe o limbă: câteva cuvinte pe zi. un tablou și povestea lui în fiecare dimineață, iar într-o zi fiecare muzeu începe să aibă sens."
+   },
+   "de": {
+    "titre": "Kunst wie eine Sprache",
+    "texte": "sie lernen Kunst wie eine Sprache: ein paar Wörter am Tag. jeden Morgen ein Gemälde und seine Geschichte, und eines Tages ergibt jedes Museum einen Sinn."
+   },
+   "tr": {
+    "titre": "bir dil gibi sanat",
+    "texte": "sanatı bir dil gibi öğrenirler: günde birkaç kelime. her sabah bir tablo ve hikâyesi, ve bir gün her müze anlam kazanmaya başlar."
+   },
+   "lv": {
+    "titre": "māksla kā valoda",
+    "texte": "mākslu viņi mācās kā valodu: pa dažiem vārdiem dienā. katru rītu viena glezna un tās stāsts, un kādu dienu katrs muzejs sāk šķist saprotams."
+   },
+   "pt-BR": {
+    "titre": "arte como um idioma",
+    "texte": "eles aprendem arte como um idioma: algumas palavras por dia. uma pintura e a sua história toda manhã, e um dia todo museu começa a fazer sentido."
+   },
+   "sk": {
+    "titre": "umenie ako jazyk",
+    "texte": "umenie sa učia ako jazyk: pár slov denne. každé ráno jeden obraz a jeho príbeh a jedného dňa začne dávať zmysel každé múzeum."
+   },
+   "cs": {
+    "titre": "umění jako jazyk",
+    "texte": "umění se učí jako jazyk: pár slov denně. každé ráno jeden obraz a jeho příběh a jednoho dne začne dávat smysl každé muzeum."
+   },
+   "hr": {
+    "titre": "umjetnost kao jezik",
+    "texte": "umjetnost uče kao jezik: nekoliko riječi dnevno. jedna slika i njezina priča svako jutro, i jednog dana svaki muzej počne imati smisla."
+   },
+   "lt": {
+    "titre": "menas kaip kalba",
+    "texte": "meno jie mokosi kaip kalbos: po kelis žodžius per dieną. kiekvieną rytą vienas paveikslas ir jo istorija, ir vieną dieną kiekvienas muziejus ima turėti prasmę."
+   },
+   "pl": {
+    "titre": "sztuka jak język",
+    "texte": "uczą się sztuki jak języka: kilka słów dziennie. co rano jeden obraz i jego historia, aż pewnego dnia każde muzeum zaczyna mieć sens."
+   }
+  }
+ ]
+}

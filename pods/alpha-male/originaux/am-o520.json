@@ -1,0 +1,63 @@
+{
+ "source_id": "am-o520",
+ "type_bleo": "declinaison",
+ "parent_contenu_id": "0a836923-8c81-4253-b6b0-db2e2f2703f2",
+ "titre": "Things that click for men around 30 #men #thirties #life #wisdom #lessons",
+ "musique_titre": "i dont like sand",
+ "musique_url": "https://www.tiktok.com/music/i-dont-like-sand-7504007316666993430",
+ "inspirations": [
+  "0a836923-8c81-4253-b6b0-db2e2f2703f2"
+ ],
+ "notes": "cta C. CTA : A = conseil « use a micro-learning app like the Sophia app », dernier item ; B = 1re personne, dernier item ; C = un item parmi d'autres au milieu, « on the Sophia app ». BLEO, 02/12. Déclinaison G2 de la ligne 4 de la boîte (parent 0a836923 = notre am-o307 ; 3e déclinaison après am-o461 et am-o490). Promesse reformulée. Même format : une vérité par slide. Items neufs, ni de am-o307 ni de am-o461 et am-o490. reference_url de am-o307 (1 à 8) vérifiées en 200. Toute la banque, sans tri de fond (Adrien, 17/11) ; images neuves (aucune déjà livrée par le podz, aucune partagée avec un autre post du jour) ; slide Sophia sans personne.  Angle de placement du label (node ../angle.mjs, 02/12) appliqué à la slide Sophia — habitudes/transformation : apprendre, une des habitudes qui le changent.",
+ "slides": [
+  {
+   "position": 1,
+   "media_id": "90a2ea5b",
+   "texte_overlay": "Things that click for men\naround 30",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7521382066445978885/1.jpg"
+  },
+  {
+   "position": 2,
+   "media_id": "78cd5bf7",
+   "texte_overlay": "Your mornings decide your year.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7521382066445978885/2.jpg"
+  },
+  {
+   "position": 3,
+   "media_id": "13d6f87e",
+   "texte_overlay": "Four real friends is a lot.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7521382066445978885/3.jpg"
+  },
+  {
+   "position": 4,
+   "media_id": "13636acf",
+   "texte_overlay": "Check-ups aren't optional anymore.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7521382066445978885/4.jpg"
+  },
+  {
+   "position": 5,
+   "media_id": "14ed0f18",
+   "texte_overlay": "A budget is freedom, not a cage.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7521382066445978885/5.jpg"
+  },
+  {
+   "position": 6,
+   "media_id": "31c42d03",
+   "texte_overlay": "Reading every day beats\nany shortcut.\n\nIt's the habit that changes you.",
+   "texte_sophia": "Reading every day beats\nany shortcut.\n\nI do it on the Sophia app.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7521382066445978885/6.jpg"
+  },
+  {
+   "position": 7,
+   "media_id": "62af67d8",
+   "texte_overlay": "Your parents call less. Call them.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7521382066445978885/7.jpg"
+  },
+  {
+   "position": 8,
+   "media_id": "2741258e",
+   "texte_overlay": "It's still early. Act like it.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7521382066445978885/8.jpg"
+  }
+ ]
+}

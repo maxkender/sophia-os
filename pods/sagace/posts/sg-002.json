@@ -24,7 +24,8 @@
   "sk": "10 zručností na 10/10, ktoré sa naučíš namiesto scrollovania",
   "hr": "10 vještina 10/10 koje vrijedi naučiti umjesto skrolanja",
   "sv": "10 färdigheter 10/10 att lära sig i stället för att scrolla",
-  "lv": "10 prasmes 10/10, ko apgūt ritināšanas vietā"
+  "lv": "10 prasmes 10/10, ko apgūt ritināšanas vietā",
+  "fi": "10/10-taidot opittavaksi selaamisen sijaan"
  },
  "legendes": {
   "fr": "10 compétences 10/10 à apprendre au lieu de scroller #apprendresurtiktok #learnontiktok #developpementpersonnel",
@@ -44,13 +45,14 @@
   "sk": "10 zručností na 10/10, ktoré sa naučíš namiesto scrollovania #učímesanatiktoku #osobnýrozvoj #zručnosti",
   "hr": "10 vještina 10/10 koje vrijedi naučiti umjesto skrolanja #učinatiktoku #osobnirazvoj #vještine",
   "sv": "10 färdigheter 10/10 att lära sig i stället för att scrolla #lärdigpåtiktok #självutveckling #färdigheter",
-  "lv": "10 prasmes 10/10, ko apgūt ritināšanas vietā #mācītiestiktokā #pašattīstība #prasmes"
+  "lv": "10 prasmes 10/10, ko apgūt ritināšanas vietā #mācītiestiktokā #pašattīstība #prasmes",
+  "fi": "10/10-taidot opittavaksi selaamisen sijaan #opitiktokissa #itsensäkehittäminen #taidot"
  },
  "musique": {
   "titre": "original sound - m - m",
   "url": "https://www.tiktok.com/music/original-sound-m-7638549822647159565"
  },
- "notes": "Son post à 352 k (25/08), refait en 5 langues (fr, en, de, it, pt-BR). Couverture actuelle (la sienne était l'ancienne) avec ses 4 lignes, les deux en couleur passées en brun. Ses 5 compétences dans son ordre ; fautes corrigées (« 10 compétences », « À REPÉRER », « LES CONSTELLATIONS », « INDISPENSABLES », « À DÉCOUPER »). Vidéos : une vraie vidéo native par langue, aucune des siennes (Whoogy's, Eric Flag, Passion Astronomie, SimonSW, RESAUV). Couleur des nœuds passée du vert (déjà pris par les légumes) au brun corde. Sophia en étape 4 sur 7 (cta B : « SE CULTIVER / EN 5 MIN »), sa slide « ABONNE-TOI » retirée.",
+ "notes": "Son post à 352 k (25/08), refait en 5 langues (fr, en, de, it, pt-BR). Couverture actuelle (la sienne était l'ancienne) avec ses 4 lignes, les deux en couleur passées en brun. Ses 5 compétences dans son ordre ; fautes corrigées (« 10 compétences », « À REPÉRER », « LES CONSTELLATIONS », « INDISPENSABLES », « À DÉCOUPER »). Vidéos : une vraie vidéo native par langue, aucune des siennes (Whoogy's, Eric Flag, Passion Astronomie, SimonSW, RESAUV). Couleur des nœuds passée du vert (déjà pris par les légumes) au brun corde. Sophia en étape 4 sur 7 (cta B : « SE CULTIVER / EN 5 MIN »), sa slide « ABONNE-TOI » retirée. fi (02/12) : « les 15 nœuds » devient « les nœuds essentiels » (RetkiJätkä, nœuds de bâche).",
  "slides": [
   {
    "type": "couverture",
@@ -447,6 +449,28 @@
       "t": "VIETĀ",
       "cap": 188,
       "couleur": "brun"
+     }
+    ]
+   },
+   "fi": {
+    "lignes": [
+     {
+      "t": "TAIDOT",
+      "cap": 138
+     },
+     {
+      "t": "OPITTAVAKSI",
+      "couleur": "brun",
+      "cap": 150
+     },
+     {
+      "t": "SELAAMISEN",
+      "cap": 149
+     },
+     {
+      "t": "SIJAAN",
+      "couleur": "brun",
+      "cap": 188
      }
     ]
    }
@@ -938,6 +962,30 @@
     },
     "sous": [
      "1-2 stundas, lai iemācītos"
+    ]
+   },
+   "fi": {
+    "titre": [
+     "OPI",
+     [
+      {
+       "t": "PILKKOMAAN",
+       "couleur": "#406f27"
+      }
+     ],
+     "VIHANNEKSIA"
+    ],
+    "video": {
+     "id": "jnB2duVjzB4",
+     "titre": "Kari Aihinen - Leikkaus sipuli",
+     "chaine": "Flora Suomi",
+     "vues": "31 t. katselukertaa",
+     "date": "15 vuotta sitten",
+     "duree": "1:11",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_kA6hycFMDfySXkL3DCwokk5m9cveu8SgZARc7heFKobQ=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1-2 tuntia opetteluun"
     ]
    }
   },
@@ -1519,6 +1567,35 @@
     "sous": [
      "30 min, lai iemācītos"
     ]
+   },
+   "fi": {
+    "titre": [
+     [
+      {
+       "t": "OPI",
+       "couleur": "#66696f"
+      }
+     ],
+     "PITÄMÄÄN",
+     [
+      {
+       "t": "HYVÄ RYHTI",
+       "couleur": "#66696f"
+      }
+     ]
+    ],
+    "video": {
+     "id": "bVcGwnSvibg",
+     "titre": "KORJAA SUN RYHTI 5 MINUUTISSA I PARHAAT LIIKKEET I PT Paahtio",
+     "chaine": "PT Paahtio",
+     "vues": "23 t. katselukertaa",
+     "date": "2 vuotta sitten",
+     "duree": "8:29",
+     "avatar": "https://yt3.ggpht.com/r4MLv15wsDEbXnmZWzxN2-pLX9RMVfNR_ElTQbbETsgKMlpv6qomMiiHd4mY9CaKtH9MEj9wsmA=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min opetteluun"
+    ]
    }
   },
   {
@@ -1900,6 +1977,27 @@
     },
     "sous": [
      "5 min dienā"
+    ]
+   },
+   "fi": {
+    "titre": [
+     "VIISASTU",
+     [
+      {
+       "t": "5 MINUUTISSA",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "opi jotain uutta",
+      "joka päivä."
+     ]
+    },
+    "sous": [
+     "5 min päivässä"
     ]
    }
   },
@@ -2390,6 +2488,30 @@
     },
     "sous": [
      "1-2 stundas, lai iemācītos"
+    ]
+   },
+   "fi": {
+    "titre": [
+     "OPI",
+     [
+      {
+       "t": "TUNNISTAMAAN",
+       "couleur": "#b131c4"
+      }
+     ],
+     "TÄHTIKUVIOT"
+    ],
+    "video": {
+     "id": "Iw0JWVirCLY",
+     "titre": "TÄHTIIN VEDETYT VIIVAT",
+     "chaine": "Katse Kaikkeuteen",
+     "vues": "9,5 t. katselukertaa",
+     "date": "5 vuotta sitten",
+     "duree": "7:43",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_ng0dP5tqy1mC0F2n1F2duPKoc-cpla1tX4wXgy_TVEQxQ=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1-2 tuntia opetteluun"
     ]
    }
   },
@@ -2893,6 +3015,31 @@
      "2-3 stundas dienā,",
      "lai iemācītos"
     ]
+   },
+   "fi": {
+    "titre": [
+     "OPI",
+     "SEISOMAAN",
+     [
+      {
+       "t": "KÄSILLÄ",
+       "couleur": "#e8322f"
+      }
+     ]
+    ],
+    "video": {
+     "id": "hipeIqVeSiU",
+     "titre": "OPI KÄSILLÄSEISONTAA TURVALLISESTI",
+     "chaine": "Perhosvoltti Circus Arts",
+     "vues": "27 t. katselukertaa",
+     "date": "6 vuotta sitten",
+     "duree": "3:54",
+     "avatar": "https://yt3.ggpht.com/ULgUDG2rn0VU6EJcvROLlKigZ0spq5Soby_FfobkhVUytewk8BEGxvMPSl-yYMUrAM4OJNqmiA=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "2-3 tuntia päivässä",
+     "opetteluun"
+    ]
    }
   },
   {
@@ -3382,6 +3529,30 @@
     },
     "sous": [
      "1-2 stundas, lai iemācītos"
+    ]
+   },
+   "fi": {
+    "titre": [
+     "OPI",
+     [
+      {
+       "t": "TÄRKEIMMÄT",
+       "couleur": "#c27a2c"
+      }
+     ],
+     "SOLMUT"
+    ],
+    "video": {
+     "id": "F4xbM2Qyt5o",
+     "titre": "OPETELLAAN SOLMUJA - TARPIN HARJANARUN KIINNITYS HELPOILLA SOLMUILLA",
+     "chaine": "RetkiJätkä",
+     "vues": "20 t. katselukertaa",
+     "date": "3 vuotta sitten",
+     "duree": "7:03",
+     "avatar": "https://yt3.ggpht.com/AmoGcF1oukjVCotRXYYtI84nZEyH47s6qYuZaXHR9QMGZhrZMa3JxVrZEr8WsEx689xEbFKD_Q=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1-2 tuntia opetteluun"
     ]
    }
   }

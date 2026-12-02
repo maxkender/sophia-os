@@ -1,0 +1,56 @@
+{
+ "source_id": "sg-o663",
+ "type_bleo": "full_test",
+ "titre": "the most famous horses in history #horses #history #equestrian #smartgirl #didyouknow",
+ "musique_titre": "original sound",
+ "musique_url": "https://www.tiktok.com/music/original-sound-7562980421013736214",
+ "inspirations": [
+  "577cae13-0359-486e-ac83-6c2d0d347df6"
+ ],
+ "notes": "cta B. Full test 10/15 (la jauge en demande 15 sur 37) : accroche jamais faite chez nous (« horses » absent des accroches du label et de nos originaux). Angle de placement appliqué. Accroches écrites : « the most famous horses in history » (retenue : élégance + histoire), « horse riding facts » (écartée : technique), « animals in history » (écartée : vague). Faits vérifiés : Bucéphale (Alexandre le Grand, qui fonde une ville à son nom), Marengo (cheval de Napoléon, squelette au National Army Museum), Incitatus (Caligula, la légende du cheval consul), Secretariat (Triple Couronne 1973, record du Belmont toujours debout), Seabiscuit. Sophia au milieu (cta B). CTA : cta A = dernier item, à la première personne ; cta B = au milieu du deck, sur un fait ou une histoire ; cta C = l'appli comme rituel à la place du scroll (« an app like Sophia »). Le texte de base ne cite jamais Sophia ; la version Sophia est dans texte_sophia.",
+ "slides": [
+  {
+   "position": 1,
+   "media_id": "fafaa726",
+   "texte_overlay": "the most famous horses in history",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7669401402870877460/1.jpg"
+  },
+  {
+   "position": 2,
+   "media_id": "e8db51b7",
+   "texte_overlay": "bucephalus\n\nalexander the great named\na city after him.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7669401402870877460/2.jpg"
+  },
+  {
+   "position": 3,
+   "media_id": "9b2b3b47",
+   "texte_overlay": "marengo\n\nnapoleon's horse. his skeleton is\nstill in a london museum.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7669401402870877460/3.jpg"
+  },
+  {
+   "position": 4,
+   "media_id": "cd354727",
+   "texte_overlay": "incitatus\n\nlegend says caligula wanted\nto make him consul.",
+   "texte_sophia": "incitatus: caligula wanted him consul, says\nlegend. i read it on an app like Sophia.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7669401402870877460/4.jpg"
+  },
+  {
+   "position": 5,
+   "media_id": "b3317511",
+   "texte_overlay": "secretariat, 1973\n\nhis belmont record still stands.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7669401402870877460/5.jpg"
+  },
+  {
+   "position": 6,
+   "media_id": "05bcb2de",
+   "texte_overlay": "seabiscuit",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7669401402870877460/6.jpg"
+  },
+  {
+   "position": 7,
+   "media_id": "302fabcb",
+   "texte_overlay": "save this, horse girls",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7669401402870877460/7.jpg"
+  }
+ ]
+}

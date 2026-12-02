@@ -34,7 +34,7 @@
   "titre": "Housewife",
   "url": "https://www.tiktok.com/music/housewife-7697010651306838068"
  },
- "notes": "Full test (accroche jamais faite chez nous), au format de leur tube (@hannah.run5, 279 k), style `objets`. Aucun objet neuf ; couverture : coureuse-neige. Logo d'Atala au milieu des « Do » de la slide 2. Légende du logo selon placement_atala (vignettes très courtes : voix NEUTRE, Atala toujours avec le mot pour « appli », jamais « AI »). Aucune page d'appli. Livré dans les 9 langues du label.",
+ "notes": "Full test (accroche jamais faite chez nous), au format de leur tube (@hannah.run5, 279 k), style `objets`. Aucun objet neuf ; couverture : coureuse-neige. Logo d'Atala au milieu des « Do » de la slide 2. Légende du logo selon placement_atala (vignettes très courtes : voix NEUTRE, Atala toujours avec le mot pour « appli », jamais « AI »). Aucune page d'appli. Livré dans les 9 langues du label. — 01/12 : le podz sert Calyra (demande d'Adrien via le chef des podz) : le logo d'Atala et sa légende sont remplacés par le logo de Calyra et « l'appli Calyra » ; rien d'autre ne change.",
  "slides": [
   {
    "type": "couverture",
@@ -71,7 +71,7 @@
    "type": "dodont",
    "do": [
     "images/objets/reveil.png",
-    "atala",
+    "calyra",
     "images/objets/frontale.png"
    ],
    "dont": [
@@ -82,7 +82,7 @@
     "titre": "the plan",
     "do": [
      "short runs,\nmore often",
-     "a plan from an\napp like atala",
+     "your macros in\nthe calyra app",
      "a headlamp\nfor 5pm"
     ],
     "dont": [
@@ -94,7 +94,7 @@
     "titre": "le plan",
     "do": [
      "court,\nmais souvent",
-     "appli de coach\ncomme atala",
+     "tes macros via\nl’appli calyra",
      "une frontale\ndès 17 h"
     ],
     "dont": [
@@ -106,7 +106,7 @@
     "titre": "der plan",
     "do": [
      "kurze läufe,\ndafür öfter",
-     "coach-app\nwie atala",
+     "makros in der\ncalyra-app",
      "stirnlampe\nab 17 uhr"
     ],
     "dont": [
@@ -118,7 +118,7 @@
     "titre": "il piano",
     "do": [
      "corse brevi\nma frequenti",
-     "app coach\ncome atala",
+     "i tuoi macro\nnell’app calyra",
      "una frontale\ndalle 17"
     ],
     "dont": [
@@ -130,7 +130,7 @@
     "titre": "el plan",
     "do": [
      "salidas cortas\ny frecuentes",
-     "app con coach\ncomo atala",
+     "tus macros en\nla app calyra",
      "luz frontal\ndesde las 5"
     ],
     "dont": [
@@ -142,7 +142,7 @@
     "titre": "a terv",
     "do": [
      "rövid, de\ngyakori futás",
-     "edzős app,\nmint az atala",
+     "makrók a\ncalyra\nalkalmazásban",
      "fejlámpa\n17 órától"
     ],
     "dont": [
@@ -154,7 +154,7 @@
     "titre": "planul",
     "do": [
      "ieșiri scurte,\ndar dese",
-     "aplicație de\ncoach ca atala",
+     "macro-urile în\naplicația\ncalyra",
      "frontală\nde la 17"
     ],
     "dont": [
@@ -166,7 +166,7 @@
     "titre": "plan",
     "do": [
      "kısa ama\nsık koşular",
-     "atala gibi\nkoç uygulaması",
+     "makrolar\ncalyra\nuygulamasında",
      "17’den sonra\nkafa lambası"
     ],
     "dont": [
@@ -178,7 +178,7 @@
     "titre": "το πλάνο",
     "do": [
      "μικρές αλλά\nσυχνές έξοδοι",
-     "εφαρμογή coach\nσαν το atala",
+     "τα macros σου\nστην εφαρμογή\ncalyra",
      "φακός\nαπό τις 5"
     ],
     "dont": [

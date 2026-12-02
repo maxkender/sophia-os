@@ -1,0 +1,57 @@
+{
+ "source_id": "sg-o687",
+ "type_bleo": "declinaison",
+ "parent_contenu_id": "96c14713-8226-43f5-b566-5513f954a745",
+ "titre": "elegance doesn't look the same on every woman: these are elegant archetypes seen through celebrities #elegance #archetypes #icons #smartgirl #style",
+ "musique_titre": "original sound",
+ "musique_url": "https://www.tiktok.com/music/original-sound-7242352903993985818",
+ "inspirations": [
+  "905ac33d-906a-4223-9d93-29df2e258b6f"
+ ],
+ "notes": "cta B. Déclinaison G1 de la ligne 37 de la boîte (parent 96c14713, langue source en) : accroche du parent mot pour mot ; archétypes neufs face à sg-o605 (Audrey Hepburn la grâce simple, Catherine Deneuve la froideur chic, Michelle Obama l'élégance assurée, Inès de la Fressange la Parisienne décontractée, Amal Clooney l'élégance intellectuelle). Sophia sur l'élégance intellectuelle ; la slide Sophia n'est pas sur une personne reconnaissable (cta B). Angle de placement appliqué. CTA : cta A = dernier item, à la première personne ; cta B = au milieu du deck, sur un fait ou une histoire ; cta C = l'appli comme rituel à la place du scroll (« an app like Sophia »). Le texte de base ne cite jamais Sophia ; la version Sophia est dans texte_sophia.",
+ "slides": [
+  {
+   "position": 1,
+   "media_id": "b83e47ea",
+   "texte_overlay": "elegance doesn't look the same\non every woman\n\nthese are elegant archetypes\nseen through celebrities",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7671621634410777877/1.jpg"
+  },
+  {
+   "position": 2,
+   "media_id": "b0553443",
+   "texte_overlay": "1. audrey hepburn\n\nsimple grace.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7671621634410777877/2.jpg"
+  },
+  {
+   "position": 3,
+   "media_id": "be9e284a",
+   "texte_overlay": "2. catherine deneuve\n\ncool chic.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7671621634410777877/3.jpg"
+  },
+  {
+   "position": 4,
+   "media_id": "9f8e6fb2",
+   "texte_overlay": "3. michelle obama\n\nconfident warmth.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7671621634410777877/4.jpg"
+  },
+  {
+   "position": 5,
+   "media_id": "91b1426b",
+   "texte_overlay": "4. amal clooney\n\nintellectual elegance.",
+   "texte_sophia": "4. amal clooney\n\nintellectual elegance: mine grows on an app\nlike Sophia.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7671621634410777877/5.jpg"
+  },
+  {
+   "position": 6,
+   "media_id": "12b66422",
+   "texte_overlay": "5. inès de la fressange\n\neffortless parisian.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7671621634410777877/6.jpg"
+  },
+  {
+   "position": 7,
+   "media_id": "a395044c",
+   "texte_overlay": "which one are you?",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7671621634410777877/7.jpg"
+  }
+ ]
+}

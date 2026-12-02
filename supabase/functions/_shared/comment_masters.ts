@@ -74,6 +74,20 @@ export function nomAppli(brut: string | null): string {
 export const CLE_PROMPT = "comment_master";
 
 /**
+ * 1/12 (Max) : un prompt propre à une appli, sous la clé `comment_master_<appli en minuscules>` (ex.
+ * `comment_master_artura`). Sans elle, l'appli garde le prompt commun `comment_master`.
+ */
+export function clePromptAppli(appli: string): string {
+  return `${CLE_PROMPT}_${appli.trim().toLowerCase()}`;
+}
+
+/** Le prompt d'une appli : le sien s'il existe (non vide), sinon le commun. */
+export function modelePourAppli(appli: string, commun: string, parCle: ReadonlyMap<string, string>): string {
+  const propre = parCle.get(clePromptAppli(appli));
+  return propre && propre.trim() ? propre : commun;
+}
+
+/**
  * Prompt par défaut, utilisé tant que la clé `comment_master` est vide. Les
  * règles et les exemples sont ceux du ticket de Max. Variables remplacées à
  * chaque post : {{langue}}, {{pays}}, {{appli}}, {{slides}}, {{hashtags}}.

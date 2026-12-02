@@ -37,10 +37,10 @@
   "titre": "original sound",
   "url": "https://www.tiktok.com/music/original-sound-7695559841083427592"
  },
- "notes": "Full test (pas de post source) : « 10/10 hobbies for adhd brains on a sunday », une accroche jamais faite chez nous, au format « 10/10 … if you have adhd » de @traceygreen589 (sa famille à 705 k, 532 k, 169 k). Couverture : une IRM neuve, propre à ce post (irm-030). Slide Atala sur une photo de course de la banque (1ee6c671), slide Artura sur un tableau ou un musée de la banque (b132d051), cta B pour les deux. Les autres loisirs en Seedream.",
+ "notes": "Full test (pas de post source) : « 10/10 hobbies for adhd brains on a sunday », une accroche jamais faite chez nous, au format « 10/10 … if you have adhd » de @traceygreen589 (sa famille à 705 k, 532 k, 169 k). Couverture : une IRM neuve, propre à ce post (irm-030). Slide Atala sur une photo de course de la banque (1ee6c671), slide Artura sur un tableau ou un musée de la banque (b132d051), cta B pour les deux. Les autres loisirs en Seedream. · 01/12 : la slide Atala devient une slide Calyra (« healthy sunday meal prep », angle « manger plus sain, comprendre son assiette » d'Adrien, photo de repas de la banque, sans logo ni « pro tip »).",
  "banque": {
   "images/banque/a-statue-salle.jpg": "b132d051-8233-4044-b670-10b3a5c91170",
-  "images/banque/c-duo-couchant.jpg": "1ee6c671-2a57-48dc-8023-1c2a7c403ce9"
+  "images/banque/repas-030.jpg": "79c88fdd-5e7b-48e3-a42e-ac25976ec79b"
  },
  "slides": [
   {
@@ -475,136 +475,136 @@
    }
   },
   {
-   "type": "atala",
-   "photo": "images/banque/c-duo-couchant.jpg",
+   "type": "calyra",
+   "photo": "images/banque/repas-030.jpg",
    "cadrage": {
     "y": 0.5
    },
    "en": {
-    "nom": "a sunday long run",
-    "accroche": "slow, _long_ and _with a friend_",
+    "nom": "healthy sunday meal prep",
+    "accroche": "cook once, _eat well_ all week",
     "colonne": [
-     "one longer easy run a week builds your base, and a plan tells you exactly how far to go",
-     "_pro tip_: atala builds my runs around my goal and adjusts them every week"
+     "a sunday batch means five fewer decisions on the days your brain is already tired",
+     "i check my prep boxes with the calyra app so each one has enough protein"
     ],
-    "chute": "run slow enough to talk the whole time"
-   },
-   "bg": {
-    "nom": "дълго неделно бягане",
-    "accroche": "бавно, _дълго_ и _с приятел_",
-    "colonne": [
-     "едно по-дълго леко бягане седмично изгражда основата ти, а планът ти казва точно колко далеч",
-     "_съвет_: atala нагласява бяганията ми около целта ми и ги променя всяка седмица"
-    ],
-    "chute": "тичай толкова бавно, че да можете да говорите"
-   },
-   "cs": {
-    "nom": "nedělní dlouhý běh",
-    "accroche": "pomalu, _dlouho_ a _s kamarádem_",
-    "colonne": [
-     "jeden delší klidný běh týdně staví základ a plán ti přesně řekne, jak daleko běžet",
-     "_tip_: aplikace atala staví moje běhy podle mého cíle a každý týden je upravuje"
-    ],
-    "chute": "běž tak pomalu, abys celou dobu mohl mluvit"
+    "chute": "one tray of meat, one of vegetables, one pot of grains"
    },
    "de": {
-    "nom": "ein langer sonntagslauf",
-    "accroche": "langsam, _lang_ und _mit einer freundin_",
+    "nom": "gesundes meal prep am sonntag",
+    "accroche": "einmal kochen, _gut essen_ die ganze woche",
     "colonne": [
-     "ein längerer lockerer lauf pro woche baut deine basis auf, und ein plan sagt dir genau, wie weit",
-     "_pro tipp_: atala baut meine läufe um mein ziel herum und passt sie jede woche an"
+     "eine sonntagsportion heißt fünf entscheidungen weniger an tagen, an denen dein gehirn schon müde ist",
+     "ich prüfe meine boxen mit der calyra-app, damit jede genug protein hat"
     ],
-    "chute": "lauf so langsam, dass ihr die ganze zeit reden könnt"
+    "chute": "ein blech fleisch, ein blech gemüse, ein topf getreide"
    },
-   "el": {
-    "nom": "το μεγάλο τρέξιμο της κυριακής",
-    "accroche": "αργό, _μεγάλο_ και _με παρέα_",
+   "bg": {
+    "nom": "здравословно неделно meal prep",
+    "accroche": "готви веднъж, _яж добре_ цяла седмица",
     "colonne": [
-     "ένα μεγαλύτερο εύκολο τρέξιμο την εβδομάδα χτίζει βάση, και ένα πλάνο σου λέει πόσο να πας",
-     "_μικρό tip_: το atala χτίζει τα τρεξίματά μου γύρω από τον στόχο μου και τα προσαρμόζει κάθε εβδομάδα"
+     "неделното готвене значи пет решения по-малко в дните, когато мозъкът ти вече е уморен",
+     "проверявам кутиите си с приложението calyra, така че всяка да има достатъчно протеин"
     ],
-    "chute": "τρέξε τόσο αργά ώστε να μιλάς"
-   },
-   "es-419": {
-    "nom": "la carrera larga del domingo",
-    "accroche": "lenta, _larga_ y _con una amiga_",
-    "colonne": [
-     "una carrera larga y suave por semana construye tu base, y un plan te dice cuánto correr",
-     "_tip extra_: atala arma mis carreras según mi meta y las ajusta cada semana"
-    ],
-    "chute": "corre tan lento que puedas platicar"
-   },
-   "fr": {
-    "nom": "la sortie longue du dimanche",
-    "accroche": "lente, _longue_ et _à deux_",
-    "colonne": [
-     "une sortie plus longue et facile par semaine construit ta base, et un plan te dit jusqu'où aller",
-     "_petite astuce_: atala construit mes sorties autour de mon objectif et les ajuste chaque semaine"
-    ],
-    "chute": "cours assez lentement pour parler tout le long"
-   },
-   "hu": {
-    "nom": "vasárnapi hosszú futás",
-    "accroche": "lassan, _hosszan_ és _egy baráttal_",
-    "colonne": [
-     "heti egy hosszabb, könnyű futás építi az alapot, a terv pedig megmondja, meddig menj",
-     "_pro tip_: az atala a célomhoz igazítja a futásaimat, és minden héten finomít rajtuk"
-    ],
-    "chute": "fuss olyan lassan, hogy végig tudj beszélni"
-   },
-   "it": {
-    "nom": "il lungo della domenica",
-    "accroche": "lento, _lungo_ e _in compagnia_",
-    "colonne": [
-     "un'uscita lunga e facile a settimana costruisce la base, e un piano ti dice quanto correre",
-     "_piccolo consiglio_: atala costruisce le mie corse intorno al mio obiettivo e le adatta ogni settimana"
-    ],
-    "chute": "corri così piano da poter chiacchierare"
-   },
-   "lv": {
-    "nom": "svētdienas garais skrējiens",
-    "accroche": "lēni, _ilgi_ un _ar draugu_",
-    "colonne": [
-     "viens garāks mierīgs skrējiens nedēļā veido pamatu, un plāns precīzi pasaka, cik tālu skriet",
-     "_padoms_: lietotne atala veido manus skrējienus pēc mana mērķa un katru nedēļu tos pielāgo"
-    ],
-    "chute": "skrien tik lēni, lai visu laiku varētu runāt"
-   },
-   "pt-BR": {
-    "nom": "o longão de domingo",
-    "accroche": "devagar, _longo_ e _com um amigo_",
-    "colonne": [
-     "uma corrida longa e leve por semana constrói a base, e um plano diz exatamente quanto ir",
-     "_dica_: o atala monta minhas corridas em torno do meu objetivo e ajusta toda semana"
-    ],
-    "chute": "corra devagar o suficiente pra conversar"
+    "chute": "тава месо, тава зеленчуци, тенджера зърнени"
    },
    "ro": {
-    "nom": "o alergare lungă duminica",
-    "accroche": "încet, _lung_ și _cu o prietenă_",
+    "nom": "meal prep sănătos duminica",
+    "accroche": "gătești o dată, _mănânci bine_ toată săptămâna",
     "colonne": [
-     "o alergare mai lungă și ușoară pe săptămână îți construiește baza, iar un plan îți spune exact cât de departe",
-     "_sfat_: aplicația atala îmi construiește alergările după obiectivul meu și le ajustează în fiecare săptămână"
+     "o tură de duminică înseamnă cinci decizii mai puțin în zilele în care creierul e deja obosit",
+     "îmi verific caserolele cu aplicația calyra ca fiecare să aibă destule proteine"
     ],
-    "chute": "aleargă destul de încet cât să puteți vorbi"
+    "chute": "o tavă de carne, una de legume, o oală de cereale"
+   },
+   "hu": {
+    "nom": "egészséges vasárnapi meal prep",
+    "accroche": "főzz egyszer, _egyél jól_ egész héten",
+    "colonne": [
+     "egy vasárnapi adag öt döntéssel kevesebb azokon a napokon, amikor az agyad már fáradt",
+     "a calyra alkalmazással nézem meg a dobozaimat, hogy mindegyikben elég fehérje legyen"
+    ],
+    "chute": "egy tálca hús, egy zöldség, egy fazék gabona"
    },
    "sr": {
-    "nom": "dugo nedeljno trčanje",
-    "accroche": "sporo, _dugo_ i _sa prijateljem_",
+    "nom": "zdrava nedeljna priprema",
+    "accroche": "skuvaj jednom, _jedi dobro_ celu nedelju",
     "colonne": [
-     "jedno duže lagano trčanje nedeljno gradi osnovu, a plan ti kaže tačno koliko daleko",
-     "_pro tip_: atala pravi moja trčanja prema mom cilju i prilagođava ih svake nedelje"
+     "nedeljna priprema znači pet odluka manje u danima kad je mozak već umoran",
+     "proverim kutije aplikacijom calyra da svaka ima dovoljno proteina"
     ],
-    "chute": "trči dovoljno sporo da možeš da pričaš"
+    "chute": "pleh mesa, pleh povrća, lonac žitarica"
+   },
+   "pt-BR": {
+    "nom": "marmitas saudáveis de domingo",
+    "accroche": "cozinhe uma vez, _coma bem_ a semana",
+    "colonne": [
+     "as marmitas de domingo são cinco decisões a menos nos dias em que o cérebro já está cansado",
+     "confiro as marmitas com o app calyra pra cada uma ter proteína suficiente"
+    ],
+    "chute": "uma assadeira de carne, uma de legumes, uma panela de grãos"
+   },
+   "fr": {
+    "nom": "un meal prep sain le dimanche",
+    "accroche": "cuisine une fois, _mange bien_ toute la semaine",
+    "colonne": [
+     "une fournée le dimanche, c'est cinq décisions de moins les jours où ton cerveau est déjà fatigué",
+     "je vérifie mes boîtes avec l'appli calyra pour que chacune ait assez de protéines"
+    ],
+    "chute": "une plaque de viande, une de légumes, des céréales"
+   },
+   "it": {
+    "nom": "meal prep sano la domenica",
+    "accroche": "cucina una volta, _mangia bene_ tutta la settimana",
+    "colonne": [
+     "una preparazione la domenica sono cinque decisioni in meno nei giorni in cui il cervello è già stanco",
+     "controllo i contenitori con l'app calyra perché ognuno abbia abbastanza proteine"
+    ],
+    "chute": "una teglia di carne, una di verdure, cereali"
+   },
+   "es-419": {
+    "nom": "meal prep sano el domingo",
+    "accroche": "cocina una vez, _come bien_ toda la semana",
+    "colonne": [
+     "cocinar en tanda el domingo son cinco decisiones menos en los días en que tu cerebro ya está cansado",
+     "reviso mis tuppers con la app calyra para que cada uno tenga suficiente proteína"
+    ],
+    "chute": "una charola de carne, una de verduras, granos"
+   },
+   "el": {
+    "nom": "υγιεινό meal prep την κυριακή",
+    "accroche": "μαγείρεψε μία φορά, _φάε καλά_ όλη τη βδομάδα",
+    "colonne": [
+     "μια κυριακάτικη παρτίδα σημαίνει πέντε λιγότερες αποφάσεις τις μέρες που ο εγκέφαλος είναι ήδη κουρασμένος",
+     "ελέγχω τα ταπεράκια με την εφαρμογή calyra ώστε το καθένα να έχει αρκετή πρωτεΐνη"
+    ],
+    "chute": "ένα ταψί κρέας, ένα λαχανικά, ένα δημητριακά"
    },
    "tr": {
-    "nom": "pazar uzun koşusu",
-    "accroche": "yavaş, _uzun_ ve _bir arkadaşla_",
+    "nom": "sağlıklı pazar hazırlığı",
+    "accroche": "bir kez pişir, _bütün hafta_ iyi ye",
     "colonne": [
-     "haftada bir uzun ve rahat koşu temelini kurar, bir plan da ne kadar gideceğini tam söyler",
-     "_ipucu_: atala uygulaması koşularımı hedefime göre kuruyor ve her hafta ayarlıyor"
+     "pazar günkü toplu pişirme, beyninin zaten yorgun olduğu günlerde beş karar eksik demek",
+     "hazırlık kutularımı calyra uygulamasıyla kontrol ediyorum, her birinde yeterli protein olsun"
     ],
-    "chute": "yol boyunca konuşabilecek kadar yavaş koş"
+    "chute": "bir tepsi et, bir tepsi sebze, bir tencere tahıl"
+   },
+   "lv": {
+    "nom": "veselīga svētdienas gatavošana",
+    "accroche": "gatavo reizi, _ēd labi_ visu nedēļu",
+    "colonne": [
+     "svētdienas gatavošana nozīmē piecus lēmumus mazāk dienās, kad smadzenes jau ir nogurušas",
+     "pārbaudu kastītes ar lietotni calyra, lai katrā pietiek olbaltumvielu"
+    ],
+    "chute": "panna gaļas, panna dārzeņu, katls graudu"
+   },
+   "cs": {
+    "nom": "zdravé nedělní předvaření",
+    "accroche": "uvař jednou, _jez dobře_ celý týden",
+    "colonne": [
+     "nedělní várka znamená o pět rozhodnutí míň ve dnech, kdy je mozek už unavený",
+     "krabičky si ověřím v aplikaci calyra, aby každá měla dost bílkovin"
+    ],
+    "chute": "plech masa, plech zeleniny, hrnec obilí"
    }
   },
   {

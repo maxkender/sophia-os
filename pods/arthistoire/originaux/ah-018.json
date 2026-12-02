@@ -1,0 +1,61 @@
+{
+  "source_id": "ah-018",
+  "type_bleo": "full_test",
+  "titre": "Elle avait 16 ans, lui 53. Rubens s'est peint avec elle et leur fils, dans leur jardin d'Anvers. 🌹 #art #histoire #peinture #rubens",
+  "musique_titre": "Einaudi: Experience",
+  "musique_url": "https://www.tiktok.com/music/einaudi-experience-6749405407854200834",
+  "inspirations": [
+    "1caf3295-4d52-449c-9d0f-174e5c75a123"
+  ],
+  "notes": "Full test, format « un tableau, une histoire » (modèle : 1caf3295). Tableau : Rubens, Helena Fourment (1614–1673), and Their Son Frans (1633–1678), Pierre Paul Rubens, vers 1635, The Met 1981.238, objet 437532, domaine public (titre, dates des modèles et date : notice du Met via son API). Faits (Wikipédia en « Helena Fourment ») : « Helena Fourment married Rubens on 6 December 1630 in the Saint James Church in Antwerp, when she was 16 years old and he was aged 53 » ; née le 11 avril 1614 ; cinq enfants de Rubens et Helena (Clara-Joanna, Frans, Isabella-Helena, Peter Paul, Constantia-Albertina) ; Rubens meurt en 1640 (infobox), elle a alors 26 ans ; remariée en 1645 avec Jean-Baptiste de Brouchoven. Jardin, fleurs, perroquet : description du tableau. Accroches écartées : « ELLE A 16 ANS ET POURTANT ... », « IL A ÉPOUSÉ UNE ADOLESCENTE ».",
+  "slides": [
+    {
+      "position": 1,
+      "media_id": "b6008dd8",
+      "texte_overlay": "ELLE A 16 ANS\nQUAND ELLE L'ÉPOUSE.\nLUI EN A 53.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7611667019158539552/1.jpg"
+    },
+    {
+      "position": 2,
+      "media_id": "9609c410",
+      "texte_overlay": "Lui, c'est le peintre lui-même :\nPierre Paul Rubens.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7611667019158539552/2.jpg"
+    },
+    {
+      "position": 3,
+      "media_id": "84dcce63",
+      "texte_overlay": "Anvers, 6 décembre 1630.\nIl épouse Helena Fourment.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7611667019158539552/3.jpg"
+    },
+    {
+      "position": 4,
+      "media_id": "93fd0560",
+      "texte_overlay": "Ici, leur fils Frans,\nné en 1633.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7611667019158539552/4.jpg"
+    },
+    {
+      "position": 5,
+      "media_id": "774adfbd",
+      "texte_overlay": "Autour d'eux, leur jardin :\ndes roses, un perroquet.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7611667019158539552/5.jpg"
+    },
+    {
+      "position": 6,
+      "media_id": "a76e5b0b",
+      "texte_overlay": "L'enfant tend la main\nvers ses parents.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7611667019158539552/6.jpg"
+    },
+    {
+      "position": 7,
+      "media_id": "4ffe8f7a",
+      "texte_overlay": "Ils auront cinq enfants.\nEn 1640, Rubens meurt.\nHelena n'a que 26 ans.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7611667019158539552/7.jpg"
+    },
+    {
+      "position": 8,
+      "media_id": "826749e3",
+      "texte_overlay": "Rubens, Helena Fourment\net leur fils Frans\nPierre Paul Rubens, vers 1635",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7611667019158539552/12.jpg"
+    }
+  ]
+}

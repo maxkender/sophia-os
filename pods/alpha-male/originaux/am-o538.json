@@ -1,0 +1,51 @@
+{
+ "source_id": "am-o538",
+ "type_bleo": "declinaison",
+ "parent_contenu_id": "bf0abf00-459e-4459-8d52-2e13e2987951",
+ "titre": "Advice every man must hear before age 25 #men #advice #20s #life #discipline",
+ "musique_titre": "realization",
+ "musique_url": "https://www.tiktok.com/music/realization-7489031318131918849",
+ "inspirations": [
+  "bf0abf00-459e-4459-8d52-2e13e2987951"
+ ],
+ "notes": "cta C. CTA : A = conseil « use a micro-learning app like the Sophia app », dernier item ; B = 1re personne, dernier item ; C = un item parmi d'autres au milieu, « on the Sophia app ». BLEO, 02/12. Déclinaison G1 de la ligne 78 de la boîte (parent bf0abf00, @selfsculpt_). Accroche du parent mot pour mot. Même format : un conseil par slide, phrase longue. Items neufs, aucun du parent. reference_url du parent (1 à 6) vérifiées en 200. Toute la banque, sans tri de fond (Adrien, 17/11) ; images neuves (aucune déjà livrée par le podz, aucune partagée avec un autre post du jour) ; slide Sophia sans personne.  Angle de placement du label (node ../angle.mjs, 02/12) appliqué à la slide Sophia — respect/statut : savoir des choses = être pris au sérieux.",
+ "slides": [
+  {
+   "position": 1,
+   "media_id": "b2a2f34f",
+   "texte_overlay": "Advice every man must hear\nbefore age 25",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7636286653312568598/1.jpg"
+  },
+  {
+   "position": 2,
+   "media_id": "c2d3c30c",
+   "texte_overlay": "show up early to everything. people remember who was there first.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7636286653312568598/2.jpg"
+  },
+  {
+   "position": 3,
+   "media_id": "15f16000",
+   "texte_overlay": "save before you spend. even 10%. future you is counting.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7636286653312568598/3.jpg"
+  },
+  {
+   "position": 4,
+   "media_id": "bccbe79a",
+   "texte_overlay": "build your body now. it's easier at 22 than at 32.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7636286653312568598/4.jpg"
+  },
+  {
+   "position": 5,
+   "media_id": "6f0b1e44",
+   "texte_overlay": "know what you're talking about. a young man who knows things gets taken seriously.",
+   "texte_sophia": "know what you're talking about. i learn daily on the Sophia app. a young man who knows gets taken seriously.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7636286653312568598/5.jpg"
+  },
+  {
+   "position": 6,
+   "media_id": "1477c1ee",
+   "texte_overlay": "nobody is coming to save you. good. start.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7636286653312568598/6.jpg"
+  }
+ ]
+}

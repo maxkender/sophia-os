@@ -1,0 +1,943 @@
+{
+ "id": "my-008",
+ "format": "programme",
+ "type_bleo": "full_test",
+ "source": {
+  "url": "https://www.tiktok.com/@maya.muscu/photo/7706951681539378464",
+  "vues": 548900,
+  "publie_le": "2026-11-11",
+  "accroche": "Tes fessiers ne grossiront pas tant que tu n’auras pas compris ça :"
+ },
+ "titre": {
+  "fr": "Tes fessiers ne grossiront pas tant que tu ne feras que du hip thrust",
+  "en": "Your glutes won't grow as long as you only do hip thrusts",
+  "sr": "Gluteusi ti neće rasti dok god radiš samo hip thrust",
+  "hu": "A feneked nem fog nőni, amíg csak hip thrustot csinálsz",
+  "it": "I tuoi glutei non cresceranno finché farai solo hip thrust",
+  "ro": "Fesierii tăi nu vor crește cât timp faci doar hip thrust",
+  "de": "Dein Po wird nicht wachsen, solange du nur Hip Thrusts machst"
+ },
+ "legendes": {
+  "fr": "enregistre-la pour ta prochaine séance fessiers 🍑 #seancefessier #fessiers #gymgirls #conseilsmuscu",
+  "en": "save this for your next glute session 🍑 #gluteworkout #glutes #gymgirls #gymtips",
+  "sr": "sačuvaj za sledeći trening gluteusa 🍑 #gluteusi #trening #gymgirls #teretana",
+  "hu": "mentsd el a következő fenékedzésedre 🍑 #fenekedzes #farizom #gymgirls #edzestippek",
+  "it": "salvalo per il tuo prossimo allenamento glutei 🍑 #allenamentoglutei #glutei #gymgirls #consiglipalestra",
+  "ro": "salvează-l pentru următorul antrenament de fesieri 🍑 #antrenamentfesieri #fesieri #gymgirls #salasport",
+  "de": "speicher es dir für deinen nächsten Po-Tag 🍑 #potraining #glutes #gymgirls #fitnesstipps"
+ },
+ "musique": {
+  "titre": "son original - Miss Grand International",
+  "url": "https://www.tiktok.com/music/original-sound-7285951632413362950"
+ },
+ "notes": "Full test (01/12) dans sa famille prouvée, le programme fessiers (son tube « Tes fessiers ne grossiront pas tant que tu n’auras pas compris ça : », 548,9 k vues, 11/11), sur un angle neuf : « tant que tu ne feras que du hip thrust ». Les 3 fessiers, puis 4 exercices par muscle (le grand fessier sans hip thrust), slide Calyra au milieu (03), une phrase neuve en confession. Rendus 3D : la banque du podz et 2 neufs, recadrés et éclaircis (step-up, donkey kick, Seedream) ; couverture neuve (Seedream), visage caché par le téléphone, sans marque. 7 langues traduites à la main.",
+ "images": {
+  "images/exercices/step-up.jpg": {
+   "source": "généré (fal)",
+   "modele": "seedream_v4",
+   "prompt": "Clean 3D anatomical fitness illustration on a pure white background: a female figure with smooth light grey skin and visible muscle definition performing a dumbbell step-up onto a flat bench, one foot on the bench driving up, side view, the glutes (gluteus maximus) in red. The worked muscles are highlighted in red, everything else neutral grey. Exercise-guide style render, soft studio lighting, no text, no logo, no watermark, centered with margin.",
+   "retouche": "recadré au plus près et fond éclairci en blanc (01/12)"
+  },
+  "images/exercices/donkey-kick.jpg": {
+   "source": "généré (fal)",
+   "modele": "seedream_v4",
+   "prompt": "Clean 3D anatomical fitness illustration on a pure white background: a female figure with smooth light grey skin and visible muscle definition performing a fire hydrant on all fours on a grey mat, one bent knee lifted out to the side, rear three-quarter view, the side glutes (gluteus medius and minimus) in red. The worked muscles are highlighted in red, everything else neutral grey. Exercise-guide style render, soft studio lighting, no text, no logo, no watermark, centered with margin.",
+   "note": "demandé en « fire hydrant », sorti en donkey kick (genou plié, jambe vers l'arrière) : gardé et nommé pour ce qu'il montre",
+   "retouche": "recadré au plus près et fond éclairci en blanc (01/12)"
+  },
+  "images/photos/couverture-fessiers-e.jpg": {
+   "source": "généré (fal)",
+   "modele": "seedream_v4",
+   "prompt": "Realistic phone photo, mirror selfie in a bright minimalist gym with plain unbranded equipment, lots of empty space above her head, a young woman with long dark brown hair in a low bun, wearing a plain solid sage green sports bra and matching plain leggings, three-quarter back view showing her glutes and back: a young woman holds a plain phone in front of her face so her face is completely hidden, wearing plain solid sportswear, toned midriff. All clothing and equipment plain and unbranded, no lettering, no logos, no text anywhere.",
+   "retouche": "petite étiquette illisible sur une machine (à gauche) effacée au pinceau (01/12)"
+  },
+  "images/exercices/anatomie-3-fessiers.jpg": {
+   "source": "généré (Higgsfield)",
+   "modele": "gpt_image_2_6",
+   "prompt": "Three side-by-side 3D anatomical renders of a female pelvis and upper thighs seen from behind, on a pure white background, same grey skin and muscle model in each: in the left one only the gluteus maximus is highlighted in red, in the middle one only the gluteus medius (upper side of the hip) is highlighted in red, in the right one only the small deep gluteus minimus is highlighted in red. Clean medical exercise-guide illustration, soft lighting, evenly spaced, no text, no labels, no watermark."
+  },
+  "images/exercices/squat-bulgare.jpg": {
+   "source": "généré (Higgsfield)",
+   "modele": "gpt_image_2_6",
+   "prompt": "Clean 3D anatomical fitness illustration on a pure white background: a female figure with smooth light grey skin and visible muscle definition performing a dumbbell Bulgarian split squat, rear foot on a bench, front knee bent, side view. The quadriceps and glutes are highlighted in red, everything else neutral grey. Exercise-guide style render, soft studio lighting, no text, no logo, no watermark, centered with margin.",
+   "id": "9cd11ce3-4548-4ca8-ad69-21027b6169b3"
+  },
+  "images/exercices/abduction-poulie.jpg": {
+   "source": "généré (Higgsfield)",
+   "modele": "gpt_image_2_6",
+   "prompt": "Clean 3D anatomical fitness illustration on a pure white background: a female figure with smooth light grey skin and visible muscle definition doing a standing cable hip abduction, ankle strap attached to a low cable pulley, raising the leg out to the side, front view. The side of the glutes is highlighted in red, everything else neutral grey. Exercise-guide style render, soft studio lighting, no text, no logo, no watermark, centered with margin."
+  },
+  "images/exercices/elevation-laterale-allongee.jpg": {
+   "source": "généré (Higgsfield)",
+   "modele": "gpt_image_2_6",
+   "prompt": "Clean 3D anatomical fitness illustration on a pure white background: a female figure with smooth light grey skin and visible muscle definition lying on her side on a mat doing a side-lying leg raise, bottom leg bent, top leg straight and lifted. The upper hip and glute (gluteus minimus and medius) is highlighted in red, everything else neutral grey. Exercise-guide style render, soft studio lighting, no text, no logo, no watermark, centered with margin."
+  },
+  "images/exercices/machine-abducteurs.jpg": {
+   "source": "généré (Higgsfield)",
+   "modele": "gpt_image_2_6",
+   "prompt": "Clean 3D anatomical fitness illustration on a pure white background: a female figure with smooth light grey skin and visible muscle definition seated on a hip abduction gym machine, pushing the pads outward with the knees, front view. The upper side of the glutes (gluteus medius) is highlighted in red, everything else neutral grey. Exercise-guide style render, soft studio lighting, no text, no logo, no watermark, centered with margin."
+  },
+  "images/exercices/marche-laterale-elastique.jpg": {
+   "source": "généré (Higgsfield)",
+   "modele": "gpt_image_2_6",
+   "prompt": "Clean 3D anatomical fitness illustration on a pure white background: a female figure with smooth light grey skin and visible muscle definition doing a lateral band walk, a resistance band around the thighs just above the knees, half squat stance stepping sideways, front view. The side of the glutes (gluteus medius) is highlighted in red, everything else neutral grey. Exercise-guide style render, soft studio lighting, no text, no logo, no watermark, centered with margin."
+  },
+  "images/exercices/clamshell.jpg": {
+   "source": "généré (Higgsfield)",
+   "modele": "gpt_image_2_6",
+   "prompt": "Clean 3D anatomical fitness illustration on a pure white background: a female figure with smooth light grey skin and visible muscle definition lying on her side on a mat doing a clamshell exercise, knees bent, top knee opening upward with a mini band around the thighs. The side of the hip and glutes is highlighted in red, everything else neutral grey. Exercise-guide style render, soft studio lighting, no text, no logo, no watermark, centered with margin."
+  },
+  "images/exercices/souleve-de-terre-unilateral.jpg": {
+   "source": "généré (Higgsfield)",
+   "modele": "gpt_image_2_6",
+   "prompt": "Clean 3D anatomical fitness illustration on a pure white background: a female figure with smooth light grey skin and visible muscle definition doing a single-leg Romanian deadlift holding one dumbbell, torso tilted forward, free leg extended behind, side view. The glutes of the standing leg are highlighted in red, everything else neutral grey. Exercise-guide style render, soft studio lighting, no text, no logo, no watermark, centered with margin."
+  },
+  "images/exercices/pont-fessier-unilateral.jpg": {
+   "source": "généré (Higgsfield)",
+   "modele": "gpt_image_2_6",
+   "prompt": "Clean 3D anatomical fitness illustration on a pure white background: a female figure with smooth light grey skin and visible muscle definition doing a single-leg glute bridge on a mat, lying on her back, one foot on the floor, the other leg extended straight, hips lifted, side view. The glutes are highlighted in red, everything else neutral grey. Exercise-guide style render, soft studio lighting, no text, no logo, no watermark, centered with margin."
+  },
+  "images/exercices/fentes-arriere.jpg": {
+   "source": "généré (Higgsfield)",
+   "modele": "gpt_image_2_6",
+   "prompt": "Clean 3D anatomical fitness illustration on a pure white background: a female figure with smooth light grey skin and visible muscle definition performing a reverse lunge holding two dumbbells, back knee close to the floor, side view. The glutes of the front leg are highlighted in red, everything else neutral grey. Exercise-guide style render, soft studio lighting, no text, no logo, no watermark, centered with margin."
+  },
+  "images/photos/bol-yaourt.png": {
+   "source": "généré (Higgsfield)",
+   "modele": "gpt_image_2_6",
+   "prompt": "Top-down food photo of a round ceramic bowl of thick greek yogurt topped with blueberries, blackberries, banana slices and a little granola, centered, isolated on a plain pure white background with a soft shadow, natural light, appetizing, no text, no logo.",
+   "detoure": "remove_background (Higgsfield)"
+  },
+  "assets/calyra/capture-accueil.png": {
+   "source": "capture de l’appli Calyra fournie par Adrien (30/11), détourée et agrandie (Higgsfield remove_background + upscale) ; libellés réécrits au rendu"
+  },
+  "assets/calyra/logo.png": {
+   "source": "logo de Calyra fourni par Adrien (30/11), agrandi (Higgsfield upscale)"
+  },
+  "images/exercices/good-morning.jpg": {
+   "source": "généré (Higgsfield)",
+   "modele": "gpt_image_2_6",
+   "prompt": "Clean 3D anatomical fitness illustration on a pure white background: a female figure with smooth light grey skin and visible muscle definition performing a barbell good morning, barbell across the upper back, hinging forward at the hips with a flat back and soft knees, side view. The hamstrings and glutes are highlighted in red, everything else neutral grey. Exercise-guide style render, soft studio lighting, no text, no logo, no watermark, centered with margin.",
+   "id": "0f18894e-13e0-44ee-9dfc-271c5b77dff3"
+  }
+ },
+ "slides": [
+  {
+   "type": "couverture",
+   "image": "images/photos/couverture-fessiers-e.jpg",
+   "texte_y": 175,
+   "fr": {
+    "texte": "Tes fessiers ne grossiront pas tant que tu ne feras que du hip thrust, fais plutôt ça :"
+   },
+   "en": {
+    "texte": "Your glutes won't grow as long as you only do hip thrusts, do this instead:"
+   },
+   "sr": {
+    "texte": "Gluteusi ti neće rasti dok god radiš samo hip thrust, radije uradi ovo:"
+   },
+   "hu": {
+    "texte": "A feneked nem fog nőni, amíg csak hip thrustot csinálsz, csináld inkább ezt:"
+   },
+   "it": {
+    "texte": "I tuoi glutei non cresceranno finché farai solo hip thrust, fai piuttosto questo:"
+   },
+   "ro": {
+    "texte": "Fesierii tăi nu vor crește cât timp faci doar hip thrust, fă mai bine asta:"
+   },
+   "de": {
+    "texte": "Dein Po wird nicht wachsen, solange du nur Hip Thrusts machst, mach lieber das:"
+   }
+  },
+  {
+   "type": "muscles",
+   "numero": "01",
+   "image": "images/exercices/anatomie-3-fessiers.jpg",
+   "fr": {
+    "titre": [
+     "pour des fessiers",
+     "qui s’arrondissent"
+    ],
+    "sous_titre": "le hip thrust n’en vise qu’un sur 3",
+    "muscles": [
+     {
+      "nom": "grand fessier",
+      "role": "la masse, le galbe"
+     },
+     {
+      "nom": "moyen fessier",
+      "role": "le haut, l’arrondi sur les côtés"
+     },
+     {
+      "nom": "petit fessier",
+      "role": "la stabilité de la hanche"
+     }
+    ],
+    "pied": "varie les exercices, et chaque muscle a sa part"
+   },
+   "en": {
+    "titre": [
+     "for glutes",
+     "that round out"
+    ],
+    "sous_titre": "hip thrusts only target 1 of the 3",
+    "muscles": [
+     {
+      "nom": "glute max",
+      "role": "volume, the shape"
+     },
+     {
+      "nom": "glute med",
+      "role": "the top, the curve on the sides"
+     },
+     {
+      "nom": "glute min",
+      "role": "hip stability"
+     }
+    ],
+    "pied": "mix up your exercises, and every muscle gets its share"
+   },
+   "sr": {
+    "titre": [
+     "za gluteuse",
+     "koji se zaokružuju"
+    ],
+    "sous_titre": "hip thrust gađa samo 1 od 3",
+    "muscles": [
+     {
+      "nom": "veliki gluteus",
+      "role": "masa, oblik"
+     },
+     {
+      "nom": "srednji gluteus",
+      "role": "gornji deo, oblina sa strane"
+     },
+     {
+      "nom": "mali gluteus",
+      "role": "stabilnost kuka"
+     }
+    ],
+    "pied": "menjaj vežbe, i svaki mišić dobija svoj deo"
+   },
+   "hu": {
+    "titre": [
+     "hogy a feneked",
+     "kerekebb legyen"
+    ],
+    "sous_titre": "a hip thrust csak 1-et céloz a 3-ból",
+    "muscles": [
+     {
+      "nom": "nagy farizom",
+      "role": "a tömeg, a forma"
+     },
+     {
+      "nom": "középső farizom",
+      "role": "a felső rész, az oldalsó ív"
+     },
+     {
+      "nom": "kis farizom",
+      "role": "a csípő stabilitása"
+     }
+    ],
+    "pied": "váltogasd a gyakorlatokat, és minden izom megkapja a részét"
+   },
+   "it": {
+    "titre": [
+     "per glutei",
+     "più rotondi"
+    ],
+    "sous_titre": "l’hip thrust ne allena solo 1 su 3",
+    "muscles": [
+     {
+      "nom": "grande gluteo",
+      "role": "il volume, la forma"
+     },
+     {
+      "nom": "medio gluteo",
+      "role": "la parte alta, la curva sui lati"
+     },
+     {
+      "nom": "piccolo gluteo",
+      "role": "la stabilità dell’anca"
+     }
+    ],
+    "pied": "varia gli esercizi e ogni muscolo avrà la sua parte"
+   },
+   "ro": {
+    "titre": [
+     "pentru fesieri",
+     "mai rotunzi"
+    ],
+    "sous_titre": "hip thrustul lucrează doar 1 din 3",
+    "muscles": [
+     {
+      "nom": "fesierul mare",
+      "role": "volumul, forma"
+     },
+     {
+      "nom": "fesierul mijlociu",
+      "role": "partea de sus, rotunjimea laterală"
+     },
+     {
+      "nom": "fesierul mic",
+      "role": "stabilitatea șoldului"
+     }
+    ],
+    "pied": "variază exercițiile și fiecare mușchi își primește partea"
+   },
+   "de": {
+    "titre": [
+     "für einen Po,",
+     "der runder wird"
+    ],
+    "sous_titre": "Hip Thrusts treffen nur 1 von 3",
+    "muscles": [
+     {
+      "nom": "großer Gesäßmuskel",
+      "role": "Masse, Form"
+     },
+     {
+      "nom": "mittlerer Gesäßmuskel",
+      "role": "oben, die Rundung an den Seiten"
+     },
+     {
+      "nom": "kleiner Gesäßmuskel",
+      "role": "Stabilität der Hüfte"
+     }
+    ],
+    "pied": "wechsle die Übungen ab, und jeder Muskel bekommt seinen Teil"
+   }
+  },
+  {
+   "type": "grille",
+   "numero": "02",
+   "cartes": [
+    {
+     "image": "images/exercices/squat-bulgare.jpg"
+    },
+    {
+     "image": "images/exercices/step-up.jpg"
+    },
+    {
+     "image": "images/exercices/good-morning.jpg"
+    },
+    {
+     "image": "images/exercices/donkey-kick.jpg"
+    }
+   ],
+   "fr": {
+    "titre": "grand fessier",
+    "sous_titre": "au-delà du hip thrust",
+    "cartes": [
+     {
+      "nom": "Squat bulgare",
+      "detail": "pied arrière sur un banc · 3×8-10 par jambe"
+     },
+     {
+      "nom": "Step-up",
+      "detail": "haltères, sur un banc · 3×10 par jambe"
+     },
+     {
+      "nom": "Good morning",
+      "detail": "barre sur le dos, dos plat · 3×10"
+     },
+     {
+      "nom": "Donkey kick",
+      "detail": "au sol, genou plié · 3×15 par jambe"
+     }
+    ],
+    "pied": "garde **2 exercices** par séance"
+   },
+   "en": {
+    "titre": "glute max",
+    "sous_titre": "beyond the hip thrust",
+    "cartes": [
+     {
+      "nom": "Bulgarian split squat",
+      "detail": "back foot on a bench · 3×8-10 per leg"
+     },
+     {
+      "nom": "Step-up",
+      "detail": "dumbbells, onto a bench · 3×10 per leg"
+     },
+     {
+      "nom": "Good morning",
+      "detail": "bar on your back, flat back · 3×10"
+     },
+     {
+      "nom": "Donkey kick",
+      "detail": "on the floor, knee bent · 3×15 per leg"
+     }
+    ],
+    "pied": "keep **2 exercises** per session"
+   },
+   "sr": {
+    "titre": "veliki gluteus",
+    "sous_titre": "više od hip thrusta",
+    "cartes": [
+     {
+      "nom": "Bugarski čučanj",
+      "detail": "zadnja noga na klupi · 3×8-10 po nozi"
+     },
+     {
+      "nom": "Step-up",
+      "detail": "bučice, na klupu · 3×10 po nozi"
+     },
+     {
+      "nom": "Good morning",
+      "detail": "šipka na leđima, ravna leđa · 3×10"
+     },
+     {
+      "nom": "Donkey kick",
+      "detail": "na podu, koleno savijeno · 3×15 po nozi"
+     }
+    ],
+    "pied": "zadrži **2 vežbe** po treningu"
+   },
+   "hu": {
+    "titre": "nagy farizom",
+    "sous_titre": "a hip thruston túl",
+    "cartes": [
+     {
+      "nom": "Bolgár guggolás",
+      "detail": "hátsó láb a padon · 3×8-10 lábanként"
+     },
+     {
+      "nom": "Step-up",
+      "detail": "kézisúlyzókkal, padra · 3×10 lábanként"
+     },
+     {
+      "nom": "Good morning",
+      "detail": "rúd a háton, egyenes háttal · 3×10"
+     },
+     {
+      "nom": "Donkey kick",
+      "detail": "a földön, hajlított térddel · 3×15 lábanként"
+     }
+    ],
+    "pied": "edzésenként **2 gyakorlat** elég"
+   },
+   "it": {
+    "titre": "grande gluteo",
+    "sous_titre": "oltre l’hip thrust",
+    "cartes": [
+     {
+      "nom": "Squat bulgaro",
+      "detail": "piede dietro su una panca · 3×8-10 per gamba"
+     },
+     {
+      "nom": "Step-up",
+      "detail": "manubri, su una panca · 3×10 per gamba"
+     },
+     {
+      "nom": "Good morning",
+      "detail": "bilanciere sulle spalle, schiena dritta · 3×10"
+     },
+     {
+      "nom": "Donkey kick",
+      "detail": "a terra, ginocchio piegato · 3×15 per gamba"
+     }
+    ],
+    "pied": "tieni **2 esercizi** per allenamento"
+   },
+   "ro": {
+    "titre": "fesierul mare",
+    "sous_titre": "dincolo de hip thrust",
+    "cartes": [
+     {
+      "nom": "Genuflexiuni bulgărești",
+      "detail": "piciorul din spate pe bancă · 3×8-10 pe picior"
+     },
+     {
+      "nom": "Step-up",
+      "detail": "cu gantere, pe bancă · 3×10 pe picior"
+     },
+     {
+      "nom": "Good morning",
+      "detail": "bara pe spate, spatele drept · 3×10"
+     },
+     {
+      "nom": "Donkey kick",
+      "detail": "pe sol, genunchiul îndoit · 3×15 pe picior"
+     }
+    ],
+    "pied": "păstrează **2 exerciții** pe antrenament"
+   },
+   "de": {
+    "titre": "großer gesäßmuskel",
+    "sous_titre": "mehr als Hip Thrusts",
+    "cartes": [
+     {
+      "nom": "Bulgarische Kniebeuge",
+      "detail": "hinterer Fuß auf der Bank · 3×8-10 pro Bein"
+     },
+     {
+      "nom": "Step-up",
+      "detail": "Kurzhanteln, auf eine Bank · 3×10 pro Bein"
+     },
+     {
+      "nom": "Good Morning",
+      "detail": "Stange auf dem Rücken, gerader Rücken · 3×10"
+     },
+     {
+      "nom": "Donkey Kick",
+      "detail": "am Boden, Knie gebeugt · 3×15 pro Bein"
+     }
+    ],
+    "pied": "behalte **2 Übungen** pro Training"
+   }
+  },
+  {
+   "type": "calyra",
+   "numero": "03",
+   "fr": {
+    "titre": [
+     "calories &",
+     "protéines"
+    ],
+    "texte": "Varier tes exercices, c’est la moitié du travail ; l’autre moitié, c’est ton assiette : des protéines à chaque repas, sans rien t’interdire. Moi, je prends mes repas en photo sur **l’appli Calyra** et je vois tout de suite mes protéines et mes macros.",
+    "carte": {
+     "calories": "Calories",
+     "proteines": "Protéines",
+     "lipides": "Lipides",
+     "glucides": "Glucides"
+    }
+   },
+   "en": {
+    "titre": [
+     "calories &",
+     "protein"
+    ],
+    "texte": "Switching up your exercises is half the work; the other half is your plate: protein at every meal, without banning anything. I snap my meals on **the Calyra app** and instantly see my protein and macros.",
+    "carte": {
+     "calories": "Calories",
+     "proteines": "Protein",
+     "lipides": "Fat",
+     "glucides": "Carbs"
+    }
+   },
+   "sr": {
+    "titre": [
+     "kalorije &",
+     "proteini"
+    ],
+    "texte": "Menjanje vežbi je pola posla, druga polovina je tvoj tanjir: proteini u svakom obroku, bez zabrana. Ja slikam svoje obroke u **aplikaciji Calyra** i odmah vidim proteine i makroe.",
+    "carte": {
+     "calories": "Kalorije",
+     "proteines": "Proteini",
+     "lipides": "Masti",
+     "glucides": "Ugljeni hidrati"
+    }
+   },
+   "hu": {
+    "titre": [
+     "kalória &",
+     "fehérje"
+    ],
+    "texte": "A gyakorlatok váltogatása a munka fele, a másik fele a tányérod: fehérje minden étkezésnél, tiltások nélkül. Én egy fotót csinálok a tányéromról a **Calyra alkalmazásban**, és máris látom a fehérjét és a makróimat.",
+    "carte": {
+     "calories": "Kalória",
+     "proteines": "Fehérje",
+     "lipides": "Zsír",
+     "glucides": "Szénhidrát"
+    }
+   },
+   "it": {
+    "titre": [
+     "calorie &",
+     "proteine"
+    ],
+    "texte": "Variare gli esercizi è metà del lavoro, l’altra metà è il piatto: proteine a ogni pasto, senza vietarti niente. Io fotografo i miei pasti con **l’app Calyra** e vedo subito proteine e macro.",
+    "carte": {
+     "calories": "Calorie",
+     "proteines": "Proteine",
+     "lipides": "Grassi",
+     "glucides": "Carboidrati"
+    }
+   },
+   "ro": {
+    "titre": [
+     "calorii &",
+     "proteine"
+    ],
+    "texte": "Să variezi exercițiile e jumătate din treabă, cealaltă jumătate e farfuria: proteine la fiecare masă, fără să-ți interzici nimic. Eu îmi fotografiez mesele în **aplicația Calyra** și văd imediat proteinele și macronutrienții.",
+    "carte": {
+     "calories": "Calorii",
+     "proteines": "Proteine",
+     "lipides": "Grăsimi",
+     "glucides": "Carbohidrați"
+    }
+   },
+   "de": {
+    "titre": [
+     "kalorien &",
+     "protein"
+    ],
+    "texte": "Abwechslung bei den Übungen ist die halbe Arbeit, die andere Hälfte ist dein Teller: Protein zu jeder Mahlzeit, ohne dir etwas zu verbieten. Ich fotografiere meine Mahlzeiten in der **Calyra-App** und sehe sofort mein Protein und meine Makros.",
+    "carte": {
+     "calories": "Kalorien",
+     "proteines": "Protein",
+     "lipides": "Fett",
+     "glucides": "Kohlenhydrate"
+    }
+   }
+  },
+  {
+   "type": "grille",
+   "numero": "04",
+   "cartes": [
+    {
+     "image": "images/exercices/abduction-poulie.jpg"
+    },
+    {
+     "image": "images/exercices/elevation-laterale-allongee.jpg"
+    },
+    {
+     "image": "images/exercices/machine-abducteurs.jpg"
+    },
+    {
+     "image": "images/exercices/marche-laterale-elastique.jpg"
+    }
+   ],
+   "fr": {
+    "titre": "moyen fessier",
+    "sous_titre": "le haut · l’arrondi",
+    "cartes": [
+     {
+      "nom": "Abduction à la poulie",
+      "detail": "debout, jambe tendue · 3×12"
+     },
+     {
+      "nom": "Élévation latérale allongée",
+      "detail": "pointe de pied vers le bas · 3×15"
+     },
+     {
+      "nom": "Machine abducteurs",
+      "detail": "buste droit · 3×15"
+     },
+     {
+      "nom": "Marche latérale",
+      "detail": "en demi-squat, élastique · 3×12 pas"
+     }
+    ],
+    "pied": "garde **1 à 2 exercices** par séance"
+   },
+   "en": {
+    "titre": "glute med",
+    "sous_titre": "the top · the curve",
+    "cartes": [
+     {
+      "nom": "Cable hip abduction",
+      "detail": "standing, leg straight · 3×12"
+     },
+     {
+      "nom": "Side-lying leg raise",
+      "detail": "toes pointing down · 3×15"
+     },
+     {
+      "nom": "Abductor machine",
+      "detail": "torso upright · 3×15"
+     },
+     {
+      "nom": "Lateral band walk",
+      "detail": "in a half squat · 3×12 steps"
+     }
+    ],
+    "pied": "keep **1 to 2 exercises** per session"
+   },
+   "sr": {
+    "titre": "srednji gluteus",
+    "sous_titre": "gornji deo · oblina",
+    "cartes": [
+     {
+      "nom": "Abdukcija na sajli",
+      "detail": "stojeći, ispružena noga · 3×12"
+     },
+     {
+      "nom": "Bočno podizanje noge",
+      "detail": "prsti nadole · 3×15"
+     },
+     {
+      "nom": "Mašina za abduktore",
+      "detail": "uspravan trup · 3×15"
+     },
+     {
+      "nom": "Bočni hod sa trakom",
+      "detail": "u polučučnju · 3×12 koraka"
+     }
+    ],
+    "pied": "zadrži **1 do 2 vežbe** po treningu"
+   },
+   "hu": {
+    "titre": "középső farizom",
+    "sous_titre": "felső rész · ív",
+    "cartes": [
+     {
+      "nom": "Csiga-combtávolítás",
+      "detail": "állva, nyújtott lábbal · 3×12"
+     },
+     {
+      "nom": "Oldalfekvéses lábemelés",
+      "detail": "lábfej lefelé · 3×15"
+     },
+     {
+      "nom": "Combtávolító gép",
+      "detail": "egyenes törzzsel · 3×15"
+     },
+     {
+      "nom": "Oldalazás gumiszalaggal",
+      "detail": "félguggolásban · 3×12 lépés"
+     }
+    ],
+    "pied": "edzésenként **1-2 gyakorlat** elég"
+   },
+   "it": {
+    "titre": "medio gluteo",
+    "sous_titre": "la parte alta · la curva",
+    "cartes": [
+     {
+      "nom": "Abduzione al cavo",
+      "detail": "in piedi, gamba tesa · 3×12"
+     },
+     {
+      "nom": "Slanci laterali da sdraiata",
+      "detail": "punta del piede in giù · 3×15"
+     },
+     {
+      "nom": "Macchina abduttori",
+      "detail": "busto dritto · 3×15"
+     },
+     {
+      "nom": "Camminata laterale",
+      "detail": "in mezzo squat · 3×12 passi"
+     }
+    ],
+    "pied": "tieni **1 o 2 esercizi** per allenamento"
+   },
+   "ro": {
+    "titre": "fesierul mijlociu",
+    "sous_titre": "partea de sus · rotunjimea",
+    "cartes": [
+     {
+      "nom": "Abducție la scripete",
+      "detail": "în picioare, piciorul întins · 3×12"
+     },
+     {
+      "nom": "Ridicări laterale din culcat",
+      "detail": "vârful piciorului în jos · 3×15"
+     },
+     {
+      "nom": "Aparat abductori",
+      "detail": "bustul drept · 3×15"
+     },
+     {
+      "nom": "Pași laterali cu bandă",
+      "detail": "în semi-genuflexiune · 3×12 pași"
+     }
+    ],
+    "pied": "păstrează **1-2 exerciții** pe antrenament"
+   },
+   "de": {
+    "titre": "mittlerer gesäßmuskel",
+    "sous_titre": "oben · die Rundung",
+    "cartes": [
+     {
+      "nom": "Abduktion am Kabelzug",
+      "detail": "im Stehen, Bein gestreckt · 3×12"
+     },
+     {
+      "nom": "Seitliches Beinheben",
+      "detail": "Fußspitze nach unten · 3×15"
+     },
+     {
+      "nom": "Abduktorenmaschine",
+      "detail": "Oberkörper aufrecht · 3×15"
+     },
+     {
+      "nom": "Seitwärtsgehen mit Band",
+      "detail": "in der halben Kniebeuge · 3×12 Schritte"
+     }
+    ],
+    "pied": "behalte **1 bis 2 Übungen** pro Training"
+   }
+  },
+  {
+   "type": "grille",
+   "numero": "05",
+   "cartes": [
+    {
+     "image": "images/exercices/clamshell.jpg"
+    },
+    {
+     "image": "images/exercices/souleve-de-terre-unilateral.jpg"
+    },
+    {
+     "image": "images/exercices/pont-fessier-unilateral.jpg"
+    },
+    {
+     "image": "images/exercices/fentes-arriere.jpg"
+    }
+   ],
+   "fr": {
+    "titre": "petit fessier",
+    "sous_titre": "stabilité · hanche",
+    "cartes": [
+     {
+      "nom": "Clamshell",
+      "detail": "élastique au-dessus des genoux · 3×15"
+     },
+     {
+      "nom": "Soulevé de terre unilatéral",
+      "detail": "hanches bien alignées · 3×10"
+     },
+     {
+      "nom": "Pont fessier unilatéral",
+      "detail": "pause en haut · 3×12"
+     },
+     {
+      "nom": "Fentes arrière",
+      "detail": "le bassin stable · 3×10 par jambe"
+     }
+    ],
+    "pied": "garde **1 exercice** par séance"
+   },
+   "en": {
+    "titre": "glute min",
+    "sous_titre": "stability · hip",
+    "cartes": [
+     {
+      "nom": "Clamshell",
+      "detail": "band above the knees · 3×15"
+     },
+     {
+      "nom": "Single-leg deadlift",
+      "detail": "hips kept level · 3×10"
+     },
+     {
+      "nom": "Single-leg glute bridge",
+      "detail": "pause at the top · 3×12"
+     },
+     {
+      "nom": "Reverse lunges",
+      "detail": "pelvis steady · 3×10 per leg"
+     }
+    ],
+    "pied": "keep **1 exercise** per session"
+   },
+   "sr": {
+    "titre": "mali gluteus",
+    "sous_titre": "stabilnost · kuk",
+    "cartes": [
+     {
+      "nom": "Clamshell",
+      "detail": "traka iznad kolena · 3×15"
+     },
+     {
+      "nom": "Jednonožno mrtvo dizanje",
+      "detail": "kukovi u ravni · 3×10"
+     },
+     {
+      "nom": "Most na jednoj nozi",
+      "detail": "pauza gore · 3×12"
+     },
+     {
+      "nom": "Iskoraci unazad",
+      "detail": "stabilna karlica · 3×10 po nozi"
+     }
+    ],
+    "pied": "zadrži **1 vežbu** po treningu"
+   },
+   "hu": {
+    "titre": "kis farizom",
+    "sous_titre": "stabilitás · csípő",
+    "cartes": [
+     {
+      "nom": "Clamshell",
+      "detail": "szalag a térd felett · 3×15"
+     },
+     {
+      "nom": "Egylábas felhúzás",
+      "detail": "egyenes csípővel · 3×10"
+     },
+     {
+      "nom": "Egylábas csípőemelés",
+      "detail": "fent kitartva · 3×12"
+     },
+     {
+      "nom": "Hátra kitörés",
+      "detail": "stabil medencével · 3×10 lábanként"
+     }
+    ],
+    "pied": "edzésenként **1 gyakorlat** elég"
+   },
+   "it": {
+    "titre": "piccolo gluteo",
+    "sous_titre": "stabilità · anca",
+    "cartes": [
+     {
+      "nom": "Clamshell",
+      "detail": "elastico sopra le ginocchia · 3×15"
+     },
+     {
+      "nom": "Stacco su una gamba",
+      "detail": "bacino allineato · 3×10"
+     },
+     {
+      "nom": "Ponte glutei su una gamba",
+      "detail": "pausa in alto · 3×12"
+     },
+     {
+      "nom": "Affondi indietro",
+      "detail": "bacino stabile · 3×10 per gamba"
+     }
+    ],
+    "pied": "tieni **1 esercizio** per allenamento"
+   },
+   "ro": {
+    "titre": "fesierul mic",
+    "sous_titre": "stabilitate · șold",
+    "cartes": [
+     {
+      "nom": "Clamshell",
+      "detail": "banda deasupra genunchilor · 3×15"
+     },
+     {
+      "nom": "Îndreptări pe un picior",
+      "detail": "bazinul drept · 3×10"
+     },
+     {
+      "nom": "Pod fesier pe un picior",
+      "detail": "pauză sus · 3×12"
+     },
+     {
+      "nom": "Fandări înapoi",
+      "detail": "bazinul stabil · 3×10 pe picior"
+     }
+    ],
+    "pied": "păstrează **1 exercițiu** pe antrenament"
+   },
+   "de": {
+    "titre": "kleiner gesäßmuskel",
+    "sous_titre": "Stabilität · Hüfte",
+    "cartes": [
+     {
+      "nom": "Clamshell",
+      "detail": "Band über den Knien · 3×15"
+     },
+     {
+      "nom": "Einbeiniges Kreuzheben",
+      "detail": "Hüfte gerade · 3×10"
+     },
+     {
+      "nom": "Einbeinige Glute Bridge",
+      "detail": "oben kurz halten · 3×12"
+     },
+     {
+      "nom": "Ausfallschritte rückwärts",
+      "detail": "Becken stabil · 3×10 pro Bein"
+     }
+    ],
+    "pied": "behalte **1 Übung** pro Training"
+   }
+  }
+ ]
+}

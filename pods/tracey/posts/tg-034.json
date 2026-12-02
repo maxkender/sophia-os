@@ -37,10 +37,10 @@
   "titre": "original sound",
   "url": "https://www.tiktok.com/music/original-sound-7695559841083427592"
  },
- "notes": "Full test (pas de post source) : « 10/10 hobbies that make adhd life easier », une accroche jamais faite chez nous, au format « 10/10 … if you have adhd » de @traceygreen589 (sa famille à 705 k, 532 k, 169 k). Couverture : une IRM neuve, propre à ce post (irm-034). Slide Atala sur une photo de course de la banque (7a7931d2), slide Artura sur un tableau ou un musée de la banque (3fbb1c94), cta B pour les deux. Les autres loisirs en Seedream.",
+ "notes": "Full test (pas de post source) : « 10/10 hobbies that make adhd life easier », une accroche jamais faite chez nous, au format « 10/10 … if you have adhd » de @traceygreen589 (sa famille à 705 k, 532 k, 169 k). Couverture : une IRM neuve, propre à ce post (irm-034). Slide Atala sur une photo de course de la banque (7a7931d2), slide Artura sur un tableau ou un musée de la banque (3fbb1c94), cta B pour les deux. Les autres loisirs en Seedream. · 01/12 : la slide Atala devient une slide Calyra (« healthy meal prep », angle « manger plus sain, comprendre son assiette » d'Adrien, photo de repas de la banque, sans logo ni « pro tip »).",
  "banque": {
-  "images/banque/c-trio.jpg": "7a7931d2-69ad-4898-ab62-e7e752b2f918",
-  "images/banque/a-galerie-silhouette.jpg": "3fbb1c94-726e-4318-9bea-1881cfea26e3"
+  "images/banque/a-galerie-silhouette.jpg": "3fbb1c94-726e-4318-9bea-1881cfea26e3",
+  "images/banque/repas-034.jpg": "0ee58d17-4091-4e48-8243-d09d9c58a53a"
  },
  "slides": [
   {
@@ -223,136 +223,136 @@
    }
   },
   {
-   "type": "atala",
-   "photo": "images/banque/c-trio.jpg",
+   "type": "calyra",
+   "photo": "images/banque/repas-034.jpg",
    "cadrage": {
-    "y": 0.82
+    "y": 0.5
    },
    "en": {
-    "nom": "a running group",
-    "accroche": "friends who _wait for you_",
+    "nom": "healthy meal prep",
+    "accroche": "future you _says thank you_",
     "colonne": [
-     "running with a group gives your week structure, and a plan makes every run count",
-     "_pro tip_: atala builds my runs around my goal and adjusts them every week"
+     "food that's already cooked and balanced is one less thing between you and a decent day",
+     "i snap each box with the calyra app on sunday, then i don't think about it"
     ],
-    "chute": "same time, same place, every week"
-   },
-   "bg": {
-    "nom": "група за бягане",
-    "accroche": "приятели, които _те чакат_",
-    "colonne": [
-     "бягането с група дава структура на седмицата ти, а планът прави всяко бягане полезно",
-     "_съвет_: atala нагласява бяганията ми около целта ми и ги променя всяка седмица"
-    ],
-    "chute": "същия час, същото място, всяка седмица"
-   },
-   "cs": {
-    "nom": "běžecká skupina",
-    "accroche": "kamarádi, kteří _na tebe čekají_",
-    "colonne": [
-     "běh ve skupině dá týdnu strukturu a plán dá každému běhu smysl",
-     "_tip_: aplikace atala staví moje běhy podle mého cíle a každý týden je upravuje"
-    ],
-    "chute": "stejný čas, stejné místo, každý týden"
+    "chute": "cook on sunday, portion into four boxes"
    },
    "de": {
-    "nom": "eine laufgruppe",
-    "accroche": "freunde, die _auf dich warten_",
+    "nom": "gesundes meal prep",
+    "accroche": "dein zukunfts-ich _sagt danke_",
     "colonne": [
-     "laufen in der gruppe gibt deiner woche struktur, und ein plan lässt jeden lauf zählen",
-     "_pro tipp_: atala baut meine läufe um mein ziel herum und passt sie jede woche an"
+     "schon gekochtes, ausgewogenes essen ist eine hürde weniger zwischen dir und einem guten tag",
+     "ich fotografiere jede box sonntags mit der calyra-app, dann denke ich nicht mehr dran"
     ],
-    "chute": "gleiche zeit, gleicher ort, jede woche"
+    "chute": "sonntags kochen, in vier boxen teilen"
    },
-   "el": {
-    "nom": "μια ομάδα τρεξίματος",
-    "accroche": "φίλες που _σε περιμένουν_",
+   "bg": {
+    "nom": "здравословно meal prep",
+    "accroche": "бъдещото ти аз _ти благодари_",
     "colonne": [
-     "το τρέξιμο σε ομάδα δίνει δομή στην εβδομάδα, και ένα πλάνο κάνει κάθε τρέξιμο να μετράει",
-     "_μικρό tip_: το atala χτίζει τα τρεξίματά μου γύρω από τον στόχο μου και τα προσαρμόζει κάθε εβδομάδα"
+     "вече сготвената балансирана храна е едно нещо по-малко между теб и един нормален ден",
+     "снимам всяка кутия с приложението calyra в неделя и после не мисля за нея"
     ],
-    "chute": "ίδια ώρα, ίδιο μέρος, κάθε εβδομάδα"
-   },
-   "es-419": {
-    "nom": "un grupo de running",
-    "accroche": "amigas que _te esperan_",
-    "colonne": [
-     "correr en grupo le da estructura a tu semana, y un plan hace que cada salida cuente",
-     "_tip extra_: atala arma mis carreras según mi meta y las ajusta cada semana"
-    ],
-    "chute": "misma hora, mismo lugar, cada semana"
-   },
-   "fr": {
-    "nom": "un groupe de course",
-    "accroche": "des amies qui _t'attendent_",
-    "colonne": [
-     "courir en groupe structure ta semaine, et un plan fait compter chaque sortie",
-     "_petite astuce_: atala construit mes sorties autour de mon objectif et les ajuste chaque semaine"
-    ],
-    "chute": "même heure, même endroit, chaque semaine"
-   },
-   "hu": {
-    "nom": "futócsoport",
-    "accroche": "barátok, akik _várnak rád_",
-    "colonne": [
-     "egy csoporttal futni szerkezetet ad a hétnek, a terv pedig minden futást számít",
-     "_pro tip_: az atala a célomhoz igazítja a futásaimat, és minden héten finomít rajtuk"
-    ],
-    "chute": "ugyanaz az idő, ugyanaz a hely, minden héten"
-   },
-   "it": {
-    "nom": "un gruppo di corsa",
-    "accroche": "amiche che _ti aspettano_",
-    "colonne": [
-     "correre in gruppo dà struttura alla settimana, e un piano fa contare ogni uscita",
-     "_piccolo consiglio_: atala costruisce le mie corse intorno al mio obiettivo e le adatta ogni settimana"
-    ],
-    "chute": "stessa ora, stesso posto, ogni settimana"
-   },
-   "lv": {
-    "nom": "skriešanas grupa",
-    "accroche": "draugi, kas _tevi gaida_",
-    "colonne": [
-     "skriešana grupā dod nedēļai struktūru, un plāns padara katru skrējienu nozīmīgu",
-     "_padoms_: lietotne atala veido manus skrējienus pēc mana mērķa un katru nedēļu tos pielāgo"
-    ],
-    "chute": "tas pats laiks, tā pati vieta, katru nedēļu"
-   },
-   "pt-BR": {
-    "nom": "um grupo de corrida",
-    "accroche": "amigos que _te esperam_",
-    "colonne": [
-     "correr em grupo dá estrutura à semana, e um plano faz cada corrida valer",
-     "_dica_: o atala monta minhas corridas em torno do meu objetivo e ajusta toda semana"
-    ],
-    "chute": "mesmo horário, mesmo lugar, toda semana"
+    "chute": "готви в неделя, раздели в четири кутии"
    },
    "ro": {
-    "nom": "un grup de alergare",
-    "accroche": "prieteni care _te așteaptă_",
+    "nom": "meal prep sănătos",
+    "accroche": "tu din viitor _îți mulțumești_",
     "colonne": [
-     "alergatul în grup îți dă structură în săptămână, iar un plan face fiecare alergare să conteze",
-     "_sfat_: aplicația atala îmi construiește alergările după obiectivul meu și le ajustează în fiecare săptămână"
+     "mâncarea deja gătită și echilibrată e un lucru în minus între tine și o zi bună",
+     "fotografiez fiecare caserolă cu aplicația calyra duminica, apoi nu mă mai gândesc"
     ],
-    "chute": "aceeași oră, același loc, în fiecare săptămână"
+    "chute": "gătește duminică, împarte în patru caserole"
+   },
+   "hu": {
+    "nom": "egészséges meal prep",
+    "accroche": "a jövőbeli éned _megköszöni_",
+    "colonne": [
+     "a már megfőzött, kiegyensúlyozott étel eggyel kevesebb akadály egy jó nap előtt",
+     "vasárnap a calyra alkalmazással fotózok le minden dobozt, aztán nem gondolok rá"
+    ],
+    "chute": "főzz vasárnap, oszd négy dobozba"
    },
    "sr": {
-    "nom": "grupa za trčanje",
-    "accroche": "prijatelji koji _te čekaju_",
+    "nom": "zdrava priprema obroka",
+    "accroche": "budući ti _kaže hvala_",
     "colonne": [
-     "trčanje sa grupom daje nedelji strukturu, a plan čini da se svako trčanje računa",
-     "_pro tip_: atala pravi moja trčanja prema mom cilju i prilagođava ih svake nedelje"
+     "hrana koja je već skuvana i izbalansirana je jedna prepreka manje do dobrog dana",
+     "u nedelju slikam svaku kutiju aplikacijom calyra i onda ne mislim o tome"
     ],
-    "chute": "isto vreme, isto mesto, svake nedelje"
+    "chute": "kuvaj u nedelju, podeli u četiri kutije"
+   },
+   "pt-BR": {
+    "nom": "marmitas saudáveis",
+    "accroche": "o você do futuro _agradece_",
+    "colonne": [
+     "comida já pronta e equilibrada é um obstáculo a menos entre você e um dia bom",
+     "no domingo fotografo cada marmita com o app calyra e depois nem penso nisso"
+    ],
+    "chute": "cozinhe no domingo, divida em quatro potes"
+   },
+   "fr": {
+    "nom": "un meal prep sain",
+    "accroche": "le toi du futur _te remercie_",
+    "colonne": [
+     "un repas déjà cuisiné et équilibré, c'est un obstacle de moins entre toi et une bonne journée",
+     "je prends chaque boîte avec l'appli calyra le dimanche, puis je n'y pense plus"
+    ],
+    "chute": "cuisine le dimanche, répartis en quatre boîtes"
+   },
+   "it": {
+    "nom": "meal prep sano",
+    "accroche": "il te del futuro _ti ringrazia_",
+    "colonne": [
+     "cibo già cotto ed equilibrato è un ostacolo in meno tra te e una buona giornata",
+     "fotografo ogni contenitore con l'app calyra la domenica, poi non ci penso più"
+    ],
+    "chute": "cucina la domenica, dividi in quattro contenitori"
+   },
+   "es-419": {
+    "nom": "meal prep sano",
+    "accroche": "tu yo del futuro _te agradece_",
+    "colonne": [
+     "comida ya cocinada y balanceada es un obstáculo menos entre tú y un buen día",
+     "fotografío cada tupper con la app calyra el domingo y ya no lo pienso"
+    ],
+    "chute": "cocina el domingo, reparte en cuatro tuppers"
+   },
+   "el": {
+    "nom": "υγιεινό meal prep",
+    "accroche": "ο μελλοντικός εαυτός _σε ευχαριστεί_",
+    "colonne": [
+     "φαγητό ήδη μαγειρεμένο κι ισορροπημένο είναι ένα εμπόδιο λιγότερο ανάμεσα σε σένα και μια καλή μέρα",
+     "φωτογραφίζω κάθε ταπεράκι με την εφαρμογή calyra την κυριακή και δεν το σκέφτομαι"
+    ],
+    "chute": "μαγείρεψε κυριακή, μοίρασε σε τέσσερα ταπεράκια"
    },
    "tr": {
-    "nom": "koşu grubu",
-    "accroche": "_seni bekleyen_ arkadaşlar",
+    "nom": "sağlıklı yemek hazırlığı",
+    "accroche": "gelecekteki sen _teşekkür eder_",
     "colonne": [
-     "bir grupla koşmak haftana düzen verir, bir plan da her koşuyu değerli kılar",
-     "_ipucu_: atala uygulaması koşularımı hedefime göre kuruyor ve her hafta ayarlıyor"
+     "önceden pişmiş dengeli yemek, seninle iyi bir gün arasındaki engellerden biri eksik demek",
+     "pazar günü her kutuyu calyra uygulamasıyla çekiyorum, sonra hiç düşünmüyorum"
     ],
-    "chute": "aynı saat, aynı yer, her hafta"
+    "chute": "pazar pişir, dört kutuya böl"
+   },
+   "lv": {
+    "nom": "veselīga ēdiena gatavošana",
+    "accroche": "nākotnes tu _saka paldies_",
+    "colonne": [
+     "jau gatavs un sabalansēts ēdiens ir viens šķērslis mazāk starp tevi un labu dienu",
+     "svētdien nofotografēju katru kastīti ar lietotni calyra un vairs par to nedomāju"
+    ],
+    "chute": "gatavo svētdien, sadali četrās kastītēs"
+   },
+   "cs": {
+    "nom": "zdravé předvaření",
+    "accroche": "budoucí ty _ti poděkuje_",
+    "colonne": [
+     "už uvařené a vyvážené jídlo je o jednu překážku míň mezi tebou a slušným dnem",
+     "v neděli vyfotím každou krabičku v aplikaci calyra a pak to neřeším"
+    ],
+    "chute": "uvař v neděli, rozděl do čtyř krabiček"
    }
   },
   {

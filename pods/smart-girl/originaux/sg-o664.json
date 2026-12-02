@@ -1,0 +1,62 @@
+{
+ "source_id": "sg-o664",
+ "type_bleo": "full_test",
+ "titre": "what first class on the titanic was really like #titanic #history #luxury #smartgirl #didyouknow",
+ "musique_titre": "i love this song",
+ "musique_url": "https://www.tiktok.com/music/i-love-this-song-7305905594472024865",
+ "inspirations": [
+  "905ac33d-906a-4223-9d93-29df2e258b6f"
+ ],
+ "notes": "cta A. Full test 11/15 (la jauge en demande 15 sur 37) : accroche jamais faite chez nous (« titanic » absent des accroches du label et de nos originaux). Angle de placement appliqué. Accroches écrites : « what first class on the titanic was really like » (retenue : luxe + drame), « titanic facts » (écartée : sèche), « famous ships » (écartée : proche des naufrages déjà faits). Faits vérifiés : une piscine chauffée et des bains turcs, un court de squash, le Café Parisien, un restaurant à la carte sur le modèle du Ritz, le dernier dîner de première classe (une dizaine de plats, dont huîtres), seulement 20 canots pour plus de 2 200 personnes. Sophia sur le dernier à la première personne (cta A). CTA : cta A = dernier item, à la première personne ; cta B = au milieu du deck, sur un fait ou une histoire ; cta C = l'appli comme rituel à la place du scroll (« an app like Sophia »). Le texte de base ne cite jamais Sophia ; la version Sophia est dans texte_sophia.",
+ "slides": [
+  {
+   "position": 1,
+   "media_id": "b2c1577c",
+   "texte_overlay": "what first class on the titanic\nwas really like",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7671621634410777877/1.jpg"
+  },
+  {
+   "position": 2,
+   "media_id": "ba5590e7",
+   "texte_overlay": "a heated swimming pool",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7671621634410777877/2.jpg"
+  },
+  {
+   "position": 3,
+   "media_id": "bde3c7c4",
+   "texte_overlay": "turkish baths",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7671621634410777877/3.jpg"
+  },
+  {
+   "position": 4,
+   "media_id": "665366ce",
+   "texte_overlay": "a squash court",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7671621634410777877/4.jpg"
+  },
+  {
+   "position": 5,
+   "media_id": "afc5c625",
+   "texte_overlay": "café parisien\n\na french café on deck.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7671621634410777877/5.jpg"
+  },
+  {
+   "position": 6,
+   "media_id": "b1e894c9",
+   "texte_overlay": "the last dinner\n\nabout ten courses, oysters first.\ni read the menu this morning.",
+   "texte_sophia": "the last dinner\n\nabout ten courses, oysters first. i read the menu\non an app like Sophia.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7671621634410777877/6.jpg"
+  },
+  {
+   "position": 7,
+   "media_id": "4373a342",
+   "texte_overlay": "and only 20 lifeboats",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7671621634410777877/7.jpg"
+  },
+  {
+   "position": 8,
+   "media_id": "612fe9e1",
+   "texte_overlay": "save this",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7671621634410777877/8.jpg"
+  }
+ ]
+}

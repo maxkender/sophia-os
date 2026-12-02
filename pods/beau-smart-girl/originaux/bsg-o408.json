@@ -1,0 +1,63 @@
+{
+  "source_id": "bsg-o408",
+  "type_bleo": "declinaison",
+  "parent_contenu_id": "f803a2d4-058e-4ddc-8329-6d504b0898ec",
+  "titre": "comment être belle et avoir de la conversation (les deux, oui) #glowup #culture #pourtoi",
+  "musique_titre": "effycore",
+  "musique_url": "https://www.tiktok.com/music/effycore-7668805365308114961",
+  "inspirations": [
+    "f803a2d4-058e-4ddc-8329-6d504b0898ec"
+  ],
+  "notes": "G2, déclinaison de f803a2d4 (« comment être jolie et vraiment intéressante en même temps », G1 gagnante, génération 1 en français ; meilleur passage ru 4 k vues, r 2,14), en français, 1re déclinaison de cette famille. Accroche reformulée : « comment être belle et avoir de la conversation (les deux, oui) ». cta C. Idées neuves (rien de bsg-o389). Angle : confiance. Routine du 2/12 sur BLEO (par_jour 18 ; angle de placement du label lu avec node ../angle.mjs et appliqué à la slide Sophia ; toute la banque d'images, slide Sophia jamais sur une personne reconnaissable ni sur une appli concurrente ; son en rotation ; validation automatique à 1 h, donc aperçus relus avant dépôt). Jauge : 6 full tests et 12 déclinaisons ; seules les lignes 1 à 6 de la boîte se déclinent, donc 6 déclinaisons et 12 full tests. Lignes sautées : 7, 15 (« backed by science »), 8 et 10 (accroches de plus de 120 caractères), 9 (accroche exigée bancale), 11 (« tinas ai »), 12 (« neurosciences »), 13 (« je notes »), 14 (« ge things »).",
+  "slides": [
+    {
+      "position": 1,
+      "media_id": "36e621de",
+      "texte_overlay": "comment être belle\net avoir de la conversation\n(les deux, oui)",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    },
+    {
+      "position": 2,
+      "media_id": "9d196f27",
+      "texte_overlay": "si tu ne testes qu'un truc de cette liste :\napprendre un truc sur le monde chaque matin, pendant 7 jours.\ntu me diras.",
+      "texte_sophia": "si tu ne testes qu'un truc de cette liste :\nl'appli Sophia chaque matin, pendant 7 jours.\ntu me diras.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    },
+    {
+      "position": 3,
+      "media_id": "972eab07",
+      "texte_overlay": "1. soigner ses mains et ses mots\n\nles deux se remarquent\nau premier café.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    },
+    {
+      "position": 4,
+      "media_id": "945ef704",
+      "texte_overlay": "2. avoir un livre préféré à défendre\n\net savoir dire pourquoi.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    },
+    {
+      "position": 5,
+      "media_id": "42a778c4",
+      "texte_overlay": "3. s'habiller pour soi\n\net parler de ce qu'on aime\navec la même assurance.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    },
+    {
+      "position": 6,
+      "media_id": "9516b49b",
+      "texte_overlay": "4. écouter vraiment\n\nun regard attentif\nvaut tous les rouges à lèvres.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    },
+    {
+      "position": 7,
+      "media_id": "943d4c06",
+      "texte_overlay": "5. rester curieuse\n\nla beauté attire,\nla curiosité fait rester.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    },
+    {
+      "position": 8,
+      "media_id": "333d4b21",
+      "texte_overlay": "laquelle tu adoptes en premier ?",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    }
+  ]
+}

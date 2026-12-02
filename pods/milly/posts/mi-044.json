@@ -1,0 +1,741 @@
+{
+ "id": "mi-044",
+ "source": {
+  "url": "https://www.tiktok.com/@bdnf.milly/photo/7684514161577053471",
+  "vues": 310800,
+  "publie_le": "2026-09-24",
+  "accroche": "How to / Study / for 10+ / Hours"
+ },
+ "fond": "noir",
+ "type_bleo": "declinaison",
+ "parent_contenu_id": "23678c06-0d63-4265-a6dd-f75c9eba7546",
+ "musique": {
+  "titre": "original sound - glow 💯",
+  "url": "https://www.tiktok.com/music/original-sound-7605402756827941640"
+ },
+ "notes": "Déclinaison G2 de mi-025 « How to Train your Intelligence » (ligne 1 de la boîte du 02/12, 3/3 ; passages es-419 2,5 k vues r 3,4) : même promesse, autres mots (« How to build a Smarter Brain »), autres conseils que mi-001, mi-025, mi-038 et mi-041, autres images, autre fond, autre CTA. Slide Sophia (3) : une leçon chaque soir comme un entraînement, logo seul ; cta B. Faits vérifiés : dix minutes de conversation ont amélioré les performances à des tâches cognitives autant que dix minutes d'activités intellectuelles (Ybarra et al., Personality and Social Psychology Bulletin 2008) ; chez la souris, apprendre un nouveau geste fait pousser de nouvelles épines dendritiques en quelques heures, dont certaines restent et accompagnent le souvenir du geste (Xu et al., Nature 2009) ; huit semaines d'un programme de pleine conscience ont augmenté la densité de matière grise, notamment dans l'hippocampe (Hölzel et al., Psychiatry Research: Neuroimaging 2011). 11 langues. Images : banque (epines, tractographie, synapse), sans texte, aucune du parent.",
+ "titre": {
+  "en": "How to build a Smarter Brain",
+  "fr": "Comment rendre ton cerveau plus vif",
+  "es": "Cómo construir un cerebro más listo",
+  "es-419": "Cómo construir un cerebro más listo",
+  "it": "Come costruire un cervello più sveglio",
+  "tr": "Daha akıllı bir beyin nasıl kurarsın",
+  "pt-BR": "Como construir um cérebro mais esperto",
+  "sl": "Kako zgraditi pametnejše možgane",
+  "hr": "Kako izgraditi pametniji mozak",
+  "de": "Wie du dir ein klügeres Gehirn baust",
+  "hu": "Hogyan építs okosabb agyat"
+ },
+ "legendes": {
+  "en": "your brain is built by what you do #brain #neuroplasticity #intelligence #learning #neuroscience",
+  "fr": "ton cerveau se construit avec ce que tu fais #cerveau #neuroplasticité #intelligence #apprendre #neurosciences",
+  "es": "tu cerebro se construye con lo que haces #cerebro #neuroplasticidad #inteligencia #aprender #neurociencia",
+  "es-419": "tu cerebro se construye con lo que haces #cerebro #neuroplasticidad #inteligencia #aprender #neurociencia",
+  "it": "il tuo cervello si costruisce con ciò che fai #cervello #neuroplasticità #intelligenza #imparare #neuroscienze",
+  "tr": "beynin yaptıklarınla inşa edilir #beyin #nöroplastisite #zeka #öğrenme #nörobilim",
+  "pt-BR": "seu cérebro é construído pelo que você faz #cerebro #neuroplasticidade #inteligencia #aprender #neurociencia",
+  "sl": "možgane gradi to, kar počneš #možgani #nevroplastičnost #inteligenca #učenje #nevroznanost",
+  "hr": "mozak se gradi onim što radiš #mozak #neuroplastičnost #inteligencija #učenje #neuroznanost",
+  "de": "dein gehirn wird von dem gebaut, was du tust #gehirn #neuroplastizität #intelligenz #lernen #neurowissenschaft",
+  "hu": "az agyadat az építi, amit csinálsz #agy #neuroplaszticitás #intelligencia #tanulás #idegtudomány"
+ },
+ "slides": [
+  {
+   "type": "couverture",
+   "image": "images/epines.jpg",
+   "en": {
+    "lignes": [
+     {
+      "t": "How to build a",
+      "taille": "petit"
+     },
+     {
+      "t": "Smarter",
+      "taille": "grand"
+     },
+     {
+      "t": "Brain",
+      "taille": "grand"
+     }
+    ],
+    "image_apres": 2
+   },
+   "fr": {
+    "lignes": [
+     {
+      "t": "Comment rendre",
+      "taille": "petit"
+     },
+     {
+      "t": "ton Cerveau",
+      "taille": "grand"
+     },
+     {
+      "t": "plus Vif",
+      "taille": "grand"
+     }
+    ],
+    "image_apres": 2
+   },
+   "es": {
+    "lignes": [
+     {
+      "t": "Cómo construir",
+      "taille": "petit"
+     },
+     {
+      "t": "un Cerebro",
+      "taille": "grand"
+     },
+     {
+      "t": "más Listo",
+      "taille": "grand"
+     }
+    ],
+    "image_apres": 2
+   },
+   "es-419": {
+    "lignes": [
+     {
+      "t": "Cómo construir",
+      "taille": "petit"
+     },
+     {
+      "t": "un Cerebro",
+      "taille": "grand"
+     },
+     {
+      "t": "más Listo",
+      "taille": "grand"
+     }
+    ],
+    "image_apres": 2
+   },
+   "it": {
+    "lignes": [
+     {
+      "t": "Come costruire",
+      "taille": "petit"
+     },
+     {
+      "t": "un Cervello",
+      "taille": "grand"
+     },
+     {
+      "t": "più Sveglio",
+      "taille": "grand"
+     }
+    ],
+    "image_apres": 2
+   },
+   "tr": {
+    "lignes": [
+     {
+      "t": "Daha Akıllı",
+      "taille": "grand"
+     },
+     {
+      "t": "bir Beyin",
+      "taille": "grand"
+     },
+     {
+      "t": "nasıl kurarsın",
+      "taille": "petit"
+     }
+    ],
+    "image_apres": 2
+   },
+   "pt-BR": {
+    "lignes": [
+     {
+      "t": "Como construir",
+      "taille": "petit"
+     },
+     {
+      "t": "um Cérebro",
+      "taille": "grand"
+     },
+     {
+      "t": "mais Esperto",
+      "taille": "grand"
+     }
+    ],
+    "image_apres": 2
+   },
+   "sl": {
+    "lignes": [
+     {
+      "t": "Kako zgraditi",
+      "taille": "petit"
+     },
+     {
+      "t": "Pametnejše",
+      "taille": "grand"
+     },
+     {
+      "t": "Možgane",
+      "taille": "grand"
+     }
+    ],
+    "image_apres": 2
+   },
+   "hr": {
+    "lignes": [
+     {
+      "t": "Kako izgraditi",
+      "taille": "petit"
+     },
+     {
+      "t": "Pametniji",
+      "taille": "grand"
+     },
+     {
+      "t": "Mozak",
+      "taille": "grand"
+     }
+    ],
+    "image_apres": 2
+   },
+   "de": {
+    "lignes": [
+     {
+      "t": "Wie du dir ein",
+      "taille": "petit"
+     },
+     {
+      "t": "klügeres Gehirn",
+      "taille": "grand"
+     },
+     {
+      "t": "Baust",
+      "taille": "grand"
+     }
+    ],
+    "image_apres": 2
+   },
+   "hu": {
+    "lignes": [
+     {
+      "t": "Hogyan építs",
+      "taille": "petit"
+     },
+     {
+      "t": "Okosabb",
+      "taille": "grand"
+     },
+     {
+      "t": "Agyat",
+      "taille": "grand"
+     }
+    ],
+    "image_apres": 2
+   }
+  },
+  {
+   "type": "contenu",
+   "en": {
+    "titre": "Talk To Interesting People",
+    "blocs": [
+     {
+      "p": "Conversation is a workout for the mind. In one experiment, ten minutes of chatting with someone improved performance on thinking tasks as much as ten minutes of reading and puzzles."
+     },
+     {
+      "image": "images/tractographie.jpg"
+     },
+     {
+      "p": "A real discussion makes you remember, reason, follow someone else's view and find words fast. Spend time with people who make you think."
+     }
+    ]
+   },
+   "fr": {
+    "titre": "Parle avec des gens intéressants",
+    "blocs": [
+     {
+      "p": "La conversation est un entraînement pour l'esprit. Dans une expérience, dix minutes de discussion avec quelqu'un ont amélioré les performances à des tâches de réflexion autant que dix minutes de lecture et de casse-têtes."
+     },
+     {
+      "image": "images/tractographie.jpg"
+     },
+     {
+      "p": "Une vraie discussion te fait te souvenir, raisonner, suivre le point de vue de l'autre et trouver tes mots vite. Passe du temps avec des gens qui te font réfléchir."
+     }
+    ]
+   },
+   "es": {
+    "titre": "Habla con gente interesante",
+    "blocs": [
+     {
+      "p": "Conversar es un entrenamiento para la mente. En un experimento, diez minutos charlando con alguien mejoraron el rendimiento en tareas de pensamiento tanto como diez minutos de lectura y acertijos."
+     },
+     {
+      "image": "images/tractographie.jpg"
+     },
+     {
+      "p": "Una conversación de verdad te hace recordar, razonar, seguir el punto de vista del otro y encontrar palabras rápido. Pasa tiempo con gente que te haga pensar."
+     }
+    ]
+   },
+   "es-419": {
+    "titre": "Platica con gente interesante",
+    "blocs": [
+     {
+      "p": "Platicar es un entrenamiento para la mente. En un experimento, diez minutos de plática con alguien mejoraron el rendimiento en tareas de pensamiento tanto como diez minutos de lectura y acertijos."
+     },
+     {
+      "image": "images/tractographie.jpg"
+     },
+     {
+      "p": "Una conversación de verdad te hace recordar, razonar, seguir el punto de vista del otro y encontrar palabras rápido. Pasa tiempo con gente que te haga pensar."
+     }
+    ]
+   },
+   "it": {
+    "titre": "Parla con persone interessanti",
+    "blocs": [
+     {
+      "p": "La conversazione è un allenamento per la mente. In un esperimento, dieci minuti di chiacchierata con qualcuno hanno migliorato le prestazioni in compiti di ragionamento quanto dieci minuti di lettura e rompicapi."
+     },
+     {
+      "image": "images/tractographie.jpg"
+     },
+     {
+      "p": "Una vera discussione ti fa ricordare, ragionare, seguire il punto di vista dell'altro e trovare le parole in fretta. Passa tempo con persone che ti fanno pensare."
+     }
+    ]
+   },
+   "tr": {
+    "titre": "İlginç insanlarla konuş",
+    "blocs": [
+     {
+      "p": "Sohbet, zihin için bir antrenmandır. Bir deneyde biriyle on dakika sohbet etmek, düşünme görevlerindeki performansı on dakikalık okuma ve bulmaca kadar artırdı."
+     },
+     {
+      "image": "images/tractographie.jpg"
+     },
+     {
+      "p": "Gerçek bir sohbet seni hatırlamaya, akıl yürütmeye, karşındakinin bakış açısını izlemeye ve hızlıca kelime bulmaya zorlar. Seni düşündüren insanlarla vakit geçir."
+     }
+    ]
+   },
+   "pt-BR": {
+    "titre": "Converse com gente interessante",
+    "blocs": [
+     {
+      "p": "Conversar é um treino para a mente. Num experimento, dez minutos de conversa com alguém melhoraram o desempenho em tarefas de raciocínio tanto quanto dez minutos de leitura e quebra-cabeças."
+     },
+     {
+      "image": "images/tractographie.jpg"
+     },
+     {
+      "p": "Uma conversa de verdade faz você lembrar, raciocinar, acompanhar o ponto de vista do outro e achar as palavras rápido. Passe tempo com quem faz você pensar."
+     }
+    ]
+   },
+   "sl": {
+    "titre": "Pogovarjaj se z zanimivimi ljudmi",
+    "blocs": [
+     {
+      "p": "Pogovor je trening za um. V enem poskusu je deset minut klepeta z nekom izboljšalo uspešnost pri miselnih nalogah enako kot deset minut branja in ugank."
+     },
+     {
+      "image": "images/tractographie.jpg"
+     },
+     {
+      "p": "Pravi pogovor te prisili, da se spominjaš, sklepaš, slediš pogledu drugega in hitro najdeš besede. Preživljaj čas z ljudmi, ob katerih razmišljaš."
+     }
+    ]
+   },
+   "hr": {
+    "titre": "Razgovaraj sa zanimljivim ljudima",
+    "blocs": [
+     {
+      "p": "Razgovor je trening za um. U jednom pokusu deset minuta čavrljanja s nekim poboljšalo je uspjeh na misaonim zadacima jednako kao deset minuta čitanja i zagonetki."
+     },
+     {
+      "image": "images/tractographie.jpg"
+     },
+     {
+      "p": "Pravi razgovor tjera te da se prisjećaš, zaključuješ, pratiš tuđe gledište i brzo nalaziš riječi. Provodi vrijeme s ljudima uz koje razmišljaš."
+     }
+    ]
+   },
+   "de": {
+    "titre": "Sprich mit spannenden Menschen",
+    "blocs": [
+     {
+      "p": "Unterhaltung ist Training für den Kopf. In einem Experiment verbesserten zehn Minuten Gespräch mit jemandem die Leistung bei Denkaufgaben genauso stark wie zehn Minuten Lesen und Rätseln."
+     },
+     {
+      "image": "images/tractographie.jpg"
+     },
+     {
+      "p": "Ein echtes Gespräch lässt dich erinnern, schlussfolgern, der Sicht anderer folgen und schnell Worte finden. Verbring Zeit mit Menschen, die dich zum Nachdenken bringen."
+     }
+    ]
+   },
+   "hu": {
+    "titre": "Beszélgess érdekes emberekkel",
+    "blocs": [
+     {
+      "p": "A beszélgetés edzés az elmének. Egy kísérletben tíz perc beszélgetés valakivel ugyanannyit javított a gondolkodási feladatokban nyújtott teljesítményen, mint tíz perc olvasás és rejtvényfejtés."
+     },
+     {
+      "image": "images/tractographie.jpg"
+     },
+     {
+      "p": "Egy igazi beszélgetésben emlékezned, következtetned, a másik nézőpontját követned és gyorsan szavakat találnod kell. Tölts időt olyanokkal, akik gondolkodásra késztetnek."
+     }
+    ]
+   }
+  },
+  {
+   "type": "contenu",
+   "sophia": true,
+   "en": {
+    "titre": "Give Your Brain New Material",
+    "blocs": [
+     {
+      "p": "Learning changes the brain's wiring. In mice, learning a new movement made new connection points grow on neurons within hours, and some of them stayed as long as the skill was remembered."
+     },
+     {
+      "p": "Every new thing you learn leaves a physical trace. Keep adding material every evening, like a training session: one short lesson before bed."
+     },
+     {
+      "image": "sophia"
+     },
+     {
+      "p": "Sophia makes this easy: one short lesson a night, on a different subject each time."
+     }
+    ]
+   },
+   "fr": {
+    "titre": "Donne du neuf à ton cerveau",
+    "blocs": [
+     {
+      "p": "Apprendre change le câblage du cerveau. Chez la souris, apprendre un nouveau geste a fait pousser en quelques heures de nouveaux points de connexion sur les neurones, et certains sont restés aussi longtemps que le geste était retenu."
+     },
+     {
+      "p": "Chaque chose nouvelle que tu apprends laisse une trace physique. Continue d'en ajouter chaque soir, comme une séance d'entraînement : une courte leçon avant de dormir."
+     },
+     {
+      "image": "sophia"
+     },
+     {
+      "p": "Sophia rend ça facile : une courte leçon par soir, sur un sujet différent à chaque fois."
+     }
+    ]
+   },
+   "es": {
+    "titre": "Dale material nuevo a tu cerebro",
+    "blocs": [
+     {
+      "p": "Aprender cambia el cableado del cerebro. En ratones, aprender un movimiento nuevo hizo crecer en pocas horas nuevos puntos de conexión en las neuronas, y algunos se quedaron mientras se recordaba el movimiento."
+     },
+     {
+      "p": "Cada cosa nueva que aprendes deja una huella física. Sigue añadiendo material cada noche, como una sesión de entrenamiento: una lección corta antes de dormir."
+     },
+     {
+      "image": "sophia"
+     },
+     {
+      "p": "Sophia lo pone fácil: una lección corta por noche, cada vez sobre un tema distinto."
+     }
+    ]
+   },
+   "es-419": {
+    "titre": "Dale material nuevo a tu cerebro",
+    "blocs": [
+     {
+      "p": "Aprender cambia el cableado del cerebro. En ratones, aprender un movimiento nuevo hizo crecer en pocas horas nuevos puntos de conexión en las neuronas, y algunos se quedaron mientras se recordaba el movimiento."
+     },
+     {
+      "p": "Cada cosa nueva que aprendes deja una huella física. Sigue agregando material cada noche, como una sesión de entrenamiento: una lección corta antes de dormir."
+     },
+     {
+      "image": "sophia"
+     },
+     {
+      "p": "Sophia lo hace fácil: una lección corta cada noche, sobre un tema diferente cada vez."
+     }
+    ]
+   },
+   "it": {
+    "titre": "Dai al cervello materiale nuovo",
+    "blocs": [
+     {
+      "p": "Imparare cambia i collegamenti del cervello. Nei topi, imparare un movimento nuovo ha fatto crescere in poche ore nuovi punti di contatto sui neuroni, e alcuni sono rimasti finché il movimento veniva ricordato."
+     },
+     {
+      "p": "Ogni cosa nuova che impari lascia una traccia fisica. Continua ad aggiungerne ogni sera, come un allenamento: una breve lezione prima di dormire."
+     },
+     {
+      "image": "sophia"
+     },
+     {
+      "p": "Sophia lo rende facile: una breve lezione a sera, ogni volta su un argomento diverso."
+     }
+    ]
+   },
+   "tr": {
+    "titre": "Beynine yeni malzeme ver",
+    "blocs": [
+     {
+      "p": "Öğrenmek beynin bağlantılarını değiştirir. Farelerde yeni bir hareket öğrenmek, birkaç saat içinde nöronlarda yeni bağlantı noktaları oluşturdu ve bunların bir kısmı hareket hatırlandığı sürece kaldı."
+     },
+     {
+      "p": "Öğrendiğin her yeni şey fiziksel bir iz bırakır. Her akşam bir antrenman gibi malzeme eklemeye devam et: yatmadan önce kısa bir ders."
+     },
+     {
+      "image": "sophia"
+     },
+     {
+      "p": "Sophia bunu kolaylaştırıyor: her gece kısa bir ders, her seferinde farklı bir konuda."
+     }
+    ]
+   },
+   "pt-BR": {
+    "titre": "Dê material novo ao cérebro",
+    "blocs": [
+     {
+      "p": "Aprender muda a fiação do cérebro. Em camundongos, aprender um movimento novo fez crescer em poucas horas novos pontos de conexão nos neurônios, e alguns ficaram enquanto o movimento era lembrado."
+     },
+     {
+      "p": "Cada coisa nova que você aprende deixa uma marca física. Continue acrescentando material toda noite, como um treino: uma lição curta antes de dormir."
+     },
+     {
+      "image": "sophia"
+     },
+     {
+      "p": "A Sophia facilita isso: uma lição curta por noite, cada vez sobre um assunto diferente."
+     }
+    ]
+   },
+   "sl": {
+    "titre": "Možganom daj novo snov",
+    "blocs": [
+     {
+      "p": "Učenje spreminja povezave v možganih. Pri miših je učenje novega giba v nekaj urah povzročilo rast novih stičnih točk na nevronih, nekatere pa so ostale, dokler je bil gib zapomnjen."
+     },
+     {
+      "p": "Vsaka nova stvar, ki se je naučiš, pusti telesno sled. Vsak večer dodajaj novo snov, kot trening: kratka lekcija pred spanjem."
+     },
+     {
+      "image": "sophia"
+     },
+     {
+      "p": "Sophia to olajša: ena kratka lekcija na večer, vsakič o drugi temi."
+     }
+    ]
+   },
+   "hr": {
+    "titre": "Daj mozgu novo gradivo",
+    "blocs": [
+     {
+      "p": "Učenje mijenja ožičenje mozga. Kod miševa je učenje novog pokreta za nekoliko sati potaknulo rast novih dodirnih točaka na neuronima, a neke su ostale dok god se pokret pamtio."
+     },
+     {
+      "p": "Svaka nova stvar koju naučiš ostavlja fizički trag. Nastavi dodavati gradivo svake večeri, kao trening: kratka lekcija prije spavanja."
+     },
+     {
+      "image": "sophia"
+     },
+     {
+      "p": "Sophia to olakšava: jedna kratka lekcija navečer, svaki put o drugoj temi."
+     }
+    ]
+   },
+   "de": {
+    "titre": "Gib deinem Gehirn neuen Stoff",
+    "blocs": [
+     {
+      "p": "Lernen verändert die Verschaltung des Gehirns. Bei Mäusen ließ das Lernen einer neuen Bewegung innerhalb von Stunden neue Kontaktstellen an Nervenzellen wachsen, und manche blieben, solange die Bewegung erinnert wurde."
+     },
+     {
+      "p": "Alles Neue, das du lernst, hinterlässt eine körperliche Spur. Füg jeden Abend neuen Stoff hinzu, wie eine Trainingseinheit: eine kurze Lektion vor dem Schlafen."
+     },
+     {
+      "image": "sophia"
+     },
+     {
+      "p": "Sophia macht es leicht: eine kurze Lektion pro Abend, jedes Mal zu einem anderen Thema."
+     }
+    ]
+   },
+   "hu": {
+    "titre": "Adj új anyagot az agyadnak",
+    "blocs": [
+     {
+      "p": "A tanulás átrendezi az agy huzalozását. Egereknél egy új mozdulat megtanulása órákon belül új kapcsolódási pontokat növesztett az idegsejteken, és ezek egy része megmaradt, amíg a mozdulatra emlékeztek."
+     },
+     {
+      "p": "Minden új dolog, amit megtanulsz, fizikai nyomot hagy. Adj hozzá új anyagot minden este, mint egy edzés: egy rövid lecke lefekvés előtt."
+     },
+     {
+      "image": "sophia"
+     },
+     {
+      "p": "A Sophia ezt könnyűvé teszi: egy rövid lecke esténként, mindig más témáról."
+     }
+    ]
+   }
+  },
+  {
+   "type": "contenu",
+   "en": {
+    "titre": "Practise Being Still",
+    "blocs": [
+     {
+      "p": "Attention is trained in quiet moments too. After eight weeks of a mindfulness programme, participants' brain scans showed more grey matter in several regions, including the hippocampus, a key area for memory."
+     },
+     {
+      "image": "images/synapse.jpg"
+     },
+     {
+      "p": "Start with five minutes a day: sit, breathe, and bring your attention back each time it wanders."
+     }
+    ]
+   },
+   "fr": {
+    "titre": "Entraîne-toi au calme",
+    "blocs": [
+     {
+      "p": "L'attention s'entraîne aussi dans les moments calmes. Après huit semaines d'un programme de pleine conscience, les IRM des participants montraient plus de matière grise dans plusieurs régions, dont l'hippocampe, une zone clé de la mémoire."
+     },
+     {
+      "image": "images/synapse.jpg"
+     },
+     {
+      "p": "Commence par cinq minutes par jour : assieds-toi, respire, et ramène ton attention chaque fois qu'elle s'échappe."
+     }
+    ]
+   },
+   "es": {
+    "titre": "Practica la calma",
+    "blocs": [
+     {
+      "p": "La atención también se entrena en los momentos tranquilos. Tras ocho semanas de un programa de mindfulness, las resonancias de los participantes mostraban más materia gris en varias regiones, entre ellas el hipocampo, clave para la memoria."
+     },
+     {
+      "image": "images/synapse.jpg"
+     },
+     {
+      "p": "Empieza con cinco minutos al día: siéntate, respira y vuelve a traer tu atención cada vez que se escape."
+     }
+    ]
+   },
+   "es-419": {
+    "titre": "Practica la calma",
+    "blocs": [
+     {
+      "p": "La atención también se entrena en momentos tranquilos. Después de ocho semanas de un programa de mindfulness, las resonancias de los participantes mostraban más materia gris en varias regiones, entre ellas el hipocampo, clave para la memoria."
+     },
+     {
+      "image": "images/synapse.jpg"
+     },
+     {
+      "p": "Empieza con cinco minutos al día: siéntate, respira y regresa tu atención cada vez que se vaya."
+     }
+    ]
+   },
+   "it": {
+    "titre": "Allenati alla calma",
+    "blocs": [
+     {
+      "p": "Anche l'attenzione si allena nei momenti tranquilli. Dopo otto settimane di un programma di mindfulness, le risonanze dei partecipanti mostravano più materia grigia in diverse regioni, tra cui l'ippocampo, area chiave della memoria."
+     },
+     {
+      "image": "images/synapse.jpg"
+     },
+     {
+      "p": "Inizia con cinque minuti al giorno: siediti, respira e riporta l'attenzione ogni volta che scappa."
+     }
+    ]
+   },
+   "tr": {
+    "titre": "Sakin kalmayı çalış",
+    "blocs": [
+     {
+      "p": "Dikkat sakin anlarda da çalışır. Sekiz haftalık bir farkındalık programından sonra katılımcıların beyin taramaları, hafıza için kilit bir bölge olan hipokampus dahil birçok bölgede daha fazla gri madde gösterdi."
+     },
+     {
+      "image": "images/synapse.jpg"
+     },
+     {
+      "p": "Günde beş dakikayla başla: otur, nefes al ve dikkatin her dağıldığında onu geri getir."
+     }
+    ]
+   },
+   "pt-BR": {
+    "titre": "Pratique a calma",
+    "blocs": [
+     {
+      "p": "A atenção também se treina nos momentos tranquilos. Depois de oito semanas de um programa de mindfulness, as ressonâncias dos participantes mostraram mais massa cinzenta em várias regiões, incluindo o hipocampo, área-chave da memória."
+     },
+     {
+      "image": "images/synapse.jpg"
+     },
+     {
+      "p": "Comece com cinco minutos por dia: sente, respire e traga a atenção de volta toda vez que ela escapar."
+     }
+    ]
+   },
+   "sl": {
+    "titre": "Vadi mirovanje",
+    "blocs": [
+     {
+      "p": "Pozornost se trenira tudi v mirnih trenutkih. Po osmih tednih programa čuječnosti so slikanja možganov pri udeležencih pokazala več sivine v več predelih, med njimi v hipokampusu, ključnem za spomin."
+     },
+     {
+      "image": "images/synapse.jpg"
+     },
+     {
+      "p": "Začni s petimi minutami na dan: sedi, dihaj in pozornost vrni vsakič, ko odtava."
+     }
+    ]
+   },
+   "hr": {
+    "titre": "Vježbaj mirovanje",
+    "blocs": [
+     {
+      "p": "Pažnja se trenira i u mirnim trenucima. Nakon osam tjedana programa mindfulnessa, snimke mozga sudionika pokazale su više sive tvari u nekoliko područja, uključujući hipokampus, ključan za pamćenje."
+     },
+     {
+      "image": "images/synapse.jpg"
+     },
+     {
+      "p": "Počni s pet minuta dnevno: sjedni, diši i vrati pažnju svaki put kad odluta."
+     }
+    ]
+   },
+   "de": {
+    "titre": "Übe das Stillsein",
+    "blocs": [
+     {
+      "p": "Aufmerksamkeit wird auch in ruhigen Momenten trainiert. Nach acht Wochen eines Achtsamkeitsprogramms zeigten die Hirnscans der Teilnehmenden mehr graue Substanz in mehreren Regionen, darunter dem Hippocampus, einem Schlüsselbereich für das Gedächtnis."
+     },
+     {
+      "image": "images/synapse.jpg"
+     },
+     {
+      "p": "Fang mit fünf Minuten am Tag an: setz dich, atme und hol deine Aufmerksamkeit jedes Mal zurück, wenn sie abschweift."
+     }
+    ]
+   },
+   "hu": {
+    "titre": "Gyakorold a csendet",
+    "blocs": [
+     {
+      "p": "A figyelem csendes pillanatokban is edzhető. Egy nyolchetes tudatos jelenlét programot követően a résztvevők agyi felvételei több szürkeállományt mutattak több területen, köztük a hippokampuszban, az emlékezet egyik kulcsterületén."
+     },
+     {
+      "image": "images/synapse.jpg"
+     },
+     {
+      "p": "Kezdd napi öt perccel: ülj le, lélegezz, és hozd vissza a figyelmed, valahányszor elkalandozik."
+     }
+    ]
+   }
+  }
+ ]
+}

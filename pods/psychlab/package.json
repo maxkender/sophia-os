@@ -1,0 +1,26 @@
+{
+  "name": "pod-psychlab",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Podz 49 — remakes de @psychlab0 (psychologie « dark academia » : « psychology topics to explore when you're bored », un effet de psychologie par slide en serif blanc sur ses vieux livres) pour Sophia, au palier 1 (7 langues) : SES slides au pixel près, ses textes réécrits dans chaque langue sur son fond propre (sa même photo prise sur ses autres slides) ; un point au milieu de sa liste devient la slide Sophia (son logo).",
+  "dependencies": {
+    "@napi-rs/canvas": "^0.1.65"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.4",
+    "typescript": "^7.0.2"
+  },
+  "scripts": {
+    "typecheck": "tsc -p .",
+    "veille": "NODE_USE_ENV_PROXY=1 node atelier/cli-veille.ts",
+    "rendu": "NODE_USE_ENV_PROXY=1 node atelier/cli-rendu.ts",
+    "apercu": "NODE_USE_ENV_PROXY=1 node atelier/cli-rendu.ts",
+    "livrer": "NODE_USE_ENV_PROXY=1 node atelier/cli-livrer.ts",
+    "etat": "NODE_USE_ENV_PROXY=1 node atelier/cli-etat.ts",
+    "boite": "NODE_USE_ENV_PROXY=1 node atelier/cli-boite.ts",
+    "zones": "node atelier/cli-zones.ts",
+    "fond": "node atelier/cli-fond.ts",
+    "source": "node atelier/cli-source.ts"
+  }
+}

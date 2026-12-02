@@ -5,8 +5,8 @@
 export const POD = "originaux_atala";
 /** Les comptes modèles : @hannah.run5 (en français) et @katrina.run (en anglais), le même gabarit « do & don'ts » (UGC de Pacewell). */
 export const COMPTES_SOURCE = ["hannah.run5", "katrina.run"] as const;
-/** L'appli servie : Atala (coach de course par IA), id du catalogue de l'OS. */
-export const APPLICATION = { slug: "atala", id: "00000000-0000-4000-8000-000000000004", nom: "Atala" } as const;
+/** L'appli servie : Calyra (compteur de calories par photo) depuis le 01/12 (avant : Atala), id du catalogue de l'OS. */
+export const APPLICATION = { slug: "calyra", id: "00000000-0000-4000-8000-000000000006", nom: "Calyra" } as const;
 /**
  * Les langues livrées : l'anglais (@katrina.run) et le français (@hannah.run5),
  * au lancement du 19/11. Cette liste est déclarée à l'OS à chaque `npm run boite`

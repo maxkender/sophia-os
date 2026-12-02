@@ -29,10 +29,10 @@
   "titre": "original sound",
   "url": "https://www.tiktok.com/music/original-sound-7695559841083427592"
  },
- "notes": "Full test (pas de post source) : « 10/10 hobbies that cost nothing if you have adhd », une accroche jamais faite chez nous, au format « 10/10 … if you have adhd » de @traceygreen589 (sa famille à 705 k, 532 k, 169 k). Slide Atala sur une photo de course de la banque (09fe9c5b), slide Artura sur un tableau ou un musée de la banque (316730b2), cta A pour les deux. Les autres loisirs en Seedream.",
+ "notes": "Full test (pas de post source) : « 10/10 hobbies that cost nothing if you have adhd », une accroche jamais faite chez nous, au format « 10/10 … if you have adhd » de @traceygreen589 (sa famille à 705 k, 532 k, 169 k). Slide Atala sur une photo de course de la banque (09fe9c5b), slide Artura sur un tableau ou un musée de la banque (316730b2), cta A pour les deux. Les autres loisirs en Seedream. · 01/12 : la slide Atala devient une slide Calyra (« eating healthier for less », angle « manger plus sain, comprendre son assiette » d'Adrien, photo de repas de la banque, sans logo ni « pro tip »).",
  "banque": {
-  "images/banque/c-route.jpg": "09fe9c5b-0ca8-49cd-bba9-84d898553afb",
-  "images/banque/a-lune.jpg": "316730b2-c3b9-4e4d-b047-b02a2e6a024f"
+  "images/banque/a-lune.jpg": "316730b2-c3b9-4e4d-b047-b02a2e6a024f",
+  "images/banque/repas-007.jpg": "0deeee71-aab6-4539-aae6-70bd9b190b41"
  },
  "slides": [
   {
@@ -167,100 +167,136 @@
    }
   },
   {
-   "type": "atala",
-   "photo": "images/banque/c-route.jpg",
+   "type": "calyra",
+   "photo": "images/banque/repas-007.jpg",
    "cadrage": {
-    "y": 0.6
+    "y": 0.5
    },
    "en": {
-    "nom": "running",
-    "accroche": "the only gear you need is _a pair of shoes_",
+    "nom": "eating healthier for less",
+    "accroche": "healthy food _doesn't cost_ more",
     "colonne": [
-     "steady cardio gives a restless body somewhere to put its energy, and a first 5k gives a wandering mind a _finish line_",
-     "_pro tip_: i use atala, an ai running coach that plans my week around my goal"
+     "rice, beans and eggs are cheap and balanced, and knowing what's in them makes the habit stick",
+     "the calyra app showed me my cheapest dinner had more protein than my takeout"
     ],
-    "chute": "start with 1 minute running, 1 minute walking"
-   },
-   "bg": {
-    "nom": "бягане",
-    "accroche": "трябва ти само _чифт маратонки_",
-    "colonne": [
-     "кардиото дава на неспокойното тяло къде да изхаби енергия, а първите 5 км дават _финална линия_",
-     "_съвет_: ползвам atala, ai треньор по бягане, който планира седмицата ми около целта ми"
-    ],
-    "chute": "започни с 1 минута бягане, 1 минута ходене"
+    "chute": "rice, beans and eggs cost almost nothing"
    },
    "de": {
-    "nom": "laufen",
-    "accroche": "du brauchst nur _ein paar schuhe_",
+    "nom": "günstig gesund essen",
+    "accroche": "gesund _muss nicht_ teuer sein",
     "colonne": [
-     "cardio gibt einem unruhigen körper ein ventil, und die ersten 5 km geben dem kopf eine _ziellinie_",
-     "_pro tipp_: ich nutze atala, einen ki-laufcoach, der meine woche um mein ziel herum plant"
+     "reis, bohnen und eier sind billig und ausgewogen, und wenn du weißt, was drin ist, bleibt es",
+     "die calyra-app hat mir gezeigt: mein billigstes essen hat mehr protein als mein takeaway"
     ],
-    "chute": "1 minute laufen, 1 minute gehen"
+    "chute": "reis, bohnen und eier kosten fast nichts"
    },
-   "el": {
-    "nom": "τρέξιμο",
-    "accroche": "χρειάζεσαι μόνο _ένα ζευγάρι παπούτσια_",
+   "bg": {
+    "nom": "здравословно и евтино",
+    "accroche": "здравословното _не струва_ повече",
     "colonne": [
-     "το καρδιο δίνει στο ανήσυχο σώμα διέξοδο, και τα πρώτα 5 χλμ δίνουν _τερματισμό_",
-     "_μικρό tip_: χρησιμοποιώ το atala, έναν ai προπονητή τρεξίματος που οργανώνει την εβδομάδα μου γύρω από τον στόχο μου"
+     "ориз, боб и яйца са евтини и балансирани, а когато знаеш какво има в тях, навикът остава",
+     "приложението calyra ми показа, че най-евтината ми вечеря има повече протеин от храната за вкъщи"
     ],
-    "chute": "ξεκίνα με 1 λεπτό τρέξιμο, 1 λεπτό περπάτημα"
+    "chute": "ориз, боб и яйца почти нищо не струват"
    },
-   "es-419": {
-    "nom": "correr",
-    "accroche": "solo necesitas _un par de tenis_",
+   "ro": {
+    "nom": "să mănânci sănătos ieftin",
+    "accroche": "sănătos _nu costă_ mai mult",
     "colonne": [
-     "el cardio le da a un cuerpo inquieto dónde poner la energía, y tus primeros 5 km le dan una _meta final_",
-     "_tip extra_: uso atala, un coach de running con ia que planea mi semana según mi meta"
+     "orezul, fasolea și ouăle sunt ieftine și echilibrate, iar când știi ce e în ele, obiceiul rămâne",
+     "aplicația calyra mi-a arătat că cea mai ieftină cină a mea avea mai multe proteine decât mâncarea comandată"
     ],
-    "chute": "empieza con 1 minuto corriendo y 1 caminando"
-   },
-   "fr": {
-    "nom": "courir",
-    "accroche": "il te faut juste _une paire de baskets_",
-    "colonne": [
-     "le cardio donne à un corps agité un endroit où mettre son énergie, et un premier 5 km donne une _ligne d'arrivée_",
-     "_petite astuce_: j'utilise atala, un coach de course par ia qui planifie ma semaine selon mon objectif"
-    ],
-    "chute": "commence par 1 minute de course, 1 minute de marche"
+    "chute": "orez, fasole și ouă costă aproape nimic"
    },
    "hu": {
-    "nom": "futás",
-    "accroche": "csak egy _pár cipő_ kell hozzá",
+    "nom": "olcsón egészségesen",
+    "accroche": "az egészséges étel _nem drágább_",
     "colonne": [
-     "a kitartó kardió levezeti a nyugtalan energiát, egy első 5 km pedig _célvonalat_ ad a kalandozó agynak",
-     "_pro tip_: az atala appot használom, egy ai futóedzőt, ami a célomhoz igazítja a hetemet"
+     "a rizs, a bab és a tojás olcsó és kiegyensúlyozott, és ha tudod, mi van bennük, megmarad a szokás",
+     "a calyra alkalmazás megmutatta, hogy a legolcsóbb vacsorámban több a fehérje, mint a rendelésben"
     ],
-    "chute": "kezdd 1 perc futással, 1 perc sétával"
-   },
-   "it": {
-    "nom": "correre",
-    "accroche": "ti serve solo _un paio di scarpe_",
-    "colonne": [
-     "il cardio dà a un corpo irrequieto un posto dove mettere l'energia, e i primi 5 km danno un _traguardo_",
-     "_piccolo consiglio_: uso atala, un coach di corsa con l'ia che organizza la mia settimana intorno al mio obiettivo"
-    ],
-    "chute": "inizia con 1 minuto di corsa e 1 di camminata"
-   },
-   "pt-BR": {
-    "nom": "correr",
-    "accroche": "você só precisa de _um par de tênis_",
-    "colonne": [
-     "o cardio dá ao corpo inquieto onde gastar energia, e os primeiros 5 km dão uma _linha de chegada_",
-     "_dica_: eu uso o atala, um coach de corrida com ia que planeja minha semana em torno do meu objetivo"
-    ],
-    "chute": "comece com 1 minuto correndo, 1 andando"
+    "chute": "rizs, bab és tojás szinte semmibe sem kerül"
    },
    "sr": {
-    "nom": "trčanje",
-    "accroche": "treba ti samo _par patika_",
+    "nom": "zdravo za malo para",
+    "accroche": "zdrava hrana _ne košta_ više",
     "colonne": [
-     "stalni kardio daje nemirnom telu gde da potroši energiju, a prvih 5 km daje lutajućem umu _ciljnu liniju_",
-     "_pro tip_: koristim aplikaciju atala, ai trenera za trčanje koji mi planira nedelju prema cilju"
+     "pirinač, pasulj i jaja su jeftini i izbalansirani, a kad znaš šta je u njima, navika ostaje",
+     "aplikacija calyra mi je pokazala da najjeftinija večera ima više proteina od dostave"
     ],
-    "chute": "počni sa 1 minutom trčanja, 1 minutom hoda"
+    "chute": "pirinač, pasulj i jaja skoro ništa ne koštaju"
+   },
+   "pt-BR": {
+    "nom": "comer bem gastando pouco",
+    "accroche": "comida saudável _não custa_ mais",
+    "colonne": [
+     "arroz, feijão e ovo são baratos e equilibrados, e saber o que tem neles ajuda o hábito a ficar",
+     "o app calyra me mostrou que meu jantar mais barato tinha mais proteína que o delivery"
+    ],
+    "chute": "arroz, feijão e ovo custam quase nada"
+   },
+   "fr": {
+    "nom": "manger sain pour pas cher",
+    "accroche": "manger sain _ne coûte pas_ plus",
+    "colonne": [
+     "riz, haricots et œufs, c'est pas cher et équilibré, et savoir ce qu'il y a dedans fait tenir l'habitude",
+     "l'appli calyra m'a montré que mon dîner le moins cher avait plus de protéines que mes plats livrés"
+    ],
+    "chute": "riz, haricots et œufs, presque rien"
+   },
+   "it": {
+    "nom": "mangiare sano spendendo poco",
+    "accroche": "mangiare sano _non costa_ di più",
+    "colonne": [
+     "riso, fagioli e uova costano poco e sono equilibrati, e sapere cosa contengono fa durare l'abitudine",
+     "l'app calyra mi ha mostrato che la mia cena più economica aveva più proteine del delivery"
+    ],
+    "chute": "riso, fagioli e uova costano quasi niente"
+   },
+   "es-419": {
+    "nom": "comer sano por menos",
+    "accroche": "comer sano _no cuesta_ más",
+    "colonne": [
+     "arroz, frijoles y huevos son baratos y balanceados, y saber qué tienen hace que el hábito dure",
+     "la app calyra me mostró que mi cena más barata tenía más proteína que mi delivery"
+    ],
+    "chute": "arroz, frijoles y huevos cuestan casi nada"
+   },
+   "el": {
+    "nom": "υγιεινά με λιγότερα",
+    "accroche": "το υγιεινό _δεν κοστίζει_ πιο πολύ",
+    "colonne": [
+     "ρύζι, φασόλια και αυγά είναι φθηνά και ισορροπημένα, και αν ξέρεις τι έχουν η συνήθεια μένει",
+     "η εφαρμογή calyra μου έδειξε ότι το πιο φθηνό μου δείπνο είχε πιο πολλή πρωτεΐνη από το delivery"
+    ],
+    "chute": "ρύζι, φασόλια και αυγά κοστίζουν ελάχιστα"
+   },
+   "tr": {
+    "nom": "daha ucuza sağlıklı beslenmek",
+    "accroche": "sağlıklı yemek _daha pahalı_ değil",
+    "colonne": [
+     "pirinç, fasulye ve yumurta ucuz ve dengeli, içeriğini bilmek alışkanlığı kalıcı yapar",
+     "calyra uygulaması en ucuz akşam yemeğimin paket yemekten daha çok protein içerdiğini gösterdi"
+    ],
+    "chute": "pirinç, fasulye ve yumurta neredeyse bedava"
+   },
+   "lv": {
+    "nom": "ēst veselīgāk lētāk",
+    "accroche": "veselīgs ēdiens _nav dārgāks_",
+    "colonne": [
+     "rīsi, pupiņas un olas ir lēti un sabalansēti, un zināt, kas tajos ir, palīdz ieradumam noturēties",
+     "lietotne calyra parādīja, ka manās lētākajās vakariņās ir vairāk olbaltumvielu nekā līdzņemamajā"
+    ],
+    "chute": "rīsi, pupiņas un olas maksā gandrīz neko"
+   },
+   "cs": {
+    "nom": "jíst zdravěji levněji",
+    "accroche": "zdravé jídlo _není dražší_",
+    "colonne": [
+     "rýže, fazole a vejce jsou levné a vyvážené, a když víš, co v nich je, zvyk vydrží",
+     "aplikace calyra mi ukázala, že moje nejlevnější večeře má víc bílkovin než rozvoz"
+    ],
+    "chute": "rýže, fazole a vejce stojí skoro nic"
    }
   },
   {

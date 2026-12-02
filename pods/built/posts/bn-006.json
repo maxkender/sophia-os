@@ -35,10 +35,7 @@
   "titre": "FUNDO DE VIDEO",
   "url": "https://www.tiktok.com/music/fundo-de-video-7517337106206656513"
  },
- "notes": "Full test (boîte vide, aucun post neuf chez lui à la veille du 23/11). Famille « GLOW UP HACKS FOR MEN. » de @built.not.born61 (494.6 k vues, 2026-11-14), même gabarit. Slide Atala (conseil 3) : un homme qui court détouré (banque male_run : f2d52765, aucune marque lisible) et le logo d'Atala. placement_atala : voix TOUCHE PERSO (hook de 6 mots), argument « fit / glow up : 2 ou 3 sorties par semaine avec un plan ». Images : Seedream détourées par BiRefNet, en noir et blanc.",
- "banque": {
-  "images/detoures/coureur-capuche.png": "f2d52765-261e-4e20-83fa-3b6b910db625"
- },
+ "notes": "Full test (boîte vide, aucun post neuf chez lui à la veille du 23/11). Famille « GLOW UP HACKS FOR MEN. » de @built.not.born61 (494.6 k vues, 2026-11-14), même gabarit. Refait avec Calyra le 01/12 (0899, ordre d'Adrien relayé par le chef des podz) : le conseil « courir » d'Atala devient un conseil nutrition Calyra (V2, objet boite-repas, logo de Calyra), le reste ne change pas ; déposé sous bn-006-c.",
  "slides": [
   {
    "type": "couverture",
@@ -168,49 +165,49 @@
   },
   {
    "type": "conseil",
-   "atala": true,
-   "image": "images/detoures/coureur-capuche.png",
+   "calyra": true,
+   "image": "images/detoures/boite-repas.png",
    "mode": "objet",
-   "taille": 560,
+   "taille": 480,
    "en": {
-    "titre": "3. Start running",
-    "texte": "Easy runs 2 or 3 times a week, no rush. Personally, I follow a plan from a running coach app like Atala."
+    "titre": "3. Meal prep your lunches",
+    "texte": "Cook chicken, rice and veggies for three days. Snap one box on the Calyra app to see its calories and macros."
    },
    "de": {
-    "titre": "3. Fang an zu laufen",
-    "texte": "Lockere Läufe, 2- bis 3-mal pro Woche, ohne Stress. Ich persönlich folge dem Plan einer Lauf-App mit Coach wie Atala."
+    "titre": "3. Bereite dein Mittagessen vor",
+    "texte": "Koch Hähnchen, Reis und Gemüse für drei Tage. Ein Foto einer Box in der Calyra-App zeigt Kalorien und Makros."
    },
    "es-419": {
-    "titre": "3. Empieza a correr",
-    "texte": "Trotes suaves 2 o 3 veces por semana, sin prisa. Yo, en lo personal, sigo un plan de una app de running con entrenador como Atala."
+    "titre": "3. Prepara tus comidas",
+    "texte": "Cocina pollo, arroz y verduras para tres días. Toma una foto de un táper en la app Calyra y ve sus calorías y macros."
    },
    "it": {
-    "titre": "3. Inizia a correre",
-    "texte": "Corse leggere 2 o 3 volte a settimana, senza fretta. Io personalmente seguo il piano di un'app con coach per la corsa come Atala."
+    "titre": "3. Prepara i pranzi in anticipo",
+    "texte": "Cucina pollo, riso e verdure per tre giorni. Fotografa una vaschetta con l'app Calyra e vedi calorie e macro."
    },
    "pl": {
-    "titre": "3. Zacznij biegać",
-    "texte": "Spokojne biegi 2-3 razy w tygodniu, bez pośpiechu. Ja osobiście trzymam się planu z aplikacji z trenerem biegania, takiej jak Atala."
+    "titre": "3. Przygotuj obiady z góry",
+    "texte": "Ugotuj kurczaka, ryż i warzywa na trzy dni. Zdjęcie jednego pudełka w aplikacji Calyra pokaże kalorie i makro."
    },
    "tr": {
-    "titre": "3. Koşmaya başla",
-    "texte": "Haftada 2-3 hafif koşu, acele yok. Ben kişisel olarak Atala gibi bir koşu koçu uygulamasının planını takip ediyorum."
+    "titre": "3. Öğle yemeklerini hazırla",
+    "texte": "Üç günlük tavuk, pirinç ve sebze pişir. Bir kutunun fotoğrafını Calyra uygulamasında çek, kalorisini ve makrolarını gör."
    },
    "hu": {
-    "titre": "3. Kezdj el futni",
-    "texte": "Könnyű futások heti 2-3-szor, kapkodás nélkül. Én személy szerint egy futóedzős app, mint az Atala, tervét követem."
+    "titre": "3. Készítsd elő az ebédeid",
+    "texte": "Főzz csirkét, rizst és zöldséget három napra. Egy doboz fotója a Calyra alkalmazásban megmutatja a kalóriát és a makrókat."
    },
    "el": {
-    "titre": "3. Ξεκίνα τρέξιμο",
-    "texte": "Χαλαρά τρεξίματα 2 με 3 φορές τη βδομάδα, χωρίς βιασύνη. Προσωπικά ακολουθώ το πλάνο μιας εφαρμογής προπονητή τρεξίματος όπως το Atala."
+    "titre": "3. Ετοίμασε τα γεύματά σου",
+    "texte": "Μαγείρεψε κοτόπουλο, ρύζι και λαχανικά για τρεις μέρες. Μια φωτογραφία ενός δοχείου στην εφαρμογή Calyra δείχνει θερμίδες και μακρο."
    },
    "ro": {
-    "titre": "3. Începe să alergi",
-    "texte": "Alergări ușoare de 2-3 ori pe săptămână, fără grabă. Eu personal urmez planul unei aplicații cu antrenor de alergare, ca Atala."
+    "titre": "3. Pregătește-ți prânzurile",
+    "texte": "Gătește pui, orez și legume pentru trei zile. O poză cu o caserolă în aplicația Calyra îți arată caloriile și macro."
    },
    "sr": {
-    "titre": "3. Počni da trčiš",
-    "texte": "Laka trčanja 2 do 3 puta nedeljno, bez žurbe. Ja lično pratim plan aplikacije sa trenerom za trčanje, kao što je Atala."
+    "titre": "3. Pripremi ručkove unapred",
+    "texte": "Skuvaj piletinu, pirinač i povrće za tri dana. Fotografija jedne kutije u aplikaciji Calyra pokazuje kalorije i makroe."
    }
   },
   {

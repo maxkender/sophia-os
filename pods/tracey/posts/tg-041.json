@@ -37,10 +37,10 @@
   "titre": "original sound",
   "url": "https://www.tiktok.com/music/original-sound-7695559841083427592"
  },
- "notes": "Full test (pas de post source) : « 5 things to do when your brain feels foggy », une accroche jamais faite chez nous, au ton de @traceygreen589 (ses listes de 5). Couverture : une IRM neuve (irm-041). Slide Atala sur une photo de course de la banque (801fd57b), slide Artura sur un tableau ou un musée de la banque (3e48bc91), cta B pour les deux. Les autres en Seedream.",
+ "notes": "Full test (pas de post source) : « 5 things to do when your brain feels foggy », une accroche jamais faite chez nous, au ton de @traceygreen589 (ses listes de 5). Couverture : une IRM neuve (irm-041). Slide Atala sur une photo de course de la banque (801fd57b), slide Artura sur un tableau ou un musée de la banque (3e48bc91), cta B pour les deux. Les autres en Seedream. · 01/12 : la slide Atala devient une slide Calyra (« a balanced meal », angle « manger plus sain, comprendre son assiette » d'Adrien, photo de repas de la banque, sans logo ni « pro tip »).",
  "banque": {
-  "images/banque/c-duo-route.jpg": "801fd57b-54a3-44c5-8e78-6465d65636f4",
-  "images/banque/a-temple.jpg": "3e48bc91-f140-494f-8cb7-3e5e6f3d53c5"
+  "images/banque/a-temple.jpg": "3e48bc91-f140-494f-8cb7-3e5e6f3d53c5",
+  "images/banque/repas-041.jpg": "1bd70561-8ac8-48bd-8721-661600e3ea8b"
  },
  "slides": [
   {
@@ -223,6 +223,139 @@
    }
   },
   {
+   "type": "calyra",
+   "photo": "images/banque/repas-041.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "a balanced meal",
+    "accroche": "fog lifts _after you eat_",
+    "colonne": [
+     "brain fog is often just an empty stomach, and food with protein and carbs brings the energy back",
+     "the calyra app showed me i was eating almost no protein before noon"
+    ],
+    "chute": "something with protein, carbs and fruit before coffee number two"
+   },
+   "de": {
+    "nom": "eine ausgewogene mahlzeit",
+    "accroche": "der nebel geht _nach dem_ essen",
+    "colonne": [
+     "brain fog ist oft nur ein leerer magen, und essen mit protein und kohlenhydraten bringt die energie zurück",
+     "die calyra-app hat mir gezeigt, dass ich vor mittag fast kein protein gegessen habe"
+    ],
+    "chute": "protein, kohlenhydrate und obst vor dem zweiten kaffee"
+   },
+   "bg": {
+    "nom": "балансирано хранене",
+    "accroche": "мъглата се вдига _след като_ ядеш",
+    "colonne": [
+     "мозъчната мъгла често е просто празен стомах, а храна с протеин и въглехидрати връща енергията",
+     "приложението calyra ми показа, че преди обяд почти не ядях протеин"
+    ],
+    "chute": "протеин, въглехидрати и плод преди второто кафе"
+   },
+   "ro": {
+    "nom": "o masă echilibrată",
+    "accroche": "ceața se ridică _după ce_ mănânci",
+    "colonne": [
+     "ceața mentală e des doar un stomac gol, iar mâncarea cu proteine și carbohidrați aduce energia înapoi",
+     "aplicația calyra mi-a arătat că aproape nu mâncam proteine înainte de prânz"
+    ],
+    "chute": "proteine, carbohidrați și fructe înainte de a doua cafea"
+   },
+   "hu": {
+    "nom": "kiegyensúlyozott étel",
+    "accroche": "a köd _evés után_ oszlik",
+    "colonne": [
+     "az agyköd gyakran csak üres gyomor, és a fehérjés, szénhidrátos étel visszahozza az energiát",
+     "a calyra alkalmazás megmutatta, hogy dél előtt szinte semmi fehérjét nem eszem"
+    ],
+    "chute": "valami fehérjével, szénhidráttal és gyümölccsel a második kávé előtt"
+   },
+   "sr": {
+    "nom": "izbalansiran obrok",
+    "accroche": "magla se diže _posle jela_",
+    "colonne": [
+     "moždana magla je često samo prazan stomak, a hrana s proteinima i ugljenim hidratima vrati energiju",
+     "aplikacija calyra mi je pokazala da pre podne skoro ne jedem proteine"
+    ],
+    "chute": "nešto s proteinima, ugljenim hidratima i voćem pre druge kafe"
+   },
+   "pt-BR": {
+    "nom": "uma refeição equilibrada",
+    "accroche": "a névoa some _depois de comer_",
+    "colonne": [
+     "a névoa mental muitas vezes é só estômago vazio, e comida com proteína e carboidrato traz a energia de volta",
+     "o app calyra me mostrou que eu quase não comia proteína antes do meio-dia"
+    ],
+    "chute": "algo com proteína, carboidrato e fruta antes do segundo café"
+   },
+   "fr": {
+    "nom": "un repas équilibré",
+    "accroche": "le brouillard part _après le_ repas",
+    "colonne": [
+     "le cerveau dans le brouillard, c'est souvent juste un ventre vide, et protéines et glucides redonnent de l'énergie",
+     "l'appli calyra m'a montré que je ne mangeais presque pas de protéines avant midi"
+    ],
+    "chute": "protéines, glucides et un fruit avant le deuxième café"
+   },
+   "it": {
+    "nom": "un pasto equilibrato",
+    "accroche": "la nebbia sparisce _dopo mangiato_",
+    "colonne": [
+     "la nebbia mentale spesso è solo stomaco vuoto, e proteine e carboidrati riportano l'energia",
+     "l'app calyra mi ha mostrato che prima di mezzogiorno non mangiavo quasi proteine"
+    ],
+    "chute": "proteine, carboidrati e frutta prima del secondo caffè"
+   },
+   "es-419": {
+    "nom": "una comida balanceada",
+    "accroche": "la niebla se va _después de_ comer",
+    "colonne": [
+     "la niebla mental muchas veces es solo el estómago vacío, y proteína y carbohidratos devuelven la energía",
+     "la app calyra me mostró que casi no comía proteína antes del mediodía"
+    ],
+    "chute": "proteína, carbohidratos y fruta antes del segundo café"
+   },
+   "el": {
+    "nom": "ένα ισορροπημένο γεύμα",
+    "accroche": "η ομίχλη φεύγει _μετά το_ φαγητό",
+    "colonne": [
+     "η θολούρα συχνά είναι απλώς άδειο στομάχι, και πρωτεΐνη και υδατάνθρακες φέρνουν πίσω την ενέργεια",
+     "η εφαρμογή calyra μου έδειξε ότι σχεδόν δεν έτρωγα πρωτεΐνη πριν το μεσημέρι"
+    ],
+    "chute": "πρωτεΐνη, υδατάνθρακες και φρούτο πριν τον δεύτερο καφέ"
+   },
+   "tr": {
+    "nom": "dengeli bir öğün",
+    "accroche": "sis _yedikten sonra_ kalkar",
+    "colonne": [
+     "beyin sisi çoğu zaman sadece boş bir mide, proteinli ve karbonhidratlı yemek enerjiyi geri getirir",
+     "calyra uygulaması öğleden önce neredeyse hiç protein yemediğimi gösterdi"
+    ],
+    "chute": "ikinci kahveden önce proteinli, karbonhidratlı ve meyveli bir şey"
+   },
+   "lv": {
+    "nom": "sabalansēta maltīte",
+    "accroche": "migla izklīst _pēc ēšanas_",
+    "colonne": [
+     "smadzeņu migla bieži ir tukšs vēders, un ēdiens ar olbaltumvielām un ogļhidrātiem atgriež enerģiju",
+     "lietotne calyra parādīja, ka līdz pusdienlaikam ēdu gandrīz bez olbaltumvielām"
+    ],
+    "chute": "olbaltumvielas, ogļhidrāti un augļi pirms otrās kafijas"
+   },
+   "cs": {
+    "nom": "vyvážené jídlo",
+    "accroche": "mlha zmizí _po jídle_",
+    "colonne": [
+     "mozková mlha bývá jen prázdný žaludek a jídlo s bílkovinami a sacharidy vrátí energii",
+     "aplikace calyra mi ukázala, že do poledne jím skoro žádné bílkoviny"
+    ],
+    "chute": "něco s bílkovinami, sacharidy a ovocem před druhou kávou"
+   }
+  },
+  {
    "type": "loisir",
    "photo": "images/photos/etirement.jpg",
    "cadrage": {
@@ -339,139 +472,6 @@
      "vücudunu bir an hareket ettirmek seni bir kahveden daha hızlı uyandırır"
     ],
     "chute": "her saat kalk ve esne"
-   }
-  },
-  {
-   "type": "atala",
-   "photo": "images/banque/c-duo-route.jpg",
-   "cadrage": {
-    "y": 0.5
-   },
-   "en": {
-    "nom": "a short run outside",
-    "accroche": "fresh air _clears_ the _fog_",
-    "colonne": [
-     "a short run outside gets your blood moving and your head clearer, and a plan keeps it short",
-     "_pro tip_: atala builds my runs around my goal and adjusts them every week"
-    ],
-    "chute": "15 minutes is enough"
-   },
-   "bg": {
-    "nom": "кратко бягане навън",
-    "accroche": "чистият въздух _разсейва_ _мъглата_",
-    "colonne": [
-     "кратко бягане навън раздвижва кръвта и избистря главата",
-     "_съвет_: atala нагласява бяганията ми около целта ми и ги променя всяка седмица"
-    ],
-    "chute": "15 минути стигат"
-   },
-   "cs": {
-    "nom": "krátký běh venku",
-    "accroche": "čerstvý vzduch _rozežene_ _mlhu_",
-    "colonne": [
-     "krátký běh venku rozproudí krev a vyčistí hlavu a plán ho udrží krátký",
-     "_tip_: aplikace atala staví moje běhy podle mého cíle a každý týden je upravuje"
-    ],
-    "chute": "stačí 15 minut"
-   },
-   "de": {
-    "nom": "ein kurzer lauf draußen",
-    "accroche": "frische luft _vertreibt_ den _nebel_",
-    "colonne": [
-     "ein kurzer lauf draußen bringt den kreislauf in gang und den kopf klarer",
-     "_pro tipp_: atala baut meine läufe um mein ziel herum und passt sie jede woche an"
-    ],
-    "chute": "15 minuten reichen"
-   },
-   "el": {
-    "nom": "ένα σύντομο τρέξιμο έξω",
-    "accroche": "ο καθαρός αέρας _διώχνει_ τη _θολούρα_",
-    "colonne": [
-     "ένα σύντομο τρέξιμο έξω κινεί το αίμα και καθαρίζει το κεφάλι, και ένα πλάνο το κρατά σύντομο",
-     "_μικρό tip_: το atala χτίζει τα τρεξίματά μου γύρω από τον στόχο μου και τα προσαρμόζει κάθε εβδομάδα"
-    ],
-    "chute": "15 λεπτά αρκούν"
-   },
-   "es-419": {
-    "nom": "una carrerita afuera",
-    "accroche": "el aire fresco _despeja_ la _niebla_",
-    "colonne": [
-     "una carrera corta afuera mueve la sangre y aclara la cabeza, y un plan la mantiene corta",
-     "_tip extra_: atala arma mis carreras según mi meta y las ajusta cada semana"
-    ],
-    "chute": "con 15 minutos alcanza"
-   },
-   "fr": {
-    "nom": "une petite course dehors",
-    "accroche": "l'air frais _chasse_ le _flou_",
-    "colonne": [
-     "une petite course dehors fait circuler le sang et éclaircit la tête, et un plan la garde courte",
-     "_petite astuce_: atala construit mes sorties autour de mon objectif et les ajuste chaque semaine"
-    ],
-    "chute": "15 minutes suffisent"
-   },
-   "hu": {
-    "nom": "egy rövid futás kint",
-    "accroche": "a friss levegő _eloszlatja_ a _ködöt_",
-    "colonne": [
-     "egy rövid futás a szabadban megmozgatja a véred és kitisztítja a fejed, egy terv pedig röviden tartja",
-     "_pro tip_: az atala a célomhoz igazítja a futásaimat, és minden héten finomít rajtuk"
-    ],
-    "chute": "15 perc elég"
-   },
-   "it": {
-    "nom": "una corsetta fuori",
-    "accroche": "l'aria fresca _scaccia_ la _nebbia_",
-    "colonne": [
-     "una corsa breve all'aperto muove il sangue e schiarisce la testa, e un piano la tiene corta",
-     "_piccolo consiglio_: atala costruisce le mie corse intorno al mio obiettivo e le adatta ogni settimana"
-    ],
-    "chute": "bastano 15 minuti"
-   },
-   "lv": {
-    "nom": "īss skrējiens ārā",
-    "accroche": "svaigs gaiss _izkliedē_ _miglu_",
-    "colonne": [
-     "īss skrējiens ārā iekustina asinis un noskaidro galvu, un plāns to notur īsu",
-     "_padoms_: lietotne atala veido manus skrējienus pēc mana mērķa un katru nedēļu tos pielāgo"
-    ],
-    "chute": "pietiek ar 15 minūtēm"
-   },
-   "pt-BR": {
-    "nom": "uma corrida curta lá fora",
-    "accroche": "o ar fresco _limpa_ a _névoa_",
-    "colonne": [
-     "uma corrida curta ao ar livre faz o sangue circular e clareia a cabeça, e um plano mantém tudo curto",
-     "_dica_: o atala monta minhas corridas em torno do meu objetivo e ajusta toda semana"
-    ],
-    "chute": "15 minutos já bastam"
-   },
-   "ro": {
-    "nom": "o alergare scurtă afară",
-    "accroche": "aerul curat _risipește_ _ceața_",
-    "colonne": [
-     "o alergare scurtă afară pune sângele în mișcare și îți limpezește mintea",
-     "_sfat_: aplicația atala îmi construiește alergările după obiectivul meu și le ajustează în fiecare săptămână"
-    ],
-    "chute": "15 minute sunt de ajuns"
-   },
-   "sr": {
-    "nom": "kratko trčanje napolju",
-    "accroche": "svež vazduh _rasteruje_ _maglu_",
-    "colonne": [
-     "kratko trčanje napolju pokrene krv i razbistri glavu, a plan ga drži kratkim",
-     "_pro tip_: atala pravi moja trčanja prema mom cilju i prilagođava ih svake nedelje"
-    ],
-    "chute": "15 minuta je dovoljno"
-   },
-   "tr": {
-    "nom": "dışarıda kısa bir koşu",
-    "accroche": "temiz hava _sisi_ _dağıtır_",
-    "colonne": [
-     "dışarıda kısa bir koşu kanını hareketlendirir, kafanı netleştirir, bir plan da onu kısa tutar",
-     "_ipucu_: atala uygulaması koşularımı hedefime göre kuruyor ve her hafta ayarlıyor"
-    ],
-    "chute": "15 dakika yeterli"
    }
   },
   {

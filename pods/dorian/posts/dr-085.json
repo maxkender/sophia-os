@@ -1,0 +1,174 @@
+{
+ "id": "dr-085",
+ "format": "liste",
+ "source": {
+  "url": "https://www.tiktok.com/@dorian.frog/photo/7694034602935012628",
+  "vues": 1200000,
+  "publie_le": "2026-10-07",
+  "accroche": "8 coding projects that are genuinely f*cking difficult"
+ },
+ "titre": {
+  "en": "5 math problems nobody has ever been able to solve",
+  "tr": "kimsenin çözemediği 5 matematik problemi",
+  "de": "5 matheprobleme, die noch nie jemand lösen konnte"
+ },
+ "legendes": {
+  "en": "#niche #math #smarttok #lockedin",
+  "tr": "#matematik #bilim #bilgi #niş",
+  "de": "#mathe #wissenschaft #wissen #lernen"
+ },
+ "musique": {
+  "titre": "original sound - Spëāķèř",
+  "url": "https://www.tiktok.com/music/original-sound-7667487181728631574"
+ },
+ "notes": "Déclinaison G2 de dr-025 (meilleur passage tr 34 k, r 10,5) : accroche reformulée (« nobody has ever been able to solve »), autres problèmes. Faits : nombres parfaits impairs (ouvert depuis l'Antiquité) ; normalité de π (non prouvée) ; conjecture de Legendre, problèmes de Landau (1912) ; Hadwiger-Nelson, borne 5 (de Grey 2018) ; irrationalité de e + π (ouverte). Images Seedream. En, tr, de ; une couverture par langue.",
+ "slides": [
+  {
+   "type": "couverture",
+   "en": {
+    "titre": "5 math problems nobody has ever been able to solve",
+    "image": "images/cerveau-33.jpg",
+    "legende": "(still open)"
+   },
+   "tr": {
+    "titre": "kimsenin çözemediği 5 matematik problemi",
+    "image": "images/cerveau-35.jpg",
+    "legende": "(hâlâ açık)"
+   },
+   "de": {
+    "titre": "5 matheprobleme, die noch nie jemand lösen konnte",
+    "image": "images/cerveau-37.jpg",
+    "legende": "(immer noch offen)"
+   }
+  },
+  {
+   "type": "item",
+   "en": {
+    "titre": "Odd perfect numbers",
+    "difficulte": "38/50",
+    "texte": "6 is perfect: 1 + 2 + 3 = 6, the sum of its divisors. every perfect number we know is even. is there an odd one? nobody knows, after more than 2,000 years",
+    "image": "images/boulier.jpg"
+   },
+   "tr": {
+    "titre": "Tek mükemmel sayılar",
+    "difficulte": "38/50",
+    "texte": "6 mükemmel bir sayıdır: 1 + 2 + 3 = 6, bölenlerinin toplamı. bildiğimiz bütün mükemmel sayılar çift. tek olanı var mı? 2.000 yılı aşkın süredir kimse bilmiyor",
+    "image": "images/boulier.jpg"
+   },
+   "de": {
+    "titre": "Ungerade vollkommene zahlen",
+    "difficulte": "38/50",
+    "texte": "6 ist vollkommen: 1 + 2 + 3 = 6, die summe seiner teiler. jede vollkommene zahl, die wir kennen, ist gerade. gibt es eine ungerade? nach über 2.000 jahren weiß es niemand",
+    "image": "images/boulier.jpg"
+   }
+  },
+  {
+   "type": "item",
+   "en": {
+    "titre": "Is pi normal?",
+    "difficulte": "41/50",
+    "texte": "does every string of digits, like your birthday, show up in pi equally often? computers have checked trillions of digits. nobody can prove it",
+    "image": "images/tarte.jpg"
+   },
+   "tr": {
+    "titre": "Pi normal mi?",
+    "difficulte": "41/50",
+    "texte": "doğum günün gibi her rakam dizisi pi'de eşit sıklıkta geçiyor mu? bilgisayarlar trilyonlarca basamağı kontrol etti. kimse kanıtlayamıyor",
+    "image": "images/tarte.jpg"
+   },
+   "de": {
+    "titre": "Ist pi normal?",
+    "difficulte": "41/50",
+    "texte": "taucht jede ziffernfolge, etwa dein geburtstag, in pi gleich oft auf? computer haben billionen stellen geprüft. beweisen kann es niemand",
+    "image": "images/tarte.jpg"
+   }
+  },
+  {
+   "type": "item",
+   "app": "sophia",
+   "en": {
+    "titre": "One lesson a day on Sophia",
+    "difficulte": "4/50",
+    "texte": "what i open instead of scrolling: one lesson, one quiz, done. math and science are part of it",
+    "telephone": "quiz"
+   },
+   "tr": {
+    "titre": "Sophia'da günde bir ders",
+    "difficulte": "4/50",
+    "texte": "ekranı kaydırmak yerine açtığım şey: bir ders, bir quiz, bitti. matematik ve bilim de içinde",
+    "telephone": "quiz"
+   },
+   "de": {
+    "titre": "Eine Lektion am Tag auf Sophia",
+    "difficulte": "4/50",
+    "texte": "was ich statt scrollen öffne: eine lektion, ein quiz, fertig. mathe und wissenschaft gehören dazu",
+    "telephone": "quiz"
+   }
+  },
+  {
+   "type": "item",
+   "en": {
+    "titre": "Legendre's conjecture",
+    "difficulte": "44/50",
+    "texte": "is there always a prime between two square numbers? between 25 and 36 there's 29 and 31. in 1912 edmund landau listed it among four prime problems he called unattackable",
+    "image": "images/carreaux.jpg"
+   },
+   "tr": {
+    "titre": "Legendre sanısı",
+    "difficulte": "44/50",
+    "texte": "iki kare sayı arasında her zaman bir asal var mı? 25 ile 36 arasında 29 ve 31 var. 1912'de edmund landau bunu, saldırılamaz dediği dört asal sayı probleminden biri olarak saydı",
+    "image": "images/carreaux.jpg"
+   },
+   "de": {
+    "titre": "Die legendresche vermutung",
+    "difficulte": "44/50",
+    "texte": "liegt zwischen zwei quadratzahlen immer eine primzahl? zwischen 25 und 36 liegen 29 und 31. 1912 nannte edmund landau es eines von vier primzahlproblemen, die er für unangreifbar hielt",
+    "image": "images/carreaux.jpg"
+   }
+  },
+  {
+   "type": "item",
+   "en": {
+    "titre": "Colouring the plane",
+    "difficulte": "47/50",
+    "texte": "how many colours do you need so that no two points exactly 1 cm apart share a colour? since 2018 we know the answer is 5, 6 or 7. that's it",
+    "image": "images/pots-peinture.jpg"
+   },
+   "tr": {
+    "titre": "Düzlemi boyamak",
+    "difficulte": "47/50",
+    "texte": "tam 1 cm aralıklı hiçbir iki nokta aynı renk olmasın diye kaç renk gerekir? 2018'den beri cevabın 5, 6 ya da 7 olduğunu biliyoruz. o kadar",
+    "image": "images/pots-peinture.jpg"
+   },
+   "de": {
+    "titre": "Die färbung der ebene",
+    "difficulte": "47/50",
+    "texte": "wie viele farben brauchst du, damit keine zwei punkte im abstand von genau 1 cm dieselbe farbe haben? seit 2018 wissen wir: 5, 6 oder 7. mehr nicht",
+    "image": "images/pots-peinture.jpg"
+   }
+  },
+  {
+   "type": "item",
+   "en": {
+    "titre": "e + π",
+    "difficulte": "49/50",
+    "texte": "e and π are both irrational: their digits never end or repeat. but is e + π irrational? it almost certainly is. nobody has proven it",
+    "image": "images/nautile.jpg"
+   },
+   "tr": {
+    "titre": "e + π",
+    "difficulte": "49/50",
+    "texte": "e ve π ikisi de irrasyonel: basamakları hiç bitmez, tekrar etmez. peki e + π irrasyonel mi? neredeyse kesin öyle. kimse kanıtlamadı",
+    "image": "images/nautile.jpg"
+   },
+   "de": {
+    "titre": "e + π",
+    "difficulte": "49/50",
+    "texte": "e und π sind beide irrational: ihre ziffern enden nie und wiederholen sich nicht. aber ist e + π irrational? fast sicher. bewiesen hat es niemand",
+    "image": "images/nautile.jpg"
+   }
+  }
+ ],
+ "type_bleo": "declinaison",
+ "parent_contenu_id": "ae2e4e79-ecbc-449b-b417-164a467b49d6"
+}

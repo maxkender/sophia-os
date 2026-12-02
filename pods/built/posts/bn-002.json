@@ -35,10 +35,7 @@
   "titre": "FUNDO DE VIDEO",
   "url": "https://www.tiktok.com/music/fundo-de-video-7517337106206656513"
  },
- "notes": "Full test (boîte vide). Famille « GLOW UP … FOR MEN » : « GLOW UP HACKS FOR MEN. » de @built.not.born61 (427,7 k vues, 14/11), même gabarit. Autre angle que bn-001 (habitudes) : soin et style (coupe, vêtements, barbe, parfum). Slide Atala (3) : le conseil « courir », silhouette d'un homme qui court (banque de l'OS, male_run : 8378e69b, aucune marque) et le logo d'Atala. placement_atala du 20/11 : voix TU (hook de 7 mots), argument « allure ». Aucun chiffre médical ; « toutes les 3 à 4 semaines » : rythme de coupe courant chez les barbiers. Images : Seedream détourées par BiRefNet, en noir et blanc.",
- "banque": {
-  "images/detoures/coureur-colline.png": "8378e69b-3ec0-4691-af1c-29cc81e6b64e"
- },
+ "notes": "Full test (boîte vide). Famille « GLOW UP … FOR MEN » : « GLOW UP HACKS FOR MEN. » de @built.not.born61 (427,7 k vues, 14/11), même gabarit. Autre angle que bn-001 (habitudes) : soin et style (coupe, vêtements, barbe, parfum). Refait avec Calyra le 01/12 (0899, ordre d'Adrien relayé par le chef des podz) : le conseil « courir » d'Atala devient un conseil nutrition Calyra (V2, objet boite-repas, logo de Calyra), le reste ne change pas ; déposé sous bn-002-c.",
  "slides": [
   {
    "type": "couverture",
@@ -168,49 +165,49 @@
   },
   {
    "type": "conseil",
-   "atala": true,
-   "image": "images/detoures/coureur-colline.png",
+   "calyra": true,
+   "image": "images/detoures/boite-repas.png",
    "mode": "objet",
-   "taille": 560,
+   "taille": 480,
    "en": {
-    "titre": "3. Run 3 times a week",
-    "texte": "The mistake is starting too fast, then quitting. A running coach app like Atala tells you when to slow down."
+    "titre": "3. Meal prep your lunches",
+    "texte": "Cook chicken, rice and veggies for three days. Snap one box on the Calyra app to see its calories and macros."
    },
    "de": {
-    "titre": "3. Lauf 3-mal pro Woche",
-    "texte": "Der Fehler: zu schnell starten und dann aufhören. Eine Lauf-App mit Coach wie Atala sagt dir, wann du langsamer machen sollst."
+    "titre": "3. Bereite dein Mittagessen vor",
+    "texte": "Koch Hähnchen, Reis und Gemüse für drei Tage. Ein Foto einer Box in der Calyra-App zeigt Kalorien und Makros."
    },
    "es-419": {
-    "titre": "3. Corre 3 veces por semana",
-    "texte": "El error es salir muy rápido y luego dejarlo. Una app de running con entrenador como Atala te dice cuándo bajar el ritmo."
+    "titre": "3. Prepara tus comidas",
+    "texte": "Cocina pollo, arroz y verduras para tres días. Toma una foto de un táper en la app Calyra y ve sus calorías y macros."
    },
    "it": {
-    "titre": "3. Corri 3 volte a settimana",
-    "texte": "L'errore è partire troppo forte e poi mollare. Un'app con coach per la corsa come Atala ti dice quando rallentare."
+    "titre": "3. Prepara i pranzi in anticipo",
+    "texte": "Cucina pollo, riso e verdure per tre giorni. Fotografa una vaschetta con l'app Calyra e vedi calorie e macro."
    },
    "pl": {
-    "titre": "3. Biegaj 3 razy w tygodniu",
-    "texte": "Błąd to zacząć za szybko, a potem odpuścić. Aplikacja z trenerem biegania, taka jak Atala, mówi ci, kiedy zwolnić."
+    "titre": "3. Przygotuj obiady z góry",
+    "texte": "Ugotuj kurczaka, ryż i warzywa na trzy dni. Zdjęcie jednego pudełka w aplikacji Calyra pokaże kalorie i makro."
    },
    "tr": {
-    "titre": "3. Haftada 3 kez koş",
-    "texte": "Hata, çok hızlı başlayıp bırakmak. Atala gibi bir koşu koçu uygulaması sana ne zaman yavaşlaman gerektiğini söyler."
+    "titre": "3. Öğle yemeklerini hazırla",
+    "texte": "Üç günlük tavuk, pirinç ve sebze pişir. Bir kutunun fotoğrafını Calyra uygulamasında çek, kalorisini ve makrolarını gör."
    },
    "hu": {
-    "titre": "3. Fuss hetente 3-szor",
-    "texte": "A hiba: túl gyorsan kezdeni, aztán feladni. Egy futóedzős app, mint az Atala, szól, mikor lassíts."
+    "titre": "3. Készítsd elő az ebédeid",
+    "texte": "Főzz csirkét, rizst és zöldséget három napra. Egy doboz fotója a Calyra alkalmazásban megmutatja a kalóriát és a makrókat."
    },
    "el": {
-    "titre": "3. Τρέξε 3 φορές τη βδομάδα",
-    "texte": "Το λάθος είναι να ξεκινάς πολύ γρήγορα και μετά να τα παρατάς. Μια εφαρμογή προπονητή τρεξίματος όπως το Atala σου λέει πότε να κόψεις ταχύτητα."
+    "titre": "3. Ετοίμασε τα γεύματά σου",
+    "texte": "Μαγείρεψε κοτόπουλο, ρύζι και λαχανικά για τρεις μέρες. Μια φωτογραφία ενός δοχείου στην εφαρμογή Calyra δείχνει θερμίδες και μακρο."
    },
    "ro": {
-    "titre": "3. Aleargă de 3 ori pe săptămână",
-    "texte": "Greșeala e să pornești prea repede și apoi să renunți. O aplicație cu antrenor de alergare, ca Atala, îți spune când să încetinești."
+    "titre": "3. Pregătește-ți prânzurile",
+    "texte": "Gătește pui, orez și legume pentru trei zile. O poză cu o caserolă în aplicația Calyra îți arată caloriile și macro."
    },
    "sr": {
-    "titre": "3. Trči 3 puta nedeljno",
-    "texte": "Greška je krenuti prebrzo pa odustati. Aplikacija sa trenerom za trčanje, kao što je Atala, kaže ti kada da usporiš."
+    "titre": "3. Pripremi ručkove unapred",
+    "texte": "Skuvaj piletinu, pirinač i povrće za tri dana. Fotografija jedne kutije u aplikaciji Calyra pokazuje kalorije i makroe."
    }
   },
   {

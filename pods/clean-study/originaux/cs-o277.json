@@ -1,0 +1,54 @@
+{
+  "source_id": "cs-o277",
+  "type_bleo": "full_test",
+  "titre": "how i learn definitions word for word #studytok #studytips #revision",
+  "musique_titre": "Dreamin'",
+  "musique_url": "https://www.tiktok.com/music/dreamin-6720081936129198081",
+  "inspirations": [],
+  "notes": "Full test (BLEO, jauge du 2/12 : 6 full tests sur 13, plus 3 car la boîte n'a que 4 lignes utilisables sans accroche voisine). Accroche jamais faite chez nous ; trois accroches écrites, celle-ci retenue pour son moment précis et sa promesse modeste et vraie. Angle examens. Gestes vrais : comprendre d'abord, découper en morceaux, la première lettre de chaque mot, réciter à l'écrit, un exemple de culture générale pour chaque définition (slide Sophia, 5), réviser espacé. Le label sert Sophia (20/11) : texte de base sans appli, une seule slide avec texte_sophia (« a micro-learning app like the Sophia app », culture générale, jamais de révision), sur un item de pause ou d'habitude, sur une photo sans personne. Angle de placement du label (ROUTINE §1.4, 30/11) appliqué à la slide Sophia. Images de toute la banque, son alterné.",
+  "slides": [
+    {
+      "position": 1,
+      "media_id": "8a37d40e",
+      "texte_overlay": "how i learn definitions\nword for word",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/1.jpg"
+    },
+    {
+      "position": 2,
+      "media_id": "313f71fa",
+      "texte_overlay": "first i make sure i understand it.\nthen i memorize it.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/2.jpg"
+    },
+    {
+      "position": 3,
+      "media_id": "e1a7f454",
+      "texte_overlay": "i cut it into 3 pieces.\nand learn one piece at a time.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/3.jpg"
+    },
+    {
+      "position": 4,
+      "media_id": "c0105321",
+      "texte_overlay": "i write only the first letter of each word.\nthen i rebuild the sentence from it.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/4.jpg"
+    },
+    {
+      "position": 5,
+      "media_id": "cf3100dc",
+      "texte_overlay": "for each definition, one real example.\noften something i learned outside the syllabus.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/5.jpg",
+      "texte_sophia": "for each definition, one real example,\noften from courses by university professors\non a micro-learning app like the Sophia app."
+    },
+    {
+      "position": 6,
+      "media_id": "420a5531",
+      "texte_overlay": "i recite in writing, not in my head.\nwriting doesn't let me cheat.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/6.jpg"
+    },
+    {
+      "position": 7,
+      "media_id": "8d0e465b",
+      "texte_overlay": "again tomorrow, again in 3 days.\nthat's when it stays.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/7.jpg"
+    }
+  ]
+}

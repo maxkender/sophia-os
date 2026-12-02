@@ -1,6 +1,6 @@
 import { assert, assertEquals } from "jsr:@std/assert@1";
 
-import { ANNONCE_RYTHME_EN, dateLisible, remplirRythme, reperesIntacts, sansGras } from "./ruul_rythme.ts";
+import { ANNONCE_RYTHME_EN, dateLisible, remplirRythme, reperesIntacts, sansGras, variablesRythmeWhatsApp } from "./ruul_rythme.ts";
 
 Deno.test("2/12 : l'annonce du rythme Ruul se remplit par posteur", () => {
   const t = remplirRythme(ANNONCE_RYTHME_EN.corps, { prenom: "Ana Maria", semaines: 6, date: "2027-01-11", montant: 60, langue: "en" });
@@ -17,4 +17,10 @@ Deno.test("2/12 : date dans la langue, repères vérifiés, gras retiré pour l'
   assert(reperesIntacts(ANNONCE_RYTHME_EN.corps));
   assertEquals(reperesIntacts("Hola {prenom}, cada {semanas}"), false);
   assertEquals(sansGras("**A** b **c**"), "A b c");
+});
+
+Deno.test("2/12 : les variables du modèle WhatsApp (anglais)", () => {
+  assertEquals(variablesRythmeWhatsApp({ prenom: "Ana Maria", semaines: 6, date: "2027-01-11", montant: 60 }),
+    ["Ana", "6", "Monday, January 11", "60"]);
+  assertEquals(variablesRythmeWhatsApp({ prenom: null, semaines: 8, date: "2027-02-01", montant: 59.5 })[0], "there");
 });

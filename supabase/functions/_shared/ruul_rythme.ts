@@ -58,3 +58,12 @@ export function reperesIntacts(texte: string): boolean {
 export function sansGras(texte: string): string {
   return texte.split("**").join("");
 }
+
+/**
+ * Les 4 variables du modèle WhatsApp ruul_payment_schedule (anglais : prénom, semaines, date, montant). Le modèle
+ * n'existe qu'en anglais : la date est donc en anglais aussi.
+ */
+export function variablesRythmeWhatsApp(v: Omit<ValeursRythme, "langue">): string[] {
+  const t = remplirRythme("{prenom}|{semaines}|{date}|{montant}", { ...v, langue: "en" });
+  return t.split("|");
+}

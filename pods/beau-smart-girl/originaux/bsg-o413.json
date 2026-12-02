@@ -1,0 +1,54 @@
+{
+  "source_id": "bsg-o413",
+  "type_bleo": "full_test",
+  "titre": "pourquoi la culture générale compte autant que les notes en école de commerce #etudes #carriere #pourtoi",
+  "musique_titre": "Touch daft punk",
+  "musique_url": "https://www.tiktok.com/music/touch-daft-punk-6933882638743063297",
+  "inspirations": [],
+  "notes": "Accroche réécrite après refus du guichet (theme_gagnant). full test. Accroche jamais faite chez nous, sans thème gagnant connu du label. cta A. Récit « je », aucun fait daté. Angle : la culture comme avantage dans les parcours ambitieux. Routine du 2/12 sur BLEO (par_jour 18 ; angle de placement du label lu avec node ../angle.mjs et appliqué à la slide Sophia ; toute la banque d'images, slide Sophia jamais sur une personne reconnaissable ni sur une appli concurrente ; son en rotation ; validation automatique à 1 h, donc aperçus relus avant dépôt). Jauge : 6 full tests et 12 déclinaisons ; seules les lignes 1 à 6 de la boîte se déclinent, donc 6 déclinaisons et 12 full tests. Lignes sautées : 7, 15 (« backed by science »), 8 et 10 (accroches de plus de 120 caractères), 9 (accroche exigée bancale), 11 (« tinas ai »), 12 (« neurosciences »), 13 (« je notes »), 14 (« ge things »).",
+  "slides": [
+    {
+      "position": 1,
+      "media_id": "5d4ac3dc",
+      "texte_overlay": "pourquoi la culture générale compte\nautant que les notes en école de commerce",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    },
+    {
+      "position": 2,
+      "media_id": "93e30924",
+      "texte_overlay": "1. tout le monde a le même cv\n\nce qui fait la différence,\nc'est le reste.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    },
+    {
+      "position": 3,
+      "media_id": "edc40633",
+      "texte_overlay": "2. le réseau se fait en parlant\n\net on parle mieux\nquand on a lu.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    },
+    {
+      "position": 4,
+      "media_id": "24a46e26",
+      "texte_overlay": "3. l'actualité compte\n\nun article par jour,\net les entretiens deviennent faciles.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    },
+    {
+      "position": 5,
+      "media_id": "f4daeec2",
+      "texte_overlay": "4. l'histoire de l'économie est passionnante\n\nchaque crise a une histoire.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    },
+    {
+      "position": 6,
+      "media_id": "e72bf636",
+      "texte_overlay": "5. la culture générale, c'est un avantage\n\navant, je ne lisais que mes cours.\nmaintenant, j'apprends un truc sur le monde chaque matin. et j'ai toujours un sujet de conversation en entretien.",
+      "texte_sophia": "5. la culture générale, c'est un avantage\n\navant, je ne lisais que mes cours.\nmaintenant, j'ouvre l'appli Sophia chaque matin. et j'ai toujours un sujet de conversation en entretien.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    },
+    {
+      "position": 7,
+      "media_id": "f29030bf",
+      "texte_overlay": "tu fais quelles études ?",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    }
+  ]
+}

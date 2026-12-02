@@ -1,0 +1,54 @@
+{
+  "source_id": "bsg-o417",
+  "type_bleo": "full_test",
+  "titre": "les choses que je fais pour être prise au sérieux à 20 ans #confiance #pourtoi",
+  "musique_titre": "the path less travelled",
+  "musique_url": "https://www.tiktok.com/music/the-path-less-travelled-7323527063020619777",
+  "inspirations": [],
+  "notes": "full test. Accroche jamais faite chez nous, sans thème gagnant connu du label. cta A. Aucun fait daté. Angle : confiance, savoir plus que la plupart des filles de son âge. Routine du 2/12 sur BLEO (par_jour 18 ; angle de placement du label lu avec node ../angle.mjs et appliqué à la slide Sophia ; toute la banque d'images, slide Sophia jamais sur une personne reconnaissable ni sur une appli concurrente ; son en rotation ; validation automatique à 1 h, donc aperçus relus avant dépôt). Jauge : 6 full tests et 12 déclinaisons ; seules les lignes 1 à 6 de la boîte se déclinent, donc 6 déclinaisons et 12 full tests. Lignes sautées : 7, 15 (« backed by science »), 8 et 10 (accroches de plus de 120 caractères), 9 (accroche exigée bancale), 11 (« tinas ai »), 12 (« neurosciences »), 13 (« je notes »), 14 (« ge things »).",
+  "slides": [
+    {
+      "position": 1,
+      "media_id": "88693c61",
+      "texte_overlay": "les choses que je fais\npour être prise au sérieux à 20 ans",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    },
+    {
+      "position": 2,
+      "media_id": "a675e62e",
+      "texte_overlay": "1. je parle moins vite\n\nles phrases posées\nont plus de poids.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    },
+    {
+      "position": 3,
+      "media_id": "573a2d84",
+      "texte_overlay": "2. je prépare mes rendez-vous\n\nquelques minutes de lecture,\net je sais de quoi on parle.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    },
+    {
+      "position": 4,
+      "media_id": "f3a09a94",
+      "texte_overlay": "3. je dis « je ne sais pas encore »\n\nau lieu d'inventer.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    },
+    {
+      "position": 5,
+      "media_id": "f2c40ac7",
+      "texte_overlay": "4. je tiens mes engagements\n\nla confiance se gagne\naux petites choses.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    },
+    {
+      "position": 6,
+      "media_id": "ccb2f075",
+      "texte_overlay": "5. j'en sais un peu plus chaque jour\n\navant, on me coupait souvent la parole.\nmaintenant, j'apprends un truc sur le monde chaque matin. et on m'écoute quand je parle.",
+      "texte_sophia": "5. j'en sais un peu plus chaque jour\n\navant, on me coupait souvent la parole.\nmaintenant, j'ouvre l'appli Sophia chaque matin. et on m'écoute quand je parle.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    },
+    {
+      "position": 7,
+      "media_id": "9d472117",
+      "texte_overlay": "laquelle tu fais déjà ?",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    }
+  ]
+}

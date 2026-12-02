@@ -1,0 +1,254 @@
+{
+ "id": "iv-005",
+ "theme": "cuaderno",
+ "type_bleo": "full_test",
+ "source": {
+  "url": "https://www.tiktok.com/@ivy...quel/photo/7674683022356040967",
+  "vues": 33000,
+  "publie_le": "2026-08-16",
+  "accroche": "¿Cansado de estudiar y no aprender nada?"
+ },
+ "titre": {
+  "es": "¿Cansado de estudiar y no aprender nada?",
+  "en": "Tired of studying and not learning anything?",
+  "sr": "Dosadilo ti je da učiš, a ništa ne naučiš?",
+  "hu": "Tanulsz, de semmi sem marad meg?",
+  "it": "Stanco di studiare e non imparare niente?",
+  "ro": "Te-ai săturat să înveți și să nu rămână nimic?",
+  "de": "Du lernst und lernst, aber nichts bleibt hängen?"
+ },
+ "legendes": {
+  "es": "Estudia mejor, no más horas 📚✨ #estudiar #tecnicasdeestudio #estudiante #aprender #fyp",
+  "en": "Study better, not longer 📚✨ #study #studytips #student #learning #fyp",
+  "sr": "Uči pametnije, ne duže 📚✨ #učenje #savetizaučenje #student #znanje #fyp",
+  "hu": "Tanulj okosabban, ne többet 📚✨ #tanulás #tanulásitippek #diák #tudás #fyp",
+  "it": "Studia meglio, non di più 📚✨ #studio #metodidistudio #studente #imparare #fyp",
+  "ro": "Învață mai bine, nu mai mult 📚✨ #invatare #sfaturidestudiu #student #scoala #fyp",
+  "de": "Lern smarter, nicht länger 📚✨ #lernen #lerntipps #studium #schule #fyp"
+ },
+ "musique": {
+  "titre": "som original",
+  "url": "https://www.tiktok.com/music/som-original-7243646148347054854"
+ },
+ "notes": "Full test : son accroche « ¿Cansado de estudiar y no aprender nada? » (techniques d’étude, 33 k vues, 16/8), jamais faite chez nous ; thème « cuaderno ». Techniques à nous, autres qu’iv-003 : la technique Feynman (expliquer simplement ce qu’on apprend, nommée d’après le physicien Richard Feynman) ; la répétition espacée (Hermann Ebbinghaus, Über das Gedächtnis, 1885 : l’effet d’espacement et la courbe de l’oubli). Artura au point 2 (« Aprende con historias »), logo au rendu. 7 langues traduites à la main (2/12).",
+ "oeuvres": {},
+ "slides": [
+  {
+   "type": "couverture",
+   "images": [],
+   "es": {
+    "lignes": [
+     "¿Cansado de",
+     "estudiar y no",
+     "aprender nada?"
+    ]
+   },
+   "en": {
+    "lignes": [
+     "Tired of studying",
+     "and not learning",
+     "anything?"
+    ]
+   },
+   "sr": {
+    "lignes": [
+     "Dosadilo ti je",
+     "da učiš, a ništa",
+     "ne naučiš?"
+    ]
+   },
+   "hu": {
+    "lignes": [
+     "Tanulsz, de",
+     "semmi sem",
+     "marad meg?"
+    ]
+   },
+   "it": {
+    "lignes": [
+     "Stanco di",
+     "studiare e non",
+     "imparare niente?"
+    ]
+   },
+   "ro": {
+    "lignes": [
+     "Te-ai săturat să",
+     "înveți și să nu",
+     "rămână nimic?"
+    ]
+   },
+   "de": {
+    "lignes": [
+     "Du lernst und",
+     "lernst, aber nichts",
+     "bleibt hängen?"
+    ]
+   }
+  },
+  {
+   "type": "idee",
+   "images": [],
+   "es": {
+    "titre": "Explícalo a un niño",
+    "texte": "Cierra el libro y explica el tema como si hablaras con un niño de 10 años",
+    "encadre": "Donde te trabas, ahí está lo que aún no entiendes. Es la **técnica Feynman**, inspirada en el físico Richard Feynman"
+   },
+   "en": {
+    "titre": "Explain it to a child",
+    "texte": "Close the book and explain the topic as if you were talking to a 10-year-old",
+    "encadre": "Where you get stuck is what you don't understand yet. It's the **Feynman technique**, inspired by physicist Richard Feynman"
+   },
+   "sr": {
+    "titre": "Objasni detetu",
+    "texte": "Zatvori knjigu i objasni temu kao da pričaš sa desetogodišnjim detetom",
+    "encadre": "Tamo gde zapneš je ono što još ne razumeš. To je **Fejnmanova tehnika**, inspirisana fizičarem Ričardom Fejnmanom"
+   },
+   "hu": {
+    "titre": "Magyarázd el egy gyereknek",
+    "texte": "Csukd be a könyvet, és magyarázd el a témát úgy, mintha egy tízévesnek mesélnéd",
+    "encadre": "Ahol elakadsz, azt még nem érted. Ez a **Feynman-technika**, Richard Feynman fizikus nyomán"
+   },
+   "it": {
+    "titre": "Spiegalo a un bambino",
+    "texte": "Chiudi il libro e spiega l'argomento come se parlassi con un bambino di 10 anni",
+    "encadre": "Dove ti blocchi, c'è ciò che non hai ancora capito. È la **tecnica Feynman**, ispirata al fisico Richard Feynman"
+   },
+   "ro": {
+    "titre": "Explică-i unui copil",
+    "texte": "Închide cartea și explică subiectul ca și cum ai vorbi cu un copil de 10 ani",
+    "encadre": "Unde te blochezi, acolo e ce nu înțelegi încă. E **tehnica Feynman**, inspirată de fizicianul Richard Feynman"
+   },
+   "de": {
+    "titre": "Erklär es einem Kind",
+    "texte": "Klapp das Buch zu und erklär das Thema, als würdest du mit einem Zehnjährigen sprechen",
+    "encadre": "Wo du hängen bleibst, fehlt dir noch etwas. Das ist die **Feynman-Methode**, nach dem Physiker Richard Feynman"
+   }
+  },
+  {
+   "type": "artura",
+   "images": [
+    {
+     "image": "assets/artura/icone.png",
+     "logo": true,
+     "x": 300,
+     "y": 1150,
+     "l": 150
+    }
+   ],
+   "es": {
+    "titre": "Aprende con historias",
+    "texte": "Un dato suelto se olvida; una historia con personajes se recuerda",
+    "encadre": "Con **Artura** cada obra llega con su historia: así el arte se queda contigo"
+   },
+   "en": {
+    "titre": "Learn with stories",
+    "texte": "A loose fact is forgotten; a story with characters is remembered",
+    "encadre": "With **Artura**, every artwork comes with its story: that's how art stays with you"
+   },
+   "sr": {
+    "titre": "Uči kroz priče",
+    "texte": "Usamljena činjenica se zaboravi, a priča sa likovima se pamti",
+    "encadre": "U aplikaciji **Artura** svako delo dolazi sa svojom pričom: tako umetnost ostaje sa tobom"
+   },
+   "hu": {
+    "titre": "Tanulj történetekből",
+    "texte": "Egy magányos adatot elfelejtesz, egy szereplős történetet megjegyzel",
+    "encadre": "Az **Artura** appban minden műalkotás a történetével érkezik: így marad veled a művészet"
+   },
+   "it": {
+    "titre": "Impara con le storie",
+    "texte": "Un dato isolato si dimentica, una storia con dei personaggi si ricorda",
+    "encadre": "Su **Artura** ogni opera arriva con la sua storia: così l'arte resta con te"
+   },
+   "ro": {
+    "titre": "Învață din povești",
+    "texte": "Un fapt izolat se uită, o poveste cu personaje se ține minte",
+    "encadre": "În **Artura** fiecare operă vine cu povestea ei: așa arta rămâne cu tine"
+   },
+   "de": {
+    "titre": "Lerne mit Geschichten",
+    "texte": "Eine einzelne Info vergisst man, eine Geschichte mit Figuren behält man",
+    "encadre": "Mit **Artura** kommt jedes Kunstwerk mit seiner Geschichte: So bleibt Kunst bei dir"
+   }
+  },
+  {
+   "type": "idee",
+   "images": [],
+   "es": {
+    "titre": "Repasa en días separados",
+    "texte": "Repasa hoy, dentro de 3 días y dentro de una semana, en vez de todo la noche antes",
+    "encadre": "Es la **repetición espaciada**: Hermann Ebbinghaus ya lo midió en 1885, lo que repasas espaciado se olvida menos"
+   },
+   "en": {
+    "titre": "Review on separate days",
+    "texte": "Review today, in 3 days and in a week, instead of everything the night before",
+    "encadre": "It's **spaced repetition**: Hermann Ebbinghaus measured it back in 1885, what you review spaced out, you forget less"
+   },
+   "sr": {
+    "titre": "Ponavljaj u razmacima",
+    "texte": "Ponovi danas, za 3 dana i za nedelju dana, umesto svega noć pre ispita",
+    "encadre": "To je **ponavljanje u razmacima**: Herman Ebinghaus ga je izmerio još 1885. Ono što ponavljaš u razmacima manje zaboravljaš"
+   },
+   "hu": {
+    "titre": "Ismételj több napon át",
+    "texte": "Ismételd át ma, három nap múlva és egy hét múlva, ne az egészet az előző este",
+    "encadre": "Ez az **elosztott ismétlés**: Hermann Ebbinghaus már 1885-ben kimérte, hogy amit elosztva ismételsz, azt kevésbé felejted el"
+   },
+   "it": {
+    "titre": "Ripassa in giorni diversi",
+    "texte": "Ripassa oggi, tra 3 giorni e tra una settimana, invece di tutto la sera prima",
+    "encadre": "È la **ripetizione dilazionata**: Hermann Ebbinghaus la misurò già nel 1885, ciò che ripassi a intervalli lo dimentichi meno"
+   },
+   "ro": {
+    "titre": "Repetă în zile diferite",
+    "texte": "Repetă azi, peste 3 zile și peste o săptămână, nu totul în seara dinainte",
+    "encadre": "E **repetiția spațiată**: Hermann Ebbinghaus a măsurat-o încă din 1885, ce repeți la intervale uiți mai greu"
+   },
+   "de": {
+    "titre": "Wiederhole mit Abstand",
+    "texte": "Wiederhole heute, in 3 Tagen und in einer Woche, nicht alles am Vorabend",
+    "encadre": "Das ist **verteiltes Wiederholen**: Schon 1885 maß Hermann Ebbinghaus, dass man so weniger vergisst"
+   }
+  },
+  {
+   "type": "fin",
+   "images": [],
+   "es": {
+    "lignes": [
+     "No se trata de estudiar más, sino de estudiar mejor"
+    ]
+   },
+   "en": {
+    "lignes": [
+     "It's not about studying more, it's about studying better"
+    ]
+   },
+   "sr": {
+    "lignes": [
+     "Nije poenta da učiš više, već da učiš bolje"
+    ]
+   },
+   "hu": {
+    "lignes": [
+     "Nem többet kell tanulni, hanem jobban"
+    ]
+   },
+   "it": {
+    "lignes": [
+     "Non si tratta di studiare di più, ma di studiare meglio"
+    ]
+   },
+   "ro": {
+    "lignes": [
+     "Nu e vorba să înveți mai mult, ci să înveți mai bine"
+    ]
+   },
+   "de": {
+    "lignes": [
+     "Es geht nicht darum, mehr zu lernen, sondern besser"
+    ]
+   }
+  }
+ ]
+}

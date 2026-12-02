@@ -23,7 +23,7 @@ rejette est validée toute seule **1 h** après son dépôt (0881).
 
 ## Faire un remake (`posts/ym-NNN.json`)
 
-`posts/ym-001.json` (« 5 low-calorie dinners… », 7 slides, la slide Calyra en 4) est l'exemple complet. Les ids : `ym-001`, `ym-002`…
+`posts/ym-002.json` (« 5 low-calorie dinners… », 7 slides, la slide Calyra en 4) est l'exemple complet (ym-001, le même post, a été rejeté pour ses pastilles trop larges). Les ids : `ym-003`, `ym-004`…
 1. `npm run veille` (une fois par semaine, ou `-- --top 40`) relève ses posts et garde leurs slides ; `npm run source -- <id du post>` les copie dans `images/source/<post>/<n>.jpg` (1080 × 1350).
 2. Pour chaque slide : `npm run zones -- images/source/<post>/<n>.jpg` repère ses blocs de pastilles roses et estime la taille de leur texte (aperçu `sortie/zones/…` avec une grille, À REGARDER) ; sa flèche rose en bas à droite n'est pas une pastille.
 3. Écris le post : `format: "remake"`, `source`, `titre` et `legendes` par langue (sans Calyra ni @, des hashtags de la langue), `musique` (la sienne, le manifeste donne son id), `images` (chaque slide : `{ source, url de son post, slide }`), `notes`, puis `slides` : `{ image, zones: [{ id, type, box, taille, pas, largeur }], en: { <id>: "texte" }, … }` ; sa slide de méthode passe au milieu avec la zone `calyra` et `carte` (calories, protéines, lipides, glucides) dans chaque langue. En anglais, `\n` reprend ses retours à la ligne.

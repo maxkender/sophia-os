@@ -16,9 +16,11 @@
 // modèle, puis aux déclinaisons de la boîte dans l'ordre ; s'il ne reste ni
 // l'un ni l'autre, à des full tests.
 //
-// Dépôt : dans posts/<id>.json, "type_bleo": "declinaison" et
-// "parent_contenu_id": "<id complet>", ou "type_bleo": "full_test" (parti sans
-// le post modèle). Rien pour le remake d'un post du compte modèle.
+// Dépôt (mode texte depuis le 01/12) : dans originaux/<id>.json, "type_bleo":
+// "declinaison" et "parent_contenu_id": "<id complet>", ou "type_bleo":
+// "full_test" (un post neuf d'un compte modèle, ou une accroche neuve).
+// L'OS traduit le texte anglais dans les langues du label : le podz ne
+// prépare plus de langue, il les déclare seulement (`LANGUES`).
 // Sortie : donnees/boite.json (la réponse complète).
 import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { basename } from "node:path";
@@ -95,19 +97,20 @@ if (r.rythme) {
 }
 if (r.langues?.a_livrer) {
   const comptes = Object.entries(r.langues.comptes).map(([l, n]) => `${l} ${n}`).join(" · ") || "aucun";
-  console.log(`Langues à livrer : ${r.langues.a_livrer.join(", ") || "aucune"} (comptes du label : ${comptes}) ; npm run livrer s'y tient.`);
+  console.log(`Langues du label : ${r.langues.a_livrer.join(", ") || "aucune"} (comptes : ${comptes}) ; l'OS y traduit chaque original.`);
 }
 // 0781 : une langue ouverte (Adrien, Max ou la soupape) que cet atelier ne sait pas encore produire.
 const aPreparer = (r.langues as { a_preparer?: string[] | null } | null)?.a_preparer ?? [];
 if (aPreparer.length) {
-  console.log(`Langues à PRÉPARER : ${aPreparer.join(", ")}. Elles sont ouvertes pour ton label, pas encore dans LANGUES (atelier/api.ts) : prépare-les (pods/ROUTINE.md §5.6), puis ajoute-les à LANGUES.`);
+  console.log(`Langues ouvertes, pas encore dans LANGUES (atelier/api.ts) : ${aPreparer.join(", ")}. Mode texte : rien à traduire (l'OS traduit), ajoute-les seulement à LANGUES.`);
 }
 if (rattrapage.commandes.length) {
   console.log(`\nRattrapage : ${rattrapage.commandes.length} post(s) gagnant(s) à livrer dans une langue qui en manque ; ` +
     `aujourd'hui ${rattrapagesRestants} d'abord (déjà fait : ${rattrapagesFaits}).`);
   for (const c of rattrapage.commandes.slice(0, Math.max(rattrapagesRestants + 2, 3))) {
     console.log(`  #${c.rang} ${c.source_id ?? "?"} → ${c.langues.join(", ")}${c.en_attente ? " (déjà déposé, attend la validation)" : ""} · « ${c.titre ?? c.accroche ?? "—"} »`);
-    console.log(`     npm run livrer -- ${c.source_id} --langues ${c.langues.join(",")} --complement`);
+    // Mode texte : l'OS traduit l'original dans chaque langue du label ; un ancien remake (lo-001) ne se complète plus.
+    console.log("     (mode texte : rien à livrer, l'OS traduit ; signale-le si la langue manque toujours)");
   }
 }
 console.log("");

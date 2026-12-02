@@ -1,6 +1,6 @@
 {
  "_doc": "Angles de placement ACTIFS du label de chaque podz, recopiés de l'OS (table angles_placement) par le chef des podz à chaque point du matin. Un podz absent = pas d'angle. Lus par `node ../angle.mjs`.",
- "maj": "2026-12-01",
+ "maj": "2026-12-02",
  "podz": {
   "originaux_adhd": [
    {
@@ -30,8 +30,8 @@
    {
     "label": "art-analyse",
     "application": "artura",
-    "maj": "2026-11-25",
-    "texte": "art_analyse\nNEVER REPLACE ANYTHING. Keep the chosen slide exactly as it is: its title, its full text, its detail and its explanation, word for word. Then ADD at the end of that same slide one short sentence about Artura, in the deck's voice.\nWhich slide: the most interesting detail of the analysis, second-to-last if possible. Never the cover, never the conclusion.\nThe added sentence says, in its own words: you can learn things like this on Artura, short courses on paintings that are genuinely fascinating. Vary the wording every time. Examples of the idea (never copy them word for word):\n- « you can learn stuff like this on an app like artura, it's short courses on paintings and it's honestly fascinating »\n- « i learned this one on the Artura app, little courses that zoom into paintings like this. so addictive »\n- « if you love details like this, an app like Artura has whole courses on paintings, it's genuinely captivating »\n- « this is the kind of thing the Artura app teaches, one painting at a time, and i can't stop »\nWrite it in the deck's language, same case and tone (lowercase if the deck is lowercase). One mention of Artura only. Never shorten or rewrite the original slide text to make room. No « download », no « link in bio », no emoji added. PERSONA: female creator, use feminine agreements."
+    "maj": "2026-12-01",
+    "texte": "NEVER REPLACE ANYTHING. Keep the chosen slide exactly as it is: its title, its full text, its detail and its explanation, word for word. Then ADD at the end of that same slide one short sentence about Artura, in the deck's voice.\nWhich slide: the most interesting detail of the analysis, second-to-last if possible. Never the cover, never the conclusion.\nThe added sentence says, in its own words: you can learn things like this on Artura, short courses on paintings that are genuinely fascinating. Vary the wording every time. Examples of the idea (never copy them word for word):\n- « you can learn stuff like this on an app like artura, it's short courses on paintings and it's honestly fascinating »\n- « i learned this one on the Artura app, little courses that zoom into paintings like this. so addictive »\n- « if you love details like this, an app like Artura has whole courses on paintings, it's genuinely captivating »\n- « this is the kind of thing the Artura app teaches, one painting at a time, and i can't stop »\nWrite it in the deck's language, same case and tone (lowercase if the deck is lowercase). One mention of Artura only. Never shorten or rewrite the original slide text to make room. No « download », no « link in bio », no emoji added. PERSONA: female creator, use feminine agreements."
    }
   ],
   "originaux_beau_smart_girl": [
@@ -80,6 +80,22 @@
     "application": "sophia",
     "maj": "2026-10-24",
     "texte": "IF the post is about AI, the brain or mental health: keeping a mind of her own. IF it’s about being likable, attractive or confident: having unexpected things to talk about. IF it’s about routines or self-care: learning as care for the mind. OTHERWISE: standing out by knowing things others don’t. Tone: personal, slightly quirky, confident."
+   }
+  ],
+  "remakes_louaannee": [
+   {
+    "label": "louaannee_calyra",
+    "application": "calyra",
+    "maj": "2026-12-01",
+    "texte": "The Calyra slide is the LAST slide (its image: a healthy plate and the real app screen). Make it a bonus tip after the healthy swaps: track what you eat too, one photo of your plate is enough and the app estimates the calories and macros. Lowercase, same casual tone, never a guaranteed result."
+   }
+  ],
+  "remakes_saxum": [
+   {
+    "label": "saxum_calyra",
+    "application": "calyra",
+    "maj": "2026-12-01",
+    "texte": "The Calyra slide is the 4-meal grid in the middle of the list (its image: his meals and the real app screen). Make it one more glow-up tip in his voice: \"eat healthy and track your carbs\", snap your plate and the app estimates the carbs, protein and fat. Short and casual like his other tips, never a guaranteed result."
    }
   ],
   "remakes_studyingsmiski": [

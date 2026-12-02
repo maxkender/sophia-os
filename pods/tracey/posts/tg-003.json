@@ -17,7 +17,9 @@
   "bg": "10/10 нишови хобита, които наистина работят, ако имаш адхд",
   "de": "10/10 nischen-hobbys, die wirklich funktionieren, wenn du adhs hast",
   "pt-BR": "10/10 hobbies de nicho que realmente funcionam se você tem tdah",
-  "tr": "10/10 dehb'de gerçekten işe yarayan niş hobiler"
+  "tr": "10/10 dehb'de gerçekten işe yarayan niş hobiler",
+  "cs": "10/10 netradičních koníčků, co fakt fungují s adhd",
+  "lv": "10/10 nišas hobiji, kas tiešām der, ja tev ir adhd"
  },
  "legendes": {
   "en": "#adhd #hobbies #focus #brain #niche",
@@ -30,7 +32,9 @@
   "bg": "#адхд #хобита #фокус #мозък #нишово",
   "de": "#adhs #hobbys #fokus #gehirn #nische",
   "pt-BR": "#tdah #hobbies #foco #cerebro #nicho",
-  "tr": "#dehb #hobi #niş #odak #beyin"
+  "tr": "#dehb #hobi #niş #odak #beyin",
+  "cs": "#adhd #konicky #fokus #mozek #netradicni",
+  "lv": "#adhd #hobiji #fokuss #smadzenes #niša"
  },
  "musique": {
   "titre": "original sound",
@@ -88,6 +92,14 @@
    "tr": {
     "titre": "10/10 dehb'de gerçekten\nişe yarayan niş hobiler",
     "note": "(nörobilim destekli)"
+   },
+   "cs": {
+    "titre": "10/10 netradičních koníčků,\nco fakt fungují s adhd",
+    "note": "(podloženo neurovědou)"
+   },
+   "lv": {
+    "titre": "10/10 nišas hobiji, kas\ntiešām der, ja tev ir adhd",
+    "note": "(balstīts neirozinātnē)"
    }
   },
   {
@@ -183,6 +195,22 @@
      "her adım küçük ve elle yapılır, böylece dağınık bir beyin her zaman _sırada ne var_ bilir"
     ],
     "chute": "bir iğne, iplik ve yazıcı kağıdı yeter"
+   },
+   "cs": {
+    "nom": "knihvazačství",
+    "accroche": "skládáš, šiješ a lepíš _opravdovou knihu_",
+    "colonne": [
+     "každý krok je malý a děláš ho rukama, takže roztěkaný mozek vždy ví, _co přijde dál_"
+    ],
+    "chute": "stačí jehla, nit a papír do tiskárny"
+   },
+   "lv": {
+    "nom": "grāmatu iesiešana",
+    "accroche": "tu loki, šuj un līmē _īstu grāmatu_",
+    "colonne": [
+     "katrs solis ir mazs un ar rokām, tāpēc izklaidīgas smadzenes vienmēr zina, _kas būs tālāk_"
+    ],
+    "chute": "pietiek ar adatu, diegu un printera papīru"
    }
   },
   {
@@ -289,6 +317,24 @@
      "_ipucu_: artura uygulamasını kullanıyorum, her gün hikayesiyle bir eser ve kaçıracağın detaylara yakın çekim"
     ],
     "chute": "sevdiğin birini kaydet, yarın tekrar bak"
+   },
+   "cs": {
+    "nom": "jeden obraz týdně",
+    "accroche": "_stejný obraz_ sedm dní po sobě",
+    "colonne": [
+     "každý den si všimneš nové tváře, barvy, detailu a mozek, který touží po novotě, ji dostane z _jednoho obrázku_",
+     "_tip_: používám aplikaci artura, jedno umělecké dílo denně s příběhem a detaily, které bys přehlédl"
+    ],
+    "chute": "ulož si jeden, co se ti líbí, a zítra se podívej znovu"
+   },
+   "lv": {
+    "nom": "viena glezna nedēļā",
+    "accroche": "_tā pati glezna_ septiņas dienas pēc kārtas",
+    "colonne": [
+     "katru dienu pamani jaunu seju, krāsu, detaļu, un smadzenes, kas alkst jaunuma, to dabū no _vienas bildes_",
+     "_padoms_: es izmantoju lietotni artura, katru dienu viens mākslas darbs ar stāstu un tuvplāniem detaļām, ko tu palaistu garām"
+    ],
+    "chute": "saglabā vienu, kas patīk, un paskaties rīt vēlreiz"
    }
   },
   {
@@ -384,6 +430,22 @@
      "ağaçları taramak gözlerini meşgul eder ve fark ettiğin her yeni kuş beynin için küçük bir _zafer_"
     ],
     "chute": "ucuz bir dürbün ve en yakın park"
+   },
+   "cs": {
+    "nom": "pozorování ptáků",
+    "accroche": "_lovíš_ něco, co se _hýbe_",
+    "colonne": [
+     "prohlížení stromů zaměstná oči a každý nový pták je pro tvůj mozek malá _výhra_"
+    ],
+    "chute": "levný dalekohled a nejbližší park"
+   },
+   "lv": {
+    "nom": "putnu vērošana",
+    "accroche": "tu _meklē_ kaut ko, kas _kustas_",
+    "colonne": [
+     "koku pārlūkošana tur acis aizņemtas, un katrs jauns putns ir mazs _panākums_ tavām smadzenēm"
+    ],
+    "chute": "lēts binoklis un tuvākais parks"
    }
   },
   {
@@ -612,6 +674,22 @@
      "nefes alır, nişan alır ve bırakırsın; okun nereye düştüğünü hemen görürsün, odağın _anında geri bildirim_ alır"
     ],
     "chute": "çoğu kulüp ilk derslerde yay ödünç verir"
+   },
+   "cs": {
+    "nom": "lukostřelba",
+    "accroche": "jeden terč, jeden šíp, _nic jiného_",
+    "colonne": [
+     "nadechneš se, zamíříš a pustíš a hned vidíš, kam jsi trefil, takže soustředění dostává _okamžitou odezvu_"
+    ],
+    "chute": "většina klubů půjčí luk na první lekce"
+   },
+   "lv": {
+    "nom": "loka šaušana",
+    "accroche": "viens mērķis, viena bulta, _nekas cits_",
+    "colonne": [
+     "tu ieelpo, notēmē un palaid, un uzreiz redzi, kur trāpīji, tāpēc fokuss saņem _tūlītēju atbildi_"
+    ],
+    "chute": "lielākā daļa klubu pirmajās nodarbībās aizdod loku"
    }
   }
  ]

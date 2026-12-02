@@ -1,0 +1,537 @@
+{
+ "id": "ym-004",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@theyesmethod/photo/7688269780968590614",
+  "vues": 25700,
+  "publie_le": "2026-09-22",
+  "accroche": "5 low calorie breakfasts you can make in less than 5 minutes"
+ },
+ "titre": {
+  "en": "5 low calorie breakfasts you can make in less than 5 minutes",
+  "hu": "5 alacsony kalóriás reggeli, amit 5 perc alatt elkészítesz",
+  "sr": "5 niskokaloričnih doručaka koje napraviš za manje od 5 minuta",
+  "it": "5 colazioni ipocaloriche che prepari in meno di 5 minuti",
+  "ro": "5 mic-dejunuri cu puține calorii pe care le faci în mai puțin de 5 minute",
+  "pt-BR": "5 cafés da manhã com poucas calorias que você faz em menos de 5 minutos",
+  "tr": "5 dakikadan kısa sürede hazırlayabileceğin 5 düşük kalorili kahvaltı"
+ },
+ "legendes": {
+  "en": "quick breakfasts for busy mornings, 300 kcal each ⏱️\n\n#lowcaloriebreakfast #caloriedeficit #quickbreakfast #weightloss #breakfastideas",
+  "hu": "gyors reggelik rohanós reggelekre, mindegyik 300 kcal ⏱️\n\n#reggeli #kaloriadeficit #gyorsrecept #fogyas #receptek",
+  "sr": "brzi doručci za užurbana jutra, svaki po 300 kcal ⏱️\n\n#dorucak #kalorijskideficit #brzirecepti #mrsavljenje #recepti",
+  "it": "colazioni veloci per le mattine di corsa, 300 kcal l'una ⏱️\n\n#colazionesana #deficitcalorico #colazioneveloce #dimagrire #ricette",
+  "ro": "mic-dejunuri rapide pentru diminețile grăbite, 300 kcal fiecare ⏱️\n\n#micdejun #deficitcaloric #reteterapide #slabire #retete",
+  "pt-BR": "cafés da manhã rápidos pras manhãs corridas, 300 kcal cada ⏱️\n\n#cafedamanhasaudavel #deficitcalorico #receitarapida #emagrecimento #receitas",
+  "tr": "telaşlı sabahlar için hızlı kahvaltılar, her biri 300 kcal ⏱️\n\n#kahvaltı #kaloriaçığı #pratiktarifler #zayıflama #tarifler"
+ },
+ "musique": {
+  "titre": "September",
+  "url": "https://www.tiktok.com/music/september-6717484596050528258"
+ },
+ "notes": "Preuve : « 5 low calorie breakfasts you can make in less than 5 minutes » (25,7 k vues, 22/09), sa famille de listes de repas (ym-002, ym-003). Remake SANS IA : ses 7 slides au pixel près (images/source/7688269780968590614), ses pastilles roses réécrites en League Spartan dans les 7 langues, ses calories gardées (300 kcal par plat). Couverture : « The Yes Method » devient « 300 kcal each ». Sa slide de méthode (la 7e : « The Yes Method / 300 Breakfast. 400 Lunch. 500 Dinner. / We do the counting ») devient la slide Calyra et passe en 4e, au gabarit de ym-002. Rien de sa méthode, aucune enseigne.",
+ "images": {
+  "images/source/7688269780968590614/1.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@theyesmethod/photo/7688269780968590614",
+   "slide": 1
+  },
+  "images/source/7688269780968590614/2.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@theyesmethod/photo/7688269780968590614",
+   "slide": 2
+  },
+  "images/source/7688269780968590614/3.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@theyesmethod/photo/7688269780968590614",
+   "slide": 3
+  },
+  "images/source/7688269780968590614/4.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@theyesmethod/photo/7688269780968590614",
+   "slide": 4
+  },
+  "images/source/7688269780968590614/5.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@theyesmethod/photo/7688269780968590614",
+   "slide": 5
+  },
+  "images/source/7688269780968590614/6.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@theyesmethod/photo/7688269780968590614",
+   "slide": 6
+  },
+  "images/source/7688269780968590614/7.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@theyesmethod/photo/7688269780968590614",
+   "slide": 7
+  }
+ },
+ "slides": [
+  {
+   "image": "images/source/7688269780968590614/1.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "pastille",
+     "box": [
+      128,
+      560,
+      848,
+      536
+     ],
+     "taille": 84,
+     "pas": 1.14,
+     "largeur": 1000
+    },
+    {
+     "id": "m",
+     "type": "pastille",
+     "box": [
+      320,
+      1118,
+      464,
+      92
+     ],
+     "taille": 56,
+     "pas": 1.35,
+     "largeur": 800
+    }
+   ],
+   "en": {
+    "t": "5 low calorie\nbreakfasts you\ncan make in less\nthan 5 minutes",
+    "m": "300 kcal each"
+   },
+   "hu": {
+    "t": "5 alacsony kalóriás reggeli, amit 5 perc alatt elkészítesz",
+    "m": "mindegyik 300 kcal"
+   },
+   "sr": {
+    "t": "5 niskokaloričnih doručaka koje napraviš za manje od 5 minuta",
+    "m": "svaki po 300 kcal"
+   },
+   "it": {
+    "t": "5 colazioni ipocaloriche che prepari in meno di 5 minuti",
+    "m": "300 kcal l'una"
+   },
+   "ro": {
+    "t": "5 mic-dejunuri cu puține calorii pe care le faci în mai puțin de 5 minute",
+    "m": "300 kcal fiecare"
+   },
+   "pt-BR": {
+    "t": "5 cafés da manhã com poucas calorias que você faz em menos de 5 minutos",
+    "m": "300 kcal cada"
+   },
+   "tr": {
+    "t": "5 dakikadan kısa sürede hazırlayabileceğin 5 düşük kalorili kahvaltı",
+    "m": "her biri 300 kcal"
+   }
+  },
+  {
+   "image": "images/source/7688269780968590614/2.jpg",
+   "zones": [
+    {
+     "id": "n",
+     "type": "pastille",
+     "box": [
+      92,
+      86,
+      512,
+      302
+     ],
+     "taille": 78,
+     "pas": 1.12,
+     "largeur": 688
+    },
+    {
+     "id": "k",
+     "type": "pastille",
+     "box": [
+      176,
+      1046,
+      350,
+      128
+     ],
+     "taille": 78,
+     "pas": 1.2,
+     "largeur": 700
+    }
+   ],
+   "en": {
+    "n": "Strawberry\ncheesecake\nyoghurt bowl",
+    "k": "300 kcal"
+   },
+   "hu": {
+    "n": "Epres sajttortás joghurtos tál",
+    "k": "300 kcal"
+   },
+   "sr": {
+    "n": "Jogurt čizkejk sa jagodama",
+    "k": "300 kcal"
+   },
+   "it": {
+    "n": "Bowl di yogurt cheesecake alle fragole",
+    "k": "300 kcal"
+   },
+   "ro": {
+    "n": "Bol de iaurt cheesecake cu căpșuni",
+    "k": "300 kcal"
+   },
+   "pt-BR": {
+    "n": "Bowl de iogurte cheesecake de morango",
+    "k": "300 kcal"
+   },
+   "tr": {
+    "n": "Çilekli cheesecake yoğurt kasesi",
+    "k": "300 kcal"
+   }
+  },
+  {
+   "image": "images/source/7688269780968590614/3.jpg",
+   "zones": [
+    {
+     "id": "n",
+     "type": "pastille",
+     "box": [
+      92,
+      86,
+      512,
+      212
+     ],
+     "taille": 78,
+     "pas": 1.12,
+     "largeur": 688
+    },
+    {
+     "id": "k",
+     "type": "pastille",
+     "box": [
+      176,
+      1046,
+      350,
+      128
+     ],
+     "taille": 78,
+     "pas": 1.2,
+     "largeur": 700
+    }
+   ],
+   "en": {
+    "n": "Peanut butter\nbanana split",
+    "k": "300 kcal"
+   },
+   "hu": {
+    "n": "Mogyoróvajas banana split",
+    "k": "300 kcal"
+   },
+   "sr": {
+    "n": "Banana split sa puterom od kikirikija",
+    "k": "300 kcal"
+   },
+   "it": {
+    "n": "Banana split al burro di arachidi",
+    "k": "300 kcal"
+   },
+   "ro": {
+    "n": "Banana split cu unt de arahide",
+    "k": "300 kcal"
+   },
+   "pt-BR": {
+    "n": "Banana split com pasta de amendoim",
+    "k": "300 kcal"
+   },
+   "tr": {
+    "n": "Fıstık ezmeli banana split",
+    "k": "300 kcal"
+   }
+  },
+  {
+   "image": "images/source/7688269780968590614/7.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "pastille",
+     "box": [
+      86,
+      92,
+      878,
+      170
+     ],
+     "taille": 76,
+     "pas": 1.3,
+     "largeur": 1040
+    },
+    {
+     "id": "app",
+     "type": "calyra",
+     "box": [
+      120,
+      380,
+      840,
+      390
+     ]
+    },
+    {
+     "id": "b",
+     "type": "pastille",
+     "box": [
+      98,
+      890,
+      896,
+      200
+     ],
+     "taille": 48,
+     "pas": 1.36,
+     "largeur": 960
+    }
+   ],
+   "en": {
+    "t": "How I know it's 300 kcal",
+    "b": "I snap my plate in the Calyra app: it estimates the calories, protein, carbs and fat for me.",
+    "carte": {
+     "calories": "Calories",
+     "proteines": "Protein",
+     "lipides": "Fat",
+     "glucides": "Carbs"
+    }
+   },
+   "hu": {
+    "t": "Honnan tudom, hogy 300 kcal?",
+    "b": "Lefotózom a tányérom a Calyra alkalmazásban: megbecsüli a kalóriát, a fehérjét, a szénhidrátot és a zsírt.",
+    "carte": {
+     "calories": "Kalória",
+     "proteines": "Fehérje",
+     "lipides": "Zsír",
+     "glucides": "Szénhidrát"
+    }
+   },
+   "sr": {
+    "t": "Kako znam da je 300 kcal",
+    "b": "Slikam tanjir u aplikaciji Calyra: ona mi proceni kalorije, proteine, ugljene hidrate i masti.",
+    "carte": {
+     "calories": "Kalorije",
+     "proteines": "Proteini",
+     "lipides": "Masti",
+     "glucides": "Ugljeni hidrati"
+    }
+   },
+   "it": {
+    "t": "Come so che sono 300 kcal",
+    "b": "Fotografo il piatto con l'app Calyra: stima per me calorie, proteine, carboidrati e grassi.",
+    "carte": {
+     "calories": "Calorie",
+     "proteines": "Proteine",
+     "lipides": "Grassi",
+     "glucides": "Carboidrati"
+    }
+   },
+   "ro": {
+    "t": "De unde știu că are 300 kcal",
+    "b": "Îmi fotografiez farfuria în aplicația Calyra: îmi estimează caloriile, proteinele, carbohidrații și grăsimile.",
+    "carte": {
+     "calories": "Calorii",
+     "proteines": "Proteine",
+     "lipides": "Grăsimi",
+     "glucides": "Carbohidrați"
+    }
+   },
+   "pt-BR": {
+    "t": "Como eu sei que são 300 kcal",
+    "b": "Tiro foto do prato no app Calyra: ele estima as calorias, proteínas, carboidratos e gorduras pra mim.",
+    "carte": {
+     "calories": "Calorias",
+     "proteines": "Proteínas",
+     "lipides": "Gorduras",
+     "glucides": "Carboidratos"
+    }
+   },
+   "tr": {
+    "t": "300 kcal olduğunu nasıl biliyorum",
+    "b": "Tabağımın fotoğrafını Calyra uygulamasında çekiyorum: kaloriyi, proteini, karbonhidratı ve yağı benim için tahmin ediyor.",
+    "carte": {
+     "calories": "Kalori",
+     "proteines": "Protein",
+     "lipides": "Yağ",
+     "glucides": "Karbonhidrat"
+    }
+   }
+  },
+  {
+   "image": "images/source/7688269780968590614/4.jpg",
+   "zones": [
+    {
+     "id": "n",
+     "type": "pastille",
+     "box": [
+      68,
+      86,
+      566,
+      206
+     ],
+     "taille": 78,
+     "pas": 1.12,
+     "largeur": 694
+    },
+    {
+     "id": "k",
+     "type": "pastille",
+     "box": [
+      176,
+      1046,
+      350,
+      128
+     ],
+     "taille": 78,
+     "pas": 1.2,
+     "largeur": 700
+    }
+   ],
+   "en": {
+    "n": "Egg, avocado +\nchilli oil toast",
+    "k": "300 kcal"
+   },
+   "hu": {
+    "n": "Pirítós tojással, avokádóval + chiliolajjal",
+    "k": "300 kcal"
+   },
+   "sr": {
+    "n": "Tost sa jajetom, avokadom + čili uljem",
+    "k": "300 kcal"
+   },
+   "it": {
+    "n": "Toast con uovo, avocado + olio al peperoncino",
+    "k": "300 kcal"
+   },
+   "ro": {
+    "n": "Toast cu ou, avocado + ulei de chili",
+    "k": "300 kcal"
+   },
+   "pt-BR": {
+    "n": "Torrada com ovo, abacate + óleo de pimenta",
+    "k": "300 kcal"
+   },
+   "tr": {
+    "n": "Yumurtalı, avokadolu + acı biber yağlı tost",
+    "k": "300 kcal"
+   }
+  },
+  {
+   "image": "images/source/7688269780968590614/5.jpg",
+   "zones": [
+    {
+     "id": "n",
+     "type": "pastille",
+     "box": [
+      44,
+      86,
+      608,
+      296
+     ],
+     "taille": 78,
+     "pas": 1.12,
+     "largeur": 688
+    },
+    {
+     "id": "k",
+     "type": "pastille",
+     "box": [
+      176,
+      1046,
+      350,
+      128
+     ],
+     "taille": 78,
+     "pas": 1.2,
+     "largeur": 700
+    }
+   ],
+   "en": {
+    "n": "Banana, peanut\nbutter + granola\nyoghurt bowl",
+    "k": "300 kcal"
+   },
+   "hu": {
+    "n": "Banános, mogyoróvajas joghurt granolával",
+    "k": "300 kcal"
+   },
+   "sr": {
+    "n": "Jogurt, banana, kikiriki puter + granola",
+    "k": "300 kcal"
+   },
+   "it": {
+    "n": "Bowl di yogurt con banana, burro di arachidi + granola",
+    "k": "300 kcal"
+   },
+   "ro": {
+    "n": "Bol de iaurt cu banană, unt de arahide + granola",
+    "k": "300 kcal"
+   },
+   "pt-BR": {
+    "n": "Iogurte, banana, pasta de amendoim + granola",
+    "k": "300 kcal"
+   },
+   "tr": {
+    "n": "Muzlu, fıstık ezmeli + granolalı yoğurt kasesi",
+    "k": "300 kcal"
+   }
+  },
+  {
+   "image": "images/source/7688269780968590614/6.jpg",
+   "zones": [
+    {
+     "id": "n",
+     "type": "pastille",
+     "box": [
+      32,
+      86,
+      638,
+      296
+     ],
+     "taille": 78,
+     "pas": 1.12,
+     "largeur": 694
+    },
+    {
+     "id": "k",
+     "type": "pastille",
+     "box": [
+      176,
+      1046,
+      350,
+      128
+     ],
+     "taille": 78,
+     "pas": 1.2,
+     "largeur": 700
+    }
+   ],
+   "en": {
+    "n": "Raspberry, white\nchoc + chia seed\nyoghurt",
+    "k": "300 kcal"
+   },
+   "hu": {
+    "n": "Joghurt málnával, fehér csokival + chiával",
+    "k": "300 kcal"
+   },
+   "sr": {
+    "n": "Jogurt sa malinama, belom čokoladom + čijom",
+    "k": "300 kcal"
+   },
+   "it": {
+    "n": "Yogurt con lamponi, cioccolato bianco + semi di chia",
+    "k": "300 kcal"
+   },
+   "ro": {
+    "n": "Iaurt cu zmeură, ciocolată albă + semințe de chia",
+    "k": "300 kcal"
+   },
+   "pt-BR": {
+    "n": "Iogurte, framboesa, chocolate branco + chia",
+    "k": "300 kcal"
+   },
+   "tr": {
+    "n": "Ahududulu, beyaz çikolatalı + chia tohumlu yoğurt",
+    "k": "300 kcal"
+   }
+  }
+ ]
+}

@@ -44,3 +44,10 @@ update public.reglages
  where cle = 'bleo'
    and valeur->'garde_fous' ? 'meme_famille_jours_labels'
    and not (valeur->'garde_fous'->'meme_famille_jours_labels' ? 'zayn_calyra');
+
+-- Les 7 langues ouvertes par le déclencheur (en, hu, sr, it, pt-BR, ro, tr le
+-- 02/12), prêtes (zn-001 traduit dans les sept).
+update public.pods
+   set langues_pretes = array['en', 'hu', 'sr', 'it', 'ro', 'pt-BR', 'tr']
+ where slug = 'remakes_zayn'
+   and langues_pretes = array['en'];

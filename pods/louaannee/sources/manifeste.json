@@ -1,5 +1,5 @@
 {
- "note": "Les posts des comptes modèles du podz 42, par vues (la preuve). Chaque post porte son compte.",
+ "note": "Les posts des comptes modèles du podz 42, par vues (la preuve). Chaque post porte son compte. Depuis le 02/12, @visionboards4u aussi (ses 20 diaporamas les plus vus).",
  "comptes": [
   {
    "compte": "louaannee_healthy",
@@ -14,6 +14,13 @@
    "abonnes": 14200,
    "posts_releves": 30,
    "note": "Ses 30 derniers posts (Apify, 01/12), des diaporamas en anglais : « healthy alternatives for your cravings » (3,9 M et 1,4 M vues), « healthy snack ideas » (884 k), « healthy desserts » (427 k)… ; sur chaque slide, deux photos de plats l'une sur l'autre (une envie, son alternative saine), chacune avec son texte blanc « Classique » de TikTok ; une couverture en collage de trois photos. Aucune slide d'appli : chez nous, une page Calyra ajoutée à la fin. Ses slides reprises au pixel près (npm run source), ses textes recalés, effacés et réécrits dans chaque langue. Ses posts maquillage ou boissons d'automne ne sont pas pour ce podz."
+  },
+  {
+   "compte": "visionboards4u",
+   "releve_le": "2026-12-02",
+   "abonnes": 40600,
+   "posts_releves": 40,
+   "note": "Ses 20 diaporamas les plus vus parmi ses 40 derniers posts (Apify, 02/12), en anglais (ajoutée le 02/12 : « utilise ce compte comme référence aussi »). Deux gabarits : (1) « best foods for weight loss » (1,4 M) : trois photos de plats par slide, chacune avec son nom en capitales et une phrase blanche (« APPLES / natural sweet snack & fiber source »), sans marque : le plus facile à rendre propre ; (2) « healthy snack inspo » (11,8 M, 2,9 M, 321 k…) : fond blanc, un plat détouré en haut, son nom en serif fine, puis ses ingrédients en produits de supermarché détourés, presque tous de marque (Chobani, Philadelphia, Lindt, POM, Kikkoman, Good Culture…) : chaque emballage est à effacer ou remplacer, sinon le post ne part pas. Sa dernière slide est une pub HealthMeter (« don't forget to track your macros! », « link in bio! ») : jamais reprise, la slide Calyra (slide_app) la remplace. Sa légende cite @HealthMeter : jamais reprise."
   }
  ],
  "posts": [
@@ -976,6 +983,306 @@
     "id": "7445863858470750981"
    },
    "compte": "louaannee_healthy"
+  },
+  {
+   "rang": 61,
+   "compte": "visionboards4u",
+   "url": "https://www.tiktok.com/@visionboards4u/photo/7666231336578977054",
+   "publie_le": "2026-07-24",
+   "vues": 11800000,
+   "enregistrements": 644301,
+   "partages": 105500,
+   "slides": 6,
+   "legende": "𝐇𝐞𝐚𝐥𝐭𝐡𝐲 𝐬𝐧𝐚𝐜𝐤 𝐢𝐧𝐬𝐩𝐨 #healthy #snacks #inspo #pinterestaesthetic #xyzabc ",
+   "musique": {
+    "titre": "Eatin' Good",
+    "id": "7416431989534836737"
+   }
+  },
+  {
+   "rang": 62,
+   "compte": "visionboards4u",
+   "url": "https://www.tiktok.com/@visionboards4u/photo/7668406251788848414",
+   "publie_le": "2026-07-30",
+   "vues": 2900000,
+   "enregistrements": 165387,
+   "partages": 19700,
+   "slides": 6,
+   "legende": "#healthy #snacks #inspo #pinterestaesthetic #xyzbca ",
+   "musique": {
+    "titre": "Free Your Mind",
+    "id": "7616087208101709841"
+   }
+  },
+  {
+   "rang": 63,
+   "compte": "visionboards4u",
+   "url": "https://www.tiktok.com/@visionboards4u/photo/7669909708622286111",
+   "publie_le": "2026-08-03",
+   "vues": 1400000,
+   "enregistrements": 86804,
+   "partages": 9746,
+   "slides": 5,
+   "legende": "#healthy #wellness #gym #inspo #xyzabc ",
+   "musique": {
+    "titre": "Bancroft by Lemtom",
+    "id": "7220987005978168069"
+   }
+  },
+  {
+   "rang": 64,
+   "compte": "visionboards4u",
+   "url": "https://www.tiktok.com/@visionboards4u/photo/7699502903442246943",
+   "publie_le": "2026-10-22",
+   "vues": 483700,
+   "enregistrements": 24306,
+   "partages": 2580,
+   "slides": 7,
+   "legende": "so easy to make! #healthy #snack #inspo #xyzbca 🫐 logged in #healthmeter @HealthMeter ",
+   "musique": {
+    "titre": "rihanna x drake",
+    "id": "7688359634100308767"
+   }
+  },
+  {
+   "rang": 65,
+   "compte": "visionboards4u",
+   "url": "https://www.tiktok.com/@visionboards4u/photo/7700064365541690655",
+   "publie_le": "2026-10-24",
+   "vues": 401000,
+   "enregistrements": 27651,
+   "partages": 4077,
+   "slides": 6,
+   "legende": "i’ve been obsessed with these! #mealideas #healthy #inspo #xyzbca 🍲 logged in #healthmeter @HealthMeter ",
+   "musique": {
+    "titre": "original sound",
+    "id": "7423809156261432107"
+   }
+  },
+  {
+   "rang": 66,
+   "compte": "visionboards4u",
+   "url": "https://www.tiktok.com/@visionboards4u/photo/7706608649371716895",
+   "publie_le": "2026-11-10",
+   "vues": 320600,
+   "enregistrements": 17624,
+   "partages": 2115,
+   "slides": 7,
+   "legende": "obsessed with the 1st one! 🍣🥒🍚🍌#healthy #snacks #inspo #targetaudience 🧀 logged in #healthmeter @HealthMeter ",
+   "musique": {
+    "titre": "original sound",
+    "id": "7676771755108977430"
+   }
+  },
+  {
+   "rang": 67,
+   "compte": "visionboards4u",
+   "url": "https://www.tiktok.com/@visionboards4u/photo/7708906021661609230",
+   "publie_le": "2026-11-16",
+   "vues": 107800,
+   "enregistrements": 6712,
+   "partages": 948,
+   "slides": 7,
+   "legende": "in love! 🥒🥯🥬 #healthy #snack #inspo #wellness 🥝 logged in #healthmeter @HealthMeter ",
+   "musique": {
+    "titre": "Vogue Bask Rework",
+    "id": "7348070153798290208"
+   }
+  },
+  {
+   "rang": 68,
+   "compte": "visionboards4u",
+   "url": "https://www.tiktok.com/@visionboards4u/photo/7700469041827155230",
+   "publie_le": "2026-10-25",
+   "vues": 80800,
+   "enregistrements": 3587,
+   "partages": 412,
+   "slides": 8,
+   "legende": "so easy to make as well! #healthy #snack #inspo #cucumbersalad 🥒 logged in #healthmeter @HealthMeter ",
+   "musique": {
+    "titre": "original sound",
+    "id": "7402632855635315487"
+   }
+  },
+  {
+   "rang": 69,
+   "compte": "visionboards4u",
+   "url": "https://www.tiktok.com/@visionboards4u/photo/7701750360599301407",
+   "publie_le": "2026-10-28",
+   "vues": 65800,
+   "enregistrements": 2597,
+   "partages": 299,
+   "slides": 7,
+   "legende": "easy to make and delicious! 🥑🫐🥒🍣 #healthy #snack #inspo #xyzbca 🍽️ logged in #healthmeter @HealthMeter ",
+   "musique": {
+    "titre": "оригинальный звук",
+    "id": "7598529144049208080"
+   }
+  },
+  {
+   "rang": 70,
+   "compte": "visionboards4u",
+   "url": "https://www.tiktok.com/@visionboards4u/photo/7704426684564409631",
+   "publie_le": "2026-11-04",
+   "vues": 47600,
+   "enregistrements": 2499,
+   "partages": 232,
+   "slides": 7,
+   "legende": "weekly grocery list inspo! #healthy #wellness #nutrition #gym 🛒 logged in #healthmeter @HealthMeter ",
+   "musique": {
+    "titre": "original sound",
+    "id": "7364793935694580513"
+   }
+  },
+  {
+   "rang": 71,
+   "compte": "visionboards4u",
+   "url": "https://www.tiktok.com/@visionboards4u/photo/7699699433709014303",
+   "publie_le": "2026-10-23",
+   "vues": 43500,
+   "enregistrements": 1342,
+   "partages": 138,
+   "slides": 7,
+   "legende": "#healthy #snack #inspo #xyzbca 🥖 logged in #healthmeter @HealthMeter ",
+   "musique": {
+    "titre": "original sound",
+    "id": "7596551184840805151"
+   }
+  },
+  {
+   "rang": 72,
+   "compte": "visionboards4u",
+   "url": "https://www.tiktok.com/@visionboards4u/photo/7705128773825432862",
+   "publie_le": "2026-11-06",
+   "vues": 39000,
+   "enregistrements": 1457,
+   "partages": 132,
+   "slides": 7,
+   "legende": "light meals inspo! #healthy #mealideas #inspo #gym 🍣 logged in #healthmeter @HealthMeter ",
+   "musique": {
+    "titre": "som original",
+    "id": "7251060369857284869"
+   }
+  },
+  {
+   "rang": 73,
+   "compte": "visionboards4u",
+   "url": "https://www.tiktok.com/@visionboards4u/photo/7705569132829265182",
+   "publie_le": "2026-11-07",
+   "vues": 38000,
+   "enregistrements": 1446,
+   "partages": 114,
+   "slides": 7,
+   "legende": "yummy #healthy #snacks #inspo #dairyfree 🍠 logged in #healthmeter @HealthMeter ",
+   "musique": {
+    "titre": "original sound",
+    "id": "7224687699616074538"
+   }
+  },
+  {
+   "rang": 74,
+   "compte": "visionboards4u",
+   "url": "https://www.tiktok.com/@visionboards4u/photo/7698830485228653855",
+   "publie_le": "2026-10-20",
+   "vues": 37300,
+   "enregistrements": 1799,
+   "partages": 168,
+   "slides": 8,
+   "legende": "and they taste so good! #gym #mealideas #inspo #healthy 🍚 logged in #healthmeter @HealthMeter ",
+   "musique": {
+    "titre": "original sound",
+    "id": "7689476564753582870"
+   }
+  },
+  {
+   "rang": 75,
+   "compte": "visionboards4u",
+   "url": "https://www.tiktok.com/@visionboards4u/photo/7702140062997302558",
+   "publie_le": "2026-10-29",
+   "vues": 27300,
+   "enregistrements": 675,
+   "partages": 136,
+   "slides": 7,
+   "legende": "obsessed with these! 🎃🐈‍⬛ #healthy #snack #inspo #halloween 👻 logged in #healthmeter @HealthMeter ",
+   "musique": {
+    "titre": "original sound",
+    "id": "7285115205640588074"
+   }
+  },
+  {
+   "rang": 76,
+   "compte": "visionboards4u",
+   "url": "https://www.tiktok.com/@visionboards4u/photo/7708836174030179615",
+   "publie_le": "2026-11-16",
+   "vues": 25000,
+   "enregistrements": 1024,
+   "partages": 101,
+   "slides": 7,
+   "legende": "healthy snack inspo 4u! 🍣🫐🥭🍓 #healthy #snack #inspo #wellness 🥬 logged in #healthmeter @HealthMeter ",
+   "musique": {
+    "titre": "Shotta's.",
+    "id": "7689241541298555681"
+   }
+  },
+  {
+   "rang": 77,
+   "compte": "visionboards4u",
+   "url": "https://www.tiktok.com/@visionboards4u/photo/7697717518466682142",
+   "publie_le": "2026-10-17",
+   "vues": 24800,
+   "enregistrements": 1005,
+   "partages": 116,
+   "slides": 7,
+   "legende": "#lunch #inspo #gym #nutrition 🍣 logged in #healthmeter @HealthMeter ",
+   "musique": {
+    "titre": "im not alone",
+    "id": "7214561277266610990"
+   }
+  },
+  {
+   "rang": 78,
+   "compte": "visionboards4u",
+   "url": "https://www.tiktok.com/@visionboards4u/photo/7705953039852653854",
+   "publie_le": "2026-11-08",
+   "vues": 22000,
+   "enregistrements": 587,
+   "partages": 73,
+   "slides": 7,
+   "legende": "obsessed with these! 🍌🍫🍓 #healthy #treats #inspo #wellness 🫐 logged in #healthmeter @HealthMeter ",
+   "musique": {
+    "titre": "original sound",
+    "id": "7603180763970489110"
+   }
+  },
+  {
+   "rang": 79,
+   "compte": "visionboards4u",
+   "url": "https://www.tiktok.com/@visionboards4u/photo/7712193190698208543",
+   "publie_le": "2026-11-25",
+   "vues": 18600,
+   "enregistrements": 542,
+   "partages": 64,
+   "slides": 6,
+   "legende": "#healthy #snack #inspo #wellness 🫐🥜 logged in #healthmeter @HealthMeter ",
+   "musique": {
+    "titre": "original sound",
+    "id": "7278698956266834720"
+   }
+  },
+  {
+   "rang": 80,
+   "compte": "visionboards4u",
+   "url": "https://www.tiktok.com/@visionboards4u/photo/7709247220532514078",
+   "publie_le": "2026-11-17",
+   "vues": 18100,
+   "enregistrements": 621,
+   "partages": 62,
+   "slides": 7,
+   "legende": "so delicious 🥬🍅🥒 #healthy #snack #inspo #wellness 🍓🍫 logged in #healthmeter @HealthMeter ",
+   "musique": {
+    "titre": "original sound",
+    "id": "7681447369656814367"
+   }
   }
  ]
 }

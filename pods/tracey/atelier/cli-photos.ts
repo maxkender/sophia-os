@@ -7,7 +7,7 @@
 // la fonction `pods` : la description (en anglais) contient chaque mot cherché
 // EN DÉBUT DE MOT, sans texte, les moins utilisées d'abord.
 // - Par défaut, les banques de course (male_run, clean_girl_run,
-//   classic_girl_run : la photo de la slide Atala) puis celles de Sophia
+//   classic_girl_run : la photo de l'ancienne slide Atala) puis celles de Sophia
 //   (smart_girl, clean_study : musées, tableaux, la slide Artura), l'une
 //   après l'autre (`--label <slug>` : une seule ; `--toute-banque` : toute la
 //   banque) ; SANS personne par défaut, `--personnes` pour un coureur ou une

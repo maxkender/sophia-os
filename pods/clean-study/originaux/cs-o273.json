@@ -1,0 +1,54 @@
+{
+  "source_id": "cs-o273",
+  "type_bleo": "full_test",
+  "titre": "how i study over winter break without ruining it #studytok #studytips #winterbreak",
+  "musique_titre": "Vibin",
+  "musique_url": "https://www.tiktok.com/music/Vibin-7668271352941742081",
+  "inspirations": [],
+  "notes": "Full test (BLEO, jauge du 2/12 : 6 full tests sur 13, plus 3 car la boîte n'a que 4 lignes utilisables sans accroche voisine). Accroche jamais faite chez nous ; trois accroches écrites, celle-ci retenue pour son moment précis et sa promesse modeste et vraie. Angle examens. Gestes vrais : une heure le matin seulement, les jours de fête libres, une matière par jour, de vieux sujets, la culture hors programme (slide Sophia, 5), un dernier jour pour préparer la rentrée. Le label sert Sophia (20/11) : texte de base sans appli, une seule slide avec texte_sophia (« a micro-learning app like the Sophia app », culture générale, jamais de révision), sur un item de pause ou d'habitude, sur une photo sans personne. Angle de placement du label (ROUTINE §1.4, 30/11) appliqué à la slide Sophia. Images de toute la banque, son alterné.",
+  "slides": [
+    {
+      "position": 1,
+      "media_id": "53bbeea9",
+      "texte_overlay": "how i study over winter break\nwithout ruining it",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/1.jpg"
+    },
+    {
+      "position": 2,
+      "media_id": "0e8b3d73",
+      "texte_overlay": "one hour in the morning. that's all.\nthe rest of the day is mine.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/2.jpg"
+    },
+    {
+      "position": 3,
+      "media_id": "521b6d90",
+      "texte_overlay": "holidays and family days are off.\nno guilt, it's planned.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/3.jpg"
+    },
+    {
+      "position": 4,
+      "media_id": "dcb3d8f9",
+      "texte_overlay": "one subject per day.\nnot everything at once.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/4.jpg"
+    },
+    {
+      "position": 5,
+      "media_id": "f4cb43d6",
+      "texte_overlay": "i add a little culture beyond the syllabus.\nit's what makes january essays stand out.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/5.jpg",
+      "texte_sophia": "i add a little culture beyond the syllabus,\nfrom courses by university professors\non a micro-learning app like the Sophia app."
+    },
+    {
+      "position": 6,
+      "media_id": "dcee09aa",
+      "texte_overlay": "one old exam paper per week.\ntimer on, notes closed.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/6.jpg"
+    },
+    {
+      "position": 7,
+      "media_id": "d912b226",
+      "texte_overlay": "the last day: bag packed, plan for january.\nfirst day back feels easy.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/7.jpg"
+    }
+  ]
+}

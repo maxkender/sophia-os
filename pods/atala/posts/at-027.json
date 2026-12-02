@@ -33,7 +33,7 @@
   "titre": "Dracula (with JENNIE)",
   "url": "https://www.tiktok.com/music/dracula-with-jennie-7603221525400455169"
  },
- "notes": "Preuve : « fall runs / do and don’ts » de @katrina.run (56 k vues, 02/11) ; même gabarit (objets), un sujet voisin (le premier trail). Aucun objet neuf ; couverture : coureuse-neige. Logo d'Atala au milieu des « Do » de la slide 2 : l'allure (deck trail : jamais de plan trail, cf. placement_atala). Légende du logo selon placement_atala (vignettes très courtes : voix NEUTRE, Atala toujours avec le mot pour « appli », jamais « AI »). Aucune page d'appli. Livré dans les 9 langues du label.",
+ "notes": "Preuve : « fall runs / do and don’ts » de @katrina.run (56 k vues, 02/11) ; même gabarit (objets), un sujet voisin (le premier trail). Aucun objet neuf ; couverture : coureuse-neige. Logo d'Atala au milieu des « Do » de la slide 2 : l'allure (deck trail : jamais de plan trail, cf. placement_atala). Légende du logo selon placement_atala (vignettes très courtes : voix NEUTRE, Atala toujours avec le mot pour « appli », jamais « AI »). Aucune page d'appli. Livré dans les 9 langues du label. — 01/12 : le podz sert Calyra (demande d'Adrien via le chef des podz) : le logo d'Atala et sa légende sont remplacés par le logo de Calyra et « l'appli Calyra » ; rien d'autre ne change.",
  "slides": [
   {
    "type": "couverture",
@@ -70,7 +70,7 @@
    "type": "dodont",
    "do": [
     "images/objets/chaussures-trail.png",
-    "atala",
+    "calyra",
     "images/objets/telephone.png"
    ],
    "dont": [
@@ -81,7 +81,7 @@
     "titre": "before",
     "do": [
      "trail shoes\nwith grip",
-     "pacing from an\napp like atala",
+     "your macros in\nthe calyra app",
      "the route\non your phone"
     ],
     "dont": [
@@ -93,7 +93,7 @@
     "titre": "avant",
     "do": [
      "des baskets\nqui accrochent",
-     "appli coach\ncomme atala",
+     "tes macros via\nl’appli calyra",
      "le parcours\nsur ton tel"
     ],
     "dont": [
@@ -105,7 +105,7 @@
     "titre": "vorher",
     "do": [
      "trailschuhe\nmit grip",
-     "coach-app\nwie atala",
+     "makros in der\ncalyra-app",
      "route auf\ndem handy"
     ],
     "dont": [
@@ -117,7 +117,7 @@
     "titre": "prima",
     "do": [
      "scarpe che\nfanno presa",
-     "app coach\ncome atala",
+     "i tuoi macro\nnell’app calyra",
      "il percorso\nsul telefono"
     ],
     "dont": [
@@ -129,7 +129,7 @@
     "titre": "antes",
     "do": [
      "tenis con\nbuen agarre",
-     "app con coach\ncomo atala",
+     "tus macros en\nla app calyra",
      "la ruta\nen tu celular"
     ],
     "dont": [
@@ -141,7 +141,7 @@
     "titre": "előtte",
     "do": [
      "terepcipő\njó tapadással",
-     "edzős app,\nmint az atala",
+     "makrók a\ncalyra\nalkalmazásban",
      "útvonal\na telefonon"
     ],
     "dont": [
@@ -153,7 +153,7 @@
     "titre": "înainte",
     "do": [
      "încălțări\ncu aderență",
-     "aplicație de\ncoach ca atala",
+     "macro-urile în\naplicația\ncalyra",
      "traseul\npe telefon"
     ],
     "dont": [
@@ -165,7 +165,7 @@
     "titre": "önce",
     "do": [
      "iyi tutan\ntrail ayakkabı",
-     "atala gibi\nkoç uygulaması",
+     "makrolar\ncalyra\nuygulamasında",
      "telefonda\nkayıtlı rota"
     ],
     "dont": [
@@ -177,7 +177,7 @@
     "titre": "πριν",
     "do": [
      "παπούτσια\nμε πρόσφυση",
-     "εφαρμογή coach\nσαν το atala",
+     "τα macros σου\nστην εφαρμογή\ncalyra",
      "η διαδρομή\nστο κινητό"
     ],
     "dont": [

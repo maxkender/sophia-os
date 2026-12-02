@@ -29,10 +29,10 @@
   "titre": "original sound",
   "url": "https://www.tiktok.com/music/original-sound-7695559841083427592"
  },
- "notes": "Full test (pas de post source) : « 10/10 hobbies that give adhd brains a dopamine hit », une accroche jamais faite chez nous, au format « 10/10 … if you have adhd » de @traceygreen589 (sa famille à 705 k, 532 k, 169 k). Couverture : une IRM neuve, propre à ce post (irm-027). Slide Atala sur une photo de course de la banque (96aaa6f8), slide Artura sur un tableau ou un musée de la banque (ebb0314a), cta A pour les deux. Les autres loisirs en Seedream.",
+ "notes": "Full test (pas de post source) : « 10/10 hobbies that give adhd brains a dopamine hit », une accroche jamais faite chez nous, au format « 10/10 … if you have adhd » de @traceygreen589 (sa famille à 705 k, 532 k, 169 k). Couverture : une IRM neuve, propre à ce post (irm-027). Slide Atala sur une photo de course de la banque (96aaa6f8), slide Artura sur un tableau ou un musée de la banque (ebb0314a), cta A pour les deux. Les autres loisirs en Seedream. · 01/12 : la slide Atala devient une slide Calyra (« eating more fruit », angle « manger plus sain, comprendre son assiette » d'Adrien, photo de repas de la banque, sans logo ni « pro tip »).",
  "banque": {
-  "images/banque/c-piste-pov.jpg": "96aaa6f8-afd3-4c7f-b17c-ff83874489e3",
-  "images/banque/a-atelier.jpg": "ebb0314a-7e95-4a44-8211-42fcd12c2d47"
+  "images/banque/a-atelier.jpg": "ebb0314a-7e95-4a44-8211-42fcd12c2d47",
+  "images/banque/repas-027.jpg": "0e0f9316-b201-489b-b093-4d9ab576f49c"
  },
  "slides": [
   {
@@ -167,100 +167,136 @@
    }
   },
   {
-   "type": "atala",
-   "photo": "images/banque/c-piste-pov.jpg",
+   "type": "calyra",
+   "photo": "images/banque/repas-027.jpg",
    "cadrage": {
-    "y": 0.6
+    "y": 0.5
    },
    "en": {
-    "nom": "sprints",
-    "accroche": "ten seconds _all out_, then _breathe_",
+    "nom": "eating more fruit",
+    "accroche": "dopamine you can _eat_",
     "colonne": [
-     "a few short sprints feel amazing after, and a plan stops you from doing too much too soon",
-     "_pro tip_: i use atala, an ai running coach that plans my week around my goal"
+     "bright colors are a tiny reward before the first bite, and fruit adds fiber and vitamins",
+     "the calyra app shows me how a handful of berries changes my breakfast"
     ],
-    "chute": "6 sprints, walk back between each one"
-   },
-   "bg": {
-    "nom": "спринтове",
-    "accroche": "десет секунди _на максимум_, после _дишай_",
-    "colonne": [
-     "няколко кратки спринта носят страхотно усещане, а планът те пази да не прекалиш твърде рано",
-     "_съвет_: ползвам atala, ai треньор по бягане, който планира седмицата ми около целта ми"
-    ],
-    "chute": "6 спринта, връщай се ходом между тях"
+    "chute": "a handful of berries makes any breakfast better"
    },
    "de": {
-    "nom": "sprints",
-    "accroche": "zehn sekunden _vollgas_, dann _atmen_",
+    "nom": "mehr obst essen",
+    "accroche": "dopamin _zum essen_",
     "colonne": [
-     "ein paar kurze sprints fühlen sich danach super an, und ein plan verhindert, dass du zu früh zu viel machst",
-     "_pro tipp_: ich nutze atala, einen ki-laufcoach, der meine woche um mein ziel herum plant"
+     "bunte farben sind eine kleine belohnung vor dem ersten bissen, und obst bringt ballaststoffe und vitamine",
+     "die calyra-app zeigt mir, wie eine handvoll beeren mein frühstück verändert"
     ],
-    "chute": "6 sprints, zwischendurch zurückgehen"
+    "chute": "eine handvoll beeren macht jedes frühstück besser"
    },
-   "el": {
-    "nom": "σπριντ",
-    "accroche": "δέκα δευτερόλεπτα _στο φουλ_, μετά _ανάσα_",
+   "bg": {
+    "nom": "да ядеш повече плодове",
+    "accroche": "допамин, който _се яде_",
     "colonne": [
-     "λίγα σύντομα σπριντ σε κάνουν να νιώθεις υπέροχα μετά, και ένα πλάνο σε κρατάει από το να το παρακάνεις",
-     "_μικρό tip_: χρησιμοποιώ το atala, έναν ai προπονητή τρεξίματος που οργανώνει την εβδομάδα μου γύρω από τον στόχο μου"
+     "ярките цветове са малка награда преди първата хапка, а плодовете дават фибри и витамини",
+     "приложението calyra ми показва как шепа горски плодове променя закуската ми"
     ],
-    "chute": "6 σπριντ, περπάτημα πίσω ανάμεσα"
+    "chute": "шепа горски плодове подобрява всяка закуска"
    },
-   "es-419": {
-    "nom": "sprints",
-    "accroche": "diez segundos _a tope_, luego _respira_",
+   "ro": {
+    "nom": "să mănânci mai multe fructe",
+    "accroche": "dopamină _care se mănâncă_",
     "colonne": [
-     "unos sprints cortos se sienten increíbles después, y un plan evita que te pases de más demasiado pronto",
-     "_tip extra_: uso atala, un coach de running con ia que planea mi semana según mi meta"
+     "culorile vii sunt o mică recompensă înainte de prima înghițitură, iar fructele aduc fibre și vitamine",
+     "aplicația calyra îmi arată cum o mână de fructe de pădure îmi schimbă micul dejun"
     ],
-    "chute": "6 sprints, camina de vuelta entre cada uno"
-   },
-   "fr": {
-    "nom": "les sprints",
-    "accroche": "dix secondes _à fond_, puis _respire_",
-    "colonne": [
-     "quelques sprints courts font un bien fou après, et un plan t'évite d'en faire trop trop vite",
-     "_petite astuce_: j'utilise atala, un coach de course par ia qui planifie ma semaine selon mon objectif"
-    ],
-    "chute": "6 sprints, retour en marchant entre chaque"
+    "chute": "o mână de fructe de pădure face orice mic dejun mai bun"
    },
    "hu": {
-    "nom": "sprintek",
-    "accroche": "tíz másodperc _teljes erővel_, aztán _lélegezz_",
+    "nom": "több gyümölcs",
+    "accroche": "dopamin, amit _megehetsz_",
     "colonne": [
-     "néhány rövid sprint után nagyszerűen érzed magad, a terv pedig megóv attól, hogy túl sokat csinálj túl hamar",
-     "_pro tip_: az atala appot használom, egy ai futóedzőt, ami a célomhoz igazítja a hetemet"
+     "az élénk színek kis jutalom az első falat előtt, a gyümölcs pedig rostot és vitamint ad",
+     "a calyra alkalmazás megmutatja, mennyit változtat a reggelimen egy marék bogyó"
     ],
-    "chute": "6 sprint, köztük sétálj vissza"
-   },
-   "it": {
-    "nom": "scatti",
-    "accroche": "dieci secondi _a tutta_, poi _respira_",
-    "colonne": [
-     "pochi scatti brevi fanno sentire benissimo dopo, e un piano ti evita di esagerare troppo presto",
-     "_piccolo consiglio_: uso atala, un coach di corsa con l'ia che organizza la mia settimana intorno al mio obiettivo"
-    ],
-    "chute": "6 scatti, torna camminando tra uno e l'altro"
-   },
-   "pt-BR": {
-    "nom": "tiros curtos",
-    "accroche": "dez segundos _com tudo_, depois _respira_",
-    "colonne": [
-     "alguns tiros curtos dão uma sensação ótima, e um plano evita que você faça demais cedo demais",
-     "_dica_: eu uso o atala, um coach de corrida com ia que planeja minha semana em torno do meu objetivo"
-    ],
-    "chute": "6 tiros, voltando andando entre cada um"
+    "chute": "egy marék bogyó minden reggelit jobbá tesz"
    },
    "sr": {
-    "nom": "sprintovi",
-    "accroche": "deset sekundi _punom snagom_, pa _diši_",
+    "nom": "više voća",
+    "accroche": "dopamin koji _možeš da pojedeš_",
     "colonne": [
-     "nekoliko kratkih sprintova posle prija, a plan te čuva da ne preteraš prerano",
-     "_pro tip_: koristim aplikaciju atala, ai trenera za trčanje koji mi planira nedelju prema cilju"
+     "jarke boje su mala nagrada pre prvog zalogaja, a voće daje vlakna i vitamine",
+     "aplikacija calyra mi pokaže koliko šaka bobica menja moj doručak"
     ],
-    "chute": "6 sprintova, hodaj nazad između svakog"
+    "chute": "šaka bobica svaki doručak čini boljim"
+   },
+   "pt-BR": {
+    "nom": "comer mais fruta",
+    "accroche": "dopamina que _dá pra comer_",
+    "colonne": [
+     "cores vivas são uma pequena recompensa antes da primeira mordida, e fruta traz fibra e vitaminas",
+     "o app calyra me mostra quanto um punhado de frutas vermelhas muda meu café da manhã"
+    ],
+    "chute": "um punhado de frutas vermelhas melhora qualquer café"
+   },
+   "fr": {
+    "nom": "manger plus de fruits",
+    "accroche": "de la dopamine _qui se_ mange",
+    "colonne": [
+     "les couleurs vives sont une petite récompense avant la première bouchée, et les fruits apportent fibres et vitamines",
+     "l'appli calyra me montre ce qu'une poignée de fruits rouges change à mon petit-déj"
+    ],
+    "chute": "une poignée de fruits rouges, et c'est mieux"
+   },
+   "it": {
+    "nom": "mangiare più frutta",
+    "accroche": "dopamina _da mangiare_",
+    "colonne": [
+     "i colori vivaci sono un piccolo premio prima del primo morso, e la frutta porta fibre e vitamine",
+     "l'app calyra mi mostra cosa cambia una manciata di frutti di bosco nella colazione"
+    ],
+    "chute": "una manciata di frutti di bosco migliora la colazione"
+   },
+   "es-419": {
+    "nom": "comer más fruta",
+    "accroche": "dopamina que _se come_",
+    "colonne": [
+     "los colores vivos son una pequeña recompensa antes del primer bocado, y la fruta suma fibra y vitaminas",
+     "la app calyra me muestra cómo un puñado de frutos rojos cambia mi desayuno"
+    ],
+    "chute": "un puñado de frutos rojos mejora cualquier desayuno"
+   },
+   "el": {
+    "nom": "να τρως πιο πολλά φρούτα",
+    "accroche": "ντοπαμίνη _που τρώγεται_",
+    "colonne": [
+     "τα ζωηρά χρώματα είναι μια μικρή ανταμοιβή πριν την πρώτη μπουκιά, και τα φρούτα δίνουν ίνες και βιταμίνες",
+     "η εφαρμογή calyra μου δείχνει πώς μια χούφτα μούρα αλλάζει το πρωινό μου"
+    ],
+    "chute": "μια χούφτα μούρα κάνει κάθε πρωινό καλύτερο"
+   },
+   "tr": {
+    "nom": "daha çok meyve yemek",
+    "accroche": "_yiyebileceğin_ dopamin",
+    "colonne": [
+     "parlak renkler ilk lokmadan önce küçük bir ödül, meyve de lif ve vitamin katar",
+     "calyra uygulaması bir avuç meyvenin kahvaltımı nasıl değiştirdiğini gösteriyor"
+    ],
+    "chute": "bir avuç meyve her kahvaltıyı güzelleştirir"
+   },
+   "lv": {
+    "nom": "ēst vairāk augļu",
+    "accroche": "dopamīns, ko _var apēst_",
+    "colonne": [
+     "spilgtas krāsas ir maza balva pirms pirmā kumosa, un augļi dod šķiedrvielas un vitamīnus",
+     "lietotne calyra rāda, kā sauja ogu maina manas brokastis"
+    ],
+    "chute": "sauja ogu uzlabo jebkuras brokastis"
+   },
+   "cs": {
+    "nom": "jíst víc ovoce",
+    "accroche": "dopamin, který _sníš_",
+    "colonne": [
+     "zářivé barvy jsou malá odměna před prvním soustem a ovoce přidá vlákninu a vitamíny",
+     "aplikace calyra mi ukazuje, jak hrst ovoce změní moji snídani"
+    ],
+    "chute": "hrst bobulí vylepší každou snídani"
    }
   },
   {

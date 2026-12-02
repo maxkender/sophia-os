@@ -1,7 +1,7 @@
 // Usage : npm run etat
 //
 // File de validation du pod, et vues / r des remakes en ligne. Le label
-// (tracey) sert Atala et Artura : le rang affiché est le rang de l'appli dans la
+// (tracey) sert Calyra et Artura (Atala jusqu'au 01/12) : le rang affiché est le rang de l'appli dans la
 // livraison.
 import { appelPod } from "./api.ts";
 

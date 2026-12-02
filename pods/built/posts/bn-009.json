@@ -35,10 +35,7 @@
   "titre": "A Good Man with a Broken Heart",
   "url": "https://www.tiktok.com/music/a-good-man-with-a-broken-heart-7516544094085974017"
  },
- "notes": "Full test (boîte vide, aucun post neuf chez lui à la veille du 23/11). Famille « 5 THINGS TO DO BEFORE 2027 » de @built.not.born61 (12.4 k vues, 2026-11-14), même gabarit. Slide Atala (conseil 3) : un homme qui court détouré (banque male_run : 5aadac81, aucune marque lisible) et le logo d'Atala. placement_atala : voix TU (hook de 7 mots), argument « progresser : des semaines construites pour l'objectif ». Images : Seedream détourées par BiRefNet, en noir et blanc.",
- "banque": {
-  "images/detoures/coureur-piste.png": "5aadac81-9008-4fe7-9e87-cb8e6d6f901e"
- },
+ "notes": "Full test (boîte vide, aucun post neuf chez lui à la veille du 23/11). Famille « 5 THINGS TO DO BEFORE 2027 » de @built.not.born61 (12.4 k vues, 2026-11-14), même gabarit. Refait avec Calyra le 01/12 (0899, ordre d'Adrien relayé par le chef des podz) : le conseil « courir » d'Atala devient un conseil nutrition Calyra (V1, objet assiette, logo de Calyra), le reste ne change pas ; déposé sous bn-009-c.",
  "slides": [
   {
    "type": "couverture",
@@ -168,49 +165,49 @@
   },
   {
    "type": "conseil",
-   "atala": true,
-   "image": "images/detoures/coureur-piste.png",
+   "calyra": true,
+   "image": "images/detoures/assiette.png",
    "mode": "objet",
-   "taille": 560,
+   "taille": 460,
    "en": {
-    "titre": "3. Run a 10K",
-    "texte": "A real goal keeps you training. A running coach app like Atala builds your weeks around the race."
+    "titre": "3. Know your protein",
+    "texte": "Most guys eat less protein than they think. A photo of your plate on the Calyra app shows the protein in each meal."
    },
    "de": {
-    "titre": "3. Lauf 10 km",
-    "texte": "Ein echtes Ziel hält dich im Training. Eine Lauf-App mit Coach wie Atala baut deine Wochen rund um den Lauf."
+    "titre": "3. Kenn dein Eiweiß",
+    "texte": "Die meisten Männer essen weniger Eiweiß, als sie denken. Ein Foto deines Tellers in der Calyra-App zeigt das Eiweiß jeder Mahlzeit."
    },
    "es-419": {
-    "titre": "3. Corre un 10K",
-    "texte": "Una meta real te mantiene entrenando. Una app de running con entrenador como Atala arma tus semanas alrededor de la carrera."
+    "titre": "3. Conoce tu proteína",
+    "texte": "Casi todos comemos menos proteína de la que creemos. Una foto de tu plato en la app Calyra muestra la proteína de cada comida."
    },
    "it": {
-    "titre": "3. Corri una 10 km",
-    "texte": "Un obiettivo vero ti fa allenare. Un'app con coach per la corsa come Atala costruisce le tue settimane intorno alla gara."
+    "titre": "3. Conosci le tue proteine",
+    "texte": "Quasi tutti mangiano meno proteine di quanto pensano. Una foto del piatto con l'app Calyra mostra le proteine di ogni pasto."
    },
    "pl": {
-    "titre": "3. Przebiegnij 10 km",
-    "texte": "Prawdziwy cel trzyma cię przy treningu. Aplikacja z trenerem biegania, taka jak Atala, układa twoje tygodnie pod start."
+    "titre": "3. Znaj swoje białko",
+    "texte": "Większość facetów je mniej białka, niż myśli. Zdjęcie talerza w aplikacji Calyra pokazuje białko w każdym posiłku."
    },
    "tr": {
-    "titre": "3. 10 km koş",
-    "texte": "Gerçek bir hedef seni antrenmanda tutar. Atala gibi bir koşu koçu uygulaması haftalarını yarışa göre kurar."
+    "titre": "3. Proteinini bil",
+    "texte": "Çoğu erkek sandığından az protein yer. Tabağının fotoğrafını Calyra uygulamasında çekince her öğünün proteinini görürsün."
    },
    "hu": {
-    "titre": "3. Fuss le egy 10 km-t",
-    "texte": "Egy valódi cél edzésben tart. Egy futóedzős app, mint az Atala, a versenyhez igazítja a heteidet."
+    "titre": "3. Ismerd a fehérjédet",
+    "texte": "A legtöbb férfi kevesebb fehérjét eszik, mint hiszi. Egy fotó a tányérodról a Calyra alkalmazásban megmutatja minden étkezés fehérjéjét."
    },
    "el": {
-    "titre": "3. Τρέξε 10 χλμ.",
-    "texte": "Ένας αληθινός στόχος σε κρατάει στην προπόνηση. Μια εφαρμογή προπονητή τρεξίματος όπως το Atala χτίζει τις βδομάδες σου γύρω από τον αγώνα."
+    "titre": "3. Μάθε την πρωτεΐνη σου",
+    "texte": "Οι περισσότεροι τρώνε λιγότερη πρωτεΐνη απ' όσο νομίζουν. Μια φωτογραφία του πιάτου στην εφαρμογή Calyra δείχνει την πρωτεΐνη κάθε γεύματος."
    },
    "ro": {
-    "titre": "3. Aleargă 10 km",
-    "texte": "Un obiectiv real te ține la antrenament. O aplicație cu antrenor de alergare, ca Atala, îți construiește săptămânile în jurul cursei."
+    "titre": "3. Știi câtă proteină mănânci",
+    "texte": "Majoritatea bărbaților mănâncă mai puțină proteină decât cred. O poză cu farfuria în aplicația Calyra îți arată proteina din fiecare masă."
    },
    "sr": {
-    "titre": "3. Istrči 10 km",
-    "texte": "Pravi cilj te drži na treningu. Aplikacija sa trenerom za trčanje, kao što je Atala, slaže tvoje nedelje oko trke."
+    "titre": "3. Znaj svoje proteine",
+    "texte": "Većina muškaraca jede manje proteina nego što misli. Fotografija tanjira u aplikaciji Calyra pokazuje proteine u svakom obroku."
    }
   },
   {

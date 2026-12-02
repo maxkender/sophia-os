@@ -1,0 +1,54 @@
+{
+  "source_id": "bsg-o418",
+  "type_bleo": "full_test",
+  "titre": "les choses à savoir sur la tour eiffel que personne ne te dit #paris #toureiffel #pourtoi",
+  "musique_titre": "Probe",
+  "musique_url": "https://www.tiktok.com/music/probe-7277602986661283842",
+  "inspirations": [],
+  "notes": "full test. Accroche jamais faite chez nous, sans thème gagnant connu du label. cta B. Fait vérifié le 11/11 sur https://en.wikipedia.org/wiki/Eiffel_Tower : plus haute structure du monde jusqu'en 1930 ; construite pour l'Exposition universelle de 1889 ; repeinte régulièrement. Routine du 2/12 sur BLEO (par_jour 18 ; angle de placement du label lu avec node ../angle.mjs et appliqué à la slide Sophia ; toute la banque d'images, slide Sophia jamais sur une personne reconnaissable ni sur une appli concurrente ; son en rotation ; validation automatique à 1 h, donc aperçus relus avant dépôt). Jauge : 6 full tests et 12 déclinaisons ; seules les lignes 1 à 6 de la boîte se déclinent, donc 6 déclinaisons et 12 full tests. Lignes sautées : 7, 15 (« backed by science »), 8 et 10 (accroches de plus de 120 caractères), 9 (accroche exigée bancale), 11 (« tinas ai »), 12 (« neurosciences »), 13 (« je notes »), 14 (« ge things »).",
+  "slides": [
+    {
+      "position": 1,
+      "media_id": "a756a166",
+      "texte_overlay": "les choses à savoir sur la tour eiffel\nque personne ne te dit",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    },
+    {
+      "position": 2,
+      "media_id": "a86ff120",
+      "texte_overlay": "1. elle devait être temporaire\n\nconstruite pour l'exposition universelle\nde 1889.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    },
+    {
+      "position": 3,
+      "media_id": "f36d873f",
+      "texte_overlay": "2. beaucoup d'artistes la détestaient\n\nils l'ont trouvée affreuse\nà sa construction.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    },
+    {
+      "position": 4,
+      "media_id": "f84174d2",
+      "texte_overlay": "3. elle a été un record\n\nce matin, j'ai appris que la tour eiffel a été la plus haute structure du monde jusqu'en 1930.\nje l'ai regardée autrement.",
+      "texte_sophia": "3. elle a été un record\n\nce matin, l'appli Sophia m'a appris que la tour eiffel a été la plus haute structure du monde jusqu'en 1930.\nje l'ai regardée autrement.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    },
+    {
+      "position": 5,
+      "media_id": "60ff5bf6",
+      "texte_overlay": "4. elle est repeinte régulièrement\n\nà la main,\npar des équipes de peintres.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    },
+    {
+      "position": 6,
+      "media_id": "c5b30c7d",
+      "texte_overlay": "5. elle scintille le soir\n\nquelques minutes\nau début de chaque heure.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    },
+    {
+      "position": 7,
+      "media_id": "a76a394f",
+      "texte_overlay": "tu es déjà montée en haut ?",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    }
+  ]
+}

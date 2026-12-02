@@ -1,0 +1,433 @@
+{
+ "id": "sm-043",
+ "type_bleo": "declinaison",
+ "parent_contenu_id": "7a8b47b9-e6fb-4df5-90f6-56826567174f",
+ "musique": {
+  "titre": "on & on",
+  "url": "https://www.tiktok.com/music/on-on-7122836057481021441"
+ },
+ "notes": "Déclinaison G1 du 02/12 (pods/ROUTINE.md §4.3 et §5.2) de sm-008 « cozy apps for a calmer study routine » (accroche du parent mot pour mot). Changé : le papier vert au lieu du ciel, d'autres applis douces (Tide, Finch, Headspace au lieu d'Endel, Daylio, Calm), Sophia en 3e carte au lieu de la 2e, cta A au lieu de B, d'autres stickers et une autre bulle. Angle de placement du label (révisions) appliqué à la bulle : le moment cosy où elle lit ce qui la rend curieuse ; la phrase de la carte reste celle de l'AGENT.md. Applis lues sur leur fiche App Store : Tide (minuteur de concentration, sons de nature), Finch (soin de soi), Headspace (méditation). Toutes sur l'App Store des 10 pays et sur Android (lookup iTunes du 20 et du 21/11). Musique : celle du parent.",
+ "titre": {
+  "en": "cozy apps for a calmer study routine",
+  "fr": "des applis cosy pour réviser plus sereine",
+  "es": "apps cozy para estudiar con más calma",
+  "es-419": "apps cozy para estudiar con más calma",
+  "it": "app cozy per una routine di studio più tranquilla",
+  "tr": "daha sakin bir ders rutini için cozy uygulamalar",
+  "pt-BR": "apps aconchegantes pra uma rotina de estudos mais calma",
+  "de": "gemütliche apps fürs ruhige lernen",
+  "sl": "prijetne aplikacije za bolj umirjeno učenje",
+  "hu": "cozy appok egy nyugodtabb tanulási rutinhoz"
+ },
+ "legendes": {
+  "en": "study days, but gentle ☁️🌿 #studytok #studytips #academicweapon #studentlife #college",
+  "fr": "des journées de révision, mais tout en douceur ☁️🌿 #studytok #etudiante #conseilsetudes #fac #academicweapon",
+  "es": "días de estudio, pero suaves ☁️🌿 #studytok #estudiar #universidad #consejosdeestudio #academicweapon",
+  "es-419": "días de estudio, pero tranquilos ☁️🌿 #studytok #estudiar #universidad #tipsdeestudio #academicweapon",
+  "it": "giornate di studio, ma gentili ☁️🌿 #studytok #studiare #università #consiglistudio #academicweapon",
+  "tr": "ders günleri, ama yumuşacık ☁️🌿 #studytok #derscalis #üniversite #öğrenci #academicweapon",
+  "pt-BR": "dias de estudo, mas com leveza ☁️🌿 #studytok #estudos #faculdade #dicasdeestudo #academicweapon",
+  "de": "lerntage, aber sanft ☁️🌿 #studytok #lernen #studium #lerntipps #academicweapon",
+  "sl": "dnevi učenja, ampak nežni ☁️🌿 #studytok #učenje #študij #faks #academicweapon",
+  "hu": "tanulós napok, csak gyengéden ☁️🌿 #studytok #tanulás #egyetem #tanulásitippek #academicweapon"
+ },
+ "slides": [
+  {
+   "type": "couverture",
+   "fond": "images/fonds/vert.jpg",
+   "titre_largeur": 480,
+   "elements": [
+    {
+     "type": "sticker",
+     "image": "images/stickers/tasse.png",
+     "x": 40,
+     "y": 150,
+     "l": 220,
+     "rotation": -8
+    },
+    {
+     "type": "sticker",
+     "image": "images/stickers/washi.png",
+     "x": 800,
+     "y": 130,
+     "l": 230,
+     "rotation": 12
+    },
+    {
+     "type": "sticker",
+     "image": "images/stickers/grenouille-casque.png",
+     "x": 30,
+     "y": 730,
+     "l": 260,
+     "rotation": -6
+    },
+    {
+     "type": "sticker",
+     "image": "images/stickers/chat.png",
+     "x": 800,
+     "y": 720,
+     "l": 230,
+     "rotation": 6
+    }
+   ],
+   "en": {
+    "titre": "cozy apps for\na calmer\nstudy routine",
+    "sous": "gentle study\ndays"
+   },
+   "fr": {
+    "titre": "des applis cosy\npour réviser\nplus sereine",
+    "sous": "réviser\nen douceur"
+   },
+   "es": {
+    "titre": "apps cozy\npara estudiar\ncon más calma",
+    "sous": "estudiar\nsin agobios"
+   },
+   "es-419": {
+    "titre": "apps cozy\npara estudiar\ncon más calma",
+    "sous": "estudiar\nsin estrés"
+   },
+   "it": {
+    "titre": "app cozy per\nstudiare con\npiù calma",
+    "sous": "studiare\ncon dolcezza"
+   },
+   "tr": {
+    "titre": "daha sakin\nçalışmak\niçin cozy\nuygulamalar",
+    "sous": "yumuşak\nders günleri"
+   },
+   "pt-BR": {
+    "titre": "apps cozy pra\nestudar com\nmais calma",
+    "sous": "estudar\ncom leveza"
+   },
+   "de": {
+    "titre": "gemütliche\napps fürs\nruhige lernen",
+    "sous": "sanfte\nlerntage"
+   },
+   "sl": {
+    "titre": "prijetne\naplikacije\nza mirnejše\nučenje",
+    "sous": "nežni dnevi\nučenja"
+   },
+   "hu": {
+    "titre": "cozy appok a\nnyugodtabb\ntanuláshoz",
+    "sous": "gyengéd\ntanulós napok"
+   }
+  },
+  {
+   "type": "appli",
+   "fond": "images/fonds/vert.jpg",
+   "icone": "images/applis/tide/icone.jpg",
+   "max_lignes": 6,
+   "elements": [
+    {
+     "type": "sticker",
+     "image": "images/stickers/nuage-son.png",
+     "x": 40,
+     "y": 730,
+     "l": 300,
+     "rotation": -4
+    },
+    {
+     "type": "sticker",
+     "image": "images/stickers/grenouille-1.png",
+     "x": 790,
+     "y": 710,
+     "l": 250,
+     "rotation": 6
+    }
+   ],
+   "en": {
+    "nom": "Tide",
+    "plateformes": "iOS, Android",
+    "texte": "a focus timer with soft rain and ocean sounds. one calm session, then a real break."
+   },
+   "fr": {
+    "nom": "Tide",
+    "plateformes": "iOS, Android",
+    "texte": "un minuteur de concentration avec des bruits de pluie et d'océan. une session au calme, puis une vraie pause."
+   },
+   "es": {
+    "nom": "Tide",
+    "plateformes": "iOS, Android",
+    "texte": "un temporizador de concentración con sonidos de lluvia y de mar. una sesión tranquila y luego un descanso de verdad."
+   },
+   "es-419": {
+    "nom": "Tide",
+    "plateformes": "iOS, Android",
+    "texte": "un temporizador de concentración con sonidos de lluvia y de mar. una sesión tranquila y después un descanso de verdad."
+   },
+   "it": {
+    "nom": "Tide",
+    "plateformes": "iOS, Android",
+    "texte": "un timer per la concentrazione con suoni di pioggia e di mare. una sessione tranquilla, poi una vera pausa."
+   },
+   "tr": {
+    "nom": "Tide",
+    "plateformes": "iOS, Android",
+    "texte": "yağmur ve okyanus sesli bir odak zamanlayıcısı. sakin bir seans, sonra gerçek bir mola."
+   },
+   "pt-BR": {
+    "nom": "Tide",
+    "plateformes": "iOS, Android",
+    "texte": "um timer de foco com sons de chuva e de mar. uma sessão tranquila e depois uma pausa de verdade."
+   },
+   "de": {
+    "nom": "Tide",
+    "plateformes": "iOS, Android",
+    "texte": "ein fokus-timer mit regen- und meeresgeräuschen. eine ruhige session, dann eine echte pause."
+   },
+   "sl": {
+    "nom": "Tide",
+    "plateformes": "iOS, Android",
+    "texte": "časovnik za zbranost z zvoki dežja in morja. ena mirna seja, potem pa pravi odmor."
+   },
+   "hu": {
+    "nom": "Tide",
+    "plateformes": "iOS, Android",
+    "texte": "fókuszidőzítő eső- és tengerhanggal. egy nyugodt menet, aztán egy igazi szünet."
+   }
+  },
+  {
+   "type": "appli",
+   "fond": "images/fonds/vert.jpg",
+   "icone": "images/applis/finch/icone.jpg",
+   "max_lignes": 6,
+   "elements": [
+    {
+     "type": "sticker",
+     "image": "images/stickers/oiseau.png",
+     "x": 70,
+     "y": 740,
+     "l": 210,
+     "rotation": -8
+    },
+    {
+     "type": "sticker",
+     "image": "images/stickers/plante.png",
+     "x": 820,
+     "y": 740,
+     "l": 190,
+     "rotation": 6
+    }
+   ],
+   "en": {
+    "nom": "Finch",
+    "plateformes": "iOS, Android",
+    "texte": "a little bird i take care of by taking care of myself. it reminds me to drink water between chapters."
+   },
+   "fr": {
+    "nom": "Finch",
+    "plateformes": "iOS, Android",
+    "texte": "un petit oiseau dont je prends soin en prenant soin de moi. il me rappelle de boire de l'eau entre deux chapitres."
+   },
+   "es": {
+    "nom": "Finch",
+    "plateformes": "iOS, Android",
+    "texte": "un pajarito que cuido cuidándome a mí. me recuerda beber agua entre tema y tema."
+   },
+   "es-419": {
+    "nom": "Finch",
+    "plateformes": "iOS, Android",
+    "texte": "un pajarito que cuido cuidándome a mí. me recuerda tomar agua entre tema y tema."
+   },
+   "it": {
+    "nom": "Finch",
+    "plateformes": "iOS, Android",
+    "texte": "un uccellino di cui mi prendo cura prendendomi cura di me. mi ricorda di bere acqua tra un capitolo e l'altro."
+   },
+   "tr": {
+    "nom": "Finch",
+    "plateformes": "iOS, Android",
+    "texte": "kendime iyi bakarak baktığım minik bir kuş. bölümler arasında su içmemi hatırlatıyor."
+   },
+   "pt-BR": {
+    "nom": "Finch",
+    "plateformes": "iOS, Android",
+    "texte": "um passarinho que eu cuido cuidando de mim. ele me lembra de beber água entre um capítulo e outro."
+   },
+   "de": {
+    "nom": "Finch",
+    "plateformes": "iOS, Android",
+    "texte": "ein kleiner vogel, um den ich mich kümmere, indem ich mich um mich kümmere. er erinnert mich, zwischen den kapiteln wasser zu trinken."
+   },
+   "sl": {
+    "nom": "Finch",
+    "plateformes": "iOS, Android",
+    "texte": "majhna ptička, za katero skrbim, ko skrbim zase. opomni me, da med poglavji pijem vodo."
+   },
+   "hu": {
+    "nom": "Finch",
+    "plateformes": "iOS, Android",
+    "texte": "egy kis madár, akiről úgy gondoskodom, hogy magamról gondoskodom. emlékeztet, hogy igyak vizet két fejezet között."
+   }
+  },
+  {
+   "type": "appli",
+   "sophia": true,
+   "fond": "images/fonds/vert.jpg",
+   "max_lignes": 5,
+   "elements": [
+    {
+     "type": "polaroid",
+     "image": "images/photos/cafe.jpg",
+     "x": 35,
+     "y": 695,
+     "l": 400,
+     "h": 315,
+     "rotation": -4
+    },
+    {
+     "type": "sticker",
+     "image": "images/stickers/matcha.png",
+     "x": 850,
+     "y": 100,
+     "l": 170,
+     "rotation": 12
+    },
+    {
+     "type": "bulle",
+     "x": 465,
+     "y": 700,
+     "l": 440,
+     "h": 250,
+     "queue": {
+      "x": 415,
+      "y": 850
+     }
+    }
+   ],
+   "en": {
+    "nom": "Sophia",
+    "plateformes": "iOS",
+    "texte": "a 10-minute lesson every day on history, philosophy or science, then a quiz so it actually sticks!",
+    "bulle": "my cozy moment: reading for curiosity!"
+   },
+   "fr": {
+    "nom": "Sophia",
+    "plateformes": "iOS",
+    "texte": "une leçon de 10 minutes par jour en histoire, philo ou sciences, puis un quiz pour que ça reste vraiment !",
+    "bulle": "mon moment cosy : lire ce qui me rend curieuse !"
+   },
+   "es": {
+    "nom": "Sophia",
+    "plateformes": "iOS",
+    "texte": "una lección de 10 minutos al día de historia, filosofía o ciencia, ¡y luego un quiz para que se te quede de verdad!",
+    "bulle": "mi momento cozy: leer lo que me da curiosidad!"
+   },
+   "es-419": {
+    "nom": "Sophia",
+    "plateformes": "iOS",
+    "texte": "una lección de 10 minutos al día de historia, filosofía o ciencia, ¡y después un quiz para que de verdad se te quede!",
+    "bulle": "mi momento cozy: leer lo que me da curiosidad!"
+   },
+   "it": {
+    "nom": "Sophia",
+    "plateformes": "iOS",
+    "texte": "una lezione di 10 minuti al giorno di storia, filosofia o scienze, poi un quiz così ti resta davvero!",
+    "bulle": "il mio momento cozy: leggere ciò che mi incuriosisce!"
+   },
+   "tr": {
+    "nom": "Sophia",
+    "plateformes": "iOS",
+    "texte": "her gün tarih, felsefe ya da bilim üzerine 10 dakikalık bir ders, sonra aklında kalsın diye kısa bir test!",
+    "bulle": "cozy anım: merak ettiğim şeyleri okumak!"
+   },
+   "pt-BR": {
+    "nom": "Sophia",
+    "plateformes": "iOS",
+    "texte": "uma aula de 10 minutos por dia de história, filosofia ou ciências, e depois um quiz pra fixar de verdade!",
+    "bulle": "meu momento cozy: ler o que me deixa curiosa!"
+   },
+   "de": {
+    "nom": "Sophia",
+    "plateformes": "iOS",
+    "texte": "jeden tag 10 minuten geschichte, philosophie oder wissenschaft, dann ein quiz, damit es wirklich hängen bleibt!",
+    "bulle": "mein cozy moment: lesen, was mich neugierig macht!"
+   },
+   "sl": {
+    "nom": "Sophia",
+    "plateformes": "iOS",
+    "texte": "vsak dan 10-minutna lekcija iz zgodovine, filozofije ali znanosti, nato pa kviz, da ti res ostane v glavi!",
+    "bulle": "moj cozy trenutek: branje tistega, kar me zanima!"
+   },
+   "hu": {
+    "nom": "Sophia",
+    "plateformes": "iOS",
+    "texte": "napi 10 perc történelem, filozófia vagy tudomány, utána egy kvíz, hogy tényleg megmaradjon!",
+    "bulle": "a cozy pillanatom: olvasni, ami érdekel!"
+   }
+  },
+  {
+   "type": "appli",
+   "fond": "images/fonds/vert.jpg",
+   "icone": "images/applis/headspace/icone.jpg",
+   "max_lignes": 6,
+   "elements": [
+    {
+     "type": "sticker",
+     "image": "images/stickers/bougie.png",
+     "x": 70,
+     "y": 740,
+     "l": 200,
+     "rotation": -6
+    },
+    {
+     "type": "sticker",
+     "image": "images/stickers/grenouille-2.png",
+     "x": 790,
+     "y": 710,
+     "l": 250,
+     "rotation": 6
+    }
+   ],
+   "en": {
+    "nom": "Headspace",
+    "plateformes": "iOS, Android",
+    "texte": "a 5-minute meditation before i open my notes. i start studying calm instead of stressed."
+   },
+   "fr": {
+    "nom": "Headspace",
+    "plateformes": "iOS, Android",
+    "texte": "une méditation de 5 minutes avant d'ouvrir mes notes. je commence à réviser calme au lieu de stressée."
+   },
+   "es": {
+    "nom": "Headspace",
+    "plateformes": "iOS, Android",
+    "texte": "una meditación de 5 minutos antes de abrir mis apuntes. empiezo a estudiar tranquila y no estresada."
+   },
+   "es-419": {
+    "nom": "Headspace",
+    "plateformes": "iOS, Android",
+    "texte": "una meditación de 5 minutos antes de abrir mis apuntes. empiezo a estudiar tranquila y no estresada."
+   },
+   "it": {
+    "nom": "Headspace",
+    "plateformes": "iOS, Android",
+    "texte": "una meditazione di 5 minuti prima di aprire gli appunti. inizio a studiare calma invece che stressata."
+   },
+   "tr": {
+    "nom": "Headspace",
+    "plateformes": "iOS, Android",
+    "texte": "notlarımı açmadan önce 5 dakikalık bir meditasyon. stresli değil sakin başlıyorum."
+   },
+   "pt-BR": {
+    "nom": "Headspace",
+    "plateformes": "iOS, Android",
+    "texte": "uma meditação de 5 minutos antes de abrir minhas anotações. começo a estudar calma em vez de estressada."
+   },
+   "de": {
+    "nom": "Headspace",
+    "plateformes": "iOS, Android",
+    "texte": "5 minuten meditation, bevor ich meine notizen öffne. ich fange ruhig an statt gestresst."
+   },
+   "sl": {
+    "nom": "Headspace",
+    "plateformes": "iOS, Android",
+    "texte": "5-minutna meditacija, preden odprem zapiske. učiti se začnem mirna, ne pod stresom."
+   },
+   "hu": {
+    "nom": "Headspace",
+    "plateformes": "iOS, Android",
+    "texte": "5 perc meditáció, mielőtt kinyitom a jegyzeteimet. nyugodtan kezdek, nem stresszesen."
+   }
+  }
+ ]
+}

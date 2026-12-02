@@ -1,0 +1,796 @@
+{
+ "id": "bmc-003",
+ "type_bleo": "full_test",
+ "source": {
+  "url": "https://www.tiktok.com/@thebiomechanic/photo/7695054241534168342",
+  "vues": 397500,
+  "publie_le": "2026-10-10",
+  "accroche": "Sports Tierlist For Optimal Health (Science based)"
+ },
+ "titre": {
+  "en": "cardio habits ranked for optimal health",
+  "it": "tierlist del cardio per una salute ottimale",
+  "hu": "kardió tierlist az optimális egészségért",
+  "sr": "kardio tierlista za optimalno zdravlje",
+  "ro": "obiceiuri cardio clasate pentru o sănătate optimă",
+  "de": "cardio-gewohnheiten im ranking für optimale gesundheit",
+  "tr": "optimal sağlık için kardiyo alışkanlıkları sıralaması"
+ },
+ "legendes": {
+  "en": "where does your cardio rank? 🫀 #cardio #running #health #biohacking #fitness",
+  "it": "il tuo cardio dove si piazza? 🫀 #cardio #corsa #salute #fitness #biohacking",
+  "hu": "hol áll a kardiód? 🫀 #kardió #futás #egészség #biohacking #fitness",
+  "sr": "gde je tvoj kardio? 🫀 #kardio #trčanje #zdravlje #biohacking #fitnes",
+  "ro": "unde se clasează cardio-ul tău? 🫀 #cardio #alergare #sănătate #biohacking #fitness",
+  "de": "wo landet dein cardio? 🫀 #cardio #laufen #gesundheit #biohacking #fitness",
+  "tr": "senin kardiyon kaçıncı sırada? 🫀 #kardiyo #koşu #sağlık #biohacking #fitness"
+ },
+ "musique": {
+  "titre": "Becha (Sped Up)",
+  "url": "https://www.tiktok.com/music/Becha-Sped-Up-7680166793501575185"
+ },
+ "banque": {
+  "images/banque/canape.jpg": "08340823-3148-4758-8db7-b569aeb0455d",
+  "images/banque/hiit.jpg": "18b46e13-e2d9-4f05-b1b3-2a46214052f6",
+  "images/banque/tapis-lent.jpg": "126a5e8b-d7f5-4543-b7eb-9767142202fb",
+  "images/banque/pas.jpg": "0df2cf61-0e20-4a38-9eb3-ccde3bcd9e05",
+  "images/banque/escaliers.jpg": "e0adb30e-5a1d-45c7-a183-c41952ec6e8b",
+  "images/banque/velo.jpg": "937fda15-fe2c-41ad-a900-9956d909cb29",
+  "images/banque/nage.jpg": "2eae272f-76e9-4861-8ad0-e5b0f74936c9",
+  "images/banque/rando.jpg": "9bd8c2eb-2c05-4e2b-aa1d-98dc6f8ccac3",
+  "images/banque/piste-8020.jpg": "4b0f3f1c-e89e-4033-be02-8f82c78efabc",
+  "images/banque/sprints.jpg": "81b93090-5fb9-4574-96b0-a8bde17e006c",
+  "images/banque/cy-003.jpg": "118fd63a-ebed-4575-9bd2-ab8285fbd8f6"
+ },
+ "notes": "Full test du 22/11 (boîte vide, jauge : 1 full test) : accroche neuve chez nous, « Cardio Tierlist For Optimal Health (Science based) », famille « Sports Tierlist » de @thebiomechanic (397,5 k, 10/10) ; `source` gardée pour mémoire, non envoyée (full test). Même gabarit que bm-001/002 ; croquis de couverture neuf (cardio.jpg, Seedream : course, vélo, nage). Slide Atala (11) : le premier S tier « Easy Runs », une coureuse de la banque et le logo d'Atala. Texte selon placement_atala : titre de 7 mots → voix TU, forme « a running coach app like Atala », un seul argument : le plan part de ton niveau et monte petit à petit (bm-001 : l'allure ; bm-002 : la séance déjà prévue) ; version « cta C' ». Faits : faible capacité cardiorespiratoire, l'un des plus forts prédicteurs de mortalité (Kodama et al., JAMA 2009 ; Mandsager et al., JAMA Netw Open 2018) ; le désentraînement remonte la fréquence cardiaque de repos ; vélo et natation chargent peu l'os, la course et la marche en côte le chargent (Rector et al., Osteoporos Int 2008 ; revues sur la densité osseuse des nageurs et cyclistes) ; la plupart des athlètes d'endurance font l'essentiel de leur entraînement à faible intensité (Seiler, distribution polarisée) ; HIIT : 2 à 3 séances par semaine dans les recommandations courantes. Rien de médical. Photos : banque de l'OS, aucune célébrité, aucune marque lisible. | 01/12 : Atala remplacée par Calyra ; redéposé comme post neuf bmc-003 (le bm-003 validé servait Atala, qui est en pause), sans logo à la demande d'Adrien (ordre d'Adrien, migration 0899, pods/CALYRA.md) : la slide 11 devient l'élément Calyra « Protein After Cardio » au même tier, une photo de repas de la banque et le logo de Calyra ; le reste du post est inchangé. Chiffres de repas donnés comme estimations, jamais garantis. Titre anglais changé de « cardio tierlist for optimal health » en « cardio habits ranked for optimal health » : BLEO refuse une accroche déjà dans le label.",
+ "slides": [
+  {
+   "type": "couverture",
+   "icone": "images/dessins/tete.png",
+   "dessin": "images/dessins/cardio.jpg",
+   "en": {
+    "lignes": [
+     "Cardio Tierlist",
+     "For *Optimal* Health"
+    ],
+    "note": "(Science based)"
+   },
+   "it": {
+    "lignes": [
+     "Tierlist del Cardio",
+     "Salute *Ottimale*"
+    ],
+    "note": "(Basata sulla scienza)"
+   },
+   "hu": {
+    "lignes": [
+     "Kardió Tierlist",
+     "*Optimális* Egészség"
+    ],
+    "note": "(Tudományosan megalapozva)"
+   },
+   "sr": {
+    "lignes": [
+     "Kardio Tierlista",
+     "*Optimalno* Zdravlje"
+    ],
+    "note": "(Naučno zasnovano)"
+   },
+   "ro": {
+    "lignes": [
+     "Tierlist Cardio",
+     "Sănătate *Optimă*"
+    ],
+    "note": "(Bazat pe știință)"
+   },
+   "de": {
+    "lignes": [
+     "Cardio Tierlist",
+     "*Optimal* Gesund"
+    ],
+    "note": "(Wissenschaftlich belegt)"
+   },
+   "tr": {
+    "lignes": [
+     "Kardiyo Tier Listesi",
+     "*Optimal* Sağlık"
+    ],
+    "note": "(Bilime dayalı)"
+   }
+  },
+  {
+   "type": "tier",
+   "photo": "images/banque/canape.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "tier": "F",
+    "nom": "No Cardio At All",
+    "paragraphes": [
+     "Your heart is a muscle. Without regular cardio, your resting heart rate creeps up and even a flight of stairs starts to leave you out of breath.",
+     "Low cardio fitness is one of the strongest predictors of poor health as you age. Anything else beats it."
+    ]
+   },
+   "it": {
+    "tier": "F",
+    "nom": "Zero Cardio",
+    "paragraphes": [
+     "Il cuore è un muscolo. Senza cardio regolare il battito a riposo sale e anche una rampa di scale ti lascia senza fiato.",
+     "Una forma cardio scarsa è uno dei segnali più forti di cattiva salute con l'età. Qualsiasi altra cosa è meglio."
+    ]
+   },
+   "hu": {
+    "tier": "F",
+    "nom": "Semmi Kardió",
+    "paragraphes": [
+     "A szíved is izom. Rendszeres kardió nélkül a nyugalmi pulzus nő, és már egy lépcsősor is kifullaszt.",
+     "Az alacsony kardió-erőnlét az egyik legerősebb előrejelzője a rossz egészségnek az évek során. Bármi más jobb."
+    ]
+   },
+   "sr": {
+    "tier": "F",
+    "nom": "Bez Ikakvog Kardija",
+    "paragraphes": [
+     "Srce je mišić. Bez redovnog kardija puls u mirovanju raste, a i jedno stepenište počne da te zaduva.",
+     "Slaba kardio forma je jedan od najjačih pokazatelja lošeg zdravlja s godinama. Sve drugo je bolje."
+    ]
+   },
+   "ro": {
+    "tier": "F",
+    "nom": "Deloc Cardio",
+    "paragraphes": [
+     "Inima e un mușchi. Fără cardio regulat, pulsul de repaus crește și chiar și un etaj de scări începe să te lase fără suflu.",
+     "Forma cardio slabă e unul dintre cei mai puternici predictori ai sănătății precare odată cu vârsta. Orice e mai bun."
+    ]
+   },
+   "de": {
+    "tier": "F",
+    "nom": "Gar Kein Cardio",
+    "paragraphes": [
+     "Dein Herz ist ein Muskel. Ohne regelmäßiges Cardio steigt dein Ruhepuls, und schon eine Treppe bringt dich außer Atem.",
+     "Geringe Ausdauer ist einer der stärksten Hinweise auf schlechte Gesundheit im Alter. Alles andere ist besser."
+    ]
+   },
+   "tr": {
+    "tier": "F",
+    "nom": "Hiç Kardiyo Yok",
+    "paragraphes": [
+     "Kalbin bir kas. Düzenli kardiyo olmadan dinlenme nabzın yavaşça yükselir ve bir kat merdiven bile nefesini kesmeye başlar.",
+     "Düşük kardiyo kondisyonu, yaşlandıkça kötü sağlığın en güçlü göstergelerinden biri. Başka her şey ondan iyidir."
+    ]
+   }
+  },
+  {
+   "type": "tier",
+   "photo": "images/banque/hiit.jpg",
+   "cadrage": {
+    "y": 0.45
+   },
+   "en": {
+    "tier": "F",
+    "nom": "HIIT Every Single Day",
+    "paragraphes": [
+     "Hard intervals are a big stress on your body. Done every day, your muscles and nervous system never get the easy days they need to adapt.",
+     "Two hard sessions a week is plenty. Every day, it's the fastest way to burn out or get hurt."
+    ]
+   },
+   "it": {
+    "tier": "F",
+    "nom": "HIIT Tutti i Giorni",
+    "paragraphes": [
+     "Le ripetute dure sono un grosso stress per il corpo. Ogni giorno, muscoli e sistema nervoso non hanno mai i giorni facili per adattarsi.",
+     "Due sedute dure a settimana bastano. Ogni giorno è il modo più veloce per bruciarti o farti male."
+    ]
+   },
+   "hu": {
+    "tier": "F",
+    "nom": "HIIT Minden Nap",
+    "paragraphes": [
+     "A kemény intervallum nagy stressz a testnek. Minden nap végezve az izmaid és az idegrendszered sosem kap könnyű napot.",
+     "Heti két kemény edzés bőven elég. Minden nap a leggyorsabb út a kiégéshez vagy a sérüléshez."
+    ]
+   },
+   "sr": {
+    "tier": "F",
+    "nom": "HIIT Svaki Dan",
+    "paragraphes": [
+     "Teški intervali su veliki stres za telo. Svaki dan, mišići i nervni sistem nikad nemaju lake dane da se prilagode.",
+     "Dva teška treninga nedeljno su dovoljna. Svaki dan je najbrži put do pregorevanja ili povrede."
+    ]
+   },
+   "ro": {
+    "tier": "F",
+    "nom": "HIIT în Fiecare Zi",
+    "paragraphes": [
+     "Intervalele grele sunt un stres mare pentru corp. Zilnic, mușchii și sistemul nervos nu primesc zilele ușoare ca să se adapteze.",
+     "Două sesiuni grele pe săptămână sunt destul. Zilnic, e calea rapidă spre epuizare sau accidentare."
+    ]
+   },
+   "de": {
+    "tier": "F",
+    "nom": "Jeden Tag HIIT",
+    "paragraphes": [
+     "Harte Intervalle sind großer Stress für den Körper. Jeden Tag gemacht, bekommen Muskeln und Nerven nie die lockeren Tage zum Anpassen.",
+     "Zwei harte Einheiten pro Woche reichen. Jeden Tag ist der schnellste Weg zu Erschöpfung oder Verletzung."
+    ]
+   },
+   "tr": {
+    "tier": "F",
+    "nom": "Her Gün HIIT",
+    "paragraphes": [
+     "Sert intervaller vücudun için büyük bir stres. Her gün yapınca kasların ve sinir sistemin uyum için gereken kolay günleri hiç görmez.",
+     "Haftada iki sert seans fazlasıyla yeterli. Her gün yapmak tükenmenin ya da sakatlanmanın en hızlı yolu."
+    ]
+   }
+  },
+  {
+   "type": "tier",
+   "photo": "images/banque/tapis-lent.jpg",
+   "cadrage": {
+    "y": 0.45
+   },
+   "en": {
+    "tier": "D",
+    "nom": "Slow Treadmill Scrolling",
+    "paragraphes": [
+     "Walking slowly while scrolling barely lifts your heart rate. It's movement, but your heart and lungs are hardly asked to work.",
+     "Better than the sofa. It lands in D because most people stop there and call it cardio."
+    ]
+   },
+   "it": {
+    "tier": "D",
+    "nom": "Tapis Lento e Telefono",
+    "paragraphes": [
+     "Camminare piano scrollando alza appena il battito. È movimento, ma cuore e polmoni lavorano pochissimo.",
+     "Meglio del divano. Finisce in D perché quasi tutti si fermano lì e lo chiamano cardio."
+    ]
+   },
+   "hu": {
+    "tier": "D",
+    "nom": "Lassú Futópad Telefonnal",
+    "paragraphes": [
+     "Lassú séta görgetés közben alig emeli a pulzust. Mozgás, de a szív és a tüdő alig dolgozik.",
+     "Jobb a kanapénál. Azért D, mert a legtöbben itt megállnak, és ezt hívják kardiónak."
+    ]
+   },
+   "sr": {
+    "tier": "D",
+    "nom": "Spora Traka uz Telefon",
+    "paragraphes": [
+     "Spor hod uz skrolovanje jedva podigne puls. To je kretanje, ali srce i pluća gotovo ne rade.",
+     "Bolje od kauča. U D je jer većina tu stane i to zove kardio."
+    ]
+   },
+   "ro": {
+    "tier": "D",
+    "nom": "Bandă Lentă cu Scroll",
+    "paragraphes": [
+     "Mersul lent cu telefonul în mână abia îți ridică pulsul. E mișcare, dar inima și plămânii aproape că nu lucrează.",
+     "Mai bine decât canapeaua. E în D pentru că majoritatea se opresc aici și îi spun cardio."
+    ]
+   },
+   "de": {
+    "tier": "D",
+    "nom": "Langsam Laufband Und Scrollen",
+    "paragraphes": [
+     "Langsam gehen und dabei scrollen hebt den Puls kaum. Es ist Bewegung, aber Herz und Lunge müssen kaum arbeiten.",
+     "Besser als das Sofa. Es landet in D, weil die meisten dort aufhören und es Cardio nennen."
+    ]
+   },
+   "tr": {
+    "tier": "D",
+    "nom": "Bantta Yavaş Scroll",
+    "paragraphes": [
+     "Scroll yaparken yavaş yürümek nabzını zar zor yükseltir. Hareket ama kalbinden ve ciğerlerinden neredeyse hiç iş istenmez.",
+     "Kanepeden iyidir. D'de çünkü çoğu insan orada durup buna kardiyo der."
+    ]
+   }
+  },
+  {
+   "type": "tier",
+   "photo": "images/banque/pas.jpg",
+   "cadrage": {
+    "y": 0.45
+   },
+   "en": {
+    "tier": "D",
+    "nom": "Counting Steps Only",
+    "paragraphes": [
+     "Steps are a great daily base, but most of them happen at a pace that never leaves you out of breath.",
+     "Keep the steps. They just need a few sessions a week where your heart rate actually goes up."
+    ]
+   },
+   "it": {
+    "tier": "D",
+    "nom": "Contare Solo i Passi",
+    "paragraphes": [
+     "I passi sono un'ottima base quotidiana, ma quasi tutti avvengono a un ritmo che non ti fa mai mancare il fiato.",
+     "Tieni i passi. Servono solo alcune sedute a settimana in cui il battito sale davvero."
+    ]
+   },
+   "hu": {
+    "tier": "D",
+    "nom": "Csak Lépésszámlálás",
+    "paragraphes": [
+     "A lépések remek napi alapot adnak, de a legtöbbjük olyan tempóban történik, ami sosem fullaszt ki.",
+     "Maradjanak a lépések. Csak kell mellé néhány heti edzés, ahol tényleg megugrik a pulzus."
+    ]
+   },
+   "sr": {
+    "tier": "D",
+    "nom": "Samo Brojanje Koraka",
+    "paragraphes": [
+     "Koraci su odlična dnevna osnova, ali većina njih je tempom koji te nikad ne zaduva.",
+     "Zadrži korake. Treba im samo nekoliko treninga nedeljno kad puls stvarno skoči."
+    ]
+   },
+   "ro": {
+    "tier": "D",
+    "nom": "Doar Numărat Pași",
+    "paragraphes": [
+     "Pașii sunt o bază zilnică excelentă, dar majoritatea sunt într-un ritm care nu te lasă niciodată fără suflu.",
+     "Păstrează pașii. Le trebuie doar câteva sesiuni pe săptămână în care pulsul chiar urcă."
+    ]
+   },
+   "de": {
+    "tier": "D",
+    "nom": "Nur Schritte Zählen",
+    "paragraphes": [
+     "Schritte sind eine tolle tägliche Basis, aber die meisten passieren in einem Tempo, das dich nie außer Atem bringt.",
+     "Behalte die Schritte. Sie brauchen nur ein paar Einheiten pro Woche, in denen dein Puls wirklich steigt."
+    ]
+   },
+   "tr": {
+    "tier": "D",
+    "nom": "Sadece Adım Saymak",
+    "paragraphes": [
+     "Adımlar harika bir günlük temel ama çoğu seni hiç nefes nefese bırakmayan bir tempoda atılır.",
+     "Adımları koru. Sadece nabzının gerçekten yükseldiği haftada birkaç seansa ihtiyaçları var."
+    ]
+   }
+  },
+  {
+   "type": "tier",
+   "photo": "images/banque/sprints.jpg",
+   "cadrage": {
+    "y": 0.12
+   },
+   "en": {
+    "tier": "C",
+    "nom": "Sprints Only",
+    "paragraphes": [
+     "Short all-out sprints build speed and power, and the whole session is over before you know it.",
+     "Great as a small part of your week. On their own, they skip the easy aerobic work your heart needs."
+    ]
+   },
+   "it": {
+    "tier": "C",
+    "nom": "Solo Sprint",
+    "paragraphes": [
+     "Gli sprint brevi a tutta costruiscono velocità e potenza, e la seduta finisce in un attimo.",
+     "Ottimi come piccola parte della settimana. Da soli saltano il lavoro aerobico facile di cui il cuore ha bisogno."
+    ]
+   },
+   "hu": {
+    "tier": "C",
+    "nom": "Csak Sprintek",
+    "paragraphes": [
+     "A rövid, maximális sprintek gyorsaságot és erőt építenek, és az edzés egy szempillantás alatt véget ér.",
+     "Remek a hét kis részeként. Egymagukban kihagyják a könnyű aerob munkát, amire a szívnek szüksége van."
+    ]
+   },
+   "sr": {
+    "tier": "C",
+    "nom": "Samo Sprintevi",
+    "paragraphes": [
+     "Kratki sprintevi punom snagom grade brzinu i snagu, a trening se završi za tren.",
+     "Odlični kao mali deo nedelje. Sami preskaču lagan aerobni rad koji je srcu potreban."
+    ]
+   },
+   "ro": {
+    "tier": "C",
+    "nom": "Doar Sprinturi",
+    "paragraphes": [
+     "Sprinturile scurte la maxim construiesc viteză și forță, iar sesiunea se termină înainte să-ți dai seama.",
+     "Grozave ca mică parte din săptămână. Singure, sar peste munca aerobă ușoară de care inima are nevoie."
+    ]
+   },
+   "de": {
+    "tier": "C",
+    "nom": "Nur Sprints",
+    "paragraphes": [
+     "Kurze Vollgas-Sprints bauen Tempo und Kraft auf, und die Einheit ist vorbei, bevor du es merkst.",
+     "Super als kleiner Teil deiner Woche. Allein fehlt die lockere Ausdauerarbeit, die dein Herz braucht."
+    ]
+   },
+   "tr": {
+    "tier": "C",
+    "nom": "Sadece Sprint",
+    "paragraphes": [
+     "Kısa, son gaz sprintler hız ve güç kazandırır ve tüm seans sen fark etmeden biter.",
+     "Haftanın küçük bir parçası olarak harika. Tek başına, kalbinin ihtiyaç duyduğu kolay aerobik işi atlar."
+    ]
+   }
+  },
+  {
+   "type": "tier",
+   "photo": "images/banque/escaliers.jpg",
+   "cadrage": {
+    "y": 0.1
+   },
+   "en": {
+    "tier": "C",
+    "nom": "Stair Climbing",
+    "paragraphes": [
+     "Climbing stairs drives your heart rate up fast and works your legs hard with every single step.",
+     "It's brutal for a few minutes, but most people can't keep it up long enough to build a real aerobic base."
+    ]
+   },
+   "it": {
+    "tier": "C",
+    "nom": "Fare le Scale",
+    "paragraphes": [
+     "Salire le scale fa salire il battito in fretta e fa lavorare le gambe a ogni gradino.",
+     "Massacrante per qualche minuto, ma quasi nessuno regge abbastanza da costruire una vera base aerobica."
+    ]
+   },
+   "hu": {
+    "tier": "C",
+    "nom": "Lépcsőzés",
+    "paragraphes": [
+     "A lépcsőzés gyorsan felviszi a pulzust, és minden lépcsőfokon keményen dolgoztatja a lábad.",
+     "Pár percig brutális, de a legtöbben nem bírják elég sokáig egy igazi aerob alaphoz."
+    ]
+   },
+   "sr": {
+    "tier": "C",
+    "nom": "Penjanje Uz Stepenice",
+    "paragraphes": [
+     "Stepenice brzo podignu puls i teško rade noge na svakom stepeniku.",
+     "Brutalno na par minuta, ali većina ne može dovoljno dugo da izgradi pravu aerobnu bazu."
+    ]
+   },
+   "ro": {
+    "tier": "C",
+    "nom": "Urcat Scări",
+    "paragraphes": [
+     "Scările îți urcă pulsul rapid și îți lucrează din greu picioarele la fiecare treaptă.",
+     "E brutal câteva minute, dar puțini pot ține destul cât să-și facă o bază aerobă reală."
+    ]
+   },
+   "de": {
+    "tier": "C",
+    "nom": "Treppensteigen",
+    "paragraphes": [
+     "Treppensteigen treibt den Puls schnell hoch und fordert deine Beine bei jedem einzelnen Schritt.",
+     "Ein paar Minuten lang brutal, aber die meisten halten es nicht lange genug für eine echte Ausdauerbasis durch."
+    ]
+   },
+   "tr": {
+    "tier": "C",
+    "nom": "Merdiven Çıkmak",
+    "paragraphes": [
+     "Merdiven çıkmak nabzını hızla yükseltir ve her adımda bacaklarını sert çalıştırır.",
+     "Birkaç dakika için acımasız ama çoğu insan gerçek bir aerobik temel kuracak kadar uzun sürdüremez."
+    ]
+   }
+  },
+  {
+   "type": "tier",
+   "photo": "images/banque/velo.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "tier": "B",
+    "nom": "Cycling",
+    "paragraphes": [
+     "Long rides train your heart and lungs with almost no impact on your joints, so you can go for hours.",
+     "It misses A tier because it barely loads your bones, and they need some impact to stay strong."
+    ]
+   },
+   "it": {
+    "tier": "B",
+    "nom": "Bici",
+    "paragraphes": [
+     "Le uscite lunghe allenano cuore e polmoni senza quasi impatto sulle articolazioni, così puoi andare per ore.",
+     "Manca la A perché carica poco le ossa, e le ossa hanno bisogno di un po' di impatto."
+    ]
+   },
+   "hu": {
+    "tier": "B",
+    "nom": "Kerékpározás",
+    "paragraphes": [
+     "A hosszú tekerés edzi a szívet és a tüdőt, szinte semmi terhelés nélkül az ízületeken, így órákig bírod.",
+     "Azért nem A, mert alig terheli a csontokat, pedig nekik kell némi ütés, hogy erősek maradjanak."
+    ]
+   },
+   "sr": {
+    "tier": "B",
+    "nom": "Vožnja Bicikla",
+    "paragraphes": [
+     "Duge vožnje treniraju srce i pluća gotovo bez udara na zglobove, pa možeš satima.",
+     "Nije A jer jedva opterećuje kosti, a njima treba malo udara da ostanu jake."
+    ]
+   },
+   "ro": {
+    "tier": "B",
+    "nom": "Ciclism",
+    "paragraphes": [
+     "Turele lungi îți antrenează inima și plămânii aproape fără impact pe articulații, așa că poți merge ore întregi.",
+     "Ratează nivelul A pentru că abia îți solicită oasele, iar ele au nevoie de impact ca să rămână puternice."
+    ]
+   },
+   "de": {
+    "tier": "B",
+    "nom": "Radfahren",
+    "paragraphes": [
+     "Lange Touren trainieren Herz und Lunge fast ohne Belastung der Gelenke, du kannst stundenlang fahren.",
+     "Kein A, weil es die Knochen kaum belastet, und die brauchen etwas Stoß, um stark zu bleiben."
+    ]
+   },
+   "tr": {
+    "tier": "B",
+    "nom": "Bisiklet",
+    "paragraphes": [
+     "Uzun sürüşler kalbini ve ciğerlerini eklemlerine neredeyse hiç darbe vermeden çalıştırır, saatlerce gidebilirsin.",
+     "A tier'ı kaçırıyor: kemiklerine neredeyse hiç yük bindirmez, oysa güçlü kalmak için biraz darbe isterler."
+    ]
+   }
+  },
+  {
+   "type": "tier",
+   "photo": "images/banque/nage.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "tier": "B",
+    "nom": "Swimming",
+    "paragraphes": [
+     "Swimming works your whole body and your breathing at once, with zero impact on your joints.",
+     "Like cycling, it gives your bones almost no load, and technique limits how long most people can swim."
+    ]
+   },
+   "it": {
+    "tier": "B",
+    "nom": "Nuoto",
+    "paragraphes": [
+     "Il nuoto fa lavorare tutto il corpo e il respiro insieme, con zero impatto sulle articolazioni.",
+     "Come la bici, carica poco le ossa, e la tecnica limita quanto a lungo si riesce a nuotare."
+    ]
+   },
+   "hu": {
+    "tier": "B",
+    "nom": "Úszás",
+    "paragraphes": [
+     "Az úszás egyszerre dolgoztatja az egész tested és a légzésed, nulla ízületi terheléssel.",
+     "A kerékpárhoz hasonlóan alig terheli a csontokat, és a technika korlátozza, meddig bírod."
+    ]
+   },
+   "sr": {
+    "tier": "B",
+    "nom": "Plivanje",
+    "paragraphes": [
+     "Plivanje radi celo telo i disanje odjednom, bez ikakvog udara na zglobove.",
+     "Kao bicikl, jedva opterećuje kosti, a tehnika ograničava koliko dugo većina može da pliva."
+    ]
+   },
+   "ro": {
+    "tier": "B",
+    "nom": "Înot",
+    "paragraphes": [
+     "Înotul îți lucrează tot corpul și respirația deodată, fără niciun impact pe articulații.",
+     "Ca ciclismul, aproape nu încarcă oasele, iar tehnica limitează cât pot înota majoritatea."
+    ]
+   },
+   "de": {
+    "tier": "B",
+    "nom": "Schwimmen",
+    "paragraphes": [
+     "Schwimmen trainiert den ganzen Körper und die Atmung gleichzeitig, ganz ohne Stoß für die Gelenke.",
+     "Wie Radfahren belastet es die Knochen kaum, und die Technik begrenzt, wie lange die meisten schwimmen können."
+    ]
+   },
+   "tr": {
+    "tier": "B",
+    "nom": "Yüzme",
+    "paragraphes": [
+     "Yüzme tüm vücudunu ve nefesini aynı anda çalıştırır, eklemlerine sıfır darbeyle.",
+     "Bisiklet gibi kemiklerine neredeyse hiç yük vermez ve teknik, çoğu insanın ne kadar yüzebileceğini sınırlar."
+    ]
+   }
+  },
+  {
+   "type": "tier",
+   "photo": "images/banque/rando.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "tier": "A",
+    "nom": "Hiking Uphill",
+    "paragraphes": [
+     "Hours outside at a steady effort, with your legs carrying your weight up every climb. Your heart works without you noticing.",
+     "It only misses S tier because most people can't get to a hill more than once a week."
+    ]
+   },
+   "it": {
+    "tier": "A",
+    "nom": "Escursioni in Salita",
+    "paragraphes": [
+     "Ore all'aperto a sforzo costante, con le gambe che portano il tuo peso a ogni salita. Il cuore lavora senza che te ne accorga.",
+     "Manca la S solo perché quasi nessuno arriva a una collina più di una volta a settimana."
+    ]
+   },
+   "hu": {
+    "tier": "A",
+    "nom": "Hegymenet Túrázva",
+    "paragraphes": [
+     "Órák a szabadban egyenletes erőfeszítéssel, a lábad minden emelkedőn viszi a súlyod. A szíved észrevétlenül dolgozik.",
+     "Csak azért nem S, mert a legtöbben hetente legfeljebb egyszer jutnak el egy dombra."
+    ]
+   },
+   "sr": {
+    "tier": "A",
+    "nom": "Planinarenje Uzbrdo",
+    "paragraphes": [
+     "Sati napolju uz ravnomeran napor, a noge nose tvoju težinu na svakom usponu. Srce radi a da ne primetiš.",
+     "Nije S samo zato što većina ne stigne do brda više od jednom nedeljno."
+    ]
+   },
+   "ro": {
+    "tier": "A",
+    "nom": "Drumeții la Deal",
+    "paragraphes": [
+     "Ore afară într-un efort constant, cu picioarele care îți duc greutatea la fiecare urcare. Inima lucrează fără să observi.",
+     "Ratează nivelul S doar pentru că majoritatea nu ajung la un deal mai des de o dată pe săptămână."
+    ]
+   },
+   "de": {
+    "tier": "A",
+    "nom": "Bergauf Wandern",
+    "paragraphes": [
+     "Stunden draußen in gleichmäßiger Anstrengung, deine Beine tragen dein Gewicht jeden Anstieg hoch. Dein Herz arbeitet, ohne dass du es merkst.",
+     "Nur kein S, weil die meisten höchstens einmal pro Woche an einen Berg kommen."
+    ]
+   },
+   "tr": {
+    "tier": "A",
+    "nom": "Yokuş Yukarı Yürüyüş",
+    "paragraphes": [
+     "Dışarıda saatlerce dengeli bir eforla, bacakların her tırmanışta ağırlığını taşırken. Kalbin sen fark etmeden çalışır.",
+     "S tier'ı sadece çoğu insan bir tepeye haftada birden fazla gidemediği için kaçırıyor."
+    ]
+   }
+  },
+  {
+   "type": "calyra",
+   "photo": "images/banque/cy-003.jpg",
+   "format": "carre",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "tier": "S",
+    "nom": "Protein After Cardio",
+    "paragraphes": [
+     "After a hard session, your muscles need protein to repair. A bowl like this gives you more than 30 g.",
+     "Snapping my plate with the Calyra app shows the protein right away, so I stop guessing."
+    ]
+   },
+   "it": {
+    "tier": "S",
+    "nom": "Proteine Dopo il Cardio",
+    "paragraphes": [
+     "Dopo una seduta dura, i muscoli hanno bisogno di proteine per ripararsi. Una ciotola così ne dà più di 30 g.",
+     "Fotografare il piatto con l'app Calyra mi mostra subito le proteine, così smetto di andare a occhio."
+    ]
+   },
+   "hu": {
+    "tier": "S",
+    "nom": "Fehérje Kardió Után",
+    "paragraphes": [
+     "Egy kemény edzés után az izmaidnak fehérje kell a helyreállításhoz. Egy ilyen tál több mint 30 g-ot ad.",
+     "Ha lefotózom a tányért a Calyra alkalmazással, rögtön látom a fehérjét, és nem kell találgatnom."
+    ]
+   },
+   "sr": {
+    "tier": "S",
+    "nom": "Proteini Posle Kardija",
+    "paragraphes": [
+     "Posle teškog treninga mišićima trebaju proteini za oporavak. Ovakva činija daje više od 30 g.",
+     "Kad slikam tanjir aplikacijom Calyra, odmah vidim proteine i prestajem da nagađam."
+    ]
+   },
+   "ro": {
+    "tier": "S",
+    "nom": "Proteine După Cardio",
+    "paragraphes": [
+     "După o sesiune grea, mușchii au nevoie de proteine ca să se refacă. Un bol ca acesta îți dă peste 30 g.",
+     "Când îmi fotografiez farfuria cu aplicația Calyra, văd proteinele imediat și nu mai ghicesc."
+    ]
+   },
+   "de": {
+    "tier": "S",
+    "nom": "Eiweiß Nach Dem Cardio",
+    "paragraphes": [
+     "Nach einer harten Einheit brauchen deine Muskeln Eiweiß zur Reparatur. So eine Bowl liefert mehr als 30 g.",
+     "Wenn ich meinen Teller mit der Calyra-App fotografiere, sehe ich das Eiweiß sofort und muss nicht raten."
+    ]
+   },
+   "tr": {
+    "tier": "S",
+    "nom": "Kardiyodan Sonra Protein",
+    "paragraphes": [
+     "Sert bir seanstan sonra kasların onarım için proteine ihtiyaç duyar. Böyle bir kase 30 g'dan fazla verir.",
+     "Tabağımı Calyra uygulamasıyla fotoğraflamak proteini hemen gösteriyor, böylece tahmin etmeyi bırakıyorum."
+    ]
+   }
+  },
+  {
+   "type": "tier",
+   "photo": "images/banque/piste-8020.jpg",
+   "cadrage": {
+    "y": 0.6
+   },
+   "en": {
+    "tier": "S",
+    "nom": "Mostly Easy, Some Hard",
+    "paragraphes": [
+     "The best endurance athletes keep most of their training easy and save a small part for hard efforts.",
+     "That mix beats any single type of cardio: it builds a big aerobic base without wearing you out."
+    ]
+   },
+   "it": {
+    "tier": "S",
+    "nom": "Quasi Tutto Facile, Poco Duro",
+    "paragraphes": [
+     "I migliori atleti di resistenza fanno quasi tutto l'allenamento facile e tengono una piccola parte per gli sforzi duri.",
+     "Questo mix batte ogni singolo tipo di cardio: costruisce una grande base aerobica senza sfinirti."
+    ]
+   },
+   "hu": {
+    "tier": "S",
+    "nom": "Főleg Könnyű, Kicsit Kemény",
+    "paragraphes": [
+     "A legjobb állóképességi sportolók az edzés nagy részét könnyen végzik, és csak kis részét hagyják kemény munkára.",
+     "Ez a keverék minden egyes kardiófajtát legyőz: nagy aerob alapot épít, kimerítés nélkül."
+    ]
+   },
+   "sr": {
+    "tier": "S",
+    "nom": "Uglavnom Lako, Malo Teško",
+    "paragraphes": [
+     "Najbolji sportisti izdržljivosti veći deo treninga rade lako, a mali deo čuvaju za teške napore.",
+     "Ta mešavina pobeđuje svaku pojedinačnu vrstu kardija: gradi veliku aerobnu bazu bez iscrpljivanja."
+    ]
+   },
+   "ro": {
+    "tier": "S",
+    "nom": "Mai Mult Ușor, Puțin Greu",
+    "paragraphes": [
+     "Cei mai buni sportivi de anduranță țin majoritatea antrenamentelor ușoare și păstrează o mică parte pentru efort greu.",
+     "Combinația bate orice tip de cardio luat singur: construiește o bază aerobă mare fără să te epuizeze."
+    ]
+   },
+   "de": {
+    "tier": "S",
+    "nom": "Viel Locker, Etwas Hart",
+    "paragraphes": [
+     "Die besten Ausdauersportler halten den Großteil ihres Trainings locker und sparen einen kleinen Teil für harte Einheiten.",
+     "Dieser Mix schlägt jede einzelne Cardio-Art: Er baut eine große Ausdauerbasis auf, ohne dich zu zermürben."
+    ]
+   },
+   "tr": {
+    "tier": "S",
+    "nom": "Çoğu Kolay, Biraz Sert",
+    "paragraphes": [
+     "En iyi dayanıklılık sporcuları antrenmanlarının çoğunu kolay tutar ve küçük bir kısmını sert eforlara ayırır.",
+     "Bu karışım tek bir kardiyo türünü yener: seni yıpratmadan büyük bir aerobik temel kurar."
+    ]
+   }
+  }
+ ]
+}

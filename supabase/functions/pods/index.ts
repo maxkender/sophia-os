@@ -1295,7 +1295,9 @@ async function deposerOriginal(request: Request, supabase: Supabase, body: Recor
         url: urls.get(s.media_id) ?? null,
         texte_overlay: String(s.texte_overlay).trim(),
         texte_sophia: sophia || null,
-        position_sophia: Boolean(sophia),
+        // Label hors Sophia : la slide de l'appli marquée par le podz (l'OS y écrit sa pub).
+        slide_app: s.slide_app === true,
+        position_sophia: Boolean(sophia) || s.slide_app === true,
         reference_url: String(s.reference_url),
       };
     });
@@ -1743,10 +1745,14 @@ async function validerOriginal(supabase: Supabase, l: any, userId: string | null
     // base SANS appli, d'où l'OS traduit et place Sophia pour les autres langues.
     // Label hors Sophia : pas de slide Sophia, les deux sont la base ; l'OS en
     // tire le deck de l'application de chaque compte, langue source comprise.
-    const base = deck.map((s) => ({ position: s.position, texte_overlay: s.texte_overlay, position_sophia: false }));
+    // Label hors Sophia : la slide d'appli marquée par le podz (`slide_app`)
+    // porte le drapeau de pub dans la base, la position imposée où l'OS écrit
+    // la pub de l'application de chaque compte (deck_application.ts).
+    const slotApp = (s: SlideOriginale) => !sophia && s.slide_app === true;
+    const base = deck.map((s) => ({ position: s.position, texte_overlay: s.texte_overlay, position_sophia: slotApp(s) }));
     const avecSophia = deck.map((s) => {
-      const sophia = String(s.texte_sophia ?? "").trim();
-      return { position: s.position, texte_overlay: sophia || s.texte_overlay, position_sophia: Boolean(sophia) };
+      const texteSophia = String(s.texte_sophia ?? "").trim();
+      return { position: s.position, texte_overlay: texteSophia || s.texte_overlay, position_sophia: Boolean(texteSophia) || slotApp(s) };
     });
     const { error: clErr } = await supabase.from("contenu_langues").insert({
       contenu_id: contenu.id,
@@ -2370,7 +2376,7 @@ async function urlEnvoi(request: Request, supabase: Supabase, body: Record<strin
   const pod = await podDuJeton(request, supabase, String(body.pod ?? ""));
   if (!pod) return json({ ok: false, error: "unauthorized" }, 401);
   const relatif = String(body.chemin ?? "");
-  if (!CHEMIN_POD.test(relatif)) return json({ ok: false, error: "chemin : personas/<compte>.jpg|png, reactions/<source>/<compte>.mp4, sources/<source>/reaction.mp4 ou sources/<source>/<compte>.jpg|png" }, 400);
+  if (!CHEMIN_POD.test(relatif)) return json({ ok: false, error: "chemin : personas/<compte>.jpg|png, reactions/<source>/<compte>.mp4, sources/<source>/reaction.mp4, sources/<source>/<compte>.jpg|png ou references/<post>/<n>.jpg" }, 400);
   const chemin = `pods/${pod.slug}/${relatif}`;
   const { data, error } = await supabase.storage.from(BUCKET).createSignedUploadUrl(chemin, { upsert: true });
   if (error || !data) throw new Error(`url d'envoi : ${messageErreur(error)}`);

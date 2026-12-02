@@ -35,10 +35,7 @@
   "titre": "Grope in the Dark",
   "url": "https://www.tiktok.com/music/grope-in-the-dark-7652952126876321793"
  },
- "notes": "Full test (boîte vide, aucun post neuf chez lui à la veille du 23/11). Famille « 5 HABITS EVERY MAN SHOULD HAVE » de @built.not.born61 (49.3 k vues, 2026-11-15), même gabarit. Slide Atala (conseil 3) : un homme qui court détouré (banque male_run : dfb645a3, aucune marque lisible) et le logo d'Atala. placement_atala : voix NEUTRE (hook de 8 mots), argument « débute : plan à son niveau, augmente petit à petit ». Images : Seedream détourées par BiRefNet, en noir et blanc.",
- "banque": {
-  "images/detoures/coureur-pluie.png": "dfb645a3-052b-4998-8a88-b67092f1b321"
- },
+ "notes": "Full test (boîte vide, aucun post neuf chez lui à la veille du 23/11). Famille « 5 HABITS EVERY MAN SHOULD HAVE » de @built.not.born61 (49.3 k vues, 2026-11-15), même gabarit. Refait avec Calyra le 01/12 (0899, ordre d'Adrien relayé par le chef des podz) : le conseil « courir » d'Atala devient un conseil nutrition Calyra (V1, objet assiette, logo de Calyra), le reste ne change pas ; déposé sous bn-005-c.",
  "slides": [
   {
    "type": "couverture",
@@ -168,49 +165,49 @@
   },
   {
    "type": "conseil",
-   "atala": true,
-   "image": "images/detoures/coureur-pluie.png",
+   "calyra": true,
+   "image": "images/detoures/assiette.png",
    "mode": "objet",
-   "taille": 560,
+   "taille": 460,
    "en": {
-    "titre": "3. Run 3 times a week",
-    "texte": "Most men start too hard and stop. Running coach apps like Atala start at your level and build up slowly."
+    "titre": "3. Know your protein",
+    "texte": "Most guys eat less protein than they think. A photo of your plate on the Calyra app shows the protein in each meal."
    },
    "de": {
-    "titre": "3. Lauf 3-mal pro Woche",
-    "texte": "Die meisten starten zu hart und hören auf. Lauf-Apps mit Coach wie Atala starten auf deinem Level und steigern langsam."
+    "titre": "3. Kenn dein Eiweiß",
+    "texte": "Die meisten Männer essen weniger Eiweiß, als sie denken. Ein Foto deines Tellers in der Calyra-App zeigt das Eiweiß jeder Mahlzeit."
    },
    "es-419": {
-    "titre": "3. Corre 3 veces por semana",
-    "texte": "Casi todos empiezan muy fuerte y lo dejan. Las apps de running con entrenador como Atala empiezan a tu nivel y suben poco a poco."
+    "titre": "3. Conoce tu proteína",
+    "texte": "Casi todos comemos menos proteína de la que creemos. Una foto de tu plato en la app Calyra muestra la proteína de cada comida."
    },
    "it": {
-    "titre": "3. Corri 3 volte a settimana",
-    "texte": "Quasi tutti partono troppo forte e mollano. Le app con coach per la corsa come Atala partono dal tuo livello e salgono piano."
+    "titre": "3. Conosci le tue proteine",
+    "texte": "Quasi tutti mangiano meno proteine di quanto pensano. Una foto del piatto con l'app Calyra mostra le proteine di ogni pasto."
    },
    "pl": {
-    "titre": "3. Biegaj 3 razy w tygodniu",
-    "texte": "Większość zaczyna za mocno i odpuszcza. Aplikacje z trenerem biegania, takie jak Atala, zaczynają od twojego poziomu i rosną powoli."
+    "titre": "3. Znaj swoje białko",
+    "texte": "Większość facetów je mniej białka, niż myśli. Zdjęcie talerza w aplikacji Calyra pokazuje białko w każdym posiłku."
    },
    "tr": {
-    "titre": "3. Haftada 3 kez koş",
-    "texte": "Çoğu kişi çok sert başlayıp bırakır. Atala gibi koşu koçu uygulamaları senin seviyenden başlar ve yavaş yavaş artırır."
+    "titre": "3. Proteinini bil",
+    "texte": "Çoğu erkek sandığından az protein yer. Tabağının fotoğrafını Calyra uygulamasında çekince her öğünün proteinini görürsün."
    },
    "hu": {
-    "titre": "3. Fuss hetente 3-szor",
-    "texte": "A legtöbben túl erősen kezdenek, aztán abbahagyják. Az olyan futóedzős appok, mint az Atala, a szintedről indulnak és lassan emelnek."
+    "titre": "3. Ismerd a fehérjédet",
+    "texte": "A legtöbb férfi kevesebb fehérjét eszik, mint hiszi. Egy fotó a tányérodról a Calyra alkalmazásban megmutatja minden étkezés fehérjéjét."
    },
    "el": {
-    "titre": "3. Τρέξε 3 φορές τη βδομάδα",
-    "texte": "Οι περισσότεροι ξεκινούν πολύ δυνατά και σταματούν. Οι εφαρμογές προπονητή τρεξίματος όπως το Atala ξεκινούν από το επίπεδό σου και ανεβαίνουν σιγά σιγά."
+    "titre": "3. Μάθε την πρωτεΐνη σου",
+    "texte": "Οι περισσότεροι τρώνε λιγότερη πρωτεΐνη απ' όσο νομίζουν. Μια φωτογραφία του πιάτου στην εφαρμογή Calyra δείχνει την πρωτεΐνη κάθε γεύματος."
    },
    "ro": {
-    "titre": "3. Aleargă de 3 ori pe săptămână",
-    "texte": "Cei mai mulți încep prea tare și se opresc. Aplicațiile cu antrenor de alergare, ca Atala, pornesc de la nivelul tău și cresc încet."
+    "titre": "3. Știi câtă proteină mănânci",
+    "texte": "Majoritatea bărbaților mănâncă mai puțină proteină decât cred. O poză cu farfuria în aplicația Calyra îți arată proteina din fiecare masă."
    },
    "sr": {
-    "titre": "3. Trči 3 puta nedeljno",
-    "texte": "Većina krene prejako pa odustane. Aplikacije sa trenerom za trčanje, kao što je Atala, kreću od tvog nivoa i polako povećavaju."
+    "titre": "3. Znaj svoje proteine",
+    "texte": "Većina muškaraca jede manje proteina nego što misli. Fotografija tanjira u aplikaciji Calyra pokazuje proteine u svakom obroku."
    }
   },
   {

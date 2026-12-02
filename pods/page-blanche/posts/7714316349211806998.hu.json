@@ -1,0 +1,261 @@
+{
+ "post_id": "7714316349211806998",
+ "slides": {
+  "1": {
+   "textes": {
+    "T1": {
+     "en": [
+      "how to become someone who",
+      "takes action"
+     ],
+     "fr": "comment devenir quelqu'un qui passe à l'action",
+     "texte": "hogyan válj olyanná, aki tényleg cselekszik",
+     "alignement": "centre"
+    },
+    "T2": {
+     "en": [
+      "(neuroscience backed)"
+     ],
+     "fr": "(prouvé par les neurosciences)",
+     "texte": "(idegtudományosan igazolt)",
+     "alignement": "centre"
+    }
+   },
+   "images": {
+    "I1": {
+     "remplacer": {
+      "source": "sources/os_0fa8dd1b.jpg",
+      "boite": [
+       0,
+       0,
+       2784,
+       1504
+      ]
+     }
+    }
+   }
+  },
+  "2": {
+   "textes": {
+    "T1a": {
+     "en": [
+      "an idiot in motion goes further than",
+      "a genius at rest"
+     ],
+     "fr": "un con qui marche va plus loin [[qu'un intellectuel assis]]",
+     "texte": "a cselekvő idióta messzebb jut, mint [[a tétlen zseni]]"
+    },
+    "T1b": {
+     "en": [
+      "most people spend weeks looking for the perfect",
+      "plan and never actually start"
+     ],
+     "fr": "on passe des semaines à chercher [[le plan parfait]] et on commence jamais",
+     "texte": "a legtöbben hetekig keresik [[a tökéletes tervet]], és sosem kezdenek bele"
+    },
+    "T2": {
+     "en": [
+      "doing it badly",
+      "teaches you more",
+      "than planning it",
+      "perfectly ever will"
+     ],
+     "fr": "le faire mal t'apprend plus que [[tout planifier à la perfection]]",
+     "texte": "rosszul csinálni többet tanít, mint [[tökéletesen megtervezni]]"
+    },
+    "T3": {
+     "en": [
+      "you figure it out as you try, not before you start,",
+      "you'll never be fully certain, it is a risk, that is",
+      "why it's valuable"
+     ],
+     "fr": "tu piges en essayant, [[pas avant de commencer]]. t'auras jamais de certitude, [[c'est risqué, et c'est pour ça que ça vaut le coup]]",
+     "texte": "csinálás közben jössz rá, [[nem mielőtt elkezded]]. sosem leszel teljesen biztos, [[ez kockázat, és pont ettől értékes]]"
+    }
+   },
+   "images": {
+    "I1": "garder"
+   },
+   "scissions": {
+    "T1": 2
+   }
+  },
+  "3": {
+   "textes": {
+    "T1": {
+     "en": [
+      "stop watching videos about",
+      "how to start"
+     ],
+     "fr": "arrête de mater des tutos [[pour te lancer]]",
+     "texte": "elég a [[„hogyan kezdj bele”]] videókból"
+    },
+    "T2": {
+     "en": [
+      "how to start a business, how to get fit, how to",
+      "finally be productive, you’ve seen them all"
+     ],
+     "fr": "lancer son business, se remettre au sport, enfin s'organiser, [[tu les as toutes vues]]",
+     "texte": "hogyan indíts vállalkozást, hogyan légy fitt, hogyan légy végre produktív, [[mind láttad már]]"
+    },
+    "T3": {
+     "en": [
+      "every video gives your",
+      "brain a hit of",
+      "dopamine like you’ve",
+      "actually done",
+      "something"
+     ],
+     "fr": "chaque vidéo file à ton cerveau [[sa dose de dopamine]] comme si t'avais vraiment fait un truc",
+     "texte": "minden videó [[dopaminlöketet]] ad az agyadnak, mintha tényleg csináltál volna valamit"
+    },
+    "T4": {
+     "en": [
+      "so it feels like progress,",
+      "but nothing in your life",
+      "changes. close the",
+      "video and do the thing"
+     ],
+     "fr": "t'as l'impression d'avancer, mais [[rien ne change dans ta vie]]. ferme la vidéo et [[fais le truc]]",
+     "texte": "olyan, mintha haladnál, de [[semmi nem változik az életedben]]. zárd be a videót, és [[csináld meg]]"
+    }
+   },
+   "images": {
+    "I1": "garder"
+   }
+  },
+  "4": {
+   "textes": {
+    "T1": {
+     "en": [
+      "stop doomscrolling everyday"
+     ],
+     "fr": "stop au doomscroll [[quotidien]]",
+     "texte": "hagyd abba a [[napi]] doomscrollt"
+    },
+    "T2": {
+     "en": [
+      "you lose hours a day",
+      "watching other people do",
+      "things, instead of doing",
+      "them yourself"
+     ],
+     "fr": "tu passes des heures à regarder les autres [[faire des trucs]], au lieu de les faire toi-même",
+     "texte": "naponta órákat nézed, ahogy mások [[csinálják a dolgokat]], ahelyett hogy te csinálnád"
+    },
+    "T3": {
+     "en": [
+      "add friction to your bad",
+      "habits to help you"
+     ],
+     "fr": "complique-toi [[tes mauvaises habitudes]]",
+     "texte": "nehezítsd meg [[a rossz szokásaidat]]"
+    },
+    "T4": {
+     "en": [
+      "i used to doomscroll but",
+      "now use this thing that",
+      "blocks my apps until i read",
+      "for 20 minutes"
+     ],
+     "fr": "à la place du scroll : un livre, des podcasts en marchant et [[l'appli Sophia]] quand je prends mon tel",
+     "texte": "a görgetés helyett: egy könyv, podcast séta közben, és [[a Sophia app]], ha mégis előkerül a telóm"
+    }
+   },
+   "images": {
+    "I2": "sophia_appstore"
+   },
+   "zones": [
+    {
+     "elements": [
+      "I1",
+      "T5",
+      "T6"
+     ],
+     "action": "sophia_capture"
+    }
+   ]
+  },
+  "5": {
+   "textes": {
+    "T1": {
+     "en": [
+      "make the first step ridiculously small"
+     ],
+     "fr": "commence [[ridiculement petit]]",
+     "texte": "kezdd [[nevetségesen kicsiben]]"
+    },
+    "T2": {
+     "en": [
+      "don’t think “go to the gym”, just put your shoes on.",
+      "don’t “write the essay”, just open the doc"
+     ],
+     "fr": "oublie [[la salle, enfile juste tes baskets]]. oublie la dissert, [[ouvre juste le doc]]",
+     "texte": "ne [[„edzés”, csak vedd fel a cipőd]]. ne „esszéírás”, csak [[nyisd meg a doksit]]"
+    },
+    "T3": {
+     "en": [
+      "starting is the hardest",
+      "part, once you’ve",
+      "started your brain",
+      "wants to finish"
+     ],
+     "fr": "le plus dur c'est de commencer, après ça ton cerveau [[veut aller au bout]]",
+     "texte": "a kezdés a legnehezebb, ha egyszer belekezdtél, az agyad [[be akarja fejezni]]"
+    },
+    "T4": {
+     "en": [
+      "and most of the time",
+      "you end up doing way",
+      "more than you planned"
+     ],
+     "fr": "et la plupart du temps tu finis par en faire [[bien plus que prévu]]",
+     "texte": "és legtöbbször [[sokkal többet csinálsz, mint tervezted]]"
+    }
+   },
+   "images": {
+    "I1": "garder"
+   }
+  },
+  "6": {
+   "textes": {
+    "T1": {
+     "en": [
+      "use the 5 second rule"
+     ],
+     "fr": "applique la [[règle des 5 secondes]]",
+     "texte": "használd az [[5 másodperces szabályt]]"
+    },
+    "T2": {
+     "en": [
+      "the moment you think about doing something,",
+      "count 5, 4, 3, 2, 1 and move"
+     ],
+     "fr": "dès que tu penses à faire un truc, compte [[5-4-3-2-1]] et bouge-toi",
+     "texte": "ha eszedbe jut, hogy megcsinálnál valamit, számolj [[5-4-3-2-1]], és indulj"
+    },
+    "T3": {
+     "en": [
+      "if you wait any",
+      "longer, your brain",
+      "starts finding",
+      "reasons not to do it"
+     ],
+     "fr": "si t'attends plus, ton cerveau commence à [[trouver des excuses]]",
+     "texte": "ha tovább vársz, az agyad elkezd [[kifogásokat keresni]]"
+    },
+    "T4": {
+     "en": [
+      "you don’t need to feel ready, you just need to move",
+      "before you talk yourself out of it"
+     ],
+     "fr": "pas besoin de te sentir à 100 %, juste de bouger [[avant que ta tête te fasse changer d'avis]]",
+     "texte": "nem kell késznek érezned magad, csak mozdulj meg, [[mielőtt lebeszéled magad]]"
+    }
+   },
+   "images": {
+    "I1": "garder"
+   }
+  }
+ }
+}

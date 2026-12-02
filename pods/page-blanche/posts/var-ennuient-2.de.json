@@ -99,7 +99,7 @@
       "of things to talk about"
      ],
      "fr": "si tu consommes que des vidéos courtes, [[t'as vite plus rien à raconter]]",
-     "texte": "einen Krieg, einen Maler, einen Planeten. etwas, das sie [[beim Abendessen erzählen]]"
+     "texte": "einen Krieg, einen Maler, einen Planeten. Stoff [[fürs Abendessen]]"
     },
     "T3": {
      "en": [
@@ -169,9 +169,9 @@
       "source": "sources/os_1273c216.jpg",
       "boite": [
        0,
-       900,
+       180,
        1504,
-       1300
+       1110
       ]
      }
     }
@@ -246,7 +246,7 @@
       "actually play"
      ],
      "fr": "tout le monde écoute quand quelqu'un [[sait vraiment jouer]]",
-     "texte": "oder Postkarten, oder alte Landkarten. etwas, das man [[aufstöbern]] muss"
+     "texte": "oder Postkarten, alte Landkarten. etwas zum [[Aufstöbern]]"
     },
     "T3": {
      "en": [

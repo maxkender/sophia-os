@@ -9337,6 +9337,112 @@
     "url_tiktok": "https://www.tiktok.com/music/x-7704627474592827398"
    },
    "statut": "nouveau"
+  },
+  {
+   "post_id": "original-114",
+   "url": "",
+   "publie_le": null,
+   "vues": null,
+   "slides": 6,
+   "legende": "#espritcritique #penser #biais",
+   "musique": {
+    "titre": "Love is in the Air, Pt. 2",
+    "auteur": "Rock Burwell",
+    "original": false,
+    "id": "7636876081187588097",
+    "url_tiktok": "https://www.tiktok.com/music/x-7636876081187588097"
+   },
+   "statut": "original",
+   "composition": {
+    "1": "7691007701127564576_1",
+    "2": "7699939278847085857_4",
+    "3": "7702412215902571809_5",
+    "4": "7699523873712164128_4",
+    "5": "7698667830635400470_5",
+    "6": "7697728269335924001_3"
+   },
+   "notes": "full test BLEO, cta B",
+   "type_bleo": "full_test"
+  },
+  {
+   "post_id": "original-115",
+   "url": "",
+   "publie_le": null,
+   "vues": null,
+   "slides": 6,
+   "legende": "#intelligence #traits #cerveau",
+   "musique": {
+    "titre": "À L'aube",
+    "auteur": "Galatée",
+    "original": false,
+    "id": "6732334452346718209",
+    "url_tiktok": "https://www.tiktok.com/music/x-6732334452346718209"
+   },
+   "statut": "original",
+   "composition": {
+    "1": "7711075226846563606_1",
+    "2": "7711075226846563606_2",
+    "3": "7711075226846563606_3",
+    "4": "7711075226846563606_5",
+    "5": "7711075226846563606_4",
+    "6": "7711075226846563606_6"
+   },
+   "notes": "full test BLEO, cta A",
+   "type_bleo": "full_test"
+  },
+  {
+   "post_id": "var-ennuient-2",
+   "url": "",
+   "publie_le": null,
+   "vues": null,
+   "slides": 6,
+   "legende": "#ennui #hobbies #curiosite",
+   "musique": {
+    "titre": "original sound - Sean | Bangkok Photographer",
+    "auteur": "Sean | Bangkok Photographer",
+    "original": true,
+    "id": "7670141900171217672",
+    "url_tiktok": "https://www.tiktok.com/music/x-7670141900171217672"
+   },
+   "statut": "original",
+   "composition": {
+    "1": "7702412215902571809_1",
+    "2": "7702412215902571809_2",
+    "3": "7702412215902571809_4",
+    "4": "7702412215902571809_5",
+    "5": "7708456205689113889_3",
+    "6": "7702412215902571809_6"
+   },
+   "notes": "declinaison G2 de var-ennuient-1, cta A",
+   "type_bleo": "declinaison",
+   "parent_contenu_id": "cd2672a1-0d90-43b4-a5b8-0e11457304de"
+  },
+  {
+   "post_id": "var-fatigue-4",
+   "url": "",
+   "publie_le": null,
+   "vues": null,
+   "slides": 6,
+   "legende": "#fatigue #energie #habitudes",
+   "musique": {
+    "titre": "hold the line",
+    "auteur": "drifting.",
+    "original": false,
+    "id": "7694570671943534599",
+    "url_tiktok": "https://www.tiktok.com/music/x-7694570671943534599"
+   },
+   "statut": "original",
+   "composition": {
+    "1": "7689918962905124129_1",
+    "2": "7689918962905124129_5",
+    "3": "7689918962905124129_4",
+    "4": "7707007603754290464_2",
+    "5": "7707007603754290464_5",
+    "6": "7689918962905124129_6"
+   },
+   "notes": "declinaison G2 de var-fatigue-1, cta B",
+   "type_bleo": "declinaison",
+   "parent_contenu_id": "60f61aa1-9da3-4ddb-96ec-24c78876e07d"
   }
  ]
 }

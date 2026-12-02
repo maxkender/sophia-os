@@ -156,7 +156,7 @@
       "blocks my apps until i",
       "read for 20 minutes"
      ],
-     "texte": "i miei 5 min di oggi sull'[[app Sophia]]: perché la porpora era il colore dei re. domani, un'altra"
+     "texte": "i miei 5 min di oggi con [[l'app Sophia]]: perché la porpora era il colore dei re. domani, un'altra"
     }
    },
    "images": {
@@ -204,9 +204,9 @@
       "source": "sources/os_792b2979.jpg",
       "boite": [
        0,
-       0,
+       350,
        1504,
-       2784
+       1150
       ]
      }
     }

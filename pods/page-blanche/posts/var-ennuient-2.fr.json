@@ -41,7 +41,7 @@
       "start working out"
      ],
      "fr": "mets-toi [[au sport]]",
-     "texte": "ils font pousser un truc [[à partir d'une graine]]"
+     "texte": "ils font pousser [[une graine]]"
     },
     "T2": {
      "en": [
@@ -133,7 +133,7 @@
       "learn a second language"
      ],
      "fr": "apprends [[une deuxième langue]]",
-     "texte": "ils font [[les touristes]] dans leur propre ville"
+     "texte": "ils visitent [[leur ville en touristes]]"
     },
     "T2": {
      "en": [
@@ -169,9 +169,9 @@
       "source": "sources/os_1273c216.jpg",
       "boite": [
        0,
-       900,
+       180,
        1504,
-       1300
+       1110
       ]
      }
     }
@@ -246,7 +246,7 @@
       "actually play"
      ],
      "fr": "tout le monde écoute quand quelqu'un [[sait vraiment jouer]]",
-     "texte": "ou des cartes postales, des vieilles cartes. un truc qu'il faut [[dénicher]]"
+     "texte": "ou des cartes postales, des vieilles cartes. un truc à [[dénicher]]"
     },
     "T3": {
      "en": [

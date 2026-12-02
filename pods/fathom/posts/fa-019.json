@@ -24,7 +24,10 @@
   "sk": "5 zbytočných zručností, vďaka ktorým budeš hneď cool",
   "hr": "5 beskorisnih vještina zbog kojih si odmah cool",
   "hu": "5 haszontalan képesség, amitől azonnal menőbb leszel",
-  "nl": "5 nutteloze skills waardoor je meteen cooler bent"
+  "nl": "5 nutteloze skills waardoor je meteen cooler bent",
+  "ro": "5 abilități inutile care te fac instant mai cool",
+  "sl": "5 nekoristnih veščin, s katerimi si takoj bolj kul",
+  "sv": "5 meningslösa färdigheter som gör dig coolare direkt"
  },
  "legendes": {
   "en": "5 Pointless Skills That Make You Instantly Cooler #skills #learnontiktok #selfimprovement",
@@ -45,13 +48,16 @@
   "sk": "5 zbytočných zručností, vďaka ktorým budeš hneď cool #zručnosti #sebarozvoj #vzdelávanie",
   "hr": "5 beskorisnih vještina zbog kojih si odmah cool #vještine #osobnirazvoj #učenje",
   "hu": "5 haszontalan képesség, amitől azonnal menőbb leszel #készségek #önfejlesztés #tanulás",
-  "nl": "5 nutteloze skills waardoor je meteen cooler bent #skills #zelfontwikkeling #leren"
+  "nl": "5 nutteloze skills waardoor je meteen cooler bent #skills #zelfontwikkeling #leren",
+  "ro": "5 abilități inutile care te fac instant mai cool #abilități #dezvoltarepersonală #învățare",
+  "sl": "5 nekoristnih veščin, s katerimi si takoj bolj kul #veščine #osebnarast #učenje",
+  "sv": "5 meningslösa färdigheter som gör dig coolare direkt #färdigheter #självutveckling #lärande"
  },
  "musique": {
   "titre": "Cinderella (Instrumental)",
   "url": "https://www.tiktok.com/music/cinderella-instrumental-7638943072840910864"
  },
- "notes": "Variante de fa-003 (sa reprise à 2,5 M, sans « ! »). cta A. Sophia à l'étape 3 « KNOW A FUN FACT FOR EVERY SITUATION ». Pas d'UnSwipe. Autres compétences (siffler avec les doigts, rouler une pièce, mélanger les cartes, moonwalk), autres vidéos. en, de et pt (Portugal). 27/11 : ajouté en pl et tr ; faute de moonwalk natif sans visage de Michael Jackson, le moonwalk devient le pen spinning en pl. 28/11 : ajouté en sr ; faute de vidéos natives, la pièce devient le tour de l'élastique, les cartes le pen spinning et le moonwalk le jonglage. 29/11 : ajouté en et et lt ; faute de vidéos natives, le sifflet devient le jonglage, la pièce un tour de cartes (et) ou de l'élastique (lt), le moonwalk la samba (et) ou la valse lente (lt). 29/11 : ajouté en fi et no ; faute de vidéos natives (ou d'une miniature sans visage de Michael Jackson), en fi le sifflet devient le pen spinning et le moonwalk le jonglage ; en no le sifflet devient un tour de cartes, la pièce le jonglage, les cartes le Rubik's cube et le moonwalk le poirier. 29/11 : ajouté en cs, sk, hr, hu et nl ; faute de vidéos natives, des étapes changent : en sk la pièce devient un tour de cartes, les cartes le jonglage, le moonwalk la lecture des pensées ; en hr les cartes deviennent 5 tours de magie, le moonwalk la lévitation ; en hu le sifflet devient le jonglage ; en nl le sifflet devient le jonglage, la pièce des tours de magie, les cartes le bonneteau.",
+ "notes": "Variante de fa-003 (sa reprise à 2,5 M, sans « ! »). cta A. Sophia à l'étape 3 « KNOW A FUN FACT FOR EVERY SITUATION ». Pas d'UnSwipe. Autres compétences (siffler avec les doigts, rouler une pièce, mélanger les cartes, moonwalk), autres vidéos. en, de et pt (Portugal). 27/11 : ajouté en pl et tr ; faute de moonwalk natif sans visage de Michael Jackson, le moonwalk devient le pen spinning en pl. 28/11 : ajouté en sr ; faute de vidéos natives, la pièce devient le tour de l'élastique, les cartes le pen spinning et le moonwalk le jonglage. 29/11 : ajouté en et et lt ; faute de vidéos natives, le sifflet devient le jonglage, la pièce un tour de cartes (et) ou de l'élastique (lt), le moonwalk la samba (et) ou la valse lente (lt). 29/11 : ajouté en fi et no ; faute de vidéos natives (ou d'une miniature sans visage de Michael Jackson), en fi le sifflet devient le pen spinning et le moonwalk le jonglage ; en no le sifflet devient un tour de cartes, la pièce le jonglage, les cartes le Rubik's cube et le moonwalk le poirier. 29/11 : ajouté en cs, sk, hr, hu et nl ; faute de vidéos natives, des étapes changent : en sk la pièce devient un tour de cartes, les cartes le jonglage, le moonwalk la lecture des pensées ; en hr les cartes deviennent 5 tours de magie, le moonwalk la lévitation ; en hu le sifflet devient le jonglage ; en nl le sifflet devient le jonglage, la pièce des tours de magie, les cartes le bonneteau. 02/12 : ajouté en ro, sl et sv selon la règle du 02/12 (une recherche native, sinon la vidéo anglaise de l'étape) : vidéos natives en ro pour le sifflet, la pièce et les cartes, en sl pour les cartes ; toutes les autres étapes gardent la vidéo anglaise du deck (le moonwalk partout, et tout en sv).",
  "slides": [
   {
    "type": "couverture",
@@ -451,6 +457,69 @@
       }
      ]
     ]
+   },
+   "ro": {
+    "lignes": [
+     [
+      {
+       "t": "5",
+       "bronze": true
+      }
+     ],
+     "ABILITĂȚI INUTILE",
+     "CARE TE FAC",
+     [
+      {
+       "t": "INSTANT ",
+       "bronze": true
+      },
+      {
+       "t": "MAI COOL"
+      }
+     ]
+    ]
+   },
+   "sl": {
+    "lignes": [
+     [
+      {
+       "t": "5",
+       "bronze": true
+      }
+     ],
+     "NEKORISTNIH VEŠČIN,",
+     "S KATERIMI SI",
+     [
+      {
+       "t": "TAKOJ ",
+       "bronze": true
+      },
+      {
+       "t": "BOLJ KUL"
+      }
+     ]
+    ]
+   },
+   "sv": {
+    "lignes": [
+     [
+      {
+       "t": "5",
+       "bronze": true
+      }
+     ],
+     "MENINGSLÖSA FÄRDIGHETER",
+     "SOM GÖR DIG",
+     [
+      {
+       "t": "COOLARE ",
+       "bronze": true
+      },
+      {
+       "t": "DIREKT"
+      }
+     ]
+    ]
    }
   },
   {
@@ -738,6 +807,51 @@
      "date": "9 jaar geleden",
      "duree": "3:40",
      "avatar": "https://yt3.ggpht.com/ytc/AIdro_k58rZ6XzYqbnby6liyVbNz1lQiIvHZIF_t2NdMBujJGA=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "ro": {
+    "titre": [
+     "FLUIERĂ",
+     "CU DEGETELE"
+    ],
+    "video": {
+     "id": "EUOeRfgoPeg",
+     "titre": "Invata sa fluieri",
+     "chaine": "Iuliu Berca",
+     "vues": "4,6 K de vizionări",
+     "date": "acum 2 ani",
+     "duree": "1:31",
+     "avatar": "https://yt3.ggpht.com/zU8pHTpdpQSXI3aEJ6LfHuSBn_dIlEm-0muqRTIFJacWHr-1o0SLxPrahw9nDGZlrhUNDYoRdg=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "sl": {
+    "titre": [
+     "ŽVIŽGAJ",
+     "S PRSTI"
+    ],
+    "video": {
+     "id": "FCVDBmISkb0",
+     "titre": "Learn How To Whistle With Your Fingers Correctly In One Minute",
+     "chaine": "Cleverly",
+     "vues": "6.2M views",
+     "date": "9 years ago",
+     "duree": "1:00",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_mGARwanznO9v7FNvqNU3Y-rCazCyf3MdPkpPSRMx-w-g=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "sv": {
+    "titre": [
+     "VISSLA MED",
+     "FINGRARNA"
+    ],
+    "video": {
+     "id": "FCVDBmISkb0",
+     "titre": "Learn How To Whistle With Your Fingers Correctly In One Minute",
+     "chaine": "Cleverly",
+     "vues": "6.2M views",
+     "date": "9 years ago",
+     "duree": "1:00",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_mGARwanznO9v7FNvqNU3Y-rCazCyf3MdPkpPSRMx-w-g=s176-c-k-c0x00ffffff-no-rj"
     }
    }
   },
@@ -1027,6 +1141,51 @@
      "duree": "2:51",
      "avatar": "https://yt3.ggpht.com/ytc/AIdro_lRRrWOTOMNJqzbLZO18l0JTVzW2ktVljLzZYUD-4za7g=s176-c-k-c0x00ffffff-no-rj"
     }
+   },
+   "ro": {
+    "titre": [
+     "ROSTOGOLEȘTE O MONEDĂ",
+     "PESTE DEGETE"
+    ],
+    "video": {
+     "id": "eWSXKkYSzJM",
+     "titre": "Cum Să Învârți O MONEDĂ Pe Degete / Tutorial",
+     "chaine": "Magicianul Alex Niculae",
+     "vues": "1 K de vizionări",
+     "date": "acum 4 ani",
+     "duree": "2:16",
+     "avatar": "https://yt3.ggpht.com/9RBE12rj2RNBKWXkZx_9IGTvpYN6XnlhDgIHTD8SZQRaI2eDyUz0zcJmT0qU7kQfNCIWzyK1Ug=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "sl": {
+    "titre": [
+     "ZAKOTALI KOVANEC",
+     "PREK ČLENKOV"
+    ],
+    "video": {
+     "id": "wbokdZh7_Gg",
+     "titre": "Coin Trick: How to Roll a Coin Across Your Knuckles [HD]",
+     "chaine": "52Kards",
+     "vues": "19M views",
+     "date": "14 years ago",
+     "duree": "5:23",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_nfl-uIm_qPFEB0SA6FhHFzyauPPp3b43uTq-nWsk7eo2k=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "sv": {
+    "titre": [
+     "RULLA ETT MYNT",
+     "ÖVER KNOGARNA"
+    ],
+    "video": {
+     "id": "wbokdZh7_Gg",
+     "titre": "Coin Trick: How to Roll a Coin Across Your Knuckles [HD]",
+     "chaine": "52Kards",
+     "vues": "19M views",
+     "date": "14 years ago",
+     "duree": "5:23",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_nfl-uIm_qPFEB0SA6FhHFzyauPPp3b43uTq-nWsk7eo2k=s176-c-k-c0x00ffffff-no-rj"
+    }
    }
   },
   {
@@ -1276,6 +1435,45 @@
      "texte": [
       "leer elke dag iets nieuws,",
       "in 5 minuten."
+     ]
+    }
+   },
+   "ro": {
+    "titre": [
+     "UN FAPT INTERESANT",
+     "PENTRU ORICE SITUAȚIE"
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "învață ceva nou în fiecare zi,",
+      "în 5 minute."
+     ]
+    }
+   },
+   "sl": {
+    "titre": [
+     "ZANIMIVOST ZA",
+     "VSAKO PRILOŽNOST"
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "vsak dan se nauči nekaj novega,",
+      "v 5 minutah."
+     ]
+    }
+   },
+   "sv": {
+    "titre": [
+     "ETT KUL FAKTA FÖR",
+     "VARJE SITUATION"
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "lär dig något nytt varje dag,",
+      "på 5 minuter."
      ]
     }
    }
@@ -1566,6 +1764,51 @@
      "duree": "3:13",
      "avatar": "https://yt3.ggpht.com/ytc/AIdro_lRRrWOTOMNJqzbLZO18l0JTVzW2ktVljLzZYUD-4za7g=s176-c-k-c0x00ffffff-no-rj"
     }
+   },
+   "ro": {
+    "titre": [
+     "AMESTECĂ CĂRȚILE",
+     "CA UN CRUPIER"
+    ],
+    "video": {
+     "id": "sbyh3H366a8",
+     "titre": "CUM să AMESTECI CĂRȚILE DE JOC ca un MAGICIAN?",
+     "chaine": "Sebastian Stefan",
+     "vues": "154 K de vizionări",
+     "date": "acum 7 ani",
+     "duree": "8:43",
+     "avatar": "https://yt3.ggpht.com/vYN-t3HadzGLyOObRYo17VlhQB0OWJfuea47nL55PSFtGosR4U5HxiuSau4sjOsQC1fAlEDdmA=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "sl": {
+    "titre": [
+     "MEŠAJ KARTE",
+     "KOT KRUPJE"
+    ],
+    "video": {
+     "id": "boZtSzN4Fj8",
+     "titre": "NAUČI SE MESATI KARTE 💪 IMAM IZZIV ZA VAS 😏",
+     "chaine": "Magic Aleksander",
+     "vues": "21 tis. ogledov",
+     "date": "pred 6 leti",
+     "duree": "7:42",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_lNUHJ4i__s9n3d1_VyG9JmXNK7a0pvWdKte450Bt0AT98=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "sv": {
+    "titre": [
+     "BLANDA KORTEN",
+     "SOM EN CROUPIER"
+    ],
+    "video": {
+     "id": "NdCia_d1u5c",
+     "titre": "How to shuffle cards for beginners // Riffle Shuffle with Bridge in the hands tutorial",
+     "chaine": "Jason Parker",
+     "vues": "3.9M views",
+     "date": "7 years ago",
+     "duree": "8:06",
+     "avatar": "https://yt3.ggpht.com/cHunnVr-52XnDIdM3izDltpnOvykNKpbTeXQ880tofpzjPtfOBu1aX2aHIOkNwi8Z5_1ofZ-=s176-c-k-c0x00ffffff-no-rj"
+    }
    }
   },
   {
@@ -1841,6 +2084,48 @@
      "date": "4 jaar geleden",
      "duree": "2:39",
      "avatar": "https://yt3.ggpht.com/4KcOTddI9ajECDi-6nW6jrt4uWjPZ3Mq-RrUck3kYeJ7Fo5zlT6HJl7Rnlhk6ZZ3W5Nd0Cd3rw=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "ro": {
+    "titre": [
+     "MOONWALK"
+    ],
+    "video": {
+     "id": "QGm6v9-1ZBU",
+     "titre": "How to Moonwalk (Dance Moves Tutorial) | Mihran Kirakosian",
+     "chaine": "MihranTV",
+     "vues": "15M views",
+     "date": "9 years ago",
+     "duree": "6:55",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_nh2ooSofRqRR5dqOeSdIZo_JGB3y15N-Gz2NoxMz1dXkw=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "sl": {
+    "titre": [
+     "MOONWALK"
+    ],
+    "video": {
+     "id": "QGm6v9-1ZBU",
+     "titre": "How to Moonwalk (Dance Moves Tutorial) | Mihran Kirakosian",
+     "chaine": "MihranTV",
+     "vues": "15M views",
+     "date": "9 years ago",
+     "duree": "6:55",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_nh2ooSofRqRR5dqOeSdIZo_JGB3y15N-Gz2NoxMz1dXkw=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "sv": {
+    "titre": [
+     "MOONWALK"
+    ],
+    "video": {
+     "id": "QGm6v9-1ZBU",
+     "titre": "How to Moonwalk (Dance Moves Tutorial) | Mihran Kirakosian",
+     "chaine": "MihranTV",
+     "vues": "15M views",
+     "date": "9 years ago",
+     "duree": "6:55",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_nh2ooSofRqRR5dqOeSdIZo_JGB3y15N-Gz2NoxMz1dXkw=s176-c-k-c0x00ffffff-no-rj"
     }
    }
   }

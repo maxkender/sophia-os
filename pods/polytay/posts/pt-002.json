@@ -17,7 +17,8 @@
   "sl": "majhni hobiji, zaradi katerih ti ni nikoli dolgčas",
   "de": "kleine hobbys, mit denen dir nie langweilig wird",
   "sk": "malé hobby, vďaka ktorým sa nikdy nenudíš",
-  "sv": "små hobbys som gör att du aldrig blir uttråkad"
+  "sv": "små hobbys som gör att du aldrig blir uttråkad",
+  "hu": "apró hobbik, amikkel soha nem leszel unalmas"
  },
  "legendes": {
   "en": "being impossible to bore is mostly small hobbies you actually keep. save the one for this winter <3 #girlblogger #selfimprovement #hobbies #learning #cozyhobbies",
@@ -30,7 +31,8 @@
   "sl": "da ti ni nikoli dolgčas, so večinoma majhni hobiji, ki jih obdržiš. shrani tistega za to zimo <3 #girlblogger #osebnirazvoj #hobiji #učenje #booktok",
   "de": "nie gelangweilt sein heißt vor allem: kleine hobbys, die man behält. speicher dir das für diesen winter <3 #girlblogger #selbstverbesserung #hobbys #lernen #booktokdeutschland",
   "sk": "nikdy sa nenudiť sú hlavne malé hobby, ktoré si udržíš. ulož si to na túto zimu <3 #girlblogger #osobnyrozvoj #hobby #ucenie #booktok",
-  "sv": "att aldrig bli uttråkad handlar mest om små hobbys man håller fast vid. spara den för den här vintern <3 #girlblogger #självutveckling #hobbys #lärande #booktoksverige"
+  "sv": "att aldrig bli uttråkad handlar mest om små hobbys man håller fast vid. spara den för den här vintern <3 #girlblogger #självutveckling #hobbys #lärande #booktoksverige",
+  "hu": "aki sosem unalmas, annak általában van pár apró hobbija, amit tényleg csinál. mentsd el a téli kedvencet <3 #girlblogger #önfejlesztés #hobbik #tanulás #cozyhobbies"
  },
  "musique": {
   "titre": "Solace",
@@ -105,6 +107,9 @@
    },
    "sv": {
     "titre": "små hobbys som gör\natt du aldrig\nblir uttråkad"
+   },
+   "hu": {
+    "titre": "apró hobbik,\namikkel soha nem\nleszel unalmas"
    }
   },
   {
@@ -194,6 +199,13 @@
     "paragraphes": [
      "Skaffa ett pussel på 1000 bitar av en känd målning, som bruegels babels torn. medan du lägger det, läs om vem som målade den och varför.",
      "Vid sista biten känner du varje hörn av den, och historien bakom"
+    ]
+   },
+   "hu": {
+    "titre": "1. egy igazi festmény kirakósa",
+    "paragraphes": [
+     "Szerezz be egy 1000 darabos kirakót egy híres festményről, például id. bruegel bábel tornyáról. közben olvass arról, ki festette és miért.",
+     "Az utolsó darabnál már minden sarkát ismered, és a történetét is"
     ]
    }
   },
@@ -285,6 +297,13 @@
      "Inte bara dragen. lär dig en öppning och spela sedan om ett berömt parti i veckan, drag för drag, med en kaffe.",
      "Det lär dig tålamod, och du förstår äntligen varför folk kallar ett parti vackert"
     ]
+   },
+   "hu": {
+    "titre": "2. rendesen megtanulni sakkozni",
+    "paragraphes": [
+     "Nem csak a lépéseket. tanulj meg egy megnyitást, aztán hetente játssz végig egy híres partit lépésről lépésre, egy kávé mellett.",
+     "Türelemre tanít, és végre megérted, miért mondják egy játszmára, hogy szép"
+    ]
    }
   },
   {
@@ -370,6 +389,13 @@
     "paragraphes": [
      "Sophia ger mig en lektion om dagen, skriven av riktiga professorer. historia, filosofi, geopolitik, med ett litet quiz efteråt.",
      "Jag läser den till mitt te efter middagen. tio minuter, och hjärnan känns mätt"
+    ]
+   },
+   "hu": {
+    "titre": "3. egy lecke a teám mellett",
+    "paragraphes": [
+     "A Sophia minden nap ad egy leckét, valódi professzorok írják. történelem, filozófia, geopolitika, a végén egy kis kvízzel.",
+     "Vacsora után a teám mellett olvasom. tíz perc, és az agyam jóllakott"
     ]
    }
   },
@@ -461,6 +487,13 @@
      "Välj en vän och skriv ett riktigt brev till henne varje månad. vad du har läst, vad du har lagt märke till, en fråga till henne.",
      "På papper tänker du långsammare. och hon sparar det, vilket inget sms någonsin blir"
     ]
+   },
+   "hu": {
+    "titre": "4. igazi levelek írása",
+    "paragraphes": [
+     "Válassz egy barátnőt, és írj neki minden hónapban egy igazi levelet. mit olvastál, mit vettél észre, egy kérdés neki.",
+     "Papíron lassabban gondolkodsz. és ő megtartja, amit egy üzenet sosem ér el"
+    ]
    }
   },
   {
@@ -551,6 +584,13 @@
      "Månadens första klara natt, hitta en stjärnbild och läs myten bakom namnet. börja med orion, den är lättast.",
      "Varje promenad hem på kvällen blir en historia du kan utantill"
     ]
+   },
+   "hu": {
+    "titre": "5. havonta egy csillagkép",
+    "paragraphes": [
+     "A hónap első tiszta éjszakáján keress meg egy csillagképet, és olvasd el a neve mögötti mítoszt. kezdd az orionnal, az a legkönnyebb.",
+     "Minden esti hazaséta egy fejből tudott történet lesz"
+    ]
    }
   },
   {
@@ -614,6 +654,12 @@
     "lignes": [
      "tack för att du tittade",
      "spara & följ"
+    ]
+   },
+   "hu": {
+    "lignes": [
+     "köszönöm, hogy megnézted",
+     "mentsd el & kövess"
     ]
    }
   }

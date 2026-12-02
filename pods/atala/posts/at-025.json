@@ -34,7 +34,7 @@
   "titre": "Housewife",
   "url": "https://www.tiktok.com/music/housewife-7697010651306838068"
  },
- "notes": "Full test (accroche jamais faite chez nous), au format de leur tube (@hannah.run5, 279 k), style `objets`. Aucun objet neuf ; couverture : coureuse-longue. Logo d'Atala au milieu des « Do » de la slide 2 (la semaine complète : les étirements prévus dans le plan). Légende du logo selon placement_atala (vignettes très courtes : voix NEUTRE, Atala toujours avec le mot pour « appli », jamais « AI »). Aucune page d'appli. Livré dans les 9 langues du label.",
+ "notes": "Full test (accroche jamais faite chez nous), au format de leur tube (@hannah.run5, 279 k), style `objets`. Aucun objet neuf ; couverture : coureuse-longue. Logo d'Atala au milieu des « Do » de la slide 2 (la semaine complète : les étirements prévus dans le plan). Légende du logo selon placement_atala (vignettes très courtes : voix NEUTRE, Atala toujours avec le mot pour « appli », jamais « AI »). Aucune page d'appli. Livré dans les 9 langues du label. — 01/12 : le podz sert Calyra (demande d'Adrien via le chef des podz) : le logo d'Atala et sa légende sont remplacés par le logo de Calyra et « l'appli Calyra » ; rien d'autre ne change.",
  "slides": [
   {
    "type": "couverture",
@@ -71,7 +71,7 @@
    "type": "dodont",
    "do": [
     "images/objets/chaussures.png",
-    "atala",
+    "calyra",
     "images/objets/montre.png"
    ],
    "dont": [
@@ -82,7 +82,7 @@
     "titre": "before a run",
     "do": [
      "a walk, then\nan easy jog",
-     "a plan on an\napp like atala",
+     "your macros in\nthe calyra app",
      "leg swings"
     ],
     "dont": [
@@ -94,7 +94,7 @@
     "titre": "avant de courir",
     "do": [
      "marche, puis\nfooting lent",
-     "appli de coach\ncomme atala",
+     "tes macros via\nl’appli calyra",
      "balancer\nles jambes"
     ],
     "dont": [
@@ -106,7 +106,7 @@
     "titre": "vor dem lauf",
     "do": [
      "gehen, dann\nlocker traben",
-     "coach-app\nwie atala",
+     "makros in der\ncalyra-app",
      "beinschwünge"
     ],
     "dont": [
@@ -118,7 +118,7 @@
     "titre": "prima di correre",
     "do": [
      "camminata,\npoi corsetta",
-     "app coach\ncome atala",
+     "i tuoi macro\nnell’app calyra",
      "slanci\ndelle gambe"
     ],
     "dont": [
@@ -130,7 +130,7 @@
     "titre": "antes de correr",
     "do": [
      "caminar, luego\ntrote suave",
-     "app con coach\ncomo atala",
+     "tus macros en\nla app calyra",
      "balanceos\nde pierna"
     ],
     "dont": [
@@ -142,7 +142,7 @@
     "titre": "futás előtt",
     "do": [
      "séta, aztán\nlaza kocogás",
-     "edzős app,\nmint az atala",
+     "makrók a\ncalyra\nalkalmazásban",
      "lábemelések"
     ],
     "dont": [
@@ -154,7 +154,7 @@
     "titre": "înainte",
     "do": [
      "mers, apoi\njogging ușor",
-     "aplicație de\ncoach ca atala",
+     "macro-urile în\naplicația\ncalyra",
      "balansări\nde picioare"
     ],
     "dont": [
@@ -166,7 +166,7 @@
     "titre": "koşudan önce",
     "do": [
      "yürü, sonra\nhafif koşu",
-     "atala gibi\nkoç uygulaması",
+     "makrolar\ncalyra\nuygulamasında",
      "bacak salınımı"
     ],
     "dont": [
@@ -178,7 +178,7 @@
     "titre": "πριν το τρέξιμο",
     "do": [
      "περπάτημα,\nμετά χαλαρά",
-     "εφαρμογή coach\nσαν το atala",
+     "τα macros σου\nστην εφαρμογή\ncalyra",
      "κουνάς\nτα πόδια"
     ],
     "dont": [

@@ -1,0 +1,54 @@
+{
+  "source_id": "bsg-o422",
+  "type_bleo": "full_test",
+  "titre": "les questions à se poser devant une statue antique #sculpture #antiquite #pourtoi",
+  "musique_titre": "une barque sur l'océan",
+  "musique_url": "https://www.tiktok.com/music/une-barque-sur-locean-7221810714707495722",
+  "inspirations": [],
+  "notes": "full test. Accroche jamais faite chez nous, sans thème gagnant connu du label. cta A. Différent de bsg-o354 (culture en sculpture). Faits généraux : beaucoup de statues antiques étaient peintes à l'origine, beaucoup de statues romaines sont des copies d'originaux grecs. Routine du 2/12 sur BLEO (par_jour 18 ; angle de placement du label lu avec node ../angle.mjs et appliqué à la slide Sophia ; toute la banque d'images, slide Sophia jamais sur une personne reconnaissable ni sur une appli concurrente ; son en rotation ; validation automatique à 1 h, donc aperçus relus avant dépôt). Jauge : 6 full tests et 12 déclinaisons ; seules les lignes 1 à 6 de la boîte se déclinent, donc 6 déclinaisons et 12 full tests. Lignes sautées : 7, 15 (« backed by science »), 8 et 10 (accroches de plus de 120 caractères), 9 (accroche exigée bancale), 11 (« tinas ai »), 12 (« neurosciences »), 13 (« je notes »), 14 (« ge things »).",
+  "slides": [
+    {
+      "position": 1,
+      "media_id": "3d0be74c",
+      "texte_overlay": "les questions à se poser\ndevant une statue antique",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    },
+    {
+      "position": 2,
+      "media_id": "4816083b",
+      "texte_overlay": "1. qui est-ce ?\n\nun dieu, un athlète, un empereur.\nl'attribut le dit souvent.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    },
+    {
+      "position": 3,
+      "media_id": "1d3179a0",
+      "texte_overlay": "2. était-elle peinte ?\n\nbeaucoup de statues antiques\nétaient colorées à l'origine.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    },
+    {
+      "position": 4,
+      "media_id": "40841376",
+      "texte_overlay": "3. est-ce une copie ?\n\nbeaucoup de statues romaines\ncopient des originaux grecs.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    },
+    {
+      "position": 5,
+      "texte_overlay": "4. que manque-t-il ?\n\nun bras, un nez, une lance.\non peut imaginer la suite.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg",
+      "media_id": "e6b510b8"
+    },
+    {
+      "position": 6,
+      "media_id": "81640d99",
+      "texte_overlay": "5. quelle histoire elle raconte ?\n\navant, je passais devant sans m'arrêter.\nmaintenant, j'apprends un truc sur le monde chaque matin. et chaque statue me raconte une histoire.",
+      "texte_sophia": "5. quelle histoire elle raconte ?\n\navant, je passais devant sans m'arrêter.\nmaintenant, j'ouvre l'appli Sophia chaque matin. et chaque statue me raconte une histoire.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    },
+    {
+      "position": 7,
+      "texte_overlay": "tu as une statue préférée ?",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg",
+      "media_id": "e0a515a8"
+    }
+  ]
+}

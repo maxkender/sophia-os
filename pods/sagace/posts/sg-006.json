@@ -21,7 +21,8 @@
   "sk": "Zručnosti 10/10, ktoré sa naučíš za jeden deň",
   "lv": "10/10 prasmes, ko vari apgūt vienā dienā",
   "hr": "Vještine 10/10 koje možeš naučiti u jednom danu",
-  "pl": "Umiejętności 10/10, których nauczysz się w jeden dzień"
+  "pl": "Umiejętności 10/10, których nauczysz się w jeden dzień",
+  "fi": "10/10-taidot, jotka opit yhdessä päivässä"
  },
  "legendes": {
   "fr": "Les compétences 10/10 que tu peux apprendre en un jour #apprendresurtiktok #learnontiktok #developpementpersonnel",
@@ -38,13 +39,14 @@
   "sk": "Zručnosti 10/10, ktoré sa naučíš za jeden deň #učímesanatiktoku #osobnýrozvoj #zručnosti",
   "lv": "10/10 prasmes, ko vari apgūt vienā dienā #mācītiestiktokā #pašattīstība #prasmes",
   "hr": "Vještine 10/10 koje možeš naučiti u jednom danu #učinatiktoku #osobnirazvoj #vještine",
-  "pl": "Umiejętności 10/10, których nauczysz się w jeden dzień #uczsięnatiktoku #rozwójosobisty #umiejętności"
+  "pl": "Umiejętności 10/10, których nauczysz się w jeden dzień #uczsięnatiktoku #rozwójosobisty #umiejętności",
+  "fi": "10/10-taidot, jotka opit yhdessä päivässä #opitiktokissa #itsensäkehittäminen #taidot"
  },
  "musique": {
   "titre": "sonido original - Lexn🧛🏽",
   "url": "https://www.tiktok.com/music/sonido-original-7301405245357132549"
  },
- "notes": "Son post à 81,5 k (21/08), refait le 16/11 en 8 langues. Couverture actuelle (la sienne était l'ancienne) avec ses 4 lignes « COMPÉTENCES / QUE TU PEUX / APPRENDRE / EN UNE JOURNÉE », la ligne orange passée en brun. Ses 5 compétences dans son ordre (nuages, calcul mental, forêt, omelette, cravate), d'autres vraies vidéos natives que les siennes (MétéoMédia, LesCoursSimples, Brut, Robb Report, Pratiks). Sophia en étape 4 sur 7 (cta C : « NOURRIR / SON CERVEAU »), sa slide « ENREGISTRE CE POST » retirée. Deck sr ajouté le 26/11 (rattrapage) : titre et couverture de sg-039 ; vidéos Pravi Trenutak, Mirjana Spajić Buturac, Знање У Пракси (titre natif en cyrillique), Najbolji domaći recepti, e-kako portal (chaîne croate, la seule correcte pour la cravate). Decks es-419, sk, lv ajoutés le 28/11 (rattrapage) : vidéos natives ; cta C ; en sk et lv « lire les nuages » devient « comprendre les nuages » (pas de tuto natif sur la lecture des nuages), en lv « monstre du calcul » devient « maître du calcul mental ». hr et pl (29/11) : en hr, la cravate devient « IZGLAČATI KOŠULJU » (repasser une chemise, IRONMAN) : les vidéos croates de cravate sont déjà prises en hr ; titre pl de Marcin Nawrocki repris dans sa version polonaise native.",
+ "notes": "Son post à 81,5 k (21/08), refait le 16/11 en 8 langues. Couverture actuelle (la sienne était l'ancienne) avec ses 4 lignes « COMPÉTENCES / QUE TU PEUX / APPRENDRE / EN UNE JOURNÉE », la ligne orange passée en brun. Ses 5 compétences dans son ordre (nuages, calcul mental, forêt, omelette, cravate), d'autres vraies vidéos natives que les siennes (MétéoMédia, LesCoursSimples, Brut, Robb Report, Pratiks). Sophia en étape 4 sur 7 (cta C : « NOURRIR / SON CERVEAU »), sa slide « ENREGISTRE CE POST » retirée. Deck sr ajouté le 26/11 (rattrapage) : titre et couverture de sg-039 ; vidéos Pravi Trenutak, Mirjana Spajić Buturac, Знање У Пракси (titre natif en cyrillique), Najbolji domaći recepti, e-kako portal (chaîne croate, la seule correcte pour la cravate). Decks es-419, sk, lv ajoutés le 28/11 (rattrapage) : vidéos natives ; cta C ; en sk et lv « lire les nuages » devient « comprendre les nuages » (pas de tuto natif sur la lecture des nuages), en lv « monstre du calcul » devient « maître du calcul mental ». hr et pl (29/11) : en hr, la cravate devient « IZGLAČATI KOŠULJU » (repasser une chemise, IRONMAN) : les vidéos croates de cravate sont déjà prises en hr ; titre pl de Marcin Nawrocki repris dans sa version polonaise native. fi (02/12) : aucune vidéo finnoise sur la lecture des nuages, l'étape devient « YMMÄRRÄ UKKOSTA » (Ilmatieteen laitos, la naissance de l'orage).",
  "slides": [
   {
    "type": "couverture",
@@ -351,6 +353,27 @@
      },
      {
       "t": "W JEDEN DZIEŃ",
+      "cap": 118
+     }
+    ]
+   },
+   "fi": {
+    "lignes": [
+     {
+      "t": "TAIDOT,",
+      "cap": 138
+     },
+     {
+      "t": "JOTKA OPIT",
+      "cap": 120
+     },
+     {
+      "t": "YHDESSÄ",
+      "couleur": "brun",
+      "cap": 190
+     },
+     {
+      "t": "PÄIVÄSSÄ",
       "cap": 118
      }
     ]
@@ -701,6 +724,29 @@
     },
     "sous": [
      "2-3 godziny nauki"
+    ]
+   },
+   "fi": {
+    "titre": [
+     "YMMÄRRÄ",
+     [
+      {
+       "t": "UKKOSTA",
+       "couleur": "#3a9bd9"
+      }
+     ]
+    ],
+    "video": {
+     "id": "OkOdA62UJfs",
+     "titre": "Ukkosen synty",
+     "chaine": "Ilmatieteen laitos",
+     "vues": "5,2 t. katselukertaa",
+     "date": "5 vuotta sitten",
+     "duree": "0:44",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_mhjLuqPV0XvSoXWNpA0ytwbg-sRH2sp2Ln89QlHeCEAg=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 tunti opetteluun"
     ]
    }
   },
@@ -1065,6 +1111,30 @@
     "sous": [
      "3-4 godziny nauki"
     ]
+   },
+   "fi": {
+    "titre": [
+     "LASKE",
+     [
+      {
+       "t": "PÄÄSSÄ",
+       "couleur": "#e0262b"
+      }
+     ],
+     "SALAMANNOPEASTI"
+    ],
+    "video": {
+     "id": "Un6bbCa4ssc",
+     "titre": "Päässälaskutekniikoita",
+     "chaine": "Yommat!",
+     "vues": "12 t. katselukertaa",
+     "date": "10 vuotta sitten",
+     "duree": "7:04",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_llccKjcqAbfTHarL4sJaiiUH7-tbfFRSVXxRsB3VFhdw=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "3-4 tuntia opetteluun"
+    ]
    }
   },
   {
@@ -1383,6 +1453,27 @@
     },
     "sous": [
      "5 min dziennie"
+    ]
+   },
+   "fi": {
+    "titre": [
+     "RUOKI",
+     [
+      {
+       "t": "AIVOJASI",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "tämän avaan",
+      "selaamisen sijaan."
+     ]
+    },
+    "sous": [
+     "5 min päivässä"
     ]
    }
   },
@@ -1732,6 +1823,29 @@
     "sous": [
      "1 godzina nauki"
     ]
+   },
+   "fi": {
+    "titre": [
+     "SUUNNISTA",
+     [
+      {
+       "t": "METSÄSSÄ",
+       "couleur": "#2fa84f"
+      }
+     ]
+    ],
+    "video": {
+     "id": "LOJMZ4pIcQc",
+     "titre": "Suunnan ottaminen kompassilla - Nopeat Niksit",
+     "chaine": "Partioaitta",
+     "vues": "70 t. katselukertaa",
+     "date": "10 vuotta sitten",
+     "duree": "0:52",
+     "avatar": "https://yt3.ggpht.com/w17fDWa3OpUMi5rF8-PkZMBgrUWT5Utl4Gmi9icbk86p5ep9JK77kyLB4Df9D0RWSKjAtT-zzA=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 tunti opetteluun"
+    ]
    }
   },
   {
@@ -2079,6 +2193,29 @@
     },
     "sous": [
      "30 min nauki"
+    ]
+   },
+   "fi": {
+    "titre": [
+     "TEE MUNAKAS",
+     [
+      {
+       "t": "KUIN KOKKI",
+       "couleur": "#d9b52c"
+      }
+     ]
+    ],
+    "video": {
+     "id": "W0G53Bwv9QI",
+     "titre": "Täydellinen munakas | Parasta nyt | K-Ruoka",
+     "chaine": "K-Ruoka",
+     "vues": "784 t. katselukertaa",
+     "date": "5 vuotta sitten",
+     "duree": "1:14",
+     "avatar": "https://yt3.ggpht.com/N5IuojoNYlNSpwPyr_ndBFe3dFA43ulmrnOo4buZOnG7asuVc0DJjUdf-66CA8fQvXQ5fg4j=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min opetteluun"
     ]
    }
   },
@@ -2433,6 +2570,29 @@
     },
     "sous": [
      "15 min nauki"
+    ]
+   },
+   "fi": {
+    "titre": [
+     "SOLMI",
+     [
+      {
+       "t": "SOLMIO",
+       "couleur": "#b77bd6"
+      }
+     ]
+    ],
+    "video": {
+     "id": "kcgLK4bqgZU",
+     "titre": "Opi tekemään kravattisolmu",
+     "chaine": "MartatTV",
+     "vues": "139 t. katselukertaa",
+     "date": "9 vuotta sitten",
+     "duree": "2:30",
+     "avatar": "https://yt3.ggpht.com/o8OJKY6UXOeGLRZk0YT_pmwmLHMBJ1H8Fb3niu6q7CsGlEqDxc4uO0Mpug2zjLRq4TB-X8EfnA=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min opetteluun"
     ]
    }
   }

@@ -34,10 +34,10 @@
   "titre": "original sound",
   "url": "https://www.tiktok.com/music/original-sound-7695559841083427592"
  },
- "notes": "Preuve : « 10/10 hobbies for adhd brains that aren't the gym » de @traceygreen589 (142,1 k vues, 21/11), même gabarit. Slide 3 « learning to look at art » : logo d'Artura sur une galerie sombre avec trois tableaux (banque, 03059ce2), cta A. Slide 5 « running on the beach » : logo d'Atala sur une coureuse de dos au coucher du soleil (banque, 3845bb15), cta A. Salsa, kayak et jardinage en Seedream.",
+ "notes": "Preuve : « 10/10 hobbies for adhd brains that aren't the gym » de @traceygreen589 (142,1 k vues, 21/11), même gabarit. Slide 3 « learning to look at art » : logo d'Artura sur une galerie sombre avec trois tableaux (banque, 03059ce2), cta A. Slide 5 « running on the beach » : logo d'Atala sur une coureuse de dos au coucher du soleil (banque, 3845bb15), cta A. Salsa, kayak et jardinage en Seedream. · 01/12 : la slide Atala devient une slide Calyra (« learning nutrition », angle « manger plus sain, comprendre son assiette et ses nutriments » demandé par Adrien, photo de repas de la banque, sans « pro tip » (Adrien : intégré dans le texte)).",
  "banque": {
   "images/banque/galerie.jpg": "03059ce2-fdd8-4e1f-b9ff-981d791c2523",
-  "images/banque/course-plage.jpg": "3845bb15-0a9f-453e-91d2-00974ff1c3c5"
+  "images/banque/repas-005.jpg": "4eb536a4-6993-4c36-8dba-d741112a99b1"
  },
  "slides": [
   {
@@ -356,100 +356,136 @@
    }
   },
   {
-   "type": "atala",
-   "photo": "images/banque/course-plage.jpg",
+   "type": "calyra",
+   "photo": "images/banque/repas-005.jpg",
    "cadrage": {
-    "y": 0.6
+    "y": 0.5
    },
    "en": {
-    "nom": "running on the beach",
-    "accroche": "soft sand, a _sunset_ and _no gym mirrors_",
+    "nom": "learning nutrition",
+    "accroche": "the healthy habit that _isn't the gym_",
     "colonne": [
-     "running outside gives a restless brain open space, and a goal like a first 5k gives it a _reason_ to come back",
-     "_pro tip_: i use atala, an ai running coach that plans my week around my goal"
+     "knowing which nutrients are on your plate changes how you feel more than one extra workout",
+     "i learned the most from the calyra app: one photo of my plate shows the calories, protein, carbs and fat"
     ],
-    "chute": "go at golden hour and run on the wet sand"
-   },
-   "fr": {
-    "nom": "courir sur la plage",
-    "accroche": "du sable, un _coucher de soleil_ et _zéro miroir_",
-    "colonne": [
-     "courir dehors donne de l'espace à un cerveau agité, et un objectif comme un premier 5 km lui donne une _raison_ de revenir",
-     "_petite astuce_: j'utilise atala, un coach de course par ia qui planifie ma semaine selon mon objectif"
-    ],
-    "chute": "vas-y à l'heure dorée et cours sur le sable mouillé"
-   },
-   "hu": {
-    "nom": "futás a tengerparton",
-    "accroche": "puha homok, _naplemente_ és _nincs edzőtermi tükör_",
-    "colonne": [
-     "a szabadban futás teret ad a nyugtalan agynak, egy első 5 km pedig _okot_ ad, hogy visszajöjjön",
-     "_pro tip_: az atala appot használom, egy ai futóedzőt, ami a célomhoz igazítja a hetemet"
-    ],
-    "chute": "menj aranyórában, és fuss a nedves homokon"
-   },
-   "it": {
-    "nom": "correre in spiaggia",
-    "accroche": "sabbia, un _tramonto_ e _zero specchi_",
-    "colonne": [
-     "correre all'aperto dà spazio a un cervello irrequieto, e un obiettivo come i primi 5 km gli dà un _motivo_ per tornare",
-     "_piccolo consiglio_: uso atala, un coach di corsa con l'ia che organizza la mia settimana intorno al mio obiettivo"
-    ],
-    "chute": "vai all'ora d'oro e corri sulla sabbia bagnata"
-   },
-   "sr": {
-    "nom": "trčanje po plaži",
-    "accroche": "mekan pesak, _zalazak sunca_ i _bez ogledala_",
-    "colonne": [
-     "trčanje napolju daje nemirnom mozgu prostor, a cilj poput prvih 5 km daje mu _razlog_ da se vrati",
-     "_pro tip_: koristim aplikaciju atala, ai trenera za trčanje koji mi planira nedelju prema cilju"
-    ],
-    "chute": "idi u zlatni sat i trči po mokrom pesku"
-   },
-   "es-419": {
-    "nom": "correr en la playa",
-    "accroche": "arena, un _atardecer_ y _cero espejos_",
-    "colonne": [
-     "correr al aire libre le da espacio a un cerebro inquieto, y una meta como tus primeros 5 km le da una _razón_ para volver",
-     "_tip extra_: uso atala, un coach de running con ia que planea mi semana según mi meta"
-    ],
-    "chute": "ve a la hora dorada y corre en la arena mojada"
-   },
-   "el": {
-    "nom": "τρέξιμο στην παραλία",
-    "accroche": "άμμος, ένα _ηλιοβασίλεμα_ και _χωρίς καθρέφτες_",
-    "colonne": [
-     "το τρέξιμο έξω δίνει χώρο σε ένα ανήσυχο μυαλό, και ένας στόχος όπως τα πρώτα 5 χλμ του δίνει _λόγο_ να γυρίσει",
-     "_μικρό tip_: χρησιμοποιώ το atala, έναν ai προπονητή τρεξίματος που οργανώνει την εβδομάδα μου γύρω από τον στόχο μου"
-    ],
-    "chute": "πήγαινε τη χρυσή ώρα και τρέξε στη βρεγμένη άμμο"
-   },
-   "bg": {
-    "nom": "бягане на плажа",
-    "accroche": "мек пясък, _залез_ и _никакви огледала_",
-    "colonne": [
-     "бягането навън дава простор на неспокойния мозък, а цел като първите 5 км му дава _причина_ да се връща",
-     "_съвет_: ползвам atala, ai треньор по бягане, който планира седмицата ми около целта ми"
-    ],
-    "chute": "иди по залез и бягай по мокрия пясък"
+    "chute": "notice which meals keep you full until the next one"
    },
    "de": {
-    "nom": "laufen am strand",
-    "accroche": "weicher sand, _sonnenuntergang_, _keine spiegel_",
+    "nom": "ernährung lernen",
+    "accroche": "die gesunde gewohnheit, die _kein gym ist_",
     "colonne": [
-     "draußen laufen gibt einem unruhigen gehirn raum, und ein ziel wie die ersten 5 km gibt ihm einen _grund_, wiederzukommen",
-     "_pro tipp_: ich nutze atala, einen ki-laufcoach, der meine woche um mein ziel herum plant"
+     "zu wissen, welche nährstoffe auf dem teller sind, verändert dein gefühl mehr als ein extra workout",
+     "am meisten gelernt habe ich mit der calyra-app: ein foto zeigt kalorien, protein, kohlenhydrate und fett"
     ],
-    "chute": "geh zur goldenen stunde und lauf auf dem nassen sand"
+    "chute": "merk dir, welche mahlzeiten lange satt machen"
+   },
+   "bg": {
+    "nom": "да учиш за храненето",
+    "accroche": "здравословният навик, който _не е фитнес_",
+    "colonne": [
+     "да знаеш кои вещества има в чинията ти променя как се чувстваш повече от още една тренировка",
+     "най-много научих от приложението calyra: една снимка показва калории, протеин, въглехидрати и мазнини"
+    ],
+    "chute": "забележи кои хранения те държат сит"
+   },
+   "ro": {
+    "nom": "să înveți despre nutriție",
+    "accroche": "obiceiul sănătos care _nu e sala_",
+    "colonne": [
+     "să știi ce nutrienți ai în farfurie schimbă cum te simți mai mult decât un antrenament în plus",
+     "cel mai mult am învățat din aplicația calyra: o poză a farfuriei arată caloriile, proteinele, carbohidrații și grăsimile"
+    ],
+    "chute": "observă ce mese te țin sătul"
+   },
+   "hu": {
+    "nom": "táplálkozás tanulása",
+    "accroche": "az egészséges szokás, ami _nem edzőterem_",
+    "colonne": [
+     "ha tudod, milyen tápanyagok vannak a tányérodon, az többet számít egy plusz edzésnél",
+     "a legtöbbet a calyra alkalmazásból tanultam: egy fotó, és mutatja a kalóriát és a makrókat"
+    ],
+    "chute": "figyeld, melyik étel tart jól a következőig"
+   },
+   "sr": {
+    "nom": "učenje o ishrani",
+    "accroche": "zdrava navika koja _nije teretana_",
+    "colonne": [
+     "znati koje su hranljive materije na tvom tanjiru menja kako se osećaš više od još jednog treninga",
+     "najviše sam naučila iz aplikacije calyra: jedna slika pokaže kalorije i makroe"
+    ],
+    "chute": "primeti koji obroci te drže sitom do sledećeg"
    },
    "pt-BR": {
-    "nom": "correr na praia",
-    "accroche": "areia fofa, _pôr do sol_ e _zero espelhos_",
+    "nom": "aprender nutrição",
+    "accroche": "o hábito saudável que _não é academia_",
     "colonne": [
-     "correr ao ar livre dá espaço a um cérebro inquieto, e uma meta como os primeiros 5 km dá um _motivo_ pra voltar",
-     "_dica_: eu uso o atala, um coach de corrida com ia que planeja minha semana em torno do meu objetivo"
+     "saber quais nutrientes estão no prato muda como você se sente mais que um treino extra",
+     "aprendi mais com o app calyra: uma foto do prato mostra as calorias e os macros"
     ],
-    "chute": "vá na hora dourada e corra na areia molhada"
+    "chute": "note quais refeições te deixam satisfeito até a próxima"
+   },
+   "fr": {
+    "nom": "apprendre la nutrition",
+    "accroche": "l'habitude saine _qui n'est pas_ la salle",
+    "colonne": [
+     "savoir quels nutriments sont dans ton assiette change plus ton énergie qu'une séance de sport en plus",
+     "c'est l'appli calyra qui m'a le plus appris : une photo et je vois calories, protéines, glucides et lipides"
+    ],
+    "chute": "note quels repas te tiennent jusqu'au suivant"
+   },
+   "it": {
+    "nom": "imparare la nutrizione",
+    "accroche": "l'abitudine sana _che non_ è la palestra",
+    "colonne": [
+     "sapere quali nutrienti hai nel piatto cambia come ti senti più di un allenamento in più",
+     "chi mi ha insegnato di più è l'app calyra: una foto mostra calorie, proteine, carboidrati e grassi"
+    ],
+    "chute": "nota quali pasti ti saziano fino al prossimo"
+   },
+   "es-419": {
+    "nom": "aprender nutrición",
+    "accroche": "el hábito sano _que no_ es el gym",
+    "colonne": [
+     "saber qué nutrientes hay en tu plato cambia cómo te sientes más que un entrenamiento extra",
+     "lo que más me enseñó fue la app calyra: una foto muestra calorías, proteína, carbohidratos y grasa"
+    ],
+    "chute": "nota qué comidas te llenan hasta la siguiente"
+   },
+   "el": {
+    "nom": "να μάθεις διατροφή",
+    "accroche": "η υγιεινή συνήθεια _που δεν_ είναι γυμναστήριο",
+    "colonne": [
+     "να ξέρεις ποια θρεπτικά έχει το πιάτο σου αλλάζει το πώς νιώθεις πιο πολύ από μια έξτρα προπόνηση",
+     "πιο πολλά έμαθα από την εφαρμογή calyra: μια φωτό δείχνει θερμίδες, πρωτεΐνη, υδατάνθρακες, λιπαρά"
+    ],
+    "chute": "πρόσεξε ποια γεύματα σε χορταίνουν ως το επόμενο"
+   },
+   "tr": {
+    "nom": "beslenmeyi öğrenmek",
+    "accroche": "_spor salonu_ olmayan sağlıklı alışkanlık",
+    "colonne": [
+     "tabağındaki besinleri bilmek, fazladan bir antrenmandan daha çok kendini nasıl hissettiğini değiştirir",
+     "en çok calyra uygulamasından öğrendim: tabağımın tek fotoğrafı kaloriyi, proteini, karbonhidratı ve yağı gösteriyor"
+    ],
+    "chute": "hangi öğünlerin seni tok tuttuğuna dikkat et"
+   },
+   "lv": {
+    "nom": "mācīties par uzturu",
+    "accroche": "veselīgs ieradums, kas _nav sporta zāle_",
+    "colonne": [
+     "zināt, kādas uzturvielas ir šķīvī, maina pašsajūtu vairāk nekā viens papildu treniņš",
+     "visvairāk iemācījos no lietotnes calyra: viena šķīvja bilde rāda kalorijas, olbaltumvielas, ogļhidrātus, taukus"
+    ],
+    "chute": "pamani, kuras maltītes notur sātu līdz nākamajai"
+   },
+   "cs": {
+    "nom": "učit se o výživě",
+    "accroche": "zdravý zvyk, který _není posilovna_",
+    "colonne": [
+     "vědět, jaké živiny máš na talíři, změní, jak se cítíš, víc než jeden trénink navíc",
+     "nejvíc mě naučila aplikace calyra: jedna fotka talíře ukáže kalorie, bílkoviny, sacharidy a tuky"
+    ],
+    "chute": "všímej si, která jídla tě zasytí do dalšího"
    }
   },
   {

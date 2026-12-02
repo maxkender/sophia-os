@@ -1,0 +1,489 @@
+{
+ "compte": "project.saxum",
+ "releve_le": "2026-12-01",
+ "abonnes": 5184,
+ "posts_releves": 60,
+ "note": "Ses 60 derniers posts (Apify, 01/12), tous des diaporamas en anglais, un par jour depuis septembre : des listes de glow-up pour hommes en grilles de quatre photos (chaque photo en double, en diagonale), la légende au centre en blanc cerclé de noir. Deux familles : ses listes de PRODUITS de soin (« How to ascend each feature », 888,1 k ; « These are the best five products to glow up with », 761,7 k ; « Top 5 skin products », 665 k) ont une marque sur chaque photo et des médicaments (trétinoïne, minoxidil, collyre) : pas pour ce podz tant qu'elles ne se refont pas sans marque ; ses listes de CONSEILS (« Glow up tips for white guys » 213,5 k, « … for black guys » 108,4 k, « 24H debloating guide » 57,8 k) : ce podz. Ses photos sont reprises au pixel près (npm run source), ses textes réécrits dans chaque langue, ses marques effacées.",
+ "posts": [
+  {
+   "rang": 1,
+   "url": "https://www.tiktok.com/@project.saxum/photo/7693994541577162017",
+   "publie_le": "2026-10-07",
+   "vues": 888100,
+   "likes": 60500,
+   "enregistrements": 25865,
+   "partages": 1311,
+   "slides": 6,
+   "famille": "produits",
+   "legende": "How to ascend each feature eye edition 🌟",
+   "musique": {
+    "titre": "original sound",
+    "id": "7693625561104534294"
+   }
+  },
+  {
+   "rang": 2,
+   "url": "https://www.tiktok.com/@project.saxum/photo/7688769435380813089",
+   "publie_le": "2026-09-23",
+   "vues": 761700,
+   "likes": 51200,
+   "enregistrements": 20590,
+   "partages": 1548,
+   "slides": 6,
+   "famille": "produits",
+   "legende": "These are the best five products to glow up with 🌟",
+   "musique": {
+    "titre": "suono originale",
+    "id": "7466092279879469846"
+   }
+  },
+  {
+   "rang": 3,
+   "url": "https://www.tiktok.com/@project.saxum/photo/7685837494591524128",
+   "publie_le": "2026-09-15",
+   "vues": 665000,
+   "likes": 38300,
+   "enregistrements": 17172,
+   "partages": 1420,
+   "slides": 6,
+   "famille": "produits",
+   "legende": "These are the 5 best skin products 🌟",
+   "musique": {
+    "titre": "original sound",
+    "id": "7676628417169197855"
+   }
+  },
+  {
+   "rang": 4,
+   "url": "https://www.tiktok.com/@project.saxum/photo/7712186060532354343",
+   "publie_le": "2026-11-25",
+   "vues": 213500,
+   "likes": 10300,
+   "enregistrements": 4215,
+   "partages": 196,
+   "slides": 6,
+   "famille": "conseils",
+   "legende": "Glow up tips for white guys, those are the best 🌟",
+   "musique": {
+    "titre": "Originalton",
+    "id": "7710353262696991520"
+   }
+  },
+  {
+   "rang": 5,
+   "url": "https://www.tiktok.com/@project.saxum/photo/7703231124163595553",
+   "publie_le": "2026-11-01",
+   "vues": 211000,
+   "likes": 14600,
+   "enregistrements": 5673,
+   "partages": 523,
+   "slides": 6,
+   "famille": "produits",
+   "legende": "How to glow up best products of all time 🌟",
+   "musique": {
+    "titre": "original sound",
+    "id": "7537163568383331103"
+   }
+  },
+  {
+   "rang": 6,
+   "url": "https://www.tiktok.com/@project.saxum/photo/7690621581382520097",
+   "publie_le": "2026-09-28",
+   "vues": 155500,
+   "likes": 7148,
+   "enregistrements": 2682,
+   "partages": 118,
+   "slides": 6,
+   "famille": "produits",
+   "legende": "Best underrated tips to glow up 🌟",
+   "musique": {
+    "titre": "som original",
+    "id": "7532662146628717317"
+   }
+  },
+  {
+   "rang": 7,
+   "url": "https://www.tiktok.com/@project.saxum/photo/7695474790529846561",
+   "publie_le": "2026-10-11",
+   "vues": 128000,
+   "likes": 7838,
+   "enregistrements": 4323,
+   "partages": 329,
+   "slides": 7,
+   "famille": "produits",
+   "legende": "How to glow up best morning + night routine 🌟",
+   "musique": {
+    "titre": "original sound",
+    "id": "7544871952779954945"
+   }
+  },
+  {
+   "rang": 8,
+   "url": "https://www.tiktok.com/@project.saxum/photo/7689515007784144160",
+   "publie_le": "2026-09-25",
+   "vues": 124200,
+   "likes": 6528,
+   "enregistrements": 2446,
+   "partages": 175,
+   "slides": 6,
+   "famille": "produits",
+   "legende": "How to glow up, get perfect skin with these combo 🌟",
+   "musique": {
+    "titre": "original sound",
+    "id": "7673216111646624526"
+   }
+  },
+  {
+   "rang": 9,
+   "url": "https://www.tiktok.com/@project.saxum/photo/7709223627253861664",
+   "publie_le": "2026-11-17",
+   "vues": 123600,
+   "likes": 10100,
+   "enregistrements": 4397,
+   "partages": 322,
+   "slides": 6,
+   "famille": "produits",
+   "legende": "those are the best products to glow up easily 🌟",
+   "musique": {
+    "titre": "original sound",
+    "id": "7687345789166684950"
+   }
+  },
+  {
+   "rang": 10,
+   "url": "https://www.tiktok.com/@project.saxum/photo/7696606097372728609",
+   "publie_le": "2026-10-14",
+   "vues": 111700,
+   "likes": 5385,
+   "enregistrements": 1549,
+   "partages": 96,
+   "slides": 6,
+   "famille": "produits",
+   "legende": "Best products of all time to glow up overnight 🌟",
+   "musique": {
+    "titre": "original sound",
+    "id": "7598630513214589718"
+   }
+  },
+  {
+   "rang": 11,
+   "url": "https://www.tiktok.com/@project.saxum/photo/7712928988062043431",
+   "publie_le": "2026-11-27",
+   "vues": 108400,
+   "likes": 7443,
+   "enregistrements": 2765,
+   "partages": 399,
+   "slides": 6,
+   "famille": "conseils",
+   "legende": "Glow up tips for black guys, those are the best 🌟",
+   "musique": {
+    "titre": "оригинальный звук - dynamic.fx",
+    "id": "7712276390024055554"
+   }
+  },
+  {
+   "rang": 12,
+   "url": "https://www.tiktok.com/@project.saxum/photo/7693243741225667873",
+   "publie_le": "2026-10-05",
+   "vues": 97400,
+   "likes": 5971,
+   "enregistrements": 2221,
+   "partages": 157,
+   "slides": 6,
+   "famille": "produits",
+   "legende": "top 5 non cope products in the market for softmaxxing 🌟",
+   "musique": {
+    "titre": "original sound",
+    "id": "7587507485288844054"
+   }
+  },
+  {
+   "rang": 13,
+   "url": "https://www.tiktok.com/@project.saxum/photo/7694370107899858209",
+   "publie_le": "2026-10-08",
+   "vues": 96300,
+   "likes": 6292,
+   "enregistrements": 2508,
+   "partages": 208,
+   "slides": 6,
+   "famille": "produits",
+   "legende": "How to ascend each feature skin edition 🌟",
+   "musique": {
+    "titre": "original sound",
+    "id": "7683247060015762189"
+   }
+  },
+  {
+   "rang": 14,
+   "url": "https://www.tiktok.com/@project.saxum/photo/7688039357755739425",
+   "publie_le": "2026-09-21",
+   "vues": 89700,
+   "likes": 4220,
+   "enregistrements": 1482,
+   "partages": 145,
+   "slides": 5,
+   "famille": "produits",
+   "legende": "How to whiten your teeth best glow up method 🌟",
+   "musique": {
+    "titre": "original sound",
+    "id": "7686259237609147149"
+   }
+  },
+  {
+   "rang": 15,
+   "url": "https://www.tiktok.com/@project.saxum/photo/7704013255005588768",
+   "publie_le": "2026-11-03",
+   "vues": 76500,
+   "likes": 4811,
+   "enregistrements": 1696,
+   "partages": 127,
+   "slides": 6,
+   "famille": "produits",
+   "legende": "best softmaxxing products to glow up with 🌟",
+   "musique": {
+    "titre": "som original",
+    "id": "7517781211297778437"
+   }
+  },
+  {
+   "rang": 16,
+   "url": "https://www.tiktok.com/@project.saxum/photo/7711833701071490343",
+   "publie_le": "2026-11-24",
+   "vues": 63300,
+   "likes": 4314,
+   "enregistrements": 1976,
+   "partages": 175,
+   "slides": 6,
+   "famille": "produits",
+   "legende": "The only 5 products you actually need:\n\n1. Gentle Hydrating Cleanser\n2. Azelaic Acid 10%+\n3. Tretinoin \n4. Barrier Repair Moisturizer\n5. SPF 50+ Sunscreen\n\n#ski",
+   "musique": {
+    "titre": "original sound - projedicx2i",
+    "id": "7652772879583021854"
+   }
+  },
+  {
+   "rang": 17,
+   "url": "https://www.tiktok.com/@project.saxum/photo/7699926993290284320",
+   "publie_le": "2026-10-23",
+   "vues": 58200,
+   "likes": 2353,
+   "enregistrements": 734,
+   "partages": 56,
+   "slides": 7,
+   "famille": "produits",
+   "legende": "How to glow up, ranking famous products in the market 🌟",
+   "musique": {
+    "titre": "Originalton",
+    "id": "7584554488248109846"
+   }
+  },
+  {
+   "rang": 18,
+   "url": "https://www.tiktok.com/@project.saxum/photo/7692128362017393952",
+   "publie_le": "2026-10-02",
+   "vues": 57800,
+   "likes": 3334,
+   "enregistrements": 1407,
+   "partages": 96,
+   "slides": 6,
+   "famille": "produits",
+   "legende": "How to glow up with the best products in the market",
+   "musique": {
+    "titre": "original sound",
+    "id": "7675534275454389025"
+   }
+  },
+  {
+   "rang": 19,
+   "url": "https://www.tiktok.com/@project.saxum/photo/7691742207736368416",
+   "publie_le": "2026-10-01",
+   "vues": 57800,
+   "likes": 3761,
+   "enregistrements": 1366,
+   "partages": 106,
+   "slides": 8,
+   "famille": "conseils",
+   "legende": "24H debloating guide made by Bojack, best way to glow up 🌟",
+   "musique": {
+    "titre": "sonido original",
+    "id": "7669363215532313375"
+   }
+  },
+  {
+   "rang": 20,
+   "url": "https://www.tiktok.com/@project.saxum/photo/7690244952051305760",
+   "publie_le": "2026-09-27",
+   "vues": 55300,
+   "likes": 2490,
+   "enregistrements": 936,
+   "partages": 49,
+   "slides": 6,
+   "famille": "produits",
+   "legende": "best way to glow up by fixing your eye area 🌟",
+   "musique": {
+    "titre": "human nature by madonna",
+    "id": "7654003404851251990"
+   }
+  },
+  {
+   "rang": 21,
+   "url": "https://www.tiktok.com/@project.saxum/photo/7689140329898970401",
+   "publie_le": "2026-09-24",
+   "vues": 54800,
+   "likes": 888,
+   "enregistrements": 160,
+   "partages": 19,
+   "slides": 6,
+   "famille": "produits",
+   "legende": "DON’T do these 5 Mistakes and keep your Skin HEALTY 🍀 | #glowuptips #howtoglowup #tipstoglowup #skincaretips #ascension",
+   "musique": {
+    "titre": "NON MI INNAMORERÓ (Brazilian Remix)",
+    "id": "7677698634461562896"
+   }
+  },
+  {
+   "rang": 22,
+   "url": "https://www.tiktok.com/@project.saxum/photo/7697286787395357985",
+   "publie_le": "2026-10-16",
+   "vues": 50300,
+   "likes": 2044,
+   "enregistrements": 863,
+   "partages": 97,
+   "slides": 6,
+   "famille": "produits",
+   "legende": "Every skincare product and what the do pt. 1 🌟",
+   "musique": {
+    "titre": "original sound",
+    "id": "7304728521392376609"
+   }
+  },
+  {
+   "rang": 23,
+   "url": "https://www.tiktok.com/@project.saxum/photo/7707379012808625440",
+   "publie_le": "2026-11-12",
+   "vues": 33900,
+   "likes": 1556,
+   "enregistrements": 694,
+   "partages": 50,
+   "slides": 5,
+   "famille": "produits",
+   "legende": "how to glow up, these are the only four products u need 🌟",
+   "musique": {
+    "titre": "dont speak slowed",
+    "id": "6940107810155875077"
+   }
+  },
+  {
+   "rang": 24,
+   "url": "https://www.tiktok.com/@project.saxum/photo/7713282056179944743",
+   "publie_le": "2026-11-28",
+   "vues": 33200,
+   "likes": 2089,
+   "enregistrements": 816,
+   "partages": 63,
+   "slides": 6,
+   "famille": "produits",
+   "legende": "These products are the best, look their benefits 🌟",
+   "musique": {
+    "titre": "original sound",
+    "id": "7707005900845845270"
+   }
+  },
+  {
+   "rang": 25,
+   "url": "https://www.tiktok.com/@project.saxum/photo/7704759396911287585",
+   "publie_le": "2026-11-05",
+   "vues": 31600,
+   "likes": 2025,
+   "enregistrements": 653,
+   "partages": 44,
+   "slides": 6,
+   "famille": "conseils",
+   "legende": "best 5 step routine to glow up 🌟",
+   "musique": {
+    "titre": "оригинальный звук",
+    "id": "7656537620637305607"
+   }
+  },
+  {
+   "rang": 26,
+   "url": "https://www.tiktok.com/@project.saxum/photo/7711451769141873952",
+   "publie_le": "2026-11-23",
+   "vues": 29000,
+   "likes": 1901,
+   "enregistrements": 681,
+   "partages": 65,
+   "slides": 6,
+   "famille": "produits",
+   "legende": "How to glow up and improve your eye area 🌟",
+   "musique": {
+    "titre": "eredeti hang",
+    "id": "7616791038337895190"
+   }
+  },
+  {
+   "rang": 27,
+   "url": "https://www.tiktok.com/@project.saxum/photo/7698768918680210720",
+   "publie_le": "2026-10-20",
+   "vues": 28600,
+   "likes": 1005,
+   "enregistrements": 358,
+   "partages": 24,
+   "slides": 6,
+   "famille": "produits",
+   "legende": "how to clear your skin, top 5 things oat 🌟",
+   "musique": {
+    "titre": "orijinal ses",
+    "id": "7684070584019520289"
+   }
+  },
+  {
+   "rang": 28,
+   "url": "https://www.tiktok.com/@project.saxum/photo/7706254048084692257",
+   "publie_le": "2026-11-09",
+   "vues": 28400,
+   "likes": 1289,
+   "enregistrements": 543,
+   "partages": 30,
+   "slides": 6,
+   "famille": "produits",
+   "legende": "best underrated products to glow up 🌟",
+   "musique": {
+    "titre": "son original",
+    "id": "7683837782476720929"
+   }
+  },
+  {
+   "rang": 29,
+   "url": "https://www.tiktok.com/@project.saxum/photo/7706991330148240673",
+   "publie_le": "2026-11-11",
+   "vues": 23200,
+   "likes": 927,
+   "enregistrements": 320,
+   "partages": 21,
+   "slides": 6,
+   "famille": "conseils",
+   "legende": "best morning routine to glow up 🌟",
+   "musique": {
+    "titre": "original sound - 911M3LLR",
+    "id": "7701797526281685782"
+   }
+  },
+  {
+   "rang": 30,
+   "url": "https://www.tiktok.com/@project.saxum/photo/7701073864981286176",
+   "publie_le": "2026-10-26",
+   "vues": 16700,
+   "likes": 634,
+   "enregistrements": 211,
+   "partages": 14,
+   "slides": 7,
+   "famille": "produits",
+   "legende": "How to glow up, ranking famous eye products 🌟",
+   "musique": {
+    "titre": "som original",
+    "id": "7463252293681515269"
+   }
+  }
+ ]
+}

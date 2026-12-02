@@ -1,0 +1,57 @@
+{
+  "source_id": "bsg-o409",
+  "type_bleo": "declinaison",
+  "parent_contenu_id": "569cc148-1143-4987-93ef-30a600fb883f",
+  "titre": "les jeux de société qui rendent plus cultivée sans s'en rendre compte #jeux #culture #pourtoi",
+  "musique_titre": "son original - martin",
+  "musique_url": "https://www.tiktok.com/music/son-original-martin-7513636940659559170",
+  "inspirations": [
+    "569cc148-1143-4987-93ef-30a600fb883f"
+  ],
+  "notes": "G1, déclinaison de 569cc148 (« les jeux de société qui rendent plus cultivée sans s'en rendre compte », génération 0 ; meilleur passage en 4,3 k vues, r 5,89), en français. Famille de mon full test bsg-o324, gagnante. 1re déclinaison. cta A. Jeux neufs, génériques, sans marque (rien de bsg-o324). Routine du 2/12 sur BLEO (par_jour 18 ; angle de placement du label lu avec node ../angle.mjs et appliqué à la slide Sophia ; toute la banque d'images, slide Sophia jamais sur une personne reconnaissable ni sur une appli concurrente ; son en rotation ; validation automatique à 1 h, donc aperçus relus avant dépôt). Jauge : 6 full tests et 12 déclinaisons ; seules les lignes 1 à 6 de la boîte se déclinent, donc 6 déclinaisons et 12 full tests. Lignes sautées : 7, 15 (« backed by science »), 8 et 10 (accroches de plus de 120 caractères), 9 (accroche exigée bancale), 11 (« tinas ai »), 12 (« neurosciences »), 13 (« je notes »), 14 (« ge things »).",
+  "slides": [
+    {
+      "position": 1,
+      "media_id": "424ee481",
+      "texte_overlay": "les jeux de société\nqui rendent plus cultivée\nsans s'en rendre compte",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    },
+    {
+      "position": 2,
+      "media_id": "a5ddeb9c",
+      "texte_overlay": "1. les jeux d'enquête\n\nindices, déduction,\net une soirée entière à réfléchir.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    },
+    {
+      "position": 3,
+      "media_id": "d068a871",
+      "texte_overlay": "2. les mots croisés à deux\n\nle dimanche matin,\nchacune trouve ce que l'autre ignore.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    },
+    {
+      "position": 4,
+      "media_id": "a463ba14",
+      "texte_overlay": "3. le « qui suis-je ? »\n\ndes personnages célèbres sur le front.\non révise l'histoire en riant.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    },
+    {
+      "position": 5,
+      "media_id": "9a951735",
+      "texte_overlay": "4. les jeux de géographie\n\nun globe, des drapeaux,\nla carte du monde devient familière.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    },
+    {
+      "position": 6,
+      "media_id": "1b5495ad",
+      "texte_overlay": "5. les devinettes d'histoire\n\navant, je trouvais l'histoire ennuyeuse.\nmaintenant, j'apprends un truc sur le monde chaque matin. et c'est moi qui pose les questions.",
+      "texte_sophia": "5. les devinettes d'histoire\n\navant, je trouvais l'histoire ennuyeuse.\nmaintenant, j'ouvre l'appli Sophia chaque matin. et c'est moi qui pose les questions.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    },
+    {
+      "position": 7,
+      "media_id": "ca6c46e4",
+      "texte_overlay": "c'est quoi ton jeu préféré ?",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    }
+  ]
+}

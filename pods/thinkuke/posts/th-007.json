@@ -1,0 +1,601 @@
+{
+ "id": "th-007",
+ "type_bleo": "full_test",
+ "source": {
+  "url": "https://www.tiktok.com/@thinkuke/photo/7698401560526589197",
+  "vues": 292700,
+  "publie_le": "2026-10-19",
+  "accroche": "7 niche habits of superintelligent people (variante : 7 niche habits of people who learn fast)"
+ },
+ "titre": {
+  "en": "7 niche habits of people who learn fast",
+  "sr": "7 neobičnih navika ljudi koji brzo uče",
+  "hu": "a gyorsan tanuló emberek 7 különös szokása",
+  "it": "7 abitudini di nicchia di chi impara in fretta",
+  "ro": "7 obiceiuri de nișă ale celor care învață repede",
+  "de": "7 ungewöhnliche Gewohnheiten von schnellen Lernern",
+  "tr": "hızlı öğrenen insanların 7 niş alışkanlığı",
+  "lv": "7 nišas ieradumi cilvēkiem, kas mācās ātri",
+  "pt-BR": "7 hábitos de nicho de quem aprende rápido",
+  "sk": "7 netypických zvykov ľudí, ktorí sa učia rýchlo",
+  "cs": "7 netypických zvyků lidí, kteří se učí rychle",
+  "hr": "7 neobičnih navika ljudi koji brzo uče",
+  "lt": "7 neįprasti greitai besimokančių žmonių įpročiai",
+  "pl": "7 niszowych nawyków ludzi, którzy szybko się uczą"
+ },
+ "legendes": {
+  "en": "#learning #studytips #brainreset #habits #selfimprovement",
+  "sr": "#licnirazvoj #navike #samorazvoj #ucenje #hobi",
+  "hu": "#önfejlesztés #szokások #személyiségfejlesztés #tanulás #hobbi",
+  "it": "#crescitapersonale #abitudini #miglioramentopersonale #imparare #hobby",
+  "ro": "#dezvoltarepersonala #obiceiuri #autodezvoltare #invatare #hobby",
+  "de": "#persönlichkeitsentwicklung #gewohnheiten #selbstverbesserung #lernen #hobbies",
+  "tr": "#kişiselgelişim #alışkanlıklar #kendinigeliştir #öğrenme #hobi",
+  "lv": "#pašattīstība #ieradumi #personībasizaugsme #mācīšanās #hobiji",
+  "pt-BR": "#desenvolvimentopessoal #habitos #autoconhecimento #aprendizado #hobbies",
+  "sk": "#osobnyrozvoj #zvyky #sebazdokonalovanie #ucenie #hobby",
+  "cs": "#osobnirozvoj #zvyky #seberozvoj #uceni #konicky",
+  "hr": "#osobnirazvoj #navike #samorazvoj #ucenje #hobi",
+  "lt": "#asmeninistobulejimas #iprociai #saviugda #mokymasis #hobis",
+  "pl": "#rozwojosobisty #nawyki #samorozwoj #nauka #hobby"
+ },
+ "musique": {
+  "titre": "original sound",
+  "url": "https://www.tiktok.com/music/original-sound-7338361942392048385"
+ },
+ "notes": "Full test (boîte vide, 1/12) dans sa famille prouvée « N niche habits of … » (292,7 k le 19/10), variante « people who learn fast » (AGENT.md) ; 8 slides (le dépôt à 9 slides est refusé par l'OS, HTTP 546) ; habitudes à nous. Sources : les « cinq pourquoi » de Sakichi Toyoda, règle du Toyota Production System (Taiichi Ohno, 1978) ; dessiner pour retenir : Wammes, Meade et Fernandes, « The drawing effect », Quarterly Journal of Experimental Psychology, 2016 ; repos calme juste après l'apprentissage : Dewar, Alber, Butler, Cowan et Della Sala, Psychological Science, 2012. Artura en dernière habitude (« art before the news »). 14 langues traduites à la main (1/12).",
+ "oeuvres": {
+  "images/oeuvres/traversee-delaware.jpg": {
+   "musee": "The Met",
+   "id": "11417",
+   "titre": "Washington Crossing the Delaware",
+   "artiste": "Emanuel Leutze",
+   "date": "1851",
+   "url": "https://www.metmuseum.org/art/collection/search/11417"
+  },
+  "images/oeuvres/golfe-marseille.jpg": {
+   "musee": "The Met",
+   "id": "435872",
+   "titre": "The Gulf of Marseille Seen from L'Estaque",
+   "artiste": "Paul Cézanne",
+   "date": "ca. 1885",
+   "url": "https://www.metmuseum.org/art/collection/search/435872"
+  },
+  "images/oeuvres/maison-murs-lezardes.jpg": {
+   "musee": "The Met",
+   "id": "435874",
+   "titre": "The House with the Cracked Walls",
+   "artiste": "Paul Cézanne",
+   "date": "1892–94",
+   "url": "https://www.metmuseum.org/art/collection/search/435874"
+  },
+  "images/oeuvres/piazza-guardi.jpg": {
+   "musee": "The Met",
+   "id": "436597",
+   "titre": "Piazza San Marco",
+   "artiste": "Francesco Guardi",
+   "date": "late 1760s",
+   "url": "https://www.metmuseum.org/art/collection/search/436597"
+  },
+  "images/oeuvres/fille-guirlande.jpg": {
+   "musee": "The Met",
+   "id": "435971",
+   "titre": "Girl Weaving a Garland",
+   "artiste": "Camille Corot",
+   "date": "1860–65",
+   "url": "https://www.metmuseum.org/art/collection/search/435971"
+  },
+  "images/oeuvres/coucher-arbonne.jpg": {
+   "musee": "The Met",
+   "id": "437520",
+   "titre": "Sunset near Arbonne",
+   "artiste": "Théodore Rousseau",
+   "date": "ca. 1860–65",
+   "url": "https://www.metmuseum.org/art/collection/search/437520"
+  },
+  "images/oeuvres/eugene-murer.jpg": {
+   "musee": "The Met",
+   "id": "438011",
+   "titre": "Eugène Murer (Hyacinthe-Eugène Meunier, 1841–1906)",
+   "artiste": "Auguste Renoir",
+   "date": "1877",
+   "url": "https://www.metmuseum.org/art/collection/search/438011"
+  },
+  "images/oeuvres/juan-de-pareja.jpg": {
+   "musee": "The Met",
+   "id": "437869",
+   "titre": "Juan de Pareja (ca. 1608–1670)",
+   "artiste": "Velázquez (Diego Rodríguez de Silva y Velázquez)",
+   "date": "1650",
+   "url": "https://www.metmuseum.org/art/collection/search/437869"
+  }
+ },
+ "slides": [
+  {
+   "type": "couverture",
+   "image": "images/oeuvres/traversee-delaware.jpg",
+   "en": {
+    "titre": "7 niche habits of\npeople who learn fast",
+    "legende": "(steal them)"
+   },
+   "sr": {
+    "titre": "7 neobičnih navika\nljudi koji brzo uče",
+    "legende": "(ukradi ih)"
+   },
+   "hu": {
+    "titre": "a gyorsan tanuló emberek\n7 különös szokása",
+    "legende": "(lopd el őket)"
+   },
+   "it": {
+    "titre": "7 abitudini di nicchia\ndi chi impara in fretta",
+    "legende": "(rubale)"
+   },
+   "ro": {
+    "titre": "7 obiceiuri de nișă\nale celor care învață repede",
+    "legende": "(fură-le)"
+   },
+   "de": {
+    "titre": "7 ungewöhnliche Gewohnheiten\nvon schnellen Lernern",
+    "legende": "(klau sie)"
+   },
+   "tr": {
+    "titre": "hızlı öğrenen insanların\n7 niş alışkanlığı",
+    "legende": "(çal bunları)"
+   },
+   "lv": {
+    "titre": "7 nišas ieradumi\ncilvēkiem, kas mācās ātri",
+    "legende": "(nozodz tos)"
+   },
+   "pt-BR": {
+    "titre": "7 hábitos de nicho\nde quem aprende rápido",
+    "legende": "(roube)"
+   },
+   "sk": {
+    "titre": "7 netypických zvykov\nľudí, ktorí sa učia rýchlo",
+    "legende": "(ukradni ich)"
+   },
+   "cs": {
+    "titre": "7 netypických zvyků\nlidí, kteří se učí rychle",
+    "legende": "(ukradni je)"
+   },
+   "hr": {
+    "titre": "7 neobičnih navika\nljudi koji brzo uče",
+    "legende": "(ukradi ih)"
+   },
+   "lt": {
+    "titre": "7 neįprasti greitai\nbesimokančių žmonių įpročiai",
+    "legende": "(pasivok)"
+   },
+   "pl": {
+    "titre": "7 niszowych nawyków\nludzi, którzy szybko się uczą",
+    "legende": "(ukradnij je)"
+   }
+  },
+  {
+   "type": "habitude",
+   "image": "images/oeuvres/golfe-marseille.jpg",
+   "mise": "large",
+   "en": {
+    "titre": "the five whys",
+    "texte": "when something breaks, they ask \"why?\" five times in a row. toyota made it a rule on its factory floors. the fifth answer is usually the real problem."
+   },
+   "sr": {
+    "titre": "pet puta „zašto“",
+    "texte": "kad se nešto pokvari, pitaju „zašto?“ pet puta zaredom. tojota je to uvela kao pravilo u svojim fabrikama. peti odgovor je obično pravi problem."
+   },
+   "hu": {
+    "titre": "az öt miért",
+    "texte": "ha valami elromlik, ötször egymás után megkérdezik: „miért?“ a toyota ezt szabállyá tette a gyáraiban. az ötödik válasz általában az igazi probléma."
+   },
+   "it": {
+    "titre": "i cinque perché",
+    "texte": "quando qualcosa si rompe, chiedono \"perché?\" cinque volte di fila. toyota ne ha fatto una regola nelle sue fabbriche. la quinta risposta di solito è il vero problema."
+   },
+   "ro": {
+    "titre": "cei cinci „de ce“",
+    "texte": "când ceva se strică, întreabă „de ce?“ de cinci ori la rând. toyota a făcut din asta o regulă în fabricile sale. al cincilea răspuns e de obicei adevărata problemă."
+   },
+   "de": {
+    "titre": "die fünf Warums",
+    "texte": "wenn etwas kaputtgeht, fragen sie fünfmal hintereinander „warum?“. Toyota hat das in seinen Fabriken zur Regel gemacht. die fünfte Antwort ist meistens das echte Problem."
+   },
+   "tr": {
+    "titre": "beş kez neden",
+    "texte": "bir şey bozulduğunda art arda beş kez „neden?“ diye sorarlar. toyota bunu fabrikalarında kural yaptı. beşinci cevap genellikle asıl sorundur."
+   },
+   "lv": {
+    "titre": "pieci „kāpēc“",
+    "texte": "kad kaut kas saplīst, viņi piecas reizes pēc kārtas jautā: „kāpēc?“ toyota to padarīja par noteikumu savās rūpnīcās. piektā atbilde parasti ir īstā problēma."
+   },
+   "pt-BR": {
+    "titre": "os cinco porquês",
+    "texte": "quando algo quebra, eles perguntam \"por quê?\" cinco vezes seguidas. a toyota transformou isso em regra nas suas fábricas. a quinta resposta costuma ser o problema de verdade."
+   },
+   "sk": {
+    "titre": "päť otázok prečo",
+    "texte": "keď sa niečo pokazí, päťkrát za sebou sa spýtajú „prečo?“. toyota to zaviedla ako pravidlo vo svojich továrňach. piata odpoveď je zvyčajne skutočný problém."
+   },
+   "cs": {
+    "titre": "pět otázek proč",
+    "texte": "když se něco pokazí, pětkrát za sebou se zeptají „proč?“. toyota to zavedla jako pravidlo ve svých továrnách. pátá odpověď je obvykle skutečný problém."
+   },
+   "hr": {
+    "titre": "pet puta „zašto“",
+    "texte": "kad se nešto pokvari, pitaju „zašto?“ pet puta zaredom. toyota je to uvela kao pravilo u svojim tvornicama. peti odgovor obično je pravi problem."
+   },
+   "lt": {
+    "titre": "penki „kodėl“",
+    "texte": "kai kas nors sugenda, jie penkis kartus iš eilės klausia „kodėl?“. toyota tai pavertė taisykle savo gamyklose. penktas atsakymas paprastai ir yra tikroji problema."
+   },
+   "pl": {
+    "titre": "pięć razy „dlaczego“",
+    "texte": "kiedy coś się psuje, pytają „dlaczego?“ pięć razy z rzędu. toyota zrobiła z tego zasadę w swoich fabrykach. piąta odpowiedź to zwykle prawdziwy problem."
+   }
+  },
+  {
+   "type": "habitude",
+   "image": "images/oeuvres/maison-murs-lezardes.jpg",
+   "mise": "colonne",
+   "en": {
+    "titre": "naming what they see",
+    "texte": "they learn the names of the trees, birds and stars around them. a walk stops being a green blur and turns into a place full of things they know."
+   },
+   "sr": {
+    "titre": "imenovanje onoga što vide",
+    "texte": "uče imena drveća, ptica i zvezda oko sebe. šetnja prestaje da bude zelena mrlja i postaje mesto puno stvari koje poznaju."
+   },
+   "hu": {
+    "titre": "néven nevezni, amit látnak",
+    "texte": "megtanulják a körülöttük lévő fák, madarak és csillagok nevét. egy séta így már nem zöld massza, hanem ismerős dolgokkal teli hely."
+   },
+   "it": {
+    "titre": "dare un nome a ciò che vedono",
+    "texte": "imparano i nomi degli alberi, degli uccelli e delle stelle intorno a loro. una passeggiata smette di essere una macchia verde e diventa un posto pieno di cose che conoscono."
+   },
+   "ro": {
+    "titre": "să numească ce văd",
+    "texte": "învață numele copacilor, păsărilor și stelelor din jurul lor. o plimbare nu mai e o pată verde, ci un loc plin de lucruri pe care le cunosc."
+   },
+   "de": {
+    "titre": "benennen, was sie sehen",
+    "texte": "sie lernen die Namen der Bäume, Vögel und Sterne um sie herum. ein Spaziergang ist dann kein grüner Brei mehr, sondern ein Ort voller Dinge, die sie kennen."
+   },
+   "tr": {
+    "titre": "gördüklerine isim vermek",
+    "texte": "etraflarındaki ağaçların, kuşların ve yıldızların adlarını öğrenirler. yürüyüş yeşil bir bulanıklık olmaktan çıkar, tanıdık şeylerle dolu bir yere dönüşür."
+   },
+   "lv": {
+    "titre": "nosaukt to, ko redz",
+    "texte": "viņi iemācās apkārtējo koku, putnu un zvaigžņu nosaukumus. pastaiga vairs nav zaļš plankums, bet vieta, kas pilna ar pazīstamām lietām."
+   },
+   "pt-BR": {
+    "titre": "dar nome ao que veem",
+    "texte": "eles aprendem os nomes das árvores, dos pássaros e das estrelas ao redor. uma caminhada deixa de ser um borrão verde e vira um lugar cheio de coisas que eles conhecem."
+   },
+   "sk": {
+    "titre": "pomenovať, čo vidia",
+    "texte": "učia sa mená stromov, vtákov a hviezd okolo seba. prechádzka prestane byť zelenou šmuhou a zmení sa na miesto plné vecí, ktoré poznajú."
+   },
+   "cs": {
+    "titre": "pojmenovat, co vidí",
+    "texte": "učí se jména stromů, ptáků a hvězd kolem sebe. procházka přestane být zelenou šmouhou a změní se v místo plné věcí, které znají."
+   },
+   "hr": {
+    "titre": "imenovanje onoga što vide",
+    "texte": "uče imena stabala, ptica i zvijezda oko sebe. šetnja prestaje biti zelena mrlja i postaje mjesto puno stvari koje poznaju."
+   },
+   "lt": {
+    "titre": "įvardyti, ką mato",
+    "texte": "jie išmoksta aplinkinių medžių, paukščių ir žvaigždžių pavadinimus. pasivaikščiojimas tampa ne žalia dėme, o vieta, pilna pažįstamų dalykų."
+   },
+   "pl": {
+    "titre": "nazywanie tego, co widzą",
+    "texte": "uczą się nazw drzew, ptaków i gwiazd wokół siebie. spacer przestaje być zieloną plamą i staje się miejscem pełnym rzeczy, które znają."
+   }
+  },
+  {
+   "type": "habitude",
+   "image": "images/oeuvres/piazza-guardi.jpg",
+   "mise": "large",
+   "en": {
+    "titre": "the news from 100 years ago",
+    "texte": "sometimes they read old newspapers from the same date a century ago. the panics, the ads, the predictions. it's the fastest way to stop believing today is special."
+   },
+   "sr": {
+    "titre": "vesti od pre 100 godina",
+    "texte": "ponekad čitaju stare novine od istog datuma pre jednog veka. panike, reklame, predviđanja. to je najbrži lek za uverenje da je današnjica posebna."
+   },
+   "hu": {
+    "titre": "a 100 évvel ezelőtti hírek",
+    "texte": "néha elolvassák a pontosan száz évvel korábbi újságokat. a pánikokat, a reklámokat, a jóslatokat. ez a leggyorsabb gyógymód arra, hogy azt higgyük, a ma különleges."
+   },
+   "it": {
+    "titre": "le notizie di 100 anni fa",
+    "texte": "a volte leggono i giornali di un secolo fa, dello stesso giorno. i panici, le pubblicità, le previsioni. è la cura più veloce per chi pensa che oggi sia speciale."
+   },
+   "ro": {
+    "titre": "știrile de acum 100 de ani",
+    "texte": "uneori citesc ziare vechi din aceeași zi, cu un secol în urmă. panicile, reclamele, previziunile. e cel mai rapid leac pentru ideea că azi e o zi specială."
+   },
+   "de": {
+    "titre": "die Nachrichten von vor 100 Jahren",
+    "texte": "manchmal lesen sie alte Zeitungen vom selben Tag vor hundert Jahren. die Panik, die Werbung, die Prognosen. das beste Mittel gegen den Glauben, dass heute etwas Besonderes ist."
+   },
+   "tr": {
+    "titre": "100 yıl önceki haberler",
+    "texte": "bazen yüz yıl önce aynı tarihte çıkmış eski gazeteleri okurlar. panikler, reklamlar, tahminler. bugünün özel olduğunu düşünmenin en hızlı ilacı budur."
+   },
+   "lv": {
+    "titre": "ziņas pirms 100 gadiem",
+    "texte": "dažreiz viņi lasa vecas avīzes no tā paša datuma pirms simts gadiem. paniku, reklāmas, prognozes. tās ir ātrākās zāles pret domu, ka šodiena ir īpaša."
+   },
+   "pt-BR": {
+    "titre": "as notícias de 100 anos atrás",
+    "texte": "às vezes eles leem jornais antigos da mesma data, um século atrás. os pânicos, os anúncios, as previsões. é a cura mais rápida para achar que hoje é especial."
+   },
+   "sk": {
+    "titre": "správy spred 100 rokov",
+    "texte": "niekedy si prečítajú staré noviny z toho istého dňa pred sto rokmi. paniky, reklamy, predpovede. je to najrýchlejší liek na pocit, že dnešok je výnimočný."
+   },
+   "cs": {
+    "titre": "zprávy před 100 lety",
+    "texte": "občas si přečtou staré noviny ze stejného dne před sto lety. paniky, reklamy, předpovědi. je to nejrychlejší lék na pocit, že dnešek je výjimečný."
+   },
+   "hr": {
+    "titre": "vijesti od prije 100 godina",
+    "texte": "ponekad čitaju stare novine od istog datuma prije jednog stoljeća. panike, reklame, predviđanja. to je najbrži lijek za uvjerenje da je današnjica posebna."
+   },
+   "lt": {
+    "titre": "naujienos prieš 100 metų",
+    "texte": "kartais jie skaito senus tos pačios dienos laikraščius prieš šimtą metų. panikas, reklamas, prognozes. tai greičiausi vaistai nuo minties, kad šiandiena yra ypatinga."
+   },
+   "pl": {
+    "titre": "wiadomości sprzed 100 lat",
+    "texte": "czasem czytają stare gazety z tego samego dnia sprzed stu lat. paniki, reklamy, przepowiednie. to najszybsze lekarstwo na myślenie, że dzisiejsze czasy są wyjątkowe."
+   }
+  },
+  {
+   "type": "habitude",
+   "image": "images/oeuvres/fille-guirlande.jpg",
+   "mise": "colonne",
+   "en": {
+    "titre": "drawing to remember",
+    "texte": "they sketch what they want to remember, even badly. in one study, people recalled words they had drawn far better than words they had written down."
+   },
+   "sr": {
+    "titre": "crtanje da bi zapamtili",
+    "texte": "skiciraju ono što žele da zapamte, čak i loše. u jednoj studiji ljudi su mnogo bolje pamtili reči koje su nacrtali nego one koje su zapisali."
+   },
+   "hu": {
+    "titre": "rajzolni, hogy emlékezzenek",
+    "texte": "lerajzolják, amire emlékezni akarnak, akár csúnyán is. egy kutatásban az emberek sokkal jobban emlékeztek a lerajzolt szavakra, mint a leírtakra."
+   },
+   "it": {
+    "titre": "disegnare per ricordare",
+    "texte": "fanno uno schizzo di ciò che vogliono ricordare, anche fatto male. in uno studio, le persone ricordavano le parole disegnate molto meglio di quelle scritte."
+   },
+   "ro": {
+    "titre": "desenează ca să țină minte",
+    "texte": "schițează ce vor să țină minte, chiar și urât. într-un studiu, oamenii și-au amintit mult mai bine cuvintele desenate decât pe cele scrise."
+   },
+   "de": {
+    "titre": "zeichnen, um sich zu erinnern",
+    "texte": "sie skizzieren, was sie sich merken wollen, auch wenn es schlecht aussieht. in einer Studie erinnerten sich Leute viel besser an gezeichnete Wörter als an aufgeschriebene."
+   },
+   "tr": {
+    "titre": "hatırlamak için çizmek",
+    "texte": "hatırlamak istediklerini kötü de olsa çizerler. bir araştırmada insanlar çizdikleri kelimeleri, yazdıklarından çok daha iyi hatırladı."
+   },
+   "lv": {
+    "titre": "zīmēt, lai atcerētos",
+    "texte": "viņi uzskicē to, ko grib atcerēties, pat ja slikti. vienā pētījumā cilvēki daudz labāk atcerējās uzzīmētus vārdus nekā uzrakstītus."
+   },
+   "pt-BR": {
+    "titre": "desenhar para lembrar",
+    "texte": "eles rabiscam o que querem lembrar, mesmo que mal. num estudo, as pessoas lembraram muito melhor das palavras que desenharam do que das que escreveram."
+   },
+   "sk": {
+    "titre": "kresliť, aby si zapamätali",
+    "texte": "načrtnú si to, čo si chcú zapamätať, aj keď zle. v jednej štúdii si ľudia nakreslené slová pamätali oveľa lepšie než napísané."
+   },
+   "cs": {
+    "titre": "kreslit, aby si zapamatovali",
+    "texte": "načrtnou si to, co si chtějí zapamatovat, i když špatně. v jedné studii si lidé nakreslená slova pamatovali mnohem líp než napsaná."
+   },
+   "hr": {
+    "titre": "crtanje da bi zapamtili",
+    "texte": "skiciraju ono što žele zapamtiti, čak i loše. u jednom istraživanju ljudi su puno bolje pamtili riječi koje su nacrtali nego one koje su zapisali."
+   },
+   "lt": {
+    "titre": "piešti, kad prisimintų",
+    "texte": "jie nupiešia tai, ką nori prisiminti, net jei prastai. viename tyrime žmonės daug geriau prisiminė nupieštus žodžius nei užrašytus."
+   },
+   "pl": {
+    "titre": "rysowanie, żeby zapamiętać",
+    "texte": "szkicują to, co chcą zapamiętać, nawet jeśli brzydko. w jednym badaniu ludzie dużo lepiej pamiętali słowa, które narysowali, niż te, które zapisali."
+   }
+  },
+  {
+   "type": "habitude",
+   "image": "images/oeuvres/coucher-arbonne.jpg",
+   "mise": "large",
+   "en": {
+    "titre": "ten quiet minutes",
+    "texte": "after learning something new, they sit for ten minutes with no phone. in experiments, a short quiet rest right after learning helped people remember more later."
+   },
+   "sr": {
+    "titre": "deset minuta tišine",
+    "texte": "kad nauče nešto novo, sede deset minuta bez telefona. u eksperimentima je kratak miran odmor odmah posle učenja pomogao ljudima da kasnije zapamte više."
+   },
+   "hu": {
+    "titre": "tíz csendes perc",
+    "texte": "miután valami újat tanultak, tíz percig ülnek telefon nélkül. kísérletekben egy rövid, csendes pihenő közvetlenül a tanulás után segített, hogy később többre emlékezzenek."
+   },
+   "it": {
+    "titre": "dieci minuti di silenzio",
+    "texte": "dopo aver imparato qualcosa di nuovo, restano dieci minuti seduti senza telefono. negli esperimenti, un breve riposo in silenzio subito dopo lo studio aiutava a ricordare di più."
+   },
+   "ro": {
+    "titre": "zece minute de liniște",
+    "texte": "după ce învață ceva nou, stau zece minute fără telefon. în experimente, o scurtă pauză în liniște imediat după învățat i-a ajutat pe oameni să-și amintească mai mult."
+   },
+   "de": {
+    "titre": "zehn stille Minuten",
+    "texte": "nachdem sie etwas Neues gelernt haben, sitzen sie zehn Minuten ohne Handy da. in Experimenten half eine kurze, stille Pause direkt nach dem Lernen, sich später mehr zu merken."
+   },
+   "tr": {
+    "titre": "on sessiz dakika",
+    "texte": "yeni bir şey öğrendikten sonra on dakika telefonsuz otururlar. deneylerde, öğrenmenin hemen ardından kısa ve sessiz bir dinlenme, insanların sonra daha çok hatırlamasını sağladı."
+   },
+   "lv": {
+    "titre": "desmit klusas minūtes",
+    "texte": "pēc kaut kā jauna iemācīšanās viņi desmit minūtes sēž bez telefona. eksperimentos īsa, klusa atpūta tūlīt pēc mācīšanās palīdzēja cilvēkiem vēlāk atcerēties vairāk."
+   },
+   "pt-BR": {
+    "titre": "dez minutos de silêncio",
+    "texte": "depois de aprender algo novo, eles ficam dez minutos sem celular. em experimentos, um descanso curto e em silêncio logo depois de estudar ajudou as pessoas a lembrar mais."
+   },
+   "sk": {
+    "titre": "desať tichých minút",
+    "texte": "keď sa naučia niečo nové, desať minút sedia bez telefónu. v experimentoch krátky tichý odpočinok hneď po učení pomohol ľuďom neskôr si zapamätať viac."
+   },
+   "cs": {
+    "titre": "deset tichých minut",
+    "texte": "když se naučí něco nového, deset minut sedí bez telefonu. v experimentech krátký tichý odpočinek hned po učení pomohl lidem si později zapamatovat víc."
+   },
+   "hr": {
+    "titre": "deset minuta tišine",
+    "texte": "kad nauče nešto novo, sjede deset minuta bez mobitela. u eksperimentima je kratak miran odmor odmah nakon učenja pomogao ljudima da kasnije zapamte više."
+   },
+   "lt": {
+    "titre": "dešimt tylių minučių",
+    "texte": "išmokę ką nors naujo, jie dešimt minučių pasėdi be telefono. eksperimentuose trumpas tylus poilsis iškart po mokymosi padėjo žmonėms vėliau prisiminti daugiau."
+   },
+   "pl": {
+    "titre": "dziesięć cichych minut",
+    "texte": "kiedy nauczą się czegoś nowego, siedzą dziesięć minut bez telefonu. w eksperymentach krótki, cichy odpoczynek zaraz po nauce pomagał ludziom później zapamiętać więcej."
+   }
+  },
+  {
+   "type": "habitude",
+   "image": "images/oeuvres/eugene-murer.jpg",
+   "mise": "colonne",
+   "en": {
+    "titre": "two books that disagree",
+    "texte": "on any big topic, they read two books that disagree. one book gives you an opinion. two give you the argument, and the argument is where the thinking happens."
+   },
+   "sr": {
+    "titre": "dve knjige koje se ne slažu",
+    "texte": "o svakoj velikoj temi čitaju dve knjige koje se ne slažu. jedna knjiga ti daje mišljenje. dve ti daju raspravu, a u raspravi se zapravo razmišlja."
+   },
+   "hu": {
+    "titre": "két könyv, amelyek vitáznak",
+    "texte": "minden nagy témáról elolvasnak két könyvet, amelyek nem értenek egyet. egy könyv véleményt ad. kettő vitát, és a gondolkodás a vitában történik."
+   },
+   "it": {
+    "titre": "due libri in disaccordo",
+    "texte": "su ogni grande tema leggono due libri che non sono d'accordo. un libro ti dà un'opinione. due ti danno il dibattito, ed è lì che si pensa davvero."
+   },
+   "ro": {
+    "titre": "două cărți care se contrazic",
+    "texte": "despre orice subiect mare citesc două cărți care se contrazic. o carte îți dă o opinie. două îți dau dezbaterea, iar gândirea adevărată se întâmplă în dezbatere."
+   },
+   "de": {
+    "titre": "zwei Bücher, die sich widersprechen",
+    "texte": "zu jedem großen Thema lesen sie zwei Bücher, die sich widersprechen. ein Buch gibt dir eine Meinung. zwei geben dir die Debatte, und in der Debatte passiert das Denken."
+   },
+   "tr": {
+    "titre": "birbirine karşı çıkan iki kitap",
+    "texte": "her büyük konuda birbirine katılmayan iki kitap okurlar. bir kitap sana bir fikir verir. iki kitap tartışmayı verir, düşünmek de tartışmada olur."
+   },
+   "lv": {
+    "titre": "divas grāmatas, kas nepiekrīt",
+    "texte": "par katru lielu tēmu viņi izlasa divas grāmatas, kas viena otrai nepiekrīt. viena grāmata dod viedokli. divas dod strīdu, un domāšana notiek tieši strīdā."
+   },
+   "pt-BR": {
+    "titre": "dois livros que discordam",
+    "texte": "sobre qualquer grande tema, eles leem dois livros que discordam. um livro te dá uma opinião. dois te dão o debate, e é no debate que o pensamento acontece."
+   },
+   "sk": {
+    "titre": "dve knihy, ktoré nesúhlasia",
+    "texte": "o každej veľkej téme si prečítajú dve knihy, ktoré spolu nesúhlasia. jedna kniha ti dá názor. dve ti dajú spor, a práve v spore sa myslí."
+   },
+   "cs": {
+    "titre": "dvě knihy, které nesouhlasí",
+    "texte": "o každém velkém tématu si přečtou dvě knihy, které spolu nesouhlasí. jedna kniha ti dá názor. dvě ti dají spor, a právě ve sporu se myslí."
+   },
+   "hr": {
+    "titre": "dvije knjige koje se ne slažu",
+    "texte": "o svakoj velikoj temi čitaju dvije knjige koje se ne slažu. jedna knjiga daje ti mišljenje. dvije ti daju raspravu, a u raspravi se zapravo razmišlja."
+   },
+   "lt": {
+    "titre": "dvi nesutariančios knygos",
+    "texte": "kiekviena didele tema jie perskaito dvi viena kitai prieštaraujančias knygas. viena knyga duoda nuomonę. dvi duoda ginčą, o mąstymas vyksta būtent ginče."
+   },
+   "pl": {
+    "titre": "dwie książki, które się spierają",
+    "texte": "na każdy ważny temat czytają dwie książki, które się nie zgadzają. jedna książka daje ci opinię. dwie dają ci spór, a myślenie dzieje się właśnie w sporze."
+   }
+  },
+  {
+   "type": "artura",
+   "image": "images/oeuvres/juan-de-pareja.jpg",
+   "en": {
+    "titre": "art before the news",
+    "texte": "before opening the news, they open one painting and its story. five minutes of beauty and history to start the day, instead of five minutes of panic."
+   },
+   "sr": {
+    "titre": "umetnost pre vesti",
+    "texte": "pre nego što otvore vesti, otvore jednu sliku i njenu priču. pet minuta lepote i istorije za početak dana, umesto pet minuta panike."
+   },
+   "hu": {
+    "titre": "művészet a hírek előtt",
+    "texte": "mielőtt megnyitnák a híreket, megnyitnak egy festményt és a történetét. öt perc szépség és történelem a nap elején öt perc pánik helyett."
+   },
+   "it": {
+    "titre": "l'arte prima delle notizie",
+    "texte": "prima di aprire le notizie, aprono un quadro e la sua storia. cinque minuti di bellezza e di storia per iniziare la giornata, invece di cinque minuti di panico."
+   },
+   "ro": {
+    "titre": "arta înaintea știrilor",
+    "texte": "înainte să deschidă știrile, deschid un tablou și povestea lui. cinci minute de frumusețe și istorie la începutul zilei, în loc de cinci minute de panică."
+   },
+   "de": {
+    "titre": "Kunst vor den Nachrichten",
+    "texte": "bevor sie die Nachrichten öffnen, öffnen sie ein Gemälde und seine Geschichte. fünf Minuten Schönheit und Geschichte zum Start in den Tag statt fünf Minuten Panik."
+   },
+   "tr": {
+    "titre": "haberlerden önce sanat",
+    "texte": "haberleri açmadan önce bir tablo ve hikâyesini açarlar. güne beş dakikalık panik yerine beş dakikalık güzellik ve tarihle başlarlar."
+   },
+   "lv": {
+    "titre": "māksla pirms ziņām",
+    "texte": "pirms atvērt ziņas, viņi atver vienu gleznu un tās stāstu. piecas minūtes skaistuma un vēstures dienas sākumā, nevis piecas minūtes panikas."
+   },
+   "pt-BR": {
+    "titre": "arte antes das notícias",
+    "texte": "antes de abrir as notícias, eles abrem uma pintura e a sua história. cinco minutos de beleza e história para começar o dia, em vez de cinco minutos de pânico."
+   },
+   "sk": {
+    "titre": "umenie pred správami",
+    "texte": "skôr než otvoria správy, otvoria jeden obraz a jeho príbeh. päť minút krásy a histórie na začiatok dňa namiesto piatich minút paniky."
+   },
+   "cs": {
+    "titre": "umění před zprávami",
+    "texte": "než otevřou zprávy, otevřou jeden obraz a jeho příběh. pět minut krásy a historie na začátek dne místo pěti minut paniky."
+   },
+   "hr": {
+    "titre": "umjetnost prije vijesti",
+    "texte": "prije nego što otvore vijesti, otvore jednu sliku i njezinu priču. pet minuta ljepote i povijesti za početak dana, umjesto pet minuta panike."
+   },
+   "lt": {
+    "titre": "menas prieš naujienas",
+    "texte": "prieš atsidarydami naujienas, jie atsidaro vieną paveikslą ir jo istoriją. penkios minutės grožio ir istorijos dienos pradžiai vietoj penkių minučių panikos."
+   },
+   "pl": {
+    "titre": "sztuka przed wiadomościami",
+    "texte": "zanim otworzą wiadomości, otwierają jeden obraz i jego historię. pięć minut piękna i historii na początek dnia zamiast pięciu minut paniki."
+   }
+  }
+ ]
+}

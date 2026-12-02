@@ -1,0 +1,51 @@
+{
+ "source_id": "am-o518",
+ "type_bleo": "declinaison",
+ "parent_contenu_id": "3689b8c9-377a-4656-922f-348a2f7d5569",
+ "titre": "Late nights that quietly reshape a man #men #life #growth #nights #truth",
+ "musique_titre": "boohoo",
+ "musique_url": "https://www.tiktok.com/music/boohoo-7228135360868649774",
+ "inspirations": [
+  "3689b8c9-377a-4656-922f-348a2f7d5569"
+ ],
+ "notes": "cta A. CTA : A = conseil « use a micro-learning app like the Sophia app », dernier item ; B = 1re personne, dernier item ; C = un item parmi d'autres au milieu, « on the Sophia app ». BLEO, 02/12. Déclinaison G2 de la ligne 2 de la boîte (parent 3689b8c9 = notre am-o243 ; 2e déclinaison après am-o488). Promesse reformulée. Même format « N. la nuit… » + une ligne. Items neufs, ni de am-o243 ni de am-o488. reference_url de am-o243 (1 à 6) vérifiées en 200. Toute la banque, sans tri de fond (Adrien, 17/11) ; images neuves (aucune déjà livrée par le podz, aucune partagée avec un autre post du jour) ; slide Sophia sans personne.  Angle de placement du label (node ../angle.mjs, 02/12) appliqué à la slide Sophia — sinon : être celui qui est intéressant dans la pièce.",
+ "slides": [
+  {
+   "position": 1,
+   "media_id": "834e655b",
+   "texte_overlay": "Late nights that quietly\nreshape a man",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7702139045513530631/1.jpg"
+  },
+  {
+   "position": 2,
+   "media_id": "6cf1ca65",
+   "texte_overlay": "1. The night the call came\n\nHe drove there without thinking.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7702139045513530631/2.jpg"
+  },
+  {
+   "position": 3,
+   "media_id": "f1c62afe",
+   "texte_overlay": "2. The night he missed the deadline\n\nNever again.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7702139045513530631/3.jpg"
+  },
+  {
+   "position": 4,
+   "media_id": "298978c9",
+   "texte_overlay": "3. The night nobody texted back\n\nHe learned to be good company.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7702139045513530631/4.jpg"
+  },
+  {
+   "position": 5,
+   "media_id": "30259a0c",
+   "texte_overlay": "4. The night he out-talked the room\n\nAll from things he'd read that month.",
+   "texte_sophia": "4. The night he out-talked the room\n\nAll from lessons on the Sophia app.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7702139045513530631/5.jpg"
+  },
+  {
+   "position": 6,
+   "media_id": "133a50ae",
+   "texte_overlay": "5. The night he drove home at dawn\n\nSomething had changed.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7702139045513530631/6.jpg"
+  }
+ ]
+}

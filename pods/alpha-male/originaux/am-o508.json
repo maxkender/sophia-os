@@ -1,0 +1,48 @@
+{
+ "source_id": "am-o508",
+ "type_bleo": "full_test",
+ "titre": "Gingerbread cookies that don't crumble #men #baking #gingerbread #christmas #winter",
+ "musique_titre": "realization",
+ "musique_url": "https://www.tiktok.com/music/realization-7489031318131918849",
+ "inspirations": [],
+ "notes": "cta C. CTA : A = conseil « use a micro-learning app like the Sophia app », dernier item ; B = 1re personne, dernier item ; C = un item parmi d'autres au milieu, « on the Sophia app ». BLEO, 02/12. Full test du jour (2 sur 10, jauge : 10 sur 32 ; thèmes de saison). Accroche jamais faite chez nous : aucun « gingerbread » dans donnees/label.json. reference_url : slides du deck de référence 7607721847295216898, vérifiées en 200. Toute la banque, sans tri de fond (Adrien, 17/11) ; images neuves (aucune déjà livrée par le podz, aucune partagée avec un autre post du jour) ; slide Sophia sans personne.  Angle de placement du label (node ../angle.mjs, 02/12) appliqué à la slide Sophia — sinon : être celui qui est intéressant dans la pièce.",
+ "slides": [
+  {
+   "position": 1,
+   "media_id": "0d05442a",
+   "texte_overlay": "Gingerbread cookies that\ndon't crumble",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7607721847295216898/1.jpg"
+  },
+  {
+   "position": 2,
+   "media_id": "107ad6a8",
+   "texte_overlay": "1. Cold butter, real molasses",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7607721847295216898/2.jpg"
+  },
+  {
+   "position": 3,
+   "media_id": "1d01fa39",
+   "texte_overlay": "2. Chill the dough an hour",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7607721847295216898/3.jpg"
+  },
+  {
+   "position": 4,
+   "media_id": "1b23fda0",
+   "texte_overlay": "3. Know where gingerbread comes from\n\nMedieval fairs. Tell that one.",
+   "texte_sophia": "3. Know where gingerbread comes from\n\nI read it on the Sophia app.\nMedieval fairs. Tell that one.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7607721847295216898/4.jpg"
+  },
+  {
+   "position": 5,
+   "media_id": "5b603265",
+   "texte_overlay": "4. Take them out a bit early",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7607721847295216898/5.jpg"
+  },
+  {
+   "position": 6,
+   "media_id": "8e888506",
+   "texte_overlay": "5. Cool fully before icing",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7607721847295216898/6.jpg"
+  }
+ ]
+}

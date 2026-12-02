@@ -11,7 +11,8 @@
   "sl": "stvari, ki se jih je dobro naučiti pred 25. letom",
   "de": "was du vor 25 lernen solltest",
   "sk": "veci, ktoré sa oplatí naučiť pred 25",
-  "sv": "saker att lära sig innan du fyller 25"
+  "sv": "saker att lära sig innan du fyller 25",
+  "hu": "dolgok, amiket tanulj meg 25 éves korod előtt"
  },
  "legendes": {
   "en": "not a bucket list, a learning list. how many do you already know <3 #girlblogger #selfimprovement #learning #thatgirl #booktok",
@@ -24,7 +25,8 @@
   "sl": "ne bucket list, ampak seznam za učenje. koliko jih že znaš <3 #girlblogger #osebnirazvoj #učenje #thatgirl #booktok",
   "de": "keine bucket list, eine lernliste. wie viele kannst du schon <3 #girlblogger #selbstverbesserung #lernen #thatgirl #booktokdeutschland",
   "sk": "nie bucket list, ale zoznam na učenie. koľko z nich už vieš <3 #girlblogger #osobnyrozvoj #ucenie #thatgirl #booktok",
-  "sv": "inte en bucket list, en lärolista. hur många kan du redan <3 #girlblogger #självutveckling #lärande #thatgirl #booktoksverige"
+  "sv": "inte en bucket list, en lärolista. hur många kan du redan <3 #girlblogger #självutveckling #lärande #thatgirl #booktoksverige",
+  "hu": "nem bakancslista, hanem tanulólista. hányat tudsz már? <3 #girlblogger #önfejlesztés #tanulás #thatgirl #booktok"
  },
  "musique": {
   "titre": "Contemplation",
@@ -99,6 +101,9 @@
    },
    "sv": {
     "titre": "saker att lära sig\ninnan du fyller 25"
+   },
+   "hu": {
+    "titre": "dolgok, amiket\ntanulj meg 25 éves\nkorod előtt"
    }
   },
   {
@@ -188,6 +193,13 @@
     "paragraphes": [
      "Framför en tavla, ställ tre frågor: vad ligger i ljuset, vem tittar vart, vad saknas.",
      "Museer blir aldrig tråkiga igen, och du springer aldrig igenom dem mer"
+    ]
+   },
+   "hu": {
+    "titre": "1. hogyan nézz meg egy festményt",
+    "paragraphes": [
+     "Állj meg egy festmény előtt, és tegyél fel három kérdést: mi van a fényben, ki hová néz, mi hiányzik.",
+     "A múzeumok örökre megszűnnek unalmasak lenni, és soha többé nem rohansz végig egyen sem"
     ]
    }
   },
@@ -279,6 +291,13 @@
      "Lär dig tre måltider du kan laga utan recept: en för vänner, en för dåliga dagar, en från din familj.",
      "Du kan alltid bjuda dem du älskar på mat, och det är också kultur"
     ]
+   },
+   "hu": {
+    "titre": "2. három étel fejből",
+    "paragraphes": [
+     "Tanulj meg három ételt recept nélkül: egyet a barátoknak, egyet a rossz napokra, egyet a családodból.",
+     "Mindig meg tudod vendégelni azokat, akiket szeretsz, és ez is egyfajta kultúra"
+    ]
    }
   },
   {
@@ -364,6 +383,13 @@
     "paragraphes": [
      "Sophia ger mig en lektion om dagen, skriven av riktiga professorer. historia, filosofi, geopolitik, med ett litet quiz efteråt.",
      "Tio minuter om dagen, och vid 25 kan du lite om nästan allt"
+    ]
+   },
+   "hu": {
+    "titre": "3. egy kicsit mindenből",
+    "paragraphes": [
+     "A Sophia minden nap ad egy leckét, valódi professzorok írják. történelem, filozófia, geopolitika, a végén egy kis kvízzel.",
+     "Napi tíz perc, és 25 évesen szinte mindenről tudsz egy keveset"
     ]
    }
   },
@@ -455,6 +481,13 @@
      "Lär dig namnet på varje växt du har, hur mycket ljus den vill ha och när den ska vattnas. börja med en.",
      "Det är tålamod i en kruka, och ditt rum blir din favoritplats"
     ]
+   },
+   "hu": {
+    "titre": "4. hogyan tarts életben egy növényt",
+    "paragraphes": [
+     "Tanuld meg minden növényed nevét, mennyi fényt szeret, és mikor kell öntözni. kezdd eggyel.",
+     "Türelem egy cserépben, és a szobád lesz a legkedvesebb hely, amit ismersz"
+    ]
    }
   },
   {
@@ -545,6 +578,13 @@
      "Ta reda på vem som grundade din stad, varför den ligger där den ligger och vad din gata hette för hundra år sedan.",
      "Du går hem på ett nytt sätt, och blir dina vänners bästa guide"
     ]
+   },
+   "hu": {
+    "titre": "5. a saját városod története",
+    "paragraphes": [
+     "Nézz utána, ki alapította a városodat, miért ott van, ahol van, és hogy hívták az utcádat száz éve.",
+     "Másképp sétálsz haza, és te leszel a barátaid legjobb idegenvezetője"
+    ]
    }
   },
   {
@@ -608,6 +648,12 @@
     "lignes": [
      "tack för att du tittade",
      "spara & följ"
+    ]
+   },
+   "hu": {
+    "lignes": [
+     "köszönöm, hogy megnézted",
+     "mentsd el & kövess"
     ]
    }
   }

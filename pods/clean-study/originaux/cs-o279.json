@@ -1,0 +1,54 @@
+{
+  "source_id": "cs-o279",
+  "type_bleo": "full_test",
+  "titre": "how i understand a historical document instead of just describing it #studytok #studytips #history",
+  "musique_titre": "Vibin",
+  "musique_url": "https://www.tiktok.com/music/Vibin-7668271352941742081",
+  "inspirations": [],
+  "notes": "Full test (BLEO, jauge du 2/12 : 6 full tests sur 13, plus 3 car la boîte n'a que 4 lignes utilisables sans accroche voisine). Accroche jamais faite chez nous ; trois accroches écrites, celle-ci retenue pour son moment précis et sa promesse modeste et vraie. Angle comprendre : le contexte raconté comme une histoire. Gestes vrais : qui, quand, pour qui, le contexte, une idée par paragraphe, le contexte raconté comme une histoire (slide Sophia, 5), la limite du document. Le label sert Sophia (20/11) : texte de base sans appli, une seule slide avec texte_sophia (« a micro-learning app like the Sophia app », culture générale, jamais de révision), sur un item de pause ou d'habitude, sur une photo sans personne. Angle de placement du label (ROUTINE §1.4, 30/11) appliqué à la slide Sophia. Images de toute la banque, son alterné.",
+  "slides": [
+    {
+      "position": 1,
+      "media_id": "217df059",
+      "texte_overlay": "how i understand a historical document\ninstead of just describing it",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/1.jpg"
+    },
+    {
+      "position": 2,
+      "media_id": "4dedbc0d",
+      "texte_overlay": "first: who wrote it, when, and for whom.\nthat changes everything.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/2.jpg"
+    },
+    {
+      "position": 3,
+      "media_id": "5d2542e2",
+      "texte_overlay": "i underline one idea per paragraph.\nin the margin, one word.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/3.jpg"
+    },
+    {
+      "position": 4,
+      "media_id": "fdfc0065",
+      "texte_overlay": "then i ask: what was happening at that time?",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/4.jpg"
+    },
+    {
+      "position": 5,
+      "media_id": "86d2fdf1",
+      "texte_overlay": "i read the context told as a story.\nthat's when the document finally makes sense.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/5.jpg",
+      "texte_sophia": "i read the context told as a story\non a micro-learning app like the Sophia app.\nthat's when the document finally makes sense."
+    },
+    {
+      "position": 6,
+      "media_id": "4f5d00b4",
+      "texte_overlay": "then: what does it not say?\nevery document has a limit.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/6.jpg"
+    },
+    {
+      "position": 7,
+      "media_id": "f702550f",
+      "texte_overlay": "my answer links all three.\nauthor, context, idea.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/7.jpg"
+    }
+  ]
+}

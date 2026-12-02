@@ -23,6 +23,12 @@ export const POLICE = {
   appli: "IK TikTok Sans",
   serif: "IK Abril Fatface",
   etiquette: "IK Montserrat ExtraBold",
+  /** Ses semaines d'entraînement et de repas (« MONDAY », 4,4 M) : son serif condensé (Playfair Display resserré), sa ligne en italique, ses petites notes manuscrites. */
+  playfair: "IK Playfair Display Black",
+  playfairGras: "IK Playfair Display Bold",
+  playfairNormal: "IK Playfair Display",
+  italique: "IK Playfair Display Italic",
+  script: "IK Dancing Script",
 } as const;
 
 const fichiers: Record<string, string> = {
@@ -33,5 +39,10 @@ const fichiers: Record<string, string> = {
   [POLICE.appli]: "TikTokSans-Regular.ttf",
   [POLICE.serif]: "AbrilFatface-400.ttf",
   [POLICE.etiquette]: "Montserrat-800.ttf",
+  [POLICE.playfair]: "PlayfairDisplay-900.ttf",
+  [POLICE.playfairGras]: "PlayfairDisplay-700.ttf",
+  [POLICE.playfairNormal]: "PlayfairDisplay-400.ttf",
+  [POLICE.italique]: "PlayfairDisplay-500i.ttf",
+  [POLICE.script]: "DancingScript-500.ttf",
 };
 for (const [nom, f] of Object.entries(fichiers)) GlobalFonts.registerFromPath(join(DOSSIER, f), nom);

@@ -52,7 +52,7 @@ Regarde **toujours** la planche de chaque langue, puis la couverture, la slide C
 
 1. **Les langues « à PRÉPARER »** de ta boîte (`npm run boite`) : une langue qui s'ouvre se prépare et se livre le jour même (`pods/ROUTINE.md` §5.6).
 2. **Les full tests et déclinaisons de ta boîte** (`pods/ROUTINE.md` §5) : ils passent ensuite.
-3. **Puis ses diaporamas, du plus vu au moins vu** (le manifeste) : 4,4 M (24/09), 1,4 M (19/09), 580 k (10/10), 496 k (« cardio or gym? », 07/10), 291 k (24/09), 114 k (« Monday to Friday… every meal », 19/10) ; ik-001 (2 M, 12/10) est fait ; jamais deux fois le même. Avant d'en refaire un, regarde ses slides : il faut une slide de pub ou de nutrition qui porte Calyra (voir la mission). Ses vidéos ne sont pas pour ce podz.
+3. **Puis ses diaporamas, du plus vu au moins vu** (le manifeste) : 1,4 M (19/09), 580 k (10/10), 496 k (« cardio or gym? », 07/10), 291 k (24/09), 114 k (« Monday to Friday… every meal », 19/10) ; ik-001 (2 M, 12/10) et ik-002 (4,4 M, 24/09, sa semaine en salle et ses repas, 14 slides) sont faits ; jamais deux fois le même. Ses semaines (4,4 M, 580 k) sont écrites en Playfair Display resserré, Playfair italique et Dancing Script (ses notes en biais : `rotation`, `ecrit`) ; un post de 14 slides × 7 langues demande `qualite` 72 (sinon HTTP 546 au dépôt). Avant d'en refaire un, regarde ses slides : il faut une slide de pub ou de nutrition qui porte Calyra (voir la mission). Ses vidéos ne sont pas pour ce podz.
 4. **Le lundi**, la veille : ses nouveaux posts entrent dans le manifeste, par vues.
 
 ## Règles

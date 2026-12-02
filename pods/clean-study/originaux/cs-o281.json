@@ -1,53 +1,53 @@
 {
   "source_id": "cs-o281",
   "type_bleo": "full_test",
-  "titre": "how i take notes from a textbook without copying it #studytok #studytips #notes",
+  "titre": "what i do in the last 10 minutes of every study session #studytok #studytips #school",
   "musique_titre": "ghostin ariana grande",
   "musique_url": "https://www.tiktok.com/music/ghostin-ariana-grande-7194159823079246597",
   "inspirations": [],
-  "notes": "Full test (BLEO, jauge du 2/12 : 6 full tests sur 13, plus 3 car la boîte n'a que 4 lignes utilisables sans accroche voisine). Accroche jamais faite chez nous ; trois accroches écrites, celle-ci retenue pour son moment précis et sa promesse modeste et vraie. Angle comprendre. Gestes vrais : lire la partie entière d'abord, fermer le livre pour écrire, des questions comme titres, un schéma, le sujet raconté autrement (slide Sophia, 5), vérifier avec le livre. Le label sert Sophia (20/11) : texte de base sans appli, une seule slide avec texte_sophia (« a micro-learning app like the Sophia app », culture générale, jamais de révision), sur un item de pause ou d'habitude, sur une photo sans personne. Angle de placement du label (ROUTINE §1.4, 30/11) appliqué à la slide Sophia. Images de toute la banque, son alterné.",
+  "notes": "Full test (BLEO, jauge du 2/12). Remplace l'accroche « how i take notes from a textbook without copying it », refusée par le guichet (theme_gagnant). Accroche jamais faite chez nous ; trois accroches écrites, celle-ci retenue pour son moment précis et sa promesse modeste et vraie. Angle comprendre / se souvenir : le sujet raconté comme une histoire. Gestes vrais : se tester sans notes, noter ce qui n'est pas acquis, la première tâche de demain, relire la partie floue racontée comme une histoire (slide Sophia, 5), ranger le bureau, s'arrêter à l'heure. Le label sert Sophia (20/11) : texte de base sans appli, une seule slide avec texte_sophia (« a micro-learning app like the Sophia app », culture générale, jamais de révision), sur un item de pause ou d'habitude, sur une photo sans personne. Angle de placement du label (ROUTINE §1.4, 30/11) appliqué à la slide Sophia. Images de toute la banque, son alterné.",
   "slides": [
     {
       "position": 1,
       "media_id": "77eb98d7",
-      "texte_overlay": "how i take notes from a textbook\nwithout copying it",
+      "texte_overlay": "what i do in the last 10 minutes\nof every study session",
       "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/1.jpg"
     },
     {
       "position": 2,
       "media_id": "f1e31495",
-      "texte_overlay": "i read the whole section first.\npen down.",
+      "texte_overlay": "i close my notes and quiz myself.\n3 questions on what i just did.",
       "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/2.jpg"
     },
     {
       "position": 3,
       "media_id": "8a9c3421",
-      "texte_overlay": "then i close the book and write.\nonly what i remember.",
+      "texte_overlay": "whatever i got wrong goes on a sticky note.\nthat's tomorrow's start.",
       "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/3.jpg"
     },
     {
       "position": 4,
       "media_id": "ca7c0e24",
-      "texte_overlay": "questions as headings.\n\"why did it happen?\" not \"causes\".",
+      "texte_overlay": "i write tomorrow's first task.\nno thinking needed when i sit down.",
       "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/4.jpg"
     },
     {
       "position": 5,
       "media_id": "31e9186c",
-      "texte_overlay": "if a part won't stick, i read it told as a story.\nthat's how i finally remember it.",
+      "texte_overlay": "the part that still feels blurry, i read told as a story.\nthat's how i finally remember it.",
       "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/5.jpg",
-      "texte_sophia": "if a part won't stick, i read it told as a story\non a micro-learning app like the Sophia app.\nthat's how i finally remember it."
+      "texte_sophia": "the part that still feels blurry, i read told as a story\non a micro-learning app like the Sophia app.\nthat's how i finally remember it."
     },
     {
       "position": 6,
       "media_id": "6e7cadae",
-      "texte_overlay": "one small diagram per section.\narrows beat paragraphs.",
+      "texte_overlay": "i clear my desk.\ntomorrow-me will thank me.",
       "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/6.jpg"
     },
     {
       "position": 7,
       "media_id": "81e08713",
-      "texte_overlay": "then i open the book and check.\nwhat i missed goes in red.",
+      "texte_overlay": "and i stop on time.\nending well makes starting easy.",
       "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/7.jpg"
     }
   ]

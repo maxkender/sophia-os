@@ -105,7 +105,8 @@
   "images/photos/couverture-salle-sombre.jpg": {
    "source": "généré (Higgsfield)",
    "modele": "soul_2",
-   "prompt": "Realistic phone photo, mirror selfie in a modern dark gym with warm moody lighting: a young woman with long dark wavy hair holds a plain white phone in front of her face so her face is completely hidden, wearing a plain solid black sports bra with no print and loose plain black cargo pants, toned midriff, relaxed confident pose, gym machines blurred in the background. All clothing plain and unbranded, no lettering, no logos, no text anywhere."
+   "prompt": "Realistic phone photo, mirror selfie in a modern dark gym with warm moody lighting: a young woman with long dark wavy hair holds a plain white phone in front of her face so her face is completely hidden, wearing a plain solid black sports bra with no print and loose plain black cargo pants, toned midriff, relaxed confident pose, gym machines blurred in the background. All clothing plain and unbranded, no lettering, no logos, no text anywhere.",
+   "retouche": "trois spots du plafond effacés au pinceau, sous le texte (02/12, après la livraison)"
   },
   "assets/calyra/capture-accueil.png": {
    "source": "capture de l’appli Calyra fournie par Adrien (30/11), détourée et agrandie (Higgsfield remove_background + upscale) ; libellés réécrits au rendu"

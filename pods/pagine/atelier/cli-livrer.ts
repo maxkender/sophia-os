@@ -52,16 +52,12 @@ if (!complement && !langues.includes(LANGUE_SOURCE)) throw new Error(`${id} : le
 if (!langues.length) throw new Error(`${id} : aucune langue à livrer`);
 // La slide Sophia : une seule, ni la couverture ni la dernière (une mission au milieu de sa liste).
 const app = post.slides.flatMap((s, i) => (estSlideApp(s) ? [i] : []));
-if (app.length !== 1) throw new Error(`${id} : une seule slide avec le logo de Sophia (\`sophia\` de la slide ; trouvé : ${app.map((i) => i + 1).join(", ") || "aucune"})`);
+if (app.length !== 1) throw new Error(`${id} : une seule slide Sophia (\`sophia\` de la slide ; trouvé : ${app.map((i) => i + 1).join(", ") || "aucune"})`);
 if (post.format !== "remake") throw new Error(`${id} : format « remake »`);
 if (app[0] === 0) throw new Error(`${id} : Sophia n'est jamais sur la couverture`);
 if (app[0] === post.slides.length - 1) throw new Error(`${id} : Sophia n'est jamais sur la dernière slide (une mission au milieu de sa liste)`);
 if (post.slides.length < 3 || post.slides.length > 18) throw new Error(`${id} : 3 à 18 slides, comme les siennes (trouvé ${post.slides.length})`);
-// Le logo de Sophia : un carré dans la slide, sous son texte (sa `limite`), jamais une capture de l'appli.
-const slideSophia = post.slides[app[0]];
-const [lx, ly, lc] = slideSophia.sophia!.logo;
-if (!(lc >= 60 && lc <= 260) || lx < 0 || ly < 0 || lx + lc > 1080) throw new Error(`${id} slide ${app[0] + 1} : logo de Sophia hors de la slide ou de taille ${lc}`);
-if (slideSophia.bloc.limite === undefined || slideSophia.bloc.limite > ly) throw new Error(`${id} slide ${app[0] + 1} : le texte s'arrête au-dessus du logo (\`bloc.limite\` ≤ ${ly})`);
+// Ni logo ni capture de l'appli sur la slide Sophia (Adrien, 02/12) : la phrase vraie seule.
 // Chaque slide : SA slide (images/source/<son post>/<n>.jpg), jamais deux fois, avec sa provenance,
 // son texte effacé (une zone `efface` qui couvre son `bloc`) et réécrit.
 const SON_POST = /^https:\/\/www\.tiktok\.com\/@pagine\.disciplina\/photo\/\d+$/;

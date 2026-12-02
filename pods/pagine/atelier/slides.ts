@@ -26,9 +26,8 @@
 //     haut à son `y` (`ancre: "haut"`) ou le bloc centré sur le sien
 //     (`ancre: "centre"`, autour de `y` à `bas`) ; trop long, il se réduit
 //     jusqu'à 85 %, sinon le rendu s'arrête.
-// La slide Sophia (`sophia`) : le LOGO de Sophia (son icône arrondie, comme
-// son icône d'appli), son nom en gras à côté, jamais une capture de l'appli
-// (Adrien, 20/11).
+// La slide Sophia (`sophia`) : seulement son texte, la phrase vraie qui cite
+// l'appli Sophia ; ni logo (Adrien, 02/12) ni capture de l'appli (Adrien, 20/11).
 
 import { createCanvas, loadImage, type Image } from "@napi-rs/canvas";
 import { existsSync, readFileSync } from "node:fs";
@@ -482,7 +481,9 @@ export async function rendreSlide(post: Post, s: Slide, langue: string): Promise
         x += ctx.measureText(m.mot).width;
       }
     }
-    if (s.sophia) await caseSophia(ctx, s.sophia, couleur);
+    // Plus de logo de Sophia sur la slide Sophia (Adrien, 02/12 : « enlève logo sophia du podz 54 ») :
+    // seule la phrase vraie la porte. `caseSophia` reste pour mémoire.
+    void caseSophia;
     // Qualité 80 : son papier a beaucoup de grain. 7 langues × 13 slides font 29 Mo : la fonction
     // `pods` répond HTTP 546 (même à 25 Mo en qualité 70) ; on livre en deux fois (AGENT.md).
     return retirerMetadonnees(c.toBuffer("image/jpeg", Number(process.env.QUALITE ?? 80)));

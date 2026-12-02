@@ -1,0 +1,160 @@
+{
+  "id": "rt-028",
+  "type_bleo": "full_test",
+  "titre": {
+    "en": "food topics u'll want to look up tonight"
+  },
+  "legendes": {
+    "en": "u eat three times a day. might as well know what's actually on ur plate.\n\nfood history, kitchen science, fermentation, cuisines from everywhere and the spices that changed the world.\n\npick one and look it up before ur next meal.\n\nsave this for ur next dinner conversation.\n\n#food #history #learning #curiosity #studytok"
+  },
+  "musique": {
+    "titre": "original sound - starxedittt",
+    "url": "https://www.tiktok.com/music/original-sound-7661656522539223815"
+  },
+  "banque": {
+    "images/banque/pain-tranches.jpg": "e17202a2-99b9-4de4-b39b-781a02fc2f13",
+    "images/banque/herbes-plat.jpg": "0f7beee1-e4b8-44af-aec7-8122949a85af"
+  },
+  "notes": "Full test, sans post source : format et famille de @raretheory_ (« topic to research when u're bored », 652,5 k et 151,1 k), même gabarit, même musique. Accroche neuve. Sujets réels d'histoire et de science de la cuisine, vérifiés, rien de médical ni de régime. Slide Sophia (3, « 02 — one lesson a night ») : son LOGO, jamais une capture ; cta A. Photos : tranches de pain au levain (e17202a2), planche d'herbes séchées (0f7beee1, écriture illisible), sans visage ni marque.",
+  "slides": [
+    {
+      "type": "couverture",
+      "photos": [
+        {
+          "image": "images/banque/pain-tranches.jpg",
+          "cadrage": {
+            "y": 0.5
+          }
+        },
+        {
+          "image": "images/banque/herbes-plat.jpg",
+          "cadrage": {
+            "x": 0.5,
+            "y": 0.5
+          }
+        }
+      ],
+      "en": {
+        "titre": "food topics u'll want\nto look up tonight",
+        "sous_titre": "u eat 3 times a day anyway"
+      }
+    },
+    {
+      "type": "categorie",
+      "en": {
+        "titre": "Food History",
+        "sujets": [
+          "The Spice Trade",
+          "The Columbian Exchange",
+          "Ancient Roman Dining",
+          "The History of Bread",
+          "Where Chocolate Came From",
+          "The Silk Road",
+          "Medieval Feasts",
+          "The Potato in Europe",
+          "The First Cookbooks",
+          "Tea in Ancient China",
+          "The First Coffee Houses",
+          "The Invention of the Fork"
+        ]
+      }
+    },
+    {
+      "type": "categorie",
+      "en": {
+        "titre": "Kitchen Science",
+        "sujets": [
+          "The Maillard Reaction",
+          "Caramelization",
+          "Emulsions",
+          "Why Bread Rises",
+          "Umami",
+          "How Yeast Works",
+          "Why Onions Make U Cry",
+          "Gluten",
+          "Smoke Points",
+          "Why Chilies Burn",
+          "Molecular Gastronomy",
+          "Sous Vide"
+        ]
+      }
+    },
+    {
+      "type": "sophia",
+      "en": {
+        "titre": "one lesson a night",
+        "paragraphes": [
+          "i didn't learn all this from cooking shows. every night i do one short lesson on Sophia: history, philosophy, science, geopolitics, literature, economics.",
+          "they're written by actual professors, with a little quiz after. it takes less time than making toast."
+        ]
+      }
+    },
+    {
+      "type": "categorie",
+      "en": {
+        "titre": "Fermentation",
+        "sujets": [
+          "Sourdough",
+          "Kimchi",
+          "Miso",
+          "Sauerkraut",
+          "Yogurt",
+          "Cheese Making",
+          "Natto",
+          "Kefir",
+          "Tempeh",
+          "Vinegar",
+          "Soy Sauce",
+          "Kombucha"
+        ]
+      }
+    },
+    {
+      "type": "categorie",
+      "en": {
+        "titre": "World Cuisines",
+        "sujets": [
+          "Japanese Kaiseki",
+          "Mexican Mole",
+          "Indian Thali",
+          "Ethiopian Injera",
+          "Korean Banchan",
+          "Lebanese Mezze",
+          "Peruvian Ceviche",
+          "Moroccan Tagine",
+          "Georgian Khachapuri",
+          "French Pâtisserie",
+          "Turkish Breakfast",
+          "Italian Regional Cooking"
+        ]
+      }
+    },
+    {
+      "type": "categorie",
+      "en": {
+        "titre": "Spices",
+        "sujets": [
+          "Saffron",
+          "Vanilla",
+          "Cinnamon",
+          "Black Pepper",
+          "Nutmeg",
+          "Cardamom",
+          "Turmeric",
+          "Cloves",
+          "Star Anise",
+          "Sumac",
+          "Paprika",
+          "Za'atar"
+        ]
+      }
+    },
+    {
+      "type": "fin",
+      "en": {
+        "texte": "save this and pick one topic. look it up tonight and tell someone about it at dinner.",
+        "gras": "OR.. keep eating without knowing anything about it."
+      }
+    }
+  ]
+}

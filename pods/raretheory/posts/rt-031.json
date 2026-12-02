@@ -1,0 +1,160 @@
+{
+  "id": "rt-031",
+  "type_bleo": "full_test",
+  "titre": {
+    "en": "myths that are better than any movie"
+  },
+  "legendes": {
+    "en": "these stories are thousands of years old and still better than most things u'll watch this year.\n\ngreek myths, norse myths, egyptian myths, myths from everywhere else and the creatures they left behind.\n\npick one and read the original story tonight.\n\nsave this for ur next late-night rabbit hole.\n\n#mythology #history #learning #curiosity #studytok"
+  },
+  "musique": {
+    "titre": "original sound - starxedittt",
+    "url": "https://www.tiktok.com/music/original-sound-7661656522539223815"
+  },
+  "banque": {
+    "images/banque/statues-nuit.jpg": "284f4005-7f5d-49a7-aaec-8ffaaf30ee30",
+    "images/banque/caryatides.jpg": "8957ef0a-51b8-450d-aab8-e0747f89e0d7"
+  },
+  "notes": "Full test, sans post source : format et famille de @raretheory_ (« topic to research when u're bored », 652,5 k et 151,1 k), même gabarit, même musique. Accroche neuve. Mythes et créatures réels des grandes traditions, sans scène violente mise en avant. Slide Sophia (3, « 02 — one lesson a night ») : son LOGO, jamais une capture ; cta A. Photos : statues antiques dans une salle sombre (284f4005, sculptures, pas de vraie personne), cariatides de l'Érechthéion (8957ef0a, cadrées sous le filigrane du coin), sans marque.",
+  "slides": [
+    {
+      "type": "couverture",
+      "photos": [
+        {
+          "image": "images/banque/statues-nuit.jpg",
+          "cadrage": {
+            "x": 0.6,
+            "y": 0.4
+          }
+        },
+        {
+          "image": "images/banque/caryatides.jpg",
+          "cadrage": {
+            "x": 0.45,
+            "y": 0.6
+          }
+        }
+      ],
+      "en": {
+        "titre": "myths that are better\nthan any movie",
+        "sous_titre": "older than any story u know"
+      }
+    },
+    {
+      "type": "categorie",
+      "en": {
+        "titre": "Greek Myths",
+        "sujets": [
+          "Pandora's Box",
+          "The Odyssey",
+          "Persephone and the Seasons",
+          "Icarus",
+          "Orpheus and Eurydice",
+          "Prometheus",
+          "The Labours of Heracles",
+          "Narcissus",
+          "Echo",
+          "The Trojan Horse",
+          "Atlas",
+          "Arachne"
+        ]
+      }
+    },
+    {
+      "type": "categorie",
+      "en": {
+        "titre": "Norse Myths",
+        "sujets": [
+          "Yggdrasil",
+          "Odin's Ravens",
+          "Thor's Hammer",
+          "Loki",
+          "Valhalla",
+          "The Nine Realms",
+          "Ragnarök",
+          "The Valkyries",
+          "Freyja",
+          "The Bifröst",
+          "Sleipnir",
+          "Fenrir"
+        ]
+      }
+    },
+    {
+      "type": "sophia",
+      "en": {
+        "titre": "one lesson a night",
+        "paragraphes": [
+          "i don't just read myths before bed. every night i do one short lesson on Sophia: history, philosophy, science, geopolitics, literature, economics.",
+          "they're written by actual professors, with a little quiz after. honestly some of the history is wilder than the myths."
+        ]
+      }
+    },
+    {
+      "type": "categorie",
+      "en": {
+        "titre": "Egyptian Myths",
+        "sujets": [
+          "Ra's Sun Boat",
+          "Osiris and Isis",
+          "Anubis",
+          "The Weighing of the Heart",
+          "Thoth",
+          "Bastet",
+          "Horus",
+          "The Book of the Dead",
+          "The Scarab Beetle",
+          "The Benben Stone",
+          "Ma'at"
+        ]
+      }
+    },
+    {
+      "type": "categorie",
+      "en": {
+        "titre": "Myths From Everywhere",
+        "sujets": [
+          "The Epic of Gilgamesh",
+          "The Dreaming",
+          "Amaterasu",
+          "Quetzalcoatl",
+          "The Monkey King",
+          "Anansi the Spider",
+          "Māui",
+          "The Ramayana",
+          "Baba Yaga",
+          "Selkies",
+          "The Rainbow Serpent",
+          "Pele"
+        ]
+      }
+    },
+    {
+      "type": "categorie",
+      "en": {
+        "titre": "Mythical Creatures",
+        "sujets": [
+          "Dragons",
+          "The Phoenix",
+          "Unicorns",
+          "The Kraken",
+          "Mermaids",
+          "Griffins",
+          "The Minotaur",
+          "Pegasus",
+          "The Sphinx",
+          "Kitsune",
+          "The Qilin",
+          "The Thunderbird"
+        ]
+      }
+    },
+    {
+      "type": "fin",
+      "en": {
+        "texte": "save this and pick one myth. read the oldest version u can find, not the movie one.",
+        "gras": "OR.. keep thinking myths are just for kids."
+      }
+    }
+  ]
+}

@@ -1,0 +1,153 @@
+{
+  "id": "rt-030",
+  "type_bleo": "full_test",
+  "titre": {
+    "en": "math topics that are actually beautiful"
+  },
+  "legendes": {
+    "en": "math class made it boring. the math itself never was.\n\nfamous numbers, patterns hiding in nature, paradoxes, unsolved problems and the math that quietly runs the world.\n\npick one and look it up. no homework, promise.\n\nsave this for the next time someone says math is useless.\n\n#math #science #learning #curiosity #studytok"
+  },
+  "musique": {
+    "titre": "original sound - starxedittt",
+    "url": "https://www.tiktok.com/music/original-sound-7661656522539223815"
+  },
+  "banque": {
+    "images/banque/escalier-spirale.jpg": "5d7c458f-804e-4aa2-bb2a-25bc3df548e2",
+    "images/banque/cage-escalier.jpg": "58c37a42-f35d-4e87-9858-8c701e095fd3"
+  },
+  "notes": "Full test, sans post source : format et famille de @raretheory_ (« topic to research when u're bored », 652,5 k et 151,1 k), même gabarit, même musique. Accroche neuve. Notions réelles de mathématiques, vérifiées (problèmes ouverts et résolus bien distingués dans la catégorie « Famous Problems »). Slide Sophia (4, « 03 — where i learn it ») : son LOGO, jamais une capture ; cta C. Photos : escalier en spirale (5d7c458f), cage d'escalier vue d'en haut (58c37a42), sans visage ni marque.",
+  "slides": [
+    {
+      "type": "couverture",
+      "photos": [
+        {
+          "image": "images/banque/escalier-spirale.jpg",
+          "cadrage": {
+            "x": 0.3,
+            "y": 0.5
+          }
+        },
+        {
+          "image": "images/banque/cage-escalier.jpg",
+          "cadrage": {
+            "x": 0.5,
+            "y": 0.5
+          }
+        }
+      ],
+      "en": {
+        "titre": "math topics that are\nactually beautiful",
+        "sous_titre": "even if u hated math"
+      }
+    },
+    {
+      "type": "categorie",
+      "en": {
+        "titre": "Famous Numbers",
+        "sujets": [
+          "Pi",
+          "Euler's Number",
+          "The Golden Ratio",
+          "Zero",
+          "Infinity",
+          "Imaginary Numbers",
+          "Prime Numbers",
+          "Perfect Numbers",
+          "The Square Root of Two",
+          "Graham's Number",
+          "A Googol"
+        ]
+      }
+    },
+    {
+      "type": "categorie",
+      "en": {
+        "titre": "Patterns in Nature",
+        "sujets": [
+          "The Fibonacci Sequence",
+          "Fractals",
+          "Spirals in Sunflowers",
+          "Hexagons in Honeycombs",
+          "Symmetry",
+          "The Mandelbrot Set",
+          "Tessellations",
+          "Snowflake Geometry",
+          "Voronoi Patterns",
+          "Sine Waves"
+        ]
+      }
+    },
+    {
+      "type": "categorie",
+      "en": {
+        "titre": "Paradoxes",
+        "sujets": [
+          "Zeno's Paradoxes",
+          "The Monty Hall Problem",
+          "The Birthday Paradox",
+          "Hilbert's Hotel",
+          "The Banach–Tarski Paradox",
+          "The Coastline Paradox",
+          "Russell's Paradox",
+          "Simpson's Paradox",
+          "Gabriel's Horn",
+          "The Liar Paradox"
+        ]
+      }
+    },
+    {
+      "type": "sophia",
+      "en": {
+        "titre": "where i learn it",
+        "paragraphes": [
+          "Sophia gives me one lesson a day, written by actual professors, with a little quiz after. history, philosophy, science, geopolitics, literature, economics.",
+          "10 minutes a day, and things i used to find boring suddenly got interesting."
+        ]
+      }
+    },
+    {
+      "type": "categorie",
+      "en": {
+        "titre": "Famous Problems",
+        "sujets": [
+          "Fermat's Last Theorem",
+          "The Riemann Hypothesis",
+          "The Four Color Theorem",
+          "The Seven Bridges of Königsberg",
+          "P vs NP",
+          "The Poincaré Conjecture",
+          "Goldbach's Conjecture",
+          "The Collatz Conjecture",
+          "Squaring the Circle",
+          "The Twin Prime Conjecture"
+        ]
+      }
+    },
+    {
+      "type": "categorie",
+      "en": {
+        "titre": "Math That Runs the World",
+        "sujets": [
+          "Probability",
+          "Statistics",
+          "Cryptography",
+          "Game Theory",
+          "Compound Interest",
+          "Algorithms",
+          "Binary Code",
+          "Graph Theory",
+          "Chaos Theory",
+          "Exponential Growth",
+          "Topology"
+        ]
+      }
+    },
+    {
+      "type": "fin",
+      "en": {
+        "texte": "save this and pick one topic. watch one explainer about it tonight and see if it doesn't blow ur mind.",
+        "gras": "OR.. keep saying u're just not a math person."
+      }
+    }
+  ]
+}

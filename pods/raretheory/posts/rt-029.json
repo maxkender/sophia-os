@@ -1,0 +1,156 @@
+{
+  "id": "rt-029",
+  "type_bleo": "full_test",
+  "titre": {
+    "en": "language topics that will hook u for hours"
+  },
+  "legendes": {
+    "en": "every language is a different way of seeing the world.\n\nwriting systems, language families, lost languages, how language works and the weirdest corners of it.\n\npick one and fall into the rabbit hole tonight.\n\nsave this for ur next language phase.\n\n#languages #linguistics #learning #curiosity #studytok"
+  },
+  "musique": {
+    "titre": "original sound - starxedittt",
+    "url": "https://www.tiktok.com/music/original-sound-7661656522539223815"
+  },
+  "banque": {
+    "images/banque/biblio-peinte.jpg": "4570c7bb-b0af-4131-a037-6d5463fd330f",
+    "images/banque/biblio-ronde.jpg": "0e8b057a-5bc1-40df-b5d9-ed8faa9d6643"
+  },
+  "notes": "Full test, sans post source : format et famille de @raretheory_ (« topic to research when u're bored », 652,5 k et 151,1 k), même gabarit, même musique. Accroche neuve. Notions réelles de linguistique, vérifiées ; aucune langue de fiction de franchise. Slide Sophia (3, « 02 — what i read first ») : son LOGO, jamais une capture ; cta B. Photos : grande salle de bibliothèque ancienne peinte (4570c7bb), bibliothèque ronde (0e8b057a, cadrée sur les rayonnages, sans visage mis en avant).",
+  "slides": [
+    {
+      "type": "couverture",
+      "photos": [
+        {
+          "image": "images/banque/biblio-peinte.jpg",
+          "cadrage": {
+            "y": 0.55
+          }
+        },
+        {
+          "image": "images/banque/biblio-ronde.jpg",
+          "cadrage": {
+            "x": 0.5,
+            "y": 0.3
+          }
+        }
+      ],
+      "en": {
+        "titre": "language topics that\nwill hook u for hours"
+      }
+    },
+    {
+      "type": "categorie",
+      "en": {
+        "titre": "Writing Systems",
+        "sujets": [
+          "The Alphabet",
+          "Cuneiform",
+          "Egyptian Hieroglyphs",
+          "Chinese Characters",
+          "Hangul",
+          "Cyrillic",
+          "Arabic Script",
+          "Devanagari",
+          "Runes",
+          "Linear B",
+          "Mayan Glyphs",
+          "The Rosetta Stone"
+        ]
+      }
+    },
+    {
+      "type": "categorie",
+      "en": {
+        "titre": "Language Families",
+        "sujets": [
+          "Proto-Indo-European",
+          "Romance Languages",
+          "Germanic Languages",
+          "Slavic Languages",
+          "Uralic Languages",
+          "Turkic Languages",
+          "Semitic Languages",
+          "Bantu Languages",
+          "Austronesian Languages",
+          "Language Isolates",
+          "Basque"
+        ]
+      }
+    },
+    {
+      "type": "sophia",
+      "en": {
+        "titre": "what i read first",
+        "paragraphes": [
+          "before i go down a rabbit hole, i do the 10-minute lesson on Sophia. one short lesson a day: history, philosophy, science, geopolitics, literature, economics.",
+          "each one is written by actual professors and ends with a little quiz. it's how i got hooked on etymology."
+        ]
+      }
+    },
+    {
+      "type": "categorie",
+      "en": {
+        "titre": "Lost Languages",
+        "sujets": [
+          "Latin",
+          "Ancient Greek",
+          "Sumerian",
+          "Etruscan",
+          "Old Norse",
+          "Sanskrit",
+          "Old English",
+          "Coptic",
+          "Akkadian",
+          "Hittite",
+          "Gothic",
+          "Manx"
+        ]
+      }
+    },
+    {
+      "type": "categorie",
+      "en": {
+        "titre": "How Language Works",
+        "sujets": [
+          "Phonetics",
+          "Syntax",
+          "Etymology",
+          "Dialects",
+          "Accents",
+          "Slang",
+          "Loanwords",
+          "Pidgins and Creoles",
+          "Sign Languages",
+          "Tonal Languages",
+          "How Babies Learn to Talk"
+        ]
+      }
+    },
+    {
+      "type": "categorie",
+      "en": {
+        "titre": "Language Curiosities",
+        "sujets": [
+          "Whistled Languages",
+          "Untranslatable Words",
+          "Click Consonants",
+          "The Great Vowel Shift",
+          "Esperanto",
+          "Constructed Languages",
+          "Palindromes",
+          "Pangrams",
+          "Tongue Twisters",
+          "Spoonerisms",
+          "Linguistic Relativity"
+        ]
+      }
+    },
+    {
+      "type": "fin",
+      "en": {
+        "texte": "save this and pick one topic. look up where one word u use every day comes from.",
+        "gras": "OR.. keep saying u're bad at languages."
+      }
+    }
+  ]
+}

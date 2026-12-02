@@ -1,0 +1,285 @@
+{
+ "post_id": "var-ennuient-2",
+ "slides": {
+  "1": {
+   "textes": {
+    "T1": {
+     "en": [
+      "10/10 habits that make you",
+      "disgustingly attractive"
+     ],
+     "fr": "10/10 habitudes qui te rendent follement irrésistible",
+     "texte": "10/10 abitudini di chi non sa cosa sia la noia"
+    },
+    "T2": {
+     "en": [
+      "(niche edition)"
+     ],
+     "fr": "(version niche)",
+     "texte": "(edizione di nicchia)",
+     "alignement": "droite"
+    }
+   },
+   "images": {
+    "I1": {
+     "remplacer": {
+      "source": "sources/os_050d92ae.jpg",
+      "boite": [
+       0,
+       500,
+       1760,
+       1300
+      ]
+     }
+    }
+   }
+  },
+  "2": {
+   "textes": {
+    "T1": {
+     "en": [
+      "start working out"
+     ],
+     "fr": "mets-toi [[au sport]]",
+     "texte": "fanno crescere qualcosa [[da un seme]]"
+    },
+    "T2": {
+     "en": [
+      "I KNOW everyone says this, but it's true. the gym,",
+      "running, pilates, whatever you'll stick to"
+     ],
+     "fr": "JE SAIS, tout le monde le dit, mais c'est vrai. la salle, la course, le pilates, [[ce que tu tiendras sur la durée]]",
+     "texte": "un nocciolo di avocado, il basilico sul davanzale, un limone che ci metterà [[anni]]"
+    },
+    "T3": {
+     "en": [
+      "exercise is proven to",
+      "boost your mood and",
+      "confidence, not just",
+      "how you look"
+     ],
+     "fr": "c'est [[prouvé]] : le sport booste ton [[moral et ta confiance]], pas juste ton physique",
+     "texte": "controllare ogni mattina se è spuntata una foglia nuova è [[stranamente emozionante]]"
+    },
+    "T4": {
+     "en": [
+      "you have more energy, more confidence, and",
+      "that is what makes you attractive"
+     ],
+     "fr": "t'as plus d'énergie, [[plus confiance en toi]], et [[c'est exactement ça qui attire]]",
+     "texte": "è lento apposta, ed è proprio [[per questo che non stanca mai]]"
+    }
+   },
+   "images": {
+    "I1": {
+     "remplacer": {
+      "source": "sources/os_bbba29ed.jpg",
+      "boite": [
+       0,
+       0,
+       2368,
+       1760
+      ]
+     }
+    }
+   }
+  },
+  "3": {
+   "textes": {
+    "T1": {
+     "en": [
+      "read a book everyday"
+     ],
+     "fr": "lis un livre [[tous les jours]]",
+     "texte": "imparano [[una cosa a caso]] al giorno"
+    },
+    "T2": {
+     "en": [
+      "if you only consume short form content, you run out",
+      "of things to talk about"
+     ],
+     "fr": "si tu consommes que des vidéos courtes, [[t'as vite plus rien à raconter]]",
+     "texte": "una guerra, un pittore, un pianeta. qualcosa [[da tirare fuori a cena]]"
+    },
+    "T3": {
+     "en": [
+      "i used to doomscroll but",
+      "now use this thing that",
+      "blocks my apps until i read",
+      "for 20 minutes"
+     ],
+     "fr": "avant je [[scrollais tous les soirs]], maintenant si je prends mon tel, c'est pour [[une leçon de 5 min sur l'appli Sophia]]",
+     "texte": "prima scrollavo all'infinito, ora quando sono comunque sul telefono faccio [[una lezione di 5 minuti sull'app Sophia]]"
+    },
+    "T4": {
+     "en": [
+      "books are proven to make",
+      "you smarter and more",
+      "empathetic, and people can",
+      "feel that"
+     ],
+     "fr": "c'est [[prouvé]] : lire [[muscle ton cerveau]] et rend [[plus empathique]], et ça se sent",
+     "texte": "oggi: perché la porpora era il colore dei re. [[non smetto più di parlarne]]"
+    }
+   },
+   "images": {
+    "I1": "sophia_capture"
+   }
+  },
+  "4": {
+   "textes": {
+    "T1": {
+     "en": [
+      "learn a second language"
+     ],
+     "fr": "apprends [[une deuxième langue]]",
+     "texte": "fanno [[i turisti]] nella loro città"
+    },
+    "T2": {
+     "en": [
+      "hearing someone switch into another language",
+      "is instantly attractive"
+     ],
+     "fr": "entendre quelqu'un passer d'une langue à l'autre, c'est [[instantanément attirant]]",
+     "texte": "una volta al mese scelgono un quartiere dove non hanno mai messo piede"
+    },
+    "T3": {
+     "en": [
+      "duolingo, shows",
+      "with subtitles,",
+      "talking to people,",
+      "whatever works",
+      "for you"
+     ],
+     "fr": "une appli de langues, des séries sous-titrées, parler aux gens, ce qui te va",
+     "texte": "niente piani, niente liste, camminano finché [[qualcosa non li colpisce]]"
+    },
+    "T4": {
+     "en": [
+      "and you get to talk to more people, which makes",
+      "you way more interesting"
+     ],
+     "fr": "et tu peux parler à [[plus de monde]], du coup t'as [[bien plus de conversation]]",
+     "texte": "un piccolo forno, un cortile nascosto, una via che diventa [[la loro preferita]]"
+    }
+   },
+   "images": {
+    "I1": {
+     "remplacer": {
+      "source": "sources/os_1273c216.jpg",
+      "boite": [
+       0,
+       180,
+       1504,
+       1110
+      ]
+     }
+    }
+   }
+  },
+  "5": {
+   "textes": {
+    "T1a": {
+     "en": [
+      "learn to make things with your",
+      "hands"
+     ],
+     "fr": "apprends à faire des trucs [[de tes mains]]",
+     "texte": "dicono sì ai piani che di solito [[salterebbero]]"
+    },
+    "T1b": {
+     "en": [
+      "cooking, pottery, sewing, fixing your own bike,",
+      "anything where you can see your mistakes"
+     ],
+     "fr": "cuisine, poterie, couture, réparer ton propre vélo, tout ce qui te [[montre tes erreurs]]",
+     "texte": "un bagno all'alba, il concerto del coro di un amico, giochi da tavolo con sconosciuti"
+    },
+    "T2": {
+     "en": [
+      "you can't just watch a",
+      "video and know it,",
+      "you have to try, mess",
+      "up, and adjust"
+     ],
+     "fr": "regarder une vidéo suffit pas pour savoir faire, faut [[essayer, rater et ajuster]]",
+     "texte": "metà sono carini e basta. l'altra metà diventa [[la storia migliore del mese]]"
+    },
+    "T3": {
+     "en": [
+      "that's how capable people learn everything, by actually",
+      "doing it instead of just watching"
+     ],
+     "fr": "c'est comme ça que les gens capables apprennent tout, [[en le faisant vraiment]] au lieu de juste regarder",
+     "texte": "la noia cresce in un'agenda dove [[non entra mai niente di nuovo]]"
+    }
+   },
+   "images": {
+    "I1": {
+     "remplacer": {
+      "source": "sources/os_1610e036.jpg",
+      "boite": [
+       0,
+       0,
+       2368,
+       1760
+      ]
+     }
+    }
+   },
+   "scissions": {
+    "T1": 2
+   }
+  },
+  "6": {
+   "textes": {
+    "T1": {
+     "en": [
+      "learn an instrument"
+     ],
+     "fr": "apprends [[un instrument]]",
+     "texte": "vanno a caccia di [[vecchi vinili]]"
+    },
+    "T2": {
+     "en": [
+      "everyone stops to listen when someone can",
+      "actually play"
+     ],
+     "fr": "tout le monde écoute quand quelqu'un [[sait vraiment jouer]]",
+     "texte": "o cartoline, o vecchie mappe. qualcosa da [[scovare]]"
+    },
+    "T3": {
+     "en": [
+      "piano, guitar, drums,",
+      "whatever. you'll be bad",
+      "at it for months, and",
+      "most people quit"
+     ],
+     "fr": "piano, guitare, batterie, peu importe. tu vas [[galérer pendant des mois]], et la plupart abandonnent",
+     "texte": "passano la domenica mattina a frugare tra le casse dei mercatini e dei negozi dell'usato"
+    },
+    "T4": {
+     "en": [
+      "so when you can play, it shows patience and a passion",
+      "of your own, and that's really attractive"
+     ],
+     "fr": "alors quand tu sais jouer, ça montre [[ta patience]] et [[une vraie passion à toi]], et ça c'est [[ultra attirant]]",
+     "texte": "quasi sempre non trovano niente, ed è per questo che [[quel colpo di fortuna]] vale tanto"
+    }
+   },
+   "images": {
+    "I1": {
+     "remplacer": {
+      "source": "sources/os_023ae7ff.jpg",
+      "boite": [
+       0,
+       500,
+       1504,
+       1300
+      ]
+     }
+    }
+   }
+  }
+ }
+}

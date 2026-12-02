@@ -8,8 +8,8 @@
 // Le post doit être parmi les diaporamas relevés par la veille (sinon : `npm run
 // veille -- --top 40`).
 
-import { loadImage } from "@napi-rs/canvas";
-import { copyFileSync, existsSync, mkdirSync, readdirSync, readFileSync } from "node:fs";
+import { createCanvas, loadImage } from "@napi-rs/canvas";
+import { copyFileSync, existsSync, mkdirSync, readdirSync, readFileSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 import { RACINE, SH, SW } from "./slides.ts";
 
@@ -24,6 +24,17 @@ for (const f of fichiers.sort((a, b) => Number(a.match(/_(\d+)(\.\w+)?$/)?.[1]) 
   const n = Number(f.match(/_(\d+)(\.\w+)?$/)?.[1]);
   const src = join(cache, f);
   const img = await loadImage(readFileSync(src));
+  if (img.width === SW * 1.5 && img.height === SH * 1.5) {
+    // Certains de ses posts sont exportés en 2160 × 2700 (« GOOD LOOKING ») : la même
+    // slide, réduite exactement aux 2/3 (même cadrage, aucune retouche).
+    const c = createCanvas(SW, SH);
+    const ctx = c.getContext("2d");
+    ctx.imageSmoothingQuality = "high";
+    ctx.drawImage(img, 0, 0, SW, SH);
+    writeFileSync(join(dossier, `${n}.jpg`), c.toBuffer("image/jpeg", 95));
+    console.log(`images/source/${id}/${n}.jpg (réduite de ${img.width} × ${img.height})`);
+    continue;
+  }
   if (img.width !== SW || img.height !== SH) {
     console.warn(`slide ${n} : ${img.width} × ${img.height}, pas son format ${SW} × ${SH} : ignorée`);
     continue;

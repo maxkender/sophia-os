@@ -7,10 +7,20 @@
   "accroche": "(l'ego, 6 slides ; légende #egodeath #ego #spirituality)"
  },
  "titre": {
-  "en": "How the painting you'd hang above your bed reveals what you're drawn to"
+  "en": "How the painting you'd hang above your bed reveals what you're drawn to",
+  "de": "Das Bild, das du über dein Bett hängen würdest, verrät, was dich anzieht",
+  "fr": "Le tableau que tu accrocherais au-dessus de ton lit révèle ce qui t'attire",
+  "it": "Il quadro che appenderesti sopra il letto rivela cosa ti attrae",
+  "es": "El cuadro que colgarías sobre tu cama revela lo que te atrae",
+  "pt-BR": "O quadro que você penduraria em cima da cama revela o que te atrai"
  },
  "legendes": {
-  "en": "be honest, which one is above your bed? 🛏️\n#art #paintings #arthistory #roomdecor #slowliving"
+  "en": "be honest, which one is above your bed? 🛏️\n#art #paintings #arthistory #roomdecor #slowliving",
+  "de": "mal ehrlich, welches hängt über deinem Bett? 🛏️\n#kunst #gemälde #kunstgeschichte #raumdeko #slowliving",
+  "fr": "sois honnête, lequel est au-dessus de ton lit ? 🛏️\n#art #peinture #histoiredelart #deco #slowliving",
+  "it": "dimmi la verità, quale hai sopra il letto? 🛏️\n#arte #quadri #storiadellarte #arredamento #slowliving",
+  "es": "en serio, ¿cuál tienes encima de la cama? 🛏️\n#arte #pintura #historiadelarte #decoracion #slowliving",
+  "pt-BR": "fala a verdade, qual fica em cima da sua cama? 🛏️\n#arte #pintura #historiadaarte #decoracao #slowliving"
  },
  "musique": {
   "titre": "sonido original (Mac Miller Swimming)",
@@ -68,6 +78,21 @@
    },
    "en": {
     "titre": "How the painting you'd hang above your bed reveals {what you're drawn to}"
+   },
+   "de": {
+    "titre": "Das Bild, das du über dein Bett hängen würdest, verrät, {was dich anzieht}"
+   },
+   "fr": {
+    "titre": "Le tableau que tu accrocherais au-dessus de ton lit révèle {ce qui t'attire}"
+   },
+   "it": {
+    "titre": "Il quadro che appenderesti sopra il letto rivela {cosa ti attrae}"
+   },
+   "es": {
+    "titre": "El cuadro que colgarías sobre tu cama revela {lo que te atrae}"
+   },
+   "pt-BR": {
+    "titre": "O quadro que você penduraria em cima da cama revela {o que te atrai}"
    }
   },
   {
@@ -76,6 +101,26 @@
    "en": {
     "titre": "If it's a still life",
     "texte": "You love things that stay. Renoir piled peaches in a blue-and-white bowl and let the grapes spill over the cloth. Nothing moves, and that's the pleasure."
+   },
+   "de": {
+    "titre": "Wenn es ein Stillleben ist",
+    "texte": "Du liebst Dinge, die bleiben. Renoir stapelte Pfirsiche in eine blau-weiße Schale und ließ die Trauben über das Tuch fallen. Nichts bewegt sich, und genau das ist der Genuss."
+   },
+   "fr": {
+    "titre": "Si c'est une nature morte",
+    "texte": "Tu aimes ce qui reste. Renoir a empilé des pêches dans un bol bleu et blanc et laissé les raisins déborder sur la nappe. Rien ne bouge, et c'est ça le plaisir."
+   },
+   "it": {
+    "titre": "Se è una natura morta",
+    "texte": "Ami le cose che restano. Renoir ha ammucchiato pesche in una ciotola bianca e blu e ha lasciato l'uva traboccare sulla tovaglia. Niente si muove, ed è questo il piacere."
+   },
+   "es": {
+    "titre": "Si es un bodegón",
+    "texte": "Te gustan las cosas que se quedan. Renoir amontonó melocotones en un cuenco azul y blanco y dejó que las uvas cayeran sobre el mantel. Nada se mueve, y ahí está el placer."
+   },
+   "pt-BR": {
+    "titre": "Se for uma natureza-morta",
+    "texte": "Você ama o que permanece. Renoir empilhou pêssegos numa tigela azul e branca e deixou as uvas caírem sobre a toalha. Nada se mexe, e esse é o prazer."
    }
   },
   {
@@ -84,6 +129,26 @@
    "en": {
     "titre": "If it's a portrait",
     "texte": "You're drawn to people. Greuze painted a young woman looking up and away, as if someone had just said her name."
+   },
+   "de": {
+    "titre": "Wenn es ein Porträt ist",
+    "texte": "Du magst Menschen. Greuze malte eine junge Frau, die hoch und zur Seite schaut, als hätte jemand gerade ihren Namen gesagt."
+   },
+   "fr": {
+    "titre": "Si c'est un portrait",
+    "texte": "Tu aimes les gens. Greuze a peint une jeune femme au regard levé et détourné, comme si on venait de l'appeler."
+   },
+   "it": {
+    "titre": "Se è un ritratto",
+    "texte": "Ti attirano le persone. Greuze ha dipinto una giovane che guarda in alto e altrove, come se qualcuno l'avesse appena chiamata."
+   },
+   "es": {
+    "titre": "Si es un retrato",
+    "texte": "Te atrae la gente. Greuze pintó a una joven que mira arriba y a otro lado, como si alguien acabara de llamarla."
+   },
+   "pt-BR": {
+    "titre": "Se for um retrato",
+    "texte": "Você gosta de gente. Greuze pintou uma jovem olhando para cima e para o lado, como se alguém tivesse acabado de chamá-la."
    }
   },
   {
@@ -92,6 +157,26 @@
    "en": {
     "titre": "If it's a landscape",
     "texte": "You want room to walk. Sisley painted a road under a stormy sky, with a few people on it. I look at one painting a day on Artura, and now I catch details everywhere."
+   },
+   "de": {
+    "titre": "Wenn es eine Landschaft ist",
+    "texte": "Du brauchst Raum zum Gehen. Sisley malte eine Straße unter Gewitterhimmel, mit ein paar Leuten. Ich schaue jeden Tag ein Gemälde auf Artura an, jetzt sehe ich überall Details."
+   },
+   "fr": {
+    "titre": "Si c'est un paysage",
+    "texte": "Il te faut de l'espace pour marcher. Sisley a peint une route sous un ciel d'orage, avec quelques passants. Je regarde un tableau par jour sur Artura, et je vois des détails partout."
+   },
+   "it": {
+    "titre": "Se è un paesaggio",
+    "texte": "Vuoi spazio per camminare. Sisley ha dipinto una strada sotto un cielo in tempesta, con qualche passante. Guardo un quadro al giorno su Artura, e ora noto dettagli ovunque."
+   },
+   "es": {
+    "titre": "Si es un paisaje",
+    "texte": "Quieres espacio para caminar. Sisley pintó un camino bajo un cielo de tormenta, con unas pocas personas. Miro un cuadro al día en Artura, y ahora me fijo en detalles por todas partes."
+   },
+   "pt-BR": {
+    "titre": "Se for uma paisagem",
+    "texte": "Você quer espaço para caminhar. Sisley pintou uma estrada sob um céu de tempestade, com algumas pessoas nela. Vejo um quadro por dia no Artura, e agora noto detalhes em todo lugar."
    }
   },
   {
@@ -100,6 +185,26 @@
    "en": {
     "titre": "If it's a room",
     "texte": "You like quiet company. Degas painted Yves Gobillard sitting at home, a window open behind her, in no hurry at all."
+   },
+   "de": {
+    "titre": "Wenn es ein Innenraum ist",
+    "texte": "Du magst stille Gesellschaft. Degas malte Yves Gobillard, wie sie zu Hause sitzt, hinter ihr ein offenes Fenster, ganz ohne Eile."
+   },
+   "fr": {
+    "titre": "Si c'est un intérieur",
+    "texte": "Tu aimes les présences calmes. Degas a peint Yves Gobillard assise chez elle, une fenêtre ouverte dans son dos, sans hâte."
+   },
+   "it": {
+    "titre": "Se è un interno",
+    "texte": "Ami la compagnia silenziosa. Degas ha dipinto Yves Gobillard seduta in casa, una finestra aperta alle spalle, senza fretta."
+   },
+   "es": {
+    "titre": "Si es un interior",
+    "texte": "Te gusta la compañía tranquila. Degas pintó a Yves Gobillard sentada en casa, con una ventana abierta detrás, sin ninguna prisa."
+   },
+   "pt-BR": {
+    "titre": "Se for um interior",
+    "texte": "Você gosta de companhia quieta. Degas pintou Yves Gobillard sentada em casa, com uma janela aberta atrás, sem pressa nenhuma."
    }
   }
  ]

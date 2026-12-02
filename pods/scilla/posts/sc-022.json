@@ -1,10 +1,20 @@
 {
  "id": "sc-022",
  "titre": {
-  "en": "5 paintings that will help you enjoy waiting"
+  "en": "5 paintings that will help you enjoy waiting",
+  "de": "5 Gemälde, die dir helfen, das Warten zu genießen",
+  "fr": "5 tableaux qui t'aident à aimer attendre",
+  "it": "5 quadri che ti aiutano a goderti l'attesa",
+  "es": "5 cuadros que te ayudan a disfrutar de la espera",
+  "pt-BR": "5 quadros que vão te ajudar a curtir a espera"
  },
  "legendes": {
-  "en": "for every queue you'll stand in this week ⏳\n#art #paintings #patience #arthistory #slowliving"
+  "en": "for every queue you'll stand in this week ⏳\n#art #paintings #patience #arthistory #slowliving",
+  "de": "für jede Schlange, in der du diese Woche stehst ⏳\n#kunst #gemälde #geduld #kunstgeschichte #slowliving",
+  "fr": "pour toutes les files d'attente de ta semaine ⏳\n#art #peinture #patience #histoiredelart #slowliving",
+  "it": "per ogni fila che farai questa settimana ⏳\n#arte #quadri #pazienza #storiadellarte #slowliving",
+  "es": "para cada cola que vas a hacer esta semana ⏳\n#arte #pintura #paciencia #historiadelarte #slowliving",
+  "pt-BR": "pra cada fila que você vai enfrentar essa semana ⏳\n#arte #pintura #paciencia #historiadaarte #slowliving"
  },
  "musique": {
   "titre": "We're Finally Landing",
@@ -70,6 +80,21 @@
    },
    "en": {
     "titre": "5 paintings that will help you {enjoy waiting}"
+   },
+   "de": {
+    "titre": "5 Gemälde, die dir helfen, {das Warten zu genießen}"
+   },
+   "fr": {
+    "titre": "5 tableaux qui t'aident à {aimer attendre}"
+   },
+   "it": {
+    "titre": "5 quadri che ti aiutano a {goderti l'attesa}"
+   },
+   "es": {
+    "titre": "5 cuadros que te ayudan a {disfrutar de la espera}"
+   },
+   "pt-BR": {
+    "titre": "5 quadros que vão te ajudar a {curtir a espera}"
    }
   },
   {
@@ -78,6 +103,26 @@
    "en": {
     "titre": "Paying the Hostess",
     "texte": "A traveler settles the bill, a dog sniffs around, the door stands open. De Hooch turns the moment before leaving into the whole story."
+   },
+   "de": {
+    "titre": "Die Bezahlung der Wirtin",
+    "texte": "Ein Reisender begleicht die Rechnung, ein Hund schnüffelt herum, die Tür steht offen. De Hooch macht den Moment vor dem Aufbruch zur ganzen Geschichte."
+   },
+   "fr": {
+    "titre": "Le Paiement de l'hôtesse",
+    "texte": "Un voyageur règle la note, un chien renifle partout, la porte est ouverte. De Hooch fait du moment avant le départ toute l'histoire."
+   },
+   "it": {
+    "titre": "Il pagamento dell'ostessa",
+    "texte": "Un viaggiatore salda il conto, un cane annusa in giro, la porta è aperta. De Hooch trasforma il momento prima di partire nell'intera storia."
+   },
+   "es": {
+    "titre": "Pagando a la posadera",
+    "texte": "Un viajero paga la cuenta, un perro husmea, la puerta está abierta. De Hooch convierte el momento antes de irse en toda la historia."
+   },
+   "pt-BR": {
+    "titre": "Pagando a estalajadeira",
+    "texte": "Um viajante acerta a conta, um cachorro fareja por ali, a porta está aberta. De Hooch transforma o momento antes de partir na história inteira."
    }
   },
   {
@@ -86,6 +131,26 @@
    "en": {
     "titre": "A Woman and Two Men in an Arbor",
     "texte": "A table in the shade, a glass, a conversation that isn't going anywhere. Nobody here is checking the time."
+   },
+   "de": {
+    "titre": "Eine Frau und zwei Männer in einer Laube",
+    "texte": "Ein Tisch im Schatten, ein Glas, ein Gespräch, das nirgendwohin führt. Hier schaut niemand auf die Uhr."
+   },
+   "fr": {
+    "titre": "Une femme et deux hommes sous une tonnelle",
+    "texte": "Une table à l'ombre, un verre, une conversation qui ne mène nulle part. Ici, personne ne regarde l'heure."
+   },
+   "it": {
+    "titre": "Una donna e due uomini sotto un pergolato",
+    "texte": "Un tavolo all'ombra, un bicchiere, una conversazione che non va da nessuna parte. Qui nessuno guarda l'ora."
+   },
+   "es": {
+    "titre": "Una mujer y dos hombres en un cenador",
+    "texte": "Una mesa a la sombra, una copa, una conversación que no va a ninguna parte. Aquí nadie mira el reloj."
+   },
+   "pt-BR": {
+    "titre": "Uma mulher e dois homens num caramanchão",
+    "texte": "Uma mesa na sombra, um copo, uma conversa que não leva a lugar nenhum. Aqui ninguém está olhando a hora."
    }
   },
   {
@@ -94,6 +159,26 @@
    "en": {
     "titre": "Robert le Diable",
     "texte": "Degas puts you in the audience: you see the orchestra and the heads in front of you before the ballet. I look at one painting a day on Artura, and now I catch details everywhere."
+   },
+   "de": {
+    "titre": "Robert le Diable",
+    "texte": "Degas setzt dich ins Publikum: Vor dem Ballett siehst du das Orchester und die Köpfe vor dir. Ich schaue mir jeden Tag ein Gemälde auf Artura an, und jetzt fallen mir überall Details auf."
+   },
+   "fr": {
+    "titre": "Robert le Diable",
+    "texte": "Degas te place dans le public : avant le ballet, tu vois l'orchestre et les têtes devant toi. Je regarde un tableau par jour sur Artura, et maintenant je remarque des détails partout."
+   },
+   "it": {
+    "titre": "Robert le Diable",
+    "texte": "Degas ti mette tra il pubblico: prima del balletto vedi l'orchestra e le teste davanti a te. Guardo un quadro al giorno su Artura, e ora noto dettagli ovunque."
+   },
+   "es": {
+    "titre": "Robert le Diable",
+    "texte": "Degas te sienta entre el público: antes del ballet ves la orquesta y las cabezas de delante. Miro un cuadro al día en Artura, y ahora me fijo en detalles por todas partes."
+   },
+   "pt-BR": {
+    "titre": "Robert le Diable",
+    "texte": "Degas te coloca na plateia: antes do balé, você vê a orquestra e as cabeças à sua frente. Vejo um quadro por dia no Artura, e agora noto detalhes em todo lugar."
    }
   },
   {
@@ -102,6 +187,26 @@
    "en": {
     "titre": "Calling the Cows Home",
     "texte": "The sun is going down and a man calls the cows back. Millet painted the slow end of a day, the part we usually rush."
+   },
+   "de": {
+    "titre": "Die Kühe heimrufen",
+    "texte": "Die Sonne sinkt, ein Mann ruft die Kühe zurück. Millet malte das langsame Ende eines Tages, den Teil, durch den wir sonst hetzen."
+   },
+   "fr": {
+    "titre": "Le Rappel des vaches",
+    "texte": "Le soleil se couche et un homme rappelle les vaches. Millet a peint la lente fin d'une journée, ce moment qu'on expédie d'habitude."
+   },
+   "it": {
+    "titre": "Il richiamo delle mucche",
+    "texte": "Il sole tramonta e un uomo richiama le mucche. Millet ha dipinto la lenta fine di un giorno, la parte che di solito bruciamo."
+   },
+   "es": {
+    "titre": "Llamando a las vacas",
+    "texte": "El sol se pone y un hombre llama a las vacas. Millet pintó el lento final de un día, esa parte que solemos pasar con prisa."
+   },
+   "pt-BR": {
+    "titre": "Chamando as vacas",
+    "texte": "O sol está se pondo e um homem chama as vacas de volta. Millet pintou o fim lento de um dia, a parte que a gente costuma atropelar."
    }
   },
   {
@@ -110,6 +215,26 @@
    "en": {
     "titre": "Madame Bernier",
     "texte": "Hands folded, eyes steady. Renoir painted someone who knows how to sit still, and it looks like a skill."
+   },
+   "de": {
+    "titre": "Madame Bernier",
+    "texte": "Gefaltete Hände, ruhiger Blick. Renoir malte jemanden, der stillsitzen kann, und es wirkt wie eine echte Kunst."
+   },
+   "fr": {
+    "titre": "Madame Bernier",
+    "texte": "Mains jointes, regard posé. Renoir a peint quelqu'un qui sait rester immobile, et ça ressemble à un vrai talent."
+   },
+   "it": {
+    "titre": "Madame Bernier",
+    "texte": "Mani giunte, sguardo fermo. Renoir ha dipinto qualcuno che sa restare immobile, e sembra un vero talento."
+   },
+   "es": {
+    "titre": "Madame Bernier",
+    "texte": "Manos juntas, mirada serena. Renoir pintó a alguien que sabe estar inmóvil, y parece todo un talento."
+   },
+   "pt-BR": {
+    "titre": "Madame Bernier",
+    "texte": "Mãos cruzadas, olhar firme. Renoir pintou alguém que sabe ficar imóvel, e isso parece um talento."
    }
   }
  ],

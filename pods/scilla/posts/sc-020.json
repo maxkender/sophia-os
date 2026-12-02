@@ -7,10 +7,20 @@
   "accroche": "(spiritualité, 5 slides ; 19 k enregistrements)"
  },
  "titre": {
-  "en": "5 paintings that will help you do one thing at a time"
+  "en": "5 paintings that will help you do one thing at a time",
+  "de": "5 Gemälde, die dir helfen, eins nach dem anderen zu machen",
+  "fr": "5 tableaux qui t'aident à faire une chose à la fois",
+  "it": "5 quadri che ti aiutano a fare una cosa alla volta",
+  "es": "5 cuadros que te ayudan a hacer una cosa cada vez",
+  "pt-BR": "5 quadros que vão te ajudar a fazer uma coisa de cada vez"
  },
  "legendes": {
-  "en": "save this for when your mind has 47 tabs open\n#art #paintings #focus #arthistory #slowliving"
+  "en": "save this for when your mind has 47 tabs open\n#art #paintings #focus #arthistory #slowliving",
+  "de": "speicher dir das für die Tage, an denen dein Kopf 47 Tabs offen hat\n#kunst #gemälde #fokus #kunstgeschichte #slowliving",
+  "fr": "garde ça pour les jours où ton cerveau a 47 onglets ouverts\n#art #peinture #concentration #histoiredelart #slowliving",
+  "it": "salvalo per quando la tua mente ha 47 schede aperte\n#arte #quadri #concentrazione #storiadellarte #slowliving",
+  "es": "guárdalo para cuando tu cabeza tenga 47 pestañas abiertas\n#arte #pintura #concentracion #historiadelarte #slowliving",
+  "pt-BR": "salva pra quando sua cabeça estiver com 47 abas abertas\n#arte #pintura #foco #historiadaarte #slowliving"
  },
  "musique": {
   "titre": "Intro (J. Cole)",
@@ -76,6 +86,21 @@
    },
    "en": {
     "titre": "5 paintings that will help you {do one thing at a time}"
+   },
+   "de": {
+    "titre": "5 Gemälde, die dir helfen, {eins nach dem anderen zu machen}"
+   },
+   "fr": {
+    "titre": "5 tableaux qui t'aident à {faire une chose à la fois}"
+   },
+   "it": {
+    "titre": "5 quadri che ti aiutano a {fare una cosa alla volta}"
+   },
+   "es": {
+    "titre": "5 cuadros que te ayudan a {hacer una cosa cada vez}"
+   },
+   "pt-BR": {
+    "titre": "5 quadros que vão te ajudar a {fazer uma coisa de cada vez}"
    }
   },
   {
@@ -84,6 +109,26 @@
    "en": {
     "titre": "Woman with a Rake",
     "texte": "One woman, one rake, one field. Millet painted her bent into the work, and the whole painting moves at her pace."
+   },
+   "de": {
+    "titre": "Frau mit Rechen",
+    "texte": "Eine Frau, ein Rechen, ein Feld. Millet malte sie tief über die Arbeit gebeugt, und das ganze Bild bewegt sich in ihrem Tempo."
+   },
+   "fr": {
+    "titre": "La Femme au râteau",
+    "texte": "Une femme, un râteau, un champ. Millet l'a peinte penchée sur son travail, et tout le tableau avance à son rythme."
+   },
+   "it": {
+    "titre": "Donna con il rastrello",
+    "texte": "Una donna, un rastrello, un campo. Millet l'ha dipinta china sul lavoro, e tutto il quadro si muove al suo ritmo."
+   },
+   "es": {
+    "titre": "Mujer con rastrillo",
+    "texte": "Una mujer, un rastrillo, un campo. Millet la pintó volcada en el trabajo, y todo el cuadro avanza a su ritmo."
+   },
+   "pt-BR": {
+    "titre": "Mulher com ancinho",
+    "texte": "Uma mulher, um ancinho, um campo. Millet a pintou curvada sobre o trabalho, e o quadro inteiro anda no ritmo dela."
    }
   },
   {
@@ -92,6 +137,26 @@
    "en": {
     "titre": "The Spanish Singer",
     "texte": "He is all in the song. Look closer: he plays a right-handed guitar left-handed, and doesn't seem to care."
+   },
+   "de": {
+    "titre": "Der spanische Sänger",
+    "texte": "Er geht ganz im Lied auf. Schau genau: Er spielt eine Rechtshändergitarre mit links, und es ist ihm egal."
+   },
+   "fr": {
+    "titre": "Le Chanteur espagnol",
+    "texte": "Il est tout à sa chanson. Regarde bien : il joue en gaucher une guitare de droitier, et ça ne le gêne pas."
+   },
+   "it": {
+    "titre": "Il cantante spagnolo",
+    "texte": "È tutto dentro la canzone. Guarda meglio: suona da mancino una chitarra per destrimani, e non sembra importargli."
+   },
+   "es": {
+    "titre": "El cantante español",
+    "texte": "Está entregado a la canción. Fíjate bien: toca como zurdo una guitarra de diestro, y le da igual."
+   },
+   "pt-BR": {
+    "titre": "O cantor espanhol",
+    "texte": "Ele está todo na música. Olha de perto: ele toca como canhoto um violão de destro, e nem parece ligar."
    }
   },
   {
@@ -100,6 +165,26 @@
    "en": {
     "titre": "Dancers, Pink and Green",
     "texte": "Before the stage, the small gestures: a strap, a sleeve, a ribbon. Artura gives me one painting a day and the story behind it. Ten quiet minutes."
+   },
+   "de": {
+    "titre": "Tänzerinnen in Rosa und Grün",
+    "texte": "Vor dem Auftritt die kleinen Gesten: ein Träger, ein Ärmel, ein Band. Artura zeigt mir jeden Tag ein Gemälde und die Geschichte dahinter. Zehn ruhige Minuten."
+   },
+   "fr": {
+    "titre": "Danseuses roses et vertes",
+    "texte": "Avant la scène, les petits gestes : une bretelle, une manche, un ruban. Artura me donne un tableau par jour et son histoire. Dix minutes au calme."
+   },
+   "it": {
+    "titre": "Ballerine in rosa e verde",
+    "texte": "Prima del palco, i piccoli gesti: una spallina, una manica, un nastro. Artura mi dà un quadro al giorno e la storia che c'è dietro. Dieci minuti di calma."
+   },
+   "es": {
+    "titre": "Bailarinas, rosa y verde",
+    "texte": "Antes de salir a escena, los pequeños gestos: un tirante, una manga, una cinta. Artura me da un cuadro al día y la historia que hay detrás. Diez minutos de calma."
+   },
+   "pt-BR": {
+    "titre": "Bailarinas, rosa e verde",
+    "texte": "Antes do palco, os pequenos gestos: uma alça, uma manga, uma fita. O Artura me mostra um quadro por dia e a história por trás. Dez minutos de calma."
    }
   },
   {
@@ -108,6 +193,26 @@
    "en": {
     "titre": "Garden Scene",
     "texte": "A garden, a spade, someone bent over the soil. Millet made a quiet afternoon of work look like enough."
+   },
+   "de": {
+    "titre": "Gartenszene",
+    "texte": "Ein Garten, ein Spaten, jemand über die Erde gebeugt. Bei Millet reicht ein stiller Arbeitsnachmittag völlig."
+   },
+   "fr": {
+    "titre": "Scène de jardin",
+    "texte": "Un jardin, une bêche, quelqu'un penché sur la terre. Chez Millet, un après-midi tranquille de travail, ça suffit."
+   },
+   "it": {
+    "titre": "Scena di giardino",
+    "texte": "Un giardino, una vanga, qualcuno chino sulla terra. Con Millet un tranquillo pomeriggio di lavoro sembra bastare."
+   },
+   "es": {
+    "titre": "Escena de jardín",
+    "texte": "Un jardín, una pala, alguien inclinado sobre la tierra. Millet hizo que una tarde tranquila de trabajo bastara."
+   },
+   "pt-BR": {
+    "titre": "Cena de jardim",
+    "texte": "Um jardim, uma pá, alguém curvado sobre a terra. Millet fez uma tarde tranquila de trabalho parecer suficiente."
    }
   },
   {
@@ -116,6 +221,26 @@
    "en": {
     "titre": "The Daughters of Catulle Mendès",
     "texte": "Three sisters, a piano and a violin. Renoir caught them in the middle of practice, each one focused on her part."
+   },
+   "de": {
+    "titre": "Die Töchter von Catulle Mendès",
+    "texte": "Drei Schwestern, ein Klavier und eine Geige. Renoir erwischte sie mitten beim Üben, jede auf ihren Part konzentriert."
+   },
+   "fr": {
+    "titre": "Les Filles de Catulle Mendès",
+    "texte": "Trois sœurs, un piano et un violon. Renoir les a saisies en pleine répétition, chacune concentrée sur sa partie."
+   },
+   "it": {
+    "titre": "Le figlie di Catulle Mendès",
+    "texte": "Tre sorelle, un pianoforte e un violino. Renoir le ha colte nel mezzo delle prove, ognuna concentrata sulla sua parte."
+   },
+   "es": {
+    "titre": "Las hijas de Catulle Mendès",
+    "texte": "Tres hermanas, un piano y un violín. Renoir las pilló en pleno ensayo, cada una centrada en su parte."
+   },
+   "pt-BR": {
+    "titre": "As filhas de Catulle Mendès",
+    "texte": "Três irmãs, um piano e um violino. Renoir as pegou no meio do ensaio, cada uma concentrada na sua parte."
    }
   }
  ]

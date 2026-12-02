@@ -1,10 +1,20 @@
 {
  "id": "sc-021",
  "titre": {
-  "en": "What water tells you in a painting based on its mood"
+  "en": "What water tells you in a painting based on its mood",
+  "de": "Was dir Wasser in einem Gemälde verrät, je nach seiner Stimmung",
+  "fr": "Ce que l'eau te dit dans un tableau selon son humeur",
+  "it": "Cosa ti dice l'acqua in un quadro in base al suo umore",
+  "es": "Lo que te dice el agua en un cuadro según su estado de ánimo",
+  "pt-BR": "O que a água te diz num quadro de acordo com o humor dela"
  },
  "legendes": {
-  "en": "which water are you today? 🌊\n#art #paintings #water #arthistory #slowliving"
+  "en": "which water are you today? 🌊\n#art #paintings #water #arthistory #slowliving",
+  "de": "welches Wasser bist du heute? 🌊\n#kunst #gemälde #wasser #kunstgeschichte #slowliving",
+  "fr": "tu es quelle eau aujourd'hui ? 🌊\n#art #peinture #eau #histoiredelart #slowliving",
+  "it": "che acqua sei oggi? 🌊\n#arte #quadri #acqua #storiadellarte #slowliving",
+  "es": "¿qué agua eres hoy? 🌊\n#arte #pintura #agua #historiadelarte #slowliving",
+  "pt-BR": "que água você é hoje? 🌊\n#arte #pintura #agua #historiadaarte #slowliving"
  },
  "musique": {
   "titre": "Deep in a Wave",
@@ -62,6 +72,21 @@
    },
    "en": {
     "titre": "What water tells you in a painting based on {its mood}"
+   },
+   "de": {
+    "titre": "Was dir Wasser in einem Gemälde verrät, je nach {seiner Stimmung}"
+   },
+   "fr": {
+    "titre": "Ce que l'eau te dit dans un tableau selon {son humeur}"
+   },
+   "it": {
+    "titre": "Cosa ti dice l'acqua in un quadro in base {al suo umore}"
+   },
+   "es": {
+    "titre": "Lo que te dice el agua en un cuadro según {su estado de ánimo}"
+   },
+   "pt-BR": {
+    "titre": "O que a água te diz num quadro de acordo com {o humor dela}"
    }
   },
   {
@@ -70,6 +95,26 @@
    "en": {
     "titre": "Calm",
     "texte": "Look at the reflections. Sisley broke the river into little strokes of blue and white, so the bridge seems to float."
+   },
+   "de": {
+    "titre": "Ruhig",
+    "texte": "Schau auf die Spiegelungen. Sisley zerlegte den Fluss in kleine blaue und weiße Striche, sodass die Brücke zu schweben scheint."
+   },
+   "fr": {
+    "titre": "Calme",
+    "texte": "Regarde les reflets. Sisley a découpé la rivière en petites touches de bleu et de blanc, si bien que le pont semble flotter."
+   },
+   "it": {
+    "titre": "Calma",
+    "texte": "Guarda i riflessi. Sisley ha spezzato il fiume in piccoli tocchi di blu e di bianco, così il ponte sembra galleggiare."
+   },
+   "es": {
+    "titre": "Tranquila",
+    "texte": "Mira los reflejos. Sisley rompió el río en pequeñas pinceladas de azul y blanco, y el puente parece flotar."
+   },
+   "pt-BR": {
+    "titre": "Calma",
+    "texte": "Olha os reflexos. Sisley quebrou o rio em pinceladas pequenas de azul e branco, e a ponte parece flutuar."
    }
   },
   {
@@ -78,6 +123,26 @@
    "en": {
     "titre": "Bright",
     "texte": "Look up from the river: Manet put a faint rainbow in the sky, above the fishermen and the couple on the bank."
+   },
+   "de": {
+    "titre": "Hell",
+    "texte": "Schau vom Fluss nach oben: Manet setzte einen blassen Regenbogen in den Himmel, über die Angler und das Paar am Ufer."
+   },
+   "fr": {
+    "titre": "Lumineuse",
+    "texte": "Lève les yeux de la rivière : Manet a mis un léger arc-en-ciel dans le ciel, au-dessus des pêcheurs et du couple sur la rive."
+   },
+   "it": {
+    "titre": "Luminosa",
+    "texte": "Alza lo sguardo dal fiume: Manet ha messo un tenue arcobaleno nel cielo, sopra i pescatori e la coppia sulla riva."
+   },
+   "es": {
+    "titre": "Luminosa",
+    "texte": "Levanta la vista del río: Manet puso un arcoíris tenue en el cielo, sobre los pescadores y la pareja de la orilla."
+   },
+   "pt-BR": {
+    "titre": "Luminosa",
+    "texte": "Tira os olhos do rio: Manet colocou um arco-íris suave no céu, acima dos pescadores e do casal na margem."
    }
   },
   {
@@ -86,6 +151,26 @@
    "en": {
     "titre": "Busy",
     "texte": "Look into the water: every palace and every boat is painted twice. I learned to look again one painting at a time, on Artura."
+   },
+   "de": {
+    "titre": "Belebt",
+    "texte": "Schau ins Wasser: Jeder Palast und jedes Boot ist doppelt gemalt. Neu hinschauen habe ich auf Artura gelernt, ein Gemälde nach dem anderen."
+   },
+   "fr": {
+    "titre": "Animée",
+    "texte": "Regarde dans l'eau : chaque palais et chaque bateau est peint deux fois. J'ai réappris à regarder, un tableau à la fois, sur Artura."
+   },
+   "it": {
+    "titre": "Animata",
+    "texte": "Guarda nell'acqua: ogni palazzo e ogni barca è dipinto due volte. Ho imparato a guardare di nuovo un quadro alla volta, su Artura."
+   },
+   "es": {
+    "titre": "Animada",
+    "texte": "Mira dentro del agua: cada palacio y cada barca están pintados dos veces. Aprendí a volver a mirar, un cuadro cada vez, en Artura."
+   },
+   "pt-BR": {
+    "titre": "Agitada",
+    "texte": "Olha dentro da água: cada palácio e cada barco foi pintado duas vezes. Aprendi a olhar de novo, um quadro de cada vez, no Artura."
    }
   },
   {
@@ -94,6 +179,26 @@
    "en": {
     "titre": "Wild",
     "texte": "Look at the grey. Courbet painted a waterspout between the sea and the clouds, and you can almost feel the wind."
+   },
+   "de": {
+    "titre": "Wild",
+    "texte": "Schau aufs Grau. Courbet malte eine Wasserhose zwischen Meer und Wolken, und man spürt fast den Wind."
+   },
+   "fr": {
+    "titre": "Sauvage",
+    "texte": "Regarde le gris. Courbet a peint une trombe marine entre la mer et les nuages, et on sent presque le vent."
+   },
+   "it": {
+    "titre": "Selvaggia",
+    "texte": "Guarda il grigio. Courbet ha dipinto una tromba marina tra il mare e le nuvole, e il vento quasi si sente."
+   },
+   "es": {
+    "titre": "Salvaje",
+    "texte": "Mira el gris. Courbet pintó una tromba marina entre el mar y las nubes, y casi se nota el viento."
+   },
+   "pt-BR": {
+    "titre": "Selvagem",
+    "texte": "Olha o cinza. Courbet pintou uma tromba-d'água entre o mar e as nuvens, e dá quase pra sentir o vento."
    }
   }
  ],

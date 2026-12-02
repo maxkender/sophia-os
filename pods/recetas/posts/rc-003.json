@@ -29,7 +29,7 @@
   "titre": "orijinal ses",
   "url": "https://www.tiktok.com/music/orijinal-ses-7603821905070951186"
  },
- "notes": "Refait de rc-002 (rejeté par Adrien le 01/12 : bloc pixellisé des livres trop visible en slide 2). Même post (@diyetteyz, 44,2 k vues, 9/04), mêmes phrases et même collage Calyra à la fin. Aucun floutage : slide 2, la case des livres et du manuel (en bas à droite) remplacée par un bol saumon, avocat, concombre de la banque de l'OS (118fd63a) ; slide 1, les lettres SMEG de la bouilloire et du grille-pain effacées par retouche (zones masque), sans pixellisé. Remake SANS IA : ses collages au pixel près, sa phrase (honte du corps) réécrite sans honte du corps dans les 7 langues du palier 1. ÉTAT 01/12 soir : PAS LIVRÉ. Slides 2 et 3 prêtes dans les 7 langues ; slide 1 : SMEG effacé proprement (recopie de la surface), sa phrase en 3 lignes comme la sienne, fantômes du bas recopiés (p_bas) ; reste une tache floue sur la pointe du plateau des wraps (case en haut à gauche, x 230-350, y 850-930) laissée par l'effacement de « Kilolu » : à refaire avant de livrer.",
+ "notes": "Refait de rc-002 (rejeté par Adrien le 01/12 : bloc pixellisé des livres trop visible en slide 2). Même post (@diyetteyz, 44,2 k vues, 9/04), mêmes phrases et même collage Calyra à la fin. Aucun floutage : slide 2, la case des livres et du manuel (en bas à droite) remplacée par un bol saumon, avocat, concombre de la banque de l'OS (118fd63a) ; slide 1, les lettres SMEG de la bouilloire et du grille-pain effacées par retouche (zones masque), sans pixellisé. Remake SANS IA : ses collages au pixel près, sa phrase (honte du corps) réécrite sans honte du corps dans les 7 langues du palier 1. Slide 1 (02/12) : sa phrase effacée par les lettres seules (m_texte), le coin du plateau des wraps recopié le long de son bord (p_gauche), le bas recopié de dessous (p_bas, p_ama1, p_ama2) ; notre phrase en 3 lignes comme la sienne. Livré le 02/12.",
  "images": {
   "images/source/7626721809571794196/1.jpg": {
    "source": "sa slide",
@@ -98,10 +98,10 @@
      "id": "m_texte",
      "type": "masque",
      "box": [
-      150,
-      850,
-      780,
-      215
+      245,
+      866,
+      595,
+      186
      ],
      "couleur": "cerne",
      "coupes": [
@@ -110,13 +110,39 @@
      ]
     },
     {
+     "id": "p_gauche",
+     "type": "masque",
+     "box": [
+      240,
+      858,
+      62,
+      104
+     ],
+     "efface": [
+      -80,
+      -100
+     ],
+     "contour": [
+      200,
+      850,
+      275,
+      850,
+      300,
+      885,
+      298,
+      962,
+      200,
+      962
+     ]
+    },
+    {
      "id": "p_bas",
      "type": "masque",
      "box": [
       250,
       962,
-      580,
-      90
+      290,
+      100
      ],
      "efface": [
       0,
@@ -125,11 +151,59 @@
      "contour": [
       0,
       960,
+      540,
+      960,
+      540,
+      1920,
+      0,
+      1920
+     ]
+    },
+    {
+     "id": "p_ama1",
+     "type": "masque",
+     "box": [
+      548,
+      1002,
+      58,
+      54
+     ],
+     "efface": [
+      115,
+      0
+     ],
+     "contour": [
+      540,
+      960,
       1080,
       960,
       1080,
       1920,
-      0,
+      540,
+      1920
+     ]
+    },
+    {
+     "id": "p_ama2",
+     "type": "masque",
+     "box": [
+      604,
+      1002,
+      56,
+      54
+     ],
+     "efface": [
+      60,
+      0
+     ],
+     "contour": [
+      540,
+      960,
+      1080,
+      960,
+      1080,
+      1920,
+      540,
       1920
      ]
     },
@@ -157,7 +231,7 @@
     "s": "everyone says “relax,\nwe're all human, just eat”\nbut"
    },
    "hu": {
-    "s": "mindenki azt mondja: „ugyan,\negyél nyugodtan, emberek vagyunk”\nde"
+    "s": "mindenki azt mondja: „ugyan,\nemberek vagyunk, egyél csak”\nde"
    },
    "sr": {
     "s": "svi kažu „ma opusti se,\nsvi smo ljudi, samo jedi”\nali"

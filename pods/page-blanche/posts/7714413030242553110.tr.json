@@ -1,0 +1,369 @@
+{
+ "post_id": "7714413030242553110",
+ "slides": {
+  "1": {
+   "textes": {
+    "T1": {
+     "en": [
+      "4 mistakes in your 20s that",
+      "will ruin your life"
+     ],
+     "fr": "4 erreurs à 20 ans qui vont te gâcher la vie",
+     "texte": "20'lerinde hayatını mahvedecek 4 hata"
+    },
+    "T2": {
+     "en": [
+      "(harsh truth)"
+     ],
+     "fr": "(dure vérité)",
+     "texte": "(acı gerçek)",
+     "alignement": "droite"
+    }
+   },
+   "images": {
+    "I1": {
+     "remplacer": {
+      "source": "sources/os_72564da1.jpg",
+      "boite": [
+       0,
+       0,
+       2368,
+       1760
+      ]
+     }
+    }
+   }
+  },
+  "2": {
+   "textes": {
+    "T1": {
+     "en": [
+      "staying around people who don’t",
+      "want more"
+     ],
+     "fr": "rester avec des gens [[sans ambition]]",
+     "texte": "[[daha fazlasını istemeyen]] insanlarla takılmak"
+    },
+    "T2": {
+     "en": [
+      "if everyone around you spends every weekend",
+      "doing nothing, doing nothing starts to feel normal"
+     ],
+     "fr": "si tout ton entourage passe ses week-ends à rien faire, rien faire [[finit par sembler normal]]",
+     "texte": "etrafındaki herkes her hafta sonunu boş geçiriyorsa, hiçbir şey yapmamak [[normal gelmeye başlar]]"
+    },
+    "T3": {
+     "en": [
+      "you become the average of",
+      "the 5 people you spend the",
+      "most time with"
+     ],
+     "fr": "tu deviens [[la moyenne des 5 personnes]] que tu vois le plus",
+     "texte": "en çok vakit geçirdiğin [[5 kişinin ortalaması]] olursun"
+    },
+    "T4": {
+     "en": [
+      "find people who are building",
+      "something, and their habits",
+      "start to rub off on you"
+     ],
+     "fr": "trouve des gens qui [[construisent un truc]], et leurs habitudes vont déteindre sur toi",
+     "texte": "[[bir şeyler kuran]] insanlar bul, onların alışkanlıkları zamanla sana da geçer"
+    }
+   },
+   "images": {
+    "I1": "garder"
+   }
+  },
+  "3": {
+   "textes": {
+    "T1": {
+     "en": [
+      "consuming instead of creating"
+     ],
+     "fr": "consommer [[au lieu de créer]]",
+     "texte": "[[üretmek yerine]] tüketmek"
+    },
+    "T2": {
+     "en": [
+      "you watch people make music, start businesses and",
+      "build things, but never make anything yourself"
+     ],
+     "fr": "tu regardes les autres faire du son, lancer leur boîte, construire des trucs, mais [[toi tu crées jamais rien]]",
+     "texte": "başkalarının müzik yapıp iş kurmasını, bir şeyler üretmesini izliyorsun ama [[kendin hiçbir şey üretmiyorsun]]"
+    },
+    "T3": {
+     "en": [
+      "your 20s are",
+      "when failing",
+      "costs the least"
+     ],
+     "fr": "à 20 ans, se planter [[coûte le moins cher]]",
+     "texte": "20'lerinde başarısız olmanın [[bedeli en düşük]]"
+    },
+    "T4": {
+     "en": [
+      "start something now, even if it’s bad, because",
+      "nobody is good at the start"
+     ],
+     "fr": "lance-toi maintenant, [[même si c'est nul]], personne n'est bon au début",
+     "texte": "şimdi bir şeye başla, [[kötü olsa bile]], çünkü kimse başta iyi değildir"
+    }
+   },
+   "images": {
+    "I1": "garder"
+   }
+  },
+  "4": {
+   "textes": {
+    "T1": {
+     "en": [
+      "doomscrolling all day"
+     ],
+     "fr": "[[doomscroller H24]]",
+     "texte": "[[bütün gün doomscroll]]"
+    },
+    "T2": {
+     "en": [
+      "tiktok when you wake up, youtube in bed"
+     ],
+     "fr": "tiktok au réveil, [[des vidéos au lit]]",
+     "texte": "uyanınca tiktok, [[yatakta video]]"
+    },
+    "T4": {
+     "en": [
+      "every spare minute goes to",
+      "your feed"
+     ],
+     "fr": "chaque minute libre part dans ton feed",
+     "texte": "her boş dakikan akışa gidiyor"
+    },
+    "T5": {
+     "en": [
+      "until your attention span",
+      "shrinks and even a 2 minute",
+      "video feels too long"
+     ],
+     "fr": "jusqu'à ce que ton [[attention]] fonde et [[qu'une vidéo de 2 min te paraisse trop longue]]",
+     "texte": "ta ki [[dikkat süren]] kısalıp [[2 dakikalık video bile uzun gelene]] kadar"
+    },
+    "T6": {
+     "en": [
+      "i used to be the same until i",
+      "found this thing that blocks",
+      "my apps until i read for 20",
+      "minutes"
+     ],
+     "fr": "moi aussi j'en étais là. maintenant quand je prends mon tel, [[j'apprends un truc en 5 min sur l'appli Sophia]]",
+     "texte": "ben de böyleydim, artık telefonu nasılsa elime alınca [[Sophia uygulamasında 5 dk'da bir şey öğreniyorum]]"
+    }
+   },
+   "images": {
+    "I1": "sophia_capture"
+   },
+   "geometrie": [
+    {
+     "id": "T1",
+     "type": "texte",
+     "boite": {
+      "x": 40,
+      "y": 206,
+      "l": 535,
+      "h": 56
+     },
+     "lignes": [
+      {
+       "x": 40,
+       "y": 206,
+       "l": 535,
+       "h": 56,
+       "base": 258
+      }
+     ],
+     "pas": 0,
+     "alignement": "gauche"
+    },
+    {
+     "id": "T2",
+     "type": "texte",
+     "boite": {
+      "x": 57,
+      "y": 302,
+      "l": 670,
+      "h": 36
+     },
+     "lignes": [
+      {
+       "x": 57,
+       "y": 302,
+       "l": 670,
+       "h": 36,
+       "base": 335
+      }
+     ],
+     "pas": 0,
+     "alignement": "gauche"
+    },
+    {
+     "id": "I1",
+     "type": "image",
+     "boite": {
+      "x": 43,
+      "y": 359,
+      "l": 435,
+      "h": 952
+     }
+    },
+    {
+     "id": "T4",
+     "type": "texte",
+     "boite": {
+      "x": 499,
+      "y": 386,
+      "l": 441,
+      "h": 79
+     },
+     "lignes": [
+      {
+       "x": 499,
+       "y": 386,
+       "l": 441,
+       "h": 36,
+       "base": 414
+      },
+      {
+       "x": 499,
+       "y": 429,
+       "l": 151,
+       "h": 36,
+       "base": 457
+      }
+     ],
+     "pas": 43,
+     "alignement": "gauche"
+    },
+    {
+     "id": "T5",
+     "type": "texte",
+     "boite": {
+      "x": 497,
+      "y": 516,
+      "l": 455,
+      "h": 123
+     },
+     "lignes": [
+      {
+       "x": 500,
+       "y": 516,
+       "l": 392,
+       "h": 36,
+       "base": 545
+      },
+      {
+       "x": 499,
+       "y": 559,
+       "l": 453,
+       "h": 36,
+       "base": 588
+      },
+      {
+       "x": 497,
+       "y": 602,
+       "l": 320,
+       "h": 37,
+       "base": 631
+      }
+     ],
+     "pas": 43,
+     "alignement": "gauche"
+    },
+    {
+     "id": "T6",
+     "type": "texte",
+     "boite": {
+      "x": 499,
+      "y": 706,
+      "l": 446,
+      "h": 166
+     },
+     "lignes": [
+      {
+       "x": 502,
+       "y": 706,
+       "l": 442,
+       "h": 36,
+       "base": 735
+      },
+      {
+       "x": 500,
+       "y": 749,
+       "l": 445,
+       "h": 37,
+       "base": 778
+      },
+      {
+       "x": 499,
+       "y": 792,
+       "l": 424,
+       "h": 37,
+       "base": 821
+      },
+      {
+       "x": 502,
+       "y": 836,
+       "l": 125,
+       "h": 36,
+       "base": 864
+      }
+     ],
+     "pas": 43,
+     "alignement": "gauche"
+    }
+   ]
+  },
+  "5": {
+   "textes": {
+    "T1": {
+     "en": [
+      "spending every paycheck"
+     ],
+     "fr": "claquer [[chaque salaire]]",
+     "texte": "[[her maaşı]] harcamak"
+    },
+    "T2a": {
+     "en": [
+      "the clothes, the takeaway, the new phone, you only live",
+      "once right?"
+     ],
+     "fr": "les fringues, les livraisons, le nouveau tel, [[on vit qu'une fois]] non ?",
+     "texte": "kıyafetler, dışarıdan yemek, yeni telefon, [[bir kere yaşıyoruz]] değil mi?"
+    },
+    "T2b": {
+     "en": [
+      "but the money you",
+      "waste in your 20s is the",
+      "money that could give",
+      "you freedom in your 30s"
+     ],
+     "fr": "mais l'argent gaspillé à 20 ans, c'est celui qui pourrait [[te rendre libre à 30 ans]]",
+     "texte": "ama 20'lerinde çarçur ettiğin para, sana [[30'larında özgürlük]] kazandırabilecek para"
+    },
+    "T3": {
+     "en": [
+      "save something from",
+      "every paycheck, even if",
+      "it’s small"
+     ],
+     "fr": "mets un truc de côté à chaque salaire, [[même si c'est peu]]",
+     "texte": "her maaştan bir şey biriktir, [[az da olsa]]"
+    }
+   },
+   "images": {
+    "I1": "garder"
+   },
+   "scissions": {
+    "T2": 2
+   }
+  }
+ }
+}

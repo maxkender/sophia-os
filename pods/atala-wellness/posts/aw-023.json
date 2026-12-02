@@ -7,10 +7,22 @@
   "accroche": "Mes petites habitudes bizarres que je fais en cachette (et qui marchent vraiment)"
  },
  "titre": {
-  "en": "my weird little kitchen habits that actually work"
+  "en": "my weird little kitchen habits that actually work",
+  "fr": "mes petites habitudes bizarres en cuisine qui marchent vraiment",
+  "de": "meine komischen kleinen küchen-gewohnheiten, die echt funktionieren",
+  "it": "le mie piccole abitudini strane in cucina che funzionano davvero",
+  "hu": "fura kis konyhai szokásaim, amik tényleg működnek",
+  "ro": "micile mele obiceiuri ciudate din bucătărie care chiar funcționează",
+  "el": "οι περίεργες μικρές συνήθειές μου στην κουζίνα που όντως πιάνουν"
  },
  "legendes": {
-  "en": "tiny kitchen rituals i swear by 🤍 #wellness #healthyhabits #thatgirl #kitchenhabits #slowliving"
+  "en": "tiny kitchen rituals i swear by 🤍 #wellness #healthyhabits #thatgirl #kitchenhabits #slowliving",
+  "fr": "mes petits rituels en cuisine, j'y crois à fond 🤍 #wellness #healthyhabits #thatgirl #kitchenhabits #slowliving",
+  "de": "kleine küchenrituale, auf die ich schwöre 🤍 #wellness #healthyhabits #thatgirl #kitchenhabits #slowliving",
+  "it": "piccoli rituali in cucina su cui giuro 🤍 #wellness #healthyhabits #thatgirl #kitchenhabits #slowliving",
+  "hu": "apró konyhai rituálék, amikre esküszöm 🤍 #wellness #healthyhabits #thatgirl #kitchenhabits #slowliving",
+  "ro": "mici ritualuri de bucătărie fără de care nu pot 🤍 #wellness #healthyhabits #thatgirl #kitchenhabits #slowliving",
+  "el": "μικρά τελετουργικά κουζίνας που δεν αλλάζω με τίποτα 🤍 #wellness #healthyhabits #thatgirl #kitchenhabits #slowliving"
  },
  "musique": {
   "titre": "save a prayer",
@@ -37,6 +49,30 @@
    "en": {
     "titre": "my weird little kitchen habits that actually work",
     "note": "(don't judge)"
+   },
+   "fr": {
+    "titre": "mes petites habitudes bizarres en cuisine qui marchent vraiment",
+    "note": "(me jugez pas)"
+   },
+   "de": {
+    "titre": "meine komischen kleinen küchen-gewohnheiten, die echt funktionieren",
+    "note": "(nicht urteilen)"
+   },
+   "it": {
+    "titre": "le mie piccole abitudini strane in cucina che funzionano davvero",
+    "note": "(non giudicatemi)"
+   },
+   "hu": {
+    "titre": "fura kis konyhai szokásaim, amik tényleg működnek",
+    "note": "(ne ítélj el)"
+   },
+   "ro": {
+    "titre": "micile mele obiceiuri ciudate din bucătărie care chiar funcționează",
+    "note": "(nu mă judeca)"
+   },
+   "el": {
+    "titre": "οι περίεργες μικρές συνήθειές μου στην κουζίνα που όντως πιάνουν",
+    "note": "(μη με κρίνετε)"
    }
   },
   {
@@ -50,6 +86,60 @@
      "grapefruit, apples, kiwi, _all ready_"
     ],
     "chute": "ready means _eaten_"
+   },
+   "fr": {
+    "titre": "je coupe tous mes fruits _direct_",
+    "intro": "courses rangées, _couteau sorti_",
+    "paragraphes": [
+     "les fruits coupés en boîte, on les mange. les fruits entiers _pourrissent sur le comptoir_",
+     "pamplemousse, pommes, kiwi, _tout est prêt_"
+    ],
+    "chute": "prêt, ça veut dire _mangé_"
+   },
+   "de": {
+    "titre": "ich schneide mein obst _sofort_",
+    "intro": "einkauf rein, _messer raus_",
+    "paragraphes": [
+     "geschnittenes obst in der box wird gegessen. ganzes obst _verdirbt auf der theke_",
+     "grapefruit, äpfel, kiwi, _alles bereit_"
+    ],
+    "chute": "bereit heißt _gegessen_"
+   },
+   "it": {
+    "titre": "taglio tutta la frutta _subito_",
+    "intro": "spesa dentro, _coltello fuori_",
+    "paragraphes": [
+     "la frutta tagliata nel box si mangia. quella intera _va a male sul bancone_",
+     "pompelmo, mele, kiwi, _tutto pronto_"
+    ],
+    "chute": "pronta vuol dire _mangiata_"
+   },
+   "hu": {
+    "titre": "minden gyümölcsöt _rögtön felvágok_",
+    "intro": "bevásárlás be, _kés elő_",
+    "paragraphes": [
+     "a felvágott gyümölcs a dobozban elfogy. az egész _megromlik a pulton_",
+     "grépfrút, alma, kivi, _minden kész_"
+    ],
+    "chute": "ami kész, _az elfogy_"
+   },
+   "ro": {
+    "titre": "îmi tai toate fructele _imediat_",
+    "intro": "cumpărăturile intră, _cuțitul iese_",
+    "paragraphes": [
+     "fructele tăiate în cutie se mănâncă. cele întregi _se strică pe blat_",
+     "grepfrut, mere, kiwi, _toate gata_"
+    ],
+    "chute": "gata înseamnă _mâncat_"
+   },
+   "el": {
+    "titre": "κόβω όλα τα φρούτα _αμέσως_",
+    "intro": "τα ψώνια μέσα, _το μαχαίρι έξω_",
+    "paragraphes": [
+     "τα κομμένα φρούτα στο δοχείο τρώγονται. τα ολόκληρα _χαλάνε στον πάγκο_",
+     "γκρέιπφρουτ, μήλα, ακτινίδια, _όλα έτοιμα_"
+    ],
+    "chute": "έτοιμο σημαίνει _φαγωμένο_"
    }
   },
   {
@@ -63,6 +153,60 @@
      "folded small, _never forgotten_"
     ],
     "chute": "spontaneous, _but healthy_"
+   },
+   "fr": {
+    "titre": "un tote bag _toujours dans mon sac_",
+    "intro": "pour le marché _pas prévu_",
+    "paragraphes": [
+     "des légumes frais en rentrant, c'est mieux que _ce qui traîne au congélo_",
+     "plié tout petit, _jamais oublié_"
+    ],
+    "chute": "spontané, _mais healthy_"
+   },
+   "de": {
+    "titre": "ein jutebeutel _immer in der tasche_",
+    "intro": "für den markt, _den ich nicht geplant hab_",
+    "paragraphes": [
+     "frisches gemüse auf dem heimweg schlägt _alles aus dem tiefkühler_",
+     "klein gefaltet, _nie vergessen_"
+    ],
+    "chute": "spontan, _aber gesund_"
+   },
+   "it": {
+    "titre": "una tote bag _sempre in borsa_",
+    "intro": "per il mercato _non previsto_",
+    "paragraphes": [
+     "verdure fresche tornando a casa battono _qualsiasi cosa in freezer_",
+     "piegata piccola, _mai dimenticata_"
+    ],
+    "chute": "spontanea, _ma sana_"
+   },
+   "hu": {
+    "titre": "egy vászontáska _mindig a táskámban_",
+    "intro": "a piachoz, _amit nem terveztem_",
+    "paragraphes": [
+     "friss zöldség hazafelé jobb, mint _bármi a fagyasztóban_",
+     "kicsire hajtva, _sosem marad otthon_"
+    ],
+    "chute": "spontán, _de egészséges_"
+   },
+   "ro": {
+    "titre": "o sacoșă de pânză _mereu în geantă_",
+    "intro": "pentru piața _neplanificată_",
+    "paragraphes": [
+     "legumele proaspete pe drum spre casă bat _orice e în congelator_",
+     "împăturită mic, _niciodată uitată_"
+    ],
+    "chute": "spontan, _dar sănătos_"
+   },
+   "el": {
+    "titre": "πάνινη τσάντα _πάντα μαζί μου_",
+    "intro": "για τη λαϊκή _που δεν σχεδίασα_",
+    "paragraphes": [
+     "φρέσκα λαχανικά στον δρόμο για το σπίτι νικάνε _ό,τι έχει η κατάψυξη_",
+     "διπλωμένη μικρή, _ποτέ ξεχασμένη_"
+    ],
+    "chute": "αυθόρμητα, _αλλά υγιεινά_"
    }
   },
   {
@@ -76,6 +220,60 @@
      "eating slowly makes you _feel full sooner_"
     ],
     "chute": "slow mornings, _calm meals_"
+   },
+   "fr": {
+    "titre": "le petit-déj _avec un livre_",
+    "intro": "pas de tel _à table_",
+    "paragraphes": [
+     "yaourt, fruits et deux pages : je _goûte vraiment_ ce que je mange",
+     "manger lentement aide à _se sentir rassasiée plus vite_"
+    ],
+    "chute": "matins lents, _repas calmes_"
+   },
+   "de": {
+    "titre": "frühstück _mit einem buch_",
+    "intro": "kein handy _am tisch_",
+    "paragraphes": [
+     "joghurt, obst und zwei seiten: ich _schmecke mein essen echt_",
+     "langsam essen lässt dich _schneller satt fühlen_"
+    ],
+    "chute": "langsame morgen, _ruhige mahlzeiten_"
+   },
+   "it": {
+    "titre": "colazione _con un libro_",
+    "intro": "niente telefono _a tavola_",
+    "paragraphes": [
+     "yogurt, frutta e due pagine: _sento davvero il sapore_ del cibo",
+     "mangiare piano ti fa _sentire sazia prima_"
+    ],
+    "chute": "mattine lente, _pasti calmi_"
+   },
+   "hu": {
+    "titre": "reggeli _egy könyvvel_",
+    "intro": "telefon nélkül _az asztalnál_",
+    "paragraphes": [
+     "joghurt, gyümölcs és két oldal: _tényleg érzem_ az ízeket",
+     "ha lassan eszel, _hamarabb jóllakottnak érzed magad_"
+    ],
+    "chute": "lassú reggelek, _nyugodt étkezések_"
+   },
+   "ro": {
+    "titre": "micul dejun _cu o carte_",
+    "intro": "fără telefon _la masă_",
+    "paragraphes": [
+     "iaurt, fructe și două pagini: _chiar simt gustul_ mâncării",
+     "când mănânci încet, _te simți sătulă mai repede_"
+    ],
+    "chute": "dimineți lente, _mese liniștite_"
+   },
+   "el": {
+    "titre": "πρωινό _με ένα βιβλίο_",
+    "intro": "χωρίς κινητό _στο τραπέζι_",
+    "paragraphes": [
+     "γιαούρτι, φρούτα και δύο σελίδες: _όντως γεύομαι_ το φαγητό μου",
+     "όταν τρως αργά, _νιώθεις χορτάτη πιο γρήγορα_"
+    ],
+    "chute": "αργά πρωινά, _ήρεμα γεύματα_"
    }
   },
   {
@@ -97,6 +295,108 @@
      "lipides": "Fat",
      "glucides": "Carbs"
     }
+   },
+   "fr": {
+    "titre": "une _photo avant la fourchette_",
+    "intro": "ça a l'air bizarre, mais _ça a changé mes repas_",
+    "paragraphes": [
+     "voir ton assiette aide à _mieux l'équilibrer_",
+     "mon tip : je prends mon assiette en photo avec l'appli Calyra et je vois _ses calories et macros_ en quelques secondes"
+    ],
+    "appli": "Calyra",
+    "sous": "Calorie tracker by photo",
+    "legende": "l'appli :",
+    "carte": {
+     "calories": "Calories",
+     "proteines": "Protéines",
+     "lipides": "Lipides",
+     "glucides": "Glucides"
+    }
+   },
+   "de": {
+    "titre": "ein _foto vor der gabel_",
+    "intro": "klingt komisch, aber _es hat mein essen verändert_",
+    "paragraphes": [
+     "wenn du deinen teller siehst, kannst du ihn _leichter ausbalancieren_",
+     "mein tipp: ich fotografiere meinen teller mit der Calyra-App und sehe _kalorien und makros_ in sekunden"
+    ],
+    "appli": "Calyra",
+    "sous": "Calorie tracker by photo",
+    "legende": "die app:",
+    "carte": {
+     "calories": "Kalorien",
+     "proteines": "Protein",
+     "lipides": "Fett",
+     "glucides": "Kohlenhydrate"
+    }
+   },
+   "it": {
+    "titre": "una _foto prima della forchetta_",
+    "intro": "sembra strano, ma _ha cambiato i miei pasti_",
+    "paragraphes": [
+     "vedere il piatto ti aiuta a _bilanciarlo_",
+     "il mio consiglio: fotografo il piatto con l'app Calyra e vedo _calorie e macro_ in pochi secondi"
+    ],
+    "appli": "Calyra",
+    "sous": "Calorie tracker by photo",
+    "legende": "l'app:",
+    "carte": {
+     "calories": "Calorie",
+     "proteines": "Proteine",
+     "lipides": "Grassi",
+     "glucides": "Carboidrati"
+    }
+   },
+   "hu": {
+    "titre": "egy _fotó a villa előtt_",
+    "intro": "furán hangzik, de _megváltoztatta az étkezéseimet_",
+    "paragraphes": [
+     "ha látod a tányérod, könnyebb _kiegyensúlyozni_",
+     "a tippem: lefotózom a tányéromat a Calyra alkalmazással, és pár másodperc alatt látom _a kalóriát és a makrókat_"
+    ],
+    "appli": "Calyra",
+    "sous": "Calorie tracker by photo",
+    "legende": "az app:",
+    "carte": {
+     "calories": "Kalória",
+     "proteines": "Fehérje",
+     "lipides": "Zsír",
+     "glucides": "Szénhidrát"
+    }
+   },
+   "ro": {
+    "titre": "o _poză înainte de furculiță_",
+    "intro": "pare ciudat, dar _mi-a schimbat mesele_",
+    "paragraphes": [
+     "când îți vezi farfuria, e mai ușor _s-o echilibrezi_",
+     "sfatul meu: îmi fac poză la farfurie cu aplicația Calyra și văd _caloriile și macro-urile_ în câteva secunde"
+    ],
+    "appli": "Calyra",
+    "sous": "Calorie tracker by photo",
+    "legende": "aplicația:",
+    "carte": {
+     "calories": "Calorii",
+     "proteines": "Proteine",
+     "lipides": "Grăsimi",
+     "glucides": "Carbohidrați"
+    }
+   },
+   "el": {
+    "titre": "μια _φωτό πριν το πιρούνι_",
+    "intro": "φαίνεται περίεργο, αλλά _άλλαξε τα γεύματά μου_",
+    "paragraphes": [
+     "όταν βλέπεις το πιάτο σου, είναι πιο εύκολο _να το ισορροπήσεις_",
+     "το tip μου: φωτογραφίζω το πιάτο μου με την εφαρμογή Calyra και βλέπω _θερμίδες και macros_ σε δευτερόλεπτα"
+    ],
+    "appli": "Calyra",
+    "sous": "Calorie tracker by photo",
+    "legende": "η εφαρμογή:",
+    "carte": {
+     "calories": "Θερμίδες",
+     "proteines": "Πρωτεΐνες",
+     "lipides": "Λιπαρά",
+     "glucides": "Υδατάνθρακες"
+    }
    }
   },
   {
@@ -110,6 +410,60 @@
      "with rice or _whatever's left_"
     ],
     "chute": "lazy, _not junk_"
+   },
+   "fr": {
+    "titre": "du saumon _les soirs de flemme_",
+    "intro": "10 minutes, _une poêle_",
+    "paragraphes": [
+     "sel, poivre, citron : le dîner est prêt _avant qu'une livraison arrive_",
+     "avec du riz ou _ce qui reste_"
+    ],
+    "chute": "flemme, _pas junk_"
+   },
+   "de": {
+    "titre": "lachs _an faulen abenden_",
+    "intro": "10 minuten, _eine pfanne_",
+    "paragraphes": [
+     "salz, pfeffer, zitrone: das essen ist fertig, _bevor ein lieferdienst da wäre_",
+     "mit reis oder _was noch da ist_"
+    ],
+    "chute": "faul, _aber kein junk_"
+   },
+   "it": {
+    "titre": "salmone _nelle sere pigre_",
+    "intro": "10 minuti, _una padella_",
+    "paragraphes": [
+     "sale, pepe, limone: la cena è pronta _prima del delivery_",
+     "con riso o _quello che avanza_"
+    ],
+    "chute": "pigra, _non junk_"
+   },
+   "hu": {
+    "titre": "lazac _a lusta estéken_",
+    "intro": "10 perc, _egy serpenyő_",
+    "paragraphes": [
+     "só, bors, citrom: kész a vacsora, _mielőtt a futár ideérne_",
+     "rizzsel vagy _ami épp maradt_"
+    ],
+    "chute": "lusta, _de nem junk_"
+   },
+   "ro": {
+    "titre": "somon _în serile leneșe_",
+    "intro": "10 minute, _o tigaie_",
+    "paragraphes": [
+     "sare, piper, lămâie: cina e gata _înainte să vină livrarea_",
+     "cu orez sau _ce a mai rămas_"
+    ],
+    "chute": "leneș, _dar nu junk_"
+   },
+   "el": {
+    "titre": "σολομός _τα τεμπέλικα βράδια_",
+    "intro": "10 λεπτά, _ένα τηγάνι_",
+    "paragraphes": [
+     "αλάτι, πιπέρι, λεμόνι: το φαγητό είναι έτοιμο _πριν φτάσει το ντελίβερι_",
+     "με ρύζι ή _ό,τι έχει μείνει_"
+    ],
+    "chute": "τεμπέλικο, _όχι junk_"
    }
   },
   {
@@ -123,6 +477,60 @@
      "with a little bowl of _yogurt and fruit_"
     ],
     "chute": "softer buzz, _better sleep_"
+   },
+   "fr": {
+    "titre": "un matcha _au lieu du 3e café_",
+    "intro": "le switch de l'aprèm _que je regrette jamais_",
+    "paragraphes": [
+     "une énergie plus douce, _zéro nervosité à 18h_",
+     "avec un petit bol de _yaourt et fruits_"
+    ],
+    "chute": "énergie douce, _meilleur sommeil_"
+   },
+   "de": {
+    "titre": "matcha _statt dem 3. kaffee_",
+    "intro": "der nachmittags-switch, _den ich nie bereue_",
+    "paragraphes": [
+     "eine ruhigere energie, _kein zittern um 18 uhr_",
+     "dazu eine kleine schale _joghurt mit obst_"
+    ],
+    "chute": "sanfter kick, _besserer schlaf_"
+   },
+   "it": {
+    "titre": "matcha _al posto del 3° caffè_",
+    "intro": "lo switch del pomeriggio _che non rimpiango mai_",
+    "paragraphes": [
+     "un'energia più calma, _niente agitazione alle 18_",
+     "con una ciotolina di _yogurt e frutta_"
+    ],
+    "chute": "carica più dolce, _sonno migliore_"
+   },
+   "hu": {
+    "titre": "matcha _a 3. kávé helyett_",
+    "intro": "a délutáni csere, _amit sosem bánok_",
+    "paragraphes": [
+     "nyugodtabb energia, _semmi remegés este 6-kor_",
+     "mellé egy kis tál _joghurt gyümölccsel_"
+    ],
+    "chute": "lágyabb lendület, _jobb alvás_"
+   },
+   "ro": {
+    "titre": "matcha _în loc de a 3-a cafea_",
+    "intro": "schimbarea de după-amiază _pe care n-o regret_",
+    "paragraphes": [
+     "o energie mai calmă, _fără tremurat la 18_",
+     "cu un bolușor de _iaurt și fructe_"
+    ],
+    "chute": "energie blândă, _somn mai bun_"
+   },
+   "el": {
+    "titre": "matcha _αντί για 3ο καφέ_",
+    "intro": "η απογευματινή αλλαγή _που δεν μετανιώνω ποτέ_",
+    "paragraphes": [
+     "πιο ήρεμη ενέργεια, _χωρίς τρεμούλα στις 6_",
+     "με ένα μπολάκι _γιαούρτι και φρούτα_"
+    ],
+    "chute": "πιο απαλή ενέργεια, _καλύτερος ύπνος_"
    }
   }
  ]

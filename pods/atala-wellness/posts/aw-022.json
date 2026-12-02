@@ -8,10 +8,22 @@
   "accroche": "6 habitudes wellness qui font leurs effets au bout d'une semaine (validées par la science)"
  },
  "titre": {
-  "en": "6 wellness habits that make you eat better in a week"
+  "en": "6 wellness habits that make you eat better in a week",
+  "fr": "6 habitudes wellness pour mieux manger en une semaine",
+  "de": "6 wellness-gewohnheiten, mit denen du in einer woche besser isst",
+  "it": "6 abitudini wellness per mangiare meglio in una settimana",
+  "hu": "6 wellness szokás, amitől egy hét alatt jobban eszel",
+  "ro": "6 obiceiuri wellness care te fac să mănânci mai bine într-o săptămână",
+  "el": "6 wellness συνήθειες που σε κάνουν να τρως καλύτερα σε μια βδομάδα"
  },
  "legendes": {
-  "en": "small changes, better plates 🤍 #wellness #healthyhabits #thatgirl #healthyeating #selfcare"
+  "en": "small changes, better plates 🤍 #wellness #healthyhabits #thatgirl #healthyeating #selfcare",
+  "fr": "petits changements, meilleures assiettes 🤍 #wellness #healthyhabits #thatgirl #healthyeating #selfcare",
+  "de": "kleine schritte, bessere teller 🤍 #wellness #healthyhabits #thatgirl #healthyeating #selfcare",
+  "it": "piccoli cambi, piatti migliori 🤍 #wellness #healthyhabits #thatgirl #healthyeating #selfcare",
+  "hu": "kis változások, jobb tányérok 🤍 #wellness #healthyhabits #thatgirl #healthyeating #selfcare",
+  "ro": "schimbări mici, farfurii mai bune 🤍 #wellness #healthyhabits #thatgirl #healthyeating #selfcare",
+  "el": "μικρές αλλαγές, καλύτερα πιάτα 🤍 #wellness #healthyhabits #thatgirl #healthyeating #selfcare"
  },
  "musique": {
   "titre": "save a prayer",
@@ -38,6 +50,30 @@
    "en": {
     "titre": "6 wellness habits that make you eat better in a week",
     "note": "(that actually work)"
+   },
+   "fr": {
+    "titre": "6 habitudes wellness pour mieux manger en une semaine",
+    "note": "(qui marchent vraiment)"
+   },
+   "de": {
+    "titre": "6 wellness-gewohnheiten, mit denen du in einer woche besser isst",
+    "note": "(die echt wirken)"
+   },
+   "it": {
+    "titre": "6 abitudini wellness per mangiare meglio in una settimana",
+    "note": "(funzionano davvero)"
+   },
+   "hu": {
+    "titre": "6 wellness szokás, amitől egy hét alatt jobban eszel",
+    "note": "(tényleg működnek)"
+   },
+   "ro": {
+    "titre": "6 obiceiuri wellness care te fac să mănânci mai bine într-o săptămână",
+    "note": "(chiar funcționează)"
+   },
+   "el": {
+    "titre": "6 wellness συνήθειες που σε κάνουν να τρως καλύτερα σε μια βδομάδα",
+    "note": "(που όντως πιάνουν)"
    }
   },
   {
@@ -51,6 +87,60 @@
      "a list, a tote bag, _no rush_"
     ],
     "chute": "plan once, _eat well all week_"
+   },
+   "fr": {
+    "titre": "les courses _le dimanche matin_",
+    "intro": "une sortie tranquille, _un frigo plein_",
+    "paragraphes": [
+     "quand le frigo est plein de bonnes choses, tu _arrêtes de commander_",
+     "une liste, un tote bag, _zéro rush_"
+    ],
+    "chute": "on prévoit une fois, _on mange bien toute la semaine_"
+   },
+   "de": {
+    "titre": "einkaufen _am sonntagmorgen_",
+    "intro": "ein ruhiger einkauf, _ein voller kühlschrank_",
+    "paragraphes": [
+     "wenn der kühlschrank voll guter sachen ist, _bestellst du nichts mehr_",
+     "eine liste, ein jutebeutel, _keine eile_"
+    ],
+    "chute": "einmal planen, _die ganze woche gut essen_"
+   },
+   "it": {
+    "titre": "la spesa _la domenica mattina_",
+    "intro": "un giro tranquillo, _un frigo pieno_",
+    "paragraphes": [
+     "quando il frigo è pieno di cose buone, _smetti di ordinare cibo_",
+     "una lista, una tote bag, _zero fretta_"
+    ],
+    "chute": "pianifichi una volta, _mangi bene tutta la settimana_"
+   },
+   "hu": {
+    "titre": "bevásárlás _vasárnap reggel_",
+    "intro": "egy nyugis kör, _tele hűtő_",
+    "paragraphes": [
+     "ha tele a hűtő jó dolgokkal, _nem rendelsz többet kaját_",
+     "egy lista, egy vászontáska, _semmi rohanás_"
+    ],
+    "chute": "egyszer tervezel, _egész héten jól eszel_"
+   },
+   "ro": {
+    "titre": "cumpărături _duminică dimineața_",
+    "intro": "o tură liniștită, _un frigider plin_",
+    "paragraphes": [
+     "când frigiderul e plin de lucruri bune, _nu mai comanzi mâncare_",
+     "o listă, o sacoșă de pânză, _zero grabă_"
+    ],
+    "chute": "planifici o dată, _mănânci bine toată săptămâna_"
+   },
+   "el": {
+    "titre": "ψώνια _κυριακή πρωί_",
+    "intro": "μια ήρεμη βόλτα, _ένα γεμάτο ψυγείο_",
+    "paragraphes": [
+     "όταν το ψυγείο είναι γεμάτο καλά πράγματα, _σταματάς να παραγγέλνεις_",
+     "μια λίστα, μια πάνινη τσάντα, _καμία βιασύνη_"
+    ],
+    "chute": "οργανώνεσαι μία φορά, _τρως καλά όλη τη βδομάδα_"
    }
   },
   {
@@ -64,6 +154,60 @@
      "a big bowl, _always full_"
     ],
     "chute": "out of sight, _out of mind_"
+   },
+   "fr": {
+    "titre": "des fruits _bien en vue_",
+    "intro": "sur le plan de travail, _pas dans le tiroir_",
+    "paragraphes": [
+     "tu manges ce que tu vois, alors fais-en _le choix facile_",
+     "un grand saladier, _toujours plein_"
+    ],
+    "chute": "loin des yeux, _loin de l'esprit_"
+   },
+   "de": {
+    "titre": "obst _in sichtweite_",
+    "intro": "auf der theke, _nicht in der schublade_",
+    "paragraphes": [
+     "du isst, was du siehst, also mach es _zur einfachen wahl_",
+     "eine große schale, _immer voll_"
+    ],
+    "chute": "aus den augen, _aus dem sinn_"
+   },
+   "it": {
+    "titre": "la frutta _dove la vedi_",
+    "intro": "sul bancone, _non nel cassetto_",
+    "paragraphes": [
+     "mangi quello che vedi, quindi rendila _la scelta facile_",
+     "una ciotola grande, _sempre piena_"
+    ],
+    "chute": "lontano dagli occhi, _lontano dal cuore_"
+   },
+   "hu": {
+    "titre": "gyümölcs _szem előtt_",
+    "intro": "a pulton, _nem a fiókban_",
+    "paragraphes": [
+     "azt eszed, amit látsz, szóval legyen _ez a könnyű választás_",
+     "egy nagy tál, _mindig tele_"
+    ],
+    "chute": "amit nem látsz, _arra nem is gondolsz_"
+   },
+   "ro": {
+    "titre": "fructe _la vedere_",
+    "intro": "pe blat, _nu în sertar_",
+    "paragraphes": [
+     "mănânci ce vezi, așa că fă-le _alegerea ușoară_",
+     "un bol mare, _mereu plin_"
+    ],
+    "chute": "ce nu vezi, _uiți_"
+   },
+   "el": {
+    "titre": "φρούτα _σε κοινή θέα_",
+    "intro": "στον πάγκο, _όχι στο συρτάρι_",
+    "paragraphes": [
+     "τρως ό,τι βλέπεις, οπότε κάν' το _την εύκολη επιλογή_",
+     "ένα μεγάλο μπολ, _πάντα γεμάτο_"
+    ],
+    "chute": "ό,τι δεν βλέπεις, _το ξεχνάς_"
    }
   },
   {
@@ -77,6 +221,60 @@
      "with hummus if it's _that kind of day_"
     ],
     "chute": "easy to grab, _easy to eat_"
+   },
+   "fr": {
+    "titre": "des légumes _coupés à l'avance_",
+    "intro": "10 minutes le dimanche, _des snacks toute la semaine_",
+    "paragraphes": [
+     "carottes, concombre, céleri dans une boîte : _tu prends et tu files_",
+     "avec du houmous si c'est _ce genre de jour_"
+    ],
+    "chute": "facile à prendre, _facile à manger_"
+   },
+   "de": {
+    "titre": "gemüse _vorgeschnitten_",
+    "intro": "10 minuten am sonntag, _snacks für die ganze woche_",
+    "paragraphes": [
+     "karotten, gurke, sellerie in einer box: _schnappen und los_",
+     "mit hummus, wenn _so ein tag ist_"
+    ],
+    "chute": "schnell gegriffen, _schnell gegessen_"
+   },
+   "it": {
+    "titre": "verdure _tagliate in anticipo_",
+    "intro": "10 minuti la domenica, _snack per tutta la settimana_",
+    "paragraphes": [
+     "carote, cetriolo, sedano in un box: _prendi e vai_",
+     "con l'hummus se è _una di quelle giornate_"
+    ],
+    "chute": "facile da prendere, _facile da mangiare_"
+   },
+   "hu": {
+    "titre": "zöldség _előre felvágva_",
+    "intro": "10 perc vasárnap, _nasi egész héten_",
+    "paragraphes": [
+     "répa, uborka, zeller egy dobozban: _kapd fel és mehetsz_",
+     "humusszal, ha _olyan napod van_"
+    ],
+    "chute": "könnyű felkapni, _könnyű megenni_"
+   },
+   "ro": {
+    "titre": "legume _tăiate dinainte_",
+    "intro": "10 minute duminica, _gustări toată săptămâna_",
+    "paragraphes": [
+     "morcovi, castravete, țelină într-o cutie: _iei și pleci_",
+     "cu hummus, dacă e _genul ăla de zi_"
+    ],
+    "chute": "ușor de luat, _ușor de mâncat_"
+   },
+   "el": {
+    "titre": "λαχανικά _κομμένα από πριν_",
+    "intro": "10 λεπτά την κυριακή, _σνακ όλη τη βδομάδα_",
+    "paragraphes": [
+     "καρότα, αγγούρι, σέλινο σε ένα δοχείο: _πιάνεις και φεύγεις_",
+     "με χούμους αν είναι _τέτοια μέρα_"
+    ],
+    "chute": "εύκολο να το πιάσεις, _εύκολο να το φας_"
    }
   },
   {
@@ -101,6 +299,108 @@
    },
    "cadrage": {
     "y": 1
+   },
+   "fr": {
+    "titre": "ton bowl, _avec un plan_",
+    "intro": "un bowl a l'air healthy, mais _les toppings s'accumulent_",
+    "paragraphes": [
+     "céréales, verdure, protéines, puis _la sauce à côté_",
+     "mon tip : je prends mon bowl en photo avec l'appli Calyra et je vois _ses calories et macros_ en quelques secondes"
+    ],
+    "appli": "Calyra",
+    "sous": "Calorie tracker by photo",
+    "legende": "l'appli :",
+    "carte": {
+     "calories": "Calories",
+     "proteines": "Protéines",
+     "lipides": "Lipides",
+     "glucides": "Glucides"
+    }
+   },
+   "de": {
+    "titre": "deine bowl _mit plan_",
+    "intro": "bowls sehen gesund aus, aber _die toppings läppern sich_",
+    "paragraphes": [
+     "getreide, grünzeug, protein, dann _die soße extra_",
+     "mein tipp: ich fotografiere meine bowl mit der Calyra-App und sehe _kalorien und makros_ in sekunden"
+    ],
+    "appli": "Calyra",
+    "sous": "Calorie tracker by photo",
+    "legende": "die app:",
+    "carte": {
+     "calories": "Kalorien",
+     "proteines": "Protein",
+     "lipides": "Fett",
+     "glucides": "Kohlenhydrate"
+    }
+   },
+   "it": {
+    "titre": "il tuo bowl _con un piano_",
+    "intro": "i bowl sembrano sani, ma _i topping si sommano_",
+    "paragraphes": [
+     "cereali, verdure, proteine, poi _la salsa a parte_",
+     "il mio consiglio: fotografo il mio bowl con l'app Calyra e vedo _calorie e macro_ in pochi secondi"
+    ],
+    "appli": "Calyra",
+    "sous": "Calorie tracker by photo",
+    "legende": "l'app:",
+    "carte": {
+     "calories": "Calorie",
+     "proteines": "Proteine",
+     "lipides": "Grassi",
+     "glucides": "Carboidrati"
+    }
+   },
+   "hu": {
+    "titre": "a bowlod, _tervvel_",
+    "intro": "a bowl egészségesnek tűnik, de _a feltétek összeadódnak_",
+    "paragraphes": [
+     "gabona, zöldek, fehérje, aztán _a szósz külön_",
+     "a tippem: lefotózom a bowlomat a Calyra alkalmazással, és pár másodperc alatt látom _a kalóriát és a makrókat_"
+    ],
+    "appli": "Calyra",
+    "sous": "Calorie tracker by photo",
+    "legende": "az app:",
+    "carte": {
+     "calories": "Kalória",
+     "proteines": "Fehérje",
+     "lipides": "Zsír",
+     "glucides": "Szénhidrát"
+    }
+   },
+   "ro": {
+    "titre": "bolul tău, _cu un plan_",
+    "intro": "bolurile par sănătoase, dar _toppingurile se adună_",
+    "paragraphes": [
+     "cereale, verdețuri, proteină, apoi _sosul separat_",
+     "sfatul meu: îmi fac poză la bol cu aplicația Calyra și văd _caloriile și macro-urile_ în câteva secunde"
+    ],
+    "appli": "Calyra",
+    "sous": "Calorie tracker by photo",
+    "legende": "aplicația:",
+    "carte": {
+     "calories": "Calorii",
+     "proteines": "Proteine",
+     "lipides": "Grăsimi",
+     "glucides": "Carbohidrați"
+    }
+   },
+   "el": {
+    "titre": "το μπολ σου, _με σχέδιο_",
+    "intro": "τα μπολ φαίνονται υγιεινά, αλλά _τα toppings μαζεύονται_",
+    "paragraphes": [
+     "δημητριακά, πράσινα, πρωτεΐνη, και _τη σάλτσα στο πλάι_",
+     "το tip μου: φωτογραφίζω το μπολ μου με την εφαρμογή Calyra και βλέπω _θερμίδες και macros_ σε δευτερόλεπτα"
+    ],
+    "appli": "Calyra",
+    "sous": "Calorie tracker by photo",
+    "legende": "η εφαρμογή:",
+    "carte": {
+     "calories": "Θερμίδες",
+     "proteines": "Πρωτεΐνες",
+     "lipides": "Λιπαρά",
+     "glucides": "Υδατάνθρακες"
+    }
    }
   },
   {
@@ -114,6 +414,60 @@
      "one handful, _not the whole bag_"
     ],
     "chute": "small snack, _steady energy_"
+   },
+   "fr": {
+    "titre": "une poignée de noix _à 16h_",
+    "intro": "le snack du coup de mou _qui te cale_",
+    "paragraphes": [
+     "noix et fruits secs te tiennent _jusqu'au dîner_",
+     "une poignée, _pas tout le paquet_"
+    ],
+    "chute": "petit snack, _énergie stable_"
+   },
+   "de": {
+    "titre": "eine handvoll nüsse _um 16 uhr_",
+    "intro": "der snack fürs tief, _der dich trägt_",
+    "paragraphes": [
+     "nüsse und trockenobst bringen dich _bis zum abendessen_",
+     "eine handvoll, _nicht die ganze tüte_"
+    ],
+    "chute": "kleiner snack, _stabile energie_"
+   },
+   "it": {
+    "titre": "una manciata di frutta secca _alle 16_",
+    "intro": "lo snack del calo _che ti regge_",
+    "paragraphes": [
+     "noci e frutta essiccata ti portano _fino a cena_",
+     "una manciata, _non tutto il sacchetto_"
+    ],
+    "chute": "piccolo snack, _energia stabile_"
+   },
+   "hu": {
+    "titre": "egy marék dió _délután 4-kor_",
+    "intro": "nasi a mélypontra, _ami kitart_",
+    "paragraphes": [
+     "a dió és az aszalt gyümölcs kitart _vacsoráig_",
+     "egy marék, _nem az egész zacskó_"
+    ],
+    "chute": "kis nasi, _stabil energia_"
+   },
+   "ro": {
+    "titre": "o mână de nuci _la 16_",
+    "intro": "gustarea de după-amiază _care te ține_",
+    "paragraphes": [
+     "nucile și fructele uscate te țin _până la cină_",
+     "o mână, _nu toată punga_"
+    ],
+    "chute": "gustare mică, _energie constantă_"
+   },
+   "el": {
+    "titre": "μια χούφτα ξηροί καρποί _στις 4_",
+    "intro": "το σνακ της απογευματινής κούρασης _που σε κρατάει_",
+    "paragraphes": [
+     "ξηροί καρποί και αποξηραμένα φρούτα σε κρατούν _μέχρι το βραδινό_",
+     "μία χούφτα, _όχι όλο το σακουλάκι_"
+    ],
+    "chute": "μικρό σνακ, _σταθερή ενέργεια_"
    }
   },
   {
@@ -127,6 +481,60 @@
      "no more trips to the fridge, _just a cozy cup_"
     ],
     "chute": "tea time, _then bedtime_"
+   },
+   "fr": {
+    "titre": "la cuisine ferme _après le thé_",
+    "intro": "dîner fini, _bouilloire allumée_",
+    "paragraphes": [
+     "un thé chaud dit à ton corps que _la journée est finie_",
+     "plus d'allers-retours au frigo, _juste une tasse cosy_"
+    ],
+    "chute": "l'heure du thé, _puis au lit_"
+   },
+   "de": {
+    "titre": "die küche schließt _nach dem tee_",
+    "intro": "abendessen fertig, _wasserkocher an_",
+    "paragraphes": [
+     "ein warmer tee sagt deinem körper: _der tag ist vorbei_",
+     "keine wege mehr zum kühlschrank, _nur eine kuschelige tasse_"
+    ],
+    "chute": "erst tee, _dann bett_"
+   },
+   "it": {
+    "titre": "la cucina chiude _dopo il tè_",
+    "intro": "cena finita, _bollitore acceso_",
+    "paragraphes": [
+     "un tè caldo dice al tuo corpo che _la giornata è finita_",
+     "basta giri al frigo, _solo una tazza cozy_"
+    ],
+    "chute": "prima il tè, _poi a letto_"
+   },
+   "hu": {
+    "titre": "a konyha bezár _a tea után_",
+    "intro": "vacsora kész, _vízforraló be_",
+    "paragraphes": [
+     "a meleg tea jelzi a testednek, hogy _vége a napnak_",
+     "nincs több hűtőjárás, _csak egy meghitt bögre_"
+    ],
+    "chute": "teázás, _aztán alvás_"
+   },
+   "ro": {
+    "titre": "bucătăria se închide _după ceai_",
+    "intro": "cina gata, _fierbătorul pornit_",
+    "paragraphes": [
+     "un ceai cald îi spune corpului că _ziua s-a terminat_",
+     "gata cu drumurile la frigider, _doar o cană cozy_"
+    ],
+    "chute": "întâi ceaiul, _apoi somnul_"
+   },
+   "el": {
+    "titre": "η κουζίνα κλείνει _μετά το τσάι_",
+    "intro": "το φαγητό τελείωσε, _ο βραστήρας άναψε_",
+    "paragraphes": [
+     "ένα ζεστό τσάι λέει στο σώμα σου ότι _η μέρα τελείωσε_",
+     "τέρμα οι βόλτες στο ψυγείο, _μόνο μια ζεστή κούπα_"
+    ],
+    "chute": "ώρα για τσάι, _μετά ύπνος_"
    }
   }
  ]

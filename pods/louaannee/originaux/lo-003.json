@@ -1,0 +1,483 @@
+{
+  "source_id": "lo-003",
+  "compte": "thatgirlvaultco",
+  "source": {
+    "url": "https://www.tiktok.com/@thatgirlvaultco/photo/7674004340935544082",
+    "vues": 3900000,
+    "publie_le": "2026-08-14",
+    "accroche": "healthy alternatives for your cravings"
+  },
+  "type_bleo": "full_test",
+  "titre": "healthy alternatives for your fav snacks 🍓\n\n#healthyfood #healthyeating #snackideas #healthysnacks #wellness",
+  "langue_source": "en",
+  "musique_titre": "original sound",
+  "musique_url": "https://www.tiktok.com/music/original-sound-7639994017161186079",
+  "inspirations": [],
+  "notes": "Premier original en MODE TEXTE du podz (Adrien, 01/12 : « je veux pas de texte burnt in. juste du texte écrit en anglais et après écrivable sur les slides de manière normale, distribuée et traduite pas au niveau des podz. juste avoir les images créées par les podz »). Il remplace lo-002 (le même post en texte gravé, rejeté). Son tube « healthy alternatives for your cravings » (3,9 M vues, 14/08, 8 slides) : sur chaque slide, une envie en haut et son alternative saine en bas. Images PROPRES sans IA : ses photos au pixel près, ses textes effacés par la forme de leurs lettres, refaits par retouche par exemples (`inpainter` : Criminisi puis vote PatchMatch, sans IA), ses marques effacées ou floutées (couverture : le « NADINECOOKS » du gobelet, le « CHRISTIAN DIOR » des lunettes, le « HYN » du sac ; slide 5 : l'étiquette du sachet de thé ; slide 8 : le relief de marque d'un carré de chocolat) ; couverture : sa photo du milieu (une femme qui boit dans sa voiture, son texte sur son bras, ses cheveux et son haut blanc) ne se rend pas propre sans IA : sur l'image propre seulement, elle est remplacée par une photo de la banque de l'OS (un bol de fruits, 12b68e58) ; sa référence la garde, avec son texte. Aucune célébrité. Le texte de chaque slide, en anglais, en minuscules comme elle : un seul texte par slide, l'envie et l'alternative sur deux lignes (Adrien : on garde le collage, un texte par slide) ; sa slide d'origine (référence) montre au créateur où poser chaque ligne. Slide 9, la DERNIÈRE : la slide Calyra (Adrien, 01/12 : « il faut rajouter la slide sur calyra du coup, genre la dernière slide, avec texte promo calyra »), marquée slide_app : la page Calyra de lo-002 sans son texte (le bol saumon de la banque, 118fd63a, et la vraie capture de Calyra, libellés anglais) ; son texte pont « bonus: track what you eat too » est réécrit par l'OS avec la pub Calyra dans chaque langue ; sa référence est sa propre image. Full test : premier original du label.",
+  "images": {
+    "images/source/7674004340935544082/1.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@thatgirlvaultco/photo/7674004340935544082",
+      "slide": 1
+    },
+    "images/source/7674004340935544082/2.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@thatgirlvaultco/photo/7674004340935544082",
+      "slide": 2
+    },
+    "images/source/7674004340935544082/3.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@thatgirlvaultco/photo/7674004340935544082",
+      "slide": 3
+    },
+    "images/source/7674004340935544082/4.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@thatgirlvaultco/photo/7674004340935544082",
+      "slide": 4
+    },
+    "images/source/7674004340935544082/5.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@thatgirlvaultco/photo/7674004340935544082",
+      "slide": 5
+    },
+    "images/source/7674004340935544082/6.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@thatgirlvaultco/photo/7674004340935544082",
+      "slide": 6
+    },
+    "images/source/7674004340935544082/7.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@thatgirlvaultco/photo/7674004340935544082",
+      "slide": 7
+    },
+    "images/source/7674004340935544082/8.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@thatgirlvaultco/photo/7674004340935544082",
+      "slide": 8
+    },
+    "images/banque/bol-baies-peche.jpg": {
+      "source": "banque",
+      "banque": "12b68e58-4519-461f-a78d-1a8777f54330"
+    },
+    "images/banque/bol-saumon.jpg": {
+      "source": "banque",
+      "banque": "118fd63a-ebed-4575-9bd2-ab8285fbd8f6"
+    }
+  },
+  "slides": [
+    {
+      "position": 1,
+      "image": "images/source/7674004340935544082/1.jpg",
+      "zones": [
+        {
+          "id": "photo2",
+          "type": "image",
+          "box": [
+            0,
+            640,
+            1080,
+            640
+          ],
+          "src": "images/banque/bol-baies-peche.jpg",
+          "seulement": [
+            "propre"
+          ]
+        },
+        {
+          "id": "nadine",
+          "type": "masque",
+          "box": [
+            448,
+            778,
+            120,
+            34
+          ],
+          "seulement": [
+            "reference"
+          ]
+        },
+        {
+          "id": "lunettes",
+          "type": "masque",
+          "box": [
+            580,
+            824,
+            82,
+            26
+          ],
+          "seulement": [
+            "reference"
+          ]
+        },
+        {
+          "id": "lunettes2",
+          "type": "flou",
+          "box": [
+            588,
+            820,
+            78,
+            32
+          ],
+          "doux": 3,
+          "seulement": [
+            "reference"
+          ]
+        },
+        {
+          "id": "sac",
+          "type": "efface",
+          "box": [
+            990,
+            1165,
+            90,
+            115
+          ],
+          "efface": "rangs",
+          "seulement": [
+            "reference"
+          ]
+        }
+      ],
+      "texte_overlay": "healthy alternatives for\nyour cravings",
+      "legende_banque": "collage of three photos: a woman in a white bathrobe sipping herbal tea in bed, a white bowl of fresh fruit with blackberries, raspberries, blueberries, pear, peach and mandarin, a yogurt bowl with banana, strawberries and nut butter beside a matcha drink",
+      "media_id": "83216b6d-576c-4a93-911a-d1909162992e",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/pods/remakes_louaannee/references/lo-003/1.jpg"
+    },
+    {
+      "position": 2,
+      "image": "images/source/7674004340935544082/2.jpg",
+      "zones": [
+        {
+          "id": "a",
+          "type": "tiktok",
+          "box": [
+            404,
+            470,
+            272,
+            108
+          ],
+          "ancien": "burger",
+          "decalage": [
+            0,
+            -95
+          ]
+        },
+        {
+          "id": "b",
+          "type": "tiktok",
+          "box": [
+            164,
+            1390,
+            752,
+            100
+          ],
+          "ancien": "homemade burger bowl",
+          "decalage": [
+            0,
+            95
+          ]
+        }
+      ],
+      "texte_overlay": "burger\nhomemade burger bowl",
+      "legende_banque": "a cheeseburger with a sesame bun on a grey plate above a homemade burger bowl salad with ground beef, roasted sweet potato cubes, pickles, cherry tomatoes and sauce",
+      "media_id": "a077c143-b639-4693-af21-5f070dd72ec8",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/pods/remakes_louaannee/references/lo-003/2.jpg"
+    },
+    {
+      "position": 3,
+      "image": "images/source/7674004340935544082/3.jpg",
+      "zones": [
+        {
+          "id": "a",
+          "type": "tiktok",
+          "box": [
+            444,
+            382,
+            192,
+            100
+          ],
+          "ancien": "fries",
+          "decalage": [
+            0,
+            -95
+          ]
+        },
+        {
+          "id": "b",
+          "type": "tiktok",
+          "box": [
+            268,
+            1350,
+            544,
+            100
+          ],
+          "ancien": "sweet potato fries",
+          "decalage": [
+            0,
+            100
+          ]
+        }
+      ],
+      "texte_overlay": "fries\nsweet potato fries",
+      "legende_banque": "a bowl of french fries with herbs above a white bowl of baked sweet potato fries",
+      "media_id": "33738bbc-01da-4035-afb8-248901a426fa",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/pods/remakes_louaannee/references/lo-003/3.jpg"
+    },
+    {
+      "position": 4,
+      "image": "images/source/7674004340935544082/4.jpg",
+      "zones": [
+        {
+          "id": "a",
+          "type": "tiktok",
+          "box": [
+            364,
+            462,
+            352,
+            116
+          ],
+          "ancien": "gummies",
+          "decalage": [
+            0,
+            110
+          ]
+        },
+        {
+          "id": "b",
+          "type": "tiktok",
+          "box": [
+            252,
+            1278,
+            584,
+            100
+          ],
+          "ancien": "frozen grapes/fruit"
+        }
+      ],
+      "texte_overlay": "gummies\nfrozen grapes/fruit",
+      "legende_banque": "a bowl of colorful gummy candies on a bed above a bowl of frozen grapes, raspberries and blueberries",
+      "media_id": "cc7f2b1d-8a66-4c80-8e85-689bbac40913",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/pods/remakes_louaannee/references/lo-003/4.jpg"
+    },
+    {
+      "position": 5,
+      "image": "images/source/7674004340935544082/5.jpg",
+      "zones": [
+        {
+          "id": "a",
+          "type": "tiktok",
+          "box": [
+            378,
+            550,
+            324,
+            92
+          ],
+          "ancien": "bubble tea"
+        },
+        {
+          "id": "b",
+          "type": "tiktok",
+          "box": [
+            476,
+            1246,
+            128,
+            84
+          ],
+          "ancien": "tea"
+        },
+        {
+          "id": "etiquette",
+          "type": "flou",
+          "box": [
+            566,
+            1660,
+            66,
+            72
+          ],
+          "doux": 4
+        }
+      ],
+      "texte_overlay": "bubble tea\ntea",
+      "legende_banque": "two bubble tea cups with tapioca pearls on a table above a mug of green tea",
+      "media_id": "f4b1800d-60de-4392-bee6-ad7644de08c7",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/pods/remakes_louaannee/references/lo-003/5.jpg"
+    },
+    {
+      "position": 6,
+      "image": "images/source/7674004340935544082/6.jpg",
+      "zones": [
+        {
+          "id": "a",
+          "type": "tiktok",
+          "box": [
+            428,
+            438,
+            224,
+            116
+          ],
+          "ancien": "chips",
+          "decalage": [
+            0,
+            -105
+          ]
+        },
+        {
+          "id": "b",
+          "type": "tiktok",
+          "box": [
+            292,
+            1214,
+            496,
+            100
+          ],
+          "ancien": "veggies and dip",
+          "decalage": [
+            0,
+            -100
+          ]
+        }
+      ],
+      "texte_overlay": "chips\nveggies and dip",
+      "legende_banque": "a bowl of ridged potato chips above a plate of veggies and dip with cherry tomatoes, cucumber, carrots, celery and hummus",
+      "media_id": "c8fd1b34-7b80-4063-a930-14183f2f196d",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/pods/remakes_louaannee/references/lo-003/6.jpg"
+    },
+    {
+      "position": 7,
+      "image": "images/source/7674004340935544082/7.jpg",
+      "zones": [
+        {
+          "id": "a",
+          "type": "tiktok",
+          "box": [
+            340,
+            470,
+            400,
+            100
+          ],
+          "ancien": "sugary juices",
+          "pieces": [
+            {
+              "x": [
+                697,
+                760
+              ],
+              "decalage": [
+                75,
+                2
+              ]
+            }
+          ]
+        },
+        {
+          "id": "b",
+          "type": "tiktok",
+          "box": [
+            260,
+            1134,
+            560,
+            92
+          ],
+          "ancien": "fruit infused water"
+        }
+      ],
+      "texte_overlay": "sugary juices\nfruit infused water",
+      "legende_banque": "a glass of pink sugary juice with ice and a straw by a window above a jar of fruit infused water with strawberries, citrus and cucumber",
+      "media_id": "9987143f-8852-45cd-ab52-ed34198f199a",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/pods/remakes_louaannee/references/lo-003/7.jpg"
+    },
+    {
+      "position": 8,
+      "image": "images/source/7674004340935544082/8.jpg",
+      "zones": [
+        {
+          "id": "chocolat",
+          "type": "flou",
+          "box": [
+            556,
+            232,
+            104,
+            118
+          ],
+          "doux": 3
+        },
+        {
+          "id": "a",
+          "type": "tiktok",
+          "box": [
+            196,
+            366,
+            688,
+            92
+          ],
+          "ancien": "chocolate chip cookies",
+          "decalage": [
+            0,
+            95
+          ]
+        },
+        {
+          "id": "b",
+          "type": "tiktok",
+          "box": [
+            180,
+            1334,
+            720,
+            92
+          ],
+          "ancien": "banana oatmeal cookies",
+          "decalage": [
+            0,
+            -85
+          ]
+        }
+      ],
+      "texte_overlay": "chocolate chip cookies\nbanana oatmeal cookies",
+      "legende_banque": "a plate of chocolate chip cookies above a plate of banana oatmeal cookies with chocolate chips",
+      "media_id": "c18eef0e-aabd-4e0f-9b0a-fc05f5d76001",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/pods/remakes_louaannee/references/lo-003/8.jpg"
+    },
+    {
+      "position": 9,
+      "image": "images/banque/bol-saumon.jpg",
+      "zones": [
+        {
+          "id": "app",
+          "type": "calyra",
+          "box": [
+            262,
+            352,
+            556,
+            1150
+          ],
+          "rotation": 4,
+          "efface": "aucun"
+        }
+      ],
+      "slide_app": true,
+      "carte": {
+        "mois": "February 2026",
+        "jours": [
+          "MON",
+          "TUE",
+          "WED",
+          "THU",
+          "FRI",
+          "SAT",
+          "SUN"
+        ],
+        "calories": "Calories",
+        "proteines": "Protein",
+        "lipides": "Fat",
+        "glucides": "Carbs",
+        "micronutriments": "Micronutrients",
+        "voir_tout": "See all",
+        "calcium": "Calcium"
+      },
+      "texte_overlay": "bonus: track what you eat too",
+      "legende_banque": "a bowl of salmon, rice, avocado and cucumber on a wooden table with a tilted phone showing a calorie and macros tracking screen",
+      "media_id": "9bc91de2-ac82-4ad7-9794-e01a9c39f347",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/pods/remakes_louaannee/references/lo-003/9.jpg"
+    }
+  ]
+}

@@ -34,7 +34,7 @@
   "titre": "Run Boy Run - Instrumental",
   "url": "https://www.tiktok.com/music/run-boy-run-instrumental-6929219807355078657"
  },
- "notes": "Full test (accroche jamais faite chez nous), au format de leur tube (@hannah.run5, 279 k), style `objets`. Aucun objet neuf ; couverture : coureuse-profil-1. Logo d'Atala au milieu des « Do » de la slide 2. Légende du logo selon placement_atala (vignettes très courtes : voix NEUTRE, Atala toujours avec le mot pour « appli », jamais « AI »). Aucune page d'appli. Livré dans les 9 langues du label.",
+ "notes": "Full test (accroche jamais faite chez nous), au format de leur tube (@hannah.run5, 279 k), style `objets`. Aucun objet neuf ; couverture : coureuse-profil-1. Logo d'Atala au milieu des « Do » de la slide 2. Légende du logo selon placement_atala (vignettes très courtes : voix NEUTRE, Atala toujours avec le mot pour « appli », jamais « AI »). Aucune page d'appli. Livré dans les 9 langues du label. — 01/12 : le podz sert Calyra (demande d'Adrien via le chef des podz) : le logo d'Atala et sa légende sont remplacés par le logo de Calyra et « l'appli Calyra » ; rien d'autre ne change.",
  "slides": [
   {
    "type": "couverture",
@@ -71,7 +71,7 @@
    "type": "dodont",
    "do": [
     "images/objets/telephone.png",
-    "atala",
+    "calyra",
     "images/objets/chaussures.png"
    ],
    "dont": [
@@ -82,7 +82,7 @@
     "titre": "before you go",
     "do": [
      "share your\nlive location",
-     "a plan on an\napp like atala",
+     "your macros in\nthe calyra app",
      "a route\nyou know"
     ],
     "dont": [
@@ -94,7 +94,7 @@
     "titre": "avant de sortir",
     "do": [
      "envoie ta\nposition live",
-     "appli de coach\ncomme atala",
+     "tes macros via\nl’appli calyra",
      "une boucle\nque tu connais"
     ],
     "dont": [
@@ -106,7 +106,7 @@
     "titre": "vor dem lauf",
     "do": [
      "standort\nlive teilen",
-     "coach-app\nwie atala",
+     "makros in der\ncalyra-app",
      "bekannte runde"
     ],
     "dont": [
@@ -118,7 +118,7 @@
     "titre": "prima di uscire",
     "do": [
      "condividi\nla posizione",
-     "app coach\ncome atala",
+     "i tuoi macro\nnell’app calyra",
      "un giro\nche conosci"
     ],
     "dont": [
@@ -130,7 +130,7 @@
     "titre": "antes de salir",
     "do": [
      "comparte\ntu ubicación",
-     "app con coach\ncomo atala",
+     "tus macros en\nla app calyra",
      "una ruta\nque conoces"
     ],
     "dont": [
@@ -142,7 +142,7 @@
     "titre": "indulás előtt",
     "do": [
      "oszd meg\na helyed",
-     "edzős app,\nmint az atala",
+     "makrók a\ncalyra\nalkalmazásban",
      "ismert kör"
     ],
     "dont": [
@@ -154,7 +154,7 @@
     "titre": "înainte să ieși",
     "do": [
      "trimite\nlocația live",
-     "aplicație de\ncoach ca atala",
+     "macro-urile în\naplicația\ncalyra",
      "un traseu\npe care-l știi"
     ],
     "dont": [
@@ -166,7 +166,7 @@
     "titre": "çıkmadan önce",
     "do": [
      "konumunu\ncanlı paylaş",
-     "atala gibi\nkoç uygulaması",
+     "makrolar\ncalyra\nuygulamasında",
      "bildiğin\nbir rota"
     ],
     "dont": [
@@ -178,7 +178,7 @@
     "titre": "πριν βγεις",
     "do": [
      "στείλε\nτην τοποθεσία",
-     "εφαρμογή coach\nσαν το atala",
+     "τα macros σου\nστην εφαρμογή\ncalyra",
      "μια διαδρομή\nπου ξέρεις"
     ],
     "dont": [

@@ -33,7 +33,7 @@
   "titre": "La Mentira",
   "url": "https://www.tiktok.com/music/la-mentira-6705056394258679809"
  },
- "notes": "Preuve : « beginner runner / do and don’ts » de @katrina.run (176 k vues, 19/10) ; même gabarit (objets), nos conseils. Aucun objet neuf : ceux d'at-001 et d'at-002 ; couverture : coureuse-profil-1. Logo d'Atala : vignette du milieu des « Do » de la slide 2 (`cta C` « my running coach » / « mon coach running »). Aucune page d'appli. Légende du logo réécrite le 20/11 selon le prompt placement_atala (Atala toujours avec « app »/« appli », jamais seule, jamais « AI »).",
+ "notes": "Preuve : « beginner runner / do and don’ts » de @katrina.run (176 k vues, 19/10) ; même gabarit (objets), nos conseils. Aucun objet neuf : ceux d'at-001 et d'at-002 ; couverture : coureuse-profil-1. Logo d'Atala : vignette du milieu des « Do » de la slide 2 (`cta C` « my running coach » / « mon coach running »). Aucune page d'appli. Légende du logo réécrite le 20/11 selon le prompt placement_atala (Atala toujours avec « app »/« appli », jamais seule, jamais « AI »). — 01/12 : le podz sert Calyra (demande d'Adrien via le chef des podz) : le logo d'Atala et sa légende sont remplacés par le logo de Calyra et « l'appli Calyra » ; rien d'autre ne change.",
  "slides": [
   {
    "type": "couverture",
@@ -70,7 +70,7 @@
    "type": "dodont",
    "do": [
     "images/objets/chaussures.png",
-    "atala",
+    "calyra",
     "images/objets/montre.png"
    ],
    "dont": [
@@ -81,7 +81,7 @@
     "titre": "your first runs",
     "do": [
      "proper\nrunning shoes",
-     "a plan on an\napp like atala",
+     "your macros in\nthe calyra app",
      "walk breaks\nare fine"
     ],
     "dont": [
@@ -93,7 +93,7 @@
     "titre": "au début",
     "do": [
      "des baskets\nde running",
-     "appli de coach\ncomme atala",
+     "tes macros via\nl’appli calyra",
      "marcher,\nc’est permis"
     ],
     "dont": [
@@ -105,7 +105,7 @@
     "titre": "die ersten läufe",
     "do": [
      "laufschuhe",
-     "coach-app\nwie atala",
+     "makros in der\ncalyra-app",
      "gehpausen\nsind okay"
     ],
     "dont": [
@@ -117,7 +117,7 @@
     "titre": "le prime uscite",
     "do": [
      "scarpe\nda running",
-     "app coach\ncome atala",
+     "i tuoi macro\nnell’app calyra",
      "camminare\nva bene"
     ],
     "dont": [
@@ -129,7 +129,7 @@
     "titre": "primeras salidas",
     "do": [
      "tenis\nde running",
-     "app con coach\ncomo atala",
+     "tus macros en\nla app calyra",
      "caminar\nestá bien"
     ],
     "dont": [
@@ -141,7 +141,7 @@
     "titre": "az első futások",
     "do": [
      "jó futócipő",
-     "edzős app,\nmint az atala",
+     "makrók a\ncalyra\nalkalmazásban",
      "sétálni\nis szabad"
     ],
     "dont": [
@@ -153,7 +153,7 @@
     "titre": "primele ieșiri",
     "do": [
      "pantofi buni\nde alergare",
-     "aplicație de\ncoach ca atala",
+     "macro-urile în\naplicația\ncalyra",
      "pauzele de\nmers sunt ok"
     ],
     "dont": [
@@ -165,7 +165,7 @@
     "titre": "ilk koşuların",
     "do": [
      "iyi ayakkabı",
-     "atala gibi\nkoç uygulaması",
+     "makrolar\ncalyra\nuygulamasında",
      "yürümek\nde serbest"
     ],
     "dont": [
@@ -177,7 +177,7 @@
     "titre": "οι πρώτες έξοδοι",
     "do": [
      "καλά παπούτσια",
-     "εφαρμογή coach\nσαν το atala",
+     "τα macros σου\nστην εφαρμογή\ncalyra",
      "λίγο περπάτημα\nείναι οκ"
     ],
     "dont": [

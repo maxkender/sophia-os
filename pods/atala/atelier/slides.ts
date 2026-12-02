@@ -12,7 +12,7 @@
 //   hannah) ou `photos` (photos carrées, chez katrina) ;
 // - la grille (« à éviter », « à manger ») : un titre et 3 × 3 vignettes.
 // Chez elles, le post finit sur une page de l'appli. Chez nous, jamais : le
-// logo d'Atala est UNE vignette parmi les « Do » (ou dans une grille « bonne »),
+// logo de Calyra (avant le 01/12 : Atala) est UNE vignette parmi les « Do » (ou dans une grille « bonne »),
 // avec sa légende, comme un objet de plus.
 
 import { createCanvas, loadImage, type Image } from "@napi-rs/canvas";
@@ -29,9 +29,24 @@ export const H = Math.round((L * REF.h) / REF.l);
 const K = L / REF.l;
 
 export const COULEUR = { fond: "#ffffff", texte: "#000000" } as const;
-/** L'image qui veut dire « le logo d'Atala » dans une liste de vignettes. */
-export const ATALA = "atala";
-const ICONE_ATALA = "assets/atala/icone.png";
+/** L'image qui veut dire « le logo de l'appli » (Calyra depuis le 01/12) dans une liste de vignettes. */
+export const APP = "calyra";
+const ICONE_APP = "assets/calyra/logo.png";
+const CAPTURE_APP = "assets/calyra/capture-accueil.png";
+/** Les libellés de la carte Calyra, réécrits dans la langue (la capture a des fautes : « Prateines », « Upides »). */
+const CARTE: Record<string, { calories: string; proteines: string; lipides: string; glucides: string }> = {
+  en: { calories: "Calories", proteines: "Protein", lipides: "Fat", glucides: "Carbs" },
+  fr: { calories: "Calories", proteines: "Protéines", lipides: "Lipides", glucides: "Glucides" },
+  de: { calories: "Kalorien", proteines: "Eiweiß", lipides: "Fett", glucides: "Kohlenhydrate" },
+  it: { calories: "Calorie", proteines: "Proteine", lipides: "Grassi", glucides: "Carboidrati" },
+  "es-419": { calories: "Calorías", proteines: "Proteínas", lipides: "Grasas", glucides: "Carbohidratos" },
+  hu: { calories: "Kalória", proteines: "Fehérje", lipides: "Zsír", glucides: "Szénhidrát" },
+  ro: { calories: "Calorii", proteines: "Proteine", lipides: "Grăsimi", glucides: "Carbohidrați" },
+  tr: { calories: "Kalori", proteines: "Protein", lipides: "Yağ", glucides: "Karbonhidrat" },
+  el: { calories: "Θερμίδες", proteines: "Πρωτεΐνες", lipides: "Λιπαρά", glucides: "Υδατάνθρακες" },
+};
+/** La langue de la slide en cours de rendu (pour les libellés de la carte). */
+let langueRendu = "en";
 
 export type Style = "objets" | "photos";
 export type TypeSlide = "couverture" | "dodont" | "grille";
@@ -40,7 +55,7 @@ export type TypeSlide = "couverture" | "dodont" | "grille";
  * langues), les textes sous la clé de chaque langue.
  * - couverture : `image` (la coureuse détourée, PNG), `autour` facultatif ;
  *   texte `{ "titre": "first 5k\ndo and don’ts" }` (`*mot*` = appuyé) ;
- * - dodont : `do` (3 images) et `dont` (2 images), `"atala"` pour le logo ;
+ * - dodont : `do` (3 images) et `dont` (2 images), `"calyra"` pour le logo ;
  *   texte `{ "titre": "race morning", "do": [3 légendes], "dont": [2 légendes] }` ;
  * - grille : `images` (6 ou 9), `bon: true` si c'est la liste « à faire » ;
  *   texte `{ "titre": "*à manger*", "legendes": [...] }`.
@@ -86,8 +101,8 @@ export function languesCompletes(post: Post): string[] {
 }
 /** Les images d'une slide, dans l'ordre. */
 export const imagesSlide = (s: Slide): string[] => [s.image ?? "", ...(s.do ?? []), ...(s.dont ?? []), ...(s.images ?? [])].filter(Boolean);
-/** La slide de l'appli, que l'OS marque `position_app` : celle qui porte le logo d'Atala. */
-export const estSlideAtala = (s: Slide) => imagesSlide(s).includes(ATALA);
+/** La slide de l'appli, que l'OS marque `position_app` : celle qui porte le logo de Calyra. */
+export const estSlideApp = (s: Slide) => imagesSlide(s).includes(APP);
 
 export function textesSlide(s: Slide, langue: string): string {
   const c = contenu<Record<string, unknown>>(s, langue);
@@ -106,7 +121,7 @@ type Ctx = ReturnType<ReturnType<typeof createCanvas>["getContext"]>;
 
 const cache = new Map<string, Image>();
 async function image(chemin: string): Promise<Image> {
-  const f = join(RACINE, chemin === ATALA ? ICONE_ATALA : chemin);
+  const f = join(RACINE, chemin === APP ? ICONE_APP : chemin);
   if (!existsSync(f)) throw new Error(`image introuvable : ${chemin}`);
   if (!cache.has(f)) cache.set(f, await loadImage(f));
   return cache.get(f)!;
@@ -135,13 +150,69 @@ function remplir(ctx: Ctx, img: Image, x: number, y: number, l: number, h: numbe
   ctx.drawImage(img, (img.width - lw) / 2, (img.height - hh) / 2, lw, hh, x, y, l, h);
 }
 
-/** Le logo d'Atala : l'icône de l'appli, coins arrondis comme sur un téléphone. */
-async function logoAtala(ctx: Ctx, cx: number, cy: number, cote: number) {
+/** Le logo de Calyra : l'icône de l'appli, coins arrondis comme sur un téléphone (son fichier a des coins noirs : on rogne un peu le bord). */
+async function logoApp(ctx: Ctx, cx: number, cy: number, cote: number) {
+  const img = await image(APP);
+  const bord = img.width * 0.03;
   ctx.save();
   rectArrondi(ctx, cx - cote / 2, cy - cote / 2, cote, cote, cote * 0.2237);
   ctx.clip();
-  ctx.drawImage(await image(ATALA), cx - cote / 2, cy - cote / 2, cote, cote);
+  ctx.drawImage(img, bord, bord, img.width - 2 * bord, img.height - 2 * bord, cx - cote / 2, cy - cote / 2, cote, cote);
   ctx.restore();
+}
+
+/** La carte Calyra dans une vignette : la vraie carte « calories et macros » de l'appli (sa capture), libellés
+ * réécrits dans la langue, et le logo de l'appli en pastille sur son coin (le logo une seule fois dans le post). */
+async function carteApp(ctx: Ctx, cx: number, cy: number, larg: number) {
+  const cap = await image(CAPTURE_APP);
+  const sx = 86, sy = 652, sl = 460, sh = 314; // la carte flottante de la capture (648 × 1400)
+  const k = larg / sl, l = larg, h = sh * k, x = cx - l / 2, y = cy - h / 2 + 12;
+  ctx.save();
+  ctx.shadowColor = "rgba(0,0,0,0.22)";
+  ctx.shadowBlur = 40;
+  ctx.shadowOffsetY = 10;
+  rectArrondi(ctx, x, y, l, h, 24 * k);
+  ctx.fillStyle = "#FFFFFF";
+  ctx.fill();
+  ctx.restore();
+  ctx.save();
+  rectArrondi(ctx, x, y, l, h, 24 * k);
+  ctx.clip();
+  ctx.drawImage(cap, sx, sy, sl, sh, x, y, l, h);
+  const t = CARTE[langueRendu] ?? CARTE.en;
+  const efface = (ax: number, ay: number, al: number, ah: number) => {
+    ctx.fillStyle = "#FFFFFF";
+    ctx.fillRect(x + ax * k, y + ay * k, al * k, ah * k);
+  };
+  const ecrit = (txt: string, ax: number, ay: number, max: number, taille: number, centre = false) => {
+    let tt = taille;
+    ctx.font = `${tt * k}px ${FAMILLE.carte}`;
+    while (ctx.measureText(txt).width > max * k && tt > 9) ctx.font = `${(tt -= 0.5) * k}px ${FAMILLE.carte}`;
+    ctx.fillStyle = "#5B5B5B";
+    const w = ctx.measureText(txt).width;
+    ctx.fillText(txt, x + (centre ? ax * k - w / 2 : ax * k), y + ay * k);
+  };
+  efface(182, 86, 104, 30);
+  ecrit(t.calories, 232, 107, 100, 18, true);
+  // Les libellés des macros et leurs petites icônes, effacés puis réécrits à leur place.
+  efface(52, 218, 140, 30);
+  efface(178, 218, 136, 30);
+  efface(300, 218, 158, 30);
+  ecrit(t.proteines, 58, 239, 128, 17);
+  ecrit(t.lipides, 184, 239, 120, 17);
+  ecrit(t.glucides, 306, 239, 140, 17);
+  ctx.restore();
+  // Le logo de Calyra en pastille sur le coin haut gauche de la carte.
+  const lg = 104;
+  ctx.save();
+  ctx.shadowColor = "rgba(0,0,0,0.18)";
+  ctx.shadowBlur = 16;
+  ctx.shadowOffsetY = 5;
+  rectArrondi(ctx, x - lg * 0.3, y - lg * 0.45, lg, lg, lg * 0.2237);
+  ctx.fillStyle = "#1F4A3B";
+  ctx.fill();
+  ctx.restore();
+  await logoApp(ctx, x - lg * 0.3 + lg / 2, y - lg * 0.45 + lg / 2, lg);
 }
 
 /** Coupe une légende en lignes de `max` caractères au plus (police à chasse fixe) ; « \n » force une ligne. */
@@ -161,7 +232,7 @@ function couperLegende(t: string, max: number): string[] {
   return lignes;
 }
 
-/** Ses légendes : Red Hat Mono SemiBold 48,5, centrées, 65 entre les lignes. Une légende grecque passe tout entière en Fira Mono (une seule graisse sur la ligne, « coach » et « atala » compris). */
+/** Ses légendes : Red Hat Mono SemiBold 48,5, centrées, 65 entre les lignes. Une légende grecque passe tout entière en Fira Mono (une seule graisse sur la ligne, « calyra » compris). */
 const LEG = { taille: 48.5, pas: 65 };
 const GREC = /[\u0370-\u03ff\u1f00-\u1fff]/;
 function legende(ctx: Ctx, t: string, cx: number, base: number, max: number) {
@@ -276,14 +347,14 @@ async function couverture(ctx: Ctx, s: Slide, c: TexteCouverture) {
  *   Don't à 1456 (centres 537 et 1281), légendes 76 sous la photo, 16 signes.
  */
 const DODONT = {
-  objets: { titre: 296, do: 491, dont: 1397, boite: { l: 470, h: 366 }, hautDo: 632, hautDont: 1548, xDo: [382, 910, 1438], xDont: [623, 1198], leg: 79, max: 14, atala: 330 },
-  photos: { titre: 296, do: 489, dont: 1375, boite: { l: 530, h: 530 }, hautDo: 552, hautDont: 1456, xDo: [340, 910, 1480], xDont: [537, 1281], leg: 76, max: 16, atala: 530 },
+  objets: { titre: 296, do: 491, dont: 1397, boite: { l: 470, h: 366 }, hautDo: 632, hautDont: 1548, xDo: [382, 910, 1438], xDont: [623, 1198], leg: 79, max: 14, logo: 330 },
+  photos: { titre: 296, do: 489, dont: 1375, boite: { l: 530, h: 530 }, hautDo: 552, hautDont: 1456, xDo: [340, 910, 1480], xDont: [537, 1281], leg: 76, max: 16, logo: 530 },
 } as const;
 
 async function vignette(ctx: Ctx, chemin: string, style: Style, cx: number, haut: number) {
   const m = DODONT[style];
   const cy = haut + m.boite.h / 2;
-  if (chemin === ATALA) return logoAtala(ctx, cx, cy, m.atala);
+  if (chemin === APP) return style === "objets" ? carteApp(ctx, cx, cy, 520) : logoApp(ctx, cx, cy, m.logo);
   const img = await image(chemin);
   if (style === "objets") contenir(ctx, img, cx, cy, m.boite.l, m.boite.h);
   else remplir(ctx, img, cx - m.boite.l / 2, haut, m.boite.l, m.boite.h);
@@ -311,7 +382,7 @@ async function dodont(ctx: Ctx, s: Slide, style: Style, c: TexteDodont) {
 // --- La grille ----------------------------------------------------------------
 
 /** Sa grille (« à éviter ») : titre de 139 (base 279), rangées de 385 à 412, 992 et 1572, colonnes 404, 909, 1416. */
-const GRILLE = { taille: 139, base: 279, rangees: [412, 992, 1572], x: [404, 909, 1416], boite: { l: 400, h: 385 }, leg: 80, max: 13, atala: 320 };
+const GRILLE = { taille: 139, base: 279, rangees: [412, 992, 1572], x: [404, 909, 1416], boite: { l: 400, h: 385 }, leg: 80, max: 13, logo: 320 };
 
 async function grille(ctx: Ctx, s: Slide, c: TexteGrille) {
   const imgs = s.images ?? [];
@@ -321,7 +392,7 @@ async function grille(ctx: Ctx, s: Slide, c: TexteGrille) {
     const cx = GRILLE.x[i % 3];
     const haut = GRILLE.rangees[Math.floor(i / 3)];
     const cy = haut + GRILLE.boite.h / 2;
-    if (chemin === ATALA) await logoAtala(ctx, cx, cy, GRILLE.atala);
+    if (chemin === APP) await logoApp(ctx, cx, cy, GRILLE.logo);
     else contenir(ctx, await image(chemin), cx, cy, GRILLE.boite.l, GRILLE.boite.h);
     legende(ctx, c.legendes[i], cx, haut + GRILLE.boite.h + GRILLE.leg, GRILLE.max);
   }
@@ -338,6 +409,7 @@ export async function rendreSlide(post: Post, s: Slide, langue: string): Promise
   ctx.textBaseline = "alphabetic";
   const c = contenu<Record<string, unknown>>(s, langue);
   if (!c) throw new Error(`${post.id} : slide ${s.type} sans texte en ${langue}`);
+  langueRendu = langue;
   if (s.type === "couverture") await couverture(ctx, s, c as TexteCouverture);
   else if (s.type === "dodont") await dodont(ctx, s, s.style ?? post.style, c as TexteDodont);
   else if (s.type === "grille") await grille(ctx, s, c as TexteGrille);

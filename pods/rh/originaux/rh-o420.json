@@ -1,0 +1,58 @@
+{
+ "source_id": "rh-o420",
+ "type_bleo": "declinaison",
+ "parent_contenu_id": "a5957c7e-4fa1-4f44-9f97-90dec2d802a5",
+ "titre": "ex-rh : la réponse que j'espérais à chacune de ces questions #recrutement #entretien #rechercheemploi #emploi #jobtips",
+ "musique_titre": "take a moment to breathe.",
+ "musique_url": "https://www.tiktok.com/music/take-a-moment-to-breathe-7200846574183221250",
+ "inspirations": [
+  "d3d9cd2f-2ef4-4c9e-87df-b06c6dbdb1c8",
+  "b80c0573-ff44-459e-beeb-e54be7ea617d"
+ ],
+ "notes": "BLEO voie 1, routine du 02/12 (toute la banque, sans tri de fond, angle de placement appliqué). cta B (consigne : « utilise l'appli Sophia… »), slide Sophia en position 4. Déclinaison G2 de la ligne #1 (parent a5957c7e), 3e et dernière : même promesse, autres mots, questions différentes de rh-o310 et rh-o372. Angle : en entretien, la culture générale rend mémorable. Inspirations reprises de rh-o310. On recadre sans rien inventer, aucune vraie entreprise.",
+ "slides": [
+  {
+   "position": 1,
+   "media_id": "cadee3a6",
+   "texte_overlay": "ex-rh :\nla réponse que j'espérais\nà chacune de ces questions",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7686892050838588704/1.jpg"
+  },
+  {
+   "position": 2,
+   "media_id": "0d28ab14",
+   "texte_overlay": "« pourquoi vous voulez quitter votre poste ? »\nj'espérais : ce que tu vas chercher, pas ce que tu fuis",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7686892050838588704/2.jpg"
+  },
+  {
+   "position": 3,
+   "media_id": "311a3c6a",
+   "texte_overlay": "« un projet dont vous êtes fière ? »\nj'espérais : ton rôle exact, avec un chiffre",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7615203554717945110/2.jpg"
+  },
+  {
+   "position": 4,
+   "media_id": "c7db1e98",
+   "texte_overlay": "« vous connaissez un peu notre secteur ? »\nj'espérais : un fait récent. celles qui apprenaient un peu chaque jour me bluffaient",
+   "texte_sophia": "« vous connaissez un peu notre secteur ? »\nj'espérais : un fait récent. utilise l'appli Sophia 5 minutes par jour, t'en auras toujours un",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7686892050838588704/3.jpg"
+  },
+  {
+   "position": 5,
+   "media_id": "870e38c8",
+   "texte_overlay": "« vous préférez quoi, l'autonomie ou le cadre ? »\nj'espérais : « ça dépend de la tâche », avec un exemple",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7615203554717945110/3.jpg"
+  },
+  {
+   "position": 6,
+   "media_id": "70a8c07b",
+   "texte_overlay": "« quand pourriez-vous commencer ? »\nj'espérais : une date vraie",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7686892050838588704/4.jpg"
+  },
+  {
+   "position": 7,
+   "media_id": "cfc79a56",
+   "texte_overlay": "laquelle te bloque ?",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7686892050838588704/7.jpg"
+  }
+ ]
+}

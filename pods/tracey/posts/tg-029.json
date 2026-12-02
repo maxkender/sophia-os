@@ -37,10 +37,10 @@
   "titre": "original sound",
   "url": "https://www.tiktok.com/music/original-sound-7695559841083427592"
  },
- "notes": "Full test (pas de post source) : « 10/10 hobbies that keep adhd hands busy », une accroche jamais faite chez nous, au format « 10/10 … if you have adhd » de @traceygreen589 (sa famille à 705 k, 532 k, 169 k). Couverture : une IRM neuve, propre à ce post (irm-029). Slide Atala sur une photo de course de la banque (09f1c9b6), slide Artura sur un tableau ou un musée de la banque (20411463), cta A pour les deux. Les autres loisirs en Seedream.",
+ "notes": "Full test (pas de post source) : « 10/10 hobbies that keep adhd hands busy », une accroche jamais faite chez nous, au format « 10/10 … if you have adhd » de @traceygreen589 (sa famille à 705 k, 532 k, 169 k). Couverture : une IRM neuve, propre à ce post (irm-029). Slide Atala sur une photo de course de la banque (09f1c9b6), slide Artura sur un tableau ou un musée de la banque (20411463), cta A pour les deux. Les autres loisirs en Seedream. · 01/12 : la slide Atala devient une slide Calyra (« making a healthy bowl », angle « manger plus sain, comprendre son assiette » d'Adrien, photo de repas de la banque, sans logo ni « pro tip »).",
  "banque": {
-  "images/banque/c-lac-soir.jpg": "09f1c9b6-c287-48c4-b267-6d8d522fe6ce",
-  "images/banque/a-detail-rouge.jpg": "20411463-016b-425f-8990-e136cc157955"
+  "images/banque/a-detail-rouge.jpg": "20411463-016b-425f-8990-e136cc157955",
+  "images/banque/repas-029.jpg": "0027a345-6282-4727-af48-9632fc45cb9d"
  },
  "slides": [
   {
@@ -223,136 +223,136 @@
    }
   },
   {
-   "type": "atala",
-   "photo": "images/banque/c-lac-soir.jpg",
+   "type": "calyra",
+   "photo": "images/banque/repas-029.jpg",
    "cadrage": {
     "y": 0.5
    },
    "en": {
-    "nom": "running",
-    "accroche": "your whole body _moves_, your mind _follows_",
+    "nom": "making a healthy bowl",
+    "accroche": "slicing, cracking, _arranging_",
     "colonne": [
-     "a run gives restless hands and legs something to do, and a goal gives the habit a _direction_",
-     "_pro tip_: i use atala, an ai running coach that plans my week around my goal"
+     "a bowl keeps your hands busy for ten minutes and ends with a balanced meal",
+     "i snap the finished bowl with the calyra app to see what it brings"
     ],
-    "chute": "three short runs a week to start"
-   },
-   "bg": {
-    "nom": "бягане",
-    "accroche": "цялото ти тяло _се движи_, умът _го следва_",
-    "colonne": [
-     "бягането дава на неспокойните ръце и крака занимание, а целта дава на навика _посока_",
-     "_съвет_: ползвам atala, ai треньор по бягане, който планира седмицата ми около целта ми"
-    ],
-    "chute": "три кратки бягания седмично за начало"
-   },
-   "cs": {
-    "nom": "běh",
-    "accroche": "celé tělo se _hýbe_, hlava _jde za ním_",
-    "colonne": [
-     "běh dá neklidným rukám a nohám co dělat a cíl dá zvyku _směr_",
-     "_tip_: používám aplikaci atala, ai trenéra běhu, který mi plánuje týden podle mého cíle"
-    ],
-    "chute": "na začátek tři krátké běhy týdně"
+    "chute": "avocado, eggs, greens and one crunchy topping"
    },
    "de": {
-    "nom": "laufen",
-    "accroche": "dein ganzer körper _bewegt sich_, dein kopf _folgt_",
+    "nom": "eine gesunde bowl machen",
+    "accroche": "schneiden, aufschlagen, _anrichten_",
     "colonne": [
-     "ein lauf gibt unruhigen händen und beinen etwas zu tun, und ein ziel gibt der gewohnheit eine _richtung_",
-     "_pro tipp_: ich nutze atala, einen ki-laufcoach, der meine woche um mein ziel herum plant"
+     "eine bowl hält deine hände zehn minuten beschäftigt und endet als ausgewogene mahlzeit",
+     "ich fotografiere die fertige bowl mit der calyra-app, um zu sehen, was sie bringt"
     ],
-    "chute": "drei kurze läufe pro woche zum start"
+    "chute": "avocado, eier, grünes und etwas knuspriges"
    },
-   "el": {
-    "nom": "τρέξιμο",
-    "accroche": "όλο το σώμα _κινείται_, το μυαλό _ακολουθεί_",
+   "bg": {
+    "nom": "здравословна купа",
+    "accroche": "режеш, чупиш, _подреждаш_",
     "colonne": [
-     "το τρέξιμο δίνει δουλειά σε ανήσυχα χέρια και πόδια, και ένας στόχος δίνει _κατεύθυνση_",
-     "_μικρό tip_: χρησιμοποιώ το atala, έναν ai προπονητή τρεξίματος που οργανώνει την εβδομάδα μου γύρω από τον στόχο μου"
+     "купата държи ръцете ти заети десет минути и завършва с балансирано хранене",
+     "снимам готовата купа с приложението calyra, за да видя какво дава"
     ],
-    "chute": "τρία μικρά τρεξίματα την εβδομάδα για αρχή"
-   },
-   "es-419": {
-    "nom": "correr",
-    "accroche": "todo tu cuerpo _se mueve_, tu mente _lo sigue_",
-    "colonne": [
-     "correr le da algo que hacer a manos y piernas inquietas, y una meta le da al hábito una _dirección_",
-     "_tip extra_: uso atala, un coach de running con ia que planea mi semana según mi meta"
-    ],
-    "chute": "tres salidas cortas por semana para empezar"
-   },
-   "fr": {
-    "nom": "la course",
-    "accroche": "tout ton corps _bouge_, ta tête _suit_",
-    "colonne": [
-     "courir donne quelque chose à faire aux mains et aux jambes agitées, et un objectif donne une _direction_",
-     "_petite astuce_: j'utilise atala, un coach de course par ia qui planifie ma semaine selon mon objectif"
-    ],
-    "chute": "trois petites sorties par semaine pour commencer"
-   },
-   "hu": {
-    "nom": "futás",
-    "accroche": "az _egész tested_ mozog, a fejed _követi_",
-    "colonne": [
-     "a futás dolgot ad a nyugtalan kéznek és lábnak, a cél pedig _irányt_ a szokásnak",
-     "_pro tip_: az atala appot használom, egy ai futóedzőt, ami a célomhoz igazítja a hetemet"
-    ],
-    "chute": "heti három rövid futással kezdj"
-   },
-   "it": {
-    "nom": "correre",
-    "accroche": "tutto il corpo _si muove_, la mente _segue_",
-    "colonne": [
-     "correre dà qualcosa da fare a mani e gambe irrequiete, e un obiettivo dà all'abitudine una _direzione_",
-     "_piccolo consiglio_: uso atala, un coach di corsa con l'ia che organizza la mia settimana intorno al mio obiettivo"
-    ],
-    "chute": "tre uscite brevi a settimana per iniziare"
-   },
-   "lv": {
-    "nom": "skriešana",
-    "accroche": "viss ķermenis _kustas_, prāts _seko_",
-    "colonne": [
-     "skrējiens nemierīgām rokām un kājām dod ko darīt, un mērķis ieradumam dod _virzienu_",
-     "_padoms_: es izmantoju lietotni atala, mākslīgā intelekta skriešanas treneri, kas plāno manu nedēļu pēc mana mērķa"
-    ],
-    "chute": "sākumā trīs īsi skrējieni nedēļā"
-   },
-   "pt-BR": {
-    "nom": "corrida",
-    "accroche": "o _corpo todo_ se mexe, a mente _vai junto_",
-    "colonne": [
-     "correr dá às mãos e pernas inquietas algo pra fazer, e uma meta dá _direção_ ao hábito",
-     "_dica_: eu uso o atala, um coach de corrida com ia que planeja minha semana em torno do meu objetivo"
-    ],
-    "chute": "três corridas curtas por semana pra começar"
+    "chute": "авокадо, яйца, зеленчуци и нещо хрупкаво"
    },
    "ro": {
-    "nom": "alergat",
-    "accroche": "tot corpul tău _se mișcă_, mintea _urmează_",
+    "nom": "un bol sănătos",
+    "accroche": "tai, spargi, _aranjezi_",
     "colonne": [
-     "alergarea dă mâinilor și picioarelor neliniștite ceva de făcut, iar un obiectiv dă obiceiului o _direcție_",
-     "_sfat_: folosesc aplicația atala, un antrenor de alergare cu ai care îmi planifică săptămâna după obiectivul meu"
+     "un bol îți ține mâinile ocupate zece minute și se termină cu o masă echilibrată",
+     "fotografiez bolul gata cu aplicația calyra ca să văd ce aduce"
     ],
-    "chute": "trei alergări scurte pe săptămână la început"
+    "chute": "avocado, ouă, verdețuri și ceva crocant"
+   },
+   "hu": {
+    "nom": "egészséges tál készítése",
+    "accroche": "szeletelés, törés, _rendezés_",
+    "colonne": [
+     "egy tál tíz percig leköti a kezed, és kiegyensúlyozott étellel ér véget",
+     "a kész tálat a calyra alkalmazással fotózom le, hogy lássam, mit ad"
+    ],
+    "chute": "avokádó, tojás, zöldség és valami ropogós"
    },
    "sr": {
-    "nom": "trčanje",
-    "accroche": "celo _telo se kreće_, um _prati_",
+    "nom": "pravljenje zdrave činije",
+    "accroche": "seckanje, razbijanje, _slaganje_",
     "colonne": [
-     "trčanje daje nemirnim rukama i nogama nešto da rade, a cilj daje navici _pravac_",
-     "_pro tip_: koristim aplikaciju atala, ai trenera za trčanje koji mi planira nedelju prema cilju"
+     "činija ti zaokupi ruke deset minuta i završi se izbalansiranim obrokom",
+     "gotovu činiju slikam aplikacijom calyra da vidim šta daje"
     ],
-    "chute": "tri kratka trčanja nedeljno za početak"
+    "chute": "avokado, jaja, zelenje i nešto hrskavo"
+   },
+   "pt-BR": {
+    "nom": "montar uma tigela saudável",
+    "accroche": "cortar, quebrar, _arrumar_",
+    "colonne": [
+     "uma tigela ocupa suas mãos por dez minutos e termina numa refeição equilibrada",
+     "fotografo a tigela pronta com o app calyra pra ver o que ela traz"
+    ],
+    "chute": "abacate, ovos, folhas e algo crocante"
+   },
+   "fr": {
+    "nom": "faire un bol sain",
+    "accroche": "couper, casser, _disposer_",
+    "colonne": [
+     "un bol occupe tes mains dix minutes et se termine par un repas équilibré",
+     "je prends le bol fini en photo avec l'appli calyra pour voir ce qu'il apporte"
+    ],
+    "chute": "avocat, œufs, verdure et un truc croquant"
+   },
+   "it": {
+    "nom": "preparare una ciotola sana",
+    "accroche": "tagliare, rompere, _comporre_",
+    "colonne": [
+     "una ciotola tiene le mani occupate per dieci minuti e finisce con un pasto equilibrato",
+     "fotografo la ciotola finita con l'app calyra per vedere cosa porta"
+    ],
+    "chute": "avocado, uova, verdure e qualcosa di croccante"
+   },
+   "es-419": {
+    "nom": "armar un bowl sano",
+    "accroche": "cortar, romper, _acomodar_",
+    "colonne": [
+     "un bowl mantiene tus manos ocupadas diez minutos y termina en una comida balanceada",
+     "fotografío el bowl terminado con la app calyra para ver lo que aporta"
+    ],
+    "chute": "aguacate, huevos, verdes y algo crujiente"
+   },
+   "el": {
+    "nom": "φτιάξε ένα υγιεινό μπολ",
+    "accroche": "κόψε, σπάσε, _στήσε_",
+    "colonne": [
+     "ένα μπολ κρατά τα χέρια απασχολημένα δέκα λεπτά και τελειώνει σε ισορροπημένο γεύμα",
+     "φωτογραφίζω το έτοιμο μπολ με την εφαρμογή calyra για να δω τι δίνει"
+    ],
+    "chute": "αβοκάντο, αυγά, χόρτα κι ένα τραγανό topping"
    },
    "tr": {
-    "nom": "koşu",
-    "accroche": "tüm vücudun _hareket eder_, zihnin _takip eder_",
+    "nom": "sağlıklı bir kase yapmak",
+    "accroche": "doğramak, kırmak, _dizmek_",
     "colonne": [
-     "koşu huzursuz ellere ve bacaklara yapacak bir şey verir, bir hedef de alışkanlığa _yön_ verir",
-     "_ipucu_: atala uygulamasını kullanıyorum, haftamı hedefime göre planlayan bir yapay zeka koşu koçu"
+     "bir kase ellerini on dakika meşgul eder ve dengeli bir öğünle biter",
+     "bitmiş kaseyi calyra uygulamasıyla çekip ne verdiğine bakıyorum"
     ],
-    "chute": "başlangıç için haftada üç kısa koşu"
+    "chute": "avokado, yumurta, yeşillik ve çıtır bir şey"
+   },
+   "lv": {
+    "nom": "veidot veselīgu bļodu",
+    "accroche": "griezt, sist, _kārtot_",
+    "colonne": [
+     "bļoda desmit minūtes nodarbina rokas un beidzas ar sabalansētu maltīti",
+     "gatavo bļodu nofotografēju ar lietotni calyra, lai redzētu, ko tā dod"
+    ],
+    "chute": "avokado, olas, zaļumi un kaut kas kraukšķīgs"
+   },
+   "cs": {
+    "nom": "dělat zdravou misku",
+    "accroche": "krájet, rozbíjet, _skládat_",
+    "colonne": [
+     "miska zaměstná ruce na deset minut a skončí vyváženým jídlem",
+     "hotovou misku vyfotím v aplikaci calyra a vidím, co mi dá"
+    ],
+    "chute": "avokádo, vejce, zelenina a něco křupavého"
    }
   },
   {

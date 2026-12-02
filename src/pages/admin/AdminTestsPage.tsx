@@ -19,6 +19,7 @@ import { AbTraductionCard } from "@/features/abTraduction/AbTraductionCard";
 import { AssignationABlancCard } from "@/features/moteur/AssignationABlancCard";
 import { ContenusABlancCard } from "@/features/moteur/ContenusABlancCard";
 import { IterationLabelsCard } from "@/features/moteur/IterationLabelsCard";
+import { GuidePremierPostTestCard } from "@/features/guidePremierPost/GuidePremierPostTestCard";
 import { SimulerMinuitCompteCard } from "@/features/moteur/SimulerMinuitCompteCard";
 import { TestBrulerTexteCard } from "@/features/moteur/TestBrulerTexteCard";
 import { TestStickersCard } from "@/features/moteur/TestStickersCard";
@@ -379,6 +380,12 @@ const TESTS = [
     render: () => <SimulerChecklistPremierPostCard />,
   },
   {
+    value: "guide-premier-post",
+    titreKey: "guidePP.title",
+    descKey: "guidePP.subtitle",
+    render: () => <GuidePremierPostTestCard />,
+  },
+  {
     value: "retour",
     titreKey: "tests.retourTitre",
     descKey: "tests.retourDesc",
@@ -388,7 +395,8 @@ const TESTS = [
 
 export function AdminTestsPage() {
   const { t } = useTranslation();
-  const [choix, setChoix] = React.useState<string>("");
+  // ?test=… ouvre directement un test (le guide premier post y revient depuis le téléphone).
+  const [choix, setChoix] = React.useState<string>(() => new URLSearchParams(window.location.search).get("test") ?? "");
   const actif = TESTS.find((x) => x.value === choix);
 
   return (

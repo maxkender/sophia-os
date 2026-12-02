@@ -5,8 +5,8 @@
 export const POD = "originaux_atala_biomechanic";
 /** Le compte modèle : @thebiomechanic (en anglais), ses tier lists « … Tierlist For Optimal Health (Science based) ». */
 export const COMPTES_SOURCE = ["thebiomechanic"] as const;
-/** L'appli servie : Atala (coach de course par IA), id du catalogue de l'OS. */
-export const APPLICATION = { slug: "atala", id: "00000000-0000-4000-8000-000000000004", nom: "Atala" } as const;
+/** L'appli servie : Calyra (compteur de calories par photo) depuis le 01/12 (Atala avant), id du catalogue de l'OS. */
+export const APPLICATION = { slug: "calyra", id: "00000000-0000-4000-8000-000000000006", nom: "Calyra" } as const;
 /**
  * Les langues livrées : l'anglais seul (celle du compte modèle), lancement
  * du 20/11. Cette liste est déclarée à l'OS à chaque `npm run boite` (0654) et

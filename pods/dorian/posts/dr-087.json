@@ -1,0 +1,149 @@
+{
+ "id": "dr-087",
+ "format": "liste",
+ "titre": {
+  "en": "5 history mysteries that are still genuinely unsolved",
+  "hu": "5 történelmi rejtély, amit máig nem oldottak meg",
+  "pt-BR": "5 mistérios da história que ninguém resolveu"
+ },
+ "legendes": {
+  "en": "#history #mystery #facts #smarttok",
+  "hu": "#történelem #rejtély #érdekességek #tudás",
+  "pt-BR": "#história #mistério #curiosidades #aprender"
+ },
+ "musique": {
+  "titre": "Ashes and Embers - WATIWO LIA",
+  "url": "https://www.tiktok.com/music/original-sound-7569882137836849153"
+ },
+ "notes": "Full test (accroche neuve) au format de ses listes à cerveau en IRM. Faits : manuscrit de Voynich (≈240 p., vélin daté 1404-1438) ; linéaire A (minoen, non déchiffré) ; Roanoke (1590, « CROATOAN ») ; Mary Celeste (1872, canot manquant) ; lignes de Nazca (≈500 av.-500 ap. J.-C.). Images Seedream. En, hu, pt-BR ; une couverture par langue.",
+ "slides": [
+  {
+   "type": "couverture",
+   "en": {
+    "titre": "5 history mysteries that are still genuinely unsolved",
+    "image": "images/cerveau-44.jpg",
+    "legende": "(nobody knows)"
+   },
+   "hu": {
+    "titre": "5 történelmi rejtély, amit máig nem oldottak meg",
+    "image": "images/cerveau-03.jpg",
+    "legende": "(senki sem tudja)"
+   },
+   "pt-BR": {
+    "titre": "5 mistérios da história que ninguém resolveu",
+    "image": "images/cerveau-05.jpg",
+    "legende": "(ninguém sabe)"
+   }
+  },
+  {
+   "type": "item",
+   "en": {
+    "titre": "The Voynich manuscript",
+    "texte": "a 240-page book from the early 1400s, written in a script nobody can read, full of plants that don't exist. codebreakers have failed for a century",
+    "image": "images/voynich.jpg"
+   },
+   "hu": {
+    "titre": "A Voynich-kézirat",
+    "texte": "egy 240 oldalas könyv az 1400-as évek elejéről, olyan írással, amit senki sem tud elolvasni, tele nem létező növényekkel. a kódfejtők egy évszázada kudarcot vallanak",
+    "image": "images/voynich.jpg"
+   },
+   "pt-BR": {
+    "titre": "O manuscrito Voynich",
+    "texte": "um livro de 240 páginas do começo dos anos 1400, numa escrita que ninguém consegue ler, cheio de plantas que não existem. decifradores tentam há um século",
+    "image": "images/voynich.jpg"
+   }
+  },
+  {
+   "type": "item",
+   "en": {
+    "titre": "Linear A",
+    "texte": "the writing of the minoans of crete, around 3,500 years old. we can sound out many of its signs, but nobody knows what the words mean",
+    "image": "images/lineaire-a.jpg"
+   },
+   "hu": {
+    "titre": "A lineáris A",
+    "texte": "a krétai minószi kultúra írása, nagyjából 3500 éves. sok jelét ki tudjuk olvasni, de senki sem tudja, mit jelentenek a szavak",
+    "image": "images/lineaire-a.jpg"
+   },
+   "pt-BR": {
+    "titre": "O linear A",
+    "texte": "a escrita dos minoicos de creta, com uns 3.500 anos. dá pra ler o som de muitos sinais, mas ninguém sabe o que as palavras querem dizer",
+    "image": "images/lineaire-a.jpg"
+   }
+  },
+  {
+   "type": "item",
+   "app": "sophia",
+   "en": {
+    "titre": "One lesson a day on Sophia",
+    "texte": "10 minutes a day, a lesson written by an actual professor, then a quiz. history is stranger than any series",
+    "telephone": "cours"
+   },
+   "hu": {
+    "titre": "Napi egy lecke a Sophián",
+    "texte": "napi 10 perc, egy igazi professzor által írt lecke, aztán egy kvíz. a történelem furcsább, mint bármelyik sorozat",
+    "telephone": "cours"
+   },
+   "pt-BR": {
+    "titre": "Uma lição por dia no Sophia",
+    "texte": "10 minutos por dia, uma lição escrita por um professor de verdade, e depois um quiz. a história é mais estranha que qualquer série",
+    "telephone": "cours"
+   }
+  },
+  {
+   "type": "item",
+   "en": {
+    "titre": "The lost colony of Roanoke",
+    "texte": "in 1590 a supply ship came back to find more than 100 english colonists gone. the only clue: the word \"croatoan\" carved into a post",
+    "image": "images/roanoke.jpg"
+   },
+   "hu": {
+    "titre": "Roanoke elveszett kolóniája",
+    "texte": "1590-ben egy ellátóhajó visszatért, és több mint 100 angol telepes eltűnt. az egyetlen nyom: egy oszlopba vésett szó, \"croatoan\"",
+    "image": "images/roanoke.jpg"
+   },
+   "pt-BR": {
+    "titre": "A colônia perdida de Roanoke",
+    "texte": "em 1590, um navio de suprimentos voltou e mais de 100 colonos ingleses tinham sumido. a única pista: a palavra \"croatoan\" entalhada num poste",
+    "image": "images/roanoke.jpg"
+   }
+  },
+  {
+   "type": "item",
+   "en": {
+    "titre": "The Mary Celeste",
+    "texte": "found drifting in the atlantic in 1872 with cargo, food and belongings on board, and nobody on it. the lifeboat was gone. the crew was never seen again",
+    "image": "images/navire-fantome.jpg"
+   },
+   "hu": {
+    "titre": "A Mary Celeste",
+    "texte": "1872-ben az atlanti-óceánon sodródva találták meg rakománnyal, élelemmel és személyes tárgyakkal, de egyetlen ember nélkül. a mentőcsónak hiányzott. a legénységet soha többé nem látták",
+    "image": "images/navire-fantome.jpg"
+   },
+   "pt-BR": {
+    "titre": "O Mary Celeste",
+    "texte": "encontrado à deriva no atlântico em 1872 com carga, comida e pertences a bordo, e ninguém dentro. o bote salva-vidas tinha sumido. a tripulação nunca mais foi vista",
+    "image": "images/navire-fantome.jpg"
+   }
+  },
+  {
+   "type": "item",
+   "en": {
+    "titre": "The Nazca lines",
+    "texte": "giant drawings scratched into the peruvian desert about 2,000 years ago, some only readable from the air. why they were made is still debated",
+    "image": "images/nazca.jpg"
+   },
+   "hu": {
+    "titre": "A nazcai vonalak",
+    "texte": "óriási rajzok a perui sivatagban, nagyjából 2000 évesek, némelyik csak a levegőből látszik igazán. hogy miért készültek, máig vita tárgya",
+    "image": "images/nazca.jpg"
+   },
+   "pt-BR": {
+    "titre": "As linhas de Nazca",
+    "texte": "desenhos gigantes riscados no deserto do peru há uns 2.000 anos, alguns só dá pra ver do alto. por que foram feitos ainda é discutido",
+    "image": "images/nazca.jpg"
+   }
+  }
+ ],
+ "type_bleo": "full_test"
+}

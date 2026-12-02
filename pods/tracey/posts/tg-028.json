@@ -29,10 +29,10 @@
   "titre": "original sound",
   "url": "https://www.tiktok.com/music/original-sound-7695559841083427592"
  },
- "notes": "Full test (pas de post source) : « 10/10 hobbies for adhd brains that love learning », une accroche jamais faite chez nous, au format « 10/10 … if you have adhd » de @traceygreen589 (sa famille à 705 k, 532 k, 169 k). Couverture : une IRM neuve, propre à ce post (irm-028). Slide Atala sur une photo de course de la banque (4c79cc50), slide Artura sur un tableau ou un musée de la banque (5f54b7a9), cta B pour les deux. Les autres loisirs en Seedream.",
+ "notes": "Full test (pas de post source) : « 10/10 hobbies for adhd brains that love learning », une accroche jamais faite chez nous, au format « 10/10 … if you have adhd » de @traceygreen589 (sa famille à 705 k, 532 k, 169 k). Couverture : une IRM neuve, propre à ce post (irm-028). Slide Atala sur une photo de course de la banque (4c79cc50), slide Artura sur un tableau ou un musée de la banque (5f54b7a9), cta B pour les deux. Les autres loisirs en Seedream. · 01/12 : la slide Atala devient une slide Calyra (« learning nutrition », angle « manger plus sain, comprendre son assiette » d'Adrien, photo de repas de la banque, sans logo ni « pro tip »).",
  "banque": {
   "images/banque/a-chevalet.jpg": "5f54b7a9-13ac-4449-8dce-41e9c8ad602d",
-  "images/banque/c-piste-vide.jpg": "4c79cc50-e436-4f43-a007-d8bed23cc6de"
+  "images/banque/repas-028.jpg": "0aada4d9-9632-4e03-be20-6419b14f5509"
  },
  "slides": [
   {
@@ -351,100 +351,136 @@
    }
   },
   {
-   "type": "atala",
-   "photo": "images/banque/c-piste-vide.jpg",
+   "type": "calyra",
+   "photo": "images/banque/repas-028.jpg",
    "cadrage": {
     "y": 0.5
    },
    "en": {
-    "nom": "learning to run properly",
-    "accroche": "pace, _breathing_ and a _real plan_",
+    "nom": "learning nutrition",
+    "accroche": "what's _actually_ in your food",
     "colonne": [
-     "learning how to train turns running into a skill you can measure, week after week",
-     "_pro tip_: atala builds my runs around my goal and adjusts them every week"
+     "every meal becomes a fact you didn't know, and a learning brain loves a daily fact",
+     "i learn the most from the calyra app: one photo shows the calories and macros"
     ],
-    "chute": "start slower than you think you should"
-   },
-   "bg": {
-    "nom": "да се научиш да бягаш правилно",
-    "accroche": "темпо, _дишане_ и _истински план_",
-    "colonne": [
-     "като научиш как да тренираш, бягането става умение, което измерваш седмица след седмица",
-     "_съвет_: atala нагласява бяганията ми около целта ми и ги променя всяка седмица"
-    ],
-    "chute": "започни по-бавно, отколкото мислиш"
+    "chute": "start with protein, it's the easiest to notice"
    },
    "de": {
-    "nom": "richtig laufen lernen",
-    "accroche": "tempo, _atmung_ und ein _echter plan_",
+    "nom": "ernährung lernen",
+    "accroche": "was _wirklich_ in deinem essen ist",
     "colonne": [
-     "zu lernen, wie man trainiert, macht laufen zu einer fähigkeit, die du woche für woche misst",
-     "_pro tipp_: atala baut meine läufe um mein ziel herum und passt sie jede woche an"
+     "jede mahlzeit wird ein neuer fakt, und ein lernendes gehirn liebt einen fakt pro tag",
+     "am meisten lerne ich mit der calyra-app: ein foto zeigt kalorien und makros"
     ],
-    "chute": "fang langsamer an, als du denkst"
+    "chute": "fang mit protein an, das merkt man am leichtesten"
    },
-   "el": {
-    "nom": "μαθαίνω να τρέχω σωστά",
-    "accroche": "ρυθμός, _αναπνοή_ και ένα _πραγματικό πλάνο_",
+   "bg": {
+    "nom": "да учиш за храненето",
+    "accroche": "какво _всъщност_ има в храната ти",
     "colonne": [
-     "όταν μαθαίνεις να προπονείσαι, το τρέξιμο γίνεται δεξιότητα που μετράς εβδομάδα με εβδομάδα",
-     "_μικρό tip_: το atala χτίζει τα τρεξίματά μου γύρω από τον στόχο μου και τα προσαρμόζει κάθε εβδομάδα"
+     "всяко хранене става факт, който не си знаел, а учещият мозък обича факт на ден",
+     "най-много научавам от приложението calyra: една снимка показва калории и макроси"
     ],
-    "chute": "ξεκίνα πιο αργά απ' όσο νομίζεις"
+    "chute": "започни с протеина, най-лесно се забелязва"
    },
-   "es-419": {
-    "nom": "aprender a correr bien",
-    "accroche": "ritmo, _respiración_ y un _plan real_",
+   "ro": {
+    "nom": "să înveți despre nutriție",
+    "accroche": "ce e _de fapt_ în mâncarea ta",
     "colonne": [
-     "aprender a entrenar convierte correr en una habilidad que mides semana a semana",
-     "_tip extra_: atala arma mis carreras según mi meta y las ajusta cada semana"
+     "fiecare masă devine un fapt pe care nu-l știai, iar un creier care învață iubește un fapt pe zi",
+     "cel mai mult învăț din aplicația calyra: o poză arată caloriile și macronutrienții"
     ],
-    "chute": "empieza más lento de lo que crees"
-   },
-   "fr": {
-    "nom": "apprendre à bien courir",
-    "accroche": "allure, _respiration_ et un _vrai plan_",
-    "colonne": [
-     "apprendre à t'entraîner fait de la course un savoir-faire que tu mesures semaine après semaine",
-     "_petite astuce_: atala construit mes sorties autour de mon objectif et les ajuste chaque semaine"
-    ],
-    "chute": "commence plus lentement que tu ne crois"
+    "chute": "începe cu proteinele, se observă cel mai ușor"
    },
    "hu": {
-    "nom": "megtanulni rendesen futni",
-    "accroche": "tempó, _légzés_ és _valódi terv_",
+    "nom": "táplálkozás tanulása",
+    "accroche": "mi van _valójában_ az ételedben",
     "colonne": [
-     "ha megtanulod, hogyan kell edzeni, a futás mérhető készséggé válik, hétről hétre",
-     "_pro tip_: az atala a célomhoz igazítja a futásaimat, és minden héten finomít rajtuk"
+     "minden étkezés egy új tény lesz, és egy tanuló agy szereti a napi tényt",
+     "a legtöbbet a calyra alkalmazásból tanulok: egy fotó a kalóriát és a makrókat mutatja"
     ],
-    "chute": "kezdd lassabban, mint gondolnád"
-   },
-   "it": {
-    "nom": "imparare a correre bene",
-    "accroche": "ritmo, _respiro_ e un _vero piano_",
-    "colonne": [
-     "imparare ad allenarti trasforma la corsa in un'abilità che misuri settimana dopo settimana",
-     "_piccolo consiglio_: atala costruisce le mie corse intorno al mio obiettivo e le adatta ogni settimana"
-    ],
-    "chute": "parti più piano di quanto pensi"
-   },
-   "pt-BR": {
-    "nom": "aprender a correr direito",
-    "accroche": "ritmo, _respiração_ e um _plano de verdade_",
-    "colonne": [
-     "aprender a treinar transforma a corrida numa habilidade que você mede semana após semana",
-     "_dica_: o atala monta minhas corridas em torno do meu objetivo e ajusta toda semana"
-    ],
-    "chute": "comece mais devagar do que acha que deveria"
+    "chute": "kezdd a fehérjével, azt a legkönnyebb észrevenni"
    },
    "sr": {
-    "nom": "naučiti da trčiš kako treba",
-    "accroche": "tempo, _disanje_ i _pravi plan_",
+    "nom": "učenje o ishrani",
+    "accroche": "šta je _stvarno_ u tvojoj hrani",
     "colonne": [
-     "kad naučiš kako da treniraš, trčanje postaje veština koju meriš iz nedelje u nedelju",
-     "_pro tip_: atala pravi moja trčanja prema mom cilju i prilagođava ih svake nedelje"
+     "svaki obrok postane činjenica koju nisi znao, a mozak koji uči voli dnevnu činjenicu",
+     "najviše učim iz aplikacije calyra: jedna slika pokaže kalorije i makroe"
     ],
-    "chute": "počni sporije nego što misliš"
+    "chute": "počni s proteinima, njih je najlakše primetiti"
+   },
+   "pt-BR": {
+    "nom": "aprender nutrição",
+    "accroche": "o que _realmente_ tem na sua comida",
+    "colonne": [
+     "cada refeição vira um fato que você não sabia, e um cérebro que gosta de aprender ama um fato por dia",
+     "aprendo mais com o app calyra: uma foto mostra as calorias e os macros"
+    ],
+    "chute": "comece pela proteína, é a mais fácil de notar"
+   },
+   "fr": {
+    "nom": "apprendre la nutrition",
+    "accroche": "ce qu'il y a _vraiment_ dans ton assiette",
+    "colonne": [
+     "chaque repas devient un fait que tu ignorais, et un cerveau qui aime apprendre adore ça",
+     "c'est l'appli calyra qui m'apprend le plus : une photo montre les calories et les macros"
+    ],
+    "chute": "commence par les protéines, c'est le plus simple"
+   },
+   "it": {
+    "nom": "imparare la nutrizione",
+    "accroche": "cosa c'è _davvero_ nel tuo cibo",
+    "colonne": [
+     "ogni pasto diventa un fatto che non sapevi, e un cervello che ama imparare adora un fatto al giorno",
+     "chi mi insegna di più è l'app calyra: una foto mostra calorie e macro"
+    ],
+    "chute": "inizia dalle proteine, sono le più facili da notare"
+   },
+   "es-419": {
+    "nom": "aprender nutrición",
+    "accroche": "qué hay _de verdad_ en tu comida",
+    "colonne": [
+     "cada comida se vuelve un dato que no sabías, y a un cerebro que ama aprender le encanta",
+     "lo que más me enseña es la app calyra: una foto muestra calorías y macros"
+    ],
+    "chute": "empieza por la proteína, es la más fácil de notar"
+   },
+   "el": {
+    "nom": "να μάθεις διατροφή",
+    "accroche": "τι έχει _στ' αλήθεια_ το φαγητό σου",
+    "colonne": [
+     "κάθε γεύμα γίνεται κάτι που δεν ήξερες, κι ένας εγκέφαλος που αγαπά να μαθαίνει το λατρεύει",
+     "πιο πολλά μαθαίνω από την εφαρμογή calyra: μια φωτό δείχνει θερμίδες και μακροθρεπτικά"
+    ],
+    "chute": "ξεκίνα με την πρωτεΐνη, είναι η πιο εύκολη"
+   },
+   "tr": {
+    "nom": "beslenmeyi öğrenmek",
+    "accroche": "yemeğinde _gerçekte_ ne var",
+    "colonne": [
+     "her öğün bilmediğin bir bilgiye dönüşür, öğrenmeyi seven bir beyin günlük bilgiye bayılır",
+     "en çok calyra uygulamasından öğreniyorum: tek fotoğraf kaloriyi ve makroları gösteriyor"
+    ],
+    "chute": "proteinle başla, fark etmesi en kolayı"
+   },
+   "lv": {
+    "nom": "mācīties par uzturu",
+    "accroche": "kas _tiešām_ ir tavā ēdienā",
+    "colonne": [
+     "katra maltīte kļūst par faktu, ko nezināji, un zinātkāras smadzenes mīl ikdienas faktu",
+     "visvairāk mācos no lietotnes calyra: viena bilde rāda kalorijas un makro"
+    ],
+    "chute": "sāc ar olbaltumvielām, tās pamanīt ir vieglāk"
+   },
+   "cs": {
+    "nom": "učit se o výživě",
+    "accroche": "co je _opravdu_ v jídle",
+    "colonne": [
+     "každé jídlo se stane faktem, který jsi neznala, a učenlivý mozek miluje denní fakt",
+     "nejvíc se učím z aplikace calyra: jedna fotka ukáže kalorie a makra"
+    ],
+    "chute": "začni bílkovinami, ty se poznají nejsnáz"
    }
   },
   {

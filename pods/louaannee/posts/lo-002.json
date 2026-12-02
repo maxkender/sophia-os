@@ -1,0 +1,817 @@
+{
+ "id": "lo-002",
+ "format": "remake",
+ "compte": "thatgirlvaultco",
+ "langue_source": "en",
+ "source": {
+  "url": "https://www.tiktok.com/@thatgirlvaultco/photo/7674004340935544082",
+  "vues": 3900000,
+  "publie_le": "2026-08-14",
+  "accroche": "healthy alternatives for your cravings"
+ },
+ "titre": {
+  "fr": "des alternatives saines à tes snacks préférés",
+  "en": "healthy alternatives for your fav snacks",
+  "hu": "egészséges alternatívák a kedvenc nasijaidra",
+  "sr": "zdrave alternative za tvoje omiljene grickalice",
+  "it": "alternative sane ai tuoi snack preferiti",
+  "ro": "alternative sănătoase pentru gustările tale preferate",
+  "pt-BR": "alternativas saudáveis pros seus lanches favoritos"
+ },
+ "legendes": {
+  "fr": "des alternatives saines à tes snacks préférés 🍓\n\n#healthy #alimentationsaine #snacks #nutrition #bienetre",
+  "en": "healthy alternatives for your fav snacks 🍓\n\n#healthyfood #healthyeating #snackideas #healthysnacks #wellness",
+  "hu": "egészséges alternatívák a kedvenc nasijaidra 🍓\n\n#egészséges #egészségesétkezés #nasi #táplálkozás #életmód",
+  "sr": "zdrave alternative za tvoje omiljene grickalice 🍓\n\n#zdravahrana #ishrana #grickalice #zdravlje #recepti",
+  "it": "alternative sane ai tuoi snack preferiti 🍓\n\n#mangiaresano #healthy #snacksani #nutrizione #benessere",
+  "ro": "alternative sănătoase pentru gustările tale preferate 🍓\n\n#mancaresanatoasa #sanatos #gustarisanatoase #nutritie #wellness",
+  "pt-BR": "alternativas saudáveis pros seus lanches favoritos 🍓\n\n#alimentacaosaudavel #saudavel #lanchessaudaveis #nutricao #bemestar"
+ },
+ "musique": {
+  "titre": "original sound",
+  "url": "https://www.tiktok.com/music/original-sound-7639994017161186079"
+ },
+ "notes": "2e compte du podz (Adrien, 01/12 : « rajoute ce compte sur le podz qui met des photos de bouffe avant une dernière page sur Calyra »). Son tube « healthy alternatives for your cravings » (3,9 M vues, 14/08, 8 slides) : sur chaque slide, une envie en haut et son alternative saine en bas, chacune avec son texte blanc « Classique » de TikTok. Remake SANS IA : ses photos au pixel près (images/source/7674004340935544082) ; ses textes recalés sur sa slide dans leur police (TikTok Sans Medium), effacés par la forme de leurs lettres (refaites de la texture d'à côté, ou de leurs voisins sur un fond lisse) et réécrits à leur place, à leur taille, dans les 7 langues ; en anglais, ses textes restent les siens (ses pixels). Couverture : ses marques effacées (le « NADINECOOKS » du gobelet, le « CHRISTIAN DIOR » des lunettes, le « HYN » du sac) ; la femme a le visage caché (gobelet, lunettes), aucune célébrité. Slide 5 : l'étiquette du sachet de thé floutée ; slide 8 : le relief de marque d'un carré de chocolat flouté. Slide 9 AJOUTÉE (elle n'a pas de slide d'appli) : la page Calyra, sur une photo de la banque de l'OS (un bol saumon, riz, avocat, concombre, sur une table en bois), dans son style (texte blanc de TikTok), la vraie capture de Calyra (libellés traduits, comme lo-001), « i use the Calyra app: one photo of my plate is enough! ».",
+ "images": {
+  "images/source/7674004340935544082/1.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@thatgirlvaultco/photo/7674004340935544082",
+   "slide": 1
+  },
+  "images/source/7674004340935544082/2.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@thatgirlvaultco/photo/7674004340935544082",
+   "slide": 2
+  },
+  "images/source/7674004340935544082/3.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@thatgirlvaultco/photo/7674004340935544082",
+   "slide": 3
+  },
+  "images/source/7674004340935544082/4.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@thatgirlvaultco/photo/7674004340935544082",
+   "slide": 4
+  },
+  "images/source/7674004340935544082/5.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@thatgirlvaultco/photo/7674004340935544082",
+   "slide": 5
+  },
+  "images/source/7674004340935544082/6.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@thatgirlvaultco/photo/7674004340935544082",
+   "slide": 6
+  },
+  "images/source/7674004340935544082/7.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@thatgirlvaultco/photo/7674004340935544082",
+   "slide": 7
+  },
+  "images/source/7674004340935544082/8.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@thatgirlvaultco/photo/7674004340935544082",
+   "slide": 8
+  },
+  "images/banque/bol-saumon.jpg": {
+   "source": "banque",
+   "banque": "118fd63a-ebed-4575-9bd2-ab8285fbd8f6"
+  }
+ },
+ "slides": [
+  {
+   "image": "images/source/7674004340935544082/1.jpg",
+   "zones": [
+    {
+     "id": "nadine",
+     "type": "masque",
+     "box": [
+      448,
+      778,
+      120,
+      34
+     ]
+    },
+    {
+     "id": "lunettes",
+     "type": "masque",
+     "box": [
+      580,
+      824,
+      82,
+      26
+     ]
+    },
+    {
+     "id": "lunettes2",
+     "type": "flou",
+     "box": [
+      588,
+      820,
+      78,
+      32
+     ],
+     "doux": 3
+    },
+    {
+     "id": "sac",
+     "type": "efface",
+     "box": [
+      990,
+      1165,
+      90,
+      115
+     ],
+     "efface": "rangs"
+    },
+    {
+     "id": "t",
+     "type": "tiktok",
+     "box": [
+      236,
+      1040,
+      610,
+      150
+     ],
+     "ancien": "healthy alternatives for\nyour cravings"
+    }
+   ],
+   "fr": {
+    "t": "des alternatives saines\npour tes envies"
+   },
+   "en": {
+    "t": "healthy alternatives for\nyour cravings"
+   },
+   "hu": {
+    "t": "egészséges alternatívák\na sóvárgásaidra"
+   },
+   "sr": {
+    "t": "zdrave alternative\nza tvoje žudnje"
+   },
+   "it": {
+    "t": "alternative sane\nper le tue voglie"
+   },
+   "ro": {
+    "t": "alternative sănătoase\npentru poftele tale"
+   },
+   "pt-BR": {
+    "t": "alternativas saudáveis\npara as suas vontades"
+   }
+  },
+  {
+   "image": "images/source/7674004340935544082/2.jpg",
+   "zones": [
+    {
+     "id": "a",
+     "type": "tiktok",
+     "box": [
+      404,
+      470,
+      272,
+      108
+     ],
+     "ancien": "burger",
+     "decalage": [
+      0,
+      -95
+     ]
+    },
+    {
+     "id": "b",
+     "type": "tiktok",
+     "box": [
+      164,
+      1390,
+      752,
+      100
+     ],
+     "ancien": "homemade burger bowl",
+     "decalage": [
+      0,
+      95
+     ]
+    }
+   ],
+   "fr": {
+    "a": "burger",
+    "b": "bowl burger maison"
+   },
+   "en": {
+    "a": "burger",
+    "b": "homemade burger bowl"
+   },
+   "hu": {
+    "a": "hamburger",
+    "b": "házi hamburgersaláta"
+   },
+   "sr": {
+    "a": "burger",
+    "b": "domaća burger salata"
+   },
+   "it": {
+    "a": "hamburger",
+    "b": "burger bowl fatta in casa"
+   },
+   "ro": {
+    "a": "burger",
+    "b": "bol cu burger făcut în casă"
+   },
+   "pt-BR": {
+    "a": "hambúrguer",
+    "b": "bowl de hambúrguer caseiro"
+   }
+  },
+  {
+   "image": "images/source/7674004340935544082/3.jpg",
+   "zones": [
+    {
+     "id": "a",
+     "type": "tiktok",
+     "box": [
+      444,
+      382,
+      192,
+      100
+     ],
+     "ancien": "fries",
+     "decalage": [
+      0,
+      -95
+     ]
+    },
+    {
+     "id": "b",
+     "type": "tiktok",
+     "box": [
+      268,
+      1350,
+      544,
+      100
+     ],
+     "ancien": "sweet potato fries",
+     "decalage": [
+      0,
+      100
+     ]
+    }
+   ],
+   "fr": {
+    "a": "frites",
+    "b": "frites de patate douce"
+   },
+   "en": {
+    "a": "fries",
+    "b": "sweet potato fries"
+   },
+   "hu": {
+    "a": "sült krumpli",
+    "b": "sült édesburgonya"
+   },
+   "sr": {
+    "a": "pomfrit",
+    "b": "pomfrit od batata"
+   },
+   "it": {
+    "a": "patatine fritte",
+    "b": "patatine di patata dolce"
+   },
+   "ro": {
+    "a": "cartofi prăjiți",
+    "b": "cartofi dulci la cuptor"
+   },
+   "pt-BR": {
+    "a": "batata frita",
+    "b": "batata-doce assada"
+   }
+  },
+  {
+   "image": "images/source/7674004340935544082/4.jpg",
+   "zones": [
+    {
+     "id": "a",
+     "type": "tiktok",
+     "box": [
+      364,
+      462,
+      352,
+      116
+     ],
+     "ancien": "gummies",
+     "decalage": [
+      0,
+      110
+     ]
+    },
+    {
+     "id": "b",
+     "type": "tiktok",
+     "box": [
+      252,
+      1278,
+      584,
+      100
+     ],
+     "ancien": "frozen grapes/fruit"
+    }
+   ],
+   "fr": {
+    "a": "bonbons",
+    "b": "raisins/fruits congelés"
+   },
+   "en": {
+    "a": "gummies",
+    "b": "frozen grapes/fruit"
+   },
+   "hu": {
+    "a": "gumicukor",
+    "b": "fagyasztott szőlő/gyümölcs"
+   },
+   "sr": {
+    "a": "gumene bombone",
+    "b": "smrznuto grožđe/voće"
+   },
+   "it": {
+    "a": "caramelle gommose",
+    "b": "uva/frutta congelata"
+   },
+   "ro": {
+    "a": "jeleuri",
+    "b": "struguri/fructe congelate"
+   },
+   "pt-BR": {
+    "a": "balas de goma",
+    "b": "uva/frutas congeladas"
+   }
+  },
+  {
+   "image": "images/source/7674004340935544082/5.jpg",
+   "zones": [
+    {
+     "id": "a",
+     "type": "tiktok",
+     "box": [
+      378,
+      550,
+      324,
+      92
+     ],
+     "ancien": "bubble tea"
+    },
+    {
+     "id": "b",
+     "type": "tiktok",
+     "box": [
+      476,
+      1246,
+      128,
+      84
+     ],
+     "ancien": "tea"
+    },
+    {
+     "id": "etiquette",
+     "type": "flou",
+     "box": [
+      566,
+      1660,
+      66,
+      72
+     ],
+     "doux": 4
+    }
+   ],
+   "fr": {
+    "a": "bubble tea",
+    "b": "thé"
+   },
+   "en": {
+    "a": "bubble tea",
+    "b": "tea"
+   },
+   "hu": {
+    "a": "bubble tea",
+    "b": "tea"
+   },
+   "sr": {
+    "a": "bubble tea",
+    "b": "čaj"
+   },
+   "it": {
+    "a": "bubble tea",
+    "b": "tè"
+   },
+   "ro": {
+    "a": "bubble tea",
+    "b": "ceai"
+   },
+   "pt-BR": {
+    "a": "bubble tea",
+    "b": "chá"
+   }
+  },
+  {
+   "image": "images/source/7674004340935544082/6.jpg",
+   "zones": [
+    {
+     "id": "a",
+     "type": "tiktok",
+     "box": [
+      428,
+      438,
+      224,
+      116
+     ],
+     "ancien": "chips",
+     "decalage": [
+      0,
+      -105
+     ]
+    },
+    {
+     "id": "b",
+     "type": "tiktok",
+     "box": [
+      292,
+      1214,
+      496,
+      100
+     ],
+     "ancien": "veggies and dip",
+     "decalage": [
+      0,
+      -100
+     ]
+    }
+   ],
+   "fr": {
+    "a": "chips",
+    "b": "crudités et dip"
+   },
+   "en": {
+    "a": "chips",
+    "b": "veggies and dip"
+   },
+   "hu": {
+    "a": "chips",
+    "b": "zöldségek mártogatóssal"
+   },
+   "sr": {
+    "a": "čips",
+    "b": "povrće sa dipom"
+   },
+   "it": {
+    "a": "patatine",
+    "b": "verdure e salsa"
+   },
+   "ro": {
+    "a": "chipsuri",
+    "b": "legume cu sos"
+   },
+   "pt-BR": {
+    "a": "batata chips",
+    "b": "legumes e pastinha"
+   }
+  },
+  {
+   "image": "images/source/7674004340935544082/7.jpg",
+   "zones": [
+    {
+     "id": "a",
+     "type": "tiktok",
+     "box": [
+      340,
+      470,
+      400,
+      100
+     ],
+     "ancien": "sugary juices",
+     "pieces": [
+      {
+       "x": [
+        697,
+        760
+       ],
+       "decalage": [
+        75,
+        2
+       ]
+      }
+     ]
+    },
+    {
+     "id": "b",
+     "type": "tiktok",
+     "box": [
+      260,
+      1134,
+      560,
+      92
+     ],
+     "ancien": "fruit infused water"
+    }
+   ],
+   "fr": {
+    "a": "jus sucrés",
+    "b": "eau infusée aux fruits"
+   },
+   "en": {
+    "a": "sugary juices",
+    "b": "fruit infused water"
+   },
+   "hu": {
+    "a": "cukros üdítők",
+    "b": "gyümölcsös víz"
+   },
+   "sr": {
+    "a": "zaslađeni sokovi",
+    "b": "voda sa voćem"
+   },
+   "it": {
+    "a": "succhi zuccherati",
+    "b": "acqua aromatizzata\nalla frutta"
+   },
+   "ro": {
+    "a": "sucuri cu zahăr",
+    "b": "apă cu fructe"
+   },
+   "pt-BR": {
+    "a": "sucos adoçados",
+    "b": "água saborizada com frutas"
+   }
+  },
+  {
+   "image": "images/source/7674004340935544082/8.jpg",
+   "zones": [
+    {
+     "id": "chocolat",
+     "type": "flou",
+     "box": [
+      556,
+      232,
+      104,
+      118
+     ],
+     "doux": 3
+    },
+    {
+     "id": "a",
+     "type": "tiktok",
+     "box": [
+      196,
+      366,
+      688,
+      92
+     ],
+     "ancien": "chocolate chip cookies",
+     "decalage": [
+      0,
+      95
+     ]
+    },
+    {
+     "id": "b",
+     "type": "tiktok",
+     "box": [
+      180,
+      1334,
+      720,
+      92
+     ],
+     "ancien": "banana oatmeal cookies",
+     "decalage": [
+      0,
+      -85
+     ]
+    }
+   ],
+   "fr": {
+    "a": "cookies aux pépites\nde chocolat",
+    "b": "cookies banane\net flocons d’avoine"
+   },
+   "en": {
+    "a": "chocolate chip cookies",
+    "b": "banana oatmeal cookies"
+   },
+   "hu": {
+    "a": "csokis keksz",
+    "b": "banános zabkeksz"
+   },
+   "sr": {
+    "a": "keksići sa čokoladom",
+    "b": "keksići od banane i ovsa"
+   },
+   "it": {
+    "a": "biscotti con gocce\ndi cioccolato",
+    "b": "biscotti di avena e banana"
+   },
+   "ro": {
+    "a": "biscuiți cu ciocolată",
+    "b": "biscuiți cu banană și ovăz"
+   },
+   "pt-BR": {
+    "a": "cookies com gotas\nde chocolate",
+    "b": "cookies de banana e aveia"
+   }
+  },
+  {
+   "image": "images/banque/bol-saumon.jpg",
+   "zones": [
+    {
+     "id": "t1",
+     "type": "tiktok",
+     "box": [
+      60,
+      96,
+      960,
+      200
+     ],
+     "taille": 60
+    },
+    {
+     "id": "app",
+     "type": "calyra",
+     "box": [
+      262,
+      352,
+      556,
+      1150
+     ],
+     "rotation": 4,
+     "efface": "aucun"
+    },
+    {
+     "id": "t2",
+     "type": "tiktok",
+     "box": [
+      60,
+      1580,
+      960,
+      240
+     ],
+     "taille": 56
+    }
+   ],
+   "fr": {
+    "t1": "bonus : tracke aussi\ntes macros !",
+    "t2": "j’utilise l’appli Calyra :\nune photo de mon plat suffit !",
+    "carte": {
+     "mois": "février 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MER",
+      "JEU",
+      "VEN",
+      "SAM",
+      "DIM"
+     ],
+     "calories": "Calories",
+     "proteines": "Protéines",
+     "lipides": "Lipides",
+     "glucides": "Glucides",
+     "micronutriments": "Micronutriments",
+     "voir_tout": "Voir tout",
+     "calcium": "Calcium"
+    }
+   },
+   "en": {
+    "t1": "bonus: track your\nmacros too!",
+    "t2": "i use the Calyra app:\none photo of my plate is enough!",
+    "carte": {
+     "mois": "February 2026",
+     "jours": [
+      "MON",
+      "TUE",
+      "WED",
+      "THU",
+      "FRI",
+      "SAT",
+      "SUN"
+     ],
+     "calories": "Calories",
+     "proteines": "Protein",
+     "lipides": "Fat",
+     "glucides": "Carbs",
+     "micronutriments": "Micronutrients",
+     "voir_tout": "See all",
+     "calcium": "Calcium"
+    }
+   },
+   "hu": {
+    "t1": "bónusz: kövesd\na makróidat is!",
+    "t2": "a Calyra alkalmazást használom:\negy fotó a tányéromról elég!",
+    "carte": {
+     "mois": "2026. február",
+     "jours": [
+      "H",
+      "K",
+      "SZE",
+      "CS",
+      "P",
+      "SZO",
+      "V"
+     ],
+     "calories": "Kalória",
+     "proteines": "Fehérje",
+     "lipides": "Zsír",
+     "glucides": "Szénhidrát",
+     "micronutriments": "Mikrotápanyagok",
+     "voir_tout": "Mind",
+     "calcium": "Kalcium"
+    }
+   },
+   "sr": {
+    "t1": "bonus: prati i\nsvoje makroe!",
+    "t2": "koristim aplikaciju Calyra:\njedna fotografija tanjira je dovoljna!",
+    "carte": {
+     "mois": "februar 2026.",
+     "jours": [
+      "PON",
+      "UTO",
+      "SRE",
+      "ČET",
+      "PET",
+      "SUB",
+      "NED"
+     ],
+     "calories": "Kalorije",
+     "proteines": "Proteini",
+     "lipides": "Masti",
+     "glucides": "Ugljeni hidrati",
+     "micronutriments": "Mikronutrijenti",
+     "voir_tout": "Sve",
+     "calcium": "Kalcijum"
+    }
+   },
+   "it": {
+    "t1": "bonus: traccia anche\ni tuoi macro!",
+    "t2": "uso l’app Calyra:\nbasta una foto del mio piatto!",
+    "carte": {
+     "mois": "febbraio 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MER",
+      "GIO",
+      "VEN",
+      "SAB",
+      "DOM"
+     ],
+     "calories": "Calorie",
+     "proteines": "Proteine",
+     "lipides": "Grassi",
+     "glucides": "Carboidrati",
+     "micronutriments": "Micronutrienti",
+     "voir_tout": "Vedi tutto",
+     "calcium": "Calcio"
+    }
+   },
+   "ro": {
+    "t1": "bonus: urmărește-ți\nși macro-urile!",
+    "t2": "folosesc aplicația Calyra:\no poză cu farfuria mea e de ajuns!",
+    "carte": {
+     "mois": "februarie 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MIE",
+      "JOI",
+      "VIN",
+      "SÂM",
+      "DUM"
+     ],
+     "calories": "Calorii",
+     "proteines": "Proteine",
+     "lipides": "Grăsimi",
+     "glucides": "Carbohidrați",
+     "micronutriments": "Micronutrienți",
+     "voir_tout": "Vezi tot",
+     "calcium": "Calciu"
+    }
+   },
+   "pt-BR": {
+    "t1": "bônus: conte seus\nmacros também!",
+    "t2": "eu uso o app Calyra:\numa foto do meu prato basta!",
+    "carte": {
+     "mois": "fevereiro de 2026",
+     "jours": [
+      "SEG",
+      "TER",
+      "QUA",
+      "QUI",
+      "SEX",
+      "SÁB",
+      "DOM"
+     ],
+     "calories": "Calorias",
+     "proteines": "Proteínas",
+     "lipides": "Gorduras",
+     "glucides": "Carboidratos",
+     "micronutriments": "Micronutrientes",
+     "voir_tout": "Ver tudo",
+     "calcium": "Cálcio"
+    }
+   }
+  }
+ ]
+}

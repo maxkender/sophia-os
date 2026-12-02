@@ -6,10 +6,11 @@
 // label poste dans une seule langue, un post sans la sienne le laisserait à sec.
 // Rien n'est diffusé avant validation (à la main, ou toute seule 5 h après).
 //
-// Le label du pod (biomechanic_run) sert Atala : un deck par langue, LA slide
-// Atala (le tier « courir » : une photo de course de la banque et le logo
-// d'Atala) marquée `position_app` : une seule, ni la couverture ni la
-// dernière. Les tiers vont du pire au meilleur (F, D, C, B, A, S).
+// Le label du pod (biomechanic_run) sert Calyra depuis le 01/12 (Atala avant,
+// migration 0899) : un deck par langue, LA slide Calyra (un tier A ou S sur ce
+// qu'on mange : une photo de repas de la banque et le logo de Calyra) marquée
+// `position_app: "calyra"` : une seule, ni la couverture ni la dernière. Les
+// tiers vont du pire au meilleur (F, D, C, B, A, S). Règles : pods/CALYRA.md.
 //
 // Environnement : POD_JETON. --essai écrit le corps de la requête sur disque
 // au lieu de l'envoyer.
@@ -18,7 +19,7 @@ import { mkdirSync, readdirSync, readFileSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 import { appelPod, LANGUE_SOURCE, LANGUES, languesDuLabel, POD } from "./api.ts";
 import { metadonneesRestantes } from "./metadonnees.ts";
-import { estSlideAtala, languesCompletes, lirePost, photosSlide, RACINE, rendreSlide, textesSlide } from "./slides.ts";
+import { estSlideApp, languesCompletes, lirePost, photosSlide, RACINE, rendreSlide, textesSlide } from "./slides.ts";
 
 const args = process.argv.slice(2);
 const id = args[0];
@@ -48,18 +49,18 @@ if (incompletes.length) {
 if (!completes.includes(LANGUE_SOURCE)) throw new Error(`${id} : le deck ${LANGUE_SOURCE} n'est pas complet (titre, légende et chaque slide)`);
 if (!complement && !langues.includes(LANGUE_SOURCE)) throw new Error(`${id} : le deck ${LANGUE_SOURCE} part toujours avec un post neuf, ajoute-le à --langues`);
 if (!langues.length) throw new Error(`${id} : aucune langue à livrer`);
-// La slide Atala : une seule, ni la couverture ni la dernière, dans un des deux meilleurs tiers (A ou S).
-const atala = post.slides.flatMap((s, i) => (estSlideAtala(s) ? [i] : []));
-if (atala.length !== 1) throw new Error(`${id} : une seule slide Atala (trouvé : ${atala.map((i) => i + 1).join(", ") || "aucune"})`);
+// La slide Calyra : une seule, ni la couverture ni la dernière, dans un des deux meilleurs tiers (A ou S).
+const app = post.slides.flatMap((s, i) => (estSlideApp(s) ? [i] : []));
+if (app.length !== 1) throw new Error(`${id} : une seule slide Calyra (trouvé : ${app.map((i) => i + 1).join(", ") || "aucune"})`);
 if (post.slides[0]?.type !== "couverture") throw new Error(`${id} : la couverture d'abord`);
-if (atala[0] === post.slides.length - 1) throw new Error(`${id} : la slide Atala n'est jamais la dernière`);
+if (app[0] === post.slides.length - 1) throw new Error(`${id} : la slide Calyra n'est jamais la dernière`);
 if (post.slides.length < 8 || post.slides.length > 13) throw new Error(`${id} : 8 à 13 slides (trouvé ${post.slides.length})`);
 const ORDRE = "FDCBAS";
 for (const l of langues) {
   const tiers = post.slides.slice(1).map((s) => (s[l] as { tier?: string } | undefined)?.tier ?? "?");
   if (tiers.some((t, i) => i > 0 && ORDRE.indexOf(t) < ORDRE.indexOf(tiers[i - 1]))) throw new Error(`${id} (${l}) : les tiers vont du pire au meilleur, F → S (trouvé ${tiers.join(" ")})`);
-  const tierAtala = (post.slides[atala[0]][l] as { tier?: string } | undefined)?.tier;
-  if (!["A", "S"].includes(tierAtala ?? "")) throw new Error(`${id} (${l}) : la slide Atala (courir) est en A ou S tier (trouvé ${tierAtala})`);
+  const tierApp = (post.slides[app[0]][l] as { tier?: string } | undefined)?.tier;
+  if (!["A", "S"].includes(tierApp ?? "")) throw new Error(`${id} (${l}) : la slide Calyra est en A ou S tier (trouvé ${tierApp})`);
 }
 // Rien de médical : ni complément, ni médicament, ni dosage (ses posts en parlent, jamais les nôtres).
 const MEDICAL = /supplement|nootropic|creatine|magnesium|melatonin pill|ashwagandha|tretinoin|retinol|caffeine pill|\bmg\b|dose|dosage|prescription|nicotine|nic[o0]t!?ne|peptide|ghk|testosterone/i;
@@ -70,23 +71,25 @@ const photos = post.slides.flatMap(photosSlide);
 const sansId = photos.filter((p) => !post.banque?.[p]);
 if (sansId.length) throw new Error(`${id} : photos sans id de la banque (\`banque\` du post) : ${sansId.join(", ")}`);
 if (new Set(photos).size !== photos.length) throw new Error(`${id} : une photo sert deux fois`);
-// Atala n'est écrite que sur sa slide ; nulle part ailleurs, ni une concurrente, ni son Telegram.
-const CONCURRENTES = /telegram|link in bio|pacewell|runna|nike\s*run\s*club|\bnrc\b|couch\s*(to|2)\s*5\s*k|c25k|runkeeper|runtastic|adidas\s+running\s+app|coopah|kiprun\s+pacer|campus\s+coach|runmotion|trainingpeaks|garmin\s+coach|none\s+to\s+run|trenara|runsmart|runcoach|mapmyrun|zombies,?\s+run|run\s+with\s+hal|strava/i;
+// Calyra n'est écrite que sur sa slide ; nulle part ailleurs, ni une concurrente, ni une autre appli de l'OS, ni son Telegram (pods/CALYRA.md).
+const CONCURRENTES = /telegram|link in bio|cal\s*ai|myfitnesspal|my\s+fitness\s+pal|yazio|lifesum|foodvisor|micron|lose\s*it|noom|fatsecret|cronometer|macrofactor|atala|sophia|artura|strava|runna|t[ée]l[ée]charge|download|gratuit|\bfree\b|best app|meilleure appli|abonnement|subscription|100\s*%\s*(pr[ée]cis|accurate)|au gramme pr[èe]s|exact calories/i;
 const conc = post.slides.flatMap((s, i) => (langues.some((l) => CONCURRENTES.test(textesSlide(s, l))) || langues.some((l) => CONCURRENTES.test(post.legendes[l] ?? "")) ? [i + 1] : []));
-if (conc.length) throw new Error(`${id} : une appli concurrente d'Atala est citée (slides ${conc.join(", ")})`);
-const ailleurs = post.slides.flatMap((s, i) => (i !== atala[0] && langues.some((l) => /atala/i.test(textesSlide(s, l))) ? [i + 1] : []));
-if (ailleurs.length) throw new Error(`${id} : Atala citée hors de sa slide (${ailleurs.join(", ")})`);
-const enLegende = langues.filter((l) => /atala/i.test(post.legendes[l] ?? "") || /atala/i.test(post.titre[l] ?? ""));
-if (enLegende.length) throw new Error(`${id} : pas d'Atala dans le titre ni la légende TikTok (${enLegende.join(", ")})`);
+if (conc.length) throw new Error(`${id} : une autre appli, une formule de pub ou une promesse de précision (slides ${conc.join(", ")})`);
+const ailleurs = post.slides.flatMap((s, i) => (i !== app[0] && langues.some((l) => /calyra/i.test(textesSlide(s, l))) ? [i + 1] : []));
+if (ailleurs.length) throw new Error(`${id} : Calyra citée hors de sa slide (${ailleurs.join(", ")})`);
+const sansNom = langues.filter((l) => !/calyra/i.test(textesSlide(post.slides[app[0]], l)));
+if (sansNom.length) throw new Error(`${id} : la slide Calyra cite l'appli par son nom (${sansNom.join(", ")})`);
+const enLegende = langues.filter((l) => /calyra/i.test(post.legendes[l] ?? "") || /calyra/i.test(post.titre[l] ?? ""));
+if (enLegende.length) throw new Error(`${id} : pas de Calyra dans le titre ni la légende TikTok (${enLegende.join(", ")})`);
 
-const decks: Record<string, { hashtags: string; slides: { position: number; jpeg_base64: string; position_app?: true }[] }> = {};
+const decks: Record<string, { hashtags: string; slides: { position: number; jpeg_base64: string; position_app?: "calyra" }[] }> = {};
 for (const langue of langues) {
   const slides = [];
   for (const [i, s] of post.slides.entries()) {
     const jpeg = await rendreSlide(post, s, langue);
     const restes = metadonneesRestantes(jpeg);
     if (restes.length) throw new Error(`${langue} #${i + 1} : métadonnées ${restes.join(", ")}`);
-    slides.push({ position: i + 1, jpeg_base64: jpeg.toString("base64"), ...(estSlideAtala(s) ? { position_app: true as const } : {}) });
+    slides.push({ position: i + 1, jpeg_base64: jpeg.toString("base64"), ...(estSlideApp(s) ? { position_app: "calyra" as const } : {}) });
   }
   decks[langue] = { hashtags: post.legendes[langue], slides };
 }
@@ -121,7 +124,7 @@ const corps = {
 if (essai) {
   mkdirSync(essai, { recursive: true });
   writeFileSync(join(essai, `${id}.depot.json`), JSON.stringify(corps));
-  console.log(`${id} : écrit dans ${essai} (${Object.keys(decks).join(", ")}, slide Atala #${atala[0] + 1})`);
+  console.log(`${id} : écrit dans ${essai} (${Object.keys(decks).join(", ")}, slide Calyra #${app[0] + 1})`);
 } else {
   const r = await appelPod<{ id?: string; langues?: string[]; applications?: Record<string, string[]> }>(corps);
   if (!r.ok) throw new Error(`${id} : dépôt refusé : ${r.error}`);

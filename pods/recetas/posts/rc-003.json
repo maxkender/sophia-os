@@ -1,0 +1,550 @@
+{
+ "id": "rc-003",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@diyetteyz/photo/7626721809571794196",
+  "vues": 44200,
+  "publie_le": "2026-04-09",
+  "accroche": "Kilolu olsan ne olur sanki hepimiz insanız ye gitsin diyor ama"
+ },
+ "titre": {
+  "es": "todos dicen «tranqui, come y ya»",
+  "en": "everyone says “relax, just eat”",
+  "hu": "mindenki azt mondja: „ugyan, egyél nyugodtan”",
+  "sr": "svi kažu „ma opusti se, samo jedi”",
+  "it": "tutti dicono «ma dai, mangia e basta»",
+  "ro": "toată lumea zice „lasă, mănâncă și gata”",
+  "pt-BR": "todo mundo fala “relaxa, só come”"
+ },
+ "legendes": {
+  "es": "pequeños cambios, un plato a la vez 🤍\n\n#dieta #comidasaludable #bajardepeso #recetassanas #habitossaludables",
+  "en": "small changes, one plate at a time 🤍\n\n#healthyeating #weightloss #mealideas #healthyhabits #whatieatinaday",
+  "hu": "apró változások, tányérról tányérra 🤍\n\n#dieta #egeszseges #fogyas #receptek #egeszsegeseletmod",
+  "sr": "male promene, tanjir po tanjir 🤍\n\n#dijeta #zdravahrana #mrsavljenje #recepti #zdravenavike",
+  "it": "piccoli cambiamenti, un piatto alla volta 🤍\n\n#dieta #mangiaresano #dimagrire #ricette #abitudinisane",
+  "ro": "schimbări mici, o farfurie pe rând 🤍\n\n#dieta #mancaresanatoasa #slabire #retete #obiceiurisanatoase",
+  "pt-BR": "pequenas mudanças, um prato de cada vez 🤍\n\n#dieta #comidasaudavel #emagrecimento #receitas #habitossaudaveis"
+ },
+ "musique": {
+  "titre": "orijinal ses",
+  "url": "https://www.tiktok.com/music/orijinal-ses-7603821905070951186"
+ },
+ "notes": "Refait de rc-002 (rejeté par Adrien le 01/12 : bloc pixellisé des livres trop visible en slide 2). Même post (@diyetteyz, 44,2 k vues, 9/04), mêmes phrases et même collage Calyra à la fin. Aucun floutage : slide 2, la case des livres et du manuel (en bas à droite) remplacée par un bol saumon, avocat, concombre de la banque de l'OS (118fd63a) ; slide 1, les lettres SMEG de la bouilloire et du grille-pain effacées par retouche (zones masque), sans pixellisé. Remake SANS IA : ses collages au pixel près, sa phrase (honte du corps) réécrite sans honte du corps dans les 7 langues du palier 1. Slide 1 (02/12) : sa phrase effacée par les lettres seules (m_texte), le coin du plateau des wraps recopié le long de son bord (p_gauche), le bas recopié de dessous (p_bas, p_ama1, p_ama2) ; notre phrase en 3 lignes comme la sienne. Livré le 02/12.",
+ "images": {
+  "images/source/7626721809571794196/1.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@diyetteyz/photo/7626721809571794196",
+   "slide": 1
+  },
+  "images/source/7626721809571794196/2.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@diyetteyz/photo/7626721809571794196",
+   "slide": 2
+  },
+  "images/banque/poulet-avocat.jpg": {
+   "source": "banque",
+   "banque": "464d54b6-6c6b-42b2-91c7-3dee54074634"
+  },
+  "images/banque/yaourt-myrtilles.jpg": {
+   "source": "banque",
+   "banque": "53d14d7c-0985-4c9b-8ed7-1d2bb6a06f90"
+  },
+  "images/banque/chia-banane.jpg": {
+   "source": "banque",
+   "banque": "7a9de28d-9f23-498d-928f-83aa7abcc7e2"
+  },
+  "images/banque/salade-poulet.jpg": {
+   "source": "banque",
+   "banque": "1af85a53-3be1-4a3d-bed6-c416885daa67"
+  },
+  "images/banque/saumon-avocat-concombre.jpg": {
+   "source": "banque",
+   "banque": "118fd63a-ebed-4575-9bd2-ab8285fbd8f6"
+  }
+ },
+ "slides": [
+  {
+   "image": "images/source/7626721809571794196/1.jpg",
+   "zones": [
+    {
+     "id": "smeg",
+     "type": "masque",
+     "box": [
+      655,
+      57,
+      228,
+      66
+     ],
+     "efface": [
+      0,
+      70
+     ]
+    },
+    {
+     "id": "sm",
+     "type": "masque",
+     "box": [
+      963,
+      100,
+      112,
+      80
+     ],
+     "efface": [
+      0,
+      -95
+     ]
+    },
+    {
+     "id": "m_texte",
+     "type": "masque",
+     "box": [
+      245,
+      866,
+      595,
+      186
+     ],
+     "couleur": "cerne",
+     "coupes": [
+      540,
+      960
+     ]
+    },
+    {
+     "id": "p_gauche",
+     "type": "masque",
+     "box": [
+      240,
+      858,
+      62,
+      104
+     ],
+     "efface": [
+      -80,
+      -100
+     ],
+     "contour": [
+      200,
+      850,
+      275,
+      850,
+      300,
+      885,
+      298,
+      962,
+      200,
+      962
+     ]
+    },
+    {
+     "id": "p_bas",
+     "type": "masque",
+     "box": [
+      250,
+      962,
+      290,
+      100
+     ],
+     "efface": [
+      0,
+      95
+     ],
+     "contour": [
+      0,
+      960,
+      540,
+      960,
+      540,
+      1920,
+      0,
+      1920
+     ]
+    },
+    {
+     "id": "p_ama1",
+     "type": "masque",
+     "box": [
+      548,
+      1002,
+      58,
+      54
+     ],
+     "efface": [
+      115,
+      0
+     ],
+     "contour": [
+      540,
+      960,
+      1080,
+      960,
+      1080,
+      1920,
+      540,
+      1920
+     ]
+    },
+    {
+     "id": "p_ama2",
+     "type": "masque",
+     "box": [
+      604,
+      1002,
+      56,
+      54
+     ],
+     "efface": [
+      60,
+      0
+     ],
+     "contour": [
+      540,
+      960,
+      1080,
+      960,
+      1080,
+      1920,
+      540,
+      1920
+     ]
+    },
+    {
+     "id": "s",
+     "type": "tiktok",
+     "box": [
+      150,
+      850,
+      780,
+      215
+     ],
+     "taille": 49,
+     "coupes": [
+      540,
+      960
+     ],
+     "efface": "aucun"
+    }
+   ],
+   "es": {
+    "s": "todos dicen «tranqui,\ncome y ya, somos humanos»\npero"
+   },
+   "en": {
+    "s": "everyone says “relax,\nwe're all human, just eat”\nbut"
+   },
+   "hu": {
+    "s": "mindenki azt mondja: „ugyan,\nemberek vagyunk, egyél csak”\nde"
+   },
+   "sr": {
+    "s": "svi kažu „ma opusti se,\nsvi smo ljudi, samo jedi”\nali"
+   },
+   "it": {
+    "s": "tutti dicono «ma dai,\nsiamo umani, mangia e basta»\nma"
+   },
+   "ro": {
+    "s": "toată lumea zice „lasă,\nsuntem oameni, mănâncă și gata”\ndar"
+   },
+   "pt-BR": {
+    "s": "todo mundo fala “relaxa,\nsomos humanos, só come”\nmas"
+   }
+  },
+  {
+   "image": "images/source/7626721809571794196/2.jpg",
+   "zones": [
+    {
+     "id": "case4",
+     "type": "image",
+     "box": [
+      540,
+      960,
+      540,
+      960
+     ],
+     "src": "images/banque/saumon-avocat-concombre.jpg"
+    },
+    {
+     "id": "s",
+     "type": "tiktok",
+     "box": [
+      140,
+      870,
+      800,
+      180
+     ],
+     "taille": 49,
+     "coupes": [
+      540,
+      960
+     ],
+     "efface": "masque"
+    }
+   ],
+   "es": {
+    "s": "yo quería volver a sentirme bien conmigo misma..."
+   },
+   "en": {
+    "s": "i wanted to feel good in my body again..."
+   },
+   "hu": {
+    "s": "én újra jól akartam érezni magam a bőrömben..."
+   },
+   "sr": {
+    "s": "ja sam htela ponovo da se osećam dobro u svom telu..."
+   },
+   "it": {
+    "s": "io volevo tornare a stare bene nel mio corpo..."
+   },
+   "ro": {
+    "s": "eu voiam să mă simt din nou bine în pielea mea..."
+   },
+   "pt-BR": {
+    "s": "eu queria me sentir bem no meu corpo de novo..."
+   }
+  },
+  {
+   "ajoutee": true,
+   "taille": [
+    1080,
+    1920
+   ],
+   "zones": [
+    {
+     "id": "p1",
+     "type": "image",
+     "box": [
+      0,
+      0,
+      540,
+      960
+     ],
+     "src": "images/banque/poulet-avocat.jpg"
+    },
+    {
+     "id": "p2",
+     "type": "image",
+     "box": [
+      540,
+      0,
+      540,
+      960
+     ],
+     "src": "images/banque/yaourt-myrtilles.jpg"
+    },
+    {
+     "id": "p3",
+     "type": "image",
+     "box": [
+      0,
+      960,
+      540,
+      960
+     ],
+     "src": "images/banque/chia-banane.jpg"
+    },
+    {
+     "id": "p4",
+     "type": "image",
+     "box": [
+      540,
+      960,
+      540,
+      960
+     ],
+     "src": "images/banque/salade-poulet.jpg"
+    },
+    {
+     "id": "h",
+     "type": "tiktok",
+     "box": [
+      80,
+      240,
+      920,
+      220
+     ],
+     "taille": 52
+    },
+    {
+     "id": "app",
+     "type": "calyra",
+     "box": [
+      300,
+      520,
+      480,
+      960
+     ],
+     "rotation": -4
+    },
+    {
+     "id": "b",
+     "type": "tiktok",
+     "box": [
+      60,
+      1530,
+      960,
+      270
+     ],
+     "taille": 50
+    }
+   ],
+   "es": {
+    "h": "mi primer paso: saber qué hay en mi plato",
+    "b": "la app Calyra estima las calorías y los macros con una sola foto del plato",
+    "carte": {
+     "mois": "febrero de 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MIÉ",
+      "JUE",
+      "VIE",
+      "SÁB",
+      "DOM"
+     ],
+     "calories": "Calorías",
+     "proteines": "Proteínas",
+     "lipides": "Grasas",
+     "glucides": "Carbohidratos",
+     "micronutriments": "Micronutrientes",
+     "voir_tout": "Ver todo",
+     "calcium": "Calcio"
+    }
+   },
+   "en": {
+    "h": "my first step: knowing what’s on my plate",
+    "b": "the Calyra app estimates the calories and macros from one photo of my plate",
+    "carte": {
+     "mois": "February 2026",
+     "jours": [
+      "MON",
+      "TUE",
+      "WED",
+      "THU",
+      "FRI",
+      "SAT",
+      "SUN"
+     ],
+     "calories": "Calories",
+     "proteines": "Protein",
+     "lipides": "Fat",
+     "glucides": "Carbs",
+     "micronutriments": "Micronutrients",
+     "voir_tout": "See all",
+     "calcium": "Calcium"
+    }
+   },
+   "hu": {
+    "h": "az első lépésem: tudni, mi van a tányéromon",
+    "b": "a Calyra alkalmazás egyetlen fotóból megbecsüli a kalóriát és a makrókat",
+    "carte": {
+     "mois": "2026. február",
+     "jours": [
+      "H",
+      "K",
+      "SZE",
+      "CS",
+      "P",
+      "SZO",
+      "V"
+     ],
+     "calories": "Kalória",
+     "proteines": "Fehérje",
+     "lipides": "Zsír",
+     "glucides": "Szénhidrát",
+     "micronutriments": "Mikrotápanyagok",
+     "voir_tout": "Mind",
+     "calcium": "Kalcium"
+    }
+   },
+   "sr": {
+    "h": "moj prvi korak: da znam šta mi je u tanjiru",
+    "b": "aplikacija Calyra procenjuje kalorije i makroe iz jedne fotografije tanjira",
+    "carte": {
+     "mois": "februar 2026.",
+     "jours": [
+      "PON",
+      "UTO",
+      "SRE",
+      "ČET",
+      "PET",
+      "SUB",
+      "NED"
+     ],
+     "calories": "Kalorije",
+     "proteines": "Proteini",
+     "lipides": "Masti",
+     "glucides": "Ugljeni hidrati",
+     "micronutriments": "Mikronutrijenti",
+     "voir_tout": "Sve",
+     "calcium": "Kalcijum"
+    }
+   },
+   "it": {
+    "h": "il mio primo passo: sapere cosa c’è nel mio piatto",
+    "b": "l’app Calyra stima calorie e macro da una sola foto del piatto",
+    "carte": {
+     "mois": "febbraio 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MER",
+      "GIO",
+      "VEN",
+      "SAB",
+      "DOM"
+     ],
+     "calories": "Calorie",
+     "proteines": "Proteine",
+     "lipides": "Grassi",
+     "glucides": "Carboidrati",
+     "micronutriments": "Micronutrienti",
+     "voir_tout": "Vedi tutto",
+     "calcium": "Calcio"
+    }
+   },
+   "ro": {
+    "h": "primul meu pas: să știu ce am în farfurie",
+    "b": "aplicația Calyra estimează caloriile și macro-urile dintr-o singură poză a farfuriei",
+    "carte": {
+     "mois": "februarie 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MIE",
+      "JOI",
+      "VIN",
+      "SÂM",
+      "DUM"
+     ],
+     "calories": "Calorii",
+     "proteines": "Proteine",
+     "lipides": "Grăsimi",
+     "glucides": "Carbohidrați",
+     "micronutriments": "Micronutrienți",
+     "voir_tout": "Vezi tot",
+     "calcium": "Calciu"
+    }
+   },
+   "pt-BR": {
+    "h": "meu primeiro passo: saber o que tem no meu prato",
+    "b": "o app Calyra estima as calorias e os macros com uma foto só do prato",
+    "carte": {
+     "mois": "fevereiro de 2026",
+     "jours": [
+      "SEG",
+      "TER",
+      "QUA",
+      "QUI",
+      "SEX",
+      "SÁB",
+      "DOM"
+     ],
+     "calories": "Calorias",
+     "proteines": "Proteínas",
+     "lipides": "Gorduras",
+     "glucides": "Carboidratos",
+     "micronutriments": "Micronutrientes",
+     "voir_tout": "Ver tudo",
+     "calcium": "Cálcio"
+    }
+   }
+  }
+ ]
+}

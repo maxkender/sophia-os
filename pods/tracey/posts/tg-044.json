@@ -1,0 +1,730 @@
+{
+ "id": "tg-044",
+ "type_bleo": "full_test",
+ "titre": {
+  "en": "5 tiny wins for days your brain won't start",
+  "bg": "5 малки победи за дни, в които мозъкът не тръгва",
+  "cs": "5 malých výher na dny, kdy mozek nechce naskočit",
+  "de": "5 kleine erfolge für tage, an denen dein gehirn nicht anspringt",
+  "el": "5 μικρές νίκες για τις μέρες που το μυαλό σου δεν ξεκινά",
+  "es-419": "5 pequeñas victorias para los días en que tu cerebro no arranca",
+  "fr": "5 petites victoires pour les jours où ton cerveau ne démarre pas",
+  "hu": "5 apró győzelem, amikor nem indul be az agyad",
+  "it": "5 piccole vittorie per i giorni in cui il cervello non parte",
+  "lv": "5 mazas uzvaras dienām, kad smadzenes neiedarbojas",
+  "pt-BR": "5 pequenas vitórias para dias em que o cérebro não liga",
+  "ro": "5 mici victorii pentru zilele în care creierul nu pornește",
+  "sr": "5 malih pobeda za dane kad mozak neće da krene",
+  "tr": "beyninin çalışmadığı günler için 5 küçük zafer"
+ },
+ "legendes": {
+  "en": "#adhd #motivation #brain #focus #selfcare",
+  "bg": "#адхд #мотивация #мозък #фокус #грижазасебе",
+  "cs": "#adhd #motivace #mozek #fokus #selfcare",
+  "de": "#adhs #motivation #gehirn #fokus #selbstfürsorge",
+  "el": "#δεπυ #κινητρο #εγκεφαλος #συγκεντρωση #αυτοφροντιδα",
+  "es-419": "#tdah #motivacion #cerebro #enfoque #autocuidado",
+  "fr": "#tdah #motivation #cerveau #concentration #prendresoindesoi",
+  "hu": "#adhd #motiváció #agy #fókusz #énidő",
+  "it": "#adhd #motivazione #cervello #concentrazione #curadisé",
+  "lv": "#adhd #motivācija #smadzenes #fokuss #rūpesparsevi",
+  "pt-BR": "#tdah #motivacao #cerebro #foco #autocuidado",
+  "ro": "#adhd #motivație #creier #focus #grijădesine",
+  "sr": "#adhd #motivacija #mozak #fokus #brigaosebi",
+  "tr": "#dehb #motivasyon #beyin #odak #özbakım"
+ },
+ "musique": {
+  "titre": "original sound",
+  "url": "https://www.tiktok.com/music/original-sound-7695559841083427592"
+ },
+ "notes": "Full test (pas de post source) : « 5 tiny wins for days your brain won't start », une accroche jamais faite chez nous, au ton de @traceygreen589 (ses listes de 5). Couverture : une IRM neuve (irm-044). Slide Calyra (« a real breakfast », angle « manger plus sain », photo de repas de la banque 1eac5e50, sans logo ni « pro tip »), slide Artura sur un tableau de la banque (0bf8db12), cta Artura B. Les autres en Seedream.",
+ "banque": {
+  "images/banque/repas-044.jpg": "1eac5e50-a385-493e-85f3-04595b8f0728",
+  "images/banque/a-montagne.jpg": "0bf8db12-e5c7-45ff-99ed-70eed4686002"
+ },
+ "slides": [
+  {
+   "type": "couverture",
+   "photo": "images/photos/irm-044.jpg",
+   "en": {
+    "titre": "5 tiny wins for days your\nbrain won't start",
+    "note": "(neuroscience backed)"
+   },
+   "bg": {
+    "titre": "5 малки победи за дни, в\nкоито мозъкът не тръгва",
+    "note": "(подкрепено от невронауката)"
+   },
+   "cs": {
+    "titre": "5 malých výher na dny,\nkdy mozek nechce naskočit",
+    "note": "(podloženo neurovědou)"
+   },
+   "de": {
+    "titre": "5 kleine erfolge für tage,\nan denen nichts anspringt",
+    "note": "(neurowissenschaftlich belegt)"
+   },
+   "el": {
+    "titre": "5 μικρές νίκες όταν το\nμυαλό σου δεν ξεκινά",
+    "note": "(με βάση τη νευροεπιστήμη)"
+   },
+   "es-419": {
+    "titre": "5 pequeñas victorias cuando\ntu cerebro no arranca",
+    "note": "(respaldado por la neurociencia)"
+   },
+   "fr": {
+    "titre": "5 petites victoires quand\nton cerveau ne démarre pas",
+    "note": "(selon les neurosciences)"
+   },
+   "hu": {
+    "titre": "5 apró győzelem, amikor\nnem indul be az agyad",
+    "note": "(idegtudományi alapon)"
+   },
+   "it": {
+    "titre": "5 piccole vittorie quando\nil cervello non parte",
+    "note": "(basato sulle neuroscienze)"
+   },
+   "lv": {
+    "titre": "5 mazas uzvaras dienām,\nkad smadzenes neiedarbojas",
+    "note": "(balstīts neirozinātnē)"
+   },
+   "pt-BR": {
+    "titre": "5 pequenas vitórias para dias\nem que o cérebro não liga",
+    "note": "(baseado em neurociência)"
+   },
+   "ro": {
+    "titre": "5 mici victorii pentru zilele\nîn care creierul nu pornește",
+    "note": "(susținut de neuroștiință)"
+   },
+   "sr": {
+    "titre": "5 malih pobeda za dane\nkad mozak neće da krene",
+    "note": "(potvrđeno neuronaukom)"
+   },
+   "tr": {
+    "titre": "beyninin çalışmadığı günler\niçin 5 küçük zafer",
+    "note": "(nörobilim destekli)"
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/fenetre.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "open a window",
+    "accroche": "the _easiest_ first step",
+    "colonne": [
+     "fresh air and daylight are a small signal that the day has started, without asking anything of you"
+    ],
+    "chute": "open it before you even check your phone"
+   },
+   "bg": {
+    "nom": "отвори прозорец",
+    "accroche": "_най-лесната_ първа стъпка",
+    "colonne": [
+     "свежият въздух и дневната светлина са малък знак, че денят е започнал, без да искат нищо от теб"
+    ],
+    "chute": "отвори го, преди да погледнеш телефона"
+   },
+   "cs": {
+    "nom": "otevři okno",
+    "accroche": "ten _nejjednodušší_ první krok",
+    "colonne": [
+     "čerstvý vzduch a denní světlo jsou malý signál, že den začal, a nic po tobě nechtějí"
+    ],
+    "chute": "otevři ho, ještě než se podíváš do telefonu"
+   },
+   "de": {
+    "nom": "öffne ein fenster",
+    "accroche": "der _leichteste_ erste schritt",
+    "colonne": [
+     "frische luft und tageslicht sind ein kleines signal, dass der tag begonnen hat, ohne etwas von dir zu wollen"
+    ],
+    "chute": "öffne es, bevor du aufs handy schaust"
+   },
+   "el": {
+    "nom": "άνοιξε ένα παράθυρο",
+    "accroche": "το _πιο εύκολο_ πρώτο βήμα",
+    "colonne": [
+     "ο φρέσκος αέρας και το φως της μέρας δείχνουν ότι η μέρα ξεκίνησε, χωρίς να σου ζητούν τίποτα"
+    ],
+    "chute": "άνοιξέ το πριν κοιτάξεις καν το κινητό"
+   },
+   "es-419": {
+    "nom": "abrir una ventana",
+    "accroche": "el primer paso _más fácil_",
+    "colonne": [
+     "el aire fresco y la luz del día son una señal de que el día empezó, sin pedirte nada"
+    ],
+    "chute": "ábrela antes de revisar el celular"
+   },
+   "fr": {
+    "nom": "ouvrir une fenêtre",
+    "accroche": "le premier pas _le plus facile_",
+    "colonne": [
+     "l'air frais et la lumière du jour disent que la journée a commencé, sans rien te demander"
+    ],
+    "chute": "ouvre-la avant même de regarder ton téléphone"
+   },
+   "hu": {
+    "nom": "nyiss ablakot",
+    "accroche": "a _legkönnyebb_ első lépés",
+    "colonne": [
+     "a friss levegő és a napfény kis jel, hogy elkezdődött a nap, anélkül hogy bármit kérne tőled"
+    ],
+    "chute": "nyisd ki, mielőtt a telefonodra néznél"
+   },
+   "it": {
+    "nom": "aprire una finestra",
+    "accroche": "il primo passo _più facile_",
+    "colonne": [
+     "aria fresca e luce del giorno sono un piccolo segnale che la giornata è iniziata, senza chiederti niente"
+    ],
+    "chute": "aprila prima ancora di guardare il telefono"
+   },
+   "lv": {
+    "nom": "atver logu",
+    "accroche": "_vieglākais_ pirmais solis",
+    "colonne": [
+     "svaigs gaiss un dienasgaisma ir mazs signāls, ka diena ir sākusies, neko no tevis neprasot"
+    ],
+    "chute": "atver to, pirms vēl paskaties telefonā"
+   },
+   "pt-BR": {
+    "nom": "abra uma janela",
+    "accroche": "o primeiro passo _mais fácil_",
+    "colonne": [
+     "ar fresco e luz do dia são um pequeno sinal de que o dia começou, sem pedir nada de você"
+    ],
+    "chute": "abra antes mesmo de olhar o celular"
+   },
+   "ro": {
+    "nom": "deschide o fereastră",
+    "accroche": "_cel mai ușor_ prim pas",
+    "colonne": [
+     "aerul proaspăt și lumina zilei sunt un mic semn că ziua a început, fără să-ți ceară nimic"
+    ],
+    "chute": "deschide-o înainte să te uiți pe telefon"
+   },
+   "sr": {
+    "nom": "otvori prozor",
+    "accroche": "_najlakši_ prvi korak",
+    "colonne": [
+     "svež vazduh i dnevno svetlo su mali znak da je dan počeo, a ništa ne traže od tebe"
+    ],
+    "chute": "otvori ga pre nego što pogledaš telefon"
+   },
+   "tr": {
+    "nom": "bir pencere aç",
+    "accroche": "_en kolay_ ilk adım",
+    "colonne": [
+     "temiz hava ve gün ışığı, senden hiçbir şey istemeden günün başladığını gösteren küçük bir işaret"
+    ],
+    "chute": "telefonuna bakmadan önce aç"
+   }
+  },
+  {
+   "type": "calyra",
+   "photo": "images/banque/repas-044.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "a real breakfast",
+    "accroche": "fuel _before_ the to-do list",
+    "colonne": [
+     "a breakfast with protein and fruit gives a stuck brain steady energy instead of a coffee spike",
+     "i snap my breakfast with the calyra app and check there's enough protein in it"
+    ],
+    "chute": "yogurt, fruit, nuts, done in three minutes"
+   },
+   "bg": {
+    "nom": "истинска закуска",
+    "accroche": "гориво _преди_ списъка със задачи",
+    "colonne": [
+     "закуска с протеин и плод дава на заседнал мозък стабилна енергия вместо скок от кафе",
+     "снимам закуската си с приложението calyra и проверявам дали има достатъчно протеин"
+    ],
+    "chute": "кисело мляко, плод, ядки, готово за три минути"
+   },
+   "cs": {
+    "nom": "pořádná snídaně",
+    "accroche": "energie _před_ seznamem úkolů",
+    "colonne": [
+     "snídaně s bílkovinami a ovocem dá zaseknutému mozku stálou energii místo kofeinové špičky",
+     "snídani si fotím v aplikaci calyra a kontroluju, jestli má dost bílkovin"
+    ],
+    "chute": "jogurt, ovoce, ořechy, hotovo za tři minuty"
+   },
+   "de": {
+    "nom": "ein echtes frühstück",
+    "accroche": "energie _vor_ der _to-do-liste_",
+    "colonne": [
+     "ein frühstück mit protein und obst gibt einem festgefahrenen gehirn ruhige energie statt einer kaffeespitze",
+     "ich fotografiere mein frühstück mit der calyra-app und schaue, ob genug protein drin ist"
+    ],
+    "chute": "joghurt, obst, nüsse, in drei minuten fertig"
+   },
+   "el": {
+    "nom": "ένα κανονικό πρωινό",
+    "accroche": "ενέργεια _πριν_ τη λίστα",
+    "colonne": [
+     "ένα πρωινό με πρωτεΐνη και φρούτα δίνει σε ένα κολλημένο μυαλό σταθερή ενέργεια, όχι κορυφή από καφέ",
+     "φωτογραφίζω το πρωινό μου με την εφαρμογή calyra και ελέγχω ότι έχει αρκετή πρωτεΐνη"
+    ],
+    "chute": "γιαούρτι, φρούτα, ξηροί καρποί σε τρία λεπτά"
+   },
+   "es-419": {
+    "nom": "un desayuno de verdad",
+    "accroche": "energía _antes_ de la lista",
+    "colonne": [
+     "un desayuno con proteína y fruta le da a un cerebro trabado energía estable, no un pico de café",
+     "le tomo foto a mi desayuno con la app calyra y reviso que tenga suficiente proteína"
+    ],
+    "chute": "yogur, fruta y nueces, listo en tres minutos"
+   },
+   "fr": {
+    "nom": "un vrai petit-déj",
+    "accroche": "du carburant _avant_ la liste",
+    "colonne": [
+     "un petit-déj avec des protéines et des fruits donne une énergie stable à un cerveau bloqué, pas un pic de café",
+     "je prends mon petit-déj en photo avec l'appli calyra pour vérifier qu'il y a assez de protéines"
+    ],
+    "chute": "yaourt, fruits, noix, prêt en trois minutes"
+   },
+   "hu": {
+    "nom": "egy rendes reggeli",
+    "accroche": "üzemanyag a _teendők_ _előtt_",
+    "colonne": [
+     "egy fehérjés, gyümölcsös reggeli egyenletes energiát ad a megakadt agynak a kávés csúcs helyett",
+     "a reggelimet a calyra alkalmazással fotózom, és megnézem, van-e benne elég fehérje"
+    ],
+    "chute": "joghurt, gyümölcs, dió, három perc alatt kész"
+   },
+   "it": {
+    "nom": "una vera colazione",
+    "accroche": "energia _prima_ della lista",
+    "colonne": [
+     "una colazione con proteine e frutta dà a un cervello bloccato energia stabile, non un picco di caffè",
+     "fotografo la colazione con l'app calyra e controllo che ci siano abbastanza proteine"
+    ],
+    "chute": "yogurt, frutta, noci, pronta in tre minuti"
+   },
+   "lv": {
+    "nom": "īstas brokastis",
+    "accroche": "enerģija _pirms_ darbu saraksta",
+    "colonne": [
+     "brokastis ar olbaltumvielām un augļiem dod iestrēgušām smadzenēm vienmērīgu enerģiju, nevis kafijas lēcienu",
+     "es nofotografēju brokastis ar lietotni calyra un pārbaudu, vai tajās pietiek olbaltumvielu"
+    ],
+    "chute": "jogurts, augļi, rieksti, gatavs trīs minūtēs"
+   },
+   "pt-BR": {
+    "nom": "um café da manhã de verdade",
+    "accroche": "combustível _antes_ da _lista_",
+    "colonne": [
+     "um café da manhã com proteína e fruta dá energia estável a um cérebro travado, em vez do pico do café",
+     "fotografo meu café da manhã com o app calyra e vejo se tem proteína suficiente"
+    ],
+    "chute": "iogurte, fruta, castanhas, pronto em três minutos"
+   },
+   "ro": {
+    "nom": "un mic dejun adevărat",
+    "accroche": "energie _înainte_ de listă",
+    "colonne": [
+     "un mic dejun cu proteine și fructe dă unui creier blocat energie constantă în loc de vârful de la cafea",
+     "îmi fotografiez micul dejun cu aplicația calyra și verific dacă are destulă proteină"
+    ],
+    "chute": "iaurt, fructe, nuci, gata în trei minute"
+   },
+   "sr": {
+    "nom": "pravi doručak",
+    "accroche": "gorivo _pre_ liste _zadataka_",
+    "colonne": [
+     "doručak sa proteinima i voćem daje zaglavljenom mozgu stabilnu energiju umesto skoka od kafe",
+     "slikam doručak aplikacijom calyra i proverim da li ima dovoljno proteina"
+    ],
+    "chute": "jogurt, voće, orašasti plodovi, gotovo za tri minuta"
+   },
+   "tr": {
+    "nom": "gerçek bir kahvaltı",
+    "accroche": "yapılacaklar _listesinden_ önce yakıt",
+    "colonne": [
+     "protein ve meyveli bir kahvaltı takılmış bir beyne kahve sıçraması yerine dengeli enerji verir",
+     "kahvaltımı calyra uygulamasıyla çekip yeterince protein var mı diye bakıyorum"
+    ],
+    "chute": "yoğurt, meyve, kuruyemiş, üç dakikada hazır"
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/lit-fait.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "make your bed",
+    "accroche": "one thing _already done_",
+    "colonne": [
+     "a finished task in the first five minutes gives your brain proof that today can move"
+    ],
+    "chute": "just pull the cover up, it counts"
+   },
+   "bg": {
+    "nom": "оправи леглото",
+    "accroche": "едно нещо _вече_ _готово_",
+    "colonne": [
+     "завършена задача в първите пет минути дава на мозъка доказателство, че днес може да тръгне"
+    ],
+    "chute": "просто дръпни завивката, брои се"
+   },
+   "cs": {
+    "nom": "ustel si postel",
+    "accroche": "jedna věc _už hotová_",
+    "colonne": [
+     "dokončený úkol v prvních pěti minutách dá mozku důkaz, že se dnes dá pohnout"
+    ],
+    "chute": "stačí přetáhnout deku, počítá se to"
+   },
+   "de": {
+    "nom": "mach dein bett",
+    "accroche": "eine sache _schon erledigt_",
+    "colonne": [
+     "eine erledigte aufgabe in den ersten fünf minuten zeigt deinem gehirn, dass der tag vorangehen kann"
+    ],
+    "chute": "zieh einfach die decke hoch, das zählt"
+   },
+   "el": {
+    "nom": "στρώσε το κρεβάτι",
+    "accroche": "κάτι _ήδη έτοιμο_",
+    "colonne": [
+     "μια δουλειά τελειωμένη στα πρώτα πέντε λεπτά αποδεικνύει στο μυαλό ότι η μέρα μπορεί να προχωρήσει"
+    ],
+    "chute": "απλώς τράβα το πάπλωμα, μετράει"
+   },
+   "es-419": {
+    "nom": "tender la cama",
+    "accroche": "algo _ya hecho_",
+    "colonne": [
+     "una tarea terminada en los primeros cinco minutos le demuestra a tu cerebro que hoy sí se puede avanzar"
+    ],
+    "chute": "solo sube la cobija, cuenta"
+   },
+   "fr": {
+    "nom": "faire ton lit",
+    "accroche": "une chose _déjà faite_",
+    "colonne": [
+     "une tâche finie dans les cinq premières minutes prouve à ton cerveau que la journée peut avancer"
+    ],
+    "chute": "remonte juste la couette, ça compte"
+   },
+   "hu": {
+    "nom": "vesd be az ágyad",
+    "accroche": "egy dolog _már kész_",
+    "colonne": [
+     "egy befejezett feladat az első öt percben bizonyítja az agyadnak, hogy a nap tud haladni"
+    ],
+    "chute": "csak húzd fel a takarót, az is számít"
+   },
+   "it": {
+    "nom": "rifare il letto",
+    "accroche": "una cosa _già fatta_",
+    "colonne": [
+     "un compito finito nei primi cinque minuti dimostra al cervello che oggi si può andare avanti"
+    ],
+    "chute": "tira su la coperta e basta, conta"
+   },
+   "lv": {
+    "nom": "saklāj gultu",
+    "accroche": "viena lieta _jau padarīta_",
+    "colonne": [
+     "pabeigts darbs pirmajās piecās minūtēs dod smadzenēm pierādījumu, ka šodien var kustēties"
+    ],
+    "chute": "vienkārši pavelc segu augšā, tas skaitās"
+   },
+   "pt-BR": {
+    "nom": "arrume a cama",
+    "accroche": "uma coisa _já feita_",
+    "colonne": [
+     "uma tarefa concluída nos primeiros cinco minutos prova ao cérebro que o dia pode andar"
+    ],
+    "chute": "só puxe o lençol, já conta"
+   },
+   "ro": {
+    "nom": "fă-ți patul",
+    "accroche": "un lucru _deja_ _făcut_",
+    "colonne": [
+     "o sarcină terminată în primele cinci minute îi dă creierului dovada că ziua poate porni"
+    ],
+    "chute": "doar trage pătura, contează"
+   },
+   "sr": {
+    "nom": "namesti krevet",
+    "accroche": "jedna stvar je _već gotova_",
+    "colonne": [
+     "završen zadatak u prvih pet minuta daje mozgu dokaz da dan može da krene"
+    ],
+    "chute": "samo povuci pokrivač, i to se računa"
+   },
+   "tr": {
+    "nom": "yatağını topla",
+    "accroche": "bir iş _çoktan_ _bitti_",
+    "colonne": [
+     "ilk beş dakikada biten bir iş, beynine bugünün ilerleyebileceğinin kanıtını verir"
+    ],
+    "chute": "yorganı çekmen yeter, sayılır"
+   }
+  },
+  {
+   "type": "artura",
+   "photo": "images/banque/a-montagne.jpg",
+   "cadrage": {
+    "y": 0.4
+   },
+   "en": {
+    "nom": "one painting with your coffee",
+    "accroche": "a _view_ that asks _nothing_",
+    "colonne": [
+     "one calm painting with your first coffee is a quiet start that still feels like learning something",
+     "_pro tip_: artura gives me one painting a day and the story behind it, in a few minutes"
+    ],
+    "chute": "one painting, one coffee, then the first task"
+   },
+   "bg": {
+    "nom": "една картина с кафето",
+    "accroche": "_гледка_, която не иска _нищо_",
+    "colonne": [
+     "една спокойна картина с първото кафе е тихо начало, което пак е като да научиш нещо",
+     "_съвет_: artura ми дава по една картина на ден и историята зад нея, за няколко минути"
+    ],
+    "chute": "една картина, едно кафе, после първата задача"
+   },
+   "cs": {
+    "nom": "jeden obraz ke kávě",
+    "accroche": "_výhled_, který nic _nechce_",
+    "colonne": [
+     "jeden klidný obraz k první kávě je tichý začátek, při kterém se přesto něco dozvíš",
+     "_tip_: aplikace artura mi každý den dá jeden obraz a příběh za ním, za pár minut"
+    ],
+    "chute": "jeden obraz, jedna káva, pak první úkol"
+   },
+   "de": {
+    "nom": "ein gemälde zum kaffee",
+    "accroche": "ein _blick_, der _nichts_ verlangt",
+    "colonne": [
+     "ein ruhiges gemälde zum ersten kaffee ist ein stiller start, der sich trotzdem nach lernen anfühlt",
+     "_pro tipp_: artura zeigt mir jeden tag ein gemälde und die geschichte dahinter, in ein paar minuten"
+    ],
+    "chute": "ein gemälde, ein kaffee, dann die erste aufgabe"
+   },
+   "el": {
+    "nom": "ένας πίνακας με τον καφέ",
+    "accroche": "μια _θέα_ που δεν ζητά _τίποτα_",
+    "colonne": [
+     "ένας ήρεμος πίνακας με τον πρώτο καφέ είναι ένα ήσυχο ξεκίνημα που σου μαθαίνει και κάτι",
+     "_μικρό tip_: το artura μου δίνει έναν πίνακα τη μέρα και την ιστορία του, σε λίγα λεπτά"
+    ],
+    "chute": "ένας πίνακας, ένας καφές και μετά η πρώτη δουλειά"
+   },
+   "es-419": {
+    "nom": "una pintura con tu café",
+    "accroche": "una _vista_ que no pide _nada_",
+    "colonne": [
+     "una pintura tranquila con tu primer café es un inicio calmado en el que igual aprendes algo",
+     "_tip extra_: artura me da una pintura al día y la historia detrás, en pocos minutos"
+    ],
+    "chute": "una pintura, un café y luego la primera tarea"
+   },
+   "fr": {
+    "nom": "un tableau avec ton café",
+    "accroche": "une _vue_ qui ne demande _rien_",
+    "colonne": [
+     "un tableau calme avec ton premier café, c'est un début tranquille où tu apprends quand même quelque chose",
+     "_petite astuce_: artura me donne un tableau par jour et son histoire, en quelques minutes"
+    ],
+    "chute": "un tableau, un café, puis la première tâche"
+   },
+   "hu": {
+    "nom": "egy festmény a kávé mellé",
+    "accroche": "egy _látvány_, ami _semmit_ sem kér",
+    "colonne": [
+     "egy nyugodt festmény az első kávé mellett csendes kezdés, ami mégis tanulásnak érződik",
+     "_pro tip_: az artura minden nap ad egy festményt és a mögötte álló történetet, pár perc alatt"
+    ],
+    "chute": "egy festmény, egy kávé, aztán az első feladat"
+   },
+   "it": {
+    "nom": "un dipinto col caffè",
+    "accroche": "una _vista_ che non chiede _niente_",
+    "colonne": [
+     "un dipinto calmo col primo caffè è un inizio tranquillo in cui impari comunque qualcosa",
+     "_piccolo consiglio_: artura mi dà un dipinto al giorno e la sua storia, in pochi minuti"
+    ],
+    "chute": "un dipinto, un caffè, poi il primo compito"
+   },
+   "lv": {
+    "nom": "viena glezna ar kafiju",
+    "accroche": "_skats_, kas neko _neprasa_",
+    "colonne": [
+     "viena mierīga glezna ar pirmo kafiju ir kluss sākums, kas tomēr liek kaut ko uzzināt",
+     "_padoms_: lietotne artura man katru dienu dod vienu gleznu un tās stāstu, dažās minūtēs"
+    ],
+    "chute": "viena glezna, viena kafija, tad pirmais darbs"
+   },
+   "pt-BR": {
+    "nom": "uma pintura com o seu café",
+    "accroche": "uma _vista_ que não pede _nada_",
+    "colonne": [
+     "uma pintura calma com o primeiro café é um começo tranquilo que ainda parece aprender algo",
+     "_dica_: o artura me dá uma pintura por dia e a história por trás dela, em poucos minutos"
+    ],
+    "chute": "uma pintura, um café, depois a primeira tarefa"
+   },
+   "ro": {
+    "nom": "un tablou la cafea",
+    "accroche": "o _priveliște_ care nu cere _nimic_",
+    "colonne": [
+     "un tablou liniștit la prima cafea e un început calm care tot pare că înveți ceva",
+     "_sfat_: aplicația artura îmi dă un tablou pe zi și povestea din spatele lui, în câteva minute"
+    ],
+    "chute": "un tablou, o cafea, apoi prima sarcină"
+   },
+   "sr": {
+    "nom": "jedna slika uz kafu",
+    "accroche": "_pogled_ koji ne traži _ništa_",
+    "colonne": [
+     "jedna mirna slika uz prvu kafu je tih početak koji se ipak oseća kao učenje",
+     "_pro tip_: aplikacija artura mi svaki dan da jednu sliku i priču iza nje, za par minuta"
+    ],
+    "chute": "jedna slika, jedna kafa, pa prvi zadatak"
+   },
+   "tr": {
+    "nom": "kahveyle bir tablo",
+    "accroche": "hiçbir şey _istemeyen_ bir _manzara_",
+    "colonne": [
+     "ilk kahvenle sakin bir tablo, yine de bir şey öğreniyormuş gibi hissettiren sessiz bir başlangıç",
+     "_ipucu_: artura uygulaması bana her gün bir tablo ve arkasındaki hikayeyi birkaç dakikada veriyor"
+    ],
+    "chute": "bir tablo, bir kahve, sonra ilk iş"
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/arrosage.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "a two-minute task",
+    "accroche": "water _one plant_",
+    "colonne": [
+     "a tiny task with a clear end gets your brain moving, and bigger tasks feel easier right after"
+    ],
+    "chute": "pick something you can finish before the kettle boils"
+   },
+   "bg": {
+    "nom": "задача за две минути",
+    "accroche": "полей _едно_ _цвете_",
+    "colonne": [
+     "малка задача с ясен край раздвижва мозъка, а по-големите изглеждат по-лесни веднага след това"
+    ],
+    "chute": "избери нещо, което свършваш, преди да заври чайникът"
+   },
+   "cs": {
+    "nom": "úkol na dvě minuty",
+    "accroche": "zalij _jednu kytku_",
+    "colonne": [
+     "malý úkol s jasným koncem rozhýbe mozek a větší úkoly pak hned působí snadněji"
+    ],
+    "chute": "vyber něco, co stihneš, než se uvaří voda"
+   },
+   "de": {
+    "nom": "eine aufgabe von zwei minuten",
+    "accroche": "gieß _eine pflanze_",
+    "colonne": [
+     "eine kleine aufgabe mit klarem ende bringt dein gehirn in gang, danach wirken größere leichter"
+    ],
+    "chute": "nimm etwas, das fertig ist, bevor das wasser kocht"
+   },
+   "el": {
+    "nom": "μια δουλειά δύο λεπτών",
+    "accroche": "πότισε _ένα φυτό_",
+    "colonne": [
+     "μια μικρή δουλειά με καθαρό τέλος βάζει το μυαλό σε κίνηση, και οι μεγάλες μοιάζουν πιο εύκολες μετά"
+    ],
+    "chute": "διάλεξε κάτι που τελειώνει πριν βράσει το νερό"
+   },
+   "es-419": {
+    "nom": "una tarea de dos minutos",
+    "accroche": "riega _una planta_",
+    "colonne": [
+     "una tarea chiquita con un final claro pone a andar tu cerebro, y las grandes se sienten más fáciles después"
+    ],
+    "chute": "elige algo que termines antes de que hierva el agua"
+   },
+   "fr": {
+    "nom": "une tâche de deux minutes",
+    "accroche": "arrose _une plante_",
+    "colonne": [
+     "une mini tâche avec une fin claire met ton cerveau en route, et les grosses semblent plus faciles juste après"
+    ],
+    "chute": "choisis un truc fini avant que l'eau ne bouille"
+   },
+   "hu": {
+    "nom": "egy kétperces feladat",
+    "accroche": "locsolj meg _egy növényt_",
+    "colonne": [
+     "egy apró feladat, aminek világos vége van, beindítja az agyad, és utána a nagyobbak is könnyebbek"
+    ],
+    "chute": "válassz valamit, amit befejezel, mire felforr a víz"
+   },
+   "it": {
+    "nom": "un compito da due minuti",
+    "accroche": "annaffia _una pianta_",
+    "colonne": [
+     "un piccolo compito con una fine chiara mette in moto il cervello, e quelli grandi sembrano più facili subito dopo"
+    ],
+    "chute": "scegli qualcosa da finire prima che l'acqua bolla"
+   },
+   "lv": {
+    "nom": "divu minūšu darbs",
+    "accroche": "aplej _vienu augu_",
+    "colonne": [
+     "mazs darbs ar skaidru beigām iekustina smadzenes, un lielāki darbi uzreiz pēc tam šķiet vieglāki"
+    ],
+    "chute": "izvēlies ko tādu, ko paspēj, pirms uzvārās tējkanna"
+   },
+   "pt-BR": {
+    "nom": "uma tarefa de dois minutos",
+    "accroche": "regue _uma planta_",
+    "colonne": [
+     "uma tarefa pequena com fim claro põe o cérebro em movimento, e as maiores parecem mais fáceis depois"
+    ],
+    "chute": "escolha algo que termine antes da água ferver"
+   },
+   "ro": {
+    "nom": "o sarcină de două minute",
+    "accroche": "udă _o_ _plantă_",
+    "colonne": [
+     "o sarcină mică cu un final clar pune creierul în mișcare, iar cele mari par mai ușoare imediat după"
+    ],
+    "chute": "alege ceva ce termini până fierbe ceainicul"
+   },
+   "sr": {
+    "nom": "zadatak od dva minuta",
+    "accroche": "zalij _jednu biljku_",
+    "colonne": [
+     "mali zadatak sa jasnim krajem pokreće mozak, a veći zadaci posle deluju lakše"
+    ],
+    "chute": "izaberi nešto što završiš pre nego što voda provri"
+   },
+   "tr": {
+    "nom": "iki dakikalık bir iş",
+    "accroche": "_bir_ _bitkiyi_ sula",
+    "colonne": [
+     "net bir sonu olan küçük bir iş beynini harekete geçirir, büyük işler hemen sonra daha kolay gelir"
+    ],
+    "chute": "çaydanlık kaynamadan bitirebileceğin bir şey seç"
+   }
+  }
+ ]
+}

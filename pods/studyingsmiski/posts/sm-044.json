@@ -1,0 +1,432 @@
+{
+ "id": "sm-044",
+ "type_bleo": "full_test",
+ "musique": {
+  "titre": "Cute Circus",
+  "url": "https://www.tiktok.com/music/cute-circus-7015613917703440386"
+ },
+ "notes": "Full test du 02/12 (pods/ROUTINE.md §5.4) : accroche jamais faite chez nous, au format de ses listes d'applis (cartes en timbre, son ciel, stickers, bulle) : « apps that feel like a warm blanket ». Sophia en 2e carte (slide 3, cta B), ni première ni dernière. Angle de placement du label (sinon : une vie douce, lente et curieuse) appliqué à la bulle ; la phrase de la carte reste celle de l'AGENT.md. Autres applis douces, lues sur leur fiche App Store : Nonogram.com (jeu de logique), Structured (agenda visuel), Sleep Cycle (réveil intelligent). Toutes sur l'App Store des 10 pays et sur Android (lookup iTunes du 20 et du 21/11). Musique : la sienne de son post à 210 k.",
+ "titre": {
+  "en": "apps that feel like a warm blanket",
+  "fr": "les applis qui font l'effet d'un plaid tout chaud",
+  "es": "apps que se sienten como una manta calentita",
+  "es-419": "apps que se sienten como una cobija calientita",
+  "it": "app che sembrano una coperta calda",
+  "tr": "sıcak bir battaniye gibi hissettiren uygulamalar",
+  "pt-BR": "apps que parecem um cobertor quentinho",
+  "de": "apps, die sich wie eine warme decke anfühlen",
+  "sl": "aplikacije, ki so kot topla odeja",
+  "hu": "appok, amik olyanok, mint egy meleg takaró"
+ },
+ "legendes": {
+  "en": "soft apps for cold december days 🧸☁️ #studytok #studytips #academicweapon #studentlife #college",
+  "fr": "des applis douces pour les jours froids de décembre 🧸☁️ #studytok #etudiante #conseilsetudes #fac #academicweapon",
+  "es": "apps suaves para los días fríos de diciembre 🧸☁️ #studytok #estudiar #universidad #consejosdeestudio #academicweapon",
+  "es-419": "apps suaves para los días fríos de diciembre 🧸☁️ #studytok #estudiar #universidad #tipsdeestudio #academicweapon",
+  "it": "app morbide per i giorni freddi di dicembre 🧸☁️ #studytok #studiare #università #consiglistudio #academicweapon",
+  "tr": "soğuk aralık günleri için yumuşacık uygulamalar 🧸☁️ #studytok #derscalis #üniversite #öğrenci #academicweapon",
+  "pt-BR": "apps fofos pros dias frios de dezembro 🧸☁️ #studytok #estudos #faculdade #dicasdeestudo #academicweapon",
+  "de": "sanfte apps für kalte dezembertage 🧸☁️ #studytok #lernen #studium #lerntipps #academicweapon",
+  "sl": "nežne aplikacije za mrzle decembrske dni 🧸☁️ #studytok #učenje #študij #faks #academicweapon",
+  "hu": "puha appok a hideg decemberi napokra 🧸☁️ #studytok #tanulás #egyetem #tanulásitippek #academicweapon"
+ },
+ "slides": [
+  {
+   "type": "couverture",
+   "fond": "images/fonds/ciel.jpg",
+   "titre_largeur": 480,
+   "elements": [
+    {
+     "type": "sticker",
+     "image": "images/stickers/bougie.png",
+     "x": 40,
+     "y": 150,
+     "l": 200,
+     "rotation": -8
+    },
+    {
+     "type": "sticker",
+     "image": "images/stickers/matcha.png",
+     "x": 830,
+     "y": 130,
+     "l": 180,
+     "rotation": 10
+    },
+    {
+     "type": "sticker",
+     "image": "images/stickers/grenouille-2.png",
+     "x": 30,
+     "y": 730,
+     "l": 280,
+     "rotation": -6
+    },
+    {
+     "type": "sticker",
+     "image": "images/stickers/chat.png",
+     "x": 800,
+     "y": 720,
+     "l": 230,
+     "rotation": 6
+    }
+   ],
+   "en": {
+    "titre": "apps that feel\nlike a warm\nblanket",
+    "sous": "cozy season\nedition"
+   },
+   "fr": {
+    "titre": "les applis\nqui font l'effet\nd'un plaid",
+    "sous": "spécial\nsaison cosy"
+   },
+   "es": {
+    "titre": "apps que se\nsienten como\nuna manta",
+    "sous": "edición\ntemporada cozy"
+   },
+   "es-419": {
+    "titre": "apps que se\nsienten como\nuna cobija",
+    "sous": "edición\ntemporada cozy"
+   },
+   "it": {
+    "titre": "app che\nsembrano una\ncoperta calda",
+    "sous": "edizione\nstagione cozy"
+   },
+   "tr": {
+    "titre": "battaniye\ngibi\nuygulamalar",
+    "sous": "cozy sezon\nversiyonu"
+   },
+   "pt-BR": {
+    "titre": "apps que\nparecem um\ncobertor",
+    "sous": "edição\nestação cozy"
+   },
+   "de": {
+    "titre": "apps wie eine\nwarme decke",
+    "sous": "cozy\nedition"
+   },
+   "sl": {
+    "titre": "aplikacije,\nki so kot\ntopla odeja",
+    "sous": "cozy\nizdaja"
+   },
+   "hu": {
+    "titre": "appok, mint\negy meleg\ntakaró",
+    "sous": "cozy\nkiadás"
+   }
+  },
+  {
+   "type": "appli",
+   "fond": "images/fonds/ciel.jpg",
+   "icone": "images/applis/nonogram/icone.jpg",
+   "max_lignes": 6,
+   "elements": [
+    {
+     "type": "sticker",
+     "image": "images/stickers/puzzle.png",
+     "x": 70,
+     "y": 730,
+     "l": 220,
+     "rotation": -12
+    },
+    {
+     "type": "sticker",
+     "image": "images/stickers/grenouille-1.png",
+     "x": 790,
+     "y": 710,
+     "l": 250,
+     "rotation": 6
+    }
+   ],
+   "en": {
+    "nom": "Nonogram.com",
+    "plateformes": "iOS, Android",
+    "texte": "a little picture puzzle with my tea. solving the grid slowly is the calmest part of my evening."
+   },
+   "fr": {
+    "nom": "Nonogram.com",
+    "plateformes": "iOS, Android",
+    "texte": "un petit puzzle à dessin avec mon thé. remplir la grille tout doucement, c'est le moment le plus calme de ma soirée."
+   },
+   "es": {
+    "nom": "Nonogram.com",
+    "plateformes": "iOS, Android",
+    "texte": "un puzle de dibujo con mi té. rellenar la cuadrícula despacito es lo más tranquilo de mi tarde."
+   },
+   "es-419": {
+    "nom": "Nonogram.com",
+    "plateformes": "iOS, Android",
+    "texte": "un rompecabezas de dibujo con mi té. llenar la cuadrícula despacito es lo más tranquilo de mi tarde."
+   },
+   "it": {
+    "nom": "Nonogram.com",
+    "plateformes": "iOS, Android",
+    "texte": "un piccolo puzzle a disegno con il mio tè. riempire la griglia piano piano è il momento più calmo della serata."
+   },
+   "tr": {
+    "nom": "Nonogram.com",
+    "plateformes": "iOS, Android",
+    "texte": "çayımla küçük bir resim bulmacası. ızgarayı yavaş yavaş doldurmak akşamımın en sakin kısmı."
+   },
+   "pt-BR": {
+    "nom": "Nonogram.com",
+    "plateformes": "iOS, Android",
+    "texte": "um quebra-cabeça de desenho com meu chá. preencher a grade devagarinho é a parte mais calma da minha noite."
+   },
+   "de": {
+    "nom": "Nonogram.com",
+    "plateformes": "iOS, Android",
+    "texte": "ein kleines bilderrätsel zu meinem tee. das gitter langsam auszufüllen ist der ruhigste teil meines abends."
+   },
+   "sl": {
+    "nom": "Nonogram.com",
+    "plateformes": "iOS, Android",
+    "texte": "majhna slikovna uganka ob čaju. počasno izpolnjevanje mreže je najmirnejši del mojega večera."
+   },
+   "hu": {
+    "nom": "Nonogram.com",
+    "plateformes": "iOS, Android",
+    "texte": "egy kis képrejtvény a teám mellé. lassan kitölteni a rácsot az estém legnyugodtabb része."
+   }
+  },
+  {
+   "type": "appli",
+   "sophia": true,
+   "fond": "images/fonds/ciel.jpg",
+   "max_lignes": 5,
+   "elements": [
+    {
+     "type": "polaroid",
+     "image": "images/photos/bibliotheque.jpg",
+     "x": 35,
+     "y": 695,
+     "l": 400,
+     "h": 315,
+     "rotation": -4
+    },
+    {
+     "type": "sticker",
+     "image": "images/stickers/dango.png",
+     "x": 850,
+     "y": 100,
+     "l": 170,
+     "rotation": 14
+    },
+    {
+     "type": "bulle",
+     "x": 465,
+     "y": 700,
+     "l": 440,
+     "h": 250,
+     "queue": {
+      "x": 415,
+      "y": 850
+     }
+    }
+   ],
+   "en": {
+    "nom": "Sophia",
+    "plateformes": "iOS",
+    "texte": "short lessons written by actual professors, so you learn something new every day in 10 minutes!",
+    "bulle": "a little curious moment, just for me!"
+   },
+   "fr": {
+    "nom": "Sophia",
+    "plateformes": "iOS",
+    "texte": "des leçons courtes écrites par de vrais profs, pour apprendre un truc nouveau chaque jour en 10 minutes !",
+    "bulle": "un petit moment de curiosité, rien que pour moi !"
+   },
+   "es": {
+    "nom": "Sophia",
+    "plateformes": "iOS",
+    "texte": "lecciones cortas escritas por profesores de verdad, ¡para aprender algo nuevo cada día en 10 minutos!",
+    "bulle": "un ratito de curiosidad, solo para mí!"
+   },
+   "es-419": {
+    "nom": "Sophia",
+    "plateformes": "iOS",
+    "texte": "lecciones cortas escritas por profesores de verdad, ¡para aprender algo nuevo cada día en 10 minutos!",
+    "bulle": "un ratito de curiosidad, solo para mí!"
+   },
+   "it": {
+    "nom": "Sophia",
+    "plateformes": "iOS",
+    "texte": "lezioni brevi scritte da veri professori, così impari qualcosa di nuovo ogni giorno in 10 minuti!",
+    "bulle": "un momento di curiosità, solo per me!"
+   },
+   "tr": {
+    "nom": "Sophia",
+    "plateformes": "iOS",
+    "texte": "gerçek öğretmenlerin yazdığı kısa dersler, her gün 10 dakikada yeni bir şey öğrenmek için!",
+    "bulle": "sadece bana ait küçük bir merak anı!"
+   },
+   "pt-BR": {
+    "nom": "Sophia",
+    "plateformes": "iOS",
+    "texte": "aulas curtas escritas por professores de verdade, pra aprender algo novo todo dia em 10 minutos!",
+    "bulle": "um momentinho de curiosidade só pra mim!"
+   },
+   "de": {
+    "nom": "Sophia",
+    "plateformes": "iOS",
+    "texte": "kurze lektionen von echten profs, damit du jeden tag in 10 minuten etwas neues lernst!",
+    "bulle": "ein kleiner neugier-moment, nur für mich!"
+   },
+   "sl": {
+    "nom": "Sophia",
+    "plateformes": "iOS",
+    "texte": "kratke lekcije, ki jih pišejo pravi profesorji, da se vsak dan v 10 minutah naučiš nekaj novega!",
+    "bulle": "majhen trenutek radovednosti, samo zame!"
+   },
+   "hu": {
+    "nom": "Sophia",
+    "plateformes": "iOS",
+    "texte": "rövid leckék, amiket igazi tanárok írnak, hogy minden nap 10 perc alatt tanulj valami újat!",
+    "bulle": "egy kis kíváncsi pillanat, csak nekem!"
+   }
+  },
+  {
+   "type": "appli",
+   "fond": "images/fonds/ciel.jpg",
+   "icone": "images/applis/structured/icone.jpg",
+   "max_lignes": 6,
+   "elements": [
+    {
+     "type": "sticker",
+     "image": "images/stickers/pince.png",
+     "x": 70,
+     "y": 730,
+     "l": 220,
+     "rotation": -10
+    },
+    {
+     "type": "sticker",
+     "image": "images/stickers/tasse.png",
+     "x": 800,
+     "y": 740,
+     "l": 220,
+     "rotation": 6
+    }
+   ],
+   "en": {
+    "nom": "Structured",
+    "plateformes": "iOS, Android",
+    "texte": "my whole day on one soft timeline, breaks included. nothing feels rushed when i can see it all."
+   },
+   "fr": {
+    "nom": "Structured",
+    "plateformes": "iOS, Android",
+    "texte": "toute ma journée sur une frise toute douce, pauses comprises. rien ne paraît pressé quand je vois tout."
+   },
+   "es": {
+    "nom": "Structured",
+    "plateformes": "iOS, Android",
+    "texte": "todo mi día en una línea de tiempo suave, con descansos incluidos. nada parece con prisa cuando lo veo todo."
+   },
+   "es-419": {
+    "nom": "Structured",
+    "plateformes": "iOS, Android",
+    "texte": "todo mi día en una línea de tiempo suave, con descansos incluidos. nada se siente apurado cuando lo veo todo."
+   },
+   "it": {
+    "nom": "Structured",
+    "plateformes": "iOS, Android",
+    "texte": "tutta la mia giornata su una linea del tempo morbida, pause comprese. niente sembra di fretta quando vedo tutto."
+   },
+   "tr": {
+    "nom": "Structured",
+    "plateformes": "iOS, Android",
+    "texte": "bütün günüm molalar dahil yumuşak bir zaman çizelgesinde. hepsini görünce hiçbir şey acele gibi gelmiyor."
+   },
+   "pt-BR": {
+    "nom": "Structured",
+    "plateformes": "iOS, Android",
+    "texte": "meu dia inteiro numa linha do tempo suave, com pausas incluídas. nada parece corrido quando eu vejo tudo."
+   },
+   "de": {
+    "nom": "Structured",
+    "plateformes": "iOS, Android",
+    "texte": "mein ganzer tag auf einer sanften zeitleiste, pausen inklusive. nichts fühlt sich gehetzt an, wenn ich alles sehe."
+   },
+   "sl": {
+    "nom": "Structured",
+    "plateformes": "iOS, Android",
+    "texte": "ves moj dan na nežni časovnici, z odmori vred. nič se ne zdi naglo, ko vidim vse."
+   },
+   "hu": {
+    "nom": "Structured",
+    "plateformes": "iOS, Android",
+    "texte": "az egész napom egy puha idővonalon, szünetekkel együtt. semmi sem tűnik sietősnek, ha mindent látok."
+   }
+  },
+  {
+   "type": "appli",
+   "fond": "images/fonds/ciel.jpg",
+   "icone": "images/applis/sleep-cycle/icone.jpg",
+   "max_lignes": 6,
+   "elements": [
+    {
+     "type": "sticker",
+     "image": "images/stickers/nuage-son.png",
+     "x": 40,
+     "y": 730,
+     "l": 300,
+     "rotation": -4
+    },
+    {
+     "type": "sticker",
+     "image": "images/stickers/oiseau.png",
+     "x": 830,
+     "y": 750,
+     "l": 180,
+     "rotation": 6
+    }
+   ],
+   "en": {
+    "nom": "Sleep Cycle",
+    "plateformes": "iOS, Android",
+    "texte": "a smart alarm that wakes me gently in my lightest sleep phase. winter mornings feel less harsh."
+   },
+   "fr": {
+    "nom": "Sleep Cycle",
+    "plateformes": "iOS, Android",
+    "texte": "un réveil intelligent qui me réveille en douceur pendant mon sommeil le plus léger. les matins d'hiver sont moins durs."
+   },
+   "es": {
+    "nom": "Sleep Cycle",
+    "plateformes": "iOS, Android",
+    "texte": "una alarma inteligente que me despierta suave en mi fase de sueño más ligera. las mañanas de invierno se hacen menos duras."
+   },
+   "es-419": {
+    "nom": "Sleep Cycle",
+    "plateformes": "iOS, Android",
+    "texte": "una alarma inteligente que me despierta suave en mi fase de sueño más ligera. las mañanas de invierno se sienten menos duras."
+   },
+   "it": {
+    "nom": "Sleep Cycle",
+    "plateformes": "iOS, Android",
+    "texte": "una sveglia intelligente che mi sveglia dolcemente nella fase di sonno più leggera. le mattine d'inverno pesano meno."
+   },
+   "tr": {
+    "nom": "Sleep Cycle",
+    "plateformes": "iOS, Android",
+    "texte": "en hafif uyku evremde beni nazikçe uyandıran akıllı bir alarm. kış sabahları daha az zor geliyor."
+   },
+   "pt-BR": {
+    "nom": "Sleep Cycle",
+    "plateformes": "iOS, Android",
+    "texte": "um alarme inteligente que me acorda de leve na fase mais leve do sono. as manhãs de inverno ficam menos difíceis."
+   },
+   "de": {
+    "nom": "Sleep Cycle",
+    "plateformes": "iOS, Android",
+    "texte": "ein smarter wecker, der mich sanft in meiner leichtesten schlafphase weckt. wintermorgen fühlen sich weniger hart an."
+   },
+   "sl": {
+    "nom": "Sleep Cycle",
+    "plateformes": "iOS, Android",
+    "texte": "pametna budilka, ki me nežno zbudi v najlažji fazi spanja. zimska jutra so manj kruta."
+   },
+   "hu": {
+    "nom": "Sleep Cycle",
+    "plateformes": "iOS, Android",
+    "texte": "okos ébresztő, ami gyengéden ébreszt a legkönnyebb alvási fázisomban. a téli reggelek kevésbé nehezek."
+   }
+  }
+ ]
+}

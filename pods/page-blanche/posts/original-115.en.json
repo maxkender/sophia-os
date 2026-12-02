@@ -1,0 +1,280 @@
+{
+ "post_id": "original-115",
+ "slides": {
+  "1": {
+   "textes": {
+    "T1": {
+     "en": [
+      "10/10 hobbies to rebuild your",
+      "attention span"
+     ],
+     "fr": "10/10 hobbies pour retrouver ta concentration",
+     "texte": "5 weird traits of [[very intelligent people]]"
+    },
+    "T2": {
+     "en": [
+      "(neuroscience approved)"
+     ],
+     "fr": "(la science est d'accord)",
+     "texte": "(copy them)",
+     "alignement": "droite"
+    }
+   },
+   "images": {
+    "I1": {
+     "remplacer": {
+      "source": "sources/os_0d85d12e.jpg",
+      "boite": [
+       0,
+       1500,
+       1504,
+       1105
+      ]
+     }
+    }
+   }
+  },
+  "2": {
+   "textes": {
+    "T1": {
+     "en": [
+      "listen to albums start to finish"
+     ],
+     "fr": "écouter un album [[en entier]]",
+     "texte": "they [[talk to themselves]] out loud"
+    },
+    "T2": {
+     "en": [
+      "skipping a song after 30 seconds trains your brain",
+      "to quit the second something isn’t exciting"
+     ],
+     "fr": "zapper un son après 30 secondes apprend à ton cerveau à [[lâcher dès que ça devient moins fun]]",
+     "texte": "in the kitchen, on a walk, halfway through a task, explaining a problem to [[nobody in particular]]"
+    },
+    "T3": {
+     "en": [
+      "an album makes you",
+      "stay with something,",
+      "even when the first",
+      "minute is slow"
+     ],
+     "fr": "un album t'oblige à rester, même si la première minute est [[lente]]",
+     "texte": "saying a thought out loud turns it into [[real sentences]], not vibes"
+    },
+    "T4": {
+     "en": [
+      "your attention span gets longer when you stop",
+      "skipping to the good part"
+     ],
+     "fr": "ton attention s'allonge quand tu [[arrêtes de zapper vers le refrain]]",
+     "texte": "and they often hear [[the part that doesn't add up]] before they finish"
+    }
+   },
+   "images": {
+    "I1": {
+     "remplacer": {
+      "source": "sources/os_0e7bdedb.jpg",
+      "boite": [
+       0,
+       600,
+       1760,
+       1560
+      ]
+     }
+    }
+   }
+  },
+  "3": {
+   "textes": {
+    "T1": {
+     "en": [
+      "play chess over the board"
+     ],
+     "fr": "jouer aux échecs [[en vrai]]",
+     "texte": "they ask [[\"dumb\" questions]]"
+    },
+    "T2": {
+     "en": [
+      "1 minute games on your phone feel like brain",
+      "training, but they’re just another dopamine hit"
+     ],
+     "fr": "les parties d'1 min sur ton tel, ça fait muscu du cerveau, mais [[c'est juste de la dopamine]]",
+     "texte": "out loud, in class or in meetings, the one everyone was thinking but [[was too scared to ask]]"
+    },
+    "T3": {
+     "en": [
+      "a real game makes",
+      "you sit still and think 5",
+      "moves ahead for 30",
+      "minutes"
+     ],
+     "fr": "une vraie partie te cloue 30 minutes sur ta chaise à [[anticiper 5 coups]]",
+     "texte": "looking slow for 10 seconds bothers them less than [[not getting it]]"
+    },
+    "T4": {
+     "en": [
+      "it trains patience and deep focus, the exact things",
+      "short form content is destroying"
+     ],
+     "fr": "ça muscle [[ta patience et ta concentration]], pile ce que les vidéos courtes te bousillent",
+     "texte": "and half the time, that \"dumb\" question is what [[makes it click for everyone]]"
+    }
+   },
+   "images": {
+    "I1": {
+     "remplacer": {
+      "source": "sources/os_8548b03b.jpg",
+      "boite": [
+       0,
+       700,
+       1760,
+       1230
+      ]
+     }
+    }
+   }
+  },
+  "4": {
+   "textes": {
+    "T1": {
+     "en": [
+      "sit in silence for 10 minutes"
+     ],
+     "fr": "rester 10 min [[en silence]]",
+     "texte": "they're [[weirdly hard to bore]]"
+    },
+    "T2": {
+     "en": [
+      "no music, no podcast, no phone. i know it feels",
+      "unbearable at first, but that’s the point"
+     ],
+     "fr": "pas de musique, pas de podcast, pas de tel. au début c'est [[insupportable]], c'est le but",
+     "texte": "a queue, a delayed train, a waiting room. they don't [[reach for their phone]] right away"
+    },
+    "T3": {
+     "en": [
+      "your brain learns it",
+      "doesn’t need new input",
+      "every second"
+     ],
+     "fr": "ton cerveau comprend qu'il lui faut pas [[du nouveau à chaque seconde]]",
+     "texte": "their brain just finds something to [[wonder about]]"
+    },
+    "T4": {
+     "en": [
+      "and focusing on one",
+      "thing for an hour starts",
+      "feeling normal again"
+     ],
+     "fr": "et rester une heure sur un seul truc [[redevient normal]]",
+     "texte": "why that sign is blue, who drew this map, [[how trains even brake]]"
+    }
+   },
+   "images": {
+    "I1": {
+     "remplacer": {
+      "source": "sources/os_bf443248.jpg",
+      "boite": [
+       0,
+       900,
+       1504,
+       1580
+      ]
+     }
+    }
+   }
+  },
+  "5": {
+   "textes": {
+    "T1": {
+     "en": [
+      "read a book everyday"
+     ],
+     "fr": "lire un livre [[tous les jours]]",
+     "texte": "they learn [[in tiny doses]]"
+    },
+    "T2": {
+     "en": [
+      "if you only consume short form content, your",
+      "brain is being fried"
+     ],
+     "fr": "si tu regardes que des vidéos courtes, ton cerveau [[est en train de cramer]]",
+     "texte": "not 3 hours once a month, more like [[a few minutes every day]]"
+    },
+    "T3": {
+     "en": [
+      "books force you to follow",
+      "one idea for whole chapters"
+     ],
+     "fr": "[[un livre te fait suivre une idée sur des chapitres entiers]]",
+     "texte": "spread-out learning [[sticks better]] than cramming"
+    },
+    "T4": {
+     "en": [
+      "i struggled with stopping",
+      "scrolling until i found this",
+      "thing that blocks my apps",
+      "until i read for 20 minutes"
+     ],
+     "fr": "ce qui a remplacé mon scroll : un roman le soir, des albums entiers, et [[l'appli Sophia]] quand je prends mon tel (ce matin, Camus en 5 min)",
+     "texte": "i used to doomscroll. now i spend 5 min on [[the Sophia app]] learning why the renaissance started in italy"
+    }
+   },
+   "images": {
+    "I1": "sophia_capture",
+    "I2": "sophia_appstore"
+   }
+  },
+  "6": {
+   "textes": {
+    "T1": {
+     "en": [
+      "study longer than you want to"
+     ],
+     "fr": "réviser [[plus que t'en as envie]]",
+     "texte": "they say [[\"i don't know\"]] a lot"
+    },
+    "T2": {
+     "en": [
+      "the useful part usually starts when your brain",
+      "wants to quit"
+     ],
+     "fr": "la partie utile commence souvent quand ton [[cerveau veut lâcher]]",
+     "texte": "out loud, in front of people, with zero need to [[bluff]]"
+    },
+    "T3": {
+     "en": [
+      "stay for another",
+      "20–30 minutes",
+      "after you feel",
+      "bored, distracted,",
+      "or restless"
+     ],
+     "fr": "reste encore 20–30 min [[après]] le moment où tu t'ennuies ou tu décroches",
+     "texte": "the more they learn, the more they see [[what they still don't know]]"
+    },
+    "T4": {
+     "en": [
+      "you’re not just learning the subject, you’re",
+      "rebuilding your attention span"
+     ],
+     "fr": "t'apprends pas juste la matière, tu [[répares ton attention]]",
+     "texte": "faking it ends the question. \"i don't know\" is how [[they go find out]]"
+    }
+   },
+   "images": {
+    "I1": {
+     "remplacer": {
+      "source": "sources/os_0d6b5194.jpg",
+      "boite": [
+       0,
+       0,
+       2368,
+       1760
+      ]
+     }
+    }
+   }
+  }
+ }
+}

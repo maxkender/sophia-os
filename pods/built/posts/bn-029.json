@@ -1,0 +1,340 @@
+{
+ "id": "bn-029",
+ "type_bleo": "full_test",
+ "source": {
+  "url": "https://www.tiktok.com/@built.not.born61/photo/7707980369747823880",
+  "vues": 559900,
+  "publie_le": "2026-11-14",
+  "accroche": "GLOW UP HACKS FOR MEN."
+ },
+ "titre": {
+  "en": "glow up hacks for a leaner face",
+  "de": "glow-up-hacks für ein schmaleres gesicht",
+  "es-419": "hacks de glow up para una cara más definida",
+  "it": "trucchi glow up per un viso più asciutto",
+  "pl": "triki glow up na szczuplejszą twarz",
+  "tr": "daha ince bir yüz için glow up tüyoları",
+  "hu": "glow up trükkök a soványabb arcért",
+  "el": "glow up tips για πιο λεπτό πρόσωπο",
+  "ro": "trucuri de glow up pentru o față mai suplă",
+  "sr": "glow up trikovi za mršavije lice"
+ },
+ "legendes": {
+  "en": "sharper jawline, no magic #glowup #glowupformen #jawline #tipsformen #fatloss",
+  "de": "schärfere kieferlinie, keine magie #glowup #glowupformen #jawline #tipsformen #fatloss",
+  "es-419": "mandíbula marcada, sin magia #glowup #glowupformen #jawline #tipsformen #fatloss",
+  "it": "mascella definita, niente magia #glowup #glowupformen #jawline #tipsformen #fatloss",
+  "pl": "ostrzejsza żuchwa, bez magii #glowup #glowupformen #jawline #tipsformen #fatloss",
+  "tr": "keskin çene, sihir yok #glowup #glowupformen #jawline #tipsformen #fatloss",
+  "hu": "élesebb állkapocs, varázslat nélkül #glowup #glowupformen #jawline #tipsformen #fatloss",
+  "el": "κοφτό σαγόνι, χωρίς μαγικά #glowup #glowupformen #jawline #tipsformen #fatloss",
+  "ro": "maxilar definit, fără magie #glowup #glowupformen #jawline #tipsformen #fatloss",
+  "sr": "oštrija vilica, bez magije #glowup #glowupformen #jawline #tipsformen #fatloss"
+ },
+ "musique": {
+  "titre": "FUNDO DE VIDEO",
+  "url": "https://www.tiktok.com/music/fundo-de-video-7517337106206656513"
+ },
+ "notes": "Full test (boîte vide). Famille « GLOW UP HACKS FOR MEN. » de @built.not.born61 (559.9 k vues, 2026-11-14), même gabarit. Pas d'angle de placement (02/12). Slide Calyra (conseil 3, pods/CALYRA.md) : boîte repas détourée et logo de Calyra ; argument : le déficit, la perte de gras partout (pas de perte localisée). Sel et alcool : rétention d'eau, bien documenté. En 10 langues, traduites à la main.",
+ "slides": [
+  {
+   "type": "couverture",
+   "image": "images/detoures/couverture-29.png",
+   "en": {
+    "titre": "GLOW UP HACKS FOR\nA LEANER FACE."
+   },
+   "de": {
+    "titre": "GLOW-UP-HACKS FÜR\nEIN SCHMALERES\nGESICHT."
+   },
+   "es-419": {
+    "titre": "HACKS DE GLOW UP\nPARA UNA CARA\nMÁS DEFINIDA."
+   },
+   "it": {
+    "titre": "TRUCCHI GLOW UP\nPER UN VISO\nPIÙ ASCIUTTO."
+   },
+   "pl": {
+    "titre": "TRIKI GLOW UP\nNA SZCZUPLEJSZĄ\nTWARZ."
+   },
+   "tr": {
+    "titre": "DAHA İNCE BİR YÜZ\nİÇİN GLOW UP\nTÜYOLARI."
+   },
+   "hu": {
+    "titre": "GLOW UP TRÜKKÖK\nA SOVÁNYABB\nARCÉRT."
+   },
+   "el": {
+    "titre": "GLOW UP TIPS\nΓΙΑ ΠΙΟ ΛΕΠΤΟ\nΠΡΟΣΩΠΟ."
+   },
+   "ro": {
+    "titre": "TRUCURI DE GLOW UP\nPENTRU O FAȚĂ\nMAI SUPLĂ."
+   },
+   "sr": {
+    "titre": "GLOW UP TRIKOVI\nZA MRŠAVIJE\nLICE."
+   }
+  },
+  {
+   "type": "conseil",
+   "image": "images/detoures/saliere.png",
+   "mode": "objet",
+   "taille": 400,
+   "en": {
+    "titre": "1. Go easy on salt at night",
+    "texte": "Salty late dinners make you hold water. That's the puffy face you see in the morning."
+   },
+   "de": {
+    "titre": "1. Abends wenig Salz",
+    "texte": "Salzige späte Mahlzeiten lassen dich Wasser einlagern. Das ist das aufgedunsene Gesicht am Morgen."
+   },
+   "es-419": {
+    "titre": "1. Poca sal en la noche",
+    "texte": "Las cenas saladas y tarde te hacen retener líquidos. Esa es la cara hinchada que ves en la mañana."
+   },
+   "it": {
+    "titre": "1. Poco sale la sera",
+    "texte": "Cene salate e tardive fanno trattenere liquidi. È il viso gonfio che vedi la mattina."
+   },
+   "pl": {
+    "titre": "1. Mniej soli wieczorem",
+    "texte": "Słone, późne kolacje zatrzymują wodę. To ta opuchnięta twarz rano."
+   },
+   "tr": {
+    "titre": "1. Akşam tuzu azalt",
+    "texte": "Geç ve tuzlu akşam yemekleri vücudunda su tutar. Sabah gördüğün şiş yüz bu."
+   },
+   "hu": {
+    "titre": "1. Este kevés só",
+    "texte": "A sós, késői vacsora vizet tart vissza. Ez a puffadt arc, amit reggel látsz."
+   },
+   "el": {
+    "titre": "1. Λίγο αλάτι το βράδυ",
+    "texte": "Τα αλμυρά, αργά δείπνα κρατάνε νερό. Αυτό είναι το πρησμένο πρόσωπο το πρωί."
+   },
+   "ro": {
+    "titre": "1. Puțină sare seara",
+    "texte": "Cinele sărate și târzii te fac să reții apă. Asta e fața umflată de dimineață."
+   },
+   "sr": {
+    "titre": "1. Malo soli uveče",
+    "texte": "Slane, kasne večere zadržavaju vodu. To je natečeno lice koje vidiš ujutru."
+   }
+  },
+  {
+   "type": "conseil",
+   "image": "images/detoures/verre-alcool.png",
+   "mode": "objet",
+   "taille": 400,
+   "en": {
+    "titre": "2. Drink less alcohol",
+    "texte": "Alcohol adds empty calories and leaves your face looking bloated the next day."
+   },
+   "de": {
+    "titre": "2. Trink weniger Alkohol",
+    "texte": "Alkohol bringt leere Kalorien und lässt dein Gesicht am nächsten Tag aufgedunsen aussehen."
+   },
+   "es-419": {
+    "titre": "2. Toma menos alcohol",
+    "texte": "El alcohol suma calorías vacías y te deja la cara hinchada al día siguiente."
+   },
+   "it": {
+    "titre": "2. Bevi meno alcol",
+    "texte": "L'alcol aggiunge calorie vuote e lascia il viso gonfio il giorno dopo."
+   },
+   "pl": {
+    "titre": "2. Pij mniej alkoholu",
+    "texte": "Alkohol to puste kalorie i opuchnięta twarz następnego dnia."
+   },
+   "tr": {
+    "titre": "2. Daha az alkol iç",
+    "texte": "Alkol boş kalori ekler ve ertesi gün yüzünü şiş gösterir."
+   },
+   "hu": {
+    "titre": "2. Igyál kevesebb alkoholt",
+    "texte": "Az alkohol üres kalória, és másnap puffadt lesz tőle az arcod."
+   },
+   "el": {
+    "titre": "2. Πίνε λιγότερο αλκοόλ",
+    "texte": "Το αλκοόλ φέρνει άδειες θερμίδες και πρησμένο πρόσωπο την επόμενη μέρα."
+   },
+   "ro": {
+    "titre": "2. Bea mai puțin alcool",
+    "texte": "Alcoolul aduce calorii goale și îți lasă fața umflată a doua zi."
+   },
+   "sr": {
+    "titre": "2. Pij manje alkohola",
+    "texte": "Alkohol donosi prazne kalorije i natečeno lice sledećeg dana."
+   }
+  },
+  {
+   "type": "conseil",
+   "calyra": true,
+   "image": "images/detoures/boite-repas.png",
+   "mode": "objet",
+   "taille": 480,
+   "en": {
+    "titre": "3. Eat in a small deficit",
+    "texte": "You can't burn fat from your face alone. A small calorie deficit trims it everywhere, and the Calyra app estimates each meal from a photo."
+   },
+   "de": {
+    "titre": "3. Iss im kleinen Defizit",
+    "texte": "Fett nur im Gesicht abbauen geht nicht. Ein kleines Kaloriendefizit nimmt es überall ab, und die Calyra-App schätzt jede Mahlzeit per Foto."
+   },
+   "es-419": {
+    "titre": "3. Come en un déficit pequeño",
+    "texte": "No puedes quemar grasa solo de la cara. Un déficit pequeño la reduce en todo el cuerpo, y la app Calyra estima cada comida con una foto."
+   },
+   "it": {
+    "titre": "3. Mangia in leggero deficit",
+    "texte": "Non puoi bruciare grasso solo dal viso. Un piccolo deficit calorico lo riduce ovunque, e l'app Calyra stima ogni pasto da una foto."
+   },
+   "pl": {
+    "titre": "3. Jedz z małym deficytem",
+    "texte": "Nie spalisz tłuszczu tylko z twarzy. Mały deficyt kalorii zmniejsza go wszędzie, a aplikacja Calyra szacuje każdy posiłek ze zdjęcia."
+   },
+   "tr": {
+    "titre": "3. Küçük bir açıkla ye",
+    "texte": "Sadece yüzünden yağ yakamazsın. Küçük bir kalori açığı her yerden azaltır, Calyra uygulaması da her öğünü fotoğraftan tahmin eder."
+   },
+   "hu": {
+    "titre": "3. Egyél kis deficitben",
+    "texte": "Csak az arcodról nem tudsz zsírt égetni. Egy kis kalóriadeficit mindenhol csökkenti, a Calyra alkalmazás pedig fotóról becsüli meg minden étkezésed."
+   },
+   "el": {
+    "titre": "3. Φάε με μικρό έλλειμμα",
+    "texte": "Δεν καις λίπος μόνο από το πρόσωπο. Ένα μικρό θερμιδικό έλλειμμα το μειώνει παντού, και η εφαρμογή Calyra εκτιμά κάθε γεύμα από μια φωτογραφία."
+   },
+   "ro": {
+    "titre": "3. Mănâncă într-un mic deficit",
+    "texte": "Nu poți arde grăsime doar de pe față. Un mic deficit caloric o reduce peste tot, iar aplicația Calyra estimează fiecare masă dintr-o poză."
+   },
+   "sr": {
+    "titre": "3. Jedi u malom deficitu",
+    "texte": "Ne možeš da sagoriš mast samo sa lica. Mali kalorijski deficit je smanjuje svuda, a aplikacija Calyra procenjuje svaki obrok sa fotografije."
+   }
+  },
+  {
+   "type": "conseil",
+   "image": "images/detoures/masque.png",
+   "mode": "objet",
+   "taille": 440,
+   "en": {
+    "titre": "4. Sleep seven to nine hours",
+    "texte": "Short nights show up as dark circles and a tired, puffy face."
+   },
+   "de": {
+    "titre": "4. Schlaf sieben bis neun Stunden",
+    "texte": "Kurze Nächte zeigen sich als Augenringe und müdes, aufgedunsenes Gesicht."
+   },
+   "es-419": {
+    "titre": "4. Duerme de siete a nueve horas",
+    "texte": "Dormir poco se nota en ojeras y en una cara cansada e hinchada."
+   },
+   "it": {
+    "titre": "4. Dormi dalle sette alle nove ore",
+    "texte": "Le notti corte si vedono: occhiaie e un viso stanco e gonfio."
+   },
+   "pl": {
+    "titre": "4. Śpij od siedmiu do dziewięciu godzin",
+    "texte": "Krótkie noce widać: cienie pod oczami i zmęczona, opuchnięta twarz."
+   },
+   "tr": {
+    "titre": "4. Yedi ila dokuz saat uyu",
+    "texte": "Kısa geceler göz altı morlukları ve yorgun, şiş bir yüz olarak görünür."
+   },
+   "hu": {
+    "titre": "4. Aludj hét-kilenc órát",
+    "texte": "A rövid éjszakák karikás szemként és fáradt, puffadt arcként látszanak."
+   },
+   "el": {
+    "titre": "4. Κοιμήσου 7 με 9 ώρες",
+    "texte": "Οι λίγες ώρες ύπνου φαίνονται σε μαύρους κύκλους και πρησμένο πρόσωπο."
+   },
+   "ro": {
+    "titre": "4. Dormi șapte până la nouă ore",
+    "texte": "Nopțile scurte se văd în cearcăne și o față obosită, umflată."
+   },
+   "sr": {
+    "titre": "4. Spavaj sedam do devet sati",
+    "texte": "Kratke noći se vide po podočnjacima i umornom, natečenom licu."
+   }
+  },
+  {
+   "type": "conseil",
+   "image": "images/detoures/ciseaux.png",
+   "mode": "objet",
+   "taille": 440,
+   "en": {
+    "titre": "5. Keep your sides short",
+    "texte": "Shorter sides make your face look slimmer and your jaw sharper."
+   },
+   "de": {
+    "titre": "5. Seiten kurz halten",
+    "texte": "Kürzere Seiten lassen dein Gesicht schmaler und deinen Kiefer schärfer wirken."
+   },
+   "es-419": {
+    "titre": "5. Lados cortos",
+    "texte": "Los lados más cortos hacen que tu cara se vea más delgada y tu mandíbula más marcada."
+   },
+   "it": {
+    "titre": "5. Lati corti",
+    "texte": "Lati più corti fanno sembrare il viso più snello e la mascella più definita."
+   },
+   "pl": {
+    "titre": "5. Krótkie boki",
+    "texte": "Krótsze boki wyszczuplają twarz i podkreślają żuchwę."
+   },
+   "tr": {
+    "titre": "5. Yanları kısa tut",
+    "texte": "Kısa yanlar yüzünü daha ince, çeneni daha keskin gösterir."
+   },
+   "hu": {
+    "titre": "5. Rövid oldalak",
+    "texte": "A rövidebb oldalak keskenyebbnek mutatják az arcod, élesebbnek az állkapcsod."
+   },
+   "el": {
+    "titre": "5. Κοντά στα πλάγια",
+    "texte": "Τα κοντά πλάγια κάνουν το πρόσωπο πιο λεπτό και το σαγόνι πιο κοφτό."
+   },
+   "ro": {
+    "titre": "5. Părțile laterale scurte",
+    "texte": "Laturile mai scurte îți fac fața mai suplă și maxilarul mai definit."
+   },
+   "sr": {
+    "titre": "5. Kratke strane",
+    "texte": "Kraće strane čine lice mršavijim, a vilicu oštrijom."
+   }
+  },
+  {
+   "type": "fin",
+   "image": "images/detoures/fin-3.png",
+   "en": {
+    "texte": "Follow for more"
+   },
+   "de": {
+    "texte": "Folge für mehr"
+   },
+   "es-419": {
+    "texte": "Sígueme para más"
+   },
+   "it": {
+    "texte": "Seguimi per altri consigli"
+   },
+   "pl": {
+    "texte": "Obserwuj po więcej"
+   },
+   "tr": {
+    "texte": "Daha fazlası için takip et"
+   },
+   "hu": {
+    "texte": "Kövess a többiért"
+   },
+   "el": {
+    "texte": "Ακολούθησε για άλλα"
+   },
+   "ro": {
+    "texte": "Urmărește pentru mai mult"
+   },
+   "sr": {
+    "texte": "Zaprati za još"
+   }
+  }
+ ]
+}

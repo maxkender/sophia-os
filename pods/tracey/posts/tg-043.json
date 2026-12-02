@@ -1,0 +1,106 @@
+{
+ "id": "tg-043",
+ "type_bleo": "full_test",
+ "titre": {
+  "en": "5 things to do instead of scrolling in bed"
+ },
+ "legendes": {
+  "en": "#adhd #screentime #sleep #brain #focus"
+ },
+ "musique": {
+  "titre": "original sound",
+  "url": "https://www.tiktok.com/music/original-sound-7695559841083427592"
+ },
+ "notes": "Full test (pas de post source) : « 5 things to do instead of scrolling in bed », une accroche jamais faite chez nous, au ton de @traceygreen589 (ses listes de 5). Couverture : une IRM neuve (irm-043). Slide Calyra (« a lighter evening snack », angle « manger plus sain », photo de repas de la banque 0f124ada, sans logo ni « pro tip »), slide Artura sur un tableau de la banque (0385e92f), cta Artura A. Les autres en Seedream.",
+ "banque": {
+  "images/banque/repas-043.jpg": "0f124ada-db1b-43d7-bc18-f46ecf75f0a5",
+  "images/banque/a-nuit-etoilee.jpg": "0385e92f-6af1-4c57-96e6-cbbe250fce6a"
+ },
+ "slides": [
+  {
+   "type": "couverture",
+   "photo": "images/photos/irm-043.jpg",
+   "en": {
+    "titre": "5 things to do instead of\nscrolling in bed",
+    "note": "(neuroscience backed)"
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/carnet.jpg",
+   "cadrage": {
+    "y": 0.55
+   },
+   "en": {
+    "nom": "write tomorrow's three tasks",
+    "accroche": "empty your head _onto paper_",
+    "colonne": [
+     "a busy brain keeps replaying what's left to do, and writing it down lets it finally switch off"
+    ],
+    "chute": "three tasks, no more, then close the notebook"
+   }
+  },
+  {
+   "type": "calyra",
+   "photo": "images/banque/repas-043.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "a lighter evening snack",
+    "accroche": "fruit beats _the snack drawer_",
+    "colonne": [
+     "a light snack with fiber is easier on your body at night than chips in front of a screen",
+     "the calyra app showed me how different a bowl of kiwi is from my usual late snack"
+    ],
+    "chute": "one bowl of fruit, then teeth, then bed"
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/livre-lit.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "read ten pages",
+    "accroche": "a story that _doesn't refresh_",
+    "colonne": [
+     "a paper book has no notifications and no next video, so your brain slows down page by page"
+    ],
+    "chute": "keep the book on your pillow, not your phone"
+   }
+  },
+  {
+   "type": "artura",
+   "photo": "images/banque/a-nuit-etoilee.jpg",
+   "cadrage": {
+    "y": 0.4
+   },
+   "en": {
+    "nom": "one painting before sleep",
+    "accroche": "stars that _never move_",
+    "colonne": [
+     "a calm painting is a slow last image for your eyes, much easier on your brain than a bright feed",
+     "_pro tip_: i use artura, one artwork a day with its story, zooming into the details you'd miss"
+    ],
+    "chute": "look at one night sky painting, then lights off"
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/etirement-soir.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "stretch on the floor",
+    "accroche": "five minutes, _lights low_",
+    "colonne": [
+     "slow stretching tells your body the day is over, and it's hard to scroll with both hands on the mat"
+    ],
+    "chute": "two stretches, ten slow breaths each"
+   }
+  }
+ ]
+}

@@ -1,0 +1,106 @@
+{
+ "id": "tg-044",
+ "type_bleo": "full_test",
+ "titre": {
+  "en": "5 tiny wins for days your brain won't start"
+ },
+ "legendes": {
+  "en": "#adhd #motivation #brain #focus #selfcare"
+ },
+ "musique": {
+  "titre": "original sound",
+  "url": "https://www.tiktok.com/music/original-sound-7695559841083427592"
+ },
+ "notes": "Full test (pas de post source) : « 5 tiny wins for days your brain won't start », une accroche jamais faite chez nous, au ton de @traceygreen589 (ses listes de 5). Couverture : une IRM neuve (irm-044). Slide Calyra (« a real breakfast », angle « manger plus sain », photo de repas de la banque 1eac5e50, sans logo ni « pro tip »), slide Artura sur un tableau de la banque (0bf8db12), cta Artura B. Les autres en Seedream.",
+ "banque": {
+  "images/banque/repas-044.jpg": "1eac5e50-a385-493e-85f3-04595b8f0728",
+  "images/banque/a-montagne.jpg": "0bf8db12-e5c7-45ff-99ed-70eed4686002"
+ },
+ "slides": [
+  {
+   "type": "couverture",
+   "photo": "images/photos/irm-044.jpg",
+   "en": {
+    "titre": "5 tiny wins for days your\nbrain won't start",
+    "note": "(neuroscience backed)"
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/fenetre.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "open a window",
+    "accroche": "the _easiest_ first step",
+    "colonne": [
+     "fresh air and daylight are a small signal that the day has started, without asking anything of you"
+    ],
+    "chute": "open it before you even check your phone"
+   }
+  },
+  {
+   "type": "calyra",
+   "photo": "images/banque/repas-044.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "a real breakfast",
+    "accroche": "fuel _before_ the to-do list",
+    "colonne": [
+     "a breakfast with protein and fruit gives a stuck brain steady energy instead of a coffee spike",
+     "i snap my breakfast with the calyra app and check there's enough protein in it"
+    ],
+    "chute": "yogurt, fruit, nuts, done in three minutes"
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/lit-fait.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "make your bed",
+    "accroche": "one thing _already done_",
+    "colonne": [
+     "a finished task in the first five minutes gives your brain proof that today can move"
+    ],
+    "chute": "just pull the cover up, it counts"
+   }
+  },
+  {
+   "type": "artura",
+   "photo": "images/banque/a-montagne.jpg",
+   "cadrage": {
+    "y": 0.4
+   },
+   "en": {
+    "nom": "one painting with your coffee",
+    "accroche": "a _view_ that asks _nothing_",
+    "colonne": [
+     "one calm painting with your first coffee is a quiet start that still feels like learning something",
+     "_pro tip_: artura gives me one painting a day and the story behind it, in a few minutes"
+    ],
+    "chute": "one painting, one coffee, then the first task"
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/arrosage.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "a two-minute task",
+    "accroche": "water _one plant_",
+    "colonne": [
+     "a tiny task with a clear end gets your brain moving, and bigger tasks feel easier right after"
+    ],
+    "chute": "pick something you can finish before the kettle boils"
+   }
+  }
+ ]
+}

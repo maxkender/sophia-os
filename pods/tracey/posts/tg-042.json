@@ -1,0 +1,113 @@
+{
+ "id": "tg-042",
+ "source": {
+  "url": "https://www.tiktok.com/@traceygreen589/photo/7709561873267543327",
+  "vues": 169200,
+  "publie_le": "2026-11-18",
+  "accroche": "10/10 sports that actually work if you have adhd"
+ },
+ "type_bleo": "declinaison",
+ "parent_contenu_id": "81af0e20-c870-4efc-a923-7ee3d3af85a1",
+ "titre": {
+  "en": "10/10 sports that actually work if you have adhd"
+ },
+ "legendes": {
+  "en": "#adhd #sports #focus #brain #selfimprovement"
+ },
+ "musique": {
+  "titre": "original sound",
+  "url": "https://www.tiktok.com/music/original-sound-7695559841083427592"
+ },
+ "notes": "Déclinaison G1 de tg-004 (famille gagnante de la boîte du 02/12 : el 19 k, de 4,6 k, hu 1,1 k), titre du parent mot pour mot, autres sports, autres images. Couverture : une IRM neuve (irm-042). Slide Calyra (« a post-game meal », angle « manger plus sain », photo de repas de la banque 2de1dd83, sans logo ni « pro tip »), slide Artura sur un tableau de la banque (09180745), cta Artura B. Les autres en Seedream.",
+ "banque": {
+  "images/banque/repas-042.jpg": "2de1dd83-a35d-4503-a2f9-4430a46f8992",
+  "images/banque/a-riviere.jpg": "09180745-9f10-42a7-b420-fc6a7294aefc"
+ },
+ "slides": [
+  {
+   "type": "couverture",
+   "photo": "images/photos/irm-042.jpg",
+   "en": {
+    "titre": "10/10 sports that actually\nwork if you have adhd",
+    "note": "(neuroscience backed)"
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/badminton.jpg",
+   "cadrage": {
+    "y": 0.45
+   },
+   "en": {
+    "nom": "badminton",
+    "accroche": "the shuttle is _never_ where you _expect_",
+    "colonne": [
+     "it changes speed every shot, so your brain has to read and react the whole rally, no time to drift"
+    ],
+    "chute": "most sports centers rent a court and two rackets by the hour"
+   }
+  },
+  {
+   "type": "calyra",
+   "photo": "images/banque/repas-042.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "a post-game meal",
+    "accroche": "the _recovery_ is part of the sport",
+    "colonne": [
+     "protein and carbs after training help your body recover, and a real plate beats a vending machine snack",
+     "i snap my post-game plate with the calyra app to see if i got enough protein"
+    ],
+    "chute": "chicken, potatoes and greens within two hours"
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/escrime.jpg",
+   "cadrage": {
+    "y": 0.4
+   },
+   "en": {
+    "nom": "fencing",
+    "accroche": "chess, but _with swords_",
+    "colonne": [
+     "every touch is a quick decision about distance and timing, and that kind of focus makes the hour disappear"
+    ],
+    "chute": "most clubs lend you the mask and jacket for the first lessons"
+   }
+  },
+  {
+   "type": "artura",
+   "photo": "images/banque/a-riviere.jpg",
+   "cadrage": {
+    "y": 0.55
+   },
+   "en": {
+    "nom": "landscapes painted outside",
+    "accroche": "artists _hiked_ for this _view_",
+    "colonne": [
+     "landscape painters walked for days to paint one valley, and spotting the tiny details trains your eye like a replay",
+     "_pro tip_: artura gives me one painting a day and the story behind it, in a few minutes"
+    ],
+    "chute": "look at one landscape for five minutes after a game"
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/surf.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "surfing",
+    "accroche": "no two _waves_ are the _same_",
+    "colonne": [
+     "the ocean keeps changing, so your brain stays switched on, and catching even one wave feels huge"
+    ],
+    "chute": "book one beginner lesson with a soft board"
+   }
+  }
+ ]
+}

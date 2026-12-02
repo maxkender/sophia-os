@@ -1,4 +1,4 @@
--- 0916 : BLEO, file à juger : âge limite des imports par label.
+-- 0918 : BLEO, file à juger : âge limite des imports par label.
 --
 -- Décision d'Adrien du 02/12 (analyse/rapports/2026-12-02-labels.md). Depuis 0660, un
 -- import arrivé depuis plus de `file_juger.age_max_import_jours` (30) jours n'est plus
@@ -32,7 +32,7 @@ begin
   for i in 1 .. array_length(p_paires, 1) / 2 loop
     n := (length(d) - length(replace(d, p_paires[2 * i - 1], ''))) / length(p_paires[2 * i - 1]);
     if n <> 1 then
-      raise exception '0916 : % : bloc % trouvé % fois (attendu 1), rien n''est changé', p_fn, i, n;
+      raise exception '0918 : % : bloc % trouvé % fois (attendu 1), rien n''est changé', p_fn, i, n;
     end if;
     d := replace(d, p_paires[2 * i - 1], p_paires[2 * i]);
   end loop;
@@ -42,7 +42,7 @@ $function$;
 
 select pg_temp.bleo_patcher('public.bleo_tirage(date, text)'::regprocedure, array[
 $a$          or c.created_at >= now() - make_interval(days => v_age_max_import));$a$,
-$b$          -- 0916 : âge limite propre au label (file_juger.age_max_import_jours_labels), sinon le global.
+$b$          -- 0918 : âge limite propre au label (file_juger.age_max_import_jours_labels), sinon le global.
           or c.created_at >= now() - make_interval(days => coalesce(
                (select max((reg->'file_juger'->'age_max_import_jours_labels'->>l.slug)::int)
                   from contenu_labels cl join labels l on l.id = cl.label_id

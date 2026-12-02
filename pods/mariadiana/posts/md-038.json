@@ -9,10 +9,36 @@
  "type_bleo": "declinaison",
  "parent_contenu_id": "57a1c80d-6f70-4ce2-a2ef-6830f00d02cf",
  "titre": {
-  "en": "Paintings By Women History Tried To Forget"
+  "en": "Paintings By Women History Tried To Forget",
+  "fr": "Peintres femmes que l'histoire a oubliées",
+  "it": "Pittrici che la storia voleva dimenticare",
+  "es-419": "Pintoras que la historia quiso olvidar",
+  "el": "Γυναίκες ζωγράφοι που ξέχασε η ιστορία",
+  "hu": "Festőnők, akiket elfelejtett a történelem",
+  "sr": "Slikarke koje je istorija htela da zaboravi",
+  "hr": "Slikarice koje je povijest htjela zaboraviti",
+  "lv": "Gleznotājas, kuras vēsture gribēja aizmirst",
+  "ro": "Pictorițe pe care istoria a vrut să le uite",
+  "pt-BR": "Pintoras que a história quis esquecer",
+  "cs": "Malířky, na které chtěla historie zapomenout",
+  "de": "Malerinnen, die man vergessen wollte",
+  "tr": "Tarihin unutmak istediği kadın ressamlar"
  },
  "legendes": {
-  "en": "#arthistory #painting #womenartists #angelicakauffman #museum"
+  "en": "#arthistory #painting #womenartists #angelicakauffman #museum",
+  "fr": "#histoiredelart #peinture #femmesartistes #angelicakauffman #musée",
+  "it": "#storiadellarte #pittura #donneartiste #angelicakauffman #museo",
+  "es-419": "#historiadelarte #pintura #mujeresartistas #angelicakauffman #museo",
+  "el": "#ιστορίατηςτέχνης #ζωγραφική #γυναίκεςκαλλιτέχνιδες #angelicakauffman #μουσείο",
+  "hu": "#művészettörténet #festészet #nőiművészek #angelicakauffman #múzeum",
+  "sr": "#istorijaumetnosti #slikarstvo #umetnice #angelicakauffman #muzej",
+  "hr": "#povijestumjetnosti #slikarstvo #umjetnice #angelicakauffman #muzej",
+  "lv": "#mākslasvēsture #glezniecība #sievietesmākslinieces #angelicakauffman #muzejs",
+  "ro": "#istoriaartei #pictură #femeiartiste #angelicakauffman #muzeu",
+  "pt-BR": "#históriadaarte #pintura #mulheresartistas #angelicakauffman #museu",
+  "cs": "#dějinyumění #malířství #umělkyně #angelicakauffman #muzeum",
+  "de": "#kunstgeschichte #malerei #künstlerinnen #angelicakauffman #museum",
+  "tr": "#sanattarihi #resim #kadınsanatçılar #angelicakauffman #müze"
  },
  "musique": {
   "titre": "la petite fille de la mer",
@@ -62,6 +88,45 @@
    "image": "images/pinterest/pin4-09.jpg",
    "en": {
     "titre": "Paintings By Women History Tried To Forget"
+   },
+   "fr": {
+    "titre": "Peintres femmes que l'histoire a oubliées"
+   },
+   "it": {
+    "titre": "Pittrici che la storia voleva dimenticare"
+   },
+   "es-419": {
+    "titre": "Pintoras que la historia quiso olvidar"
+   },
+   "el": {
+    "titre": "Γυναίκες ζωγράφοι που ξέχασε η ιστορία"
+   },
+   "hu": {
+    "titre": "Festőnők, akiket elfelejtett a történelem"
+   },
+   "sr": {
+    "titre": "Slikarke koje je istorija htela da zaboravi"
+   },
+   "hr": {
+    "titre": "Slikarice koje je povijest htjela zaboraviti"
+   },
+   "lv": {
+    "titre": "Gleznotājas, kuras vēsture gribēja aizmirst"
+   },
+   "ro": {
+    "titre": "Pictorițe pe care istoria a vrut să le uite"
+   },
+   "pt-BR": {
+    "titre": "Pintoras que a história quis esquecer"
+   },
+   "cs": {
+    "titre": "Malířky, na které chtěla historie zapomenout"
+   },
+   "de": {
+    "titre": "Malerinnen, die man vergessen wollte"
+   },
+   "tr": {
+    "titre": "Tarihin unutmak istediği kadın ressamlar"
    }
   },
   {
@@ -70,6 +135,71 @@
    "en": {
     "titre": "The Sorrow of Telemachus",
     "texte": "was painted by Angelica Kauffmann in 1783. In 1768 she was one of only two women among the founders of London's Royal Academy. The next woman to become a full member was elected in 1936.",
+    "artiste": "Angelica Kauffmann"
+   },
+   "fr": {
+    "titre": "Le Chagrin de Télémaque",
+    "texte": "a été peint par Angelica Kauffmann en 1783. En 1768, elle était l'une des deux seules femmes parmi les fondateurs de la Royal Academy de Londres. La femme suivante à en devenir membre à part entière a été élue en 1936.",
+    "artiste": "Angelica Kauffmann"
+   },
+   "es-419": {
+    "titre": "El dolor de Telémaco",
+    "texte": "fue pintado por Angelica Kauffmann en 1783. En 1768 fue una de las dos únicas mujeres entre los fundadores de la Royal Academy de Londres. La siguiente mujer en ser miembro de pleno derecho fue elegida en 1936.",
+    "artiste": "Angelica Kauffmann"
+   },
+   "it": {
+    "titre": "Il dolore di Telemaco",
+    "texte": "fu dipinto da Angelica Kauffmann nel 1783. Nel 1768 era una delle sole due donne tra i fondatori della Royal Academy di Londra. La donna successiva a diventarne membro a pieno titolo fu eletta nel 1936.",
+    "artiste": "Angelica Kauffmann"
+   },
+   "el": {
+    "titre": "Η θλίψη του Τηλέμαχου",
+    "texte": "ζωγραφίστηκε από την Αγγελική Κάουφμαν το 1783. Το 1768 ήταν μία από τις μόλις δύο γυναίκες ανάμεσα στους ιδρυτές της Βασιλικής Ακαδημίας του Λονδίνου. Η επόμενη γυναίκα που έγινε πλήρες μέλος εξελέγη το 1936.",
+    "artiste": "Αγγελική Κάουφμαν"
+   },
+   "hu": {
+    "titre": "Télemakhosz bánata",
+    "texte": "Angelica Kauffmann festette 1783-ban. 1768-ban ő volt egyike annak a mindössze két nőnek, akik a londoni Királyi Akadémiát alapították. A következő nőt csak 1936-ban választották teljes jogú taggá.",
+    "artiste": "Angelica Kauffmann"
+   },
+   "sr": {
+    "titre": "Telemahova tuga",
+    "texte": "naslikala je Anđelika Kaufman 1783. godine. Godine 1768. bila je jedna od samo dve žene među osnivačima londonske Kraljevske akademije. Sledeća žena postala je punopravna članica tek 1936.",
+    "artiste": "Anđelika Kaufman"
+   },
+   "hr": {
+    "titre": "Telemahova tuga",
+    "texte": "naslikala je Angelica Kauffmann 1783. godine. Godine 1768. bila je jedna od samo dvije žene među osnivačima londonske Kraljevske akademije. Sljedeća žena postala je punopravna članica tek 1936.",
+    "artiste": "Angelica Kauffmann"
+   },
+   "lv": {
+    "titre": "Tēlemaha bēdas",
+    "texte": "1783. gadā gleznoja Andželika Kaufmane. 1768. gadā viņa bija viena no tikai divām sievietēm starp Londonas Karaliskās akadēmijas dibinātājiem. Nākamo sievieti par pilntiesīgu locekli ievēlēja tikai 1936. gadā.",
+    "artiste": "Andželika Kaufmane"
+   },
+   "ro": {
+    "titre": "Durerea lui Telemah",
+    "texte": "a fost pictat de Angelica Kauffmann în 1783. În 1768 era una dintre doar două femei printre fondatorii Academiei Regale din Londra. Următoarea femeie care a devenit membru cu drepturi depline a fost aleasă în 1936.",
+    "artiste": "Angelica Kauffmann"
+   },
+   "pt-BR": {
+    "titre": "A tristeza de Telêmaco",
+    "texte": "foi pintado por Angelica Kauffmann em 1783. Em 1768, ela era uma das duas únicas mulheres entre os fundadores da Royal Academy de Londres. A mulher seguinte a se tornar membro pleno foi eleita em 1936.",
+    "artiste": "Angelica Kauffmann"
+   },
+   "cs": {
+    "titre": "Télemachův žal",
+    "texte": "namalovala Angelica Kauffmannová roku 1783. V roce 1768 byla jednou z pouhých dvou žen mezi zakladateli londýnské Královské akademie. Další žena se řádnou členkou stala až v roce 1936.",
+    "artiste": "Angelica Kauffmannová"
+   },
+   "de": {
+    "titre": "Der Kummer des Telemach",
+    "texte": "malte Angelica Kauffmann 1783. 1768 war sie eine von nur zwei Frauen unter den Gründern der Londoner Royal Academy. Die nächste Frau wurde erst 1936 zum Vollmitglied gewählt.",
+    "artiste": "Angelica Kauffmann"
+   },
+   "tr": {
+    "titre": "Telemakhos'un Kederi",
+    "texte": "1783'te Angelica Kauffmann tarafından yapıldı. 1768'de Londra Kraliyet Akademisi'nin kurucuları arasındaki yalnızca iki kadından biriydi. Tam üye seçilen bir sonraki kadın ancak 1936'da geldi.",
     "artiste": "Angelica Kauffmann"
    }
   },
@@ -80,6 +210,71 @@
     "titre": "Madame de Richemont and Her Son",
     "texte": "was painted in 1802 by Marie-Guillemine Benoist, two years after her Portrait of a Black Woman, now in the Louvre. In 1814 she stopped exhibiting for good, because of her husband's career.",
     "artiste": "Marie-Guillemine Benoist"
+   },
+   "fr": {
+    "titre": "Madame de Richemont et son fils",
+    "texte": "a été peint en 1802 par Marie-Guillemine Benoist, deux ans après son Portrait d'une femme noire, aujourd'hui au Louvre. En 1814, elle a cessé d'exposer pour de bon, à cause de la carrière de son mari.",
+    "artiste": "Marie-Guillemine Benoist"
+   },
+   "es-419": {
+    "titre": "Madame de Richemont y su hijo",
+    "texte": "fue pintado en 1802 por Marie-Guillemine Benoist, dos años después de su Retrato de una mujer negra, hoy en el Louvre. En 1814 dejó de exponer para siempre, por la carrera de su esposo.",
+    "artiste": "Marie-Guillemine Benoist"
+   },
+   "it": {
+    "titre": "Madame de Richemont e suo figlio",
+    "texte": "fu dipinto nel 1802 da Marie-Guillemine Benoist, due anni dopo il suo Ritratto di donna nera, oggi al Louvre. Nel 1814 smise per sempre di esporre, a causa della carriera del marito.",
+    "artiste": "Marie-Guillemine Benoist"
+   },
+   "el": {
+    "titre": "Η κυρία ντε Ρισμόν και ο γιος της",
+    "texte": "ζωγραφίστηκε το 1802 από τη Μαρί-Γκιγιεμίν Μπενουά, δύο χρόνια μετά το Πορτρέτο μιας μαύρης γυναίκας, που βρίσκεται σήμερα στο Λούβρο. Το 1814 σταμάτησε οριστικά να εκθέτει, εξαιτίας της καριέρας του συζύγου της.",
+    "artiste": "Μαρί-Γκιγιεμίν Μπενουά"
+   },
+   "hu": {
+    "titre": "Madame de Richemont és fia",
+    "texte": "Marie-Guillemine Benoist festette 1802-ben, két évvel a Fekete nő portréja után, amely ma a Louvre-ban van. 1814-ben végleg abbahagyta a kiállítást, a férje karrierje miatt.",
+    "artiste": "Marie-Guillemine Benoist"
+   },
+   "sr": {
+    "titre": "Gospođa de Rišmon i njen sin",
+    "texte": "naslikala je 1802. Mari-Gijemin Benoa, dve godine posle svog Portreta crnkinje, koji je danas u Luvru. Godine 1814. zauvek je prestala da izlaže, zbog muževljeve karijere.",
+    "artiste": "Mari-Gijemin Benoa"
+   },
+   "hr": {
+    "titre": "Gospođa de Richemont i njezin sin",
+    "texte": "naslikala je 1802. Marie-Guillemine Benoist, dvije godine nakon svojeg Portreta crnkinje, koji je danas u Louvreu. Godine 1814. zauvijek je prestala izlagati, zbog muževe karijere.",
+    "artiste": "Marie-Guillemine Benoist"
+   },
+   "lv": {
+    "titre": "Madame de Rišmona ar dēlu",
+    "texte": "1802. gadā gleznoja Marī Gijemīna Benuā, divus gadus pēc sava Melnādainas sievietes portreta, kas tagad atrodas Luvrā. 1814. gadā viņa uz visiem laikiem pārstāja izstādīties vīra karjeras dēļ.",
+    "artiste": "Marī Gijemīna Benuā"
+   },
+   "ro": {
+    "titre": "Doamna de Richemont și fiul ei",
+    "texte": "a fost pictat în 1802 de Marie-Guillemine Benoist, la doi ani după Portretul unei femei de culoare, aflat azi la Luvru. În 1814 a încetat definitiv să mai expună, din cauza carierei soțului ei.",
+    "artiste": "Marie-Guillemine Benoist"
+   },
+   "pt-BR": {
+    "titre": "Madame de Richemont e seu filho",
+    "texte": "foi pintado em 1802 por Marie-Guillemine Benoist, dois anos depois do seu Retrato de uma mulher negra, hoje no Louvre. Em 1814, ela parou de expor para sempre, por causa da carreira do marido.",
+    "artiste": "Marie-Guillemine Benoist"
+   },
+   "cs": {
+    "titre": "Madame de Richemont se synem",
+    "texte": "namalovala roku 1802 Marie-Guillemine Benoistová, dva roky po svém Portrétu černošky, který je dnes v Louvru. V roce 1814 přestala navždy vystavovat, kvůli manželově kariéře.",
+    "artiste": "Marie-Guillemine Benoistová"
+   },
+   "de": {
+    "titre": "Madame de Richemont und ihr Sohn",
+    "texte": "malte Marie-Guillemine Benoist 1802, zwei Jahre nach ihrem Porträt einer schwarzen Frau, das heute im Louvre hängt. 1814 hörte sie für immer auf auszustellen, wegen der Karriere ihres Mannes.",
+    "artiste": "Marie-Guillemine Benoist"
+   },
+   "tr": {
+    "titre": "Madame de Richemont ve Oğlu",
+    "texte": "1802'de Marie-Guillemine Benoist tarafından, bugün Louvre'da bulunan Siyahi Bir Kadının Portresi'nden iki yıl sonra yapıldı. 1814'te kocasının kariyeri yüzünden sergi açmayı tamamen bıraktı.",
+    "artiste": "Marie-Guillemine Benoist"
    }
   },
   {
@@ -89,6 +284,71 @@
     "titre": "A Woman Seated on a Balustrade",
     "texte": "was painted around 1801 by Marie-Denise Villers, whose best work was long credited to a man. Her name almost vanished from art history. This canvas only joined the Met's collection in 2026.",
     "artiste": "Marie-Denise Villers"
+   },
+   "fr": {
+    "titre": "Femme assise sur une balustrade",
+    "texte": "a été peinte vers 1801 par Marie-Denise Villers, dont la plus belle œuvre a longtemps été attribuée à un homme. Son nom a presque disparu de l'histoire de l'art. Cette toile n'est entrée dans la collection du Met qu'en 2026.",
+    "artiste": "Marie-Denise Villers"
+   },
+   "es-419": {
+    "titre": "Mujer sentada en una balaustrada",
+    "texte": "fue pintada hacia 1801 por Marie-Denise Villers, cuya mejor obra se atribuyó durante mucho tiempo a un hombre. Su nombre casi desapareció de la historia del arte. Este lienzo recién entró en la colección del Met en 2026.",
+    "artiste": "Marie-Denise Villers"
+   },
+   "it": {
+    "titre": "Donna seduta su una balaustra",
+    "texte": "fu dipinta intorno al 1801 da Marie-Denise Villers, la cui opera migliore fu a lungo attribuita a un uomo. Il suo nome è quasi scomparso dalla storia dell'arte. Questa tela è entrata nella collezione del Met solo nel 2026.",
+    "artiste": "Marie-Denise Villers"
+   },
+   "el": {
+    "titre": "Γυναίκα καθισμένη σε κιγκλίδωμα",
+    "texte": "ζωγραφίστηκε γύρω στο 1801 από τη Μαρί-Ντενίζ Βιλέρ, το καλύτερο έργο της οποίας αποδιδόταν για χρόνια σε έναν άντρα. Το όνομά της παραλίγο να χαθεί από την ιστορία της τέχνης. Ο καμβάς αυτός μπήκε στη συλλογή του Met μόλις το 2026.",
+    "artiste": "Μαρί-Ντενίζ Βιλέρ"
+   },
+   "hu": {
+    "titre": "Korláton ülő nő",
+    "texte": "Marie-Denise Villers festette 1801 körül, akinek legjobb művét sokáig egy férfinak tulajdonították. A neve szinte eltűnt a művészettörténetből. Ez a vászon csak 2026-ban került a Met gyűjteményébe.",
+    "artiste": "Marie-Denise Villers"
+   },
+   "sr": {
+    "titre": "Žena koja sedi na balustradi",
+    "texte": "naslikala je oko 1801. Mari-Deniz Viler, čije je najbolje delo dugo pripisivano jednom muškarcu. Njeno ime je skoro nestalo iz istorije umetnosti. Ovo platno ušlo je u kolekciju Meta tek 2026.",
+    "artiste": "Mari-Deniz Viler"
+   },
+   "hr": {
+    "titre": "Žena koja sjedi na balustradi",
+    "texte": "naslikala je oko 1801. Marie-Denise Villers, čije je najbolje djelo dugo pripisivano jednom muškarcu. Njezino je ime gotovo nestalo iz povijesti umjetnosti. Ovo platno ušlo je u zbirku Meta tek 2026.",
+    "artiste": "Marie-Denise Villers"
+   },
+   "lv": {
+    "titre": "Sieviete uz balustrādes",
+    "texte": "ap 1801. gadu gleznoja Marī Denīza Vilēra, kuras labāko darbu ilgi piedēvēja vīrietim. Viņas vārds gandrīz pazuda no mākslas vēstures. Šis audekls Metropolitēna muzeja kolekcijā nonāca tikai 2026. gadā.",
+    "artiste": "Marī Denīza Vilēra"
+   },
+   "ro": {
+    "titre": "Femeie așezată pe o balustradă",
+    "texte": "a fost pictată în jurul anului 1801 de Marie-Denise Villers, a cărei cea mai bună operă a fost multă vreme atribuită unui bărbat. Numele ei aproape a dispărut din istoria artei. Această pânză a intrat în colecția Met abia în 2026.",
+    "artiste": "Marie-Denise Villers"
+   },
+   "pt-BR": {
+    "titre": "Mulher sentada numa balaustrada",
+    "texte": "foi pintada por volta de 1801 por Marie-Denise Villers, cuja melhor obra foi por muito tempo atribuída a um homem. Seu nome quase sumiu da história da arte. Esta tela só entrou na coleção do Met em 2026.",
+    "artiste": "Marie-Denise Villers"
+   },
+   "cs": {
+    "titre": "Žena sedící na balustrádě",
+    "texte": "namalovala kolem roku 1801 Marie-Denise Villersová, jejíž nejlepší dílo bylo dlouho připisováno muži. Její jméno téměř zmizelo z dějin umění. Toto plátno se do sbírky Metu dostalo až v roce 2026.",
+    "artiste": "Marie-Denise Villersová"
+   },
+   "de": {
+    "titre": "Frau auf einer Balustrade",
+    "texte": "malte Marie-Denise Villers um 1801. Ihr bestes Werk wurde lange einem Mann zugeschrieben, und ihr Name verschwand fast aus der Kunstgeschichte. Dieses Bild kam erst 2026 in die Sammlung des Met.",
+    "artiste": "Marie-Denise Villers"
+   },
+   "tr": {
+    "titre": "Korkulukta Oturan Kadın",
+    "texte": "1801 civarında Marie-Denise Villers tarafından yapıldı; en iyi eseri uzun süre bir erkeğe atfedildi. Adı sanat tarihinden neredeyse silindi. Bu tuval Met koleksiyonuna ancak 2026'da girdi.",
+    "artiste": "Marie-Denise Villers"
    }
   },
   {
@@ -97,6 +357,71 @@
    "en": {
     "titre": "The Interior of a Woman Painter's Studio",
     "texte": "was painted by Marie-Victoire Lemoine in 1789, when the Royal Academy in Paris admitted only four women at a time. I only noticed the pupil drawing at her feet because of Artura, which zooms into the details you'd miss.",
+    "artiste": "Marie-Victoire Lemoine"
+   },
+   "fr": {
+    "titre": "Intérieur d'atelier d'une femme peintre",
+    "texte": "a été peint par Marie-Victoire Lemoine en 1789, quand l'Académie royale de Paris n'admettait que quatre femmes à la fois. Je n'ai remarqué l'élève qui dessine à ses pieds que grâce à Artura, qui zoome sur les détails qu'on raterait.",
+    "artiste": "Marie-Victoire Lemoine"
+   },
+   "es-419": {
+    "titre": "Interior del taller de una pintora",
+    "texte": "fue pintado por Marie-Victoire Lemoine en 1789, cuando la Real Academia de París solo admitía a cuatro mujeres a la vez. Solo noté a la alumna que dibuja a sus pies gracias a Artura, que hace zoom en los detalles que se te escaparían.",
+    "artiste": "Marie-Victoire Lemoine"
+   },
+   "it": {
+    "titre": "Interno dello studio di una pittrice",
+    "texte": "fu dipinto da Marie-Victoire Lemoine nel 1789, quando l'Accademia reale di Parigi ammetteva solo quattro donne alla volta. Ho notato l'allieva che disegna ai suoi piedi solo grazie ad Artura, che fa lo zoom sui dettagli che ti sfuggirebbero.",
+    "artiste": "Marie-Victoire Lemoine"
+   },
+   "el": {
+    "titre": "Το εργαστήριο μιας ζωγράφου",
+    "texte": "ζωγραφίστηκε από τη Μαρί-Βικτουάρ Λεμουάν το 1789, όταν η Βασιλική Ακαδημία του Παρισιού δεχόταν μόνο τέσσερις γυναίκες κάθε φορά. Πρόσεξα τη μαθήτρια που σχεδιάζει στα πόδια της μόνο χάρη στο Artura, που κάνει ζουμ στις λεπτομέρειες που θα σου ξέφευγαν.",
+    "artiste": "Μαρί-Βικτουάρ Λεμουάν"
+   },
+   "hu": {
+    "titre": "Egy festőnő műtermének belseje",
+    "texte": "Marie-Victoire Lemoine festette 1789-ben, amikor a párizsi Királyi Akadémia egyszerre csak négy nőt fogadott be. A lábánál rajzoló tanítványt csak az Artura appnak köszönhetően vettem észre, ami ráközelít a részletekre, amelyek elkerülnék a figyelmedet.",
+    "artiste": "Marie-Victoire Lemoine"
+   },
+   "sr": {
+    "titre": "Unutrašnjost ateljea jedne slikarke",
+    "texte": "naslikala je Mari-Viktoar Lemoan 1789, kada je Kraljevska akademija u Parizu primala samo četiri žene u isto vreme. Učenicu koja crta kod njenih nogu primetila sam tek zahvaljujući aplikaciji Artura, koja zumira detalje koji bi ti inače promakli.",
+    "artiste": "Mari-Viktoar Lemoan"
+   },
+   "hr": {
+    "titre": "Unutrašnjost ateljea jedne slikarice",
+    "texte": "naslikala je Marie-Victoire Lemoine 1789., kad je Kraljevska akademija u Parizu primala samo četiri žene u isto vrijeme. Učenicu koja crta kraj njezinih nogu primijetila sam tek zahvaljujući aplikaciji Artura, koja zumira detalje koji bi ti inače promakli.",
+    "artiste": "Marie-Victoire Lemoine"
+   },
+   "lv": {
+    "titre": "Gleznotājas darbnīcas interjers",
+    "texte": "1789. gadā gleznoja Marī Viktuāra Lemuāna, kad Parīzes Karaliskā akadēmija vienlaikus uzņēma tikai četras sievietes. Skolnieci, kas zīmē pie viņas kājām, pamanīju tikai pateicoties lietotnei Artura, kas pietuvina detaļas, kuras tu citādi palaistu garām.",
+    "artiste": "Marī Viktuāra Lemuāna"
+   },
+   "ro": {
+    "titre": "Interiorul atelierului unei pictorițe",
+    "texte": "a fost pictat de Marie-Victoire Lemoine în 1789, când Academia Regală din Paris primea doar patru femei în același timp. Am observat eleva care desenează la picioarele ei doar datorită aplicației Artura, care face zoom pe detaliile pe care le-ai rata.",
+    "artiste": "Marie-Victoire Lemoine"
+   },
+   "pt-BR": {
+    "titre": "Interior do ateliê de uma pintora",
+    "texte": "foi pintado por Marie-Victoire Lemoine em 1789, quando a Academia Real de Paris só admitia quatro mulheres por vez. Só notei a aluna desenhando aos pés dela graças ao app Artura, que dá zoom nos detalhes que passariam despercebidos.",
+    "artiste": "Marie-Victoire Lemoine"
+   },
+   "cs": {
+    "titre": "Interiér ateliéru malířky",
+    "texte": "namalovala Marie-Victoire Lemoinová roku 1789, kdy Královská akademie v Paříži přijímala jen čtyři ženy najednou. Žačku, která kreslí u jejích nohou, jsem si všimla jen díky aplikaci Artura, která přibližuje detaily, jež by ti unikly.",
+    "artiste": "Marie-Victoire Lemoinová"
+   },
+   "de": {
+    "titre": "Das Atelier einer Malerin",
+    "texte": "malte Marie-Victoire Lemoine 1789, als die Königliche Akademie in Paris nur vier Frauen gleichzeitig aufnahm. Die Schülerin, die zu ihren Füßen zeichnet, habe ich erst dank der App Artura bemerkt, die in die Details zoomt, die man sonst übersieht.",
+    "artiste": "Marie-Victoire Lemoine"
+   },
+   "tr": {
+    "titre": "Bir Kadın Ressamın Atölyesi",
+    "texte": "1789'da Marie-Victoire Lemoine tarafından, Paris Kraliyet Akademisi'nin aynı anda yalnızca dört kadın kabul ettiği bir dönemde yapıldı. Ayaklarının dibinde çizim yapan öğrenciyi ancak Artura uygulaması sayesinde fark ettim, gözden kaçacak ayrıntılara zoom yapıyor.",
     "artiste": "Marie-Victoire Lemoine"
    }
   }

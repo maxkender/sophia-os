@@ -422,13 +422,13 @@ export async function supprimerDefinitivement(id: string | string[]): Promise<vo
 export async function ajouterComptes(
   handles: string[], carte: CarteLabel | null, sections: Section[],
   opts: { remarques?: Record<string, string> } = {},
-): Promise<{ crees: string[]; deja: string[]; ids: string[] }> {
+): Promise<{ crees: string[]; deja: string[]; ids: string[]; dejaImportes?: string[]; sortisCorbeille?: string[] }> {
   const apps = sections.length ? appsDe(sections) : null;
   const lien = carte ? { label_propose_id: carte.id, label_id: carte.label_id } : {};
   const remarque = (h: string) => opts.remarques?.[h]?.trim() || null;
-  const { data: existants, error: e1 } = await supabase.from("bible_comptes").select("id, handle").in("handle", handles);
+  const { data: existants, error: e1 } = await supabase.from("bible_comptes").select("id, handle, compte_reference_id, supprime_at").in("handle", handles);
   if (e1) throw new Error(e1.message);
-  const deja = (existants ?? []) as { id: string; handle: string }[];
+  const deja = (existants ?? []) as { id: string; handle: string; compte_reference_id: string | null; supprime_at: string | null }[];
   const nouveaux = handles.filter((h) => !deja.some((d) => d.handle === h));
   const ids: string[] = deja.map((d) => d.id);
   for (const d of deja) {
@@ -444,7 +444,39 @@ export async function ajouterComptes(
     if (error) throw new Error(error.message);
     ids.push(...((data ?? []) as { id: string }[]).map((r) => r.id));
   }
-  return { crees: nouveaux, deja: deja.map((d) => d.handle), ids };
+  return {
+    crees: nouveaux, deja: deja.map((d) => d.handle), ids,
+    // 2/12 : un compte déjà importé est une source, il ne revient pas dans « À importer » ; un compte de la
+    // corbeille en ressort. Le dialogue le dit (`bilanAjout`), au lieu d'un « rangé ici » qu'on ne retrouve pas.
+    dejaImportes: deja.filter((d) => d.compte_reference_id).map((d) => d.handle),
+    sortisCorbeille: deja.filter((d) => d.supprime_at && !d.compte_reference_id).map((d) => d.handle),
+  };
+}
+
+/**
+ * Le bilan d'un ajout, en clair (2/12, Max : « y'a marqué que ça y est déjà, pourtant je ne vois pas le compte »).
+ * Un compte déjà importé est une source : on dit dans quel onglet et sous quel label le trouver (`ou`, lu dans les
+ * sources de la page), au lieu de « rangé ici » alors qu'il n'apparaît pas dans « À importer ».
+ */
+export function bilanAjout(
+  r: { crees: string[]; deja: string[]; dejaImportes?: string[]; sortisCorbeille?: string[] },
+  ou: (handle: string) => { onglet: string; labels: string[] } | null = () => null,
+): string {
+  const s = (n: number) => (n > 1 ? "s" : "");
+  const importes = r.dejaImportes ?? [];
+  const corbeille = (r.sortisCorbeille ?? []).filter((h) => !importes.includes(h));
+  const ranges = r.deja.filter((h) => !importes.includes(h) && !corbeille.includes(h));
+  const phrases = [`${r.crees.length} ajouté${s(r.crees.length)}.`];
+  if (ranges.length) phrases.push(`${ranges.length} déjà dans la Bible (rangé${s(ranges.length)} ici).`);
+  if (corbeille.length) phrases.push(`${corbeille.length} sorti${s(corbeille.length)} de la corbeille et rangé${s(corbeille.length)} ici : ${corbeille.map((h) => `@${h}`).join(", ")}.`);
+  for (const h of importes) {
+    const lieu = ou(h);
+    phrases.push(lieu
+      ? `@${h} est déjà importé : c'est une source, onglet « ${lieu.onglet} »${lieu.labels.length ? `, label ${lieu.labels.join(", ")}` : ""}. Il n'apparaît plus dans « À importer ».`
+      : `@${h} est déjà importé : c'est une source, à chercher dans les onglets des sources (« À l'essai », « Mise à jour hebdo »…). Il n'apparaît plus dans « À importer ».`);
+  }
+  if (r.crees.length || ranges.length || corbeille.length) phrases.push("Les miniatures arrivent dans une minute.");
+  return phrases.join(" ");
 }
 
 export async function rafraichirMiniatures(id: string): Promise<void> {

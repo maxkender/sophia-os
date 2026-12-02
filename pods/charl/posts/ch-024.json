@@ -1,0 +1,479 @@
+{
+  "id": "ch-024",
+  "type_bleo": "full_test",
+  "source": {
+    "url": "https://www.tiktok.com/@charl.focus/photo/7706258701463653664",
+    "vues": 254300,
+    "publie_le": "2026-11-09",
+    "accroche": "cómo dejar de PROCRASTINAR (de verdad)"
+  },
+  "titre": {
+    "es": "cómo dejar de procrastinar (según la ciencia)",
+    "fr": "comment arrêter de procrastiner (selon la science)",
+    "it": "come smettere di procrastinare (secondo la scienza)",
+    "pt-BR": "como parar de procrastinar (segundo a ciência)",
+    "de": "so hörst du auf, aufzuschieben (laut wissenschaft)",
+    "ro": "cum să nu mai amâni (după știință)",
+    "hu": "hogyan hagyd abba a halogatást (a tudomány szerint)",
+    "es-419": "cómo dejar de procrastinar (según la ciencia)"
+  },
+  "legendes": {
+    "es": "#procrastinar #productividad #disciplina #habitos #estudiantes",
+    "fr": "#procrastination #productivite #discipline #habitudes #etudiants",
+    "it": "#procrastinazione #produttivita #disciplina #abitudini #studenti",
+    "pt-BR": "#procrastinacao #produtividade #disciplina #habitos #estudantes",
+    "de": "#aufschieben #produktivitaet #disziplin #gewohnheiten #studium",
+    "ro": "#amanare #productivitate #disciplina #obiceiuri #studenti",
+    "hu": "#halogatas #produktivitas #fegyelem #szokasok #diakok",
+    "es-419": "#procrastinar #productividad #disciplina #habitos #estudiantes"
+  },
+  "musique": {
+    "titre": "original sound",
+    "url": "https://www.tiktok.com/music/original-sound-7010138448015280901"
+  },
+  "notes": "Full test (jauge du 02/12 : 2 full tests sur 3) : accroche jamais faite chez nous (son « cómo dejar de PROCRASTINAR (de verdad) », 254,3 k vues, 09/11, était la source de ch-002, ch-007 et ch-016, jamais leur mot clé), sa famille « cómo … tu / MOT CLÉ ». Faits vérifiés : Tice et Baumeister (1997, Psychological Science, Case Western Reserve University) : sur un semestre, les étudiants qui procrastinent sont moins stressés au début, plus stressés à la fin et ont de moins bonnes notes ; Wohl, Pychyl et Bennett (2010, Personality and Individual Differences, université Carleton, Ottawa) : les étudiants qui se sont pardonné d'avoir procrastiné avant le premier partiel procrastinent moins pour le suivant ; Hershfield et al. (2011, Journal of Marketing Research, avec l'université Stanford) : des participants qui voient une image vieillie de leur propre visage mettent plus d'argent de côté pour la retraite. Rien de médical. Slide Sophia (4) : LOGO, cta C. Images : 8 Seedream (IRM, objets, silhouettes de dos) et 6 de @charl.focus ; la slide Sophia sans visage (une main devant la ville la nuit).",
+  "slides": [
+    {
+      "type": "couverture",
+      "photos": [
+        {
+          "image": "images/photos/s24-irm.jpg"
+        },
+        {
+          "image": "images/photos/c-7713224660661407009-1-couv4.jpg"
+        },
+        {
+          "image": "images/photos/s24-coupes.jpg"
+        },
+        {
+          "image": "images/photos/c-7707992236042079510-1-couv4.jpg"
+        },
+        {
+          "image": "images/photos/s24-pila.jpg"
+        },
+        {
+          "image": "images/photos/c-7706258701463653664-2-p1.jpg"
+        }
+      ],
+      "es": {
+        "haut": "cómo dejar de",
+        "mot": "PROCRASTINAR",
+        "note": "(según la ciencia)"
+      },
+      "fr": {
+        "haut": "comment arrêter de",
+        "mot": "PROCRASTINER",
+        "note": "(selon la science)"
+      },
+      "it": {
+        "haut": "come smettere di",
+        "mot": "PROCRASTINARE",
+        "note": "(secondo la scienza)"
+      },
+      "pt-BR": {
+        "haut": "como parar de",
+        "mot": "PROCRASTINAR",
+        "note": "(segundo a ciência)"
+      },
+      "de": {
+        "haut": "so hörst du auf,",
+        "mot": "AUFZUSCHIEBEN",
+        "note": "(laut wissenschaft)"
+      },
+      "ro": {
+        "haut": "cum să nu mai",
+        "mot": "AMÂNI",
+        "note": "(după știință)"
+      },
+      "hu": {
+        "haut": "hogyan hagyd abba a",
+        "mot": "HALOGATÁST",
+        "note": "(a tudomány szerint)"
+      },
+      "es-419": {
+        "haut": "cómo dejar de",
+        "mot": "PROCRASTINAR",
+        "note": "(según la ciencia)"
+      }
+    },
+    {
+      "type": "point",
+      "mise": "bas",
+      "photos": [
+        {
+          "image": "images/photos/s24-cama.jpg"
+        },
+        {
+          "image": "images/photos/c-7710656896583142678-4-p0.jpg"
+        }
+      ],
+      "es": {
+        "titre": "no te ahorra nada.",
+        "paragraphes": [
+          "dejarlo para mañana **parece un alivio**.",
+          "en estados unidos siguieron a universitarios durante un semestre. al principio, los que lo dejaban todo para después **estaban más tranquilos**.",
+          "al final estaban **más estresados** y sacaron **peores notas**."
+        ]
+      },
+      "fr": {
+        "titre": "ça ne t'épargne rien.",
+        "paragraphes": [
+          "remettre à demain **ressemble à un soulagement**.",
+          "aux états-unis, on a suivi des étudiants pendant un semestre. au début, ceux qui remettaient tout à plus tard **étaient plus détendus**.",
+          "à la fin, ils étaient **plus stressés** et ont eu **de moins bonnes notes**."
+        ]
+      },
+      "it": {
+        "titre": "non ti salva.",
+        "paragraphes": [
+          "rimandare a domani **sembra un sollievo**.",
+          "negli stati uniti hanno seguito degli universitari per un semestre. all'inizio, chi rimandava tutto **era più tranquillo**.",
+          "alla fine era **più stressato** e prese **voti peggiori**."
+        ]
+      },
+      "pt-BR": {
+        "titre": "não te poupa nada.",
+        "paragraphes": [
+          "deixar pra amanhã **parece um alívio**.",
+          "nos estados unidos, acompanharam universitários durante um semestre. no começo, quem deixava tudo pra depois **estava mais tranquilo**.",
+          "no fim, estava **mais estressado** e tirou **notas piores**."
+        ]
+      },
+      "de": {
+        "titre": "es spart dir nichts.",
+        "paragraphes": [
+          "auf morgen verschieben **fühlt sich wie erleichterung an**.",
+          "in den usa begleitete man studierende ein semester lang. am anfang waren die, die alles verschoben, **entspannter**.",
+          "am ende waren sie **gestresster** und hatten **schlechtere noten**."
+        ]
+      },
+      "ro": {
+        "titre": "nu te salvează.",
+        "paragraphes": [
+          "să lași pe mâine **pare o ușurare**.",
+          "în statele unite au urmărit studenți timp de un semestru. la început, cei care amânau tot **erau mai liniștiți**.",
+          "la final erau **mai stresați** și au luat **note mai mici**."
+        ]
+      },
+      "hu": {
+        "titre": "semmit sem spórolsz.",
+        "paragraphes": [
+          "holnapra hagyni **megkönnyebbülésnek tűnik**.",
+          "az egyesült államokban egy félévig követtek egyetemistákat. az elején, akik mindent halogattak, **nyugodtabbak voltak**.",
+          "a végén **stresszesebbek** lettek, és **rosszabb jegyeket** kaptak."
+        ]
+      },
+      "es-419": {
+        "titre": "no te ahorra nada.",
+        "paragraphes": [
+          "dejarlo para mañana **parece un alivio**.",
+          "en estados unidos siguieron a universitarios durante un semestre. al principio, los que lo dejaban todo para después **estaban más tranquilos**.",
+          "al final estaban **más estresados** y sacaron **peores notas**."
+        ]
+      }
+    },
+    {
+      "type": "point",
+      "photos": [
+        {
+          "image": "images/photos/s24-hoja.jpg"
+        },
+        {
+          "image": "images/photos/s24-puerta.jpg"
+        }
+      ],
+      "es": {
+        "titre": "perdónate",
+        "paragraphes": [
+          "en canadá, unos estudiantes que **se perdonaron** por haber procrastinado antes del primer examen…",
+          "…**procrastinaron menos** al preparar el siguiente.",
+          "culparte no te pone a trabajar: **te hace huir otra vez**."
+        ]
+      },
+      "fr": {
+        "titre": "pardonne-toi",
+        "paragraphes": [
+          "au canada, des étudiants qui **se sont pardonné** d'avoir procrastiné avant le premier partiel…",
+          "…**ont moins procrastiné** pour préparer le suivant.",
+          "te culpabiliser ne te met pas au travail: **ça te fait fuir encore**."
+        ]
+      },
+      "it": {
+        "titre": "perdonati",
+        "paragraphes": [
+          "in canada, gli studenti che **si sono perdonati** per aver procrastinato prima del primo esame…",
+          "…**hanno procrastinato meno** per preparare il successivo.",
+          "colpevolizzarti non ti fa lavorare: **ti fa scappare di nuovo**."
+        ]
+      },
+      "pt-BR": {
+        "titre": "se perdoa",
+        "paragraphes": [
+          "no canadá, estudantes que **se perdoaram** por ter procrastinado antes da primeira prova…",
+          "…**procrastinaram menos** pra estudar pra próxima.",
+          "se culpar não te faz trabalhar: **te faz fugir de novo**."
+        ]
+      },
+      "de": {
+        "titre": "vergib dir",
+        "paragraphes": [
+          "in kanada haben studierende, die **sich vergeben haben**, dass sie vor der ersten prüfung aufgeschoben hatten…",
+          "…für die nächste **weniger aufgeschoben**.",
+          "schuldgefühle bringen dich nicht zum arbeiten: **sie lassen dich wieder fliehen**."
+        ]
+      },
+      "ro": {
+        "titre": "iartă-te",
+        "paragraphes": [
+          "în canada, studenții care **și-au iertat** amânarea dinaintea primului examen…",
+          "…**au amânat mai puțin** pentru următorul.",
+          "să te învinovățești nu te pune la treabă: **te face să fugi din nou**."
+        ]
+      },
+      "hu": {
+        "titre": "bocsáss meg magadnak",
+        "paragraphes": [
+          "kanadában azok a diákok, akik **megbocsátottak maguknak**, hogy az első vizsga előtt halogattak…",
+          "…a következőnél **kevesebbet halogattak**.",
+          "a bűntudat nem visz munkára: **újra menekülsz tőle**."
+        ]
+      },
+      "es-419": {
+        "titre": "perdónate",
+        "paragraphes": [
+          "en canadá, unos estudiantes que **se perdonaron** por haber procrastinado antes del primer examen…",
+          "…**procrastinaron menos** al preparar el siguiente.",
+          "culparte no te pone a trabajar: **te hace huir otra vez**."
+        ]
+      }
+    },
+    {
+      "type": "sophia",
+      "photos": [
+        {
+          "image": "images/photos/c-7707724200571604256-6-p1.jpg"
+        }
+      ],
+      "es": {
+        "titre": "empieza por algo corto",
+        "paragraphes": [
+          "lo más difícil es **empezar**.",
+          "en el metro hago **una lección de 10 minutos en Sophia**, con un quiz al final: historia, filosofía, ciencia o economía.",
+          "diez minutos **no dan miedo**. y cuando acabo, ya estoy en marcha."
+        ]
+      },
+      "fr": {
+        "titre": "commence petit",
+        "paragraphes": [
+          "le plus dur, c'est de **commencer**.",
+          "dans le métro, je fais **une leçon de 10 minutes sur Sophia**, avec un quiz à la fin: histoire, philosophie, sciences ou économie.",
+          "dix minutes, **ça ne fait pas peur**. et quand j'ai fini, je suis lancé."
+        ]
+      },
+      "it": {
+        "titre": "inizia in piccolo",
+        "paragraphes": [
+          "la parte più difficile è **iniziare**.",
+          "in metro faccio **una lezione di 10 minuti su Sophia**, con un quiz alla fine: storia, filosofia, scienza o economia.",
+          "dieci minuti **non fanno paura**. e quando finisco, sono già partito."
+        ]
+      },
+      "pt-BR": {
+        "titre": "começa com algo curto",
+        "paragraphes": [
+          "o mais difícil é **começar**.",
+          "no metrô faço **uma lição de 10 minutos no Sophia**, com um quiz no final: história, filosofia, ciência ou economia.",
+          "dez minutos **não dão medo**. e quando termino, já estou no ritmo."
+        ]
+      },
+      "de": {
+        "titre": "fang mit etwas kurzem an",
+        "paragraphes": [
+          "das schwerste ist **anzufangen**.",
+          "in der u-bahn mache ich **eine 10-minuten-lektion in Sophia**, mit einem quiz am ende: geschichte, philosophie, wissenschaft oder wirtschaft.",
+          "zehn minuten **machen keine angst**. und danach bin ich schon im fluss."
+        ]
+      },
+      "ro": {
+        "titre": "începe cu ceva scurt",
+        "paragraphes": [
+          "cel mai greu e **să începi**.",
+          "în metrou fac **o lecție de 10 minute în Sophia**, cu un quiz la final: istorie, filozofie, știință sau economie.",
+          "zece minute **nu sperie**. și când termin, sunt deja pornit."
+        ]
+      },
+      "hu": {
+        "titre": "kezdd kicsiben",
+        "paragraphes": [
+          "a legnehezebb **elkezdeni**.",
+          "a metrón **csinálok egy 10 perces leckét a Sophia appban**, a végén egy kvízzel: történelem, filozófia, tudomány vagy közgazdaságtan.",
+          "tíz perc **nem ijesztő**. és mire végzek, már belelendültem."
+        ]
+      },
+      "es-419": {
+        "titre": "empieza por algo corto",
+        "paragraphes": [
+          "lo más difícil es **empezar**.",
+          "en el metro hago **una lección de 10 minutos en Sophia**, con un quiz al final: historia, filosofía, ciencia o economía.",
+          "diez minutos **no dan miedo**. y cuando acabo, ya estoy en marcha."
+        ]
+      }
+    },
+    {
+      "type": "point",
+      "mise": "bas",
+      "photos": [
+        {
+          "image": "images/photos/s24-anciano.jpg"
+        },
+        {
+          "image": "images/photos/c-7707724200571604256-6-p0.jpg"
+        }
+      ],
+      "es": {
+        "titre": "mira a tu yo futuro.",
+        "paragraphes": [
+          "en un estudio con stanford, unas personas vieron **una imagen envejecida de su propia cara**.",
+          "después decidieron **ahorrar más para su jubilación** que las que vieron su cara de hoy.",
+          "tu yo de mañana **es una persona real**: no se lo dejes todo."
+        ]
+      },
+      "fr": {
+        "titre": "pense au toi futur.",
+        "paragraphes": [
+          "dans une étude avec stanford, des gens ont vu **une image vieillie de leur propre visage**.",
+          "ensuite, ils ont décidé **d'épargner plus pour leur retraite** que ceux qui avaient vu leur visage actuel.",
+          "le toi de demain **est une vraie personne**: ne lui laisse pas tout."
+        ]
+      },
+      "it": {
+        "titre": "pensa al te futuro.",
+        "paragraphes": [
+          "in uno studio con stanford, alcune persone videro **un'immagine invecchiata del proprio volto**.",
+          "poi decisero di **risparmiare di più per la pensione** rispetto a chi aveva visto il volto di oggi.",
+          "il te di domani **è una persona vera**: non lasciargli tutto."
+        ]
+      },
+      "pt-BR": {
+        "titre": "pensa no amanhã.",
+        "paragraphes": [
+          "num estudo com stanford, algumas pessoas viram **uma imagem envelhecida do próprio rosto**.",
+          "depois decidiram **guardar mais dinheiro pra aposentadoria** do que quem viu o rosto de hoje.",
+          "o seu eu de amanhã **é uma pessoa real**: não deixa tudo pra ele."
+        ]
+      },
+      "de": {
+        "titre": "denk an dein ich.",
+        "paragraphes": [
+          "in einer studie mit stanford sahen menschen **ein gealtertes bild ihres eigenen gesichts**.",
+          "danach wollten sie **mehr für die rente sparen** als die, die ihr heutiges gesicht sahen.",
+          "dein ich von morgen **ist ein echter mensch**: lass ihm nicht alles."
+        ]
+      },
+      "ro": {
+        "titre": "gândește-te la mâine.",
+        "paragraphes": [
+          "într-un studiu cu stanford, niște oameni au văzut **o imagine îmbătrânită a propriei fețe**.",
+          "apoi au ales **să economisească mai mult pentru pensie** decât cei care și-au văzut fața de azi.",
+          "eul tău de mâine **e o persoană reală**: nu-i lăsa totul."
+        ]
+      },
+      "hu": {
+        "titre": "nézd a jövőbeli éned.",
+        "paragraphes": [
+          "egy stanforddal közös kutatásban emberek **a saját arcuk öregített képét** látták.",
+          "utána **többet akartak félretenni nyugdíjra**, mint akik a mai arcukat látták.",
+          "a holnapi éned **valódi ember**: ne hagyj rá mindent."
+        ]
+      },
+      "es-419": {
+        "titre": "mira a tu yo futuro.",
+        "paragraphes": [
+          "en un estudio con stanford, unas personas vieron **una imagen envejecida de su propia cara**.",
+          "después decidieron **ahorrar más para su jubilación** que las que vieron su cara de hoy.",
+          "tu yo de mañana **es una persona real**: no se lo dejes todo."
+        ]
+      }
+    },
+    {
+      "type": "fin",
+      "photos": [
+        {
+          "image": "images/photos/s24-ciudad.jpg"
+        }
+      ],
+      "es": {
+        "titre": "empieza hoy.",
+        "paragraphes": [
+          "no esperes a tener ganas: **empieza en pequeño**.",
+          "perdónate lo de ayer, **piensa en tu yo de mañana** y empieza diez minutos.",
+          "¿cuál vas a probar primero? comenta el número.",
+          "guárdalo y **empieza ahora**."
+        ]
+      },
+      "fr": {
+        "titre": "commence aujourd'hui.",
+        "paragraphes": [
+          "n'attends pas d'en avoir envie: **commence petit**.",
+          "pardonne-toi pour hier, **pense au toi de demain** et commence dix minutes.",
+          "laquelle tu vas tester en premier? commente le numéro.",
+          "enregistre-le et **commence maintenant**."
+        ]
+      },
+      "it": {
+        "titre": "inizia oggi.",
+        "paragraphes": [
+          "non aspettare di averne voglia: **inizia in piccolo**.",
+          "perdonati per ieri, **pensa al te di domani** e inizia per dieci minuti.",
+          "quale provi per primo? scrivi il numero nei commenti.",
+          "salvalo e **inizia adesso**."
+        ]
+      },
+      "pt-BR": {
+        "titre": "começa hoje.",
+        "paragraphes": [
+          "não espera ter vontade: **começa pequeno**.",
+          "se perdoa por ontem, **pensa no seu eu de amanhã** e começa dez minutos.",
+          "qual você vai testar primeiro? comenta o número.",
+          "salva e **começa agora**."
+        ]
+      },
+      "de": {
+        "titre": "fang heute an.",
+        "paragraphes": [
+          "warte nicht, bis du lust hast: **fang klein an**.",
+          "vergib dir gestern, **denk an dein ich von morgen** und fang mit zehn minuten an.",
+          "welchen probierst du zuerst? kommentier die nummer.",
+          "speicher es und **fang jetzt an**."
+        ]
+      },
+      "ro": {
+        "titre": "începe azi.",
+        "paragraphes": [
+          "nu aștepta să ai chef: **începe cu puțin**.",
+          "iartă-te pentru ieri, **gândește-te la eul de mâine** și începe zece minute.",
+          "pe care îl încerci primul? scrie numărul în comentarii.",
+          "salvează-l și **începe acum**."
+        ]
+      },
+      "hu": {
+        "titre": "kezdd el ma.",
+        "paragraphes": [
+          "ne várd meg, hogy kedved legyen: **kezdd kicsiben**.",
+          "bocsásd meg a tegnapot, **gondolj a holnapi énedre**, és kezdj tíz perccel.",
+          "melyiket próbálod ki először? írd meg kommentben a számot.",
+          "mentsd el, és **kezdd el most**."
+        ]
+      },
+      "es-419": {
+        "titre": "empieza hoy.",
+        "paragraphes": [
+          "no esperes a tener ganas: **empieza en pequeño**.",
+          "perdónate lo de ayer, **piensa en tu yo de mañana** y empieza diez minutos.",
+          "¿cuál vas a probar primero? comenta el número.",
+          "guárdalo y **empieza ahora**."
+        ]
+      }
+    }
+  ]
+}

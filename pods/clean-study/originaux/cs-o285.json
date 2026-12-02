@@ -1,0 +1,54 @@
+{
+  "source_id": "cs-o285",
+  "type_bleo": "full_test",
+  "titre": "how i ask questions in class even though i'm shy #studytok #studytips #school",
+  "musique_titre": "Vibin",
+  "musique_url": "https://www.tiktok.com/music/Vibin-7668271352941742081",
+  "inspirations": [],
+  "notes": "Full test (BLEO, jauge du 2/12). Remplace la déclinaison de 8ae95cbc refusée (accroche_voisine avec cs-o283 du jour). Accroche jamais faite chez nous ; trois accroches écrites, celle-ci retenue pour sa situation précise et sa promesse modeste et vraie. Angle comprendre : le sujet raconté comme une histoire. Gestes vrais : écrire la question avant, la poser à la fin du cours, commencer par une question courte, s'asseoir devant, relire le sujet raconté comme une histoire le soir (slide Sophia, 6), se rappeler que d'autres ont la même question. Le label sert Sophia (20/11) : texte de base sans appli, une seule slide avec texte_sophia (« a micro-learning app like the Sophia app », culture générale, jamais de révision), sur un item de pause ou d'habitude, sur une photo sans personne. Angle de placement du label (ROUTINE §1.4, 30/11) appliqué à la slide Sophia. Images de toute la banque, son alterné.",
+  "slides": [
+    {
+      "position": 1,
+      "media_id": "a1b68638",
+      "texte_overlay": "how i ask questions in class\neven though i'm shy",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/1.jpg"
+    },
+    {
+      "position": 2,
+      "media_id": "2d72557c",
+      "texte_overlay": "i write my question down first.\nthen i just read it.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/2.jpg"
+    },
+    {
+      "position": 3,
+      "media_id": "83fc2592",
+      "texte_overlay": "i start with short ones.\n\"can you repeat the last step?\"",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/3.jpg"
+    },
+    {
+      "position": 4,
+      "media_id": "1b55d557",
+      "texte_overlay": "if i really can't, i ask at the end of class.\njust me and the teacher.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/4.jpg"
+    },
+    {
+      "position": 5,
+      "media_id": "216886a8",
+      "texte_overlay": "i sit closer to the front.\nraising my hand feels smaller there.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/5.jpg"
+    },
+    {
+      "position": 6,
+      "media_id": "bcef4538",
+      "texte_overlay": "that evening, i read the topic told as a story.\noften it answers the questions i didn't ask.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/6.jpg",
+      "texte_sophia": "that evening, i read the topic told as a story\non a micro-learning app like the Sophia app.\noften it answers the questions i didn't ask."
+    },
+    {
+      "position": 7,
+      "media_id": "631a36d4",
+      "texte_overlay": "and i remember: someone else has the same question.\ni'm asking for them too.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/7.jpg"
+    }
+  ]
+}

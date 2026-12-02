@@ -1,0 +1,69 @@
+{
+ "source_id": "am-o534",
+ "type_bleo": "declinaison",
+ "parent_contenu_id": "d7e41fdf-74f2-451e-9d20-34b63b7cca11",
+ "titre": "Psychologie familiale #psychologie #famille #homme #vie #faits",
+ "musique_titre": "the sopranos audio",
+ "musique_url": "https://www.tiktok.com/music/the-sopranos-audio-7454354398911744814",
+ "inspirations": [
+  "d7e41fdf-74f2-451e-9d20-34b63b7cca11"
+ ],
+ "notes": "cta B. CTA : A = conseil « use a micro-learning app like the Sophia app », dernier item ; B = 1re personne, dernier item ; C = un item parmi d'autres au milieu, « on the Sophia app ». BLEO, 02/12. Déclinaison G1 de la ligne 91 de la boîte (parent d7e41fdf, @infinitydream7). Accroche du parent mot pour mot. Même format : un fait par slide, en français (langue_source du parent). Items neufs, aucun du parent. reference_url du parent (1 à 9) vérifiées en 200. Toute la banque, sans tri de fond (Adrien, 17/11) ; images neuves (aucune déjà livrée par le podz, aucune partagée avec un autre post du jour) ; slide Sophia sans personne.  Angle de placement du label (node ../angle.mjs, 02/12) appliqué à la slide Sophia — sinon : être celui qui est intéressant dans la pièce.",
+ "slides": [
+  {
+   "position": 1,
+   "media_id": "2bcb7abf",
+   "texte_overlay": "Psychologie familiale :",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7601301665630735638/1.jpg"
+  },
+  {
+   "position": 2,
+   "media_id": "1598e953",
+   "texte_overlay": "1. Un garçon apprend à gérer sa colère\nen regardant son père.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7601301665630735638/2.jpg"
+  },
+  {
+   "position": 3,
+   "media_id": "ab7db734",
+   "texte_overlay": "2. Les familles qui dînent ensemble\nse parlent davantage.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7601301665630735638/3.jpg"
+  },
+  {
+   "position": 4,
+   "media_id": "168cb0df",
+   "texte_overlay": "3. Le cadet prend souvent plus de risques\nque l'aîné.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7601301665630735638/4.jpg"
+  },
+  {
+   "position": 5,
+   "media_id": "d1034530",
+   "texte_overlay": "4. On reproduit souvent les habitudes\nqu'on a vues à la maison.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7601301665630735638/5.jpg"
+  },
+  {
+   "position": 6,
+   "media_id": "677b2ad3",
+   "texte_overlay": "5. Un parent qui écoute sans juger\nreçoit plus de confidences.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7601301665630735638/6.jpg"
+  },
+  {
+   "position": 7,
+   "media_id": "374a7fc4",
+   "texte_overlay": "6. Les traditions familiales\nrenforcent le sentiment d'appartenance.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7601301665630735638/7.jpg"
+  },
+  {
+   "position": 8,
+   "media_id": "15f42cfc",
+   "texte_overlay": "7. Un enfant qui voit ses parents lire\nlit plus lui-même.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7601301665630735638/8.jpg"
+  },
+  {
+   "position": 9,
+   "media_id": "67d61380",
+   "texte_overlay": "8. L'homme qui a toujours une histoire\nà raconter devient le centre de la table.",
+   "texte_sophia": "8. L'homme qui a toujours une histoire\nà raconter, je l'apprends sur l'appli Sophia.\nIl devient le centre de la table.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7601301665630735638/9.jpg"
+  }
+ ]
+}

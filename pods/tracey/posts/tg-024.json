@@ -29,10 +29,10 @@
   "titre": "original sound",
   "url": "https://www.tiktok.com/music/original-sound-7695559841083427592"
  },
- "notes": "Full test (pas de post source) : « 10/10 hobbies to do after work if you have adhd », une accroche jamais faite chez nous, au format « 10/10 … if you have adhd » de @traceygreen589 (sa famille à 705 k, 532 k, 169 k). Couverture : une IRM neuve, propre à ce post (irm-024). Slide Atala sur une photo de course de la banque (86004eae), slide Artura sur un tableau ou un musée de la banque (05053822), cta B pour les deux. Les autres loisirs en Seedream.",
+ "notes": "Full test (pas de post source) : « 10/10 hobbies to do after work if you have adhd », une accroche jamais faite chez nous, au format « 10/10 … if you have adhd » de @traceygreen589 (sa famille à 705 k, 532 k, 169 k). Couverture : une IRM neuve, propre à ce post (irm-024). Slide Atala sur une photo de course de la banque (86004eae), slide Artura sur un tableau ou un musée de la banque (05053822), cta B pour les deux. Les autres loisirs en Seedream. · 01/12 : la slide Atala devient une slide Calyra (« a healthy 15 minute dinner », angle « manger plus sain, comprendre son assiette » d'Adrien, photo de repas de la banque, sans logo ni « pro tip »).",
  "banque": {
   "images/banque/a-salon.jpg": "05053822-02ab-473a-a17e-72474206fce6",
-  "images/banque/c-pov-soir2.jpg": "86004eae-277c-4e5d-acf8-1a5e97dbe55b"
+  "images/banque/repas-024.jpg": "151b006e-e755-4f6f-8c5b-9141bd77e543"
  },
  "slides": [
   {
@@ -351,100 +351,136 @@
    }
   },
   {
-   "type": "atala",
-   "photo": "images/banque/c-pov-soir2.jpg",
+   "type": "calyra",
+   "photo": "images/banque/repas-024.jpg",
    "cadrage": {
     "y": 0.5
    },
    "en": {
-    "nom": "an evening run",
-    "accroche": "leave the _workday_ on the _road_",
+    "nom": "a healthy 15 minute dinner",
+    "accroche": "faster than _waiting for delivery_",
     "colonne": [
-     "a run after work burns off the restless energy from sitting all day, and a plan keeps it going",
-     "_pro tip_: atala builds my runs around my goal and adjusts them every week"
+     "after work your brain is done deciding, so one balanced go-to meal removes the last decision",
+     "the calyra app showed me my 15 minute bowl beats my usual takeout"
     ],
-    "chute": "run before you sit down at home"
-   },
-   "bg": {
-    "nom": "вечерно бягане",
-    "accroche": "остави _работния ден_ на _пътя_",
-    "colonne": [
-     "бягане след работа изгаря напрежението от седенето цял ден, а планът те държи в ритъм",
-     "_съвет_: atala нагласява бяганията ми около целта ми и ги променя всяка седмица"
-    ],
-    "chute": "тичай, преди да седнеш у дома"
+    "chute": "rice, chicken and vegetables, done"
    },
    "de": {
-    "nom": "ein abendlauf",
-    "accroche": "lass den _arbeitstag_ auf der _straße_",
+    "nom": "ein gesundes 15-minuten-essen",
+    "accroche": "schneller als _der lieferdienst_",
     "colonne": [
-     "ein lauf nach der arbeit baut die unruhe vom sitzen ab, und ein plan hält dich dran",
-     "_pro tipp_: atala baut meine läufe um mein ziel herum und passt sie jede woche an"
+     "nach der arbeit will dein gehirn nichts mehr entscheiden, ein ausgewogenes standardessen nimmt dir das ab",
+     "die calyra-app hat mir gezeigt: meine 15-minuten-bowl schlägt mein übliches takeaway"
     ],
-    "chute": "lauf, bevor du dich zuhause hinsetzt"
+    "chute": "reis, hähnchen und gemüse, fertig"
    },
-   "el": {
-    "nom": "βραδινό τρέξιμο",
-    "accroche": "άφησε τη _δουλειά_ στον _δρόμο_",
+   "bg": {
+    "nom": "здравословна вечеря за 15 минути",
+    "accroche": "по-бързо от _доставката_",
     "colonne": [
-     "ένα τρέξιμο μετά τη δουλειά καίει την ανήσυχη ενέργεια από το κάθισμα, και ένα πλάνο το κρατάει",
-     "_μικρό tip_: το atala χτίζει τα τρεξίματά μου γύρω από τον στόχο μου και τα προσαρμόζει κάθε εβδομάδα"
+     "след работа мозъкът ти е спрял да решава, а едно балансирано ястие маха последното решение",
+     "приложението calyra ми показа, че купата ми за 15 минути бие обичайната храна за вкъщи"
     ],
-    "chute": "τρέξε πριν κάτσεις στο σπίτι"
+    "chute": "ориз, пиле и зеленчуци, готово"
    },
-   "es-419": {
-    "nom": "correr en la tarde",
-    "accroche": "deja la _jornada_ en el _camino_",
+   "ro": {
+    "nom": "o cină sănătoasă în 15 minute",
+    "accroche": "mai rapid decât _livrarea_",
     "colonne": [
-     "correr después del trabajo quema la energía inquieta de estar sentado todo el día, y un plan lo mantiene",
-     "_tip extra_: atala arma mis carreras según mi meta y las ajusta cada semana"
+     "după muncă creierul nu mai vrea să decidă, iar o masă echilibrată de bază îți ia ultima decizie",
+     "aplicația calyra mi-a arătat că bolul meu de 15 minute e mai bun decât mâncarea comandată"
     ],
-    "chute": "corre antes de sentarte en casa"
-   },
-   "fr": {
-    "nom": "courir le soir",
-    "accroche": "laisse la _journée_ sur la _route_",
-    "colonne": [
-     "courir après le boulot brûle l'énergie d'une journée assise, et un plan en fait une habitude",
-     "_petite astuce_: atala construit mes sorties autour de mon objectif et les ajuste chaque semaine"
-    ],
-    "chute": "cours avant de t'asseoir chez toi"
+    "chute": "orez, pui și legume, gata"
    },
    "hu": {
-    "nom": "esti futás",
-    "accroche": "hagyd a _munkanapot_ az _úton_",
+    "nom": "egészséges vacsora 15 perc alatt",
+    "accroche": "gyorsabb, mint _a futár_",
     "colonne": [
-     "egy futás munka után levezeti az egész napos ülés feszültségét, a terv pedig fenntartja",
-     "_pro tip_: az atala a célomhoz igazítja a futásaimat, és minden héten finomít rajtuk"
+     "munka után az agyad már nem akar dönteni, egy bevált kiegyensúlyozott étel elveszi az utolsó döntést",
+     "a calyra alkalmazás megmutatta, hogy a 15 perces tálam jobb, mint a szokásos rendelésem"
     ],
-    "chute": "fuss, mielőtt otthon leülsz"
-   },
-   "it": {
-    "nom": "una corsa serale",
-    "accroche": "lascia la _giornata_ sulla _strada_",
-    "colonne": [
-     "una corsa dopo il lavoro brucia l'energia di un giorno da seduti, e un piano la rende un'abitudine",
-     "_piccolo consiglio_: atala costruisce le mie corse intorno al mio obiettivo e le adatta ogni settimana"
-    ],
-    "chute": "corri prima di sederti a casa"
-   },
-   "pt-BR": {
-    "nom": "uma corrida à noite",
-    "accroche": "deixe o _dia de trabalho_ na _rua_",
-    "colonne": [
-     "correr depois do trabalho queima a energia de ficar sentado o dia todo, e um plano mantém o ritmo",
-     "_dica_: o atala monta minhas corridas em torno do meu objetivo e ajusta toda semana"
-    ],
-    "chute": "corra antes de se sentar em casa"
+    "chute": "rizs, csirke és zöldség, kész"
    },
    "sr": {
-    "nom": "večernje trčanje",
-    "accroche": "ostavi _radni dan_ na _putu_",
+    "nom": "zdrava večera za 15 minuta",
+    "accroche": "brže od _čekanja dostave_",
     "colonne": [
-     "trčanje posle posla izbaci nemir od celodnevnog sedenja, a plan te drži u ritmu",
-     "_pro tip_: atala pravi moja trčanja prema mom cilju i prilagođava ih svake nedelje"
+     "posle posla mozak ne želi da odlučuje, pa jedan izbalansiran obrok skida poslednju odluku",
+     "aplikacija calyra mi je pokazala da je moja činija od 15 minuta bolja od dostave"
     ],
-    "chute": "trči pre nego što sedneš kod kuće"
+    "chute": "pirinač, piletina i povrće, gotovo"
+   },
+   "pt-BR": {
+    "nom": "um jantar saudável em 15 minutos",
+    "accroche": "mais rápido que _esperar o delivery_",
+    "colonne": [
+     "depois do trabalho o cérebro cansou de decidir, e uma refeição equilibrada fixa tira a última decisão",
+     "o app calyra me mostrou que minha tigela de 15 minutos ganha do delivery de sempre"
+    ],
+    "chute": "arroz, frango e legumes, pronto"
+   },
+   "fr": {
+    "nom": "un dîner sain en 15 minutes",
+    "accroche": "plus rapide _qu'une livraison_",
+    "colonne": [
+     "après le travail, ton cerveau a fini de décider : un repas équilibré habituel enlève la dernière décision",
+     "l'appli calyra m'a montré que mon bol de 15 minutes bat mes plats livrés"
+    ],
+    "chute": "riz, poulet et légumes, c'est prêt"
+   },
+   "it": {
+    "nom": "una cena sana in 15 minuti",
+    "accroche": "più veloce _del delivery_",
+    "colonne": [
+     "dopo il lavoro il cervello ha finito di decidere: un pasto equilibrato fisso toglie l'ultima scelta",
+     "l'app calyra mi ha mostrato che la mia ciotola da 15 minuti batte il solito delivery"
+    ],
+    "chute": "riso, pollo e verdure, fatto"
+   },
+   "es-419": {
+    "nom": "una cena sana en 15 minutos",
+    "accroche": "más rápido _que el_ delivery",
+    "colonne": [
+     "después del trabajo tu cerebro ya no quiere decidir: una comida balanceada fija quita la última decisión",
+     "la app calyra me mostró que mi bowl de 15 minutos le gana a mi delivery"
+    ],
+    "chute": "arroz, pollo y verduras, listo"
+   },
+   "el": {
+    "nom": "υγιεινό δείπνο σε 15 λεπτά",
+    "accroche": "πιο γρήγορο _από delivery_",
+    "colonne": [
+     "μετά τη δουλειά ο εγκέφαλος βαρέθηκε να αποφασίζει: ένα σταθερό ισορροπημένο γεύμα βγάζει την τελευταία απόφαση",
+     "η εφαρμογή calyra μου έδειξε ότι το μπολ των 15 λεπτών νικά το συνηθισμένο delivery"
+    ],
+    "chute": "ρύζι, κοτόπουλο και λαχανικά, έτοιμο"
+   },
+   "tr": {
+    "nom": "15 dakikalık sağlıklı akşam yemeği",
+    "accroche": "_siparişi beklemekten_ hızlı",
+    "colonne": [
+     "işten sonra beynin karar vermekten yorulmuştur, dengeli tek bir öğün son kararı da kaldırır",
+     "calyra uygulaması 15 dakikalık kasemin her zamanki paket yemeğimden iyi olduğunu gösterdi"
+    ],
+    "chute": "pirinç, tavuk ve sebze, bitti"
+   },
+   "lv": {
+    "nom": "veselīgas vakariņas 15 minūtēs",
+    "accroche": "ātrāk nekā _gaidīt piegādi_",
+    "colonne": [
+     "pēc darba smadzenes ir nogurušas lemt, tāpēc viena sabalansēta ierastā maltīte noņem pēdējo lēmumu",
+     "lietotne calyra parādīja, ka mana 15 minūšu bļoda ir labāka par ierasto līdzņemamo"
+    ],
+    "chute": "rīsi, vista un dārzeņi, gatavs"
+   },
+   "cs": {
+    "nom": "zdravá večeře za 15 minut",
+    "accroche": "rychleji než _čekat na rozvoz_",
+    "colonne": [
+     "po práci už mozek nechce rozhodovat, takže jedno vyvážené osvědčené jídlo vezme poslední volbu",
+     "aplikace calyra mi ukázala, že moje miska za 15 minut je lepší než obvyklý rozvoz"
+    ],
+    "chute": "rýže, kuře a zelenina, hotovo"
    }
   },
   {

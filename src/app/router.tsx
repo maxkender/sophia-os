@@ -78,6 +78,7 @@ import { AdminMinuitPage } from "@/pages/admin/AdminMinuitPage";
 import { AdminSlideshowsPage } from "@/pages/admin/AdminSlideshowsPage";
 import { AdminPostDetailPage } from "@/pages/admin/AdminPostDetailPage";
 import { AdminTestsPage } from "@/pages/admin/AdminTestsPage";
+import { GuidePremierPostTestPage } from "@/features/guidePremierPost/GuidePremierPostTestCard";
 import { SlackARelier } from "@/features/slack/SlackARelier";
 import { AdminCreationPage } from "@/pages/admin/AdminCreationPage";
 import { AdminPodsPage } from "@/pages/admin/AdminPodsPage";
@@ -208,6 +209,8 @@ export function AppRouter() {
               {/* 6/11 : Motion, vidéos explicatives en papier découpé dans chaque langue (moteur Claude Code), hors podz. */}
               <Route path="/admin/motion" element={<AdminMotionPage />} />
               <Route path="/admin/tests" element={<AdminTestsPage />} />
+              {/* 1/12 : le guide premier post en test, plein écran pour le téléphone (invisible aux posteurs). */}
+              <Route path="/admin/tests/guide-premier-post" element={<GuidePremierPostTestPage />} />
               <Route path="/admin/banc-relecture" element={<AdminBancRelecturePage />} />
               <Route path="/admin/test-nettoyage" element={<Navigate to="/admin/tests" replace />} />
               <Route path="/admin/reglages" element={<AdminReglagesPage />} />

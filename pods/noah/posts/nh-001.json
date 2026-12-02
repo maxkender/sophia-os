@@ -1,0 +1,430 @@
+{
+ "id": "nh-001",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@noah.growth/photo/7711871219590581524",
+  "vues": 50300,
+  "publie_le": "2026-11-24",
+  "accroche": "10/10 habits of a dangerous man (realist edition)"
+ },
+ "titre": {
+  "en": "10/10 habits of a dangerous man (realist edition)",
+  "hu": "egy veszélyes férfi 10/10-es szokásai (realista kiadás)",
+  "sr": "10/10 navika opasnog muškarca (realistično izdanje)",
+  "it": "10/10 abitudini di un uomo pericoloso (edizione realista)",
+  "ro": "10/10 obiceiuri ale unui bărbat periculos (ediția realistă)",
+  "pt-BR": "10/10 hábitos de um homem perigoso (edição realista)",
+  "tr": "tehlikeli bir adamın 10/10 alışkanlığı (gerçekçi versiyon)"
+ },
+ "legendes": {
+  "en": "the realist edition. save it for later.\n\n#selfimprovement #discipline #masculinity #mindset #lockedin",
+  "hu": "a realista kiadás. mentsd el későbbre.\n\n#önfejlesztés #fegyelem #férfiak #mindset #fejlődés",
+  "sr": "realistično izdanje. sačuvaj za kasnije.\n\n#samorazvoj #disciplina #muškarci #mindset #napredak",
+  "it": "l'edizione realista. salvalo per dopo.\n\n#crescitapersonale #disciplina #uomini #mindset #miglioramento",
+  "ro": "ediția realistă. salvează-l pentru mai târziu.\n\n#dezvoltarepersonala #disciplina #barbati #mindset #progres",
+  "pt-BR": "a edição realista. salva pra depois.\n\n#autodesenvolvimento #disciplina #masculinidade #mindset #foco",
+  "tr": "gerçekçi versiyon. sonra bakmak için kaydet.\n\n#kişiselgelişim #disiplin #erkek #mindset #odak"
+ },
+ "musique": {
+  "titre": "original sound - aqqrtey",
+  "url": "https://www.tiktok.com/music/original-sound-7567535318438546188"
+ },
+ "notes": "Preuve : son tube « 10/10 habits of a dangerous man (realist edition) » (50,3 k vues, 3,7 k enregistrements, 24/11), son post le plus vu. Remake SANS IA : ses 6 slides au pixel près (images/source/7711871219590581524), ses textes effacés et réécrits en TikTok Sans dans les 7 langues du palier 1. Couverture : ses deux photos de célébrités (Dolph Lundgren en Ivan Drago, un homme d'affaires des années 80 au téléphone) remplacées par deux photos de la banque de l'OS (un ring vide vu de haut, l'ombre d'un roi derrière un pion) ; sa statue et son moine restent. Slide 6 : sa case Wondering (trois captures de l'appli) devient le logo de Sophia, et sa phrase sur Wondering une phrase sur Sophia (des leçons courtes écrites par des profs, un quiz après chaque leçon, 10 minutes par jour). Sa coquille « a man  always learning » corrigée en « a man who's always learning ».",
+ "images": {
+  "images/source/7711871219590581524/1.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@noah.growth/photo/7711871219590581524",
+   "slide": 1
+  },
+  "images/source/7711871219590581524/2.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@noah.growth/photo/7711871219590581524",
+   "slide": 2
+  },
+  "images/source/7711871219590581524/3.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@noah.growth/photo/7711871219590581524",
+   "slide": 3
+  },
+  "images/source/7711871219590581524/4.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@noah.growth/photo/7711871219590581524",
+   "slide": 4
+  },
+  "images/source/7711871219590581524/5.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@noah.growth/photo/7711871219590581524",
+   "slide": 5
+  },
+  "images/source/7711871219590581524/6.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@noah.growth/photo/7711871219590581524",
+   "slide": 6
+  },
+  "images/banque/ring-seul.jpg": {
+   "source": "banque",
+   "banque": "2a56042f-ce8b-4690-ad3f-fb219e056257"
+  },
+  "images/banque/pion-roi.jpg": {
+   "source": "banque",
+   "banque": "2ef26f8a-4c1c-4a6c-8587-501ce03c88f6"
+  }
+ },
+ "slides": [
+  {
+   "image": "images/source/7711871219590581524/1.jpg",
+   "zones": [
+    {
+     "id": "g",
+     "type": "image",
+     "box": [
+      101,
+      59,
+      255,
+      281
+     ],
+     "src": "images/banque/ring-seul.jpg"
+    },
+    {
+     "id": "d",
+     "type": "image",
+     "box": [
+      718,
+      57,
+      231,
+      281
+     ],
+     "src": "images/banque/pion-roi.jpg"
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      60,
+      386,
+      960,
+      224
+     ]
+    },
+    {
+     "id": "p",
+     "type": "petit",
+     "box": [
+      200,
+      598,
+      680,
+      54
+     ]
+    }
+   ],
+   "en": {
+    "t": "10/10 habits of a dangerous man",
+    "p": "(realist edition)"
+   },
+   "hu": {
+    "t": "egy veszélyes férfi 10/10-es szokásai",
+    "p": "(realista kiadás)"
+   },
+   "sr": {
+    "t": "10/10 navika opasnog muškarca",
+    "p": "(realistično izdanje)"
+   },
+   "it": {
+    "t": "10/10 abitudini di un uomo pericoloso",
+    "p": "(edizione realista)"
+   },
+   "ro": {
+    "t": "10/10 obiceiuri ale unui bărbat periculos",
+    "p": "(ediția realistă)"
+   },
+   "pt-BR": {
+    "t": "10/10 hábitos de um homem perigoso",
+    "p": "(edição realista)"
+   },
+   "tr": {
+    "t": "tehlikeli bir adamın 10/10 alışkanlığı",
+    "p": "(gerçekçi versiyon)"
+   }
+  },
+  {
+   "image": "images/source/7711871219590581524/2.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      40,
+      70,
+      1000,
+      392
+     ]
+    },
+    {
+     "id": "c",
+     "type": "texte",
+     "box": [
+      44,
+      466,
+      476,
+      610
+     ],
+     "largeur": 470
+    }
+   ],
+   "en": {
+    "t": "understand\nhuman nature",
+    "c": "learn what makes people tick. understand status, incentives, reciprocity, cognitive biases and the little things that influence how people behave. to be honest, i wouldn't recommend reading a book for this. just deeply observe the people around you. it's a way better technique."
+   },
+   "hu": {
+    "t": "értsd meg az emberi természetet",
+    "c": "tanuld meg, mi mozgatja az embereket. értsd meg a státuszt, az ösztönzőket, a kölcsönösséget, a kognitív torzításokat és azokat az apróságokat, amik befolyásolják, hogyan viselkednek az emberek. őszintén szólva ehhez nem ajánlanék könyvet. egyszerűen figyeld meg alaposan a körülötted lévő embereket. ez sokkal jobb módszer."
+   },
+   "sr": {
+    "t": "razumi ljudsku prirodu",
+    "c": "nauči šta pokreće ljude. razumi status, podsticaje, reciprocitet, kognitivne pristrasnosti i sitnice koje utiču na to kako se ljudi ponašaju. iskreno, za ovo ne bih preporučio knjigu. samo pažljivo posmatraj ljude oko sebe. to je mnogo bolja tehnika."
+   },
+   "it": {
+    "t": "capisci la natura umana",
+    "c": "impara cosa muove le persone. capisci lo status, gli incentivi, la reciprocità, i bias cognitivi e le piccole cose che influenzano il modo in cui le persone si comportano. sinceramente, per questo non consiglierei un libro. osserva a fondo le persone intorno a te. è una tecnica molto migliore."
+   },
+   "ro": {
+    "t": "înțelege natura umană",
+    "c": "învață ce îi pune pe oameni în mișcare. înțelege statutul, stimulentele, reciprocitatea, biasurile cognitive și lucrurile mărunte care influențează felul în care se poartă oamenii. sincer, nu aș recomanda o carte pentru asta. doar observă atent oamenii din jurul tău. e o tehnică mult mai bună."
+   },
+   "pt-BR": {
+    "t": "entenda a natureza humana",
+    "c": "aprenda o que move as pessoas. entenda status, incentivos, reciprocidade, vieses cognitivos e as pequenas coisas que influenciam como as pessoas se comportam. sinceramente, eu não recomendaria um livro pra isso. só observe a fundo as pessoas ao seu redor. é uma técnica muito melhor."
+   },
+   "tr": {
+    "t": "insan doğasını anla",
+    "c": "insanları neyin harekete geçirdiğini öğren. statüyü, teşvikleri, karşılıklılığı, bilişsel yanılgıları ve insanların davranışını etkileyen küçük şeyleri anla. dürüst olmak gerekirse bunun için kitap okumayı önermem. sadece etrafındaki insanları dikkatle gözlemle. çok daha iyi bir yöntem."
+   }
+  },
+  {
+   "image": "images/source/7711871219590581524/3.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      40,
+      80,
+      1000,
+      384
+     ]
+    },
+    {
+     "id": "c",
+     "type": "texte",
+     "box": [
+      44,
+      466,
+      992,
+      484
+     ],
+     "largeur": 966
+    }
+   ],
+   "en": {
+    "t": "become almost impossible to provoke",
+    "c": "hey, first off, i _don't_ mean _take all your emotions and shove it deep down._ of course if someone does try to provoke you, you can call them out on it. what i'm trying to say is don't let someone else's words _dictate_ your emotional state. learn to pause, think and respond deliberately instead of giving them the satisfaction of _controlling_ your emotions."
+   },
+   "hu": {
+    "t": "legyél szinte provokálhatatlan",
+    "c": "először is, _nem_ arra gondolok, hogy _nyeld le az összes érzelmedet, és told le jó mélyre._ ha valaki tényleg provokálni próbál, persze szólhatsz neki. azt mondom, ne hagyd, hogy valaki más szavai _irányítsák_ az érzelmi állapotodat. tanulj meg megállni, gondolkodni és tudatosan válaszolni, ahelyett hogy megadnád neki azt az elégtételt, hogy _ő irányítsa_ az érzelmeidet."
+   },
+   "sr": {
+    "t": "neka bude skoro nemoguće isprovocirati te",
+    "c": "prvo, _ne_ mislim _da sve emocije potisneš duboko u sebe._ naravno, ako te neko stvarno provocira, možeš mu to reći u lice. hoću da kažem: ne dozvoli da tuđe reči _određuju_ tvoje emotivno stanje. nauči da zastaneš, razmisliš i odgovoriš promišljeno, umesto da mu pružiš zadovoljstvo da _kontroliše_ tvoje emocije."
+   },
+   "it": {
+    "t": "diventa quasi impossibile da provocare",
+    "c": "allora, prima di tutto _non_ intendo _prendere tutte le tue emozioni e ricacciarle giù._ certo, se qualcuno prova davvero a provocarti, puoi fargliela notare. quello che voglio dire è: non lasciare che le parole di qualcun altro _decidano_ il tuo stato emotivo. impara a fermarti, pensare e rispondere con lucidità, invece di dargli la soddisfazione di _controllare_ le tue emozioni."
+   },
+   "ro": {
+    "t": "devino aproape imposibil de provocat",
+    "c": "în primul rând, _nu_ vreau să spun _să-ți iei toate emoțiile și să le îngropi adânc._ sigur, dacă cineva chiar încearcă să te provoace, poți să i-o spui în față. ce încerc să spun e să nu lași cuvintele altcuiva să-ți _dicteze_ starea emoțională. învață să faci o pauză, să gândești și să răspunzi deliberat, în loc să-i dai satisfacția de a-ți _controla_ emoțiile."
+   },
+   "pt-BR": {
+    "t": "fique quase impossível de provocar",
+    "c": "olha, antes de tudo, _não_ tô dizendo pra _pegar todas as suas emoções e enterrar lá no fundo._ claro que, se alguém tentar te provocar, você pode chamar a atenção da pessoa. o que eu quero dizer é: não deixe as palavras de outra pessoa _ditarem_ o seu estado emocional. aprenda a pausar, pensar e responder com calma, em vez de dar a ela o gostinho de _controlar_ suas emoções."
+   },
+   "tr": {
+    "t": "neredeyse provoke edilemez biri ol",
+    "c": "öncelikle, _tüm duygularını alıp derinlere gömmeni_ _kastetmiyorum._ tabii ki biri seni gerçekten provoke etmeye çalışırsa bunu yüzüne söyleyebilirsin. demek istediğim, başkasının sözlerinin duygu durumunu _belirlemesine_ izin verme. ona duygularını _kontrol etme_ zevkini yaşatmak yerine durmayı, düşünmeyi ve bilinçli cevap vermeyi öğren."
+   }
+  },
+  {
+   "image": "images/source/7711871219590581524/4.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      40,
+      100,
+      1000,
+      432
+     ]
+    },
+    {
+     "id": "c",
+     "type": "texte",
+     "box": [
+      44,
+      544,
+      992,
+      344
+     ],
+     "largeur": 966
+    }
+   ],
+   "en": {
+    "t": "recognise manipulation\n_without_ becoming\nmanipulative",
+    "c": "learn to spot _guilt-tripping_, _gaslighting_, _emotional blackmail_ and other ways people try to influence your decisions. you don't have to use these tactics yourself, but you should understand them well enough to recognise when someone is using them against you."
+   },
+   "hu": {
+    "t": "ismerd fel a manipulációt _anélkül_, hogy manipulatívvá válnál",
+    "c": "tanuld meg felismerni a _bűntudatkeltést_, a _gaslightingot_, az _érzelmi zsarolást_ és a többi módszert, amivel mások befolyásolni próbálják a döntéseidet. neked nem kell ezeket a taktikákat használnod, de annyira értened kell őket, hogy észrevedd, ha valaki ellened használja őket."
+   },
+   "sr": {
+    "t": "prepoznaj manipulaciju, a da _ne_ postaneš manipulator",
+    "c": "nauči da prepoznaš _izazivanje krivice_, _gaslajting_, _emotivnu ucenu_ i druge načine na koje ljudi pokušavaju da utiču na tvoje odluke. ne moraš sam da koristiš te taktike, ali treba da ih razumeš dovoljno dobro da prepoznaš kada ih neko koristi protiv tebe."
+   },
+   "it": {
+    "t": "riconosci la manipolazione _senza_ diventare manipolatore",
+    "c": "impara a riconoscere i _sensi di colpa indotti_, il _gaslighting_, il _ricatto emotivo_ e gli altri modi in cui le persone cercano di influenzare le tue decisioni. non devi usare queste tattiche, ma devi capirle abbastanza bene da accorgerti quando qualcuno le usa contro di te."
+   },
+   "ro": {
+    "t": "recunoaște manipularea _fără_ să devii manipulator",
+    "c": "învață să recunoști _șantajul cu vinovăția_, _gaslightingul_, _șantajul emoțional_ și alte feluri în care oamenii încearcă să-ți influențeze deciziile. nu trebuie să folosești tu tacticile astea, dar trebuie să le înțelegi destul de bine încât să-ți dai seama când cineva le folosește împotriva ta."
+   },
+   "pt-BR": {
+    "t": "reconheça a manipulação _sem_ se tornar manipulador",
+    "c": "aprenda a perceber _chantagem de culpa_, _gaslighting_, _chantagem emocional_ e outras formas que as pessoas usam pra influenciar suas decisões. você não precisa usar essas táticas, mas precisa entendê-las bem o suficiente pra reconhecer quando alguém está usando elas contra você."
+   },
+   "tr": {
+    "t": "manipülatif biri _olmadan_ manipülasyonu tanı",
+    "c": "_suçluluk duygusu aşılamayı_, _gaslighting'i_, _duygusal şantajı_ ve insanların kararlarını etkilemeye çalıştığı diğer yolları fark etmeyi öğren. bu taktikleri kendin kullanmak zorunda değilsin ama biri onları sana karşı kullandığında anlayacak kadar iyi bilmelisin."
+   }
+  },
+  {
+   "image": "images/source/7711871219590581524/5.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      40,
+      165,
+      1000,
+      380
+     ]
+    },
+    {
+     "id": "c",
+     "type": "texte",
+     "box": [
+      44,
+      543,
+      992,
+      344
+     ],
+     "largeur": 966
+    }
+   ],
+   "en": {
+    "t": "learn to make decisions under pressure",
+    "c": "when everyone else is panicking, focus on what you know, what you can control and what needs to happen next. being able to make a sound decision when things get uncomfortable is a seriously valuable skill."
+   },
+   "hu": {
+    "t": "tanulj meg nyomás alatt dönteni",
+    "c": "amikor mindenki más pánikol, arra koncentrálj, amit tudsz, amit irányítani tudsz, és arra, aminek ezután történnie kell. ha kényelmetlen helyzetben is józan döntést tudsz hozni, az nagyon értékes képesség."
+   },
+   "sr": {
+    "t": "nauči da donosiš odluke pod pritiskom",
+    "c": "kad svi ostali paniče, fokusiraj se na ono što znaš, na ono što možeš da kontrolišeš i na ono što sledeće treba da se desi. sposobnost da doneseš razumnu odluku kad postane neprijatno je zaista dragocena veština."
+   },
+   "it": {
+    "t": "impara a prendere decisioni sotto pressione",
+    "c": "quando tutti gli altri vanno nel panico, concentrati su ciò che sai, su ciò che puoi controllare e su cosa deve succedere dopo. saper prendere una decisione lucida quando le cose si fanno scomode è un'abilità davvero preziosa."
+   },
+   "ro": {
+    "t": "învață să iei decizii sub presiune",
+    "c": "când toți ceilalți intră în panică, concentrează-te pe ce știi, pe ce poți controla și pe ce trebuie să se întâmple mai departe. să poți lua o decizie bună când lucrurile devin incomode e o abilitate cu adevărat valoroasă."
+   },
+   "pt-BR": {
+    "t": "aprenda a tomar decisões sob pressão",
+    "c": "quando todo mundo estiver em pânico, foque no que você sabe, no que você pode controlar e no que precisa acontecer em seguida. conseguir tomar uma decisão sensata quando as coisas ficam desconfortáveis é uma habilidade muito valiosa."
+   },
+   "tr": {
+    "t": "baskı altında karar vermeyi öğren",
+    "c": "herkes panik yaparken bildiklerine, kontrol edebileceklerine ve bundan sonra ne olması gerektiğine odaklan. işler zorlaştığında sağlıklı bir karar verebilmek gerçekten çok değerli bir beceri."
+   }
+  },
+  {
+   "image": "images/source/7711871219590581524/6.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      40,
+      120,
+      1000,
+      212
+     ]
+    },
+    {
+     "id": "c",
+     "type": "texte",
+     "box": [
+      34,
+      333,
+      1004,
+      474
+     ],
+     "largeur": 982
+    },
+    {
+     "id": "s",
+     "type": "sophia",
+     "box": [
+      30,
+      812,
+      1020,
+      530
+     ]
+    }
+   ],
+   "en": {
+    "t": "never stop learning",
+    "c": "a man who's always _learning_ always has somewhere to go. there's always a _skill_ to develop, a subject to _explore_ or something new to understand. compare that to someone who spends every day consuming the same things _without_ ever _challenging_ himself. one constantly expands his world; the other's just passing time.\n\ni use Sophia to learn something new every day: short lessons on history, philosophy, science and economics, written by teachers, with a quiz after each one. ten minutes a day, and my world keeps getting bigger."
+   },
+   "hu": {
+    "t": "soha ne hagyd abba a tanulást",
+    "c": "az a férfi, aki folyton _tanul_, mindig tudja, merre tovább. mindig van egy _képesség_, amit fejleszthet, egy téma, amit _felfedezhet_, vagy valami új, amit megérthet. hasonlítsd ezt össze azzal, aki minden nap ugyanazt fogyasztja, _anélkül_, hogy valaha is _kihívás_ elé állítaná magát. az egyik folyamatosan tágítja a világát, a másik csak múlatja az időt.\n\nén a Sophia alkalmazással tanulok valami újat minden nap: rövid leckék történelemből, filozófiából, tudományból és közgazdaságtanból, tanárok írják őket, és mindegyik után jön egy kvíz. napi tíz perc, és a világom egyre nagyobb lesz."
+   },
+   "sr": {
+    "t": "nikad ne prestaj da učiš",
+    "c": "muškarac koji stalno _uči_ uvek ima kuda da ide. uvek postoji _veština_ koju može da razvije, tema koju može da _istraži_ ili nešto novo što može da razume. uporedi to sa nekim ko svaki dan konzumira iste stvari, _a da_ nikad ne _izazove_ sebe. prvi stalno širi svoj svet; drugi samo ubija vreme.\n\nja svaki dan naučim nešto novo uz aplikaciju Sophia: kratke lekcije iz istorije, filozofije, nauke i ekonomije, koje pišu profesori, sa kvizom posle svake. deset minuta dnevno, a moj svet postaje sve veći."
+   },
+   "it": {
+    "t": "non smettere mai di imparare",
+    "c": "un uomo che _impara_ sempre ha sempre una direzione. c'è sempre una _capacità_ da sviluppare, un argomento da _esplorare_ o qualcosa di nuovo da capire. confrontalo con chi passa ogni giorno a consumare le stesse cose _senza_ mai _mettersi alla prova_. uno allarga continuamente il suo mondo; l'altro sta solo passando il tempo.\n\nio uso l'app Sophia per imparare qualcosa di nuovo ogni giorno: brevi lezioni di storia, filosofia, scienze ed economia, scritte da insegnanti, con un quiz dopo ognuna. dieci minuti al giorno, e il mio mondo continua ad allargarsi."
+   },
+   "ro": {
+    "t": "nu te opri niciodată din învățat",
+    "c": "un bărbat care _învață_ mereu are mereu încotro să meargă. există mereu o _abilitate_ de dezvoltat, un subiect de _explorat_ sau ceva nou de înțeles. compară asta cu cineva care consumă în fiecare zi aceleași lucruri, _fără_ să se _provoace_ vreodată. primul își lărgește mereu lumea; celălalt doar își omoară timpul.\n\neu folosesc aplicația Sophia ca să învăț ceva nou în fiecare zi: lecții scurte de istorie, filozofie, știință și economie, scrise de profesori, cu un test după fiecare. zece minute pe zi, și lumea mea tot crește."
+   },
+   "pt-BR": {
+    "t": "nunca pare de aprender",
+    "c": "um homem que está sempre _aprendendo_ sempre tem pra onde ir. sempre existe uma _habilidade_ pra desenvolver, um assunto pra _explorar_ ou algo novo pra entender. compare isso com alguém que passa todo dia consumindo as mesmas coisas _sem_ nunca se _desafiar_. um expande o próprio mundo o tempo todo; o outro só está passando o tempo.\n\neu uso o app Sophia pra aprender algo novo todo dia: aulas curtas de história, filosofia, ciência e economia, escritas por professores, com um quiz depois de cada uma. dez minutos por dia, e o meu mundo só aumenta."
+   },
+   "tr": {
+    "t": "öğrenmeyi asla bırakma",
+    "c": "sürekli _öğrenen_ bir adamın gidecek bir yeri hep vardır. her zaman geliştirecek bir _beceri_, _keşfedecek_ bir konu ya da anlayacak yeni bir şey vardır. bunu her gün aynı şeyleri tüketip kendini _hiç_ _zorlamayan_ biriyle karşılaştır. biri dünyasını sürekli genişletir; diğeri sadece vakit geçirir.\n\nben her gün yeni bir şey öğrenmek için Sophia uygulamasını kullanıyorum: tarih, felsefe, bilim ve ekonomi üzerine öğretmenlerin yazdığı kısa dersler ve her dersin ardından bir test. günde on dakika ve dünyam büyümeye devam ediyor."
+   }
+  }
+ ]
+}

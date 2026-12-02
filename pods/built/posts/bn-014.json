@@ -35,10 +35,7 @@
   "titre": "Originalton",
   "url": "https://www.tiktok.com/music/originalton-7204936507338001158"
  },
- "notes": "Full test (boîte vide). Famille « How To Become Extremely Attractive. » de @built.not.born61 (101.4 k vues, 2026-11-10), même gabarit. Slide Atala (conseil 3) : un homme qui court détouré (banque male_run : dfb645a3, aucune marque lisible, pas celui de la veille) et le logo d'Atala. placement_atala : voix NEUTRE (hook de 8 mots), argument « progresser : la semaine complète, footings faciles et séances plus dures ». En 10 langues, traduites à la main. Images : Seedream détourées par BiRefNet, en noir et blanc.",
- "banque": {
-  "images/detoures/coureur-pluie.png": "dfb645a3-052b-4998-8a88-b67092f1b321"
- },
+ "notes": "Full test (boîte vide). Famille « How To Become Extremely Attractive. » de @built.not.born61 (101.4 k vues, 2026-11-10), même gabarit. En 10 langues, traduites à la main. Images : Seedream détourées par BiRefNet, en noir et blanc. Refait avec Calyra le 01/12 (0899, ordre d'Adrien relayé par le chef des podz) : le conseil « courir » d'Atala devient un conseil nutrition Calyra (V2, objet boite-repas, logo de Calyra), le reste ne change pas ; déposé sous bn-014-c.",
  "slides": [
   {
    "type": "couverture",
@@ -168,49 +165,49 @@
   },
   {
    "type": "conseil",
-   "atala": true,
-   "image": "images/detoures/coureur-pluie.png",
+   "calyra": true,
+   "image": "images/detoures/boite-repas.png",
    "mode": "objet",
-   "taille": 560,
+   "taille": 480,
    "en": {
-    "titre": "3. Get fit by running",
-    "texte": "Fit men look good in anything. Running coach apps like Atala plan your whole week, easy runs and harder days."
+    "titre": "3. Meal prep your lunches",
+    "texte": "Cook chicken, rice and veggies for three days. Snap one box on the Calyra app to see its calories and macros."
    },
    "de": {
-    "titre": "3. Werd fit durchs Laufen",
-    "texte": "Fitte Männer sehen in allem gut aus. Lauf-Apps mit Coach wie Atala planen deine ganze Woche, lockere Läufe und härtere Tage."
+    "titre": "3. Bereite dein Mittagessen vor",
+    "texte": "Koch Hähnchen, Reis und Gemüse für drei Tage. Ein Foto einer Box in der Calyra-App zeigt Kalorien und Makros."
    },
    "es-419": {
-    "titre": "3. Ponte en forma corriendo",
-    "texte": "Un hombre en forma se ve bien con todo. Las apps de running con entrenador como Atala planean toda tu semana, trotes suaves y días más duros."
+    "titre": "3. Prepara tus comidas",
+    "texte": "Cocina pollo, arroz y verduras para tres días. Toma una foto de un táper en la app Calyra y ve sus calorías y macros."
    },
    "it": {
-    "titre": "3. Rimettiti in forma correndo",
-    "texte": "Un uomo in forma sta bene con tutto. Le app con coach per la corsa come Atala pianificano tutta la tua settimana, corse leggere e giorni più duri."
+    "titre": "3. Prepara i pranzi in anticipo",
+    "texte": "Cucina pollo, riso e verdure per tre giorni. Fotografa una vaschetta con l'app Calyra e vedi calorie e macro."
    },
    "pl": {
-    "titre": "3. Złap formę biegając",
-    "texte": "Wysportowany facet wygląda dobrze we wszystkim. Aplikacje z trenerem biegania, takie jak Atala, planują cały twój tydzień, luźne biegi i mocniejsze dni."
+    "titre": "3. Przygotuj obiady z góry",
+    "texte": "Ugotuj kurczaka, ryż i warzywa na trzy dni. Zdjęcie jednego pudełka w aplikacji Calyra pokaże kalorie i makro."
    },
    "tr": {
-    "titre": "3. Koşarak forma gir",
-    "texte": "Fit erkekler her şeyle iyi görünür. Atala gibi koşu koçu uygulamaları bütün haftanı planlar, hafif koşular ve zor günler."
+    "titre": "3. Öğle yemeklerini hazırla",
+    "texte": "Üç günlük tavuk, pirinç ve sebze pişir. Bir kutunun fotoğrafını Calyra uygulamasında çek, kalorisini ve makrolarını gör."
    },
    "hu": {
-    "titre": "3. Legyél fitt futással",
-    "texte": "A fitt férfiakon minden jól áll. Az olyan futóedzős appok, mint az Atala, megtervezik az egész heted, könnyű futásokkal és keményebb napokkal."
+    "titre": "3. Készítsd elő az ebédeid",
+    "texte": "Főzz csirkét, rizst és zöldséget három napra. Egy doboz fotója a Calyra alkalmazásban megmutatja a kalóriát és a makrókat."
    },
    "el": {
-    "titre": "3. Γίνε fit με τρέξιμο",
-    "texte": "Οι fit άντρες δείχνουν καλά με όλα. Οι εφαρμογές προπονητή τρεξίματος όπως το Atala σχεδιάζουν όλη σου τη βδομάδα, χαλαρά τρεξίματα και πιο δύσκολες μέρες."
+    "titre": "3. Ετοίμασε τα γεύματά σου",
+    "texte": "Μαγείρεψε κοτόπουλο, ρύζι και λαχανικά για τρεις μέρες. Μια φωτογραφία ενός δοχείου στην εφαρμογή Calyra δείχνει θερμίδες και μακρο."
    },
    "ro": {
-    "titre": "3. Pune-te în formă alergând",
-    "texte": "Bărbații în formă arată bine în orice. Aplicațiile cu antrenor de alergare, ca Atala, îți planifică toată săptămâna, alergări ușoare și zile mai grele."
+    "titre": "3. Pregătește-ți prânzurile",
+    "texte": "Gătește pui, orez și legume pentru trei zile. O poză cu o caserolă în aplicația Calyra îți arată caloriile și macro."
    },
    "sr": {
-    "titre": "3. Uđi u formu trčanjem",
-    "texte": "Muškarcima u formi sve stoji. Aplikacije sa trenerom za trčanje, kao što je Atala, planiraju ti celu nedelju, laka trčanja i teže dane."
+    "titre": "3. Pripremi ručkove unapred",
+    "texte": "Skuvaj piletinu, pirinač i povrće za tri dana. Fotografija jedne kutije u aplikaciji Calyra pokazuje kalorije i makroe."
    }
   },
   {

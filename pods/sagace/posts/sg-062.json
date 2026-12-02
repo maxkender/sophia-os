@@ -1,0 +1,3313 @@
+{
+ "id": "sg-062",
+ "type_bleo": "full_test",
+ "titre": {
+  "fr": "Compétences 10/10 pour libérer ta créativité",
+  "en": "10/10 skills to unlock your creativity",
+  "de": "10/10 Skills für mehr Kreativität",
+  "it": "Competenze 10/10 per liberare la tua creatività",
+  "pt-BR": "Habilidades 10/10 para liberar sua criatividade",
+  "tr": "Yaratıcılığını özgür bırakan 10/10 beceriler",
+  "ro": "Abilități 10/10 care îți eliberează creativitatea",
+  "cs": "Dovednosti 10/10, které probudí tvou kreativitu",
+  "hu": "10/10 készség, ami felszabadítja a kreativitásod",
+  "el": "Δεξιότητες 10/10 για περισσότερη δημιουργικότητα",
+  "sr": "Veštine 10/10 koje oslobađaju tvoju kreativnost",
+  "es": "Habilidades 10/10 para liberar tu creatividad",
+  "es-419": "Habilidades 10/10 para liberar tu creatividad",
+  "pl": "Umiejętności 10/10, które uwolnią twoją kreatywność",
+  "sk": "Zručnosti 10/10, ktoré prebudia tvoju kreativitu",
+  "hr": "Vještine 10/10 koje oslobađaju tvoju kreativnost",
+  "sv": "10/10 färdigheter som släpper loss din kreativitet",
+  "lv": "10/10 prasmes, kas atbrīvo tavu radošumu",
+  "bg": "Умения 10/10, които отключват креативността ти",
+  "fi": "10/10 taidot, jotka vapauttavat luovuutesi",
+  "lt": "10/10 įgūdžiai, kurie išlaisvins tavo kūrybiškumą"
+ },
+ "legendes": {
+  "fr": "Compétences 10/10 pour libérer ta créativité #apprendresurtiktok #learnontiktok #developpementpersonnel",
+  "en": "10/10 skills to unlock your creativity #learnontiktok #selfimprovement #skills",
+  "de": "10/10 Skills für mehr Kreativität #lernenmittiktok #persönlichkeitsentwicklung #skills",
+  "it": "Competenze 10/10 per liberare la tua creatività #imparacontiktok #crescitapersonale #skills",
+  "pt-BR": "Habilidades 10/10 para liberar sua criatividade #aprendanotiktok #desenvolvimentopessoal #habilidades",
+  "tr": "Yaratıcılığını özgür bırakan 10/10 beceriler #tiktoktaöğren #kişiselgelişim #beceriler",
+  "ro": "Abilități 10/10 care îți eliberează creativitatea #invatapetiktok #dezvoltarepersonala #abilitati",
+  "cs": "Dovednosti 10/10, které probudí tvou kreativitu #učímesenatiktoku #osobnírozvoj #dovednosti",
+  "hu": "10/10 készség, ami felszabadítja a kreativitásod #tanuljtiktokon #önfejlesztés #készségek",
+  "el": "Δεξιότητες 10/10 για περισσότερη δημιουργικότητα #μάθεστοtiktok #αυτοβελτίωση #δεξιότητες",
+  "sr": "Veštine 10/10 koje oslobađaju tvoju kreativnost #učinatiktoku #samorazvoj #veštine",
+  "es": "Habilidades 10/10 para liberar tu creatividad #aprendeentiktok #desarrollopersonal #habilidades",
+  "es-419": "Habilidades 10/10 para liberar tu creatividad #aprendeentiktok #desarrollopersonal #habilidades",
+  "pl": "Umiejętności 10/10, które uwolnią twoją kreatywność #uczsięnatiktoku #rozwójosobisty #umiejętności",
+  "sk": "Zručnosti 10/10, ktoré prebudia tvoju kreativitu #učímesanatiktoku #osobnýrozvoj #zručnosti",
+  "hr": "Vještine 10/10 koje oslobađaju tvoju kreativnost #učinatiktoku #osobnirazvoj #vještine",
+  "sv": "10/10 färdigheter som släpper loss din kreativitet #lärdigpåtiktok #självutveckling #färdigheter",
+  "lv": "10/10 prasmes, kas atbrīvo tavu radošumu #mācītiestiktokā #pašattīstība #prasmes",
+  "bg": "Умения 10/10, които отключват креативността ти #учисвтикток #саморазвитие #умения",
+  "fi": "10/10 taidot, jotka vapauttavat luovuutesi #opitiktokissa #itsensäkehittäminen #taidot",
+  "lt": "10/10 įgūdžiai, kurie išlaisvins tavo kūrybiškumą #mokykistiktoke #saviugda #įgūdžiai"
+ },
+ "musique": {
+  "titre": "original sound - クリスティーナ",
+  "url": "https://www.tiktok.com/music/original-sound-6863714000329657093"
+ },
+ "notes": "Full test du 02/12 : « Compétences 10/10 pour libérer ta créativité » (créativité, promesse jamais testée). Étapes : dessiner un visage (1 h), peindre à l'aquarelle (2 h), Sophia en étape 3 de 6, slide 4 (cta B, « FAIRE GERMER / DES IDÉES »), apprendre à tricoter (2-3 h), prendre de belles photos au téléphone (30 min), monter une vidéo (2 h). Vraies vidéos natives dans les 21 langues, titres natifs vérifiés (it, pt-BR, sr aquarelle et de tricot : titre natif repris, YouTube rendait la traduction anglaise). Écarts : lv, faute de tuto letton du visage, l'étape devient « APGŪT ZĪMĒŠANAS PAMATUS » (bases du dessin) ; sk visage : un court de 0:31 d'ARTMIE Slovensko (seule vidéo slovaque) ; cs, sr, pl et de tricot : la première vidéo choisie était la même animation doublée (réseau « Udělej si sám / Uradi to sami / Zrób to sama »), remplacée par des chaînes natives.",
+ "slides": [
+  {
+   "type": "couverture",
+   "fr": {
+    "lignes": [
+     {
+      "t": "COMPÉTENCES",
+      "couleur": "brun",
+      "cap": 144
+     },
+     {
+      "t": "POUR LIBÉRER",
+      "cap": 130
+     },
+     {
+      "t": "TA CRÉATIVITÉ",
+      "couleur": "brun",
+      "cap": 150
+     }
+    ]
+   },
+   "en": {
+    "lignes": [
+     {
+      "t": "SKILLS",
+      "couleur": "brun",
+      "cap": 144
+     },
+     {
+      "t": "TO UNLOCK",
+      "cap": 130
+     },
+     {
+      "t": "YOUR CREATIVITY",
+      "couleur": "brun",
+      "cap": 150
+     }
+    ]
+   },
+   "de": {
+    "lignes": [
+     {
+      "t": "SKILLS FÜR",
+      "couleur": "brun",
+      "cap": 144
+     },
+     {
+      "t": "MEHR",
+      "cap": 130
+     },
+     {
+      "t": "KREATIVITÄT",
+      "couleur": "brun",
+      "cap": 150
+     }
+    ]
+   },
+   "it": {
+    "lignes": [
+     {
+      "t": "COMPETENZE",
+      "couleur": "brun",
+      "cap": 144
+     },
+     {
+      "t": "PER LIBERARE",
+      "cap": 130
+     },
+     {
+      "t": "LA TUA CREATIVITÀ",
+      "couleur": "brun",
+      "cap": 150
+     }
+    ]
+   },
+   "pt-BR": {
+    "lignes": [
+     {
+      "t": "HABILIDADES",
+      "couleur": "brun",
+      "cap": 144
+     },
+     {
+      "t": "PARA LIBERAR",
+      "cap": 130
+     },
+     {
+      "t": "SUA CRIATIVIDADE",
+      "couleur": "brun",
+      "cap": 150
+     }
+    ]
+   },
+   "tr": {
+    "lignes": [
+     {
+      "t": "YARATICILIĞINI",
+      "couleur": "brun",
+      "cap": 144
+     },
+     {
+      "t": "ÖZGÜR BIRAKAN",
+      "cap": 130
+     },
+     {
+      "t": "BECERİLER",
+      "couleur": "brun",
+      "cap": 150
+     }
+    ]
+   },
+   "ro": {
+    "lignes": [
+     {
+      "t": "ABILITĂȚI",
+      "couleur": "brun",
+      "cap": 144
+     },
+     {
+      "t": "CARE ÎȚI ELIBEREAZĂ",
+      "cap": 130
+     },
+     {
+      "t": "CREATIVITATEA",
+      "couleur": "brun",
+      "cap": 150
+     }
+    ]
+   },
+   "cs": {
+    "lignes": [
+     {
+      "t": "DOVEDNOSTI,",
+      "couleur": "brun",
+      "cap": 144
+     },
+     {
+      "t": "KTERÉ PROBUDÍ",
+      "cap": 130
+     },
+     {
+      "t": "TVOU KREATIVITU",
+      "couleur": "brun",
+      "cap": 150
+     }
+    ]
+   },
+   "hu": {
+    "lignes": [
+     {
+      "t": "KÉSZSÉGEK,",
+      "couleur": "brun",
+      "cap": 144
+     },
+     {
+      "t": "AMIK FELSZABADÍTJÁK",
+      "cap": 130
+     },
+     {
+      "t": "A KREATIVITÁSOD",
+      "couleur": "brun",
+      "cap": 150
+     }
+    ]
+   },
+   "el": {
+    "lignes": [
+     {
+      "t": "ΔΕΞΙΟΤΗΤΕΣ",
+      "couleur": "brun",
+      "cap": 144
+     },
+     {
+      "t": "ΓΙΑ ΠΕΡΙΣΣΟΤΕΡΗ",
+      "cap": 130
+     },
+     {
+      "t": "ΔΗΜΙΟΥΡΓΙΚΟΤΗΤΑ",
+      "couleur": "brun",
+      "cap": 150
+     }
+    ]
+   },
+   "sr": {
+    "lignes": [
+     {
+      "t": "VEŠTINE",
+      "couleur": "brun",
+      "cap": 144
+     },
+     {
+      "t": "KOJE OSLOBAĐAJU",
+      "cap": 130
+     },
+     {
+      "t": "TVOJU KREATIVNOST",
+      "couleur": "brun",
+      "cap": 150
+     }
+    ]
+   },
+   "es": {
+    "lignes": [
+     {
+      "t": "HABILIDADES",
+      "couleur": "brun",
+      "cap": 144
+     },
+     {
+      "t": "PARA LIBERAR",
+      "cap": 130
+     },
+     {
+      "t": "TU CREATIVIDAD",
+      "couleur": "brun",
+      "cap": 150
+     }
+    ]
+   },
+   "es-419": {
+    "lignes": [
+     {
+      "t": "HABILIDADES",
+      "couleur": "brun",
+      "cap": 144
+     },
+     {
+      "t": "PARA LIBERAR",
+      "cap": 130
+     },
+     {
+      "t": "TU CREATIVIDAD",
+      "couleur": "brun",
+      "cap": 150
+     }
+    ]
+   },
+   "pl": {
+    "lignes": [
+     {
+      "t": "UMIEJĘTNOŚCI,",
+      "couleur": "brun",
+      "cap": 144
+     },
+     {
+      "t": "KTÓRE UWOLNIĄ",
+      "cap": 130
+     },
+     {
+      "t": "TWOJĄ KREATYWNOŚĆ",
+      "couleur": "brun",
+      "cap": 150
+     }
+    ]
+   },
+   "sk": {
+    "lignes": [
+     {
+      "t": "ZRUČNOSTI,",
+      "couleur": "brun",
+      "cap": 144
+     },
+     {
+      "t": "KTORÉ PREBUDIA",
+      "cap": 130
+     },
+     {
+      "t": "TVOJU KREATIVITU",
+      "couleur": "brun",
+      "cap": 150
+     }
+    ]
+   },
+   "hr": {
+    "lignes": [
+     {
+      "t": "VJEŠTINE",
+      "couleur": "brun",
+      "cap": 144
+     },
+     {
+      "t": "KOJE OSLOBAĐAJU",
+      "cap": 130
+     },
+     {
+      "t": "TVOJU KREATIVNOST",
+      "couleur": "brun",
+      "cap": 150
+     }
+    ]
+   },
+   "sv": {
+    "lignes": [
+     {
+      "t": "FÄRDIGHETER",
+      "couleur": "brun",
+      "cap": 144
+     },
+     {
+      "t": "SOM SLÄPPER LOSS",
+      "cap": 130
+     },
+     {
+      "t": "DIN KREATIVITET",
+      "couleur": "brun",
+      "cap": 150
+     }
+    ]
+   },
+   "lv": {
+    "lignes": [
+     {
+      "t": "PRASMES,",
+      "couleur": "brun",
+      "cap": 144
+     },
+     {
+      "t": "KAS ATBRĪVO",
+      "cap": 130
+     },
+     {
+      "t": "TAVU RADOŠUMU",
+      "couleur": "brun",
+      "cap": 150
+     }
+    ]
+   },
+   "bg": {
+    "lignes": [
+     {
+      "t": "УМЕНИЯ,",
+      "couleur": "brun",
+      "cap": 144
+     },
+     {
+      "t": "КОИТО ОТКЛЮЧВАТ",
+      "cap": 130
+     },
+     {
+      "t": "КРЕАТИВНОСТТА ТИ",
+      "couleur": "brun",
+      "cap": 150
+     }
+    ]
+   },
+   "fi": {
+    "lignes": [
+     {
+      "t": "TAIDOT,",
+      "couleur": "brun",
+      "cap": 144
+     },
+     {
+      "t": "JOTKA VAPAUTTAVAT",
+      "cap": 130
+     },
+     {
+      "t": "LUOVUUTESI",
+      "couleur": "brun",
+      "cap": 150
+     }
+    ]
+   },
+   "lt": {
+    "lignes": [
+     {
+      "t": "ĮGŪDŽIAI,",
+      "couleur": "brun",
+      "cap": 144
+     },
+     {
+      "t": "KURIE IŠLAISVINS",
+      "cap": 130
+     },
+     {
+      "t": "TAVO KŪRYBIŠKUMĄ",
+      "couleur": "brun",
+      "cap": 150
+     }
+    ]
+   }
+  },
+  {
+   "type": "etape",
+   "fr": {
+    "titre": [
+     "DESSINER",
+     [
+      {
+       "t": "UN VISAGE",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "D0YvEiMST4o",
+     "titre": "Comment dessiner un visage pour débutant",
+     "chaine": "Dessiner et peindre avec Florence",
+     "vues": "323 k vues",
+     "date": "il y a 5 ans",
+     "duree": "11:14",
+     "avatar": "https://yt3.ggpht.com/2DrC-h5JUD6FR1cw9exoPxVA5Wk7U2PASqa9trflFXyCftEnjGndfiPpm-IEtitz4L_J8gmQ2w=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 heure pour apprendre"
+    ]
+   },
+   "en": {
+    "titre": [
+     "DRAW",
+     [
+      {
+       "t": "A FACE",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "y5w5a3RMluQ",
+     "titre": "How to Draw a Face Step by Step ✏️ Easy Tutorial for Beginners",
+     "chaine": "SketchyCore 🎨",
+     "vues": "133K views",
+     "date": "7 months ago",
+     "duree": "13:18",
+     "avatar": "https://yt3.ggpht.com/KSqNqV-84zg1X01HfwiDGVE5g6T7R2cF8u4GoLsptvXVlOGtVKXIVHyLqjgKSpDt2EUwnrNX=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 hour to learn"
+    ]
+   },
+   "de": {
+    "titre": [
+     [
+      {
+       "t": "GESICHTER",
+       "couleur": "#c2393d"
+      }
+     ],
+     "ZEICHNEN"
+    ],
+    "video": {
+     "id": "NAgBzvSnQAM",
+     "titre": "GESICHT ZEICHNEN | für Anfänger | Tutorial",
+     "chaine": "Sarahmaltschwarz Tutorials",
+     "vues": "41.157 Aufrufe",
+     "date": "vor 2 Jahren",
+     "duree": "10:43",
+     "avatar": "https://yt3.ggpht.com/ZN04fWdFeXpuP_G5IrI-qMSwPdvRofY5d9zBjovg3GiTUt-LfkiP8S3ma7zGs5w-vBuxr2YT=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 Stunde zum Lernen"
+    ]
+   },
+   "it": {
+    "titre": [
+     "DISEGNARE",
+     [
+      {
+       "t": "UN VOLTO",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "ieB-aWGrHus",
+     "titre": "COME DISEGNARE UN VOLTO! I Tutorial disegno realistico a matita: un ritratto, un viso, una faccia",
+     "chaine": "Vale su Tela",
+     "vues": "844K visualizzazioni",
+     "date": "6 anni fa",
+     "duree": "10:29",
+     "avatar": "https://yt3.ggpht.com/wL7aRwGSckLejiqHM_remViRH0f3Rj_5-rLIXHeQMETPv1mFn8tCh-YbIusB5nvSFU1ICqjJvg=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 ora per imparare"
+    ]
+   },
+   "pt-BR": {
+    "titre": [
+     "DESENHAR",
+     [
+      {
+       "t": "UM ROSTO",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "KAObgx38H0s",
+     "titre": "APRENDA A DESENHAR ROSTO | Vick Arts",
+     "chaine": "Vick Arts",
+     "vues": "139 mil visualizações",
+     "date": "há 1 mês",
+     "duree": "23:05",
+     "avatar": "https://yt3.ggpht.com/4jDnBBRZLoPCW4D2dg4aau1D8sASjYbEMJV9Octxn7PXp9HJ1QtA-y3dyQCODAuRHxRrLQ1jyf8=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 hora para aprender"
+    ]
+   },
+   "tr": {
+    "titre": [
+     "YÜZ",
+     [
+      {
+       "t": "ÇİZMEK",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "1nF50tELHlY",
+     "titre": "Yeni Başlayanlar İçin Portre Çizimi / Yüz Çizimi / DETAYLI ANLATIM!",
+     "chaine": "Eskizya",
+     "vues": "200 B görüntüleme",
+     "date": "4 yıl önce",
+     "duree": "8:07",
+     "avatar": "https://yt3.ggpht.com/ZQBAGMztAGeTcf9DFjj5JIb6G_7-fYq0MqbKhpU37Ihyb5bdoODbRxPLF_I_Bj_HGGIDmCAAGw=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 saatte öğrenilir"
+    ]
+   },
+   "ro": {
+    "titre": [
+     "SĂ DESENEZI",
+     [
+      {
+       "t": "UN PORTRET",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "aXOSMTr6das",
+     "titre": "Cum sa desenezi un portret pas cu pas",
+     "chaine": "Daniel Lupastean",
+     "vues": "221 K vizionări",
+     "date": "acum 9 ani",
+     "duree": "10:08",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_nAaNC9Q9Oj4lcCyKW2FEUKia43WV3c3BjXOqjizThgnQ=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 oră de învățat"
+    ]
+   },
+   "cs": {
+    "titre": [
+     "NAKRESLIT",
+     [
+      {
+       "t": "OBLIČEJ",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "CWIL9CWi0XI",
+     "titre": "JAK NAKRESLIT OBLIČEJ? Jednoduchý postup a proporce | [CZ] Návod",
+     "chaine": "SKEČBŮK",
+     "vues": "10 tis. zhlédnutí",
+     "date": "před 5 lety",
+     "duree": "11:53",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_ll-poOYVOCvA36XHNq0_OnYRK-H6BE33yOXnet7a-Sbw=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 hodina na naučení"
+    ]
+   },
+   "hu": {
+    "titre": [
+     [
+      {
+       "t": "ARCOT",
+       "couleur": "#c2393d"
+      }
+     ],
+     "RAJZOLNI"
+    ],
+    "video": {
+     "id": "gJlj9F53bYI",
+     "titre": "Hogyan rajzolj arcot szemből? Szerkezeti alapok",
+     "chaine": "Kovács Lilian",
+     "vues": "792 megtekintés",
+     "date": "2 évvel ezelőtt",
+     "duree": "8:26",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_npI6_I91gXjM5yY-EGkRuCkuKZvRBO_x6CgM8lICKDcdw=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 óra a tanuláshoz"
+    ]
+   },
+   "el": {
+    "titre": [
+     "ΣΧΕΔΙΑΣΕ",
+     [
+      {
+       "t": "ΕΝΑ ΠΡΟΣΩΠΟ",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "or6iHtgTUkk",
+     "titre": "Το Ανθρώπινο Πρόσωπο 01",
+     "chaine": "Ελεύθερο Σχέδιο",
+     "vues": "9,9 χιλ. προβολές",
+     "date": "πριν από 5 έτη",
+     "duree": "44:39",
+     "avatar": "https://yt3.ggpht.com/LMMhlftAaQmh0dJLVFB_EtZH8KxyTWJrkgc5aHIi67-Ji9EqZx_Jpd57JxY8BSZl1-8uuv2dEUs=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 ώρα για να μάθεις"
+    ]
+   },
+   "sr": {
+    "titre": [
+     "NACRTATI",
+     [
+      {
+       "t": "LICE",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "mCaR_AjiW8Q",
+     "titre": "Kako nacrtati zensko lice za 3 minuta",
+     "chaine": "Kako Nacrtati",
+     "vues": "7,3 hilj. pregleda",
+     "date": "pre 6 godina",
+     "duree": "2:33",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_kzxulz-zK70czqEWMd50Idrvox708_n4-9OLIlH5GiWg=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 sat za učenje"
+    ]
+   },
+   "es": {
+    "titre": [
+     "DIBUJAR",
+     [
+      {
+       "t": "UN ROSTRO",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "E6Kn_w6ubZg",
+     "titre": "Cómo dibujar un rostro desde cualquier ángulo - Método de Andrew Loomis",
+     "chaine": "Arte Divierte",
+     "vues": "2,2 M de visualizaciones",
+     "date": "hace 8 años",
+     "duree": "6:02",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_kGP9DOz6O4xx-S8mFQVhZdmvjaRVuoNFht3VLRLfVlwc0=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 hora para aprender"
+    ]
+   },
+   "es-419": {
+    "titre": [
+     "DIBUJAR",
+     [
+      {
+       "t": "UNA CARA",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "b1W4h6Jq0Os",
+     "titre": "COMO DIBUJAR UN ROSTRO PASO A PASO",
+     "chaine": "Sz dibujos",
+     "vues": "4.8 M de vistas",
+     "date": "hace 6 años",
+     "duree": "11:20",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_mowDe3m_NXuQMZzHIB77N9DMXSnKxyZ7iXY6kWkU-6wmk=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 hora para aprender"
+    ]
+   },
+   "pl": {
+    "titre": [
+     "NARYSOWAĆ",
+     [
+      {
+       "t": "TWARZ",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "UQJWzBF9GT0",
+     "titre": "JAK NARYSOWAĆ TWARZ - PROPORCJE",
+     "chaine": "Maksym Maluje",
+     "vues": "917 tys. wyświetleń",
+     "date": "9 lat temu",
+     "duree": "8:25",
+     "avatar": "https://yt3.ggpht.com/NGDWlN63VpAQ5bWKhTS70UG22a7tESlUD97hn3Y8ANSmjE3R8ITCxDEMQptmNXqV71sP_sFReQ=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 godzina nauki"
+    ]
+   },
+   "sk": {
+    "titre": [
+     "NAKRESLIŤ",
+     [
+      {
+       "t": "TVÁR",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "1iW2a5Li_5Y",
+     "titre": "Postup kreslenia tváre🧑 #artmie #drawing #howtodraw #face #drawingface #fabercastell #sketch #saku…",
+     "chaine": "ARTMIE Slovensko",
+     "vues": "75 zhliadnutí",
+     "date": "pred 1 mesiacom",
+     "duree": "0:31",
+     "avatar": "https://yt3.ggpht.com/_I2oI2WoTHw92cRnbnXpRW9u9z76o-gb478mNSI5AQ8PzUJqgNQ90f8RZv6bgW1CRpm5KUKGJA=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 hodina na naučenie"
+    ]
+   },
+   "hr": {
+    "titre": [
+     "NACRTATI",
+     [
+      {
+       "t": "LICE",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "JEqKvziwYY0",
+     "titre": "Crtanje lica za početnike - Kako nacrtati nos",
+     "chaine": "Artsusu",
+     "vues": "9,5 tis. pregleda",
+     "date": "prije 4 godine",
+     "duree": "3:39",
+     "avatar": "https://yt3.ggpht.com/ZldHvJGoKlorIoW2wx9JUaOwTV1Kuox6UdGW5sl7ZLd5YCjy9bl-zYoWuWG4STMsmJRV4q-_Kw=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 sat za učenje"
+    ]
+   },
+   "sv": {
+    "titre": [
+     "RITA",
+     [
+      {
+       "t": "ETT ANSIKTE",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "pEGMnYg5cH0",
+     "titre": "Så ritar du ett ansikte - Steg för steg GUIDE (del 1)",
+     "chaine": "Kulturens hus",
+     "vues": "26 tn visningar",
+     "date": "för 6 år sedan",
+     "duree": "6:36",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_nbI9ZP48MyA9LtqL-NZfTjEDr_mO-U8gOcsPZDQf3K0w=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 timme att lära sig"
+    ]
+   },
+   "lv": {
+    "titre": [
+     "APGŪT",
+     [
+      {
+       "t": "ZĪMĒŠANAS PAMATUS",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "YwiurUyeyhc",
+     "titre": "Zīmēšanas Pamati",
+     "chaine": "tonijs strods",
+     "vues": "8,8 tūkst. skatījumu",
+     "date": "pirms 4 gadiem",
+     "duree": "3:44",
+     "avatar": "https://yt3.ggpht.com/oaiAsJP_Gbum6MOgJJXGVM0NvhF9BQ1DCNEJvrLsAFVWVIyQj-h1v-oV6_2KFUzaHif7-XMsNXg=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 stunda, lai iemācītos"
+    ]
+   },
+   "bg": {
+    "titre": [
+     "ДА НАРИСУВАШ",
+     [
+      {
+       "t": "ЛИЦЕ",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "X2i1ENsUcto",
+     "titre": "КАК СЕ РИСУВА ЛИЦЕ?",
+     "chaine": "Kristina Draws",
+     "vues": "6,7 хил. показвания",
+     "date": "преди 5 години",
+     "duree": "12:26",
+     "avatar": "https://yt3.ggpht.com/qbp-g6qXHR7LxiotBYNyzDycMJLnJL3TRcM5RpdI2c4cP3rJ4Jkss7aYVmR8Hj8Uh5q2WOh1D5I=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 час за учене"
+    ]
+   },
+   "fi": {
+    "titre": [
+     "PIIRRÄ",
+     [
+      {
+       "t": "KASVOT",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "YxPTrnBJPsU",
+     "titre": "Kuinka piirtää kasvot - opi piirtämään helposti",
+     "chaine": "omataidekoulu",
+     "vues": "18 t. katselukertaa",
+     "date": "4 vuotta sitten",
+     "duree": "21:48",
+     "avatar": "https://yt3.ggpht.com/PCYGnWDGKUSwc0yNHC3WVOiNNjJCDupUdjFiqOXY58-mxUMYlYWWDR7qygi65ZE2JZG1i9Ze3Q=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 tunti opetteluun"
+    ]
+   },
+   "lt": {
+    "titre": [
+     "NUPIEŠTI",
+     [
+      {
+       "t": "PORTRETĄ",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "Do9Jzyk5cds",
+     "titre": "Portreto iš priekio piešimas",
+     "chaine": "Vaizdopamokos.lt",
+     "vues": "35 tūkst. peržiūrų",
+     "date": "prieš 13 metų",
+     "duree": "9:11",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_mTiBeBzvVKoPikwPPjOn9vchgf8XOUHrcEIWgxtXu3bQ=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 valanda mokytis"
+    ]
+   }
+  },
+  {
+   "type": "etape",
+   "fr": {
+    "titre": [
+     "PEINDRE",
+     [
+      {
+       "t": "À L'AQUARELLE",
+       "couleur": "#3a929a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "2Otl174Sess",
+     "titre": "Ma méthode pour peindre n'importe quelle aquarelle !",
+     "chaine": "Emmanuel Demoustier",
+     "vues": "96 k vues",
+     "date": "il y a 1 an",
+     "duree": "6:02",
+     "avatar": "https://yt3.ggpht.com/jopcwjkp_K34XDWu08z_lu_1TQ4PpIGMrNM5Rm26tj5ssaBKfvDRIUvahSpubFSTvUKAMF-DuQ=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "2 heures pour apprendre"
+    ]
+   },
+   "en": {
+    "titre": [
+     "PAINT IN",
+     [
+      {
+       "t": "WATERCOLOR",
+       "couleur": "#3a929a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "XeFaqls1xtk",
+     "titre": "Watercolor for beginners!",
+     "chaine": "Andrea Nelson Art",
+     "vues": "466K views",
+     "date": "2 years ago",
+     "duree": "2:28",
+     "avatar": "https://yt3.ggpht.com/pkpfgXWy6oyyWdVfta6AvFvqMmSnejWAbu6UjXyW31-ktpOM32cPnbhhUVQGhZ08WBgpUfprUg=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "2 hours to learn"
+    ]
+   },
+   "de": {
+    "titre": [
+     [
+      {
+       "t": "AQUARELL",
+       "couleur": "#3a929a"
+      }
+     ],
+     "MALEN"
+    ],
+    "video": {
+     "id": "B4tMPYsyFQU",
+     "titre": "Aquarell malen für Anfänger | Basics & Techniken | Anleitung 🎨",
+     "chaine": "kunstpark",
+     "vues": "64.251 Aufrufe",
+     "date": "vor 2 Jahren",
+     "duree": "2:33",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_mE7wTsmjMSI0LoiH6MAiuz18puAqLjh3kVL5rJA8DhyQ=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "2 Stunden zum Lernen"
+    ]
+   },
+   "it": {
+    "titre": [
+     "DIPINGERE",
+     [
+      {
+       "t": "AD ACQUERELLO",
+       "couleur": "#3a929a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "bQ9o8YBEHvs",
+     "titre": "Acquerello per principianti disperati: 6 esercizi fondamentali per capirci qualcosa",
+     "chaine": "MitchSanna",
+     "vues": "42K visualizzazioni",
+     "date": "2 sett. fa",
+     "duree": "43:52",
+     "avatar": "https://yt3.ggpht.com/Mm9gECuVOY7VcpBmbnabBHOIlkfdMsud89P9TgHZX8tUoS1AMVrCE7qAoRAu4E8l5dJWzxWdmQw=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "2 ore per imparare"
+    ]
+   },
+   "pt-BR": {
+    "titre": [
+     "PINTAR",
+     [
+      {
+       "t": "EM AQUARELA",
+       "couleur": "#3a929a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "gxX3Bh0UTOk",
+     "titre": "Introdução à Aquarela - para INICIANTES",
+     "chaine": "Ray Sakamoto Art",
+     "vues": "12 mil visualizações",
+     "date": "há 8 meses",
+     "duree": "35:18",
+     "avatar": "https://yt3.ggpht.com/SJJE5bcxVdnkJqdsM95G6507DajaJ_VvhsRP0otnt4dUdMk-nxRzICFpisl7vkcHhOm1UR-ebg=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "2 horas para aprender"
+    ]
+   },
+   "tr": {
+    "titre": [
+     "SULUBOYA",
+     [
+      {
+       "t": "YAPMAK",
+       "couleur": "#3a929a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "WwxZxgMPEdk",
+     "titre": "Suluboya Nasıl Yapılır? - Yeni Başlayanlar İçin Suluboya Teknikleri - Ders 1",
+     "chaine": "Atar Art",
+     "vues": "19 B görüntüleme",
+     "date": "2 yıl önce",
+     "duree": "11:57",
+     "avatar": "https://yt3.ggpht.com/tmaFsO9eqxCUuO7KSuO-AbM03vk_spgulGvH6NMAYdtYOadjMrED3yD15IkYsJBLhkILALxaqaQ=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "2 saatte öğrenilir"
+    ]
+   },
+   "ro": {
+    "titre": [
+     "SĂ PICTEZI",
+     [
+      {
+       "t": "ÎN ACUARELĂ",
+       "couleur": "#3a929a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "x1uqaWcBsgE",
+     "titre": "Acuarele pentru începători🌸Pictează cu acuarele🦄 Tutorial",
+     "chaine": "Spatiu Creativ",
+     "vues": "6,9 K vizionări",
+     "date": "acum 4 ani",
+     "duree": "15:54",
+     "avatar": "https://yt3.ggpht.com/LhaNkySRB7Et0IMXG6W_mo1TGgzPAsxmgp5XQ75QdkZvtUkasJmXilDB3FU7j1i26-3-EDHd6A=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "2 ore de învățat"
+    ]
+   },
+   "cs": {
+    "titre": [
+     "MALOVAT",
+     [
+      {
+       "t": "AKVARELEM",
+       "couleur": "#3a929a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "zJ4NCpkiddk",
+     "titre": "Akvarel pro začátečníky",
+     "chaine": "atelier Kepičová",
+     "vues": "5,8 tis. zhlédnutí",
+     "date": "před 6 lety",
+     "duree": "9:17",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_nXg9RTmGGPn-mSrsoZTZTVqPOqcAVz1xo_08bSlumHVA=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "2 hodiny na naučení"
+    ]
+   },
+   "hu": {
+    "titre": [
+     [
+      {
+       "t": "AKVARELLEL",
+       "couleur": "#3a929a"
+      }
+     ],
+     "FESTENI"
+    ],
+    "video": {
+     "id": "aTRhpEMZYRY",
+     "titre": "Akvarell tájkép teljesen kezdőknek is - Watercolor landscape tutorial for absolut beginners!",
+     "chaine": "Kinga paints",
+     "vues": "5,7 E megtekintés",
+     "date": "3 évvel ezelőtt",
+     "duree": "6:32",
+     "avatar": "https://yt3.ggpht.com/VQ8Fu4AX45o23l6VodNtEwxTZDBTzOSI8f0HCKhqpQGJpjkKIZ-mLZiVD6hvMCn_Vtcq4a66=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "2 óra a tanuláshoz"
+    ]
+   },
+   "el": {
+    "titre": [
+     "ΖΩΓΡΑΦΙΣΕ",
+     [
+      {
+       "t": "ΜΕ ΑΚΟΥΑΡΕΛΑ",
+       "couleur": "#3a929a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "puGPYrAquP0",
+     "titre": "Πώς να Ζωγραφίζεις με Ακουαρέλα ο Απόλυτος Οδηγός !",
+     "chaine": "Achilles Mant",
+     "vues": "3,6 χιλ. προβολές",
+     "date": "πριν από 1 έτος",
+     "duree": "12:49",
+     "avatar": "https://yt3.ggpht.com/z-fxgxCmPpolnyhtq6p3xj3Fdx2d9ycxBP_xetjMUudjTNXx1yDokPxeNsBNA63vuJepns-GRzA=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "2 ώρες για να μάθεις"
+    ]
+   },
+   "sr": {
+    "titre": [
+     "SLIKATI",
+     [
+      {
+       "t": "AKVARELOM",
+       "couleur": "#3a929a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "J6CggnryYA8",
+     "titre": "AKVAREL ZA POČETNIKE - Korak po korak vodič (Lubenica, Cvet i Apstrakcija)",
+     "chaine": "Jasmina Tri",
+     "vues": "1,4 hilj. pregleda",
+     "date": "pre 10 meseci",
+     "duree": "8:52",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_nU1smIu4lBTknh27IGEwDMfOgZ1yMHTfk-fHwaZMI6PFg=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "2 sata za učenje"
+    ]
+   },
+   "es": {
+    "titre": [
+     "PINTAR",
+     [
+      {
+       "t": "CON ACUARELA",
+       "couleur": "#3a929a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "RILNJwrlTnI",
+     "titre": "Acuarela para PRINCIPIANTES💖⎟ Ejercicios básicos para empezar a pintar  🎨",
+     "chaine": "The Funky Cake",
+     "vues": "380 K visualizaciones",
+     "date": "hace 2 años",
+     "duree": "11:39",
+     "avatar": "https://yt3.ggpht.com/0j1wtS3eW0LPn4yCxb5xoiUE0OrfpWQq-AXOKLcakY-UagCA67PZud53FPdTlyEzs76y95Y9=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "2 horas para aprender"
+    ]
+   },
+   "es-419": {
+    "titre": [
+     "PINTAR",
+     [
+      {
+       "t": "CON ACUARELA",
+       "couleur": "#3a929a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "lIGwYBOyLgQ",
+     "titre": "ACUARELA PARA PRINCIPIANTES 💖⎟BÁSICO",
+     "chaine": "Catalina Novelli Ilustracion",
+     "vues": "2.3 M de vistas",
+     "date": "hace 6 años",
+     "duree": "9:10",
+     "avatar": "https://yt3.ggpht.com/yezxOy-ELVCCKsO0W7qdpOu2-k2gA8oiI58FJ8vggsVliScu4aB0YIjVGI84ZCcjv66FxRcPHQY=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "2 horas para aprender"
+    ]
+   },
+   "pl": {
+    "titre": [
+     "MALOWAĆ",
+     [
+      {
+       "t": "AKWARELAMI",
+       "couleur": "#3a929a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "QI_ewew0_64",
+     "titre": "PROSTE MALOWANIE AKWARELAMI",
+     "chaine": "KAŻDY MOŻE BYĆ ARTYSTĄ.",
+     "vues": "465 wyświetleń",
+     "date": "5 lat temu",
+     "duree": "13:24",
+     "avatar": "https://yt3.ggpht.com/szu1QvSv1IkrHN1H-GP6hk7eot5XN0VupGWcpVCJSfuNUxsdsUfjjMpf-xXFrXfN44CkU4vXLw=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "2 godziny nauki"
+    ]
+   },
+   "sk": {
+    "titre": [
+     "MAĽOVAŤ",
+     [
+      {
+       "t": "AKVARELOM",
+       "couleur": "#3a929a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "UMjZVaQmQso",
+     "titre": "🎨DEŇ 1: Techniky akvarelu na 10 minút - inkousty/tuše",
+     "chaine": "Akvarel s Maťou",
+     "vues": "1,9 tis. zhliadnutí",
+     "date": "pred 1 rokom",
+     "duree": "25:46",
+     "avatar": "https://yt3.ggpht.com/yJAuzGH-gdBL4RKviMeAazEN9r4NPbH1rdJs_hzHDFrrRw8ltPmeLT6QZLrIvNJyPVH6xfuNikI=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "2 hodiny na naučenie"
+    ]
+   },
+   "hr": {
+    "titre": [
+     "SLIKATI",
+     [
+      {
+       "t": "AKVARELOM",
+       "couleur": "#3a929a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "FotWboeRG6I",
+     "titre": "5 akvarel tehnika za minut i po",
+     "chaine": "Učiteljica Jelena",
+     "vues": "2,3 tis. pregleda",
+     "date": "prije 2 godine",
+     "duree": "1:17",
+     "avatar": "https://yt3.ggpht.com/YIG38SavZFbd9RL6joYLKmfUTPC38RoGzTr6rXwgiCOBoJIJQJ8GMoREMk3uOltAa_wlBfpc=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "2 sata za učenje"
+    ]
+   },
+   "sv": {
+    "titre": [
+     "MÅLA",
+     [
+      {
+       "t": "AKVARELL",
+       "couleur": "#3a929a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "knAnrxQgAuA",
+     "titre": "Akvarell för nybörjare!",
+     "chaine": "Tecknarkoden",
+     "vues": "71 tn visningar",
+     "date": "för 9 år sedan",
+     "duree": "4:36",
+     "avatar": "https://yt3.ggpht.com/-RqbbvKXl4FZSwmHRdeNDtdjOjB61dV2tN6ViDoLrW9QMOcyHy3zpYihvPL4iuj_xGpL3b2B=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "2 timmar att lära sig"
+    ]
+   },
+   "lv": {
+    "titre": [
+     "GLEZNOT",
+     [
+      {
+       "t": "AR AKVARELI",
+       "couleur": "#3a929a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "ln5yFF8dJkM",
+     "titre": "Izaicinājums: gleznojam kopā visu aprīli! Video 1- akvareļu ziedi",
+     "chaine": "Edīte Meškovska",
+     "vues": "265 skatījumi",
+     "date": "pirms 6 gadiem",
+     "duree": "26:06",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_kprU6pMwz18fErMdd56AnUabdF4bLgcP3AttSdXGPQziM=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "2 stundas, lai iemācītos"
+    ]
+   },
+   "bg": {
+    "titre": [
+     "ДА РИСУВАШ",
+     [
+      {
+       "t": "С АКВАРЕЛ",
+       "couleur": "#3a929a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "PLTxWERO93o",
+     "titre": "Как да рисуваме бели облаци с акварел",
+     "chaine": "Daniela Pantzereva /Рисувай Лесно",
+     "vues": "7,2 хил. показвания",
+     "date": "преди 6 години",
+     "duree": "10:41",
+     "avatar": "https://yt3.ggpht.com/tlTp8GgQMf2M9MKWSqABHVNw4OyAHzcXXdREa10qPZcvTJEW2bODBMYgwIGq26hz4-n-J1qT=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "2 часа за учене"
+    ]
+   },
+   "fi": {
+    "titre": [
+     "MAALAA",
+     [
+      {
+       "t": "AKVARELLEILLA",
+       "couleur": "#3a929a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "X-nWPvQ2B1c",
+     "titre": "Vesivärimaalaus ja välineet - Vinkit aloittelijalle",
+     "chaine": "Kotokunnas",
+     "vues": "6,8 t. katselukertaa",
+     "date": "3 vuotta sitten",
+     "duree": "13:56",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_k5y4gZ8RWpWDjaJPFs6SH2mgu-c_lkDDHealjxtWbKFA=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "2 tuntia opetteluun"
+    ]
+   },
+   "lt": {
+    "titre": [
+     "TAPYTI",
+     [
+      {
+       "t": "AKVARELE",
+       "couleur": "#3a929a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "LdbZyJO_udE",
+     "titre": "5 dienos su akvarele! 1 DIENA Pasitikėjimas vandeniu",
+     "chaine": "Tegyvuoja dailė!",
+     "vues": "308 peržiūros",
+     "date": "prieš 9 mėnesius",
+     "duree": "15:54",
+     "avatar": "https://yt3.ggpht.com/mpc5DS_y6oOnRY1EYI0GAH1oWJb_2c8kzRQjo8W2JVmBQM6pmOE-4W3rxm66Sf_Sql41Tw7yKw=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "2 val. mokymosi"
+    ]
+   }
+  },
+  {
+   "type": "etape",
+   "app": "sophia",
+   "fr": {
+    "titre": [
+     "FAIRE GERMER",
+     [
+      {
+       "t": "DES IDÉES",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "apprends un truc nouveau",
+      "chaque jour."
+     ]
+    },
+    "sous": [
+     "5 min par jour"
+    ]
+   },
+   "en": {
+    "titre": [
+     "SPARK",
+     [
+      {
+       "t": "NEW IDEAS",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "learn something new",
+      "every day."
+     ]
+    },
+    "sous": [
+     "5 min a day"
+    ]
+   },
+   "de": {
+    "titre": [
+     "NEUE IDEEN",
+     [
+      {
+       "t": "SAMMELN",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "lern jeden Tag",
+      "etwas Neues."
+     ]
+    },
+    "sous": [
+     "5 Min. am Tag"
+    ]
+   },
+   "it": {
+    "titre": [
+     "NUTRIRE",
+     [
+      {
+       "t": "LE IDEE",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "impara qualcosa di nuovo",
+      "ogni giorno."
+     ]
+    },
+    "sous": [
+     "5 min al giorno"
+    ]
+   },
+   "pt-BR": {
+    "titre": [
+     "ALIMENTAR",
+     [
+      {
+       "t": "AS IDEIAS",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "aprenda algo novo",
+      "todo dia."
+     ]
+    },
+    "sous": [
+     "5 min por dia"
+    ]
+   },
+   "tr": {
+    "titre": [
+     "FİKİRLERİNİ",
+     [
+      {
+       "t": "BESLE",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "her gün yeni",
+      "bir şey öğren."
+     ]
+    },
+    "sous": [
+     "günde 5 dk"
+    ]
+   },
+   "ro": {
+    "titre": [
+     "SĂ-ȚI HRĂNEȘTI",
+     [
+      {
+       "t": "IDEILE",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "învață ceva nou",
+      "în fiecare zi."
+     ]
+    },
+    "sous": [
+     "5 min pe zi"
+    ]
+   },
+   "cs": {
+    "titre": [
+     "SBÍRAT",
+     [
+      {
+       "t": "NOVÉ NÁPADY",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "nauč se každý den",
+      "něco nového."
+     ]
+    },
+    "sous": [
+     "5 min denně"
+    ]
+   },
+   "hu": {
+    "titre": [
+     "ÖTLETEKET",
+     [
+      {
+       "t": "GYŰJTENI",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "tanulj valami újat",
+      "minden nap."
+     ]
+    },
+    "sous": [
+     "napi 5 perc"
+    ]
+   },
+   "el": {
+    "titre": [
+     "ΘΡΕΨΕ",
+     [
+      {
+       "t": "ΤΙΣ ΙΔΕΕΣ ΣΟΥ",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "μάθε κάτι καινούργιο",
+      "κάθε μέρα."
+     ]
+    },
+    "sous": [
+     "5 λεπτά τη μέρα"
+    ]
+   },
+   "sr": {
+    "titre": [
+     "HRANITI",
+     [
+      {
+       "t": "SVOJE IDEJE",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "nauči nešto novo",
+      "svaki dan."
+     ]
+    },
+    "sous": [
+     "5 min dnevno"
+    ]
+   },
+   "es": {
+    "titre": [
+     "ALIMENTAR",
+     [
+      {
+       "t": "TUS IDEAS",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "aprende algo nuevo",
+      "cada día."
+     ]
+    },
+    "sous": [
+     "5 min al día"
+    ]
+   },
+   "es-419": {
+    "titre": [
+     "ALIMENTAR",
+     [
+      {
+       "t": "TUS IDEAS",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "aprende algo nuevo",
+      "todos los días."
+     ]
+    },
+    "sous": [
+     "5 min al día"
+    ]
+   },
+   "pl": {
+    "titre": [
+     "KARMIĆ",
+     [
+      {
+       "t": "SWOJE POMYSŁY",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "naucz się czegoś",
+      "nowego każdego dnia."
+     ]
+    },
+    "sous": [
+     "5 min dziennie"
+    ]
+   },
+   "sk": {
+    "titre": [
+     "ZBIERAŤ",
+     [
+      {
+       "t": "NOVÉ NÁPADY",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "nauč sa každý deň",
+      "niečo nové."
+     ]
+    },
+    "sous": [
+     "5 min denne"
+    ]
+   },
+   "hr": {
+    "titre": [
+     "HRANITI",
+     [
+      {
+       "t": "SVOJE IDEJE",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "nauči nešto novo",
+      "svaki dan."
+     ]
+    },
+    "sous": [
+     "5 min dnevno"
+    ]
+   },
+   "sv": {
+    "titre": [
+     "SAMLA",
+     [
+      {
+       "t": "NYA IDÉER",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "lär dig något nytt",
+      "varje dag."
+     ]
+    },
+    "sous": [
+     "5 min om dagen"
+    ]
+   },
+   "lv": {
+    "titre": [
+     "KRĀT",
+     [
+      {
+       "t": "JAUNAS IDEJAS",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "uzzini ko jaunu",
+      "katru dienu."
+     ]
+    },
+    "sous": [
+     "5 min dienā"
+    ]
+   },
+   "bg": {
+    "titre": [
+     "ДА ХРАНИШ",
+     [
+      {
+       "t": "ИДЕИТЕ СИ",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "научи нещо ново",
+      "всеки ден."
+     ]
+    },
+    "sous": [
+     "5 мин на ден"
+    ]
+   },
+   "fi": {
+    "titre": [
+     "RUOKI",
+     [
+      {
+       "t": "IDEOITASI",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "opi jotain uutta",
+      "joka päivä."
+     ]
+    },
+    "sous": [
+     "5 min päivässä"
+    ]
+   },
+   "lt": {
+    "titre": [
+     "AUGINTI",
+     [
+      {
+       "t": "IDĖJAS",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "išmok ką nors naujo",
+      "kiekvieną dieną."
+     ]
+    },
+    "sous": [
+     "5 min per dieną"
+    ]
+   }
+  },
+  {
+   "type": "etape",
+   "fr": {
+    "titre": [
+     "APPRENDRE",
+     [
+      {
+       "t": "À TRICOTER",
+       "couleur": "#a9715d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "p7QUKjDNenk",
+     "titre": "TRICOT DÉBUTANT • Méthode facile pour monter les mailles",
+     "chaine": "Miss Happy Rose",
+     "vues": "662 k vues",
+     "date": "il y a 8 ans",
+     "duree": "2:58",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_nFqNVS3uggooXIDBRNmrgRJoPJD4IFRm6kOAe_dRSvnl8=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "2-3 heures pour apprendre"
+    ]
+   },
+   "en": {
+    "titre": [
+     "LEARN",
+     [
+      {
+       "t": "TO KNIT",
+       "couleur": "#a9715d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "SpfLTb56fMc",
+     "titre": "HOW TO KNIT for TOTAL BEGINNERS: STEP-BY-STEP Tutorial (SLOW REPEATS & common MISTAKES)",
+     "chaine": "Sheep & Stitch",
+     "vues": "2.1M views",
+     "date": "2 years ago",
+     "duree": "34:36",
+     "avatar": "https://yt3.ggpht.com/FPnaHys_3dY952IBvfqvJvVb4vJlaEM4AgRHfLAVMT_4UrAwfP5DhxRRAW6TymMZjS0mTEWH=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "2-3 hours to learn"
+    ]
+   },
+   "de": {
+    "titre": [
+     [
+      {
+       "t": "STRICKEN",
+       "couleur": "#a9715d"
+      }
+     ],
+     "LERNEN"
+    ],
+    "video": {
+     "id": "HCo_hztWKms",
+     "titre": "STRICKEN LERNEN in 20 Minuten für absolute ANFÄNGER - das ultimative Zusammenfassungsvideo!",
+     "chaine": "How to slay Omas Kleiderschrank",
+     "vues": "441.292 Aufrufe",
+     "date": "vor 3 Jahren",
+     "duree": "27:02",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_lXTbzJHfurb1uo9o6p-J6bU1WjqNHktySwD_iJVmsaEA=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "2-3 Stunden zum Lernen"
+    ]
+   },
+   "it": {
+    "titre": [
+     "IMPARARE",
+     [
+      {
+       "t": "A FARE LA MAGLIA",
+       "couleur": "#a9715d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "YrEQ3UaZkHw",
+     "titre": "COME AVVIARE IL LAVORO A MAGLIA: tutorial per Principianti spiegato passo a passo, lentamente",
+     "chaine": "Gomitolo di Lana",
+     "vues": "477K visualizzazioni",
+     "date": "7 anni fa",
+     "duree": "3:06",
+     "avatar": "https://yt3.ggpht.com/JLR7wYEoLpA-lDNFlHS6rnBFvU3T2vcoUXqYnR3dRg25Pw66lrWzQ6LTdYmcUXxqNwNzAV3Ou_4=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "2-3 ore per imparare"
+    ]
+   },
+   "pt-BR": {
+    "titre": [
+     "APRENDER",
+     [
+      {
+       "t": "A TRICOTAR",
+       "couleur": "#a9715d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "AsYOx2Xbt2E",
+     "titre": "TRICÔ PARA INICIANTES | Primeira aula de como fazer tricô - Montando os pontos na agulha",
+     "chaine": "Tricô da Thai",
+     "vues": "129 mil visualizações",
+     "date": "há 2 anos",
+     "duree": "2:58",
+     "avatar": "https://yt3.ggpht.com/w4PGpF8H2BDx0wC2F-rcSKkKrCwVJMDW_ijXtII47R7G_GpdAjjp-CgkhfcQ3a43ZNXcchcq9GY=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "2-3 horas para aprender"
+    ]
+   },
+   "tr": {
+    "titre": [
+     "ŞİŞLE",
+     [
+      {
+       "t": "ÖRGÜ ÖRMEK",
+       "couleur": "#a9715d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "YGHV0qozhqY",
+     "titre": "ŞİŞLE ÖRGÜ NASIL ÖRÜLÜR ?   | Unbelievable Knitting Technique Unveiled!",
+     "chaine": "Nilüfer Keskiner",
+     "vues": "1,8 Mn görüntüleme",
+     "date": "8 yıl önce",
+     "duree": "9:31",
+     "avatar": "https://yt3.ggpht.com/nhyXRzoW45DKQAYxoW-kgdl7FmaluKLjF4C-7LrPG6H-0Nk-u1Oyr9q569lU_CEJxv6MJBTe=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "2-3 saatte öğrenilir"
+    ]
+   },
+   "ro": {
+    "titre": [
+     "SĂ ÎNVEȚI",
+     [
+      {
+       "t": "SĂ TRICOTEZI",
+       "couleur": "#a9715d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "nnmKdW9WTdg",
+     "titre": "Montarea ochiurilor pe andrele - tricotat | Cast on",
+     "chaine": "Simona Suciu",
+     "vues": "177 K vizionări",
+     "date": "acum 6 ani",
+     "duree": "2:12",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_m2OvD66RL_r0QIuvmPrSkUYweu-LP5U0Cnd__yKVuiibor=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "2-3 ore de învățat"
+    ]
+   },
+   "cs": {
+    "titre": [
+     "NAUČIT SE",
+     [
+      {
+       "t": "PLÉST",
+       "couleur": "#a9715d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "X3O--dJp1bM",
+     "titre": "Jak se plete HLADCE A OBRACE 🧶 | Kurz pletení pro začátečníky (2. díl)",
+     "chaine": "Katrincola škola pletení a háčkování",
+     "vues": "175 tis. zhlédnutí",
+     "date": "před 11 lety",
+     "duree": "13:36",
+     "avatar": "https://yt3.ggpht.com/g1nyQ4Y1gDfpbxQeUJG5o2qdwoQ3779PASgpRH5Ok014_eOAXdDI6OTdC8nh-9U2CUThnAPTmA=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "2-3 hodiny na naučení"
+    ]
+   },
+   "hu": {
+    "titre": [
+     "MEGTANULNI",
+     [
+      {
+       "t": "KÖTNI",
+       "couleur": "#a9715d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "p7c1K5kcDSg",
+     "titre": "Kötés Alapok 1.  - Szemfelszedés",
+     "chaine": "Sima Kötés Blog",
+     "vues": "201 E megtekintés",
+     "date": "7 évvel ezelőtt",
+     "duree": "3:16",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_mQxDEmJNdGjeduiLVqMiJWNvCrlwlComzwa8nWWKKwgKc=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "2-3 óra a tanuláshoz"
+    ]
+   },
+   "el": {
+    "titre": [
+     "ΜΑΘΕ",
+     [
+      {
+       "t": "ΝΑ ΠΛΕΚΕΙΣ",
+       "couleur": "#a9715d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "3PqJT8xG3NI",
+     "titre": "Πλέξιμο με βελόνες (για αρχάριους)",
+     "chaine": "Merry Mary Stories Πλέξιμο",
+     "vues": "388 χιλ. προβολές",
+     "date": "πριν από 13 έτη",
+     "duree": "6:39",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_ltyxDCQSNzCNB8wAKX6vSlGl4FpHqZw8KkyVApwI8XmPM=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "2-3 ώρες για να μάθεις"
+    ]
+   },
+   "sr": {
+    "titre": [
+     "NAUČITI",
+     [
+      {
+       "t": "DA PLETEŠ",
+       "couleur": "#a9715d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "d5RiZ6OoWDU",
+     "titre": "Kako započeti pletenje, nametanje petlji",
+     "chaine": "emili_pletenje",
+     "vues": "179 hilj. pregleda",
+     "date": "pre 7 godina",
+     "duree": "3:55",
+     "avatar": "https://yt3.ggpht.com/qtsiP45O-oG3R4LWu_ScihZ0mpFPbaMXVhI3wJENheICeJpJvftAIInP5Vnm5FEjHyozvjxY=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "2-3 sata za učenje"
+    ]
+   },
+   "es": {
+    "titre": [
+     "APRENDER",
+     [
+      {
+       "t": "A TEJER",
+       "couleur": "#a9715d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "D9jKjWbcTnI",
+     "titre": "¿Cómo tejer a dos agujas? (Tricot) | Tutorial completo estilo inglés",
+     "chaine": "Thali Colors 👽",
+     "vues": "28 K visualizaciones",
+     "date": "hace 1 año",
+     "duree": "38:23",
+     "avatar": "https://yt3.ggpht.com/51Jp_XIRyT8CVMxoP13-OeeAK20jswP-0mlU6k1s1wFVpdPhAc5RAexfH-1AbFH22tumFrk9NQ=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "2-3 horas para aprender"
+    ]
+   },
+   "es-419": {
+    "titre": [
+     "APRENDER",
+     [
+      {
+       "t": "A TEJER",
+       "couleur": "#a9715d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "UgHsW72LrcA",
+     "titre": "TEJIDO DE DOS AGUJAS PARA PRINCIPIANTES || TEJIDO CREATIVA",
+     "chaine": "Tejido Creativa",
+     "vues": "6.6 M de vistas",
+     "date": "hace 8 años",
+     "duree": "12:56",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_lUanCvURMxnPGTcIK9rCu9zKmNrDYsHBdvF6a1R5ejd2Q=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "2-3 horas para aprender"
+    ]
+   },
+   "pl": {
+    "titre": [
+     "NAUCZYĆ SIĘ",
+     [
+      {
+       "t": "ROBIĆ NA DRUTACH",
+       "couleur": "#a9715d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "-ZDYgjCfmIg",
+     "titre": "Jak robić na drutach dla początkujących. Jak rozpocząć robótkę na drutach czyli nabieranie oczek.",
+     "chaine": "Ola Otuli",
+     "vues": "69 tys. wyświetleń",
+     "date": "3 lata temu",
+     "duree": "5:29",
+     "avatar": "https://yt3.ggpht.com/ZQh2Rpy4kF7U34NyrWA7oLPor4hNW39DAbBDagkKc3EOCRQPfhSg0lzXMtei-rCF_MYCxeDb5Q=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "2-3 godziny nauki"
+    ]
+   },
+   "sk": {
+    "titre": [
+     "NAUČIŤ SA",
+     [
+      {
+       "t": "ŠTRIKOVAŤ",
+       "couleur": "#a9715d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "wYHbw_xjOOY",
+     "titre": "1. Štrikovanie pre začiatočníkov: Ako nahodiť prvý riadok / First row #crochet #knitting #háčkování",
+     "chaine": "Šľachtičná",
+     "vues": "44 tis. zhliadnutí",
+     "date": "pred 4 rokmi",
+     "duree": "11:48",
+     "avatar": "https://yt3.ggpht.com/ZMlBhgoTlOs21bSVQclMrLF7e5z--raJ-ClaVQxEemBSM8WqR-BodU3ovKnED5QvOGEIRlSZ=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "2-3 hodiny na naučenie"
+    ]
+   },
+   "hr": {
+    "titre": [
+     "NAUČITI",
+     [
+      {
+       "t": "PLESTI",
+       "couleur": "#a9715d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "2c_kIN8wEHI",
+     "titre": "Pletenje - 1. Jednostavno nametanje očica",
+     "chaine": "Charm Cabinet",
+     "vues": "177 tis. pregleda",
+     "date": "prije 12 godina",
+     "duree": "1:34",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_mGYtbaAqwBul6q6PMRnsatXfLXgdzwvdWbA9wVUNvVaQ=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "2-3 sata za učenje"
+    ]
+   },
+   "sv": {
+    "titre": [
+     "LÄRA DIG",
+     [
+      {
+       "t": "STICKA",
+       "couleur": "#a9715d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "5v7patSp81o",
+     "titre": "Lär dig sticka",
+     "chaine": "Anna-Karin Unnefeldt",
+     "vues": "596 tn visningar",
+     "date": "för 12 år sedan",
+     "duree": "11:22",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_mCC8EbMfC040aWvOwA_wz4GNbG5P8DC5WN7wyel3w=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "2-3 timmar att lära sig"
+    ]
+   },
+   "lv": {
+    "titre": [
+     "IEMĀCĪTIES",
+     [
+      {
+       "t": "ADĪT",
+       "couleur": "#a9715d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "E-D94A7UY5E",
+     "titre": "1. Adīšanas ābece - valdziņu uzmešana",
+     "chaine": "Rokdarbu skola",
+     "vues": "10 tūkst. skatījumu",
+     "date": "pirms 3 gadiem",
+     "duree": "9:08",
+     "avatar": "https://yt3.ggpht.com/n0d7jdAq0MMHk8EGoH6pDzPNmWFnmYPrdKAkxDLX68qs4F6EvPWFRYapKqT2nwo14IEazsep=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "2-3 stundas, lai iemācītos"
+    ]
+   },
+   "bg": {
+    "titre": [
+     "ДА СЕ НАУЧИШ",
+     [
+      {
+       "t": "ДА ПЛЕТЕШ",
+       "couleur": "#a9715d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "7PVVuLyHFcc",
+     "titre": "Първи стъпки в плетенето на две игли: заплитане",
+     "chaine": "Creativa",
+     "vues": "5,2 хил. показвания",
+     "date": "преди 2 години",
+     "duree": "7:40",
+     "avatar": "https://yt3.ggpht.com/u_vwDWq9gU23teP1HVnk4A0PblT8ONbM_pR8PDET02iSa0AayLUE4MdipAHGZ5Qyom4ohu05sg=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "2-3 часа за учене"
+    ]
+   },
+   "fi": {
+    "titre": [
+     "OPI",
+     [
+      {
+       "t": "NEULOMAAN",
+       "couleur": "#a9715d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "uWi7nLZm514",
+     "titre": "Silmukoiden luominen (oikeakätinen)",
+     "chaine": "Novitaknits",
+     "vues": "511 t. katselukertaa",
+     "date": "13 vuotta sitten",
+     "duree": "3:50",
+     "avatar": "https://yt3.ggpht.com/7qcvJ8pmV-uX8NroeNh_Q7PGwzdNSZcKsHPcS-GntGbdub6TdFQs8HJTIuuGAi42nvoYH7n0DA=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "2-3 tuntia opetteluun"
+    ]
+   },
+   "lt": {
+    "titre": [
+     "IŠMOKTI",
+     [
+      {
+       "t": "MEGZTI",
+       "couleur": "#a9715d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "8OUCBPkKHvY",
+     "titre": "Kojinių mezgimo pamoka // Tiems, kurie mezga pirmą kartą",
+     "chaine": "Milena Koles",
+     "vues": "84 tūkst. peržiūrų",
+     "date": "prieš 4 metus",
+     "duree": "27:13",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_lbTn-GfED0PUzJW3aYKtULh0ymBFNMumfBOulrt7e8KO4=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "2-3 val. mokymosi"
+    ]
+   }
+  },
+  {
+   "type": "etape",
+   "fr": {
+    "titre": [
+     "PRENDRE DE",
+     [
+      {
+       "t": "BELLES PHOTOS",
+       "couleur": "#d0a239"
+      }
+     ]
+    ],
+    "video": {
+     "id": "_WX_9ATKW6M",
+     "titre": "COMMENT PRENDRE DE BELLES PHOTOS AVEC SON TÉLÉPHONE ? (Tuto photo)",
+     "chaine": "Antonin Gateau",
+     "vues": "175 k vues",
+     "date": "il y a 9 ans",
+     "duree": "8:37",
+     "avatar": "https://yt3.ggpht.com/QgpSN8RL6gZ-urTP0pwey3zADurkkco-AJEzsKwI8zT8P3O8J7tSG9gyjye91Uw0NtbdiNxN3g=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min pour apprendre"
+    ]
+   },
+   "en": {
+    "titre": [
+     "TAKE GREAT",
+     [
+      {
+       "t": "PHOTOS",
+       "couleur": "#d0a239"
+      }
+     ]
+    ],
+    "video": {
+     "id": "dQymfKW34XY",
+     "titre": "MOBILE PHOTOGRAPHY TIPS and TRICKS - Simple WAYS to CAPTURE BETTER PHOTOS",
+     "chaine": "Drew Tooley",
+     "vues": "593K views",
+     "date": "6 years ago",
+     "duree": "6:39",
+     "avatar": "https://yt3.ggpht.com/-RTWFhnBe_UAgGrcS79LydtPFUqGwqguEIcTrKeTViX6wbGh_ULm5y8MWtWlviQx0Va5eGsu=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min to learn"
+    ]
+   },
+   "de": {
+    "titre": [
+     "BESSERE",
+     [
+      {
+       "t": "FOTOS MACHEN",
+       "couleur": "#d0a239"
+      }
+     ]
+    ],
+    "video": {
+     "id": "HyqoodZP1sg",
+     "titre": "Bessere Fotos machen mit dem Handy!",
+     "chaine": "Henry Hasselbach",
+     "vues": "55.019 Aufrufe",
+     "date": "vor 6 Jahren",
+     "duree": "6:16",
+     "avatar": "https://yt3.ggpht.com/0tFmDB-iCzTYirbgerZ9dDyaYr9ZdH0DDFhojSfF4ojDn_HpikfQ6VnhFshp-cWB3QzFqBncZA=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 Min. zum Lernen"
+    ]
+   },
+   "it": {
+    "titre": [
+     "SCATTARE",
+     [
+      {
+       "t": "BELLE FOTO",
+       "couleur": "#d0a239"
+      }
+     ]
+    ],
+    "video": {
+     "id": "BSHraC3EXn4",
+     "titre": "5 TRUCCHI per SCATTARE CON SMARTPHONE OTTIME FOTO",
+     "chaine": "andreagaleazzi",
+     "vues": "95K visualizzazioni",
+     "date": "3 anni fa",
+     "duree": "12:37",
+     "avatar": "https://yt3.ggpht.com/P7Iph_1SYE0WG_AqYU_L52poR4o5YSW68dDXoJOsFzR1MGP9Dnu-VuAXHqzrpg9bmL4Zyj3C6A=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min per imparare"
+    ]
+   },
+   "pt-BR": {
+    "titre": [
+     "TIRAR",
+     [
+      {
+       "t": "FOTOS LINDAS",
+       "couleur": "#d0a239"
+      }
+     ]
+    ],
+    "video": {
+     "id": "ZDc17pyLeu0",
+     "titre": "5 DICAS OBRIGATÓRIAS PARA FAZER BOAS FOTOS USANDO A CÂMERA DO SEU CELULAR (para qualquer celular)",
+     "chaine": "Fabiano Martins Fotos com Celular",
+     "vues": "195 mil visualizações",
+     "date": "há 2 anos",
+     "duree": "5:11",
+     "avatar": "https://yt3.ggpht.com/qd9nHZax_opaMCSeTPwdPklyMpvXxblJvCnDjxz2b_WM4Wd9n4WpulGRFvb21R8DOKVePCrvvM0=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min para aprender"
+    ]
+   },
+   "tr": {
+    "titre": [
+     "GÜZEL",
+     [
+      {
+       "t": "FOTOĞRAF ÇEKMEK",
+       "couleur": "#d0a239"
+      }
+     ]
+    ],
+    "video": {
+     "id": "80z3xsliA_g",
+     "titre": "Mobil Fotoğrafçılık 5 Tavsiye / Cep Telefonu ile Fotoğraf Çekimi",
+     "chaine": "Mehmet Üzüm",
+     "vues": "1 Mn görüntüleme",
+     "date": "8 yıl önce",
+     "duree": "10:56",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_kGlFEdSpssOLkWPK-TnAz_ZK3bALrW0vuRWhwU3sQB1kQ=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 dakikada öğrenilir"
+    ]
+   },
+   "ro": {
+    "titre": [
+     "SĂ FACI",
+     [
+      {
+       "t": "POZE FRUMOASE",
+       "couleur": "#d0a239"
+      }
+     ]
+    ],
+    "video": {
+     "id": "eVg09HTxNa0",
+     "titre": "20 TRUCURI și SETĂRI cât și sfaturi în a face poze cu telefonul Samsung",
+     "chaine": "Mihai Jeliu",
+     "vues": "68 K vizionări",
+     "date": "acum 3 ani",
+     "duree": "15:16",
+     "avatar": "https://yt3.ggpht.com/2LJrsisVqezv3_RGptWi0PPvde3cpTg0jdp0CwEdw_WzGW9BJzFIyhDSWuaPLXcroQCV4Fg01g=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min de învățat"
+    ]
+   },
+   "cs": {
+    "titre": [
+     "FOTIT",
+     [
+      {
+       "t": "MOBILEM",
+       "couleur": "#d0a239"
+      }
+     ]
+    ],
+    "video": {
+     "id": "qhPHKIAbq5k",
+     "titre": "12 kouzel pro focení mobilem. A proč je škoda jen cvakat",
+     "chaine": "Jan Rybář",
+     "vues": "229 tis. zhlédnutí",
+     "date": "před 3 lety",
+     "duree": "20:29",
+     "avatar": "https://yt3.ggpht.com/eIp90jzJs7I8MW9h_UxsFsoxb-6RvId9EGCF7tFcUAV_ZPmFrBPdxAaOPhqwkAPQTGvE1ODGkw=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min na naučení"
+    ]
+   },
+   "hu": {
+    "titre": [
+     "JÓ FOTÓKAT",
+     [
+      {
+       "t": "KÉSZÍTENI",
+       "couleur": "#d0a239"
+      }
+     ]
+    ],
+    "video": {
+     "id": "91kEyB1LeWo",
+     "titre": "Hogyan fotózz telefonnal - AI TIPPEK",
+     "chaine": "Nánásiék",
+     "vues": "9,1 E megtekintés",
+     "date": "11 hónappal ezelőtt",
+     "duree": "8:06",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_lfq5yoUfAPeh96AGgNhMy6yGlaVQJJdWcGp8KTrSVQfrg=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 perc a tanuláshoz"
+    ]
+   },
+   "el": {
+    "titre": [
+     "ΒΓΑΛΕ ΩΡΑΙΕΣ",
+     [
+      {
+       "t": "ΦΩΤΟΓΡΑΦΙΕΣ",
+       "couleur": "#d0a239"
+      }
+     ]
+    ],
+    "video": {
+     "id": "T1eHRC7_gxc",
+     "titre": "10 TIPS για καλύτερες ΦΩΤΟΓΡΑΦΙΕΣ με το ΚΙΝΗΤΟ!",
+     "chaine": "oponomarov",
+     "vues": "124 χιλ. προβολές",
+     "date": "πριν από 8 έτη",
+     "duree": "7:21",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_mAOg-NhTSATJ7b-aJgv01leFM74FEtAJ66av3_iAhJcNE=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 λεπτά για να μάθεις"
+    ]
+   },
+   "sr": {
+    "titre": [
+     "FOTOGRAFISATI",
+     [
+      {
+       "t": "TELEFONOM",
+       "couleur": "#d0a239"
+      }
+     ]
+    ],
+    "video": {
+     "id": "6SdNGaJ0hJQ",
+     "titre": "Kako Praviti VRHUNSKE Slike i Video Mobilnim Telefonom | 10 Saveta",
+     "chaine": "SupremeNexus",
+     "vues": "3,8 hilj. pregleda",
+     "date": "pre 3 godine",
+     "duree": "10:32",
+     "avatar": "https://yt3.ggpht.com/dmN_KYwrAdoaavW-Rp93UD6Yj1rmkXhrIvGxgQwguhsVG_g3YtSQQ5JIEZya3WeC3Sp_gByuvA=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min za učenje"
+    ]
+   },
+   "es": {
+    "titre": [
+     "HACER FOTOS",
+     [
+      {
+       "t": "CON EL MÓVIL",
+       "couleur": "#d0a239"
+      }
+     ]
+    ],
+    "video": {
+     "id": "54SmHW7M7hM",
+     "titre": "Cómo hacer FOTOS PROFESIONALES con tu MÓVIL (Guía Definitiva 2022) 📱",
+     "chaine": "De Viaje con la Cámara",
+     "vues": "466 K visualizaciones",
+     "date": "hace 5 años",
+     "duree": "11:28",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_lfHtteOCeQR6OofzjvTviT7JR-qb_gBrjyoqiuXZ1wWiQ=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min para aprender"
+    ]
+   },
+   "es-419": {
+    "titre": [
+     "TOMAR FOTOS",
+     [
+      {
+       "t": "CON EL CELULAR",
+       "couleur": "#d0a239"
+      }
+     ]
+    ],
+    "video": {
+     "id": "lBWFwNPHLwo",
+     "titre": "8 consejos para tomar fotos más aesthetic con tu celular 📱✨",
+     "chaine": "Jimena con jota",
+     "vues": "39 k vistas",
+     "date": "hace 1 año",
+     "duree": "17:18",
+     "avatar": "https://yt3.ggpht.com/q5-vnIYKZb-TrUhmXaRUtZNP27t-tjOSqefQbpPk7jnjiwtb_X53oxo6EHtDxvOBcEPXhxy_=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min para aprender"
+    ]
+   },
+   "pl": {
+    "titre": [
+     "ROBIĆ ZDJĘCIA",
+     [
+      {
+       "t": "TELEFONEM",
+       "couleur": "#d0a239"
+      }
+     ]
+    ],
+    "video": {
+     "id": "cri273uKbDI",
+     "titre": "JAK ROBIĆ LEPSZE ZDJĘCIA TELEFONEM? 7 Porad dla fotografów mobilnych",
+     "chaine": "Patrik Heliosz - Fotografia",
+     "vues": "265 tys. wyświetleń",
+     "date": "2 miesiące temu",
+     "duree": "18:52",
+     "avatar": "https://yt3.ggpht.com/Oir-BTo_qbIKANu1vdpx7bmN3KGeBNLfRs-Eygl3VGJb9V6V49kjmLaMbaja8KaZvYdXZxCuRNk=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min nauki"
+    ]
+   },
+   "sk": {
+    "titre": [
+     "FOTIŤ",
+     [
+      {
+       "t": "MOBILOM",
+       "couleur": "#d0a239"
+      }
+     ]
+    ],
+    "video": {
+     "id": "IPGrf9GAa7o",
+     "titre": "Fotografujeme mobilom 3 - Kompozičné princípy",
+     "chaine": "Lančarič Štúdio",
+     "vues": "764 zhliadnutí",
+     "date": "pred 6 rokmi",
+     "duree": "16:55",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_nrC62OP-L8-K-klCYsgpk_3pI2HfnT7GPQ3IPNcDYatw=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min na naučenie"
+    ]
+   },
+   "hr": {
+    "titre": [
+     "FOTOGRAFIRATI",
+     [
+      {
+       "t": "MOBITELOM",
+       "couleur": "#d0a239"
+      }
+     ]
+    ],
+    "video": {
+     "id": "5eltDe29YM8",
+     "titre": "KAKO PROFESIONALNO FOTOGRAFIRATI PAMETNIM TELEFONOM",
+     "chaine": "DOMSON",
+     "vues": "36 tis. pregleda",
+     "date": "prije 6 godina",
+     "duree": "3:20",
+     "avatar": "https://yt3.ggpht.com/-5efLlFlNXufX4RCGwp7AkntoVDYsSdHi7zpp3l6Xv1gvwBFMnMEtcbEnWIhFYf_xVz2TXfAZg=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min za učenje"
+    ]
+   },
+   "sv": {
+    "titre": [
+     "TA BÄTTRE",
+     [
+      {
+       "t": "BILDER",
+       "couleur": "#d0a239"
+      }
+     ]
+    ],
+    "video": {
+     "id": "XIsj-936UeA",
+     "titre": "3 TIPS för betydligt BÄTTRE BILDER med din SMARTPHONE",
+     "chaine": "David Kringlund",
+     "vues": "24 tn visningar",
+     "date": "för 7 år sedan",
+     "duree": "14:19",
+     "avatar": "https://yt3.ggpht.com/9MSu8lxx2OQXI1v28qorWos5Gx9Gr3qFskBcHBnMlXkiZ_GGoiBsqlKApbNzPoj6CrQ4fOmqmtg=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min att lära sig"
+    ]
+   },
+   "lv": {
+    "titre": [
+     "FOTOGRAFĒT",
+     [
+      {
+       "t": "AR TELEFONU",
+       "couleur": "#d0a239"
+      }
+     ]
+    ],
+    "video": {
+     "id": "yPU3bWGYWWI",
+     "titre": "Biežāk pieļautās kļūdas fotogrāfējot ar telefonu",
+     "chaine": "Ainars Mazjanis",
+     "vues": "903 skatījumi",
+     "date": "pirms 5 gadiem",
+     "duree": "5:00",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_kc104OYKw7o1agFvcFVleSWJa8BaHmdneqRHxSYiiF6rg=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min, lai iemācītos"
+    ]
+   },
+   "bg": {
+    "titre": [
+     "ДА СНИМАШ",
+     [
+      {
+       "t": "С ТЕЛЕФОНА",
+       "couleur": "#d0a239"
+      }
+     ]
+    ],
+    "video": {
+     "id": "xPvDhi5kuo0",
+     "titre": "Как да вземете максимума от камерата на своя телефон???",
+     "chaine": "Photography & Chill",
+     "vues": "9,4 хил. показвания",
+     "date": "преди 2 години",
+     "duree": "7:57",
+     "avatar": "https://yt3.ggpht.com/mkXeyogCTULFVycXXDUxm2abU77347zk7jlB70eUV5-JqkVKxWwSDYF0r4M-MOryaLChq21IOuM=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 мин за учене"
+    ]
+   },
+   "fi": {
+    "titre": [
+     "OTA PAREMPIA",
+     [
+      {
+       "t": "KUVIA",
+       "couleur": "#d0a239"
+      }
+     ]
+    ],
+    "video": {
+     "id": "_sNb8645OCw",
+     "titre": "PAREMPIA KUVIA - Miten pääsen alkuun",
+     "chaine": "LesMikes",
+     "vues": "359 katselukertaa",
+     "date": "7 vuotta sitten",
+     "duree": "5:17",
+     "avatar": "https://yt3.ggpht.com/nM-c46NSVscOwZsK1plA_FLrQBFPjjyUqV5K1YrA1b03R0lPWA2j9sSq-ZWGPuviChamPf9E=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min opetteluun"
+    ]
+   },
+   "lt": {
+    "titre": [
+     "FOTOGRAFUOTI",
+     [
+      {
+       "t": "TELEFONU",
+       "couleur": "#d0a239"
+      }
+     ]
+    ],
+    "video": {
+     "id": "PXWsSZydK2E",
+     "titre": "5 Patarimai fotografuojantiems telefonu 2018 | kaip fotografuoti išmaniuoju telefonu",
+     "chaine": "Arvizas Reviews - Games, Movies and Gadgets",
+     "vues": "578 peržiūros",
+     "date": "prieš 8 metus",
+     "duree": "3:28",
+     "avatar": "https://yt3.ggpht.com/wlq2EpKPmqd_S0GKtwbnxmpbO-6eypGyaE4Qx4MagK2sTYo5TiJF8jO8YgmVtoHHrsFqjmWq=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min mokymosi"
+    ]
+   }
+  },
+  {
+   "type": "etape",
+   "fr": {
+    "titre": [
+     "MONTER",
+     [
+      {
+       "t": "UNE VIDÉO",
+       "couleur": "#7b4fa0"
+      }
+     ]
+    ],
+    "video": {
+     "id": "MwEMHRQoSV4",
+     "titre": "Apprendre le MONTAGE vidéo sur CAPCUT en 15 min ! Tutoriel Débutant Gratuit",
+     "chaine": "Nicorama",
+     "vues": "389 k vues",
+     "date": "il y a 10 mois",
+     "duree": "14:51",
+     "avatar": "https://yt3.ggpht.com/EEDIdiwtfx6mt4zvrfuvTSyBs4MtcFHlW8s8Z--fqec4L3imkOeJOul6u4czTCkkWVxiTgVE2g=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "2 heures pour apprendre"
+    ]
+   },
+   "en": {
+    "titre": [
+     "EDIT",
+     [
+      {
+       "t": "A VIDEO",
+       "couleur": "#7b4fa0"
+      }
+     ]
+    ],
+    "video": {
+     "id": "y7Ci_H9bYEk",
+     "titre": "Beginners Guide to Video Editing (Start to Finish)",
+     "chaine": "Think Media",
+     "vues": "4M views",
+     "date": "4 years ago",
+     "duree": "10:43",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_lIxXpTkkck2o_PPlTttDIoyXZJTAxNbJN28Q4vv9cqb20=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "2 hours to learn"
+    ]
+   },
+   "de": {
+    "titre": [
+     "VIDEOS",
+     [
+      {
+       "t": "SCHNEIDEN",
+       "couleur": "#7b4fa0"
+      }
+     ]
+    ],
+    "video": {
+     "id": "7ORHzCWgqXA",
+     "titre": "CapCut Tutorial deutsch: Videos schneiden kostenlos, Anleitung für Anfänger",
+     "chaine": "UrlaubsVideosMachen",
+     "vues": "166.632 Aufrufe",
+     "date": "vor 1 Jahr",
+     "duree": "13:06",
+     "avatar": "https://yt3.ggpht.com/op3oQN7sT3SgCycvpRYeEoUXDaz-CVHh4Sn75PO6m1L8B9KV82BS1vowOiwjxcFA5MJI01AO3w=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "2 Stunden zum Lernen"
+    ]
+   },
+   "it": {
+    "titre": [
+     "MONTARE",
+     [
+      {
+       "t": "UN VIDEO",
+       "couleur": "#7b4fa0"
+      }
+     ]
+    ],
+    "video": {
+     "id": "ztdJzZslw2c",
+     "titre": "CAPCUT IN 10 MINUTI: vi presento il MIGLIOR VIDEO EDITOR",
+     "chaine": "Andrea Ciraolo",
+     "vues": "261K visualizzazioni",
+     "date": "2 anni fa",
+     "duree": "15:22",
+     "avatar": "https://yt3.ggpht.com/8yHUYvzbQWhabU_oR0c2YXCiQJjXXz0GdkJPG9X73lh11W5lPqrRVAetO9K9WrFIzNmkckDCGQ=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "2 ore per imparare"
+    ]
+   },
+   "pt-BR": {
+    "titre": [
+     "EDITAR",
+     [
+      {
+       "t": "UM VÍDEO",
+       "couleur": "#7b4fa0"
+      }
+     ]
+    ],
+    "video": {
+     "id": "REtL9SJ0AA4",
+     "titre": "EDITAR VÍDEOS é bem fácil, na real",
+     "chaine": "Bem fácil, na real",
+     "vues": "854 mil visualizações",
+     "date": "há 1 ano",
+     "duree": "13:31",
+     "avatar": "https://yt3.ggpht.com/9Di17we_tt8FDIN4JxbvI27PsqOxmZUMWCfbtdfnxscxZsW8_PG1LooXGPJyTTpNMXaP_zS1Vg=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "2 horas para aprender"
+    ]
+   },
+   "tr": {
+    "titre": [
+     "VİDEO",
+     [
+      {
+       "t": "DÜZENLEMEK",
+       "couleur": "#7b4fa0"
+      }
+     ]
+    ],
+    "video": {
+     "id": "9fz-tByGQig",
+     "titre": "YOUTUBE VİDEOSU EDİTLEME✨|EN İYİ ÜCRETSİZ EDİT PROGRAMI|CAPCUT ile video düzenlemesi nasıl yapılır?",
+     "chaine": "Selin Dursun",
+     "vues": "34 B görüntüleme",
+     "date": "3 yıl önce",
+     "duree": "10:34",
+     "avatar": "https://yt3.ggpht.com/lrhdLSkG4nJSbYtIHU2shYLK_iXy9i-_WhRJxgqhOysLOICQ_62itjyibynlxMwH9SwiP4gNXw=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "2 saatte öğrenilir"
+    ]
+   },
+   "ro": {
+    "titre": [
+     "SĂ EDITEZI",
+     [
+      {
+       "t": "UN VIDEO",
+       "couleur": "#7b4fa0"
+      }
+     ]
+    ],
+    "video": {
+     "id": "fc--hQA6J-c",
+     "titre": "CUM SE EDITEAZA UN VIDEO *pentru incepatori* (2024)",
+     "chaine": "Tutoriale Gratuite",
+     "vues": "16 K vizionări",
+     "date": "acum 2 ani",
+     "duree": "6:16",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_k7J_U_x5Wb7UjMJrpgPVWRIZMRa8R02yYmgdUvgiOSD8Q=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "2 ore de învățat"
+    ]
+   },
+   "cs": {
+    "titre": [
+     "STŘÍHAT",
+     [
+      {
+       "t": "VIDEA",
+       "couleur": "#7b4fa0"
+      }
+     ]
+    ],
+    "video": {
+     "id": "r6teta6ctwk",
+     "titre": "Jak STŘÍHAT VIDEA v CapCutu | Střih videa | Návod | CapCut / Telefon",
+     "chaine": "Jak se co dělá?",
+     "vues": "25 tis. zhlédnutí",
+     "date": "před 3 lety",
+     "duree": "1:28",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_n2KAWUsGY5iQY77ELCFtd1lscjyQ0jtWe1x7ViGcaboCE=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "2 hodiny na naučení"
+    ]
+   },
+   "hu": {
+    "titre": [
+     [
+      {
+       "t": "VIDEÓT",
+       "couleur": "#7b4fa0"
+      }
+     ],
+     "VÁGNI"
+    ],
+    "video": {
+     "id": "-aKs4v3aLdY",
+     "titre": "Így készíts AZONNAL jobb Videót/Vlogot | VIDEÓ VÁGÁS",
+     "chaine": "Marci Bognár",
+     "vues": "7,3 E megtekintés",
+     "date": "3 évvel ezelőtt",
+     "duree": "5:59",
+     "avatar": "https://yt3.ggpht.com/ulVkzzXZuEDWC-FmNiEcDAkzcp7WteeQTt5UhcF_JaSU657YOQU3b_6urYNlg-L_3ou_m07L=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "2 óra a tanuláshoz"
+    ]
+   },
+   "el": {
+    "titre": [
+     "ΚΑΝΕ ΜΟΝΤΑΖ",
+     [
+      {
+       "t": "ΣΕ ΒΙΝΤΕΟ",
+       "couleur": "#7b4fa0"
+      }
+     ]
+    ],
+    "video": {
+     "id": "G2MeN8UFlR0",
+     "titre": "Πως να κάνω επεξεργασία βίντεο - προγραμματα να κάνω μονταζ - Make Video Greece",
+     "chaine": "Make Video Greece - Christina Doukouziani",
+     "vues": "157 χιλ. προβολές",
+     "date": "πριν από 9 έτη",
+     "duree": "6:31",
+     "avatar": "https://yt3.ggpht.com/eRdi6Nm8JJMR8ucDnV15wxwLKueLBfuwJZ5PKiCdgLZKCS_W752_44t0BXQSGO34xbCOUGGvVg=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "2 ώρες για να μάθεις"
+    ]
+   },
+   "sr": {
+    "titre": [
+     "MONTIRATI",
+     [
+      {
+       "t": "VIDEO",
+       "couleur": "#7b4fa0"
+      }
+     ]
+    ],
+    "video": {
+     "id": "73qWcl7y3V4",
+     "titre": "Kompletan Kurs Editovanja za Početnike (53 Minuta Znanja)",
+     "chaine": "talas akademija",
+     "vues": "74 hilj. pregleda",
+     "date": "pre 1 godine",
+     "duree": "53:48",
+     "avatar": "https://yt3.ggpht.com/uQV9_2JWfIWpbs_V2-qUmc9bP5Dqn4a5HRjzyGl0BD7ObFS4qfj7Cjuboipg0XFal4hQWZBraw=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "2 sata za učenje"
+    ]
+   },
+   "es": {
+    "titre": [
+     "EDITAR",
+     [
+      {
+       "t": "UN VÍDEO",
+       "couleur": "#7b4fa0"
+      }
+     ]
+    ],
+    "video": {
+     "id": "dRmzSzcQ2m0",
+     "titre": "Cómo EMPEZAR en EDICIÓN de VÍDEO DESDE 0 (Paso a Paso)",
+     "chaine": "Mirko Vigna",
+     "vues": "686 K visualizaciones",
+     "date": "hace 1 año",
+     "duree": "10:15",
+     "avatar": "https://yt3.ggpht.com/w7jRgpydEefdvRaWq2Z5oK4K6IsaoQLQNiyZWnC1bBq_LLIR4ErMB1OtrLRJXS41yZLRmB1u6JM=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "2 horas para aprender"
+    ]
+   },
+   "es-419": {
+    "titre": [
+     "EDITAR",
+     [
+      {
+       "t": "UN VIDEO",
+       "couleur": "#7b4fa0"
+      }
+     ]
+    ],
+    "video": {
+     "id": "IkNGEPySmY4",
+     "titre": "GUÍA para APRENDER A EDITAR VIDEOS | CAPCUT 2023 📹",
+     "chaine": "Milo Content",
+     "vues": "2.6 M de vistas",
+     "date": "hace 3 años",
+     "duree": "18:35",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_nZBeQHdB06faAoeDtMk_sg-jhNeysWcjzlhTwTTYhlTw=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "2 horas para aprender"
+    ]
+   },
+   "pl": {
+    "titre": [
+     "MONTOWAĆ",
+     [
+      {
+       "t": "FILMY",
+       "couleur": "#7b4fa0"
+      }
+     ]
+    ],
+    "video": {
+     "id": "rvR66NqRJ7o",
+     "titre": "CapCut Poradnik dla Początkujących- CapCut Tutorial po Polsku na Komputer PC & Mac",
+     "chaine": "Bartek Dziedzic TV",
+     "vues": "208 tys. wyświetleń",
+     "date": "2 lata temu",
+     "duree": "35:02",
+     "avatar": "https://yt3.ggpht.com/t6IPEnKoD3UgCcCTxIposBvlUooj7qP7ctusA81LZi3Cfo7vC90DhLDBcStyuTGZLmPZEpzP5Q=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "2 godziny nauki"
+    ]
+   },
+   "sk": {
+    "titre": [
+     "STRIHAŤ",
+     [
+      {
+       "t": "VIDEÁ",
+       "couleur": "#7b4fa0"
+      }
+     ]
+    ],
+    "video": {
+     "id": "DFN7-1x1Tvk",
+     "titre": "Ako strihať videá // Návod pre začiatočníkov",
+     "chaine": "Maťo Ondruš",
+     "vues": "12 tis. zhliadnutí",
+     "date": "pred 6 rokmi",
+     "duree": "9:28",
+     "avatar": "https://yt3.ggpht.com/bNOtWBmwU1XPYXtOFITWxqSdtFTOwgcY-G48VPZQ6Inu5SCu0nqXsVgLhRnjKl-O-c7KCdbOBw=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "2 hodiny na naučenie"
+    ]
+   },
+   "hr": {
+    "titre": [
+     "MONTIRATI",
+     [
+      {
+       "t": "VIDEO",
+       "couleur": "#7b4fa0"
+      }
+     ]
+    ],
+    "video": {
+     "id": "PLm7gIDm7gg",
+     "titre": "Kako EDITOVATI Video - Nauči Za 10 MINUTA",
+     "chaine": "Noa Novosel",
+     "vues": "61 tis. pregleda",
+     "date": "prije 3 godine",
+     "duree": "7:35",
+     "avatar": "https://yt3.ggpht.com/9_-coEY90xYTuFxFlxRts6YBiWxzn0BOt5OkO_51AqCDMYyIThkUojKaGAbS9sJgebYzTiAs7g=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "2 sata za učenje"
+    ]
+   },
+   "sv": {
+    "titre": [
+     "REDIGERA",
+     [
+      {
+       "t": "EN VIDEO",
+       "couleur": "#7b4fa0"
+      }
+     ]
+    ],
+    "video": {
+     "id": "1BlLSr2Vu2w",
+     "titre": "Videoredigering i Canva – steg för steg (för nybörjare)",
+     "chaine": "BILD MEDIA SABINA",
+     "vues": "659 visningar",
+     "date": "för 7 månader sedan",
+     "duree": "9:36",
+     "avatar": "https://yt3.ggpht.com/e17TlC0nGO5cexSZd9OapwDRkBavKXhgsAnFVhCDyd-6ednqDzmZguBAnCX-G15cfLmOYnME=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "2 timmar att lära sig"
+    ]
+   },
+   "lv": {
+    "titre": [
+     "MONTĒT",
+     [
+      {
+       "t": "VIDEO",
+       "couleur": "#7b4fa0"
+      }
+     ]
+    ],
+    "video": {
+     "id": "1LsERDGlLXo",
+     "titre": "Īsa pamācība kā izmantojot capcut  aplikāciju izveidot interesantu video. #videomontage #tutorial",
+     "chaine": "VijaSkribane_Essens",
+     "vues": "419 skatījumu",
+     "date": "pirms 3 gadiem",
+     "duree": "2:52",
+     "avatar": "https://yt3.ggpht.com/VxEO3j22W0kfMuiBe8IqCnvjvxzTxiSYolEDXNDp8F3BAlIHKwt8vtl1p7xT-psa68enFTzz=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "2 stundas, lai iemācītos"
+    ]
+   },
+   "bg": {
+    "titre": [
+     "ДА МОНТИРАШ",
+     [
+      {
+       "t": "ВИДЕО",
+       "couleur": "#7b4fa0"
+      }
+     ]
+    ],
+    "video": {
+     "id": "NlwYqZwvg8g",
+     "titre": "Как да монтираме видео на компютъра си | Натисни F1",
+     "chaine": "Натисни F1",
+     "vues": "5,9 хил. показвания",
+     "date": "преди 8 години",
+     "duree": "14:12",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_kfEPGbuSrzWZO-thhGk08drhBAOFge6aKnpzKtPi5owg=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "2 часа за учене"
+    ]
+   },
+   "fi": {
+    "titre": [
+     "EDITOI",
+     [
+      {
+       "t": "VIDEO",
+       "couleur": "#7b4fa0"
+      }
+     ]
+    ],
+    "video": {
+     "id": "VNJqd0aCHbM",
+     "titre": "Videoeditointi ilmaisella Clipchampilla",
+     "chaine": "Esa Riutta - WebOpettaja",
+     "vues": "18 t. katselukertaa",
+     "date": "4 vuotta sitten",
+     "duree": "14:47",
+     "avatar": "https://yt3.ggpht.com/Rm9W0Hv2mO2c0JCMLLWwfC7-7AzONIjCEwzB3o_O2KtGusHvBPNlK4dFcXDvA0jRwBlcwOyn8w=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "2 tuntia opetteluun"
+    ]
+   },
+   "lt": {
+    "titre": [
+     "MONTUOTI",
+     [
+      {
+       "t": "VAIZDO ĮRAŠĄ",
+       "couleur": "#7b4fa0"
+      }
+     ]
+    ],
+    "video": {
+     "id": "dnQUcIIdmrY",
+     "titre": "CapCut pradedantiesiems 2025 | Viskas, ką turi žinoti!",
+     "chaine": "Stat | Video Montavimas",
+     "vues": "768 peržiūros",
+     "date": "prieš 1 metus",
+     "duree": "13:28",
+     "avatar": "https://yt3.ggpht.com/kn0msH99JtnyMWQ6jG3ASGsXh9mcsAHC0kt4kSqASOGcbR_ZDmIJyctgf56yrrj5wd9mr1q68Q=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "2 val. mokymosi"
+    ]
+   }
+  }
+ ]
+}

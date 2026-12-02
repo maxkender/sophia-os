@@ -1,0 +1,428 @@
+{
+  "id": "md-037",
+  "source": {
+    "url": "https://www.tiktok.com/@mariadianatudor/photo/7702212317781560598",
+    "vues": 36900,
+    "publie_le": "2026-10-29",
+    "accroche": "Paintings That Devour My Soul"
+  },
+  "type_bleo": "full_test",
+  "titre": {
+    "en": "Paintings That Feel Like The Last Day Of Summer",
+    "fr": "Des tableaux comme le dernier jour de l'été",
+    "es-419": "Pinturas como el último día del verano",
+    "it": "Quadri che sembrano l'ultimo giorno d'estate",
+    "el": "Πίνακες σαν τέλος καλοκαιριού",
+    "hu": "Festmények, mint a nyár utolsó napja",
+    "sr": "Slike kao poslednji dan leta",
+    "hr": "Slike kao posljednji dan ljeta",
+    "lv": "Gleznas kā vasaras pēdējā diena",
+    "ro": "Tablouri ca ultima zi de vară",
+    "pt-BR": "Pinturas como o último dia do verão",
+    "cs": "Obrazy jako poslední letní den",
+    "de": "Gemälde wie der letzte Sommertag",
+    "tr": "Yazın son günü gibi tablolar"
+  },
+  "legendes": {
+    "en": "#arthistory #painting #renoir #boudin #museum",
+    "fr": "#histoiredelart #peinture #renoir #boudin #musée",
+    "es-419": "#historiadelarte #pintura #renoir #boudin #museo",
+    "it": "#storiadellarte #pittura #renoir #boudin #museo",
+    "el": "#ιστορίατέχνης #ζωγραφική #renoir #boudin #μουσείο",
+    "hu": "#művészettörténet #festészet #renoir #boudin #múzeum",
+    "sr": "#istorijaumetnosti #slikarstvo #renoir #boudin #muzej",
+    "hr": "#povijestumjetnosti #slikarstvo #renoir #boudin #muzej",
+    "lv": "#mākslasvēsture #glezniecība #renoir #boudin #muzejs",
+    "ro": "#istoriaartei #pictură #renoir #boudin #muzeu",
+    "pt-BR": "#históriadaarte #pintura #renoir #boudin #museu",
+    "cs": "#dějinyumění #malířství #renoir #boudin #muzeum",
+    "de": "#kunstgeschichte #malerei #renoir #boudin #museum",
+    "tr": "#sanattarihi #resim #renoir #boudin #müze"
+  },
+  "musique": {
+    "titre": "la petite fille de la mer",
+    "url": "https://www.tiktok.com/music/la-petite-fille-de-la-mer-7315897876817824558"
+  },
+  "oeuvres": {
+    "images/oeuvres/renoir-naples.jpg": {
+      "musee": "The Met",
+      "id": "437427",
+      "titre": "The Bay of Naples",
+      "artiste": "Auguste Renoir",
+      "date": "1881",
+      "url": "https://www.metmuseum.org/art/collection/search/437427"
+    },
+    "images/oeuvres/boudin-couchant.jpg": {
+      "musee": "The Met",
+      "id": "438551",
+      "titre": "On the Beach, Sunset",
+      "artiste": "Eugène Boudin",
+      "date": "1865",
+      "url": "https://www.metmuseum.org/art/collection/search/438551"
+    },
+    "images/oeuvres/sisley-bougival.jpg": {
+      "musee": "The Met",
+      "id": "901617",
+      "titre": "The Seine at Bougival",
+      "artiste": "Alfred Sisley",
+      "date": "1876",
+      "url": "https://www.metmuseum.org/art/collection/search/901617"
+    },
+    "images/oeuvres/cuyp-vaches.jpg": {
+      "musee": "The Met",
+      "id": "436064",
+      "titre": "Young Herdsmen with Cows",
+      "artiste": "Aelbert Cuyp",
+      "date": "ca. 1655–60",
+      "url": "https://www.metmuseum.org/art/collection/search/436064"
+    }
+  },
+  "pinterest": {
+    "images/pinterest/pin3-28.jpg": "https://www.pinterest.com/pin/553379872955419591/"
+  },
+  "notes": "Full test (pods/ROUTINE.md §5.4) : accroche neuve de la famille « Paintings That… » de @mariadianatudor (« Paintings That Devour My Soul », 36,9 k vues, 29/10), même gabarit, même musique. Œuvres du domaine public au Met (Open Access, CC0), aucune déjà postée ce mois-ci. Faits vérifiés : Renoir, La Baie de Naples (1881) : voyage en Italie 1881-82, découverte de Raphaël. Boudin, Sur la plage, coucher de soleil (1865) : côte normande. Sisley, La Seine à Bougival (1876). Cuyp, Jeunes bouviers et leurs vaches (vers 1655-60) : la vogue de Cuyp chez les collectionneurs anglais à la fin du XVIIIe siècle. Slide Artura : version `cta A`, son logo sous le paragraphe, jamais une capture. Couverture : une vraie photo de musée prise sur Pinterest (épingle dans `pinterest`), jamais d'image IA.",
+  "slides": [
+    {
+      "type": "couverture",
+      "image": "images/pinterest/pin3-28.jpg",
+      "en": {
+        "titre": "Paintings That Feel Like The Last Day Of Summer"
+      },
+      "fr": {
+        "titre": "Des tableaux comme le dernier jour de l'été"
+      },
+      "es-419": {
+        "titre": "Pinturas como el último día del verano"
+      },
+      "it": {
+        "titre": "Quadri che sembrano l'ultimo giorno d'estate"
+      },
+      "el": {
+        "titre": "Πίνακες σαν τέλος καλοκαιριού"
+      },
+      "hu": {
+        "titre": "Festmények, mint a nyár utolsó napja"
+      },
+      "sr": {
+        "titre": "Slike kao poslednji dan leta"
+      },
+      "hr": {
+        "titre": "Slike kao posljednji dan ljeta"
+      },
+      "lv": {
+        "titre": "Gleznas kā vasaras pēdējā diena"
+      },
+      "ro": {
+        "titre": "Tablouri ca ultima zi de vară"
+      },
+      "pt-BR": {
+        "titre": "Pinturas como o último dia do verão"
+      },
+      "cs": {
+        "titre": "Obrazy jako poslední letní den"
+      },
+      "de": {
+        "titre": "Gemälde wie der letzte Sommertag"
+      },
+      "tr": {
+        "titre": "Yazın son günü gibi tablolar"
+      }
+    },
+    {
+      "type": "oeuvre",
+      "image": "images/oeuvres/renoir-naples.jpg",
+      "en": {
+        "titre": "The Bay of Naples",
+        "texte": "was painted in 1881, when Renoir travelled to Italy to see Raphael's frescoes with his own eyes. Vesuvius floats in the haze above a city full of light.",
+        "artiste": "Auguste Renoir"
+      },
+      "fr": {
+        "titre": "La Baie de Naples",
+        "texte": "a été peinte en 1881, quand Renoir est parti en Italie voir de ses propres yeux les fresques de Raphaël. Le Vésuve flotte dans la brume au-dessus d'une ville pleine de lumière.",
+        "artiste": "Auguste Renoir"
+      },
+      "es-419": {
+        "titre": "La bahía de Nápoles",
+        "texte": "fue pintada en 1881, cuando Renoir viajó a Italia para ver con sus propios ojos los frescos de Rafael. El Vesubio flota en la bruma sobre una ciudad llena de luz.",
+        "artiste": "Auguste Renoir"
+      },
+      "it": {
+        "titre": "Il golfo di Napoli",
+        "texte": "fu dipinto nel 1881, quando Renoir andò in Italia per vedere con i propri occhi gli affreschi di Raffaello. Il Vesuvio galleggia nella foschia sopra una città piena di luce.",
+        "artiste": "Auguste Renoir"
+      },
+      "el": {
+        "titre": "Ο κόλπος της Νάπολης",
+        "texte": "ζωγραφίστηκε το 1881, όταν ο Ρενουάρ ταξίδεψε στην Ιταλία για να δει με τα μάτια του τις τοιχογραφίες του Ραφαήλ. Ο Βεζούβιος αιωρείται μέσα στην αχλή πάνω από μια πόλη γεμάτη φως.",
+        "artiste": "Ογκίστ Ρενουάρ"
+      },
+      "hu": {
+        "titre": "A Nápolyi-öböl",
+        "texte": "1881-ben készült, amikor Renoir Itáliába utazott, hogy a saját szemével lássa Raffaello freskóit. A Vezúv a pára fölött lebeg egy fénnyel teli város felett.",
+        "artiste": "Auguste Renoir"
+      },
+      "sr": {
+        "titre": "Napuljski zaliv",
+        "texte": "naslikan je 1881, kada je Renoar otputovao u Italiju da svojim očima vidi Rafaelove freske. Vezuv lebdi u izmaglici iznad grada punog svetlosti.",
+        "artiste": "Ogist Renoar"
+      },
+      "hr": {
+        "titre": "Napuljski zaljev",
+        "texte": "naslikan je 1881., kada je Renoir otputovao u Italiju da svojim očima vidi Rafaelove freske. Vezuv lebdi u izmaglici iznad grada punog svjetla.",
+        "artiste": "Auguste Renoir"
+      },
+      "lv": {
+        "titre": "Neapoles līcis",
+        "texte": "tapa 1881. gadā, kad Renuārs devās uz Itāliju, lai savām acīm redzētu Rafaēla freskas. Vezuvs peld dūmakā virs gaismas pilnas pilsētas.",
+        "artiste": "Ogists Renuārs"
+      },
+      "ro": {
+        "titre": "Golful Napoli",
+        "texte": "a fost pictat în 1881, când Renoir a plecat în Italia să vadă cu ochii lui frescele lui Rafael. Vezuviul plutește în ceață deasupra unui oraș plin de lumină.",
+        "artiste": "Auguste Renoir"
+      },
+      "pt-BR": {
+        "titre": "A baía de Nápoles",
+        "texte": "foi pintada em 1881, quando Renoir viajou para a Itália para ver com os próprios olhos os afrescos de Rafael. O Vesúvio flutua na névoa acima de uma cidade cheia de luz.",
+        "artiste": "Auguste Renoir"
+      },
+      "cs": {
+        "titre": "Neapolský záliv",
+        "texte": "vznikl roku 1881, když Renoir odjel do Itálie, aby na vlastní oči viděl Raffaelovy fresky. Vesuv se vznáší v oparu nad městem plným světla.",
+        "artiste": "Auguste Renoir"
+      },
+      "de": {
+        "titre": "Der Golf von Neapel",
+        "texte": "entstand 1881, als Renoir nach Italien reiste, um Raffaels Fresken mit eigenen Augen zu sehen. Der Vesuv schwebt im Dunst über einer Stadt voller Licht.",
+        "artiste": "Auguste Renoir"
+      },
+      "tr": {
+        "titre": "Napoli Körfezi",
+        "texte": "1881'de, Renoir Rafael'in fresklerini kendi gözleriyle görmek için İtalya'ya gittiğinde yapıldı. Vezüv, ışıkla dolu bir şehrin üstünde pusun içinde süzülüyor.",
+        "artiste": "Auguste Renoir"
+      }
+    },
+    {
+      "type": "oeuvre",
+      "image": "images/oeuvres/boudin-couchant.jpg",
+      "en": {
+        "titre": "On the Beach, Sunset",
+        "texte": "is the end of a summer day in 1865 on the Normandy coast: the elegant crowd sits facing the sea, and the light is already turning gold.",
+        "artiste": "Eugène Boudin"
+      },
+      "fr": {
+        "titre": "Sur la plage, coucher de soleil",
+        "texte": "c'est la fin d'une journée d'été de 1865 sur la côte normande : la foule élégante est assise face à la mer, et la lumière tourne déjà à l'or.",
+        "artiste": "Eugène Boudin"
+      },
+      "es-419": {
+        "titre": "En la playa, atardecer",
+        "texte": "es el final de un día de verano de 1865 en la costa de Normandía: la gente elegante se sienta frente al mar, y la luz ya se vuelve dorada.",
+        "artiste": "Eugène Boudin"
+      },
+      "it": {
+        "titre": "Sulla spiaggia, tramonto",
+        "texte": "è la fine di una giornata d'estate del 1865 sulla costa della Normandia: la folla elegante siede di fronte al mare, e la luce sta già diventando oro.",
+        "artiste": "Eugène Boudin"
+      },
+      "el": {
+        "titre": "Στην παραλία, ηλιοβασίλεμα",
+        "texte": "είναι το τέλος μιας καλοκαιρινής μέρας του 1865 στις ακτές της Νορμανδίας: ο κομψός κόσμος κάθεται απέναντι στη θάλασσα, και το φως ήδη γίνεται χρυσό.",
+        "artiste": "Εζέν Μπουντέν"
+      },
+      "hu": {
+        "titre": "A tengerparton, naplemente",
+        "texte": "egy 1865-ös nyári nap vége a normandiai parton: az elegáns tömeg a tengerrel szemben ül, és a fény már arannyá válik.",
+        "artiste": "Eugène Boudin"
+      },
+      "sr": {
+        "titre": "Na plaži, zalazak sunca",
+        "texte": "je kraj jednog letnjeg dana 1865. na obali Normandije: elegantna gomila sedi okrenuta moru, a svetlost već postaje zlatna.",
+        "artiste": "Ežen Buden"
+      },
+      "hr": {
+        "titre": "Na plaži, zalazak sunca",
+        "texte": "kraj je jednog ljetnog dana 1865. na obali Normandije: elegantna gomila sjedi okrenuta moru, a svjetlo već postaje zlatno.",
+        "artiste": "Eugène Boudin"
+      },
+      "lv": {
+        "titre": "Pludmalē, saulriets",
+        "texte": "ir 1865. gada vasaras dienas beigas Normandijas krastā: elegantais pūlis sēž ar seju pret jūru, un gaisma jau kļūst zelta.",
+        "artiste": "Ežens Budēns"
+      },
+      "ro": {
+        "titre": "Pe plajă, apus",
+        "texte": "este sfârșitul unei zile de vară din 1865 pe coasta Normandiei: mulțimea elegantă stă cu fața la mare, iar lumina se face deja aurie.",
+        "artiste": "Eugène Boudin"
+      },
+      "pt-BR": {
+        "titre": "Na praia, pôr do sol",
+        "texte": "é o fim de um dia de verão de 1865 no litoral da Normandia: a multidão elegante se senta de frente para o mar, e a luz já está ficando dourada.",
+        "artiste": "Eugène Boudin"
+      },
+      "cs": {
+        "titre": "Na pláži, západ slunce",
+        "texte": "je konec letního dne roku 1865 na normandském pobřeží: elegantní společnost sedí čelem k moři a světlo už zlátne.",
+        "artiste": "Eugène Boudin"
+      },
+      "de": {
+        "titre": "Am Strand, Sonnenuntergang",
+        "texte": "ist das Ende eines Sommertags 1865 an der Küste der Normandie: Die elegante Gesellschaft sitzt mit Blick aufs Meer, und das Licht wird schon golden.",
+        "artiste": "Eugène Boudin"
+      },
+      "tr": {
+        "titre": "Plajda, gün batımı",
+        "texte": "1865'te Normandiya kıyısında bir yaz gününün sonu: Şık kalabalık denize dönük oturuyor ve ışık şimdiden altına dönüyor.",
+        "artiste": "Eugène Boudin"
+      }
+    },
+    {
+      "type": "artura",
+      "image": "images/oeuvres/sisley-bougival.jpg",
+      "en": {
+        "titre": "The Seine at Bougival",
+        "texte": "was painted by Sisley in 1876, a river lined with trees just west of Paris. I learned to see how the wind moves through every leaf on Artura, one artwork a day with its story.",
+        "artiste": "Alfred Sisley"
+      },
+      "fr": {
+        "titre": "La Seine à Bougival",
+        "texte": "a été peinte par Sisley en 1876 : une rivière bordée d'arbres, juste à l'ouest de Paris. J'ai appris à voir comment le vent passe dans chaque feuille dans l'appli Artura, une œuvre par jour avec son histoire.",
+        "artiste": "Alfred Sisley"
+      },
+      "es-419": {
+        "titre": "El Sena en Bougival",
+        "texte": "fue pintado por Sisley en 1876: un río bordeado de árboles, justo al oeste de París. Aprendí a ver cómo el viento se mueve entre cada hoja en la app Artura, una obra al día con su historia.",
+        "artiste": "Alfred Sisley"
+      },
+      "it": {
+        "titre": "La Senna a Bougival",
+        "texte": "fu dipinta da Sisley nel 1876: un fiume costeggiato da alberi, appena a ovest di Parigi. Ho imparato a vedere come il vento passa tra ogni foglia sull'app Artura, un'opera al giorno con la sua storia.",
+        "artiste": "Alfred Sisley"
+      },
+      "el": {
+        "titre": "Ο Σηκουάνας στο Μπουζιβάλ",
+        "texte": "ζωγραφίστηκε από τον Σισλέ το 1876: ένα ποτάμι με δέντρα στις όχθες, λίγο δυτικά του Παρισιού. Έμαθα να βλέπω πώς ο αέρας περνά μέσα από κάθε φύλλο στην εφαρμογή Artura, ένα έργο τη μέρα με την ιστορία του.",
+        "artiste": "Αλφρέντ Σισλέ"
+      },
+      "hu": {
+        "titre": "A Szajna Bougivalnál",
+        "texte": "Sisley festette 1876-ban: fákkal szegélyezett folyó, közvetlenül Párizstól nyugatra. Az Artura appban tanultam meg látni, hogyan mozgatja a szél az összes levelet, napi egy műalkotás a történetével.",
+        "artiste": "Alfred Sisley"
+      },
+      "sr": {
+        "titre": "Sena kod Bužavala",
+        "texte": "naslikao je Sisli 1876: reka oivičena drvećem, odmah zapadno od Pariza. U aplikaciji Artura naučila sam da vidim kako vetar prolazi kroz svaki list, jedno delo dnevno sa svojom pričom.",
+        "artiste": "Alfred Sisli"
+      },
+      "hr": {
+        "titre": "Seina kod Bougivala",
+        "texte": "naslikao je Sisley 1876.: rijeka obrubljena drvećem, odmah zapadno od Pariza. U aplikaciji Artura naučila sam vidjeti kako vjetar prolazi kroz svaki list, jedno djelo dnevno sa svojom pričom.",
+        "artiste": "Alfred Sisley"
+      },
+      "lv": {
+        "titre": "Sēna pie Buživalas",
+        "texte": "Sislejs gleznoja 1876. gadā: koku ieskauta upe tieši uz rietumiem no Parīzes. Lietotnē Artura iemācījos redzēt, kā vējš kustina katru lapu, viens mākslas darbs dienā ar savu stāstu.",
+        "artiste": "Alfrēds Sislejs"
+      },
+      "ro": {
+        "titre": "Sena la Bougival",
+        "texte": "a fost pictată de Sisley în 1876: un râu mărginit de copaci, chiar la vest de Paris. Am învățat să văd cum trece vântul prin fiecare frunză în aplicația Artura, o operă pe zi cu povestea ei.",
+        "artiste": "Alfred Sisley"
+      },
+      "pt-BR": {
+        "titre": "O Sena em Bougival",
+        "texte": "foi pintado por Sisley em 1876: um rio ladeado de árvores, logo a oeste de Paris. Aprendi a ver como o vento passa por cada folha no app Artura, uma obra por dia com a sua história.",
+        "artiste": "Alfred Sisley"
+      },
+      "cs": {
+        "titre": "Seina u Bougivalu",
+        "texte": "namaloval Sisley roku 1876: řeka lemovaná stromy kousek na západ od Paříže. V aplikaci Artura jsem se naučila vidět, jak vítr prochází každým listem, jedno dílo denně s jeho příběhem.",
+        "artiste": "Alfred Sisley"
+      },
+      "de": {
+        "titre": "Die Seine bei Bougival",
+        "texte": "malte Sisley 1876: ein von Bäumen gesäumter Fluss gleich westlich von Paris. In der App Artura habe ich gelernt zu sehen, wie der Wind durch jedes Blatt geht, ein Kunstwerk am Tag mit seiner Geschichte.",
+        "artiste": "Alfred Sisley"
+      },
+      "tr": {
+        "titre": "Bougival'de Seine",
+        "texte": "Sisley tarafından 1876'da yapıldı: Paris'in hemen batısında, ağaçlarla çevrili bir nehir. Rüzgârın her yapraktan nasıl geçtiğini görmeyi Artura uygulamasında öğrendim, her gün bir eser ve hikâyesi.",
+        "artiste": "Alfred Sisley"
+      }
+    },
+    {
+      "type": "oeuvre",
+      "image": "images/oeuvres/cuyp-vaches.jpg",
+      "en": {
+        "titre": "Young Herdsmen with Cows",
+        "texte": "rest by the river at the end of the afternoon. Aelbert Cuyp bathed his Dutch landscapes in a warm, golden light that collectors in England later fell in love with.",
+        "artiste": "Aelbert Cuyp"
+      },
+      "fr": {
+        "titre": "Jeunes bouviers et leurs vaches",
+        "texte": "se reposent au bord de la rivière en fin d'après-midi. Aelbert Cuyp baignait ses paysages hollandais d'une lumière dorée et chaude, dont les collectionneurs anglais sont tombés amoureux plus tard.",
+        "artiste": "Aelbert Cuyp"
+      },
+      "es-419": {
+        "titre": "Jóvenes pastores con vacas",
+        "texte": "descansan junto al río al final de la tarde. Aelbert Cuyp bañaba sus paisajes holandeses en una luz dorada y cálida de la que, más tarde, se enamoraron los coleccionistas ingleses.",
+        "artiste": "Aelbert Cuyp"
+      },
+      "it": {
+        "titre": "Giovani mandriani con mucche",
+        "texte": "riposano lungo il fiume a fine pomeriggio. Aelbert Cuyp immergeva i suoi paesaggi olandesi in una luce calda e dorata, di cui più tardi si innamorarono i collezionisti inglesi.",
+        "artiste": "Aelbert Cuyp"
+      },
+      "el": {
+        "titre": "Νεαροί βοσκοί με αγελάδες",
+        "texte": "ξεκουράζονται δίπλα στο ποτάμι στο τέλος του απογεύματος. Ο Άλμπερτ Κόιπ έλουζε τα ολλανδικά τοπία του σε ένα ζεστό, χρυσό φως, που αργότερα ερωτεύτηκαν οι Άγγλοι συλλέκτες.",
+        "artiste": "Άλμπερτ Κόιπ"
+      },
+      "hu": {
+        "titre": "Fiatal pásztorok tehenekkel",
+        "texte": "pihennek a folyóparton késő délután. Aelbert Cuyp meleg, aranyló fénybe vonta holland tájait, amelybe később az angol gyűjtők szerelmesek lettek.",
+        "artiste": "Aelbert Cuyp"
+      },
+      "sr": {
+        "titre": "Mladi pastiri s kravama",
+        "texte": "odmaraju se pored reke na kraju popodneva. Albert Kojp je svoje holandske pejzaže kupao u toploj, zlatnoj svetlosti, u koju su se kasnije zaljubili engleski kolekcionari.",
+        "artiste": "Albert Kojp"
+      },
+      "hr": {
+        "titre": "Mladi pastiri s kravama",
+        "texte": "odmaraju se uz rijeku na kraju poslijepodneva. Aelbert Cuyp kupao je svoje nizozemske krajolike u toplom, zlatnom svjetlu, u koje su se poslije zaljubili engleski kolekcionari.",
+        "artiste": "Aelbert Cuyp"
+      },
+      "lv": {
+        "titre": "Jauni ganiņi ar govīm",
+        "texte": "atpūšas pie upes pēcpusdienas izskaņā. Elberts Keips savas holandiešu ainavas peldināja siltā, zeltainā gaismā, kurā vēlāk iemīlējās angļu kolekcionāri.",
+        "artiste": "Elberts Keips"
+      },
+      "ro": {
+        "titre": "Tineri văcari cu vaci",
+        "texte": "se odihnesc lângă râu la sfârșitul după-amiezii. Aelbert Cuyp își scălda peisajele olandeze într-o lumină caldă și aurie, de care colecționarii englezi s-au îndrăgostit mai târziu.",
+        "artiste": "Aelbert Cuyp"
+      },
+      "pt-BR": {
+        "titre": "Jovens vaqueiros com vacas",
+        "texte": "descansam à beira do rio no fim da tarde. Aelbert Cuyp banhava suas paisagens holandesas numa luz quente e dourada, pela qual os colecionadores ingleses mais tarde se apaixonaram.",
+        "artiste": "Aelbert Cuyp"
+      },
+      "cs": {
+        "titre": "Mladí pasáci s kravami",
+        "texte": "odpočívají u řeky na konci odpoledne. Aelbert Cuyp koupal své holandské krajiny v teplém, zlatém světle, do kterého se později zamilovali angličtí sběratelé.",
+        "artiste": "Aelbert Cuyp"
+      },
+      "de": {
+        "titre": "Junge Hirten mit Kühen",
+        "texte": "ruhen am Ende des Nachmittags am Fluss. Aelbert Cuyp tauchte seine holländischen Landschaften in ein warmes, goldenes Licht, in das sich später englische Sammler verliebten.",
+        "artiste": "Aelbert Cuyp"
+      },
+      "tr": {
+        "titre": "İnekli genç çobanlar",
+        "texte": "öğleden sonranın sonunda nehir kıyısında dinleniyor. Aelbert Cuyp Hollanda manzaralarını sıcak, altın bir ışığa boğardı; İngiliz koleksiyoncular sonradan bu ışığa âşık oldu.",
+        "artiste": "Aelbert Cuyp"
+      }
+    }
+  ]
+}

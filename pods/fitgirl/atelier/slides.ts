@@ -18,6 +18,16 @@
 //   et macros, libellés réécrits dans la langue), posée à la place du
 //   téléphone de sa slide d'appli ;
 // - `efface` : une zone rendue au fond ; `flou` : une zone pixellisée.
+// Ses slides CRÈME (« I want to start training at home », 02/12) ajoutent :
+// - `police: "rond"` (Paytone One, ses titres et ses noms d'exercices ronds et
+//   très gras) et des couleurs en hex (`couleur: "#7E1D07"`) ;
+// - `*mot*` : un mot dans la couleur `accent` (son « CORE » rose), avec
+//   `pinceau` son trait de pinceau dessous ; dans un `texte`, en Nunito 800
+//   (son « Gymeo: » orange) ;
+// - `eclats` : ses trois éclats de chaque côté de la première ligne (« DAY 1: »),
+//   redessinés à la largeur du texte de la langue ;
+// - `pastille` : le texte blanc de ses pastilles orange (« 3 × 10 each leg »),
+//   en Nunito 800, effacé sur la couleur de la pastille.
 // Les coordonnées sont celles de sa slide ramenée à 1080 × 1920, la sortie
 // aussi. Un texte qui ne tient pas dans sa zone (même réduit) arrête le rendu.
 
@@ -36,7 +46,8 @@ export const CAPTURE_CALYRA = "assets/calyra/capture-accueil.png";
 const C = { sombre: "#33103B", violet: "#A473CB", violetHaut: "#AE80D8", violetBas: "#9A68C2", gris: "#8A6A9C", blanc: "#FFFFFF" } as const;
 
 type Style = { police: string; taille: number; pas: number; min: number; lignes: number; majuscules?: boolean };
-const STYLE: Record<"titre" | "script" | "texte", Style> = {
+const STYLE: Record<"titre" | "script" | "texte" | "pastille", Style> = {
+  pastille: { police: POLICE.texteNoir, taille: 38, pas: 1.2, min: 0.55, lignes: 1 },
   titre: { police: POLICE.titre, taille: 160, pas: 0.98, min: 0.5, lignes: 4, majuscules: true },
   script: { police: POLICE.script, taille: 200, pas: 1, min: 0.45, lignes: 1 },
   texte: { police: POLICE.texte, taille: 36, pas: 1.3, min: 0.65, lignes: 5 },
@@ -44,7 +55,7 @@ const STYLE: Record<"titre" | "script" | "texte", Style> = {
 
 export type Zone = {
   id: string;
-  type: "titre" | "script" | "texte" | "calyra" | "efface" | "flou";
+  type: "titre" | "script" | "texte" | "pastille" | "calyra" | "efface" | "flou";
   /** x, y, largeur, hauteur, dans sa slide (1080 × 1920). */
   box: [number, number, number, number];
   /** Taille de départ de la police (px) ; sinon celle du type. */
@@ -53,7 +64,26 @@ export type Zone = {
   lignes?: number;
   align?: "gauche" | "centre";
   vertical?: "haut" | "centre" | "bas";
-  couleur?: "sombre" | "violet" | "blanc" | "gris";
+  /** Une couleur de sa palette lavande, ou un hex (ses slides crème). */
+  couleur?: "sombre" | "violet" | "blanc" | "gris" | `#${string}`;
+  /** Ses slides crème : `rond` (Paytone One) pour un titre, `noir` (Nunito 800) pour un texte. */
+  police?: "rond" | "noir";
+  /** La couleur des segments `*…*` (son « CORE » rose, son « Gymeo: » orange). */
+  accent?: `#${string}`;
+  /** Son trait de pinceau sous les segments `*…*` (couleur `accent`). */
+  pinceau?: boolean;
+  /** Ses éclats de chaque côté de la première ligne, dans cette couleur. */
+  eclats?: `#${string}`;
+  /** Un trait de la couleur du texte autour des lettres (part de la taille), pour épaissir. */
+  trait?: number;
+  /** Effacer seulement son texte de cette couleur (et ses bords adoucis) sur le fond de la zone : ses éclats, sa pastille ou son trait d'une autre couleur restent. */
+  masque?: `#${string}`;
+  /** `masque` : n'effacer que dans sa forme de cette couleur (sa pastille orange), colonne par colonne, entre son premier et son dernier pixel. */
+  dans?: `#${string}`;
+  /** Effacer la zone dans cette couleur unie (son papier crème), quand un bord touche un dessin. */
+  fond?: `#${string}`;
+  /** Effacer toute la zone sur son fond lissé depuis ses 4 bords (son papier à halo, sans dessin dedans) ; `"sans-bas"` : sans son bord du bas, que ses lettres traversent. */
+  lisse?: boolean | "sans-bas" | "gauche";
   /** `titre` : son trait violet sous la dernière ligne, à la largeur du texte. */
   souligne?: boolean;
   /** `texte` : Nunito 600 au lieu de 700 (ses petites phrases dans les cases). */
@@ -62,7 +92,7 @@ export type Zone = {
   pas?: number;
   /** La zone à effacer, si elle n'est pas `box` (le texte est écrit dans `box`). */
   efface?: [number, number, number, number];
-  /** `calyra` : inclinaison en degrés. */
+  /** `calyra` et les textes : inclinaison en degrés (sa couverture penche de -2,5°). */
   rotation?: number;
 };
 /** Les libellés de la capture de Calyra, dans la langue du compte. */
@@ -97,7 +127,7 @@ export type Post = {
 export function lirePost(id: string): Post {
   return JSON.parse(readFileSync(join(RACINE, "posts", `${id}.json`), "utf8")) as Post;
 }
-const AVEC_TEXTE = new Set(["titre", "script", "texte"]);
+const AVEC_TEXTE = new Set(["titre", "script", "texte", "pastille"]);
 type Textes = Record<string, string> & { carte?: TexteCalyra };
 export const textes = (s: Slide, langue: string) => s[langue] as Textes | undefined;
 const carteComplete = (c?: TexteCalyra) => !!c && c.jours?.length === 7 && [c.mois, c.calories, c.proteines, c.lipides, c.glucides, c.micronutriments, c.voir_tout, c.calcium, ...c.jours].every((v) => typeof v === "string" && v.trim() !== "");
@@ -124,7 +154,8 @@ export function textesSlide(s: Slide, langue: string): string {
     .filter((z) => AVEC_TEXTE.has(z.type))
     .map((z) => t[z.id] ?? "")
     .join(" — ")
-    .replace(/\n/g, " ");
+    .replace(/\n/g, " ")
+    .replace(/\*/g, "");
 }
 
 // ---------------------------------------------------------------------------
@@ -164,31 +195,257 @@ function effacer(ctx: Ctx, [x, y, l, h]: Zone["box"]) {
   ctx.putImageData(img, x, y);
 }
 
+/** La police des segments `*…*` pendant un rendu (Nunito 800 dans un texte, sinon la même). */
+let policeAccent: string | null = null;
+type Segment = { t: string; acc: boolean };
+/** Une ligne en segments, `*` basculant l'accent ; `acc` : l'état en début de ligne. */
+function segments(ligne: string, acc: boolean): { segs: Segment[]; acc: boolean } {
+  const segs: Segment[] = [];
+  let cur = "";
+  for (const ch of ligne) {
+    if (ch === "*") {
+      if (cur) segs.push({ t: cur, acc });
+      cur = "";
+      acc = !acc;
+    } else cur += ch;
+  }
+  if (cur) segs.push({ t: cur, acc });
+  return { segs, acc };
+}
+const policeDe = (ctx: Ctx, acc: boolean) => (acc && policeAccent ? ctx.font.replace(/"[^"]+"/, `"${policeAccent}"`) : ctx.font);
+/** La largeur d'une ligne, sans ses `*`, chaque segment dans sa police. */
+function largeur(ctx: Ctx, ligne: string, acc = false): number {
+  if (!ligne.includes("*") && !(acc && policeAccent)) return ctx.measureText(ligne).width;
+  const f = ctx.font;
+  let w = 0;
+  for (const sg of segments(ligne, acc).segs) {
+    ctx.font = policeDe(ctx, sg.acc);
+    w += ctx.measureText(sg.t).width;
+    ctx.font = f;
+  }
+  return w;
+}
+const bascule = (ligne: string, acc: boolean) => ((ligne.match(/\*/g)?.length ?? 0) % 2 ? !acc : acc);
+
+/**
+ * Son fond sous une zone, lissé depuis ses quatre bords (un carreau de Coons) : le papier crème
+ * de ses slides a un léger halo, qu'un effacement rangée par rangée raierait. Chaque bord est
+ * la médiane d'une bande de 5 px, glissée sur 31 px (un éclat ou un dessin qui touche un bord ne
+ * déteint pas).
+ */
+function fondLisse(d: Uint8ClampedArray, l: number, h: number, sansBas = false): Float32Array {
+  const px = (i: number, j: number, c: number) => d[(j * l + i) * 4 + c];
+  const med = (v: number[]) => v.sort((a, b) => a - b)[v.length >> 1];
+  const bande = (n: number, f: (k: number, e: number, c: number) => number) =>
+    [0, 1, 2].map((c) => {
+      const brut = Array.from({ length: n }, (_, k) => med([0, 1, 2, 3, 4].map((e) => f(k, e, c))));
+      return brut.map((_, k) => med(brut.slice(Math.max(0, k - 15), k + 16)));
+    });
+  const G = bande(h, (j, e, c) => px(e, j, c));
+  const D = bande(h, (j, e, c) => px(l - 1 - e, j, c));
+  const T = bande(l, (i, e, c) => px(i, e, c));
+  // Sans son bord du bas (ses lettres le traversent) : le bas va d'un coin à l'autre.
+  const B = sansBas ? [0, 1, 2].map((c) => Array.from({ length: l }, (_, i) => G[c][h - 1] + ((D[c][h - 1] - G[c][h - 1]) * i) / Math.max(1, l - 1))) : bande(l, (i, e, c) => px(i, h - 1 - e, c));
+  const f = new Float32Array(l * h * 3);
+  for (let j = 0; j < h; j++) {
+    const v = h > 1 ? j / (h - 1) : 0;
+    for (let i = 0; i < l; i++) {
+      const u = l > 1 ? i / (l - 1) : 0;
+      for (let c = 0; c < 3; c++) {
+        const coins = (1 - u) * (1 - v) * T[c][0] + u * (1 - v) * T[c][l - 1] + (1 - u) * v * B[c][0] + u * v * B[c][l - 1];
+        f[(j * l + i) * 3 + c] = (1 - u) * G[c][j] + u * D[c][j] + (1 - v) * T[c][i] + v * B[c][i] - coins;
+      }
+    }
+  }
+  return f;
+}
+/** Toute la zone reprend son fond lissé (aucun dessin dedans). */
+function effacerLisse(ctx: Ctx, [x, y, l, h]: Zone["box"], mode: true | "sans-bas" | "gauche") {
+  const img = ctx.getImageData(x, y, l, h);
+  let f: Float32Array;
+  if (mode === "gauche") {
+    // Seulement son bord gauche (les autres touchent un dessin) : chaque rangée reprend son papier de gauche, lissé sur 15 px.
+    const med = (v: number[]) => v.sort((a, b) => a - b)[v.length >> 1];
+    const brut = Array.from({ length: h }, (_, j) => [0, 1, 2].map((c) => med([0, 1, 2, 3, 4].map((e) => img.data[(j * l + e) * 4 + c]))));
+    f = new Float32Array(l * h * 3);
+    for (let j = 0; j < h; j++) {
+      const v = brut.slice(Math.max(0, j - 7), j + 8);
+      const m = [0, 1, 2].map((c) => med(v.map((p) => p[c])));
+      for (let i = 0; i < l; i++) for (let c = 0; c < 3; c++) f[(j * l + i) * 3 + c] = m[c];
+    }
+  } else f = fondLisse(img.data, l, h, mode === "sans-bas");
+  for (let k = 0; k < l * h; k++) for (let c = 0; c < 3; c++) img.data[k * 4 + c] = Math.round(f[k * 3 + c]);
+  ctx.putImageData(img, x, y);
+}
+const hex = (h: string) => [1, 3, 5].map((i) => parseInt(h.slice(i, i + 2), 16));
+/**
+ * Son fond local sous une zone, case par case (24 px) : la médiane des pixels proches du fond
+ * de la zone (la médiane de ses bords) et loin de ses lettres ; les cases sans fond prennent
+ * celui de leurs voisines, puis on lisse entre les centres des cases. Ses éclats, sa pastille
+ * ou un dessin ne déteignent pas.
+ */
+function fondLocal(d: Uint8ClampedArray, l: number, h: number, t: number[], exclus: Uint8Array): Float32Array {
+  const bord: number[][] = [];
+  for (let i = 0; i < l; i++) for (const j of [0, 1, h - 2, h - 1]) { const k = (j * l + i) * 4; bord.push([d[k], d[k + 1], d[k + 2]]); }
+  for (let j = 0; j < h; j++) for (const i of [0, 1, l - 2, l - 1]) { const k = (j * l + i) * 4; bord.push([d[k], d[k + 1], d[k + 2]]); }
+  const g0 = [0, 1, 2].map((c) => bord.map((p) => p[c]).sort((a, b) => a - b)[bord.length >> 1]);
+  const S = 24;
+  const nx = Math.ceil(l / S), ny = Math.ceil(h / S);
+  const cases: (number[] | null)[] = [];
+  for (let cy = 0; cy < ny; cy++)
+    for (let cx = 0; cx < nx; cx++) {
+      // D'abord les pixels proches du fond des bords (son papier : un éclat ne le teinte pas) ; sinon tous (l'intérieur de sa pastille).
+      const proches: number[][] = [];
+      const tous: number[][] = [];
+      for (let j = cy * S; j < Math.min(h, cy * S + S); j++)
+        for (let i = cx * S; i < Math.min(l, cx * S + S); i++) {
+          const k = j * l + i;
+          if (exclus[k]) continue;
+          const p = [d[k * 4], d[k * 4 + 1], d[k * 4 + 2]];
+          tous.push(p);
+          if (Math.hypot(p[0] - g0[0], p[1] - g0[1], p[2] - g0[2]) < 40) proches.push(p);
+        }
+      const v = proches.length > 12 ? proches : tous;
+      cases.push(v.length > 12 ? [0, 1, 2].map((c) => v.map((p) => p[c]).sort((a, b) => a - b)[v.length >> 1]) : null);
+    }
+  // Les cases sans fond : la moyenne de leurs voisines, de proche en proche.
+  for (let passe = 0; passe < nx + ny && cases.some((c) => !c); passe++) {
+    const copie = cases.slice();
+    for (let cy = 0; cy < ny; cy++)
+      for (let cx = 0; cx < nx; cx++) {
+        if (copie[cy * nx + cx]) continue;
+        const vs = [[1, 0], [-1, 0], [0, 1], [0, -1]].map(([a, b]) => (cx + a >= 0 && cx + a < nx && cy + b >= 0 && cy + b < ny ? copie[(cy + b) * nx + cx + a] : null)).filter((x): x is number[] => !!x);
+        if (vs.length) cases[cy * nx + cx] = [0, 1, 2].map((c) => vs.reduce((s, x) => s + x[c], 0) / vs.length);
+      }
+  }
+  const f = new Float32Array(l * h * 3);
+  const cel = (cx: number, cy: number) => cases[Math.min(ny - 1, Math.max(0, cy)) * nx + Math.min(nx - 1, Math.max(0, cx))] ?? g0;
+  for (let j = 0; j < h; j++) {
+    const gy = (j - S / 2) / S, y0 = Math.floor(gy), v = gy - y0;
+    for (let i = 0; i < l; i++) {
+      const gx = (i - S / 2) / S, x0 = Math.floor(gx), u = gx - x0;
+      const a = cel(x0, y0), b = cel(x0 + 1, y0), c2 = cel(x0, y0 + 1), e = cel(x0 + 1, y0 + 1);
+      for (let c = 0; c < 3; c++) f[(j * l + i) * 3 + c] = (1 - u) * (1 - v) * a[c] + u * (1 - v) * b[c] + (1 - u) * v * c2[c] + u * v * e[c];
+    }
+  }
+  void t;
+  return f;
+}
+/** Les pixels de ses lettres d'une couleur sur un fond donné : un mélange du fond et de la couleur. */
+function lettres(d: Uint8ClampedArray, l: number, h: number, t: number[], fond: (k: number) => number[]): Uint8Array {
+  const m = new Uint8Array(l * h);
+  // Ses lettres sombres ont un contour blanc : un pixel peut mêler la couleur au fond, ou au blanc de ce contour.
+  const autres = t[0] + t[1] + t[2] < 450 ? [null, [255, 255, 255]] : [null];
+  for (let k = 0; k < l * h; k++) {
+    for (const autre of autres) {
+      const fo = autre ?? fond(k);
+      const v = [t[0] - fo[0], t[1] - fo[1], t[2] - fo[2]];
+      const n2 = v[0] ** 2 + v[1] ** 2 + v[2] ** 2 || 1;
+      const p = [d[k * 4] - fo[0], d[k * 4 + 1] - fo[1], d[k * 4 + 2] - fo[2]];
+      const a = (p[0] * v[0] + p[1] * v[1] + p[2] * v[2]) / n2;
+      if (a < (autre ? 0.2 : 0.07)) continue;
+      const r = Math.hypot(p[0] - a * v[0], p[1] - a * v[1], p[2] - a * v[2]);
+      if (r < 22 + 28 * Math.min(1, a)) { m[k] = 1; break; }
+    }
+  }
+  return m;
+}
+const dilate = (m: Uint8Array, l: number, h: number, R: number) => {
+  const o = new Uint8Array(l * h);
+  for (let j = 0; j < h; j++)
+    for (let i = 0; i < l; i++) {
+      if (!m[j * l + i]) continue;
+      for (let dj = -R; dj <= R; dj++)
+        for (let di = -R; di <= R; di++) {
+          const jj = j + dj, ii = i + di;
+          if (jj >= 0 && ii >= 0 && jj < h && ii < l) o[jj * l + ii] = 1;
+        }
+    }
+  return o;
+};
+/**
+ * Efface son texte d'une couleur sur son fond local : chaque pixel de ses lettres (un mélange du
+ * fond et de cette couleur, bords adoucis compris), puis son halo clair autour (3 px), reprend le
+ * fond ; un pixel d'une autre teinte (un éclat orange, sa pastille, un dessin) reste.
+ */
+export function effacerMasque(ctx: Ctx, [x, y, l, h]: Zone["box"], couleur: string, dans?: string) {
+  const img = ctx.getImageData(x, y, l, h);
+  const d = img.data;
+  const t = hex(couleur);
+  // 1. Un premier repérage sur le fond des bords, 2. le fond local sans ces lettres, 3. le repérage final.
+  const bord: number[][] = [];
+  for (let i = 0; i < l; i++) for (const j of [0, h - 1]) { const k = (j * l + i) * 4; bord.push([d[k], d[k + 1], d[k + 2]]); }
+  for (let j = 0; j < h; j++) for (const i of [0, l - 1]) { const k = (j * l + i) * 4; bord.push([d[k], d[k + 1], d[k + 2]]); }
+  const g0 = [0, 1, 2].map((c) => bord.map((p) => p[c]).sort((a, b) => a - b)[bord.length >> 1]);
+  // Ses lettres et leur halo clair (son contour blanc) hors du calcul du fond : 8 px.
+  const brut = dilate(lettres(d, l, h, t, () => g0), l, h, 8);
+  const f = fondLocal(d, l, h, t, brut);
+  const fk = (k: number) => [f[k * 3], f[k * 3 + 1], f[k * 3 + 2]];
+  const lettre = lettres(d, l, h, t, fk);
+  const zone = dilate(lettre, l, h, 5);
+  if (dans) {
+    // Seulement dans sa pastille : colonne par colonne, entre son premier et son dernier pixel de sa couleur.
+    const cd = hex(dans);
+    for (let i = 0; i < l; i++) {
+      let a = -1, b = -1;
+      for (let j = 0; j < h; j++) {
+        const k = (j * l + i) * 4;
+        if (Math.hypot(d[k] - cd[0], d[k + 1] - cd[1], d[k + 2] - cd[2]) < 60) { if (a < 0) a = j; b = j; }
+      }
+      for (let j = 0; j < h; j++) if (a < 0 || j <= a + 5 || j >= b - 3) zone[j * l + i] = 0;
+    }
+  }
+  // Un texte sombre : ses éclats et sa pastille orange (rouge vif, bleu bas) ne sont jamais touchés, même leurs bords.
+  const sombre = t[0] + t[1] + t[2] < 300;
+  for (let k = 0; k < l * h; k++) {
+    if (!zone[k]) continue;
+    if (sombre && d[k * 4] > 235 && d[k * 4] - d[k * 4 + 2] > 110 && d[k * 4 + 1] < 205) continue;
+    const fo = fk(k);
+    // Son halo : seulement les pixels clairs ou proches du fond (pas un éclat ni un dessin d'une autre couleur).
+    if (!lettre[k] && Math.hypot(d[k * 4] - fo[0], d[k * 4 + 1] - fo[1], d[k * 4 + 2] - fo[2]) > 45 && d[k * 4] + d[k * 4 + 1] + d[k * 4 + 2] < fo[0] + fo[1] + fo[2]) continue;
+    for (let c = 0; c < 3; c++) d[k * 4 + c] = Math.round(fo[c]);
+  }
+  ctx.putImageData(img, x, y);
+}
+
 function coupe(ctx: Ctx, texte: string, max: number): string[] {
   const out: string[] = [];
+  let acc = false;
   for (const para of texte.split("\n")) {
     let cur = "";
     // Seulement les espaces ordinaires : l'espace insécable garde la ponctuation avec son mot.
     for (const mot of para.split(" ").filter(Boolean)) {
       const essai = cur ? `${cur} ${mot}` : mot;
-      if (ctx.measureText(essai).width > max && cur) {
+      if (largeur(ctx, essai, acc) > max && cur) {
         out.push(cur);
+        acc = bascule(cur, acc);
         cur = mot;
       } else cur = essai;
     }
     out.push(cur);
+    acc = bascule(cur, acc);
   }
   return out;
 }
+/** Le haut d'une capitale, en part de la taille, mesuré sur la police. */
+function capitale(ctx: Ctx, nom: string): number {
+  const f = ctx.font;
+  ctx.font = `100px "${nom}"`;
+  const k = ctx.measureText("H").actualBoundingBoxAscent / 100;
+  ctx.font = f;
+  return k;
+}
 /** La plus grande taille (de `depart` à `depart × min`) où le texte tient dans la zone, en `lignes` lignes au plus. */
 function ajuste(ctx: Ctx, st: Style, texte: string, depart: number, l: number, h: number, ou: string, lignesMax: number): { taille: number; lignes: string[] } {
-  const haut = st.police === POLICE.titre ? 0.78 : 0.98;
+  const haut = st.police === POLICE.titre ? 0.78 : st.police === POLICE.rond ? capitale(ctx, POLICE.rond) + 0.04 : 0.98;
   for (let t = depart; t >= depart * st.min; t -= Math.max(0.5, depart * 0.01)) {
     police(ctx, st.police, t);
     const ls = coupe(ctx, texte, l);
     // Ses mots manuscrits : la hauteur réelle du tracé (boucles et jambages compris).
     const hauteur = st.police === POLICE.script ? Math.max(...ls.map((x) => { const m = ctx.measureText(x); return m.actualBoundingBoxAscent + m.actualBoundingBoxDescent; })) : (ls.length - 1) * t * st.pas + t * haut;
-    if (!ls.some((x) => ctx.measureText(x).width > l) && ls.length <= lignesMax && hauteur <= h) return { taille: t, lignes: ls };
+    let acc = false;
+    const trop = ls.some((x) => { const w = largeur(ctx, x, acc); acc = bascule(x, acc); return w > l; });
+    if (!trop && ls.length <= lignesMax && hauteur <= h) return { taille: t, lignes: ls };
   }
   throw new Error(`${ou} : « ${texte.slice(0, 80)} » ne tient pas dans sa zone (${l} × ${h}), même réduit à ${Math.round(st.min * 100)} %`);
 }
@@ -277,7 +534,51 @@ function flouter(ctx: Ctx, [x, y, l, h]: Zone["box"]) {
 
 // ---------------------------------------------------------------------------
 
-export async function rendreSlide(post: Post, s: Slide, langue: string): Promise<Buffer> {
+/** Son trait de pinceau sous un mot (« CORE ») : un trait épais qui monte un peu vers la droite, et un fin dessous. */
+function pinceau(ctx: Ctx, x0: number, x1: number, base: number, taille: number, couleur: string) {
+  ctx.save();
+  ctx.strokeStyle = couleur;
+  ctx.lineCap = "round";
+  ctx.globalAlpha = 0.9;
+  ctx.lineWidth = taille * 0.1;
+  ctx.beginPath();
+  ctx.moveTo(x0 - taille * 0.06, base + taille * 0.1);
+  ctx.quadraticCurveTo((x0 + x1) / 2, base + taille * 0.07, x1 + taille * 0.1, base + taille * 0.01);
+  ctx.stroke();
+  ctx.lineWidth = taille * 0.045;
+  ctx.globalAlpha = 0.75;
+  ctx.beginPath();
+  ctx.moveTo(x0 - taille * 0.01, base + taille * 0.22);
+  ctx.quadraticCurveTo((x0 + x1) / 2, base + taille * 0.19, x1 + taille * 0.04, base + taille * 0.13);
+  ctx.stroke();
+  ctx.restore();
+}
+/** Ses trois éclats de chaque côté d'une ligne (« ≡ DAY 1: ≡ ») : en éventail vers le texte. */
+function eclats(ctx: Ctx, gauche: number, droite: number, hautL: number, basL: number, couleur: string) {
+  const hc = basL - hautL;
+  const yc = (hautL + basL) / 2;
+  const ecart = hc * 0.22;
+  const long = hc * 0.55;
+  ctx.save();
+  ctx.strokeStyle = couleur;
+  ctx.lineCap = "round";
+  ctx.lineWidth = hc * 0.13;
+  for (const sens of [-1, 1]) {
+    const bord = sens < 0 ? gauche - ecart : droite + ecart;
+    // Le haut monte, le milieu est à plat, le bas descend, chacun en partant du texte.
+    for (const [dy, pente] of [[-0.3, -0.26], [0, 0], [0.3, 0.26]] as const) {
+      const y1 = yc + dy * hc;
+      const lg = dy === 0 ? long : long * 0.88;
+      ctx.beginPath();
+      ctx.moveTo(bord, y1);
+      ctx.lineTo(bord + sens * lg, y1 + pente * lg);
+      ctx.stroke();
+    }
+  }
+  ctx.restore();
+}
+
+export async function rendreSlide(post: Post, s: Slide, langue: string, effaceSeul = false): Promise<Buffer> {
   const n = post.slides.indexOf(s) + 1;
   const ou = `${post.id} ${langue} #${n}`;
   const src = await image(s.image);
@@ -294,10 +595,16 @@ export async function rendreSlide(post: Post, s: Slide, langue: string): Promise
       if (x < 0 || y < 0 || x + l > L || y + h > H) throw new Error(`${ou} : la zone ${z.id} sort de la slide`);
     }
     if (z.type === "flou") flouter(ctx, z.box);
-    else if (z.type !== "calyra") effacer(ctx, z.efface ?? z.box);
+    else if (z.type === "calyra") continue;
+    else if (z.masque) effacerMasque(ctx, z.efface ?? z.box, z.masque, z.dans);
+    else if (z.lisse) effacerLisse(ctx, z.efface ?? z.box, z.lisse);
+    else if (z.fond) {
+      ctx.fillStyle = z.fond;
+      ctx.fillRect(...(z.efface ?? z.box));
+    } else effacer(ctx, z.efface ?? z.box);
   }
-  // 2. Puis on pose la capture de Calyra et on écrit les textes.
-  for (const z of s.zones) {
+  // 2. Puis on pose la capture de Calyra et on écrit les textes (sauf `--efface` : ses fonds effacés seuls, pour y chercher un reste de ses lettres).
+  for (const z of effaceSeul ? [] : s.zones) {
     if (z.type === "flou" || z.type === "efface") continue;
     if (z.type === "calyra") {
       if (!carteComplete(t.carte)) throw new Error(`${ou} : la capture de Calyra sans ses libellés (carte)`);
@@ -307,14 +614,23 @@ export async function rendreSlide(post: Post, s: Slide, langue: string): Promise
     let texte = t[z.id];
     if (typeof texte !== "string" || !texte.trim()) throw new Error(`${ou} : texte manquant pour la zone ${z.id}`);
     const base = STYLE[z.type];
-    const st: Style = { ...base, police: z.type === "texte" && z.leger ? POLICE.texteLeger : base.police, pas: z.pas ?? base.pas };
+    const nomPolice = z.police === "rond" && z.type === "titre" ? POLICE.rond : z.police === "noir" && z.type === "texte" ? POLICE.texteNoir : z.type === "texte" && z.leger ? POLICE.texteLeger : base.police;
+    const st: Style = { ...base, police: nomPolice, pas: z.pas ?? base.pas };
     if (st.majuscules) texte = texte.toLocaleUpperCase(langue);
+    // Les segments `*…*` d'un texte en Nunito 800 (son « Gymeo: »), d'un titre dans sa police.
+    policeAccent = z.type === "texte" && texte.includes("*") ? POLICE.texteNoir : null;
     const [x, y, l, h] = z.box;
+    ctx.save();
+    if (z.rotation) {
+      ctx.translate(x + l / 2, y + h / 2);
+      ctx.rotate((z.rotation * Math.PI) / 180);
+      ctx.translate(-(x + l / 2), -(y + h / 2));
+    }
     const r = ajuste(ctx, st, texte, z.taille ?? st.taille, l, h, `${ou} ${z.id}`, z.lignes ?? st.lignes);
     police(ctx, st.police, r.taille);
     const pasL = r.taille * st.pas;
-    // La hauteur visible d'une ligne : la capitale (League Gothic 0,74), l'ascendante et la jambe (Great Vibes), Nunito.
-    const capK = z.type === "titre" ? 0.74 : z.type === "script" ? 0.8 : 0.71;
+    // La hauteur visible d'une ligne : la capitale (League Gothic 0,74), l'ascendante et la jambe (Great Vibes), Nunito ; mesurée pour Paytone One.
+    const capK = st.police === POLICE.rond ? capitale(ctx, POLICE.rond) : z.type === "titre" ? 0.74 : z.type === "script" ? 0.8 : 0.71;
     const bloc = (r.lignes.length - 1) * pasL + r.taille * capK;
     const vertical = z.vertical ?? "centre";
     let haut = vertical === "haut" ? y : vertical === "bas" ? y + h - bloc : y + (h - bloc) / 2;
@@ -326,34 +642,67 @@ export async function rendreSlide(post: Post, s: Slide, langue: string): Promise
       haut = vertical === "haut" ? y : vertical === "bas" ? y + h - hr : y + (h - hr) / 2;
       base0 = haut + m.actualBoundingBoxAscent;
     }
-    const couleur = z.couleur ?? (z.type === "texte" ? "gris" : z.type === "script" ? "violet" : "sombre");
+    const couleur = z.couleur ?? (z.type === "texte" ? "gris" : z.type === "script" ? "violet" : z.type === "pastille" ? "blanc" : "sombre");
+    const teinte = (c: string) => (c.startsWith("#") ? c : C[c as keyof typeof C]);
     // Les bords de la dernière ligne : son trait souligne seulement celle-là, comme chez elle (« + MINIMUS »).
     let gauche = 0, droite = 0;
+    let acc = false;
     for (const [i, ln] of r.lignes.entries()) {
-      const w = ctx.measureText(ln).width;
+      const w = largeur(ctx, ln, acc);
       const lx = z.align === "gauche" ? x : x + (l - w) / 2;
       const ly = base0 + i * pasL;
       gauche = lx;
       droite = lx + w;
-      if (couleur === "violet") {
-        // Son violet en léger dégradé, du plus clair en haut au plus soutenu en bas.
-        const g = ctx.createLinearGradient(0, ly - r.taille * capK, 0, ly);
-        g.addColorStop(0, C.violetHaut);
-        g.addColorStop(1, C.violetBas);
-        ctx.fillStyle = g;
-        ctx.strokeStyle = g;
-      } else {
-        ctx.fillStyle = C[couleur];
-        ctx.strokeStyle = C[couleur];
+      if (i === 0 && z.eclats) eclats(ctx, lx, lx + w, ly - r.taille * capK, ly, z.eclats);
+      const fixe = () => {
+        if (couleur === "violet") {
+          // Son violet en léger dégradé, du plus clair en haut au plus soutenu en bas.
+          const g = ctx.createLinearGradient(0, ly - r.taille * capK, 0, ly);
+          g.addColorStop(0, C.violetHaut);
+          g.addColorStop(1, C.violetBas);
+          ctx.fillStyle = g;
+          ctx.strokeStyle = g;
+        } else {
+          ctx.fillStyle = teinte(couleur);
+          ctx.strokeStyle = teinte(couleur);
+        }
+      };
+      const { segs, acc: apres } = segments(ln, acc);
+      acc = apres;
+      // Son trait de pinceau d'abord, sous les lettres de ses mots accentués.
+      if (z.pinceau && z.accent) {
+        let sx = lx;
+        const f0 = ctx.font;
+        for (const sg of segs) {
+          ctx.font = policeDe(ctx, sg.acc);
+          const sw = ctx.measureText(sg.t).width;
+          ctx.font = f0;
+          if (sg.acc) pinceau(ctx, sx + (sg.t.startsWith(" ") ? ctx.measureText(" ").width : 0), sx + sw, ly, r.taille, z.accent);
+          sx += sw;
+        }
       }
-      ctx.fillText(ln, lx, ly);
-      // Ses titres sont un peu plus gras que League Gothic : un trait de la même couleur autour de chaque lettre.
-      if (z.type === "titre") {
-        ctx.lineWidth = r.taille * 0.022;
-        ctx.lineJoin = "round";
-        ctx.strokeText(ln, lx, ly);
+      let sx = lx;
+      const f0 = ctx.font;
+      for (const sg of segs) {
+        ctx.font = policeDe(ctx, sg.acc);
+        if (sg.acc && z.accent) {
+          ctx.fillStyle = z.accent;
+          ctx.strokeStyle = z.accent;
+        } else fixe();
+        ctx.fillText(sg.t, sx, ly);
+        // Ses titres sont un peu plus gras que League Gothic : un trait de la même couleur autour de chaque lettre.
+        const tr = z.trait ?? (z.type === "titre" && st.police === POLICE.titre ? 0.022 : 0);
+        if (tr) {
+          ctx.lineWidth = r.taille * tr;
+          ctx.lineJoin = "round";
+          ctx.strokeText(sg.t, sx, ly);
+        }
+        sx += ctx.measureText(sg.t).width;
+        ctx.font = f0;
       }
     }
+    policeAccent = null;
+    ctx.restore();
     if (z.souligne) {
       // Son trait sous la dernière ligne : à 9 % de la taille sous la ligne de base, épais de 3 %.
       const yl = base0 + (r.lignes.length - 1) * pasL + r.taille * 0.09;

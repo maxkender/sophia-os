@@ -1,0 +1,459 @@
+{
+ "compte": "radiantnova7",
+ "releve_le": "2026-12-01",
+ "abonnes": 5091,
+ "posts_releves": 60,
+ "note": "Ses 30 diaporamas les plus vus parmi ses 60 derniers posts (Apify, 01/12), en anglais (légendes en hashtags seulement). Un compte neuf (premier post le 10/11, 74 posts au 01/12, 5,1 k abonnés) qui publie presque chaque jour. Sa famille gagnante : « healthy meals ideas / inspo » (193,2 k, 155 k, 105,3 k, 84,3 k…) : une couverture en trois photos (tapis de course, ventre plat, plateau de fruits) avec son titre blanc, puis un repas par slide sur fond blanc (Breakfast, Lunch, Snack, Dinner) : la photo du plat, son nom en gras, une phrase, ses ingrédients en vignettes légendées. Aussi des listes « healthy snacks idea » (127,6 k) et des habitudes sur photos (« habits that reduce bloating », 180,1 k : pas pour ce podz, aucun plat). Ses slides sont reprises au pixel près (npm run source), ses textes réécrits dans chaque langue, et la page Calyra s'ajoute à la fin.",
+ "posts": [
+  {
+   "rang": 1,
+   "url": "https://www.tiktok.com/@radiantnova7/photo/7712609975394159905",
+   "publie_le": "2026-11-26",
+   "vues": 193200,
+   "likes": 39100,
+   "enregistrements": 10768,
+   "partages": 947,
+   "slides": 5,
+   "legende": "#healthymeals #healthyfoodrecipes #healthylife #foodies ",
+   "musique": {
+    "titre": "suara asli - X-lestt.",
+    "id": "7450931662784826129"
+   }
+  },
+  {
+   "rang": 2,
+   "url": "https://www.tiktok.com/@radiantnova7/photo/7713039932691893543",
+   "publie_le": "2026-11-28",
+   "vues": 180100,
+   "likes": 25300,
+   "enregistrements": 7480,
+   "partages": 578,
+   "slides": 7,
+   "legende": "#bloating #flatstomach #healthygut #healthyhabits ",
+   "musique": {
+    "titre": "son original",
+    "id": "7513675953474702082"
+   }
+  },
+  {
+   "rang": 3,
+   "url": "https://www.tiktok.com/@radiantnova7/photo/7708607283743247649",
+   "publie_le": "2026-11-16",
+   "vues": 155000,
+   "likes": 15000,
+   "enregistrements": 8297,
+   "partages": 642,
+   "slides": 5,
+   "legende": "#healthycooking #healthymeals #healthyrecipeideas ",
+   "musique": {
+    "titre": "Let It Go",
+    "id": "7190521977608620033"
+   }
+  },
+  {
+   "rang": 4,
+   "url": "https://www.tiktok.com/@radiantnova7/photo/7711929202697653537",
+   "publie_le": "2026-11-25",
+   "vues": 127600,
+   "likes": 18900,
+   "enregistrements": 9003,
+   "partages": 741,
+   "slides": 7,
+   "legende": "#healthysnacks #healthyfoodinspo #cleaneating #cravings ",
+   "musique": {
+    "titre": "оригинальный звук",
+    "id": "7682742085527440148"
+   }
+  },
+  {
+   "rang": 5,
+   "url": "https://www.tiktok.com/@radiantnova7/photo/7711536352944295201",
+   "publie_le": "2026-11-24",
+   "vues": 105300,
+   "likes": 22000,
+   "enregistrements": 6811,
+   "partages": 500,
+   "slides": 5,
+   "legende": "#healthy #foodinspo #healthycooking ",
+   "musique": {
+    "titre": "son original - UFCMADNESS",
+    "id": "7520643260239432470"
+   }
+  },
+  {
+   "rang": 6,
+   "url": "https://www.tiktok.com/@radiantnova7/photo/7708971528704068896",
+   "publie_le": "2026-11-17",
+   "vues": 84300,
+   "likes": 14800,
+   "enregistrements": 5028,
+   "partages": 314,
+   "slides": 5,
+   "legende": "#healthyrecipeideas #healthydinner #healthylunch #healthymealprep ",
+   "musique": {
+    "titre": "original sound",
+    "id": "7304306101284129569"
+   }
+  },
+  {
+   "rang": 7,
+   "url": "https://www.tiktok.com/@radiantnova7/photo/7709333526071577889",
+   "publie_le": "2026-11-18",
+   "vues": 79200,
+   "likes": 16400,
+   "enregistrements": 4562,
+   "partages": 557,
+   "slides": 5,
+   "legende": "#healthymeals #healthyrecipeideas #foodies #foodinspo ",
+   "musique": {
+    "titre": "orijinal ses",
+    "id": "7412212782986267409"
+   }
+  },
+  {
+   "rang": 8,
+   "url": "https://www.tiktok.com/@radiantnova7/photo/7706741679063076129",
+   "publie_le": "2026-11-11",
+   "vues": 73100,
+   "likes": 13400,
+   "enregistrements": 5202,
+   "partages": 354,
+   "slides": 5,
+   "legende": "#healthydessert #healthyrecipeideas #cookingtips #healthycooking ",
+   "musique": {
+    "titre": "original sound",
+    "id": "7540705132251810582"
+   }
+  },
+  {
+   "rang": 9,
+   "url": "https://www.tiktok.com/@radiantnova7/photo/7707880274645814561",
+   "publie_le": "2026-11-14",
+   "vues": 68500,
+   "likes": 10500,
+   "enregistrements": 4143,
+   "partages": 219,
+   "slides": 5,
+   "legende": "#healthylife #healthyfoodinspo #healthycooking ",
+   "musique": {
+    "titre": "original sound",
+    "id": "7574577803409623863"
+   }
+  },
+  {
+   "rang": 10,
+   "url": "https://www.tiktok.com/@radiantnova7/photo/7712286537668365601",
+   "publie_le": "2026-11-26",
+   "vues": 68400,
+   "likes": 11400,
+   "enregistrements": 3230,
+   "partages": 219,
+   "slides": 5,
+   "legende": "#healthymeals #healthyrecipeideas #healthylife #foodtok ",
+   "musique": {
+    "titre": "оригинальный звук",
+    "id": "7270233427155421984"
+   }
+  },
+  {
+   "rang": 11,
+   "url": "https://www.tiktok.com/@radiantnova7/photo/7706360378787138849",
+   "publie_le": "2026-11-10",
+   "vues": 66400,
+   "likes": 10700,
+   "enregistrements": 3671,
+   "partages": 322,
+   "slides": 5,
+   "legende": "chocolate edition #healthysnacks #chocolatelover #chocolaterecipe #healthyeats ",
+   "musique": {
+    "titre": "suono originale",
+    "id": "7579027278307740438"
+   }
+  },
+  {
+   "rang": 12,
+   "url": "https://www.tiktok.com/@radiantnova7/photo/7713359053497306401",
+   "publie_le": "2026-11-28",
+   "vues": 62800,
+   "likes": 10100,
+   "enregistrements": 3066,
+   "partages": 249,
+   "slides": 4,
+   "legende": "#guthealth #clearskin #healthyfood #glassskin #healthymindhealthybody ",
+   "musique": {
+    "titre": "100 кліпів і трек виходить",
+    "id": "7257123116783209222"
+   }
+  },
+  {
+   "rang": 13,
+   "url": "https://www.tiktok.com/@radiantnova7/photo/7708607052980981024",
+   "publie_le": "2026-11-16",
+   "vues": 59400,
+   "likes": 9053,
+   "enregistrements": 3514,
+   "partages": 206,
+   "slides": 5,
+   "legende": "#cleanfood #healthylife #healthyrecipeideas #healthybhicoolbhi ",
+   "musique": {
+    "titre": "оригинальный звук",
+    "id": "7270233427155421984"
+   }
+  },
+  {
+   "rang": 14,
+   "url": "https://www.tiktok.com/@radiantnova7/photo/7711537061429300512",
+   "publie_le": "2026-11-24",
+   "vues": 54000,
+   "likes": 15100,
+   "enregistrements": 2400,
+   "partages": 344,
+   "slides": 1,
+   "legende": "eat your skincare. #healthyfoodinspo #skincare #clearskin ",
+   "musique": {
+    "titre": "Sadeness",
+    "id": "7394985572453862176"
+   }
+  },
+  {
+   "rang": 15,
+   "url": "https://www.tiktok.com/@radiantnova7/photo/7714156585064385831",
+   "publie_le": "2026-12-01",
+   "vues": 49000,
+   "likes": 6776,
+   "enregistrements": 1341,
+   "partages": 76,
+   "slides": 5,
+   "legende": "#bloatrelief #bloated #healthydrink #guthealing #healthylife ",
+   "musique": {
+    "titre": "suono originale",
+    "id": "7582580551568067350"
+   }
+  },
+  {
+   "rang": 16,
+   "url": "https://www.tiktok.com/@radiantnova7/photo/7713349403532168481",
+   "publie_le": "2026-11-28",
+   "vues": 47400,
+   "likes": 6000,
+   "enregistrements": 2461,
+   "partages": 103,
+   "slides": 5,
+   "legende": "#healthymeals #healthylunch #healthyrecipeideas ",
+   "musique": {
+    "titre": "original sound",
+    "id": "7443310964546112311"
+   }
+  },
+  {
+   "rang": 17,
+   "url": "https://www.tiktok.com/@radiantnova7/photo/7713348430684343591",
+   "publie_le": "2026-11-28",
+   "vues": 46200,
+   "likes": 7413,
+   "enregistrements": 1798,
+   "partages": 100,
+   "slides": 5,
+   "legende": "#healthymeals #healthyfoodinspo #foodie #healthylife ",
+   "musique": {
+    "titre": "som original",
+    "id": "7532214341086890758"
+   }
+  },
+  {
+   "rang": 18,
+   "url": "https://www.tiktok.com/@radiantnova7/photo/7713787792228207911",
+   "publie_le": "2026-11-30",
+   "vues": 41900,
+   "likes": 3878,
+   "enregistrements": 567,
+   "partages": 84,
+   "slides": 5,
+   "legende": "#guthealth #clearskin #acne #healthyfood #cleaneating",
+   "musique": {
+    "titre": "100 кліпів і трек виходить",
+    "id": "7257123116783209222"
+   }
+  },
+  {
+   "rang": 19,
+   "url": "https://www.tiktok.com/@radiantnova7/photo/7709335299335163169",
+   "publie_le": "2026-11-18",
+   "vues": 36000,
+   "likes": 6612,
+   "enregistrements": 2181,
+   "partages": 179,
+   "slides": 5,
+   "legende": "#healthymeals #healthysnackideas #recipes #healthylifestyletips ",
+   "musique": {
+    "titre": "original sound - Doublelucker",
+    "id": "7683261182609836820"
+   }
+  },
+  {
+   "rang": 20,
+   "url": "https://www.tiktok.com/@radiantnova7/photo/7707087559851068704",
+   "publie_le": "2026-11-12",
+   "vues": 35300,
+   "likes": 5043,
+   "enregistrements": 1868,
+   "partages": 100,
+   "slides": 5,
+   "legende": "#healthyrecipeideas #healthysnackideas #healthycooking #healthylife #foodlovers ",
+   "musique": {
+    "titre": "Sadeness",
+    "id": "7394985572453862176"
+   }
+  },
+  {
+   "rang": 21,
+   "url": "https://www.tiktok.com/@radiantnova7/photo/7710076262751948065",
+   "publie_le": "2026-11-20",
+   "vues": 35200,
+   "likes": 6434,
+   "enregistrements": 1872,
+   "partages": 130,
+   "slides": 5,
+   "legende": "#healthycooking #healthydinner #healthyfoodinspo #healthyrecipeideas ",
+   "musique": {
+    "titre": "original sound - Doublelucker",
+    "id": "7683261182609836820"
+   }
+  },
+  {
+   "rang": 22,
+   "url": "https://www.tiktok.com/@radiantnova7/photo/7712294611028282657",
+   "publie_le": "2026-11-26",
+   "vues": 33800,
+   "likes": 5773,
+   "enregistrements": 1943,
+   "partages": 159,
+   "slides": 5,
+   "legende": "#healthylunch #packedlunchideas #easymeals #cleaneating ",
+   "musique": {
+    "titre": "son original",
+    "id": "7695102454219672353"
+   }
+  },
+  {
+   "rang": 23,
+   "url": "https://www.tiktok.com/@radiantnova7/photo/7714156170201550119",
+   "publie_le": "2026-12-01",
+   "vues": 29500,
+   "likes": 3934,
+   "enregistrements": 989,
+   "partages": 62,
+   "slides": 5,
+   "legende": "#healthycooking #healthymeals #healthy #foodies ",
+   "musique": {
+    "titre": "original sound - ＧＨＡＺ",
+    "id": "7650075265430850317"
+   }
+  },
+  {
+   "rang": 24,
+   "url": "https://www.tiktok.com/@radiantnova7/photo/7708606862073122080",
+   "publie_le": "2026-11-16",
+   "vues": 25000,
+   "likes": 4059,
+   "enregistrements": 1460,
+   "partages": 74,
+   "slides": 5,
+   "legende": "#healthylife #healthyfoodinspo #healthyfoodrecipes #healthymindhealthylife ",
+   "musique": {
+    "titre": "oh cherie amour",
+    "id": "7435852621929253655"
+   }
+  },
+  {
+   "rang": 25,
+   "url": "https://www.tiktok.com/@radiantnova7/photo/7708184198690999584",
+   "publie_le": "2026-11-15",
+   "vues": 25000,
+   "likes": 3238,
+   "enregistrements": 1112,
+   "partages": 72,
+   "slides": 6,
+   "legende": "#healthysnacks #healthyrecipeideas #healthyfoodie #cleanfood ",
+   "musique": {
+    "titre": "оригинальный звук",
+    "id": "7270233427155421984"
+   }
+  },
+  {
+   "rang": 26,
+   "url": "https://www.tiktok.com/@radiantnova7/photo/7708972043106028832",
+   "publie_le": "2026-11-17",
+   "vues": 24200,
+   "likes": 3444,
+   "enregistrements": 1359,
+   "partages": 87,
+   "slides": 5,
+   "legende": "#healthyfoodinspo #foodies #healthyeats #healthyrecipeideas #cleanfood ",
+   "musique": {
+    "titre": "оригинальный звук",
+    "id": "7270233427155421984"
+   }
+  },
+  {
+   "rang": 27,
+   "url": "https://www.tiktok.com/@radiantnova7/photo/7709674320045346081",
+   "publie_le": "2026-11-19",
+   "vues": 19400,
+   "likes": 2757,
+   "enregistrements": 923,
+   "partages": 66,
+   "slides": 5,
+   "legende": "#healthymeals #easyrecipes #healthycooking #healthylunch ",
+   "musique": {
+    "titre": "original sound",
+    "id": "7567505936593079062"
+   }
+  },
+  {
+   "rang": 28,
+   "url": "https://www.tiktok.com/@radiantnova7/photo/7711137359890271520",
+   "publie_le": "2026-11-22",
+   "vues": 18400,
+   "likes": 2472,
+   "enregistrements": 941,
+   "partages": 53,
+   "slides": 5,
+   "legende": "#healthyrecipeideas #foodinspo #cleaneats ",
+   "musique": {
+    "titre": "Let It Go",
+    "id": "7190521977608620033"
+   }
+  },
+  {
+   "rang": 29,
+   "url": "https://www.tiktok.com/@radiantnova7/photo/7713797302145633569",
+   "publie_le": "2026-11-30",
+   "vues": 18200,
+   "likes": 2169,
+   "enregistrements": 438,
+   "partages": 36,
+   "slides": 5,
+   "legende": "#constipation #bowelmovement #healthybody #healthyfoodinspo ",
+   "musique": {
+    "titre": "оригинальный звук",
+    "id": "7270233427155421984"
+   }
+  },
+  {
+   "rang": 30,
+   "url": "https://www.tiktok.com/@radiantnova7/photo/7711944219476184353",
+   "publie_le": "2026-11-25",
+   "vues": 17400,
+   "likes": 1940,
+   "enregistrements": 1167,
+   "partages": 90,
+   "slides": 4,
+   "legende": "#healthy #healthyrecipeideas #foodies ",
+   "musique": {
+    "titre": "GataOnly",
+    "id": "7473543514255345665"
+   }
+  }
+ ]
+}

@@ -1,14 +1,18 @@
 // Usage :
 //   npm run zones -- images/source/<post>/<n>.jpg     (ses légendes repérées, sur une grille)
-//   npm run zones -- <id du post> <n>                   (les zones du post posées sur sa slide)
+//   npm run zones -- <id> <n> [langue]                  (les zones posées sur sa slide : un original
+//                                                         (originaux/<id>.json) en image PROPRE, un
+//                                                         ancien remake (posts/<id>.json) dans une langue)
 //
 // 1. Sur une de SES slides (1080 × 1920) : repère ses textes blancs posés sur
 //    la photo (des pixels presque blancs, entourés de plus sombre, en petites
 //    lignes), propose leurs zones en JSON (`legende` ; à corriger : `titre`
-//    pour un titre gras, `masque` pour un « by @… » à effacer seulement) et
+//    pour un titre gras, `masque` pour un « by @… » à effacer seulement,
+//    `tiktok` avec son texte en `ancien` pour le texte de TikTok de
+//    @thatgirlvaultco : élargis la zone de 10 px, le recalage fait le reste) et
 //    écrit l'aperçu sortie/zones/<post>_<n>.jpg : la slide, une grille tous
 //    les 100 px, les zones proposées en bleu. À REGARDER avec Read.
-// 2. Sur un post : rend la slide n en langue source avec ses zones tracées
+// 2. Sur un post : rend la slide n (en français, ou dans la langue donnée) avec ses zones tracées
 //    (sortie/zones/<id>_<n>.jpg), pour vérifier qu'aucune zone ne mord un
 //    plat ni ne laisse une trace de son texte.
 // Règle : la zone d'une légende serre son texte (10 à 16 px autour) : la
@@ -16,10 +20,10 @@
 // la zone serait pris pour du texte.
 
 import { createCanvas, loadImage } from "@napi-rs/canvas";
-import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
+import { existsSync, mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { basename, dirname, join } from "node:path";
-import { LANGUE_SOURCE } from "./api.ts";
-import { H, L, lirePost, RACINE, rendreSlide } from "./slides.ts";
+import { lireOriginal } from "./api.ts";
+import { H, L, lirePost, RACINE, rendreSlide, type Slide } from "./slides.ts";
 
 const args = process.argv.slice(2);
 const dossier = join(RACINE, "sortie", "zones");
@@ -40,12 +44,15 @@ function grille(ctx: ReturnType<ReturnType<typeof createCanvas>["getContext"]>) 
   }
 }
 
-if (args.length === 2 && /^lo-\d+$/.test(args[0])) {
-  const post = lirePost(args[0]);
+if ((args.length === 2 || args.length === 3) && /^lo-\d+$/.test(args[0])) {
+  // Un original (mode texte) : son image propre ; un ancien remake : la slide dans une langue (le français par défaut).
+  const original = existsSync(join(RACINE, "originaux", `${args[0]}.json`));
+  const o = original ? lireOriginal(args[0]) : null;
+  const post = o ? { id: o.source_id, slides: o.slides as unknown as Slide[] } : lirePost(args[0]);
   const n = Number(args[1]);
   const s = post.slides[n - 1];
   if (!s) throw new Error(`${args[0]} : pas de slide ${n}`);
-  const img = await loadImage(await rendreSlide(post, s, LANGUE_SOURCE));
+  const img = await loadImage(await rendreSlide(post, s, args[2] ?? "fr", original ? "propre" : "langue"));
   const c = createCanvas(L, H);
   const ctx = c.getContext("2d");
   ctx.drawImage(img, 0, 0);

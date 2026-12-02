@@ -2108,6 +2108,8 @@ async function relanceCohorte(supabase: Supabase, body: any) {
         const langue = await langueDuPosteur(supabase, l.p.id);
         const w = await envoyerWhatsApp(supabase, {
           e164: l.wa!.e164, posterId: l.p.id, motif: "relance_cohorte", cle: `relance_cohorte:${l.p.id}:${jour}`, modele: l.wa!.modele, langueCible: langue,
+          // 0913 : un numéro refusé pour de bon par Meta (131026, 130497) n'est plus essayé.
+          sauterSiInjoignable: true,
         });
         if (w.ok) base.canaux.push("whatsapp");
         else base.erreur = `whatsapp : ${w.erreur ?? w.statut}`;
@@ -2155,6 +2157,8 @@ async function relanceCohorte(supabase: Supabase, body: any) {
           const w = await envoyerWhatsApp(supabase, {
             e164: l.wa.e164, posterId: l.p.id, motif: "relance_cohorte", cle: `relance_cohorte:${l.p.id}:${jour}`,
             ...(m.waTexte ? { texte: m.waTexte } : { modele: m.modele, langueCible: m.langue }),
+            // 0913 : un numéro refusé pour de bon par Meta (131026, 130497) n'est plus essayé (l'email part quand même).
+            sauterSiInjoignable: true,
           });
           if (w.ok) base.canaux.push("whatsapp");
           else erreurs.push(`whatsapp : ${w.erreur ?? w.statut}`);

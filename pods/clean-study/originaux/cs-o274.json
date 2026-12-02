@@ -1,0 +1,54 @@
+{
+  "source_id": "cs-o274",
+  "type_bleo": "full_test",
+  "titre": "how i use mind maps for chapters with way too much information #studytok #studytips #mindmap",
+  "musique_titre": "white mustang instrumental lana del rey",
+  "musique_url": "https://www.tiktok.com/music/white-mustang-instrumental-lana-del-rey-7459581558995929889",
+  "inspirations": [],
+  "notes": "Full test (BLEO, jauge du 2/12 : 6 full tests sur 13, plus 3 car la boîte n'a que 4 lignes utilisables sans accroche voisine). Accroche jamais faite chez nous ; trois accroches écrites, celle-ci retenue pour son moment précis et sa promesse modeste et vraie. Angle comprendre : le sujet raconté comme une histoire. Gestes vrais : le thème au centre, une branche par partie, des mots-clés pas des phrases, des couleurs, l'histoire derrière le chapitre (slide Sophia, 5), la refaire de mémoire. Le label sert Sophia (20/11) : texte de base sans appli, une seule slide avec texte_sophia (« a micro-learning app like the Sophia app », culture générale, jamais de révision), sur un item de pause ou d'habitude, sur une photo sans personne. Angle de placement du label (ROUTINE §1.4, 30/11) appliqué à la slide Sophia. Images de toute la banque, son alterné.",
+  "slides": [
+    {
+      "position": 1,
+      "media_id": "e85a426f",
+      "texte_overlay": "how i use mind maps for chapters\nwith way too much information",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/1.jpg"
+    },
+    {
+      "position": 2,
+      "media_id": "878b97f6",
+      "texte_overlay": "the topic in the middle.\none word, big.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/2.jpg"
+    },
+    {
+      "position": 3,
+      "media_id": "082106cd",
+      "texte_overlay": "one branch per part of the chapter.\nnever more than 6.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/3.jpg"
+    },
+    {
+      "position": 4,
+      "media_id": "42ce2d0e",
+      "texte_overlay": "key words only on the branches.\nno sentences allowed.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/4.jpg"
+    },
+    {
+      "position": 5,
+      "media_id": "f6374838",
+      "texte_overlay": "before i draw it, i read the chapter told as a story.\nthen the branches make sense.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/5.jpg",
+      "texte_sophia": "before i draw it, i read the chapter told as a story\non a micro-learning app like the Sophia app.\nthen the branches make sense."
+    },
+    {
+      "position": 6,
+      "media_id": "3112b33c",
+      "texte_overlay": "a colour per branch.\nmy memory finds them by colour.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/6.jpg"
+    },
+    {
+      "position": 7,
+      "media_id": "6a25340d",
+      "texte_overlay": "next day, i redraw it from memory.\nthe empty branches are what i study.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/7.jpg"
+    }
+  ]
+}

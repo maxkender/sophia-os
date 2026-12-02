@@ -17,8 +17,8 @@
 -- 2. email_langue_poster(poster) : la langue du POSTEUR (le pays où il vit), plus celle de son compte TikTok. Un
 --    posteur au Kenya qui poste sur un compte hongrois recevait ses messages en hongrois. Ordre : le pays lu sur
 --    Upwork (upwork_contrats.freelancer_pays, puis accueils.freelance_pays), puis celui de sa candidature
---    (ruul_candidatures.pays), puis celui donné par le site (hub_posteurs.pays_code). Pays inconnu : anglais
---    (jamais le pays du compte). Les tables de Join ne sont pas lues.
+--    (ruul_candidatures.pays), puis celui donné par le site (hub_posteurs.pays_code). Pays inconnu : le pays du
+--    compte (l'ancienne règle), en dernier recours. Les tables de Join ne sont pas lues.
 
 -- 1.
 create or replace function public.relances_bloquees(p_poster uuid)
@@ -113,9 +113,10 @@ as $$
     (select upper(nullif(btrim(h.pays_code), ''))
        from public.hub_posteurs h
       where h.profile_id = p_poster and nullif(btrim(h.pays_code), '') is not null
-      limit 1)));
+      limit 1),
+    -- Dernier recours (2/12) : l'ancienne règle, le pays du compte, pour ne pas passer en anglais ceux dont on ne
+    -- connaît pas le pays (environ 150 posteurs actifs, surtout venus de Join).
+    (select c.pays from public.comptes c where c.poster_id = p_poster and c.is_active order by c.created_at limit 1)));
 $$;
-revoke all on function public.email_langue_poster(uuid) from public, anon, authenticated;
-grant execute on function public.email_langue_poster(uuid) to service_role;
 
 notify pgrst, 'reload schema';

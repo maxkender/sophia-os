@@ -1,0 +1,1097 @@
+{
+ "id": "da-018",
+ "type_bleo": "full_test",
+ "source": {
+  "url": "https://www.tiktok.com/@dorian.frog/photo/7698126851037875477",
+  "vues": 2100000,
+  "publie_le": "2026-10-18",
+  "accroche": "Iceberg of Autistic hobbies"
+ },
+ "titre": {
+  "en": "Iceberg of Autistic hobbies (desk edition)",
+  "es-419": "Iceberg de hobbies autistas (edición escritorio)",
+  "tr": "Otistik hobiler buzdağı (masa başı özel)",
+  "hu": "Autista hobbik jéghegye (íróasztal kiadás)",
+  "ro": "Icebergul hobby-urilor autiste (ediția de birou)",
+  "cs": "Ledovec autistických koníčků (stolní edice)",
+  "sr": "Santa leda autističnih hobija (izdanje za sto)",
+  "el": "Το παγόβουνο των αυτιστικών χόμπι (έκδοση γραφείου)",
+  "it": "Iceberg degli hobby autistici (edizione scrivania)",
+  "de": "Eisberg der autistischen Hobbys (Schreibtisch-Edition)",
+  "lv": "Aisbergs: autistu hobiji (rakstāmgalda izdevums)",
+  "pt-BR": "Iceberg de hobbies autistas (edição escrivaninha)",
+  "sk": "Ľadovec autistických koníčkov (stolová edícia)",
+  "hr": "Santa leda autističnih hobija (izdanje za stol)"
+ },
+ "legendes": {
+  "en": "#autismtok #iceberg #hobbies #lockedin #selfimprovement",
+  "es-419": "#autismo #hobbies #iceberg #superacionpersonal #lockedin",
+  "tr": "#otizm #hobiler #buzdağı #kişiselgelişim #lockedin",
+  "hu": "#autizmus #hobbik #jéghegy #önfejlesztés #lockedin",
+  "ro": "#autism #hobby #iceberg #dezvoltarepersonala #lockedin",
+  "cs": "#autismus #konicky #ledovec #seberozvoj #lockedin",
+  "sr": "#autizam #hobi #santaleda #samorazvoj #lockedin",
+  "el": "#αυτισμός #χόμπι #παγόβουνο #αυτοβελτίωση #lockedin",
+  "it": "#autismo #hobby #iceberg #crescitapersonale #lockedin",
+  "de": "#autismus #hobbys #eisberg #selbstverbesserung #lockedin",
+  "lv": "#autisms #hobiji #aisbergs #pašattīstība #lockedin",
+  "pt-BR": "#autismo #hobbies #iceberg #desenvolvimentopessoal #lockedin",
+  "sk": "#autizmus #konicky #ladovec #sebarozvoj #lockedin",
+  "hr": "#autizam #hobiji #santaleda #samorazvoj #lockedin"
+ },
+ "musique": {
+  "titre": "оригинальный звук",
+  "url": "https://www.tiktok.com/music/original-sound-7695439871377722133"
+ },
+ "oeuvres": {
+  "images/objets/lunettes.png": {
+   "musee": "The Met",
+   "id": "102478",
+   "titre": "Spectacles",
+   "artiste": "",
+   "date": "19th century",
+   "url": "https://www.metmuseum.org/art/collection/search/102478"
+  },
+  "images/objets/encrier-2.png": {
+   "musee": "The Met",
+   "id": "4433",
+   "titre": "Inkstand",
+   "artiste": "John Coney",
+   "date": "1710–20",
+   "url": "https://www.metmuseum.org/art/collection/search/4433"
+  },
+  "images/objets/carte-a-jouer.png": {
+   "musee": "The Met",
+   "id": "475534",
+   "titre": "5 of Horns, from The Cloisters Playing Cards",
+   "artiste": "",
+   "date": "ca. 1475–80",
+   "url": "https://www.metmuseum.org/art/collection/search/475534"
+  },
+  "images/objets/dame-echecs.png": {
+   "musee": "The Met",
+   "id": "201581",
+   "titre": "Chessman (Queen)",
+   "artiste": "Elkington & Co.",
+   "date": "ca. 1870",
+   "url": "https://www.metmuseum.org/art/collection/search/201581"
+  },
+  "images/objets/sablier-2.png": {
+   "musee": "The Met",
+   "id": "191871",
+   "titre": "Half-hour sandglass",
+   "artiste": "",
+   "date": "ca. 1500–25",
+   "url": "https://www.metmuseum.org/art/collection/search/191871"
+  },
+  "images/objets/microscope.png": {
+   "musee": "The Met",
+   "id": "207549",
+   "titre": "Microscope",
+   "artiste": "Claude-Siméon Passemant",
+   "date": "ca. 1750",
+   "url": "https://www.metmuseum.org/art/collection/search/207549"
+  },
+  "images/objets/carte-brodee.png": {
+   "musee": "The Met",
+   "id": "226539",
+   "titre": "Embroidered map sampler",
+   "artiste": "",
+   "date": "1835",
+   "url": "https://www.metmuseum.org/art/collection/search/226539"
+  },
+  "images/objets/tabatiere.png": {
+   "musee": "The Met",
+   "id": "41546",
+   "titre": "Snuff Bottle",
+   "artiste": "",
+   "date": "",
+   "url": "https://www.metmuseum.org/art/collection/search/41546"
+  },
+  "images/objets/corbeau-okimono.png": {
+   "musee": "The Met",
+   "id": "22176",
+   "titre": "Okimono in the Form of a Raven",
+   "artiste": "Myōchin Munesuke",
+   "date": "early 18th century",
+   "url": "https://www.metmuseum.org/art/collection/search/22176"
+  },
+  "images/objets/rat-netsuke.png": {
+   "musee": "The Met",
+   "id": "59160",
+   "titre": "Netsuke Rat with Small Acorn",
+   "artiste": "",
+   "date": "19th century",
+   "url": "https://www.metmuseum.org/art/collection/search/59160"
+  },
+  "images/objets/bonbonniere.png": {
+   "musee": "The Met",
+   "id": "193798",
+   "titre": "Bonbonnière",
+   "artiste": "Jacques Philippe Le Bas",
+   "date": "ca. 1765–1770",
+   "url": "https://www.metmuseum.org/art/collection/search/193798"
+  }
+ },
+ "notes": "Full test : « Iceberg of Autistic hobbies (desk edition) ». Nouveaux objets : encrier en argent, corbeau (okimono, début XVIIIe), rat netsuke, bonbonnière émaillée. Artura au 3e étage : « museum facts (artura) », cta C. Sans IA, en 14 langues.",
+ "slides": [
+  {
+   "type": "iceberg_couverture",
+   "en": {
+    "haut": "Iceberg of",
+    "bas": "Autistic hobbies",
+    "note": "*desk edition"
+   },
+   "es-419": {
+    "haut": "Iceberg de",
+    "bas": "hobbies autistas",
+    "note": "*edición escritorio"
+   },
+   "tr": {
+    "haut": "Buzdağı:",
+    "bas": "Otistik hobiler",
+    "note": "*masa başı özel"
+   },
+   "hu": {
+    "haut": "Jéghegy:",
+    "bas": "Autista hobbik",
+    "note": "*íróasztal kiadás"
+   },
+   "ro": {
+    "haut": "Icebergul",
+    "bas": "hobby-urilor autiste",
+    "note": "*ediția de birou"
+   },
+   "cs": {
+    "haut": "Ledovec",
+    "bas": "autistických koníčků",
+    "note": "*stolní edice"
+   },
+   "sr": {
+    "haut": "Santa leda",
+    "bas": "autističnih hobija",
+    "note": "*izdanje za sto"
+   },
+   "el": {
+    "haut": "Παγόβουνο:",
+    "bas": "αυτιστικά χόμπι",
+    "note": "*έκδοση γραφείου"
+   },
+   "it": {
+    "haut": "Iceberg degli",
+    "bas": "hobby autistici",
+    "note": "*edizione scrivania"
+   },
+   "de": {
+    "haut": "Eisberg der",
+    "bas": "autistischen Hobbys",
+    "note": "*Schreibtisch-Edition"
+   },
+   "lv": {
+    "haut": "Aisbergs:",
+    "bas": "autistu hobiji",
+    "note": "*rakstāmgalda izdevums"
+   },
+   "pt-BR": {
+    "haut": "Iceberg de",
+    "bas": "hobbies autistas",
+    "note": "*edição escrivaninha"
+   },
+   "sk": {
+    "haut": "Ľadovec",
+    "bas": "autistických koníčkov",
+    "note": "*stolová edícia"
+   },
+   "hr": {
+    "haut": "Santa leda",
+    "bas": "autističnih hobija",
+    "note": "*izdanje za stol"
+   }
+  },
+  {
+   "type": "iceberg",
+   "en": {
+    "etages": [
+     [
+      {
+       "t": "reading",
+       "image": "images/objets/lunettes.png"
+      },
+      {
+       "t": "letter writing",
+       "image": "images/objets/encrier-2.png"
+      },
+      {
+       "t": "solitaire",
+       "image": "images/objets/carte-a-jouer.png"
+      },
+      {
+       "t": "chess",
+       "image": "images/objets/dame-echecs.png"
+      }
+     ],
+     [
+      {
+       "t": "hourglasses",
+       "image": "images/objets/sablier-2.png"
+      },
+      {
+       "t": "microscopy",
+       "image": "images/objets/microscope.png"
+      },
+      {
+       "t": "map collecting",
+       "image": "images/objets/carte-brodee.png"
+      },
+      {
+       "t": "chinese snuff bottles",
+       "image": "images/objets/tabatiere.png"
+      }
+     ],
+     [
+      {
+       "t": "museum facts (artura)",
+       "image": "artura"
+      },
+      {
+       "t": "crow facts",
+       "image": "images/objets/corbeau-okimono.png"
+      }
+     ],
+     [
+      {
+       "t": "pet rats",
+       "image": "images/objets/rat-netsuke.png"
+      }
+     ],
+     [
+      {
+       "t": "enamel boxes",
+       "image": "images/objets/bonbonniere.png"
+      }
+     ]
+    ],
+    "question": "disagreed?"
+   },
+   "es-419": {
+    "etages": [
+     [
+      {
+       "t": "leer",
+       "image": "images/objets/lunettes.png"
+      },
+      {
+       "t": "escribir cartas",
+       "image": "images/objets/encrier-2.png"
+      },
+      {
+       "t": "solitario",
+       "image": "images/objets/carte-a-jouer.png"
+      },
+      {
+       "t": "ajedrez",
+       "image": "images/objets/dame-echecs.png"
+      }
+     ],
+     [
+      {
+       "t": "relojes de arena",
+       "image": "images/objets/sablier-2.png"
+      },
+      {
+       "t": "microscopía",
+       "image": "images/objets/microscope.png"
+      },
+      {
+       "t": "coleccionar mapas",
+       "image": "images/objets/carte-brodee.png"
+      },
+      {
+       "t": "frascos de rapé chinos",
+       "image": "images/objets/tabatiere.png"
+      }
+     ],
+     [
+      {
+       "t": "datos de museo (artura)",
+       "image": "artura"
+      },
+      {
+       "t": "cuervos",
+       "image": "images/objets/corbeau-okimono.png"
+      }
+     ],
+     [
+      {
+       "t": "ratas mascota",
+       "image": "images/objets/rat-netsuke.png"
+      }
+     ],
+     [
+      {
+       "t": "cajitas de esmalte",
+       "image": "images/objets/bonbonniere.png"
+      }
+     ]
+    ],
+    "question": "¿en desacuerdo?"
+   },
+   "tr": {
+    "etages": [
+     [
+      {
+       "t": "okumak",
+       "image": "images/objets/lunettes.png"
+      },
+      {
+       "t": "mektup yazmak",
+       "image": "images/objets/encrier-2.png"
+      },
+      {
+       "t": "tek kişilik kart",
+       "image": "images/objets/carte-a-jouer.png"
+      },
+      {
+       "t": "satranç",
+       "image": "images/objets/dame-echecs.png"
+      }
+     ],
+     [
+      {
+       "t": "kum saatleri",
+       "image": "images/objets/sablier-2.png"
+      },
+      {
+       "t": "mikroskopi",
+       "image": "images/objets/microscope.png"
+      },
+      {
+       "t": "harita toplamak",
+       "image": "images/objets/carte-brodee.png"
+      },
+      {
+       "t": "çin enfiye şişeleri",
+       "image": "images/objets/tabatiere.png"
+      }
+     ],
+     [
+      {
+       "t": "müze bilgileri (artura)",
+       "image": "artura"
+      },
+      {
+       "t": "kargalar",
+       "image": "images/objets/corbeau-okimono.png"
+      }
+     ],
+     [
+      {
+       "t": "evcil sıçanlar",
+       "image": "images/objets/rat-netsuke.png"
+      }
+     ],
+     [
+      {
+       "t": "emaye kutular",
+       "image": "images/objets/bonbonniere.png"
+      }
+     ]
+    ],
+    "question": "katılmıyor musun?"
+   },
+   "hu": {
+    "etages": [
+     [
+      {
+       "t": "olvasás",
+       "image": "images/objets/lunettes.png"
+      },
+      {
+       "t": "levélírás",
+       "image": "images/objets/encrier-2.png"
+      },
+      {
+       "t": "pasziánsz",
+       "image": "images/objets/carte-a-jouer.png"
+      },
+      {
+       "t": "sakk",
+       "image": "images/objets/dame-echecs.png"
+      }
+     ],
+     [
+      {
+       "t": "homokórák",
+       "image": "images/objets/sablier-2.png"
+      },
+      {
+       "t": "mikroszkópia",
+       "image": "images/objets/microscope.png"
+      },
+      {
+       "t": "térképek",
+       "image": "images/objets/carte-brodee.png"
+      },
+      {
+       "t": "kínai tubákos üvegek",
+       "image": "images/objets/tabatiere.png"
+      }
+     ],
+     [
+      {
+       "t": "múzeumi tények (artura)",
+       "image": "artura"
+      },
+      {
+       "t": "varjak",
+       "image": "images/objets/corbeau-okimono.png"
+      }
+     ],
+     [
+      {
+       "t": "háziállat patkány",
+       "image": "images/objets/rat-netsuke.png"
+      }
+     ],
+     [
+      {
+       "t": "zománc dobozok",
+       "image": "images/objets/bonbonniere.png"
+      }
+     ]
+    ],
+    "question": "nem értesz egyet?"
+   },
+   "ro": {
+    "etages": [
+     [
+      {
+       "t": "cititul",
+       "image": "images/objets/lunettes.png"
+      },
+      {
+       "t": "scris scrisori",
+       "image": "images/objets/encrier-2.png"
+      },
+      {
+       "t": "pasiențe",
+       "image": "images/objets/carte-a-jouer.png"
+      },
+      {
+       "t": "șah",
+       "image": "images/objets/dame-echecs.png"
+      }
+     ],
+     [
+      {
+       "t": "clepsidre",
+       "image": "images/objets/sablier-2.png"
+      },
+      {
+       "t": "microscopie",
+       "image": "images/objets/microscope.png"
+      },
+      {
+       "t": "colecționat hărți",
+       "image": "images/objets/carte-brodee.png"
+      },
+      {
+       "t": "sticle chinezești",
+       "image": "images/objets/tabatiere.png"
+      }
+     ],
+     [
+      {
+       "t": "fapte de muzeu (artura)",
+       "image": "artura"
+      },
+      {
+       "t": "corbi",
+       "image": "images/objets/corbeau-okimono.png"
+      }
+     ],
+     [
+      {
+       "t": "șobolani de companie",
+       "image": "images/objets/rat-netsuke.png"
+      }
+     ],
+     [
+      {
+       "t": "cutii emailate",
+       "image": "images/objets/bonbonniere.png"
+      }
+     ]
+    ],
+    "question": "nu ești de acord?"
+   },
+   "cs": {
+    "etages": [
+     [
+      {
+       "t": "čtení",
+       "image": "images/objets/lunettes.png"
+      },
+      {
+       "t": "psaní dopisů",
+       "image": "images/objets/encrier-2.png"
+      },
+      {
+       "t": "solitér",
+       "image": "images/objets/carte-a-jouer.png"
+      },
+      {
+       "t": "šachy",
+       "image": "images/objets/dame-echecs.png"
+      }
+     ],
+     [
+      {
+       "t": "přesýpací hodiny",
+       "image": "images/objets/sablier-2.png"
+      },
+      {
+       "t": "mikroskopie",
+       "image": "images/objets/microscope.png"
+      },
+      {
+       "t": "sbírání map",
+       "image": "images/objets/carte-brodee.png"
+      },
+      {
+       "t": "čínské tabatěrky",
+       "image": "images/objets/tabatiere.png"
+      }
+     ],
+     [
+      {
+       "t": "muzejní fakta (artura)",
+       "image": "artura"
+      },
+      {
+       "t": "vrány",
+       "image": "images/objets/corbeau-okimono.png"
+      }
+     ],
+     [
+      {
+       "t": "domácí potkani",
+       "image": "images/objets/rat-netsuke.png"
+      }
+     ],
+     [
+      {
+       "t": "smaltované krabičky",
+       "image": "images/objets/bonbonniere.png"
+      }
+     ]
+    ],
+    "question": "nesouhlasíš?"
+   },
+   "sr": {
+    "etages": [
+     [
+      {
+       "t": "čitanje",
+       "image": "images/objets/lunettes.png"
+      },
+      {
+       "t": "pisanje pisama",
+       "image": "images/objets/encrier-2.png"
+      },
+      {
+       "t": "pasijans",
+       "image": "images/objets/carte-a-jouer.png"
+      },
+      {
+       "t": "šah",
+       "image": "images/objets/dame-echecs.png"
+      }
+     ],
+     [
+      {
+       "t": "peščani satovi",
+       "image": "images/objets/sablier-2.png"
+      },
+      {
+       "t": "mikroskopija",
+       "image": "images/objets/microscope.png"
+      },
+      {
+       "t": "skupljanje mapa",
+       "image": "images/objets/carte-brodee.png"
+      },
+      {
+       "t": "kineske burmutice",
+       "image": "images/objets/tabatiere.png"
+      }
+     ],
+     [
+      {
+       "t": "muzeji (artura)",
+       "image": "artura"
+      },
+      {
+       "t": "vrane",
+       "image": "images/objets/corbeau-okimono.png"
+      }
+     ],
+     [
+      {
+       "t": "pacovi ljubimci",
+       "image": "images/objets/rat-netsuke.png"
+      }
+     ],
+     [
+      {
+       "t": "emajlirane kutije",
+       "image": "images/objets/bonbonniere.png"
+      }
+     ]
+    ],
+    "question": "ne slažeš se?"
+   },
+   "el": {
+    "etages": [
+     [
+      {
+       "t": "διάβασμα",
+       "image": "images/objets/lunettes.png"
+      },
+      {
+       "t": "γράμματα",
+       "image": "images/objets/encrier-2.png"
+      },
+      {
+       "t": "πασιέντζα",
+       "image": "images/objets/carte-a-jouer.png"
+      },
+      {
+       "t": "σκάκι",
+       "image": "images/objets/dame-echecs.png"
+      }
+     ],
+     [
+      {
+       "t": "κλεψύδρες",
+       "image": "images/objets/sablier-2.png"
+      },
+      {
+       "t": "μικροσκόπια",
+       "image": "images/objets/microscope.png"
+      },
+      {
+       "t": "συλλογή χαρτών",
+       "image": "images/objets/carte-brodee.png"
+      },
+      {
+       "t": "κινέζικες ταμπακιέρες",
+       "image": "images/objets/tabatiere.png"
+      }
+     ],
+     [
+      {
+       "t": "μουσεία (artura)",
+       "image": "artura"
+      },
+      {
+       "t": "κοράκια",
+       "image": "images/objets/corbeau-okimono.png"
+      }
+     ],
+     [
+      {
+       "t": "κατοικίδιοι αρουραίοι",
+       "image": "images/objets/rat-netsuke.png"
+      }
+     ],
+     [
+      {
+       "t": "σμαλτωμένα κουτιά",
+       "image": "images/objets/bonbonniere.png"
+      }
+     ]
+    ],
+    "question": "διαφωνείς;"
+   },
+   "it": {
+    "etages": [
+     [
+      {
+       "t": "leggere",
+       "image": "images/objets/lunettes.png"
+      },
+      {
+       "t": "scrivere lettere",
+       "image": "images/objets/encrier-2.png"
+      },
+      {
+       "t": "solitario",
+       "image": "images/objets/carte-a-jouer.png"
+      },
+      {
+       "t": "scacchi",
+       "image": "images/objets/dame-echecs.png"
+      }
+     ],
+     [
+      {
+       "t": "clessidre",
+       "image": "images/objets/sablier-2.png"
+      },
+      {
+       "t": "microscopia",
+       "image": "images/objets/microscope.png"
+      },
+      {
+       "t": "collezionare mappe",
+       "image": "images/objets/carte-brodee.png"
+      },
+      {
+       "t": "tabacchiere cinesi",
+       "image": "images/objets/tabatiere.png"
+      }
+     ],
+     [
+      {
+       "t": "curiosità di museo (artura)",
+       "image": "artura"
+      },
+      {
+       "t": "corvi",
+       "image": "images/objets/corbeau-okimono.png"
+      }
+     ],
+     [
+      {
+       "t": "ratti domestici",
+       "image": "images/objets/rat-netsuke.png"
+      }
+     ],
+     [
+      {
+       "t": "scatole smaltate",
+       "image": "images/objets/bonbonniere.png"
+      }
+     ]
+    ],
+    "question": "non sei d'accordo?"
+   },
+   "de": {
+    "etages": [
+     [
+      {
+       "t": "Lesen",
+       "image": "images/objets/lunettes.png"
+      },
+      {
+       "t": "Briefe schreiben",
+       "image": "images/objets/encrier-2.png"
+      },
+      {
+       "t": "Patience",
+       "image": "images/objets/carte-a-jouer.png"
+      },
+      {
+       "t": "Schach",
+       "image": "images/objets/dame-echecs.png"
+      }
+     ],
+     [
+      {
+       "t": "Sanduhren",
+       "image": "images/objets/sablier-2.png"
+      },
+      {
+       "t": "Mikroskopie",
+       "image": "images/objets/microscope.png"
+      },
+      {
+       "t": "Karten sammeln",
+       "image": "images/objets/carte-brodee.png"
+      },
+      {
+       "t": "chinesische Tabakdosen",
+       "image": "images/objets/tabatiere.png"
+      }
+     ],
+     [
+      {
+       "t": "Museen (artura)",
+       "image": "artura"
+      },
+      {
+       "t": "Krähen",
+       "image": "images/objets/corbeau-okimono.png"
+      }
+     ],
+     [
+      {
+       "t": "Ratten halten",
+       "image": "images/objets/rat-netsuke.png"
+      }
+     ],
+     [
+      {
+       "t": "Emaildosen",
+       "image": "images/objets/bonbonniere.png"
+      }
+     ]
+    ],
+    "question": "Einspruch?"
+   },
+   "lv": {
+    "etages": [
+     [
+      {
+       "t": "lasīšana",
+       "image": "images/objets/lunettes.png"
+      },
+      {
+       "t": "vēstuļu rakstīšana",
+       "image": "images/objets/encrier-2.png"
+      },
+      {
+       "t": "pasjanss",
+       "image": "images/objets/carte-a-jouer.png"
+      },
+      {
+       "t": "šahs",
+       "image": "images/objets/dame-echecs.png"
+      }
+     ],
+     [
+      {
+       "t": "smilšu pulksteņi",
+       "image": "images/objets/sablier-2.png"
+      },
+      {
+       "t": "mikroskopija",
+       "image": "images/objets/microscope.png"
+      },
+      {
+       "t": "karšu vākšana",
+       "image": "images/objets/carte-brodee.png"
+      },
+      {
+       "t": "ķīniešu pudelītes",
+       "image": "images/objets/tabatiere.png"
+      }
+     ],
+     [
+      {
+       "t": "muzeju fakti (artura)",
+       "image": "artura"
+      },
+      {
+       "t": "vārnas",
+       "image": "images/objets/corbeau-okimono.png"
+      }
+     ],
+     [
+      {
+       "t": "mājas žurkas",
+       "image": "images/objets/rat-netsuke.png"
+      }
+     ],
+     [
+      {
+       "t": "emaljas kārbiņas",
+       "image": "images/objets/bonbonniere.png"
+      }
+     ]
+    ],
+    "question": "nepiekrīti?"
+   },
+   "pt-BR": {
+    "etages": [
+     [
+      {
+       "t": "leitura",
+       "image": "images/objets/lunettes.png"
+      },
+      {
+       "t": "escrever cartas",
+       "image": "images/objets/encrier-2.png"
+      },
+      {
+       "t": "paciência",
+       "image": "images/objets/carte-a-jouer.png"
+      },
+      {
+       "t": "xadrez",
+       "image": "images/objets/dame-echecs.png"
+      }
+     ],
+     [
+      {
+       "t": "ampulhetas",
+       "image": "images/objets/sablier-2.png"
+      },
+      {
+       "t": "microscopia",
+       "image": "images/objets/microscope.png"
+      },
+      {
+       "t": "colecionar mapas",
+       "image": "images/objets/carte-brodee.png"
+      },
+      {
+       "t": "rapé chinês",
+       "image": "images/objets/tabatiere.png"
+      }
+     ],
+     [
+      {
+       "t": "museus (artura)",
+       "image": "artura"
+      },
+      {
+       "t": "corvos",
+       "image": "images/objets/corbeau-okimono.png"
+      }
+     ],
+     [
+      {
+       "t": "ratos de estimação",
+       "image": "images/objets/rat-netsuke.png"
+      }
+     ],
+     [
+      {
+       "t": "caixinhas esmaltadas",
+       "image": "images/objets/bonbonniere.png"
+      }
+     ]
+    ],
+    "question": "discorda?"
+   },
+   "sk": {
+    "etages": [
+     [
+      {
+       "t": "čítanie",
+       "image": "images/objets/lunettes.png"
+      },
+      {
+       "t": "písanie listov",
+       "image": "images/objets/encrier-2.png"
+      },
+      {
+       "t": "pasians",
+       "image": "images/objets/carte-a-jouer.png"
+      },
+      {
+       "t": "šach",
+       "image": "images/objets/dame-echecs.png"
+      }
+     ],
+     [
+      {
+       "t": "presýpacie hodiny",
+       "image": "images/objets/sablier-2.png"
+      },
+      {
+       "t": "mikroskopia",
+       "image": "images/objets/microscope.png"
+      },
+      {
+       "t": "zbieranie máp",
+       "image": "images/objets/carte-brodee.png"
+      },
+      {
+       "t": "čínske tabatierky",
+       "image": "images/objets/tabatiere.png"
+      }
+     ],
+     [
+      {
+       "t": "múzejné fakty (artura)",
+       "image": "artura"
+      },
+      {
+       "t": "vrany",
+       "image": "images/objets/corbeau-okimono.png"
+      }
+     ],
+     [
+      {
+       "t": "domáce potkany",
+       "image": "images/objets/rat-netsuke.png"
+      }
+     ],
+     [
+      {
+       "t": "smaltované škatuľky",
+       "image": "images/objets/bonbonniere.png"
+      }
+     ]
+    ],
+    "question": "nesúhlasíš?"
+   },
+   "hr": {
+    "etages": [
+     [
+      {
+       "t": "čitanje",
+       "image": "images/objets/lunettes.png"
+      },
+      {
+       "t": "pisanje pisama",
+       "image": "images/objets/encrier-2.png"
+      },
+      {
+       "t": "pasijans",
+       "image": "images/objets/carte-a-jouer.png"
+      },
+      {
+       "t": "šah",
+       "image": "images/objets/dame-echecs.png"
+      }
+     ],
+     [
+      {
+       "t": "pješčani satovi",
+       "image": "images/objets/sablier-2.png"
+      },
+      {
+       "t": "mikroskopija",
+       "image": "images/objets/microscope.png"
+      },
+      {
+       "t": "skupljanje karata",
+       "image": "images/objets/carte-brodee.png"
+      },
+      {
+       "t": "kineske burmutice",
+       "image": "images/objets/tabatiere.png"
+      }
+     ],
+     [
+      {
+       "t": "muzeji (artura)",
+       "image": "artura"
+      },
+      {
+       "t": "vrane",
+       "image": "images/objets/corbeau-okimono.png"
+      }
+     ],
+     [
+      {
+       "t": "štakori ljubimci",
+       "image": "images/objets/rat-netsuke.png"
+      }
+     ],
+     [
+      {
+       "t": "emajlirane kutije",
+       "image": "images/objets/bonbonniere.png"
+      }
+     ]
+    ],
+    "question": "ne slažeš se?"
+   }
+  }
+ ]
+}

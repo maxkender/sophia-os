@@ -55,7 +55,8 @@ export const COMMENT_CA_MARCHE = [
 ];
 
 /** 0592 : pour un posteur payé par Ruul, le bonus part avec sa paie Ruul (jamais Upwork). */
-export const BONUS_RUUL = "Your $10 bonus is paid with your weekly Ruul payment, the Monday after your friend completes their first full week of posts. Nothing to do.";
+// 02/12 (Max) : plus de paie Ruul chaque lundi (minimum de 50 € par paiement) : le bonus part avec le paiement suivant.
+export const BONUS_RUUL = "Your $10 bonus is added to your next Ruul payment once your friend completes their first full week of posts. Nothing to do.";
 
 export const AMI_RUUL = "Your friend doesn't need any freelancing account: they apply directly with the link we email them.";
 

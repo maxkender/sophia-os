@@ -1,0 +1,63 @@
+{
+ "source_id": "am-o568",
+ "type_bleo": "declinaison",
+ "parent_contenu_id": "eee2fda0-73f4-460d-969e-14db88840499",
+ "titre": "Don't you dare make these mistakes in your 20s #men #20s #mistakes #advice #life",
+ "musique_titre": "the sopranos audio",
+ "musique_url": "https://www.tiktok.com/music/the-sopranos-audio-7454354398911744814",
+ "inspirations": [
+  "eee2fda0-73f4-460d-969e-14db88840499"
+ ],
+ "notes": "cta C. CTA : A = conseil « use a micro-learning app like the Sophia app », dernier item ; B = 1re personne, dernier item ; C = un item parmi d'autres au milieu, « on the Sophia app ». BLEO, 03/12. Déclinaison G1 de la ligne 97 de la boîte (parent eee2fda0, @millyjhino). Accroche du parent mot pour mot. Même format : une erreur par slide + une ligne. Items neufs, aucun du parent. reference_url du parent (1, 2, 3, 5, 6, 8 à 10) vérifiées en 200. Toute la banque, sans tri de fond (Adrien, 17/11) ; images neuves (aucune déjà livrée par le podz, aucune partagée avec un autre post du jour) ; slide Sophia sans personne.  Angle de placement du label (node ../angle.mjs, 03/12) appliqué à la slide Sophia — habitudes/transformation : apprendre, une des habitudes qui le changent.",
+ "slides": [
+  {
+   "position": 1,
+   "media_id": "bd9dd2dd",
+   "texte_overlay": "Don't you dare make these\nmistakes in your 20s",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7554893690653773067/1.jpg"
+  },
+  {
+   "position": 2,
+   "media_id": "1c4dd5e8",
+   "texte_overlay": "1. Financing a car you can't afford",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7554893690653773067/2.jpg"
+  },
+  {
+   "position": 3,
+   "media_id": "6eef2ecb",
+   "texte_overlay": "2. Staying up for nothing",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7554893690653773067/3.jpg"
+  },
+  {
+   "position": 4,
+   "media_id": "590e7a62",
+   "texte_overlay": "3. Keeping friends who drag you down",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7554893690653773067/5.jpg"
+  },
+  {
+   "position": 5,
+   "media_id": "bd35aaca",
+   "texte_overlay": "4. Skipping the gym for years",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7554893690653773067/6.jpg"
+  },
+  {
+   "position": 6,
+   "media_id": "7e0d8542",
+   "texte_overlay": "5. Stopping learning after school\n\nThe habit that changes a man is a daily lesson.",
+   "texte_sophia": "5. Stopping learning after school\n\nI do a daily lesson on the Sophia app.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7554893690653773067/8.jpg"
+  },
+  {
+   "position": 7,
+   "media_id": "1b605d45",
+   "texte_overlay": "6. Staying in a job that teaches you nothing",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7554893690653773067/9.jpg"
+  },
+  {
+   "position": 8,
+   "media_id": "32ce0334",
+   "texte_overlay": "7. Ignoring your parents' calls",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7554893690653773067/10.jpg"
+  }
+ ]
+}

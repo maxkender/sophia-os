@@ -1,0 +1,430 @@
+{
+ "id": "at-040",
+ "style": "objets",
+ "source": {
+  "url": "https://www.tiktok.com/@hannah.run5/photo/7704323080578993441",
+  "vues": 27400,
+  "publie_le": "2026-11-04",
+  "accroche": "les mythes de la course à pied"
+ },
+ "titre": {
+  "en": "running myths do and don’ts",
+  "fr": "mythes running : les do & don’ts",
+  "de": "laufmythen: die do & don’ts",
+  "it": "miti della corsa: i do & don’ts",
+  "es-419": "mitos del running: los do & don’ts",
+  "hu": "futómítoszok: a do & don’ts",
+  "ro": "mituri în alergare: do & don’ts",
+  "tr": "koşu mitleri: do & don’ts",
+  "el": "μύθοι του τρεξίματος: τα do & don’ts"
+ },
+ "legendes": {
+  "en": "#running #runningmyths #runningtips #girlswhorun #beginnerrunner",
+  "fr": "#courseapied #mythes #running #conseil #girlswhorun",
+  "de": "#laufen #running #lauftipps #girlswhorun #läuferin",
+  "it": "#corsa #running #consiglirunning #girlswhorun #correre",
+  "es-419": "#correr #running #tipsderunning #girlswhorun #runner",
+  "hu": "#futás #running #futótippek #girlswhorun #futóedzés",
+  "ro": "#alergare #running #sfaturi #girlswhorun #alergat",
+  "tr": "#koşu #running #koşuipuçları #girlswhorun #koşucu",
+  "el": "#τρέξιμο #running #runningtips #girlswhorun #τρέχω"
+ },
+ "musique": {
+  "titre": "Housewife",
+  "url": "https://www.tiktok.com/music/housewife-7697010651306838068"
+ },
+ "notes": "Original tiré de leur « les mythes de la course à pied » (@hannah.run5, 27 k : lent c'est parfait, 20 min suffisent, glucides = énergie, la sueur ne mesure rien, le confort avant le prix), au format do & don'ts de leur tube, style `objets`. Objet neuf : tortue ; couverture : coureuse-hiver. Carte Calyra au milieu des « Do » de la slide 3 (la cuisine). Vignette Calyra : la carte calories et macros (libellés traduits) et le logo en pastille, légende sur les macros. Pas d'angle de placement (relevé du 03/12). Livré dans les 9 langues.",
+ "slides": [
+  {
+   "type": "couverture",
+   "image": "images/objets/coureuse-hiver.png",
+   "en": {
+    "titre": "running myths\ndo and don’ts"
+   },
+   "fr": {
+    "titre": "mythes running :\nles do & don’ts"
+   },
+   "de": {
+    "titre": "laufmythen:\ndie do & don’ts"
+   },
+   "it": {
+    "titre": "miti della corsa:\ni do & don’ts"
+   },
+   "es-419": {
+    "titre": "mitos del running:\nlos do & don’ts"
+   },
+   "hu": {
+    "titre": "futómítoszok:\na do & don’ts"
+   },
+   "ro": {
+    "titre": "mituri în alergare:\ndo & don’ts"
+   },
+   "tr": {
+    "titre": "koşu mitleri:\ndo & don’ts"
+   },
+   "el": {
+    "titre": "μύθοι του τρεξίματος:\nτα do & don’ts"
+   }
+  },
+  {
+   "type": "dodont",
+   "do": [
+    "images/objets/tortue.png",
+    "images/objets/montre.png",
+    "images/objets/tapis-yoga.png"
+   ],
+   "dont": [
+    "images/objets/chrono.png",
+    "images/objets/reveil.png"
+   ],
+   "en": {
+    "titre": "the runs",
+    "do": [
+     "slow is\njust fine",
+     "20 min\nis enough",
+     "stretch after"
+    ],
+    "dont": [
+     "fast\nevery time",
+     "running\nevery day"
+    ]
+   },
+   "fr": {
+    "titre": "les sorties",
+    "do": [
+     "lent, c’est\nparfait",
+     "20 min,\nça suffit",
+     "s’étirer après"
+    ],
+    "dont": [
+     "courir vite\nà chaque fois",
+     "courir\ntous les jours"
+    ]
+   },
+   "de": {
+    "titre": "die läufe",
+    "do": [
+     "langsam\nist super",
+     "20 min\nreichen",
+     "danach dehnen"
+    ],
+    "dont": [
+     "immer vollgas",
+     "jeden tag\nlaufen"
+    ]
+   },
+   "it": {
+    "titre": "le corse",
+    "do": [
+     "lento\nva benissimo",
+     "20 minuti\nbastano",
+     "allungarsi\ndopo"
+    ],
+    "dont": [
+     "sempre\na tutta",
+     "correre\nogni giorno"
+    ]
+   },
+   "es-419": {
+    "titre": "las salidas",
+    "do": [
+     "lento\nestá perfecto",
+     "20 min\nbastan",
+     "estirar\nal final"
+    ],
+    "dont": [
+     "siempre\na tope",
+     "correr\ntodos los días"
+    ]
+   },
+   "hu": {
+    "titre": "a futások",
+    "do": [
+     "a lassú\nis tökéletes",
+     "20 perc\nelég",
+     "nyújtás utána"
+    ],
+    "dont": [
+     "mindig\ngyorsan",
+     "futás\nminden nap"
+    ]
+   },
+   "ro": {
+    "titre": "alergările",
+    "do": [
+     "încet e\nperfect",
+     "20 de minute\najung",
+     "stretching\ndupă"
+    ],
+    "dont": [
+     "mereu\nla maximum",
+     "alergat\nîn fiecare zi"
+    ]
+   },
+   "tr": {
+    "titre": "koşular",
+    "do": [
+     "yavaş olmak\ngayet iyi",
+     "20 dakika\nyeter",
+     "sonra esneme"
+    ],
+    "dont": [
+     "her seferinde\nhızlı",
+     "her gün\nkoşmak"
+    ]
+   },
+   "el": {
+    "titre": "οι έξοδοι",
+    "do": [
+     "το αργό\nείναι τέλειο",
+     "20 λεπτά\nφτάνουν",
+     "διατάσεις μετά"
+    ],
+    "dont": [
+     "πάντα\nγρήγορα",
+     "τρέξιμο\nκάθε μέρα"
+    ]
+   }
+  },
+  {
+   "type": "dodont",
+   "do": [
+    "images/objets/pates.png",
+    "calyra",
+    "images/objets/yaourt.png"
+   ],
+   "dont": [
+    "images/objets/assiette-vide.png",
+    "images/objets/serviette.png"
+   ],
+   "en": {
+    "titre": "the kitchen",
+    "do": [
+     "carbs\nare fuel",
+     "your macros in\nthe calyra app",
+     "protein after"
+    ],
+    "dont": [
+     "zero carbs",
+     "sweat means\nfat burned"
+    ]
+   },
+   "fr": {
+    "titre": "la cuisine",
+    "do": [
+     "les glucides =\nde l’énergie",
+     "tes macros via\nl’appli calyra",
+     "des protéines\nen récup"
+    ],
+    "dont": [
+     "zéro glucide",
+     "transpirer =\nbrûler du gras"
+    ]
+   },
+   "de": {
+    "titre": "die küche",
+    "do": [
+     "carbs\nsind energie",
+     "makros in der\ncalyra-app",
+     "eiweiß danach"
+    ],
+    "dont": [
+     "null carbs",
+     "schweiß =\nfettabbau"
+    ]
+   },
+   "it": {
+    "titre": "la cucina",
+    "do": [
+     "i carboidrati\nsono energia",
+     "i tuoi macro\nnell’app calyra",
+     "proteine dopo"
+    ],
+    "dont": [
+     "zero carbo",
+     "sudore =\nmeno grasso"
+    ]
+   },
+   "es-419": {
+    "titre": "la cocina",
+    "do": [
+     "los carbos\nson energía",
+     "tus macros en\nla app calyra",
+     "proteína\ndespués"
+    ],
+    "dont": [
+     "cero carbos",
+     "sudar =\nquemar grasa"
+    ]
+   },
+   "hu": {
+    "titre": "a konyha",
+    "do": [
+     "szénhidrát\n= energia",
+     "makrók a\ncalyra\nalkalmazásban",
+     "fehérje utána"
+    ],
+    "dont": [
+     "nulla\nszénhidrát",
+     "izzadás =\nzsírégetés"
+    ]
+   },
+   "ro": {
+    "titre": "bucătăria",
+    "do": [
+     "carbohidrații\n= energie",
+     "macro-urile în\naplicația\ncalyra",
+     "proteine după"
+    ],
+    "dont": [
+     "zero carbo",
+     "transpirație =\ngrăsime arsă"
+    ]
+   },
+   "tr": {
+    "titre": "mutfak",
+    "do": [
+     "karbonhidrat\n= enerji",
+     "makrolar\ncalyra\nuygulamasında",
+     "sonra protein"
+    ],
+    "dont": [
+     "sıfır\nkarbonhidrat",
+     "ter =\nyağ yakımı"
+    ]
+   },
+   "el": {
+    "titre": "η κουζίνα",
+    "do": [
+     "υδατάνθρακες\n= ενέργεια",
+     "τα macros σου\nστην εφαρμογή\ncalyra",
+     "πρωτεΐνη μετά"
+    ],
+    "dont": [
+     "μηδέν\nυδατάνθρακες",
+     "ιδρώτας =\nκάψιμο λίπους"
+    ]
+   }
+  },
+  {
+   "type": "dodont",
+   "do": [
+    "images/objets/chaussures.png",
+    "images/objets/ecouteurs.png",
+    "images/objets/gourde.png"
+   ],
+   "dont": [
+    "images/objets/bouillotte.png",
+    "images/objets/boite-chaussures.png"
+   ],
+   "en": {
+    "titre": "the gear",
+    "do": [
+     "comfort\nover price",
+     "a playlist\nyou love",
+     "water\nclose by"
+    ],
+    "dont": [
+     "no pain,\nno gain",
+     "the priciest\nshoes"
+    ]
+   },
+   "fr": {
+    "titre": "l’équipement",
+    "do": [
+     "le confort\navant le prix",
+     "une playlist\nque tu aimes",
+     "de l’eau\nà portée"
+    ],
+    "dont": [
+     "« no pain,\nno gain »",
+     "des baskets\nhors de prix"
+    ]
+   },
+   "de": {
+    "titre": "die ausrüstung",
+    "do": [
+     "komfort\nvor preis",
+     "playlist,\ndie du liebst",
+     "wasser\ngriffbereit"
+    ],
+    "dont": [
+     "„no pain,\nno gain“",
+     "die teuersten\nschuhe"
+    ]
+   },
+   "it": {
+    "titre": "l’attrezzatura",
+    "do": [
+     "la comodità\nprima di tutto",
+     "una playlist\nche ami",
+     "acqua\na portata"
+    ],
+    "dont": [
+     "«no pain,\nno gain»",
+     "scarpe\ncarissime"
+    ]
+   },
+   "es-419": {
+    "titre": "el equipo",
+    "do": [
+     "lo cómodo\nprimero",
+     "una playlist\nque ames",
+     "agua\na la mano"
+    ],
+    "dont": [
+     "«no pain,\nno gain»",
+     "los tenis\nmás caros"
+    ]
+   },
+   "hu": {
+    "titre": "a felszerelés",
+    "do": [
+     "kényelem\naz ár előtt",
+     "kedvenc\nzenéd",
+     "víz kéznél"
+    ],
+    "dont": [
+     "„no pain,\nno gain”",
+     "a legdrágább\ncipő"
+    ]
+   },
+   "ro": {
+    "titre": "echipamentul",
+    "do": [
+     "confort,\nnu preț",
+     "muzica\nta preferată",
+     "apă\nla îndemână"
+    ],
+    "dont": [
+     "„no pain,\nno gain”",
+     "pantofi\nfoarte scumpi"
+    ]
+   },
+   "tr": {
+    "titre": "ekipman",
+    "do": [
+     "fiyattan önce\nkonfor",
+     "sevdiğin\nbir liste",
+     "su hep\nyanında"
+    ],
+    "dont": [
+     "“no pain,\nno gain”",
+     "en pahalı\nayakkabı"
+    ]
+   },
+   "el": {
+    "titre": "ο εξοπλισμός",
+    "do": [
+     "άνεση\nπριν την τιμή",
+     "μουσική\nπου αγαπάς",
+     "νερό\nπάντα κοντά"
+    ],
+    "dont": [
+     "«no pain,\nno gain»",
+     "τα πιο ακριβά\nπαπούτσια"
+    ]
+   }
+  }
+ ]
+}

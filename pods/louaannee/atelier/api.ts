@@ -12,9 +12,11 @@ export const POD = "remakes_louaannee";
  * sains (« INSPI SNACKS HEALTHY ») avec un compteur de calories en photo (Ora) sur sa dernière slide ; et depuis le
  * 01/12 (Adrien : « rajoute ce compte sur le podz qui met des photos de bouffe avant une dernière page sur Calyra »)
  * @thatgirlvaultco (en anglais, 14,2 k abonnés), ses « healthy alternatives for your cravings » (3,9 M vues) : une envie
- * en haut, son alternative saine en bas, en texte de TikTok ; chez nous, une page Calyra ajoutée à la fin.
+ * en haut, son alternative saine en bas, en texte de TikTok ; chez nous, une page Calyra ajoutée à la fin. Depuis le 02/12
+ * (demande du 02/12 : « utilise ce compte comme référence aussi ») @visionboards4u (en anglais, 40,6 k abonnés) : « best foods for
+ * weight loss » (1,4 M, trois plats par slide) et « healthy snack inspo » (11,8 M, ingrédients de marque à effacer).
  */
-export const COMPTES_SOURCE = ["louaannee_healthy", "thatgirlvaultco"] as const;
+export const COMPTES_SOURCE = ["louaannee_healthy", "thatgirlvaultco", "visionboards4u"] as const;
 /** L'appli servie : Calyra (compteur de calories et de macros en photo), id du catalogue de l'OS. */
 export const APPLICATION = { slug: "calyra", id: "00000000-0000-4000-8000-000000000006", nom: "Calyra" } as const;
 /**

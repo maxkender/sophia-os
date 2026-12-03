@@ -1,0 +1,138 @@
+{
+ "id": "dr-090",
+ "format": "liste",
+ "source": {
+  "url": "https://www.tiktok.com/@dorian.frog/photo/7694420862384016660",
+  "vues": 205800,
+  "publie_le": "2026-10-08",
+  "accroche": "5 niche skills that'll boost your superiority complex"
+ },
+ "titre": {
+  "en": "5 underrated skills that make you more interesting",
+  "pt-BR": "5 habilidades que te deixam mais interessante",
+  "nl": "5 onderschatte skills die je meteen interessanter maken"
+ },
+ "legendes": {
+  "en": "#niche #skills #selfimprovement #lockedin",
+  "pt-BR": "#habilidades #autodesenvolvimento #aprender #dicas",
+  "nl": "#skills #zelfontwikkeling #leren #tips"
+ },
+ "musique": {
+  "titre": "original sound - mel - mel",
+  "url": "https://www.tiktok.com/music/original-sound-7430692417982057249"
+ },
+ "notes": "Déclinaison G2 de dr-054 : accroche reformulée (« underrated skills that instantly make you more interesting »), autres compétences. Angle de placement du 02/12 appliqué (liste de conseils) : l'item Sophia devient le conseil « Knowing more » (« Knowledge is what makes you understand others… a general knowledge app »), au 3e rang sur 5 avec le téléphone (AGENT.md : jamais le premier ni le dernier, pas de numéro dans son format). Images de la banque. En, pt-BR, nl ; une couverture par langue.",
+ "slides": [
+  {
+   "type": "couverture",
+   "en": {
+    "titre": "5 underrated skills that make you more interesting",
+    "image": "images/cerveau-36.jpg",
+    "legende": "(all free)"
+   },
+   "pt-BR": {
+    "titre": "5 habilidades que te deixam mais interessante",
+    "image": "images/cerveau-38.jpg",
+    "legende": "(todas grátis)"
+   },
+   "nl": {
+    "titre": "5 onderschatte skills die je meteen interessanter maken",
+    "image": "images/cerveau-40.jpg",
+    "legende": "(allemaal gratis)"
+   }
+  },
+  {
+   "type": "item",
+   "en": {
+    "titre": "Reading a map without your phone",
+    "texte": "find north, match two landmarks to the map, and you'll never panic when the battery dies",
+    "image": "images/objets/boussole.png"
+   },
+   "pt-BR": {
+    "titre": "Ler um mapa sem celular",
+    "texte": "ache o norte, combine dois pontos de referência com o mapa e você nunca mais entra em pânico quando a bateria acaba",
+    "image": "images/objets/boussole.png"
+   },
+   "nl": {
+    "titre": "Kaartlezen zonder telefoon",
+    "texte": "zoek het noorden, koppel twee herkenningspunten aan de kaart en je raakt nooit meer in paniek als je batterij leeg is",
+    "image": "images/objets/boussole.png"
+   }
+  },
+  {
+   "type": "item",
+   "en": {
+    "titre": "Telling a story in 30 seconds",
+    "texte": "start at the moment things went wrong, not with the background. a fact inside a short story is what people remember",
+    "image": "images/conversation.jpg"
+   },
+   "pt-BR": {
+    "titre": "Contar uma história em 30 segundos",
+    "texte": "comece no momento em que deu errado, não pelo contexto. um fato dentro de uma história curta é o que as pessoas lembram",
+    "image": "images/conversation.jpg"
+   },
+   "nl": {
+    "titre": "Een verhaal in 30 seconden",
+    "texte": "begin bij het moment dat het misging, niet bij de achtergrond. een feit in een kort verhaal is wat mensen onthouden",
+    "image": "images/conversation.jpg"
+   }
+  },
+  {
+   "type": "item",
+   "app": "sophia",
+   "en": {
+    "titre": "Knowing more",
+    "texte": "knowledge is what makes you understand others. there's no magic trick, but reading a few short courses on sophia, a general knowledge app, really helps",
+    "telephone": "accueil"
+   },
+   "pt-BR": {
+    "titre": "Saber mais",
+    "texte": "conhecimento é o que faz você entender os outros. não tem fórmula mágica, mas ler alguns cursos curtos no sophia, um app de cultura geral, ajuda muito",
+    "telephone": "accueil"
+   },
+   "nl": {
+    "titre": "Meer weten",
+    "texte": "kennis is wat je helpt anderen te begrijpen. er is geen wondermiddel, maar een paar korte cursussen lezen op sophia, een app voor algemene kennis, helpt echt",
+    "telephone": "accueil"
+   }
+  },
+  {
+   "type": "item",
+   "en": {
+    "titre": "Three dishes from memory",
+    "texte": "one breakfast, one pasta, one dish you can serve to guests. no recipe, no phone",
+    "image": "images/planche-oignon.jpg"
+   },
+   "pt-BR": {
+    "titre": "Três pratos de cabeça",
+    "texte": "um café da manhã, uma massa e um prato pra servir visita. sem receita, sem celular",
+    "image": "images/planche-oignon.jpg"
+   },
+   "nl": {
+    "titre": "Drie gerechten uit je hoofd",
+    "texte": "één ontbijt, één pasta en één gerecht voor gasten. zonder recept, zonder telefoon",
+    "image": "images/planche-oignon.jpg"
+   }
+  },
+  {
+   "type": "item",
+   "en": {
+    "titre": "Remembering birthdays",
+    "texte": "add them to your calendar the moment you hear them. nobody forgets the person who remembered",
+    "image": "images/gateau-bougies.jpg"
+   },
+   "pt-BR": {
+    "titre": "Lembrar aniversários",
+    "texte": "coloque na agenda assim que ouvir. ninguém esquece quem lembrou",
+    "image": "images/gateau-bougies.jpg"
+   },
+   "nl": {
+    "titre": "Verjaardagen onthouden",
+    "texte": "zet ze in je agenda zodra je ze hoort. niemand vergeet wie het onthield",
+    "image": "images/gateau-bougies.jpg"
+   }
+  }
+ ],
+ "type_bleo": "declinaison",
+ "parent_contenu_id": "2280f640-85f2-4a5e-bd60-85c98aa2d10c"
+}

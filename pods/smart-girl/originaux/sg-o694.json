@@ -1,0 +1,50 @@
+{
+ "source_id": "sg-o694",
+ "type_bleo": "full_test",
+ "titre": "the oldest recipes in the world #history #food #recipes #smartgirl #ancient",
+ "musique_titre": "salvatore",
+ "musique_url": "https://www.tiktok.com/music/salvatore-7287171432126532384",
+ "inspirations": [
+  "577cae13-0359-486e-ac83-6c2d0d347df6"
+ ],
+ "notes": "cta B. Full test 4/14 (la jauge en demande 14 sur 37) : accroche jamais faite chez nous (« recipes » absent des accroches du label et de nos originaux). Angle de placement appliqué. Accroches écrites : « the oldest recipes in the world » (retenue : cuisine + histoire), « ancient food » (écartée : vague), « what romans ate » (écartée : proche de la vie à Rome déjà faite). Faits vérifiés : les tablettes babyloniennes de Yale (vers 1750 av. J.-C., des ragoûts), l'« Hymne à Ninkasi » (une recette de bière sumérienne en poème), le livre d'Apicius (recettes romaines), « The Forme of Cury » (vers 1390, les cuisiniers de Richard II), le pain des boulangeries égyptiennes. Sophia au milieu (cta B). CTA : cta A = dernier item, à la première personne ; cta B = au milieu du deck, sur un fait ou une histoire ; cta C = l'appli comme rituel à la place du scroll (« an app like Sophia »). Le texte de base ne cite jamais Sophia ; la version Sophia est dans texte_sophia.",
+ "slides": [
+  {
+   "position": 1,
+   "media_id": "54a82bba",
+   "texte_overlay": "the oldest recipes in the world",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7669401402870877460/1.jpg"
+  },
+  {
+   "position": 2,
+   "media_id": "e0e845bc",
+   "texte_overlay": "babylon, around 1750 bc\n\nstews written on clay tablets.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7669401402870877460/2.jpg"
+  },
+  {
+   "position": 3,
+   "media_id": "c17ff941",
+   "texte_overlay": "sumer\n\na beer recipe, written as\na hymn to a goddess.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7669401402870877460/3.jpg"
+  },
+  {
+   "position": 4,
+   "media_id": "73e02266",
+   "texte_overlay": "ancient rome\n\na whole cookbook, signed apicius.",
+   "texte_sophia": "a roman cookbook, signed apicius. i read\nabout it on an app like Sophia.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7669401402870877460/4.jpg"
+  },
+  {
+   "position": 5,
+   "media_id": "d5e39d46",
+   "texte_overlay": "england, around 1390\n\nthe royal cooks wrote theirs down.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7669401402870877460/5.jpg"
+  },
+  {
+   "position": 6,
+   "media_id": "bb40265f",
+   "texte_overlay": "which one would you taste?",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7669401402870877460/6.jpg"
+  }
+ ]
+}

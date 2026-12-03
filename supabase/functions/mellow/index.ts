@@ -30,6 +30,9 @@
  *       03/12 : quand le parcours Mellow est allumé (reglages.mellow_parcours = "on" ; fonction ruul, action « parcours »,
  *       0930), cette action ne fait plus rien : le parcours relance l'étape Mellow (une seule voix par posteur).
  *
+ *   POST { action: "annonce", cle, objet, corps, poster_ids?, limite?, executer? }   admin : un email d'annonce, une fois,
+ *       à chaque invité Mellow (hors US, actif, sans STOP), traduit dans sa langue. Sans executer : aperçu.
+ *
  * Les identifiants (MELLOW_USERNAME, MELLOW_PASSWORD) et le jeton ne sortent jamais d'ici.
  */
 import { ErreurMellow } from "../_shared/mellow_api.ts";
@@ -333,6 +336,75 @@ async function relances(corps: Record<string, unknown>) {
   return { ok: true, simulation: !executer, ...bilan };
 }
 
+/**
+ * 03/12 (Max) : un email d'annonce, une fois, à chaque posteur invité sur Mellow (hors US, actif, sans STOP), dans sa
+ * langue. { cle, objet, corps ({prenom}), poster_ids?, limite? (120), executer? }. Sans executer : l'aperçu (combien,
+ * le texte anglais). Chaque envoi est noté dans mellow_evenements (empreinte « annonce:cle:poster ») : jamais deux fois.
+ */
+async function annonce(corps: Record<string, unknown>) {
+  const cle = String(corps.cle ?? "").trim();
+  const objet = String(corps.objet ?? "").trim();
+  const texte = String(corps.corps ?? "").trim();
+  if (!/^[a-z0-9_:-]{3,60}$/i.test(cle) || !objet || !texte) return { ok: false, error: "cle, objet et corps requis" };
+  const executer = corps.executer === true;
+  const limite = Math.min(Math.max(Number(corps.limite ?? 120) || 120, 1), 200);
+  let q = supabase.from("mellow_posteurs").select("poster_id, email").not("invite_at", "is", null);
+  if (Array.isArray(corps.poster_ids)) q = q.in("poster_id", corps.poster_ids.map(String));
+  const { data: suivis, error } = await q;
+  if (error) throw new Error(error.message);
+  const liste = (suivis ?? []) as { poster_id: string; email: string }[];
+  const ids = liste.map((s) => s.poster_id);
+  const [profils, hubs, faits] = await Promise.all([
+    parLots<{ id: string; prenom: string | null; canal_paie: string | null; is_active: boolean; ruul_jeton: string | null }>(ids, (lot) =>
+      supabase.from("profiles").select("id, prenom, canal_paie, is_active, ruul_jeton").in("id", lot)),
+    parLots<{ profile_id: string; pays_code: string | null }>(ids, (lot) => supabase.from("hub_posteurs").select("profile_id, pays_code").in("profile_id", lot)),
+    parLots<{ empreinte: string }>(ids.map((id) => `annonce:${cle}:${id}`), (lot) =>
+      supabase.from("mellow_evenements").select("empreinte").in("empreinte", lot)),
+  ]);
+  const profil = new Map(profils.map((p) => [p.id, p]));
+  const pays = new Map(hubs.map((h) => [h.profile_id, String(h.pays_code ?? "").toUpperCase()]));
+  const deja = new Set(faits.map((f) => f.empreinte));
+  const bilan = { invites: liste.length, a_envoyer: 0, envoyes: 0, ignores: {} as Record<string, number>, erreurs: [] as { poster_id: string; erreur: string }[] };
+  const ignorer = (r: string) => (bilan.ignores[r] = (bilan.ignores[r] ?? 0) + 1);
+  const retenus: { poster_id: string; email: string; prenom: string | null; jeton: string | null }[] = [];
+  for (const s of liste) {
+    const p = profil.get(s.poster_id);
+    if (deja.has(`annonce:${cle}:${s.poster_id}`)) { ignorer("déjà envoyé"); continue; }
+    if (!p?.is_active) { ignorer("inactif"); continue; }
+    if (!["ruul", "mellow"].includes(String(p.canal_paie))) { ignorer("autre canal de paie"); continue; }
+    if (pays.get(s.poster_id) === "US") { ignorer("US (reste sur Ruul)"); continue; }
+    if (!s.email || adresseDeConnexion(s.email)) { ignorer("pas d'adresse perso"); continue; }
+    retenus.push({ poster_id: s.poster_id, email: s.email, prenom: p.prenom, jeton: p.ruul_jeton });
+  }
+  bilan.a_envoyer = retenus.length;
+  if (!executer) return { ok: true, simulation: true, ...bilan, objet, corps: texte };
+  if (await bloquer(supabase, { fonction: "mellow", action: "annonce" })) return { ok: false, error: PAUSE };
+  for (const r of retenus.slice(0, limite)) {
+    const { data: stop } = await supabase.rpc("ne_plus_contacter_bloque", { p_poster: r.poster_id });
+    if (stop === true) { ignorer("STOP / ne plus contacter"); continue; }
+    const prenom = (r.prenom ?? "").trim() || "there";
+    const lienStop = r.jeton ? `${URL_RUUL}?stop=${r.jeton}` : OS_URL;
+    let erreur: string | null = null;
+    try {
+      const rendu = await emailTraduit(r.poster_id, { objet, corps: texte.replace(/\{prenom\}/g, prenom), lienStop }, [r.prenom, r.email]);
+      const e = await envoyerSuivi({ to: r.email, objet: rendu.objet, html: rendu.html, texte: rendu.texte, stop: lienStop, tags: ["mellow", "mellow_annonce"] });
+      if (!e.ok) erreur = String(e.erreur ?? "échec");
+    } catch (x) {
+      erreur = messageErreur(x);
+    }
+    if (erreur) {
+      bilan.erreurs.push({ poster_id: r.poster_id, erreur });
+      continue;
+    }
+    await supabase.from("mellow_evenements").insert({
+      empreinte: `annonce:${cle}:${r.poster_id}`, nom: "annonce_email", action: cle, poster_id: r.poster_id,
+      resultat: "envoye", recu_at: new Date().toISOString(), traite_at: new Date().toISOString(), corps: { objet },
+    });
+    bilan.envoyes++;
+  }
+  return { ok: true, simulation: false, ...bilan, restant: Math.max(retenus.length - limite, 0) };
+}
+
 /** L'email dans la langue du posteur (pays de son compte, sinon de sa candidature), comme les emails Ruul. */
 async function emailTraduit(posterId: string, e: { objet: string; corps: string; lienStop: string }, secrets: (string | null | undefined)[]) {
   const { data } = await supabase.rpc("email_langue_poster", { p_poster: posterId });
@@ -390,6 +462,8 @@ Deno.serve(async (request) => {
           : null;
         return json({ ok: true, freelancer_id: f.freelancerId ?? f.id ?? null, freelancer_uuid: f.uuid ?? null, lien });
       }
+      case "annonce":
+        return json(await annonce(corps));
       case "inviter":
         return json(await inviter(corps));
       case "inviter_nouveaux":

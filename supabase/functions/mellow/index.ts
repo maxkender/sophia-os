@@ -8,6 +8,13 @@
  *   POST { action: "code", code }   admin : connexion avec le code SMS de la double authentification ; le jeton de
  *       renouvellement (40 jours) est gardé chiffré dans Vault, puis « etat » est lu. Plus de SMS tant qu'il vit.
  *
+ *   POST { action: "inviter", poster_ids?, executer? }   admin : invite sur Mellow les posteurs Ruul actifs hors US
+ *       (mellow_candidats). Sans executer : aperçu seulement (personne n'est invité). executer ET poster_ids : ces
+ *       posteurs-là. executer sans poster_ids : tout le monde, seulement si reglages.mellow.invitations_actives (Max).
+ *       Mellow envoie lui-même l'email d'invitation (en anglais) ; un email déjà connu chez Mellow est rattaché.
+ *   POST { action: "sync" }   cron : relit la liste des freelances Mellow (500 par page) → mellow_posteurs
+ *       (inscrit, vérifié), et pour les inscrits pas encore complets, leurs infos fiscales (profil_complet).
+ *
  * Les identifiants (MELLOW_USERNAME, MELLOW_PASSWORD) et le jeton ne sortent jamais d'ici.
  */
 import { ErreurMellow } from "../_shared/mellow_api.ts";
@@ -58,6 +65,97 @@ async function etat() {
   };
 }
 
+interface Freelance {
+  id: number;
+  uuid: string;
+  email: string;
+  isVerified?: boolean;
+  isRegistered?: boolean;
+}
+
+async function reglage(): Promise<{ invitations_actives: boolean }> {
+  const { data } = await supabase.from("reglages").select("valeur").eq("cle", "mellow").maybeSingle();
+  const v = (data?.valeur ?? {}) as Record<string, unknown>;
+  return { invitations_actives: v.invitations_actives === true };
+}
+
+async function inviter(corps: Record<string, unknown>) {
+  const { data, error } = await supabase.rpc("mellow_candidats");
+  if (error) throw new Error(error.message);
+  let candidats = (data ?? []) as { poster_id: string; email: string; prenom: string | null; nom: string | null; pays: string | null }[];
+  const ids = Array.isArray(corps.poster_ids) ? new Set(corps.poster_ids.map(String)) : null;
+  if (ids) candidats = candidats.filter((c) => ids.has(c.poster_id));
+  if (corps.executer !== true) {
+    return { ok: true, apercu: true, a_inviter: candidats.length, exemples: candidats.slice(0, 5).map((c) => ({ poster_id: c.poster_id, pays: c.pays })) };
+  }
+  if (!ids && !(await reglage()).invitations_actives) {
+    return { ok: false, error: "invitations en masse éteintes (reglages.mellow.invitations_actives) : OK de Max requis" };
+  }
+  const res = { invites: 0, rattaches: 0, erreurs: [] as { poster_id: string; erreur: string }[] };
+  for (const c of candidats) {
+    let f: { uuid?: string; freelancerId?: number; id?: number } | null = null;
+    let rattache = false;
+    try {
+      f = await appelBrut("POST", "/customer/freelancers", {
+        email: c.email, firstName: c.prenom ?? undefined, lastName: c.nom ?? undefined, sendEmail: true, inEnglish: true,
+      }, coffre);
+    } catch (e) {
+      const m = messageErreur(e);
+      if (/already|exist/i.test(m)) {
+        try {
+          f = await appelBrut("GET", `/customer/freelancer-by-email/${encodeURIComponent(c.email)}`, undefined, coffre);
+          rattache = true;
+        } catch (e2) {
+          res.erreurs.push({ poster_id: c.poster_id, erreur: messageErreur(e2) });
+        }
+      } else res.erreurs.push({ poster_id: c.poster_id, erreur: m });
+    }
+    const ligne = {
+      poster_id: c.poster_id, email: c.email, invite_at: f ? new Date().toISOString() : null,
+      freelancer_uuid: f?.uuid ?? null, freelancer_id: f?.freelancerId ?? f?.id ?? null,
+      erreur: f ? null : res.erreurs.at(-1)?.erreur ?? null,
+    };
+    await supabase.from("mellow_posteurs").upsert(ligne, { onConflict: "poster_id" });
+    if (f) rattache ? res.rattaches++ : res.invites++;
+    await new Promise((r) => setTimeout(r, 300)); // 250 appels par minute au plus chez Mellow
+  }
+  return { ok: true, ...res };
+}
+
+async function sync() {
+  const tous: Freelance[] = [];
+  for (let page = 1; page <= 20; page++) {
+    const r = await appelBrut<{ items?: Freelance[]; pagination?: { pages?: number } }>(
+      "GET", `/customer/freelancers?size=500&page=${page}`, undefined, coffre);
+    tous.push(...(r.items ?? []));
+    if (!r.pagination?.pages || page >= r.pagination.pages) break;
+  }
+  const parEmail = new Map(tous.map((f) => [String(f.email).toLowerCase(), f]));
+  const { data: suivis } = await supabase.from("mellow_posteurs").select("poster_id, email, profil_complet, freelancer_id");
+  let maj = 0, complets = 0;
+  for (const m of suivis ?? []) {
+    const f = parEmail.get(String(m.email).toLowerCase());
+    if (!f) continue;
+    const ligne: Record<string, unknown> = {
+      freelancer_id: f.id, freelancer_uuid: f.uuid, inscrit: f.isRegistered === true, verifie: f.isVerified === true,
+      lu_at: new Date().toISOString(),
+    };
+    if (f.isRegistered && !m.profil_complet) {
+      try {
+        const t = await appelBrut<{ taxNumber?: string | null; taxResidenceCountry?: string | null }>(
+          "GET", `/customer/freelancers/tax-info/${f.id}`, undefined, coffre);
+        if (t?.taxResidenceCountry) {
+          ligne.profil_complet = true;
+          complets++;
+        }
+      } catch { /* relu au prochain passage */ }
+    }
+    await supabase.from("mellow_posteurs").update(ligne).eq("poster_id", m.poster_id);
+    maj++;
+  }
+  return { ok: true, freelances_mellow: tous.length, suivis: suivis?.length ?? 0, maj, nouveaux_complets: complets };
+}
+
 Deno.serve(async (request) => {
   const refus = await assertAuthorised(request);
   if (refus) return refus;
@@ -81,6 +179,10 @@ Deno.serve(async (request) => {
         }
         return json({ ok: true, pays: res });
       }
+      case "inviter":
+        return json(await inviter(corps));
+      case "sync":
+        return json(await sync());
       case "code": {
         const code = String(corps.code ?? "").trim();
         if (!/^\d{4,8}$/.test(code)) return json({ ok: false, error: "code SMS invalide" }, 400);

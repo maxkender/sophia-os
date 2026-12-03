@@ -9488,7 +9488,8 @@
     "id": "7041742373038066478",
     "url_tiktok": "https://www.tiktok.com/music/x-7041742373038066478"
    },
-   "statut": "nouveau"
+   "statut": "rendu_fr",
+   "notes": "cta C"
   },
   {
    "post_id": "var-story-1",
@@ -9597,6 +9598,60 @@
    "notes": "declinaison G2 de var-ruin20s-5, cta C",
    "type_bleo": "declinaison",
    "parent_contenu_id": "c1e91dc8-c1a9-4b95-9405-91a35b42acba"
+  },
+  {
+   "post_id": "original-117",
+   "url": "",
+   "publie_le": null,
+   "vues": null,
+   "slides": 7,
+   "legende": "#pensee #cerveau #habitudes",
+   "musique": {
+    "titre": "Soothing Theta Waves Meditation",
+    "auteur": "Hera",
+    "original": false,
+    "id": "7409848663524591617",
+    "url_tiktok": "https://www.tiktok.com/music/x-7409848663524591617"
+   },
+   "statut": "original",
+   "composition": {
+    "1": "7710658274160430358_1",
+    "2": "7712142199261154582_2",
+    "3": "7710658274160430358_2",
+    "4": "7712142199261154582_6",
+    "5": "7683630825610513686_5",
+    "6": "7699939278847085857_4",
+    "7": "7710658274160430358_6"
+   },
+   "notes": "full test BLEO, cta A",
+   "type_bleo": "full_test"
+  },
+  {
+   "post_id": "var-weekend-7",
+   "url": "",
+   "publie_le": null,
+   "vues": null,
+   "slides": 6,
+   "legende": "#weekend #habitudes #humour",
+   "musique": {
+    "titre": "original sound",
+    "auteur": "Jacob . P",
+    "original": true,
+    "id": "7578950962941840150",
+    "url_tiktok": "https://www.tiktok.com/music/x-7578950962941840150"
+   },
+   "statut": "original",
+   "composition": {
+    "1": "7688807102764092705_1",
+    "2": "7704304928449121568_5",
+    "3": "7704304928449121568_6",
+    "4": "7704304928449121568_4",
+    "5": "7704304928449121568_3",
+    "6": "7705738841709088033_5"
+   },
+   "notes": "declinaison G2 de var-weekend-5, cta A",
+   "type_bleo": "declinaison",
+   "parent_contenu_id": "5fa0401b-65a1-4f68-95d8-3843cb0573a0"
   }
  ]
 }

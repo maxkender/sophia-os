@@ -8,7 +8,7 @@
       "10/10 habits to make you",
       "extremely disciplined"
      ],
-     "texte": "kako [[razmišljati]] (na pravi način)"
+     "texte": "kako [[razmišljati]]\n(na pravi način)"
     },
     "T2": {
      "en": [
@@ -65,7 +65,7 @@
       "can't make yourself",
       "start"
      ],
-     "texte": "tako [[prvu pretpostavku ne uzimaš kao činjenicu]], a odatle kreće većina loših zaključaka"
+     "texte": "odatle kreće većina loših zaključaka, zato [[prvu pretpostavku ne uzimaj kao činjenicu]]"
     }
    },
    "images": {
@@ -124,12 +124,12 @@
    "images": {
     "I1": {
      "remplacer": {
-      "source": "sources/os_5522cfbe.jpg",
+      "source": "sources/os_547d9e22.jpg",
       "boite": [
        0,
        0,
-       1664,
-       2496
+       2368,
+       1760
       ]
      }
     }

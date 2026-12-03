@@ -8,7 +8,7 @@
       "10/10 habits to make you",
       "extremely disciplined"
      ],
-     "texte": "how to [[think]] (the right way)"
+     "texte": "how to [[think]]\n(the right way)"
     },
     "T2": {
      "en": [
@@ -124,12 +124,12 @@
    "images": {
     "I1": {
      "remplacer": {
-      "source": "sources/os_5522cfbe.jpg",
+      "source": "sources/os_547d9e22.jpg",
       "boite": [
        0,
        0,
-       1664,
-       2496
+       2368,
+       1760
       ]
      }
     }

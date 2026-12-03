@@ -8,7 +8,7 @@
       "10/10 habits to make you",
       "extremely disciplined"
      ],
-     "texte": "comment [[bien réfléchir]] (pour de vrai)"
+     "texte": "comment [[bien réfléchir]]\n(pour de vrai)"
     },
     "T2": {
      "en": [
@@ -124,12 +124,12 @@
    "images": {
     "I1": {
      "remplacer": {
-      "source": "sources/os_5522cfbe.jpg",
+      "source": "sources/os_547d9e22.jpg",
       "boite": [
        0,
        0,
-       1664,
-       2496
+       2368,
+       1760
       ]
      }
     }
@@ -141,7 +141,7 @@
      "en": [
       "write it down the second you think of it"
      ],
-     "texte": "découpe un gros problème [[en petites questions]]"
+     "texte": "découpe un problème [[en mini-questions]]"
     },
     "T2": {
      "en": [
@@ -149,7 +149,7 @@
       "don't write it down right away, it's gone in 30",
       "seconds"
      ],
-     "texte": "« pourquoi j'ai jamais d'énergie ? » c'est trop vaste. découpe : sommeil, bouffe, écrans, stress, et [[regarde chaque truc à part]]"
+     "texte": "« pourquoi j'ai jamais d'énergie ? » trop vaste. découpe : sommeil, bouffe, écrans, stress, et [[regarde un truc à la fois]]"
     },
     "T3": {
      "en": [

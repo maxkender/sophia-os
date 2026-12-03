@@ -124,12 +124,12 @@
    "images": {
     "I1": {
      "remplacer": {
-      "source": "sources/os_5522cfbe.jpg",
+      "source": "sources/os_547d9e22.jpg",
       "boite": [
        0,
        0,
-       1664,
-       2496
+       2368,
+       1760
       ]
      }
     }
@@ -149,7 +149,7 @@
       "don't write it down right away, it's gone in 30",
       "seconds"
      ],
-     "texte": "„kodėl man nuolat trūksta energijos?“ per platu. išskaidyk: miegas, maistas, ekranai, stresas, ir [[žiūrėk į kiekvieną atskirai]]"
+     "texte": "„kodėl vis trūksta energijos?“ per platus klausimas. skaidyk: miegas, maistas, ekranai, stresas, ir [[žiūrėk į kiekvieną atskirai]]"
     },
     "T3": {
      "en": [
@@ -227,7 +227,7 @@
       "the first thing you see sets the tone, and right",
       "now it’s notifications and other people’s lives"
      ],
-     "texte": "„man nerūpi, ką galvoja žmonės“, sako tas, kas [[penkis kartus perrašė įrašo aprašymą]]"
+     "texte": "„man nerūpi, ką galvoja žmonės“, sako žmogus, kuris [[penkis kartus perrašė įrašo aprašymą]]"
     },
     "T3": {
      "en": [

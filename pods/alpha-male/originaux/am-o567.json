@@ -1,0 +1,51 @@
+{
+ "source_id": "am-o567",
+ "type_bleo": "declinaison",
+ "parent_contenu_id": "ee0d41c0-6cc3-41c1-b5d6-f4bc9477657f",
+ "titre": "7 signs a man has finally found himself #men #life #growth #identity #maturity",
+ "musique_titre": "original sound",
+ "musique_url": "https://www.tiktok.com/music/original-sound-7352519992614587179",
+ "inspirations": [
+  "ee0d41c0-6cc3-41c1-b5d6-f4bc9477657f"
+ ],
+ "notes": "cta B. CTA : A = conseil « use a micro-learning app like the Sophia app », dernier item ; B = 1re personne, dernier item ; C = un item parmi d'autres au milieu, « on the Sophia app ». BLEO, 03/12. Déclinaison G1 de la ligne 96 de la boîte (parent ee0d41c0, @millyjhino). Accroche du parent mot pour mot. Même format : un signe par slide. Items neufs, aucun du parent. reference_url du parent (1 à 5, 8) vérifiées en 200. Toute la banque, sans tri de fond (Adrien, 17/11) ; images neuves (aucune déjà livrée par le podz, aucune partagée avec un autre post du jour) ; slide Sophia sans personne.  Angle de placement du label (node ../angle.mjs, 03/12) appliqué à la slide Sophia — respect/statut : savoir des choses = être pris au sérieux.",
+ "slides": [
+  {
+   "position": 1,
+   "media_id": "d55a834f",
+   "texte_overlay": "7 signs a man has finally\nfound himself",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7631698901946469650/1.jpg"
+  },
+  {
+   "position": 2,
+   "media_id": "8bd92ffa",
+   "texte_overlay": "1. He doesn't rush anymore.\n\n2. He enjoys his own company.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7631698901946469650/2.jpg"
+  },
+  {
+   "position": 3,
+   "media_id": "1b01c701",
+   "texte_overlay": "3. He stopped explaining himself.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7631698901946469650/3.jpg"
+  },
+  {
+   "position": 4,
+   "media_id": "bc9473ab",
+   "texte_overlay": "4. His routine runs without motivation.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7631698901946469650/4.jpg"
+  },
+  {
+   "position": 5,
+   "media_id": "7e18a35f",
+   "texte_overlay": "5. He speaks less, but knows more.\n\nSo people listen.",
+   "texte_sophia": "5. He speaks less, but knows more.\nHe learns daily on the Sophia app.\nSo people listen.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7631698901946469650/5.jpg"
+  },
+  {
+   "position": 6,
+   "media_id": "5e954b17",
+   "texte_overlay": "6. He walks away from drama.\n\n7. He's at peace with his past.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7631698901946469650/8.jpg"
+  }
+ ]
+}

@@ -1,0 +1,63 @@
+{
+  "source_id": "bsg-o427",
+  "type_bleo": "declinaison",
+  "parent_contenu_id": "6e280e4b-a10b-489e-b486-e746c877cf6f",
+  "titre": "comment je suis devenue celle qu'on trouve belle et passionnante à la fois #glowup #culture #pourtoi",
+  "musique_titre": "son original - martin",
+  "musique_url": "https://www.tiktok.com/music/son-original-martin-7513636940659559170",
+  "inspirations": [
+    "6e280e4b-a10b-489e-b486-e746c877cf6f"
+  ],
+  "notes": "G2, déclinaison de 6e280e4b (« comment être jolie et vraiment intéressante en même temps », G1 gagnante, génération 1 en français ; meilleur passage fr 2,6 k vues, r 2,29), en français, 2e déclinaison (après bsg-o389). Accroche reformulée : « comment je suis devenue celle qu'on trouve belle et passionnante à la fois ». cta C. Idées neuves (rien du parent ni de bsg-o389). Routine du 3/12 sur BLEO (par_jour 18 ; angle de placement du label lu avec node ../angle.mjs et appliqué à la slide Sophia ; toute la banque d'images, slide Sophia jamais sur une personne reconnaissable ni sur une appli concurrente ; son en rotation ; validation automatique à 1 h, donc aperçus relus avant dépôt). Jauge : 5 full tests et 13 déclinaisons ; seules les lignes 1 à 5 de la boîte se déclinent, donc 5 déclinaisons et 13 full tests. Lignes sautées : 6, 14 (« backed by science »), 7 et 9 (accroches de plus de 120 caractères), 8 (accroche exigée bancale), 10 (« tinas ai »), 11 (« neurosciences »), 12 (« je notes »), 13 (« ge things »), 15 (« enterimarnt »), 16 (« other then »).",
+  "slides": [
+    {
+      "position": 1,
+      "media_id": "ca5f5080",
+      "texte_overlay": "comment je suis devenue celle\nqu'on trouve belle\net passionnante à la fois",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    },
+    {
+      "position": 2,
+      "media_id": "5183823a",
+      "texte_overlay": "si tu ne testes qu'un truc de cette liste :\napprendre un truc sur le monde chaque matin, pendant 7 jours.\ntu me diras.",
+      "texte_sophia": "si tu ne testes qu'un truc de cette liste :\nl'appli Sophia chaque matin, pendant 7 jours.\ntu me diras.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    },
+    {
+      "position": 3,
+      "media_id": "c089774e",
+      "texte_overlay": "1. un style simple et soigné\n\npeu de choses,\nmais qui me ressemblent.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    },
+    {
+      "position": 4,
+      "media_id": "359d1800",
+      "texte_overlay": "2. une passion assumée\n\nla peinture, l'opéra, les volcans.\nj'en parle avec le sourire.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    },
+    {
+      "position": 5,
+      "media_id": "cb5c76f7",
+      "texte_overlay": "3. un livre toujours en cours\n\net quelque chose à en dire.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    },
+    {
+      "position": 6,
+      "media_id": "c8ea154c",
+      "texte_overlay": "4. une vraie écoute\n\nje retiens les prénoms\net les histoires.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    },
+    {
+      "position": 7,
+      "media_id": "c9a2b21b",
+      "texte_overlay": "5. la curiosité avant tout\n\nla beauté s'oublie,\nune belle conversation, non.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    },
+    {
+      "position": 8,
+      "media_id": "0c9d5086",
+      "texte_overlay": "laquelle tu adoptes ?",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    }
+  ]
+}

@@ -1,0 +1,285 @@
+{
+ "post_id": "var-ennuient-2",
+ "slides": {
+  "1": {
+   "textes": {
+    "T1": {
+     "en": [
+      "10/10 habits that make you",
+      "disgustingly attractive"
+     ],
+     "fr": "10/10 habitudes qui te rendent follement irrésistible",
+     "texte": "10/10 навика на хора, които не знаят какво е скука"
+    },
+    "T2": {
+     "en": [
+      "(niche edition)"
+     ],
+     "fr": "(version niche)",
+     "texte": "(нишово издание)",
+     "alignement": "droite"
+    }
+   },
+   "images": {
+    "I1": {
+     "remplacer": {
+      "source": "sources/os_088ad524.jpg",
+      "boite": [
+       0,
+       400,
+       1760,
+       1294
+      ]
+     }
+    }
+   }
+  },
+  "2": {
+   "textes": {
+    "T1": {
+     "en": [
+      "start working out"
+     ],
+     "fr": "mets-toi [[au sport]]",
+     "texte": "отглеждат нещо [[от семе]]"
+    },
+    "T2": {
+     "en": [
+      "I KNOW everyone says this, but it's true. the gym,",
+      "running, pilates, whatever you'll stick to"
+     ],
+     "fr": "JE SAIS, tout le monde le dit, mais c'est vrai. la salle, la course, le pilates, [[ce que tu tiendras sur la durée]]",
+     "texte": "костилка от авокадо, босилек на перваза, лимоново дръвче, което ще отнеме [[години]]"
+    },
+    "T3": {
+     "en": [
+      "exercise is proven to",
+      "boost your mood and",
+      "confidence, not just",
+      "how you look"
+     ],
+     "fr": "c'est [[prouvé]] : le sport booste ton [[moral et ta confiance]], pas juste ton physique",
+     "texte": "всяка сутрин да проверяваш за ново листо е [[странно вълнуващо]]"
+    },
+    "T4": {
+     "en": [
+      "you have more energy, more confidence, and",
+      "that is what makes you attractive"
+     ],
+     "fr": "t'as plus d'énergie, [[plus confiance en toi]], et [[c'est exactement ça qui attire]]",
+     "texte": "бавно е нарочно, и точно [[затова никога не омръзва]]"
+    }
+   },
+   "images": {
+    "I1": {
+     "remplacer": {
+      "source": "sources/os_bbba29ed.jpg",
+      "boite": [
+       0,
+       0,
+       2368,
+       1760
+      ]
+     }
+    }
+   }
+  },
+  "3": {
+   "textes": {
+    "T1": {
+     "en": [
+      "read a book everyday"
+     ],
+     "fr": "lis un livre [[tous les jours]]",
+     "texte": "научават [[по едно случайно нещо]] на ден"
+    },
+    "T2": {
+     "en": [
+      "if you only consume short form content, you run out",
+      "of things to talk about"
+     ],
+     "fr": "si tu consommes que des vidéos courtes, [[t'as vite plus rien à raconter]]",
+     "texte": "война, художник, планета. нещо, [[което да разкажеш на вечеря]]"
+    },
+    "T3": {
+     "en": [
+      "i used to doomscroll but",
+      "now use this thing that",
+      "blocks my apps until i read",
+      "for 20 minutes"
+     ],
+     "fr": "avant je [[scrollais tous les soirs]], maintenant si je prends mon tel, c'est pour [[une leçon de 5 min sur l'appli Sophia]]",
+     "texte": "преди скролвах безкрайно, сега, като така или иначе съм на телефона, правя [[5-минутен урок в приложението Sophia]]"
+    },
+    "T4": {
+     "en": [
+      "books are proven to make",
+      "you smarter and more",
+      "empathetic, and people can",
+      "feel that"
+     ],
+     "fr": "c'est [[prouvé]] : lire [[muscle ton cerveau]] et rend [[plus empathique]], et ça se sent",
+     "texte": "днес: защо ренесансът започва в италия. [[оттогава не спирам да говоря за това]]"
+    }
+   },
+   "images": {
+    "I1": "sophia_capture"
+   }
+  },
+  "4": {
+   "textes": {
+    "T1": {
+     "en": [
+      "learn a second language"
+     ],
+     "fr": "apprends [[une deuxième langue]]",
+     "texte": "те са [[туристи]] в собствения си град"
+    },
+    "T2": {
+     "en": [
+      "hearing someone switch into another language",
+      "is instantly attractive"
+     ],
+     "fr": "entendre quelqu'un passer d'une langue à l'autre, c'est [[instantanément attirant]]",
+     "texte": "веднъж месечно избират квартал, в който никога не са стъпвали"
+    },
+    "T3": {
+     "en": [
+      "duolingo, shows",
+      "with subtitles,",
+      "talking to people,",
+      "whatever works",
+      "for you"
+     ],
+     "fr": "une appli de langues, des séries sous-titrées, parler aux gens, ce qui te va",
+     "texte": "без план, без списък, просто вървят, докато [[нещо не им хване окото]]"
+    },
+    "T4": {
+     "en": [
+      "and you get to talk to more people, which makes",
+      "you way more interesting"
+     ],
+     "fr": "et tu peux parler à [[plus de monde]], du coup t'as [[bien plus de conversation]]",
+     "texte": "малка пекарна, скрит двор, улица, която става [[новата им любима]]"
+    }
+   },
+   "images": {
+    "I1": {
+     "remplacer": {
+      "source": "sources/os_1273c216.jpg",
+      "boite": [
+       0,
+       180,
+       1504,
+       1110
+      ]
+     }
+    }
+   }
+  },
+  "5": {
+   "textes": {
+    "T1a": {
+     "en": [
+      "learn to make things with your",
+      "hands"
+     ],
+     "fr": "apprends à faire des trucs [[de tes mains]]",
+     "texte": "казват „да“ на плановете, които [[иначе биха пропуснали]]"
+    },
+    "T1b": {
+     "en": [
+      "cooking, pottery, sewing, fixing your own bike,",
+      "anything where you can see your mistakes"
+     ],
+     "fr": "cuisine, poterie, couture, réparer ton propre vélo, tout ce qui te [[montre tes erreurs]]",
+     "texte": "плуване по изгрев, хоров концерт на приятел, вечер на настолни игри с непознати"
+    },
+    "T2": {
+     "en": [
+      "you can't just watch a",
+      "video and know it,",
+      "you have to try, mess",
+      "up, and adjust"
+     ],
+     "fr": "regarder une vidéo suffit pas pour savoir faire, faut [[essayer, rater et ajuster]]",
+     "texte": "половината са просто окей. другата половина става [[най-добрата история за месеца]]"
+    },
+    "T3": {
+     "en": [
+      "that's how capable people learn everything, by actually",
+      "doing it instead of just watching"
+     ],
+     "fr": "c'est comme ça que les gens capables apprennent tout, [[en le faisant vraiment]] au lieu de juste regarder",
+     "texte": "скуката расте в календар, в който [[никога не влиза нищо ново]]"
+    }
+   },
+   "images": {
+    "I1": {
+     "remplacer": {
+      "source": "sources/os_1610e036.jpg",
+      "boite": [
+       0,
+       0,
+       2368,
+       1760
+      ]
+     }
+    }
+   },
+   "scissions": {
+    "T1": 2
+   }
+  },
+  "6": {
+   "textes": {
+    "T1": {
+     "en": [
+      "learn an instrument"
+     ],
+     "fr": "apprends [[un instrument]]",
+     "texte": "ловуват [[стари грамофонни плочи]]"
+    },
+    "T2": {
+     "en": [
+      "everyone stops to listen when someone can",
+      "actually play"
+     ],
+     "fr": "tout le monde écoute quand quelqu'un [[sait vraiment jouer]]",
+     "texte": "или картички, стари карти. нещо, което трябва да [[изровиш]]"
+    },
+    "T3": {
+     "en": [
+      "piano, guitar, drums,",
+      "whatever. you'll be bad",
+      "at it for months, and",
+      "most people quit"
+     ],
+     "fr": "piano, guitare, batterie, peu importe. tu vas [[galérer pendant des mois]], et la plupart abandonnent",
+     "texte": "неделните си сутрини прекарват в ровене из кашони по битаци и магазини за втора употреба"
+    },
+    "T4": {
+     "en": [
+      "so when you can play, it shows patience and a passion",
+      "of your own, and that's really attractive"
+     ],
+     "fr": "alors quand tu sais jouer, ça montre [[ta patience]] et [[une vraie passion à toi]], et ça c'est [[ultra attirant]]",
+     "texte": "повечето дни не намират нищо, и затова [[онази една хубава находка]] струва толкова"
+    }
+   },
+   "images": {
+    "I1": {
+     "remplacer": {
+      "source": "sources/os_023ae7ff.jpg",
+      "boite": [
+       0,
+       500,
+       1504,
+       1300
+      ]
+     }
+    }
+   }
+  }
+ }
+}

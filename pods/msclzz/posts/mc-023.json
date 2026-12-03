@@ -1,0 +1,596 @@
+{
+ "id": "mc-023",
+ "type_bleo": "full_test",
+ "titre": {
+  "en": "How To Give Compliments People Actually Remember",
+  "de": "So machst du Komplimente, an die man sich wirklich erinnert",
+  "it": "Come fare complimenti che le persone ricordano davvero",
+  "fr": "Comment faire des compliments dont les gens se souviennent vraiment",
+  "pt-BR": "Como fazer elogios que as pessoas realmente lembram",
+  "es-419": "Cómo hacer cumplidos que la gente de verdad recuerda",
+  "pl": "Jak prawić komplementy, które ludzie naprawdę pamiętają",
+  "cs": "Jak skládat komplimenty, které si lidi opravdu zapamatují"
+ },
+ "legendes": {
+  "en": "Nobody remembers “you look nice.” They remember the person who noticed.\n\n#psychology #socialskills #communication #charisma #relationships",
+  "de": "Niemand erinnert sich an „du siehst gut aus“. Sondern an die Person, der etwas aufgefallen ist.\n\n#psychologie #socialskills #kommunikation #charisma #beziehungen",
+  "it": "Nessuno ricorda “stai bene”. Ricordano chi ha notato qualcosa.\n\n#psicologia #socialskills #comunicazione #carisma #relazioni",
+  "fr": "Personne ne se souvient de « t'es beau ». On se souvient de la personne qui a remarqué.\n\n#psychologie #socialskills #communication #charisme #relations",
+  "pt-BR": "Ninguém lembra de “você tá bonito”. Lembram de quem reparou.\n\n#psicologia #habilidadessociais #comunicacao #carisma #relacionamentos",
+  "es-419": "Nadie recuerda “te ves bien”. Recuerdan a quien se dio cuenta.\n\n#psicologia #habilidadessociales #comunicacion #carisma #relaciones",
+  "pl": "Nikt nie pamięta „ładnie wyglądasz”. Pamiętają osobę, która zauważyła.\n\n#psychologia #umiejetnoscispoleczne #komunikacja #charyzma #relacje",
+  "cs": "Nikdo si nepamatuje „sluší ti to“. Pamatují si člověka, který si všiml.\n\n#psychologie #socialniskills #komunikace #charisma #vztahy"
+ },
+ "musique": {
+  "titre": "Zerkalo - Soft Blade",
+  "url": "https://www.tiktok.com/music/Zerkalo-6800733726369122306"
+ },
+ "compte": {
+  "images/compte/orchidee.jpg": {
+   "post": "https://www.tiktok.com/@msclzz/photo/7701734159739325718",
+   "slide": 6
+  },
+  "images/compte/masques.jpg": {
+   "post": "https://www.tiktok.com/@msclzz/photo/7693190798992493846",
+   "slide": 5
+  },
+  "images/compte/ange-statue.jpg": {
+   "post": "https://www.tiktok.com/@msclzz/photo/7701103253655768342",
+   "slide": 7
+  },
+  "images/compte/colombes.jpg": {
+   "post": "https://www.tiktok.com/@msclzz/photo/7701734159739325718",
+   "slide": 2
+  },
+  "images/compte/double-visage.jpg": {
+   "post": "https://www.tiktok.com/@msclzz/photo/7693190798992493846",
+   "slide": 9
+  },
+  "images/compte/lions.jpg": {
+   "post": "https://www.tiktok.com/@msclzz/photo/7697369614828801302",
+   "slide": 6
+  }
+ },
+ "notes": "Full test (accroche neuve, jamais faite chez nous) à son format exact : faire un compliment qu'on retient (un choix plutôt qu'un trait, le pourquoi, puis passer à autre chose). Texte à nous, dans sa voix ; ses images reprises, toutes déjà découpées. Slide Sophia (6) : « NOTICE MORE » ; cta C.",
+ "slides": [
+  {
+   "type": "couverture",
+   "en": {
+    "titre": "How To Give Compliments People {Actually Remember}"
+   },
+   "image": "images/compte/orchidee.jpg",
+   "de": {
+    "titre": "So machst du Komplimente, an die man sich {wirklich erinnert}"
+   },
+   "it": {
+    "titre": "Come fare complimenti che le persone {ricordano davvero}"
+   },
+   "fr": {
+    "titre": "Comment faire des compliments dont les gens {se souviennent vraiment}"
+   },
+   "pt-BR": {
+    "titre": "Como fazer elogios que as pessoas {realmente lembram}"
+   },
+   "es-419": {
+    "titre": "Cómo hacer cumplidos que la gente {de verdad recuerda}"
+   },
+   "pl": {
+    "titre": "Jak prawić komplementy, które ludzie {naprawdę pamiętają}"
+   },
+   "cs": {
+    "titre": "Jak skládat komplimenty, které si lidi {opravdu zapamatují}"
+   }
+  },
+  {
+   "type": "avertissement",
+   "en": {
+    "surtitre": "DISCLAIMER",
+    "titre": "READ THIS BEFORE YOU USE IT",
+    "avant": [
+     "Most compliments are forgotten before the conversation ends.",
+     "“You look nice.” “Cool shoes.” People hear them every day.",
+     "[A compliment only works if it's true. Never fake one.]"
+    ]
+   },
+   "image": "images/compte/masques.jpg",
+   "de": {
+    "surtitre": "ACHTUNG",
+    "titre": "LIES DAS, BEVOR DU ES BENUTZT",
+    "avant": [
+     "Die meisten Komplimente sind vergessen, bevor das Gespräch vorbei ist.",
+     "„Du siehst gut aus.“ „Coole Schuhe.“ Das hören Menschen jeden Tag.",
+     "[Ein Kompliment wirkt nur, wenn es stimmt. Mach nie ein falsches.]"
+    ]
+   },
+   "it": {
+    "surtitre": "ATTENZIONE",
+    "titre": "LEGGI PRIMA DI USARLO",
+    "avant": [
+     "La maggior parte dei complimenti si dimentica prima che la conversazione finisca.",
+     "“Stai bene.” “Belle scarpe.” Le persone li sentono ogni giorno.",
+     "[Un complimento funziona solo se è vero. Mai farne uno falso.]"
+    ]
+   },
+   "fr": {
+    "surtitre": "ATTENTION",
+    "titre": "LIS ÇA AVANT DE L'UTILISER",
+    "avant": [
+     "La plupart des compliments sont oubliés avant la fin de la conversation.",
+     "« T'es beau. » « Cool tes chaussures. » Les gens entendent ça tous les jours.",
+     "[Un compliment ne marche que s'il est vrai. N'en fais jamais un faux.]"
+    ]
+   },
+   "pt-BR": {
+    "surtitre": "AVISO",
+    "titre": "LEIA ISSO ANTES DE USAR",
+    "avant": [
+     "A maioria dos elogios é esquecida antes da conversa acabar.",
+     "“Você tá bonito.” “Que tênis legal.” As pessoas ouvem isso todo dia.",
+     "[Um elogio só funciona se for verdade. Nunca faça um falso.]"
+    ]
+   },
+   "es-419": {
+    "surtitre": "AVISO",
+    "titre": "LEE ESTO ANTES DE USARLO",
+    "avant": [
+     "La mayoría de los cumplidos se olvidan antes de que termine la plática.",
+     "“Te ves bien.” “Qué buenos tenis.” La gente los escucha todos los días.",
+     "[Un cumplido solo funciona si es verdad. Nunca hagas uno falso.]"
+    ]
+   },
+   "pl": {
+    "surtitre": "UWAGA",
+    "titre": "PRZECZYTAJ, ZANIM TEGO UŻYJESZ",
+    "avant": [
+     "Większość komplementów jest zapomniana, zanim rozmowa się skończy.",
+     "„Ładnie wyglądasz.” „Fajne buty.” Ludzie słyszą to codziennie.",
+     "[Komplement działa tylko, jeśli jest prawdziwy. Nigdy nie udawaj.]"
+    ]
+   },
+   "cs": {
+    "surtitre": "UPOZORNĚNÍ",
+    "titre": "PŘEČTI SI TO, NEŽ TO POUŽIJEŠ",
+    "avant": [
+     "Většina komplimentů je zapomenutá dřív, než rozhovor skončí.",
+     "„Sluší ti to.“ „Hezký boty.“ Tohle lidi slyší každý den.",
+     "[Kompliment funguje, jen když je pravdivý. Nikdy nedělej falešný.]"
+    ]
+   }
+  },
+  {
+   "type": "etape",
+   "en": {
+    "titre": "COMPLIMENT {A CHOICE}",
+    "avant": [
+     "Their face, their height, their eyes: they didn't pick those.",
+     "Their jacket, their playlist, the way they tell a story: they did."
+    ],
+    "apres": [
+     "{Praise what people chose and you're praising who they are.}"
+    ]
+   },
+   "image": "images/compte/ange-statue.jpg",
+   "de": {
+    "titre": "LOBE {EINE ENTSCHEIDUNG}",
+    "avant": [
+     "Ihr Gesicht, ihre Größe, ihre Augen: Das haben sie sich nicht ausgesucht.",
+     "Ihre Jacke, ihre Playlist, wie sie Geschichten erzählen: Das schon."
+    ],
+    "apres": [
+     "{Lobst du, was Menschen gewählt haben, lobst du, wer sie sind.}"
+    ]
+   },
+   "it": {
+    "titre": "LODA {UNA SCELTA}",
+    "avant": [
+     "Il viso, l'altezza, gli occhi: non li hanno scelti loro.",
+     "La giacca, la playlist, il modo in cui raccontano una storia: quelli sì."
+    ],
+    "apres": [
+     "{Lodi quello che le persone hanno scelto e stai lodando chi sono.}"
+    ]
+   },
+   "fr": {
+    "titre": "COMPLIMENTE {UN CHOIX}",
+    "avant": [
+     "Leur visage, leur taille, leurs yeux : ils ne les ont pas choisis.",
+     "Leur veste, leur playlist, leur façon de raconter une histoire : si."
+    ],
+    "apres": [
+     "{Complimente ce que les gens ont choisi et tu complimentes qui ils sont.}"
+    ]
+   },
+   "pt-BR": {
+    "titre": "ELOGIE {UMA ESCOLHA}",
+    "avant": [
+     "O rosto, a altura, os olhos: a pessoa não escolheu isso.",
+     "A jaqueta, a playlist, o jeito de contar uma história: isso sim."
+    ],
+    "apres": [
+     "{Elogie o que as pessoas escolheram e você está elogiando quem elas são.}"
+    ]
+   },
+   "es-419": {
+    "titre": "ELOGIA {UNA ELECCIÓN}",
+    "avant": [
+     "Su cara, su estatura, sus ojos: eso no lo eligieron.",
+     "Su chamarra, su playlist, su forma de contar una historia: eso sí."
+    ],
+    "apres": [
+     "{Elogia lo que la gente eligió y estás elogiando quién es.}"
+    ]
+   },
+   "pl": {
+    "titre": "CHWAL {WYBÓR}",
+    "avant": [
+     "Twarz, wzrost, oczy: tego sobie nie wybrali.",
+     "Kurtkę, playlistę, sposób opowiadania historii: to już tak."
+    ],
+    "apres": [
+     "{Chwal to, co ludzie wybrali, a chwalisz to, kim są.}"
+    ]
+   },
+   "cs": {
+    "titre": "CHVAL {VOLBU}",
+    "avant": [
+     "Obličej, výšku, oči: to si nevybrali.",
+     "Bundu, playlist, způsob, jak vyprávějí příběh: to ano."
+    ],
+    "apres": [
+     "{Chval, co si lidi vybrali, a chválíš to, kým jsou.}"
+    ]
+   }
+  },
+  {
+   "type": "etape",
+   "en": {
+    "titre": "SAY {WHY}",
+    "avant": [
+     "“Great presentation” is polite. “The part where you admitted you got it wrong first made everyone trust the rest” is unforgettable.",
+     "The why proves you were actually paying attention."
+    ],
+    "apres": [
+     "{Details are what make a compliment feel real.}"
+    ]
+   },
+   "image": "images/compte/colombes.jpg",
+   "de": {
+    "titre": "SAG {WARUM}",
+    "avant": [
+     "„Tolle Präsentation“ ist höflich. „Dass du am Anfang zugegeben hast, dich geirrt zu haben, hat allen den Rest glaubwürdig gemacht“ ist unvergesslich.",
+     "Das Warum beweist, dass du wirklich aufgepasst hast."
+    ],
+    "apres": [
+     "{Details machen ein Kompliment echt.}"
+    ]
+   },
+   "it": {
+    "titre": "DI' {PERCHÉ}",
+    "avant": [
+     "“Bella presentazione” è educato. “Quando hai ammesso subito di aver sbagliato, tutti si sono fidati del resto” è indimenticabile.",
+     "Il perché dimostra che stavi davvero prestando attenzione."
+    ],
+    "apres": [
+     "{Sono i dettagli a rendere vero un complimento.}"
+    ]
+   },
+   "fr": {
+    "titre": "DIS {POURQUOI}",
+    "avant": [
+     "« Super présentation », c'est poli. « Quand tu as admis d'entrée que tu t'étais trompé, tout le monde a cru le reste », c'est inoubliable.",
+     "Le pourquoi prouve que tu écoutais vraiment."
+    ],
+    "apres": [
+     "{Ce sont les détails qui rendent un compliment vrai.}"
+    ]
+   },
+   "pt-BR": {
+    "titre": "DIGA {POR QUÊ}",
+    "avant": [
+     "“Ótima apresentação” é educado. “Quando você admitiu logo no começo que tinha errado, todo mundo confiou no resto” é inesquecível.",
+     "O porquê prova que você estava prestando atenção de verdade."
+    ],
+    "apres": [
+     "{São os detalhes que fazem um elogio parecer real.}"
+    ]
+   },
+   "es-419": {
+    "titre": "DI {POR QUÉ}",
+    "avant": [
+     "“Buena presentación” es educado. “Cuando admitiste desde el principio que te equivocaste, todos confiaron en lo demás” es inolvidable.",
+     "El porqué demuestra que de verdad estabas poniendo atención."
+    ],
+    "apres": [
+     "{Los detalles son lo que hace que un cumplido se sienta real.}"
+    ]
+   },
+   "pl": {
+    "titre": "POWIEDZ {DLACZEGO}",
+    "avant": [
+     "„Świetna prezentacja” jest uprzejme. „Kiedy na początku przyznałeś się do błędu, wszyscy uwierzyli w resztę” jest niezapomniane.",
+     "To „dlaczego” pokazuje, że naprawdę słuchałeś."
+    ],
+    "apres": [
+     "{To szczegóły sprawiają, że komplement brzmi prawdziwie.}"
+    ]
+   },
+   "cs": {
+    "titre": "ŘEKNI {PROČ}",
+    "avant": [
+     "„Skvělá prezentace“ je zdvořilé. „Když jsi hned na začátku přiznal chybu, všichni uvěřili zbytku“ je nezapomenutelné.",
+     "To proč dokazuje, že jsi opravdu dával pozor."
+    ],
+    "apres": [
+     "{Detaily dělají kompliment skutečným.}"
+    ]
+   }
+  },
+  {
+   "type": "etape",
+   "en": {
+    "titre": "THEN {MOVE ON}",
+    "avant": [
+     "Don't stand there waiting for a reaction or a compliment back.",
+     "Say it, and go back to the conversation like it was obvious."
+    ],
+    "apres": [
+     "{A compliment with no strings attached is the one they replay later.}"
+    ]
+   },
+   "image": "images/compte/double-visage.jpg",
+   "de": {
+    "titre": "DANN {MACH WEITER}",
+    "avant": [
+     "Steh nicht da und warte auf eine Reaktion oder ein Kompliment zurück.",
+     "Sag es und kehr zum Gespräch zurück, als wäre es selbstverständlich."
+    ],
+    "apres": [
+     "{Ein Kompliment ohne Hintergedanken ist das, an das sie später zurückdenken.}"
+    ]
+   },
+   "it": {
+    "titre": "POI {VAI AVANTI}",
+    "avant": [
+     "Non restare lì ad aspettare una reazione o un complimento in cambio.",
+     "Dillo e torna alla conversazione come se fosse ovvio."
+    ],
+    "apres": [
+     "{Un complimento senza secondi fini è quello che ripensano più tardi.}"
+    ]
+   },
+   "fr": {
+    "titre": "PUIS {PASSE À AUTRE CHOSE}",
+    "avant": [
+     "Ne reste pas là à attendre une réaction ou un compliment en retour.",
+     "Dis-le, et reviens à la conversation comme si c'était évident."
+    ],
+    "apres": [
+     "{Un compliment sans arrière-pensée, c'est celui qu'ils se repassent plus tard.}"
+    ]
+   },
+   "pt-BR": {
+    "titre": "DEPOIS {SIGA EM FRENTE}",
+    "avant": [
+     "Não fique esperando uma reação ou um elogio de volta.",
+     "Fale e volte pra conversa como se fosse óbvio."
+    ],
+    "apres": [
+     "{Um elogio sem segundas intenções é o que a pessoa relembra depois.}"
+    ]
+   },
+   "es-419": {
+    "titre": "LUEGO {SIGUE ADELANTE}",
+    "avant": [
+     "No te quedes esperando una reacción o un cumplido de vuelta.",
+     "Dilo y regresa a la plática como si fuera obvio."
+    ],
+    "apres": [
+     "{Un cumplido sin segundas intenciones es el que repasan después.}"
+    ]
+   },
+   "pl": {
+    "titre": "POTEM {IDŹ DALEJ}",
+    "avant": [
+     "Nie stój i nie czekaj na reakcję ani komplement w zamian.",
+     "Powiedz to i wróć do rozmowy, jakby to było oczywiste."
+    ],
+    "apres": [
+     "{Komplement bez ukrytych intencji to ten, który potem odtwarzają w głowie.}"
+    ]
+   },
+   "cs": {
+    "titre": "PAK {JDI DÁL}",
+    "avant": [
+     "Nestůj tam a nečekej na reakci nebo kompliment zpátky.",
+     "Řekni to a vrať se k rozhovoru, jako by to bylo samozřejmé."
+    ],
+    "apres": [
+     "{Kompliment bez postranních úmyslů je ten, který si pak přehrávají.}"
+    ]
+   }
+  },
+  {
+   "type": "sophia",
+   "en": {
+    "titre": "{NOTICE} MORE",
+    "avant": [
+     "Good compliments come from people who notice small things.",
+     "The more you know about how things work, the more you see what others put effort into."
+    ],
+    "apres": [
+     "I read one lesson a day on {Sophia.} Curious people are easy to remember.",
+     "{You can only praise what you notice.}"
+    ]
+   },
+   "de": {
+    "titre": "{BEMERKE} MEHR",
+    "avant": [
+     "Gute Komplimente kommen von Menschen, die kleine Dinge bemerken.",
+     "Je mehr du darüber weißt, wie Dinge funktionieren, desto mehr siehst du, wo andere sich Mühe gegeben haben."
+    ],
+    "apres": [
+     "Ich lese jeden Tag eine Lektion auf {Sophia.} Neugierige Menschen bleiben im Kopf.",
+     "{Du kannst nur loben, was du bemerkst.}"
+    ]
+   },
+   "it": {
+    "titre": "{NOTA} DI PIÙ",
+    "avant": [
+     "I bei complimenti vengono da chi nota le piccole cose.",
+     "Più sai come funzionano le cose, più vedi dove gli altri ci hanno messo impegno."
+    ],
+    "apres": [
+     "Leggo una lezione al giorno su {Sophia.} Le persone curiose si ricordano.",
+     "{Puoi lodare solo quello che noti.}"
+    ]
+   },
+   "fr": {
+    "titre": "{REMARQUE} PLUS",
+    "avant": [
+     "Les bons compliments viennent des gens qui remarquent les petites choses.",
+     "Plus tu sais comment les choses marchent, plus tu vois où les autres ont mis des efforts."
+    ],
+    "apres": [
+     "Je lis une leçon par jour sur {Sophia.} Les gens curieux, on s'en souvient.",
+     "{On ne peut complimenter que ce qu'on remarque.}"
+    ]
+   },
+   "pt-BR": {
+    "titre": "{REPARE} MAIS",
+    "avant": [
+     "Bons elogios vêm de quem repara nas pequenas coisas.",
+     "Quanto mais você sabe como as coisas funcionam, mais você vê onde os outros se esforçaram."
+    ],
+    "apres": [
+     "Eu leio uma lição por dia no {Sophia.} Gente curiosa é fácil de lembrar.",
+     "{Você só consegue elogiar o que repara.}"
+    ]
+   },
+   "es-419": {
+    "titre": "{NOTA} MÁS COSAS",
+    "avant": [
+     "Los buenos cumplidos vienen de gente que nota las cosas pequeñas.",
+     "Entre más sabes cómo funcionan las cosas, más ves dónde los demás pusieron esfuerzo."
+    ],
+    "apres": [
+     "Leo una lección al día en {Sophia.} La gente curiosa es fácil de recordar.",
+     "{Solo puedes elogiar lo que notas.}"
+    ]
+   },
+   "pl": {
+    "titre": "{ZAUWAŻAJ} WIĘCEJ",
+    "avant": [
+     "Dobre komplementy biorą się od ludzi, którzy zauważają drobiazgi.",
+     "Im więcej wiesz o tym, jak działają rzeczy, tym lepiej widzisz, w co inni włożyli wysiłek."
+    ],
+    "apres": [
+     "Czytam jedną lekcję dziennie w {Sophia.} Ciekawskich ludzi łatwo zapamiętać.",
+     "{Możesz chwalić tylko to, co zauważasz.}"
+    ]
+   },
+   "cs": {
+    "titre": "{VŠÍMEJ SI} VÍC",
+    "avant": [
+     "Dobré komplimenty dělají lidi, kteří si všímají malých věcí.",
+     "Čím víc víš o tom, jak věci fungují, tím víc vidíš, do čeho ostatní dali úsilí."
+    ],
+    "apres": [
+     "Každý den si přečtu jednu lekci na {Sophia.} Zvědaví lidé se snadno pamatují.",
+     "{Pochválit můžeš jen to, čeho si všimneš.}"
+    ]
+   }
+  },
+  {
+   "type": "etape",
+   "en": {
+    "titre": "{SAVE THIS} FOR LATER",
+    "avant": [
+     "Compliment a choice.",
+     "Say why.",
+     "Then move on."
+    ],
+    "apres": [
+     "{Nobody remembers “you look nice.” They remember the person who noticed.}"
+    ]
+   },
+   "image": "images/compte/lions.jpg",
+   "de": {
+    "titre": "{SPEICHER DAS} FÜR SPÄTER",
+    "avant": [
+     "Lobe eine Entscheidung.",
+     "Sag warum.",
+     "Dann mach weiter."
+    ],
+    "apres": [
+     "{Niemand erinnert sich an „du siehst gut aus“. Sondern an die Person, der etwas aufgefallen ist.}"
+    ]
+   },
+   "it": {
+    "titre": "{SALVALO} PER DOPO",
+    "avant": [
+     "Loda una scelta.",
+     "Di' perché.",
+     "Poi vai avanti."
+    ],
+    "apres": [
+     "{Nessuno ricorda “stai bene”. Ricordano chi ha notato qualcosa.}"
+    ]
+   },
+   "fr": {
+    "titre": "{GARDE ÇA} POUR PLUS TARD",
+    "avant": [
+     "Complimente un choix.",
+     "Dis pourquoi.",
+     "Puis passe à autre chose."
+    ],
+    "apres": [
+     "{Personne ne se souvient de « t'es beau ». On se souvient de la personne qui a remarqué.}"
+    ]
+   },
+   "pt-BR": {
+    "titre": "{SALVA ISSO} PRA DEPOIS",
+    "avant": [
+     "Elogie uma escolha.",
+     "Diga por quê.",
+     "Depois siga em frente."
+    ],
+    "apres": [
+     "{Ninguém lembra de “você tá bonito”. Lembram de quem reparou.}"
+    ]
+   },
+   "es-419": {
+    "titre": "{GUARDA ESTO} PARA DESPUÉS",
+    "avant": [
+     "Elogia una elección.",
+     "Di por qué.",
+     "Luego sigue adelante."
+    ],
+    "apres": [
+     "{Nadie recuerda “te ves bien”. Recuerdan a quien se dio cuenta.}"
+    ]
+   },
+   "pl": {
+    "titre": "{ZAPISZ TO} NA PÓŹNIEJ",
+    "avant": [
+     "Chwal wybór.",
+     "Powiedz dlaczego.",
+     "Potem idź dalej."
+    ],
+    "apres": [
+     "{Nikt nie pamięta „ładnie wyglądasz”. Pamiętają osobę, która zauważyła.}"
+    ]
+   },
+   "cs": {
+    "titre": "{ULOŽ SI TO} NA POTOM",
+    "avant": [
+     "Chval volbu.",
+     "Řekni proč.",
+     "Pak jdi dál."
+    ],
+    "apres": [
+     "{Nikdo si nepamatuje „sluší ti to“. Pamatují si člověka, který si všiml.}"
+    ]
+   }
+  }
+ ]
+}

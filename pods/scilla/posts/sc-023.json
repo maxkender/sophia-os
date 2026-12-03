@@ -7,10 +7,36 @@
   "accroche": "(l'anxiété sociale, 4 slides ; légende #socialanxiety)"
  },
  "titre": {
-  "en": "What a painting tells you based on what the hands are doing"
+  "en": "What a painting tells you based on what the hands are doing",
+  "de": "Was dir ein Gemälde verrät, je nachdem, was die Hände tun",
+  "fr": "Ce qu'un tableau te raconte selon ce que font les mains",
+  "it": "Cosa ti racconta un quadro in base a cosa fanno le mani",
+  "es": "Lo que te cuenta un cuadro según lo que hacen las manos",
+  "pt-BR": "O que um quadro te conta de acordo com o que as mãos estão fazendo",
+  "nl": "Wat een schilderij je vertelt via wat de handen doen",
+  "pl": "Co zdradza obraz, gdy patrzysz na to, co robią dłonie",
+  "tr": "Ellerin ne yaptığına göre bir tablo sana ne anlatır",
+  "sr": "Šta ti slika govori na osnovu toga šta rade ruke",
+  "hu": "Mit árul el egy festmény abból, mit csinálnak a kezek",
+  "ro": "Ce îți spune un tablou după ce fac mâinile",
+  "lv": "Ko glezna tev pastāsta pēc tā, ko dara rokas",
+  "cs": "Co ti obraz prozradí podle toho, co dělají ruce"
  },
  "legendes": {
-  "en": "you'll look at hands in every painting now 🤲\n#art #paintings #arthistory #details #slowliving"
+  "en": "you'll look at hands in every painting now 🤲\n#art #paintings #arthistory #details #slowliving",
+  "de": "ab jetzt schaust du in jedem Gemälde auf die Hände 🤲\n#kunst #gemälde #kunstgeschichte #details #slowliving",
+  "fr": "maintenant tu vas regarder les mains dans chaque tableau 🤲\n#art #peinture #histoiredelart #details #slowliving",
+  "it": "da oggi guarderai le mani in ogni quadro 🤲\n#arte #pittura #storiadellarte #dettagli #slowliving",
+  "es": "a partir de ahora vas a mirar las manos en cada cuadro 🤲\n#arte #pintura #historiadelarte #detalles #slowliving",
+  "pt-BR": "agora você vai reparar nas mãos em todo quadro 🤲\n#arte #pintura #historiadaarte #detalhes #slowliving",
+  "nl": "vanaf nu kijk je in elk schilderij naar de handen 🤲\n#kunst #schilderijen #kunstgeschiedenis #details #slowliving",
+  "pl": "od teraz na każdym obrazie będziesz patrzeć na dłonie 🤲\n#sztuka #obrazy #historiasztuki #detale #slowliving",
+  "tr": "artık her tabloda ellere bakacaksın 🤲\n#sanat #tablo #sanattarihi #detaylar #slowliving",
+  "sr": "od sada ćeš na svakoj slici gledati ruke 🤲\n#umetnost #slike #istorijaumetnosti #detalji #slowliving",
+  "hu": "mostantól minden festményen a kezeket fogod nézni 🤲\n#művészet #festmények #művészettörténet #részletek #slowliving",
+  "ro": "de acum o să te uiți la mâini în fiecare tablou 🤲\n#artă #pictură #istoriaartei #detalii #slowliving",
+  "lv": "tagad katrā gleznā tu skatīsies uz rokām 🤲\n#māksla #gleznas #mākslasvēsture #detaļas #slowliving",
+  "cs": "teď budeš na každém obraze koukat na ruce 🤲\n#umění #obrazy #dějinyumění #detaily #slowliving"
  },
  "musique": {
   "titre": "Can't Fall In Love (Amaré)",
@@ -68,6 +94,45 @@
    },
    "en": {
     "titre": "What a painting tells you based on {what the hands are doing}"
+   },
+   "de": {
+    "titre": "Was dir ein Gemälde verrät, je nachdem, {was die Hände tun}"
+   },
+   "fr": {
+    "titre": "Ce qu'un tableau te raconte selon {ce que font les mains}"
+   },
+   "it": {
+    "titre": "Cosa ti racconta un quadro in base a {cosa fanno le mani}"
+   },
+   "es": {
+    "titre": "Lo que te cuenta un cuadro según {lo que hacen las manos}"
+   },
+   "pt-BR": {
+    "titre": "O que um quadro te conta de acordo com {o que as mãos estão fazendo}"
+   },
+   "nl": {
+    "titre": "Wat een schilderij je vertelt via {wat de handen doen}"
+   },
+   "pl": {
+    "titre": "Co zdradza obraz, gdy patrzysz na {to, co robią dłonie}"
+   },
+   "tr": {
+    "titre": "{Ellerin ne yaptığına} göre bir tablo sana ne anlatır"
+   },
+   "sr": {
+    "titre": "Šta ti slika govori na osnovu {toga šta rade ruke}"
+   },
+   "hu": {
+    "titre": "Mit árul el egy festmény abból, {mit csinálnak a kezek}"
+   },
+   "ro": {
+    "titre": "Ce îți spune un tablou după {ce fac mâinile}"
+   },
+   "lv": {
+    "titre": "Ko glezna tev pastāsta pēc tā, {ko dara rokas}"
+   },
+   "cs": {
+    "titre": "Co ti obraz prozradí podle toho, {co dělají ruce}"
    }
   },
   {
@@ -76,6 +141,58 @@
    "en": {
     "titre": "Holding",
     "texte": "Love you can see. Van Gogh cut the mother out of the frame and kept only her hands, holding the baby up toward you."
+   },
+   "de": {
+    "titre": "Halten",
+    "texte": "Liebe, die man sieht. Van Gogh schnitt die Mutter aus dem Bild und behielt nur ihre Hände, die dir das Baby entgegenhalten."
+   },
+   "fr": {
+    "titre": "Tenir",
+    "texte": "L'amour qui se voit. Van Gogh a coupé la mère du cadre pour ne garder que ses mains, qui te tendent le bébé."
+   },
+   "it": {
+    "titre": "Tenere",
+    "texte": "Un amore che si vede. Van Gogh ha tagliato fuori la madre e ha tenuto solo le sue mani, che sollevano il bambino verso di te."
+   },
+   "es": {
+    "titre": "Sostener",
+    "texte": "Un amor que se ve. Van Gogh dejó a la madre fuera del encuadre y se quedó solo con sus manos, que te acercan al bebé."
+   },
+   "pt-BR": {
+    "titre": "Segurar",
+    "texte": "Amor que dá pra ver. Van Gogh cortou a mãe do enquadramento e deixou só as mãos dela, erguendo o bebê na sua direção."
+   },
+   "nl": {
+    "titre": "Vasthouden",
+    "texte": "Liefde die je kunt zien. Van Gogh liet de moeder buiten beeld en hield alleen haar handen over, die de baby naar je toe tillen."
+   },
+   "pl": {
+    "titre": "Trzymanie",
+    "texte": "Miłość, którą widać. Van Gogh wyciął matkę z kadru i zostawił tylko jej dłonie, które unoszą dziecko w twoją stronę."
+   },
+   "tr": {
+    "titre": "Tutmak",
+    "texte": "Gözle görülen sevgi. Van Gogh anneyi kadrajdan çıkardı, geriye sadece bebeği sana doğru kaldıran ellerini bıraktı."
+   },
+   "sr": {
+    "titre": "Držanje",
+    "texte": "Ljubav koja se vidi. Van Gogh je izbacio majku iz kadra i zadržao samo njene ruke, koje podižu bebu prema tebi."
+   },
+   "hu": {
+    "titre": "Tartás",
+    "texte": "Szeretet, ami látszik. Van Gogh kivágta az anyát a képből, csak a kezeit hagyta meg, ahogy feléd emeli a babát."
+   },
+   "ro": {
+    "titre": "A ține",
+    "texte": "Iubire pe care o poți vedea. Van Gogh a scos-o pe mamă din cadru și i-a păstrat doar mâinile, care ridică bebelușul spre tine."
+   },
+   "lv": {
+    "titre": "Tur",
+    "texte": "Mīlestība, ko var redzēt. Van Gogs izgrieza māti no kadra un atstāja tikai viņas rokas, kas paceļ mazuli pretī tev."
+   },
+   "cs": {
+    "titre": "Drží",
+    "texte": "Láska, kterou je vidět. Van Gogh matku z obrazu vystřihl a nechal jen její ruce, jak zvedají miminko k tobě."
    }
   },
   {
@@ -84,6 +201,58 @@
    "en": {
     "titre": "Working",
     "texte": "A whole life in one gesture. A woman bends over the fire, her hands busy with the pan. Van Gogh painted the work, not the pose."
+   },
+   "de": {
+    "titre": "Arbeiten",
+    "texte": "Ein ganzes Leben in einer Geste. Eine Frau beugt sich übers Feuer, die Hände mit der Pfanne beschäftigt. Van Gogh malte die Arbeit, nicht die Pose."
+   },
+   "fr": {
+    "titre": "Travailler",
+    "texte": "Toute une vie en un geste. Une femme se penche sur le feu, les mains occupées avec la poêle. Van Gogh a peint le travail, pas la pose."
+   },
+   "it": {
+    "titre": "Lavorare",
+    "texte": "Una vita intera in un gesto. Una donna si china sul fuoco, le mani occupate con la padella. Van Gogh ha dipinto il lavoro, non la posa."
+   },
+   "es": {
+    "titre": "Trabajar",
+    "texte": "Toda una vida en un gesto. Una mujer se inclina sobre el fuego, con las manos ocupadas en la sartén. Van Gogh pintó el trabajo, no la pose."
+   },
+   "pt-BR": {
+    "titre": "Trabalhar",
+    "texte": "Uma vida inteira num gesto. Uma mulher se debruça sobre o fogo, com as mãos ocupadas na panela. Van Gogh pintou o trabalho, não a pose."
+   },
+   "nl": {
+    "titre": "Werken",
+    "texte": "Een heel leven in één gebaar. Een vrouw buigt zich over het vuur, haar handen bezig met de pan. Van Gogh schilderde het werk, niet de pose."
+   },
+   "pl": {
+    "titre": "Praca",
+    "texte": "Całe życie w jednym geście. Kobieta pochyla się nad ogniem, jej dłonie zajęte są patelnią. Van Gogh namalował pracę, nie pozę."
+   },
+   "tr": {
+    "titre": "Çalışmak",
+    "texte": "Tek bir harekette koca bir hayat. Bir kadın ateşin üzerine eğilmiş, elleri tavayla meşgul. Van Gogh pozu değil, emeği resmetti."
+   },
+   "sr": {
+    "titre": "Rad",
+    "texte": "Ceo život u jednom pokretu. Žena se naginje nad vatru, ruke su joj zauzete tiganjem. Van Gogh je naslikao rad, a ne pozu."
+   },
+   "hu": {
+    "titre": "Munka",
+    "texte": "Egy egész élet egyetlen mozdulatban. Egy asszony a tűz fölé hajol, a keze a serpenyővel dolgozik. Van Gogh a munkát festette meg, nem a pózt."
+   },
+   "ro": {
+    "titre": "A munci",
+    "texte": "O viață întreagă într-un singur gest. O femeie se apleacă deasupra focului, cu mâinile ocupate cu tigaia. Van Gogh a pictat munca, nu postura."
+   },
+   "lv": {
+    "titre": "Strādā",
+    "texte": "Visa dzīve vienā žestā. Sieviete noliecas pār uguni, rokas aizņemtas ar pannu. Van Gogs gleznoja darbu, nevis pozu."
+   },
+   "cs": {
+    "titre": "Pracují",
+    "texte": "Celý život v jediném gestu. Žena se sklání nad ohněm, ruce zaměstnané pánví. Van Gogh maloval práci, ne pózu."
    }
   },
   {
@@ -92,6 +261,58 @@
    "en": {
     "titre": "Playing",
     "texte": "Look at the hands: every player keeps his cards close, and nobody looks up. Artura gives me one painting a day and the story behind it. Ten quiet minutes."
+   },
+   "de": {
+    "titre": "Spielen",
+    "texte": "Schau auf die Hände: Jeder Spieler hält seine Karten dicht bei sich, und keiner blickt auf. Artura zeigt mir jeden Tag ein Gemälde und seine Geschichte. Zehn ruhige Minuten."
+   },
+   "fr": {
+    "titre": "Jouer",
+    "texte": "Regarde les mains : chaque joueur garde ses cartes contre lui, et personne ne lève les yeux. Artura me donne un tableau par jour et l'histoire qui va avec. Dix minutes au calme."
+   },
+   "it": {
+    "titre": "Giocare",
+    "texte": "Guarda le mani: ogni giocatore tiene le carte strette a sé, e nessuno alza lo sguardo. Artura mi dà un quadro al giorno e la storia che c'è dietro. Dieci minuti di calma."
+   },
+   "es": {
+    "titre": "Jugar",
+    "texte": "Fíjate en las manos: cada jugador se guarda bien las cartas y nadie levanta la vista. Artura me da un cuadro al día y la historia que hay detrás. Diez minutos de calma."
+   },
+   "pt-BR": {
+    "titre": "Jogar",
+    "texte": "Olha as mãos: cada jogador guarda as cartas bem perto, e ninguém levanta os olhos. Artura me mostra um quadro por dia e a história por trás dele. Dez minutos de calma."
+   },
+   "nl": {
+    "titre": "Spelen",
+    "texte": "Kijk naar de handen: elke speler houdt zijn kaarten bij zich, niemand kijkt op. In Artura krijg ik elke dag één schilderij en het verhaal erachter. Tien rustige minuten."
+   },
+   "pl": {
+    "titre": "Gra",
+    "texte": "Spójrz na dłonie: każdy gracz trzyma karty blisko siebie i nikt nie podnosi wzroku. W aplikacji Artura dostaję codziennie jeden obraz i jego historię. Dziesięć spokojnych minut."
+   },
+   "tr": {
+    "titre": "Oynamak",
+    "texte": "Ellere bak: her oyuncu kartlarını kendine yakın tutuyor ve kimse başını kaldırmıyor. Artura'da her gün bir tablo ve arkasındaki hikâye beni bekliyor. On sakin dakika."
+   },
+   "sr": {
+    "titre": "Igra",
+    "texte": "Pogledaj ruke: svaki igrač drži karte uz sebe i niko ne podiže pogled. U aplikaciji Artura svaki dan dobijam jednu sliku i priču iza nje. Deset mirnih minuta."
+   },
+   "hu": {
+    "titre": "Játék",
+    "texte": "Nézd a kezeket: minden játékos szorosan tartja a lapjait, és senki sem néz fel. Az Artura alkalmazásban naponta kapok egy festményt és a mögötte rejlő történetet. Tíz csendes perc."
+   },
+   "ro": {
+    "titre": "A juca",
+    "texte": "Uită-te la mâini: fiecare jucător își ține cărțile aproape și nimeni nu ridică privirea. Pe Artura primesc câte un tablou pe zi și povestea din spatele lui. Zece minute de liniște."
+   },
+   "lv": {
+    "titre": "Spēlē",
+    "texte": "Paskaties uz rokām: katrs spēlētājs tur kārtis cieši pie sevis, un neviens nepaceļ acis. Lietotnē Artura es katru dienu saņemu vienu gleznu un stāstu aiz tās. Desmit klusas minūtes."
+   },
+   "cs": {
+    "titre": "Hrají",
+    "texte": "Podívej se na ruce: každý hráč si drží karty u těla a nikdo nezvedne oči. V aplikaci Artura dostávám každý den jeden obraz a příběh za ním. Deset klidných minut."
    }
   },
   {
@@ -100,6 +321,58 @@
    "en": {
     "titre": "Reaching out",
     "texte": "Hals painted Scriverius's hand as if it rests on the frame, coming out of the picture toward you. Four hundred years later, it still works."
+   },
+   "de": {
+    "titre": "Hinausgreifen",
+    "texte": "Hals malte die Hand von Scriverius, als läge sie auf dem Rahmen und käme dir aus dem Bild entgegen. Vierhundert Jahre später wirkt es immer noch."
+   },
+   "fr": {
+    "titre": "Sortir du cadre",
+    "texte": "Hals a peint la main de Scriverius comme posée sur le cadre, sortant du tableau vers toi. Quatre cents ans plus tard, ça marche encore."
+   },
+   "it": {
+    "titre": "Protendersi",
+    "texte": "Hals ha dipinto la mano di Scriverius come se poggiasse sulla cornice, uscendo dal quadro verso di te. Quattrocento anni dopo, funziona ancora."
+   },
+   "es": {
+    "titre": "Salir del cuadro",
+    "texte": "Hals pintó la mano de Scriverius como si se apoyara en el marco, saliendo del cuadro hacia ti. Cuatrocientos años después, sigue funcionando."
+   },
+   "pt-BR": {
+    "titre": "Sair do quadro",
+    "texte": "Hals pintou a mão de Scriverius como se estivesse apoiada na moldura, saindo do quadro na sua direção. Quatrocentos anos depois, ainda funciona."
+   },
+   "nl": {
+    "titre": "Naar je toe reiken",
+    "texte": "Hals schilderde de hand van Scriverius alsof die op de lijst rust en uit het schilderij naar je toe komt. Vierhonderd jaar later werkt het nog steeds."
+   },
+   "pl": {
+    "titre": "Wyciągnięta dłoń",
+    "texte": "Hals namalował dłoń Scriveriusa tak, jakby opierała się o ramę i wychodziła z obrazu w twoją stronę. Czterysta lat później wciąż to działa."
+   },
+   "tr": {
+    "titre": "Uzanmak",
+    "texte": "Hals, Scriverius'un elini sanki çerçeveye dayanıyor ve tablodan sana doğru uzanıyormuş gibi resmetti. Dört yüz yıl sonra hâlâ işe yarıyor."
+   },
+   "sr": {
+    "titre": "Pružena ruka",
+    "texte": "Hals je naslikao Scriveriusovu ruku kao da počiva na ramu i izlazi iz slike prema tebi. Četiristo godina kasnije, to i dalje deluje."
+   },
+   "hu": {
+    "titre": "Kinyúló kéz",
+    "texte": "Hals úgy festette meg Scriverius kezét, mintha a kereten nyugodna, és kinyúlna a képből feléd. Négyszáz év után is működik."
+   },
+   "ro": {
+    "titre": "A întinde mâna",
+    "texte": "Hals a pictat mâna lui Scriverius de parcă s-ar sprijini pe ramă, ieșind din tablou spre tine. După patru sute de ani, încă funcționează."
+   },
+   "lv": {
+    "titre": "Sniedzas",
+    "texte": "Halss uzgleznoja Skrīveriusa roku tā, it kā tā balstītos uz rāmja un sniegtos ārā no gleznas pretī tev. Pēc četrsimt gadiem tas joprojām strādā."
+   },
+   "cs": {
+    "titre": "Natahují se",
+    "texte": "Hals namaloval Scriveriovu ruku, jako by spočívala na rámu a vystupovala z obrazu k tobě. Po čtyřech stech letech to pořád funguje."
    }
   }
  ]

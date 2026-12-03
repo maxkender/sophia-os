@@ -57,7 +57,7 @@ const STYLE: Record<"gras" | "serie" | "pilule" | "grand", Style> = {
 const NOIR = "#0B0B0B";
 const BLEU = "#1C3FAE";
 
-export type Effacement = "masque" | "miroir" | "rangs" | "aucun" | [number, number];
+export type Effacement = "masque" | "miroir" | "rangs" | "aucun" | [number, number] | "grain";
 export type Zone = {
   id: string;
   type: "gras" | "serie" | "pilule" | "grand" | "calyra" | "logo" | "image" | "masque" | "efface" | "flou";
@@ -65,6 +65,8 @@ export type Zone = {
   box: [number, number, number, number];
   /** Taille de départ ; sinon celle du type. */
   taille?: number;
+  /** Interligne propre à la zone (sinon celui du style) : de l'air pour les accents d'une 2e ligne en capitales. */
+  pas?: number;
   /** Comment effacer son texte (voir plus haut). */
   efface?: Effacement;
   /** Le texte : noir (« sombre », défaut), « bleu » (sa slide d'appli) ; « clair » ou « cerne » ne servent qu'à la retouche d'un texte clair. */
@@ -324,6 +326,38 @@ function retoucher(ctx: Ctx, [x, y, l, h]: Zone["box"], teinte: "clair" | "sombr
       }
   }
   ctx.putImageData(img, X, Y);
+}
+/**
+ * « grain » : les rangs, puis le grain de son papier (le blanc n'est pas uni) : chaque rangée
+ * reçoit l'écart à la moyenne d'une rangée de la bande de 8 px juste au-dessus de la zone
+ * (tirée au hasard, décalée au hasard), sans les pixels qui s'écartent de plus de 25 (un trait).
+ */
+function grain(ctx: Ctx, box: Zone["box"]) {
+  const [x, y, l, h] = box;
+  const m = Math.min(8, y);
+  if (m < 2) return rangs(ctx, box);
+  const bande = ctx.getImageData(x, y - m, l, m).data;
+  const ecarts: number[][] = [];
+  for (let j = 0; j < m; j++) {
+    let s = 0;
+    for (let i = 0; i < l; i++) { const k = (j * l + i) * 4; s += (bande[k] + bande[k + 1] + bande[k + 2]) / 3; }
+    const moy = s / l;
+    ecarts.push(Array.from({ length: l }, (_, i) => { const k = (j * l + i) * 4; const e = (bande[k] + bande[k + 1] + bande[k + 2]) / 3 - moy; return Math.abs(e) > 25 ? 0 : e; }));
+  }
+  rangs(ctx, box);
+  const img = ctx.getImageData(x, y, l, h);
+  const d = img.data;
+  let graine = (x * 7919 + y * 104729) >>> 0;
+  const hasard = () => ((graine = (graine * 1664525 + 1013904223) >>> 0) / 4294967296);
+  for (let j = 0; j < h; j++) {
+    const e = ecarts[Math.floor(hasard() * m)];
+    const dec = Math.floor(hasard() * l);
+    for (let i = 0; i < l; i++) {
+      const k = (j * l + i) * 4, v = e[(i + dec) % l];
+      d[k] += v; d[k + 1] += v; d[k + 2] += v;
+    }
+  }
+  ctx.putImageData(img, x, y);
 }
 /** Chaque rangée de la zone reprend la couleur de ses bords (un fond uni ou un dégradé). */
 function rangs(ctx: Ctx, [x, y, l, h]: Zone["box"]) {
@@ -667,6 +701,7 @@ export async function rendreSlide(post: Post, s: Slide, langue: string): Promise
       const teinte = couleur === "bleu" ? "sombre" : couleur;
       if (methode === "masque" || methode === "miroir") retoucher(ctx, z.box, teinte, z.coupes, methode === "miroir" ? "miroir" : "diffusion");
       else if (methode === "rangs") rangs(ctx, z.box);
+      else if (methode === "grain") grain(ctx, z.box);
       else rapiecer(ctx, src, z.box, methode, z.contour);
     }
     if (z.type === "masque" || z.type === "efface") continue;
@@ -677,7 +712,7 @@ export async function rendreSlide(post: Post, s: Slide, langue: string): Promise
     }
     let texte = t[z.id];
     if (typeof texte !== "string" || !texte.trim()) throw new Error(`${ou} : texte manquant pour la zone ${z.id}`);
-    const st = STYLE[z.type];
+    const st = z.pas ? { ...STYLE[z.type], pas: z.pas } : STYLE[z.type];
     if (st.casse === "majuscules") texte = texte.toLocaleUpperCase(langue);
     // (Dans une pastille, le texte garde une marge de 5 % de chaque côté : il ne touche jamais le pinceau.)
     const marge = z.type === "pilule" ? l * 0.05 : 0;

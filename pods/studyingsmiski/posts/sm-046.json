@@ -1,0 +1,432 @@
+{
+ "id": "sm-046",
+ "type_bleo": "full_test",
+ "musique": {
+  "titre": "New Jeans",
+  "url": "https://www.tiktok.com/music/new-jeans-7251860325203593218"
+ },
+ "notes": "Full test du 03/12 (pods/ROUTINE.md §5.4) : accroche jamais faite chez nous, au format de ses listes d'applis (cartes en timbre, papier vert, stickers, bulle) : « apps for a quiet night in ». Sophia en 3e carte (cta A), ni première ni dernière. Angle de placement du label (sinon : une vie douce, lente et curieuse) appliqué à la bulle ; la phrase de la carte reste celle de l'AGENT.md. Autres applis douces, lues sur leur fiche App Store : Endel (paysages sonores, mode sommeil), 2048 (jeu de logique), Daylio (micro-journal). Toutes sur l'App Store des 10 pays et sur Android (lookup iTunes du 20 et du 21/11). Musique : la sienne de sa liste du 04/11 (70 k).",
+ "titre": {
+  "en": "apps for a quiet night in",
+  "fr": "les applis de mes soirées tranquilles",
+  "es": "apps para una noche tranquila en casa",
+  "es-419": "apps para una noche tranquila en casa",
+  "it": "app per una serata tranquilla a casa",
+  "tr": "evde sakin bir akşam için uygulamalar",
+  "pt-BR": "apps pra uma noite tranquila em casa",
+  "de": "apps für einen ruhigen abend zu hause",
+  "sl": "aplikacije za miren večer doma",
+  "hu": "appok egy nyugodt otthoni estéhez"
+ },
+ "legendes": {
+  "en": "tea, blanket, phone on soft mode 🕯️🍵 #studytok #studytips #academicweapon #studentlife #college",
+  "fr": "thé, plaid et téléphone en mode doux 🕯️🍵 #studytok #etudiante #conseilsetudes #fac #academicweapon",
+  "es": "té, mantita y el móvil en modo suave 🕯️🍵 #studytok #estudiar #universidad #consejosdeestudio #academicweapon",
+  "es-419": "té, cobija y el celular en modo suave 🕯️🍵 #studytok #estudiar #universidad #tipsdeestudio #academicweapon",
+  "it": "tè, coperta e telefono in modalità soft 🕯️🍵 #studytok #studiare #università #consiglistudio #academicweapon",
+  "tr": "çay, battaniye ve yumuşak modda telefon 🕯️🍵 #studytok #derscalis #üniversite #öğrenci #academicweapon",
+  "pt-BR": "chá, cobertor e celular no modo suave 🕯️🍵 #studytok #estudos #faculdade #dicasdeestudo #academicweapon",
+  "de": "tee, decke und handy im sanften modus 🕯️🍵 #studytok #lernen #studium #lerntipps #academicweapon",
+  "sl": "čaj, odeja in telefon v nežnem načinu 🕯️🍵 #studytok #učenje #študij #faks #academicweapon",
+  "hu": "tea, pléd és telefon puha módban 🕯️🍵 #studytok #tanulás #egyetem #tanulásitippek #academicweapon"
+ },
+ "slides": [
+  {
+   "type": "couverture",
+   "fond": "images/fonds/vert.jpg",
+   "titre_largeur": 480,
+   "elements": [
+    {
+     "type": "sticker",
+     "image": "images/stickers/bougie.png",
+     "x": 40,
+     "y": 150,
+     "l": 200,
+     "rotation": -8
+    },
+    {
+     "type": "sticker",
+     "image": "images/stickers/matcha.png",
+     "x": 830,
+     "y": 130,
+     "l": 180,
+     "rotation": 10
+    },
+    {
+     "type": "sticker",
+     "image": "images/stickers/grenouille-casque.png",
+     "x": 30,
+     "y": 730,
+     "l": 260,
+     "rotation": -6
+    },
+    {
+     "type": "sticker",
+     "image": "images/stickers/chat.png",
+     "x": 800,
+     "y": 720,
+     "l": 230,
+     "rotation": 6
+    }
+   ],
+   "en": {
+    "titre": "apps for a\nquiet night in",
+    "sous": "soft evening\nedition"
+   },
+   "fr": {
+    "titre": "les applis de\nmes soirées\ntranquilles",
+    "sous": "spécial\nsoirée douce"
+   },
+   "es": {
+    "titre": "apps para\nuna noche\ntranquila",
+    "sous": "edición\nnoche suave"
+   },
+   "es-419": {
+    "titre": "apps para\nuna noche\ntranquila",
+    "sous": "edición\nnoche suave"
+   },
+   "it": {
+    "titre": "app per una\nserata\ntranquilla",
+    "sous": "edizione\nserata soft"
+   },
+   "tr": {
+    "titre": "sakin bir\nakşam için\nuygulamalar",
+    "sous": "yumuşak akşam\nversiyonu"
+   },
+   "pt-BR": {
+    "titre": "apps pra uma\nnoite tranquila\nem casa",
+    "sous": "edição\nnoite suave"
+   },
+   "de": {
+    "titre": "apps für einen\nruhigen abend",
+    "sous": "sanfte\nabend-edition"
+   },
+   "sl": {
+    "titre": "aplikacije\nza miren\nvečer doma",
+    "sous": "nežna\nvečerna izdaja"
+   },
+   "hu": {
+    "titre": "appok egy\nnyugodt\nestéhez",
+    "sous": "puha esti\nkiadás"
+   }
+  },
+  {
+   "type": "appli",
+   "fond": "images/fonds/vert.jpg",
+   "icone": "images/applis/endel/icone.jpg",
+   "max_lignes": 6,
+   "elements": [
+    {
+     "type": "sticker",
+     "image": "images/stickers/ecouteurs.png",
+     "x": 50,
+     "y": 740,
+     "l": 270,
+     "rotation": -8
+    },
+    {
+     "type": "sticker",
+     "image": "images/stickers/grenouille-2.png",
+     "x": 790,
+     "y": 710,
+     "l": 250,
+     "rotation": 6
+    }
+   ],
+   "en": {
+    "nom": "Endel",
+    "plateformes": "iOS, Android",
+    "texte": "soft soundscapes that slowly turn into sleep sounds. my room feels calm the second i press play."
+   },
+   "fr": {
+    "nom": "Endel",
+    "plateformes": "iOS, Android",
+    "texte": "des ambiances sonores douces qui se transforment peu à peu en sons pour dormir. ma chambre devient calme dès que j'appuie sur play."
+   },
+   "es": {
+    "nom": "Endel",
+    "plateformes": "iOS, Android",
+    "texte": "paisajes sonoros suaves que poco a poco se vuelven sonidos para dormir. mi cuarto se calma en cuanto le doy al play."
+   },
+   "es-419": {
+    "nom": "Endel",
+    "plateformes": "iOS, Android",
+    "texte": "paisajes sonoros suaves que poco a poco se vuelven sonidos para dormir. mi cuarto se calma en cuanto le doy play."
+   },
+   "it": {
+    "nom": "Endel",
+    "plateformes": "iOS, Android",
+    "texte": "paesaggi sonori morbidi che piano piano diventano suoni per dormire. la mia stanza si calma appena premo play."
+   },
+   "tr": {
+    "nom": "Endel",
+    "plateformes": "iOS, Android",
+    "texte": "yavaş yavaş uyku seslerine dönüşen yumuşak ses manzaraları. play'e basar basmaz odam sakinleşiyor."
+   },
+   "pt-BR": {
+    "nom": "Endel",
+    "plateformes": "iOS, Android",
+    "texte": "paisagens sonoras suaves que viram sons pra dormir aos poucos. meu quarto fica calmo assim que eu dou play."
+   },
+   "de": {
+    "nom": "Endel",
+    "plateformes": "iOS, Android",
+    "texte": "sanfte klangwelten, die langsam zu schlafklängen werden. mein zimmer wird ruhig, sobald ich auf play drücke."
+   },
+   "sl": {
+    "nom": "Endel",
+    "plateformes": "iOS, Android",
+    "texte": "nežne zvočne kulise, ki se počasi spremenijo v zvoke za spanje. soba se umiri, takoj ko pritisnem play."
+   },
+   "hu": {
+    "nom": "Endel",
+    "plateformes": "iOS, Android",
+    "texte": "lágy hangtájak, amik lassan alvóhangokká válnak. a szobám megnyugszik, amint megnyomom a playt."
+   }
+  },
+  {
+   "type": "appli",
+   "fond": "images/fonds/vert.jpg",
+   "icone": "images/applis/2048/icone.jpg",
+   "max_lignes": 6,
+   "elements": [
+    {
+     "type": "sticker",
+     "image": "images/stickers/puzzle.png",
+     "x": 70,
+     "y": 730,
+     "l": 220,
+     "rotation": -12
+    },
+    {
+     "type": "sticker",
+     "image": "images/stickers/tasse.png",
+     "x": 810,
+     "y": 740,
+     "l": 210,
+     "rotation": 6
+    }
+   ],
+   "en": {
+    "nom": "2048",
+    "plateformes": "iOS, Android",
+    "texte": "slide the tiles and merge them up to 2048. one slow game with my tea and my brain unwinds."
+   },
+   "fr": {
+    "nom": "2048",
+    "plateformes": "iOS, Android",
+    "texte": "faire glisser les tuiles et les fusionner jusqu'à 2048. une partie tranquille avec mon thé et mon cerveau se détend."
+   },
+   "es": {
+    "nom": "2048",
+    "plateformes": "iOS, Android",
+    "texte": "desliza las fichas y júntalas hasta llegar a 2048. una partida tranquila con mi té y mi cabeza se relaja."
+   },
+   "es-419": {
+    "nom": "2048",
+    "plateformes": "iOS, Android",
+    "texte": "desliza las fichas y júntalas hasta llegar a 2048. una partida tranquila con mi té y mi cabeza se relaja."
+   },
+   "it": {
+    "nom": "2048",
+    "plateformes": "iOS, Android",
+    "texte": "fai scorrere le tessere e uniscile fino a 2048. una partita tranquilla con il mio tè e la testa si rilassa."
+   },
+   "tr": {
+    "nom": "2048",
+    "plateformes": "iOS, Android",
+    "texte": "karoları kaydırıp 2048'e kadar birleştir. çayımla sakin bir oyun ve kafam rahatlıyor."
+   },
+   "pt-BR": {
+    "nom": "2048",
+    "plateformes": "iOS, Android",
+    "texte": "deslize as peças e junte até chegar no 2048. uma partida tranquila com meu chá e minha cabeça relaxa."
+   },
+   "de": {
+    "nom": "2048",
+    "plateformes": "iOS, Android",
+    "texte": "kacheln schieben und bis 2048 zusammenführen. ein ruhiges spiel zum tee und mein kopf entspannt sich."
+   },
+   "sl": {
+    "nom": "2048",
+    "plateformes": "iOS, Android",
+    "texte": "premikaj ploščice in jih združuj do 2048. ena mirna igra ob čaju in glava se sprosti."
+   },
+   "hu": {
+    "nom": "2048",
+    "plateformes": "iOS, Android",
+    "texte": "csúsztasd a lapokat és egyesítsd őket 2048-ig. egy nyugodt játék a teám mellett, és kikapcsol az agyam."
+   }
+  },
+  {
+   "type": "appli",
+   "sophia": true,
+   "fond": "images/fonds/vert.jpg",
+   "max_lignes": 5,
+   "elements": [
+    {
+     "type": "polaroid",
+     "image": "images/photos/cafe.jpg",
+     "x": 35,
+     "y": 695,
+     "l": 400,
+     "h": 315,
+     "rotation": -4
+    },
+    {
+     "type": "sticker",
+     "image": "images/stickers/dango.png",
+     "x": 850,
+     "y": 100,
+     "l": 170,
+     "rotation": 14
+    },
+    {
+     "type": "bulle",
+     "x": 465,
+     "y": 700,
+     "l": 440,
+     "h": 250,
+     "queue": {
+      "x": 415,
+      "y": 850
+     }
+    }
+   ],
+   "en": {
+    "nom": "Sophia",
+    "plateformes": "iOS",
+    "texte": "a 10-minute lesson every day on history, philosophy or science, then a quiz so it actually sticks!",
+    "bulle": "one curious thing before bed!"
+   },
+   "fr": {
+    "nom": "Sophia",
+    "plateformes": "iOS",
+    "texte": "une leçon de 10 minutes par jour en histoire, philo ou sciences, puis un quiz pour que ça reste vraiment !",
+    "bulle": "un truc curieux avant de dormir !"
+   },
+   "es": {
+    "nom": "Sophia",
+    "plateformes": "iOS",
+    "texte": "una lección de 10 minutos al día de historia, filosofía o ciencia, ¡y luego un quiz para que se te quede de verdad!",
+    "bulle": "una curiosidad antes de dormir!"
+   },
+   "es-419": {
+    "nom": "Sophia",
+    "plateformes": "iOS",
+    "texte": "una lección de 10 minutos al día de historia, filosofía o ciencia, ¡y después un quiz para que de verdad se te quede!",
+    "bulle": "una curiosidad antes de dormir!"
+   },
+   "it": {
+    "nom": "Sophia",
+    "plateformes": "iOS",
+    "texte": "una lezione di 10 minuti al giorno di storia, filosofia o scienze, poi un quiz così ti resta davvero!",
+    "bulle": "una curiosità prima di dormire!"
+   },
+   "tr": {
+    "nom": "Sophia",
+    "plateformes": "iOS",
+    "texte": "her gün tarih, felsefe ya da bilim üzerine 10 dakikalık bir ders, sonra aklında kalsın diye kısa bir test!",
+    "bulle": "uyumadan önce meraklı bir şey!"
+   },
+   "pt-BR": {
+    "nom": "Sophia",
+    "plateformes": "iOS",
+    "texte": "uma aula de 10 minutos por dia de história, filosofia ou ciências, e depois um quiz pra fixar de verdade!",
+    "bulle": "uma curiosidade antes de dormir!"
+   },
+   "de": {
+    "nom": "Sophia",
+    "plateformes": "iOS",
+    "texte": "jeden tag 10 minuten geschichte, philosophie oder wissenschaft, dann ein quiz, damit es wirklich hängen bleibt!",
+    "bulle": "etwas spannendes vor dem schlafen!"
+   },
+   "sl": {
+    "nom": "Sophia",
+    "plateformes": "iOS",
+    "texte": "vsak dan 10-minutna lekcija iz zgodovine, filozofije ali znanosti, nato pa kviz, da ti res ostane v glavi!",
+    "bulle": "nekaj zanimivega pred spanjem!"
+   },
+   "hu": {
+    "nom": "Sophia",
+    "plateformes": "iOS",
+    "texte": "napi 10 perc történelem, filozófia vagy tudomány, utána egy kvíz, hogy tényleg megmaradjon!",
+    "bulle": "valami érdekes lefekvés előtt!"
+   }
+  },
+  {
+   "type": "appli",
+   "fond": "images/fonds/vert.jpg",
+   "icone": "images/applis/daylio/icone.jpg",
+   "max_lignes": 6,
+   "elements": [
+    {
+     "type": "sticker",
+     "image": "images/stickers/carnet.png",
+     "x": 70,
+     "y": 740,
+     "l": 210,
+     "rotation": -10
+    },
+    {
+     "type": "sticker",
+     "image": "images/stickers/oiseau.png",
+     "x": 820,
+     "y": 750,
+     "l": 190,
+     "rotation": 6
+    }
+   ],
+   "en": {
+    "nom": "Daylio",
+    "plateformes": "iOS, Android",
+    "texte": "two taps to log how my day felt, then i see what made it a good one. the best way to close the day."
+   },
+   "fr": {
+    "nom": "Daylio",
+    "plateformes": "iOS, Android",
+    "texte": "deux clics pour noter comment s'est passée ma journée, puis je vois ce qui l'a rendue belle. la meilleure façon de la finir."
+   },
+   "es": {
+    "nom": "Daylio",
+    "plateformes": "iOS, Android",
+    "texte": "dos toques para apuntar cómo ha ido mi día y luego veo qué lo hizo bonito. la mejor forma de cerrarlo."
+   },
+   "es-419": {
+    "nom": "Daylio",
+    "plateformes": "iOS, Android",
+    "texte": "dos toques para anotar cómo estuvo mi día y luego veo qué lo hizo bonito. la mejor forma de cerrarlo."
+   },
+   "it": {
+    "nom": "Daylio",
+    "plateformes": "iOS, Android",
+    "texte": "due tocchi per segnare com'è andata la giornata, poi vedo cosa l'ha resa bella. il modo migliore per chiuderla."
+   },
+   "tr": {
+    "nom": "Daylio",
+    "plateformes": "iOS, Android",
+    "texte": "günümün nasıl geçtiğini iki dokunuşla kaydediyorum, sonra onu neyin güzelleştirdiğini görüyorum. günü kapatmanın en iyi yolu."
+   },
+   "pt-BR": {
+    "nom": "Daylio",
+    "plateformes": "iOS, Android",
+    "texte": "dois toques pra anotar como foi meu dia, depois eu vejo o que deixou ele bom. o melhor jeito de fechar o dia."
+   },
+   "de": {
+    "nom": "Daylio",
+    "plateformes": "iOS, Android",
+    "texte": "zwei taps, um festzuhalten, wie mein tag war, dann sehe ich, was ihn schön gemacht hat. der beste tagesabschluss."
+   },
+   "sl": {
+    "nom": "Daylio",
+    "plateformes": "iOS, Android",
+    "texte": "dva dotika, da zapišem, kakšen je bil moj dan, potem vidim, kaj ga je naredilo lepega. najboljši zaključek dneva."
+   },
+   "hu": {
+    "nom": "Daylio",
+    "plateformes": "iOS, Android",
+    "texte": "két koppintás, hogy rögzítsem, milyen volt a napom, aztán látom, mitől lett jó. a legjobb napzárás."
+   }
+  }
+ ]
+}

@@ -1,0 +1,54 @@
+{
+  "source_id": "bsg-o434",
+  "type_bleo": "full_test",
+  "titre": "pourquoi je lis des essais même quand ils me font peur #essais #lecture #pourtoi",
+  "musique_titre": "une barque sur l'océan",
+  "musique_url": "https://www.tiktok.com/music/une-barque-sur-locean-7221810714707495722",
+  "inspirations": [],
+  "notes": "Accroche réécrite après refus du guichet (theme_gagnant). full test. Accroche jamais faite chez nous, sans thème gagnant connu du label. cta A. Récit « je », aucun fait daté. Différent du thème « un classique par mois » (essais, pas romans). Routine du 3/12 sur BLEO (par_jour 18 ; angle de placement du label lu avec node ../angle.mjs et appliqué à la slide Sophia ; toute la banque d'images, slide Sophia jamais sur une personne reconnaissable ni sur une appli concurrente ; son en rotation ; validation automatique à 1 h, donc aperçus relus avant dépôt). Jauge : 5 full tests et 13 déclinaisons ; seules les lignes 1 à 5 de la boîte se déclinent, donc 5 déclinaisons et 13 full tests. Lignes sautées : 6, 14 (« backed by science »), 7 et 9 (accroches de plus de 120 caractères), 8 (accroche exigée bancale), 10 (« tinas ai »), 11 (« neurosciences »), 12 (« je notes »), 13 (« ge things »), 15 (« enterimarnt »), 16 (« other then »).",
+  "slides": [
+    {
+      "position": 1,
+      "media_id": "cd428a81",
+      "texte_overlay": "pourquoi je lis des essais\nmême quand ils me font peur",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    },
+    {
+      "position": 2,
+      "media_id": "2d33d061",
+      "texte_overlay": "1. j'ai des avis plus nuancés\n\nchaque essai\ndéfend une idée jusqu'au bout.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    },
+    {
+      "position": 3,
+      "media_id": "bc346157",
+      "texte_overlay": "2. je reconnais les arguments\n\net les mauvais raisonnements.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    },
+    {
+      "position": 4,
+      "media_id": "c7b064ae",
+      "texte_overlay": "3. je lis plus lentement\n\net je retiens davantage.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    },
+    {
+      "position": 5,
+      "media_id": "1b25cb34",
+      "texte_overlay": "4. je choisis des sujets variés\n\nl'histoire, l'art, l'économie,\nla philosophie.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    },
+    {
+      "position": 6,
+      "media_id": "a650974b",
+      "texte_overlay": "5. je peux défendre mes idées\n\navant, je n'osais pas donner mon avis.\nmaintenant, j'apprends un truc sur le monde chaque matin. et je sais pourquoi je pense ce que je pense.",
+      "texte_sophia": "5. je peux défendre mes idées\n\navant, je n'osais pas donner mon avis.\nmaintenant, j'ouvre l'appli Sophia chaque matin. et je sais pourquoi je pense ce que je pense.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    },
+    {
+      "position": 7,
+      "media_id": "38847dc3",
+      "texte_overlay": "tu lis des essais ?",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    }
+  ]
+}

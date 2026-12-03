@@ -1,0 +1,6 @@
+{
+ "note": "Comptes relevés par `npm run veille` : le compte modèle (@pagine.disciplina, en italien). Ses posts ont tous moins de 30 jours au 02/12 : `--jours 400` (par défaut) suffit. Budget Apify : 1 $ par semaine glissante.",
+ "comptes": [
+  "pagine.disciplina"
+ ]
+}

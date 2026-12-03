@@ -2,7 +2,7 @@ import { assert, assertEquals } from "jsr:@std/assert@1";
 
 import {
   avecPiedWhatsApp, banniereActive, dateLocale, deciderRelance, echeanceTexte, type FaitsRelance, jourSemaineLocal, joursEntre,
-  NICHE_GENERIQUE, PHRASE_WHATSAPP_EMAIL, relancesDues, VIDEO_GUIDE_WA,
+  NICHE_GENERIQUE, PHRASE_WHATSAPP_EMAIL, refusGardes, relancesDues, VIDEO_GUIDE_WA,
 } from "./whatsapp_relances.ts";
 import { VIDEO_GUIDE_URL } from "./join.ts";
 
@@ -200,4 +200,16 @@ Deno.test("25/11 une seule voix : un posteur créé par Join n'a pas les relance
   assertEquals(relancesDues(join({ ...semaine, premier_post_at: "2026-11-23T10:00:00Z" }), JEUDI), ["no_posts_week"]);
   // ce qui n'est pas la checklist ne change pas (jamais connecté)
   assertEquals(relancesDues(join({ signe_at: "2026-11-23T10:00:00Z", premiere_connexion_at: null }), MARDI), ["account_ready"]);
+});
+
+Deno.test("0913 : garde-fous ajoutés (désactivé, relance bloquée, numéro injoignable)", () => {
+  const cand = (o: Partial<FaitsRelance>) =>
+    faits({ poster_id: null, site_id: "s1", accepte_at: "2026-11-23T18:00:00Z", premiere_connexion_at: null, ...o });
+  assertEquals(deciderRelance(cand({}), { modeAutorise: true, maintenant: MARDI })?.refus, null);
+  assertEquals(deciderRelance(cand({ injoignable: true }), { modeAutorise: true, maintenant: MARDI })?.refus, "numéro injoignable (131026 / 130497 déjà reçu)");
+  assertEquals(refusGardes({ poster_id: "p1", is_active: false }), "profil désactivé");
+  assertEquals(refusGardes({ poster_id: "p1", is_active: true, bloque: "contrat Upwork terminé" }), "relance bloquée : contrat Upwork terminé");
+  assertEquals(refusGardes({ poster_id: "p1", is_active: true }), null);
+  // Un candidat (pas encore de profil) n'est jamais « désactivé ».
+  assertEquals(refusGardes({ poster_id: null, is_active: false }), null);
 });

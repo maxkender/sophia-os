@@ -1,0 +1,56 @@
+{
+ "source_id": "sg-o703",
+ "type_bleo": "full_test",
+ "titre": "the surprising stories behind famous board games #boardgames #games #history #smartgirl #didyouknow",
+ "musique_titre": "salvatore",
+ "musique_url": "https://www.tiktok.com/music/salvatore-7287171432126532384",
+ "inspirations": [
+  "905ac33d-906a-4223-9d93-29df2e258b6f"
+ ],
+ "notes": "cta B. Full test 13/14 (la jauge en demande 14 sur 37) : accroche jamais faite chez nous (« board games » absent des accroches du label et de nos originaux). Angle de placement appliqué. Accroches écrites : « the surprising stories behind famous board games » (retenue : soirées entre amis ; angle « something to bring up »), « games to play with friends » (écartée : liste), « toy history » (écartée : jouets déjà faits). Faits vérifiés : Scrabble (Alfred Butts, 1938, la valeur des lettres calculée d'après la fréquence dans le New York Times), Cluedo (inventé en Angleterre pendant la guerre, publié en 1949), Trivial Pursuit (deux amis à Montréal, 1979), Serpents et échelles (un jeu indien ancien de morale), le jeu de Go (plus de 2 500 ans). Sophia au milieu (cta B). CTA : cta A = dernier item, à la première personne ; cta B = au milieu du deck, sur un fait ou une histoire ; cta C = l'appli comme rituel à la place du scroll (« an app like Sophia »). Le texte de base ne cite jamais Sophia ; la version Sophia est dans texte_sophia.",
+ "slides": [
+  {
+   "position": 1,
+   "media_id": "8a99681a",
+   "texte_overlay": "the surprising stories behind\nfamous board games",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7671621634410777877/1.jpg"
+  },
+  {
+   "position": 2,
+   "media_id": "bb213c74",
+   "texte_overlay": "scrabble, 1938\n\nletter values counted from the\nnew york times.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7671621634410777877/2.jpg"
+  },
+  {
+   "position": 3,
+   "media_id": "2445b3de",
+   "texte_overlay": "cluedo\n\ninvented in england during the war.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7671621634410777877/3.jpg"
+  },
+  {
+   "position": 4,
+   "media_id": "e477a03a",
+   "texte_overlay": "trivial pursuit, 1979\n\ntwo friends in montreal.",
+   "texte_sophia": "trivial pursuit: two friends in montreal, 1979.\nmy kind of game-night fact, from an app like Sophia.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7671621634410777877/4.jpg"
+  },
+  {
+   "position": 5,
+   "media_id": "5d9a7ee9",
+   "texte_overlay": "snakes and ladders\n\nan ancient indian game\nabout good and evil.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7671621634410777877/5.jpg"
+  },
+  {
+   "position": 6,
+   "media_id": "aa9d0872",
+   "texte_overlay": "go\n\nmore than 2,500 years old.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7671621634410777877/6.jpg"
+  },
+  {
+   "position": 7,
+   "media_id": "13678e4e",
+   "texte_overlay": "which one is your favourite?",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7671621634410777877/7.jpg"
+  }
+ ]
+}

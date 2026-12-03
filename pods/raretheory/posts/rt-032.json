@@ -1,0 +1,850 @@
+{
+  "id": "rt-032",
+  "type_bleo": "full_test",
+  "titre": {
+    "en": "deep ideas that will rewire ur brain",
+    "de": "tiefe ideen, die dein hirn neu verdrahten",
+    "it": "idee profonde che ti riprogrammano il cervello",
+    "sv": "djupa idéer som kan koppla om hjärnan",
+    "ro": "idei profunde care îți resetează creierul",
+    "hu": "mély eszmék, amik átírják az agyad",
+    "fr": "idées profondes qui recâblent le cerveau",
+    "tr": "kafanı baştan kuran derin fikirler"
+  },
+  "legendes": {
+    "en": "people have been asking the same big questions for 2,500 years. the answers are still worth knowing.\n\nschools of thought, thought experiments, eastern philosophy, the big questions and the philosophers worth reading.\n\npick one and think about it on ur next walk.\n\nsave this for ur next 3am thought.\n\n#philosophy #stoicism #learning #curiosity #studytok",
+    "de": "menschen stellen seit 2.500 jahren dieselben großen fragen. die antworten lohnen sich immer noch.\n\ndenkschulen, gedankenexperimente, östliche philosophie, die großen fragen und die philosophen, die sich zu lesen lohnen.\n\nsuch dir eins aus und denk bei deinem nächsten spaziergang darüber nach.\n\nspeicher dir das für deinen nächsten gedanken um 3 uhr nachts.\n\n#studytok #learning #philosophie #stoizismus #allgemeinwissen",
+    "it": "da 2.500 anni le persone si fanno le stesse grandi domande. le risposte vale ancora la pena conoscerle.\n\nscuole di pensiero, esperimenti mentali, filosofia orientale, le grandi domande e i filosofi da leggere.\n\nscegline uno e pensaci durante la prossima passeggiata.\n\nsalvalo per il tuo prossimo pensiero delle 3 di notte.\n\n#philosophy #stoicism #learning #curiosity #studytok #filosofia #imparaconte #perte",
+    "sv": "folk har ställt samma stora frågor i 2 500 år. svaren är fortfarande värda att känna till.\n\nfilosofiska skolor, tankeexperiment, österländsk filosofi, de stora frågorna och filosoferna som är värda att läsa.\n\nvälj en och tänk på den på nästa promenad.\n\nspara det här till nästa tanke klockan 3 på natten.\n\n#filosofi #stoicism #learning #studytok #fördig",
+    "ro": "oamenii pun aceleași întrebări mari de 2.500 de ani. răspunsurile încă merită știute.\n\nșcoli de gândire, experimente mentale, filozofie orientală, marile întrebări și filozofii care merită citiți.\n\nalege una și gândește-te la ea la următoarea plimbare.\n\nsalvează asta pt următorul gând de la 3 noaptea.\n\n#studytok #learning #filozofie #stoicism #romania",
+    "hu": "az emberek 2500 éve ugyanazokat a nagy kérdéseket teszik fel. a válaszokat még mindig megéri ismerni.\n\nfilozófiai iskolák, gondolatkísérletek, keleti filozófia, a nagy kérdések és a filozófusok, akiket érdemes olvasni.\n\nválassz egyet, és gondolkodj rajta a következő sétádon.\n\nmentsd el a következő hajnali 3-as gondolatodhoz.\n\n#filozófia #sztoicizmus #magyartiktok #studytok #learning",
+    "fr": "les gens se posent les mêmes grandes questions depuis 2 500 ans. les réponses valent toujours le coup.\n\nles écoles de pensée, les expériences de pensée, la philosophie orientale, les grandes questions et les philosophes à lire.\n\nchoisis-en une et réfléchis-y pendant ta prochaine balade.\n\nenregistre ça pour ta prochaine pensée de 3h du mat.\n\n#philosophie #stoicisme #apprendresurtiktok #studytok #learning",
+    "tr": "insanlar 2.500 yıldır aynı büyük soruları soruyor. cevaplar hâlâ bilmeye değer.\n\ndüşünce okulları, düşünce deneyleri, doğu felsefesi, büyük sorular ve okunmaya değer filozoflar.\n\nbirini seç ve bir sonraki yürüyüşünde onu düşün.\n\ngece 3'teki bir sonraki düşüncen için kaydet.\n\n#studytok #learning #felsefe #stoacılık #keşfet"
+  },
+  "musique": {
+    "titre": "original sound - starxedittt",
+    "url": "https://www.tiktok.com/music/original-sound-7661656522539223815"
+  },
+  "banque": {
+    "images/banque/buste-philosophe.jpg": "459f1fb0-bcd5-45b8-a87e-9c3d5506bd63",
+    "images/banque/bougie-livre.jpg": "0acfe446-daea-45b8-8a4e-c421c59ad18a"
+  },
+  "notes": "Full test, sans post source : format et famille de @raretheory_ (« topic to research when u're bored », 652,5 k et 151,1 k), même gabarit, même musique. Accroche neuve. Écoles, expériences de pensée et philosophes réels, vérifiés ; rien de religieux ni de politique brûlant. Slide Sophia (3, « 02 — what i read first ») : son LOGO, jamais une capture ; cta B. Photos : buste de Socrate (459f1fb0, sculpture antique, pas une célébrité), bougies et carnet (0acfe446, écriture illisible), sans marque.",
+  "slides": [
+    {
+      "type": "couverture",
+      "photos": [
+        {
+          "image": "images/banque/buste-philosophe.jpg",
+          "cadrage": {
+            "y": 0.35
+          }
+        },
+        {
+          "image": "images/banque/bougie-livre.jpg",
+          "cadrage": {
+            "x": 0.35,
+            "y": 0.4
+          }
+        }
+      ],
+      "en": {
+        "titre": "deep ideas that will\nrewire ur brain",
+        "sous_titre": "straight from philosophy"
+      },
+      "de": {
+        "titre": "tiefe ideen, die dein\nhirn neu verdrahten",
+        "sous_titre": "direkt aus der philosophie"
+      },
+      "it": {
+        "titre": "idee profonde che ti\ncambiano il cervello",
+        "sous_titre": "dritte dalla filosofia"
+      },
+      "sv": {
+        "titre": "djupa idéer som kan\nkoppla om hjärnan",
+        "sous_titre": "direkt från filosofin"
+      },
+      "ro": {
+        "titre": "idei profunde care îți\nresetează creierul",
+        "sous_titre": "direct din filozofie"
+      },
+      "hu": {
+        "titre": "mély eszmék, amik\nátírják az agyad",
+        "sous_titre": "egyenesen a filozófiából"
+      },
+      "fr": {
+        "titre": "idées profondes qui\nrecâblent le cerveau",
+        "sous_titre": "tout droit de la philo"
+      },
+      "tr": {
+        "titre": "kafanı baştan kuran\nderin fikirler",
+        "sous_titre": "doğrudan felsefeden"
+      }
+    },
+    {
+      "type": "categorie",
+      "en": {
+        "titre": "Schools of Thought",
+        "sujets": [
+          "Stoicism",
+          "Existentialism",
+          "Epicureanism",
+          "Absurdism",
+          "Cynicism",
+          "Utilitarianism",
+          "Pragmatism",
+          "Rationalism",
+          "Empiricism",
+          "Skepticism",
+          "Nihilism",
+          "Transcendentalism"
+        ]
+      },
+      "de": {
+        "titre": "Denkschulen",
+        "sujets": [
+          "Stoizismus",
+          "Existenzialismus",
+          "Epikureismus",
+          "Absurdismus",
+          "Kynismus",
+          "Utilitarismus",
+          "Pragmatismus",
+          "Rationalismus",
+          "Empirismus",
+          "Skeptizismus",
+          "Nihilismus",
+          "Transzendentalismus"
+        ]
+      },
+      "it": {
+        "titre": "Scuole di pensiero",
+        "sujets": [
+          "Lo stoicismo",
+          "L'esistenzialismo",
+          "L'epicureismo",
+          "L'assurdismo",
+          "Il cinismo",
+          "L'utilitarismo",
+          "Il pragmatismo",
+          "Il razionalismo",
+          "L'empirismo",
+          "Lo scetticismo",
+          "Il nichilismo",
+          "Il trascendentalismo"
+        ]
+      },
+      "sv": {
+        "titre": "Filosofiska skolor",
+        "sujets": [
+          "Stoicism",
+          "Existentialism",
+          "Epikureism",
+          "Absurdism",
+          "Kynism",
+          "Utilitarism",
+          "Pragmatism",
+          "Rationalism",
+          "Empirism",
+          "Skepticism",
+          "Nihilism",
+          "Transcendentalism"
+        ]
+      },
+      "ro": {
+        "titre": "Școli de gândire",
+        "sujets": [
+          "Stoicismul",
+          "Existențialismul",
+          "Epicureismul",
+          "Absurdismul",
+          "Cinismul",
+          "Utilitarismul",
+          "Pragmatismul",
+          "Raționalismul",
+          "Empirismul",
+          "Scepticismul",
+          "Nihilismul",
+          "Transcendentalismul"
+        ]
+      },
+      "hu": {
+        "titre": "Filozófiai iskolák",
+        "sujets": [
+          "Sztoicizmus",
+          "Egzisztencializmus",
+          "Epikureizmus",
+          "Abszurdizmus",
+          "A kinikus iskola",
+          "Utilitarizmus",
+          "Pragmatizmus",
+          "Racionalizmus",
+          "Empirizmus",
+          "Szkepticizmus",
+          "Nihilizmus",
+          "Transzcendentalizmus"
+        ]
+      },
+      "fr": {
+        "titre": "Écoles de pensée",
+        "sujets": [
+          "Stoïcisme",
+          "Existentialisme",
+          "Épicurisme",
+          "Absurdisme",
+          "Cynisme",
+          "Utilitarisme",
+          "Pragmatisme",
+          "Rationalisme",
+          "Empirisme",
+          "Scepticisme",
+          "Nihilisme",
+          "Transcendantalisme"
+        ]
+      },
+      "tr": {
+        "titre": "Düşünce okulları",
+        "sujets": [
+          "Stoacılık",
+          "Varoluşçuluk",
+          "Epikürcülük",
+          "Absürdizm",
+          "Kinizm",
+          "Faydacılık",
+          "Pragmatizm",
+          "Rasyonalizm",
+          "Empirizm",
+          "Şüphecilik",
+          "Nihilizm",
+          "Transandantalizm"
+        ]
+      }
+    },
+    {
+      "type": "categorie",
+      "en": {
+        "titre": "Thought Experiments",
+        "sujets": [
+          "Plato's Cave",
+          "The Ship of Theseus",
+          "The Experience Machine",
+          "The Veil of Ignorance",
+          "Brain in a Vat",
+          "Mary's Room",
+          "The Chinese Room",
+          "Buridan's Donkey",
+          "Pascal's Wager",
+          "The Prisoner's Dilemma",
+          "Descartes' Demon"
+        ]
+      },
+      "de": {
+        "titre": "Gedankenexperimente",
+        "sujets": [
+          "Platons Höhlengleichnis",
+          "Das Schiff des Theseus",
+          "Die Erlebnismaschine",
+          "Der Schleier des Nichtwissens",
+          "Gehirn im Tank",
+          "Marys Zimmer",
+          "Das Chinesische Zimmer",
+          "Buridans Esel",
+          "Die Pascalsche Wette",
+          "Das Gefangenendilemma",
+          "Descartes' böser Dämon"
+        ]
+      },
+      "it": {
+        "titre": "Esperimenti mentali",
+        "sujets": [
+          "Il mito della caverna",
+          "La nave di Teseo",
+          "La macchina dell'esperienza",
+          "Il velo d'ignoranza",
+          "Il cervello nella vasca",
+          "La stanza di Mary",
+          "La stanza cinese",
+          "L'asino di Buridano",
+          "La scommessa di Pascal",
+          "Il dilemma del prigioniero",
+          "Il genio maligno di Cartesio"
+        ]
+      },
+      "sv": {
+        "titre": "Tankeexperiment",
+        "sujets": [
+          "Platons grottliknelse",
+          "Theseus skepp",
+          "Upplevelsemaskinen",
+          "Okunnighetens slöja",
+          "Hjärna i ett kar",
+          "Marys rum",
+          "Det kinesiska rummet",
+          "Buridans åsna",
+          "Pascals vad",
+          "Fångarnas dilemma",
+          "Descartes demon"
+        ]
+      },
+      "ro": {
+        "titre": "Experimente mentale",
+        "sujets": [
+          "Peștera lui Platon",
+          "Corabia lui Tezeu",
+          "Mașina experiențelor",
+          "Vălul ignoranței",
+          "Creierul în cuvă",
+          "Camera lui Mary",
+          "Camera chinezească",
+          "Măgarul lui Buridan",
+          "Pariul lui Pascal",
+          "Dilema prizonierului",
+          "Geniul rău al lui Descartes"
+        ]
+      },
+      "hu": {
+        "titre": "Gondolatkísérletek",
+        "sujets": [
+          "Platón barlangja",
+          "Thészeusz hajója",
+          "Az élménygép",
+          "A tudatlanság fátyla",
+          "Agy a tartályban",
+          "Mary szobája",
+          "A kínai szoba",
+          "Buridan szamara",
+          "Pascal fogadása",
+          "A fogolydilemma",
+          "Descartes démona"
+        ]
+      },
+      "fr": {
+        "titre": "Expériences de pensée",
+        "sujets": [
+          "Allégorie de la caverne",
+          "Bateau de Thésée",
+          "Machine à expériences",
+          "Voile d'ignorance",
+          "Cerveau dans une cuve",
+          "La chambre de Mary",
+          "Chambre chinoise",
+          "L'âne de Buridan",
+          "Pari de Pascal",
+          "Dilemme du prisonnier",
+          "Le malin génie de Descartes"
+        ]
+      },
+      "tr": {
+        "titre": "Düşünce deneyleri",
+        "sujets": [
+          "Platon'un mağarası",
+          "Theseus'un gemisi",
+          "Deneyim makinesi",
+          "Cehalet peçesi",
+          "Fıçıdaki beyin",
+          "Mary'nin odası",
+          "Çin odası",
+          "Buridan'ın eşeği",
+          "Pascal'ın bahsi",
+          "Mahkûm ikilemi",
+          "Descartes'ın cini"
+        ]
+      }
+    },
+    {
+      "type": "sophia",
+      "en": {
+        "titre": "what i read first",
+        "paragraphes": [
+          "before i go down a rabbit hole, i do the 10-minute lesson on Sophia. one short lesson a day: history, philosophy, science, geopolitics, literature, economics.",
+          "each one is written by actual professors and ends with a little quiz. philosophy is my favorite one."
+        ]
+      },
+      "de": {
+        "titre": "was ich zuerst lese",
+        "paragraphes": [
+          "bevor ich in ein rabbit hole abtauche, mache ich die 10-minuten-lektion bei Sophia. eine kurze lektion am tag: geschichte, philosophie, wissenschaft, geopolitik, literatur, wirtschaft.",
+          "jede ist von echten professoren geschrieben und endet mit einem kleinen quiz. philosophie ist mein lieblingsthema."
+        ]
+      },
+      "it": {
+        "titre": "cosa leggo prima",
+        "paragraphes": [
+          "prima di perdermi in un rabbit hole, faccio la lezione da 10 minuti su Sophia. una lezione breve al giorno: storia, filosofia, scienze, geopolitica, letteratura, economia.",
+          "ognuna è scritta da veri professori e finisce con un piccolo quiz. la filosofia è la mia preferita."
+        ]
+      },
+      "sv": {
+        "titre": "det jag läser först",
+        "paragraphes": [
+          "innan jag går ner i ett kaninhål gör jag 10-minuterslektionen på Sophia. en kort lektion om dagen: historia, filosofi, naturvetenskap, geopolitik, litteratur, ekonomi.",
+          "varje lektion är skriven av riktiga professorer och slutar med ett litet quiz. filosofi är min favorit."
+        ]
+      },
+      "ro": {
+        "titre": "ce citesc mai întâi",
+        "paragraphes": [
+          "înainte să intru într-un rabbit hole, fac lecția de 10 minute pe Sophia. o lecție scurtă pe zi: istorie, filozofie, științe, geopolitică, literatură, economie.",
+          "fiecare e scrisă de profesori adevărați și se termină cu un mic quiz. filozofia e preferata mea."
+        ]
+      },
+      "hu": {
+        "titre": "amit először olvasok",
+        "paragraphes": [
+          "mielőtt lemegyek egy nyúlüregbe, megcsinálom a 10 perces leckét a Sophia appban. napi egy rövid lecke: történelem, filozófia, tudomány, geopolitika, irodalom, közgazdaságtan.",
+          "mindegyiket igazi professzorok írják, és a végén van egy kis kvíz. a filozófia a kedvencem."
+        ]
+      },
+      "fr": {
+        "titre": "ce que je lis d'abord",
+        "paragraphes": [
+          "avant de tomber dans un rabbit hole, je fais la leçon de 10 minutes sur Sophia. une courte leçon par jour: histoire, philosophie, sciences, géopolitique, littérature, économie.",
+          "chacune est écrite par de vrais profs et finit par un petit quiz. la philo, c'est ma préférée."
+        ]
+      },
+      "tr": {
+        "titre": "önce okuduğum şey",
+        "paragraphes": [
+          "bir tavşan deliğine dalmadan önce Sophia'da 10 dakikalık dersimi yapıyorum. günde kısa bir ders: tarih, felsefe, bilim, jeopolitik, edebiyat, ekonomi.",
+          "her birini gerçek profesörler yazıyor ve sonunda küçük bir quiz var. en sevdiğim de felsefe."
+        ]
+      }
+    },
+    {
+      "type": "categorie",
+      "en": {
+        "titre": "Eastern Philosophy",
+        "sujets": [
+          "Taoism",
+          "Confucianism",
+          "Zen Buddhism",
+          "Wu Wei",
+          "Yin and Yang",
+          "The Middle Way",
+          "The Bhagavad Gita",
+          "Advaita Vedanta",
+          "Mohism",
+          "Wabi-Sabi",
+          "Mono no Aware"
+        ]
+      },
+      "de": {
+        "titre": "Östliche Philosophie",
+        "sujets": [
+          "Daoismus",
+          "Konfuzianismus",
+          "Zen-Buddhismus",
+          "Wu wei",
+          "Yin und Yang",
+          "Der Mittlere Weg",
+          "Die Bhagavad Gita",
+          "Advaita Vedanta",
+          "Mohismus",
+          "Wabi-Sabi",
+          "Mono no aware"
+        ]
+      },
+      "it": {
+        "titre": "Filosofia orientale",
+        "sujets": [
+          "Il taoismo",
+          "Il confucianesimo",
+          "Il buddismo zen",
+          "Il wu wei",
+          "Yin e yang",
+          "La via di mezzo",
+          "La Bhagavad Gita",
+          "L'Advaita Vedanta",
+          "Il moismo",
+          "Il wabi-sabi",
+          "Il mono no aware"
+        ]
+      },
+      "sv": {
+        "titre": "Österländsk filosofi",
+        "sujets": [
+          "Taoism",
+          "Konfucianism",
+          "Zenbuddhism",
+          "Wu wei",
+          "Yin och yang",
+          "Medelvägen",
+          "Bhagavadgita",
+          "Advaita vedanta",
+          "Mohism",
+          "Wabi-sabi",
+          "Mono no aware"
+        ]
+      },
+      "ro": {
+        "titre": "Filozofie orientală",
+        "sujets": [
+          "Taoismul",
+          "Confucianismul",
+          "Budismul zen",
+          "Wu wei",
+          "Yin și yang",
+          "Calea de mijloc",
+          "Bhagavad Gita",
+          "Advaita Vedanta",
+          "Mohismul",
+          "Wabi-sabi",
+          "Mono no aware"
+        ]
+      },
+      "hu": {
+        "titre": "Keleti filozófia",
+        "sujets": [
+          "Taoizmus",
+          "Konfucianizmus",
+          "Zen buddhizmus",
+          "Wu wei",
+          "Jin és jang",
+          "A középút",
+          "A Bhagavad-gíta",
+          "Advaita védánta",
+          "Mohizmus",
+          "Wabi-szabi",
+          "Mono no aware"
+        ]
+      },
+      "fr": {
+        "titre": "Philosophie orientale",
+        "sujets": [
+          "Taoïsme",
+          "Confucianisme",
+          "Bouddhisme zen",
+          "Wu wei",
+          "Yin et yang",
+          "La Voie du milieu",
+          "Bhagavad-Gita",
+          "Advaita Vedanta",
+          "Mohisme",
+          "Wabi-sabi",
+          "Mono no aware"
+        ]
+      },
+      "tr": {
+        "titre": "Doğu felsefesi",
+        "sujets": [
+          "Taoculuk",
+          "Konfüçyüsçülük",
+          "Zen Budizmi",
+          "Wu wei",
+          "Yin ve yang",
+          "Orta Yol",
+          "Bhagavad Gita",
+          "Advaita Vedanta",
+          "Mohizm",
+          "Wabi-sabi",
+          "Mono no aware"
+        ]
+      }
+    },
+    {
+      "type": "categorie",
+      "en": {
+        "titre": "Big Questions",
+        "sujets": [
+          "Free Will",
+          "Personal Identity",
+          "The Mind-Body Problem",
+          "What Is Knowledge?",
+          "The Meaning of Life",
+          "What Is Time?",
+          "What Makes Art Art?",
+          "What Is Justice?",
+          "Consciousness",
+          "The Problem of Induction",
+          "Moral Luck"
+        ]
+      },
+      "de": {
+        "titre": "Große Fragen",
+        "sujets": [
+          "Der freie Wille",
+          "Personale Identität",
+          "Das Leib-Seele-Problem",
+          "Was ist Wissen?",
+          "Der Sinn des Lebens",
+          "Was ist Zeit?",
+          "Was macht Kunst zu Kunst?",
+          "Was ist Gerechtigkeit?",
+          "Bewusstsein",
+          "Das Induktionsproblem",
+          "Moralisches Glück"
+        ]
+      },
+      "it": {
+        "titre": "Le grandi domande",
+        "sujets": [
+          "Il libero arbitrio",
+          "L'identità personale",
+          "Il problema mente-corpo",
+          "Che cos'è la conoscenza?",
+          "Il senso della vita",
+          "Che cos'è il tempo?",
+          "Che cosa rende l'arte arte?",
+          "Che cos'è la giustizia?",
+          "La coscienza",
+          "Il problema dell'induzione",
+          "La fortuna morale"
+        ]
+      },
+      "sv": {
+        "titre": "Stora frågor",
+        "sujets": [
+          "Fri vilja",
+          "Personlig identitet",
+          "Kropp–själ-problemet",
+          "Vad är kunskap?",
+          "Meningen med livet",
+          "Vad är tid?",
+          "Vad gör konst till konst?",
+          "Vad är rättvisa?",
+          "Medvetandet",
+          "Induktionsproblemet",
+          "Moralisk tur"
+        ]
+      },
+      "ro": {
+        "titre": "Marile întrebări",
+        "sujets": [
+          "Liberul arbitru",
+          "Identitatea personală",
+          "Problema minte-corp",
+          "Ce este cunoașterea?",
+          "Sensul vieții",
+          "Ce este timpul?",
+          "Ce face arta să fie artă?",
+          "Ce este dreptatea?",
+          "Conștiința",
+          "Problema inducției",
+          "Norocul moral"
+        ]
+      },
+      "hu": {
+        "titre": "Nagy kérdések",
+        "sujets": [
+          "A szabad akarat",
+          "Személyes identitás",
+          "A test–elme probléma",
+          "Mi a tudás?",
+          "Az élet értelme",
+          "Mi az idő?",
+          "Mitől művészet a művészet?",
+          "Mi az igazságosság?",
+          "A tudat",
+          "Az indukció problémája",
+          "Erkölcsi szerencse"
+        ]
+      },
+      "fr": {
+        "titre": "Grandes questions",
+        "sujets": [
+          "Libre arbitre",
+          "Identité personnelle",
+          "Problème corps-esprit",
+          "Qu'est-ce que la connaissance ?",
+          "Le sens de la vie",
+          "Qu'est-ce que le temps ?",
+          "Qu'est-ce qui fait l'art ?",
+          "Qu'est-ce que la justice ?",
+          "Conscience",
+          "Problème de l'induction",
+          "Chance morale"
+        ]
+      },
+      "tr": {
+        "titre": "Büyük sorular",
+        "sujets": [
+          "Özgür irade",
+          "Kişisel kimlik",
+          "Zihin-beden problemi",
+          "Bilgi nedir?",
+          "Hayatın anlamı",
+          "Zaman nedir?",
+          "Sanatı sanat yapan ne?",
+          "Adalet nedir?",
+          "Bilinç",
+          "Tümevarım problemi",
+          "Ahlaki şans"
+        ]
+      }
+    },
+    {
+      "type": "categorie",
+      "en": {
+        "titre": "Philosophers Worth Reading",
+        "sujets": [
+          "Socrates",
+          "Plato",
+          "Aristotle",
+          "Marcus Aurelius",
+          "Seneca",
+          "Epictetus",
+          "Confucius",
+          "Laozi",
+          "Descartes",
+          "Spinoza",
+          "Simone de Beauvoir",
+          "Albert Camus"
+        ]
+      },
+      "de": {
+        "titre": "Philosophen, die man lesen sollte",
+        "sujets": [
+          "Sokrates",
+          "Platon",
+          "Aristoteles",
+          "Mark Aurel",
+          "Seneca",
+          "Epiktet",
+          "Konfuzius",
+          "Laozi",
+          "Descartes",
+          "Spinoza",
+          "Simone de Beauvoir",
+          "Albert Camus"
+        ]
+      },
+      "it": {
+        "titre": "Filosofi da leggere",
+        "sujets": [
+          "Socrate",
+          "Platone",
+          "Aristotele",
+          "Marco Aurelio",
+          "Seneca",
+          "Epitteto",
+          "Confucio",
+          "Laozi",
+          "Cartesio",
+          "Spinoza",
+          "Simone de Beauvoir",
+          "Albert Camus"
+        ]
+      },
+      "sv": {
+        "titre": "Filosofer värda att läsa",
+        "sujets": [
+          "Sokrates",
+          "Platon",
+          "Aristoteles",
+          "Marcus Aurelius",
+          "Seneca",
+          "Epiktetos",
+          "Konfucius",
+          "Laozi",
+          "Descartes",
+          "Spinoza",
+          "Simone de Beauvoir",
+          "Albert Camus"
+        ]
+      },
+      "ro": {
+        "titre": "Filozofi care merită citiți",
+        "sujets": [
+          "Socrate",
+          "Platon",
+          "Aristotel",
+          "Marcus Aurelius",
+          "Seneca",
+          "Epictet",
+          "Confucius",
+          "Lao Zi",
+          "Descartes",
+          "Spinoza",
+          "Simone de Beauvoir",
+          "Albert Camus"
+        ]
+      },
+      "hu": {
+        "titre": "Filozófusok, akiket érdemes olvasni",
+        "sujets": [
+          "Szókratész",
+          "Platón",
+          "Arisztotelész",
+          "Marcus Aurelius",
+          "Seneca",
+          "Epiktétosz",
+          "Konfuciusz",
+          "Lao-ce",
+          "Descartes",
+          "Spinoza",
+          "Simone de Beauvoir",
+          "Albert Camus"
+        ]
+      },
+      "fr": {
+        "titre": "Philosophes à lire",
+        "sujets": [
+          "Socrate",
+          "Platon",
+          "Aristote",
+          "Marc Aurèle",
+          "Sénèque",
+          "Épictète",
+          "Confucius",
+          "Laozi",
+          "Descartes",
+          "Spinoza",
+          "Simone de Beauvoir",
+          "Albert Camus"
+        ]
+      },
+      "tr": {
+        "titre": "Okunmaya değer filozoflar",
+        "sujets": [
+          "Sokrates",
+          "Platon",
+          "Aristoteles",
+          "Marcus Aurelius",
+          "Seneca",
+          "Epiktetos",
+          "Konfüçyüs",
+          "Laozi",
+          "Descartes",
+          "Spinoza",
+          "Simone de Beauvoir",
+          "Albert Camus"
+        ]
+      }
+    },
+    {
+      "type": "fin",
+      "en": {
+        "texte": "save this and pick one idea. sit with it for a day and see if u still think the same way.",
+        "gras": "OR.. keep never asking why."
+      },
+      "de": {
+        "texte": "speicher dir das und such dir eine idee aus. denk einen tag lang darüber nach und schau, ob du danach noch genauso denkst.",
+        "gras": "ODER.. frag weiter nie nach dem warum."
+      },
+      "it": {
+        "texte": "salvalo e scegli un'idea. tienila con te per un giorno e vedi se la pensi ancora allo stesso modo.",
+        "gras": "O.. continua a non chiederti mai perché."
+      },
+      "sv": {
+        "texte": "spara det här och välj en idé. fundera på den en hel dag och se om du fortfarande tänker som förut.",
+        "gras": "ELLER.. fortsätt att aldrig fråga varför."
+      },
+      "ro": {
+        "texte": "salvează asta și alege o idee. stai cu ea o zi întreagă și vezi dacă mai gândești la fel.",
+        "gras": "SAU.. nu te mai întreba niciodată de ce."
+      },
+      "hu": {
+        "texte": "mentsd el, és válassz ki egy gondolatot. foglalkozz vele egy napig, és nézd meg, ugyanúgy gondolkodsz-e még.",
+        "gras": "VAGY.. soha ne kérdezd meg, miért."
+      },
+      "fr": {
+        "texte": "enregistre ça, puis choisis une des idées. garde-la en tête toute une journée et vois si tu penses encore pareil.",
+        "gras": "OU.. ne demande jamais pourquoi."
+      },
+      "tr": {
+        "texte": "bunu kaydet ve bir fikir seç. bir gün onunla kal ve hâlâ aynı şekilde düşünüyor musun, bak.",
+        "gras": "YA DA.. hiç neden diye sormamaya devam et."
+      }
+    }
+  ]
+}

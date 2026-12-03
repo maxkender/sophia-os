@@ -25,7 +25,8 @@
   "hr": "10/10 vještina koje možeš naučiti u jednom danu!",
   "lt": "10/10 įgūdžių, kuriuos išmoksi per dieną!",
   "no": "10/10 ferdigheter du kan lære på én dag!",
-  "sr": "10/10 veština koje možeš naučiti za jedan dan!"
+  "sr": "10/10 veština koje možeš naučiti za jedan dan!",
+  "sl": "10/10 veščin, ki se jih naučiš v enem dnevu!"
  },
  "legendes": {
   "en": "10/10 Skills You Can Learn In A Day! #skills #learnontiktok #selfimprovement",
@@ -47,13 +48,14 @@
   "hr": "10/10 vještina koje možeš naučiti u jednom danu! #vještine #osobnirazvoj #učenje",
   "lt": "10/10 įgūdžių, kuriuos išmoksi per dieną! #įgūdžiai #saviugda #mokymasis",
   "no": "10/10 ferdigheter du kan lære på én dag! #ferdigheter #selvutvikling #læring",
-  "sr": "10/10 veština koje možeš naučiti za jedan dan! #veštine #ličnirazvoj #učenje"
+  "sr": "10/10 veština koje možeš naučiti za jedan dan! #veštine #ličnirazvoj #učenje",
+  "sl": "10/10 veščin, ki se jih naučiš v enem dnevu! #veščine #osebnarast #učenje"
  },
  "musique": {
   "titre": "sonido original",
   "url": "https://www.tiktok.com/music/sonido-original-7301405245357132549"
  },
- "notes": "Variante de fa-002 (3,6 M). cta B. Sophia à l'étape 3 « KNOW A BIT ABOUT EVERYTHING ». Pas d'UnSwipe. Étapes en affiche comme les siennes, autres compétences (cravate, bouton, pneu, nœud de chaise), autres vidéos. en, de et pt (Portugal). 01/12 : ajouté en cs, hu, nl, pl, ro, sv et tr ; faute de vidéo native, le nœud de chaise devient 5 nœuds utiles en hu et le nœud en huit en ro. 02/12 : ajouté en et, fi, hr, lt, no et sr ; faute de vidéo native du nœud de chaise, il devient le nœud en huit en lt et le nœud de pavillon en sr. Pas de sl (ni cravate ni nœud natifs).",
+ "notes": "Variante de fa-002 (3,6 M). cta B. Sophia à l'étape 3 « KNOW A BIT ABOUT EVERYTHING ». Pas d'UnSwipe. Étapes en affiche comme les siennes, autres compétences (cravate, bouton, pneu, nœud de chaise), autres vidéos. en, de et pt (Portugal). 01/12 : ajouté en cs, hu, nl, pl, ro, sv et tr ; faute de vidéo native, le nœud de chaise devient 5 nœuds utiles en hu et le nœud en huit en ro. 02/12 : ajouté en et, fi, hr, lt, no et sr ; faute de vidéo native du nœud de chaise, il devient le nœud en huit en lt et le nœud de pavillon en sr. Pas de sl (ni cravate ni nœud natifs). 03/12 : ajouté en sl (règle du 02/12) : pneu en vidéo native slovène, les trois autres étapes en vidéo anglaise du deck.",
  "slides": [
   {
    "type": "couverture",
@@ -320,6 +322,18 @@
      ],
      "VEŠTINA KOJE MOŽEŠ",
      "NAUČITI ZA JEDAN DAN"
+    ]
+   },
+   "sl": {
+    "lignes": [
+     [
+      {
+       "t": "10/10",
+       "bronze": true
+      }
+     ],
+     "VEŠČIN, KI SE JIH",
+     "NAUČIŠ V ENEM DNEVU"
     ]
    }
   },
@@ -892,6 +906,35 @@
      "duree": "1.00",
      "avatar": "https://yt3.ggpht.com/ytc/AIdro_l1rOe0l300xFnF4KtmW0Tl-T51rFJV3JtPZdtmM9PBmw=s176-c-k-c0x00ffffff-no-rj"
     }
+   },
+   "sl": {
+    "titre": [
+     "ZAVEŽI",
+     [
+      {
+       "t": "KRAVATO",
+       "couleur": "#0231c5"
+      }
+     ],
+     "V MANJ KOT MINUTI"
+    ],
+    "tailles": [
+     104,
+     170,
+     84
+    ],
+    "sous": [
+     "30 minut učenja."
+    ],
+    "video": {
+     "id": "X_3z7QneFOI",
+     "titre": "How to tie a tie EASY (Windsor knot)",
+     "chaine": "How to tie a tie",
+     "vues": "7.5M views",
+     "date": "5 years ago",
+     "duree": "2:29",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_nFUUnQj9xU7fdnvgnZ0fXXDyQ1Yz2eBMpdwR3GJWrkPA=s176-c-k-c0x00ffffff-no-rj"
+    }
    }
   },
   {
@@ -1463,6 +1506,35 @@
      "duree": "1.15",
      "avatar": "https://yt3.ggpht.com/ytc/AIdro_nGIXJIAlWn4MFpZmyPiMHkUdX_hxUbO8f7Chws3XJyBQ=s176-c-k-c0x00ffffff-no-rj"
     }
+   },
+   "sl": {
+    "titre": [
+     "PRIŠIJ",
+     [
+      {
+       "t": "GUMB",
+       "couleur": "#e3161d"
+      }
+     ],
+     "KI NIKOLI NE ODPADE"
+    ],
+    "tailles": [
+     104,
+     170,
+     84
+    ],
+    "sous": [
+     "20 minut učenja."
+    ],
+    "video": {
+     "id": "Du6gq3ks0SQ",
+     "titre": "How to Sew a Button - for Absolute BEGINNERS",
+     "chaine": "Treasurie",
+     "vues": "1.3M views",
+     "date": "9 years ago",
+     "duree": "5:09",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_nsm5h4ak8aGF1z7bMGczsEGHh55FlFXHf0OincGrMHNIE=s176-c-k-c0x00ffffff-no-rj"
+    }
    }
   },
   {
@@ -1940,6 +2012,30 @@
      "texte": [
       "5 minuta dnevno",
       "da znaš ponešto o svemu."
+     ]
+    },
+    "tailles": [
+     180,
+     206,
+     160
+    ]
+   },
+   "sl": {
+    "titre": [
+     "VEDI",
+     [
+      {
+       "t": "MALO",
+       "couleur": "#1f4f14"
+      }
+     ],
+     "O VSEM"
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "5 minut na dan",
+      "da veš malo o vsem."
      ]
     },
     "tailles": [
@@ -2518,6 +2614,35 @@
      "duree": "3.22",
      "avatar": "https://yt3.ggpht.com/ytc/AIdro_l2ZZu1R9hkHncNK-Mmi8QzVFZc43zOrlqY-HGgzjiaZg=s176-c-k-c0x00ffffff-no-rj"
     }
+   },
+   "sl": {
+    "titre": [
+     "ZAMENJAJ",
+     [
+      {
+       "t": "PNEVMATIKO",
+       "couleur": "#4913cd"
+      }
+     ],
+     "BREZ KLICA NA POMOČ"
+    ],
+    "tailles": [
+     104,
+     170,
+     84
+    ],
+    "sous": [
+     "1 ura učenja."
+    ],
+    "video": {
+     "id": "f6dwag4LxCA",
+     "titre": "Kako zamenjati pnevmatiko",
+     "chaine": "Zavarovalnica Triglav",
+     "vues": "9,6 tis. ogledov",
+     "date": "pred 9 leti",
+     "duree": "2:20",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_nAl6SRqC6iI5YngV7G7u6IxczRahsFI_xxGR731KZr6A=s176-c-k-c0x00ffffff-no-rj"
+    }
    }
   },
   {
@@ -3088,6 +3213,35 @@
      "date": "pre 6 godina",
      "duree": "0.37",
      "avatar": "https://yt3.ggpht.com/ytc/AIdro_kjHAeHQIzzgHimpDcCeaZl_Urn2KiqAsXWuzreKj62RA=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "sl": {
+    "titre": [
+     "ZAVEŽI",
+     [
+      {
+       "t": "AMBULANTNI VOZEL",
+       "couleur": "#3256a0"
+      }
+     ],
+     "KRALJA VOZLOV"
+    ],
+    "tailles": [
+     104,
+     170,
+     84
+    ],
+    "sous": [
+     "15 minut učenja."
+    ],
+    "video": {
+     "id": "RhS9hFLQnu8",
+     "titre": "How to Tie The Bowline Knot - [For VISUAL Learners]",
+     "chaine": "The Bear Essentials",
+     "vues": "789K views",
+     "date": "3 years ago",
+     "duree": "3:40",
+     "avatar": "https://yt3.ggpht.com/zn1BVrUMfnPwfw9Ykw31BCtKNlk8NbG98U4VWSBhkX7kYEwbtKGGtX-kD8BTxuZSDdIMIIRWvco=s176-c-k-c0x00ffffff-no-rj"
     }
    }
   }

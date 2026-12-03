@@ -6,14 +6,16 @@
     "de": "tiefe ideen, die dein hirn neu verdrahten",
     "it": "idee profonde che ti riprogrammano il cervello",
     "sv": "djupa idéer som kan koppla om hjärnan",
-    "ro": "idei profunde care îți resetează creierul"
+    "ro": "idei profunde care îți resetează creierul",
+    "hu": "mély eszmék, amik átírják az agyad"
   },
   "legendes": {
     "en": "people have been asking the same big questions for 2,500 years. the answers are still worth knowing.\n\nschools of thought, thought experiments, eastern philosophy, the big questions and the philosophers worth reading.\n\npick one and think about it on ur next walk.\n\nsave this for ur next 3am thought.\n\n#philosophy #stoicism #learning #curiosity #studytok",
     "de": "menschen stellen seit 2.500 jahren dieselben großen fragen. die antworten lohnen sich immer noch.\n\ndenkschulen, gedankenexperimente, östliche philosophie, die großen fragen und die philosophen, die sich zu lesen lohnen.\n\nsuch dir eins aus und denk bei deinem nächsten spaziergang darüber nach.\n\nspeicher dir das für deinen nächsten gedanken um 3 uhr nachts.\n\n#studytok #learning #philosophie #stoizismus #allgemeinwissen",
     "it": "da 2.500 anni le persone si fanno le stesse grandi domande. le risposte vale ancora la pena conoscerle.\n\nscuole di pensiero, esperimenti mentali, filosofia orientale, le grandi domande e i filosofi da leggere.\n\nscegline uno e pensaci durante la prossima passeggiata.\n\nsalvalo per il tuo prossimo pensiero delle 3 di notte.\n\n#philosophy #stoicism #learning #curiosity #studytok #filosofia #imparaconte #perte",
     "sv": "folk har ställt samma stora frågor i 2 500 år. svaren är fortfarande värda att känna till.\n\nfilosofiska skolor, tankeexperiment, österländsk filosofi, de stora frågorna och filosoferna som är värda att läsa.\n\nvälj en och tänk på den på nästa promenad.\n\nspara det här till nästa tanke klockan 3 på natten.\n\n#filosofi #stoicism #learning #studytok #fördig",
-    "ro": "oamenii pun aceleași întrebări mari de 2.500 de ani. răspunsurile încă merită știute.\n\nșcoli de gândire, experimente mentale, filozofie orientală, marile întrebări și filozofii care merită citiți.\n\nalege una și gândește-te la ea la următoarea plimbare.\n\nsalvează asta pt următorul gând de la 3 noaptea.\n\n#studytok #learning #filozofie #stoicism #romania"
+    "ro": "oamenii pun aceleași întrebări mari de 2.500 de ani. răspunsurile încă merită știute.\n\nșcoli de gândire, experimente mentale, filozofie orientală, marile întrebări și filozofii care merită citiți.\n\nalege una și gândește-te la ea la următoarea plimbare.\n\nsalvează asta pt următorul gând de la 3 noaptea.\n\n#studytok #learning #filozofie #stoicism #romania",
+    "hu": "az emberek 2500 éve ugyanazokat a nagy kérdéseket teszik fel. a válaszokat még mindig megéri ismerni.\n\nfilozófiai iskolák, gondolatkísérletek, keleti filozófia, a nagy kérdések és a filozófusok, akiket érdemes olvasni.\n\nválassz egyet, és gondolkodj rajta a következő sétádon.\n\nmentsd el a következő hajnali 3-as gondolatodhoz.\n\n#filozófia #sztoicizmus #magyartiktok #studytok #learning"
   },
   "musique": {
     "titre": "original sound - starxedittt",
@@ -61,6 +63,10 @@
       "ro": {
         "titre": "idei profunde care îți\nresetează creierul",
         "sous_titre": "direct din filozofie"
+      },
+      "hu": {
+        "titre": "mély eszmék, amik\nátírják az agyad",
+        "sous_titre": "egyenesen a filozófiából"
       }
     },
     {
@@ -149,6 +155,23 @@
           "Nihilismul",
           "Transcendentalismul"
         ]
+      },
+      "hu": {
+        "titre": "Filozófiai iskolák",
+        "sujets": [
+          "Sztoicizmus",
+          "Egzisztencializmus",
+          "Epikureizmus",
+          "Abszurdizmus",
+          "A kinikus iskola",
+          "Utilitarizmus",
+          "Pragmatizmus",
+          "Racionalizmus",
+          "Empirizmus",
+          "Szkepticizmus",
+          "Nihilizmus",
+          "Transzcendentalizmus"
+        ]
       }
     },
     {
@@ -232,6 +255,22 @@
           "Dilema prizonierului",
           "Geniul rău al lui Descartes"
         ]
+      },
+      "hu": {
+        "titre": "Gondolatkísérletek",
+        "sujets": [
+          "Platón barlangja",
+          "Thészeusz hajója",
+          "Az élménygép",
+          "A tudatlanság fátyla",
+          "Agy a tartályban",
+          "Mary szobája",
+          "A kínai szoba",
+          "Buridan szamara",
+          "Pascal fogadása",
+          "A fogolydilemma",
+          "Descartes démona"
+        ]
       }
     },
     {
@@ -269,6 +308,13 @@
         "paragraphes": [
           "înainte să intru într-un rabbit hole, fac lecția de 10 minute pe Sophia. o lecție scurtă pe zi: istorie, filozofie, științe, geopolitică, literatură, economie.",
           "fiecare e scrisă de profesori adevărați și se termină cu un mic quiz. filozofia e preferata mea."
+        ]
+      },
+      "hu": {
+        "titre": "amit először olvasok",
+        "paragraphes": [
+          "mielőtt lemegyek egy nyúlüregbe, megcsinálom a 10 perces leckét a Sophia appban. napi egy rövid lecke: történelem, filozófia, tudomány, geopolitika, irodalom, közgazdaságtan.",
+          "mindegyiket igazi professzorok írják, és a végén van egy kis kvíz. a filozófia a kedvencem."
         ]
       }
     },
@@ -353,6 +399,22 @@
           "Wabi-sabi",
           "Mono no aware"
         ]
+      },
+      "hu": {
+        "titre": "Keleti filozófia",
+        "sujets": [
+          "Taoizmus",
+          "Konfucianizmus",
+          "Zen buddhizmus",
+          "Wu wei",
+          "Jin és jang",
+          "A középút",
+          "A Bhagavad-gíta",
+          "Advaita védánta",
+          "Mohizmus",
+          "Wabi-szabi",
+          "Mono no aware"
+        ]
       }
     },
     {
@@ -435,6 +497,22 @@
           "Conștiința",
           "Problema inducției",
           "Norocul moral"
+        ]
+      },
+      "hu": {
+        "titre": "Nagy kérdések",
+        "sujets": [
+          "A szabad akarat",
+          "Személyes identitás",
+          "A test–elme probléma",
+          "Mi a tudás?",
+          "Az élet értelme",
+          "Mi az idő?",
+          "Mitől művészet a művészet?",
+          "Mi az igazságosság?",
+          "A tudat",
+          "Az indukció problémája",
+          "Erkölcsi szerencse"
         ]
       }
     },
@@ -524,6 +602,23 @@
           "Simone de Beauvoir",
           "Albert Camus"
         ]
+      },
+      "hu": {
+        "titre": "Filozófusok, akiket érdemes olvasni",
+        "sujets": [
+          "Szókratész",
+          "Platón",
+          "Arisztotelész",
+          "Marcus Aurelius",
+          "Seneca",
+          "Epiktétosz",
+          "Konfuciusz",
+          "Lao-ce",
+          "Descartes",
+          "Spinoza",
+          "Simone de Beauvoir",
+          "Albert Camus"
+        ]
       }
     },
     {
@@ -541,12 +636,16 @@
         "gras": "O.. continua a non chiederti mai perché."
       },
       "sv": {
-        "texte": "spara det här och välj en idé. lev med den en hel dag och se om du fortfarande tänker likadant.",
+        "texte": "spara det här och välj en idé. fundera på den en hel dag och se om du fortfarande tänker som förut.",
         "gras": "ELLER.. fortsätt att aldrig fråga varför."
       },
       "ro": {
         "texte": "salvează asta și alege o idee. stai cu ea o zi întreagă și vezi dacă mai gândești la fel.",
         "gras": "SAU.. continuă să nu întrebi niciodată de ce."
+      },
+      "hu": {
+        "texte": "mentsd el, és válassz ki egy gondolatot. foglalkozz vele egy napig, és nézd meg, ugyanúgy gondolkodsz-e még.",
+        "gras": "VAGY.. soha ne kérdezd meg, miért."
       }
     }
   ]

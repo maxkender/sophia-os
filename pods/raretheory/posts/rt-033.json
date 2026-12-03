@@ -6,14 +6,16 @@
     "de": "zivilisationen, die die schule übersprungen hat",
     "it": "civiltà di cui a scuola non ti hanno parlato",
     "sv": "kulturer som skolan glömde att nämna",
-    "ro": "civilizații ignorate de ora de istorie"
+    "ro": "civilizații ignorate de ora de istorie",
+    "hu": "civilizációk, amikről a suli hallgatott"
   },
   "legendes": {
     "en": "history class went egypt, greece, rome. it skipped half the planet.\n\ncultures older than egypt, africa's great kingdoms, asia, the americas and the mediterranean before the greeks.\n\npick one and look at the ruins tonight.\n\nsave this for ur next history rabbit hole.\n\n#history #ancienthistory #learning #curiosity #studytok",
     "de": "im geschichtsunterricht hieß es ägypten, griechenland, rom. die halbe welt wurde übersprungen.\n\nkulturen, die älter sind als ägypten, die großen königreiche afrikas, asien, amerika und das mittelmeer vor den griechen.\n\nsuch dir eins aus und schau dir heute abend die ruinen an.\n\nspeicher dir das für dein nächstes geschichts-rabbit-hole.\n\n#studytok #learning #geschichte #antike #allgemeinwissen",
     "it": "a storia abbiamo fatto egitto, grecia, roma. e metà del pianeta è rimasta fuori.\n\nculture più antiche dell'egitto, i grandi regni dell'africa, l'asia, le americhe e il mediterraneo prima dei greci.\n\nscegline una e guarda le sue rovine stasera.\n\nsalvalo per il tuo prossimo rabbit hole di storia.\n\n#history #ancienthistory #learning #curiosity #studytok #storia #storiaantica #perte",
     "sv": "historielektionerna gick egypten, grekland, rom. de hoppade över halva planeten.\n\nkulturer äldre än egypten, afrikas stora riken, asien, amerika och medelhavet före grekerna.\n\nvälj en och kolla på ruinerna i kväll.\n\nspara det här till ditt nästa historiska kaninhål.\n\n#historia #antiken #learning #studytok #fördig",
-    "ro": "la ora de istorie am trecut prin egipt, grecia, roma. și am sărit peste jumătate din planetă.\n\nculturi mai vechi decât egiptul, marile regate ale africii, asia, americile și mediterana dinainte de greci.\n\nalege una și uită-te diseară la ruinele ei.\n\nsalvează asta pt următorul tău rabbit hole istoric.\n\n#studytok #learning #istorie #istorieantica #romania"
+    "ro": "la ora de istorie am trecut prin egipt, grecia, roma. și am sărit peste jumătate din planetă.\n\nculturi mai vechi decât egiptul, marile regate ale africii, asia, americile și mediterana dinainte de greci.\n\nalege una și uită-te diseară la ruinele ei.\n\nsalvează asta pt următorul tău rabbit hole istoric.\n\n#studytok #learning #istorie #istorieantica #romania",
+    "hu": "a töriórán jött egyiptom, görögország, róma. a bolygó felét kihagyták.\n\nkultúrák, amik régebbiek egyiptomnál, afrika nagy királyságai, ázsia, amerika és a mediterráneum a görögök előtt.\n\nválassz egyet, és nézd meg ma este a romjait.\n\nmentsd el a következő történelmi nyúlüreghez.\n\n#történelem #ókor #magyartiktok #studytok #learning"
   },
   "musique": {
     "titre": "original sound - starxedittt",
@@ -61,6 +63,10 @@
       "ro": {
         "titre": "civilizații ignorate de\nora de istorie",
         "sous_titre": "mai vechi decât ai crede"
+      },
+      "hu": {
+        "titre": "civilizációk, amikről\na suli hallgatott",
+        "sous_titre": "régebbiek, mint hinnéd"
       }
     },
     {
@@ -138,6 +144,21 @@
           "Nabta Playa",
           "'Ain Ghazal",
           "Cultura Vinča"
+        ]
+      },
+      "hu": {
+        "titre": "Régebbiek Egyiptomnál",
+        "sujets": [
+          "Göbekli Tepe",
+          "Çatalhöyük",
+          "Jerikó",
+          "Sumer",
+          "Csiahu",
+          "Mehrgarh",
+          "Skara Brae",
+          "Nabta Playa",
+          "Ain Ghazal",
+          "A Vinča-kultúra"
         ]
       }
     },
@@ -217,6 +238,21 @@
           "Mapungubwe",
           "Garamanții"
         ]
+      },
+      "hu": {
+        "titre": "Afrika",
+        "sujets": [
+          "Kús királysága",
+          "Akszum",
+          "Nagy-Zimbabwe",
+          "A Mali Birodalom",
+          "Karthágó",
+          "A nok kultúra",
+          "A szuahéli part",
+          "A Benini Királyság",
+          "Mapungubwe",
+          "A garamantészek"
+        ]
       }
     },
     {
@@ -295,6 +331,21 @@
           "Imperiul Kușan",
           "Champa"
         ]
+      },
+      "hu": {
+        "titre": "Ázsia",
+        "sujets": [
+          "Az Indus-völgy",
+          "A Khmer Birodalom",
+          "A Sang-dinasztia",
+          "Szanhszingtuj",
+          "A Rjúkjú Királyság",
+          "A Srívidzsaja Birodalom",
+          "A Silla Királyság",
+          "Bagan",
+          "A Kusán Birodalom",
+          "Csampa"
+        ]
       }
     },
     {
@@ -332,6 +383,13 @@
         "paragraphes": [
           "Sophia îmi dă o lecție pe zi, scrisă de profesori adevărați, cu un mic quiz la final. istorie, filozofie, științe, geopolitică, literatură, economie.",
           "10 minute pe zi, și lumea a devenit mult mai mare decât manualul meu de istorie."
+        ]
+      },
+      "hu": {
+        "titre": "ahol tanulom",
+        "paragraphes": [
+          "a Sophia minden nap ad nekem egy leckét, amit igazi professzorok írnak, és utána van egy kis kvíz. történelem, filozófia, tudomány, geopolitika, irodalom, közgazdaságtan.",
+          "napi 10 perc, és a világ sokkal nagyobb lett, mint a töritankönyvem."
         ]
       }
     },
@@ -416,6 +474,22 @@
           "Canionul Chaco",
           "Cultura Moche"
         ]
+      },
+      "hu": {
+        "titre": "Amerika",
+        "sujets": [
+          "Az olmékok",
+          "A maják",
+          "Teotihuacán",
+          "A zapotékok",
+          "Caral",
+          "A nazcák",
+          "Tiwanaku",
+          "Cahokia",
+          "A csimúk",
+          "A Chaco-kanyon",
+          "A mocsék"
+        ]
       }
     },
     {
@@ -494,6 +568,21 @@
           "Urartu",
           "Cultura cicladică"
         ]
+      },
+      "hu": {
+        "titre": "A görögök előtt",
+        "sujets": [
+          "A minósziak",
+          "A mükénéiek",
+          "Az etruszkok",
+          "A föníciaiak",
+          "A hettiták",
+          "A nuraghe-kultúra",
+          "A trákok",
+          "Tartésszosz",
+          "Urartu",
+          "A kükládi kultúra"
+        ]
       }
     },
     {
@@ -517,6 +606,10 @@
       "ro": {
         "texte": "salvează asta și alege una ca să începi. caută cum trăiau, ce au construit și de ce au dispărut.",
         "gras": "SAU.. crede în continuare că istoria înseamnă doar grecia și roma."
+      },
+      "hu": {
+        "texte": "mentsd el, és válassz ki egyet, amivel kezdesz. nézz utána, hogyan éltek, mit építettek, és miért tűntek el.",
+        "gras": "VAGY.. hidd tovább, hogy a történelem csak Görögország és Róma."
       }
     }
   ]

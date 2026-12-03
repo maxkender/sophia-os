@@ -5,15 +5,17 @@
     "en": "art movements that changed how u see",
     "de": "kunststile, die dein sehen verändern",
     "it": "correnti artistiche che ti aprono gli occhi",
-    "sv": "konstriktningar som ändrade hur du ser",
-    "ro": "curente din artă care îți schimbă privirea"
+    "sv": "stilar i konsten som ändrade hur du ser",
+    "ro": "curente din artă care îți schimbă privirea",
+    "hu": "művészeti stílusok, amik után más szemmel nézel"
   },
   "legendes": {
     "en": "every painting in a museum belongs to a movement. once u know them, museums make sense.\n\nthe early movements, the modern ones, art after 1945, art from beyond europe and the techniques behind it all.\n\npick one and look up three paintings from it tonight.\n\nsave this for ur next museum trip.\n\n#arthistory #art #learning #curiosity #studytok",
     "de": "jedes gemälde im museum gehört zu einer kunstrichtung. sobald du sie kennst, ergeben museen sinn.\n\ndie frühen epochen, die modernen, kunst nach 1945, kunst jenseits von europa und die techniken hinter allem.\n\nsuch dir eine aus und schau dir heute abend drei gemälde daraus an.\n\nspeicher dir das für deinen nächsten museumsbesuch.\n\n#studytok #learning #kunstgeschichte #kunst #allgemeinwissen",
     "it": "ogni quadro in un museo appartiene a una corrente. quando le conosci, i musei acquistano senso.\n\nle prime correnti, quelle moderne, l'arte dopo il 1945, l'arte oltre l'europa e le tecniche dietro a tutto.\n\nscegline una e cerca tre quadri stasera.\n\nsalvalo per la tua prossima visita al museo.\n\n#arthistory #art #learning #curiosity #studytok #storiadellarte #arte #perte",
     "sv": "varje målning på ett museum hör till en konstriktning. när du väl kan dem går museer ihop.\n\nde tidiga riktningarna, de moderna, konsten efter 1945, konst från utanför europa och teknikerna bakom alltihop.\n\nvälj en och kolla upp tre målningar från den i kväll.\n\nspara det här till nästa museibesök.\n\n#konsthistoria #konst #learning #studytok #fördig",
-    "ro": "fiecare tablou dintr-un muzeu aparține unui curent. odată ce le știi, muzeele încep să aibă sens.\n\nprimele curente, cele moderne, arta de după 1945, arta de dincolo de europa și tehnicile din spatele tuturor.\n\nalege unul și caută diseară trei tablouri din el.\n\nsalvează asta pt următoarea vizită la muzeu.\n\n#studytok #learning #istoriaartei #arta #romania"
+    "ro": "fiecare tablou dintr-un muzeu aparține unui curent. odată ce le știi, muzeele încep să aibă sens.\n\nprimele curente, cele moderne, arta de după 1945, arta de dincolo de europa și tehnicile din spatele tuturor.\n\nalege unul și caută diseară trei tablouri din el.\n\nsalvează asta pt următoarea vizită la muzeu.\n\n#studytok #learning #istoriaartei #arta #romania",
+    "hu": "a múzeum minden festménye egy irányzathoz tartozik. ha ismered őket, a múzeumoknak értelmük lesz.\n\na korai irányzatok, a modernek, a művészet 1945 után, a művészet európán túl és a technikák mögötte.\n\nválassz egyet, és nézz meg belőle ma este három festményt.\n\nmentsd el a következő múzeumlátogatásra.\n\n#művészettörténet #művészet #magyartiktok #studytok #learning"
   },
   "musique": {
     "titre": "original sound - starxedittt",
@@ -55,12 +57,16 @@
         "sous_titre": "i musei avranno senso"
       },
       "sv": {
-        "titre": "konstriktningar som\nändrade hur du ser",
+        "titre": "stilar i konsten som\nändrade hur du ser",
         "sous_titre": "museer kommer gå ihop"
       },
       "ro": {
         "titre": "curente din artă care\nîți schimbă privirea",
         "sous_titre": "muzeele o să aibă sens"
+      },
+      "hu": {
+        "titre": "művészeti stílusok:\nmás szemmel nézel",
+        "sous_titre": "végre érted a múzeumokat"
       }
     },
     {
@@ -138,6 +144,21 @@
           "Romantismul",
           "Realismul",
           "Prerafaeliții"
+        ]
+      },
+      "hu": {
+        "titre": "Korai irányzatok",
+        "sujets": [
+          "Bizánci művészet",
+          "Gótikus művészet",
+          "A reneszánsz",
+          "Manierizmus",
+          "Barokk",
+          "Rokokó",
+          "Klasszicizmus",
+          "Romantika",
+          "Realizmus",
+          "A preraffaeliták"
         ]
       }
     },
@@ -222,6 +243,22 @@
           "Suprarealismul",
           "De Stijl"
         ]
+      },
+      "hu": {
+        "titre": "Modern irányzatok",
+        "sujets": [
+          "Impresszionizmus",
+          "Posztimpresszionizmus",
+          "Pointillizmus",
+          "Szecesszió",
+          "Fauvizmus",
+          "Expresszionizmus",
+          "Kubizmus",
+          "Futurizmus",
+          "Dada",
+          "Szürrealizmus",
+          "De Stijl"
+        ]
       }
     },
     {
@@ -259,6 +296,13 @@
         "paragraphes": [
           "înainte să intru într-un rabbit hole, fac lecția de 10 minute pe Sophia. o lecție scurtă pe zi: istorie, filozofie, științe, geopolitică, literatură, economie.",
           "fiecare e scrisă de profesori adevărați și se termină cu un mic quiz. vizitele mele la muzeu sunt mult mai faine acum."
+        ]
+      },
+      "hu": {
+        "titre": "amit először olvasok",
+        "paragraphes": [
+          "mielőtt lemegyek egy nyúlüregbe, megcsinálom a 10 perces leckét a Sophia appban. napi egy rövid lecke: történelem, filozófia, tudomány, geopolitika, irodalom, közgazdaságtan.",
+          "mindegyiket igazi professzorok írják, és a végén van egy kis kvíz. sokkal jobbak lettek a múzeumlátogatásaim."
         ]
       }
     },
@@ -338,6 +382,21 @@
           "Performance-ul",
           "Arta video"
         ]
+      },
+      "hu": {
+        "titre": "1945 után",
+        "sujets": [
+          "Absztrakt expresszionizmus",
+          "Pop-art",
+          "Minimalizmus",
+          "Op-art",
+          "Konceptuális művészet",
+          "Land art",
+          "Fotorealizmus",
+          "Utcai művészet",
+          "Performansz",
+          "Videóművészet"
+        ]
       }
     },
     {
@@ -415,6 +474,21 @@
           "Renașterea din Harlem",
           "Arta gond",
           "Pictura naivă haitiană"
+        ]
+      },
+      "hu": {
+        "titre": "Európán túl",
+        "sujets": [
+          "Ukijo-e",
+          "Kínai tusfestészet",
+          "Mogul miniatúrák",
+          "Perzsa miniatúrák",
+          "Iszlám geometrikus művészet",
+          "Ausztrál őslakos pontfestészet",
+          "Mexikói muralizmus",
+          "A harlemi reneszánsz",
+          "Gond művészet",
+          "Haiti naiv festészet"
         ]
       }
     },
@@ -499,6 +573,22 @@
           "Colajul",
           "Ready-made-urile"
         ]
+      },
+      "hu": {
+        "titre": "Technikák",
+        "sujets": [
+          "Chiaroscuro",
+          "Sfumato",
+          "Lineáris perspektíva",
+          "Freskó",
+          "Tempera",
+          "Olajlazúr",
+          "Impasto",
+          "Trompe-l'œil",
+          "Grisaille",
+          "Kollázs",
+          "Ready-made"
+        ]
       }
     },
     {
@@ -522,6 +612,10 @@
       "ro": {
         "texte": "salvează asta și alege unul ca să începi. găsește trei tablouri din el și vezi ce au în comun.",
         "gras": "SAU.. treci în continuare pe lângă tablouri fără să le vezi."
+      },
+      "hu": {
+        "texte": "mentsd el, és válassz ki egyet, amivel kezdesz. keress tőle három festményt, és figyeld meg, mi bennük a közös.",
+        "gras": "VAGY.. sétálj el tovább a festmények mellett úgy, hogy nem is látod őket."
       }
     }
   ]

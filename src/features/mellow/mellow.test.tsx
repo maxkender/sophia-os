@@ -115,7 +115,7 @@ describe("03/12 : Mellow, le bloc « Get paid »", () => {
       excuse: "Ruul helyett Mellow.", titre: "A fizetéshez állítsd be a Mellow-t:", invitation: "Nyisd meg a Mellow meghívóját ({email}).",
       invitationSansEmail: "Nyisd meg a Mellow meghívóját.", pasDEmail: "Nincs email? my.mellow.io", profil: "Töltsd ki a profilodat.",
       fiscalPays: "Adószámod: {ligne}.", carte: "Add hozzá a Visa vagy Mastercard kártyádat.", paie: "Minden hétfőn fizetünk a Mellow-n keresztül.",
-      limite: "Semmi sem vész el.", probleme: "Problémám van a Mellow-val", ouvrir: "Mellow megnyitása", pret: "✅ Kész.",
+      limite: "Semmi sem vész el.", support: "Mellow-problémák: support@mellow.io.", probleme: "Problémám van a Mellow-val", ouvrir: "Mellow megnyitása", pret: "✅ Kész.",
       fiscal: "Magyarország: adóazonosító jel (10 számjegy)",
     };
     avec(<VueGetPaidMellow m={base} textes={hu} />);

@@ -1,20 +1,20 @@
 -- 0936 (03/12, Max, option A) : au lancement de Mellow, #ruul-posters (C0CA5SH59N0) est renommé #mellow-posters (posteurs
--- Mellow) et les posteurs US payés par Ruul (canal_paie = 'ruul') ont un NOUVEAU petit salon, #us-payments, pas encore
--- créé. Rien n'est envoyé ni créé dans Slack par cette migration.
---   1. Réglage us_payments_salon = { "nom": "#us-payments", "id": null } : l'id se règle quand le salon existe
---      (update public.reglages set valeur = jsonb_set(valeur, '{id}', '"C…"') where cle = 'us_payments_salon').
+-- Mellow) et les posteurs US payés par Ruul (canal_paie = 'ruul') ont un NOUVEAU petit salon, #us-payments (créé le
+-- 03/12 au soir, id C0CP8EX0CUW). Rien n'est envoyé ni créé dans Slack par cette migration.
+--   1. Réglage us_payments_salon = { "nom": "#us-payments", "id": "C0CP8EX0CUW" }.
 --      Le code (slack-faq, hub-slack-cohorte) le lit ; null : il l'ignore.
 --   2. ruul_slack_salons → seulement #posting-help : un posteur Ruul n'est plus ajouté à C0CA5SH59N0 (#mellow-posters).
 --      (Ancienne valeur : ["C0CA5SH59N0", "C0CGA81NTDH"], gardée dans le réglage ruul_slack_salons_avant_0936.)
 --   3. slack_salons_a_faire (sauvegardée d'abord) : Ruul → #posting-help, + #us-payments seulement quand son id est réglé.
 --      La tâche Slack de 15 min saute donc #us-payments tant que l'id est null. Mellow (0933) et Upwork : inchangés.
---   4. Pour que le bot du support réponde dans #us-payments, ajouter aussi son id au réglage support_salons (à la main,
---      le jour où le salon est créé ; pas ici, l'id est inconnu).
+--   4. Le bot du support répond dans #us-payments : son id est ajouté au réglage support_salons (comme C0CA5SH59N0).
 -- Rejouable.
 
 -- 1. Le salon des posteurs US.
-insert into public.reglages (cle, valeur) values ('us_payments_salon', '{"nom": "#us-payments", "id": null}'::jsonb)
+insert into public.reglages (cle, valeur) values ('us_payments_salon', '{"nom": "#us-payments", "id": "C0CP8EX0CUW"}'::jsonb)
 on conflict (cle) do nothing;
+update public.reglages set valeur = jsonb_set(valeur, '{id}', '"C0CP8EX0CUW"'), updated_at = now()
+ where cle = 'us_payments_salon' and valeur ->> 'id' is null;
 
 -- 2. Les salons d'un posteur Ruul : #posting-help seulement (l'ancienne valeur est gardée d'abord).
 insert into public.reglages (cle, valeur)
@@ -57,3 +57,7 @@ as $$
 $$;
 revoke execute on function public.slack_salons_a_faire() from public, anon, authenticated;
 grant execute on function public.slack_salons_a_faire() to service_role;
+
+-- 4. Le bot du support lit #us-payments (ajouté à la liste, rien n'est retiré).
+update public.reglages set valeur = valeur || '["C0CP8EX0CUW"]'::jsonb, updated_at = now()
+ where cle = 'support_salons' and jsonb_typeof(valeur) = 'array' and not valeur @> '["C0CP8EX0CUW"]'::jsonb;

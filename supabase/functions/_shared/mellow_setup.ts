@@ -8,24 +8,25 @@
  * Variables (gardées telles quelles par la traduction) : {email}, {ligne}.
  */
 export const TEXTES_MELLOW_SETUP_EN = {
-  excuse: "We moved payments from Ruul to Mellow — sorry for the extra step.",
-  titre: "To get paid, set up Mellow (once, about 10 minutes):",
+  excuse: "We're sorry: we had a serious problem with our payment contractor, so all payments are moving to Mellow. To keep getting paid (from this Monday), set up your Mellow account below (about 10 minutes). The weeks you've already done are kept and paid on Mellow, and performance bonuses (if you're eligible) go to those who move to Mellow and keep going with us.",
+  titre: "To get paid every Monday, set up Mellow (once, about 10 minutes):",
   invitation: "Open the invitation email from Mellow (sent to {email}) and create your account with that same email. Don't change it.",
   invitationSansEmail: "Open the invitation email from Mellow and create your account with that same email. Don't change it.",
-  pasDEmail: "No email? Check your spam, or sign up on my.mellow.io with this same email: your account is linked to us all the same.",
+  pasDEmail: "No email? Check your spam folder. Still nothing? Tell us with the link below and we'll send it again.",
   profil: "Complete your profile (« Complete Sign Up » in Tasks). In most countries, your tax number is simply your national ID number.",
   fiscalPays: "Your tax number: {ligne}.",
   carte: "Add your Visa or Mastercard debit card, in EUR or USD (not Maestro, UnionPay, Payoneer or US cards).",
   paie: "You're paid every Monday through Mellow, and Mellow charges you no withdrawal fee.",
-  limite: "Until your Mellow account is ready, your payments wait: nothing is lost.",
-  probleme: "I have a problem with Mellow",
+  limite: "Until your Mellow account is ready, your payments wait: the weeks you've already done are kept and paid on Mellow.",
+  support: "For any problem with Mellow itself (account, verification, card, tax number, SMS code, withdrawal), contact Mellow support directly: the chat in the Mellow app or support@mellow.io.",
+  probleme: "No invitation, email refused or « already exists »? Tell us",
   ouvrir: "Open Mellow",
   pret: "✅ You're all set. You're paid every Monday through Mellow.",
 };
 export type TextesMellowSetup = typeof TEXTES_MELLOW_SETUP_EN & { fiscal?: string };
 
 /** Les noms à ne jamais traduire (marques, adresse). */
-export const SECRETS_MELLOW = ["my.mellow.io", "Mellow", "Ruul", "Visa", "Mastercard", "Maestro", "UnionPay", "Payoneer", "Complete Sign Up", "Tasks"];
+export const SECRETS_MELLOW = ["support@mellow.io", "my.mellow.io", "Mellow", "Ruul", "Visa", "Mastercard", "Maestro", "UnionPay", "Payoneer", "Complete Sign Up", "Tasks"];
 
 /**
  * Où trouver son numéro fiscal, par pays (aide Mellow, 03/12). La même liste que le dashboard

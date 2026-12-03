@@ -1,0 +1,740 @@
+{
+ "id": "mi-049",
+ "source": {
+  "url": "https://www.tiktok.com/@bdnf.milly/photo/7681333188714646814",
+  "vues": 367000,
+  "publie_le": "2026-09-03",
+  "accroche": "The secret / to / Memorizing / Anything"
+ },
+ "fond": "vert_mer",
+ "type_bleo": "full_test",
+ "musique": {
+  "titre": "825 hp",
+  "url": "https://www.tiktok.com/music/825-hp-6891746453606123521"
+ },
+ "notes": "Full test (jauge du 03/12 : 1 full test sur 3). Famille « The secret to … » de @bdnf.milly (« The secret to Memorizing Anything », 367 k vues), fond vert mer (texte noir). Slide Sophia (3) : une leçon chaque soir comme un entraînement, logo seul ; cta A. Faits vérifiés : des anglophones arrivés aux Pays-Bas qui apprenaient le néerlandais, adolescents et adultes progressaient plus vite les premiers mois que les jeunes enfants (Snow et Hoefnagel-Höhle, Child Development 1978) ; sur près de 670 000 personnes, la capacité à apprendre la grammaire reste élevée jusque vers 17 ans, mais pour un niveau natif il vaut mieux commencer avant environ 10 ans (Hartshorne, Tenenbaum et Pinker, Cognition 2018) ; aux Fidji, des écoliers qui recevaient beaucoup de livres d'histoires en anglais (« book flood ») ont bien plus progressé en lecture et en compréhension que ceux du programme habituel (Elley et Mangubhai, Reading Research Quarterly 1983) ; des mots d'une langue nouvelle appris avec un geste étaient mieux retenus et plus utilisés que ceux appris sans (Macedonia et Knösche, Mind, Brain, and Education 2011). 11 langues. Images : banque (irm-axiale, neurones, cerveau-brume), sans texte.",
+ "titre": {
+  "en": "The secret to Learning a Language",
+  "fr": "Le secret pour apprendre une langue",
+  "es": "El secreto para aprender un idioma",
+  "es-419": "El secreto para aprender un idioma",
+  "it": "Il segreto per imparare una lingua",
+  "tr": "Bir dil öğrenmenin sırrı",
+  "pt-BR": "O segredo para aprender um idioma",
+  "sl": "Skrivnost učenja jezika",
+  "hr": "Tajna učenja jezika",
+  "de": "Das Geheimnis, eine Sprache zu lernen",
+  "hu": "A titok, hogy megtanulj egy nyelvet"
+ },
+ "legendes": {
+  "en": "it's never too late to start #languagelearning #learning #brain #studytips #languages",
+  "fr": "il n'est jamais trop tard pour commencer #apprendreunelangue #apprendre #cerveau #méthodedetravail #langues",
+  "es": "nunca es tarde para empezar #aprenderidiomas #aprender #cerebro #técnicasdeestudio #idiomas",
+  "es-419": "nunca es tarde para empezar #aprenderidiomas #aprender #cerebro #tipsdeestudio #idiomas",
+  "it": "non è mai troppo tardi per iniziare #imparareunalingua #imparare #cervello #metododistudio #lingue",
+  "tr": "başlamak için asla geç değil #dilöğrenme #öğrenme #beyin #dersçalışma #diller",
+  "pt-BR": "nunca é tarde para começar #aprenderidiomas #aprender #cerebro #dicasdeestudo #idiomas",
+  "sl": "nikoli ni prepozno za začetek #učenjejezikov #učenje #možgani #učnenavade #jeziki",
+  "hr": "nikad nije kasno za početak #učenjejezika #učenje #mozak #tehnikeučenja #jezici",
+  "de": "es ist nie zu spät anzufangen #sprachenlernen #lernen #gehirn #lerntipps #sprachen",
+  "hu": "soha nem késő elkezdeni #nyelvtanulás #tanulás #agy #tanulásimódszerek #nyelvek"
+ },
+ "slides": [
+  {
+   "type": "couverture",
+   "image": "images/irm-axiale.jpg",
+   "en": {
+    "lignes": [
+     {
+      "t": "The secret to",
+      "taille": "petit"
+     },
+     {
+      "t": "Learning",
+      "taille": "grand"
+     },
+     {
+      "t": "a Language",
+      "taille": "grand"
+     }
+    ],
+    "image_apres": 2
+   },
+   "fr": {
+    "lignes": [
+     {
+      "t": "Le secret pour",
+      "taille": "petit"
+     },
+     {
+      "t": "Apprendre",
+      "taille": "grand"
+     },
+     {
+      "t": "une Langue",
+      "taille": "grand"
+     }
+    ],
+    "image_apres": 2
+   },
+   "es": {
+    "lignes": [
+     {
+      "t": "El secreto para",
+      "taille": "petit"
+     },
+     {
+      "t": "Aprender",
+      "taille": "grand"
+     },
+     {
+      "t": "un Idioma",
+      "taille": "grand"
+     }
+    ],
+    "image_apres": 2
+   },
+   "es-419": {
+    "lignes": [
+     {
+      "t": "El secreto para",
+      "taille": "petit"
+     },
+     {
+      "t": "Aprender",
+      "taille": "grand"
+     },
+     {
+      "t": "un Idioma",
+      "taille": "grand"
+     }
+    ],
+    "image_apres": 2
+   },
+   "it": {
+    "lignes": [
+     {
+      "t": "Il segreto per",
+      "taille": "petit"
+     },
+     {
+      "t": "Imparare",
+      "taille": "grand"
+     },
+     {
+      "t": "una Lingua",
+      "taille": "grand"
+     }
+    ],
+    "image_apres": 2
+   },
+   "tr": {
+    "lignes": [
+     {
+      "t": "Bir Dil",
+      "taille": "grand"
+     },
+     {
+      "t": "öğrenmenin",
+      "taille": "petit"
+     },
+     {
+      "t": "Sırrı",
+      "taille": "grand"
+     }
+    ],
+    "image_apres": 2
+   },
+   "pt-BR": {
+    "lignes": [
+     {
+      "t": "O segredo para",
+      "taille": "petit"
+     },
+     {
+      "t": "Aprender",
+      "taille": "grand"
+     },
+     {
+      "t": "um Idioma",
+      "taille": "grand"
+     }
+    ],
+    "image_apres": 2
+   },
+   "sl": {
+    "lignes": [
+     {
+      "t": "Skrivnost",
+      "taille": "petit"
+     },
+     {
+      "t": "Učenja",
+      "taille": "grand"
+     },
+     {
+      "t": "Jezika",
+      "taille": "grand"
+     }
+    ],
+    "image_apres": 2
+   },
+   "hr": {
+    "lignes": [
+     {
+      "t": "Tajna",
+      "taille": "petit"
+     },
+     {
+      "t": "Učenja",
+      "taille": "grand"
+     },
+     {
+      "t": "Jezika",
+      "taille": "grand"
+     }
+    ],
+    "image_apres": 2
+   },
+   "de": {
+    "lignes": [
+     {
+      "t": "Das Geheimnis,",
+      "taille": "petit"
+     },
+     {
+      "t": "eine Sprache",
+      "taille": "grand"
+     },
+     {
+      "t": "zu Lernen",
+      "taille": "grand"
+     }
+    ],
+    "image_apres": 2
+   },
+   "hu": {
+    "lignes": [
+     {
+      "t": "A titok, hogy",
+      "taille": "petit"
+     },
+     {
+      "t": "Megtanulj",
+      "taille": "grand"
+     },
+     {
+      "t": "egy Nyelvet",
+      "taille": "grand"
+     }
+    ],
+    "image_apres": 2
+   }
+  },
+  {
+   "type": "contenu",
+   "en": {
+    "titre": "Adults Learn Faster At First",
+    "blocs": [
+     {
+      "p": "Starting late is not a reason to give up. When English speakers moved to the Netherlands and learned Dutch, teenagers and adults made faster progress in the first months than young children."
+     },
+     {
+      "image": "images/neurones.jpg"
+     },
+     {
+      "p": "In a study of almost 670,000 people, the ability to learn grammar stayed high until around 17. Children have the edge for a native accent; adults have the edge for fast, deliberate learning."
+     }
+    ]
+   },
+   "fr": {
+    "titre": "Les adultes vont plus vite au début",
+    "blocs": [
+     {
+      "p": "Commencer tard n'est pas une raison d'abandonner. Quand des anglophones s'installaient aux Pays-Bas et apprenaient le néerlandais, les ados et les adultes progressaient plus vite les premiers mois que les jeunes enfants."
+     },
+     {
+      "image": "images/neurones.jpg"
+     },
+     {
+      "p": "Dans une étude sur près de 670 000 personnes, la capacité à apprendre la grammaire restait élevée jusque vers 17 ans. Les enfants ont l'avantage pour l'accent natif ; les adultes, pour un apprentissage rapide et réfléchi."
+     }
+    ]
+   },
+   "es": {
+    "titre": "Los adultos van más rápido al principio",
+    "blocs": [
+     {
+      "p": "Empezar tarde no es motivo para rendirse. Cuando angloparlantes se mudaban a los Países Bajos y aprendían neerlandés, los adolescentes y los adultos avanzaban más rápido en los primeros meses que los niños pequeños."
+     },
+     {
+      "image": "images/neurones.jpg"
+     },
+     {
+      "p": "En un estudio con casi 670.000 personas, la capacidad de aprender gramática se mantenía alta hasta los 17 años aproximadamente. Los niños tienen ventaja para el acento nativo; los adultos, para aprender rápido y con método."
+     }
+    ]
+   },
+   "es-419": {
+    "titre": "Los adultos avanzan más rápido al inicio",
+    "blocs": [
+     {
+      "p": "Empezar tarde no es razón para rendirte. Cuando angloparlantes se mudaban a los Países Bajos y aprendían neerlandés, los adolescentes y los adultos avanzaban más rápido en los primeros meses que los niños pequeños."
+     },
+     {
+      "image": "images/neurones.jpg"
+     },
+     {
+      "p": "En un estudio con casi 670,000 personas, la capacidad de aprender gramática se mantenía alta hasta alrededor de los 17 años. Los niños tienen ventaja para el acento nativo; los adultos, para aprender rápido y con método."
+     }
+    ]
+   },
+   "it": {
+    "titre": "Gli adulti all'inizio vanno più veloci",
+    "blocs": [
+     {
+      "p": "Iniziare tardi non è un motivo per arrendersi. Quando anglofoni si trasferivano nei Paesi Bassi e imparavano l'olandese, adolescenti e adulti progredivano più in fretta nei primi mesi dei bambini piccoli."
+     },
+     {
+      "image": "images/neurones.jpg"
+     },
+     {
+      "p": "In uno studio su quasi 670.000 persone, la capacità di imparare la grammatica restava alta fino a circa 17 anni. I bambini sono avvantaggiati per l'accento nativo; gli adulti, per un apprendimento rapido e ragionato."
+     }
+    ]
+   },
+   "tr": {
+    "titre": "Yetişkinler başta daha hızlı öğrenir",
+    "blocs": [
+     {
+      "p": "Geç başlamak vazgeçmek için bir sebep değil. İngilizce konuşanlar Hollanda'ya taşınıp Felemenkçe öğrendiğinde, gençler ve yetişkinler ilk aylarda küçük çocuklardan daha hızlı ilerledi."
+     },
+     {
+      "image": "images/neurones.jpg"
+     },
+     {
+      "p": "Yaklaşık 670.000 kişiyle yapılan bir çalışmada dilbilgisi öğrenme yeteneği yaklaşık 17 yaşına kadar yüksek kaldı. Çocukların ana dil aksanında, yetişkinlerin hızlı ve bilinçli öğrenmede avantajı var."
+     }
+    ]
+   },
+   "pt-BR": {
+    "titre": "Adultos vão mais rápido no começo",
+    "blocs": [
+     {
+      "p": "Começar tarde não é motivo para desistir. Quando falantes de inglês se mudavam para a Holanda e aprendiam holandês, adolescentes e adultos avançavam mais rápido nos primeiros meses do que crianças pequenas."
+     },
+     {
+      "image": "images/neurones.jpg"
+     },
+     {
+      "p": "Num estudo com quase 670 mil pessoas, a capacidade de aprender gramática se mantinha alta até por volta dos 17 anos. Crianças têm vantagem no sotaque nativo; adultos, no aprendizado rápido e com método."
+     }
+    ]
+   },
+   "sl": {
+    "titre": "Odrasli na začetku napredujejo hitreje",
+    "blocs": [
+     {
+      "p": "Pozen začetek ni razlog za predajo. Ko so se angleško govoreči preselili na Nizozemsko in se učili nizozemščine, so najstniki in odrasli v prvih mesecih napredovali hitreje kot majhni otroci."
+     },
+     {
+      "image": "images/neurones.jpg"
+     },
+     {
+      "p": "V raziskavi s skoraj 670.000 ljudmi je sposobnost učenja slovnice ostala visoka do približno 17. leta. Otroci imajo prednost pri naravnem naglasu, odrasli pri hitrem in premišljenem učenju."
+     }
+    ]
+   },
+   "hr": {
+    "titre": "Odrasli na početku napreduju brže",
+    "blocs": [
+     {
+      "p": "Kasni početak nije razlog za odustajanje. Kad su se govornici engleskog preselili u Nizozemsku i učili nizozemski, tinejdžeri i odrasli u prvim su mjesecima napredovali brže od male djece."
+     },
+     {
+      "image": "images/neurones.jpg"
+     },
+     {
+      "p": "U istraživanju s gotovo 670 000 ljudi sposobnost učenja gramatike ostala je visoka do otprilike 17. godine. Djeca imaju prednost u izvornom naglasku, a odrasli u brzom i promišljenom učenju."
+     }
+    ]
+   },
+   "de": {
+    "titre": "Erwachsene lernen anfangs schneller",
+    "blocs": [
+     {
+      "p": "Spät anzufangen ist kein Grund aufzugeben. Als englischsprachige Menschen in die Niederlande zogen und Niederländisch lernten, machten Jugendliche und Erwachsene in den ersten Monaten schnellere Fortschritte als kleine Kinder."
+     },
+     {
+      "image": "images/neurones.jpg"
+     },
+     {
+      "p": "In einer Studie mit fast 670.000 Menschen blieb die Fähigkeit, Grammatik zu lernen, bis etwa 17 hoch. Kinder haben beim muttersprachlichen Akzent die Nase vorn, Erwachsene beim schnellen, bewussten Lernen."
+     }
+    ]
+   },
+   "hu": {
+    "titre": "A felnőttek eleinte gyorsabban haladnak",
+    "blocs": [
+     {
+      "p": "A késői kezdés nem ok a feladásra. Amikor angol anyanyelvűek Hollandiába költöztek és hollandul tanultak, a kamaszok és a felnőttek az első hónapokban gyorsabban haladtak, mint a kisgyerekek."
+     },
+     {
+      "image": "images/neurones.jpg"
+     },
+     {
+      "p": "Egy közel 670 000 fős vizsgálatban a nyelvtantanulás képessége nagyjából 17 éves korig magas maradt. A gyerekek az anyanyelvi kiejtésben vannak előnyben, a felnőttek a gyors, tudatos tanulásban."
+     }
+    ]
+   }
+  },
+  {
+   "type": "contenu",
+   "sophia": true,
+   "en": {
+    "titre": "Read A Lot Of Easy Stories",
+    "blocs": [
+     {
+      "p": "Huge amounts of reading build a language. In Fiji, schoolchildren who received a flood of English storybooks made much greater progress in reading and understanding English than classmates on the usual programme."
+     },
+     {
+      "p": "Make it a nightly habit, like a training session: one short lesson or story before bed, a little above your level."
+     },
+     {
+      "image": "sophia"
+     },
+     {
+      "p": "I use Sophia for this: one short lesson before bed, every night, like a training session for the mind."
+     }
+    ]
+   },
+   "fr": {
+    "titre": "Lis beaucoup d'histoires faciles",
+    "blocs": [
+     {
+      "p": "Lire énormément construit une langue. Aux Fidji, des écoliers qui ont reçu une avalanche de livres d'histoires en anglais ont bien plus progressé en lecture et en compréhension que leurs camarades du programme habituel."
+     },
+     {
+      "p": "Fais-en une habitude du soir, comme une séance d'entraînement : une courte leçon ou une histoire avant de dormir, un peu au-dessus de ton niveau."
+     },
+     {
+      "image": "sophia"
+     },
+     {
+      "p": "J'utilise Sophia pour ça : une courte leçon avant de dormir, chaque soir, comme une séance d'entraînement pour l'esprit."
+     }
+    ]
+   },
+   "es": {
+    "titre": "Lee muchas historias fáciles",
+    "blocs": [
+     {
+      "p": "Leer muchísimo construye un idioma. En Fiyi, escolares que recibieron una avalancha de libros de cuentos en inglés progresaron mucho más en lectura y comprensión que sus compañeros del programa habitual."
+     },
+     {
+      "p": "Conviértelo en un hábito nocturno, como una sesión de entrenamiento: una lección corta o un cuento antes de dormir, un poco por encima de tu nivel."
+     },
+     {
+      "image": "sophia"
+     },
+     {
+      "p": "Uso Sophia para esto: una lección corta antes de dormir, cada noche, como una sesión de entrenamiento para la mente."
+     }
+    ]
+   },
+   "es-419": {
+    "titre": "Lee muchas historias fáciles",
+    "blocs": [
+     {
+      "p": "Leer muchísimo construye un idioma. En Fiyi, estudiantes que recibieron una montaña de libros de cuentos en inglés avanzaron mucho más en lectura y comprensión que sus compañeros del programa normal."
+     },
+     {
+      "p": "Hazlo un hábito de cada noche, como una sesión de entrenamiento: una lección corta o un cuento antes de dormir, un poco arriba de tu nivel."
+     },
+     {
+      "image": "sophia"
+     },
+     {
+      "p": "Yo uso Sophia para esto: una lección corta antes de dormir, todas las noches, como una sesión de entrenamiento para la mente."
+     }
+    ]
+   },
+   "it": {
+    "titre": "Leggi tante storie facili",
+    "blocs": [
+     {
+      "p": "Leggere tantissimo costruisce una lingua. Nelle Figi, alunni che hanno ricevuto una valanga di libri di storie in inglese sono migliorati molto di più nella lettura e nella comprensione dei compagni con il programma abituale."
+     },
+     {
+      "p": "Rendilo un'abitudine serale, come un allenamento: una breve lezione o una storia prima di dormire, un po' sopra il tuo livello."
+     },
+     {
+      "image": "sophia"
+     },
+     {
+      "p": "Io uso Sophia per questo: una breve lezione prima di dormire, ogni sera, come un allenamento per la mente."
+     }
+    ]
+   },
+   "tr": {
+    "titre": "Çok sayıda kolay hikâye oku",
+    "blocs": [
+     {
+      "p": "Bolca okumak bir dili inşa eder. Fiji'de çok sayıda İngilizce hikâye kitabı verilen okul çocukları, olağan programdaki arkadaşlarından okuma ve anlamada çok daha fazla ilerledi."
+     },
+     {
+      "p": "Bunu bir antrenman gibi akşam alışkanlığına çevir: yatmadan önce seviyenin biraz üstünde kısa bir ders ya da hikâye."
+     },
+     {
+      "image": "sophia"
+     },
+     {
+      "p": "Bunun için Sophia kullanıyorum: her gece yatmadan önce kısa bir ders, zihin için bir antrenman gibi."
+     }
+    ]
+   },
+   "pt-BR": {
+    "titre": "Leia muitas histórias fáceis",
+    "blocs": [
+     {
+      "p": "Ler muito constrói um idioma. Em Fiji, alunos que receberam uma enxurrada de livros de histórias em inglês avançaram muito mais em leitura e compreensão do que os colegas do programa normal."
+     },
+     {
+      "p": "Faça disso um hábito da noite, como um treino: uma lição curta ou uma história antes de dormir, um pouco acima do seu nível."
+     },
+     {
+      "image": "sophia"
+     },
+     {
+      "p": "Eu uso a Sophia para isso: uma lição curta antes de dormir, toda noite, como um treino para a mente."
+     }
+    ]
+   },
+   "sl": {
+    "titre": "Beri veliko lahkih zgodb",
+    "blocs": [
+     {
+      "p": "Veliko branja gradi jezik. Na Fidžiju so šolarji, ki so dobili poplavo angleških knjig z zgodbami, pri branju in razumevanju napredovali veliko bolj kot sošolci v običajnem programu."
+     },
+     {
+      "p": "Naj bo to večerna navada, kot trening: kratka lekcija ali zgodba pred spanjem, malo nad tvojo ravnjo."
+     },
+     {
+      "image": "sophia"
+     },
+     {
+      "p": "Za to uporabljam Sophio: kratka lekcija pred spanjem, vsak večer, kot trening za um."
+     }
+    ]
+   },
+   "hr": {
+    "titre": "Čitaj puno lakih priča",
+    "blocs": [
+     {
+      "p": "Puno čitanja gradi jezik. Na Fidžiju su školarci koji su dobili poplavu engleskih slikovnica i knjiga priča napredovali u čitanju i razumijevanju mnogo više od vršnjaka u uobičajenom programu."
+     },
+     {
+      "p": "Neka to bude večernja navika, kao trening: kratka lekcija ili priča prije spavanja, malo iznad tvoje razine."
+     },
+     {
+      "image": "sophia"
+     },
+     {
+      "p": "Za to koristim Sophiju: kratka lekcija prije spavanja, svake večeri, kao trening za um."
+     }
+    ]
+   },
+   "de": {
+    "titre": "Lies viele leichte Geschichten",
+    "blocs": [
+     {
+      "p": "Viel Lesen baut eine Sprache auf. Auf Fidschi machten Schulkinder, die eine Flut englischer Geschichtenbücher bekamen, beim Lesen und Verstehen viel größere Fortschritte als Mitschüler im üblichen Programm."
+     },
+     {
+      "p": "Mach es zur Abendgewohnheit, wie eine Trainingseinheit: eine kurze Lektion oder Geschichte vor dem Schlafen, etwas über deinem Niveau."
+     },
+     {
+      "image": "sophia"
+     },
+     {
+      "p": "Ich nutze Sophia dafür: eine kurze Lektion vor dem Schlafen, jeden Abend, wie ein Training für den Kopf."
+     }
+    ]
+   },
+   "hu": {
+    "titre": "Olvass sok könnyű történetet",
+    "blocs": [
+     {
+      "p": "A rengeteg olvasás felépíti a nyelvet. A Fidzsi-szigeteken azok az iskolások, akik angol mesekönyvek özönét kapták, sokkal többet fejlődtek olvasásban és szövegértésben, mint a szokásos programban tanuló társaik."
+     },
+     {
+      "p": "Legyen ebből esti szokás, mint egy edzés: egy rövid lecke vagy történet lefekvés előtt, kicsivel a szinted fölött."
+     },
+     {
+      "image": "sophia"
+     },
+     {
+      "p": "Én erre a Sophiát használom: egy rövid lecke lefekvés előtt, minden este, mint egy edzés az elmének."
+     }
+    ]
+   }
+  },
+  {
+   "type": "contenu",
+   "en": {
+    "titre": "Learn New Words With Your Hands",
+    "blocs": [
+     {
+      "p": "Your body helps you remember. When people learned words of a new language while making a matching gesture, they remembered them better and used them more than words learned by listening alone."
+     },
+     {
+      "image": "images/cerveau-brume.jpg"
+     },
+     {
+      "p": "Say each new word out loud and act it out: drink, run, heavy, tiny. It feels silly, and it works."
+     }
+    ]
+   },
+   "fr": {
+    "titre": "Apprends les mots avec tes mains",
+    "blocs": [
+     {
+      "p": "Ton corps t'aide à retenir. Quand des personnes apprenaient les mots d'une nouvelle langue en faisant un geste qui allait avec, elles les retenaient mieux et les utilisaient davantage que les mots seulement écoutés."
+     },
+     {
+      "image": "images/cerveau-brume.jpg"
+     },
+     {
+      "p": "Dis chaque nouveau mot à voix haute et mime-le : boire, courir, lourd, minuscule. Ça paraît bête, et ça marche."
+     }
+    ]
+   },
+   "es": {
+    "titre": "Aprende las palabras con las manos",
+    "blocs": [
+     {
+      "p": "Tu cuerpo te ayuda a recordar. Cuando la gente aprendía palabras de un idioma nuevo haciendo un gesto a juego, las recordaba mejor y las usaba más que las palabras solo escuchadas."
+     },
+     {
+      "image": "images/cerveau-brume.jpg"
+     },
+     {
+      "p": "Di cada palabra nueva en voz alta y represéntala: beber, correr, pesado, diminuto. Parece una tontería, y funciona."
+     }
+    ]
+   },
+   "es-419": {
+    "titre": "Aprende las palabras con las manos",
+    "blocs": [
+     {
+      "p": "Tu cuerpo te ayuda a recordar. Cuando las personas aprendían palabras de un idioma nuevo haciendo un gesto que las acompañaba, las recordaban mejor y las usaban más que las palabras que solo escuchaban."
+     },
+     {
+      "image": "images/cerveau-brume.jpg"
+     },
+     {
+      "p": "Di cada palabra nueva en voz alta y actúala: beber, correr, pesado, diminuto. Parece una tontería, y funciona."
+     }
+    ]
+   },
+   "it": {
+    "titre": "Impara le parole con le mani",
+    "blocs": [
+     {
+      "p": "Il corpo ti aiuta a ricordare. Quando le persone imparavano parole di una nuova lingua facendo un gesto abbinato, le ricordavano meglio e le usavano di più delle parole solo ascoltate."
+     },
+     {
+      "image": "images/cerveau-brume.jpg"
+     },
+     {
+      "p": "Pronuncia ad alta voce ogni parola nuova e mimala: bere, correre, pesante, minuscolo. Sembra sciocco, e funziona."
+     }
+    ]
+   },
+   "tr": {
+    "titre": "Yeni kelimeleri ellerinle öğren",
+    "blocs": [
+     {
+      "p": "Bedenin hatırlamana yardım eder. İnsanlar yeni bir dilin kelimelerini uygun bir hareket yaparak öğrendiğinde, onları yalnızca dinleyerek öğrendiklerinden daha iyi hatırladı ve daha çok kullandı."
+     },
+     {
+      "image": "images/cerveau-brume.jpg"
+     },
+     {
+      "p": "Her yeni kelimeyi yüksek sesle söyle ve canlandır: içmek, koşmak, ağır, minicik. Saçma görünür, ama işe yarar."
+     }
+    ]
+   },
+   "pt-BR": {
+    "titre": "Aprenda as palavras com as mãos",
+    "blocs": [
+     {
+      "p": "Seu corpo ajuda você a lembrar. Quando as pessoas aprendiam palavras de um idioma novo fazendo um gesto que combinava, lembravam melhor e usavam mais do que as palavras só ouvidas."
+     },
+     {
+      "image": "images/cerveau-brume.jpg"
+     },
+     {
+      "p": "Diga cada palavra nova em voz alta e encene: beber, correr, pesado, minúsculo. Parece bobo, e funciona."
+     }
+    ]
+   },
+   "sl": {
+    "titre": "Nove besede se uči z rokami",
+    "blocs": [
+     {
+      "p": "Telo ti pomaga pri pomnjenju. Ko so se ljudje besed novega jezika učili ob ustrezni kretnji, so si jih bolje zapomnili in jih več uporabljali kot besede, ki so jih le poslušali."
+     },
+     {
+      "image": "images/cerveau-brume.jpg"
+     },
+     {
+      "p": "Vsako novo besedo izgovori na glas in jo zaigraj: piti, teči, težek, drobcen. Zdi se neumno, a deluje."
+     }
+    ]
+   },
+   "hr": {
+    "titre": "Nove riječi uči rukama",
+    "blocs": [
+     {
+      "p": "Tijelo ti pomaže pamtiti. Kad su ljudi učili riječi novog jezika uz odgovarajuću gestu, bolje su ih pamtili i češće koristili od riječi koje su samo slušali."
+     },
+     {
+      "image": "images/cerveau-brume.jpg"
+     },
+     {
+      "p": "Izgovori svaku novu riječ naglas i odglumi je: piti, trčati, težak, sićušan. Djeluje glupo, a radi."
+     }
+    ]
+   },
+   "de": {
+    "titre": "Lern neue Wörter mit den Händen",
+    "blocs": [
+     {
+      "p": "Dein Körper hilft beim Merken. Als Menschen Wörter einer neuen Sprache mit einer passenden Geste lernten, behielten sie sie besser und benutzten sie öfter als Wörter, die sie nur hörten."
+     },
+     {
+      "image": "images/cerveau-brume.jpg"
+     },
+     {
+      "p": "Sprich jedes neue Wort laut aus und spiel es vor: trinken, rennen, schwer, winzig. Es wirkt albern und funktioniert."
+     }
+    ]
+   },
+   "hu": {
+    "titre": "Tanuld a szavakat a kezeddel",
+    "blocs": [
+     {
+      "p": "A tested segít emlékezni. Amikor az emberek egy új nyelv szavait egy hozzájuk illő mozdulattal tanulták, jobban emlékeztek rájuk és többet használták őket, mint a csak meghallgatott szavakat."
+     },
+     {
+      "image": "images/cerveau-brume.jpg"
+     },
+     {
+      "p": "Mondd ki hangosan minden új szót, és játszd el: inni, futni, nehéz, apró. Butaságnak tűnik, de működik."
+     }
+    ]
+   }
+  }
+ ]
+}

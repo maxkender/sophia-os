@@ -1,6 +1,6 @@
 import { useState, type ReactNode } from "react";
 
-import { appeler, type Moi } from "../api";
+import { appeler, type Moi, paieDe } from "../api";
 import { jourMois, limiteAvantLundi, limiteLocale, type T } from "../i18n";
 
 // 25/11 (Max) : la page personnelle est une checklist (contrat, Ruul, TikTok, warm-up, Slack, premier post). Chaque
@@ -96,6 +96,32 @@ function ChoisirMotDePasse({ t }: { t: T }) {
   );
 }
 
+/** 03/12 : le lien Mellow sans invitation personnelle (s'inscrire avec le même email). */
+const LIEN_MELLOW = "https://my.mellow.io";
+
+/** 03/12 : les étapes Mellow, les mêmes que le bloc « Get paid » du dashboard de l'OS (mellow_posteurs). */
+function SousEtapesMellow({ t, e }: { t: T; e: NonNullable<Moi["mellow_etapes"]> }) {
+  const lignes = [
+    { cle: "invite", fait: e.invite, texte: t("chk.mellow.s.invite") },
+    { cle: "inscrit", fait: e.inscrit, texte: t("chk.ruul.s.inscrit") },
+    { cle: "profil", fait: e.profil_complet, texte: t("chk.mellow.s.profil") },
+    { cle: "pret", fait: e.pret, texte: t("chk.ruul.s.pret") },
+  ];
+  return (
+    <div className="sous-etapes">
+      <p className="discret">{t("chk.ruul.steps")}</p>
+      <ol>
+        {lignes.map((l) => (
+          <li key={l.cle} className={l.fait ? "fait" : ""} data-etape={l.cle}>
+            <span aria-hidden="true">{l.fait ? "✓" : ""}</span>
+            {l.texte}
+          </li>
+        ))}
+      </ol>
+    </div>
+  );
+}
+
 /** Les sous-étapes Ruul, les mêmes que le bloc Ruul du dashboard de l'OS (lues dans l'OS). */
 function SousEtapesRuul({ t, e }: { t: T; e: NonNullable<Moi["ruul_etapes"]> }) {
   const attente = !e.identite && !!e.kyc && !["NOT_STARTED", "APPROVED", "REJECTED", "DECLINED"].includes(e.kyc.toUpperCase());
@@ -165,7 +191,7 @@ export default function Dashboard({ t, langue, moi, onMaj }: { t: T; langue: str
   const ligne = (e: string) => moi.etapes.find((x) => x.etape === e);
   const statut = (e: string) => ligne(e)?.statut ?? "a_faire";
   const fait = (e: string) => moi.checklist?.find((x) => x.etape === e)?.fait ?? (statut(e) === "fait" || statut(e) === "ok");
-  const liens = moi.liens ?? LIENS_DEFAUT;
+  const liens: NonNullable<Moi["liens"]> = moi.liens ?? LIENS_DEFAUT;
   // Le profil TikTok préparé par l'OS (pseudo, nom affiché, photo, bio) ; rien tant que le compte n'est pas prêt.
   const profil = moi.profil_suggere;
   const pret = !!profil?.pret && !!profil.handle;
@@ -189,12 +215,14 @@ export default function Dashboard({ t, langue, moi, onMaj }: { t: T; langue: str
   const connexion = moi.connexion ?? { dashboard: liens.dashboard, login: null, lien_mot_de_passe: false };
   // 26/11 : Ruul peut attendre tant que la première paie (lundi de départ + 7 jours) n'est pas arrivée.
   const plusTard = !moi.premiere_paie || aujourdhuiParis() < moi.premiere_paie;
+  // 03/12 (Max) : Mellow partout, Ruul aux États-Unis.
+  const mellow = paieDe(moi) === "mellow";
   return (
     <main className="halo page">
       <div className="wrap etroite" style={{ display: "grid", gap: 16 }}>
       <span className="label">{t("dash.hello", { name: moi.candidature.prenom })}</span>
       {/* 26/11 (Max : « dis bien regardez vos mails aussi ») */}
-      <p className="regarde-mails" role="note"><span aria-hidden="true">✉️</span>{t("dash.mail")}</p>
+      <p className="regarde-mails" role="note"><span aria-hidden="true">✉️</span>{t(mellow ? "dash.mail.mellow" : "dash.mail")}</p>
       {lundi && (
         <div className="annonce">
           <strong>{t("dash.firstPost", { date: jourMois(lundi, langue) })}</strong>
@@ -282,7 +310,21 @@ export default function Dashboard({ t, langue, moi, onMaj }: { t: T; langue: str
           <Lien href={liens.dashboard}>{t("chk.dashboard")}</Lien>
         </Etape>
 
-        {/* 26/11 (Max) : Ruul en dernier, « plus tard, avant ta première paie », en rouge. */}
+        {/* 03/12 (Max) : Mellow (hors États-Unis), en dernier, comme Ruul : « plus tard, avant ta première paie ». */}
+        {mellow ? (
+        <Etape titre={t("chk.mellow.title")} fait={fait("ruul")} note={t("chk.mellow.done")}
+          apresFait={moi.mellow_etapes ? <SousEtapesMellow t={t} e={moi.mellow_etapes} /> : undefined}>
+          <div className="alerte-rouge" role="note">
+            <p>{plusTard ? t("chk.mellow.later") : t("chk.mellow.required")}</p>
+            {plusTard && moi.premiere_paie && <p><strong>{t("chk.ruul.firstPay", { date: jourMois(moi.premiere_paie, langue) })}</strong></p>}
+          </div>
+          {moi.mellow_etapes && <SousEtapesMellow t={t} e={moi.mellow_etapes} />}
+          <p>{t("chk.mellow.body", { email: moi.mellow_email ?? moi.ruul_email ?? moi.candidature.email })}</p>
+          <p className="discret">{t("chk.mellow.tax")}</p>
+          <Lien href={liens.mellow ?? LIEN_MELLOW}>{t("chk.mellow.open")}</Lien>
+        </Etape>
+        ) : (
+        /* 26/11 (Max) : Ruul en dernier, « plus tard, avant ta première paie », en rouge. */
         <Etape titre={t("chk.ruul.title")} fait={fait("ruul")} note={t("chk.ruul.done")}
           apresFait={moi.ruul_etapes ? <SousEtapesRuul t={t} e={moi.ruul_etapes} /> : undefined}>
           <div className="alerte-rouge" role="note">
@@ -293,6 +335,7 @@ export default function Dashboard({ t, langue, moi, onMaj }: { t: T; langue: str
           <p>{t("chk.ruul.body", { email: moi.ruul_email ?? moi.candidature.email })}</p>
           <Lien href={liens.ruul}>{liens.ruul_personnel ? t("chk.ruul.open") : t("chk.ruul.create")}</Lien>
         </Etape>
+        )}
       </ol>
       </div>
     </main>

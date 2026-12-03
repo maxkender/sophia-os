@@ -70,9 +70,11 @@ import {
   CODE_ESSAIS_MAX,
   CONSENTEMENT,
   CONSENTEMENT_WHATSAPP,
-  CONTRAT_RESUME,
-  CONTRAT_TEXTE,
-  CONTRAT_VERSION,
+  canalPaieJoin,
+  contratPour,
+  emailRefuseParMellow,
+  etapesMellow,
+  lienInscriptionMellow,
   cohorteASignature,
   codesVerifies,
   codeWhatsappActif,
@@ -128,7 +130,6 @@ import {
   premierPost,
   relanceCodeDue,
   sha256Hex,
-  texteContratComplet,
   texteMessage,
   TYPES_MESSAGE_JOIN,
   type TypeMessageJoin,
@@ -516,7 +517,8 @@ async function creerCompteOS(
       headers: { "content-type": "application/json", "x-hub-secret": secret },
       body: JSON.stringify({
         action: "creer_posteur", hub_id: c.id, prenom: c.prenom, nom: c.nom, email_perso: c.email, pays_code: c.pays,
-        ruul_email: ruulEmail, ref: source.ref ?? null, plateforme_paie: "ruul", zone: p.zone,
+        // 03/12 : Mellow partout sauf aux États-Unis (Ruul) ; hub-posteurs applique la même règle par le pays.
+        ruul_email: ruulEmail, ref: source.ref ?? null, plateforme_paie: canalPaieJoin(c.pays), zone: p.zone,
         tarif_semaine: p.tarif, start_monday: lundi, application_id: `join:${c.id}`,
       }),
       signal: AbortSignal.timeout(100_000),
@@ -591,7 +593,7 @@ async function messageAcces(db: Db, mode: ModeJoin, reel: JoinReel, c: Candidatu
   const { handle } = await profilOS(db, c.profile_id);
   const v = {
     compteCree: false, login: c.email_os ?? null, handle, ruulEmail: sig?.ruul_email ?? null,
-    lundi: lundiLisible(lundi), limite: limiteLisible(lundi), ruulParEmail,
+    lundi: lundiLisible(lundi), limite: limiteLisible(lundi), ruulParEmail, paie: canalPaieJoin(c.pays),
   };
   if (raison) {
     await message(db, mode, c, "acces", v, await whatsappsBienvenueDe(db, c, lundi, { lien: JOIN_URL(), handle, lienPersonnel: false }), { simuler: raison });
@@ -629,6 +631,13 @@ async function messageAcces(db: Db, mode: ModeJoin, reel: JoinReel, c: Candidatu
  * seconde invitation. Réelle seulement si join_reel.ruul et une fiche créée par Join ; sinon simulée.
  */
 async function invitationRuul(db: Db, mode: ModeJoin, reel: JoinReel, c: Candidature, lundi: string, o: Options = {}) {
+  // 03/12 (Max) : hors États-Unis, la paie passe par Mellow : l'invitation part de la fonction `mellow` (Mellow envoie
+  // son propre email), jamais de Join. L'étape est notée faite pour l'enchaînement, rien n'est envoyé.
+  if (canalPaieJoin(c.pays) === "mellow") {
+    await journaliserRelance(db, c, "ruul", "systeme", "envoye", { quoi: "paie par Mellow : invitation par la fonction mellow (rien envoyé par Join)" });
+    await majEtape(db, c.id, "ruul", "a_faire", { invitation: "mellow", at: new Date().toISOString() });
+    return;
+  }
   const creee = c.profile_id ? await creeParJoin(db, c) : false;
   if (c.profile_id && !creee) {
     // Fiche existante liée : son invitation Ruul est celle de l'OS.
@@ -696,6 +705,13 @@ async function whatsappsBienvenueDe(
 
 type LigneEtape = { etape: string; statut: string; valeur: Record<string, unknown> | null };
 
+/** 03/12 : l'identifiant de la société sur Mellow (réglage `mellow`.company_id), s'il est connu. */
+async function companyIdMellow(db: Db): Promise<string | null> {
+  const { data } = await db.from("reglages").select("valeur").eq("cle", "mellow").maybeSingle();
+  const v = (data?.valeur ?? null) as { company_id?: unknown } | null;
+  return v?.company_id != null && String(v.company_id).trim() ? String(v.company_id).trim() : null;
+}
+
 /** Ce que l'OS sait de ces posteurs (join_etat_os). En panne : rien (la checklist garde ce que Join sait). */
 async function etatsOS(db: Db, ids: string[]): Promise<Map<string, EtatOS>> {
   const uniques = [...new Set(ids.filter(Boolean))];
@@ -705,7 +721,20 @@ async function etatsOS(db: Db, ids: string[]): Promise<Map<string, EtatOS>> {
     console.error("join_etat_os", error.message);
     return new Map();
   }
-  return new Map(((data ?? []) as EtatOS[]).map((e) => [e.profile_id, e]));
+  const etats = new Map(((data ?? []) as EtatOS[]).map((e) => [e.profile_id, e]));
+  // 03/12 : les étapes Mellow (mellow_posteurs) des posteurs invités sur Mellow. En panne : sans Mellow.
+  const { data: m, error: errM } = await db.from("mellow_posteurs")
+    .select("poster_id, email, freelancer_uuid, invite_at, inscrit, profil_complet, pret").in("poster_id", uniques);
+  if (errM) console.error("join mellow_posteurs", errM.message);
+  for (const l of (m ?? []) as { poster_id: string; email: string | null; freelancer_uuid: string | null; invite_at: string | null; inscrit: boolean | null; profil_complet: boolean | null; pret: boolean | null }[]) {
+    const e = etats.get(l.poster_id);
+    if (e) {
+      e.mellow = etapesMellow(l);
+      e.mellow_email = l.email ?? null;
+      e.mellow_freelancer_uuid = l.freelancer_uuid ?? null;
+    }
+  }
+  return etats;
 }
 
 /**
@@ -818,9 +847,12 @@ async function rappelsCandidat(
   const m = texteRappel(dus, {
     prenom: c.prenom, lundi: lundiTxt, limite: limiteLisible(ctx.lundi), avantDepart: auj < ctx.lundi,
     // 26/11 : le @ du compte de l'OS seulement (jamais une proposition de Join).
-    handle: (os?.handle ?? "").replace(/^@/, "") || null, ruulEmail: os?.ruul_email ?? ctx.ruulEmail,
+    handle: (os?.handle ?? "").replace(/^@/, "") || null,
+    // 03/12 : l'email invité sur Mellow (mellow_posteurs) pour un posteur Mellow.
+    ruulEmail: canalPaieJoin(c.pays) === "mellow" ? os?.mellow_email ?? ctx.ruulEmail : os?.ruul_email ?? ctx.ruulEmail,
     // 26/11 : l'identifiant de l'OS dans le rappel « se connecter au dashboard ».
     login: c.email_os ?? null,
+    paie: canalPaieJoin(c.pays),
   });
   const detail = { jour: auj, objet: m.objet, etapes: dus.map((d) => d.etape), ...(o.maintenant ? { horloge: maintenant.toISOString() } : {}) };
   let statutEmail: "simule" | "envoye" | "bloque";
@@ -851,9 +883,10 @@ async function rappelsCandidat(
 async function whatsappRappel(
   db: Db, reel: JoinReel, c: Candidature, dus: RappelDu[], ctx: { lundi: string; os: EtatOS | null }, o: Options, raisonRappels: string | null,
 ) {
-  const d = dus.find((x) => typeWhatsappRappel(x));
+  const paie = canalPaieJoin(c.pays);
+  const d = dus.find((x) => typeWhatsappRappel(x, paie));
   if (!d || !c.whatsapp_optin_at) return;
-  const type = typeWhatsappRappel(d)!;
+  const type = typeWhatsappRappel(d, paie)!;
   const maintenant = o.maintenant ?? new Date();
   const pid = c.profile_id ?? null;
   const niche = pid && type === "warmup_start" ? await nicheOuNull(db, pid) : null;
@@ -1462,8 +1495,11 @@ async function traiter(request: Request, db: Db, b: Corps): Promise<Response> {
     case "contrat": {
       const c = await candidatureDeSession(db, request, b);
       const lundi = c?.decision === "auto" ? cohorteASignature(c.cohorte) : null;
+      // 03/12 : le contrat du pays : join-v5 (Ruul) aux États-Unis, join-v6 (Mellow) ailleurs ; sans session, le pays
+      // demandé (page publique du contrat), sinon Mellow.
+      const k = contratPour(c?.pays ?? (typeof b.pays === "string" ? b.pays : null));
       return json({
-        ok: true, version: CONTRAT_VERSION, resume: CONTRAT_RESUME, texte: CONTRAT_TEXTE,
+        ok: true, version: k.version, resume: k.resume, texte: k.texte, paie: k.paie,
         ...(c ? { email: c.email, nom: `${c.prenom} ${c.nom}`.trim(), cohorte: lundi } : {}),
       });
     }
@@ -1474,27 +1510,31 @@ async function traiter(request: Request, db: Db, b: Corps): Promise<Response> {
       if (c.decision !== "auto") return erreur("not_accepted", 403);
       if (c.expire_at) return erreur("expired", 410);
       const nomLegal = String(b.nom_legal ?? "").trim().replace(/\s+/g, " ").slice(0, 120);
+      // 03/12 : l'email de la plateforme de paie (Mellow, ou Ruul aux États-Unis), toujours reçu dans `ruul_email`.
       const ruulEmail = String(b.ruul_email ?? "").trim().toLowerCase().slice(0, 200);
+      const contrat = contratPour(c.pays);
       const champs: string[] = [];
       if (nomLegal.length < 3 || !/\s/.test(nomLegal)) champs.push("nom_legal");
       if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(ruulEmail)) champs.push("ruul_email");
+      // Mellow refuse un « + » ou un « - » avant le @.
+      else if (contrat.paie === "mellow" && emailRefuseParMellow(ruulEmail)) champs.push("ruul_email");
       const { data: deja } = await db.from("join_signatures").select("id").eq("candidature_id", c.id).limit(1).maybeSingle();
       if (!deja && champs.length) return json({ ok: false, error: "invalid", fields: champs }, 400);
       let lundi = cohorteASignature(c.cohorte);
       if (!deja) {
-        const texte = `${texteContratComplet()}\n\nSigned by: ${nomLegal}\nRuul email: ${ruulEmail}`;
+        const texte = `${contrat.complet}\n\nSigned by: ${nomLegal}\n${contrat.paie === "mellow" ? "Mellow" : "Ruul"} email: ${ruulEmail}`;
         // 0867 (26/11) : la zone et le tarif de la semaine affichés à cet instant pour son pays, gardés avec la
         // signature (le contrat renvoie au tarif « shown on the Join page at the time of signing ») ; l'OS les reçoit
         // à la création de la fiche. Une lecture ratée ne bloque jamais la signature (le pays du jour sera pris).
         const paie = await paysOuverts(db).then((x) => x.pays.find((y) => y.pays === c.pays) ?? null).catch(() => null);
         const { error } = await db.from("join_signatures").insert({
-          candidature_id: c.id, version: CONTRAT_VERSION, texte, sha256: await sha256Hex(texte),
+          candidature_id: c.id, version: contrat.version, texte, sha256: await sha256Hex(texte),
           nom_legal: nomLegal, ruul_email: ruulEmail, zone: paie?.zone ?? null, tarif_semaine: paie?.tarif ?? null,
           ip: ipDe(request), user_agent: (request.headers.get("user-agent") ?? "").slice(0, 500) || null,
         });
         if (error) return erreur("signature impossible", 500);
-        await evenement(db, "signee", c.id, c.test, { version: CONTRAT_VERSION, lundi });
-        await majEtape(db, c.id, "contrat", "fait", { fait_at: new Date().toISOString(), source: "signature", version: CONTRAT_VERSION });
+        await evenement(db, "signee", c.id, c.test, { version: contrat.version, lundi });
+        await majEtape(db, c.id, "contrat", "fait", { fait_at: new Date().toISOString(), source: "signature", version: contrat.version });
         // 26/11 (Max) : aucun pseudo proposé par Join : le @ (et tout le profil TikTok) vient du compte créé par l'OS.
         // Signé après la date limite : le départ glisse au lundi suivant.
         await db.from("join_candidatures").update({ cohorte: lundi, maj_at: new Date().toISOString() }).eq("id", c.id);
@@ -1565,7 +1605,9 @@ async function traiter(request: Request, db: Db, b: Corps): Promise<Response> {
       const profil = await profilOS(db, c.profile_id);
       // Ruul : le lien personnel d'onboarding (API Ruul, gardé 48 h) ; sans lui, l'inscription app.ruul.io/register.
       let lienRuulPerso: string | null = null;
-      if (sig && c.profile_id && !faites.ruul) {
+      // 03/12 : hors États-Unis, Mellow (pas de lien Ruul) : le lien d'invitation Mellow quand il est connu.
+      const paie = canalPaieJoin(c.pays);
+      if (sig && c.profile_id && !faites.ruul && paie === "ruul") {
         const reel = await lireReel(db);
         if (reel.ruul) lienRuulPerso = await lienRuul(db, c.profile_id);
         else {
@@ -1586,8 +1628,13 @@ async function traiter(request: Request, db: Db, b: Corps): Promise<Response> {
         liens: {
           dashboard: LIEN_DASHBOARD_OS, slack: LIEN_SLACK, tiktok: LIEN_TIKTOK, ruul: lienRuulPerso ?? LIEN_INSCRIPTION_RUUL,
           ruul_personnel: !!lienRuulPerso,
+          mellow: paie === "mellow" ? lienInscriptionMellow(await companyIdMellow(db), os?.mellow_freelancer_uuid ?? null) : null,
         },
         handle: profil.handle,
+        // 03/12 : la plateforme de paie (Mellow, ou Ruul aux États-Unis), l'email invité sur Mellow et ses étapes.
+        paie,
+        mellow_email: paie === "mellow" ? os?.mellow_email ?? sig?.ruul_email ?? null : null,
+        mellow_etapes: paie === "mellow" && os?.mellow ? os.mellow : null,
         ruul_email: os?.ruul_email ?? sig?.ruul_email ?? null,
         compte_os: !!c.profile_id,
         profil_suggere: profil,
@@ -1601,7 +1648,7 @@ async function traiter(request: Request, db: Db, b: Corps): Promise<Response> {
           lien_mot_de_passe: !!sig && !faites.dashboard && !!c.profile_id && os?.is_active !== false && await creeParJoin(db, c),
         },
         // 26/11 : les sous-étapes Ruul, les mêmes que le bloc « Get paid » du dashboard de l'OS (ruul_etapes).
-        ruul_etapes: c.profile_id && os ? etapesRuul(os) : null,
+        ruul_etapes: c.profile_id && os && paie === "ruul" ? etapesRuul(os) : null,
         premiere_paie: premier ? premierePaie(premier) : null,
       });
     }

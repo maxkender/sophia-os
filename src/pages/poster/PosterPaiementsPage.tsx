@@ -6,6 +6,8 @@ import { CalendarCheck, ExternalLink, IdCard, MessageCircle, Wallet } from "luci
 import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
 import { lireCohorteAccueil } from "@/features/moteur/api";
+import { PaiementsMellow } from "@/features/mellow/PaiementsMellow";
+import { useMonMellow } from "@/features/mellow/setup";
 import { lireMesPaiementsRuul, type MaPaieRuul } from "@/features/ruul/api";
 import { useRegles } from "@/features/regles/api";
 import { finPremiereSemaineRuul, formaterJour, partiesParis, premierPaiementRuul } from "@/features/onboarding/datesRuul";
@@ -23,8 +25,13 @@ export function PosterPaiementsPage() {
   const cohorte = useQuery({ queryKey: ["accueil-cohorte"], queryFn: lireCohorteAccueil, staleTime: Infinity });
   // Prompt 21, C8 : le seul lien Slack, le réglage slack_lien_invitation.
   const { slack } = useRegles();
+  // 03/12 (Max) : payé par Mellow (tous sauf les US) : la page Mellow, même hors cohorte du site.
+  const mellow = useMonMellow();
 
-  if (cohorte.isPending) return <p className="text-sm text-muted-foreground">{t("common.loading")}</p>;
+  if (cohorte.isPending || mellow.isPending) return <p className="text-sm text-muted-foreground">{t("common.loading")}</p>;
+  if (mellow.data?.canal === "mellow") {
+    return <PaiementsMellow m={mellow.data} debutLe={cohorte.data?.cohorteRuul ? (cohorte.data.debutLe ?? null) : null} slack={slack ?? null} />;
+  }
   if (!cohorte.data?.cohorteRuul) return <Navigate to="/calendrier" replace />;
 
   const { emailRuul, identite, debutLe } = cohorte.data;

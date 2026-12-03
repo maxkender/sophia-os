@@ -1779,6 +1779,11 @@ export const fr = {
       onboardingRuulTitre: "Aperçu de l'accueil des créateurs Ruul",
       onboardingRuulDesc:
         "Ouvre le parcours de bienvenue tel qu'un créateur venu du site (cohorte Ruul, sans HM) le voit à sa première connexion. Rien n'est enregistré.",
+      onboardingMellowTitre: "Aperçu de l'accueil des créateurs Mellow",
+      onboardingMellowDesc:
+        "Ouvre le parcours de bienvenue tel qu'un créateur venu du site, payé par Mellow (tous sauf les US), le voit à sa première connexion. Rien n'est enregistré.",
+      onboardingNoteMellow:
+        "Mellow : les étapes et l'écran Payments parlent de Mellow (email d'invitation, profil, carte, payé chaque lundi). L'adresse affichée est un exemple.",
       premierPostTitre: "Aperçu de la checklist avant le 1er post",
       premierPostDesc:
         "Ouvre le pop-up qu'un posteur tout nouveau doit passer en ouvrant son tout premier post : cinq questions sur le warm-up, et un écran rouge si une réponse est « No ». Placebo : rien n'est enregistré, personne ne voit les réponses.",
@@ -9048,7 +9053,7 @@ export const fr = {
         statuts: { recu: "Received", repondu: "Answered", en_cours: "In progress", resolu: "Solved" },
         auteurs: { posteur: "You", equipe: "Vik Studios", bot: "Vik Studios" },
         categories: {
-          paiement: "Payment", connexion: "Login & account", compte_ruul: "Ruul account", compte_upwork: "Upwork contract",
+          paiement: "Payment", connexion: "Login & account", compte_ruul: "Ruul account", compte_mellow: "Mellow account", compte_upwork: "Upwork contract",
           tiktok: "TikTok account blocked", posting: "Posting", parrainage: "Referral", arret: "Stop or pause", autre: "Other", question: "Question",
         },
       },
@@ -9837,6 +9842,60 @@ export const fr = {
         itPris: "Pris en charge par l'IT guy à {{heure}} (« on it ») : sa proposition attend un ✅ dans",
         itRepondu: "Réglé par l'IT guy à {{heure}} : sa réponse est dans le fil.",
         rienARepondre: "Pas une question : le bot ne poste rien.",
+      },
+    },
+    // 03/12 (Max) : Mellow remplace Ruul pour la paie (sauf les posteurs US, qui restent sur Ruul).
+    mellow: {
+      excuse: "On passe les paiements de Ruul à Mellow : désolés pour cette étape en plus.",
+      bloc: {
+        titre: "Pour être payé·e, configure Mellow (une fois, environ 10 minutes) :",
+        invitation: "Ouvre l'email d'invitation de Mellow (envoyé à {{email}}) et crée ton compte avec ce même email. Ne le change pas.",
+        invitationSansEmail: "Ouvre l'email d'invitation de Mellow et crée ton compte avec ce même email. Ne le change pas.",
+        pasDEmail: "Pas d'email ? Regarde dans tes spams, ou inscris-toi sur my.mellow.io avec ce même email : ton compte nous est relié quand même.",
+        profil: "Complète ton profil (« Complete Sign Up » dans Tasks). Dans la plupart des pays, ton numéro fiscal est simplement ton numéro d'identité national.",
+        fiscalPays: "Ton numéro fiscal : {{ligne}}.",
+        carte: "Ajoute ta carte de débit Visa ou Mastercard, en EUR ou en USD (pas de Maestro, UnionPay, Payoneer ni carte américaine).",
+        paie: "Tu es payé·e chaque lundi via Mellow, et Mellow ne te prend aucun frais de retrait.",
+        limite: "Tant que ton compte Mellow n'est pas prêt, tes paiements attendent : rien n'est perdu.",
+        probleme: "J'ai un problème avec Mellow",
+        ouvrir: "Ouvrir Mellow",
+        pret: "✅ Tout est prêt. Tu es payé·e chaque lundi via Mellow.",
+      },
+      checklist: {
+        attenteTitre: "Invitation Mellow en route",
+        attenteTexte: "Tu vas recevoir un email de Mellow, envoyé à {{email}}. Mellow n'est pas nécessaire pour commencer à poster : c'est seulement pour être payé·e.",
+        inviteTitre: "Termine ton compte Mellow",
+        inviteTexte: "Ouvre l'email d'invitation de Mellow (envoyé à {{email}}), crée ton compte avec ce même email, complète ton profil et ajoute ta Visa ou Mastercard (environ 10 minutes).",
+        pretTitre: "Ton compte Mellow est prêt ✅",
+        pretTexte: "Tu es payé·e chaque lundi via Mellow. Rien à envoyer.",
+      },
+      calendrier: {
+        paiement: "Premier paiement, via Mellow",
+        paiementDetail: "Pour ta première semaine de posts ({{lundi}} → {{dimanche}}). Ensuite chaque lundi, pour la semaine d'avant. Mellow ne te prend aucun frais de retrait. Rien à envoyer.",
+        premierPaiementCase: "Premier paiement (Mellow)",
+      },
+      paiements: {
+        intro: "Tu es payé·e via Mellow, notre partenaire de paiement. Rien à envoyer, rien à facturer.",
+        quand: "Chaque lundi, on paie ta semaine validée. L'argent arrive sur ton solde Mellow et tu le retires sur ta carte (en général en quelques minutes). Mellow ne te prend aucun frais de retrait. Ton tarif par semaine est dans ton email d'acceptation.",
+        premier: "Ta première semaine de posts : {{lundi}} → {{dimanche}}. Ton premier paiement : {{paiement}}.",
+        compteTitre: "Ton compte Mellow (une fois, environ 10 minutes)",
+        compteIntro: "Mellow est gratuit pour toi. Sans compte Mellow complet, on ne peut pas te payer.",
+        etape1: "Ouvre l'email d'invitation de Mellow et crée ton compte avec l'adresse à laquelle il a été envoyé.",
+        etape1Email: "Ouvre l'email d'invitation de Mellow et crée ton compte avec cette adresse : {{email}}.",
+        etape2: "Complète ton profil : date de naissance, nationalité, téléphone, pays de résidence fiscale, numéro fiscal (dans la plupart des pays, ton numéro d'identité national) et adresse.",
+        etape3: "Ajoute ta carte de débit Visa ou Mastercard, en EUR ou en USD. On voit de notre côté quand ton compte est prêt : rien d'autre à cliquer.",
+        memeEmailTitre: "Même adresse email.",
+        memeEmail: "Ne change pas l'adresse email de l'invitation : sinon ton compte n'est pas relié à nous et on ne peut pas te payer. Pas d'email ? Inscris-toi sur my.mellow.io avec cette même adresse : ton compte nous est relié quand même.",
+        problemesTitre: "Problèmes fréquents",
+        problemes: {
+          plus: "Ton email a un « + » ou un « - » avant le @ : Mellow le refuse. Dis-le-nous dans Help, on invitera une autre adresse.",
+          existe: "« Email already exists » : tu as déjà un compte Mellow. Connecte-toi simplement, on le relie.",
+          fiscal: "« There's already an account using this tax number » : tu as déjà un compte Mellow avec un autre email. Dis-nous lequel dans Help.",
+          carte: "Carte refusée : l'argent revient sur ton solde Mellow sous 1 à 2 jours ouvrés. Ajoute une autre Visa ou Mastercard.",
+          sms: "Le code SMS n'arrive pas : attends 10 minutes et redemande-le.",
+        },
+        questions: "Demande d'abord à Help sur ton dashboard : ça part à notre équipe si besoin. Pour un souci technique côté Mellow, le support Mellow répond dans le chat de l'appli ou à support@mellow.io.",
+        ouvrir: "Ouvrir Mellow",
       },
     },
     paiementsRuul: {

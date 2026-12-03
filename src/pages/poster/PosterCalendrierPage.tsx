@@ -1,5 +1,8 @@
 import * as React from "react";
 import { BlocGetPaid } from "@/features/ruul/BlocGetPaid";
+import { BlocGetPaidMellow } from "@/features/mellow/BlocGetPaidMellow";
+import { ChecklistMellow } from "@/features/mellow/ChecklistMellow";
+import { useMonMellow } from "@/features/mellow/setup";
 import { FriseRuul } from "@/features/ruulRythme/FriseRuul";
 import { OffreDouble } from "@/features/ckd/doublesJeudi/OffreDouble";
 import { keepPreviousData, useMutation, useQuery, useQueryClient } from "@tanstack/react-query";
@@ -325,8 +328,11 @@ export function PosterCalendrierPage() {
   const debutRuul = cohorte.data?.cohorteRuul ? (cohorte.data.debutLe ?? null) : null;
   // 0592 : payé par Ruul (canal_paie), même sans date de début : jamais de texte Upwork.
   const monRuul = useQuery({ queryKey: ["ruul-mon-email"], queryFn: lireMonEmailRuul, enabled: Boolean(user?.id), staleTime: 5 * 60_000 });
-  const estRuul = Boolean(cohorte.data?.cohorteRuul || monRuul.data?.ruul);
-  const ruulConnu = monRuul.isSuccess || monRuul.isError;
+  // 03/12 (Max) : payé par Mellow (canal_paie = 'mellow', tous sauf les US) : les textes Mellow, jamais Upwork.
+  const monMellow = useMonMellow(Boolean(user?.id));
+  const estMellow = monMellow.data?.canal === "mellow";
+  const estRuul = Boolean(cohorte.data?.cohorteRuul || monRuul.data?.ruul || estMellow);
+  const ruulConnu = (monRuul.isSuccess || monRuul.isError) && (monMellow.isSuccess || monMellow.isError);
 
   React.useEffect(() => {
     if (!user?.id || !comptes?.length) return;
@@ -445,10 +451,12 @@ export function PosterCalendrierPage() {
 
       {/* 21/11 (Max) : posteur RUUL pas prêt : le bloc « Get paid » tout en haut (impossible à fermer). */}
       <BlocGetPaid />
+      {/* 03/12 (Max) : posteur MELLOW pas prêt : le même bloc, version Mellow (rien pour les autres). */}
+      <BlocGetPaidMellow />
       <OffreDouble />
 
-      {/* 0592 : posteur Ruul : la checklist avant de commencer. */}
-      {estRuul && <ChecklistRuul />}
+      {/* 0592 : posteur Ruul : la checklist avant de commencer (03/12 : version Mellow pour un posteur Mellow). */}
+      {estRuul && (estMellow ? <ChecklistMellow /> : <ChecklistRuul />)}
 
       {/* Prompt 15, point 6a : « Today » tout en haut. */}
       {!ugc && (
@@ -496,7 +504,7 @@ export function PosterCalendrierPage() {
           debutLe={debutRuul}
           warmupStartedAt={compte.warmup_started_at}
           warmupEndsAt={compte.warmup_ends_at}
-          paiePar="ruul"
+          paiePar={estMellow ? "mellow" : "ruul"}
         />
       )}
       {/* 8/11 : parrainage par email (seulement quand il est ouvert). */}
@@ -698,7 +706,7 @@ export function PosterCalendrierPage() {
                   )}
                   {debutRuul && date === premierPaiementRuul(debutRuul) && (
                     <p className="w-full max-w-full truncate rounded bg-success/15 px-1.5 py-1 font-medium text-[11px] text-success leading-tight">
-                      💰 {t("calendrier.ruul.premierPaiementCase")}
+                      💰 {t(estMellow ? "mellow.calendrier.premierPaiementCase" : "calendrier.ruul.premierPaiementCase")}
                     </p>
                   )}
 

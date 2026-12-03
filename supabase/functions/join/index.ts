@@ -744,13 +744,19 @@ async function etatsOS(db: Db, ids: string[]): Promise<Map<string, EtatOS>> {
 async function synchroniser(
   db: Db, c: Candidature, etapes: LigneEtape[], signee: boolean, os: EtatOS | null, o: Options = {},
 ): Promise<EtatChecklist> {
-  const faites = { ...etatChecklist({ signee, etapes }, os), ...(o.etat ?? {}) } as EtatChecklist;
+  // 03/12 : hors États-Unis, l'étape de paie est Mellow (une ancienne étape Ruul cochée ne compte plus).
+  const paie = canalPaieJoin(c.pays);
+  const faites = { ...etatChecklist({ signee, etapes }, os, paie), ...(o.etat ?? {}) } as EtatChecklist;
   if (o.simuler) return faites;
   for (const e of ETAPES_CHECKLIST) {
     if (!faites[e]) continue;
     const ligne = etapes.find((x) => x.etape === e);
-    if (ligne && (ligne.statut === "fait" || ligne.statut === "ok")) continue;
-    const valeur = { ...(ligne?.valeur ?? {}), fait_at: new Date().toISOString(), source: e === "contrat" ? "signature" : os ? "os" : "join" };
+    const mellowANoter = e === "ruul" && paie === "mellow" && ligne?.valeur?.paie !== "mellow";
+    if (ligne && (ligne.statut === "fait" || ligne.statut === "ok") && !mellowANoter) continue;
+    const valeur = {
+      ...(ligne?.valeur ?? {}), fait_at: new Date().toISOString(), source: e === "contrat" ? "signature" : os ? "os" : "join",
+      ...(e === "ruul" ? { paie } : {}),
+    };
     // 26/11 : une ligne refusée par la base (ex. « dashboard » avant la migration 0865) ne casse jamais la page :
     // l'étape reste cochée d'après l'OS et la ligne sera écrite au passage suivant.
     try {
@@ -1050,10 +1056,13 @@ async function relances(db: Db, mode: ModeJoin, o: Options & { candidatureId?: s
       const sig = signees.get(c.id)!;
       const faites = await synchroniser(db, c, etapes, true, etatOs, o);
       bilan.synchronisees++;
+      // 03/12 : les rappels gardent l'étape de paie telle qu'avant Mellow (une étape Ruul déjà faite n'en redonne pas) :
+      // le passage à Mellow ne déclenche aucun rappel ; l'invitation et les relances Mellow sont à la fonction mellow.
+      const faitesRappels = { ...faites, ruul: faites.ruul || etatChecklist({ signee: true, etapes }, etatOs).ruul };
       const lundi = etatOs?.cohorte_lundi ?? c.cohorte ?? cohorteASignature(null, new Date(sig.signe_at));
       const journal = (rel.data ?? []).filter((x) => x.candidature_id === c.id)
         .map((x) => ({ etape: x.etape as string, canal: x.canal as string, detail: (x.detail as Corps | null) ?? null }));
-      await rappelsCandidat(db, mode, reel, c, { signeAt: sig.signe_at, lundi, faites, os: etatOs, journal, ruulEmail: sig.ruul_email }, o, bilan);
+      await rappelsCandidat(db, mode, reel, c, { signeAt: sig.signe_at, lundi, faites: faitesRappels, os: etatOs, journal, ruulEmail: sig.ruul_email }, o, bilan);
     }
   }
   return bilan;
@@ -1595,7 +1604,7 @@ async function traiter(request: Request, db: Db, b: Corps): Promise<Response> {
         .limit(1).maybeSingle();
       // 0858 : la checklist, synchronisée avec l'OS (ce que l'OS voit fait se coche ici).
       const os = c.profile_id ? (await etatsOS(db, [c.profile_id])).get(c.profile_id) ?? null : null;
-      const faites = sig ? await synchroniser(db, c, etapes, true, os) : etatChecklist({ signee: false, etapes }, os);
+      const faites = sig ? await synchroniser(db, c, etapes, true, os) : etatChecklist({ signee: false, etapes }, os, canalPaieJoin(c.pays));
       const warmupFini = faites.warmup || etapes.some((e) => e.etape === "warmup" && e.statut === "fait");
       // Le lundi de départ : celui de l'OS quand la fiche existe (un report de l'OS le décale), sinon celui de Join.
       const premier = os?.cohorte_lundi ?? (c.cohorte ? premierPost(c.cohorte, warmupFini, aujourdhuiParis()) : null);

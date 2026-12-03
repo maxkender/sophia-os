@@ -727,8 +727,17 @@ export function premierePaie(lundi: string): string {
  * TikTok vu / déclaré / warm-up lancé, warm-up lancé, Slack relié, premier post publié), ou quand Join l'a déjà notée
  * faite (« ok » de la vérification du @ TikTok, « fait »). Une étape cochée le reste.
  */
-export function etatChecklist(j: { signee: boolean; etapes: { etape: string; statut: string }[] }, os: EtatOS | null): EtatChecklist {
+export function etatChecklist(
+  j: { signee: boolean; etapes: { etape: string; statut: string; valeur?: Record<string, unknown> | null }[] }, os: EtatOS | null,
+  paie?: CanalPaieJoin,
+): EtatChecklist {
   const notee = (e: string) => j.etapes.some((x) => x.etape === e && (x.statut === "fait" || x.statut === "ok"));
+  // 03/12 (Max) : hors États-Unis, l'étape de paie est Mellow : un ancien « Ruul READY » (ou une étape Ruul cochée avant
+  // le passage à Mellow) ne la coche plus ; seulement Mellow prêt (mellow_posteurs.pret) ou une ligne notée pour Mellow.
+  const paieFaite = paie === "mellow"
+    ? os?.mellow?.pret === true
+      || j.etapes.some((x) => x.etape === "ruul" && (x.statut === "fait" || x.statut === "ok") && x.valeur?.paie === "mellow")
+    : notee("ruul") || (!!os && (os.ruul_onboarding === "READY" || !!os.ruul_ready_at || os.mellow?.pret === true));
   return {
     contrat: j.signee,
     // 26/11 : la première connexion vue par l'OS (profiles.premiere_connexion_at, sinon auth.users.last_sign_in_at).
@@ -737,8 +746,8 @@ export function etatChecklist(j: { signee: boolean; etapes: { etape: string; sta
     warmup: notee("warmup") || !!os?.warmup_started_at,
     slack: notee("slack") || os?.slack === true,
     premier_post: notee("premier_post") || !!os?.premier_post_at,
-    // 03/12 : l'étape de paie (« ruul » dans join_etapes) : Ruul READY, ou Mellow prêt (mellow_posteurs.pret).
-    ruul: notee("ruul") || (!!os && (os.ruul_onboarding === "READY" || !!os.ruul_ready_at || os.mellow?.pret === true)),
+    // 03/12 : l'étape de paie (« ruul » dans join_etapes) : Ruul READY aux États-Unis, Mellow prêt ailleurs.
+    ruul: paieFaite,
   };
 }
 

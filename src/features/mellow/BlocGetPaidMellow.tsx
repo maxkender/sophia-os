@@ -1,0 +1,84 @@
+/**
+ * 03/12 (Max) : le bloc « Get paid » des posteurs payés par MELLOW (le pendant de BlocGetPaid, qui reste pour les
+ * posteurs Ruul, c'est-à-dire les US). En haut du dashboard, impossible à fermer : les 3 étapes Mellow cochées toutes
+ * seules (mellow_posteurs : compte créé, profil complet, prêt), le bouton « Open Mellow » (le lien de l'invitation),
+ * la ligne du numéro fiscal de son pays, et « I have a problem with Mellow » (Help prérempli). Prêt : « ✅ You're all
+ * set » 3 jours, puis plus rien. Les anciens posteurs Ruul voient une fois la ligne d'excuse du changement.
+ */
+import { Check } from "lucide-react";
+import { useTranslation } from "react-i18next";
+import { Link } from "react-router-dom";
+
+import { Button } from "@/components/ui/button";
+import { cn } from "@/lib/utils";
+
+import {
+  ETAPES_MELLOW,
+  etapeMellowBloquee,
+  etapesMellowFaites,
+  etatBlocMellow,
+  lienInscriptionMellow,
+  type MonMellow,
+  numeroFiscal,
+  useMonMellow,
+} from "./setup";
+
+export function BlocGetPaidMellow() {
+  const q = useMonMellow();
+  if (!q.data || etatBlocMellow(q.data) === "rien") return null;
+  return <VueGetPaidMellow m={q.data} />;
+}
+
+/** La vue seule (pour les tests et l'aperçu). */
+export function VueGetPaidMellow({ m, maintenant }: { m: MonMellow; maintenant?: number }) {
+  const { t } = useTranslation();
+  const etat = etatBlocMellow(m, maintenant);
+  if (etat === "rien") return null;
+  if (etat === "pret") {
+    return (
+      <section className="rounded-xl border border-success/40 bg-success/10 px-4 py-3 text-sm font-medium" data-testid="bloc-get-paid-mellow-pret">
+        {t("mellow.bloc.pret")}
+      </section>
+    );
+  }
+  const f = etapesMellowFaites(m.suivi);
+  const lien = lienInscriptionMellow(m.companyId, m.suivi?.freelancer_uuid);
+  const fiscal = numeroFiscal(m.pays);
+  const bloquee = etapeMellowBloquee(m.suivi) ?? "invitation";
+  const textes = {
+    invitation: m.email ? t("mellow.bloc.invitation", { email: m.email }) : t("mellow.bloc.invitationSansEmail"),
+    profil: t("mellow.bloc.profil"),
+    carte: t("mellow.bloc.carte"),
+  };
+  return (
+    <section className="space-y-3 rounded-xl border-2 border-violet-300 bg-violet-50/60 p-4 shadow-sm dark:border-violet-800 dark:bg-violet-950/30" data-testid="bloc-get-paid-mellow">
+      {m.ancienRuul && <p className="text-sm text-muted-foreground" data-testid="mellow-excuse">{t("mellow.excuse")}</p>}
+      <p className="font-semibold">{t("mellow.bloc.titre")}</p>
+      <ol className="space-y-2">
+        {ETAPES_MELLOW.map((e, i) => (
+          <li key={e} className="flex flex-wrap items-start gap-2 text-sm" data-testid={`mellow-etape-${e}`} data-fait={f[e]}>
+            <span className={cn("mt-0.5 flex size-5 shrink-0 items-center justify-center rounded border text-[11px] font-semibold", f[e] ? "border-success bg-success text-white" : "border-muted-foreground/50 bg-background")}>
+              {f[e] ? <Check className="size-3.5" /> : i + 1}
+            </span>
+            <div className={cn("min-w-0 flex-1 space-y-1", f[e] && "text-muted-foreground line-through")}>
+              <p>{textes[e]}</p>
+              {e === "invitation" && !f[e] && <p className="text-xs text-muted-foreground no-underline">{t("mellow.bloc.pasDEmail")}</p>}
+              {e === "profil" && !f[e] && fiscal && (
+                <p className="text-xs font-medium" data-testid="mellow-fiscal">{t("mellow.bloc.fiscalPays", { ligne: fiscal })}</p>
+              )}
+            </div>
+          </li>
+        ))}
+      </ol>
+      <Button asChild size="sm" className="h-8">
+        <a href={lien} target="_blank" rel="noreferrer" data-testid="ouvrir-mellow">{t("mellow.bloc.ouvrir")}</a>
+      </Button>
+      <p className="text-sm">{t("mellow.bloc.paie")}</p>
+      <p className="text-sm font-medium">{t("mellow.bloc.limite")}</p>
+      <p className="text-xs text-muted-foreground" data-testid="mellow-support">{t("mellow.bloc.support")}</p>
+      <Link className="text-xs text-primary underline" to={`/createur/help?mellow=${bloquee}`} data-testid="probleme-mellow">
+        {t("mellow.bloc.probleme")}
+      </Link>
+    </section>
+  );
+}

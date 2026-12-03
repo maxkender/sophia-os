@@ -1778,6 +1778,11 @@ export const en = {
       onboardingRuulTitre: "Preview the Ruul creator onboarding",
       onboardingRuulDesc:
         "Open the welcome flow as a creator from the site (Ruul cohort, no HM) sees it at their first login. Nothing is saved.",
+      onboardingMellowTitre: "Preview the Mellow creator onboarding",
+      onboardingMellowDesc:
+        "Open the welcome flow as a creator from the site paid through Mellow (everyone except the US) sees it at their first login. Nothing is saved.",
+      onboardingNoteMellow:
+        "Mellow: the steps and the Payments screen talk about Mellow (invitation email, profile, card, paid every Monday). The address shown is an example.",
       premierPostTitre: "Preview the first-post checklist",
       premierPostDesc:
         "Opens the pop-up a brand-new poster must pass when opening their very first post: five warm-up questions, and a red screen if any answer is \"No\". Placebo: nothing is saved, nobody sees the answers.",
@@ -9038,7 +9043,7 @@ export const en = {
         statuts: { recu: "Received", repondu: "Answered", en_cours: "In progress", resolu: "Solved" },
         auteurs: { posteur: "You", equipe: "Vik Studios", bot: "Vik Studios" },
         categories: {
-          paiement: "Payment", connexion: "Login & account", compte_ruul: "Ruul account", compte_upwork: "Upwork contract",
+          paiement: "Payment", connexion: "Login & account", compte_ruul: "Ruul account", compte_mellow: "Mellow account", compte_upwork: "Upwork contract",
           tiktok: "TikTok account blocked", posting: "Posting", parrainage: "Referral", arret: "Stop or pause", autre: "Other", question: "Question",
         },
       },
@@ -9831,6 +9836,61 @@ export const en = {
         itPris: "Picked up by the IT guy at {{heure}} (\"on it\"): his proposal is waiting for a ✅ in",
         itRepondu: "Settled by the IT guy at {{heure}}: his answer is in the thread.",
         rienARepondre: "Not a question: the bot posts nothing.",
+      },
+    },
+    // 03/12 (Max) : Mellow remplace Ruul pour la paie (sauf les posteurs US, qui restent sur Ruul).
+    mellow: {
+      excuse: "We're sorry: we had a serious problem with our payment contractor, so all payments are moving to Mellow. To keep getting paid (from this Monday), set up your Mellow account below (about 10 minutes). The weeks you've already done are kept and paid on Mellow, and performance bonuses (if you're eligible) go to those who move to Mellow and keep going with us.",
+      bloc: {
+        titre: "To get paid every Monday, set up Mellow (once, about 10 minutes):",
+        invitation: "Open the invitation email from Mellow (sent to {{email}}) and create your account with that same email. Don't change it.",
+        invitationSansEmail: "Open the invitation email from Mellow and create your account with that same email. Don't change it.",
+        pasDEmail: "No email? Check your spam folder. Still nothing? Tell us with the link below and we'll send it again.",
+        profil: "Complete your profile (« Complete Sign Up » in Tasks). In most countries, your tax number is simply your national ID number.",
+        fiscalPays: "Your tax number: {{ligne}}.",
+        carte: "Add your Visa or Mastercard debit card, in EUR or USD (not Maestro, UnionPay, Payoneer or US cards).",
+        paie: "You're paid every Monday through Mellow, and Mellow charges you no withdrawal fee.",
+        limite: "Until your Mellow account is ready, your payments wait: the weeks you've already done are kept and paid on Mellow.",
+        support: "For any problem with Mellow itself (account, verification, card, tax number, SMS code, withdrawal), contact Mellow support directly: the chat in the Mellow app or support@mellow.io.",
+        probleme: "No invitation, email refused or « already exists »? Tell us",
+        ouvrir: "Open Mellow",
+        pret: "✅ You're all set. You're paid every Monday through Mellow.",
+      },
+      checklist: {
+        attenteTitre: "Mellow invitation on its way",
+        attenteTexte: "You'll receive an email from Mellow, sent to {{email}}. You don't need Mellow to start posting: it's only to get paid.",
+        inviteTitre: "Finish your Mellow account",
+        inviteTexte: "Open the invitation email from Mellow (sent to {{email}}, check your spam), create your account with that same email, complete your profile and add your Visa or Mastercard (about 10 minutes).",
+        pretTitre: "Your Mellow account is ready ✅",
+        pretTexte: "You're paid every Monday through Mellow. Nothing to submit.",
+      },
+      calendrier: {
+        paiement: "First payment, through Mellow",
+        paiementDetail: "For your first week of posts ({{lundi}} → {{dimanche}}). Then every Monday, for the week before. Mellow charges you no withdrawal fee. Nothing to submit.",
+        premierPaiementCase: "First payment (Mellow)",
+      },
+      paiements: {
+        intro: "You are paid through Mellow, our payment partner. Nothing to submit, nothing to invoice.",
+        quand: "Every Monday, we pay your validated week. The money lands on your Mellow balance and you withdraw it to your card (it usually arrives within minutes). Mellow charges you no withdrawal fee. Your weekly rate is in your acceptance email.",
+        premier: "Your first week of posts: {{lundi}} → {{dimanche}}. Your first payment: {{paiement}}.",
+        compteTitre: "Your Mellow account (once, about 10 minutes)",
+        compteIntro: "Mellow is free for you. Without a complete Mellow account, we cannot pay you.",
+        etape1: "Open the invitation email from Mellow and create your account with the email address it was sent to.",
+        etape1Email: "Open the invitation email from Mellow and create your account with this address: {{email}}.",
+        etape2: "Complete your profile: date of birth, citizenship, phone number, country of tax residence, tax number (in most countries, your national ID number) and home address.",
+        etape3: "Add your Visa or Mastercard debit card, in EUR or USD. We see on our side when your account is ready: nothing else to click.",
+        memeEmailTitre: "Same email address.",
+        memeEmail: "Don't change the email address in the invitation: otherwise your account isn't linked to us and we cannot pay you. No email? Check your spam folder; still nothing, tell us in Help.",
+        problemesTitre: "Common problems",
+        problemes: {
+          plus: "Your email has a « + » or « - » before the @: Mellow refuses it. Tell us in Help, we'll invite another address.",
+          existe: "« Email already exists »: you already have a Mellow account. Log in with it, then tell us in Help so we link it.",
+          fiscal: "« There's already an account using this tax number »: you already have a Mellow account with another email. Tell us which one in Help.",
+          carte: "Card refused: the money comes back to your Mellow balance within 1 to 2 business days. Add another Visa or Mastercard.",
+          sms: "SMS code not arriving: wait 10 minutes and request it again.",
+        },
+        questions: "For any problem with Mellow itself (account, verification, card, tax number, SMS code, withdrawal), contact Mellow support directly: the chat in the Mellow app or support@mellow.io. Ask Help on your dashboard only for what only we can fix: no invitation after checking your spam, an email Mellow refuses, or « Email already exists ».",
+        ouvrir: "Open Mellow",
       },
     },
     // 03/12 (Max) : ce qui a été payé par Mellow, sur la page Payments.

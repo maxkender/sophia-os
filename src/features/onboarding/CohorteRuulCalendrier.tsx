@@ -69,7 +69,7 @@ export function FriseCohorteRuul({
   debutLe: string;
   warmupStartedAt: string | null;
   warmupEndsAt: string | null;
-  paiePar?: "ruul" | "upwork";
+  paiePar?: "ruul" | "upwork" | "mellow";
 }) {
   const { t, i18n } = useTranslation();
   const frise = friseRuul({ debutLe, warmupStartedAt, warmupEndsAt });
@@ -123,7 +123,17 @@ export function FriseCohorteRuul({
           quand={quandPosts}
           detail={t("calendrier.ruul.frise.postsDetail")}
         />
-        {paiePar === "upwork" ? (
+        {paiePar === "mellow" ? (
+          // 03/12 (Max) : payé par Mellow, chaque lundi, sans minimum : le lundi après la première semaine.
+          <Etape
+            numero={4}
+            etat={etats.paiement}
+            titre={t("mellow.calendrier.paiement")}
+            quand={paiement}
+            detail={t("mellow.calendrier.paiementDetail", { lundi, dimanche })}
+            derniere
+          />
+        ) : paiePar === "upwork" ? (
           <Etape
             numero={4}
             etat={etats.paiement}

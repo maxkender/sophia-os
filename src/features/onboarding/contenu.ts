@@ -147,6 +147,8 @@ export interface PremiereSemaine {
   /** Le montant de SA semaine (sa zone), en dollars : seulement sur son propre dashboard. */
   montantSemaine?: number | null;
   ruul?: boolean;
+  /** 03/12 : payé par Mellow (cohorte du site hors US) : les étapes de paie version Mellow. */
+  mellow?: boolean;
   /** 19/11 : la niche du label de son compte (« running », « study »…) ; inconnue : « your niche », sans la nommer. */
   niche?: string | null;
 }
@@ -178,7 +180,14 @@ export function ecranCompte(handle: string | null, premierPost: string | null, o
         `Press **“Start warmup”** on your dashboard, then follow **5 accounts** in your niche${niche ? ` (**${niche}**)` : ""}. Until your first post, use TikTok every day and **do not post anything**.`,
     },
   ];
-  if (o.ruul) {
+  if (o.ruul && o.mellow) {
+    // 03/12 (Max) : payé par Mellow : l'invitation arrive par email de Mellow ; à faire avant la première paie.
+    etapes.push({
+      quand: "Before your first pay",
+      titre: "Prepare your Mellow account",
+      texte: "The **invitation email from Mellow** → create your account with that same email → complete your profile → add your Visa or Mastercard. You can do it later: it's not required to start.",
+    });
+  } else if (o.ruul) {
     // 26/11 (Max) : textes seulement. Ruul n'envoie plus d'invitation (lien personnel par email et sur le dashboard),
     // l'OS voit seul quand c'est prêt (plus de « It's done »), et Ruul peut attendre la première paie.
     etapes.push({
@@ -194,7 +203,14 @@ export function ecranCompte(handle: string | null, premierPost: string | null, o
   });
   const jourPaie = o.premierPaiement ?? null;
   etapes.push(
-    o.ruul
+    o.ruul && o.mellow
+      ? {
+        // 03/12 (Max) : Mellow paie chaque lundi, sans minimum : le lundi après la première semaine de posts.
+        quand: jourPaie ?? "The Monday after your first week",
+        titre: `Your first payment${o.montantSemaine ? `: ${o.montantSemaine} $ per validated week` : ""}`,
+        texte: "Through Mellow, for your first week of posts (Monday → Sunday). Then every Monday, for the week before. Nothing to submit.",
+      }
+      : o.ruul
       ? {
         // 02/12 (Max) : Ruul impose 50 € au moins par paiement : le 1er paiement vient dès que les semaines validées
         // atteignent ce minimum (au plus tôt le lundi après la 1re semaine). Textes seulement.
@@ -557,6 +573,8 @@ export interface ContexteAccueil {
   montantSemaine?: number | null;
   /** 19/11 : la niche du label de son compte, nommée sur les écrans du warm-up. */
   niche?: string | null;
+  /** 03/12 : son canal de paie (profiles.canal_paie) ; « mellow » : les écrans de paie version Mellow. */
+  paie?: "upwork" | "ruul" | "mellow" | null;
 }
 
 function ecransCohorteRuul(emailRuul: string | null): Record<string, Ecran> {
@@ -603,21 +621,68 @@ function ecransCohorteRuul(emailRuul: string | null): Record<string, Ecran> {
 }
 
 /**
+ * 03/12 (Max) : la cohorte du site payée par MELLOW (tous sauf les US, qui restent sur Ruul) : le même écran
+ * « Payments », version Mellow (chaque lundi, sans frais de retrait ; l'invitation arrive par email de Mellow).
+ */
+function ecransCohorteMellow(email: string | null): Record<string, Ecran> {
+  return {
+    slack: ecranSlack(true),
+    paiements: {
+      cle: "paiements",
+      titre: "Payments",
+      mico: "happy",
+      attente: ATTENTE_TEXTE_S,
+      blocs: [
+        {
+          type: "p",
+          texte:
+            "You are paid through **Mellow**, our payment partner. **Every Monday, we pay your validated week.** The money lands on your Mellow balance and you withdraw it to your card (it usually arrives within minutes). **Nothing to submit.** **Mellow charges you no withdrawal fee**: you receive the full amount.",
+        },
+        { type: "titre", texte: "Set up Mellow (once, about 10 minutes, before your first pay)" },
+        {
+          type: "etapes",
+          items: [
+            `Open the **invitation email from Mellow**, sent to **${email ?? "the email address you applied with"}**. No email? Check your spam folder; still nothing, tell us in Help.`,
+            "Create your account with **that same email**: don't change it.",
+            "Complete your **profile**: in most countries, your **tax number** is simply your national ID number.",
+            "Add your **Visa or Mastercard** debit card, in EUR or USD (not Maestro, UnionPay, Payoneer or US cards).",
+          ],
+        },
+        { type: "p", texte: "That's it: we see on our side when your Mellow account is ready, nothing else to click." },
+        {
+          type: "alerte",
+          ton: "orange",
+          titre: "Same email address",
+          items: ["If you change the email address of the invitation, your account isn't linked to us and **we cannot pay you**."],
+        },
+        {
+          type: "p",
+          texte: "**For any problem with Mellow itself (account, verification, card, tax number, SMS code, withdrawal), contact Mellow support directly: the chat in the Mellow app or support@mellow.io.** Tell us in Help only if you got no invitation after checking your spam, or if Mellow refuses your email or says it already exists.",
+        },
+        { type: "alerte", ton: "orange", items: [REGLE_ARGENT] },
+        { type: "identite" },
+      ],
+    },
+  };
+}
+
+/**
  * Les écrans à montrer à ce créateur. Même nombre d'écrans dans tous les cas
  * (la reprise et le compteur d'étapes s'appuient sur `ECRANS.length`) : la
  * cohorte Ruul remplace des écrans, elle n'en ajoute pas.
  */
 export function ecransPour(contexte: ContexteAccueil | null | undefined): Ecran[] {
   const ruul = Boolean(contexte?.cohorteRuul);
+  const mellow = ruul && contexte?.paie === "mellow";
   const niche = (contexte?.niche ?? "").trim() || null;
   const compte = ecranCompte(contexte?.handle ?? null, contexte?.premierPost ?? null, {
-    ruul, premierPaiement: contexte?.premierPaiement ?? null, montantSemaine: contexte?.montantSemaine ?? null, niche,
+    ruul, mellow, premierPaiement: contexte?.premierPaiement ?? null, montantSemaine: contexte?.montantSemaine ?? null, niche,
   });
   const remplacants: Record<string, Ecran> = {
     compte,
     // La niche connue : l'écran du warm-up la nomme ; sinon l'écran standard, tel quel.
     ...(niche ? { warmup: ecranWarmup(niche) } : {}),
-    ...(ruul ? ecransCohorteRuul(contexte?.emailRuul ?? null) : {}),
+    ...(mellow ? ecransCohorteMellow(contexte?.emailRuul ?? null) : ruul ? ecransCohorteRuul(contexte?.emailRuul ?? null) : {}),
   };
   return ECRANS.map((e) => remplacants[e.cle] ?? e);
 }

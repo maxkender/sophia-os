@@ -63,6 +63,14 @@ import {
   validerCandidature,
   versCandidatureRuul,
   whatsappsBienvenue,
+  canalPaieJoin,
+  contratPour,
+  CONTRAT_TEXTE_MELLOW,
+  CONTRAT_RESUME_MELLOW,
+  emailRefuseParMellow,
+  etapesMellow,
+  lienInscriptionMellow,
+  LIEN_MELLOW,
 } from "./join.ts";
 
 const saisie = {
@@ -694,4 +702,70 @@ Deno.test("bienvenue : avec l'invitation Ruul à part, une ligne courte à la pl
   assert(avec.corps.includes("separate email") && avec.corps.includes("lea@example.com"));
   assert(!avec.corps.includes("app.ruul.io/register"));
   assert(texteMessage("acces", v).corps.includes("app.ruul.io/register"));
+});
+
+// ---------------------------------------------------------------------------------------------------------------
+// 03/12 : Mellow à la place de Ruul (sauf États-Unis)
+// ---------------------------------------------------------------------------------------------------------------
+
+Deno.test("mellow : Ruul aux États-Unis seulement, Mellow partout ailleurs (pays inconnu : Mellow)", () => {
+  assertEquals(canalPaieJoin("US"), "ruul");
+  assertEquals(canalPaieJoin(" us "), "ruul");
+  for (const p of ["FR", "HU", "BR", "TR", "GB", null, ""]) assertEquals(canalPaieJoin(p), "mellow");
+});
+
+Deno.test("mellow : contrat join-v6 = join-v5 avec Mellow à la place de Ruul, rien d'autre ; les États-Unis gardent join-v5", () => {
+  const us = contratPour("US");
+  assertEquals(us.version, "join-v5");
+  assertEquals(us.texte, CONTRAT_TEXTE);
+  assertEquals(us.complet, texteContratComplet());
+  const fr = contratPour("FR");
+  assertEquals(fr.paie, "mellow");
+  assertEquals(fr.version, "join-v6");
+  assert(!/Ruul/.test(fr.complet));
+  assert(CONTRAT_TEXTE_MELLOW.includes("(version join-v6)"));
+  assert(CONTRAT_TEXTE_MELLOW.includes("Payments are made through Mellow, a third-party payment platform, to the Mellow account of the email given at signature. Mellow fees are paid by the Company."));
+  assertEquals(CONTRAT_RESUME_MELLOW[3], "You are paid every Monday through Mellow for the week before. Our obligation ends when we pay Mellow; any problem with Mellow goes to Mellow support.");
+  // Rien d'autre ne change.
+  assertEquals(CONTRAT_TEXTE_MELLOW.replaceAll("Mellow", "Ruul").replace("join-v6", "join-v5"), CONTRAT_TEXTE);
+  assertEquals(CONTRAT_RESUME_MELLOW.length, CONTRAT_RESUME.length);
+});
+
+Deno.test("mellow : lien d'inscription personnel seulement avec l'identifiant de la société, email sans + ni -", () => {
+  assertEquals(lienInscriptionMellow(null, "abc"), LIEN_MELLOW);
+  assertEquals(lienInscriptionMellow("42", null), LIEN_MELLOW);
+  assertEquals(lienInscriptionMellow("42", "u-1"),
+    "https://my.mellow.io/registration/invite?utm_source=company_invite&utm_medium=invite&invite_from=42&hashtoken=u-1&type=freelancer-registration");
+  assert(emailRefuseParMellow("alex+tiktok@example.com"));
+  assert(emailRefuseParMellow("alex-b@example.com"));
+  assert(!emailRefuseParMellow("alex.b@my-mail.com"));
+});
+
+Deno.test("mellow : étapes (une étape passée coche les précédentes) et checklist cochée quand Mellow est prêt", () => {
+  assertEquals(etapesMellow(null), { invite: false, inscrit: false, profil_complet: false, pret: false });
+  assertEquals(etapesMellow({ invite_at: "2026-12-03T10:00:00Z", inscrit: false }), { invite: true, inscrit: false, profil_complet: false, pret: false });
+  assertEquals(etapesMellow({ pret: true }), { invite: true, inscrit: true, profil_complet: true, pret: true });
+  const os = { profile_id: "p", mellow: etapesMellow({ pret: true }) } as unknown as EtatOS;
+  assertEquals(etatChecklist({ signee: true, etapes: [] }, os).ruul, true);
+  const pasPret = { profile_id: "p", mellow: etapesMellow({ inscrit: true }) } as unknown as EtatOS;
+  assertEquals(etatChecklist({ signee: true, etapes: [] }, pasPret).ruul, false);
+});
+
+Deno.test("mellow : bienvenue et rappel parlent de Mellow (jamais de Ruul) ; États-Unis inchangés ; pas de WhatsApp Ruul", () => {
+  const v = { prenom: "Alex", lien: "https://join.example", lundi: "Monday 7 December", limite: "Sunday 6 December", login: "alex@os.example", ruulEmail: "alex@example.com" };
+  const m = texteMessage("acces", { ...v, paie: "mellow" });
+  assert(m.corps.includes("Mellow (our payment platform)"));
+  assert(m.corps.includes("sent to alex@example.com"));
+  assert(m.corps.includes("Visa or Mastercard"));
+  assert(!/Ruul/.test(m.corps));
+  const r = texteMessage("acces", v);
+  assert(r.corps.includes("Ruul (our payment platform)"));
+  const du = { etape: "ruul" as const, rang: "jeudi:2026-12-10", cle: "rappel:ruul:jeudi:2026-12-10" };
+  const t = texteRappel([du], { prenom: "Alex", lundi: "x", limite: "y", avantDepart: false, ruulEmail: "alex@example.com", paie: "mellow" });
+  assertEquals(t.objet, "Reminder: set up Mellow to get paid");
+  assert(!/Ruul/.test(t.corps));
+  assert(!/\b(bot|AI|automat)/i.test(t.corps + m.corps));
+  assertEquals(typeWhatsappRappel(du, "mellow"), null);
+  assertEquals(typeWhatsappRappel(du, "ruul"), "ruul_payment_setup");
+  assertEquals(typeWhatsappRappel(du), "ruul_payment_setup");
 });

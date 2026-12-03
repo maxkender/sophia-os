@@ -1,0 +1,101 @@
+{
+ "id": "sc-025",
+ "titre": {
+  "en": "How the portraits you stop at reveal what you notice in people"
+ },
+ "legendes": {
+  "en": "where did you stop first? 👀\n#art #portrait #arthistory #paintings #slowliving"
+ },
+ "musique": {
+  "titre": "We're Finally Landing",
+  "url": "https://www.tiktok.com/music/Were-Finally-Landing-7517636460394498049"
+ },
+ "oeuvres": {
+  "images/oeuvres/degas-repetition.jpg": {
+   "musee": "The Met",
+   "id": "436155",
+   "titre": "The Rehearsal of the Ballet Onstage",
+   "artiste": "Edgar Degas",
+   "date": "ca. 1874",
+   "url": "https://www.metmuseum.org/art/collection/search/436155"
+  },
+  "images/oeuvres/lautrec-grenier.jpg": {
+   "musee": "The Met",
+   "id": "437836",
+   "titre": "Albert (René) Grenier (1858–1925)",
+   "artiste": "Henri de Toulouse-Lautrec",
+   "date": "1887",
+   "url": "https://www.metmuseum.org/art/collection/search/437836"
+  },
+  "images/oeuvres/hals-van-der-aar.jpg": {
+   "musee": "The Met",
+   "id": "436618",
+   "titre": "Anna van der Aar (born 1576/77, died after 1626)",
+   "artiste": "Frans Hals",
+   "date": "1626",
+   "url": "https://www.metmuseum.org/art/collection/search/436618"
+  },
+  "images/oeuvres/ingres-madame-cave.jpg": {
+   "musee": "The Met",
+   "id": "436707",
+   "titre": "Madame Edmond Cavé (Marie-Elisabeth Blavot, ca. 1806–1883)",
+   "artiste": "Jean Auguste Dominique Ingres",
+   "date": "ca. 1831–34",
+   "url": "https://www.metmuseum.org/art/collection/search/436707"
+  },
+  "images/oeuvres/ingres-cave.jpg": {
+   "musee": "The Met",
+   "id": "436704",
+   "titre": "Edmond Cavé (1794–1852)",
+   "artiste": "Jean Auguste Dominique Ingres",
+   "date": "1844",
+   "url": "https://www.metmuseum.org/art/collection/search/436704"
+  }
+ },
+ "notes": "Full test (accroche jamais faite chez nous), famille « How your … reveal … » au format de @scilla2047 : où l'on s'arrête dans un portrait, un jeu, jamais un diagnostic. Couverture : Degas, The Rehearsal of the Ballet Onstage (ca. 1874, Met 436155). Faits : Albert (René) Grenier (Toulouse-Lautrec, 1887, Met 437836), un ami ; Anna van der Aar (Frans Hals, 1626, Met 436618) : la grande fraise blanche, la main sur la poitrine (épouse de Petrus Scriverius) ; Madame Edmond Cavé (Ingres, ca. 1831–34, Met 436707) : de profil, le regard baissé ; Edmond Cavé (Ingres, 1844, Met 436704). Slide Artura (4) : Madame Cavé avec le logo ; cta A.",
+ "slides": [
+  {
+   "type": "couverture",
+   "image": "images/oeuvres/degas-repetition.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "titre": "How the portraits you stop at reveal {what you notice in people}"
+   }
+  },
+  {
+   "type": "point",
+   "image": "images/oeuvres/lautrec-grenier.jpg",
+   "en": {
+    "titre": "If you stop at the eyes",
+    "texte": "You read people fast. Toulouse-Lautrec painted his friend Albert Grenier staring straight back, as if he were the one judging you."
+   }
+  },
+  {
+   "type": "point",
+   "image": "images/oeuvres/hals-van-der-aar.jpg",
+   "en": {
+    "titre": "If you stop at the clothes",
+    "texte": "You notice effort. Hals painted every fold of Anna van der Aar's huge white ruff, and her hand resting on her chest."
+   }
+  },
+  {
+   "type": "artura",
+   "image": "images/oeuvres/ingres-madame-cave.jpg",
+   "en": {
+    "titre": "If you stop at the profile",
+    "texte": "You notice what people don't show. Ingres painted Madame Cavé in profile, looking down, lost in her own thoughts. I look at one painting a day on Artura, and now I catch details everywhere."
+   }
+  },
+  {
+   "type": "point",
+   "image": "images/oeuvres/ingres-cave.jpg",
+   "en": {
+    "titre": "If you stop at the smile",
+    "texte": "You look for warmth. Ingres gave Edmond Cavé the smallest smile, the kind you only see if you stay a second longer."
+   }
+  }
+ ],
+ "type_bleo": "full_test"
+}

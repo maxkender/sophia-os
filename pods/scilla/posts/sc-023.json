@@ -1,0 +1,106 @@
+{
+ "id": "sc-023",
+ "source": {
+  "url": "https://www.tiktok.com/@scilla2047/photo/7695493030391909646",
+  "vues": 185300,
+  "publie_le": "2026-10-11",
+  "accroche": "(l'anxiété sociale, 4 slides ; légende #socialanxiety)"
+ },
+ "titre": {
+  "en": "What a painting tells you based on what the hands are doing"
+ },
+ "legendes": {
+  "en": "you'll look at hands in every painting now 🤲\n#art #paintings #arthistory #details #slowliving"
+ },
+ "musique": {
+  "titre": "Can't Fall In Love (Amaré)",
+  "url": "https://www.tiktok.com/music/Cant-Fall-In-Love-7686298903888628493"
+ },
+ "oeuvres": {
+  "images/oeuvres/vangogh-cueillette.jpg": {
+   "musee": "The Met",
+   "id": "436536",
+   "titre": "Women Picking Olives",
+   "artiste": "Vincent van Gogh",
+   "date": "1889",
+   "url": "https://www.metmuseum.org/art/collection/search/436536"
+  },
+  "images/oeuvres/vangogh-roulin.jpg": {
+   "musee": "The Met",
+   "id": "459123",
+   "titre": "Madame Roulin and Her Baby",
+   "artiste": "Vincent van Gogh",
+   "date": "1888",
+   "url": "https://www.metmuseum.org/art/collection/search/459123"
+  },
+  "images/oeuvres/vangogh-cuisiniere.jpg": {
+   "musee": "The Met",
+   "id": "436531",
+   "titre": "Peasant Woman Cooking by a Fireplace",
+   "artiste": "Vincent van Gogh",
+   "date": "1885",
+   "url": "https://www.metmuseum.org/art/collection/search/436531"
+  },
+  "images/oeuvres/cezanne-joueurs-cartes.jpg": {
+   "musee": "The Met",
+   "id": "435868",
+   "titre": "The Card Players",
+   "artiste": "Paul Cézanne",
+   "date": "1890–92",
+   "url": "https://www.metmuseum.org/art/collection/search/435868"
+  },
+  "images/oeuvres/hals-scriverius.jpg": {
+   "musee": "The Met",
+   "id": "436619",
+   "titre": "Petrus Scriverius (1576–1660)",
+   "artiste": "Frans Hals",
+   "date": "1626",
+   "url": "https://www.metmuseum.org/art/collection/search/436619"
+  }
+ },
+ "notes": "Preuve : son post du 11/10 (185 k vues, 3,6 k enregistrements, 4 slides) : famille « What … based on … », des titres d'un ou deux mots. Angle Artura : ce que font les mains, rien sur l'anxiété. Couverture : Van Gogh, Women Picking Olives (1889, Met 436536). Faits (visibles ou notices du Met) : Madame Roulin and Her Baby (Van Gogh, 1888, Met 459123) : la mère coupée par le cadre, seules ses mains tiennent le bébé ; Peasant Woman Cooking by a Fireplace (Van Gogh, 1885, Met 436531) ; The Card Players (Cézanne, 1890–92, Met 435868) ; Petrus Scriverius (Frans Hals, 1626, Met 436619) : la main posée sur le cadre peint, en trompe-l'œil. Slide Artura (4) : Cézanne avec le logo ; cta B.",
+ "slides": [
+  {
+   "type": "couverture",
+   "image": "images/oeuvres/vangogh-cueillette.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "titre": "What a painting tells you based on {what the hands are doing}"
+   }
+  },
+  {
+   "type": "point",
+   "image": "images/oeuvres/vangogh-roulin.jpg",
+   "en": {
+    "titre": "Holding",
+    "texte": "Love you can see. Van Gogh cut the mother out of the frame and kept only her hands, holding the baby up toward you."
+   }
+  },
+  {
+   "type": "point",
+   "image": "images/oeuvres/vangogh-cuisiniere.jpg",
+   "en": {
+    "titre": "Working",
+    "texte": "A whole life in one gesture. A woman bends over the fire, her hands busy with the pan. Van Gogh painted the work, not the pose."
+   }
+  },
+  {
+   "type": "artura",
+   "image": "images/oeuvres/cezanne-joueurs-cartes.jpg",
+   "en": {
+    "titre": "Playing",
+    "texte": "Look at the hands: every player keeps his cards close, and nobody looks up. Artura gives me one painting a day and the story behind it. Ten quiet minutes."
+   }
+  },
+  {
+   "type": "point",
+   "image": "images/oeuvres/hals-scriverius.jpg",
+   "en": {
+    "titre": "Reaching out",
+    "texte": "Hals painted Scriverius's hand as if it rests on the frame, coming out of the picture toward you. Four hundred years later, it still works."
+   }
+  }
+ ]
+}

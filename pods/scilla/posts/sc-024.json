@@ -1,0 +1,122 @@
+{
+ "id": "sc-024",
+ "source": {
+  "url": "https://www.tiktok.com/@scilla2047/photo/7708067909762829582",
+  "vues": 128000,
+  "publie_le": "2026-11-14",
+  "accroche": "(les émotions, 4 slides ; légende « trying to convince you to process your emotions w every post »)"
+ },
+ "titre": {
+  "en": "5 paintings that will help you see ordinary things again"
+ },
+ "legendes": {
+  "en": "the most ordinary things are the most painted 🍎\n#art #paintings #stilllife #arthistory #slowliving"
+ },
+ "musique": {
+  "titre": "som original (bfbr)",
+  "url": "https://www.tiktok.com/music/som-original-7690757051111099143"
+ },
+ "oeuvres": {
+  "images/oeuvres/cezanne-nature-morte.jpg": {
+   "musee": "The Met",
+   "id": "435882",
+   "titre": "Still Life with Apples and a Pot of Primroses",
+   "artiste": "Paul Cézanne",
+   "date": "ca. 1890",
+   "url": "https://www.metmuseum.org/art/collection/search/435882"
+  },
+  "images/oeuvres/vangogh-souliers.jpg": {
+   "musee": "The Met",
+   "id": "436533",
+   "titre": "Shoes",
+   "artiste": "Vincent van Gogh",
+   "date": "1888",
+   "url": "https://www.metmuseum.org/art/collection/search/436533"
+  },
+  "images/oeuvres/manet-pivoines.jpg": {
+   "musee": "The Met",
+   "id": "436961",
+   "titre": "Peonies",
+   "artiste": "Edouard Manet",
+   "date": "1864–65",
+   "url": "https://www.metmuseum.org/art/collection/search/436961"
+  },
+  "images/oeuvres/vangogh-lauriers.jpg": {
+   "musee": "The Met",
+   "id": "436530",
+   "titre": "Oleanders",
+   "artiste": "Vincent van Gogh",
+   "date": "1888",
+   "url": "https://www.metmuseum.org/art/collection/search/436530"
+  },
+  "images/oeuvres/degas-chrysanthemes.jpg": {
+   "musee": "The Met",
+   "id": "436121",
+   "titre": "A Woman Seated beside a Vase of Flowers (Madame Paul Valpinçon?)",
+   "artiste": "Edgar Degas",
+   "date": "1865",
+   "url": "https://www.metmuseum.org/art/collection/search/436121"
+  },
+  "images/oeuvres/pissarro-montmartre.jpg": {
+   "musee": "The Met",
+   "id": "437310",
+   "titre": "The Boulevard Montmartre on a Winter Morning",
+   "artiste": "Camille Pissarro",
+   "date": "1897",
+   "url": "https://www.metmuseum.org/art/collection/search/437310"
+  }
+ },
+ "notes": "Preuve : son post du 14/11 (128 k vues, 5,1 k enregistrements) ; famille « 5 … that will help you … », une liste pratique. Angle Artura : revoir les choses ordinaires dans les tableaux ; aucune promesse. Couverture : Cézanne, Still Life with Apples and a Pot of Primroses (Met 435882). Faits : Shoes (Van Gogh, 1888, Met 436533) ; Peonies (Manet, 1864–65, Met 436961), une pivoine tombée au premier plan (châssis rogné) ; Oleanders (Van Gogh, 1888, Met 436530) : le livre au premier plan est La Joie de vivre d'Émile Zola (notice du Met) ; A Woman Seated beside a Vase of Flowers (Degas, 1865, Met 436121) ; The Boulevard Montmartre on a Winter Morning (Pissarro, 1897, Met 437310) : une série peinte depuis la fenêtre de son hôtel. Slide Artura (4) : Oleanders avec le logo ; cta C.",
+ "slides": [
+  {
+   "type": "couverture",
+   "image": "images/oeuvres/cezanne-nature-morte.jpg",
+   "cadrage": {
+    "y": 0.55
+   },
+   "en": {
+    "titre": "5 paintings that will help you see {ordinary things} again"
+   }
+  },
+  {
+   "type": "point",
+   "image": "images/oeuvres/vangogh-souliers.jpg",
+   "en": {
+    "titre": "Shoes",
+    "texte": "A worn pair of work boots, laces undone. Van Gogh painted them like a portrait, every crease and every scuff."
+   }
+  },
+  {
+   "type": "point",
+   "image": "images/oeuvres/manet-pivoines.jpg",
+   "en": {
+    "titre": "Peonies",
+    "texte": "A vase on a table and one flower that fell. Manet made the fallen one as important as the bouquet."
+   }
+  },
+  {
+   "type": "artura",
+   "image": "images/oeuvres/vangogh-lauriers.jpg",
+   "en": {
+    "titre": "Oleanders",
+    "texte": "Look at the table: next to the vase lies a novel by Émile Zola. I learned to look again one painting at a time, on Artura."
+   }
+  },
+  {
+   "type": "point",
+   "image": "images/oeuvres/degas-chrysanthemes.jpg",
+   "en": {
+    "titre": "A Woman Beside a Vase of Flowers",
+    "texte": "The flowers take the whole middle of the canvas, and the woman sits at the edge, thinking of something else."
+   }
+  },
+  {
+   "type": "point",
+   "image": "images/oeuvres/pissarro-montmartre.jpg",
+   "en": {
+    "titre": "Boulevard Montmartre",
+    "texte": "Pissarro painted the same street from his hotel window, again and again. Here, an ordinary winter morning, all grey light and carriages."
+   }
+  }
+ ]
+}

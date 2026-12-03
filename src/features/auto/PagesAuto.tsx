@@ -25,6 +25,7 @@ import { PlateformesPosteurs } from "@/features/ruul/PlateformesPosteurs";
 import { StatutsRuulApi } from "@/features/ruul/StatutsRuulApi";
 import { VueParcoursRuul } from "@/features/ruul/VueParcoursRuul";
 import { PageCandidatsRuul } from "@/features/ruul/PagesRuul";
+import { PageMellow } from "@/features/mellow/admin/PageMellow";
 import { PageRetirerSlack } from "@/features/slackRetrait/PageRetirerSlack";
 import { ResumeNeedsYou } from "@/features/needsYou/ResumeNeedsYou";
 import { PageReponses } from "@/features/reponses/PageReponses";
@@ -258,6 +259,15 @@ export function CandidatsRuulPage() {
  * 10/11 : Ruul. En haut, la cohorte étape par étape et une ligne de pastilles
  * par posteur ; en bas, replié, l'agent Ruul et les imports (« Marquer ajouté »).
  */
+/** 03/12 (Max) : Mellow (remplace Ruul hors US) : solde, lot de la semaine, validation, aperçu et paiement. Admin seulement. */
+export function MellowPage() {
+  return (
+    <PageAuto cle="mellow">
+      <PageMellow />
+    </PageAuto>
+  );
+}
+
 export function UpworkAAjouterPage() {
   return (
     <PageAuto cle="upwork_ajouter">

@@ -1,0 +1,106 @@
+{
+ "id": "md-042",
+ "source": {
+  "url": "https://www.tiktok.com/@mariadianatudor/photo/7702212317781560598",
+  "vues": 36900,
+  "publie_le": "2026-10-29",
+  "accroche": "Paintings That Devour My Soul"
+ },
+ "type_bleo": "full_test",
+ "titre": {
+  "en": "Paintings With Stories That Still Hurt"
+ },
+ "legendes": {
+  "en": "#arthistory #painting #joanofarc #watteau #museum"
+ },
+ "musique": {
+  "titre": "la petite fille de la mer",
+  "url": "https://www.tiktok.com/music/la-petite-fille-de-la-mer-7315897876817824558"
+ },
+ "oeuvres": {
+  "images/oeuvres/bastien-jeanne.jpg": {
+   "musee": "The Met",
+   "id": "435621",
+   "titre": "Joan of Arc",
+   "artiste": "Jules Bastien-Lepage",
+   "date": "1879",
+   "url": "https://www.metmuseum.org/art/collection/search/435621"
+  },
+  "images/oeuvres/bocklin-ile.jpg": {
+   "musee": "The Met",
+   "id": "435683",
+   "titre": "Island of the Dead",
+   "artiste": "Arnold Böcklin",
+   "date": "1880",
+   "url": "https://www.metmuseum.org/art/collection/search/435683"
+  },
+  "images/oeuvres/watteau-mezzetin.jpg": {
+   "musee": "The Met",
+   "id": "437926",
+   "titre": "Mezzetin",
+   "artiste": "Antoine Watteau",
+   "date": "ca. 1718–20",
+   "url": "https://www.metmuseum.org/art/collection/search/437926"
+  },
+  "images/oeuvres/david-lavoisier.jpg": {
+   "musee": "The Met",
+   "id": "436106",
+   "titre": "Antoine Laurent Lavoisier (1743–1794) and Marie Anne Lavoisier (Marie Anne Pierrette Paulze, 1758–1836)",
+   "artiste": "Jacques Louis David",
+   "date": "1788",
+   "url": "https://www.metmuseum.org/art/collection/search/436106"
+  }
+ },
+ "banque": {
+  "images/banque/c-femme-robe.jpg": "23ac580f-0fe3-4472-88fe-a3a6c1c98ebd"
+ },
+ "notes": "Full test (pods/ROUTINE.md §5.4) : accroche neuve de la famille « Paintings That… » de @mariadianatudor (« Paintings That Devour My Soul », 36,9 k vues, 29/10), même gabarit, même musique. Œuvres du domaine public au Met (Open Access, CC0), aucune déjà postée ce mois-ci. Faits vérifiés : Bastien-Lepage, Jeanne d'Arc (1879) : Jeanne brûlée à Rouen le 30 mai 1431 à 19 ans ; Bastien-Lepage (1848-1884) mort à 36 ans. Böcklin, L'Île des morts (1880) : version commandée par Marie Berna, veuve, « un tableau pour rêver » ; cinq versions (1880-1886). Watteau, Mezzetin (vers 1718-20) : Watteau (1684-1721) mort de la tuberculose à 36 ans. David, Antoine Laurent et Marie Anne Lavoisier (1788) : Lavoisier guillotiné le 8 mai 1794. Slide Artura : version `cta C`, son logo sous le paragraphe, jamais une capture. Couverture : une vraie photo de musée (épingle Pinterest dans `pinterest` ou id de la banque de l'OS dans `banque`), jamais d'image IA.",
+ "slides": [
+  {
+   "type": "couverture",
+   "image": "images/banque/c-femme-robe.jpg",
+   "en": {
+    "titre": "Paintings With Stories That Still Hurt"
+   },
+   "cadrage": {
+    "x": 1
+   }
+  },
+  {
+   "type": "oeuvre",
+   "image": "images/oeuvres/bastien-jeanne.jpg",
+   "en": {
+    "titre": "Joan of Arc",
+    "texte": "hears her voices in her parents' garden. She was burned at the stake in 1431, at 19. Bastien-Lepage, who painted her in 1879, died at 36.",
+    "artiste": "Jules Bastien-Lepage"
+   }
+  },
+  {
+   "type": "oeuvre",
+   "image": "images/oeuvres/bocklin-ile.jpg",
+   "en": {
+    "titre": "Island of the Dead",
+    "texte": "was painted in 1880 for Marie Berna, a young widow, who asked Böcklin for a painting to dream by. He painted five versions of this island.",
+    "artiste": "Arnold Böcklin"
+   }
+  },
+  {
+   "type": "oeuvre",
+   "image": "images/oeuvres/watteau-mezzetin.jpg",
+   "en": {
+    "titre": "Mezzetin",
+    "texte": "sings to a woman who isn't there, while a statue behind him turns its back. Watteau painted it a few years before he died of tuberculosis, at 36.",
+    "artiste": "Antoine Watteau"
+   }
+  },
+  {
+   "type": "artura",
+   "image": "images/oeuvres/david-lavoisier.jpg",
+   "en": {
+    "titre": "Antoine and Marie Anne Lavoisier",
+    "texte": "were painted by David in 1788. Six years later, Lavoisier, the father of modern chemistry, was guillotined during the Terror. Artura gives me one painting a day and the story behind it; this one stayed with me.",
+    "artiste": "Jacques-Louis David"
+   }
+  }
+ ]
+}

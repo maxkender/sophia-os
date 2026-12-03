@@ -1,0 +1,87 @@
+{
+ "id": "md-040",
+ "source": {
+  "url": "https://www.tiktok.com/@mariadianatudor/photo/7702212317781560598",
+  "vues": 36900,
+  "publie_le": "2026-10-29",
+  "accroche": "Paintings That Devour My Soul"
+ },
+ "type_bleo": "declinaison",
+ "parent_contenu_id": "9e56eaf1-1564-44c8-ac16-1cf432e93ce8",
+ "titre": {
+  "en": "Paintings People Laughed At"
+ },
+ "legendes": {
+  "en": "#arthistory #painting #sargent #seurat #museum"
+ },
+ "musique": {
+  "titre": "la petite fille de la mer",
+  "url": "https://www.tiktok.com/music/la-petite-fille-de-la-mer-7315897876817824558"
+ },
+ "oeuvres": {
+  "images/oeuvres/sargent-madame-x.jpg": {
+   "musee": "The Met",
+   "id": "12127",
+   "titre": "Madame X (Virginie Amélie Avegno Gautreau)",
+   "artiste": "John Singer Sargent",
+   "date": "1883–84",
+   "url": "https://www.metmuseum.org/art/collection/search/12127"
+  },
+  "images/oeuvres/pissarro-montmartre.jpg": {
+   "musee": "The Met",
+   "id": "437310",
+   "titre": "The Boulevard Montmartre on a Winter Morning",
+   "artiste": "Camille Pissarro",
+   "date": "1897",
+   "url": "https://www.metmuseum.org/art/collection/search/437310"
+  },
+  "images/oeuvres/seurat-parade.jpg": {
+   "musee": "The Met",
+   "id": "437654",
+   "titre": "Circus Sideshow (Parade de cirque)",
+   "artiste": "Georges Seurat",
+   "date": "1887–88",
+   "url": "https://www.metmuseum.org/art/collection/search/437654"
+  }
+ },
+ "notes": "Déclinaison G1 de md-013 (« Paintings People Laughed At », 0/3 dans la boîte du 3/12) : titre du parent mot pour mot, autres œuvres. Œuvres du domaine public au Met (Open Access, CC0), aucune déjà postée ce mois-ci. Faits vérifiés : Sargent, Madame X (1883-84) : scandale au Salon de 1884, la bretelle tombée de l'épaule repeinte ensuite, Sargent s'installe à Londres (1886) ; vendu au Met en 1916. Pissarro, Le Boulevard Montmartre, matin d'hiver (1897) : peint de sa fenêtre de l'hôtel de Russie ; Albert Wolff (Le Figaro, 1876) : « cinq ou six aliénés » ; Pissarro seul à exposer aux huit expositions impressionnistes. Seurat, Parade de cirque (1887-88) : Un dimanche à la Grande Jatte moqué à la 8e exposition (1886). Slide Artura : version `cta A`, son logo sous le paragraphe, jamais une capture. Couverture : une vraie photo de musée (épingle Pinterest dans `pinterest` ou id de la banque de l'OS dans `banque`), jamais d'image IA.",
+ "slides": [
+  {
+   "type": "couverture",
+   "image": "images/pinterest/pin4-15.jpg",
+   "en": {
+    "titre": "Paintings People Laughed At"
+   }
+  },
+  {
+   "type": "oeuvre",
+   "image": "images/oeuvres/sargent-madame-x.jpg",
+   "en": {
+    "titre": "Madame X",
+    "texte": "caused a scandal at the 1884 Paris Salon. Critics mocked her pale skin and the strap that had slipped off her shoulder. Sargent repainted the strap and soon moved to London.",
+    "artiste": "John Singer Sargent"
+   }
+  },
+  {
+   "type": "oeuvre",
+   "image": "images/oeuvres/pissarro-montmartre.jpg",
+   "en": {
+    "titre": "The Boulevard Montmartre on a Winter Morning",
+    "texte": "was painted from a hotel window in 1897. In 1876 a critic had called the Impressionists five or six lunatics. Pissarro was the only one of them to show in all eight of their exhibitions.",
+    "artiste": "Camille Pissarro"
+   }
+  },
+  {
+   "type": "artura",
+   "image": "images/oeuvres/seurat-parade.jpg",
+   "en": {
+    "titre": "Circus Sideshow",
+    "texte": "was painted in 1887–88, after critics mocked the dots of Seurat's Sunday on La Grande Jatte. He painted this night fair the same way. I learned to see how the gaslights glow from tiny dots of color on Artura, one artwork a day with its story.",
+    "artiste": "Georges Seurat"
+   }
+  }
+ ],
+ "pinterest": {
+  "images/pinterest/pin4-15.jpg": "https://www.pinterest.com/pin/945052303078748594/"
+ }
+}

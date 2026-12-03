@@ -74,6 +74,22 @@ export async function connecterMellow(coffre?: CoffreMellow, code?: string): Pro
   return await garder(coffre, corps);
 }
 
+/**
+ * 03/12 : teste le seul renouvellement (POST /token/refresh) sans jamais retomber sur /login, donc sans SMS.
+ * Renvoie le statut et les NOMS des champs reçus (jamais les valeurs) ; garde le nouveau jeton s'il y en a un.
+ */
+export async function testerRenouvellement(coffre: CoffreMellow): Promise<Record<string, unknown>> {
+  const refresh = await coffre.lire();
+  if (!refresh) return { ok: false, raison: "aucun jeton de renouvellement dans le coffre" };
+  const { r, corps } = await posterAuth("/token/refresh", { refreshToken: refresh });
+  const champs = Object.keys(corps);
+  if (r?.ok && typeof corps.token === "string") {
+    await garder(coffre, corps);
+    return { ok: true, statut: r.status, champs, nouveau_jeton_garde: typeof (corps.refreshToken ?? corps.refresh_token) === "string" };
+  }
+  return { ok: false, statut: r?.status ?? null, champs, erreur: resumeErreur(corps) };
+}
+
 function resumeErreur(corps: Record<string, unknown>): string {
   const m = corps.message ?? corps.error ?? corps.errors ?? corps.title;
   return m ? JSON.stringify(m).slice(0, 300) : "";

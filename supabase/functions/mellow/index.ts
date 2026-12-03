@@ -27,7 +27,7 @@
  */
 import { ErreurMellow } from "../_shared/mellow_api.ts";
 import { type LigneTache, payerLignes } from "../_shared/mellow_paie.ts";
-import { appelMellow as appelBrut, type CoffreMellow, connecterMellow } from "../_shared/mellow_api.ts";
+import { appelMellow as appelBrut, type CoffreMellow, connecterMellow, testerRenouvellement } from "../_shared/mellow_api.ts";
 import {
   champsListe, champsPret, detailsAFaire, type FreelanceMellow, lireMoyens, type MoyensPaiement, profilComplet,
 } from "../_shared/mellow_suivi.ts";
@@ -287,6 +287,8 @@ Deno.serve(async (request) => {
         const serviceId = Number((r?.valeur as Record<string, unknown> | null)?.service_id ?? 3086);
         return json({ ok: true, executer, ...(await payerLignes(supabase, coffre, (lignes ?? []) as LigneTache[], { serviceId, executer })) });
       }
+      // 03/12 : vérifie que la session tient sans code SMS (jamais de /login ici).
+      case "tester_renouvellement": return json(await testerRenouvellement(coffre));
       case "code": {
         const code = String(corps.code ?? "").trim();
         if (!/^\d{4,8}$/.test(code)) return json({ ok: false, error: "code SMS invalide" }, 400);

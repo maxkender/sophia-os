@@ -1,0 +1,75 @@
+{
+ "source_id": "am-o560",
+ "type_bleo": "declinaison",
+ "parent_contenu_id": "e78a0a90-4087-4046-9350-9168a789e072",
+ "titre": "10 laws of life #life #laws #mindset #men #wisdom",
+ "musique_titre": "Elle Ta Tue Instrumental (Morena)",
+ "musique_url": "https://www.tiktok.com/music/elle-ta-tue-instrumental-morena-7430147882671508257",
+ "inspirations": [
+  "e78a0a90-4087-4046-9350-9168a789e072"
+ ],
+ "notes": "cta A. CTA : A = conseil « use a micro-learning app like the Sophia app », dernier item ; B = 1re personne, dernier item ; C = un item parmi d'autres au milieu, « on the Sophia app ». BLEO, 03/12. Déclinaison G1 de la ligne 85 de la boîte (parent e78a0a90, @millyjhino). Accroche du parent mot pour mot. Même format : une loi par slide, phrase + chute. Items neufs, aucun du parent. reference_url du parent (1 à 10) vérifiées en 200. Toute la banque, sans tri de fond (Adrien, 17/11) ; images neuves (aucune déjà livrée par le podz, aucune partagée avec un autre post du jour) ; slide Sophia sans personne.  Angle de placement du label (node ../angle.mjs, 03/12) appliqué à la slide Sophia — habitudes/transformation : apprendre, une des habitudes qui le changent.",
+ "slides": [
+  {
+   "position": 1,
+   "media_id": "8ccf5dc0",
+   "texte_overlay": "10 laws of life",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7601232234632219912/1.jpg"
+  },
+  {
+   "position": 2,
+   "media_id": "1980e92b",
+   "texte_overlay": "1. What you track, you improve.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7601232234632219912/2.jpg"
+  },
+  {
+   "position": 3,
+   "media_id": "783f604a",
+   "texte_overlay": "2. What you scroll, you become.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7601232234632219912/3.jpg"
+  },
+  {
+   "position": 4,
+   "media_id": "36ecd278",
+   "texte_overlay": "3. You are the average of your dinners.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7601232234632219912/4.jpg"
+  },
+  {
+   "position": 5,
+   "media_id": "bc5f1ec2",
+   "texte_overlay": "4. Strength is built on boring days.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7601232234632219912/5.jpg"
+  },
+  {
+   "position": 6,
+   "media_id": "17e9acfe",
+   "texte_overlay": "5. Small leaks sink big ships.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7601232234632219912/6.jpg"
+  },
+  {
+   "position": 7,
+   "media_id": "71ec22bd",
+   "texte_overlay": "6. Learning compounds.\n\nTen minutes a day changes a man.",
+   "texte_sophia": "6. Learning compounds.\n\nTen minutes a day on the Sophia app.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7601232234632219912/7.jpg"
+  },
+  {
+   "position": 8,
+   "media_id": "19399598",
+   "texte_overlay": "7. Time spent is never refunded.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7601232234632219912/8.jpg"
+  },
+  {
+   "position": 9,
+   "media_id": "0c577e0c",
+   "texte_overlay": "8. Hard choices, easy life.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7601232234632219912/9.jpg"
+  },
+  {
+   "position": 10,
+   "media_id": "2e431b77",
+   "texte_overlay": "9. Start before you're ready.\n\n10. Finish what you start.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7601232234632219912/10.jpg"
+  }
+ ]
+}

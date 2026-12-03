@@ -1,0 +1,51 @@
+{
+ "source_id": "am-o561",
+ "type_bleo": "declinaison",
+ "parent_contenu_id": "e8b43f2b-3d17-4c90-88e4-df43b2a1be67",
+ "titre": "5 harsh truths that will change the way you think #men #truth #mindset #life #growth",
+ "musique_titre": "dźwięk oryginalny",
+ "musique_url": "https://www.tiktok.com/music/dzwiek-oryginalny-7378481013607533345",
+ "inspirations": [
+  "e8b43f2b-3d17-4c90-88e4-df43b2a1be67"
+ ],
+ "notes": "cta B. CTA : A = conseil « use a micro-learning app like the Sophia app », dernier item ; B = 1re personne, dernier item ; C = un item parmi d'autres au milieu, « on the Sophia app ». BLEO, 03/12. Déclinaison G1 de la ligne 86 de la boîte (parent e8b43f2b, @selfsculpt_). Accroche du parent mot pour mot. Même format : une vérité par slide + explication. Items neufs, aucun du parent. reference_url du parent (1 à 6) vérifiées en 200. Toute la banque, sans tri de fond (Adrien, 17/11) ; images neuves (aucune déjà livrée par le podz, aucune partagée avec un autre post du jour) ; slide Sophia sans personne.  Angle de placement du label (node ../angle.mjs, 03/12) appliqué à la slide Sophia — sinon : être celui qui est intéressant dans la pièce.",
+ "slides": [
+  {
+   "position": 1,
+   "media_id": "c35e8ceb",
+   "texte_overlay": "5 harsh truths that will change\nthe way you think",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7542262736139324694/1.jpg"
+  },
+  {
+   "position": 2,
+   "media_id": "83897c01",
+   "texte_overlay": "1. Nobody is thinking about you.\n\nThat's freedom.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7542262736139324694/2.jpg"
+  },
+  {
+   "position": 3,
+   "media_id": "192373bc",
+   "texte_overlay": "2. Talent without habits is wasted.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7542262736139324694/3.jpg"
+  },
+  {
+   "position": 4,
+   "media_id": "19853b0b",
+   "texte_overlay": "3. Comfort is the most expensive thing you own.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7542262736139324694/4.jpg"
+  },
+  {
+   "position": 5,
+   "media_id": "6d4ef7f8",
+   "texte_overlay": "4. Interesting people read.\n\nBoring people scroll.",
+   "texte_sophia": "4. Interesting people read.\n\nI learn daily on the Sophia app.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7542262736139324694/5.jpg"
+  },
+  {
+   "position": 6,
+   "media_id": "17f47810",
+   "texte_overlay": "5. You're not behind. You're just not started.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7542262736139324694/6.jpg"
+  }
+ ]
+}

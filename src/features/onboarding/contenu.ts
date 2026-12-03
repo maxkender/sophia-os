@@ -53,12 +53,23 @@ export const LIEN_GUIDE = "https://star-water-a0e.notion.site/Vik-Studios-TikTok
  * Plus jamais #questions, #ruul-questions, « DM Lucia », « ask all your questions in a channel ».
  */
 export const SALON_POSTING_HELP = "#posting-help";
+/** Le salon des posteurs payés par Ruul (les posteurs US, 03/12). */
 export const SALON_RUUL = "#ruul-posters";
+/**
+ * 03/12 (Max) : le salon de paie des posteurs payés par MELLOW (tous sauf les US). L'ancien #ruul-posters devient
+ * #mellow-posters ; un seul endroit à changer si le nom bouge (côté serveur : _shared/salons_slack.ts).
+ */
+export const SALON_MELLOW = "#mellow-posters";
 export const SALON_UPWORK = "#upwork-posters";
+/** Le salon de la plateforme de paie : Mellow, Ruul (US) ou Upwork. */
+export type PlateformeSalon = "ruul" | "mellow" | "upwork";
+export function salonPlateforme(p: PlateformeSalon): string {
+  return p === "mellow" ? SALON_MELLOW : p === "ruul" ? SALON_RUUL : SALON_UPWORK;
+}
 export const REGLE_HELP =
   "**Any question or problem?** Click **Help** on your dashboard. You get an answer right away, and if needed it goes to our team.";
-export const regleSlack = (ruul: boolean) =>
-  `**Slack**, in the right channel: **${SALON_POSTING_HELP}** for problems with your posts, **${ruul ? SALON_RUUL : SALON_UPWORK}** for your platform. Please make sure you join Slack.`;
+export const regleSlack = (ruul: boolean, mellow = false) =>
+  `**Slack**, in the right channel: **${SALON_POSTING_HELP}** for problems with your posts, **${salonPlateforme(mellow ? "mellow" : ruul ? "ruul" : "upwork")}** for your platform. Please make sure you join Slack.`;
 export const REGLE_ARGENT =
   "**Money**: ask **Help** first (it goes to our team if needed). If there is really a problem, DM **Maximilien Kender** on Slack, only if truly needed.";
 /** La règle n° 3 en texte simple (pages sans gras). */
@@ -67,6 +78,8 @@ export const QUESTIONS_PAIE =
 
 /** Le salon Slack de la plateforme d'un posteur Ruul (rejoindre Slack). */
 export const SALON_COHORTE_RUUL = SALON_RUUL;
+/** 03/12 : le même, pour un posteur payé par Mellow. */
+export const SALON_COHORTE_MELLOW = SALON_MELLOW;
 
 import type { EtatMico } from "./Mico";
 
@@ -103,8 +116,8 @@ export interface Ecran {
   attente: number;
 }
 
-/** Écran « Slack » (2/11) : la règle unique des questions, pour Ruul et Upwork. */
-export function ecranSlack(ruul: boolean): Ecran {
+/** Écran « Slack » (2/11) : la règle unique des questions, pour Ruul, Mellow (03/12) et Upwork. */
+export function ecranSlack(ruul: boolean, mellow = false): Ecran {
   return {
     cle: "slack",
     titre: "Questions & Slack",
@@ -112,7 +125,7 @@ export function ecranSlack(ruul: boolean): Ecran {
     attente: ATTENTE_TEXTE_S,
     blocs: [
       { type: "titre", texte: "1. A QUESTION OR A PROBLEM? CLICK HELP." },
-      { type: "liste", items: [REGLE_HELP, regleSlack(ruul), REGLE_ARGENT] },
+      { type: "liste", items: [REGLE_HELP, regleSlack(ruul, mellow), REGLE_ARGENT] },
       { type: "rejoindreSlack" },
       { type: "alerte", ton: "orange", items: ["**Please make sure you join Slack**, with your **full name**."] },
     ],
@@ -626,7 +639,8 @@ function ecransCohorteRuul(emailRuul: string | null): Record<string, Ecran> {
  */
 function ecransCohorteMellow(email: string | null): Record<string, Ecran> {
   return {
-    slack: ecranSlack(true),
+    // 03/12 (Max) : son salon de paie est #mellow-posters (SALON_MELLOW), jamais #ruul-posters.
+    slack: ecranSlack(true, true),
     paiements: {
       cle: "paiements",
       titre: "Payments",

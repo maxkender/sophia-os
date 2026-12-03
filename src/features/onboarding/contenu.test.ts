@@ -45,6 +45,15 @@ describe("ecransPour", () => {
     expect(slack).not.toMatch(/#ruul-questions|#questions|Lucia/);
   });
 
+  it("03/12 : cohorte payée par Mellow : le salon de paie est #mellow-posters (Ruul US garde #ruul-posters)", () => {
+    const mellow = texte(ecransPour({ cohorteRuul: true, emailRuul: "ana@example.com", paie: "mellow" }), "slack");
+    expect(mellow).toContain("#mellow-posters");
+    expect(mellow).toContain("#posting-help");
+    expect(mellow).not.toMatch(/#ruul-posters|#upwork-posters/);
+    expect(texte(ecransPour({ cohorteRuul: true, emailRuul: "ana@example.com", paie: "ruul" }), "slack")).toContain("#ruul-posters");
+    expect(texte(ecransPour({ cohorteRuul: false, emailRuul: null }), "slack")).toContain("#upwork-posters");
+  });
+
   it("cohorte Ruul : l'écran Payments demande le nom de la pièce d'identité, l'accueil standard jamais", () => {
     const demande = (ecrans: ReturnType<typeof ecransPour>) =>
       ecrans.filter((e) => e.blocs.some((b) => b.type === "identite")).map((e) => e.cle);

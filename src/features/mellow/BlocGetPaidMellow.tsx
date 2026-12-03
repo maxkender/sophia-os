@@ -4,7 +4,10 @@
  * seules (mellow_posteurs : compte créé, profil complet, prêt), le bouton « Open Mellow » (le lien de l'invitation),
  * la ligne du numéro fiscal de son pays, et « I have a problem with Mellow » (Help prérempli). Prêt : « ✅ You're all
  * set » 3 jours, puis plus rien. Les anciens posteurs Ruul voient une fois la ligne d'excuse du changement.
+ * 03/12 : comme le bloc Ruul, les textes viennent du serveur, traduits dans la langue du posteur (lireTextesMellow) ;
+ * pas traduits (anglais, erreur) : les textes du dashboard (EN / FR).
  */
+import { useQuery } from "@tanstack/react-query";
 import { Check } from "lucide-react";
 import { useTranslation } from "react-i18next";
 import { Link } from "react-router-dom";
@@ -18,20 +21,31 @@ import {
   etapesMellowFaites,
   etatBlocMellow,
   lienInscriptionMellow,
+  lireTextesMellow,
   type MonMellow,
   numeroFiscal,
+  type TextesMellowSetup,
   useMonMellow,
 } from "./setup";
 
 export function BlocGetPaidMellow() {
   const q = useMonMellow();
-  if (!q.data || etatBlocMellow(q.data) === "rien") return null;
-  return <VueGetPaidMellow m={q.data} />;
+  const visible = !!q.data && etatBlocMellow(q.data) !== "rien";
+  const textes = useQuery({ queryKey: ["mellow-setup-textes"], queryFn: lireTextesMellow, enabled: visible, staleTime: Infinity });
+  if (!q.data || !visible) return null;
+  return <VueGetPaidMellow m={q.data} textes={textes.data ?? null} />;
 }
 
-/** La vue seule (pour les tests et l'aperçu). */
-export function VueGetPaidMellow({ m, maintenant }: { m: MonMellow; maintenant?: number }) {
-  const { t } = useTranslation();
+/** La vue seule (pour les tests et l'aperçu). `textes` : traduits par le serveur ; null : ceux du dashboard. */
+export function VueGetPaidMellow({ m, maintenant, textes: tr = null }: { m: MonMellow; maintenant?: number; textes?: TextesMellowSetup | null }) {
+  const { t: ti } = useTranslation();
+  // Une clé du bloc : la version traduite du serveur ({email}, {ligne}), sinon celle du dashboard ({{email}}, {{ligne}}).
+  const t = (cle: string, vars: Record<string, string> = {}) => {
+    const court = cle.replace(/^mellow\.(bloc\.)?/, "") as keyof TextesMellowSetup;
+    const brut = tr?.[court];
+    if (!brut) return ti(cle, vars);
+    return Object.entries(vars).reduce((s, [k, v]) => s.split(`{${k}}`).join(v), brut);
+  };
   const etat = etatBlocMellow(m, maintenant);
   if (etat === "rien") return null;
   if (etat === "pret") {
@@ -43,7 +57,8 @@ export function VueGetPaidMellow({ m, maintenant }: { m: MonMellow; maintenant?:
   }
   const f = etapesMellowFaites(m.suivi);
   const lien = lienInscriptionMellow(m.companyId, m.suivi?.freelancer_uuid);
-  const fiscal = numeroFiscal(m.pays);
+  // La ligne de son pays : traduite par le serveur quand elle l'est, sinon la liste du dashboard (anglais).
+  const fiscal = tr?.fiscal ?? numeroFiscal(m.pays);
   const bloquee = etapeMellowBloquee(m.suivi) ?? "invitation";
   const textes = {
     invitation: m.email ? t("mellow.bloc.invitation", { email: m.email }) : t("mellow.bloc.invitationSansEmail"),

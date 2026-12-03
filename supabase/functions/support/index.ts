@@ -2408,7 +2408,12 @@ async function entrainementRegrouper(db: Db) {
     const { data } = await db.from("profiles").select("id, prenom, canal_paie").in("id", ids.slice(i, i + 300));
     for (const p of (data ?? []) as { id: string; prenom: string | null; canal_paie: string | null }[]) profils.set(p.id, p);
   }
-  const plat = (id: string | null) => (id ? (profils.get(id)?.canal_paie === "ruul" ? "ruul" : "upwork") : null) as QuestionLue["plateforme"];
+  // 03/12 : un posteur Mellow compte pour Mellow (plus pour Upwork).
+  const plat = (id: string | null) => {
+    if (!id) return null;
+    const c = profils.get(id)?.canal_paie;
+    return (c === "ruul" || c === "mellow" ? c : "upwork") as QuestionLue["plateforme"];
+  };
   const lues: QuestionLue[] = [
     ...((cq.data ?? []) as { id: string; user_id: string | null; question: string; reponse: string | null; etat: string | null; source: string; slack_nom: string | null; created_at: string }[])
       .filter((q) => (q.question ?? "").trim().length >= 4)
@@ -2420,7 +2425,7 @@ async function entrainementRegrouper(db: Db) {
     ...((sd.data ?? []) as { id: string; poster_id: string | null; texte: string; bot_reponse: string | null; niveau: string | null; plateforme: string | null; source: string; cree_at: string; regle: string | null; slack_user: string | null; email_de: string | null }[])
       .map((d) => ({
         ref: `s:${d.id}`, texte: d.texte, reponse: d.bot_reponse, repondu: d.niveau === "bot" && !!d.bot_reponse && !d.bot_reponse.includes(TEXTE_ATTENTE),
-        plateforme: (d.plateforme === "ruul" ? "ruul" : d.plateforme === "upwork" ? "upwork" : plat(d.poster_id)) as QuestionLue["plateforme"],
+        plateforme: (d.plateforme === "ruul" || d.plateforme === "upwork" || d.plateforme === "mellow" ? d.plateforme : plat(d.poster_id)) as QuestionLue["plateforme"],
         source: d.source === "help" ? "Help" : d.source === "email" ? "Email" : "Slack", qui: (d.poster_id ? profils.get(d.poster_id)?.prenom : null) ?? d.slack_user ?? d.email_de ?? null,
         at: d.cree_at, regle: d.regle,
       })),

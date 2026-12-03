@@ -4,7 +4,7 @@ import { MemoryRouter } from "react-router-dom";
 import { beforeEach, describe, expect, it, vi } from "vitest";
 
 vi.mock("@/features/onboarding/maNiche", () => ({ useNicheComptePrincipal: () => null }));
-vi.mock("@/features/moteur/api", () => ({ enregistrerIdentiteRuul: vi.fn() }));
+vi.mock("@/features/moteur/api", () => ({ enregistrerIdentiteRuul: vi.fn(), invoke: vi.fn() }));
 vi.mock("@/features/onboarding/cinqEtapesApi", () => ({ lireMesDeclarations: vi.fn().mockResolvedValue([]) }));
 vi.mock("@/features/regles/api", () => ({ useRegles: () => ({ slack: null }) }));
 vi.mock("@/features/onboarding/BoutonDeclarer", () => ({ BoutonDeclarer: ({ libelle }: { libelle: string }) => <button type="button">{libelle}</button> }));
@@ -28,6 +28,7 @@ import {
   type MonMellow,
   numeroFiscal,
   type SuiviMellow,
+  type TextesMellowSetup,
 } from "./setup";
 
 const UUID = "00000000-0000-4000-8000-000000000001";
@@ -105,6 +106,22 @@ describe("03/12 : Mellow, le bloc « Get paid »", () => {
   it("un ancien posteur Ruul : la ligne d'excuse, une seule fois", () => {
     avec(<VueGetPaidMellow m={{ ...base, ancienRuul: true }} />);
     expect(screen.getAllByText("We moved payments from Ruul to Mellow — sorry for the extra step.")).toHaveLength(1);
+  });
+
+  it("03/12 : traduit par le serveur (langue du posteur) : ses textes, {email} et la ligne fiscale traduite", () => {
+    const hu: TextesMellowSetup = {
+      excuse: "Ruul helyett Mellow.", titre: "A fizetéshez állítsd be a Mellow-t:", invitation: "Nyisd meg a Mellow meghívóját ({email}).",
+      invitationSansEmail: "Nyisd meg a Mellow meghívóját.", pasDEmail: "Nincs email? my.mellow.io", profil: "Töltsd ki a profilodat.",
+      fiscalPays: "Adószámod: {ligne}.", carte: "Add hozzá a Visa vagy Mastercard kártyádat.", paie: "Minden hétfőn fizetünk a Mellow-n keresztül.",
+      limite: "Semmi sem vész el.", probleme: "Problémám van a Mellow-val", ouvrir: "Mellow megnyitása", pret: "✅ Kész.",
+      fiscal: "Magyarország: adóazonosító jel (10 számjegy)",
+    };
+    avec(<VueGetPaidMellow m={base} textes={hu} />);
+    expect(screen.getByText("A fizetéshez állítsd be a Mellow-t:")).toBeTruthy();
+    expect(screen.getByText("Nyisd meg a Mellow meghívóját (alex@example.com).")).toBeTruthy();
+    expect(screen.getByTestId("mellow-fiscal").textContent).toBe("Adószámod: Magyarország: adóazonosító jel (10 számjegy).");
+    expect(screen.getByTestId("ouvrir-mellow").textContent).toBe("Mellow megnyitása");
+    expect(document.body.textContent).not.toMatch(/To get paid|\{email\}|\{ligne\}/);
   });
 
   it("prêt : « You're all set »", () => {

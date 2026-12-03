@@ -27,6 +27,7 @@ import {
   lireNiveaux,
   lireSupport,
   type LigneSupport,
+  type Plateforme,
   type TypeDemande,
   versOfficielles,
 } from "./api";
@@ -141,7 +142,7 @@ function PanneauDetail({ d, rafraichir, onFini }: { d: DetailSupport; rafraichir
   const { t } = useTranslation();
   const [texte, setTexte] = React.useState(d.brouillon ?? "");
   const [officielle, setOfficielle] = React.useState(false);
-  const [portee, setPortee] = React.useState<"tous" | "ruul" | "upwork">(d.plateforme);
+  const [portee, setPortee] = React.useState<"tous" | Plateforme>(d.plateforme);
   const [categorie, setCategorie] = React.useState<string>(d.categorie ?? "autre");
   const [capture, setCapture] = React.useState<string | null>(null);
 
@@ -213,6 +214,7 @@ function PanneauDetail({ d, rafraichir, onFini }: { d: DetailSupport; rafraichir
                 <option value="tous">{t(`${A}.portee`)} : {t(`${A}.porteeTous`)}</option>
                 <option value="ruul">{t(`${A}.portee`)} : Ruul</option>
                 <option value="upwork">{t(`${A}.portee`)} : Upwork</option>
+                <option value="mellow">{t(`${A}.portee`)} : Mellow</option>
               </select>
               <select aria-label={t(`${A}.filtres.categorie`)} className="h-8 rounded-md border bg-background px-2" value={categorie} onChange={(e) => setCategorie(e.target.value)}>
                 {CATEGORIES.map((c) => <option key={c} value={c}>{t(`${H}.categories.${cleCategorie(c, d.plateforme)}`)}</option>)}

@@ -36,6 +36,7 @@ import { decrireCapture } from "../_shared/gemini.ts";
 import { json, messageErreur, secretCron, secretCronConnu, serviceClient } from "../_shared/supabase.ts";
 import { bloquer, PAUSE } from "../_shared/pause.ts";
 import { niveauQuestionPersonnelle, parleDeLAutrePlateforme, questionPersonnelle, texteRenvoiHelp } from "../_shared/support.ts";
+import { plateformeDuSalon as plateformeSalon, type PlateformePaie, SALON_PAIE_MELLOW_ID, SALON_PAIE_RUUL_ID } from "../_shared/salons_slack.ts";
 
 const OS_URL = "https://sophia-marketing-orga.vercel.app";
 
@@ -186,7 +187,7 @@ async function traiter(ev0: EvenementSlack, botUserId: string | null): Promise<v
   const reglages = await chargerReglagesFaq(db);
 
   const admins = new Set(Object.keys(ADMINS_SLACK));
-  // 11/11 (0671) : #posting-help, #ruul-posters et #upwork-posters passent par le même bot
+  // 11/11 (0671) : #posting-help, #mellow-posters (ex-#ruul-posters, même id) et #upwork-posters passent par le même bot
   // quand l'interrupteur support_slack_salons est sur on.
   const salons = await salonsSupport(db);
   const canaux = [...reglages.canaux_slack, ...salons];
@@ -203,14 +204,16 @@ async function traiter(ev0: EvenementSlack, botUserId: string | null): Promise<v
   // 13/11 (refonte, un seul cerveau) : un posteur (ni admin ni HM) passe par le cerveau du support
   // (page Contrôle) ; l'ancien bot FAQ ne garde que les HM.
   if (!admins.has(tri.auteur) && !managers.has(tri.auteur)) {
+    // 03/12 : dans le salon de paie (Mellow et Ruul US), la plateforme suit le canal de paie du posteur.
+    const plateforme = await plateformeDuMessage(db, tri.canal, tri.auteur);
     try {
       if (tri.cas === "suite") {
         // 21/11 (Max) : le bot répond aussi dans le fil ; l'auteur et le ts servent quand le fil n'est pas une demande suivie.
         const nom = token ? await nomSlack(token, tri.auteur) : null;
-        await appelSupport({ action: "slack_suite", canal: tri.canal, parent_ts: tri.parentTs, ts: tri.ts, auteur: tri.auteur, nom, texte: tri.texte, plateforme: plateformeDuSalon(tri.canal) });
+        await appelSupport({ action: "slack_suite", canal: tri.canal, parent_ts: tri.parentTs, ts: tri.ts, auteur: tri.auteur, nom, texte: tri.texte, plateforme });
       } else {
         const nom = token ? await nomSlack(token, tri.auteur) : null;
-        await appelSupport({ action: "slack_message", canal: tri.canal, ts: tri.ts, auteur: tri.auteur, texte: tri.texte, nom, plateforme: plateformeDuSalon(tri.canal) });
+        await appelSupport({ action: "slack_message", canal: tri.canal, ts: tri.ts, auteur: tri.auteur, texte: tri.texte, nom, plateforme });
       }
     } catch (e) {
       console.error("[slack-faq] support", messageErreur(e));
@@ -237,7 +240,7 @@ async function traiter(ev0: EvenementSlack, botUserId: string | null): Promise<v
       const { data: aj, error: e } = await db.rpc("support_ajouter", {
         p: {
           poster_id: posterId, type: n.categorie === "paiement" ? "probleme" : "question", categorie: n.categorie, texte: tri.texte,
-          source: "slack_salon", escalader: true, plateforme: plateformeDuSalon(tri.canal), bot_reponse: texteRenvoiHelp(OS_URL),
+          source: "slack_salon", escalader: true, plateforme: await plateformeDuMessage(db, tri.canal, tri.auteur), bot_reponse: texteRenvoiHelp(OS_URL),
           bot_decision: "renvoi_help", slack_canal: tri.canal, slack_ts: tri.ts, slack_user: nom ?? tri.auteur,
         },
       });
@@ -274,11 +277,24 @@ async function salonsSupport(db: Db): Promise<string[]> {
   return Array.isArray(v.support_salons) ? v.support_salons.map(String) : [];
 }
 
-/** #ruul-posters → Ruul ; #upwork-posters → Upwork ; #posting-help → tous. */
+/**
+ * #upwork-posters → Upwork ; #posting-help → tous (null). Le salon de paie #mellow-posters (ex-#ruul-posters, même id,
+ * _shared/salons_slack.ts) sert les posteurs Mellow et les posteurs Ruul (US) : la base de l'ancien bot y reste Ruul.
+ */
 function plateformeDuSalon(canal: string): "ruul" | "upwork" | null {
-  if (canal === "C0CA5SH59N0") return "ruul";
-  if (canal === "C0CG13NM2HM") return "upwork";
-  return null;
+  const p = plateformeSalon(canal);
+  return p === "mellow" ? "ruul" : p;
+}
+
+/** 03/12 : la plateforme d'un message d'un posteur : le salon de paie suit son canal de paie (mellow → Mellow). */
+async function plateformeDuMessage(db: Db, canal: string, slackUserId: string): Promise<PlateformePaie | null> {
+  if (canal !== SALON_PAIE_RUUL_ID && canal !== SALON_PAIE_MELLOW_ID) return plateformeSalon(canal);
+  try {
+    const { data } = await db.from("profiles").select("canal_paie").eq("slack_user_id", slackUserId).limit(1).maybeSingle();
+    return plateformeSalon(canal, (data as { canal_paie?: string | null } | null)?.canal_paie ?? null);
+  } catch {
+    return plateformeSalon(canal);
+  }
 }
 
 async function repondre(
@@ -342,7 +358,7 @@ async function repondre(
     }
   }
   if (modeSituations === "test") sit = await situation;
-  // 0671 : dans #ruul-posters, jamais Upwork ; dans #upwork-posters, jamais Ruul (la question va à l'équipe).
+  // 0671 : dans #mellow-posters (ex-#ruul-posters), jamais Upwork ; dans #upwork-posters, jamais Ruul (la question va à l'équipe).
   if (support && r?.decision === "repondu" && parleDeLAutrePlateforme(r.reponse, support)) {
     r = { ...r, decision: "inconnu", reponse: "" };
   }

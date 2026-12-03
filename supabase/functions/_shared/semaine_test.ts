@@ -57,6 +57,13 @@ Deno.test("ce qui manque : la 1re étape pas faite", () => {
     "check that your TikTok account is exactly @ana.pt (we can't find it); if not, reply with your exact @",
   );
   assertEquals(ceQuiManqueRecrue(etatsAccueil(r({ abonnements: 3 }), D), o), "follow 2 more accounts");
+  // 2/12 : compte TikTok inconnu (relevé illisible) : jamais « create your TikTok account ».
+  const inconnu = r({ tiktok_existe: null, tiktok_vu_at: null, warmup_started_at: null });
+  assertEquals(ceQuiManqueRecrue(etatsAccueil(inconnu, D), { ...o, tiktokExiste: null }), 'click "Start warmup" on your dashboard, then follow 5 accounts');
+  assertEquals(
+    ceQuiManqueRecrue(etatsAccueil(r({ tiktok_existe: false, warmup_started_at: null }), D), { ...o, tiktokExiste: false }),
+    "create your TikTok account @ana.pt",
+  );
 });
 
 Deno.test("jeudi : sous 6 posts avec lien (compte par compte, aujourd'hui inclus), le jeudi, une fois", () => {

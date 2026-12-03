@@ -1,0 +1,57 @@
+{
+  "source_id": "cs-o293",
+  "type_bleo": "declinaison",
+  "parent_contenu_id": "94c54111-399b-4fb2-ae43-9b2070389a96",
+  "titre": "the invisible habits of the smartest girl in class #studytok #studytips #school",
+  "musique_titre": "Dreamin'",
+  "musique_url": "https://www.tiktok.com/music/dreamin-6720081936129198081",
+  "inspirations": [
+    "94c54111-399b-4fb2-ae43-9b2070389a96"
+  ],
+  "notes": "Déclinaison G2 de 94c54111 (génération 1, issu de notre cs-o189), ligne 1 de la boîte, 2e déclinaison de la famille. Accroche reformulée, différente de cs-o268. Habitudes neuves, aucune du parent, de cs-o189, cs-o205, cs-o218 ni cs-o268. Angle par défaut. Le label sert Sophia (20/11) : texte de base sans appli, une seule slide avec texte_sophia (« a micro-learning app like the Sophia app », culture générale, jamais de révision), sur un item de pause ou d'habitude, sur une photo sans personne. Angle de placement du label (ROUTINE §1.4, 30/11) appliqué à la slide Sophia. Images de toute la banque, son alterné.",
+  "slides": [
+    {
+      "position": 1,
+      "media_id": "60bc84ba",
+      "texte_overlay": "the invisible habits\nof the smartest girl in class",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/1.jpg"
+    },
+    {
+      "position": 2,
+      "media_id": "c901bc5b",
+      "texte_overlay": "she reads the textbook's chapter summary first.\nthen the lesson has a map.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/2.jpg"
+    },
+    {
+      "position": 3,
+      "media_id": "7571049f",
+      "texte_overlay": "she keeps her old tests in one folder.\nher best revision sheet.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/3.jpg"
+    },
+    {
+      "position": 4,
+      "media_id": "7e6cb5d7",
+      "texte_overlay": "she writes \"why?\" next to every rule.\nand finds out.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/4.jpg"
+    },
+    {
+      "position": 5,
+      "media_id": "20e4e280",
+      "texte_overlay": "she never leaves homework for the morning.\nmornings are for breakfast.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/5.jpg"
+    },
+    {
+      "position": 6,
+      "media_id": "f19e20a2",
+      "texte_overlay": "she learns things nobody asked her to.\nhistory, art, science, a little every day.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/6.jpg",
+      "texte_sophia": "she learns things nobody asked her to,\na little every day on a micro-learning app\nlike the Sophia app."
+    },
+    {
+      "position": 7,
+      "media_id": "00ba245c",
+      "texte_overlay": "she rests on purpose.\nnot just when she's exhausted.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/7.jpg"
+    }
+  ]
+}

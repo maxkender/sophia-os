@@ -1,0 +1,69 @@
+{
+ "source_id": "am-o554",
+ "type_bleo": "declinaison",
+ "parent_contenu_id": "c353063b-6678-4ac5-bc8b-b0670f50f3d8",
+ "titre": "Si tu manques de discipline, lis ceci #discipline #homme #motivation #habitudes #mental",
+ "musique_titre": "i dont like sand",
+ "musique_url": "https://www.tiktok.com/music/i-dont-like-sand-7504007316666993430",
+ "inspirations": [
+  "c353063b-6678-4ac5-bc8b-b0670f50f3d8"
+ ],
+ "notes": "cta A. CTA : A = conseil « use a micro-learning app like the Sophia app », dernier item ; B = 1re personne, dernier item ; C = un item parmi d'autres au milieu, « on the Sophia app ». BLEO, 03/12. Déclinaison G1 de la ligne 72 de la boîte (parent c353063b, @infinitydream7). Accroche du parent mot pour mot. Même format : une phrase par slide, en français (langue_source du parent). Items neufs, aucun du parent. reference_url du parent (1 à 9) vérifiées en 200. Toute la banque, sans tri de fond (Adrien, 17/11) ; images neuves (aucune déjà livrée par le podz, aucune partagée avec un autre post du jour) ; slide Sophia sans personne.  Angle de placement du label (node ../angle.mjs, 03/12) appliqué à la slide Sophia — habitudes/transformation : apprendre, une des habitudes qui le changent.",
+ "slides": [
+  {
+   "position": 1,
+   "media_id": "ac217571",
+   "texte_overlay": "Si tu manques de discipline,\nlis ceci",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7597221515926588694/1.jpg"
+  },
+  {
+   "position": 2,
+   "media_id": "2b3d8b08",
+   "texte_overlay": "1. La motivation arrive après l'action. Jamais avant.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7597221515926588694/2.jpg"
+  },
+  {
+   "position": 3,
+   "media_id": "28efdf54",
+   "texte_overlay": "2. Ton téléphone décide de ta journée si tu le laisses faire.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7597221515926588694/3.jpg"
+  },
+  {
+   "position": 4,
+   "media_id": "a77ee849",
+   "texte_overlay": "3. Les jours sans envie sont ceux qui comptent.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7597221515926588694/4.jpg"
+  },
+  {
+   "position": 5,
+   "media_id": "18e05388",
+   "texte_overlay": "4. Écris trois tâches. Fais la plus dure d'abord.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7597221515926588694/5.jpg"
+  },
+  {
+   "position": 6,
+   "media_id": "fa7f3a48",
+   "texte_overlay": "5. Ce que tu manges le midi décide de ton après-midi.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7597221515926588694/6.jpg"
+  },
+  {
+   "position": 7,
+   "media_id": "673a7d9c",
+   "texte_overlay": "6. Apprends un peu chaque jour. C'est l'habitude qui change un homme.",
+   "texte_sophia": "6. Apprends un peu chaque jour sur une appli comme l'appli Sophia. C'est l'habitude qui change un homme.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7597221515926588694/7.jpg"
+  },
+  {
+   "position": 8,
+   "media_id": "91389a23",
+   "texte_overlay": "7. Couche-toi à la même heure. Tout part de là.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7597221515926588694/8.jpg"
+  },
+  {
+   "position": 9,
+   "media_id": "192c13b5",
+   "texte_overlay": "8. Personne ne viendra te pousser. Tant mieux.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7597221515926588694/9.jpg"
+  }
+ ]
+}

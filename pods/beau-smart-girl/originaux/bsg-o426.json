@@ -1,0 +1,57 @@
+{
+  "source_id": "bsg-o426",
+  "type_bleo": "declinaison",
+  "parent_contenu_id": "81f78550-708e-42d4-b952-dc6240210131",
+  "titre": "5 petites habitudes pour avoir une vie sociale plus riche #amitie #pourtoi",
+  "musique_titre": "effycore",
+  "musique_url": "https://www.tiktok.com/music/effycore-7668805365308114961",
+  "inspirations": [
+    "81f78550-708e-42d4-b952-dc6240210131"
+  ],
+  "notes": "G2, déclinaison de 81f78550 (« how to improve your social life », G1 gagnante, génération 1 en français ; meilleur passage tr 5,2 k vues, r 3,88), en français, 1re déclinaison. Accroche reformulée : « 5 petites habitudes pour avoir une vie sociale plus riche ». cta A. Habitudes neuves (rien du parent). Routine du 3/12 sur BLEO (par_jour 18 ; angle de placement du label lu avec node ../angle.mjs et appliqué à la slide Sophia ; toute la banque d'images, slide Sophia jamais sur une personne reconnaissable ni sur une appli concurrente ; son en rotation ; validation automatique à 1 h, donc aperçus relus avant dépôt). Jauge : 5 full tests et 13 déclinaisons ; seules les lignes 1 à 5 de la boîte se déclinent, donc 5 déclinaisons et 13 full tests. Lignes sautées : 6, 14 (« backed by science »), 7 et 9 (accroches de plus de 120 caractères), 8 (accroche exigée bancale), 10 (« tinas ai »), 11 (« neurosciences »), 12 (« je notes »), 13 (« ge things »), 15 (« enterimarnt »), 16 (« other then »).",
+  "slides": [
+    {
+      "position": 1,
+      "media_id": "c85219f6",
+      "texte_overlay": "5 petites habitudes\npour avoir une vie sociale plus riche",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    },
+    {
+      "position": 2,
+      "media_id": "c4de80c4",
+      "texte_overlay": "1. proposer un rendez-vous précis\n\n« jeudi, 18 h, ce café ».\nplus de « on se fait un truc ».",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    },
+    {
+      "position": 3,
+      "media_id": "a1a597cf",
+      "texte_overlay": "2. inviter chez soi\n\nun thé, des biscuits.\npas besoin d'un grand dîner.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    },
+    {
+      "position": 4,
+      "media_id": "92ff9cfd",
+      "texte_overlay": "3. présenter ses amis entre eux\n\nles cercles se mélangent,\nles soirées s'agrandissent.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    },
+    {
+      "position": 5,
+      "media_id": "b8a3701a",
+      "texte_overlay": "4. envoyer un message sans raison\n\n« j'ai pensé à toi en voyant ça ».",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    },
+    {
+      "position": 6,
+      "media_id": "5162c159",
+      "texte_overlay": "5. avoir toujours quelque chose à raconter\n\navant, je ne savais jamais quoi dire.\nmaintenant, j'apprends un truc sur le monde chaque matin. et les conversations viennent toutes seules.",
+      "texte_sophia": "5. avoir toujours quelque chose à raconter\n\navant, je ne savais jamais quoi dire.\nmaintenant, j'ouvre l'appli Sophia chaque matin. et les conversations viennent toutes seules.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    },
+    {
+      "position": 7,
+      "media_id": "1e7ec549",
+      "texte_overlay": "garde-la pour la nouvelle année.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    }
+  ]
+}

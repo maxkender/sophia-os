@@ -7,7 +7,9 @@
     "it": "correnti artistiche che ti aprono gli occhi",
     "sv": "stilar i konsten som ändrade hur du ser",
     "ro": "curente din artă care îți schimbă privirea",
-    "hu": "művészeti stílusok, amik után más szemmel nézel"
+    "hu": "művészeti stílusok, amik után más szemmel nézel",
+    "fr": "courants de l'art qui changent ton regard",
+    "tr": "bakış açını yeniden kuran sanat akımları"
   },
   "legendes": {
     "en": "every painting in a museum belongs to a movement. once u know them, museums make sense.\n\nthe early movements, the modern ones, art after 1945, art from beyond europe and the techniques behind it all.\n\npick one and look up three paintings from it tonight.\n\nsave this for ur next museum trip.\n\n#arthistory #art #learning #curiosity #studytok",
@@ -15,7 +17,9 @@
     "it": "ogni quadro in un museo appartiene a una corrente. quando le conosci, i musei acquistano senso.\n\nle prime correnti, quelle moderne, l'arte dopo il 1945, l'arte oltre l'europa e le tecniche dietro a tutto.\n\nscegline una e cerca tre quadri stasera.\n\nsalvalo per la tua prossima visita al museo.\n\n#arthistory #art #learning #curiosity #studytok #storiadellarte #arte #perte",
     "sv": "varje målning på ett museum hör till en konstriktning. när du väl kan dem går museer ihop.\n\nde tidiga riktningarna, de moderna, konsten efter 1945, konst från utanför europa och teknikerna bakom alltihop.\n\nvälj en och kolla upp tre målningar från den i kväll.\n\nspara det här till nästa museibesök.\n\n#konsthistoria #konst #learning #studytok #fördig",
     "ro": "fiecare tablou dintr-un muzeu aparține unui curent. odată ce le știi, muzeele încep să aibă sens.\n\nprimele curente, cele moderne, arta de după 1945, arta de dincolo de europa și tehnicile din spatele tuturor.\n\nalege unul și caută diseară trei tablouri din el.\n\nsalvează asta pt următoarea vizită la muzeu.\n\n#studytok #learning #istoriaartei #arta #romania",
-    "hu": "a múzeum minden festménye egy irányzathoz tartozik. ha ismered őket, a múzeumoknak értelmük lesz.\n\na korai irányzatok, a modernek, a művészet 1945 után, a művészet európán túl és a technikák mögötte.\n\nválassz egyet, és nézz meg belőle ma este három festményt.\n\nmentsd el a következő múzeumlátogatásra.\n\n#művészettörténet #művészet #magyartiktok #studytok #learning"
+    "hu": "a múzeum minden festménye egy irányzathoz tartozik. ha ismered őket, a múzeumoknak értelmük lesz.\n\na korai irányzatok, a modernek, a művészet 1945 után, a művészet európán túl és a technikák mögötte.\n\nválassz egyet, és nézz meg belőle ma este három festményt.\n\nmentsd el a következő múzeumlátogatásra.\n\n#művészettörténet #művészet #magyartiktok #studytok #learning",
+    "fr": "chaque tableau dans un musée appartient à un courant. une fois que tu les connais, les musées prennent tout leur sens.\n\nles premiers courants, les modernes, l'art après 1945, l'art hors d'europe et les techniques derrière tout ça.\n\nchoisis-en un et cherche trois tableaux de ce courant ce soir.\n\nenregistre ça pour ta prochaine sortie au musée.\n\n#histoiredelart #art #apprendresurtiktok #studytok #learning",
+    "tr": "müzedeki her tablo bir akıma ait. onları tanıyınca müzeler anlam kazanıyor.\n\nilk akımlar, modern olanlar, 1945 sonrası sanat, avrupa dışından sanat ve hepsinin arkasındaki teknikler.\n\nbirini seç ve bu gece o akımdan üç tabloya bak.\n\nbir sonraki müze gezin için kaydet.\n\n#studytok #learning #sanattarihi #sanat #keşfet"
   },
   "musique": {
     "titre": "original sound - starxedittt",
@@ -67,6 +71,14 @@
       "hu": {
         "titre": "művészeti stílusok:\nmás szemmel nézel",
         "sous_titre": "végre érted a múzeumokat"
+      },
+      "fr": {
+        "titre": "courants de l'art qui\nchangent ton regard",
+        "sous_titre": "les musées auront du sens"
+      },
+      "tr": {
+        "titre": "bakış açını yeniden\nkuran sanat akımları",
+        "sous_titre": "müzeler anlam kazanacak"
       }
     },
     {
@@ -159,6 +171,36 @@
           "Romantika",
           "Realizmus",
           "A preraffaeliták"
+        ]
+      },
+      "fr": {
+        "titre": "Premiers courants",
+        "sujets": [
+          "Art byzantin",
+          "Art gothique",
+          "Renaissance",
+          "Maniérisme",
+          "Baroque",
+          "Rococo",
+          "Néoclassicisme",
+          "Romantisme",
+          "Réalisme",
+          "Préraphaélites"
+        ]
+      },
+      "tr": {
+        "titre": "İlk akımlar",
+        "sujets": [
+          "Bizans sanatı",
+          "Gotik sanat",
+          "Rönesans",
+          "Maniyerizm",
+          "Barok",
+          "Rokoko",
+          "Neoklasisizm",
+          "Romantizm",
+          "Realizm",
+          "Prerafaelitler"
         ]
       }
     },
@@ -259,6 +301,38 @@
           "Szürrealizmus",
           "De Stijl"
         ]
+      },
+      "fr": {
+        "titre": "Courants modernes",
+        "sujets": [
+          "Impressionnisme",
+          "Postimpressionnisme",
+          "Pointillisme",
+          "Art nouveau",
+          "Fauvisme",
+          "Expressionnisme",
+          "Cubisme",
+          "Futurisme",
+          "Dada",
+          "Surréalisme",
+          "De Stijl"
+        ]
+      },
+      "tr": {
+        "titre": "Modern akımlar",
+        "sujets": [
+          "İzlenimcilik",
+          "Postempresyonizm",
+          "Noktacılık",
+          "Art nouveau",
+          "Fovizm",
+          "Dışavurumculuk",
+          "Kübizm",
+          "Fütürizm",
+          "Dada",
+          "Gerçeküstücülük",
+          "De Stijl"
+        ]
       }
     },
     {
@@ -303,6 +377,20 @@
         "paragraphes": [
           "mielőtt lemegyek egy nyúlüregbe, megcsinálom a 10 perces leckét a Sophia appban. napi egy rövid lecke: történelem, filozófia, tudomány, geopolitika, irodalom, közgazdaságtan.",
           "mindegyiket igazi professzorok írják, és a végén van egy kis kvíz. sokkal jobbak lettek a múzeumlátogatásaim."
+        ]
+      },
+      "fr": {
+        "titre": "ce que je lis d'abord",
+        "paragraphes": [
+          "avant de tomber dans un rabbit hole, je fais la leçon de 10 minutes sur Sophia. une courte leçon par jour: histoire, philosophie, sciences, géopolitique, littérature, économie.",
+          "chacune est écrite par de vrais profs et finit par un petit quiz. depuis, mes sorties au musée sont tellement mieux."
+        ]
+      },
+      "tr": {
+        "titre": "önce okuduğum şey",
+        "paragraphes": [
+          "bir tavşan deliğine dalmadan önce Sophia'da 10 dakikalık dersimi yapıyorum. günde kısa bir ders: tarih, felsefe, bilim, jeopolitik, edebiyat, ekonomi.",
+          "her birini gerçek profesörler yazıyor ve sonunda küçük bir quiz var. müze gezilerim artık çok daha güzel."
         ]
       }
     },
@@ -397,6 +485,36 @@
           "Performansz",
           "Videóművészet"
         ]
+      },
+      "fr": {
+        "titre": "Après 1945",
+        "sujets": [
+          "Expressionnisme abstrait",
+          "Pop art",
+          "Minimalisme",
+          "Op art",
+          "Art conceptuel",
+          "Land art",
+          "Photoréalisme",
+          "Art urbain",
+          "Performance",
+          "Art vidéo"
+        ]
+      },
+      "tr": {
+        "titre": "1945 sonrası",
+        "sujets": [
+          "Soyut dışavurumculuk",
+          "Pop art",
+          "Minimalizm",
+          "Op art",
+          "Kavramsal sanat",
+          "Yeryüzü sanatı",
+          "Fotogerçekçilik",
+          "Sokak sanatı",
+          "Performans sanatı",
+          "Video sanatı"
+        ]
       }
     },
     {
@@ -489,6 +607,36 @@
           "A harlemi reneszánsz",
           "Gond művészet",
           "Haiti naiv festészet"
+        ]
+      },
+      "fr": {
+        "titre": "Hors d'Europe",
+        "sujets": [
+          "Ukiyo-e",
+          "Peinture à l'encre chinoise",
+          "Miniatures mogholes",
+          "Miniatures persanes",
+          "Art géométrique islamique",
+          "Peinture aborigène à points",
+          "Muralisme mexicain",
+          "Renaissance de Harlem",
+          "Art gond",
+          "Peinture naïve haïtienne"
+        ]
+      },
+      "tr": {
+        "titre": "Avrupa'nın ötesinde",
+        "sujets": [
+          "Ukiyo-e",
+          "Çin mürekkep resmi",
+          "Babür minyatürleri",
+          "İran minyatürleri",
+          "İslam geometrik sanatı",
+          "Aborjin nokta resmi",
+          "Meksika muralizmi",
+          "Harlem Rönesansı",
+          "Gond sanatı",
+          "Haiti naif resmi"
         ]
       }
     },
@@ -589,6 +737,38 @@
           "Kollázs",
           "Ready-made"
         ]
+      },
+      "fr": {
+        "titre": "Techniques",
+        "sujets": [
+          "Clair-obscur",
+          "Sfumato",
+          "Perspective linéaire",
+          "Fresque",
+          "Tempera",
+          "Glacis",
+          "Empâtement",
+          "Trompe-l'œil",
+          "Grisaille",
+          "Collage",
+          "Ready-made"
+        ]
+      },
+      "tr": {
+        "titre": "Teknikler",
+        "sujets": [
+          "Chiaroscuro",
+          "Sfumato",
+          "Doğrusal perspektif",
+          "Fresk",
+          "Tempera",
+          "Yağlı boyada sırlama",
+          "Empasto",
+          "Trompe-l'œil",
+          "Grisaille",
+          "Kolaj",
+          "Hazır nesne"
+        ]
       }
     },
     {
@@ -616,6 +796,14 @@
       "hu": {
         "texte": "mentsd el, és válassz ki egyet, amivel kezdesz. keress tőle három festményt, és figyeld meg, mi bennük a közös.",
         "gras": "VAGY.. sétálj el tovább a festmények mellett úgy, hogy nem is látod őket."
+      },
+      "fr": {
+        "texte": "enregistre ça, puis choisis par lequel commencer. trouve trois tableaux et repère ce qu'ils ont en commun.",
+        "gras": "OU.. continue de passer devant les tableaux sans les voir."
+      },
+      "tr": {
+        "texte": "bunu kaydet ve başlamak için birini seç. o akımdan üç tablo bul ve ortak noktalarını yakala.",
+        "gras": "YA DA.. tabloları görmeden önlerinden geçip dur."
       }
     }
   ]

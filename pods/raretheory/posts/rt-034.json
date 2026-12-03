@@ -7,7 +7,9 @@
     "it": "invenzioni con storie di origine assurde",
     "sv": "saker som uppfanns på galna sätt",
     "ro": "invenții cu începuturi de-a dreptul nebune",
-    "hu": "találmányok őrült eredettörténettel"
+    "hu": "elég őrült eredetű találmányok",
+    "fr": "inventions à l'origine complètement folle",
+    "tr": "çıkış hikâyesi çılgın olan icatlar"
   },
   "legendes": {
     "en": "half the things u use every day were invented by accident, by someone nobody remembers.\n\nhappy accidents, everyday objects, inventions that changed everything, machines way ahead of their time and the inventors worth knowing.\n\npick one and look up its story.\n\nsave this for ur next fun fact.\n\n#inventions #history #learning #curiosity #studytok",
@@ -15,7 +17,9 @@
     "it": "metà delle cose che usi ogni giorno sono state inventate per caso, da qualcuno che nessuno ricorda.\n\nincidenti fortunati, oggetti di tutti i giorni, invenzioni che hanno cambiato tutto, macchine molto avanti per i loro tempi e gli inventori da conoscere.\n\nscegline una e cerca la sua storia.\n\nsalvalo per la tua prossima curiosità.\n\n#inventions #history #learning #curiosity #studytok #invenzioni #storia #perte",
     "sv": "hälften av sakerna du använder varje dag uppfanns av en slump, av någon som ingen minns.\n\nlyckliga slumpar, vardagsprylar, uppfinningar som ändrade allt, maskiner långt före sin tid och uppfinnarna som är värda att känna till.\n\nvälj en och kolla upp historien bakom.\n\nspara det här till nästa fun fact.\n\n#uppfinningar #historia #learning #studytok #fördig",
     "ro": "jumătate din lucrurile pe care le folosești zilnic au fost inventate din greșeală, de cineva de care nu-și amintește nimeni.\n\naccidente fericite, obiecte de zi cu zi, invenții care au schimbat totul, mașinării mult înaintea vremii lor și inventatorii care merită știuți.\n\nalege una și caută-i povestea.\n\nsalvează asta pt următoarea ta curiozitate.\n\n#studytok #learning #inventii #curiozitati #romania",
-    "hu": "a dolgok felét, amiket minden nap használsz, véletlenül találta fel valaki, akire senki nem emlékszik.\n\nszerencsés véletlenek, hétköznapi tárgyak, találmányok, amik mindent megváltoztattak, gépek, amik messze megelőzték a korukat, és feltalálók, akiket érdemes ismerni.\n\nválassz egyet, és nézz utána a történetének.\n\nmentsd el a következő fun factedhez.\n\n#találmányok #történelem #magyartiktok #studytok #learning"
+    "hu": "a dolgok felét, amiket minden nap használsz, véletlenül találta fel valaki, akire senki nem emlékszik.\n\nszerencsés véletlenek, hétköznapi tárgyak, találmányok, amik mindent megváltoztattak, gépek, amik messze megelőzték a korukat, és feltalálók, akiket érdemes ismerni.\n\nválassz egyet, és nézz utána a történetének.\n\nmentsd el a következő fun factedhez.\n\n#találmányok #történelem #magyartiktok #studytok #learning",
+    "fr": "la moitié des trucs que t'utilises tous les jours ont été inventés par accident, par quelqu'un dont personne se souvient.\n\ndes heureux hasards, des objets du quotidien, des inventions qui ont tout changé, des machines très en avance sur leur temps et les inventeurs à connaître.\n\nchoisis-en une et cherche son histoire.\n\nenregistre ça pour ta prochaine anecdote.\n\n#inventions #histoire #apprendresurtiktok #studytok #learning",
+    "tr": "her gün kullandığın şeylerin yarısı, kimsenin hatırlamadığı biri tarafından tesadüfen icat edildi.\n\nmutlu tesadüfler, gündelik eşyalar, her şeyi değiştiren icatlar, zamanının çok ötesindeki makineler ve tanınmaya değer mucitler.\n\nbirini seç ve hikâyesine bak.\n\nbir sonraki ilginç bilgin için kaydet.\n\n#studytok #learning #icatlar #tarih #keşfet"
   },
   "musique": {
     "titre": "original sound - starxedittt",
@@ -65,8 +69,16 @@
         "sous_titre": "multe au fost accidente"
       },
       "hu": {
-        "titre": "találmányok őrült\neredettörténettel",
+        "titre": "elég őrült eredetű\ntalálmányok",
         "sous_titre": "a legtöbb véletlen volt"
+      },
+      "fr": {
+        "titre": "inventions à l'origine\ncomplètement folle",
+        "sous_titre": "souvent nées par accident"
+      },
+      "tr": {
+        "titre": "çıkış hikâyesi çılgın\nolan icatlar",
+        "sous_titre": "çoğu tesadüftü"
       }
     },
     {
@@ -159,6 +171,36 @@
           "A pillanatragasztó",
           "A rozsdamentes acél",
           "A szintetikus műanyag"
+        ]
+      },
+      "fr": {
+        "titre": "Heureux hasards",
+        "sujets": [
+          "Four à micro-ondes",
+          "Verre feuilleté",
+          "Caoutchouc vulcanisé",
+          "Mauvéine",
+          "Chips",
+          "Corn flakes",
+          "Saccharine",
+          "Superglue",
+          "Acier inoxydable",
+          "Plastique synthétique"
+        ]
+      },
+      "tr": {
+        "titre": "Mutlu tesadüfler",
+        "sujets": [
+          "Mikrodalga fırın",
+          "Emniyet camı",
+          "Vulkanize kauçuk",
+          "Movein boyası",
+          "Patates cipsi",
+          "Mısır gevreği",
+          "Sakarin",
+          "Süper yapıştırıcı",
+          "Paslanmaz çelik",
+          "Sentetik plastik"
         ]
       }
     },
@@ -265,6 +307,40 @@
           "Szappan",
           "Olló"
         ]
+      },
+      "fr": {
+        "titre": "Objets du quotidien",
+        "sujets": [
+          "Fourchette",
+          "Brosse à dents",
+          "Boutons",
+          "Fermetures éclair",
+          "Trombones",
+          "Crayon",
+          "Lunettes",
+          "Parapluies",
+          "Allumettes",
+          "Miroirs",
+          "Savon",
+          "Ciseaux"
+        ]
+      },
+      "tr": {
+        "titre": "Gündelik eşyalar",
+        "sujets": [
+          "Çatal",
+          "Diş fırçası",
+          "Düğmeler",
+          "Fermuarlar",
+          "Ataşlar",
+          "Kurşun kalem",
+          "Gözlük",
+          "Şemsiye",
+          "Kibrit",
+          "Ayna",
+          "Sabun",
+          "Makas"
+        ]
       }
     },
     {
@@ -309,6 +385,20 @@
         "paragraphes": [
           "ezeket a történeteket nem véletlenül találom meg. minden este csinálok egy rövid leckét a Sophia appban: történelem, filozófia, tudomány, geopolitika, irodalom, közgazdaságtan.",
           "igazi professzorok írják, és utána van egy kis kvíz. ez a napom legjobb 10 perce."
+        ]
+      },
+      "fr": {
+        "titre": "une leçon par soir",
+        "paragraphes": [
+          "je trouve pas ces histoires par hasard. chaque soir je fais une courte leçon sur Sophia: histoire, philosophie, sciences, géopolitique, littérature, économie.",
+          "elles sont écrites par de vrais profs, avec un petit quiz après. c'est les 10 meilleures minutes de ma journée."
+        ]
+      },
+      "tr": {
+        "titre": "her gece bir ders",
+        "paragraphes": [
+          "bu hikâyeleri tesadüfen bulmuyorum. her gece Sophia'da kısa bir ders yapıyorum: tarih, felsefe, bilim, jeopolitik, edebiyat, ekonomi.",
+          "dersleri gerçek profesörler yazıyor, sonunda da küçük bir quiz var. günümün en güzel 10 dakikası."
         ]
       }
     },
@@ -415,6 +505,40 @@
           "A hűtés",
           "Az internet"
         ]
+      },
+      "fr": {
+        "titre": "Ça a tout changé",
+        "sujets": [
+          "Roue",
+          "Écriture",
+          "Papier",
+          "Boussole",
+          "Imprimerie",
+          "Horloge mécanique",
+          "Machine à vapeur",
+          "Électricité",
+          "Téléphone",
+          "Ampoule électrique",
+          "Réfrigération",
+          "Internet"
+        ]
+      },
+      "tr": {
+        "titre": "Her şeyi değiştirenler",
+        "sujets": [
+          "Tekerlek",
+          "Yazı",
+          "Kâğıt",
+          "Pusula",
+          "Matbaa",
+          "Mekanik saat",
+          "Buhar makinesi",
+          "Elektrik",
+          "Telefon",
+          "Ampul",
+          "Soğutma",
+          "İnternet"
+        ]
       }
     },
     {
@@ -507,6 +631,36 @@
           "A Jacquard-szövőszék",
           "Babbage differenciagépe",
           "Ada Lovelace első programja"
+        ]
+      },
+      "fr": {
+        "titre": "En avance sur leur temps",
+        "sujets": [
+          "Machine d'Anticythère",
+          "Éolipyle de Héron",
+          "Béton romain",
+          "Acier de Damas",
+          "Horloge astronomique de Su Song",
+          "Automates d'al-Jazari",
+          "Machines volantes de Léonard",
+          "Métier Jacquard",
+          "Machine à différences de Babbage",
+          "Premier programme d'Ada Lovelace"
+        ]
+      },
+      "tr": {
+        "titre": "Zamanının çok ötesinde",
+        "sujets": [
+          "Antikythera düzeneği",
+          "Heron'un buhar makinesi",
+          "Roma betonu",
+          "Şam çeliği",
+          "Su Song'un saat kulesi",
+          "Cezeri'nin makineleri",
+          "Leonardo'nun uçan makineleri",
+          "Jakarlı dokuma tezgâhı",
+          "Babbage'ın fark makinesi",
+          "Ada Lovelace'ın ilk programı"
         ]
       }
     },
@@ -613,6 +767,40 @@
           "Thomas Edison",
           "Tim Berners-Lee"
         ]
+      },
+      "fr": {
+        "titre": "Inventeurs à connaître",
+        "sujets": [
+          "Gutenberg",
+          "Cai Lun",
+          "Nikola Tesla",
+          "Hedy Lamarr",
+          "Grace Hopper",
+          "Mary Anderson",
+          "Garrett Morgan",
+          "Margaret Knight",
+          "Josephine Cochrane",
+          "Alexander Graham Bell",
+          "Thomas Edison",
+          "Tim Berners-Lee"
+        ]
+      },
+      "tr": {
+        "titre": "Tanınmaya değer mucitler",
+        "sujets": [
+          "Johannes Gutenberg",
+          "Cai Lun",
+          "Nikola Tesla",
+          "Hedy Lamarr",
+          "Grace Hopper",
+          "Mary Anderson",
+          "Garrett Morgan",
+          "Margaret Knight",
+          "Josephine Cochrane",
+          "Alexander Graham Bell",
+          "Thomas Edison",
+          "Tim Berners-Lee"
+        ]
       }
     },
     {
@@ -635,11 +823,19 @@
       },
       "ro": {
         "texte": "salvează asta și alege una de căutat. află cine a făcut-o și ce încerca de fapt să facă.",
-        "gras": "SAU.. folosește în continuare lucruri fără să te întrebi de unde vin."
+        "gras": "SAU.. folosește lucruri fără să te întrebi vreodată de unde vin."
       },
       "hu": {
         "texte": "mentsd el, és válassz ki egyet, aminek utánanézel. derítsd ki, ki találta fel, és mit akart valójában.",
         "gras": "VAGY.. használd tovább a dolgokat úgy, hogy nem kérdezed meg, honnan jöttek."
+      },
+      "fr": {
+        "texte": "enregistre ça, puis choisis une invention à chercher. découvre qui l'a faite et ce que la personne voulait vraiment faire.",
+        "gras": "OU.. continue d'utiliser des trucs sans savoir d'où ils viennent."
+      },
+      "tr": {
+        "texte": "bunu kaydet ve araştırmak için birini seç. onu kimin yaptığını ve gerçekte ne amaçladığını öğren.",
+        "gras": "YA DA.. her şeyi nereden geldiğini sormadan kullanmaya devam et."
       }
     }
   ]

@@ -4,7 +4,9 @@ import {
   depuisAideSlack,
   ficheTexte,
   libelleCategorie,
+  nomPlateforme,
   parleDeLAutrePlateforme,
+  plateformeDe,
   niveauQuestionPersonnelle,
   questionPersonnelle,
   texteAlerteMax,
@@ -45,6 +47,20 @@ Deno.test("0671 : garde-fou Ruul / Upwork sur la réponse du bot", () => {
   assert(!parleDeLAutrePlateforme("You are paid every Monday via Ruul.", "ruul"));
   assert(parleDeLAutrePlateforme("Your Ruul invoice", "upwork"));
   assert(!parleDeLAutrePlateforme("Your milestone is funded on Monday.", "upwork"));
+});
+
+Deno.test("03/12 : un posteur Mellow : payé chaque lundi via Mellow, jamais Upwork ni Ruul", () => {
+  const f = ficheTexte({ nom: "Ana", plateforme: "mellow", manque: [], mellow: { invite_at: "2026-12-01T10:00:00Z", inscrit: true, pret: false } });
+  assertStringIncludes(f, "Mellow");
+  assertStringIncludes(f, "chaque lundi via Mellow");
+  assert(/JAMAIS d'Upwork ni de Ruul/.test(f));
+  assert(parleDeLAutrePlateforme("Check your Upwork milestone.", "mellow"));
+  assert(parleDeLAutrePlateforme("Finish your Ruul account.", "mellow"));
+  assert(!parleDeLAutrePlateforme("You're paid every Monday via Mellow.", "mellow"));
+  assertEquals(plateformeDe("mellow"), "mellow");
+  assertEquals(plateformeDe("ruul"), "ruul");
+  assertEquals(plateformeDe(null), "upwork");
+  assertEquals(nomPlateforme("mellow"), "Mellow");
 });
 
 Deno.test("0671 : question personnelle sur Slack → renvoi vers Help", () => {

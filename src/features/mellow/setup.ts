@@ -37,17 +37,12 @@ export interface MonMellow {
 
 export const LIEN_MELLOW = "https://my.mellow.io";
 
-/** Le lien d'inscription de l'invitation (sinon la page Mellow : même email, le compte se lie tout seul). */
-export function lienInscriptionMellow(companyId: string | null | undefined, freelancerUuid: string | null | undefined): string {
-  if (!companyId || !freelancerUuid) return LIEN_MELLOW;
-  const p = new URLSearchParams({
-    utm_source: "company_invite",
-    utm_medium: "invite",
-    invite_from: String(companyId),
-    hashtoken: freelancerUuid,
-    type: "freelancer-registration",
-  });
-  return `${LIEN_MELLOW}/registration/invite?${p.toString()}`;
+/**
+ * 04/12 : toujours la page de Mellow (connexion ou inscription). Le lien d'invitation construit avec freelancer_uuid
+ * renvoyait « User … was not found » chez Mellow : l'invitation se fait par l'email de Mellow.
+ */
+export function lienInscriptionMellow(_companyId?: string | null, _freelancerUuid?: string | null): string {
+  return LIEN_MELLOW;
 }
 
 export type EtapeMellow = "invitation" | "profil" | "carte";

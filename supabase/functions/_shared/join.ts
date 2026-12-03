@@ -48,14 +48,11 @@ export function canalPaieJoin(pays: string | null | undefined): CanalPaieJoin {
 /** L'inscription Mellow sans lien d'invitation personnel (s'inscrire avec le même email : le compte se relie seul). */
 export const LIEN_MELLOW = "https://my.mellow.io";
 /**
- * Le lien d'inscription Mellow d'un posteur invité (mellow_posteurs.freelancer_uuid) quand l'identifiant de la société
- * est connu (réglage `mellow`.company_id) ; sinon la page d'accueil de Mellow (s'inscrire avec le même email).
+ * 04/12 : toujours la page de Mellow (connexion ou inscription). Le lien d'invitation construit avec freelancer_uuid
+ * renvoyait « User … was not found » chez Mellow : l'invitation se fait par l'email de Mellow.
  */
-export function lienInscriptionMellow(companyId: string | null | undefined, freelancerUuid: string | null | undefined): string {
-  const c = String(companyId ?? "").trim();
-  const u = String(freelancerUuid ?? "").trim();
-  if (!c || !u) return LIEN_MELLOW;
-  return `https://my.mellow.io/registration/invite?utm_source=company_invite&utm_medium=invite&invite_from=${encodeURIComponent(c)}&hashtoken=${encodeURIComponent(u)}&type=freelancer-registration`;
+export function lienInscriptionMellow(_companyId?: string | null, _freelancerUuid?: string | null): string {
+  return LIEN_MELLOW;
 }
 /** Mellow refuse un email avec « + » ou « - » avant le @. */
 export function emailRefuseParMellow(email: string | null | undefined): boolean {

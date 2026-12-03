@@ -7,6 +7,8 @@ import {
   nePlusContacterEmail,
   permisApresArret,
   postersEnStop,
+  relancesBloquees,
+  relancesBloqueesContrat,
   stopDemande,
   stopDuContrat,
   typeUpworkPermisMalgreStop,
@@ -87,4 +89,23 @@ Deno.test("0797 : après l'arrêt, seul le message de fin passe", () => {
   assert(emailMessageFin(["x", "message_fin"]));
   assert(!emailMessageFin(["relance_kyc"]));
   assertEquals(emailMessageFin(null), false);
+});
+
+Deno.test("0913 : relances_bloquees lue par posteur et par contrat ; une panne ne bloque pas", async () => {
+  const db = {
+    rpc: (fn: string, args: Record<string, string>) =>
+      Promise.resolve({
+        data: fn === "relances_bloquees" && args.p_poster === "p1" ? "contrat Upwork terminé"
+          : fn === "relances_bloquees_contrat" && args.p_contrat === "C9" ? "profil désactivé"
+          : null,
+        error: null,
+      }),
+  };
+  assertEquals(await relancesBloquees(db, "p1"), "contrat Upwork terminé");
+  assertEquals(await relancesBloquees(db, "p2"), null);
+  assertEquals(await relancesBloquees(db, null), null);
+  assertEquals(await relancesBloqueesContrat(db, "C9"), "profil désactivé");
+  assertEquals(await relancesBloqueesContrat(db, "C1"), null);
+  const panne = { rpc: () => Promise.resolve({ data: null, error: { message: "panne" } }) };
+  assertEquals(await relancesBloquees(panne, "p1"), null);
 });

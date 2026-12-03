@@ -1,0 +1,812 @@
+{
+  "id": "hl-030",
+  "type_bleo": "declinaison",
+  "parent_contenu_id": "19a4be63-0b94-4259-a622-0383f3f40a27",
+  "source": {
+    "url": "https://www.tiktok.com/@highlevelgame_/photo/7686199268775939350",
+    "vues": 1400000,
+    "publie_le": "2026-09-16",
+    "accroche": "HOW TO GIVE A GIRL BUTTERFLIES."
+  },
+  "musique": {
+    "titre": "Les (Instrumental Slowed)",
+    "url": "https://www.tiktok.com/music/Les-Instrumental-Slowed-7601037808778708993"
+  },
+  "notes": "Déclinaison G1 de hl-006 (« How to make her miss you. », titre mot pour mot ; passages es 39,7 k (r 32,66), hu 19 k). Même gabarit de conseils titrés, autres conseils, autre tableau, autre cta. Carte Artura (3) : « Leave her with a story. », Van Gogh, Self-Portrait with a Straw Hat (The Met 436532), LOGO d'Artura ; cta C. Fait vérifié (fiche du Met) : l'autoportrait est peint au revers d'une toile plus ancienne, The Potato Peeler ; Van Gogh réutilisait ses toiles faute d'argent. Routine du 02/12. En 14 langues (livrées dans les 8 où le label a un compte). Tableau téléchargé du Met (npm run oeuvre, l'API répond de nouveau).",
+  "oeuvres": {
+    "images/oeuvres/vangogh-chapeau.jpg": {
+      "musee": "The Met",
+      "id": "436532",
+      "titre": "Self-Portrait with a Straw Hat (obverse: The Potato Peeler)",
+      "artiste": "Vincent van Gogh",
+      "date": "1887",
+      "url": "https://www.metmuseum.org/art/collection/search/436532"
+    }
+  },
+  "titre": {
+    "en": "How to make her miss you.",
+    "el": "Πώς να της λείψεις.",
+    "es-419": "Cómo hacer que te extrañe.",
+    "it": "Come farti mancare da lei.",
+    "hu": "Hogyan hiányozz neki.",
+    "sr": "Kako da joj nedostaješ.",
+    "pt-BR": "Como fazer ela sentir sua falta.",
+    "ro": "Cum să-i lipsești.",
+    "de": "Wie du ihr fehlst.",
+    "tr": "Ona kendini nasıl özletirsin.",
+    "lv": "Kā likt viņai tevi pietrūkt.",
+    "cs": "Jak jí začít chybět.",
+    "sk": "Ako jej začať chýbať.",
+    "es": "Cómo hacer que te extrañe."
+  },
+  "legendes": {
+    "en": "#datingadvice #tipsformen #attraction ",
+    "el": "#συμβουλές #σχέσεις #ραντεβού #άντρες ",
+    "es-419": "#consejosdecitas #consejosparahombres #atraccion ",
+    "it": "#consiglidiappuntamento #consigliperuomini #attrazione ",
+    "hu": "#randitippek #tanácsokférfiaknak #vonzalom ",
+    "sr": "#savetizamuškarce #veze #zavođenje ",
+    "pt-BR": "#dicasdeencontro #dicasparahomens #conquista ",
+    "ro": "#sfaturipentrubarbati #relatii #intalniri ",
+    "de": "#datingtipps #tippsfürmänner #beziehung ",
+    "tr": "#ilişkitavsiyeleri #erkeklereöneriler #flört ",
+    "lv": "#attiecības #padomivīriešiem #randiņi ",
+    "cs": "#vztahy #radyprochlapy #randění ",
+    "sk": "#vztahy #radyprechlapov #randenie ",
+    "es": "#consejosdecitas #consejosparahombres #ligar "
+  },
+  "slides": [
+    {
+      "type": "couverture",
+      "en": {
+        "titre": "HOW TO MAKE\nHER MISS YOU."
+      },
+      "el": {
+        "titre": "ΠΩΣ ΝΑ ΤΗΣ\nΛΕΙΨΕΙΣ."
+      },
+      "es-419": {
+        "titre": "CÓMO HACER\nQUE TE EXTRAÑE."
+      },
+      "it": {
+        "titre": "COME FARTI\nMANCARE\nDA LEI."
+      },
+      "hu": {
+        "titre": "HOGYAN\nHIÁNYOZZ NEKI."
+      },
+      "sr": {
+        "titre": "KAKO DA\nJOJ NEDOSTAJEŠ."
+      },
+      "pt-BR": {
+        "titre": "COMO FAZER\nELA SENTIR\nSUA FALTA."
+      },
+      "ro": {
+        "titre": "CUM SĂ-I\nLIPSEȘTI."
+      },
+      "de": {
+        "titre": "WIE DU IHR\nFEHLST."
+      },
+      "tr": {
+        "titre": "ONA NASIL\nÖZLETİRSİN."
+      },
+      "lv": {
+        "titre": "KĀ LIKT\nVIŅAI TEVI\nPIETRŪKT."
+      },
+      "cs": {
+        "titre": "JAK JÍ\nZAČÍT CHYBĚT."
+      },
+      "sk": {
+        "titre": "AKO JEJ\nZAČAŤ CHÝBAŤ."
+      },
+      "es": {
+        "titre": "CÓMO HACER\nQUE TE EXTRAÑE."
+      }
+    },
+    {
+      "type": "conseil",
+      "en": {
+        "titre": "Have a life she wants to hear about.",
+        "paragraphes": [
+          "Your friends, your training,\nwhat you're building.",
+          "A full life is magnetic."
+        ]
+      },
+      "el": {
+        "titre": "Να έχεις μια ζωή που θέλει να ακούσει.",
+        "paragraphes": [
+          "Οι φίλοι σου, η προπόνηση, αυτό που χτίζεις.",
+          "Μια γεμάτη ζωή τραβάει."
+        ]
+      },
+      "es-419": {
+        "titre": "Ten una vida que quiera escuchar.",
+        "paragraphes": [
+          "Tus amigos, tu entrenamiento, lo que estás construyendo.",
+          "Una vida llena atrae."
+        ]
+      },
+      "it": {
+        "titre": "Abbi una vita che vuole sentire.",
+        "paragraphes": [
+          "I tuoi amici, l'allenamento, quello che stai costruendo.",
+          "Una vita piena attrae."
+        ]
+      },
+      "hu": {
+        "titre": "Legyen életed, amire kíváncsi.",
+        "paragraphes": [
+          "A barátaid, az edzéseid, amit építesz.",
+          "A teljes élet vonzó."
+        ]
+      },
+      "sr": {
+        "titre": "Imaj život o kom želi da sluša.",
+        "paragraphes": [
+          "Tvoji prijatelji, trening, ono što gradiš.",
+          "Ispunjen život privlači."
+        ]
+      },
+      "pt-BR": {
+        "titre": "Tenha uma vida que ela queira ouvir.",
+        "paragraphes": [
+          "Seus amigos, seu treino, o que você está construindo.",
+          "Uma vida cheia atrai."
+        ]
+      },
+      "ro": {
+        "titre": "Ai o viață despre care vrea să audă.",
+        "paragraphes": [
+          "Prietenii tăi, antrenamentul, ce construiești.",
+          "O viață plină atrage."
+        ]
+      },
+      "de": {
+        "titre": "Hab ein Leben, von dem sie hören will.",
+        "paragraphes": [
+          "Deine Freunde, dein Training, woran du arbeitest.",
+          "Ein volles Leben zieht an."
+        ]
+      },
+      "tr": {
+        "titre": "Dinlemek isteyeceği bir hayatın olsun.",
+        "paragraphes": [
+          "Arkadaşların, antrenmanın, kurduğun şey.",
+          "Dolu bir hayat çeker."
+        ]
+      },
+      "lv": {
+        "titre": "Dzīvo dzīvi, par kuru gribas dzirdēt.",
+        "paragraphes": [
+          "Tavi draugi, treniņi, tas, ko tu būvē.",
+          "Piepildīta dzīve pievelk."
+        ]
+      },
+      "cs": {
+        "titre": "Měj život, o kterém chce slyšet.",
+        "paragraphes": [
+          "Tvoji kamarádi, trénink, to, co buduješ.",
+          "Plný život přitahuje."
+        ]
+      },
+      "sk": {
+        "titre": "Maj život, o ktorom chce počuť.",
+        "paragraphes": [
+          "Tvoji kamaráti, tréning, to, čo buduješ.",
+          "Plný život priťahuje."
+        ]
+      },
+      "es": {
+        "titre": "Ten una vida que quiera escuchar.",
+        "paragraphes": [
+          "Tus amigos, tu entrenamiento, lo que estás construyendo.",
+          "Una vida llena atrae."
+        ]
+      }
+    },
+    {
+      "type": "conseil",
+      "en": {
+        "titre": "Leave while it's still fun.",
+        "paragraphes": [
+          "End the date at its best moment,\nnot when you run out of things to say.",
+          "She'll want the next one."
+        ]
+      },
+      "el": {
+        "titre": "Φύγε όσο είναι ακόμα ωραία.",
+        "paragraphes": [
+          "Τελείωσε το ραντεβού στην καλύτερη στιγμή, όχι όταν ξεμείνεις από κουβέντα.",
+          "Θα θέλει το επόμενο."
+        ]
+      },
+      "es-419": {
+        "titre": "Vete cuando todavía es divertido.",
+        "paragraphes": [
+          "Termina la cita en su mejor momento, no cuando ya no hay de qué hablar.",
+          "Va a querer la siguiente."
+        ]
+      },
+      "it": {
+        "titre": "Vai via quando è ancora bello.",
+        "paragraphes": [
+          "Chiudi l'appuntamento nel momento migliore, non quando finiscono gli argomenti.",
+          "Vorrà il prossimo."
+        ]
+      },
+      "hu": {
+        "titre": "Menj el, amíg még jó.",
+        "paragraphes": [
+          "A randi a legjobb pillanatban érjen véget, ne akkor, amikor elfogy a téma.",
+          "Akarni fogja a következőt."
+        ]
+      },
+      "sr": {
+        "titre": "Idi dok je još zabavno.",
+        "paragraphes": [
+          "Završi sastanak u najboljem trenutku, ne kad ostanete bez teme.",
+          "Želeće sledeći."
+        ]
+      },
+      "pt-BR": {
+        "titre": "Vá embora enquanto ainda está bom.",
+        "paragraphes": [
+          "Termine o encontro no melhor momento, não quando o assunto acabar.",
+          "Ela vai querer o próximo."
+        ]
+      },
+      "ro": {
+        "titre": "Pleacă cât e încă frumos.",
+        "paragraphes": [
+          "Încheie întâlnirea în cel mai bun moment, nu când nu mai aveți subiecte.",
+          "O să vrea următoarea."
+        ]
+      },
+      "de": {
+        "titre": "Geh, solange es noch schön ist.",
+        "paragraphes": [
+          "Beende das Date im besten Moment, nicht wenn euch der Gesprächsstoff ausgeht.",
+          "Sie wird das nächste wollen."
+        ]
+      },
+      "tr": {
+        "titre": "Hâlâ güzelken git.",
+        "paragraphes": [
+          "Buluşmayı en güzel anında bitir, konu tükenince değil.",
+          "Bir sonrakini isteyecek."
+        ]
+      },
+      "lv": {
+        "titre": "Ej, kamēr vēl ir jautri.",
+        "paragraphes": [
+          "Beidz randiņu labākajā brīdī, nevis kad pietrūkst sarunu.",
+          "Viņa gribēs nākamo."
+        ]
+      },
+      "cs": {
+        "titre": "Odejdi, dokud je to ještě fajn.",
+        "paragraphes": [
+          "Ukonči rande v nejlepší chvíli, ne až vám dojdou témata.",
+          "Bude chtít další."
+        ]
+      },
+      "sk": {
+        "titre": "Odíď, kým je to ešte fajn.",
+        "paragraphes": [
+          "Ukonči rande v najlepšej chvíli, nie keď vám dôjdu témy.",
+          "Bude chcieť ďalšie."
+        ]
+      },
+      "es": {
+        "titre": "Vete cuando aún es divertido.",
+        "paragraphes": [
+          "Termina la cita en su mejor momento, no cuando ya no hay de qué hablar.",
+          "Querrá la siguiente."
+        ]
+      }
+    },
+    {
+      "type": "artura",
+      "image": "images/oeuvres/vangogh-chapeau.jpg",
+      "en": {
+        "titre": "Leave her with a story.",
+        "avant": [
+          "Van Gogh painted this on the back\nof an older painting.\nHe couldn't afford a new canvas."
+        ],
+        "apres": [
+          "I didn't know anything about art.\nArtura fixed that, one painting a day."
+        ]
+      },
+      "el": {
+        "titre": "Άφησέ της μια ιστορία.",
+        "avant": [
+          "Ο Βαν Γκογκ το ζωγράφισε στην πίσω πλευρά ενός παλιότερου πίνακα. Δεν είχε λεφτά για καινούριο καμβά."
+        ],
+        "apres": [
+          "Δεν ήξερα τίποτα για την τέχνη. Το Artura το έφτιαξε αυτό, έναν πίνακα τη μέρα."
+        ]
+      },
+      "es-419": {
+        "titre": "Déjale una historia.",
+        "avant": [
+          "Van Gogh pintó esto en el reverso de un cuadro anterior. No podía pagar un lienzo nuevo."
+        ],
+        "apres": [
+          "No sabía nada de arte. Artura lo arregló, un cuadro al día."
+        ]
+      },
+      "it": {
+        "titre": "Lasciale una storia.",
+        "avant": [
+          "Van Gogh lo dipinse sul retro di un quadro più vecchio. Non poteva permettersi una tela nuova."
+        ],
+        "apres": [
+          "Non sapevo niente di arte. Artura ha sistemato tutto, un quadro al giorno."
+        ]
+      },
+      "hu": {
+        "titre": "Hagyj nála egy történetet.",
+        "avant": [
+          "Van Gogh egy régebbi festménye hátoldalára festette. Nem telt új vászonra."
+        ],
+        "apres": [
+          "Semmit sem tudtam a művészetről. Az Artura ezt megoldotta, napi egy festménnyel."
+        ]
+      },
+      "sr": {
+        "titre": "Ostavi joj priču.",
+        "avant": [
+          "Van Gog je ovo naslikao na poleđini starije slike. Nije imao para za novo platno."
+        ],
+        "apres": [
+          "Nisam znao ništa o umetnosti. Artura je to rešila, jedna slika dnevno."
+        ]
+      },
+      "pt-BR": {
+        "titre": "Deixe uma história com ela.",
+        "avant": [
+          "Van Gogh pintou isto no verso de um quadro mais antigo. Não tinha dinheiro para uma tela nova."
+        ],
+        "apres": [
+          "Eu não sabia nada de arte. O Artura resolveu isso, um quadro por dia."
+        ]
+      },
+      "ro": {
+        "titre": "Las-o cu o poveste.",
+        "avant": [
+          "Van Gogh a pictat asta pe spatele unui tablou mai vechi. Nu-și permitea o pânză nouă."
+        ],
+        "apres": [
+          "Nu știam nimic despre artă. Artura a rezolvat asta, câte un tablou pe zi."
+        ]
+      },
+      "de": {
+        "titre": "Lass ihr eine Geschichte da.",
+        "avant": [
+          "Van Gogh malte das auf die Rückseite eines älteren Bildes. Eine neue Leinwand konnte er sich nicht leisten."
+        ],
+        "apres": [
+          "Ich wusste nichts über Kunst. Artura hat das geändert, ein Gemälde pro Tag."
+        ]
+      },
+      "tr": {
+        "titre": "Ona bir hikâye bırak.",
+        "avant": [
+          "Van Gogh bunu daha eski bir tablonun arkasına yaptı. Yeni bir tuvale parası yetmiyordu."
+        ],
+        "apres": [
+          "Sanat hakkında hiçbir şey bilmiyordum. Artura bunu her gün bir tabloyla çözdü."
+        ]
+      },
+      "lv": {
+        "titre": "Atstāj viņai stāstu.",
+        "avant": [
+          "Van Gogs to uzgleznoja uz vecākas gleznas otras puses. Jaunam audeklam viņam nepietika naudas."
+        ],
+        "apres": [
+          "Es neko nezināju par mākslu. Artura to izlaboja, pa vienai gleznai dienā."
+        ]
+      },
+      "cs": {
+        "titre": "Nech jí příběh.",
+        "avant": [
+          "Van Gogh to namaloval na rub staršího obrazu. Na nové plátno neměl peníze."
+        ],
+        "apres": [
+          "O umění jsem nevěděl nic. Artura to změnila, jeden obraz denně."
+        ]
+      },
+      "sk": {
+        "titre": "Nechaj jej príbeh.",
+        "avant": [
+          "Van Gogh to namaľoval na rub staršieho obrazu. Na nové plátno nemal peniaze."
+        ],
+        "apres": [
+          "O umení som nevedel nič. Artura to zmenila, jeden obraz denne."
+        ]
+      },
+      "es": {
+        "titre": "Déjale una historia.",
+        "avant": [
+          "Van Gogh pintó esto en el reverso de un cuadro anterior. No podía pagar un lienzo nuevo."
+        ],
+        "apres": [
+          "No sabía nada de arte. Artura lo arregló, un cuadro al día."
+        ]
+      }
+    },
+    {
+      "type": "conseil",
+      "en": {
+        "titre": "Text less, mean more.",
+        "paragraphes": [
+          "One good message beats\ntwenty “hey”s.",
+          "Make each one worth reading."
+        ]
+      },
+      "el": {
+        "titre": "Γράφε λιγότερα, εννοώντας περισσότερα.",
+        "paragraphes": [
+          "Ένα καλό μήνυμα αξίζει περισσότερο από είκοσι «γεια».",
+          "Κάνε το καθένα να αξίζει."
+        ]
+      },
+      "es-419": {
+        "titre": "Escribe menos, di más.",
+        "paragraphes": [
+          "Un buen mensaje vale más que veinte “hola”.",
+          "Que cada uno valga la pena."
+        ]
+      },
+      "it": {
+        "titre": "Scrivi meno, di' di più.",
+        "paragraphes": [
+          "Un bel messaggio vale più di venti “ciao”.",
+          "Fai in modo che ognuno valga la pena."
+        ]
+      },
+      "hu": {
+        "titre": "Írj kevesebbet, de többet mondj.",
+        "paragraphes": [
+          "Egy jó üzenet többet ér húsz „szia”-nál.",
+          "Mindegyik érje meg elolvasni."
+        ]
+      },
+      "sr": {
+        "titre": "Piši manje, reci više.",
+        "paragraphes": [
+          "Jedna dobra poruka vredi više od dvadeset „ćao”.",
+          "Neka svaka vredi čitanja."
+        ]
+      },
+      "pt-BR": {
+        "titre": "Escreva menos, diga mais.",
+        "paragraphes": [
+          "Uma boa mensagem vale mais que vinte “oi”.",
+          "Faça cada uma valer a pena."
+        ]
+      },
+      "ro": {
+        "titre": "Scrie mai puțin, spune mai mult.",
+        "paragraphes": [
+          "Un mesaj bun bate douăzeci de „hei”.",
+          "Fă-l pe fiecare să merite citit."
+        ]
+      },
+      "de": {
+        "titre": "Schreib weniger, sag mehr.",
+        "paragraphes": [
+          "Eine gute Nachricht schlägt zwanzig „Hey“.",
+          "Mach jede lesenswert."
+        ]
+      },
+      "tr": {
+        "titre": "Az yaz, çok şey söyle.",
+        "paragraphes": [
+          "İyi bir mesaj yirmi “selam”dan iyidir.",
+          "Her biri okunmaya değsin."
+        ]
+      },
+      "lv": {
+        "titre": "Raksti mazāk, saki vairāk.",
+        "paragraphes": [
+          "Viena laba ziņa pārspēj divdesmit „čau”.",
+          "Lai katra ir lasīšanas vērta."
+        ]
+      },
+      "cs": {
+        "titre": "Piš míň, řekni víc.",
+        "paragraphes": [
+          "Jedna dobrá zpráva vydá za dvacet „ahoj“.",
+          "Ať stojí každá za přečtení."
+        ]
+      },
+      "sk": {
+        "titre": "Píš menej, povedz viac.",
+        "paragraphes": [
+          "Jedna dobrá správa vydá za dvadsať „ahoj“.",
+          "Nech stojí každá za prečítanie."
+        ]
+      },
+      "es": {
+        "titre": "Escribe menos, di más.",
+        "paragraphes": [
+          "Un buen mensaje vale más que veinte “hola”.",
+          "Que cada uno valga la pena."
+        ]
+      }
+    },
+    {
+      "type": "conseil",
+      "en": {
+        "titre": "Give her room to come to you.",
+        "paragraphes": [
+          "Don't chase every silence.",
+          "Interest grows when it has space."
+        ]
+      },
+      "el": {
+        "titre": "Άφησέ της χώρο να έρθει σε σένα.",
+        "paragraphes": [
+          "Μην κυνηγάς κάθε σιωπή.",
+          "Το ενδιαφέρον μεγαλώνει όταν έχει χώρο."
+        ]
+      },
+      "es-419": {
+        "titre": "Dale espacio para que venga a ti.",
+        "paragraphes": [
+          "No persigas cada silencio.",
+          "El interés crece cuando tiene espacio."
+        ]
+      },
+      "it": {
+        "titre": "Lasciale spazio per venire da te.",
+        "paragraphes": [
+          "Non inseguire ogni silenzio.",
+          "L'interesse cresce quando ha spazio."
+        ]
+      },
+      "hu": {
+        "titre": "Hagyj neki teret, hogy közeledjen.",
+        "paragraphes": [
+          "Ne kergess minden csendet.",
+          "Az érdeklődés térben nő."
+        ]
+      },
+      "sr": {
+        "titre": "Ostavi joj prostora da dođe do tebe.",
+        "paragraphes": [
+          "Ne juri svaku tišinu.",
+          "Interesovanje raste kad ima prostora."
+        ]
+      },
+      "pt-BR": {
+        "titre": "Dê espaço para ela vir até você.",
+        "paragraphes": [
+          "Não corra atrás de cada silêncio.",
+          "O interesse cresce quando tem espaço."
+        ]
+      },
+      "ro": {
+        "titre": "Lasă-i loc să vină spre tine.",
+        "paragraphes": [
+          "Nu alerga după fiecare tăcere.",
+          "Interesul crește când are spațiu."
+        ]
+      },
+      "de": {
+        "titre": "Gib ihr Raum, auf dich zuzugehen.",
+        "paragraphes": [
+          "Lauf nicht jeder Stille hinterher.",
+          "Interesse wächst, wenn es Raum hat."
+        ]
+      },
+      "tr": {
+        "titre": "Sana gelmesi için ona alan bırak.",
+        "paragraphes": [
+          "Her sessizliğin peşine düşme.",
+          "İlgi, alanı olunca büyür."
+        ]
+      },
+      "lv": {
+        "titre": "Dod viņai vietu nākt pie tevis.",
+        "paragraphes": [
+          "Nedzenies pakaļ katram klusumam.",
+          "Interese aug, kad tai ir vieta."
+        ]
+      },
+      "cs": {
+        "titre": "Dej jí prostor, ať přijde sama.",
+        "paragraphes": [
+          "Nehoň každé ticho.",
+          "Zájem roste, když má prostor."
+        ]
+      },
+      "sk": {
+        "titre": "Daj jej priestor, nech príde sama.",
+        "paragraphes": [
+          "Nenaháňaj každé ticho.",
+          "Záujem rastie, keď má priestor."
+        ]
+      },
+      "es": {
+        "titre": "Dale espacio para que venga a ti.",
+        "paragraphes": [
+          "No persigas cada silencio.",
+          "El interés crece cuando tiene espacio."
+        ]
+      }
+    },
+    {
+      "type": "conseil",
+      "en": {
+        "titre": "The rule underneath all of it",
+        "paragraphes": [
+          "Missing someone starts with\nenjoying them.",
+          "**A boy clings.**\n**A man leaves her wanting more.**"
+        ]
+      },
+      "el": {
+        "titre": "Ο κανόνας πίσω από όλα",
+        "paragraphes": [
+          "Το να σου λείπει κάποιος ξεκινά από το να τον απολαμβάνεις.",
+          "**Το αγόρι κολλάει.**\n**Ο άντρας την αφήνει να θέλει κι άλλο.**"
+        ]
+      },
+      "es-419": {
+        "titre": "La regla detrás de todo",
+        "paragraphes": [
+          "Extrañar a alguien empieza por disfrutarlo.",
+          "**Un niño se aferra.**\n**Un hombre la deja con ganas de más.**"
+        ]
+      },
+      "it": {
+        "titre": "La regola dietro a tutto",
+        "paragraphes": [
+          "Sentire la mancanza di qualcuno inizia dal godersi la sua compagnia.",
+          "**Un ragazzino si aggrappa.**\n**Un uomo la lascia con la voglia di altro.**"
+        ]
+      },
+      "hu": {
+        "titre": "A szabály mindezek mögött",
+        "paragraphes": [
+          "A hiány ott kezdődik, hogy jó veled lenni.",
+          "**A kisfiú csüng rajta.**\n**A férfi többre vágyót hagy maga után.**"
+        ]
+      },
+      "sr": {
+        "titre": "Pravilo iza svega",
+        "paragraphes": [
+          "Nedostajanje počinje uživanjem u nekome.",
+          "**Dečak se kači.**\n**Muškarac je ostavlja da želi još.**"
+        ]
+      },
+      "pt-BR": {
+        "titre": "A regra por trás de tudo",
+        "paragraphes": [
+          "Sentir falta começa por curtir a companhia.",
+          "**O garoto gruda.**\n**O homem deixa ela querendo mais.**"
+        ]
+      },
+      "ro": {
+        "titre": "Regula din spatele tuturor",
+        "paragraphes": [
+          "Dorul începe cu plăcerea de a fi împreună.",
+          "**Băiatul se agață.**\n**Bărbatul o lasă să vrea mai mult.**"
+        ]
+      },
+      "de": {
+        "titre": "Die Regel hinter allem",
+        "paragraphes": [
+          "Jemanden vermissen beginnt damit, die Zeit mit ihm zu genießen.",
+          "**Ein Junge klammert.**\n**Ein Mann lässt sie mehr wollen.**"
+        ]
+      },
+      "tr": {
+        "titre": "Hepsinin altındaki kural",
+        "paragraphes": [
+          "Birini özlemek, onunla keyif almakla başlar.",
+          "**Çocuk yapışır.**\n**Adam onu daha fazlasını ister halde bırakır.**"
+        ]
+      },
+      "lv": {
+        "titre": "Noteikums aiz visa",
+        "paragraphes": [
+          "Ilgas sākas ar prieku būt kopā.",
+          "**Puika pieķeras.**\n**Vīrietis atstāj viņu, gribot vēl.**"
+        ]
+      },
+      "cs": {
+        "titre": "Pravidlo za tím vším",
+        "paragraphes": [
+          "Chybět někomu začíná tím, že je s tebou dobře.",
+          "**Kluk se lepí.**\n**Chlap ji nechá chtít víc.**"
+        ]
+      },
+      "sk": {
+        "titre": "Pravidlo za tým všetkým",
+        "paragraphes": [
+          "Chýbať niekomu začína tým, že je s tebou dobre.",
+          "**Chlapec sa lepí.**\n**Muž ju nechá chcieť viac.**"
+        ]
+      },
+      "es": {
+        "titre": "La regla detrás de todo",
+        "paragraphes": [
+          "Extrañar a alguien empieza por disfrutarlo.",
+          "**Un niño se aferra.**\n**Un hombre la deja con ganas de más.**"
+        ]
+      }
+    },
+    {
+      "type": "suivre",
+      "en": {
+        "gras": "Follow",
+        "suite": "what's next."
+      },
+      "el": {
+        "gras": "Ακολούθησε",
+        "milieu": " για να μη χάσεις",
+        "suite": "τι έρχεται μετά."
+      },
+      "es-419": {
+        "gras": "Sígueme",
+        "milieu": " para no perderte",
+        "suite": "lo que viene."
+      },
+      "it": {
+        "gras": "Seguimi",
+        "milieu": " per non perderti",
+        "suite": "il prossimo."
+      },
+      "hu": {
+        "gras": "Kövess,",
+        "milieu": " hogy ne maradj le",
+        "suite": "a következőről."
+      },
+      "sr": {
+        "gras": "Zaprati",
+        "milieu": " da ne propustiš",
+        "suite": "šta sledi."
+      },
+      "pt-BR": {
+        "gras": "Me siga",
+        "milieu": " para não perder",
+        "suite": "o que vem por aí."
+      },
+      "ro": {
+        "gras": "Urmărește-mă",
+        "milieu": " ca să nu ratezi",
+        "suite": "ce urmează."
+      },
+      "de": {
+        "gras": "Folge mir",
+        "milieu": ", damit du nichts",
+        "suite": "verpasst."
+      },
+      "tr": {
+        "gras": "Takip et,",
+        "milieu": " sıradakini",
+        "suite": "kaçırma."
+      },
+      "lv": {
+        "gras": "Seko,",
+        "milieu": " lai nepalaistu garām",
+        "suite": "nākamo."
+      },
+      "cs": {
+        "gras": "Sleduj mě,",
+        "milieu": " ať ti neuteče",
+        "suite": "další díl."
+      },
+      "sk": {
+        "gras": "Sleduj ma,",
+        "milieu": " nech ti neujde",
+        "suite": "ďalšia časť."
+      },
+      "es": {
+        "gras": "Sígueme",
+        "milieu": " para no perderte",
+        "suite": "lo que viene."
+      }
+    }
+  ]
+}

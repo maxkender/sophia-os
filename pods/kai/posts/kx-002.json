@@ -1,0 +1,412 @@
+{
+ "id": "kx-002",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@kai.maxed/photo/7694004618145172788",
+  "vues": 1300000,
+  "publie_le": "2026-10-07",
+  "accroche": "HOW TO BECOME ATTRACTIVE AS F**K"
+ },
+ "titre": {
+  "en": "How to become attractive as f**k",
+  "sr": "Kako da postaneš brutalno privlačan",
+  "hu": "Hogyan legyél baromira vonzó",
+  "it": "Come diventare attraente da paura",
+  "ro": "Cum să devii atrăgător rău de tot",
+  "de": "Wie du verdammt attraktiv wirst",
+  "tr": "Nasıl deli gibi çekici olunur"
+ },
+ "legendes": {
+  "en": "Small changes. Better habits. A complete upgrade 🔥 #attractiveness #glowuptips #groomingtips #selfimprovement",
+  "sr": "Male promene. Bolje navike. Potpuni preporod 🔥 #glowup #samorazvoj #nega #muškarci #izgled",
+  "hu": "Apró változások. Jobb szokások. Teljes megújulás 🔥 #glowup #onfejlesztes #apolas #ferfiak #kinezet",
+  "it": "Piccoli cambiamenti. Abitudini migliori. Un upgrade completo 🔥 #glowup #crescitapersonale #curapersonale #uomo #consigli",
+  "ro": "Schimbări mici. Obiceiuri mai bune. Un upgrade complet 🔥 #glowup #dezvoltarepersonala #ingrijire #barbati #aspect",
+  "de": "Kleine Änderungen. Bessere Gewohnheiten. Ein komplettes Upgrade 🔥 #glowup #selbstverbesserung #pflege #männer #tipps",
+  "tr": "Küçük değişiklikler. Daha iyi alışkanlıklar. Tam bir yenilenme 🔥 #glowup #kişiselgelişim #bakım #erkek #ipuçları"
+ },
+ "musique": {
+  "titre": "оригинальный звук - Abitov",
+  "url": "https://www.tiktok.com/music/original-sound-7623514725200644872"
+ },
+ "notes": "Remake de son tube « HOW TO BECOME ATTRACTIVE AS F**K » (7/10, 1,3 M vues), même musique. SES slides 1, 2, 3, 4 et 6 au pixel près, son personnage compris (son gabarit « astuces numérotées ✗ / ✓ » : titres en Roboto ombré, explications en Open Sans 600 espacé, zones `titre` et `conseil` ajoutées à l'atelier le 1/12). Sa slide 5 (« Nose Tape », scotch pour affiner le nez) est retirée : conseil douteux ; les astuces sont renumérotées 1 à 4. « Coconut Oil Pulling » : après le brossage, jamais à la place, pour l'haleine (plus de « dents plus blanches »). « Vaseline for Eyes » devient « Moisturize Under-Eyes » avec un baume sans parfum (aucune marque) ; les marques Nutiva et Vaseline sont floutées (zones `flou`). Sa case Skinmaxx (captures, logo, « Download on App Store ») devient la case Calyra : la peau commence dans l'assiette, la carte calories et macros de l'appli, libellés traduits, et son logo. Textes traduits à la main dans les 7 langues (1/12).",
+ "images": {
+  "images/source/7694004618145172788/1.jpg": {
+   "source": "sa slide 1 (@kai.maxed), textes effacés et réécrits au rendu",
+   "url": "https://www.tiktok.com/@kai.maxed/photo/7694004618145172788",
+   "slide": 1
+  },
+  "images/source/7694004618145172788/2.jpg": {
+   "source": "sa slide 2 (@kai.maxed), textes effacés et réécrits au rendu",
+   "url": "https://www.tiktok.com/@kai.maxed/photo/7694004618145172788",
+   "slide": 2
+  },
+  "images/source/7694004618145172788/3.jpg": {
+   "source": "sa slide 3 (@kai.maxed), textes effacés et réécrits au rendu",
+   "url": "https://www.tiktok.com/@kai.maxed/photo/7694004618145172788",
+   "slide": 3
+  },
+  "images/source/7694004618145172788/4.jpg": {
+   "source": "sa slide 4 (@kai.maxed), textes effacés et réécrits au rendu",
+   "url": "https://www.tiktok.com/@kai.maxed/photo/7694004618145172788",
+   "slide": 4
+  },
+  "images/source/7694004618145172788/6.jpg": {
+   "source": "sa slide 6 (@kai.maxed), textes effacés et réécrits au rendu",
+   "url": "https://www.tiktok.com/@kai.maxed/photo/7694004618145172788",
+   "slide": 6
+  }
+ },
+ "slides": [
+  {
+   "image": "images/source/7694004618145172788/1.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "couverture",
+     "box": [
+      40,
+      225,
+      1360,
+      552
+     ],
+     "taille": 177
+    }
+   ],
+   "en": {
+    "t": "HOW TO\nBECOME {ATTRACTIVE}\nAS F**K"
+   },
+   "sr": {
+    "t": "KAKO DA\nPOSTANEŠ BRUTALNO\n{PRIVLAČAN}"
+   },
+   "hu": {
+    "t": "HOGYAN LEGYÉL\nBAROMIRA\n{VONZÓ}"
+   },
+   "it": {
+    "t": "COME DIVENTARE\n{ATTRAENTE}\nDA PAURA"
+   },
+   "ro": {
+    "t": "CUM SĂ DEVII\n{ATRĂGĂTOR}\nRĂU DE TOT"
+   },
+   "de": {
+    "t": "WIE DU\nVERDAMMT {ATTRAKTIV}\nWIRST"
+   },
+   "tr": {
+    "t": "NASIL\nDELİ GİBİ\n{ÇEKİCİ} OLUNUR"
+   }
+  },
+  {
+   "image": "images/source/7694004618145172788/2.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      80,
+      196,
+      1280,
+      128
+     ],
+     "taille": 120
+    },
+    {
+     "id": "c",
+     "type": "conseil",
+     "box": [
+      160,
+      722,
+      1160,
+      160
+     ],
+     "taille": 54
+    },
+    {
+     "id": "m",
+     "type": "flou",
+     "box": [
+      662,
+      467,
+      136,
+      49
+     ]
+    }
+   ],
+   "en": {
+    "t": "1 . Coconut Oil Pulling",
+    "c": "Swish it after brushing, never instead, for fresher breath"
+   },
+   "sr": {
+    "t": "1 . Ispiranje kokosovim uljem",
+    "c": "Isperi usta posle pranja zuba, nikad umesto njega, za svež dah"
+   },
+   "hu": {
+    "t": "1 . Kókuszolajos szájöblítés",
+    "c": "Fogmosás után öblíts vele, sose helyette, a friss leheletért"
+   },
+   "it": {
+    "t": "1 . Sciacqui all'olio di cocco",
+    "c": "Usalo dopo lo spazzolino, mai al suo posto, per un alito più fresco"
+   },
+   "ro": {
+    "t": "1 . Clătire cu ulei de cocos",
+    "c": "Clătește după periaj, niciodată în locul lui, pentru o respirație proaspătă"
+   },
+   "de": {
+    "t": "1 . Ölziehen mit Kokosöl",
+    "c": "Spül damit nach dem Zähneputzen, nie stattdessen, für frischen Atem"
+   },
+   "tr": {
+    "t": "1 . Hindistan Cevizi Yağı Çekme",
+    "c": "Diş fırçaladıktan sonra çalkala, asla yerine değil; nefesin ferahlar"
+   }
+  },
+  {
+   "image": "images/source/7694004618145172788/3.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      80,
+      196,
+      1280,
+      128
+     ],
+     "taille": 120
+    },
+    {
+     "id": "c",
+     "type": "conseil",
+     "box": [
+      160,
+      722,
+      1160,
+      160
+     ],
+     "taille": 54
+    },
+    {
+     "id": "m1",
+     "type": "flou",
+     "box": [
+      664,
+      510,
+      142,
+      62
+     ]
+    },
+    {
+     "id": "m2",
+     "type": "flou",
+     "box": [
+      648,
+      360,
+      134,
+      44
+     ]
+    }
+   ],
+   "en": {
+    "t": "2 . Moisturize Under-Eyes",
+    "c": "A thin layer of fragrance-free balm keeps dry under-eyes moisturized"
+   },
+   "sr": {
+    "t": "2 . Hidriraj predeo ispod očiju",
+    "c": "Tanak sloj balzama bez mirisa održava suvu kožu ispod očiju hidriranom"
+   },
+   "hu": {
+    "t": "2 . Hidratáld a szem alatti bőrt",
+    "c": "Egy vékony réteg illatmentes balzsam hidratálja a száraz szem alatti bőrt"
+   },
+   "it": {
+    "t": "2 . Idrata il contorno occhi",
+    "c": "Un velo di balsamo senza profumo mantiene idratata la pelle sotto gli occhi"
+   },
+   "ro": {
+    "t": "2 . Hidratează zona de sub ochi",
+    "c": "Un strat subțire de balsam fără parfum păstrează hidratată pielea de sub ochi"
+   },
+   "de": {
+    "t": "2 . Feuchtigkeit unter den Augen",
+    "c": "Etwas parfümfreier Balsam hält die trockene Haut unter den Augen feucht"
+   },
+   "tr": {
+    "t": "2 . Göz Altını Nemlendir",
+    "c": "İnce bir kat kokusuz balsam, göz altındaki kuru cildi nemli tutar"
+   }
+  },
+  {
+   "image": "images/source/7694004618145172788/4.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      80,
+      196,
+      1280,
+      128
+     ],
+     "taille": 120
+    },
+    {
+     "id": "c",
+     "type": "conseil",
+     "box": [
+      130,
+      380,
+      550,
+      500
+     ],
+     "taille": 47,
+     "lignes": 7
+    },
+    {
+     "id": "app",
+     "type": "calyra",
+     "box": [
+      690,
+      365,
+      620,
+      470
+     ]
+    },
+    {
+     "id": "dl",
+     "type": "efface",
+     "box": [
+      765,
+      838,
+      595,
+      68
+     ]
+    }
+   ],
+   "en": {
+    "t": "3 . Skin Care",
+    "c": "Skin care starts on your plate. The Calyra app shows what's in your meal from one photo.",
+    "carte": {
+     "calories": "Calories",
+     "proteines": "Protein",
+     "lipides": "Fat",
+     "glucides": "Carbs"
+    }
+   },
+   "sr": {
+    "t": "3 . Nega kože",
+    "c": "Nega kože počinje u tanjiru. Aplikacija Calyra ti sa jedne slike pokaže šta jedeš.",
+    "carte": {
+     "calories": "Kalorije",
+     "proteines": "Proteini",
+     "lipides": "Masti",
+     "glucides": "Ugljeni hidrati"
+    }
+   },
+   "hu": {
+    "t": "3 . Bőrápolás",
+    "c": "A bőrápolás a tányéron kezdődik. A Calyra alkalmazás egy fotóból megmutatja, mit eszel.",
+    "carte": {
+     "calories": "Kalória",
+     "proteines": "Fehérje",
+     "lipides": "Zsír",
+     "glucides": "Szénhidrát"
+    }
+   },
+   "it": {
+    "t": "3 . Cura della pelle",
+    "c": "La cura della pelle inizia nel piatto. L'app Calyra ti mostra cosa mangi da una foto.",
+    "carte": {
+     "calories": "Calorie",
+     "proteines": "Proteine",
+     "lipides": "Grassi",
+     "glucides": "Carboidrati"
+    }
+   },
+   "ro": {
+    "t": "3 . Îngrijirea pielii",
+    "c": "Îngrijirea pielii începe în farfurie. Aplicația Calyra îți arată ce mănânci dintr-o poză.",
+    "carte": {
+     "calories": "Calorii",
+     "proteines": "Proteine",
+     "lipides": "Grăsimi",
+     "glucides": "Carbohidrați"
+    }
+   },
+   "de": {
+    "t": "3 . Hautpflege",
+    "c": "Hautpflege beginnt auf dem Teller. Die Calyra-App zeigt dir per Foto, was du isst.",
+    "carte": {
+     "calories": "Kalorien",
+     "proteines": "Protein",
+     "lipides": "Fett",
+     "glucides": "Kohlenhydrate"
+    }
+   },
+   "tr": {
+    "t": "3 . Cilt Bakımı",
+    "c": "Cilt bakımı tabakta başlar. Calyra uygulaması tek fotoğrafla ne yediğini gösterir.",
+    "carte": {
+     "calories": "Kalori",
+     "proteines": "Protein",
+     "lipides": "Yağ",
+     "glucides": "Karbonhidrat"
+    }
+   }
+  },
+  {
+   "image": "images/source/7694004618145172788/6.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      80,
+      196,
+      1280,
+      122
+     ],
+     "taille": 120
+    },
+    {
+     "id": "c",
+     "type": "conseil",
+     "box": [
+      160,
+      722,
+      1160,
+      160
+     ],
+     "taille": 54
+    }
+   ],
+   "en": {
+    "t": "4 . Castor Oil for Brows",
+    "c": "Helps condition dry brows and keep them looking fuller"
+   },
+   "sr": {
+    "t": "4 . Ricinusovo ulje za obrve",
+    "c": "Neguje suve obrve i pomaže da izgledaju punije"
+   },
+   "hu": {
+    "t": "4 . Ricinusolaj a szemöldöknek",
+    "c": "Ápolja a száraz szemöldököt, és dúsabbnak mutatja"
+   },
+   "it": {
+    "t": "4 . Ricino per sopracciglia",
+    "c": "Nutre le sopracciglia secche e le fa sembrare più folte"
+   },
+   "ro": {
+    "t": "4 . Ulei de ricin pentru sprâncene",
+    "c": "Hrănește sprâncenele uscate și le face să pară mai pline"
+   },
+   "de": {
+    "t": "4 . Rizinusöl für die Augenbrauen",
+    "c": "Pflegt trockene Augenbrauen und lässt sie voller aussehen"
+   },
+   "tr": {
+    "t": "4 . Kaşlar İçin Hint Yağı",
+    "c": "Kuru kaşları besler ve daha dolgun görünmelerine yardımcı olur"
+   }
+  }
+ ]
+}

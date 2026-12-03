@@ -1,0 +1,57 @@
+{
+  "source_id": "cs-o296",
+  "type_bleo": "declinaison",
+  "parent_contenu_id": "8ae95cbc-51fa-4d51-867e-4873d998596f",
+  "titre": "i don't understand anything in class until the night before the test #studytok #studytips #school",
+  "musique_titre": "white mustang instrumental lana del rey",
+  "musique_url": "https://www.tiktok.com/music/white-mustang-instrumental-lana-del-rey-7459581558995929889",
+  "inspirations": [
+    "8ae95cbc-51fa-4d51-867e-4873d998596f"
+  ],
+  "notes": "Déclinaison G1 de 8ae95cbc (notre cs-o135), ligne 9 de la boîte, 2e déclinaison de la famille. Accroche du parent mot pour mot. Gestes neufs par matière, aucun du parent ni de cs-o135. Angle comprendre : le sujet raconté comme une histoire. Le label sert Sophia (20/11) : texte de base sans appli, une seule slide avec texte_sophia (« a micro-learning app like the Sophia app », culture générale, jamais de révision), sur un item de pause ou d'habitude, sur une photo sans personne. Angle de placement du label (ROUTINE §1.4, 30/11) appliqué à la slide Sophia. Images de toute la banque, son alterné.",
+  "slides": [
+    {
+      "position": 1,
+      "media_id": "9ee9eda2",
+      "texte_overlay": "\"i don't understand anything in class\nuntil the night before the test\"",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/1.jpg"
+    },
+    {
+      "position": 2,
+      "media_id": "1e33b269",
+      "texte_overlay": "it's not you. it's what you do during class.\nhere's what works, subject by subject:",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/2.jpg"
+    },
+    {
+      "position": 3,
+      "media_id": "faf86ddb",
+      "texte_overlay": "maths: copy the example, hide it, redo it.\nright there in class.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/3.jpg"
+    },
+    {
+      "position": 4,
+      "media_id": "3f302a56",
+      "texte_overlay": "languages: repeat the new words under your breath.\nyour mouth remembers.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/4.jpg"
+    },
+    {
+      "position": 5,
+      "media_id": "294537fa",
+      "texte_overlay": "science: draw what the teacher explains.\nlabels and arrows.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/5.jpg"
+    },
+    {
+      "position": 6,
+      "media_id": "8ba5d8b1",
+      "texte_overlay": "history: if it doesn't click, read it told as a story that evening.\nthat's how it stays.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/6.jpg",
+      "texte_sophia": "history: if it doesn't click, read it told as a story that evening\non a micro-learning app like the Sophia app.\nthat's how it stays."
+    },
+    {
+      "position": 7,
+      "media_id": "74b48018",
+      "texte_overlay": "every subject: phone off in class.\none notification and you miss the key sentence.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/7.jpg"
+    }
+  ]
+}

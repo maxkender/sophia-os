@@ -1,0 +1,45 @@
+{
+ "source_id": "am-o562",
+ "type_bleo": "declinaison",
+ "parent_contenu_id": "e9198490-391f-4e75-927c-94975165e29e",
+ "titre": "4 wellness habits that actually work #men #habits #wellness #routine #discipline",
+ "musique_titre": "som original",
+ "musique_url": "https://www.tiktok.com/music/som-original-7433882494992599813",
+ "inspirations": [
+  "e9198490-391f-4e75-927c-94975165e29e"
+ ],
+ "notes": "cta C. CTA : A = conseil « use a micro-learning app like the Sophia app », dernier item ; B = 1re personne, dernier item ; C = un item parmi d'autres au milieu, « on the Sophia app ». BLEO, 03/12. Déclinaison G1 de la ligne 88 de la boîte (parent e9198490, @selfsculpt_). Accroche du parent mot pour mot. Même format : une habitude par slide + une ligne. Items neufs, aucun du parent. reference_url du parent (1 à 5) vérifiées en 200. Toute la banque, sans tri de fond (Adrien, 17/11) ; images neuves (aucune déjà livrée par le podz, aucune partagée avec un autre post du jour) ; slide Sophia sans personne.  Angle de placement du label (node ../angle.mjs, 03/12) appliqué à la slide Sophia — habitudes/transformation : apprendre, une des habitudes qui le changent.",
+ "slides": [
+  {
+   "position": 1,
+   "media_id": "43fa9aae",
+   "texte_overlay": "4 wellness habits that actually\nwork",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7525220919548316950/1.jpg"
+  },
+  {
+   "position": 2,
+   "media_id": "3503fa93",
+   "texte_overlay": "1. Daylight within 30 minutes of waking",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7525220919548316950/2.jpg"
+  },
+  {
+   "position": 3,
+   "media_id": "7a80e475",
+   "texte_overlay": "2. A 20-minute walk after dinner",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7525220919548316950/3.jpg"
+  },
+  {
+   "position": 4,
+   "media_id": "7468e0b7",
+   "texte_overlay": "3. A daily lesson instead of a scroll\n\nThe habit that changes a man.",
+   "texte_sophia": "3. A daily lesson instead of a scroll\n\nUse a micro-learning app like the\nSophia app.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7525220919548316950/4.jpg"
+  },
+  {
+   "position": 5,
+   "media_id": "db55cb5a",
+   "texte_overlay": "4. Screens off an hour before bed",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7525220919548316950/5.jpg"
+  }
+ ]
+}

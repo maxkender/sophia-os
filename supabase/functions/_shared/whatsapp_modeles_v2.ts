@@ -2,6 +2,7 @@
  * 23/11 (Max) : les modèles WhatsApp v2, développés comme les emails de l'OS (étapes, Slack, Ruul, niche du warm-up,
  * vidéo). Textes validés par Max ; soumis à Meta par l'action soumettre_modeles_v2. Ils ne remplacent les anciens
  * dans les envois qu'avec l'OK de Max.
+ * 02/12 (Max) : plus « paid every Monday » (Ruul : minimum de 50 € par paiement) : modèles à soumettre de nouveau à Meta.
  */
 
 export const DASHBOARD_V2 = "https://sophia-marketing-orga.vercel.app";
@@ -37,7 +38,9 @@ export const MODELES_V2: ModeleV2[] = [
       "3. Click \"Start warmup\", follow at least 5 accounts and use TikTok normally for a few minutes a day.\n" +
       "4. Join our Slack (button below) with your personal email and your full name. That's where you get news, tips and help.\n\n" +
       "Watch our short video guide: {{5}}\n\n" +
-      "Payment: every Monday, through Ruul, for the week you posted. Finish your Ruul setup (ID + bank) so we can pay you.\n\n" +
+      "Payment: through Ruul. Your weekly rate doesn't change, but our payment provider requires a minimum of 50 € per payment, " +
+      "so you're paid as soon as your validated weeks add up to it (your dashboard shows the date). " +
+      "Finish your Ruul setup (ID + bank) so we can pay you.\n\n" +
       "Any question? Just reply to this message.",
     exemples: ["Ana", "Monday, December 1", "Sunday, November 30 at midnight (Paris time)", "ana.study", VIDEO_EXEMPLE],
     boutons: [DASH, SLACK],
@@ -64,7 +67,9 @@ export const MODELES_V2: ModeleV2[] = [
       "2. Create your account using your real name, as on your ID.\n" +
       "3. Verify your identity (ID + selfie).\n" +
       "4. Add your bank account.\n\n" +
-      "You're paid every Monday for the week you posted (Monday to Sunday). Until Ruul is ready, your payment waits, but you keep earning.\n\n" +
+      "Your weekly rate doesn't change. Because our payment provider requires a minimum of 50 € per payment, you're paid every few weeks: " +
+      "as soon as your validated weeks add up to the minimum. Your dashboard shows your next payment date and amount. " +
+      "Until Ruul is ready, your payment waits, but you keep earning.\n\n" +
       "Ruul technical issue? Contact Ruul support in their app. Other question? Reply here.",
     exemples: ["Ana"],
     boutons: [{ texte: "Finish my Ruul setup", url: `${DASHBOARD_V2}/ruul` }],
@@ -88,10 +93,22 @@ export const MODELES_V2: ModeleV2[] = [
       "3. Post them on TikTok as a photo carousel, with the caption and music shown.\n" +
       "4. Paste the link of each TikTok post on your dashboard.\n\n" +
       "Watch the short video to see how it works: {{2}}\n\n" +
-      "You're paid every Monday for the posts you published the week before, so post every day.\n\n" +
+      "You're paid for the posts you publish, so post every day. Your dashboard shows your next payment date.\n\n" +
       "Any question? Reply here or ask in Slack.",
     exemples: ["Ana", VIDEO_EXEMPLE],
     boutons: [DASH, SLACK],
+  },
+  {
+    // 2/12 (Max) : l'annonce du rythme de paiement Ruul (minimum 50 € par paiement), avec la date et le montant du
+    // prochain paiement du posteur. Envoyée seulement à qui a donné son accord WhatsApp.
+    nom: "ruul_payment_schedule",
+    variables: ["prénom", "semaines", "date du prochain paiement", "montant"],
+    corps: "Hi {{1}}, a change to how you are paid.\n\n" +
+      "Our payment provider (Ruul) requires a minimum of 50 € per payment. Your weekly rate does not change, but from now on you are paid every {{2}} weeks, once your validated weeks add up to the minimum.\n\n" +
+      "Your next payment: {{3}}, about ${{4}} (if all your weeks until then are validated).\n\n" +
+      "Weeks that are not validated are not paid, as before. With a 2nd account, you are paid more often. Your dashboard shows each week and your next payment.",
+    exemples: ["Ana", "6", "Monday, January 11", "60"],
+    boutons: [DASH],
   },
 ];
 

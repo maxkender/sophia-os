@@ -261,7 +261,7 @@ export const TEXTES_UI = {
   capture_recue: "screenshot(s) received: {n}",
   merci: MERCI,
   merci_texte: "Your answers have been sent. You can close this page.",
-  merci_bonus: "Thanks! Your $5 bonus will be added to your payment on Monday {date}.",
+  merci_bonus: "Thanks! Your $5 bonus will be added to your next payment.",
 } as const;
 
 export type CleUi = keyof typeof TEXTES_UI;

@@ -551,6 +551,22 @@ Deno.test("checklist : cochée par ce que l'OS voit (connexion, Ruul READY, TikT
   assertEquals(etatChecklist({ signee: true, etapes: [{ etape: "dashboard", statut: "fait" }] }, osVide()).dashboard, true);
 });
 
+Deno.test("checklist : hors US, l'étape de paie est Mellow (03/12) : un ancien Ruul READY ne la coche plus", () => {
+  const ruulFait = [{ etape: "ruul", statut: "fait", valeur: { source: "os" } }];
+  // Aux États-Unis (Ruul) : rien ne change.
+  assertEquals(etatChecklist({ signee: true, etapes: ruulFait }, osVide(), "ruul").ruul, true);
+  assertEquals(etatChecklist({ signee: true, etapes: [] }, osVide({ ruul_onboarding: "READY" }), "ruul").ruul, true);
+  // Hors US : ni l'étape Ruul cochée avant, ni Ruul READY.
+  assertEquals(etatChecklist({ signee: true, etapes: ruulFait }, osVide(), "mellow").ruul, false);
+  assertEquals(etatChecklist({ signee: true, etapes: [] }, osVide({ ruul_onboarding: "READY", ruul_ready_at: "2026-11-28T10:00:00Z" }), "mellow").ruul, false);
+  // Mellow prêt, ou l'étape notée pour Mellow : cochée.
+  const mellowPret = osVide({ mellow: { invite: true, inscrit: true, profil_complet: true, pret: true } });
+  assertEquals(etatChecklist({ signee: true, etapes: [] }, mellowPret, "mellow").ruul, true);
+  assertEquals(etatChecklist({ signee: true, etapes: [{ etape: "ruul", statut: "fait", valeur: { paie: "mellow" } }] }, osVide(), "mellow").ruul, true);
+  // Sans plateforme (anciens appels) : comme avant.
+  assertEquals(etatChecklist({ signee: true, etapes: ruulFait }, osVide()).ruul, true);
+});
+
 Deno.test("checklist : l'ordre (26/11) — se connecter juste après le contrat, Ruul en dernier", async () => {
   const { ETAPES_CHECKLIST } = await import("./join.ts");
   assertEquals([...ETAPES_CHECKLIST], ["contrat", "dashboard", "tiktok", "warmup", "slack", "premier_post", "ruul"]);

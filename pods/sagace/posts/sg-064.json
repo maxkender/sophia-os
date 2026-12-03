@@ -1,0 +1,3313 @@
+{
+ "id": "sg-064",
+ "type_bleo": "full_test",
+ "titre": {
+  "fr": "Compétences 10/10 pour avoir la main verte",
+  "en": "10/10 skills for a green thumb",
+  "de": "10/10 Skills für einen grünen Daumen",
+  "it": "Competenze 10/10 per avere il pollice verde",
+  "pt-BR": "Habilidades 10/10 para ter dedo verde",
+  "tr": "Bahçede ustalaşmak için 10/10 beceriler",
+  "ro": "Abilități 10/10 pentru o grădină de vis",
+  "cs": "Dovednosti 10/10 pro šikovné zahradníky",
+  "hu": "10/10 készség, hogy minden növényed virágozzon",
+  "el": "Δεξιότητες 10/10 για έναν τέλειο κήπο",
+  "sr": "Veštine 10/10 za savršenu baštu",
+  "es": "Habilidades 10/10 para tener buena mano con las plantas",
+  "es-419": "Habilidades 10/10 para tener mano verde",
+  "pl": "Umiejętności 10/10, żeby mieć rękę do roślin",
+  "sk": "Zručnosti 10/10 pre šikovných záhradkárov",
+  "hr": "Vještine 10/10 za savršen vrt",
+  "sv": "10/10 färdigheter för gröna fingrar",
+  "lv": "10/10 prasmes veiksmīgam dārzniekam",
+  "bg": "Умения 10/10 за перфектна градина",
+  "fi": "10/10 taidot, joilla sinusta tulee viherpeukalo",
+  "lt": "10/10 įgūdžiai sėkmingam sodininkui"
+ },
+ "legendes": {
+  "fr": "Compétences 10/10 pour avoir la main verte #apprendresurtiktok #learnontiktok #developpementpersonnel",
+  "en": "10/10 skills for a green thumb #learnontiktok #selfimprovement #skills",
+  "de": "10/10 Skills für einen grünen Daumen #lernenmittiktok #persönlichkeitsentwicklung #skills",
+  "it": "Competenze 10/10 per avere il pollice verde #imparacontiktok #crescitapersonale #skills",
+  "pt-BR": "Habilidades 10/10 para ter dedo verde #aprendanotiktok #desenvolvimentopessoal #habilidades",
+  "tr": "Bahçede ustalaşmak için 10/10 beceriler #tiktoktaöğren #kişiselgelişim #beceriler",
+  "ro": "Abilități 10/10 pentru o grădină de vis #invatapetiktok #dezvoltarepersonala #abilitati",
+  "cs": "Dovednosti 10/10 pro šikovné zahradníky #učímesenatiktoku #osobnírozvoj #dovednosti",
+  "hu": "10/10 készség, hogy minden növényed virágozzon #tanuljtiktokon #önfejlesztés #készségek",
+  "el": "Δεξιότητες 10/10 για έναν τέλειο κήπο #μάθεστοtiktok #αυτοβελτίωση #δεξιότητες",
+  "sr": "Veštine 10/10 za savršenu baštu #učinatiktoku #samorazvoj #veštine",
+  "es": "Habilidades 10/10 para tener buena mano con las plantas #aprendeentiktok #desarrollopersonal #habilidades",
+  "es-419": "Habilidades 10/10 para tener mano verde #aprendeentiktok #desarrollopersonal #habilidades",
+  "pl": "Umiejętności 10/10, żeby mieć rękę do roślin #uczsięnatiktoku #rozwójosobisty #umiejętności",
+  "sk": "Zručnosti 10/10 pre šikovných záhradkárov #učímesanatiktoku #osobnýrozvoj #zručnosti",
+  "hr": "Vještine 10/10 za savršen vrt #učinatiktoku #osobnirazvoj #vještine",
+  "sv": "10/10 färdigheter för gröna fingrar #lärdigpåtiktok #självutveckling #färdigheter",
+  "lv": "10/10 prasmes veiksmīgam dārzniekam #mācītiestiktokā #pašattīstība #prasmes",
+  "bg": "Умения 10/10 за перфектна градина #учисвтикток #саморазвитие #умения",
+  "fi": "10/10 taidot, joilla sinusta tulee viherpeukalo #opitiktokissa #itsensäkehittäminen #taidot",
+  "lt": "10/10 įgūdžiai sėkmingam sodininkui #mokykistiktoke #saviugda #įgūdžiai"
+ },
+ "musique": {
+  "titre": "original sound - クリスティーナ",
+  "url": "https://www.tiktok.com/music/original-sound-6863714000329657093"
+ },
+ "notes": "Full test du 03/12 : « Compétences 10/10 pour avoir la main verte » (jardinage, promesse jamais testée). Étapes : rempoter une plante (15 min), faire son compost (30 min), planter des tomates (30 min), Sophia en slide 4 (cta B, « ARROSER / SON ESPRIT »), tailler un rosier (15 min), réussir ses semis (30 min). Vraies vidéos natives dans les 21 langues. Écarts : lv rempoter = transplanter un rosier de son pot (Roses Addicted, 575 vues) ; lv semis = la germination (Dārza ABC, 664 vues) ; hr semis = semer le chou en godets (Okusi Prirode) ; es-419 tomate = sembrar jitomate desde semilla. Titres natifs remis à la main là où YouTube rendait la traduction anglaise (pt-BR ×2, sr, es, pl ×2). Musique de sg-062.",
+ "slides": [
+  {
+   "type": "couverture",
+   "fr": {
+    "lignes": [
+     {
+      "t": "COMPÉTENCES",
+      "couleur": "brun",
+      "cap": 144
+     },
+     {
+      "t": "POUR AVOIR LA",
+      "cap": 130
+     },
+     {
+      "t": "MAIN VERTE",
+      "couleur": "brun",
+      "cap": 150
+     }
+    ]
+   },
+   "en": {
+    "lignes": [
+     {
+      "t": "SKILLS",
+      "couleur": "brun",
+      "cap": 144
+     },
+     {
+      "t": "FOR A",
+      "cap": 130
+     },
+     {
+      "t": "GREEN THUMB",
+      "couleur": "brun",
+      "cap": 150
+     }
+    ]
+   },
+   "de": {
+    "lignes": [
+     {
+      "t": "SKILLS FÜR",
+      "couleur": "brun",
+      "cap": 144
+     },
+     {
+      "t": "EINEN",
+      "cap": 130
+     },
+     {
+      "t": "GRÜNEN DAUMEN",
+      "couleur": "brun",
+      "cap": 150
+     }
+    ]
+   },
+   "it": {
+    "lignes": [
+     {
+      "t": "COMPETENZE",
+      "couleur": "brun",
+      "cap": 144
+     },
+     {
+      "t": "PER AVERE IL",
+      "cap": 130
+     },
+     {
+      "t": "POLLICE VERDE",
+      "couleur": "brun",
+      "cap": 150
+     }
+    ]
+   },
+   "pt-BR": {
+    "lignes": [
+     {
+      "t": "HABILIDADES",
+      "couleur": "brun",
+      "cap": 144
+     },
+     {
+      "t": "PARA TER",
+      "cap": 130
+     },
+     {
+      "t": "DEDO VERDE",
+      "couleur": "brun",
+      "cap": 150
+     }
+    ]
+   },
+   "tr": {
+    "lignes": [
+     {
+      "t": "BAHÇEDE",
+      "couleur": "brun",
+      "cap": 144
+     },
+     {
+      "t": "USTALAŞMAK İÇİN",
+      "cap": 130
+     },
+     {
+      "t": "BECERİLER",
+      "couleur": "brun",
+      "cap": 150
+     }
+    ]
+   },
+   "ro": {
+    "lignes": [
+     {
+      "t": "ABILITĂȚI",
+      "couleur": "brun",
+      "cap": 144
+     },
+     {
+      "t": "PENTRU O",
+      "cap": 130
+     },
+     {
+      "t": "GRĂDINĂ DE VIS",
+      "couleur": "brun",
+      "cap": 150
+     }
+    ]
+   },
+   "cs": {
+    "lignes": [
+     {
+      "t": "DOVEDNOSTI",
+      "couleur": "brun",
+      "cap": 144
+     },
+     {
+      "t": "PRO ŠIKOVNÉ",
+      "cap": 130
+     },
+     {
+      "t": "ZAHRADNÍKY",
+      "couleur": "brun",
+      "cap": 150
+     }
+    ]
+   },
+   "hu": {
+    "lignes": [
+     {
+      "t": "KÉSZSÉGEK,",
+      "couleur": "brun",
+      "cap": 144
+     },
+     {
+      "t": "HOGY MINDEN NÖVÉNYED",
+      "cap": 130
+     },
+     {
+      "t": "VIRÁGOZZON",
+      "couleur": "brun",
+      "cap": 150
+     }
+    ]
+   },
+   "el": {
+    "lignes": [
+     {
+      "t": "ΔΕΞΙΟΤΗΤΕΣ",
+      "couleur": "brun",
+      "cap": 144
+     },
+     {
+      "t": "ΓΙΑ ΕΝΑΝ",
+      "cap": 130
+     },
+     {
+      "t": "ΤΕΛΕΙΟ ΚΗΠΟ",
+      "couleur": "brun",
+      "cap": 150
+     }
+    ]
+   },
+   "sr": {
+    "lignes": [
+     {
+      "t": "VEŠTINE",
+      "couleur": "brun",
+      "cap": 144
+     },
+     {
+      "t": "ZA SAVRŠENU",
+      "cap": 130
+     },
+     {
+      "t": "BAŠTU",
+      "couleur": "brun",
+      "cap": 150
+     }
+    ]
+   },
+   "es": {
+    "lignes": [
+     {
+      "t": "HABILIDADES",
+      "couleur": "brun",
+      "cap": 144
+     },
+     {
+      "t": "PARA TENER BUENA MANO",
+      "cap": 130
+     },
+     {
+      "t": "CON LAS PLANTAS",
+      "couleur": "brun",
+      "cap": 150
+     }
+    ]
+   },
+   "es-419": {
+    "lignes": [
+     {
+      "t": "HABILIDADES",
+      "couleur": "brun",
+      "cap": 144
+     },
+     {
+      "t": "PARA TENER",
+      "cap": 130
+     },
+     {
+      "t": "MANO VERDE",
+      "couleur": "brun",
+      "cap": 150
+     }
+    ]
+   },
+   "pl": {
+    "lignes": [
+     {
+      "t": "UMIEJĘTNOŚCI,",
+      "couleur": "brun",
+      "cap": 144
+     },
+     {
+      "t": "ŻEBY MIEĆ RĘKĘ",
+      "cap": 130
+     },
+     {
+      "t": "DO ROŚLIN",
+      "couleur": "brun",
+      "cap": 150
+     }
+    ]
+   },
+   "sk": {
+    "lignes": [
+     {
+      "t": "ZRUČNOSTI",
+      "couleur": "brun",
+      "cap": 144
+     },
+     {
+      "t": "PRE ŠIKOVNÝCH",
+      "cap": 130
+     },
+     {
+      "t": "ZÁHRADKÁROV",
+      "couleur": "brun",
+      "cap": 150
+     }
+    ]
+   },
+   "hr": {
+    "lignes": [
+     {
+      "t": "VJEŠTINE",
+      "couleur": "brun",
+      "cap": 144
+     },
+     {
+      "t": "ZA SAVRŠEN",
+      "cap": 130
+     },
+     {
+      "t": "VRT",
+      "couleur": "brun",
+      "cap": 150
+     }
+    ]
+   },
+   "sv": {
+    "lignes": [
+     {
+      "t": "FÄRDIGHETER",
+      "couleur": "brun",
+      "cap": 144
+     },
+     {
+      "t": "FÖR GRÖNA",
+      "cap": 130
+     },
+     {
+      "t": "FINGRAR",
+      "couleur": "brun",
+      "cap": 150
+     }
+    ]
+   },
+   "lv": {
+    "lignes": [
+     {
+      "t": "PRASMES",
+      "couleur": "brun",
+      "cap": 144
+     },
+     {
+      "t": "VEIKSMĪGAM",
+      "cap": 130
+     },
+     {
+      "t": "DĀRZNIEKAM",
+      "couleur": "brun",
+      "cap": 150
+     }
+    ]
+   },
+   "bg": {
+    "lignes": [
+     {
+      "t": "УМЕНИЯ",
+      "couleur": "brun",
+      "cap": 144
+     },
+     {
+      "t": "ЗА ПЕРФЕКТНА",
+      "cap": 130
+     },
+     {
+      "t": "ГРАДИНА",
+      "couleur": "brun",
+      "cap": 150
+     }
+    ]
+   },
+   "fi": {
+    "lignes": [
+     {
+      "t": "TAIDOT,",
+      "couleur": "brun",
+      "cap": 144
+     },
+     {
+      "t": "JOILLA SINUSTA TULEE",
+      "cap": 130
+     },
+     {
+      "t": "VIHERPEUKALO",
+      "couleur": "brun",
+      "cap": 150
+     }
+    ]
+   },
+   "lt": {
+    "lignes": [
+     {
+      "t": "ĮGŪDŽIAI",
+      "couleur": "brun",
+      "cap": 144
+     },
+     {
+      "t": "SĖKMINGAM",
+      "cap": 130
+     },
+     {
+      "t": "SODININKUI",
+      "couleur": "brun",
+      "cap": 150
+     }
+    ]
+   }
+  },
+  {
+   "type": "etape",
+   "fr": {
+    "titre": [
+     "REMPOTER",
+     [
+      {
+       "t": "UNE PLANTE",
+       "couleur": "#3a929a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "lFPYt1XTTtA",
+     "titre": "Quand et comment rempoter une plante d'intérieur - Truffaut",
+     "chaine": "TRUFFAUT",
+     "vues": "114 k vues",
+     "date": "il y a 2 ans",
+     "duree": "3:15",
+     "avatar": "https://yt3.ggpht.com/G5wa_QDyZ9UMIHr8CaplXdO_SeFWsP8Zr7_cZ_vj5fof6guJUuNfy8dj8D4kk3mr7gPH2LOCLXk=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min pour apprendre"
+    ]
+   },
+   "en": {
+    "titre": [
+     "REPOT",
+     [
+      {
+       "t": "A PLANT",
+       "couleur": "#3a929a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "-gqR81-hMPY",
+     "titre": "How to Repot a Houseplant 🌿// Garden Answer",
+     "chaine": "Garden Answer",
+     "vues": "94K views",
+     "date": "8 years ago",
+     "duree": "2:48",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_mGseV--srbGni-gMiiyYqcWE53LDvYDLHKK6Xw68cdb8w=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min to learn"
+    ]
+   },
+   "de": {
+    "titre": [
+     "PFLANZEN",
+     [
+      {
+       "t": "UMTOPFEN",
+       "couleur": "#3a929a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "HEH0OPoH1HU",
+     "titre": "Zimmerpflanzen richtig umtopfen! 🌱- Umtopfen in 5 einfachen Schritten",
+     "chaine": "Der Gartencoach",
+     "vues": "18.741 Aufrufe",
+     "date": "vor 6 Jahren",
+     "duree": "8:25",
+     "avatar": "https://yt3.ggpht.com/oJ64QLWaQVWKk85lplq5X02GBOI9w_R7PC4khlY_nfACLSkpMxli6XJ6YH-RTRGqQ53oSNXf=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 Min. zum Lernen"
+    ]
+   },
+   "it": {
+    "titre": [
+     "RINVASARE",
+     [
+      {
+       "t": "UNA PIANTA",
+       "couleur": "#3a929a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "-scVOrfttX8",
+     "titre": "Rinvaso di una pianta d'appartamento",
+     "chaine": "claber",
+     "vues": "132K visualizzazioni",
+     "date": "15 anni fa",
+     "duree": "3:23",
+     "avatar": "https://yt3.ggpht.com/bNTihhqxUGq1qUTZsvw_WFGWUV_1W33Lv-vxu90CjtArvlxVaJ0IJ4yN_cnmTYqfkvYVtEuuasQ=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min per imparare"
+    ]
+   },
+   "pt-BR": {
+    "titre": [
+     "TROCAR",
+     [
+      {
+       "t": "O VASO",
+       "couleur": "#3a929a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "Gf5cCyednG8",
+     "titre": "Aprenda a TROCAR de VASO a sua planta, sem dificuldades.",
+     "chaine": "Cultivando",
+     "vues": "511 mil visualizações",
+     "date": "há 7 anos",
+     "duree": "8:53",
+     "avatar": "https://yt3.ggpht.com/7n4MfV2RF-MsaJi5aWCEQzIWzyDn7osqoqEUPp0Rt1R0hF_e5Th3et7lF2s6L0RFjHpPiyVF=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min para aprender"
+    ]
+   },
+   "tr": {
+    "titre": [
+     "SAKSI",
+     [
+      {
+       "t": "DEĞİŞTİRMEK",
+       "couleur": "#3a929a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "lEAUvo-o28o",
+     "titre": "Çiçeklerde toprak değişimi, bitkilerde saksı değişimi nasıl olmalı ?",
+     "chaine": "Gül Çiçek Sarayı",
+     "vues": "108 B görüntüleme",
+     "date": "7 yıl önce",
+     "duree": "4:42",
+     "avatar": "https://yt3.ggpht.com/uNtA7yDjFGC8o7c4wOC8prJgVSa3IQGXV9JHSrYKnpr92qtrFPej-sE-eGWV2UjdnoqTEwbR=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 dakikada öğrenilir"
+    ]
+   },
+   "ro": {
+    "titre": [
+     "SĂ SCHIMBI",
+     [
+      {
+       "t": "GHIVECIUL",
+       "couleur": "#3a929a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "e2vzz5aOBbM",
+     "titre": "Cum schimbăm corect ghiveciul florilor",
+     "chaine": "Carli Marian",
+     "vues": "37 K vizionări",
+     "date": "acum 7 ani",
+     "duree": "8:27",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_mJBKcUNCQ82dvbglEoS_wd062xmMwUHWAXfaASYYL55Q=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min de învățat"
+    ]
+   },
+   "cs": {
+    "titre": [
+     "PŘESADIT",
+     [
+      {
+       "t": "KVĚTINU",
+       "couleur": "#3a929a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "HfJUYcwrcDA",
+     "titre": "Přesazování pokojových rostlin",
+     "chaine": "Zahradnická kuchařka",
+     "vues": "35 tis. zhlédnutí",
+     "date": "před 8 lety",
+     "duree": "1:49",
+     "avatar": "https://yt3.ggpht.com/Hj6WH2wIAOHLV30JU9Xoiz0bW8Yx2F41md5s9PfL_sz7YxRJq7Y6z2W3BG01yf6EULNl9_SLjw=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min na naučení"
+    ]
+   },
+   "hu": {
+    "titre": [
+     "NÖVÉNYT",
+     [
+      {
+       "t": "ÁTÜLTETNI",
+       "couleur": "#3a929a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "HEsqcfohABA",
+     "titre": "Hogyan ültessük át a virágot nagyobb cserépbe?",
+     "chaine": "VideoSmart",
+     "vues": "36 E megtekintés",
+     "date": "12 évvel ezelőtt",
+     "duree": "2:52",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_lZgCV5gafg8NpwAlZiPKiV3gjSP0_J24gM8BVvQiPupg=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 perc a tanuláshoz"
+    ]
+   },
+   "el": {
+    "titre": [
+     "ΜΕΤΑΦΥΤΕΥΣΗ",
+     [
+      {
+       "t": "ΣΕ ΓΛΑΣΤΡΑ",
+       "couleur": "#3a929a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "YfhUtrOZIvA",
+     "titre": "🌱 Μεταφύτευση φυτών σε μεγαλύτερη γλάστρα - Τα Μυστικά του Κήπου",
+     "chaine": "Τα Μυστικά του Κήπου",
+     "vues": "88 χιλ. προβολές",
+     "date": "πριν από 5 έτη",
+     "duree": "3:47",
+     "avatar": "https://yt3.ggpht.com/rit3Bx5sSAXcgB_NmGNfr0wzCmv5uolOcWj3xlE6McLsYEOcoyl3yyH2UgYhDCbGYNlXpSYyUg=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 λεπτά για να μάθεις"
+    ]
+   },
+   "sr": {
+    "titre": [
+     "PRESADITI",
+     [
+      {
+       "t": "BILJKU",
+       "couleur": "#3a929a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "gSigXeHvTY0",
+     "titre": "Presađivanje sobnih biljaka - kad i kako?",
+     "chaine": "Cvetni pozdrav",
+     "vues": "72 hilj. pregleda",
+     "date": "pre 1 godine",
+     "duree": "23:29",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_kF9utHXYQ5ByneUkK8UmtF72kxnRMv9auZMokxX5ynKmE=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min za učenje"
+    ]
+   },
+   "es": {
+    "titre": [
+     "TRASPLANTAR",
+     [
+      {
+       "t": "UNA PLANTA",
+       "couleur": "#3a929a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "h78ownBs0nU",
+     "titre": "Cómo trasplantar una planta en maceta | LEROY MERLIN",
+     "chaine": "Leroy Merlin España",
+     "vues": "5,9 K visualizaciones",
+     "date": "hace 3 años",
+     "duree": "2:07",
+     "avatar": "https://yt3.ggpht.com/_UMeybp5CYzsMhyWrddPWitD2iobGHdShX74ReFZ6chFZsjjPdYcN29Wx75euyugPHWDVagIyA=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min para aprender"
+    ]
+   },
+   "es-419": {
+    "titre": [
+     "TRASPLANTAR",
+     [
+      {
+       "t": "UNA PLANTA",
+       "couleur": "#3a929a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "4SrGZK7rL6k",
+     "titre": "Cómo trasplantar una planta",
+     "chaine": "Hágalo Usted Mismo con Sodimac",
+     "vues": "205 k vistas",
+     "date": "hace 4 años",
+     "duree": "7:05",
+     "avatar": "https://yt3.ggpht.com/uaZgosdNrWj9rHiVkUv2-kYWSyFE07KZu7tj-3ICpy4_sG3CBUtSMs-tCeJMufTVCY7ytsxdMQ=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min para aprender"
+    ]
+   },
+   "pl": {
+    "titre": [
+     "PRZESADZIĆ",
+     [
+      {
+       "t": "ROŚLINĘ",
+       "couleur": "#3a929a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "CnByEgHbLNg",
+     "titre": "Przesadzanie roślin doniczkowych. Przesadzać czy nie? Kiedy i jak przesadzić rośliny doniczkowe?",
+     "chaine": "ogród na co dzień",
+     "vues": "186 tys. wyświetleń",
+     "date": "6 lat temu",
+     "duree": "4:52",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_kglqurLhukp-eYAw2QjOjfn40im4TxZNjBg0Px9dGrYkY=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min nauki"
+    ]
+   },
+   "sk": {
+    "titre": [
+     "PRESADIŤ",
+     [
+      {
+       "t": "RASTLINU",
+       "couleur": "#3a929a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "YtnB_Dz7JUs",
+     "titre": "Zamia - zamiokulkas - presadenie zakúpenej izbovej rastliny (Rastlina, kvet)",
+     "chaine": "Janos Filly",
+     "vues": "39 tis. zhliadnutí",
+     "date": "pred 10 rokmi",
+     "duree": "3:30",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_mWZKFiEy1l1Na-v15hbLMAbGAY7nNXt0GxguVVqjJ7aK4=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min na naučenie"
+    ]
+   },
+   "hr": {
+    "titre": [
+     "PRESADITI",
+     [
+      {
+       "t": "BILJKU",
+       "couleur": "#3a929a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "4ZEioJMMwps",
+     "titre": "Presađivanje i njega sobnog bilja - Vrtlarska Radionica by Pevex",
+     "chaine": "Pevex",
+     "vues": "14 tis. pregleda",
+     "date": "prije 5 godina",
+     "duree": "3:15",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_lesWaPMxrHYeTf85AXfLoV1h75-dM4xc91bsS4k8OYE_k=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min za učenje"
+    ]
+   },
+   "sv": {
+    "titre": [
+     "PLANTERA OM",
+     [
+      {
+       "t": "KRUKVÄXTER",
+       "couleur": "#3a929a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "BPlE-zGe7zw",
+     "titre": "Plantera om dina krukväxter - så här gör du",
+     "chaine": "Plantagen Sverige",
+     "vues": "490 tn visningar",
+     "date": "för 4 år sedan",
+     "duree": "0:52",
+     "avatar": "https://yt3.ggpht.com/Mx8bwNk_cP9E7T2Vqey54a7mS2XwLHkugMeTwbHLxvR6i36siZcuRmFwO6zcn42UdXQ_TGUJBw=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min att lära sig"
+    ]
+   },
+   "lv": {
+    "titre": [
+     "PĀRSTĀDĪT",
+     [
+      {
+       "t": "AUGU",
+       "couleur": "#3a929a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "hVQevUvs7ho",
+     "titre": "Stumbra rožu pārstādīšana no poda augsnē",
+     "chaine": "Roses Addicted",
+     "vues": "575 skatījumi",
+     "date": "pirms 5 gadiem",
+     "duree": "3:16",
+     "avatar": "https://yt3.ggpht.com/eo2xfZNcf5diCwNzwdEd85YggiRYVmgfxdB0wx-8MWA2t6fb49wzlXq62_fdqq8uO9BI1I5plp0=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min, lai iemācītos"
+    ]
+   },
+   "bg": {
+    "titre": [
+     "ПРЕСАДИ",
+     [
+      {
+       "t": "РАСТЕНИЕ",
+       "couleur": "#3a929a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "R97YxIErOHM",
+     "titre": "Пресаждане на стайни растения",
+     "chaine": "Mr.Bricolage Bulgaria",
+     "vues": "12 хил. показвания",
+     "date": "преди 10 години",
+     "duree": "2:19",
+     "avatar": "https://yt3.ggpht.com/7bNkj7q-qZUr7F5gZ9y-VTd8k-r2cxM9WSyGObx0VhQKc-9v0cekFkUyYlSgWbHykF1mmuZM_w=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 мин за учене"
+    ]
+   },
+   "fi": {
+    "titre": [
+     "VAIHDA",
+     [
+      {
+       "t": "MULLAT",
+       "couleur": "#3a929a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "_BvPzeaUZbA",
+     "titre": "Viherkasvien hoito - Istuttaminen ja mullanvaihto",
+     "chaine": "Kekkilä Garden",
+     "vues": "12 t. katselukertaa",
+     "date": "5 vuotta sitten",
+     "duree": "2:36",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_mQ-GLLKCXiT7V29IeP90laAdPi5NEZGxlTeg6f-hgqHg=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min opetteluun"
+    ]
+   },
+   "lt": {
+    "titre": [
+     "PERSODINTI",
+     [
+      {
+       "t": "AUGALĄ",
+       "couleur": "#3a929a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "d-AZ8CjU51k",
+     "titre": "Lapinių gėlių persodinimas | Augink lengviau!",
+     "chaine": "Žalia stotelė",
+     "vues": "4,9 tūkst. peržiūrų",
+     "date": "prieš 5 metus",
+     "duree": "4:31",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_l_ALHvYaYPzzn_gZFcnLCRn4xJSQCFzU6qOaBz1J-Q-C8=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min mokytis"
+    ]
+   }
+  },
+  {
+   "type": "etape",
+   "fr": {
+    "titre": [
+     "FAIRE",
+     [
+      {
+       "t": "SON COMPOST",
+       "couleur": "#a9715d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "df1PBBc-f2E",
+     "titre": "RÉALISER SON COMPOST EN 5 MOIS - Déchets de cuisine, déchets végétaux, etc...",
+     "chaine": "Le potager d'Olivier",
+     "vues": "370 k vues",
+     "date": "il y a 6 ans",
+     "duree": "10:14",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_nBPm_7LJ0E3WbTen1JU8DMSGl-5T0BeiPl_LqiEEdhpQE=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min pour apprendre"
+    ]
+   },
+   "en": {
+    "titre": [
+     "MAKE YOUR",
+     [
+      {
+       "t": "OWN COMPOST",
+       "couleur": "#a9715d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "_K25WjjCBuw",
+     "titre": "How To Make Compost - Fast and Easy",
+     "chaine": "GrowVeg",
+     "vues": "1.5M views",
+     "date": "4 years ago",
+     "duree": "9:29",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_mYSOY3Tstu8-Ou1ZqEAWleFxrlqVgzUNiRbmgtQT5vw7y-=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min to learn"
+    ]
+   },
+   "de": {
+    "titre": [
+     "KOMPOST",
+     [
+      {
+       "t": "ANLEGEN",
+       "couleur": "#a9715d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "Hu8YzqWny0c",
+     "titre": "Kompost richtig anlegen - Schritt für Schritt erklärt [Kompost neu anlegen]",
+     "chaine": "Gartenzeile",
+     "vues": "67.184 Aufrufe",
+     "date": "vor 2 Jahren",
+     "duree": "3:37",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_lYKlPrK8KBL0TagTtmEZR8WWequN_hsCS2WbKgHN0FDQ=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 Min. zum Lernen"
+    ]
+   },
+   "it": {
+    "titre": [
+     "FARE",
+     [
+      {
+       "t": "IL COMPOST",
+       "couleur": "#a9715d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "xzNJvkOcCbU",
+     "titre": "COME FARE IL COMPOST: COMPOSTIERA FAI DA TE",
+     "chaine": "Bosco di Ogigia",
+     "vues": "712K visualizzazioni",
+     "date": "7 anni fa",
+     "duree": "8:37",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_lUPBkPF0fNNpqnQTajyV5FCN0rZjWySDK5zibDTCuMw9I=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min per imparare"
+    ]
+   },
+   "pt-BR": {
+    "titre": [
+     "FAZER",
+     [
+      {
+       "t": "COMPOSTAGEM",
+       "couleur": "#a9715d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "MnpUWPUXGu4",
+     "titre": "Compostagem Simples (transforme lixo orgânico em terra)",
+     "chaine": "Tarumã Agroecologia",
+     "vues": "145 mil visualizações",
+     "date": "há 6 anos",
+     "duree": "3:45",
+     "avatar": "https://yt3.ggpht.com/anIReIdbBgdX14eBpkHxn4hMsu7ISzVXX3edk3w-x_Bs1uCo423yjLm05spZbPiS1hvscSqQxg=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min para aprender"
+    ]
+   },
+   "tr": {
+    "titre": [
+     "KOMPOST",
+     [
+      {
+       "t": "YAPMAK",
+       "couleur": "#a9715d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "pNxoe6jNvWQ",
+     "titre": "Organik kompost toprak nasıl yapılır - Organik Gübre -Organik tarım yöntemleri",
+     "chaine": "Aşk Patatesi",
+     "vues": "42 B görüntüleme",
+     "date": "3 yıl önce",
+     "duree": "3:58",
+     "avatar": "https://yt3.ggpht.com/vpfOo7lmRzPC7jqKd278tHngyiTmdHLzLHfoKEhxAbUsLQEGI0mltSVUgtxODU_EjvyFfyghYQ=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 dakikada öğrenilir"
+    ]
+   },
+   "ro": {
+    "titre": [
+     "SĂ FACI",
+     [
+      {
+       "t": "COMPOST",
+       "couleur": "#a9715d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "AqE2fyGIV9g",
+     "titre": "Cum se face compostul, pe intelesul tuturor",
+     "chaine": "Gradina BIO Legumix",
+     "vues": "152 K vizionări",
+     "date": "acum 4 ani",
+     "duree": "11:58",
+     "avatar": "https://yt3.ggpht.com/krEpzQa9_-HYYInOfwWAGkS0ubn5CHyFwUrwqsntSdROq7BEs-Wecy_wDjGo0yXYx-YjZm0idAY=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min de învățat"
+    ]
+   },
+   "cs": {
+    "titre": [
+     "ZALOŽIT",
+     [
+      {
+       "t": "KOMPOST",
+       "couleur": "#a9715d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "7UqH2y3MqOY",
+     "titre": "Jak založit a vést kompost",
+     "chaine": "Rady do zahrady",
+     "vues": "168 tis. zhlédnutí",
+     "date": "před 12 lety",
+     "duree": "8:06",
+     "avatar": "https://yt3.ggpht.com/-N5SNPWvlwymQz1gecvrZWd7P8T_kUKhdngVJ9tvjkhk2bQJMnDERwuVXwRix5ZGH1hmhCmStQ=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min na naučení"
+    ]
+   },
+   "hu": {
+    "titre": [
+     "KOMPOSZTOT",
+     [
+      {
+       "t": "KÉSZÍTENI",
+       "couleur": "#a9715d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "H5XjN1Xh-aA",
+     "titre": "Profi komposztálás házilag",
+     "chaine": "Őry Barnabás",
+     "vues": "46 E megtekintés",
+     "date": "5 évvel ezelőtt",
+     "duree": "4:27",
+     "avatar": "https://yt3.ggpht.com/quj6ro2d8--sEhHJ7Sik9LBMncyJtlo2C95ydm9u5PUQLOoqtAKv2nlB4eoFhFQyI_0u-FizMA=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 perc a tanuláshoz"
+    ]
+   },
+   "el": {
+    "titre": [
+     "ΚΟΜΠΟΣΤ",
+     [
+      {
+       "t": "ΣΤΟ ΣΠΙΤΙ",
+       "couleur": "#a9715d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "HF_CrzouQww",
+     "titre": "Πώς να φτιάξεις το δικό σου κομπόστ; | LEROY MERLIN GREECE",
+     "chaine": "Leroy Merlin Greece",
+     "vues": "55 χιλ. προβολές",
+     "date": "πριν από 8 έτη",
+     "duree": "4:14",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_mQRR7-9e8E1dbIo6i3983lf1ePsjCXFjPzrvpp3sDzl9U=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 λεπτά για να μάθεις"
+    ]
+   },
+   "sr": {
+    "titre": [
+     "NAPRAVITI",
+     [
+      {
+       "t": "KOMPOST",
+       "couleur": "#a9715d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "UfD5dm6Qsls",
+     "titre": "Kako napraviti kompost?",
+     "chaine": "Misli o prirodi!",
+     "vues": "9 hilj. pregleda",
+     "date": "pre 5 godina",
+     "duree": "2:06",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_mCAT3-Sw4dzvzNr07e1VHxadVDXMWEvOgoj9CFSlSLnuI=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min za učenje"
+    ]
+   },
+   "es": {
+    "titre": [
+     "PREPARAR",
+     [
+      {
+       "t": "COMPOST",
+       "couleur": "#a9715d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "KLyM2s6XtjE",
+     "titre": "Como hacer Compost en Baldes con Mayor Carga Nutritiva - Resultado en 60 dias - Compostera casera",
+     "chaine": "Cosas del Jardin",
+     "vues": "3,1 M de visualizaciones",
+     "date": "hace 6 años",
+     "duree": "11:41",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_mI2dHAMCt0Y1b9q7WsJN-mP0gFsXxS4DuMwA2P3Td9VSw=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min para aprender"
+    ]
+   },
+   "es-419": {
+    "titre": [
+     "PREPARAR",
+     [
+      {
+       "t": "COMPOSTA",
+       "couleur": "#a9715d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "PL83nBs5XL4",
+     "titre": "¿CÓMO HACER COMPOSTA CASERA? / CLICK",
+     "chaine": "Historias en un Click",
+     "vues": "3.3 M de vistas",
+     "date": "hace 10 años",
+     "duree": "8:49",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_mHcoh212P_ymNy7iy1fRmmefo_9lAnZmgCtSv30cOdRw=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min para aprender"
+    ]
+   },
+   "pl": {
+    "titre": [
+     "ZROBIĆ",
+     [
+      {
+       "t": "KOMPOST",
+       "couleur": "#a9715d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "CI0wbRvVvUY",
+     "titre": "Jak kompostować? Wszystko co musisz wiedzieć o kompoście w 3 minuty!",
+     "chaine": "Działkowcy Podlasie",
+     "vues": "68 tys. wyświetleń",
+     "date": "5 lat temu",
+     "duree": "2:45",
+     "avatar": "https://yt3.ggpht.com/EHpwuLYw9DVJS_WltCaHMFHZKNuFxsVug1Do2U7xjzE3D5l0JV0GY_GIqoOWTPx2YWqtWXBryA=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min nauki"
+    ]
+   },
+   "sk": {
+    "titre": [
+     "ZALOŽIŤ",
+     [
+      {
+       "t": "KOMPOST",
+       "couleur": "#a9715d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "IxURUw0c-i4",
+     "titre": "O kompostovaní #3 - Ako si založiť kvalitný kompost?",
+     "chaine": "KOSIT Group",
+     "vues": "22 tis. zhliadnutí",
+     "date": "pred 8 rokmi",
+     "duree": "5:03",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_kCsAdSnlpaiGOGwCaG6Oy3BpnHlJ8sjlYGJ4zXVqUayA=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min na naučenie"
+    ]
+   },
+   "hr": {
+    "titre": [
+     "NAPRAVITI",
+     [
+      {
+       "t": "KOMPOST",
+       "couleur": "#a9715d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "C4LkTcWcSzU",
+     "titre": "Osnove kompostiranja",
+     "chaine": "Naš vrt",
+     "vues": "25 tis. pregleda",
+     "date": "prije 7 godina",
+     "duree": "2:17",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_mprfmZJHSMgDCTKEBm3Jw9-PZ1Ec3HRHfhbgj7JR000A=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min za učenje"
+    ]
+   },
+   "sv": {
+    "titre": [
+     "GÖRA",
+     [
+      {
+       "t": "KOMPOST",
+       "couleur": "#a9715d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "oUC9T4LTcsE",
+     "titre": "Granngården tipsar - så startar du en varmkompost",
+     "chaine": "GranngardenAB",
+     "vues": "77 tn visningar",
+     "date": "för 12 år sedan",
+     "duree": "2:23",
+     "avatar": "https://yt3.ggpht.com/Vl0qTm3VQLIExGs5Mr5AuhxBalDluMZJEAtkXGzl7Wyghsu8n1fvZsWTxmrNHP23hqe-2JKk_Q=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min att lära sig"
+    ]
+   },
+   "lv": {
+    "titre": [
+     "VEIDOT",
+     [
+      {
+       "t": "KOMPOSTU",
+       "couleur": "#a9715d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "1Apfksl_VDU",
+     "titre": "Dārza jautājums: No kā un kur veidot kompostu dārzā",
+     "chaine": "Delfi.lv",
+     "vues": "2,6 tūkst. skatījumu",
+     "date": "pirms 3 gadiem",
+     "duree": "10:45",
+     "avatar": "https://yt3.ggpht.com/06RA27qXSgxUzLCqVUpQiYnZlPiYpGzXXE3NbPOnAd4tkuj1oLBVKkHFtTaYPk3EgaSDhoSMEA=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min, lai iemācītos"
+    ]
+   },
+   "bg": {
+    "titre": [
+     "НАПРАВИ",
+     [
+      {
+       "t": "КОМПОСТ",
+       "couleur": "#a9715d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "4W6bALCrM_0",
+     "titre": "Как да си направим компост",
+     "chaine": "ecovarna. info",
+     "vues": "4,2 хил. показвания",
+     "date": "преди 4 години",
+     "duree": "2:40",
+     "avatar": "https://yt3.ggpht.com/Tz1uhdFArZfQX2viIgvE4eUtagCTjzTJq-Uh5XiKHdFQlu8_jJfFTlqZKNW5ATNomfmArmiAQg=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 мин за учене"
+    ]
+   },
+   "fi": {
+    "titre": [
+     "KOMPOSTOI",
+     [
+      {
+       "t": "OIKEIN",
+       "couleur": "#a9715d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "axOC9xNdLsk",
+     "titre": "Kompostointi - näin onnistut!",
+     "chaine": "Tammenkoti",
+     "vues": "24 t. katselukertaa",
+     "date": "2 vuotta sitten",
+     "duree": "26:28",
+     "avatar": "https://yt3.ggpht.com/5TMfVTjqiFU_0bI5zrWBp0MU2cST5Wm6utQk3n9AecAhtzWsXK_xFakQaFyHMEiUqXwOUBmQX5o=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min opetteluun"
+    ]
+   },
+   "lt": {
+    "titre": [
+     "KOMPOSTUOTI",
+     [
+      {
+       "t": "TEISINGAI",
+       "couleur": "#a9715d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "Jii2ld3yT1Q",
+     "titre": "Kompostavimas, kaip kompostuoti / Apzeldinimo kursai Geltonas Karutis",
+     "chaine": "Geltonas Karutis",
+     "vues": "24 tūkst. peržiūrų",
+     "date": "prieš 12 metų",
+     "duree": "4:02",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_mCIkiJnqTgZHaZSEZFnhQLMNmV8w-FM10slKZTRIpSgv8=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min mokytis"
+    ]
+   }
+  },
+  {
+   "type": "etape",
+   "app": "sophia",
+   "fr": {
+    "titre": [
+     "ARROSER",
+     [
+      {
+       "t": "SON ESPRIT",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "apprends un truc nouveau",
+      "chaque jour."
+     ]
+    },
+    "sous": [
+     "5 min par jour"
+    ]
+   },
+   "en": {
+    "titre": [
+     "WATER",
+     [
+      {
+       "t": "YOUR MIND",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "learn something new",
+      "every day."
+     ]
+    },
+    "sous": [
+     "5 min a day"
+    ]
+   },
+   "de": {
+    "titre": [
+     "DEN GEIST",
+     [
+      {
+       "t": "GIESSEN",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "lern jeden Tag",
+      "etwas Neues."
+     ]
+    },
+    "sous": [
+     "5 Min. am Tag"
+    ]
+   },
+   "it": {
+    "titre": [
+     "INNAFFIARE",
+     [
+      {
+       "t": "LA MENTE",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "impara qualcosa di nuovo",
+      "ogni giorno."
+     ]
+    },
+    "sous": [
+     "5 min al giorno"
+    ]
+   },
+   "pt-BR": {
+    "titre": [
+     "REGAR",
+     [
+      {
+       "t": "A MENTE",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "aprenda algo novo",
+      "todo dia."
+     ]
+    },
+    "sous": [
+     "5 min por dia"
+    ]
+   },
+   "tr": {
+    "titre": [
+     "ZİHNİNİ",
+     [
+      {
+       "t": "SULA",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "her gün yeni",
+      "bir şey öğren."
+     ]
+    },
+    "sous": [
+     "günde 5 dk"
+    ]
+   },
+   "ro": {
+    "titre": [
+     "UDĂ-ȚI",
+     [
+      {
+       "t": "MINTEA",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "învață ceva nou",
+      "în fiecare zi."
+     ]
+    },
+    "sous": [
+     "5 min pe zi"
+    ]
+   },
+   "cs": {
+    "titre": [
+     "ZALÉVAT",
+     [
+      {
+       "t": "SVOU MYSL",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "nauč se každý den",
+      "něco nového."
+     ]
+    },
+    "sous": [
+     "5 min denně"
+    ]
+   },
+   "hu": {
+    "titre": [
+     "ÖNTÖZD",
+     [
+      {
+       "t": "AZ ELMÉD",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "tanulj valami újat",
+      "minden nap."
+     ]
+    },
+    "sous": [
+     "napi 5 perc"
+    ]
+   },
+   "el": {
+    "titre": [
+     "ΠΟΤΙΣΕ",
+     [
+      {
+       "t": "ΤΟ ΜΥΑΛΟ ΣΟΥ",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "μάθε κάτι καινούργιο",
+      "κάθε μέρα."
+     ]
+    },
+    "sous": [
+     "5 λεπτά τη μέρα"
+    ]
+   },
+   "sr": {
+    "titre": [
+     "ZALIVATI",
+     [
+      {
+       "t": "SVOJ UM",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "nauči nešto novo",
+      "svaki dan."
+     ]
+    },
+    "sous": [
+     "5 min dnevno"
+    ]
+   },
+   "es": {
+    "titre": [
+     "REGAR",
+     [
+      {
+       "t": "LA MENTE",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "aprende algo nuevo",
+      "cada día."
+     ]
+    },
+    "sous": [
+     "5 min al día"
+    ]
+   },
+   "es-419": {
+    "titre": [
+     "REGAR",
+     [
+      {
+       "t": "TU MENTE",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "aprende algo nuevo",
+      "todos los días."
+     ]
+    },
+    "sous": [
+     "5 min al día"
+    ]
+   },
+   "pl": {
+    "titre": [
+     "PODLEWAĆ",
+     [
+      {
+       "t": "SWÓJ UMYSŁ",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "naucz się czegoś",
+      "nowego każdego dnia."
+     ]
+    },
+    "sous": [
+     "5 min dziennie"
+    ]
+   },
+   "sk": {
+    "titre": [
+     "POLIEVAŤ",
+     [
+      {
+       "t": "SVOJU MYSEĽ",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "nauč sa každý deň",
+      "niečo nové."
+     ]
+    },
+    "sous": [
+     "5 min denne"
+    ]
+   },
+   "hr": {
+    "titre": [
+     "ZALIJEVATI",
+     [
+      {
+       "t": "SVOJ UM",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "nauči nešto novo",
+      "svaki dan."
+     ]
+    },
+    "sous": [
+     "5 min dnevno"
+    ]
+   },
+   "sv": {
+    "titre": [
+     "VATTNA",
+     [
+      {
+       "t": "DITT SINNE",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "lär dig något nytt",
+      "varje dag."
+     ]
+    },
+    "sous": [
+     "5 min om dagen"
+    ]
+   },
+   "lv": {
+    "titre": [
+     "LAISTĪT",
+     [
+      {
+       "t": "SAVU PRĀTU",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "uzzini ko jaunu",
+      "katru dienu."
+     ]
+    },
+    "sous": [
+     "5 min dienā"
+    ]
+   },
+   "bg": {
+    "titre": [
+     "ПОЛИВАЙ",
+     [
+      {
+       "t": "УМА СИ",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "научи нещо ново",
+      "всеки ден."
+     ]
+    },
+    "sous": [
+     "5 мин на ден"
+    ]
+   },
+   "fi": {
+    "titre": [
+     "KASTELE",
+     [
+      {
+       "t": "MIELESI",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "opi jotain uutta",
+      "joka päivä."
+     ]
+    },
+    "sous": [
+     "5 min päivässä"
+    ]
+   },
+   "lt": {
+    "titre": [
+     "LAISTYK",
+     [
+      {
+       "t": "SAVO PROTĄ",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "išmok ką nors naujo",
+      "kiekvieną dieną."
+     ]
+    },
+    "sous": [
+     "5 min per dieną"
+    ]
+   }
+  },
+  {
+   "type": "etape",
+   "fr": {
+    "titre": [
+     "PLANTER",
+     [
+      {
+       "t": "DES TOMATES",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "biWA-FlXz6w",
+     "titre": "Planter la tomate",
+     "chaine": "Gerbeaud.com",
+     "vues": "192 k vues",
+     "date": "il y a 9 ans",
+     "duree": "1:47",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_lmolSgl0505mITdCr7zDLKKdfr4tkpWdjDxgOOPCcslA=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min pour apprendre"
+    ]
+   },
+   "en": {
+    "titre": [
+     "PLANT",
+     [
+      {
+       "t": "TOMATOES",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "OMIbtIZ2E-Q",
+     "titre": "How to Grow Tomatoes from Seed to Harvest | COMPLETE GUIDE",
+     "chaine": "LucasGrowsBest",
+     "vues": "428K views",
+     "date": "4 years ago",
+     "duree": "15:07",
+     "avatar": "https://yt3.ggpht.com/xyOvxlU2pkeUgUb0q1N1ZjfZS54R649N1-kf-QvjO-aRcYFvIRrhvhvGxmAaB-110GdOBtFj=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min to learn"
+    ]
+   },
+   "de": {
+    "titre": [
+     "TOMATEN",
+     [
+      {
+       "t": "PFLANZEN",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "DRoPx53hM_M",
+     "titre": "Tomaten selber ziehen: Tomatenanbau für Anfänger",
+     "chaine": "Philognosie",
+     "vues": "186.638 Aufrufe",
+     "date": "vor 7 Jahren",
+     "duree": "6:34",
+     "avatar": "https://yt3.ggpht.com/Ga-NPOoYRcOUiMbS-PGi-1YA2SITPC2jSCG8C_PY6GFE6S_CfQCmD-YVNI6mzwOtkttxiH143p4=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 Min. zum Lernen"
+    ]
+   },
+   "it": {
+    "titre": [
+     "PIANTARE",
+     [
+      {
+       "t": "I POMODORI",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "QkV8qi0TWBQ",
+     "titre": "Come piantare i pomodori nell'orto",
+     "chaine": "Orto Da Coltivare",
+     "vues": "329K visualizzazioni",
+     "date": "5 anni fa",
+     "duree": "4:09",
+     "avatar": "https://yt3.ggpht.com/bMUb7HFti4CpPMWCdI83JWuYA53a8Bn3ve9WZJOArezLa1G9rSB_yJFpESTNj54uv_NbCdvQWFQ=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min per imparare"
+    ]
+   },
+   "pt-BR": {
+    "titre": [
+     "PLANTAR",
+     [
+      {
+       "t": "TOMATES",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "SPbbPk3GhlQ",
+     "titre": "COMO PLANTAR E CULTIVAR TOMATES",
+     "chaine": "Spagnhol Plantas",
+     "vues": "980 mil visualizações",
+     "date": "há 4 anos",
+     "duree": "16:56",
+     "avatar": "https://yt3.ggpht.com/lLJTtJa2Z4ohkKXgqXfih57KMcZ3ZZYSkBEpqE6-4L2MrwAqiwXjXCQkYth8myjx7na-qXjFdQ=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min para aprender"
+    ]
+   },
+   "tr": {
+    "titre": [
+     "DOMATES",
+     [
+      {
+       "t": "DİKMEK",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "D3n_uaO6TUI",
+     "titre": "DOMATES FİDESİ NASIL DİKİLİR",
+     "chaine": "Organik Yaşam",
+     "vues": "65 B görüntüleme",
+     "date": "7 yıl önce",
+     "duree": "3:40",
+     "avatar": "https://yt3.ggpht.com/xPBhBIJCUg7NLe17pbG5pdtL7jl28WfLtc0nCWkIy1RLvULaF_XDU73Vl7BsesvuyMPzf6vqCPM=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 dakikada öğrenilir"
+    ]
+   },
+   "ro": {
+    "titre": [
+     "SĂ PLANTEZI",
+     [
+      {
+       "t": "ROȘII",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "pj7QhKXtyJM",
+     "titre": "Plantarea roșiilor în grădină. Folosirea îngrășământului bio.🍅🍅🍅",
+     "chaine": "Secretele Gradinarului",
+     "vues": "28 K vizionări",
+     "date": "acum 5 ani",
+     "duree": "12:31",
+     "avatar": "https://yt3.ggpht.com/e_kDEEsoGDRGKVmW48mZYljUpwCTFgNsWNl8x3n6CZwIKfHMkcXD6H2SgiwDcROOi_85qC2W=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min de învățat"
+    ]
+   },
+   "cs": {
+    "titre": [
+     "ZASADIT",
+     [
+      {
+       "t": "RAJČATA",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "0npE3VsOdsc",
+     "titre": "Největší chyba při sázení rajčat: Bez tohoto v jamce jen zbytečně ztrácíte čas",
+     "chaine": "Zahrada Třetího Oka",
+     "vues": "31 tis. zhlédnutí",
+     "date": "před 6 měsíci",
+     "duree": "27:48",
+     "avatar": "https://yt3.ggpht.com/AyEyT2Fcujkurxw8EMqopdE-IaOlyywQ6Rg82P_a5yXcdBUUCnZGypCb_3l0rW2rdPyX2uXxzA=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min na naučení"
+    ]
+   },
+   "hu": {
+    "titre": [
+     "PARADICSOMOT",
+     [
+      {
+       "t": "ÜLTETNI",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "hd_3JFGgcYc",
+     "titre": "Paradicsom ültetése szabadföldbe Goldperger Andrással",
+     "chaine": "Kertbarát",
+     "vues": "170 E megtekintés",
+     "date": "6 évvel ezelőtt",
+     "duree": "6:15",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_kkgFumnuB4zVr3KIFeii1R0atIKNIMgItgW_ZwvrRNeQ=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 perc a tanuláshoz"
+    ]
+   },
+   "el": {
+    "titre": [
+     "ΝΑ ΦΥΤΕΨΕΙΣ",
+     [
+      {
+       "t": "ΝΤΟΜΑΤΕΣ",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "Q4KR_4WK-GI",
+     "titre": "Πώς φυτεύουμε ντομάτες και σε τι διαστάσεις. Μη χάσετε λεπτό από το βίντεο.",
+     "chaine": "Νikos Parintis@Politexnitis&Erimospitis",
+     "vues": "82 χιλ. προβολές",
+     "date": "πριν από 7 μήνες",
+     "duree": "14:04",
+     "avatar": "https://yt3.ggpht.com/BxWE20N6TQcoe-Htd_e3YZoQEyUUTPBqztVf0Zg9HxIdGJFsJqnkkzGVSmTPRn4XfcycUyzoaw=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 λεπτά για να μάθεις"
+    ]
+   },
+   "sr": {
+    "titre": [
+     "POSADITI",
+     [
+      {
+       "t": "PARADAJZ",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "uvhYiBMmuOw",
+     "titre": "Sadnja paradajza – ovo stavite u rupu i dobićete mnogo više plodova",
+     "chaine": "Kuvaj sa Tatjanom",
+     "vues": "7,1 hilj. pregleda",
+     "date": "pre 8 meseci",
+     "duree": "2:28",
+     "avatar": "https://yt3.ggpht.com/sxkpu3YEpoxQRRAPg9U1IMA6bphKrPuc-dstfEN3k-kNkqJGy5hWzrEYESW3NpQUbWWBqwpGN3o=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min za učenje"
+    ]
+   },
+   "es": {
+    "titre": [
+     "PLANTAR",
+     [
+      {
+       "t": "TOMATES",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "zKUIOBxuclg",
+     "titre": "TOMATES: COMO PLANTAR Y CULTIVAR TOMATES. GROWING TOMATOES",
+     "chaine": "El Huerto Familiar",
+     "vues": "5,8 M de visualizaciones",
+     "date": "hace 14 años",
+     "duree": "12:28",
+     "avatar": "https://yt3.ggpht.com/bVcOphRXqr2yb1j-C_deSw6MjsctkdxhhLLUx7KWuTuFopvd7K-WTIp5uGnNzv_hdonGi3H-vw=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min para aprender"
+    ]
+   },
+   "es-419": {
+    "titre": [
+     "SEMBRAR",
+     [
+      {
+       "t": "JITOMATE",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "CVPUSBfmca8",
+     "titre": "🍅 ¿Cómo sembrar JITOMATE en casa desde semilla paso a paso? ⭐️",
+     "chaine": "Agrorganicos",
+     "vues": "73 k vistas",
+     "date": "hace 1 año",
+     "duree": "17:33",
+     "avatar": "https://yt3.ggpht.com/O0HnVqttLxEc7Ww-V2QyVj7eCrnmDXfR4q1dgVZI1PkvmfD-JxJYhSO0FONfBfH70LhTYUF4HA=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min para aprender"
+    ]
+   },
+   "pl": {
+    "titre": [
+     "POSADZIĆ",
+     [
+      {
+       "t": "POMIDORY",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "4hAW_4OWkBk",
+     "titre": "Sadzenie pomidorów do gruntu.",
+     "chaine": "Zielone Pogotowie",
+     "vues": "467 tys. wyświetleń",
+     "date": "7 lat temu",
+     "duree": "6:57",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_lZX3JDGVgJioXSrk1i33k8HHZxIA6wQEUhVYm3SmCOBw=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min nauki"
+    ]
+   },
+   "sk": {
+    "titre": [
+     "ZASADIŤ",
+     [
+      {
+       "t": "PARADAJKY",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "EN6kdwZDbj4",
+     "titre": "Sadenie paradajok (NOVÁ ZÁHRADA)",
+     "chaine": "Televízia JOJ",
+     "vues": "8,6 tis. zhliadnutí",
+     "date": "pred 2 rokmi",
+     "duree": "4:48",
+     "avatar": "https://yt3.ggpht.com/8rPXBoj2l1nhd9C-DCXF-s3tx0i_36GJzJcxeMyYvyPpPNakQsyc5DYc5d_QLDeI74ILkmFSJQ=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min na naučenie"
+    ]
+   },
+   "hr": {
+    "titre": [
+     "POSADITI",
+     [
+      {
+       "t": "RAJČICE",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "B9Q9KSiof1k",
+     "titre": "Škola vrtlarstva - kako najbolje posaditi rajčice",
+     "chaine": "BAUHAUS Hrvatska",
+     "vues": "22 tis. pregleda",
+     "date": "prije 1 godine",
+     "duree": "7:16",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_l3tmoQPqH-N02qT3w8i74nkvYWv0WdOpOIeDGgPAsj02g=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min za učenje"
+    ]
+   },
+   "sv": {
+    "titre": [
+     "PLANTERA",
+     [
+      {
+       "t": "TOMATER",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "YlyQd602gEQ",
+     "titre": "Odla tomater - tips och råd",
+     "chaine": "Gunnebo Trädgård",
+     "vues": "112 tn visningar",
+     "date": "för 11 år sedan",
+     "duree": "5:36",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_nI5NIw6L88IpT3oc9gdnj36TXReiFU5ObfAqqW0lwdlw=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min att lära sig"
+    ]
+   },
+   "lv": {
+    "titre": [
+     "STĀDĪT",
+     [
+      {
+       "t": "TOMĀTUS",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "CR95EUnAmBI",
+     "titre": "Dārza padomi: tomātu stādīšana",
+     "chaine": "Rīta Panorāma",
+     "vues": "28 tūkst. skatījumu",
+     "date": "pirms 8 gadiem",
+     "duree": "2:43",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_mxooXYtlhMP4yC389fK2_VoSdwhTW2_X0MhxIyfndw1w=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min, lai iemācītos"
+    ]
+   },
+   "bg": {
+    "titre": [
+     "ЗАСАДИ",
+     [
+      {
+       "t": "ДОМАТИ",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "DXUkRRXdhuU",
+     "titre": "Засаждане  на домати в градината",
+     "chaine": "Полезно със Здраве",
+     "vues": "9,5 хил. показвания",
+     "date": "преди 2 години",
+     "duree": "6:03",
+     "avatar": "https://yt3.ggpht.com/S_vdkQ6RyLo8W5m8WEjfnljhx2lCDhXc6N1vmcwBz-1zMgnnjxmzOsAvDzUsd0xI4XTaxuWwhQ=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 мин за учене"
+    ]
+   },
+   "fi": {
+    "titre": [
+     "ISTUTA",
+     [
+      {
+       "t": "TOMAATIT",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "ZmiHRDoz2Lk",
+     "titre": "Tomaatin kasvatus - Tarkat ohjeet onnistumiseen",
+     "chaine": "Olli Leppisaari - Hyötykasvit",
+     "vues": "46 t. katselukertaa",
+     "date": "5 vuotta sitten",
+     "duree": "6:20",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_mJ6C_dkKxFJSZkrt8pkOk2xXQZfTdlozkkW42CEwz0t4g=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min opetteluun"
+    ]
+   },
+   "lt": {
+    "titre": [
+     "PASODINTI",
+     [
+      {
+       "t": "POMIDORUS",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "yg9trBwFwpo",
+     "titre": "Kaip sodinti pomidorus ir kaip tręšti sodinant pomidorus",
+     "chaine": "Sode ir šiltnamyje",
+     "vues": "5,5 tūkst. peržiūrų",
+     "date": "prieš 2 metus",
+     "duree": "12:38",
+     "avatar": "https://yt3.ggpht.com/S5rCbfuvQusMyUF0raKavkDvR9NsIeVPYn9wIMU_1c6YD4DjAw7WSoK4JPr9slHWCipptz18=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min mokytis"
+    ]
+   }
+  },
+  {
+   "type": "etape",
+   "fr": {
+    "titre": [
+     "TAILLER",
+     [
+      {
+       "t": "UN ROSIER",
+       "couleur": "#8a5cc2"
+      }
+     ]
+    ],
+    "video": {
+     "id": "-syaDoi2jYg",
+     "titre": "Comment tailler un rosier simplement",
+     "chaine": "Rustica",
+     "vues": "388 k vues",
+     "date": "il y a 5 ans",
+     "duree": "4:16",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_n34NrTOHaAmgV9AWu3HaPudoxKlAjOL_eYBlBNtrKrRA=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min pour apprendre"
+    ]
+   },
+   "en": {
+    "titre": [
+     "PRUNE",
+     [
+      {
+       "t": "A ROSE BUSH",
+       "couleur": "#8a5cc2"
+      }
+     ]
+    ],
+    "video": {
+     "id": "J6la_YikkQc",
+     "titre": "How to Prune Your Roses in 4 Easy Steps",
+     "chaine": "Gardenerd",
+     "vues": "2.1M views",
+     "date": "12 years ago",
+     "duree": "2:46",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_mqcRMRiLJmYYLxhtTgMOfHG3G8SmztkkfuDsmgk5_kp28=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min to learn"
+    ]
+   },
+   "de": {
+    "titre": [
+     "ROSEN",
+     [
+      {
+       "t": "SCHNEIDEN",
+       "couleur": "#8a5cc2"
+      }
+     ]
+    ],
+    "video": {
+     "id": "aEFLC4IB7s4",
+     "titre": "Rosen schneiden| Strauchrosen schneiden im Frühjahr",
+     "chaine": "kraut&rüben",
+     "vues": "72.701 Aufrufe",
+     "date": "vor 4 Jahren",
+     "duree": "4:12",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_l9EIZWYLPigtz8QTgplT1GbrvSEAuISvJcusq0s2aWJA=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 Min. zum Lernen"
+    ]
+   },
+   "it": {
+    "titre": [
+     "POTARE",
+     [
+      {
+       "t": "LE ROSE",
+       "couleur": "#8a5cc2"
+      }
+     ]
+    ],
+    "video": {
+     "id": "9f6jvtykwRk",
+     "titre": "POTARE LA ROSA - COME E QUANDO",
+     "chaine": "Alessandro Accastello Agronomo",
+     "vues": "174K visualizzazioni",
+     "date": "4 anni fa",
+     "duree": "6:24",
+     "avatar": "https://yt3.ggpht.com/uACXaaftsGgZBDtHYuYwuVQh8QXlH59nbYKBw19pA8X1NAVkjNWRphQSwmbezGzIQ-_hgSNLYQ=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min per imparare"
+    ]
+   },
+   "pt-BR": {
+    "titre": [
+     "PODAR",
+     [
+      {
+       "t": "ROSEIRAS",
+       "couleur": "#8a5cc2"
+      }
+     ]
+    ],
+    "video": {
+     "id": "Q7rkduj9AVE",
+     "titre": "Como podar ROSEIRAS pra ENCHER de flor",
+     "chaine": "Minhas Plantas",
+     "vues": "315 mil visualizações",
+     "date": "há 5 anos",
+     "duree": "14:15",
+     "avatar": "https://yt3.ggpht.com/Ewco-KaCJDaKkBrq9VGZLJqWYtv4nYm8Cb9EH36CYPtJ5KCofLOtabwzpUcwjk_vAYmNQXqS=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min para aprender"
+    ]
+   },
+   "tr": {
+    "titre": [
+     "GÜL",
+     [
+      {
+       "t": "BUDAMAK",
+       "couleur": "#8a5cc2"
+      }
+     ]
+    ],
+    "video": {
+     "id": "7qdddaze9Qk",
+     "titre": "GÜL BUDAMASI NASIL YAPILIR. Gül nasıl budanır #GülBudaması @aliboladan",
+     "chaine": "ali boladan",
+     "vues": "65 B görüntüleme",
+     "date": "2 yıl önce",
+     "duree": "4:47",
+     "avatar": "https://yt3.ggpht.com/jTlAvAkfxLMmfPzsp4FZobiken50NySLSBfCQwXSmiT-5qwS1Ky9rk0BMYVEB87epizitKWh=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 dakikada öğrenilir"
+    ]
+   },
+   "ro": {
+    "titre": [
+     "SĂ TAI",
+     [
+      {
+       "t": "TRANDAFIRII",
+       "couleur": "#8a5cc2"
+      }
+     ]
+    ],
+    "video": {
+     "id": "JfuyBpI6wMg",
+     "titre": "Când și cum se tund trandafirii primăvara | Tăierea trandafirilor în grădină",
+     "chaine": "Ferma Ardai",
+     "vues": "137 K vizionări",
+     "date": "acum 2 ani",
+     "duree": "11:00",
+     "avatar": "https://yt3.ggpht.com/gXmKfZERk1QKCkbnw5FEhitjnx4h9q7KLkvvHnSuQcvVvh63fBTjSFwdtOWBJK2hX2imVpny-g=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min de învățat"
+    ]
+   },
+   "cs": {
+    "titre": [
+     "ŘEZAT",
+     [
+      {
+       "t": "RŮŽE",
+       "couleur": "#8a5cc2"
+      }
+     ]
+    ],
+    "video": {
+     "id": "g5TfkAOGOIE",
+     "titre": "Jak správně prořezat keřové a pnoucí růže pro bohaté kvetení? #ruze #rosa #rez #garden #kvet",
+     "chaine": "Zahradní záchranáři",
+     "vues": "50 tis. zhlédnutí",
+     "date": "před 1 rokem",
+     "duree": "4:39",
+     "avatar": "https://yt3.ggpht.com/JVJH0LAO-D6B_6f-R6hQAbV9IW6WUX0cgfd2kRIYeVqF8hbtWT1oKqLgECFWFO2hys2GydEFzgM=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min na naučení"
+    ]
+   },
+   "hu": {
+    "titre": [
+     "RÓZSÁT",
+     [
+      {
+       "t": "METSZENI",
+       "couleur": "#8a5cc2"
+      }
+     ]
+    ],
+    "video": {
+     "id": "MF7QWhAVKhI",
+     "titre": "Rózsa metszése tavasszal",
+     "chaine": "Megyeri Szabolcs kertész",
+     "vues": "167 E megtekintés",
+     "date": "11 évvel ezelőtt",
+     "duree": "3:22",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_kopUVP71ZUib5HPZEUTmwbgN2lWFg3xAsOTKM1jjUBCZ8=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 perc a tanuláshoz"
+    ]
+   },
+   "el": {
+    "titre": [
+     "ΚΛΑΔΕΜΑ",
+     [
+      {
+       "t": "ΤΡΙΑΝΤΑΦΥΛΛΙΑΣ",
+       "couleur": "#8a5cc2"
+      }
+     ]
+    ],
+    "video": {
+     "id": "STdTqLTWVro",
+     "titre": "Το κλάδεμα της τριανταφυλλιάς // Ο μαγικός κήπος",
+     "chaine": "Ο Μαγικός Κήπος",
+     "vues": "105 χιλ. προβολές",
+     "date": "πριν από 9 έτη",
+     "duree": "3:33",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_lTUB97_-QDNfxTh42QWtw-FDQGDhfsVs0KN_lLXAiJhw=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 λεπτά για να μάθεις"
+    ]
+   },
+   "sr": {
+    "titre": [
+     "OREZATI",
+     [
+      {
+       "t": "RUŽE",
+       "couleur": "#8a5cc2"
+      }
+     ]
+    ],
+    "video": {
+     "id": "TjELkO6ESZc",
+     "titre": "Orezivanje ruza u jesen. Novembar je pravo vreme da orežete svoje ruže i pripremite ih za zimu.",
+     "chaine": "Lepota biljaka",
+     "vues": "6,6 hilj. pregleda",
+     "date": "pre 1 godine",
+     "duree": "3:37",
+     "avatar": "https://yt3.ggpht.com/723rVHy6bfIgDlIh-0Wn4usBzaNYvSjMSLyPQlUokLfFNsKvTpzPVoTNcxQlgJa1M7FfP_u9zQ=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min za učenje"
+    ]
+   },
+   "es": {
+    "titre": [
+     "PODAR",
+     [
+      {
+       "t": "UN ROSAL",
+       "couleur": "#8a5cc2"
+      }
+     ]
+    ],
+    "video": {
+     "id": "vVkACgxjXuY",
+     "titre": "CÓMO PODAR BIEN UN ROSAL: más crecimiento y más flores || en20metros",
+     "chaine": "en20metros Huerto Urbano",
+     "vues": "1,2 M de visualizaciones",
+     "date": "hace 4 años",
+     "duree": "11:26",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_mmB7gWFcBBkN6jhQQpqTIR7nldTExQPRMHdbBgC0dIyms=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min para aprender"
+    ]
+   },
+   "es-419": {
+    "titre": [
+     "PODAR",
+     [
+      {
+       "t": "UN ROSAL",
+       "couleur": "#8a5cc2"
+      }
+     ]
+    ],
+    "video": {
+     "id": "Athgf33sqrk",
+     "titre": "Cómo podar un rosal | Jardín | The Home Depot Mx",
+     "chaine": "The Home Depot México",
+     "vues": "5 K vistas",
+     "date": "hace 3 años",
+     "duree": "1:57",
+     "avatar": "https://yt3.ggpht.com/KUjoxZQHtFJTbYlCsmb1a5BX2HnktlPWxtYHSH-jNfECe1Z9l93InFMLlL5Wnqm3Y0SgXTFqeA=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min para aprender"
+    ]
+   },
+   "pl": {
+    "titre": [
+     "PRZYCIĄĆ",
+     [
+      {
+       "t": "RÓŻE",
+       "couleur": "#8a5cc2"
+      }
+     ]
+    ],
+    "video": {
+     "id": "hbBzLpxwA8M",
+     "titre": "CIĘCIE RÓŻ - KIEDY CIĄĆ RÓŻE - PROSTE TRIKI NA CIĘCIE, KTÓRE MUSISZ ZNAĆ",
+     "chaine": "Zakazany Ogród Ewelina",
+     "vues": "54 tys. wyświetleń",
+     "date": "1 rok temu",
+     "duree": "12:43",
+     "avatar": "https://yt3.ggpht.com/jXZjoDywPFc1mhklB-txuGWsCPyQFfDv55BgjCtz4jjGWATPD-O66PTNb0q6VcC6epipBwTzLA=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min nauki"
+    ]
+   },
+   "sk": {
+    "titre": [
+     "STRIHAŤ",
+     [
+      {
+       "t": "RUŽE",
+       "couleur": "#8a5cc2"
+      }
+     ]
+    ],
+    "video": {
+     "id": "Si7IgTeHwy0",
+     "titre": "Srdcom záhradník - Rez kríkových ruží",
+     "chaine": "Lumigreen",
+     "vues": "73 tis. zhliadnutí",
+     "date": "pred 5 rokmi",
+     "duree": "6:38",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_kMJJ9diKhUNbLEZF5YjfAuSbWjDK5KvtehRHJtzYK3Ipo=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min na naučenie"
+    ]
+   },
+   "hr": {
+    "titre": [
+     "OREZATI",
+     [
+      {
+       "t": "RUŽE",
+       "couleur": "#8a5cc2"
+      }
+     ]
+    ],
+    "video": {
+     "id": "fvzAaiSmrM0",
+     "titre": "Kako orezati grm ruže da imamo obilje cvijetova - prihrana i priprema za zimu",
+     "chaine": "Proizvodnja voća i povrća",
+     "vues": "35 tis. pregleda",
+     "date": "prije 3 godine",
+     "duree": "11:48",
+     "avatar": "https://yt3.ggpht.com/vpzcrdZZ_00BRMFMbbLztczBmXh8xImUSt8RF_7ECpZ9ktje3jJTfrp9MmYKW7w6UNqPmIBTsu8=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min za učenje"
+    ]
+   },
+   "sv": {
+    "titre": [
+     "BESKÄRA",
+     [
+      {
+       "t": "ROSOR",
+       "couleur": "#8a5cc2"
+      }
+     ]
+    ],
+    "video": {
+     "id": "eNmoxusaPdM",
+     "titre": "Dags att beskära rosor",
+     "chaine": "Gothenburg Botanical Garden",
+     "vues": "32 tn visningar",
+     "date": "för 6 år sedan",
+     "duree": "5:10",
+     "avatar": "https://yt3.ggpht.com/fmDHVLKj3j0JIapa0ggWvxZMUKXJjhsJsNl9yAN8Sw6YQ4NfKJtpdN3yp9FX6mle_wLYMfqa=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min att lära sig"
+    ]
+   },
+   "lv": {
+    "titre": [
+     "APGRIEZT",
+     [
+      {
+       "t": "ROZES",
+       "couleur": "#8a5cc2"
+      }
+     ]
+    ],
+    "video": {
+     "id": "FLSue3y6pQA",
+     "titre": "🌹 ROŽU APGRIEŠANA UN MĒSLOŠANA PAVASARĪ",
+     "chaine": "JARDI",
+     "vues": "3,5 tūkst. skatījumu",
+     "date": "pirms 2 gadiem",
+     "duree": "6:52",
+     "avatar": "https://yt3.ggpht.com/OzuBbN5AgX3cIetYlTPPK1PVdZIN-f8m5kr9DI4h7-TCiIeTi-97AEqJsBWx_FCCVlZrN9IW=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min, lai iemācītos"
+    ]
+   },
+   "bg": {
+    "titre": [
+     "ПОДРЕЖИ",
+     [
+      {
+       "t": "РОЗИТЕ",
+       "couleur": "#8a5cc2"
+      }
+     ]
+    ],
+    "video": {
+     "id": "fQBQvtdLjQ4",
+     "titre": "Пролетна резидба на чаено-хибридни рози",
+     "chaine": "Agrobiovet Ltd",
+     "vues": "64 хил. показвания",
+     "date": "преди 11 години",
+     "duree": "10:05",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_lO49RHrLB56ViJHJQmzzTDxISG4FTPaEeD6VV8ddc=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 мин за учене"
+    ]
+   },
+   "fi": {
+    "titre": [
+     "LEIKKAA",
+     [
+      {
+       "t": "RUUSUT",
+       "couleur": "#8a5cc2"
+      }
+     ]
+    ],
+    "video": {
+     "id": "aN8SDLqC0no",
+     "titre": "Keväthuolto ruusuille: leikkaus & lannoitus",
+     "chaine": "Puutarha49 – Maalta käsin 🌱",
+     "vues": "8,4 t. katselukertaa",
+     "date": "1 vuosi sitten",
+     "duree": "33:18",
+     "avatar": "https://yt3.ggpht.com/EwqKR2yFXvEN-ECjMqXz3t6WuaULQrkkGlb829bk0hC2YHV_WFLuz6621PDbUNM848SgC8i4qA=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min opetteluun"
+    ]
+   },
+   "lt": {
+    "titre": [
+     "GENĖTI",
+     [
+      {
+       "t": "ROŽES",
+       "couleur": "#8a5cc2"
+      }
+     ]
+    ],
+    "video": {
+     "id": "K19DHefPVqs",
+     "titre": "Rožių ant koto priežiūra ir genėjimas",
+     "chaine": "Tado ūkis",
+     "vues": "7,8 tūkst. peržiūrų",
+     "date": "prieš 5 metus",
+     "duree": "3:49",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_k-SBLK36km_FbkbLoMCR3izcNeAZ3JN7YkqmZBJXUauV8=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min mokytis"
+    ]
+   }
+  },
+  {
+   "type": "etape",
+   "fr": {
+    "titre": [
+     "RÉUSSIR",
+     [
+      {
+       "t": "SES SEMIS",
+       "couleur": "#2e8b57"
+      }
+     ]
+    ],
+    "video": {
+     "id": "B-UWXDCFpHw",
+     "titre": "Semer vos Légumes en 6 Étapes Faciles. En Godets, Plaques, bacs et en Pleine Terre",
+     "chaine": "Le jardin de Rodolphe",
+     "vues": "11 k vues",
+     "date": "il y a 3 ans",
+     "duree": "17:36",
+     "avatar": "https://yt3.ggpht.com/oRKfDb5cmh3ask3q4Rj72OuBS_QszhvVllNpkBQ8ppHaeO-_z6Y-2AQlNnkK5O1iutPB560jQw=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min pour apprendre"
+    ]
+   },
+   "en": {
+    "titre": [
+     "START SEEDS",
+     [
+      {
+       "t": "INDOORS",
+       "couleur": "#2e8b57"
+      }
+     ]
+    ],
+    "video": {
+     "id": "bRWac1OpxPY",
+     "titre": "How To Start Vegetable Seeds - The Definitive Guide For Beginners",
+     "chaine": "The Ripe Tomato Farms",
+     "vues": "504K views",
+     "date": "5 years ago",
+     "duree": "13:32",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_k0ycSqh2h59ZY1-8jFByDs2gMgHFolUn8S2XOyn7gjCw=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min to learn"
+    ]
+   },
+   "de": {
+    "titre": [
+     "GEMÜSE",
+     [
+      {
+       "t": "VORZIEHEN",
+       "couleur": "#2e8b57"
+      }
+     ]
+    ],
+    "video": {
+     "id": "hTW9HHhh6cQ",
+     "titre": "Anzucht auf der Fensterbank I OBI I Früh ins Beet – Folge 1",
+     "chaine": "OBI HowTo",
+     "vues": "15.369 Aufrufe",
+     "date": "vor 4 Jahren",
+     "duree": "5:58",
+     "avatar": "https://yt3.ggpht.com/BUeQSI6ao9bqDSb5WAh9eYPGDnzPuvbYbFULr-kA1DvDJeI340Pm8VC8Rpui2KJ-mIHePpVh=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 Min. zum Lernen"
+    ]
+   },
+   "it": {
+    "titre": [
+     "PREPARARE",
+     [
+      {
+       "t": "IL SEMENZAIO",
+       "couleur": "#2e8b57"
+      }
+     ]
+    ],
+    "video": {
+     "id": "6yInOlZ2h44",
+     "titre": "Le regole base per produrre piantine di ortaggi dal seme.",
+     "chaine": "azienda agricola Pachamama",
+     "vues": "188K visualizzazioni",
+     "date": "5 anni fa",
+     "duree": "13:58",
+     "avatar": "https://yt3.ggpht.com/ONC4u3exINReqd2S068jWOoUfW_qr_aGryrShzoN3q7TME8Y08Y6USQH1gFLBwfNv-FLHxoe=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min per imparare"
+    ]
+   },
+   "pt-BR": {
+    "titre": [
+     "PRODUZIR",
+     [
+      {
+       "t": "MUDAS",
+       "couleur": "#2e8b57"
+      }
+     ]
+    ],
+    "video": {
+     "id": "GC286J_-l8Y",
+     "titre": "Como realizar o semeio de hortaliças em bandejas",
+     "chaine": "Canal do Horticultor",
+     "vues": "104 mil visualizações",
+     "date": "há 6 anos",
+     "duree": "4:19",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_mdHvyog7JraLhU1ggKof0a8stIqbjeF66O59YbFx8cBUM=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min para aprender"
+    ]
+   },
+   "tr": {
+    "titre": [
+     "FİDE",
+     [
+      {
+       "t": "YETİŞTİRMEK",
+       "couleur": "#2e8b57"
+      }
+     ]
+    ],
+    "video": {
+     "id": "-o799zmGGd8",
+     "titre": "Viyole Tohum Ekimi",
+     "chaine": "Karaot Tohum Derneği",
+     "vues": "66 B görüntüleme",
+     "date": "6 yıl önce",
+     "duree": "13:34",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_nF5YAsExvAaQOw-EQLkU1N-7o3q7D3UefV1lTziUKLkA=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 dakikada öğrenilir"
+    ]
+   },
+   "ro": {
+    "titre": [
+     "SĂ CREȘTI",
+     [
+      {
+       "t": "RĂSADURI",
+       "couleur": "#2e8b57"
+      }
+     ]
+    ],
+    "video": {
+     "id": "U7P55dvR4w0",
+     "titre": "Cum va produceti singuri rasadurile,video toate explicatiile de care aveti nevoie",
+     "chaine": "Doctorul Plantelor",
+     "vues": "389 K vizionări",
+     "date": "acum 7 ani",
+     "duree": "7:16",
+     "avatar": "https://yt3.ggpht.com/ZE_SO3yTsqY2h3z6E6HREqddOAHyVHfA3p_AkYQo1I5xmL4M_CNGnKitnsdLn7SrnOW5OCmF4A=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min de învățat"
+    ]
+   },
+   "cs": {
+    "titre": [
+     "PŘEDPĚSTOVAT",
+     [
+      {
+       "t": "SAZENICE",
+       "couleur": "#2e8b57"
+      }
+     ]
+    ],
+    "video": {
+     "id": "d9K8Y0OxzgA",
+     "titre": "JAK PŘEDPĚSTOVAT SILNÉ SAZENICE ZELENINY | Jak mít na jaře kvalitní a silné sazenice ze semínek",
+     "chaine": "ZAHRADA PRO RADOST",
+     "vues": "5,2 tis. zhlédnutí",
+     "date": "před 3 lety",
+     "duree": "1:59",
+     "avatar": "https://yt3.ggpht.com/xhbmnbtigwNBvI4tPNcRhnxTCfuFdwxsqhFx9bt-ttejobT9hxlFIOtJyMH4e3B9UzkuQJYKTQ=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min na naučení"
+    ]
+   },
+   "hu": {
+    "titre": [
+     "PALÁNTÁT",
+     [
+      {
+       "t": "NEVELNI",
+       "couleur": "#2e8b57"
+      }
+     ]
+    ],
+    "video": {
+     "id": "SPOGK7lxhLg",
+     "titre": "Palánta nevelés aranyszabályai kezdőknek",
+     "chaine": "Kisvakond",
+     "vues": "392 E megtekintés",
+     "date": "3 évvel ezelőtt",
+     "duree": "7:45",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_mLn60S_ZjZgWnalcyUJN_MzBsGWExKwSwmlb0cIwyWgg=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 perc a tanuláshoz"
+    ]
+   },
+   "el": {
+    "titre": [
+     "ΝΑ ΦΤΙΑΞΕΙΣ",
+     [
+      {
+       "t": "ΣΠΟΡΕΙΟ",
+       "couleur": "#2e8b57"
+      }
+     ]
+    ],
+    "video": {
+     "id": "5bxhmGzhnDI",
+     "titre": "Κάνοντας το δικό μας σπορείο",
+     "chaine": "Πελίτι/Peliti",
+     "vues": "5,9 χιλ. προβολές",
+     "date": "πριν από 4 έτη",
+     "duree": "4:33",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_k7jvzQryewZriButs9YGq7AbWxBicYzy6nbCfN6ogd-dc=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 λεπτά για να μάθεις"
+    ]
+   },
+   "sr": {
+    "titre": [
+     "PROIZVESTI",
+     [
+      {
+       "t": "RASAD",
+       "couleur": "#2e8b57"
+      }
+     ]
+    ],
+    "video": {
+     "id": "j18lWFMFh5Y",
+     "titre": "Priprema rasada povrća u kućnim uslovima",
+     "chaine": "HD Agro",
+     "vues": "1,8 hilj. pregleda",
+     "date": "pre 3 godine",
+     "duree": "10:16",
+     "avatar": "https://yt3.ggpht.com/RfK4hIu8vFBipiR5mFtQRfutqmDlyAlY7fNF8i09nvdAG7QTURHxGKGacfQ1hAzEN3nucgMdSyI=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min za učenje"
+    ]
+   },
+   "es": {
+    "titre": [
+     "HACER",
+     [
+      {
+       "t": "SEMILLEROS",
+       "couleur": "#2e8b57"
+      }
+     ]
+    ],
+    "video": {
+     "id": "U_rrctfqm0A",
+     "titre": "Como hacer un SEMILLERO CASERO CON AUTORIEGO 💧💦",
+     "chaine": "El Horticultor",
+     "vues": "298 K visualizaciones",
+     "date": "hace 6 años",
+     "duree": "9:26",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_nh0a8ftK9_GtZU2GvCe7KCyjpIHn1gz4ECvQvoYPonSg=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min para aprender"
+    ]
+   },
+   "es-419": {
+    "titre": [
+     "HACER",
+     [
+      {
+       "t": "ALMÁCIGOS",
+       "couleur": "#2e8b57"
+      }
+     ]
+    ],
+    "video": {
+     "id": "QYlN4aE0cec",
+     "titre": "Huerta en Casa - 3 · Siembra en almácigos",
+     "chaine": "Terrafertil",
+     "vues": "11 k vistas",
+     "date": "hace 6 años",
+     "duree": "4:35",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_mUjthofNZCr2FSCGj2UG7iSZ6JSA3aGa_K6IMgvfd4iQ=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min para aprender"
+    ]
+   },
+   "pl": {
+    "titre": [
+     "WYHODOWAĆ",
+     [
+      {
+       "t": "ROZSADĘ",
+       "couleur": "#2e8b57"
+      }
+     ]
+    ],
+    "video": {
+     "id": "STgq9IZHHuc",
+     "titre": "Jak i kiedy siać Pomidory na Rozsadę | Rozsada Pomidorów - Siew",
+     "chaine": "infouprawa",
+     "vues": "535 tys. wyświetleń",
+     "date": "6 lat temu",
+     "duree": "4:22",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_lyF37cCsK49Ibds5WWnQYgU7dlF5osOHc3wgOPYjBDE4A=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min nauki"
+    ]
+   },
+   "sk": {
+    "titre": [
+     "VYPESTOVAŤ",
+     [
+      {
+       "t": "PRIESADY",
+       "couleur": "#2e8b57"
+      }
+     ]
+    ],
+    "video": {
+     "id": "wQGq-nPn3Ns",
+     "titre": "Prečo pestovať priesady radšej v parenisku než za oknom a ako vypestovať silné rastliny",
+     "chaine": "Bohuš Buday – Regeneratívna záhrada",
+     "vues": "8,3 tis. zhliadnutí",
+     "date": "pred 1 rokom",
+     "duree": "8:24",
+     "avatar": "https://yt3.ggpht.com/truEgjWbZykdKYZzc4h-8YGftpWxTWdiDjsSY3JG8ziHqKu20Eh74LNu2a9M5-FNPbuPkRcQ=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min na naučenie"
+    ]
+   },
+   "hr": {
+    "titre": [
+     "SIJATI",
+     [
+      {
+       "t": "PRESADNICE",
+       "couleur": "#2e8b57"
+      }
+     ]
+    ],
+    "video": {
+     "id": "-9RsL7Hfnnc",
+     "titre": "Jednostavan postupak sijanja kupusa",
+     "chaine": "Okusi Prirode",
+     "vues": "8,7 tis. pregleda",
+     "date": "prije 2 godine",
+     "duree": "1:48",
+     "avatar": "https://yt3.ggpht.com/JbJjAhGKnOiCUzhgRibQ5DRb6J6q1_PU21fqz_Le8xRyy0mJWTdPg8goVN428LfCX3pCa2KyWw=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min za učenje"
+    ]
+   },
+   "sv": {
+    "titre": [
+     "FÖRODLA",
+     [
+      {
+       "t": "GRÖNSAKER",
+       "couleur": "#2e8b57"
+      }
+     ]
+    ],
+    "video": {
+     "id": "bZgZuf9UL28",
+     "titre": "Tips för att förodla grönsaker inomhus",
+     "chaine": "Sara Bäckmo",
+     "vues": "47 tn visningar",
+     "date": "för 5 år sedan",
+     "duree": "14:02",
+     "avatar": "https://yt3.ggpht.com/vibze2gXzSejI2r_w-XODTZTbeolMbhrHZSTqF3ULnApvTEiDFdCmPjDUapor1ofFnUwJye2nQ=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min att lära sig"
+    ]
+   },
+   "lv": {
+    "titre": [
+     "DIEDZĒT",
+     [
+      {
+       "t": "SĒKLAS",
+       "couleur": "#2e8b57"
+      }
+     ]
+    ],
+    "video": {
+     "id": "gF0MHXryGaU",
+     "titre": "Diedzēšana",
+     "chaine": "Dārza ABC",
+     "vues": "664 skatījumi",
+     "date": "pirms 7 gadiem",
+     "duree": "3:46",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_nmVG3SIr_35yTwOBVo5N0RIss4aSlTJe6zzO4gx7GUoQ=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min, lai iemācītos"
+    ]
+   },
+   "bg": {
+    "titre": [
+     "ОТГЛЕДАЙ",
+     [
+      {
+       "t": "РАЗСАД",
+       "couleur": "#2e8b57"
+      }
+     ]
+    ],
+    "video": {
+     "id": "7-Qgu_6Da3c",
+     "titre": "Как да си направим разсад",
+     "chaine": "Близката ферма",
+     "vues": "30 хил. показвания",
+     "date": "преди 1 година",
+     "duree": "8:40",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_nO8Z99Xi5L5RgHPB8hfzp-OWSFMLRdiVojLT5UrhilgCc=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 мин за учене"
+    ]
+   },
+   "fi": {
+    "titre": [
+     "ESIKASVATA",
+     [
+      {
+       "t": "TAIMET",
+       "couleur": "#2e8b57"
+      }
+     ]
+    ],
+    "video": {
+     "id": "TVZ2d3xiAwg",
+     "titre": "Ohjeet taimien esikasvatukseen",
+     "chaine": "Yhteishyvä",
+     "vues": "15 t. katselukertaa",
+     "date": "11 vuotta sitten",
+     "duree": "2:33",
+     "avatar": "https://yt3.ggpht.com/Jpqf5LzU7d6bZ0pTO8KkJDpwfGOGJWGSRgiGXGNkIQV1E3mTvkT2-f-EM_rFxPY3KV3g6QlQLg=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min opetteluun"
+    ]
+   },
+   "lt": {
+    "titre": [
+     "UŽAUGINTI",
+     [
+      {
+       "t": "DAIGUS",
+       "couleur": "#2e8b57"
+      }
+     ]
+    ],
+    "video": {
+     "id": "vFHMgz4Xp9k",
+     "titre": "Pomidorų daigų auginimas",
+     "chaine": "Agrozinios",
+     "vues": "2,1 tūkst. peržiūrų",
+     "date": "prieš 10 mėnesių",
+     "duree": "13:15",
+     "avatar": "https://yt3.ggpht.com/tuY0NlKFvj3-tA2pNq9ZtdGh5OLphZVN5hXLt1qJMdeei1rcf2K8F-o4GK51izX8xqtE6XDGeQ=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min mokytis"
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,802 @@
+{
+  "id": "rt-033",
+  "type_bleo": "full_test",
+  "titre": {
+    "en": "civilizations school forgot to mention",
+    "de": "zivilisationen, die die schule übersprungen hat",
+    "it": "civiltà di cui a scuola non ti hanno parlato",
+    "sv": "kulturer som skolan glömde att nämna",
+    "ro": "civilizații ignorate de ora de istorie",
+    "hu": "civilizációk, amikről a suli hallgatott",
+    "fr": "civilisations zappées par l'école",
+    "tr": "okulda anlatılmayan uygarlıklar"
+  },
+  "legendes": {
+    "en": "history class went egypt, greece, rome. it skipped half the planet.\n\ncultures older than egypt, africa's great kingdoms, asia, the americas and the mediterranean before the greeks.\n\npick one and look at the ruins tonight.\n\nsave this for ur next history rabbit hole.\n\n#history #ancienthistory #learning #curiosity #studytok",
+    "de": "im geschichtsunterricht hieß es ägypten, griechenland, rom. die halbe welt wurde übersprungen.\n\nkulturen, die älter sind als ägypten, die großen königreiche afrikas, asien, amerika und das mittelmeer vor den griechen.\n\nsuch dir eins aus und schau dir heute abend die ruinen an.\n\nspeicher dir das für dein nächstes geschichts-rabbit-hole.\n\n#studytok #learning #geschichte #antike #allgemeinwissen",
+    "it": "a storia abbiamo fatto egitto, grecia, roma. e metà del pianeta è rimasta fuori.\n\nculture più antiche dell'egitto, i grandi regni dell'africa, l'asia, le americhe e il mediterraneo prima dei greci.\n\nscegline una e guarda le sue rovine stasera.\n\nsalvalo per il tuo prossimo rabbit hole di storia.\n\n#history #ancienthistory #learning #curiosity #studytok #storia #storiaantica #perte",
+    "sv": "historielektionerna gick egypten, grekland, rom. de hoppade över halva planeten.\n\nkulturer äldre än egypten, afrikas stora riken, asien, amerika och medelhavet före grekerna.\n\nvälj en och kolla på ruinerna i kväll.\n\nspara det här till ditt nästa historiska kaninhål.\n\n#historia #antiken #learning #studytok #fördig",
+    "ro": "la ora de istorie am trecut prin egipt, grecia, roma. și am sărit peste jumătate din planetă.\n\nculturi mai vechi decât egiptul, marile regate ale africii, asia, americile și mediterana dinainte de greci.\n\nalege una și uită-te diseară la ruinele ei.\n\nsalvează asta pt următorul tău rabbit hole istoric.\n\n#studytok #learning #istorie #istorieantica #romania",
+    "hu": "a töriórán jött egyiptom, görögország, róma. a bolygó felét kihagyták.\n\nkultúrák, amik régebbiek egyiptomnál, afrika nagy királyságai, ázsia, amerika és a mediterráneum a görögök előtt.\n\nválassz egyet, és nézd meg ma este a romjait.\n\nmentsd el a következő történelmi nyúlüreghez.\n\n#történelem #ókor #magyartiktok #studytok #learning",
+    "fr": "en cours d'histoire, c'était égypte, grèce, rome. la moitié de la planète est passée à la trappe.\n\ndes cultures plus vieilles que l'égypte, les grands royaumes d'afrique, l'asie, les amériques et la méditerranée avant les grecs.\n\nchoisis-en une et regarde ses ruines ce soir.\n\nenregistre ça pour ton prochain rabbit hole d'histoire.\n\n#histoire #antiquite #apprendresurtiktok #studytok #learning",
+    "tr": "tarih dersi mısır, yunan, roma diye gitti. gezegenin yarısını atladı.\n\nmısır'dan eski kültürler, afrika'nın büyük krallıkları, asya, amerika kıtası ve yunanlılardan önceki akdeniz.\n\nbirini seç ve bu gece kalıntılarına bak.\n\nbir sonraki tarih tavşan deliğin için kaydet.\n\n#studytok #learning #tarih #antiktarih #keşfet"
+  },
+  "musique": {
+    "titre": "original sound - starxedittt",
+    "url": "https://www.tiktok.com/music/original-sound-7661656522539223815"
+  },
+  "banque": {
+    "images/banque/ruines-cite.jpg": "205c4134-4517-40f6-add8-5091d601b99d",
+    "images/banque/ruines-murs.jpg": "42992f82-c0da-496f-a8b3-75853a570c69"
+  },
+  "notes": "Full test, sans post source : format et famille de @raretheory_ (« topic to research when u're bored », 652,5 k et 151,1 k), même gabarit, même musique. Accroche neuve. Cultures et sites réels, vérifiés, sans scène violente. Slide Sophia (4, « 03 — where i learn it ») : son LOGO, jamais une capture ; cta C. Photos : fouilles de Göbekli Tepe (205c4134), remparts du château de Nakagusuku, royaume de Ryūkyū (42992f82), sans visage ni marque.",
+  "slides": [
+    {
+      "type": "couverture",
+      "photos": [
+        {
+          "image": "images/banque/ruines-cite.jpg",
+          "cadrage": {
+            "y": 0.55
+          }
+        },
+        {
+          "image": "images/banque/ruines-murs.jpg",
+          "cadrage": {
+            "x": 0.5,
+            "y": 0.45
+          }
+        }
+      ],
+      "en": {
+        "titre": "civilizations school\nforgot to mention",
+        "sous_titre": "most are older than u'd think"
+      },
+      "de": {
+        "titre": "zivilisationen, die die\nschule übersprang",
+        "sous_titre": "meist älter, als du denkst"
+      },
+      "it": {
+        "titre": "civiltà di cui a scuola\nnon ti hanno parlato",
+        "sous_titre": "più antiche di quanto pensi"
+      },
+      "sv": {
+        "titre": "kulturer som skolan\nglömde att nämna",
+        "sous_titre": "de flesta är äldre än du tror"
+      },
+      "ro": {
+        "titre": "civilizații ignorate de\nora de istorie",
+        "sous_titre": "mai vechi decât ai crede"
+      },
+      "hu": {
+        "titre": "civilizációk, amikről\na suli hallgatott",
+        "sous_titre": "régebbiek, mint hinnéd"
+      },
+      "fr": {
+        "titre": "civilisations zappées\npar l'école",
+        "sous_titre": "plus vieilles que tu crois"
+      },
+      "tr": {
+        "titre": "okulda anlatılmayan\nuygarlıklar",
+        "sous_titre": "çoğu sandığından daha eski"
+      }
+    },
+    {
+      "type": "categorie",
+      "en": {
+        "titre": "Older Than Egypt",
+        "sujets": [
+          "Göbekli Tepe",
+          "Çatalhöyük",
+          "Jericho",
+          "Sumer",
+          "Jiahu",
+          "Mehrgarh",
+          "Skara Brae",
+          "Nabta Playa",
+          "'Ain Ghazal",
+          "The Vinča Culture"
+        ]
+      },
+      "de": {
+        "titre": "Älter als Ägypten",
+        "sujets": [
+          "Göbekli Tepe",
+          "Çatalhöyük",
+          "Jericho",
+          "Sumer",
+          "Jiahu",
+          "Mehrgarh",
+          "Skara Brae",
+          "Nabta Playa",
+          "'Ain Ghazal",
+          "Die Vinča-Kultur"
+        ]
+      },
+      "it": {
+        "titre": "Più antiche dell'Egitto",
+        "sujets": [
+          "Göbekli Tepe",
+          "Çatalhöyük",
+          "Gerico",
+          "Sumer",
+          "Jiahu",
+          "Mehrgarh",
+          "Skara Brae",
+          "Nabta Playa",
+          "'Ain Ghazal",
+          "La cultura di Vinča"
+        ]
+      },
+      "sv": {
+        "titre": "Äldre än Egypten",
+        "sujets": [
+          "Göbekli Tepe",
+          "Çatalhöyük",
+          "Jeriko",
+          "Sumer",
+          "Jiahu",
+          "Mehrgarh",
+          "Skara Brae",
+          "Nabta Playa",
+          "'Ain Ghazal",
+          "Vinčakulturen"
+        ]
+      },
+      "ro": {
+        "titre": "Mai vechi decât Egiptul",
+        "sujets": [
+          "Göbekli Tepe",
+          "Çatalhöyük",
+          "Ierihon",
+          "Sumer",
+          "Jiahu",
+          "Mehrgarh",
+          "Skara Brae",
+          "Nabta Playa",
+          "'Ain Ghazal",
+          "Cultura Vinča"
+        ]
+      },
+      "hu": {
+        "titre": "Régebbiek Egyiptomnál",
+        "sujets": [
+          "Göbekli Tepe",
+          "Çatalhöyük",
+          "Jerikó",
+          "Sumer",
+          "Csiahu",
+          "Mehrgarh",
+          "Skara Brae",
+          "Nabta Playa",
+          "Ain Ghazal",
+          "A Vinča-kultúra"
+        ]
+      },
+      "fr": {
+        "titre": "Plus vieux que l'Égypte",
+        "sujets": [
+          "Göbekli Tepe",
+          "Çatal Höyük",
+          "Jéricho",
+          "Sumer",
+          "Jiahu",
+          "Mehrgarh",
+          "Skara Brae",
+          "Nabta Playa",
+          "Aïn Ghazal",
+          "Culture de Vinča"
+        ]
+      },
+      "tr": {
+        "titre": "Mısır'dan eski",
+        "sujets": [
+          "Göbeklitepe",
+          "Çatalhöyük",
+          "Eriha",
+          "Sümer",
+          "Jiahu",
+          "Mehrgarh",
+          "Skara Brae",
+          "Nabta Playa",
+          "Ain Ghazal",
+          "Vinça kültürü"
+        ]
+      }
+    },
+    {
+      "type": "categorie",
+      "en": {
+        "titre": "Africa",
+        "sujets": [
+          "The Kingdom of Kush",
+          "Aksum",
+          "Great Zimbabwe",
+          "The Mali Empire",
+          "Carthage",
+          "The Nok Culture",
+          "The Swahili Coast",
+          "The Kingdom of Benin",
+          "Mapungubwe",
+          "The Garamantes"
+        ]
+      },
+      "de": {
+        "titre": "Afrika",
+        "sujets": [
+          "Das Königreich Kusch",
+          "Aksum",
+          "Great Zimbabwe",
+          "Das Mali-Reich",
+          "Karthago",
+          "Die Nok-Kultur",
+          "Die Swahili-Küste",
+          "Das Königreich Benin",
+          "Mapungubwe",
+          "Die Garamanten"
+        ]
+      },
+      "it": {
+        "titre": "Africa",
+        "sujets": [
+          "Il regno di Kush",
+          "Axum",
+          "Grande Zimbabwe",
+          "L'impero del Mali",
+          "Cartagine",
+          "La cultura Nok",
+          "La costa swahili",
+          "Il regno del Benin",
+          "Mapungubwe",
+          "I Garamanti"
+        ]
+      },
+      "sv": {
+        "titre": "Afrika",
+        "sujets": [
+          "Kungariket Kush",
+          "Aksum",
+          "Stora Zimbabwe",
+          "Maliriket",
+          "Karthago",
+          "Nokkulturen",
+          "Swahilikusten",
+          "Kungariket Benin",
+          "Mapungubwe",
+          "Garamanterna"
+        ]
+      },
+      "ro": {
+        "titre": "Africa",
+        "sujets": [
+          "Regatul Kush",
+          "Aksum",
+          "Marele Zimbabwe",
+          "Imperiul Mali",
+          "Cartagina",
+          "Cultura Nok",
+          "Coasta Swahili",
+          "Regatul Benin",
+          "Mapungubwe",
+          "Garamanții"
+        ]
+      },
+      "hu": {
+        "titre": "Afrika",
+        "sujets": [
+          "Kús királysága",
+          "Akszum",
+          "Nagy-Zimbabwe",
+          "A Mali Birodalom",
+          "Karthágó",
+          "A nok kultúra",
+          "A szuahéli part",
+          "A Benini Királyság",
+          "Mapungubwe",
+          "A garamantészek"
+        ]
+      },
+      "fr": {
+        "titre": "Afrique",
+        "sujets": [
+          "Royaume de Koush",
+          "Aksoum",
+          "Grand Zimbabwe",
+          "Empire du Mali",
+          "Carthage",
+          "Culture Nok",
+          "Côte swahilie",
+          "Royaume du Bénin",
+          "Mapungubwe",
+          "Garamantes"
+        ]
+      },
+      "tr": {
+        "titre": "Afrika",
+        "sujets": [
+          "Kûş Krallığı",
+          "Aksum",
+          "Büyük Zimbabve",
+          "Mali İmparatorluğu",
+          "Kartaca",
+          "Nok kültürü",
+          "Svahili kıyısı",
+          "Benin Krallığı",
+          "Mapungubwe",
+          "Garamantlar"
+        ]
+      }
+    },
+    {
+      "type": "categorie",
+      "en": {
+        "titre": "Asia",
+        "sujets": [
+          "The Indus Valley",
+          "The Khmer Empire",
+          "The Shang Dynasty",
+          "Sanxingdui",
+          "The Ryukyu Kingdom",
+          "The Srivijaya Empire",
+          "The Silla Kingdom",
+          "Bagan",
+          "The Kushan Empire",
+          "Champa"
+        ]
+      },
+      "de": {
+        "titre": "Asien",
+        "sujets": [
+          "Die Indus-Kultur",
+          "Das Khmer-Reich",
+          "Die Shang-Dynastie",
+          "Sanxingdui",
+          "Das Königreich Ryūkyū",
+          "Das Srivijaya-Reich",
+          "Das Königreich Silla",
+          "Bagan",
+          "Das Kuschana-Reich",
+          "Champa"
+        ]
+      },
+      "it": {
+        "titre": "Asia",
+        "sujets": [
+          "La valle dell'Indo",
+          "L'impero khmer",
+          "La dinastia Shang",
+          "Sanxingdui",
+          "Il regno delle Ryūkyū",
+          "L'impero di Srivijaya",
+          "Il regno di Silla",
+          "Bagan",
+          "L'impero kushan",
+          "Champa"
+        ]
+      },
+      "sv": {
+        "titre": "Asien",
+        "sujets": [
+          "Induskulturen",
+          "Khmerriket",
+          "Shangdynastin",
+          "Sanxingdui",
+          "Ryukyuriket",
+          "Srivijayariket",
+          "Sillariket",
+          "Bagan",
+          "Kushanriket",
+          "Champa"
+        ]
+      },
+      "ro": {
+        "titre": "Asia",
+        "sujets": [
+          "Valea Indusului",
+          "Imperiul Khmer",
+          "Dinastia Shang",
+          "Sanxingdui",
+          "Regatul Ryukyu",
+          "Imperiul Srivijaya",
+          "Regatul Silla",
+          "Bagan",
+          "Imperiul Kușan",
+          "Champa"
+        ]
+      },
+      "hu": {
+        "titre": "Ázsia",
+        "sujets": [
+          "Az Indus-völgy",
+          "A Khmer Birodalom",
+          "A Sang-dinasztia",
+          "Szanhszingtuj",
+          "A Rjúkjú Királyság",
+          "A Srívidzsaja Birodalom",
+          "A Silla Királyság",
+          "Bagan",
+          "A Kusán Birodalom",
+          "Csampa"
+        ]
+      },
+      "fr": {
+        "titre": "Asie",
+        "sujets": [
+          "Vallée de l'Indus",
+          "Empire khmer",
+          "Dynastie Shang",
+          "Sanxingdui",
+          "Royaume de Ryūkyū",
+          "Empire de Srivijaya",
+          "Royaume de Silla",
+          "Bagan",
+          "Empire kouchan",
+          "Champā"
+        ]
+      },
+      "tr": {
+        "titre": "Asya",
+        "sujets": [
+          "İndus Vadisi",
+          "Khmer İmparatorluğu",
+          "Shang Hanedanı",
+          "Sanxingdui",
+          "Ryukyu Krallığı",
+          "Srivijaya İmparatorluğu",
+          "Silla Krallığı",
+          "Bagan",
+          "Kuşan İmparatorluğu",
+          "Çampa"
+        ]
+      }
+    },
+    {
+      "type": "sophia",
+      "en": {
+        "titre": "where i learn it",
+        "paragraphes": [
+          "Sophia gives me one lesson a day, written by actual professors, with a little quiz after. history, philosophy, science, geopolitics, literature, economics.",
+          "10 minutes a day, and the world got a lot bigger than my history textbook."
+        ]
+      },
+      "de": {
+        "titre": "wo ich das lerne",
+        "paragraphes": [
+          "Sophia gibt mir jeden tag eine lektion, geschrieben von echten professoren, mit einem kleinen quiz danach. geschichte, philosophie, wissenschaft, geopolitik, literatur, wirtschaft.",
+          "10 minuten am tag, und die welt wurde viel größer als mein geschichtsbuch."
+        ]
+      },
+      "it": {
+        "titre": "dove l'ho imparato",
+        "paragraphes": [
+          "Sophia mi dà una lezione al giorno, scritta da veri professori, con un piccolo quiz alla fine. storia, filosofia, scienze, geopolitica, letteratura, economia.",
+          "10 minuti al giorno, e il mondo è diventato molto più grande del mio libro di storia."
+        ]
+      },
+      "sv": {
+        "titre": "där jag lär mig det",
+        "paragraphes": [
+          "Sophia ger mig en lektion om dagen, skriven av riktiga professorer, med ett litet quiz efteråt. historia, filosofi, naturvetenskap, geopolitik, litteratur, ekonomi.",
+          "10 minuter om dagen, och världen blev mycket större än min historiebok."
+        ]
+      },
+      "ro": {
+        "titre": "unde învăț asta",
+        "paragraphes": [
+          "Sophia îmi dă o lecție pe zi, scrisă de profesori adevărați, cu un mic quiz la final. istorie, filozofie, științe, geopolitică, literatură, economie.",
+          "10 minute pe zi, și lumea a devenit mult mai mare decât manualul meu de istorie."
+        ]
+      },
+      "hu": {
+        "titre": "ahol tanulom",
+        "paragraphes": [
+          "a Sophia minden nap ad nekem egy leckét, amit igazi professzorok írnak, és utána van egy kis kvíz. történelem, filozófia, tudomány, geopolitika, irodalom, közgazdaságtan.",
+          "napi 10 perc, és a világ sokkal nagyobb lett, mint a töritankönyvem."
+        ]
+      },
+      "fr": {
+        "titre": "là où je l'apprends",
+        "paragraphes": [
+          "Sophia me donne une leçon par jour, écrite par de vrais profs, avec un petit quiz après. histoire, philosophie, sciences, géopolitique, littérature, économie.",
+          "10 minutes par jour, et le monde est devenu bien plus grand que mon manuel d'histoire."
+        ]
+      },
+      "tr": {
+        "titre": "öğrendiğim yer",
+        "paragraphes": [
+          "Sophia bana günde bir ders veriyor, gerçek profesörlerin yazdığı, sonunda da küçük bir quiz olan. tarih, felsefe, bilim, jeopolitik, edebiyat, ekonomi.",
+          "günde 10 dakika, ve dünya tarih kitabımdan çok daha büyük hâle geldi."
+        ]
+      }
+    },
+    {
+      "type": "categorie",
+      "en": {
+        "titre": "The Americas",
+        "sujets": [
+          "The Olmecs",
+          "The Maya",
+          "Teotihuacan",
+          "The Zapotecs",
+          "Caral",
+          "The Nazca",
+          "Tiwanaku",
+          "Cahokia",
+          "The Chimú",
+          "Chaco Canyon",
+          "The Moche"
+        ]
+      },
+      "de": {
+        "titre": "Amerika",
+        "sujets": [
+          "Die Olmeken",
+          "Die Maya",
+          "Teotihuacán",
+          "Die Zapoteken",
+          "Caral",
+          "Die Nazca",
+          "Tiwanaku",
+          "Cahokia",
+          "Die Chimú",
+          "Chaco Canyon",
+          "Die Moche"
+        ]
+      },
+      "it": {
+        "titre": "Le Americhe",
+        "sujets": [
+          "Gli olmechi",
+          "I maya",
+          "Teotihuacan",
+          "Gli zapotechi",
+          "Caral",
+          "I nazca",
+          "Tiwanaku",
+          "Cahokia",
+          "I chimú",
+          "Il Chaco Canyon",
+          "I moche"
+        ]
+      },
+      "sv": {
+        "titre": "Amerika",
+        "sujets": [
+          "Olmekerna",
+          "Mayafolket",
+          "Teotihuacán",
+          "Zapotekerna",
+          "Caral",
+          "Nazcakulturen",
+          "Tiwanaku",
+          "Cahokia",
+          "Chimúriket",
+          "Chaco Canyon",
+          "Mochekulturen"
+        ]
+      },
+      "ro": {
+        "titre": "Americile",
+        "sujets": [
+          "Olmecii",
+          "Mayașii",
+          "Teotihuacan",
+          "Zapotecii",
+          "Caral",
+          "Cultura Nazca",
+          "Tiwanaku",
+          "Cahokia",
+          "Chimú",
+          "Canionul Chaco",
+          "Cultura Moche"
+        ]
+      },
+      "hu": {
+        "titre": "Amerika",
+        "sujets": [
+          "Az olmékok",
+          "A maják",
+          "Teotihuacán",
+          "A zapotékok",
+          "Caral",
+          "A nazcák",
+          "Tiwanaku",
+          "Cahokia",
+          "A csimúk",
+          "A Chaco-kanyon",
+          "A mocsék"
+        ]
+      },
+      "fr": {
+        "titre": "Amériques",
+        "sujets": [
+          "Olmèques",
+          "Mayas",
+          "Teotihuacan",
+          "Zapotèques",
+          "Caral",
+          "Nazca",
+          "Tiwanaku",
+          "Cahokia",
+          "Chimú",
+          "Chaco Canyon",
+          "Mochica"
+        ]
+      },
+      "tr": {
+        "titre": "Amerika kıtası",
+        "sujets": [
+          "Olmekler",
+          "Mayalar",
+          "Teotihuacan",
+          "Zapotekler",
+          "Caral",
+          "Nazcalar",
+          "Tiwanaku",
+          "Cahokia",
+          "Chimúlar",
+          "Chaco Kanyonu",
+          "Moche kültürü"
+        ]
+      }
+    },
+    {
+      "type": "categorie",
+      "en": {
+        "titre": "Before the Greeks",
+        "sujets": [
+          "The Minoans",
+          "The Mycenaeans",
+          "The Etruscans",
+          "The Phoenicians",
+          "The Hittites",
+          "The Nuragic Civilization",
+          "The Thracians",
+          "Tartessos",
+          "Urartu",
+          "The Cycladic Culture"
+        ]
+      },
+      "de": {
+        "titre": "Vor den Griechen",
+        "sujets": [
+          "Die Minoer",
+          "Die Mykener",
+          "Die Etrusker",
+          "Die Phönizier",
+          "Die Hethiter",
+          "Die Nuraghenkultur",
+          "Die Thraker",
+          "Tartessos",
+          "Urartu",
+          "Die Kykladenkultur"
+        ]
+      },
+      "it": {
+        "titre": "Prima dei greci",
+        "sujets": [
+          "I minoici",
+          "I micenei",
+          "Gli etruschi",
+          "I fenici",
+          "Gli ittiti",
+          "La civiltà nuragica",
+          "I traci",
+          "Tartesso",
+          "Urartu",
+          "La civiltà cicladica"
+        ]
+      },
+      "sv": {
+        "titre": "Före grekerna",
+        "sujets": [
+          "Minoerna",
+          "Mykenerna",
+          "Etruskerna",
+          "Fenicierna",
+          "Hettiterna",
+          "Nuragekulturen",
+          "Trakerna",
+          "Tartessos",
+          "Urartu",
+          "Kykladkulturen"
+        ]
+      },
+      "ro": {
+        "titre": "Înainte de greci",
+        "sujets": [
+          "Minoicii",
+          "Micenienii",
+          "Etruscii",
+          "Fenicienii",
+          "Hitiții",
+          "Civilizația nuragică",
+          "Tracii",
+          "Tartessos",
+          "Urartu",
+          "Cultura cicladică"
+        ]
+      },
+      "hu": {
+        "titre": "A görögök előtt",
+        "sujets": [
+          "A minósziak",
+          "A mükénéiek",
+          "Az etruszkok",
+          "A föníciaiak",
+          "A hettiták",
+          "A nuraghe-kultúra",
+          "A trákok",
+          "Tartésszosz",
+          "Urartu",
+          "A kükládi kultúra"
+        ]
+      },
+      "fr": {
+        "titre": "Avant les Grecs",
+        "sujets": [
+          "Minoens",
+          "Mycéniens",
+          "Étrusques",
+          "Phéniciens",
+          "Hittites",
+          "Civilisation nuragique",
+          "Thraces",
+          "Tartessos",
+          "Ourartou",
+          "Civilisation cycladique"
+        ]
+      },
+      "tr": {
+        "titre": "Yunanlılardan önce",
+        "sujets": [
+          "Minoslular",
+          "Mikenler",
+          "Etrüskler",
+          "Fenikeliler",
+          "Hititler",
+          "Nuraghe uygarlığı",
+          "Trakyalılar",
+          "Tartessos",
+          "Urartu",
+          "Kiklad kültürü"
+        ]
+      }
+    },
+    {
+      "type": "fin",
+      "en": {
+        "texte": "save this and pick one to start with. look up how they lived, what they built and why they vanished.",
+        "gras": "OR.. keep thinking history is greece and rome."
+      },
+      "de": {
+        "texte": "speicher dir das und such dir eine zum anfangen aus. schau nach, wie sie gelebt, was sie gebaut haben und warum sie verschwunden sind.",
+        "gras": "ODER.. glaub weiter, geschichte ist nur griechenland und rom."
+      },
+      "it": {
+        "texte": "salvalo e scegli la civiltà da cui partire. scopri come vivevano, cosa hanno costruito e perché sono scomparsi.",
+        "gras": "O.. continua a pensare che la storia sia solo grecia e roma."
+      },
+      "sv": {
+        "texte": "spara det här och välj en att börja med. kolla upp hur folk levde där, vad de byggde och varför de försvann.",
+        "gras": "ELLER.. fortsätt tro att historia bara är grekland och rom."
+      },
+      "ro": {
+        "texte": "salvează asta și alege una ca să începi. caută cum se trăia acolo, ce au construit și de ce au dispărut.",
+        "gras": "SAU.. crede în continuare că istoria e doar grecia și roma."
+      },
+      "hu": {
+        "texte": "mentsd el, és válassz ki egyet, amivel kezdesz. nézz utána, hogyan éltek, mit építettek, és miért tűntek el.",
+        "gras": "VAGY.. hidd tovább, hogy a történelem csak Görögország és Róma."
+      },
+      "fr": {
+        "texte": "enregistre ça et commence par une seule. regarde comment ils vivaient, ce qu'ils ont construit et pourquoi ils ont disparu.",
+        "gras": "OU.. continue de croire que l'histoire, c'est juste la grèce et rome."
+      },
+      "tr": {
+        "texte": "bunu kaydet ve başlamak için birini seç. nasıl yaşadıklarına, ne inşa ettiklerine ve neden yok olduklarına bak.",
+        "gras": "YA DA.. tarihi yunan ve roma'dan ibaret sanmaya devam et."
+      }
+    }
+  ]
+}

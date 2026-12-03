@@ -1,6 +1,7 @@
 import { assert, assertEquals } from "jsr:@std/assert@1";
 
 import {
+  estLangueRtl,
   agreger,
   choisirRetoursAEnvoyer,
   type BlocTexte,
@@ -564,4 +565,9 @@ Deno.test("estSansCreditApify : le 402 de la limite mensuelle, pas un autre éch
   assert(!estSansCreditApify("Apify 500: internal error"));
   assert(!estSansCreditApify("Apify 404: run not found"));
   assert(!estSansCreditApify("run Apify abc : FAILED"));
+});
+
+Deno.test("2/12 : l'hébreu et l'arabe (droite à gauche) n'ont pas de retour de mise en page", () => {
+  for (const l of ["he", "HE", "he-IL", "iw", "ar", "fa", "ur"]) assertEquals(estLangueRtl(l), true, l);
+  for (const l of ["en", "fr", "es-419", "hu", "", null, undefined]) assertEquals(estLangueRtl(l), false, String(l));
 });

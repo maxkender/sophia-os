@@ -1,0 +1,781 @@
+{
+ "id": "mi-047",
+ "source": {
+  "url": "https://www.tiktok.com/@bdnf.milly/photo/7681333188714646814",
+  "vues": 367000,
+  "publie_le": "2026-09-03",
+  "accroche": "The secret / to / Memorizing / Anything"
+ },
+ "fond": "bleu",
+ "type_bleo": "declinaison",
+ "parent_contenu_id": "23ed3673-d80e-47cf-96a2-e94ff4f17010",
+ "musique": {
+  "titre": "original sound",
+  "url": "https://www.tiktok.com/music/original-sound-7358342888574470945"
+ },
+ "notes": "Déclinaison G2 de mi-024 « The secret to Learning Faster » (ligne 1 de la boîte du 03/12, 3/3 ; passage pt-BR 4,5 k vues r 6,4) : même promesse, autres mots (« How to pick up any Skill Quickly »), autres conseils que mi-004, mi-024, mi-039 et mi-042, autres images, autre fond, autre CTA. Slide Sophia (3) : une leçon chaque soir comme un entraînement, logo seul ; cta B. Faits vérifiés : regarder une vidéo de quelqu'un qui apprend un geste nouveau améliore ensuite sa propre performance sur ce geste (Mattar et Gribble, Neuron 2005) ; après une nuit de sommeil, la vitesse sur une séquence de frappe apprise la veille progresse d'environ 20 % sans nouvel entraînement, pas après le même temps éveillé (Walker, Brakefield, Morgan, Hobson et Stickgold, Neuron 2002) ; des enfants entraînés à lancer à 60 et 120 cm visaient mieux à 90 cm que ceux entraînés seulement à 90 cm (Kerr et Booth, Perceptual and Motor Skills 1978). 11 langues. Images : banque (irm-sagittale, cerveau-frontal, hippocampe), sans texte, aucune du parent.",
+ "titre": {
+  "en": "How to pick up any Skill Quickly",
+  "fr": "Comment apprendre vite une nouvelle compétence",
+  "es": "Cómo aprender rápido cualquier habilidad",
+  "es-419": "Cómo aprender rápido cualquier habilidad",
+  "it": "Come imparare in fretta qualsiasi abilità",
+  "tr": "Herhangi bir beceriyi nasıl hızla kaparsın",
+  "pt-BR": "Como pegar rápido qualquer habilidade",
+  "sl": "Kako hitro osvojiti katero koli veščino",
+  "hr": "Kako brzo svladati bilo koju vještinu",
+  "de": "Wie du jede Fähigkeit schnell lernst",
+  "hu": "Hogyan sajátíts el gyorsan bármilyen készséget"
+ },
+ "legendes": {
+  "en": "watch, sleep, vary #learning #skills #brain #motorlearning #studytips",
+  "fr": "observer, dormir, varier #apprendre #compétences #cerveau #apprentissagemoteur #méthodedetravail",
+  "es": "observar, dormir, variar #aprender #habilidades #cerebro #aprendizajemotor #técnicasdeestudio",
+  "es-419": "observar, dormir, variar #aprender #habilidades #cerebro #aprendizajemotor #tipsdeestudio",
+  "it": "guardare, dormire, variare #imparare #abilità #cervello #apprendimentomotorio #metododistudio",
+  "tr": "izle, uyu, çeşitlendir #öğrenme #beceri #beyin #motoröğrenme #dersçalışma",
+  "pt-BR": "observar, dormir, variar #aprender #habilidades #cerebro #aprendizagemmotora #dicasdeestudo",
+  "sl": "glej, spi, spreminjaj #učenje #veščine #možgani #motoričnoučenje #učnenavade",
+  "hr": "gledaj, spavaj, mijenjaj #učenje #vještine #mozak #motoričkoučenje #tehnikeučenja",
+  "de": "zuschauen, schlafen, variieren #lernen #fähigkeiten #gehirn #motorischeslernen #lerntipps",
+  "hu": "figyelj, aludj, változtass #tanulás #készségek #agy #mozgástanulás #tanulásimódszerek"
+ },
+ "slides": [
+  {
+   "type": "couverture",
+   "image": "images/irm-sagittale.jpg",
+   "en": {
+    "lignes": [
+     {
+      "t": "How to pick up",
+      "taille": "petit"
+     },
+     {
+      "t": "any Skill",
+      "taille": "grand"
+     },
+     {
+      "t": "Quickly",
+      "taille": "grand"
+     }
+    ],
+    "image_apres": 2
+   },
+   "fr": {
+    "lignes": [
+     {
+      "t": "Comment apprendre",
+      "taille": "petit"
+     },
+     {
+      "t": "Vite",
+      "taille": "grand"
+     },
+     {
+      "t": "une nouvelle",
+      "taille": "petit"
+     },
+     {
+      "t": "Compétence",
+      "taille": "grand"
+     }
+    ],
+    "image_apres": 2
+   },
+   "es": {
+    "lignes": [
+     {
+      "t": "Cómo aprender",
+      "taille": "petit"
+     },
+     {
+      "t": "Rápido",
+      "taille": "grand"
+     },
+     {
+      "t": "cualquier",
+      "taille": "petit"
+     },
+     {
+      "t": "Habilidad",
+      "taille": "grand"
+     }
+    ],
+    "image_apres": 2
+   },
+   "es-419": {
+    "lignes": [
+     {
+      "t": "Cómo aprender",
+      "taille": "petit"
+     },
+     {
+      "t": "Rápido",
+      "taille": "grand"
+     },
+     {
+      "t": "cualquier",
+      "taille": "petit"
+     },
+     {
+      "t": "Habilidad",
+      "taille": "grand"
+     }
+    ],
+    "image_apres": 2
+   },
+   "it": {
+    "lignes": [
+     {
+      "t": "Come imparare",
+      "taille": "petit"
+     },
+     {
+      "t": "in Fretta",
+      "taille": "grand"
+     },
+     {
+      "t": "qualsiasi",
+      "taille": "petit"
+     },
+     {
+      "t": "Abilità",
+      "taille": "grand"
+     }
+    ],
+    "image_apres": 2
+   },
+   "tr": {
+    "lignes": [
+     {
+      "t": "Herhangi bir",
+      "taille": "petit"
+     },
+     {
+      "t": "Beceriyi",
+      "taille": "grand"
+     },
+     {
+      "t": "nasıl hızla",
+      "taille": "petit"
+     },
+     {
+      "t": "Kaparsın",
+      "taille": "grand"
+     }
+    ],
+    "image_apres": 2
+   },
+   "pt-BR": {
+    "lignes": [
+     {
+      "t": "Como pegar",
+      "taille": "petit"
+     },
+     {
+      "t": "Rápido",
+      "taille": "grand"
+     },
+     {
+      "t": "qualquer",
+      "taille": "petit"
+     },
+     {
+      "t": "Habilidade",
+      "taille": "grand"
+     }
+    ],
+    "image_apres": 2
+   },
+   "sl": {
+    "lignes": [
+     {
+      "t": "Kako hitro",
+      "taille": "petit"
+     },
+     {
+      "t": "Osvojiti",
+      "taille": "grand"
+     },
+     {
+      "t": "katero koli",
+      "taille": "petit"
+     },
+     {
+      "t": "Veščino",
+      "taille": "grand"
+     }
+    ],
+    "image_apres": 2
+   },
+   "hr": {
+    "lignes": [
+     {
+      "t": "Kako brzo",
+      "taille": "petit"
+     },
+     {
+      "t": "Svladati",
+      "taille": "grand"
+     },
+     {
+      "t": "bilo koju",
+      "taille": "petit"
+     },
+     {
+      "t": "Vještinu",
+      "taille": "grand"
+     }
+    ],
+    "image_apres": 2
+   },
+   "de": {
+    "lignes": [
+     {
+      "t": "Wie du jede",
+      "taille": "petit"
+     },
+     {
+      "t": "Fähigkeit",
+      "taille": "grand"
+     },
+     {
+      "t": "schnell",
+      "taille": "petit"
+     },
+     {
+      "t": "Lernst",
+      "taille": "grand"
+     }
+    ],
+    "image_apres": 2
+   },
+   "hu": {
+    "lignes": [
+     {
+      "t": "Hogyan sajátíts el",
+      "taille": "petit"
+     },
+     {
+      "t": "Gyorsan",
+      "taille": "grand"
+     },
+     {
+      "t": "bármilyen",
+      "taille": "petit"
+     },
+     {
+      "t": "Készséget",
+      "taille": "grand"
+     }
+    ],
+    "image_apres": 2
+   }
+  },
+  {
+   "type": "contenu",
+   "en": {
+    "titre": "Watch Someone Learn It First",
+    "blocs": [
+     {
+      "p": "Your brain learns by watching too. In one experiment, people who watched a video of someone else learning an unusual arm movement performed better when they tried it themselves afterwards."
+     },
+     {
+      "image": "images/cerveau-frontal.jpg"
+     },
+     {
+      "p": "Before you start a new skill, watch a few people do it, ideally including beginners making mistakes, then copy what works."
+     }
+    ]
+   },
+   "fr": {
+    "titre": "Regarde d'abord quelqu'un apprendre",
+    "blocs": [
+     {
+      "p": "Ton cerveau apprend aussi en regardant. Dans une expérience, des personnes qui regardaient la vidéo de quelqu'un en train d'apprendre un mouvement de bras inhabituel le réussissaient mieux quand elles l'essayaient ensuite elles-mêmes."
+     },
+     {
+      "image": "images/cerveau-frontal.jpg"
+     },
+     {
+      "p": "Avant de commencer une nouvelle compétence, regarde quelques personnes la pratiquer, y compris des débutants qui se trompent, puis copie ce qui marche."
+     }
+    ]
+   },
+   "es": {
+    "titre": "Mira primero a alguien aprender",
+    "blocs": [
+     {
+      "p": "Tu cerebro también aprende mirando. En un experimento, quienes veían el vídeo de otra persona aprendiendo un movimiento de brazo poco habitual lo hacían mejor cuando lo probaban ellos después."
+     },
+     {
+      "image": "images/cerveau-frontal.jpg"
+     },
+     {
+      "p": "Antes de empezar una habilidad nueva, mira a varias personas practicarla, incluidos principiantes que se equivocan, y copia lo que funciona."
+     }
+    ]
+   },
+   "es-419": {
+    "titre": "Primero mira a alguien aprender",
+    "blocs": [
+     {
+      "p": "Tu cerebro también aprende viendo. En un experimento, quienes veían el video de otra persona aprendiendo un movimiento de brazo poco común lo hacían mejor cuando lo intentaban ellos después."
+     },
+     {
+      "image": "images/cerveau-frontal.jpg"
+     },
+     {
+      "p": "Antes de empezar una habilidad nueva, mira a varias personas practicarla, incluidos principiantes que se equivocan, y copia lo que funciona."
+     }
+    ]
+   },
+   "it": {
+    "titre": "Guarda prima qualcuno imparare",
+    "blocs": [
+     {
+      "p": "Il cervello impara anche guardando. In un esperimento, chi guardava il video di un'altra persona che imparava un movimento del braccio insolito andava meglio quando poi lo provava di persona."
+     },
+     {
+      "image": "images/cerveau-frontal.jpg"
+     },
+     {
+      "p": "Prima di iniziare una nuova abilità, guarda qualcuno praticarla, anche principianti che sbagliano, e copia ciò che funziona."
+     }
+    ]
+   },
+   "tr": {
+    "titre": "Önce birinin öğrenmesini izle",
+    "blocs": [
+     {
+      "p": "Beynin izleyerek de öğrenir. Bir deneyde, başka birinin alışılmadık bir kol hareketini öğrenirken çekilmiş videosunu izleyenler, sonra kendileri denediklerinde daha iyi yaptı."
+     },
+     {
+      "image": "images/cerveau-frontal.jpg"
+     },
+     {
+      "p": "Yeni bir beceriye başlamadan önce, hata yapan yeni başlayanlar da dahil, birkaç kişiyi izle ve işe yarayanı kopyala."
+     }
+    ]
+   },
+   "pt-BR": {
+    "titre": "Veja alguém aprender primeiro",
+    "blocs": [
+     {
+      "p": "Seu cérebro também aprende observando. Num experimento, quem assistiu ao vídeo de outra pessoa aprendendo um movimento de braço incomum se saiu melhor quando tentou depois."
+     },
+     {
+      "image": "images/cerveau-frontal.jpg"
+     },
+     {
+      "p": "Antes de começar uma habilidade nova, veja algumas pessoas praticando, inclusive iniciantes errando, e copie o que funciona."
+     }
+    ]
+   },
+   "sl": {
+    "titre": "Najprej glej nekoga, ki se uči",
+    "blocs": [
+     {
+      "p": "Možgani se učijo tudi z opazovanjem. V enem poskusu so ljudje, ki so gledali posnetek nekoga, ki se uči nenavaden gib roke, ta gib pozneje sami bolje izvedli."
+     },
+     {
+      "image": "images/cerveau-frontal.jpg"
+     },
+     {
+      "p": "Preden začneš z novo veščino, poglej nekaj ljudi, ki jo izvajajo, tudi začetnike, ki se motijo, in posnemaj, kar deluje."
+     }
+    ]
+   },
+   "hr": {
+    "titre": "Najprije gledaj nekoga kako uči",
+    "blocs": [
+     {
+      "p": "Mozak uči i gledanjem. U jednom pokusu ljudi koji su gledali snimku nekoga kako uči neobičan pokret ruke kasnije su ga sami bolje izveli."
+     },
+     {
+      "image": "images/cerveau-frontal.jpg"
+     },
+     {
+      "p": "Prije nego što počneš novu vještinu, pogledaj nekoliko ljudi kako je izvode, uključujući početnike koji griješe, i kopiraj ono što djeluje."
+     }
+    ]
+   },
+   "de": {
+    "titre": "Schau erst jemandem beim Lernen zu",
+    "blocs": [
+     {
+      "p": "Dein Gehirn lernt auch durch Zuschauen. In einem Experiment schnitten Menschen, die ein Video von jemandem sahen, der eine ungewohnte Armbewegung lernte, besser ab, als sie es danach selbst versuchten."
+     },
+     {
+      "image": "images/cerveau-frontal.jpg"
+     },
+     {
+      "p": "Bevor du mit einer neuen Fähigkeit anfängst, schau ein paar Leuten dabei zu, auch Anfängern, die Fehler machen, und übernimm, was funktioniert."
+     }
+    ]
+   },
+   "hu": {
+    "titre": "Előbb nézd meg, ahogy más tanulja",
+    "blocs": [
+     {
+      "p": "Az agyad figyelésből is tanul. Egy kísérletben akik megnéztek egy videót arról, ahogy valaki egy szokatlan karmozdulatot tanul, később maguk is jobban végrehajtották."
+     },
+     {
+      "image": "images/cerveau-frontal.jpg"
+     },
+     {
+      "p": "Mielőtt belevágsz egy új készségbe, nézz meg néhány embert, ahogy csinálja, akár hibázó kezdőket is, és vedd át, ami működik."
+     }
+    ]
+   }
+  },
+  {
+   "type": "contenu",
+   "sophia": true,
+   "en": {
+    "titre": "Let Sleep Finish The Job",
+    "blocs": [
+     {
+      "p": "Practice keeps paying off while you sleep. After a night of sleep, people got about 20% faster at a typing sequence they had learned the evening before, without any extra practice; the same hours awake brought no such gain."
+     },
+     {
+      "p": "So learn something every evening and let the night do the rest, like a training session: one short lesson before bed."
+     },
+     {
+      "image": "sophia"
+     },
+     {
+      "p": "Sophia makes this easy: one short lesson a night, on a different subject each time."
+     }
+    ]
+   },
+   "fr": {
+    "titre": "Laisse le sommeil finir le travail",
+    "blocs": [
+     {
+      "p": "L'entraînement continue de payer pendant que tu dors. Après une nuit de sommeil, des personnes tapaient environ 20 % plus vite une séquence apprise la veille, sans entraînement de plus ; le même nombre d'heures éveillé n'apportait rien de tel."
+     },
+     {
+      "p": "Alors apprends quelque chose chaque soir et laisse la nuit faire le reste, comme une séance d'entraînement : une courte leçon avant de dormir."
+     },
+     {
+      "image": "sophia"
+     },
+     {
+      "p": "Sophia rend ça facile : une courte leçon par soir, sur un sujet différent à chaque fois."
+     }
+    ]
+   },
+   "es": {
+    "titre": "Deja que el sueño termine el trabajo",
+    "blocs": [
+     {
+      "p": "La práctica sigue dando frutos mientras duermes. Tras una noche de sueño, la gente tecleaba cerca de un 20 % más rápido una secuencia aprendida la tarde anterior, sin practicar más; las mismas horas despiertos no daban esa mejora."
+     },
+     {
+      "p": "Así que aprende algo cada noche y deja que la noche haga el resto, como una sesión de entrenamiento: una lección corta antes de dormir."
+     },
+     {
+      "image": "sophia"
+     },
+     {
+      "p": "Sophia lo pone fácil: una lección corta por noche, cada vez sobre un tema distinto."
+     }
+    ]
+   },
+   "es-419": {
+    "titre": "Deja que el sueño termine el trabajo",
+    "blocs": [
+     {
+      "p": "La práctica sigue rindiendo mientras duermes. Después de una noche de sueño, las personas tecleaban cerca de un 20 % más rápido una secuencia aprendida la noche anterior, sin practicar más; las mismas horas despiertas no daban esa mejora."
+     },
+     {
+      "p": "Así que aprende algo cada noche y deja que la noche haga el resto, como una sesión de entrenamiento: una lección corta antes de dormir."
+     },
+     {
+      "image": "sophia"
+     },
+     {
+      "p": "Sophia lo hace fácil: una lección corta cada noche, sobre un tema diferente cada vez."
+     }
+    ]
+   },
+   "it": {
+    "titre": "Lascia che il sonno finisca il lavoro",
+    "blocs": [
+     {
+      "p": "L'allenamento continua a rendere mentre dormi. Dopo una notte di sonno, le persone digitavano circa il 20 % più veloce una sequenza imparata la sera prima, senza altro esercizio; le stesse ore da svegli non davano un vantaggio simile."
+     },
+     {
+      "p": "Quindi impara qualcosa ogni sera e lascia che la notte faccia il resto, come un allenamento: una breve lezione prima di dormire."
+     },
+     {
+      "image": "sophia"
+     },
+     {
+      "p": "Sophia lo rende facile: una breve lezione a sera, ogni volta su un argomento diverso."
+     }
+    ]
+   },
+   "tr": {
+    "titre": "Bırak işi uyku bitirsin",
+    "blocs": [
+     {
+      "p": "Pratik sen uyurken de karşılığını vermeye devam eder. Bir gece uykusundan sonra insanlar, önceki akşam öğrendikleri bir tuşlama dizisini ek pratik yapmadan yaklaşık %20 daha hızlı yaptı; aynı süre uyanık kalmak böyle bir kazanç getirmedi."
+     },
+     {
+      "p": "Yani her akşam bir şey öğren ve gerisini geceye bırak, bir antrenman gibi: yatmadan önce kısa bir ders."
+     },
+     {
+      "image": "sophia"
+     },
+     {
+      "p": "Sophia bunu kolaylaştırıyor: her gece kısa bir ders, her seferinde farklı bir konuda."
+     }
+    ]
+   },
+   "pt-BR": {
+    "titre": "Deixe o sono terminar o trabalho",
+    "blocs": [
+     {
+      "p": "A prática continua rendendo enquanto você dorme. Depois de uma noite de sono, as pessoas digitavam cerca de 20 % mais rápido uma sequência aprendida na noite anterior, sem treinar mais; as mesmas horas acordadas não davam esse ganho."
+     },
+     {
+      "p": "Então aprenda algo toda noite e deixe a noite fazer o resto, como um treino: uma lição curta antes de dormir."
+     },
+     {
+      "image": "sophia"
+     },
+     {
+      "p": "A Sophia facilita isso: uma lição curta por noite, cada vez sobre um assunto diferente."
+     }
+    ]
+   },
+   "sl": {
+    "titre": "Naj spanec dokonča delo",
+    "blocs": [
+     {
+      "p": "Vaja se obrestuje tudi med spanjem. Po noči spanja so ljudje zaporedje tipk, naučeno prejšnji večer, brez dodatne vaje tipkali približno 20 % hitreje; enako dolg čas budnosti tega napredka ni prinesel."
+     },
+     {
+      "p": "Zato se vsak večer nauči nekaj in pusti noči, da naredi ostalo, kot trening: kratka lekcija pred spanjem."
+     },
+     {
+      "image": "sophia"
+     },
+     {
+      "p": "Sophia to olajša: ena kratka lekcija na večer, vsakič o drugi temi."
+     }
+    ]
+   },
+   "hr": {
+    "titre": "Neka san dovrši posao",
+    "blocs": [
+     {
+      "p": "Vježba se isplaćuje i dok spavaš. Nakon noći sna ljudi su niz tipki naučen večer prije, bez dodatne vježbe, tipkali oko 20 % brže; jednako dugo budno vrijeme nije donijelo takav napredak."
+     },
+     {
+      "p": "Zato svake večeri nauči nešto i pusti noć da odradi ostatak, kao trening: kratka lekcija prije spavanja."
+     },
+     {
+      "image": "sophia"
+     },
+     {
+      "p": "Sophia to olakšava: jedna kratka lekcija navečer, svaki put o drugoj temi."
+     }
+    ]
+   },
+   "de": {
+    "titre": "Lass den Schlaf die Arbeit beenden",
+    "blocs": [
+     {
+      "p": "Üben zahlt sich auch im Schlaf aus. Nach einer Nacht Schlaf tippten Menschen eine am Vorabend gelernte Tastenfolge ohne weiteres Üben etwa 20 % schneller; dieselben Stunden im Wachzustand brachten keinen solchen Gewinn."
+     },
+     {
+      "p": "Lern also jeden Abend etwas und lass die Nacht den Rest erledigen, wie eine Trainingseinheit: eine kurze Lektion vor dem Schlafen."
+     },
+     {
+      "image": "sophia"
+     },
+     {
+      "p": "Sophia macht es leicht: eine kurze Lektion pro Abend, jedes Mal zu einem anderen Thema."
+     }
+    ]
+   },
+   "hu": {
+    "titre": "Hagyd, hogy az alvás befejezze a munkát",
+    "blocs": [
+     {
+      "p": "A gyakorlás alvás közben is kamatozik. Egy éjszakai alvás után az emberek egy előző este tanult billentyűsort további gyakorlás nélkül nagyjából 20 %-kal gyorsabban ütöttek le; ugyanannyi ébren töltött óra nem hozott ilyen javulást."
+     },
+     {
+      "p": "Tanulj hát valamit minden este, és bízd a többit az éjszakára, mint egy edzést: egy rövid lecke lefekvés előtt."
+     },
+     {
+      "image": "sophia"
+     },
+     {
+      "p": "A Sophia ezt könnyűvé teszi: egy rövid lecke esténként, mindig más témáról."
+     }
+    ]
+   }
+  },
+  {
+   "type": "contenu",
+   "en": {
+    "titre": "Vary Your Practice",
+    "blocs": [
+     {
+      "p": "Repeating the exact same drill is not the fastest way. Children who practised throwing at targets 60 and 120 cm away were more accurate at 90 cm than children who had only ever practised at 90 cm."
+     },
+     {
+      "image": "images/hippocampe.jpg"
+     },
+     {
+      "p": "Change the conditions a little each time: another speed, another angle, another example. Your skill becomes more flexible."
+     }
+    ]
+   },
+   "fr": {
+    "titre": "Varie ton entraînement",
+    "blocs": [
+     {
+      "p": "Répéter exactement le même exercice n'est pas le plus rapide. Des enfants qui s'entraînaient à viser des cibles à 60 et 120 cm étaient plus précis à 90 cm que ceux qui ne s'étaient jamais entraînés qu'à 90 cm."
+     },
+     {
+      "image": "images/hippocampe.jpg"
+     },
+     {
+      "p": "Change un peu les conditions à chaque fois : une autre vitesse, un autre angle, un autre exemple. Ta compétence devient plus souple."
+     }
+    ]
+   },
+   "es": {
+    "titre": "Varía tu práctica",
+    "blocs": [
+     {
+      "p": "Repetir exactamente el mismo ejercicio no es lo más rápido. Niños que practicaban lanzando a dianas a 60 y 120 cm acertaban más a 90 cm que los que solo habían practicado a 90 cm."
+     },
+     {
+      "image": "images/hippocampe.jpg"
+     },
+     {
+      "p": "Cambia un poco las condiciones cada vez: otra velocidad, otro ángulo, otro ejemplo. Tu habilidad se vuelve más flexible."
+     }
+    ]
+   },
+   "es-419": {
+    "titre": "Varía tu práctica",
+    "blocs": [
+     {
+      "p": "Repetir exactamente el mismo ejercicio no es lo más rápido. Niños que practicaban lanzando a blancos a 60 y 120 cm atinaban más a 90 cm que los que solo habían practicado a 90 cm."
+     },
+     {
+      "image": "images/hippocampe.jpg"
+     },
+     {
+      "p": "Cambia un poco las condiciones cada vez: otra velocidad, otro ángulo, otro ejemplo. Tu habilidad se vuelve más flexible."
+     }
+    ]
+   },
+   "it": {
+    "titre": "Varia l'allenamento",
+    "blocs": [
+     {
+      "p": "Ripetere esattamente lo stesso esercizio non è la via più rapida. Bambini che si allenavano a lanciare su bersagli a 60 e 120 cm erano più precisi a 90 cm di quelli che si erano allenati solo a 90 cm."
+     },
+     {
+      "image": "images/hippocampe.jpg"
+     },
+     {
+      "p": "Cambia un po' le condizioni ogni volta: un'altra velocità, un'altra angolazione, un altro esempio. La tua abilità diventa più flessibile."
+     }
+    ]
+   },
+   "tr": {
+    "titre": "Pratiğini çeşitlendir",
+    "blocs": [
+     {
+      "p": "Aynı alıştırmayı birebir tekrarlamak en hızlı yol değildir. 60 ve 120 cm uzaklıktaki hedeflere atış çalışan çocuklar, yalnızca 90 cm'de çalışanlardan 90 cm'de daha isabetliydi."
+     },
+     {
+      "image": "images/hippocampe.jpg"
+     },
+     {
+      "p": "Her seferinde koşulları biraz değiştir: başka bir hız, başka bir açı, başka bir örnek. Becerin daha esnek hâle gelir."
+     }
+    ]
+   },
+   "pt-BR": {
+    "titre": "Varie o treino",
+    "blocs": [
+     {
+      "p": "Repetir exatamente o mesmo exercício não é o caminho mais rápido. Crianças que treinavam arremessos em alvos a 60 e 120 cm acertavam mais a 90 cm do que as que só tinham treinado a 90 cm."
+     },
+     {
+      "image": "images/hippocampe.jpg"
+     },
+     {
+      "p": "Mude um pouco as condições a cada vez: outra velocidade, outro ângulo, outro exemplo. Sua habilidade fica mais flexível."
+     }
+    ]
+   },
+   "sl": {
+    "titre": "Spreminjaj vajo",
+    "blocs": [
+     {
+      "p": "Ponavljanje povsem enake vaje ni najhitrejša pot. Otroci, ki so vadili mete v tarče na 60 in 120 cm, so na 90 cm zadevali bolje od tistih, ki so vadili samo na 90 cm."
+     },
+     {
+      "image": "images/hippocampe.jpg"
+     },
+     {
+      "p": "Vsakič malo spremeni pogoje: drugo hitrost, drug kot, drug primer. Veščina postane bolj prilagodljiva."
+     }
+    ]
+   },
+   "hr": {
+    "titre": "Mijenjaj vježbu",
+    "blocs": [
+     {
+      "p": "Ponavljati potpuno istu vježbu nije najbrži put. Djeca koja su vježbala gađanje meta na 60 i 120 cm bila su preciznija na 90 cm od one koja su vježbala samo na 90 cm."
+     },
+     {
+      "image": "images/hippocampe.jpg"
+     },
+     {
+      "p": "Svaki put malo promijeni uvjete: drugu brzinu, drugi kut, drugi primjer. Vještina postaje fleksibilnija."
+     }
+    ]
+   },
+   "de": {
+    "titre": "Variiere dein Üben",
+    "blocs": [
+     {
+      "p": "Genau dieselbe Übung zu wiederholen ist nicht der schnellste Weg. Kinder, die Würfe auf Ziele in 60 und 120 cm Entfernung übten, trafen auf 90 cm genauer als Kinder, die nur auf 90 cm geübt hatten."
+     },
+     {
+      "image": "images/hippocampe.jpg"
+     },
+     {
+      "p": "Ändere jedes Mal ein wenig die Bedingungen: ein anderes Tempo, einen anderen Winkel, ein anderes Beispiel. Deine Fähigkeit wird flexibler."
+     }
+    ]
+   },
+   "hu": {
+    "titre": "Változtasd a gyakorlást",
+    "blocs": [
+     {
+      "p": "Pontosan ugyanazt a gyakorlatot ismételni nem a leggyorsabb út. Azok a gyerekek, akik 60 és 120 cm-re lévő célokra gyakoroltak dobást, 90 cm-ről pontosabbak voltak, mint akik csak 90 cm-ről gyakoroltak."
+     },
+     {
+      "image": "images/hippocampe.jpg"
+     },
+     {
+      "p": "Minden alkalommal változtass egy kicsit a feltételeken: más tempó, más szög, más példa. A készséged rugalmasabb lesz."
+     }
+    ]
+   }
+  }
+ ]
+}

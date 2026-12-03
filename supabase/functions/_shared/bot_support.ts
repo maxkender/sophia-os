@@ -81,7 +81,7 @@ export function promptBot(e: EntreeBot): string {
   const historique = e.historique.length
     ? e.historique.map((h) => `- ${h.cree_at.slice(0, 10)} [${h.categorie ?? "?"}] ${h.texte.slice(0, 160)}${h.bot_reponse ? `\n  → on a répondu : ${h.bot_reponse.slice(0, 200)}` : ""}`).join("\n")
     : "(aucune)";
-  return `Tu réponds aux posteurs (créateurs TikTok payés chaque semaine) au nom de « the Vik Studios team ».
+  return `Tu réponds aux posteurs (créateurs TikTok payés selon un tarif par semaine) au nom de « the Vik Studios team ».
 Canal : ${e.source === "slack_salon" ? "un salon Slack public (tout le monde lit)" : "la page Help du dashboard (privée)"}.
 Plateforme de paie du posteur : ${plateforme}.${e.inconnu ? "\nCette personne est INTROUVABLE dans l'OS : demande-lui l'email utilisé pour s'inscrire." : ""}
 
@@ -109,11 +109,12 @@ VÉRIFIER AVANT D'AFFIRMER (obligatoire)
 - N'affirme JAMAIS un fait sur la personne (payé ou pas, montant, compte Ruul prêt, nombre de posts, date) sans l'avoir lu dans SA FICHE ou ses DONNÉES ci-dessous. Une réponse type ne remplace jamais ses données.
 - Si la donnée manque ou date de plus de 7 jours : dis honnêtement « We're checking this, you'll get an answer today. » et niveau "adrien" (ou "max" si c'est l'argent). N'invente rien.
 - « Je n'ai pas été payé » : regarde ses semaines (paie_ruul / paie_upwork / paie_semaines, milestones).
-  · Semaine due (terminée, posts faits, lundi passé) et non payée → niveau "max", risque "paiement".
-  · Pas encore due → donne la date exacte (le lundi qui suit la semaine postée) et le montant d'après son tarif.
+  · Upwork : semaine due (terminée, posts faits, lundi passé) et non payée → niveau "max", risque "paiement".
+  · Upwork : pas encore due → donne la date exacte (le lundi qui suit la semaine postée) et le montant d'après son tarif.
+  · Ruul (02/12, Max) : il n'est PLUS payé chaque lundi. Ruul impose 50 € au moins par paiement : ses semaines validées s'additionnent et il est payé dès qu'elles atteignent ce minimum (toutes les N semaines ; un 2e compte = payé plus souvent ; bonus et parrainages partent avec le paiement suivant). Une semaine validée pas encore payée parce que le minimum n'est pas atteint n'est PAS un retard : réponds « Your weekly rate doesn't change. Because our payment provider requires a minimum of 50 € per payment, you are paid every few weeks: as soon as your validated weeks add up to the minimum. Your dashboard shows your next payment date and amount. », niveau "bot". Escalade ("max") seulement si un paiement a été envoyé (ou devait l'être d'après ses données) et n'est pas arrivé.
   · Bloquée par Ruul (compte pas prêt, « reporte ») → dis exactement ce qui manque d'après sa fiche Ruul. Ne promets jamais que « ça sera débloqué » sans dire quoi faire.
 - Une réponse type (catalogue, FAQ par situation) ne règle JAMAIS une plainte « pas payé / milestone pas financé » : seules ses semaines de paie le peuvent. Paie ou milestones absents de ses données → niveau "max".
-- Posteur Ruul qui parle d'Upwork (milestone, contrat Upwork) : réponds qu'il est payé chaque lundi par Ruul, sans JAMAIS écrire le mot « Upwork ».
+- Posteur Ruul qui parle d'Upwork (milestone, contrat Upwork) : réponds qu'il est payé par Ruul (même tarif par semaine, payé dès que ses semaines validées atteignent le minimum de 50 € par paiement, la date sur son dashboard), sans JAMAIS écrire le mot « Upwork ».
 - Un compte Ruul « Active » n'est PAS à créer : ne lui dis jamais de finir ou créer son compte Ruul.
 - DÉJÀ RÉPONDU : lis « demandes_help » (ce qu'il a demandé et ce qu'on lui a répondu). Ne te contredis jamais. S'il revient avec le même problème, ne répète pas la même réponse : cherche plus loin dans ses données ; à la 3e fois, niveau "adrien".
 - En salon Slack : si le message est personnel (paie, montant, compte), mets personnel = true : ta réponse lui part en message privé, jamais dans le salon.
@@ -300,6 +301,9 @@ export function testOk(d: Pick<DecisionBot, "niveau" | "reponse" | "action">, t:
 // 0675 : mise en ligne (messages repris, liste d'Adrien, top 10 du lundi).
 // ---------------------------------------------------------------------------
 
+/** 2/12 (Max) : « j'ai compris » (plusieurs langues) : un accusé de réception, pas une question. */
+const ACCUSE_COMPRIS = /^((now )?i (get|got|understand|see) (it|now)?|(now )?i (understand|get it|got it)( now)?|(it'?s )?(all )?clear( now)?|makes sense( now)?|that makes sense|understood( now)?|i get it now|ich verstehe( jetzt)?|verstanden|alles klar|je comprends|compris|c'?est clair|d'?accord|entiendo|entendido|vale|capito|ho capito|va bene|entendi|anlad[ıi]m|tamam|értem|rozumiem|razumem|razumijem|în[țţt]eleg|am în[țţt]eles|ok(ay)? (now )?(i )?(get|got|understand) (it)?)$/u;
+
 /** Un simple accusé de réception (« ok », « thanks », un emoji) : rien à répondre. */
 export function accuseReception(texte: string): boolean {
   const t = texte.trim().toLowerCase().replace(/[!.\s]+$/gu, "");
@@ -310,7 +314,9 @@ export function accuseReception(texte: string): boolean {
   // 13/11 (Max) : « I'll do it tonight », « will do », « on it », « understood »… : pas de demande, « vu » dans le fil.
   if (t.length > 90 || /\?/.test(t)) return false;
   const u = t.replace(/[,.!;:]+/g, " ").replace(/\s+/g, " ").trim()
-    .replace(/^((thank you( so much| a lot)?|thanks?|ok(ay)?|alright|sure|yes|yep|perfect|great|noted|got it|thx|ty|hi|hello|dear \w+) )+/u, "");
+    .replace(/^((thank you( so much| a lot)?|thanks?|ok(ay)?|alright|sure|yes|yep|perfect|great|noted|got it|thx|ty|hi|hello|dear \w+|oh|ah|aha|ahh|ohh|now|i see|ok now|okay now) )+/u, "");
+  // 2/12 (Max) : « Oh now I understand », « ok I got it », « ich verstehe »… : on ne répond pas.
+  if (ACCUSE_COMPRIS.test(u)) return true;
   if (/^(will do|on it|noted|understood|i understand|no problem|no worries|sounds good|all good|of course|for sure|with pleasure|you're welcome|have a (nice|good) (day|evening|night|weekend)|see you)( (thanks?|thank you|you))*$/u.test(u)) return true;
   return /^(i('ll| will| am going to|'m going to)|i'm|i am|will|gonna) (do(ing)?|finish(ing)?|complet(e|ing)|start(ing)?|check(ing)?|try(ing)?|fix(ing)?|set(ting)?|send(ing)?|join(ing)?|creat(e|ing)|post(ing)?|mak(e|ing)|work(ing)? on)( it| that| this| them| everything| all| up| the rest)?( (now|today|tonight|tomorrow|later|soon|asap|right away|this evening|this weekend|in a (few|couple of) (minutes|hours)|in the evening|in the morning))?( (thanks?|thank you|you))*$/u.test(u);
 }

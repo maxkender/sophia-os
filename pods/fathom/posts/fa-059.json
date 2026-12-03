@@ -20,7 +20,10 @@
   "sv": "3 färdigheter som får dig att verka smartare",
   "tr": "Seni daha zeki gösteren 3 beceri",
   "fi": "3 taitoa, joilla näytät fiksummalta",
-  "no": "3 ferdigheter som får deg til å virke smartere"
+  "no": "3 ferdigheter som får deg til å virke smartere",
+  "et": "3 oskust, millega näed targem välja",
+  "lt": "3 įgūdžiai, su kuriais atrodysi protingesnis",
+  "sr": "3 veštine zbog kojih izgledaš pametnije"
  },
  "legendes": {
   "en": "3 Skills That Make You Look Smarter #selfimprovement #learnontiktok #skills",
@@ -41,13 +44,16 @@
   "sv": "3 färdigheter som får dig att verka smartare #färdigheter #självutveckling #lärande",
   "tr": "Seni daha zeki gösteren 3 beceri #beceriler #kişiselgelişim #öğrenme",
   "fi": "3 taitoa, joilla näytät fiksummalta #itsensäkehittäminen #oppiminen #taidot",
-  "no": "3 ferdigheter som får deg til å virke smartere #selvutvikling #læring #ferdigheter"
+  "no": "3 ferdigheter som får deg til å virke smartere #selvutvikling #læring #ferdigheter",
+  "et": "3 oskust, millega näed targem välja #oskused #eneseareng #õppimine",
+  "lt": "3 įgūdžiai, su kuriais atrodysi protingesnis #įgūdžiai #saviugda #mokymasis",
+  "sr": "3 veštine zbog kojih izgledaš pametnije #veštine #ličnirazvoj #učenje"
  },
  "musique": {
   "titre": "audio originale",
   "url": "https://www.tiktok.com/music/audio-originale-7637183379980471062"
  },
- "notes": "cta B. Full test (jauge BLEO du 09/11) : accroche neuve au format liste de @fathom0g (« 3 Skills That Make You Look Smarter »), jamais faite chez nous. Étapes : calcul mental, lecture rapide, Sophia, frappe rapide. Langues des comptes du label (en, de, it, pt-BR, es-419), vidéos natives par langue. 29/11 : ajouté en fi et no (rattrapage), cta B. no : le calcul mental devient les pourcentages de tête, et la frappe rapide devient le discours sans préparation (pas de vidéo norvégienne native sur la frappe).",
+ "notes": "cta B. Full test (jauge BLEO du 09/11) : accroche neuve au format liste de @fathom0g (« 3 Skills That Make You Look Smarter »), jamais faite chez nous. Étapes : calcul mental, lecture rapide, Sophia, frappe rapide. Langues des comptes du label (en, de, it, pt-BR, es-419), vidéos natives par langue. 29/11 : ajouté en fi et no (rattrapage), cta B. no : le calcul mental devient les pourcentages de tête, et la frappe rapide devient le discours sans préparation (pas de vidéo norvégienne native sur la frappe). 03/12 : ajouté en et, lt et sr (règle du 02/12) : vidéos natives quand une recherche les avait déjà trouvées, sinon la vidéo anglaise du deck (et : lecture et frappe ; lt : frappe).",
  "slides": [
   {
    "type": "couverture",
@@ -374,6 +380,57 @@
       }
      ]
     ]
+   },
+   "et": {
+    "lignes": [
+     [
+      {
+       "t": "3 OSKUST",
+       "bronze": true
+      }
+     ],
+     "MILLEGA NÄED",
+     [
+      {
+       "t": "TARGEM VÄLJA",
+       "bronze": true
+      }
+     ]
+    ]
+   },
+   "lt": {
+    "lignes": [
+     [
+      {
+       "t": "3 ĮGŪDŽIAI",
+       "bronze": true
+      }
+     ],
+     "SU KURIAIS ATRODYSI",
+     [
+      {
+       "t": "PROTINGESNIS",
+       "bronze": true
+      }
+     ]
+    ]
+   },
+   "sr": {
+    "lignes": [
+     [
+      {
+       "t": "3 VEŠTINE",
+       "bronze": true
+      }
+     ],
+     "ZBOG KOJIH",
+     [
+      {
+       "t": "IZGLEDAŠ PAMETNIJE",
+       "bronze": true
+      }
+     ]
+    ]
    }
   },
   {
@@ -660,6 +717,51 @@
      "date": "for 5 år siden",
      "duree": "6:09",
      "avatar": "https://yt3.ggpht.com/rhmwdFSfoDp23_OPj2o52USzNZj6ioDH7d_M_ab_BE9eIv4BJI_j45DLdKrFtY_8CaCNr03TWg=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "et": {
+    "titre": [
+     "ARVUTA",
+     "PEAST"
+    ],
+    "video": {
+     "id": "WFpTQ6-Bb4o",
+     "titre": "1 Minuti Loeng - Kuidas arvutada peast nagu mustkunstnik?",
+     "chaine": "Tallinna Ülikool I Tallinn University",
+     "vues": "2,9 tuh vaatamist",
+     "date": "9 aasta eest",
+     "duree": "1:52",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_nn0G8LxQ24F4XeCh-AR-wfK19W27hoWz5_2aUoLQ3T7A=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "lt": {
+    "titre": [
+     "SKAIČIUOK",
+     "MINTYSE"
+    ],
+    "video": {
+     "id": "z9-qQ2A6k1k",
+     "titre": "MENTALINĖ ARITMETIKA www.abakus.lt",
+     "chaine": "Mentalinė Aritmetika",
+     "vues": "4,2 tūkst. peržiūrų",
+     "date": "prieš 9 metus",
+     "duree": "03:35",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_mMh7IsdvxBAP77BuxNfZ4gDbW6GBUAHhY44v8_GZTlNA=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "sr": {
+    "titre": [
+     "RAČUNAJ",
+     "NAPAMET"
+    ],
+    "video": {
+     "id": "zSuDGzlD57s",
+     "titre": "Množenje uz pomoć magičnih prstića (brojevi 6, 7, 8 i 9)",
+     "chaine": "Matemagičar",
+     "vues": "32 hilj. pregleda",
+     "date": "pre 6 godina",
+     "duree": "0.57",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_kAsjW8dWy4Qwf_T2ynTWnlP2HK32YSBQtrhtNhp4pv6g=s176-c-k-c0x00ffffff-no-rj"
     }
    }
   },
@@ -949,6 +1051,51 @@
      "duree": "1:49",
      "avatar": "https://yt3.ggpht.com/ytc/AIdro_l-ZQzSrtHqn2buxWW25S4TOcF65AzQLHd01DzS-kwC9A=s176-c-k-c0x00ffffff-no-rj"
     }
+   },
+   "et": {
+    "titre": [
+     "LOE",
+     "KIIREMINI"
+    ],
+    "video": {
+     "id": "xiTK523Ot5U",
+     "titre": "Learn How To Speed Read - Best Speed Reading Techniques",
+     "chaine": "Ron White Memory Expert - Memory Training & Brain Training",
+     "vues": "1.3M views",
+     "date": "10 years ago",
+     "duree": "4:46",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_nw8c0VMj8E_xfwYPZdw9reBaHZpBbS0D-bfnjVNKnfnQ=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "lt": {
+    "titre": [
+     "SKAITYK",
+     "GREIČIAU"
+    ],
+    "video": {
+     "id": "lwzFVhgG7ZI",
+     "titre": "knygos - knygų skaitymas - Kaip skaityti knygas 5 kartus greičiau? knygų klubas",
+     "chaine": "Gitas Sobolevskis",
+     "vues": "6,4 tūkst. peržiūrų",
+     "date": "prieš 11 metų",
+     "duree": "18:30",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_m5QPdZp5JLEiz4yzanVwm45q7bHJtIkAOnl1qxxToLhA=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "sr": {
+    "titre": [
+     "BRZO",
+     "ČITANJE"
+    ],
+    "video": {
+     "id": "OkRIPo18l_M",
+     "titre": "Brzo Citanje - 3 NAJEFIKASNIJE Tehnike Brzog Citanja",
+     "chaine": "Jovana Miljkovic",
+     "vues": "80 hilj. pregleda",
+     "date": "pre 8 godina",
+     "duree": "4.26",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_kGifdOfl9HqTICEk5Em2ZjjJ9xcjFabbDF2UCuB14WOR8=s176-c-k-c0x00ffffff-no-rj"
+    }
    }
   },
   {
@@ -1198,6 +1345,45 @@
      "texte": [
       "5 minutter om dagen",
       "for å kunne litt om alt."
+     ]
+    }
+   },
+   "et": {
+    "titre": [
+     "TEA NATUKE",
+     "KÕIGEST"
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "5 minutit päevas,",
+      "et teada natuke kõigest."
+     ]
+    }
+   },
+   "lt": {
+    "titre": [
+     "ŽINOK PO TRUPUTĮ",
+     "APIE VISKĄ"
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "5 minutės per dieną,",
+      "kad žinotum po truputį apie viską."
+     ]
+    }
+   },
+   "sr": {
+    "titre": [
+     "ZNAJ PONEŠTO",
+     "O SVEMU"
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "5 minuta dnevno",
+      "da znaš ponešto o svemu."
      ]
     }
    }
@@ -1487,6 +1673,51 @@
      "date": "for 8 år siden",
      "duree": "2:08",
      "avatar": "https://yt3.ggpht.com/ChlTx4Ox4fvgVVTfB5D9MhBMaP2KBtoN38O7AfhA08Tp6Ncmd0dDV1iev5urIbdJ26f9_Rtp=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "et": {
+    "titre": [
+     "TRÜKI",
+     "KIIREMINI"
+    ],
+    "video": {
+     "id": "QAb3ATOpBpE",
+     "titre": "How To Type Faster (Tips for every stage 0  - 50 - 100 - 150 WPM)",
+     "chaine": "Mr Chops",
+     "vues": "3.8M views",
+     "date": "3 years ago",
+     "duree": "4:16",
+     "avatar": "https://yt3.ggpht.com/KUH-ABz1GGHM2AE4B4z5fwmBtP3I1zpx0dZAWoh8eWHuOv8GX9S0w66mbK2qg-B5-mS6LfKr7w=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "lt": {
+    "titre": [
+     "RAŠYK",
+     "GREIČIAU"
+    ],
+    "video": {
+     "id": "QAb3ATOpBpE",
+     "titre": "How To Type Faster (Tips for every stage 0  - 50 - 100 - 150 WPM)",
+     "chaine": "Mr Chops",
+     "vues": "3.8M views",
+     "date": "3 years ago",
+     "duree": "4:16",
+     "avatar": "https://yt3.ggpht.com/KUH-ABz1GGHM2AE4B4z5fwmBtP3I1zpx0dZAWoh8eWHuOv8GX9S0w66mbK2qg-B5-mS6LfKr7w=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "sr": {
+    "titre": [
+     "KUCAJ",
+     "BRŽE"
+    ],
+    "video": {
+     "id": "g22GVcELZi4",
+     "titre": "Kako brzo (slepo) kucati na tastaturi",
+     "chaine": "Jovana Miljkovic",
+     "vues": "14 hilj. pregleda",
+     "date": "pre 4 godine",
+     "duree": "2.47",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_kGifdOfl9HqTICEk5Em2ZjjJ9xcjFabbDF2UCuB14WOR8=s176-c-k-c0x00ffffff-no-rj"
     }
    }
   }

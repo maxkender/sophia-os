@@ -1,0 +1,874 @@
+{
+  "id": "rt-028",
+  "type_bleo": "full_test",
+  "titre": {
+    "en": "food topics u'll want to look up tonight",
+    "sv": "saker om mat du vill googla i kväll",
+    "it": "argomenti di cibo da cercare stasera",
+    "de": "food-themen, die du heute abend googeln willst",
+    "ro": "subiecte culinare pe care le cauți diseară",
+    "tr": "bu gece bakacağın yemek konuları",
+    "hu": "ételtémák, amiknek ma este utánanézel",
+    "fr": "sujets sur la bouffe à chercher ce soir"
+  },
+  "legendes": {
+    "en": "u eat three times a day. might as well know what's actually on ur plate.\n\nfood history, kitchen science, fermentation, cuisines from everywhere and the spices that changed the world.\n\npick one and look it up before ur next meal.\n\nsave this for ur next dinner conversation.\n\n#food #history #learning #curiosity #studytok",
+    "sv": "du äter tre gånger om dagen. då kan du lika gärna veta vad som faktiskt ligger på tallriken.\n\nmatens historia, köksvetenskap, fermentering, mat från hela världen och kryddorna som förändrade världen.\n\nvälj ett och googla det innan nästa måltid.\n\nspara det här till nästa middagssnack.\n\n#mat #historia #learning #studytok #fördig",
+    "it": "mangi tre volte al giorno. tanto vale sapere cosa c'è davvero nel tuo piatto.\n\nstoria del cibo, scienza in cucina, fermentazione, cucine da tutto il mondo e le spezie che hanno cambiato il mondo.\n\nscegline uno e cercalo prima del prossimo pasto.\n\nsalvalo per la tua prossima chiacchierata a cena.\n\n#food #history #learning #curiosity #studytok #cibo #imparaconte #perte",
+    "de": "du isst dreimal am tag. dann kannst du auch wissen, was wirklich auf deinem teller liegt.\n\ndie geschichte des essens, wissenschaft in der küche, fermentation, küchen aus aller welt und die gewürze, die die welt verändert haben.\n\nsuch dir eins aus und googel es vor deinem nächsten essen.\n\nspeicher dir das für dein nächstes gespräch beim abendessen.\n\n#studytok #learning #essen #geschichte #allgemeinwissen",
+    "ro": "mănânci de trei ori pe zi. măcar să știi ce ai de fapt în farfurie.\n\nistoria mâncării, știința din bucătărie, fermentația, bucătării din toată lumea și condimentele care au schimbat lumea.\n\nalege unul și caută-l înainte de următoarea masă.\n\nsalvează asta pt următoarea conversație la cină.\n\n#studytok #learning #mancare #curiozitati #romania",
+    "tr": "günde üç öğün yemek yiyorsun. bari tabağında gerçekten ne olduğunu bil.\n\nyemeğin tarihi, mutfak bilimi, fermantasyon, dünyanın her yerinden mutfaklar ve dünyayı değiştiren baharatlar.\n\nbirini seç ve bir sonraki yemeğinden önce araştır.\n\nbir sonraki sofra sohbetin için kaydet.\n\n#studytok #learning #yemek #tarih #keşfet",
+    "hu": "naponta háromszor eszel. akár azt is tudhatnád, mi van valójában a tányérodon.\n\nételtörténelem, konyhai tudomány, erjesztés, konyhák a világ minden tájáról, és a fűszerek, amik megváltoztatták a világot.\n\nválassz egyet, és nézz utána a következő étkezésed előtt.\n\nmentsd el a következő vacsorabeszélgetéshez.\n\n#gasztro #történelem #magyartiktok #studytok #learning",
+    "fr": "tu manges trois fois par jour. autant savoir ce qu'il y a vraiment dans ton assiette.\n\nl'histoire de la bouffe, la science en cuisine, la fermentation, des cuisines du monde entier et les épices qui ont changé le monde.\n\nchoisis-en un et cherche-le avant ton prochain repas.\n\nenregistre ça pour ta prochaine conversation à table.\n\n#cuisine #histoire #apprendresurtiktok #studytok #learning"
+  },
+  "musique": {
+    "titre": "original sound - starxedittt",
+    "url": "https://www.tiktok.com/music/original-sound-7661656522539223815"
+  },
+  "banque": {
+    "images/banque/pain-tranches.jpg": "e17202a2-99b9-4de4-b39b-781a02fc2f13",
+    "images/banque/herbes-plat.jpg": "0f7beee1-e4b8-44af-aec7-8122949a85af"
+  },
+  "notes": "Full test, sans post source : format et famille de @raretheory_ (« topic to research when u're bored », 652,5 k et 151,1 k), même gabarit, même musique. Accroche neuve. Sujets réels d'histoire et de science de la cuisine, vérifiés, rien de médical ni de régime. Slide Sophia (3, « 02 — one lesson a night ») : son LOGO, jamais une capture ; cta A. Photos : tranches de pain au levain (e17202a2), planche d'herbes séchées (0f7beee1, écriture illisible), sans visage ni marque.",
+  "slides": [
+    {
+      "type": "couverture",
+      "photos": [
+        {
+          "image": "images/banque/pain-tranches.jpg",
+          "cadrage": {
+            "y": 0.5
+          }
+        },
+        {
+          "image": "images/banque/herbes-plat.jpg",
+          "cadrage": {
+            "x": 0.5,
+            "y": 0.5
+          }
+        }
+      ],
+      "en": {
+        "titre": "food topics u'll want\nto look up tonight",
+        "sous_titre": "u eat 3 times a day anyway"
+      },
+      "sv": {
+        "titre": "saker om mat du vill\ngoogla i kväll",
+        "sous_titre": "du äter ju 3 gånger per dag"
+      },
+      "it": {
+        "titre": "argomenti di cibo da\ncercare stasera",
+        "sous_titre": "tanto mangi 3 volte al giorno"
+      },
+      "de": {
+        "titre": "food-themen, die du\nheute googeln willst",
+        "sous_titre": "du isst eh dreimal am tag"
+      },
+      "ro": {
+        "titre": "subiecte culinare pe\ncare le cauți diseară",
+        "sous_titre": "mănânci zilnic de 3 ori"
+      },
+      "tr": {
+        "titre": "bu gece bakacağın\nyemek konuları",
+        "sous_titre": "zaten günde 3 kez yiyorsun"
+      },
+      "hu": {
+        "titre": "ételtémák, amiknek\nma este utánanézel",
+        "sous_titre": "úgyis napi háromszor eszel"
+      },
+      "fr": {
+        "titre": "sujets sur la bouffe\nà chercher ce soir",
+        "sous_titre": "tu manges 3 fois par jour"
+      }
+    },
+    {
+      "type": "categorie",
+      "en": {
+        "titre": "Food History",
+        "sujets": [
+          "The Spice Trade",
+          "The Columbian Exchange",
+          "Ancient Roman Dining",
+          "The History of Bread",
+          "Where Chocolate Came From",
+          "The Silk Road",
+          "Medieval Feasts",
+          "The Potato in Europe",
+          "The First Cookbooks",
+          "Tea in Ancient China",
+          "The First Coffee Houses",
+          "The Invention of the Fork"
+        ]
+      },
+      "sv": {
+        "titre": "Matens historia",
+        "sujets": [
+          "Kryddhandeln",
+          "Columbianska utbytet",
+          "Måltider i antikens Rom",
+          "Brödets historia",
+          "Chokladens ursprung",
+          "Sidenvägen",
+          "Medeltida gästabud",
+          "Potatisen i Europa",
+          "De första kokböckerna",
+          "Te i forntida Kina",
+          "De första kaffehusen",
+          "Gaffelns uppfinning"
+        ]
+      },
+      "it": {
+        "titre": "Storia del cibo",
+        "sujets": [
+          "Il commercio delle spezie",
+          "Lo scambio colombiano",
+          "I banchetti dell'antica Roma",
+          "La storia del pane",
+          "Da dove viene il cioccolato",
+          "La via della seta",
+          "I banchetti medievali",
+          "La patata in Europa",
+          "I primi libri di cucina",
+          "Il tè nell'antica Cina",
+          "Le prime botteghe del caffè",
+          "L'invenzione della forchetta"
+        ]
+      },
+      "de": {
+        "titre": "Geschichte des Essens",
+        "sujets": [
+          "Der Gewürzhandel",
+          "Der Kolumbische Austausch",
+          "Essen im antiken Rom",
+          "Die Geschichte des Brotes",
+          "Woher die Schokolade kommt",
+          "Die Seidenstraße",
+          "Mittelalterliche Festmähler",
+          "Die Kartoffel in Europa",
+          "Die ersten Kochbücher",
+          "Tee im alten China",
+          "Die ersten Kaffeehäuser",
+          "Die Erfindung der Gabel"
+        ]
+      },
+      "ro": {
+        "titre": "Istoria mâncării",
+        "sujets": [
+          "Comerțul cu mirodenii",
+          "Schimbul columbian",
+          "Mesele în Roma antică",
+          "Istoria pâinii",
+          "De unde vine ciocolata",
+          "Drumul Mătăsii",
+          "Ospețele medievale",
+          "Cartoful în Europa",
+          "Primele cărți de bucate",
+          "Ceaiul în China antică",
+          "Primele cafenele",
+          "Inventarea furculiței"
+        ]
+      },
+      "tr": {
+        "titre": "Yemeğin tarihi",
+        "sujets": [
+          "Baharat ticareti",
+          "Kolomb değişimi",
+          "Antik Roma sofraları",
+          "Ekmeğin tarihi",
+          "Çikolata nereden geldi",
+          "İpek Yolu",
+          "Orta Çağ ziyafetleri",
+          "Avrupa'da patates",
+          "İlk yemek kitapları",
+          "Antik Çin'de çay",
+          "İlk kahvehaneler",
+          "Çatalın icadı"
+        ]
+      },
+      "hu": {
+        "titre": "Ételtörténelem",
+        "sujets": [
+          "A fűszerkereskedelem",
+          "A kolumbuszi csere",
+          "Étkezés az ókori Rómában",
+          "A kenyér története",
+          "Honnan jön a csokoládé",
+          "A selyemút",
+          "Középkori lakomák",
+          "A burgonya Európában",
+          "Az első szakácskönyvek",
+          "A tea az ókori Kínában",
+          "Az első kávéházak",
+          "A villa feltalálása"
+        ]
+      },
+      "fr": {
+        "titre": "Histoire de l'alimentation",
+        "sujets": [
+          "Commerce des épices",
+          "Échange colombien",
+          "Les repas dans la Rome antique",
+          "Histoire du pain",
+          "D'où vient le chocolat",
+          "Route de la soie",
+          "Festins médiévaux",
+          "La pomme de terre en Europe",
+          "Premiers livres de cuisine",
+          "Le thé dans la Chine ancienne",
+          "Premiers cafés",
+          "Invention de la fourchette"
+        ]
+      }
+    },
+    {
+      "type": "categorie",
+      "en": {
+        "titre": "Kitchen Science",
+        "sujets": [
+          "The Maillard Reaction",
+          "Caramelization",
+          "Emulsions",
+          "Why Bread Rises",
+          "Umami",
+          "How Yeast Works",
+          "Why Onions Make U Cry",
+          "Gluten",
+          "Smoke Points",
+          "Why Chilies Burn",
+          "Molecular Gastronomy",
+          "Sous Vide"
+        ]
+      },
+      "sv": {
+        "titre": "Köksvetenskap",
+        "sujets": [
+          "Maillardreaktionen",
+          "Karamellisering",
+          "Emulsioner",
+          "Varför bröd jäser",
+          "Umami",
+          "Hur jäst fungerar",
+          "Varför lök får dig att gråta",
+          "Gluten",
+          "Rökpunkt",
+          "Varför chili svider",
+          "Molekylär gastronomi",
+          "Sous vide"
+        ]
+      },
+      "it": {
+        "titre": "Scienza in cucina",
+        "sujets": [
+          "La reazione di Maillard",
+          "La caramellizzazione",
+          "Le emulsioni",
+          "Perché il pane lievita",
+          "L'umami",
+          "Come funziona il lievito",
+          "Perché la cipolla fa piangere",
+          "Il glutine",
+          "Il punto di fumo",
+          "Perché il peperoncino brucia",
+          "La gastronomia molecolare",
+          "La cottura sottovuoto"
+        ]
+      },
+      "de": {
+        "titre": "Wissenschaft in der Küche",
+        "sujets": [
+          "Die Maillard-Reaktion",
+          "Karamellisierung",
+          "Emulsionen",
+          "Warum Brot aufgeht",
+          "Umami",
+          "Wie Hefe funktioniert",
+          "Warum Zwiebeln zum Weinen bringen",
+          "Gluten",
+          "Rauchpunkte",
+          "Warum Chilis brennen",
+          "Molekularküche",
+          "Sous-vide"
+        ]
+      },
+      "ro": {
+        "titre": "Știința din bucătărie",
+        "sujets": [
+          "Reacția Maillard",
+          "Caramelizarea",
+          "Emulsiile",
+          "De ce crește pâinea",
+          "Umami",
+          "Cum funcționează drojdia",
+          "De ce plângi când tai ceapă",
+          "Glutenul",
+          "Punctul de fum",
+          "De ce ustură ardeii iuți",
+          "Gastronomia moleculară",
+          "Sous vide"
+        ]
+      },
+      "tr": {
+        "titre": "Mutfak bilimi",
+        "sujets": [
+          "Maillard reaksiyonu",
+          "Karamelizasyon",
+          "Emülsiyonlar",
+          "Ekmek neden kabarır",
+          "Umami",
+          "Maya nasıl çalışır",
+          "Soğan neden ağlatır",
+          "Glüten",
+          "Duman noktası",
+          "Acı biber neden yakar",
+          "Moleküler gastronomi",
+          "Sous vide"
+        ]
+      },
+      "hu": {
+        "titre": "Konyhai tudomány",
+        "sujets": [
+          "A Maillard-reakció",
+          "Karamellizáció",
+          "Emulziók",
+          "Miért kel meg a kenyér",
+          "Umami",
+          "Hogyan működik az élesztő",
+          "Miért könnyezünk a hagymától",
+          "Glutén",
+          "Füstpont",
+          "Miért csíp a chili",
+          "Molekuláris gasztronómia",
+          "Sous-vide"
+        ]
+      },
+      "fr": {
+        "titre": "La science en cuisine",
+        "sujets": [
+          "Réaction de Maillard",
+          "Caramélisation",
+          "Émulsions",
+          "Pourquoi le pain gonfle",
+          "Umami",
+          "Comment marche la levure",
+          "Pourquoi l'oignon fait pleurer",
+          "Gluten",
+          "Point de fumée",
+          "Pourquoi le piment brûle",
+          "Gastronomie moléculaire",
+          "Cuisson sous vide"
+        ]
+      }
+    },
+    {
+      "type": "sophia",
+      "en": {
+        "titre": "one lesson a night",
+        "paragraphes": [
+          "i didn't learn all this from cooking shows. every night i do one short lesson on Sophia: history, philosophy, science, geopolitics, literature, economics.",
+          "they're written by actual professors, with a little quiz after. it takes less time than making toast."
+        ]
+      },
+      "sv": {
+        "titre": "en lektion varje kväll",
+        "paragraphes": [
+          "jag lärde mig inte allt det här från matprogram. varje kväll gör jag en kort lektion på Sophia: historia, filosofi, naturvetenskap, geopolitik, litteratur, ekonomi.",
+          "de är skrivna av riktiga professorer, med ett litet quiz efteråt. det tar kortare tid än att rosta bröd."
+        ]
+      },
+      "it": {
+        "titre": "una lezione ogni sera",
+        "paragraphes": [
+          "non ho imparato tutto questo dai programmi di cucina. ogni sera faccio una lezione breve su Sophia: storia, filosofia, scienze, geopolitica, letteratura, economia.",
+          "sono scritte da veri professori, con un piccolo quiz alla fine. ci metto meno che a fare un toast."
+        ]
+      },
+      "de": {
+        "titre": "eine lektion pro abend",
+        "paragraphes": [
+          "ich hab das alles nicht aus kochsendungen gelernt. jeden abend mache ich eine kurze lektion bei Sophia: geschichte, philosophie, wissenschaft, geopolitik, literatur, wirtschaft.",
+          "sie sind von echten professoren geschrieben, mit einem kleinen quiz danach. das geht schneller, als einen toast zu machen."
+        ]
+      },
+      "ro": {
+        "titre": "o lecție pe seară",
+        "paragraphes": [
+          "n-am învățat toate astea din emisiuni de gătit. în fiecare seară fac o lecție scurtă pe Sophia: istorie, filozofie, științe, geopolitică, literatură, economie.",
+          "sunt scrise de profesori adevărați, cu un mic quiz la final. durează mai puțin decât să-ți faci o pâine prăjită."
+        ]
+      },
+      "tr": {
+        "titre": "her gece bir ders",
+        "paragraphes": [
+          "bunların hepsini yemek programlarından öğrenmedim. her gece Sophia'da kısa bir ders yapıyorum: tarih, felsefe, bilim, jeopolitik, edebiyat, ekonomi.",
+          "dersleri gerçek profesörler yazıyor, sonunda da küçük bir quiz var. tost yapmaktan bile kısa sürüyor."
+        ]
+      },
+      "hu": {
+        "titre": "esténként egy lecke",
+        "paragraphes": [
+          "ezt nem főzőműsorokból tanultam. minden este csinálok egy rövid leckét a Sophia appban: történelem, filozófia, tudomány, geopolitika, irodalom, közgazdaságtan.",
+          "igazi professzorok írják, és utána van egy kis kvíz. kevesebb ideig tart, mint megpirítani egy kenyeret."
+        ]
+      },
+      "fr": {
+        "titre": "une leçon par soir",
+        "paragraphes": [
+          "j'ai pas appris tout ça avec des émissions de cuisine. chaque soir, je fais une courte leçon sur Sophia: histoire, philosophie, sciences, géopolitique, littérature, économie.",
+          "elles sont écrites par de vrais profs, avec un petit quiz après. ça prend moins de temps que faire un toast."
+        ]
+      }
+    },
+    {
+      "type": "categorie",
+      "en": {
+        "titre": "Fermentation",
+        "sujets": [
+          "Sourdough",
+          "Kimchi",
+          "Miso",
+          "Sauerkraut",
+          "Yogurt",
+          "Cheese Making",
+          "Natto",
+          "Kefir",
+          "Tempeh",
+          "Vinegar",
+          "Soy Sauce",
+          "Kombucha"
+        ]
+      },
+      "sv": {
+        "titre": "Fermentering",
+        "sujets": [
+          "Surdeg",
+          "Kimchi",
+          "Miso",
+          "Surkål",
+          "Yoghurt",
+          "Osttillverkning",
+          "Natto",
+          "Kefir",
+          "Tempeh",
+          "Vinäger",
+          "Sojasås",
+          "Kombucha"
+        ]
+      },
+      "it": {
+        "titre": "Fermentazione",
+        "sujets": [
+          "Il lievito madre",
+          "Il kimchi",
+          "Il miso",
+          "I crauti",
+          "Lo yogurt",
+          "La produzione del formaggio",
+          "Il natto",
+          "Il kefir",
+          "Il tempeh",
+          "L'aceto",
+          "La salsa di soia",
+          "La kombucha"
+        ]
+      },
+      "de": {
+        "titre": "Fermentation",
+        "sujets": [
+          "Sauerteig",
+          "Kimchi",
+          "Miso",
+          "Sauerkraut",
+          "Joghurt",
+          "Käseherstellung",
+          "Nattō",
+          "Kefir",
+          "Tempeh",
+          "Essig",
+          "Sojasoße",
+          "Kombucha"
+        ]
+      },
+      "ro": {
+        "titre": "Fermentația",
+        "sujets": [
+          "Maiaua",
+          "Kimchi",
+          "Miso",
+          "Varza murată",
+          "Iaurtul",
+          "Fabricarea brânzei",
+          "Natto",
+          "Chefirul",
+          "Tempeh",
+          "Oțetul",
+          "Sosul de soia",
+          "Kombucha"
+        ]
+      },
+      "tr": {
+        "titre": "Fermantasyon",
+        "sujets": [
+          "Ekşi maya",
+          "Kimçi",
+          "Miso",
+          "Lahana turşusu",
+          "Yoğurt",
+          "Peynir yapımı",
+          "Natto",
+          "Kefir",
+          "Tempeh",
+          "Sirke",
+          "Soya sosu",
+          "Kombucha"
+        ]
+      },
+      "hu": {
+        "titre": "Erjesztés",
+        "sujets": [
+          "Kovászos kenyér",
+          "Kimcsi",
+          "Miszo",
+          "Savanyú káposzta",
+          "Joghurt",
+          "Sajtkészítés",
+          "Nattó",
+          "Kefir",
+          "Tempeh",
+          "Ecet",
+          "Szójaszósz",
+          "Kombucha"
+        ]
+      },
+      "fr": {
+        "titre": "Fermentation",
+        "sujets": [
+          "Levain",
+          "Kimchi",
+          "Miso",
+          "Choucroute",
+          "Yaourt",
+          "Fabrication du fromage",
+          "Natto",
+          "Kéfir",
+          "Tempeh",
+          "Vinaigre",
+          "Sauce soja",
+          "Kombucha"
+        ]
+      }
+    },
+    {
+      "type": "categorie",
+      "en": {
+        "titre": "World Cuisines",
+        "sujets": [
+          "Japanese Kaiseki",
+          "Mexican Mole",
+          "Indian Thali",
+          "Ethiopian Injera",
+          "Korean Banchan",
+          "Lebanese Mezze",
+          "Peruvian Ceviche",
+          "Moroccan Tagine",
+          "Georgian Khachapuri",
+          "French Pâtisserie",
+          "Turkish Breakfast",
+          "Italian Regional Cooking"
+        ]
+      },
+      "sv": {
+        "titre": "Mat från hela världen",
+        "sujets": [
+          "Japansk kaiseki",
+          "Mexikansk mole",
+          "Indisk thali",
+          "Etiopisk injera",
+          "Koreansk banchan",
+          "Libanesisk meze",
+          "Peruansk ceviche",
+          "Marockansk tagine",
+          "Georgisk chatjapuri",
+          "Fransk patisserie",
+          "Turkisk frukost",
+          "Italiensk regional matlagning"
+        ]
+      },
+      "it": {
+        "titre": "Cucine del mondo",
+        "sujets": [
+          "Il kaiseki giapponese",
+          "Il mole messicano",
+          "Il thali indiano",
+          "L'injera etiope",
+          "I banchan coreani",
+          "I mezze libanesi",
+          "Il ceviche peruviano",
+          "La tajine marocchina",
+          "Il khachapuri georgiano",
+          "La pasticceria francese",
+          "La colazione turca",
+          "La cucina regionale italiana"
+        ]
+      },
+      "de": {
+        "titre": "Küchen der Welt",
+        "sujets": [
+          "Japanisches Kaiseki",
+          "Mexikanische Mole",
+          "Indisches Thali",
+          "Äthiopisches Injera",
+          "Koreanisches Banchan",
+          "Libanesische Mezze",
+          "Peruanische Ceviche",
+          "Marokkanische Tajine",
+          "Georgisches Chatschapuri",
+          "Französische Pâtisserie",
+          "Türkisches Frühstück",
+          "Italienische Regionalküche"
+        ]
+      },
+      "ro": {
+        "titre": "Bucătării din lume",
+        "sujets": [
+          "Kaiseki japonez",
+          "Mole mexican",
+          "Thali indian",
+          "Injera etiopiană",
+          "Banchan coreean",
+          "Mezze libanez",
+          "Ceviche peruan",
+          "Tajine marocan",
+          "Hacipuri georgian",
+          "Patiseria franceză",
+          "Micul dejun turcesc",
+          "Bucătăria regională italiană"
+        ]
+      },
+      "tr": {
+        "titre": "Dünya mutfakları",
+        "sujets": [
+          "Japon kaiseki",
+          "Meksika mole sosu",
+          "Hint thalisi",
+          "Etiyopya injerası",
+          "Kore banchanı",
+          "Lübnan mezeleri",
+          "Peru ceviche'si",
+          "Fas tajini",
+          "Gürcü haçapurisi",
+          "Fransız pastacılığı",
+          "Türk kahvaltısı",
+          "İtalyan yöresel mutfağı"
+        ]
+      },
+      "hu": {
+        "titre": "A világ konyhái",
+        "sujets": [
+          "A japán kaiszeki",
+          "A mexikói mole",
+          "Az indiai thali",
+          "Az etióp indzsera",
+          "A koreai bancsan",
+          "A libanoni meze",
+          "A perui ceviche",
+          "A marokkói tajine",
+          "A grúz hacsapuri",
+          "A francia cukrászat",
+          "A török reggeli",
+          "Az olasz regionális konyha"
+        ]
+      },
+      "fr": {
+        "titre": "Cuisines du monde",
+        "sujets": [
+          "Kaiseki japonais",
+          "Mole mexicain",
+          "Thali indien",
+          "Injera éthiopienne",
+          "Banchan coréens",
+          "Mezzé libanais",
+          "Ceviche péruvien",
+          "Tajine marocain",
+          "Khatchapouri géorgien",
+          "Pâtisserie française",
+          "Petit-déjeuner turc",
+          "Cuisines régionales italiennes"
+        ]
+      }
+    },
+    {
+      "type": "categorie",
+      "en": {
+        "titre": "Spices",
+        "sujets": [
+          "Saffron",
+          "Vanilla",
+          "Cinnamon",
+          "Black Pepper",
+          "Nutmeg",
+          "Cardamom",
+          "Turmeric",
+          "Cloves",
+          "Star Anise",
+          "Sumac",
+          "Paprika",
+          "Za'atar"
+        ]
+      },
+      "sv": {
+        "titre": "Kryddor",
+        "sujets": [
+          "Saffran",
+          "Vanilj",
+          "Kanel",
+          "Svartpeppar",
+          "Muskot",
+          "Kardemumma",
+          "Gurkmeja",
+          "Kryddnejlika",
+          "Stjärnanis",
+          "Sumak",
+          "Paprika",
+          "Za'atar"
+        ]
+      },
+      "it": {
+        "titre": "Spezie",
+        "sujets": [
+          "Lo zafferano",
+          "La vaniglia",
+          "La cannella",
+          "Il pepe nero",
+          "La noce moscata",
+          "Il cardamomo",
+          "La curcuma",
+          "I chiodi di garofano",
+          "L'anice stellato",
+          "Il sommacco",
+          "La paprika",
+          "Lo za'atar"
+        ]
+      },
+      "de": {
+        "titre": "Gewürze",
+        "sujets": [
+          "Safran",
+          "Vanille",
+          "Zimt",
+          "Schwarzer Pfeffer",
+          "Muskatnuss",
+          "Kardamom",
+          "Kurkuma",
+          "Nelken",
+          "Sternanis",
+          "Sumach",
+          "Paprika",
+          "Za'atar"
+        ]
+      },
+      "ro": {
+        "titre": "Condimente",
+        "sujets": [
+          "Șofranul",
+          "Vanilia",
+          "Scorțișoara",
+          "Piperul negru",
+          "Nucșoara",
+          "Cardamomul",
+          "Turmericul",
+          "Cuișoarele",
+          "Anasonul stelat",
+          "Sumacul",
+          "Boiaua",
+          "Za'atar"
+        ]
+      },
+      "tr": {
+        "titre": "Baharatlar",
+        "sujets": [
+          "Safran",
+          "Vanilya",
+          "Tarçın",
+          "Karabiber",
+          "Muskat",
+          "Kakule",
+          "Zerdeçal",
+          "Karanfil",
+          "Yıldız anason",
+          "Sumak",
+          "Kırmızı toz biber",
+          "Zahter"
+        ]
+      },
+      "hu": {
+        "titre": "Fűszerek",
+        "sujets": [
+          "Sáfrány",
+          "Vanília",
+          "Fahéj",
+          "Fekete bors",
+          "Szerecsendió",
+          "Kardamom",
+          "Kurkuma",
+          "Szegfűszeg",
+          "Csillagánizs",
+          "Szömörce",
+          "Paprika",
+          "Za'atar"
+        ]
+      },
+      "fr": {
+        "titre": "Épices",
+        "sujets": [
+          "Safran",
+          "Vanille",
+          "Cannelle",
+          "Poivre noir",
+          "Noix de muscade",
+          "Cardamome",
+          "Curcuma",
+          "Clou de girofle",
+          "Anis étoilé",
+          "Sumac",
+          "Paprika",
+          "Zaatar"
+        ]
+      }
+    },
+    {
+      "type": "fin",
+      "en": {
+        "texte": "save this and pick one topic. look it up tonight and tell someone about it at dinner.",
+        "gras": "OR.. keep eating without knowing anything about it."
+      },
+      "sv": {
+        "texte": "spara det här och välj ett ämne. googla det i kväll och berätta om det för någon när ni äter middag.",
+        "gras": "ELLER.. fortsätt äta utan att veta något om det."
+      },
+      "it": {
+        "texte": "salvalo e scegli un argomento. cercalo stasera e raccontalo a qualcuno a cena.",
+        "gras": "O.. continua a mangiare senza saperne niente."
+      },
+      "de": {
+        "texte": "speicher dir das und such dir ein thema aus. googel es heute abend und erzähl beim essen jemandem davon.",
+        "gras": "ODER.. iss weiter, ohne etwas darüber zu wissen."
+      },
+      "ro": {
+        "texte": "salvează asta și alege un subiect. caută-l diseară și povestește-i cuiva despre el la cină.",
+        "gras": "SAU.. mănâncă în continuare fără să știi nimic despre ce ai în farfurie."
+      },
+      "tr": {
+        "texte": "bunu kaydet ve bir konu seç. bu gece araştır ve yemekte birine anlat.",
+        "gras": "YA DA.. hakkında hiçbir şey bilmeden yemeye devam et."
+      },
+      "hu": {
+        "texte": "mentsd el, és válassz egy témát. nézz utána ma este, és vacsora közben mesélj róla valakinek.",
+        "gras": "VAGY.. csak egyél tovább úgy, hogy semmit sem tudsz róla."
+      },
+      "fr": {
+        "texte": "enregistre ça, puis choisis un sujet. cherche-le dès ce soir et parles-en à quelqu'un au dîner.",
+        "gras": "OU.. continue à manger sans rien y connaître."
+      }
+    }
+  ]
+}

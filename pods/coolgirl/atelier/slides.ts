@@ -35,15 +35,17 @@ export const LOGO_ARTURA = "assets/artura/icone.png";
 
 type Style = { police: string; taille: number; espace: number; pas: number; min: number; lignes: number };
 /** Ses réglages, mesurés sur ses slides (01/12). */
-const STYLE: Record<"titre" | "texte", Style> = {
+const STYLE: Record<"titre" | "texte" | "legende", Style> = {
   titre: { police: POLICE.titre, taille: 104, espace: -0.01, pas: 0.87, min: 0.6, lignes: 4 },
   texte: { police: POLICE.texte, taille: 38, espace: 0, pas: 1.37, min: 0.7, lignes: 9 },
+  // Ses légendes d'une ligne sur la photo (« if you start playing tennis at 28 », 20/02).
+  legende: { police: POLICE.legende, taille: 36, espace: 0, pas: 1.33, min: 0.7, lignes: 5 },
 };
 
-export type Effacement = "masque" | "rangs" | [number, number];
+export type Effacement = "masque" | "rangs" | "lignes" | [number, number];
 export type Zone = {
   id: string;
-  type: "carte" | "titre" | "texte" | "artura" | "masque" | "image" | "efface" | "flou";
+  type: "carte" | "titre" | "texte" | "legende" | "artura" | "masque" | "image" | "efface" | "flou";
   /** x, y, largeur, hauteur, dans sa slide (1080 × 1350). Pour `carte` : sa carte blanche. */
   box: [number, number, number, number];
   /** Taille de départ (pour `carte` : celle des puces ; le titre en fait 1,63 fois). */
@@ -55,6 +57,10 @@ export type Zone = {
   largeur?: number;
   /** `titre`, `texte` : interligne (en fois la taille) mesuré sur ses slides, sinon celui du style. */
   pas?: number;
+  /** Retouche (`masque`) : luminance au-dessus de laquelle un pixel est du texte (sinon calculée sur la zone) ; plus haut sur un fond clair. */
+  seuil?: number;
+  /** `titre` : en Playfair Display Bold (ses titres en gras). */
+  gras?: boolean;
   /** `image` : la photo qui remplace la sienne (images/banque/…, id dans `images` du post). */
   src?: string;
 };
@@ -77,7 +83,7 @@ export type Post = {
 export function lirePost(id: string): Post {
   return JSON.parse(readFileSync(join(RACINE, "posts", `${id}.json`), "utf8")) as Post;
 }
-const AVEC_TEXTE = new Set(["carte", "titre", "texte"]);
+const AVEC_TEXTE = new Set(["carte", "titre", "texte", "legende"]);
 type Textes = Record<string, string>;
 export const textes = (s: Slide, langue: string) => s[langue] as Textes | undefined;
 export function languesCompletes(post: Post): string[] {
@@ -133,7 +139,7 @@ function rectArrondi(ctx: Ctx, x: number, y: number, l: number, h: number, r: nu
 // --- Effacer un texte, sans IA ------------------------------------------------
 
 /** Retouche par diffusion : les pixels du texte (plus clairs que le fond de la zone), élargis, refaits de leurs voisins. */
-function retoucher(ctx: Ctx, [x, y, l, h]: Zone["box"]) {
+function retoucher(ctx: Ctx, [x, y, l, h]: Zone["box"], seuilMin?: number) {
   const m = 8;
   const X = Math.max(0, x - m), Y = Math.max(0, y - m);
   const W = Math.min(L, x + l + m) - X, Hh = Math.min(H, y + h + m) - Y;
@@ -145,7 +151,8 @@ function retoucher(ctx: Ctx, [x, y, l, h]: Zone["box"]) {
   for (let j = y - Y; j < y - Y + h; j++) for (let i = x - X; i < x - X + l; i++) ls.push(lum((j * W + i) * 4));
   ls.sort((a, b) => a - b);
   const med = ls[Math.floor(ls.length / 2)];
-  const seuil = Math.min(238, Math.max(med + 22, 175));
+  // `seuil` (zone) : plus strict sur un fond clair (des pages, un gobelet), pour ne prendre que le blanc du texte.
+  const seuil = seuilMin ?? Math.min(238, Math.max(med + 22, 175));
   const masque = new Uint8Array(W * Hh);
   for (let j = y - Y; j < y - Y + h; j++)
     for (let i = x - X; i < x - X + l; i++) {
@@ -228,6 +235,24 @@ function rangs(ctx: Ctx, [x, y, l, h]: Zone["box"]) {
   ctx.putImageData(img, x, y);
 }
 /** Recopie la photo décalée de (dx, dy) sur la zone, bords fondus sur 14 px. */
+/** Chaque rangée refaite en fondu de son bord gauche à son bord droit (6 px moyennés de chaque côté) : un filigrane gris sur un fond rayé à l'horizontale. */
+function lignes(ctx: Ctx, [x, y, l, h]: Zone["box"]) {
+  const img = ctx.getImageData(x, y, l, h);
+  const d = img.data;
+  for (let j = 0; j < h; j++) {
+    const moy = (i0: number) => {
+      const m = [0, 0, 0];
+      for (let i = i0; i < i0 + 6; i++) for (let c = 0; c < 3; c++) m[c] += d[(j * l + i) * 4 + c] / 6;
+      return m;
+    };
+    const a = moy(0), b = moy(l - 6);
+    for (let i = 6; i < l - 6; i++) {
+      const t = (i - 6) / (l - 12);
+      for (let c = 0; c < 3; c++) d[(j * l + i) * 4 + c] = a[c] * (1 - t) + b[c] * t;
+    }
+  }
+  ctx.putImageData(img, x, y);
+}
 function rapiecer(ctx: Ctx, src: Image, [x, y, l, h]: Zone["box"], [dx, dy]: [number, number]) {
   const f = 14;
   const piece = createCanvas(l + 2 * f, h + 2 * f);
@@ -457,13 +482,14 @@ export async function rendreSlide(post: Post, s: Slide, langue: string): Promise
       continue;
     }
     const methode: Effacement = z.efface ?? (z.type === "efface" ? "rangs" : "masque");
-    if (methode === "masque") retoucher(ctx, z.box);
+    if (methode === "masque") retoucher(ctx, z.box, z.seuil);
     else if (methode === "rangs") rangs(ctx, z.box);
+    else if (methode === "lignes") lignes(ctx, z.box);
     else rapiecer(ctx, src, z.box, methode);
     if (z.type === "masque" || z.type === "efface") continue;
     const texte = t[z.id];
     if (typeof texte !== "string" || !texte.trim()) throw new Error(`${ou} : texte manquant pour la zone ${z.id}`);
-    const st = { ...STYLE[z.type], pas: z.pas ?? STYLE[z.type].pas };
+    const st = { ...STYLE[z.type], pas: z.pas ?? STYLE[z.type].pas, ...(z.gras && z.type === "titre" ? { police: POLICE.titreGras } : {}) };
     const lm = Math.min(L - 40, z.largeur ?? l);
     const r = ajuste(ctx, st, texte, z.taille ?? st.taille, lm, h, `${ou} ${z.id}`);
     police(ctx, st.police, r.taille, st.espace);

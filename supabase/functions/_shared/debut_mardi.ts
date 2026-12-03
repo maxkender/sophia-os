@@ -24,7 +24,9 @@ export function elementsManquants(
   const fait = (e: string) => etats.find((s) => s.etape === e)?.fait ?? true;
   const els: ElementRelance[] = [];
   if (!fait("connexion")) els.push("connexion");
-  if (!fait("tiktok") && !x.warmup_started_at) els.push("tiktok");
+  // 2/12 : « create your TikTok » seulement si le dernier relevé dit que le compte n'existe pas (false) ; inconnu
+  // (relevé illisible) : « click Start warmup », jamais « create » à quelqu'un qui l'a peut-être déjà créé.
+  if (!fait("tiktok") && !x.warmup_started_at) els.push(x.tiktok_existe === false ? "tiktok" : "warmup");
   else if (!fait("warmup_lance")) els.push("warmup");
   else if ((x.abonnements ?? 0) < FOLLOWS_MIN) els.push("follows");
   return els;

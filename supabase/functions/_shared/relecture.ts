@@ -993,6 +993,19 @@ export function estPremiereSemaine(jour: string, cohorteLundi: string | null | u
  * cohorte. Elles partent toutes, sans la règle d'un par nuit ni le délai de
  * 3 jours ; seul un post déjà reviewé ou passé à la main reste écarté.
  */
+/**
+ * 2/12 (Max) : les langues écrites de droite à gauche (hébreu, arabe…). La mise en page s'y inverse et les icônes de
+ * TikTok ne tombent pas au même endroit : la comparaison au modèle (placement, alignement, justification, largeur)
+ * y donne des retours faux, toujours les mêmes. Aucun retour de mise en page automatique pour ces posts : la règle
+ * y est la lisibilité (texte bien visible, hors des icônes), pas la position exacte du modèle.
+ */
+export const LANGUES_RTL = ["he", "iw", "ar", "fa", "ur", "yi", "ps"] as const;
+export const RAISON_RTL = "langue écrite de droite à gauche : pas de retour de mise en page automatique";
+export function estLangueRtl(langue: string | null | undefined): boolean {
+  const base = String(langue ?? "").trim().toLowerCase().split(/[-_]/)[0];
+  return (LANGUES_RTL as readonly string[]).includes(base);
+}
+
 export function choisirRetoursAEnvoyer<
   L extends { id: string; post_id: string | null; poster_id: string | null; defauts: Defaut[] },
 >(

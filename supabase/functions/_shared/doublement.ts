@@ -16,7 +16,9 @@ export function lundiEnClair(lundi: string): string {
  * TikTok sont payés ensemble, sur son compte Ruul actuel. Dit dans chaque message de doublement Ruul.
  */
 export const PAIE_RUUL_DEUX_COMPTES =
-  "You are paid for both accounts in the same place, your current Ruul account: no new Ruul account or verification needed.";
+  "You are paid for both accounts in the same place, your current Ruul account: no new Ruul account or verification needed. " +
+  // 02/12 (Max) : minimum de 50 € par paiement chez Ruul : avec 2 comptes, le minimum est atteint plus vite.
+  "With 2 accounts, your validated weeks reach our payment provider's 50 € minimum faster, so you are paid more often.";
 
 const ruul = (canal: string | null | undefined) => (canal === "ruul" ? ` ${PAIE_RUUL_DEUX_COMPTES}` : "");
 

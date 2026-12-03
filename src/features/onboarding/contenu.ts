@@ -196,9 +196,13 @@ export function ecranCompte(handle: string | null, premierPost: string | null, o
   etapes.push(
     o.ruul
       ? {
-        quand: jourPaie ?? "The Monday after your first week",
-        titre: `Your first payment: ${jourPaie ?? "the Monday after your first week"}${o.montantSemaine ? `, ${o.montantSemaine} $ for your first week` : ""}`,
-        texte: "Through Ruul, for your first week of posts (Monday → Sunday). Nothing to submit.",
+        // 02/12 (Max) : Ruul impose 50 € au moins par paiement : le 1er paiement vient dès que les semaines validées
+        // atteignent ce minimum (au plus tôt le lundi après la 1re semaine). Textes seulement.
+        quand: jourPaie ? `${jourPaie} at the earliest` : "Once your validated weeks reach the minimum",
+        titre: `Your first payment${o.montantSemaine ? `: ${o.montantSemaine} $ per validated week` : ""}`,
+        texte: "Through Ruul. Your weekly rate doesn't change, but our payment provider requires a minimum of 50 € per payment: " +
+          "you're paid as soon as your validated weeks add up to it, so every few weeks. Your dashboard shows your next payment " +
+          "date and amount. With a 2nd account, you are paid more often. Nothing to submit.",
       }
       : {
         quand: jourPaie ?? "The Monday after your first week",
@@ -534,7 +538,7 @@ export const QUESTIONS: Question[] = [
 
 /**
  * Ce que l'accueil sait du créateur. Les posters venus du site (Sophia Culture
- * Hub) forment la « cohorte Ruul » : pas de HM, payés chaque semaine par Ruul,
+ * Hub) forment la « cohorte Ruul » : pas de HM, payés par Ruul (02/12 : toutes les N semaines, minimum de 50 €),
  * suivis dans un salon Slack à part. Leur accueil diffère sur deux écrans.
  */
 export interface ContexteAccueil {
@@ -571,7 +575,8 @@ function ecransCohorteRuul(emailRuul: string | null): Record<string, Ecran> {
           // plus avec la lecture de l'API) ; Ruul peut attendre la première paie. Textes seulement.
           type: "p",
           texte:
-            "You are paid **every Monday** through **Ruul**, our payment partner, for the week of posts that just ended (Monday → Sunday). **Nothing to submit.** Because of bank validation, the money usually reaches your account **1 to 2 business days later** (Tuesday or Wednesday). **Ruul fees are paid by Vik Studios**: you receive the full amount, nothing is deducted.",
+            // 02/12 (Max) : plus « every Monday » : Ruul impose 50 € au moins par paiement.
+            "You are paid through **Ruul**, our payment partner. **Your weekly rate doesn't change.** Because our payment provider requires a **minimum of 50 € per payment**, you are paid **every few weeks**: as soon as your validated weeks add up to the minimum. **Your dashboard shows your next payment date and amount.** With a 2nd account, you are paid more often. **Nothing to submit.** Because of bank validation, the money usually reaches your account **1 to 2 business days** after a payment is sent. **Ruul fees are paid by Vik Studios**: you receive the full amount, nothing is deducted.",
         },
         { type: "titre", texte: "Set up Ruul (you can do it later, before your first pay)" },
         {

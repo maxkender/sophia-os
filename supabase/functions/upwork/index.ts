@@ -40,10 +40,13 @@ import {
   NE_PLUS_CONTACTER,
   nePlusContacterContrat,
   permisApresArret,
+  RELANCE_BLOQUEE,
+  relancesBloqueesContrat,
   STOP_POSTEUR,
   stopDuContrat,
   typeUpworkPermisMalgreStop,
 } from "../_shared/stop.ts";
+import { prenomPourNote, texteAmiActif } from "../_shared/garde_relances.ts";
 import {
   type Annonce,
   bienvenueARattraper,
@@ -156,7 +159,8 @@ import { planCompleterOffre, semainesDepuis } from "../_shared/offres.ts";
 type Supabase = ReturnType<typeof serviceClient>;
 
 /** 0684 : les raisons acceptées pour un message Upwork malgré un STOP. */
-const MOTIFS_MALGRE_STOP: unknown[] = ["confirmation_arret", "paie", "reponse", "manuel"];
+// 2/12 : « message_fin » (le message de fin ou l'explication d'une fermeture) passe aussi la liste « ne plus contacter ».
+const MOTIFS_MALGRE_STOP: unknown[] = ["confirmation_arret", "paie", "reponse", "manuel", "message_fin"];
 
 /** L'OS, où l'admin revient après avoir autorisé Upwork (src/features/recrutements/constantes.ts). */
 const OS_URL = "https://sophia-marketing-orga.vercel.app";
@@ -3212,7 +3216,7 @@ async function bonusParrainagePayer(supabase: Supabase, par: string | null) {
     const { data: filleul } = await supabase.from("profiles").select("prenom").eq("id", b.recrue_id).maybeSingle();
     // Marquée avant l'envoi : une erreur réseau ne renvoie jamais un second bonus.
     await supabase.from("bonus").update({ envoi_at: new Date().toISOString() }).eq("id", b.id);
-    const comment = `Referral bonus: thank you for bringing ${String(filleul?.prenom ?? "your friend").trim() || "your friend"} to the team!`;
+    const comment = `Referral bonus: thank you for bringing ${prenomPourNote(filleul?.prenom as string | null | undefined)} to the team!`;
     const r = await ecrire(supabase, {
       par, action: "bonus_parrainage", query: MUTATION_BONUS, tenant: ORG_VIK, contrat, montant, compte: COMPTE,
       variables: { input: { contractId: contrat, amount: montant, comment, notes: `parrainage ${b.referral_id}`, type: "BONUS" } },
@@ -3220,10 +3224,13 @@ async function bonusParrainagePayer(supabase: Supabase, par: string | null) {
     if (r.erreur) { await echec(`Upwork : ${r.erreur}`); continue; }
     const invoice = (r.data as { sendCustomPayment?: { invoiceId?: string } } | null)?.sendCustomPayment?.invoiceId ?? null;
     await supabase.from("bonus").update({ statut: "paye", paye_at: new Date().toISOString(), upwork_invoice: invoice, erreur: null }).eq("id", b.id);
-    // 0561 : le parrain est prévenu (un message, après le paiement).
-    const prenomFilleul = String((filleul as { prenom?: string } | null)?.prenom ?? "").trim() || "your friend";
-    await messagePosteur(supabase, par, String(b.poster_id), `Your friend ${prenomFilleul} is now active, +$10 bonus this Monday 🎉`, "parrainage");
-    resultats.push({ bonus: b.id, ok: true, invoice });
+    // 0561 : le parrain est prévenu (un message, après le paiement). 0913 : seulement si l'ami est encore actif à cet
+    // instant (pas désactivé, pas de contrat terminé, pas de STOP) ; le prénom sans possessif (« Antonio's »).
+    const ami = await annonceAmiActive(supabase, b.recrue_id as string | null);
+    if (ami.annoncer) {
+      await messagePosteur(supabase, par, String(b.poster_id), texteAmiActif((filleul as { prenom?: string } | null)?.prenom, montant), "parrainage");
+    }
+    resultats.push({ bonus: b.id, ok: true, invoice, ...(ami.annoncer ? {} : { message: `pas annoncé : ${ami.raison}` }) });
   }
   return { ok: true, payes: resultats.filter((x) => x.ok).length, resultats };
 }
@@ -3453,7 +3460,7 @@ async function bonusEnvoyer(supabase: Supabase, par: string, lundi: string) {
       const { data: f } = await supabase.from("profiles").select("prenom").eq("id", b.recrue_id).maybeSingle();
       prenomFilleul = (f?.prenom as string | null) ?? null;
     }
-    const comment = noteBonus({ type: String(b.type), quantite: b.quantite, periode_fin: b.periode_fin, raison: b.raison, prenom_filleul: prenomFilleul });
+    const comment = noteBonus({ type: String(b.type), quantite: b.quantite, periode_fin: b.periode_fin, raison: b.raison, prenom_filleul: prenomFilleul === null ? null : prenomPourNote(prenomFilleul) });
     // Marquée (validée par Max, envoi commencé) avant l'appel : jamais deux fois.
     const maintenant = new Date().toISOString();
     await supabase.from("bonus").update({ envoi_at: maintenant, valide_at: maintenant, valide_par: par }).eq("id", b.id);
@@ -3465,8 +3472,9 @@ async function bonusEnvoyer(supabase: Supabase, par: string, lundi: string) {
     const invoice = (r.data as { sendCustomPayment?: { invoiceId?: string } } | null)?.sendCustomPayment?.invoiceId ?? null;
     await supabase.from("bonus").update({ statut: "paye", paye_at: new Date().toISOString(), paye_par: par, upwork_invoice: invoice, erreur: null }).eq("id", b.id);
     if (b.type === "parrainage") {
-      const prenom = String(prenomFilleul ?? "").trim() || "your friend";
-      await messagePosteur(supabase, par, String(b.poster_id), `Your friend ${prenom} is now active, +$${montant} bonus this Monday 🎉`, "parrainage");
+      // 0913 : annoncé seulement si l'ami est encore actif maintenant ; prénom propre.
+      const ami = await annonceAmiActive(supabase, b.recrue_id as string | null);
+      if (ami.annoncer) await messagePosteur(supabase, par, String(b.poster_id), texteAmiActif(prenomFilleul, montant), "parrainage");
     }
     resultats.push({ bonus: b.id, ok: true, invoice });
   }
@@ -3570,6 +3578,21 @@ async function bonusTest(supabase: Supabase, par: string | null, id: string) {
 }
 
 /**
+ * 0913 (2/12) : « Your friend X is now active » ne part que si l'ami est encore actif au moment de l'envoi (un ami
+ * dont le contrat a été terminé la veille ne l'est plus). Le bonus, lui, est payé comme avant.
+ */
+async function annonceAmiActive(supabase: Supabase, amiId: string | null): Promise<{ annoncer: boolean; raison: string | null }> {
+  if (!amiId) return { annoncer: false, raison: "ami inconnu" };
+  const { data, error } = await supabase.rpc("relances_bloquees", { p_poster: amiId });
+  if (error) {
+    // Avant la migration 0913 : au moins le profil actif.
+    const { data: p } = await supabase.from("profiles").select("is_active").eq("id", amiId).maybeSingle();
+    return p?.is_active ? { annoncer: true, raison: null } : { annoncer: false, raison: "ami désactivé (ou illisible)" };
+  }
+  return typeof data === "string" && data ? { annoncer: false, raison: `ami plus actif : ${data}` } : { annoncer: true, raison: null };
+}
+
+/**
  * « Send on Upwork » (page Pipeline, Relances) : le texte, dans la conversation
  * du contrat du posteur, une fois, puis noté dans `nudges` (canal upwork, à la
  * main) : il apparaît dans l'historique et compte comme une relance.
@@ -3581,8 +3604,12 @@ async function messagePosteur(supabase: Supabase, par: string | null, posterId: 
   if (!contrat) return { ok: false, error: "contrat Upwork non relié à ce posteur" };
   // 0684 : confirmation d'arrêt, paie ou message tapé à la main : permis malgré un STOP ; le reste non.
   const manuel = !!par && par !== "cron";
-  const envoi = await envoyerMessage(supabase, par, contrat, texte.trim(),
-    typeUpworkPermisMalgreStop(type, manuel) ? { malgreStop: String(type ?? "").includes("stop") ? "confirmation_arret" : type === "paie" ? "paie" : "manuel" } : {});
+  // 0913 : une réponse du support (« support_reponse »…) n'est pas une relance : pas de garde relances_bloquees.
+  const reponse = typeof type === "string" && type.includes("reponse");
+  const envoi = await envoyerMessage(supabase, par, contrat, texte.trim(), {
+    ...(typeUpworkPermisMalgreStop(type, manuel) ? { malgreStop: String(type ?? "").includes("stop") ? "confirmation_arret" : type === "paie" ? "paie" : "manuel" } as const : {}),
+    ...(reponse ? { reponse: true } : {}),
+  });
   if (!envoi.ok) return envoi;
   await supabase.from("nudges").insert({
     poster_id: posterId,
@@ -3628,13 +3655,19 @@ async function envoyerMessage(
   par: string | null,
   contratId: string,
   texte: string,
-  o: { prioritaire?: boolean; exclure?: string[]; forcer?: string; malgreStop?: MalgreStop } = {},
+  o: { prioritaire?: boolean; exclure?: string[]; forcer?: string; malgreStop?: MalgreStop; reponse?: boolean } = {},
 ): Promise<{ ok: boolean; error?: string; budget?: boolean; reporter?: boolean; story_id?: string; compte?: string; stop?: boolean }> {
   if (!contratId || !texte.trim()) return { ok: false, error: "contrat_id et texte requis" };
   // 0684 : un posteur qui a dit STOP ne reçoit plus rien sur Upwork, sauf les exceptions nommées.
   if (!o.malgreStop && await stopDuContrat(supabase, contratId)) return { ok: false, error: STOP_POSTEUR, stop: true };
   // 0797 : un posteur arrêté (liste « ne plus contacter ») : plus rien sur Upwork, sauf le message de fin.
   if (!permisApresArret(o.malgreStop) && await nePlusContacterContrat(supabase, contratId)) return { ok: false, error: NE_PLUS_CONTACTER, stop: true };
+  // 0913 (2/12) : un envoi automatique (ni réponse, ni paie, ni confirmation d'arrêt, ni message à la main, ni message
+  // de fin) ne part pas à un posteur désactivé, au contrat terminé, avec un STOP ouvert ou sans accès au dashboard.
+  if (!o.malgreStop && !o.reponse) {
+    const bloque = await relancesBloqueesContrat(supabase, contratId);
+    if (bloque) return { ok: false, error: `${RELANCE_BLOQUEE} : ${bloque}`, stop: true };
+  }
   // 1/11 : jamais de mot de passe sur Upwork, quel que soit le message.
   const refus = refusMotDePasseUpwork(texte);
   if (refus) return { ok: false, error: refus };

@@ -30,7 +30,14 @@ export function texteInviteRuul(email: string | null): string {
  */
 /** 21/11 (Max) : les frais Ruul sont payés par Vik Studios ; le délai de la banque reste dit. */
 // 0867 (26/11) : plus d'exemple chiffré (« 10 $ sent = 10 $ received ») : le montant dépend du pays (14 $, 30 $ aux États-Unis…).
-export const FRAIS_RUUL = "Ruul fees are paid by Vik Studios: you receive the full amount, nothing is deducted. It usually reaches your bank 1 to 2 business days after Monday (Tuesday or Wednesday).";
+export const FRAIS_RUUL = "Ruul fees are paid by Vik Studios: you receive the full amount, nothing is deducted. It usually reaches your bank 1 to 2 business days after the payment is sent.";
+/**
+ * 02/12 (Max) : Ruul impose 50 € au moins par paiement : un posteur Ruul est payé toutes les N semaines (le temps que
+ * ses semaines validées atteignent le minimum). Le tarif par semaine ne change pas ; un 2e compte = payé plus souvent.
+ */
+export const RYTHME_PAIE_RUUL = "Your weekly rate doesn't change. Because our payment provider requires a minimum of 50 € per payment, " +
+  "you are paid every few weeks: as soon as your validated weeks add up to the minimum. Your dashboard shows your next payment date " +
+  "and amount. With a 2nd account, you are paid more often.";
 
 export function guideRuul(email: string | null, avant: string | null = "Sunday midnight (Paris time)"): string {
   return [
@@ -48,7 +55,7 @@ export function guideRuul(email: string | null, avant: string | null = "Sunday m
     "7. Once inside Ruul: go to « Payment accounts » → « Add my ID » → follow the steps (ID + bank details).",
     "8. That's it. Nothing else to do on Ruul.",
     "",
-    "How you get paid: every Monday, the money for the week you posted arrives in your Ruul space, then goes to your bank. Your first payment: the Monday after your first week.",
+    `How you get paid: ${RYTHME_PAIE_RUUL} The money arrives in your Ruul space, then goes to your bank.`,
     FRAIS_RUUL,
     "",
     "Problem with Ruul? Click Help in your dashboard.",
@@ -79,9 +86,9 @@ export function blocRuul(d: { ruul_email: string | null; ruul_lien?: string | nu
   return [
     "Set up Ruul — required to get paid (5 min): click « Open my Ruul setup » below.",
     resteRuul(d.ruul_onboarding),
-    ...(avant ? [`Best done before ${avant}, so your first Monday pay isn't delayed.`] : []),
+    ...(avant ? [`Best done before ${avant}, so your first payment isn't delayed.`] : []),
     "You don't need Ruul to start posting — it's only to get paid.",
-    "How you get paid: every Monday, the money for the week you posted arrives in your Ruul space, then goes to your bank.",
+    `How you get paid: ${RYTHME_PAIE_RUUL} The money arrives in your Ruul space, then goes to your bank.`,
     FRAIS_RUUL,
     "Problem with Ruul? Click Help in your dashboard.",
   ].join("\n");
@@ -397,7 +404,7 @@ export function emailParcours(type: Exclude<TypeParcours, "carte_ruul">, d: Donn
         return {
           objet: "Reminder: create your Ruul account to get paid",
           corps: [bonjour(d), "Your Ruul account isn't ready yet, so we can't pay you.", guideRuul(d.ruul_email, avant),
-            "You don't need Ruul to start posting — it's only to get paid. You're paid every Monday for the week you posted."].join("\n\n"),
+            `You don't need Ruul to start posting — it's only to get paid. ${RYTHME_PAIE_RUUL}`].join("\n\n"),
           bouton: BOUTON_RUUL,
         };
       }
@@ -405,7 +412,7 @@ export function emailParcours(type: Exclude<TypeParcours, "carte_ruul">, d: Donn
         objet: "Reminder: finish your Ruul account to get paid",
         corps: [bonjour(d),
           `Your Ruul account isn't ready yet, so we can't pay you. It takes about 10 minutes:\n1. Open the email from Ruul sent to ${d.ruul_email ?? "your email"} (check spam too).\n2. Create your account with that same email address, using your real name as on your ID.\n3. Verify your identity (ID + selfie).\n4. Add your bank account.\n5. Click the button below.`,
-          "You're paid every Monday for the week you posted (Monday to Sunday)."].join("\n\n"),
+          RYTHME_PAIE_RUUL].join("\n\n"),
         bouton: { texte: "It's done", lien: lienPret },
       };
     case "report": {
@@ -428,7 +435,7 @@ export function emailParcours(type: Exclude<TypeParcours, "carte_ruul">, d: Donn
       return {
         objet: "Reminder: you start posting tomorrow",
         corps: [bonjour(d), "You start posting tomorrow. Here's how it works:",
-          "- Your posts are on your dashboard from Monday morning.\n- 2 slideshows a day, 7 days a week.\n- Keep at least 5 follows and keep using TikTok normally.\n- Paste the link of each post on your dashboard.\n- You're paid every Monday for the week you posted.",
+          "- Your posts are on your dashboard from Monday morning.\n- 2 slideshows a day, 7 days a week.\n- Keep at least 5 follows and keep using TikTok normally.\n- Paste the link of each post on your dashboard.\n- You're paid as soon as your validated weeks add up to our payment provider's 50 € minimum: your dashboard shows the date.",
           `Dashboard: ${d.dashboard}`].join("\n\n"),
       };
     case "invite_a":
@@ -442,11 +449,11 @@ export function emailParcours(type: Exclude<TypeParcours, "carte_ruul">, d: Donn
       };
     case "samedi_ruul":
       return {
-        objet: "Finish your Ruul account before Monday to be paid this week",
+        objet: "Finish your Ruul account so we can pay you",
         corps: [bonjour(d),
-          "Finish your Ruul account before Monday to be paid this week.",
+          "Finish your Ruul account before Monday so your next payment isn't held.",
           blocRuul(d, null),
-          "If it's not done by Monday, your pay isn't lost: it's added to the next Monday once your account is ready."].join("\n\n"),
+          "If it's not done by Monday, your pay isn't lost: it's added to your next payment once your account is ready."].join("\n\n"),
         bouton: boutonRuul(d),
       };
     case "invite_b":
@@ -461,7 +468,7 @@ export function emailParcours(type: Exclude<TypeParcours, "carte_ruul">, d: Donn
         objet: "You're connected on Ruul: one last check to get paid",
         corps: [bonjour(d),
           "Your Ruul account is connected. Just make sure your ID is verified and your bank account is added, then click the button below.",
-          "You're paid every Monday for the week you posted (Monday to Sunday)."].join("\n\n"),
+          RYTHME_PAIE_RUUL].join("\n\n"),
         bouton: { texte: "It's done", lien: lienPret },
       };
     case "identite_refusee":
@@ -486,7 +493,7 @@ export function emailParcours(type: Exclude<TypeParcours, "carte_ruul">, d: Donn
         objet: "You've stopped working with Vik Studios",
         corps: [bonjour(d),
           "As you asked, your access is closed and you won't receive any more emails from us.",
-          "If you posted this week, that week is still paid on Monday. Thank you for your time with us."].join("\n\n"),
+          "Your validated weeks that aren't paid yet are still paid through Ruul. Thank you for your time with us."].join("\n\n"),
       };
     case "desactivation":
       return {

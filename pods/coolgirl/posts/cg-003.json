@@ -1,0 +1,436 @@
+{
+ "id": "cg-003",
+ "format": "remake",
+ "type_bleo": "full_test",
+ "source": {
+  "url": "https://www.tiktok.com/@coolgirllegacy/photo/7628762329257102614",
+  "vues": 48200,
+  "publie_le": "2026-04-14",
+  "accroche": "hobbies that will make you smarter"
+ },
+ "titre": {
+  "en": "hobbies that will make you smarter",
+  "hu": "hobbik, amelyektől okosabb leszel",
+  "sr": "hobiji koji će te učiniti pametnijom",
+  "it": "hobby che ti renderanno più intelligente",
+  "ro": "hobby-uri care te vor face mai inteligentă",
+  "pt-BR": "hobbies que vão te deixar mais inteligente",
+  "tr": "seni daha zeki yapacak hobiler"
+ },
+ "legendes": {
+  "en": "hobbies that actually make you smarter 📚\n\n#hobbies #itgirl #selfimprovement #reading #darkacademia",
+  "hu": "hobbik, amik tényleg okosabbá tesznek 📚\n\n#hobbik #önfejlesztés #olvasás #itgirl #tanulás",
+  "sr": "hobiji koji te zaista čine pametnijom 📚\n\n#hobiji #samorazvoj #čitanje #itgirl #učenje",
+  "it": "hobby che ti rendono davvero più intelligente 📚\n\n#hobby #crescitapersonale #lettura #itgirl #studio",
+  "ro": "hobby-uri care chiar te fac mai inteligentă 📚\n\n#hobby #dezvoltarepersonala #lectura #itgirl #invatare",
+  "pt-BR": "hobbies que realmente te deixam mais inteligente 📚\n\n#hobbies #autoconhecimento #leitura #itgirl #estudos",
+  "tr": "seni gerçekten daha zeki yapan hobiler 📚\n\n#hobiler #kişiselgelişim #okumak #itgirl #öğrenmek"
+ },
+ "musique": {
+  "titre": "Venus and Flower",
+  "url": "https://www.tiktok.com/music/Venus-and-Flower-7603351654578210832"
+ },
+ "notes": "Full test du 02/12 (jauge BLEO : 1 full test sur 1 livraison ; accroche jamais faite chez nous). Son post « hobbies that will make you smarter » (14/04, 48,2 k vues, 9 slides) refait SANS IA : ses photos au pixel près (images/source/7628762329257102614), son titre (Playfair Display Bold) et ses paragraphes (Open Sans Bold) effacés par retouche des seuls pixels du texte et réécrits dans les 7 langues. Slide 6 : son point « Learn basic pronunciation of major philosophers, artists, and cities » devient le conseil Artura (« Learn one masterpiece a day: a few minutes instead of a scroll. An app like Artura shows you one great painting and the story behind it. »), le LOGO d'Artura posé sur le clavier ; jamais une capture de l'appli. Pixellisés : l'écran du téléphone (slide 3, une appli de podcasts) et l'écran de l'ordinateur (slide 6, une page web). Slide 8 : son filigrane « @l_reads » effacé (rangées refaites en fondu, efface « lignes »). Sa slide 9 (« Watch full university lectures… ») n'est pas reprise : son texte passe sur un lustre allumé et une fenêtre que la retouche abîme ; 8 slides. Son « if you start playing tennis at 28 » (2,6 M) attend : son texte passe sur des filets et des tenues blanches que la retouche abîme.",
+ "images": {
+  "images/source/7628762329257102614/1.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@coolgirllegacy/photo/7628762329257102614",
+   "slide": 1
+  },
+  "images/source/7628762329257102614/2.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@coolgirllegacy/photo/7628762329257102614",
+   "slide": 2
+  },
+  "images/source/7628762329257102614/3.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@coolgirllegacy/photo/7628762329257102614",
+   "slide": 3
+  },
+  "images/source/7628762329257102614/4.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@coolgirllegacy/photo/7628762329257102614",
+   "slide": 4
+  },
+  "images/source/7628762329257102614/5.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@coolgirllegacy/photo/7628762329257102614",
+   "slide": 5
+  },
+  "images/source/7628762329257102614/6.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@coolgirllegacy/photo/7628762329257102614",
+   "slide": 6
+  },
+  "images/source/7628762329257102614/7.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@coolgirllegacy/photo/7628762329257102614",
+   "slide": 7
+  },
+  "images/source/7628762329257102614/8.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@coolgirllegacy/photo/7628762329257102614",
+   "slide": 8
+  }
+ },
+ "slides": [
+  {
+   "image": "images/source/7628762329257102614/1.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "titre",
+     "gras": true,
+     "box": [
+      60,
+      648,
+      960,
+      104
+     ],
+     "taille": 68,
+     "pas": 1.2,
+     "largeur": 935
+    }
+   ],
+   "en": {
+    "t": "hobbies that will make you smarter"
+   },
+   "hu": {
+    "t": "hobbik, amelyektől okosabb leszel"
+   },
+   "sr": {
+    "t": "hobiji koji će te učiniti pametnijom"
+   },
+   "it": {
+    "t": "hobby che ti renderanno più intelligente"
+   },
+   "ro": {
+    "t": "hobby-uri care te vor face mai inteligentă"
+   },
+   "pt-BR": {
+    "t": "hobbies que vão te deixar mais inteligente"
+   },
+   "tr": {
+    "t": "seni daha zeki yapacak hobiler"
+   }
+  },
+  {
+   "image": "images/source/7628762329257102614/2.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "legende",
+     "box": [
+      64,
+      770,
+      952,
+      132
+     ],
+     "taille": 36,
+     "pas": 1.36,
+     "largeur": 920
+    }
+   ],
+   "en": {
+    "t": "Read one serious book a month. Actual literature, philosophy, history. Over a year, that’s 12 books."
+   },
+   "hu": {
+    "t": "Olvass el havonta egy komoly könyvet. Igazi irodalmat, filozófiát, történelmet. Egy év alatt ez 12 könyv."
+   },
+   "sr": {
+    "t": "Pročitaj jednu ozbiljnu knjigu mesečno. Pravu književnost, filozofiju, istoriju. Za godinu dana, to je 12 knjiga."
+   },
+   "it": {
+    "t": "Leggi un libro serio al mese. Vera letteratura, filosofia, storia. In un anno, sono 12 libri."
+   },
+   "ro": {
+    "t": "Citește o carte serioasă pe lună. Literatură adevărată, filozofie, istorie. Într-un an, asta înseamnă 12 cărți."
+   },
+   "pt-BR": {
+    "t": "Leia um livro sério por mês. Literatura de verdade, filosofia, história. Em um ano, são 12 livros."
+   },
+   "tr": {
+    "t": "Ayda bir ciddi kitap oku. Gerçek edebiyat, felsefe, tarih. Bir yılda bu 12 kitap eder."
+   }
+  },
+  {
+   "image": "images/source/7628762329257102614/3.jpg",
+   "zones": [
+    {
+     "id": "ecran",
+     "type": "flou",
+     "box": [
+      430,
+      800,
+      540,
+      470
+     ]
+    },
+    {
+     "id": "t",
+     "type": "legende",
+     "box": [
+      22,
+      700,
+      1036,
+      156
+     ],
+     "taille": 33.5,
+     "pas": 1.36,
+     "largeur": 990,
+     "seuil": 230
+    }
+   ],
+   "en": {
+    "t": "Listen to long-form podcasts instead of short clips. This will sharpen your attention span and your ability to follow complex ideas."
+   },
+   "hu": {
+    "t": "Hallgass hosszú podcastokat rövid klipek helyett. Élesíti a figyelmedet és azt a képességedet, hogy összetett gondolatokat kövess."
+   },
+   "sr": {
+    "t": "Slušaj duge podkaste umesto kratkih klipova. To će izoštriti tvoju pažnju i sposobnost da pratiš složene ideje."
+   },
+   "it": {
+    "t": "Ascolta podcast lunghi invece di clip brevi. Allenerai la tua attenzione e la capacità di seguire idee complesse."
+   },
+   "ro": {
+    "t": "Ascultă podcasturi lungi în loc de clipuri scurte. Îți vor ascuți atenția și capacitatea de a urmări idei complexe."
+   },
+   "pt-BR": {
+    "t": "Ouça podcasts longos em vez de clipes curtos. Isso vai afiar sua atenção e sua capacidade de acompanhar ideias complexas."
+   },
+   "tr": {
+    "t": "Kısa klipler yerine uzun podcastler dinle. Dikkat süreni ve karmaşık fikirleri takip etme becerini keskinleştirir."
+   }
+  },
+  {
+   "image": "images/source/7628762329257102614/4.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "legende",
+     "box": [
+      72,
+      402,
+      936,
+      168
+     ],
+     "taille": 34.5,
+     "pas": 1.38,
+     "largeur": 900,
+     "seuil": 230
+    }
+   ],
+   "en": {
+    "t": "Start annotating what you read. Underline, write in the margins, argue with the author. Passive reading slips away. Active reading stays with you."
+   },
+   "hu": {
+    "t": "Kezdd el jegyzetelni, amit olvasol. Húzz alá, írj a margóra, vitatkozz a szerzővel. A passzív olvasás elillan. Az aktív olvasás megmarad."
+   },
+   "sr": {
+    "t": "Počni da praviš beleške dok čitaš. Podvlači, piši po marginama, raspravljaj se sa autorom. Pasivno čitanje brzo izbledi. Aktivno čitanje ostaje s tobom."
+   },
+   "it": {
+    "t": "Inizia ad annotare ciò che leggi. Sottolinea, scrivi a margine, discuti con l’autore. La lettura passiva svanisce. La lettura attiva resta con te."
+   },
+   "ro": {
+    "t": "Începe să adnotezi ce citești. Subliniază, scrie pe margini, contrazice-l pe autor. Lectura pasivă se pierde. Lectura activă rămâne cu tine."
+   },
+   "pt-BR": {
+    "t": "Comece a fazer anotações no que você lê. Sublinhe, escreva nas margens, discuta com o autor. A leitura passiva se perde. A leitura ativa fica com você."
+   },
+   "tr": {
+    "t": "Okuduklarına not almaya başla. Altını çiz, kenarlara yaz, yazarla tartış. Pasif okuma uçup gider. Aktif okuma seninle kalır."
+   }
+  },
+  {
+   "image": "images/source/7628762329257102614/5.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "legende",
+     "box": [
+      44,
+      778,
+      992,
+      218
+     ],
+     "taille": 34,
+     "pas": 1.36,
+     "largeur": 910,
+     "seuil": 230
+    }
+   ],
+   "en": {
+    "t": "Pick one topic every month and go deep. It can be geopolitics, art history, economics, architecture, theology, anything. Read three articles, watch one lecture, and write a one-page summary for yourself."
+   },
+   "hu": {
+    "t": "Válassz minden hónapban egy témát, és merülj el benne. Geopolitika, művészettörténet, közgazdaságtan, építészet, teológia, bármi. Olvass el három cikket, nézz meg egy előadást, és írj magadnak egyoldalas összefoglalót."
+   },
+   "sr": {
+    "t": "Svakog meseca izaberi jednu temu i idi u dubinu. Geopolitika, istorija umetnosti, ekonomija, arhitektura, teologija, bilo šta. Pročitaj tri članka, pogledaj jedno predavanje i napiši sebi rezime na jednoj strani."
+   },
+   "it": {
+    "t": "Scegli un argomento ogni mese e vai a fondo. Geopolitica, storia dell’arte, economia, architettura, teologia, qualsiasi cosa. Leggi tre articoli, guarda una lezione e scrivi per te un riassunto di una pagina."
+   },
+   "ro": {
+    "t": "Alege un subiect în fiecare lună și aprofundează-l. Geopolitică, istoria artei, economie, arhitectură, teologie, orice. Citește trei articole, urmărește un curs și scrie-ți un rezumat de o pagină."
+   },
+   "pt-BR": {
+    "t": "Escolha um tema por mês e vá a fundo. Geopolítica, história da arte, economia, arquitetura, teologia, qualquer coisa. Leia três artigos, assista a uma aula e escreva um resumo de uma página para você."
+   },
+   "tr": {
+    "t": "Her ay bir konu seç ve derinlemesine incele. Jeopolitik, sanat tarihi, ekonomi, mimari, teoloji, herhangi bir şey. Üç makale oku, bir ders izle ve kendine bir sayfalık özet yaz."
+   }
+  },
+  {
+   "image": "images/source/7628762329257102614/6.jpg",
+   "zones": [
+    {
+     "id": "ecran",
+     "type": "flou",
+     "box": [
+      0,
+      0,
+      290,
+      600
+     ]
+    },
+    {
+     "id": "t",
+     "type": "legende",
+     "box": [
+      96,
+      706,
+      888,
+      168
+     ],
+     "taille": 34,
+     "pas": 1.38,
+     "largeur": 860,
+     "seuil": 230
+    },
+    {
+     "id": "logo",
+     "type": "artura",
+     "box": [
+      480,
+      905,
+      120,
+      120
+     ]
+    }
+   ],
+   "en": {
+    "t": "Learn one masterpiece a day: a few minutes instead of a scroll. An app like Artura shows you one great painting and the story behind it."
+   },
+   "hu": {
+    "t": "Ismerj meg naponta egy remekművet: pár perc görgetés helyett. Egy olyan app, mint az Artura, megmutat egy nagy festményt és a mögötte álló történetet."
+   },
+   "sr": {
+    "t": "Upoznaj jedno remek-delo dnevno: nekoliko minuta umesto skrolovanja. Aplikacija kao što je Artura pokazuje ti jednu veliku sliku i priču iza nje."
+   },
+   "it": {
+    "t": "Scopri un capolavoro al giorno: pochi minuti invece di scrollare. Un’app come Artura ti mostra un grande dipinto e la storia che c’è dietro."
+   },
+   "ro": {
+    "t": "Descoperă câte o capodoperă pe zi: câteva minute în loc de scroll. O aplicație ca Artura îți arată un tablou celebru și povestea din spatele lui."
+   },
+   "pt-BR": {
+    "t": "Conheça uma obra-prima por dia: alguns minutos em vez de rolar o feed. Um app como o Artura mostra uma grande pintura e a história por trás dela."
+   },
+   "tr": {
+    "t": "Her gün bir başyapıt keşfet: kaydırmak yerine birkaç dakika. Artura gibi bir uygulama sana büyük bir tabloyu ve ardındaki hikâyeyi gösterir."
+   }
+  },
+  {
+   "image": "images/source/7628762329257102614/7.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "legende",
+     "box": [
+      88,
+      794,
+      936,
+      124
+     ],
+     "taille": 34.2,
+     "pas": 1.36,
+     "largeur": 960
+    }
+   ],
+   "en": {
+    "t": "Learn basic philosophy — start with Plato and Aristotle, then move to Kant, Nietzsche and Simone de Beauvoir."
+   },
+   "hu": {
+    "t": "Tanulj alapszintű filozófiát — kezdd Platónnal és Arisztotelésszel, aztán jöhet Kant, Nietzsche és Simone de Beauvoir."
+   },
+   "sr": {
+    "t": "Nauči osnove filozofije — počni od Platona i Aristotela, pa pređi na Kanta, Ničea i Simon de Bovoar."
+   },
+   "it": {
+    "t": "Impara le basi della filosofia — inizia da Platone e Aristotele, poi passa a Kant, Nietzsche e Simone de Beauvoir."
+   },
+   "ro": {
+    "t": "Învață bazele filozofiei — începe cu Platon și Aristotel, apoi treci la Kant, Nietzsche și Simone de Beauvoir."
+   },
+   "pt-BR": {
+    "t": "Aprenda o básico de filosofia — comece por Platão e Aristóteles, depois passe para Kant, Nietzsche e Simone de Beauvoir."
+   },
+   "tr": {
+    "t": "Temel felsefe öğren — Platon ve Aristoteles ile başla, sonra Kant, Nietzsche ve Simone de Beauvoir’a geç."
+   }
+  },
+  {
+   "image": "images/source/7628762329257102614/8.jpg",
+   "zones": [
+    {
+     "id": "arobase",
+     "type": "masque",
+     "efface": "lignes",
+     "box": [
+      880,
+      190,
+      180,
+      52
+     ]
+    },
+    {
+     "id": "t",
+     "type": "legende",
+     "box": [
+      190,
+      82,
+      700,
+      176
+     ],
+     "taille": 34.6,
+     "pas": 1.4,
+     "largeur": 680
+    }
+   ],
+   "en": {
+    "t": "Memorise poetry — try Rumi, Sylvia Plath, T.S. Eliot, Mahmoud Darwish or Emily Dickinson."
+   },
+   "hu": {
+    "t": "Tanulj meg verseket kívülről — próbáld Rúmit, Sylvia Plath-t, T. S. Eliotot, Mahmúd Darvíst vagy Emily Dickinsont."
+   },
+   "sr": {
+    "t": "Uči poeziju napamet — probaj Rumija, Silviju Plat, T. S. Eliota, Mahmuda Darviša ili Emili Dikinson."
+   },
+   "it": {
+    "t": "Impara poesie a memoria — prova Rumi, Sylvia Plath, T. S. Eliot, Mahmoud Darwish o Emily Dickinson."
+   },
+   "ro": {
+    "t": "Învață poezii pe de rost — încearcă Rumi, Sylvia Plath, T. S. Eliot, Mahmoud Darwish sau Emily Dickinson."
+   },
+   "pt-BR": {
+    "t": "Decore poesia — experimente Rumi, Sylvia Plath, T. S. Eliot, Mahmoud Darwish ou Emily Dickinson."
+   },
+   "tr": {
+    "t": "Şiir ezberle — Rumi, Sylvia Plath, T. S. Eliot, Mahmud Derviş ya da Emily Dickinson’ı dene."
+   }
+  }
+ ]
+}

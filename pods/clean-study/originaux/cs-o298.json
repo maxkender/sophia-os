@@ -1,0 +1,57 @@
+{
+  "source_id": "cs-o298",
+  "type_bleo": "declinaison",
+  "parent_contenu_id": "0abce757-ce94-486c-813f-30ea570efef6",
+  "titre": "study habits that are boring but actually work #studytok #studytips #school",
+  "musique_titre": "Lemon Glow",
+  "musique_url": "https://www.tiktok.com/music/lemon-glow-5000000001353635772",
+  "inspirations": [
+    "0abce757-ce94-486c-813f-30ea570efef6"
+  ],
+  "notes": "Déclinaison G1 de 0abce757 (notre cs-o069), ligne 11 de la boîte, 2e déclinaison de la famille. Accroche du parent mot pour mot. Habitudes neuves, aucune du parent, de cs-o035 ni de cs-o069. Angle par défaut. Le label sert Sophia (20/11) : texte de base sans appli, une seule slide avec texte_sophia (« a micro-learning app like the Sophia app », culture générale, jamais de révision), sur un item de pause ou d'habitude, sur une photo sans personne. Angle de placement du label (ROUTINE §1.4, 30/11) appliqué à la slide Sophia. Images de toute la banque, son alterné.",
+  "slides": [
+    {
+      "position": 1,
+      "media_id": "c9ad5e3d",
+      "texte_overlay": "study habits that are boring\nbut actually work",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/1.jpg"
+    },
+    {
+      "position": 2,
+      "media_id": "cf84bc90",
+      "texte_overlay": "sharpening my pencils before i start.\nit's a signal for my brain.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/2.jpg"
+    },
+    {
+      "position": 3,
+      "media_id": "a424e3a1",
+      "texte_overlay": "a glass of water on the desk.\nevery session.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/3.jpg"
+    },
+    {
+      "position": 4,
+      "media_id": "a46b50fb",
+      "texte_overlay": "rewriting my notes in the margin, never from scratch.\nfaster, and it still works.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/4.jpg"
+    },
+    {
+      "position": 5,
+      "media_id": "79cf15a2",
+      "texte_overlay": "a timer for every task.\nno task gets the whole evening.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/5.jpg"
+    },
+    {
+      "position": 6,
+      "media_id": "f698b492",
+      "texte_overlay": "5 minutes of learning something new every morning.\nboring habit, big difference in essays.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/6.jpg",
+      "texte_sophia": "5 minutes of learning something new every morning\non a micro-learning app like the Sophia app.\nboring habit, big difference in essays."
+    },
+    {
+      "position": 7,
+      "media_id": "d5904985",
+      "texte_overlay": "going to bed at the same time.\nthe most boring one. the one that matters most.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/7.jpg"
+    }
+  ]
+}

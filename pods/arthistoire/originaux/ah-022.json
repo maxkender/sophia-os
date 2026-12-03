@@ -1,0 +1,61 @@
+{
+  "source_id": "ah-022",
+  "type_bleo": "full_test",
+  "titre": "Un orage, une rivière, des champs. Et un mot caché dans la forêt, qu'on ne voit qu'en retournant le tableau. ⛈️ #art #histoire #peinture #thomascole",
+  "musique_titre": "Golden Brown (Slowed Down Version)",
+  "musique_url": "https://www.tiktok.com/music/golden-brown-slowed-down-version-7528025040475179025",
+  "inspirations": [
+    "1caf3295-4d52-449c-9d0f-174e5c75a123"
+  ],
+  "notes": "Full test, format « un tableau, une histoire » (modèle : 1caf3295). Tableau : View from Mount Holyoke, Northampton, Massachusetts, after a Thunderstorm (The Oxbow), Thomas Cole, 1836, The Met 08.228, objet 10497, domaine public. Faits (Wikipédia en « The Oxbow ») : peint en 1836, panorama de la vallée du Connecticut juste après un orage ; d'un côté une nature sauvage aux troncs brisés, de l'autre un paysage cultivé ; sur la colline au loin, les coupes de bois semblent former des lettres hébraïques qui se lisent « Noé » ; à l'envers, « comme vu par Dieu », elles forment « Shaddai », le Tout-Puissant ; Cole s'est peint en minuscule autoportrait, assis sur les rochers au premier plan avec son chevalet. Accroches écartées : « CE TABLEAU SE LIT À L'ENVERS », « LE PEINTRE EST CACHÉ ICI ».",
+  "slides": [
+    {
+      "position": 1,
+      "media_id": "44d62048",
+      "texte_overlay": "CE PAYSAGE\nCACHE UN MESSAGE",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7611667019158539552/1.jpg"
+    },
+    {
+      "position": 2,
+      "media_id": "7a5bb19a",
+      "texte_overlay": "1836. Thomas Cole peint\nun orage qui s'éloigne.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7611667019158539552/2.jpg"
+    },
+    {
+      "position": 3,
+      "media_id": "a757bb48",
+      "texte_overlay": "D'un côté, la nature sauvage,\nles arbres brisés.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7611667019158539552/3.jpg"
+    },
+    {
+      "position": 4,
+      "media_id": "590c5ba5",
+      "texte_overlay": "De l'autre, les champs cultivés\nau bord de la rivière.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7611667019158539552/4.jpg"
+    },
+    {
+      "position": 5,
+      "media_id": "0791711e",
+      "texte_overlay": "Regardez la colline au loin.\nLes coupes dans la forêt\nsemblent former des lettres hébraïques.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7611667019158539552/5.jpg"
+    },
+    {
+      "position": 6,
+      "media_id": "2514a2ee",
+      "texte_overlay": "On y lit « Noé ».\nÀ l'envers, comme vu du ciel :\n« Shaddai », le Tout-Puissant.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7611667019158539552/6.jpg"
+    },
+    {
+      "position": 7,
+      "media_id": "1219b437",
+      "texte_overlay": "Et sur les rochers, en bas,\nun minuscule autoportrait :\nle peintre et son chevalet.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7611667019158539552/7.jpg"
+    },
+    {
+      "position": 8,
+      "media_id": "5c6d41a2",
+      "texte_overlay": "La Boucle de la rivière\nThomas Cole\n1836",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7611667019158539552/12.jpg"
+    }
+  ]
+}

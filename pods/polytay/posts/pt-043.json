@@ -1,0 +1,710 @@
+{
+ "id": "pt-043",
+ "source": null,
+ "titre": {
+  "en": "little things to add to your week so you always have a new story to tell",
+  "fr": "petites choses à ajouter à ta semaine pour toujours avoir une histoire à raconter",
+  "es": "pequeñas cosas para añadir a tu semana y tener siempre una historia que contar",
+  "es-419": "pequeñas cosas para sumar a tu semana y tener siempre una historia que contar",
+  "it": "piccole cose da aggiungere alla tua settimana per avere sempre una storia da raccontare",
+  "tr": "her zaman anlatacak yeni bir hikâyen olsun diye haftana ekleyeceğin küçük şeyler",
+  "pt-BR": "coisinhas pra colocar na sua semana e sempre ter uma história pra contar",
+  "sl": "drobne stvari, ki jih dodaš v svoj teden, da imaš vedno kaj povedati",
+  "de": "kleine dinge für deine woche, damit du immer eine geschichte zu erzählen hast",
+  "sk": "drobnosti, ktoré si pridaj do týždňa, aby si mala vždy čo rozprávať",
+  "sv": "små saker att lägga till i din vecka så att du alltid har en historia att berätta",
+  "hu": "apró dolgok a hetedbe, hogy mindig legyen egy új történeted",
+  "sr": "sitnice koje dodaš u svoju nedelju da uvek imaš priču za ispričati"
+ },
+ "legendes": {
+  "en": "five little things, five new stories by sunday. save it for next week <3 #girlblogger #selfimprovement #learning #studytok #thatgirl",
+  "fr": "cinq petites choses, cinq nouvelles histoires d'ici dimanche. enregistre pour la semaine prochaine <3 #girlblogger #developpementpersonnel #apprendre #studytok #thatgirl",
+  "es": "cinco pequeñas cosas, cinco historias nuevas para el domingo. guárdalo para la semana que viene <3 #girlblogger #desarrollopersonal #aprender #studytok #thatgirl",
+  "es-419": "cinco cositas, cinco historias nuevas para el domingo. guárdalo para la próxima semana <3 #girlblogger #desarrollopersonal #aprender #studytok #thatgirl",
+  "it": "cinque piccole cose, cinque storie nuove entro domenica. salvalo per la prossima settimana <3 #girlblogger #crescitapersonale #imparare #studytok #thatgirl",
+  "tr": "beş küçük şey, pazara kadar beş yeni hikâye. gelecek hafta için kaydet <3 #girlblogger #kişiselgelişim #öğrenmek #studytok #thatgirl",
+  "pt-BR": "cinco coisinhas, cinco histórias novas até domingo. salva pra próxima semana <3 #girlblogger #autodesenvolvimento #aprender #studytok #thatgirl",
+  "sl": "pet drobnih stvari, pet novih zgodb do nedelje. shrani za naslednji teden <3 #girlblogger #osebnirazvoj #učenje #studytok #thatgirl",
+  "de": "fünf kleine dinge, fünf neue geschichten bis sonntag. speicher es für nächste woche <3 #girlblogger #selbstverbesserung #lernen #studytok #thatgirl",
+  "sk": "päť drobností, päť nových príbehov do nedele. ulož si to na budúci týždeň <3 #girlblogger #osobnyrozvoj #ucenie #studytok #thatgirl",
+  "sv": "fem små saker, fem nya historier till söndag. spara till nästa vecka <3 #girlblogger #självutveckling #lärande #studytok #thatgirl",
+  "hu": "öt apró dolog, öt új történet vasárnapra. mentsd el jövő hétre <3 #girlblogger #önfejlesztés #tanulás #studytok #thatgirl",
+  "sr": "pet sitnica, pet novih priča do nedelje. sačuvaj za sledeću nedelju <3 #girlblogger #licnirazvoj #ucenje #studytok #thatgirl"
+ },
+ "musique": {
+  "titre": "Solace",
+  "url": "https://www.tiktok.com/music/Solace-7629352188019509265"
+ },
+ "notes": "Déclinaison G2 (BLEO, 03/12) de pt-021 « things to put in your week so you always have something new to talk about » (G1 gagnante : es-419 139,7 k r 412,7) : même promesse (toujours une histoire à raconter), autres mots. Faits : la tour Eiffel ne devait rester que 20 ans (permis de 1889, vrai) ; Monet a planté lui-même son jardin de Giverny et en a peint les nymphéas pendant les trente dernières années de sa vie (vrai, environ 250 toiles) ; en Suède, le 4 octobre est le jour de la brioche à la cannelle, kanelbullens dag (vrai, depuis 1999) ; à Rome, on jette une pièce dans la fontaine de Trevi par-dessus l'épaule pour revenir (vrai). Photos neuves, cta A (pt-021 : C ; pt-041 : B).",
+ "banque": {
+  "images/banque/couv-fenetre-jardin-automne.jpg": "6d170d5c-9a71-43e5-82d3-8de38b07f9bd",
+  "images/banque/couv-salon-rouge-lustre.jpg": "078d88e1-bb58-405c-bb31-3d0868781948",
+  "images/banque/seine-nuit-quais.jpg": "4d82ebeb-5ad6-4c5a-a0d8-343a8b7b71da",
+  "images/banque/couloir-lanternes.jpg": "d049d27e-cb08-4a0a-9b78-b673f3826a70",
+  "images/banque/giverny-pont-japonais.jpg": "6b3bf60c-abd3-4287-8c10-f3c74a67f3c7",
+  "images/banque/giverny-maison-jardin.jpg": "57f67b55-608d-43ce-aa34-dca21d3a4d75",
+  "images/banque/fenetre-pluie-livre.jpg": "09fef3aa-fa00-4b72-94ab-9149068866e8",
+  "images/banque/brioches-cannelle-plat.jpg": "1cbcb50f-ba76-4e6d-a41a-f3ff8cd206be",
+  "images/banque/brioche-cannelle-gros-plan.jpg": "6d7a9e61-8410-4b4b-ac22-aacef35e7dde",
+  "images/banque/maison-pierre-fontaine-nuit.jpg": "ac1571f1-ae2a-473e-b84f-c122cc360794",
+  "images/banque/fontaine-trevi-nuit.jpg": "39111e25-dc41-45c0-bbe1-67f8bff1efe6"
+ },
+ "slides": [
+  {
+   "type": "couverture",
+   "photos": [
+    {
+     "image": "images/banque/couv-fenetre-jardin-automne.jpg",
+     "x": 560,
+     "y": 94,
+     "l": 520,
+     "h": 800
+    },
+    {
+     "image": "images/banque/couv-salon-rouge-lustre.jpg",
+     "x": 0,
+     "y": 850,
+     "l": 660,
+     "h": 560
+    }
+   ],
+   "titre": {
+    "cx": 282,
+    "base": 530
+   },
+   "en": {
+    "titre": "little things to add\nto your week so you\nalways have a new\nstory to tell"
+   },
+   "fr": {
+    "titre": "petites choses à\najouter à ta semaine\npour toujours\navoir une histoire\nà raconter"
+   },
+   "es": {
+    "titre": "pequeñas cosas\npara añadir a tu\nsemana y tener\nsiempre una historia\nque contar"
+   },
+   "es-419": {
+    "titre": "pequeñas cosas\npara sumar a tu\nsemana y tener\nsiempre una historia\nque contar"
+   },
+   "it": {
+    "titre": "piccole cose da\naggiungere alla tua\nsettimana per avere\nsempre una storia"
+   },
+   "tr": {
+    "titre": "her zaman anlatacak\nyeni bir hikâyen\nolsun diye haftana\nekleyeceğin şeyler"
+   },
+   "pt-BR": {
+    "titre": "coisinhas pra\ncolocar na sua\nsemana e sempre\nter uma história\npra contar"
+   },
+   "sl": {
+    "titre": "drobne stvari,\nki jih dodaš v svoj\nteden, da imaš\nvedno kaj povedati"
+   },
+   "de": {
+    "titre": "kleine dinge für\ndeine woche, damit\ndu immer eine\ngeschichte hast"
+   },
+   "sk": {
+    "titre": "drobnosti, ktoré si\npridaj do týždňa,\naby si mala vždy\nčo rozprávať"
+   },
+   "sv": {
+    "titre": "små saker att\nlägga till i din vecka\nså att du alltid har\nen historia\natt berätta"
+   },
+   "hu": {
+    "titre": "apró dolgok a\nhetedbe, hogy\nmindig legyen egy\núj történeted"
+   },
+   "sr": {
+    "titre": "sitnice koje dodaš\nu svoju nedelju da\nuvek imaš priču\nza ispričati"
+   }
+  },
+  {
+   "type": "element",
+   "photos": [
+    {
+     "image": "images/banque/seine-nuit-quais.jpg",
+     "format": "paysage"
+    },
+    {
+     "image": "images/banque/couloir-lanternes.jpg",
+     "format": "portrait"
+    }
+   ],
+   "en": {
+    "titre": "1. one city, after dark",
+    "paragraphes": [
+     "Pick one city you'd love to see and read about it before bed. the eiffel tower was only supposed to stand for twenty years.",
+     "You travel without leaving your room, and you come back with a story"
+    ]
+   },
+   "fr": {
+    "titre": "1. une ville, la nuit",
+    "paragraphes": [
+     "Choisis une ville que tu rêves de voir et lis sur elle avant de dormir. la tour eiffel ne devait rester debout que vingt ans.",
+     "Tu voyages sans quitter ta chambre, et tu reviens avec une histoire"
+    ]
+   },
+   "es": {
+    "titre": "1. una ciudad, de noche",
+    "paragraphes": [
+     "Elige una ciudad que te encantaría ver y lee sobre ella antes de dormir. la torre eiffel solo iba a quedarse en pie veinte años.",
+     "Viajas sin salir de tu cuarto, y vuelves con una historia"
+    ]
+   },
+   "es-419": {
+    "titre": "1. una ciudad, de noche",
+    "paragraphes": [
+     "Elige una ciudad que te encantaría conocer y lee sobre ella antes de dormir. la torre eiffel solo iba a estar en pie veinte años.",
+     "Viajas sin salir de tu cuarto, y regresas con una historia"
+    ]
+   },
+   "it": {
+    "titre": "1. una città, di notte",
+    "paragraphes": [
+     "Scegli una città che sogni di vedere e leggi qualcosa su di lei prima di dormire. la torre eiffel doveva restare in piedi solo vent'anni.",
+     "Viaggi senza uscire dalla tua stanza, e torni con una storia"
+    ]
+   },
+   "tr": {
+    "titre": "1. bir şehir, gece",
+    "paragraphes": [
+     "Görmeyi hayal ettiğin bir şehir seç ve yatmadan önce onu oku. eyfel kulesi aslında sadece yirmi yıl ayakta kalacaktı.",
+     "Odandan çıkmadan seyahat edersin, ve bir hikâyeyle dönersin"
+    ]
+   },
+   "pt-BR": {
+    "titre": "1. uma cidade, à noite",
+    "paragraphes": [
+     "Escolha uma cidade que você sonha em conhecer e leia sobre ela antes de dormir. a torre eiffel era pra ficar de pé só vinte anos.",
+     "Você viaja sem sair do quarto, e volta com uma história"
+    ]
+   },
+   "sl": {
+    "titre": "1. eno mesto, ponoči",
+    "paragraphes": [
+     "Izberi mesto, ki bi ga rada videla, in pred spanjem preberi nekaj o njem. eifflov stolp naj bi stal samo dvajset let.",
+     "Potuješ, ne da bi zapustila sobo, in se vrneš z zgodbo"
+    ]
+   },
+   "de": {
+    "titre": "1. eine stadt bei nacht",
+    "paragraphes": [
+     "Such dir eine stadt aus, die du gern sehen würdest, und lies vor dem schlafen über sie. der eiffelturm sollte nur zwanzig jahre stehen.",
+     "Du reist, ohne dein zimmer zu verlassen, und kommst mit einer geschichte zurück"
+    ]
+   },
+   "sk": {
+    "titre": "1. jedno mesto, v noci",
+    "paragraphes": [
+     "Vyber si mesto, ktoré by si rada videla, a pred spaním si o ňom prečítaj. eiffelova veža mala stáť len dvadsať rokov.",
+     "Cestuješ bez toho, aby si opustila izbu, a vrátiš sa s príbehom"
+    ]
+   },
+   "sv": {
+    "titre": "1. en stad, på natten",
+    "paragraphes": [
+     "Välj en stad du drömmer om att se och läs om den innan du somnar. eiffeltornet skulle bara stå i tjugo år.",
+     "Du reser utan att lämna rummet, och kommer tillbaka med en historia"
+    ]
+   },
+   "hu": {
+    "titre": "1. egy város, éjjel",
+    "paragraphes": [
+     "Válassz egy várost, amit szeretnél látni, és olvass róla lefekvés előtt. az eiffel-tornyot eredetileg csak húsz évre építették.",
+     "Úgy utazol, hogy ki sem lépsz a szobádból, és egy történettel térsz vissza"
+    ]
+   },
+   "sr": {
+    "titre": "1. jedan grad, noću",
+    "paragraphes": [
+     "Izaberi grad koji bi volela da vidiš i čitaj o njemu pre spavanja. ajfelova kula je trebalo da stoji samo dvadeset godina.",
+     "Putuješ bez izlaska iz sobe, i vratiš se sa pričom"
+    ]
+   }
+  },
+  {
+   "type": "element",
+   "photos": [
+    {
+     "image": "images/banque/giverny-pont-japonais.jpg",
+     "format": "paysage"
+    },
+    {
+     "image": "images/banque/giverny-maison-jardin.jpg",
+     "format": "portrait"
+    }
+   ],
+   "en": {
+    "titre": "2. one painter's garden",
+    "paragraphes": [
+     "Look up monet's garden at giverny. he planted it himself, then painted its water lilies for the last thirty years of his life.",
+     "Every flower bed starts to look like a painting, and you know why"
+    ]
+   },
+   "fr": {
+    "titre": "2. le jardin d'un peintre",
+    "paragraphes": [
+     "Renseigne-toi sur le jardin de monet à giverny. il l'a planté lui-même, puis en a peint les nymphéas pendant les trente dernières années de sa vie.",
+     "Chaque massif de fleurs commence à ressembler à un tableau, et tu sais pourquoi"
+    ]
+   },
+   "es": {
+    "titre": "2. el jardín de un pintor",
+    "paragraphes": [
+     "Busca el jardín de monet en giverny. lo plantó él mismo y luego pintó sus nenúfares durante los últimos treinta años de su vida.",
+     "Cada parterre empieza a parecer un cuadro, y sabes por qué"
+    ]
+   },
+   "es-419": {
+    "titre": "2. el jardín de un pintor",
+    "paragraphes": [
+     "Busca el jardín de monet en giverny. lo plantó él mismo y después pintó sus nenúfares durante los últimos treinta años de su vida.",
+     "Cada jardinera empieza a parecer un cuadro, y sabes por qué"
+    ]
+   },
+   "it": {
+    "titre": "2. il giardino di un pittore",
+    "paragraphes": [
+     "Cerca il giardino di monet a giverny. l'ha piantato lui stesso, poi ne ha dipinto le ninfee per gli ultimi trent'anni della sua vita.",
+     "Ogni aiuola comincia a sembrare un quadro, e sai perché"
+    ]
+   },
+   "tr": {
+    "titre": "2. bir ressamın bahçesi",
+    "paragraphes": [
+     "Monet'nin giverny'deki bahçesine bak. onu kendisi dikti, sonra hayatının son otuz yılında nilüferlerini resmetti.",
+     "Her çiçek tarhı bir tabloya benzemeye başlar, ve nedenini bilirsin"
+    ]
+   },
+   "pt-BR": {
+    "titre": "2. o jardim de um pintor",
+    "paragraphes": [
+     "Pesquise o jardim de monet em giverny. ele mesmo plantou, e depois pintou as ninfeias dele nos últimos trinta anos da vida.",
+     "Todo canteiro começa a parecer um quadro, e você sabe por quê"
+    ]
+   },
+   "sl": {
+    "titre": "2. slikarjev vrt",
+    "paragraphes": [
+     "Poišči monetov vrt v givernyju. sam ga je zasadil, nato pa zadnjih trideset let življenja slikal njegove lokvanje.",
+     "Vsaka greda začne spominjati na sliko, in veš, zakaj"
+    ]
+   },
+   "de": {
+    "titre": "2. der garten eines malers",
+    "paragraphes": [
+     "Schau dir monets garten in giverny an. er hat ihn selbst angelegt und dann dreißig jahre lang bis zu seinem tod die seerosen darin gemalt.",
+     "Jedes blumenbeet sieht plötzlich wie ein gemälde aus, und du weißt, warum"
+    ]
+   },
+   "sk": {
+    "titre": "2. záhrada maliara",
+    "paragraphes": [
+     "Pozri si monetovu záhradu v giverny. sám ju vysadil a potom posledných tridsať rokov života maľoval jej lekná.",
+     "Každý záhon začne pripomínať obraz, a vieš prečo"
+    ]
+   },
+   "sv": {
+    "titre": "2. en målares trädgård",
+    "paragraphes": [
+     "Läs om monets trädgård i giverny. han planterade den själv och målade sedan dess näckrosor under de sista trettio åren av sitt liv.",
+     "Varje rabatt börjar likna en målning, och du vet varför"
+    ]
+   },
+   "hu": {
+    "titre": "2. egy festő kertje",
+    "paragraphes": [
+     "Nézz utána monet giverny-i kertjének. ő maga ültette, aztán élete utolsó harminc évében a tavirózsáit festette.",
+     "Minden virágágyás festménynek kezd tűnni, és tudod, miért"
+    ]
+   },
+   "sr": {
+    "titre": "2. vrt jednog slikara",
+    "paragraphes": [
+     "Pogledaj moneov vrt u živerniju. sam ga je zasadio, a zatim poslednjih trideset godina života slikao njegove lokvanje.",
+     "Svaka leja počne da liči na sliku, i znaš zašto"
+    ]
+   }
+  },
+  {
+   "type": "sophia",
+   "photos": [
+    {
+     "image": "images/banque/fenetre-pluie-livre.jpg",
+     "format": "paysage"
+    }
+   ],
+   "en": {
+    "titre": "3. one lesson every night",
+    "paragraphes": [
+     "I do one short lesson on Sophia every night instead of scrolling. history, philosophy or science, written by actual professors.",
+     "By sunday I've got five new stories, and I actually remember them"
+    ]
+   },
+   "fr": {
+    "titre": "3. une leçon chaque soir",
+    "paragraphes": [
+     "Je fais une courte leçon sur Sophia chaque soir au lieu de scroller. histoire, philo ou sciences, écrites par de vrais profs.",
+     "Le dimanche, j'ai cinq nouvelles histoires, et je m'en souviens vraiment"
+    ]
+   },
+   "es": {
+    "titre": "3. una lección cada noche",
+    "paragraphes": [
+     "Cada noche hago una lección corta en Sophia en vez de hacer scroll. historia, filosofía o ciencia, escritas por profesores de verdad.",
+     "El domingo tengo cinco historias nuevas, y de verdad las recuerdo"
+    ]
+   },
+   "es-419": {
+    "titre": "3. una lección cada noche",
+    "paragraphes": [
+     "Cada noche hago una lección corta en Sophia en vez de scrollear. historia, filosofía o ciencia, escritas por profesores de verdad.",
+     "El domingo ya tengo cinco historias nuevas, y de verdad me las acuerdo"
+    ]
+   },
+   "it": {
+    "titre": "3. una lezione ogni sera",
+    "paragraphes": [
+     "Ogni sera faccio una breve lezione su Sophia invece di scrollare. storia, filosofia o scienza, scritte da veri professori.",
+     "La domenica ho cinque storie nuove, e me le ricordo davvero"
+    ]
+   },
+   "tr": {
+    "titre": "3. her akşam bir ders",
+    "paragraphes": [
+     "Her akşam kaydırmak yerine Sophia'da kısa bir ders yapıyorum. tarih, felsefe ya da bilim, gerçek profesörlerin kaleminden.",
+     "Pazar günü beş yeni hikâyem oluyor, ve gerçekten aklımda kalıyorlar"
+    ]
+   },
+   "pt-BR": {
+    "titre": "3. uma aula toda noite",
+    "paragraphes": [
+     "Toda noite eu faço uma aula curta no Sophia em vez de rolar o feed. história, filosofia ou ciência, escritas por professores de verdade.",
+     "No domingo eu tenho cinco histórias novas, e lembro de verdade"
+    ]
+   },
+   "sl": {
+    "titre": "3. ena lekcija vsak večer",
+    "paragraphes": [
+     "Vsak večer namesto skrolanja naredim kratko lekcijo v aplikaciji Sophia. zgodovina, filozofija ali znanost, ki jih pišejo pravi profesorji.",
+     "V nedeljo imam pet novih zgodb, in si jih res zapomnim"
+    ]
+   },
+   "de": {
+    "titre": "3. eine lektion jeden abend",
+    "paragraphes": [
+     "Ich mache jeden abend statt zu scrollen eine kurze lektion auf Sophia. geschichte, philosophie oder wissenschaft, geschrieben von echten professoren.",
+     "Am sonntag habe ich fünf neue geschichten, und ich merke sie mir wirklich"
+    ]
+   },
+   "sk": {
+    "titre": "3. jedna lekcia každý večer",
+    "paragraphes": [
+     "Každý večer si namiesto scrollovania dám krátku lekciu v aplikácii Sophia. história, filozofia alebo veda od skutočných profesorov.",
+     "V nedeľu mám päť nových príbehov, a naozaj si ich pamätám"
+    ]
+   },
+   "sv": {
+    "titre": "3. en lektion varje kväll",
+    "paragraphes": [
+     "Jag gör en kort lektion på Sophia varje kväll i stället för att scrolla. historia, filosofi eller vetenskap, skrivna av riktiga professorer.",
+     "På söndagen har jag fem nya historier, och jag minns dem faktiskt"
+    ]
+   },
+   "hu": {
+    "titre": "3. minden este egy lecke",
+    "paragraphes": [
+     "Minden este görgetés helyett csinálok egy rövid leckét a Sophia appban. történelem, filozófia vagy tudomány, valódi professzoroktól.",
+     "Vasárnapra öt új történetem van, és tényleg emlékszem rájuk"
+    ]
+   },
+   "sr": {
+    "titre": "3. jedna lekcija svako veče",
+    "paragraphes": [
+     "Svako veče umesto skrolovanja uradim kratku lekciju u aplikaciji Sophia. istorija, filozofija ili nauka, koju pišu pravi profesori.",
+     "U nedelju imam pet novih priča, i stvarno ih pamtim"
+    ]
+   }
+  },
+  {
+   "type": "element",
+   "photos": [
+    {
+     "image": "images/banque/brioches-cannelle-plat.jpg",
+     "format": "paysage"
+    },
+    {
+     "image": "images/banque/brioche-cannelle-gros-plan.jpg",
+     "format": "portrait"
+    }
+   ],
+   "en": {
+    "titre": "4. one bake with a story",
+    "paragraphes": [
+     "Bake cinnamon buns and read where they come from. in sweden they even have their own day, every 4 october.",
+     "Something warm to share, and a fact that comes with every bite"
+    ]
+   },
+   "fr": {
+    "titre": "4. une pâtisserie avec une histoire",
+    "paragraphes": [
+     "Fais des brioches à la cannelle et lis d'où elles viennent. en suède, elles ont même leur journée, chaque 4 octobre.",
+     "Quelque chose de chaud à partager, et une anecdote à chaque bouchée"
+    ]
+   },
+   "es": {
+    "titre": "4. un dulce con historia",
+    "paragraphes": [
+     "Haz rollos de canela y lee de dónde vienen. en suecia hasta tienen su propio día, cada 4 de octubre.",
+     "Algo calentito para compartir, y un dato con cada bocado"
+    ]
+   },
+   "es-419": {
+    "titre": "4. un postre con historia",
+    "paragraphes": [
+     "Hornea rollos de canela y lee de dónde vienen. en suecia hasta tienen su propio día, cada 4 de octubre.",
+     "Algo calientito para compartir, y un dato con cada mordida"
+    ]
+   },
+   "it": {
+    "titre": "4. un dolce con una storia",
+    "paragraphes": [
+     "Prepara i rotoli alla cannella e leggi da dove vengono. in svezia hanno perfino la loro giornata, ogni 4 ottobre.",
+     "Qualcosa di caldo da condividere, e una curiosità a ogni morso"
+    ]
+   },
+   "tr": {
+    "titre": "4. hikâyesi olan bir tatlı",
+    "paragraphes": [
+     "Tarçınlı çörek yap ve nereden geldiğini oku. isveç'te her 4 ekim'de onlara özel bir gün bile var.",
+     "Paylaşacak sıcak bir şey, ve her lokmada bir bilgi"
+    ]
+   },
+   "pt-BR": {
+    "titre": "4. um doce com história",
+    "paragraphes": [
+     "Faça rolinhos de canela e leia de onde eles vêm. na suécia eles têm até um dia próprio, todo 4 de outubro.",
+     "Algo quentinho pra dividir, e uma curiosidade em cada mordida"
+    ]
+   },
+   "sl": {
+    "titre": "4. pecivo z zgodbo",
+    "paragraphes": [
+     "Speci cimetove polžke in preberi, od kod prihajajo. na švedskem imajo celo svoj dan, vsakega 4. oktobra.",
+     "Nekaj toplega za deliti, in zanimivost ob vsakem grižljaju"
+    ]
+   },
+   "de": {
+    "titre": "4. gebäck mit geschichte",
+    "paragraphes": [
+     "Back zimtschnecken und lies, woher sie kommen. in schweden haben sie sogar ihren eigenen tag, jeden 4. oktober.",
+     "Etwas warmes zum teilen, und ein fun fact zu jedem bissen"
+    ]
+   },
+   "sk": {
+    "titre": "4. pečivo s príbehom",
+    "paragraphes": [
+     "Upeč škoricové slimáky a prečítaj si, odkiaľ pochádzajú. vo švédsku majú dokonca svoj deň, každý 4. október.",
+     "Niečo teplé na delenie, a zaujímavosť ku každému sústu"
+    ]
+   },
+   "sv": {
+    "titre": "4. ett bakverk med historia",
+    "paragraphes": [
+     "Baka kanelbullar och läs om var de kommer ifrån. i sverige har de till och med en egen dag, varje 4 oktober.",
+     "Något varmt att dela, och en rolig fakta till varje tugga"
+    ]
+   },
+   "hu": {
+    "titre": "4. egy sütemény története",
+    "paragraphes": [
+     "Süss fahéjas csigát, és olvass utána, honnan származik. svédországban még saját napja is van, minden október 4-én.",
+     "Valami meleg, amit megoszthatsz, és minden falathoz egy érdekesség"
+    ]
+   },
+   "sr": {
+    "titre": "4. kolač sa pričom",
+    "paragraphes": [
+     "Ispeci rolnice sa cimetom i pročitaj odakle potiču. u švedskoj čak imaju svoj dan, svakog 4. oktobra.",
+     "Nešto toplo za deljenje, i zanimljivost uz svaki zalogaj"
+    ]
+   }
+  },
+  {
+   "type": "element",
+   "photos": [
+    {
+     "image": "images/banque/maison-pierre-fontaine-nuit.jpg",
+     "format": "paysage"
+    },
+    {
+     "image": "images/banque/fontaine-trevi-nuit.jpg",
+     "format": "portrait"
+    }
+   ],
+   "en": {
+    "titre": "5. one legend",
+    "paragraphes": [
+     "Read one legend about a place. in rome, people throw a coin over their shoulder into the trevi fountain so they'll come back one day.",
+     "Legends are the stories people actually listen to until the end"
+    ]
+   },
+   "fr": {
+    "titre": "5. une légende",
+    "paragraphes": [
+     "Lis une légende sur un lieu. à rome, on jette une pièce par-dessus l'épaule dans la fontaine de trevi pour être sûre d'y revenir un jour.",
+     "Les légendes, ce sont les histoires qu'on écoute vraiment jusqu'au bout"
+    ]
+   },
+   "es": {
+    "titre": "5. una leyenda",
+    "paragraphes": [
+     "Lee una leyenda sobre un lugar. en roma, la gente lanza una moneda por encima del hombro a la fontana di trevi para volver algún día.",
+     "Las leyendas son las historias que la gente escucha hasta el final"
+    ]
+   },
+   "es-419": {
+    "titre": "5. una leyenda",
+    "paragraphes": [
+     "Lee una leyenda sobre un lugar. en roma, la gente avienta una moneda por encima del hombro a la fontana di trevi para regresar algún día.",
+     "Las leyendas son las historias que la gente sí escucha hasta el final"
+    ]
+   },
+   "it": {
+    "titre": "5. una leggenda",
+    "paragraphes": [
+     "Leggi una leggenda su un luogo. a roma si lancia una moneta da sopra la spalla nella fontana di trevi per tornarci un giorno.",
+     "Le leggende sono le storie che la gente ascolta davvero fino alla fine"
+    ]
+   },
+   "tr": {
+    "titre": "5. bir efsane",
+    "paragraphes": [
+     "Bir yer hakkında bir efsane oku. roma'da insanlar bir gün geri dönmek için trevi çeşmesi'ne omuzlarının üstünden bozuk para atar.",
+     "Efsaneler, insanların sonuna kadar dinlediği hikâyelerdir"
+    ]
+   },
+   "pt-BR": {
+    "titre": "5. uma lenda",
+    "paragraphes": [
+     "Leia uma lenda sobre um lugar. em roma, as pessoas jogam uma moeda por cima do ombro na fontana di trevi pra voltar um dia.",
+     "Lendas são as histórias que as pessoas escutam até o fim"
+    ]
+   },
+   "sl": {
+    "titre": "5. ena legenda",
+    "paragraphes": [
+     "Preberi legendo o nekem kraju. v rimu ljudje čez ramo vržejo kovanec v fontano di trevi, da se nekoč vrnejo.",
+     "Legende so zgodbe, ki jih ljudje res poslušajo do konca"
+    ]
+   },
+   "de": {
+    "titre": "5. eine legende",
+    "paragraphes": [
+     "Lies eine legende über einen ort. in rom wirft man eine münze über die schulter in den trevi-brunnen, damit man eines tages zurückkommt.",
+     "Legenden sind die geschichten, denen alle bis zum ende zuhören"
+    ]
+   },
+   "sk": {
+    "titre": "5. jedna legenda",
+    "paragraphes": [
+     "Prečítaj si legendu o nejakom mieste. v ríme ľudia hádžu mincu cez rameno do fontány di trevi, aby sa raz vrátili.",
+     "Legendy sú príbehy, ktoré ľudia naozaj počúvajú až do konca"
+    ]
+   },
+   "sv": {
+    "titre": "5. en legend",
+    "paragraphes": [
+     "Läs en legend om en plats. i rom kastar man ett mynt över axeln i fontana di trevi för att en dag komma tillbaka.",
+     "Legender är historierna som folk faktiskt lyssnar på till slutet"
+    ]
+   },
+   "hu": {
+    "titre": "5. egy legenda",
+    "paragraphes": [
+     "Olvass el egy legendát egy helyről. rómában a vállukon át dobnak egy érmét a trevi-kútba, hogy egyszer visszatérjenek.",
+     "A legendák azok a történetek, amiket az emberek tényleg végighallgatnak"
+    ]
+   },
+   "sr": {
+    "titre": "5. jedna legenda",
+    "paragraphes": [
+     "Pročitaj legendu o nekom mestu. u rimu ljudi bacaju novčić preko ramena u fontanu di trevi da bi se jednog dana vratili.",
+     "Legende su priče koje ljudi stvarno slušaju do kraja"
+    ]
+   }
+  },
+  {
+   "type": "fin",
+   "en": {},
+   "fr": {
+    "lignes": [
+     "merci d'avoir regardé",
+     "enregistre & abonne-toi"
+    ]
+   },
+   "es": {
+    "lignes": [
+     "gracias por ver",
+     "guarda y sígueme"
+    ]
+   },
+   "es-419": {
+    "lignes": [
+     "gracias por ver",
+     "guárdalo y sígueme"
+    ]
+   },
+   "it": {
+    "lignes": [
+     "grazie per aver guardato",
+     "salva e seguimi"
+    ]
+   },
+   "tr": {
+    "lignes": [
+     "izlediğin için teşekkürler",
+     "kaydet & takip et"
+    ]
+   },
+   "pt-BR": {
+    "lignes": [
+     "obrigada por assistir",
+     "salva e me segue"
+    ]
+   },
+   "sl": {
+    "lignes": [
+     "hvala za ogled",
+     "shrani in sledi"
+    ]
+   },
+   "de": {
+    "lignes": [
+     "danke fürs anschauen",
+     "speichern & folgen"
+    ]
+   },
+   "sk": {
+    "lignes": [
+     "ďakujem za pozretie",
+     "ulož si & sleduj"
+    ]
+   },
+   "sv": {
+    "lignes": [
+     "tack för att du tittade",
+     "spara & följ"
+    ]
+   },
+   "hu": {
+    "lignes": [
+     "köszönöm, hogy megnézted",
+     "mentsd el & kövess"
+    ]
+   },
+   "sr": {
+    "lignes": [
+     "hvala što si pogledala",
+     "sačuvaj i zaprati"
+    ]
+   }
+  }
+ ],
+ "type_bleo": "declinaison",
+ "parent_contenu_id": "00df13eb-c18f-4f2f-970a-b243407cfa54"
+}

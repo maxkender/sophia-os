@@ -34,6 +34,8 @@ export const TEXTES_MELLOW = {
   /** Les excuses, une seule fois par posteur (le code les ajoute devant la 1re réponse Mellow). */
   excuses: "We're sorry: we had a serious problem with our payment contractor, so all payments are moving to Mellow. To keep getting paid every Monday (starting this Monday), set up your Mellow account (about 10 minutes). The weeks you've already done are kept and paid on Mellow, and performance bonuses (if you're eligible) go to those who move to Mellow and keep going with us.",
   pourquoi: "We're sorry: we had a serious problem with our payment contractor, so all payments are moving to Mellow. To keep getting paid every Monday (starting this Monday), set up your Mellow account (about 10 minutes): open the Mellow invitation email (check your spam), create your account with the email already filled in, complete your profile (your tax number is your national ID number in most countries) and add a Visa or Mastercard debit card in EUR or USD. The weeks you've already done are kept and paid on Mellow, and performance bonuses (if you're eligible) go to those who move to Mellow and keep going with us.",
+  /** Une nouvelle recrue (jamais passée par Ruul) : pas d'excuses. */
+  pourquoi_nouveau: "You get paid every Monday through Mellow. Set up your Mellow account (about 10 minutes): open the Mellow invitation email (check your spam), create your account with the email already filled in, complete your profile (your tax number is your national ID number in most countries) and add a Visa or Mastercard debit card in EUR or USD.",
   paie: "You're paid every Monday via Mellow for the week that just ended. The money lands on your Mellow balance and you withdraw it to your card (it usually arrives in minutes). Mellow charges you no fee for withdrawals.",
   paie_pas_pret: "Not payable yet: {etape} Once your Mellow account is set up, you're paid every Monday via Mellow, and the weeks you've already done are kept and paid on Mellow.",
   paie_en_verification: "We're checking your payment with Mellow, you'll get an answer within 24 h.",
@@ -222,13 +224,13 @@ export interface ReponseMellow {
 /** La réponse à un cas connu (avant escalade). `demandesAvant` : réponses déjà faites au même problème. */
 export function reponseCasMellow(
   cas: CasMellow,
-  o: { message: string; suivi: SuiviMellow | null; pays: string | null; demandesAvant: number },
+  o: { message: string; suivi: SuiviMellow | null; pays: string | null; demandesAvant: number; nouveau?: boolean },
 ): ReponseMellow {
   const r = (texte: string, extra: Partial<ReponseMellow> = {}): ReponseMellow => ({ texte, nouvelle_adresse: null, support_mellow: false, ...extra });
   const email = o.suivi?.email ? ` to ${o.suivi.email}` : "";
   switch (cas) {
     case "pourquoi":
-      return r(`${TEXTES_MELLOW.pourquoi} Your next step: ${texteEtapeMellow(o.suivi, o.pays)}`);
+      return r(`${o.nouveau ? TEXTES_MELLOW.pourquoi_nouveau : TEXTES_MELLOW.pourquoi} Your next step: ${texteEtapeMellow(o.suivi, o.pays)}`);
     case "invitation":
       if (emailRefuseParMellow(o.suivi?.email)) return r(TEXTES_MELLOW.email_signe);
       return r(TEXTES_MELLOW.invitation.replace("{email}", email ? `, sent${email}` : ""));

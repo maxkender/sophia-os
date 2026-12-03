@@ -1493,6 +1493,22 @@ async function tentativesRuul(db: Db, poster: string, cle: string): Promise<numb
   return Number(data?.n ?? 0);
 }
 
+/**
+ * 03/12 (Max) : les excuses pour le changement ne vont qu'à qui a été payé (ou invité) par Ruul avant ; une nouvelle
+ * recrue Mellow n'en reçoit pas (même règle que vient_de_ruul de mellow_parcours_etat, 0930). Déjà excusé : vrai aussi.
+ */
+async function sansExcusesMellow(db: Db, poster: string): Promise<boolean> {
+  if ((await tentativesRuul(db, poster, CLE_EXCUSES_MELLOW)) > 0) return true;
+  return !(await vientDeRuul(db, poster));
+}
+
+/** Passé par Ruul avant Mellow (compte, statut ou emails A/B Ruul). */
+async function vientDeRuul(db: Db, poster: string): Promise<boolean> {
+  const { data: p } = await db.from("profiles").select("ruul_compte, ruul_statut, ruul_email_a_at, ruul_email_b_at").eq("id", poster).maybeSingle();
+  return !!p && (p.ruul_compte != null || ["invite", "pret", "paye_1x"].includes(String(p.ruul_statut ?? "")) ||
+    p.ruul_email_a_at != null || p.ruul_email_b_at != null);
+}
+
 async function paysRuulRefuse(db: Db, poster: string): Promise<boolean> {
   const { data } = await db.rpc("ruul_pays_refuse", { p_poster: poster });
   return data === true;
@@ -1544,7 +1560,7 @@ async function appliquerRegles(
   const mellow = o.plateforme === "mellow" || o.etat?.canal_paie === "mellow";
   const excuserMellow = async () => {
     if (!mellow || !plan.cas || !CAS_EXCUSES_MELLOW.test(plan.cas)) return;
-    const deja = o.poster ? (await tentativesRuul(db, o.poster, CLE_EXCUSES_MELLOW)) > 0 : false;
+    const deja = o.poster ? await sansExcusesMellow(db, o.poster) : false;
     d.reponse = avecExcuses(d.reponse, deja);
     plan.excuses_mellow = !deja;
   };
@@ -1690,7 +1706,8 @@ async function appliquerRegles(
       plan.cas = cle;
       plan.tentative_ruul = cle;
       d.personnel = true;
-      const r = reponseCasMellow(casM, { message: o.message, suivi, pays, demandesAvant: avant });
+      const nouveau = casM === "pourquoi" && o.poster ? !(await vientDeRuul(db, o.poster)) : false;
+      const r = reponseCasMellow(casM, { message: o.message, suivi, pays, demandesAvant: avant, nouveau });
       if (escaladerMellow(avant)) {
         fixe(TEXTES_MELLOW.support_mellow, "mellow");
         d.niveau = "adrien";
@@ -1862,7 +1879,7 @@ async function appliquerRegles(
   // 03/12 (Max) : les excuses pour le passage à Mellow, une seule fois (réponse fixe Mellow, ou réponse du modèle sur Mellow).
   await excuserMellow();
   if (mellow && !plan.cas && d.niveau === "bot" && /^mellow/.test(d.categorie) && d.reponse !== TEXTE_ON_VERIFIE) {
-    const deja = o.poster ? (await tentativesRuul(db, o.poster, CLE_EXCUSES_MELLOW)) > 0 : false;
+    const deja = o.poster ? await sansExcusesMellow(db, o.poster) : false;
     // La réponse du modèle est déjà dans la langue du posteur : les excuses sont traduites à part.
     if (!deja) d.reponse = `${await traduire(TEXTES_MELLOW.excuses, d.langue)} ${d.reponse}`.trim();
     plan.excuses_mellow = !deja;

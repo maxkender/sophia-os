@@ -1,0 +1,54 @@
+{
+  "source_id": "cs-o287",
+  "type_bleo": "full_test",
+  "titre": "how i read a novel for class and actually remember it #studytok #studytips #literature",
+  "musique_titre": "Dreamin'",
+  "musique_url": "https://www.tiktok.com/music/dreamin-6720081936129198081",
+  "inspirations": [],
+  "notes": "Full test (BLEO, jauge du 3/12 : 5 full tests sur 13, plus 2 car la boîte n'a que 6 lignes utilisables sans accroche voisine). Accroche jamais faite chez nous ; trois accroches écrites, celle-ci retenue pour son moment précis et sa promesse modeste et vraie. Angle se souvenir : l'histoire racontée autrement. Gestes vrais : une ligne par chapitre, la liste des personnages, trois citations, le contexte de l'auteur raconté comme une histoire (slide Sophia, 5), en parler à quelqu'un, relire ses lignes avant le cours. Le label sert Sophia (20/11) : texte de base sans appli, une seule slide avec texte_sophia (« a micro-learning app like the Sophia app », culture générale, jamais de révision), sur un item de pause ou d'habitude, sur une photo sans personne. Angle de placement du label (ROUTINE §1.4, 30/11) appliqué à la slide Sophia. Images de toute la banque, son alterné.",
+  "slides": [
+    {
+      "position": 1,
+      "media_id": "7b1e13e7",
+      "texte_overlay": "how i read a novel for class\nand actually remember it",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/1.jpg"
+    },
+    {
+      "position": 2,
+      "media_id": "eb4abfcc",
+      "texte_overlay": "one line per chapter.\nwhat happened, in my own words.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/2.jpg"
+    },
+    {
+      "position": 3,
+      "media_id": "02ba88dd",
+      "texte_overlay": "a list of characters on a bookmark.\nnames, and who they are.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/3.jpg"
+    },
+    {
+      "position": 4,
+      "media_id": "fc94ff23",
+      "texte_overlay": "3 quotes i'd use in an essay.\nwith the page number.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/4.jpg"
+    },
+    {
+      "position": 5,
+      "media_id": "181f3c61",
+      "texte_overlay": "i read about the author's life told as a story.\nthat's how the book finally stays with me.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/5.jpg",
+      "texte_sophia": "i read about the author's life told as a story\non a micro-learning app like the Sophia app.\nthat's how the book finally stays with me."
+    },
+    {
+      "position": 6,
+      "media_id": "886aabd3",
+      "texte_overlay": "i tell someone about it.\nif i can explain the plot, i know it.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/6.jpg"
+    },
+    {
+      "position": 7,
+      "media_id": "7b01163d",
+      "texte_overlay": "before class, i reread my lines.\n2 minutes, all of it comes back.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/7.jpg"
+    }
+  ]
+}

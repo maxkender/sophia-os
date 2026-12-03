@@ -1,0 +1,54 @@
+{
+  "source_id": "cs-o291",
+  "type_bleo": "full_test",
+  "titre": "how i memorized the periodic table #studytok #studytips #chemistry",
+  "musique_titre": "ghostin ariana grande",
+  "musique_url": "https://www.tiktok.com/music/ghostin-ariana-grande-7194159823079246597",
+  "inspirations": [],
+  "notes": "Full test (BLEO, jauge du 3/12 : 5 full tests sur 13, plus 2 car la boîte n'a que 6 lignes utilisables sans accroche voisine). Accroche jamais faite chez nous ; trois accroches écrites, celle-ci retenue pour son moment précis et sa promesse modeste et vraie. Angle examens. Gestes vrais : une ligne à la fois, des phrases pour retenir l'ordre, la table dessinée de mémoire, les familles par couleur, l'histoire de la table (slide Sophia, 5), réviser espacé. Le label sert Sophia (20/11) : texte de base sans appli, une seule slide avec texte_sophia (« a micro-learning app like the Sophia app », culture générale, jamais de révision), sur un item de pause ou d'habitude, sur une photo sans personne. Angle de placement du label (ROUTINE §1.4, 30/11) appliqué à la slide Sophia. Images de toute la banque, son alterné.",
+  "slides": [
+    {
+      "position": 1,
+      "media_id": "0d011508",
+      "texte_overlay": "how i memorized\nthe periodic table",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/1.jpg"
+    },
+    {
+      "position": 2,
+      "media_id": "19169225",
+      "texte_overlay": "one row at a time.\nnever the whole table at once.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/2.jpg"
+    },
+    {
+      "position": 3,
+      "media_id": "9c9d6a39",
+      "texte_overlay": "a silly sentence for each row.\nthe sillier, the better.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/3.jpg"
+    },
+    {
+      "position": 4,
+      "media_id": "284f4005",
+      "texte_overlay": "i draw it from memory every day.\nthen check.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/4.jpg"
+    },
+    {
+      "position": 5,
+      "media_id": "3da2dea0",
+      "texte_overlay": "i read how the table was invented.\nnow i know why it looks like that.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/5.jpg",
+      "texte_sophia": "i read how the table was invented,\nin a course by a university professor\non a micro-learning app like the Sophia app."
+    },
+    {
+      "position": 6,
+      "media_id": "05185a85",
+      "texte_overlay": "one colour per family.\nmetals, gases, noble gases.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/6.jpg"
+    },
+    {
+      "position": 7,
+      "media_id": "cf478bb1",
+      "texte_overlay": "a little every day for 2 weeks.\nnot all of it the night before.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/7.jpg"
+    }
+  ]
+}

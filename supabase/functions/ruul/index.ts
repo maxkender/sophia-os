@@ -62,7 +62,22 @@ import { CAS_REPORTES, casReporte, texteRappelReporte } from "../_shared/ruul_ra
 import { ecrireAuPosteur } from "../_shared/slack_posteur.ts";
 import { ADRESSE_CONNEXION, adresseDeConnexion, slackEnPause } from "../_shared/ruul_adresses.ts";
 import { connecter, lienFrais, lienRuul, lireReglageConnect } from "../_shared/ruul_connect.ts";
-import { dansFenetre, type Decision, emailParcours, etatRuul, type EtatParcours, PARIS, prochainEnvoi, ruulPret, type TypeParcours } from "../_shared/parcours_ruul.ts";
+import {
+  dansFenetre,
+  type Decision,
+  emailParcours,
+  etapeMellowParcours,
+  etatDepuisLigneMellow,
+  etatRuul,
+  type EtatParcours,
+  type LigneParcoursMellow,
+  PARIS,
+  type Plateforme,
+  prochainEnvoi,
+  ruulPret,
+  type TypeEmailParcours,
+  type TypeParcours,
+} from "../_shared/parcours_ruul.ts";
 import { partiesLocales as partiesParis } from "../_shared/relances.ts";
 import { motDePasseRecrue } from "../_shared/mot_de_passe.ts";
 import { emailRattrapage, estPret as estPretRattrapage, etapesFaites, type SituationRattrapage } from "../_shared/rattrapage_ruul.ts";
@@ -220,8 +235,12 @@ Deno.serve(async (request) => {
     }
     if (body?.action === "candidatures") return json(await candidatures(supabase));
     // 0688 : le parcours Ruul (toutes les heures) ; l'aperçu de ses emails pour un posteur (rien n'est envoyé).
-    if (body?.action === "parcours") return json(await parcours(supabase, body?.forcer === true, body?.simuler === true));
-    if (body?.action === "parcours_apercu") return json(await parcoursApercu(supabase, String(body?.poster_id ?? ""), body?.v2 === true));
+    // 03/12 : plateforme « ruul » ou « mellow » (le parcours Mellow) ; sans plateforme (le cron) : les deux, Mellow
+    // éteint tant que reglages.mellow_parcours n'est pas « on ». simuler: true n'envoie ni n'écrit rien.
+    if (body?.action === "parcours") return json(await parcoursTous(supabase, body?.forcer === true, body?.simuler === true, body?.plateforme));
+    if (body?.action === "parcours_apercu") {
+      return json(await parcoursApercu(supabase, String(body?.poster_id ?? ""), body?.v2 === true, body?.plateforme === "mellow" ? "mellow" : "ruul"));
+    }
     // 13/11 : l'email de rattrapage d'une cohorte (aperçu, puis envoi seulement avec confirmer: true).
     if (body?.action === "rattrapage") return json(await rattrapage(supabase, body));
     // 13/11 : le rattrapage des emails perdus (Brevo) : le plan, puis l'envoi seulement avec confirmer: true.
@@ -1432,7 +1451,7 @@ async function creerLiensV2(supabase: Supabase, posterId: string, source: string
  * `liens` (v2, Réparer Ruul 13/11) : titre « Vik Studios » et liens à usage unique sur le dashboard ;
  * sans : l'ancien format (liens de la fonction).
  */
-function rendreEtape(e: EtatParcours, type: Exclude<TypeParcours, "carte_ruul">, slack: string, lundi?: string, numero?: number,
+function rendreEtape(e: EtatParcours, type: TypeEmailParcours, slack: string, lundi?: string, numero?: number,
   motDePasse = "(the one in our previous email)", liens: LiensV2 | null = null) {
   const c = contenuEtape(e, type, slack, lundi, numero, motDePasse, liens);
   const r = rendreEmailRuul(c.email);
@@ -1440,14 +1459,14 @@ function rendreEtape(e: EtatParcours, type: Exclude<TypeParcours, "carte_ruul">,
 }
 
 /** 20/11 : le même email, dans la langue du pays du posteur (l'envoi ; l'aperçu reste en anglais). */
-async function rendreEtapeTraduite(supabase: Supabase, e: EtatParcours, type: Exclude<TypeParcours, "carte_ruul">, slack: string, lundi?: string,
+async function rendreEtapeTraduite(supabase: Supabase, e: EtatParcours, type: TypeEmailParcours, slack: string, lundi?: string,
   numero?: number, motDePasse?: string, liens: LiensV2 | null = null) {
   const c = contenuEtape(e, type, slack, lundi, numero, motDePasse, liens);
   const r = await emailTraduit(supabase, e.poster_id, c.email, [e.prenom, motDePasse, e.login]);
   return { ...r, lienStop: c.lienStop };
 }
 
-function contenuEtape(e: EtatParcours, type: Exclude<TypeParcours, "carte_ruul">, slack: string, lundi?: string, numero?: number,
+function contenuEtape(e: EtatParcours, type: TypeEmailParcours, slack: string, lundi?: string, numero?: number,
   motDePasse = "(the one in our previous email)", liens: LiensV2 | null = null): { email: EmailRuul; lienStop: string } {
   const jeton = e.ruul_jeton ?? "";
   const lienPret = liens ? `${URL_DASHBOARD_OS}/r/done?t=${liens.done}` : `${URL_FONCTION}?pret=${jeton}`;
@@ -1461,6 +1480,8 @@ function contenuEtape(e: EtatParcours, type: Exclude<TypeParcours, "carte_ruul">
       connexion: !!e.premiere_connexion_at, tiktok: e.tiktok_existe === true,
       warmup: !!e.warmup_started_at && (e.abonnements ?? 0) >= 5, slack: !!e.slack_user_id,
     },
+    // 03/12 : un posteur Mellow : le bloc et les relances Mellow (jamais un mot de Ruul).
+    plateforme: e.plateforme ?? "ruul", mellow: e.mellow ?? null, pays: e.pays ?? null, vient_de_ruul: e.vient_de_ruul === true,
   }, lienPret);
   const sansPied = type === "desactivation" || type === "arret";
   return {
@@ -1469,36 +1490,78 @@ function contenuEtape(e: EtatParcours, type: Exclude<TypeParcours, "carte_ruul">
   };
 }
 
-/** Toutes les heures : pour chaque posteur Ruul actif, l'email dû maintenant (au plus un par jour). */
-async function parcours(supabase: Supabase, forcer: boolean, simuler = false) {
-  const mode = await reglageTexte(supabase, "ruul_parcours");
-  if (mode !== "on" && !forcer && !simuler) return { ok: true, ignore: "parcours Ruul éteint (réglage ruul_parcours)" };
+/**
+ * 03/12 : les posteurs du parcours d'une plateforme. Ruul : ruul_parcours_etat (inchangé). Mellow : mellow_parcours_etat
+ * (0930, même forme + l'avancée Mellow, le pays et « vient de Ruul »).
+ */
+async function etatsParcours(supabase: Supabase, plateforme: Plateforme, posterId: string | null = null): Promise<EtatParcours[]> {
+  const args = posterId ? { p_poster: posterId } : undefined;
+  if (plateforme === "mellow") {
+    const { data, error } = await supabase.rpc("mellow_parcours_etat", args);
+    if (error) throw error;
+    return ((data ?? []) as LigneParcoursMellow[]).map(etatDepuisLigneMellow);
+  }
+  const { data, error } = await supabase.rpc("ruul_parcours_etat", args);
+  if (error) throw error;
+  return (data ?? []) as EtatParcours[];
+}
+
+/** Les deux parcours (le cron horaire appelle « parcours » sans plateforme) : Ruul, puis Mellow. */
+async function parcoursTous(supabase: Supabase, forcer: boolean, simuler: boolean, plateforme: unknown) {
+  if (plateforme === "ruul" || plateforme === "mellow") return await parcours(supabase, forcer, simuler, plateforme);
+  const ruul = await parcours(supabase, forcer, simuler, "ruul");
+  let mellow: Record<string, unknown>;
+  try {
+    mellow = await parcours(supabase, forcer, simuler, "mellow");
+  } catch (e) {
+    // Une panne côté Mellow (ex. 0930 pas encore appliquée) ne casse jamais le parcours Ruul.
+    mellow = { ok: false, error: messageErreur(e) };
+  }
+  return { ...ruul, mellow };
+}
+
+/**
+ * Toutes les heures : pour chaque posteur Ruul actif, l'email dû maintenant (au plus un par jour).
+ * 03/12 : plateforme « mellow » : le même parcours pour les posteurs Mellow (réglages mellow_parcours et
+ * mellow_parcours_bienvenue, éteints par défaut ; mêmes formes que ceux de Ruul).
+ */
+async function parcours(supabase: Supabase, forcer: boolean, simuler = false, plateforme: Plateforme = "ruul"): Promise<Record<string, unknown>> {
+  const mellowP = plateforme === "mellow";
+  const reglage = mellowP ? "mellow_parcours" : "ruul_parcours";
+  const mode = await reglageTexte(supabase, reglage);
+  if (mode !== "on" && !forcer && !simuler) return { ok: true, ignore: `parcours ${mellowP ? "Mellow" : "Ruul"} éteint (réglage ${reglage})` };
   // ruul_parcours_bienvenue : false, ou { "depuis": "<instant de l'allumage>" } (seuls les comptes créés après).
-  const reglageBienvenue = await reglageTexte(supabase, "ruul_parcours_bienvenue") as { depuis?: string } | boolean | null;
+  const reglageBienvenue = await reglageTexte(supabase, mellowP ? "mellow_parcours_bienvenue" : "ruul_parcours_bienvenue") as { depuis?: string } | boolean | null;
   const bienvenueDepuis = reglageBienvenue && typeof reglageBienvenue === "object" ? reglageBienvenue.depuis ?? null : null;
   const bienvenue = !!bienvenueDepuis;
-  const { data, error } = await supabase.rpc("ruul_parcours_etat");
-  if (error) throw error;
+  const data = await etatsParcours(supabase, plateforme);
   const slack = await lienSlackInvitation(supabase);
   // 13/11 (Réparer Ruul) : le nouveau format (Vik Studios, liens à usage unique, A/B dans ce moteur).
   const v2 = await reglageTexte(supabase, "ruul_emails_v2") === "on";
-  // 0698 : la vérification d'identité Ruul (import de Ruul Bot).
-  const { data: idents } = await supabase.rpc("ruul_parcours_identite");
-  const identite = new Map(((idents ?? []) as { poster_id: string; identite: string; refus: number }[]).map((x) => [x.poster_id, x]));
-  // Les posteurs que Max a mis de côté (« ne pas inviter ») ne reçoivent rien.
-  const { data: exclus } = await supabase.from("profiles").select("id").eq("canal_paie", "ruul").eq("ruul_ne_pas_inviter", true);
-  const deCote = new Set(((exclus ?? []) as { id: string }[]).map((x) => x.id));
-  // 21/11 (Max, point 7) : retiré de Ruul (passé sur Upwork) : plus aucune relance Ruul.
-  const { data: retires } = await supabase.from("profiles").select("id").eq("canal_paie", "ruul").not("ruul_retire_at", "is", null);
-  const retire = new Set(((retires ?? []) as { id: string }[]).map((x) => x.id));
-  // 17/11 (API Ruul) : le statut lu chez Ruul ; READY = payable, plus de relance Ruul.
-  const { data: onbs } = await supabase.from("profiles").select("id, ruul_onboarding").eq("canal_paie", "ruul").not("ruul_onboarding", "is", null);
-  const onboarding = new Map(((onbs ?? []) as { id: string; ruul_onboarding: string }[]).map((x) => [x.id, x.ruul_onboarding]));
+  // Ruul seulement : l'identité lue dans Ruul, les mis de côté, les retirés de Ruul, le statut lu par l'API Ruul.
+  let identite = new Map<string, { poster_id: string; identite: string; refus: number }>();
+  let deCote = new Set<string>();
+  let retire = new Set<string>();
+  let onboarding = new Map<string, string>();
+  if (!mellowP) {
+    // 0698 : la vérification d'identité Ruul (import de Ruul Bot).
+    const { data: idents } = await supabase.rpc("ruul_parcours_identite");
+    identite = new Map(((idents ?? []) as { poster_id: string; identite: string; refus: number }[]).map((x) => [x.poster_id, x]));
+    // Les posteurs que Max a mis de côté (« ne pas inviter ») ne reçoivent rien.
+    const { data: exclus } = await supabase.from("profiles").select("id").eq("canal_paie", "ruul").eq("ruul_ne_pas_inviter", true);
+    deCote = new Set(((exclus ?? []) as { id: string }[]).map((x) => x.id));
+    // 21/11 (Max, point 7) : retiré de Ruul (passé sur Upwork) : plus aucune relance Ruul.
+    const { data: retires } = await supabase.from("profiles").select("id").eq("canal_paie", "ruul").not("ruul_retire_at", "is", null);
+    retire = new Set(((retires ?? []) as { id: string }[]).map((x) => x.id));
+    // 17/11 (API Ruul) : le statut lu chez Ruul ; READY = payable, plus de relance Ruul.
+    const { data: onbs } = await supabase.from("profiles").select("id, ruul_onboarding").eq("canal_paie", "ruul").not("ruul_onboarding", "is", null);
+    onboarding = new Map(((onbs ?? []) as { id: string; ruul_onboarding: string }[]).map((x) => [x.id, x.ruul_onboarding]));
+  }
   // 25/11 : les posteurs de Join dont Join fait les rappels (ses étapes sont sautées ici).
   const join = await voixJoin(supabase);
   const maintenant = new Date();
   const bilan: Record<string, unknown>[] = [];
-  for (const e of (data ?? []) as EtatParcours[]) {
+  for (const e of data) {
     if (deCote.has(e.poster_id)) continue;
     e.ruul_onboarding = onboarding.get(e.poster_id) ?? null;
     const id = identite.get(e.poster_id);
@@ -1538,11 +1601,23 @@ async function executer(supabase: Supabase, e: EtatParcours, d: Decision & { num
     await noter(!error, error ? [] : ["carte"], error?.message ?? null);
     return { poster: e.poster_id, type: d.type, ok: !error, erreur: error?.message ?? null };
   }
+  if (d.type === "carte_mellow") {
+    // 03/12 : 7 relances Mellow parties, toujours pas prêt chez Mellow : une carte (paie), comme « Ruul jamais fini ».
+    const { error } = await supabase.rpc("probleme_ajouter", {
+      p_type: "mellow_invite", p_ref: `${e.poster_id}:mellow_jamais_fini`, p_poster: e.poster_id, p_contrat: null, p_categorie: "paie",
+      p_resume: "Mellow jamais fini",
+      p_texte: `7 relances Mellow envoyées (${e.mellow?.email ?? e.email ?? "email ?"}), compte Mellow toujours pas prêt (étape : ${etapeMellowParcours(e)}). Sans compte Mellow prêt, sa paie attend.`,
+      p_at: new Date().toISOString(), p_lien: null, p_canal: "os", p_par: null,
+    });
+    await noter(!error, error ? [] : ["carte"], error?.message ?? null);
+    return { poster: e.poster_id, type: d.type, ok: !error, erreur: error?.message ?? null };
+  }
   if (d.type === "report" && d.lundi) {
+    // 0930 : ruul_reporter accepte aussi un posteur Mellow.
     const { error } = await supabase.rpc("ruul_reporter", { p_poster: e.poster_id, p_lundi: d.lundi });
     if (error) return { poster: e.poster_id, type: d.type, ok: false, erreur: error.message };
   }
-  const numero = d.type === "ruul" ? (d.numero ?? Number(d.cle.split("_")[1])) : undefined;
+  const numero = d.type === "ruul" || d.type === "mellow" ? (d.numero ?? Number(d.cle.split("_")[1])) : undefined;
   // 13/11 (Max) : plus jamais de mot de passe par défaut dans un email. Jamais connecté (relance J+1,
   // bienvenue) : un mot de passe neuf, unique et aléatoire, posé sur le compte juste avant l'envoi.
   let motDePasse: string | undefined;
@@ -1559,11 +1634,11 @@ async function executer(supabase: Supabase, e: EtatParcours, d: Decision & { num
     await noter(false, [], "jetons des liens : création impossible");
     return { poster: e.poster_id, type: d.type, cle: d.cle, ok: false, erreur: "jetons des liens" };
   }
-  if (TYPES_AVEC_RUUL.has(d.type)) {
+  if (TYPES_AVEC_RUUL.has(d.type) && e.plateforme !== "mellow") {
     (e as EtatParcours & { ruul_lien?: string | null }).ruul_lien = await lienRuul(supabase, e.poster_id, await lireReglageConnect(supabase));
   }
   const m = await rendreEtapeTraduite(supabase, e, d.type, slack, d.lundi, numero, motDePasse, liens);
-  const r = await envoyerEmail(e.email!, m.objet, m.html, m.texte, m.lienStop, ["ruul", "parcours", d.type]);
+  const r = await envoyerEmail(e.email!, m.objet, m.html, m.texte, m.lienStop, [e.plateforme === "mellow" ? "mellow" : "ruul", "parcours", d.type]);
   // A/B : la date reste sur la fiche (les relances Ruul tous les 2 jours comptent depuis elle).
   if (r.ok && (d.type === "invite_a" || d.type === "invite_b")) {
     const at = new Date().toISOString();
@@ -1574,6 +1649,7 @@ async function executer(supabase: Supabase, e: EtatParcours, d: Decision & { num
     await supabase.rpc("upwork_exception_demander", { p_poster: e.poster_id, p_source: "email", p_demande: null });
   }
   if (d.type === "desactivation" && r.ok) {
+    // 0930 : ruul_desactiver accepte aussi un posteur Mellow.
     await supabase.rpc("ruul_desactiver", { p_poster: e.poster_id, p_source: "manuel", p_motif: "14 jours sans aucune activité" });
   }
   await noter(r.ok, r.ok ? ["email"] : [], r.erreur);
@@ -1625,14 +1701,20 @@ async function relanceRuul(supabase: Supabase, body: { cohorte?: string; confirm
 }
 
 /** L'aperçu de chaque email du parcours pour un vrai posteur : rien n'est envoyé ni écrit. */
-async function parcoursApercu(supabase: Supabase, posterId: string, v2 = false) {
-  const { data, error } = await supabase.rpc("ruul_parcours_etat", { p_poster: posterId || null });
-  if (error) throw error;
-  const e = ((data ?? []) as EtatParcours[])[0];
-  if (!e) return { ok: false, error: "posteur Ruul actif introuvable" };
+async function parcoursApercu(supabase: Supabase, posterId: string, v2 = false, plateforme: Plateforme = "ruul") {
+  const e = (await etatsParcours(supabase, plateforme, posterId || null))[0];
+  if (!e) return { ok: false, error: `posteur ${plateforme === "mellow" ? "Mellow" : "Ruul"} actif introuvable` };
   const slack = await lienSlackInvitation(supabase);
   const lundiSuivant = e.cohorte_lundi ? new Date(new Date(`${e.cohorte_lundi}T12:00:00Z`).getTime() + 7 * 86_400_000).toISOString().slice(0, 10) : undefined;
-  const types: Exclude<TypeParcours, "carte_ruul">[] = v2
+  if (plateforme === "mellow") {
+    // 03/12 : les emails du parcours Mellow (aucun email Ruul : ni A/B, ni identité Ruul, ni relance Ruul).
+    const typesMellow: TypeEmailParcours[] = ["bienvenue", "jamais_connecte", "tiktok", "warmup", "slack", "mellow", "samedi_mellow", "demain", "report", "desactivation", "arret"];
+    return {
+      ok: true, poster: e.poster_id, plateforme, etape_mellow: etapeMellowParcours(e), prochain: prochainEnvoi(e, new Date(), { bienvenue: false, v2 }),
+      emails: typesMellow.map((t) => ({ type: t, ...rendreEtape(e, t, slack, t === "report" ? lundiSuivant : undefined, t === "mellow" ? 1 : undefined, "••••••", v2 ? LIENS_APERCU : null) })),
+    };
+  }
+  const types: TypeEmailParcours[] = v2
     ? ["bienvenue", "invite_a", "invite_b", "samedi_ruul", "jamais_connecte", "tiktok", "warmup", "slack", "ruul", "demain", "report", "desactivation", "identite_refusee", "identite_fin", "arret"]
     : ["bienvenue", "jamais_connecte", "tiktok", "warmup", "slack", "ruul", "report", "demain", "desactivation"];
   return {
@@ -1938,12 +2020,14 @@ async function utiliserLien(supabase: Supabase, jeton: string, a: string, confir
 /** v2 : l'email court de confirmation après « I do not wish to continue » (une fois, sans lien d'arrêt). */
 async function confirmerArret(supabase: Supabase, posterId: string) {
   if (await reglageTexte(supabase, "ruul_emails_v2") !== "on") return;
-  const { data: p } = await supabase.from("profiles").select("prenom, ruul_email, email_perso, email").eq("id", posterId).maybeSingle();
+  const { data: p } = await supabase.from("profiles").select("prenom, ruul_email, email_perso, email, canal_paie").eq("id", posterId).maybeSingle();
   const to = p?.ruul_email || p?.email_perso;
   if (!to) return;
   const m = emailParcours("arret", {
     prenom: p?.prenom ?? null, login: p?.email ?? null, motDePasse: "", dashboard: URL_DASHBOARD_OS, handle: null, slack: "",
     cohorte_lundi: null, ruul_email: p?.ruul_email ?? null, abonnements: null,
+    // 03/12 : un posteur Mellow : « still paid through Mellow ».
+    plateforme: p?.canal_paie === "mellow" ? "mellow" : "ruul",
   }, URL_DASHBOARD_OS);
   const r = await emailTraduit(supabase, posterId, { objet: m.objet, corps: m.corps, bouton: null, lienStop: URL_DASHBOARD_OS, sansPied: true, titre: "Vik Studios" }, [p?.prenom]);
   const env = await envoyerEmail(to, r.objet, r.html, r.texte, URL_DASHBOARD_OS, ["ruul", "parcours", "arret"]);

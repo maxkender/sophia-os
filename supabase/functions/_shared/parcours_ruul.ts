@@ -7,8 +7,18 @@
  * Règles : une seule relance par étape (sauf Ruul) ; jamais 2 emails le même jour (heure de Paris) ;
  * STOP / « I do not wish to continue » toujours respectés. Tous les textes en anglais, simples.
  * Les emails A/B (« Invited » / « Active » dans Ruul) restent envoyés par l'import Ruul.
+ *
+ * 03/12 (Max) : LE MÊME parcours pour les recrues payées par Mellow (canal_paie = 'mellow' ; Ruul reste pour les
+ * posteurs US). Paramètre « plateforme » de l'état (EtatParcours.plateforme, lu par mellow_parcours_etat, 0930) :
+ * mêmes étapes (bienvenue, jamais connecté, TikTok, warm-up, Slack, report, « you start tomorrow », désactivation),
+ * mêmes règles (un email par jour, STOP, fenêtre 9 h–20 h), mais l'étape de paie est Mellow : le bloc Mellow dans la
+ * bienvenue, la relance « mellow » (étape lue dans mellow_posteurs, tous les 2 jours, 7 au plus en comptant les
+ * relances de la fonction mellow, puis une carte « Mellow jamais fini »), le samedi avant lundi, et aucun mot de Ruul.
+ * Sans plateforme (ou « ruul ») : rien ne change.
  */
 import { ajouterJours, dateAnglaise, partiesLocales } from "./relances.ts";
+import { etapeMellow, type EtapeMellow, LIEN_MELLOW, type SuiviMellow, TEXTES_MELLOW, texteEtapeMellow, texteNumeroFiscal, verificationNecessaire } from "./mellow_bot.ts";
+import { DELAI_APRES_INVITATION_H, emailRelanceMellow, MAX_RELANCES_MELLOW } from "./parcours_mellow.ts";
 
 const H = 3_600_000;
 const JOUR = 24 * H;
@@ -140,7 +150,17 @@ export interface EtatParcours {
   identite_refus?: number;
   /** 17/11 : le statut lu par l'API Ruul (READY = payable : plus de relance Ruul). */
   ruul_onboarding?: string | null;
+  /** 03/12 : la plateforme de paie du parcours (absente = Ruul). */
+  plateforme?: Plateforme;
+  /** Mellow : l'avancée dans Mellow (mellow_posteurs ; null = pas encore invité ni suivi). */
+  mellow?: SuiviMellow | null;
+  /** Mellow : le pays (hub_posteurs.pays_code), pour le numéro fiscal et la vérification d'identité. */
+  pays?: string | null;
+  /** Mellow : passé par Ruul avant (les excuses pour le changement, une fois) ; une nouvelle recrue n'en reçoit pas. */
+  vient_de_ruul?: boolean;
 }
+
+export type Plateforme = "ruul" | "mellow";
 
 export type TypeParcours =
   | "bienvenue" | "demain" | "report" | "desactivation" | "jamais_connecte" | "tiktok" | "warmup" | "slack" | "ruul" | "carte_ruul"
@@ -149,7 +169,12 @@ export type TypeParcours =
   // Point 4 : la vérification d'identité Ruul refusée (1re fois : refaire ; 2e : fin de collaboration).
   | "identite_refusee" | "identite_fin"
   // 13/11 (Max) : le samedi, « Invited » qui a posté : finir Ruul avant lundi pour être payé cette semaine.
-  | "samedi_ruul";
+  | "samedi_ruul"
+  // 03/12 : l'étape de paie des posteurs Mellow (relance, carte « Mellow jamais fini », samedi avant lundi).
+  | "mellow" | "carte_mellow" | "samedi_mellow";
+
+/** Les types qui sont un email (les cartes « jamais fini » n'en sont pas). */
+export type TypeEmailParcours = Exclude<TypeParcours, "carte_ruul" | "carte_mellow">;
 
 export interface Decision {
   type: TypeParcours;
@@ -181,7 +206,7 @@ function envoye(e: EtatParcours, cle: string): boolean {
 /** Un email est-il déjà parti aujourd'hui (Paris) : un email du parcours ou un email A/B ? */
 export function emailAujourdhui(e: EtatParcours, maintenant: Date): boolean {
   const auj = partiesLocales(maintenant, PARIS).date;
-  const dates = [...e.envois.filter((x) => x.ok && x.type !== "carte_ruul").map((x) => x.at), e.ruul_email_a_at, e.ruul_email_b_at]
+  const dates = [...e.envois.filter((x) => x.ok && x.type !== "carte_ruul" && x.type !== "carte_mellow").map((x) => x.at), e.ruul_email_a_at, e.ruul_email_b_at]
     .filter((x): x is string => !!x);
   return dates.some((d) => partiesLocales(new Date(d), PARIS).date === auj);
 }
@@ -203,7 +228,7 @@ export function etatRuul(e: EtatParcours): { n: number; depuis: string | null } 
  * (dimanche 20 h → minuit) et la carte « Ruul jamais fini » (pas un email).
  */
 export function dansFenetre(maintenant: Date, type: TypeParcours): boolean {
-  if (type === "carte_ruul" || type === "demain") return true;
+  if (type === "carte_ruul" || type === "carte_mellow" || type === "demain") return true;
   const h = partiesLocales(maintenant, PARIS).heure;
   return h >= 9 && h < 20;
 }
@@ -214,7 +239,77 @@ export function dansFenetre(maintenant: Date, type: TypeParcours): boolean {
  * (invite_a, invite_b, samedi_ruul, ruul_N), TikTok, warm-up, Slack, « you start tomorrow ». Le reste ne change pas
  * (bienvenue — notée par Join quand il l'envoie —, jamais connecté, report, désactivation, identité refusée).
  */
-export const TYPES_VOIX_JOIN: readonly TypeParcours[] = ["invite_a", "invite_b", "samedi_ruul", "demain", "tiktok", "warmup", "slack", "ruul"];
+export const TYPES_VOIX_JOIN: readonly TypeParcours[] = [
+  "invite_a", "invite_b", "samedi_ruul", "demain", "tiktok", "warmup", "slack", "ruul",
+  // 03/12 : l'étape de paie Mellow de la checklist de Join (join_etapes « mellow »).
+  "mellow", "samedi_mellow",
+];
+
+/** Mellow : l'étape qui manque (dans l'ordre de Mellow ; la vérification seulement si le pays l'exige). */
+export function etapeMellowParcours(e: EtatParcours): EtapeMellow {
+  return etapeMellow(e.mellow ?? null, e.pays ?? null);
+}
+
+/** Mellow : invité et pas encore prêt (le seul cas où l'on relance). */
+export function mellowEnCours(e: EtatParcours): boolean {
+  const x = etapeMellowParcours(e);
+  return x !== "pas_invite" && x !== "pret";
+}
+
+/**
+ * Mellow : les relances déjà parties, celles du parcours (« mellow ») ET celles de la fonction mellow (action
+ * « relances », journal mellow_relances, lues par mellow_parcours_etat comme « mellow_relance ») : 7 au plus en tout.
+ * La date de la dernière, sinon celle de l'invitation sur Mellow.
+ */
+export function etatMellow(e: EtatParcours): { n: number; depuis: string | null } {
+  const r = e.envois.filter((x) => x.ok && (x.type === "mellow" || x.type === "mellow_relance")).sort((a, b) => a.at.localeCompare(b.at));
+  return { n: r.length, depuis: r.at(-1)?.at ?? e.mellow?.invite_at ?? null };
+}
+
+/** Une ligne de mellow_parcours_etat (0930), telle que la base la rend. */
+export type LigneParcoursMellow = EtatParcours & {
+  mellow_email?: string | null; mellow_invite_at?: string | null; mellow_inscrit?: boolean | null;
+  mellow_profil_complet?: boolean | null; mellow_verifie?: boolean | null; mellow_pret?: boolean | null;
+};
+
+/**
+ * 03/12 : une ligne de mellow_parcours_etat → l'état du moteur. Les colonnes Ruul (statut, compte, A/B) y sont toujours
+ * nulles : le moteur ne les lit jamais pour un posteur Mellow. Pas de ligne mellow_posteurs : mellow = null (pas invité).
+ */
+export function etatDepuisLigneMellow(l: LigneParcoursMellow): EtatParcours {
+  const { mellow_email, mellow_invite_at, mellow_inscrit, mellow_profil_complet, mellow_verifie, mellow_pret, ...e } = l;
+  const suivi = !!mellow_email || !!mellow_invite_at;
+  return {
+    ...e, plateforme: "mellow", pays: e.pays ? String(e.pays).toUpperCase() : null, vient_de_ruul: e.vient_de_ruul === true,
+    mellow: suivi
+      ? {
+        email: mellow_email ?? null, invite_at: mellow_invite_at ?? null, inscrit: mellow_inscrit === true,
+        profil_complet: mellow_profil_complet === true, verifie: mellow_verifie === true, pret: mellow_pret === true,
+      }
+      : null,
+  };
+}
+
+const H_MS = 3_600_000;
+
+/** Mellow : la carte « Mellow jamais fini » (pas un email), 2 jours après la 7e relance. */
+function carteMellow(e: EtatParcours, t: number): Decision | null {
+  if (!mellowEnCours(e)) return null;
+  const m = etatMellow(e);
+  if (m.n >= MAX_RELANCES_MELLOW && m.depuis && t - new Date(m.depuis).getTime() >= 2 * JOUR && !envoye(e, "carte_mellow")) {
+    return { type: "carte_mellow", cle: "carte_mellow" };
+  }
+  return null;
+}
+
+/** Mellow : la relance de l'étape Mellow (la 1re au plus tôt 20 h après l'invitation, puis tous les 2 jours). */
+function relanceMellow(e: EtatParcours, t: number, joinParle: (type: TypeParcours) => boolean): Decision | null {
+  if (!mellowEnCours(e) || joinParle("mellow")) return null;
+  const m = etatMellow(e);
+  if (m.n >= MAX_RELANCES_MELLOW || !m.depuis) return null;
+  const attente = m.n === 0 ? DELAI_APRES_INVITATION_H * H_MS : 2 * JOUR;
+  return t - new Date(m.depuis).getTime() >= attente ? { type: "mellow", cle: `mellow_${m.n + 1}` } : null;
+}
 
 export function prochainEnvoi(
   e: EtatParcours, maintenant: Date, o: { bienvenue: boolean; bienvenueDepuis?: string | null; v2?: boolean; voixJoin?: boolean },
@@ -225,32 +320,51 @@ export function prochainEnvoi(
   const t = maintenant.getTime();
   const p = partiesLocales(maintenant, PARIS);
 
+  // 03/12 : un posteur Mellow : l'étape de paie est Mellow (jamais un email Ruul).
+  const mellow = e.plateforme === "mellow";
+
   // La carte « Ruul jamais fini » n'est pas un email : elle passe même un jour où un email est parti.
   const ruul = etatRuul(e);
   // 13/11 (règle Ruul) : « Active » dans Ruul = payable le lundi : plus de relance « Ruul pas prêt ».
-  const ruulEnCours = !ruulPret(e) && e.ruul_compte !== "active" && (!!e.ruul_email_a_at || !!e.ruul_email_b_at);
+  const ruulEnCours = !mellow && !ruulPret(e) && e.ruul_compte !== "active" && (!!e.ruul_email_a_at || !!e.ruul_email_b_at);
   if (ruulEnCours && ruul.n >= RUUL_MAX && ruul.depuis && t - new Date(ruul.depuis).getTime() >= 2 * JOUR && !envoye(e, "carte_ruul")) {
     return { type: "carte_ruul", cle: "carte_ruul" };
   }
+  const carte = mellow ? carteMellow(e, t) : null;
+  if (carte) return carte;
   if (emailAujourdhui(e, maintenant)) return null;
 
   if (o.bienvenue && o.bienvenueDepuis && e.cree_at >= o.bienvenueDepuis && !envoye(e, "bienvenue")) {
     return { type: "bienvenue", cle: "bienvenue" };
   }
-  // 0698 : identité refusée par Ruul. 21/11 (Max) : 2e refus : on propose Upwork (lien de profil attendu).
-  if (o.v2 && e.identite === "declined") {
-    if ((e.identite_refus ?? 0) >= 2 && !envoye(e, "identite_fin")) return { type: "identite_fin", cle: "identite_fin" };
-    if ((e.identite_refus ?? 0) === 1 && !envoye(e, "identite_refus_1")) return { type: "identite_refusee", cle: "identite_refus_1" };
-  }
-  // v2 : l'email A (« Invited » dans Ruul) ou B (« Active »), une fois chacun, par ce moteur (plus par `envoyer`).
-  if (o.v2 && !ruulPret(e) && !joinParle("invite_a")) {
-    if (e.ruul_compte === "invited" && !e.ruul_email_a_at && !e.ruul_email_b_at) return { type: "invite_a", cle: "invite_a" };
-    if (e.ruul_compte === "active" && !e.ruul_email_b_at) return { type: "invite_b", cle: "invite_b" };
-  }
-  // 13/11 (Max) : le samedi (Paris), un « Invited » qui a posté : une relance spéciale, une fois par samedi.
-  if (o.v2 && e.ruul_compte === "invited" && e.posts > 0 && p.isoJour === 6 && !joinParle("samedi_ruul")) {
-    const cle = `samedi_ruul:${p.date}`;
-    if (!envoye(e, cle)) return { type: "samedi_ruul", cle };
+  // La relance de paie : Ruul pas prêt (tous les 2 jours, 6 au plus) ou l'étape Mellow (tous les 2 jours, 7 au plus).
+  const relancePaie = (): Decision | null => {
+    if (mellow) return relanceMellow(e, t, joinParle);
+    return ruulEnCours && !joinParle("ruul") && ruul.n < RUUL_MAX && ruul.depuis && t - new Date(ruul.depuis).getTime() >= 2 * JOUR
+      ? { type: "ruul", cle: `ruul_${ruul.n + 1}` } : null;
+  };
+  if (mellow) {
+    // Le samedi (Paris), invité sur Mellow, pas prêt et déjà posté : finir Mellow avant lundi (une fois par samedi).
+    if (o.v2 && mellowEnCours(e) && e.posts > 0 && p.isoJour === 6 && !joinParle("samedi_mellow")) {
+      const cle = `samedi_mellow:${p.date}`;
+      if (!envoye(e, cle)) return { type: "samedi_mellow", cle };
+    }
+  } else {
+    // 0698 : identité refusée par Ruul. 21/11 (Max) : 2e refus : on propose Upwork (lien de profil attendu).
+    if (o.v2 && e.identite === "declined") {
+      if ((e.identite_refus ?? 0) >= 2 && !envoye(e, "identite_fin")) return { type: "identite_fin", cle: "identite_fin" };
+      if ((e.identite_refus ?? 0) === 1 && !envoye(e, "identite_refus_1")) return { type: "identite_refusee", cle: "identite_refus_1" };
+    }
+    // v2 : l'email A (« Invited » dans Ruul) ou B (« Active »), une fois chacun, par ce moteur (plus par `envoyer`).
+    if (o.v2 && !ruulPret(e) && !joinParle("invite_a")) {
+      if (e.ruul_compte === "invited" && !e.ruul_email_a_at && !e.ruul_email_b_at) return { type: "invite_a", cle: "invite_a" };
+      if (e.ruul_compte === "active" && !e.ruul_email_b_at) return { type: "invite_b", cle: "invite_b" };
+    }
+    // 13/11 (Max) : le samedi (Paris), un « Invited » qui a posté : une relance spéciale, une fois par samedi.
+    if (o.v2 && e.ruul_compte === "invited" && e.posts > 0 && p.isoJour === 6 && !joinParle("samedi_ruul")) {
+      const cle = `samedi_ruul:${p.date}`;
+      if (!envoye(e, cle)) return { type: "samedi_ruul", cle };
+    }
   }
 
   // Dimanche 20 h → minuit : « you start tomorrow » à qui est prêt pour le lendemain.
@@ -266,8 +380,7 @@ export function prochainEnvoi(
   if (inactif14(e, maintenant)) return { type: "desactivation", cle: "desactivation" };
 
   // Les relances d'étape ne concernent qu'un posteur qui a un lundi de début (pas les anciens sans cohorte).
-  if (!e.cohorte_lundi) return ruulEnCours && !joinParle("ruul") && ruul.n < RUUL_MAX && ruul.depuis && t - new Date(ruul.depuis).getTime() >= 2 * JOUR
-    ? { type: "ruul", cle: `ruul_${ruul.n + 1}` } : null;
+  if (!e.cohorte_lundi) return relancePaie();
   const cree = new Date(e.cree_at).getTime();
   if (!e.premiere_connexion_at) {
     if (t - cree >= JOUR && !envoye(e, "jamais_connecte")) return { type: "jamais_connecte", cle: "jamais_connecte" };
@@ -280,10 +393,7 @@ export function prochainEnvoi(
     }
     if (!e.slack_user_id && t - co >= 2 * JOUR && !envoye(e, "slack") && !joinParle("slack")) return { type: "slack", cle: "slack" };
   }
-  if (ruulEnCours && !joinParle("ruul") && ruul.n < RUUL_MAX && ruul.depuis && t - new Date(ruul.depuis).getTime() >= 2 * JOUR) {
-    return { type: "ruul", cle: `ruul_${ruul.n + 1}` };
-  }
-  return null;
+  return relancePaie();
 }
 
 // ---------------------------------------------------------------------------
@@ -311,6 +421,11 @@ export interface DonneesEmail {
   numero?: number;
   /** report : ce qui est déjà fait (sa checklist personnelle). */
   faites?: { connexion: boolean; tiktok: boolean; warmup: boolean; slack: boolean };
+  /** 03/12 : la plateforme de paie (absente = Ruul) ; Mellow : son avancée, son pays, passé par Ruul ou non. */
+  plateforme?: Plateforme;
+  mellow?: SuiviMellow | null;
+  pays?: string | null;
+  vient_de_ruul?: boolean;
 }
 
 export interface Email {
@@ -342,11 +457,88 @@ function acces(d: DonneesEmail): string {
   ].join("\n");
 }
 
+// ---------------------------------------------------------------------------
+// 03/12 : l'étape de paie Mellow (faits : help.mellow.io + API Mellow, lus le 03/12 ; voir mellow_bot.ts)
+// ---------------------------------------------------------------------------
+
+/** Mellow paie chaque lundi : pas de minimum ni de rythme « toutes les N semaines » comme Ruul. */
+export const PAIE_MELLOW = TEXTES_MELLOW.paie;
+
+/** L'étape Mellow qui manque, pour un email. */
+function etapeMellowEmail(d: DonneesEmail): EtapeMellow {
+  return etapeMellow(d.mellow ?? null, d.pays ?? null);
+}
+
+/** « Your next step: … » (la phrase de mellow_bot.ts, avec une majuscule). */
+function prochaineEtapeMellow(d: DonneesEmail): string {
+  const t = texteEtapeMellow(d.mellow ?? null, d.pays ?? null);
+  return `${t.charAt(0).toUpperCase()}${t.slice(1)}`;
+}
+
+/** Le guide Mellow pas à pas (bienvenue) : le parcours tel que Mellow le montre, la vérification seulement si besoin. */
+export function guideMellow(d: DonneesEmail): string[] {
+  const email = d.mellow?.email ?? d.ruul_email;
+  const verif = verificationNecessaire(d.pays);
+  return [
+    `1. Open the invitation email from Mellow (about joining Vik Studios)${email ? `, sent to ${email}` : ""}, and click the link. Keep the email address that's already filled in: don't change it, otherwise we can't pay you. No email? Check your spam folder first; still nothing, tell us (Help in your dashboard) and we'll send it again.`,
+    "2. Create your account: your first and last name exactly as on your ID, a password (8+ characters with an uppercase letter, a number and a special character like ! or ?), then the 6-digit code Mellow sends you by email.",
+    `3. Complete your profile (Tasks tab → « Complete Sign Up »): date of birth, citizenship, phone number with the SMS code, your country of tax residence and tax number, and your home address. ${texteNumeroFiscal(d.pays)}`,
+    ...(verif ? ["4. Verify your identity (Profile → « Get verified »): a photo of your original ID with the 4 corners visible, a short video selfie and a proof of address less than 6 months old. About 20 minutes, without a VPN."] : []),
+    `${verif ? 5 : 4}. Add your card (Finances): a Visa or Mastercard debit card in EUR or USD. Maestro, UnionPay, Payoneer cards and US-issued cards aren't accepted.`,
+  ];
+}
+
+/** Le bloc Mellow de la bienvenue (à la place du bloc Ruul). */
+export function blocMellow(d: DonneesEmail, avant: string | null): string {
+  const etape = etapeMellowEmail(d);
+  if (etape === "pret") return ["Your Mellow account is ready: nothing to do to get paid.", PAIE_MELLOW].join("\n");
+  return [
+    "Set up Mellow — required to get paid (about 10 minutes)",
+    ...(avant ? [`Best done before ${avant}, so your first payment isn't delayed.`] : []),
+    "You don't need Mellow to start posting — it's only to get paid.",
+    etape === "pas_invite" ? "You'll receive an invitation email from Mellow in the next few days. Then:" : "How to set it up:",
+    ...guideMellow(d),
+    "",
+    `How you get paid: ${PAIE_MELLOW}`,
+    TEXTES_MELLOW.ligne_support,
+    "Tell us (Help in your dashboard) only if Mellow refuses your email or says it already exists, or if you got no invitation after checking your spam.",
+  ].join("\n");
+}
+
+/** Le bouton Mellow (seulement une fois invité : avant, le lien ne mène à aucune invitation). */
+export function boutonMellow(d: DonneesEmail): { texte: string; lien: string } | undefined {
+  const etape = etapeMellowEmail(d);
+  return etape === "pas_invite" || etape === "pret" ? undefined : { texte: "Open Mellow", lien: LIEN_MELLOW };
+}
+
+/** Le bloc de paie d'un email (Ruul ou Mellow) et son bouton. */
+function blocPaie(d: DonneesEmail, avant: string | null): string {
+  return d.plateforme === "mellow" ? blocMellow(d, avant) : blocRuul(d, avant);
+}
+function boutonPaie(d: DonneesEmail): { texte: string; lien: string } | undefined {
+  return d.plateforme === "mellow" ? boutonMellow(d) : boutonRuul(d);
+}
+
+/**
+ * La relance Mellow du parcours : le texte de parcours_mellow.ts (le même que l'action « relances » de la fonction
+ * mellow), les excuses pour le changement seulement à qui vient de Ruul et seulement la 1re fois.
+ */
+export function emailRelanceMellowParcours(d: DonneesEmail): Email {
+  const numero = d.numero ?? 1;
+  const m = emailRelanceMellow({ ...(d.mellow ?? {}), prenom: d.prenom, pays: d.pays ?? null }, numero, { excuses: d.vient_de_ruul === true && numero <= 1 });
+  return {
+    objet: m.objet,
+    corps: [m.corps, ...(d.vient_de_ruul ? [] : ["You don't need Mellow to start posting — it's only to get paid."])].join("\n\n"),
+    bouton: boutonMellow(d),
+  };
+}
+
 /** Le texte d'un email du parcours (le pied « Help » et « I do not wish to continue » sont ajoutés au rendu). */
-export function emailParcours(type: Exclude<TypeParcours, "carte_ruul">, d: DonneesEmail, lienPret: string): Email {
+export function emailParcours(type: TypeEmailParcours, d: DonneesEmail, lienPret: string): Email {
   const lundi = d.cohorte_lundi;
   const debut = lundi ? jourLundi(lundi) : "your start Monday";
   const avant = lundi ? echeance(lundi) : "Sunday at midnight (Paris time)";
+  const mellow = d.plateforme === "mellow";
   switch (type) {
     case "bienvenue":
       return {
@@ -358,9 +550,9 @@ export function emailParcours(type: Exclude<TypeParcours, "carte_ruul">, d: Donn
           acces(d),
           `Before ${avant}:\n1. Log in to your dashboard.\n2. Create your TikTok account with the exact name above.\n3. Click « Start warmup » on your dashboard, follow at least 5 accounts and use TikTok normally.\n4. Join Slack.`,
           PHRASE_QUESTION_OS,
-          blocRuul(d, avant),
+          blocPaie(d, avant),
         ].join("\n\n"),
-        bouton: boutonRuul(d),
+        bouton: boutonPaie(d),
       };
     case "jamais_connecte":
       return {
@@ -435,7 +627,9 @@ export function emailParcours(type: Exclude<TypeParcours, "carte_ruul">, d: Donn
       return {
         objet: "Reminder: you start posting tomorrow",
         corps: [bonjour(d), "You start posting tomorrow. Here's how it works:",
-          "- Your posts are on your dashboard from Monday morning.\n- 2 slideshows a day, 7 days a week.\n- Keep at least 5 follows and keep using TikTok normally.\n- Paste the link of each post on your dashboard.\n- You're paid as soon as your validated weeks add up to our payment provider's 50 € minimum: your dashboard shows the date.",
+          `- Your posts are on your dashboard from Monday morning.\n- 2 slideshows a day, 7 days a week.\n- Keep at least 5 follows and keep using TikTok normally.\n- Paste the link of each post on your dashboard.\n- ${mellow
+            ? "You're paid every Monday via Mellow for the week that just ended."
+            : "You're paid as soon as your validated weeks add up to our payment provider's 50 € minimum: your dashboard shows the date."}`,
           `Dashboard: ${d.dashboard}`].join("\n\n"),
       };
     case "invite_a":
@@ -493,7 +687,20 @@ export function emailParcours(type: Exclude<TypeParcours, "carte_ruul">, d: Donn
         objet: "You've stopped working with Vik Studios",
         corps: [bonjour(d),
           "As you asked, your access is closed and you won't receive any more emails from us.",
-          "Your validated weeks that aren't paid yet are still paid through Ruul. Thank you for your time with us."].join("\n\n"),
+          `Your validated weeks that aren't paid yet are still paid through ${mellow ? "Mellow" : "Ruul"}. Thank you for your time with us.`].join("\n\n"),
+      };
+    // 03/12 : l'étape de paie Mellow (posteurs Mellow seulement).
+    case "mellow":
+      return emailRelanceMellowParcours(d);
+    case "samedi_mellow":
+      return {
+        objet: "Finish your Mellow account so we can pay you",
+        corps: [bonjour(d),
+          "Finish your Mellow account before Monday so your next payment isn't held.",
+          `Your next step: ${prochaineEtapeMellow(d)}`,
+          "If it's not done by Monday, your pay isn't lost: the weeks you've already done are kept and paid on Mellow once your account is ready.",
+          TEXTES_MELLOW.ligne_support].join("\n\n"),
+        bouton: boutonMellow(d),
       };
     case "desactivation":
       return {
@@ -525,6 +732,10 @@ const LIBELLES_ENVOIS: Record<string, string> = {
   samedi_ruul: "Ruul avant lundi (samedi)",
   // 25/11 : les rappels de la checklist de Join (notés ici : un seul email par jour pour les deux).
   join_rappel: "rappel Join",
+  // 03/12 : le parcours des posteurs Mellow.
+  mellow: "Mellow pas prêt",
+  carte_mellow: "carte Mellow jamais fini",
+  samedi_mellow: "Mellow avant lundi (samedi)",
 };
 
 export interface PointSoirRuul {

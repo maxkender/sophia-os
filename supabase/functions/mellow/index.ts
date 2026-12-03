@@ -27,6 +27,8 @@
  *       (parcours_mellow.ts) : une par jour au plus, 7 au plus, jamais à qui est en STOP / ne plus contacter. Sans
  *       executer : aperçu seulement (rien n'est envoyé ni écrit, pas de traduction). Les posteurs Ruul (US) gardent
  *       leurs relances Ruul (fonction ruul), qui ne visent que canal_paie = 'ruul'.
+ *       03/12 : quand le parcours Mellow est allumé (reglages.mellow_parcours = "on" ; fonction ruul, action « parcours »,
+ *       0930), cette action ne fait plus rien : le parcours relance l'étape Mellow (une seule voix par posteur).
  *
  * Les identifiants (MELLOW_USERNAME, MELLOW_PASSWORD) et le jeton ne sortent jamais d'ici.
  */
@@ -250,6 +252,10 @@ async function parLots<T>(ids: string[], lire: (lot: string[]) => PromiseLike<{ 
 async function relances(corps: Record<string, unknown>) {
   const executer = corps.executer === true;
   const maintenant = new Date();
+  // 03/12 (une seule voix) : parcours Mellow allumé (reglages.mellow_parcours, fonction ruul, action « parcours ») : c'est
+  // lui qui relance l'étape Mellow (il compte aussi les relances déjà parties d'ici). Rien ne part d'ici.
+  const { data: rp } = await supabase.from("reglages").select("valeur").eq("cle", "mellow_parcours").maybeSingle();
+  if (rp?.valeur === "on") return { ok: true, ignore: "parcours Mellow allumé (reglages.mellow_parcours) : les relances Mellow partent du parcours" };
   if (executer) {
     if (await bloquer(supabase, { fonction: "mellow", action: "relances" })) return { ok: false, error: PAUSE };
     if (!dansFenetreMellow(maintenant)) return { ok: false, error: "hors de la fenêtre 9 h–20 h (Paris) : rien n'est parti" };

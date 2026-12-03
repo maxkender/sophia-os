@@ -1793,7 +1793,7 @@ export const en = {
       onboardingNote:
         "The flow is in English only for now. Video creators (pod 3) keep their own screen and never see it.",
       onboardingNoteRuul:
-        "Ruul cohort: the Questions & Slack (#ruul-posters) and Payments (Ruul invitation) screens change, and « Your first week » adds the Ruul step and the first payment; the rest is the same. The address shown is an example; the creator sees the one given on the site.",
+        "Ruul cohort: the Questions & Slack (#us-payments) and Payments (Ruul invitation) screens change, and « Your first week » adds the Ruul step and the first payment; the rest is the same. The address shown is an example; the creator sees the one given on the site.",
       completTitre: "Full test (one post per account)",
       completDesc:
         "Simulates the full pipeline on each account: import → cleaning → translation → Sophia. Outputs one test post per account, without assigning or publishing anything.",

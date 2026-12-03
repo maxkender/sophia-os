@@ -40,17 +40,20 @@ describe("ecransPour", () => {
     expect(paie).toContain("minimum of 50 € per payment");
     expect(paie).toContain(REGLE_ARGENT);
     const slack = texte(ecrans, "slack");
-    expect(slack).toContain("#ruul-posters");
+    // 03/12 (option A) : les posteurs Ruul (US) ont #us-payments ; #ruul-posters devient #mellow-posters.
+    expect(slack).toContain("#us-payments");
     expect(slack).toContain("#posting-help");
     expect(slack).not.toMatch(/#ruul-questions|#questions|Lucia/);
   });
 
-  it("03/12 : cohorte payée par Mellow : le salon de paie est #mellow-posters (Ruul US garde #ruul-posters)", () => {
+  it("03/12 : cohorte payée par Mellow : le salon de paie est #mellow-posters ; Ruul (US) : #us-payments", () => {
     const mellow = texte(ecransPour({ cohorteRuul: true, emailRuul: "ana@example.com", paie: "mellow" }), "slack");
     expect(mellow).toContain("#mellow-posters");
     expect(mellow).toContain("#posting-help");
-    expect(mellow).not.toMatch(/#ruul-posters|#upwork-posters/);
-    expect(texte(ecransPour({ cohorteRuul: true, emailRuul: "ana@example.com", paie: "ruul" }), "slack")).toContain("#ruul-posters");
+    expect(mellow).not.toMatch(/#ruul-posters|#us-payments|#upwork-posters/);
+    const us = texte(ecransPour({ cohorteRuul: true, emailRuul: "ana@example.com", paie: "ruul" }), "slack");
+    expect(us).toContain("#us-payments");
+    expect(us).not.toMatch(/#ruul-posters|#mellow-posters/);
     expect(texte(ecransPour({ cohorteRuul: false, emailRuul: null }), "slack")).toContain("#upwork-posters");
   });
 

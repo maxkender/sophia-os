@@ -1,6 +1,6 @@
 import { jetonSlackFaq } from "../_shared/faq_moteur.ts";
 import { ajouterAuSalon, inviterDansSalon } from "../_shared/slack_cohorte.ts";
-import { SALON_PAIE_RUUL_ID, SALON_POSTING_HELP_ID, SALON_UPWORK_ID } from "../_shared/salons_slack.ts";
+import { idSalonUs, REGLAGE_SALON_US, SALON_PAIE_MELLOW_ID, SALON_POSTING_HELP_ID, SALON_UPWORK_ID } from "../_shared/salons_slack.ts";
 import {
   assertAuthorised,
   json,
@@ -10,18 +10,27 @@ import {
 
 // Salon privé de la cohorte Ruul (#ruul-questions). Un renommage dans Slack
 // garde l'id ; un autre salon se règle par le secret, sans redéploiement.
-const SALON_DEFAUT = SALON_PAIE_RUUL_ID;
+// 03/12 : renommé #mellow-posters au lancement (même id) : les nouvelles recrues du site sont payées par Mellow.
+const SALON_DEFAUT = SALON_PAIE_MELLOW_ID;
 // Au-delà, le poster a sans doute rejoint Slack avec une autre adresse que
 // celle du formulaire : le point du matin le signale, on arrête de chercher.
 const FENETRE_JOURS = 30;
 // 0676 : au plus 40 invitations par passage, une toutes les 1,2 s (limite de Slack).
 const MAX_INVITATIONS = 40;
 const PAUSE_MS = 1200;
-// 03/12 : le salon de paie #mellow-posters (ex-#ruul-posters, même id) : posteurs Mellow et Ruul (US).
-const SALON_RUUL = SALON_PAIE_RUUL_ID;
+// 03/12 (option A) : #mellow-posters (ex-#ruul-posters, même id) pour les posteurs Mellow ; les posteurs US payés par
+// Ruul ont #us-payments, dont l'id est dans le réglage us_payments_salon (0936), null tant qu'il n'est pas créé.
+const SALON_MELLOW = SALON_PAIE_MELLOW_ID;
 const SALON_UPWORK = SALON_UPWORK_ID;
-// #mellow-posters (ex-#ruul-posters), #upwork-posters, #posting-help.
-const SALONS_A_COMPTER = [SALON_RUUL, SALON_UPWORK, SALON_POSTING_HELP_ID];
+// #mellow-posters, #upwork-posters, #posting-help (+ #us-payments quand son id est réglé).
+const SALONS_A_COMPTER = [SALON_MELLOW, SALON_UPWORK, SALON_POSTING_HELP_ID];
+
+/** L'id de #us-payments (réglage us_payments_salon) ; null tant que le salon n'est pas créé : rien ne l'utilise. */
+// deno-lint-ignore no-explicit-any
+async function salonUs(supabase: any): Promise<string | null> {
+  const { data } = await supabase.from("reglages").select("valeur").eq("cle", REGLAGE_SALON_US).maybeSingle();
+  return idSalonUs(data?.valeur);
+}
 // Le bot n'est pas membre du salon ou n'a pas le droit : on essaie l'autre bot, sinon on saute le salon.
 const ACCES_REFUSE =
   /channel_not_found|not_in_channel|missing_scope|not_authed|invalid_auth|restricted_action/;
@@ -43,6 +52,8 @@ const ACCES_REFUSE =
  *   (slack_salons_a_faire ; 40 invitations au plus par passage).
  *   0933 (03/12) : et chaque posteur Mellow au Slack relié rejoint #mellow-posters (ex-#ruul-posters, même id)
  *   et #posting-help (réglage mellow_slack_salons).
+ *   0936 (03/12, option A) : un posteur US payé par Ruul rejoint #posting-help et #us-payments, seulement quand l'id
+ *   de #us-payments est réglé (us_payments_salon) ; avant, il n'est ajouté à aucun salon de paie.
  *
  *   {}                → le passage
  *   { apercu: true }  → qui serait cherché, sans appeler Slack ni rien écrire
@@ -87,7 +98,8 @@ Deno.serve(async (request) => {
       .limit(100);
     if (error) throw error;
     // 0592 / 0676 : chaque posteur actif au Slack relié dans le salon de sa plateforme
-    // (Ruul et Mellow : #mellow-posters, ex-#ruul-posters, et #posting-help ; Upwork : #upwork-posters).
+    // (Mellow : #mellow-posters et #posting-help ; Ruul US : #posting-help, + #us-payments quand son id est réglé ;
+    // Upwork : #upwork-posters).
     const { data: salonsAFaire, error: errSalons } = await supabase.rpc(
       "slack_salons_a_faire",
     );
@@ -254,7 +266,8 @@ async function compterSalons(supabase: any, jetons: string[]) {
     ) => [p.slack_user_id, p.canal_paie]),
   );
   const res: Record<string, unknown> = {};
-  for (const salon of SALONS_A_COMPTER) {
+  const us = await salonUs(supabase);
+  for (const salon of us ? [...SALONS_A_COMPTER, us] : SALONS_A_COMPTER) {
     const { membres, erreur } = await membresSalon(salon, jetons);
     const posteurs = membres.filter((m) => parId.has(m));
     res[salon] = erreur ? { erreur } : {
@@ -297,7 +310,8 @@ async function membresSalon(salon: string, jetons: string[]): Promise<{ membres:
 
 /**
  * URGENT 12/11 : posteurs actifs reliés qui sont dans le salon de l'autre plateforme
- * (Upwork dans #mellow-posters, Ruul ou Mellow dans #upwork-posters). Lecture seule, sauf les
+ * (Upwork dans #mellow-posters ; Ruul ou Mellow dans #upwork-posters ; Upwork ou Mellow dans #us-payments quand son id
+ * est réglé). Les posteurs Ruul encore dans #mellow-posters ne sont pas signalés (ils y étaient avant le lancement). Lecture seule, sauf les
  * IDs Slack passés dans `retirer` (retirés du salon croisé, par conversations.kick).
  */
 // deno-lint-ignore no-explicit-any
@@ -313,8 +327,11 @@ export async function salonsCroises(supabase: any, jetons: string[], retirer: st
   );
   const croises: { salon: string; slack_user_id: string; poster_id: string; nom: string; canal_paie: string; retire?: string }[] = [];
   const erreurs: string[] = [];
-  // 03/12 : un posteur Mellow dans #upwork-posters est croisé lui aussi.
-  for (const [salon, interdits] of [[SALON_RUUL, ["upwork"]], [SALON_UPWORK, ["ruul", "mellow"]]] as const) {
+  // 03/12 : un posteur Mellow dans #upwork-posters est croisé lui aussi ; #us-payments seulement quand son id est réglé.
+  const us = await salonUs(supabase);
+  const paires: [string, readonly string[]][] = [[SALON_MELLOW, ["upwork"]], [SALON_UPWORK, ["ruul", "mellow"]]];
+  if (us) paires.push([us, ["upwork", "mellow"]]);
+  for (const [salon, interdits] of paires) {
     const { membres, erreur, jeton } = await membresSalon(salon, jetons);
     if (erreur || !jeton) {
       erreurs.push(`${salon} : ${erreur}`);
@@ -322,7 +339,7 @@ export async function salonsCroises(supabase: any, jetons: string[], retirer: st
     }
     for (const m of membres) {
       const p = parId.get(m);
-      if (!p || !(interdits as readonly string[]).includes(p.canal)) continue;
+      if (!p || !interdits.includes(p.canal)) continue;
       const ligne: (typeof croises)[number] = { salon, slack_user_id: m, poster_id: p.id, nom: p.nom, canal_paie: p.canal };
       if (retirer.includes(m)) {
         const r = await fetch("https://slack.com/api/conversations.kick", {

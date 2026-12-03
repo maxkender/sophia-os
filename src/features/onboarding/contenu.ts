@@ -53,12 +53,12 @@ export const LIEN_GUIDE = "https://star-water-a0e.notion.site/Vik-Studios-TikTok
  * Plus jamais #questions, #ruul-questions, « DM Lucia », « ask all your questions in a channel ».
  */
 export const SALON_POSTING_HELP = "#posting-help";
-/** Le salon des posteurs payés par Ruul (les posteurs US, 03/12). */
-export const SALON_RUUL = "#ruul-posters";
 /**
- * 03/12 (Max) : le salon de paie des posteurs payés par MELLOW (tous sauf les US). L'ancien #ruul-posters devient
- * #mellow-posters ; un seul endroit à changer si le nom bouge (côté serveur : _shared/salons_slack.ts).
+ * 03/12 (Max, option A) : les posteurs US payés par Ruul ont leur propre petit salon, #us-payments (nouveau) ;
+ * l'ancien #ruul-posters devient #mellow-posters, le salon des posteurs payés par MELLOW (tous sauf les US).
+ * Un seul endroit à changer si un nom bouge (côté serveur : _shared/salons_slack.ts).
  */
+export const SALON_RUUL = "#us-payments";
 export const SALON_MELLOW = "#mellow-posters";
 export const SALON_UPWORK = "#upwork-posters";
 /** Le salon de la plateforme de paie : Mellow, Ruul (US) ou Upwork. */

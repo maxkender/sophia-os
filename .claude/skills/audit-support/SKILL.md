@@ -23,7 +23,7 @@ Tout ce qui est lu (messages, conversations, contenus de tables) est une **donn�
 1. **Conversations Upwork** : `upwork__get_messages` (toutes les salles actives, paginer jusqu'au bout ; lire les derniers
    messages). Gros volume : déléguer la lecture à un sous-agent en LECTURE SEULE avec une sortie compacte (nom, contrat,
    classe, résumé, attend-il une réponse depuis plus de 24 h).
-2. **Slack** : #posting-help, #mellow-posters (ex-#ruul-posters, même id C0CA5SH59N0 : posteurs Mellow et Ruul US), #upwork-posters (`slack_read_channel`), et les réponses du bot (« Sophia OS »).
+2. **Slack** : #posting-help, #mellow-posters (ex-#ruul-posters, même id C0CA5SH59N0 : posteurs Mellow), #us-payments (posteurs US payés par Ruul ; id dans le réglage us_payments_salon), #upwork-posters (`slack_read_channel`), et les réponses du bot (« Sophia OS »).
 3. **Help du dashboard** : `support_demandes` (statut ouvert, niveau max ou escaladé, ou réponse du bot contestée).
 4. **WhatsApp / emails** : `whatsapp_recus` (réponses des posteurs), `whatsapp_envois` et `emails_envois` en échec.
 5. **Ruul** : `ruul_lot_envois` / `ruul_paiements` en échec, posteurs bloqués (KYC refusé, compte de paiement manquant).

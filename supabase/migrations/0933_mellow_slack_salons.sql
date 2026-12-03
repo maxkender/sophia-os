@@ -1,5 +1,6 @@
 -- 0933 (03/12, Max) : le salon Slack de paie des posteurs MELLOW. #ruul-posters devient #mellow-posters (Max le renomme
--- dans Slack ; l'id C0CA5SH59N0 ne change pas) ; les posteurs US, payés par Ruul, restent dans ce même salon.
+-- dans Slack au lancement ; l'id C0CA5SH59N0 ne change pas). Les posteurs US payés par Ruul ont leur propre salon,
+-- #us-payments (option A, migration 0936).
 -- Les noms des salons sont dans le code (src/features/onboarding/contenu.ts, supabase/functions/_shared/salons_slack.ts).
 -- AJOUT SEULEMENT, rien n'est envoyé ni modifié dans Slack par cette migration :
 --   1. Réglage mellow_slack_salons (liste d'ids, comme ruul_slack_salons) : #mellow-posters et #posting-help.
@@ -48,7 +49,7 @@ grant execute on function public.slack_salons_a_faire() to service_role;
 
 -- 3. Le bot : le salon de la plateforme d'un posteur Mellow.
 insert into public.support_consignes (texte, actif)
-select $t$[Règle fixe] SLACK, POSTEUR MELLOW (plateforme de paie « Mellow » sur sa fiche) : son salon de plateforme est #mellow-posters (jamais #ruul-posters ni #upwork-posters) ; #posting-help pour les problèmes de posts. Les posteurs Ruul (États-Unis) gardent leur salon.$t$, true
+select $t$[Règle fixe] SLACK, POSTEUR MELLOW (plateforme de paie « Mellow » sur sa fiche) : son salon de plateforme est #mellow-posters (jamais #ruul-posters, #us-payments ni #upwork-posters) ; #posting-help pour les problèmes de posts. Les posteurs payés par Ruul (États-Unis) ont #us-payments.$t$, true
 where not exists (select 1 from public.support_consignes c where c.texte like '[Règle fixe] SLACK, POSTEUR MELLOW%');
 
 insert into public.reponses_officielles (question, reponse, ordre, actif, valide_at, portee, categorie, formulations)

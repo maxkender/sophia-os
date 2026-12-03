@@ -60,7 +60,7 @@ export type Zone = {
   /** `titre` / `item` : garder la casse du texte (un nom d'appli : « Calyra »). */
   casse?: "libre";
   /** Une autre de ses polices : "serif" (le titre de sa couverture), "etiquette" (ses étiquettes noires), "titre" (une pastille en capitales condensées). */
-  police?: "serif" | "etiquette" | "titre" | "playfair" | "playfair-gras" | "playfair-normal" | "italique" | "script" | "nunito";
+  police?: "serif" | "etiquette" | "titre" | "playfair" | "playfair-gras" | "playfair-normal" | "italique" | "script" | "nunito" | "barlow-500" | "barlow-700" | "barlow-800" | "roboto";
   /** L'espacement des lettres, en part de la taille (ses pastilles espacées : 0,12). */
   espace?: number;
   /** Aucun retour à la ligne automatique : seulement les `\n` (ses listes à puces, une ligne par puce). */
@@ -428,7 +428,7 @@ export async function rendreSlide(post: Post, s: Slide, langue: string): Promise
     if (typeof texte !== "string" || !texte.trim()) throw new Error(`${ou} : texte manquant pour la zone ${z.id}`);
     const st = { ...STYLE[z.type], ...(z.pas ? { pas: z.pas } : {}), ...(z.espace !== undefined ? { espace: z.espace } : {}), ...(z.fixe ? { lignes: 20 } : {}), ...(z.min ? { min: z.min } : {}) };
     if (st.majuscules && z.casse !== "libre") texte = texte.toLocaleUpperCase(langue);
-    const AUTRES: Record<string, string> = { serif: POLICE.serif, etiquette: POLICE.etiquette, titre: POLICE.titre, playfair: POLICE.playfair, "playfair-gras": POLICE.playfairGras, "playfair-normal": POLICE.playfairNormal, italique: POLICE.italique, script: POLICE.script, nunito: z.gras ? POLICE.gras : POLICE.texte };
+    const AUTRES: Record<string, string> = { serif: POLICE.serif, etiquette: POLICE.etiquette, titre: POLICE.titre, playfair: POLICE.playfair, "playfair-gras": POLICE.playfairGras, "playfair-normal": POLICE.playfairNormal, italique: POLICE.italique, script: POLICE.script, "barlow-500": POLICE.barlow500, "barlow-700": POLICE.barlow700, "barlow-800": POLICE.barlow800, roboto: POLICE.roboto, nunito: z.gras ? POLICE.gras : POLICE.texte };
     const nomPolice = z.police ? AUTRES[z.police] : z.type === "texte" && z.gras ? POLICE.gras : st.police;
     if (z.type === "pastille") {
       // Sa pastille rose, redessinée à la largeur du texte, calée à gauche.

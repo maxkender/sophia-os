@@ -29,6 +29,11 @@ export const POLICE = {
   playfairNormal: "IK Playfair Display",
   italique: "IK Playfair Display Italic",
   script: "IK Dancing Script",
+  /** Ses semaines au gabarit simple (« WHICH DO YOU PREFER? », 496 k) : Barlow Condensed, Roboto Condensed pour ses puces. */
+  barlow500: "IK Barlow Condensed Medium",
+  barlow700: "IK Barlow Condensed Bold",
+  barlow800: "IK Barlow Condensed ExtraBold",
+  roboto: "IK Roboto Condensed",
 } as const;
 
 const fichiers: Record<string, string> = {
@@ -44,5 +49,9 @@ const fichiers: Record<string, string> = {
   [POLICE.playfairNormal]: "PlayfairDisplay-400.ttf",
   [POLICE.italique]: "PlayfairDisplay-500i.ttf",
   [POLICE.script]: "DancingScript-500.ttf",
+  [POLICE.barlow500]: "BarlowCondensed-500.ttf",
+  [POLICE.barlow700]: "BarlowCondensed-700.ttf",
+  [POLICE.barlow800]: "BarlowCondensed-800.ttf",
+  [POLICE.roboto]: "RobotoCondensed-400.ttf",
 };
 for (const [nom, f] of Object.entries(fichiers)) GlobalFonts.registerFromPath(join(DOSSIER, f), nom);

@@ -627,7 +627,13 @@ export function PageBible() {
         onChoisir={async (carte) => { if (carte) await agirGroupe((ids) => changerCarte(ids, carte), `${nComptes(choisis.length)} rangé(s) sous « ${nomCarte(carte)} ».`); }}
       />
       <DialogueLabel compte={aRanger} cartes={toutes} labels={labelsOs} onFermer={() => setARanger(null)} onChoisir={async (carte) => { if (aRanger) await agir(aRanger, () => changerCarte(aRanger.id, carte)); }} />
-      <DialogueAjout ouvert={ajout} cartes={toutes} labels={labelsOs} onFermer={() => setAjout(false)} onFini={rafraichir} />
+      <DialogueAjout
+        ouvert={ajout} cartes={toutes} labels={labelsOs} onFermer={() => setAjout(false)} onFini={rafraichir}
+        ouEstLaSource={(h) => {
+          const s = sources.find((x) => x.handle === h);
+          return s ? { onglet: VUES.find((v) => v.cle === s.etape)?.libelle ?? s.etape, labels: s.labels.map((l) => l.nom) } : null;
+        }}
+      />
       <DialogueChoixLabel
         cible={propositionARanger ? { handle: propositionARanger.handle, valeur: propositionARanger.sorte === "label" ? valeurDuLabel(propositionARanger.labelId, toutes, labelsOs) : "" } : null}
         titre="Envoyer dans le prochain batch"

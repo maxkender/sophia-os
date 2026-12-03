@@ -46,6 +46,13 @@ export type ContenuEtape = {
   carte?: CarteAppli;
   /** La ligne sous la carte, comme les siennes (« 2–3 hours to learn. », « reason clearly, argue well… »). */
   sous?: string[];
+  /**
+   * Étape sans vidéo (02/12, décision d'Adrien) : quand ni vidéo native ni
+   * vidéo anglaise sous-titrée ne convient. Le titre, `texte` (une ou deux
+   * phrases) et `sous` (le temps qu'il faut), sans carte. Au plus 2 par post.
+   */
+  sansVideo?: boolean;
+  texte?: string[];
 };
 /** La slide de l'appli (Sophia) : son nom, la ligne en dessous, l'icône et sa phrase. */
 export type ContenuApp = { nom: string; sous: string; texte: string[] };
@@ -130,6 +137,8 @@ async function couverture(ctx: ReturnType<ReturnType<typeof createCanvas>["getCo
 
 /** La ligne sous la carte (« 2–3 hours to learn. ») : Inter SemiBold 54 px, 74 px sous la carte, relevée sur ses slides. */
 const SOUS = { taille: 54, pas: 70, ecart: 74 };
+/** Le texte d'une étape sans vidéo, un peu plus grand que la ligne du temps. */
+const TEXTE_SANS_VIDEO = { taille: 60, pas: 80 };
 
 /** Hauteur de la carte d'une appli : icône, nom, puis ses lignes de texte. */
 const hauteurCarteAppli = (c: CarteAppli) => 380 + 64 + 118 + 50 + c.texte.length * 72;
@@ -187,6 +196,11 @@ async function etape(ctx: Ctx, s: Slide, c: ContenuEtape) {
       await carteYoutube(ctx, c.video, BANDEAU.carte);
       return;
     }
+    if (c.sansVideo) {
+      const lignes = [...(c.texte ?? []), ...(c.sous ?? [])];
+      lignesCentrees(ctx, lignes, { y: BANDEAU.carte + 200, police: POLICE.texte, taille: 58, pas: 80, couleur: COULEUR.texte, largeurMax: 960 });
+      return;
+    }
     if (!c.carte || !s.app) throw new Error("une étape montre une vidéo YouTube ou la carte de son appli (`app`)");
     const appli = APPLIS[s.app];
     icone(ctx, await loadImage(join(RACINE, appli.icone)), (L - 380) / 2, BANDEAU.carte + 40, 380);
@@ -198,8 +212,8 @@ async function etape(ctx: Ctx, s: Slide, c: ContenuEtape) {
   const affiche = !!c.tailles?.length;
   const hTitre = affiche ? titreParLignes(ctx, c, 0, false) : mesurerTitre(ctx, c.titre, optTitre).hauteur;
   // Ses « 10/10 Skills » laissent 82 px entre le titre et la carte.
-  const ecart = c.carte ? 70 : affiche ? 82 : 17;
-  const hCarte = c.carte ? hauteurCarteAppli(c.carte) : hauteurCarte;
+  const ecart = c.carte ? 70 : c.sansVideo ? 90 : affiche ? 82 : 17;
+  const hCarte = c.carte ? hauteurCarteAppli(c.carte) : c.sansVideo ? (c.texte?.length ?? 0) * TEXTE_SANS_VIDEO.pas : hauteurCarte;
   const hSous = c.sous?.length ? SOUS.ecart + c.sous.length * SOUS.pas : 0;
   const y0 = Math.round((H - (hTitre + ecart + hCarte + hSous)) / 2 + 24);
   const bas = affiche ? titreParLignes(ctx, c, y0, true) : titreGeant(ctx, c.titre, { ...optTitre, y: y0 }).bas;
@@ -207,6 +221,12 @@ async function etape(ctx: Ctx, s: Slide, c: ContenuEtape) {
   if (c.video) {
     const bas = await carteYoutube(ctx, c.video, yCarte);
     if (c.sous?.length) lignesCentrees(ctx, c.sous, { y: bas + SOUS.ecart + 44, police: POLICE.sous, taille: SOUS.taille, pas: SOUS.pas, couleur: COULEUR.texte, largeurMax: 980 });
+    return;
+  }
+  if (c.sansVideo) {
+    const t = c.texte ?? [];
+    if (t.length) lignesCentrees(ctx, t, { y: yCarte + 44, police: POLICE.texte, taille: TEXTE_SANS_VIDEO.taille, pas: TEXTE_SANS_VIDEO.pas, couleur: COULEUR.texte, largeurMax: 980 });
+    if (c.sous?.length) lignesCentrees(ctx, c.sous, { y: yCarte + t.length * TEXTE_SANS_VIDEO.pas + SOUS.ecart + 44, police: POLICE.sous, taille: SOUS.taille, pas: SOUS.pas, couleur: COULEUR.texte, largeurMax: 980 });
     return;
   }
   if (!c.carte || !s.app) throw new Error("une étape montre une vidéo YouTube ou la carte de son appli (`app`)");

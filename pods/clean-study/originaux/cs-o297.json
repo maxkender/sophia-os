@@ -1,0 +1,57 @@
+{
+  "source_id": "cs-o297",
+  "type_bleo": "declinaison",
+  "parent_contenu_id": "f9896c23-26f4-4489-8ba6-37e5b8876bdb",
+  "titre": "the 3-question rule that fixed how i study #studytok #studytips #studymethod",
+  "musique_titre": "ghostin ariana grande",
+  "musique_url": "https://www.tiktok.com/music/ghostin-ariana-grande-7194159823079246597",
+  "inspirations": [
+    "f9896c23-26f4-4489-8ba6-37e5b8876bdb"
+  ],
+  "notes": "Déclinaison G1 de f9896c23 (notre cs-o136), ligne 10 de la boîte, 2e déclinaison de la famille. Accroche du parent mot pour mot. Trois questions neuves, aucune du parent ni de cs-o136. Angle révision : la culture hors programme. Le label sert Sophia (20/11) : texte de base sans appli, une seule slide avec texte_sophia (« a micro-learning app like the Sophia app », culture générale, jamais de révision), sur un item de pause ou d'habitude, sur une photo sans personne. Angle de placement du label (ROUTINE §1.4, 30/11) appliqué à la slide Sophia. Images de toute la banque, son alterné.",
+  "slides": [
+    {
+      "position": 1,
+      "media_id": "68e43897",
+      "texte_overlay": "the 3-question rule\nthat fixed how i study",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/1.jpg"
+    },
+    {
+      "position": 2,
+      "media_id": "eef281c2",
+      "texte_overlay": "before closing my notes, i answer 3 questions.\nout loud.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/2.jpg"
+    },
+    {
+      "position": 3,
+      "media_id": "c5404422",
+      "texte_overlay": "1. what was the big question of today's lesson?\nnot the details. the question.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/3.jpg"
+    },
+    {
+      "position": 4,
+      "media_id": "4a098034",
+      "texte_overlay": "2. what would i tell a friend who missed it?\nin 30 seconds.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/4.jpg"
+    },
+    {
+      "position": 5,
+      "media_id": "ef525d32",
+      "texte_overlay": "3. what example would i use in a test?\none from class, one of my own.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/5.jpg"
+    },
+    {
+      "position": 6,
+      "media_id": "17e1548f",
+      "texte_overlay": "for question 3, my best examples come from outside the syllabus.\nthose are the ones that stand out.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/6.jpg",
+      "texte_sophia": "for question 3, my best examples come from outside the syllabus,\nfrom courses by university professors\non a micro-learning app like the Sophia app."
+    },
+    {
+      "position": 7,
+      "media_id": "6b346620",
+      "texte_overlay": "3 questions. 5 minutes.\nmy notes finally stick.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/7.jpg"
+    }
+  ]
+}

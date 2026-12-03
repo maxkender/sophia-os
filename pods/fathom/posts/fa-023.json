@@ -22,7 +22,11 @@
   "pl": "5 tematów, w które warto się zagłębić",
   "tr": "İçine dalmaya değer 5 konu",
   "nl": "5 rabbit holes die het waard zijn",
-  "sv": "5 ämnen som är värda att gräva ner sig i"
+  "sv": "5 ämnen som är värda att gräva ner sig i",
+  "hr": "5 tema u koje se isplati zaroniti",
+  "ro": "5 subiecte în care merită să te afunzi",
+  "sl": "5 tem, v katere se splača potopiti",
+  "sr": "5 tema u koje vredi zaroniti"
  },
  "legendes": {
   "en": "5 Rabbit Holes Worth Going Down #rabbithole #learnontiktok #curiosity",
@@ -41,13 +45,17 @@
   "pl": "5 tematów, w które warto się zagłębić #umiejętności #rozwójosobisty #nauka",
   "tr": "İçine dalmaya değer 5 konu #beceriler #kişiselgelişim #öğrenme",
   "nl": "5 rabbit holes die het waard zijn #skills #zelfontwikkeling #leren",
-  "sv": "5 ämnen som är värda att gräva ner sig i #färdigheter #självutveckling #lärande"
+  "sv": "5 ämnen som är värda att gräva ner sig i #färdigheter #självutveckling #lärande",
+  "hr": "5 tema u koje se isplati zaroniti #vještine #osobnirazvoj #učenje",
+  "ro": "5 subiecte în care merită să te afunzi #abilități #dezvoltarepersonală #învățare",
+  "sl": "5 tem, v katere se splača potopiti #veščine #osebnarast #učenje",
+  "sr": "5 tema u koje vredi zaroniti #veštine #ličnirazvoj #učenje"
  },
  "musique": {
   "titre": "audio originale",
   "url": "https://www.tiktok.com/music/audio-originale-7637183379980471062"
  },
- "notes": "Variante de fa-011. cta B. Sophia à l'étape 3 « A NEW RABBIT HOLE EVERY DAY ». Pas d'UnSwipe. Autres sujets (GPS, internet, avion, paradoxe de Fermi), autres vidéos. en, de et pt (Portugal). 29/11 : ajouté en fi et no ; faute de vidéos natives en no, le GPS devient les aurores boréales, internet les trous noirs et le paradoxe de Fermi l’expédition Kon-Tiki 29/11 : ajouté en et et lt ; faute de vidéos natives, les sujets changent : en et le ciel bleu, internet, la turbulence, le cerveau ; en lt l'origine de l'univers, le cerveau, le trou noir et le paradoxe de Fermi. 29/11 : ajouté en cs, hu, pl, tr, nl et sv ; faute de vidéo native sur le paradoxe de Fermi en nl et sv, la dernière étape devient le trou noir.",
+ "notes": "Variante de fa-011. cta B. Sophia à l'étape 3 « A NEW RABBIT HOLE EVERY DAY ». Pas d'UnSwipe. Autres sujets (GPS, internet, avion, paradoxe de Fermi), autres vidéos. en, de et pt (Portugal). 29/11 : ajouté en fi et no ; faute de vidéos natives en no, le GPS devient les aurores boréales, internet les trous noirs et le paradoxe de Fermi l’expédition Kon-Tiki 29/11 : ajouté en et et lt ; faute de vidéos natives, les sujets changent : en et le ciel bleu, internet, la turbulence, le cerveau ; en lt l'origine de l'univers, le cerveau, le trou noir et le paradoxe de Fermi. 29/11 : ajouté en cs, hu, pl, tr, nl et sv ; faute de vidéo native sur le paradoxe de Fermi en nl et sv, la dernière étape devient le trou noir. 03/12 : ajouté en hr, ro, sl, sr (règle du 02/12) ; vidéos natives sauf, en anglais : hr internet; sl GPS, internet, avion, Fermi; sr internet.",
  "slides": [
   {
    "type": "couverture",
@@ -272,6 +280,54 @@
      ],
      "SOM ÄR VÄRDA ATT",
      "GRÄVA NER SIG I"
+    ]
+   },
+   "hr": {
+    "lignes": [
+     [
+      {
+       "t": "5 TEMA",
+       "bronze": true
+      }
+     ],
+     "U KOJE SE ISPLATI",
+     "ZARONITI"
+    ]
+   },
+   "ro": {
+    "lignes": [
+     [
+      {
+       "t": "5 SUBIECTE",
+       "bronze": true
+      }
+     ],
+     "ÎN CARE MERITĂ",
+     "SĂ TE AFUNZI"
+    ]
+   },
+   "sl": {
+    "lignes": [
+     [
+      {
+       "t": "5 TEM",
+       "bronze": true
+      }
+     ],
+     "V KATERE SE SPLAČA",
+     "POTOPITI"
+    ]
+   },
+   "sr": {
+    "lignes": [
+     [
+      {
+       "t": "5 TEMA",
+       "bronze": true
+      }
+     ],
+     "U KOJE VREDI",
+     "ZARONITI"
     ]
    }
   },
@@ -531,6 +587,66 @@
      "duree": "3:02",
      "avatar": "https://yt3.ggpht.com/aOcBZK27lUYn3YERxL01dPAmW5wuARZKtxUFGKAq3O4AUveYM5TMyPTdpahX2rp7ELhUgM3RSA=s176-c-k-c0x00ffffff-no-rj"
     }
+   },
+   "hr": {
+    "titre": [
+     "KAKO GPS ZNA",
+     "GDJE SI"
+    ],
+    "video": {
+     "id": "34PfQ_bJ8ls",
+     "titre": "Kako radi GPS?",
+     "chaine": "Alen Krmpotić",
+     "vues": "1,5 tis. pregleda",
+     "date": "prije 7 godina",
+     "duree": "1:07",
+     "avatar": "https://yt3.ggpht.com/KlPfNvxjZEbwO78of_e9Uh-HYDNQsHkx1bkzYvYV68A0Suc8Q25R1wq51ZrZz6QZe4y8TitA0A=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "ro": {
+    "titre": [
+     "CUM ȘTIE GPS-UL",
+     "UNDE EȘTI"
+    ],
+    "video": {
+     "id": "fStLUHk4ZYk",
+     "titre": "Cum Functioneaza GPS-ul ?",
+     "chaine": "ScinapseRo",
+     "vues": "60 K de vizionări",
+     "date": "acum 12 ani",
+     "duree": "3:14",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_kUCqUMhtGFttyRUdA3BHM7IPdlTtt-FhwQaQmjAolxnSs=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "sl": {
+    "titre": [
+     "KAKO GPS VE,",
+     "KJE SI"
+    ],
+    "video": {
+     "id": "IoRQiNFzT0k",
+     "titre": "How GPS Works",
+     "chaine": "Seeker",
+     "vues": "954 tis. ogledov",
+     "date": "pred 13 leti",
+     "duree": "3:46",
+     "avatar": "https://yt3.ggpht.com/ISrwFFrNnE6f33anVJpM3pKDA9CpPMAXLFW81j8oyTCtUdfdWAqVm8OmIslNDZ3rMNLIw5pp_0Y=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "sr": {
+    "titre": [
+     "KAKO GPS ZNA",
+     "GDE SI"
+    ],
+    "video": {
+     "id": "TNLXSmKYu0M",
+     "titre": "Šta je to GPS i kako zapravo radi? (Vodič kroz satelitsku navigaciju)",
+     "chaine": "TechFokusRS",
+     "vues": "310 pregleda",
+     "date": "pre 8 meseci",
+     "duree": "7.57",
+     "avatar": "https://yt3.ggpht.com/rRqlU3yT0EjQHCvY_HtsmqYLligBb5VMFLOZwqUg9TwdTTtVDqQrU_x1PJIc4ew4h4KfTD8s=s176-c-k-c0x00ffffff-no-rj"
+    }
    }
   },
   {
@@ -789,6 +905,66 @@
      "duree": "8:37",
      "avatar": "https://yt3.ggpht.com/mCTzYbzBphgPJ4-Lhs9fIu9LhGkMJAgXN353dHDmsH5rYIXVB8IZjDDvTjc1zFxpyVBKFlmh0w=s176-c-k-c0x00ffffff-no-rj"
     }
+   },
+   "hr": {
+    "titre": [
+     "KAKO INTERNET",
+     "ZAPRAVO RADI"
+    ],
+    "video": {
+     "id": "x3c1ih2NJEg",
+     "titre": "How does the INTERNET work? | ICT #2",
+     "chaine": "Sabin Civil Engineering",
+     "vues": "9,6 mil. pregleda",
+     "date": "prije 7 godina",
+     "duree": "8:59",
+     "avatar": "https://yt3.ggpht.com/uI3J9rcN5QvBD5rPMj5SaDUp41PIvTergbOWIKam39L7xxpzBT99zqcMiLrJ0qXalORqg0hKjA=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "ro": {
+    "titre": [
+     "CUM FUNCȚIONEAZĂ",
+     "DE FAPT INTERNETUL"
+    ],
+    "video": {
+     "id": "2Qt7X7uTNIc",
+     "titre": "Ce este internetul? - Aventurile lui LittleEdu",
+     "chaine": "Aventurile lui LittleEdu",
+     "vues": "3,8 K de vizionări",
+     "date": "acum 10 luni",
+     "duree": "5:34",
+     "avatar": "https://yt3.ggpht.com/P2s9y9qLeG-B5P-RrVhrCBEfTEhsvbLqC6hZY69miEDl3zSBjEmMbT9BkBXspDooMmVs2BHd5Q=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "sl": {
+    "titre": [
+     "KAKO INTERNET",
+     "V RESNICI DELUJE"
+    ],
+    "video": {
+     "id": "x3c1ih2NJEg",
+     "titre": "How does the INTERNET work? | ICT #2",
+     "chaine": "Sabin Civil Engineering",
+     "vues": "9,6 mio. ogledov",
+     "date": "pred 7 leti",
+     "duree": "8:59",
+     "avatar": "https://yt3.ggpht.com/uI3J9rcN5QvBD5rPMj5SaDUp41PIvTergbOWIKam39L7xxpzBT99zqcMiLrJ0qXalORqg0hKjA=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "sr": {
+    "titre": [
+     "KAKO INTERNET",
+     "ZAPRAVO RADI"
+    ],
+    "video": {
+     "id": "x3c1ih2NJEg",
+     "titre": "How does the INTERNET work? | ICT #2",
+     "chaine": "Sabin Civil Engineering",
+     "vues": "9,6 mil. pregleda",
+     "date": "pre 7 godina",
+     "duree": "8.59",
+     "avatar": "https://yt3.ggpht.com/uI3J9rcN5QvBD5rPMj5SaDUp41PIvTergbOWIKam39L7xxpzBT99zqcMiLrJ0qXalORqg0hKjA=s176-c-k-c0x00ffffff-no-rj"
+    }
    }
   },
   {
@@ -1012,6 +1188,58 @@
      "texte": [
       "5 minuter om dagen",
       "för att kunna lite om allt."
+     ]
+    }
+   },
+   "hr": {
+    "titre": [
+     "NOVA TEMA",
+     "SVAKI DAN"
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "5 minuta dnevno",
+      "da znaš ponešto o svemu."
+     ]
+    }
+   },
+   "ro": {
+    "titre": [
+     "UN SUBIECT NOU",
+     "ÎN FIECARE ZI"
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "5 minute pe zi",
+      "ca să știi câte puțin din toate."
+     ]
+    }
+   },
+   "sl": {
+    "titre": [
+     "NOVA TEMA",
+     "VSAK DAN"
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "5 minut na dan",
+      "da veš malo o vsem."
+     ]
+    }
+   },
+   "sr": {
+    "titre": [
+     "NOVA TEMA",
+     "SVAKI DAN"
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "5 minuta dnevno",
+      "da znaš ponešto o svemu."
      ]
     }
    }
@@ -1272,6 +1500,66 @@
      "duree": "2:00",
      "avatar": "https://yt3.ggpht.com/TnAD2rYnytYbfLySZ9lf4tPxBgk2pA4zxNO53iyGRXEsf1HzHyMgBAWb5enA1Nikdji0YKR-StI=s176-c-k-c0x00ffffff-no-rj"
     }
+   },
+   "hr": {
+    "titre": [
+     "KAKO AVIONI",
+     "ZAPRAVO LETE"
+    ],
+    "video": {
+     "id": "Pr4mMj1kqLU",
+     "titre": "Kako avioni ZAPRAVO lete",
+     "chaine": "Aviation Facts Hrvatski",
+     "vues": "738 pregleda",
+     "date": "prije 9 mjeseci",
+     "duree": "20:14",
+     "avatar": "https://yt3.ggpht.com/6VKkR5nxeeEm6XNTusIAS7beHOdWpsnftbsgA-g5hZeWeVlQkd9ZoZNJDHVYXUj5EQ4F1wW3=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "ro": {
+    "titre": [
+     "CUM ZBOARĂ",
+     "DE FAPT AVIOANELE"
+    ],
+    "video": {
+     "id": "LM2FEaQZuM4",
+     "titre": "Cum zboară avionul?",
+     "chaine": "EU SI LUMEA by Livia Dilă",
+     "vues": "22 K de vizionări",
+     "date": "acum 7 ani",
+     "duree": "3:52",
+     "avatar": "https://yt3.ggpht.com/aEG_dnZEx-d3Z16QFe0-EY-5DZjU6rv9XyOPz1UMFEY4OBz5FMlgZggyVQinZt5jjtb8SSYAZ4Y=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "sl": {
+    "titre": [
+     "KAKO LETALA",
+     "V RESNICI LETIJO"
+    ],
+    "video": {
+     "id": "p4VHMsIuPmk",
+     "titre": "How do airplanes actually fly? - Raymond Adkins",
+     "chaine": "TED-Ed",
+     "vues": "2,5 mio. ogledov",
+     "date": "pred 3 leti",
+     "duree": "5:03",
+     "avatar": "https://yt3.ggpht.com/PKUi-Lc3VFjUfsIhjK3n-FJDNBf-XQLdg4G4bv4fPFF96D3MVnkbub9ePpLoWdmdFgl5I1Zd=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "sr": {
+    "titre": [
+     "KAKO AVIONI",
+     "ZAPRAVO LETE"
+    ],
+    "video": {
+     "id": "9BDsELb8d74",
+     "titre": "5 minuta za fiziku i astronomiju - Kako leti avion",
+     "chaine": "Brainz TV",
+     "vues": "98 hilj. pregleda",
+     "date": "pre 5 godina",
+     "duree": "7.03",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_k2e4hC3nHGVvGYV_MfseuFhznwZO3Exl6UriOuhKGK=s176-c-k-c0x00ffffff-no-rj"
+    }
    }
   },
   {
@@ -1529,6 +1817,66 @@
      "date": "för 3 år sen",
      "duree": "5:41",
      "avatar": "https://yt3.ggpht.com/ytc/AIdro_lXuTvrL7G-6oIROTHMmpz3BucafAHW05UIWwouEf9hBQ=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "hr": {
+    "titre": [
+     "GDJE SU SVI",
+     "IZVANZEMALJCI?"
+    ],
+    "video": {
+     "id": "cQrzCqy1eIo",
+     "titre": "Fermijev paradoks danas",
+     "chaine": "Knjižnice grada Zagreba",
+     "vues": "25 tis. pregleda",
+     "date": "prije 7 godina",
+     "duree": "1:55:54",
+     "avatar": "https://yt3.ggpht.com/EpUnbQzvIgFotZblk7N8w446w8JFu6vsl9uYrv9mVPCWxTp9DIWI9IGgWS6UBPNW0zo-7nNT=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "ro": {
+    "titre": [
+     "UNDE SUNT",
+     "TOȚI EXTRATEREȘTRII?"
+    ],
+    "video": {
+     "id": "Q-BjqPPER5c",
+     "titre": "Paradoxul lui Fermi. Unde sunt extratreștrii?",
+     "chaine": "Cristian Presură - Fizica Povestită",
+     "vues": "123 K de vizionări",
+     "date": "acum 6 ani",
+     "duree": "10:57",
+     "avatar": "https://yt3.ggpht.com/CWUC8nq06mg1LTpXJw4U_idxkbABOeR2cX_DqYlt2KHqmQIKjAlJEp5nI5ahQWKlgAkihAss=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "sl": {
+    "titre": [
+     "KJE SO VSI",
+     "VESOLJCI?"
+    ],
+    "video": {
+     "id": "sNhhvQGsMEc",
+     "titre": "Fermijev paradoks - Kje so vsi vesoljci? (1/2)",
+     "chaine": "Kurzgesagt – In a Nutshell",
+     "vues": "35 mio. ogledov",
+     "date": "pred 11 leti",
+     "duree": "6:21",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_n1Ribd7LwdP_qKtqWL3ZDfIgv9M1d6g78VwpHGXVR2Ir4=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "sr": {
+    "titre": [
+     "GDE SU SVI",
+     "VANZEMALJCI?"
+    ],
+    "video": {
+     "id": "Nrj5Ac8L94E",
+     "titre": "Svemirska tišina - Fermijev paradoks (život van Zamlje)",
+     "chaine": "Brainz TV",
+     "vues": "51 hilj. pregleda",
+     "date": "pre 10 godina",
+     "duree": "31.40",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_k2e4hC3nHGVvGYV_MfseuFhznwZO3Exl6UriOuhKGK=s176-c-k-c0x00ffffff-no-rj"
     }
    }
   }

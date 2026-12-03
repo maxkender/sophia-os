@@ -1,0 +1,492 @@
+{
+ "id": "kx-003",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@kai.maxed/photo/7712968594254040326",
+  "vues": 612700,
+  "publie_le": "2026-11-27",
+  "accroche": "HOW TO BECOME FINE AS F**K"
+ },
+ "titre": {
+  "en": "How to become fine as f**k",
+  "sr": "Kako da postaneš zgodan do bola",
+  "hu": "Hogyan legyél baromi jó pasi",
+  "it": "Come diventare un figo pazzesco",
+  "ro": "Cum să arăți bestial de bine",
+  "de": "So siehst du verdammt gut aus",
+  "tr": "Nasıl aşırı yakışıklı olunur"
+ },
+ "legendes": {
+  "en": "Take care of yourself and your appearance 🔥 #GlowUp #glowuptips #selfimprovement #groomingtips #attractiveness",
+  "sr": "Brini o sebi i svom izgledu 🔥 #glowup #samorazvoj #nega #muškarci #izgled",
+  "hu": "Törődj magaddal és a megjelenéseddel 🔥 #glowup #onfejlesztes #apolas #ferfiak #kinezet",
+  "it": "Prenditi cura di te e del tuo aspetto 🔥 #glowup #crescitapersonale #curapersonale #uomo #consigli",
+  "ro": "Ai grijă de tine și de felul în care arăți 🔥 #glowup #dezvoltarepersonala #ingrijire #barbati #aspect",
+  "de": "Kümmere dich um dich und dein Aussehen 🔥 #glowup #selbstverbesserung #pflege #männer #tipps",
+  "tr": "Kendine ve görünüşüne iyi bak 🔥 #glowup #kişiselgelişim #bakım #erkek #ipuçları"
+ },
+ "musique": {
+  "titre": "som original - versace",
+  "url": "https://www.tiktok.com/music/som-original-7548836097326729989"
+ },
+ "notes": "Remake de son post « HOW TO BECOME FINE AS F**K » (27/11, 612,7 k vues), même musique. SES slides 1, 3, 4 et 6 au pixel près, son personnage compris ; ses en-têtes en Bebas Neue soulignés plus bas (`ecart` 39) et ses pastilles en Bebas (`police: \"bebas\"`), ajoutés à l'atelier le 1/12. Ses slides 2 (« MOUTH TAPE », scotch sur la bouche pour dormir) et 5 (« NOSE TAPING », scotch pour affiner le nez) sont retirées : conseils douteux dessinés dans l'image, pas remplaçables par le texte seul. « Coconut water (Reduces Bloating) » devient « (Keeps You Hydrated) » ; « VASELINE (Thicker Looking Brows) » devient « PLAIN BALM (Softer, Neater Brows) », la marque floutée. Sa case LooksLab (« Hair Analysis », « LINK IN MY BIO ») devient la case Calyra : « EAT ENOUGH PROTEIN », le cheveu est fait de kératine, la carte calories et macros de l'appli, libellés traduits, et son logo. Textes traduits à la main dans les 7 langues (1/12).",
+ "images": {
+  "images/source/7712968594254040326/1.jpg": {
+   "source": "sa slide 1 (@kai.maxed), textes effacés et réécrits au rendu",
+   "url": "https://www.tiktok.com/@kai.maxed/photo/7712968594254040326",
+   "slide": 1
+  },
+  "images/source/7712968594254040326/3.jpg": {
+   "source": "sa slide 3 (@kai.maxed), textes effacés et réécrits au rendu",
+   "url": "https://www.tiktok.com/@kai.maxed/photo/7712968594254040326",
+   "slide": 3
+  },
+  "images/source/7712968594254040326/4.jpg": {
+   "source": "sa slide 4 (@kai.maxed), textes effacés et réécrits au rendu",
+   "url": "https://www.tiktok.com/@kai.maxed/photo/7712968594254040326",
+   "slide": 4
+  },
+  "images/source/7712968594254040326/6.jpg": {
+   "source": "sa slide 6 (@kai.maxed), textes effacés et réécrits au rendu",
+   "url": "https://www.tiktok.com/@kai.maxed/photo/7712968594254040326",
+   "slide": 6
+  }
+ },
+ "slides": [
+  {
+   "image": "images/source/7712968594254040326/1.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "couverture",
+     "box": [
+      150,
+      160,
+      1140,
+      630
+     ],
+     "taille": 230
+    }
+   ],
+   "en": {
+    "t": "HOW TO\n{BECOME FINE}\nAS F**K"
+   },
+   "sr": {
+    "t": "KAKO DA\n{POSTANEŠ ZGODAN}\nDO BOLA"
+   },
+   "hu": {
+    "t": "HOGYAN LEGYÉL\n{BAROMI JÓ}\nPASI"
+   },
+   "it": {
+    "t": "COME DIVENTARE\n{UN FIGO}\nPAZZESCO"
+   },
+   "ro": {
+    "t": "CUM SĂ ARĂȚI\n{BESTIAL}\nDE BINE"
+   },
+   "de": {
+    "t": "SO SIEHST DU\n{VERDAMMT GUT}\nAUS"
+   },
+   "tr": {
+    "t": "NASIL\n{AŞIRI YAKIŞIKLI}\nOLUNUR"
+   }
+  },
+  {
+   "image": "images/source/7712968594254040326/3.jpg",
+   "zones": [
+    {
+     "id": "u",
+     "type": "efface",
+     "box": [
+      150,
+      298,
+      1140,
+      26
+     ]
+    },
+    {
+     "id": "t",
+     "type": "entete",
+     "box": [
+      150,
+      120,
+      1140,
+      177
+     ],
+     "taille": 183,
+     "ecart": 39
+    },
+    {
+     "id": "p1",
+     "type": "pastille",
+     "box": [
+      163,
+      824,
+      434,
+      74
+     ],
+     "taille": 60,
+     "largeur": 414,
+     "police": "bebas"
+    },
+    {
+     "id": "p2",
+     "type": "pastille",
+     "box": [
+      163,
+      1523,
+      434,
+      74
+     ],
+     "taille": 60,
+     "largeur": 414,
+     "police": "bebas"
+    },
+    {
+     "id": "l",
+     "type": "legende",
+     "box": [
+      60,
+      1598,
+      640,
+      150
+     ],
+     "taille": 50
+    }
+   ],
+   "en": {
+    "t": "DEBLOAT",
+    "p1": "HIGH-SALT FOODS",
+    "p2": "COCONUT WATER",
+    "l": "(Keeps You Hydrated)"
+   },
+   "sr": {
+    "t": "BEZ NADUTOSTI",
+    "p1": "SLANA HRANA",
+    "p2": "KOKOSOVA VODA",
+    "l": "(Održava hidrataciju)"
+   },
+   "hu": {
+    "t": "PUFFADÁS ELLEN",
+    "p1": "SÓS ÉTELEK",
+    "p2": "KÓKUSZVÍZ",
+    "l": "(Segít hidratálni)"
+   },
+   "it": {
+    "t": "SGONFIATI",
+    "p1": "CIBI SALATI",
+    "p2": "ACQUA DI COCCO",
+    "l": "(Ti mantiene idratato)"
+   },
+   "ro": {
+    "t": "FĂRĂ BALONARE",
+    "p1": "MÂNCARE SĂRATĂ",
+    "p2": "APĂ DE COCOS",
+    "l": "(Te ajută să te hidratezi)"
+   },
+   "de": {
+    "t": "ABSCHWELLEN",
+    "p1": "SALZIGES ESSEN",
+    "p2": "KOKOSWASSER",
+    "l": "(Hält dich hydriert)"
+   },
+   "tr": {
+    "t": "ŞİŞKİNLİĞİ AT",
+    "p1": "TUZLU YİYECEKLER",
+    "p2": "HİNDİSTAN CEVİZİ SUYU",
+    "l": "(Sıvı dengene destek)"
+   }
+  },
+  {
+   "image": "images/source/7712968594254040326/4.jpg",
+   "zones": [
+    {
+     "id": "u",
+     "type": "efface",
+     "box": [
+      150,
+      298,
+      1140,
+      26
+     ]
+    },
+    {
+     "id": "t",
+     "type": "entete",
+     "box": [
+      150,
+      120,
+      1140,
+      177
+     ],
+     "taille": 183,
+     "ecart": 39
+    },
+    {
+     "id": "p1",
+     "type": "pastille",
+     "box": [
+      163,
+      824,
+      434,
+      74
+     ],
+     "taille": 60,
+     "largeur": 414,
+     "police": "bebas"
+    },
+    {
+     "id": "x",
+     "type": "texte",
+     "box": [
+      20,
+      1042,
+      700,
+      60
+     ],
+     "taille": 38
+    },
+    {
+     "id": "app",
+     "type": "calyra",
+     "box": [
+      10,
+      1110,
+      630,
+      402
+     ]
+    },
+    {
+     "id": "p2",
+     "type": "pastille",
+     "box": [
+      163,
+      1523,
+      434,
+      74
+     ],
+     "taille": 60,
+     "largeur": 414,
+     "police": "bebas"
+    },
+    {
+     "id": "l",
+     "type": "legende",
+     "box": [
+      50,
+      1598,
+      660,
+      150
+     ],
+     "taille": 46
+    }
+   ],
+   "en": {
+    "t": "HEALTHY HAIR",
+    "p1": "DAILY SHAMPOOING",
+    "x": "Hair is made of keratin, a protein.",
+    "p2": "EAT ENOUGH PROTEIN",
+    "l": "(The Calyra app shows your protein from a photo)",
+    "carte": {
+     "calories": "Calories",
+     "proteines": "Protein",
+     "lipides": "Fat",
+     "glucides": "Carbs"
+    }
+   },
+   "sr": {
+    "t": "ZDRAVA KOSA",
+    "p1": "ŠAMPON SVAKI DAN",
+    "x": "Kosa je građena od keratina, proteina.",
+    "p2": "DOVOLJNO PROTEINA",
+    "l": "(Aplikacija Calyra ti sa slike pokaže proteine)",
+    "carte": {
+     "calories": "Kalorije",
+     "proteines": "Proteini",
+     "lipides": "Masti",
+     "glucides": "Ugljeni hidrati"
+    }
+   },
+   "hu": {
+    "t": "EGÉSZSÉGES HAJ",
+    "p1": "NAPI SAMPONOZÁS",
+    "x": "A haj keratinból, egy fehérjéből áll.",
+    "p2": "ELÉG FEHÉRJE",
+    "l": "(A Calyra alkalmazás egy fotóból mutatja a fehérjét)",
+    "carte": {
+     "calories": "Kalória",
+     "proteines": "Fehérje",
+     "lipides": "Zsír",
+     "glucides": "Szénhidrát"
+    }
+   },
+   "it": {
+    "t": "CAPELLI SANI",
+    "p1": "SHAMPOO OGNI GIORNO",
+    "x": "I capelli sono cheratina, una proteina.",
+    "p2": "ABBASTANZA PROTEINE",
+    "l": "(L'app Calyra ti mostra le proteine da una foto)",
+    "carte": {
+     "calories": "Calorie",
+     "proteines": "Proteine",
+     "lipides": "Grassi",
+     "glucides": "Carboidrati"
+    }
+   },
+   "ro": {
+    "t": "PĂR SĂNĂTOS",
+    "p1": "ȘAMPON ZILNIC",
+    "x": "Părul e făcut din keratină, o proteină.",
+    "p2": "DESTULE PROTEINE",
+    "l": "(Aplicația Calyra îți arată proteinele dintr-o poză)",
+    "carte": {
+     "calories": "Calorii",
+     "proteines": "Proteine",
+     "lipides": "Grăsimi",
+     "glucides": "Carbohidrați"
+    }
+   },
+   "de": {
+    "t": "GESUNDE HAARE",
+    "p1": "TÄGLICH SHAMPOO",
+    "x": "Haare sind aus Keratin, einem Protein.",
+    "p2": "GENUG PROTEIN",
+    "l": "(Die Calyra-App zeigt dein Protein per Foto)",
+    "carte": {
+     "calories": "Kalorien",
+     "proteines": "Protein",
+     "lipides": "Fett",
+     "glucides": "Kohlenhydrate"
+    }
+   },
+   "tr": {
+    "t": "SAĞLIKLI SAÇ",
+    "p1": "HER GÜN ŞAMPUAN",
+    "x": "Saç, bir protein olan keratinden oluşur.",
+    "p2": "YETERLİ PROTEİN",
+    "l": "(Calyra uygulaması proteini fotoğraftan gösterir)",
+    "carte": {
+     "calories": "Kalori",
+     "proteines": "Protein",
+     "lipides": "Yağ",
+     "glucides": "Karbonhidrat"
+    }
+   }
+  },
+  {
+   "image": "images/source/7712968594254040326/6.jpg",
+   "zones": [
+    {
+     "id": "u",
+     "type": "efface",
+     "box": [
+      150,
+      298,
+      1140,
+      26
+     ]
+    },
+    {
+     "id": "t",
+     "type": "entete",
+     "box": [
+      150,
+      120,
+      1140,
+      177
+     ],
+     "taille": 183,
+     "ecart": 39
+    },
+    {
+     "id": "p1",
+     "type": "pastille",
+     "box": [
+      163,
+      824,
+      434,
+      74
+     ],
+     "taille": 60,
+     "largeur": 414,
+     "police": "bebas"
+    },
+    {
+     "id": "p2",
+     "type": "pastille",
+     "box": [
+      163,
+      1523,
+      434,
+      74
+     ],
+     "taille": 60,
+     "largeur": 414,
+     "police": "bebas"
+    },
+    {
+     "id": "l",
+     "type": "legende",
+     "box": [
+      40,
+      1598,
+      680,
+      150
+     ],
+     "taille": 50
+    },
+    {
+     "id": "m",
+     "type": "flou",
+     "box": [
+      262,
+      1255,
+      128,
+      50
+     ]
+    }
+   ],
+   "en": {
+    "t": "EYEBROWS",
+    "p1": "GENETICS",
+    "p2": "PLAIN BALM",
+    "l": "(Softer, Neater Brows)"
+   },
+   "sr": {
+    "t": "OBRVE",
+    "p1": "GENETIKA",
+    "p2": "OBIČAN BALZAM",
+    "l": "(Mekše, urednije obrve)"
+   },
+   "hu": {
+    "t": "SZEMÖLDÖK",
+    "p1": "GENETIKA",
+    "p2": "EGYSZERŰ BALZSAM",
+    "l": "(Puhább, rendezettebb szemöldök)"
+   },
+   "it": {
+    "t": "SOPRACCIGLIA",
+    "p1": "GENETICA",
+    "p2": "BALSAMO SEMPLICE",
+    "l": "(Sopracciglia più morbide e ordinate)"
+   },
+   "ro": {
+    "t": "SPRÂNCENE",
+    "p1": "GENETICA",
+    "p2": "BALSAM SIMPLU",
+    "l": "(Sprâncene mai moi și mai ordonate)"
+   },
+   "de": {
+    "t": "AUGENBRAUEN",
+    "p1": "GENETIK",
+    "p2": "EINFACHER BALSAM",
+    "l": "(Weichere, gepflegtere Brauen)"
+   },
+   "tr": {
+    "t": "KAŞLAR",
+    "p1": "GENETİK",
+    "p2": "SADE BALSAM",
+    "l": "(Daha yumuşak, düzenli kaşlar)"
+   }
+  }
+ ]
+}

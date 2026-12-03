@@ -1,0 +1,106 @@
+{
+ "id": "md-041",
+ "source": {
+  "url": "https://www.tiktok.com/@mariadianatudor/photo/7702212317781560598",
+  "vues": 36900,
+  "publie_le": "2026-10-29",
+  "accroche": "Paintings That Devour My Soul"
+ },
+ "type_bleo": "full_test",
+ "titre": {
+  "en": "Paintings With Stories That Still Hurt"
+ },
+ "legendes": {
+  "en": "#arthistory #painting #rembrandt #daumier #museum"
+ },
+ "musique": {
+  "titre": "la petite fille de la mer",
+  "url": "https://www.tiktok.com/music/la-petite-fille-de-la-mer-7315897876817824558"
+ },
+ "oeuvres": {
+  "images/oeuvres/ducreux-harpe.jpg": {
+   "musee": "The Met",
+   "id": "436222",
+   "titre": "Self-Portrait with a Harp",
+   "artiste": "Rose Adélaïde Ducreux",
+   "date": "1791",
+   "url": "https://www.metmuseum.org/art/collection/search/436222"
+  },
+  "images/oeuvres/winterhalter-eugenie.jpg": {
+   "musee": "The Met",
+   "id": "437942",
+   "titre": "The Empress Eugénie (Eugénie de Montijo, 1826–1920, Condesa de Teba)",
+   "artiste": "Franz Xaver Winterhalter",
+   "date": "1854",
+   "url": "https://www.metmuseum.org/art/collection/search/437942"
+  },
+  "images/oeuvres/rembrandt-flora.jpg": {
+   "musee": "The Met",
+   "id": "437398",
+   "titre": "Flora",
+   "artiste": "Rembrandt (Rembrandt van Rijn)",
+   "date": "ca. 1654",
+   "url": "https://www.metmuseum.org/art/collection/search/437398"
+  },
+  "images/oeuvres/daumier-wagon.jpg": {
+   "musee": "The Met",
+   "id": "436095",
+   "titre": "The Third-Class Carriage",
+   "artiste": "Honoré Daumier",
+   "date": "1864",
+   "url": "https://www.metmuseum.org/art/collection/search/436095"
+  }
+ },
+ "banque": {
+  "images/banque/c-femme-robe.jpg": "23ac580f-0fe3-4472-88fe-a3a6c1c98ebd"
+ },
+ "notes": "Full test (pods/ROUTINE.md §5.4) : accroche neuve de la famille « Paintings That… » de @mariadianatudor (« Paintings That Devour My Soul », 36,9 k vues, 29/10), même gabarit, même musique. Œuvres du domaine public au Met (Open Access, CC0), vérifiées par id du Met contre tous les posts md-001 à md-040 : aucune déjà postée. Faits vérifiés : Rose-Adélaïde Ducreux (1761-1802), Autoportrait à la harpe (1791) : exposé au Salon de 1791 ; partie à Saint-Domingue avec son mari, y meurt de la fièvre jaune en 1802. Winterhalter, L'Impératrice Eugénie (1854) : née en 1826 ; son fils unique le prince impérial tué par les Zoulous le 1er juin 1879 à 23 ans ; morte en 1920. Rembrandt, Flora (vers 1654) : modèle peut-être Hendrickje Stoffels (fiche du Met : identification discutée) ; convoquée par le consistoire en 1654 et exclue de la communion ; morte en 1663. Daumier, Le Wagon de troisième classe (1862-64) : presque aveugle, Corot lui offre la maison de Valmondois (1874). Slide Artura : version `cta B` (le garçon endormi), son logo sous le paragraphe, jamais une capture. Couverture : une vraie photo de la banque de l'OS (id dans `banque`), cadrée à droite pour que le titre tombe sur le mur gris, jamais d'image IA.",
+ "slides": [
+  {
+   "type": "couverture",
+   "image": "images/banque/c-femme-robe.jpg",
+   "cadrage": {
+    "x": 1
+   },
+   "en": {
+    "titre": "Paintings With Stories That Still Hurt"
+   }
+  },
+  {
+   "type": "oeuvre",
+   "image": "images/oeuvres/ducreux-harpe.jpg",
+   "en": {
+    "titre": "Self-Portrait with a Harp",
+    "texte": "was shown at the Paris Salon of 1791. A few years later, Rose-Adélaïde Ducreux sailed to Saint-Domingue with her husband. She died there of yellow fever in 1802, barely forty.",
+    "artiste": "Rose-Adélaïde Ducreux"
+   }
+  },
+  {
+   "type": "oeuvre",
+   "image": "images/oeuvres/winterhalter-eugenie.jpg",
+   "en": {
+    "titre": "The Empress Eugénie",
+    "texte": "was painted in 1854, when she was 28 and empress of France. Her only son was killed in 1879, at 23, fighting in southern Africa. She lived on until 1920.",
+    "artiste": "Franz Xaver Winterhalter"
+   }
+  },
+  {
+   "type": "oeuvre",
+   "image": "images/oeuvres/rembrandt-flora.jpg",
+   "en": {
+    "titre": "Flora",
+    "texte": "may show Hendrickje Stoffels, who lived with Rembrandt. In 1654 the church summoned her for living with him without marriage and barred her from communion. She died in 1663.",
+    "artiste": "Rembrandt"
+   }
+  },
+  {
+   "type": "artura",
+   "image": "images/oeuvres/daumier-wagon.jpg",
+   "en": {
+    "titre": "The Third-Class Carriage",
+    "texte": "shows a grandmother, a young mother and her baby on a hard wooden bench. Old and nearly blind, Daumier was given a house by his friend Corot. I only noticed the boy asleep beside the grandmother because of Artura, which zooms into the details you'd miss.",
+    "artiste": "Honoré Daumier"
+   }
+  }
+ ]
+}

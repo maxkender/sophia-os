@@ -1,0 +1,157 @@
+{
+  "id": "rt-032",
+  "type_bleo": "full_test",
+  "titre": {
+    "en": "deep ideas that will rewire ur brain"
+  },
+  "legendes": {
+    "en": "people have been asking the same big questions for 2,500 years. the answers are still worth knowing.\n\nschools of thought, thought experiments, eastern philosophy, the big questions and the philosophers worth reading.\n\npick one and think about it on ur next walk.\n\nsave this for ur next 3am thought.\n\n#philosophy #stoicism #learning #curiosity #studytok"
+  },
+  "musique": {
+    "titre": "original sound - starxedittt",
+    "url": "https://www.tiktok.com/music/original-sound-7661656522539223815"
+  },
+  "banque": {
+    "images/banque/buste-philosophe.jpg": "459f1fb0-bcd5-45b8-a87e-9c3d5506bd63",
+    "images/banque/bougie-livre.jpg": "0acfe446-daea-45b8-8a4e-c421c59ad18a"
+  },
+  "notes": "Full test, sans post source : format et famille de @raretheory_ (« topic to research when u're bored », 652,5 k et 151,1 k), même gabarit, même musique. Accroche neuve. Écoles, expériences de pensée et philosophes réels, vérifiés ; rien de religieux ni de politique brûlant. Slide Sophia (3, « 02 — what i read first ») : son LOGO, jamais une capture ; cta B. Photos : buste de Socrate (459f1fb0, sculpture antique, pas une célébrité), bougies et carnet (0acfe446, écriture illisible), sans marque.",
+  "slides": [
+    {
+      "type": "couverture",
+      "photos": [
+        {
+          "image": "images/banque/buste-philosophe.jpg",
+          "cadrage": {
+            "y": 0.35
+          }
+        },
+        {
+          "image": "images/banque/bougie-livre.jpg",
+          "cadrage": {
+            "x": 0.35,
+            "y": 0.4
+          }
+        }
+      ],
+      "en": {
+        "titre": "deep ideas that will\nrewire ur brain",
+        "sous_titre": "straight from philosophy"
+      }
+    },
+    {
+      "type": "categorie",
+      "en": {
+        "titre": "Schools of Thought",
+        "sujets": [
+          "Stoicism",
+          "Existentialism",
+          "Epicureanism",
+          "Absurdism",
+          "Cynicism",
+          "Utilitarianism",
+          "Pragmatism",
+          "Rationalism",
+          "Empiricism",
+          "Skepticism",
+          "Nihilism",
+          "Transcendentalism"
+        ]
+      }
+    },
+    {
+      "type": "categorie",
+      "en": {
+        "titre": "Thought Experiments",
+        "sujets": [
+          "Plato's Cave",
+          "The Ship of Theseus",
+          "The Experience Machine",
+          "The Veil of Ignorance",
+          "Brain in a Vat",
+          "Mary's Room",
+          "The Chinese Room",
+          "Buridan's Donkey",
+          "Pascal's Wager",
+          "The Prisoner's Dilemma",
+          "Descartes' Demon"
+        ]
+      }
+    },
+    {
+      "type": "sophia",
+      "en": {
+        "titre": "what i read first",
+        "paragraphes": [
+          "before i go down a rabbit hole, i do the 10-minute lesson on Sophia. one short lesson a day: history, philosophy, science, geopolitics, literature, economics.",
+          "each one is written by actual professors and ends with a little quiz. philosophy is my favorite one."
+        ]
+      }
+    },
+    {
+      "type": "categorie",
+      "en": {
+        "titre": "Eastern Philosophy",
+        "sujets": [
+          "Taoism",
+          "Confucianism",
+          "Zen Buddhism",
+          "Wu Wei",
+          "Yin and Yang",
+          "The Middle Way",
+          "The Bhagavad Gita",
+          "Advaita Vedanta",
+          "Mohism",
+          "Wabi-Sabi",
+          "Mono no Aware"
+        ]
+      }
+    },
+    {
+      "type": "categorie",
+      "en": {
+        "titre": "Big Questions",
+        "sujets": [
+          "Free Will",
+          "Personal Identity",
+          "The Mind-Body Problem",
+          "What Is Knowledge?",
+          "The Meaning of Life",
+          "What Is Time?",
+          "What Makes Art Art?",
+          "What Is Justice?",
+          "Consciousness",
+          "The Problem of Induction",
+          "Moral Luck"
+        ]
+      }
+    },
+    {
+      "type": "categorie",
+      "en": {
+        "titre": "Philosophers Worth Reading",
+        "sujets": [
+          "Socrates",
+          "Plato",
+          "Aristotle",
+          "Marcus Aurelius",
+          "Seneca",
+          "Epictetus",
+          "Confucius",
+          "Laozi",
+          "Descartes",
+          "Spinoza",
+          "Simone de Beauvoir",
+          "Albert Camus"
+        ]
+      }
+    },
+    {
+      "type": "fin",
+      "en": {
+        "texte": "save this and pick one idea. sit with it for a day and see if u still think the same way.",
+        "gras": "OR.. keep never asking why."
+      }
+    }
+  ]
+}

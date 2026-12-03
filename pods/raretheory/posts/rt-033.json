@@ -1,0 +1,151 @@
+{
+  "id": "rt-033",
+  "type_bleo": "full_test",
+  "titre": {
+    "en": "civilizations school forgot to mention"
+  },
+  "legendes": {
+    "en": "history class went egypt, greece, rome. it skipped half the planet.\n\ncultures older than egypt, africa's great kingdoms, asia, the americas and the mediterranean before the greeks.\n\npick one and look at the ruins tonight.\n\nsave this for ur next history rabbit hole.\n\n#history #ancienthistory #learning #curiosity #studytok"
+  },
+  "musique": {
+    "titre": "original sound - starxedittt",
+    "url": "https://www.tiktok.com/music/original-sound-7661656522539223815"
+  },
+  "banque": {
+    "images/banque/ruines-cite.jpg": "205c4134-4517-40f6-add8-5091d601b99d",
+    "images/banque/ruines-murs.jpg": "42992f82-c0da-496f-a8b3-75853a570c69"
+  },
+  "notes": "Full test, sans post source : format et famille de @raretheory_ (« topic to research when u're bored », 652,5 k et 151,1 k), même gabarit, même musique. Accroche neuve. Cultures et sites réels, vérifiés, sans scène violente. Slide Sophia (4, « 03 — where i learn it ») : son LOGO, jamais une capture ; cta C. Photos : fouilles de Göbekli Tepe (205c4134), remparts du château de Nakagusuku, royaume de Ryūkyū (42992f82), sans visage ni marque.",
+  "slides": [
+    {
+      "type": "couverture",
+      "photos": [
+        {
+          "image": "images/banque/ruines-cite.jpg",
+          "cadrage": {
+            "y": 0.55
+          }
+        },
+        {
+          "image": "images/banque/ruines-murs.jpg",
+          "cadrage": {
+            "x": 0.5,
+            "y": 0.45
+          }
+        }
+      ],
+      "en": {
+        "titre": "civilizations school\nforgot to mention",
+        "sous_titre": "most are older than u'd think"
+      }
+    },
+    {
+      "type": "categorie",
+      "en": {
+        "titre": "Older Than Egypt",
+        "sujets": [
+          "Göbekli Tepe",
+          "Çatalhöyük",
+          "Jericho",
+          "Sumer",
+          "Jiahu",
+          "Mehrgarh",
+          "Skara Brae",
+          "Nabta Playa",
+          "'Ain Ghazal",
+          "The Vinča Culture"
+        ]
+      }
+    },
+    {
+      "type": "categorie",
+      "en": {
+        "titre": "Africa",
+        "sujets": [
+          "The Kingdom of Kush",
+          "Aksum",
+          "Great Zimbabwe",
+          "The Mali Empire",
+          "Carthage",
+          "The Nok Culture",
+          "The Swahili Coast",
+          "The Kingdom of Benin",
+          "Mapungubwe",
+          "The Garamantes"
+        ]
+      }
+    },
+    {
+      "type": "categorie",
+      "en": {
+        "titre": "Asia",
+        "sujets": [
+          "The Indus Valley",
+          "The Khmer Empire",
+          "The Shang Dynasty",
+          "Sanxingdui",
+          "The Ryukyu Kingdom",
+          "The Srivijaya Empire",
+          "The Silla Kingdom",
+          "Bagan",
+          "The Kushan Empire",
+          "Champa"
+        ]
+      }
+    },
+    {
+      "type": "sophia",
+      "en": {
+        "titre": "where i learn it",
+        "paragraphes": [
+          "Sophia gives me one lesson a day, written by actual professors, with a little quiz after. history, philosophy, science, geopolitics, literature, economics.",
+          "10 minutes a day, and the world got a lot bigger than my history textbook."
+        ]
+      }
+    },
+    {
+      "type": "categorie",
+      "en": {
+        "titre": "The Americas",
+        "sujets": [
+          "The Olmecs",
+          "The Maya",
+          "Teotihuacan",
+          "The Zapotecs",
+          "Caral",
+          "The Nazca",
+          "Tiwanaku",
+          "Cahokia",
+          "The Chimú",
+          "Chaco Canyon",
+          "The Moche"
+        ]
+      }
+    },
+    {
+      "type": "categorie",
+      "en": {
+        "titre": "Before the Greeks",
+        "sujets": [
+          "The Minoans",
+          "The Mycenaeans",
+          "The Etruscans",
+          "The Phoenicians",
+          "The Hittites",
+          "The Nuragic Civilization",
+          "The Thracians",
+          "Tartessos",
+          "Urartu",
+          "The Cycladic Culture"
+        ]
+      }
+    },
+    {
+      "type": "fin",
+      "en": {
+        "texte": "save this and pick one to start with. look up how they lived, what they built and why they vanished.",
+        "gras": "OR.. keep thinking history is greece and rome."
+      }
+    }
+  ]
+}

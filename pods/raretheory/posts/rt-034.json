@@ -1,0 +1,156 @@
+{
+  "id": "rt-034",
+  "type_bleo": "full_test",
+  "titre": {
+    "en": "inventions with wild origin stories"
+  },
+  "legendes": {
+    "en": "half the things u use every day were invented by accident, by someone nobody remembers.\n\nhappy accidents, everyday objects, inventions that changed everything, machines way ahead of their time and the inventors worth knowing.\n\npick one and look up its story.\n\nsave this for ur next fun fact.\n\n#inventions #history #learning #curiosity #studytok"
+  },
+  "musique": {
+    "titre": "original sound - starxedittt",
+    "url": "https://www.tiktok.com/music/original-sound-7661656522539223815"
+  },
+  "banque": {
+    "images/banque/main-globe.jpg": "67c65287-781e-4234-8729-b719ffc8bb10",
+    "images/banque/lanternes-papier.jpg": "cbe6422b-934c-46a0-9de4-34eb08ca2591"
+  },
+  "notes": "Full test, sans post source : format et famille de @raretheory_ (« topic to research when u're bored », 652,5 k et 151,1 k), même gabarit, même musique. Accroche neuve. Inventions et inventeurs réels, vérifiés ; aucune marque déposée (Velcro, Post-it… écartés), rien de militaire ni de médical. Slide Sophia (3, « 02 — one lesson a night ») : son LOGO, jamais une capture ; cta A. Photos : main sur un globe, détail de tableau ancien (67c65287), lanternes de papier dans une salle sombre (cbe6422b, silhouettes sans visage), sans marque.",
+  "slides": [
+    {
+      "type": "couverture",
+      "photos": [
+        {
+          "image": "images/banque/main-globe.jpg",
+          "cadrage": {
+            "y": 0.6
+          }
+        },
+        {
+          "image": "images/banque/lanternes-papier.jpg",
+          "cadrage": {
+            "x": 0.35,
+            "y": 0.35
+          }
+        }
+      ],
+      "en": {
+        "titre": "inventions with wild\norigin stories",
+        "sous_titre": "most of them were accidents"
+      }
+    },
+    {
+      "type": "categorie",
+      "en": {
+        "titre": "Happy Accidents",
+        "sujets": [
+          "Microwave Ovens",
+          "Safety Glass",
+          "Vulcanized Rubber",
+          "Mauve Dye",
+          "Potato Chips",
+          "Corn Flakes",
+          "Saccharin",
+          "Superglue",
+          "Stainless Steel",
+          "Synthetic Plastic"
+        ]
+      }
+    },
+    {
+      "type": "categorie",
+      "en": {
+        "titre": "Everyday Objects",
+        "sujets": [
+          "The Fork",
+          "The Toothbrush",
+          "Buttons",
+          "Zippers",
+          "Paper Clips",
+          "The Pencil",
+          "Eyeglasses",
+          "Umbrellas",
+          "Matches",
+          "Mirrors",
+          "Soap",
+          "Scissors"
+        ]
+      }
+    },
+    {
+      "type": "sophia",
+      "en": {
+        "titre": "one lesson a night",
+        "paragraphes": [
+          "i don't find these stories by accident. every night i do one short lesson on Sophia: history, philosophy, science, geopolitics, literature, economics.",
+          "they're written by actual professors, with a little quiz after. it's the best 10 minutes of my day."
+        ]
+      }
+    },
+    {
+      "type": "categorie",
+      "en": {
+        "titre": "Changed Everything",
+        "sujets": [
+          "The Wheel",
+          "Writing",
+          "Paper",
+          "The Compass",
+          "The Printing Press",
+          "Mechanical Clocks",
+          "The Steam Engine",
+          "Electricity",
+          "The Telephone",
+          "The Light Bulb",
+          "Refrigeration",
+          "The Internet"
+        ]
+      }
+    },
+    {
+      "type": "categorie",
+      "en": {
+        "titre": "Way Ahead of Their Time",
+        "sujets": [
+          "The Antikythera Mechanism",
+          "Heron's Steam Engine",
+          "Roman Concrete",
+          "Damascus Steel",
+          "Su Song's Clock Tower",
+          "Al-Jazari's Machines",
+          "Leonardo's Flying Machines",
+          "The Jacquard Loom",
+          "Babbage's Difference Engine",
+          "Ada Lovelace's First Program"
+        ]
+      }
+    },
+    {
+      "type": "categorie",
+      "en": {
+        "titre": "Inventors Worth Knowing",
+        "sujets": [
+          "Johannes Gutenberg",
+          "Cai Lun",
+          "Nikola Tesla",
+          "Hedy Lamarr",
+          "Grace Hopper",
+          "Mary Anderson",
+          "Garrett Morgan",
+          "Margaret Knight",
+          "Josephine Cochrane",
+          "Alexander Graham Bell",
+          "Thomas Edison",
+          "Tim Berners-Lee"
+        ]
+      }
+    },
+    {
+      "type": "fin",
+      "en": {
+        "texte": "save this and pick one to look up. find out who made it and what they were really trying to do.",
+        "gras": "OR.. keep using things without asking where they came from."
+      }
+    }
+  ]
+}

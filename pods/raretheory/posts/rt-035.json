@@ -1,0 +1,152 @@
+{
+  "id": "rt-035",
+  "type_bleo": "full_test",
+  "titre": {
+    "en": "art movements that changed how u see"
+  },
+  "legendes": {
+    "en": "every painting in a museum belongs to a movement. once u know them, museums make sense.\n\nthe early movements, the modern ones, art after 1945, art from beyond europe and the techniques behind it all.\n\npick one and look up three paintings from it tonight.\n\nsave this for ur next museum trip.\n\n#arthistory #art #learning #curiosity #studytok"
+  },
+  "musique": {
+    "titre": "original sound - starxedittt",
+    "url": "https://www.tiktok.com/music/original-sound-7661656522539223815"
+  },
+  "banque": {
+    "images/banque/main-palette.jpg": "a925d58d-2cc7-4853-9bef-3a61718b441f",
+    "images/banque/galerie-tableau.jpg": "3e388adc-a2e2-4c62-8134-9d61eeee4592"
+  },
+  "notes": "Full test, sans post source : format et famille de @raretheory_ (« topic to research when u're bored », 652,5 k et 151,1 k), même gabarit, même musique. Accroche neuve. Mouvements et techniques réels, vérifiés ; aucune œuvre ni scène violente mise en avant. Slide Sophia (3, « 02 — what i read first ») : son LOGO, jamais une capture ; cta B. Photos : main qui peint avec sa palette (a925d58d), grand tableau dans une salle de musée sombre (3e388adc, visiteurs de dos en silhouette), sans marque.",
+  "slides": [
+    {
+      "type": "couverture",
+      "photos": [
+        {
+          "image": "images/banque/main-palette.jpg",
+          "cadrage": {
+            "y": 0.55
+          }
+        },
+        {
+          "image": "images/banque/galerie-tableau.jpg",
+          "cadrage": {
+            "x": 0.5,
+            "y": 0.5
+          }
+        }
+      ],
+      "en": {
+        "titre": "art movements that\nchanged how u see",
+        "sous_titre": "museums will make sense"
+      }
+    },
+    {
+      "type": "categorie",
+      "en": {
+        "titre": "Early Movements",
+        "sujets": [
+          "Byzantine Art",
+          "Gothic Art",
+          "The Renaissance",
+          "Mannerism",
+          "Baroque",
+          "Rococo",
+          "Neoclassicism",
+          "Romanticism",
+          "Realism",
+          "The Pre-Raphaelites"
+        ]
+      }
+    },
+    {
+      "type": "categorie",
+      "en": {
+        "titre": "Modern Movements",
+        "sujets": [
+          "Impressionism",
+          "Post-Impressionism",
+          "Pointillism",
+          "Art Nouveau",
+          "Fauvism",
+          "Expressionism",
+          "Cubism",
+          "Futurism",
+          "Dada",
+          "Surrealism",
+          "De Stijl"
+        ]
+      }
+    },
+    {
+      "type": "sophia",
+      "en": {
+        "titre": "what i read first",
+        "paragraphes": [
+          "before i go down a rabbit hole, i do the 10-minute lesson on Sophia. one short lesson a day: history, philosophy, science, geopolitics, literature, economics.",
+          "each one is written by actual professors and ends with a little quiz. my museum trips are so much better now."
+        ]
+      }
+    },
+    {
+      "type": "categorie",
+      "en": {
+        "titre": "After 1945",
+        "sujets": [
+          "Abstract Expressionism",
+          "Pop Art",
+          "Minimalism",
+          "Op Art",
+          "Conceptual Art",
+          "Land Art",
+          "Photorealism",
+          "Street Art",
+          "Performance Art",
+          "Video Art"
+        ]
+      }
+    },
+    {
+      "type": "categorie",
+      "en": {
+        "titre": "Beyond Europe",
+        "sujets": [
+          "Ukiyo-e",
+          "Chinese Ink Painting",
+          "Mughal Miniatures",
+          "Persian Miniatures",
+          "Islamic Geometric Art",
+          "Aboriginal Dot Painting",
+          "Mexican Muralism",
+          "The Harlem Renaissance",
+          "Gond Art",
+          "Haitian Naïve Painting"
+        ]
+      }
+    },
+    {
+      "type": "categorie",
+      "en": {
+        "titre": "Techniques",
+        "sujets": [
+          "Chiaroscuro",
+          "Sfumato",
+          "Linear Perspective",
+          "Fresco",
+          "Tempera",
+          "Oil Glazing",
+          "Impasto",
+          "Trompe-l'œil",
+          "Grisaille",
+          "Collage",
+          "Readymades"
+        ]
+      }
+    },
+    {
+      "type": "fin",
+      "en": {
+        "texte": "save this and pick one to start with. find three paintings from it and spot what they share.",
+        "gras": "OR.. keep walking past paintings without seeing them."
+      }
+    }
+  ]
+}

@@ -17,7 +17,9 @@
   "bg": "10/10 спорта, които наистина работят, ако имаш адхд",
   "de": "10/10 sportarten, die wirklich funktionieren, wenn du adhs hast",
   "pt-BR": "10/10 esportes que realmente funcionam se você tem tdah",
-  "tr": "10/10 dehb'de gerçekten işe yarayan sporlar"
+  "tr": "10/10 dehb'de gerçekten işe yarayan sporlar",
+  "cs": "10/10 sportů, co fakt fungují s adhd",
+  "lv": "10/10 sporta veidi, kas tiešām der, ja tev ir adhd"
  },
  "legendes": {
   "en": "#adhd #sports #focus #brain #selfimprovement",
@@ -30,7 +32,9 @@
   "bg": "#адхд #спорт #фокус #мозък #самоусъвършенстване",
   "de": "#adhs #sport #fokus #gehirn #selbstverbesserung",
   "pt-BR": "#tdah #esportes #foco #cerebro #autodesenvolvimento",
-  "tr": "#dehb #spor #odak #beyin #kişiselgelişim"
+  "tr": "#dehb #spor #odak #beyin #kişiselgelişim",
+  "cs": "#adhd #sport #fokus #mozek #seberozvoj",
+  "lv": "#adhd #sports #fokuss #smadzenes #pašattīstība"
  },
  "musique": {
   "titre": "original sound",
@@ -88,6 +92,14 @@
    "tr": {
     "titre": "10/10 dehb'de gerçekten\nişe yarayan sporlar",
     "note": "(nörobilim destekli)"
+   },
+   "cs": {
+    "titre": "10/10 sportů, co fakt\nfungují s adhd",
+    "note": "(podloženo neurovědou)"
+   },
+   "lv": {
+    "titre": "10/10 sporta veidi, kas\ntiešām der, ja tev ir adhd",
+    "note": "(balstīts neirozinātnē)"
    }
   },
   {
@@ -183,6 +195,22 @@
      "kombinasyonlar kısa ve gürültülü; torbaya vurmak, meşgul bir beynin _biriktirdiği_ huzursuz enerjiyi atar"
     ],
     "chute": "çoğu salon ödünç eldivenle başlangıç dersi verir"
+   },
+   "cs": {
+    "nom": "box",
+    "accroche": "_nemůžeš přemýšlet_, když _boxuješ_",
+    "colonne": [
+     "kombinace jsou krátké a hlasité a údery do pytle spálí neklidnou energii, kterou zaneprázdněný mozek _nastřádá_"
+    ],
+    "chute": "většina posiloven má lekci pro začátečníky s půjčenými rukavicemi"
+   },
+   "lv": {
+    "nom": "bokss",
+    "accroche": "tu _nevari domāt_, kamēr _sit_",
+    "colonne": [
+     "kombinācijas ir īsas un skaļas, un sitieni pa maisu izlādē nemierīgo enerģiju, ko aizņemtas smadzenes _sakrāj_"
+    ],
+    "chute": "lielākā daļa zāļu rīko iesācēju treniņus ar cimdiem"
    }
   },
   {
@@ -411,6 +439,22 @@
      "her ralli bir saniyede tepki ister, takımla oynamak da _dalıp gitmeyi_ zorlaştırır"
     ],
     "chute": "yakındaki bir plajda ya da parkta başlangıç grubu ara"
+   },
+   "cs": {
+    "nom": "plážový volejbal",
+    "accroche": "míč letí _vždycky_ _k tobě_",
+    "colonne": [
+     "každá výměna chce reakci do vteřiny a při hře v týmu je těžké _vypnout_"
+    ],
+    "chute": "hledej otevřenou hru pro začátečníky na pláži nebo v parku"
+   },
+   "lv": {
+    "nom": "pludmales volejbols",
+    "accroche": "bumba _vienmēr_ lido _pie tevis_",
+    "colonne": [
+     "katra izspēle prasa reaģēt sekundē, un spēlējot komandā ir grūti _atslēgties_"
+    ],
+    "chute": "meklē iesācēju spēles tuvākajā pludmalē vai parkā"
    }
   },
   {
@@ -517,6 +561,24 @@
      "_ipucu_: artura uygulaması bana her gün bir tablo ve arkasındaki hikayeyi birkaç dakikada veriyor"
     ],
     "chute": "bir salon seç ve her heykelin önünde dur"
+   },
+   "cs": {
+    "nom": "pomalá procházka muzeem",
+    "accroche": "tvůj den volna _bez_ _obrazovky_",
+    "colonne": [
+     "procházka galerií udrží nohy v pohybu a oči každých pár kroků dostanou něco nového",
+     "_tip_: aplikace artura mi každý den dá jeden obraz a příběh za ním, za pár minut"
+    ],
+    "chute": "vyber jeden sál a zastav se u každé sochy"
+   },
+   "lv": {
+    "nom": "lēna pastaiga muzejā",
+    "accroche": "tava atpūtas diena _bez_ _ekrāna_",
+    "colonne": [
+     "staigājot pa galeriju, kājas kustas, bet acis ik pēc dažiem soļiem redz ko jaunu",
+     "_padoms_: lietotne artura man katru dienu dod vienu gleznu un tās stāstu, dažās minūtēs"
+    ],
+    "chute": "izvēlies vienu zāli un apstājies pie katras statujas"
    }
   },
   {
@@ -612,6 +674,22 @@
      "her numara yüz deneme ister, her küçük başarı da çabuk sıkılan bir beyni _geri getirir_"
     ],
     "chute": "boş bir otopark ve ucuz bir kaykay yeter"
+   },
+   "cs": {
+    "nom": "skateboarding",
+    "accroche": "spadneš, vstaneš, _dáš to_",
+    "colonne": [
+     "každý trik chce sto pokusů a každá malá výhra drží mozek, který se rychle nudí, _u toho_"
+    ],
+    "chute": "prázdné parkoviště a levné prkno na začátek"
+   },
+   "lv": {
+    "nom": "skeitbords",
+    "accroche": "tu krīti, piecelies un _nolaidies_",
+    "colonne": [
+     "katrs triks prasa simts mēģinājumus, un katrs mazs panākums liek smadzenēm, kam ātri apnīk, _atgriezties_"
+    ],
+    "chute": "tukšs stāvlaukums un lēts dēlis sākumam"
    }
   }
  ]

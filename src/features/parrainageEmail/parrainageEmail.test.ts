@@ -9,7 +9,8 @@ describe("8/11 : emails de parrainage", () => {
     const r = rendreEmail({ ...base, etape: 0, langue: "en" });
     expect(r.objet).toBe("Nikos thinks you'd be great for this 🙂");
     expect(r.texte).toContain("Nikos recommended you for a paid side job with Sophia, a learning app.");
-    expect(r.texte).toContain("💰 $10/week · ⏱ under 10 minutes a day · 💸 paid every Monday");
+    expect(r.texte).toContain("💰 $10/week · ⏱ under 10 minutes a day");
+    expect(r.texte).not.toContain("every Monday");
     expect(r.html).toContain('href="https://vik-studios-creators.com/en/creators/slideshow?ref=NIKOS7"');
     expect(r.html).toContain("Unsubscribe");
   });

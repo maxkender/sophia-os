@@ -1,0 +1,72 @@
+{
+ "source_id": "am-o513",
+ "type_bleo": "full_test",
+ "titre": "How to warm up your car on freezing mornings #men #cars #winter #driving #cold",
+ "musique_titre": "Interstellar",
+ "musique_url": "https://www.tiktok.com/music/interstellar-7396002037526710273",
+ "inspirations": [],
+ "notes": "cta A. CTA : A = conseil « use a micro-learning app like the Sophia app », dernier item ; B = 1re personne, dernier item ; C = un item parmi d'autres au milieu, « on the Sophia app ». BLEO, 02/12. Full test du jour (7 sur 10, jauge : 10 sur 32 ; thèmes de saison). Accroche jamais faite chez nous : aucun « warm up your car » dans donnees/label.json. reference_url : slides du deck de référence 7595281061660085516, vérifiées en 200. Toute la banque, sans tri de fond (Adrien, 17/11) ; images neuves (aucune déjà livrée par le podz, aucune partagée avec un autre post du jour) ; slide Sophia sans personne.  Angle de placement du label (node ../angle.mjs, 02/12) appliqué à la slide Sophia — sinon : être celui qui est intéressant dans la pièce.",
+ "slides": [
+  {
+   "position": 1,
+   "media_id": "1a7a4ef0",
+   "texte_overlay": "How to warm up your car on\nfreezing mornings",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7595281061660085516/1.jpg"
+  },
+  {
+   "position": 2,
+   "media_id": "21a171d4",
+   "texte_overlay": "1. Start it. 30 seconds is enough.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7595281061660085516/2.jpg"
+  },
+  {
+   "position": 3,
+   "media_id": "230cae2c",
+   "texte_overlay": "2. Drive gently for the first minutes",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7595281061660085516/3.jpg"
+  },
+  {
+   "position": 4,
+   "media_id": "2639d384",
+   "texte_overlay": "3. Defrost before you move",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7595281061660085516/4.jpg"
+  },
+  {
+   "position": 5,
+   "media_id": "25440910",
+   "texte_overlay": "4. Scrape every window. Fully.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7595281061660085516/5.jpg"
+  },
+  {
+   "position": 6,
+   "media_id": "4ef17311",
+   "texte_overlay": "5. Park in a garage if you can",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7595281061660085516/6.jpg"
+  },
+  {
+   "position": 7,
+   "media_id": "2ce7beff",
+   "texte_overlay": "6. Know why idling is a myth\n\nModern engines don't need it.",
+   "texte_sophia": "6. Know why idling is a myth\n\nI learned it on the Sophia app.\nModern engines don't need it.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7595281061660085516/7.jpg"
+  },
+  {
+   "position": 8,
+   "media_id": "1f5f873e",
+   "texte_overlay": "7. Check tire pressure. Cold drops it.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7595281061660085516/8.jpg"
+  },
+  {
+   "position": 9,
+   "media_id": "29c8a622",
+   "texte_overlay": "8. Seat heater first, cabin later",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7595281061660085516/9.jpg"
+  },
+  {
+   "position": 10,
+   "media_id": "5a598c30",
+   "texte_overlay": "9. Keep the tank above half",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7595281061660085516/10.jpg"
+  }
+ ]
+}

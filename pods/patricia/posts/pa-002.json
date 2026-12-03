@@ -1,0 +1,555 @@
+{
+ "id": "pa-002",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@patricia_iz1/photo/7462991733756808470",
+  "vues": 625200,
+  "publie_le": "2025-01-23",
+  "accroche": "4 exercices pour muscler son dos et affiner sa taille >>>>>"
+ },
+ "titre": {
+  "fr": "4 exercices pour muscler son dos et affiner sa taille",
+  "en": "4 exercises to sculpt your back and define your waist",
+  "hu": "4 gyakorlat az erős hátért és a karcsú derékért",
+  "sr": "4 vežbe za jača leđa i tanji struk",
+  "it": "4 esercizi per tonificare la schiena e snellire il punto vita",
+  "ro": "4 exerciții pentru un spate tonifiat și o talie subțire",
+  "pt-BR": "4 exercícios para fortalecer as costas e afinar a cintura"
+ },
+ "legendes": {
+  "fr": "enregistre pour ta prochaine séance dos 💪\n\n#muscu #taillefine #dos #salledesport #pourtoi",
+  "en": "save it for your next back day 💪\n\n#backworkout #gymgirl #waist #gym #fyp",
+  "hu": "mentsd el a következő hátedzésedre 💪\n\n#hátedzés #edzőterem #edzés #fitness #fyp",
+  "sr": "sačuvaj za sledeći trening leđa 💪\n\n#leđa #teretana #trening #fitnes #fyp",
+  "it": "salvalo per il tuo prossimo allenamento schiena 💪\n\n#schiena #palestra #allenamento #fitness #perte",
+  "ro": "salvează-l pentru următorul antrenament de spate 💪\n\n#spate #sala #antrenament #fitness #pentrutine",
+  "pt-BR": "salva pro seu próximo treino de costas 💪\n\n#costas #academia #treino #fitness #fyp"
+ },
+ "musique": {
+  "titre": "Collide (sped up)",
+  "url": "https://www.tiktok.com/music/Collide-sped-up-7149845524978338561"
+ },
+ "notes": "Preuve : son 2e post le plus vu, « 4 exercices pour muscler son dos et affiner sa taille >>>>> » (625,2 k vues, 32,2 k enregistrements, 23/01/2025). Remake SANS IA : ses 5 slides au pixel près (images/source/7462991733756808470 : la couverture en salle de sport, puis ses 4 exercices illustrés posés sur une page blanche), ses textes effacés par retouche des seuls pixels du texte et réécrits en TikTok Sans dans les 7 langues du palier 1. Couverture : la marque lisible sur deux disques de fonte floutée. Page Calyra ajoutée en 4e, au milieu de la séance (« Et dans l’assiette ? ») : le dos se construit à la salle, la taille dépend aussi de ce qu’on mange ; l’appli Calyra estime les calories et les macros de l’assiette en une photo ; la vraie capture de l’appli, libellés traduits.",
+ "images": {
+  "images/source/7462991733756808470/1.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@patricia_iz1/photo/7462991733756808470",
+   "slide": 1
+  },
+  "images/source/7462991733756808470/2.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@patricia_iz1/photo/7462991733756808470",
+   "slide": 2
+  },
+  "images/source/7462991733756808470/3.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@patricia_iz1/photo/7462991733756808470",
+   "slide": 3
+  },
+  "images/source/7462991733756808470/4.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@patricia_iz1/photo/7462991733756808470",
+   "slide": 4
+  },
+  "images/source/7462991733756808470/5.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@patricia_iz1/photo/7462991733756808470",
+   "slide": 5
+  }
+ },
+ "slides": [
+  {
+   "image": "images/source/7462991733756808470/1.jpg",
+   "zones": [
+    {
+     "id": "f1",
+     "type": "flou",
+     "box": [
+      178,
+      1138,
+      192,
+      205
+     ]
+    },
+    {
+     "id": "f2",
+     "type": "flou",
+     "box": [
+      185,
+      1348,
+      240,
+      280
+     ]
+    },
+    {
+     "id": "q",
+     "type": "couverture",
+     "box": [
+      82,
+      925,
+      838,
+      175
+     ],
+     "taille": 69
+    },
+    {
+     "id": "a",
+     "type": "couverture",
+     "box": [
+      200,
+      1105,
+      602,
+      85
+     ],
+     "taille": 70
+    }
+   ],
+   "fr": {
+    "q": "4 exercices pour muscler son dos et affiner sa taille",
+    "a": ">>>>>"
+   },
+   "en": {
+    "q": "4 exercises to sculpt your back and define your waist",
+    "a": ">>>>>"
+   },
+   "hu": {
+    "q": "4 gyakorlat az erős hátért és a karcsú derékért",
+    "a": ">>>>>"
+   },
+   "sr": {
+    "q": "4 vežbe za jača leđa i tanji struk",
+    "a": ">>>>>"
+   },
+   "it": {
+    "q": "4 esercizi per tonificare la schiena e snellire il punto vita",
+    "a": ">>>>>"
+   },
+   "ro": {
+    "q": "4 exerciții pentru un spate tonifiat și o talie subțire",
+    "a": ">>>>>"
+   },
+   "pt-BR": {
+    "q": "4 exercícios para fortalecer as costas e afinar a cintura",
+    "a": ">>>>>"
+   }
+  },
+  {
+   "image": "images/source/7462991733756808470/2.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      62,
+      555,
+      940,
+      76
+     ],
+     "taille": 53
+    },
+    {
+     "id": "r",
+     "type": "sous",
+     "box": [
+      200,
+      635,
+      678,
+      70
+     ],
+     "taille": 52
+    }
+   ],
+   "fr": {
+    "t": "Tirage vertical",
+    "r": "4x12reps"
+   },
+   "en": {
+    "t": "Lat pulldown",
+    "r": "4x12 reps"
+   },
+   "hu": {
+    "t": "Csigás lehúzás",
+    "r": "4x12 ismétlés"
+   },
+   "sr": {
+    "t": "Povlačenje na lat mašini",
+    "r": "4x12 ponavljanja"
+   },
+   "it": {
+    "t": "Lat machine",
+    "r": "4x12 ripetizioni"
+   },
+   "ro": {
+    "t": "Tracțiuni la helcometru",
+    "r": "4x12 repetări"
+   },
+   "pt-BR": {
+    "t": "Puxada alta",
+    "r": "4x12 repetições"
+   }
+  },
+  {
+   "image": "images/source/7462991733756808470/3.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      93,
+      572,
+      940,
+      80
+     ],
+     "taille": 55
+    },
+    {
+     "id": "r",
+     "type": "sous",
+     "box": [
+      200,
+      676,
+      678,
+      70
+     ],
+     "taille": 52
+    }
+   ],
+   "fr": {
+    "t": "Tirage horizontal prise serrée",
+    "r": "4x12reps"
+   },
+   "en": {
+    "t": "Close-grip seated cable row",
+    "r": "4x12 reps"
+   },
+   "hu": {
+    "t": "Szűk fogású ülő evezés",
+    "r": "4x12 ismétlés"
+   },
+   "sr": {
+    "t": "Veslanje na sajli uskim hvatom",
+    "r": "4x12 ponavljanja"
+   },
+   "it": {
+    "t": "Pulley basso presa stretta",
+    "r": "4x12 ripetizioni"
+   },
+   "ro": {
+    "t": "Ramat la helcometru cu priză îngustă",
+    "r": "4x12 repetări"
+   },
+   "pt-BR": {
+    "t": "Remada baixa pegada fechada",
+    "r": "4x12 repetições"
+   }
+  },
+  {
+   "fond": "#FFFFFF",
+   "zones": [
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      60,
+      250,
+      960,
+      120
+     ],
+     "taille": 72
+    },
+    {
+     "id": "c",
+     "type": "texte",
+     "box": [
+      110,
+      380,
+      860,
+      250
+     ],
+     "taille": 42
+    },
+    {
+     "id": "app",
+     "type": "calyra",
+     "box": [
+      260,
+      690,
+      560,
+      1090
+     ]
+    }
+   ],
+   "fr": {
+    "t": "Et dans l’assiette ?",
+    "c": "ton dos se construit à la salle, ta taille dépend aussi de ce que tu manges : l’appli Calyra estime les calories et les macros de ton assiette en une photo",
+    "carte": {
+     "mois": "février 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MER",
+      "JEU",
+      "VEN",
+      "SAM",
+      "DIM"
+     ],
+     "calories": "Calories",
+     "proteines": "Protéines",
+     "lipides": "Lipides",
+     "glucides": "Glucides",
+     "micronutriments": "Micronutriments",
+     "voir_tout": "Voir tout",
+     "calcium": "Calcium"
+    }
+   },
+   "en": {
+    "t": "And on your plate?",
+    "c": "your back is built at the gym, your waist also depends on what you eat: the Calyra app estimates the calories and macros on your plate from one photo",
+    "carte": {
+     "mois": "February 2026",
+     "jours": [
+      "MON",
+      "TUE",
+      "WED",
+      "THU",
+      "FRI",
+      "SAT",
+      "SUN"
+     ],
+     "calories": "Calories",
+     "proteines": "Protein",
+     "lipides": "Fat",
+     "glucides": "Carbs",
+     "micronutriments": "Micronutrients",
+     "voir_tout": "See all",
+     "calcium": "Calcium"
+    }
+   },
+   "hu": {
+    "t": "És a tányérodon?",
+    "c": "a hátad az edzőteremben épül, a derekad azon is múlik, mit eszel: a Calyra alkalmazás egyetlen fotóból megbecsüli a tányérod kalóriáit és makróit",
+    "carte": {
+     "mois": "2026. február",
+     "jours": [
+      "H",
+      "K",
+      "SZE",
+      "CS",
+      "P",
+      "SZO",
+      "V"
+     ],
+     "calories": "Kalória",
+     "proteines": "Fehérje",
+     "lipides": "Zsír",
+     "glucides": "Szénhidrát",
+     "micronutriments": "Mikrotápanyagok",
+     "voir_tout": "Mind",
+     "calcium": "Kalcium"
+    }
+   },
+   "sr": {
+    "t": "A na tanjiru?",
+    "c": "leđa se grade u teretani, a struk zavisi i od onoga što jedeš: aplikacija Calyra iz jedne fotografije procenjuje kalorije i makroe na tvom tanjiru",
+    "carte": {
+     "mois": "februar 2026.",
+     "jours": [
+      "PON",
+      "UTO",
+      "SRE",
+      "ČET",
+      "PET",
+      "SUB",
+      "NED"
+     ],
+     "calories": "Kalorije",
+     "proteines": "Proteini",
+     "lipides": "Masti",
+     "glucides": "Ugljeni hidrati",
+     "micronutriments": "Mikronutrijenti",
+     "voir_tout": "Sve",
+     "calcium": "Kalcijum"
+    }
+   },
+   "it": {
+    "t": "E nel piatto?",
+    "c": "la schiena si costruisce in palestra, il punto vita dipende anche da cosa mangi: l’app Calyra stima calorie e macro del tuo piatto da una sola foto",
+    "carte": {
+     "mois": "febbraio 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MER",
+      "GIO",
+      "VEN",
+      "SAB",
+      "DOM"
+     ],
+     "calories": "Calorie",
+     "proteines": "Proteine",
+     "lipides": "Grassi",
+     "glucides": "Carboidrati",
+     "micronutriments": "Micronutrienti",
+     "voir_tout": "Vedi tutto",
+     "calcium": "Calcio"
+    }
+   },
+   "ro": {
+    "t": "Și în farfurie?",
+    "c": "spatele se construiește la sală, talia depinde și de ce mănânci: aplicația Calyra estimează caloriile și macro-urile din farfuria ta dintr-o singură poză",
+    "carte": {
+     "mois": "februarie 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MIE",
+      "JOI",
+      "VIN",
+      "SÂM",
+      "DUM"
+     ],
+     "calories": "Calorii",
+     "proteines": "Proteine",
+     "lipides": "Grăsimi",
+     "glucides": "Carbohidrați",
+     "micronutriments": "Micronutrienți",
+     "voir_tout": "Vezi tot",
+     "calcium": "Calciu"
+    }
+   },
+   "pt-BR": {
+    "t": "E no prato?",
+    "c": "as costas se constroem na academia, a cintura também depende do que você come: o app Calyra estima as calorias e os macros do seu prato com uma foto só",
+    "carte": {
+     "mois": "fevereiro de 2026",
+     "jours": [
+      "SEG",
+      "TER",
+      "QUA",
+      "QUI",
+      "SEX",
+      "SÁB",
+      "DOM"
+     ],
+     "calories": "Calorias",
+     "proteines": "Proteínas",
+     "lipides": "Gorduras",
+     "glucides": "Carboidratos",
+     "micronutriments": "Micronutrientes",
+     "voir_tout": "Ver tudo",
+     "calcium": "Cálcio"
+    }
+   }
+  },
+  {
+   "image": "images/source/7462991733756808470/4.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      63,
+      588,
+      940,
+      82
+     ],
+     "taille": 62
+    },
+    {
+     "id": "r",
+     "type": "sous",
+     "box": [
+      194,
+      672,
+      678,
+      70
+     ],
+     "taille": 52
+    }
+   ],
+   "fr": {
+    "t": "Rowing barre",
+    "r": "4x12reps"
+   },
+   "en": {
+    "t": "Barbell row",
+    "r": "4x12 reps"
+   },
+   "hu": {
+    "t": "Döntött törzsű evezés rúddal",
+    "r": "4x12 ismétlés"
+   },
+   "sr": {
+    "t": "Veslanje sa šipkom",
+    "r": "4x12 ponavljanja"
+   },
+   "it": {
+    "t": "Rematore con bilanciere",
+    "r": "4x12 ripetizioni"
+   },
+   "ro": {
+    "t": "Ramat cu bara",
+    "r": "4x12 repetări"
+   },
+   "pt-BR": {
+    "t": "Remada curvada com barra",
+    "r": "4x12 repetições"
+   }
+  },
+  {
+   "image": "images/source/7462991733756808470/5.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      63,
+      578,
+      940,
+      80
+     ],
+     "taille": 59
+    },
+    {
+     "id": "r",
+     "type": "sous",
+     "box": [
+      199,
+      662,
+      678,
+      62
+     ],
+     "taille": 55
+    }
+   ],
+   "fr": {
+    "t": "Face pull",
+    "r": "4x10"
+   },
+   "en": {
+    "t": "Face pull",
+    "r": "4x10"
+   },
+   "hu": {
+    "t": "Face pull",
+    "r": "4x10"
+   },
+   "sr": {
+    "t": "Face pull",
+    "r": "4x10"
+   },
+   "it": {
+    "t": "Face pull",
+    "r": "4x10"
+   },
+   "ro": {
+    "t": "Face pull",
+    "r": "4x10"
+   },
+   "pt-BR": {
+    "t": "Face pull",
+    "r": "4x10"
+   }
+  }
+ ]
+}

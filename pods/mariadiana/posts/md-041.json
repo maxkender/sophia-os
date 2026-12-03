@@ -8,10 +8,36 @@
  },
  "type_bleo": "full_test",
  "titre": {
-  "en": "Paintings With Stories That Still Hurt"
+  "en": "Paintings With Stories That Still Hurt",
+  "fr": "Des tableaux qui font encore mal",
+  "es-419": "Pinturas con historias que todavía duelen",
+  "it": "Quadri con storie che fanno ancora male",
+  "el": "Πίνακες με ιστορίες που ακόμα πονάνε",
+  "hu": "Festmények, amelyek története még mindig fáj",
+  "sr": "Slike sa pričama koje još uvek bole",
+  "hr": "Slike s pričama koje još uvijek bole",
+  "lv": "Gleznas ar stāstiem, kas joprojām sāp",
+  "ro": "Tablouri cu povești care încă dor",
+  "pt-BR": "Pinturas com histórias que ainda doem",
+  "cs": "Obrazy s příběhy, které pořád bolí",
+  "de": "Gemälde, die noch wehtun",
+  "tr": "Hâlâ acıtan hikâyeleri olan tablolar"
  },
  "legendes": {
-  "en": "#arthistory #painting #rembrandt #daumier #museum"
+  "en": "#arthistory #painting #rembrandt #daumier #museum",
+  "fr": "#histoiredelart #peinture #rembrandt #daumier #musée",
+  "es-419": "#historiadelarte #pintura #rembrandt #daumier #museo",
+  "it": "#storiadellarte #pittura #rembrandt #daumier #museo",
+  "el": "#ιστορίατηςτέχνης #ζωγραφική #rembrandt #daumier #μουσείο",
+  "hu": "#művészettörténet #festészet #rembrandt #daumier #múzeum",
+  "sr": "#istorijaumetnosti #slikarstvo #rembrandt #daumier #muzej",
+  "hr": "#povijestumjetnosti #slikarstvo #rembrandt #daumier #muzej",
+  "lv": "#mākslasvēsture #glezniecība #rembrandt #daumier #muzejs",
+  "ro": "#istoriaartei #pictură #rembrandt #daumier #muzeu",
+  "pt-BR": "#históriadaarte #pintura #rembrandt #daumier #museu",
+  "cs": "#dějinyumění #malířství #rembrandt #daumier #muzeum",
+  "de": "#kunstgeschichte #malerei #rembrandt #daumier #museum",
+  "tr": "#sanattarihi #resim #rembrandt #daumier #müze"
  },
  "musique": {
   "titre": "la petite fille de la mer",
@@ -64,6 +90,45 @@
    },
    "en": {
     "titre": "Paintings With Stories That Still Hurt"
+   },
+   "fr": {
+    "titre": "Des tableaux qui font encore mal"
+   },
+   "es-419": {
+    "titre": "Pinturas con historias que todavía duelen"
+   },
+   "it": {
+    "titre": "Quadri con storie che fanno ancora male"
+   },
+   "el": {
+    "titre": "Πίνακες με ιστορίες που ακόμα πονάνε"
+   },
+   "hu": {
+    "titre": "Festmények, amelyek története még mindig fáj"
+   },
+   "sr": {
+    "titre": "Slike sa pričama koje još uvek bole"
+   },
+   "hr": {
+    "titre": "Slike s pričama koje još uvijek bole"
+   },
+   "lv": {
+    "titre": "Gleznas ar stāstiem, kas joprojām sāp"
+   },
+   "ro": {
+    "titre": "Tablouri cu povești care încă dor"
+   },
+   "pt-BR": {
+    "titre": "Pinturas com histórias que ainda doem"
+   },
+   "cs": {
+    "titre": "Obrazy s příběhy, které pořád bolí"
+   },
+   "de": {
+    "titre": "Gemälde, die noch wehtun"
+   },
+   "tr": {
+    "titre": "Hâlâ acıtan hikâyeleri olan tablolar"
    }
   },
   {
@@ -72,6 +137,71 @@
    "en": {
     "titre": "Self-Portrait with a Harp",
     "texte": "was shown at the Paris Salon of 1791. A few years later, Rose-Adélaïde Ducreux sailed to Saint-Domingue with her husband. She died there of yellow fever in 1802, barely forty.",
+    "artiste": "Rose-Adélaïde Ducreux"
+   },
+   "fr": {
+    "titre": "Autoportrait à la harpe",
+    "texte": "a été exposé au Salon de Paris en 1791. Quelques années plus tard, Rose-Adélaïde Ducreux est partie pour Saint-Domingue avec son mari. Elle y est morte de la fièvre jaune en 1802, à quarante ans à peine.",
+    "artiste": "Rose-Adélaïde Ducreux"
+   },
+   "es-419": {
+    "titre": "Autorretrato con arpa",
+    "texte": "se expuso en el Salón de París de 1791. Unos años después, Rose-Adélaïde Ducreux viajó a Saint-Domingue con su esposo. Allí murió de fiebre amarilla en 1802, con apenas cuarenta años.",
+    "artiste": "Rose-Adélaïde Ducreux"
+   },
+   "it": {
+    "titre": "Autoritratto con arpa",
+    "texte": "fu esposto al Salon di Parigi del 1791. Qualche anno dopo, Rose-Adélaïde Ducreux partì per Saint-Domingue con il marito. Lì morì di febbre gialla nel 1802, a quarant'anni appena.",
+    "artiste": "Rose-Adélaïde Ducreux"
+   },
+   "el": {
+    "titre": "Αυτοπροσωπογραφία με άρπα",
+    "texte": "εκτέθηκε στο Σαλόν του Παρισιού το 1791. Λίγα χρόνια αργότερα, η Ροζ-Αντελαΐντ Ντικρέ ταξίδεψε στον Άγιο Δομίνικο με τον σύζυγό της. Πέθανε εκεί από κίτρινο πυρετό το 1802, μόλις σαράντα χρονών.",
+    "artiste": "Ροζ-Αντελαΐντ Ντικρέ"
+   },
+   "hu": {
+    "titre": "Önarckép hárfával",
+    "texte": "az 1791-es párizsi Szalonon állították ki. Néhány évvel később Rose-Adélaïde Ducreux a férjével Saint-Domingue-ba hajózott. Ott halt meg sárgalázban 1802-ben, alig negyvenévesen.",
+    "artiste": "Rose-Adélaïde Ducreux"
+   },
+   "sr": {
+    "titre": "Autoportret sa harfom",
+    "texte": "izložen je na pariskom Salonu 1791. Nekoliko godina kasnije, Roz-Adelaid Dikre otplovila je sa mužem na San Domingo. Tamo je umrla od žute groznice 1802, sa jedva četrdeset godina.",
+    "artiste": "Roz-Adelaid Dikre"
+   },
+   "hr": {
+    "titre": "Autoportret s harfom",
+    "texte": "izložen je na pariškom Salonu 1791. Nekoliko godina poslije Rose-Adélaïde Ducreux otplovila je s mužem na Saint-Domingue. Ondje je umrla od žute groznice 1802., s jedva četrdeset godina.",
+    "artiste": "Rose-Adélaïde Ducreux"
+   },
+   "lv": {
+    "titre": "Pašportrets ar arfu",
+    "texte": "tika izstādīts Parīzes Salonā 1791. gadā. Dažus gadus vēlāk Roza Adelaīda Dikrē kopā ar vīru aizbrauca uz Sendomingu. Tur viņa 1802. gadā nomira no dzeltenā drudža, tikko četrdesmit gadus veca.",
+    "artiste": "Roza Adelaīda Dikrē"
+   },
+   "ro": {
+    "titre": "Autoportret cu harpă",
+    "texte": "a fost expus la Salonul de la Paris din 1791. Câțiva ani mai târziu, Rose-Adélaïde Ducreux a plecat cu soțul ei la Saint-Domingue. A murit acolo de febră galbenă în 1802, la abia patruzeci de ani.",
+    "artiste": "Rose-Adélaïde Ducreux"
+   },
+   "pt-BR": {
+    "titre": "Autorretrato com harpa",
+    "texte": "foi exposto no Salão de Paris de 1791. Alguns anos depois, Rose-Adélaïde Ducreux viajou para Saint-Domingue com o marido. Morreu lá de febre amarela em 1802, com apenas quarenta anos.",
+    "artiste": "Rose-Adélaïde Ducreux"
+   },
+   "cs": {
+    "titre": "Autoportrét s harfou",
+    "texte": "byl vystaven na pařížském Salonu roku 1791. O pár let později odplula Rose-Adélaïde Ducreuxová s manželem na Saint-Domingue. Zemřela tam na žlutou zimnici roku 1802, sotva čtyřicetiletá.",
+    "artiste": "Rose-Adélaïde Ducreuxová"
+   },
+   "de": {
+    "titre": "Selbstbildnis mit Harfe",
+    "texte": "wurde 1791 im Pariser Salon gezeigt. Einige Jahre später segelte Rose-Adélaïde Ducreux mit ihrem Mann nach Saint-Domingue. Dort starb sie 1802 am Gelbfieber, kaum vierzig Jahre alt.",
+    "artiste": "Rose-Adélaïde Ducreux"
+   },
+   "tr": {
+    "titre": "Arpla Otoportre",
+    "texte": "1791'de Paris Salonu'nda sergilendi. Birkaç yıl sonra Rose-Adélaïde Ducreux kocasıyla birlikte Saint-Domingue'e gitti. 1802'de orada sarıhummadan öldü; daha kırk yaşındaydı.",
     "artiste": "Rose-Adélaïde Ducreux"
    }
   },
@@ -82,6 +212,71 @@
     "titre": "The Empress Eugénie",
     "texte": "was painted in 1854, when she was 28 and empress of France. Her only son was killed in 1879, at 23, fighting in southern Africa. She lived on until 1920.",
     "artiste": "Franz Xaver Winterhalter"
+   },
+   "fr": {
+    "titre": "L'Impératrice Eugénie",
+    "texte": "a été peinte en 1854, quand elle avait 28 ans et était impératrice des Français. Son fils unique a été tué en 1879, à 23 ans, en combattant en Afrique australe. Elle a vécu jusqu'en 1920.",
+    "artiste": "Franz Xaver Winterhalter"
+   },
+   "es-419": {
+    "titre": "La emperatriz Eugenia",
+    "texte": "fue pintada en 1854, cuando tenía 28 años y era emperatriz de Francia. Su único hijo murió en combate en 1879, a los 23, en el sur de África. Ella vivió hasta 1920.",
+    "artiste": "Franz Xaver Winterhalter"
+   },
+   "it": {
+    "titre": "L'imperatrice Eugenia",
+    "texte": "fu dipinta nel 1854, quando aveva 28 anni ed era imperatrice dei francesi. Il suo unico figlio fu ucciso nel 1879, a 23 anni, combattendo nell'Africa australe. Lei visse fino al 1920.",
+    "artiste": "Franz Xaver Winterhalter"
+   },
+   "el": {
+    "titre": "Η αυτοκράτειρα Ευγενία",
+    "texte": "ζωγραφίστηκε το 1854, όταν ήταν 28 χρονών και αυτοκράτειρα της Γαλλίας. Ο μοναχογιός της σκοτώθηκε το 1879, στα 23 του, πολεμώντας στη νότια Αφρική. Εκείνη έζησε ως το 1920.",
+    "artiste": "Φραντς Ξάβερ Βίντερχαλτερ"
+   },
+   "hu": {
+    "titre": "Eugénia császárné",
+    "texte": "1854-ben készült, amikor 28 éves volt és Franciaország császárnéja. Egyetlen fia 1879-ben, 23 évesen esett el a dél-afrikai harcokban. Ő 1920-ig élt.",
+    "artiste": "Franz Xaver Winterhalter"
+   },
+   "sr": {
+    "titre": "Carica Eženi",
+    "texte": "naslikana je 1854, kada je imala 28 godina i bila carica Francuske. Njen jedini sin poginuo je 1879, sa 23 godine, boreći se na jugu Afrike. Ona je živela do 1920.",
+    "artiste": "Franc Ksaver Vinterhalter"
+   },
+   "hr": {
+    "titre": "Carica Eugenija",
+    "texte": "naslikana je 1854., kad je imala 28 godina i bila francuska carica. Njezin jedini sin poginuo je 1879., s 23 godine, boreći se na jugu Afrike. Ona je živjela do 1920.",
+    "artiste": "Franz Xaver Winterhalter"
+   },
+   "lv": {
+    "titre": "Imperatore Eiženija",
+    "texte": "tika gleznota 1854. gadā, kad viņai bija 28 gadi un viņa bija Francijas imperatore. Viņas vienīgais dēls krita 1879. gadā, 23 gadu vecumā, cīnoties Āfrikas dienvidos. Viņa nodzīvoja līdz 1920. gadam.",
+    "artiste": "Francs Ksavers Vinterhalters"
+   },
+   "ro": {
+    "titre": "Împărăteasa Eugénie",
+    "texte": "a fost pictată în 1854, când avea 28 de ani și era împărăteasa Franței. Singurul ei fiu a fost ucis în 1879, la 23 de ani, luptând în sudul Africii. Ea a trăit până în 1920.",
+    "artiste": "Franz Xaver Winterhalter"
+   },
+   "pt-BR": {
+    "titre": "A imperatriz Eugênia",
+    "texte": "foi pintada em 1854, quando tinha 28 anos e era imperatriz da França. Seu único filho foi morto em 1879, aos 23, lutando no sul da África. Ela viveu até 1920.",
+    "artiste": "Franz Xaver Winterhalter"
+   },
+   "cs": {
+    "titre": "Císařovna Evženie",
+    "texte": "byla namalována roku 1854, kdy jí bylo 28 a byla francouzskou císařovnou. Její jediný syn padl roku 1879, ve 23 letech, v bojích na jihu Afriky. Ona žila až do roku 1920.",
+    "artiste": "Franz Xaver Winterhalter"
+   },
+   "de": {
+    "titre": "Kaiserin Eugénie",
+    "texte": "wurde 1854 gemalt, als sie 28 und Kaiserin der Franzosen war. Ihr einziger Sohn fiel 1879 mit 23 Jahren bei Kämpfen im südlichen Afrika. Sie lebte noch bis 1920.",
+    "artiste": "Franz Xaver Winterhalter"
+   },
+   "tr": {
+    "titre": "İmparatoriçe Eugénie",
+    "texte": "1854'te, o 28 yaşında ve Fransa imparatoriçesiyken yapıldı. Tek oğlu 1879'da, 23 yaşında, güney Afrika'da savaşırken öldürüldü. Kendisi 1920'ye kadar yaşadı.",
+    "artiste": "Franz Xaver Winterhalter"
    }
   },
   {
@@ -91,6 +286,71 @@
     "titre": "Flora",
     "texte": "may show Hendrickje Stoffels, who lived with Rembrandt. In 1654 the church summoned her for living with him without marriage and barred her from communion. She died in 1663.",
     "artiste": "Rembrandt"
+   },
+   "fr": {
+    "titre": "Flora",
+    "texte": "représente peut-être Hendrickje Stoffels, qui vivait avec Rembrandt. En 1654, l'Église l'a convoquée parce qu'elle vivait avec lui sans être mariée et l'a privée de communion. Elle est morte en 1663.",
+    "artiste": "Rembrandt"
+   },
+   "es-419": {
+    "titre": "Flora",
+    "texte": "quizá muestra a Hendrickje Stoffels, que vivía con Rembrandt. En 1654 la iglesia la citó por vivir con él sin estar casados y le prohibió comulgar. Murió en 1663.",
+    "artiste": "Rembrandt"
+   },
+   "it": {
+    "titre": "Flora",
+    "texte": "forse ritrae Hendrickje Stoffels, che viveva con Rembrandt. Nel 1654 la chiesa la convocò perché viveva con lui senza essere sposata e le vietò la comunione. Morì nel 1663.",
+    "artiste": "Rembrandt"
+   },
+   "el": {
+    "titre": "Φλώρα",
+    "texte": "ίσως απεικονίζει τη Χέντρικιε Στόφελς, που ζούσε με τον Ρέμπραντ. Το 1654 η εκκλησία την κάλεσε επειδή ζούσε μαζί του χωρίς γάμο και της απαγόρευσε τη θεία κοινωνία. Πέθανε το 1663.",
+    "artiste": "Ρέμπραντ"
+   },
+   "hu": {
+    "titre": "Flora",
+    "texte": "talán Hendrickje Stoffelst ábrázolja, aki Rembrandttal élt. 1654-ben az egyház maga elé idézte, mert házasság nélkül élt vele, és eltiltotta az úrvacsorától. 1663-ban halt meg.",
+    "artiste": "Rembrandt"
+   },
+   "sr": {
+    "titre": "Flora",
+    "texte": "možda prikazuje Hendrikje Stofels, koja je živela sa Rembrantom. Crkva ju je 1654. pozvala na odgovornost jer je živela s njim nevenčana i zabranila joj pričest. Umrla je 1663.",
+    "artiste": "Rembrant"
+   },
+   "hr": {
+    "titre": "Flora",
+    "texte": "možda prikazuje Hendrickje Stoffels, koja je živjela s Rembrandtom. Crkva ju je 1654. pozvala na odgovornost jer je s njim živjela nevjenčana i zabranila joj pričest. Umrla je 1663.",
+    "artiste": "Rembrandt"
+   },
+   "lv": {
+    "titre": "Flora",
+    "texte": "iespējams, attēlo Hendriki Stofelsu, kas dzīvoja kopā ar Rembrantu. 1654. gadā baznīca viņu izsauca, jo viņa dzīvoja ar viņu nesalaulāta, un liedza viņai dievgaldu. Viņa nomira 1663. gadā.",
+    "artiste": "Rembrants"
+   },
+   "ro": {
+    "titre": "Flora",
+    "texte": "o înfățișează poate pe Hendrickje Stoffels, care trăia cu Rembrandt. În 1654, biserica a chemat-o pentru că trăia cu el fără să fie căsătoriți și i-a interzis împărtășania. A murit în 1663.",
+    "artiste": "Rembrandt"
+   },
+   "pt-BR": {
+    "titre": "Flora",
+    "texte": "talvez mostre Hendrickje Stoffels, que vivia com Rembrandt. Em 1654, a igreja a convocou por viver com ele sem ser casada e a proibiu de comungar. Ela morreu em 1663.",
+    "artiste": "Rembrandt"
+   },
+   "cs": {
+    "titre": "Flora",
+    "texte": "možná zobrazuje Hendrickje Stoffelsovou, která žila s Rembrandtem. Roku 1654 si ji církev předvolala, protože s ním žila bez sňatku, a vyloučila ji z přijímání. Zemřela roku 1663.",
+    "artiste": "Rembrandt"
+   },
+   "de": {
+    "titre": "Flora",
+    "texte": "zeigt vielleicht Hendrickje Stoffels, die mit Rembrandt zusammenlebte. 1654 lud die Kirche sie vor, weil sie unverheiratet mit ihm lebte, und schloss sie vom Abendmahl aus. Sie starb 1663.",
+    "artiste": "Rembrandt"
+   },
+   "tr": {
+    "titre": "Flora",
+    "texte": "belki de Rembrandt'la birlikte yaşayan Hendrickje Stoffels'i gösteriyor. 1654'te kilise, onunla evlenmeden yaşadığı için onu çağırıp komünyondan men etti. 1663'te öldü.",
+    "artiste": "Rembrandt"
    }
   },
   {
@@ -99,6 +359,71 @@
    "en": {
     "titre": "The Third-Class Carriage",
     "texte": "shows a grandmother, a young mother and her baby on a hard wooden bench. Old and nearly blind, Daumier was given a house by his friend Corot. I only noticed the boy asleep beside the grandmother because of Artura, which zooms into the details you'd miss.",
+    "artiste": "Honoré Daumier"
+   },
+   "fr": {
+    "titre": "Le Wagon de troisième classe",
+    "texte": "montre une grand-mère, une jeune mère et son bébé sur un dur banc de bois. Vieux et presque aveugle, Daumier a reçu une maison de son ami Corot. Je n'ai remarqué le garçon endormi à côté de la grand-mère que grâce à Artura, qui zoome sur les détails qu'on raterait.",
+    "artiste": "Honoré Daumier"
+   },
+   "es-419": {
+    "titre": "El vagón de tercera clase",
+    "texte": "muestra a una abuela, una joven madre y su bebé en un duro banco de madera. Viejo y casi ciego, Daumier recibió una casa de regalo de su amigo Corot. Solo noté al niño dormido junto a la abuela gracias a Artura, que hace zoom en los detalles que se te escaparían.",
+    "artiste": "Honoré Daumier"
+   },
+   "it": {
+    "titre": "Il vagone di terza classe",
+    "texte": "mostra una nonna, una giovane madre e il suo bambino su una dura panca di legno. Vecchio e quasi cieco, Daumier ricevette in dono una casa dall'amico Corot. Ho notato il ragazzo addormentato accanto alla nonna solo grazie ad Artura, che fa lo zoom sui dettagli che ti sfuggirebbero.",
+    "artiste": "Honoré Daumier"
+   },
+   "el": {
+    "titre": "Το βαγόνι τρίτης θέσης",
+    "texte": "δείχνει μια γιαγιά, μια νεαρή μητέρα και το μωρό της σε ένα σκληρό ξύλινο παγκάκι. Γέρος και σχεδόν τυφλός, ο Ντομιέ πήρε ένα σπίτι δώρο από τον φίλο του τον Κορό. Πρόσεξα το αγόρι που κοιμάται δίπλα στη γιαγιά μόνο χάρη στο Artura, που κάνει ζουμ στις λεπτομέρειες που θα σου ξέφευγαν.",
+    "artiste": "Ονορέ Ντομιέ"
+   },
+   "hu": {
+    "titre": "Harmadosztályú kocsi",
+    "texte": "egy nagymamát, egy fiatal anyát és a kisbabáját mutatja egy kemény fapadon. Idős korában, szinte vakon Daumier házat kapott a barátjától, Corot-tól. A nagymama mellett alvó fiút csak az Artura appnak köszönhetően vettem észre, ami ráközelít a részletekre, amelyek elkerülnék a figyelmedet.",
+    "artiste": "Honoré Daumier"
+   },
+   "sr": {
+    "titre": "Vagon treće klase",
+    "texte": "prikazuje baku, mladu majku i njenu bebu na tvrdoj drvenoj klupi. Star i gotovo slep, Domije je dobio kuću na poklon od prijatelja Koroa. Dečaka koji spava pored bake primetila sam tek zahvaljujući aplikaciji Artura, koja zumira detalje koji bi ti inače promakli.",
+    "artiste": "Onore Domije"
+   },
+   "hr": {
+    "titre": "Vagon trećeg razreda",
+    "texte": "prikazuje baku, mladu majku i njezinu bebu na tvrdoj drvenoj klupi. Star i gotovo slijep, Daumier je na dar dobio kuću od prijatelja Corota. Dječaka koji spava kraj bake primijetila sam tek zahvaljujući aplikaciji Artura, koja zumira detalje koji bi ti inače promakli.",
+    "artiste": "Honoré Daumier"
+   },
+   "lv": {
+    "titre": "Trešās klases vagons",
+    "texte": "attēlo vecmāmiņu, jaunu māti un viņas mazuli uz cieta koka sola. Vecs un gandrīz akls, Domjē saņēma māju dāvanā no sava drauga Koro. Zēnu, kas guļ blakus vecmāmiņai, pamanīju tikai pateicoties lietotnei Artura, kas pietuvina detaļas, kuras tu citādi palaistu garām.",
+    "artiste": "Onorē Domjē"
+   },
+   "ro": {
+    "titre": "Vagonul de clasa a treia",
+    "texte": "arată o bunică, o mamă tânără și bebelușul ei pe o bancă tare de lemn. Bătrân și aproape orb, Daumier a primit o casă în dar de la prietenul său Corot. Am observat băiatul adormit lângă bunică doar datorită aplicației Artura, care face zoom pe detaliile pe care le-ai rata.",
+    "artiste": "Honoré Daumier"
+   },
+   "pt-BR": {
+    "titre": "O vagão de terceira classe",
+    "texte": "mostra uma avó, uma jovem mãe e seu bebê num duro banco de madeira. Velho e quase cego, Daumier ganhou uma casa do amigo Corot. Só notei o menino dormindo ao lado da avó graças ao app Artura, que dá zoom nos detalhes que passariam despercebidos.",
+    "artiste": "Honoré Daumier"
+   },
+   "cs": {
+    "titre": "Vagon třetí třídy",
+    "texte": "zachycuje babičku, mladou matku a její miminko na tvrdé dřevěné lavici. Starý a téměř slepý Daumier dostal od svého přítele Corota darem dům. Chlapce, který spí vedle babičky, jsem si všimla jen díky aplikaci Artura, která přibližuje detaily, jež by ti unikly.",
+    "artiste": "Honoré Daumier"
+   },
+   "de": {
+    "titre": "Der Waggon dritter Klasse",
+    "texte": "zeigt eine Großmutter, eine junge Mutter und ihr Baby auf einer harten Holzbank. Alt und fast blind, bekam Daumier von seinem Freund Corot ein Haus geschenkt. Den Jungen, der neben der Großmutter schläft, habe ich erst dank der App Artura bemerkt, die in die Details zoomt, die man sonst übersieht.",
+    "artiste": "Honoré Daumier"
+   },
+   "tr": {
+    "titre": "Üçüncü Sınıf Vagon",
+    "texte": "sert bir tahta bankta bir büyükanneyi, genç bir anneyi ve bebeğini gösteriyor. Yaşlı ve neredeyse kör olan Daumier'ye dostu Corot bir ev hediye etti. Büyükannenin yanında uyuyan çocuğu ancak Artura uygulaması sayesinde fark ettim, gözden kaçacak ayrıntılara zoom yapıyor.",
     "artiste": "Honoré Daumier"
    }
   }

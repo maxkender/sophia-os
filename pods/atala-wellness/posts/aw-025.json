@@ -1,0 +1,130 @@
+{
+ "id": "aw-025",
+ "type_bleo": "full_test",
+ "source": {
+  "url": "https://www.tiktok.com/@healthy_with_emma6/photo/7698680855316745505",
+  "vues": 12300,
+  "publie_le": "2026-10-20",
+  "accroche": "6 habitudes wellness qui font leurs effets au bout d'une semaine (validées par la science)"
+ },
+ "titre": {
+  "en": "6 wellness habits that make winter feel cozier in a week"
+ },
+ "legendes": {
+  "en": "winter, but make it cozy 🤍 #wellness #healthyhabits #thatgirl #winterroutine #slowliving"
+ },
+ "musique": {
+  "titre": "save a prayer",
+  "url": "https://www.tiktok.com/music/save-a-prayer-7676605388539693838"
+ },
+ "notes": "Full test (boîte vide ; rythme 2 : 2e livraison du jour en full test, ROUTINE §5.2). Pas d'angle de placement (03/12). Famille « 6 habitudes wellness qui font leur effet au bout d'une semaine » de @healthy_with_emma6, sujet : l'hiver cosy. 7 slides, Calyra en 5e (variante V11 : les assiettes chaudes plutôt que la livraison, photo repas-25.jpg, la vraie carte calories et macros de l'appli, sans logo). Le bain : un bain chaud avant le coucher aide à s'endormir (méta-analyse Haghayegh et al., Sleep Medicine Reviews 2019). Photos : banque de l'OS, sans célébrité, ni visage mis en avant, ni marque.",
+ "banque": {
+  "images/banque/hc-couv-a.jpg": "e7020874-7399-4817-ac36-a11a03890412",
+  "images/banque/hc-couv-b.jpg": "465b4f7d-88a7-4736-96ee-069e73d64dda",
+  "images/banque/hc-bougies.jpg": "4cdbc7fa-3337-4bb1-883a-c97ae42e3726",
+  "images/banque/hc-the.jpg": "6a22aea0-9241-4d43-8717-7e25452f72bc",
+  "images/banque/hc-fenetre.jpg": "4ee44fde-123a-4b7e-a800-2ed6762ebc78",
+  "images/banque/repas-25.jpg": "0e528bec-c7d6-461d-97dc-2fc6b85b911b",
+  "images/banque/hc-bain.jpg": "64b03f5f-269d-4823-ae2f-fe231e73fec8",
+  "images/banque/hc-feu.jpg": "906efe25-025a-46ae-83f0-6892935eeb59"
+ },
+ "slides": [
+  {
+   "type": "couverture",
+   "photos": [
+    "images/banque/hc-couv-a.jpg",
+    "images/banque/hc-couv-b.jpg"
+   ],
+   "en": {
+    "titre": "6 wellness habits that make winter feel cozier in a week",
+    "note": "(that actually work)"
+   }
+  },
+  {
+   "type": "habitude",
+   "photo": "images/banque/hc-bougies.jpg",
+   "en": {
+    "titre": "candles _instead of the big light_",
+    "intro": "after 6pm, _soft light only_",
+    "paragraphes": [
+     "warm, low light makes a dark evening feel _calm instead of gloomy_",
+     "two or three candles, _a small lamp_"
+    ],
+    "chute": "soft light, _soft mood_"
+   }
+  },
+  {
+   "type": "habitude",
+   "photo": "images/banque/hc-the.jpg",
+   "en": {
+    "titre": "tea _under the blanket_",
+    "intro": "the 4pm ritual _winter deserves_",
+    "paragraphes": [
+     "a warm cup in your hands is _the coziest pause_ of the day",
+     "herbal after 4pm, _so sleep stays easy_"
+    ],
+    "chute": "warm hands, _calm head_"
+   }
+  },
+  {
+   "type": "habitude",
+   "photo": "images/banque/hc-fenetre.jpg",
+   "en": {
+    "titre": "a cup _by the window at dusk_",
+    "intro": "it's dark at 4pm anyway, _so pause_",
+    "paragraphes": [
+     "five quiet minutes watching the street lights come on _makes the day feel complete_",
+     "a cup, a candle, _no screen_"
+    ],
+    "chute": "slow down _with the light_"
+   }
+  },
+  {
+   "type": "calyra",
+   "photo": "images/banque/repas-25.jpg",
+   "en": {
+    "titre": "_warm plates_, not takeout",
+    "intro": "winter makes me want _everything delivered_",
+    "paragraphes": [
+     "roasted sweet potato and chicken is just as cozy and _way more filling_",
+     "my tip: the Calyra app shows me _the calories and macros_ of my plate from one photo"
+    ],
+    "appli": "Calyra",
+    "sous": "Calorie tracker by photo",
+    "legende": "the app:",
+    "carte": {
+     "calories": "Calories",
+     "proteines": "Protein",
+     "lipides": "Fat",
+     "glucides": "Carbs"
+    }
+   }
+  },
+  {
+   "type": "habitude",
+   "photo": "images/banque/hc-bain.jpg",
+   "en": {
+    "titre": "a warm bath _before bed_",
+    "intro": "the coziest way _to end the day_",
+    "paragraphes": [
+     "warm water then cool sheets: _you fall asleep easier_",
+     "one candle, _no phone_"
+    ],
+    "chute": "warm up, _wind down_"
+   }
+  },
+  {
+   "type": "habitude",
+   "photo": "images/banque/hc-feu.jpg",
+   "en": {
+    "titre": "evenings _by the fire_",
+    "intro": "or the closest _cozy corner_",
+    "paragraphes": [
+     "a blanket, a warm spot, nothing to do: _winter feels softer_",
+     "call a friend, _read a chapter_"
+    ],
+    "chute": "stay in, _feel good_"
+   }
+  }
+ ]
+}

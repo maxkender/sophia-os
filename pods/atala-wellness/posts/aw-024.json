@@ -1,0 +1,129 @@
+{
+ "id": "aw-024",
+ "type_bleo": "full_test",
+ "source": {
+  "url": "https://www.tiktok.com/@healthy_with_emma6/video/7694962320807709984",
+  "vues": 5714,
+  "accroche": "les habitudes que j'ai volées aux filles toujours parfaites"
+ },
+ "titre": {
+  "en": "habits i stole from girls who always have their life together"
+ },
+ "legendes": {
+  "en": "sunday reset, calmer week 🤍 #wellness #healthyhabits #thatgirl #sundayreset #selfcare"
+ },
+ "musique": {
+  "titre": "save a prayer",
+  "url": "https://www.tiktok.com/music/save-a-prayer-7676605388539693838"
+ },
+ "notes": "Full test (boîte vide ; rythme 2, jauge à 1 full test, puis boîte vide : ROUTINE §5.2). Pas d'angle de placement (node ../angle.mjs, 03/12). Famille « les habitudes que j'ai volées aux filles toujours parfaites » (155.5k chez @healthy_with_emma6), sujet : le reset du dimanche. 7 slides, Calyra en 5e (variante V10 : le dîner qui cale, photo repas-24.jpg, la vraie carte calories et macros de l'appli, sans logo). Aucune promesse ni chiffre de santé. Photos : banque de l'OS, sans célébrité, ni visage, ni marque.",
+ "banque": {
+  "images/banque/lt-couv-a.jpg": "900d6905-41c0-441f-b461-6350511354a6",
+  "images/banque/lt-couv-b.jpg": "32f7974f-99d9-46bc-8f8c-22e825e39f41",
+  "images/banque/lt-tulipes.jpg": "2bcbf840-8e5c-45c0-8178-b2927382d008",
+  "images/banque/lt-tricot.jpg": "846a3885-e567-49e4-90e6-df0ebadc9df5",
+  "images/banque/lt-echarpe.jpg": "b3cac957-bf49-4ae3-a94b-ca1713a70316",
+  "images/banque/repas-24.jpg": "09434366-cf2c-401b-b1df-fea14d476ec8",
+  "images/banque/lt-feu.jpg": "1d37d344-9ad7-4b7c-9237-4d78d2fa0e6e",
+  "images/banque/lt-bougie.jpg": "bccbead6-8731-40c1-872b-20cd70b81d3a"
+ },
+ "slides": [
+  {
+   "type": "couverture",
+   "photos": [
+    "images/banque/lt-couv-a.jpg",
+    "images/banque/lt-couv-b.jpg"
+   ],
+   "en": {
+    "titre": "habits i stole from girls who always have their life together",
+    "note": "(sunday reset edition)"
+   }
+  },
+  {
+   "type": "habitude",
+   "photo": "images/banque/lt-tulipes.jpg",
+   "en": {
+    "titre": "fresh flowers _every sunday_",
+    "intro": "a little bunch, _a whole week of joy_",
+    "paragraphes": [
+     "a vase on the table makes the whole room _feel taken care of_",
+     "tulips in winter, _peonies in spring_"
+    ],
+    "chute": "small thing, _big mood_"
+   }
+  },
+  {
+   "type": "habitude",
+   "photo": "images/banque/lt-tricot.jpg",
+   "en": {
+    "titre": "knit _instead of scrolling_",
+    "intro": "hands busy, _phone away_",
+    "paragraphes": [
+     "one row at a time, your evening _slows right down_",
+     "a scarf takes weeks, _that's the point_"
+    ],
+    "chute": "slow hands, _quiet head_"
+   }
+  },
+  {
+   "type": "habitude",
+   "photo": "images/banque/lt-echarpe.jpg",
+   "en": {
+    "titre": "a sunday walk, _scarf on_",
+    "intro": "cold air, _clear head_",
+    "paragraphes": [
+     "30 minutes outside resets you for _the week ahead_",
+     "no destination, _just walk_"
+    ],
+    "chute": "bundle up, _go out_"
+   }
+  },
+  {
+   "type": "calyra",
+   "photo": "images/banque/repas-24.jpg",
+   "en": {
+    "titre": "a dinner that _actually holds you_",
+    "intro": "a tiny dinner had me _in the fridge at 11pm_",
+    "paragraphes": [
+     "protein, veggies and good carbs on one plate _keep you full all evening_",
+     "my tip: i snap my plate with the Calyra app and see _its calories and macros_ in seconds"
+    ],
+    "appli": "Calyra",
+    "sous": "Calorie tracker by photo",
+    "legende": "the app:",
+    "carte": {
+     "calories": "Calories",
+     "proteines": "Protein",
+     "lipides": "Fat",
+     "glucides": "Carbs"
+    }
+   }
+  },
+  {
+   "type": "habitude",
+   "photo": "images/banque/lt-feu.jpg",
+   "en": {
+    "titre": "feet up, _no guilt_",
+    "intro": "sunday evening _is for resting_",
+    "paragraphes": [
+     "the to-do list can wait. warm socks, _a cozy spot_",
+     "rest is part of _the routine_"
+    ],
+    "chute": "rest now, _run the week later_"
+   }
+  },
+  {
+   "type": "habitude",
+   "photo": "images/banque/lt-bougie.jpg",
+   "en": {
+    "titre": "a candle at 8pm, _day done_",
+    "intro": "the signal _to slow down_",
+    "paragraphes": [
+     "lights low, candle on: your evening _knows it's over_",
+     "no emails _after the flame_"
+    ],
+    "chute": "light it, _let go_"
+   }
+  }
+ ]
+}

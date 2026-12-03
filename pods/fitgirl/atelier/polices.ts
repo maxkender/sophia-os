@@ -11,6 +11,9 @@
 // - ses titres et ses noms d'exercices, ronds et très gras : Paytone One (Lilita
 //   One, plus proche encore, n'a ni ő, ű, ș, ț, ğ, ş, č, ć, đ) ;
 // - ses pastilles orange et ses mots en gras : Nunito 800.
+// Ses slides serif (« Want a rounder booty? », 03/12) : Source Serif 4 Black (ses
+// titres), Source Serif 4 Italic 600 (ses sous-titres), Inter 500 à 700 (ses étiquettes
+// espacées, ses noms d'exercices, ses phrases).
 
 import { GlobalFonts } from "@napi-rs/canvas";
 import { join } from "node:path";
@@ -26,6 +29,11 @@ export const POLICE = {
   appliGras: "FG Nunito Bold",
   rond: "FG Paytone One",
   texteNoir: "FG Nunito ExtraBold",
+  serif: "FG Source Serif Black",
+  italique: "FG Source Serif Italic",
+  sans: "FG Inter Medium",
+  sansDemi: "FG Inter SemiBold",
+  sansGras: "FG Inter Bold",
 } as const;
 
 GlobalFonts.registerFromPath(join(DOSSIER, "LeagueGothic-400.ttf"), POLICE.titre);
@@ -35,3 +43,8 @@ GlobalFonts.registerFromPath(join(DOSSIER, "Nunito-600.ttf"), POLICE.texteLeger)
 GlobalFonts.registerFromPath(join(DOSSIER, "TikTokSans-Regular.ttf"), POLICE.appli);
 GlobalFonts.registerFromPath(join(DOSSIER, "PaytoneOne-400.ttf"), POLICE.rond);
 GlobalFonts.registerFromPath(join(DOSSIER, "Nunito-800.ttf"), POLICE.texteNoir);
+GlobalFonts.registerFromPath(join(DOSSIER, "SourceSerif4-900.ttf"), POLICE.serif);
+GlobalFonts.registerFromPath(join(DOSSIER, "SourceSerif4-Italic-600.ttf"), POLICE.italique);
+GlobalFonts.registerFromPath(join(DOSSIER, "Inter-500.ttf"), POLICE.sans);
+GlobalFonts.registerFromPath(join(DOSSIER, "Inter-600.ttf"), POLICE.sansDemi);
+GlobalFonts.registerFromPath(join(DOSSIER, "Inter-700.ttf"), POLICE.sansGras);

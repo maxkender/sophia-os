@@ -60,6 +60,8 @@ export type Zone = {
   box: [number, number, number, number];
   /** Taille de départ de la police (px) ; sinon celle du type. */
   taille?: number;
+  /** La taille de départ dans une langue (un bloc dont les lignes doivent garder la même taille). */
+  tailles?: Record<string, number>;
   /** Nombre de lignes au plus ; sinon celui du type. */
   lignes?: number;
   align?: "gauche" | "centre";
@@ -67,7 +69,11 @@ export type Zone = {
   /** Une couleur de sa palette lavande, ou un hex (ses slides crème). */
   couleur?: "sombre" | "violet" | "blanc" | "gris" | `#${string}`;
   /** Ses slides crème : `rond` (Paytone One) pour un titre, `noir` (Nunito 800) pour un texte. */
-  police?: "rond" | "noir";
+  police?: "rond" | "noir" | "serif" | "italique" | "sans" | "sansDemi" | "sansGras";
+  /** La police des segments `*…*` (sinon Nunito 800 dans un texte, la même dans un titre). */
+  policeAccent?: "rond" | "noir" | "serif" | "italique" | "sans" | "sansDemi" | "sansGras";
+  /** L'espacement des lettres, en part de la taille (ses étiquettes « AT HOME » : 0,15). */
+  espacement?: number;
   /** La couleur des segments `*…*` (son « CORE » rose, son « Gymeo: » orange). */
   accent?: `#${string}`;
   /** Son trait de pinceau sous les segments `*…*` (couleur `accent`). */
@@ -169,9 +175,11 @@ async function image(chemin: string): Promise<Image> {
   if (!cache.has(f)) cache.set(f, await loadImage(f));
   return cache.get(f)!;
 }
+/** L'espacement des lettres de la zone en cours, en part de la taille. */
+let espacementCourant = 0;
 function police(ctx: Ctx, nom: string, taille: number) {
   ctx.font = `${taille}px "${nom}"`;
-  ctx.letterSpacing = "0px";
+  ctx.letterSpacing = `${(espacementCourant * taille).toFixed(2)}px`;
 }
 
 /** Chaque rangée de la zone reprend la couleur de ses bords (son fond lavande, ou sa pastille quand la zone est dedans). */
@@ -614,11 +622,14 @@ export async function rendreSlide(post: Post, s: Slide, langue: string, effaceSe
     let texte = t[z.id];
     if (typeof texte !== "string" || !texte.trim()) throw new Error(`${ou} : texte manquant pour la zone ${z.id}`);
     const base = STYLE[z.type];
-    const nomPolice = z.police === "rond" && z.type === "titre" ? POLICE.rond : z.police === "noir" && z.type === "texte" ? POLICE.texteNoir : z.type === "texte" && z.leger ? POLICE.texteLeger : base.police;
+    const POL = { rond: POLICE.rond, noir: POLICE.texteNoir, serif: POLICE.serif, italique: POLICE.italique, sans: POLICE.sans, sansDemi: POLICE.sansDemi, sansGras: POLICE.sansGras } as const;
+    // Paytone One seulement pour un titre et Nunito 800 pour un texte (fg-002) ; ses polices serif et Inter partout.
+    const nomPolice = z.police === "rond" ? (z.type === "titre" ? POLICE.rond : base.police) : z.police === "noir" ? (z.type === "texte" ? POLICE.texteNoir : base.police) : z.police ? POL[z.police] : z.type === "texte" && z.leger ? POLICE.texteLeger : base.police;
+    espacementCourant = z.espacement ?? 0;
     const st: Style = { ...base, police: nomPolice, pas: z.pas ?? base.pas };
     if (st.majuscules) texte = texte.toLocaleUpperCase(langue);
     // Les segments `*…*` d'un texte en Nunito 800 (son « Gymeo: »), d'un titre dans sa police.
-    policeAccent = z.type === "texte" && texte.includes("*") ? POLICE.texteNoir : null;
+    policeAccent = !texte.includes("*") ? null : z.policeAccent ? POL[z.policeAccent] : z.type === "texte" ? POLICE.texteNoir : null;
     const [x, y, l, h] = z.box;
     ctx.save();
     if (z.rotation) {
@@ -626,11 +637,12 @@ export async function rendreSlide(post: Post, s: Slide, langue: string, effaceSe
       ctx.rotate((z.rotation * Math.PI) / 180);
       ctx.translate(-(x + l / 2), -(y + h / 2));
     }
-    const r = ajuste(ctx, st, texte, z.taille ?? st.taille, l, h, `${ou} ${z.id}`, z.lignes ?? st.lignes);
+    const r = ajuste(ctx, st, texte, z.tailles?.[langue] ?? z.taille ?? st.taille, l, h, `${ou} ${z.id}`, z.lignes ?? st.lignes);
     police(ctx, st.police, r.taille);
     const pasL = r.taille * st.pas;
     // La hauteur visible d'une ligne : la capitale (League Gothic 0,74), l'ascendante et la jambe (Great Vibes), Nunito ; mesurée pour Paytone One.
-    const capK = st.police === POLICE.rond ? capitale(ctx, POLICE.rond) : z.type === "titre" ? 0.74 : z.type === "script" ? 0.8 : 0.71;
+    const mesuree = [POLICE.rond, POLICE.serif, POLICE.italique, POLICE.sans, POLICE.sansDemi, POLICE.sansGras] as string[];
+    const capK = mesuree.includes(st.police) ? capitale(ctx, st.police) : z.type === "titre" ? 0.74 : z.type === "script" ? 0.8 : 0.71;
     const bloc = (r.lignes.length - 1) * pasL + r.taille * capK;
     const vertical = z.vertical ?? "centre";
     let haut = vertical === "haut" ? y : vertical === "bas" ? y + h - bloc : y + (h - bloc) / 2;
@@ -702,6 +714,7 @@ export async function rendreSlide(post: Post, s: Slide, langue: string, effaceSe
       }
     }
     policeAccent = null;
+    espacementCourant = 0;
     ctx.restore();
     if (z.souligne) {
       // Son trait sous la dernière ligne : à 9 % de la taille sous la ligne de base, épais de 3 %.

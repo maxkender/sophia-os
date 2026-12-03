@@ -1,0 +1,63 @@
+{
+  "source_id": "bsg-o425",
+  "type_bleo": "declinaison",
+  "parent_contenu_id": "0a989354-7378-4e04-833f-7c9f8192cd5c",
+  "titre": "un mois à lire le journal papier au petit déjeuner : voilà ce qui a changé #journal #pourtoi",
+  "musique_titre": "Touch daft punk",
+  "musique_url": "https://www.tiktok.com/music/touch-daft-punk-6933882638743063297",
+  "inspirations": [
+    "0a989354-7378-4e04-833f-7c9f8192cd5c"
+  ],
+  "notes": "G2, déclinaison de 0a989354 (« ce que j'ai appris en lisant un vrai journal papier chaque matin pendant un mois », G1 gagnante, génération 1 en français ; meilleur passage en 3,9 k vues, r 5,01), en français, 1re déclinaison G2. Accroche reformulée : « un mois à lire le journal papier au petit déjeuner : voilà ce qui a changé ». cta C. Idées neuves (rien de bsg-o235 ni du parent). Routine du 3/12 sur BLEO (par_jour 18 ; angle de placement du label lu avec node ../angle.mjs et appliqué à la slide Sophia ; toute la banque d'images, slide Sophia jamais sur une personne reconnaissable ni sur une appli concurrente ; son en rotation ; validation automatique à 1 h, donc aperçus relus avant dépôt). Jauge : 5 full tests et 13 déclinaisons ; seules les lignes 1 à 5 de la boîte se déclinent, donc 5 déclinaisons et 13 full tests. Lignes sautées : 6, 14 (« backed by science »), 7 et 9 (accroches de plus de 120 caractères), 8 (accroche exigée bancale), 10 (« tinas ai »), 11 (« neurosciences »), 12 (« je notes »), 13 (« ge things »), 15 (« enterimarnt »), 16 (« other then »).",
+  "slides": [
+    {
+      "position": 1,
+      "media_id": "abf60826",
+      "texte_overlay": "un mois à lire le journal papier\nau petit déjeuner :\nvoilà ce qui a changé",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    },
+    {
+      "position": 2,
+      "media_id": "0d0d4baf",
+      "texte_overlay": "si tu ne testes qu'un truc de cette liste :\napprendre un truc sur le monde chaque matin, pendant 7 jours.\ntu me diras.",
+      "texte_sophia": "si tu ne testes qu'un truc de cette liste :\nl'appli Sophia chaque matin, pendant 7 jours.\ntu me diras.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    },
+    {
+      "position": 3,
+      "media_id": "a184f5bb",
+      "texte_overlay": "1. mes matins sont plus calmes\n\nle papier ne m'envoie\naucune notification.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    },
+    {
+      "position": 4,
+      "media_id": "ca53c897",
+      "texte_overlay": "2. je lis les pages culture\n\nles critiques de livres,\nles expos, les concerts.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    },
+    {
+      "position": 5,
+      "media_id": "923da384",
+      "texte_overlay": "3. je découvre les autres pays\n\nla page monde\nchaque jour un peu plus loin.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    },
+    {
+      "position": 6,
+      "media_id": "3a032120",
+      "texte_overlay": "4. je garde des articles\n\ndécoupés, collés dans un carnet.\nmes préférés de l'année.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    },
+    {
+      "position": 7,
+      "media_id": "b03482a2",
+      "texte_overlay": "5. je comprends mieux le monde\n\net j'en parle mieux\nquand on me demande.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    },
+    {
+      "position": 8,
+      "media_id": "5d3827d8",
+      "texte_overlay": "tu lis encore le journal ?",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    }
+  ]
+}

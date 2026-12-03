@@ -484,7 +484,7 @@ export function guideMellow(d: DonneesEmail): string[] {
     "2. Create your account: your first and last name exactly as on your ID, a password (8+ characters with an uppercase letter, a number and a special character like ! or ?), then the 6-digit code Mellow sends you by email.",
     `3. Complete your profile (Tasks tab → « Complete Sign Up »): date of birth, citizenship, phone number with the SMS code, your country of tax residence and tax number, and your home address. ${texteNumeroFiscal(d.pays)}`,
     ...(verif ? ["4. Verify your identity (Profile → « Get verified »): a photo of your original ID with the 4 corners visible, a short video selfie and a proof of address less than 6 months old. About 20 minutes, without a VPN."] : []),
-    `${verif ? 5 : 4}. Add your card (Finances): a Visa or Mastercard debit card in EUR or USD. Maestro, UnionPay, Payoneer cards and US-issued cards aren't accepted.`,
+    `${verif ? 5 : 4}. Add your card (Finances): a Visa or Mastercard debit card (a card in your local currency works too, your bank converts). Maestro, UnionPay, Payoneer cards and US-issued cards aren't accepted.`,
   ];
 }
 

@@ -659,7 +659,7 @@ function ecransCohorteMellow(email: string | null): Record<string, Ecran> {
             `Open the **invitation email from Mellow**, sent to **${email ?? "the email address you applied with"}**. No email? Check your spam folder; still nothing, tell us in Help.`,
             "Create your account with **that same email**: don't change it.",
             "Complete your **profile**: in most countries, your **tax number** is simply your national ID number.",
-            "Add your **Visa or Mastercard** debit card, in EUR or USD (not Maestro, UnionPay, Payoneer or US cards).",
+            "Add your **Visa or Mastercard** debit card (a card in your local currency works too, your bank converts; not Maestro, UnionPay, Payoneer or US cards).",
           ],
         },
         { type: "p", texte: "That's it: we see on our side when your Mellow account is ready, nothing else to click." },

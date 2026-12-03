@@ -85,7 +85,7 @@ export function emailRelanceMellow(
     prenom ? `Hi ${prenom},` : "Hi,",
     ...((o.excuses ?? numero <= 1) ? [TEXTES_MELLOW.excuses] : []),
     `Your next step to get paid: ${prochaine}`,
-    "The whole setup takes about 10 minutes: open the Mellow invitation email (check your spam), create your account with the email already filled in, complete your profile (your tax number is your national ID number in most countries) and add a Visa or Mastercard debit card in EUR or USD. Once your Mellow account is ready, you're paid every Monday via Mellow, and the weeks you've already done are kept and paid on Mellow.",
+    "The whole setup takes about 10 minutes: open the Mellow invitation email (check your spam), create your account with the email already filled in, complete your profile (your tax number is your national ID number in most countries) and add a Visa or Mastercard debit card (a card in your local currency works too, your bank converts). Once your Mellow account is ready, you're paid every Monday via Mellow, and the weeks you've already done are kept and paid on Mellow.",
     TEXTES_MELLOW.ligne_support,
     "Tell us only if Mellow refuses your email or says it already exists, or if you got no invitation after checking your spam: just reply to this email.",
   ];

@@ -15,7 +15,7 @@ export const TEXTES_MELLOW_SETUP_EN = {
   pasDEmail: "No email? Check your spam folder. Still nothing? Tell us with the link below and we'll send it again.",
   profil: "Complete your profile (« Complete Sign Up » in Tasks). In most countries, your tax number is simply your national ID number.",
   fiscalPays: "Your tax number: {ligne}.",
-  carte: "Add your Visa or Mastercard debit card, in EUR or USD (not Maestro, UnionPay, Payoneer or US cards).",
+  carte: "Add your Visa or Mastercard debit card (a card in your local currency works too, your bank converts; not Maestro, UnionPay, Payoneer or US cards).",
   paie: "You're paid every Monday through Mellow, and Mellow charges you no withdrawal fee.",
   limite: "Until your Mellow account is ready, your payments wait: the weeks you've already done are kept and paid on Mellow.",
   support: "For any problem with Mellow itself (account, verification, card, tax number, SMS code, withdrawal), contact Mellow support directly: the chat in the Mellow app or support@mellow.io.",

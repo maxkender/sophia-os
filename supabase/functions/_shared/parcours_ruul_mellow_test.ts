@@ -153,7 +153,7 @@ Deno.test("Mellow : la bienvenue porte le guide Mellow (numéro fiscal du pays, 
   const fr = emailParcours("bienvenue", donnees(), "x");
   assertStringIncludes(fr.corps, "Set up Mellow — required to get paid");
   assertStringIncludes(fr.corps, "numéro fiscal");
-  assertStringIncludes(fr.corps, "Visa or Mastercard debit card in EUR or USD");
+  assertStringIncludes(fr.corps, "a card in your local currency works too, your bank converts");
   assertStringIncludes(fr.corps, "Mellow charges you no fee");
   assert(!fr.corps.includes("Get verified"));
   assertEquals(fr.bouton, { texte: "Open Mellow", lien: "https://my.mellow.io" });

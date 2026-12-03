@@ -71,6 +71,16 @@ Deno.serve(async (request) => {
     switch (corps.action) {
       case "etat":
         return json(await etat());
+      case "docs_fiscaux": {
+        // Lecture seule : les numéros fiscaux que Mellow demande, par pays de résidence fiscale.
+        const pays = Array.isArray(corps.pays) ? corps.pays.map((x) => String(x).toUpperCase()).filter((x) => /^[A-Z]{2}$/.test(x)) : [];
+        const res: Record<string, unknown> = {};
+        for (const c of pays) {
+          const a = await lire(`/customer/freelancers/tax-document-types?taxResidenceCountry=${c}`);
+          res[c] = a.ok ? a.data : (await lire(`/customer/freelancers/get-tax-document-types?taxResidenceCountry=${c}`));
+        }
+        return json({ ok: true, pays: res });
+      }
       case "code": {
         const code = String(corps.code ?? "").trim();
         if (!/^\d{4,8}$/.test(code)) return json({ ok: false, error: "code SMS invalide" }, 400);

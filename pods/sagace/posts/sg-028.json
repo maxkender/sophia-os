@@ -23,7 +23,8 @@
     "sk": "10 zručností 10/10, ktoré sa môžeš naučiť namiesto scrollovania",
     "lv": "10 prasmes 10/10, ko vari apgūt ritināšanas vietā",
     "hr": "10 vještina 10/10 koje možeš naučiti umjesto skrolanja",
-    "pl": "10 umiejętności 10/10, których możesz się nauczyć zamiast scrollować"
+    "pl": "10 umiejętności 10/10, których możesz się nauczyć zamiast scrollować",
+    "fi": "10/10-taidot, jotka voit oppia selaamisen sijaan"
   },
   "legendes": {
     "fr": "10 compétences 10/10 que tu peux apprendre au lieu de scroller #apprendresurtiktok #learnontiktok #developpementpersonnel",
@@ -40,7 +41,8 @@
     "sk": "10 zručností 10/10, ktoré sa môžeš naučiť namiesto scrollovania #učímesanatiktoku #osobnýrozvoj #zručnosti",
     "lv": "10 prasmes 10/10, ko vari apgūt ritināšanas vietā #mācītiestiktokā #pašattīstība #prasmes",
     "hr": "10 vještina 10/10 koje možeš naučiti umjesto skrolanja #učinatiktoku #osobnirazvoj #vještine",
-    "pl": "10 umiejętności 10/10, których możesz się nauczyć zamiast scrollować #uczsięnatiktoku #rozwójosobisty #umiejętności"
+    "pl": "10 umiejętności 10/10, których możesz się nauczyć zamiast scrollować #uczsięnatiktoku #rozwójosobisty #umiejętności",
+    "fi": "10/10-taidot, jotka voit oppia selaamisen sijaan #opitiktokissa #itsensäkehittäminen #taidot"
   },
   "musique": {
     "titre": "original sound - クリスティーナ",
@@ -375,6 +377,28 @@
           },
           {
             "t": "SCROLLOWANIA",
+            "cap": 152,
+            "couleur": "#f7b955"
+          }
+        ]
+      },
+      "fi": {
+        "lignes": [
+          {
+            "t": "TAIDOT,",
+            "cap": 110
+          },
+          {
+            "t": "JOTKA VOIT OPPIA",
+            "cap": 139,
+            "couleur": "#f7b955"
+          },
+          {
+            "t": "SELAAMISEN",
+            "cap": 118
+          },
+          {
+            "t": "SIJAAN",
             "cap": 152,
             "couleur": "#f7b955"
           }
@@ -727,6 +751,29 @@
         "sous": [
           "10 min nauki"
         ]
+      },
+      "fi": {
+        "titre": [
+          "PAKETOI",
+          [
+            {
+              "t": "LAHJA",
+              "couleur": "#c8302f"
+            }
+          ]
+        ],
+        "video": {
+          "id": "pr3h9yrzoOs",
+          "titre": "Paketoi kuin ammattilainen – oli paketin muoto mikä tahansa!",
+          "chaine": "Kotona",
+          "vues": "80 t. katselukertaa",
+          "date": "6 vuotta sitten",
+          "duree": "2:02",
+          "avatar": "https://yt3.ggpht.com/jEwIuF1OvOHAExjjmVChf8mmkY-2zRCryKqJoivD4SuUCjZO3zVqAuKho_lp-qj5ryqU17BF=s176-c-k-c0x00ffffff-no-rj"
+        },
+        "sous": [
+          "10 min opetteluun"
+        ]
       }
     },
     {
@@ -1075,6 +1122,29 @@
         "sous": [
           "Trening przez kilka dni"
         ]
+      },
+      "fi": {
+        "titre": [
+          "LAULA",
+          [
+            {
+              "t": "NUOTILLEEN",
+              "couleur": "#8a4fc4"
+            }
+          ]
+        ],
+        "video": {
+          "id": "-7uGTmKde8U",
+          "titre": "LAULUVINKIT OSA 1 - KUINKA LÖYTÄÄ OMA ÄÄNI?",
+          "chaine": "Outonuotti",
+          "vues": "22 t. katselukertaa",
+          "date": "7 vuotta sitten",
+          "duree": "4:48",
+          "avatar": "https://yt3.ggpht.com/wZ3Ikv7gp6CNS8XnEUBo97EGVq2gB0McmL0wtMQakyOkroTEE1I5JPJz_LEqfMP43mM1wYPVwg=s176-c-k-c0x00ffffff-no-rj"
+        },
+        "sous": [
+          "harjoittelua useana päivänä"
+        ]
       }
     },
     {
@@ -1393,6 +1463,27 @@
         },
         "sous": [
           "5 min dziennie"
+        ]
+      },
+      "fi": {
+        "titre": [
+          "TUNNE",
+          [
+            {
+              "t": "HISTORIASI",
+              "couleur": "#e07aa6"
+            }
+          ]
+        ],
+        "carte": {
+          "nom": "SOPHIA",
+          "texte": [
+            "tämän avaan",
+            "selaamisen sijaan."
+          ]
+        },
+        "sous": [
+          "5 min päivässä"
         ]
       }
     },
@@ -1742,6 +1833,29 @@
         "sous": [
           "15 min nauki"
         ]
+      },
+      "fi": {
+        "titre": [
+          "KIILLOTA",
+          [
+            {
+              "t": "KENKÄSI",
+              "couleur": "#7a4a2a"
+            }
+          ]
+        ],
+        "video": {
+          "id": "0HXElPd3fNA",
+          "titre": "Näin teet pintanahkakenkien pikahuollon (VIDEO)",
+          "chaine": "Tyyliniekka",
+          "vues": "7,2 t. katselukertaa",
+          "date": "7 vuotta sitten",
+          "duree": "6:30",
+          "avatar": "https://yt3.ggpht.com/ytc/AIdro_nqps4dmIyBaTLNm9gdhs0Tbo8zchHg1p4wgZHWewr3VxE=s176-c-k-c0x00ffffff-no-rj"
+        },
+        "sous": [
+          "15 min opetteluun"
+        ]
       }
     },
     {
@@ -2090,6 +2204,29 @@
         "sous": [
           "1 godzina nauki"
         ]
+      },
+      "fi": {
+        "titre": [
+          "OSAA",
+          [
+            {
+              "t": "PÖYTÄTAVAT",
+              "couleur": "#c9a227"
+            }
+          ]
+        ],
+        "video": {
+          "id": "C0AEzjWHoKQ",
+          "titre": "Millaisia ovat hyvät pöytätavat?",
+          "chaine": "Mahdollisuuksien Matkalaukut",
+          "vues": "6,6 t. katselukertaa",
+          "date": "3 vuotta sitten",
+          "duree": "4:49",
+          "avatar": "https://yt3.ggpht.com/ytc/AIdro_kdQ77Xt0IgNPU694yYKgCx0xyxz7NTO1S967ayVH0MCY0=s176-c-k-c0x00ffffff-no-rj"
+        },
+        "sous": [
+          "1 tunti opetteluun"
+        ]
       }
     },
     {
@@ -2437,6 +2574,29 @@
         },
         "sous": [
           "30 min nauki"
+        ]
+      },
+      "fi": {
+        "titre": [
+          "KEITÄ",
+          [
+            {
+              "t": "TÄYDELLINEN PASTA",
+              "couleur": "#e3a52b"
+            }
+          ]
+        ],
+        "video": {
+          "id": "uMfbq8O0EMI",
+          "titre": "Pastan keittäminen",
+          "chaine": "Yhteishyvä",
+          "vues": "8,2 t. katselukertaa",
+          "date": "12 vuotta sitten",
+          "duree": "1:20",
+          "avatar": "https://yt3.ggpht.com/Jpqf5LzU7d6bZ0pTO8KkJDpwfGOGJWGSRgiGXGNkIQV1E3mTvkT2-f-EM_rFxPY3KV3g6QlQLg=s176-c-k-c0x00ffffff-no-rj"
+        },
+        "sous": [
+          "30 min opetteluun"
         ]
       }
     }

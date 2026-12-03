@@ -1,0 +1,519 @@
+{
+ "id": "pa-006",
+ "format": "remake",
+ "type_bleo": "full_test",
+ "source": {
+  "url": "https://www.tiktok.com/@patricia_iz1/photo/7456854864732359958",
+  "vues": 46200,
+  "publie_le": "2025-01-06",
+  "accroche": "Meilleurs exos abdos >>>>"
+ },
+ "titre": {
+  "fr": "Tu veux une sangle abdominale solide ?",
+  "en": "Want a strong core?",
+  "hu": "Szeretnél erős hasizmokat?",
+  "sr": "Želiš jake trbušnjake?",
+  "it": "Vuoi addominali più forti?",
+  "ro": "Vrei abdomene mai puternice?",
+  "pt-BR": "Quer um abdômen mais forte?"
+ },
+ "legendes": {
+  "fr": "enregistre pour ta prochaine séance abdos 🔥\n\n#muscu #abdos #salledesport #musculationfemme #pourtoi",
+  "en": "save it for your next core day 🔥\n\n#absworkout #core #gymgirl #gym #fyp",
+  "hu": "mentsd el a következő hasizomedzésedre 🔥\n\n#hasizom #edzőterem #edzés #fitness #fyp",
+  "sr": "sačuvaj za sledeći trening stomaka 🔥\n\n#trbušnjaci #teretana #trening #fitnes #fyp",
+  "it": "salvalo per il tuo prossimo allenamento addominali 🔥\n\n#addominali #palestra #allenamento #fitness #perte",
+  "ro": "salvează-l pentru următorul antrenament de abdomen 🔥\n\n#abdomen #sala #antrenament #fitness #pentrutine",
+  "pt-BR": "salva pro seu próximo treino de abdômen 🔥\n\n#abdomen #academia #treino #fitness #fyp"
+ },
+ "musique": {
+  "titre": "7AM - Slowed + Reverb",
+  "url": "https://www.tiktok.com/music/7AM-Slowed-Reverb-7150442374261377026"
+ },
+ "notes": "Full test (BLEO) : une accroche jamais faite chez nous, au format de sa couverture du 27/01 (« Tu veux… ? Alors essaye ça >>> »), « Tu veux une sangle abdominale solide ? », sur SA séance abdos (« Meilleurs exos abdos >>>> », 46,2 k vues, 06/01/2025). SANS IA : ses 5 slides au pixel près (images/source/7456854864732359958), ses textes effacés par retouche et réécrits en TikTok Sans dans les 7 langues du palier 1 ; la marque des disques floutée ; le trait d’ascenseur de TikTok effacé. Page Calyra ajoutée en 4e (« Ce que tu manges compte aussi ») : les abdos se renforcent à l’entraînement, ce qu’on mange compte aussi ; l’appli Calyra estime les calories et les macros de l’assiette en une photo ; la vraie capture, libellés traduits.",
+ "images": {
+  "images/source/7456854864732359958/1.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@patricia_iz1/photo/7456854864732359958",
+   "slide": 1
+  },
+  "images/source/7456854864732359958/2.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@patricia_iz1/photo/7456854864732359958",
+   "slide": 2
+  },
+  "images/source/7456854864732359958/3.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@patricia_iz1/photo/7456854864732359958",
+   "slide": 3
+  },
+  "images/source/7456854864732359958/4.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@patricia_iz1/photo/7456854864732359958",
+   "slide": 4
+  },
+  "images/source/7456854864732359958/5.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@patricia_iz1/photo/7456854864732359958",
+   "slide": 5
+  }
+ },
+ "slides": [
+  {
+   "image": "images/source/7456854864732359958/1.jpg",
+   "zones": [
+    {
+     "id": "f1",
+     "type": "flou",
+     "box": [
+      178,
+      1138,
+      192,
+      205
+     ]
+    },
+    {
+     "id": "f2",
+     "type": "flou",
+     "box": [
+      185,
+      1348,
+      240,
+      280
+     ]
+    },
+    {
+     "id": "m",
+     "type": "masque",
+     "box": [
+      86,
+      1052,
+      908,
+      76
+     ],
+     "efface": "clair"
+    },
+    {
+     "id": "q",
+     "type": "couverture",
+     "box": [
+      70,
+      900,
+      940,
+      160
+     ],
+     "taille": 63
+    },
+    {
+     "id": "a",
+     "type": "couverture",
+     "box": [
+      130,
+      1068,
+      820,
+      66
+     ],
+     "taille": 55
+    }
+   ],
+   "fr": {
+    "q": "Tu veux une sangle\nabdominale solide ?",
+    "a": "Alors essaye ça >>>"
+   },
+   "en": {
+    "q": "Want a strong core?",
+    "a": "Then try this >>>"
+   },
+   "hu": {
+    "q": "Szeretnél erős hasizmokat?",
+    "a": "Akkor próbáld ki ezt >>>"
+   },
+   "sr": {
+    "q": "Želiš jake trbušnjake?",
+    "a": "Onda probaj ovo >>>"
+   },
+   "it": {
+    "q": "Vuoi addominali più forti?",
+    "a": "Allora prova questo >>>"
+   },
+   "ro": {
+    "q": "Vrei abdomene mai puternice?",
+    "a": "Atunci încearcă asta >>>"
+   },
+   "pt-BR": {
+    "q": "Quer um abdômen mais forte?",
+    "a": "Então tenta isso >>>"
+   }
+  },
+  {
+   "image": "images/source/7456854864732359958/2.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      60,
+      497,
+      960,
+      82
+     ],
+     "taille": 56
+    }
+   ],
+   "fr": {
+    "t": "Relevé de genoux suspendu"
+   },
+   "en": {
+    "t": "Hanging knee raise"
+   },
+   "hu": {
+    "t": "Függeszkedő térdemelés"
+   },
+   "sr": {
+    "t": "Podizanje kolena u visu"
+   },
+   "it": {
+    "t": "Sollevamento ginocchia alla sbarra"
+   },
+   "ro": {
+    "t": "Ridicări de genunchi la bară"
+   },
+   "pt-BR": {
+    "t": "Elevação de joelhos na barra"
+   }
+  },
+  {
+   "image": "images/source/7456854864732359958/3.jpg",
+   "zones": [
+    {
+     "id": "m",
+     "type": "masque",
+     "box": [
+      520,
+      510,
+      140,
+      10
+     ]
+    },
+    {
+     "id": "e",
+     "type": "efface",
+     "box": [
+      1054,
+      430,
+      26,
+      30
+     ],
+     "efface": [
+      -40,
+      0
+     ]
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      100,
+      446,
+      936,
+      68
+     ],
+     "taille": 62
+    }
+   ],
+   "fr": {
+    "t": "Crunch à la poulie haute"
+   },
+   "en": {
+    "t": "Cable crunch"
+   },
+   "hu": {
+    "t": "Csigás hasprés"
+   },
+   "sr": {
+    "t": "Krunč na sajli"
+   },
+   "it": {
+    "t": "Crunch al cavo alto"
+   },
+   "ro": {
+    "t": "Abdomene la helcometru"
+   },
+   "pt-BR": {
+    "t": "Abdominal na polia alta"
+   }
+  },
+  {
+   "fond": "#FFFFFF",
+   "zones": [
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      60,
+      250,
+      960,
+      120
+     ],
+     "taille": 72
+    },
+    {
+     "id": "c",
+     "type": "texte",
+     "box": [
+      110,
+      380,
+      860,
+      250
+     ],
+     "taille": 42
+    },
+    {
+     "id": "app",
+     "type": "calyra",
+     "box": [
+      260,
+      690,
+      560,
+      1090
+     ]
+    }
+   ],
+   "fr": {
+    "t": "Ce que tu manges compte aussi",
+    "c": "tes abdos se renforcent à l’entraînement, et ce que tu manges compte aussi : l’appli Calyra estime les calories et les macros de ton assiette en une photo",
+    "carte": {
+     "mois": "février 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MER",
+      "JEU",
+      "VEN",
+      "SAM",
+      "DIM"
+     ],
+     "calories": "Calories",
+     "proteines": "Protéines",
+     "lipides": "Lipides",
+     "glucides": "Glucides",
+     "micronutriments": "Micronutriments",
+     "voir_tout": "Voir tout",
+     "calcium": "Calcium"
+    }
+   },
+   "en": {
+    "t": "What you eat counts too",
+    "c": "your abs get stronger with training, and what you eat counts too: the Calyra app estimates the calories and macros on your plate from one photo",
+    "carte": {
+     "mois": "February 2026",
+     "jours": [
+      "MON",
+      "TUE",
+      "WED",
+      "THU",
+      "FRI",
+      "SAT",
+      "SUN"
+     ],
+     "calories": "Calories",
+     "proteines": "Protein",
+     "lipides": "Fat",
+     "glucides": "Carbs",
+     "micronutriments": "Micronutrients",
+     "voir_tout": "See all",
+     "calcium": "Calcium"
+    }
+   },
+   "hu": {
+    "t": "Az is számít, mit eszel",
+    "c": "a hasizmaid edzéssel erősödnek, de az is számít, mit eszel: a Calyra alkalmazás egyetlen fotóból megbecsüli a tányérod kalóriáit és makróit",
+    "carte": {
+     "mois": "2026. február",
+     "jours": [
+      "H",
+      "K",
+      "SZE",
+      "CS",
+      "P",
+      "SZO",
+      "V"
+     ],
+     "calories": "Kalória",
+     "proteines": "Fehérje",
+     "lipides": "Zsír",
+     "glucides": "Szénhidrát",
+     "micronutriments": "Mikrotápanyagok",
+     "voir_tout": "Mind",
+     "calcium": "Kalcium"
+    }
+   },
+   "sr": {
+    "t": "Važno je i šta jedeš",
+    "c": "trbušnjaci jačaju treningom, ali je važno i šta jedeš: aplikacija Calyra iz jedne fotografije procenjuje kalorije i makroe na tvom tanjiru",
+    "carte": {
+     "mois": "februar 2026.",
+     "jours": [
+      "PON",
+      "UTO",
+      "SRE",
+      "ČET",
+      "PET",
+      "SUB",
+      "NED"
+     ],
+     "calories": "Kalorije",
+     "proteines": "Proteini",
+     "lipides": "Masti",
+     "glucides": "Ugljeni hidrati",
+     "micronutriments": "Mikronutrijenti",
+     "voir_tout": "Sve",
+     "calcium": "Kalcijum"
+    }
+   },
+   "it": {
+    "t": "Conta anche cosa mangi",
+    "c": "gli addominali si rinforzano con l’allenamento, ma conta anche cosa mangi: l’app Calyra stima calorie e macro del tuo piatto da una sola foto",
+    "carte": {
+     "mois": "febbraio 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MER",
+      "GIO",
+      "VEN",
+      "SAB",
+      "DOM"
+     ],
+     "calories": "Calorie",
+     "proteines": "Proteine",
+     "lipides": "Grassi",
+     "glucides": "Carboidrati",
+     "micronutriments": "Micronutrienti",
+     "voir_tout": "Vedi tutto",
+     "calcium": "Calcio"
+    }
+   },
+   "ro": {
+    "t": "Contează și ce mănânci",
+    "c": "abdomenul se întărește prin antrenament, dar contează și ce mănânci: aplicația Calyra estimează caloriile și macro-urile din farfuria ta dintr-o singură poză",
+    "carte": {
+     "mois": "februarie 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MIE",
+      "JOI",
+      "VIN",
+      "SÂM",
+      "DUM"
+     ],
+     "calories": "Calorii",
+     "proteines": "Proteine",
+     "lipides": "Grăsimi",
+     "glucides": "Carbohidrați",
+     "micronutriments": "Micronutrienți",
+     "voir_tout": "Vezi tot",
+     "calcium": "Calciu"
+    }
+   },
+   "pt-BR": {
+    "t": "O que você come também conta",
+    "c": "o abdômen fica mais forte com o treino, mas o que você come também conta: o app Calyra estima as calorias e os macros do seu prato com uma foto só",
+    "carte": {
+     "mois": "fevereiro de 2026",
+     "jours": [
+      "SEG",
+      "TER",
+      "QUA",
+      "QUI",
+      "SEX",
+      "SÁB",
+      "DOM"
+     ],
+     "calories": "Calorias",
+     "proteines": "Proteínas",
+     "lipides": "Gorduras",
+     "glucides": "Carboidratos",
+     "micronutriments": "Micronutrientes",
+     "voir_tout": "Ver tudo",
+     "calcium": "Cálcio"
+    }
+   }
+  },
+  {
+   "image": "images/source/7456854864732359958/4.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      60,
+      634,
+      960,
+      90
+     ],
+     "taille": 64
+    }
+   ],
+   "fr": {
+    "t": "Sit-up décliné"
+   },
+   "en": {
+    "t": "Decline sit-up"
+   },
+   "hu": {
+    "t": "Felülés negatív padon"
+   },
+   "sr": {
+    "t": "Trbušnjaci na kosoj klupi"
+   },
+   "it": {
+    "t": "Sit-up su panca declinata"
+   },
+   "ro": {
+    "t": "Abdomene pe bancă declinată"
+   },
+   "pt-BR": {
+    "t": "Abdominal declinado"
+   }
+  },
+  {
+   "image": "images/source/7456854864732359958/5.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      60,
+      766,
+      946,
+      90
+     ],
+     "taille": 60
+    }
+   ],
+   "fr": {
+    "t": "Planche"
+   },
+   "en": {
+    "t": "Plank"
+   },
+   "hu": {
+    "t": "Plank"
+   },
+   "sr": {
+    "t": "Plank"
+   },
+   "it": {
+    "t": "Plank"
+   },
+   "ro": {
+    "t": "Planșă"
+   },
+   "pt-BR": {
+    "t": "Prancha"
+   }
+  }
+ ]
+}

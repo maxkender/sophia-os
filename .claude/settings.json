@@ -5,7 +5,18 @@
       "mcp__Supabase",
       "mcp__Notion",
       "mcp__Claude_Docs",
-      "Artifact"
+      "Artifact",
+      "Bash(gh api repos/maxkender/sophia-os/pulls *)",
+      "Bash(gh api -X POST repos/maxkender/sophia-os/pulls *)",
+      "Bash(gh api --method POST repos/maxkender/sophia-os/pulls *)",
+      "Bash(gh api -X PUT repos/maxkender/sophia-os/pulls/*)",
+      "Bash(gh api --method PUT repos/maxkender/sophia-os/pulls/*)"
+    ]
+  },
+  "autoMode": {
+    "allow": [
+      "$defaults",
+      "Opening, reading and squash-merging a pull request on maxkender/sophia-os with gh api is allowed when it is a pod agent's own PR (branch pod/<pod> or claude/…) whose files stay inside its own pods/<pod>/ folder and .claude/skills/pod-<pod>/ (Adrien's decision of 02/12: the pod agents open and merge their own PRs)."
     ]
   }
 }

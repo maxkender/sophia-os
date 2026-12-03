@@ -1,0 +1,56 @@
+{
+ "source_id": "sg-o702",
+ "type_bleo": "full_test",
+ "titre": "how coffee conquered the world #coffee #history #cafe #smartgirl #didyouknow",
+ "musique_titre": "original sound - ᯓsky✮",
+ "musique_url": "https://www.tiktok.com/music/original-sound-sky-7557769430395013904",
+ "inspirations": [
+  "577cae13-0359-486e-ac83-6c2d0d347df6"
+ ],
+ "notes": "cta C. Full test 12/14 (la jauge en demande 14 sur 37) : accroche jamais faite chez nous (« coffee conquered » absent des accroches du label et de nos originaux). Angle de placement appliqué. Accroches écrites : « how coffee conquered the world » (retenue : quotidien + histoire), « coffee facts » (écartée : vague), « the history of cafés » (écartée : proche des cafés historiques déjà faits). Faits vérifiés : la légende de Kaldi, le berger éthiopien et ses chèvres agitées, le café des soufis du Yémen pour veiller la nuit, les cafés ottomans surnommés « écoles des sages », l'arrivée à Venise au XVIIe siècle, la Lloyd's de Londres née dans le café d'Edward Lloyd (fin du XVIIe siècle). Sophia à la fin comme rituel (cta C). CTA : cta A = dernier item, à la première personne ; cta B = au milieu du deck, sur un fait ou une histoire ; cta C = l'appli comme rituel à la place du scroll (« an app like Sophia »). Le texte de base ne cite jamais Sophia ; la version Sophia est dans texte_sophia.",
+ "slides": [
+  {
+   "position": 1,
+   "media_id": "bfe77522",
+   "texte_overlay": "how coffee conquered the world",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7669401402870877460/1.jpg"
+  },
+  {
+   "position": 2,
+   "media_id": "96ab2c56",
+   "texte_overlay": "a legend from ethiopia\n\na goat herder saw his goats dancing\nafter eating red berries.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7669401402870877460/2.jpg"
+  },
+  {
+   "position": 3,
+   "media_id": "8ae434c4",
+   "texte_overlay": "yemen\n\nsufis drank it to pray through\nthe night.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7669401402870877460/3.jpg"
+  },
+  {
+   "position": 4,
+   "media_id": "5a963980",
+   "texte_overlay": "istanbul\n\ncoffee houses were called\n\"schools of the wise\".",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7669401402870877460/4.jpg"
+  },
+  {
+   "position": 5,
+   "media_id": "65c07665",
+   "texte_overlay": "venice, 1600s\n\neurope's first taste.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7669401402870877460/5.jpg"
+  },
+  {
+   "position": 6,
+   "media_id": "0636c749",
+   "texte_overlay": "london\n\nan insurance giant was born\nin a coffee house.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7669401402870877460/6.jpg"
+  },
+  {
+   "position": 7,
+   "media_id": "0ceab8a1",
+   "texte_overlay": "one story with my coffee, every\nmorning.",
+   "texte_sophia": "one story with my coffee every morning, on an\napp like Sophia.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7669401402870877460/7.jpg"
+  }
+ ]
+}

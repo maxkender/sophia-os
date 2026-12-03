@@ -53,6 +53,38 @@ export function nePlusContacterEmail(db: Db, email: string | null | undefined): 
   return email && email.includes("@") ? lireBool(db, "ne_plus_contacter_email", { p_email: email }) : Promise.resolve(false);
 }
 
+async function lireRaison(db: Db, fn: string, args: Record<string, unknown>): Promise<string | null> {
+  try {
+    const { data, error } = await db.rpc(fn, args);
+    if (error) {
+      console.warn(`[relances_bloquees] ${fn} : ${error.message}`);
+      return null;
+    }
+    return typeof data === "string" && data.trim() ? data.trim() : null;
+  } catch (e) {
+    console.warn(`[relances_bloquees] ${fn} : ${e instanceof Error ? e.message : String(e)}`);
+    return null;
+  }
+}
+
+/** 0913 : le préfixe de l'erreur d'une relance automatique refusée (relances_bloquees). */
+export const RELANCE_BLOQUEE = "relance automatique bloquée";
+
+/**
+ * 0913 (2/12) : pourquoi ce posteur ne doit plus recevoir de relance automatique (null : il peut) : profil désactivé,
+ * STOP, « ne plus contacter », arrêt en cours, STOP ouvert dans Problèmes, contrat terminé, accès retiré. Lu juste
+ * avant l'envoi. Ne concerne pas une réponse, la paie, la confirmation d'arrêt, un message à la main ni le message de
+ * fin. Une lecture en échec ne bloque pas (l'erreur est notée).
+ */
+export function relancesBloquees(db: Db, posterId: string | null | undefined): Promise<string | null> {
+  return posterId ? lireRaison(db, "relances_bloquees", { p_poster: posterId }) : Promise.resolve(null);
+}
+
+/** Même chose par le contrat Upwork : bloqué si tous les profils du contrat le sont. */
+export function relancesBloqueesContrat(db: Db, contratId: string | null | undefined): Promise<string | null> {
+  return contratId ? lireRaison(db, "relances_bloquees_contrat", { p_contrat: contratId }) : Promise.resolve(null);
+}
+
 /** Un email est-il le message de fin (étiquettes de l'envoi) ? */
 export function emailMessageFin(tags: readonly string[] | null | undefined): boolean {
   return (tags ?? []).some((t) => t === "fin_collaboration" || t === "message_fin");

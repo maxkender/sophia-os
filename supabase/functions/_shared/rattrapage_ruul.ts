@@ -143,7 +143,9 @@ export function emailRattrapage(
   const objet = `${prenom}, here's what's left before you start on Monday`;
   const intro = `You start posting on ${o.debut}. Here's exactly where you are:`;
   const fin1 = `Deadline: ${o.echeance}. If you're not ready by then, you'll simply start one week later.`;
-  const fin2 = "You're paid every Monday for the week you posted (Monday to Sunday).";
+  // 02/12 (Max) : plus « every Monday » : Ruul impose 50 € au moins par paiement.
+  const fin2 = "Your weekly rate doesn't change. Because our payment provider requires a minimum of 50 € per payment, you are paid " +
+    "every few weeks: as soon as your validated weeks add up to the minimum. Your dashboard shows your next payment date and amount.";
   const arret = l.stop;
 
   const html = `<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>${echapper(objet)}</title></head>

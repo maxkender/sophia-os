@@ -628,7 +628,8 @@ async function doubleJeudi(supabase: Supabase, id: string): Promise<{ ok: boolea
     // 19/11 (Max) : le posteur est prévenu à sa prochaine connexion par un bandeau clair, dans sa langue :
     // quel compte, quel label, quand il démarre (lundi, après le warm-up), ce qu'il gagne en plus.
     const lundi = ajouterJours(String(d.jeudi), 4);
-    const { data: langue } = await supabase.rpc("parrainage_langue_pays", { p_pays: ancien.pays });
+    // 2/12 (0913) : la langue du posteur (le pays où il vit), plus celle de son compte TikTok.
+    const { data: langue } = await supabase.rpc("email_langue_poster", { p_poster: d.poster_id });
     const { data: profil } = await supabase.from("profiles").select("canal_paie").eq("id", d.poster_id).maybeSingle();
     const { data: nomLabel } = await supabase.from("labels").select("nom").eq("id", labelId).maybeSingle();
     // 0867 : le tarif d'un compte selon la même règle que la paie (contrat figé, tarif signé, sinon zone du pays).

@@ -1,0 +1,667 @@
+{
+ "id": "bm-019",
+ "source": {
+  "url": "https://www.tiktok.com/@thebiomechanic/photo/7698426564106554646",
+  "vues": 717600,
+  "publie_le": "2026-10-19",
+  "accroche": "Morning Tierlist For Optimal Health (Science based)"
+ },
+ "titre": {
+  "en": "lunch tierlist for optimal health",
+  "it": "tierlist del pranzo per una salute ottimale",
+  "hu": "ebéd tierlist az optimális egészségért",
+  "sr": "tierlista ručka za optimalno zdravlje",
+  "ro": "tierlist prânz pentru o sănătate optimă",
+  "de": "mittagessen tierlist für optimale gesundheit",
+  "tr": "optimal sağlık için öğle yemeği tierlist"
+ },
+ "legendes": {
+  "en": "what did you have for lunch today? 🥗 #lunch #health #nutrition #biohacking #mealprep",
+  "it": "cosa hai mangiato oggi a pranzo? 🥗 #pranzo #salute #nutrizione #benessere #mealprep",
+  "hu": "mit ebédeltél ma? 🥗 #ebéd #egészség #táplálkozás #biohacking #mealprep",
+  "sr": "šta si danas jeo za ručak? 🥗 #ručak #zdravlje #ishrana #biohacking #mealprep",
+  "ro": "ce ai mâncat azi la prânz? 🥗 #prânz #sănătate #nutriție #biohacking #mealprep",
+  "de": "was gab es heute zum mittagessen? 🥗 #mittagessen #gesundheit #ernährung #biohacking #mealprep",
+  "tr": "bugün öğle yemeğinde ne yedin? 🥗 #öğleyemeği #sağlık #beslenme #biohacking #mealprep"
+ },
+ "musique": {
+  "titre": "Becha (Sped Up)",
+  "url": "https://www.tiktok.com/music/Becha-Sped-Up-7680166793501575185"
+ },
+ "notes": "Full test du 03/12 (boîte vide, rythme 3) : nouvelle accroche « Lunch Tierlist », vérifiée libre par bleo_verifier_depot. Gabarit de son tube « Morning Tierlist For Optimal Health (Science based) » (717,6 k vues, 19/10) : couverture tête, croquis dejeuner (Seedream), jauge CORTISOL ; 9 éléments de F à S. Élément Calyra (slide 9, second A tier) « A Lunch Plate You Checked » : photo de repas de la banque, sans logo, l'appli citée une fois avec le mot appli, calories et protéines estimées (pods/CALYRA.md). Faits : un menu burger, frites et soda dépasse couramment 1 000 kcal (tables nutritionnelles des chaînes) ; l'assiette idéale moitié légumes, quart protéines, quart féculents (Harvard Healthy Eating Plate) ; ≈ 30 g de protéines dans 100 g de blanc de poulet grillé (USDA) ; bœuf maigre source de protéines et de fer ; saumon riche en oméga-3 (EFSA). Rien de médical, aucun chiffre promis.",
+ "banque": {
+  "images/banque/lu-burger.jpg": "b30b2220-fc2a-4501-b183-85228ec17ae9",
+  "images/banque/lu-croquemonsieur.jpg": "d41ff54e-2edd-478e-96b3-d340ab45dddd",
+  "images/banque/lu-pates.jpg": "be5b9ece-a0ed-4e1c-948b-7f1a0e8e7ef1",
+  "images/banque/lu-sushi.jpg": "e3b3a551-4c3a-4c19-9ba6-0ca5fabb4a82",
+  "images/banque/lu-soupe.jpg": "76d6c136-1b1a-4122-b60c-dd37e1160e7c",
+  "images/banque/di-poulet.jpg": "24777677-dbf0-40c3-9044-9b67d908c320",
+  "images/banque/lu-boeuf-brocoli.jpg": "27c8a7cb-495c-4b12-a5af-0f60b7925c05",
+  "images/banque/lu-calyra.jpg": "8123ae59-b226-42dd-8902-069c6be5fb6d",
+  "images/banque/lu-saumon-riz.jpg": "7de95259-4e60-450d-bb40-08903f16d652"
+ },
+ "slides": [
+  {
+   "type": "couverture",
+   "icone": "images/dessins/tete.png",
+   "dessin": "images/dessins/dejeuner.jpg",
+   "en": {
+    "lignes": [
+     "Lunch Tierlist",
+     "For *Optimal* Health"
+    ],
+    "note": "(Science based)"
+   },
+   "it": {
+    "lignes": [
+     "Tierlist Pranzo",
+     "Salute *Ottimale*"
+    ],
+    "note": "(Basata sulla scienza)"
+   },
+   "hu": {
+    "lignes": [
+     "Ebéd Tierlist",
+     "*Optimális* Egészség"
+    ],
+    "note": "(Tudományosan megalapozva)"
+   },
+   "sr": {
+    "lignes": [
+     "Tierlista Ručka",
+     "*Optimalno* Zdravlje"
+    ],
+    "note": "(Naučno zasnovano)"
+   },
+   "ro": {
+    "lignes": [
+     "Tierlist Prânz",
+     "Sănătate *Optimă*"
+    ],
+    "note": "(Bazat pe știință)"
+   },
+   "de": {
+    "lignes": [
+     "Mittagessen Tierlist",
+     "*Optimal* Gesund"
+    ],
+    "note": "(Wissenschaftlich belegt)"
+   },
+   "tr": {
+    "lignes": [
+     "Öğle Yemeği Tierlist",
+     "*Optimal* Sağlık"
+    ],
+    "note": "(Bilime dayalı)"
+   }
+  },
+  {
+   "type": "tier",
+   "photo": "images/banque/lu-burger.jpg",
+   "cadrage": {
+    "y": 0.65
+   },
+   "en": {
+    "tier": "F",
+    "nom": "Fast-Food Burger And Fries",
+    "paragraphes": [
+     "A burger, fries and a soda can pass 1,000 calories in one sitting, with lots of salt and fried fat and little fibre.",
+     "Once in a while is fine. As your weekday lunch, it adds up fast."
+    ]
+   },
+   "it": {
+    "tier": "F",
+    "nom": "Hamburger e Patatine del Fast Food",
+    "paragraphes": [
+     "Hamburger, patatine e una bibita possono superare le 1.000 calorie in un pasto, con tanto sale e fritto e poche fibre.",
+     "Ogni tanto va bene. Come pranzo di tutti i giorni, si accumula in fretta."
+    ]
+   },
+   "hu": {
+    "tier": "F",
+    "nom": "Gyorséttermi Burger és Sült Krumpli",
+    "paragraphes": [
+     "Egy burger, sült krumpli és üdítő egy ülésre átlépheti az 1000 kalóriát, sok sóval, olajjal és kevés rosttal.",
+     "Néha belefér. Hétköznapi ebédként gyorsan összeadódik."
+    ]
+   },
+   "sr": {
+    "tier": "F",
+    "nom": "Burger i Pomfrit iz Brze Hrane",
+    "paragraphes": [
+     "Burger, pomfrit i sok mogu u jednom obroku preći 1.000 kalorija, uz mnogo soli i prženog, a malo vlakana.",
+     "Ponekad je u redu. Kao ručak svakog dana, brzo se sabere."
+    ]
+   },
+   "ro": {
+    "tier": "F",
+    "nom": "Burger și Cartofi de la Fast-Food",
+    "paragraphes": [
+     "Un burger, cartofi prăjiți și un suc pot trece de 1.000 de calorii la o masă, cu multă sare, prăjeală și puține fibre.",
+     "Din când în când e în regulă. Ca prânz zilnic, se adună repede."
+    ]
+   },
+   "de": {
+    "tier": "F",
+    "nom": "Fast-Food-Burger mit Pommes",
+    "paragraphes": [
+     "Burger, Pommes und Limo können über 1.000 Kalorien in einer Mahlzeit bringen, mit viel Salz, Frittiertem und wenig Ballaststoffen.",
+     "Ab und zu ist okay. Als Mittagessen unter der Woche summiert es sich schnell."
+    ]
+   },
+   "tr": {
+    "tier": "F",
+    "nom": "Fast Food Burger ve Patates",
+    "paragraphes": [
+     "Bir burger, patates kızartması ve gazlı içecek tek öğünde 1.000 kaloriyi geçebilir; bol tuz, kızartma ve az lif.",
+     "Arada bir sorun değil. Hafta içi öğle yemeği olarak hızla birikir."
+    ]
+   }
+  },
+  {
+   "type": "tier",
+   "photo": "images/banque/lu-croquemonsieur.jpg",
+   "cadrage": {
+    "y": 0.45
+   },
+   "en": {
+    "tier": "D",
+    "nom": "A Grilled Cheese Sandwich",
+    "paragraphes": [
+     "White bread and a lot of melted cheese: tasty and filling for an hour, then the afternoon slump hits.",
+     "Whole-grain bread with chicken or vegetables inside makes it a real meal."
+    ]
+   },
+   "it": {
+    "tier": "D",
+    "nom": "Un Toast al Formaggio",
+    "paragraphes": [
+     "Pane bianco e tanto formaggio fuso: buono e saziante per un'ora, poi arriva il calo del pomeriggio.",
+     "Pane integrale con pollo o verdure dentro lo rende un vero pasto."
+    ]
+   },
+   "hu": {
+    "tier": "D",
+    "nom": "Sajtos Melegszendvics",
+    "paragraphes": [
+     "Fehér kenyér és sok olvasztott sajt: finom, egy órára jóllakat, aztán jön a délutáni mélypont.",
+     "Teljes kiőrlésű kenyérrel, csirkével vagy zöldséggel igazi étkezés lesz."
+    ]
+   },
+   "sr": {
+    "tier": "D",
+    "nom": "Tost sa Sirom",
+    "paragraphes": [
+     "Beli hleb i mnogo otopljenog sira: ukusno i zasitno sat vremena, pa stigne popodnevni pad.",
+     "Integralni hleb sa piletinom ili povrćem ga pretvara u pravi obrok."
+    ]
+   },
+   "ro": {
+    "tier": "D",
+    "nom": "Un Sandviș Cald cu Brânză",
+    "paragraphes": [
+     "Pâine albă și multă brânză topită: gustos și sățios pentru o oră, apoi vine căderea de după-amiază.",
+     "Pâinea integrală cu pui sau legume în ea îl face o masă adevărată."
+    ]
+   },
+   "de": {
+    "tier": "D",
+    "nom": "Ein Käsetoast",
+    "paragraphes": [
+     "Weißbrot und viel geschmolzener Käse: lecker und eine Stunde satt, dann kommt das Nachmittagstief.",
+     "Mit Vollkornbrot und Hähnchen oder Gemüse wird es eine echte Mahlzeit."
+    ]
+   },
+   "tr": {
+    "tier": "D",
+    "nom": "Kaşarlı Tost",
+    "paragraphes": [
+     "Beyaz ekmek ve bol eritilmiş peynir: lezzetli, bir saat tok tutar, sonra öğleden sonra düşüşü gelir.",
+     "Tam buğday ekmeği ve içine tavuk ya da sebze onu gerçek bir öğüne çevirir."
+    ]
+   }
+  },
+  {
+   "type": "tier",
+   "photo": "images/banque/lu-pates.jpg",
+   "cadrage": {
+    "y": 0.45
+   },
+   "en": {
+    "tier": "D",
+    "nom": "A Plate Of Cheesy Pasta",
+    "paragraphes": [
+     "A big plate of white pasta under melted cheese is mostly fast carbs and fat, with little protein or vegetables.",
+     "Keep the pasta, but halve the portion and add chicken and vegetables."
+    ]
+   },
+   "it": {
+    "tier": "D",
+    "nom": "Un Piatto di Pasta al Formaggio",
+    "paragraphes": [
+     "Un piattone di pasta bianca sotto il formaggio fuso è quasi solo carboidrati veloci e grassi, con poche proteine e verdure.",
+     "Tieni la pasta, ma dimezza la porzione e aggiungi pollo e verdure."
+    ]
+   },
+   "hu": {
+    "tier": "D",
+    "nom": "Egy Tányér Sajtos Tészta",
+    "paragraphes": [
+     "Egy nagy tányér fehér tészta olvasztott sajt alatt főleg gyors szénhidrát és zsír, kevés fehérjével és zöldséggel.",
+     "Maradhat a tészta, de feleződjön az adag, és kerüljön mellé csirke és zöldség."
+    ]
+   },
+   "sr": {
+    "tier": "D",
+    "nom": "Tanjir Testenine sa Sirom",
+    "paragraphes": [
+     "Veliki tanjir bele testenine pod otopljenim sirom je uglavnom brzi ugljeni hidrati i masti, sa malo proteina i povrća.",
+     "Zadrži testeninu, ali prepolovi porciju i dodaj piletinu i povrće."
+    ]
+   },
+   "ro": {
+    "tier": "D",
+    "nom": "O Farfurie de Paste cu Brânză",
+    "paragraphes": [
+     "O farfurie mare de paste albe sub brânză topită e mai ales carbohidrați rapizi și grăsimi, cu puține proteine sau legume.",
+     "Păstrează pastele, dar înjumătățește porția și adaugă pui și legume."
+    ]
+   },
+   "de": {
+    "tier": "D",
+    "nom": "Ein Teller Käsenudeln",
+    "paragraphes": [
+     "Ein großer Teller Weißmehlnudeln unter geschmolzenem Käse ist vor allem schnelle Kohlenhydrate und Fett, mit wenig Eiweiß oder Gemüse.",
+     "Behalte die Nudeln, aber halbiere die Portion und nimm Hähnchen und Gemüse dazu."
+    ]
+   },
+   "tr": {
+    "tier": "D",
+    "nom": "Bir Tabak Peynirli Makarna",
+    "paragraphes": [
+     "Eritilmiş peynirin altında koca bir tabak beyaz makarna çoğunlukla hızlı karbonhidrat ve yağdır, protein ve sebze azdır.",
+     "Makarna kalsın ama porsiyonu yarıya indir, tavuk ve sebze ekle."
+    ]
+   }
+  },
+  {
+   "type": "tier",
+   "photo": "images/banque/lu-sushi.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "tier": "C",
+    "nom": "A Supermarket Sushi Box",
+    "paragraphes": [
+     "It feels light, but most of it is white rice and sauce, with only a few bites of fish.",
+     "Pick sashimi or a poke bowl with more fish if you want it to hold you."
+    ]
+   },
+   "it": {
+    "tier": "C",
+    "nom": "Una Vaschetta di Sushi del Supermercato",
+    "paragraphes": [
+     "Sembra leggera, ma è quasi tutto riso bianco e salsa, con pochi bocconi di pesce.",
+     "Scegli sashimi o una poke con più pesce se vuoi che ti sazi."
+    ]
+   },
+   "hu": {
+    "tier": "C",
+    "nom": "Bolti Szusis Doboz",
+    "paragraphes": [
+     "Könnyűnek tűnik, de nagyrészt fehér rizs és szósz, csak pár falat hallal.",
+     "Válassz szasimit vagy több halas poke bowlt, ha azt akarod, hogy kitartson."
+    ]
+   },
+   "sr": {
+    "tier": "C",
+    "nom": "Kutija Sušija iz Prodavnice",
+    "paragraphes": [
+     "Deluje lagano, ali je uglavnom beli pirinač i sos, sa samo par zalogaja ribe.",
+     "Uzmi sašimi ili poke činiju sa više ribe ako želiš da te zasiti."
+    ]
+   },
+   "ro": {
+    "tier": "C",
+    "nom": "O Cutie de Sushi din Supermarket",
+    "paragraphes": [
+     "Pare ușoară, dar e mai ales orez alb și sos, cu doar câteva îmbucături de pește.",
+     "Alege sashimi sau un poke bowl cu mai mult pește dacă vrei să te sature."
+    ]
+   },
+   "de": {
+    "tier": "C",
+    "nom": "Sushi-Box aus dem Supermarkt",
+    "paragraphes": [
+     "Fühlt sich leicht an, ist aber vor allem weißer Reis und Soße, mit nur ein paar Bissen Fisch.",
+     "Nimm Sashimi oder eine Poke Bowl mit mehr Fisch, wenn sie satt machen soll."
+    ]
+   },
+   "tr": {
+    "tier": "C",
+    "nom": "Marketten Hazır Suşi",
+    "paragraphes": [
+     "Hafif gelir ama çoğu beyaz pirinç ve sostur, sadece birkaç lokma balık vardır.",
+     "Seni tutsun istiyorsan sashimi ya da daha çok balıklı bir poke kase seç."
+    ]
+   }
+  },
+  {
+   "type": "tier",
+   "photo": "images/banque/lu-soupe.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "tier": "B",
+    "nom": "A Big Noodle Soup",
+    "paragraphes": [
+     "A bowl of broth, noodles, herbs and chicken is warm, filling and full of flavour.",
+     "Ask for extra chicken or an egg to get more protein."
+    ]
+   },
+   "it": {
+    "tier": "B",
+    "nom": "Una Grande Zuppa di Noodles",
+    "paragraphes": [
+     "Una ciotola di brodo, noodles, erbe e pollo è calda, saziante e piena di gusto.",
+     "Chiedi pollo in più o un uovo per avere più proteine."
+    ]
+   },
+   "hu": {
+    "tier": "B",
+    "nom": "Egy Nagy Tál Tésztaleves",
+    "paragraphes": [
+     "Egy tál húsleves tésztával, fűszernövényekkel és csirkével meleg, laktató és ízletes.",
+     "Kérj bele extra csirkét vagy egy tojást, hogy több fehérjét kapj."
+    ]
+   },
+   "sr": {
+    "tier": "B",
+    "nom": "Velika Supa sa Rezancima",
+    "paragraphes": [
+     "Činija čorbe sa rezancima, začinskim biljem i piletinom je topla, zasitna i puna ukusa.",
+     "Traži dodatnu piletinu ili jaje za više proteina."
+    ]
+   },
+   "ro": {
+    "tier": "B",
+    "nom": "O Supă Mare cu Tăiței",
+    "paragraphes": [
+     "Un bol de supă cu tăiței, verdeață și pui e cald, sățios și plin de gust.",
+     "Cere pui în plus sau un ou ca să ai mai multe proteine."
+    ]
+   },
+   "de": {
+    "tier": "B",
+    "nom": "Eine Große Nudelsuppe",
+    "paragraphes": [
+     "Eine Schüssel Brühe mit Nudeln, Kräutern und Hähnchen ist warm, sättigend und voller Geschmack.",
+     "Bestell extra Hähnchen oder ein Ei dazu für mehr Eiweiß."
+    ]
+   },
+   "tr": {
+    "tier": "B",
+    "nom": "Büyük Bir Kase Erişte Çorbası",
+    "paragraphes": [
+     "Bir kase et suyu, erişte, yeşillik ve tavuk sıcak, doyurucu ve lezzetlidir.",
+     "Daha çok protein için ekstra tavuk ya da bir yumurta iste."
+    ]
+   }
+  },
+  {
+   "type": "tier",
+   "photo": "images/banque/di-poulet.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "tier": "B",
+    "nom": "Grilled Chicken Breast",
+    "paragraphes": [
+     "One of the easiest ways to get 30 g of protein at lunch, with very little fat.",
+     "Season it well and add a side of vegetables so it never feels boring."
+    ]
+   },
+   "it": {
+    "tier": "B",
+    "nom": "Petto di Pollo alla Griglia",
+    "paragraphes": [
+     "Uno dei modi più facili per avere 30 g di proteine a pranzo, con pochissimi grassi.",
+     "Condiscilo bene e aggiungi un contorno di verdure, così non stanca mai."
+    ]
+   },
+   "hu": {
+    "tier": "B",
+    "nom": "Grillezett Csirkemell",
+    "paragraphes": [
+     "Az egyik legkönnyebb módja, hogy ebédre 30 g fehérjét egyél, nagyon kevés zsírral.",
+     "Fűszerezd jól, tegyél mellé zöldséget, és sosem lesz unalmas."
+    ]
+   },
+   "sr": {
+    "tier": "B",
+    "nom": "Pileća Prsa na Žaru",
+    "paragraphes": [
+     "Jedan od najlakših načina da za ručak uneseš 30 g proteina, sa veoma malo masti.",
+     "Dobro je začini i dodaj prilog od povrća, pa nikad neće biti dosadna."
+    ]
+   },
+   "ro": {
+    "tier": "B",
+    "nom": "Piept de Pui la Grătar",
+    "paragraphes": [
+     "Unul dintre cele mai ușoare moduri de a lua 30 g de proteine la prânz, cu foarte puțină grăsime.",
+     "Condimentează-l bine și adaugă legume, ca să nu devină plictisitor."
+    ]
+   },
+   "de": {
+    "tier": "B",
+    "nom": "Gegrillte Hähnchenbrust",
+    "paragraphes": [
+     "Einer der einfachsten Wege zu 30 g Eiweiß mittags, mit sehr wenig Fett.",
+     "Gut würzen und Gemüse dazu, dann wird es nie langweilig."
+    ]
+   },
+   "tr": {
+    "tier": "B",
+    "nom": "Izgara Tavuk Göğsü",
+    "paragraphes": [
+     "Öğle yemeğinde çok az yağla 30 g protein almanın en kolay yollarından biri.",
+     "İyi baharatla ve yanına sebze ekle, hiç sıkıcı olmaz."
+    ]
+   }
+  },
+  {
+   "type": "tier",
+   "photo": "images/banque/lu-boeuf-brocoli.jpg",
+   "cadrage": {
+    "y": 0.45
+   },
+   "en": {
+    "tier": "A",
+    "nom": "Beef, Broccoli And Rice",
+    "paragraphes": [
+     "Lean beef gives you protein and iron, broccoli adds fibre, and rice keeps your energy steady.",
+     "Cook it once and you have lunch for three days."
+    ]
+   },
+   "it": {
+    "tier": "A",
+    "nom": "Manzo, Broccoli e Riso",
+    "paragraphes": [
+     "Il manzo magro dà proteine e ferro, i broccoli aggiungono fibre e il riso tiene stabile l'energia.",
+     "Cucinalo una volta e hai il pranzo per tre giorni."
+    ]
+   },
+   "hu": {
+    "tier": "A",
+    "nom": "Marha, Brokkoli és Rizs",
+    "paragraphes": [
+     "A sovány marha fehérjét és vasat ad, a brokkoli rostot, a rizs pedig egyenletesen tartja az energiát.",
+     "Főzd meg egyszer, és három napra megvan az ebéd."
+    ]
+   },
+   "sr": {
+    "tier": "A",
+    "nom": "Junetina, Brokoli i Pirinač",
+    "paragraphes": [
+     "Posna junetina daje proteine i gvožđe, brokoli dodaje vlakna, a pirinač drži energiju stabilnom.",
+     "Skuvaj jednom i imaš ručak za tri dana."
+    ]
+   },
+   "ro": {
+    "tier": "A",
+    "nom": "Vită, Broccoli și Orez",
+    "paragraphes": [
+     "Vita slabă îți dă proteine și fier, broccoli adaugă fibre, iar orezul îți ține energia constantă.",
+     "Gătește o dată și ai prânzul pentru trei zile."
+    ]
+   },
+   "de": {
+    "tier": "A",
+    "nom": "Rind, Brokkoli und Reis",
+    "paragraphes": [
+     "Mageres Rind liefert Eiweiß und Eisen, Brokkoli Ballaststoffe, und Reis hält die Energie stabil.",
+     "Einmal kochen, und du hast Mittagessen für drei Tage."
+    ]
+   },
+   "tr": {
+    "tier": "A",
+    "nom": "Dana Eti, Brokoli ve Pirinç",
+    "paragraphes": [
+     "Yağsız dana eti protein ve demir verir, brokoli lif ekler, pirinç de enerjini dengede tutar.",
+     "Bir kere pişir, üç günlük öğle yemeğin hazır."
+    ]
+   }
+  },
+  {
+   "type": "calyra",
+   "photo": "images/banque/lu-calyra.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "format": "carre",
+   "en": {
+    "tier": "A",
+    "nom": "A Lunch Plate You Checked",
+    "paragraphes": [
+     "A good lunch plate is half vegetables, a quarter protein and a quarter carbs. Most people guess and end up short on protein.",
+     "I snap my lunch with the Calyra app: it estimates the calories and protein, so I stop guessing."
+    ]
+   },
+   "it": {
+    "tier": "A",
+    "nom": "Un Piatto Che Hai Controllato",
+    "paragraphes": [
+     "Un buon piatto è metà verdure, un quarto proteine e un quarto carboidrati. Quasi tutti vanno a occhio e restano corti di proteine.",
+     "Fotografo il pranzo con l'app Calyra: stima calorie e proteine, così smetto di andare a occhio."
+    ]
+   },
+   "hu": {
+    "tier": "A",
+    "nom": "Egy Ellenőrzött Ebédtányér",
+    "paragraphes": [
+     "Egy jó tányér fele zöldség, negyede fehérje, negyede szénhidrát. A legtöbben saccolnak, és kevés lesz a fehérje.",
+     "Lefotózom az ebédem a Calyra alkalmazással: megbecsüli a kalóriát és a fehérjét, így nem kell saccolnom."
+    ]
+   },
+   "sr": {
+    "tier": "A",
+    "nom": "Tanjir za Ručak Koji Proveriš",
+    "paragraphes": [
+     "Dobar tanjir je pola povrće, četvrtina proteini i četvrtina ugljeni hidrati. Većina nagađa i ostane bez dovoljno proteina.",
+     "Slikam ručak aplikacijom Calyra: proceni kalorije i proteine, pa prestajem da nagađam."
+    ]
+   },
+   "ro": {
+    "tier": "A",
+    "nom": "O Farfurie de Prânz Verificată",
+    "paragraphes": [
+     "O farfurie bună e jumătate legume, un sfert proteine și un sfert carbohidrați. Cei mai mulți ghicesc și rămân scurți la proteine.",
+     "Îmi fotografiez prânzul cu aplicația Calyra: estimează caloriile și proteinele, așa nu mai ghicesc."
+    ]
+   },
+   "de": {
+    "tier": "A",
+    "nom": "Ein Geprüfter Mittagsteller",
+    "paragraphes": [
+     "Ein guter Teller ist halb Gemüse, ein Viertel Eiweiß, ein Viertel Kohlenhydrate. Die meisten schätzen und haben zu wenig Eiweiß.",
+     "Ich fotografiere mein Mittagessen mit der Calyra-App: Sie schätzt Kalorien und Eiweiß, so muss ich nicht raten."
+    ]
+   },
+   "tr": {
+    "tier": "A",
+    "nom": "Kontrol Ettiğin Bir Öğle Tabağı",
+    "paragraphes": [
+     "İyi bir tabağın yarısı sebze, çeyreği protein, çeyreği karbonhidrattır. Çoğu insan tahmin eder ve protein eksik kalır.",
+     "Öğle yemeğimi Calyra uygulamasıyla fotoğraflarım: kaloriyi ve proteini tahmin eder, tahmin etmeyi bırakırım."
+    ]
+   }
+  },
+  {
+   "type": "tier",
+   "photo": "images/banque/lu-saumon-riz.jpg",
+   "cadrage": {
+    "y": 0.62
+   },
+   "en": {
+    "tier": "S",
+    "nom": "Salmon, Broccoli And Rice",
+    "paragraphes": [
+     "Protein, vegetables and slow carbs on one plate, plus omega-3 fats from the salmon.",
+     "Cook the salmon and rice ahead and it takes five minutes to plate."
+    ]
+   },
+   "it": {
+    "tier": "S",
+    "nom": "Salmone, Broccoli e Riso",
+    "paragraphes": [
+     "Proteine, verdure e carboidrati lenti in un piatto, più i grassi omega-3 del salmone.",
+     "Cuoci salmone e riso in anticipo e lo impiatti in cinque minuti."
+    ]
+   },
+   "hu": {
+    "tier": "S",
+    "nom": "Lazac, Brokkoli és Rizs",
+    "paragraphes": [
+     "Fehérje, zöldség és lassú szénhidrát egy tányéron, plusz a lazac omega-3 zsírjai.",
+     "Főzd meg előre a lazacot és a rizst, és öt perc alatt tálalod."
+    ]
+   },
+   "sr": {
+    "tier": "S",
+    "nom": "Losos, Brokoli i Pirinač",
+    "paragraphes": [
+     "Proteini, povrće i spori ugljeni hidrati na jednom tanjiru, uz omega-3 masti iz lososa.",
+     "Spremi losos i pirinač unapred i za pet minuta je na tanjiru."
+    ]
+   },
+   "ro": {
+    "tier": "S",
+    "nom": "Somon, Broccoli și Orez",
+    "paragraphes": [
+     "Proteine, legume și carbohidrați lenți într-o farfurie, plus grăsimile omega-3 din somon.",
+     "Gătește somonul și orezul dinainte și îl pui în farfurie în cinci minute."
+    ]
+   },
+   "de": {
+    "tier": "S",
+    "nom": "Lachs, Brokkoli und Reis",
+    "paragraphes": [
+     "Eiweiß, Gemüse und langsame Kohlenhydrate auf einem Teller, dazu Omega-3-Fette aus dem Lachs.",
+     "Lachs und Reis vorkochen, dann ist der Teller in fünf Minuten fertig."
+    ]
+   },
+   "tr": {
+    "tier": "S",
+    "nom": "Somon, Brokoli ve Pirinç",
+    "paragraphes": [
+     "Tek tabakta protein, sebze ve yavaş karbonhidrat, üstüne somondan omega-3 yağları.",
+     "Somonu ve pirinci önceden pişir, beş dakikada tabağın hazır."
+    ]
+   }
+  }
+ ]
+}

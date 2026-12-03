@@ -1,0 +1,433 @@
+{
+ "id": "sm-045",
+ "type_bleo": "declinaison",
+ "parent_contenu_id": "7a8b47b9-e6fb-4df5-90f6-56826567174f",
+ "musique": {
+  "titre": "on & on",
+  "url": "https://www.tiktok.com/music/on-on-7122836057481021441"
+ },
+ "notes": "Déclinaison G1 du 03/12 (pods/ROUTINE.md §4.3 et §5.2) de sm-008 « cozy apps for a calmer study routine » (accroche du parent mot pour mot), la 2e après sm-043. Changé par rapport au parent et à sm-043 : d'autres applis douces (Pomocat, Goodnotes, Sleep Cycle), Sophia en 3e carte avec le cta C (parent : 2e carte, cta B ; sm-043 : cta A), d'autres stickers, une autre photo et une autre bulle. Angle de placement du label (révisions) appliqué à la bulle ; la phrase de la carte reste celle de l'AGENT.md. Applis lues sur leur fiche App Store : Pomocat (pomodoro avec un chat, iOS seul), Goodnotes (notes manuscrites), Sleep Cycle (réveil intelligent). Toutes sur l'App Store des 10 pays (lookup iTunes du 20 et du 21/11). Musique : celle du parent.",
+ "titre": {
+  "en": "cozy apps for a calmer study routine",
+  "fr": "des applis cosy pour réviser plus sereine",
+  "es": "apps cozy para estudiar con más calma",
+  "es-419": "apps cozy para estudiar con más calma",
+  "it": "app cozy per una routine di studio più tranquilla",
+  "tr": "daha sakin bir ders rutini için cozy uygulamalar",
+  "pt-BR": "apps aconchegantes pra uma rotina de estudos mais calma",
+  "de": "gemütliche apps fürs ruhige lernen",
+  "sl": "prijetne aplikacije za bolj umirjeno učenje",
+  "hu": "cozy appok egy nyugodtabb tanulási rutinhoz"
+ },
+ "legendes": {
+  "en": "slow study era, but make it cozy 🧸📖 #studytok #studytips #academicweapon #studentlife #college",
+  "fr": "les révisions slow, mais en version cosy 🧸📖 #studytok #etudiante #conseilsetudes #fac #academicweapon",
+  "es": "estudiar sin prisas, pero en versión cozy 🧸📖 #studytok #estudiar #universidad #consejosdeestudio #academicweapon",
+  "es-419": "estudiar sin prisas, pero en versión cozy 🧸📖 #studytok #estudiar #universidad #tipsdeestudio #academicweapon",
+  "it": "studio lento, ma in versione cozy 🧸📖 #studytok #studiare #università #consiglistudio #academicweapon",
+  "tr": "yavaş ders çalışma, ama cozy versiyonu 🧸📖 #studytok #derscalis #üniversite #öğrenci #academicweapon",
+  "pt-BR": "estudar sem pressa, mas na versão cozy 🧸📖 #studytok #estudos #faculdade #dicasdeestudo #academicweapon",
+  "de": "langsam lernen, aber in cozy 🧸📖 #studytok #lernen #studium #lerntipps #academicweapon",
+  "sl": "počasno učenje, ampak v cozy izdaji 🧸📖 #studytok #učenje #študij #faks #academicweapon",
+  "hu": "lassú tanulás, csak cozy változatban 🧸📖 #studytok #tanulás #egyetem #tanulásitippek #academicweapon"
+ },
+ "slides": [
+  {
+   "type": "couverture",
+   "fond": "images/fonds/ciel.jpg",
+   "titre_largeur": 480,
+   "elements": [
+    {
+     "type": "sticker",
+     "image": "images/stickers/ecouteurs.png",
+     "x": 30,
+     "y": 140,
+     "l": 240,
+     "rotation": -8
+    },
+    {
+     "type": "sticker",
+     "image": "images/stickers/tasse.png",
+     "x": 830,
+     "y": 130,
+     "l": 190,
+     "rotation": 10
+    },
+    {
+     "type": "sticker",
+     "image": "images/stickers/grenouille-2.png",
+     "x": 30,
+     "y": 730,
+     "l": 280,
+     "rotation": -6
+    },
+    {
+     "type": "sticker",
+     "image": "images/stickers/plante.png",
+     "x": 830,
+     "y": 740,
+     "l": 190,
+     "rotation": 6
+    }
+   ],
+   "en": {
+    "titre": "cozy apps for\na calmer\nstudy routine",
+    "sous": "slow study\nera"
+   },
+   "fr": {
+    "titre": "des applis cosy\npour réviser\nplus sereine",
+    "sous": "révisions\ntout en douceur"
+   },
+   "es": {
+    "titre": "apps cozy\npara estudiar\ncon más calma",
+    "sous": "estudiar\nsin prisas"
+   },
+   "es-419": {
+    "titre": "apps cozy\npara estudiar\ncon más calma",
+    "sous": "estudiar\nsin prisas"
+   },
+   "it": {
+    "titre": "app cozy per\nstudiare con\npiù calma",
+    "sous": "studio\nsenza fretta"
+   },
+   "tr": {
+    "titre": "daha sakin\nçalışmak\niçin cozy\nuygulamalar",
+    "sous": "acelesiz\nders çalışma"
+   },
+   "pt-BR": {
+    "titre": "apps cozy pra\nestudar com\nmais calma",
+    "sous": "estudar\nsem pressa"
+   },
+   "de": {
+    "titre": "gemütliche\napps fürs\nruhige lernen",
+    "sous": "lernen\nohne eile"
+   },
+   "sl": {
+    "titre": "prijetne\naplikacije\nza mirnejše\nučenje",
+    "sous": "učenje\nbrez naglice"
+   },
+   "hu": {
+    "titre": "cozy appok a\nnyugodtabb\ntanuláshoz",
+    "sous": "tanulás\nkapkodás nélkül"
+   }
+  },
+  {
+   "type": "appli",
+   "fond": "images/fonds/ciel.jpg",
+   "icone": "images/applis/pomocat/icone.jpg",
+   "max_lignes": 6,
+   "elements": [
+    {
+     "type": "sticker",
+     "image": "images/stickers/matcha.png",
+     "x": 70,
+     "y": 720,
+     "l": 190,
+     "rotation": -6
+    },
+    {
+     "type": "sticker",
+     "image": "images/stickers/chat.png",
+     "x": 790,
+     "y": 710,
+     "l": 230,
+     "rotation": 5
+    }
+   ],
+   "en": {
+    "nom": "Pomocat",
+    "plateformes": "iOS",
+    "texte": "a sleepy cat keeps me company through every pomodoro. 25 calm minutes, then a little stretch."
+   },
+   "fr": {
+    "nom": "Pomocat",
+    "plateformes": "iOS",
+    "texte": "un chat tout endormi me tient compagnie à chaque pomodoro. 25 minutes au calme, puis un petit étirement."
+   },
+   "es": {
+    "nom": "Pomocat",
+    "plateformes": "iOS",
+    "texte": "un gatito dormilón me acompaña en cada pomodoro. 25 minutos tranquila y luego un estiramiento."
+   },
+   "es-419": {
+    "nom": "Pomocat",
+    "plateformes": "iOS",
+    "texte": "un gatito dormilón me acompaña en cada pomodoro. 25 minutos tranquila y después un estiramiento."
+   },
+   "it": {
+    "nom": "Pomocat",
+    "plateformes": "iOS",
+    "texte": "un gattino assonnato mi fa compagnia a ogni pomodoro. 25 minuti tranquilla, poi un piccolo stiramento."
+   },
+   "tr": {
+    "nom": "Pomocat",
+    "plateformes": "iOS",
+    "texte": "uykulu bir kedi her pomodoroda bana eşlik ediyor. 25 sakin dakika, sonra küçük bir esneme."
+   },
+   "pt-BR": {
+    "nom": "Pomocat",
+    "plateformes": "iOS",
+    "texte": "um gatinho sonolento me faz companhia em cada pomodoro. 25 minutos tranquila e depois uma alongadinha."
+   },
+   "de": {
+    "nom": "Pomocat",
+    "plateformes": "iOS",
+    "texte": "eine verschlafene katze begleitet mich durch jeden pomodoro. 25 ruhige minuten, dann kurz strecken."
+   },
+   "sl": {
+    "nom": "Pomocat",
+    "plateformes": "iOS",
+    "texte": "zaspana mačka mi dela družbo pri vsakem pomodoru. 25 mirnih minut, potem malo raztezanja."
+   },
+   "hu": {
+    "nom": "Pomocat",
+    "plateformes": "iOS",
+    "texte": "egy álmos cica minden pomodorónál velem van. 25 nyugodt perc, aztán egy kis nyújtás."
+   }
+  },
+  {
+   "type": "appli",
+   "fond": "images/fonds/ciel.jpg",
+   "icone": "images/applis/goodnotes/icone.jpg",
+   "max_lignes": 5,
+   "elements": [
+    {
+     "type": "sticker",
+     "image": "images/stickers/crayon.png",
+     "x": 60,
+     "y": 770,
+     "l": 290,
+     "rotation": -20
+    },
+    {
+     "type": "sticker",
+     "image": "images/stickers/tablette.png",
+     "x": 740,
+     "y": 670,
+     "l": 300,
+     "rotation": -8
+    }
+   ],
+   "en": {
+    "nom": "Goodnotes",
+    "plateformes": "iOS, Android",
+    "texte": "my notes in one pretty notebook on my tablet. rewriting them slowly is my favorite way to review."
+   },
+   "fr": {
+    "nom": "Goodnotes",
+    "plateformes": "iOS, Android",
+    "texte": "mes notes dans un joli cahier sur ma tablette. les réécrire tranquillement, c'est ma façon préférée de réviser."
+   },
+   "es": {
+    "nom": "Goodnotes",
+    "plateformes": "iOS, Android",
+    "texte": "mis apuntes en un cuaderno bonito en la tablet. pasarlos a limpio despacio es mi forma favorita de repasar."
+   },
+   "es-419": {
+    "nom": "Goodnotes",
+    "plateformes": "iOS, Android",
+    "texte": "mis apuntes en un cuaderno bonito en la tablet. pasarlos en limpio despacio es mi forma favorita de repasar."
+   },
+   "it": {
+    "nom": "Goodnotes",
+    "plateformes": "iOS, Android",
+    "texte": "i miei appunti in un bel quaderno sul tablet. riscriverli con calma è il mio modo preferito di ripassare."
+   },
+   "tr": {
+    "nom": "Goodnotes",
+    "plateformes": "iOS, Android",
+    "texte": "notlarım tabletimde güzel bir defterde. onları yavaşça yeniden yazmak en sevdiğim tekrar yöntemi."
+   },
+   "pt-BR": {
+    "nom": "Goodnotes",
+    "plateformes": "iOS, Android",
+    "texte": "minhas anotações num caderno bonito no tablet. passar a limpo devagar é meu jeito favorito de revisar."
+   },
+   "de": {
+    "nom": "Goodnotes",
+    "plateformes": "iOS, Android",
+    "texte": "meine notizen in einem schönen heft auf dem tablet. sie langsam neu zu schreiben ist meine liebste art zu wiederholen."
+   },
+   "sl": {
+    "nom": "Goodnotes",
+    "plateformes": "iOS, Android",
+    "texte": "moji zapiski v lepem zvezku na tablici. počasno prepisovanje je moj najljubši način ponavljanja."
+   },
+   "hu": {
+    "nom": "Goodnotes",
+    "plateformes": "iOS, Android",
+    "texte": "a jegyzeteim egy szép füzetben a tabletemen. lassan újraírni őket a kedvenc ismétlési módom."
+   }
+  },
+  {
+   "type": "appli",
+   "sophia": true,
+   "fond": "images/fonds/ciel.jpg",
+   "max_lignes": 5,
+   "elements": [
+    {
+     "type": "polaroid",
+     "image": "images/photos/bibliotheque.jpg",
+     "x": 35,
+     "y": 695,
+     "l": 400,
+     "h": 315,
+     "rotation": -4
+    },
+    {
+     "type": "sticker",
+     "image": "images/stickers/bougie.png",
+     "x": 850,
+     "y": 100,
+     "l": 160,
+     "rotation": 8
+    },
+    {
+     "type": "bulle",
+     "x": 465,
+     "y": 700,
+     "l": 440,
+     "h": 250,
+     "queue": {
+      "x": 415,
+      "y": 850
+     }
+    }
+   ],
+   "en": {
+    "nom": "Sophia",
+    "plateformes": "iOS",
+    "texte": "you learn one new thing a day, like why we dream, with a little quiz after so it sticks!",
+    "bulle": "my favorite break: something just for me!"
+   },
+   "fr": {
+    "nom": "Sophia",
+    "plateformes": "iOS",
+    "texte": "tu apprends un truc nouveau par jour, comme pourquoi on rêve, avec un petit quiz après pour le retenir !",
+    "bulle": "ma pause préférée : un truc rien que pour moi !"
+   },
+   "es": {
+    "nom": "Sophia",
+    "plateformes": "iOS",
+    "texte": "aprendes una cosa nueva al día, como por qué soñamos, ¡con un quiz cortito después para que se te quede!",
+    "bulle": "mi pausa favorita: algo solo para mí!"
+   },
+   "es-419": {
+    "nom": "Sophia",
+    "plateformes": "iOS",
+    "texte": "aprendes una cosa nueva al día, como por qué soñamos, ¡con un quiz cortito después para que se te quede!",
+    "bulle": "mi pausa favorita: algo solo para mí!"
+   },
+   "it": {
+    "nom": "Sophia",
+    "plateformes": "iOS",
+    "texte": "impari una cosa nuova al giorno, tipo perché sogniamo, con un piccolo quiz dopo così ti resta!",
+    "bulle": "la mia pausa preferita: qualcosa solo per me!"
+   },
+   "tr": {
+    "nom": "Sophia",
+    "plateformes": "iOS",
+    "texte": "her gün yeni bir şey öğrenirsin, mesela neden rüya gördüğümüzü, sonra aklında kalsın diye küçük bir test!",
+    "bulle": "en sevdiğim mola: sadece benim için bir şey!"
+   },
+   "pt-BR": {
+    "nom": "Sophia",
+    "plateformes": "iOS",
+    "texte": "você aprende uma coisa nova por dia, tipo por que a gente sonha, com um quiz rapidinho depois pra fixar!",
+    "bulle": "minha pausa favorita: algo só pra mim!"
+   },
+   "de": {
+    "nom": "Sophia",
+    "plateformes": "iOS",
+    "texte": "du lernst jeden tag etwas neues, zum beispiel warum wir träumen, mit einem kleinen quiz danach, damit es hängen bleibt!",
+    "bulle": "meine lieblingspause: etwas nur für mich!"
+   },
+   "sl": {
+    "nom": "Sophia",
+    "plateformes": "iOS",
+    "texte": "vsak dan se naučiš nekaj novega, na primer zakaj sanjamo, potem pa kratek kviz, da ti ostane v glavi!",
+    "bulle": "moj najljubši odmor: nekaj samo zame!"
+   },
+   "hu": {
+    "nom": "Sophia",
+    "plateformes": "iOS",
+    "texte": "minden nap tanulsz valami újat, például hogy miért álmodunk, utána egy kis kvíz, hogy megmaradjon!",
+    "bulle": "a kedvenc szünetem: valami csak nekem!"
+   }
+  },
+  {
+   "type": "appli",
+   "fond": "images/fonds/ciel.jpg",
+   "icone": "images/applis/sleep-cycle/icone.jpg",
+   "max_lignes": 6,
+   "elements": [
+    {
+     "type": "sticker",
+     "image": "images/stickers/nuage-son.png",
+     "x": 40,
+     "y": 730,
+     "l": 300,
+     "rotation": -4
+    },
+    {
+     "type": "sticker",
+     "image": "images/stickers/grenouille-casque.png",
+     "x": 800,
+     "y": 730,
+     "l": 220,
+     "rotation": 4
+    }
+   ],
+   "en": {
+    "nom": "Sleep Cycle",
+    "plateformes": "iOS, Android",
+    "texte": "a smart alarm that wakes me gently in my lightest sleep phase. calm mornings start the night before."
+   },
+   "fr": {
+    "nom": "Sleep Cycle",
+    "plateformes": "iOS, Android",
+    "texte": "un réveil intelligent qui me réveille en douceur pendant mon sommeil le plus léger. les matins calmes commencent la veille."
+   },
+   "es": {
+    "nom": "Sleep Cycle",
+    "plateformes": "iOS, Android",
+    "texte": "una alarma inteligente que me despierta suave en mi fase de sueño más ligera. las mañanas tranquilas empiezan la noche antes."
+   },
+   "es-419": {
+    "nom": "Sleep Cycle",
+    "plateformes": "iOS, Android",
+    "texte": "una alarma inteligente que me despierta suave en mi fase de sueño más ligera. las mañanas tranquilas empiezan la noche anterior."
+   },
+   "it": {
+    "nom": "Sleep Cycle",
+    "plateformes": "iOS, Android",
+    "texte": "una sveglia intelligente che mi sveglia dolcemente nella fase di sonno più leggera. le mattine calme iniziano la sera prima."
+   },
+   "tr": {
+    "nom": "Sleep Cycle",
+    "plateformes": "iOS, Android",
+    "texte": "en hafif uyku evremde beni nazikçe uyandıran akıllı bir alarm. sakin sabahlar bir önceki gece başlıyor."
+   },
+   "pt-BR": {
+    "nom": "Sleep Cycle",
+    "plateformes": "iOS, Android",
+    "texte": "um alarme inteligente que me acorda de leve na fase mais leve do sono. manhãs calmas começam na noite anterior."
+   },
+   "de": {
+    "nom": "Sleep Cycle",
+    "plateformes": "iOS, Android",
+    "texte": "ein smarter wecker, der mich sanft in meiner leichtesten schlafphase weckt. ruhige morgen beginnen am abend davor."
+   },
+   "sl": {
+    "nom": "Sleep Cycle",
+    "plateformes": "iOS, Android",
+    "texte": "pametna budilka, ki me nežno zbudi v najlažji fazi spanja. mirna jutra se začnejo prejšnji večer."
+   },
+   "hu": {
+    "nom": "Sleep Cycle",
+    "plateformes": "iOS, Android",
+    "texte": "okos ébresztő, ami gyengéden ébreszt a legkönnyebb alvási fázisomban. a nyugodt reggel előző este kezdődik."
+   }
+  }
+ ]
+}

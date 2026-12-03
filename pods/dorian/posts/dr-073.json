@@ -10,12 +10,20 @@
  "titre": {
   "en": "Iceberg of old man hobbies",
   "pt-BR": "Iceberg de hobbies de velhinho",
-  "de": "Eisberg der Hobbys alter Männer"
+  "de": "Eisberg der Hobbys alter Männer",
+  "hu": "Az öregúr-hobbik jéghegye",
+  "it": "Iceberg degli hobby da vecchietto",
+  "nl": "IJsberg van ouwe-heer-hobby's",
+  "tr": "Yaşlı amca hobileri buzdağı"
  },
  "legendes": {
   "en": "#iceberg #hobbies #grandpa #oldsoul #selfimprovement",
   "pt-BR": "#iceberg #hobbies #vovô #autodesenvolvimento",
-  "de": "#eisberg #hobbys #opa #selbstverbesserung"
+  "de": "#eisberg #hobbys #opa #selbstverbesserung",
+  "hu": "#jéghegy #hobbi #nagypapa #önfejlesztés",
+  "it": "#iceberg #hobby #nonno #crescitapersonale",
+  "nl": "#ijsberg #hobbys #opa #zelfontwikkeling",
+  "tr": "#buzdağı #hobi #dede #kişiselgelişim"
  },
  "musique": {
   "titre": "A Song of Ice and Fire - Ramin Djawadi",
@@ -39,6 +47,26 @@
     "haut": "Eisberg der",
     "bas": "Hobbys alter Männer",
     "variante": 2
+   },
+   "hu": {
+    "haut": "Az öregúr",
+    "bas": "hobbik jéghegye",
+    "variante": 3
+   },
+   "it": {
+    "haut": "Iceberg degli",
+    "bas": "hobby da vecchietto",
+    "variante": 4
+   },
+   "nl": {
+    "haut": "IJsberg van",
+    "bas": "ouwe-heer-hobby's",
+    "variante": 5
+   },
+   "tr": {
+    "haut": "Yaşlı amca",
+    "bas": "hobileri buzdağı",
+    "variante": 6
    }
   },
   {
@@ -280,6 +308,322 @@
      ]
     ],
     "question": "nicht einverstanden?"
+   },
+   "hu": {
+    "etages": [
+     [
+      {
+       "t": "golf",
+       "image": "images/objets/golf.png"
+      },
+      {
+       "t": "jazzlemezek",
+       "image": "images/objets/tourne-disque.png"
+      },
+      {
+       "t": "madárlesés",
+       "image": "images/objets/jumelles.png"
+      },
+      {
+       "t": "kenyérsütés",
+       "image": "images/objets/pain.png"
+      }
+     ],
+     [
+      {
+       "t": "napi sophia",
+       "image": "sophia"
+      },
+      {
+       "t": "harmonika",
+       "image": "images/objets/harmonica.png"
+      },
+      {
+       "t": "levélírás",
+       "image": "images/objets/machine-ecrire.png"
+      },
+      {
+       "t": "lovaglás",
+       "image": "images/objets/selle.png"
+      }
+     ],
+     [
+      {
+       "t": "bonsai",
+       "image": "images/objets/bonsai.png"
+      },
+      {
+       "t": "érmék",
+       "image": "images/objets/pieces-antiques.png"
+      },
+      {
+       "t": "ólomkatonák",
+       "image": "images/objets/soldats-plomb.png"
+      },
+      {
+       "t": "analóg fotó",
+       "image": "images/objets/appareil-argentique.png"
+      }
+     ],
+     [
+      {
+       "t": "morzeábécé",
+       "image": "images/objets/manipulateur-morse.png"
+      },
+      {
+       "t": "hajós csomók",
+       "image": "images/objets/corde-noeud.png"
+      },
+      {
+       "t": "régi térképek",
+       "image": "images/objets/globe-ancien.png"
+      }
+     ],
+     [
+      {
+       "t": "emlékiratírás",
+       "image": "images/objets/papiers-froisses.png"
+      }
+     ]
+    ],
+    "question": "nem értesz egyet?"
+   },
+   "it": {
+    "etages": [
+     [
+      {
+       "t": "golf",
+       "image": "images/objets/golf.png"
+      },
+      {
+       "t": "dischi jazz",
+       "image": "images/objets/tourne-disque.png"
+      },
+      {
+       "t": "birdwatching",
+       "image": "images/objets/jumelles.png"
+      },
+      {
+       "t": "fare il pane",
+       "image": "images/objets/pain.png"
+      }
+     ],
+     [
+      {
+       "t": "sophia ogni giorno",
+       "image": "sophia"
+      },
+      {
+       "t": "armonica",
+       "image": "images/objets/harmonica.png"
+      },
+      {
+       "t": "scrivere lettere",
+       "image": "images/objets/machine-ecrire.png"
+      },
+      {
+       "t": "equitazione",
+       "image": "images/objets/selle.png"
+      }
+     ],
+     [
+      {
+       "t": "bonsai",
+       "image": "images/objets/bonsai.png"
+      },
+      {
+       "t": "collezionare monete",
+       "image": "images/objets/pieces-antiques.png"
+      },
+      {
+       "t": "soldatini",
+       "image": "images/objets/soldats-plomb.png"
+      },
+      {
+       "t": "foto analogica",
+       "image": "images/objets/appareil-argentique.png"
+      }
+     ],
+     [
+      {
+       "t": "codice morse",
+       "image": "images/objets/manipulateur-morse.png"
+      },
+      {
+       "t": "nodi marinari",
+       "image": "images/objets/corde-noeud.png"
+      },
+      {
+       "t": "mappe antiche",
+       "image": "images/objets/globe-ancien.png"
+      }
+     ],
+     [
+      {
+       "t": "scrivere le memorie",
+       "image": "images/objets/papiers-froisses.png"
+      }
+     ]
+    ],
+    "question": "non sei d'accordo?"
+   },
+   "nl": {
+    "etages": [
+     [
+      {
+       "t": "golf",
+       "image": "images/objets/golf.png"
+      },
+      {
+       "t": "jazzplaten",
+       "image": "images/objets/tourne-disque.png"
+      },
+      {
+       "t": "vogels kijken",
+       "image": "images/objets/jumelles.png"
+      },
+      {
+       "t": "brood bakken",
+       "image": "images/objets/pain.png"
+      }
+     ],
+     [
+      {
+       "t": "elke dag sophia",
+       "image": "sophia"
+      },
+      {
+       "t": "mondharmonica",
+       "image": "images/objets/harmonica.png"
+      },
+      {
+       "t": "brieven schrijven",
+       "image": "images/objets/machine-ecrire.png"
+      },
+      {
+       "t": "paardrijden",
+       "image": "images/objets/selle.png"
+      }
+     ],
+     [
+      {
+       "t": "bonsai",
+       "image": "images/objets/bonsai.png"
+      },
+      {
+       "t": "munten verzamelen",
+       "image": "images/objets/pieces-antiques.png"
+      },
+      {
+       "t": "tinnen soldaatjes",
+       "image": "images/objets/soldats-plomb.png"
+      },
+      {
+       "t": "analoge foto's",
+       "image": "images/objets/appareil-argentique.png"
+      }
+     ],
+     [
+      {
+       "t": "morse",
+       "image": "images/objets/manipulateur-morse.png"
+      },
+      {
+       "t": "zeemansknopen",
+       "image": "images/objets/corde-noeud.png"
+      },
+      {
+       "t": "oude kaarten",
+       "image": "images/objets/globe-ancien.png"
+      }
+     ],
+     [
+      {
+       "t": "memoires schrijven",
+       "image": "images/objets/papiers-froisses.png"
+      }
+     ]
+    ],
+    "question": "oneens?"
+   },
+   "tr": {
+    "etages": [
+     [
+      {
+       "t": "golf",
+       "image": "images/objets/golf.png"
+      },
+      {
+       "t": "caz plakları",
+       "image": "images/objets/tourne-disque.png"
+      },
+      {
+       "t": "kuş gözlemi",
+       "image": "images/objets/jumelles.png"
+      },
+      {
+       "t": "ekmek yapmak",
+       "image": "images/objets/pain.png"
+      }
+     ],
+     [
+      {
+       "t": "her gün sophia",
+       "image": "sophia"
+      },
+      {
+       "t": "mızıka",
+       "image": "images/objets/harmonica.png"
+      },
+      {
+       "t": "mektup yazmak",
+       "image": "images/objets/machine-ecrire.png"
+      },
+      {
+       "t": "binicilik",
+       "image": "images/objets/selle.png"
+      }
+     ],
+     [
+      {
+       "t": "bonsai",
+       "image": "images/objets/bonsai.png"
+      },
+      {
+       "t": "para koleksiyonu",
+       "image": "images/objets/pieces-antiques.png"
+      },
+      {
+       "t": "kurşun askerler",
+       "image": "images/objets/soldats-plomb.png"
+      },
+      {
+       "t": "analog fotoğraf",
+       "image": "images/objets/appareil-argentique.png"
+      }
+     ],
+     [
+      {
+       "t": "mors alfabesi",
+       "image": "images/objets/manipulateur-morse.png"
+      },
+      {
+       "t": "denizci düğümleri",
+       "image": "images/objets/corde-noeud.png"
+      },
+      {
+       "t": "eski haritalar",
+       "image": "images/objets/globe-ancien.png"
+      }
+     ],
+     [
+      {
+       "t": "anı yazmak",
+       "image": "images/objets/papiers-froisses.png"
+      }
+     ]
+    ],
+    "question": "katılmıyor musun?"
    }
   }
  ],
